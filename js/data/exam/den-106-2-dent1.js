@@ -223,7 +223,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent1'] = {
    "type": "single",
    "q": "有關頸動脈（carotid artery）的敘述，下列何者最不適當？",
    "o": [
-    "口腔結構與相鄰區域的動脈除部分鼻腔及顏面上部的血管以外，大多數均來自外頸動脈（external carotidartery）",
+    "口腔結構與相鄰區域的動脈除部分鼻腔及顏面上部的血管以外，大多數均來自外頸動脈（external carotid artery）",
     "外頸動脈運送血液至腦部，故可以稱為腦頸動脈（cerebral carotid artery）",
     "右側的總頸動脈是頭臂動脈（brachiocephalic artery）或無名動脈（innominate artery）的分枝",
     "頸動脈的分枝，通常都位於甲狀軟骨上緣之水平以上，較少位於此水平以下"
@@ -1066,7 +1066,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "當人體攝入高蛋白的食物後，會促使下列何種分子合成增加，因而活化尿素循環（urea cycle）之carbamoylphosphate synthetase I？",
+   "q": "當人體攝入高蛋白的食物後，會促使下列何種分子合成增加，因而活化尿素循環（urea cycle）之carbamoyl phosphate synthetase I？",
    "o": [
     "citrulline",
     "carbamoyl phosphate",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "以量角器測量肩關節外轉（external rotation of shoulder）時，下列敘述何者正確？①量測時手肘應保持彎曲 ②量測時手肘宜伸直 ③量測時量角器中心點應對準肩峰處（top of acromionprocess） ④量測時量角器中心點應對準尺骨之鷹嘴突（olecranon process of ulna）",
+   "q": "以量角器測量肩關節外轉（external rotation of shoulder）時，下列敘述何者正確？①量測時手肘應保持彎曲 ②量測時手肘宜伸直 ③量測時量角器中心點應對準肩峰處（top of acromion process） ④量測時量角器中心點應對準尺骨之鷹嘴突（olecranon process of ulna）",
    "o": [
     "①③",
     "①④",
@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "o": [
     "針對生理障礙病患，只需要科學的臨床推理（scientific clinical reasoning）",
     "針對生理障礙病患，科學的臨床推理為臨床推理中最重要的一環",
-    "程序臨床推理（procedural clinical reasoning）為實用臨床推理（pragmatic clinicalreasoning）之一種",
+    "程序臨床推理（procedural clinical reasoning）為實用臨床推理（pragmatic clinical reasoning）之一種",
     "大多數的科學的臨床推理把病人當作機器，來分析其疾病或損傷、失能及處理方法"
    ],
    "a": 3,

@@ -981,7 +981,7 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何種消毒劑無法消滅金黃葡萄球菌（Staphylococcus aureus）與沙門氏傷風桿菌（Salmonellatyphimurium）？",
+   "q": "下列何種消毒劑無法消滅金黃葡萄球菌（Staphylococcus aureus）與沙門氏傷風桿菌（Salmonella typhimurium）？",
    "o": [
     "75%酒精",
     "碘仿劑（iodophors）",

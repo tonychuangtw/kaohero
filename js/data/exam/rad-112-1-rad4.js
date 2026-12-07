@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何者CT演算法之影像雜訊（image noise）最高？①standard algorithm ②smoothing algorithm ③edgeenhancement algorithm",
+   "q": "下列何者CT演算法之影像雜訊（image noise）最高？①standard algorithm ②smoothing algorithm ③edge enhancement algorithm",
    "o": [
     "①",
     "②",

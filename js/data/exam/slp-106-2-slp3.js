@@ -508,7 +508,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "小明為小學三年級學生，非語文智力正常，在「中文年級識字量表」的得分是 T 分數 25，「中文閱讀理解測驗」的得分是Ｔ分數 32，根據 Catts 和 Kamhi（2005）以閱讀的簡單觀點（simple view ofreading）對閱讀障礙的分類，小明符合下列何種表現？",
+   "q": "小明為小學三年級學生，非語文智力正常，在「中文年級識字量表」的得分是 T 分數 25，「中文閱讀理解測驗」的得分是Ｔ分數 32，根據 Catts 和 Kamhi（2005）以閱讀的簡單觀點（simple view of reading）對閱讀障礙的分類，小明符合下列何種表現？",
    "o": [
     "識字困難（dyslexia）",
     "典型閱讀（typical reading）",

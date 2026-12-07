@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "職能正義（occupational justice）的概念是由下列那些學者所提出？①Ann Wilcock ②GaryKielhofner ③Florence Clark ④Elizabeth Townsend",
+   "q": "職能正義（occupational justice）的概念是由下列那些學者所提出？①Ann Wilcock ②Gary Kielhofner ③Florence Clark ④Elizabeth Townsend",
    "o": [
     "①②",
     "③④",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "一位癌症末期病患因體力不足而長期臥床，且有嚴重的疼痛問題。此時居家職能治療師提供個案擺位以減輕其疼痛，並教導家屬搬動個案的技巧以協助個案進行床上活動（bedmobility）。這樣的介入方式是：",
+   "q": "一位癌症末期病患因體力不足而長期臥床，且有嚴重的疼痛問題。此時居家職能治療師提供個案擺位以減輕其疼痛，並教導家屬搬動個案的技巧以協助個案進行床上活動（bed mobility）。這樣的介入方式是：",
    "o": [
     "職能技巧獲得（occupational skill acquisition）",
     "緩和治療介入（palliative approach）",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "根據世界衛生組織（WHO）公布的國際健康功能與身心障礙分類系統（InternationalClassification of Functioning, Disability and Health），下列那一項測驗屬於評估個案的參與是否受限（participation restrictions）？",
+   "q": "根據世界衛生組織（WHO）公布的國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability and Health），下列那一項測驗屬於評估個案的參與是否受限（participation restrictions）？",
    "o": [
     "動作及處理技能評量（Assessment of Motor and Process Skills, AMPS）",
     "普渡插板測驗（Purdue Pegboard Test）",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "根據美國職能治療實務架構第三版，下列那一項活動不屬於基本日常生活活動（basicactivities of daily living, BADL）的範疇？",
+   "q": "根據美國職能治療實務架構第三版，下列那一項活動不屬於基本日常生活活動（basic activities of daily living, BADL）的範疇？",
    "o": [
     "洗澡",
     "照顧年老的家人",
@@ -1044,9 +1044,9 @@ window.APP_EXAM_PAPERS['ot-104-2-ot2'] = {
    "q": "美國最早成立且最具規模的醫療機構認證單位為何？",
    "o": [
     "美國職能治療協會（American Occupational Therapy Association）",
-    "醫療機構評鑑聯合委員會（Joint Commission on Accreditation of HealthcareOrganizations）",
+    "醫療機構評鑑聯合委員會（Joint Commission on Accreditation of Healthcare Organizations）",
     "專業技術諮詢委員會（Profession and Technical Advisory Committee）",
-    "美國國家醫療機構諮詢委員會（American Advisory Commission on HealthcareOrganizations）"
+    "美國國家醫療機構諮詢委員會（American Advisory Commission on Healthcare Organizations）"
    ],
    "a": 1,
    "exp": "✅ (B) 醫療機構評鑑聯合委員會（JCAHO，現稱 The Joint Commission）成立於 1951 年，是美國最早且規模最大的醫療機構評鑑組織，其評鑑結果常與給付資格連動，對醫療品質標準影響深遠。\n❌ (A) 美國職能治療協會是專業學會，透過教育認可委員會負責職能治療教育課程的認可，不評鑑醫療機構。\n❌ (C) 專業技術諮詢委員會屬諮詢性質的附屬單位，並非獨立的評鑑機構。\n❌ (D) 美國國家醫療機構諮詢委員會並非美國實際的醫療機構評鑑單位。\n📚 出處：美國醫療機構評鑑制度（JCAHO／The Joint Commission, 1951 年成立）"

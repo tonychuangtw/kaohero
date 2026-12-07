@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "液體通氣（liquid ventilation）處理急性呼吸窘迫症候群（acute respiratory distresssyndrome）病患，下列敘述何者錯誤？",
+   "q": "液體通氣（liquid ventilation）處理急性呼吸窘迫症候群（acute respiratory distress syndrome）病患，下列敘述何者錯誤？",
    "o": [
     "一般使用的是Perfluorocarbon（PFC）",
     "可改善病患的血氧含量",
@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "q": "有關急性呼吸窘迫症候群（acute respiratory distress syndrome）之適當的吐氣末陽壓「optimal positive end-expiratory pressure（PEEP）」治療，何者錯誤？",
    "o": [
     "提供適當的氧合，降低 FiO₂",
-    "適當的吐氣末陽壓「optimal positive end-expiratory pressure（PEEP）」應大於 lowerinflection point（LIP）",
+    "適當的吐氣末陽壓「optimal positive end-expiratory pressure（PEEP）」應大於 lower inflection point（LIP）",
     "平均呼吸道壓力（mean airway pressure）應維持在 45 cm H₂O 以下",
     "防止肺泡塌陷，提供適當的組織氧合"
    ],
@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位 56 歲女性，過去病史有糖尿病，此次因發燒 39 度，呼吸喘促（RR > 26/mins），被送至急診，血氧飽和濃度在使用non-rebreathing mask O₂ 15 L/min情況下為 90%，bloodgas：pH 7.28，PaO₂ 82 mm Hg，PaCO₂ 65 mm Hg，HCO₃⁻ 為 16 mEq/L，血壓為 80/60mm Hg，身高為 150 cm，體重為 65 kg，CXR 顯示雙側肺葉浸潤，白血球為 16000/mm³，Hb 10.5 gm%，PLT 45000/mm³，Band form 10%，CRP 22.3，BUN 68 mg/dL，Creatinine 1.8 mg/dL，Glucose 220 mg/dL，下列處置何者正確？①立即置放氣管內管並使用呼吸器 ② 先使用非侵襲性陽壓性呼吸器 ③立即補充HCO₃⁻ ④應立即使用升壓劑⑤先給予輸液補充，並同時使用升壓劑 ⑥符合 acute lung injury ⑦ 符合 acuterespiratory distress syndrome ⑧符合 sepsis ⑨符合 severe sepsis ⑩符合 septic shock",
+   "q": "一位 56 歲女性，過去病史有糖尿病，此次因發燒 39 度，呼吸喘促（RR > 26/mins），被送至急診，血氧飽和濃度在使用non-rebreathing mask O₂ 15 L/min情況下為 90%，blood gas：pH 7.28，PaO₂ 82 mm Hg，PaCO₂ 65 mm Hg，HCO₃⁻ 為 16 mEq/L，血壓為 80/60mm Hg，身高為 150 cm，體重為 65 kg，CXR 顯示雙側肺葉浸潤，白血球為 16000/mm³，Hb 10.5 gm%，PLT 45000/mm³，Band form 10%，CRP 22.3，BUN 68 mg/dL，Creatinine 1.8 mg/dL，Glucose 220 mg/dL，下列處置何者正確？①立即置放氣管內管並使用呼吸器 ② 先使用非侵襲性陽壓性呼吸器 ③立即補充HCO₃⁻ ④應立即使用升壓劑⑤先給予輸液補充，並同時使用升壓劑 ⑥符合 acute lung injury ⑦ 符合 acute respiratory distress syndrome ⑧符合 sepsis ⑨符合 severe sepsis ⑩符合 septic shock",
    "o": [
     "①③⑥⑧",
     "②③⑦⑨",

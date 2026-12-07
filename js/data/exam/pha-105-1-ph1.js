@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種生理反應，不屬於類鴉片物質停止使用後，所出現的戒斷現象（withdrawalsyndromes）？",
+   "q": "下列那一種生理反應，不屬於類鴉片物質停止使用後，所出現的戒斷現象（withdrawal syndromes）？",
    "o": [
     "流淚（lacrimation）",
     "瞳孔縮小（miosis）",

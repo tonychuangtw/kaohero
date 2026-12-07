@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Dank ＿＿＿ Schengener Abkommen bleibt den Deutschen in vielen europäischen Ländern einePasskontrolle erspart.",
+   "q": "Dank ＿＿＿ Schengener Abkommen bleibt den Deutschen in vielen europäischen Ländern eine Passkontrolle erspart.",
    "o": [
     "der",
     "dem",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Eine Reservierung kann bis sieben Tage vor der Anreise kostenlos ＿＿＿ werden. Danach ist einRücktritt kostenpflichtig.",
+   "q": "Eine Reservierung kann bis sieben Tage vor der Anreise kostenlos ＿＿＿ werden. Danach ist ein Rücktritt kostenpflichtig.",
    "o": [
     "storniert",
     "nummiert",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Karl Marx war ein berühmter deutscher Philosoph. Er sagte: „Die Philosophen haben die Welt nurverschieden interpretiert, es kommt ＿＿＿ an, sie zu verändern.“",
+   "q": "Karl Marx war ein berühmter deutscher Philosoph. Er sagte: „Die Philosophen haben die Welt nur verschieden interpretiert, es kommt ＿＿＿ an, sie zu verändern.“",
    "o": [
     "darauf",
     "davon",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Mein alter Vater ist nie ins Ausland gereist, deswegen konnte er sich auf seiner erstenReise ＿＿＿ Klima nicht anpassen.",
+   "q": "Mein alter Vater ist nie ins Ausland gereist, deswegen konnte er sich auf seiner ersten Reise ＿＿＿ Klima nicht anpassen.",
    "o": [
     "über dem fremde",
     "auf das fremde",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Viele Touristen gingen auf die Straße, um das Fest zu sehen, ＿＿＿ er den ganzen Tag im Hotelblieb.",
+   "q": "Viele Touristen gingen auf die Straße, um das Fest zu sehen, ＿＿＿ er den ganzen Tag im Hotel blieb.",
    "o": [
     "deswegen",
     "ob",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Heutzutage können sich die Menschen nicht vorstellen, ＿＿＿ die Nutzung von Feuer für diemenschliche Zivilisation bedeutete.",
+   "q": "Heutzutage können sich die Menschen nicht vorstellen, ＿＿＿ die Nutzung von Feuer für die menschliche Zivilisation bedeutete.",
    "o": [
     "was",
     "wofür",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Alle taiwanischen Kinder werden früher oder später ihre Wege zum Leben finden, deshalbbrauchen sich die Eltern nicht zu viel ＿＿＿ ihre Zukunft zu sorgen.",
+   "q": "Alle taiwanischen Kinder werden früher oder später ihre Wege zum Leben finden, deshalb brauchen sich die Eltern nicht zu viel ＿＿＿ ihre Zukunft zu sorgen.",
    "o": [
     "an",
     "auf",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Klaus hat einen Platz am Gang bekommen, aber er möchte lieber am Fenster sitzen. Was soll erdem Mitarbeiter am Schalter sagen?",
+   "q": "Klaus hat einen Platz am Gang bekommen, aber er möchte lieber am Fenster sitzen. Was soll er dem Mitarbeiter am Schalter sagen?",
    "o": [
     "Ich möchte gern vegetarisches Essen bestellen.",
     "Ich möchte den Platz wechseln.",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Unser Bereitschaftsdienst ist ausschließlich auf Notfälle beschränkt, ＿＿＿ ein umgehendesTätigwerden der Vertretung erforderlich ist.",
+   "q": "Unser Bereitschaftsdienst ist ausschließlich auf Notfälle beschränkt, ＿＿＿ ein umgehendes Tätigwerden der Vertretung erforderlich ist.",
    "o": [
     "welche",
     "in denen",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Das Gesetz über die Entwicklung der nationalen Sprachen wurde vom Legislativ-Yuan derRepublik China (Taiwan) — also dem Parlament des Landes — in Taipeh ＿＿＿ .",
+   "q": "Das Gesetz über die Entwicklung der nationalen Sprachen wurde vom Legislativ-Yuan der Republik China (Taiwan) — also dem Parlament des Landes — in Taipeh ＿＿＿ .",
    "o": [
     "gegangen",
     "angefertigt",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Es ist jetzt Viertel vor drei nachmittags. Der Zug fährt um halb vier ab. Wie viel Zeit haben wirnoch, wenn wir den Zug nehmen wollen?",
+   "q": "Es ist jetzt Viertel vor drei nachmittags. Der Zug fährt um halb vier ab. Wie viel Zeit haben wir noch, wenn wir den Zug nehmen wollen?",
    "o": [
     "Fünfzehn Minuten.",
     "Dreißig Minuten.",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Der Penghu-Archipel (früher Pescadores genannt) besteht ＿＿＿ 64 Inseln und erstreckt sichinsgesamt immerhin über eine Länge von 60 Kilometern und eine Weite von 22 Kilometern.",
+   "q": "Der Penghu-Archipel (früher Pescadores genannt) besteht ＿＿＿ 64 Inseln und erstreckt sich insgesamt immerhin über eine Länge von 60 Kilometern und eine Weite von 22 Kilometern.",
    "o": [
     "nach",
     "in",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Sie sind ein Kellner. Ihr Gast ist empört, weil ein Haar in der Suppe ist. Was können Sie in derSituation sagen, um ihn zu beruhigen?",
+   "q": "Sie sind ein Kellner. Ihr Gast ist empört, weil ein Haar in der Suppe ist. Was können Sie in der Situation sagen, um ihn zu beruhigen?",
    "o": [
     "Hat Ihnen die Suppe geschmeckt?",
     "Es tut mir furchtbar leid. Soll ich Ihnen eine neue bringen?",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A: Ich bezahle mit der Kreditkarte.B: Ja, gern. Sie müssen auf dem Formular hier noch ＿＿＿ .",
+   "q": "A: Ich bezahle mit der Kreditkarte. B: Ja, gern. Sie müssen auf dem Formular hier noch ＿＿＿ .",
    "o": [
     "malen",
     "bezeichnen",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "A: Herr Meier ist leider nicht im Haus.B: Können Sie ihm ＿＿＿ , dass ich ihn morgen besuchen werde?",
+   "q": "A: Herr Meier ist leider nicht im Haus. B: Können Sie ihm ＿＿＿ , dass ich ihn morgen besuchen werde?",
    "o": [
     "ausrichten",
     "anrichten",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Die Ureinwohner von Taiwan ＿＿＿ einen heftigen Widerstand gegen die japanischeKolonialherrschaft, nachdem sie sehr viel unterdrückt worden waren.",
+   "q": "Die Ureinwohner von Taiwan ＿＿＿ einen heftigen Widerstand gegen die japanische Kolonialherrschaft, nachdem sie sehr viel unterdrückt worden waren.",
    "o": [
     "leisteten",
     "begingen",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Dieser Tourist weiß gar nicht, wie die taiwanische Musik richtig interpretiert werden soll.Wir wundern uns sehr darüber, dass er überhaupt keine ＿＿＿ davon hat.",
+   "q": "Dieser Tourist weiß gar nicht, wie die taiwanische Musik richtig interpretiert werden soll. Wir wundern uns sehr darüber, dass er überhaupt keine ＿＿＿ davon hat.",
    "o": [
     "Sinn",
     "Beschreibung",
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "type": "single",
    "q": "Wie bekam diese kleine Stadt den Namen „Jiufen“?",
    "o": [
-    "Früher bestellte man bei Lieferungen immer „neun Portionen“, denn damals lebten nur neunFamilien dort.",
+    "Früher bestellte man bei Lieferungen immer „neun Portionen“, denn damals lebten nur neun Familien dort.",
     "Weil früher 9 Familien aus Japan kamen.",
     "Weil es früher hier neue Teefelder gab.",
     "Weil früher das abgebaute Gold in 9 Portionen eingeteilt wurde."
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Für Ausländer ohne Anschluss an eine einheimische Familie ist ein Besuch in Taiwan während deschinesischen Neujahrs nicht empfehlenswert. Welcher Grund dafür trifft nicht zu?",
+   "q": "Für Ausländer ohne Anschluss an eine einheimische Familie ist ein Besuch in Taiwan während des chinesischen Neujahrs nicht empfehlenswert. Welcher Grund dafür trifft nicht zu?",
    "o": [
     "Weil zu der Zeit überall voll ist.",
     "Weil viele Geschäfte zu der Zeit nicht geöffnet sind.",

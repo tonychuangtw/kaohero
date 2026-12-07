@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b014'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列關於功能性所得分配（functional distribution of income）與規模性所得分配（size distributionof income）之敘述，何者正確？",
+   "q": "下列關於功能性所得分配（functional distribution of income）與規模性所得分配（size distribution of income）之敘述，何者正確？",
    "o": [
     "規模性所得分配指的是以生產上的角色來分類租稅",
     "功能性所得分配指的是租稅如何影響總所得在人們之間的分配",

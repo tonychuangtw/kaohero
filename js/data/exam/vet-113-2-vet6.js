@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "臺灣在2015年爆發禽流感流行，經過研究調查與禽場密度過高有關，勝算比（odds ratio）可達8，此值若可對等於相對危險性（relative risk），造成禽流感病毒感染禽場的可歸因百分比（attributableproportion, ％）為下列何者？",
+   "q": "臺灣在2015年爆發禽流感流行，經過研究調查與禽場密度過高有關，勝算比（odds ratio）可達8，此值若可對等於相對危險性（relative risk），造成禽流感病毒感染禽場的可歸因百分比（attributable proportion, ％）為下列何者？",
    "o": [
     "7",
     "87.5",
@@ -771,7 +771,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何種人畜共通傳染病主要為直接傳播型（orthozoonoses）？①裂谷熱（Rift Valley fever） ②伊波拉病毒出血熱（Ebola virus hemorrhagic fever） ③淋巴球性脈絡叢腦膜炎（lymphocyticchoriomeningitis） ④黃熱病（yellow fever） ⑤疱疹B病毒感染（herpesvirus B virus infection）",
+   "q": "下列何種人畜共通傳染病主要為直接傳播型（orthozoonoses）？①裂谷熱（Rift Valley fever） ②伊波拉病毒出血熱（Ebola virus hemorrhagic fever） ③淋巴球性脈絡叢腦膜炎（lymphocytic choriomeningitis） ④黃熱病（yellow fever） ⑤疱疹B病毒感染（herpesvirus B virus infection）",
    "o": [
     "①②③",
     "②④⑤",
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet6'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物中，何者屬於含氯或鹵素類消毒水，接觸有機物質後形成的消毒副產物會影響健康？①總三鹵甲烷（total trihalomethanes） ②亞硝酸鹽氮（nitrite-nitrogen） ③二溴乙酸（dibromoaceticacid） ④亞氯酸鹽（chlorite）",
+   "q": "下列化合物中，何者屬於含氯或鹵素類消毒水，接觸有機物質後形成的消毒副產物會影響健康？①總三鹵甲烷（total trihalomethanes） ②亞硝酸鹽氮（nitrite-nitrogen） ③二溴乙酸（dibromoacetic acid） ④亞氯酸鹽（chlorite）",
    "o": [
     "①②",
     "②④",

@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph5'] = {
    "q": "有關血液幹細胞移植（hematopoietic stem cell transplantation, HSCT）之敘述，下列何者正確？",
    "o": [
     "HSCT可分為自體與異體幹細胞移植，非血液惡性疾病患者須選用自體幹細胞移植",
-    "HSCT主要目標為消滅腫瘤細胞，頑固型血癌病人應接受骨髓淨除式植前調適治療（myeloablativeconditioning therapy）",
+    "HSCT主要目標為消滅腫瘤細胞，頑固型血癌病人應接受骨髓淨除式植前調適治療（myeloablative conditioning therapy）",
     "無論自體或異體幹細胞移植，移植後皆應接受immunosuppressants治療6個月，以預防排斥反應",
     "幹細胞來源包括骨髓、周邊血液及臍帶血"
    ],
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列預防器官排斥之藥品組合，何者最不適當？[註：AZA: azathioprine; CSA: cyclosporine; MMF:mycophenolate mofetil ; SRL: sirolimus; TAC: tacrolimus ]",
+   "q": "下列預防器官排斥之藥品組合，何者最不適當？[註：AZA: azathioprine; CSA: cyclosporine; MMF: mycophenolate mofetil ; SRL: sirolimus; TAC: tacrolimus ]",
    "o": [
     "CSA＋AZA＋prednisolone",
     "CSA＋TAC＋MMF",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Through dark and filthy water, the last ＿＿＿ remnant of Hurricane Ike, search-and-rescue teams continuedcombing Galveston Island and other coastal communities hit hardest by an overwhelming storm surge.",
+   "q": "Through dark and filthy water, the last ＿＿＿ remnant of Hurricane Ike, search-and-rescue teams continued combing Galveston Island and other coastal communities hit hardest by an overwhelming storm surge.",
    "o": [
     "tactile",
     "eligible",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "UCLA’s Alcohol Research Center issued a statement reaffirming their commitment to ＿＿＿ as the only viabletreatment for alcoholism. They explained that the alternative moderation strategy, such as Controlled Drinking,has a long history of failure.",
+   "q": "UCLA’s Alcohol Research Center issued a statement reaffirming their commitment to ＿＿＿ as the only viable treatment for alcoholism. They explained that the alternative moderation strategy, such as Controlled Drinking, has a long history of failure.",
    "o": [
     "abstinence",
     "prominence",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Ryun, saying he was fouled, was stunned when officials refused to ＿＿＿ him. But he said a newfound religiousfaith helped him accept the ruling.",
+   "q": "Ryun, saying he was fouled, was stunned when officials refused to ＿＿＿ him. But he said a newfound religious faith helped him accept the ruling.",
    "o": [
     "annotate",
     "delegate",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "New guidelines ＿＿＿ by China’s top media regulator have prohibited TV shows that promote “Westernlifestyles,” adding to a long list of banned items.",
+   "q": "New guidelines ＿＿＿ by China’s top media regulator have prohibited TV shows that promote “Western lifestyles,” adding to a long list of banned items.",
    "o": [
     "declined",
     "excluded",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Justine was totally in love with Michael even though she had never met him. She went to his NBA games justhoping to catch a ＿＿＿ of him on the court.",
+   "q": "Justine was totally in love with Michael even though she had never met him. She went to his NBA games just hoping to catch a ＿＿＿ of him on the court.",
    "o": [
     "sketch",
     "glimpse",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Wheel ＿＿＿ can help your tires perform properly and keep your vehicle from pulling in one direction on theroad.",
+   "q": "Wheel ＿＿＿ can help your tires perform properly and keep your vehicle from pulling in one direction on the road.",
    "o": [
     "alignment",
     "enlightenment",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "It is highly suggested that a company should ＿＿＿ positive attitudes, build good working relationshipsand promote healthy lifestyles.",
+   "q": "It is highly suggested that a company should ＿＿＿ positive attitudes, build good working relationships and promote healthy lifestyles.",
    "o": [
     "encourage",
     "involve",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "One difference among the world’s seas and oceans is that the ＿＿＿ of water varies in different climatezones.",
+   "q": "One difference among the world’s seas and oceans is that the ＿＿＿ of water varies in different climate zones.",
    "o": [
     "creation",
     "humidity",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Today, more grandparents are involved in their grandchildren’s ＿＿＿ , from fixing breakfast to picking up kidsat school.",
+   "q": "Today, more grandparents are involved in their grandchildren’s ＿＿＿ , from fixing breakfast to picking up kids at school.",
    "o": [
     "uprising",
     "upbringing",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "The contents of the textbook we use in the computer science are so ＿＿＿ that I feel sleepy every time I finishreading a chapter.",
+   "q": "The contents of the textbook we use in the computer science are so ＿＿＿ that I feel sleepy every time I finish reading a chapter.",
    "o": [
     "tribal",
     "toxic",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Chinese bronze ware and jade implements were products of ＿＿＿ -intensive beauty. One single product mightneed a hundred artists to complete.",
+   "q": "Chinese bronze ware and jade implements were products of ＿＿＿ -intensive beauty. One single product might need a hundred artists to complete.",
    "o": [
     "capital",
     "labor",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "The traditional airline marketplace has been ＿＿＿ dramatically by e-commerce because an increasing numberof travelers have switched to using internet-based services to manage their travel life cycles.",
+   "q": "The traditional airline marketplace has been ＿＿＿ dramatically by e-commerce because an increasing number of travelers have switched to using internet-based services to manage their travel life cycles.",
    "o": [
     "established",
     "maintained",
@@ -436,10 +436,10 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "type": "single",
    "q": "The rise of microblogs has given prominent commentators a powerful and potentially lucrative platform.",
    "o": [
-    "Famous commentators regard microblogs an insignificant place for them to make sharp social criticism andextend social media reach.",
-    "Microblogs provide leading commentators with a platform where they can express powerful opinions and,possibly, make big money.",
+    "Famous commentators regard microblogs an insignificant place for them to make sharp social criticism and extend social media reach.",
+    "Microblogs provide leading commentators with a platform where they can express powerful opinions and, possibly, make big money.",
     "It is due to the rise of microblogs that some commentators get an opportunity to perform on stage.",
-    "The development of microblogs causes outstanding commentators to realize the significant roles they play onthe platform."
+    "The development of microblogs causes outstanding commentators to realize the significant roles they play on the platform."
    ],
    "a": 1,
    "exp": "✅ (B) 原句意為微網誌興起提供知名評論家強大且可能獲利豐厚的平台；B 以 leading 對應 prominent、express powerful opinions 對應 powerful、make big money 對應 potentially lucrative，意思最接近。\n❌ (A) 說評論家認為微網誌「不重要」，與原句「強大的平台」相反。\n❌ (C) 「上台表演」並非原句意思，platform 在此指發聲平台。\n❌ (D) 說評論家「意識到自己的角色」，原句未提及，也漏掉 lucrative 的獲利意涵。\n📚 出處：英文句意理解—同義改寫（prominent 著名的、lucrative 獲利豐厚的）"

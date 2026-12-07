@@ -600,7 +600,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "高壓氧能治療壞死性軟組織感染（necrotizing soft-tissue infection）之機制為何？①增強體液性免疫力（humoral immunity） ②增加細胞內和細胞外氧自由基（oxygen freeradicals）濃度 ③增強白血球吞噬力 ④抑制體液性免疫力 ⑤抑制細胞性免疫力",
+   "q": "高壓氧能治療壞死性軟組織感染（necrotizing soft-tissue infection）之機制為何？①增強體液性免疫力（humoral immunity） ②增加細胞內和細胞外氧自由基（oxygen free radicals）濃度 ③增強白血球吞噬力 ④抑制體液性免疫力 ⑤抑制細胞性免疫力",
    "o": [
     "僅①③",
     "僅③④",
@@ -614,7 +614,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是高壓氧治療的相對禁忌症（relative contraindication）？①old CVA ②history ofseizure disorder ③active peptic ulcer without bleeding ④inner ear infection⑤hypertension ⑥diabetes mellitus type 2",
+   "q": "下列那些是高壓氧治療的相對禁忌症（relative contraindication）？①old CVA ②history of seizure disorder ③active peptic ulcer without bleeding ④inner ear infection⑤hypertension ⑥diabetes mellitus type 2",
    "o": [
     "僅①②③",
     "僅④⑤⑥",
@@ -656,7 +656,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "使用 unheated pneumatic jet nebulizer，在運作過程中其水溫會降至比室溫還低，造成此現象之原理為何？①消耗 latent heat ②Graham's law ③Bernoulli principle ④evaporativecooling",
+   "q": "使用 unheated pneumatic jet nebulizer，在運作過程中其水溫會降至比室溫還低，造成此現象之原理為何？①消耗 latent heat ②Graham's law ③Bernoulli principle ④evaporative cooling",
    "o": [
     "僅①④",
     "僅②④",
@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "病患拔除氣管內管後，上呼吸道出現〝hoarseness〞聲音，如欲給予 bland aerosoltherapy，下列何者非適合的溶液？",
+   "q": "病患拔除氣管內管後，上呼吸道出現〝hoarseness〞聲音，如欲給予 bland aerosol therapy，下列何者非適合的溶液？",
    "o": [
     "sterile water",
     "isotonic saline",
@@ -842,7 +842,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "o": [
     "吸入的氣體至少須含30 mg/L的水蒸氣",
     "要能提供與病患溝通的方式，並降低可能的感染",
-    "可用胸腹聽診、CO₂分析儀、比色法、燈棒（light wand）或光纖喉頭鏡（fiberopticlaryngoscope）來評估其位置",
+    "可用胸腹聽診、CO₂分析儀、比色法、燈棒（light wand）或光纖喉頭鏡（fiberoptic laryngoscope）來評估其位置",
     "氣囊的壓力保持在20-25 cm H₂O"
    ],
    "a": 3
@@ -1050,7 +1050,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
     "American Standard Safety System 及 Pin-Index Safety System",
     "Pin-Index Safety System 及 Diameter-Index Safety System",
     "Diameter-Index Safety System 及 Quick Connect Systems",
-    "American Standard Safety System， Pin-Index Safety System 及 Diameter-Index SafetySystem"
+    "American Standard Safety System， Pin-Index Safety System 及 Diameter-Index Safety System"
    ],
    "a": 2,
    "exp": "✅ (C) 中央氣體管路的低壓端常見兩種防錯接設計：DISS 靠專屬接合尺寸與螺紋區分氣體，快速接頭靠氣體專用插頭外形區分。\n❌ (A) 此組合列的是鋼瓶端規格，未列病房牆端常用接頭。\n❌ (B) PISS 是小型高壓鋼瓶的栓柱定位系統，且此項漏了快速接頭。\n❌ (D) 雖有 DISS，卻混入鋼瓶接頭並漏掉快速接頭。\n📚 出處：醫療氣體供應／中央管路低壓接頭與鋼瓶安全接頭"
@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "於綠島外海進行深海潛水工作之某人於完工登上工作船後，發生呼吸困難症狀，身體理學檢查發現：30 歲男性，體格健壯，意識模糊，口腔黏膜有發紺現象，血壓降至 86/60 mmHg，兩側肺野呼吸音正常、兩側胸廓起伏相當。最可能之診斷為：",
+   "q": "於綠島外海進行深海潛水工作之某人於完工登上工作船後，發生呼吸困難症狀，身體理學檢查發現：30 歲男性，體格健壯，意識模糊，口腔黏膜有發紺現象，血壓降至 86/60 mm Hg，兩側肺野呼吸音正常、兩側胸廓起伏相當。最可能之診斷為：",
    "o": [
     "急性心肌梗塞（acute myocardial infarction）",
     "氣胸（pneumothorax）",

@@ -916,7 +916,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "某十歲之裘馨氏肌肉失養症（Duchenne muscular dystrophy）的兒童，若其腰椎前突（lumbarlordosis）角度逐漸增加，最主要是因為下列何處肌肉無力？",
+   "q": "某十歲之裘馨氏肌肉失養症（Duchenne muscular dystrophy）的兒童，若其腰椎前突（lumbar lordosis）角度逐漸增加，最主要是因為下列何處肌肉無力？",
    "o": [
     "腓腸肌（gastrocnemius）",
     "股四頭肌（quadriceps）",

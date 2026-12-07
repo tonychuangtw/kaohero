@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['psy-106-2-psya002'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "依據 A. Harvey 等人（2004）的看法，實徵研究顯示之推理歷程，下列何者被視為是明確的跨診斷歷程？①解釋性偏誤（interpretational bias） ＿＿＿ ②驗證性偏誤（confirmation bias） ③期望性推理（expectancyreasoning） ④歸因性推理（attributional reasoning）",
+   "q": "依據 A. Harvey 等人（2004）的看法，實徵研究顯示之推理歷程，下列何者被視為是明確的跨診斷歷程？①解釋性偏誤（interpretational bias） ＿＿＿ ②驗證性偏誤（confirmation bias） ③期望性推理（expectancy reasoning） ④歸因性推理（attributional reasoning）",
    "o": [
     "①②",
     "①③",

@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "在一個連通加權無向圖（Connected weighted undirected graph）中，關於最小生成樹（minimum spanningtree）的敘述何者錯誤？",
+   "q": "在一個連通加權無向圖（Connected weighted undirected graph）中，關於最小生成樹（minimum spanning tree）的敘述何者錯誤？",
    "o": [
     "最小生成樹是連通圖中權值最小的生成樹",
     "如果圖的每一條邊的權值都互不相同，那麼最小生成樹將只有一個",
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
    "q": "根據 TCP/IP 的通訊協定（protocol suite），下列敘述何者錯誤？",
    "o": [
     "TCP 有作流量控制（flow control），UDP 則無",
-    "對於區域網路，如果通訊頻道是多人共用的（shared），那麼就需要有媒介存取控制（medium accesscontrol）的機制，以提升封包傳送的效率",
+    "對於區域網路，如果通訊頻道是多人共用的（shared），那麼就需要有媒介存取控制（medium access control）的機制，以提升封包傳送的效率",
     "流量控制（flow control）與壅塞控制（congestion control）都是希望來源端（source）可以送慢一點，所以是解決一樣的議題",
     "一般來說，IP 層的服務，採取的策略是盡力服務（best-effort），而不保證一定送達"
    ],

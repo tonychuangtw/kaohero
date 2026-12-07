@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "L’orario di imbarco subirà variazioni a causa di condizioni meteorologiche avverse.Ci scusiamo per il disagio e il ritardo. Il nuovo orario di partenza è previsto _______13:00.",
+   "q": "L’orario di imbarco subirà variazioni a causa di condizioni meteorologiche avverse. Ci scusiamo per il disagio e il ritardo. Il nuovo orario di partenza è previsto _______13:00.",
    "o": [
     "alle",
     "all’",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Mi dispiace, signora! Il suo bagaglio a mano supera ______ almeno 4 chili il limiteconsentito. Deve pagare l’eccedenza di peso.",
+   "q": "Mi dispiace, signora! Il suo bagaglio a mano supera ______ almeno 4 chili il limite consentito. Deve pagare l’eccedenza di peso.",
    "o": [
     "di",
     "su",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "A: Per favore riempia questo modulo con chiarezza. Ha qualcosa di prezioso dadichiarare? B: Nulla. Ho solo un braccialetto d’oro, bisogna dichiararlo? A: Ogni cosapreziosa va dichiarata. E poi il suo passaporto è scaduto e manca il certificato divaccinazione.Dove si trova questo dialogo?",
+   "q": "A: Per favore riempia questo modulo con chiarezza. Ha qualcosa di prezioso da dichiarare? B: Nulla. Ho solo un braccialetto d’oro, bisogna dichiararlo? A: Ogni cosa preziosa va dichiarata. E poi il suo passaporto è scaduto e manca il certificato di vaccinazione.Dove si trova questo dialogo?",
    "o": [
     "Alla dogana",
     "Alla metropolitana",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "A: Vorrei sapere quali articoli sono ______ dall’imposta doganale? B: Vestiti,biancheria e altri effetti personali.",
+   "q": "A: Vorrei sapere quali articoli sono ______ dall’imposta doganale? B: Vestiti, biancheria e altri effetti personali.",
    "o": [
     "inclusi",
     "esenti",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Lei deve arrivare in aeroporto _________ di un’ora e mezza sull’orario di partenzadel volo.",
+   "q": "Lei deve arrivare in aeroporto _________ di un’ora e mezza sull’orario di partenza del volo.",
    "o": [
     "in anticipazione",
     "in abbondanza",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "A: Ha una buona camera matrimoniale? B: Sissignora, ne abbiamo ancora didisponibili, nonostante vi sia in questi giorni una grande affluenza di forestieri.La signora vuole una camera per quante persone?",
+   "q": "A: Ha una buona camera matrimoniale? B: Sissignora, ne abbiamo ancora di disponibili, nonostante vi sia in questi giorni una grande affluenza di forestieri. La signora vuole una camera per quante persone?",
    "o": [
     "una",
     "due",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A: Quante sterline desidera cambiare? B: Duecentocinquanta. A: Posso darle, per ognisterlina, un euro e dodici centesimi.Dove si svolge questo dialogo?",
+   "q": "A: Quante sterline desidera cambiare? B: Duecentocinquanta. A: Posso darle, per ogni sterlina, un euro e dodici centesimi. Dove si svolge questo dialogo?",
    "o": [
     "Presso un ufficio di cambio",
     "All’ufficio postale",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Abbiamo appena fatto il check-in e abbiamo visto la camera. Potremmo______unastanza più luminosa, possibilmente lontana dagli ascensori?",
+   "q": "Abbiamo appena fatto il check-in e abbiamo visto la camera. Potremmo______una stanza più luminosa, possibilmente lontana dagli ascensori?",
    "o": [
     "abitare",
     "avere",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Esistono precise ________ su cosa è possibile inserire nel bagaglio a mano in cabina.A partire dai liquidi ad altri insospettabili oggetti di uso quotidiano.",
+   "q": "Esistono precise ________ su cosa è possibile inserire nel bagaglio a mano in cabina. A partire dai liquidi ad altri insospettabili oggetti di uso quotidiano.",
    "o": [
     "restrizioni",
     "riproduzioni",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Se il bagaglio a mano è troppo grande o troppo pesante, potrebbe venir trasportato instiva, dietro pagamento di ______ al momento del check-in in aeroporto.",
+   "q": "Se il bagaglio a mano è troppo grande o troppo pesante, potrebbe venir trasportato in stiva, dietro pagamento di ______ al momento del check-in in aeroporto.",
    "o": [
     "un tasso",
     "un supplemento",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "A: Per favore, mi dia tutte le medicine segnate in questa ricetta ad eccezionedell’ultima, perché il medico mi ha detto che per il momento non è necessaria. B: Cheetà ha l’ammalato? A: Tredici anni. Ma perché mi fa questa domanda? B: Perché cisono delle medicine per adulti.Dove si trova questo dialogo?",
+   "q": "A: Per favore, mi dia tutte le medicine segnate in questa ricetta ad eccezione dell’ultima, perché il medico mi ha detto che per il momento non è necessaria. B: Che età ha l’ammalato? A: Tredici anni. Ma perché mi fa questa domanda? B: Perché ci sono delle medicine per adulti. Dove si trova questo dialogo?",
    "o": [
     "In farmacia.",
     "Al ristorante.",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Passeggiare per le strade di ______ borghi o per le vie più nascoste della città è comesfogliare un libro d’arte contemporanea.",
+   "q": "Passeggiare per le strade di ______ borghi o per le vie più nascoste della città è come sfogliare un libro d’arte contemporanea.",
    "o": [
     "passati",
     "primitivi",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "L’arte di strada è quella che maggiormente ha un ______ diretto sia con i cittadiniche con i turisti.",
+   "q": "L’arte di strada è quella che maggiormente ha un ______ diretto sia con i cittadini che con i turisti.",
    "o": [
     "incontro",
     "tocco",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Per tutelare e ______ il patrimonio artistico giunto fino a noi servono moltifinanziamenti pubblici e privati.",
+   "q": "Per tutelare e ______ il patrimonio artistico giunto fino a noi servono molti finanziamenti pubblici e privati.",
    "o": [
     "restaurare",
     "riparare",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Solo procedendo a ______ serrato sarai in grado di completare l’itinerario prima disera.",
+   "q": "Solo procedendo a ______ serrato sarai in grado di completare l’itinerario prima di sera.",
    "o": [
     "ritmo",
     "tempo",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Ci sono varie attività tra cui scegliere in base agli interessi e alle capacità ______ deituristi.",
+   "q": "Ci sono varie attività tra cui scegliere in base agli interessi e alle capacità ______ dei turisti.",
    "o": [
     "materiali",
     "fisiche",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Per un turista l’ ______ principale di questa città consiste nel suo avere un aspettostorico e dinamico al tempo stesso.",
+   "q": "Per un turista l’ ______ principale di questa città consiste nel suo avere un aspetto storico e dinamico al tempo stesso.",
    "o": [
     "ammirazione",
     "ambiguità",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Tra le attività proposte c’è un percorso per buongustai che ______ tra ristorantinitradizionali e cibo da strada di un certo livello.",
+   "q": "Tra le attività proposte c’è un percorso per buongustai che ______ tra ristorantini tradizionali e cibo da strada di un certo livello.",
    "o": [
     "si organizza",
     "si sviluppa",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Prima del Capodanno cinese bisogna andare al tempio e munirsi di ______ eportafortuna vari.",
+   "q": "Prima del Capodanno cinese bisogna andare al tempio e munirsi di ______ e portafortuna vari.",
    "o": [
     "memorabilia",
     "fatture",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Dopo quattro ore sulla montagna siamo scesi ______ per seguire il corso di untorrente.",
+   "q": "Dopo quattro ore sulla montagna siamo scesi ______ per seguire il corso di un torrente.",
    "o": [
     "in collina",
     "sul prato",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Erano già le tre del pomeriggio quando ______ la bottega alimentare del paese edovviamente era chiusa.",
+   "q": "Erano già le tre del pomeriggio quando ______ la bottega alimentare del paese ed ovviamente era chiusa.",
    "o": [
     "abbiamo raggiunto",
     "siamo scesi",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Spesso gli chef stellati propongono piatti elaborati e con nomi strani per ______ suquei clienti che danno importanza più all’apparenza di un piatto che al suo sapore.",
+   "q": "Spesso gli chef stellati propongono piatti elaborati e con nomi strani per ______ su quei clienti che danno importanza più all’apparenza di un piatto che al suo sapore.",
    "o": [
     "fare effetto",
     "far colpo",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Te l’ho già spiegato tre volte, mi piacerebbe sapere come ______ tu a non aver ancoracapito che la situazione è grave.",
+   "q": "Te l’ho già spiegato tre volte, mi piacerebbe sapere come ______ tu a non aver ancora capito che la situazione è grave.",
    "o": [
     "faccia",
     "facesti",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Era già primo pomeriggio e non avevo ancora mangiato niente. Vidi il cuoco di unatrattoria che si stava riposando fumandosi una sigaretta con tutta tranquillità fuori dallocale. Gli chiesi se si poteva mettere qualcosa sotto i denti. Mi ______ che non c’eranessun problema.",
+   "q": "Era già primo pomeriggio e non avevo ancora mangiato niente. Vidi il cuoco di una trattoria che si stava riposando fumandosi una sigaretta con tutta tranquillità fuori dal locale. Gli chiesi se si poteva mettere qualcosa sotto i denti. Mi ______ che non c’era nessun problema.",
    "o": [
     "ha risposto",
     "aveva risposto",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Sei tornato solo ieri, non credo che i tuoi genitori ______ bene la notizia della tuaprossima partenza.",
+   "q": "Sei tornato solo ieri, non credo che i tuoi genitori ______ bene la notizia della tua prossima partenza.",
    "o": [
     "prenderanno",
     "prendono",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Non si ______ perdere mai quell’immediatezza che caratterizza il comportamento deibambini.",
+   "q": "Non si ______ perdere mai quell’immediatezza che caratterizza il comportamento dei bambini.",
    "o": [
     "dovrebbe",
     "permetterebbe di",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Pronto, è il ______? Per favore, vorrei parlare al telefono con l’ufficio di Taiwan, midia lo zero-zero-otto-otto-sei.",
+   "q": "Pronto, è il ______? Per favore, vorrei parlare al telefono con l’ufficio di Taiwan, mi dia lo zero-zero-otto-otto-sei.",
    "o": [
     "centro",
     "centralino",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "A Taiwan si può anche assaggiare la cucina fiorentina. Al ristorante Solo Pasta trovipiatti della cucina fiorentina tradizionale. Nel centro di Taipei, in Via Zhung San 27.Siamo aperti dal martedì alla domenica, a pranzo e a cena.",
+   "q": "A Taiwan si può anche assaggiare la cucina fiorentina. Al ristorante Solo Pasta trovi piatti della cucina fiorentina tradizionale. Nel centro di Taipei, in Via Zhung San 27. Siamo aperti dal martedì alla domenica, a pranzo e a cena.",
    "o": [
     "Il ristorante Solo Pasta offre cucina italiana.",
     "Il ristorante è in campagna.",
@@ -859,12 +859,12 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "La libreria Chengpin ti invita al cinema. Da lunedì prossimo per una settimana perogni Dvd o Blu-ray che acquisti ricevi in omaggio un biglietto di ingresso al cinema.",
+   "q": "La libreria Chengpin ti invita al cinema. Da lunedì prossimo per una settimana per ogni Dvd o Blu-ray che acquisti ricevi in omaggio un biglietto di ingresso al cinema.",
    "o": [
-    "È il messaggio di un amico che ti invita ad andare con lui prima in libreria, poi alcinema.",
-    "È l’avviso sulla bacheca di una scuola che programma attività in libreria e alcinema.",
-    "È il manifesto di un’associazione culturale che promuove letture di libri e visionedi film.",
-    "È la pubblicità di una libreria che regala biglietti per il cinema se si acquistanodeterminati prodotti."
+    "È il messaggio di un amico che ti invita ad andare con lui prima in libreria, poi al cinema.",
+    "È l’avviso sulla bacheca di una scuola che programma attività in libreria e al cinema.",
+    "È il manifesto di un’associazione culturale che promuove letture di libri e visione di film.",
+    "È la pubblicità di una libreria che regala biglietti per il cinema se si acquistano determinati prodotti."
    ],
    "a": 3,
    "exp": "✅ (D) 內容說明在誠品書店（libreria Chengpin）購買 DVD 或藍光光碟等特定商品，即可獲贈一張電影院門票（ricevi in omaggio un biglietto），與選項 D 完全相符。\n❌ (A) 這是書店發布的商業促銷廣告，非朋友發來的私人聚會邀約。\n❌ (B) 這是書店的行銷活動，非學校公佈欄上的校園活動通知。\n❌ (C) 這是書店的買贈促銷廣告，非文化協會推廣閱讀與觀影的海報。\n📚 出處：義大利語情境閱讀：商業促銷廣告文意理解"
@@ -873,10 +873,10 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Settimana di benvenuto per gli studenti stranieri che da lunedì prossimo potrannovisitare le strutture e conoscere i servizi dell’università.",
+   "q": "Settimana di benvenuto per gli studenti stranieri che da lunedì prossimo potranno visitare le strutture e conoscere i servizi dell’università.",
    "o": [
     "È l’avviso di un’iniziativa dell’università.",
-    "È la risposta della segretaria a uno studente che chiede come ottenere la borsa distudio per l’estero.",
+    "È la risposta della segretaria a uno studente che chiede come ottenere la borsa di studio per l’estero.",
     "È il programma di scambio tra studenti di due università.",
     "È l’avviso di riapertura del dormitorio per gli studenti stranieri."
    ],
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Hotel famoso offre tirocinio per n. 1 addetto alla reception per un totale di mesi sei. Icandidati devono avere tra i venti e i trent’anni.",
+   "q": "Hotel famoso offre tirocinio per n. 1 addetto alla reception per un totale di mesi sei. I candidati devono avere tra i venti e i trent’anni.",
    "o": [
     "Un tuo amico ti dice che l’albergo dove lavora cerca personale.",
     "L’addetta al centro per l’impiego ti parla di un lavoro interessante.",
@@ -915,12 +915,12 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Questa maglia l’ho comprata ieri mattina, ricorda? Appena tornata a casa mi sonoaccorta di un piccolo buco all’altezza del gomito. La posso cambiare? Altrimentivorrei i miei soldi indietro.",
+   "q": "Questa maglia l’ho comprata ieri mattina, ricorda? Appena tornata a casa mi sono accorta di un piccolo buco all’altezza del gomito. La posso cambiare? Altrimenti vorrei i miei soldi indietro.",
    "o": [
-    "In un negozio una signora chiede il cambio di un capo d’abbigliamento che haacquistato.",
+    "In un negozio una signora chiede il cambio di un capo d’abbigliamento che ha acquistato.",
     "Una signora legge l’annuncio di un sarto che ripara abiti danneggiati.",
-    "In un negozio una signora si accorge che il capo d’abbigliamento che vuolecomprare ha un piccolo difetto e chiede uno sconto.",
-    "Una signora, parlando con un’amica, si lamenta perché la lavanderia ha rovinatola maglia comprata poco prima."
+    "In un negozio una signora si accorge che il capo d’abbigliamento che vuole comprare ha un piccolo difetto e chiede uno sconto.",
+    "Una signora, parlando con un’amica, si lamenta perché la lavanderia ha rovinato la maglia comprata poco prima."
    ],
    "a": 0,
    "exp": "✅ (A) 說話者拿著昨天購買的毛衣回店，指出手肘處有破洞，詢問是否能更換（La posso cambiare?）或退款，情境完全符合顧客在服飾店要求退換貨。\n❌ (B) 這是顧客與店員的交涉對話，非閱讀裁縫師修補衣服的廣告。\n❌ (C) 衣服是「昨天已買回家」才發現瑕疵，並非在店內「正想購買」時發現而要求打折。\n❌ (D) 對話是要求店家退換貨，並非與朋友抱怨洗衣店洗壞衣服。\n📚 出處：義大利語情境對話：商店退換貨（cambio merce）溝通"
@@ -929,12 +929,12 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Ma dico, non mi ha visto? C’ero prima io! È mezz’ora che sto qui in fila per spedirequesto pacco.",
+   "q": "Ma dico, non mi ha visto? C’ero prima io! È mezz’ora che sto qui in fila per spedire questo pacco.",
    "o": [
     "Un impiegato dell’ufficio postale rimprovera i clienti che non rispettano la fila.",
-    "Un signore rimprovera l’impiegato dell’ufficio postale per la lunga fila che hadovuto fare.",
+    "Un signore rimprovera l’impiegato dell’ufficio postale per la lunga fila che ha dovuto fare.",
     "Un signore rimprovera una persona che non ha rispettato la fila all’ufficio postale.",
-    "Un impiegato dell’ufficio postale si lamenta con un collega per la lunga fila al suosportello."
+    "Un impiegato dell’ufficio postale si lamenta con un collega per la lunga fila al suo sportello."
    ],
    "a": 2,
    "exp": "✅ (C) 說話者手拿包裹在郵局排隊寄件，斥責插隊者「你沒看到我嗎？是我先來的！」（C’ero prima io!），是顧客在郵局責備未遵守排隊秩序插隊的人。\n❌ (A) 說話者自己正在排隊寄包裹（sto qui in fila per spedire），是排隊的顧客而非郵局行員。\n❌ (B) 斥責對象是插隊者（沒看到我？我先來的），而非責備郵局員工辦事效率慢。\n❌ (D) 這是顧客維護排隊順序的抗議，非郵局員工向同事抱怨隊伍太長。\n📚 出處：義大利語日常生活情境：排隊爭執與禮儀用語（fare la fila）"
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Per favore questa banconota potrebbe cambiarmela in monete? Dovrei prenderel’autobus.",
+   "q": "Per favore questa banconota potrebbe cambiarmela in monete? Dovrei prendere l’autobus.",
    "o": [
     "In una banca chiedi all’impiegato di cambiare della valuta estera.",
     "Al ristorante chiedi a un tuo amico di prestarti dei soldi.",
@@ -957,11 +957,11 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Se davvero vuoi un consiglio, di questi tempi è meglio non rifiutarlo questo posto.Poi, appena trovi un lavoro migliore, ti licenzi.",
+   "q": "Se davvero vuoi un consiglio, di questi tempi è meglio non rifiutarlo questo posto. Poi, appena trovi un lavoro migliore, ti licenzi.",
    "o": [
-    "Comunichi al capo dell’azienda presso cui lavori che hai trovato un posto miglioree che hai intenzione di licenziarti.",
-    "Dici alla tua amica di accettare un posto che le è stato offerto, anche se non èproprio il lavoro dei suoi sogni.",
-    "Dici alla tua amica che hai deciso di accettare, anche se solo temporaneamente,un’offerta di lavoro.",
+    "Comunichi al capo dell’azienda presso cui lavori che hai trovato un posto migliore e che hai intenzione di licenziarti.",
+    "Dici alla tua amica di accettare un posto che le è stato offerto, anche se non è proprio il lavoro dei suoi sogni.",
+    "Dici alla tua amica che hai deciso di accettare, anche se solo temporaneamente, un’offerta di lavoro.",
     "Consigli a un nuovo collega di licenziarsi perché il lavoro non è adatto a lui."
    ],
    "a": 1,
@@ -971,10 +971,10 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Sono bloccato a causa del traffico e non posso arrivare in tempo per l’appuntamento.Spero che il direttore possa rinviare la riunione a un altro orario.",
+   "q": "Sono bloccato a causa del traffico e non posso arrivare in tempo per l’appuntamento. Spero che il direttore possa rinviare la riunione a un altro orario.",
    "o": [
-    "Comunichi ai tuoi colleghi la decisione del direttore di spostare l’orario dellariunione.",
-    "Nel corso di una riunione ti lamenti con i colleghi per il traffico che hai trovato perstrada.",
+    "Comunichi ai tuoi colleghi la decisione del direttore di spostare l’orario della riunione.",
+    "Nel corso di una riunione ti lamenti con i colleghi per il traffico che hai trovato per strada.",
     "Ti scusi con un amico per esserti presentato in ritardo a un appuntamento.",
     "Comunichi ai tuoi colleghi che arriverai in ritardo alla riunione."
    ],
@@ -985,11 +985,11 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Ieri, all’arrivo, mi avete fatto aspettare più di mezz’ora prima di darmi le chiavi, così ho fatto tardi a un appuntamento importante. Adesso, visto che non avete nessunaintenzione di scusarvi per l’accaduto, pretendo almeno uno sconto!",
+   "q": "Ieri, all’arrivo, mi avete fatto aspettare più di mezz’ora prima di darmi le chiavi, così ho fatto tardi a un appuntamento importante. Adesso, visto che non avete nessuna intenzione di scusarvi per l’accaduto, pretendo almeno uno sconto!",
    "o": [
     "A casa un ragazzo si scusa con i genitori per aver perso le chiavi la sera prima.",
     "Uno studente dice al padrone di casa che le chiavi dell’appartamento che ha preso in affitto gli sono state rubate.",
-    "In albergo un cliente si lamenta per il ritardo con cui gli hanno dato le chiavi allareception.",
+    "In albergo un cliente si lamenta per il ritardo con cui gli hanno dato le chiavi alla reception.",
     "Al teatro un uomo si lamenta con l’impiegato perché dalla borsa che aveva lasciato in custodia mancano le chiavi."
    ],
    "a": 2,
@@ -1048,8 +1048,8 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
    "o": [
     "Li Tianlu permise a Penso di muovere i burattini solo con la mano sinistra.",
     "Li Tianlu si mostrò offeso per il fatto che Penso non l’avesse subito riconosciuto.",
-    "Durante il periodo del suo apprendistato, il pubblico non sembrava moltointeressato agli spettacoli di Penso.",
-    "Li Tianlu accettò Penso come suo allievo senza porgli nessuna condizioneparticolare."
+    "Durante il periodo del suo apprendistato, il pubblico non sembrava molto interessato agli spettacoli di Penso.",
+    "Li Tianlu accettò Penso come suo allievo senza porgli nessuna condizione particolare."
    ],
    "a": 2,
    "exp": "✅ (C) 文章第四段引述班索回憶：「...erano più interessati al mio naso che allo spettacolo che facevo」（觀眾對我的大鼻子比對我演的戲更感興趣），說明學徒期間觀眾對其演出本身興趣不高，敘述正確。\n❌ (A) 班索原本是左撇子，但李天祿堅持不妥協要求他必須用右手操作布袋戲偶（mano destra），選項寫左手不符文意。\n❌ (B) 文中提及李天祿毫無怨懟（senza nessun apparente risentimento）當場即興表演，並未因未被認出而感到被冒犯。\n❌ (D) 李天祿收徒時明確提出三項嚴格保證條件（完成學徒期、絕不違抗師命、致力推廣技藝），並非毫無條件。\n📚 出處：義大利語閱讀測驗：篇章主旨與文意正確性判讀",
@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d013'] = {
     "sulle difficoltà delle traduzioni letterarie.",
     "sulla fantasia che è necessario avere per scrivere romanzi.",
     "sull’importanza di ricordare le proprie radici storiche.",
-    "sulla necessità di apprendere l’inglese come strumento di comunicazioneinternazionale."
+    "sulla necessità di apprendere l’inglese come strumento di comunicazione internazionale."
    ],
    "a": 0,
    "psg": "La vita di Lotusa, una piccola città costiera siciliana, sta per essere sconvolta dall’arrivo di un contingente di militari americani in licenza dal Vietnam. La comunità fa di tutto per accogliere al meglio i soldati, pensando di offrire loro delle giovani prostitute, opportunamente istruite come bargirls. Grazie all’appoggio di un politico del posto, a un insegnante delle medie viene offerto l’incarico di tenere delle lezioni alle ragazze per insegnar loro un po’ di inglese. L’uomo però si lascia prendere la mano dalle sue manie di grandezza, aggiungendo sempre più contenuti alle sue lezioni, e creando così situazioni paradossali. Come rendere in traduzione l’uso dell’alternanza lingua-dialetto? Come riproporre in un’altra lingua i riferimenti alla realtà peculiare di un paese lontano con una storia e una cultura differenti? Ogni opera letteraria presenta al traduttore sfide particolari e richiede un approccio diverso. Così per tradurre il romanzo taiwanese dei primi anni ottanta Meigui meigui wo ai ni(diventato Rosa, rosa amore mio) di Wang Zhenhe, Anna Di Toro si è trovata nella necessità di compiere delle precise scelte, optando per un adattamento che potesse restituire ai lettori italiani il senso più profondo del testo. Nel ritrarre un avvenimento a cui aveva assistito personalmente e che, passati molti anni, narra con chiari tratti comici all’interno del romanzo – che ha come sfondo Hualian e come protagonista il professore di inglese Dong Siwen –, l’autore taiwanese pone particolare attenzione nell’illustrare fedelmente la realtà linguistica di un’epoca in cui venivano parlati giapponese, cinese mandarino, dialetto minnan e inglese. Il romanzo trova la sua forza proprio in questo particolare plurilinguismo, portando con sé anche la denuncia contro la repressione linguistica attuata dal governo del tempo. Rispetto alla traduzione inglese, effettuata da Howard Goldblatt, che ha potuto usare più livelli di inglese, in italiano l’unica scelta accettabile era l’uso del dialetto. La traduttrice si è così trovata nella necessità di riscrivere il romanzo, adattandolo al contesto siciliano e usando il catanese, suo dialetto d’origine, trasformando anche i riferimenti alla cultura confuciana in richiami alla filosofia greca. Certo, come proprio la traduttrice spiega nella premessa, personaggi siciliani che parlano in catanese, potrebbero lasciare smarrito il lettore che, dalla prima copertina, penserebbe di trovarsi di fronte a scenari esotici e lontani; ma dopo poche pagine lo stesso lettore potrà capire come la scelta è stata fatta per restare quanto più fedele possibile all’intento di mescolanza linguistica e denuncia sociale del romanzo.",

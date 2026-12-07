@@ -191,7 +191,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "o": [
     "平均動脈壓（mean arterial pressure）在 60 mm Hg 時，腦部仍能維持相對良好的血液灌流",
     "敗血性休克時因心輸出量增加，故增加內臟血管流量（splanchnic blood flow）造成消化系統的黏膜充血而受損",
-    "敗血性休克會引起血管內凝血機制的失調而導致瀰散性血管內凝血（disseminated intravascularcoagulation）",
+    "敗血性休克會引起血管內凝血機制的失調而導致瀰散性血管內凝血（disseminated intravascular coagulation）",
     "在休克狀態時，因胰島素釋放減少而常見到高血糖的狀況"
    ],
    "a": 1,
@@ -602,7 +602,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "39 歲肌肉強直症（myotonic dystrophy）男性病人，過去一年呼吸費力問題日漸嚴重。他的肺活量（vitalcapacity）為預測值的 40％，動脈血氣體分析發現 PaCO2 為 55 mm Hg。若欲使用非侵襲性呼吸器（non-invasive ventilator），下列設定何者最適合？",
+   "q": "39 歲肌肉強直症（myotonic dystrophy）男性病人，過去一年呼吸費力問題日漸嚴重。他的肺活量（vital capacity）為預測值的 40％，動脈血氣體分析發現 PaCO2 為 55 mm Hg。若欲使用非侵襲性呼吸器（non-invasive ventilator），下列設定何者最適合？",
    "o": [
     "continuous positive airway pressure（CPAP）設定 10 cm H2O",
     "continuous positive airway pressure（CPAP）設定 5 cm H2O",
@@ -781,7 +781,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "有關非侵襲性正壓呼吸器（non-invasive positive pressure ventilator）用於心臟衰竭（heartfailure）病人治療的敘述，下列何者錯誤？",
+   "q": "有關非侵襲性正壓呼吸器（non-invasive positive pressure ventilator）用於心臟衰竭（heart failure）病人治療的敘述，下列何者錯誤？",
    "o": [
     "維持呼吸道暢通",
     "增加心臟前負荷（preload）",
@@ -878,7 +878,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "多器官功能障礙症候群（multiple organ dysfunction syndrome, MODS）或多器官衰竭（multiple organfailure, MOF）的致病機轉和下列何者相關？①因內皮屏障（endothelial barrier）功能喪失而引發毛細血管滲漏 ②全身性發炎反應症候群（systemic inflammatory response syndrome, SIRS） ③出血性休克復甦後的再灌注（reperfusion) ④體內免疫功能調節異常（immunology dysregulation）",
+   "q": "多器官功能障礙症候群（multiple organ dysfunction syndrome, MODS）或多器官衰竭（multiple organ failure, MOF）的致病機轉和下列何者相關？①因內皮屏障（endothelial barrier）功能喪失而引發毛細血管滲漏 ②全身性發炎反應症候群（systemic inflammatory response syndrome, SIRS） ③出血性休克復甦後的再灌注（reperfusion) ④體內免疫功能調節異常（immunology dysregulation）",
    "o": [
     "僅①③",
     "僅②③④",

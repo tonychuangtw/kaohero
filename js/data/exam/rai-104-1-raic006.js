@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "An employer has to ＿＿＿ with many business problems every day. He needs help and support from hisemployees.",
+   "q": "An employer has to ＿＿＿ with many business problems every day. He needs help and support from his employees.",
    "o": [
     "part",
     "decide",

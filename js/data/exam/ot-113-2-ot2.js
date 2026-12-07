@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "在候診處提供大量的觸覺刺激的玩具給感覺閾值高的孩童，是應用人類表現生態（ecology of humanperformance）模式中那一個介入策略？",
+   "q": "在候診處提供大量的觸覺刺激的玩具給感覺閾值高的孩童，是應用人類表現生態（ecology of human performance）模式中那一個介入策略？",
    "o": [
     "建立／恢復（establish/restore)",
     "改變（alter）",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "在教育體系中，職能治療的服務可以透過許多方式進行，下列那一種方式較屬於系統性支持（systemssupport）？",
+   "q": "在教育體系中，職能治療的服務可以透過許多方式進行，下列那一種方式較屬於系統性支持（systems support）？",
    "o": [
     "提供相關資訊給特教老師",
     "重新設計遊樂設施",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "職能治療部門主管希望能提升治療師的工作滿意度，並留任人才，依據自我決定理論（self-determinationtheory），以下措施何者最適合？",
+   "q": "職能治療部門主管希望能提升治療師的工作滿意度，並留任人才，依據自我決定理論（self-determination theory），以下措施何者最適合？",
    "o": [
     "進階制度：鼓勵專業成長，並搭配升遷機會",
     "業績競賽：鼓勵願意多服務、有產能之治療師",

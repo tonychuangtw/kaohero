@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Elder abuse can take on various forms, including economic exploitation, physical and emotionalabuse, as well as neglect. Sadly, those who commit elder abuse or ＿＿＿ of elder abuse may befamily members.",
+   "q": "Elder abuse can take on various forms, including economic exploitation, physical and emotional abuse, as well as neglect. Sadly, those who commit elder abuse or ＿＿＿ of elder abuse may be family members.",
    "o": [
     "pathologists",
     "pedestrians",
@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "The goal of airport security is to safeguard passengers, crew, and staff by ＿＿＿ for forbidden itemsand preventing acts of terrorism, hijacking, and other criminal activities that could endanger thesafety of air travel.",
+   "q": "The goal of airport security is to safeguard passengers, crew, and staff by ＿＿＿ for forbidden items and preventing acts of terrorism, hijacking, and other criminal activities that could endanger the safety of air travel.",
    "o": [
     "bribing",
     "pirating",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "_______ is a criminal charge involving violence, so the prosecution takes it very seriously, especiallyif a weapon is involved or it results in injury.",
+   "q": "_______ is a criminal charge involving violence, so the prosecution takes it very seriously, especially if a weapon is involved or it results in injury.",
    "o": [
     "Penalty",
     "Assault",
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "To prevent identity theft, you should regularly monitor your credit reports and financial statementsto detect any ＿＿＿ or suspicious activity.",
+   "q": "To prevent identity theft, you should regularly monitor your credit reports and financial statements to detect any ＿＿＿ or suspicious activity.",
    "o": [
     "credible",
     "legitimate",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "While driving home from a party last night, I was stopped by the police and asked to take abreathalyzer test. Since I had only consumed orange juice at the party, my breath alcohol ＿＿＿ wasnormal.",
+   "q": "While driving home from a party last night, I was stopped by the police and asked to take a breathalyzer test. Since I had only consumed orange juice at the party, my breath alcohol ＿＿＿ wasnormal.",
    "o": [
     "acceleration",
     "concentration",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "The government is being warned about a network of criminals carrying out a sophisticated systemof credit card ＿＿＿ .",
+   "q": "The government is being warned about a network of criminals carrying out a sophisticated system of credit card ＿＿＿ .",
    "o": [
     "treason",
     "rectitude",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "The court ordered the convicted woman to make ＿＿＿ to the family that she had done so muchharm to.",
+   "q": "The court ordered the convicted woman to make ＿＿＿ to the family that she had done so much harm to.",
    "o": [
     "simulations",
     "reparations",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "The Taiwanese government has implemented new laws that prohibit the production, sale, andimportation of e-cigarettes. The legal age for smoking has also been raised from 18 to 20 to curbyoung people's ＿＿＿ addiction.",
+   "q": "The Taiwanese government has implemented new laws that prohibit the production, sale, and importation of e-cigarettes. The legal age for smoking has also been raised from 18 to 20 to curb young people's ＿＿＿ addiction.",
    "o": [
     "cocaine",
     "ecstasy",
@@ -811,7 +811,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b006'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following can be scanned as a physiological biometricidentifier?",
+   "q": "According to the passage, which of the following can be scanned as a physiological biometric identifier?",
    "o": [
     "Bank accounts.",
     "Brain waves.",

@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Vika: Selamat pagiYuby: Selamat pagiVika: Anda kapan mau ke IndonesiaYuby: Lusa.Permisi, dari Taiwan ke Indonesia sekitar berapa ＿＿＿ ?Vika: Sekitar 5 jamYuby: Terima kasihVika: Sama-sama, sampai jumpaYuby: Sampai jumpa lagi",
+   "q": "Vika: Selamat pagiYuby: Selamat pagiVika: Anda kapan mau ke Indonesia Yuby: Lusa.Permisi, dari Taiwan ke Indonesia sekitar berapa ＿＿＿ ?Vika: Sekitar 5 jamYuby: Terima kasihVika: Sama-sama, sampai jumpa Yuby: Sampai jumpa lagi",
    "o": [
     "lama",
     "baru",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Gereja adalah satu tempat beribadah, tapi Gereja Sepatu Tinggi dan Gereja The Luce Chapel yanghanya kita boleh ambil foto saja, kedua-dua gereja adalah di Daerah",
+   "q": "Gereja adalah satu tempat beribadah, tapi Gereja Sepatu Tinggi dan Gereja The Luce Chapel yang hanya kita boleh ambil foto saja, kedua-dua gereja adalah di Daerah",
    "o": [
     "Chiayi dan Taichung",
     "Kaohsiung dan Tainan",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "adalah peramalan dengan menggunakan kerang (benda berbentuk kerang), yang kemudiandilempar untuk mendapat jawaban ya, tidak, atau ragu-ragu (terserah).",
+   "q": "adalah peramalan dengan menggunakan kerang (benda berbentuk kerang), yang kemudian dilempar untuk mendapat jawaban ya, tidak, atau ragu-ragu (terserah).",
    "o": [
     "Poapoe",
     "Ciamsi",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "hanya sedikit restoran halal yang dapat ditemukan, namun wisatawan muslim tetap dapatmenemukan restoran vegetarian yang sangat bervariasi menu makanannya dan tentunya lezat danhalal.",
+   "q": "hanya sedikit restoran halal yang dapat ditemukan, namun wisatawan muslim tetap dapat menemukan restoran vegetarian yang sangat bervariasi menu makanannya dan tentunya lezat dan halal.",
    "o": [
     "Walaupun",
     "Bagaimanapun",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "1. Taipei 101 ＿＿＿ 2. Yehliu Geopark ＿＿＿ 3. Leofoo Village4. Gunung Hehuan ＿＿＿ 5.Kuil Bangka LongshanManakah yang bukan merupakan wisata alam?",
+   "q": "1. Taipei 101 ＿＿＿ 2. Yehliu Geopark ＿＿＿ 3. Leofoo Village4. Gunung Hehuan ＿＿＿ 5.Kuil Bangka Longshan Manakah yang bukan merupakan wisata alam?",
    "o": [
     "1 dan 2",
     "1 dan 4",
@@ -511,8 +511,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "type": "single",
    "q": "Sebagai pemandu wisata, jika turis yang saya bawa adalah muslimah. Saya harus ＿＿＿ .",
    "o": [
-    "Memperhatikan pantangan muslim, memperhatikan jadwal salat dan membawa mereka kerestoran halal.",
-    "Memperkenalkan minuman keras yang terkenal untuk dibawa pulang sebagai oleh-oleh kepadasanak saudara.",
+    "Memperhatikan pantangan muslim, memperhatikan jadwal salat dan membawa mereka ke restoran halal.",
+    "Memperkenalkan minuman keras yang terkenal untuk dibawa pulang sebagai oleh-oleh kepada sanak saudara.",
     "Memperkenalkan dan menyarankan untuk menikmati makanan tidak halal.",
     "Menghindari kegiatan luar ruangan pada saat musim panas."
    ],
@@ -537,11 +537,11 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Peribahasa “Berakit-rakit ke hulu berenang-renang ke tepian; bersakit-sakit dulu, bersenang-senangkemudian.” biasanya digunakan untuk menjelaskan tentang apa?",
+   "q": "Peribahasa “Berakit-rakit ke hulu berenang-renang ke tepian; bersakit-sakit dulu, bersenang-senang kemudian.” biasanya digunakan untuk menjelaskan tentang apa?",
    "o": [
     "Kebiasaan makan, makan dengan sederhana dan hemat.",
     "Kebiasaan bekerja, bekerja keras pada saat muda, maka ketika sudah tua hidup akan senang.",
-    "Kebiasaan belanja, belanja sebanyak-banyaknya saat muda, karena sudah tua tidak dapatmenikmati hidup.",
+    "Kebiasaan belanja, belanja sebanyak-banyaknya saat muda, karena sudah tua tidak dapat menikmati hidup.",
     "Kebiasaan menabung, menabung sebanyak-banyaknya ketika susah."
    ],
    "a": 1,
@@ -551,9 +551,9 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Bagaimana anda memperkenalkan makanan khas Taiwan “Dadar Tiram Goreng” kepada pesertaturis anda?",
+   "q": "Bagaimana anda memperkenalkan makanan khas Taiwan “Dadar Tiram Goreng” kepada peserta turis anda?",
    "o": [
-    "Makanan ini merupakan makanan khas yang sangat mewakili Taiwan, suku aborigin lah yangmenemukan makanan ini.",
+    "Makanan ini merupakan makanan khas yang sangat mewakili Taiwan, suku aborigin lah yang menemukan makanan ini.",
     "Makanan ini hanya dapat dinikmati di restoran mahal.",
     "Makanan ini harus di makan ketika sudah dingin.",
     "Makanan ini digoreng dengan telur, tiram, sayur dan adonan tepung tapioka."
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Saya tinggal di Taichung.Pertanyaan yang sesuai dengan jawaban di atas adalah?",
+   "q": "Saya tinggal di Taichung. Pertanyaan yang sesuai dengan jawaban di atas adalah?",
    "o": [
     "Kamu dari mana?",
     "Kamu tinggal di mana?",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Menurut prakiraan cuaca, hujan akan terus turun selama seminggu. Kami sarankan untuk selalumembawa ＿＿＿ kemana pun anda pergi.",
+   "q": "Menurut prakiraan cuaca, hujan akan terus turun selama seminggu. Kami sarankan untuk selalu membawa ＿＿＿ kemana pun anda pergi.",
    "o": [
     "harapan",
     "jas",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "“Saya puas berbelanja di Taipei 101 karena barangnya berkualitas dan murah.”Kalimat di atas menyatakan.",
+   "q": "“Saya puas berbelanja di Taipei 101 karena barangnya berkualitas dan murah.” Kalimat di atas menyatakan.",
    "o": [
     "kemarahan",
     "kepuasan",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Pak Joko: “Apakah anda tahu di mana restoran halal di Taipei?”Kasim: “Saya tahu, Pak. Mari saya antar!”Pak Joko:",
+   "q": "Pak Joko: “Apakah anda tahu di mana restoran halal di Taipei?” Kasim: “Saya tahu, Pak. Mari saya antar!” Pak Joko:",
    "o": [
     "Di mana restorannya?",
     "Maaf, saya tidak suka di antar.",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Buah-buahan Taiwan sangat terkenal dengan kualitas yang baik dan harga yang sangat merakyat.Buah apa yang merupakan buah musim panas di Taiwan?",
+   "q": "Buah-buahan Taiwan sangat terkenal dengan kualitas yang baik dan harga yang sangat merakyat. Buah apa yang merupakan buah musim panas di Taiwan?",
    "o": [
     "Jeruk",
     "Manggis",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Penerbangan China Airlines dengan nomor penerbangan CI2983, dari Jakarta menuju ke Taipeiakan terlambat dua jam.Artinya:",
+   "q": "Penerbangan China Airlines dengan nomor penerbangan CI2983, dari Jakarta menuju ke Taipei akan terlambat dua jam.Artinya:",
    "o": [
     "Pesawat China Airlines tidak akan terbang hari ini.",
     "Pesawat China Airlines sudah mendarat dua jam yang lalu.",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Suhu udara di gunung Yangming lebih rendah dari pada suhu di kota Taipei, maka hendaknyamembawa ＿＿＿ saat ke sana.",
+   "q": "Suhu udara di gunung Yangming lebih rendah dari pada suhu di kota Taipei, maka hendaknya membawa ＿＿＿ saat ke sana.",
    "o": [
     "sepatu hak tinggi",
     "jaket tebal",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Hualien kaya akan adat budaya aborigin. Suku aborigin apa saja yang bukan merupakan sukuaborigin Taiwan?",
+   "q": "Hualien kaya akan adat budaya aborigin. Suku aborigin apa saja yang bukan merupakan suku aborigin Taiwan?",
    "o": [
     "Amis",
     "Atayal",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Maokong adalah wisata Taiwan bernuansa alam perkebunan teh. Objek wisata ini dilengkapi denganfasilitas gondola untuk memudahkan para pengunjung berwisata ke tempat tersebut. Di sini pengunjungdapat menikmati udara segar, naik kereta gantung sampai ketinggian tertentu. ＿＿＿ juga dapatmenikmati teh yang menjadi unggulan Maokong.",
+   "q": "Maokong adalah wisata Taiwan bernuansa alam perkebunan teh. Objek wisata ini dilengkapi dengan fasilitas gondola untuk memudahkan para pengunjung berwisata ke tempat tersebut. Di sini pengunjung dapat menikmati udara segar, naik kereta gantung sampai ketinggian tertentu. ＿＿＿ juga dapatmenikmati teh yang menjadi unggulan Maokong.",
    "o": [
     "Walaupun",
     "Sepertinya",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Jika mengunjungi Taiwan, jangan lupa untuk membeli ＿＿＿ khas Taiwan terpopuler nastar yangbagian luarnya renyah, isinya lembut dan berbau harum nanas.",
+   "q": "Lengkapi kalimat di bawah ini! Jika mengunjungi Taiwan, jangan lupa untuk membeli ＿＿＿ khas Taiwan terpopuler nastar yang bagian luarnya renyah, isinya lembut dan berbau harum nanas.",
    "o": [
     "buah-buahan",
     "buah hati",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Pembeli: Berapa harga dompet ini?Penjual: NTD2.000,-Pembeli: Saya mau beli dua. Berapa harganya?Penjual: Beli 3 harganya NTD 5.000,-Pembeli: Saya beli 3. Bisa pakai kartu kredit?Penual: Bisa.Berapa total harga dompet yang dibeli pembeli?",
+   "q": "Pembeli: Berapa harga dompet ini? Penjual: NTD2.000,-Pembeli: Saya mau beli dua. Berapa harganya? Penjual: Beli 3 harganya NTD 5.000,-Pembeli: Saya beli 3. Bisa pakai kartu kredit? Penual: Bisa.Berapa total harga dompet yang dibeli pembeli?",
    "o": [
     "NTD 6.000,-",
     "NTD 1.000,-",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Wayang Potehi Taiwan merupakan suatu tunjuk seni yang mementaskan tentang kisah dewa-dewaTaoisme, sehingga sering dapat ditonton di depan kuil-kuil.",
+   "q": "Wayang Potehi Taiwan merupakan suatu tunjuk seni yang mementaskan tentang kisah dewa-dewa Taoisme, sehingga sering dapat ditonton di depan kuil-kuil.",
    "o": [
     "menunjukkan",
     "pertunjukan",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Museum Istana Nasional Taiwan dengan bangunan yang luas dan megah ＿＿＿ bangunan yangpenuh dengan sejarah. Di dalamnya tersimpan banyak sekali artefak berharga dan informasimengenai sejarah Taiwan dan Cina. Koleksinya pun berasal dari berbagai macam dinasti mulai dariSong, Yuan, Ming, dan Qing.Kata manakah yang tepat untuk kalimat di atas?",
+   "q": "Museum Istana Nasional Taiwan dengan bangunan yang luas dan megah ＿＿＿ bangunan yang penuh dengan sejarah. Di dalamnya tersimpan banyak sekali artefak berharga dan informasi mengenai sejarah Taiwan dan Cina. Koleksinya pun berasal dari berbagai macam dinasti mulai dari Song, Yuan, Ming, dan Qing. Kata manakah yang tepat untuk kalimat di atas?",
    "o": [
     "merupakan",
     "meskipun",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Di pasar malam terdapat banyak jenis makanan dan minuman. Sebelum membeli, kita harus tanyadulu ＿＿＿ agar tidak tertipu.",
+   "q": "Di pasar malam terdapat banyak jenis makanan dan minuman. Sebelum membeli, kita harus tanya dulu ＿＿＿ agar tidak tertipu.",
    "o": [
     "lebarnya",
     "harganya",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Untuk meningkatkan jumlah wisatawan muslim dari Indonesia, berikut adalah upaya yangdilakukan Kementerian Pariwisata Taiwan, kecuali:",
+   "q": "Untuk meningkatkan jumlah wisatawan muslim dari Indonesia, berikut adalah upaya yang dilakukan Kementerian Pariwisata Taiwan, kecuali:",
    "o": [
     "Membangun banyak masjid pada akhir tahun ini.",
     "Semakin banyak menyediakan tempat ibadah bagi wisatawan muslim.",
@@ -1031,10 +1031,10 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "type": "single",
    "q": "Pernyataan berikut yang sesuai dengan makna yang ada dalam tulisan di atas adalah:",
    "o": [
-    "Karena kurangnya wisatawan yang berkunjung ke Taiwan maka pemerintah membenah Taiwanmenjadi wisata ramah muslim.",
-    "Untuk meningkatkan wisatawan muslim, Kementerian Pariwisata Taiwan memperbanyakjumlah rumah makan halal.",
+    "Karena kurangnya wisatawan yang berkunjung ke Taiwan maka pemerintah membenah Taiwan menjadi wisata ramah muslim.",
+    "Untuk meningkatkan wisatawan muslim, Kementerian Pariwisata Taiwan memperbanyak jumlah rumah makan halal.",
     "Karena Taiwan bukan merupakan negara muslim, maka tidak memerlukan rumah makan halal.",
-    "Ketersediaan tempat ibadah di Taiwan semakin banyak, sehingga warga muslim dapat beribadahdi Taiwan."
+    "Ketersediaan tempat ibadah di Taiwan semakin banyak, sehingga warga muslim dapat beribadah di Taiwan."
    ],
    "a": 1,
    "psg": "Turis Indonesia Makin Banyak, Taiwan Berbenah Jadi Lokasi Wisata Ramah Muslim Selain Hong Kong dan China, Taiwan pun menjadi tujuan wisata yang makin populer karena keindahan alamnya. Tidak hanya itu, sekarang ini Taiwan semakin ramah Muslim. Hal ini bisa dilihat dari semakin banyaknya tempat ibadah yang ada di Taiwan dan tersebar di semua wilayah. Di Taiwan terdapat beberapa masjid yang dapat dikunjungi, antara lain Taipei Grand Mosque, Kaohsiung Mosque, Taichung Masjid, Longgang Mosque, dan At-Taqwa Mosque. Keberadaan masjid ini dapat mempermudah wisatawan Muslim beribadah. Bahkan, diterangkan Director Taiwan Tourism Bureau Abe Chou, sekarang ini ketersediaan tempat ibadah di Taiwan semakin banyak. \"Sekarang terdapat tempat beribadah di taman kota atau juga stasiun kereta api atau Kereta Cepat (Taiwan High Speed Rail,)\" paparnya. Abe Chou melanjutkan, upaya lain yang dilakukan pemerintah untuk memaksimalkan tujuan Taiwan menjadi lokasi wisata ramah Muslim adalah dengan memperbanyak jumlah rumah makan halal. Ini mungkin menjadi fokus lain yang tak kalah penting dari tempat ibadah. Sebab, saat wisatawan mancanegara datang ke sebuah negara, wisata kuliner pun tak bisa diabaikan. Karena sebagian besar penduduk Taiwan tidak menganut agama Islam, maka tak dapat dipungkiri masih banyak orang beranggapan, susah mencari makanan halal di negara ini.",
@@ -1064,7 +1064,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
     "Sekarang dapat ditemukan tempat beribadah di taman kota dan stasiun kereta api.",
     "Taiwan sudah memiliki banyak restoran halal, maka tidak perlu memperbanyak restoran halal.",
     "Wisatawan muslim dapat mengabaikan wisata kuliner di Taiwan.",
-    "Karena banyak penduduk muslim di Taiwan, sehingga mudah untuk memperoleh makananhalal."
+    "Karena banyak penduduk muslim di Taiwan, sehingga mudah untuk memperoleh makanan halal."
    ],
    "a": 0,
    "psg": "Turis Indonesia Makin Banyak, Taiwan Berbenah Jadi Lokasi Wisata Ramah Muslim Selain Hong Kong dan China, Taiwan pun menjadi tujuan wisata yang makin populer karena keindahan alamnya. Tidak hanya itu, sekarang ini Taiwan semakin ramah Muslim. Hal ini bisa dilihat dari semakin banyaknya tempat ibadah yang ada di Taiwan dan tersebar di semua wilayah. Di Taiwan terdapat beberapa masjid yang dapat dikunjungi, antara lain Taipei Grand Mosque, Kaohsiung Mosque, Taichung Masjid, Longgang Mosque, dan At-Taqwa Mosque. Keberadaan masjid ini dapat mempermudah wisatawan Muslim beribadah. Bahkan, diterangkan Director Taiwan Tourism Bureau Abe Chou, sekarang ini ketersediaan tempat ibadah di Taiwan semakin banyak. \"Sekarang terdapat tempat beribadah di taman kota atau juga stasiun kereta api atau Kereta Cepat (Taiwan High Speed Rail,)\" paparnya. Abe Chou melanjutkan, upaya lain yang dilakukan pemerintah untuk memaksimalkan tujuan Taiwan menjadi lokasi wisata ramah Muslim adalah dengan memperbanyak jumlah rumah makan halal. Ini mungkin menjadi fokus lain yang tak kalah penting dari tempat ibadah. Sebab, saat wisatawan mancanegara datang ke sebuah negara, wisata kuliner pun tak bisa diabaikan. Karena sebagian besar penduduk Taiwan tidak menganut agama Islam, maka tak dapat dipungkiri masih banyak orang beranggapan, susah mencari makanan halal di negara ini.",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Danau Matahari dan Bulan merupakan salah satu dari 10 objek wisata di Taiwan yang palingdirekomendasikan oleh Asosiasi Pengunjung Taiwan. Pernyataan di bawah yang benar adalah:",
+   "q": "Danau Matahari dan Bulan merupakan salah satu dari 10 objek wisata di Taiwan yang paling direkomendasikan oleh Asosiasi Pengunjung Taiwan. Pernyataan di bawah yang benar adalah:",
    "o": [
     "Wisatawan yang berkunjung lebih dari 6 juta orang setiap tahunnya.",
     "Wisatawan yang berkunjung sekitar 6 juta orang setiap tahunnya.",
@@ -1089,10 +1089,10 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "Bagi para pecinta sepeda, Sun Moon Lake atau Danau Matahari Bulan di Taiwan bisa jadi adalahsalah satu tujuan bersepeda terbaik. Pernyataan yang tidak sesuai dengan tulisan di atas:",
+   "q": "Bagi para pecinta sepeda, Sun Moon Lake atau Danau Matahari Bulan di Taiwan bisa jadi adalah salah satu tujuan bersepeda terbaik. Pernyataan yang tidak sesuai dengan tulisan di atas:",
    "o": [
     "Lintasan sepeda dan pejalan kaki di Sun Moon Lake memiliki panjang sekitar 30 kilometer.",
-    "Lintasan sepeda yang dikelilingi pemandangan gunung, air danau dan kabut tebal yangmenyerupai lukisan.",
+    "Lintasan sepeda yang dikelilingi pemandangan gunung, air danau dan kabut tebal yang menyerupai lukisan.",
     "Lintasan sepanjang itu dapat ditempuh dalam waktu sekitar 3,5 jam.",
     "Pesepeda tidak dapat singgah ke tempat-tempat menarik saat melintasi lintasan sepeda tersebut."
    ],
@@ -1107,9 +1107,9 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "q": "Pernyataan berikut yang tidak sesuai dengan tulisan di atas adalah:",
    "o": [
     "Sun Moon Lake berada di Wilayah Tengah di Kabupaten Nantou tidak jauh dari Kota Taichung.",
-    "Bagi para pecinta sepeda, Sun Moon Lake atau Danau Matahari Bulan di Taiwan menjadi salahsatu tujuan bersepeda terbaik.",
-    "Sun Moon Lake terletak di Desa Yuchi di Kabupaten Nantou, Taiwan bagian selatan, danberada pada ketinggian 748 meter di atas permukaan laut.",
-    "Biro Pariwisata Taiwan menyebut Sun Moon Lake sebagai danau terindah di Taiwan.Keindahan danau terbesar Taiwan itu bisa dinikmati dari berbagai sudut."
+    "Bagi para pecinta sepeda, Sun Moon Lake atau Danau Matahari Bulan di Taiwan menjadi salah satu tujuan bersepeda terbaik.",
+    "Sun Moon Lake terletak di Desa Yuchi di Kabupaten Nantou, Taiwan bagian selatan, dan berada pada ketinggian 748 meter di atas permukaan laut.",
+    "Biro Pariwisata Taiwan menyebut Sun Moon Lake sebagai danau terindah di Taiwan. Keindahan danau terbesar Taiwan itu bisa dinikmati dari berbagai sudut."
    ],
    "a": 2,
    "exp": "✅ (C) 日月潭位於南投縣魚池鄉，屬台灣「中部」而非南部，海拔約 748 公尺，故此敘述錯誤。\n❌ (A) 日月潭在南投縣中部，距台中不遠，敘述正確。\n❌ (B) 它是自行車愛好者公認的最佳騎乘地點之一，敘述正確。\n❌ (D) 交通部觀光局將日月潭譽為台灣最美的湖泊，敘述正確。\n📚 出處：日月潭地理位置（南投縣魚池鄉，海拔約 748 公尺）",
@@ -1121,10 +1121,10 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "type": "single",
    "q": "Pernyataan berikut yang sesuai dengan tulisan di atas adalah:",
    "o": [
-    "Di sepanjang lintasan, pesepeda bisa berhenti sejenak mampir ke kuil-kuil berumur puluhantahun Xuanguang dan Wenwu, dermaga Shuishe dan Xanguang, Paper Dome, Pagoda Ci'en, danGunung Qinglong.",
+    "Di sepanjang lintasan, pesepeda bisa berhenti sejenak mampir ke kuil-kuil berumur puluhan tahun Xuanguang dan Wenwu, dermaga Shuishe dan Xanguang, Paper Dome, Pagoda Ci'en, dan Gunung Qinglong.",
     "Lintasan sepeda harus ditempuh selama tiga hari untuk menikmati pemandangan danau.",
-    "Sun Moon Lake terletak di Desa Yuchi di Kabupaten Nantou, Taiwan bagian tengah, dan beradapada ketinggian 7480 kilometer di atas permukaan danau.",
-    "Para pecinta balap mobil bisa pergi ke Sun Moon Lake untuk balapan pada lintasan sepanjangsekitar 30 kilometer."
+    "Sun Moon Lake terletak di Desa Yuchi di Kabupaten Nantou, Taiwan bagian tengah, dan berada pada ketinggian 7480 kilometer di atas permukaan danau.",
+    "Para pecinta balap mobil bisa pergi ke Sun Moon Lake untuk balapan pada lintasan sepanjang sekitar 30 kilometer."
    ],
    "a": 0,
    "exp": "✅ (A) 環潭沿線可停留玄光寺、文武廟、水社與玄光碼頭、紙教堂、慈恩塔、青龍山等景點，敘述與事實相符。\n❌ (B) 全長約 30 公里的路線約 3.5 小時即可騎完，不需三天。\n❌ (C) 日月潭在台灣中部，海拔約 748 公尺，寫成 7480 公里明顯錯誤。\n❌ (D) 該路線是自行車道，不是賽車場地。\n📚 出處：日月潭環潭景點（文武廟、玄光寺、慈恩塔、紙教堂）",
@@ -1136,10 +1136,10 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "type": "single",
    "q": "Nama Danau Matahari dan Bulan itu tercipta karena:",
    "o": [
-    "Dari sisi yang satu, danau tersebut terlihat seperti matahari sementara dari sisi lainnya tidakterlihat seperti bulan.",
-    "Dari sisi yang satu, danau tersebut terlihat seperti matahari sementara dari sisi lainnya terlihatseperti bulan.",
+    "Dari sisi yang satu, danau tersebut terlihat seperti matahari sementara dari sisi lainnya tidak terlihat seperti bulan.",
+    "Dari sisi yang satu, danau tersebut terlihat seperti matahari sementara dari sisi lainnya terlihat seperti bulan.",
     "Dari dua sisi danau tersebut terlihat seperti matahari.",
-    "Danau tersebut ketika matahari terbenam terlihat seperti matahari dan ketika matahari terbitterlihat seperti bulan."
+    "Danau tersebut ketika matahari terbenam terlihat seperti matahari dan ketika matahari terbit terlihat seperti bulan."
    ],
    "a": 1,
    "exp": "✅ (B) 日月潭之名來自潭形：以拉魯島為界，一側形如圓日、另一側彎如新月，故稱日月潭。\n❌ (A) 說另一側「不像月亮」，與名稱由來自相矛盾。\n❌ (C) 兩側都像太陽，則不會有「月」字。\n❌ (D) 名稱源自潭的形狀，與日出日落時的景象無關。\n📚 出處：日月潭名稱由來（潭形似日與月）",

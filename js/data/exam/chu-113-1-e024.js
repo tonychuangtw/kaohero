@@ -79,8 +79,8 @@ window.APP_EXAM_PAPERS['chu-113-1-e024'] = {
    "o": [
     "Society of College, National and University Libraries（SCONUL）制訂「高等教育資訊素養七柱模式」（The Seven Pillars of Information Literacy for Higher Education）",
     "International Federation of Library Associations and Institutions（IFLA）發布高等教育資訊素養能力標準（Information Literacy Competency Standards for Higher Education）",
-    "Association of College and Research Libraries（ACRL）提出高等教育資訊素養架構（Framework forInformation Literacy for Higher Education）",
-    "United Nations Educational Scientific and Cultural Organization（UNESCO）倡導資訊素養指標（InformationLiteracy Indicators）"
+    "Association of College and Research Libraries（ACRL）提出高等教育資訊素養架構（Framework for Information Literacy for Higher Education）",
+    "United Nations Educational Scientific and Cultural Organization（UNESCO）倡導資訊素養指標（Information Literacy Indicators）"
    ],
    "a": 1,
    "exp": "✅ (B) 高等教育資訊素養能力標準是由 ACRL 發布，不是 IFLA，故本項敘述錯誤。\n❌ (A) SCONUL 確實提出七柱模式。\n❌ (C) ACRL 提出高等教育資訊素養架構。\n❌ (D) UNESCO 倡導資訊素養指標。\n📚 出處：圖書館學．資訊素養／各國標準"

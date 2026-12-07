@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The angry workers marched through the streets after they ＿＿＿ the policy's command to retreat back to theirfactories.",
+   "q": "The angry workers marched through the streets after they ＿＿＿ the policy's command to retreat back to their factories.",
    "o": [
     "endorsed",
     "defied",

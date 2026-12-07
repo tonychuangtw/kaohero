@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "若病人對penicillin過敏是屬於IgE-mediated hypersensitivity，則下列何種抗生素不可用來治療group Astreptococci所引起的感染？",
+   "q": "若病人對penicillin過敏是屬於IgE-mediated hypersensitivity，則下列何種抗生素不可用來治療group A streptococci所引起的感染？",
    "o": [
     "azithromycin",
     "cefazolin",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph5'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "王先生25歲，確診感染human immunodeficiency virus（HIV）。下列何者為常見之伺機性感染（opportunisticinfection）？",
+   "q": "王先生25歲，確診感染human immunodeficiency virus（HIV）。下列何者為常見之伺機性感染（opportunistic infection）？",
    "o": [
     "scabies",
     "hepatitis E",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "張太太日前血脂檢測結果：total cholesterol 290 mg/dL；TG 225 mg/dL；HDL-C 32 mg/dL。依據Friedewaldequation計算，她的LDL-C約為多少mg/dL？",
+   "q": "張太太日前血脂檢測結果：total cholesterol 290 mg/dL；TG 225 mg/dL；HDL-C 32 mg/dL。依據Friedewald equation計算，她的LDL-C約為多少mg/dL？",
    "o": [
     "97",
     "193",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "王先生在接受此癌症化學治療（C/T）前，應給與下列何種premedications？①granisetron 2 mg &dexamethasone 20 mg PO 60 minutes before C/T ②ranitidine 150 mg & diphenhydramine 30 mg IV 24 hoursbefore C/T ③5% dextrose 2 L IV infusion over 8 hours before C/T ④aprepitant 125 mg PO before starting C/T",
+   "q": "王先生在接受此癌症化學治療（C/T）前，應給與下列何種premedications？①granisetron 2 mg &dexamethasone 20 mg PO 60 minutes before C/T ②ranitidine 150 mg & diphenhydramine 30 mg IV 24 hours before C/T ③5% dextrose 2 L IV infusion over 8 hours before C/T ④aprepitant 125 mg PO before starting C/T",
    "o": [
     "①②",
     "②③",

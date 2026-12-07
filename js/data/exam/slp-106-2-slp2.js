@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是美國聽語學會「成人功能性溝通技巧衡鑑（Functional Assessment of Communication Skills,ASHA-FACS）」評估的項目？①描述圖卡 ②說明事情步驟 ③認得家人臉孔聲音 ④簡單計算⑤看地圖 ⑥指認圖片",
+   "q": "下列那些是美國聽語學會「成人功能性溝通技巧衡鑑（Functional Assessment of Communication Skills, ASHA-FACS）」評估的項目？①描述圖卡 ②說明事情步驟 ③認得家人臉孔聲音 ④簡單計算⑤看地圖 ⑥指認圖片",
    "o": [
     "①②⑥",
     "②④⑤",
@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列解剖構造屬於上運動神經元（upper motor neuron, UMN）系統的有那些？①皮質延髓徑（corticobulbartracts） ②前庭脊徑（vestibulospinal tracts） ③皮質脊徑（corticospinal tracts） ④三叉神經徑（trigeminal tracts） ⑤紅核脊徑（rubrospinal tracts） ⑥基底核 ⑦小腦（cerebellum）",
+   "q": "下列解剖構造屬於上運動神經元（upper motor neuron, UMN）系統的有那些？①皮質延髓徑（corticobulbar tracts） ②前庭脊徑（vestibulospinal tracts） ③皮質脊徑（corticospinal tracts） ④三叉神經徑（trigeminal tracts） ⑤紅核脊徑（rubrospinal tracts） ⑥基底核 ⑦小腦（cerebellum）",
    "o": [
     "①②③④",
     "②③④⑤",
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "根據 Bruce 和 Howard（1988）所提出的物品命名的認知神經心理模式（cognitive neuropsychologicalmodel），患者無法正確說出物品名稱有許多可能原因，請問失智症（dementia）患者命名困難的主要原因是下列何者？",
+   "q": "根據 Bruce 和 Howard（1988）所提出的物品命名的認知神經心理模式（cognitive neuropsychological model），患者無法正確說出物品名稱有許多可能原因，請問失智症（dementia）患者命名困難的主要原因是下列何者？",
    "o": [
     "物品辨識（object identification）困難",
     "語意記憶活化（activation of semantic memory）困難",

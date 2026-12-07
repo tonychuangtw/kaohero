@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Maggie’s musical tastes are very ＿＿＿ . She has CDs ranging from classical piano performances to rock concerts,jazz, African music, and even Chinese opera.",
+   "q": "Maggie’s musical tastes are very ＿＿＿ . She has CDs ranging from classical piano performances to rock concerts, jazz, African music, and even Chinese opera.",
    "o": [
     "diverse",
     "tranquil",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "I couldn’t go to the movies with my friends this afternoon because I had to run some ＿＿＿ such as taking mail tothe post office and doing grocery shopping.",
+   "q": "I couldn’t go to the movies with my friends this afternoon because I had to run some ＿＿＿ such as taking mail to the post office and doing grocery shopping.",
    "o": [
     "assignments",
     "errands",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "As the misty moonlight gradually covered the night with a sheet of white veil, a couple sat down by the quiet lakeenjoying the moment of ＿＿＿ .",
+   "q": "As the misty moonlight gradually covered the night with a sheet of white veil, a couple sat down by the quiet lake enjoying the moment of ＿＿＿ .",
    "o": [
     "indifference",
     "serenity",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The new law enforces severe ＿＿＿ on people who do not fasten their seat belts while riding in the backseat of acar.",
+   "q": "The new law enforces severe ＿＿＿ on people who do not fasten their seat belts while riding in the backseat of a car.",
    "o": [
     "criticism",
     "reaction",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Writers often use graphs and drawings to help them ＿＿＿ concepts which are too complicated to be expressedwith words only.",
+   "q": "Writers often use graphs and drawings to help them ＿＿＿ concepts which are too complicated to be expressed with words only.",
    "o": [
     "associate",
     "eliminate",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The doctor applied some antibiotic cream to the wound on Sara’s head to help ＿＿＿ her pain and speed thehealing.",
+   "q": "The doctor applied some antibiotic cream to the wound on Sara’s head to help ＿＿＿ her pain and speed the healing.",
    "o": [
     "clench",
     "devour",

@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt1'] = {
    "type": "single",
    "q": "下列關於肱骨頭（head of the humerus）與手肘內外軸（medial-lateral axis）夾角之敘述，何者正確？",
    "o": [
-    "在額狀面上，肱骨頭與手肘內外軸形成一向上夾角約135度，稱之為傾斜角（angle ofinclination）",
+    "在額狀面上，肱骨頭與手肘內外軸形成一向上夾角約135度，稱之為傾斜角（angle of inclination）",
     "在水平面上，肱骨頭相對於手肘內外軸向後夾角約30度，稱之為後傾角（retroversion）",
     "在水平面上，肱骨頭相對於手肘內外軸向前夾角約15度，稱之為前傾角（anteversion）",
     "職業棒球投手慣用手之夾角較非慣用手小"
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "有一個病患主訴上樓梯時，膝關節感到十分疼痛，利用自由體圖觀念，預估髕韌帶（patellaligament）的作用力大小P值為何？",
+   "q": "有一個病患主訴上樓梯時，膝關節感到十分疼痛，利用自由體圖觀念，預估髕韌帶（patella ligament）的作用力大小P值為何？",
    "o": [
     "P= W(a/b)",
     "P= -W(a/b)",

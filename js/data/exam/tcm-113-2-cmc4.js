@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['tcm-113-2-cmc4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列那些疾病可以使用翳風穴治療之？①耳鳴耳聾 ②顏面神經麻痺 ③顳頷關節（Temporomandibularjoint）痛 ④三叉神經痛 ⑤下顎骨（mandible）脫臼",
+   "q": "下列那些疾病可以使用翳風穴治療之？①耳鳴耳聾 ②顏面神經麻痺 ③顳頷關節（Temporomandibular joint）痛 ④三叉神經痛 ⑤下顎骨（mandible）脫臼",
    "o": [
     "2",
     "3",

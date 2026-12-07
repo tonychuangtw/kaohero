@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c008'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A juvenile ＿＿＿ in the United States is a person who is typically under the age of 17 and commits an act thatotherwise would have been charged as a crime if they were adults.",
+   "q": "A juvenile ＿＿＿ in the United States is a person who is typically under the age of 17 and commits an act that otherwise would have been charged as a crime if they were adults.",
    "o": [
     "teenager",
     "junior",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Today, ID fraud is a major concern for police around the world. Many young people use ＿＿＿ ID to access adultvenues, such as concerts and nightclubs.",
+   "q": "Today, ID fraud is a major concern for police around the world. Many young people use ＿＿＿ ID to access adult venues, such as concerts and nightclubs.",
    "o": [
     "counterfeit",
     "multiple",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c008'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Mary’s ＿＿＿ against her husband’s conviction is being considered because she has presented some new solidevidence to the judge.",
+   "q": "Mary’s ＿＿＿ against her husband’s conviction is being considered because she has presented some new solid evidence to the judge.",
    "o": [
     "offer",
     "complaint",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c008'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Jane is a victim of ＿＿＿ and sexual violence, because ever since her mother fled from their house years ago shehas been living alone with her alcoholic father.",
+   "q": "Jane is a victim of ＿＿＿ and sexual violence, because ever since her mother fled from their house years ago she has been living alone with her alcoholic father.",
    "o": [
     "emotional",
     "domestic",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c008'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "This community is now under police ＿＿＿ because many residents of this area strongly demand it after serialmurders occurred over the past few days.",
+   "q": "This community is now under police ＿＿＿ because many residents of this area strongly demand it after serial murders occurred over the past few days.",
    "o": [
     "speculation",
     "vision",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c008'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Mr. Jackson stated the reason why he left the brush company where he worked as a salesman because he thoughtthe brush would not ＿＿＿ beyond a month.",
+   "q": "Mr. Jackson stated the reason why he left the brush company where he worked as a salesman because he thought the brush would not ＿＿＿ beyond a month.",
    "o": [
     "last",
     "bear",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A number of universities in England were established in the 19th and early 20th centuries ＿＿＿ the industrialrevolution and they trained highly skilled people for industry.",
+   "q": "A number of universities in England were established in the 19th and early 20th centuries ＿＿＿ the industrial revolution and they trained highly skilled people for industry.",
    "o": [
     "because",
     "indebted to",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Mr. Jones has to be ＿＿＿ all the time over his rare species of rose grown in the glass house, lest it should bestolen.",
+   "q": "Mr. Jones has to be ＿＿＿ all the time over his rare species of rose grown in the glass house, lest it should be stolen.",
    "o": [
     "allergic",
     "on guard",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "At seeing the garden, Mr. Hooper has no sooner said what a small garden it is, ＿＿＿ an airplane is heard takingoff.",
+   "q": "At seeing the garden, Mr. Hooper has no sooner said what a small garden it is, ＿＿＿ an airplane is heard taking off.",
    "o": [
     "then",
     "than",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Susan’s gun was ＿＿＿ after it was detected by the security officer at the customs at Taoyuan InternationalAirport.",
+   "q": "Susan’s gun was ＿＿＿ after it was detected by the security officer at the customs at Taoyuan International Airport.",
    "o": [
     "smuggled",
     "exported",

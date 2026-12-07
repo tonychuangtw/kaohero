@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "陳老太太在去年五月開始出現注意力無法集中，且容易忘記事情的症狀。在醫師的建議下，她每三個月就到醫院進行一次評估，在經過一年的追蹤後，確定她患有漸進式失智症（progressivedementia），下列那一個敘述最符合她過去一年以來的語言變化？",
+   "q": "陳老太太在去年五月開始出現注意力無法集中，且容易忘記事情的症狀。在醫師的建議下，她每三個月就到醫院進行一次評估，在經過一年的追蹤後，確定她患有漸進式失智症（progressive dementia），下列那一個敘述最符合她過去一年以來的語言變化？",
    "o": [
     "敘事能力和圖片命名一直都有好且穩定的表現",
     "敘事能力和圖片命名都隨著時間表現越來越差",
@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp2'] = {
    "q": "下列有關 Broca’s area 的敘述何者正確？",
    "o": [
     "在顳葉（temporal lobe）後下方，聽覺皮質區前方",
-    "在額葉（frontal lobe）下方，在主要運動皮質（primary motor cortex）和前運動皮質（premotorcortex）前方",
+    "在額葉（frontal lobe）下方，在主要運動皮質（primary motor cortex）和前運動皮質（premotor cortex）前方",
     "在額葉（frontal lobe）後上方，在主要運動皮質（primary motor cortex）前方",
     "在上顳迴前方（superior temporal gyrus）和聽覺皮質區前方"
    ],

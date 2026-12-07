@@ -90,7 +90,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "病人使用壓力控制型通氣模式時，其波形顯示如下，請比較 (a)、(b)、(c) 三次不同呼吸時，其肺順應性（lungcompliance）的大小為何？（F/T＝flow-time，P/T＝pressure-time，V/T＝volume-time）",
+   "q": "病人使用壓力控制型通氣模式時，其波形顯示如下，請比較 (a)、(b)、(c) 三次不同呼吸時，其肺順應性（lung compliance）的大小為何？（F/T＝flow-time，P/T＝pressure-time，V/T＝volume-time）",
    "o": [
     "(a) > (b) > (c)",
     "(c) > (b) > (a)",

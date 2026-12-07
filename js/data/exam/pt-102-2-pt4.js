@@ -203,10 +203,10 @@ window.APP_EXAM_PAPERS['pt-102-2-pt4'] = {
    "type": "single",
    "q": "下列對維持平衡的動作策略（motor strategy）的敘述，何者正確？",
    "o": [
-    "在平衡干擾幅度較大，而站立支持面積小於足底總面積時，傾向使用足踝策略（anklestrategy）",
+    "在平衡干擾幅度較大，而站立支持面積小於足底總面積時，傾向使用足踝策略（ankle strategy）",
     "在平衡干擾幅度小於穩定界限（limits of stability），而站立支持面夠穩定時，傾向使用髖關節策略（hip strategy）",
     "在平衡干擾幅度小於穩定界限（limits of stability），而站立支持面夠穩定時，傾向使用跨步策略（stepping strategy）",
-    "足踝策略（ankle strategy）與髖關節策略（hip strategy）均屬於固定支撐策略（fixed-supportstrategy）"
+    "足踝策略（ankle strategy）與髖關節策略（hip strategy）均屬於固定支撐策略（fixed-support strategy）"
    ],
    "a": 3,
    "exp": "✅ (D) 足踝策略與髖關節策略皆在支撐面固定（雙腳不動）下執行，屬固定支撐策略；跨步策略則屬改變支撐策略。\n❌ (A) 干擾大且支持面積小時，傾向使用髖關節或跨步策略，而非足踝策略；足踝策略適用於小幅、穩定支持面。\n❌ (B) 干擾小於穩定界限且支持面穩定時應傾向足踝策略，而非髖關節策略。\n❌ (C) 跨步策略用於干擾大或支持面不穩時，非小干擾、穩定支持面時使用。\n📚 出處：神經物理治療學－平衡動作策略（足踝、髖、跨步策略）與固定/改變支撐策略。"
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "在檢查過程中發現病患無法獨立完成轉位（transfer）；若依據國際功能性分類（internationalclassification of functioning, disability and health）模型，此種現象應屬於下列那一個層級的異常？",
+   "q": "在檢查過程中發現病患無法獨立完成轉位（transfer）；若依據國際功能性分類（international classification of functioning, disability and health）模型，此種現象應屬於下列那一個層級的異常？",
    "o": [
     "細胞（cellular）",
     "身體功能或構造（body structure or function）",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt4'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "根據世界衛生組織訂立之功能、失能與健康之國際分類法（International Classification ofFunctioning, Disability and Health），測量關節活動度應屬於那一個階層？",
+   "q": "根據世界衛生組織訂立之功能、失能與健康之國際分類法（International Classification of Functioning, Disability and Health），測量關節活動度應屬於那一個階層？",
    "o": [
     "身體功能與結構",
     "活動能力",

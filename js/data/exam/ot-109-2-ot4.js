@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "DSM-5對思覺失調症的診斷標準做了那些調整？①刪除疾病之亞型分類 ②準則A沿用DSM-IV之規範 ③準則C刪除症狀須持續出現6個月的規範 ④概念上不再採用許耐德一級症狀的聽幻覺（Schneiderian first-rankauditory hallucinations）之概念",
+   "q": "DSM-5對思覺失調症的診斷標準做了那些調整？①刪除疾病之亞型分類 ②準則A沿用DSM-IV之規範 ③準則C刪除症狀須持續出現6個月的規範 ④概念上不再採用許耐德一級症狀的聽幻覺（Schneiderian first-rank auditory hallucinations）之概念",
    "o": [
     "①③",
     "①④",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "依據DSM-5，下列那項診斷被歸類在侵擾行為、衝動控制及行為規範障礙症（Disruptive, Impulse-Control, andConduct Disorders）中的診斷類群，且與「外向（externalizing）」行為規範障礙症類群及「物質相關及成癮障礙症」兩者有密切關聯？",
+   "q": "依據DSM-5，下列那項診斷被歸類在侵擾行為、衝動控制及行為規範障礙症（Disruptive, Impulse-Control, and Conduct Disorders）中的診斷類群，且與「外向（externalizing）」行為規範障礙症類群及「物質相關及成癮障礙症」兩者有密切關聯？",
    "o": [
     "反社會型人格障礙症（Antisocial Personality Disorder）",
     "注意力不足／過動症（Attention-Deficit/Hyperactivity Disorder）",

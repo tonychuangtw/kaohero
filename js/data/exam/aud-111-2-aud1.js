@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "聽覺上行路徑（ascending auditory pathways）由遠端（distal）到近端（proximal）之順序，下列何者正確？①聽神經（auditory nerve） ②耳蝸神經核（cochlear nuclei） ③上橄欖核複合體（superior olivarycomplex） ④下丘（inferior colliculus） ⑤外側蹄系（lateral lemniscus） ⑥內側膝狀體（medialgeniculate body） ⑦聽覺皮質（auditory cortex）",
+   "q": "聽覺上行路徑（ascending auditory pathways）由遠端（distal）到近端（proximal）之順序，下列何者正確？①聽神經（auditory nerve） ②耳蝸神經核（cochlear nuclei） ③上橄欖核複合體（superior olivary complex） ④下丘（inferior colliculus） ⑤外側蹄系（lateral lemniscus） ⑥內側膝狀體（medial geniculate body） ⑦聽覺皮質（auditory cortex）",
    "o": [
     "①②③⑤④⑥⑦",
     "①②③④⑤⑥⑦",
@@ -423,7 +423,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "一週期振動波（complex periodic vibration）之時間–位移圖示如下，關於 frequency、period 及 peakamplitude 敘述，何者正確？",
+   "q": "一週期振動波（complex periodic vibration）之時間–位移圖示如下，關於 frequency、period 及 peak amplitude 敘述，何者正確？",
    "o": [
     "frequency 為 200 Hz，period 為 5 msec，peak amplitude 為 10 mm",
     "frequency 為 100 Hz，period 為 5 msec，peak amplitude 為 10 mm",
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "正弦波的振幅（amplitude）大小關係為何？①波峰振幅（peak amplitude） ②峰間振幅（peak-to-peakamplitude） ③均方根振幅（root mean square amplitude）",
+   "q": "正弦波的振幅（amplitude）大小關係為何？①波峰振幅（peak amplitude） ②峰間振幅（peak-to-peak amplitude） ③均方根振幅（root mean square amplitude）",
    "o": [
     "①＞②＞③",
     "②＞①＞③",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud1'] = {
    "q": "關於耳間衰減（interaural attenuation）與跨聽（cross hearing）的敘述，下列何者正確？",
    "o": [
     "測試氣導聽力時，給予測試耳純音強度值減去耳間衰減值後小於非測試耳骨導閾值（bone-，就會發生跨聽conduction threshold）",
-    "使用插入型耳機（insert earphone）測試氣導聽力時，在 250 到 1000 Hz 間的最小耳間衰減（minimalinteraural attenuation）值皆小於 40 dB",
+    "使用插入型耳機（insert earphone）測試氣導聽力時，在 250 到 1000 Hz 間的最小耳間衰減（minimal interaural attenuation）值皆小於 40 dB",
     "使用覆耳式耳機（supra-aural phone）測試氣導聽力時，在 250 到 1000 Hz 間最小耳間衰減值皆大於40 dB",
     "在不同頻率下骨導最小耳間衰減值皆為 10 dB"
    ],
@@ -662,10 +662,10 @@ window.APP_EXAM_PAPERS['aud-111-2-aud1'] = {
    "type": "single",
    "q": "關於人類聽覺方向辨識（directional hearing）的敘述，何者錯誤？",
    "o": [
-    "對於高頻率的聲音，水平方向（horizontal azimuth）的聽覺辨識主要是靠兩耳間的強度差別（interauralintensity difference, IID）",
-    "對於低頻率的聲音，水平方向的聽覺辨識主要是靠兩耳間聲波到達的時間差（interaural timedifferences, ITD）",
+    "對於高頻率的聲音，水平方向（horizontal azimuth）的聽覺辨識主要是靠兩耳間的強度差別（interaural intensity difference, IID）",
+    "對於低頻率的聲音，水平方向的聽覺辨識主要是靠兩耳間聲波到達的時間差（interaural time differences, ITD）",
     "聽覺系統也像視覺系統一樣有盲點，尤其是對於身體中線前後音源的判斷會有混淆的情形（front-back confusion），尤其是 2000～4000 Hz 的聲音",
-    "人類的聽覺對於水平方向的辨識，主要是靠不同的頭部相關轉換函數（head related transfer function,HRTF）造成的頻譜線索（spectral cue）來判斷"
+    "人類的聽覺對於水平方向的辨識，主要是靠不同的頭部相關轉換函數（head related transfer function, HRTF）造成的頻譜線索（spectral cue）來判斷"
    ],
    "a": 3,
    "exp": "✅ (D) 判斷水平面上聲源偏左或偏右，主要利用兩耳的時間差與音強差。耳廓造成的頻譜線索對分辨前後與高低尤其重要。\n❌ (A) 高頻波長短，頭影使遠側耳聲級明顯降低，可用於判斷左右。\n❌ (B) 低頻聲容易繞過頭部，兩耳音強相近，此時到達時間差更有用。\n❌ (C) 正前與正後的聲源可產生相近的雙耳線索。若只有 2～4 kHz 的窄頻聲，可用的耳廓頻譜線索有限，容易混淆。\n📚 出處：聲源定位的雙重理論、耳廓頻譜線索與前後混淆"

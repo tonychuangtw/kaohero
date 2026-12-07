@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['dtt-111-2-dtt3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "活動局部義齒製作使用半可調型咬合器（semi-adjustable articulator）時，有關面弓轉移（facebowtransfer）之臨床意義及技工操作上，下列敘述何者錯誤？",
+   "q": "活動局部義齒製作使用半可調型咬合器（semi-adjustable articulator）時，有關面弓轉移（facebow transfer）之臨床意義及技工操作上，下列敘述何者錯誤？",
    "o": [
     "臨床上以面弓記錄人體上顎牙弓與下顎髁頭（condylar head）的立體關係",
     "臨床上找出下顎運動真實樞紐軸（true hinge axis）路徑，並以面弓轉移至咬合器",

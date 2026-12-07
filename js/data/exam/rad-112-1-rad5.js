@@ -689,7 +689,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "針對子宮頸癌，可執行下列那些放射治療模式？①low dose rate brachytherapy ②gamma knife stereotacticradiosurgery ③high dose rate brachytherapy ④external beam radiotherapy",
+   "q": "針對子宮頸癌，可執行下列那些放射治療模式？①low dose rate brachytherapy ②gamma knife stereotactic radiosurgery ③high dose rate brachytherapy ④external beam radiotherapy",
    "o": [
     "①②③",
     "②③④",
@@ -856,7 +856,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列最適當的電腦斷層模擬（CT simulation）流程順序為何？①驗證（verification） ②治療靶區的定位（localization of targets） ③靶體積輪廓描繪（contouring of target volume） ④病人固定（patientimmobilization） ⑤電腦斷層掃描（CT scan）",
+   "q": "下列最適當的電腦斷層模擬（CT simulation）流程順序為何？①驗證（verification） ②治療靶區的定位（localization of targets） ③靶體積輪廓描繪（contouring of target volume） ④病人固定（patient immobilization） ⑤電腦斷層掃描（CT scan）",
    "o": [
     "④⑤②③①",
     "⑤②③④①",

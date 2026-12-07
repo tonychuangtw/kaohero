@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent6'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "腦性麻痺病人接受牙科診療時，需特別注意不可讓病人的頭突然後仰是因為下列那一個原始反射（primitivereflex）仍然存在的關係？",
+   "q": "腦性麻痺病人接受牙科診療時，需特別注意不可讓病人的頭突然後仰是因為下列那一個原始反射（primitive reflex）仍然存在的關係？",
    "o": [
     "驚嚇反射（startle reflex）",
     "強直性迷路反射（tonic labyrinthine reflex）",
@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "某研究針對國小學童進行含氟漱口水防齲試驗，受邀參加的學童，其家長需填寫知情同意書（informedconsent）。下列有關知情同意書之敘述何者錯誤？",
+   "q": "某研究針對國小學童進行含氟漱口水防齲試驗，受邀參加的學童，其家長需填寫知情同意書（informed consent）。下列有關知情同意書之敘述何者錯誤？",
    "o": [
     "同意書內容需說明此試驗進行的期間與方法",
     "同意書內容不需說明使用含氟漱口水可能造成的風險",
@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "在牙醫診療時，「圓形頭顱、鼻樑塌下、手掌有單一貫通紋」比較可能是下列那一種特殊需求（specialneeds）者的特徵？",
+   "q": "在牙醫診療時，「圓形頭顱、鼻樑塌下、手掌有單一貫通紋」比較可能是下列那一種特殊需求（special needs）者的特徵？",
    "o": [
     "腦性麻痺（celebral palsy）",
     "癲癇（epilepsy）",

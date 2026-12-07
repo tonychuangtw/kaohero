@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c023'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "在辛德蘭（Hindelang）等人提出之「生活方式暴露被害理論」（A Lifestyle/Exposure Model of PersonalVictimization），指出個人在社會的適應情形，會受下列何因素之影響？",
+   "q": "在辛德蘭（Hindelang）等人提出之「生活方式暴露被害理論」（A Lifestyle/Exposure Model of Personal Victimization），指出個人在社會的適應情形，會受下列何因素之影響？",
    "o": [
     "理性選擇",
     "社交接觸",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c023'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "美國最早期的幫派研究者亞伯蘭斯基（Yablansky）認為，青少年幫派是一種「擬近團體」（NearGroup），此種團體具有下列何種特色？",
+   "q": "美國最早期的幫派研究者亞伯蘭斯基（Yablansky）認為，青少年幫派是一種「擬近團體」（Near Group），此種團體具有下列何種特色？",
    "o": [
     "對外在社區充滿敵意和攻擊傾向",
     "越是具有反社會人格的青少年，越可能是團體的邊際成員（marginal members）",

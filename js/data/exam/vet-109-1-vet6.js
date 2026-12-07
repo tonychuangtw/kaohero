@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['vet-109-1-vet6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "食入生豬肉時，可能感染那些寄生蟲？①Trichinella spiralis ②Cysticercus cellulosae ③Sarcocystisbovihominis ④Sarcocystis suihominis",
+   "q": "食入生豬肉時，可能感染那些寄生蟲？①Trichinella spiralis ②Cysticercus cellulosae ③Sarcocystis bovihominis ④Sarcocystis suihominis",
    "o": [
     "①②③",
     "②③④",

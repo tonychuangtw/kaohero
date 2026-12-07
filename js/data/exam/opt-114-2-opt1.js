@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為維持視網膜色素上皮細胞（retina pigment epithelium）與神經視網膜（neural retina）彼此附著之因素？①細胞骨架（cytoskeleton）連接 ②結締組織（connective tissue） ③粘性蛋白多醣（viscousproteoglycans） ④靜電力（electrostatic forces）",
+   "q": "下列何者為維持視網膜色素上皮細胞（retina pigment epithelium）與神經視網膜（neural retina）彼此附著之因素？①細胞骨架（cytoskeleton）連接 ②結締組織（connective tissue） ③粘性蛋白多醣（viscous proteoglycans） ④靜電力（electrostatic forces）",
    "o": [
     "①③",
     "②③",
@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "32 歲女性，最近常覺得視力模糊、體重增加、月經週期不規則。視野檢查發現雙眼顳側偏盲（bitemporalhemianopia），磁振造影檢查發現有 3 公分大的腦下垂體腫瘤。視覺的症狀是腫瘤壓到視覺路徑的那一部分？腫瘤的相對位置為何？",
+   "q": "32 歲女性，最近常覺得視力模糊、體重增加、月經週期不規則。視野檢查發現雙眼顳側偏盲（bitemporal hemianopia），磁振造影檢查發現有 3 公分大的腦下垂體腫瘤。視覺的症狀是腫瘤壓到視覺路徑的那一部分？腫瘤的相對位置為何？",
    "o": [
     "壓迫到視交叉（optic chiasma），腫瘤在視交叉的上方",
     "壓迫到視放射（optic radiation） ，腫瘤在視放射的上方",
@@ -283,7 +283,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者血管源自於眼動脈血管分支（branches of ophthalmic artery）？①睫狀後短動脈（short posteriorciliary artery） ②睫狀後長動脈（long posterior ciliary artery） ③中心視網膜動脈（central retinal artery）④淚腺動脈（lacrimal artery）",
+   "q": "下列何者血管源自於眼動脈血管分支（branches of ophthalmic artery）？①睫狀後短動脈（short posterior ciliary artery） ②睫狀後長動脈（long posterior ciliary artery） ③中心視網膜動脈（central retinal artery）④淚腺動脈（lacrimal artery）",
    "o": [
     "僅①",
     "僅①②",

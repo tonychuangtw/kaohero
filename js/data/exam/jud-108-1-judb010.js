@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['jud-108-1-judb010'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有關西克斯（Graham M. Sykes）與瑪札（David Matza）提出的中立化技術理論（Techniques ofNeutralization Theory），下列敘述何者錯誤？",
+   "q": "有關西克斯（Graham M. Sykes）與瑪札（David Matza）提出的中立化技術理論（Techniques of Neutralization Theory），下列敘述何者錯誤？",
    "o": [
     "對犯罪責任的否定",
     "對所屬團體或同儕高度忠誠",

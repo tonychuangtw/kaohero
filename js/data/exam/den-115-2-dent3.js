@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "關於學者 Lang & Tonetti 提出的功能性圖（funtional diagram）對於牙周風險評估（periodontal riskassessment）的敘述，下列何者錯誤？",
+   "q": "關於學者 Lang & Tonetti 提出的功能性圖（funtional diagram）對於牙周風險評估（periodontal risk assessment）的敘述，下列何者錯誤？",
    "o": [
     "在積極治療前進行「齒槽骨喪失百分比與年紀的比例（BL%/age）」評估，比在牙周維護期進行評估更準確",
     "如果有超過 8 顆牙齒喪失可被考慮為高度風險（high risk）",

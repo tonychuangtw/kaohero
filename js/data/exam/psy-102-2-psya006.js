@@ -110,7 +110,7 @@ window.APP_EXAM_PAPERS['psy-102-2-psya006'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Barlow 發展的恐慌控制療法（panic control treatment）和治療恐慌症的實境暴露療法（in vivo exposuretherapy）的區別之一為何？",
+   "q": "Barlow 發展的恐慌控制療法（panic control treatment）和治療恐慌症的實境暴露療法（in vivo exposure therapy）的區別之一為何？",
    "o": [
     "前者有治療師陪伴病人做「現實測試（reality testing）」的活動",
     "前者對恐慌發作的內在感覺（interoceptive sensations）進行暴露",
@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['psy-102-2-psya006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "依據 Kring、Neale 及 Davidson（2010）的歸納，下列有關 DSM-IV-TR 性別在性功能障礙（SexualDysfunctions）及性倒錯（Paraphilias）的敘述，何者正確？",
+   "q": "依據 Kring、Neale 及 Davidson（2010）的歸納，下列有關 DSM-IV-TR 性別在性功能障礙（Sexual Dysfunctions）及性倒錯（Paraphilias）的敘述，何者正確？",
    "o": [
     "性慾望疾患（sexual desire disorders）是女性特有的性功能障礙",
     "性虐待（sexual sadism）是男性特有的性倒錯",

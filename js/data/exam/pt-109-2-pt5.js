@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "患者抱怨頸部左側感覺異常及左手長期感到麻、痠痛、手部冰冷等症狀。治療師執行艾倫氏測試（Allenmaneuver）和萊特氏測試（Wright test）皆為陽性反應，脈搏變小甚至不見，則可能是下列那種問題？",
+   "q": "患者抱怨頸部左側感覺異常及左手長期感到麻、痠痛、手部冰冷等症狀。治療師執行艾倫氏測試（Allen maneuver）和萊特氏測試（Wright test）皆為陽性反應，脈搏變小甚至不見，則可能是下列那種問題？",
    "o": [
     "小面關節症候群",
     "頸椎骨刺",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt5'] = {
    "q": "患者接受盂肱關節人工關節置換（glenohumeral joint arthroplasty）術1個月後進入第二階段復原期。下列物理治療計畫內容，何者最符合此時期目標？",
    "o": [
     "須以吊帶（sling）保護，以避免產生脫位",
-    "可在肩胛平面（scapular plane）執行旋轉肌群（rotator cuff）的次大阻力等長收縮（submaximal isometriccontraction）訓練",
+    "可在肩胛平面（scapular plane）執行旋轉肌群（rotator cuff）的次大阻力等長收縮（submaximal isometric contraction）訓練",
     "可用第一級（grade I）的關節鬆動術來增加關節活動度",
     "加強肘關節與腕關節的被動牽拉，維持其柔軟度"
    ],
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "有關接受以髕骨肌腱進行膝前十字韌帶重建手術者，其術後加速膝關節復健計畫（accelerated kneerehabilitation protocol），下列何者不是初期的物理治療項目 ？",
+   "q": "有關接受以髕骨肌腱進行膝前十字韌帶重建手術者，其術後加速膝關節復健計畫（accelerated knee rehabilitation protocol），下列何者不是初期的物理治療項目 ？",
    "o": [
     "股四頭肌開放鏈阻力運動",
     "於膝關節活動度中段（midrange）執行股四頭肌主動運動",
@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "訓練一單側下肢截肢患者行走時，發現在步態站立期會出現義肢側的承重不足（insufficient weight bearingthrough prosthesis）現象，可能與下列那些原因有關？①殘肢疼痛 ②義肢太短 ③承筒不合 ④殘肢肌力不足 ⑤義肢膝關節不穩",
+   "q": "訓練一單側下肢截肢患者行走時，發現在步態站立期會出現義肢側的承重不足（insufficient weight bearing through prosthesis）現象，可能與下列那些原因有關？①殘肢疼痛 ②義肢太短 ③承筒不合 ④殘肢肌力不足 ⑤義肢膝關節不穩",
    "o": [
     "①②③④",
     "②④⑤",

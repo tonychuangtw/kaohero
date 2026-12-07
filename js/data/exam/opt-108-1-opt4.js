@@ -115,7 +115,7 @@ window.APP_EXAM_PAPERS['opt-108-1-opt4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "配戴者的虹膜可視直徑（horizontal visible iris diameter, HVID）為 11 mm，角膜弧度之平 K（keratometricreading）為 7.95 mm，下列那個軟式隱形眼鏡較適合？",
+   "q": "配戴者的虹膜可視直徑（horizontal visible iris diameter, HVID）為 11 mm，角膜弧度之平 K（keratometric reading）為 7.95 mm，下列那個軟式隱形眼鏡較適合？",
    "o": [
     "直徑 12 mm，基弧 8.7 mm",
     "直徑 13 mm，基弧 8.3 mm",
@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['opt-108-1-opt4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "某人所配戴的眼鏡為方框，瞳距為 64 mm，其鏡框的水平寬度為 50 mm，鏡片間距（distance between lenses,DBL）為 22 mm，則每個鏡片所需的移心量為何？",
+   "q": "某人所配戴的眼鏡為方框，瞳距為 64 mm，其鏡框的水平寬度為 50 mm，鏡片間距（distance between lenses, DBL）為 22 mm，則每個鏡片所需的移心量為何？",
    "o": [
     "3 mm，向外",
     "4 mm，向內",

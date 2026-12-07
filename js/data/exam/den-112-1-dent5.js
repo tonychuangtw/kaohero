@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent5'] = {
    "q": "關於口腔黏膜的性質，下列敘述何者錯誤？",
    "o": [
     "硬腭（hard palate）的黏膜是屬於咀嚼性黏膜（masticatory mucosa）",
-    "殘嵴（residual ridge）的黏膜是由複層柱狀上皮（stratified columnar epithelium）以及固有層（laminapropria）所組成",
+    "殘嵴（residual ridge）的黏膜是由複層柱狀上皮（stratified columnar epithelium）以及固有層（lamina propria）所組成",
     "黏膜下層（submucosa）的厚度太薄時，軟組織會變得比較沒彈性而黏膜容易受傷",
     "配戴全口義齒的患者，夜間將義齒移除而使黏膜有6到8小時的休息時，將可以增加黏膜上皮角化現象與降低黏膜下層（submucosa）發炎情形"
    ],
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "一個全口義齒的病患若有較大的髁頭導引（condylar guidance），下列何種選擇較易達到平衡咬合（balancedocclusion）？",
+   "q": "一個全口義齒的病患若有較大的髁頭導引（condylar guidance），下列何種選擇較易達到平衡咬合（balanced occlusion）？",
    "o": [
     "若病人能接受的話，增加前牙的垂直覆蓋（overbite）",
     "減緩前後的補償曲線（compensating curve）",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個區域在可撤式局部義齒製作翻製耐火模型（refractory cast）時，主模型需進行平行堵凹（parallelblockout）？ ①支柱牙作為引導面（guiding plane）的鄰接面 ②金屬支架小連接體（minor connector）覆蓋的區域 ③槓鈎（bar clasp）覆蓋牙齦的區域",
+   "q": "下列那一個區域在可撤式局部義齒製作翻製耐火模型（refractory cast）時，主模型需進行平行堵凹（parallel blockout）？ ①支柱牙作為引導面（guiding plane）的鄰接面 ②金屬支架小連接體（minor connector）覆蓋的區域 ③槓鈎（bar clasp）覆蓋牙齦的區域",
    "o": [
     "僅①②",
     "僅②③",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "關於可撤式局部義齒內藏式咬合鈎靠（internal occlusal rest）的敘述，下列何者正確？①提供義齒最主要的固位（retention） ②可以省略頰側牙鈎（buccal clasp） ③固位功能類似內藏式附連體（internalattachment） ④適用於牙齒支持（tooth supported）的可撤式局部義齒",
+   "q": "關於可撤式局部義齒內藏式咬合鈎靠（internal occlusal rest）的敘述，下列何者正確？①提供義齒最主要的固位（retention） ②可以省略頰側牙鈎（buccal clasp） ③固位功能類似內藏式附連體（internal attachment） ④適用於牙齒支持（tooth supported）的可撤式局部義齒",
    "o": [
     "僅①③",
     "僅②④",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下顎進行右側向運動（right lateral movement）時，工作側（functional side）可能的接觸位置，下列何者正確？①工作側上顎後牙頰側咬頭舌斜面（lingual incline）接觸工作側下顎後牙頰側咬頭頰斜面（buccalincline） ②工作側上顎後牙頰側咬頭舌斜面（lingual incline）接觸工作側下顎後牙頰側咬頭舌斜面（lingualincline） ③工作側上顎後牙舌側咬頭舌斜面（lingual incline）接觸工作側下顎後牙舌側咬頭頰斜面（buccalincline） ④工作側上顎後牙舌側咬頭舌斜面（lingual incline）接觸工作側下顎後牙頰側咬頭頰斜面（buccalincline）",
+   "q": "下顎進行右側向運動（right lateral movement）時，工作側（functional side）可能的接觸位置，下列何者正確？①工作側上顎後牙頰側咬頭舌斜面（lingual incline）接觸工作側下顎後牙頰側咬頭頰斜面（buccal incline） ②工作側上顎後牙頰側咬頭舌斜面（lingual incline）接觸工作側下顎後牙頰側咬頭舌斜面（lingual incline） ③工作側上顎後牙舌側咬頭舌斜面（lingual incline）接觸工作側下顎後牙舌側咬頭頰斜面（buccal incline） ④工作側上顎後牙舌側咬頭舌斜面（lingual incline）接觸工作側下顎後牙頰側咬頭頰斜面（buccal incline）",
    "o": [
     "①③",
     "②④",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情形的發生較易造成顳顎關節（temporomandibular joint）髁盤複合體（condyle-disc complex）紊亂？①關節盤側韌帶（disc collateral ligament）的延長（elongation） ②下關節盤後層（inferior retrodiscallamina) 的延長（elongation） ③關節盤後緣（posterior border）變厚 ④上外翼肌（superior lateral pterygoidmuscle）收縮",
+   "q": "下列何種情形的發生較易造成顳顎關節（temporomandibular joint）髁盤複合體（condyle-disc complex）紊亂？①關節盤側韌帶（disc collateral ligament）的延長（elongation） ②下關節盤後層（inferior retrodiscal lamina) 的延長（elongation） ③關節盤後緣（posterior border）變厚 ④上外翼肌（superior lateral pterygoid muscle）收縮",
    "o": [
     "僅①②",
     "僅③④",
@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列造成急性異常咬合（acute malocclusion）的敘述何者正確？①上外翼肌（superior lateral pterygoidmuscle）肌肉痙攣（muscle spasm），造成同側後牙無接觸 ②內翼肌（medial pterygoid muscle）肌肉痙攣（muscle spasm），造成同側後牙無接觸 ③顳顎關節關節腔注射玻尿酸，造成同側後牙無接觸 ④關節盤後炎（retrodiscitis），造成同側後牙無接觸",
+   "q": "下列造成急性異常咬合（acute malocclusion）的敘述何者正確？①上外翼肌（superior lateral pterygoid muscle）肌肉痙攣（muscle spasm），造成同側後牙無接觸 ②內翼肌（medial pterygoid muscle）肌肉痙攣（muscle spasm），造成同側後牙無接觸 ③顳顎關節關節腔注射玻尿酸，造成同側後牙無接觸 ④關節盤後炎（retrodiscitis），造成同側後牙無接觸",
    "o": [
     "僅①③",
     "②④",

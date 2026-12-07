@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt1'] = {
     "長度等同於脊柱（vertebral column）",
     "直徑由枕骨大孔（foramen magnum）處依序往末端逐漸變小",
     "脊髓由三層腦脊膜（meninges）包覆，且硬膜（dura mater）外面有硬膜外腔（epidural space）",
-    "感覺神經纖維經常於白質（white matter）處與運動神經元形成突觸（synapse），負責脊髓反射（spinalreflex）"
+    "感覺神經纖維經常於白質（white matter）處與運動神經元形成突觸（synapse），負責脊髓反射（spinal reflex）"
    ],
    "a": 2,
    "exp": "✅ (C) 脊髓由硬膜、蜘蛛膜、軟膜三層腦脊膜包覆，硬膜與脊椎骨膜間為硬膜外腔，內含脂肪與靜脈叢。\n❌ (A) 脊髓長度不及脊柱，成人約至L1–L2高度，故脊柱較長。\n❌ (B) 脊髓並非由枕骨大孔往末端遞減，頸段與腰段有膨大（頸膨大、腰膨大）。\n❌ (D) 感覺與運動神經元之突觸形成於灰質（gray matter），非白質。\n📚 出處：Moore's Clinically Oriented Anatomy，脊髓與腦脊膜（spinal cord and meninges）"
@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt1'] = {
    "type": "single",
    "q": "下列關於三叉神經（trigeminal nerve）及其分支的敘述，何者錯誤？",
    "o": [
-    "三叉神經屬於純感覺神經，當三叉神經與其分支因壓迫或發炎而受到刺激，即為三叉神經痛（trigeminalneuralgia）",
+    "三叉神經屬於純感覺神經，當三叉神經與其分支因壓迫或發炎而受到刺激，即為三叉神經痛（trigeminal neuralgia）",
     "上排牙齒的感覺主要由上頜支（maxillary nerve）負責傳遞",
     "三叉神經的下頜支（mandibular nerve）若受傷，將導致下嘴唇皮膚與前三分之二舌頭的觸覺、溫痛覺與本體感覺喪失",
     "上眼皮、角膜、額頭、前半部頭皮及鼻腔上半部的一般感覺由三叉神經的眼支（ophthalmic nerve）負責傳遞"
@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt1'] = {
     "腎上腺髓質（adrenal medulla）由外而內共有三層，這三層圍繞著中央靜脈（central vein）",
     "腎上腺皮質網狀帶（zona reticularis）位於皮質最外層，為分支網狀（branching network）的結構",
     "腎上腺髓質主要的細胞為嗜鉻細胞（chromaffin cells），分泌腎上腺素（epinephrine），為交感神經（sympathetic nerve）所控制",
-    "腎上腺皮質主要分泌腎上腺素（epinephrine），受腦下腺分泌的促腎上腺皮質激素（adrenocorticotropichormone）所調控"
+    "腎上腺皮質主要分泌腎上腺素（epinephrine），受腦下腺分泌的促腎上腺皮質激素（adrenocorticotropic hormone）所調控"
    ],
    "a": 2,
    "exp": "✅ (C) 腎上腺髓質以嗜鉻細胞（chromaffin cells）為主，受交感節前神經支配，分泌腎上腺素與正腎上腺素。\n❌ (A) 三層分帶為腎上腺皮質（球狀帶、束狀帶、網狀帶）之結構，非髓質。\n❌ (B) 網狀帶（zona reticularis）位於皮質最內層，非最外層。\n❌ (D) 腎上腺皮質分泌皮質醇等類固醇，受ACTH調控；腎上腺素由髓質分泌。\n📚 出處：Guyton and Hall Textbook of Medical Physiology，腎上腺（adrenal gland）"
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt1'] = {
     "漏斗部（infundibulum）內含神經軸突與血管，將腦下垂體的後葉與下視丘相連",
     "產生血管加壓素（vasopressin）的神經，其細胞核位於下視丘，神經末梢則終止於腦下垂體後葉",
     "腦下垂體前葉分泌生長激素（growth hormone）、促甲狀腺素（thyroid-stimulating hormone, TSH）、腎上腺皮質促素（adrenocorticotropic hormone, ACTH）",
-    "腦下垂體前葉分泌荷爾蒙的功能，是由來自下視丘之神經軸突釋放的促腦下垂體激素（hypophysiotropichormones）所調節"
+    "腦下垂體前葉分泌荷爾蒙的功能，是由來自下視丘之神經軸突釋放的促腦下垂體激素（hypophysiotropic hormones）所調節"
    ],
    "a": 3,
    "exp": "✅ (D) 腦下垂體前葉由下視丘分泌的促腦下垂體激素（hypophysiotropic hormones）經下視丘－腦下垂體門脈系統（血液）調節，而非由神經軸突直接釋放，故D敘述錯誤。\n❌ (A) 漏斗部含神經軸突與血管，正確。\n❌ (B) 血管加壓素神經元位於下視丘（視上核、室旁核），末梢終止於後葉，正確。\n❌ (C) 前葉分泌GH、TSH、ACTH等，正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》下視丘－腦下垂體軸章節"
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "人坐在機艙內，當飛機在跑道上加速前進準備起飛時，於起飛離地前偵測人體直線加速度（linearacceleration）的主要偵測器最有可能為下列何者？",
+   "q": "人坐在機艙內，當飛機在跑道上加速前進準備起飛時，於起飛離地前偵測人體直線加速度（linear acceleration）的主要偵測器最有可能為下列何者？",
    "o": [
     "半規管的壺腹（ampulla）",
     "耳石（otolith）系統中的聽斑（maculae）",
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt1'] = {
    "type": "single",
    "q": "以手握鐵錘敲釘子時所產生的動作，下列何者錯誤？",
    "o": [
-    "橈側偏移動作之主要動作肌包含橈側屈腕肌（flexor carpi radialis）與橈側伸腕短肌（extensor carpi radialisbrevis）",
+    "橈側偏移動作之主要動作肌包含橈側屈腕肌（flexor carpi radialis）與橈側伸腕短肌（extensor carpi radialis brevis）",
     "動作軸軌跡位於頭狀體（capitate）",
     "橈側偏移動作之協同肌包含屈拇短肌（flexor pollicis brevis）",
     "尺側偏移動作之主要動作肌包含尺側屈腕肌（flexor carpi ulnaris）與尺側伸腕肌（extensor carpi ulnaris）"

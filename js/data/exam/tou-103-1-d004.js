@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "The world-class Kruger National Park, known for its ＿＿＿ of wildlife, has an astonishing variety andnumber of animals.",
+   "q": "The world-class Kruger National Park, known for its ＿＿＿ of wildlife, has an astonishing variety and number of animals.",
    "o": [
     "breakdown",
     "diversity",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "We arrived at the airport two hours before ＿＿＿ in order to check in, but we were told that we could notdo so as the flight was overbooked.",
+   "q": "We arrived at the airport two hours before ＿＿＿ in order to check in, but we were told that we could not do so as the flight was overbooked.",
    "o": [
     "demand",
     "departure",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "to the theme park and a ten minutes’ stroll from it, the hotel offers you the best location for yourholiday accommodation.",
+   "q": "to the theme park and a ten minutes’ stroll from it, the hotel offers you the best location for your holiday accommodation.",
    "o": [
     "Adjacent",
     "Aggressive",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "An airline ＿＿＿ travelling in secret should act normally first and then test the flight attendant withabnormal behaviors such as being drunk, noisy, or difficult to please.",
+   "q": "An airline ＿＿＿ travelling in secret should act normally first and then test the flight attendant with abnormal behaviors such as being drunk, noisy, or difficult to please.",
    "o": [
     "individual",
     "inspector",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Provision for people with disabilities on public transport is only average in this city, although some newbuses are now wheelchair- ＿＿＿ .",
+   "q": "Provision for people with disabilities on public transport is only average in this city, although some new buses are now wheelchair- ＿＿＿ .",
    "o": [
     "accessible",
     "correlative",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Ask for ＿＿＿ before you take close-up photographs of people, and if payment is requested, either pay upor put the camera away.",
+   "q": "Ask for ＿＿＿ before you take close-up photographs of people, and if payment is requested, either pay up or put the camera away.",
    "o": [
     "capital",
     "justice",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Under this travel insurance plan, you are ＿＿＿ to make a claim when your journey has to be cancelled forreasons beyond your control.",
+   "q": "Under this travel insurance plan, you are ＿＿＿ to make a claim when your journey has to be cancelled for reasons beyond your control.",
    "o": [
     "dispensable",
     "eligible",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Stroll west from the Maritime Museum along the waterfront and you will soon ＿＿＿ the AmsterdamCenter for Architecture.",
+   "q": "Stroll west from the Maritime Museum along the waterfront and you will soon ＿＿＿ the Amsterdam Center for Architecture.",
    "o": [
     "chase",
     "hold",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "In the United States, about 1.8 million people in the ＿＿＿ industry work in establishments such as hotels,restaurants, casinos, and amusement parks.",
+   "q": "In the United States, about 1.8 million people in the ＿＿＿ industry work in establishments such as hotels, restaurants, casinos, and amusement parks.",
    "o": [
     "hospitality",
     "missionary",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Budget airlines boosted their ＿＿＿ of passenger traffic to nearly 40% last year; at the same time majortraditional airlines saw lower volumes.",
+   "q": "Budget airlines boosted their ＿＿＿ of passenger traffic to nearly 40% last year; at the same time major traditional airlines saw lower volumes.",
    "o": [
     "flow",
     "model",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "The climate in the city is tropical, with monthly ＿＿＿ temperatures in the range of 19 to 29 degrees andrelative humidity between 70 and 80%.",
+   "q": "The climate in the city is tropical, with monthly ＿＿＿ temperatures in the range of 19 to 29 degrees and relative humidity between 70 and 80%.",
    "o": [
     "mean",
     "plain",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Once we were seated at the restaurant, it took almost no time before big bamboo steamers full of dumplingsarrived, along with ＿＿＿ on how to eat those xiao long bao.",
+   "q": "Once we were seated at the restaurant, it took almost no time before big bamboo steamers full of dumplings arrived, along with ＿＿＿ on how to eat those xiao long bao.",
    "o": [
     "brunches",
     "chopsticks",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Youbike is a bicycle rental service that ＿＿＿ with the MRT Easycard, and is widely thought of as the“last mile” in public transportation after you have ridden the bus, train, or MRT.",
+   "q": "Youbike is a bicycle rental service that ＿＿＿ with the MRT Easycard, and is widely thought of as the “last mile” in public transportation after you have ridden the bus, train, or MRT.",
    "o": [
     "books",
     "calls",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Taipei Zoo will accept reservations for up to 300 visitors per day to meet the panda family. Visitors withoutreservation can ＿＿＿ up for the ticket, though numbers will be limited.",
+   "q": "Taipei Zoo will accept reservations for up to 300 visitors per day to meet the panda family. Visitors without reservation can ＿＿＿ up for the ticket, though numbers will be limited.",
    "o": [
     "catch",
     "follow",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "_____ you purchase good tea, keep it in a dry cool place, avoiding direct sunshine. An airtight container is agood choice.",
+   "q": "_____ you purchase good tea, keep it in a dry cool place, avoiding direct sunshine. An airtight container is a good choice.",
    "o": [
     "After",
     "Though",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "When the 6.3 magnitude earthquake struck Taiwan, the railway administration immediately suspended trainservice ＿＿＿ it checked for any possible damage to tracks.",
+   "q": "When the 6.3 magnitude earthquake struck Taiwan, the railway administration immediately suspended train service ＿＿＿ it checked for any possible damage to tracks.",
    "o": [
     "where",
     "that",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A ＿＿＿ flight is a form of commercial flight where the departure and the arrival take place in the samecountry.",
+   "q": "A ＿＿＿ flight is a form of commercial flight where the departure and the arrival take place in the same country.",
    "o": [
     "foreign",
     "domestic",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "There are many baggage claim ＿＿＿ at most international airports. Once you have collected your baggagethere, move toward the customs clearance area.",
+   "q": "There are many baggage claim ＿＿＿ at most international airports. Once you have collected your baggage there, move toward the customs clearance area.",
    "o": [
     "escalators",
     "cylinders",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "You can buy washing machines, dishwashers, or other household ＿＿＿ on the fifth floor of thisdepartment store.",
+   "q": "You can buy washing machines, dishwashers, or other household ＿＿＿ on the fifth floor of this department store.",
    "o": [
     "pamphlets",
     "oysters",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Most countries have passed laws to protect their national ＿＿＿ such as valuable historical buildings orthings that are important to cultural preservation.",
+   "q": "Most countries have passed laws to protect their national ＿＿＿ such as valuable historical buildings or things that are important to cultural preservation.",
    "o": [
     "habitat",
     "continent",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A ＿＿＿ park is a large area of land reserved for wild animals, in which they can move freely and be seenby the public who usually drive through the park in cars.",
+   "q": "A ＿＿＿ park is a large area of land reserved for wild animals, in which they can move freely and be seen by the public who usually drive through the park in cars.",
    "o": [
     "shrine",
     "botanical",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "It is said that even today men and women still struggle to achieve a balance in their co-existence. In manyparts of the world, women are still ＿＿＿ to occupy positions previously closed to them.",
+   "q": "It is said that even today men and women still struggle to achieve a balance in their co-existence. In many parts of the world, women are still ＿＿＿ to occupy positions previously closed to them.",
    "o": [
     "striving",
     "abolishing",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Chloe McCardel, an Australian endurance athlete, had to abandon her attempt to swim from Cuba to Floridaafter she was ＿＿＿ by a jellyfish.",
+   "q": "Chloe McCardel, an Australian endurance athlete, had to abandon her attempt to swim from Cuba to Florida after she was ＿＿＿ by a jellyfish.",
    "o": [
     "stung",
     "drowned",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Many parents send their children to some after-school music programs in order to explore their musicalinterests and ＿＿＿ their talents.",
+   "q": "Many parents send their children to some after-school music programs in order to explore their musical interests and ＿＿＿ their talents.",
    "o": [
     "cultivate",
     "disguise",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Cold symptoms usually last for about a week. If the symptoms ＿＿＿ or worsen, you will want to see adoctor immediately.",
+   "q": "Cold symptoms usually last for about a week. If the symptoms ＿＿＿ or worsen, you will want to see a doctor immediately.",
    "o": [
     "postpone",
     "persist",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "The jazz concert will be held at the high school ＿＿＿ in town and is going to be one event you do notwant to miss out on.",
+   "q": "The jazz concert will be held at the high school ＿＿＿ in town and is going to be one event you do not want to miss out on.",
    "o": [
     "circumstance",
     "embassy",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "In general, drivers must be careful about walkers. Under current law, motorists must ＿＿＿ to pedestriansin a crosswalk.",
+   "q": "In general, drivers must be careful about walkers. Under current law, motorists must ＿＿＿ to pedestrians in a crosswalk.",
    "o": [
     "yield",
     "confess",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Bollywood movies have recently ＿＿＿ to a global market and drawn hundreds of millions of viewers allover the world.",
+   "q": "Bollywood movies have recently ＿＿＿ to a global market and drawn hundreds of millions of viewers all over the world.",
    "o": [
     "increased",
     "appealed",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Visitors to San Francisco this morning might be quite disappointed because the Golden Gate Bridge wasbarely ＿＿＿ through the dense fog.",
+   "q": "Visitors to San Francisco this morning might be quite disappointed because the Golden Gate Bridge was barely ＿＿＿ through the dense fog.",
    "o": [
     "durable",
     "visible",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Hawaii is a great location for all kinds of water sports. Some like to go windsurfing ＿＿＿ others like to gowater-skiing.",
+   "q": "Hawaii is a great location for all kinds of water sports. Some like to go windsurfing ＿＿＿ others like to go water-skiing.",
    "o": [
     "despite of",
     "therefore",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "More and more public ＿＿＿ stations can be found in places like restaurants, department stores, andairports. Smartphone owners can make use of them when the battery is low.",
+   "q": "More and more public ＿＿＿ stations can be found in places like restaurants, department stores, and airports. Smartphone owners can make use of them when the battery is low.",
    "o": [
     "charging",
     "hacking",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Prices of hotel rooms are very ＿＿＿ to demand, so special deals and discounts during weekdays couldalways attract more people.",
+   "q": "Prices of hotel rooms are very ＿＿＿ to demand, so special deals and discounts during weekdays could always attract more people.",
    "o": [
     "commercial",
     "frequent",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "A U.S. flight bound for New York last month experienced ＿＿＿ shortly after take-off from Houston,causing minor injuries to five crew and passengers.",
+   "q": "A U.S. flight bound for New York last month experienced ＿＿＿ shortly after take-off from Houston, causing minor injuries to five crew and passengers.",
    "o": [
     "jet lag",
     "boundaries",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "This 2.5km-long tree-lined ＿＿＿ featuring flower shops and boutiques is one of the most beautiful placesin Paris.",
+   "q": "This 2.5km-long tree-lined ＿＿＿ featuring flower shops and boutiques is one of the most beautiful places in Paris.",
    "o": [
     "colleague",
     "delicacy",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Although guests are not allowed to eat durians inside the hotel because of their offensive odor, some peoplemanage to ＿＿＿ them in.",
+   "q": "Although guests are not allowed to eat durians inside the hotel because of their offensive odor, some people manage to ＿＿＿ them in.",
    "o": [
     "calculate",
     "exclude",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "More money is needed to improve the ＿＿＿ of the nation’s rural areas including building roads andestablishing clinics.",
+   "q": "More money is needed to improve the ＿＿＿ of the nation’s rural areas including building roads and establishing clinics.",
    "o": [
     "infrastructure",
     "obstacle",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Gift ＿＿＿ refers to the act of enclosing a present in some sort of material. In many cases, it also addsmuch value to the gift.",
+   "q": "Gift ＿＿＿ refers to the act of enclosing a present in some sort of material. In many cases, it also adds much value to the gift.",
    "o": [
     "editing",
     "spelling",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Sunday is the best day to visit the market. There are many fantastic ＿＿＿ selling fresh local fruits andvegetables.",
+   "q": "Sunday is the best day to visit the market. There are many fantastic ＿＿＿ selling fresh local fruits and vegetables.",
    "o": [
     "stalls",
     "recipes",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Every year the school prepares a celebratory dinner ＿＿＿ for the graduating class. The event will be heldat San Francisco's Ritz-Carlton Hotel this year.",
+   "q": "Every year the school prepares a celebratory dinner ＿＿＿ for the graduating class. The event will be held at San Francisco's Ritz-Carlton Hotel this year.",
    "o": [
     "engagement",
     "complex",
@@ -1106,7 +1106,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following best expresses the essential information in the highlighted sentence in the secondparagraph?",
+   "q": "Which of the following best expresses the essential information in the highlighted sentence in the second paragraph?",
    "o": [
     "Many people at his university liked his suggestion.",
     "He was promoted to a better job because of his suggestion.",

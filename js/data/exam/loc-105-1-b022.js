@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b022'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "目前世界各國的國際收支表（balance of payment accounts）皆按照國際貨幣基金（International MonetaryFund）所訂定的「國際收支手冊」第五版進行編製。當國際收支表中 E 欄準備帳（reserve accounts）數值：",
+   "q": "目前世界各國的國際收支表（balance of payment accounts）皆按照國際貨幣基金（International Monetary Fund）所訂定的「國際收支手冊」第五版進行編製。當國際收支表中 E 欄準備帳（reserve accounts）數值：",
    "o": [
     "為正值時，代表本國國際收支餘額呈現赤字，本國中央銀行的外匯準備資產將會增加",
     "為正值時，代表本國國際收支餘額呈現盈餘，本國中央銀行的外匯準備資產將會減少",

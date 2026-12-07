@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['psy-103-1-psyb004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "有關 DSM-IV-TR 的類分裂性人格疾患（schizoid personality disorder）或分裂病性人格疾患（schizotypalpersonality disorder）的症狀描述，下列何者正確？",
+   "q": "有關 DSM-IV-TR 的類分裂性人格疾患（schizoid personality disorder）或分裂病性人格疾患（schizotypal personality disorder）的症狀描述，下列何者正確？",
    "o": [
     "分裂病性人格疾患個案會有怪異思想",
     "分裂病性人格疾患個案非常渴望孤獨",

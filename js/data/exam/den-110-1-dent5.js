@@ -722,7 +722,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "製作固定牙橋時，關於支柱牙牙周預後之考量，何種程度的附連喪失（attachment loss）屬於“questionableprognosis”？",
+   "q": "製作固定牙橋時，關於支柱牙牙周預後之考量，何種程度的附連喪失（attachment loss）屬於“questionable prognosis”？",
    "o": [
     "30%",
     "40%",
@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "當後牙區因長期殘嵴吸收（residual ridge resorption），而造成贋復空間極大，為了補償crown-to-implantratio，下列何種策略最佳？",
+   "q": "當後牙區因長期殘嵴吸收（residual ridge resorption），而造成贋復空間極大，為了補償crown-to-implant ratio，下列何種策略最佳？",
    "o": [
     "angled implants",
     "screw-retained FPD",
@@ -960,7 +960,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "關於咀嚼肌牽張反射（stretch reflex）的敘述，下列何者正確？①因嚼肌（masseter）中的肌梭（musclespindle）被意外拉長而引發 ②神經訊號透過三叉神經中腦核（trigeminal mesencephalic nucleus）傳入腦幹③腦幹中的三叉運動神經核（trigeminal motor nucleus）引發嚼肌收縮 ④該反射與維持下顎的靜止位置（resting position）有關",
+   "q": "關於咀嚼肌牽張反射（stretch reflex）的敘述，下列何者正確？①因嚼肌（masseter）中的肌梭（muscle spindle）被意外拉長而引發 ②神經訊號透過三叉神經中腦核（trigeminal mesencephalic nucleus）傳入腦幹③腦幹中的三叉運動神經核（trigeminal motor nucleus）引發嚼肌收縮 ④該反射與維持下顎的靜止位置（resting position）有關",
    "o": [
     "僅①④",
     "僅②③",
@@ -1034,7 +1034,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent5'] = {
    "o": [
     "總共有三組描繪平台，可以描繪受試者離心運動的軌跡與中心關係的位置",
     "使用的是動態的面弓（kinematic facebow）在垂直與水平描繪平台上，試圖記錄接近所謂樞紐軸線上髁頭運動的軌跡",
-    "利用中軸承器（central bearing device）位於口內，於前緣兩側記錄下顎離心運動描繪出中心關係（centricrelaton）位置",
+    "利用中軸承器（central bearing device）位於口內，於前緣兩側記錄下顎離心運動描繪出中心關係（centric relaton）位置",
     "在髁頭側水平描繪平台上的紀錄或軌跡，可以調整咬合器髁傾斜度（condyle inclination）"
    ],
    "a": 3,
@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent5'] = {
    "q": "關於治療可復位關節盤前移（anterior disc displacement with reduction）的敘述，何者錯誤？",
    "o": [
     "咬合裝置治療的目的，主要是在減輕關節疼痛而非確保關節盤的復位（disc recapture）",
-    "應採用前置位咬合裝置（anterior positioning appliance）來取代傳統的穩定型咬合裝置（stabilizationappliance）",
+    "應採用前置位咬合裝置（anterior positioning appliance）來取代傳統的穩定型咬合裝置（stabilization appliance）",
     "關節一般要產生適應性的變化（adaptive changes），大約要八到十周或是更久",
     "當患者的症狀逐漸緩解後，應減少配戴咬合裝置的頻率與時間"
    ],
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列那幾種情形會造成不會疼痛之張口受限（chronic mandibular hypomobility）？①肌肉攣縮（musclecontracture） ②不可復性關節盤移位（disc displacement without reduction）之急性期 ③喙狀突阻抗（coronoid impedance） ④關節腔黏連（adhesion of joint space）",
+   "q": "下列那幾種情形會造成不會疼痛之張口受限（chronic mandibular hypomobility）？①肌肉攣縮（muscle contracture） ②不可復性關節盤移位（disc displacement without reduction）之急性期 ③喙狀突阻抗（coronoid impedance） ④關節腔黏連（adhesion of joint space）",
    "o": [
     "僅①②",
     "僅②③",

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "全口義齒的咬合垂直距離（occlusal vertical dimension），通常以生理靜止位置（physiological restposition）減去 2 至 4 mm 來決定，這是以那一顆牙齒為座標的說法？",
+   "q": "全口義齒的咬合垂直距離（occlusal vertical dimension），通常以生理靜止位置（physiological rest position）減去 2 至 4 mm 來決定，這是以那一顆牙齒為座標的說法？",
    "o": [
     "第一小臼齒",
     "第一大臼齒",
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
    "type": "single",
    "q": "有關全口活動義齒的衛生清潔，下列敘述何者錯誤？",
    "o": [
-    "牙菌斑要清除，因為它是義齒性口炎（denture stomatitis）、炎性乳頭狀增生（inflammatory papillaryhyperplasia）、慢性念珠菌病（chronic candidiasis）和口臭的致病因",
+    "牙菌斑要清除，因為它是義齒性口炎（denture stomatitis）、炎性乳頭狀增生（inflammatory papillary hyperplasia）、慢性念珠菌病（chronic candidiasis）和口臭的致病因",
     "每次進食後，需將口內與義齒沖洗乾淨",
     "用軟毛牙刷及牙膏清潔義齒",
     "每天用軟毛牙刷清潔殘嵴的黏膜表面還有舌頭的背部表面（dorsal surface）"
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "關於遠伸性局部義齒（distal extension partial denture）支架的穩定作用構件（stabilizingcomponents），下列何者正確？①引導面（guiding plane） ②所有接觸垂直牙面（vertical toothsurfaces）的小連接體（minor connectors） ③拮抗鈎臂（reciprocal clasp arm） ④間接固位體（indirect retainer）",
+   "q": "關於遠伸性局部義齒（distal extension partial denture）支架的穩定作用構件（stabilizing components），下列何者正確？①引導面（guiding plane） ②所有接觸垂直牙面（vertical tooth surfaces）的小連接體（minor connectors） ③拮抗鈎臂（reciprocal clasp arm） ④間接固位體（indirect retainer）",
    "o": [
     "①②③④",
     "僅①②④",
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "關於水凝膠（hydrocolloid）印模材的敘述，下列何者正確？①相較於橡膠印模材（rubber baseimpression materials），不可逆性水凝膠（irreversible hydrocolloid）印模材有較低的抗撕裂強度（tear strength） ②水凝膠類印模材以 2%酸性戊二醛（acid glutaraldehyde）消毒，存放於 100%濕度中，一小時內倒模是可接受的 ③不可逆性水凝膠印模材可作為可撤式局部義齒的主模型印模材 ④不可逆性水凝膠印模材可以很容易操作材料邊緣的寬度及長度",
+   "q": "關於水凝膠（hydrocolloid）印模材的敘述，下列何者正確？①相較於橡膠印模材（rubber base impression materials），不可逆性水凝膠（irreversible hydrocolloid）印模材有較低的抗撕裂強度（tear strength） ②水凝膠類印模材以 2%酸性戊二醛（acid glutaraldehyde）消毒，存放於 100%濕度中，一小時內倒模是可接受的 ③不可逆性水凝膠印模材可作為可撤式局部義齒的主模型印模材 ④不可逆性水凝膠印模材可以很容易操作材料邊緣的寬度及長度",
    "o": [
     "僅①③",
     "①②③",
@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
    "o": [
     "印模蠟（impression wax）屬於熱塑性（thermoplastic）的印模材，可用於記錄殘嵴的功能性支撐形態（functional supporting form）",
     "使用橡膠基底（rubber base）印模材印模後，至少應等 1 小時，俟其復位回彈後再進行倒模",
-    "氧化鋅丁香油酚印模劑（zinc oxide-eugenol impression paste）屬於剛硬印模材（rigid impressionmaterial）",
+    "氧化鋅丁香油酚印模劑（zinc oxide-eugenol impression paste）屬於剛硬印模材（rigid impression material）",
     "水凝膠（hydrocolloids）印模材的凝析（syneresis）現象是造成石膏模型表面產生模糊的原因之一"
    ],
    "a": 1,
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "使用藻膠類不可逆性水凝膠（alginate irreversible hydrocolloids）印製診斷模型（diagnosticcasts），下列敘述何者最適當？",
+   "q": "使用藻膠類不可逆性水凝膠（alginate irreversible hydrocolloids）印製診斷模型（diagnostic casts），下列敘述何者最適當？",
    "o": [
     "藻膠材料凝膠化（gelation）後，2 至 3 分鐘內必須從口中取出",
     "從口中取下的印模（impression）要直接拿去倒模以避免材料脫水變形",
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "關於使用前置位咬合板（anterior position splint）治療可復性關節盤移位（disc displacement withreduction），下列敘述何者正確？①藉由下顎往前重新建立一個正常的關節盤與髁頭關係 ②臨床上以臉外型美觀程度決定下顎往前突出的量 ③在改善關節聲響方面，與穩定形咬合板（stabilization splint）相當 ④減少對關節盤後組織的負荷（loading）",
+   "q": "關於使用前置位咬合板（anterior position splint）治療可復性關節盤移位（disc displacement with reduction），下列敘述何者正確？①藉由下顎往前重新建立一個正常的關節盤與髁頭關係 ②臨床上以臉外型美觀程度決定下顎往前突出的量 ③在改善關節聲響方面，與穩定形咬合板（stabilization splint）相當 ④減少對關節盤後組織的負荷（loading）",
    "o": [
     "①②",
     "僅①④",

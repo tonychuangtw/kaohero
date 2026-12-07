@@ -630,7 +630,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph2'] = {
    "type": "single",
    "q": "關於利用site-directed mutagenesis技術改變蛋白質藥物性質、增加蛋白質穩定性之敘述，何者錯誤？",
    "o": [
-    "位在GM-CSF（granulocyte/macrophage-colony stimulating factor）之蛋白酶水解切點（proteasecleavage），以leucine取代arginine",
+    "位在GM-CSF（granulocyte/macrophage-colony stimulating factor）之蛋白酶水解切點（protease cleavage），以leucine取代arginine",
     "human β-interferon上非配對（unpaired）的cysteine由serine取代，減少分子間的雙硫鍵結",
     "tissue plasminogen activator的asparagine由glutamine取代，可減少蛋白質醣化",
     "由本技術產生的蛋白質無致敏性"

@@ -212,7 +212,7 @@ window.APP_EXAM_PAPERS['vet-109-1-vet3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列那些原因主要造成血管內溶血性貧血？①Leptospira spp.感染 ②洋蔥中毒 ③貓白血病 ④Anaplasmaspp.感染",
+   "q": "下列那些原因主要造成血管內溶血性貧血？①Leptospira spp.感染 ②洋蔥中毒 ③貓白血病 ④Anaplasma spp.感染",
    "o": [
     "①②",
     "②③",
@@ -282,7 +282,7 @@ window.APP_EXAM_PAPERS['vet-109-1-vet3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何種動物的骨髓球細胞質中的次級顆粒或特異性顆粒中，含有鹼性磷酸酶活性（alkaline phosphataseactivity, ALP activity）？",
+   "q": "下列何種動物的骨髓球細胞質中的次級顆粒或特異性顆粒中，含有鹼性磷酸酶活性（alkaline phosphatase activity, ALP activity）？",
    "o": [
     "牛",
     "雞",

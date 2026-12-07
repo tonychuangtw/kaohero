@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "根據Clinical and Laboratory Standards Institute（CLSI）的規定，關於分子檢驗方法之品質管控（QualityAssurance）的敘述，下列何者錯誤？",
+   "q": "根據Clinical and Laboratory Standards Institute（CLSI）的規定，關於分子檢驗方法之品質管控（Quality Assurance）的敘述，下列何者錯誤？",
    "o": [
     "須使用不同濃度的品管物質進行定量試驗",
     "定性試驗須包含positive與negative control組",

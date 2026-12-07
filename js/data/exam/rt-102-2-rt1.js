@@ -378,7 +378,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "一位病人自發性呼吸時的潮氣容積為400 mL時，測量了經肺壓力差（transpulmonarypressure），若接上正壓呼吸後達到了相同的潮氣容積400 mL，此時經肺壓力差將：",
+   "q": "一位病人自發性呼吸時的潮氣容積為400 mL時，測量了經肺壓力差（transpulmonary pressure），若接上正壓呼吸後達到了相同的潮氣容積400 mL，此時經肺壓力差將：",
    "o": [
     "增加",
     "不變",

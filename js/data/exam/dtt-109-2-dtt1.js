@@ -34,7 +34,7 @@ window.APP_EXAM_PAPERS['dtt-109-2-dtt1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列那些解剖構造位於下顎骨的內側面？①斜嵴（oblique ridge） ②下顎小舌（lingula） ③頦結節（mentaltubercle） ④下顎舌骨線（mylohyoid line） ⑤頦棘（mental spine）",
+   "q": "下列那些解剖構造位於下顎骨的內側面？①斜嵴（oblique ridge） ②下顎小舌（lingula） ③頦結節（mental tubercle） ④下顎舌骨線（mylohyoid line） ⑤頦棘（mental spine）",
    "o": [
     "①③④",
     "③④⑤",

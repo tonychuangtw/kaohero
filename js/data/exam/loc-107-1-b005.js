@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b005'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何者非屬設計計畫預算制度（Planning, Programming, Budgeting System）與績效預算制度（PerformanceBudgeting System）相異之處？",
+   "q": "下列何者非屬設計計畫預算制度（Planning, Programming, Budgeting System）與績效預算制度（Performance Budgeting System）相異之處？",
    "o": [
     "設計計畫預算打破組織界線，績效預算則以單一機關為對象",
     "設計計畫預算期限不受限於 1 年，績效預算則大都以 1 年為限",

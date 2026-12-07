@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Many of the victims were ＿＿＿ by toxic fumes and died, and those bodies wrapped in white bags have beenbrought out by rescue workers.",
+   "q": "Many of the victims were ＿＿＿ by toxic fumes and died, and those bodies wrapped in white bags have been brought out by rescue workers.",
    "o": [
     "delivered",
     "observed",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c013'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Officials said the garment factory was ＿＿＿ combustible materials, including piles of clothes and chemicalswhich caused this devastating fire.",
+   "q": "Officials said the garment factory was ＿＿＿ combustible materials, including piles of clothes and chemicals which caused this devastating fire.",
    "o": [
     "coped with",
     "crammed with",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c013'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The best way to protect yourself in a chemical emergency is to shelter inside, shut all windows and doors and turnoff any ＿＿＿ systems, and listen to emergency service broadcasts.",
+   "q": "The best way to protect yourself in a chemical emergency is to shelter inside, shut all windows and doors and turn off any ＿＿＿ systems, and listen to emergency service broadcasts.",
    "o": [
     "alarm",
     "ventilation",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c013'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Every year fire safety plans such as control system plans, fire alarm system plans, fire suppression system plans,automatic ＿＿＿ system plans, and place of assembly plans are reviewed by the fire protection engineering unit.",
+   "q": "Every year fire safety plans such as control system plans, fire alarm system plans, fire suppression system plans, automatic ＿＿＿ system plans, and place of assembly plans are reviewed by the fire protection engineering unit.",
    "o": [
     "photovoltaic",
     "robotic",

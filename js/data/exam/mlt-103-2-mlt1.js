@@ -358,8 +358,8 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt1'] = {
    "type": "single",
    "q": "在以流量計測量氣胸患者之肺功能時，最可能發生下列何種狀況？",
    "o": [
-    "最大呼氣流速（peak expiratory flow rate, PEFR）接近正常值，但用力肺活量（forced vitalcapacity, FVC）低於預測值的 80%",
-    "最大呼氣流速（peak expiratory flow rate, PEFR）低於預測值的 80%，但用力肺活量（forcedvital capacity, FVC）接近正常值",
+    "最大呼氣流速（peak expiratory flow rate, PEFR）接近正常值，但用力肺活量（forced vital capacity, FVC）低於預測值的 80%",
+    "最大呼氣流速（peak expiratory flow rate, PEFR）低於預測值的 80%，但用力肺活量（forced vital capacity, FVC）接近正常值",
     "最大呼氣流速（peak expiratory flow rate, PEFR）與用力肺活量（forced vital capacity, FVC）皆低於預測值的 80%",
     "最大呼氣流速（peak expiratory flow rate, PEFR）與用力肺活量（forced vital capacity, FVC）皆接近正常值"
    ],
@@ -792,7 +792,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "器官移植時經由直接路徑（direct pathway）機制所引起的細胞免疫急性排斥（cell-mediated acuterejection），主要是因為器官接受者之T淋巴細胞對移植器官中的何種細胞產生反應所致？",
+   "q": "器官移植時經由直接路徑（direct pathway）機制所引起的細胞免疫急性排斥（cell-mediated acute rejection），主要是因為器官接受者之T淋巴細胞對移植器官中的何種細胞產生反應所致？",
    "o": [
     "樹枝狀細胞（dendritic cells）",
     "T淋巴細胞（T lymphocyte）",

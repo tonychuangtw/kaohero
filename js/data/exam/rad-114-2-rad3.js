@@ -1079,7 +1079,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad3'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下圖為 system sensitivity，spatial resolution 與 source to collimator distance 的關係圖，藍色表示pinhole collimator，綠色表示 converging collimator，紫色表示 high resolution parallel holecollimator，紅色表示 general purpose parallel hole collimator。若射源距離 collimator 5 cm 處，其spatial resolution 的比較，下列何者最差？",
+   "q": "下圖為 system sensitivity，spatial resolution 與 source to collimator distance 的關係圖，藍色表示pinhole collimator，綠色表示 converging collimator，紫色表示 high resolution parallel hole collimator，紅色表示 general purpose parallel hole collimator。若射源距離 collimator 5 cm 處，其spatial resolution 的比較，下列何者最差？",
    "o": [
     "pinhole collimator",
     "converging collimator",

@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "單側固定的不鏽鋼圓線線段，當半徑增加為4倍時，其截面強度指數（cross-sectional stiffnessnumber，Cs）將增加為多少？",
+   "q": "單側固定的不鏽鋼圓線線段，當半徑增加為4倍時，其截面強度指數（cross-sectional stiffness number，Cs）將增加為多少？",
    "o": [
     "4倍",
     "16倍",

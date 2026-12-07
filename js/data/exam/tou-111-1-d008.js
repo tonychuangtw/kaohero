@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d008'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A: En mi empresa ofrecen un puesto de trabajo en España, pero necesito hablar español con fluidez.Me gustaría optar a este puesto, pero mi nivel es bajo. ¿Alguien me da un consejo?B: Yo que tú ＿＿＿ a estudiar ahora mismo y ＿＿＿ a un curso.",
+   "q": "A: En mi empresa ofrecen un puesto de trabajo en España, pero necesito hablar español con fluidez. Me gustaría optar a este puesto, pero mi nivel es bajo. ¿Alguien me da un consejo? B: Yo que tú ＿＿＿ a estudiar ahora mismo y ＿＿＿ a un curso.",
    "o": [
     "empiezo / apunto",
     "empezaré / apuntaré",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d008'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A: Llevo desde los dieciocho años fumando y me gustaría dejarlo. ¿Qué podría hacer?B: Lo primero que ＿＿＿ hacer es tomar conciencia real de que esto está afectando a tu salud.Despúes, ＿＿＿ ir al médico para seguir algún programa de ayuda.",
+   "q": "A: Llevo desde los dieciocho años fumando y me gustaría dejarlo. ¿Qué podría hacer? B: Lo primero que ＿＿＿ hacer es tomar conciencia real de que esto está afectando a tu salud. Despúes, ＿＿＿ ir al médico para seguir algún programa de ayuda.",
    "o": [
     "debes de / tienes que",
     "deberías / tendrías que",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Antes siempre ＿＿＿ las vacaciones en la playa, pero el verano pasado ＿＿＿ en un pueblo demontaña.",
+   "q": "Antes siempre ＿＿＿ las vacaciones en la playa, pero el verano pasado ＿＿＿ en un pueblo de montaña.",
    "o": [
     "pasábamos / estuvimos",
     "pasamos / estuvimos",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d008'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "A: Perdone, por favor, ¿la Plaza Remedios?B: Sí, mire, ＿＿＿ recto por esta calle hasta la plaza del Ayuntamiento. ¿Sabe dónde está?",
+   "q": "A: Perdone, por favor, ¿la Plaza Remedios? B: Sí, mire, ＿＿＿ recto por esta calle hasta la plaza del Ayuntamiento. ¿Sabe dónde está?",
    "o": [
     "sigue",
     "siga",

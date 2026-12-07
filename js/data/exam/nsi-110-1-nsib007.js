@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "請問以下之程式中，f（1542, 66）的值為何？int f(int m, int n){if (n == 0) return m;else if (m >= n)return f(m-n, n);else return f(n-m, m);}",
+   "q": "請問以下之程式中，f（1542, 66）的值為何？int f(int m, int n){if (n == 0) return m;else if (m >= n)return f(m-n, n); else return f(n-m, m);}",
    "o": [
     "2",
     "4",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "給定一個資料關聯 R 以及其屬性間的相依性（dependences）如下：R（patient, consultant, hospital, address, date, time）patient, consultant → hospital, address, date, timehospital → address請問其最高符合下列那一種正規化形式？",
+   "q": "給定一個資料關聯 R 以及其屬性間的相依性（dependences）如下：R（patient, consultant, hospital, address, date, time）patient, consultant → hospital, address, date, time hospital → address請問其最高符合下列那一種正規化形式？",
    "o": [
     "第一正規化（1NF）",
     "第二正規化（2NF）",

@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物的活化，需與微生物之 acyl carrier protein（AcpM）與 beta-ketoacyl carrier proteinsynthetase（KasA）形成共價結合，才具有抗菌的作用？",
+   "q": "下列何種藥物的活化，需與微生物之 acyl carrier protein（AcpM）與 beta-ketoacyl carrier protein synthetase（KasA）形成共價結合，才具有抗菌的作用？",
    "o": [
     "isoniazid",
     "rifabutin",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物為 adrenergic α1A 及α1D 受體高親和性之拮抗劑，最適合用於治療良性攝護腺肥大（benignprostatic hyperplasia）排尿困難病人？",
+   "q": "下列何種藥物為 adrenergic α1A 及α1D 受體高親和性之拮抗劑，最適合用於治療良性攝護腺肥大（benign prostatic hyperplasia）排尿困難病人？",
    "o": [
     "phentolamine",
     "tamsulosin",

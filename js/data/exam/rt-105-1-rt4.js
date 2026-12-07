@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列那種高頻通氣模式於吸氣期除呼吸器之主動送氣外，還採用氣流引入（gasentrainment）之設計機制？",
+   "q": "下列那種高頻通氣模式於吸氣期除呼吸器之主動送氣外，還採用氣流引入（gas entrainment）之設計機制？",
    "o": [
     "高頻震盪通氣（high frequency oscillatory ventilation）",
     "高頻陽壓通氣（high frequency positive pressure ventilation）",
@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列通氣模式中，何者的限制變數（limit variable）是壓力？ ①壓力控制型通氣（pressure control ventilation） ②壓力支持型通氣（pressure support ventilation） ③氣道壓力釋放型通氣（airway pressure release ventilation） ④適應支持型通氣（adaptivesupport ventilation）",
+   "q": "下列通氣模式中，何者的限制變數（limit variable）是壓力？ ①壓力控制型通氣（pressure control ventilation） ②壓力支持型通氣（pressure support ventilation） ③氣道壓力釋放型通氣（airway pressure release ventilation） ④適應支持型通氣（adaptive support ventilation）",
    "o": [
     "僅①③",
     "僅②④",
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "在被動吐氣的過程中，呼吸系統的運動方程式中的那一項會受到影響？【PTR：經呼吸系統壓（transrespiratory pressure），PE：肺彈性回壓（elastic recoil），PR：流速阻力產生的壓力（pressure secondary to flow resistance），PL：經肺壓（transpulmonarypressure）】",
+   "q": "在被動吐氣的過程中，呼吸系統的運動方程式中的那一項會受到影響？【PTR：經呼吸系統壓（transrespiratory pressure），PE：肺彈性回壓（elastic recoil），PR：流速阻力產生的壓力（pressure secondary to flow resistance），PL：經肺壓（transpulmonary pressure）】",
    "o": [
     "PTR",
     "PE",
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型通氣（volume-controlled ventilation），其潮氣容積為600 mL，吸氣流速為60 L/min，吐氣末陽壓為5 cm H₂O。測得尖峰氣道壓為35 cm H₂O，吸氣高原壓為25cm H₂O，使用的呼吸器管路彈性係數為5 mL/cm H₂O。則其動態順應性（dynamiccompliance）為何？",
+   "q": "病人使用容積控制型通氣（volume-controlled ventilation），其潮氣容積為600 mL，吸氣流速為60 L/min，吐氣末陽壓為5 cm H₂O。測得尖峰氣道壓為35 cm H₂O，吸氣高原壓為25cm H₂O，使用的呼吸器管路彈性係數為5 mL/cm H₂O。則其動態順應性（dynamic compliance）為何？",
    "o": [
     "12.1 mL/cm H₂O",
     "15.0 mL/cm H₂O",

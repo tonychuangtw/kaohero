@@ -588,7 +588,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e029'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "分析以下之電路，若 MOSFET 操作在飽和區且轉導值 gm 為 1 mA / V；BJT 操作在順向主動區（Forward ActiveRegion）且轉導值 gm 為 10 mA / V，β = 10。忽略元件之輸出阻抗 ro，試求 Vo / Vi =？",
+   "q": "分析以下之電路，若 MOSFET 操作在飽和區且轉導值 gm 為 1 mA / V；BJT 操作在順向主動區（Forward Active Region）且轉導值 gm 為 10 mA / V，β = 10。忽略元件之輸出阻抗 ro，試求 Vo / Vi =？",
    "o": [
     "55/6",
     "55/3",

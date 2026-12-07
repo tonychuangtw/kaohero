@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "西元1954年，彼得杜拉克（Peter Drucker）提出「目標管理（management byobjectives）」，下列敘述何者錯誤？",
+   "q": "西元1954年，彼得杜拉克（Peter Drucker）提出「目標管理（management by objectives）」，下列敘述何者錯誤？",
    "o": [
     "強調目標的重要性，藉由組織系統的配合，建立一種目標體系，進而形成具體的行動",
     "必須包含五大要素，具體目標、參與決策、強勢領導、明確的時間表和定期評估績效和回饋",
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項目不是西元1987年美國風濕病學院所訂定的類風濕性關節炎（rheumatoidarthritis）分類基準？",
+   "q": "下列那一項目不是西元1987年美國風濕病學院所訂定的類風濕性關節炎（rheumatoid arthritis）分類基準？",
    "o": [
     "手部指間關節的發炎持續6週以上",
     "關節炎有左、右對稱性",
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "目前臺灣地區食品生管制用來發現並降低問題的系統為「食品安全管制系統」（HazardAnalysis Critical Control Points, HACCP），下列有關此系統的敘述何者錯誤？",
+   "q": "目前臺灣地區食品生管制用來發現並降低問題的系統為「食品安全管制系統」（Hazard Analysis Critical Control Points, HACCP），下列有關此系統的敘述何者錯誤？",
    "o": [
     "主要評估從農場到餐桌過程中可能發生之危害且控制或去除危害以達到降低健康風險",
     "實施HACCP第一個原則或步驟是危害評估",

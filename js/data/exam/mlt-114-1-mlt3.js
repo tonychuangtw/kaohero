@@ -863,7 +863,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何種維生素的吸收及運輸過程需要 R-蛋白（R-protein, haptocorrin）及內在因子（intrinsicfactor, IF）協助？",
+   "q": "下列何種維生素的吸收及運輸過程需要 R-蛋白（R-protein, haptocorrin）及內在因子（intrinsic factor, IF）協助？",
    "o": [
     "維生素 B1",
     "維生素 B2",

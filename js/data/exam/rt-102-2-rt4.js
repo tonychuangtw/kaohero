@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列有關呼吸系統時間常數（time constant）的敘述，何者錯誤？①肺纖維化（pulmonaryfibrosis）病人其時間常數增加 ②氣喘急性發作時其時間常數增加 ③肺氣腫病人時間常數增加④急性呼吸窘迫症病人時間常數降低 ⑤左肺因惡性腫瘤切除的病人，其時間常數增加",
+   "q": "下列有關呼吸系統時間常數（time constant）的敘述，何者錯誤？①肺纖維化（pulmonary fibrosis）病人其時間常數增加 ②氣喘急性發作時其時間常數增加 ③肺氣腫病人時間常數增加④急性呼吸窘迫症病人時間常數降低 ⑤左肺因惡性腫瘤切除的病人，其時間常數增加",
    "o": [
     "僅①②",
     "僅③④",
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列有關T-Bird呼吸器的容積保證壓力支持型通氣（volume-assured pressure supportventilation, VAPS）密閉環控制（close-loop control）之理論基礎，何者正確？",
+   "q": "下列有關T-Bird呼吸器的容積保證壓力支持型通氣（volume-assured pressure support ventilation, VAPS）密閉環控制（close-loop control）之理論基礎，何者正確？",
    "o": [
     "setpoint control",
     "auto-setpoint control",
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "呼吸系統的運動方程式是依牛頓第三定律來描述，下列何者正確？【PE：肺彈性回壓（elasticrecoil），PTR：經呼吸系統壓（transrespiratory pressure），PR：氣流阻力產生的壓力（pressure secondary to flow resistance），PL：經肺壓（transpulmonary pressure）】",
+   "q": "呼吸系統的運動方程式是依牛頓第三定律來描述，下列何者正確？【PE：肺彈性回壓（elastic recoil），PTR：經呼吸系統壓（transrespiratory pressure），PR：氣流阻力產生的壓力（pressure secondary to flow resistance），PL：經肺壓（transpulmonary pressure）】",
    "o": [
     "PE = PTR + PR",
     "PTR = PR + PL",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "一位病人使用容積控制型（volume control）通氣模式，並給恆定吸氣流速（constant inspiratoryflow）40 L/min。呼吸器顯示吸氣時間大於吐氣時間。如不改變每分鐘通氣量，則下列那一處置是正確的？",
+   "q": "一位病人使用容積控制型（volume control）通氣模式，並給恆定吸氣流速（constant inspiratory flow）40 L/min。呼吸器顯示吸氣時間大於吐氣時間。如不改變每分鐘通氣量，則下列那一處置是正確的？",
    "o": [
     "增加呼吸次數",
     "增長吸氣時間",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "西元1994年歐洲與北美共識會議中，關於急性呼吸窘迫症候群（acute respiratory distresssyndrome）的定義，下列何者正確？①PaO₂/FiO₂＜200 ②胸部X光顯示兩側瀰漫性浸潤 ③急性發作病史 ④排除左心室衰竭 ⑤肺順應性降低",
+   "q": "西元1994年歐洲與北美共識會議中，關於急性呼吸窘迫症候群（acute respiratory distress syndrome）的定義，下列何者正確？①PaO₂/FiO₂＜200 ②胸部X光顯示兩側瀰漫性浸潤 ③急性發作病史 ④排除左心室衰竭 ⑤肺順應性降低",
    "o": [
     "①②③④⑤",
     "僅①②③④",
@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "NPB 7200 呼吸器使用容積控制型（volume control）通氣模式及漸減波形氣流（deceleratingflow）時，下列敘述何者正確？",
+   "q": "NPB 7200 呼吸器使用容積控制型（volume control）通氣模式及漸減波形氣流（decelerating flow）時，下列敘述何者正確？",
    "o": [
     "吸氣期尖峰氣流會隨病人的呼吸驅力（respiratory drive）而改變",
     "吸氣時間（inspiratory time）會隨病人的呼吸驅力（respiratory drive）而改變",
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "q": "年輕女性病患因胸部創傷產生左側第5～10肋骨骨折及血胸，導致低血氧及呼吸困難，但無合併肺挫傷（contusion），則下列敘述何者正確？",
    "o": [
     "不應使用非侵襲性正壓通氣（NIPPV）輔助",
-    "應一律給予手術固定肋骨或以膠布或繃帶捆綁胸廓以達到外固定（external cheststabilization）",
+    "應一律給予手術固定肋骨或以膠布或繃帶捆綁胸廓以達到外固定（external chest stabilization）",
     "如使用呼吸器應給予過度通氣以達到胸部內固定（internal pneumatic stabilization）",
     "疼痛控制非常重要，可改善呼吸道痰液排除能力"
    ],
@@ -732,7 +732,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "在急診室有一位膽道發炎引起敗血性休克導致呼吸衰竭的病人，選用壓力控制型（pressurecontrol）通氣模式，並暫時以人工鼻（artificial nose）維持氣道濕潤，同時進行“Early-GoalDirected Therapy”大量輸液治療，血壓、心跳及血氧等監測值逐漸達到治療的目標，但在4小時後逐漸出現呼吸急促現象，偶爾有high airway pressure alarm，胸部聽診無異常，則下列狀況何者最有可能？",
+   "q": "在急診室有一位膽道發炎引起敗血性休克導致呼吸衰竭的病人，選用壓力控制型（pressure control）通氣模式，並暫時以人工鼻（artificial nose）維持氣道濕潤，同時進行“Early-Goal Directed Therapy”大量輸液治療，血壓、心跳及血氧等監測值逐漸達到治療的目標，但在4小時後逐漸出現呼吸急促現象，偶爾有high airway pressure alarm，胸部聽診無異常，則下列狀況何者最有可能？",
    "o": [
     "吐氣末陽壓（PEEP）設定太高",
     "每分鐘通氣量大而產生自發性吐氣末陽壓（auto-PEEP）",

@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是動態互動療法（Dynamic Interactional Approach）相對於認知矯治療法（cognitiveremediation），較為重視的概念？①注意力 ②記憶力 ③訊息處理能力 ④自我偵測技巧（self-monitoring skills） ⑤類化（generalization）",
+   "q": "下列那些是動態互動療法（Dynamic Interactional Approach）相對於認知矯治療法（cognitive remediation），較為重視的概念？①注意力 ②記憶力 ③訊息處理能力 ④自我偵測技巧（self-monitoring skills） ⑤類化（generalization）",
    "o": [
     "①②",
     "①②③",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "職能治療師使用了美國物質成癮與心理健康服務部（SAMHSA）提出的八個健康維度（eight dimensions ofwellness），來幫助因職場壓力而倦怠的患者實現全面健康。治療師提供的活動包括「協助患者探索工作中的價值，幫助他找到工作對其生活的意義，同時提供情緒支持來有效應對工作壓力」。治療師應用了那些健康維度來發展這項介入策略，從而全面提升患者的職能表現？①社會（social） ②情感（emotional） ③職業（occupational） ④精神（spiritual） ⑤財務（financial） ⑥智力（intellectual） ⑦環境（environmental） ⑧身體（physical）",
+   "q": "職能治療師使用了美國物質成癮與心理健康服務部（SAMHSA）提出的八個健康維度（eight dimensions of wellness），來幫助因職場壓力而倦怠的患者實現全面健康。治療師提供的活動包括「協助患者探索工作中的價值，幫助他找到工作對其生活的意義，同時提供情緒支持來有效應對工作壓力」。治療師應用了那些健康維度來發展這項介入策略，從而全面提升患者的職能表現？①社會（social） ②情感（emotional） ③職業（occupational） ④精神（spiritual） ⑤財務（financial） ⑥智力（intellectual） ⑦環境（environmental） ⑧身體（physical）",
    "o": [
     "①⑤⑥",
     "③⑦⑧",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個模式不包含在「促進職能的加拿大三重模式架構」（Canadian Triple Model Framework forEnabling Occupation）中？",
+   "q": "下列那一個模式不包含在「促進職能的加拿大三重模式架構」（Canadian Triple Model Framework for Enabling Occupation）中？",
    "o": [
     "加拿大過程實務架構（Canadian Process Practice Framework, CPPF）",
     "加拿大個案中心賦能模式（Canadian Model of Client-Centered Enablement, CMCE）",
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot4'] = {
     "一名急性壓力症之單親家長，每日兼顧照料小孩、工作與家事處理而感到力不從心，職能治療師可透過日常職能再設計協助蠟燭兩頭燒的難處",
     "一名情感型思覺失調症之個案，每日規律出席日間照護中心並大都被動配合以消磨時間，職能治療師依據思覺失調症職能參與量表（The Profiles of Occupational Engagement in Persons with Schizophrenia）評估後認定個案符合有意義的職能參與",
     "一名遊戲障礙症的高中生，每日不分晝夜、廢寢忘食遊玩網路遊戲，職能治療師可透過工作與生活平衡概念鼓勵個案成為職業電競選手，並用更多時間投入網路遊戲比賽",
-    "一名強迫症的軍人，每日需要花費大量時間盥洗或清潔，職能治療師可透過時間管理技巧評量（Assessmentof Time Management Skills）讓個案紀錄全日作息時間並作為介入治療工具"
+    "一名強迫症的軍人，每日需要花費大量時間盥洗或清潔，職能治療師可透過時間管理技巧評量（Assessment of Time Management Skills）讓個案紀錄全日作息時間並作為介入治療工具"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：時間適應指個案在時間安排與角色需求間取得平衡；急性壓力症單親家長因照料小孩、工作與家事負荷過重，治療師透過日常職能再設計協助其重新安排作息，最符合時間適應之介入。\n❌ (B) POSES 評估陽性應代表具較高品質之職能參與，被動消磨時間不符合有意義參與之判定。\n❌ (C) 鼓勵沉迷網遊者成為職業電競選手並增加遊戲時間，反而破壞職能平衡，非合宜介入。\n❌ (D) 強迫症個案重點在暴露不反應等症狀處理，僅記錄作息並非最適切之時間適應介入方向。\n📚 出處：時間適應（temporal adaptation）與職能平衡概念；POSES、ATMS 工具性質"
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述何者最符合職能治療師在評定危機情境（crisis situation）之中度危急情況（moderateurgency）？",
+   "q": "下列敘述何者最符合職能治療師在評定危機情境（crisis situation）之中度危急情況（moderate urgency）？",
    "o": [
     "厭食症個案因體重過輕並且拒絕飲食和喝水多日，甚至出現譫妄，經家屬送往急診室就醫後，醫師評估建議應當日辦理住院",
     "思覺失調症個案規律出席職能治療活動，近日考量要學習經濟獨立，已開始應徵面試找工作",

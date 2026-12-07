@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "①早期目標引導治療法（early goal-directed therapy，EGDT） ②低劑量類固醇治療 ③活性化C蛋白（recombinant humanactivated protein C）的治療 ④加強胰島素的治療（intensive insulin therapy），被認為對預後有幫助，其主要是改善病患何種問題？",
+   "q": "①早期目標引導治療法（early goal-directed therapy，EGDT） ②低劑量類固醇治療 ③活性化C蛋白（recombinant human activated protein C）的治療 ④加強胰島素的治療（intensive insulin therapy），被認為對預後有幫助，其主要是改善病患何種問題？",
    "o": [
     "嗜中性白血球活化（neutrophil activation）",
     "發炎細胞激素釋放（inflammatory cytokine release）",
@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "74歲的李先生罹肺炎併急性呼吸窘迫症候群，經輸液治療及升壓劑治療，血壓仍偏低，70/46 mm Hg，下列處置何者為適當？①接受類固醇治療可以使得病程縮短，可以減少住院死亡率 ②可以做 ACTH stimulation test 來決定是否需要類固醇治療 ③若要類固醇治療，hydrocortisone 比 dexamethasone 好 ④若使用 hydrocortisone，劑量約需 200～300 mg intravenousdaily",
+   "q": "74歲的李先生罹肺炎併急性呼吸窘迫症候群，經輸液治療及升壓劑治療，血壓仍偏低，70/46 mm Hg，下列處置何者為適當？①接受類固醇治療可以使得病程縮短，可以減少住院死亡率 ②可以做 ACTH stimulation test 來決定是否需要類固醇治療 ③若要類固醇治療，hydrocortisone 比 dexamethasone 好 ④若使用 hydrocortisone，劑量約需 200～300 mg intravenous daily",
    "o": [
     "僅①②③",
     "僅①③④",
@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "50 歲男性因敗血症合併急性呼吸窘迫症候群予以插管，呼吸器的設定為 FiO₂：0.9，呼吸頻率（f）：10/min，潮氣量（tidalvolume）：550 mL，吐氣末陽壓（PEEP）：5 cm H₂O；追蹤的動脈血分析為pH：7.38，PaCO₂：42 mm Hg，PaO₂：55mm Hg，可首先調整下列那一參數以改善氧合狀態（oxygenation）？",
+   "q": "50 歲男性因敗血症合併急性呼吸窘迫症候群予以插管，呼吸器的設定為 FiO₂：0.9，呼吸頻率（f）：10/min，潮氣量（tidal volume）：550 mL，吐氣末陽壓（PEEP）：5 cm H₂O；追蹤的動脈血分析為pH：7.38，PaCO₂：42 mm Hg，PaO₂：55mm Hg，可首先調整下列那一參數以改善氧合狀態（oxygenation）？",
    "o": [
     "潮氣量",
     "呼吸頻率",
@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "原為竇房節心律的健康中年男性，突然發生陣發性心房震顫（paroxysmal atrial fibrillation），其心室填充量（ventricularfilling）會減少多少百分比？",
+   "q": "原為竇房節心律的健康中年男性，突然發生陣發性心房震顫（paroxysmal atrial fibrillation），其心室填充量（ventricular filling）會減少多少百分比？",
    "o": [
     "10～15 %",
     "25～30 %",
@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "以下pressure control ventilation（PCV）的流速（flow）和呼吸道壓力（airway pressure）圖形，氣道高原壓（plateauairway pressure）為多少？",
+   "q": "以下pressure control ventilation（PCV）的流速（flow）和呼吸道壓力（airway pressure）圖形，氣道高原壓（plateau airway pressure）為多少？",
    "o": [
     "10 cm H₂O",
     "15 cm H₂O",
@@ -751,7 +751,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下圖為容積型二氧化碳濃度監測儀（Single-breath expiratory volumetric capnography）之吐氣圖形，生理死腔（physiologicdead space）為何？",
+   "q": "下圖為容積型二氧化碳濃度監測儀（Single-breath expiratory volumetric capnography）之吐氣圖形，生理死腔（physiologic dead space）為何？",
    "o": [
     "X /（X +Y+Z）",
     "Y /（X+Y+Z）",

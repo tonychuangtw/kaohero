@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是屬於會產生M-protein（paraprotein）的疾病？①multiple myeloma ②chronic lymphocyticleukemia ③Waldenström's macroglobulinemia ④essential thrombocythemia ⑤polycythemia vera",
+   "q": "下列那些是屬於會產生M-protein（paraprotein）的疾病？①multiple myeloma ②chronic lymphocytic leukemia ③Waldenström's macroglobulinemia ④essential thrombocythemia ⑤polycythemia vera",
    "o": [
     "①②③",
     "②③④",
@@ -852,7 +852,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "q": "有關Factor V與Factor VIII雙重缺乏症之敘述，下列何者錯誤？",
    "o": [
     "遺傳性Factor V與Factor VIII雙重缺乏的病人主要是LMAN1基因缺陷",
-    "遺傳性基因缺陷造成Factor V與Factor VIII無法從內質網（endoplasmic reticulum）傳送到高氏體（Golgiapparatus）",
+    "遺傳性基因缺陷造成Factor V與Factor VIII無法從內質網（endoplasmic reticulum）傳送到高氏體（Golgi apparatus）",
     "中度至重度出血症狀",
     "遺傳性者與肝功能異常相關"
    ],
@@ -920,7 +920,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "23歲女性，因出血問題就診，檢驗結果如下：血色素14.6 g/dL、血小板200,000/µL、PT 13.8秒（參考值11.3～14.6秒）、PTT 29秒（參考值25～34秒）、Factor VIII活性48%（參考值50～158%）、ristocetincofactor assay 40%，則最可能之診斷為何？",
+   "q": "23歲女性，因出血問題就診，檢驗結果如下：血色素14.6 g/dL、血小板200,000/µL、PT 13.8秒（參考值11.3～14.6秒）、PTT 29秒（參考值25～34秒）、Factor VIII活性48%（參考值50～158%）、ristocetin cofactor assay 40%，則最可能之診斷為何？",
    "o": [
     "Hemophilia A, mild",
     "Hemophilia A, severe",

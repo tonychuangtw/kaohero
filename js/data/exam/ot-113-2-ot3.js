@@ -259,9 +259,9 @@ window.APP_EXAM_PAPERS['ot-113-2-ot3'] = {
    "type": "single",
    "q": "有關臨床吞嚥評估，下列敘述何者錯誤？",
    "o": [
-    "評估前治療師應先確定個案具有完整軟顎反射行為（palatal reflex）及排痰性咳嗽（productivecough）產生",
+    "評估前治療師應先確定個案具有完整軟顎反射行為（palatal reflex）及排痰性咳嗽（productive cough）產生",
     "評估口腔動作控制力不佳之個案，治療師應從稀薄液體開始測試，可將吸入性風險降至最低",
-    "評估中樞神經系統受損之個案，建議採用軟性食物（soft food），因軟性食物較泥狀食物（pureedfood）濃稠，可促進誘發吞嚥反應",
+    "評估中樞神經系統受損之個案，建議採用軟性食物（soft food），因軟性食物較泥狀食物（pureed food）濃稠，可促進誘發吞嚥反應",
     "評估個案對液體的吞嚥能力，建議可從較濃稠的液體開始，接著是半濃稠的液體，最後是稀薄液體"
    ],
    "a": 1,
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "新型態電動平衡輪椅會先判斷出使用者重心偏移方向後，再依此方向進行移動。就Human Activity andAssistive Technology模式而言，上述系統是屬於下列何種要素（component）？",
+   "q": "新型態電動平衡輪椅會先判斷出使用者重心偏移方向後，再依此方向進行移動。就Human Activity and Assistive Technology模式而言，上述系統是屬於下列何種要素（component）？",
    "o": [
     "使用者（user）",
     "環境介面（environment interface）",
@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "對心肺疾病的患者進行職能治療時，治療師會依據病患的耐力與從事活動的代謝當量（MetabolicEquivalents, METs）等級，建議選擇適當的活動，下列各活動何者是屬於1～2 METs等級的活動？",
+   "q": "對心肺疾病的患者進行職能治療時，治療師會依據病患的耐力與從事活動的代謝當量（Metabolic Equivalents, METs）等級，建議選擇適當的活動，下列各活動何者是屬於1～2 METs等級的活動？",
    "o": [
     "清潔窗戶、油漆、打桌球",
     "淋浴、割草、打撞球",
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "針對正中神經或正中神經合併尺神經受損之個案，職能治療師會使用何種方法測試其物體辨識（objectrecognition）之感覺功能？",
+   "q": "針對正中神經或正中神經合併尺神經受損之個案，職能治療師會使用何種方法測試其物體辨識（object recognition）之感覺功能？",
    "o": [
     "Moving two-point discrimination test",
     "Modified Moberg pick-up test",

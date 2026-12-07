@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pt-113-2-pt4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "就記憶與學習的特性而言，操作制約（operant conditioning）屬於下列何者？①聯結性學習（associativelearning） ②程序性學習（procedural learning） ③內隱性學習（implicit learning） ④非敘述性學習（nondeclarative learning）",
+   "q": "就記憶與學習的特性而言，操作制約（operant conditioning）屬於下列何者？①聯結性學習（associative learning） ②程序性學習（procedural learning） ③內隱性學習（implicit learning） ④非敘述性學習（nondeclarative learning）",
    "o": [
     "①②③",
     "②③④",
@@ -975,7 +975,7 @@ window.APP_EXAM_PAPERS['pt-113-2-pt4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "王小姐因眩暈就診，被診斷為左側後半規管良性偶發性姿勢性眩暈，治療師欲施行耳石復位術（canalithrepositioning maneuver）以改善她的症狀，下列何者為正確的操作起始動作？",
+   "q": "王小姐因眩暈就診，被診斷為左側後半規管良性偶發性姿勢性眩暈，治療師欲施行耳石復位術（canalith repositioning maneuver）以改善她的症狀，下列何者為正確的操作起始動作？",
    "o": [
     "在長坐姿下，將頭往左轉約45度後，往後仰躺",
     "在長坐姿下，將頭往右轉約45度後，往後仰躺",
@@ -1003,7 +1003,7 @@ window.APP_EXAM_PAPERS['pt-113-2-pt4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "張小姐抱怨騎摩托車過馬路時要看左右兩邊的來車時，會有頭暈且不平衡的症狀，且走路時容易偏向一側，治療師評估後發現其頭部猛推測試（head impulse test）往左轉時異常，動態視覺敏銳度檢查（dynamicvisual acuity）異常，其餘檢查包括眼球水平追視及水平掃視則為正常，豪派－狄克測試亦為陰性。根據其症狀及評估結果，治療師欲提供張小姐治療計畫，下列何項訓練較為適合？",
+   "q": "張小姐抱怨騎摩托車過馬路時要看左右兩邊的來車時，會有頭暈且不平衡的症狀，且走路時容易偏向一側，治療師評估後發現其頭部猛推測試（head impulse test）往左轉時異常，動態視覺敏銳度檢查（dynamic visual acuity）異常，其餘檢查包括眼球水平追視及水平掃視則為正常，豪派－狄克測試亦為陰性。根據其症狀及評估結果，治療師欲提供張小姐治療計畫，下列何項訓練較為適合？",
    "o": [
     "行走時，眼睛盯著遠方一固定目標往前走",
     "行走時，眼睛來回看左右兩側的固定目標物並同時轉頭",

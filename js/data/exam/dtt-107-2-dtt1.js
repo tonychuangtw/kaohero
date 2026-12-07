@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt1'] = {
     "下 顎 韌 帶 （ mandibular ligament ） ， 蝶 骨 下 顎 韌 帶 （ sphenomandibular ligament ） 和 鼓 下 顎 韌 帶（tympanomandibular ligament）",
     "鼓 下 顎 韌 帶 （ tympanomandibular ligament ） ， 盤 鎚 韌 帶 （ discomalleolar ligament ） 和 顳 顎 韌 帶（temporomandibular ligament）",
     "莖突下顎韌帶（stylomandibular ligament），顳顎韌帶（temporomandibular ligament）和蝶骨下顎韌帶（sphenomandibular ligament）",
-    "盤鎚韌帶（discomalleolar ligament），上顎韌帶（maxillary ligament）和蝶骨下顎韌帶（sphenomandibularligament）"
+    "盤鎚韌帶（discomalleolar ligament），上顎韌帶（maxillary ligament）和蝶骨下顎韌帶（sphenomandibular ligament）"
    ],
    "a": 2,
    "exp": "✅ (C) 顳顎韌帶加強關節囊外側，蝶骨下顎韌帶及莖突下顎韌帶則是兩條副韌帶。\n❌ (A) 此組只列出蝶骨下顎韌帶，缺少顳顎韌帶與莖突下顎韌帶。\n❌ (B) 盤鎚韌帶與中耳鎚骨相連，此組缺少兩條副韌帶。\n❌ (D) 此組缺少加強關節囊的顳顎韌帶，也缺少莖突下顎韌帶。\n📚 出處：頭頸解剖學的顳顎關節韌帶"

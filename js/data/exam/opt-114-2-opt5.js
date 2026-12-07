@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt5'] = {
     "視網膜剝離是指視網膜（retina）與下面的脈絡膜（choroid）分離",
     "最常見的是裂孔性視網膜剝離",
     "牽引性視網膜剝離（tractional retinal detachment）最常發生於增殖性糖尿病視網膜病變",
-    "滲出性視網膜剝離（exudative retinal detachment）主要導因於視網膜色素上皮層（retinal pigmentepithelium）及脈絡膜（choroid）的疾病"
+    "滲出性視網膜剝離（exudative retinal detachment）主要導因於視網膜色素上皮層（retinal pigment epithelium）及脈絡膜（choroid）的疾病"
    ],
    "a": 0,
    "exp": "✅ (A) 視網膜剝離的分離面位於神經感覺視網膜與視網膜色素上皮之間；色素上皮通常仍附在下方的布魯赫氏膜。\n❌ (B) 裂孔性最常見，液化玻璃體經裂孔進入視網膜下方而造成剝離。\n❌ (C) 增殖性糖尿病視網膜病變形成的纖維血管膜收縮，可將視網膜拉起。\n❌ (D) 色素上皮功能失常或脈絡膜滲漏可使液體積在視網膜下方，造成滲出性剝離。\n📚 出處：視網膜剝離的解剖分離面與三大機轉"
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt5'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "非動脈性前部缺血性視神經病變（non-arteritic anterior ischemic optic neuropathy）的危險因子，包括下列那些？①大視神經盤 ②抗磷脂質抗體（antiphospholipid antibody）症候群 ③睡眠呼吸中止症（sleep apneasyndrome） ④白內障手術 ⑤夜間高血壓（nocturnal hypertension）",
+   "q": "非動脈性前部缺血性視神經病變（non-arteritic anterior ischemic optic neuropathy）的危險因子，包括下列那些？①大視神經盤 ②抗磷脂質抗體（antiphospholipid antibody）症候群 ③睡眠呼吸中止症（sleep apnea syndrome） ④白內障手術 ⑤夜間高血壓（nocturnal hypertension）",
    "o": [
     "①②③",
     "②③④",

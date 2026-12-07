@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "當生理性無效腔（physiological dead space）增加時，下列何種反應為最有效的代償（effectivecompensation）？",
+   "q": "當生理性無效腔（physiological dead space）增加時，下列何種反應為最有效的代償（effective compensation）？",
    "o": [
     "增加呼吸次數",
     "增加潮氣容積",
@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "肺部除了呼吸功能以外，還有下列何者功能？①儲存血液 ②過濾體循環（filter for the systemiccirculation） ③分泌血管張力素 ④去除生物活性物質之毒性（detoxification of bioactive substances）",
+   "q": "肺部除了呼吸功能以外，還有下列何者功能？①儲存血液 ②過濾體循環（filter for the systemic circulation） ③分泌血管張力素 ④去除生物活性物質之毒性（detoxification of bioactive substances）",
    "o": [
     "①②③",
     "①②④",

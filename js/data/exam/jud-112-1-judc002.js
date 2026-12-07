@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The original Blu-ray DVDs and CDs are expensive, so there are many software ＿＿＿ selling DVDs andCDs in the night market.",
+   "q": "The original Blu-ray DVDs and CDs are expensive, so there are many software ＿＿＿ selling DVDs and CDs in the night market.",
    "o": [
     "pigeons",
     "pillows",

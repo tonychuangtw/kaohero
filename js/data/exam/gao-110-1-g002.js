@@ -516,7 +516,7 @@ window.APP_EXAM_PAPERS['gao-110-1-g002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "After discovering that a migrant has provided fake and false documents for extending his stay in the country, animmigrant officer has decided to ＿＿＿ the illegal migrant.",
+   "q": "After discovering that a migrant has provided fake and false documents for extending his stay in the country, an immigrant officer has decided to ＿＿＿ the illegal migrant.",
    "o": [
     "dazzle",
     "deduct",
@@ -544,7 +544,7 @@ window.APP_EXAM_PAPERS['gao-110-1-g002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "In a forced migration, a person ＿＿＿ moves to another country for the sake of political, economic orenvironmental reasons.",
+   "q": "In a forced migration, a person ＿＿＿ moves to another country for the sake of political, economic or environmental reasons.",
    "o": [
     "immensely",
     "implicitly",
@@ -558,7 +558,7 @@ window.APP_EXAM_PAPERS['gao-110-1-g002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Jeff first came to Australia as a tourist and became a(n) ＿＿＿ immigrant because he didn't actually leave thecountry before his visa was expired.",
+   "q": "Jeff first came to Australia as a tourist and became a(n) ＿＿＿ immigrant because he didn't actually leave the country before his visa was expired.",
    "o": [
     "perpetual",
     "substantial",
@@ -572,7 +572,7 @@ window.APP_EXAM_PAPERS['gao-110-1-g002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "An executive action signed by the president allowed as many as five million living in the country to illegally stayand also to significantly reduce the ＿＿＿ rates.",
+   "q": "An executive action signed by the president allowed as many as five million living in the country to illegally stay and also to significantly reduce the ＿＿＿ rates.",
    "o": [
     "inflation",
     "implication",
@@ -586,7 +586,7 @@ window.APP_EXAM_PAPERS['gao-110-1-g002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "The British pound has ＿＿＿ against the US dollar considerably in recent weeks due to the result of the Brexitreferendum. That is, the pound has become cheaper.",
+   "q": "The British pound has ＿＿＿ against the US dollar considerably in recent weeks due to the result of the Brexit referendum. That is, the pound has become cheaper.",
    "o": [
     "deflated",
     "decreased",
@@ -628,7 +628,7 @@ window.APP_EXAM_PAPERS['gao-110-1-g002'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Millions of refugees have ＿＿＿ the Mediterranean Sea in the last few years to apply for asylum in the EuropeanUnion.",
+   "q": "Millions of refugees have ＿＿＿ the Mediterranean Sea in the last few years to apply for asylum in the European Union.",
    "o": [
     "traversed",
     "infused",

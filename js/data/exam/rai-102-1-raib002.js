@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raib002'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "To fight against the inflation, the US government takes every measure to maintain the ＿＿＿ of the dollar on theworld’s money markets.",
+   "q": "To fight against the inflation, the US government takes every measure to maintain the ＿＿＿ of the dollar on the world’s money markets.",
    "o": [
     "stability",
     "innovation",

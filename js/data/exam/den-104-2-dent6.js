@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "牙齒初期的齲齒在牙齒表面會形成白斑，在偏光顯微鏡下會形成四個區域，由外至內的順序為何？①暗區（dark zone） ②透光區（translucent zone） ③完整層（intact surfacelayer） ④病灶體（body of the lesion）",
+   "q": "牙齒初期的齲齒在牙齒表面會形成白斑，在偏光顯微鏡下會形成四個區域，由外至內的順序為何？①暗區（dark zone） ②透光區（translucent zone） ③完整層（intact surface layer） ④病灶體（body of the lesion）",
    "o": [
     "①②③④",
     "④③①②",
@@ -808,7 +808,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent6'] = {
    "q": "下列有關乳牙外傷處置的敘述，何者錯誤？",
    "o": [
     "假使乳牙的留存會傷害到恆牙牙胚時，應將乳牙拔除",
-    "假使乳牙遭撞擊後牙根有斷裂情形，必須立即將全部牙齒移除，包含根尖部分（apicalfragment）",
+    "假使乳牙遭撞擊後牙根有斷裂情形，必須立即將全部牙齒移除，包含根尖部分（apical fragment）",
     "建議病患受傷後兩週避免硬食",
     "不建議將脫出的乳牙植回齒槽"
    ],

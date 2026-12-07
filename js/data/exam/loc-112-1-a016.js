@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a016'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可以用來衡量所得分配是否公平？①大島指數（Oshima index） ②吉尼係數（Ginicoefficient） ③羅倫茲曲線（Lorenz curve） ④貧窮指數",
+   "q": "下列何者可以用來衡量所得分配是否公平？①大島指數（Oshima index） ②吉尼係數（Gini coefficient） ③羅倫茲曲線（Lorenz curve） ④貧窮指數",
    "o": [
     "①②③",
     "②③④",

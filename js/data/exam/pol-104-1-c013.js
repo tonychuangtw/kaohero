@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "The fire department is seeking new ＿＿＿ to use helmet-mounted cameras for novel ways to reduce injuries andmake firefighting more efficient.",
+   "q": "The fire department is seeking new ＿＿＿ to use helmet-mounted cameras for novel ways to reduce injuries and make firefighting more efficient.",
    "o": [
     "demands",
     "forecasts",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Periodic inspection and regular ＿＿＿ of the wiring system of a building can help prevent overloading of thewiring or short-circuit from happening.",
+   "q": "Periodic inspection and regular ＿＿＿ of the wiring system of a building can help prevent overloading of the wiring or short-circuit from happening.",
    "o": [
     "maintenance",
     "clearance",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "With the changes our industrial activities have brought to the environment, many weather related natural disastershave gained in both frequency and ＿＿＿ .",
+   "q": "With the changes our industrial activities have brought to the environment, many weather related natural disasters have gained in both frequency and ＿＿＿ .",
    "o": [
     "accuracy",
     "intensity",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Temporary shelters were set up for the victims who lost their homes to the ＿＿＿ earthquake which claimed manylives in the remote village.",
+   "q": "Temporary shelters were set up for the victims who lost their homes to the ＿＿＿ earthquake which claimed many lives in the remote village.",
    "o": [
     "epidemic",
     "outrageous",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Wildfires must be detected and ＿＿＿ prior to reaching an uncontrolled state if we want to significantly reduce thedamage and cost of them.",
+   "q": "Wildfires must be detected and ＿＿＿ prior to reaching an uncontrolled state if we want to significantly reduce the damage and cost of them.",
    "o": [
     "accommodated",
     "manipulated",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A man reported a rockslide instance and gave a clear ＿＿＿ of what happened as well as how many people wereinjured.",
+   "q": "A man reported a rockslide instance and gave a clear ＿＿＿ of what happened as well as how many people were injured.",
    "o": [
     "account",
     "claim",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "When rescuing injured workers at construction sites where the stairs are not accessible, a moving ladder is agood ＿＿＿ to consider.",
+   "q": "When rescuing injured workers at construction sites where the stairs are not accessible, a moving ladder is a good ＿＿＿ to consider.",
    "o": [
     "warranty",
     "episode",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A mysterious giant sinkhole has appeared in the suburb of the capital city, ＿＿＿ 20 meters in width and up to 30meters in depth.",
+   "q": "A mysterious giant sinkhole has appeared in the suburb of the capital city, ＿＿＿ 20 meters in width and up to 30 meters in depth.",
    "o": [
     "amounting",
     "occupying",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "When we use the washer, we should make sure that the right plug and outlet are used and that the machineis ＿＿＿ properly.",
+   "q": "When we use the washer, we should make sure that the right plug and outlet are used and that the machine is ＿＿＿ properly.",
    "o": [
     "contacted",
     "connected",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "In order for supplies and relief efforts to flow smoothly into the ＿＿＿ areas after a natural disaster, governmentagencies must be in close contact with each other.",
+   "q": "In order for supplies and relief efforts to flow smoothly into the ＿＿＿ areas after a natural disaster, government agencies must be in close contact with each other.",
    "o": [
     "affected",
     "captured",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "After ＿＿＿ their climbing equipment and rescue gear, the team members began to ascend the cliff to meet thesick climber.",
+   "q": "After ＿＿＿ their climbing equipment and rescue gear, the team members began to ascend the cliff to meet the sick climber.",
    "o": [
     "compiling",
     "harnessing",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Emergency warning ＿＿＿ can be electronic or manual and are designed to alert members of the public and otherroad users by sound that an emergency vehicle is approaching.",
+   "q": "Emergency warning ＿＿＿ can be electronic or manual and are designed to alert members of the public and other road users by sound that an emergency vehicle is approaching.",
    "o": [
     "lights",
     "beacons",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "The National Fire Protection Association’s (NFPA) Fire Sprinkler initiative has ＿＿＿ a new grant program toramp up sprinkler-related efforts across America.",
+   "q": "The National Fire Protection Association’s (NFPA) Fire Sprinkler initiative has ＿＿＿ a new grant program to ramp up sprinkler-related efforts across America.",
    "o": [
     "launched",
     "missed",

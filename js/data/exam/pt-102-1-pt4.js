@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "卡特基（Kurtzke）學者於1955年發展的延伸失能狀態量表（Expanded Disability Status Scale;EDSS），設計的目的為評量下列何種病患的失能狀態？",
+   "q": "卡特基（Kurtzke）學者於1955年發展的延伸失能狀態量表（Expanded Disability Status Scale; EDSS），設計的目的為評量下列何種病患的失能狀態？",
    "o": [
     "帕金森氏症",
     "阿茲海默症",

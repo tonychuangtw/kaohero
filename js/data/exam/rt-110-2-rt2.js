@@ -512,7 +512,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt2'] = {
    "o": [
     "鼻管（nasal cannula）：供應流速1/4～6 L/min（成人）；可以提供22～40%濃度的氧氣；variable stability",
     "簡單型面罩（simple mask）：供應流速5～10 L/min；可以提供35～50%濃度的氧氣；variable stability",
-    "非再吸入型面罩（nonrebreathing mask）：供應流速＞10 L/min；可以提供60～80%濃度的氧氣；fixedstability",
+    "非再吸入型面罩（nonrebreathing mask）：供應流速＞10 L/min；可以提供60～80%濃度的氧氣；fixed stability",
     "凡吐利面罩（Venturi mask）：供應流速＞60 L/min；可以提供24～50%濃度的氧氣；fixed stability"
    ],
    "a": 2,
@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列氧療器材中，何者屬於低流量給氧系統？①3升／分的氧氣由鼻管（nasal cannula）給與 ②6升／分的氧氣由簡單型面罩給與 ③6升／分的氧氣由Venturi面罩給與 ④10升／分的氧氣由部分再吸入型面罩（partialrebreathing mask）給與",
+   "q": "下列氧療器材中，何者屬於低流量給氧系統？①3升／分的氧氣由鼻管（nasal cannula）給與 ②6升／分的氧氣由簡單型面罩給與 ③6升／分的氧氣由Venturi面罩給與 ④10升／分的氧氣由部分再吸入型面罩（partial rebreathing mask）給與",
    "o": [
     "僅①②③",
     "僅①③④",

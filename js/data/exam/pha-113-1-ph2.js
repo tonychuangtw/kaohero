@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "在液相層析－質譜（LC-MS）分析抗體與多肽等大分子藥物品質時，下列何種質譜儀最適合？（atmosphericpressure chemical ionization, APCI; time of flight , TOF; electrospray ionization, ESI）",
+   "q": "在液相層析－質譜（LC-MS）分析抗體與多肽等大分子藥物品質時，下列何種質譜儀最適合？（atmospheric pressure chemical ionization, APCI; time of flight , TOF; electrospray ionization, ESI）",
    "o": [
     "APCI/TOF MS",
     "APCI/quadrupole MS",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "以逆相層析法同時分析bupivacaine（p a 8.1）、pentycaine（p a 8.1）、prilocaine（p a 7.9）及 KKprocaine（p a 9.0），若將移動相的pH值從8降低為7，對於下列何者的滯留時間影響最小？",
+   "q": "以逆相層析法同時分析bupivacaine（p a 8.1）、pentycaine（p a 8.1）、prilocaine（p a 7.9）及 K Kprocaine（p a 9.0），若將移動相的pH值從8降低為7，對於下列何者的滯留時間影響最小？",
    "o": [
     "bupivacaine",
     "pentycaine",

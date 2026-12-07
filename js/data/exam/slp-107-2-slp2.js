@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "在運動言語障礙的治療中，不同的治療方式有其針對的言語次系統，在下列的配對關係中，何者正確？①breathy onset：resonance ②integral stimulation：articulation ③DAF：prosody ④LSVT：prosody⑤CPAP：resonance ⑥phonetic placement：articulation ⑦relaxation exercise：resonance ⑧palatal liftprosthesis：breathing",
+   "q": "在運動言語障礙的治療中，不同的治療方式有其針對的言語次系統，在下列的配對關係中，何者正確？①breathy onset：resonance ②integral stimulation：articulation ③DAF：prosody ④LSVT：prosody⑤CPAP：resonance ⑥phonetic placement：articulation ⑦relaxation exercise：resonance ⑧palatal lift prosthesis：breathing",
    "o": [
     "①②③⑥",
     "②③⑤⑥",
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "運動言語障礙包含吶吃及言語失用症，不同類型的吶吃及言語失用症會出現不同的言語表徵，下列的配對關係何者正確？① irregular articulatory breakdowns：flaccid dysarthria ② slow and regularAMRs：spastic dysarthria ③diplophonia：flaccid dysarthria ④variable rate：spastic dysarthria ⑤excessand equal stress：hyperkinetic dysarthria ⑥inconsistent articulatory errors：hyperkinetic dysarthria ⑦repeatedphonemes：ataxic dysarthria ⑧articulatory groping：apraxia of speech",
+   "q": "運動言語障礙包含吶吃及言語失用症，不同類型的吶吃及言語失用症會出現不同的言語表徵，下列的配對關係何者正確？① irregular articulatory breakdowns：flaccid dysarthria ② slow and regular AMRs：spastic dysarthria ③diplophonia：flaccid dysarthria ④variable rate：spastic dysarthria ⑤excess and equal stress：hyperkinetic dysarthria ⑥inconsistent articulatory errors：hyperkinetic dysarthria ⑦repeated phonemes：ataxic dysarthria ⑧articulatory groping：apraxia of speech",
    "o": [
     "②③⑥⑧",
     "①③⑦⑧",
@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何者言語失用症（apraxia of speech）治療法，除了使用複述、示範、整體刺激治療（integralstimulation）、強調發音部位並給予視、聽、觸覺提示策略之外，更結合最小語音對比（minimal contrasts）於訓練中？",
+   "q": "下列何者言語失用症（apraxia of speech）治療法，除了使用複述、示範、整體刺激治療（integral stimulation）、強調發音部位並給予視、聽、觸覺提示策略之外，更結合最小語音對比（minimal contrasts）於訓練中？",
    "o": [
     "Eight-step continuum",
     "Metrical pacing therapy",
@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者治療策略，目的在提昇吶吃個案的調律（prosody）能力？① contrastive stress tasks ② minimalcontrasts ③optimal breath groups ④palatal lifts ⑤referential tasks",
+   "q": "下列何者治療策略，目的在提昇吶吃個案的調律（prosody）能力？① contrastive stress tasks ② minimal contrasts ③optimal breath groups ④palatal lifts ⑤referential tasks",
    "o": [
     "①③⑤",
     "②③④",
@@ -325,7 +325,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列關於上運動神經元（upper motor neuron）之敘述何者適當？①亦稱為最終共同路徑（final commonpathway） ②傳達至脊神經核（spinal nerve nuclei） ③受損時會出現巴氏反射（Babinski sign） ④受損時出現肌束震顫（fasciculations） ⑤可細調肌肉運動做出靈巧的動作",
+   "q": "下列關於上運動神經元（upper motor neuron）之敘述何者適當？①亦稱為最終共同路徑（final common pathway） ②傳達至脊神經核（spinal nerve nuclei） ③受損時會出現巴氏反射（Babinski sign） ④受損時出現肌束震顫（fasciculations） ⑤可細調肌肉運動做出靈巧的動作",
    "o": [
     "①③④",
     "②③⑤",
@@ -353,7 +353,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "承上題，陳女士的腦部病灶區，可能出現在下列那些地方？①Wernicke’s area ②Broca’s area ③watershedarea of the upper parietal lobe ④angular gyrus ⑤supplemental motor area",
+   "q": "承上題，陳女士的腦部病灶區，可能出現在下列那些地方？①Wernicke’s area ②Broca’s area ③watershed area of the upper parietal lobe ④angular gyrus ⑤supplemental motor area",
    "o": [
     "①④",
     "③④⑤",
@@ -394,7 +394,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列那些評估工具並非針對特定語言功能 而設計的？①Boston Naming Test ②Boston（例如：閱讀理解）Diagnostic Aphasia Examination ③Concise Chinese Aphasia Test ④Revised Token Test ⑤Pyramidsand Palm Trees ⑥Minnesota Test for Differential Diagnosis ⑦Test of Adolescent and Adult WordFinding",
+   "q": "下列那些評估工具並非針對特定語言功能 而設計的？①Boston Naming Test ②Boston（例如：閱讀理解）Diagnostic Aphasia Examination ③Concise Chinese Aphasia Test ④Revised Token Test ⑤Pyramids and Palm Trees ⑥Minnesota Test for Differential Diagnosis ⑦Test of Adolescent and Adult Word Finding",
    "o": [
     "①④⑤⑦",
     "②③⑥",
@@ -562,7 +562,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "由世界衛生組織（WHO）所提出的「國際健康功能與身心障礙分類（ICF）」，可用更全面更寬廣的視野去考量失語症的評估。在該架構中，可分為不同的層級（身體結構和功能、活動、參與），而失語症有不同的評估工具可使用，在下列的評估工具與 ICF 層級之配對關係中，何者正確？①Revised Token Test：活動 ②ASHA FACS：身體結構與功能 ③Quality of Communication LifeScale：參與 ④Functional Independence Measure：參與 ⑤CCAT：身體結構與功能 ⑥Stroke andAphasia Quality of Life Scale-39：活動 ⑦BDAE：身體結構與功能 ⑧Communication Activities ofDaily Living-II：活動",
+   "q": "由世界衛生組織（WHO）所提出的「國際健康功能與身心障礙分類（ICF）」，可用更全面更寬廣的視野去考量失語症的評估。在該架構中，可分為不同的層級（身體結構和功能、活動、參與），而失語症有不同的評估工具可使用，在下列的評估工具與 ICF 層級之配對關係中，何者正確？①Revised Token Test：活動 ②ASHA FACS：身體結構與功能 ③Quality of Communication Life Scale：參與 ④Functional Independence Measure：參與 ⑤CCAT：身體結構與功能 ⑥Stroke and Aphasia Quality of Life Scale-39：活動 ⑦BDAE：身體結構與功能 ⑧Communication Activities of Daily Living-II：活動",
    "o": [
     "③⑤⑦⑧",
     "⑤⑥⑦⑧",

@@ -87,7 +87,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列何種眼球組織具彈性纖維（elastic fiber）？①布魯赫氏膜 ②鞏膜 ③ 虹膜 ④神經視網膜（neuralretina） ⑤懸韌帶纖維（zonule fiber）",
+   "q": "下列何種眼球組織具彈性纖維（elastic fiber）？①布魯赫氏膜 ②鞏膜 ③ 虹膜 ④神經視網膜（neural retina） ⑤懸韌帶纖維（zonule fiber）",
    "o": [
     "①②③",
     "①②⑤",
@@ -336,7 +336,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "何種眼部血管末梢匯入虹膜動脈大環（major arterial circle of iris）？①後短睫狀動脈（short posterior ciliaryarteries） ②後長睫狀動脈（long posterior ciliary arteries） ③前睫狀動脈（anterior ciliary artery） ④睫狀視網膜動脈（ciliary retinal artery）",
+   "q": "何種眼部血管末梢匯入虹膜動脈大環（major arterial circle of iris）？①後短睫狀動脈（short posterior ciliary arteries） ②後長睫狀動脈（long posterior ciliary arteries） ③前睫狀動脈（anterior ciliary artery） ④睫狀視網膜動脈（ciliary retinal artery）",
    "o": [
     "僅①",
     "②③",
@@ -350,7 +350,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "眼角動脈（angular artery）來自於下列何者？①內頸動脈（internal carotid artery） ②外頸動脈 （externalcarotid artery） ③顏面動脈 （facial artery） ④前睫狀動脈",
+   "q": "眼角動脈（angular artery）來自於下列何者？①內頸動脈（internal carotid artery） ②外頸動脈 （external carotid artery） ③顏面動脈 （facial artery） ④前睫狀動脈",
    "o": [
     "僅②③",
     "①③④",
@@ -364,7 +364,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "視神經盤（optic nerve head）的血液由多個來源供應，包括下列何者？①中心視網膜動脈（central retinalartery） ②後短睫狀動脈 ③後長睫狀動脈 ④前睫狀動脈",
+   "q": "視神經盤（optic nerve head）的血液由多個來源供應，包括下列何者？①中心視網膜動脈（central retinal artery） ②後短睫狀動脈 ③後長睫狀動脈 ④前睫狀動脈",
    "o": [
     "①③",
     "①②",
@@ -378,7 +378,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何種眼生理反射反應輸出，其傳導路徑需通過 Edinger-Westphal 核作用？①直接瞳孔光反射（directpupillary light reflex） ②交互協調瞳孔光反射（consensual pupillary light reflex） ③眨眼反射（blink reflex）④光誘導反射流淚（light-induced reflex lacrimation）",
+   "q": "下列何種眼生理反射反應輸出，其傳導路徑需通過 Edinger-Westphal 核作用？①直接瞳孔光反射（direct pupillary light reflex） ②交互協調瞳孔光反射（consensual pupillary light reflex） ③眨眼反射（blink reflex）④光誘導反射流淚（light-induced reflex lacrimation）",
    "o": [
     "僅①",
     "①②",

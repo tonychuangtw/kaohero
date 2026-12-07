@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列那些位置是我們最常用來量測心跳速率？①頸動脈（carotid artery） ②橈動脈（radialartery） ③股動脈（femoral artery） ④膝後窩動脈（popliteal artery）",
+   "q": "下列那些位置是我們最常用來量測心跳速率？①頸動脈（carotid artery） ②橈動脈（radial artery） ③股動脈（femoral artery） ④膝後窩動脈（popliteal artery）",
    "o": [
     "①②",
     "③④",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "肘下義肢之末端裝置有自主開啟（voluntarily opening, VO）與自主閉合（voluntarily closing,VC）系統，當身體肩膀拉緊纜線（cable）時，這兩種末端裝置之動作為何？",
+   "q": "肘下義肢之末端裝置有自主開啟（voluntarily opening, VO）與自主閉合（voluntarily closing, VC）系統，當身體肩膀拉緊纜線（cable）時，這兩種末端裝置之動作為何？",
    "o": [
     "VO打開，VC打開",
     "VO打開，VC關閉",

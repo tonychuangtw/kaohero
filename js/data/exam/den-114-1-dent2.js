@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "病人主訴舌頭腫起來，但並無感覺異常的狀況，切片檢查發現有肉芽組織發炎（granulomatousinflammation），但無異物反應，且細菌學檢查亦無細菌抗酸性（acid-fast）染色反應，血中血管收縮素轉換酶（angiotension-converting enzyme, ACE）濃度未增高，最可能的診斷為下列何者？",
+   "q": "病人主訴舌頭腫起來，但並無感覺異常的狀況，切片檢查發現有肉芽組織發炎（granulomatous inflammation），但無異物反應，且細菌學檢查亦無細菌抗酸性（acid-fast）染色反應，血中血管收縮素轉換酶（angiotension-converting enzyme, ACE）濃度未增高，最可能的診斷為下列何者？",
    "o": [
     "結節病（sarcoidosis）",
     "梅爾柯森－羅森索症候群（Melkerson-Rosenthal syndrome）",
@@ -218,7 +218,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "霍奇金氏淋巴瘤（Hodgkin lymphoma）患者腫大之淋巴結中，其雷德斯登堡細胞（Reed-Sternbergcells），占總細胞量約多少百分比？",
+   "q": "霍奇金氏淋巴瘤（Hodgkin lymphoma）患者腫大之淋巴結中，其雷德斯登堡細胞（Reed-Sternberg cells），占總細胞量約多少百分比？",
    "o": [
     "0.1%～2%",
     "5%～7%",
@@ -246,7 +246,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列出現在顎骨之惡性疾病，按發生率由高到低排列，其次序何者正確？①轉移性癌（metastaticcarcinoma） ②軟骨肉瘤（chondrosarcoma） ③骨肉瘤（osteosarcoma）",
+   "q": "下列出現在顎骨之惡性疾病，按發生率由高到低排列，其次序何者正確？①轉移性癌（metastatic carcinoma） ②軟骨肉瘤（chondrosarcoma） ③骨肉瘤（osteosarcoma）",
    "o": [
     "①＞②＞③",
     "①＞③＞②",
@@ -615,7 +615,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "關於塊填流動性複合樹脂（bulk-fill flowable composite）與一般塊填樹脂（conventional bulk-fillcomposite）的敘述，下列何者錯誤？",
+   "q": "關於塊填流動性複合樹脂（bulk-fill flowable composite）與一般塊填樹脂（conventional bulk-fill composite）的敘述，下列何者錯誤？",
    "o": [
     "塊填流動性複合樹脂與一般塊填樹脂相比，有較高的彈性係數",
     "塊填流動性複合樹脂主要作為填補窩洞時底層的襯墊",
@@ -841,7 +841,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
    "type": "single",
    "q": "關於細菌的抗生素抗藥性（resistance），下列敘述何者正確？",
    "o": [
-    "抗藥性與細菌內生的生理機制（intrinsic resistance）有關，與細菌後天的生長環境（acquiredresistance）無關",
+    "抗藥性與細菌內生的生理機制（intrinsic resistance）有關，與細菌後天的生長環境（acquired resistance）無關",
     "水平基因轉移（horizontal gene transfer）並非抗藥性的常見成因",
     "牙菌斑生物膜（biofilm）的生成會增加細菌的抗藥性",
     "抗生素主要用來殺害細菌，而不會篩選出具有抗藥性的菌種"
@@ -1063,7 +1063,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列解痙藥（spasmolytic/antispasmodic drugs）中，何者不是γ-胺基丁酸（γ-aminobutyric acid,GABA）作用劑？",
+   "q": "下列解痙藥（spasmolytic/antispasmodic drugs）中，何者不是γ-胺基丁酸（γ-aminobutyric acid, GABA）作用劑？",
    "o": [
     "Diazepam",
     "Baclofen",

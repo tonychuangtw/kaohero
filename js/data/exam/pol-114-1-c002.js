@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c002'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "As heavy snow is hitting the capital area, commuters should watch out for delay or ＿＿＿ of railway and busservices.",
+   "q": "As heavy snow is hitting the capital area, commuters should watch out for delay or ＿＿＿ of railway and bus services.",
    "o": [
     "suspension",
     "construction",

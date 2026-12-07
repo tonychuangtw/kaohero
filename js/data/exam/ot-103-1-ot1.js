@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "利用氦氣於肺活量計（spirometer）浮筒內的濃度變化，可用於測量功能肺餘量（functionalresidual capacity）。若肺活量計（spirometer）的體積為3.5公升，某人在未打開活塞前，氦氣濃度（C₁）為6%。打開活塞後，氦氣濃度（C₂）為3.5%。此人的功能肺餘量（functionalresidual capacity）為多少公升？",
+   "q": "利用氦氣於肺活量計（spirometer）浮筒內的濃度變化，可用於測量功能肺餘量（functional residual capacity）。若肺活量計（spirometer）的體積為3.5公升，某人在未打開活塞前，氦氣濃度（C₁）為6%。打開活塞後，氦氣濃度（C₂）為3.5%。此人的功能肺餘量（functional residual capacity）為多少公升？",
    "o": [
     "5",
     "3",
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot1'] = {
    "q": "關於壓力（pressure）的敘述，下列何者錯誤？",
    "o": [
     "當無氣體流動時，穿肺壓（transpulmonary pressure）可反應肺的回彈力（elastic recoil）",
-    "當吸氣結束，無氣流進出肺臟時，大氣壓（atmospheric pressure）等於肺泡壓（alveolarpressure）",
+    "當吸氣結束，無氣流進出肺臟時，大氣壓（atmospheric pressure）等於肺泡壓（alveolar pressure）",
     "決定氣流方向的壓力為大氣壓（atmospheric pressure）與肺泡壓（alveolar pressure）的壓力差",
     "決定肺大小的壓力為大氣壓（atmospheric pressure）與肋膜間壓（intrapleural pressure）的壓力差"
    ],

@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "抗癲癇藥物中，下列何者適用於局部性發作（partial seizures）及僵直-陣攣性發作（generalized tonic-clonicseizures），亦用於治療三叉神經痛（trigeminal neuralgia）？",
+   "q": "抗癲癇藥物中，下列何者適用於局部性發作（partial seizures）及僵直-陣攣性發作（generalized tonic-clonic seizures），亦用於治療三叉神經痛（trigeminal neuralgia）？",
    "o": [
     "phenytoin",
     "carbamazepine",

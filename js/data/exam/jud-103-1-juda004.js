@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Onsite is one of a number of programs and workshops devoted to money disorders.However, the fields of psychology and financial planning have been slow to link money and emotion.In addition, research studies have been conducted to examine the state and treatment of money disorders.With the field of financial therapy so new, Dr. Klontz and others tried to have their voices heard about the murkyethics.",
+   "q": "Onsite is one of a number of programs and workshops devoted to money disorders. However, the fields of psychology and financial planning have been slow to link money and emotion. In addition, research studies have been conducted to examine the state and treatment of money disorders. With the field of financial therapy so new, Dr. Klontz and others tried to have their voices heard about the murky ethics.",
    "o": [
     "",
     "",
@@ -696,7 +696,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Onsite is one of a number of programs and workshops devoted to money disorders.However, the fields of psychology and financial planning have been slow to link money and emotion.In addition, research studies have been conducted to examine the state and treatment of money disorders.Problematic money behaviors like gambling and compulsive shopping are treated at more traditional rehabfacilities.",
+   "q": "Onsite is one of a number of programs and workshops devoted to money disorders. However, the fields of psychology and financial planning have been slow to link money and emotion. In addition, research studies have been conducted to examine the state and treatment of money disorders. Problematic money behaviors like gambling and compulsive shopping are treated at more traditional rehab facilities.",
    "o": [
     "",
     "",
@@ -713,7 +713,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Onsite is one of a number of programs and workshops devoted to money disorders.In addition, research studies have been conducted to examine the state and treatment of money disorders.Problematic money behaviors like gambling and compulsive shopping are treated at more traditional rehabfacilities.And when people come for help around money, “it goes so much deeper than what is in their bank accounts,”said Dr. Klontz.",
+   "q": "Onsite is one of a number of programs and workshops devoted to money disorders. In addition, research studies have been conducted to examine the state and treatment of money disorders. Problematic money behaviors like gambling and compulsive shopping are treated at more traditional rehab facilities.And when people come for help around money, “it goes so much deeper than what is in their bank accounts,” said Dr. Klontz.",
    "o": [
     "",
     "",
@@ -730,7 +730,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "In addition, research studies have been conducted to examine the state and treatment of money disorders.Problematic money behaviors like gambling and compulsive shopping are treated at more traditional rehabfacilities.With the field of financial therapy so new, Dr. Klontz and others tried to have their voices heard about the murkyethics.And when people come for help around money, “it goes so much deeper than what is in their bank accounts,”said Dr. Klontz.",
+   "q": "In addition, research studies have been conducted to examine the state and treatment of money disorders. Problematic money behaviors like gambling and compulsive shopping are treated at more traditional rehab facilities.With the field of financial therapy so new, Dr. Klontz and others tried to have their voices heard about the murky ethics.And when people come for help around money, “it goes so much deeper than what is in their bank accounts,” said Dr. Klontz.",
    "o": [
     "",
     "",

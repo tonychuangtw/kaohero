@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad1'] = {
     "肝臟只位於右季肋區（right hypochondriac region）",
     "肝臟接受的充氧血來自肝門靜脈（hepatic portal vein）",
     "肝靜脈的血液流入上腔靜脈（superior vena cava）",
-    "左肝管（left hepatic duct）與右肝管（right hepatic duct）匯合形成總肝管（common hepaticduct）"
+    "左肝管（left hepatic duct）與右肝管（right hepatic duct）匯合形成總肝管（common hepatic duct）"
    ],
    "a": 3,
    "exp": "✅ (D) 左、右肝管分別引流左右肝的膽汁，兩者匯成總肝管，再與膽囊管會合形成總膽管。\n❌ (A) 肝臟主要位於右季肋區，也跨過上腹區延伸至左季肋區。\n❌ (B) 肝動脈供應含氧量高的動脈血，肝門靜脈主要送來富含養分的靜脈血。\n❌ (C) 肝靜脈的血液直接流入下腔靜脈。\n📚 出處：腹部解剖學「肝臟的血流與肝外膽道」"
@@ -674,7 +674,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是影響肺泡內氧分壓大小的因素？ ①大氣環境中氧分壓的高低 ②肺泡通氣量（alveolarventilation）的大小 ③全身組織的耗氧量",
+   "q": "下列那些是影響肺泡內氧分壓大小的因素？ ①大氣環境中氧分壓的高低 ②肺泡通氣量（alveolar ventilation）的大小 ③全身組織的耗氧量",
    "o": [
     "僅①②",
     "僅①③",
@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "依據細胞再生（regeneration）的能力，可分為不穩定細胞（labile cell）、穩定細胞（stable cell）及永久細胞（permanent cell）。關於這三種細胞的配對，下列何者正確？①造血細胞（hematopoieticcell）屬於不穩定細胞 ②心肌細胞（cardiac myocyte）屬於穩定細胞 ③神經元（neuron）細胞屬於永久細胞 ④肝細胞（hepatocyte）屬於穩定細胞",
+   "q": "依據細胞再生（regeneration）的能力，可分為不穩定細胞（labile cell）、穩定細胞（stable cell）及永久細胞（permanent cell）。關於這三種細胞的配對，下列何者正確？①造血細胞（hematopoietic cell）屬於不穩定細胞 ②心肌細胞（cardiac myocyte）屬於穩定細胞 ③神經元（neuron）細胞屬於永久細胞 ④肝細胞（hepatocyte）屬於穩定細胞",
    "o": [
     "①②③",
     "①②④",
@@ -925,7 +925,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細胞在急性肺損傷後30分鐘，會釋放IL-8、IL-1和腫瘤壞死因子（tumor necrosis factor,TNF），在急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）的機制中扮演關鍵角色？",
+   "q": "下列何種細胞在急性肺損傷後30分鐘，會釋放IL-8、IL-1和腫瘤壞死因子（tumor necrosis factor, TNF），在急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）的機制中扮演關鍵角色？",
    "o": [
     "macrophages",
     "neutrophils",
@@ -1120,7 +1120,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "庫賈氏症（Creutzfeldt-Jakob disease）為人類的傳播性海綿狀腦病（transmissible spongiformencephalopathies），致病原是傳染性蛋白粒子，稱為普力昂蛋白質（prion protein），下列何者是最常見之類型？",
+   "q": "庫賈氏症（Creutzfeldt-Jakob disease）為人類的傳播性海綿狀腦病（transmissible spongiform encephalopathies），致病原是傳染性蛋白粒子，稱為普力昂蛋白質（prion protein），下列何者是最常見之類型？",
    "o": [
     "醫源性（iatrogenic）庫賈氏病",
     "散發性（sporadic）庫賈氏病",

@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有關吸入型一氧化氮（inhaled nitric oxide）治療急性呼吸窘迫症候群（acute respiratory distress syndrome,ARDS）的敘述，下列何者錯誤？",
+   "q": "有關吸入型一氧化氮（inhaled nitric oxide）治療急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）的敘述，下列何者錯誤？",
    "o": [
     "可改善氧合作用",
     "其作用效果是暫時的",
@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "有關以血行動力學監測（hemodynamic monitor）來區分休克的原因，若為心因性休克（cardiogenic shock）下列敘述何者正確？ ①中心靜脈壓力（central venous pressure）下降 ②全身血管阻力（systemic vascularresistance）下降 ③肺動脈楔壓（pulmonary artery wedge pressure）上升 ④心輸出量（cardiac output）下降",
+   "q": "有關以血行動力學監測（hemodynamic monitor）來區分休克的原因，若為心因性休克（cardiogenic shock）下列敘述何者正確？ ①中心靜脈壓力（central venous pressure）下降 ②全身血管阻力（systemic vascular resistance）下降 ③肺動脈楔壓（pulmonary artery wedge pressure）上升 ④心輸出量（cardiac output）下降",
    "o": [
     "①②",
     "③④",
@@ -590,7 +590,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是敗血性休克時復甦溶液治療（fluid resuscitation）的靜脈輸液（fluid therapy）？ ①平衡晶體溶液（balanced crystalloids） ②生理食鹽水（0.9% saline） ③白蛋白（albumin） ④hydroxyethylstarches（HESs）",
+   "q": "下列何者是敗血性休克時復甦溶液治療（fluid resuscitation）的靜脈輸液（fluid therapy）？ ①平衡晶體溶液（balanced crystalloids） ②生理食鹽水（0.9% saline） ③白蛋白（albumin） ④hydroxyethyl starches（HESs）",
    "o": [
     "①②③",
     "②③④",
@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
     "表面張力素可以讓肺泡張開，避免肺泡塌陷",
     "因為表面張力素不足，會讓肺部微血管中的液體更容易被拉到肺泡中，造成低血氧",
     "低血氧和酸中毒（acidosis）的情況，會造成肺部血流阻力（pulmonary vascular resistance, PVR）上升，繼而增加循環的右向左分流（right-to-left shunt），繼而再惡化低血氧的情況",
-    "早產兒的動脈導管（ductus arteriosus）通常出生後立刻關閉，所以不會有經開放性動脈導管（patent ductusarteriosus, PDA）的右向左分流（right-to-left shunt）"
+    "早產兒的動脈導管（ductus arteriosus）通常出生後立刻關閉，所以不會有經開放性動脈導管（patent ductus arteriosus, PDA）的右向左分流（right-to-left shunt）"
    ],
    "a": 3,
    "exp": "✅ (D) 早產兒的動脈導管可能持續開放。若肺動脈壓高於主動脈壓，血液即可經導管由右向左分流。\n❌ (A) 表面張力素降低氣液界面張力，可穩定小肺泡，防止吐氣末塌陷。\n❌ (B) 表面張力升高會增加液體進入肺泡的傾向，妨礙氣體交換。\n❌ (C) 低氧與酸中毒會提高肺血管阻力，促進右向左分流，形成低血氧的惡性循環。\n📚 出處：新生兒 RDS 的表面張力、肺血管阻力與胎兒循環分流"
@@ -964,11 +964,11 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "加護病房常用血行動力學的監測儀器：有關pulmonary arterial catheterization（PAC）、PiCCO（pulse contourcardiac output）與FloTrac的敘述，下列何者最不恰當？",
+   "q": "加護病房常用血行動力學的監測儀器：有關pulmonary arterial catheterization（PAC）、PiCCO（pulse contour cardiac output）與FloTrac的敘述，下列何者最不恰當？",
    "o": [
     "三者皆可測得心輸出量、中心靜脈壓、中心靜脈血氧飽和度與全身血管阻力，各系統所測得的參數中，以PAC最不受呼吸器PEEP設定影響",
     "只有PAC可測得肺毛細血管楔壓（pulmonary capillary wedge pressure），可間接反應左心問題",
-    "PiCCO可測得肺血管外水容量指數（extra vascular lung water index, ELWI）與肺血管通透性指數（pulmonaryvascular permeability index, PVPI），可鑑別靜水壓性肺水腫（如左心衰竭）或通透性肺水腫（如肺損傷）",
+    "PiCCO可測得肺血管外水容量指數（extra vascular lung water index, ELWI）與肺血管通透性指數（pulmonary vascular permeability index, PVPI），可鑑別靜水壓性肺水腫（如左心衰竭）或通透性肺水腫（如肺損傷）",
     "FloTrac的stroke volume variation（SVV）指標可協助判斷血液容積是否足夠"
    ],
    "a": 0,

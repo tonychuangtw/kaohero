@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "一位患者的病歷診斷為 xenograft failure s/p MVR & TVP，其術後第二天之 CO（cardiacoutput）：4.2 L/min，CI（cardiac index）：2.02 L/min/m²，下列敘述何者正確？",
+   "q": "一位患者的病歷診斷為 xenograft failure s/p MVR & TVP，其術後第二天之 CO（cardiac output）：4.2 L/min，CI（cardiac index）：2.02 L/min/m²，下列敘述何者正確？",
    "o": [
     "患者之前曾接受生物瓣膜置換",
     "患者主要接受三尖瓣膜置換",
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是新生兒進行頭高腳低（Trendelenburg position）姿位引流的絕對禁忌症？ ①急性心肺衰竭 ②Grade I腦室內出血（intraventricular hemorrhage） ③近期內接受過氣管食道廔管修補手術（tracheoesophageal fistula repair） ④開放性動脈導管 (PatentDuctusArteriosus)",
+   "q": "下列那些是新生兒進行頭高腳低（Trendelenburg position）姿位引流的絕對禁忌症？ ①急性心肺衰竭 ②Grade I腦室內出血（intraventricular hemorrhage） ③近期內接受過氣管食道廔管修補手術（tracheoesophageal fistula repair） ④開放性動脈導管 (Patent DuctusArteriosus)",
    "o": [
     "僅①③④",
     "僅②③④",
@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "根據美國小兒神經科醫學會於西元2003年提出「全面發展遲緩兒童（Children with GlobalDevelopmental Delay）」的評估指引中指出，下列敘述何者不是必要的？",
+   "q": "根據美國小兒神經科醫學會於西元2003年提出「全面發展遲緩兒童（Children with Global Developmental Delay）」的評估指引中指出，下列敘述何者不是必要的？",
    "o": [
     "詳細詢問病史與發展史",
     "照會聽力與視力篩檢",
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "若全班的身高呈現常態分布，則身高位於平均數的人，其身高的百分位等級（percentilerank）為何？",
+   "q": "若全班的身高呈現常態分布，則身高位於平均數的人，其身高的百分位等級（percentile rank）為何？",
    "o": [
     "第 100",
     "第 75",
@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt6'] = {
    "q": "下列有關唐氏症兒童的先天性心臟病之敘述，何者錯誤？",
    "o": [
     "約有 4 成的唐氏症兒童有此疾病",
-    "此疾病較常為心室中隔（ventriculoseptal defect）或房室通道缺損（atrioventricular canaldefects）",
+    "此疾病較常為心室中隔（ventriculoseptal defect）或房室通道缺損（atrioventricular canal defects）",
     "此先天性心臟病大部分可以接受手術治療",
     "在先天性心臟病治癒前，不可以接受物理治療"
    ],

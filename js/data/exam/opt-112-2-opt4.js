@@ -77,7 +77,7 @@ window.APP_EXAM_PAPERS['opt-112-2-opt4'] = {
    "type": "single",
    "q": "水膠鏡片的表面特性將直接影響其與淚膜的相互作用，並因此影響其在眼睛環境中的生物相容性，下列何者正確？",
    "o": [
-    "眼瞼和鏡片表面之間的摩擦會導致隱形眼鏡相關的乳頭狀結膜炎（contact lens related papillaryconjunctivitis）和眼瞼摩擦的上皮病變（lid wiper epitheliopathy）",
+    "眼瞼和鏡片表面之間的摩擦會導致隱形眼鏡相關的乳頭狀結膜炎（contact lens related papillary conjunctivitis）和眼瞼摩擦的上皮病變（lid wiper epitheliopathy）",
     "如果不能在眼睛中維持穩定的淚液層，會降低視覺品質，且不易有沉積物在鏡片上",
     "矽水凝膠材質鏡片潤濕性極佳，幫助維持穩定的淚液層",
     "穩定的淚液層與鏡片配戴舒適性無關"

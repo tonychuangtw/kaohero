@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "根據biopharmaceutics drug disposition classification system（BDDCS）的觀念，細胞膜轉運蛋白（membranetransporter）對具有下列何種biopharmaceutics classification system（BCS）特性之原料藥的影響最小？",
+   "q": "根據biopharmaceutics drug disposition classification system（BDDCS）的觀念，細胞膜轉運蛋白（membrane transporter）對具有下列何種biopharmaceutics classification system（BCS）特性之原料藥的影響最小？",
    "o": [
     "class 1",
     "class 2",
@@ -991,7 +991,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "某藥品其藥物動力學參數如下表，下列敘述何者正確？effectiveoral availability urinary bound in volume ofclearance concentration(%) excretion (%) plasma (%) distribution (L)range (mg/L)Vmax=45090± 3 2 90± 20 mg/day 50 10-20KM=5 mg/L①重複持續給藥下，達穩定狀態的時間可用約5個半衰期估算②重複持續給藥下，加倍日劑量時，新穩定狀態平均濃度（Css）傾向大於原劑量之兩倍③加倍單次靜脈注射劑量，血漿濃度―時間曲線下面積（AUC）將大於原劑量之兩倍；但初始血漿濃度（Cp⁰）則仍為原劑量之兩倍",
+   "q": "某藥品其藥物動力學參數如下表，下列敘述何者正確？effectiveoral availability urinary bound in volume of clearance concentration(%) excretion (%) plasma (%) distribution (L) range (mg/L)Vmax=45090± 3 2 90± 20 mg/day 50 10-20KM=5 mg/L①重複持續給藥下，達穩定狀態的時間可用約5個半衰期估算②重複持續給藥下，加倍日劑量時，新穩定狀態平均濃度（Css）傾向大於原劑量之兩倍③加倍單次靜脈注射劑量，血漿濃度―時間曲線下面積（AUC）將大於原劑量之兩倍；但初始血漿濃度（Cp⁰）則仍為原劑量之兩倍",
    "o": [
     "僅①②",
     "僅①③",

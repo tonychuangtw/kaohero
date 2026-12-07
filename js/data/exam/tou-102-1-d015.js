@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Di bawah ini, kata manakah yang dimaksudkan dengan pemindahan manusia atau barang dari satu tempatke tempat lainnya dengan menggunakan sebuah kendaraan ?",
+   "q": "Di bawah ini, kata manakah yang dimaksudkan dengan pemindahan manusia atau barang dari satu tempat ke tempat lainnya dengan menggunakan sebuah kendaraan ?",
    "o": [
     "ekowisata",
     "darmawisata",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Kita akan berkumpul di ruang makan pukul delapan kurang limabelas menit.Cara menuliskan waktu dengan angka untuk kalimat di atas adalah:",
+   "q": "Kita akan berkumpul di ruang makan pukul delapan kurang limabelas menit. Cara menuliskan waktu dengan angka untuk kalimat di atas adalah:",
    "o": [
     "007.45",
     "7.45",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Manakah yang berkaitan dengan objek wisata ?①upacara-upacara keagamaan ②rumah pribadi ③panoramapantai ④suasana matahari terbenam.",
+   "q": "Manakah yang berkaitan dengan objek wisata ?①upacara-upacara keagamaan ②rumah pribadi ③panorama pantai ④suasana matahari terbenam.",
    "o": [
     "①③④",
     "②①④",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Ia pandai mengatur waktu di rumah.Nama tempat pada kalimat di atas adalah:",
+   "q": "Ia pandai mengatur waktu di rumah. Nama tempat pada kalimat di atas adalah:",
    "o": [
     "rumah",
     "ia pandai",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Badan Andi sehat karena rajin berolahraga.Pertanyaan yang tepat untuk kalimat jawaban di atas adalah:",
+   "q": "Badan Andi sehat karena rajin berolahraga. Pertanyaan yang tepat untuk kalimat jawaban di atas adalah:",
    "o": [
     "Berapa kali Andi berolahraga ?",
     "Mengapa badan Andi sehat ?",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Ibu Guru sedang menerangkan pelajaran Bahasa Indonesia.Pertanyaan yang tepat untuk jawaban di atas adalah:",
+   "q": "Ibu Guru sedang menerangkan pelajaran Bahasa Indonesia. Pertanyaan yang tepat untuk jawaban di atas adalah:",
    "o": [
     "Di mana Bu Guru menerangkan pelajaran ?",
     "Kapan Bu Guru menerangkan pelajaran ?",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Bacalah dengan seksama percakapan antara Laras dan Ayah !Laras: ......Ayah: Agar tanaman menjadi subur.Kalimat tanya yang diucapkan Laras adalah......",
+   "q": "Bacalah dengan seksama percakapan antara Laras dan Ayah !Laras: ......Ayah: Agar tanaman menjadi subur. Kalimat tanya yang diucapkan Laras adalah......",
    "o": [
     "Mengapa tanaman harus dipupuk ?",
     "Apakah pupuk diperlukan tanaman ?",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Bacalah dengan seksama percakapan di bawah ini !Pak Karman : Rudy, ayo ikut Ayah !Rudy ＿＿＿ : ………Pak Karman : Ayah mau pergi ke bank.Kalimat yang tepat untuk melengkapi percakapan di atas adalah:",
+   "q": "Bacalah dengan seksama percakapan di bawah ini !Pak Karman : Rudy, ayo ikut Ayah !Rudy ＿＿＿ : ………Pak Karman : Ayah mau pergi ke bank. Kalimat yang tepat untuk melengkapi percakapan di atas adalah:",
    "o": [
     "Rudy mau ikut, Yah.",
     "Ayah mau pergi ke mana ?",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Udara terasa sejuk karena banyak kebun teh.Kalimat tanya yang tepat untuk jawaban di atas adalah:",
+   "q": "Udara terasa sejuk karena banyak kebun teh. Kalimat tanya yang tepat untuk jawaban di atas adalah:",
    "o": [
     "Mengapa di sana banyak kebun teh ?",
     "Apa manfaat kebun teh ?",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Seseorang yang hendak menjadi......, disyaratkan agar memiliki ijin yang diterbitkan oleh pemerintahsetempat, hal ini dimaksudkan untuk menjaga validitas informasi yang disampaikan kepada wisatawan.Isilah kata di dalam kurung dengan kata yang tepat di bawah ini !",
+   "q": "Seseorang yang hendak menjadi......, disyaratkan agar memiliki ijin yang diterbitkan oleh pemerintah setempat, hal ini dimaksudkan untuk menjaga validitas informasi yang disampaikan kepada wisatawan. Isilah kata di dalam kurung dengan kata yang tepat di bawah ini !",
    "o": [
     "pramugara",
     "pramuniaga",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Kata-kata seperti ①lambat ＿＿＿ ②selamat ③biar ＿＿＿ ④asal, dapat disusun menjadi sebuah pribahasa,dengan susunan……",
+   "q": "Kata-kata seperti ①lambat ＿＿＿ ②selamat ③biar ＿＿＿ ④asal, dapat disusun menjadi sebuah pribahasa, dengan susunan……",
    "o": [
     "②①③④",
     "④②①③",

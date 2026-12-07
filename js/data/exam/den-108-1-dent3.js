@@ -121,7 +121,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent3'] = {
    "o": [
     "發炎牙髓有硬組織保護",
     "牙周韌帶有充分的血液循環",
-    "牙髓含有疼痛感覺纖維（pain sensory fiber），但具較少量的本體感受纖維（proprioceptive sensoryfiber）",
+    "牙髓含有疼痛感覺纖維（pain sensory fiber），但具較少量的本體感受纖維（proprioceptive sensory fiber）",
     "牙周韌帶有本體感受纖維（proprioceptive sensory fiber）"
    ],
    "a": 2,
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent3'] = {
    "type": "single",
    "q": "有關牙齒外傷性傷害（traumatic dental injury）之敘述，下列何者錯誤？",
    "o": [
-    "壞死感染牙髓提供引起牙周發炎的刺激物，造成牙根發炎性外吸收（external inflammatory rootresorption）",
+    "壞死感染牙髓提供引起牙周發炎的刺激物，造成牙根發炎性外吸收（external inflammatory root resorption）",
     "發炎牙髓組織伴隨牙根構造吸收，造成牙根發炎性內吸收（internal inflammatory root resorption）",
     "口外時間小於60分鐘之封閉型根尖（closed apex）脫槽齒（avulsed tooth），應於7至10天內進行臨床根管治療之工作",
     "口外時間小於60分鐘之開放型根尖（open apex）脫槽齒（avulsed tooth），應於7至10天內進行臨床根管治療之工作"
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "關於壞死潰瘍性牙齦炎（necrotizing ulcerative gingivitis）和原發性疱疹口齦炎（primaryherpetic gingivostomatitis）兩者疾病的敘述，下列何者錯誤？",
+   "q": "關於壞死潰瘍性牙齦炎（necrotizing ulcerative gingivitis）和原發性疱疹口齦炎（primary herpetic gingivostomatitis）兩者疾病的敘述，下列何者錯誤？",
    "o": [
     "原發性疱疹齦口炎是一種傳染性（communicable）急性牙齦感染",
     "壞死潰瘍性牙齦炎在已開發國家較不常發生於孩童身上",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent3'] = {
    "type": "single",
    "q": "關於糖尿病患者在進行牙周病治療時的敘述，下列何者最為正確？",
    "o": [
-    "主要監測糖尿病控制狀況的檢驗方式為空腹血糖值（fasting blood glucose）及隨機血糖值（casualglucose）",
+    "主要監測糖尿病控制狀況的檢驗方式為空腹血糖值（fasting blood glucose）及隨機血糖值（casual glucose）",
     "空腹血糖值（fasting blood glucose）可以監測患者兩、三個月內的血糖控制狀況",
     "一般而言，對於HbA1c控制在8%以下的患者，牙周病的治療計畫與常人無異",
     "只要患者有按時服藥，皆可以安排牙周病手術"

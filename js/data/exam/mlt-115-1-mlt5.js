@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "改良式的 Kinyoun’s 快速酸染色法（acid-fast stain）可提升下列何種寄生蟲卵囊（oocyst）的辨識度？①隱孢子蟲（Cryptosporidium parvum） ②貝氏等孢子蟲（Isospora belli） ③環孢子蟲（Cyclosporacayetanensis）",
+   "q": "改良式的 Kinyoun’s 快速酸染色法（acid-fast stain）可提升下列何種寄生蟲卵囊（oocyst）的辨識度？①隱孢子蟲（Cryptosporidium parvum） ②貝氏等孢子蟲（Isospora belli） ③環孢子蟲（Cyclospora cayetanensis）",
    "o": [
     "僅①②",
     "僅①③",
@@ -805,7 +805,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "序列特異性引子檢驗法（sequence specific primer-PCR）與特異性寡核苷酸試紙法（sequence specificoligonucleotide strip）常用於檢測 HLA 等位基因，關於此兩種檢測法的比較，下列敘述何者最不適當？",
+   "q": "序列特異性引子檢驗法（sequence specific primer-PCR）與特異性寡核苷酸試紙法（sequence specific oligonucleotide strip）常用於檢測 HLA 等位基因，關於此兩種檢測法的比較，下列敘述何者最不適當？",
    "o": [
     "序列特異性引子檢驗法所需檢測的時間較短",
     "序列特異性引子檢驗法可用於直接鑑別未知的 HLA 等位基因",
@@ -1076,7 +1076,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt5'] = {
    "q": "關於人類乳突瘤病毒（HPV）的敘述，下列何者最不適當？",
    "o": [
     "免疫化學法對不同基因型的 HPV 有交互反應，故不適合作為分型的方法",
-    "HPV 的 E6／E7 基因藉由 DNA 重組嵌入人體基因組後，會快速誘發子宮頸上皮內腫瘤（cervicalintraepithelial neoplasia, CIN）",
+    "HPV 的 E6／E7 基因藉由 DNA 重組嵌入人體基因組後，會快速誘發子宮頸上皮內腫瘤（cervical intraepithelial neoplasia, CIN）",
     "HPV 晶片是適合用於進行 HPV 分型的檢驗方法",
     "HPV-16 與 HPV-18 是屬於最常見的低致癌力病毒"
    ],

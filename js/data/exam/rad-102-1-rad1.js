@@ -646,7 +646,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "一位健康者於自行閉氣一分鐘，再度恢復呼吸時，呈現明顯肺通氣量增加（Hyperventilation）現象，此作用是經由刺激下列那些組織所致？①頸動脈竇（Carotid sinus） ②頸動脈體（Carotidbody） ③主動脈弓（Aortic arch） ④主動脈體（Aortic body） ⑤延腦的中樞化學受器（Central chemoreceptor）",
+   "q": "一位健康者於自行閉氣一分鐘，再度恢復呼吸時，呈現明顯肺通氣量增加（Hyperventilation）現象，此作用是經由刺激下列那些組織所致？①頸動脈竇（Carotid sinus） ②頸動脈體（Carotid body） ③主動脈弓（Aortic arch） ④主動脈體（Aortic body） ⑤延腦的中樞化學受器（Central chemoreceptor）",
    "o": [
     "①③⑤",
     "②④⑤",

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Pemandu pelancong itu sangat ＿＿＿ kerana salah seorang ahli kumpulannya masih belum balik ke hotelwalaupun sudah larut malam.",
+   "q": "Pemandu pelancong itu sangat ＿＿＿ kerana salah seorang ahli kumpulannya masih belum balik ke hotel walaupun sudah larut malam.",
    "o": [
     "gembira",
     "risau",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "\" Jika ada keperluan, sila beritahu saya pada ＿＿＿ masa sahaja,\" kata pemandu pelancong kepada ahlikumpulannya.",
+   "q": "\" Jika ada keperluan, sila beritahu saya pada ＿＿＿ masa sahaja,\" kata pemandu pelancong kepada ahli kumpulannya.",
    "o": [
     "apa-apa",
     "bila-bila",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Terdapat sesetengah orang yang gemar menyimpan barang-barang ＿＿＿ kerana barang itu mungkinbernilai tinggi.",
+   "q": "Terdapat sesetengah orang yang gemar menyimpan barang-barang ＿＿＿ kerana barang itu mungkin bernilai tinggi.",
    "o": [
     "usang",
     "buruk",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Semua orang ＿＿＿ supaya membawa beg atau bekas mengisi barang semasa membeli-belah di pasarraya.",
+   "q": "Semua orang ＿＿＿ supaya membawa beg atau bekas mengisi barang semasa membeli-belah di pasar raya.",
    "o": [
     "digalakkan",
     "diwajibkan",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Ramai pelancong asing gemar melawat ke ＿＿＿ kerana ia merangkumi sejarah dan budaya Tionghuaselama lima ribu tahun.",
+   "q": "Ramai pelancong asing gemar melawat ke ＿＿＿ kerana ia merangkumi sejarah dan budaya Tionghua selama lima ribu tahun.",
    "o": [
     "Zoo Negara",
     "pasar malam",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Sebagai langkah untuk menggalakkan kesedaran terhadap alam sekitar, apakah yang perlu dibuat olehwarganegara dalam kehidupan harian.Ⅰ. Jangan membazirkan bekalan air dan tenaga elektrik semasa tidak menggunakannya.Ⅱ. Matikan enjin kenderaan jika berhenti dalam jangka masa yang agak panjang.Ⅲ. Membuat pengelasan sisa rumah tangga.Ⅳ. Galakan terhadap penggunaan alat pengangkutan awam.",
+   "q": "Sebagai langkah untuk menggalakkan kesedaran terhadap alam sekitar, apakah yang perlu dibuat oleh warganegara dalam kehidupan harian.Ⅰ. Jangan membazirkan bekalan air dan tenaga elektrik semasa tidak menggunakannya.Ⅱ. Matikan enjin kenderaan jika berhenti dalam jangka masa yang agak panjang.Ⅲ. Membuat pengelasan sisa rumah tangga.Ⅳ. Galakan terhadap penggunaan alat pengangkutan awam.",
    "o": [
     "Ⅰ、Ⅲ",
     "Ⅱ、Ⅳ",

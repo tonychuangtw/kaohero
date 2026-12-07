@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt6'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "王先生的胸腔X光片如下圖，可知他目前有那些導線裝置？①CVP line ②endotracheal tube ③chesttube ④swan-ganz ⑤ECG",
+   "q": "王先生的胸腔X光片如下圖，可知他目前有那些導線裝置？①CVP line ②endotracheal tube ③chest tube ④swan-ganz ⑤ECG",
    "o": [
     "①②③④⑤",
     "僅②④⑤",

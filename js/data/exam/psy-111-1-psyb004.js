@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['psy-111-1-psyb004'] = {
     "診斷智能不足（intellectual disability）的嚴重程度時，要考慮認知功能及基因、染色體等生理因素的影響",
     "autism用類群（spectrum）命名，以說明症狀、病因相似，內涵、嚴重度與持續時間有別的疾病群",
     "雙相情緒障礙症不必然與精神病症狀或憂鬱症共同出現",
-    "「成長過程被社會忽略（social neglect）或缺乏關愛」，也可能出現在反應性依附障礙症（reactiveattachment disorder）"
+    "「成長過程被社會忽略（social neglect）或缺乏關愛」，也可能出現在反應性依附障礙症（reactive attachment disorder）"
    ],
    "a": 0
   },
@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['psy-111-1-psyb004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Agras 等人（2000）比較認知行為療法（cognitive-behavioral therapy CBT）和人際關係療法（interpersonaltherapy IPT）治療暴食症（bulimia nervosa）的療效，下列敘述何者錯誤？",
+   "q": "Agras 等人（2000）比較認知行為療法（cognitive-behavioral therapy CBT）和人際關係療法（interpersonal therapy IPT）治療暴食症（bulimia nervosa）的療效，下列敘述何者錯誤？",
    "o": [
     "CBT短期效果較IPT好",
     "IPT短期效果較CBT好",

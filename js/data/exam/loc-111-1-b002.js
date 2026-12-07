@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Do not open any message with an attachment entitled “POSTCARD,” ＿＿＿ whoever sent it to you. It is a viruswhich opens A POSTCARD IMAGE, which “burns” the whole hard disc C of your computer.",
+   "q": "Do not open any message with an attachment entitled “POSTCARD,” ＿＿＿ whoever sent it to you. It is a virus which opens A POSTCARD IMAGE, which “burns” the whole hard disc C of your computer.",
    "o": [
     "instead of",
     "in relation to",
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The employer was forced to negotiate with their employees for a 7-day strike, ＿＿＿ he expected the negativeimpact of this incident.",
+   "q": "The employer was forced to negotiate with their employees for a 7-day strike, ＿＿＿ he expected the negative impact of this incident.",
    "o": [
     "as if",
     "despite that",
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "An ideal meal should ＿＿＿ of some combination of meat, rice, beans and vegetables. Just eating one of them isnot healthy.",
+   "q": "An ideal meal should ＿＿＿ of some combination of meat, rice, beans and vegetables. Just eating one of them is not healthy.",
    "o": [
     "regard",
     "locate",
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "In today’s global economy, a second language may ＿＿＿ you with the ability to understand the way business isdone overseas and maximize your potential.",
+   "q": "In today’s global economy, a second language may ＿＿＿ you with the ability to understand the way business is done overseas and maximize your potential.",
    "o": [
     "equip",
     "evade",

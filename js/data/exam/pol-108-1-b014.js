@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Smoke alarms double the chance of your family ＿＿＿ a fire, so it goes without saying that youshould have several.",
+   "q": "Smoke alarms double the chance of your family ＿＿＿ a fire, so it goes without saying that you should have several.",
    "o": [
     "building",
     "circulating",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Firefighting is a highly technical profession which requires years of training and education tobecome ＿＿＿ in.",
+   "q": "Firefighting is a highly technical profession which requires years of training and education to become ＿＿＿ in.",
    "o": [
     "fraudulent",
     "confidential",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "The government’s cameras are everywhere in China, and the ＿＿＿ is as much about intimidation asmonitoring.",
+   "q": "The government’s cameras are everywhere in China, and the ＿＿＿ is as much about intimidation as monitoring.",
    "o": [
     "feedback",
     "plight",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "The demands of firefighting can be ＿＿＿ and unpredictable with intermittent periods of intensephysical and psychological stress.",
+   "q": "The demands of firefighting can be ＿＿＿ and unpredictable with intermittent periods of intense physical and psychological stress.",
    "o": [
     "disingenuous",
     "congenital",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Thousands of Parisians watched in horror from behind police cordons as a ferociousdevastated Notre Dame Cathedral.",
+   "q": "Thousands of Parisians watched in horror from behind police cordons as a ferocious devastated Notre Dame Cathedral.",
    "o": [
     "blaze",
     "breeze",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "A major aspect of testing system ＿＿＿ is by testing for required functions during fire safetysystems’ commissioning.",
+   "q": "A major aspect of testing system ＿＿＿ is by testing for required functions during fire safety systems’ commissioning.",
    "o": [
     "imbalance",
     "integration",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b014'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "The central regulations and codes in Taiwan are typically used in ＿＿＿ with other local rules toaddress risks from inadequate maintenance of fire safety systems in buildings.",
+   "q": "The central regulations and codes in Taiwan are typically used in ＿＿＿ with other local rules to address risks from inadequate maintenance of fire safety systems in buildings.",
    "o": [
     "comparison",
     "compliance",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b014'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "The concept of “ ＿＿＿ ” in trauma care during Emergency Medical Services originated toaddress those patients with massive internal bleeding.",
+   "q": "The concept of “ ＿＿＿ ” in trauma care during Emergency Medical Services originated to address those patients with massive internal bleeding.",
    "o": [
     "Scoop and Run",
     "Stay and Play",

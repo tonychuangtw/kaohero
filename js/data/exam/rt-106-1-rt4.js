@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "使用呼吸器的病人，其PIP：30 cm H₂O，Pplateau：20 cm H₂O，Flow rate：30 L/min，則經呼吸道壓（transairwaypressure）為多少cm H₂O？",
+   "q": "使用呼吸器的病人，其PIP：30 cm H₂O，Pplateau：20 cm H₂O，Flow rate：30 L/min，則經呼吸道壓（transairway pressure）為多少cm H₂O？",
    "o": [
     "1",
     "0.33",
@@ -998,7 +998,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "q": "下列有關慢性心臟衰竭之病人使用非侵襲性陽壓呼吸器或持續氣道陽壓的敘述，何者錯誤？",
    "o": [
     "同時發生阻塞型睡眠呼吸中止（obstructive sleep apnea）時，持續氣道陽壓的效果較為明顯",
-    "同時發生中樞型睡眠呼吸中止（central sleep apnea）時，持續氣道陽壓合併適應自動型通氣（adaptive servo-ventilation,ASV）的效果較為明顯",
+    "同時發生中樞型睡眠呼吸中止（central sleep apnea）時，持續氣道陽壓合併適應自動型通氣（adaptive servo-ventilation, ASV）的效果較為明顯",
     "使用時有助於穩定上呼吸道，產生療效",
     "常導致病人左心室後負荷（afterload）提高，影響其該有的療效"
    ],

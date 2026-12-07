@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "People may believe that sharing songs on the Internet doesn’t hurt anyone; ＿＿＿ , when musicians don’t earnenough money, they stop making music.",
+   "q": "People may believe that sharing songs on the Internet doesn’t hurt anyone; ＿＿＿ , when musicians don’t earn enough money, they stop making music.",
    "o": [
     "thus",
     "moreover",
@@ -624,7 +624,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c002'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "The city’s poor people, with hardly any ＿＿＿ of water at their disposal, are forced to buy expensive waterbrought in by tanker.",
+   "q": "The city’s poor people, with hardly any ＿＿＿ of water at their disposal, are forced to buy expensive water brought in by tanker.",
    "o": [
     "shop",
     "storage",

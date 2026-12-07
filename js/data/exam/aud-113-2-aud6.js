@@ -616,7 +616,7 @@ window.APP_EXAM_PAPERS['aud-113-2-aud6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "小華於商場行竊，在法庭上擔任他案件的手語翻譯員是他的導師，導師手語翻譯時，主動增添開脫語詞。上述情節反映的問題，下列何者最為適切？①導師有父母心態（parentalism） ②導師違背 Registryof Interpreters for the Deaf（RID）倫理守則 ③憲法對於弱勢團體應減刑 ④手語翻譯有守密原則",
+   "q": "小華於商場行竊，在法庭上擔任他案件的手語翻譯員是他的導師，導師手語翻譯時，主動增添開脫語詞。上述情節反映的問題，下列何者最為適切？①導師有父母心態（parentalism） ②導師違背 Registry of Interpreters for the Deaf（RID）倫理守則 ③憲法對於弱勢團體應減刑 ④手語翻譯有守密原則",
    "o": [
     "僅③",
     "僅①②",

@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在全口義齒的製作中，若患者有較大的髁頭導引（condylar guidance）時，為了較容易達到平衡性咬合（balancedocclusion），下列何種選擇是正確的？",
+   "q": "在全口義齒的製作中，若患者有較大的髁頭導引（condylar guidance）時，為了較容易達到平衡性咬合（balanced occlusion），下列何種選擇是正確的？",
    "o": [
     "選擇角度較小的解剖形態牙齒",
     "減少前後牙齒的補償曲線（compensating curve）",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "有關遠端延伸可撤式局部義齒（distal extension removable partial denture）在基底以及相接的支柱牙間使用剛硬式連接（rigid connection）時，以下那些設計可以減小壓力，以避免支柱牙或殘嵴組織的傷害？ ①印取遠端缺牙嵴的功能性形態（functional form） ②容許範圍內較寬大的基底覆蓋面積 ③具和諧咬合的較小咬合面人工牙 ④可選用較具 stressbreaking 效果的鍛製金屬線牙鉤（wrought wire clasp）",
+   "q": "有關遠端延伸可撤式局部義齒（distal extension removable partial denture）在基底以及相接的支柱牙間使用剛硬式連接（rigid connection）時，以下那些設計可以減小壓力，以避免支柱牙或殘嵴組織的傷害？ ①印取遠端缺牙嵴的功能性形態（functional form） ②容許範圍內較寬大的基底覆蓋面積 ③具和諧咬合的較小咬合面人工牙 ④可選用較具 stress breaking 效果的鍛製金屬線牙鉤（wrought wire clasp）",
    "o": [
     "僅①②③",
     "僅②③",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "當固定牙橋的橋體長度增加時，下列那些措施能夠減少失敗率？ ①採用彈性係數較高的金屬 ②增加橋體金屬支架（metalframework）的截面積 ③在支柱牙的近心與遠心側修磨溝槽 ④在支柱牙的頰側與舌側修磨溝槽 ⑤增加燒瓷的厚度",
+   "q": "當固定牙橋的橋體長度增加時，下列那些措施能夠減少失敗率？ ①採用彈性係數較高的金屬 ②增加橋體金屬支架（metal framework）的截面積 ③在支柱牙的近心與遠心側修磨溝槽 ④在支柱牙的頰側與舌側修磨溝槽 ⑤增加燒瓷的厚度",
    "o": [
     "僅①③④⑤",
     "僅①②③",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "患者之主動最大張口距（active range of mandibular opening）為 52 mm，被動最大張口距（passive range of mandibularopening）為 58 mm，下列敘述何者正確？",
+   "q": "患者之主動最大張口距（active range of mandibular opening）為 52 mm，被動最大張口距（passive range of mandibular opening）為 58 mm，下列敘述何者正確？",
    "o": [
     "患者之拮抗試驗（Widerstand test）結果為 6 mm",
     "患者可能有顳顎關節盤（disc）前置位（anterior displacement）",

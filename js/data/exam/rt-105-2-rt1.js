@@ -824,7 +824,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "嚴重急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）病人易發生多發性器官障礙症候群（multisystemorgan dysfunction syndrome, MODS），下列何種呼吸器通氣策略可預防此併發症？",
+   "q": "嚴重急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）病人易發生多發性器官障礙症候群（multisystem organ dysfunction syndrome, MODS），下列何種呼吸器通氣策略可預防此併發症？",
    "o": [
     "低潮氣容積與適當的呼氣末正壓（positive end-expiratory pressure, PEEP）",
     "高潮氣容積與高呼氣末正壓（positive end-expiratory pressure, PEEP）",

@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Agricultural land, vegetation, and forest in the humid tropics, although less ＿＿＿ to burning, also experiencelarge fires, with the most serious occurring in 1997/98 in South East Asia.",
+   "q": "Agricultural land, vegetation, and forest in the humid tropics, although less ＿＿＿ to burning, also experience large fires, with the most serious occurring in 1997/98 in South East Asia.",
    "o": [
     "prone",
     "likely",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Over the past two decades, 77 firefighters have lost their lives in the ＿＿＿ of duty, according to the NationalAssociation for Firefighters in Taiwan.",
+   "q": "Over the past two decades, 77 firefighters have lost their lives in the ＿＿＿ of duty, according to the National Association for Firefighters in Taiwan.",
    "o": [
     "line",
     "break",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "If you encounter a typhoon while hiking or camping, you should ＿＿＿ immediately and report your route andschedule to your family.",
+   "q": "If you encounter a typhoon while hiking or camping, you should ＿＿＿ immediately and report your route and schedule to your family.",
    "o": [
     "evacuate",
     "eliminate",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "People should secure large items like cabinets and appliances with simple equipment to ensure stability andprevent ＿＿＿ during an earthquake.",
+   "q": "People should secure large items like cabinets and appliances with simple equipment to ensure stability and prevent ＿＿＿ during an earthquake.",
    "o": [
     "clapping",
     "topping",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Observing the coordination of international search and rescue units during that crisis, TRC (Taiwan Red Cross)recognized that effective disaster relief requires more than passion—it demands a ＿＿＿ and professionalizedsystem.",
+   "q": "Observing the coordination of international search and rescue units during that crisis, TRC (Taiwan Red Cross) recognized that effective disaster relief requires more than passion—it demands a ＿＿＿ and professionalized system.",
    "o": [
     "ambiguous",
     "rigorous",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "When life is ＿＿＿ to the four walls of a prison cell, the rhythm of outside sounds becomes a kind of lifeline,proof that the prisoner is still human.",
+   "q": "When life is ＿＿＿ to the four walls of a prison cell, the rhythm of outside sounds becomes a kind of lifeline, proof that the prisoner is still human.",
    "o": [
     "expanded",
     "shrunk",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The police hope this initiative will lead to the arrest of the major money ＿＿＿ suspect who tricks individuals toallow third parties to use their debit cards and pin numbers to hide the digital trail of stolen money.",
+   "q": "The police hope this initiative will lead to the arrest of the major money ＿＿＿ suspect who tricks individuals to allow third parties to use their debit cards and pin numbers to hide the digital trail of stolen money.",
    "o": [
     "pinnacle",
     "module",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The Ministry of the Interior National Fire Agency and the French Office in Taipei organized the 2026 Seminar onInternational Maritime Firefighting Response, underscoring ＿＿＿ commitment to advancing transnationalcooperation in disaster prevention and rescue.",
+   "q": "The Ministry of the Interior National Fire Agency and the French Office in Taipei organized the 2026 Seminar on International Maritime Firefighting Response, underscoring ＿＿＿ commitment to advancing transnational cooperation in disaster prevention and rescue.",
    "o": [
     "seasonal",
     "conspicuous",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "People should set off fireworks only in ＿＿＿ areas and stay away from flammable sites like gas stations forsafety.",
+   "q": "People should set off fireworks only in ＿＿＿ areas and stay away from flammable sites like gas stations for safety.",
    "o": [
     "complicated",
     "precarious",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "When a rescue team arrives at a complex fire scene, they should follow the ＿＿＿ for saving people trapped inelevators.",
+   "q": "When a rescue team arrives at a complex fire scene, they should follow the ＿＿＿ for saving people trapped in elevators.",
    "o": [
     "symbols",
     "speculation",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "After two major accidents in Yushan National Park this April, the local police ＿＿＿ a safety warning to allvisitors.",
+   "q": "After two major accidents in Yushan National Park this April, the local police ＿＿＿ a safety warning to all visitors.",
    "o": [
     "issued",
     "refused",
@@ -713,7 +713,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
    "o": [
     "To emphasize the safety of underground structures like coal mines during natural disasters.",
     "To provide a detailed comparison between the seismic activity in Tangshan and Haicheng.",
-    "To explain the causes and consequences of the Tangshan earthquake while highlighting its importance to modernsafety.",
+    "To explain the causes and consequences of the Tangshan earthquake while highlighting its importance to modern safety.",
     "To argue that the official death toll reported by the Chinese government was intentionally inaccurate."
    ],
    "psg": "The Tangshan earthquake, which occurred on July 28, 1976, remains one of the most deadly and catastrophic natural disasters of the 20th century. Striking at 3:42 a.m., the magnitude 7.8 tremor caught the residents of Tangshan, an industrial city in China’s Hebei Province, completely by surprise. Because the disaster happened in the early hours of the morning, most of the population of more than one million was asleep, leading to a staggering loss of life. Approximately 97 percent of the city’s buildings were reduced to rubble, and the essential infrastructure, including power lines, water pipes, and transport routes, was completely disabled. Official Chinese government reports listed the death toll at 242,000, though independent international estimates suggest the actual number could be as high as 650,000. Beyond the physical damage, the event was exceptionally significant because it lacked the successful early warnings that had saved thousands of lives during the Haicheng earthquake just a year earlier. Geologically, Tangshan lies in a region of complex tectonic activity where the earth’s crust is subject to intense pressure. The sudden fracture of a previously unidentified fault line beneath the city released immense energy, sending powerful seismic waves directly to the surface. While workers in deep coal mines often survived because vibrations are less intense at great depths, those on the surface faced the full, lethal force of the shaking. Today, Tangshan has been completely rebuilt into a modern and resilient industrial hub, but the memory of 1976 continues to influence modern global seismology. The event highlights the extreme difficulty of predicting major earthquakes and the vital importance of constructing earthquake-resistant buildings to prevent such tragedies in the future.",

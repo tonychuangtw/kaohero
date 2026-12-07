@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p020'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "民國 101 年的統計，我國國民醫療保健支出（National Health Expenditure, 簡稱 NHE）占當年國內生產毛額（GrossDomestic Product, 簡稱 GDP）比是：",
+   "q": "民國 101 年的統計，我國國民醫療保健支出（National Health Expenditure, 簡稱 NHE）占當年國內生產毛額（Gross Domestic Product, 簡稱 GDP）比是：",
    "o": [
     "6.6%",
     "5.6%",

@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種甘迺迪分類（Kennedy classification）的義齒，最適合採用金屬基底（metalbase）？",
+   "q": "下列那一種甘迺迪分類（Kennedy classification）的義齒，最適合採用金屬基底（metal base）？",
    "o": [
     "第一類",
     "第二類",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "選用下列各種主連接體（major connector）的理由有那些是正確的？ ①腭帶（palatalstrap）：為了減少異物感 ②甘迺迪槓（Kennedy bar）：有明顯突出的腭隆凸（palataltorus） ③舌槓（lingual bar）：為了減少發音的障礙 ④舌側板（lingual plate）：口腔底（mouth floor）太淺 ⑤唇側槓（labial bar)：牙齒嚴重向舌側傾倒",
+   "q": "選用下列各種主連接體（major connector）的理由有那些是正確的？ ①腭帶（palatal strap）：為了減少異物感 ②甘迺迪槓（Kennedy bar）：有明顯突出的腭隆凸（palatal torus） ③舌槓（lingual bar）：為了減少發音的障礙 ④舌側板（lingual plate）：口腔底（mouth floor）太淺 ⑤唇側槓（labial bar)：牙齒嚴重向舌側傾倒",
    "o": [
     "①②③",
     "①②⑤",
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
    "o": [
     "基底承載人工牙齒以承受咬合力量，並穩定均勻地傳遞到口內的支持結構",
     "基底大小必須在解剖界標容許範圍內，且要儘量輕薄短小，以降低咬力分擔，並可避免產生異物感",
-    "可傳遞功能性的咬合壓力，以刺激基底下方的殘嵴組織，避免廢用萎縮（disuseatrophy）",
+    "可傳遞功能性的咬合壓力，以刺激基底下方的殘嵴組織，避免廢用萎縮（disuse atrophy）",
     "提供一些外觀形態上的修飾，以改善患者的外貌"
    ],
    "a": 1,
@@ -495,12 +495,12 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "若於部分缺牙牙弓（partial edentulous arch）中，遇有前牙缺損如甘迺迪第四類（KennedyClass IV）缺牙狀況者，下列何者不是治療原則？",
+   "q": "若於部分缺牙牙弓（partial edentulous arch）中，遇有前牙缺損如甘迺迪第四類（Kennedy Class IV）缺牙狀況者，下列何者不是治療原則？",
    "o": [
     "前牙區最好以固定局部義齒（fixed partial denture）方式治療",
     "若前牙缺牙區以固定局部義齒（fixed partial denture）治療可減少變化型（modification）區域，而使後牙區可撤式局部義齒之設計變得單純",
     "以可撤式局部義齒贋復前牙區，其美觀一定比固定局部義齒（fixed partial denture）差",
-    "若前牙區之咬合關係不理想時，可撤式局部義齒有時會比固定局部義齒（fixed partialdenture）更適合"
+    "若前牙區之咬合關係不理想時，可撤式局部義齒有時會比固定局部義齒（fixed partial denture）更適合"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此。可撤式局部義齒可加上牙齦色的基底來補足吸收的齒槽嵴與唇部支撐，在骨嵴嚴重吸收的病例，美觀「不一定」比固定牙橋差。\n❌ (A) 正確。前牙缺牙區能做固定牙橋時以固定為優先。\n❌ (B) 正確。前牙區做成固定式可減少變化型區域，使後牙的可撤式設計單純化。\n❌ (D) 正確。前牙咬合關係不佳或骨嵴缺損大時，可撤式反而較合適。\n📚 出處：McCracken's Removable Partial Prosthodontics，治療計畫章節"
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "以修正模型法（altered cast technique）進行下顎遠伸性局部義齒（distal extension partialdenture）取模動作時，若欲達成擇壓印模（selective pressure impression）的目的，下列敘述何者錯誤？",
+   "q": "以修正模型法（altered cast technique）進行下顎遠伸性局部義齒（distal extension partial denture）取模動作時，若欲達成擇壓印模（selective pressure impression）的目的，下列敘述何者錯誤？",
    "o": [
     "頰棚（buccal shelf）區只需少量緩壓（relief）",
     "殘嵴之舌側斜坡（lingual slope of the residual ridge）由於其覆蓋之軟組織較薄，需大量緩壓（relief）",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "使用鈷鉻合金（cobalt-chromium alloy）來製作可撤式局部義齒支架（removable partialdenture framework），下列敘述何者錯誤？",
+   "q": "使用鈷鉻合金（cobalt-chromium alloy）來製作可撤式局部義齒支架（removable partial denture framework），下列敘述何者錯誤？",
    "o": [
     "其鑄造收縮率高達 2.3％以上",
     "宜用高溫包埋材（high-heat investment）來包埋",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
    "type": "single",
    "q": "有關牙體修復體（dental restoration）之製作，下列敘述何者正確？",
    "o": [
-    "冠內修復體（intracoronal restoration）的固位性（retention）效果優於局部牙冠（partialcrown）",
+    "冠內修復體（intracoronal restoration）的固位性（retention）效果優於局部牙冠（partial crown）",
     "嵌體（inlay）修形時，若牙齒修形不適當，容易有楔入作用（wedging effect）",
     "支柱牙愈長，則牙冠之固位性（retention）效果會下降",
     "強化型氧化鋅丁香油酚黏合劑（reinforced zinc oxide-eugenol cement）之抗壓強度並不會隨溫度上升而下降"
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "軸壁錐狀（axial wall taper）、修形直徑（preparation diameter）、修形高度（preparationheight）和抗力（resistance force）之間的關係如何？",
+   "q": "軸壁錐狀（axial wall taper）、修形直徑（preparation diameter）、修形高度（preparation height）和抗力（resistance force）之間的關係如何？",
    "o": [
     "修形高度降低時，抗力下降",
     "修形直徑增加時，抗力上升",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "年輕自然齒列者之中心咬合（centric occlusion，CO）與中心關係咬合接觸（centric relationcontact，CRC）的關係為何？",
+   "q": "年輕自然齒列者之中心咬合（centric occlusion，CO）與中心關係咬合接觸（centric relation contact，CRC）的關係為何？",
    "o": [
     "CRC 於 CO 前約 1 mm",
     "CO 於 CRC 前約 1 mm",

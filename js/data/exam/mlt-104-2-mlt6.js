@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列那些外毒素（exotoxin）為bipartite toxin（A-B subunits）？①diphtheria toxin②streptolysin S ③cholera toxin ④pertussis toxin ⑤Shiga toxin ⑥Staphylococcusenterotoxin",
+   "q": "下列那些外毒素（exotoxin）為bipartite toxin（A-B subunits）？①diphtheria toxin②streptolysin S ③cholera toxin ④pertussis toxin ⑤Shiga toxin ⑥Staphylococcus enterotoxin",
    "o": [
     "僅①②③④",
     "僅①③④⑤",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "白喉桿菌群（Corynebacterium diphtheriae、Corynebacterium ulcerans及Corynebacteriumpseudotuberculosis）最主要的毒力因子是：",
+   "q": "白喉桿菌群（Corynebacterium diphtheriae、Corynebacterium ulcerans及Corynebacterium pseudotuberculosis）最主要的毒力因子是：",
    "o": [
     "urease",
     "capsule",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "室溫培養之革蘭氏陽性桿菌菌液，以懸滴鏡檢法觀察到菌體呈現翻滾運動（tumblingmotility），其最可能為下列何種菌？",
+   "q": "室溫培養之革蘭氏陽性桿菌菌液，以懸滴鏡檢法觀察到菌體呈現翻滾運動（tumbling motility），其最可能為下列何種菌？",
    "o": [
     "Bacillus anthracis",
     "Corynebacterium jeikeium",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "臨床檢體進行Legionella spp. 培養的處理，下列何種等級的生物安全操作櫃（BiologicalSafety Cabinets, BSC）操作較適當？",
+   "q": "臨床檢體進行Legionella spp. 培養的處理，下列何種等級的生物安全操作櫃（Biological Safety Cabinets, BSC）操作較適當？",
    "o": [
     "第一類（Class I BSC）",
     "第二類（Class II BSC）",

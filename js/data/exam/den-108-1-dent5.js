@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "全口義齒在最終印模（final impression）做齒槽舌側溝（alveololingual sulcus）的邊緣成形（bordermolding）時，需要患者做何種動作？",
+   "q": "全口義齒在最終印模（final impression）做齒槽舌側溝（alveololingual sulcus）的邊緣成形（border molding）時，需要患者做何種動作？",
    "o": [
     "吞嚥口水",
     "張大嘴巴",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "關於可撤式局部義齒（removable partial denture）主連接體（major connector）舌側板（lingual plate）使用的適應狀況，下列敘述何者正確？①齒槽舌溝（alveolar lingual sulcus）與舌側牙齦緣（lingual gingivalmargin）之間距離不足的情況 ②甘迺迪第三類（Kennedy Class III），且為垂直方向吸收嚴重的殘存牙嵴③牙周健康狀況不佳（periodontal weaken）的情況 ④可以提供抵抗遠心延伸（distal extension）義齒垂直旋轉（vertical rotation）的功效",
+   "q": "關於可撤式局部義齒（removable partial denture）主連接體（major connector）舌側板（lingual plate）使用的適應狀況，下列敘述何者正確？①齒槽舌溝（alveolar lingual sulcus）與舌側牙齦緣（lingual gingival margin）之間距離不足的情況 ②甘迺迪第三類（Kennedy Class III），且為垂直方向吸收嚴重的殘存牙嵴③牙周健康狀況不佳（periodontal weaken）的情況 ④可以提供抵抗遠心延伸（distal extension）義齒垂直旋轉（vertical rotation）的功效",
    "o": [
     "①③",
     "②④",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "有關缺牙區牙嵴黏膜容易移動的甘迺迪第一類（Kennedy Class I）可撤式局部義齒，換底墊（reline）時印模技術的敘述，下列何者正確？①選用閉口取模技術（closed mouth impression method） ②選用張口取模技術（open mouth impression method） ③適用選擇性壓力印模技術（selective pressure impressiontechnique） ④必須使用功能性印模技術（functional impression technique）",
+   "q": "有關缺牙區牙嵴黏膜容易移動的甘迺迪第一類（Kennedy Class I）可撤式局部義齒，換底墊（reline）時印模技術的敘述，下列何者正確？①選用閉口取模技術（closed mouth impression method） ②選用張口取模技術（open mouth impression method） ③適用選擇性壓力印模技術（selective pressure impression technique） ④必須使用功能性印模技術（functional impression technique）",
    "o": [
     "僅①③",
     "僅②④",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "有關可撤式局部義齒金屬支架設計，上顎左側第二小臼齒的遠心端缺牙，設計間接固位體（indirectretainer）最適當的位置為下列何者？",
+   "q": "有關可撤式局部義齒金屬支架設計，上顎左側第二小臼齒的遠心端缺牙，設計間接固位體（indirect retainer）最適當的位置為下列何者？",
    "o": [
     "右側第一大臼齒近心",
     "左側第二小臼齒近心",
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "關於口腔顏面疼痛經驗的基本概念，下列何者正確？①痛處（site of pain）是病患主觀上描述感到疼痛的位置，痛源（source of pain）是實際上導致疼痛經驗的位置 ②在異位痛（heterotopic pain）中，痛源與痛處並非同一個位置 ③即使是異位痛，痛處與痛源依然位於同一條神經支配的範圍內 ④轉移痛（referredpain）可被視為是一種異位痛",
+   "q": "關於口腔顏面疼痛經驗的基本概念，下列何者正確？①痛處（site of pain）是病患主觀上描述感到疼痛的位置，痛源（source of pain）是實際上導致疼痛經驗的位置 ②在異位痛（heterotopic pain）中，痛源與痛處並非同一個位置 ③即使是異位痛，痛處與痛源依然位於同一條神經支配的範圍內 ④轉移痛（referred pain）可被視為是一種異位痛",
    "o": [
     "①②③",
     "①②④",
@@ -1033,7 +1033,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent5'] = {
    "o": [
     "兩側外翼肌拉著髁頭沿關節前隆突向前向下斜移，此時的關節盤則往後往上旋轉",
     "下顎前突運動時，閉口肌也會同時作用",
-    "在第一類咬合型態中，從上下牙齒嵌合處到上下門齒切端相對處的平均角度，稱之前方導引（anteriorguidance）",
+    "在第一類咬合型態中，從上下牙齒嵌合處到上下門齒切端相對處的平均角度，稱之前方導引（anterior guidance）",
     "前突運動時，可藉由前方導引（anterior guidance）使後牙分開不接觸"
    ],
    "a": 0,
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "關於退化性顳顎關節炎（osteoarthritis）的敘述，下列何者正確？①成因為滑膜（synovial membrane）發炎並擴及articular surface造成 ②通常合併有不可復位性關節盤移位（disc displacement withoutreduction） ③通常關節有捻髮聲（crepitus） ④診斷需要有TMJ 放射片（radiograph）之骨破壞來確定",
+   "q": "關於退化性顳顎關節炎（osteoarthritis）的敘述，下列何者正確？①成因為滑膜（synovial membrane）發炎並擴及articular surface造成 ②通常合併有不可復位性關節盤移位（disc displacement without reduction） ③通常關節有捻髮聲（crepitus） ④診斷需要有TMJ 放射片（radiograph）之骨破壞來確定",
    "o": [
     "僅①③",
     "僅③④",

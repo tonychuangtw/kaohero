@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya001'] = {
    "o": [
     "電腦斷層掃描（Computerized Tomography）使用的是 X 光（X-ray）",
     "使用動物進行實驗的好處之一是可以精準地使用侵入式的方式，例如電燒、神經毒素等，在大腦的特定部位造成損傷以進行研究",
-    "使用氟化去氧葡萄糖（2-deoxy-2-[18F]fluoroglucose）進行正電子放射斷層攝影（PositronEmission Tomography），可以測量大腦不同區域的代謝，由此推論出不同區域的神經活動",
+    "使用氟化去氧葡萄糖（2-deoxy-2-[18F]fluoroglucose）進行正電子放射斷層攝影（Positron Emission Tomography），可以測量大腦不同區域的代謝，由此推論出不同區域的神經活動",
     "核磁共振成像（Magnetic Resonance Imaging）技術所量測到的訊號，是鈉離子大量流入神經元內造成的電位差所產生的動作電位"
    ],
    "a": 3
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya001'] = {
    "o": [
     "每個星期只要有三天帶水壺的學生，就給一顆糖果，此為連續增強",
     "週一週三週五有帶水壺的學生就給一顆糖果，此為固定時距時制（Fixed-Interval schedule, FI）的增強",
-    "平均每三天抽查一次，有帶水壺的學生就給一顆糖果，此為變動時距時制（Variable-Intervalschedule, VI）的增強",
+    "平均每三天抽查一次，有帶水壺的學生就給一顆糖果，此為變動時距時制（Variable-Interval schedule, VI）的增強",
     "學生帶了數次水壺上學後（有時 3 次、有時 10 次、有時 12 次），可得到一顆糖果，此為變動比率時制（Variable-Ratio schedule, VR）的增強"
    ],
    "a": 3
@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya001'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "小明與目前交往的對象很談得來、可以分享很多心事，彼此很喜歡跟對方在一起、不時地擁抱親吻，但雙方都覺得要談到共同的未來，似乎還太遙遠。若根據 Sternberg 的愛情三角論（triangulartheory of love），小明的愛情應可歸類為下列何者？",
+   "q": "小明與目前交往的對象很談得來、可以分享很多心事，彼此很喜歡跟對方在一起、不時地擁抱親吻，但雙方都覺得要談到共同的未來，似乎還太遙遠。若根據 Sternberg 的愛情三角論（triangular theory of love），小明的愛情應可歸類為下列何者？",
    "o": [
     "羅曼蒂克之愛（romantic love）",
     "友誼之愛（companionate love）",

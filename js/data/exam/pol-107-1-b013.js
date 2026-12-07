@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b013'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "某刑案之嫌犯與生物跡證之三組 STR DNA 型別比對結果皆相符（如下所示），計算所得之相符值（matchstatistic）為下表之①②③，其值分別應為下列何者？STR 基因座 基因型 對偶基因型頻率 相符值STR 1 10/10 a/a ①STR 2 11/12 b/c ②STR 3 13/14 d/e ③2a, 2bc, 2de 2a, bc, de a2, 2bc, 2de a2, bc, de",
+   "q": "某刑案之嫌犯與生物跡證之三組 STR DNA 型別比對結果皆相符（如下所示），計算所得之相符值（match statistic）為下表之①②③，其值分別應為下列何者？STR 基因座 基因型 對偶基因型頻率 相符值STR 1 10/10 a/a ①STR 2 11/12 b/c ②STR 3 13/14 d/e ③2a, 2bc, 2de 2a, bc, de a2, 2bc, 2de a2, bc, de",
    "o": [
     "",
     "",

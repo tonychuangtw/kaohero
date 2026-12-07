@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "一隻犬臨床出現虛弱、運動不耐，呼吸急促但無心雜音，其心電圖如下。以下何者為正確 ？（from small animal internalmedicine，lead II， 25mm/sec）",
+   "q": "一隻犬臨床出現虛弱、運動不耐，呼吸急促但無心雜音，其心電圖如下。以下何者為正確 ？（from small animal internal medicine，lead II， 25mm/sec）",
    "o": [
     "第1級房室阻礙（first-degree AV block）",
     "第2級房室阻礙（second-degree AV block）",

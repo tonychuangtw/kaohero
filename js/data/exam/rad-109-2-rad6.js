@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
     "與女性比較，男性較常在左心室心肌前壁發生衰減假影（attenuation artifact）",
     "與男性比較，女性較常在左心室心肌下壁發生衰減假影（attenuation artifact）",
     "使用201Tl-TlCl進行心肌灌注檢查通常比起使用99mTc-sestamibi較不會有衰減假影的問題",
-    "病人以趴著（prone）的姿勢造影比起以平躺（supine）的姿勢造影較會減少橫膈衰減（diaphragmaticattenuation）"
+    "病人以趴著（prone）的姿勢造影比起以平躺（supine）的姿勢造影較會減少橫膈衰減（diaphragmatic attenuation）"
    ],
    "a": 3,
    "exp": "✅ (D) 俯臥會改變心臟與橫膈的相對位置，常可減輕下壁衰減。比對仰臥及俯臥影像有助於辨認假影。\n❌ (A) 前壁衰減常來自乳房組織，較常見於女性。\n❌ (B) 橫膈造成的下壁衰減較常見於男性。\n❌ (C) ²⁰¹Tl 造影主要利用較低能量的特性 X 光，比 ⁹⁹ᵐTc 的 140 keV 光子更易受軟組織衰減。\n📚 出處：心肌灌注 SPECT 的乳房衰減、橫膈衰減與俯臥取像。"
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "某病患在接受靜脈注射¹²³I-IBZM與⁹⁹ᵐTc-TRODAT-1之後，以雙同位素造影（simultaneous dual-isotopeimaging）方式，同時取得¹²³I-IBZM與⁹⁹ᵐTc-TRODAT-1的單光子電腦斷層掃描（SPECT）影像。與一般的SPECT取像比較，此種同時間的雙同位素造影方式，需要額外應用到下列何種技術？",
+   "q": "某病患在接受靜脈注射¹²³I-IBZM與⁹⁹ᵐTc-TRODAT-1之後，以雙同位素造影（simultaneous dual-isotope imaging）方式，同時取得¹²³I-IBZM與⁹⁹ᵐTc-TRODAT-1的單光子電腦斷層掃描（SPECT）影像。與一般的SPECT取像比較，此種同時間的雙同位素造影方式，需要額外應用到下列何種技術？",
    "o": [
     "雙能窗減影技術（dual window scatter subtraction technique）",
     "衰減校正（attenuation correction）",

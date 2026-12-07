@@ -492,7 +492,7 @@ window.APP_EXAM_PAPERS['jud-102-1-judb002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "On March 2, 1955, a fifteen-year-old black girl was arrested because she refused to ＿＿＿ her seat to a whitewoman.",
+   "q": "On March 2, 1955, a fifteen-year-old black girl was arrested because she refused to ＿＿＿ her seat to a white woman.",
    "o": [
     "remove",
     "adapt",

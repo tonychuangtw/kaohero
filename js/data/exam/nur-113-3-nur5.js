@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['nur-113-3-nur5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "世界衛生組織提出延緩失能的六大能力，有關「長者整合性照護指引（Integrated care for older people,ICOPE）」之評估項目，下列何者最適當？",
+   "q": "世界衛生組織提出延緩失能的六大能力，有關「長者整合性照護指引（Integrated care for older people, ICOPE）」之評估項目，下列何者最適當？",
    "o": [
     "行動、認知、感官、藥物、營養及憂鬱",
     "行動、認知、視力、聽力、營養及憂鬱",

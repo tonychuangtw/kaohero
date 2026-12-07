@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "以外淋巴為基準點（reference point）將之視為 0 millivorlt（mV），此時毛細胞內的電位稱為 intracellularpotential，intracellular potential 約是多少 mV？",
+   "q": "以外淋巴為基準點（reference point）將之視為 0 millivorlt（mV），此時毛細胞內的電位稱為 intracellular potential，intracellular potential 約是多少 mV？",
    "o": [
     "+80",
     "-70",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "在中樞聽覺路徑（central auditory pathways）中，可觀察到不同型態的神經細胞表現不同的神經放電模式（firing patterns），其中 octopus cells、small stellate 及 large monopolar cells 以 peri-stimulus timehistograms（PSTHs）顯現的放電模式是下列何種？",
+   "q": "在中樞聽覺路徑（central auditory pathways）中，可觀察到不同型態的神經細胞表現不同的神經放電模式（firing patterns），其中 octopus cells、small stellate 及 large monopolar cells 以 peri-stimulus time histograms（PSTHs）顯現的放電模式是下列何種？",
    "o": [
     "primary-like units",
     "onset units",
@@ -686,7 +686,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "根據鼓室圖（tympanogram）測驗結果所畫出之圖形，若出現 2 個最高聽能順應力點（peak ofcompliance），而呈現倒 W 型，臨床上最常代表的意義為何？",
+   "q": "根據鼓室圖（tympanogram）測驗結果所畫出之圖形，若出現 2 個最高聽能順應力點（peak of compliance），而呈現倒 W 型，臨床上最常代表的意義為何？",
    "o": [
     "可能耳垢塞滿了外耳道",
     "可能同時有 2 種中耳疾病",

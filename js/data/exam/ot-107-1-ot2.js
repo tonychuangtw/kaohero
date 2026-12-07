@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "對一個剛剛脊髓損傷的病人做初次評估時，下列那一個問題最可以問到他的職能剖面（occupationalprofile）？",
+   "q": "對一個剛剛脊髓損傷的病人做初次評估時，下列那一個問題最可以問到他的職能剖面（occupational profile）？",
    "o": [
     "請問您對目前的生活情形滿不滿意",
     "請問您在生病以前，平常一天的生活情形與活動如何",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "根據美國職能治療學會（AOTA）的定義，下列那個職能（occupation）屬於Instrumental Activities of DailyLiving？",
+   "q": "根據美國職能治療學會（AOTA）的定義，下列那個職能（occupation）屬於Instrumental Activities of Daily Living？",
    "o": [
     "照顧寵物",
     "功能性移動",

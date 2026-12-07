@@ -24,7 +24,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent4'] = {
     "主要是因為有組織的喪失或是切除所留下的空間",
     "適當的縫合可以減少死腔的形成",
     "置放加壓敷料（pressure dressing）12到18小時，有助於fibrin之形成，以減少死腔",
-    "對於減少死腔的效果，非吸引式引流管（non-suction drain）較吸引式引流管（suctiondrain）佳"
+    "對於減少死腔的效果，非吸引式引流管（non-suction drain）較吸引式引流管（suction drain）佳"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤在此。吸引式引流管能主動把積液抽出並讓組織層貼合，減少死腔的效果「優於」非吸引式。\n❌ (A) 正確。死腔多因組織缺損或切除後留下的空隙。\n❌ (B) 正確。分層縫合可消除組織之間的空隙。\n❌ (C) 正確。加壓敷料 12 至 18 小時有助纖維蛋白形成而閉合死腔。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，傷口處理章節"
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "施行下列何種手術較易造成下唇麻木?①BSSO ②Mandibular anteriorosteotomy ③Genioplasty ④Maxillary anterior osteotomy ⑤LeFort I osteotomy",
+   "q": "施行下列何種手術較易造成下唇麻木?①BSSO ②Mandibular anterior osteotomy ③Genioplasty ④Maxillary anterior osteotomy ⑤LeFort I osteotomy",
    "o": [
     "①④",
     "③④",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列那些患者不適宜使用morphine作手術後止痛？①慢性阻塞性肺疾（chronic obstructivepulmonary disease）病患 ②有心肌梗塞（myocardiac infarction）病史之病患 ③孕婦",
+   "q": "下列那些患者不適宜使用morphine作手術後止痛？①慢性阻塞性肺疾（chronic obstructive pulmonary disease）病患 ②有心肌梗塞（myocardiac infarction）病史之病患 ③孕婦",
    "o": [
     "只有①②",
     "只有②③",

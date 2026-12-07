@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['nut-115-1-nut3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "飲食中鈣質攝取不足時，人體維持鈣恆定作用（calcium homeostasis）的機制，下列何者正確？①鈣三醇（calcitriol）促進腸道的鈣吸收率 ②副甲狀腺素減少尿鈣流失 ③甲狀腺素促進破骨作用（boneresorption） ④骨骼貯存的鈣質可供維持血中濃度所需 ⑤成骨細胞（osteoblasts）活性增加",
+   "q": "飲食中鈣質攝取不足時，人體維持鈣恆定作用（calcium homeostasis）的機制，下列何者正確？①鈣三醇（calcitriol）促進腸道的鈣吸收率 ②副甲狀腺素減少尿鈣流失 ③甲狀腺素促進破骨作用（bone resorption） ④骨骼貯存的鈣質可供維持血中濃度所需 ⑤成骨細胞（osteoblasts）活性增加",
    "o": [
     "①②③",
     "①②④",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['nut-115-1-nut3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "李小明 13 歲，為第 1 型糖尿病病人，平日以彈性胰島素注射治療，他的早餐 ICR（insulin tocarbohydrate ratio）為 5 g/U，餐前血糖值為 128 mg/dL，他想吃一個摩斯鱈魚堡（CHO：41g），他早餐前建議注射幾單位胰島素最適當？",
+   "q": "李小明 13 歲，為第 1 型糖尿病病人，平日以彈性胰島素注射治療，他的早餐 ICR（insulin to carbohydrate ratio）為 5 g/U，餐前血糖值為 128 mg/dL，他想吃一個摩斯鱈魚堡（CHO：41g），他早餐前建議注射幾單位胰島素最適當？",
    "o": [
     "6U",
     "7U",
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['nut-115-1-nut3'] = {
    "o": [
     "醣類代謝方面，因促進糖質新生（gluconeogenesis）、肝醣分解（glycogenolysis）及組織胰島素阻抗（insulin resistance）而有高血糖（hyperglycemia）現象",
     "脂質代謝方面，因促進脂質分解（lipolysis）而產生的游離脂肪酸（free fatty acid）可作為大部分組織能量來源",
-    "蛋白質代謝方面，因促進肌肉蛋白質分解而產生的胺基酸可提供肝臟利用，合成急性期蛋白質（acutephase protein）",
+    "蛋白質代謝方面，因促進肌肉蛋白質分解而產生的胺基酸可提供肝臟利用，合成急性期蛋白質（acute phase protein）",
     "礦物質代謝方面，當伴隨發炎反應及肝臟合成急性期蛋白質，血中鐵、鋅及血漿銅藍蛋白（ceruloplasmin）濃度皆會下降"
    ],
    "a": 3,

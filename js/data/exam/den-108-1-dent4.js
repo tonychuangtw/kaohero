@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為放射線治療之後遺症？①雙磷酸鹽之顎骨壞死BRONJ（bisphosphonate-related osteonecrosisof the jaw） ②疤痕攣縮 ③皮膚顏色變暗沉 ④唾液腺萎縮口乾",
+   "q": "下列何者為放射線治療之後遺症？①雙磷酸鹽之顎骨壞死BRONJ（bisphosphonate-related osteonecrosis of the jaw） ②疤痕攣縮 ③皮膚顏色變暗沉 ④唾液腺萎縮口乾",
    "o": [
     "①②③",
     "①②④",
@@ -432,7 +432,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent4'] = {
     "僅能應用在下顎骨發育不足（mandibular deficiency）",
     "僅能應用在下顎骨過度發育（mandibular excessive）",
     "可應用在下顎骨發育不足（mandibular deficiency）及下顎骨過度發育（mandibular excessive）",
-    "造成下齒槽神經（inferior alveolar nerve）傷害之風險，較口內垂直下顎枝切開術（bilateral vertical ramusosteotomy，BVRO）為低"
+    "造成下齒槽神經（inferior alveolar nerve）傷害之風險，較口內垂直下顎枝切開術（bilateral vertical ramus osteotomy，BVRO）為低"
    ],
    "a": 2,
    "exp": "✅ (C) 雙側矢向分裂骨切開術把下顎枝縱向劈開後，遠心段可自由往前或往後移動，因此下顎發育不足與過度發育「都可」使用，是最泛用的下顎正顎術式。\n❌ (A) 它不只用於發育不足。\n❌ (B) 也不只用於過度發育。\n❌ (D) 下齒槽神經就走在劈開面中，此術式的神經損傷風險「高於」垂直下顎枝切開術。\n📚 出處：Peterson's Contemporary Oral and Maxillofacial Surgery，正顎手術章節"
@@ -977,7 +977,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之病灶，好發於年輕患者之顎骨，於疾病中期顎骨X光影像常呈現毛玻璃狀（ground glassappearance）且病灶周圍界線不清楚，下列何疾病最有可能？",
+   "q": "如圖所示之病灶，好發於年輕患者之顎骨，於疾病中期顎骨X光影像常呈現毛玻璃狀（ground glass appearance）且病灶周圍界線不清楚，下列何疾病最有可能？",
    "o": [
     "纖維性發育不良（fibrous dysplasia）",
     "增殖性骨膜炎（proliferative periostitis）",

@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列那些黴漿菌之主要感染宿主為火雞？①M. gallispecticum ②M. iowae ③M. synoviae ④M.meleagridis",
+   "q": "下列那些黴漿菌之主要感染宿主為火雞？①M. gallispecticum ②M. iowae ③M. synoviae ④M. meleagridis",
    "o": [
     "①②",
     "①③",

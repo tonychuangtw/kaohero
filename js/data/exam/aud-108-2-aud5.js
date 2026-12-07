@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "聽能創復健時，希望語言訊號都能落在言語動態範圍（dynamic range），其操作型定義為下列那一項（MCL：most comfortable loudness level; UCL：uncomfortable level; SRT：speech reception threshold;SDT：speech detection threshold）？",
+   "q": "聽能創復健時，希望語言訊號都能落在言語動態範圍（dynamic range），其操作型定義為下列那一項（MCL：most comfortable loudness level; UCL：uncomfortable level; SRT：speech reception threshold; SDT：speech detection threshold）？",
    "o": [
     "MCL-SDT",
     "MCL-SRT",

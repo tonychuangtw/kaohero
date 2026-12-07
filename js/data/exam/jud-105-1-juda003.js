@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "The university has been considered one of the most ＿＿＿ institutes in the world since its founding in the 19thcentury.",
+   "q": "The university has been considered one of the most ＿＿＿ institutes in the world since its founding in the 19th century.",
    "o": [
     "scrambled",
     "consecutive",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Almost 15 years ago, I ＿＿＿ a story about an innocent man who had been sentenced to die in the Huntsvilleelectric chair.",
+   "q": "Almost 15 years ago, I ＿＿＿ a story about an innocent man who had been sentenced to die in the Huntsville electric chair.",
    "o": [
     "based on",
     "coiled up",
@@ -283,7 +283,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Lisa was five-year-old; she was very fair, nicely rounded, with fierce blue eyes and more curiosity than any humanbeing I have ever met. In her it was an energy that if harnessed could have run an entire electrical plant.",
+   "q": "Lisa was five-year-old; she was very fair, nicely rounded, with fierce blue eyes and more curiosity than any human being I have ever met. In her it was an energy that if harnessed could have run an entire electrical plant.",
    "o": [
     "Lisa is curious about running a power plant and producing energy.",
     "Lisa has round blue eyes, is fair to her friends and curious about energy.",
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
     "The same spirit of protest also touched literature.",
     "Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.",
     "His typical characters are joyless men and women who spend their days contemplating their own failure.",
-    "In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorablepoetry."
+    "In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorable poetry."
    ],
    "a": 3,
    "psg": "In the early years of the 1900’s, many different groups were demanding reform and renewal: black writers, labor organizers, supporters of women’s rights, and muckraking journalists. 21 Modernism, as much of this new work and theory came to be called, was based on the belief that all the existing structures that governed life and art—social, religious, and political—had broken down. Order was replaced by fragments, and the typical modernist work often seems difficult to understand. Despite modernism’s influence, important work was done in the early 1900’s of a more familiar sort. 22 Robinson’s poems are often set in a fictional New England town called “Tillbury.” 23 “Eros Turannos” (1916), one of his finest poems, portrays a woman’s desperate and self-destructive love for a man she knows will betray her. Robert Frost was probably the best-known American poet of the 1900’s. 24 At that time, modernists wrote verse which was difficult and obscure. 25 He was born in California, but he lived most of his long life in New England. His poetry is filled with the landscapes, seasons, and people of that region.",
@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
     "Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.",
     "His typical characters are joyless men and women who spend their days contemplating their own failure.",
     "His first volumes, A Boy’s Will (1913) and North of Boston (1914) gained him a popularity that kept through half a century.",
-    "In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorablepoetry."
+    "In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorable poetry."
    ],
    "a": 1,
    "psg": "In the early years of the 1900’s, many different groups were demanding reform and renewal: black writers, labor organizers, supporters of women’s rights, and muckraking journalists. 21 Modernism, as much of this new work and theory came to be called, was based on the belief that all the existing structures that governed life and art—social, religious, and political—had broken down. Order was replaced by fragments, and the typical modernist work often seems difficult to understand. Despite modernism’s influence, important work was done in the early 1900’s of a more familiar sort. 22 Robinson’s poems are often set in a fictional New England town called “Tillbury.” 23 “Eros Turannos” (1916), one of his finest poems, portrays a woman’s desperate and self-destructive love for a man she knows will betray her. Robert Frost was probably the best-known American poet of the 1900’s. 24 At that time, modernists wrote verse which was difficult and obscure. 25 He was born in California, but he lived most of his long life in New England. His poetry is filled with the landscapes, seasons, and people of that region.",
@@ -361,7 +361,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
     "Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.",
     "His typical characters are joyless men and women who spend their days contemplating their own failure.",
     "His first volumes, A Boy’s Will (1913) and North of Boston (1914) gained him a popularity that kept through half a century.",
-    "In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorablepoetry."
+    "In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorable poetry."
    ],
    "a": 2,
    "psg": "In the early years of the 1900’s, many different groups were demanding reform and renewal: black writers, labor organizers, supporters of women’s rights, and muckraking journalists. 21 Modernism, as much of this new work and theory came to be called, was based on the belief that all the existing structures that governed life and art—social, religious, and political—had broken down. Order was replaced by fragments, and the typical modernist work often seems difficult to understand. Despite modernism’s influence, important work was done in the early 1900’s of a more familiar sort. 22 Robinson’s poems are often set in a fictional New England town called “Tillbury.” 23 “Eros Turannos” (1916), one of his finest poems, portrays a woman’s desperate and self-destructive love for a man she knows will betray her. Robert Frost was probably the best-known American poet of the 1900’s. 24 At that time, modernists wrote verse which was difficult and obscure. 25 He was born in California, but he lived most of his long life in New England. His poetry is filled with the landscapes, seasons, and people of that region.",
@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
     "Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.",
     "His typical characters are joyless men and women who spend their days contemplating their own failure.",
     "The same spirit of protest also touched literature.",
-    "In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorablepoetry."
+    "In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorable poetry."
    ],
    "a": 0,
    "psg": "In the early years of the 1900’s, many different groups were demanding reform and renewal: black writers, labor organizers, supporters of women’s rights, and muckraking journalists. 21 Modernism, as much of this new work and theory came to be called, was based on the belief that all the existing structures that governed life and art—social, religious, and political—had broken down. Order was replaced by fragments, and the typical modernist work often seems difficult to understand. Despite modernism’s influence, important work was done in the early 1900’s of a more familiar sort. 22 Robinson’s poems are often set in a fictional New England town called “Tillbury.” 23 “Eros Turannos” (1916), one of his finest poems, portrays a woman’s desperate and self-destructive love for a man she knows will betray her. Robert Frost was probably the best-known American poet of the 1900’s. 24 At that time, modernists wrote verse which was difficult and obscure. 25 He was born in California, but he lived most of his long life in New England. His poetry is filled with the landscapes, seasons, and people of that region.",

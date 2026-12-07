@@ -168,7 +168,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur2'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 「Demerol 50 mg IM q4h p.r.n.」是「需要時」的醫囑，屬持續有效的 p.r.n. 醫囑，不是只執行一次的臨時醫囑，故此敘述錯誤。\n❌ (A) Cimedin 1 tablet H.S.，H.S. 即睡前給藥，確有 1 顆藥須睡前服用。\n❌ (C) 生理食鹽水 1,000 c.c. 加乳酸林格氏液 500 c.c.，每日靜脈輸液共 1,500 c.c.。\n❌ (D) CBC C.M.（cras mane）表示明晨執行，即明日一早抽血驗全血球計數。\n📚 出處：新編基本護理學．給藥法／醫囑縮寫與種類",
-   "psg": "醫師為孫小姐開列下列醫囑：①Normal Saline 1,000 c.c. IV drip qd ②Lactated Ringer's Solution 500 c.c.IV drip qd ③Gentamycin oint. O.U. qid ④Demerol 50 mg IM q4h p.r.n. ⑤Cimedin tablet 200 mg1 tablet H.S. ⑥Steam inhalation 15 min S.O.S. ⑦CBC C.M.。"
+   "psg": "醫師為孫小姐開列下列醫囑：①Normal Saline 1,000 c.c. IV drip qd ②Lactated Ringer's Solution 500 c.c. IV drip qd ③Gentamycin oint. O.U. qid ④Demerol 50 mg IM q4h p.r.n. ⑤Cimedin tablet 200 mg1 tablet H.S. ⑥Steam inhalation 15 min S.O.S. ⑦CBC C.M.。"
   },
   {
    "n": 12,
@@ -183,7 +183,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur2'] = {
    ],
    "a": 2,
    "exp": "✅ (C) O.U.（oculi uterque）表示「雙眼」，故 Gentamycin 眼藥膏應塗於兩眼。\n❌ (A) 右眼為 O.D.。\n❌ (B) 左眼為 O.S.。\n❌ (D) 右耳為 A.D.，且此為眼用藥膏不可用於耳部。\n📚 出處：新編基本護理學．給藥法／給藥部位縮寫",
-   "psg": "醫師為孫小姐開列下列醫囑：①Normal Saline 1,000 c.c. IV drip qd ②Lactated Ringer's Solution 500 c.c.IV drip qd ③Gentamycin oint. O.U. qid ④Demerol 50 mg IM q4h p.r.n. ⑤Cimedin tablet 200 mg1 tablet H.S. ⑥Steam inhalation 15 min S.O.S. ⑦CBC C.M.。"
+   "psg": "醫師為孫小姐開列下列醫囑：①Normal Saline 1,000 c.c. IV drip qd ②Lactated Ringer's Solution 500 c.c. IV drip qd ③Gentamycin oint. O.U. qid ④Demerol 50 mg IM q4h p.r.n. ⑤Cimedin tablet 200 mg1 tablet H.S. ⑥Steam inhalation 15 min S.O.S. ⑦CBC C.M.。"
   },
   {
    "n": 13,
@@ -198,7 +198,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur2'] = {
    ],
    "a": 3,
    "exp": "✅ (D) S.O.S. 醫囑在 12 小時內「只能執行一次」，已給過一次後即失效，不可再次給予，故此敘述錯誤。\n❌ (A) 超過 12 小時後醫囑自動失效，需由醫師重新開立。\n❌ (B) 12 小時內若出現需求，應給予 15 分鐘的蒸氣吸入。\n❌ (C) S.O.S. 屬有時限的臨時醫囑。\n📚 出處：新編基本護理學．給藥法／S.O.S. 醫囑",
-   "psg": "醫師為孫小姐開列下列醫囑：①Normal Saline 1,000 c.c. IV drip qd ②Lactated Ringer's Solution 500 c.c.IV drip qd ③Gentamycin oint. O.U. qid ④Demerol 50 mg IM q4h p.r.n. ⑤Cimedin tablet 200 mg1 tablet H.S. ⑥Steam inhalation 15 min S.O.S. ⑦CBC C.M.。"
+   "psg": "醫師為孫小姐開列下列醫囑：①Normal Saline 1,000 c.c. IV drip qd ②Lactated Ringer's Solution 500 c.c. IV drip qd ③Gentamycin oint. O.U. qid ④Demerol 50 mg IM q4h p.r.n. ⑤Cimedin tablet 200 mg1 tablet H.S. ⑥Steam inhalation 15 min S.O.S. ⑦CBC C.M.。"
   },
   {
    "n": 14,

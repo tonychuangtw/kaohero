@@ -319,8 +319,8 @@ window.APP_EXAM_PAPERS['ot-105-1-ot6'] = {
    "o": [
     "慢慢伸手去拿桌上的吹風機，對手指屈指肌而言是做等長收縮（isometric contraction）",
     "手緊握吹風機維持不放時，對手指屈指肌而言是做向心收縮（concentric contraction）",
-    "將吹風機由桌上拿起吹自己的頭髮，對肱二頭肌而言是做離心收縮（eccentriccontraction）",
-    "吹完頭髮將吹風機慢慢由頭上放回桌上，對肱二頭肌而言是做離心收縮（eccentriccontraction）"
+    "將吹風機由桌上拿起吹自己的頭髮，對肱二頭肌而言是做離心收縮（eccentric contraction）",
+    "吹完頭髮將吹風機慢慢由頭上放回桌上，對肱二頭肌而言是做離心收縮（eccentric contraction）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：將吹風機由頭上慢慢放回桌上時，肱二頭肌在伸肘過程中一邊收縮一邊被拉長以控制下降速度，屬離心收縮。\n❌ (A) 慢慢伸手拿吹風機是關節產生動作，屈指肌此時為等張收縮而非等長收縮。\n❌ (B) 緊握吹風機維持不放、無明顯關節動作，屬等長收縮而非向心收縮。\n❌ (C) 將吹風機拿起（屈肘）時肱二頭肌縮短產生動作，屬向心收縮而非離心收縮。\n📚 出處：肌肉生理學「等長／向心／離心收縮」定義；職能治療動作控制相關章節。"
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "根據2008年所發表「職能治療實務架構第二版」（Occupational Therapy PracticeFramework-II），病患認為「自己一定可以戰勝疾病」，此屬下列何者？",
+   "q": "根據2008年所發表「職能治療實務架構第二版」（Occupational Therapy Practice Framework-II），病患認為「自己一定可以戰勝疾病」，此屬下列何者？",
    "o": [
     "價值觀（values）",
     "信念（beliefs）",
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "依據神經發展治療（neurodevelopmental treatment）理論，抑制技巧（inhibitiontechniques）的目的不包括下列何者？",
+   "q": "依據神經發展治療（neurodevelopmental treatment）理論，抑制技巧（inhibition techniques）的目的不包括下列何者？",
    "o": [
     "減少不正常姿勢（abnormal postural patterns）的呈現",
     "增加關聯性反應（associated movements）",
@@ -1071,7 +1071,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "建構性失用症的個案在羅文斯登職能治療認知評量（Lowenstein Occupational TherapyCognitive Assessment）中的那些項目得分會偏低？①reproduction of a puzzle②overlapping figures ③color block design ④visual identification of objects",
+   "q": "建構性失用症的個案在羅文斯登職能治療認知評量（Lowenstein Occupational Therapy Cognitive Assessment）中的那些項目得分會偏低？①reproduction of a puzzle②overlapping figures ③color block design ④visual identification of objects",
    "o": [
     "①②",
     "①③",

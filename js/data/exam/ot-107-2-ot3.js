@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列那兩塊肌肉參與肩伸張動作（shoulder extension）？①trapezius ②posterior deltoid ③latissimusdorsi ④rhomboid",
+   "q": "下列那兩塊肌肉參與肩伸張動作（shoulder extension）？①trapezius ②posterior deltoid ③latissimus dorsi ④rhomboid",
    "o": [
     "①②",
     "②③",
@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot3'] = {
    "o": [
     "是指記憶功能自然的衰老而致良性健忘，但未達神經病態性變化",
     "是指神經病態性變化導致記憶缺損，影響老人的社會工作功能",
-    "是指神經病態性變化導致記憶缺損，影響老人的工具性日常生活功能（instrumental activities of dailyliving）",
+    "是指神經病態性變化導致記憶缺損，影響老人的工具性日常生活功能（instrumental activities of daily living）",
     "是指神經病態性變化導致記憶缺損，影響老人的基本日常生活功能（basic activities of daily living）"
    ],
    "a": 0,

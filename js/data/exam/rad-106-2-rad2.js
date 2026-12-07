@@ -77,7 +77,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "已知鎢原子K層、L層及M層之束縛能分別為70 keV、11 keV及3 keV，則KLM奧杰電子（KLM Augerelectron）的動能為多少keV？",
+   "q": "已知鎢原子K層、L層及M層之束縛能分別為70 keV、11 keV及3 keV，則KLM奧杰電子（KLM Auger electron）的動能為多少keV？",
    "o": [
     "8",
     "48",

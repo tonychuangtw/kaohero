@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "根據2022年Global Initiative for Chronic Obstructive Lung Disease（GOLD）診治指引，chronicobstructive pulmonary disease（COPD）病人使用氧氣治療的目標為血氧飽和度至少須高於多少%？",
+   "q": "根據2022年Global Initiative for Chronic Obstructive Lung Disease（GOLD）診治指引，chronic obstructive pulmonary disease（COPD）病人使用氧氣治療的目標為血氧飽和度至少須高於多少%？",
    "o": [
     "85",
     "88",
@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "主動循環式呼吸技巧（active cycle of breathing technique, ACBT）是由那幾項技巧組成？①breathingcontrol ②thoracic expansion exercise ③autogenic drainage ④manual assisted cough⑤forced expiratory technique",
+   "q": "主動循環式呼吸技巧（active cycle of breathing technique, ACBT）是由那幾項技巧組成？①breathing control ②thoracic expansion exercise ③autogenic drainage ④manual assisted cough⑤forced expiratory technique",
    "o": [
     "①③④",
     "②③④",
@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "使用間歇正壓通氣（IPPB）時，下列何者為評估IPPB 治療有效的指標？①治療後FEV₁增加 ②治療後尖峰吐氣流速（peak expiratory flow）下降 ③IPPB提供的潮氣容積為1/4吸氣容量（inspiratorycapacity）的預測值 ④改善吸氣肌與咳嗽功能",
+   "q": "使用間歇正壓通氣（IPPB）時，下列何者為評估IPPB 治療有效的指標？①治療後FEV₁增加 ②治療後尖峰吐氣流速（peak expiratory flow）下降 ③IPPB提供的潮氣容積為1/4吸氣容量（inspiratory capacity）的預測值 ④改善吸氣肌與咳嗽功能",
    "o": [
     "②③",
     "①③",

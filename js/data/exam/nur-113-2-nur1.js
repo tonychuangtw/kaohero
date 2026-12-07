@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['nur-113-2-nur1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "耳石復位術（epley maneuver）經由改變頭部動作的方向，可以緩解良性陣發性姿勢暈眩（benign paroxysmalpositional vertigo），此動作主要是恢復下列何者功能？",
+   "q": "耳石復位術（epley maneuver）經由改變頭部動作的方向，可以緩解良性陣發性姿勢暈眩（benign paroxysmal positional vertigo），此動作主要是恢復下列何者功能？",
    "o": [
     "橢圓束（utricle）與圓囊（saccule）",
     "鼓膜（tympanic membrane）",

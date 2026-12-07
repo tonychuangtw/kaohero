@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是intron之5' splice site、branch site 與 3' splice site的保留序列（consensussequence）？",
+   "q": "下列何者是intron之5' splice site、branch site 與 3' splice site的保留序列（consensus sequence）？",
    "o": [
     "5'-AG------------A-------GU-3'",
     "5'-GU------------A-------AG-3'",
@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "利用解離曲線分析法（melting curve analysis）進行單一核苷酸多型性（single nucleotidepolymorphism, SNP）的檢測；下圖中的何種曲線是C/T異型合子（heterozygote）樣本的檢驗結果？",
+   "q": "利用解離曲線分析法（melting curve analysis）進行單一核苷酸多型性（single nucleotide polymorphism, SNP）的檢測；下圖中的何種曲線是C/T異型合子（heterozygote）樣本的檢驗結果？",
    "o": [
     "僅A、B曲線",
     "僅B、C曲線",
@@ -1061,7 +1061,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt5'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "以PCR方法偵測急性淋巴芽球性白血病（acute lymphoblastic leukemia, ALL）的微量殘存疾病（minimalresidual disease, MRD），下列敘述何者最不適當？",
+   "q": "以PCR方法偵測急性淋巴芽球性白血病（acute lymphoblastic leukemia, ALL）的微量殘存疾病（minimal residual disease, MRD），下列敘述何者最不適當？",
    "o": [
     "可以檢測白血病細胞所帶有的TCR或IG基因片段",
     "ALL細胞之J region 序列在病人間的保留性高，故可據此設計探針",

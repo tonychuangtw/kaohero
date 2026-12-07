@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "由心內膜炎（endocarditis）病人分離出一革蘭氏陽性球菌，其Slide coagulase test呈陽性，tubecoagulase呈陰性，具 mecA基因，ornithine decarboxylase呈陽性，最可能是下列何種細菌？",
+   "q": "由心內膜炎（endocarditis）病人分離出一革蘭氏陽性球菌，其Slide coagulase test呈陽性，tube coagulase呈陰性，具 mecA基因，ornithine decarboxylase呈陽性，最可能是下列何種細菌？",
    "o": [
     "Staphylococcus aureus",
     "Staphylococcus lugdunensis",
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Neisseria meningitidis 存在於缺氧環境時，通常利用下列何種物質作為電子接受器（electronacceptor）？",
+   "q": "Neisseria meningitidis 存在於缺氧環境時，通常利用下列何種物質作為電子接受器（electron acceptor）？",
    "o": [
     "氮（nitrogen）",
     "磷酸鹽（phosphate）",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "基質輔助鐳射解吸附／電離飛行時間質譜分析法（Matrix-assisted laser desorption ionization timeof flight mass spectrometry, MALDI-TOF MS）已應用於臨床細菌及酵母菌的鑑定，關於此方法之敘述下列何者最正確？",
+   "q": "基質輔助鐳射解吸附／電離飛行時間質譜分析法（Matrix-assisted laser desorption ionization time of flight mass spectrometry, MALDI-TOF MS）已應用於臨床細菌及酵母菌的鑑定，關於此方法之敘述下列何者最正確？",
    "o": [
     "蛋白質的分子量越大，飛行速度越快",
     "所有細菌都能用此方法正確鑑定至種（species）的層級",

@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "依據精神疾病診斷與統計手冊第五版（DSM-5），下列對於廣泛性焦慮症（generalized anxietydisorder）核心特質的描述，何者正確？",
+   "q": "依據精神疾病診斷與統計手冊第五版（DSM-5），下列對於廣泛性焦慮症（generalized anxiety disorder）核心特質的描述，何者正確？",
    "o": [
     "僅對部分事件或活動過度的焦慮和擔憂",
     "其焦慮和擔憂的程度、持續度或頻率，與預期事件的確切可能性或影響力是成比例的",
@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya006'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "強迫症（obsessive-compulsive disorder）的強迫行為之所以不同於強迫性賭徒（compulsivegamblers）或強迫性酗酒者（compulsive drinkers），在於強迫症的強迫行為具有下列何種特徵？",
+   "q": "強迫症（obsessive-compulsive disorder）的強迫行為之所以不同於強迫性賭徒（compulsive gamblers）或強迫性酗酒者（compulsive drinkers），在於強迫症的強迫行為具有下列何種特徵？",
    "o": [
     "其強迫行為可能是為了預防災難事件的發生",
     "其強迫行為常是為了能增進愉悅感",
@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya006'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是最常用來治療強迫症（obsessive-compulsive disorder）、身體臆形症（bodydysmorphic disorder）、及儲物症（hoarding disorder）的藥物？",
+   "q": "下列何者是最常用來治療強迫症（obsessive-compulsive disorder）、身體臆形症（body dysmorphic disorder）、及儲物症（hoarding disorder）的藥物？",
    "o": [
     "抗焦慮劑（anxiolytics）",
     "情緒穩定劑（mood stabilizers）",

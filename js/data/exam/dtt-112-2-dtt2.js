@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['dtt-112-2-dtt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "關於單植體牙冠（single implant crown），單支螺絲固位式（single screw retained）與黏合固位式（cementretained）的比較，下列何者錯誤？",
+   "q": "關於單植體牙冠（single implant crown），單支螺絲固位式（single screw retained）與黏合固位式（cement retained）的比較，下列何者錯誤？",
    "o": [
     "螺絲固位式比黏合固位式更容易取下清潔保養",
     "黏合固位式比螺絲固位式更美觀",

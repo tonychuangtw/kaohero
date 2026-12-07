@@ -474,7 +474,7 @@ window.APP_EXAM_PAPERS['psy-105-2-psya006'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "「系統減敏感法（systematic desensitization）」因能有效減低焦慮與害怕反應，被歸類為壓力管理（stressmanagement）的方法之一。下列有關「系統減敏感法」的描述，何者錯誤？",
+   "q": "「系統減敏感法（systematic desensitization）」因能有效減低焦慮與害怕反應，被歸類為壓力管理（stress management）的方法之一。下列有關「系統減敏感法」的描述，何者錯誤？",
    "o": [
     "系統減敏感法的理論基礎是「操作制約理論（operant conditioning theory）」",
     "系統減敏感法常和放鬆（relaxation）技術一起使用",

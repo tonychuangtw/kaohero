@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['opt-112-2-opt1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在視網膜分層中何種細胞向內達內界膜（internal limiting membrane），向外達外界膜（external limitingmembrane）？",
+   "q": "在視網膜分層中何種細胞向內達內界膜（internal limiting membrane），向外達外界膜（external limiting membrane）？",
    "o": [
     "雙極細胞（bipolar cell）",
     "神經節細胞（ganglion cell）",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['opt-112-2-opt1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "以下何種檢查可用來評估支配顱內段視覺路徑相關之血管問題？①腦部斷層掃描血管造影（computedtomography angiography） ②視網膜螢光血管攝影（retinal fluorescein angiography） ③循血綠眼底血管攝影（indocyanine green angiography） ④核磁共振血管造影（magnetic resonance angiography）",
+   "q": "以下何種檢查可用來評估支配顱內段視覺路徑相關之血管問題？①腦部斷層掃描血管造影（computed tomography angiography） ②視網膜螢光血管攝影（retinal fluorescein angiography） ③循血綠眼底血管攝影（indocyanine green angiography） ④核磁共振血管造影（magnetic resonance angiography）",
    "o": [
     "僅①④",
     "僅①②",
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['opt-112-2-opt1'] = {
    "o": [
     "外界膜（external limiting membrane）介於視網膜及玻璃體間",
     "內網狀層（inner plexiform layer）包含雙極細胞（bipolar cells） 、無軸突細胞（amacrine cells）的軸突（axon）",
-    "內核層（inner nuclear layer）由水平細胞（horizontal cells）、雙極細胞（bipolar cells）及無軸突細胞（amacrinecells）所構成",
+    "內核層（inner nuclear layer）由水平細胞（horizontal cells）、雙極細胞（bipolar cells）及無軸突細胞（amacrine cells）所構成",
     "外核層（outer nuclear layer）為感光細胞之細胞核（the nuclei of the photoreceptors）組成"
    ],
    "a": 0,

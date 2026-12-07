@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "典型膽道閉鎖（biliary atresia）在核醫膽道攝影（intravenous radionuclidecholecystography）的表現為何？",
+   "q": "典型膽道閉鎖（biliary atresia）在核醫膽道攝影（intravenous radionuclide cholecystography）的表現為何？",
    "o": [
     "2小時造影看到腸道顯影",
     "2小時造影看到膀胱顯影",

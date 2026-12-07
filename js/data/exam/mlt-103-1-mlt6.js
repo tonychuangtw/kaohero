@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何菌是經由性接觸（sexual transmission）而感染的非淋菌性尿道炎（Nongonococcalurethritis）之致病菌？",
+   "q": "下列何菌是經由性接觸（sexual transmission）而感染的非淋菌性尿道炎（Nongonococcal urethritis）之致病菌？",
    "o": [
     "Haemophilus influenzae",
     "Mycoplasma pneumoniae",
@@ -1057,7 +1057,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "新生兒腦脊髓液的培養結果：BAP具部分溶血且有凹陷的菌落；革蘭氏陽性球菌；Optochinsusceptible。此菌最可能為：",
+   "q": "新生兒腦脊髓液的培養結果：BAP具部分溶血且有凹陷的菌落；革蘭氏陽性球菌；Optochin susceptible。此菌最可能為：",
    "o": [
     "Group B streptococci",
     "Listeria monocytogenes",

@@ -478,7 +478,7 @@ window.APP_EXAM_PAPERS['jud-109-1-judb003'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The French ＿＿＿ Vietnam in the 1800s, which explains why French cuisine has had lots of influence onVietnamese food culture.",
+   "q": "The French ＿＿＿ Vietnam in the 1800s, which explains why French cuisine has had lots of influence on Vietnamese food culture.",
    "o": [
     "colonized",
     "diminished",
@@ -534,7 +534,7 @@ window.APP_EXAM_PAPERS['jud-109-1-judb003'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Ginkgo biloba is said to be effective at boosting memory, but there is also ＿＿＿ that it may increase the risk ofstrokes.",
+   "q": "Ginkgo biloba is said to be effective at boosting memory, but there is also ＿＿＿ that it may increase the risk of strokes.",
    "o": [
     "privacy",
     "concern",

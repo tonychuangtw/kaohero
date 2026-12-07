@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['vet-115-2-vet1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "關於中樞神經液化壞死（liquefactive necrosis），何者正確？①常發生於腦或脊髓組織 ②可能與組織缺血或缺氧有關 ③山羊缺乏維生素 B1 會造成大腦白質液化壞死 ④病灶區有時可見格子細胞（gittercells）出現",
+   "q": "關於中樞神經液化壞死（liquefactive necrosis），何者正確？①常發生於腦或脊髓組織 ②可能與組織缺血或缺氧有關 ③山羊缺乏維生素 B1 會造成大腦白質液化壞死 ④病灶區有時可見格子細胞（gitter cells）出現",
    "o": [
     "①②③",
     "①②④",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "梨狀肌（piriformis）、閉孔外肌（obturator externus）、閉孔內肌（obturator internus）、股方肌（quadratusfemoris）；這些肌肉共同的動作為何？",
+   "q": "梨狀肌（piriformis）、閉孔外肌（obturator externus）、閉孔內肌（obturator internus）、股方肌（quadratus femoris）；這些肌肉共同的動作為何？",
    "o": [
     "外旋大腿",
     "協助內旋大腿",

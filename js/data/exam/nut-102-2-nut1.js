@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['nut-102-2-nut1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "檸 檬 酸 循 環 的 中 間 代 謝 產 物 中 ， 何 者 具 有 高 能 鍵 而 可 行 受 質 層 級 磷 酸 化 反 應 （ substrate-levelphosphorylation）？",
+   "q": "檸 檬 酸 循 環 的 中 間 代 謝 產 物 中 ， 何 者 具 有 高 能 鍵 而 可 行 受 質 層 級 磷 酸 化 反 應 （ substrate-level phosphorylation）？",
    "o": [
     "malate",
     "α-ketoglutarate",

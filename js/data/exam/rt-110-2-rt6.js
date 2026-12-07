@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt6'] = {
    "o": [
     "呼吸症狀與氣流限制均出現變異（variable respiratory symptoms and variable airflow limitation）",
     "呼吸症狀出現變異但無氣流限制變異（variable respiratory symptoms but no variable airflow limitation）",
-    "很少呼吸症狀、肺功能正常且氣流限制無變異（few respiratory symptoms, normal lung function, and no variableairflow limitation）",
+    "很少呼吸症狀、肺功能正常且氣流限制無變異（few respiratory symptoms, normal lung function, and no variable airflow limitation）",
     "持續性喘而且固定的氣流限制（persistent shortness of breath and fixed airflow limitation）"
    ],
    "a": 0,
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt6'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "在慢性阻塞性肺病（chronic obstructive pulmonary disease，COPD）患者，當第一秒用力吐氣容積（forcedexpiratory volume in one second，FEV₁）下降到多少時，容易出現血液二氧化碳分壓（PaCO₂）過高的現象？",
+   "q": "在慢性阻塞性肺病（chronic obstructive pulmonary disease，COPD）患者，當第一秒用力吐氣容積（forced expiratory volume in one second，FEV₁）下降到多少時，容易出現血液二氧化碳分壓（PaCO₂）過高的現象？",
    "o": [
     "< 2.5 L",
     "< 2.5 L/min",

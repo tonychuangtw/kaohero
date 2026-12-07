@@ -634,7 +634,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad5'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是近接治療射源強度的敘述方式？①活度（activity） ②曝露率（exposure rate） ③等效鐳當量（equivalent mass of radium） ④顯活度（apparent activity） ⑤空氣克馬強度（air kermastrength）",
+   "q": "下列那些是近接治療射源強度的敘述方式？①活度（activity） ②曝露率（exposure rate） ③等效鐳當量（equivalent mass of radium） ④顯活度（apparent activity） ⑤空氣克馬強度（air kerma strength）",
    "o": [
     "僅①②④",
     "僅②③⑤",
@@ -745,7 +745,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "近接治療計畫的劑量計算，可使用下列那些方式？①Sievert integral ②TG-43 formalism ③MonteCarlo",
+   "q": "近接治療計畫的劑量計算，可使用下列那些方式？①Sievert integral ②TG-43 formalism ③Monte Carlo",
    "o": [
     "僅①②",
     "僅①③",
@@ -800,7 +800,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "許多臨床研究發現部分乳房放射治療（partial breast irradiation）對特定的早期乳癌病人的治療效果，與全乳治療並無差別。目前臨床試驗所建議的部分乳房放射治療方式何者正確？①3-Dconformal radiation therapy（3-D CRT） ②electron beam ③MammoSite® brachytherapy④interstitial brachytherapy",
+   "q": "許多臨床研究發現部分乳房放射治療（partial breast irradiation）對特定的早期乳癌病人的治療效果，與全乳治療並無差別。目前臨床試驗所建議的部分乳房放射治療方式何者正確？①3-D conformal radiation therapy（3-D CRT） ②electron beam ③MammoSite® brachytherapy④interstitial brachytherapy",
    "o": [
     "①②③",
     "①②④",

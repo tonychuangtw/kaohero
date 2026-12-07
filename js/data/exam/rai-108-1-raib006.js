@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "IEEE 754 標準是目前最通用的浮點數（Floating point）表示法，若以 IEEE 754 的單倍精準數（Singleprecision）儲存格式表示-3.5，結果應為下列何者？",
+   "q": "IEEE 754 標準是目前最通用的浮點數（Floating point）表示法，若以 IEEE 754 的單倍精準數（Single precision）儲存格式表示-3.5，結果應為下列何者？",
    "o": [
     "01000000011000000000000000000000",
     "11000000011000000000000000000000",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下 列 何 種 計 算 機 架 構 主 要 以 「 零 位 址 指 令 （ Zero-address Instruction ） 」 來 進 行 「 資 料 定 址 （ DataAddressing）」？",
+   "q": "下 列 何 種 計 算 機 架 構 主 要 以 「 零 位 址 指 令 （ Zero-address Instruction ） 」 來 進 行 「 資 料 定 址 （ Data Addressing）」？",
    "o": [
     "暫存器對暫存器（Register-to-register）",
     "記憶體對記憶體（Memory-to-memory）",
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "以一陣列 A 實作最大二元堆積（Max Binary Heap），一般方法為以 A[1] 代表根節點（Root）， A[i] 代表堆積中的某一個節點及儲存其數值，而 A[2i] 和 A[2i+1] 分別為 A[i] 所代表的節點之左子節點（LeftChild）及右子節點（Right Child）。若目前堆積共有九個數字，且其對應的陣列之值 A[1], A[2], ... 依序為 18, 10, 13, 8, 7, 5, 2, 4, 6，則在插入（Insert）新數值 9 於堆積時，在堆積中與 9 進行比對的數字共有多少個？",
+   "q": "以一陣列 A 實作最大二元堆積（Max Binary Heap），一般方法為以 A[1] 代表根節點（Root）， A[i] 代表堆積中的某一個節點及儲存其數值，而 A[2i] 和 A[2i+1] 分別為 A[i] 所代表的節點之左子節點（Left Child）及右子節點（Right Child）。若目前堆積共有九個數字，且其對應的陣列之值 A[1], A[2], ... 依序為 18, 10, 13, 8, 7, 5, 2, 4, 6，則在插入（Insert）新數值 9 於堆積時，在堆積中與 9 進行比對的數字共有多少個？",
    "o": [
     "1",
     "2",
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式後，產生的輸出為何？#include<stdio.h>int main(){int i;for(i= 0; i < 3; i++){switch(i){case 0: break;case 1: printf(\"1 \"); break;case 2: printf(\"2 \");case 3: printf(\"3 \");}printf(\"4\");}return 0;}",
+   "q": "執行下列 C 程式後，產生的輸出為何？#include<stdio.h>int main(){int i;for(i= 0; i < 3; i++){switch(i){case 0: break;case 1: printf(\"1 \"); break; case 2: printf(\"2 \");case 3: printf(\"3 \");}printf(\"4\");}return 0;}",
    "o": [
     "1234",
     "41 42 43 4",
@@ -487,7 +487,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "o": [
     "首次下載的物件會同時記錄回應訊息中 Date 標頭行提供的物件時間",
     "條件式 GET 請求訊息中利用 If-Modified-Since 標頭行提供現存物件的時間",
-    "源頭伺服器檢查條件式 GET 請求的物件，若該物件自從提供的時間後未修改，將直接回傳 304 NotModified 狀態代碼",
+    "源頭伺服器檢查條件式 GET 請求的物件，若該物件自從提供的時間後未修改，將直接回傳 304 Not Modified 狀態代碼",
     "若請求的物件已被修改，將回傳新的內容並在回應訊息的 Last-Modified 標頭行中提供新的時間"
    ],
    "a": 0,

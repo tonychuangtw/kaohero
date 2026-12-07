@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['nur-106-4-nur1'] = {
    "type": "single",
    "q": "有關後天性免疫（adaptive immunity），下列敘述何者錯誤？",
    "o": [
-    "T 淋巴細胞之完整活化需要仰賴抗原呈現細胞（antigen presenting cell）提供黏著因子（adhesionmolecules）、MHC+抗原片段、協同刺激分子（co-stimulation molecules）及細胞激素（cytokines）",
+    "T 淋巴細胞之完整活化需要仰賴抗原呈現細胞（antigen presenting cell）提供黏著因子（adhesion molecules）、MHC+抗原片段、協同刺激分子（co-stimulation molecules）及細胞激素（cytokines）",
     "巨噬細胞（macrophage）、B 細胞（B lymphocyte）及樹突細胞（dendritic cell）都可以是抗原呈現細胞（antigen presenting cell）",
     "B 細胞受體及 T 細胞受體均可與抗原直接結合，啟動受體之活化",
     "後天性免疫細胞的初始活化位置在二級淋巴器官（淋巴結或脾臟等）"

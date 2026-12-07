@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Chicago P. D., an American TV drama, shows how the uniformed cops and the Intelligence Unitwork together to combat ＿＿＿ crime, drug trafficking, high profile murders and beyond.",
+   "q": "Chicago P. D., an American TV drama, shows how the uniformed cops and the Intelligence Unit work together to combat ＿＿＿ crime, drug trafficking, high profile murders and beyond.",
    "o": [
     "organized",
     "modernized",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Policewomen are often found to be more capable of talking their way through difficult situations orlistening to ＿＿＿ of domestic violence.",
+   "q": "Policewomen are often found to be more capable of talking their way through difficult situations or listening to ＿＿＿ of domestic violence.",
    "o": [
     "victims",
     "criminals",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Although prosecutors and judges regard criminals’ confessions as important, police investigatorsshould also search for ＿＿＿ by resorting to scientific methods.",
+   "q": "Although prosecutors and judges regard criminals’ confessions as important, police investigators should also search for ＿＿＿ by resorting to scientific methods.",
    "o": [
     "verdict",
     "evidence",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Surveillance camera databases are becoming ＿＿＿ tools for the police to solve criminalproblems.",
+   "q": "Surveillance camera databases are becoming ＿＿＿ tools for the police to solve criminal problems.",
    "o": [
     "useless",
     "crucial",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "At his second trial, Syed, then 19, was ＿＿＿ of first-degree murder, and sentenced to life inprison plus 30 years.",
+   "q": "At his second trial, Syed, then 19, was ＿＿＿ of first-degree murder, and sentenced to life in prison plus 30 years.",
    "o": [
     "announced",
     "assumed",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Some police officers have suffered post- ＿＿＿ stress disorder symptoms after a disaster rescueoperation and seeing too many corpses.",
+   "q": "Some police officers have suffered post- ＿＿＿ stress disorder symptoms after a disaster rescue operation and seeing too many corpses.",
    "o": [
     "modern",
     "frontier",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Generally, police officers take an ＿＿＿ at the beginning of their careers, which affirms theirstandards of integrity, bravery and honor.",
+   "q": "Generally, police officers take an ＿＿＿ at the beginning of their careers, which affirms their standards of integrity, bravery and honor.",
    "o": [
     "oath",
     "elevator",

@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Through _________ duties the police perform a number of broad functions, including the prevention and detectionof criminal behaviors.",
+   "q": "Through _________ duties the police perform a number of broad functions, including the prevention and detection of criminal behaviors.",
    "o": [
     "researching",
     "examining",

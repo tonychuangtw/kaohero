@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列何者和低密度脂蛋白膽固醇（LDL-C）皆為臨床上用於冠狀動脈心臟疾病（Coronary Heart Disease,CHD）風險評估的檢測項目？",
+   "q": "下列何者和低密度脂蛋白膽固醇（LDL-C）皆為臨床上用於冠狀動脈心臟疾病（Coronary Heart Disease, CHD）風險評估的檢測項目？",
    "o": [
     "肌酸激酶（Creatine kinase, CK）",
     "乳酸脫氫酶（Lactate dehydrogenase, LDH）",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "根據ADA（American Diabetes Association）之建議，控制良好之糖尿病病人的糖化血紅素（HbA1c）的cutoffvalue為何？",
+   "q": "根據ADA（American Diabetes Association）之建議，控制良好之糖尿病病人的糖化血紅素（HbA1c）的cutoff value為何？",
    "o": [
     "5.0%",
     "6.5%",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "某腹痛病患抽血結果顯示ALP、LDH及GGT等酵素活性皆上升，其中ALP的活性高出參考值5倍。進一步最適合利用下列何種血清酵素分析進行肝膽疾病（Hepatobiliary disease）及肝實質病變（Parenchymal celldamage）的鑑別診斷？",
+   "q": "某腹痛病患抽血結果顯示ALP、LDH及GGT等酵素活性皆上升，其中ALP的活性高出參考值5倍。進一步最適合利用下列何種血清酵素分析進行肝膽疾病（Hepatobiliary disease）及肝實質病變（Parenchymal cell damage）的鑑別診斷？",
    "o": [
     "5'-Nucleotidase（NTP）",
     "Creatine kinase（CK）",

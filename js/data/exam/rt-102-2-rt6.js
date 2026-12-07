@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "長效抗膽鹼藥物 tiotropium 在藥物動力學上，主要會選擇性地抑制那些膽鹼接受器（muscarinicreceptors）？",
+   "q": "長效抗膽鹼藥物 tiotropium 在藥物動力學上，主要會選擇性地抑制那些膽鹼接受器（muscarinic receptors）？",
    "o": [
     "M1 及 M3",
     "M1 及 M2",

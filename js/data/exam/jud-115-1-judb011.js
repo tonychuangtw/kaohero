@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['jud-115-1-judb011'] = {
    "type": "single",
    "q": "有關學者 Bartollas 所提出犯罪矯正三大模式之描述，下列何者正確？",
    "o": [
-    "根據 Bartollas 的主張，矯治模式（Rehabilitation Model）、正義模式（Justice Model）與控制模式（ControlModel）為犯罪矯正之三大主流哲學。並宣稱此三種犯罪矯正模式如搖擺的鐘錘（The swing of pendulum）",
+    "根據 Bartollas 的主張，矯治模式（Rehabilitation Model）、正義模式（Justice Model）與控制模式（Control Model）為犯罪矯正之三大主流哲學。並宣稱此三種犯罪矯正模式如搖擺的鐘錘（The swing of pendulum）",
     "在犯罪矯正思潮的極右端屬於不定期刑及假釋委員會範疇的矯治模式，強調將由各類矯治方案之推展促使犯罪人早日獲得更生重建",
     "在犯罪矯正思潮的中央部分屬於正義模式，強調揚棄不定期刑與假釋審查委員會之採用，僅提供受刑人自願參加的矯治處遇方案",
     "在犯罪矯正思潮的極左端屬於控制模式，倡議廣泛使用長期監禁策略以懲罰慢性犯罪者，完全揚棄矯治理念"

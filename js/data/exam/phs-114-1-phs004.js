@@ -60,7 +60,7 @@ window.APP_EXAM_PAPERS['phs-114-1-phs004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "關於衛生政策流程的描述，下列那一個階段的開啟需要問題流（problems stream） ＿＿＿ 、政策流（policiesstream）和政治流（politics stream）三股匯流？",
+   "q": "關於衛生政策流程的描述，下列那一個階段的開啟需要問題流（problems stream） ＿＿＿ 、政策流（policies stream）和政治流（politics stream）三股匯流？",
    "o": [
     "政策形成（Policy Formation）",
     "議程設定（Agenda Setting）",

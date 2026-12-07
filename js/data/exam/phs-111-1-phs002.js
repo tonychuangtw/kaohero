@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['phs-111-1-phs002'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "分析年齡（age）、性別（gender）、教育程度（educ）與美國總統選舉（vote）的相關性，這些變數的數值編碼（coding）與分析結果如下。請問男性對比女性選民（Male vs. Female），投給 Trump（vote = 1 vs. 0）的勝算比為何？vote0 = ' Clinton '1 = ' Trump ' ;gender1 = ' Male '2 = ' Female ' ;educ1 = ' HS Not Completed '2 = ' Completed HS '3 = ' College <4 Years '4 = ' College 4 Year Degree '5 = ' Advanced Degree ' ;Analysis of Maximum Likelihood EstimatesStandard ＿＿＿ WaldParameter ＿＿＿ DF Estimate ＿＿＿ Error Chi-Square ＿＿＿ Pr > ChiSqIntercept ＿＿＿ 1 ＿＿＿ 0.2754 ＿＿＿ 0.1959 ＿＿＿ 1.9759 ＿＿＿ 0.1598gender ＿＿＿ Female ＿＿＿ 1 ＿＿＿ -0.3559 ＿＿＿ 0.0841 ＿＿＿ 17.8915 ＿＿＿ <.0001gender ＿＿＿ Male ＿＿＿ 0 ＿＿＿ 0 ＿＿＿ - ＿＿＿ - ＿＿＿ -age ＿＿＿ 1 ＿＿＿ 0.0131 ＿＿＿ 0.00246 ＿＿＿ 28.3128 ＿＿＿ <.0001educ ＿＿＿ 1 ＿＿＿ -0.2518 ＿＿＿ 0.0387 ＿＿＿ 42.3355 ＿＿＿ <.0001",
+   "q": "分析年齡（age）、性別（gender）、教育程度（educ）與美國總統選舉（vote）的相關性，這些變數的數值編碼（coding）與分析結果如下。請問男性對比女性選民（Male vs. Female），投給 Trump（vote = 1 vs. 0）的勝算比為何？vote0 = ' Clinton '1 = ' Trump ' ;gender1 = ' Male '2 = ' Female ' ;educ1 = ' HS Not Completed '2 = ' Completed HS '3 = ' College <4 Years '4 = ' College 4 Year Degree '5 = ' Advanced Degree ' ;Analysis of Maximum Likelihood Estimates Standard ＿＿＿ WaldParameter ＿＿＿ DF Estimate ＿＿＿ Error Chi-Square ＿＿＿ Pr > ChiSqIntercept ＿＿＿ 1 ＿＿＿ 0.2754 ＿＿＿ 0.1959 ＿＿＿ 1.9759 ＿＿＿ 0.1598gender ＿＿＿ Female ＿＿＿ 1 ＿＿＿ -0.3559 ＿＿＿ 0.0841 ＿＿＿ 17.8915 ＿＿＿ <.0001gender ＿＿＿ Male ＿＿＿ 0 ＿＿＿ 0 ＿＿＿ - ＿＿＿ - ＿＿＿ -age ＿＿＿ 1 ＿＿＿ 0.0131 ＿＿＿ 0.00246 ＿＿＿ 28.3128 ＿＿＿ <.0001educ ＿＿＿ 1 ＿＿＿ -0.2518 ＿＿＿ 0.0387 ＿＿＿ 42.3355 ＿＿＿ <.0001",
    "o": [
     "0.3559",
     "-0.3559",

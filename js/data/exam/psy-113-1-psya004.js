@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['psy-113-1-psya004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於青少年自殺「初級預防」概念的策略？①限制自殺途徑 ②學校班級實施「好行為團體競賽（Good Behavior Game）」 ③提升青少年心理健康察覺計畫（Youth Aware of Mental HealthProgram） ④篩檢憂鬱症狀者，教導如何因應憂鬱",
+   "q": "下列何者屬於青少年自殺「初級預防」概念的策略？①限制自殺途徑 ②學校班級實施「好行為團體競賽（Good Behavior Game）」 ③提升青少年心理健康察覺計畫（Youth Aware of Mental Health Program） ④篩檢憂鬱症狀者，教導如何因應憂鬱",
    "o": [
     "①②③",
     "②③④",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['psy-113-1-psya004'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Schotte 和 Clum（1982，1987）提出「素質－壓力－無望感（Diathesis-stress-hopelessnessparadigm）」解釋自殺與自殺行為；認為壓力引發潛在素質或弱點，而最常被指出的素質為何？①失功能信念 ②認知扭曲 ③平淡情緒 ④憂鬱焦慮 ⑤人際問題解決技巧的缺損 ⑥認知僵化",
+   "q": "Schotte 和 Clum（1982，1987）提出「素質－壓力－無望感（Diathesis-stress-hopelessness paradigm）」解釋自殺與自殺行為；認為壓力引發潛在素質或弱點，而最常被指出的素質為何？①失功能信念 ②認知扭曲 ③平淡情緒 ④憂鬱焦慮 ⑤人際問題解決技巧的缺損 ⑥認知僵化",
    "o": [
     "①③④⑤",
     "②③⑤⑥",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['psy-113-1-psya004'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "犯罪風險評估risk-need-responsivity（RNR）取向被應用在許多類型犯罪的評估與處遇，若從PsychopathyChecklist-Revised（PCL-R）對照RNR的評估原則，下列的PCL-R評估題項何者屬於RNR評估的need（N）？",
+   "q": "犯罪風險評估risk-need-responsivity（RNR）取向被應用在許多類型犯罪的評估與處遇，若從Psychopathy Checklist-Revised（PCL-R）對照RNR的評估原則，下列的PCL-R評估題項何者屬於RNR評估的need（N）？",
    "o": [
     "缺乏悔意／罪惡感（lack of remorse/guilt）",
     "犯罪多樣性（criminal versatility）",

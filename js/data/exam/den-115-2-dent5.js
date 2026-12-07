@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為活動義齒發生斷裂的危險因子？①患者有手容易抖動的疾病 ②採用舌側化咬合（lingualizedocclusion） ③採用平衡咬合（balanced occlusion） ④齒槽骨吸收 ⑤繫帶（frenum）範圍過大或太靠近齒槽嵴上方 ⑥大範圍的隆凸（torus）",
+   "q": "下列何者為活動義齒發生斷裂的危險因子？①患者有手容易抖動的疾病 ②採用舌側化咬合（lingualized occlusion） ③採用平衡咬合（balanced occlusion） ④齒槽骨吸收 ⑤繫帶（frenum）範圍過大或太靠近齒槽嵴上方 ⑥大範圍的隆凸（torus）",
    "o": [
     "①②③④⑤⑥",
     "僅①④⑤⑥",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於組合症候群（combination syndrome）患者的口內表徵？①上顎粗隆（tuberosity）嚴重萎縮②上顎前牙區嚴重萎縮 ③下顎前牙區嚴重萎縮 ④下顎後牙區嚴重萎縮 ⑤垂直距離（verticaldimension）不足 ⑥上顎炎性乳頭狀增生（inflammatory papillary hyperplasia）",
+   "q": "下列何者屬於組合症候群（combination syndrome）患者的口內表徵？①上顎粗隆（tuberosity）嚴重萎縮②上顎前牙區嚴重萎縮 ③下顎前牙區嚴重萎縮 ④下顎後牙區嚴重萎縮 ⑤垂直距離（vertical dimension）不足 ⑥上顎炎性乳頭狀增生（inflammatory papillary hyperplasia）",
    "o": [
     "①②④⑤",
     "②④⑤⑥",
@@ -233,7 +233,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
    "o": [
     "前牙區在最大咬頭嵌合（maximum intercuspation）時仍需有接觸",
     "容許義齒基底在彈性黏膜（resilient mucosa）上有限度的位移",
-    "能夠讓微小的前突（protrusion）和側向偏離（lateral excursion）時，減少前方導引（anteriorguidance）",
+    "能夠讓微小的前突（protrusion）和側向偏離（lateral excursion）時，減少前方導引（anterior guidance）",
     "水平覆蓋大於垂直覆蓋可避免前牙齒槽嵴承受過大的咀嚼負荷（chewing load）"
    ],
    "a": 0,
@@ -287,10 +287,10 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
    "type": "single",
    "q": "全口活動義齒使用 30 度牙排成 Angle's class Ⅰ咬合關係時，下列敘述何者最適當？",
    "o": [
-    "下顎向左突出時第一大臼齒有平衡側干擾，應修磨右側下顎第一大臼齒的頰咬頭之舌斜面（lingualincline of buccal cusp）",
+    "下顎向左突出時第一大臼齒有平衡側干擾，應修磨右側下顎第一大臼齒的頰咬頭之舌斜面（lingual incline of buccal cusp）",
     "下顎向右突出時第一大臼齒有工作側干擾，應先修磨右上犬齒舌側面",
-    "下顎向前突出時第一大臼齒有前突干擾，應修磨上顎第一大臼齒腭咬頭之近心斜面（mesial incline ofpalatal cusp）",
-    "下顎向右突出時第一大臼齒有平衡側干擾，應修磨右側上顎第一大臼齒的頰咬頭之腭斜面（palatalincline of buccal cusp）"
+    "下顎向前突出時第一大臼齒有前突干擾，應修磨上顎第一大臼齒腭咬頭之近心斜面（mesial incline of palatal cusp）",
+    "下顎向右突出時第一大臼齒有平衡側干擾，應修磨右側上顎第一大臼齒的頰咬頭之腭斜面（palatal incline of buccal cusp）"
    ],
    "a": 0,
    "exp": "✅ (A) 下顎向左移動時左側是工作側、右側是平衡側；平衡側的干擾應修磨「下顎頰咬頭的舌側斜面」或「上顎舌（腭）咬頭的頰側斜面」，因此修磨右側下顎第一大臼齒頰咬頭的舌斜面是正確的處理。\n❌ (B) 後牙的工作側干擾應依 BULL 法則修磨上顎頰咬頭與下顎舌咬頭的斜面，不該先去動犬齒的舌側面而破壞前牙導引。\n❌ (C) 前突干擾要修的是上顎後牙的「遠心」斜面與下顎後牙的近心斜面，本項把斜面方向寫反了。\n❌ (D) 平衡側若要在上顎修磨，對象是腭（舌）咬頭的頰側斜面，而不是頰咬頭的腭側斜面。\n📚 出處：Zarb-Bolender, Prosthodontic Treatment for Edentulous Patients, 13th ed.（Occlusal equilibration of complete dentures）。"
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "可撤式局部義齒間接固位體（indirect retainer）的設計，需考量下列那些因素？①遠端缺牙區（distalextension edentulous area）的長度 ②可撤式局部義齒運動旋轉軸線位置 ③間接固位體置放點與可撤式局部義齒運動旋轉軸線的距離 ④牙齒的傾斜度 ⑤牙齒的牙周狀況",
+   "q": "可撤式局部義齒間接固位體（indirect retainer）的設計，需考量下列那些因素？①遠端缺牙區（distal extension edentulous area）的長度 ②可撤式局部義齒運動旋轉軸線位置 ③間接固位體置放點與可撤式局部義齒運動旋轉軸線的距離 ④牙齒的傾斜度 ⑤牙齒的牙周狀況",
    "o": [
     "①②③④⑤",
     "僅①③④",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "可撤式局部義齒臨床上出現的雪鞋效應（snowshoe effect），下列敘述何者正確？①會發生在 Kennedyclass II 中 ②會發生在 Kennedy class I 中 ③為可撤式局部義齒基底對口內軟組織覆蓋不足造成 ④會造成齒槽嵴吸收 ⑤通常需對殘嵴進行第二次印模",
+   "q": "可撤式局部義齒臨床上出現的雪鞋效應（snowshoe effect），下列敘述何者正確？①會發生在 Kennedy class II 中 ②會發生在 Kennedy class I 中 ③為可撤式局部義齒基底對口內軟組織覆蓋不足造成 ④會造成齒槽嵴吸收 ⑤通常需對殘嵴進行第二次印模",
    "o": [
     "①②③④⑤",
     "僅①③④",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "與瓷融合金屬（porcelain-fused-to-metal）固定義齒比較，纖維強化式樹脂固定義齒（fiber-reinforcedcomposite fixed prosthesis）不具有下列何種優點？",
+   "q": "與瓷融合金屬（porcelain-fused-to-metal）固定義齒比較，纖維強化式樹脂固定義齒（fiber-reinforced composite fixed prosthesis）不具有下列何種優點？",
    "o": [
     "美觀且適合與可撤式活動義齒對咬",
     "減少對咬自然牙的磨秏",

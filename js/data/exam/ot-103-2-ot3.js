@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "「要求病人等學會正確的動作，才讓病人自己獨立去練習動作」較符合下列那些理論或治療途徑？①神經發展理論（NDT） ②卡爾與雪佛之動作再學習治療途徑（Motor relearningapproach） ③動作學習理論（Motor learning theory） ④職能治療任務導向之治療途徑（O.T. task-oriented approach）",
+   "q": "「要求病人等學會正確的動作，才讓病人自己獨立去練習動作」較符合下列那些理論或治療途徑？①神經發展理論（NDT） ②卡爾與雪佛之動作再學習治療途徑（Motor relearning approach） ③動作學習理論（Motor learning theory） ④職能治療任務導向之治療途徑（O.T. task-oriented approach）",
    "o": [
     "①②",
     "①③",
@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "o": [
     "其致傷的原因多為拇指受到一內收及伸展方向強大的力量，導致掌指關節之橈側側韌帶（radial collateral ligament）撕裂或斷裂",
     "臨床分類上依據韌帶受傷的嚴重程度分為4級，以第4級韌帶完全斷裂最為嚴重",
-    "針對第2級的患者，建議穿戴以手部為基礎的拇指固定副木（hand-based thumbimmobilization splint）4－5週，以提供韌帶修復",
+    "針對第2級的患者，建議穿戴以手部為基礎的拇指固定副木（hand-based thumb immobilization splint）4－5週，以提供韌帶修復",
     "類似的病症為掌指關節之尺側側韌帶（ulnar collateral ligament）撕裂或斷裂所造成之golfer’s thumb"
    ],
    "a": 2,
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列項目中那些是心肌梗塞（myocardial infarction）的臨床症狀？①心絞痛（anginapectoris） ②發汗（diaphoresis） ③呼吸急促 ④噁心（nausea） ⑤臉色潮紅",
+   "q": "下列項目中那些是心肌梗塞（myocardial infarction）的臨床症狀？①心絞痛（angina pectoris） ②發汗（diaphoresis） ③呼吸急促 ④噁心（nausea） ⑤臉色潮紅",
    "o": [
     "①②③④⑤",
     "僅①③④⑤",
@@ -922,7 +922,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
     "富格梅爾測驗（The Fugl-Meyer Test）",
     "功能性伸手測驗（Functional Reach Test）",
     "行為研究手部測驗（Action Research Arm Test）",
-    "半側癱瘓上肢功能測驗（The Functional Test for the Hemiplegic/ Paretic UpperExtremity）"
+    "半側癱瘓上肢功能測驗（The Functional Test for the Hemiplegic/ Paretic Upper Extremity）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：功能性伸手測驗主要評量站立時向前伸手之穩定極限，屬平衡與動態姿勢控制評估，並非評量上肢動作技巧或動作功能。\n❌ (A) 富格梅爾測驗為中風後動作功能（含上肢）之標準評估工具。\n❌ (C) 行為研究手部測驗（ARAT）評估上肢抓、握、捏及粗大動作之功能表現。\n❌ (D) 半側癱瘓上肢功能測驗專門評估偏癱上肢之功能性動作與技巧。\n📚 出處：中風評估工具（Fugl-Meyer Assessment、ARAT、Functional Reach Test）之適用範圍與用途"
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "為心臟疾病患者進行運動測試時，下列那些生理徵兆為其對運動無法承受（ exerciseintolerance） 的現象？",
+   "q": "為心臟疾病患者進行運動測試時，下列那些生理徵兆為其對運動無法承受（ exercise intolerance） 的現象？",
    "o": [
     "胸口疼痛通常會轉移至腹部",
     "體重不尋常下降，約 1～3 日下降 3～5 lbs",
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列那幾個量表或工具，是適合職能治療師用來評估癌症治療對生活品質之影響：① 癌症治療之功能性評估（ Functional Assessment of Cancer Therapy）② 簡明疲憊量表（ BriefFatigue Inventory） ③ 安德森症狀量表（ M.D. Anderson Symptom Inventory）",
+   "q": "下列那幾個量表或工具，是適合職能治療師用來評估癌症治療對生活品質之影響：① 癌症治療之功能性評估（ Functional Assessment of Cancer Therapy）② 簡明疲憊量表（ Brief Fatigue Inventory） ③ 安德森症狀量表（ M.D. Anderson Symptom Inventory）",
    "o": [
     "僅①",
     "僅②",

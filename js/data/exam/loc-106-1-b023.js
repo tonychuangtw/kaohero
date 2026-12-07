@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "請問下列 Java 程式的執行結果為何？class B {public int ID;public B( int w) { ID=w; }public B() { this(300); }public void speak() {System.out.println(\"我的編號是\" + ID);}}class C extends B {public String name;public C(String n, int w) {super(w);name = n;}public C() { this(\"小英\", 789); }public void speak() {System.out.println(\"我是\" + name);System.out.println(\"我的編號是\" + ID);}}class A {public static void main(String[] args) {B staff1, staff2;staff1 = new C(\"小明\", 543);staff2 = new C();staff1.speak();staff2.speak();}}",
+   "q": "請問下列 Java 程式的執行結果為何？class B {public int ID;public B( int w) { ID=w; }public B() { this(300); }public void speak() {System.out.println(\"我的編號是\" + ID);}}class C extends B {public String name;public C(String n, int w) {super(w);name = n;}public C() { this(\"小英\", 789); }public void speak() {System.out.println(\"我是\" + name); System.out.println(\"我的編號是\" + ID);}}class A {public static void main(String[] args) {B staff1, staff2;staff1 = new C(\"小明\", 543);staff2 = new C();staff1.speak();staff2.speak();}}",
    "o": [
     "我是小明 我的編號是 543 我是小英 我的編號是 789",
     "我是小明 我的編號是 543 我是小明 我的編號是 300",

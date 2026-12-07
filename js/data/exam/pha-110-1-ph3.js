@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於同一類型軟膏基劑？①lanolin ②white ointment ③hydrophilic ointment ④ hydrophilicpetrolatum",
+   "q": "下列何者屬於同一類型軟膏基劑？①lanolin ②white ointment ③hydrophilic ointment ④ hydrophilic petrolatum",
    "o": [
     "①②",
     "③④",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "服用codeine止痛時，若病人屬於CYP2D6 ultrarapid metabolizer，基於藥動學觀點，有關其臨床結果 （clinicaloutcome）之敘述，下列何者最適當？",
+   "q": "服用codeine止痛時，若病人屬於CYP2D6 ultrarapid metabolizer，基於藥動學觀點，有關其臨床結果 （clinical outcome）之敘述，下列何者最適當？",
    "o": [
     "快速代謝成morphine，造成呼吸抑制作用機率較CYP2D6 extensive metabolizer大",
     "快速代謝成morphine，造成呼吸抑制作用機率較CYP2D6 extensive metabolizer小",

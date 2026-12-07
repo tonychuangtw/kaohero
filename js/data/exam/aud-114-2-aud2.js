@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['aud-114-2-aud2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "當使用現場發聲（live-voice）進行語音聽力檢查時，施測者要儘量控制語音指針或游標於VUmeter多少dB？",
+   "q": "當使用現場發聲（live-voice）進行語音聽力檢查時，施測者要儘量控制語音指針或游標於VU meter多少dB？",
    "o": [
     "都不要超過0 dB",
     "大約在0 dB",

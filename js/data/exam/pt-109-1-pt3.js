@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "病人有頸椎C4～5關節活動限制且處於慢性癒合時期，造成頸椎屈曲和旋轉限制。治療師使用Maitland脊椎關節鬆動術的手法，以小振幅振動（oscillations）手法介入，預期達到打破關節屏障的限制（restrictive jointbarrier），改善關節活動度，下列那一操作劑量等級最佳？",
+   "q": "病人有頸椎C4～5關節活動限制且處於慢性癒合時期，造成頸椎屈曲和旋轉限制。治療師使用Maitland脊椎關節鬆動術的手法，以小振幅振動（oscillations）手法介入，預期達到打破關節屏障的限制（restrictive joint barrier），改善關節活動度，下列那一操作劑量等級最佳？",
    "o": [
     "II",
     "III",

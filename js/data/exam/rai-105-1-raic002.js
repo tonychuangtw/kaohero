@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "In recent months, people worldwide have waited for the U.N. to ＿＿＿ immediate action against ethniccleansing in Sudan.",
+   "q": "In recent months, people worldwide have waited for the U.N. to ＿＿＿ immediate action against ethnic cleansing in Sudan.",
    "o": [
     "voice",
     "make",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Online shopping is fast and easy, but some online stores ＿＿＿ customers for returns. This may make peopleshop more carefully.",
+   "q": "Online shopping is fast and easy, but some online stores ＿＿＿ customers for returns. This may make people shop more carefully.",
    "o": [
     "scare",
     "bring",
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "I will never go eat at that restaurant again because the waiter was very ＿＿＿ and even spilled the wine on mydress.",
+   "q": "I will never go eat at that restaurant again because the waiter was very ＿＿＿ and even spilled the wine on my dress.",
    "o": [
     "polite",
     "famous",

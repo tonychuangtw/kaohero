@@ -198,7 +198,7 @@ window.APP_EXAM_PAPERS['vet-104-1-vet6'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列人畜共通病原中，那些病原會造成羊之流產？①Toxoplasma gondii ②Chlamydophilaabortus ③Brucella abortus ④Coxiella burnetii",
+   "q": "下列人畜共通病原中，那些病原會造成羊之流產？①Toxoplasma gondii ②Chlamydophila abortus ③Brucella abortus ④Coxiella burnetii",
    "o": [
     "僅①②",
     "僅③④",
@@ -240,7 +240,7 @@ window.APP_EXAM_PAPERS['vet-104-1-vet6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列那些病原細菌屬於腐生傳播型人畜共通傳染病？①Mycobacterium bovis ②Listeriamonocytogenes ③Psuedomonas pseudomallei ④Brucella abortus",
+   "q": "下列那些病原細菌屬於腐生傳播型人畜共通傳染病？①Mycobacterium bovis ②Listeria monocytogenes ③Psuedomonas pseudomallei ④Brucella abortus",
    "o": [
     "①②",
     "③④",

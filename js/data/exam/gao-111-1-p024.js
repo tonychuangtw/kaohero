@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物的國際純化學暨應用化學聯合會（IUPAC: International Union of Pure and AppliedChemistry）的命名為何？CH3Cl",
+   "q": "下列化合物的國際純化學暨應用化學聯合會（IUPAC: International Union of Pure and Applied Chemistry）的命名為何？CH3Cl",
    "o": [
     "1-chloro-1-methyl-2,5-cyclohexadiene",
     "3-chloro-3-methyl-1,4-cyclohexadiene",

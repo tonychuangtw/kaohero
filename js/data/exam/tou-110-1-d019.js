@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Arkadaşınız zamanında geldi, check in yaptı, emniyetten geçti ve gümrüksüz dükkandan çantadolusu hediye aldı. Yalnız ＿＿＿ bulamadığı için uçağa binemedi. Demek onu alışveriş yaparkenkaybetti.",
+   "q": "Arkadaşınız zamanında geldi, check in yaptı, emniyetten geçti ve gümrüksüz dükkandan çanta dolusu hediye aldı. Yalnız ＿＿＿ bulamadığı için uçağa binemedi. Demek onu alışveriş yaparken kaybetti.",
    "o": [
     "uçak bileti",
     "pasaport",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Doktor klinikte hastaya baktıktan sonra ona ＿＿＿ verdi ve ilaç almak için onu sokakbaşındaki ＿＿＿ gönderdi.",
+   "q": "Doktor klinikte hastaya baktıktan sonra ona ＿＿＿ verdi ve ilaç almak için onu sokak başındaki ＿＿＿ gönderdi.",
    "o": [
     "fatura / butiğe",
     "rapor / hastaneye",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Yanımda oturan bayan çok konuşkan. Çocuğu da durmadan hostesten gazoz istiyor ve sık sıktuvalete gidiyor. ＿＿＿ tarafı koltuğunu seçmeme pişman oldum.",
+   "q": "Yanımda oturan bayan çok konuşkan. Çocuğu da durmadan hostesten gazoz istiyor ve sık sık tuvalete gidiyor. ＿＿＿ tarafı koltuğunu seçmeme pişman oldum.",
    "o": [
     "Cam",
     "Arka",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "A: Günaydın!B: Günaydın! Hafta sonu otelinizde yer ＿＿＿ istiyoum. 6 kişiyiz ve 3 gün kalacağız.A: Odanız nasıl olsun? Efendim.B: İki ＿＿＿ , ＿＿＿ oda olsun.",
+   "q": "A: Günaydın!B: Günaydın! Hafta sonu otelinizde yer ＿＿＿ istiyoum. 6 kişiyiz ve 3 gün kalacağız. A: Odanız nasıl olsun? Efendim. B: İki ＿＿＿ , ＿＿＿ oda olsun.",
    "o": [
     "bulmak / kişilik / dört",
     "ayırtmak / kişilik / üç",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Küçük kasabada danışma bürosuna gittik. İngilizce bilen eleman izindeydi. İyi ki Türkçe bilen biryabancı, ＿＿＿ olarak bize yardım etti.",
+   "q": "Küçük kasabada danışma bürosuna gittik. İngilizce bilen eleman izindeydi. İyi ki Türkçe bilen bir yabancı, ＿＿＿ olarak bize yardım etti.",
    "o": [
     "tercüman",
     "danışman",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Ne tuhaf bir şey! Hiçbir şey yemeden masamıza ＿＿＿ getirildi. Demek garson bir yanlışlıkyapmış.",
+   "q": "Ne tuhaf bir şey! Hiçbir şey yemeden masamıza ＿＿＿ getirildi. Demek garson bir yanlışlık yapmış.",
    "o": [
     "tatlı",
     "salata",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Otobüs saat sekizde kalkacak. Fakat şoför bey valizleri yerleştirmek için 15 dakika önce lobide hazırbulunmamızı istedi. Ne zaman lobide olmamız gerekir?",
+   "q": "Otobüs saat sekizde kalkacak. Fakat şoför bey valizleri yerleştirmek için 15 dakika önce lobide hazır bulunmamızı istedi. Ne zaman lobide olmamız gerekir?",
    "o": [
     "saat sekizi çeyrek geçe",
     "saat sekizde",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Eskiden yurt dışına giden turistler otelde uluslararası telefon bağlatıp memleketindeki ailesiylegörüşebiliyordu. Şimdi ise ＿＿＿ telefonuyla her zaman her yerde görüşebiliyor.",
+   "q": "Eskiden yurt dışına giden turistler otelde uluslararası telefon bağlatıp memleketindeki ailesiyle görüşebiliyordu. Şimdi ise ＿＿＿ telefonuyla her zaman her yerde görüşebiliyor.",
    "o": [
     "ödenek",
     "jeton",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Arkadaşlar! Bütün odada wi-fi bulunur. ＿＿＿ ise otel adı ve oda numarasıyla oluşur.Odaya ＿＿＿ yerleşmez kontrol edin.",
+   "q": "Arkadaşlar! Bütün odada wi-fi bulunur. ＿＿＿ ise otel adı ve oda numarasıyla oluşur. Odaya ＿＿＿ yerleşmez kontrol edin.",
    "o": [
     "Sayısı / yerleşerek",
     "Numarası / yerleşecek",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Ali Bey her hafta bu Fransız restoranına gelir ve hep memleketi Tehran’da bu kadar kaliteli Fransızyemekleri olmadığını söyler. Ali Bey nerelidir?",
+   "q": "Ali Bey her hafta bu Fransız restoranına gelir ve hep memleketi Tehran’da bu kadar kaliteli Fransız yemekleri olmadığını söyler. Ali Bey nerelidir?",
    "o": [
     "Fransız",
     "Mısırlı",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A: Günaydın. Gazete var mı?B: Buyurun, gazeteler ＿＿＿ .A: Teşekkürler. ＿＿＿ ?B: 3 lira.",
+   "q": "A: Günaydın. Gazete var mı? B: Buyurun, gazeteler ＿＿＿ .A: Teşekkürler. ＿＿＿ ?B: 3 lira.",
    "o": [
     "oradan / Kaçıncı",
     "burada / Ne kadar",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Hostes: Size kahve veya şarap ikram edeyim mi?Yolcu: Teşekkür ederim. Ilık ＿＿＿ veya şişe ＿＿＿ olsun. Birazdan ilaç alacağım.",
+   "q": "Hostes: Size kahve veya şarap ikram edeyim mi? Yolcu: Teşekkür ederim. Ilık ＿＿＿ veya şişe ＿＿＿ olsun. Birazdan ilaç alacağım.",
    "o": [
     "suyu / su",
     "su / su",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "“Bu parayla geçinmek kolay değil.” cümlesindeki “geçinmek” sözcüğü yerine hangi sözcükkullanılabilir?",
+   "q": "“Bu parayla geçinmek kolay değil.” cümlesindeki “geçinmek” sözcüğü yerine hangi sözcük kullanılabilir?",
    "o": [
     "kazanmak",
     "harcamak",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "“A: İyi günler, hanımefendi. Adım Elif. Buket Hanım’la görüşebilir miyim? B: Tabii, sizi hemenbağlıyorum.” parçasına göre aşağıdaki ifadelerin hangisi doğru?",
+   "q": "“A: İyi günler, hanımefendi. Adım Elif. Buket Hanım’la görüşebilir miyim? B: Tabii, sizi hemen bağlıyorum.” parçasına göre aşağıdaki ifadelerin hangisi doğru?",
    "o": [
     "Elif, bir bayanla randevulaşıyor.",
     "Elif, Buket Hanım’la karşılaşıyor.",
@@ -1028,7 +1028,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Mehmet İşler’in konuşmasında anladığınız kadarıyla, Antalya bölgesinde bulunan lüks oteller Egekıyılarındakilerden ＿＿＿ .",
+   "q": "Mehmet İşler’in konuşmasında anladığınız kadarıyla, Antalya bölgesinde bulunan lüks oteller Ege kıyılarındakilerden ＿＿＿ .",
    "o": [
     "fiyatları hemen hemen eşittir",
     "daha ucuzdur",
@@ -1058,7 +1058,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "2021 yılının tahmini gerçekleşilirse 2019, 2020 ve 2021’de Türkiye’ye gelen yabancı turist sayısınagöre en büyükten başlayarak nasıl sıralanır?",
+   "q": "2021 yılının tahmini gerçekleşilirse 2019, 2020 ve 2021’de Türkiye’ye gelen yabancı turist sayısına göre en büyükten başlayarak nasıl sıralanır?",
    "o": [
     "2019/2021/2020",
     "2020/2019/2021",

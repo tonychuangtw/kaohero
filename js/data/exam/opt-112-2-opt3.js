@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['opt-112-2-opt3'] = {
    "q": "有關檢查儀器原理的說明，下列何者正確？",
    "o": [
     "角膜地形圖儀檢查（topographial keratosopy）相較角膜弧度測量（keratometry），其測量的範圍較廣",
-    "前導波影像分析對於高階像差（higher-order aberrations）可以精確檢查，但低階像差（lower-orderaberrations）較不易測出",
+    "前導波影像分析對於高階像差（higher-order aberrations）可以精確檢查，但低階像差（lower-order aberrations）較不易測出",
     "角膜弧度攝像地形檢查（videokeratoscopy）重現性高，不易受角膜表面淚液影響",
     "電腦驗光機使用遠紅外線進行測量，其穿透力高，比較不易受到角膜混濁、白內障或是玻璃體出血的影響"
    ],
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['opt-112-2-opt3'] = {
    "o": [
     "假性開散過度型間歇性外斜視（pseudodivergence excess intermittent exotropia）",
     "開散過度型間歇性外斜視（divergence excess intermittent exotropia）",
-    "間歇性外斜視合併高 AC/A 比值（intermittent exotropia with a high accommodative convergence/accommodationratio）",
+    "間歇性外斜視合併高 AC/A 比值（intermittent exotropia with a high accommodative convergence/accommodation ratio）",
     "單純型間歇性外斜視（basic intermittent exotropia）"
    ],
    "a": 0,

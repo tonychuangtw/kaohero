@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列有關動物發生diffuse hyperplastic goiter後，因碘的供應恢復正常或因年紀老化需求下降所引致的退化期或後期之colloidgoiter的描述，何者正確？①廣泛性細胞增生 ②endocytosis的作用降低 ③TSH濃度升高 ④T₃及T₄濃度正常",
+   "q": "下列有關動物發生diffuse hyperplastic goiter後，因碘的供應恢復正常或因年紀老化需求下降所引致的退化期或後期之colloid goiter的描述，何者正確？①廣泛性細胞增生 ②endocytosis的作用降低 ③TSH濃度升高 ④T₃及T₄濃度正常",
    "o": [
     "①②③",
     "①②④",
@@ -615,7 +615,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "一般組織切片下血色素 （hematin） 堆積的相關敘述， 何者正確 ？①是一種福馬林血色素，可能因未使用中性福馬林固定組織所致 ②草食動物可能因肝吸蟲（Fascioloides magna）在肝臟移行所致 ③猿猴可能因感染肺蟎（Pneumonyssussimicola）所致",
+   "q": "一般組織切片下血色素 （hematin） 堆積的相關敘述， 何者正確 ？①是一種福馬林血色素，可能因未使用中性福馬林固定組織所致 ②草食動物可能因肝吸蟲（Fascioloides magna）在肝臟移行所致 ③猿猴可能因感染肺蟎（Pneumonyssus simicola）所致",
    "o": [
     "僅①②",
     "僅①③",
@@ -923,7 +923,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列有關豬增生性出血性腸病（proliferative hemorrhagic enteropathy）的敘述，何者正確？①最嚴重的病變多出現於十二指腸 ②病原是Lawsonia sp. ③病變為小腸腺窩上皮細胞大量增生，漸至壞死及出血 ④又稱為小腸腺瘤樣增生症（intestinaladenomatosis）",
+   "q": "下列有關豬增生性出血性腸病（proliferative hemorrhagic enteropathy）的敘述，何者正確？①最嚴重的病變多出現於十二指腸 ②病原是Lawsonia sp. ③病變為小腸腺窩上皮細胞大量增生，漸至壞死及出血 ④又稱為小腸腺瘤樣增生症（intestinal adenomatosis）",
    "o": [
     "①②③",
     "①③④",

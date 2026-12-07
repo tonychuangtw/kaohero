@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "關於口腔黏膜組織的生物機械性質，下列敘述何者正確？①口腔黏膜的物理性質是純屬於彈性（elasticproperty） ②當口腔黏膜組織承受壓力時，短時間內即會變形與變薄 ③當口腔黏膜組織承受壓力（11g/mm², 10分鐘）時，在壓力移除8分鐘後，組織厚度即可以恢復90% ④當口腔黏膜組織承受壓力（11g/mm², 10分鐘）時，在壓力移除2小時後，組織厚度可以恢復100%",
+   "q": "關於口腔黏膜組織的生物機械性質，下列敘述何者正確？①口腔黏膜的物理性質是純屬於彈性（elastic property） ②當口腔黏膜組織承受壓力時，短時間內即會變形與變薄 ③當口腔黏膜組織承受壓力（11g/mm², 10分鐘）時，在壓力移除8分鐘後，組織厚度即可以恢復90% ④當口腔黏膜組織承受壓力（11g/mm², 10分鐘）時，在壓力移除2小時後，組織厚度可以恢復100%",
    "o": [
     "①②",
     "①③",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent5'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "修磨上顎小臼齒四分之三牙冠（three-quarter crown）時，需注意的事項為何？①近遠心的鄰接面（proximalsurface）需修磨開來以便製作單齒模（die） ②顏面邊緣（facial margin）不宜延伸到頰面 ③顏面邊緣的設計與下顎小臼齒四分之三牙冠相同 ④顏面邊緣宜採用短斜面（short bevel）以保護牙釉質與美觀",
+   "q": "修磨上顎小臼齒四分之三牙冠（three-quarter crown）時，需注意的事項為何？①近遠心的鄰接面（proximal surface）需修磨開來以便製作單齒模（die） ②顏面邊緣（facial margin）不宜延伸到頰面 ③顏面邊緣的設計與下顎小臼齒四分之三牙冠相同 ④顏面邊緣宜採用短斜面（short bevel）以保護牙釉質與美觀",
    "o": [
     "①③④",
     "①②④",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "咬合面看下顎第一大臼齒的非中心咬頭尖（noncentric cusp tip）到其舌側外緣，佔總頰舌（buccolingualwidth）寬度比例為下列何者？",
+   "q": "咬合面看下顎第一大臼齒的非中心咬頭尖（noncentric cusp tip）到其舌側外緣，佔總頰舌（buccolingual width）寬度比例為下列何者？",
    "o": [
     "1/6",
     "1/5",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "對於上下牙齒間前後方向滑動的差異（anteroposterior direction of the slide）進行選擇性磨修（selectivegrinding）時，下列敘述何者正確？",
+   "q": "對於上下牙齒間前後方向滑動的差異（anteroposterior direction of the slide）進行選擇性磨修（selective grinding）時，下列敘述何者正確？",
    "o": [
     "2到4 毫米（mm）滑動差異，可用選擇性磨修去除此差異",
     "牙齒咬頭較高陡（tall and sharp）時，其前後滑動的差異以水平（horizontal）方向為主",
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent5'] = {
     "正常人下顎運動中的側向與前突運動能執行的範圍大致接近約10mm",
     "一般而言最大開口的程度約可達側向運動的5倍之多",
     "下顎邊界運動（border movement）通常容易受頭部或身體位置變動的影響而改變",
-    "下顎邊界運動的軌跡可分別在額面觀（frontal view）、矢狀面觀（sagittal view）與水平面觀（horizontalview）重複取得"
+    "下顎邊界運動的軌跡可分別在額面觀（frontal view）、矢狀面觀（sagittal view）與水平面觀（horizontal view）重複取得"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此。邊界運動的定義就是受骨骼、韌帶與關節形態限制的可重複軌跡，「不」受頭部或身體位置變動影響，這正是它能作為記錄基準的原因。\n❌ (A) 正確。側向與前突的邊界運動範圍大致都在 10 mm 上下。\n❌ (B) 正確。最大開口量（約 50 mm）約為側向運動量（約 10 mm）的五倍。\n❌ (D) 正確。邊界運動可在額面、矢狀面與水平面上重複描繪出相同軌跡。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion，下顎運動章節"
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "關於上顎穩定型咬合板（stabilization splint）的敘述，下列何者正確？①在咬合板上中心關係（centricrelation）的接觸點通常位於習慣性閉合（habitual closure）接觸點的前方0.5~1.0 mm 處 ②對於有嚴重水平覆蓋（overjet）者，上顎覆蓋較易製作 ③咬合板的固位力（retention）來自於頰側 ④當下顎做側方移動（laterotrusive movement）時，前後牙多均勻接觸",
+   "q": "關於上顎穩定型咬合板（stabilization splint）的敘述，下列何者正確？①在咬合板上中心關係（centric relation）的接觸點通常位於習慣性閉合（habitual closure）接觸點的前方0.5~1.0 mm 處 ②對於有嚴重水平覆蓋（overjet）者，上顎覆蓋較易製作 ③咬合板的固位力（retention）來自於頰側 ④當下顎做側方移動（laterotrusive movement）時，前後牙多均勻接觸",
    "o": [
     "僅①③",
     "僅②③",

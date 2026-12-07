@@ -799,7 +799,7 @@ window.APP_EXAM_PAPERS['vet-102-2-vet4'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "進行乳牛的瘤胃切開探腹術（transruminal exploration）時，以手探測發現瘤胃腹囊（ventralsac）與體壁有黏連現象，最有可能由下列那一種疾病所造成？",
+   "q": "進行乳牛的瘤胃切開探腹術（transruminal exploration）時，以手探測發現瘤胃腹囊（ventral sac）與體壁有黏連現象，最有可能由下列那一種疾病所造成？",
    "o": [
     "瘤胃臌脹",
     "第四胃潰瘍",
@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['vet-102-2-vet4'] = {
    "type": "single",
    "q": "關於犬貓尿路結石症的成因、診斷或治療，下列何者最不適當？",
    "o": [
-    "飲食中含肉類或內臟成分過多常是造成struvite calculi（如magnesium ammoniumphosphate）的成因",
+    "飲食中含肉類或內臟成分過多常是造成struvite calculi（如magnesium ammonium phosphate）的成因",
     "含鈣之尿石如磷酸鈣及草酸鈣結石是X光線不透過性，因此藉由放射線攝影常能見到",
     "胱氨酸（cystine）和尿酸鹽（urate）尿結石幾乎是X光線可透過性，因此放射線攝影常不能偵測到",
     "當犬患有肝功能不全（hepatic insufficiency）的疾病如portosystemic shunts常容易形成氨酸尿酸鹽結石（ammonia acid urate stones）"

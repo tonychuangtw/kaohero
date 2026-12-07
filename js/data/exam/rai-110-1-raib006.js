@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "相較於複雜指令集電腦 CISC（Complex Instruction Set Computer）CPU 而言，精簡指令集電腦 RISC（ReducedInstruction Set Computer）CPU 的特點，不包括下列那一項？",
+   "q": "相較於複雜指令集電腦 CISC（Complex Instruction Set Computer）CPU 而言，精簡指令集電腦 RISC（Reduced Instruction Set Computer）CPU 的特點，不包括下列那一項？",
    "o": [
     "RISC CPU 指令集中的指令個數較少",
     "RISC CPU 的指令格式較少",
@@ -437,7 +437,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "如下所示之 C 程式，其輸出為？#include<stdio.h>int cc = 0, xx = 0, yy = 0;int f1(int nn){static int cc = 0;int xx = nn;cc++;}int f2(int nn){static int cc = 0;int yy = nn;xx = nn;cc++;}int main(void){f1(1);f2(2);printf(\"cc = %d, xx = %d, yy = %d\\n\", cc, xx, yy);return 0;}",
+   "q": "如下所示之 C 程式，其輸出為？#include<stdio.h>int cc = 0, xx = 0, yy = 0;int f1(int nn){static int cc = 0;int xx = nn;cc++;}int f2(int nn){static int cc = 0;int yy = nn;xx = nn;cc++;}int main(void){f1(1);f2(2);printf(\"cc = %d, xx = %d, yy = %d\\n\", cc, xx, yy); return 0;}",
    "o": [
     "cc = 0, xx = 2, yy = 0",
     "cc = 2, xx = 0, yy = 0",

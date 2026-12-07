@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['jud-106-1-judc002'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "自我的形成是社會化的重要關鍵，美國社會學家米德（G.H. Mead）提出「概括化他人」（generalizedother）的理論，來說明這個現象。下列有關於「概括化他人」的說法，何者正確？",
+   "q": "自我的形成是社會化的重要關鍵，美國社會學家米德（G.H. Mead）提出「概括化他人」（generalized other）的理論，來說明這個現象。下列有關於「概括化他人」的說法，何者正確？",
    "o": [
     "確實存在生活中對個人行為深具影響力的人",
     "屬於自我中具有創造力、主動的那一個部分",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['jud-106-1-judc002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Children with poor eating habits are three times more likely to ＿＿＿ health problems than those withgood eating habits.",
+   "q": "Children with poor eating habits are three times more likely to ＿＿＿ health problems than those with good eating habits.",
    "o": [
     "put up with",
     "keep in touch with",

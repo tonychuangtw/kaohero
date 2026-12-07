@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何種聽障相關症候群的臨床發現，包括有突然死亡風險的「QT 過長」（prolonged QT interval onEKG）症狀？",
+   "q": "下列何種聽障相關症候群的臨床發現，包括有突然死亡風險的「QT 過長」（prolonged QT interval on EKG）症狀？",
    "o": [
     "生物素酵素缺乏症（biotinidase deficiency）",
     "聯合畸形症候群（CHARGE syndrome）",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud6'] = {
    "type": "single",
    "q": "關於卡哈凹槽（Carhart notch）的說明及臨床意義，下列敘述何者最正確？",
    "o": [
-    "指氣導閾值在 2,000 Hz 處比其他頻率更差，為噪音導致之聽力損失（noise-induced hearing loss,NIHL）的典型臨床表現",
+    "指氣導閾值在 2,000 Hz 處比其他頻率更差，為噪音導致之聽力損失（noise-induced hearing loss, NIHL）的典型臨床表現",
     "指氣導閾值在 4,000 Hz 處比其他頻率更差，為噪音導致之聽力損失的典型臨床表現",
     "指骨導閾值在 2,000 Hz 處比其他頻率更差，為耳硬化症的典型臨床表現",
     "指骨導閾值在 4,000 Hz 處比其他頻率更差，為耳硬化症的典型臨床表現"

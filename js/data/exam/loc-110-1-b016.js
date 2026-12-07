@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b016'] = {
     "通貨膨脹也稱為物價膨脹（price inflation）",
     "對通貨膨脹有完全掌握時，菜單成本（menu costs）就不存在",
     "通貨膨脹越高，名目利率（nominal interest rate）就越高於實質利率（real interest rate）",
-    "美國聯邦準備理事會（The Federal Reserve Board of Governors）更重視個人消費支出物價指數（personalconsumption expenditures price index）所計算出的通貨膨脹，來調整其貨幣政策"
+    "美國聯邦準備理事會（The Federal Reserve Board of Governors）更重視個人消費支出物價指數（personal consumption expenditures price index）所計算出的通貨膨脹，來調整其貨幣政策"
    ],
    "a": 1,
    "exp": "✅ (B) 此項錯誤：菜單成本是改標價、重印目錄等實際成本，縱使通膨完全被預期到，價格該改還是要改，成本依然存在。\n❌ (A) 敘述正確，兩者為同一概念。\n❌ (C) 敘述正確，依費雪方程式名目利率約等於實質利率加預期通膨。\n❌ (D) 敘述正確，聯準會以 PCE 物價指數為主要參考。\n📚 出處：總體經濟學；通貨膨脹的成本。"

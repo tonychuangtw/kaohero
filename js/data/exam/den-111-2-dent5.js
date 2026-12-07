@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "有關可撤式局部義齒前後帶狀主連接體（anterior-posterior strap major connector）的敘述，下列何者正確？①適用於甘迺迪第四類（Kennedy Class IV）缺牙之病人 ②前、後腭帶（anterior or posterior palatal strap）較側腭帶（lateral palatal strap）寬，其寬度約為12～14 mm ③側腭帶（lateral palatal strap）較前、後腭帶（anterior or posterior palatal strap）窄，其寬度約為4～6 mm ④遠心端缺牙之義齒，其後腭帶（posteriorpalatal strap）需延伸到鈎狀切迹區域（hamular notch areas）",
+   "q": "有關可撤式局部義齒前後帶狀主連接體（anterior-posterior strap major connector）的敘述，下列何者正確？①適用於甘迺迪第四類（Kennedy Class IV）缺牙之病人 ②前、後腭帶（anterior or posterior palatal strap）較側腭帶（lateral palatal strap）寬，其寬度約為12～14 mm ③側腭帶（lateral palatal strap）較前、後腭帶（anterior or posterior palatal strap）窄，其寬度約為4～6 mm ④遠心端缺牙之義齒，其後腭帶（posterior palatal strap）需延伸到鈎狀切迹區域（hamular notch areas）",
    "o": [
     "①③",
     "②④",
@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "對於可撤式局部義齒環周牙鈎（circumferential clasp）的敘述，下列何者正確？①鄰接小連接體（proximalminor connector）提供穩定（stabilization）功能 ②鄰接板（proximal plate）提供抗衡（reciprocation）功能③咬合鈎靠（occlusal rest）提供支持（support）功能 ④頰側固位牙鈎臂（buccal retentive clasp arm）的剛硬部分（rigid portion），可提供抗衡（reciprocation）功能",
+   "q": "對於可撤式局部義齒環周牙鈎（circumferential clasp）的敘述，下列何者正確？①鄰接小連接體（proximal minor connector）提供穩定（stabilization）功能 ②鄰接板（proximal plate）提供抗衡（reciprocation）功能③咬合鈎靠（occlusal rest）提供支持（support）功能 ④頰側固位牙鈎臂（buccal retentive clasp arm）的剛硬部分（rigid portion），可提供抗衡（reciprocation）功能",
    "o": [
     "①③",
     "②④",
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "有關可撤式局部義齒設計中，對於往近心傾斜之第一大臼齒支柱牙，使用延展咬合鈎靠（extended occlusalrest）的敘述，下列何者正確？①近-遠心（mesial-distal）方向上的修磨長度至少為咬合面2/3 ②頰-舌（buccal-lingual）方向上的修磨寬度約為牙齒的1/3 ③咬合-齒頸（occlusal-cervical）方向上的修磨厚度至少為 1 mm ④近心引導面咬合-齒頸（occlusal-cervical）方向上的修磨長度約3～4 mm",
+   "q": "有關可撤式局部義齒設計中，對於往近心傾斜之第一大臼齒支柱牙，使用延展咬合鈎靠（extended occlusal rest）的敘述，下列何者正確？①近-遠心（mesial-distal）方向上的修磨長度至少為咬合面2/3 ②頰-舌（buccal-lingual）方向上的修磨寬度約為牙齒的1/3 ③咬合-齒頸（occlusal-cervical）方向上的修磨厚度至少為 1 mm ④近心引導面咬合-齒頸（occlusal-cervical）方向上的修磨長度約3～4 mm",
    "o": [
     "①③",
     "①④",
@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列何者對於擬定可撤式局部義齒（removable partial denture）的治療計畫（treatment plan）時，是不可或缺的重要參考因素？①病人的全身健康狀況（general health） ②病人缺牙區殘留齒槽嵴（residual alveolarridge）的狀況 ③病人口內軟組織的狀況（soft tissue condition）",
+   "q": "下列何者對於擬定可撤式局部義齒（removable partial denture）的治療計畫（treatment plan）時，是不可或缺的重要參考因素？①病人的全身健康狀況（general health） ②病人缺牙區殘留齒槽嵴（residual alveolar ridge）的狀況 ③病人口內軟組織的狀況（soft tissue condition）",
    "o": [
     "僅①②",
     "僅①③",
@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
     "可避免對咬牙的突出（extrusion）以及位移（migration）",
     "可大幅改善咀嚼效率（masticatory efficiency）",
     "保持覆蓋並提供間歇（intermittent occlusion）咬力，可幫助維持上顎粗隆（maxillary tuberosity）的尺寸以及位置",
-    "如果僅缺少第二大臼齒時，應優先考慮以植牙或以多顆支柱牙支撐懸臂的固定補綴方式（multiple-abutmentcantilevered fixed restoration）來完成治療"
+    "如果僅缺少第二大臼齒時，應優先考慮以植牙或以多顆支柱牙支撐懸臂的固定補綴方式（multiple-abutment cantilevered fixed restoration）來完成治療"
    ],
    "a": 1,
    "exp": "✅ (B) 單側遠伸性義齒因為只靠一側的支柱牙與黏膜承載、又缺乏跨牙弓的穩定，咀嚼時容易翹動，實際能改善的咀嚼效率相當有限；說它能「大幅」改善並不符合臨床觀察，所以這句錯誤。\n❌ (A) 敘述正確：填補缺牙區可防止對咬牙過度萌出與鄰牙傾倒。\n❌ (C) 敘述正確：間歇性的咬合負荷有助維持齒嵴與粗隆的形態。\n❌ (D) 敘述正確：只缺第二大臼齒時，固定式或植體重建是更好的選擇。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.。"
@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "有關上顎前牙全瓷冠（all ceramic crown）之敘述，下列何者正確？①傾斜肩形邊緣（sloping shouldermargin）設計較重圓弧邊緣（heavy chamfer margin）設計佳 ②舌面中心接觸點（centric contact）最好位於牙冠中間1/3（middle third） ③鄰接面邊緣（proximal margin）之瓷厚度至少要達到0.5 mm ④唇面引導溝（guiding groove）之修磨深度大約0.8 mm",
+   "q": "有關上顎前牙全瓷冠（all ceramic crown）之敘述，下列何者正確？①傾斜肩形邊緣（sloping shoulder margin）設計較重圓弧邊緣（heavy chamfer margin）設計佳 ②舌面中心接觸點（centric contact）最好位於牙冠中間1/3（middle third） ③鄰接面邊緣（proximal margin）之瓷厚度至少要達到0.5 mm ④唇面引導溝（guiding groove）之修磨深度大約0.8 mm",
    "o": [
     "①②",
     "③④",
@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "有關下顎大臼齒金屬冠蓋體（onlay）牙齒修磨的敘述，下列何者正確？①頰側必須修磨成斜面肩台緣（beveled shoulder margin） ②頰側緣（buccal margin）應位於牙髓底（pulpal floor）向下延伸約1.5 mm的位置 ③鄰接盒型（proximal box）的範圍超出轉形線角（transitional line angle）具有最佳的抗力形（resistanceform） ④在非功能性咬頭磨出約0.8 mm的導引深度溝（guiding depth groove）",
+   "q": "有關下顎大臼齒金屬冠蓋體（onlay）牙齒修磨的敘述，下列何者正確？①頰側必須修磨成斜面肩台緣（beveled shoulder margin） ②頰側緣（buccal margin）應位於牙髓底（pulpal floor）向下延伸約1.5 mm的位置 ③鄰接盒型（proximal box）的範圍超出轉形線角（transitional line angle）具有最佳的抗力形（resistance form） ④在非功能性咬頭磨出約0.8 mm的導引深度溝（guiding depth groove）",
    "o": [
     "①③",
     "②④",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "有關後牙黏著牙橋（adhesion bridge）支柱牙的修磨，下列敘述何者正確？①咬合鈎靠（rest）除了提供固著力（retention）之外也可抵抗側向力與咬合力 ②降低舌側軸面（lingual axial surface）的外廓高隆線（heightof contour）離牙齦嵴（gingival crest）約2.5 mm ③鄰接面（interproximal surfaces）齒頸部區域修磨成弧形邊緣（chamfer margin） ④從咬合面觀察牙橋支架需環繞支柱牙至少180度",
+   "q": "有關後牙黏著牙橋（adhesion bridge）支柱牙的修磨，下列敘述何者正確？①咬合鈎靠（rest）除了提供固著力（retention）之外也可抵抗側向力與咬合力 ②降低舌側軸面（lingual axial surface）的外廓高隆線（height of contour）離牙齦嵴（gingival crest）約2.5 mm ③鄰接面（interproximal surfaces）齒頸部區域修磨成弧形邊緣（chamfer margin） ④從咬合面觀察牙橋支架需環繞支柱牙至少180度",
    "o": [
     "①②",
     "③④",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "比較上顎及下顎全覆蓋型咬合板（full coverage splint）的敘述何者正確？①上顎覆蓋易獲得固持力（retention） ②下顎覆蓋易造成咬頰（cheek-biting） ③下顎覆蓋能提供上顎門牙垂直終止點（verticalstop） ④選擇在缺後牙區較多的牙弓製作咬合板",
+   "q": "比較上顎及下顎全覆蓋型咬合板（full coverage splint）的敘述何者正確？①上顎覆蓋易獲得固持力（retention） ②下顎覆蓋易造成咬頰（cheek-biting） ③下顎覆蓋能提供上顎門牙垂直終止點（vertical stop） ④選擇在缺後牙區較多的牙弓製作咬合板",
    "o": [
     "僅①②",
     "僅③④",

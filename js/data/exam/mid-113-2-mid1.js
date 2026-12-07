@@ -444,7 +444,7 @@ window.APP_EXAM_PAPERS['mid-113-2-mid1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物為短效性神經節阻斷劑，偶爾可用於高血壓危象及主動脈瘤剝離（dissecting aorticaneurysm）的病人？",
+   "q": "下列何種藥物為短效性神經節阻斷劑，偶爾可用於高血壓危象及主動脈瘤剝離（dissecting aortic aneurysm）的病人？",
    "o": [
     "trimethaphan",
     "atracurium",

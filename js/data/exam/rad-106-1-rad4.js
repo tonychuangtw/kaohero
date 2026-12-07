@@ -655,7 +655,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下圖為磁振影像，箭號所指之腎上腺腫瘤在梯度回音技術（gradient-echo techniques）之聚相（In Phase）及失相（Out ofPhase）影像中的變化，顯示此腫瘤含有何種成分？",
+   "q": "下圖為磁振影像，箭號所指之腎上腺腫瘤在梯度回音技術（gradient-echo techniques）之聚相（In Phase）及失相（Out of Phase）影像中的變化，顯示此腫瘤含有何種成分？",
    "o": [
     "蛋白質",
     "脂肪",

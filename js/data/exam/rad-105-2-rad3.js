@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "電腦放射攝影（computed radiography, CR）的影像接收器為PSP（photostimulable phosphor），PSP內的潛像（latentimage）須以何種方式讀取出？",
+   "q": "電腦放射攝影（computed radiography, CR）的影像接收器為PSP（photostimulable phosphor），PSP內的潛像（latent image）須以何種方式讀取出？",
    "o": [
     "使用傳統洗片機",
     "將PSP加熱到300℃",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "那一些影像接收器（image receptor）的成像過程為將X光轉換為可見光，然後再將這些可見光轉換為電子式潛像（latentimage）？①photostimulable phosphor ②amorphous selenium＋TFT ③GdOS＋a-Si＋TFT ④CsI＋CCD",
+   "q": "那一些影像接收器（image receptor）的成像過程為將X光轉換為可見光，然後再將這些可見光轉換為電子式潛像（latent image）？①photostimulable phosphor ②amorphous selenium＋TFT ③GdOS＋a-Si＋TFT ④CsI＋CCD",
    "o": [
     "①③④",
     "僅②③",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "影像銳化（sharpness）不理想的因素，如果幾何非銳化（geometric unsharpness）Ug＝0.5mm，吸收非銳化（absorptionunsharpness）Ua＝4 mm，移動非銳化（motion unsharpness）Um＝1 mm，增感屏非銳化（screen unsharpness）Us＝0.6mm，則總非銳化應為多少mm？",
+   "q": "影像銳化（sharpness）不理想的因素，如果幾何非銳化（geometric unsharpness）Ug＝0.5mm，吸收非銳化（absorption unsharpness）Ua＝4 mm，移動非銳化（motion unsharpness）Um＝1 mm，增感屏非銳化（screen unsharpness）Us＝0.6mm，則總非銳化應為多少mm？",
    "o": [
     "6.1",
     "4.2",
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "在影像檢查室裡的診斷設備，通常會包括使用X-ray造影儀器，現代的X-ray造影儀器會包含下列何種電子元件（electricdevice）？",
+   "q": "在影像檢查室裡的診斷設備，通常會包括使用X-ray造影儀器，現代的X-ray造影儀器會包含下列何種電子元件（electric device）？",
    "o": [
     "waveguide",
     "magnetron",

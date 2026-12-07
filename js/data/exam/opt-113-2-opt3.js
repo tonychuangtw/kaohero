@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt3'] = {
    "type": "single",
    "q": "下列關於不等像的敘述，何者最合適？",
    "o": [
-    "軸性近視（axial myopia）用眼鏡矯正得到的視網膜成像大小（retinal image size）與正視眼（emmetropiaeye）的視網膜成像大小相似",
+    "軸性近視（axial myopia）用眼鏡矯正得到的視網膜成像大小（retinal image size）與正視眼（emmetropia eye）的視網膜成像大小相似",
     "軸性遠視（axial hyperopia）用隱形眼鏡矯正得到的視網膜成像大小與正視眼的視網膜成像大小相似",
     "屈光性近視（refractive myopia）用眼鏡矯正得到的視網膜成像大小與正視眼的視網膜成像大小相似",
     "屈光性遠視（refractive hyperopia）用眼鏡矯正得到的視網膜成像大小與正視眼的視網膜成像大小相似"
@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列檢查：馬竇氏鏡檢查（Maddox rod test）、方斯沃斯－孟賽爾（Farnsworth Munsell 100 Hue Test）、手電筒搖擺檢查（the swinging flashlight test）、阿姆斯勒方格表檢測（Amsler chart） 、亂點 E 檢測（RandomDot E test）等檢查，其檢測目的之對應者依序為何？①瞳孔功能檢查 ②立體感檢查 ③黃斑部功能檢測 ④色覺檢查 ⑤斜視偏移量",
+   "q": "下列檢查：馬竇氏鏡檢查（Maddox rod test）、方斯沃斯－孟賽爾（Farnsworth Munsell 100 Hue Test）、手電筒搖擺檢查（the swinging flashlight test）、阿姆斯勒方格表檢測（Amsler chart） 、亂點 E 檢測（Random Dot E test）等檢查，其檢測目的之對應者依序為何？①瞳孔功能檢查 ②立體感檢查 ③黃斑部功能檢測 ④色覺檢查 ⑤斜視偏移量",
    "o": [
     "⑤④①③②",
     "⑤①③④②",
@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "有散光的受檢者，為何在進行裂孔板驗光（stenopaic slit refraction）步驟時，需要在找尋第一主要子午線（first principal meridian）之前霧視（fogging）被檢測的眼睛？①才能讓第一主要子午線對應到負散軸（minuscylinder axis） ②才能讓第一主要子午線對應到正散軸（plus cylinder axis） ③才能讓第一主要子午線對應到最負的矯正度數 ④才能讓第一主要子午線對應到最正的矯正度數",
+   "q": "有散光的受檢者，為何在進行裂孔板驗光（stenopaic slit refraction）步驟時，需要在找尋第一主要子午線（first principal meridian）之前霧視（fogging）被檢測的眼睛？①才能讓第一主要子午線對應到負散軸（minus cylinder axis） ②才能讓第一主要子午線對應到正散軸（plus cylinder axis） ③才能讓第一主要子午線對應到最負的矯正度數 ④才能讓第一主要子午線對應到最正的矯正度數",
    "o": [
     "①③",
     "①④",
@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "對於調節性及非調節性斜視雙眼視覺異常（accommodative and non-accommodative strabismus binocular visionanomalies）的處置順序為何？①稜鏡處方 ②視力訓練 ③近用加入度 ④光學性視力矯正 ⑤手術 ⑥遮眼",
+   "q": "對於調節性及非調節性斜視雙眼視覺異常（accommodative and non-accommodative strabismus binocular vision anomalies）的處置順序為何？①稜鏡處方 ②視力訓練 ③近用加入度 ④光學性視力矯正 ⑤手術 ⑥遮眼",
    "o": [
     "②③①④⑥⑤",
     "②①⑥③④⑤",

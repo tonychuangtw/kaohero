@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Because of the mayor's _____, the city is on the verge of bankruptcy and has to raise the trash disposal fee, waterrates and sewer line rate.",
+   "q": "Because of the mayor's _____, the city is on the verge of bankruptcy and has to raise the trash disposal fee, water rates and sewer line rate.",
    "o": [
     "kindness",
     "incompetence",
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "People around the world celebrate _____ in different ways. In New Orleans, musicians play jazz and peopledance in the streets.",
+   "q": "People around the world celebrate _____ in different ways. In New Orleans, musicians play jazz and people dance in the streets.",
    "o": [
     "intervals",
     "removals",
@@ -698,7 +698,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib002'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following is one of the challenges engineers and workers had to face during the construction of theQinghai-Tibet Railroad?",
+   "q": "Which of the following is one of the challenges engineers and workers had to face during the construction of the Qinghai-Tibet Railroad?",
    "o": [
     "Travelers from Beijing may suffer altitude sickness in Lhasa.",
     "The idea of a train trip is not as appealing as that of air travel.",

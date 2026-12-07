@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一數位計算機使用 32 位元指令字組（instruction word），該字組內含下述欄位：Opcode 欄位使用 8位元，2 個暫存器欄位（Register Field）每一欄位為 6 位元，及 1 個 12 位元的立即運算元（ImmdiateOperand）／暫存器欄位。試問其可以表示的無號數（unsigned）立即運算元之範圍為何？",
+   "q": "一數位計算機使用 32 位元指令字組（instruction word），該字組內含下述欄位：Opcode 欄位使用 8位元，2 個暫存器欄位（Register Field）每一欄位為 6 位元，及 1 個 12 位元的立即運算元（Immdiate Operand）／暫存器欄位。試問其可以表示的無號數（unsigned）立即運算元之範圍為何？",
    "o": [
     "0～1023",
     "0～4095",

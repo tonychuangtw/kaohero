@@ -778,7 +778,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "可以用基因改造細胞(genetically engineered cells)來快速鑑定病毒感染，如[ELVIS (enzyme-linked induciblesystem) HSV cell]，將LacZ 基因置於HSV UL39 promoter之後，如果單純疱疹病毒(herpes simplex virus,HSV) 感染，製造出VP16與ICP0，就會啟動報導基因(reporter gene)，經由染色，可以得知病毒感染。在這個方法中，VP16與ICP0的功能是：",
+   "q": "可以用基因改造細胞(genetically engineered cells)來快速鑑定病毒感染，如[ELVIS (enzyme-linked inducible system) HSV cell]，將LacZ 基因置於HSV UL39 promoter之後，如果單純疱疹病毒(herpes simplex virus, HSV) 感染，製造出VP16與ICP0，就會啟動報導基因(reporter gene)，經由染色，可以得知病毒感染。在這個方法中，VP16與ICP0的功能是：",
    "o": [
     "啟動UL39 promoter，增加LacZ mRNA的量",
     "增加LacZ mRNA的轉譯能力",
@@ -853,7 +853,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt4'] = {
     "檢測新生兒白血球中之HIV DNA，以診斷此新生兒是否受到HIV垂直感染（perinatal infection）",
     "定量檢測HIV患者血漿中HIV RNA數量，以追蹤藥物治療的效果",
     "檢測腦炎病人之腦脊髓液中的單純疱疹病毒（HSV）核酸，判別是否受HSV感染",
-    "檢驗糞便中人類巨細胞病毒（CMV）的核酸，以監測器官移植病人是否有CMV系統性感染（systemicinfection）"
+    "檢驗糞便中人類巨細胞病毒（CMV）的核酸，以監測器官移植病人是否有CMV系統性感染（systemic infection）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：CMV 系統性感染的監測應檢測血液（血漿或全血）中的 CMV DNA 病毒量，糞便中 CMV 核酸既不代表病毒血症，也無法反映全身性感染，是最不適切的做法。\n❌ (A) 新生兒血中 HIV DNA（前病毒）檢測可確認是否發生周產期垂直感染，做法正確。\n❌ (B) 血漿 HIV RNA 定量是追蹤抗反轉錄病毒治療效果的標準工具。\n❌ (C) 腦脊髓液 HSV 核酸 PCR 是診斷單純疱疹腦炎的首選方法。\n📚 出處：Murray Medical Microbiology 病毒核酸診斷章節；器官移植 CMV 監測指引（血中 CMV DNA 定量）。"

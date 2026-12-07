@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "電腦放射攝影（computed radiography, CR）的影像板（imaging plate）需藉由影像處理機（imageprocessor）讀取影像，處理機內的清除區（erasing block）的設計目的為何？",
+   "q": "電腦放射攝影（computed radiography, CR）的影像板（imaging plate）需藉由影像處理機（image processor）讀取影像，處理機內的清除區（erasing block）的設計目的為何？",
    "o": [
     "將CR片匣內的影像板抽出用水清洗",
     "使用雷射光掃描影像板，迫使影像板內被捕捉住的電子能由激發態（excited state）回到正常的狀態（normal state）",
@@ -60,7 +60,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "對乳房攝影（mammography）而言，線擴散函數（line spread function）寬度最小的影像接收器（imagereceptor）為何？",
+   "q": "對乳房攝影（mammography）而言，線擴散函數（line spread function）寬度最小的影像接收器（image receptor）為何？",
    "o": [
     "screen-film",
     "CsI + a-Si + TFT",
@@ -283,7 +283,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最不適合做為數位透視攝影（digital fluoroscopy）X光機的高壓產生器（high-voltagegenerator）？",
+   "q": "下列何者最不適合做為數位透視攝影（digital fluoroscopy）X光機的高壓產生器（high-voltage generator）？",
    "o": [
     "單相全波整流（single-phase full-wave rectified）X光產生器",
     "三相（three-phase）6脈衝X光產生器",
@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "單光子發射電腦斷層進行衰減修正（attenuation correction）時，⁹⁹ᵐTc對於組織的衰減係數（attenuationcoefficient）為多少cm⁻¹？",
+   "q": "單光子發射電腦斷層進行衰減修正（attenuation correction）時，⁹⁹ᵐTc對於組織的衰減係數（attenuation coefficient）為多少cm⁻¹？",
    "o": [
     "0.693",
     "1.44",

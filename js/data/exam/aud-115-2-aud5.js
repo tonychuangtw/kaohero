@@ -424,7 +424,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列那些量表可用來篩檢聽覺處理障礙？①Self-Assessment of Communication（SAC） ②HearingHandicap Inventory for the Elderly（HHIE） ③Screening Instrument for Targeting EducationalRisk（S.I.F.T.E.R.） ④Scale of Auditory Behaviors（SAB）",
+   "q": "下列那些量表可用來篩檢聽覺處理障礙？①Self-Assessment of Communication（SAC） ②Hearing Handicap Inventory for the Elderly（HHIE） ③Screening Instrument for Targeting Educational Risk（S.I.F.T.E.R.） ④Scale of Auditory Behaviors（SAB）",
    "o": [
     "僅①③",
     "僅③④",

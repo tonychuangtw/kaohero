@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Macau, a small city west of Hong Kong, has turned itself into a casino headquarters in the East. Its economy nowdepends very much on tourists and visitors whose number is more than double that of the local ＿＿＿ .",
+   "q": "Macau, a small city west of Hong Kong, has turned itself into a casino headquarters in the East. Its economy now depends very much on tourists and visitors whose number is more than double that of the local ＿＿＿ .",
    "o": [
     "man",
     "shop",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "When the table filled with some ＿＿＿ refreshments was removed, the host announced that dinner would beserved.",
+   "q": "When the table filled with some ＿＿＿ refreshments was removed, the host announced that dinner would be served.",
    "o": [
     "strong",
     "heavy",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "It is important to note that the brochure represents only a small ＿＿＿ of a much larger bulk of rules andregulations that we have to observe.",
+   "q": "It is important to note that the brochure represents only a small ＿＿＿ of a much larger bulk of rules and regulations that we have to observe.",
    "o": [
     "article",
     "selection",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Looking back over his 50 years of living in the village, Peter does not ＿＿＿ that he did not move to a large cityearlier.",
+   "q": "Looking back over his 50 years of living in the village, Peter does not ＿＿＿ that he did not move to a large city earlier.",
    "o": [
     "regret",
     "remember",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Either the ＿＿＿ or the cashier’s desk of the hotel can help us figure out the exact amount of money and otherdetails we need to join a local tour.",
+   "q": "Either the ＿＿＿ or the cashier’s desk of the hotel can help us figure out the exact amount of money and other details we need to join a local tour.",
    "o": [
     "receiving",
     "reception",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "When traveling in a foreign country, we need to carry with us several important documents at all times. One ofthem is our passport together with the ＿＿＿ permit if that has been so required.",
+   "q": "When traveling in a foreign country, we need to carry with us several important documents at all times. One of them is our passport together with the ＿＿＿ permit if that has been so required.",
    "o": [
     "entering",
     "entry",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "The 79 year-old Kaohsiung woman has repeatedly ＿＿＿ NT$120,000 every year for some 10 years to the Homefor the Aged in her hometown in Pingtung.",
+   "q": "The 79 year-old Kaohsiung woman has repeatedly ＿＿＿ NT$120,000 every year for some 10 years to the Home for the Aged in her hometown in Pingtung.",
    "o": [
     "donated",
     "spent",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Though most airlines ask their passengers to check in at the airport counter two hours before the flight, someinternational flights ＿＿＿ their passengers to be at the airport three hours before departure.",
+   "q": "Though most airlines ask their passengers to check in at the airport counter two hours before the flight, some international flights ＿＿＿ their passengers to be at the airport three hours before departure.",
    "o": [
     "revise",
     "require",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Most cities that can date back to ancient ＿＿＿ tend to either create their own myth or fabricate an unspeakabletradition that combines facts and fiction.",
+   "q": "Most cities that can date back to ancient ＿＿＿ tend to either create their own myth or fabricate an unspeakable tradition that combines facts and fiction.",
    "o": [
     "knee",
     "history",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "No Chinese musical instrument is like the pi-pa that has been in use for almost two thousand years either in soloperformance or in ＿＿＿ . Critics describe the string instrument to have a unique timbre that can somewhat bematched by western lute.",
+   "q": "No Chinese musical instrument is like the pi-pa that has been in use for almost two thousand years either in solo performance or in ＿＿＿ . Critics describe the string instrument to have a unique timbre that can somewhat be matched by western lute.",
    "o": [
     "choir",
     "orchestra",
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "The Philippines is a country with more than 7000 islands and it has dozens of native languages. What is even moreamazing is the ＿＿＿ between the north and the south, particularly their people’s religious belief and politicalconviction.",
+   "q": "The Philippines is a country with more than 7000 islands and it has dozens of native languages. What is even more amazing is the ＿＿＿ between the north and the south, particularly their people’s religious belief and political conviction.",
    "o": [
     "contrast",
     "competition",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "The cellphone is very ＿＿＿ because it connects us with the world at large and even provides us with thenecessary information on crucial moments.",
+   "q": "The cellphone is very ＿＿＿ because it connects us with the world at large and even provides us with the necessary information on crucial moments.",
    "o": [
     "expensive",
     "rare",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "When a train arrives, the first thing you need to do is to check if its ＿＿＿ matches with where you want to gobefore you step in.",
+   "q": "When a train arrives, the first thing you need to do is to check if its ＿＿＿ matches with where you want to go before you step in.",
    "o": [
     "design",
     "destination",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Some cities do not have passenger loading zones. It is advisable to follow the instruction of the tourist guide to getoff or get on the tour bus to ＿＿＿ safety and comfort.",
+   "q": "Some cities do not have passenger loading zones. It is advisable to follow the instruction of the tourist guide to get off or get on the tour bus to ＿＿＿ safety and comfort.",
    "o": [
     "prevent",
     "guarantee",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "In some airports, there is the final call announcement, but in others, they only have ＿＿＿ signals on the signboard. Passengers are responsible for their own arriving at the boarding gate in time.",
+   "q": "In some airports, there is the final call announcement, but in others, they only have ＿＿＿ signals on the sign board. Passengers are responsible for their own arriving at the boarding gate in time.",
    "o": [
     "image",
     "blinking",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "all the recent criticism of free trade and free markets, it’s important to remember that in the last 25 yearsmore people worldwide moved from poverty to the middle class than at any other time in history.",
+   "q": "all the recent criticism of free trade and free markets, it’s important to remember that in the last 25 years more people worldwide moved from poverty to the middle class than at any other time in history.",
    "o": [
     "In spite of",
     "For the sake of",
@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Mingling with tourists from different backgrounds helps tour guides ＿＿＿ and learn new things in answeringcurious visitors’ various questions.",
+   "q": "Mingling with tourists from different backgrounds helps tour guides ＿＿＿ and learn new things in answering curious visitors’ various questions.",
    "o": [
     "blow their own horn",
     "take their breath away",
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Pingxi District in New Taipei City of Taiwan holds an annual Lantern Festival in which releasing sky lanterns hasbecome a tradition. ＿＿＿ that sky lanterns were the invention of an ancient Chinese politician and militaryleader “Kong Ming.”",
+   "q": "Pingxi District in New Taipei City of Taiwan holds an annual Lantern Festival in which releasing sky lanterns has become a tradition. ＿＿＿ that sky lanterns were the invention of an ancient Chinese politician and military leader “Kong Ming.”",
    "o": [
     "As a consequence",
     "Legend has it",
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "I have ＿＿＿ on my research project and couldn’t make any progress forward, so I need to rethink my design andget some help.",
+   "q": "I have ＿＿＿ on my research project and couldn’t make any progress forward, so I need to rethink my design and get some help.",
    "o": [
     "come to a standstill",
     "come out ahead",
@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "If we remember our social ＿＿＿ , particularly in a big crowd, we shall win people’s admiration though we maynot feel it.",
+   "q": "If we remember our social ＿＿＿ , particularly in a big crowd, we shall win people’s admiration though we may not feel it.",
    "o": [
     "ages",
     "manners",
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A: I’m going on a five-day trip to Thailand next week.B: That’s great! Wish ＿＿＿ a wonderful trip.",
+   "q": "A: I’m going on a five-day trip to Thailand next week. B: That’s great! Wish ＿＿＿ a wonderful trip.",
    "o": [
     "you",
     "you have",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan is the home of hot springs. Located along Wenshui River, the Taian Hot Springs were developed during theJapanese ＿＿＿ .",
+   "q": "Taiwan is the home of hot springs. Located along Wenshui River, the Taian Hot Springs were developed during the Japanese ＿＿＿ .",
    "o": [
     "oration",
     "operation",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan government said yesterday it will not give up restrictions it imposes on imported beef, after a warning byU.S. lawmakers that the issue could ＿＿＿ free trade talks.",
+   "q": "Taiwan government said yesterday it will not give up restrictions it imposes on imported beef, after a warning by U.S. lawmakers that the issue could ＿＿＿ free trade talks.",
    "o": [
     "facilitate",
     "advance",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "According to a new study, the continuing ＿＿＿ of immigrants to American shores is encouraging businessactivity and producing more jobs with the supply of abundant labors.",
+   "q": "According to a new study, the continuing ＿＿＿ of immigrants to American shores is encouraging business activity and producing more jobs with the supply of abundant labors.",
    "o": [
     "threat",
     "arrival",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "The financial ＿＿＿ that started in the U.S. and swept the globe was further proof that—for better and forworse—we can’t escape one another.",
+   "q": "The financial ＿＿＿ that started in the U.S. and swept the globe was further proof that—for better and for worse—we can’t escape one another.",
    "o": [
     "data",
     "tadpole",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "In order to make traveling easier, especially for those who rely on public transportation, the Tourism Bureauworked with local governments to ＿＿＿ the Taiwan Tourist Shuttle Service in 2010.",
+   "q": "In order to make traveling easier, especially for those who rely on public transportation, the Tourism Bureau worked with local governments to ＿＿＿ the Taiwan Tourist Shuttle Service in 2010.",
    "o": [
     "terminate",
     "initiate",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Master Sheng Yen ＿＿＿ his entire life to spreading the Dharma, using simple and practical language to helpbring people from all walks of life closer to Buddhism.",
+   "q": "Master Sheng Yen ＿＿＿ his entire life to spreading the Dharma, using simple and practical language to help bring people from all walks of life closer to Buddhism.",
    "o": [
     "saved",
     "donated",
@@ -805,7 +805,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Wushantou Reservoir began its ＿＿＿ in 1920 and was completed in 1930. It became the Wushantou SceneryPark in 1969.",
+   "q": "Wushantou Reservoir began its ＿＿＿ in 1920 and was completed in 1930. It became the Wushantou Scenery Park in 1969.",
    "o": [
     "construction",
     "congestion",
@@ -819,7 +819,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "I’ll pay a visit to the Wolfsonian, an ＿＿＿ museum in Miami. I love its collection of decorative artifacts andpropaganda materials from 1885 to 1945.",
+   "q": "I’ll pay a visit to the Wolfsonian, an ＿＿＿ museum in Miami. I love its collection of decorative artifacts and propaganda materials from 1885 to 1945.",
    "o": [
     "edible",
     "outrageous",
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "The support for suspending death penalty has gained ＿＿＿ , and it is very likely that someday the congress of thecountry will pass its suspension.",
+   "q": "The support for suspending death penalty has gained ＿＿＿ , and it is very likely that someday the congress of the country will pass its suspension.",
    "o": [
     "monument",
     "motivation",
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Thailand is a pleasure for the senses. Tourists come from around the world to visit the nation’s gold-adornedtemples and sample its delicious ＿＿＿ .",
+   "q": "Thailand is a pleasure for the senses. Tourists come from around the world to visit the nation’s gold-adorned temples and sample its delicious ＿＿＿ .",
    "o": [
     "sky diving",
     "cuisine",
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "If you’ve ever seen a jazz band ＿＿＿ or tried your hand at playing a saxophone, there is a good chance that theinstrument you’ve seen in action or handled yourself came straight from the township of Houli, Taiwan.",
+   "q": "If you’ve ever seen a jazz band ＿＿＿ or tried your hand at playing a saxophone, there is a good chance that the instrument you’ve seen in action or handled yourself came straight from the township of Houli, Taiwan.",
    "o": [
     "perform",
     "vanish",
@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Music was one of the first industries that have been disrupted by the Internet because ＿＿＿ files are so easy toshare, but it is found that when paying for songs is made easier than stealing them, people will pay.",
+   "q": "Music was one of the first industries that have been disrupted by the Internet because ＿＿＿ files are so easy to share, but it is found that when paying for songs is made easier than stealing them, people will pay.",
    "o": [
     "audio",
     "visual",
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Out of ignorance and selfishness, many people ＿＿＿ against others based on their races, sexual orientation, age,or other reasons.",
+   "q": "Out of ignorance and selfishness, many people ＿＿＿ against others based on their races, sexual orientation, age, or other reasons.",
    "o": [
     "falter",
     "discriminate",
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Dogs are said to be our most ＿＿＿ friends because they enrich our life with their loyal company and nevercomplain.",
+   "q": "Dogs are said to be our most ＿＿＿ friends because they enrich our life with their loyal company and never complain.",
    "o": [
     "faithful",
     "stink",
@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Be ＿＿＿ to the people who make us happy because they are the charming gardeners who make our soulsblossom.",
+   "q": "Be ＿＿＿ to the people who make us happy because they are the charming gardeners who make our souls blossom.",
    "o": [
     "grateful",
     "resentful",
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Only love is powerful enough to overcome ＿＿＿ , an often underestimated emotion that deprives us of ourhappiness.",
+   "q": "Only love is powerful enough to overcome ＿＿＿ , an often underestimated emotion that deprives us of our happiness.",
    "o": [
     "passion",
     "admiration",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "When visiting Alishan, one of the most popular tourist destinations in Taiwan, it’s worth spending a few days tolearn about the indigenous people living in mountain villages and ＿＿＿ the marvelous scenery.",
+   "q": "When visiting Alishan, one of the most popular tourist destinations in Taiwan, it’s worth spending a few days to learn about the indigenous people living in mountain villages and ＿＿＿ the marvelous scenery.",
    "o": [
     "prick on",
     "take in",
@@ -1057,7 +1057,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Having secured political and economic stability and overcome severe flooding, Thailand’s ability to bounce back isto investors.",
+   "q": "Having secured political and economic stability and overcome severe flooding, Thailand’s ability to bounce back is to investors.",
    "o": [
     "annoying",
     "enduring",
@@ -1071,7 +1071,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "that much of the world is still mired in an economic slowdown, but some of the brightest examples ofsignificant and lasting opportunity are right under our nose.",
+   "q": "that much of the world is still mired in an economic slowdown, but some of the brightest examples of significant and lasting opportunity are right under our nose.",
    "o": [
     "All around the world",
     "There is no denying",

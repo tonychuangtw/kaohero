@@ -205,8 +205,8 @@ window.APP_EXAM_PAPERS['den-104-1-dent2'] = {
    "q": "下列有關第3型多發性內分泌腫瘤（multiple endocrine neoplasia，MEN）的敘述，何者正確？",
    "o": [
     "可以見到多個良性腫瘤發生於腦下垂體，副甲狀腺，腎上腺皮質或及胰島組織（pancreatic islets）",
-    "是指僅出現腎上腺的嗜鉻細胞瘤（pheochromocytoma）及甲狀腺髓質癌（medullarythyroid carcinoma）兩種腫瘤",
-    "當病患有第2A型的多發性內分泌腫瘤，再加上出現口腔黏膜的神經瘤（mucosalneuroma）時，即可稱之為第3型MEN",
+    "是指僅出現腎上腺的嗜鉻細胞瘤（pheochromocytoma）及甲狀腺髓質癌（medullary thyroid carcinoma）兩種腫瘤",
+    "當病患有第2A型的多發性內分泌腫瘤，再加上出現口腔黏膜的神經瘤（mucosal neuroma）時，即可稱之為第3型MEN",
     "即是所謂Sipple syndrome"
    ],
    "a": 2,
@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "牙科用光聚合複合樹脂（light-activated composite resin）之分層充填時，一層（oneincrement）與一層之間的連接主要是靠下列何者？",
+   "q": "牙科用光聚合複合樹脂（light-activated composite resin）之分層充填時，一層（one increment）與一層之間的連接主要是靠下列何者？",
    "o": [
     "表面粗糙度（surface roughness）",
     "樹脂黏著劑（resin bonding agent）",

@@ -661,7 +661,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "一位工作人員的皮膚有10 cm²不小心被潑濺到37000 Bq的³²P液體，若已知計算皮膚污染³²P的dose conversionfactor（DCF）為，則該員遭受污染皮膚的劑量率為多少mGy/h？",
+   "q": "一位工作人員的皮膚有10 cm²不小心被潑濺到37000 Bq的³²P液體，若已知計算皮膚污染³²P的dose conversion factor（DCF）為，則該員遭受污染皮膚的劑量率為多少mGy/h？",
    "o": [
     "64",
     "6.4",
@@ -927,7 +927,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "全身接受急性低LET輻射劑量後，若被完全去除（complete ablation）骨髓仍有生理效應（physiologicaleffects）時，則骨髓可能有瞬時自然再生（spontaneous regrowth），則此病人是接受多少戈雷（Gy）的劑量照射？",
+   "q": "全身接受急性低LET輻射劑量後，若被完全去除（complete ablation）骨髓仍有生理效應（physiological effects）時，則骨髓可能有瞬時自然再生（spontaneous regrowth），則此病人是接受多少戈雷（Gy）的劑量照射？",
    "o": [
     "＜0.9",
     "1～2",

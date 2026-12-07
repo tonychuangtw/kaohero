@@ -591,7 +591,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet4'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "檢測乳汁或血清中的下列何項物質，可區別乳牛的濾泡囊腫（follicular cysts）或黃體囊腫（luteinisedcysts）？",
+   "q": "檢測乳汁或血清中的下列何項物質，可區別乳牛的濾泡囊腫（follicular cysts）或黃體囊腫（luteinised cysts）？",
    "o": [
     "助孕酮（progesterone）",
     "前列腺素（PGF2α）",
@@ -926,7 +926,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "癌症對動物身體的影響中，常見且重要的是造成明顯營養失調（profound malnutrition）和體重減輕（bodymass wasting）。若癌症病畜有適當的營養攝取，仍然出現體重減輕和新陳代謝改變，則稱之為下列何項？",
+   "q": "癌症對動物身體的影響中，常見且重要的是造成明顯營養失調（profound malnutrition）和體重減輕（body mass wasting）。若癌症病畜有適當的營養攝取，仍然出現體重減輕和新陳代謝改變，則稱之為下列何項？",
    "o": [
     "cancer anorexia",
     "cancer cachexia",

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "若右側第一大臼齒呈遠心咬合（distocclusion）、左側第一大臼齒呈正常咬合（normalocclusion），則此咬合情形屬於下列那一類？",
+   "q": "若右側第一大臼齒呈遠心咬合（distocclusion）、左側第一大臼齒呈正常咬合（normal occlusion），則此咬合情形屬於下列那一類？",
    "o": [
     "二級異常咬合第一分類（Class II division 1）",
     "二級異常咬合第二分類（Class II division 2）",
@@ -917,7 +917,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "氟素（fluoride）經口服攝取後，大約經過多少時間能達到血清中氟的最高值（maximum fluoridelevel in blood plasma）？",
+   "q": "氟素（fluoride）經口服攝取後，大約經過多少時間能達到血清中氟的最高值（maximum fluoride level in blood plasma）？",
    "o": [
     "10小時",
     "60分以內",

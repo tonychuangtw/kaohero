@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "使用超音波探查皮下50 mm深處之解剖構造時，其脈衝重複頻率（pulse repetition frequency,PRF）不可設定高於多少 kHz，以避免回音錯置？",
+   "q": "使用超音波探查皮下50 mm深處之解剖構造時，其脈衝重複頻率（pulse repetition frequency, PRF）不可設定高於多少 kHz，以避免回音錯置？",
    "o": [
     "1.54",
     "3.08",
@@ -899,7 +899,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "全身急性輻射曝露導致的早期致死效應中，請依發生閾值劑量由低至高排列：①hematopoieticsyndrome ②cerebrovascular syndrome ③gastrointestinal syndrome",
+   "q": "全身急性輻射曝露導致的早期致死效應中，請依發生閾值劑量由低至高排列：①hematopoietic syndrome ②cerebrovascular syndrome ③gastrointestinal syndrome",
    "o": [
     "①②③",
     "③②①",

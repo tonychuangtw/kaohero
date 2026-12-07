@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Visitors love ＿＿＿ the museum is so close to the shopping center and that several restaurants and cafes arewithin walking distance.",
+   "q": "Visitors love ＿＿＿ the museum is so close to the shopping center and that several restaurants and cafes are within walking distance.",
    "o": [
     "as long as",
     "truth be told",

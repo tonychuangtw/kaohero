@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "偵測呼吸器使用時，吸氣時尖峰氣道壓（peak inspiratory pressure）和高原壓（plateaupressure）的壓力差稱為：",
+   "q": "偵測呼吸器使用時，吸氣時尖峰氣道壓（peak inspiratory pressure）和高原壓（plateau pressure）的壓力差稱為：",
    "o": [
     "經氣道（transairway）壓",
     "經肺（transpulmonary）壓",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型通氣時，如吸氣流速設定從40 調高為60 L/min，而其他的設定不變，會有下列那些現象產生？①plateau pressure變大 ②peak inspiratory pressure變大 ③transairway pressure變大④transpulmonary pressure變大 ⑤transrespiratory pressure變大 ⑥transthoracicpressure變大",
+   "q": "病人使用容積控制型通氣時，如吸氣流速設定從40 調高為60 L/min，而其他的設定不變，會有下列那些現象產生？①plateau pressure變大 ②peak inspiratory pressure變大 ③transairway pressure變大④transpulmonary pressure變大 ⑤transrespiratory pressure變大 ⑥transthoracic pressure變大",
    "o": [
     "僅③⑤⑥",
     "僅②③⑤",
@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是最不可能造成急性高二氧化碳血症呼吸衰竭（acute hypercapnic respiratoryfailure）的病因？",
+   "q": "下列何者是最不可能造成急性高二氧化碳血症呼吸衰竭（acute hypercapnic respiratory failure）的病因？",
    "o": [
     "神經肌肉病變",
     "導致呼吸功增加的病變",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "type": "single",
    "q": "當病人由壓力控制型通氣模式，調整為反比例壓力控制型通氣（PC-IRV）模式時，PaO₂ 有明顯改善但周邊組織氧合降低，最可能的原因為何？",
    "o": [
-    "PC-IRV 造成內因性吐氣末陽壓（intrinsic PEEP），壓迫微血管，形成無效腔（deadspace）",
+    "PC-IRV 造成內因性吐氣末陽壓（intrinsic PEEP），壓迫微血管，形成無效腔（dead space）",
     "PC-IRV 造成內因性吐氣末陽壓及肺泡回復（alveolar recruitment）",
     "PC-IRV 造成平均氣道壓（mean airway pressure）增加，減少心輸出量",
     "PC-IRV 造成 PaCO₂ 過高，周邊血管舒張"
@@ -983,7 +983,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列有關慢性阻塞性肺疾病人使用非侵襲性陽壓呼吸器時，發生呼吸器相關性肺炎（ventilator-associated pneumonia, VAP）或院內肺炎（hospital-acquired pneumonia,HAP）的敘述，何者正確？",
+   "q": "下列有關慢性阻塞性肺疾病人使用非侵襲性陽壓呼吸器時，發生呼吸器相關性肺炎（ventilator-associated pneumonia, VAP）或院內肺炎（hospital-acquired pneumonia, HAP）的敘述，何者正確？",
    "o": [
     "可增加 HAP 的發生",
     "會增加 VAP 的發生",

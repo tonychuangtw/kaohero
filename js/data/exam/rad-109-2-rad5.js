@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "高劑量率組織插種近接治療（high dose-rate interstitial brachytherapy）合併腔內近接治療（intracavitarybrachytherapy）為目前治療下列何種惡性腫瘤之近接治療選項之一？",
+   "q": "高劑量率組織插種近接治療（high dose-rate interstitial brachytherapy）合併腔內近接治療（intracavitary brachytherapy）為目前治療下列何種惡性腫瘤之近接治療選項之一？",
    "o": [
     "攝護腺癌之根治性放射治療",
     "乳癌之術後放射治療",

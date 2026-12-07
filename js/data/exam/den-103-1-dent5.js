@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "關於即裝全口義齒（immediate complete denture）的敘述，下列何者正確？ ①容易刺激拔牙傷口，造成感染 ②較容易維持病患外觀並保留原有的咬合高度及顎間關係 ③可以進行義齒試戴（try-in）的動作，讓病患充分了解將來的外觀 ④在拔牙當天，義齒置入後，不可用任何材料襯底，以免影響傷口癒合 ⑤即裝全口義齒在製作上比傳統即裝義齒（conventional immediatedenture）需要更多看診的步驟及時間",
+   "q": "關於即裝全口義齒（immediate complete denture）的敘述，下列何者正確？ ①容易刺激拔牙傷口，造成感染 ②較容易維持病患外觀並保留原有的咬合高度及顎間關係 ③可以進行義齒試戴（try-in）的動作，讓病患充分了解將來的外觀 ④在拔牙當天，義齒置入後，不可用任何材料襯底，以免影響傷口癒合 ⑤即裝全口義齒在製作上比傳統即裝義齒（conventional immediate denture）需要更多看診的步驟及時間",
    "o": [
     "②④⑤",
     "①③⑤",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何種方式的設計可最有效減輕作用到遠伸性可撤式局部義齒（distal extension removablepartial denture）支柱牙（abutment teeth）的力量？",
+   "q": "下列何種方式的設計可最有效減輕作用到遠伸性可撤式局部義齒（distal extension removable partial denture）支柱牙（abutment teeth）的力量？",
    "o": [
     "使用精密附連體（precision attachment）",
     "使用間接固位體（indirect retainer）",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列有關遠心游離端可撤式局部義齒之印模技術，何者不是生理性印模（physiologicimpression）的觀念？",
+   "q": "下列有關遠心游離端可撤式局部義齒之印模技術，何者不是生理性印模（physiologic impression）的觀念？",
    "o": [
     "McLean-Hindels method",
     "functional reline method",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "為製造良好的前牙根柱，根管內成形時需符合六大要件，下列那一項可減少楔入作用（wedgingeffect）？",
+   "q": "為製造良好的前牙根柱，根管內成形時需符合六大要件，下列那一項可減少楔入作用（wedging effect）？",
    "o": [
     "足夠的根柱長度",
     "良好的根尖封閉（apical seal）",
@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "一個有中間支柱牙（pier abutment）的五單位固定牙橋，若使用非剛性連接體（nonrigidconnector）時，其位置應置於中間支柱牙的何處？",
+   "q": "一個有中間支柱牙（pier abutment）的五單位固定牙橋，若使用非剛性連接體（nonrigid connector）時，其位置應置於中間支柱牙的何處？",
    "o": [
     "近心側",
     "遠心側",
@@ -988,7 +988,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "以下關於咬合調整的敘述，何者正確？ ①應去除中心咬合關係時的過早接觸（prematurecontact） ②應建立水平面上中心咬合時的自由度（freedom in centric） ③減少中心咬合關係時，牙齒所受到的側向壓力 ④離中心咬合調整（eccentric occlusal adjustment）應考慮各方向的滑動不會受限 ⑤離中心咬合調整可採取BULL的法則來進行修磨",
+   "q": "以下關於咬合調整的敘述，何者正確？ ①應去除中心咬合關係時的過早接觸（premature contact） ②應建立水平面上中心咬合時的自由度（freedom in centric） ③減少中心咬合關係時，牙齒所受到的側向壓力 ④離中心咬合調整（eccentric occlusal adjustment）應考慮各方向的滑動不會受限 ⑤離中心咬合調整可採取BULL的法則來進行修磨",
    "o": [
     "僅②③④",
     "僅②④⑤",
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "以下關於前置位咬合裝置（anterior positioning appliance）治療可復位關節盤前移（anteriordisc displacement with reduction）的敘述，何者有誤？",
+   "q": "以下關於前置位咬合裝置（anterior positioning appliance）治療可復位關節盤前移（anterior disc displacement with reduction）的敘述，何者有誤？",
    "o": [
     "使用前置位咬合裝置，主要是希望重新建立正常的關節髁頭與關節盤的相關位置",
     "一般來說，應選取下顎前移後開口，關節即可不再發出響聲（joint clicking sound）的最小前移位置",

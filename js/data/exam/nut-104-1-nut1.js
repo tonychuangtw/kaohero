@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可同時抑制異檸檬酸去氫酶（isocitrate dehydrogenase）和 α-酮戊二酸去氫酶（α-ketoglutaratedehydrogenase）二者活性？",
+   "q": "下列何者可同時抑制異檸檬酸去氫酶（isocitrate dehydrogenase）和 α-酮戊二酸去氫酶（α-ketoglutarate dehydrogenase）二者活性？",
    "o": [
     "acetyl-CoA",
     "Zn²⁺",

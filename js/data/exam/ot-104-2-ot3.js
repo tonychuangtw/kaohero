@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列脊髓完全損傷個案受傷最低那一層級以上，易發生自主反射異常（autonomicdysreflexia）？",
+   "q": "下列脊髓完全損傷個案受傷最低那一層級以上，易發生自主反射異常（autonomic dysreflexia）？",
    "o": [
     "C7",
     "T6",
@@ -697,7 +697,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
    "q": "對於人工髖關節置換手術後，患者動作上之限制，下列敘述何者錯誤？",
    "o": [
     "對於後外側手術介入法（posterolateral approach）之髖部屈曲（flexion）不可超過90度",
-    "對於前外側手術介入法（anterolateral approach）之髖部，避免做外轉（externalrotation）之動作",
+    "對於前外側手術介入法（anterolateral approach）之髖部，避免做外轉（external rotation）之動作",
     "開刀側的腳不可做內收（adduction）跨過身體中線的動作",
     "患肢腳訓練承重順序依序為：不承重→部分（partial）承重→觸地（touchdown）承重→完全承重"
    ],
@@ -713,7 +713,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
     "此患者可能得了Dupuytren's disease",
     "其造成屈曲卡住的原因為屈指肌腱與A4 pulley間尺寸不相容所致",
     "此疾病僅有開刀一途方能解決現有症狀",
-    "可藉由splinting將MP joint固定在自然姿勢，並促使手指做tendon gliding來避免triggeringeffect"
+    "可藉由splinting將MP joint固定在自然姿勢，並促使手指做tendon gliding來避免triggering effect"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：此為扳機指（trigger finger），可用副木將 MCP 固定於自然姿勢，配合肌腱滑動運動減少卡住現象。\n❌ (A) Dupuytren's disease 為掌腱膜纖維化造成的屈曲攣縮，無疼痛性卡住與彈響。\n❌ (B) 扳機指是因 A1 pulley 與屈指肌腱尺寸不相容，而非 A4 pulley。\n❌ (C) 初期可先保守治療（副木、肌腱滑動、類固醇注射），並非僅能手術。\n📚 出處：扳機指（trigger finger）之病理與保守治療；手部職能治療章節"
@@ -764,7 +764,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "提供狄克凡氏腱鞘炎（De Quervain’s tenosynovitis）個案長型拇指副木時（forearm-basedthumb spica），拇指MP與IP關節之固定方式為何？",
+   "q": "提供狄克凡氏腱鞘炎（De Quervain’s tenosynovitis）個案長型拇指副木時（forearm-based thumb spica），拇指MP與IP關節之固定方式為何？",
    "o": [
     "二者都固定於屈曲30度",
     "二者都固定於伸直0度",
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
    "q": "根據職能治療任務導向治療方式（OT task-oriented approach），下列何者錯誤？",
    "o": [
     "某中樞神經（CNS）受傷一年後之病患，經職能治療而有進步，不能全歸因於自發復原（spontaneous recovery）",
-    "改變病人職能表現（occupational performance）所需之關鍵控制參數（critical controlparameter）可能不止一種",
+    "改變病人職能表現（occupational performance）所需之關鍵控制參數（critical control parameter）可能不止一種",
     "「表現要素（performance component）」之評估，一定不能脫離職能表現下執行",
     "A-One evaluation為在執行日常生活活動情境下，評估病人之認知及知覺系統之評估工具"
    ],

@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "While we were waiting for the train, we ＿＿＿ to help two tourists who seemed to lose their direction in thestation.",
+   "q": "While we were waiting for the train, we ＿＿＿ to help two tourists who seemed to lose their direction in the station.",
    "o": [
     "offered",
     "cautioned",

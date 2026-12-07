@@ -743,7 +743,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列標準何者為美國國家標準局/美國牙科學會（American National Standards Institute/American DentalAssociation, ANSI/ADA）特別針對牙科材料生物性所制定的安全規範？",
+   "q": "下列標準何者為美國國家標準局/美國牙科學會（American National Standards Institute/American Dental Association, ANSI/ADA）特別針對牙科材料生物性所制定的安全規範？",
    "o": [
     "ANSI/ADA specification No. 14",
     "ANSI/ADA specification No. 41",

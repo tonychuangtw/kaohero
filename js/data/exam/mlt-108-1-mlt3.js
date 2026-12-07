@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "根據ADA（American Diabetes Association）之建議，使用2-hour OGTT（Oral Glucose ToleranceTest），則下列那一個血糖數值可能被診斷為Impaired glucose tolerance？",
+   "q": "根據ADA（American Diabetes Association）之建議，使用2-hour OGTT（Oral Glucose Tolerance Test），則下列那一個血糖數值可能被診斷為Impaired glucose tolerance？",
    "o": [
     "127 mg/dL",
     "138 mg/dL",

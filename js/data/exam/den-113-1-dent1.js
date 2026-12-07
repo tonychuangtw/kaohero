@@ -701,7 +701,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent1'] = {
     "主要分布在牙髓細胞豐富區（cell-rich zone）",
     "可用硝酸銅（copper nitrate）染色，並於光學顯微鏡下觀察到",
     "可於牙根部觀察到",
-    "以免疫細胞化學法（immunocytochemical method）染色，可見神經生長因子受器（nerve growth factorreceptor）於此組織內"
+    "以免疫細胞化學法（immunocytochemical method）染色，可見神經生長因子受器（nerve growth factor receptor）於此組織內"
    ],
    "a": 3,
    "exp": "✅ (D) 以免疫細胞化學染色可在拉士克神經叢中偵測到神經生長因子受器，這也是研究牙髓神經在發炎與修復過程中如何再生的重要標記。\n❌ (A) 它位於造牙本質細胞層下方的「無細胞區」（Weil 層）之中，不是細胞豐富區。\n❌ (B) 傳統上用來顯示這叢神經的是硝酸「銀」浸染法，不是硝酸銅。\n❌ (C) 它主要分布在牙冠部的牙髓，牙根部並不明顯。\n📚 出處：Nanci, Ten Cate's Oral Histology, 9th ed., Ch.8（Plexus of Raschkow）。"

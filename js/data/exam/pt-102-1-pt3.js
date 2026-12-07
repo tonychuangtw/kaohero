@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何種臨床或生理指標可以協助區辨肌力不足的成因是否因病患主動徵召不完全（incompleteactivation）所造成？",
+   "q": "下列何種臨床或生理指標可以協助區辨肌力不足的成因是否因病患主動徵召不完全（incomplete activation）所造成？",
    "o": [
     "作用週期（duty cycle）",
     "共模抑制比（common-mode rejection ratio）",
@@ -991,7 +991,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "依照國際健康功能與身心障礙分類系統（International Classification of Functioning, Disabilityand Health, ICF）的分類，則下列敘述何者錯誤？",
+   "q": "依照國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability and Health, ICF）的分類，則下列敘述何者錯誤？",
    "o": [
     "輔具使用是歸類於活動與參與的因素",
     "近視是歸類於身體功能的因素",

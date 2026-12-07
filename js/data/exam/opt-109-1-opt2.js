@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['opt-109-1-opt2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "遠視成年人，測量其所戴眼鏡之鏡片光學中心點相距 68 mm，而實際測量其雙眼瞳距（interpupillarydistance, IPD）為 62 mm，戴上此副遠視眼鏡時產生的稜鏡效應為何？（假設鏡片光學中心與瞳孔在同一水平線上）",
+   "q": "遠視成年人，測量其所戴眼鏡之鏡片光學中心點相距 68 mm，而實際測量其雙眼瞳距（interpupillary distance, IPD）為 62 mm，戴上此副遠視眼鏡時產生的稜鏡效應為何？（假設鏡片光學中心與瞳孔在同一水平線上）",
    "o": [
     "基底朝內",
     "基底朝外",
@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['opt-109-1-opt2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "在簡化模型眼狀態下，眼睛眼軸長是 20.22 mm，眼睛屈光狀態約為何？假設為軸性非正視眼（axialametropia），正常眼軸長是 22.22 mm。",
+   "q": "在簡化模型眼狀態下，眼睛眼軸長是 20.22 mm，眼睛屈光狀態約為何？假設為軸性非正視眼（axial ametropia），正常眼軸長是 22.22 mm。",
    "o": [
     "遠視+1.41 D",
     "遠視+2.82 D",
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['opt-109-1-opt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "在簡化模型眼狀態下，用焦距（focal length）為 10 cm 的薄凸透鏡可使其為正視眼，頂點距離（vertexdistance）為 10 mm，設為屈光性非正視眼（refractive ametropia），則模型眼屈光力約是多少？",
+   "q": "在簡化模型眼狀態下，用焦距（focal length）為 10 cm 的薄凸透鏡可使其為正視眼，頂點距離（vertex distance）為 10 mm，設為屈光性非正視眼（refractive ametropia），則模型眼屈光力約是多少？",
    "o": [
     "+48.89 D",
     "+50.11 D",

@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['nut-102-2-nut6'] = {
    "o": [
     "化學物質在通過試驗動物之毒性試驗評估後，仍須經過其他安全性評估以決定人類可接受該物質之劑量",
     "若化學物質為不可逆毒性時，仍可經由毒性試驗獲得無效應劑量（No Observable Effect Level; NOEL）",
-    "由動物毒性試驗獲得之 NOEL 值須乘以一個安全係數，以作為人類之每日攝取安全容許量（AcceptableDaily Intake; ADI）",
+    "由動物毒性試驗獲得之 NOEL 值須乘以一個安全係數，以作為人類之每日攝取安全容許量（Acceptable Daily Intake; ADI）",
     "安全性評估係判定化學物質在某一濃度範圍或某一狀態下是否具有安全性"
    ],
    "a": 1,

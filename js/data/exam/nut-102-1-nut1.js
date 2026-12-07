@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "真核細胞的 RNA 於製造後，會再經一連串的再製及修飾過程稱為 RNA processing，下列何者不屬於 RNAprocessing？",
+   "q": "真核細胞的 RNA 於製造後，會再經一連串的再製及修飾過程稱為 RNA processing，下列何者不屬於 RNA processing？",
    "o": [
     "RNA splicing",
     "5’ capping",

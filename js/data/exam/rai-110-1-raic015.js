@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic015'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "直流永磁式電動機的滿載轉速為 1000 rpm，無載時轉速為 1100 rpm，此電動機的轉速調整率（speedregulation）約為何？",
+   "q": "直流永磁式電動機的滿載轉速為 1000 rpm，無載時轉速為 1100 rpm，此電動機的轉速調整率（speed regulation）約為何？",
    "o": [
     "20 %",
     "10 %",

@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "在優選理論（optimality theory）中兒童語音輸出主要根據 2 種制約原則：標記性制約（markednessconstraint）和忠實性制約（faithfulness constraint），下列那個語音最容易受到標記性制約的影響？",
+   "q": "在優選理論（optimality theory）中兒童語音輸出主要根據 2 種制約原則：標記性制約（markedness constraint）和忠實性制約（faithfulness constraint），下列那個語音最容易受到標記性制約的影響？",
    "o": [
     "/s/",
     "/n/",
@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "以徵狀學（symptomatology）分類，下列那一族群的患者最適合使用核心詞彙治療法（core vocabularyapproach）？",
+   "q": "以徵狀學（symptomatology）分類，下列那一族群的患者最適合使用核心詞彙治療法（core vocabulary approach）？",
    "o": [
     "非一致性音韻障礙（inconsistent phonological disorder）",
     "一致性非典型音韻障礙（consistent atypical phonological disorder）",

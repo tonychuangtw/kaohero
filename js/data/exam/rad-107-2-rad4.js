@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "在雙重對比下消化道攝影（double contrast LGI series）時，下列那個體位可以得到結腸肝曲（hepaticflexure）最好的雙重對比效果？",
+   "q": "在雙重對比下消化道攝影（double contrast LGI series）時，下列那個體位可以得到結腸肝曲（hepatic flexure）最好的雙重對比效果？",
    "o": [
     "right lateral decubitus",
     "left lateral decubitus",
@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "在 MRI 的快速自旋回音（fast spin echo）脈衝序列中，如果 echo train 的長度為4，那麼在每個repetitiontime（TR）中，須在k-space填入幾條k-space line？",
+   "q": "在 MRI 的快速自旋回音（fast spin echo）脈衝序列中，如果 echo train 的長度為4，那麼在每個repetition time（TR）中，須在k-space填入幾條k-space line？",
    "o": [
     "1條",
     "2條",
@@ -770,7 +770,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "以梯度回音–回音平面（gradient echo–echo planar imaging）來進行腦部灌注磁振造影（perfusionMRI），主要是利用下列何種效應？",
+   "q": "以梯度回音–回音平面（gradient echo–echo planar imaging）來進行腦部灌注磁振造影（perfusion MRI），主要是利用下列何種效應？",
    "o": [
     "T1加權",
     "T2加權",

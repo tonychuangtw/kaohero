@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "The ranking for ROC police officers adopts a ＿＿＿ structure for the sake of effective supervision of all policeoperations and services.",
+   "q": "The ranking for ROC police officers adopts a ＿＿＿ structure for the sake of effective supervision of all police operations and services.",
    "o": [
     "flat",
     "linear",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Since the police ＿＿＿ the motorists not yielding to pedestrians at intersections, the cases of vehicle-pedestriancollision have reduced.",
+   "q": "Since the police ＿＿＿ the motorists not yielding to pedestrians at intersections, the cases of vehicle-pedestrian collision have reduced.",
    "o": [
     "did justice to",
     "shelled out for",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The traffic police officer got on his motorcycle immediately while spotting a(n) ＿＿＿ driver who not only spedbut also drove in a zig-zag manner.",
+   "q": "The traffic police officer got on his motorcycle immediately while spotting a(n) ＿＿＿ driver who not only sped but also drove in a zig-zag manner.",
    "o": [
     "reckless",
     "vagrant",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "During the upcoming drill, motorists who do not ＿＿＿ police instructions are subject to a fine ranging fromNT$30,000 to NT$150,000 under Article 25 of the Civil Defense Act.",
+   "q": "During the upcoming drill, motorists who do not ＿＿＿ police instructions are subject to a fine ranging from NT$30,000 to NT$150,000 under Article 25 of the Civil Defense Act.",
    "o": [
     "evade",
     "reprimand",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The policeman ＿＿＿ for the man’s vehicle toward the hospital, hoping the man’s injured son could receivetimely medical treatment.",
+   "q": "The policeman ＿＿＿ for the man’s vehicle toward the hospital, hoping the man’s injured son could receive timely medical treatment.",
    "o": [
     "parted ways",
     "cleared the way",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "The police launched a(n) ＿＿＿ on a karaoke bar and arrested the owner who lured underage girls intoprostitution.",
+   "q": "The police launched a(n) ＿＿＿ on a karaoke bar and arrested the owner who lured underage girls into prostitution.",
    "o": [
     "raid",
     "extradition",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Witnessing a vehicle switching lanes improperly, the police officer signaled the motorist to ＿＿＿ to the side ofthe road.",
+   "q": "Witnessing a vehicle switching lanes improperly, the police officer signaled the motorist to ＿＿＿ to the side of the road.",
    "o": [
     "pull up",
     "pull off",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The police set up a ＿＿＿ across the entrance to the mountain for fear that more rocks would fall after thecatastrophic earthquake.",
+   "q": "The police set up a ＿＿＿ across the entrance to the mountain for fear that more rocks would fall after the catastrophic earthquake.",
    "o": [
     "scheme",
     "monument",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A street light fell to the ground and so the police officer guided the drivers to make a(n) ＿＿＿ away from theaffected area.",
+   "q": "A street light fell to the ground and so the police officer guided the drivers to make a(n) ＿＿＿ away from the affected area.",
    "o": [
     "contour",
     "detour",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A request for habeas corpus was ＿＿＿ by the judge to determine whether the accused should be released untilher scheduled deportation hearing.",
+   "q": "A request for habeas corpus was ＿＿＿ by the judge to determine whether the accused should be released until her scheduled deportation hearing.",
    "o": [
     "granted",
     "greeted",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Railway Police Bureau ＿＿＿ a warning on the official website, reminding passengers to stay alert on the trainduring the long weekend.",
+   "q": "Railway Police Bureau ＿＿＿ a warning on the official website, reminding passengers to stay alert on the train during the long weekend.",
    "o": [
     "disseminated",
     "sabotaged",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "While maintaining social order, police officers are expected to respect the general public’s rights oflegitimate ＿＿＿ and parade.",
+   "q": "While maintaining social order, police officers are expected to respect the general public’s rights of legitimate ＿＿＿ and parade.",
    "o": [
     "assembly",
     "vandalism",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Disappointed by the results of the ball game, the drunkard set fire to the cars parked on the sidewalk and was latercharged with ＿＿＿ .",
+   "q": "Disappointed by the results of the ball game, the drunkard set fire to the cars parked on the sidewalk and was later charged with ＿＿＿ .",
    "o": [
     "extortion",
     "homicide",

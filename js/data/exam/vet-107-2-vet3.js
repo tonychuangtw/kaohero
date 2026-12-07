@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['vet-107-2-vet3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "小狗被車撞，胸部呈現廣泛擦傷，體溫39.4℃、呼吸速率62次/分、心跳140 bpm，其動脈血液氣體分析結果如下：pH 7.48、PaO₂ 63 mmHg、PaCO₂ 26 mmHg、HCO₃⁻ 18.8 mEq/L， 此犬之Alveolar-arterial (A-a)oxygen gradient（肺泡－動脈氧氣壓力差）為何？註：arterial blood gas results（FiO₂=21%）",
+   "q": "小狗被車撞，胸部呈現廣泛擦傷，體溫39.4℃、呼吸速率62次/分、心跳140 bpm，其動脈血液氣體分析結果如下：pH 7.48、PaO₂ 63 mmHg、PaCO₂ 26 mmHg、HCO₃⁻ 18.8 mEq/L， 此犬之Alveolar-arterial (A-a) oxygen gradient（肺泡－動脈氧氣壓力差）為何？註：arterial blood gas results（FiO₂=21%）",
    "o": [
     "63",
     "54.5",

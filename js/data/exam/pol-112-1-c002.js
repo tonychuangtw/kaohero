@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c002'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "In recent weeks, hundreds of passengers go on daylong ＿＿＿ to learn about the history, culture, economy andenvironment of this attraction.",
+   "q": "In recent weeks, hundreds of passengers go on daylong ＿＿＿ to learn about the history, culture, economy and environment of this attraction.",
    "o": [
     "dedications",
     "devotions",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c002'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Bedtime procrastination is the phenomenon of deliberately ＿＿＿ sleep even though there's nothing compellingyou to stay awake.",
+   "q": "Bedtime procrastination is the phenomenon of deliberately ＿＿＿ sleep even though there's nothing compelling you to stay awake.",
    "o": [
     "taking off",
     "putting off",

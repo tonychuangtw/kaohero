@@ -1072,7 +1072,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "民國101年7月起身心障礙鑑定制度改為依據國際健康功能與身心障礙分類系統（International Classification ofFunctioning, Disability and Health, ICF），下列敘述何者錯誤？",
+   "q": "民國101年7月起身心障礙鑑定制度改為依據國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability and Health, ICF），下列敘述何者錯誤？",
    "o": [
     "由身體功能、身體構造、活動與參與、環境因素與個人因素為主要構成要素",
     "除醫療鑑定外並增加需求評估",

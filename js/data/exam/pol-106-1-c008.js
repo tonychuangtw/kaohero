@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Some scholars believe that the number of juvenile delinquents is up because of the impact of violent moviesshown on TV. Teenagers are prone to ______ aggressive behavior.",
+   "q": "Some scholars believe that the number of juvenile delinquents is up because of the impact of violent movies shown on TV. Teenagers are prone to ______ aggressive behavior.",
    "o": [
     "mimic",
     "curb",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c008'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Police say they are not sure if Mr. Carlson is __________ by himself, or if he may report to the leader of a largerdrug smuggling operation.",
+   "q": "Police say they are not sure if Mr. Carlson is __________ by himself, or if he may report to the leader of a larger drug smuggling operation.",
    "o": [
     "securing",
     "retreating",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Parents who inflict ___________ punishment on their children are showing children that violence is anacceptable way to deal with problems.",
+   "q": "Parents who inflict ___________ punishment on their children are showing children that violence is an acceptable way to deal with problems.",
    "o": [
     "capital",
     "controlled",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Photographs taken by surveillance cameras at the intersection of Main Street and Chestnut Street will soon beenough to __________ drivers for speeding.",
+   "q": "Photographs taken by surveillance cameras at the intersection of Main Street and Chestnut Street will soon be enough to __________ drivers for speeding.",
    "o": [
     "prosecute",
     "backup",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "On the evening of November 10, police officers conducted a drug ________ at a residential house located onMain Street.",
+   "q": "On the evening of November 10, police officers conducted a drug ________ at a residential house located on Main Street.",
    "o": [
     "prevention",
     "gust",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "________ is a criminal offense of obtaining money, property, or services from an individual or institution,through coercion.",
+   "q": "________ is a criminal offense of obtaining money, property, or services from an individual or institution, through coercion.",
    "o": [
     "Exertion",
     "Extortion",
@@ -696,7 +696,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c008'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "The police are asking anyone who ________ the accident on Maple Street last night at 10 p.m. to contact TaipeiMunicipal Police Department.",
+   "q": "The police are asking anyone who ________ the accident on Maple Street last night at 10 p.m. to contact Taipei Municipal Police Department.",
    "o": [
     "undermined",
     "interrupted",
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c008'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Now that your breathalyzer test result reaches 0.18, I am going to issue you a citation and ________ your caraccording to the law.",
+   "q": "Now that your breathalyzer test result reaches 0.18, I am going to issue you a citation and ________ your car according to the law.",
    "o": [
     "fine",
     "impound",

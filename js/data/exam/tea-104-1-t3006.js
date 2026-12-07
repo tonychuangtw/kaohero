@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tea-104-1-t3006'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "依 據 道 奇 (K. Dodge) 的 研 究 ， 下 列 哪 一 類 攻 擊 者 有 較 高 的 敵 意 歸 因 偏 誤 (hostileattribution bias)？",
+   "q": "依 據 道 奇 (K. Dodge) 的 研 究 ， 下 列 哪 一 類 攻 擊 者 有 較 高 的 敵 意 歸 因 偏 誤 (hostile attribution bias)？",
    "o": [
     "言語攻擊者(verbal aggressors)",
     "反應攻擊者(reactive aggressors)",

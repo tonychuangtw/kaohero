@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c013'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "The basis of educational program in health facilities can be built around the acronym “RACE”, which stands forRescue, Alarm, Confine and Extinguish ＿＿＿ .",
+   "q": "The basis of educational program in health facilities can be built around the acronym “RACE”, which stands for Rescue, Alarm, Confine and Extinguish ＿＿＿ .",
    "o": [
     "respectively",
     "officially",
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c013'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "In a sound home fire escape plan, it is important to ensure that all ways out of each room and the home are clear,free of ＿＿＿ and can be opened easily.",
+   "q": "In a sound home fire escape plan, it is important to ensure that all ways out of each room and the home are clear, free of ＿＿＿ and can be opened easily.",
    "o": [
     "clutter",
     "crackle",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c013'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "National Fire Agency plans and carries out affairs of national fire prevention agency, disaster prevention andrescue, and is authorized to command and ＿＿＿ national fire institutes to perform fire prevention and disasterprevention and rescue missions.",
+   "q": "National Fire Agency plans and carries out affairs of national fire prevention agency, disaster prevention and rescue, and is authorized to command and ＿＿＿ national fire institutes to perform fire prevention and disaster prevention and rescue missions.",
    "o": [
     "suppose",
     "suffocate",
@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c013'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Potential use of Unmanned Aerial Systems (UASs) to save lives, provide safety and save ＿＿＿ has generatedpreliminary research in three major areas of the fire service to include aviation, structure and wildland scenarios.",
+   "q": "Potential use of Unmanned Aerial Systems (UASs) to save lives, provide safety and save ＿＿＿ has generated preliminary research in three major areas of the fire service to include aviation, structure and wildland scenarios.",
    "o": [
     "pattern",
     "property",
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Indian air force helicopters have been ＿＿＿ to spray water on the fires that have been ravaging pine forests andthreatening two major tiger reserves.",
+   "q": "Indian air force helicopters have been ＿＿＿ to spray water on the fires that have been ravaging pine forests and threatening two major tiger reserves.",
    "o": [
     "departed",
     "decreased",
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c013'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "If you have sight difficulties, you may want to consider placing a tactile ＿＿＿ along your escape route to makeit easier to find the exit.",
+   "q": "If you have sight difficulties, you may want to consider placing a tactile ＿＿＿ along your escape route to make it easier to find the exit.",
    "o": [
     "increase",
     "indicator",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A fire broke out early Saturday at a luxury apartment skyscraper in Dubai, engulfing several floors on at leastthree sides of the iconic Torch building and spewing flaming ＿＿＿ to the ground.",
+   "q": "A fire broke out early Saturday at a luxury apartment skyscraper in Dubai, engulfing several floors on at least three sides of the iconic Torch building and spewing flaming ＿＿＿ to the ground.",
    "o": [
     "douse",
     "docks",
@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Public Fire Education Planning includes the process which ensures that program strategies really ＿＿＿ thecommunity problems such as identifying the fire risks, implementing an education program, or evaluating theresults.",
+   "q": "Public Fire Education Planning includes the process which ensures that program strategies really ＿＿＿ thecommunity problems such as identifying the fire risks, implementing an education program, or evaluating the results.",
    "o": [
     "abuse",
     "accuse",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c013'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "An explosion and ＿＿＿ sparked by fireworks have killed at least 100 people at a Hindu temple in the IndianState of Kerala.",
+   "q": "An explosion and ＿＿＿ sparked by fireworks have killed at least 100 people at a Hindu temple in the Indian State of Kerala.",
    "o": [
     "brick",
     "blaze",
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c013'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Make sure your oxygen equipment is stored safely out of direct sunlight, well ＿＿＿ , and away from heatsources.",
+   "q": "Make sure your oxygen equipment is stored safely out of direct sunlight, well ＿＿＿ , and away from heat sources.",
    "o": [
     "valued",
     "violated",

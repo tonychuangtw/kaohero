@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-115-1-nut1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "普羅卡因（procaine）是一種可阻斷電位閘控型鈉通道（voltage-gated sodium channel）作用的藥物。投藥後對神經膜電位可能造成的影響，下列敘述那些正確？①仍能形成階梯電位（gradedpotential） ②影響動作電位的去極化（depolarization） ③影響動作電位的再極化（repolarization） ④造成膜電位發生過極化（hyperpolarization）",
+   "q": "普羅卡因（procaine）是一種可阻斷電位閘控型鈉通道（voltage-gated sodium channel）作用的藥物。投藥後對神經膜電位可能造成的影響，下列敘述那些正確？①仍能形成階梯電位（graded potential） ②影響動作電位的去極化（depolarization） ③影響動作電位的再極化（repolarization） ④造成膜電位發生過極化（hyperpolarization）",
    "o": [
     "①②",
     "②③",

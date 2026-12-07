@@ -878,7 +878,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "女性患者有癌症病史，肝臟超音波掃描時，發現多個病灶，且其邊緣呈現低回音性暈環（hypoechoichalos），根據下圖最有可能的診斷為何？",
+   "q": "女性患者有癌症病史，肝臟超音波掃描時，發現多個病灶，且其邊緣呈現低回音性暈環（hypoechoic halos），根據下圖最有可能的診斷為何？",
    "o": [
     "轉移性肝癌（liver metastasis）",
     "肝臟血管瘤（hemangioma）",

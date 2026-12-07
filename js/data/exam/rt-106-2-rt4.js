@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "體重70公斤的急性呼吸窘迫症候群（ARDS）病人接受呼吸器治療，呼吸器設定為：FiO2＝0.7，呼吸次數＝20次/min，潮氣容積＝420 mL，PEEP＝8 cm H2O。其動脈血液氣體呈現：pH＝7.420；PaCO2＝35 mmHg；PaO2＝50 mm Hg，欲改善其低血氧，則改變那個設定最恰當？",
+   "q": "體重70公斤的急性呼吸窘迫症候群（ARDS）病人接受呼吸器治療，呼吸器設定為：FiO2＝0.7，呼吸次數＝20次/min，潮氣容積＝420 mL，PEEP＝8 cm H2O。其動脈血液氣體呈現：pH＝7.420；PaCO2＝35 mm Hg；PaO2＝50 mm Hg，欲改善其低血氧，則改變那個設定最恰當？",
    "o": [
     "增加吸入氧氣濃度",
     "增加潮氣容積",
@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "理想體重 10 公斤的病童使用 Hamilton Galileo Gold 呼吸器的適應支持型通氣（adaptive supportventilation），呼吸器設定 80% 每分鐘通氣量，則其每分鐘通氣目標量為多少升？",
+   "q": "理想體重 10 公斤的病童使用 Hamilton Galileo Gold 呼吸器的適應支持型通氣（adaptive support ventilation），呼吸器設定 80% 每分鐘通氣量，則其每分鐘通氣目標量為多少升？",
    "o": [
     "1.2",
     "1.6",

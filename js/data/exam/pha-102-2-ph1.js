@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "有一藥物之全身廓清率（total body clearance）為50 mL/min，分布體積（volume ofdistribution）為30 liter，則該藥之半衰期為：",
+   "q": "有一藥物之全身廓清率（total body clearance）為50 mL/min，分布體積（volume of distribution）為30 liter，則該藥之半衰期為：",
    "o": [
     "1小時",
     "3小時",
@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列三種強心配醣體：①Lanatoside C ②Digoxin ③Digitoxin之分配係數（partitioncoefficient；CHCl₃/16% aqueous MeOH）分別為16.2；81.5；96.5。請問三者在體內停留的時間長短順序為何？",
+   "q": "下列三種強心配醣體：①Lanatoside C ②Digoxin ③Digitoxin之分配係數（partition coefficient；CHCl₃/16% aqueous MeOH）分別為16.2；81.5；96.5。請問三者在體內停留的時間長短順序為何？",
    "o": [
     "①＝②＝③",
     "①＞②＞③",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "個案是一位12個月大的發展遲緩兒童。職能治療師依據人類職能模式（Model of HumanOccupation）來進行評估，經由訪談和臨床觀察，發現個案仍無法自行控制頭和軀幹的直立、對玩具和人都不是很有興趣、也缺乏持續追視的表現。家長主訴個案目前的日常生活活動（如吃飯、穿衣等）都完全依賴別人，希望個案能有遊戲行為的表現。從上述，治療師獲得了那些要素的資訊？①意志（volition） ② 習慣（habituation） ③表現能力（performance capacity）",
+   "q": "個案是一位12個月大的發展遲緩兒童。職能治療師依據人類職能模式（Model of Human Occupation）來進行評估，經由訪談和臨床觀察，發現個案仍無法自行控制頭和軀幹的直立、對玩具和人都不是很有興趣、也缺乏持續追視的表現。家長主訴個案目前的日常生活活動（如吃飯、穿衣等）都完全依賴別人，希望個案能有遊戲行為的表現。從上述，治療師獲得了那些要素的資訊？①意志（volition） ② 習慣（habituation） ③表現能力（performance capacity）",
    "o": [
     "僅①②",
     "僅①③",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "比較表現分析（performance analysis）、任務分析（task analysis）、活動分析（activityanalysis）及職能分析（occupational analysis），下列敘述何者正確？",
+   "q": "比較表現分析（performance analysis）、任務分析（task analysis）、活動分析（activity analysis）及職能分析（occupational analysis），下列敘述何者正確？",
    "o": [
     "任務分析為問題解決（solution）的分析方式，分析如何減少（最小化）個案的問題",
     "活動分析強調職能（occupation-focused），著重於如何改變個人因素、身體結構、任務需求等來設計治療性活動",
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "有關中途工作失能者重返工作計畫中的介入方式，包括以下那些？①社會復健（socialrehabilitation） ②職業重建（vocational rehabilitation） ③醫療處置（medicalmanagement） ④醫療復健（medical rehabilitation） ⑤失能津貼（disability subsidy）⑥商業保險（commercial insurance） ⑦職能／產業復健（occupational/industrialrehabilitation）",
+   "q": "有關中途工作失能者重返工作計畫中的介入方式，包括以下那些？①社會復健（social rehabilitation） ②職業重建（vocational rehabilitation） ③醫療處置（medical management） ④醫療復健（medical rehabilitation） ⑤失能津貼（disability subsidy）⑥商業保險（commercial insurance） ⑦職能／產業復健（occupational/industrial rehabilitation）",
    "o": [
     "②③⑤⑦",
     "①④⑤⑥",
@@ -650,7 +650,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "掌指（metacarpophalangeal）關節與膝（knee）關節的解剖構造皆有側副韌帶（collateralligament）來協助固定，下列何種動作會逐漸拉緊該關節的副韌帶？",
+   "q": "掌指（metacarpophalangeal）關節與膝（knee）關節的解剖構造皆有側副韌帶（collateral ligament）來協助固定，下列何種動作會逐漸拉緊該關節的副韌帶？",
    "o": [
     "掌指關節與膝關節皆進行彎曲",
     "掌指關節與膝關節皆進行伸直",
@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列那些內在肌（intrinsic muscles） 負責拇指動作？①flexor pollicis brevis ②abductorpollicis brevis ③adductor pollicis ④opponens pollicis ⑤palmar interossei",
+   "q": "下列那些內在肌（intrinsic muscles） 負責拇指動作？①flexor pollicis brevis ②abductor pollicis brevis ③adductor pollicis ④opponens pollicis ⑤palmar interossei",
    "o": [
     "①⑤",
     "②③⑤",

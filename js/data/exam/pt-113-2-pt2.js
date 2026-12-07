@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pt-113-2-pt2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "物理治療師接到一位新病人，主訴上週打球後，這幾天走路會痛，有時還覺得膝關節卡卡的，治療師認為這病人前十字韌帶損傷的可能性不高。根據下列研究文獻所提供的陽性概似比（positive likelihoodratio）和陰性概似比（negative likelihood ratio）結果，治療師會優先選擇做那一項特殊檢查來排除病人有前十字韌帶損傷？",
+   "q": "物理治療師接到一位新病人，主訴上週打球後，這幾天走路會痛，有時還覺得膝關節卡卡的，治療師認為這病人前十字韌帶損傷的可能性不高。根據下列研究文獻所提供的陽性概似比（positive likelihood ratio）和陰性概似比（negative likelihood ratio）結果，治療師會優先選擇做那一項特殊檢查來排除病人有前十字韌帶損傷？",
    "o": [
     "Anterior drawer test陽性概似比最低之檢查",
     "Lachman test陰性概似比最低之檢查",
@@ -776,7 +776,7 @@ window.APP_EXAM_PAPERS['pt-113-2-pt2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "一研究想瞭解「使用關節量角器（goniometer）測量關節角度的施測者間信度（inter-raterreliability）是多少？」，實驗徵召100位健康老人，由一位資深物理治療師和一位物理治療實習生分別測量同一受試者的膝關節活動度，再經由統計方法算出施測者間信度。要採用下列那種統計方法進行分析較適合？",
+   "q": "一研究想瞭解「使用關節量角器（goniometer）測量關節角度的施測者間信度（inter-rater reliability）是多少？」，實驗徵召100位健康老人，由一位資深物理治療師和一位物理治療實習生分別測量同一受試者的膝關節活動度，再經由統計方法算出施測者間信度。要採用下列那種統計方法進行分析較適合？",
    "o": [
     "獨立T檢定（Independent T test）",
     "斯皮曼相關係數（Spearman rank order correlation coefficient）",
@@ -818,7 +818,7 @@ window.APP_EXAM_PAPERS['pt-113-2-pt2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "一位18歲足球選手主訴4週前扭傷踝關節，經轉診到物理治療部門接受評估與治療，物理治療師想利用前拉測試（anterior drawer test）來確認這位選手的韌帶損傷狀況。經由發表的實證文獻顯示，該測試的測前機率（pre-test probability）為15%、陽性概似比（LR+）為6，請利用概似比計算圖表（likelihoodratio monogram，見下圖）來推算測後機率（post-test probability）為多少百分比？",
+   "q": "一位18歲足球選手主訴4週前扭傷踝關節，經轉診到物理治療部門接受評估與治療，物理治療師想利用前拉測試（anterior drawer test）來確認這位選手的韌帶損傷狀況。經由發表的實證文獻顯示，該測試的測前機率（pre-test probability）為15%、陽性概似比（LR+）為6，請利用概似比計算圖表（likelihood ratio monogram，見下圖）來推算測後機率（post-test probability）為多少百分比？",
    "o": [
     "95",
     "88",

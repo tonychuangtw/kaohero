@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['psy-107-2-psyb004'] = {
    "q": "DSM-5 有關 Bipolar 與 Depression 的診斷，下列何種描述為正確？",
    "o": [
     "雙相情緒障礙症與憂鬱症相關的精神疾病，統稱為情感性障礙（Mood Disorder）",
-    "在產後幾天出現憂鬱發作且持續至少 2 週者，診斷為鬱症，產後發病（Major Depression Disorderwith Postpartum onset）",
+    "在產後幾天出現憂鬱發作且持續至少 2 週者，診斷為鬱症，產後發病（Major Depression Disorder with Postpartum onset）",
     "如果曾確診為憂鬱症的個案服用抗鬱劑一段時間後，出現精神動作激動、分心、話多、過於有自信等躁症症狀，無論如何都不能做雙相情緒障礙的診斷",
     "鬱症，非典型特徵（Major Depression Disorder with Atypical features）並非不常見，也不是個不尋常的診斷"
    ],

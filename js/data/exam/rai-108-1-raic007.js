@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic007'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有關推式（Push）與拉式（Pull）作業的敘述，下列何者正確？①MRP 是拉式作業 ②連續補貨（ContinuousReplenishment Planning）是推式作業 ③報紙（夾報）之廣告傳單是推式作業 ④利用智慧型手機查詢旅遊資訊是推式作業",
+   "q": "有關推式（Push）與拉式（Pull）作業的敘述，下列何者正確？①MRP 是拉式作業 ②連續補貨（Continuous Replenishment Planning）是推式作業 ③報紙（夾報）之廣告傳單是推式作業 ④利用智慧型手機查詢旅遊資訊是推式作業",
    "o": [
     "②③",
     "①④",

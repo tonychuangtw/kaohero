@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "“A: ____? B: İstanbul’da bir özel hastanede beyin cerrahiyim.”Aşağıdaki hangisi yukarıdaki yanıtın sorusu olamaz?",
+   "q": "“A: ____? B: İstanbul’da bir özel hastanede beyin cerrahiyim.” Aşağıdaki hangisi yukarıdaki yanıtın sorusu olamaz?",
    "o": [
     "Kiminle görüşmek istemiştiniz",
     "Ne iş yapıyorsunuz",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "A: Babama 4. evre lenf kanseri teşhisi kondu. Bir süre tedavi gördü. Fakat hiçbir tedavi faydavermedi. Geçen hafta aramızdan ayıldı.B: ____",
+   "q": "A: Babama 4. evre lenf kanseri teşhisi kondu. Bir süre tedavi gördü. Fakat hiçbir tedavi fayda vermedi. Geçen hafta aramızdan ayıldı. B: ____",
    "o": [
     "Kafana takma.",
     "Başınız sağ olsun.",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "A: Buralarda ____ var mı? Yanımda hiç Türk lirası yok. Sadece Amerikan doları var.B: Var. Çok yakın. 300 metre ileride.",
+   "q": "A: Buralarda ____ var mı? Yanımda hiç Türk lirası yok. Sadece Amerikan doları var. B: Var. Çok yakın. 300 metre ileride.",
    "o": [
     "büfe",
     "yazıhane",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "“Hızlı tren bileti istasyonlardaki gişelerden trenin hareket saatinden 5 dakika ____ çıkış istasyonunuseçip bilet satın alabilirsiniz. Çağrı merkezi veya internet üzerinden ise trenin hareket saatinden 15dakika ＿＿＿ bilet satın alınabilmektedir.”Yukarıdaki her iki boşluk için hangi söz uygundur?",
+   "q": "“Hızlı tren bileti istasyonlardaki gişelerden trenin hareket saatinden 5 dakika ____ çıkış istasyonunu seçip bilet satın alabilirsiniz. Çağrı merkezi veya internet üzerinden ise trenin hareket saatinden 15 dakika ＿＿＿ bilet satın alınabilmektedir.” Yukarıdaki her iki boşluk için hangi söz uygundur?",
    "o": [
     "sonra",
     "kadar",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "A: Bunu alıyorum. Hediye paketi yapar mısınız?B: Elbette, efendim. ____A: Kredi kartıyla.",
+   "q": "A: Bunu alıyorum. Hediye paketi yapar mısınız? B: Elbette, efendim. ____A: Kredi kartıyla.",
    "o": [
     "Paketi neyle yapacaksınız?",
     "Ödemeyi nasıl yapacaksınız?",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A: Şu çantayı beğendim ama fiyatını çok yüksek buldum.B: Ama Türkiye’den ayrılırken ____ yapacağınız ____ işleminden sonra fiyat oldukça hesaplısayılır.",
+   "q": "A: Şu çantayı beğendim ama fiyatını çok yüksek buldum. B: Ama Türkiye’den ayrılırken ____ yapacağınız ____ işleminden sonra fiyat oldukça hesaplı sayılır.",
    "o": [
     "büyükelçilikte / imza",
     "gümrükte / vergi iadesi",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "İstanbul Havalimanı Aşı Merkezi’nde ____ gelen ____ giden, tüm Türkiye Cumhuriyeti vatandaşı olanyolcular, Sağlık Bakanlığı’nın açıklaması doğrultusunda aşıdan ücretsiz olarak yararlanabilecektir.",
+   "q": "İstanbul Havalimanı Aşı Merkezi’nde ____ gelen ____ giden, tüm Türkiye Cumhuriyeti vatandaşı olan yolcular, Sağlık Bakanlığı’nın açıklaması doğrultusunda aşıdan ücretsiz olarak yararlanabilecektir.",
    "o": [
     "ne / ne de",
     "belki / belki de",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Müzenin yeşil, gölgelik parkında kadınlarla çocuklar çimde piknik yapıyorlar. Bana bunun tipik birAnadolu manzarası _____ söyleniyor.",
+   "q": "Müzenin yeşil, gölgelik parkında kadınlarla çocuklar çimde piknik yapıyorlar. Bana bunun tipik bir Anadolu manzarası _____ söyleniyor.",
    "o": [
     "olarak",
     "olması",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Ahmet: Alo, Cengiz Bey’le ____ görüşüyorum?Cengiz: Evet, benim. Buyurun.",
+   "q": "Ahmet: Alo, Cengiz Bey’le ____ görüşüyorum? Cengiz: Evet, benim. Buyurun.",
    "o": [
     "mi",
     "nasıl",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Yolcu: Affedersiniz, ____ var mı?Hostes: Neyiniz var? Rahatsız mısınız?Yolcu: Önemli bir şey yok. Dişim çok ağrıyor da.",
+   "q": "Yolcu: Affedersiniz, ____ var mı? Hostes: Neyiniz var? Rahatsız mısınız? Yolcu: Önemli bir şey yok. Dişim çok ağrıyor da.",
    "o": [
     "tansiyon ilacı",
     "ağrı kesici",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Bu otelin ____ çok iyi, şehir merkezine çok yakın. Ayrıca ____ güler yüzlü ve ilgili, ____ geniş verahat. Kısacası otelin her yönünden çok memnun kaldık.",
+   "q": "Bu otelin ____ çok iyi, şehir merkezine çok yakın. Ayrıca ____ güler yüzlü ve ilgili, ____ geniş ve rahat. Kısacası otelin her yönünden çok memnun kaldık.",
    "o": [
     "odaları / hizmetler / konumu",
     "çalışanları / konumu / lobi",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: Biz tatildeyken evimize hırsız girmiş.B: Olamaz! Peki, maddi zararınız var mı?A: Eşimin mücevherleri, oğlumun tableti, benim de bisikletim gitmiş.B: Peki, karakola gidip ____ bulundunuz mu?",
+   "q": "A: Biz tatildeyken evimize hırsız girmiş. B: Olamaz! Peki, maddi zararınız var mı? A: Eşimin mücevherleri, oğlumun tableti, benim de bisikletim gitmiş. B: Peki, karakola gidip ____ bulundunuz mu?",
    "o": [
     "ricada",
     "şikâyette",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Ziyaretçi: Affedersiniz, size bir şey sormak istiyorum.Görevli: Buyurun.Ziyaretçi: Müzenin içinde fotoğraf çekebilir miyim?Görevli: Evet, yalnız flaş ____. Tarihî eserlere zarar vermeyelim.",
+   "q": "Ziyaretçi: Affedersiniz, size bir şey sormak istiyorum. Görevli: Buyurun.Ziyaretçi: Müzenin içinde fotoğraf çekebilir miyim? Görevli: Evet, yalnız flaş ____. Tarihî eserlere zarar vermeyelim.",
    "o": [
     "kapalı",
     "açık",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Uzun zaman göremediği bir aile yakınına veya dostuna kavuşan birini tebrik etmek için aşağıdakihangi söz söylenebilir?",
+   "q": "Uzun zaman göremediği bir aile yakınına veya dostuna kavuşan birini tebrik etmek için aşağıdaki hangi söz söylenebilir?",
    "o": [
     "Gözün aydın.",
     "Hayırdır inşallah.",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "“Yolda ufak bir trafik kazası geçirdim. Toplantıya zamanında yetişemeyeceğim. ____. Şimdihastaneye gidiyorum. Muayene olacağım. Ondan sonra geleceğim.”Yukarıdaki boşluk için hangi söz uygundur?",
+   "q": "“Yolda ufak bir trafik kazası geçirdim. Toplantıya zamanında yetişemeyeceğim. ____. Şimdi hastaneye gidiyorum. Muayene olacağım. Ondan sonra geleceğim.” Yukarıdaki boşluk için hangi söz uygundur?",
    "o": [
     "Allaha ısmarladık",
     "Maşallah",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A: Biz gidiyoruz. Sen gelmiyor musun?B: ____?A: Şu yeni açılan kafede oturup çay kahve içeceğiz.B: Tabii, ben de geliyorum. 5 dakikaya kadar hazırım.",
+   "q": "A: Biz gidiyoruz. Sen gelmiyor musun? B: ____?A: Şu yeni açılan kafede oturup çay kahve içeceğiz. B: Tabii, ben de geliyorum. 5 dakikaya kadar hazırım.",
    "o": [
     "Nerede",
     "Nereye",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Dağda mahsur kalan üç kişiyi bulabilmek için arama-kurtarma ekipleri kar fırtına ____ gece gündüzçalışıyor.",
+   "q": "Dağda mahsur kalan üç kişiyi bulabilmek için arama-kurtarma ekipleri kar fırtına ____ gece gündüz çalışıyor.",
    "o": [
     "göze almadan",
     "kaçarak",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Başta çocuklar ____ hava koşullarının düzelmesini fırsat bilen her yaştan halk sahillere akın etmeyebaşladılar.",
+   "q": "Başta çocuklar ____ hava koşullarının düzelmesini fırsat bilen her yaştan halk sahillere akın etmeye başladılar.",
    "o": [
     "olmakla birlikte",
     "olmak üzere",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Geçen yıl hizmete ____ ve vatandaşların yoğun ilgi ____ Mega Alışveriş Merkezi, yurt dışıziyaretçilerinin de rağbetini görmüştür.",
+   "q": "Geçen yıl hizmete ____ ve vatandaşların yoğun ilgi ____ Mega Alışveriş Merkezi, yurt dışı ziyaretçilerinin de rağbetini görmüştür.",
    "o": [
     "girdiği / gören",
     "giren / gösteren",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "“Şu raporu yarına yetiştirmek için sabahtan beri içtiğim kahvenin haddi hesabı yok. Artık kahvealmayayım. Kalp çarpıntısı yapar.”Yukarıdaki parçaya göre aşağıda hangisi doğrudur?",
+   "q": "“Şu raporu yarına yetiştirmek için sabahtan beri içtiğim kahvenin haddi hesabı yok. Artık kahve almayayım. Kalp çarpıntısı yapar.” Yukarıdaki parçaya göre aşağıda hangisi doğrudur?",
    "o": [
     "Kahveyi çok sever. Kahve içip duruyor.",
     "Kahvehane işletiyor. İçtiği her fincan kahveyi hesaplıyor.",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "“A: Bana bu konağın yerini tarif edebilir misiniz?B: Tabii. Aradığınız konak buraya çok yakın. Yirmi dakika, bilemediniz yarım saat içinde yayagidebilirsiniz.”Yukarıdaki diyaloğa göre hangisi doğrudur?",
+   "q": "“A: Bana bu konağın yerini tarif edebilir misiniz? B: Tabii. Aradığınız konak buraya çok yakın. Yirmi dakika, bilemediniz yarım saat içinde yaya gidebilirsiniz.”Yukarıdaki diyaloğa göre hangisi doğrudur?",
    "o": [
     "Konak çok yakın. Ancak onu ne zaman bulabileceğiniz belli değil.",
     "Konak yakın sayılır. Yürüyerek ancak 20-30 dakika.",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "A: Biz tanışıyor muyuz?B: ____. Demek unuttunuz beni.A: Yok yani.B: Neyse. Benim yahu, manav Muzaffer.",
+   "q": "A: Biz tanışıyor muyuz? B: ____. Demek unuttunuz beni. A: Yok yani.B: Neyse. Benim yahu, manav Muzaffer.",
    "o": [
     "Aşk olsun",
     "Helal olsun",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A: İnternetten bilet ayırttın mı? Elini çabuk tut. ____ bize yer kalmaz.B: Tamam canım. Beş dakikaya kadar bu işi hallederim.",
+   "q": "A: İnternetten bilet ayırttın mı? Elini çabuk tut. ____ bize yer kalmaz. B: Tamam canım. Beş dakikaya kadar bu işi hallederim.",
    "o": [
     "Kesin",
     "Yoksa",
@@ -593,12 +593,12 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "“Türkiye 1960’larda kendi otomobilini yapma girişiminde bulundu. 129 günde üretilen ve “Devrim”olarak adlandırılan bu otomobil seri üretime geçmedi.”Yukarıdaki parçaya göre hangisi doğrudur?",
+   "q": "“Türkiye 1960’larda kendi otomobilini yapma girişiminde bulundu. 129 günde üretilen ve “Devrim” olarak adlandırılan bu otomobil seri üretime geçmedi.” Yukarıdaki parçaya göre hangisi doğrudur?",
    "o": [
     "Devrim arabası üretildikten sonra 129 günde yok sattı.",
     "Yerli otomobilin prototipi üretildi, fakat işin arkası getirilemedi.",
     "1960’lı yıllarda Türk vatandaşı sadece Devrim arabasını kullanabiliyordu.",
-    "1960’larda Türkiye’de otomobil devrimi yaşanmış ve bundan sonra Türkiye dünya çapında birnumara otomobil üreticisi olmuştur."
+    "1960’larda Türkiye’de otomobil devrimi yaşanmış ve bundan sonra Türkiye dünya çapında bir numara otomobil üreticisi olmuştur."
    ],
    "a": 1,
    "exp": "✅ (B) 文段指出「129天內造出名為Devrim的汽車，但未能投入量產」，B 選項「國產車原型被製造出來，但後續未能持續推進量產」完全契合文意。\n❌ (A) 文中指出該車根本未量產，並非在129天內銷售一空（yok sattı）。\n❌ (C) 文中未提及土耳其公民在1960年代只能開 Devrim。\n❌ (D) 文中載明該車未量產，更未使土耳其成為世界第一汽車製造國。\n📚 出處：土耳其歷史與科技閱讀理解（Devrim Arabası）"
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "“Ben Anadolu’nun bir küçük kasabasında doğdum. Kardeşlerimle hep tarlalarda, bağlarda koşuşupoyun oynuyorduk. Çocukluk günlerimiz su gibi akıyordu.”Yukarıdaki “su gibi akmak” deyiminin anlamı ne olabilir?",
+   "q": "“Ben Anadolu’nun bir küçük kasabasında doğdum. Kardeşlerimle hep tarlalarda, bağlarda koşuşup oyun oynuyorduk. Çocukluk günlerimiz su gibi akıyordu.” Yukarıdaki “su gibi akmak” deyiminin anlamı ne olabilir?",
    "o": [
     "Her gün boş gezmek.",
     "Sürekli yağmur yağmaktan sel oluşmak.",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A: Türk Hava Yolları mobil uygulaması üzerinden biletimi aldım. İstanbul’da aktarma yağacağım.İstanbul’a sabah vardığımda 16 saatlik boş zamanım olacak. Bana uygun bir tur tavsiye edebilirmisiniz?B: Size acentemizin ____ tur seçeneklerimizi göstereyim. Zamanınızı en iyi şekilde değerlendirebilirsiniz.Üstelik fiyatlar çok uygun.",
+   "q": "A: Türk Hava Yolları mobil uygulaması üzerinden biletimi aldım. İstanbul’da aktarma yağacağım. İstanbul’a sabah vardığımda 16 saatlik boş zamanım olacak. Bana uygun bir tur tavsiye edebilir misiniz?B: Size acentemizin ____ tur seçeneklerimizi göstereyim. Zamanınızı en iyi şekilde değerlendirebilirsiniz. Üstelik fiyatlar çok uygun.",
    "o": [
     "tek gidişli",
     "gidiş-dönüş",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Son günlerde hava oldukça iyi, hiç soğuk değil ki. Yine de o paltoyu çok beğeniyorsan bence şimdialma. Nitekim sezon indirimleri ____.",
+   "q": "Son günlerde hava oldukça iyi, hiç soğuk değil ki. Yine de o paltoyu çok beğeniyorsan bence şimdi alma. Nitekim sezon indirimleri ____.",
    "o": [
     "biter",
     "başladı",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Ahmet Efendi çok nadir bir hastalığa yakalanmış. İki yıldır hastanede tedavi görüyormuş. Amabütün çabalara ____ doktorlar bu hastalığa bir çare bulamamışlar.",
+   "q": "Ahmet Efendi çok nadir bir hastalığa yakalanmış. İki yıldır hastanede tedavi görüyormuş. Ama bütün çabalara ____ doktorlar bu hastalığa bir çare bulamamışlar.",
    "o": [
     "göre",
     "doğru",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Bilim insanları tarafından yapılan araştırmalara göre küresel ısınmanın meydana getirdiği ekolojiktahribat her geçen gün ____. Bu gidişle gelecek kuşaklara nasıl bir dünya bırakacağız?",
+   "q": "Bilim insanları tarafından yapılan araştırmalara göre küresel ısınmanın meydana getirdiği ekolojik tahribat her geçen gün ____. Bu gidişle gelecek kuşaklara nasıl bir dünya bırakacağız?",
    "o": [
     "artacaktı",
     "artadursun",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "A: Çorbalardan ne alırsınız?B: ＿＿＿ . Diyalog hangisiyle tamamlanamaz?",
+   "q": "A: Çorbalardan ne alırsınız? B: ＿＿＿ . Diyalog hangisiyle tamamlanamaz?",
    "o": [
     "Köfte",
     "Tarhana",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "“Akıllı kredi kartı toplu ulaşım araçlarında bilet yerine geçer.”Bu cümlede altı çizili kelimenin yerine aşağıdakilerden hangisi getirilebilir?",
+   "q": "“Akıllı kredi kartı toplu ulaşım araçlarında bilet yerine geçer.” Bu cümlede altı çizili kelimenin yerine aşağıdakilerden hangisi getirilebilir?",
    "o": [
     "iletişim",
     "haberleşme",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "“Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’deaçılacağını müjdeledi.” cümlesindeki müjdelemek sözcüğü ne anlama gelir?",
+   "q": "“Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını müjdeledi.” cümlesindeki müjdelemek sözcüğü ne anlama gelir?",
    "o": [
     "Sevindirici bir haber vermek",
     "İma etmek",
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "q": "Aşağıdaki ifadelerden hangisi yanlıştır?",
    "o": [
     "Türkiye bulunduğu konum bakımından Avrupa ve Asya’yı birbirine bağlayan bir köprü gibidir.",
-    "Türkiye ne bölgesel ne de kıtalar arası ticarette diğer ülkelerin dikkatini ve merakını kendi üzerindetoplayabilir.",
+    "Türkiye ne bölgesel ne de kıtalar arası ticarette diğer ülkelerin dikkatini ve merakını kendi üzerinde toplayabilir.",
     "Dev projelerin bazıları henüz gerçekleşmiş durumda değildir.",
     "1915 Çanakkale Köprüsü’yle ilgili çalışmalar devam ediyor."
    ],
@@ -1047,7 +1047,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "q": "Aşağıdaki ifadelerden hangisi doğrudur?",
    "o": [
     "1915 Çanakkale Köprüsü’nün temel atma töreninde Dışişleri Bakanı da katılmıştır.",
-    "1915 Çanakkale Köprüsü, Türkiye Cumhuriyeti’nin 100. yılında, yani 2022’detamamlanacaktır.",
+    "1915 Çanakkale Köprüsü, Türkiye Cumhuriyeti’nin 100. yılında, yani 2022’de tamamlanacaktır.",
     "1915 Çanakkale Köprüsü’nün inşaatına Bakanlık kararıyla 1915 yılında karar verildi.",
     "1915 Çanakkale Köprüsü’nün iki ayak arasındaki açıklığı 2023 metredir."
    ],
@@ -1064,7 +1064,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
     "1915 Çanakkale Köprüsü’nün bir ucu Sütlüce’de, diğer yanı ise Lapseki’de.",
     "1915 Çanakkale Köprüsü dünyanın en uzun köprüsü olacaktır.",
     "1915 Çanakkale Köprüsü’nün açılışı 18 ay gecikmesiyle 18 Mart 2022’de yapılacaktır.",
-    "1915 Çanakkale Köprüsü gibi kocaman ulaşım projeleri mutlaka Türkiye’nin sanayi, ticaret,turizm güçlerini baltalayacaktır."
+    "1915 Çanakkale Köprüsü gibi kocaman ulaşım projeleri mutlaka Türkiye’nin sanayi, ticaret, turizm güçlerini baltalayacaktır."
    ],
    "a": 0,
    "psg": "Asya ile Avrupa arasında bir köprü konumunda olan Türkiye, bölgesel ve kıtalar arası ticarette de dünyanın ilgisini çekiyor. Bir yandan dev ulaşım projeleriyle ekonomide büyük bir atılım yapan Türkiye, diğer yandan da yeni istihdam alanları oluşturarak birçok kişiyi iş sahibi yapıyor. Türkiye’nin sanayi, ticaret ve turizm bölgelerini birbirine ve dünyaya bağlayacak dev projelerin bir kısmı tamamlanarak faaliyete geçerken, bir kısmında ise çalışmalar sürüyor. 2022’de açılması planlanan 1915 Çanakkale Köprüsü’nün temeli 18 Mart 2018’de atıldı. Köprü tamamlandığında “dünyanın en uzun aralıklı köprüsü” olacak. Gelibolu’ya bağlı Sütlüce ile Lapseki ilçesindeki Şekerkaya mevkii arasına yapılacak Çanakkale 1915 Köprüsü’nün temel atma töreni, Cumhurbaşkanı Recep Tayyip Erdoğan ve Başbakan Binali Yıldırım’ın katılımıyla gerçekleştirildi. Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını müjdeledi. İki yakanın birbirine, kenar açıklıklarıyla kendisinin toplam uzaklığı 3 bin 860 metre ve viyadükleriyle 5 kilometre üzerinde olacak köprünün iki ayak arasındaki açıklığı ise, Türkiye Cumhuriyeti’nin 100. kuruluş yıldönümü olan 2023’ü taçlandırmak için 2 bin 23 metre olarak belirlendi.",

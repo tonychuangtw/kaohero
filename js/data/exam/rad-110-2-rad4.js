@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列那些為電腦斷層掃描可能產生的假影？ ①aliasing artifact ②beam hardening artifact ③chemical shiftartifact ④metal artifact ⑤streak artifact",
+   "q": "下列那些為電腦斷層掃描可能產生的假影？ ①aliasing artifact ②beam hardening artifact ③chemical shift artifact ④metal artifact ⑤streak artifact",
    "o": [
     "①②③⑤",
     "①②④⑤",
@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "於DICOM（digital imaging and communications in medicine）標準中，下列何者為DICOM information objectclass？",
+   "q": "於DICOM（digital imaging and communications in medicine）標準中，下列何者為DICOM information object class？",
    "o": [
     "image storage",
     "image query",

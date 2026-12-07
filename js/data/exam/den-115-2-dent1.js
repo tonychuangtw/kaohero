@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "喉部軟骨在結構上之排列順序，由上至下，下列何者正確？①corniculate cartilage ②cuneiformcartilage ③arytenoid cartilage ④cricoid cartilage",
+   "q": "喉部軟骨在結構上之排列順序，由上至下，下列何者正確？①corniculate cartilage ②cuneiform cartilage ③arytenoid cartilage ④cricoid cartilage",
    "o": [
     "①②③④",
     "①②④③",
@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "口腔上皮基底細胞之基底板（basal lamina）下方，與緻密層（lamina densa）連接之錨定纖維（anchoringfibrils）屬於下列那一類型之膠原蛋白（collagen）？",
+   "q": "口腔上皮基底細胞之基底板（basal lamina）下方，與緻密層（lamina densa）連接之錨定纖維（anchoring fibrils）屬於下列那一類型之膠原蛋白（collagen）？",
    "o": [
     "type Ⅰ",
     "type Ⅲ",

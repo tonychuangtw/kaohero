@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列3種根管封填方法：側方封填法（lateral compaction）、連續熱塑馬來膠充填技術（continuous wavecompaction technique）與熱塑性馬來膠注射法（thermoplastic injection technique）之比較，下列敘述何者錯誤？",
+   "q": "下列3種根管封填方法：側方封填法（lateral compaction）、連續熱塑馬來膠充填技術（continuous wave compaction technique）與熱塑性馬來膠注射法（thermoplastic injection technique）之比較，下列敘述何者錯誤？",
    "o": [
     "封填時工作長度的控制以側方封填法最佳",
     "操作時造成牙齒牙根尖溫度的上升程度以熱塑性馬來膠注射法最高",
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "在根管重新治療過程中，常使用熱源或超音波器械移除根管內材料，其產生的熱可能會造成局部溫度上升。當牙周韌帶（periodontal ligament）的溫度上升多少度時，即可能開始造成周圍附連組織（attachmentapparatus）的傷害？",
+   "q": "在根管重新治療過程中，常使用熱源或超音波器械移除根管內材料，其產生的熱可能會造成局部溫度上升。當牙周韌帶（periodontal ligament）的溫度上升多少度時，即可能開始造成周圍附連組織（attachment apparatus）的傷害？",
    "o": [
     "5°C",
     "10°C",
@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent3'] = {
    "o": [
     "若複合樹脂填補厚度小於2.5mm，填補物的色澤易受下層齒質顏色影響",
     "使用比色板（shade guide）應以明度（value）排列",
-    "大部分的比色板由壓克力樹脂（acrylic resins）製成，具有與複合樹脂相同的光學性質（opticalproperties）",
+    "大部分的比色板由壓克力樹脂（acrylic resins）製成，具有與複合樹脂相同的光學性質（optical properties）",
     "最好的選色方式是根據每種複合樹脂做出專屬的比色板（custom shade tabs）"
    ],
    "a": 2,
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent3'] = {
    "o": [
     "可以使用乳突保存手術（papilla preservation technique）",
     "最好做牙齦溝內切開（crevicular incision），形成牙周瓣膜（flap）",
-    "可以使用改良式魏德曼翻瓣術（modified Widman flap）的切法，切去1～2 mm的邊緣牙齦（marginalgingiva）",
+    "可以使用改良式魏德曼翻瓣術（modified Widman flap）的切法，切去1～2 mm的邊緣牙齦（marginal gingiva）",
     "保留越多牙齦越好"
    ],
    "a": 2,
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "就維護性治療而言，牙周病病患若有根叉侵犯（furcation involvement），複雜的補綴物（complicatedprosthesis）及不良的牙冠牙根比時，其第一年內回診間隔（recall interval）最好為：",
+   "q": "就維護性治療而言，牙周病病患若有根叉侵犯（furcation involvement），複雜的補綴物（complicated prosthesis）及不良的牙冠牙根比時，其第一年內回診間隔（recall interval）最好為：",
    "o": [
     "1至2個月至少一次",
     "3至4個月至少一次",

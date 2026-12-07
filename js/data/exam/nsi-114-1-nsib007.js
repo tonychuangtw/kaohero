@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib007'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "駭客依照分類可以分成：黑帽駭客（black hat hacker）、白帽駭客（white hat hacker）、灰帽駭客（grey hathacker）及自殺型駭客（suicide hacker），下列的描述何者錯誤？",
+   "q": "駭客依照分類可以分成：黑帽駭客（black hat hacker）、白帽駭客（white hat hacker）、灰帽駭客（grey hat hacker）及自殺型駭客（suicide hacker），下列的描述何者錯誤？",
    "o": [
     "因被公司辭退而心生怨懟，仗著自己的資訊技術能力，偽裝為高層人員破壞公司帳務紀錄的犯罪者屬於黑帽駭客",
     "透過考取 CHFI（Computer Hacking Forensic Investigator）以及 CEH（Certified Ethical Hacker）可以獲得白帽駭客的認證",

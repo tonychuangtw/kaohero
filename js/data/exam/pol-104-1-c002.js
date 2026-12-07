@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Café Rufous not only has the best coffee in Taipei but also offers a relaxed ＿＿＿ . That’s why I love to hang outwith friends there.",
+   "q": "Café Rufous not only has the best coffee in Taipei but also offers a relaxed ＿＿＿ . That’s why I love to hang out with friends there.",
    "o": [
     "facility",
     "reputation",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "The plan to ＿＿＿ smoking in New York City, though enjoying some public support, faces considerableopposition from the tobacco industry and the city's restaurant industry.",
+   "q": "The plan to ＿＿＿ smoking in New York City, though enjoying some public support, faces considerable opposition from the tobacco industry and the city's restaurant industry.",
    "o": [
     "purchase",
     "restrict",
@@ -294,7 +294,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "In succeeding generations, Bernini’s fame was ＿＿＿ by others, and only within recent years has it begun to regainits luster.",
+   "q": "In succeeding generations, Bernini’s fame was ＿＿＿ by others, and only within recent years has it begun to regain its luster.",
    "o": [
     "eclipsed",
     "illuminated",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "The housing prices in this city are so ＿＿＿ high that few people can afford to buy an apartment before the age ofthirty-five.",
+   "q": "The housing prices in this city are so ＿＿＿ high that few people can afford to buy an apartment before the age of thirty-five.",
    "o": [
     "beneficially",
     "tentatively",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Conflicting reports on the government’s position has led to widespread public ＿＿＿ regarding the new energypolicy.",
+   "q": "Conflicting reports on the government’s position has led to widespread public ＿＿＿ regarding the new energy policy.",
    "o": [
     "nomination",
     "confusion",

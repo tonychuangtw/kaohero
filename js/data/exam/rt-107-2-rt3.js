@@ -856,7 +856,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列器材何者屬於流量感應裝置？ ①Wright 呼吸計（respirometer） ②熱金屬絲風速計（hot wireanemometer） ③dry-rolling seal肺量計 ④Stead-Wells 肺量計",
+   "q": "下列器材何者屬於流量感應裝置？ ①Wright 呼吸計（respirometer） ②熱金屬絲風速計（hot wire anemometer） ③dry-rolling seal肺量計 ④Stead-Wells 肺量計",
    "o": [
     "僅①②",
     "僅②",

@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "一般情況下「感覺再教育（sensory reeducation）」之活動順序為何？①定點觸覺（constant touch）之位置確認（localization） ②動觸覺（moving touch）之位置確認（localization） ③觸覺分辨（discriminatorytouch） ④保護覺喪失時之代償方法訓練（compensation for a lack of protective sensation）",
+   "q": "一般情況下「感覺再教育（sensory reeducation）」之活動順序為何？①定點觸覺（constant touch）之位置確認（localization） ②動觸覺（moving touch）之位置確認（localization） ③觸覺分辨（discriminatory touch） ④保護覺喪失時之代償方法訓練（compensation for a lack of protective sensation）",
    "o": [
     "①②③④",
     "②①④③",

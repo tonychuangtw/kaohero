@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "若有一細菌之生化反應呈現xylose (＋)、lysine (＋)、H₂S (＋)、lactose (－)、sucrose (－)，則在XLD（xyloselysine deoxycholate）agar會呈現何種菌落？",
+   "q": "若有一細菌之生化反應呈現xylose (＋)、lysine (＋)、H₂S (＋)、lactose (－)、sucrose (－)，則在XLD（xylose lysine deoxycholate）agar會呈現何種菌落？",
    "o": [
     "紅色菌落具黑色中心",
     "黃色菌落具黑色中心",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "進行抗生素感受性試驗時，在Müeller-Hinton 培養基中加入下列何者，可以改善methicillin-resistantStaphylococci之偵測敏感度？",
+   "q": "進行抗生素感受性試驗時，在Müeller-Hinton 培養基中加入下列何者，可以改善methicillin-resistant Staphylococci之偵測敏感度？",
    "o": [
     "2% NaCl",
     "hemin",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列那兩種細菌最適合4℃冷增菌法，提高檢出率？① Listeria monocytogenes ②Vibrio cholerae ③Yersiniaenterocolitica ④Acinetobacter spp.",
+   "q": "下列那兩種細菌最適合4℃冷增菌法，提高檢出率？① Listeria monocytogenes ②Vibrio cholerae ③Yersinia enterocolitica ④Acinetobacter spp.",
    "o": [
     "①③",
     "①②",

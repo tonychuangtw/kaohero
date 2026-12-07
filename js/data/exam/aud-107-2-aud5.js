@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['aud-107-2-aud5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列那一程度的聽損兒童評量及發展聽覺技巧，適用語音知覺引導課程和評量（Speech PerceptionInstructional Curriculum and Evaluation, SPICE）？",
+   "q": "下列那一程度的聽損兒童評量及發展聽覺技巧，適用語音知覺引導課程和評量（Speech Perception Instructional Curriculum and Evaluation, SPICE）？",
    "o": [
     "輕度至中重度",
     "重度至極重度",

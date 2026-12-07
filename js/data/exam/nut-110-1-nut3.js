@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['nut-110-1-nut3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "李先生是 noncatabolic actue kidney injury 患者，不需透析治療，依據 2012 年 KDIGO Clinical PracticeGuideline for Actue Kidney Injury 的建議，其飲食蛋白質的建議量為何？",
+   "q": "李先生是 noncatabolic actue kidney injury 患者，不需透析治療，依據 2012 年 KDIGO Clinical Practice Guideline for Actue Kidney Injury 的建議，其飲食蛋白質的建議量為何？",
    "o": [
     "0.8-1.0 g/kg",
     "1.0-1.2 g/kg",

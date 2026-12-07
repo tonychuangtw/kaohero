@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e017'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "若簡單線性廻歸所得到的相關係數（coefficient of correlation）為 0.92，則判定係數（coefficient ofdetermination）為何？",
+   "q": "若簡單線性廻歸所得到的相關係數（coefficient of correlation）為 0.92，則判定係數（coefficient of determination）為何？",
    "o": [
     "0.846",
     "0.959",
@@ -207,7 +207,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e017'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "若 E ( X ) = 75，E (Y ) = 75，Var ( X ) = 10，Var (Y ) = 12，COV ( X , Y ) = −2，利用柴比雪夫定理（ChebyshevTheorem），則 P{| X − Y |> 15} 的上界為何？",
+   "q": "若 E ( X ) = 75，E (Y ) = 75，Var ( X ) = 10，Var (Y ) = 12，COV ( X , Y ) = −2，利用柴比雪夫定理（Chebyshev Theorem），則 P{| X − Y |> 15} 的上界為何？",
    "o": [
     "",
     "",

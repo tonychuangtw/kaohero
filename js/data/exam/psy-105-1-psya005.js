@@ -474,7 +474,7 @@ window.APP_EXAM_PAPERS['psy-105-1-psya005'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "DSM-5 雙相情緒及其相關障礙症（bipolar and related disorders）的快速循環特性說明（rapid cyclingspecifier）之定義為，一年內出現情感性發作（鬱症、躁症、輕躁症）至少要幾次？",
+   "q": "DSM-5 雙相情緒及其相關障礙症（bipolar and related disorders）的快速循環特性說明（rapid cycling specifier）之定義為，一年內出現情感性發作（鬱症、躁症、輕躁症）至少要幾次？",
    "o": [
     "二次",
     "三次",
@@ -487,11 +487,11 @@ window.APP_EXAM_PAPERS['psy-105-1-psya005'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "根據 DSM-5，嚴重度特性說明（severity specifier）不適用在下列何種雙相情緒及其相關障礙症（bipolar andrelated disorders）？",
+   "q": "根據 DSM-5，嚴重度特性說明（severity specifier）不適用在下列何種雙相情緒及其相關障礙症（bipolar and related disorders）？",
    "o": [
-    "第一型雙相情緒障礙症，目前或最近一次發作非特定（bipolar I disorder, current or most recent episodeunspecified）",
-    "第一型雙相情緒障礙症，目前或最近一次屬躁症發作（bipolar I disorder, current or most recent episodemanic）",
-    "第一型雙相情緒障礙症，目前或最近一次屬鬱症發作（bipolar I disorder, current or most recent episodedepressed）",
+    "第一型雙相情緒障礙症，目前或最近一次發作非特定（bipolar I disorder, current or most recent episode unspecified）",
+    "第一型雙相情緒障礙症，目前或最近一次屬躁症發作（bipolar I disorder, current or most recent episode manic）",
+    "第一型雙相情緒障礙症，目前或最近一次屬鬱症發作（bipolar I disorder, current or most recent episode depressed）",
     "第二型雙相情緒障礙症（bipolar II disorder）"
    ],
    "a": 0

@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt6'] = {
     "確診是阻塞性通氣不良，必須以吸入支氣管擴張劑後之結果為準",
     "1秒率（forced expiratory volume in 1 second/forced vital capacity，FEV₁/FVC）必須小於70%",
     "若是肺氣腫為主的COPD，瀰散量檢查（diffusing capacity）會比預測值小",
-    "若呈現過度充氣現象（dynamic hyperinflation），殘餘容積／全肺量（residual volume/total lungcapacity，RV/TLC）比值會小於預測值"
+    "若呈現過度充氣現象（dynamic hyperinflation），殘餘容積／全肺量（residual volume/total lung capacity，RV/TLC）比值會小於預測值"
    ],
    "a": 3,
    "exp": "✅ (D) COPD 空氣滯留時，RV/TLC 通常升高。動態過度充氣指下一次吸氣開始前尚未吐完氣，使呼氣末肺容積逐步增加。\n❌ (A) GOLD 以吸入支氣管擴張劑後的肺量計結果確認持續性氣流阻塞。\n❌ (B) 擴張劑後 FEV1/FVC 小於 0.70 是 GOLD 的阻塞判準，嚴重度再依 FEV1 預測百分比分級。\n❌ (C) 肺氣腫破壞肺泡壁及微血管床，使有效交換面積減少、DLCO 下降。\n📚 出處：COPD 肺功能之氣流阻塞、空氣滯留與過度充氣"
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt6'] = {
     "急性呼吸窘迫症的臨床定義為PaO₂/FiO₂≦300",
     "呼吸器所產生的氧氣傷害、氣壓傷害以及呼吸器的不當設定，皆會誘發呼吸器導致的肺損傷（ventilator-induced lung injury，VILI），加重急性呼吸窘迫症候群之傷害程度",
     "對於急性呼吸窘迫症的病人治療上，目前呼吸器的設定建議為高潮氣容積（high tidal volume）",
-    "對於急性呼吸窘迫症的病人治療上，目前呼吸器的設定建議為高吐氣末正壓（high positive end expiratorypressure，PEEP）"
+    "對於急性呼吸窘迫症的病人治療上，目前呼吸器的設定建議為高吐氣末正壓（high positive end expiratory pressure，PEEP）"
    ],
    "a": 2
   },

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Orang yang sombong selalu dijauhi teman-temannya. Sombong sama artinya denganungkapan _____.",
+   "q": "Orang yang sombong selalu dijauhi teman-temannya. Sombong sama artinya dengan ungkapan _____.",
    "o": [
     "mulut manis",
     "rendah hati",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Dewasa ini pariwisata telah menjadi salah satu industri andalan utama dalam menghasilkan ＿＿＿ diberbagai negara seperti Thailand, Singapura, Taiwan, termasuk Indonesia. Kata yang tepat untukmengisi kalimat di atas adalah:",
+   "q": "Dewasa ini pariwisata telah menjadi salah satu industri andalan utama dalam menghasilkan ＿＿＿ diberbagai negara seperti Thailand, Singapura, Taiwan, termasuk Indonesia. Kata yang tepat untuk mengisi kalimat di atas adalah:",
    "o": [
     "devisa",
     "deviasi",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Transaksi dengan uang tunai dianggap berbahaya karena berpeluang menularkan banyak penyakit,termasuk virus corona. Kata uang tunai di sini berarti ＿＿＿ .",
+   "q": "Transaksi dengan uang tunai dianggap berbahaya karena berpeluang menularkan banyak penyakit, termasuk virus corona. Kata uang tunai di sini berarti ＿＿＿ .",
    "o": [
     "uang palsu",
     "uang kontan",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Tidak turunnya hujan di kawasan tengah dan selatan Taiwan berdampak terhadap persediaanair. ＿＿＿ dapat mencukupi kebutuhan air sehari-hari masyarakat setempat, pemerintahmelakukan pembatasan pengairan irigasi pertanian. Kata penghubung yang tepat untuk pernyataandi atas adalah:",
+   "q": "Tidak turunnya hujan di kawasan tengah dan selatan Taiwan berdampak terhadap persediaan air. ＿＿＿ dapat mencukupi kebutuhan air sehari-hari masyarakat setempat, pemerintah melakukan pembatasan pengairan irigasi pertanian. Kata penghubung yang tepat untuk pernyataan di atas adalah:",
    "o": [
     "antara",
     "atau",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Memilih makanan di restoran Taiwan sudah tidak begitu sulit meskipun Anda tidak faham tulisanMandarin, ＿＿＿ sebagian besar menu disertai dengan foto masakannya. Kata yang tepat untukmelengkapi pernyataan di atas adalah:",
+   "q": "Memilih makanan di restoran Taiwan sudah tidak begitu sulit meskipun Anda tidak faham tulisan Mandarin, ＿＿＿ sebagian besar menu disertai dengan foto masakannya. Kata yang tepat untuk melengkapi pernyataan di atas adalah:",
    "o": [
     "sangat",
     "sebab",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Ani: Bagaimana kabarmu, Lina?Jawaban yang tepat untuk menanggapi pertanyaan di atas adalah:",
+   "q": "Ani: Bagaimana kabarmu, Lina? Jawaban yang tepat untuk menanggapi pertanyaan di atas adalah:",
    "o": [
     "Selamat malam.",
     "Di rumah saja.",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Wisata untuk menikmati makanan-makanan khas dan unggulan di tempat tujuan wisata adalahdefinisi dari ＿＿＿ .",
+   "q": "Wisata untuk menikmati makanan-makanan khas dan unggulan di tempat tujuan wisata adalah definisi dari ＿＿＿ .",
    "o": [
     "agrowisata",
     "ekowisata",
@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
     "memeriksa kelengkapan dokumen-dokumen perjalanan wisata",
     "memberikan petunjuk tentang destinasi yang menarik",
     "menyarankan wisatawan untuk melanggar peraturan yang ditetapkan oleh pemerintah setempat",
-    "mengantar wisatawan baik rombongan maupun perorangan yang mengadakan perjalanan denganbis, kereta api, kapal laut, pesawat terbang dan jenis transportasi lainnya"
+    "mengantar wisatawan baik rombongan maupun perorangan yang mengadakan perjalanan dengan bis, kereta api, kapal laut, pesawat terbang dan jenis transportasi lainnya"
    ],
    "a": 2,
    "exp": "✅ (C) 導遊人員應維護法規秩序與旅客安全，絕不可「建議旅客違反當地政府的規定」（menyarankan wisatawan untuk melanggar peraturan）。\n❌ (A) 「檢查旅遊證件的完整性」為導遊出團與行程中的核心職責。\n❌ (B) 「向旅客提供景點的解說與指引」為導遊不可或缺的專業工作。\n❌ (D) 「帶領團體或個人旅客搭乘巴士、火車、輪船、飛機等交通工具」為導遊的基本帶團任務。\n📚 出處：導遊人員實務／導遊職責與職業道德規範"
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Seorang pemandu wisata harus mampu mengatasi berbagai keluhan wisatawan. Berikut ini yangharus dilakukan pemandu wisata apabila terjadi persoalan atau perubahan yang menimbulkankeluhan dari wisatawan, kecuali:",
+   "q": "Seorang pemandu wisata harus mampu mengatasi berbagai keluhan wisatawan. Berikut ini yang harus dilakukan pemandu wisata apabila terjadi persoalan atau perubahan yang menimbulkan keluhan dari wisatawan, kecuali:",
    "o": [
     "bersikap tenang",
     "mengidentifikasi permasalahan atau keluhan wisatawan, lalu mencari dan menemukan solusinya",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Apabila tamu Anda ingin memesan kamar hotel, berikut adalah informasi yang diperlukan olehpihak hotel, kecuali ＿＿＿ .",
+   "q": "Apabila tamu Anda ingin memesan kamar hotel, berikut adalah informasi yang diperlukan oleh pihak hotel, kecuali ＿＿＿ .",
    "o": [
     "jenis dan jumlah kamar yang diinginkan",
     "nomor rekening dan jumlah tabungan tamu",
@@ -189,9 +189,9 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "type": "single",
    "q": "Paspor diplomatik adalah paspor yang diberikan kepada:",
    "o": [
-    "pegawai biro perjalanan yang mendapat undangan dari pemerintah negara tertentu dalammempromosikan pariwisatanya",
-    "pegawai perusahaan swasta yang turut dalam perjalanan wisata yang digelar oleh perusahaanbersangkutan",
-    "pegawai negeri, pejabat negara tertentu yang akan melakukan perjalanan ke luar dari negaranyakarena tugas diplomatik",
+    "pegawai biro perjalanan yang mendapat undangan dari pemerintah negara tertentu dalam mempromosikan pariwisatanya",
+    "pegawai perusahaan swasta yang turut dalam perjalanan wisata yang digelar oleh perusahaan bersangkutan",
+    "pegawai negeri, pejabat negara tertentu yang akan melakukan perjalanan ke luar dari negaranya karena tugas diplomatik",
     "pengusaha perusahaan swasta yang menanamkan modalnya di luar negeri"
    ],
    "a": 2,
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Baju putih yang dipakai sudah menguning karena sudah terlalu lama disimpan. Menguning dalamkalimat ini berarti ＿＿＿ .",
+   "q": "Baju putih yang dipakai sudah menguning karena sudah terlalu lama disimpan. Menguning dalam kalimat ini berarti ＿＿＿ .",
    "o": [
     "berwarna kuning",
     "menjadi kuning",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Kebiasaan jam karet tidak hanya terjadi di Indonesia, melainkan juga di negara-negara AmerikaLatin seperti Peru. Istilah jam karet di sini berarti ＿＿＿ .",
+   "q": "Kebiasaan jam karet tidak hanya terjadi di Indonesia, melainkan juga di negara-negara Amerika Latin seperti Peru. Istilah jam karet di sini berarti ＿＿＿ .",
    "o": [
     "jam dari karet",
     "karet gelang",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Wisatawan yang berkunjung ke Taiwan tidak diperbolehkan mengemudi kendaraan bermotorapabila tidak memiliki ＿＿＿ internasional.",
+   "q": "Wisatawan yang berkunjung ke Taiwan tidak diperbolehkan mengemudi kendaraan bermotor apabila tidak memiliki ＿＿＿ internasional.",
    "o": [
     "NPWP",
     "SIM",
@@ -343,10 +343,10 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "type": "single",
    "q": "Berikut ini adalah dampak negatif perkembangan pariwisata terhadap lingkungan, kecuali:",
    "o": [
-    "Pembuangan sampah secara sembarangan oleh para turis ketika mereka mendaki gunung, contoh:pegunungan Himalaya di Tibet.",
-    "Ketidak hati-hatian dalam menggunakan api unggun ketika berkemah di tempat berkemah ataukebun raya.",
-    "Perusakan terumbu karang oleh para wisatawan, dengan jalan memegang dan mengambil sedikitbagian terumbu karang karena rasa ingin tahu.",
-    "Pengenalan administrasi dan organisasi pada daerah wisata atau daerah yang dijadikan objekwisata, sehingga daerah tersebut tertata dengan rapi dan banyak dikunjungi wisatawan asing danlokal."
+    "Pembuangan sampah secara sembarangan oleh para turis ketika mereka mendaki gunung, contoh: pegunungan Himalaya di Tibet.",
+    "Ketidak hati-hatian dalam menggunakan api unggun ketika berkemah di tempat berkemah atau kebun raya.",
+    "Perusakan terumbu karang oleh para wisatawan, dengan jalan memegang dan mengambil sedikit bagian terumbu karang karena rasa ingin tahu.",
+    "Pengenalan administrasi dan organisasi pada daerah wisata atau daerah yang dijadikan objek wisata, sehingga daerah tersebut tertata dengan rapi dan banyak dikunjungi wisatawan asing dan lokal."
    ],
    "a": 3,
    "exp": "✅ (D) 「在景區建立完善的組織與行政管理，使景區整齊有序並吸引遊客」屬於健全觀光發展的正面效益（dampak positif），非負面環境衝擊。\n❌ (A) 「登山隨意丟棄垃圾」破壞高山生態，屬於嚴重的負面環境衝擊。\n❌ (B) 「露營不慎使用營火」容易引發森林火災，屬於負面環境危害。\n❌ (C) 「採折破壞珊瑚礁」造成海洋生態浩劫，屬於負面環境衝擊。\n📚 出處：觀光衝擊與生態環境保護"
@@ -411,10 +411,10 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Saat mengajak tamu Anda mengunjungi National Palace Museum, sebaiknya memberitahukan tamuAnda untuk:",
+   "q": "Saat mengajak tamu Anda mengunjungi National Palace Museum, sebaiknya memberitahukan tamu Anda untuk:",
    "o": [
     "mematuhi aturan kunjungan dan pengarahan dari petugas museum",
-    "membawa barang terlarang dan berbahaya seperti makanan, cairan dan lainnya masuk ke arenapameran",
+    "membawa barang terlarang dan berbahaya seperti makanan, cairan dan lainnya masuk ke arena pameran",
     "kejar-kejaran, makan & minum, merokok, berbaring di kursi, dan duduk di lantai",
     "berteriak dan membuang sampah sembarangan"
    ],
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Jalan-jalan di mal bisa dibilang hal yang menyenangkan. Bagi yang butuh barang bisa langsungbelanja, tapi bagi yang hanya cuci mata seperti saya bisa langsung duduk manis di foodcourt-nya.Cuci mata di sini berarti:",
+   "q": "Jalan-jalan di mal bisa dibilang hal yang menyenangkan. Bagi yang butuh barang bisa langsung belanja, tapi bagi yang hanya cuci mata seperti saya bisa langsung duduk manis di foodcourt-nya. Cuci mata di sini berarti:",
    "o": [
     "mencuci mata dengan air",
     "mengucek mata dengan tangan",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Seharusnya pesawat ABC123 tiba di bandara pukul 20:15, tetapi telah diumumkan bahwa pesawattersebut akan mengalami keterlambatan lima puluh menit, dengan demikian pesawat baru akan tibapukul?",
+   "q": "Seharusnya pesawat ABC123 tiba di bandara pukul 20:15, tetapi telah diumumkan bahwa pesawat tersebut akan mengalami keterlambatan lima puluh menit, dengan demikian pesawat baru akan tiba pukul?",
    "o": [
     "20:50",
     "21:00",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Sejak mewabahnya COVID-19, guna menghindari terjadinya penularan, sebagian besar aktivitasdilakukan melalui daring (online) seperti kegiatan rapat yang selama ini dilaksanakan bersama-samadalam suatu ruangan, sekarang menggunakan aplikasi Zoom dan lainnya. Istilah daring adalah ＿＿＿ .",
+   "q": "Sejak mewabahnya COVID-19, guna menghindari terjadinya penularan, sebagian besar aktivitas dilakukan melalui daring (online) seperti kegiatan rapat yang selama ini dilaksanakan bersama-sama dalam suatu ruangan, sekarang menggunakan aplikasi Zoom dan lainnya. Istilah daring adalah ＿＿＿ .",
    "o": [
     "terhubung dengan saling berjabat tangan",
     "terhubung dengan tatap muka langsung",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Lara ingin pergi ke rumah Sinta, lalu Lara bertanya kepada Alex mengenai alamat rumah Sinta.Kalimat yang tepat untuk ditanyakan kepada Alex adalah:",
+   "q": "Lara ingin pergi ke rumah Sinta, lalu Lara bertanya kepada Alex mengenai alamat rumah Sinta. Kalimat yang tepat untuk ditanyakan kepada Alex adalah:",
    "o": [
     "Ke mana alamat rumah Sinta?",
     "Dari mana alamat rumah Sinta?",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A:B: Baik, saya akan membayar denda. Berapa yang harus dibayarkan per kilogram?Kalimat yang tepat untuk jawaban pertanyaan di atas adalah:",
+   "q": "A:B: Baik, saya akan membayar denda. Berapa yang harus dibayarkan per kilogram? Kalimat yang tepat untuk jawaban pertanyaan di atas adalah:",
    "o": [
     "Maaf, berat bawaan Anda melebihi batas bobot yang diperbolehkan.",
     "Taruh tas koper Anda di ban berjalan.",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A: Berapa ＿＿＿ dari Taipei ke Kaohsiung kalau naik kereta api?B: Sekitar lima jam.",
+   "q": "A: Berapa ＿＿＿ dari Taipei ke Kaohsiung kalau naik kereta api? B: Sekitar lima jam.",
    "o": [
     "panjang",
     "usia",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Kami berjanji akan bertemu di lobi hotel pada jam setengah sebelas, jadi saya harus bersiap-siapsekarang agar tidak terlambat. Jam setengah sebelas sama dengan jam ＿＿＿ .",
+   "q": "Kami berjanji akan bertemu di lobi hotel pada jam setengah sebelas, jadi saya harus bersiap-siap sekarang agar tidak terlambat. Jam setengah sebelas sama dengan jam ＿＿＿ .",
    "o": [
     "10:30",
     "10:45",
@@ -607,10 +607,10 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Anda ingin membawa sahabat muslim dari Indonesia untuk berkeliling di berbagai objek wisataterkenal di Taiwan. Cara yang paling tepat untuk mengatasi masalah makan adalah:",
+   "q": "Anda ingin membawa sahabat muslim dari Indonesia untuk berkeliling di berbagai objek wisata terkenal di Taiwan. Cara yang paling tepat untuk mengatasi masalah makan adalah:",
    "o": [
     "membawa kuali, kompor, kulkas, dan sebagainya selama di perjalanan",
-    "mencari restoran halal di sekitar objek wisata melalui aplikasi atau membawa mereka ke restoranvegetarian yang tersebar di seluruh Taiwan",
+    "mencari restoran halal di sekitar objek wisata melalui aplikasi atau membawa mereka ke restoran vegetarian yang tersebar di seluruh Taiwan",
     "meminta mereka membawa sendiri semua makanan selama perjalanan",
     "meminta mereka mengubah agama mereka"
    ],
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Bagi orang sehat, berikut adalah beberapa protokol kesehatan yang perlu kita taati selama masapandemi, kecuali ＿＿＿ .",
+   "q": "Bagi orang sehat, berikut adalah beberapa protokol kesehatan yang perlu kita taati selama masa pandemi, kecuali ＿＿＿ .",
    "o": [
     "rajin cuci tangan",
     "menjaga jarak",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Pengumuman di bandara: Penerbangan nomor A001 akan ＿＿＿ dan penumpang sudah bisamasuk ke dalam pesawat.",
+   "q": "Pengumuman di bandara: Penerbangan nomor A001 akan ＿＿＿ dan penumpang sudah bisa masuk ke dalam pesawat.",
    "o": [
     "tiba",
     "mendarat",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Paspor Rudi ＿＿＿ di hotel. Pemandu wisata segera membawa Rudi kembali ke hotel untukmengambilnya.",
+   "q": "Paspor Rudi ＿＿＿ di hotel. Pemandu wisata segera membawa Rudi kembali ke hotel untuk mengambilnya.",
    "o": [
     "tertinggal",
     "dikirim",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Tak hanya budaya dan sejarah yang kaya, Taiwan juga terkenal akan ＿＿＿ . Tidak hanya terdapatkuil-kuil Buddha yang terkenal seperti Kuil Xingtian dan Kuil Longshan, tetapi juga terdapat TaipeiGrand Mosque umat muslim di Taiwan dan gereja unik berbentuk sepatu kaca di Chiayi.",
+   "q": "Tak hanya budaya dan sejarah yang kaya, Taiwan juga terkenal akan ＿＿＿ . Tidak hanya terdapat kuil-kuil Buddha yang terkenal seperti Kuil Xingtian dan Kuil Longshan, tetapi juga terdapat Taipei Grand Mosque umat muslim di Taiwan dan gereja unik berbentuk sepatu kaca di Chiayi.",
    "o": [
     "wisata keagamaannya",
     "wisata alamnya",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Sasa tiba-tiba ＿＿＿ saat mendaki gunung Yangming. Pemandu wisata segera melakukanpertolongan pertama sebelum dibawa ke rumah sakit terdekat.",
+   "q": "Sasa tiba-tiba ＿＿＿ saat mendaki gunung Yangming. Pemandu wisata segera melakukan pertolongan pertama sebelum dibawa ke rumah sakit terdekat.",
    "o": [
     "menyanyi",
     "pingsan",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Kami ＿＿＿ kapal pesiar ke Ita Thao untuk makan siang. Makanan terkenal di sini ada tehTaiwan, sayap ayam, ikan bakar, mochi panggang, dll.",
+   "q": "Kami ＿＿＿ kapal pesiar ke Ita Thao untuk makan siang. Makanan terkenal di sini ada teh Taiwan, sayap ayam, ikan bakar, mochi panggang, dll.",
    "o": [
     "pulang",
     "pergi",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "“Kita sudah tiba di Jiufen. Bapak-bapak dan Ibu-ibu boleh jalan-jalan dan belanja selama dua jam.Nanti kita akan ＿＿＿ di sini pada jam empat sore untuk kembali ke Taipei, terima kasih.”",
+   "q": "“Kita sudah tiba di Jiufen. Bapak-bapak dan Ibu-ibu boleh jalan-jalan dan belanja selama dua jam. Nanti kita akan ＿＿＿ di sini pada jam empat sore untuk kembali ke Taipei, terima kasih.”",
    "o": [
     "jalan-jalan",
     "berfoto",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Ali: Kamu kelihatan lesu dan pucat. Apa kamu baik-baik saja?Budi: Saya juga tidak tahu. Kepala saya pusing dan mau muntah.Ali dan Budi sedang ikut tur berwisata ke Kenting. Apa yang bisa Ali lakukan untuk membantuBudi?",
+   "q": "Ali: Kamu kelihatan lesu dan pucat. Apa kamu baik-baik saja? Budi: Saya juga tidak tahu. Kepala saya pusing dan mau muntah. Ali dan Budi sedang ikut tur berwisata ke Kenting. Apa yang bisa Ali lakukan untuk membantu Budi?",
    "o": [
     "meminta pemandu wisata untuk membawa Ali ke dokter",
     "meminta pemandu wisata untuk membawa Budi ke dokter",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Banyak jalan-jalan tua terkenal di Taiwan, salah satunya adalah jalan tua di Tamsui. Selain terdapatgereja dan kuil tua dengan bangunan batu bata merah khas Eropa, juga terdapat banyak ＿＿＿ yangbernyanyi, melukis, mematung, dsb., di alun-alun stasiun MRT atau di tepi sungai.",
+   "q": "Banyak jalan-jalan tua terkenal di Taiwan, salah satunya adalah jalan tua di Tamsui. Selain terdapat gereja dan kuil tua dengan bangunan batu bata merah khas Eropa, juga terdapat banyak ＿＿＿ yangbernyanyi, melukis, mematung, dsb., di alun-alun stasiun MRT atau di tepi sungai.",
    "o": [
     "penyanyi terkenal",
     "seniman jalanan",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "A: Saya ingin membeli sepatu ini. Ada ＿＿＿ 23?B: Tunggu sebentar, saya periksa dulu.Kata yang paling sesuai untuk mengisi pertanyaan di atas adalah:",
+   "q": "A: Saya ingin membeli sepatu ini. Ada ＿＿＿ 23?B: Tunggu sebentar, saya periksa dulu. Kata yang paling sesuai untuk mengisi pertanyaan di atas adalah:",
    "o": [
     "warna",
     "jenis",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan selalu dikemas dengan trip menjelajahi kebun buah dan bunga, wisata petik buah,sajian hidangan organik hingga menginap di tengah kebun.",
+   "q": "Taiwan selalu dikemas dengan trip menjelajahi kebun buah dan bunga, wisata petik buah, sajian hidangan organik hingga menginap di tengah kebun.",
    "o": [
     "Agrowisata",
     "Wisata bahari",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Demi menyediakan lingkungan MRT yang nyaman dan aman, berikut adalah larangan-larangan diMRT, kecuali:",
+   "q": "Demi menyediakan lingkungan MRT yang nyaman dan aman, berikut adalah larangan-larangan di MRT, kecuali:",
    "o": [
     "merokok",
     "makan dan minum",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "di Taipei sangat praktis dan nyaman. Selain MRT Taipei yang memiliki 5 jalur utama dan2 jalur tambahan, juga terdapat bus kota, bus pariwisata dan bus bertingkat yang melewati beberapalokasi penting di Taipei seperti universitas, museum nasional dan beberapa objek wisata alam.",
+   "q": "di Taipei sangat praktis dan nyaman. Selain MRT Taipei yang memiliki 5 jalur utama dan2 jalur tambahan, juga terdapat bus kota, bus pariwisata dan bus bertingkat yang melewati beberapa lokasi penting di Taipei seperti universitas, museum nasional dan beberapa objek wisata alam.",
    "o": [
     "Akomodasi",
     "Transportasi",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Negara Indonesia, Singapura, Malaysia, Burma, Kamboja, Vietnam, Filipina, Thailand, laos danBrunei Darussalam terletak di ＿＿＿ .",
+   "q": "Negara Indonesia, Singapura, Malaysia, Burma, Kamboja, Vietnam, Filipina, Thailand, laos dan Brunei Darussalam terletak di ＿＿＿ .",
    "o": [
     "Asia Selatan",
     "Asia Timur",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "A: Maaf, berapa ＿＿＿ ke pelabuhan Keelung?B: Sekitar seratus meter dari sini.",
+   "q": "A: Maaf, berapa ＿＿＿ ke pelabuhan Keelung? B: Sekitar seratus meter dari sini.",
    "o": [
     "jauh",
     "panjang",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Salah satu kegiatan yang seru dalam berwisata adalah pengalaman mencoba membuat kue nanastradisional khas Taiwan. Di Indonesia juga terdapat kue nanas yang namanya ＿＿＿ .",
+   "q": "Salah satu kegiatan yang seru dalam berwisata adalah pengalaman mencoba membuat kue nanas tradisional khas Taiwan. Di Indonesia juga terdapat kue nanas yang namanya ＿＿＿ .",
    "o": [
     "nastar",
     "emping",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Efek pendinginan radiasi pada dini hari akan membuat suhu di wilayah selatan mungkin bisamencatat rekor suhu terendah sejak memasuki musim dingin. Kata yang identik dengan dini hariadalah ＿＿＿ .",
+   "q": "Efek pendinginan radiasi pada dini hari akan membuat suhu di wilayah selatan mungkin bisa mencatat rekor suhu terendah sejak memasuki musim dingin. Kata yang identik dengan dini hari adalah ＿＿＿ .",
    "o": [
     "siang bolong",
     "pagi buta",
@@ -1033,7 +1033,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
     "penyebaran pandemi COVID-19 di Indonesia sudah berakhir",
     "Ketua Tim Pakar Gugus Percepatan Penanganan COVID-19 adalah Bapak Wiku Adisasmito",
     "jumlah kasus terpapar COVID-19 sudah tidak ada lagi",
-    "guna menghindari terjadinya penularan maka harus sering melakukan kegiatan bertatap mukalangsung dengan skala besar"
+    "guna menghindari terjadinya penularan maka harus sering melakukan kegiatan bertatap muka langsung dengan skala besar"
    ],
    "a": 1,
    "psg": "New Normal di Tengah Pandemi COVID-19 Penyebaran Corona Virus Disease 2019 (COVID-19) di Indonesia saat ini sudah semakin meluas, dengan jumlah kasus terpapar COVID-19 semakin bertambah dari hari ke hari. Kita harus berhati-hati dalam menghadapi penyebaran virus ini. Meskipun pandemi COVID-19 belum berakhir, tetapi kehidupan harus terus berjalan. Apakah kita mau terus hidup dengan pembatasan? Mengisolasi diri di rumah terus- menerus? Sudah pasti jawabannya tidak. Tentunya kita ingin kembali bekerja, belajar, dan beribadah, serta bersosialisasi/beraktivitas agar bisa produktif di era pandemi ini. Jika hal tersebut tidak dilakukan, cepat atau lambat akan berdampak pada berbagai sektor, baik sosial, budaya, pertumbuhan ekonomi akan mengalami perlambatan, industri tidak berjalan, atau masyarakat kehilangan penghasilan. Untuk itu, masyarakat harus mulai beradaptasi dengan kebiasaan hidup baru atau disebut dengan ‘new normal life’, sebagaimana yang pernah dikatakan oleh Ketua Tim Pakar Gugus Percepatan Penanganan COVID-19, Bapak Wiku Adisasmito. New normal adalah perubahan perilaku untuk tetap melakukan aktivitas normal dengan ditambah menerapkan protokol kesehatan guna mencegah terjadinya penularan COVID-19. Secara sederhana, new normal ini hanya melanjutkan kebiasaan-kebiasaan yang selama ini dilakukan saat diberlakukannya karantina wilayah atau Pembatasan Sosial Berskala Besar (PSBB). Dengan diberlakukannya new normal, kita mulai melakukan aktifitas di luar rumah dengan tetap mematuhi protokol kesehatan yang telah diatur oleh pemerintah, yaitu memakai masker bila keluar dari rumah, sering mencuci tangan dengan sabun, dan tetap menjaga jarak serta menghindari kerumunan orang untuk mencegah penularan virus corona. Sejak mewabahnya COVID-19, guna menghindari terjadinya penularan, sebagian besar aktivitas dilakukan melalui daring (online) seperti kegiatan rapat, belajar mengajar.",

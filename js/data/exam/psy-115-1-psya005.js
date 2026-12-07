@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psya005'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "對具對立反抗症（oppositional defiant disorder）兒童之父母進行父母處理訓練（parentmanagement training, PMT）時，最可能遇到的困難為何？",
+   "q": "對具對立反抗症（oppositional defiant disorder）兒童之父母進行父母處理訓練（parent management training, PMT）時，最可能遇到的困難為何？",
    "o": [
     "父母可能認為療程中所教導的父母教養技巧過於簡單，因此終止療程",
     "父母可能無法意識到改變自己是教養子女行為的必要性",

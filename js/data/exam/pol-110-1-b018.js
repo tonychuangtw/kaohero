@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Safe navigation is more than just finding a vessel’s present location; it includes predicting futurelocations, route planning and collision ＿＿＿ .",
+   "q": "Safe navigation is more than just finding a vessel’s present location; it includes predicting future locations, route planning and collision ＿＿＿ .",
    "o": [
     "avatar",
     "avoidance",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b018'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Damage control training is ＿＿＿ by most seafarers, but the engineering staff are most experiencedin making lasting repairs.",
+   "q": "Damage control training is ＿＿＿ by most seafarers, but the engineering staff are most experienced in making lasting repairs.",
    "o": [
     "undergrown",
     "understrapped",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b018'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Unless fully equipped to perform search and rescue, no boats should be ＿＿＿ to initiate any rescueoperations.",
+   "q": "Unless fully equipped to perform search and rescue, no boats should be ＿＿＿ to initiate any rescue operations.",
    "o": [
     "deployed",
     "deposed",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "There is ＿＿＿ in the case of piracy, which means that any nation may pursue pirates on the highseas.",
+   "q": "There is ＿＿＿ in the case of piracy, which means that any nation may pursue pirates on the high seas.",
    "o": [
     "international convention",
     "universal jurisdiction",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b018'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "No high seas boarding & inspection scheme ＿＿＿ consideration if the expected level of contactbetween patrol vessels and fishing vessels is rare or nonexistent.",
+   "q": "No high seas boarding & inspection scheme ＿＿＿ consideration if the expected level of contact between patrol vessels and fishing vessels is rare or nonexistent.",
    "o": [
     "merits",
     "merges",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b018'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "An often overlooked goal for a comprehensive boarding & inspection scheme is to document thebusiness plan of the vessel ＿＿＿ .",
+   "q": "An often overlooked goal for a comprehensive boarding & inspection scheme is to document the business plan of the vessel ＿＿＿ .",
    "o": [
     "under surveillance",
     "in custody",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b018'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "All patrols should ＿＿＿ with a planning and briefing session for key participants to ensure thateveryone knows what to expect.",
+   "q": "All patrols should ＿＿＿ with a planning and briefing session for key participants to ensure that everyone knows what to expect.",
    "o": [
     "comment",
     "commend",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b018'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "A ship designer must know that the ＿＿＿ of the vessel is equal to the sum of the deadweight andthe lightweight tonnages.",
+   "q": "A ship designer must know that the ＿＿＿ of the vessel is equal to the sum of the deadweight and the lightweight tonnages.",
    "o": [
     "replacement",
     "impingement",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b018'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "An inspection performed on an authorized vessel could be ＿＿＿ by a minimum number ofoperational days within the regulatory area.",
+   "q": "An inspection performed on an authorized vessel could be ＿＿＿ by a minimum number of operational days within the regulatory area.",
    "o": [
     "triaged",
     "triangulated",
@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b018'] = {
     "The reforms to bring justice back may not be appreciated by all people.",
     "Racial bias is never an issue in the criminal trials in the US.",
     "The now-fired officer’s conduct was reasonable, and Floyd died from illegal drug use.",
-    "In order to rebuild the justice system in the US, we need to depend exclusively on the reform andeffort from the law enforcement."
+    "In order to rebuild the justice system in the US, we need to depend exclusively on the reform and effort from the law enforcement."
    ],
    "psg": "Members of jury have found former Minneapolis police officer guilty for the death of an African American, George Floyd. Floyd died on May 25, 2020 after the police officer held his knee against Floyd’s neck or upper body for nearly nine minutes. This police officer was accused of third-degree murder and second-degree manslaughter. This trial is probably one of the most closely watched trials in recent decades, because it involves a law enforcement officer; and Floyd’s death under the knee of this officer has reverberated around the world. Although, the jury members have announced that this police officer is guilty in all charges, this unfortunate incident and Floyd’s last words—I cannot breathe—have been deeply ingrained in the minds of American and have incited numerous marches, and protests across the country. Responding to the result of this trial, former US president, Barack Obama, asked this thought- provoking question: “Would justice be done” after we learned about the verdict of this trail? While this verdict may have somewhat uplifted the minds of Floyd’s family and is a necessary step on the road to justice, it is far from a sufficient one. According to Obama, true justice is “about much more than a single verdict in a single trial.” Obama argues that we cannot override what has happened, but it’s important for all citizens to recognize that millions of people of color live in fear that their next encounter with a police officer could be their last member trace. Obama maintained that all of us—in particular the people in education—have to start doing something that helps unite people of different colors and of different ethnic backgrounds. Additionally, Obama also posited that people in law and law enforcement have to follow through the concrete reforms that may incrementally eliminate racial bias in the criminal justice system and to ensure that full measure of justice that Floyd and so many others have been denied. Last but not least, policy makers have to start enacting laws that can expand the economic opportunities for those minority groups that have been too long marginalized. The above works may look trivial, thankless and difficult, but they are necessary to make the America the country US people believe in again.",
    "a": 0,
@@ -834,12 +834,12 @@ window.APP_EXAM_PAPERS['pol-110-1-b018'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Which statement can be added to the very end of the second paragraph without disrupting the flowof this passage?",
+   "q": "Which statement can be added to the very end of the second paragraph without disrupting the flow of this passage?",
    "o": [
-    "Americans reacted to this verdict violently as former Minneapolis police officer was found guiltyof the murder of George Floyd.",
-    "There are always bad apples in the police force; and we just need to swallow what happened toGeorge Floyd.",
-    "We can draw on the strength from millions of American people who protested and spoke up,shining a light on inequity and calling for change.",
-    "Floyd’s verdict has been criticized by law enforcement officials and advocates who fear it willhandicap police."
+    "Americans reacted to this verdict violently as former Minneapolis police officer was found guilty of the murder of George Floyd.",
+    "There are always bad apples in the police force; and we just need to swallow what happened to George Floyd.",
+    "We can draw on the strength from millions of American people who protested and spoke up, shining a light on inequity and calling for change.",
+    "Floyd’s verdict has been criticized by law enforcement officials and advocates who fear it will handicap police."
    ],
    "psg": "Members of jury have found former Minneapolis police officer guilty for the death of an African American, George Floyd. Floyd died on May 25, 2020 after the police officer held his knee against Floyd’s neck or upper body for nearly nine minutes. This police officer was accused of third-degree murder and second-degree manslaughter. This trial is probably one of the most closely watched trials in recent decades, because it involves a law enforcement officer; and Floyd’s death under the knee of this officer has reverberated around the world. Although, the jury members have announced that this police officer is guilty in all charges, this unfortunate incident and Floyd’s last words—I cannot breathe—have been deeply ingrained in the minds of American and have incited numerous marches, and protests across the country. Responding to the result of this trial, former US president, Barack Obama, asked this thought- provoking question: “Would justice be done” after we learned about the verdict of this trail? While this verdict may have somewhat uplifted the minds of Floyd’s family and is a necessary step on the road to justice, it is far from a sufficient one. According to Obama, true justice is “about much more than a single verdict in a single trial.” Obama argues that we cannot override what has happened, but it’s important for all citizens to recognize that millions of people of color live in fear that their next encounter with a police officer could be their last member trace. Obama maintained that all of us—in particular the people in education—have to start doing something that helps unite people of different colors and of different ethnic backgrounds. Additionally, Obama also posited that people in law and law enforcement have to follow through the concrete reforms that may incrementally eliminate racial bias in the criminal justice system and to ensure that full measure of justice that Floyd and so many others have been denied. Last but not least, policy makers have to start enacting laws that can expand the economic opportunities for those minority groups that have been too long marginalized. The above works may look trivial, thankless and difficult, but they are necessary to make the America the country US people believe in again.",
    "a": 2,

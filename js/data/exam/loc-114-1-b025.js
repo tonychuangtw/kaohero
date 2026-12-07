@@ -78,7 +78,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b025'] = {
    "q": "下列激素組合中，何者常用於母牛的發情同期化及繁殖障礙的治療？",
    "o": [
     "動情素（estrogen）與前列腺素（prostaglandin F2α, PGF2α）",
-    "促性腺激素釋放激素（gonadotropin-releasing hormone, GnRH）與排卵素（黃體生成素）（luteinizinghormone, LH）",
+    "促性腺激素釋放激素（gonadotropin-releasing hormone, GnRH）與排卵素（黃體生成素）（luteinizing hormone, LH）",
     "促性腺激素釋放激素與前列腺素",
     "動情素與排卵素（黃體生成素）"
    ],

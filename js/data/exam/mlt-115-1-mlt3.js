@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "將苯丙胺酸（phenylalanine）轉換成酪胺酸（tyrosine）的苯丙胺酸水解酶（phenylalaninehydroxylase）如果缺乏時，會產生下列那一種疾病？",
+   "q": "將苯丙胺酸（phenylalanine）轉換成酪胺酸（tyrosine）的苯丙胺酸水解酶（phenylalanine hydroxylase）如果缺乏時，會產生下列那一種疾病？",
    "o": [
     "苯丙酮尿症（phenylketonuria）",
     "酪胺酸尿症（tyrosinuria）",

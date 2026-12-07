@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "測定鹼性磷酸酶（alkaline phosphatase, ALP）的活性，可經由催化硝基苯酚磷酸鹽（ -nitrophenylpphosphate）產生黃色之硝基苯酚（ -nitrophenoxide）測得，何種磷酸根接受者（phosphate acceptor）可以加速磷酸酶酵素反應？",
+   "q": "測定鹼性磷酸酶（alkaline phosphatase, ALP）的活性，可經由催化硝基苯酚磷酸鹽（ -nitrophenyl pphosphate）產生黃色之硝基苯酚（ -nitrophenoxide）測得，何種磷酸根接受者（phosphate acceptor）可以加速磷酸酶酵素反應？",
    "o": [
     "AMP",
     "NADH",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "臨床上糖尿病併發慢性腎病變的早期診斷，可藉由分析病人尿液中 albumin 的濃度進行。ADA（AmericanDiabetes Association）所建議的 albumin/creatinine ratio 的 cutoff 值為何？",
+   "q": "臨床上糖尿病併發慢性腎病變的早期診斷，可藉由分析病人尿液中 albumin 的濃度進行。ADA（American Diabetes Association）所建議的 albumin/creatinine ratio 的 cutoff 值為何？",
    "o": [
     "30 μg/mg urine creatinine",
     "80 μg/mg urine creatinine",
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "50可用來表示血中血紅素與氧的親和性，影響的因素包括 pH 值、溫度、二氧化碳分壓（ CO2）及 2,3-DPGP等，下列何者可使 50值增加？",
+   "q": "50可用來表示血中血紅素與氧的親和性，影響的因素包括 pH 值、溫度、二氧化碳分壓（ CO2）及 2,3-DPG P等，下列何者可使 50值增加？",
    "o": [
     "pH值下降p",
     "CO2下降",
@@ -916,7 +916,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列那個維生素主要透過鈉離子依賴性多維生素轉運蛋白（sodium-dependent multivitamin transporter,SMVT）進行細胞內運輸並受到泛酸（pantothenic acid）的競爭？",
+   "q": "下列那個維生素主要透過鈉離子依賴性多維生素轉運蛋白（sodium-dependent multivitamin transporter, SMVT）進行細胞內運輸並受到泛酸（pantothenic acid）的競爭？",
    "o": [
     "維生素 A",
     "維生素 D",

@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b023'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "關於動態隨機存取記憶體（dynamic random access memory，簡稱 DRAM）和靜態隨機存取記憶體（staticrandom access memory，簡稱 SRAM）之比較，下列說明何者錯誤？",
+   "q": "關於動態隨機存取記憶體（dynamic random access memory，簡稱 DRAM）和靜態隨機存取記憶體（static random access memory，簡稱 SRAM）之比較，下列說明何者錯誤？",
    "o": [
     "SRAM 以正反器（Flip-flop gate）儲存資料，而 DRAM 以電容器（Capacitor）儲存資料",
     "在相同的晶片面積下，DRAM 的儲存容量大於 SRAM",

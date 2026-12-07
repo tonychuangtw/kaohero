@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['nur-113-1-nur3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "陳先生因肝硬化、嚴重腹水，出現呼吸急促、意識混亂的情形，由家人送往醫院接受治療，於實驗室檢查中，可能出現下列何種結果？①ALT：80 U/L、AST：55 U/L ②albumin 4.0 gm/dL ③prothrombin time 5sec ④ammonia 120 mg/dL",
+   "q": "陳先生因肝硬化、嚴重腹水，出現呼吸急促、意識混亂的情形，由家人送往醫院接受治療，於實驗室檢查中，可能出現下列何種結果？①ALT：80 U/L、AST：55 U/L ②albumin 4.0 gm/dL ③prothrombin time 5 sec ④ammonia 120 mg/dL",
    "o": [
     "①②",
     "①④",

@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A forest fire has recently ＿＿＿ in California. It has claimed two lives and caused some damage to thenatural resources nearby.",
+   "q": "A forest fire has recently ＿＿＿ in California. It has claimed two lives and caused some damage to the natural resources nearby.",
    "o": [
     "gone through",
     "broken out",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "If affordable and autonomous ride-sharing is made available to people, individual vehicle ownershipcould ＿＿＿ , especially in metropolitan areas.",
+   "q": "If affordable and autonomous ride-sharing is made available to people, individual vehicle ownership could ＿＿＿ , especially in metropolitan areas.",
    "o": [
     "privatize",
     "prevail",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "If you’re designing your dream kitchen, tools that allow you to ＿＿＿ different design ideas on thecomputer are essential to the success of your plans.",
+   "q": "If you’re designing your dream kitchen, tools that allow you to ＿＿＿ different design ideas on the computer are essential to the success of your plans.",
    "o": [
     "authorize",
     "eliminate",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Great speakers would agree on the idea that ＿＿＿ is an asset. More often than not, long talks end up boringthe audience.",
+   "q": "Great speakers would agree on the idea that ＿＿＿ is an asset. More often than not, long talks end up boring the audience.",
    "o": [
     "brevity",
     "geniality",

@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "使用彩色都卜勒超音波進行相同管徑血管之流速測量，下列何種流場將有最大的都卜勒偏移變異性（Dopplershift variance）？",
+   "q": "使用彩色都卜勒超音波進行相同管徑血管之流速測量，下列何種流場將有最大的都卜勒偏移變異性（Doppler shift variance）？",
    "o": [
     "紊流（turbulent flow）",
     "柱流（plug flow）",

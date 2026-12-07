@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方Nhà hát Red Houselà một di tích lịch sử ở Đài Bắc, Đài Loan, được xây dựng vào năm 1908 dưới thời caitrị của Nhật Bản và được bị thiết kế bởi chính nhà kiến trúc của Nhật Bản Kondo Juro.",
+   "q": "在以下句子尋找錯誤的地方Nhà hát Red Houselà một di tích lịch sử ở Đài Bắc, Đài Loan, được xây dựng vào năm 1908 dưới thời cai trị của Nhật Bản và được bị thiết kế bởi chính nhà kiến trúc của Nhật Bản Kondo Juro.",
    "o": [
     "di tích lịch sử",
     "thời cai trị",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方Nếu bạn là một nhiếp ảnh gia, chắc chắn thì những bức ảnh chụp ở Tamsui sẽ làm bạn hài lòng vì Tamsuikhông chỉ nổi tiếng với vẻ đẹp thiên nhiên mà còn bởi rất nhiều bảo tàng, cửa hàng và những khu chợ sầmuất.",
+   "q": "在以下句子尋找錯誤的地方Nếu bạn là một nhiếp ảnh gia, chắc chắn thì những bức ảnh chụp ở Tamsui sẽ làm bạn hài lòng vì Tamsui không chỉ nổi tiếng với vẻ đẹp thiên nhiên mà còn bởi rất nhiều bảo tàng, cửa hàng và những khu chợ sầm uất.",
    "o": [
     "chắc chắn thì",
     "sẽ làm",
@@ -1118,11 +1118,11 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Trong bài viết có nhắc đến mấy chợ đêm nổi tiếng, là chợ nào? Mấy trung tâm mua sắm lớn nhất ở ĐàiLoan, hãy kể tên những trung tâm đó.",
+   "q": "Trong bài viết có nhắc đến mấy chợ đêm nổi tiếng, là chợ nào? Mấy trung tâm mua sắm lớn nhất ở Đài Loan, hãy kể tên những trung tâm đó.",
    "o": [
-    "Ba chợ đêm nổi tiếng là Thụy Phong, Tân Khuất Giang và Lục hợp.Hai trung tâm mua sắm lớn nhất là trung tâm Dream Mall, E-DA WORLD.",
-    "Bốn chợ đêm là Thụy Phong và Lục hợp.Hai trung tâm mua sắm lớn nhất là trung tâm Dream Mall, WORL.",
-    "Hai chợ đêm là Lục Hợp và Tân Khuất Giang.Hai trung tâm mua sắm lớn nhất là trung tâm Dream WORL.",
+    "Ba chợ đêm nổi tiếng là Thụy Phong, Tân Khuất Giang và Lục hợp. Hai trung tâm mua sắm lớn nhất là trung tâm Dream Mall, E-DA WORLD.",
+    "Bốn chợ đêm là Thụy Phong và Lục hợp. Hai trung tâm mua sắm lớn nhất là trung tâm Dream Mall, WORL.",
+    "Hai chợ đêm là Lục Hợp và Tân Khuất Giang. Hai trung tâm mua sắm lớn nhất là trung tâm Dream WORL.",
     "Không nhắc đến chợ đêm và trung tâm mua sắm nào."
    ],
    "a": 0,

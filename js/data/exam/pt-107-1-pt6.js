@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "一位60公斤男性執行6 MET的慢跑運動，每天40分鐘，一週3天，則其一週累積運動總量（exercisevolume）為多少？",
+   "q": "一位60公斤男性執行6 MET的慢跑運動，每天40分鐘，一週3天，則其一週累積運動總量（exercise volume）為多少？",
    "o": [
     "18 MET-min·week⁻¹",
     "240 MET-min·week⁻¹",
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "有關風濕性疾病或關節炎的運動處方，下列何者正確？①從事運動訓練前應該接受最大運動測試（maximalexercise testing）得出最大運動強度及運動反應，以設計有氧運動強度 ②訓練中應先重視運動強度以確保訓練效果，往後再考慮增加運動持續時間 ③運動處方應包含肌力訓練，從事肌力訓練時，訓練強度可從1RM的10%開始 ④為有效放鬆肌肉而從事水中運動時，水溫應控制在人體體溫左右，約攝氏35～37度 ⑤肌力訓練若有明顯疼痛時，可從最大自主等長收縮（maximal voluntary isometric contraction）開始訓練，再逐步進行到動態訓練（dynamic training）",
+   "q": "有關風濕性疾病或關節炎的運動處方，下列何者正確？①從事運動訓練前應該接受最大運動測試（maximal exercise testing）得出最大運動強度及運動反應，以設計有氧運動強度 ②訓練中應先重視運動強度以確保訓練效果，往後再考慮增加運動持續時間 ③運動處方應包含肌力訓練，從事肌力訓練時，訓練強度可從1RM的10%開始 ④為有效放鬆肌肉而從事水中運動時，水溫應控制在人體體溫左右，約攝氏35～37度 ⑤肌力訓練若有明顯疼痛時，可從最大自主等長收縮（maximal voluntary isometric contraction）開始訓練，再逐步進行到動態訓練（dynamic training）",
    "o": [
     "僅①③",
     "僅②④",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "此流速－容積圖（flow-volume loop）中，A是TLC（total lung capacity），則FRC（functional residualcapacity）是那一點？",
+   "q": "此流速－容積圖（flow-volume loop）中，A是TLC（total lung capacity），則FRC（functional residual capacity）是那一點？",
    "o": [
     "E",
     "B",

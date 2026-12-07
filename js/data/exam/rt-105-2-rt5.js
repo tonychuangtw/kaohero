@@ -129,7 +129,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "臨床鑑別診斷急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）與心因性肺水腫（cardiogenic pulmonaryedema），最重要的是？",
+   "q": "臨床鑑別診斷急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）與心因性肺水腫（cardiogenic pulmonary edema），最重要的是？",
    "o": [
     "病史詢問與理學檢查",
     "胸腔X光",
@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "呼吸調控 （breathing control） 可以有效改善阻塞性呼吸道疾病患者臨床症狀，下列那些敘述正確？ ①COPD 患者坐下身體往前傾，主要目的是增加呼吸輔助肌 （accessory muscle） 的收縮，減少喘的感覺 ② 噘嘴氏呼吸 （ pursed-lipbreathing）可增加吐氣時呼吸道正壓，減少小氣道提前塌陷 ③COPD患者吐氣期使用PEP（positive expiratory pressure）訓練，易增加氣體貯留，加重呼吸肌肉負擔 ④COPD患者洗澡時特別喘，一部分是空氣潮濕增加呼吸道亂流與阻力，一部分是因洗澡動作病人無法有效用橫膈膜呼吸",
+   "q": "呼吸調控 （breathing control） 可以有效改善阻塞性呼吸道疾病患者臨床症狀，下列那些敘述正確？ ①COPD 患者坐下身體往前傾，主要目的是增加呼吸輔助肌 （accessory muscle） 的收縮，減少喘的感覺 ② 噘嘴氏呼吸 （ pursed-lip breathing）可增加吐氣時呼吸道正壓，減少小氣道提前塌陷 ③COPD患者吐氣期使用PEP（positive expiratory pressure）訓練，易增加氣體貯留，加重呼吸肌肉負擔 ④COPD患者洗澡時特別喘，一部分是空氣潮濕增加呼吸道亂流與阻力，一部分是因洗澡動作病人無法有效用橫膈膜呼吸",
    "o": [
     "①②③",
     "僅①④",
@@ -811,7 +811,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "使用呼吸器的病患，下列何者為侵入性黴菌感染（invasive fungal infection）的危險因子？①慢性阻塞性肺病（chronicobstructive pulmonary disease，COPD） ②急性腎衰竭 ③胃腸道手術後 ④使用全靜脈營養（total parenteral nutrition，TPN） ⑤血小板數目低下（thrombocytopenia） ⑥使用廣效性抗生素",
+   "q": "使用呼吸器的病患，下列何者為侵入性黴菌感染（invasive fungal infection）的危險因子？①慢性阻塞性肺病（chronic obstructive pulmonary disease，COPD） ②急性腎衰竭 ③胃腸道手術後 ④使用全靜脈營養（total parenteral nutrition，TPN） ⑤血小板數目低下（thrombocytopenia） ⑥使用廣效性抗生素",
    "o": [
     "僅②③④",
     "僅①②④⑥",

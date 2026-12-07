@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['opt-107-2-opt4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "鏡框尺寸 A=50 mm、B=30 mm、DBL=18 mm、PD=62 mm、無框的 ED=70 mm，下列敘述何者正確？〔A：鏡框水平長度（horizontal boxing length）；B：鏡框垂直長度（vertical boxing length）；DBL：鼻距（distancebetween lens）；PD：瞳距（pupil distance）；ED：有效直徑（effective diameter）〕",
+   "q": "鏡框尺寸 A=50 mm、B=30 mm、DBL=18 mm、PD=62 mm、無框的 ED=70 mm，下列敘述何者正確？〔A：鏡框水平長度（horizontal boxing length）；B：鏡框垂直長度（vertical boxing length）；DBL：鼻距（distance between lens）；PD：瞳距（pupil distance）；ED：有效直徑（effective diameter）〕",
    "o": [
     "鏡框的中心距 DBC（distance between centers）為 48 mm",
     "右眼鏡片的光學中心（optical center）在鏡框的幾何中心（geometrical center）的內側 6 mm",

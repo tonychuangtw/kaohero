@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Coast Guard Administration plays a vital role in national ＿＿＿ of which the jurisdiction coversthe waters surrounding Kinmen, Matzu, Penghu, and the main island of Taiwan.",
+   "q": "Coast Guard Administration plays a vital role in national ＿＿＿ of which the jurisdiction covers the waters surrounding Kinmen, Matzu, Penghu, and the main island of Taiwan.",
    "o": [
     "security",
     "efficiency",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b018'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "One of the Coast Guard Administration missions is to investigate the ＿＿＿ to prevent people frommoving goods illegally into or out of the country.",
+   "q": "One of the Coast Guard Administration missions is to investigate the ＿＿＿ to prevent people from moving goods illegally into or out of the country.",
    "o": [
     "stowaways",
     "contagion",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b018'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Protection and conservation of the maritime ＿＿＿ e.g. coral reef, with its associated marine lifeand the rocks and sand found in the area, is also one of the functions assumed by the Coast GuardAdministration.",
+   "q": "Protection and conservation of the maritime ＿＿＿ e.g. coral reef, with its associated marine life and the rocks and sand found in the area, is also one of the functions assumed by the Coast Guard Administration.",
    "o": [
     "pursuit",
     "commence",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "According to Republic of China laws, the ＿＿＿ zone of the Republic of China is the sea areaadjacent to the outer limits of its territorial sea and to a distance of twenty-four nautical milesmeasured from the baseline.",
+   "q": "According to Republic of China laws, the ＿＿＿ zone of the Republic of China is the sea area adjacent to the outer limits of its territorial sea and to a distance of twenty-four nautical miles measured from the baseline.",
    "o": [
     "contiguous",
     "global",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b018'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "In order to protect the rights of the nation’s fishing industry in international waters, Coast GuardAdministration conducts regular fishery ＿＿＿ .",
+   "q": "In order to protect the rights of the nation’s fishing industry in international waters, Coast Guard Administration conducts regular fishery ＿＿＿ .",
    "o": [
     "depredation",
     "spoliation",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b018'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "When National Rescue Command Center (NRCC) receives and verifies a ＿＿＿ call, Coast GuardAdministration and various agencies relative to maritime search and rescue will be alerted to takeactions in accordance with the standard operation procedures of \"Executive Yuan National RescueCommand Center Operations Manual\".",
+   "q": "When National Rescue Command Center (NRCC) receives and verifies a ＿＿＿ call, Coast Guard Administration and various agencies relative to maritime search and rescue will be alerted to take actions in accordance with the standard operation procedures of \"Executive Yuan National Rescue Command Center Operations Manual\".",
    "o": [
     "routine",
     "groove",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b018'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "NAVTEX is an international automated medium frequency (518 kHz) direct-printing service fordelivery of navigational and ＿＿＿ warnings and forecasts, as well as urgent marine safetyinformation to ships.",
+   "q": "NAVTEX is an international automated medium frequency (518 kHz) direct-printing service for delivery of navigational and ＿＿＿ warnings and forecasts, as well as urgent marine safety information to ships.",
    "o": [
     "stability",
     "practicable",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b018'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Coast Guard Administration is a ＿＿＿ agency to execute regulations to enhance national securityby discovering, deterring, rehabilitating, or punishing people who violate the rules and norms.",
+   "q": "Coast Guard Administration is a ＿＿＿ agency to execute regulations to enhance national security by discovering, deterring, rehabilitating, or punishing people who violate the rules and norms.",
    "o": [
     "standard implementation",
     "principle execution",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b018'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "One of the Coast Guard Administration duties regarding environmental protection is to avert theintroduction of invasive ＿＿＿ into the maritime environment, stop unauthorized ocean dumping,and prevent oil and chemical spills.",
+   "q": "One of the Coast Guard Administration duties regarding environmental protection is to avert the introduction of invasive ＿＿＿ into the maritime environment, stop unauthorized ocean dumping, and prevent oil and chemical spills.",
    "o": [
     "vegetation",
     "flora",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b018'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Ship ＿＿＿ in restricted areas undertaken by Coast Guard Administration ensures that any illegalactivities will not take place onboard vessels.",
+   "q": "Ship ＿＿＿ in restricted areas undertaken by Coast Guard Administration ensures that any illegal activities will not take place onboard vessels.",
    "o": [
     "inspection",
     "maintenance",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b018'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "The ship is on fire and the crew members onboard the ship require ＿＿＿ because the smoke istoxic.",
+   "q": "The ship is on fire and the crew members onboard the ship require ＿＿＿ because the smoke is toxic.",
    "o": [
     "ballast water",
     "fuel oil",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b018'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Some psychologists ＿＿＿ that bystanders would not help a victim when there are many peoplearound.",
+   "q": "Some psychologists ＿＿＿ that bystanders would not help a victim when there are many people around.",
    "o": [
     "correlated",
     "adhered",

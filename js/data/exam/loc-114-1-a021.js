@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a021'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "The film highlighted the struggles and ＿＿＿ of immigrants as they adapted to life in difficultsurroundings.",
+   "q": "The film highlighted the struggles and ＿＿＿ of immigrants as they adapted to life in difficult surroundings.",
    "o": [
     "luxury",
     "coziness",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a021'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "This chemical compound produces toxic micro-organisms, and they will ＿＿＿ the growth of certainplants.",
+   "q": "This chemical compound produces toxic micro-organisms, and they will ＿＿＿ the growth of certain plants.",
    "o": [
     "descend",
     "migrate",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a021'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "The charity event was organized to ＿＿＿ funds for those local orphanages which lack even basicfacilities.",
+   "q": "The charity event was organized to ＿＿＿ funds for those local orphanages which lack even basic facilities.",
    "o": [
     "raise",
     "deplete",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a021'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Environmental groups are making great efforts to ＿＿＿ harmful plastic usage, encouraging sustainablepractices to protect oceans and wildlife from further damage.",
+   "q": "Environmental groups are making great efforts to ＿＿＿ harmful plastic usage, encouraging sustainable practices to protect oceans and wildlife from further damage.",
    "o": [
     "abolish",
     "counsel",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a021'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Because the company’s old elevator hadn’t been inspected in years, the manager worried it could becomea serious ＿＿＿ if someone got injured.",
+   "q": "Because the company’s old elevator hadn’t been inspected in years, the manager worried it could become a serious ＿＿＿ if someone got injured.",
    "o": [
     "profit",
     "legacy",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a021'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "The events in the story are told ＿＿＿ , starting with the character’s childhood and ending with hisadulthood.",
+   "q": "The events in the story are told ＿＿＿ , starting with the character’s childhood and ending with his adulthood.",
    "o": [
     "accidentally",
     "chronologically",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a021'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "The rapid evolution of robot technology presents significant ＿＿＿ to our current legal and ethicalframeworks.",
+   "q": "The rapid evolution of robot technology presents significant ＿＿＿ to our current legal and ethical frameworks.",
    "o": [
     "charities",
     "outlets",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a021'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "The statue stood in a ＿＿＿ spot at the center of the park, where all visitors could see it the momentthey entered through the main gate.",
+   "q": "The statue stood in a ＿＿＿ spot at the center of the park, where all visitors could see it the moment they entered through the main gate.",
    "o": [
     "vague",
     "distant",

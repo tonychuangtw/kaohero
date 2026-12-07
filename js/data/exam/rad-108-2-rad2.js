@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "1.0 MeV光子與物質作用時，平均能量轉移（average energy transfer）≧平均能量吸收（average energyabsorption）之現象有多種原因，下列何者與此現象之原因最不相關？",
+   "q": "1.0 MeV光子與物質作用時，平均能量轉移（average energy transfer）≧平均能量吸收（average energy absorption）之現象有多種原因，下列何者與此現象之原因最不相關？",
    "o": [
     "二次電子逸出靶外",
     "二次電子產生的制動輻射逸出靶外",
@@ -147,7 +147,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "鎢元素K層的束縛能為69 keV、L層束縛能為12 keV、M層束縛能為2.5 keV，下列何者之奧杰電子（Augerelectron）動能最大？",
+   "q": "鎢元素K層的束縛能為69 keV、L層束縛能為12 keV、M層束縛能為2.5 keV，下列何者之奧杰電子（Auger electron）動能最大？",
    "o": [
     "KLL",
     "KLM",
@@ -904,7 +904,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "輻射造成染色體的變異有那些？①末端欠失（terminal deletion） ②介在（間隙）欠失（interstitialdeletion） ③環型變異（ring） ④雙中節型變異（dicentrics）",
+   "q": "輻射造成染色體的變異有那些？①末端欠失（terminal deletion） ②介在（間隙）欠失（interstitial deletion） ③環型變異（ring） ④雙中節型變異（dicentrics）",
    "o": [
     "僅②④",
     "①②③④",

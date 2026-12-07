@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "先天性心臟病患者，胸部CT angiography顯示全肺靜脈迴流異常（total anomalous pulmonary venous return,TAPVR）如下圖所示。此影像是用何種後處理技術？",
+   "q": "先天性心臟病患者，胸部CT angiography顯示全肺靜脈迴流異常（total anomalous pulmonary venous return, TAPVR）如下圖所示。此影像是用何種後處理技術？",
    "o": [
     "maximum intensity projection（MIP）",
     "minimum intensity projection（MinIP）",
@@ -1039,7 +1039,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "為使操作放射師能觀測透視的輻射劑量輸出，在美國FDA要求下於2006年後生產的透視機組，應提供那些設備或數據供使用？①dose area product（DAP） ②cumulative total dose（CTD） ③high-level dosedetective（HLD） ④entrance skin dose detective（ESDD）",
+   "q": "為使操作放射師能觀測透視的輻射劑量輸出，在美國FDA要求下於2006年後生產的透視機組，應提供那些設備或數據供使用？①dose area product（DAP） ②cumulative total dose（CTD） ③high-level dose detective（HLD） ④entrance skin dose detective（ESDD）",
    "o": [
     "僅③④",
     "僅①②",

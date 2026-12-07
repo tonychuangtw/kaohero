@@ -151,7 +151,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent1'] = {
     "莖突舌肌（styloglossus muscle）起源於莖突後方，可使舌頭前進和下降",
     "頦舌肌（genioglossus muscle）起源於下顎骨聯合處後方，是外舌肌群中最強壯的肌肉",
     "舌骨舌肌（hyoglossus muscle）可作為吞嚥及說話時分離口腔及咽腔的括約肌",
-    "腭舌肌（palatoglossus muscle）可使舌頭下壓，支配神經為舌下神經（hypoglossalnerve）"
+    "腭舌肌（palatoglossus muscle）可使舌頭下壓，支配神經為舌下神經（hypoglossal nerve）"
    ],
    "a": 1,
    "exp": "✅ (B) 頦舌肌起自下顎聯合部內側的上頦棘，呈扇形展開，是外舌肌中最粗大有力的一條，負責把舌頭伸出。\n❌ (A) 莖突舌肌起自莖突「前外側」，作用是把舌頭往後上方拉。\n❌ (C) 作為口腔與咽腔括約肌的是腭舌肌（形成腭舌弓）。\n❌ (D) 腭舌肌由迷走神經經咽叢支配，不是舌下神經。\n📚 出處：Gray's Anatomy，舌肌章節"
@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "顏面外傷後，病人主訴下顎舌側及下唇區域麻痺，則該病人有可能是傷到下列那些神經？①頰神經（buccal nerve） ②舌神經（lingual nerve）③下齒槽神經（inferior alveolarnerve） ④耳顳神經（auriculotemporal nerve）",
+   "q": "顏面外傷後，病人主訴下顎舌側及下唇區域麻痺，則該病人有可能是傷到下列那些神經？①頰神經（buccal nerve） ②舌神經（lingual nerve）③下齒槽神經（inferior alveolar nerve） ④耳顳神經（auriculotemporal nerve）",
    "o": [
     "①②③",
     "①③④",
@@ -797,7 +797,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent1'] = {
     "齒濾泡（dental follicle）的外胚間葉細胞（ectomesenchymal cells）分化形成造牙骨質細胞",
     "赫威氏上皮根鞘（Hertwig's epithelial root sheath）的一些細胞可能直接轉型（transform）成造牙骨質細胞",
     "在細胞性牙骨質（cellular cementum），造牙骨質細胞陷入腔隙（lacunae）內稱為牙骨質細胞（cementocytes）",
-    "造牙骨質細胞具有少量的粒線體（mitochondria）及不發達的高爾基氏體（Golgiapparatus）與顆粒性內質網（granular endoplasmic reticulum）"
+    "造牙骨質細胞具有少量的粒線體（mitochondria）及不發達的高爾基氏體（Golgi apparatus）與顆粒性內質網（granular endoplasmic reticulum）"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤在此。活躍的造牙骨質細胞是合成型細胞，具有「豐富」的粒線體、發達的高爾基體與粗糙內質網。\n❌ (A) 正確。它們由齒濾泡的外胚間葉細胞分化而來。\n❌ (B) 正確。部分根鞘上皮細胞可經上皮間葉轉換成為造牙骨質細胞。\n❌ (C) 正確。被自己分泌的基質包埋後成為牙骨質細胞。\n📚 出處：Ten Cate's Oral Histology，牙骨質章節"

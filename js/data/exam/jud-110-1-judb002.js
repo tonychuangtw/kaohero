@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['jud-110-1-judb002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Understanding the ＿＿＿ to health that flies pose is important to help prevent the transmission of dangerousdiseases and bacteria.",
+   "q": "Understanding the ＿＿＿ to health that flies pose is important to help prevent the transmission of dangerous diseases and bacteria.",
    "o": [
     "insurance",
     "trend",

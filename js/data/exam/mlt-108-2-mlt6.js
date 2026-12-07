@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為EMB agar中，革蘭氏陽性菌生長抑制劑？ ① methylene blue ② eosin Y ③ bile salt ④ dipotassiumphosphate",
+   "q": "下列何者為EMB agar中，革蘭氏陽性菌生長抑制劑？ ① methylene blue ② eosin Y ③ bile salt ④ dipotassium phosphate",
    "o": [
     "①②",
     "②③",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列何種生化特性可區別克雷伯氏肺炎桿菌（Klebsiella pneumoniae）及產氣腸桿菌（Enterobacteraerogenes）？",
+   "q": "下列何種生化特性可區別克雷伯氏肺炎桿菌（Klebsiella pneumoniae）及產氣腸桿菌（Enterobacter aerogenes）？",
    "o": [
     "KIA培養基的反應",
     "Voges-Proskauer 的反應",

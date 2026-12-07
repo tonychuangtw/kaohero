@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d013'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "prossimi decenni la popolazione di Taiwan diminuirà sensibilmente a causa del basso tasso dinatalità.",
+   "q": "prossimi decenni la popolazione di Taiwan diminuirà sensibilmente a causa del basso tasso di natalità.",
    "o": [
     "Tra",
     "Entro",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Nel 2009 il Festival Cinematografico di Taipei ha dedicato ampio ＿＿＿ a una rassegna dei film delregista Hu Jinquan.",
+   "q": "Nel 2009 il Festival Cinematografico di Taipei ha dedicato ampio ＿＿＿ a una rassegna dei film del regista Hu Jinquan.",
    "o": [
     "spazio",
     "luogo",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d013'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Dato che aveva una riunione importante, è dovuto andare in ufficio anche oggi, ＿＿＿ non ne avesseproprio voglia.",
+   "q": "Dato che aveva una riunione importante, è dovuto andare in ufficio anche oggi, ＿＿＿ non ne avesse proprio voglia.",
    "o": [
     "sebbene",
     "comunque",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d013'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Ho telefonato all’albergo ＿＿＿ andremo la prossima settimana per assicurarmi che la nostra camera siavista mare.",
+   "q": "Ho telefonato all’albergo ＿＿＿ andremo la prossima settimana per assicurarmi che la nostra camera sia vista mare.",
    "o": [
     "quando",
     "a cui",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d013'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Riempire per tre quarti la parte inferiore della caffettiera di acqua fredda, posizionare il filtro e riempirlo dicaffè, avvitare bene la parte superiore e mettere la caffettiera sul fornello a fiamma bassa.",
+   "q": "Riempire per tre quarti la parte inferiore della caffettiera di acqua fredda, posizionare il filtro e riempirlo di caffè, avvitare bene la parte superiore e mettere la caffettiera sul fornello a fiamma bassa.",
    "o": [
     "Sono le istruzioni per preparare il caffè.",
     "Sono le istruzioni per pulire la caffettiera.",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d013'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Buongiorno, sono spiacente, ma vorrei disdire la prenotazione di un tavolo per due che avevo fatto perdomani sera.",
+   "q": "Buongiorno, sono spiacente, ma vorrei disdire la prenotazione di un tavolo per due che avevo fatto per domani sera.",
    "o": [
     "Telefoni a un ristorante per annullare la prenotazione di un tavolo.",
     "Telefoni a un ristorante per prenotare un tavolo.",

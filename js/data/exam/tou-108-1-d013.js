@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Appena sono arrivato all’aeroporto il mio amico è ＿＿＿ a prendermi con la suafamiglia.",
+   "q": "Appena sono arrivato all’aeroporto il mio amico è ＿＿＿ a prendermi con la sua famiglia.",
    "o": [
     "andato",
     "venuto",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Mio suocero ama trascorrere le vacanze pasquali sempre in questo luogo, ma si trattadavvero di un posto ＿＿＿ ! Chissà perché ci è così affezionato.",
+   "q": "Mio suocero ama trascorrere le vacanze pasquali sempre in questo luogo, ma si tratta davvero di un posto ＿＿＿ ! Chissà perché ci è così affezionato.",
    "o": [
     "chiunque",
     "ovunque",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Sono stato tutto il giorno a casa a ＿＿＿ a mia nonna che metteva in ordine le suevecchie foto.",
+   "q": "Sono stato tutto il giorno a casa a ＿＿＿ a mia nonna che metteva in ordine le sue vecchie foto.",
    "o": [
     "accompagnare",
     "far compagnia",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Ho letto una ＿＿＿ , scritta da alcuni esperti, sull’influenza che le superstizionihanno tutt’oggi sulla vita quotidiana a Taiwan.",
+   "q": "Ho letto una ＿＿＿ , scritta da alcuni esperti, sull’influenza che le superstizioni hanno tutt’oggi sulla vita quotidiana a Taiwan.",
    "o": [
     "intervista",
     "ricerca",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Il cameriere si è dimostrato molto poco ＿＿＿ ieri. Ad ogni nostra richiestasembrava rispondere con aria distaccata e a tratti quasi indispettita.",
+   "q": "Il cameriere si è dimostrato molto poco ＿＿＿ ieri. Ad ogni nostra richiesta sembrava rispondere con aria distaccata e a tratti quasi indispettita.",
    "o": [
     "dispositivo",
     "dispensabile",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Una buona guida dovrebbe avere un’adeguata ＿＿＿ sia sugli aspetti pratici che suquelli teorici dei luoghi che presenta.",
+   "q": "Una buona guida dovrebbe avere un’adeguata ＿＿＿ sia sugli aspetti pratici che su quelli teorici dei luoghi che presenta.",
    "o": [
     "educazione",
     "istruzione",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Chiunque soggiornerà nel nostro albergo nel periodo compreso tra il capodannocinese e la festa delle lanterne riceverà ＿＿＿ dei «dittici del nuovo anno»[chunlian] da appendere ai lati della porta di casa.",
+   "q": "Chiunque soggiornerà nel nostro albergo nel periodo compreso tra il capodanno cinese e la festa delle lanterne riceverà ＿＿＿ dei «dittici del nuovo anno»[chunlian] da appendere ai lati della porta di casa.",
    "o": [
     "in omaggio",
     "compresi",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "L’agricoltura ＿＿＿ , cioè quella che rifiuta l’uso di pesticidi e medicinali vari, èormai una realtà molto importante.",
+   "q": "L’agricoltura ＿＿＿ , cioè quella che rifiuta l’uso di pesticidi e medicinali vari, è ormai una realtà molto importante.",
    "o": [
     "naturale",
     "organica",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Prima di iniziare il giro della città è ＿＿＿ appuntarsi i luoghi che vogliamovisitare.",
+   "q": "Prima di iniziare il giro della città è ＿＿＿ appuntarsi i luoghi che vogliamo visitare.",
    "o": [
     "bene",
     "bello",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "La persona che cercate è un ＿＿＿ di pecore, abita nella seconda fattoria dopo ilvalico.",
+   "q": "La persona che cercate è un ＿＿＿ di pecore, abita nella seconda fattoria dopo il valico.",
    "o": [
     "agricoltore",
     "allevatore",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Il tofu e vari altri prodotti a ＿＿＿ di soia hanno un uso sempre più comune nellacucina occidentale.",
+   "q": "Il tofu e vari altri prodotti a ＿＿＿ di soia hanno un uso sempre più comune nella cucina occidentale.",
    "o": [
     "principio",
     "gusto",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Non mi hanno fatto salire sul treno perché ＿＿＿ con me il mio gatto, naturalmentein gabbia.",
+   "q": "Non mi hanno fatto salire sul treno perché ＿＿＿ con me il mio gatto, naturalmente in gabbia.",
    "o": [
     "ho avuto",
     "avevo avuto",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Molti sociologi ritengono che il Buddismo a Taiwan ＿＿＿ in crescita soprattuttotra le giovani generazioni.",
+   "q": "Molti sociologi ritengono che il Buddismo a Taiwan ＿＿＿ in crescita soprattutto tra le giovani generazioni.",
    "o": [
     "sarebbe",
     "siano",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Luigi è tanto stimato nel suo lavoro ＿＿＿ Mario è considerato poco competente einaffidabile.",
+   "q": "Luigi è tanto stimato nel suo lavoro ＿＿＿ Mario è considerato poco competente e inaffidabile.",
    "o": [
     "senza che",
     "dato che",
@@ -929,12 +929,12 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Si organizzano gite della durata di un’intera giornata alla scoperta della Montagna diGiada [Yu Shan].",
+   "q": "Si organizzano gite della durata di un’intera giornata alla scoperta della Montagna di Giada [Yu Shan].",
    "o": [
-    "È l’avviso che leggi all’inizio del sentiero escursionistico principale per laMontagna di Giada.",
+    "È l’avviso che leggi all’inizio del sentiero escursionistico principale per la Montagna di Giada.",
     "Un tuo amico ti propone di organizzare un’escursione insieme.",
-    "Stai chiedendo all’impiegata di un ufficio informazioni quanto tempo ci vuole perorganizzare una gita giornaliera.",
-    "È un annuncio che pubblicizza escursioni montane con partenza la mattina eritorno entro la sera."
+    "Stai chiedendo all’impiegata di un ufficio informazioni quanto tempo ci vuole per organizzare una gita giornaliera.",
+    "È un annuncio che pubblicizza escursioni montane con partenza la mattina e ritorno entro la sera."
    ],
    "a": 3,
    "exp": "✅ (D) si organizzano 是招攬顧客的廣告用語，「為期一整天的行程」正對應「早上出發、當晚返回」的一日遊宣傳。\n❌ (A) 步道入口的告示提供的是路線或安全須知，不會招攬行程。\n❌ (B) 朋友邀約會用第一人稱（organizziamo、andiamo）。\n❌ (C) 這是陳述句不是提問，也沒有問籌備一趟行程要多久。\n📚 出處：情境判讀：廣告中的 si passivante（si organizzano gite）"
@@ -943,11 +943,11 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Ecco la mappa della città che desiderava. Vi troverà all’interno anche un elenco deiristoranti più rinomati.",
+   "q": "Ecco la mappa della città che desiderava. Vi troverà all’interno anche un elenco dei ristoranti più rinomati.",
    "o": [
-    "Un annuncio sul giornale pubblicizza una guida della città di nuovapubblicazione.",
-    "L’impiegata di un ufficio informazioni ti consegna la mappa della città, in rispostaa una tua specifica richiesta.",
-    "Per strada un signore ti indica la strada per il ristorante che stai cercando sullamappa.",
+    "Un annuncio sul giornale pubblicizza una guida della città di nuova pubblicazione.",
+    "L’impiegata di un ufficio informazioni ti consegna la mappa della città, in risposta a una tua specifica richiesta.",
+    "Per strada un signore ti indica la strada per il ristorante che stai cercando sulla mappa.",
     "Un tuo compagno di viaggio ti dà la mappa della città che cercavi."
    ],
    "a": 1,
@@ -957,10 +957,10 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Mi dispiace, signora, per un disguido ci sono state più prenotazioni rispetto ai postidisponibili. Sull’aereo non c’è più posto, dovrà partire col prossimo volo.",
+   "q": "Mi dispiace, signora, per un disguido ci sono state più prenotazioni rispetto ai posti disponibili. Sull’aereo non c’è più posto, dovrà partire col prossimo volo.",
    "o": [
     "In un aeroporto la hostess di terra ti informa che non puoi partire.",
-    "In un aeroporto una voce all’altoparlante ti comunica che il tuo volo è statocancellato.",
+    "In un aeroporto una voce all’altoparlante ti comunica che il tuo volo è stato cancellato.",
     "In un’agenzia viaggi fai la prenotazione di un volo aereo.",
     "In aereo la hostess comunica che, a causa di un guasto, il volo non potrà partire."
    ],
@@ -971,12 +971,12 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Gradiremmo sapere se siete ancora interessati alla nostra offerta. Vi preghiamo diconfermare entro ventiquattr’ore.",
+   "q": "Gradiremmo sapere se siete ancora interessati alla nostra offerta. Vi preghiamo di confermare entro ventiquattr’ore.",
    "o": [
     "Telefoni a un’agenzia turistica per sapere se ci sono pacchetti viaggio promozionali.",
     "Dei tuoi amici ti chiedono di confermare l’appuntamento che hai preso in mattinata.",
     "L’agenzia turistica che hai consultato per un viaggio chiede una conferma.",
-    "Leggi un annuncio che pubblicizza un’offerta speciale per chi acquista un posto suun volo entro ventiquattr’ore dalla partenza."
+    "Leggi un annuncio che pubblicizza un’offerta speciale per chi acquista un posto su un volo entro ventiquattr’ore dalla partenza."
    ],
    "a": 2,
    "exp": "✅ (C) Gradiremmo、Vi preghiamo 是商業書信敬體，由提供 offerta 的一方（旅行社）向曾洽詢的客戶確認是否仍有意願，並要求二十四小時內回覆。\n❌ (A) 若是你打電話去詢問，說話者就會是你，而不是提供報價的一方。\n❌ (B) 朋友之間確認約會不會使用這種公文語體。\n❌ (D) 這是寫給特定對象（siete）的催覆信，不是公開刊登的廣告。\n📚 出處：商業書信用語 gradiremmo sapere / vi preghiamo di confermare"
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Stiamo per avvicinarci a una zona di leggera turbolenza. Siete pregati di tornare aivostri posti e allacciare le cinture di sicurezza.",
+   "q": "Stiamo per avvicinarci a una zona di leggera turbolenza. Siete pregati di tornare ai vostri posti e allacciare le cinture di sicurezza.",
    "o": [
     "Sei su un aliscafo.",
     "Sei su un pullman a lunga percorrenza.",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "Il brano dice che il film parla di «un particolare triangolo amoroso»: in base allatrama, quale tra le seguenti affermazioni è sbagliata?",
+   "q": "Il brano dice che il film parla di «un particolare triangolo amoroso»: in base alla trama, quale tra le seguenti affermazioni è sbagliata?",
    "o": [
     "Xiao Kang ama Rong.",
     "Meilin ama Rong.",
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "In base al brano, chi tra questi personaggi non subisce alcuna violenza diretta, néfisica né psicologica?",
+   "q": "In base al brano, chi tra questi personaggi non subisce alcuna violenza diretta, né fisica né psicologica?",
    "o": [
     "Xiao Ma.",
     "Ming.",

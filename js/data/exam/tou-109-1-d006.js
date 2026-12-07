@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "La chambre que vous avez réservée est une chambre pour deux, si vous voulezrajouter un troisième lit maintenant, il faut payer un ＿＿＿ .",
+   "q": "La chambre que vous avez réservée est une chambre pour deux, si vous voulez rajouter un troisième lit maintenant, il faut payer un ＿＿＿ .",
    "o": [
     "pourboire",
     "amende",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "En arrivant à l’aéroport, il faut d’abord se rendre _____. Ensuite, vous vousprésenterez devant l’hôtesse.",
+   "q": "En arrivant à l’aéroport, il faut d’abord se rendre _____. Ensuite, vous vous présenterez devant l’hôtesse.",
    "o": [
     "à la zone de sécurité",
     "à la douane",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Vous pouvez bénéficier de la détaxe _____ 2000 NT$ d’achat dans un mêmemagasin et dans la même journée.",
+   "q": "Vous pouvez bénéficier de la détaxe _____ 2000 NT$ d’achat dans un même magasin et dans la même journée.",
    "o": [
     "pendant",
     "à partir de",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Marie fait toujours le change en dollars américains, car c’est moins cher de leséchanger en ＿＿＿ locale.",
+   "q": "Marie fait toujours le change en dollars américains, car c’est moins cher de les échanger en ＿＿＿ locale.",
    "o": [
     "tarif",
     "formule",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Il n’y a pas de « taxe de séjour » à Taïwan, mais on doit généralement payer unsupplément de 10% pour les « ＿＿＿ ».",
+   "q": "Il n’y a pas de « taxe de séjour » à Taïwan, mais on doit généralement payer un supplément de 10% pour les « ＿＿＿ ».",
    "o": [
     "frais de transport",
     "frais de taxe",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Avant l’arrivée d’un groupe, il faut ＿＿＿ la liste des voyageurs et déterminer lenombre de chambres.",
+   "q": "Avant l’arrivée d’un groupe, il faut ＿＿＿ la liste des voyageurs et déterminer le nombre de chambres.",
    "o": [
     "aller",
     "monter",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Il y a plusieurs restaurants dans l’hôtel. Vous pouvez y manger et _____ avec votrecarte bleue.",
+   "q": "Il y a plusieurs restaurants dans l’hôtel. Vous pouvez y manger et _____ avec votre carte bleue.",
    "o": [
     "commander",
     "régler",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Il fait très humide et très chaud dehors, vous pouvez ＿＿＿ vos manteaux et mettrequelque chose de plus léger.",
+   "q": "Il fait très humide et très chaud dehors, vous pouvez ＿＿＿ vos manteaux et mettre quelque chose de plus léger.",
    "o": [
     "retirer",
     "laver",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Il est interdit d’entrer sur le territoire de Taïwan avec de la viande de porc, faute dequoi, vous risquez une ＿＿＿ .",
+   "q": "Il est interdit d’entrer sur le territoire de Taïwan avec de la viande de porc, faute de quoi, vous risquez une ＿＿＿ .",
    "o": [
     "demande",
     "indigestion",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Pour appeler la France, il faut taper l’indicatif international 33 avant de ____ lenuméro que vous souhaitez.",
+   "q": "Pour appeler la France, il faut taper l’indicatif international 33 avant de ____ le numéro que vous souhaitez.",
    "o": [
     "composer",
     "dessiner",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Les critiques dans le guide Gault et Millau recherchent de nouvelles tendances. Ilspréfèrent ＿＿＿ . Ils sont spécialistes de la “nouvelle cuisine”.",
+   "q": "Les critiques dans le guide Gault et Millau recherchent de nouvelles tendances. Ils préfèrent ＿＿＿ . Ils sont spécialistes de la “nouvelle cuisine”.",
    "o": [
     "la tradition",
     "la pratique",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Le musée est ouvert tous les jours de 09h00 à 18h00. ＿＿＿ du soir : chaque jeudi,de 18h30 à 21h00.",
+   "q": "Le musée est ouvert tous les jours de 09h00 à 18h00. ＿＿＿ du soir : chaque jeudi, de 18h30 à 21h00.",
    "o": [
     "Horaire",
     "Départ",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Est-ce vous avez pensé à prendre une ＿＿＿ touristique ? C’est peut-être plusprudent pour un voyage aussi loin.",
+   "q": "Est-ce vous avez pensé à prendre une ＿＿＿ touristique ? C’est peut-être plus prudent pour un voyage aussi loin.",
    "o": [
     "antivol",
     "assurance",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Le Guide Michelin (on l’appelle aussi le Guide _____) est un guide gastronomiquefrançais très célèbre.",
+   "q": "Le Guide Michelin (on l’appelle aussi le Guide _____) est un guide gastronomique français très célèbre.",
    "o": [
     "rouge",
     "jaune",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "N’en parle plus. Ça va de pire en pire ces derniers temps. “Ça va de pire en pire”signifie :",
+   "q": "N’en parle plus. Ça va de pire en pire ces derniers temps. “Ça va de pire en pire” signifie :",
    "o": [
     "Ça va parfaitement.",
     "Ça va beaucoup mieux.",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Si vous voulez les essayer, vous pouvez aller à la ＿＿＿ qui est au fond dumagasin.",
+   "q": "Si vous voulez les essayer, vous pouvez aller à la ＿＿＿ qui est au fond du magasin.",
    "o": [
     "cabine de douche",
     "cabine médicale",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Il existe plusieurs moyens pour visiter et se déplacer dans la capitale, le plus pratiqueétant de prendre le ＿＿＿ .",
+   "q": "Il existe plusieurs moyens pour visiter et se déplacer dans la capitale, le plus pratique étant de prendre le ＿＿＿ .",
    "o": [
     "avion",
     "cheval",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Il y a très peu de restaurants avec terrasse à Taïwan. L’une des raisons principalesest qu’il fait souvent très ＿＿＿ en été.",
+   "q": "Il y a très peu de restaurants avec terrasse à Taïwan. L’une des raisons principales est qu’il fait souvent très ＿＿＿ en été.",
    "o": [
     "chaud",
     "froid",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Contrairement aux Français qui préfèrent la viande rouge, les Taïwanais aimentsurtout la viande blanche, comme ＿＿＿ .",
+   "q": "Contrairement aux Français qui préfèrent la viande rouge, les Taïwanais aiment surtout la viande blanche, comme ＿＿＿ .",
    "o": [
     "le bœuf",
     "le mouton",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "On trouve toutes les cuisines du monde à Taïwan, donc les Taïwanais mangentsouvent dehors et font ＿＿＿ de cuisine.",
+   "q": "On trouve toutes les cuisines du monde à Taïwan, donc les Taïwanais mangent souvent dehors et font ＿＿＿ de cuisine.",
    "o": [
     "peu",
     "beaucoup",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "L’entrée du musée est gratuite, et vous êtes libres de laisser un petit ____ au guide àla fin de la visite.",
+   "q": "L’entrée du musée est gratuite, et vous êtes libres de laisser un petit ____ au guide à la fin de la visite.",
    "o": [
     "câlin",
     "pourboire",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Est-ce que vous pouvez remplir cette fiche pour l’hôtel, s’il vous plaît ? Mercid’écrire ＿＿＿ .",
+   "q": "Est-ce que vous pouvez remplir cette fiche pour l’hôtel, s’il vous plaît ? Merci d’écrire ＿＿＿ .",
    "o": [
     "lumineusement",
     "précieusement",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Je suis désolée. L’hôtel est complet. Il n’y a plus de chambre avec baignoire, il nereste plus qu’une chambre avec ＿＿＿ simple.",
+   "q": "Je suis désolée. L’hôtel est complet. Il n’y a plus de chambre avec baignoire, il ne reste plus qu’une chambre avec ＿＿＿ simple.",
    "o": [
     "toilettes",
     "douche",
@@ -1085,7 +1085,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 本題選修飾 restaurant 的形容詞。保羅·包庫斯把家族小旅店改造成享譽全球的名店，並在 1965 年拿下最高評等，故應是「prestigieux」（享有盛譽的）。\n❌ (B) 「ordinaire」平凡無奇，與後文摘下三顆星矛盾。\n❌ (C) 「médiocre」是平庸低劣，語意與名廚成就相反。\n❌ (D) 「insignifiant」是微不足道的，同樣與世界知名的敘述衝突。\n📚 出處：克漏字 Portrait de grands chefs français（Paul Bocuse）",
-   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la“nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la “nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   },
   {
    "n": 77,
@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 米其林評鑑以「étoiles」（星星）為單位，三星是最高榮譽；包庫斯 1965 年獲三星後從未被降等，填 étoiles 正確。\n❌ (A) 「chapeaux」（帽子）是 Gault et Millau 早期的評鑑符號，不是本文所指的 classification。\n❌ (C) 「cuillères」湯匙並非法國餐廳的評等單位。\n❌ (D) 「fourchettes」叉子雖曾用於米其林的舒適度標示，但代表評等等級、可獲三個的仍是星星。\n📚 出處：克漏字 Portrait de grands chefs français（米其林星級）",
-   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la“nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la “nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   },
   {
    "n": 78,
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「autant … que …」表示同等程度，s'intéresse autant à la cuisine traditionnelle qu'à la nouvelle cuisine＝對傳統料理與新式料理同樣感興趣，句中已有 qu' 呼應，結構完整。\n❌ (A) 「dès」是自……起，無法與後面的 que 構成比較句。\n❌ (B) 「contrairement」須用 contrairement à，且語意變成對比而非並重。\n❌ (D) 「grâce」須用 grâce à 表示多虧、由於，也不能與 que 連用。\n📚 出處：法語同等比較句型（autant … que …）",
-   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la“nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la “nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   },
   {
    "n": 79,
@@ -1130,7 +1130,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 法國著名的職人榮銜是「Meilleur Ouvrier de France」（法國最佳工藝師，簡稱 MOF），侯布雄正是先取得此頭銜才開設餐廳。\n❌ (A) 「œnologue」是葡萄酒釀造學專家，屬酒類領域。\n❌ (B) 「sommelier」是侍酒師，負責推薦與侍酒，非廚藝競賽頭銜。\n❌ (D) 「commis」是廚房學徒、助手，是職級不是榮譽稱號。\n📚 出處：克漏字 Portrait de grands chefs français（Meilleur Ouvrier de France）",
-   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la“nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la “nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   },
   {
    "n": 80,
@@ -1145,7 +1145,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 空格後說客人用餐時可以看著廚師現場備餐，這正是侯布雄從日本吧檯料理帶回的概念，並以此命名開設「L'Atelier de Joël Robuchon」，atelier（工作坊）為正解。\n❌ (A) 「l'usine」是工廠，大量生產的概念與精緻現做相反。\n❌ (C) 「la garniture」是配菜，不是用餐形式。\n❌ (D) 「le commi」（commis）是廚房助手，指人員而非他帶回的概念。\n📚 出處：克漏字 Portrait de grands chefs français（L'Atelier de Joël Robuchon）",
-   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la“nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la “nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   }
  ]
 };

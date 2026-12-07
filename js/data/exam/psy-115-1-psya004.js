@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psya004'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "根據Barlow等人（2021）在《Clinical Handbook of Psychological Disorders: A Step-by-StepTreatment Manual》中的看法，在合併有焦慮議題的自殺個案，針對自殺議題的治療過程中：",
+   "q": "根據Barlow等人（2021）在《Clinical Handbook of Psychological Disorders: A Step-by-Step Treatment Manual》中的看法，在合併有焦慮議題的自殺個案，針對自殺議題的治療過程中：",
    "o": [
     "應定期檢視自殺風險，因治療聚焦於自殺，故不需評估焦慮狀況",
     "以DSM結構式臨床會談確定診斷並評估自殺風險、檢視焦慮狀況之變化",
@@ -367,10 +367,10 @@ window.APP_EXAM_PAPERS['psy-115-1-psya004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "在David H. Barlow等人（2021）編撰的心理障礙症臨床手冊《Clinical Handbook ofPsychological Disorders: A Step-by-Step Treatment Manual》中，臨床晤談是評估飲酒的工具之一，除了透過臨床晤談之外，也可以使用結構式晤談工具，下列何種結構式晤談工具被設計用來評估治療前，一段特定時間內每天的飲酒與藥物使用行為？",
+   "q": "在David H. Barlow等人（2021）編撰的心理障礙症臨床手冊《Clinical Handbook of Psychological Disorders: A Step-by-Step Treatment Manual》中，臨床晤談是評估飲酒的工具之一，除了透過臨床晤談之外，也可以使用結構式晤談工具，下列何種結構式晤談工具被設計用來評估治療前，一段特定時間內每天的飲酒與藥物使用行為？",
    "o": [
     "時間軸回溯晤談（Timeline Follow-Back Interview）",
-    "DSM-5結構式臨床晤談（the alcohol and drug sections of the Structured ClinicalInterview for DSM-5）",
+    "DSM-5結構式臨床晤談（the alcohol and drug sections of the Structured Clinical Interview for DSM-5）",
     "飲酒者後果量表（Drinker Inventory of Consequences）",
     "簡式問題量表（Short Inventory of Problems）"
    ],

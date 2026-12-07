@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['jud-105-1-judc002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "I was surprised to find out that all of my friends had been invited to the Halloween ＿＿＿ at Jane’s house lastweekend.",
+   "q": "I was surprised to find out that all of my friends had been invited to the Halloween ＿＿＿ at Jane’s house last weekend.",
    "o": [
     "costume",
     "party",

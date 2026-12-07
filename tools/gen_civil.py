@@ -17,6 +17,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import parse as P
 from clean_compat import fix as fix_compat
 import parse_gao as G
+import cloze
 
 LAB = 'ABCDE'      # 少數卷是五選一
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -138,7 +139,7 @@ SPECS = {
         'require': ('關務', '身障', '身心障礙', '稅務'),
         'levels': [(1, '三等', ('三等',)), (2, '四等', ('四等',)), (3, '五等', ('五等',))],
         'lvlkey': {1: 'cusa', 2: 'cusb', 3: 'cusc'},
-        'tmark': [('關務', '關務・'), ('稅務', '稅務・'), ('', '身障・')], 'cutopen': True,
+        'tmark': [('關務', '關務・'), ('稅務', '稅務・'), ('', '身障・')], 'cutopen': True, 'cloze': True, 'keepparen': ('外國文',),
         'tfix': [(r'科別$', ''), (r'[（(](?:臺北市|高雄市|臺灣省.區)[）)]$', ''), (r'[（(]選試[^）)]*[）)]', '')],
         'nthmark': {2: '身障'},
         'note': {1: '關務／身障特考・三等，大學（含）以上程度', 2: '關務／身障特考・四等，高中職（含）以上程度',
@@ -364,8 +365,12 @@ def main():
             qs_raw = G.parse_questions(qp, expect=len(ans))
         except Exception as ex:
             skipped.append([roc, code, s, sn, '解析失敗：%s' % ex]); continue
+        if len(qs_raw) != len(ans) and SPEC.get('cloze'): qs_raw = cloze.bymark(qp, len(ans)) or qs_raw
         if len(qs_raw) != len(ans):
             skipped.append([roc, code, s, sn, '題數 %d≠答案 %d' % (len(qs_raw), len(ans))]); continue
+        for q in qs_raw:             # 國文卷題號在文字層多一個造字（題號 1～10）
+            q['q'] = re.sub(r'^[\ue0c6-\ue0cf]\s*', '', q['q'] or '')
+        if SPEC.get('cloze'): cloze.apply(qp, qs_raw); cloze.tidy(qp, qs_raw)
         corr = P.parse_corrections(mp) if os.path.exists(mp) else {}
         nth = CODE_NTH.get(code, 1)
         pid = '%s-%d-%d-%s' % (SPEC['prefix'], roc, nth, key)   # 第三段＝次別（一年一次的固定 1），等別在 key 的前綴

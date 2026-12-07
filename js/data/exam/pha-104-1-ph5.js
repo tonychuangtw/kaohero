@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "陳先生62歲，患有糖尿病及心衰竭，診斷有社區感染性肺炎（community-acquiredpneumonia），治療此次的感染，下列何者最適當？",
+   "q": "陳先生62歲，患有糖尿病及心衰竭，診斷有社區感染性肺炎（community-acquired pneumonia），治療此次的感染，下列何者最適當？",
    "o": [
     "Ampicillin",
     "Clindamycin",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "依據Vaughan Williams分類法，下列何者不屬於class Ia抗心律不整藥品（antiarrhythmicdrugs）？",
+   "q": "依據Vaughan Williams分類法，下列何者不屬於class Ia抗心律不整藥品（antiarrhythmic drugs）？",
    "o": [
     "Disopyramide",
     "Flecainide",
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph5'] = {
     "Ticlopidine與clopidogrel均屬於thienopyridines",
     "當病人對aspirin過敏時，可以使用thienopyridines藥品取代",
     "因為有嗜中性白血球低下症（neutropenia）的副作用，限制了clopidogrel在急性冠心症病人的使用",
-    "Clopidogrel可能會引起血栓性血小板低下紫斑症（thrombotic thrombocytopeniapurpura）"
+    "Clopidogrel可能會引起血栓性血小板低下紫斑症（thrombotic thrombocytopenia purpura）"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。嚴重嗜中性球低下限制的是 ticlopidine 的使用；clopidogrel 的此類風險很低，正因如此才廣泛用於急性冠心症。\n❌ (A) 兩者都屬 thienopyridine 類。\n❌ (B) 阿斯匹靈過敏者可改用此類藥品。\n❌ (D) clopidogrel 確有極少數血栓性血小板低下紫斑症的報告。\n📚 出處：Applied Therapeutics—Acute Coronary Syndromes"
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "因慢性胰臟炎而致吸收不良、脂肪痢（steatorrhea）時，可給與胰臟酶（pancreaticenzymes）緩解症狀；下列各項成分中，何者非此類複方製劑的組成之一？",
+   "q": "因慢性胰臟炎而致吸收不良、脂肪痢（steatorrhea）時，可給與胰臟酶（pancreatic enzymes）緩解症狀；下列各項成分中，何者非此類複方製劑的組成之一？",
    "o": [
     "Amylase",
     "Lipase",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "王先生一個月前經歷了急性心肌梗塞併發心臟衰竭，目前使用simvastatin，aspirin，indapamide及lisinopril，近因關節炎發作服用naproxen已有 2星期。今天發現BUN 66mg/dL，SCr 2.2 mg/dL。則下列何項處置較適當？",
+   "q": "王先生一個月前經歷了急性心肌梗塞併發心臟衰竭，目前使用simvastatin，aspirin，indapamide及lisinopril，近因關節炎發作服用naproxen已有 2星期。今天發現BUN 66 mg/dL，SCr 2.2 mg/dL。則下列何項處置較適當？",
    "o": [
     "提高indapamide的劑量",
     "停用lisinopril，改用digoxin",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph5'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "周女士61歲，無任何慢性疾病，病理報告顯示：ER/PR negative，HER2/neuoverexpression 3+，nuclear grade 3，診斷為infiltrating ductal carcinoma第二期，經過手術切除，有關後續治療的選擇，下列何者錯誤？",
+   "q": "周女士61歲，無任何慢性疾病，病理報告顯示：ER/PR negative，HER2/neu overexpression 3+，nuclear grade 3，診斷為infiltrating ductal carcinoma第二期，經過手術切除，有關後續治療的選擇，下列何者錯誤？",
    "o": [
     "Doxorubicin + trastuzumab",
     "Doxorubicin + cyclophosphamide",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "承上題，王婆婆的血脂濃度為total cholesterol 198 mg/dL，TG 160 mg/dL，LDL-C 131mg/dL，HDL-C 35 mg/dL，應如何處置？",
+   "q": "承上題，王婆婆的血脂濃度為total cholesterol 198 mg/dL，TG 160 mg/dL，LDL-C 131 mg/dL，HDL-C 35 mg/dL，應如何處置？",
    "o": [
     "建議使用atorvastatin控制LDL-C低於100 mg/dL",
     "建議使用gemfibrozil控制LDL-C低於100 mg/dL",

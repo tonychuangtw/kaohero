@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['vet-108-2-vet6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "血清學診斷試驗結果，若偽陽性與偽陰性一樣重要時，在接受器操作特性曲線（receiver operating characteristiccurve）上，切點選擇以接近下列何者為佳？",
+   "q": "血清學診斷試驗結果，若偽陽性與偽陰性一樣重要時，在接受器操作特性曲線（receiver operating characteristic curve）上，切點選擇以接近下列何者為佳？",
    "o": [
     "左上角",
     "右上角",

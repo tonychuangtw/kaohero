@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['psy-105-2-psya002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "依據 DSM-IV-TR，關於社會和職業功能評估量表（Social and Occupational Functioning Assessment Scale,SOFAS）的使用敘述，下列何者錯誤？",
+   "q": "依據 DSM-IV-TR，關於社會和職業功能評估量表（Social and Occupational Functioning Assessment Scale, SOFAS）的使用敘述，下列何者錯誤？",
    "o": [
     "評分由 0 分至 100 分",
     "評估的社會與職業功能缺損必須僅限於心理健康問題所造成，並不包括生理健康問題",

@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Je vous conseille de consulter régulièrement les annonces publicitaires pour profiterdes ＿＿＿ .",
+   "q": "Je vous conseille de consulter régulièrement les annonces publicitaires pour profiter des ＿＿＿ .",
    "o": [
     "réservations",
     "prolongations",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Après avoir fait des photocopies des documents officiels, il est recommandé delaisser les originaux dans ＿＿＿ de l’hôtel.",
+   "q": "Après avoir fait des photocopies des documents officiels, il est recommandé de laisser les originaux dans ＿＿＿ de l’hôtel.",
    "o": [
     "le coffre",
     "le frigo",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Je suis arrivé un jour ＿＿＿ il y avait beaucoup d’embouteillages à cause d’unemanifestation.",
+   "q": "Je suis arrivé un jour ＿＿＿ il y avait beaucoup d’embouteillages à cause d’une manifestation.",
    "o": [
     "quand",
     "où",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "L’œnotourisme est une forme de tourisme d’agrément qui repose sur la découvertedes",
+   "q": "L’œnotourisme est une forme de tourisme d’agrément qui repose sur la découverte des",
    "o": [
     "héritages culturels.",
     "paysages naturels.",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Un client qui ne consomme aucun produit d’origine animale (ni viande, ni lait, niœufs, ni miel, etc.) est",
+   "q": "Un client qui ne consomme aucun produit d’origine animale (ni viande, ni lait, ni œufs, ni miel, etc.) est",
    "o": [
     "végétarien.",
     "ovo-végétarien.",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A l’île des Orchidés, les aborigènes n’aiment pas qu’on les prenne en photo.Mieux vaut demander ＿＿＿ avant de prendre un cliché.",
+   "q": "A l’île des Orchidés, les aborigènes n’aiment pas qu’on les prenne en photo. Mieux vaut demander ＿＿＿ avant de prendre un cliché.",
    "o": [
     "l’acquisition",
     "la réception",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Cet été, je vais faire le tour de Taïwan avec des amis et je leur ferai visiter quelquesendroits touristiques ＿＿＿ .",
+   "q": "Cet été, je vais faire le tour de Taïwan avec des amis et je leur ferai visiter quelques endroits touristiques ＿＿＿ .",
    "o": [
     "inconnaissables",
     "incontournables",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Je suis obligé de retarder mon voyage et je voudrais donc ＿＿＿ ma réservation àla semaine suivante.",
+   "q": "Je suis obligé de retarder mon voyage et je voudrais donc ＿＿＿ ma réservation à la semaine suivante.",
    "o": [
     "reporter",
     "apporter",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Bouteilles d’eau, pots de yaourts nettoyés, conserves, bouteilles en verre font partie desdéchets ＿＿＿ .",
+   "q": "Bouteilles d’eau, pots de yaourts nettoyés, conserves, bouteilles en verre font partie des déchets ＿＿＿ .",
    "o": [
     "reportables",
     "revivifiants",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Le musée national du Palais ＿＿＿ une collection de plus de 750 000 pièces, soitdeux fois plus que celle du Louvre.",
+   "q": "Le musée national du Palais ＿＿＿ une collection de plus de 750 000 pièces, soit deux fois plus que celle du Louvre.",
    "o": [
     "abrite",
     "cache",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Excusez-moi, Monsieur. Vous ne pouvez pas faire de ＿＿＿ . Il n’y a plus d’argentsur votre compte.",
+   "q": "Excusez-moi, Monsieur. Vous ne pouvez pas faire de ＿＿＿ . Il n’y a plus d’argent sur votre compte.",
    "o": [
     "montant",
     "change",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "A Taipei, il est ＿＿＿ de mâcher le chewing-gum dans l’enceinte du métro. Teln’est pas le cas du métro de Paris.",
+   "q": "A Taipei, il est ＿＿＿ de mâcher le chewing-gum dans l’enceinte du métro. Tel n’est pas le cas du métro de Paris.",
    "o": [
     "possible",
     "interdit",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Le Tombeau des Martyrs fut construit sur les bords de la rivière Keelung en 1969.Vous pourrez notamment y observer ＿＿＿ qui a lieu toutes les heures.",
+   "q": "Le Tombeau des Martyrs fut construit sur les bords de la rivière Keelung en 1969. Vous pourrez notamment y observer ＿＿＿ qui a lieu toutes les heures.",
    "o": [
     "le lever du rideau",
     "la relève de la garde",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "En France, au moment de quitter le restaurant, on a l’habitude de laisser la petitemonnaie sur la table, alors qu’à Taïwan, ＿＿＿ n’est pas obligatoire.",
+   "q": "En France, au moment de quitter le restaurant, on a l’habitude de laisser la petite monnaie sur la table, alors qu’à Taïwan, ＿＿＿ n’est pas obligatoire.",
    "o": [
     "le pourboire",
     "le bouchon",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "A : Je suis désolé, je n’ai pas d’argent liquide.B: ＿＿＿ , vous pouvez faire un chèque.",
+   "q": "A : Je suis désolé, je n’ai pas d’argent liquide. B: ＿＿＿ , vous pouvez faire un chèque.",
    "o": [
     "Ça n’a pas d’importance",
     "Ça ne sert à rien",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Les immigrés s’intègrent mieux dans la mesure où ils parlent la langue du paysd’accueil. Autrement dit,",
+   "q": "Les immigrés s’intègrent mieux dans la mesure où ils parlent la langue du pays d’accueil. Autrement dit,",
    "o": [
     "s’ils parlent bien la langue, ils s’intègrent mieux.",
     "même s’ils parlent bien la langue, ils ne s’intègrent pas mieux.",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "A : Qu’est-ce que tu vas faire ?B : Moi, je m’inscris à la fac de ＿＿＿ . Vous savez que j’ai toujours voulu deveniravocat.",
+   "q": "A : Qu’est-ce que tu vas faire ?B : Moi, je m’inscris à la fac de ＿＿＿ . Vous savez que j’ai toujours voulu devenir avocat.",
    "o": [
     "commerce",
     "médecine",

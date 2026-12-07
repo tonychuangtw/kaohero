@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "有關「復健的功能與環境的安全性評量」（Safety Assessment of Function and the Environmentfor Rehabilitation）的敘述，下列何者正確？",
+   "q": "有關「復健的功能與環境的安全性評量」（Safety Assessment of Function and the Environment for Rehabilitation）的敘述，下列何者正確？",
    "o": [
     "包含個案是否使用記憶的輔具，如鬧鐘",
     "不包含個案使用大眾交通運輸工具的狀況",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "當活動難度與活動參與者的能力差距過大時，下列何者不是適當的活動調適（activityadaptation）方式？",
+   "q": "當活動難度與活動參與者的能力差距過大時，下列何者不是適當的活動調適（activity adaptation）方式？",
    "o": [
     "改變活動所需的材料",
     "鼓勵個案挑戰超越其能力的活動",

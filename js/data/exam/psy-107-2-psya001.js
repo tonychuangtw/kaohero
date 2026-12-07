@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['psy-107-2-psya001'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "學者研究發現，猴子旁觀同伴進行恐懼古典制約實驗，也會學到對制約刺激（conditioned stimulus,CS）做出制約反應（conditioned response）。這個現象跟下列何者有關？",
+   "q": "學者研究發現，猴子旁觀同伴進行恐懼古典制約實驗，也會學到對制約刺激（conditioned stimulus, CS）做出制約反應（conditioned response）。這個現象跟下列何者有關？",
    "o": [
     "大腦中的鏡像神經元（mirror neuron）",
     "海馬裡面的位置細胞（place cell）",

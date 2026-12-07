@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['nur-104-2-nur4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "陳小弟，2 歲，身上突然出現多處紫斑，入院檢查確立診斷為特發性血小板減少紫斑症（idiopathicthrombocytopenic purpura, ITP）。有關醫療處置之敘述，下列何者錯誤？",
+   "q": "陳小弟，2 歲，身上突然出現多處紫斑，入院檢查確立診斷為特發性血小板減少紫斑症（idiopathic thrombocytopenic purpura, ITP）。有關醫療處置之敘述，下列何者錯誤？",
    "o": [
     "靜脈注射或口服類固醇以阻斷自體免疫抗體破壞血小板",
     "禁用含 aspirin 的藥物，以防抑制血小板凝集功能而造成出血",
@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['nur-104-2-nur4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "6 歲小明出現下肢無力，經診斷為裘馨氏假肥大性肌失養症（Duchenne’s pseudohypertrophic musculardystrophy），下列護理指導何者適當？",
+   "q": "6 歲小明出現下肢無力，經診斷為裘馨氏假肥大性肌失養症（Duchenne’s pseudohypertrophic muscular dystrophy），下列護理指導何者適當？",
    "o": [
     "鼓勵游泳，以保持肌力，預防攣縮",
     "減少深呼吸的動作，以免肺部肌肉過度疲勞",

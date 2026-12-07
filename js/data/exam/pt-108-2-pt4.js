@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pt-108-2-pt4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "訓練中風病患走路時，為誘發擺盪期出現，可利用那種方法來調節中央形式產生器（central patterngenerator）？",
+   "q": "訓練中風病患走路時，為誘發擺盪期出現，可利用那種方法來調節中央形式產生器（central pattern generator）？",
    "o": [
     "在擺盪前期，給予髖屈肌快速牽張刺激",
     "在擺盪前期，給予髖伸肌快速牽張刺激",

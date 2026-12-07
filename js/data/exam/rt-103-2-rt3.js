@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "轉送病人無法維持流量計（flowmeter）直立時，使用下列那一種型式的流量計最為恰當？①非壓力補償式（non-pressure compensated）Thorpe-tube 流量計 ②壓力補償式（pressurecompensated）Thorpe-tube 流量計 ③Bourdon 流量計",
+   "q": "轉送病人無法維持流量計（flowmeter）直立時，使用下列那一種型式的流量計最為恰當？①非壓力補償式（non-pressure compensated）Thorpe-tube 流量計 ②壓力補償式（pressure compensated）Thorpe-tube 流量計 ③Bourdon 流量計",
    "o": [
     "僅①③",
     "僅②③",

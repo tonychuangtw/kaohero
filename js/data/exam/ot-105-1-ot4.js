@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列選項中，何者不屬於職能治療綜合評量表（Comprehensive Occupational TherapyEvaluation, COTE）之內容？",
+   "q": "下列選項中，何者不屬於職能治療綜合評量表（Comprehensive Occupational Therapy Evaluation, COTE）之內容？",
    "o": [
     "社會行為（interpersonal/communication skills）",
     "操作行為（task behaviors）",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列有關認知技巧介入的方式，何者將目標放在增進或重建特定的認知技巧，例如注意力、記憶力、問題解決能力等？ ① 認知矯治法（cognitive remediation） ② 整合性心理治療（integrated psychologicaltherapy） ③ 動態互動法（dynamic interactional approach） ④ 認知障礙模式（cognitive disability practice model）",
+   "q": "下列有關認知技巧介入的方式，何者將目標放在增進或重建特定的認知技巧，例如注意力、記憶力、問題解決能力等？ ① 認知矯治法（cognitive remediation） ② 整合性心理治療（integrated psychological therapy） ③ 動態互動法（dynamic interactional approach） ④ 認知障礙模式（cognitive disability practice model）",
    "o": [
     "① ②",
     "③ ④",

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列有關動態副木（dynamic splint）之敘述，何者正確？①舷外副木（out-trigger）與指套之拉線拉力（line of pull）間的角度應垂直 ②指套拉線拉力（line of pull）與目標肢體長骨之軸線應垂直 ③動態副木針對早期攣縮（early contracture）之效果比針對固定攣縮（fixedcontracture）有效 ④動態副木針對固定攣縮比針對早期攣縮有效",
+   "q": "下列有關動態副木（dynamic splint）之敘述，何者正確？①舷外副木（out-trigger）與指套之拉線拉力（line of pull）間的角度應垂直 ②指套拉線拉力（line of pull）與目標肢體長骨之軸線應垂直 ③動態副木針對早期攣縮（early contracture）之效果比針對固定攣縮（fixed contracture）有效 ④動態副木針對固定攣縮比針對早期攣縮有效",
    "o": [
     "①③",
     "①④",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "外傷性腦傷個案，容易出現嚴重躁動（agitation）及混亂（confused）的情形，是屬於RanchoLos Amigos認知量表第幾級？",
+   "q": "外傷性腦傷個案，容易出現嚴重躁動（agitation）及混亂（confused）的情形，是屬於Rancho Los Amigos認知量表第幾級？",
    "o": [
     "III",
     "IV",
@@ -764,7 +764,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "q": "關於輪椅使用安全的敘述，下列何者正確？",
    "o": [
     "用前輪高舉（ wheelie） 跨上人行道時，須面對人行道，將身體後傾同時用雙手控制轉輪（ handrims） 以高舉前輪",
-    "當照顧者欲推輪椅下人行道的邊欄（ curb） 時，必須使用後向式接近的方式（ backwardapproach） ，讓輪椅後大輪先下邊欄",
+    "當照顧者欲推輪椅下人行道的邊欄（ curb） 時，必須使用後向式接近的方式（ backward approach） ，讓輪椅後大輪先下邊欄",
     "當照顧者欲推輪椅下陡坡時，建議可由前向式方式（ forward approach） ，並以較為快速的方式下坡，以免產生前翻的危險",
     "由輪椅轉位至一般座椅時，個案的操作順序為：①輪椅就近座椅 煞車上鎖② 屈腰站立 ③ 移開腳踏板④ 彎腰坐下"
    ],

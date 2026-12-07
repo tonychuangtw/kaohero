@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent4'] = {
    "type": "single",
    "q": "有關骨化纖維瘤（ossifying fibroma）的敘述，下列何者錯誤？",
    "o": [
-    "在X光片上的影像通常呈現well-demarcated mixed radiolucency/radiopacity with smooth and often scleroticborders",
+    "在X光片上的影像通常呈現well-demarcated mixed radiolucency/radiopacity with smooth and often sclerotic borders",
     "通常認定為true neoplasm，好發年齡在30歲以後",
     "好發於上顎前牙區",
     "治療以手術切除為主"
@@ -781,8 +781,8 @@ window.APP_EXAM_PAPERS['den-110-1-dent4'] = {
    "q": "關於內紛亂（internal derangement）的敘述，下列何者錯誤？",
    "o": [
     "不可復位之關節盤異位（disc displacement without reduction）開口會偏移到患側",
-    "不可復位之關節盤前異位（anterior disc displacement without reduction）張口會受限，會有彈響聲（clickingsound）",
-    "傳統顳顎關節Ｘ光片（plain film）和電腦斷層中可復位之關節盤前異位（anterior disc displacement withreduction）和不可復位之關節盤前異位（anterior disc displacement without reduction）的影像都是相近",
+    "不可復位之關節盤前異位（anterior disc displacement without reduction）張口會受限，會有彈響聲（clicking sound）",
+    "傳統顳顎關節Ｘ光片（plain film）和電腦斷層中可復位之關節盤前異位（anterior disc displacement with reduction）和不可復位之關節盤前異位（anterior disc displacement without reduction）的影像都是相近",
     "不可復位之關節盤異位（disc displacement without reduction）在MRI中關節盤在閉口位置常會位移到前內側位置"
    ],
    "a": 1,

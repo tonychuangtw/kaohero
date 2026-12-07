@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b009'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為英國皮爾爵士（Sir Robert Peel）於 1829 年成立現代警察之初所立下的九個原則（SirRobert Peel’s Nine principles for Modern Policing）？①警察的基本任務是預防犯罪的發生 ②警察執勤能力繫於政府對警察活動的認同 ③警民一體 ④警察效率以破案能力為標準",
+   "q": "下列何者為英國皮爾爵士（Sir Robert Peel）於 1829 年成立現代警察之初所立下的九個原則（Sir Robert Peel’s Nine principles for Modern Policing）？①警察的基本任務是預防犯罪的發生 ②警察執勤能力繫於政府對警察活動的認同 ③警民一體 ④警察效率以破案能力為標準",
    "o": [
     "①③",
     "②④",

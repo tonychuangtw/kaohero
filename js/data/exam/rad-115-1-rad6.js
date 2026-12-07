@@ -604,7 +604,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
     "核醫檢查會造成較多輻射暴露，因此不應用於兒科病人",
     "超音波確認有單側水腎，可確認泌尿道感染因膀胱輸尿管逆流（vesicoureteric reflux, VUR）造成，應立刻安排手術處理",
     "可用直接放射性同位素膀胱造影檢查（direct radionuclide cystography），評估膀胱輸尿管逆流（vesicoureteric reflux, VUR）",
-    "⁹⁹ᵐTc-DTPA 檢查可評估幼兒膀胱輸尿管逆流（vesicoureteric reflux, VUR）併發的腎臟疤痕（renalscarring）"
+    "⁹⁹ᵐTc-DTPA 檢查可評估幼兒膀胱輸尿管逆流（vesicoureteric reflux, VUR）併發的腎臟疤痕（renal scarring）"
    ],
    "a": 2,
    "exp": "✅ (C) 直接放射性同位素膀胱造影經導尿管將示蹤劑注入膀胱，在充盈與排尿時連續觀察有無逆流至輸尿管或腎盂。\n❌ (A) 依兒童體型調整活度並選擇適應症，核醫檢查可用於兒科。\n❌ (B) 水腎只顯示集尿系統擴張，無法單憑超音波確定逆流或決定手術。\n❌ (D) 腎皮質疤痕以 DMSA 評估，DTPA 主要反映腎絲球過濾與引流。\n📚 出處：兒童泌尿核醫學「直接核種膀胱造影與 DMSA 腎皮質造影」"

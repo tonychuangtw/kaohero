@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "關於 CT 造影，X 光經由 pre-patient collimator 的敘述，下列何者正確？ 可決定切面厚度 移除散射光子可決定 dose profile 可決定 sensitivity profileA.僅B.C.D.",
+   "q": "關於 CT 造影，X 光經由 pre-patient collimator 的敘述，下列何者正確？ 可決定切面厚度 移除散射光子可決定 dose profile 可決定 sensitivity profile A.僅B.C.D.",
    "o": [
     "",
     "",
@@ -942,7 +942,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "某輻射偵檢器對 ¹³⁷Cs（photopeak 為 662 keV）的全寬半高（FWHM）為 55 keV，則其能量解析力（energyresolution）為多少%？",
+   "q": "某輻射偵檢器對 ¹³⁷Cs（photopeak 為 662 keV）的全寬半高（FWHM）為 55 keV，則其能量解析力（energy resolution）為多少%？",
    "o": [
     "8.3",
     "20",

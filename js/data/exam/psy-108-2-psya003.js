@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya003'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "關於國外常用的心智功能篩選測驗－可重複式之神經心理狀態評估（Repeatable Battery forthe Assessment of Neuropsychological Status Update, RBANS），下列敘述何者錯誤？",
+   "q": "關於國外常用的心智功能篩選測驗－可重複式之神經心理狀態評估（Repeatable Battery for the Assessment of Neuropsychological Status Update, RBANS），下列敘述何者錯誤？",
    "o": [
     "RBANS 的難度高，但有多種複本可使用",
     "RBANS 共有 12 個分測驗，施測時間短於 30 分鐘，易於攜帶使用",
@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya003'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "依據 American Psychological Association Ethical Principles of Psychologists and Code ofConduct，下列何者不是適當的轉介時機？",
+   "q": "依據 American Psychological Association Ethical Principles of Psychologists and Code of Conduct，下列何者不是適當的轉介時機？",
    "o": [
     "心理師判斷個案的問題超越其專業能力時",
     "當有多重關係的爭議之虞時",

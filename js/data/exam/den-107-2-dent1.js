@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent1'] = {
    "o": [
     "淺顳動脈在離開腮腺（parotid gland）前，在下顎頸部（mandibular neck）高度會釋出顏面橫動脈（transverse facial artery）行走於咬肌和腮腺體之間",
     "淺顳動脈是上顎動脈的終末枝（terminal branch）",
-    "淺顳動脈的主要兩條分枝為下淺顳動脈（inferior superficial temporal artery）和中淺顳動脈（middlesuperficial temporal artery）",
+    "淺顳動脈的主要兩條分枝為下淺顳動脈（inferior superficial temporal artery）和中淺顳動脈（middle superficial temporal artery）",
     "淺顳動脈的淺層分枝名為顴骨齒槽動脈（zygomatico-alveolar artery），供應眼輪匝肌血液"
    ],
    "a": 0,
@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent1'] = {
    "type": "single",
    "q": "有關下齒槽神經（inferior alveolar nerve）的敘述，下列何者錯誤？",
    "o": [
-    "下齒槽神經在通過下顎管（mandibular canal）全長後，分為兩條不等的終末枝，即切齒神經（incisivenerve）和頦神經（mental nerve）",
+    "下齒槽神經在通過下顎管（mandibular canal）全長後，分為兩條不等的終末枝，即切齒神經（incisive nerve）和頦神經（mental nerve）",
     "下齒槽神經在進入下顎管（mandibular canal）入口之前，其路徑是完全緊貼著下顎骨的",
     "下齒槽神經的齒枝（dental branches）數目不定，並可分為後枝、中枝與前枝",
     "下齒槽神經在進入下顎管（mandibular canal）入口之前，分枝出下顎舌骨神經（mylohyoid nerve）"
@@ -626,7 +626,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列那一顆恆牙小臼齒之近心牙根凹陷（mesial root depression）較深於遠心牙根凹陷（distal rootdepression）？",
+   "q": "下列那一顆恆牙小臼齒之近心牙根凹陷（mesial root depression）較深於遠心牙根凹陷（distal root depression）？",
    "o": [
     "上顎第一小臼齒",
     "上顎第二小臼齒",
@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "膠原蛋白（collagen）構造的完整性對牙齦和牙齒的健全非常重要。下列何者不是因缺乏維生素C（ascorbicacid）時，對膠原蛋白所造成的影響？",
+   "q": "膠原蛋白（collagen）構造的完整性對牙齦和牙齒的健全非常重要。下列何者不是因缺乏維生素C（ascorbic acid）時，對膠原蛋白所造成的影響？",
    "o": [
     "降低proline及lysine的羥化反應（hydroxylation）",
     "降低serine及threonine的糖化（glycosylation）",

@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何種程式語言是宣告式語言（declarative language），並最常運用在關聯式資料庫（relationaldatabase）？",
+   "q": "下列何種程式語言是宣告式語言（declarative language），並最常運用在關聯式資料庫（relational database）？",
    "o": [
     "Fortran",
     "SQL",
@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 Java 程式後，產生的輸出為何？public class BoolTest{public static void main(String [] args){int result = 0;Boolean b1 = new Boolean(\"True\");Boolean b2 = new Boolean(\"TRUE\");Boolean b3 = new Boolean(\"False\");if(b1 == b2)result = 1;if(b1.equals(b2))result += 1;if(b2 != b3)result += 1;if(!b2.equals(b3))result += 1;System.out.println(result);}}",
+   "q": "執行下列 Java 程式後，產生的輸出為何？public class BoolTest{public static void main(String [] args){int result = 0;Boolean b1 = new Boolean(\"True\"); Boolean b2 = new Boolean(\"TRUE\"); Boolean b3 = new Boolean(\"False\"); if(b1 == b2)result = 1;if(b1.equals(b2))result += 1;if(b2 != b3)result += 1;if(!b2.equals(b3))result += 1;System.out.println(result);}}",
    "o": [
     "0",
     "1",
@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "考慮下列的 C 語言程式：#include <stdio.h>int main(void){int a;printf(\"%d\", a=strcmp(\"XYZ\", \"abc\"));return 0; }下列何者是這個程式的輸出結果？",
+   "q": "考慮下列的 C 語言程式：#include <stdio.h>int main(void){int a;printf(\"%d\", a=strcmp(\"XYZ\", \"abc\")); return 0; }下列何者是這個程式的輸出結果？",
    "o": [
     "編譯錯誤",
     "-1",
@@ -447,7 +447,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int f(int* m, int n){int tmp;tmp=*m; *m=n; n=tmp;}int main( ){int a=1, b=2, c=3, d=4, e=5, g=6;f(&a,b); f(&c,d); f(&e,g);f(&a,c); f(&a,d);cout<<a<<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int f(int* m, int n){int tmp;tmp=*m; *m=n; n=tmp;}int main( ){int a=1, b=2, c=3, d=4, e=5, g=6;f(&a,b); f(&c,d); f(&e,g); f(&a,c); f(&a,d);cout<<a<<endl;return 0;}",
    "o": [
     "3",
     "4",

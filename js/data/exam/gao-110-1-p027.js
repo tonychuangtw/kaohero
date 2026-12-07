@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p027'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "不同的計算機系列使用不同的指令集（Instruction Set），目前指令集設計有複雜指令集計算機（ComplexInstruction Set Computer, CISC）與精簡指令集計算機（Reduced Instruction Set Computer, RISC）兩個主要趨勢。針對兩者的比較，一般而言，下列敘述何者正確？",
+   "q": "不同的計算機系列使用不同的指令集（Instruction Set），目前指令集設計有複雜指令集計算機（Complex Instruction Set Computer, CISC）與精簡指令集計算機（Reduced Instruction Set Computer, RISC）兩個主要趨勢。針對兩者的比較，一般而言，下列敘述何者正確？",
    "o": [
     "RISC 的單一指令所能完成的工作較多",
     "RISC 的計算機硬體設計會較複雜",
@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p027'] = {
     "目前市售的 SSD 所使用的技術以快閃記憶體（flash memory）為主",
     "以快閃記憶體製成的 SSD 除了作為儲存裝置亦常作為主記憶體使用",
     "SSD 沒有需要移動的機械元件，因此抵抗震動的能力比傳統硬碟佳",
-    "SSD 讀寫資料時不需要搜尋時間（seek time）與旋轉延遲（rotational latency），因此隨機存取（randomaccess）的效能比傳統硬碟好"
+    "SSD 讀寫資料時不需要搜尋時間（seek time）與旋轉延遲（rotational latency），因此隨機存取（random access）的效能比傳統硬碟好"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：快閃記憶體的寫入延遲高且有寫入次數限制，SSD 作為輔助儲存裝置，並不用來取代 DRAM 作為主記憶體。\n❌ (A) 正確：市售 SSD 主要採用 NAND 快閃記憶體。\n❌ (C) 正確：無機械元件故抗震能力優於傳統硬碟。\n❌ (D) 正確：無搜尋時間與旋轉延遲，隨機存取效能佳。\n📚 出處：計算機結構－固態硬碟的特性。"
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p027'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "某電腦系統支援虛擬記憶體（Virtual Memory）管理（以下文字中的數字均以十進制表示） ：1 個分頁（Page）大小為 50 個位元組（Byte），亦即分頁 0 的位址範圍是 0-49，分頁 1 位址範圍是 50-99，以此類推。若追蹤一程序的執行，其存取記憶體的位址順序如下：0100, 0542, 0131, 0921, 0151, 0289, 0599, 0274, 0169, 0999, 0949, 0900, 0250。分配給該程序的實體記憶體固定為 3 個框（Frame） ，且分別採取先進先出（First In First Out, FIFO）以及近來最沒有使用（Least RecentlyUsed, LRU）兩個演算法來進行分頁置換（Page Replacement），則這二個演算法所產生之分頁錯誤（pagefault）次數總和為何？",
+   "q": "某電腦系統支援虛擬記憶體（Virtual Memory）管理（以下文字中的數字均以十進制表示） ：1 個分頁（Page）大小為 50 個位元組（Byte），亦即分頁 0 的位址範圍是 0-49，分頁 1 位址範圍是 50-99，以此類推。若追蹤一程序的執行，其存取記憶體的位址順序如下：0100, 0542, 0131, 0921, 0151, 0289, 0599, 0274, 0169, 0999, 0949, 0900, 0250。分配給該程序的實體記憶體固定為 3 個框（Frame） ，且分別採取先進先出（First In First Out, FIFO）以及近來最沒有使用（Least Recently Used, LRU）兩個演算法來進行分頁置換（Page Replacement），則這二個演算法所產生之分頁錯誤（page fault）次數總和為何？",
    "o": [
     "15",
     "16",

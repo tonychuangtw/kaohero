@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "設置一台直線加速器，在可以治療病人前需經過三道程序，下列先後順序何者正確？①安裝（installation） ②驗收測試（acceptance testing） ③系統臨床運轉前測試（clinicalcommissioning）",
+   "q": "設置一台直線加速器，在可以治療病人前需經過三道程序，下列先後順序何者正確？①安裝（installation） ②驗收測試（acceptance testing） ③系統臨床運轉前測試（clinical commissioning）",
    "o": [
     "①②③",
     "②①③",
@@ -878,7 +878,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "ICRU 50 號報告定義：clinical target volume、planning target volume、irradiated volume 與 treatedvolume。上述何者在治療計畫中體積最大？",
+   "q": "ICRU 50 號報告定義：clinical target volume、planning target volume、irradiated volume 與 treated volume。上述何者在治療計畫中體積最大？",
    "o": [
     "clinical target volume",
     "planning target volume",

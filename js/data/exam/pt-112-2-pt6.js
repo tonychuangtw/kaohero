@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt6'] = {
    "type": "single",
    "q": "有關冠狀動脈疾病的處理，下列何者正確？",
    "o": [
-    "當急性冠心症有ST段上升，不可施行血栓溶解療法或經皮冠狀動脈介入術（percutaneous coronaryintervention）",
+    "當急性冠心症有ST段上升，不可施行血栓溶解療法或經皮冠狀動脈介入術（percutaneous coronary intervention）",
     "血栓溶解療法後，不會有再阻塞的可能",
     "氣球撐開之血管整型（percutaneous transluminal coronary angioplasty）成功的病人，不會發生再狹窄",
     "冠狀支架術（intracoronary stent）術後發生再狹窄，主要是因為新內膜增生（neointimal hyperplasia）"
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt6'] = {
    "type": "single",
    "q": "有關早產兒開放性動脈導管（patent ductus arteriosus）的臨床表徵與醫療處置之敘述，下列何者正確？",
    "o": [
-    "使得右側心臟血液向左側心臟分流（right-to-left shunt），可能進一步導致鬱血性心臟衰竭（congestive heartfailure）",
+    "使得右側心臟血液向左側心臟分流（right-to-left shunt），可能進一步導致鬱血性心臟衰竭（congestive heart failure）",
     "身體周邊組織的血液灌流（perfusion）不足，心跳加快",
     "不是肺部的問題，故不會出現呼吸窘迫的症狀",
     "多數個案類固醇藥物治療的效果不佳，需要手術將其縫合"
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "阿萍是一位8歲患有腦性麻痺並合併有重度智能障礙的女童，粗大動作功能分類系統（Gross Motor FunctionClassification System）等級II，溝通功能分級系統（Communication Function Classification Systems）IV，下列那種測量最可能了解她的下肢肌力情況？",
+   "q": "阿萍是一位8歲患有腦性麻痺並合併有重度智能障礙的女童，粗大動作功能分類系統（Gross Motor Function Classification System）等級II，溝通功能分級系統（Communication Function Classification Systems）IV，下列那種測量最可能了解她的下肢肌力情況？",
    "o": [
     "標準化的徒手肌力測試（Manual Muscle Testing）",
     "坐到站（Sit-to-Stand）之臨床觀察",

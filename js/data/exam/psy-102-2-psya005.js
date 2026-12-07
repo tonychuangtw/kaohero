@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['psy-102-2-psya005'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 DSM-IV-TR 中提出，對於腦震盪後疾患（Postconcussional disorder）的研究指標（Researchcriteria）之敘述，何者錯誤？",
+   "q": "下列有關 DSM-IV-TR 中提出，對於腦震盪後疾患（Postconcussional disorder）的研究指標（Research criteria）之敘述，何者錯誤？",
    "o": [
     "患者記憶缺損的主觀報告",
     "患者要有腦震盪的病史",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['psy-102-2-psya005'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "根據 DSM-IV-TR，患者只要持續一個月出現下列何種症狀，即符合精神分裂症的特徵性症狀（characteristicsymptoms）？",
+   "q": "根據 DSM-IV-TR，患者只要持續一個月出現下列何種症狀，即符合精神分裂症的特徵性症狀（characteristic symptoms）？",
    "o": [
     "相信自己被檢調單位監視",
     "感覺皮下有蟲在爬",

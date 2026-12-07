@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "在水中某位置，一個能量為3 MeV的光子射束，其平均吸收能量（average absorbed energy,Eab）為多少MeV？（μ/ρ＝3.969×10⁻³ m²/kg, μtr/ρ＝2.567×10⁻³ m²/kg, μen/ρ＝2.278×10⁻³ m²/kg）",
+   "q": "在水中某位置，一個能量為3 MeV的光子射束，其平均吸收能量（average absorbed energy, Eab）為多少MeV？（μ/ρ＝3.969×10⁻³ m²/kg, μtr/ρ＝2.567×10⁻³ m²/kg, μen/ρ＝2.278×10⁻³ m²/kg）",
    "o": [
     "1.94",
     "2.58",

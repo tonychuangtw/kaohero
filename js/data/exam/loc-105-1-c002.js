@@ -716,7 +716,7 @@ window.APP_EXAM_PAPERS['loc-105-1-c002'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following word can best describe the status of “colonies” in the sentence “It has also helped bringindependence to colonies”?",
+   "q": "Which of the following word can best describe the status of “colonies” in the sentence “It has also helped bring independence to colonies”?",
    "o": [
     "Free.",
     "Active.",

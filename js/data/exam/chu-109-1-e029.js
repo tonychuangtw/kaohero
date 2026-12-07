@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['chu-109-1-e029'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "圖示電路中場效電晶體（FET）之 VTH = －0.7 V，下列電壓何者可使電晶體工作在飽和區（SaturationRegion）？",
+   "q": "圖示電路中場效電晶體（FET）之 VTH = －0.7 V，下列電壓何者可使電晶體工作在飽和區（Saturation Region）？",
    "o": [
     "VG = 5 V、VD = 4 V",
     "VG = 4 V、VD = 4 V",

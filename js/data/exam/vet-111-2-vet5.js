@@ -1129,7 +1129,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "有關實驗小鼠的兩種小病毒（parvovirus）：小鼠微小病毒（minute virus of mice, MVM）與小鼠小病毒（mouseparvovirus, MPV）之感染，下列敘述何者錯誤？",
+   "q": "有關實驗小鼠的兩種小病毒（parvovirus）：小鼠微小病毒（minute virus of mice, MVM）與小鼠小病毒（mouse parvovirus, MPV）之感染，下列敘述何者錯誤？",
    "o": [
     "MVM 與 MPV 可由糞便與尿液排出",
     "MVM 與 MPV 感染免疫能力正常的小鼠後，常引起持續性感染",

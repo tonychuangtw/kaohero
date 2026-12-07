@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['psy-113-1-psya006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "睡眠時相延遲型（delayed sleep phase type）的日夜節律睡–醒障礙症（circadian rhythm sleep-wakedisorders）患者要重新設定其生物時鐘，下列作法何者比較有效？",
+   "q": "睡眠時相延遲型（delayed sleep phase type）的日夜節律睡–醒障礙症（circadian rhythm sleep-wake disorders）患者要重新設定其生物時鐘，下列作法何者比較有效？",
    "o": [
     "使患者在目標睡眠時間上床",
     "不用管上床時間，只要注意睡眠長度",
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['psy-113-1-psya006'] = {
    "o": [
     "「分心（distraction）」策略在減輕急性疼痛上是有用的，例如在某些醫療或牙科程序中，但無法減輕慢性疼痛",
     "「無痛的心理意象（nonpain imagery）」是藉由去想一個與疼痛無關或不相容的心理意象來減輕不舒服",
-    "人們對自己說「它會痛，但在你的掌握之中」或「勇敢點，你可以做得到」是種稱為「因應敘述（copingstatements）」的主動因應策略",
+    "人們對自己說「它會痛，但在你的掌握之中」或「勇敢點，你可以做得到」是種稱為「因應敘述（coping statements）」的主動因應策略",
     "當慢性疼痛病人有不合邏輯且使情況更糟的信念時，協助病人習得「重新定義（redefinition）」的主動因應策略常能有效協助減輕疼痛"
    ],
    "a": 0,
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['psy-113-1-psya006'] = {
    "o": [
     "一般來說，糖尿病患者主觀覺知的社會支持（perceived social support）越高時，飲食控制、服藥以及運動等自我照顧行為會越好",
     "壓力可經由促使腎上腺分泌腎上腺素（epinephrine），降低胰島素（insulin）的生成，而影響糖尿病患者的血糖控制",
-    "對糖尿病患者來說，問題聚焦因應（problem-focused coping）的使用與較佳的情緒適應（emotionaladjustment）是有關的",
+    "對糖尿病患者來說，問題聚焦因應（problem-focused coping）的使用與較佳的情緒適應（emotional adjustment）是有關的",
     "罹患糖尿病是產生負向情緒，甚至憂鬱的風險因子；但反之憂鬱並不是罹患糖尿病的風險因子"
    ],
    "a": 3,

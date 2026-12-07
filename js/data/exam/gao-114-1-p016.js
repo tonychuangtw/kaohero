@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p016'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "根據凱因斯學派總體經濟學家（Keynesian macroeconomists）的觀點，經濟體系遭受負向的需求衝擊（adversedemand shocks）時，由於價格 ① ，因此政府應該 ② 。",
+   "q": "根據凱因斯學派總體經濟學家（Keynesian macroeconomists）的觀點，經濟體系遭受負向的需求衝擊（adverse demand shocks）時，由於價格 ① ，因此政府應該 ② 。",
    "o": [
     "①調整緩慢；②對抗景氣衰退",
     "①維持不變；②採行自由放任",

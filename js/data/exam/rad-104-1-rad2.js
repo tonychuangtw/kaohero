@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "已知20 MeV的光子在水中的質量衰減係數為0.0182 cm²/g，請問其平均自由路徑（meanfree path）約為多少公分？",
+   "q": "已知20 MeV的光子在水中的質量衰減係數為0.0182 cm²/g，請問其平均自由路徑（mean free path）約為多少公分？",
    "o": [
     "37",
     "46",
@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "在一1.5 T的磁振造影中，已知水與脂肪的化學位移為3.4 ppm，若使用梯度回訊（gradientecho）脈衝序列取影像，則下列那一TE值（ms），會使水和脂肪的信號有反相位（opposed-phase）的效果？",
+   "q": "在一1.5 T的磁振造影中，已知水與脂肪的化學位移為3.4 ppm，若使用梯度回訊（gradient echo）脈衝序列取影像，則下列那一TE值（ms），會使水和脂肪的信號有反相位（opposed-phase）的效果？",
    "o": [
     "1.2",
     "2.3",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "磁振造影中，使用2D multi-slice FSE（fast spin-echo）技術，掃描參數設定如下：TR=3000 ms、TE＝100 ms、NEX＝2、number of slice＝5、bandwidth＝32 kHz、matrixsize＝256×256、slice thickness＝5 mm、ETL＝8，試計算掃描時間為多少秒？",
+   "q": "磁振造影中，使用2D multi-slice FSE（fast spin-echo）技術，掃描參數設定如下：TR=3000 ms、TE＝100 ms、NEX＝2、number of slice＝5、bandwidth＝32 kHz、matrix size＝256×256、slice thickness＝5 mm、ETL＝8，試計算掃描時間為多少秒？",
    "o": [
     "96",
     "192",
@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "磁振造影技術中，若影像之矩陣大小（matrix size）為256×256，頻率編碼（frequencyencoding）的取樣時間為8 ms，頻率編碼磁梯度為5 mT/m，則其得到影像之像素（pixel）大小為多少mm？",
+   "q": "磁振造影技術中，若影像之矩陣大小（matrix size）為256×256，頻率編碼（frequency encoding）的取樣時間為8 ms，頻率編碼磁梯度為5 mT/m，則其得到影像之像素（pixel）大小為多少mm？",
    "o": [
     "0.2",
     "0.6",
@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "電子射束與物質作用時，會因下列那些作用而降低電子本身能量？①成對發生（pairproduction） ②制動輻射（bremsstrahlung） ③產生δ-ray ④與物質內電子碰撞 ⑤合調散射（coherent scattering）",
+   "q": "電子射束與物質作用時，會因下列那些作用而降低電子本身能量？①成對發生（pair production） ②制動輻射（bremsstrahlung） ③產生δ-ray ④與物質內電子碰撞 ⑤合調散射（coherent scattering）",
    "o": [
     "①③⑤",
     "②③⑤",

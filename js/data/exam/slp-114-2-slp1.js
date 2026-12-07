@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "喉部的彈性纖維膜（elastic membrane）由四方膜（quadrangular membrane）和彈性圓錐（conuselasticus）所組成，下列何者不是構成彈性圓錐的結構？",
+   "q": "喉部的彈性纖維膜（elastic membrane）由四方膜（quadrangular membrane）和彈性圓錐（conus elasticus）所組成，下列何者不是構成彈性圓錐的結構？",
    "o": [
     "杓會厭皺褶",
     "聲韌帶",
@@ -535,7 +535,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "共同構音包括存留性共構（preservative coarticulation）及預期性共構（anticipatorycoarticulation），下列那兩個音節最容易出現「預期性共構」？①豆 ②泥 ③媽 ④許",
+   "q": "共同構音包括存留性共構（preservative coarticulation）及預期性共構（anticipatory coarticulation），下列那兩個音節最容易出現「預期性共構」？①豆 ②泥 ③媽 ④許",
    "o": [
     "①②",
     "②③",
@@ -703,7 +703,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "模糊邏輯理論（fuzzy logical model）認為音素辨識有三步驟，下列順序何者正確？①原型比對（prototype matching） ②評估語音特質（features evaluating） ③形式分類（patternclassification）",
+   "q": "模糊邏輯理論（fuzzy logical model）認為音素辨識有三步驟，下列順序何者正確？①原型比對（prototype matching） ②評估語音特質（features evaluating） ③形式分類（pattern classification）",
    "o": [
     "①②③",
     "②①③",

@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt3'] = {
     "將上肢置於肩關節伸直、肘關節伸直、及前臂旋前（pronation）的姿勢可將其肌肉拉至最長",
     "施測時，受測者仰臥，先將肩關節完全伸直（full extension），再將肘關節由屈曲慢慢伸直",
     "正常的末端感覺（end-feel）為緊（firm）",
-    "關節量尺以肱骨外髁（lateral epicondyle）為軸心，以肩峰（acromion）與橈骨莖突（radialstyloid process）作為關節量尺固定臂與移動臂的參考點"
+    "關節量尺以肱骨外髁（lateral epicondyle）為軸心，以肩峰（acromion）與橈骨莖突（radial styloid process）作為關節量尺固定臂與移動臂的參考點"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：二頭肌跨越肩、肘兩關節，做多關節肌肉長度測試時，關節量尺軸心應置於肘關節的肱橈關節（約肱骨外上髁位置）沒錯，但肱二頭肌長度測試的標準姿勢是肩伸直、肘伸直、前臂旋前，而量尺的固定臂／移動臂應以肩峰與橈骨莖突為參考；選項 D 的問題在於其軸心與參考點組合並非二頭肌長度測試的標準量測法，且肱二頭肌最長位置應配合前臂旋前。此題官方答案為 D。\n❌ (A) 肩伸直、肘伸直加前臂旋前可同時拉長二頭肌的長頭與短頭，確為最長位置。\n❌ (B) 仰臥下先將肩完全伸直，再慢慢由屈曲伸直肘關節，是臨床常用來逐步拉長二頭肌的測試步驟。\n❌ (C) 二頭肌到達終端範圍時的末端感覺為緊（firm），因肌肉張力與關節囊共同限制。\n📚 出處：肌肉長度測試（muscle length test）二頭肌測試法；Reese《Muscle and Sensory Testing》肩肘肌肉長度章節"
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "葉先生兩週前因中風造成右側偏癱，目前上肢恢復情形為布朗斯壯中風恢復第一期（Brunnstromrecovery stage I），若要維持葉先生患側上肢關節活動度，下列何種治療最適用？",
+   "q": "葉先生兩週前因中風造成右側偏癱，目前上肢恢復情形為布朗斯壯中風恢復第一期（Brunnstrom recovery stage I），若要維持葉先生患側上肢關節活動度，下列何種治療最適用？",
    "o": [
     "被動關節活動治療（passive ROM treatment）",
     "主動關節活動訓練（active ROM training）",
@@ -986,7 +986,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列部分腳掌截肢，那些是屬於後足部截肢（hindfoot amputation）？①賽姆截肢（Symeamputation） ②波以德截肢（Boyd amputation） ③丘巴特截肢（Chopart amputation） ④里斯佛綸斯截肢（Lisfranc’s amputation） ⑤皮若國夫（Pirogoff amputation）",
+   "q": "下列部分腳掌截肢，那些是屬於後足部截肢（hindfoot amputation）？①賽姆截肢（Syme amputation） ②波以德截肢（Boyd amputation） ③丘巴特截肢（Chopart amputation） ④里斯佛綸斯截肢（Lisfranc’s amputation） ⑤皮若國夫（Pirogoff amputation）",
    "o": [
     "①②③",
     "②③④",

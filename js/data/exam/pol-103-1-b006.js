@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Lie detector tests are a common part of background checks. More and more companies now require these testsfrom their ＿＿＿ employees.",
+   "q": "Lie detector tests are a common part of background checks. More and more companies now require these tests from their ＿＿＿ employees.",
    "o": [
     "independent",
     "responsible",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "The news reporters were advised by the police not to put their lives in ＿＿＿ by moving any closer to the firescene.",
+   "q": "The news reporters were advised by the police not to put their lives in ＿＿＿ by moving any closer to the fire scene.",
    "o": [
     "challenge",
     "misdemeanor",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "In order to ＿＿＿ what the substance found at the crime scene actually was, the forensic scientist tested it byusing different kinds of chemical tools.",
+   "q": "In order to ＿＿＿ what the substance found at the crime scene actually was, the forensic scientist tested it by using different kinds of chemical tools.",
    "o": [
     "represent",
     "determine",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "For motorists who do not yield to pedestrians who are walking through a crossing, the ＿＿＿ is NT$1,200 forscooters and NT$1,800 for cars.",
+   "q": "For motorists who do not yield to pedestrians who are walking through a crossing, the ＿＿＿ is NT$1,200 for scooters and NT$1,800 for cars.",
    "o": [
     "penalty",
     "bail",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "The person who took Neil’s daughter and demanded that he pay $8,000,000 for her safe return was caught andof kidnapping.",
+   "q": "The person who took Neil’s daughter and demanded that he pay $8,000,000 for her safe return was caught and of kidnapping.",
    "o": [
     "guaranteed",
     "convicted",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "occurs when an office-holder or other governmental employee acts in an official capacity for personalgain.",
+   "q": "occurs when an office-holder or other governmental employee acts in an official capacity for personal gain.",
    "o": [
     "Government corruption",
     "Labor trafficking",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Chances of road accidents can be reduced by ＿＿＿ the mirrors properly and checking them at least every 15seconds.",
+   "q": "Chances of road accidents can be reduced by ＿＿＿ the mirrors properly and checking them at least every 15 seconds.",
    "o": [
     "adjusting",
     "transferring",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A: What is a ＿＿＿ ?B: A briefing prior to the start of a shift where supervisors take attendance, inspect uniforms and equipment,inform the oncoming shift of any outstanding incidents that may have occurred, inform officers of suspects tobe looking out for, relate any law or procedural changes, and so on.",
+   "q": "A: What is a ＿＿＿ ?B: A briefing prior to the start of a shift where supervisors take attendance, inspect uniforms and equipment, inform the oncoming shift of any outstanding incidents that may have occurred, inform officers of suspects to be looking out for, relate any law or procedural changes, and so on.",
    "o": [
     "roll out",
     "name-calling",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan is a destination country for women and girls who are trafficked mostly from the People’s Republic ofChina (P.R.C.) and some from Vietnam, Cambodia, and Thailand for sexual and labor ＿＿＿ . Women and girlsare recruited through fraudulent marriages, deceptive employment offer, and illegal smuggling.",
+   "q": "Taiwan is a destination country for women and girls who are trafficked mostly from the People’s Republic of China (P.R.C.) and some from Vietnam, Cambodia, and Thailand for sexual and labor ＿＿＿ . Women and girls are recruited through fraudulent marriages, deceptive employment offer, and illegal smuggling.",
    "o": [
     "importation",
     "exportation",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "An investigation relies on the collection of evidence; both direct and circumstantial, along with the interview andof individuals involved in the case. These individuals may be victims, witnesses, or suspects in the incidentunder investigation.",
+   "q": "An investigation relies on the collection of evidence; both direct and circumstantial, along with the interview and of individuals involved in the case. These individuals may be victims, witnesses, or suspects in the incident under investigation.",
    "o": [
     "investment",
     "interference",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "It will now be much more difficult for criminals to hide and whitewash in the future. This is the consequence ofnew rules to fight money ＿＿＿ which were adopted in the European Parliament by a large majority.",
+   "q": "It will now be much more difficult for criminals to hide and whitewash in the future. This is the consequence of new rules to fight money ＿＿＿ which were adopted in the European Parliament by a large majority.",
    "o": [
     "laundering",
     "trafficking",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Police have clashed with protestors demanding construction on Taiwan’s fourth nuclear plant be stopped. Policeused water ＿＿＿ early on Monday to disperse thousands of demonstrators blocking a main route in Taiwan’scapital, Taipei.",
+   "q": "Police have clashed with protestors demanding construction on Taiwan’s fourth nuclear plant be stopped. Police used water ＿＿＿ early on Monday to disperse thousands of demonstrators blocking a main route in Taiwan’s capital, Taipei.",
    "o": [
     "borough",
     "bullets",

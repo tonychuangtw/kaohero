@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "假設“acetaminophen with codeine capsules”之配方組成為：acetaminophen 325 mg; codeine phosphate 30 mg; sodiumstarch glycolate q.s.; magnesium stearate q.s.及stearic acid q.s.；其中所含sodium starch glycolate之主要用途為何？",
+   "q": "假設“acetaminophen with codeine capsules”之配方組成為：acetaminophen 325 mg; codeine phosphate 30 mg; sodium starch glycolate q.s.; magnesium stearate q.s.及stearic acid q.s.；其中所含sodium starch glycolate之主要用途為何？",
    "o": [
     "填充劑",
     "潤滑劑",

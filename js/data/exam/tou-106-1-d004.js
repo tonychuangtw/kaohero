@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "If the claimer is a proxy ______ the owner, the proxy should present a Proxy for Collection form signed bythe owner and identification certificates of the proxy and the owner.",
+   "q": "If the claimer is a proxy ______ the owner, the proxy should present a Proxy for Collection form signed by the owner and identification certificates of the proxy and the owner.",
    "o": [
     "in space of",
     "instead of",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "The service of PayPal gives people simpler ways to ______ money without sharing financial information,and with the flexibility to pay using their account balances, bank accounts, credit cards or promotionalfinancing.",
+   "q": "The service of PayPal gives people simpler ways to ______ money without sharing financial information, and with the flexibility to pay using their account balances, bank accounts, credit cards or promotional financing.",
    "o": [
     "make",
     "send",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "With 143 million active accounts in 193 markets and 26 currencies around the world, PayPal enables globalcommerce, processing more than 9 million payments every day. Because PayPal helps people _______anytime, anywhere and in any way, the company is a driving force behind the growth of mobile commerceand processed $27 billion in mobile payments in 2013.",
+   "q": "With 143 million active accounts in 193 markets and 26 currencies around the world, PayPal enables global commerce, processing more than 9 million payments every day. Because PayPal helps people _______anytime, anywhere and in any way, the company is a driving force behind the growth of mobile commerce and processed $27 billion in mobile payments in 2013.",
    "o": [
     "transact",
     "implement",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "On multi-lane highways (e.g. freeways, expressways, city streets, etc.), usually traffic shifts can be utilizedin lieu of a detour as turn lanes can often be ______ with detours.",
+   "q": "On multi-lane highways (e.g. freeways, expressways, city streets, etc.), usually traffic shifts can be utilized in lieu of a detour as turn lanes can often be ______ with detours.",
    "o": [
     "completed",
     "filled",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "If you are one of those people who enjoys neither the holiday season nor the singing of children, you will beglad to know that our earliest example of “noel” used to mean “Christmas carol” is a(n) ______ about theurchins who sing them.",
+   "q": "If you are one of those people who enjoys neither the holiday season nor the singing of children, you will be glad to know that our earliest example of “noel” used to mean “Christmas carol” is a(n) ______ about the urchins who sing them.",
    "o": [
     "complaint",
     "supplement",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Taipei Pass cards are good for a(n) ______ number of rides during the period of validity. Your Taipei Passis valid for travel on public buses in Taipei City and New Taipei City and on Taipei MRT system.",
+   "q": "Taipei Pass cards are good for a(n) ______ number of rides during the period of validity. Your Taipei Pass is valid for travel on public buses in Taipei City and New Taipei City and on Taipei MRT system.",
    "o": [
     "unlimited",
     "impertinent",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "The major culprits from transportation sources are carbon monoxide (CO), nitrogen oxides (NO and NOx),volatile organic compounds, sulfur dioxide, and hydrocarbons. These molecules react with sunlight, heat,ammonia, moisture, and other compounds to form the noxious vapors, ground level ozone, and particles thatcomprise ______.",
+   "q": "The major culprits from transportation sources are carbon monoxide (CO), nitrogen oxides (NO and NOx), volatile organic compounds, sulfur dioxide, and hydrocarbons. These molecules react with sunlight, heat, ammonia, moisture, and other compounds to form the noxious vapors, ground level ozone, and particles that comprise ______.",
    "o": [
     "population",
     "smog",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Strolling in the lush woods with the murmuring brooks and bathing in the warm breeze can ______ youranxiety and pressure.",
+   "q": "Strolling in the lush woods with the murmuring brooks and bathing in the warm breeze can ______ your anxiety and pressure.",
    "o": [
     "remain",
     "relieve",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "The Taj Mahal was ______ as a UNESCO World Heritage Site in 1983 for being “the jewel of Muslim artin India and one of the universally admired masterpieces of the world’s heritage.”",
+   "q": "The Taj Mahal was ______ as a UNESCO World Heritage Site in 1983 for being “the jewel of Muslim art in India and one of the universally admired masterpieces of the world’s heritage.”",
    "o": [
     "awarded",
     "rewarded",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "As the mountains of Taiwan are a barrier to coast-to-coast transportation, vehicular travel is vulnerable totraffic and crowding. The high speed and capacity of the Puyuma Express helps to ______ this problem.",
+   "q": "As the mountains of Taiwan are a barrier to coast-to-coast transportation, vehicular travel is vulnerable to traffic and crowding. The high speed and capacity of the Puyuma Express helps to ______ this problem.",
    "o": [
     "soften",
     "alleviate",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "It is a common perception that the best quality teas are the high mountain teas found in Nantou and Alishan.Grown at an ______ of 1,600m or higher, the colder weather, cleaner water and constant mist are said toprovide optimal growing conditions for tea trees.",
+   "q": "It is a common perception that the best quality teas are the high mountain teas found in Nantou and Alishan. Grown at an ______ of 1,600m or higher, the colder weather, cleaner water and constant mist are said to provide optimal growing conditions for tea trees.",
    "o": [
     "altitude",
     "attitude",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Tourist deaths have been linked to altitude sickness, floods, and hiking ______ over the past decades atMachu Picchu.",
+   "q": "Tourist deaths have been linked to altitude sickness, floods, and hiking ______ over the past decades at Machu Picchu.",
    "o": [
     "incidents",
     "accidents",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Taiwanese aborigines are Austronesian peoples, with linguistic and ______ ties to other Austronesianethnic groups, which include those of the Philippines, Malaysia, Indonesia, Madagascar and Oceania.",
+   "q": "Taiwanese aborigines are Austronesian peoples, with linguistic and ______ ties to other Austronesian ethnic groups, which include those of the Philippines, Malaysia, Indonesia, Madagascar and Oceania.",
    "o": [
     "territorial",
     "international",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Standing on the observation deck to enjoy the ______ view is a must when you visit this National Parkbecause this mountain top is surrounded by many beautiful mountains.",
+   "q": "Standing on the observation deck to enjoy the ______ view is a must when you visit this National Park because this mountain top is surrounded by many beautiful mountains.",
    "o": [
     "indispensable",
     "breathtaking",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "The next time Paul ______ to New York, he will visit the Metropolitan Museum’s famous collection ofinternational musical instruments.",
+   "q": "The next time Paul ______ to New York, he will visit the Metropolitan Museum’s famous collection of international musical instruments.",
    "o": [
     "will fly",
     "flies",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Recycling is important. Regular _______ will typically contain many things that can be recycled: magazine,envelope, cardboard box, old phone book, glass bottle, jar, copper, brass, tin can, etc.",
+   "q": "Recycling is important. Regular _______ will typically contain many things that can be recycled: magazine, envelope, cardboard box, old phone book, glass bottle, jar, copper, brass, tin can, etc.",
    "o": [
     "mess",
     "leftover",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "_______ to be tender with the young, compassionate with the aged, understanding of those who are wrong,and generous to the poor. Sometime in your life, you will have been all of these.",
+   "q": "_______ to be tender with the young, compassionate with the aged, understanding of those who are wrong, and generous to the poor. Sometime in your life, you will have been all of these.",
    "o": [
     "Revolve",
     "Reserve",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Different countries have different taboos. So, you cannot be more ______ with what you do when travellingalone in a country with which you are not so familiar.",
+   "q": "Different countries have different taboos. So, you cannot be more ______ with what you do when travelling alone in a country with which you are not so familiar.",
    "o": [
     "satisfied",
     "cautious",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "All of a sudden, the plane was out of ______. It eventually crashed into the sea, killing the crew and all thepassengers.",
+   "q": "All of a sudden, the plane was out of ______. It eventually crashed into the sea, killing the crew and all the passengers.",
    "o": [
     "word",
     "question",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "The lofty monument at the center of this city was erected about one hundred years ago in ______ of a saintwho devoted his entire life to charity.",
+   "q": "The lofty monument at the center of this city was erected about one hundred years ago in ______ of a saint who devoted his entire life to charity.",
    "o": [
     "memory",
     "spite",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The ticket is ______. You can get your money back by filling out this online application form and sendingyour ticket to the following address.",
+   "q": "The ticket is ______. You can get your money back by filling out this online application form and sending your ticket to the following address.",
    "o": [
     "reusable",
     "disposable",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "It took the team of experts three weeks to ______ a fresco of Jesus that had been ruined by a rude tourist.Fortunately, the repair was quite successful.",
+   "q": "It took the team of experts three weeks to ______ a fresco of Jesus that had been ruined by a rude tourist. Fortunately, the repair was quite successful.",
    "o": [
     "restore",
     "review",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Confucius’ Birthday is celebrated ______ on September 28th. On that day, there will be a ceremony held topay homage to Confucius.",
+   "q": "Confucius’ Birthday is celebrated ______ on September 28th. On that day, there will be a ceremony held to pay homage to Confucius.",
    "o": [
     "curiously",
     "rarely",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Tom was quite annoyed by the beef curry stew in his meal box because he had already told the flightattendant that he was a ______.",
+   "q": "Tom was quite annoyed by the beef curry stew in his meal box because he had already told the flight attendant that he was a ______.",
    "o": [
     "vegetarian",
     "physician",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Unfortunately, all John could do on his two-day trip to Beijing was to stay in the hotel: the air outside wasso polluted that it would ______ his asthma.",
+   "q": "Unfortunately, all John could do on his two-day trip to Beijing was to stay in the hotel: the air outside was so polluted that it would ______ his asthma.",
    "o": [
     "condition",
     "endanger",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Without a permit, a group of cyclists made a bold attempt to ______ into the protected area. Nevertheless,they were soon stopped by the wildlife patrol.",
+   "q": "Without a permit, a group of cyclists made a bold attempt to ______ into the protected area. Nevertheless, they were soon stopped by the wildlife patrol.",
    "o": [
     "transmit",
     "transform",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "The number of refugees in European countries such as Germany and France has _______ so drastically overthe past few years that the refugee problems are making the public opinions divided.",
+   "q": "The number of refugees in European countries such as Germany and France has _______ so drastically over the past few years that the refugee problems are making the public opinions divided.",
    "o": [
     "resulted",
     "reached",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Not knowing when the flight was going to take off, some tourists had lost their ______ and started yellingat the ground staff.",
+   "q": "Not knowing when the flight was going to take off, some tourists had lost their ______ and started yelling at the ground staff.",
    "o": [
     "patience",
     "identity",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The college students volunteered to help children in the poor countries of Thailand. They were not paid forwhat they had done, but they took a great ______ in teaching the children.",
+   "q": "The college students volunteered to help children in the poor countries of Thailand. They were not paid for what they had done, but they took a great ______ in teaching the children.",
    "o": [
     "petition",
     "politeness",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "A: We should have reached Taichung by three p.m. Right?B: Yeah. But it’s ten past three now and we’re still in Tainan. We’re ______.",
+   "q": "A: We should have reached Taichung by three p.m. Right? B: Yeah. But it’s ten past three now and we’re still in Tainan. We’re ______.",
    "o": [
     "in advance",
     "behind schedule",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "The Maldives ______ tourism as a main source of income; many local people would do their best to cater tothe needs of foreign visitors.",
+   "q": "The Maldives ______ tourism as a main source of income; many local people would do their best to cater to the needs of foreign visitors.",
    "o": [
     "fits in",
     "consists of",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "According to the news report, the US has evacuated all the ambassadors and diplomatic staff because thatcountry is on the ______ of civil war.",
+   "q": "According to the news report, the US has evacuated all the ambassadors and diplomatic staff because that country is on the ______ of civil war.",
    "o": [
     "side",
     "strength",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Mary knew a lot about Spain and was ______ in Spanish, so we let her be our tour guide when we weretraveling in Barcelona.",
+   "q": "Mary knew a lot about Spain and was ______ in Spanish, so we let her be our tour guide when we were traveling in Barcelona.",
    "o": [
     "fluent",
     "efficient",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Dave checked out the ______ on the restaurant’s Facebook page, only to find that most of them werenegative.",
+   "q": "Dave checked out the ______ on the restaurant’s Facebook page, only to find that most of them were negative.",
    "o": [
     "comments",
     "contracts",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "______ but happy, the children soon fell into sleep on the bus after playing for a whole day in theamusement park.",
+   "q": "______ but happy, the children soon fell into sleep on the bus after playing for a whole day in the amusement park.",
    "o": [
     "Confused",
     "Delighted",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "The scientists used tiny GPS receivers to track the ______ routes of black-faced spoonbills—birds that flythousands of kilometers to places like Taiwan and Hong Kong and spend the winter months there.",
+   "q": "The scientists used tiny GPS receivers to track the ______ routes of black-faced spoonbills—birds that fly thousands of kilometers to places like Taiwan and Hong Kong and spend the winter months there.",
    "o": [
     "development",
     "communication",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "The monkey became ______ and started making angry hissing sounds after one of his friends made a faceat it.",
+   "q": "The monkey became ______ and started making angry hissing sounds after one of his friends made a face at it.",
    "o": [
     "aggressive",
     "embarrassing",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "The volcano on the island has been unusually active over the past few days; many residents are afraid that itis going to ______ in no time.",
+   "q": "The volcano on the island has been unusually active over the past few days; many residents are afraid that it is going to ______ in no time.",
    "o": [
     "freeze",
     "erupt",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Some analysts worry that the decline in the number of Chinese tourists will have severe ______ for thetourism industry.",
+   "q": "Some analysts worry that the decline in the number of Chinese tourists will have severe ______ for the tourism industry.",
    "o": [
     "repercussions",
     "verifications",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "The theory proposed by the distinguished geologist can reasonably ______ the formation of this type oflandscapes.",
+   "q": "The theory proposed by the distinguished geologist can reasonably ______ the formation of this type of landscapes.",
    "o": [
     "amount to",
     "wear out",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "My Japanese friend found Taiwanese food too ______ for her. As a result, she usually cooked by herself sothat she could control the amount of oil in her meals.",
+   "q": "My Japanese friend found Taiwanese food too ______ for her. As a result, she usually cooked by herself so that she could control the amount of oil in her meals.",
    "o": [
     "crunchy",
     "homemade",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Compared with its competitor, CATE Travel is undoubtedly a ______ travel agency. It is successfulbecause it manages to provide excellent services at affordable prices.",
+   "q": "Compared with its competitor, CATE Travel is undoubtedly a ______ travel agency. It is successful because it manages to provide excellent services at affordable prices.",
    "o": [
     "leading",
     "mediocre",

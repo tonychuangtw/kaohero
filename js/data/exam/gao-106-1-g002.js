@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['gao-106-1-g002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Supporters worried that the revelation of the scandal may ＿＿＿ the reputation of their preferred legislatorcandidate.",
+   "q": "Supporters worried that the revelation of the scandal may ＿＿＿ the reputation of their preferred legislator candidate.",
    "o": [
     "endeavor",
     "magnify",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['gao-106-1-g002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The best way to avoid committing ＿＿＿ is to always document the sources you use and respect the intellectualproperty rights of others.",
+   "q": "The best way to avoid committing ＿＿＿ is to always document the sources you use and respect the intellectual property rights of others.",
    "o": [
     "suicide",
     "vandalism",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['gao-106-1-g002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "After a few minutes’ preparation, the chair starts the meeting, introduces the ＿＿＿ , invites the first speaker to makehis/her proposal, prevents interruptions, brings in other speakers, summarizes, etc.",
+   "q": "After a few minutes’ preparation, the chair starts the meeting, introduces the ＿＿＿ , invites the first speaker to make his/her proposal, prevents interruptions, brings in other speakers, summarizes, etc.",
    "o": [
     "agenda",
     "advert",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['gao-106-1-g002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "People who use the ＿＿＿ style of communication appear to put themselves last and seem to consider themselvesinferior to others.",
+   "q": "People who use the ＿＿＿ style of communication appear to put themselves last and seem to consider themselves inferior to others.",
    "o": [
     "definite",
     "submissive",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['gao-106-1-g002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Almost one thousand people have been ＿＿＿ because of the devastating forest fire that began last night. Over fiftybuildings and homes have been destroyed.",
+   "q": "Almost one thousand people have been ＿＿＿ because of the devastating forest fire that began last night. Over fifty buildings and homes have been destroyed.",
    "o": [
     "evacuated",
     "evaluated",

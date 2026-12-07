@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列黏膜之症狀何者為義齒性口炎（denture stomatitis）中，牛頓氏分類第二型（Newton'sclassification, Type II）？ ①針點狀充血（pinpoint hyperemia） ②乳頭狀增生（papillaryhyperplasia） ③廣泛性紅斑（diffuse erythema）",
+   "q": "下列黏膜之症狀何者為義齒性口炎（denture stomatitis）中，牛頓氏分類第二型（Newton's classification, Type II）？ ①針點狀充血（pinpoint hyperemia） ②乳頭狀增生（papillary hyperplasia） ③廣泛性紅斑（diffuse erythema）",
    "o": [
     "僅①",
     "僅②",
@@ -347,7 +347,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent5'] = {
    "q": "關於牙鉤臂（clasp arm）之敘述，下列何者錯誤？",
    "o": [
     "槓（bar）牙鉤臂比環周（circumferential）牙鉤臂長，因此具有較好的彈性",
-    "遠伸性局部義齒使用環周（circumferential）固位牙鉤臂時，宜採用圓型鍛製金屬線（wroughtwire）",
+    "遠伸性局部義齒使用環周（circumferential）固位牙鉤臂時，宜採用圓型鍛製金屬線（wrought wire）",
     "在相同的長度與直徑時，第四類金合金鑄造牙鉤比鈷鉻鑄造牙鉤有較佳的彈性",
     "抗衡臂（reciprocal arm）之平均直徑應比固位臂（retentive arm）大"
    ],
@@ -612,7 +612,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "患者口內上下顎各只剩 6 顆前牙，若希望在可撤式局部義齒上排出平衡咬合（balancedocclusion），下列何種既存之前牙咬合關係，最不容易達成此一咬合要求？",
+   "q": "患者口內上下顎各只剩 6 顆前牙，若希望在可撤式局部義齒上排出平衡咬合（balanced occlusion），下列何種既存之前牙咬合關係，最不容易達成此一咬合要求？",
    "o": [
     "垂直覆蓋（overbite）大，水平覆蓋（overjet）也大",
     "垂直覆蓋（overbite）大，水平覆蓋（overjet）小",
@@ -962,7 +962,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "有人認為顳顎關節關節盤移位（disc displacement）的病因與過度鬆弛症候群（hypermobilitydisorder）有關，根據此一假設，下列那一條韌帶的鬆弛最可能與關節盤移位有關？",
+   "q": "有人認為顳顎關節關節盤移位（disc displacement）的病因與過度鬆弛症候群（hypermobility disorder）有關，根據此一假設，下列那一條韌帶的鬆弛最可能與關節盤移位有關？",
    "o": [
     "兩側韌帶（collateral ligament）",
     "顳顎韌帶（temporomandibular ligament）",

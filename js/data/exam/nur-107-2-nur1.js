@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['nur-107-2-nur1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "成年男性進行呼吸量測試發現肺活量（vital capacity）為兩公升，第一秒用力呼氣容積（forced expiratoryvolume in 1 s）為 85%，此時可能為：",
+   "q": "成年男性進行呼吸量測試發現肺活量（vital capacity）為兩公升，第一秒用力呼氣容積（forced expiratory volume in 1 s）為 85%，此時可能為：",
    "o": [
     "阻塞型肺病（obstructive lung disease）",
     "限制型肺病（restrictive lung disease）",

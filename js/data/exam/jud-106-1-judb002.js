@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['jud-106-1-judb002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Many people are convinced that digital learning is the most important ＿＿＿ in education since the printingpress.",
+   "q": "Many people are convinced that digital learning is the most important ＿＿＿ in education since the printing press.",
    "o": [
     "innovation",
     "procreation",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['jud-106-1-judb002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Beatrice Potter’s tales have been ＿＿＿ popular with adults, as well as children, since The Tale of Peter Rabbitwas published in 1902.",
+   "q": "Beatrice Potter’s tales have been ＿＿＿ popular with adults, as well as children, since The Tale of Peter Rabbit was published in 1902.",
    "o": [
     "partially",
     "occasionally",

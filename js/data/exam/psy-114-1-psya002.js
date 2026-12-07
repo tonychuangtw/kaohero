@@ -563,7 +563,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "「個人特質影響其致病機率」，「個人特質」屬於素質－壓力模式（diathesis-stressparadigm）中的何種部分？",
+   "q": "「個人特質影響其致病機率」，「個人特質」屬於素質－壓力模式（diathesis-stress paradigm）中的何種部分？",
    "o": [
     "脆弱性因素",
     "壓力因素",

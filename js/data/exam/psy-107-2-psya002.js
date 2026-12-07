@@ -240,7 +240,7 @@ window.APP_EXAM_PAPERS['psy-107-2-psya002'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "針對成癮障礙症，Robinson & Berridge（1993, 2003）提出誘因－敏感化理論（incentive-sensitizationtheory）解釋藥物所帶來的愉悅反應，與下列何項神經傳導素有關？",
+   "q": "針對成癮障礙症，Robinson & Berridge（1993, 2003）提出誘因－敏感化理論（incentive-sensitization theory）解釋藥物所帶來的愉悅反應，與下列何項神經傳導素有關？",
    "o": [
     "正腎上腺素（norepinephrine）",
     "血清素（serotonin）",

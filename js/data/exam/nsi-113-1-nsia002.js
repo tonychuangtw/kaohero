@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "AI technologies can provide highly precise insights into market trends, which allow companies tostay ahead of ＿＿＿ and well prepare for a dynamic market.",
+   "q": "AI technologies can provide highly precise insights into market trends, which allow companies to stay ahead of ＿＿＿ and well prepare for a dynamic market.",
    "o": [
     "competitors",
     "participants",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "The more public transportation is used, the smaller a city’s carbon footprint is. This is because publictransportation uses less ＿＿＿ .",
+   "q": "The more public transportation is used, the smaller a city’s carbon footprint is. This is because public transportation uses less ＿＿＿ .",
    "o": [
     "vapor",
     "space",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Vehicle cybersecurity is essential because autonomous cars must ＿＿＿ with one another to shareinformation for them to be safe.",
+   "q": "Vehicle cybersecurity is essential because autonomous cars must ＿＿＿ with one another to share information for them to be safe.",
    "o": [
     "communicate",
     "motivate",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Placed strategically throughout the house, certain good luck plants are believed to bringprosperity, ＿＿＿ , health and more.",
+   "q": "Placed strategically throughout the house, certain good luck plants are believed to bring prosperity, ＿＿＿ , health and more.",
    "o": [
     "closure",
     "invitation",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "According to WHO, over seven hundred million people lack ＿＿＿ to clean water, meaning theyare exposed to higher risks of diseases.",
+   "q": "According to WHO, over seven hundred million people lack ＿＿＿ to clean water, meaning they are exposed to higher risks of diseases.",
    "o": [
     "effort",
     "attempt",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Taipei 101’s ability to ＿＿＿ the recent 7.4 magnitude earthquake lies in its use of reinforcedconcrete, a material renowned for its strength and flexibility.",
+   "q": "Taipei 101’s ability to ＿＿＿ the recent 7.4 magnitude earthquake lies in its use of reinforced concrete, a material renowned for its strength and flexibility.",
    "o": [
     "withstand",
     "eliminate",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Multiple days of heavy rains had flooded this city, so a team of rescuers was dispatched toresidents trapped by rising waters.",
+   "q": "Multiple days of heavy rains had flooded this city, so a team of rescuers was dispatched to residents trapped by rising waters.",
    "o": [
     "export",
     "exclude",
@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "It is estimated that by 2025, data centers will consume 20% of the world’s energy supply; it is thusurgent to adopt ＿＿＿ energy solutions.",
+   "q": "It is estimated that by 2025, data centers will consume 20% of the world’s energy supply; it is thus urgent to adopt ＿＿＿ energy solutions.",
    "o": [
     "sustainable",
     "portable",
@@ -132,7 +132,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Ecotourism is designed to ＿＿＿ a natural area’s vulnerable ecosystem, so it should allow visitorsto experience the beauty of a destination without causing damage to it.",
+   "q": "Ecotourism is designed to ＿＿＿ a natural area’s vulnerable ecosystem, so it should allow visitors to experience the beauty of a destination without causing damage to it.",
    "o": [
     "disregard",
     "relocate",
@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Criminology states that criminality is inherited; studies show that a significant number ofyouths have criminal fathers.",
+   "q": "Criminology states that criminality is inherited; studies show that a significant number of youths have criminal fathers.",
    "o": [
     "muscular",
     "superficial",
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Harrier fighter planes have been ＿＿＿ “jump jets” because they can take off straight up into theair.",
+   "q": "Harrier fighter planes have been ＿＿＿ “jump jets” because they can take off straight up into the air.",
    "o": [
     "nicknamed",
     "falsified",
@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "The night before a big trip is the perfect time to tie up ＿＿＿ ends, finishing any last-minutepacking, and getting ready for the trip.",
+   "q": "The night before a big trip is the perfect time to tie up ＿＿＿ ends, finishing any last-minute packing, and getting ready for the trip.",
    "o": [
     "loose",
     "loosen",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, how many percentages of customers tend to make a decision based oncustomer reviews?",
+   "q": "According to the passage, how many percentages of customers tend to make a decision based on customer reviews?",
    "o": [
     "93%.",
     "85%.",

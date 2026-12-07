@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "一名語言發展障礙兒童在國際健康功能與身心障礙分類：孩童與青少年版（International Classificationof Functioning, Disability and Health for Children and Youth, ICF-CY）的編碼 d330.3（說話/speaking），下列何者較能說明此編碼限定值的意義？",
+   "q": "一名語言發展障礙兒童在國際健康功能與身心障礙分類：孩童與青少年版（International Classification of Functioning, Disability and Health for Children and Youth, ICF-CY）的編碼 d330.3（說話/speaking），下列何者較能說明此編碼限定值的意義？",
    "o": [
     "說話表現沒有困難",
     "說話表現有重度困難",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF）有 1,454 個位碼，國際健康功能與身心障礙分類：孩童與青少年版（International Classification ofFunctioning, Disability and Health for Children and Youth, ICF-CY）有 1,658 個位碼，但語言治療師常抱怨這些位碼太完整且太複雜，常造成臨床不易使用。下列何項可能可以解決此困境？",
+   "q": "國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF）有 1,454 個位碼，國際健康功能與身心障礙分類：孩童與青少年版（International Classification of Functioning, Disability and Health for Children and Youth, ICF-CY）有 1,658 個位碼，但語言治療師常抱怨這些位碼太完整且太複雜，常造成臨床不易使用。下列何項可能可以解決此困境？",
    "o": [
     "主要位碼組（primary set）",
     "核心位碼組（core set）",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "世界衛生組織（WHO）於 2001 年公布國際健康功能與身心障礙分類（International Classification ofFunctioning, Disability, and Health, ICF）對全世界的健康照護者產生很多正向的影響，下列何項比較不是正向的影響？",
+   "q": "世界衛生組織（WHO）於 2001 年公布國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF）對全世界的健康照護者產生很多正向的影響，下列何項比較不是正向的影響？",
    "o": [
     "促進不同健康照護者間的溝通",
     "提供不同國家、不同專業、不同服務與不同時間的健康資訊比較",

@@ -667,7 +667,7 @@ window.APP_EXAM_PAPERS['vet-102-1-vet6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "2009年在墨西哥首先爆發的H1N1新型流感病毒已被證實為那三種流感病毒的三重組株（Triplereassortant）？",
+   "q": "2009年在墨西哥首先爆發的H1N1新型流感病毒已被證實為那三種流感病毒的三重組株（Triple reassortant）？",
    "o": [
     "人、禽、猴",
     "禽、猴、豬",
@@ -834,7 +834,7 @@ window.APP_EXAM_PAPERS['vet-102-1-vet6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可經由傷口感染人類？①Streptococcus iniae②Erysipelothrixrhusiopathiae③Mycobacterium marinum④Vibrio salmonocida",
+   "q": "下列何者可經由傷口感染人類？①Streptococcus iniae②Erysipelothrix rhusiopathiae③Mycobacterium marinum④Vibrio salmonocida",
    "o": [
     "①②③",
     "①②④",

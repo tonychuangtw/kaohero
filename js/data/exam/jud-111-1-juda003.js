@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "The couple agreed that, whatever disagreements between them, ＿＿＿ must be reached at the end ofthe day to ensure the everlasting love for each other.",
+   "q": "The couple agreed that, whatever disagreements between them, ＿＿＿ must be reached at the end of the day to ensure the everlasting love for each other.",
    "o": [
     "resignation",
     "reservation",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "The woman who took four people ＿＿＿ inside a gas station in the downtown area has been chargedwith four counts of kidnapping.",
+   "q": "The woman who took four people ＿＿＿ inside a gas station in the downtown area has been charged with four counts of kidnapping.",
    "o": [
     "apprentice",
     "criminal",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "The ＿＿＿ increase in cigarette prices was intended to save lives, but the effectiveness of havingsmokers pay twice or three times more is still to be confirmed.",
+   "q": "The ＿＿＿ increase in cigarette prices was intended to save lives, but the effectiveness of having smokers pay twice or three times more is still to be confirmed.",
    "o": [
     "simulated",
     "subordinate",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "The couple needs to dismiss the recent public ＿＿＿ as many people thought they shouldn’t have postedtheir young children’s videos online.",
+   "q": "The couple needs to dismiss the recent public ＿＿＿ as many people thought they shouldn’t have posted their young children’s videos online.",
    "o": [
     "accusation",
     "accountability",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Although school cafeterias have already provided a large variety of meal options on campus, their servicescannot ＿＿＿ to every student’s taste.",
+   "q": "Although school cafeterias have already provided a large variety of meal options on campus, their services cannot ＿＿＿ to every student’s taste.",
    "o": [
     "relate",
     "refer",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Socrates developed the Socratic Method to instruct his students to conduct critical and independentjudgement so as to ＿＿＿ the inconsistencies of Greek politics.",
+   "q": "Socrates developed the Socratic Method to instruct his students to conduct critical and independent judgement so as to ＿＿＿ the inconsistencies of Greek politics.",
    "o": [
     "expose",
     "conceal",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Beth went through every necessary training and license examination to become a ＿＿＿ nurse so thatshe could work in a hospital.",
+   "q": "Beth went through every necessary training and license examination to become a ＿＿＿ nurse so that she could work in a hospital.",
    "o": [
     "patented",
     "nurtured",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "After months of hospitalization, the famous movie star has finally recovered from the injury and will beofficially ＿＿＿ by the hospital very soon.",
+   "q": "After months of hospitalization, the famous movie star has finally recovered from the injury and will be officially ＿＿＿ by the hospital very soon.",
    "o": [
     "dismissed",
     "discarded",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "My mother always switches to a different channel upon seeing the standard content warnings: “Thefollowing program contains scenes that may be ＿＿＿ to some viewers.”",
+   "q": "My mother always switches to a different channel upon seeing the standard content warnings: “The following program contains scenes that may be ＿＿＿ to some viewers.”",
    "o": [
     "disturbing",
     "disinteresting",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "In ancient times, people thought the universe was ＿＿＿ rather than heliocentric; that is, the earth wasthe center of the universe.",
+   "q": "In ancient times, people thought the universe was ＿＿＿ rather than heliocentric; that is, the earth was the center of the universe.",
    "o": [
     "egocentric",
     "unilateral",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Jody maintained a positive attitude at work; her calm and quiet ＿＿＿ made her very popular amongher clients.",
+   "q": "Jody maintained a positive attitude at work; her calm and quiet ＿＿＿ made her very popular among her clients.",
    "o": [
     "restriction",
     "fabrication",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Phonebanking is the act of gathering people to make calls ＿＿＿ a cause, such as a political campaignor a donation drive.",
+   "q": "Phonebanking is the act of gathering people to make calls ＿＿＿ a cause, such as a political campaign or a donation drive.",
    "o": [
     "in spite of",
     "on behalf of",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Even though the author’s previous book was a best-seller for 12 months, her most recent work does notseem to ＿＿＿ with the reader.",
+   "q": "Even though the author’s previous book was a best-seller for 12 months, her most recent work does not seem to ＿＿＿ with the reader.",
    "o": [
     "resist",
     "resonate",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Over the past few months, the world has witnessed a ＿＿＿ election of which the legality or validity ofthe result was challenged by the losing candidate.",
+   "q": "Over the past few months, the world has witnessed a ＿＿＿ election of which the legality or validity of the result was challenged by the losing candidate.",
    "o": [
     "comprised",
     "contested",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
     "George, the writer’s friend, must have written some good detective stories.",
     "Sebastian, whose skeleton was put in the cupboard upstairs, was actually one of George’s old friends.",
     "In a novel, an old lady who was so kind to everybody had actually killed every one of her five husbands.",
-    "George’s friend was shocked to find a skeleton in the cupboard, which George kept when he was amedical student."
+    "George’s friend was shocked to find a skeleton in the cupboard, which George kept when he was a medical student."
    ],
    "psg": "We often read in novels how a seemingly respectable person or family has some terrible secret which has been concealed from strangers for years. The English language possesses a vivid saying to describe this kind of situation. The terrible secret is called “a skeleton in the cupboard.” At some dramatic moment, the terrible story becomes known and a reputation is ruined. The reader’s hair stands on end when he reads the final pages of the novel that the heroine, a dear old lady who had been always so kind to everybody, had, in her youth, poisoned every one of her five husbands. It is all very well for such things to occur in fiction. To varying degrees, we all have secrets which we do not want even our closest friends to learn, but few of us have “a skeleton in the cupboard.” The only person I know who has a skeleton in the cupboard is George Carlton, and he is very proud of the fact. George studied medicine in his youth. Instead of becoming a doctor, however, he became a successful writer of detective stories. I once spent an uncomfortable weekend, which I shall never forget, at his house. George showed me to the guest-room which, he said, was rarely used. He told me to unpack my things and then come down to dinner. After I had stacked my shirts and underclothes in two empty drawers, I decided to hang in the cupboard one of my two suits I had brought with me. I opened the cupboard door and then stood in front of it petrified. A skeleton was dangling before my eyes. The sudden movement of the door made it sway slightly and it gave me the impression that it was about to leap out at me. Dropping my suit, I dashed downstairs to tell George. This was worse than “a terrible secret”; this was a real skeleton! However, George was unsympathetic. “Oh, that,” he said with a smile as if he were talking about an old friend. “That’s Sebastian. You forget that I was a medical student once upon a time.”",
    "a": 1,

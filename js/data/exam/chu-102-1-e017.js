@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e017'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "如果簡單線性迴歸所得判定係數（coefficient of determination）是 0.81，那麼相關係數（coefficient ofcorrelation）為：",
+   "q": "如果簡單線性迴歸所得判定係數（coefficient of determination）是 0.81，那麼相關係數（coefficient of correlation）為：",
    "o": [
     "0.6561",
     "0.9 或者-0.9",
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e017'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "以下時間數列資料為某房屋仲介公司前四個月的銷售量，若使用 4 期移動平均法（moving averagemethod），則第五個月銷售量的預測值為何？\n月｜1｜2｜3｜4\n銷售量｜18｜20｜25｜17",
+   "q": "以下時間數列資料為某房屋仲介公司前四個月的銷售量，若使用 4 期移動平均法（moving average method），則第五個月銷售量的預測值為何？\n月｜1｜2｜3｜4\n銷售量｜18｜20｜25｜17",
    "o": [
     "25",
     "17",

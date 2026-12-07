@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['vet-104-2-vet1'] = {
    "type": "single",
    "q": "脫水的動物容易發生呼吸道二次性細菌感染的可能機制為何？",
    "o": [
-    "增加黏液的黏性並降低或停止黏液纖毛的地毯式清除（mucociliaryclearance）",
+    "增加黏液的黏性並降低或停止黏液纖毛的地毯式清除（mucociliary clearance）",
     "增加界面活性劑（surfactant）的黏性",
     "降低肺泡巨噬細胞的功能",
     "減低 IgG及IgA的產生"

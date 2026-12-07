@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "一位67歲男性患者，接受肺功能檢查發現，FEV₁/FVC比值是正常，但FVC和總肺容量（total lung capacity,TLC）都低於預測值的80%，最有可能是何種疾病？（FEV₁：一秒用力呼氣容積；FVC：用力肺活量）",
+   "q": "一位67歲男性患者，接受肺功能檢查發現，FEV₁/FVC比值是正常，但FVC和總肺容量（total lung capacity, TLC）都低於預測值的80%，最有可能是何種疾病？（FEV₁：一秒用力呼氣容積；FVC：用力肺活量）",
    "o": [
     "氣喘（asthma）",
     "慢性阻塞性肺病（chronic obstructive pulmonary diseases）",
@@ -753,7 +753,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "慢性鼻竇炎的患者，手術的檢體中發現黴菌球（fungal ball），病理切片觀察到有分隔的菌絲（septatehyphae），且分枝呈45度角，最有可能的感染是下列何者？",
+   "q": "慢性鼻竇炎的患者，手術的檢體中發現黴菌球（fungal ball），病理切片觀察到有分隔的菌絲（septate hyphae），且分枝呈45度角，最有可能的感染是下列何者？",
    "o": [
     "白黴菌（Mucor）",
     "念珠菌（Candida）",

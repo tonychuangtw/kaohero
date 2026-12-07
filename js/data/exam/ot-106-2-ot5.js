@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可以同時評量孩童於家庭、學校、社區的工具性日常生活活動？①生活習慣問卷（Life HabitsQuestionnaire） ②兒童職能自我評量（Child Occupational Self Assessment） ③兒童與青少年參與量表（Child and Adolescent Scale of Partdicipation） ④兒童幫忙：責任、期待與支持（Children Helping Out:Responsibilities, Expectations and Supports）",
+   "q": "下列何者可以同時評量孩童於家庭、學校、社區的工具性日常生活活動？①生活習慣問卷（Life Habits Questionnaire） ②兒童職能自我評量（Child Occupational Self Assessment） ③兒童與青少年參與量表（Child and Adolescent Scale of Partdicipation） ④兒童幫忙：責任、期待與支持（Children Helping Out: Responsibilities, Expectations and Supports）",
    "o": [
     "僅①",
     "僅①②",
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "根據羅許（Rush）所提出輔導（coaching）治療方式，應用於以家庭為本的介入（family-centeredapproaches）時，下列何步驟可以確認照顧者的能力與優勢？",
+   "q": "根據羅許（Rush）所提出輔導（coaching）治療方式，應用於以家庭為本的介入（family-centered approaches）時，下列何步驟可以確認照顧者的能力與優勢？",
    "o": [
     "觀察（observation）",
     "行動（action）",

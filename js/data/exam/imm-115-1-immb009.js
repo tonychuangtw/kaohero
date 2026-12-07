@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['imm-115-1-immb009'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "國家關鍵基礎設施（Critical Infrastructure, CI）指實體或虛擬資產、系統或網路，其功能一旦停止運作或效能降低，對國家安全、社會公共利益、國民生活或經濟活動有重大影響之虞者。再者，國家關鍵資訊基礎設施（Critical Information Infrastructure, CII）係指涉及核心業務運作，為支持國家關鍵基礎設施持續營運所需之重要資通系統或調度、控制系統（SupervisoryControl and Data Acquisition, SCADA），亦屬國家關鍵基礎設施之重要元件（資通訊類資產），應配合對應之國家關鍵基礎設施統一納管。我國關鍵基礎設施採取主領域、次領域、次領域下的重要功能設施與系統三層架構分類。其中，國際海底電纜之主管機關為何？",
+   "q": "國家關鍵基礎設施（Critical Infrastructure, CI）指實體或虛擬資產、系統或網路，其功能一旦停止運作或效能降低，對國家安全、社會公共利益、國民生活或經濟活動有重大影響之虞者。再者，國家關鍵資訊基礎設施（Critical Information Infrastructure, CII）係指涉及核心業務運作，為支持國家關鍵基礎設施持續營運所需之重要資通系統或調度、控制系統（Supervisory Control and Data Acquisition, SCADA），亦屬國家關鍵基礎設施之重要元件（資通訊類資產），應配合對應之國家關鍵基礎設施統一納管。我國關鍵基礎設施採取主領域、次領域、次領域下的重要功能設施與系統三層架構分類。其中，國際海底電纜之主管機關為何？",
    "o": [
     "經濟部",
     "交通部",

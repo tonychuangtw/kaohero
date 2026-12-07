@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['gao-111-1-g002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Studies have shown that early adversity can have a profound lifelong effect on one’s coping with personaldevelopment, social relationships, and career _____.",
+   "q": "Studies have shown that early adversity can have a profound lifelong effect on one’s coping with personal development, social relationships, and career _____.",
    "o": [
     "counseling",
     "statistics",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['gao-111-1-g002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Many scholars have reported that a recent publication on the gender pay gap is highly ＿＿＿ ; they particularlycriticize the reach team’s sampling procedure.",
+   "q": "Many scholars have reported that a recent publication on the gender pay gap is highly ＿＿＿ ; they particularly criticize the reach team’s sampling procedure.",
    "o": [
     "contentious",
     "convincing",

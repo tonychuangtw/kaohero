@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['psy-104-2-psya006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "對於緊張型頭痛（tension type headache）患者的頭痛症狀，生理回饋的療效相較於安慰劑（placebomedication）的療效為：",
+   "q": "對於緊張型頭痛（tension type headache）患者的頭痛症狀，生理回饋的療效相較於安慰劑（placebo medication）的療效為：",
    "o": [
     "生理回饋的療效比安慰劑療效高",
     "生理回饋的療效比安慰劑療效低",

@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "棘下肌完全斷裂（full-thickness infraspinatus tear）並進行修復手術後，至少需等幾週才可以進行高強度拉筋治療（vigorousstretching）？且最初需避免在肩關節那個動作進行末段範圍拉筋（end-range stretching）？",
+   "q": "棘下肌完全斷裂（full-thickness infraspinatus tear）並進行修復手術後，至少需等幾週才可以進行高強度拉筋治療（vigorous stretching）？且最初需避免在肩關節那個動作進行末段範圍拉筋（end-range stretching）？",
    "o": [
     "4週、內轉",
     "4週、外轉",
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt5'] = {
    "q": "下列有關傷口癒合之敘述，何者正確？",
    "o": [
     "急性發炎期只有 3 天，進入慢性期後即可加入熱療",
-    "在增生期時，組織自己會選擇修復路徑，在上皮增生（re-epithelialization）、纖維與血管增生（fibroplasia withneovascularization）及傷口收縮（wound contraction）中選一個路徑進行",
+    "在增生期時，組織自己會選擇修復路徑，在上皮增生（re-epithelialization）、纖維與血管增生（fibroplasia with neovascularization）及傷口收縮（wound contraction）中選一個路徑進行",
     "所有的物理治療應等到再塑期（remodeling stage），疤痕組織較成熟才可以開始",
     "要使疤痕組織有彈性、耐壓，物理治療應在增生期時積極介入"
    ],

@@ -219,7 +219,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "病人使用呼吸器，並有自發性呼吸時，下列何者組成經呼吸系統壓（transrespiratorypressure）？①呼吸器產生的壓力 ②病人吸氣肌肉產生的壓力 ③病人吐氣肌肉產生的壓力",
+   "q": "病人使用呼吸器，並有自發性呼吸時，下列何者組成經呼吸系統壓（transrespiratory pressure）？①呼吸器產生的壓力 ②病人吸氣肌肉產生的壓力 ③病人吐氣肌肉產生的壓力",
    "o": [
     "僅①",
     "僅②③",
@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型通氣（volume-controlled ventilation），其潮氣容積為600 mL，吸氣流速為60 L/min，吐氣末陽壓為5 cm H₂O。測得尖峰氣道壓為35 cm H₂O，吸氣高原壓為25cm H₂O，使用的呼吸器管路其彈性係數為5 mL/cm H₂O。則靜態順應性（staticcompliance）值為多少mL/cm H₂O？",
+   "q": "病人使用容積控制型通氣（volume-controlled ventilation），其潮氣容積為600 mL，吸氣流速為60 L/min，吐氣末陽壓為5 cm H₂O。測得尖峰氣道壓為35 cm H₂O，吸氣高原壓為25cm H₂O，使用的呼吸器管路其彈性係數為5 mL/cm H₂O。則靜態順應性（static compliance）值為多少mL/cm H₂O？",
    "o": [
     "30",
     "25",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "病人接受 Puritan Bennett 7200 呼吸器，採用壓力支持型通氣（pressure supportventilation）時，當吸氣流速下降至每分鐘多少公升時，吸氣會終止？",
+   "q": "病人接受 Puritan Bennett 7200 呼吸器，採用壓力支持型通氣（pressure support ventilation）時，當吸氣流速下降至每分鐘多少公升時，吸氣會終止？",
    "o": [
     "4",
     "5",

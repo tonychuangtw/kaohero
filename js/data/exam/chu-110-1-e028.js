@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e028'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "交通部公路總局針對偏鄉公共運輸已持續導入需求反應式運輸系統（Demand-Responsive Transit System,DRTS），下列何項不屬於 DRTS？",
+   "q": "交通部公路總局針對偏鄉公共運輸已持續導入需求反應式運輸系統（Demand-Responsive Transit System, DRTS），下列何項不屬於 DRTS？",
    "o": [
     "隨招隨停公車",
     "小黃公車",

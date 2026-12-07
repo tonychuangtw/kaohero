@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['jud-111-1-judb010'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "辛德廉（Michael Hindelang）等人提出生活方式暴露理論（A Lifestyle/Exposure Model of PersonalVictimization），下列敘述何者正確？",
+   "q": "辛德廉（Michael Hindelang）等人提出生活方式暴露理論（A Lifestyle/Exposure Model of Personal Victimization），下列敘述何者正確？",
    "o": [
     "",
     "",

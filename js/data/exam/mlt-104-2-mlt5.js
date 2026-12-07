@@ -935,10 +935,10 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt5'] = {
    "type": "single",
    "q": "下列何者是 t(12; 21) 血液疾病的重要產物？",
    "o": [
-    "Chromosome 12之TEL基因與chromosome 21之AML1基因融合成TEL-AML1 fusionprotein",
-    "Chromosome 21之TEL基因與chromosome 12之AML1基因融合成TEL-AML1 fusionprotein",
-    "Chromosome 12之TEL基因與chromosome 21之AML1基因融合成AML1-ETO fusionprotein",
-    "Chromosome 21之TEL基因與chromosome 12之AML1基因融合成AML1-ETO fusionprotein"
+    "Chromosome 12之TEL基因與chromosome 21之AML1基因融合成TEL-AML1 fusion protein",
+    "Chromosome 21之TEL基因與chromosome 12之AML1基因融合成TEL-AML1 fusion protein",
+    "Chromosome 12之TEL基因與chromosome 21之AML1基因融合成AML1-ETO fusion protein",
+    "Chromosome 21之TEL基因與chromosome 12之AML1基因融合成AML1-ETO fusion protein"
    ],
    "a": 0,
    "exp": "✅ (A) t(12;21)(p13;q22) 使第 12 對染色體的 TEL（ETV6）基因與第 21 對染色體的 AML1（RUNX1）基因融合，產生 TEL-AML1（ETV6-RUNX1）融合蛋白，是兒童 B 前驅淋巴性白血病最常見的基因異常。\n❌ (B) 基因所在染色體寫反了，TEL 在 12、AML1 在 21。\n❌ (C) AML1-ETO（RUNX1-RUNX1T1）是 t(8;21) 的產物，與 t(12;21) 無關。\n❌ (D) 染色體位置與融合基因名稱均錯誤。\n📚 出處：WHO 造血與淋巴腫瘤分類；t(12;21) ETV6-RUNX1 融合基因"
@@ -1073,7 +1073,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "分子檢驗中運用PCR反應的定性試驗，下列何種控制組可以檢測因為靈敏度不夠而造成falsenegative？",
+   "q": "分子檢驗中運用PCR反應的定性試驗，下列何種控制組可以檢測因為靈敏度不夠而造成false negative？",
    "o": [
     "Positive control",
     "Negative control",

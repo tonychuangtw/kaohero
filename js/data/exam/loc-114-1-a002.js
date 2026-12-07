@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a002'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Tears filled her eyes so quickly that the words on the page began to ＿＿＿ , turning sharp letters into fuzzy,unreadable shapes.",
+   "q": "Tears filled her eyes so quickly that the words on the page began to ＿＿＿ , turning sharp letters into fuzzy, unreadable shapes.",
    "o": [
     "glow",
     "blur",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a002'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "The company’s new CEO has been greatly applauded for his success in ＿＿＿ a dramatic transformation toadvance the entire industry.",
+   "q": "The company’s new CEO has been greatly applauded for his success in ＿＿＿ a dramatic transformation to advance the entire industry.",
    "o": [
     "triggering",
     "prohibiting",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a002'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "The team had to work within a strict budget, which posed a significant ＿＿＿ on their ability to expand the projectfurther.",
+   "q": "The team had to work within a strict budget, which posed a significant ＿＿＿ on their ability to expand the project further.",
    "o": [
     "boost",
     "constraint",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The devastating flood has caused a severe ＿＿＿ of food supplies, leaving many families in urgent need of basicnecessities.",
+   "q": "The devastating flood has caused a severe ＿＿＿ of food supplies, leaving many families in urgent need of basic necessities.",
    "o": [
     "surplus",
     "scarcity",

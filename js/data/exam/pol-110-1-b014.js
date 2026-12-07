@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Water stored in the fire truck’s tank can be ＿＿＿ through water lines or hoses when there is nowater source.",
+   "q": "Water stored in the fire truck’s tank can be ＿＿＿ through water lines or hoses when there is no water source.",
    "o": [
     "integrated",
     "complicated",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "fireproof walls around your entire home is a great way to slow the spread of fires and protectyour family.",
+   "q": "fireproof walls around your entire home is a great way to slow the spread of fires and protect your family.",
    "o": [
     "Appealing",
     "Overflowing",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "All workplaces must have smoke ＿＿＿ that sound a warning to people when they sense thepresence of smoke.",
+   "q": "All workplaces must have smoke ＿＿＿ that sound a warning to people when they sense the presence of smoke.",
    "o": [
     "containers",
     "filters",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "To prevent a small fire in your backyard, you should regularly remove dead and dry plant materialsthat could ＿＿＿ a fire.",
+   "q": "To prevent a small fire in your backyard, you should regularly remove dead and dry plant materials that could ＿＿＿ a fire.",
    "o": [
     "fuel",
     "leak",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The fundamental principle of fire ＿＿＿ is to actively attempt to change the pressure conditionsprevailing in a burning building with a view to releasing fire gases.",
+   "q": "The fundamental principle of fire ＿＿＿ is to actively attempt to change the pressure conditions prevailing in a burning building with a view to releasing fire gases.",
    "o": [
     "commotion",
     "furor",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b014'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "In the UK, a fire ＿＿＿ is a person who helps a fire safety officer in their work, for example, bymaking sure that employees leave a building safely if there is a fire.",
+   "q": "In the UK, a fire ＿＿＿ is a person who helps a fire safety officer in their work, for example, by making sure that employees leave a building safely if there is a fire.",
    "o": [
     "carabiner",
     "chauffeur",

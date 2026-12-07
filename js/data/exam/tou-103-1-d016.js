@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Pameran computer di Pusat Dagangan Dunia Taipei akan dimulakan pada hari lusa ________ mingguhadapan.",
+   "q": "Pameran computer di Pusat Dagangan Dunia Taipei akan dimulakan pada hari lusa ________ minggu hadapan.",
    "o": [
     "dari",
     "pada",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "“Semua orang ________lah berpakaian kemas untuk menghadiri majlis berbuka puasa petang nanti,” kataketua kumpulan.",
+   "q": "“Semua orang ________lah berpakaian kemas untuk menghadiri majlis berbuka puasa petang nanti,” kata ketua kumpulan.",
    "o": [
     "boleh",
     "dapat",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Setelah disiasat, terbukti bahawa keracunan susu tepung itu ________ satu kemalangan tetapi disengajakanoleh seseorang.",
+   "q": "Setelah disiasat, terbukti bahawa keracunan susu tepung itu ________ satu kemalangan tetapi disengajakan oleh seseorang.",
    "o": [
     "usah",
     "tidak",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Tommy dan rakannya berbangga kerana telah berjaya sampai ke ________ Gunung Everest yangketinggiannya 8850 meter.",
+   "q": "Tommy dan rakannya berbangga kerana telah berjaya sampai ke ________ Gunung Everest yang ketinggiannya 8850 meter.",
    "o": [
     "atas",
     "bawah",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Chef James memasukkan se________ garam ke dalam masakannya untuk menyedapkan rasa masakantersebut.",
+   "q": "Chef James memasukkan se________ garam ke dalam masakannya untuk menyedapkan rasa masakan tersebut.",
    "o": [
     "biji",
     "butir",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Pelancong dari Perancis yang fasih ________ dalam Bahasa Mandarin itu sudah banyak kali melancong keTaiwan.",
+   "q": "Pelancong dari Perancis yang fasih ________ dalam Bahasa Mandarin itu sudah banyak kali melancong ke Taiwan.",
    "o": [
     "ditutur",
     "penutur",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Encik Lin jarang-jarang menggunakan kenderaan sendiri ke pejabat ________ selepas kenaikan hargapetrol.",
+   "q": "Encik Lin jarang-jarang menggunakan kenderaan sendiri ke pejabat ________ selepas kenaikan harga petrol.",
    "o": [
     "oleh sebab",
     "malahan",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Pilih ayat-ayat yang menggunakan perkataan bergaris dengan betul. (多義詞)I. Harga kacang naik dengan tiba-tiba.II. Pak Mat naik angin melihat tanamannya dimusnahkan oleh tikus.III. Pokok jambu yang saya tanam makin naik.IV. Tiba-tiba, belon itu naik ke udara.",
+   "q": "Pilih ayat-ayat yang menggunakan perkataan bergaris dengan betul. (多義詞)I. Harga kacang naik dengan tiba-tiba. II. Pak Mat naik angin melihat tanamannya dimusnahkan oleh tikus. III. Pokok jambu yang saya tanam makin naik. IV. Tiba-tiba, belon itu naik ke udara.",
    "o": [
     "I, II, III",
     "I, II, IV",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Antara sifat yang baik semasa menaiki bas termasuk ________.I. Memberi tempat duduk kepada orang yang kurang upaya.II. Memakai topeng jika mempunyai simtom demam selesema.III. Membaca buku tanpa menghiraukan orang tua.IV. Merendahkan suara semasa bercakap telefon bimbit.",
+   "q": "Antara sifat yang baik semasa menaiki bas termasuk ________.I. Memberi tempat duduk kepada orang yang kurang upaya. II. Memakai topeng jika mempunyai simtom demam selesema. III. Membaca buku tanpa menghiraukan orang tua. IV. Merendahkan suara semasa bercakap telefon bimbit.",
    "o": [
     "I, II, III",
     "I, II, IV",

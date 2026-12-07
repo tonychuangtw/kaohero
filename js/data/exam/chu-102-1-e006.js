@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e006'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The endings of the modern movies are often open, ＿＿＿ the viewers in doubt as to the final outcome of thecharacters.",
+   "q": "The endings of the modern movies are often open, ＿＿＿ the viewers in doubt as to the final outcome of the characters.",
    "o": [
     "left",
     "leaves",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "John: Hello, is Mark there?Mary: Yes.John:Mary: Well, he’s busy right now.",
+   "q": "John: Hello, is Mark there? Mary: Yes.John:Mary: Well, he’s busy right now.",
    "o": [
     "Where is he?",
     "May I speak to him?",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Lisa: I’m going to the supermarket. Do you need anything?John:Lisa: Sure. Anything else?",
+   "q": "Lisa: I’m going to the supermarket. Do you need anything? John:Lisa: Sure. Anything else?",
    "o": [
     "Yes. It’s great.",
     "May I take your order?",

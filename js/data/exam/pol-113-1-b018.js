@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan’s Coast Guard ships were carrying out a rescue mission in _____ with the Chinese coastguard in waters off Dongding Island, working together to save fishermen in a capsized Chinesefishing boat.",
+   "q": "Taiwan’s Coast Guard ships were carrying out a rescue mission in _____ with the Chinese coast guard in waters off Dongding Island, working together to save fishermen in a capsized Chinese fishing boat.",
    "o": [
     "concert",
     "discern",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b018'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "The term “prohibited waters” refers to territorial waters, while “restricted waters” refers to a _____zone, an area designated by states to bolster their law enforcement capacity in waters just outsidetheir territorial seas.",
+   "q": "The term “prohibited waters” refers to territorial waters, while “restricted waters” refers to a _____zone, an area designated by states to bolster their law enforcement capacity in waters just outside their territorial seas.",
    "o": [
     "conducive",
     "contagious",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "The Liaoning, which carries a complement of Chinese-built J-15 fighter jets, _____ into Hong Kongharbor in the company of a pair of destroyers on Friday, news agencies reported.",
+   "q": "The Liaoning, which carries a complement of Chinese-built J-15 fighter jets, _____ into Hong Kong harbor in the company of a pair of destroyers on Friday, news agencies reported.",
    "o": [
     "seized",
     "simmered",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b018'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "The rain will gradually taper _____ through Sunday local time as the worst of the typhoon targetseastern China.",
+   "q": "The rain will gradually taper _____ through Sunday local time as the worst of the typhoon targets eastern China.",
    "o": [
     "inward",
     "of",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b018'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "As Thailand grows more prosperous, its citizens are _____ fishing work in which, even in the bestcases, men are away for months chasing dwindling fish stocks.",
+   "q": "As Thailand grows more prosperous, its citizens are _____ fishing work in which, even in the best cases, men are away for months chasing dwindling fish stocks.",
    "o": [
     "abating",
     "aspiring",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b018'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Due to overlapping claims of economic zones with China, Japan, and the Philippines, Taiwanfaces _____ regarding maritime sovereignty and resource rights.",
+   "q": "Due to overlapping claims of economic zones with China, Japan, and the Philippines, Taiwan faces _____ regarding maritime sovereignty and resource rights.",
    "o": [
     "discount",
     "disputes",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b018'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "A new fire safety study has revealed that existing firefighting methods used to _____ machineryspace spray and pool fires on conventionally-fuelled vessels are inadequate when dealing withmethanol-based fires.",
+   "q": "A new fire safety study has revealed that existing firefighting methods used to _____ machinery space spray and pool fires on conventionally-fuelled vessels are inadequate when dealing with methanol-based fires.",
    "o": [
     "establish",
     "embellish",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b018'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "After detecting the _____, the CGA instructed the Kinmen coast guard patrol to dispatch ships tothe area to deal with the situation.",
+   "q": "After detecting the _____, the CGA instructed the Kinmen coast guard patrol to dispatch ships to the area to deal with the situation.",
    "o": [
     "extruders",
     "exporters",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b018'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Vessel traffic services contribute to safety of life at sea, safety and efficiency of navigation andprotection of the marine environment, adjacent shore areas, work sites and offshore installationsfrom possible _____ effects of maritime traffic.",
+   "q": "Vessel traffic services contribute to safety of life at sea, safety and efficiency of navigation and protection of the marine environment, adjacent shore areas, work sites and offshore installations from possible _____ effects of maritime traffic.",
    "o": [
     "protective",
     "sound",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b018'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "As commercial air travel decreased and land border controls increased during the COVID-19pandemic, _____ drug trafficking on maritime and waterway routes accelerated in Europe, LatinAmerica, North Africa, and South-East Asia.",
+   "q": "As commercial air travel decreased and land border controls increased during the COVID-19pandemic, _____ drug trafficking on maritime and waterway routes accelerated in Europe, Latin America, North Africa, and South-East Asia.",
    "o": [
     "solicit",
     "illegible",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b018'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Ocean plastic can be broken into smaller pieces – known as microplastics-by sun exposure and waveaction, after which it can find its way into the food chain. When it eventually _____, the processreleases chemicals that further contaminate the sea.",
+   "q": "Ocean plastic can be broken into smaller pieces – known as microplastics-by sun exposure and wave action, after which it can find its way into the food chain. When it eventually _____, the process releases chemicals that further contaminate the sea.",
    "o": [
     "downgrades",
     "centigrade",

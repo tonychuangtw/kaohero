@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "病人呼吸系統的順應性為 0.1 L/cm H₂O，呼吸道阻力為 1 cm H₂O/（L/s），下列有關此病人時間常數（timeconstant）的敘述，何者正確？①時間常數為0.1秒 ②吸氣0.1秒時63%的潮氣容積已吸入 ③吐氣0.3秒時95%的潮氣容積已吐出 ④若使用壓力控制（pressure control）模式，吸氣時間0.5秒，可得到100%的潮氣容積",
+   "q": "病人呼吸系統的順應性為 0.1 L/cm H₂O，呼吸道阻力為 1 cm H₂O/（L/s），下列有關此病人時間常數（time constant）的敘述，何者正確？①時間常數為0.1秒 ②吸氣0.1秒時63%的潮氣容積已吸入 ③吐氣0.3秒時95%的潮氣容積已吐出 ④若使用壓力控制（pressure control）模式，吸氣時間0.5秒，可得到100%的潮氣容積",
    "o": [
     "僅①③",
     "僅②④",
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列那些和呼吸器引起的肺損傷（Ventilator-induced lung injury）有關？ ①wash out surfactant ②shearstress ③damage to pulmoanry microvasculature ④inflammatory mediators from pulmonary cells",
+   "q": "下列那些和呼吸器引起的肺損傷（Ventilator-induced lung injury）有關？ ①wash out surfactant ②shear stress ③damage to pulmoanry microvasculature ④inflammatory mediators from pulmonary cells",
    "o": [
     "僅①",
     "僅④",

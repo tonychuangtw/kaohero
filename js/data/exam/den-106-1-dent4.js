@@ -869,7 +869,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "欲清楚的觀察顎下腺管路完整的樹枝狀分布，可用下列何種extraoral projection，來做顎下腺造影術（submandibular glandsialography）？",
+   "q": "欲清楚的觀察顎下腺管路完整的樹枝狀分布，可用下列何種extraoral projection，來做顎下腺造影術（submandibular gland sialography）？",
    "o": [
     "Oblique lateral projection",
     "Puff-cheek projection",

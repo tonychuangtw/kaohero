@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['pt-108-2-pt5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "物理治療師利用肌肉能量技術（muscle energy technique）治療薦骨反屈傷害（counternutated sacrumlesion）。病患坐著，物理治療師的一手放在病人軀幹，另一手放在病人下列的那一部位？",
+   "q": "物理治療師利用肌肉能量技術（muscle energy technique）治療薦骨反屈傷害（counternutated sacrum lesion）。病患坐著，物理治療師的一手放在病人軀幹，另一手放在病人下列的那一部位？",
    "o": [
     "薦骨基部（base of sacrum）",
     "薦骨下外角（inferior lateral angle of sacrum）",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pt-108-2-pt5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "當患者做手臂抬高（elevation）動作時，疑似因為夾擠而有疼痛症狀，欲使用動態關節鬆動術（mobilizationwith movement）的技巧以改善盂肱關節的移動軌跡時，通常施加於肱骨頭的滑動（glide）方向為何？",
+   "q": "當患者做手臂抬高（elevation）動作時，疑似因為夾擠而有疼痛症狀，欲使用動態關節鬆動術（mobilization with movement）的技巧以改善盂肱關節的移動軌跡時，通常施加於肱骨頭的滑動（glide）方向為何？",
    "o": [
     "後內向",
     "後外向",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pt-108-2-pt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "有關手部及手指變形與產生原因之配對，下列何者正確？①鈕扣孔式變形－伸肌頂罩之中央肌鍵延伸斷裂（boutonniere deformity - central tendinous slip of extensor hood rupture） ②伸肌過緊－伸指共肌在近端指間關節近端沾黏（extensor plus - adhesion of extensor digitorum communis tendon proximal to proximalinterphalangeal joint） ③槌狀指－伸指肌肌腱在中節指骨斷裂（mallet finger - rupture of the extensor tendon atmiddle phalanx） ④扳機指－屈指肌肌腱腱鞘肥厚（trigger finger - thickening of flexor tendon sheath）",
+   "q": "有關手部及手指變形與產生原因之配對，下列何者正確？①鈕扣孔式變形－伸肌頂罩之中央肌鍵延伸斷裂（boutonniere deformity - central tendinous slip of extensor hood rupture） ②伸肌過緊－伸指共肌在近端指間關節近端沾黏（extensor plus - adhesion of extensor digitorum communis tendon proximal to proximal interphalangeal joint） ③槌狀指－伸指肌肌腱在中節指骨斷裂（mallet finger - rupture of the extensor tendon at middle phalanx） ④扳機指－屈指肌肌腱腱鞘肥厚（trigger finger - thickening of flexor tendon sheath）",
    "o": [
     "僅①②",
     "僅③④",

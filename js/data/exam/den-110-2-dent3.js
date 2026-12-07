@@ -419,8 +419,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent3'] = {
    "o": [
     "a-完整表面（intact surface layer）；b-病灶體（body of the lesion）；c-暗區（dark zone）；d-透光區（translucent zone）",
     "a-完整表面（intact surface layer）；b-透光區（translucent zone）；c-病灶體（body of the lesion）；d-暗區（dark zone）",
-    "a-透光區（translucent zone）；b-病灶體（body of the lesion）；c-暗區（dark zone）；d-完整表面（intactsurface layer）",
-    "a-完整表面（intact surface layer）；b-透光區（translucent zone）；c-暗區（dark zone）；d-病灶體（body ofthe lesion）"
+    "a-透光區（translucent zone）；b-病灶體（body of the lesion）；c-暗區（dark zone）；d-完整表面（intact surface layer）",
+    "a-完整表面（intact surface layer）；b-透光區（translucent zone）；c-暗區（dark zone）；d-病灶體（body of the lesion）"
    ],
    "a": 0,
    "exp": "✅ (A) 由外往內依序是：a 完整表面層（表面仍有再礦化的礦物覆蓋）、b 病灶體（脫礦最嚴重的核心）、c 暗區、d 透光區（最深處的病灶前緣）——這個「表面完整、底下已空」的結構正是早期齲齒可逆的原因。\n❌ (B) 把透光區與病灶體的位置對調。\n❌ (C) 把完整表面層放到最深處。\n❌ (D) 把病灶體排到最內側。\n📚 出處：Fejerskov & Kidd, Dental Caries, 3rd ed.（Zones of enamel caries）。",
@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "牙科常見的吸附黏結（adsorption adhesion）中，下列何者是初級鍵結（primary bond）？①氫鍵（hydrogenbond） ②離子鍵（ionic bond） ③共價鍵（covalent bond） ④凡得瓦力（van der Waals force）",
+   "q": "牙科常見的吸附黏結（adsorption adhesion）中，下列何者是初級鍵結（primary bond）？①氫鍵（hydrogen bond） ②離子鍵（ionic bond） ③共價鍵（covalent bond） ④凡得瓦力（van der Waals force）",
    "o": [
     "①②",
     "②③",

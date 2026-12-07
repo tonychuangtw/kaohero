@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['psy-105-2-psya005'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何項失智症主要與大腦 striatum 缺損有關？①Parkinson's disease ②Alzheimer's disease ③Huntington'sdisease ④Frontotemporal dementia",
+   "q": "下列何項失智症主要與大腦 striatum 缺損有關？①Parkinson's disease ②Alzheimer's disease ③Huntington's disease ④Frontotemporal dementia",
    "o": [
     "①②",
     "②③",
@@ -474,7 +474,7 @@ window.APP_EXAM_PAPERS['psy-105-2-psya005'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "在 DSM-5 雙相情緒及其相關障礙症（bipolar and related disorders）中，分娩前後發病特性註明（peripartumonset specifier）的發病期間，除了懷孕期間，有關生產後幾週內有情緒發作？",
+   "q": "在 DSM-5 雙相情緒及其相關障礙症（bipolar and related disorders）中，分娩前後發病特性註明（peripartum onset specifier）的發病期間，除了懷孕期間，有關生產後幾週內有情緒發作？",
    "o": [
     "二週",
     "三週",

@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['psy-106-2-psya004'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在解釋青少年犯罪的問題上，下列何者不符合 Dishion 與 Bullock（2002）的「撫育假說」（nurturancehypothesis）？",
+   "q": "在解釋青少年犯罪的問題上，下列何者不符合 Dishion 與 Bullock（2002）的「撫育假說」（nurturance hypothesis）？",
    "o": [
     "父母離異或分居的家庭會促使青少年犯罪的可能性大增",
     "父母的關懷和投入情感的照顧可阻擋青少年受到反社會的不良影響",

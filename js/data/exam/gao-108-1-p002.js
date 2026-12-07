@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Burke resigned from the company, and Jones, as his good friend, immediately ＿＿＿ ; the company lost twocapable men.",
+   "q": "Burke resigned from the company, and Jones, as his good friend, immediately ＿＿＿ ; the company lost two capable men.",
    "o": [
     "followed suit",
     "made a scene",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A little girl _____ argues with an adult for his rude behavior in the museum. Her language expressions are veryfluent and appropriate.",
+   "q": "A little girl _____ argues with an adult for his rude behavior in the museum. Her language expressions are very fluent and appropriate.",
    "o": [
     "ambiguously",
     "consciously",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "The United Kingdom has long been _____ to cut its tie with the European Union mainly because of the issues ofrefugee flows and economic migrants.",
+   "q": "The United Kingdom has long been _____ to cut its tie with the European Union mainly because of the issues of refugee flows and economic migrants.",
    "o": [
     "bald",
     "keen",

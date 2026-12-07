@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psyb005'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列四個明尼蘇達多相人格測驗第二版（MMPI-2）的量尺中，何者與加州人格量表（CaliforrniaPsychological Inventory, CPI）之好印象量尺的測量構念相似？",
+   "q": "下列四個明尼蘇達多相人格測驗第二版（MMPI-2）的量尺中，何者與加州人格量表（Califorrnia Psychological Inventory, CPI）之好印象量尺的測量構念相似？",
    "o": [
     "F 量尺",
     "K 量尺",

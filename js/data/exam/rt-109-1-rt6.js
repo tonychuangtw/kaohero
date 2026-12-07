@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會使聽診時呼吸音變小？①大量肋膜積液（massive pleural effusion） ②呼吸淺或慢（shallow orslow breathing） ③肺過度充氣（hyperinflation of lung） ④呼吸道黏液填塞（mucus plugging of airway）",
+   "q": "下列何者會使聽診時呼吸音變小？①大量肋膜積液（massive pleural effusion） ②呼吸淺或慢（shallow or slow breathing） ③肺過度充氣（hyperinflation of lung） ④呼吸道黏液填塞（mucus plugging of airway）",
    "o": [
     "僅①②",
     "僅①③④",
@@ -561,7 +561,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "若你是急診室醫師，遇到一位72歲男性步行進入急診室，主訴罹患慢性阻塞性肺病（chronic obstructivepulmonary disease，COPD）多年，最近幾天感到呼吸困難，咳嗽帶有黃色濃痰。理學檢查時，病人意識清楚，呼吸急促（32次/分），血壓150/88 mm Hg，血氧濃度88%。下列初步處理何者最不適當？",
+   "q": "若你是急診室醫師，遇到一位72歲男性步行進入急診室，主訴罹患慢性阻塞性肺病（chronic obstructive pulmonary disease，COPD）多年，最近幾天感到呼吸困難，咳嗽帶有黃色濃痰。理學檢查時，病人意識清楚，呼吸急促（32次/分），血壓150/88 mm Hg，血氧濃度88%。下列初步處理何者最不適當？",
    "o": [
     "先給予鼻戴式氧氣套管（nasal cannula），氧氣流量3L/min",
     "進行胸部X光攝影",

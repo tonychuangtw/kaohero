@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "The commanding officer of the frigate was ＿＿＿ of command following an investigation that revealed leadershipproblems on the boat.",
+   "q": "The commanding officer of the frigate was ＿＿＿ of command following an investigation that revealed leadership problems on the boat.",
    "o": [
     "relisted",
     "relived",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Coast Guard Administration (CGA) has organized an “anti-terrorist attack response unit” to protect the lifeand ＿＿＿ of the people from the maritime terrorist attacks.",
+   "q": "Coast Guard Administration (CGA) has organized an “anti-terrorist attack response unit” to protect the life and ＿＿＿ of the people from the maritime terrorist attacks.",
    "o": [
     "maturity",
     "hostility",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The ＿＿＿ rescue boats are widely used due to their efficiency and light weight and have always been an integralpart of marine safety missions.",
+   "q": "The ＿＿＿ rescue boats are widely used due to their efficiency and light weight and have always been an integral part of marine safety missions.",
    "o": [
     "inflatable",
     "lethal",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "In many countries, lifejacket laws are enforced by marine authorities and ＿＿＿ apply if occupants are not wearinglifejackets when required.",
+   "q": "In many countries, lifejacket laws are enforced by marine authorities and ＿＿＿ apply if occupants are not wearing lifejackets when required.",
    "o": [
     "innovations",
     "remedies",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "To ＿＿＿ suspects or criminals, police officers often need to ask them a lot of questions for a long time in orderto gather information.",
+   "q": "To ＿＿＿ suspects or criminals, police officers often need to ask them a lot of questions for a long time in order to gather information.",
    "o": [
     "diagnose",
     "commemorate",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "A Liberia-flagged bulk carrier was boarded by three ＿＿＿ while sailing in the Singapore Strait. Fortunately, thoserobbers were caught by the ship crew right after they boarded the vessel.",
+   "q": "A Liberia-flagged bulk carrier was boarded by three ＿＿＿ while sailing in the Singapore Strait. Fortunately, those robbers were caught by the ship crew right after they boarded the vessel.",
    "o": [
     "successors",
     "interpreters",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Members of the Italian Coast Guard have gathered to attend an advanced training workshop on the latest spacetechnologies for maritime monitoring and ＿＿＿ in the Mediterranean Sea as well as international waters.",
+   "q": "Members of the Italian Coast Guard have gathered to attend an advanced training workshop on the latest space technologies for maritime monitoring and ＿＿＿ in the Mediterranean Sea as well as international waters.",
    "o": [
     "infection",
     "surveillance",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The use of satellite data allows the coast guards to detect oil slicks and illegal ＿＿＿ of oil on the sea surface bothin daylight and darkness, and through clouds.",
+   "q": "The use of satellite data allows the coast guards to detect oil slicks and illegal ＿＿＿ of oil on the sea surface both in daylight and darkness, and through clouds.",
    "o": [
     "discharges",
     "exhibitions",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Kaohsiung District Prosecutors Office received ＿＿＿ from the coast guard that a transnational gang was plottingto smuggle a large number of drugs to Taiwan.",
+   "q": "Kaohsiung District Prosecutors Office received ＿＿＿ from the coast guard that a transnational gang was plotting to smuggle a large number of drugs to Taiwan.",
    "o": [
     "vacancy",
     "masterpiece",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Territorial ＿＿＿ occur when official representatives of one country make explicit statements claiming sovereigntyover a specific piece of territory that is claimed or administered by another country.",
+   "q": "Territorial ＿＿＿ occur when official representatives of one country make explicit statements claiming sovereignty over a specific piece of territory that is claimed or administered by another country.",
    "o": [
     "trifles",
     "victims",

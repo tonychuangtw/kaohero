@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列毒蕈鹼受體拮抗劑（muscarinic antagonists）中，何者最不適合用於治療尿失禁（urinaryincontinence）或膀胱過動症（overactive bladder）？",
+   "q": "下列毒蕈鹼受體拮抗劑（muscarinic antagonists）中，何者最不適合用於治療尿失禁（urinary incontinence）或膀胱過動症（overactive bladder）？",
    "o": [
     "homatropine",
     "darifenacin",

@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "分子檢驗項目的開立，須提供臨床敏感度（Clinical sensitivity）的資訊，下列何者正確？（TP: true positive, TN: truenegative, FP: false positive, FN: false negative）",
+   "q": "分子檢驗項目的開立，須提供臨床敏感度（Clinical sensitivity）的資訊，下列何者正確？（TP: true positive, TN: true negative, FP: false positive, FN: false negative）",
    "o": [
     "［TP /（TP＋FN）］×100",
     "［FN /（TP＋FN）］×100",

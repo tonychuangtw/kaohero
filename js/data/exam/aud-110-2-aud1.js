@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "當聲音刺激一耳時，上傳訊號由耳蝸傳至下列何種結構時，會同時傳到兩側的面神經核（facial nervenucleus），使得雙耳鐙骨肌同時收縮？",
+   "q": "當聲音刺激一耳時，上傳訊號由耳蝸傳至下列何種結構時，會同時傳到兩側的面神經核（facial nerve nucleus），使得雙耳鐙骨肌同時收縮？",
    "o": [
     "後耳蝸神經核（dorsal cochlear nucleus）",
     "上橄欖核複合體（superior olivary complex）",
@@ -712,7 +712,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud1'] = {
     "主要是檢測高於 8,000 Hz 以上頻率範圍的聲音",
     "適用於評估耳毒性（ototoxicity）聽損的檢測",
     "只能配合插入型耳機的使用",
-    "以 Sennheiser HDA200 型耳機檢測各頻率的參考等效聽閾音壓級（reference equivalent threshold soundpressure levels, RETSPLs）數值，所有數值均大於 170 SPL"
+    "以 Sennheiser HDA200 型耳機檢測各頻率的參考等效聽閾音壓級（reference equivalent threshold sound pressure levels, RETSPLs）數值，所有數值均大於 170 SPL"
    ],
    "a": 2
   }

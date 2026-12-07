@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['nur-108-1-nur1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "鏈球菌感染後腎小球腎炎（post-streptoccocal glomerulonephritis）是屬於那一型過敏反應（hypersensitivityreaction）？",
+   "q": "鏈球菌感染後腎小球腎炎（post-streptoccocal glomerulonephritis）是屬於那一型過敏反應（hypersensitivity reaction）？",
    "o": [
     "第一型",
     "第二型",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['nur-108-1-nur1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "長期服用止痛劑如阿斯匹靈（aspirin）或乙醯胺酚（acetaminophen）造成的止痛劑腎病（analgesicnephropathy）常伴隨腎臟那一個部位的壞死？",
+   "q": "長期服用止痛劑如阿斯匹靈（aspirin）或乙醯胺酚（acetaminophen）造成的止痛劑腎病（analgesic nephropathy）常伴隨腎臟那一個部位的壞死？",
    "o": [
     "腎皮質",
     "腎絲球",

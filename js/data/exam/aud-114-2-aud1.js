@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['aud-114-2-aud1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種聽覺誘發電位檢查（auditory evoked potentials）主要反映來自下丘（inferiorcolliculus）的神經編碼？",
+   "q": "下列那一種聽覺誘發電位檢查（auditory evoked potentials）主要反映來自下丘（inferior colliculus）的神經編碼？",
    "o": [
     "複雜聽性腦幹反應（complex auditory brainstem response, cABR）",
     "中潛時反應（middle latency response, MLR）",
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['aud-114-2-aud1'] = {
    "q": "有關聽覺皮質（auditory cortex）的敘述，下列何者錯誤？",
    "o": [
     "人類的聽覺皮質位於顳葉（temporal lobe）外側裂（lateral fissure）上方",
-    "大腦初級聽覺皮質（primary auditory cortex）對應布羅德曼分區系統（Brodmannclassification system）是41區（area 41）",
+    "大腦初級聽覺皮質（primary auditory cortex）對應布羅德曼分區系統（Brodmann classification system）是41區（area 41）",
     "聽覺皮質又可以更精確區分成核心區（core region）、帶狀區（belt region）及傘帶區（parabelt region）",
     "左右兩側聽覺皮質交通發生在胼胝體（corpus callosum）"
    ],
@@ -311,7 +311,7 @@ window.APP_EXAM_PAPERS['aud-114-2-aud1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "關於聽覺傳遞路徑中，耳蝸神經核（cochlear nuclei）與上橄欖核複合體（superior olivarycomplex, SOC）音調排列分布（tonotopic organization）的描述，下列何者正確？",
+   "q": "關於聽覺傳遞路徑中，耳蝸神經核（cochlear nuclei）與上橄欖核複合體（superior olivary complex, SOC）音調排列分布（tonotopic organization）的描述，下列何者正確？",
    "o": [
     "從耳蝸基底部（basal area）的纖維，對應至耳蝸神經核之ventrolateral部分及上橄欖核複合體之lateral superior olive部分",
     "從耳蝸頂部（apex area）的纖維，對應至耳蝸神經核之ventrolateral部分及上橄欖核複合體之medial superior olive部分",
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['aud-114-2-aud1'] = {
    "o": [
     "快速正確處理字詞的能力（ability to process words quickly and accurately）",
     "偵測語音訊號快速變化的能力（ability to detect rapid changes in the speech signal）",
-    "維持語音、字詞及方向的順序性能力（ability to maintain speech sounds, words, anddirections in order）",
+    "維持語音、字詞及方向的順序性能力（ability to maintain speech sounds, words, and directions in order）",
     "接收／重複節奏的能力（ability to perceive/replicate rhythmic patterns）"
    ],
    "a": 1,
@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['aud-114-2-aud1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "關於最小可聽聲壓（minimal audible pressure, MAP）與最小可聽聲場（minimal audiblefield, MAF）測量的說明，下列何者正確？",
+   "q": "關於最小可聽聲壓（minimal audible pressure, MAP）與最小可聽聲場（minimal audible field, MAF）測量的說明，下列何者正確？",
    "o": [
     "MAF測量有考量到頭部相關轉換功能（head related transfer function, HRTF）及雙耳優勢",
     "MAP施測時殘存耳道容積導致音壓值差異",
@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['aud-114-2-aud1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "聽力檢查中以plateau method實施遮蔽，下列何者會發生比較窄的遮蔽平台（maskingplateau）？",
+   "q": "聽力檢查中以plateau method實施遮蔽，下列何者會發生比較窄的遮蔽平台（masking plateau）？",
    "o": [
     "測試耳有比較高的骨導閾值",
     "比較大的耳間衰減（interaural attenuation）",

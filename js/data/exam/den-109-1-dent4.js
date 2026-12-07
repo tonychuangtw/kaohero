@@ -967,7 +967,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何種齒源性病變，其X光影像較常呈現單房或多房性放射線透過性病變（unilocular or multilocularradiolucent lesion），且較好犯於18歲以下小孩之下顎臼齒區及上升枝（ascending ramus）？",
+   "q": "下列何種齒源性病變，其X光影像較常呈現單房或多房性放射線透過性病變（unilocular or multilocular radiolucent lesion），且較好犯於18歲以下小孩之下顎臼齒區及上升枝（ascending ramus）？",
    "o": [
     "造釉細胞纖維齒瘤（ameloblastic fibro-odontoma）",
     "造釉細胞瘤（ameloblastoma）",

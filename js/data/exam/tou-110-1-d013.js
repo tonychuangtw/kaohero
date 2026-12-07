@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "A: Io ＿＿＿ sia il primo che il secondo, vorrei solo un antipasto perché non ho molta fame.B: Anch’io. Vorrei melone e prosciutto.",
+   "q": "A: Io ＿＿＿ sia il primo che il secondo, vorrei solo un antipasto perché non ho molta fame. B: Anch’io. Vorrei melone e prosciutto.",
    "o": [
     "salto",
     "aggiungo",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Signore e signori, fra poco attraverseremo una zona famosa per la produzione vinicola, il Piemonte.In queste località italiane si producono vini eccellenti, rinomati in tutto il mondo.",
+   "q": "Signore e signori, fra poco attraverseremo una zona famosa per la produzione vinicola, il Piemonte. In queste località italiane si producono vini eccellenti, rinomati in tutto il mondo.",
    "o": [
     "Stai per raggiungere i frantoi.",
     "Ti trovi al pascolo.",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Non è facile orientarsi in una città, se non ci si è mai stati e si ha a disposizione solo una pianta. Eccola Stazione Centrale: ＿＿＿ molto tempo per arrivarci partendo dall’aeroporto?",
+   "q": "Non è facile orientarsi in una città, se non ci si è mai stati e si ha a disposizione solo una pianta. Ecco la Stazione Centrale: ＿＿＿ molto tempo per arrivarci partendo dall’aeroporto?",
    "o": [
     "ci voglio",
     "ce ne",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Quando entri in questa zona devi ricordarti di toglierti alcune cose, tipo la cintura, e di depositarlein un apposito contenitore per farle passare al controllo. Spesso ti verrà richiesto di togliere anche lescarpe.La zona in questione si trova:",
+   "q": "Quando entri in questa zona devi ricordarti di toglierti alcune cose, tipo la cintura, e di depositarle in un apposito contenitore per farle passare al controllo. Spesso ti verrà richiesto di togliere anche le scarpe.La zona in questione si trova:",
    "o": [
     "nell’area dell’aeroporto preposta ai controlli di sicurezza.",
     "all’ingresso di un negozio di calzature e cinture di pelle.",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "A: Scusi, mi potrebbe indicare come posso ＿＿＿ Kaohsiung dall’aeroporto?B: Certamente, può prendere l’autobus oppure il taxi.",
+   "q": "A: Scusi, mi potrebbe indicare come posso ＿＿＿ Kaohsiung dall’aeroporto? B: Certamente, può prendere l’autobus oppure il taxi.",
    "o": [
     "arrivare",
     "recarmi",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "A: Per quante persone?B: Due persone.A: Quale camera preferirebbe: camera ＿＿＿ o doppia con letti singoli?",
+   "q": "A: Per quante persone? B: Due persone.A: Quale camera preferirebbe: camera ＿＿＿ o doppia con letti singoli?",
    "o": [
     "tripla",
     "singola",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "A: Non vorrei pagare molto, forse un hotel a 3 stelle, per due persone e tre notti.B: Ora controlliamo. Il ＿＿＿ e la prima colazione costano 8,000 NT.",
+   "q": "A: Non vorrei pagare molto, forse un hotel a 3 stelle, per due persone e tre notti. B: Ora controlliamo. Il ＿＿＿ e la prima colazione costano 8,000 NT.",
    "o": [
     "traghetto",
     "trattenimento",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A: Vorrei visitare qualcosa, ma senza stancarmi troppo.B: Una piccola ＿＿＿ a Beitou di una giornata, Le andrebbe bene?",
+   "q": "A: Vorrei visitare qualcosa, ma senza stancarmi troppo. B: Una piccola ＿＿＿ a Beitou di una giornata, Le andrebbe bene?",
    "o": [
     "sosta",
     "fase",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "A: Buongiorno, vorrei lasciare la stanza.B: Va bene, Lei è il signor Chang della camera 100, vero? Che ne pensa del servizio del nostro hotel?A: Ho dormito bene ma la cena non è stata di mio ＿＿＿ .",
+   "q": "A: Buongiorno, vorrei lasciare la stanza. B: Va bene, Lei è il signor Chang della camera 100, vero? Che ne pensa del servizio del nostro hotel? A: Ho dormito bene ma la cena non è stata di mio ＿＿＿ .",
    "o": [
     "gradimento",
     "intento",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "A: Posso provarlo? La misura non va bene. Avete una ＿＿＿ più grande?B: Certo, eccola. Come va?A: Mi va perfetto.",
+   "q": "A: Posso provarlo? La misura non va bene. Avete una ＿＿＿ più grande?B: Certo, eccola. Come va? A: Mi va perfetto.",
    "o": [
     "taglia",
     "percentuale",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Avete qualcosa che costi di meno? È caro e non posso permettermi di comprarlo. Oppure potrebbefarmi ＿＿＿ ?",
+   "q": "Avete qualcosa che costi di meno? È caro e non posso permettermi di comprarlo. Oppure potrebbe farmi ＿＿＿ ?",
    "o": [
     "un saldo",
     "una cauzione",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "A: La qualità è un po’scadente. Posso cambiarlo?B: Sono spiacente, ma anche se il prodotto ora risulta ＿＿＿ , ad un mese dall’acquisto e senzascontrino non posso cambiarglielo.",
+   "q": "A: La qualità è un po’scadente. Posso cambiarlo? B: Sono spiacente, ma anche se il prodotto ora risulta ＿＿＿ , ad un mese dall’acquisto e senza scontrino non posso cambiarglielo.",
    "o": [
     "svantaggioso",
     "difficile",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Avete un servizio di ＿＿＿ ? Ho il volo alle 6 del mattino e temo di perderlo. – Certamente, signore.Per che ora ne ha bisogno?",
+   "q": "Avete un servizio di ＿＿＿ ? Ho il volo alle 6 del mattino e temo di perderlo. – Certamente, signore. Per che ora ne ha bisogno?",
    "o": [
     "fotocopie",
     "ristoro",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "A: Ho i brividi e il mal di gola, forse ho preso il raffreddore.B: Da quanto tempo soffre di questi ＿＿＿ ? Le prescrivo delle medicine: le prenda secondo leistruzioni, mi raccomando!",
+   "q": "A: Ho i brividi e il mal di gola, forse ho preso il raffreddore. B: Da quanto tempo soffre di questi ＿＿＿ ? Le prescrivo delle medicine: le prenda secondo le istruzioni, mi raccomando!",
    "o": [
     "segni",
     "disturbi",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Chi si occupa della stesura o della revisione di articoli per un giornale, una rivista, un’opera dicompilazione collettiva; lo si può essere di un quotidiano, di una rubrica sportiva, di un’enciclopedia, ecc.Stiamo parlando della professione ＿＿＿ .",
+   "q": "Chi si occupa della stesura o della revisione di articoli per un giornale, una rivista, un’opera di compilazione collettiva; lo si può essere di un quotidiano, di una rubrica sportiva, di un’enciclopedia, ecc. Stiamo parlando della professione ＿＿＿ .",
    "o": [
     "del capostazione",
     "del redattore",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "“Vorrei chiederLe, se fosse possibile, di aiutarmi a inserire il mio bagaglio a mano nella cappellieraqui sopra, non sono riuscito ad arrivarci.” Molte volte lo spazio è millimetrico e si fatica a trovare unasistemazione rapida anche a causa dell’incuria con cui gli altri passeggeri lasciano i propri bagagli.Stai parlando ＿＿＿ .",
+   "q": "“Vorrei chiederLe, se fosse possibile, di aiutarmi a inserire il mio bagaglio a mano nella cappelliera qui sopra, non sono riuscito ad arrivarci.” Molte volte lo spazio è millimetrico e si fatica a trovare una sistemazione rapida anche a causa dell’incuria con cui gli altri passeggeri lasciano i propri bagagli. Stai parlando ＿＿＿ .",
    "o": [
     "a un’assistente di volo",
     "a un capostazione",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "D’inverno il tempo nel nord dell’Italia è molto più freddo ＿＿＿ , dove nevica raramente anche sele temperature sono molto più basse rispetto all’estate.",
+   "q": "D’inverno il tempo nel nord dell’Italia è molto più freddo ＿＿＿ , dove nevica raramente anche se le temperature sono molto più basse rispetto all’estate.",
    "o": [
     "che sud",
     "di sud",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Buongiorno signor Fumagalli, vedo che la sua signora non è ancora scesa a fare colazione. Sa chetra dieci minuti parte il pullman? Non vorrei che la signora non ＿＿＿ tempo per mangiare.",
+   "q": "Buongiorno signor Fumagalli, vedo che la sua signora non è ancora scesa a fare colazione. Sa che tra dieci minuti parte il pullman? Non vorrei che la signora non ＿＿＿ tempo per mangiare.",
    "o": [
     "abbia",
     "avesse",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "L’orario del museo è il seguente:Giorni feriali: aperto dalle 09:00 alle 12:00 e dalle 16:00 alle 20:00 eccetto il giovedì.Giorni festivi: dalle 09:00 alle 12:00.",
+   "q": "L’orario del museo è il seguente: Giorni feriali: aperto dalle 09:00 alle 12:00 e dalle 16:00 alle 20:00 eccetto il giovedì. Giorni festivi: dalle 09:00 alle 12:00.",
    "o": [
     "Il museo è aperto ogni giorno dal lunedì al venerdì.",
     "Il museo è aperto dalla mattina alla sera con orario continuato.",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Lasciando Roma alle ore 8.00 e ＿＿＿ l’autostrada del Sole attraverserete le regioni Lazio eCampania. Dalla strada potrete ammirare la famosa Abbazia di Montecassino.",
+   "q": "Lasciando Roma alle ore 8.00 e ＿＿＿ l’autostrada del Sole attraverserete le regioni Lazio e Campania. Dalla strada potrete ammirare la famosa Abbazia di Montecassino.",
    "o": [
     "percorrendo",
     "viaggiando",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Una visita alla città di Rimini non potrà mancare di includere il suo antico quartiere Borgo SanGiuliano, che conserva ancora i colori, le atmosfere e le abitazioni dei pescatori di Rimini ed imurales realizzati da pittori locali, murales che ci ricordano che questa bella città romagnola haanche dato i natali a Federico Fellini.",
+   "q": "Una visita alla città di Rimini non potrà mancare di includere il suo antico quartiere Borgo San Giuliano, che conserva ancora i colori, le atmosfere e le abitazioni dei pescatori di Rimini ed i murales realizzati da pittori locali, murales che ci ricordano che questa bella città romagnola ha anche dato i natali a Federico Fellini.",
    "o": [
     "Federico Fellini ha dipinto i murales.",
     "Federico Fellini ha abitato a Borgo San Giuliano.",
@@ -439,9 +439,9 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Un tempo i nostri nonni avevano a disposizione solo la frutta di stagione. A luglio di frutta ce n’erain abbondanza - albicocche, ciliegie, fragole, meloni, ecc. - mentre a gennaio se ne trovava poca.Invece oggi è possibile trovarne molta in commercio tutto l’anno, anche se, certo, costa di piùcomprare ciliegie a Natale!",
+   "q": "Un tempo i nostri nonni avevano a disposizione solo la frutta di stagione. A luglio di frutta ce n’era in abbondanza - albicocche, ciliegie, fragole, meloni, ecc. - mentre a gennaio se ne trovava poca. Invece oggi è possibile trovarne molta in commercio tutto l’anno, anche se, certo, costa di più comprare ciliegie a Natale!",
    "o": [
-    "Costa di più comprare frutta fuori stagione, ma oggigiorno si può acquistare frutta estiva anchein inverno.",
+    "Costa di più comprare frutta fuori stagione, ma oggigiorno si può acquistare frutta estiva anche in inverno.",
     "La frutta costa molto di più di una volta.",
     "In Italia c’è sempre un’abbondanza di frutta.",
     "La frutta costa meno a gennaio."
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Mi dispiace tanto signor Du, ma non è possibile cambiare dollari taiwanesi. Doveva farlo prima dipartire. Se ha dollari americani o qualche altra valuta più conosciuta, tipo la sterlina, non c’èproblema, altrimenti dovrà usare la carta di credito, che in genere funziona anche con il bancomat,se vuole ritirare contanti.",
+   "q": "Mi dispiace tanto signor Du, ma non è possibile cambiare dollari taiwanesi. Doveva farlo prima di partire. Se ha dollari americani o qualche altra valuta più conosciuta, tipo la sterlina, non c’è problema, altrimenti dovrà usare la carta di credito, che in genere funziona anche con il bancomat, se vuole ritirare contanti.",
    "o": [
     "Il signor Du può cambiare dollari taiwanesi in dollari americani.",
     "Il signor Du può cambiare i soldi con il bancomat.",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Non ＿＿＿ signora, io parlo abbastanza bene l’italiano. La prego solo di parlare un po’ piùlentamente perché la linea non è molto buona.",
+   "q": "Non ＿＿＿ signora, io parlo abbastanza bene l’italiano. La prego solo di parlare un po’ più lentamente perché la linea non è molto buona.",
    "o": [
     "preoccuparsi",
     "si preoccupa",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Si dice che agli italiani piace la “dolce vita”: per me questo non vuol dire che non sono laboriosi,ma solo che sanno godersi il tempo libero.",
+   "q": "Si dice che agli italiani piace la “dolce vita”: per me questo non vuol dire che non sono laboriosi, ma solo che sanno godersi il tempo libero.",
    "o": [
     "Fare la dolce vita vuol dire lavorare poco.",
     "Fare la dolce vita vuol dire essere laboriosi.",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Gli orari di ufficio variano tra il nord e il sud d’Italia, anche se il numero complessivo delle orelavorative rimane uguale; ciò è dovuto a fattori storici e magari anche alle diverse condizioniatmosferiche. Comunque, anche se i meridionali hanno quattro ore di pausa per il pranzo, questonon vuol dire che hanno meno ore di lavoro.",
+   "q": "Gli orari di ufficio variano tra il nord e il sud d’Italia, anche se il numero complessivo delle ore lavorative rimane uguale; ciò è dovuto a fattori storici e magari anche alle diverse condizioni atmosferiche. Comunque, anche se i meridionali hanno quattro ore di pausa per il pranzo, questo non vuol dire che hanno meno ore di lavoro.",
    "o": [
     "I meridionali lavorano quattro ore di meno.",
     "Nel nord e nel sud si lavora lo stesso numero di ore.",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Se possibile, consigliamo di utilizzare le procedure di check-in online; è molto più conveniente epermette di arrivare all’aeroporto con calma. Per il check-in al banco o presso ＿＿＿ self-service,invece, ci si deve presentare con almeno due ore di anticipo e spesso bisogna fare la fila.",
+   "q": "Se possibile, consigliamo di utilizzare le procedure di check-in online; è molto più conveniente e permette di arrivare all’aeroporto con calma. Per il check-in al banco o presso ＿＿＿ self-service, invece, ci si deve presentare con almeno due ore di anticipo e spesso bisogna fare la fila.",
    "o": [
     "un posto",
     "una posizione",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Su tutti i bagagli a mano e da stiva è necessario apporre un’etichetta indicante nome, cognome,recapito telefonico, indirizzo e numero del volo. Il peso del bagaglio a mano deve essereinferiore ＿＿＿ 8 chili, mentre le dimensioni del bagaglio non devono superare le seguenti misure:55 cm. di altezza, 35 cm. di larghezza e 25 cm. di spessore.",
+   "q": "Su tutti i bagagli a mano e da stiva è necessario apporre un’etichetta indicante nome, cognome, recapito telefonico, indirizzo e numero del volo. Il peso del bagaglio a mano deve essere inferiore ＿＿＿ 8 chili, mentre le dimensioni del bagaglio non devono superare le seguenti misure:55 cm. di altezza, 35 cm. di larghezza e 25 cm. di spessore.",
    "o": [
     "agli",
     "degli",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "In aeroporto, prima di proseguire per l’area di imbarco, dovrete passare il controllo di sicurezza.Dovrete inoltre passare i controlli di sicurezza se state effettuando un trasferimento per un volo dicoincidenza di un paese al di fuori dell’area Schengen.",
+   "q": "In aeroporto, prima di proseguire per l’area di imbarco, dovrete passare il controllo di sicurezza. Dovrete inoltre passare i controlli di sicurezza se state effettuando un trasferimento per un volo di coincidenza di un paese al di fuori dell’area Schengen.",
    "o": [
     "Bisogna passare i controlli di sicurezza nell’area d’imbarco.",
     "Bisogna sempre passare i controlli di sicurezza se si effettua un trasferimento internazionale.",
@@ -579,12 +579,12 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Se non ha ricevuto il suo bagaglio, la invitiamo a comunicarcelo prima di lasciare l’aeroporto e dicompilare il rapporto di irregolarità della proprietà. Riceverà un numero di riferimento della praticache servirà per tenere traccia dello stato dei suoi bagagli o per presentare un reclamo in futuro.",
+   "q": "Se non ha ricevuto il suo bagaglio, la invitiamo a comunicarcelo prima di lasciare l’aeroporto e di compilare il rapporto di irregolarità della proprietà. Riceverà un numero di riferimento della pratica che servirà per tenere traccia dello stato dei suoi bagagli o per presentare un reclamo in futuro.",
    "o": [
     "Se si è perso il bagaglio, prima di lasciare l’aeroporto bisogna tracciare il proprio bagaglio.",
     "Se si è perso il bagaglio, prima di tracciare il proprio bagaglio bisogna lasciare l’aeroporto.",
-    "Se hai perso il bagaglio prima di lasciare l’aeroporto, devi compilare il rapporto di irregolaritàdella proprietà.",
-    "Se hai perso il bagaglio, prima di lasciare l’aeroporto devi compilare il rapporto di irregolaritàdella proprietà."
+    "Se hai perso il bagaglio prima di lasciare l’aeroporto, devi compilare il rapporto di irregolarità della proprietà.",
+    "Se hai perso il bagaglio, prima di lasciare l’aeroporto devi compilare il rapporto di irregolarità della proprietà."
    ],
    "a": 3,
    "exp": "✅ (D) 題幹說明若未收到行李，「在離開機場前（prima di lasciare l'aeroporto）」應告知並「填寫行李事故申報單（compilare il rapporto...）」，(D) 之時間副詞與動作修飾完全對應題幹邏輯。\n❌ (A) 題幹指出離開機場前要做的是申報並填寫單據，追蹤行李（tracciare）是之後拿到案號憑以查詢的動作。\n❌ (B) 邏輯錯誤，並非追蹤行李前必須先離開機場。\n❌ (C) 語意斷句錯誤；「prima di lasciare l'aeroporto」是修飾「申報並填表」，而非修飾「遺失行李的時間」。\n📚 出處：義大利語閱讀理解：航空行李遺失申報流程與句意結構分析"
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Mi dispiace, signora! Il suo bagaglio a mano è in eccedenza e supera ＿＿＿ cinque chili il limiteconsentito. Dovrà imbarcarlo.Un attimo, mi lasci solo rimuovere alcune cose.",
+   "q": "Mi dispiace, signora! Il suo bagaglio a mano è in eccedenza e supera ＿＿＿ cinque chili il limite consentito. Dovrà imbarcarlo. Un attimo, mi lasci solo rimuovere alcune cose.",
    "o": [
     "di",
     "su",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Non mi piacciono i voli di lungo raggio e desideravo fermarmi da qualche parte, ma costava troppoe in fondo mi mancava anche il tempo.",
+   "q": "Non mi piacciono i voli di lungo raggio e desideravo fermarmi da qualche parte, ma costava troppo e in fondo mi mancava anche il tempo.",
    "o": [
     "Non si è fermato perché era un volo di lungo raggio.",
     "Non si è fermato perché non gli piacciono i voli di lungo raggio.",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Buongiorno signora, vorrei fare un check-in di gruppo. ＿＿＿ una grande scolaresca. Nel nostrogruppo ci sono 45 persone.",
+   "q": "Buongiorno signora, vorrei fare un check-in di gruppo. ＿＿＿ una grande scolaresca. Nel nostro gruppo ci sono 45 persone.",
    "o": [
     "Tratta di",
     "Si tratta di",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Buonasera signore, sto chiamando per prenotare un gruppo di 40 per la sera del 15 marzo, cioè tradue settimane. Se ＿＿＿ possibile, vorrei un menù speciale.",
+   "q": "Buonasera signore, sto chiamando per prenotare un gruppo di 40 per la sera del 15 marzo, cioè tra due settimane. Se ＿＿＿ possibile, vorrei un menù speciale.",
    "o": [
     "Se sia",
     "Se c’è",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Per primo vorremmo la zuppa del giorno, poi come secondo magari una cotoletta alla milanese,oppure lei mi ＿＿＿ un altro piatto?",
+   "q": "Per primo vorremmo la zuppa del giorno, poi come secondo magari una cotoletta alla milanese, oppure lei mi ＿＿＿ un altro piatto?",
    "o": [
     "converrebbe",
     "direbbe",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Sono innumerevoli i piatti tipici che Roma ha saputo inventare. Parliamo di una cucina sostanziosa,abbondante e molto rustica, ma anche creativa. E poi, diciamolo, chi non conosce la carbonara ol’amatriciana? Non nomino a caso due primi piatti: la pasta è la vera regina della tradizione romana.",
+   "q": "Sono innumerevoli i piatti tipici che Roma ha saputo inventare. Parliamo di una cucina sostanziosa, abbondante e molto rustica, ma anche creativa. E poi, diciamolo, chi non conosce la carbonara o l’amatriciana? Non nomino a caso due primi piatti: la pasta è la vera regina della tradizione romana.",
    "o": [
     "I piatti tipici della cucina romana sono per le regine.",
     "La carbonara è la regina della pasta.",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "A Milano è molto importante vestirsi con cura. Puoi essere vestito elegante, sportivo o casual, madalla mattina quando ti vesti e ti metti le scarpe, alla sera quando ti spogli e ti levi le scarpe, seisempre osservato da tutti.",
+   "q": "A Milano è molto importante vestirsi con cura. Puoi essere vestito elegante, sportivo o casual, ma dalla mattina quando ti vesti e ti metti le scarpe, alla sera quando ti spogli e ti levi le scarpe, sei sempre osservato da tutti.",
    "o": [
     "A Milano bisogna sempre mettere un vestito elegante.",
     "A Milano se ti vesti senza cura la gente ti guarda.",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Signora, mi dispiace davvero, ma se ＿＿＿ che la compagnia avrebbe cancellato il volo l’avreiinformata subito.",
+   "q": "Signora, mi dispiace davvero, ma se ＿＿＿ che la compagnia avrebbe cancellato il volo l’avrei informata subito.",
    "o": [
     "avrebbe saputo",
     "abbia saputo",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Il Colosseo, denominato dagli antichi Romani “Anphitheatrum Flavium”, ＿＿＿ dall’ImperatoreVespasiano nel 72 d.c. circa e inaugurato da suo figlio Tito nell’80 d.c..",
+   "q": "Il Colosseo, denominato dagli antichi Romani “Anphitheatrum Flavium”, ＿＿＿ dall’Imperatore Vespasiano nel 72 d.c. circa e inaugurato da suo figlio Tito nell’80 d.c..",
    "o": [
     "venne costruito",
     "ebbe costruito",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Roma è famosa per i suoi mercati rionali, dove puoi trovare letteralmente di tutto, l’ideale peracquistare un souvenir originale e per mettere alla prova la tua abilità nel ＿＿＿ .",
+   "q": "Roma è famosa per i suoi mercati rionali, dove puoi trovare letteralmente di tutto, l’ideale per acquistare un souvenir originale e per mettere alla prova la tua abilità nel ＿＿＿ .",
    "o": [
     "acquistare",
     "contrattare",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Buonasera, signora, come posso essere di aiuto? - Vorrei fare una telefonata internazionale a Taiwan,mi ＿＿＿ dire il codice d’accesso e il prefisso internazionale? Gliene sarei molto grata.",
+   "q": "Buonasera, signora, come posso essere di aiuto? - Vorrei fare una telefonata internazionale a Taiwan, mi ＿＿＿ dire il codice d’accesso e il prefisso internazionale? Gliene sarei molto grata.",
    "o": [
     "sapresti",
     "sappia",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Vorrei cambiare camera perché il ＿＿＿ della rete Wi-Fi è troppo debole. Ogni volta che provo acollegarmi ad un sito devo aspettare troppo a lungo e non riesco neppure ad entrare nella mia caselladi posta elettronica, né a scaricare documenti.",
+   "q": "Vorrei cambiare camera perché il ＿＿＿ della rete Wi-Fi è troppo debole. Ogni volta che provo a collegarmi ad un sito devo aspettare troppo a lungo e non riesco neppure ad entrare nella mia casella di posta elettronica, né a scaricare documenti.",
    "o": [
     "segnalazione",
     "segnaletica",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "È importante prima di fare acquisti in Italia assicurarsi che nella tua località i negozi non sianochiusi ＿＿＿ turno di riposo.",
+   "q": "È importante prima di fare acquisti in Italia assicurarsi che nella tua località i negozi non siano chiusi ＿＿＿ turno di riposo.",
    "o": [
     "a",
     "per",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Il biglietto ordinario urbano costa € 1,50 ed è valido per 100 minuti dalla ＿＿＿ (ma per un soloviaggio in metropolitana).",
+   "q": "Il biglietto ordinario urbano costa € 1,50 ed è valido per 100 minuti dalla ＿＿＿ (ma per un solo viaggio in metropolitana).",
    "o": [
     "convalida",
     "validazione",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "È possibile che se Mussolini non si fosse alleato con Hitler ＿＿＿ al potere per tanti anni, comeFranco in Spagna.",
+   "q": "È possibile che se Mussolini non si fosse alleato con Hitler ＿＿＿ al potere per tanti anni, come Franco in Spagna.",
    "o": [
     "rimarrebbe",
     "sarebbe rimasto",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Signor Rossi, mi dispiace, oggi non mi rimane neanche un cornetto, ma le prometto chedomani ＿＿＿ do due in omaggio.",
+   "q": "Signor Rossi, mi dispiace, oggi non mi rimane neanche un cornetto, ma le prometto che domani ＿＿＿ do due in omaggio.",
    "o": [
     "gli",
     "glieli",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Per costruire un itinerario ＿＿＿ sapere quali sono le distanze e avere un’idea dei tempi dipercorrenza.",
+   "q": "Per costruire un itinerario ＿＿＿ sapere quali sono le distanze e avere un’idea dei tempi di percorrenza.",
    "o": [
     "ci vuole",
     "necessita",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A Milano spostarsi con i mezzi pubblici è molto conveniente. Ci sono anche biglietti validi 24 ore,con i quali il turista può ad esempio salire su un autobus, scendere, visitare dei luoghi e risalire suun altro autobus, per ＿＿＿ nella visita della città.",
+   "q": "A Milano spostarsi con i mezzi pubblici è molto conveniente. Ci sono anche biglietti validi 24 ore, con i quali il turista può ad esempio salire su un autobus, scendere, visitare dei luoghi e risalire su un altro autobus, per ＿＿＿ nella visita della città.",
    "o": [
     "andare",
     "riprendere",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Dopo l’unificazione d’Italia, con la presa di Roma nel 1870 e la sua annessione al Regno d’Italia, ilPapa ＿＿＿ ritirarsi nel Vaticano. Solo nel 1929, dopo la firma dei Patti Lateranensi tra il Regnod’Italia e la Santa Sede, il Vaticano divenne uno stato indipendente.",
+   "q": "Dopo l’unificazione d’Italia, con la presa di Roma nel 1870 e la sua annessione al Regno d’Italia, il Papa ＿＿＿ ritirarsi nel Vaticano. Solo nel 1929, dopo la firma dei Patti Lateranensi tra il Regno d’Italia e la Santa Sede, il Vaticano divenne uno stato indipendente.",
    "o": [
     "doveva",
     "dovette",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Il centro storico di Roma non è così grande. Se le file non sono troppo lunghe, nell’arco di tempo didue o tre ore ＿＿＿ visitare tutti i monumenti principali, il Foro, il Colosseo, ecc.",
+   "q": "Il centro storico di Roma non è così grande. Se le file non sono troppo lunghe, nell’arco di tempo di due o tre ore ＿＿＿ visitare tutti i monumenti principali, il Foro, il Colosseo, ecc.",
    "o": [
     "si possono",
     "si può",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "La Sicilia è il museo dell’Europa. L’esistenza di templi e teatri greci ci ricorda che quasi tremilaanni fa esistevano le colonie greche. Il nome della città di Marsala, famosa per il suo vino, derivadall’arabo “Marsah el Allah” (porto di Dio). La sua architettura bizantina e arabo-normannatestimonia di altre occupazioni di questa terra antichissima.",
+   "q": "La Sicilia è il museo dell’Europa. L’esistenza di templi e teatri greci ci ricorda che quasi tremila anni fa esistevano le colonie greche. Il nome della città di Marsala, famosa per il suo vino, deriva dall’arabo “Marsah el Allah” (porto di Dio). La sua architettura bizantina e arabo-normanna testimonia di altre occupazioni di questa terra antichissima.",
    "o": [
     "La Sicilia è la terra più antica dell’Europa.",
     "La Sicilia è famosa per il vino Marsala.",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Il Carnevale di Venezia è quello più famoso d’Italia. Tradizionalmente era l’ultimo giorno in cui sipoteva mangiare carne e fare festa prima del Mercoledì delle Ceneri, che segna l’inizio dellaQuaresima, periodo in cui ci si preparava per la Pasqua facendo penitenza e non mangiando carne.",
+   "q": "Il Carnevale di Venezia è quello più famoso d’Italia. Tradizionalmente era l’ultimo giorno in cui si poteva mangiare carne e fare festa prima del Mercoledì delle Ceneri, che segna l’inizio della Quaresima, periodo in cui ci si preparava per la Pasqua facendo penitenza e non mangiando carne.",
    "o": [
     "A Carnevale si festeggiava la Pasqua.",
     "A Carnevale si festeggiava perché il giorno dopo non si poteva più mangiare carne.",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "È sempre meglio stampare i biglietti d’aereo anche se li hai salvati nel cellulare in formaelettronica. ＿＿＿ , potrebbe sempre rompersi o scaricarsi il telefonino o, ancor peggio, potrebberorubartelo.",
+   "q": "È sempre meglio stampare i biglietti d’aereo anche se li hai salvati nel cellulare in forma elettronica. ＿＿＿ , potrebbe sempre rompersi o scaricarsi il telefonino o, ancor peggio, potrebbero rubartelo.",
    "o": [
     "Non sapresti mai",
     "Non si sa mai",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Signora, se vuole comprare qualche regalino ＿＿＿ portare a casa le consiglio di non aspettare finoall’ultimo momento, perché non avrà tempo e poi in aeroporto tutto costa il doppio.",
+   "q": "Signora, se vuole comprare qualche regalino ＿＿＿ portare a casa le consiglio di non aspettare fino all’ultimo momento, perché non avrà tempo e poi in aeroporto tutto costa il doppio.",
    "o": [
     "a",
     "di",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Nel centro storico di Bari, città principale della Puglia, si trova la magnifica cattedrale di San Nicola,luogo di pellegrinaggio per cattolici e ortodossi. All’interno della cattedrale si trova la tomba delsanto, venerato soprattutto dagli ortodossi, ma conosciuto in tutto il mondo come Babbo Natale.",
+   "q": "Nel centro storico di Bari, città principale della Puglia, si trova la magnifica cattedrale di San Nicola, luogo di pellegrinaggio per cattolici e ortodossi. All’interno della cattedrale si trova la tomba del santo, venerato soprattutto dagli ortodossi, ma conosciuto in tutto il mondo come Babbo Natale.",
    "o": [
     "Babbo Natale è di Bari.",
     "San Nicola è Babbo Natale.",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "In base al brano, da quale parte della Cina i commercianti di tè portarono i semi dell’albero del tè aTaiwan?",
+   "q": "In base al brano, da quale parte della Cina i commercianti di tè portarono i semi dell’albero del tè a Taiwan?",
    "o": [
     "Dal sud-est.",
     "Dal sud-ovest.",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "In base al brano, durante quale dinastia o periodo storico venne iniziata la coltivazione del tè aTaiwan?",
+   "q": "In base al brano, durante quale dinastia o periodo storico venne iniziata la coltivazione del tè a Taiwan?",
    "o": [
     "Il periodo dei Nazionalisti guidati da Chiang Kai-shek.",
     "Il periodo del dominio giapponese.",
@@ -1047,7 +1047,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "q": "Scegli l’affermazione sbagliata.",
    "o": [
     "Le più antiche fattorie di tè dell’isola si trovano maggiormente nella regione settentrionale.",
-    "I semi provenienti dalla Cina hanno messo facilmente radici nel suolo dell’isola e si sono adattatiperfettamente al suo clima.",
+    "I semi provenienti dalla Cina hanno messo facilmente radici nel suolo dell’isola e si sono adattati perfettamente al suo clima.",
     "Nel distretto di Mu Zha si può assaggiare il tè Oolong Tie Guan Yin.",
     "Alla coltivazione del tè servono terre piatte spesso coperte da nebbia con aria calda e afosa."
    ],
@@ -1061,7 +1061,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "type": "single",
    "q": "Scegli l’affermazione giusta.",
    "o": [
-    "La produzione di tè nell’area di Taoyuan rende di più grazie alla sua particolare conformazionegeografica più pianeggiante.",
+    "La produzione di tè nell’area di Taoyuan rende di più grazie alla sua particolare conformazione geografica più pianeggiante.",
     "Maokong è nota per le sue foreste ancora inesplorate.",
     "Il tè Oolong Oriental Beauty gode di scarsa reputazione nel settore dei tè prodotti a Taiwan.",
     "Potete trovare monumenti di epoca Qing nell’area di Taoyuan."

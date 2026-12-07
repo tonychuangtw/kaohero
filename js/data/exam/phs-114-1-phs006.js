@@ -88,7 +88,7 @@ window.APP_EXAM_PAPERS['phs-114-1-phs006'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "某人生病後，同步接受了西醫和中醫的藥物和治療，又到廟裡找乩童收驚。根據凱博文（ArthurKleinman）將納入文化考量的醫療體系（cultural medicine system）的定義，此人使用了那些醫療體系？",
+   "q": "某人生病後，同步接受了西醫和中醫的藥物和治療，又到廟裡找乩童收驚。根據凱博文（Arthur Kleinman）將納入文化考量的醫療體系（cultural medicine system）的定義，此人使用了那些醫療體系？",
    "o": [
     "常民文化加上專業醫療",
     "專業醫療加上民俗醫療",
@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['phs-114-1-phs006'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有關工作負荷控制模式（Job Demand-Control model，簡稱 DC）與付出報酬失衡模式（Effort-RewardImbalance，簡稱 ERI），此二模式的描述何者錯誤？",
+   "q": "有關工作負荷控制模式（Job Demand-Control model，簡稱 DC）與付出報酬失衡模式（Effort-Reward Imbalance，簡稱 ERI），此二模式的描述何者錯誤？",
    "o": [
     "DC 強調高度工作需求和高度工作控制會引發高度壓力反應帶來健康危害",
     "ERI 認為個人與組織間交換若失衡會引起生理壓力造成健康危害",

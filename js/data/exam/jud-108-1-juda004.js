@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "This company has been ＿＿＿ . It makes products ranging from aircraft engines to insurance, medicaltechnology and plastics.",
+   "q": "This company has been ＿＿＿ . It makes products ranging from aircraft engines to insurance, medical technology and plastics.",
    "o": [
     "diversified",
     "shortened",
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The mortgage market has been in the ＿＿＿ since the financial crisis crippled the banking industry lastyear.",
+   "q": "The mortgage market has been in the ＿＿＿ since the financial crisis crippled the banking industry last year.",
    "o": [
     "excursion",
     "celebrity",
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Using a(n) ＿＿＿ thermal ice storage system, the device keeps cool with the equivalent of 13,000 tons ofice.",
+   "q": "Using a(n) ＿＿＿ thermal ice storage system, the device keeps cool with the equivalent of 13,000 tons of ice.",
    "o": [
     "naive",
     "innovative",

@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列包覆腎臟的結締組織，由內至外排列為何？①纖維性被膜（fibrous capsule） ②腎旁脂肪（pararenalfat） ③腎筋膜（renal fascia） ④腎脂肪囊（perirenal fat capsule）",
+   "q": "下列包覆腎臟的結締組織，由內至外排列為何？①纖維性被膜（fibrous capsule） ②腎旁脂肪（pararenal fat） ③腎筋膜（renal fascia） ④腎脂肪囊（perirenal fat capsule）",
    "o": [
     "①②③④",
     "②③①④",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "重度睡眠呼吸中止（sleep apnea）可能併發心血管疾病，下列何者為正確組合？①肺動脈高壓（pulmonaryhypertension） ②左心衰竭（left heart failure） ③全身性低血壓（systemic hypotension） ④低凝血症（hypocoagulability）",
+   "q": "重度睡眠呼吸中止（sleep apnea）可能併發心血管疾病，下列何者為正確組合？①肺動脈高壓（pulmonary hypertension） ②左心衰竭（left heart failure） ③全身性低血壓（systemic hypotension） ④低凝血症（hypocoagulability）",
    "o": [
     "①②",
     "①③",

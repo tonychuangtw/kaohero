@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何者生藥成分對類風濕性關節炎（rheumatoid arthritis）之疼痛具緩解作用，且屬於abridgedphenylpropanoid類？",
+   "q": "下列何者生藥成分對類風濕性關節炎（rheumatoid arthritis）之疼痛具緩解作用，且屬於abridged phenylpropanoid類？",
    "o": [
     "capsaicin",
     "rutin",

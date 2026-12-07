@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Cuando Ana venía por la carretera de la Coruña, se le ＿＿＿ una rueda del coche y tuvo que llamara la grúa.",
+   "q": "Cuando Ana venía por la carretera de la Coruña, se le ＿＿＿ una rueda del coche y tuvo que llamar a la grúa.",
    "o": [
     "pinchó",
     "hinchó",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Don Pepe estaba tranquilamente en el salón y, de pronto, sintió un dolor justo debajo del pecho, queno podía ni respirar, como si ＿＿＿ un ataque de corazón. Llamamos enseguida a la ambulancia ylo llevamos al hospital.",
+   "q": "Don Pepe estaba tranquilamente en el salón y, de pronto, sintió un dolor justo debajo del pecho, que no podía ni respirar, como si ＿＿＿ un ataque de corazón. Llamamos enseguida a la ambulancia y lo llevamos al hospital.",
    "o": [
     "fuera",
     "es",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "El Titicaca es el lago navegable más alto del mundo con una ＿＿＿ media de 3.812 metros sobreel nivel del mar.",
+   "q": "El Titicaca es el lago navegable más alto del mundo con una ＿＿＿ media de 3.812 metros sobre el nivel del mar.",
    "o": [
     "extensión",
     "anchura",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Es importante que guardes bien ＿＿＿ junto al ticket de tax free si quieres solicitar la devoluciónde impuestos en un aeropuerto extranjero.",
+   "q": "Es importante que guardes bien ＿＿＿ junto al ticket de tax free si quieres solicitar la devolución de impuestos en un aeropuerto extranjero.",
    "o": [
     "el recibo",
     "el pedido",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "La dieta mediterránea es una dieta ＿＿＿ y sana y es Patrimonio Cultural Inmaterial de laHumanidad.",
+   "q": "La dieta mediterránea es una dieta ＿＿＿ y sana y es Patrimonio Cultural Inmaterial de la Humanidad.",
    "o": [
     "indigesta",
     "equilibrada",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Cuando están cerca de su destino, el piloto les dice que se ＿＿＿ los cinturones de seguridadpara ＿＿＿ .",
+   "q": "Cuando están cerca de su destino, el piloto les dice que se ＿＿＿ los cinturones de seguridad para ＿＿＿ .",
    "o": [
     "quiten / descargar",
     "cubran / embarcar",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Ayer hizo un tiempo espléndido, pero cómo ＿＿＿ hoy, tal y como predijeron los pronósticos deltiempo.",
+   "q": "Ayer hizo un tiempo espléndido, pero cómo ＿＿＿ hoy, tal y como predijeron los pronósticos del tiempo.",
    "o": [
     "ha llovido",
     "hace calor",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "En general, los controles de seguridad son algunas de las medidas que se han tomado para garantizarla seguridad y que no pasen materiales ＿＿＿ a un vuelo.",
+   "q": "En general, los controles de seguridad son algunas de las medidas que se han tomado para garantizar la seguridad y que no pasen materiales ＿＿＿ a un vuelo.",
    "o": [
     "pesados",
     "sólidos",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Por motivo de seguridad los teléfonos móviles deberán permanecer ＿＿＿ desde el cierre de laspuertas hasta su apertura en el aeropuerto de destino.",
+   "q": "Por motivo de seguridad los teléfonos móviles deberán permanecer ＿＿＿ desde el cierre de las puertas hasta su apertura en el aeropuerto de destino.",
    "o": [
     "encendidos",
     "enchufados",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Si te roban el pasaporte en el extranjero, en primer lugar tienes que acudir ＿＿＿ a denunciar elrobo.",
+   "q": "Si te roban el pasaporte en el extranjero, en primer lugar tienes que acudir ＿＿＿ a denunciar el robo.",
    "o": [
     "a un ayuntamiento",
     "a una comisaría",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "es el dinero extra que una persona deja como muestra de satisfacción por el servicio que harecibido en determinados lugares como restaurantes u hoteles durante su estancia.",
+   "q": "es el dinero extra que una persona deja como muestra de satisfacción por el servicio que ha recibido en determinados lugares como restaurantes u hoteles durante su estancia.",
    "o": [
     "La propiedad",
     "El prejuicio",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Cada ＿＿＿ tiene derecho a llevar consigo una maleta y un maletín o bolso de mano, siempre queno exceda de las medidas 70 × 50 × 25 cm.",
+   "q": "Cada ＿＿＿ tiene derecho a llevar consigo una maleta y un maletín o bolso de mano, siempre que no exceda de las medidas 70 × 50 × 25 cm.",
    "o": [
     "pasajero",
     "conductor",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Según el texto, ＿＿＿ es una construcción arquitectónica que hicieron los musulmanes en laPenínsula.",
+   "q": "Según el texto, ＿＿＿ es una construcción arquitectónica que hicieron los musulmanes en la Península.",
    "o": [
     "La Catedral de León",
     "El Acueducto de Segovia",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Según el texto, ＿＿＿ es una de las aportaciones culturales que dejaron los musulmanes en laPenínsula.",
+   "q": "Según el texto, ＿＿＿ es una de las aportaciones culturales que dejaron los musulmanes en la Península.",
    "o": [
     "la pintura religiosa",
     "la formación de palabras en español",

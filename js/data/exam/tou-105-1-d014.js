@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Từ ngày 1/11/2015, Đài Loan đã ＿＿＿ điều kiện xét cấp thị thực cho các đoàn khách du lịch chất lượngcao của Việt Nam.",
+   "q": "Từ ngày 1/11/2015, Đài Loan đã ＿＿＿ điều kiện xét cấp thị thực cho các đoàn khách du lịch chất lượng cao của Việt Nam.",
    "o": [
     "nới lỏng",
     "gia hạn",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Từ năm 1987, quan hệ hợp tác kinh tế giữa Việt Nam và Đài Loan ＿＿＿ phát triển, thương mại songphương đã tăng trưởng 27 lần.",
+   "q": "Từ năm 1987, quan hệ hợp tác kinh tế giữa Việt Nam và Đài Loan ＿＿＿ phát triển, thương mại song phương đã tăng trưởng 27 lần.",
    "o": [
     "không ngoài",
     "không sao",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Theo quan niệm “Tam nhân đồng hành tất tổn nhất nhân.”, cho nên người Việt hay kiêng chụp ảnhngười.",
+   "q": "Theo quan niệm “Tam nhân đồng hành tất tổn nhất nhân.”, cho nên người Việt hay kiêng chụp ảnh người.",
    "o": [
     "ba",
     "bốn",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Tập quán sinh hoạt của người Đài Loan không cầu kỳ, có nhiều nét ＿＿＿ gần gũi với sinh hoạt của ngườiViệt Nam.",
+   "q": "Tập quán sinh hoạt của người Đài Loan không cầu kỳ, có nhiều nét ＿＿＿ gần gũi với sinh hoạt của người Việt Nam.",
    "o": [
     "tương trợ",
     "tương đồng",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Số 8 là con số tượng trưng cho sự thịnh vượng theo văn hóa của người Hoa, ＿＿＿ tòa tháp Taipei 101cũng được thiết kế với rất nhiều chi tiết chỉ đạt đến hay dừng lại ở con số may mắn này.",
+   "q": "Số 8 là con số tượng trưng cho sự thịnh vượng theo văn hóa của người Hoa, ＿＿＿ tòa tháp Taipei 101 cũng được thiết kế với rất nhiều chi tiết chỉ đạt đến hay dừng lại ở con số may mắn này.",
    "o": [
     "bởi vì",
     "vì vậy",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Với những du khách muốn cảm nhận không khí trong lành của bầu trời tại thành phố Đài Bắc, tại tầng 91của tòa tháp Taipei 101 là khu vực quan sát ngoài trời, ＿＿＿ không như đài quan sát tại tầng 89, khu quansát ngoài trời này chỉ mở cửa cho du khách trong điều kiện thời tiết cho phép mà thôi.",
+   "q": "Với những du khách muốn cảm nhận không khí trong lành của bầu trời tại thành phố Đài Bắc, tại tầng 91 của tòa tháp Taipei 101 là khu vực quan sát ngoài trời, ＿＿＿ không như đài quan sát tại tầng 89, khu quan sát ngoài trời này chỉ mở cửa cho du khách trong điều kiện thời tiết cho phép mà thôi.",
    "o": [
     "hơn nữa",
     "mà còn",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Sau một thời gian dài đi vào hoạt động, hiện nay tòa tháp Taipei 101 ＿＿＿ là điểm đến mua sắm, thamquan của du khách ＿＿＿ được biết đến như một trung tâm ẩm thực nổi tiếng tại thành phố Đài Bắc.",
+   "q": "Sau một thời gian dài đi vào hoạt động, hiện nay tòa tháp Taipei 101 ＿＿＿ là điểm đến mua sắm, tham quan của du khách ＿＿＿ được biết đến như một trung tâm ẩm thực nổi tiếng tại thành phố Đài Bắc.",
    "o": [
     "mặc dù/nhưng",
     "hễ/thì",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Phải khâm phục chính phủ Đài Loan quản lý và phát triển du lịch rất khoa học, ＿＿＿ biết giữ vẻ đẹp tựnhiên nhưng cũng ＿＿＿ biết xây dựng, phát triển sao cho khoa học.",
+   "q": "Phải khâm phục chính phủ Đài Loan quản lý và phát triển du lịch rất khoa học, ＿＿＿ biết giữ vẻ đẹp tự nhiên nhưng cũng ＿＿＿ biết xây dựng, phát triển sao cho khoa học.",
    "o": [
     "một là/hai là",
     "không những/mà còn",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Hồ Nhật Nguyệt là hồ tự nhiên lớn nhất của Đài Loan, nằm trên vùng cao nguyên, ＿＿＿ mặt biển khoảnghơn 700m, thuộc huyện Nam Đầu, miền Trung Đài Loan.",
+   "q": "Hồ Nhật Nguyệt là hồ tự nhiên lớn nhất của Đài Loan, nằm trên vùng cao nguyên, ＿＿＿ mặt biển khoảng hơn 700m, thuộc huyện Nam Đầu, miền Trung Đài Loan.",
    "o": [
     "gần",
     "cách",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "“Anh hướng dẫn viên này rất hoạt bát, nói chuyện rất vui vẻ, lúc nào cũng làm cho chúng tôi cười thoảimái, chúng tôi đều thích anh ấy.”, từ câu này chúng ta được biết anh ấy là người:",
+   "q": "“Anh hướng dẫn viên này rất hoạt bát, nói chuyện rất vui vẻ, lúc nào cũng làm cho chúng tôi cười thoải mái, chúng tôi đều thích anh ấy.”, từ câu này chúng ta được biết anh ấy là người:",
    "o": [
     "Hài hước",
     "Kiêu ngạo",
@@ -875,10 +875,10 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "type": "single",
    "q": "有不少人認為，想到處去旅遊、吃餐廳、睡高級飯店，就當導遊吧。",
    "o": [
-    "Có không ít người nghĩ rằng, muốn đi du lịch đó đây, ăn nhà hàng, ngủ khách sạn cao cấp thì hãy làmHướng dẫn viên du lịch.",
-    "Có thiếu người cho rằng, muốn đi du lịch đó đây, ăn nhà hàng, ngủ khách sạn cao cấp thì hãy làm Hướngdẫn viên du lịch.",
-    "Không có nhiều người nghĩ rằng, muốn đi du lịch đó đây, ăn nhà hàng, ngủ khách sạn cao cấp thì hãylàm Hướng dẫn viên du lịch.",
-    "Không có người cho rằng, muốn đi du lịch đó đây, ăn nhà hàng, ngủ khách sạn cao cấp thì hãy làmHướng dẫn viên du lịch."
+    "Có không ít người nghĩ rằng, muốn đi du lịch đó đây, ăn nhà hàng, ngủ khách sạn cao cấp thì hãy làm Hướng dẫn viên du lịch.",
+    "Có thiếu người cho rằng, muốn đi du lịch đó đây, ăn nhà hàng, ngủ khách sạn cao cấp thì hãy làm Hướng dẫn viên du lịch.",
+    "Không có nhiều người nghĩ rằng, muốn đi du lịch đó đây, ăn nhà hàng, ngủ khách sạn cao cấp thì hãy làm Hướng dẫn viên du lịch.",
+    "Không có người cho rằng, muốn đi du lịch đó đây, ăn nhà hàng, ngủ khách sạn cao cấp thì hãy làm Hướng dẫn viên du lịch."
    ],
    "a": 0,
    "exp": "✅ (A) 「Có không ít người」即「有不少人」，是越南語常見的雙重否定表肯定用法；「nghĩ rằng」意為「認為」，全句與中文「有不少人認為……」完全對應。\n❌ (B) 「Có thiếu người」語意為「缺人」，並非「不少人」，與原意不符。\n❌ (C) 「Không có nhiều người」是「沒有很多人」，意思正好相反。\n❌ (D) 「Không có người」是「沒有人」，與「有不少人」完全相反。\n📚 出處：越南語雙重否定「không ít」表「不少」之句型（基礎越南語語法）"
@@ -985,12 +985,12 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "là / huyện Bình Đông / một rừng núi / vùng / rộng lớn / và / xanh tươi / kho tàng / còn là / lịch sử / tại / ĐàiLoan / miền nam",
+   "q": "là / huyện Bình Đông / một rừng núi / vùng / rộng lớn / và / xanh tươi / kho tàng / còn là / lịch sử / tại / Đài Loan / miền nam",
    "o": [
-    "Huyện Bình Đông là một vùng rừng núi xanh tươi và còn là rộng lớn kho tàng lịch sử tại miền nam ĐàiLoan.",
-    "Huyện Bình Đông là một vùng rừng núi xanh tươi rộng lớn và còn là kho tàng lịch sử tại miền nam ĐàiLoan.",
-    "Bình Đông Huyện là một vùng xanh tươi rừng núi rộng lớn còn là và lịch sử kho tàng tại miền nam ĐàiLoan.",
-    "Huyện Bình Đông là một vùng rừng núi xanh tươi rộng lớn và còn là kho tàng lịch sử tại Đài Loan miềnnam."
+    "Huyện Bình Đông là một vùng rừng núi xanh tươi và còn là rộng lớn kho tàng lịch sử tại miền nam Đài Loan.",
+    "Huyện Bình Đông là một vùng rừng núi xanh tươi rộng lớn và còn là kho tàng lịch sử tại miền nam Đài Loan.",
+    "Bình Đông Huyện là một vùng xanh tươi rừng núi rộng lớn còn là và lịch sử kho tàng tại miền nam Đài Loan.",
+    "Huyện Bình Đông là một vùng rừng núi xanh tươi rộng lớn và còn là kho tàng lịch sử tại Đài Loan miền nam."
    ],
    "a": 1,
    "exp": "✅ (B) 語序為「Huyện Bình Đông là một vùng rừng núi xanh tươi rộng lớn」（屏東縣是廣大翠綠的山林地區）＋「và còn là kho tàng lịch sử tại miền nam Đài Loan」（也是南台灣的歷史寶庫），語意與語序皆正確。\n❌ (A) 「còn là rộng lớn kho tàng」語序錯亂，「rộng lớn」位置錯誤。\n❌ (C) 「Bình Đông Huyện」語序錯誤，且「còn là và lịch sử kho tàng」結構破碎。\n❌ (D) 地名「miền nam Đài Loan」語序顛倒為「Đài Loan miền nam」。\n📚 出處：越南語形容詞修飾語序及屏東縣觀光介紹（觀光越南語、台灣地理）"

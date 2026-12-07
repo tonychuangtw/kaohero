@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['jud-112-1-judb002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The bank files a lawsuit against Jack because he has fallen behind with his ＿＿＿ payments for more than 6months.",
+   "q": "The bank files a lawsuit against Jack because he has fallen behind with his ＿＿＿ payments for more than 6 months.",
    "o": [
     "mortgage",
     "management",

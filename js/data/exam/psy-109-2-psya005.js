@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['psy-109-2-psya005'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "以興奮劑藥物（stimulant medication）治療注意力不足／過動症（attention-deficit/hyperactivitydisorder, ADHD）兒童，下列何者不是其可能會出現的副作用？",
+   "q": "以興奮劑藥物（stimulant medication）治療注意力不足／過動症（attention-deficit/hyperactivity disorder, ADHD）兒童，下列何者不是其可能會出現的副作用？",
    "o": [
     "食慾減退",
     "體重減輕",

@@ -21,7 +21,7 @@ window.APP_EXAM_PAPERS['aud-105-2-aud4'] = {
    "type": "single",
    "q": "關於可接受噪音值（acceptable noise level, ANL）的敘述，下列何者錯誤？",
    "o": [
-    "ANL 是個案的最舒適值（most comfortable level, MCL）減去願意忍耐的背景噪音值（backgroundnoise level, BNL）的結果",
+    "ANL 是個案的最舒適值（most comfortable level, MCL）減去願意忍耐的背景噪音值（background noise level, BNL）的結果",
     "ANL 施測所需的時間通常不需要很久",
     "ANL 需要在佩戴助聽器的情況下才能施測，是一個很好的助聽器驗證工具",
     "可用於臨床上預測助聽器佩戴時間的長短"
@@ -487,7 +487,7 @@ window.APP_EXAM_PAPERS['aud-105-2-aud4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "關於助聽器的壓縮閾值（knee point）和壓縮比（compression ratio），下列何者最符合 WDRC（WideDynamic Range Compression）助聽器的特性？",
+   "q": "關於助聽器的壓縮閾值（knee point）和壓縮比（compression ratio），下列何者最符合 WDRC（Wide Dynamic Range Compression）助聽器的特性？",
    "o": [
     "高壓縮閾值及高壓縮比",
     "低壓縮閾值及高壓縮比",

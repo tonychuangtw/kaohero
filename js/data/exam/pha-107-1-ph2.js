@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "有關benzoic acid與cinnamic acid兩化合物之敘述，下列何者錯誤？（benzoic acid ；cinnamicacid ）",
+   "q": "有關benzoic acid與cinnamic acid兩化合物之敘述，下列何者錯誤？（benzoic acid ；cinnamic acid ）",
    "o": [
     "此兩化合物皆含發色團（chromophore）",
     "此兩化合物之電子遷移主要為π→π*",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關原子發散光譜測定法（atomic emission spectrophotometry, AES）和原子吸收光譜測定法（atomicabsorption spectrophotometry, AAS）之敘述，下列何者錯誤？",
+   "q": "有關原子發散光譜測定法（atomic emission spectrophotometry, AES）和原子吸收光譜測定法（atomic absorption spectrophotometry, AAS）之敘述，下列何者錯誤？",
    "o": [
     "AAS的靈敏度較AES高",
     "AES的應用範圍較小",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "①Acetonitrile ②water ③tetrahydrofuran ④methanol用於逆相液相層析法，其溶劑強度（solventstrength）由大至小順序為何？",
+   "q": "①Acetonitrile ②water ③tetrahydrofuran ④methanol用於逆相液相層析法，其溶劑強度（solvent strength）由大至小順序為何？",
    "o": [
     "①③④②",
     "②①④③",

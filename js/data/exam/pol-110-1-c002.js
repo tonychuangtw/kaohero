@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c002'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "The Nobel Prize is _____ annually for achievements in the fields of physics, chemistry, medicine, literature, peaceand economics.",
+   "q": "The Nobel Prize is _____ annually for achievements in the fields of physics, chemistry, medicine, literature, peace and economics.",
    "o": [
     "awarded",
     "rewarded",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c002'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "The Ganges in India is considered the world’s most _____ river, where the spirit of Goddess Ganga lives and peoplecan wash away their sins.",
+   "q": "The Ganges in India is considered the world’s most _____ river, where the spirit of Goddess Ganga lives and people can wash away their sins.",
    "o": [
     "allergic",
     "corrupted",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "In _____ of St. Patrick’s Day, many restaurants will offer green food or drinks, or even ask their staff to dress ingreen.",
+   "q": "In _____ of St. Patrick’s Day, many restaurants will offer green food or drinks, or even ask their staff to dress in green.",
    "o": [
     "terms",
     "place",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c002'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "The former mayor admitted his drinking problem and announced he would _____ from public life while seekingmedical treatment.",
+   "q": "The former mayor admitted his drinking problem and announced he would _____ from public life while seeking medical treatment.",
    "o": [
     "withdraw",
     "release",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c002'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "An organization was established to examine the relationship between _____ students and suicide to preventself-harm among the talented youngsters.",
+   "q": "An organization was established to examine the relationship between _____ students and suicide to prevent self-harm among the talented youngsters.",
    "o": [
     "gifted",
     "poetic",

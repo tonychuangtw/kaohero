@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "有關裝全靜脈營養輸液的軟袋（TPN bags），下列敘述何者正確？〔註：EVA: ethylvinylacetate；PVC:polyvinyl chloride〕",
+   "q": "有關裝全靜脈營養輸液的軟袋（TPN bags），下列敘述何者正確？〔註：EVA: ethylvinylacetate；PVC: polyvinyl chloride〕",
    "o": [
     "TPN bags 可由單層 EVA 製成",
     "IV fat emulsion 會使 plasticizer 由 EVA bag 漏出",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於美國 Institute for Safe Medication Practices 定義之 high alert medications foracute care settings？",
+   "q": "下列何者不屬於美國 Institute for Safe Medication Practices 定義之 high alert medications for acute care settings？",
    "o": [
     "methotrexate 2.5 mg/tab",
     "potassium chloride 600 mg/tab",
@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "70 歲江先生，因 COPD 使用 ipratropium 3 puffs QID、albuterol 2 puffs PRN 及 theophylline SR 200 mgQ12H PO。日前因 prostatitis 服用 ciprofloxacin 500 mg Q12H，3 天後，出現噁心及心悸等症狀。引起這些副作用最可能的原因為何？",
+   "q": "70 歲江先生，因 COPD 使用 ipratropium 3 puffs QID、albuterol 2 puffs PRN 及 theophylline SR 200 mg Q12H PO。日前因 prostatitis 服用 ciprofloxacin 500 mg Q12H，3 天後，出現噁心及心悸等症狀。引起這些副作用最可能的原因為何？",
    "o": [
     "ciprofloxacin 抑制 ipratropium 代謝",
     "ciprofloxacin 增加 albuterol 代謝",

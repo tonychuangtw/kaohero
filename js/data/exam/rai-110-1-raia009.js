@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raia009'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "令 f ( t ) = cos ( π t ) δ ( t − 1) ，其 中 δ ( t ) 為 脈衝函數 (impulse function)， f ( t ) 的 拉 氏轉換 (Laplacetransform)為何？",
+   "q": "令 f ( t ) = cos ( π t ) δ ( t − 1) ，其 中 δ ( t ) 為 脈衝函數 (impulse function)， f ( t ) 的 拉 氏轉換 (Laplace transform)為何？",
    "o": [
     "−e− s",
     "e−s",
@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raia009'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "設 X 為一具有常態分布(normal distribution)的連續隨機變數，其平均值(mean)為 1，標準差(standarddeviation)為 2。若將其標準化為平均值為 0，標準差為 1 的標準常態分布(standard normaldistribution)，對應的隨機變數為 Z。則 X 和 Z 的關係式為何？",
+   "q": "設 X 為一具有常態分布(normal distribution)的連續隨機變數，其平均值(mean)為 1，標準差(standard deviation)為 2。若將其標準化為平均值為 0，標準差為 1 的標準常態分布(standard normal distribution)，對應的隨機變數為 Z。則 X 和 Z 的關係式為何？",
    "o": [
     "",
     "",

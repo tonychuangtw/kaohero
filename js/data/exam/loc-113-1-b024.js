@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b024'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "若執行下列的 Python 程式碼，螢幕上的輸出結果依序為何？name1 = \"Alice\"name2 = \"Bob\"if name1 == \"\" or \"user\":print(\"True\")else:print(\"False\")if name2 == \"Bob\" and \"Alice\":print(\"True\")else:print(\"False\")",
+   "q": "若執行下列的 Python 程式碼，螢幕上的輸出結果依序為何？name1 = \"Alice\"name2 = \"Bob\"if name1 == \"\" or \"user\": print(\"True\")else:print(\"False\")if name2 == \"Bob\" and \"Alice\": print(\"True\")else:print(\"False\")",
    "o": [
     "True True",
     "True False",

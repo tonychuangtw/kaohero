@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['jud-104-1-judc002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Labor groups ＿＿＿ a protest at the American Institute in Taiwan against US support of Israel amid theIsrael-Hamas conflict.",
+   "q": "Labor groups ＿＿＿ a protest at the American Institute in Taiwan against US support of Israel amid the Israel-Hamas conflict.",
    "o": [
     "celebrated",
     "exchanged",
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['jud-104-1-judc002'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Entrepreneurs possess ＿＿＿ that many workers do not have, such as being creative, self-motivated, and passionatein what they are doing.",
+   "q": "Entrepreneurs possess ＿＿＿ that many workers do not have, such as being creative, self-motivated, and passionate in what they are doing.",
    "o": [
     "quantities",
     "qualities",

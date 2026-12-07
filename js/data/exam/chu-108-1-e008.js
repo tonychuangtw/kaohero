@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e008'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "處理少年犯的 4Ds 原則是：①去機構化（deinstitutionalization） ②轉向（diversion） ③適法程序（dueprocess） ④除罪化（decriminalization）。其中，與社區處遇較為相關的原則是下列何者？",
+   "q": "處理少年犯的 4Ds 原則是：①去機構化（deinstitutionalization） ②轉向（diversion） ③適法程序（due process） ④除罪化（decriminalization）。其中，與社區處遇較為相關的原則是下列何者？",
    "o": [
     "①②",
     "②③",

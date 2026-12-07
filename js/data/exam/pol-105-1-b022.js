@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b022'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "學者柏曼與笛爾（L. Bolman and T. Deal）認為可以從四個方面來討論組織目標的達成，其中「表徵模式」 （Symbolicframe）係屬下列何種組織分析途徑？",
+   "q": "學者柏曼與笛爾（L. Bolman and T. Deal）認為可以從四個方面來討論組織目標的達成，其中「表徵模式」 （Symbolic frame）係屬下列何種組織分析途徑？",
    "o": [
     "組織社會分析途徑",
     "組織文化分析途徑",

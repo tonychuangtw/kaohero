@@ -36,7 +36,7 @@ window.APP_EXAM_PAPERS['slp-112-2-slp4'] = {
    "q": "關於聲帶肌（thyroarytenoid muscle）的敘述，下列何者正確？",
    "o": [
     "此肌肉收縮時，使得聲帶本體（body）張力提升，增加聲帶長度",
-    "一般而言此肌肉分成三束，分別為 thyromuscularis、thyrovocalis pars recta，以及 thyrovocalis parsoblique",
+    "一般而言此肌肉分成三束，分別為 thyromuscularis、thyrovocalis pars recta，以及 thyrovocalis pars oblique",
     "聲帶肌中的 thyromuscularis 主要由慢縮肌（slow twitch fibers）組成，主要負責聲帶向中靠攏（adduction）的動作",
     "此肌肉連結甲狀軟骨（thyroid cartilage）及杓狀軟骨（arytenoid cartilage ），並由喉返神經（recurrentlaryngeal nerve ）支配"
    ],
@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['slp-112-2-slp4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "一位 30 歲男性嗓音異常患者，3 個月前當上主管後，逐漸出現發聲困難且音調過低。該患者最近都會使用較低沉的嗓音和員工說話，喉內視鏡檢查無明顯聲帶病變。下列那些治療法最適當？①嗓音心理治療法（psychogenic voice therapy） ②嗓音生理治療法（physiologic voice therapy） ③嗓音症狀治療法（symptomatic voice therapy） ④嗓音衛教治療法（hygienic voice therapy） ⑤LSVT（Lee SilvermanVoice Treatment）",
+   "q": "一位 30 歲男性嗓音異常患者，3 個月前當上主管後，逐漸出現發聲困難且音調過低。該患者最近都會使用較低沉的嗓音和員工說話，喉內視鏡檢查無明顯聲帶病變。下列那些治療法最適當？①嗓音心理治療法（psychogenic voice therapy） ②嗓音生理治療法（physiologic voice therapy） ③嗓音症狀治療法（symptomatic voice therapy） ④嗓音衛教治療法（hygienic voice therapy） ⑤LSVT（Lee Silverman Voice Treatment）",
    "o": [
     "①③⑤",
     "②③④",

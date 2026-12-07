@@ -225,7 +225,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "在實證醫學中，不同的研究方法有不同的可信度，我們稱之為證據等級（level ofevidence），若是研究品質良好的多中心隨機控制試驗（multi-center randomized controltrial），其所產生的證據等級為何？",
+   "q": "在實證醫學中，不同的研究方法有不同的可信度，我們稱之為證據等級（level of evidence），若是研究品質良好的多中心隨機控制試驗（multi-center randomized control trial），其所產生的證據等級為何？",
    "o": [
     "level one",
     "level two",
@@ -462,7 +462,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何種方法產生之氧氣，可以符合美國國家食品藥物管理局（US Food and DrugAdministration）要求之純氧標準？",
+   "q": "下列何種方法產生之氧氣，可以符合美國國家食品藥物管理局（US Food and Drug Administration）要求之純氧標準？",
    "o": [
     "過濾及壓縮大氣中之空氣",
     "利用分子濾網之過濾",
@@ -656,7 +656,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為一氧化碳中毒（CO intoxication）採用高壓氧治療之條件？①History ofunconsciousness ②Neuropsychiatric abnormalities ③Cardiac instability or ischemia④HGB CO ≧ 35％ （Lower levels for children and pregnant women） ⑤HGB CO ≧25％ （Lower levels for children and pregnant women）",
+   "q": "下列何者為一氧化碳中毒（CO intoxication）採用高壓氧治療之條件？①History of unconsciousness ②Neuropsychiatric abnormalities ③Cardiac instability or ischemia④HGB CO ≧ 35％ （Lower levels for children and pregnant women） ⑤HGB CO ≧25％ （Lower levels for children and pregnant women）",
    "o": [
     "僅①②③④",
     "僅①②③⑤",
@@ -767,7 +767,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "對 heat and moisture exchangers（HMEs）產品的規範，下列何者符合 internationalorganization for standardization（ISO）的標準？①接頭為標準孔徑 ②可捕捉病患 ＞ 50％的吐氣濕氣 ③順應性高 ④重量輕 ⑤提供 30 mg/L 之絕對濕度",
+   "q": "對 heat and moisture exchangers（HMEs）產品的規範，下列何者符合 international organization for standardization（ISO）的標準？①接頭為標準孔徑 ②可捕捉病患 ＞ 50％的吐氣濕氣 ③順應性高 ④重量輕 ⑤提供 30 mg/L 之絕對濕度",
    "o": [
     "僅①③④⑤",
     "僅①④⑤",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Bitte beachten Sie das Rauchverbot im Hotel. Rauchen ist ausschließlich in den dafür vorgesehenenRaucherzonen ＿＿＿ .",
+   "q": "Bitte beachten Sie das Rauchverbot im Hotel. Rauchen ist ausschließlich in den dafür vorgesehenen Raucherzonen ＿＿＿ .",
    "o": [
     "ergelaubt",
     "erlauben",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "die Reiseleiterin gestern über die Geschichte der Burg erzählte, plauderte Frau Wang immermit Frau Chang.",
+   "q": "die Reiseleiterin gestern über die Geschichte der Burg erzählte, plauderte Frau Wang immer mit Frau Chang.",
    "o": [
     "Während",
     "Woher",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Entschuldigung! Ich kann leider das Mindesthaltbarkeitsdatum nicht finden. Können Sie mir bittesagen, ＿＿＿ die Pralinen noch haltbar sind?",
+   "q": "Entschuldigung! Ich kann leider das Mindesthaltbarkeitsdatum nicht finden. Können Sie mir bitte sagen, ＿＿＿ die Pralinen noch haltbar sind?",
    "o": [
     "wie viel",
     "wie oft",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Am Flughafen gibt es ein Problem. Ein Reiseteilnehmer stellt bei der Passkontrolle fest, dass erseinen Reisepass ＿＿＿ .",
+   "q": "Am Flughafen gibt es ein Problem. Ein Reiseteilnehmer stellt bei der Passkontrolle fest, dass er seinen Reisepass ＿＿＿ .",
    "o": [
     "vergegessen hat",
     "vergessen hat",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Beim Einsteigen ins Flugzeug ＿＿＿ , dass drei Mitglieder Ihrer Reisegruppe fehlen. Plötzlichkommen sie angerannt. Es ＿＿＿ , dass die drei zu lange im Duty-free-Shop waren.",
+   "q": "Beim Einsteigen ins Flugzeug ＿＿＿ , dass drei Mitglieder Ihrer Reisegruppe fehlen. Plötzlich kommen sie angerannt. Es ＿＿＿ , dass die drei zu lange im Duty-free-Shop waren.",
    "o": [
     "stellt sich heraus … stellt Sie fest",
     "stellt Sie heraus … stellen sich fest",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Einige Mitglieder Ihrer Reisegruppe behaupten, die Zimmer im Hotel ＿＿＿ die schlechtestenHotelzimmer, die sie je gesehen ＿＿＿ !",
+   "q": "Einige Mitglieder Ihrer Reisegruppe behaupten, die Zimmer im Hotel ＿＿＿ die schlechtesten Hotelzimmer, die sie je gesehen ＿＿＿ !",
    "o": [
     "sein … hatten",
     "seien … hätten",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "In Bayern erzählen Sie Ihrer Reisegruppe: „Eine bekannte bayerische Spezialität istLeberkäse. ＿＿＿ seines Namens enthält der traditionelle Leberkäse aber gar keinen Käse!“",
+   "q": "In Bayern erzählen Sie Ihrer Reisegruppe: „Eine bekannte bayerische Spezialität ist Leberkäse. ＿＿＿ seines Namens enthält der traditionelle Leberkäse aber gar keinen Käse!“",
    "o": [
     "Wegen",
     "Obwohl",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Auf dem Programm steht ein Besuch im Englischen Garten in München, aber es regnet heftig. Siesagen daher zu Ihrer Reisegruppe: „Es regnet ＿＿＿ , aber wir gehen ＿＿＿ in den EnglischenGarten.“",
+   "q": "Auf dem Programm steht ein Besuch im Englischen Garten in München, aber es regnet heftig. Sie sagen daher zu Ihrer Reisegruppe: „Es regnet ＿＿＿ , aber wir gehen ＿＿＿ in den Englischen Garten.“",
    "o": [
     "zwar … trotzdem",
     "trotzdem … dennoch",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Auf der Busfahrt nach Heidelberg geraten Sie in einen Verkehrsstau. Unglücklicherweise dauert esüber eine Stunde, bis sich der Stau ＿＿＿ .",
+   "q": "Auf der Busfahrt nach Heidelberg geraten Sie in einen Verkehrsstau. Unglücklicherweise dauert es über eine Stunde, bis sich der Stau ＿＿＿ .",
    "o": [
     "verschwindet",
     "auflöst",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Der Bus hält an einer Autobahnraststätte. Sie informieren die Reisegruppe, dass alle dorteine ＿＿＿ Pause machen werden.",
+   "q": "Der Bus hält an einer Autobahnraststätte. Sie informieren die Reisegruppe, dass alle dort eine ＿＿＿ Pause machen werden.",
    "o": [
     "halbstündigen",
     "halbstündiger",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Nach der Ankunft am Hotel muss jedes Mitglied der Reisegruppe ＿＿＿ Gepäck selbst aufsZimmer bringen.",
+   "q": "Nach der Ankunft am Hotel muss jedes Mitglied der Reisegruppe ＿＿＿ Gepäck selbst aufs Zimmer bringen.",
    "o": [
     "seine",
     "ihr",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "In Deutschland muss Peter unbedingt seine Eltern in Taipei anrufen. Sie sagen ihm, dass erzuerst ＿＿＿ für Taiwan wählen muss.",
+   "q": "In Deutschland muss Peter unbedingt seine Eltern in Taipei anrufen. Sie sagen ihm, dass er zuerst ＿＿＿ für Taiwan wählen muss.",
    "o": [
     "die internationale Vorwahl",
     "die nationale Vorwahl",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Am Morgen einer geplanten Schiffsfahrt auf dem Rhein regnete es, aber ＿＿＿ hörte der Regenbald auf.",
+   "q": "Am Morgen einer geplanten Schiffsfahrt auf dem Rhein regnete es, aber ＿＿＿ hörte der Regen bald auf.",
    "o": [
     "dummerweise",
     "unglücklicherweise",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Sie klären Ihre Reisegruppe darüber auf, dass man in Deutschland immer Bargeld bei sich habensollte, da viele Geschäfte ＿＿＿ .",
+   "q": "Sie klären Ihre Reisegruppe darüber auf, dass man in Deutschland immer Bargeld bei sich haben sollte, da viele Geschäfte ＿＿＿ .",
    "o": [
     "alle Kreditkarten produzieren",
     "keine Kreditkarten haben",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Beim Einkauf in einem Souvenirladen sagt ein Mitglied Ihrer Reisegruppe: „Hier ist aber alles vielteurer ＿＿＿ in Taiwan!“",
+   "q": "Beim Einkauf in einem Souvenirladen sagt ein Mitglied Ihrer Reisegruppe: „Hier ist aber alles viel teurer ＿＿＿ in Taiwan!“",
    "o": [
     "wie",
     "mehr",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Als Sie nach einer Reise bei starkem Regen durch die Frankfurter Innenstadt gingen, sagte IhrFreund: „Hier regnet es ja so oft ＿＿＿ in Taiwan!“",
+   "q": "Als Sie nach einer Reise bei starkem Regen durch die Frankfurter Innenstadt gingen, sagte Ihr Freund: „Hier regnet es ja so oft ＿＿＿ in Taiwan!“",
    "o": [
     "und lange",
     "wie",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Während des Abendessens können alle Teilnehmer verschiedene Biersorten probieren. Der Chefsagt: „ ＿＿＿ 16. Jahrhundert werden alle Biere in Deutschland nach den gleichen Regelnhergestellt.“",
+   "q": "Während des Abendessens können alle Teilnehmer verschiedene Biersorten probieren. Der Chef sagt: „ ＿＿＿ 16. Jahrhundert werden alle Biere in Deutschland nach den gleichen Regeln hergestellt.“",
    "o": [
     "Seit das",
     "Seit dem",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Beim Check-in am Flughafen werden Sie gefragt: „Möchten Sie einen Fensterplatz oder einenPlatz ＿＿＿ ?“",
+   "q": "Beim Check-in am Flughafen werden Sie gefragt: „Möchten Sie einen Fensterplatz oder einen Platz ＿＿＿ ?“",
    "o": [
     "im Gang",
     "auf dem Gang",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Während Sie am Gate auf das Einsteigen für den Rückflug warten, hören Sie plötzlich die folgendeDurchsage: „Wir bedauern, Ihnen mitteilen zu müssen, dass der Flug nach Taipei ＿＿＿ .“",
+   "q": "Während Sie am Gate auf das Einsteigen für den Rückflug warten, hören Sie plötzlich die folgende Durchsage: „Wir bedauern, Ihnen mitteilen zu müssen, dass der Flug nach Taipei ＿＿＿ .“",
    "o": [
     "sich ausfüllt",
     "verloren wurden",
@@ -1063,7 +1063,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
     "Der DAAD hat die Umfrage durchgeführt.",
     "Die Bauer verkaufen frisches Gemüse auf dem Markt.",
     "In Europa kaufen 58% im Supermarkt ein.",
-    "50% der Deutschen kaufen Lebensmittel aus der Region.Eine E-MailLiebe Lea,"
+    "50% der Deutschen kaufen Lebensmittel aus der Region. Eine E-MailLiebe Lea,"
    ],
    "a": 0,
    "psg": "„Einkaufen? Wo?–typisch deutsch?“ Wie wichtig sind den Deutschen Preis und Qualität des Essens? Wo kaufen sie ein?Worauf achten sie beim Kauf ihrer Lebensmittel? Das Markt- und Meinungsforschungsinstitut Forsa hat dazu eine Umfrage durchgeführt (2014: Gesunde Ernährung). In kaum einem Land in Europa sind Discounter so beliebt wie in Deutschland. 32% aller Deutschen kaufen ihre Lebensmittel dort. Noch mehr, 58% kaufen im Supermarkt ein, wo größeres Warensortiment, ansprechendere Warenpräsentation und größere Verkaufsfläche angeboten werden. Darüber hinaus wollen Deutsche die Qualität auf dem Tisch: Für 22% der Deutschen sind frische Lebensmittel wichtig, 13% wollen beim Essen Bio-Qualität und jeder zweite möchte Lebensmittel aus der Region kaufen. Kaufen also viele Deutsche frisches Gemüse beim Bauern auf dem Markt? Oder Bio-Obst im Bioladen? Nein, der Preis scheint wichtiger zu sein. 80% der Deutschen achten auf aktuelle Sonderangebote, 46% auf einen niedrigen Preis. Nur 2% kaufen ihr Essen im Bioladen und nur 4% auf einem Markt. Vielen Deutschen ist auch die Beratung beim Einkauf wichtig, aber die gibt es nur im Tante-Emma-Laden, wo man noch persönlich bedient wird, nicht im Discounter. Im Tante- Emma-Laden kaufen aber nur 3% der Deutschen ein."

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b023'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "一數位計算機使用 16 位元指令（instruction） ，該指令分成 3 個欄位：Opcode 欄位、暫存器位址欄位（registeraddress field）、立即運算元（immediate operand）欄位。若該指令集可支援 110 個不同的運算與 32 個暫存器，試問該指令中二補數（two’s complement）立即運算元數值的範圍為何？",
+   "q": "一數位計算機使用 16 位元指令（instruction） ，該指令分成 3 個欄位：Opcode 欄位、暫存器位址欄位（register address field）、立即運算元（immediate operand）欄位。若該指令集可支援 110 個不同的運算與 32 個暫存器，試問該指令中二補數（two’s complement）立即運算元數值的範圍為何？",
    "o": [
     "-15~0",
     "0~15",
@@ -89,11 +89,11 @@ window.APP_EXAM_PAPERS['loc-104-1-b023'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列有關微處理器指令集的架構 RISC（reduced instruction set computer）與 CISC（complex instruction setcomputer）之敘述，何者錯誤？",
+   "q": "下列有關微處理器指令集的架構 RISC（reduced instruction set computer）與 CISC（complex instruction set computer）之敘述，何者錯誤？",
    "o": [
     "智慧手機通常採 RISC 微處理器架構",
     "RISC 的硬體設計較 CISC 單純所以較易管線化",
-    "RISC 的控制單元通常採用 hardwired control 的形式，而 CISC 的控制單元通常採用 microprogrammedcontrol 的形式",
+    "RISC 的控制單元通常採用 hardwired control 的形式，而 CISC 的控制單元通常採用 microprogrammed control 的形式",
     "同一個高階語言程式，編譯後在 RISC 架構下的機器碼比在 CISC 架構下的短"
    ],
    "a": 3,

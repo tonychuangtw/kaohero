@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "甲狀腺促素釋素（thyrotropin-releasing hormone, TRH）除了刺激腦下垂體分泌甲狀腺促素（thyroid-stimulatinghormone, or thyrotropin, TSH）外，也常會刺激下列那一種賀爾蒙分泌？",
+   "q": "甲狀腺促素釋素（thyrotropin-releasing hormone, TRH）除了刺激腦下垂體分泌甲狀腺促素（thyroid-stimulating hormone, or thyrotropin, TSH）外，也常會刺激下列那一種賀爾蒙分泌？",
    "o": [
     "ACTH",
     "growth hormone",
@@ -1001,7 +1001,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何項測試可用來區分皮質醇過低（hypocortisolism）是原發性或續發性之腎上腺機能不全（adrenalinsufficiency）？",
+   "q": "下列何項測試可用來區分皮質醇過低（hypocortisolism）是原發性或續發性之腎上腺機能不全（adrenal insufficiency）？",
    "o": [
     "腎上腺皮質促素刺激試驗（ACTH stimulation test）",
     "腎上腺皮質促素釋素刺激試驗（CRH stimulation test）",

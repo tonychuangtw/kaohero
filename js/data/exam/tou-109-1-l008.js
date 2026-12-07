@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l008'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "El próximo vuelo no sale hasta mañana por la tarde. _______, podremos hacer una visita rápida dela ciudad.",
+   "q": "El próximo vuelo no sale hasta mañana por la tarde. _______, podremos hacer una visita rápida de la ciudad.",
    "o": [
     "Mientras tanto",
     "Durante el momento",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l008'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Cuando vaya a pasar por _______, le pedirán vaciar todos los objetos metálicos en su bolsillo ydejarlos en las bandejas.",
+   "q": "Cuando vaya a pasar por _______, le pedirán vaciar todos los objetos metálicos en su bolsillo y dejarlos en las bandejas.",
    "o": [
     "el control de seguridad",
     "el mostrador de recepción",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l008'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Si quiere reconfirmar su vuelo, puede _______ desde la web a Gestión de reservas para conseguirla información de su billete.",
+   "q": "Si quiere reconfirmar su vuelo, puede _______ desde la web a Gestión de reservas para conseguir la información de su billete.",
    "o": [
     "escribir",
     "querer",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A: Hemos terminado de comer. Por favor, dígame cuánto le debo.B: _______.",
+   "q": "A: Hemos terminado de comer. Por favor, dígame cuánto le debo. B: _______.",
    "o": [
     "30 personas",
     "30 platos",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l008'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Persona que forma parte de la tripulación de un avión y tiene como función atender a los pasajerosprestándoles servicios para su comodidad y seguridad.",
+   "q": "Persona que forma parte de la tripulación de un avión y tiene como función atender a los pasajeros prestándoles servicios para su comodidad y seguridad.",
    "o": [
     "abogada",
     "aeromoza",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l008'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A：¿Quieres ir al cine conmigo? B：Lo siento. Es que _____ resfriada. Prefiero quedarme en casa adescansar.",
+   "q": "A：¿Quieres ir al cine conmigo? B：Lo siento. Es que _____ resfriada. Prefiero quedarme en casa a descansar.",
    "o": [
     "soy",
     "estoy",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l008'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Documento que acredita la identidad y la nacionalidad de una persona y que es necesario paraviajar a determinados países.",
+   "q": "Documento que acredita la identidad y la nacionalidad de una persona y que es necesario para viajar a determinados países.",
    "o": [
     "el equipaje",
     "el talón",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l008'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "A: Queríamos aquel vestido blanco de treinta euros y un jersey negro para combinar.¿Se puedepagar con tarjeta de crédito?B: Sí, claro. En total son ciento treinta y seis.A: ¿Se puede pagar a plazos?B: ____________",
+   "q": "A: Queríamos aquel vestido blanco de treinta euros y un jersey negro para combinar.¿Se puede pagar con tarjeta de crédito? B: Sí, claro. En total son ciento treinta y seis. A: ¿Se puede pagar a plazos? B: ____________",
    "o": [
     "No, solo Visa y American Express.",
     "Sí, claro. A pagar en tres o seis mensualidades, ¿vale?",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l008'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿____ vienes a la escuela?B: En moto.",
+   "q": "A: ¿____ vienes a la escuela? B: En moto.",
    "o": [
     "Qué",
     "Cuándo",

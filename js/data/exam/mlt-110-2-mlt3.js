@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何種化學試劑可以打斷蛋白質的雙硫鍵（Disulfide bonds），形成游離態的硫氫基（Free sulfhydrylgroups）？",
+   "q": "下列何種化學試劑可以打斷蛋白質的雙硫鍵（Disulfide bonds），形成游離態的硫氫基（Free sulfhydryl groups）？",
    "o": [
     "重碳酸銨（Ammonium bicarbonate）",
     "溴化乙錠（Ethidium bromide）",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "利用MDRD（Modification of Diet in Renal Disease）及CKD-EPI（Chronic Kidney Disease EpidemiologyCollaboration）的計算公式估測腎絲球過濾速率（Glomerular Filtration Rate, GFR），需要用到何種測定值？",
+   "q": "利用MDRD（Modification of Diet in Renal Disease）及CKD-EPI（Chronic Kidney Disease Epidemiology Collaboration）的計算公式估測腎絲球過濾速率（Glomerular Filtration Rate, GFR），需要用到何種測定值？",
    "o": [
     "尿中的尿素",
     "尿中的肌酸酐",

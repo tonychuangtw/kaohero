@@ -976,7 +976,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "某位牙周病患認為餐後與睡前使用牙間刷的行為，可以改善牙周健康，這是應用社會認知理論（socialcognitive theory）中那種重要概念？",
+   "q": "某位牙周病患認為餐後與睡前使用牙間刷的行為，可以改善牙周健康，這是應用社會認知理論（social cognitive theory）中那種重要概念？",
    "o": [
     "效能期望",
     "結果期望",

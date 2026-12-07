@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "假設電腦 A 和電腦 B 的指令集結構（instruction set architectures）相同，電腦 A 的時脈週期時間（clockcycle time）為 250 ps，每個指令平均所需時脈週期（CPI）為 2；電腦 B 的時脈週期時間為 500 ps，每個指令平均所需時脈週期為 1.4。試問何者執行速度較快？其執行速度為另一部電腦的幾倍？",
+   "q": "假設電腦 A 和電腦 B 的指令集結構（instruction set architectures）相同，電腦 A 的時脈週期時間（clock cycle time）為 250 ps，每個指令平均所需時脈週期（CPI）為 2；電腦 B 的時脈週期時間為 500 ps，每個指令平均所需時脈週期為 1.4。試問何者執行速度較快？其執行速度為另一部電腦的幾倍？",
    "o": [
     "電腦 A 較快，1.4 倍",
     "電腦 B 較快，1.2 倍",
@@ -304,7 +304,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "已知 data 是一個長度為 n 的整數陣列（integer array）。下列程式採用的是何種排序演算法（sortingalgorithm）？int i, j, pos, temp;for(i=0;i<n-l;i++){pos=i;for(j=i+1;j<n;j++){if(data[j]<data[pos]){pos = j;}}if(pos !=i){temp = data[i];data[i] = data[pos];data[pos] = temp;}}",
+   "q": "已知 data 是一個長度為 n 的整數陣列（integer array）。下列程式採用的是何種排序演算法（sorting algorithm）？int i, j, pos, temp;for(i=0;i<n-l;i++){pos=i;for(j=i+1;j<n;j++){if(data[j]<data[pos]){pos = j;}}if(pos !=i){temp = data[i];data[i] = data[pos];data[pos] = temp;}}",
    "o": [
     "氣泡排序法（bubble sort）",
     "合併排序法（merge sort）",
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>int *FM(int *p, int n){int i, *m;m = p;for (i=0; i < n; i++)if (*(p + i)< *m)m = p + i;return m;}main(){int a[5], *m, i;for (i=0; i<5; i++){scanf(\"%d\", &a[i]);}m = FM(a, 5);printf(\"%d, %d\\n\", i, *m);system(\"PAUSE\");}",
+   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>int *FM(int *p, int n){int i, *m;m = p;for (i=0; i < n; i++)if (*(p + i)< *m)m = p + i;return m;}main(){int a[5], *m, i;for (i=0; i<5; i++){scanf(\"%d\", &a[i]);}m = FM(a, 5);printf(\"%d, %d\\n\", i, *m); system(\"PAUSE\");}",
    "o": [
     "執行後若輸入 63 21 34 47 52 則輸出 5, 63 並跳行",
     "執行後若輸入 63 21 34 47 52 則輸出 5, 21 並跳行",
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>main(){int i=4, a, b, c, d;a=i++;b=++i;c=i--;d=--i;printf(\"%d, %d, %d, %d\", a, b, c, d);system(\"PAUSE\");}",
+   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>main(){int i=4, a, b, c, d;a=i++;b=++i;c=i--;d=--i;printf(\"%d, %d, %d, %d\", a, b, c, d); system(\"PAUSE\");}",
    "o": [
     "執行後輸出 5, 6, 5, 4",
     "執行後輸出 4, 6, 6, 4",

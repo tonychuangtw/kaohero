@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['psy-111-1-psya002'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列那個變項的出現，使得其研究無法以操弄獨變項（independent variable）來解釋依變項（dependentvariable）之變化？",
+   "q": "下列那個變項的出現，使得其研究無法以操弄獨變項（independent variable）來解釋依變項（dependent variable）之變化？",
    "o": [
     "刺激變項（stimulus variable）",
     "介入變項（intervening variable）",
@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['psy-111-1-psya002'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "依據A. Harvey等人（2004）之理論，下列那兩種行為，是已證實屬於跨診斷取向的重要歷程（definitetransdiagnostic processes）？",
+   "q": "依據A. Harvey等人（2004）之理論，下列那兩種行為，是已證實屬於跨診斷取向的重要歷程（definite transdiagnostic processes）？",
    "o": [
     "外顯逃避（overt avoidance）與無效安全信息（ineffective safety signals）",
     "外顯逃避（overt avoidance）與安全型行為（safety behavior）",
@@ -292,7 +292,7 @@ window.APP_EXAM_PAPERS['psy-111-1-psya002'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "大腦白質異常（white matter loss / hyperintensity / injury）非為下列那一個神經認知疾患（neurocognitivedisorders）的主要神經病理變化？",
+   "q": "大腦白質異常（white matter loss / hyperintensity / injury）非為下列那一個神經認知疾患（neurocognitive disorders）的主要神經病理變化？",
    "o": [
     "血管疾病引起的神經認知疾患（vascular neurocognitive disorder）",
     "人類免疫缺乏病毒（human immunodeficiency virus, HIV）感染",

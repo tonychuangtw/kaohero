@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot6'] = {
    "type": "single",
    "q": "下列有關功能性能力評估（functional capacity evaluation）之敘述，何者錯誤？",
    "o": [
-    "通常是根據美國勞工部職業名典（the Dictionary of Occupational Titles）所列20種工作之生理要求（physical demands ofwork）而設計的",
+    "通常是根據美國勞工部職業名典（the Dictionary of Occupational Titles）所列20種工作之生理要求（physical demands of work）而設計的",
     "包含客觀他評與主觀自評",
     "可作為一般性或特定性職業評估工具",
     "通常用來預測個案是否能夠安全地重返工作並持續工作"
@@ -806,7 +806,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "在人類－活動－輔助科技模式（Human, Activity and Assistive Technology Model）中，下列何者為外在能力（extrinsicenabler）的要素？",
+   "q": "在人類－活動－輔助科技模式（Human, Activity and Assistive Technology Model）中，下列何者為外在能力（extrinsic enabler）的要素？",
    "o": [
     "活動（activity）",
     "人（humans）",

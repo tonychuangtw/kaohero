@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "May mà hôm nay trời không mưa, ＿＿＿ chúng ta sẽ không thể đi tham quan khu chợ đêm SĩLâm.",
+   "q": "May mà hôm nay trời không mưa, ＿＿＿ chúng ta sẽ không thể đi tham quan khu chợ đêm Sĩ Lâm.",
    "o": [
     "vì vậy thì",
     "nếu không thì",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Trong các địa điểm du lịch ở Đài Bắc, khu Wufenpu luôn là địa điểm nhộn nhịp người qua lại, làdo:",
+   "q": "Trong các địa điểm du lịch ở Đài Bắc, khu Wufenpu luôn là địa điểm nhộn nhịp người qua lại, là do:",
    "o": [
     "Nằm gần ga tàu hỏa Đài Bắc nên việc di chuyển đến địa điểm này cũng rất dễ dàng.",
     "Nằm gần Trung tâm mua sắm Đài Bắc nên mọi người thích đến đây.",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Trong không gian uy nghiêm, thanh tịnh của Miếu Văn Võ bạn sẽ cảm thấy mình như lạc vào chốnbồng lai, tiên cảnh, ＿＿＿ mà bạn có thể rũ bỏ đi những âu lo, phiền muộn của cuộc sống.",
+   "q": "Trong không gian uy nghiêm, thanh tịnh của Miếu Văn Võ bạn sẽ cảm thấy mình như lạc vào chốn bồng lai, tiên cảnh, ＿＿＿ mà bạn có thể rũ bỏ đi những âu lo, phiền muộn của cuộc sống.",
    "o": [
     "chốn ở",
     "điểm",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Đến Phật Quang Sơn Tự, ngôi chùa nổi tiếng ở Đài Loan này bạn sẽ ＿＿＿ ngỡ ngàng bởi vẻ đồsộ của hơn 20 tòa tháp, điện, cùng pho tượng đồng khổng lồ, cao nhất thế giới.",
+   "q": "Đến Phật Quang Sơn Tự, ngôi chùa nổi tiếng ở Đài Loan này bạn sẽ ＿＿＿ ngỡ ngàng bởi vẻ đồ sộ của hơn 20 tòa tháp, điện, cùng pho tượng đồng khổng lồ, cao nhất thế giới.",
    "o": [
     "không khỏi",
     "khó mà",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Núi Dương Minh là nơi có những đồng cỏ lau ＿＿＿ , nếu đến đây vào khoảng tháng 5 tới tháng 7bạn sẽ được thấy những cánh đồng hoa loa kèn vô cùng thơ mộng.",
+   "q": "Núi Dương Minh là nơi có những đồng cỏ lau ＿＿＿ , nếu đến đây vào khoảng tháng 5 tới tháng 7 bạn sẽ được thấy những cánh đồng hoa loa kèn vô cùng thơ mộng.",
    "o": [
     "nghi ngút",
     "bạc ngàn",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan là vùng lãnh thổ có khí hậu cận nhiệt đới, độ ẩm cao. ＿＿＿ mùa Đông ở những vùng núicao có khi có tuyết rơi, mùa hè thường nóng tuy nhiên càng ＿＿＿ khu vực phía Nam ＿＿＿ thờitiết càng dễ chịu hơn.",
+   "q": "Đài Loan là vùng lãnh thổ có khí hậu cận nhiệt đới, độ ẩm cao. ＿＿＿ mùa Đông ở những vùng núi cao có khi có tuyết rơi, mùa hè thường nóng tuy nhiên càng ＿＿＿ khu vực phía Nam ＿＿＿ thờitiết càng dễ chịu hơn.",
    "o": [
     "Tới..............lúc..............là............",
     "Lúc.............đến..............thì............",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Nếu bạn có visa còn hiệu lực hoặc thẻ thường trú còn hiệu lực của Mỹ, Canada, Anh, Australia,New Zealand, Nhật Bản thì chỉ cần đăng ký trước vào trang web nhập cư của Đài Loan để nhậngiấy chứng nhận là có thể thỏa sức vi vu mà không cần visa. Tuy nhiên, ＿＿＿ .",
+   "q": "Nếu bạn có visa còn hiệu lực hoặc thẻ thường trú còn hiệu lực của Mỹ, Canada, Anh, Australia, New Zealand, Nhật Bản thì chỉ cần đăng ký trước vào trang web nhập cư của Đài Loan để nhận giấy chứng nhận là có thể thỏa sức vi vu mà không cần visa. Tuy nhiên, ＿＿＿ .",
    "o": [
     "bạn cũng cần phải có tiền Đài Loan nữa mới được",
     "bạn cũng cần phải có vé máy bay khứ hồi nữa mới được",
@@ -271,12 +271,12 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Khi mang hành lý, không được để ＿＿＿ trong hành lý xách tay. Những đồ dùng này phải đượcký gửi.",
+   "q": "Khi mang hành lý, không được để ＿＿＿ trong hành lý xách tay. Những đồ dùng này phải được ký gửi.",
    "o": [
-    "các vật thể, dụng cụ dành cho trẻ em và các loại nước hoặc gel dạng lỏng chưa sử dụng vớidung tích dưới 100ml",
-    "các vật thể, dụng cụ dành cho trẻ em và các loại nước hoặc gel dạng lỏng đang sử dụng vớidung tích dưới 100ml",
-    "các vật thể, dụng cụ nguy hiểm và các loại nước hoặc gel dạng lỏng đang sử dụng với dung tíchdưới 100ml",
-    "các vật thể, dụng cụ nguy hiểm và các loại nước hoặc gel dạng lỏng đang sử dụng với dung tíchtrên 100ml"
+    "các vật thể, dụng cụ dành cho trẻ em và các loại nước hoặc gel dạng lỏng chưa sử dụng với dung tích dưới 100ml",
+    "các vật thể, dụng cụ dành cho trẻ em và các loại nước hoặc gel dạng lỏng đang sử dụng với dung tích dưới 100ml",
+    "các vật thể, dụng cụ nguy hiểm và các loại nước hoặc gel dạng lỏng đang sử dụng với dung tích dưới 100ml",
+    "các vật thể, dụng cụ nguy hiểm và các loại nước hoặc gel dạng lỏng đang sử dụng với dung tích trên 100ml"
    ],
    "a": 3,
    "exp": "✅ (D) 危險物品，以及容量超過 100ml 的液體、膠狀物品不得放在隨身行李，必須辦理託運。\n❌ (A) 兒童用品可隨身攜帶；未使用、100ml 以下的液體本來就能帶上機。\n❌ (B) 100ml 以下的液體裝於透明夾鏈袋即可隨身攜帶，不必託運。\n❌ (C) 把門檻寫成「100ml 以下」不對，受限的是超過 100ml 的容器。\n📚 出處：國際航空保安規定（隨身行李液體 100ml 限制與危險物品禁運）"
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Món “Bánh bao kẹp thịt” Đài Loan có vỏ bột bên ngoài như những loại bánh bao thông thườngkhác, nhưng được kẹp bên trong là một miếng thịt heo kho hầm to mềm, thêm bắp cải muối, đậuphộng được giã nhuyễn cùng một ít rau thơm.Trong câu có hai từ “thịt heo” và “đậu phộng”, hai từ này còn có các từ đồng nghĩa như sau:",
+   "q": "Món “Bánh bao kẹp thịt” Đài Loan có vỏ bột bên ngoài như những loại bánh bao thông thường khác, nhưng được kẹp bên trong là một miếng thịt heo kho hầm to mềm, thêm bắp cải muối, đậu phộng được giã nhuyễn cùng một ít rau thơm. Trong câu có hai từ “thịt heo” và “đậu phộng”, hai từ này còn có các từ đồng nghĩa như sau:",
    "o": [
     "“thịt nợn” và “lạc”",
     "“thịt lợn” và “lạc”",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Bắp nướng sốt là một món ăn siêu thơm và ngon nức nở mà bạn phải thử một lần khi đi du lịch ĐàiLoan vào dịp mùa Đông. Trong câu từ “thử” còn có nghĩa tương đồng là:",
+   "q": "Bắp nướng sốt là một món ăn siêu thơm và ngon nức nở mà bạn phải thử một lần khi đi du lịch Đài Loan vào dịp mùa Đông. Trong câu từ “thử” còn có nghĩa tương đồng là:",
    "o": [
     "nhai",
     "nhâm nhi",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Du khách khi đến Đài Loan đều muốn thưởng thức một ly trà sữa trân châu dẻo làm từ đường mật,với vị trà khá ngọt và béo. Trong câu từ “ly”, còn có thể được thay thế với từ đồng nghĩa:",
+   "q": "Du khách khi đến Đài Loan đều muốn thưởng thức một ly trà sữa trân châu dẻo làm từ đường mật, với vị trà khá ngọt và béo. Trong câu từ “ly”, còn có thể được thay thế với từ đồng nghĩa:",
    "o": [
     "lon",
     "bình",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Một điểm độc đáo ở Thập Phần là sát hai bên đường ray có những dãy cửa hiệu lồng đèn, đồ lưuniệm san sát khá thú vị. Trong câu từ “cửa hiệu” còn có ý nghĩa tương tự với:",
+   "q": "Một điểm độc đáo ở Thập Phần là sát hai bên đường ray có những dãy cửa hiệu lồng đèn, đồ lưu niệm san sát khá thú vị. Trong câu từ “cửa hiệu” còn có ý nghĩa tương tự với:",
    "o": [
     "cửa sổ",
     "cửa hàng",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Nhà hàng Din Tai Fung (Đỉnh Thái Phong) ngon nức tiếng ở Đài Bắc, cho nên du khách khi đếnĐài Bắc cho dù ăn uống tiết kiệm ＿＿＿ cũng phải ăn một bữa thiệt no nê tại Din Tai Fung.",
+   "q": "Nhà hàng Din Tai Fung (Đỉnh Thái Phong) ngon nức tiếng ở Đài Bắc, cho nên du khách khi đến Đài Bắc cho dù ăn uống tiết kiệm ＿＿＿ cũng phải ăn một bữa thiệt no nê tại Din Tai Fung.",
    "o": [
     "giờ nào",
     "khi nào",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Ở những thành phố lớn như Đài Bắc, Cao Hùng, việc sử dụng xe điện ngầm tiện lợi vô cùng. Tấtcả các biển hiệu chỉ dẫn đều được ghi bằng tiếng Hoa và tiếng Anh, rất thuận tiện cho khách dulịch.Trong câu có hai từ “xe điện ngầm” và “biển hiệu” còn được hiểu theo nghĩa:",
+   "q": "Ở những thành phố lớn như Đài Bắc, Cao Hùng, việc sử dụng xe điện ngầm tiện lợi vô cùng. Tất cả các biển hiệu chỉ dẫn đều được ghi bằng tiếng Hoa và tiếng Anh, rất thuận tiện cho khách du lịch.Trong câu có hai từ “xe điện ngầm” và “biển hiệu” còn được hiểu theo nghĩa:",
    "o": [
     "“tàu cao tốc” và “biểu hiệu”",
     "“tàu điện ngầm” và “bảng hiệu”",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Có nơi ghi nhận rằng ＿＿＿ hồ Nhật Nguyệt có tên gọi như vậy ＿＿＿ phía Đông của hồ giốngnhư mặt trời trong khi phía Tây lại giống với mặt trăng.",
+   "q": "Có nơi ghi nhận rằng ＿＿＿ hồ Nhật Nguyệt có tên gọi như vậy ＿＿＿ phía Đông của hồ giống như mặt trời trong khi phía Tây lại giống với mặt trăng.",
    "o": [
     "bất đắc dĩ............. là vì..........",
     "cực chẳng đã............ là vì..........",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Tôi cho rằng nhà của tôi lớn ＿＿＿ nhà của anh ấy.Tôi cũng cảm thấy như vậy.",
+   "q": "Tôi cho rằng nhà của tôi lớn ＿＿＿ nhà của anh ấy. Tôi cũng cảm thấy như vậy.",
    "o": [
     "hơn",
     "hơi",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Nổi tiếng nhất tại Taiwan có lẽ là suối nước nóng tại Tân Bắc Đầu (XinBeitou) nằm ngay tại ngoạithành (1) ＿＿＿ . Trong suốt thời kì (2) ＿＿＿ chiếm đóng tại Đài Loan, khu vực xung quanh suốinước nóng Beitou đã được xây dựng tạo thành các khu resort, nghỉ dưỡng cao cấp cũng như cácphòng trà, khu tắm công cộng cho đông đảo mọi người.",
+   "q": "Nổi tiếng nhất tại Taiwan có lẽ là suối nước nóng tại Tân Bắc Đầu (XinBeitou) nằm ngay tại ngoại thành (1) ＿＿＿ . Trong suốt thời kì (2) ＿＿＿ chiếm đóng tại Đài Loan, khu vực xung quanh suối nước nóng Beitou đã được xây dựng tạo thành các khu resort, nghỉ dưỡng cao cấp cũng như các phòng trà, khu tắm công cộng cho đông đảo mọi người.",
    "o": [
     "(1) Đài Bắc ＿＿＿ (2) Nhật Bản",
     "(1) Nhật Bản ＿＿＿ (2) Đài Bắc",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Sở hữu kiến trúc độc đáo cùng độ cao “chọc trời”, tòa tháp Taipei 101 được rất nhiều trang báo vàcác kênh truyền thông nổi tiếng trên thế giới đánh giá là một trong những (1) ＿＿＿ của thế giới.Vì thế mà rất nhiều khách du lịch đều tìm đến tòa tháp này để (2) ＿＿＿ tận mắt “kỳ quan” độcđáo của xứ Đài.",
+   "q": "Sở hữu kiến trúc độc đáo cùng độ cao “chọc trời”, tòa tháp Taipei 101 được rất nhiều trang báo và các kênh truyền thông nổi tiếng trên thế giới đánh giá là một trong những (1) ＿＿＿ của thế giới. Vì thế mà rất nhiều khách du lịch đều tìm đến tòa tháp này để (2) ＿＿＿ tận mắt “kỳ quan” độc đáo của xứ Đài.",
    "o": [
     "(1)kỳ quan kiến tạo... (2) chiêm ngưỡng",
     "(1)cảnh thiên nhiên kỳ thú …(2) nhìn",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Bảo tàng cung điện Quốc gia Đài Loan (hay còn gọi là Cố Cung) tọa lạc trên một diện tích rất lớn,nằm nổi bật ở ＿＿＿ . Bên ngoài bảo tàng là khung cảnh đẹp với cây cối và lối đi được chăm chútkĩ lưỡng. Bên trong bảo tàng là nơi trưng bày rất nhiều cổ vật từ thời xa xưa.",
+   "q": "Bảo tàng cung điện Quốc gia Đài Loan (hay còn gọi là Cố Cung) tọa lạc trên một diện tích rất lớn, nằm nổi bật ở ＿＿＿ . Bên ngoài bảo tàng là khung cảnh đẹp với cây cối và lối đi được chăm chút kĩ lưỡng. Bên trong bảo tàng là nơi trưng bày rất nhiều cổ vật từ thời xa xưa.",
    "o": [
     "quận Sĩ Lâm thành phố Đài Bắc",
     "quận Trung Chính thành phố Đài Bắc",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Một cảnh đẹp Đài Bắc cũng không kém phần hấp dẫn, đó chính là ＿＿＿ , nơi sở hữu những tảngđá với rất nhiều hình thù đặc biệt, những hóa thạch đã có từ rất lâu đời.",
+   "q": "Một cảnh đẹp Đài Bắc cũng không kém phần hấp dẫn, đó chính là ＿＿＿ , nơi sở hữu những tảng đá với rất nhiều hình thù đặc biệt, những hóa thạch đã có từ rất lâu đời.",
    "o": [
     "công viên rừng Đại An",
     "công viên quốc gia Taroko",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Làng văn hóa dân tộc Đài Loan chủ yếu được hình thành bởi 3 khu chủ đề chính là Làng văn hóa thổdân bản địa, vườn hoa châu Âu và Thế giới tươi đẹp, kết nối với hồ Nhật Nguyệt bằng ＿＿＿ SunMoon Lake.",
+   "q": "Làng văn hóa dân tộc Đài Loan chủ yếu được hình thành bởi 3 khu chủ đề chính là Làng văn hóa thổ dân bản địa, vườn hoa châu Âu và Thế giới tươi đẹp, kết nối với hồ Nhật Nguyệt bằng ＿＿＿ SunMoon Lake.",
    "o": [
     "tàu hỏa",
     "xe khách",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Ngày 13/02/2020: WHO tuyên bố ＿＿＿ Đài Loan là khu vực lây nhiễm dịch viêm phổi do virusCorona chủng mới (COVID-19) trong cộng đồng dân cư.",
+   "q": "Ngày 13/02/2020: WHO tuyên bố ＿＿＿ Đài Loan là khu vực lây nhiễm dịch viêm phổi do virus Corona chủng mới (COVID-19) trong cộng đồng dân cư.",
    "o": [
     "liệt kê",
     "không liệt kê",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "So với lễ hội thả đèn trời, lễ hội đốt pháo ở Diêm Thủy Đài Nam có thể nói là một hoạt độngmừng ....... sôi động và có phần mạo hiểm. Đây là một trong những hoạt động du lịch đặc sắc củaĐài Loan.",
+   "q": "So với lễ hội thả đèn trời, lễ hội đốt pháo ở Diêm Thủy Đài Nam có thể nói là một hoạt động mừng ....... sôi động và có phần mạo hiểm. Đây là một trong những hoạt động du lịch đặc sắc của Đài Loan.",
    "o": [
     "Tết Nguyên Đán",
     "Tết Trung Thu",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Một trong những điều kiêng kị khi bạn đến du lịch ở Đài Loan là không nên dùng ....... để viết tên,vì như vậy người ta có thể hiểu rằng bạn làm như thế để mong cho người ta nhanh chết.",
+   "q": "Một trong những điều kiêng kị khi bạn đến du lịch ở Đài Loan là không nên dùng ....... để viết tên, vì như vậy người ta có thể hiểu rằng bạn làm như thế để mong cho người ta nhanh chết.",
    "o": [
     "bút mực đen",
     "bút mực tím",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "A Lý Sơn là một khu nghỉ dưỡng (1) ＿＿＿ , nằm tại (2) ＿＿＿ , Đài Loan. Đây cũng được xem làcông viên quốc gia (3) ＿＿＿ , đảo quốc này. Có khá nhiều hoạt động và thắng cảnh mà bạn có thểkhám phá khi đến đây như khám phá những thác nước hùng vĩ, tham quan đồn điền trà trên cao,các tuyến đường mòn đi bộ và Alishan Forest Railway – xe lửa xuyên rừng Alishan nổi tiếng.",
+   "q": "A Lý Sơn là một khu nghỉ dưỡng (1) ＿＿＿ , nằm tại (2) ＿＿＿ , Đài Loan. Đây cũng được xem là công viên quốc gia (3) ＿＿＿ , đảo quốc này. Có khá nhiều hoạt động và thắng cảnh mà bạn có thể khám phá khi đến đây như khám phá những thác nước hùng vĩ, tham quan đồn điền trà trên cao, các tuyến đường mòn đi bộ và Alishan Forest Railway – xe lửa xuyên rừng Alishan nổi tiếng.",
    "o": [
     "trên núi… Gia Nghĩa… nổi tiếng nhất",
     "cạnh biển ... Gia Nghĩa .... nổi tiếng nhất",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "Doanh nghiệp lữ hành quốc tế cần báo cáo kịp thời và tuân thủ chỉ đạo của cơ quan chức năng địaphương nếu phát hiện khách du lịch ＿＿＿ .",
+   "q": "Doanh nghiệp lữ hành quốc tế cần báo cáo kịp thời và tuân thủ chỉ đạo của cơ quan chức năng địa phương nếu phát hiện khách du lịch ＿＿＿ .",
    "o": [
     "có biểu hiện bất lịch sự",
     "có biểu hiện đau chân",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Số điện thoại nóng (19003228) để tiếp nhận các thông tin, ý kiến phản ánh về tình hình dịch bệnhdo ＿＿＿ công bố.",
+   "q": "Số điện thoại nóng (19003228) để tiếp nhận các thông tin, ý kiến phản ánh về tình hình dịch bệnh do ＿＿＿ công bố.",
    "o": [
     "Bộ Y tế Việt Nam",
     "Tổng cục Du lịch Việt Nam",

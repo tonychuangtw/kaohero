@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph5'] = {
    "q": "70 歲男性因糖尿病足部感染，入院接受靜脈注射抗生素治療，下列敘述何者正確？",
    "o": [
     "若為中等嚴重程度者，應以靜脈注射 minocycline 治療",
-    "嚴重糖尿病足部感染的致病菌若可能是 Pseudomonas aeruginosa 與 methicillin-resistantStaphylococcus aureus，應以 tigecycline 為經驗性抗生素治療",
+    "嚴重糖尿病足部感染的致病菌若可能是 Pseudomonas aeruginosa 與 methicillin-resistant Staphylococcus aureus，應以 tigecycline 為經驗性抗生素治療",
     "若已造成 osteomyelitis，則應將抗生素療程延長為 2～4 週",
     "bone scan 或 radiography 均有助於判斷是否併發骨髓炎"
    ],
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "何先生罹患 COPD，其 spirometry 檢查數值為：FEV1/FVC＜0.7, FEV1＝55% of predicted，請問其 airflowobstruction 程度為何？",
+   "q": "何先生罹患 COPD，其 spirometry 檢查數值為：FEV1/FVC＜0.7, FEV1＝55% of predicted，請問其 airflow obstruction 程度為何？",
    "o": [
     "mild",
     "moderate",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "呂先生有 COPD，spirometry 檢查值為：FEV1/FVC＜0.7 FEV1＝30% of predicted，過去 1 年內曾因 acuteexacerbations of respiratory symptoms 就醫 2 次；modified British Medical Research CouncilQuestionaire 的分數為 2 分，使用 salmeterol IH 併用 fluticasone IH 治療後效果不佳。建議可加上下列何項藥品？",
+   "q": "呂先生有 COPD，spirometry 檢查值為：FEV1/FVC＜0.7 FEV1＝30% of predicted，過去 1 年內曾因 acute exacerbations of respiratory symptoms 就醫 2 次；modified British Medical Research Council Questionaire 的分數為 2 分，使用 salmeterol IH 併用 fluticasone IH 治療後效果不佳。建議可加上下列何項藥品？",
    "o": [
     "aclidinium",
     "albuterol",

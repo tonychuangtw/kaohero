@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Gli anglofoni…fanno facilmente amicizia con i taiwanesi..sono avvantaggiati rispetto alle altre minoranze linguistiche.lavorano tutti come insegnanti di inglese.",
+   "q": "Gli anglofoni…fanno facilmente amicizia con i taiwanesi..sono avvantaggiati rispetto alle altre minoranze linguistiche. lavorano tutti come insegnanti di inglese.",
    "o": [
     "",
     "",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Il ghetto di Venezia…è il quartiere storico degli ebrei..è privo di monumenti architettonici e artistici.è una zona in cui sono stati rinchiusi gli ebrei in epoca fascista.",
+   "q": "Il ghetto di Venezia…è il quartiere storico degli ebrei..è privo di monumenti architettonici e artistici. è una zona in cui sono stati rinchiusi gli ebrei in epoca fascista.",
    "o": [
     "",
     "",

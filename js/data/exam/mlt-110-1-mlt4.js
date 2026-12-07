@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列那些血清中檢驗結果可以推論由Epstein-Barr Virus（EBV）感染所引起的nasopharyngealcarcinoma（NPC）？",
+   "q": "下列那些血清中檢驗結果可以推論由Epstein-Barr Virus（EBV）感染所引起的nasopharyngeal carcinoma（NPC）？",
    "o": [
     "VCA IgG （-）/ EA IgG（+）/ EBNA IgG（+）",
     "VCA IgG （+）/ EA IgG（-）/ EBNA IgG（+）",
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列致病原中，有那些主要以斑蚊（Aedes）為媒介？①Chikungunya virus ②Yellow fever virus ③Japaneseencephalitis virus",
+   "q": "下列致病原中，有那些主要以斑蚊（Aedes）為媒介？①Chikungunya virus ②Yellow fever virus ③Japanese encephalitis virus",
    "o": [
     "僅①②",
     "僅①③",

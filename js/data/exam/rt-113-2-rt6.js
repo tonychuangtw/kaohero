@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt6'] = {
    "q": "關於靜脈血栓栓塞（venous thromboembolism, VTE）的治療，下列敘述何者錯誤？",
    "o": [
     "除非有禁忌症，否則一旦診斷為VTE，應該儘速接受抗凝血劑的治療",
-    "使用靜脈持續性滴注的肝素（heparin）來治療病人時，需依據activated partial thromboplastintime（aPTT）來調整藥物劑量",
+    "使用靜脈持續性滴注的肝素（heparin）來治療病人時，需依據activated partial thromboplastin time（aPTT）來調整藥物劑量",
     "當沒有合併癌症病史時，使用隸屬於antagonists of factor Xa的藥物warfarin來治療病人，其療效較佳",
     "抗凝血劑的治療療程至少需3個月以上"
    ],
@@ -696,10 +696,10 @@ window.APP_EXAM_PAPERS['rt-113-2-rt6'] = {
    "type": "single",
    "q": "執行右心導管檢查後，可將肺高壓（pulmonary hypertension, PH）分為Pre-capillary PH與Post-capillary PH兩大類，下列敘述何者錯誤？",
    "o": [
-    "當mean pulmonary artery pressure（mPAP）≧ 25 mm Hg，且 pulmonary artery occlusionpressure（PAOP）＞15 mm Hg 時，屬於Post-capillary PH",
-    "肺動脈高壓（pulmonary arterial hypertension）與慢性血栓栓塞性肺高壓（chronic thromboembolicpulmonary hypertension, CTEPH），皆屬於Pre-capillary PH",
+    "當mean pulmonary artery pressure（mPAP）≧ 25 mm Hg，且 pulmonary artery occlusion pressure（PAOP）＞15 mm Hg 時，屬於Post-capillary PH",
+    "肺動脈高壓（pulmonary arterial hypertension）與慢性血栓栓塞性肺高壓（chronic thromboembolic pulmonary hypertension, CTEPH），皆屬於Pre-capillary PH",
     "肺動脈標靶藥物（PH-specific therapies）對Post-capillary PH具有很好的治療效果",
-    "只有在無法手術或是手術後再次復發的慢性血栓栓塞性肺高壓（chronic thromboembolic pulmonaryhypertension, CTEPH），使用肺動脈標靶藥物（PH-specific therapies）來治療，才會有最好的療效"
+    "只有在無法手術或是手術後再次復發的慢性血栓栓塞性肺高壓（chronic thromboembolic pulmonary hypertension, CTEPH），使用肺動脈標靶藥物（PH-specific therapies）來治療，才會有最好的療效"
    ],
    "a": 2
   },
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "25歲男性，突然感覺右胸痛、呼吸困難而求診，發現右胸叩診呈現超回音（hyperresonance or increasedresonance），右胸聽診呼吸音減弱，下列何者最有可能？",
+   "q": "25歲男性，突然感覺右胸痛、呼吸困難而求診，發現右胸叩診呈現超回音（hyperresonance or increased resonance），右胸聽診呼吸音減弱，下列何者最有可能？",
    "o": [
     "右側自發性氣胸（right spontaneous pneumothorax）",
     "右肺動脈栓塞（right pulmonary embolism）",

@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raia002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "In roadside tests of more than 2,000 drivers, researchers found that 14% of those with a child in the car testedpositive for THC, the _____ that creates marijuana's \"high.\"",
+   "q": "In roadside tests of more than 2,000 drivers, researchers found that 14% of those with a child in the car tested positive for THC, the _____ that creates marijuana's \"high.\"",
    "o": [
     "component",
     "delusion",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raia002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A small colony of shopkeepers and _____ has grown up around the scenic site to supply visitors with food, betelnuts, biscuits and sweetmeats.",
+   "q": "A small colony of shopkeepers and _____ has grown up around the scenic site to supply visitors with food, betel nuts, biscuits and sweetmeats.",
    "o": [
     "stockholders",
     "bystanders",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raia002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Individuals had to learn the importance of clean hands and basic personal sanitation to stop the _____ spread ofinfectious disease.",
+   "q": "Individuals had to learn the importance of clean hands and basic personal sanitation to stop the _____ spread of infectious disease.",
    "o": [
     "rampant",
     "vacant",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raia002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Prague is a stunning city, and this _____ capital of the Czech Republic makes a romantic and vibrant city-breakdestination.",
+   "q": "Prague is a stunning city, and this _____ capital of the Czech Republic makes a romantic and vibrant city-break destination.",
    "o": [
     "thriving",
     "withering",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raia002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Finding a new species of different mammals and plants is a living proof of how much we have to learn about theplanet's _____ .",
+   "q": "Finding a new species of different mammals and plants is a living proof of how much we have to learn about the planet's _____ .",
    "o": [
     "smuggle",
     "maintenance",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raia002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Animal _____ is now a year-round problem because urbanization has threatened wildlife, and people get crazywhen an animal invades their home.",
+   "q": "Animal _____ is now a year-round problem because urbanization has threatened wildlife, and people get crazy when an animal invades their home.",
    "o": [
     "nuisance",
     "pension",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raia002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Almost one thousand students will _____ at the university's gymnasium to attend the graduation commencementin June.",
+   "q": "Almost one thousand students will _____ at the university's gymnasium to attend the graduation commencement in June.",
    "o": [
     "certify",
     "chatter",

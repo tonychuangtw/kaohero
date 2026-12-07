@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "物理治療師常應用的主動與被動的腰椎旋轉動作技術（rotational techniques）治療下背痛患者，請問「旋轉動作技術」的療效包含：①恢復脊椎正常動作 ②矯正腰椎側移（lateralshift） ③腰痛集中化（pain centralization） ④改善腰椎動作的協調性與強度（coordination and strength） ⑤減輕腰椎疼痛",
+   "q": "物理治療師常應用的主動與被動的腰椎旋轉動作技術（rotational techniques）治療下背痛患者，請問「旋轉動作技術」的療效包含：①恢復脊椎正常動作 ②矯正腰椎側移（lateral shift） ③腰痛集中化（pain centralization） ④改善腰椎動作的協調性與強度（coordination and strength） ⑤減輕腰椎疼痛",
    "o": [
     "僅①③⑤",
     "僅②③④",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "依照McKenzie的觀念，那種下背痛症候群會在動作檢查中發生「集中現象（centralizationphenomenon）」？①姿勢性症候群（postural syndrome） ②失能症候群（dysfunctionsyndrome） ③失序症候群（derangement syndrome）",
+   "q": "依照McKenzie的觀念，那種下背痛症候群會在動作檢查中發生「集中現象（centralization phenomenon）」？①姿勢性症候群（postural syndrome） ②失能症候群（dysfunction syndrome） ③失序症候群（derangement syndrome）",
    "o": [
     "僅②",
     "僅③",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "對於大多數罹患次發性肩夾擠症（secondary impingement）之投擲選手（throwingathletes），應著重肩關節囊那個部位之牽拉運動（stretching exercise）？",
+   "q": "對於大多數罹患次發性肩夾擠症（secondary impingement）之投擲選手（throwing athletes），應著重肩關節囊那個部位之牽拉運動（stretching exercise）？",
    "o": [
     "前側",
     "內側",
@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt5'] = {
     "此動作完成需要足夠的肩部穩定度及肌力，應於訓練末期肌力足夠時才開始進行",
     "將身體向上撐起的主要作用肌為上斜方肌、三角肌及肱三頭肌",
     "治療球之使用目的為減少手部之反作用力，避免閉鎖運動中過多的作用力加諸於上肢關節",
-    "身體向上撐起時，肩胛骨若無足夠的上抬、上轉及前傾（scapular elevation、upwardrotation、anterior tilt）動作，表示肩胛控制不良"
+    "身體向上撐起時，肩胛骨若無足夠的上抬、上轉及前傾（scapular elevation、upward rotation、anterior tilt）動作，表示肩胛控制不良"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：圖示為雙手撐球將身體上撐的閉鎖鏈上肢承重訓練，對肩部穩定度與肌力要求高，應在復健後期肌力已足夠時才加入，以免增加關節負擔與傷害。\n❌ (B) 上撐的主要作用肌應為肱三頭肌、前鋸肌與三角肌前束，上斜方肌非主要作用肌。\n❌ (C) 治療球的使用目的是增加不穩定度以訓練本體感覺與穩定控制，而非減少反作用力。\n❌ (D) 肩胛骨上抬、上轉以外，應強調後縮與前鋸肌啟動；上抬與前傾過多反而是控制不良的表現。\n📚 出處：骨科物理治療學「肩關節閉鎖鏈訓練」；肩胛穩定肌訓練原則。",
@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列有關全膝關節置換術的敘述，那些正確？①採取不用骨泥固定的關節較穩定，術後即可儘量多載重 ②解除關節疼痛是全膝關節置換術最重要的成效 ③術前的關節活動度是術後關節活動度恢復重要的預測因子 ④術後一定要加入連續關節被動活動儀（continuouspassive motion）的訓練才會有完全的恢復",
+   "q": "下列有關全膝關節置換術的敘述，那些正確？①採取不用骨泥固定的關節較穩定，術後即可儘量多載重 ②解除關節疼痛是全膝關節置換術最重要的成效 ③術前的關節活動度是術後關節活動度恢復重要的預測因子 ④術後一定要加入連續關節被動活動儀（continuous passive motion）的訓練才會有完全的恢復",
    "o": [
     "僅①③",
     "僅②④",
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "病人抱怨足部前端疼痛，經觀察評估後發覺近端趾骨間關節（proximal interphalangealjoint）背側及腳趾頭頂端有明顯的雞眼（corn），而掌部也有結繭（foot callus），且遠端趾骨間關節有過度背屈變形，請問此病人最可能有：",
+   "q": "病人抱怨足部前端疼痛，經觀察評估後發覺近端趾骨間關節（proximal interphalangeal joint）背側及腳趾頭頂端有明顯的雞眼（corn），而掌部也有結繭（foot callus），且遠端趾骨間關節有過度背屈變形，請問此病人最可能有：",
    "o": [
     "鎚狀趾（hammer toe）",
     "槌狀趾（mallet toe）",

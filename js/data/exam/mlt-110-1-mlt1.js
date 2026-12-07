@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt1'] = {
    "q": "有關肺活量（vital capacity, VC）和總肺量（total lung capacity, TLC） 的敘述，下列何者正確？",
    "o": [
     "肺活量 ＝ 總肺量 － 肺餘容積（residual volume, RV）",
-    "肺活量 ＝ 呼氣儲備容積（expiratory reserve volume, ERV） + 吸氣儲備容積（inspiratory reserve volume,IRV）",
+    "肺活量 ＝ 呼氣儲備容積（expiratory reserve volume, ERV） + 吸氣儲備容積（inspiratory reserve volume, IRV）",
     "總肺量 ＝ 潮氣容積（tidal volume, TV）+ 肺活量",
     "總肺量 ＝ 吸氣容量（inspiratory capacity, IC）+ 潮氣容積（tidal volume, TV）"
    ],
@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是惡性腫瘤（malignant tumor）？①何杰金氏病（Hodgkin disease） ②骨頭派吉特氏病（Pagetdisease of bone） ③華欣氏腫瘤（Warthin tumor） ④微伍氏腫瘤（Wilms tumor）",
+   "q": "下列何者是惡性腫瘤（malignant tumor）？①何杰金氏病（Hodgkin disease） ②骨頭派吉特氏病（Paget disease of bone） ③華欣氏腫瘤（Warthin tumor） ④微伍氏腫瘤（Wilms tumor）",
    "o": [
     "①②",
     "②③",
@@ -766,7 +766,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒主要侵犯呼吸系統（respiratory system）？①冠狀病毒（coronavirus） ②德國麻疹病毒（rubella virus） ③EB病毒（Epstein-Barr virus） ④腺病毒（adenovirus） ⑤單純疱疹病毒（herpessimplex virus）",
+   "q": "下列何種病毒主要侵犯呼吸系統（respiratory system）？①冠狀病毒（coronavirus） ②德國麻疹病毒（rubella virus） ③EB病毒（Epstein-Barr virus） ④腺病毒（adenovirus） ⑤單純疱疹病毒（herpes simplex virus）",
    "o": [
     "①②",
     "③④",

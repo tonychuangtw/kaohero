@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['phs-113-1-phs003'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "愛滋病毒（Human Immunodeficiency Virus）是後天免疫缺乏症候群（Acquired ImmunodeficiencySyndrome, AIDS）的何種因子？",
+   "q": "愛滋病毒（Human Immunodeficiency Virus）是後天免疫缺乏症候群（Acquired Immunodeficiency Syndrome, AIDS）的何種因子？",
    "o": [
     "充分因子",
     "必要因子",
@@ -178,7 +178,7 @@ window.APP_EXAM_PAPERS['phs-113-1-phs003'] = {
    "type": "single",
    "q": "某醫院收治 66 名急性心肌梗塞患者，研究者定義每位患者其心肌梗塞發作前 7 天為暴露期，針對同一病例，事件發生前 1 個月的 7 天作為對照期，欲利用問卷訪視方式，收集並比較暴露期和對照期的睡眠品質好壞是否與心肌梗塞發生有關。有關此研究設計方法，下列敘述何者錯誤？",
    "o": [
-    "此 研 究 設 計為 配對 研 究 設計之 一 種，可 利用條 件 式羅吉斯 迴 歸 （ Conditional logisticregression）進行分析",
+    "此 研 究 設 計為 配對 研 究 設計之 一 種，可 利用條 件 式羅吉斯 迴 歸 （ Conditional logistic regression）進行分析",
     "用於研究急性事件與短期暴露之間的一種研究方法",
     "以自己作為對照組，其優勢為可避免干擾偏差之影響",
     "此研究設計前提條件之一為不適用於長期的累積暴露評估"
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['phs-113-1-phs003'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "使用統合分析（meta-analysis），將 4 篇不同研究的結果合併成單一個綜合效果（summaryeffect），下列何者是最好的理由？",
+   "q": "使用統合分析（meta-analysis），將 4 篇不同研究的結果合併成單一個綜合效果（summary effect），下列何者是最好的理由？",
    "o": [
     "4 篇研究均為高品質的研究",
     "異質性（heterogeneity）的統計檢定沒有偵測到異質性",

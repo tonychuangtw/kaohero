@@ -274,7 +274,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述何者為再生不良性貧血（aplastic anemia）患者可能的臨床表現？①心搏過速（tachycardia）②牙齦出血（gingival hemorrhage） ③口腔黏膜瘀斑（oral mucosal ecchymoses） ④口腔潰瘍（oralulcerations）",
+   "q": "下列敘述何者為再生不良性貧血（aplastic anemia）患者可能的臨床表現？①心搏過速（tachycardia）②牙齦出血（gingival hemorrhage） ③口腔黏膜瘀斑（oral mucosal ecchymoses） ④口腔潰瘍（oral ulcerations）",
    "o": [
     "①②③④",
     "僅①②③",
@@ -449,7 +449,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent2'] = {
     "依固化模式可分為自固化（self-cured）、光固化（light-cured）和雙固化（dual-cured）",
     "三級胺（tertiary amine）為活化劑（activator），但三級胺之退化會造成變色",
     "機械性質會受填料（filler）之含量及有機基質（organic matrix）之轉化程度影響",
-    "吸水性（water sorption）和溶解度（solubility）較樹脂修飾玻璃離子黏合劑（resin-modified glassionomer cements）高"
+    "吸水性（water sorption）和溶解度（solubility）較樹脂修飾玻璃離子黏合劑（resin-modified glass ionomer cements）高"
    ],
    "a": 3,
    "exp": "✅ (D) 錯的是這一個：樹脂黏合劑的吸水性與溶解度都「低於」樹脂改質玻璃離子黏合劑——後者含親水的聚丙烯酸與 HEMA，吸水膨脹是它的缺點。\n❌ (A) 正確：依固化方式分自固化、光固化與雙固化三型。\n❌ (B) 正確：三級胺是化學活化系統的活化劑，其氧化降解正是樹脂長期變黃的原因之一。\n❌ (C) 正確：填料含量與單體轉化率共同決定機械性質。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Luting agents）。"
@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent2'] = {
    "type": "single",
    "q": "關於腎上腺分泌的荷爾蒙（hormones）的敘述，下列何者錯誤？",
    "o": [
-    "腎上腺髓質分泌兒茶酚胺（catecholamine），包含腎上腺素與正腎上腺素（epinephrine andnorepinephrine）",
+    "腎上腺髓質分泌兒茶酚胺（catecholamine），包含腎上腺素與正腎上腺素（epinephrine and norepinephrine）",
     "腎上腺皮質分泌的 hormones 前驅物都是膽固醇（cholesterol）",
     "糖皮質類固醇（glucocorticoids）用來治癒肺臟疾病如氣喘",
     "可用於腎上腺機能不全（adrenal insufficiency）的替代療法（replacement therapy）"

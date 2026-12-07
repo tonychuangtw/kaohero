@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Sáng nay đoàn chúng ta đi tham quan hai điểm tại Thành phố Đài Nam, ＿＿＿ buổi chiều chúngta sẽ đi thăm quan tiếp hai điểm ở Thành phố Cao Hùng.",
+   "q": "Sáng nay đoàn chúng ta đi tham quan hai điểm tại Thành phố Đài Nam, ＿＿＿ buổi chiều chúng ta sẽ đi thăm quan tiếp hai điểm ở Thành phố Cao Hùng.",
    "o": [
     "Sau này",
     "Về sau",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Hôm nay chúng ta sẽ ăn lẩu. Có hai loại: lẩu bò đậu hũ thường và lẩu bò đậu hũ thối. Xin hỏi,trong đoàn chúng ta có ai không ăn ＿＿＿ đậu hũ thối không ạ ?",
+   "q": "Hôm nay chúng ta sẽ ăn lẩu. Có hai loại: lẩu bò đậu hũ thường và lẩu bò đậu hũ thối. Xin hỏi, trong đoàn chúng ta có ai không ăn ＿＿＿ đậu hũ thối không ạ ?",
    "o": [
     "Tốt",
     "Hết",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Sau khi xây dựng xong ＿＿＿ 101 ở Thành phố Đài Bắc, năm nào ở đây cũng tổ chức bắn pháohoa mừng năm mới.",
+   "q": "Sau khi xây dựng xong ＿＿＿ 101 ở Thành phố Đài Bắc, năm nào ở đây cũng tổ chức bắn pháo hoa mừng năm mới.",
    "o": [
     "Ngôi nhà",
     "Căn nhà",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Rất nhiều người khi đến Đài Loan đều muốn đến Đài Nam, vì ở đây ＿＿＿ là nơi có nhiều điểmdu lịch nổi tiếng như Pháo đài cổ An Bình, lầu Xích Khản v...v..., ＿＿＿ là nơi có nhiều món ănnổi tiếng nhất Đài Loan.",
+   "q": "Rất nhiều người khi đến Đài Loan đều muốn đến Đài Nam, vì ở đây ＿＿＿ là nơi có nhiều điểm du lịch nổi tiếng như Pháo đài cổ An Bình, lầu Xích Khản v...v..., ＿＿＿ là nơi có nhiều món ăn nổi tiếng nhất Đài Loan.",
    "o": [
     "Vì thế…cho nên",
     "Không những…mà còn",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "có ai nói gì với tôi_____, nên tôi hoàn toàn không biết việc ngày mai chúng ta đổi địa điểmtham quan.",
+   "q": "có ai nói gì với tôi_____, nên tôi hoàn toàn không biết việc ngày mai chúng ta đổi địa điểm tham quan.",
    "o": [
     "Chẳng…à",
     "Chẳng…không",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Nếu trong khi đi du lịch mà bị mất hộ chiếu, cần phải ＿＿＿ thông báo ngay cho hướng dẫn viêndu lịch, để họ tìm cách giải quyết giúp đỡ chúng ta.",
+   "q": "Nếu trong khi đi du lịch mà bị mất hộ chiếu, cần phải ＿＿＿ thông báo ngay cho hướng dẫn viên du lịch, để họ tìm cách giải quyết giúp đỡ chúng ta.",
    "o": [
     "Chậm trễ",
     "Lập tức",
@@ -341,12 +341,12 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Sau khi/ thực hiện/ mối quan hệ/ giữa/ Đài Loan/ được/ Tân hướng Nam/ và/ các nước/ Đông NamÁ / cải thiện/ một cách/ rõ rệt/ chính sách/",
+   "q": "Sau khi/ thực hiện/ mối quan hệ/ giữa/ Đài Loan/ được/ Tân hướng Nam/ và/ các nước/ Đông Nam Á / cải thiện/ một cách/ rõ rệt/ chính sách/",
    "o": [
-    "Sau khi chính sách thực hiện Tân hướng Nam, mối quan hệ giữa Đài Loan và các nước ĐôngNam Á một cách rõ rệt được cải thiện.",
-    "Thực hiện chính sách Tân hướng Nam sau khi, mối quan hệ giữa Đài Loan và các nước ĐôngNam Á được cải thiện một cách rõ rệt.",
-    "Sau khi thực hiện chính sách Tân hướng Nam, mối quan hệ Đài Loan giữa các nước Đông NamÁ và được cải thiện một cách rõ rệt.",
-    "Sau khi thực hiện chính sách Tân hướng Nam, mối quan hệ giữa Đài Loan và các nước ĐôngNam Á được cải thiện một cách rõ rệt."
+    "Sau khi chính sách thực hiện Tân hướng Nam, mối quan hệ giữa Đài Loan và các nước Đông Nam Á một cách rõ rệt được cải thiện.",
+    "Thực hiện chính sách Tân hướng Nam sau khi, mối quan hệ giữa Đài Loan và các nước Đông Nam Á được cải thiện một cách rõ rệt.",
+    "Sau khi thực hiện chính sách Tân hướng Nam, mối quan hệ Đài Loan giữa các nước Đông Nam Á và được cải thiện một cách rõ rệt.",
+    "Sau khi thực hiện chính sách Tân hướng Nam, mối quan hệ giữa Đài Loan và các nước Đông Nam Á được cải thiện một cách rõ rệt."
    ],
    "a": 3,
    "exp": "✅ (D) 正確語序為「Sau khi thực hiện chính sách Tân hướng Nam, mối quan hệ giữa Đài Loan và các nước Đông Nam Á được cải thiện một cách rõ rệt.」——「chính sách」為中心語、名稱在後，方式狀語「một cách rõ rệt」置於動詞之後。\n❌ (A) 「chính sách thực hiện」主謂顛倒，且「một cách rõ rệt được cải thiện」方式狀語錯置於動詞前。\n❌ (B) 「sau khi」被移到分句末尾，時間子句無法領起後文。\n❌ (C) 「mối quan hệ Đài Loan giữa các nước… và」把「giữa…và…」的框架拆散，關係對象讀不出來。\n📚 出處：越南語語序（時間子句、giữa…và…框架、方式狀語後置）"
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan tuy là một hòn đảo nhỏ, tổng chiều dài từ Bắc đến Nam khoảng hơn 300km, nhưng lạiđược chia thành hai khu vực thời tiết rõ rệt. Khu vực miền Bắc quanh năm nhiều mây và mưanhiều. Còn ở khu vực miền Nam lại ít mưa và trời nắng quanh năm. Nên cho dù là mùa hè haymùa đông thì nhiệt độ ở khu vực miền Nam bao giờ cũng ＿＿＿ khu vực miền Bắc.",
+   "q": "Đài Loan tuy là một hòn đảo nhỏ, tổng chiều dài từ Bắc đến Nam khoảng hơn 300km, nhưng lại được chia thành hai khu vực thời tiết rõ rệt. Khu vực miền Bắc quanh năm nhiều mây và mưa nhiều. Còn ở khu vực miền Nam lại ít mưa và trời nắng quanh năm. Nên cho dù là mùa hè hay mùa đông thì nhiệt độ ở khu vực miền Nam bao giờ cũng ＿＿＿ khu vực miền Bắc.",
    "o": [
     "Thấp hơn",
     "Như nhau",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Quý khách chú ý, quý khách phải nhớ rõ lịch trình du lịch ngày mai chúng ta đến những điểm nào,và sáng mai mấy giờ tàu ＿＿＿ nhé.",
+   "q": "Quý khách chú ý, quý khách phải nhớ rõ lịch trình du lịch ngày mai chúng ta đến những điểm nào, và sáng mai mấy giờ tàu ＿＿＿ nhé.",
    "o": [
     "Cất cánh",
     "Hỏng",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Một trong những lý do nhiều du khách Việt Nam muốn quay lại Đài Loan du lịch là vì ĐàiLoan ＿＿＿ là một nơi có phong cảnh tự nhiên tuyệt đẹp, ＿＿＿ là nơi có nhiều món ănngon và rẻ.",
+   "q": "Một trong những lý do nhiều du khách Việt Nam muốn quay lại Đài Loan du lịch là vì Đài Loan ＿＿＿ là một nơi có phong cảnh tự nhiên tuyệt đẹp, ＿＿＿ là nơi có nhiều món ăn ngon và rẻ.",
    "o": [
     "Không chỉ…mà",
     "Vừa…vừa",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Chợ đêm là một trong những điểm du lịch ＿＿＿ rất nhiều du khách đến tham quan của ĐàiLoan. Vì ở đó du khách không chỉ được ăn những món ăn ngon, mà còn được thưởng thức khôngkhí vô cùng náo nhiệt của chợ đêm.",
+   "q": "Chợ đêm là một trong những điểm du lịch ＿＿＿ rất nhiều du khách đến tham quan của Đài Loan. Vì ở đó du khách không chỉ được ăn những món ăn ngon, mà còn được thưởng thức không khí vô cùng náo nhiệt của chợ đêm.",
    "o": [
     "Thu hút",
     "Nổi danh",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Nếu muốn hoàn thuế tại sân bay, khi làm thủ tục, du khách phải trình hóa đơn, hộ chiếu và nhữngloại hàng hóa đã mua mới có thể làm thủ tục hoàn thuế. Từ “hoàn thuế” trong câu có nghĩa làngười mua hàng:",
+   "q": "Nếu muốn hoàn thuế tại sân bay, khi làm thủ tục, du khách phải trình hóa đơn, hộ chiếu và những loại hàng hóa đã mua mới có thể làm thủ tục hoàn thuế. Từ “hoàn thuế” trong câu có nghĩa là người mua hàng:",
    "o": [
     "Lấy lại tiền thuế.",
     "Trả thêm tiền thuế.",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Quý khách chú ý, khi lên máy bay, tất cả hành lý xách tay vui lòng để lên ＿＿＿ , không được đểtrên lối đi.",
+   "q": "Quý khách chú ý, khi lên máy bay, tất cả hành lý xách tay vui lòng để lên ＿＿＿ , không được để trên lối đi.",
    "o": [
     "Gầm ghế",
     "Gầm bàn",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Với chế độ bảo hiểm y tế tuyệt vời và những chính sách phúc lợi khác, Đài Loan đã nhiều nămđược ＿＿＿ là nơi đáng sống nhất thế giới.",
+   "q": "Với chế độ bảo hiểm y tế tuyệt vời và những chính sách phúc lợi khác, Đài Loan đã nhiều năm được ＿＿＿ là nơi đáng sống nhất thế giới.",
    "o": [
     "Xếp lượt",
     "Xếp hạng",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Việc nắm rõ hơn một ngoại ngữ là điều ＿＿＿ cho một hướng dẫn viên du lịch, vì nó khôngnhững giúp ích cho việc giao tiếp mà còn giúp hiểu biết về phong tục tập quán của đoàn kháchmình hướng dẫn.",
+   "q": "Việc nắm rõ hơn một ngoại ngữ là điều ＿＿＿ cho một hướng dẫn viên du lịch, vì nó không những giúp ích cho việc giao tiếp mà còn giúp hiểu biết về phong tục tập quán của đoàn khách mình hướng dẫn.",
    "o": [
     "Cần thiết",
     "Mật thiết",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Nhờ sự phát triển của ＿＿＿ , khách du lịch bây giờ chỉ cần xỏ giày và đi nghỉ dưỡng sau vài cáinhấp chuột.",
+   "q": "Nhờ sự phát triển của ＿＿＿ , khách du lịch bây giờ chỉ cần xỏ giày và đi nghỉ dưỡng sau vài cái nhấp chuột.",
    "o": [
     "Công nghiệp không khói",
     "Công nghệ thông tin",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Khách du lịch tự ý rời khỏi đoàn đi ra ngoài làm việc ＿＿＿ bị liệt vào danh sách cấm nhậpcảnh ＿＿＿ có thể bị phạt tù khi được tìm thấy.",
+   "q": "Khách du lịch tự ý rời khỏi đoàn đi ra ngoài làm việc ＿＿＿ bị liệt vào danh sách cấm nhập cảnh ＿＿＿ có thể bị phạt tù khi được tìm thấy.",
    "o": [
     "Nếu ... thì",
     "Tuy ... nhưng",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Hiện nay, trà sữa trân châu đã có mặt ở khắp nơi, nhưng thật sự không ở đâu ngon và rẻ như ở Đài Loan.Câu này có nghĩa là:",
+   "q": "Hiện nay, trà sữa trân châu đã có mặt ở khắp nơi, nhưng thật sự không ở đâu ngon và rẻ như ở Đài Loan. Câu này có nghĩa là:",
    "o": [
     "Trà sữa trân châu ở Đài Loan là hàng thật.",
     "Trà sữa trân châu ở Đài Loan ngon và rẻ nhất.",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Vì số lượng chỗ có hạn nên khách du lịch muốn cắm trại trong khuôn viên nông trường Vũ Lăngđều phải đặt qua mạng ＿＿＿ hai tháng.",
+   "q": "Vì số lượng chỗ có hạn nên khách du lịch muốn cắm trại trong khuôn viên nông trường Vũ Lăng đều phải đặt qua mạng ＿＿＿ hai tháng.",
    "o": [
     "Từ",
     "Sau",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan nổi tiếng thế giới không chỉ bởi trà sữa trân châu mà còn bởi một loại trà đặc biệt chỉ ĐàiLoan mới có là ＿＿＿ .",
+   "q": "Đài Loan nổi tiếng thế giới không chỉ bởi trà sữa trân châu mà còn bởi một loại trà đặc biệt chỉ Đài Loan mới có là ＿＿＿ .",
    "o": [
     "Trà nhài",
     "Trà sữa",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Nhờ vào sự phát triển của ＿＿＿ nông nghiệp, Đài Loan đã trở thành thiên đường của các loại tráicây.",
+   "q": "Nhờ vào sự phát triển của ＿＿＿ nông nghiệp, Đài Loan đã trở thành thiên đường của các loại trái cây.",
    "o": [
     "Xuất nhập khẩu",
     "Kĩ thuật canh tác",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Trong đoàn có một du khách bị bệnh tim không thể tham gia trò chơi mạo hiểm, người này có thểlựa chọn phương án nào khi đến Đài Trung?",
+   "q": "Trong đoàn có một du khách bị bệnh tim không thể tham gia trò chơi mạo hiểm, người này có thể lựa chọn phương án nào khi đến Đài Trung?",
    "o": [
     "Ngủ ở khách sạn Regal.",
     "Được trả lại 650,000 VND.",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "吐氣末正壓（positive end-expiratory pressure，PEEP）於下列何年，首次介紹應用於 acute respiratorydistress syndrome（ARDS）病人？",
+   "q": "吐氣末正壓（positive end-expiratory pressure，PEEP）於下列何年，首次介紹應用於 acute respiratory distress syndrome（ARDS）病人？",
    "o": [
     "1935 年",
     "1946 年",
@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列四種壓力：①左心室舒張末期壓力（left ventricular end-diastolic pressure，LVEDP） ②右心室舒張末期壓力（right ventricular end-diastolic pressure，RVEDP） ③肺動脈楔壓（pulmonary artery wedgepressure，PAWP） ④平均肺動脈壓力（mean pulmonary arterial pressure，MPAP）。臨床上以 (a) 數值反映左心室之前負荷，但於加護病房內因不易直接取得，經常由測量 (b) 得知。請問 (a) 與 (b) 各為那一個壓力？",
+   "q": "下列四種壓力：①左心室舒張末期壓力（left ventricular end-diastolic pressure，LVEDP） ②右心室舒張末期壓力（right ventricular end-diastolic pressure，RVEDP） ③肺動脈楔壓（pulmonary artery wedge pressure，PAWP） ④平均肺動脈壓力（mean pulmonary arterial pressure，MPAP）。臨床上以 (a) 數值反映左心室之前負荷，但於加護病房內因不易直接取得，經常由測量 (b) 得知。請問 (a) 與 (b) 各為那一個壓力？",
    "o": [
     "(a)：LVEDP，(b)：PAWP",
     "(a)：LVEDP，(b)：MPAP",

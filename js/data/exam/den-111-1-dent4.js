@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent4'] = {
     "可復位之關節盤前異位（anterior disk displacement with reduction）磁共振（MRI）影像，通常在閉口時可顯示出關節盤位移",
     "可復位之關節盤前異位（anterior disk displacement with reduction）磁共振（MRI）影像，通常在張口位置時，關節盤的 intermediate zone 會在髁頭以及關節隆突（articular eminence）之間",
     "不可復位之關節盤異位（disk displacement without reduction）在傳統的顳顎關節 X 光片（plain film）的表現與可復位之關節盤異位（disk displacement with reduction）不同",
-    "不可復位之關節盤異位（disk displacement without reduction）在磁共振（MRI）影像閉口位置，與 Wilkes StageI and II 相同，關節盤都是在前移位置"
+    "不可復位之關節盤異位（disk displacement without reduction）在磁共振（MRI）影像閉口位置，與 Wilkes Stage I and II 相同，關節盤都是在前移位置"
    ],
    "a": 2,
    "exp": "✅ (C) 傳統平面 X 光片根本看不到關節盤這種軟組織，因此可復位與不可復位的關節盤異位在片子上「看起來一樣」——說兩者表現不同並不成立，所以這句錯誤。\n❌ (A) 敘述正確：磁振造影在閉口位可看到關節盤前移。\n❌ (B) 敘述正確：可復位者張口時關節盤回到髁頭與關節隆突之間的正確位置。\n❌ (D) 敘述正確：閉口位時兩者的關節盤都在前移位置。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion, 8th ed.（TMJ imaging）。"
@@ -572,7 +572,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent4'] = {
    "q": "關於前庭區腫裂齦瘤（epulis fissuratum）的敘述，下列何者錯誤？",
    "o": [
     "如果增生的軟組織較初期時，可以把假牙過度接觸的地方修掉，用軟底墊（soft liner）治療， 增生的軟組織會自行消除",
-    "大量的發炎性纖維組織，可切除後並做繼生上皮形成（secondary epithelialization），因為初級閉合（primaryclosure）可能導致前庭（vestibule）消失",
+    "大量的發炎性纖維組織，可切除後並做繼生上皮形成（secondary epithelialization），因為初級閉合（primary closure）可能導致前庭（vestibule）消失",
     "手術後戴上暫時性的假牙或手術固定裝置（splint）持續 5～7 天",
     "只發生在全口無牙的病人"
    ],
@@ -725,7 +725,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "嚴重中臉部畸形（midface deformities）合併眶下緣及顴骨發育不足（infraorbital rim and malareminencedeficiency），此時較適合之矯正術式為下列何者？",
+   "q": "嚴重中臉部畸形（midface deformities）合併眶下緣及顴骨發育不足（infraorbital rim and malar eminencedeficiency），此時較適合之矯正術式為下列何者？",
    "o": [
     "勒福一型截骨術（Le Fort I osteotomy）",
     "勒福二型截骨術（Le Fort II osteotomy）",

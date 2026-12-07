@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt6'] = {
    "o": [
     "上呼吸道感染是最常見問題",
     "下呼吸道感染之機率，與其免疫能力，尤其是 CD4 淋巴球之數量有關",
-    "若血中 CD4 淋巴球 ＜200 cells/mm³，最可能是細菌性肺炎或肺囊蟲肺炎（pneumocystis cariniipneumonia）",
+    "若血中 CD4 淋巴球 ＜200 cells/mm³，最可能是細菌性肺炎或肺囊蟲肺炎（pneumocystis carinii pneumonia）",
     "同性戀者較注射藥物成癮者，更容易有細菌性肺炎或結核菌感染"
    ],
    "a": 3,

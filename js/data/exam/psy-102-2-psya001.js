@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['psy-102-2-psya001'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "雙盲（double blind）設計有助於避免下列何者？①實驗者的預期效應 ②參與者的安慰劑效應（placeboeffect） ③侵犯參與者隱私 ④相關研究（correlational study）中的混淆變項（confounding variable）影響",
+   "q": "雙盲（double blind）設計有助於避免下列何者？①實驗者的預期效應 ②參與者的安慰劑效應（placebo effect） ③侵犯參與者隱私 ④相關研究（correlational study）中的混淆變項（confounding variable）影響",
    "o": [
     "①④",
     "②③",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['psy-102-2-psya001'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "某些文化崇敬可以不帶地圖而能獨自航行很遠的水手。根據 Gardner 的多元智力理論（Theory of multipleintelligences），這樣的水手需要何種智能？",
+   "q": "某些文化崇敬可以不帶地圖而能獨自航行很遠的水手。根據 Gardner 的多元智力理論（Theory of multiple intelligences），這樣的水手需要何種智能？",
    "o": [
     "空間智能（Spatial intelligence）與肢體動覺智能（Bodily kinesthetic intelligence）",
     "空間智能（Spatial intelligence）與自然觀察智能（Naturalistic intelligence）",

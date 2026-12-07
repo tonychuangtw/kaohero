@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Scheme 語言是屬於 LISP 串列式語言之一，若函式 getLast 定義為取出串列最後的元素；getTheRest 定義為取出串列除第一個元素外的剩餘元素；若 List = {2, 0, 1, 2, 0, 1, 0, 7}，試問（getLast（getTheRest（getTheRestList ）））輸出為何？",
+   "q": "Scheme 語言是屬於 LISP 串列式語言之一，若函式 getLast 定義為取出串列最後的元素；getTheRest 定義為取出串列除第一個元素外的剩餘元素；若 List = {2, 0, 1, 2, 0, 1, 0, 7}，試問（getLast（getTheRest（getTheRest List ）））輸出為何？",
    "o": [
     "2",
     "7",

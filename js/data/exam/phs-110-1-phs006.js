@@ -88,7 +88,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs006'] = {
    "o": [
     "初級評估乃評估壓力事件對個體的意義是否具威脅性",
     "次級評估指個體自己因應壓力事件的資源",
-    "所有壓力源都會引發一系列生理反應，包括警覺反應（alarm reaction）、抵抗期（stage ofresistance）及耗竭期（stage of exhaustion）",
+    "所有壓力源都會引發一系列生理反應，包括警覺反應（alarm reaction）、抵抗期（stage of resistance）及耗竭期（stage of exhaustion）",
     "睡眠被視為是生理緊張狀態回復之重要資源"
    ],
    "a": 2

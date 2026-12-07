@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "ANSI/IEEE C63.19 標準可用於判斷助聽器搭配行動電話接聽時的相容性（hearing aid compatibility,HAC）。根據此標準，下列何項搭配最容易受到雜訊干擾？",
+   "q": "ANSI/IEEE C63.19 標準可用於判斷助聽器搭配行動電話接聽時的相容性（hearing aid compatibility, HAC）。根據此標準，下列何項搭配最容易受到雜訊干擾？",
    "o": [
     "M1 等級行動電話搭配 M1 等級助聽器",
     "M3 等級行動電話搭配 M4 等級助聽器",
@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何種問卷較適合評估幼童的助聽器佩戴效益？①言語、空間及品質聽力量表（Speech, Spatial andQualities of Hearing Scale, SSQ） ②有意義聽覺整合量表（Meaningful Auditory Integration Scale, MAIS）③助聽器效果評價簡表（Profile of Hearing Aid Benefit, PHAB） ④日常聽覺行為量表（AuditoryBehavior in Everyday Life, ABEL）",
+   "q": "下列何種問卷較適合評估幼童的助聽器佩戴效益？①言語、空間及品質聽力量表（Speech, Spatial and Qualities of Hearing Scale, SSQ） ②有意義聽覺整合量表（Meaningful Auditory Integration Scale, MAIS）③助聽器效果評價簡表（Profile of Hearing Aid Benefit, PHAB） ④日常聽覺行為量表（Auditory Behavior in Everyday Life, ABEL）",
    "o": [
     "①③",
     "僅②③",

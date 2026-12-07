@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "利用副木穿戴協助腦性麻痺患者降低手部肌肉張力，職能治療師是依據下列何種治療性方法（therapeuticapproach）為概念來製作此副木？",
+   "q": "利用副木穿戴協助腦性麻痺患者降低手部肌肉張力，職能治療師是依據下列何種治療性方法（therapeutic approach）為概念來製作此副木？",
    "o": [
     "多重情境法（multicontext approach）",
     "復健法（rehabilitation approach）",
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot3'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "若腦傷病人能自發性的張開眼睛，並依指令移動肢體，且能正確應答人、時、地的概念，其Glasgow ComaScale的得分為幾分？",
+   "q": "若腦傷病人能自發性的張開眼睛，並依指令移動肢體，且能正確應答人、時、地的概念，其Glasgow Coma Scale的得分為幾分？",
    "o": [
     "5",
     "8",

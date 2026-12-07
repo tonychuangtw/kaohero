@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "為避免使用單一管路的非侵襲性正壓呼吸器時二氧化碳重複吸入，建議吐氣正壓（expiratory positiveairway pressure, EPAP）最少要設多少cm H₂O？",
+   "q": "為避免使用單一管路的非侵襲性正壓呼吸器時二氧化碳重複吸入，建議吐氣正壓（expiratory positive airway pressure, EPAP）最少要設多少cm H₂O？",
    "o": [
     "2",
     "4",
@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt4'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "使用airway pressure release ventilation模式時，設定low CPAP的壓力釋放時間，是以peak expiratoryflow下降至初始值的多少%較為適當？",
+   "q": "使用airway pressure release ventilation模式時，設定low CPAP的壓力釋放時間，是以peak expiratory flow下降至初始值的多少%較為適當？",
    "o": [
     "25",
     "50",
@@ -409,7 +409,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "一位87歲因肺氣腫造成左肺氣胸接受胸管置放的病人，因呼吸衰竭接受氣管內管插管並使用侵襲性正壓呼吸器，呼吸器設定ACMV，VT 500 mL，FiO₂ 0.55，呼吸次數12 breaths/min，PEEP 3 cm H₂O。3天後，當你／妳檢視呼吸器設定時，面板病人呼吸道生理監測值顯示病人呼吸次數24 breaths/min，吐氣潮氣容積VTe 360mL，通氣量11 L/min，尖峰吸氣壓46 cm H₂O，氣道高原壓 38 cm H₂O，此時應當做的檢查或處置，何者錯誤？",
+   "q": "一位87歲因肺氣腫造成左肺氣胸接受胸管置放的病人，因呼吸衰竭接受氣管內管插管並使用侵襲性正壓呼吸器，呼吸器設定ACMV，VT 500 mL，FiO₂ 0.55，呼吸次數12 breaths/min，PEEP 3 cm H₂O。3天後，當你／妳檢視呼吸器設定時，面板病人呼吸道生理監測值顯示病人呼吸次數24 breaths/min，吐氣潮氣容積VTe 360 mL，通氣量11 L/min，尖峰吸氣壓46 cm H₂O，氣道高原壓 38 cm H₂O，此時應當做的檢查或處置，何者錯誤？",
    "o": [
     "抽動脈血檢查是否有缺氧",
     "是否因發燒或是傷口疼痛造成呼吸急促與每分鐘通氣量增加",
@@ -745,7 +745,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列有關呼吸器通氣模式圖形的敘述，何者正確？ ①A是volume control ventilation ②B是pressurecontrol ventilation ③C是pressure support ventilation",
+   "q": "下列有關呼吸器通氣模式圖形的敘述，何者正確？ ①A是volume control ventilation ②B是pressure control ventilation ③C是pressure support ventilation",
    "o": [
     "①②③",
     "僅②③",
@@ -860,7 +860,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "長期使用正壓呼吸器會有下列那些賀爾蒙之變化，使身體水分和鹽分滯留產生水腫？①plasma reninactivity增加 ②atrial natriuretic hormone減少 ③aldosterone減少 ④vasopressin減少",
+   "q": "長期使用正壓呼吸器會有下列那些賀爾蒙之變化，使身體水分和鹽分滯留產生水腫？①plasma renin activity增加 ②atrial natriuretic hormone減少 ③aldosterone減少 ④vasopressin減少",
    "o": [
     "①②",
     "②③",
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt4'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "有關雙相氣道正壓通氣（bilevel positive pressure ventilation）的敘述，下列何者正確？①CPAP是自主呼吸加上吐氣末正壓 ②S mode是壓力支持模式加上吐氣末正壓，需要設定IPAP與EPAP ③ST mode是傳統認知的AC mode ④Portable pressure targeted ventilator（PTV）是雙相持續呼吸道正壓（bilevelcontinuous positive airway pressure）",
+   "q": "有關雙相氣道正壓通氣（bilevel positive pressure ventilation）的敘述，下列何者正確？①CPAP是自主呼吸加上吐氣末正壓 ②S mode是壓力支持模式加上吐氣末正壓，需要設定IPAP與EPAP ③ST mode是傳統認知的AC mode ④Portable pressure targeted ventilator（PTV）是雙相持續呼吸道正壓（bilevel continuous positive airway pressure）",
    "o": [
     "僅①③④",
     "僅①②④",

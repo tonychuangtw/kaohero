@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "使用一平行X光柵（parallel grid），柵高（height of the grid strip）為2.4 mm且鉛條間寬（grid stripinterspace width）為300 µm，已知SID（source-to-image receptor distance）為120 cm，則影像接受器中央軸到截止距離（distance to cutoff）為多少cm？",
+   "q": "使用一平行X光柵（parallel grid），柵高（height of the grid strip）為2.4 mm且鉛條間寬（grid strip interspace width）為300 µm，已知SID（source-to-image receptor distance）為120 cm，則影像接受器中央軸到截止距離（distance to cutoff）為多少cm？",
    "o": [
     "5",
     "10",
@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "若二介質的聲阻抗（media impedance）分別為40和60 rayls，則強度傳輸係數（intensity transmissioncoefficient）為多少？",
+   "q": "若二介質的聲阻抗（media impedance）分別為40和60 rayls，則強度傳輸係數（intensity transmission coefficient）為多少？",
    "o": [
     "0.04",
     "0.48",
@@ -811,7 +811,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Virtual simulation 軟體程式可提供下列那些功能？①outlining of external contours ②outlining of targetvolumes ③outlining of DVH ④review of multiple treatment planning",
+   "q": "Virtual simulation 軟體程式可提供下列那些功能？①outlining of external contours ②outlining of target volumes ③outlining of DVH ④review of multiple treatment planning",
    "o": [
     "①②③",
     "①②④",
@@ -963,7 +963,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是影響正子發射斷層掃描（positron emission tomography, PET）空間解析度（spatialresolution）的因素？",
+   "q": "下列何者不是影響正子發射斷層掃描（positron emission tomography, PET）空間解析度（spatial resolution）的因素？",
    "o": [
     "晶體材料",
     "晶體大小與形狀",

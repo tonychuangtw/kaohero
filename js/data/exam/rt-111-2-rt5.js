@@ -36,8 +36,8 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "q": "設定急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）病人的呼吸器，關於吸氣吐氣時間比（inspiratory-to-expiratory ratio, I：E ratio）的考量，下列何者錯誤？",
    "o": [
     "由於肺部的順從性較差，需要的吐氣時間較長，建議 I：E ratio 為 1：2.5",
-    "降低吸氣相的氣流速率（inspiratory flow rate），可以延長吸氣時間，進而降低氣道高原壓力（plateau airwaypressure, Pplat）",
-    "當病人呼吸速率較快，延長吸氣時間的結果可能會造成自發性吐氣末正壓（auto-positive end-expiratorypressure, auto-PEEP）",
+    "降低吸氣相的氣流速率（inspiratory flow rate），可以延長吸氣時間，進而降低氣道高原壓力（plateau airway pressure, Pplat）",
+    "當病人呼吸速率較快，延長吸氣時間的結果可能會造成自發性吐氣末正壓（auto-positive end-expiratory pressure, auto-PEEP）",
     "出現 auto-PEEP 時，Pplat 可能會上升"
    ],
    "a": 0
@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "意識清楚病人因持續呼吸短促至急診室，室內空氣之動脈血氣體分析 ABG 如下：pH＝7.2，PaCO2＝60 mmHg，PaO2＝55 mm Hg，HCO3⁻＝23 mEq/L，下列敘述何者正確？",
+   "q": "意識清楚病人因持續呼吸短促至急診室，室內空氣之動脈血氣體分析 ABG 如下：pH＝7.2，PaCO2＝60 mm Hg，PaO2＝55 mm Hg，HCO3⁻＝23 mEq/L，下列敘述何者正確？",
    "o": [
     "病人處於 respiratory alkalosis 狀態",
     "病人處於 metabolic acidosis 狀態",
@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "敗血症或敗血性休克病人，根據 SOFA score（sequential organ failure assessment score）評估其死亡率，SOFAscore 評估項目包括下列何者？ ①Glasgow Coma Scale ②serum blood urea nitrogen（BUN） ③INR ④PaO2/FiO2 ⑤serum bilirubin ⑥mean arterial pressure",
+   "q": "敗血症或敗血性休克病人，根據 SOFA score（sequential organ failure assessment score）評估其死亡率，SOFA score 評估項目包括下列何者？ ①Glasgow Coma Scale ②serum blood urea nitrogen（BUN） ③INR ④PaO2/FiO2 ⑤serum bilirubin ⑥mean arterial pressure",
    "o": [
     "①②③④",
     "②③④⑥",
@@ -702,7 +702,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "q": "有關新生兒持續性肺高壓症（persistent pulmonary hypertension of the newborn, PPHN）的敘述，下列何者錯誤？",
    "o": [
     "PPHN 指的是新生兒出生後，肺血管的壓力依然維持在很高的狀態",
-    "胎兒在子宮內，肺血管阻力（pulmonary vascular resistance, PVR）比全身周邊血管阻力（systemic vascularresistance, SVR）還低",
+    "胎兒在子宮內，肺血管阻力（pulmonary vascular resistance, PVR）比全身周邊血管阻力（systemic vascular resistance, SVR）還低",
     "造成 PPHN 的原因，可能包括肺實質疾病如胎便吸入症候群（MAS）或先天性心臟病造成肺靜脈回流阻塞，也有可能成因不明（idiopathic）",
     "如果懷孕時羊水流失，造成胎兒肺發育不全（lung hypoplasia），也可能導致 PPHN"
    ],
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "有關血氧運輸及消耗的敘述，下列何者錯誤？（VO2＝oxygen uptake；DO2＝oxygen delivery；O2ER＝oxygenextraction ratio；SaO2/SvO2＝oxyhemoglobin saturation in arterial/mixed venous blood）",
+   "q": "有關血氧運輸及消耗的敘述，下列何者錯誤？（VO2＝oxygen uptake；DO2＝oxygen delivery；O2ER＝oxygen extraction ratio；SaO2/SvO2＝oxyhemoglobin saturation in arterial/mixed venous blood）",
    "o": [
     "VO2＝DO2×O2ER＝DO2×（SaO2-SvO2）",
     "VO2 正常為 25%DO2，O2ER 正常為 0.25",

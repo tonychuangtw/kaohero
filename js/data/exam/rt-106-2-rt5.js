@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "吐氣末陽壓（positive end-expiratory pressure，PEEP）對急性呼吸窘迫症候群（acute respiratory distresssyndrome）病患的影響，下列敘述何者錯誤？",
+   "q": "吐氣末陽壓（positive end-expiratory pressure，PEEP）對急性呼吸窘迫症候群（acute respiratory distress syndrome）病患的影響，下列敘述何者錯誤？",
    "o": [
     "PEEP會造成volume trauma，所以要愈低愈好",
     "提高PEEP可以改善病患的血氧含量",
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列有關病人發生急性發作於慢性高二氧化碳性呼吸衰竭（acute on chronic hypercapnic respiratoryfailure）之敘述，何者錯誤？",
+   "q": "下列有關病人發生急性發作於慢性高二氧化碳性呼吸衰竭（acute on chronic hypercapnic respiratory failure）之敘述，何者錯誤？",
    "o": [
     "常需要機械通氣（mechanical ventilation）輔助",
     "容易產生水腫（edema）",
@@ -1122,7 +1122,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，造成運動肺功能的變化，下列敘述何者正確？①因為運動增加生理的死腔（physiological deadspace），導致運動後O2 saturation下降 ②運動後Tidal volume loop向左移動，因為增加吸氣容量（inspiratory capacity） ③如果病人呼吸速率更快，運動後Tidal volume loop會更向左移動 ④使用吸入性抗乙醯膽鹼有效時，可減少運動後Tidal volume loop向左移動",
+   "q": "承上題，造成運動肺功能的變化，下列敘述何者正確？①因為運動增加生理的死腔（physiological dead space），導致運動後O2 saturation下降 ②運動後Tidal volume loop向左移動，因為增加吸氣容量（inspiratory capacity） ③如果病人呼吸速率更快，運動後Tidal volume loop會更向左移動 ④使用吸入性抗乙醯膽鹼有效時，可減少運動後Tidal volume loop向左移動",
    "o": [
     "僅②③",
     "僅①③",

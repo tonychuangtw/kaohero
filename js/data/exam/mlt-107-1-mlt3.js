@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不符合IUPAC（International Union of Pure and Applied Chemistry）一級標準品（primaryreference material）的規定？",
+   "q": "下列何者不符合IUPAC（International Union of Pure and Applied Chemistry）一級標準品（primary reference material）的規定？",
    "o": [
     "純度需達到99.8%",
     "在104～110℃下乾燥不會分解",

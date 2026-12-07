@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "When our cells are damaged––for instance, by toxins or ＿＿＿ from the environment––we may experiencediscomfort and inflammation.",
+   "q": "When our cells are damaged––for instance, by toxins or ＿＿＿ from the environment––we may experience discomfort and inflammation.",
    "o": [
     "formation",
     "generation",

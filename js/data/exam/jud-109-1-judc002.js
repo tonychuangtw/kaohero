@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['jud-109-1-judc002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "This singer is _____ of plagiarism because his new song is mostly in accord with the original lyrics created by aprevious master.",
+   "q": "This singer is _____ of plagiarism because his new song is mostly in accord with the original lyrics created by a previous master.",
    "o": [
     "accused",
     "excused",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['jud-109-1-judc002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "You don't need to shop at the supermarket because many _____ gather around the plaza every morning, sellingvegetables and fruits.",
+   "q": "You don't need to shop at the supermarket because many _____ gather around the plaza every morning, selling vegetables and fruits.",
    "o": [
     "soldiers",
     "vendors",

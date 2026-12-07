@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Guest: My friend has just fallen over and cut his leg badly. It is Ms. Lin from room 510.Clerk:",
+   "q": "Guest: My friend has just fallen over and cut his leg badly. It is Ms. Lin from room 510. Clerk:",
    "o": [
     "That’s right, ma’am. I hope you will have a good rest.",
     "I’m afraid we do not have any ambulance.",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Susan Lee is a sales manager at a travel agency. It specializes in selling flight tickets, hotelreservation, and tours ＿＿＿ .",
+   "q": "Susan Lee is a sales manager at a travel agency. It specializes in selling flight tickets, hotel reservation, and tours ＿＿＿ .",
    "o": [
     "aboard",
     "abroad",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Tom: Do not go into it for money. The most ＿＿＿ aspect of my job is that I go to different placesand talk about my own travel experiences.",
+   "q": "Tom: Do not go into it for money. The most ＿＿＿ aspect of my job is that I go to different places and talk about my own travel experiences.",
    "o": [
     "anxious",
     "incomplete",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "If the tobacco products we bring exceed the travelers’ ＿＿＿ , we may have to pay customs dutiesand other charges.",
+   "q": "If the tobacco products we bring exceed the travelers’ ＿＿＿ , we may have to pay customs duties and other charges.",
    "o": [
     "allowance",
     "budget",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: Your suitcase is a bit heavy. You’ll need to pay for an excess baggage fee.Passenger: Oh. What’s the weight ＿＿＿ ?",
+   "q": "Clerk: Your suitcase is a bit heavy. You’ll need to pay for an excess baggage fee. Passenger: Oh. What’s the weight ＿＿＿ ?",
    "o": [
     "limit",
     "limitation",
@@ -119,7 +119,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Our hotel is equipped with in-room ＿＿＿ , such as air-conditioning, hairdryer, Wi-Fi, iron andhypoallergenic bedding.",
+   "q": "Our hotel is equipped with in-room ＿＿＿ , such as air-conditioning, hairdryer, Wi-Fi, iron and hypoallergenic bedding.",
    "o": [
     "appointments",
     "facilities",
@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "People often keep ＿＿＿ animals as pets for fun. However, when pet owners release these animalsback into the wild, indigenous animals may be unable to compete.",
+   "q": "People often keep ＿＿＿ animals as pets for fun. However, when pet owners release these animals back into the wild, indigenous animals may be unable to compete.",
    "o": [
     "non-native",
     "non-stop",
@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: Could I have an aisle seat? I want to keep my guitar with me.Check- in clerk: Oh, I’m sorry. The aisle should not be ＿＿＿ by any personal belonging.",
+   "q": "Passenger: Could I have an aisle seat? I want to keep my guitar with me. Check- in clerk: Oh, I’m sorry. The aisle should not be ＿＿＿ by any personal belonging.",
    "o": [
     "banned",
     "blocked",
@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "To keep guests and employees safe, a hotel in Burbank ＿＿＿ a thermal imaging and feverdetection system that can read body temperatures as guests and employees enter the hotel.",
+   "q": "To keep guests and employees safe, a hotel in Burbank ＿＿＿ a thermal imaging and fever detection system that can read body temperatures as guests and employees enter the hotel.",
    "o": [
     "implemented",
     "implanted",
@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Customer: I would like to return this shirt because it doesn’t fit.Clerk: I’m sorry. This shirt was on sale. We don’t give a ＿＿＿ if the item is on sale.",
+   "q": "Customer: I would like to return this shirt because it doesn’t fit. Clerk: I’m sorry. This shirt was on sale. We don’t give a ＿＿＿ if the item is on sale.",
    "o": [
     "refund",
     "reunion",
@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: I missed the connecting flight due to the weather. Can you rebook me on the next availableflight? By the way, will the airline offer any ＿＿＿ for meals or accommodations?",
+   "q": "Traveler: I missed the connecting flight due to the weather. Can you rebook me on the next available flight? By the way, will the airline offer any ＿＿＿ for meals or accommodations?",
    "o": [
     "compliment",
     "companion",
@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "A: Oh, my God! My passport is missing.B: Calm down! Let us report it to the local police authorities and contact the nearest Embassy. Theycan help us ＿＿＿ your passport.",
+   "q": "A: Oh, my God! My passport is missing. B: Calm down! Let us report it to the local police authorities and contact the nearest Embassy. They can help us ＿＿＿ your passport.",
    "o": [
     "remind",
     "reissue",
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I would like to check out, please.Reception clerk: Sir, your credit card has been ＿＿＿ . Do you have another card?",
+   "q": "Guest: I would like to check out, please. Reception clerk: Sir, your credit card has been ＿＿＿ . Do you have another card?",
    "o": [
     "approved",
     "declined",
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "shopping is a kind of mental health disorder in which an individual cannot resist thetemptation to buy something, even if one does not need it.",
+   "q": "shopping is a kind of mental health disorder in which an individual cannot resist the temptation to buy something, even if one does not need it.",
    "o": [
     "Comparable",
     "Compatible",
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Angela: Don’t I get a discount? That sign on the wall says 20 percent off on all purchases.Clerk:",
+   "q": "Angela: Don’t I get a discount? That sign on the wall says 20 percent off on all purchases. Clerk:",
    "o": [
     "It is a good offer.",
     "Yes, but the discount doesn’t apply to sales items.",
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I’d like to make an international call to Taiwan.Operator: Certainly, sir. Is this a paid call?Guest:",
+   "q": "Guest: I’d like to make an international call to Taiwan. Operator: Certainly, sir. Is this a paid call? Guest:",
    "o": [
     "It is a collect call.",
     "The phone number is 2-234-5678.",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: Excuse me. Can you tell me how to take the subway to the museum?B: You can take the green line to Harrington stop and ＿＿＿ to the orange line. Get out at CentralPark and take the museum exit.",
+   "q": "A: Excuse me. Can you tell me how to take the subway to the museum? B: You can take the green line to Harrington stop and ＿＿＿ to the orange line. Get out at Central Park and take the museum exit.",
    "o": [
     "switch",
     "replace",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I would like to make a reservation for the bus tour tomorrow.Travel agent: Oh, I’m sorry, sir. We just ＿＿＿ the last seats on that one.",
+   "q": "Guest: I would like to make a reservation for the bus tour tomorrow. Travel agent: Oh, I’m sorry, sir. We just ＿＿＿ the last seats on that one.",
    "o": [
     "booked",
     "bought",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "ABC Duty Free is the best place for duty free shopping. The prices are generally better than otherduty free places, and it has got a big ＿＿＿ , too.",
+   "q": "ABC Duty Free is the best place for duty free shopping. The prices are generally better than other duty free places, and it has got a big ＿＿＿ , too.",
    "o": [
     "entity",
     "selection",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I will have a grilled chicken sandwich. Does that ＿＿＿ with anything?Waiter: Yes, it includes French fries and a soup.",
+   "q": "Guest: I will have a grilled chicken sandwich. Does that ＿＿＿ with anything? Waiter: Yes, it includes French fries and a soup.",
    "o": [
     "collect",
     "come",
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Singapore is well known for its strict laws. Graffiti on both public and private properties canreceive ＿＿＿ ranging from fines, jail, to caning.",
+   "q": "Singapore is well known for its strict laws. Graffiti on both public and private properties can receive ＿＿＿ ranging from fines, jail, to caning.",
    "o": [
     "assessments",
     "quotas",
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "To provide a disabled-friendly lodging environment, the ＿＿＿ of a guest room for people in awheelchair include lower cloth rails, an adjustable bed, a shower chair, and a raised toilet.",
+   "q": "To provide a disabled-friendly lodging environment, the ＿＿＿ of a guest room for people in a wheelchair include lower cloth rails, an adjustable bed, a shower chair, and a raised toilet.",
    "o": [
     "signs",
     "capacities",
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Waitress: You order one Farmer’s Breakfast. How would you like your eggs?Guest:",
+   "q": "Waitress: You order one Farmer’s Breakfast. How would you like your eggs? Guest:",
    "o": [
     "I like them very much.",
     "Over-easy.",
@@ -485,7 +485,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Guest: This is room 221. The air conditioning and recessed light are not working. They do not eventurn on.Clerk: Sir, to turn on the electricity in the room you need to place the key card in the ＿＿＿ next tothe door.",
+   "q": "Guest: This is room 221. The air conditioning and recessed light are not working. They do not even turn on.Clerk: Sir, to turn on the electricity in the room you need to place the key card in the ＿＿＿ next tothe door.",
    "o": [
     "hole",
     "nook",
@@ -501,7 +501,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Guest: We have waited over at least 30 minutes. Please tell the kitchen to speed it up.…………………………Waitress: Here is your meal, sir. We are truly sorry for the delay. We would like to offer youa/an ＿＿＿ drink.",
+   "q": "Guest: We have waited over at least 30 minutes. Please tell the kitchen to speed it up.…………………………Waitress: Here is your meal, sir. We are truly sorry for the delay. We would like to offer you a/an ＿＿＿ drink.",
    "o": [
     "approving",
     "apologetic",
@@ -543,7 +543,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Technology allows people to go on ＿＿＿ tours on their computers to see museums, world heritagesites, and other attractions before they plan a trip.",
+   "q": "Technology allows people to go on ＿＿＿ tours on their computers to see museums, world heritage sites, and other attractions before they plan a trip.",
    "o": [
     "various",
     "vehicular",
@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "In the last decade, online shopping has experienced an explosive growth due to the fact it representsa more economic and convenient approach to purchasing in ＿＿＿ to traditional shopping.",
+   "q": "In the last decade, online shopping has experienced an explosive growth due to the fact it represents a more economic and convenient approach to purchasing in ＿＿＿ to traditional shopping.",
    "o": [
     "adaption",
     "comparison",
@@ -571,7 +571,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Emily: I would like to claim a tax refund.Clerk: Sure, please have a seat. You need to fill in this application form and also provide me allthat you need to refund, and a 5% fee will be charged from the total amount.",
+   "q": "Emily: I would like to claim a tax refund. Clerk: Sure, please have a seat. You need to fill in this application form and also provide me all that you need to refund, and a 5% fee will be charged from the total amount.",
    "o": [
     "receipts",
     "recipes",
@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Lisa:Hotel clerk: You can go to the 15th floor where our gym is and as long as you have running shoeswith you, you can use all of our equipment with no extra charge.",
+   "q": "Lisa:Hotel clerk: You can go to the 15th floor where our gym is and as long as you have running shoes with you, you can use all of our equipment with no extra charge.",
    "o": [
     "How would you like your room?",
     "Do you want a non-smoking room?",
@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Mary: I love seafood. What would you recommend me to order?Attendant:",
+   "q": "Mary: I love seafood. What would you recommend me to order? Attendant:",
    "o": [
     "You will love to have an ice cream.",
     "How about our signature house steak?",
@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Captain: Good afternoon, passengers. This is your captain speaking. First, I’d like to welcomeeveryone on Rightwing flight 86A. We are currently ＿＿＿ at an altitude of 3,300 feet at anairspeed of 400 miles per hour.",
+   "q": "Captain: Good afternoon, passengers. This is your captain speaking. First, I’d like to welcome everyone on Rightwing flight 86A. We are currently ＿＿＿ at an altitude of 3,300 feet at an airspeed of 400 miles per hour.",
    "o": [
     "cruising",
     "sailing",
@@ -627,7 +627,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: This is the final boarding call for John and Mary Smith booked on flight 321C to Salt LakeCity. Please ＿＿＿ to gate 3 immediately.",
+   "q": "Clerk: This is the final boarding call for John and Mary Smith booked on flight 321C to Salt Lake City. Please ＿＿＿ to gate 3 immediately.",
    "o": [
     "sign",
     "select",
@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: May I pay by new Taiwan dollar here?Clerk:",
+   "q": "Traveler: May I pay by new Taiwan dollar here? Clerk:",
    "o": [
     "Sorry, we only take US dollar.",
     "How would you like the shirt?",
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: Excuse me, I need some hot water to make the milk for my baby.Flight attendant:",
+   "q": "Traveler: Excuse me, I need some hot water to make the milk for my baby. Flight attendant:",
    "o": [
     "Yes, I can give you a blanket.",
     "Sure, I can fill the bottle for you.",
@@ -697,7 +697,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: May I have a local map?Receptionist:",
+   "q": "Traveler: May I have a local map? Receptionist:",
    "o": [
     "Sure, here is the menu.",
     "Sure, here you go.",
@@ -753,7 +753,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "The beach near our hotel is a very ＿＿＿ place. Every summer at least one kid is killed there in thewater.",
+   "q": "The beach near our hotel is a very ＿＿＿ place. Every summer at least one kid is killed there in the water.",
    "o": [
     "popular",
     "exciting",
@@ -781,7 +781,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "It’s great that we can buy flight tickets via both phone and internet without calling the travel agents.It ＿＿＿ us a lot of time.",
+   "q": "It’s great that we can buy flight tickets via both phone and internet without calling the travel agents. It ＿＿＿ us a lot of time.",
    "o": [
     "lends",
     "prepares",
@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "For Jean, the price is ＿＿＿ important thing when she shops for jeans. She cares even more aboutthe shape and the size of pockets.",
+   "q": "For Jean, the price is ＿＿＿ important thing when she shops for jeans. She cares even more about the shape and the size of pockets.",
    "o": [
     "the more",
     "the most",
@@ -881,7 +881,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Cathy: ＿＿＿ your trip in Japan, Jerry?Jerry: I really enjoyed it.",
+   "q": "Cathy: ＿＿＿ your trip in Japan, Jerry? Jerry: I really enjoyed it.",
    "o": [
     "How’s",
     "What’s",
@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: It’s going to be a long flight. What is your preference for seat option?Traveler: I don’t like to be disturbed so I prefer a/an ＿＿＿ seat.",
+   "q": "Clerk: It’s going to be a long flight. What is your preference for seat option? Traveler: I don’t like to be disturbed so I prefer a/an ＿＿＿ seat.",
    "o": [
     "aisle",
     "window",
@@ -923,7 +923,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: I need to fly to the destination at the shortest time. Please help me find the best flight.Clerk: Okay, I will arrange a ＿＿＿ flight with no stop for you but it will cost more. Is that okayfor you?",
+   "q": "Passenger: I need to fly to the destination at the shortest time. Please help me find the best flight. Clerk: Okay, I will arrange a ＿＿＿ flight with no stop for you but it will cost more. Is that okay for you?",
    "o": [
     "connecting",
     "indirect",
@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Waiter: Would you like a cup of coffee?Customer: No, thanks. I ＿＿＿ drink coffee. Coffee hurts my stomach.",
+   "q": "Waiter: Would you like a cup of coffee? Customer: No, thanks. I ＿＿＿ drink coffee. Coffee hurts my stomach.",
    "o": [
     "almost",
     "already",
@@ -993,7 +993,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "John: You really like the afternoon tea at Paul’s, right?Sharon: Sure, I love it. What are their afternoon tea hours in Taichung?John: The afternoon tea hours run from 2 pm to 4 pm.Sharon: Ok, I will call and make a reservation at ＿＿＿ for next Monday.",
+   "q": "John: You really like the afternoon tea at Paul’s, right? Sharon: Sure, I love it. What are their afternoon tea hours in Taichung? John: The afternoon tea hours run from 2 pm to 4 pm. Sharon: Ok, I will call and make a reservation at ＿＿＿ for next Monday.",
    "o": [
     "11 am",
     "3 pm",
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following best explains “… most of the money from tourism may undergo leakage”in the second paragraph?",
+   "q": "Which of the following best explains “… most of the money from tourism may undergo leakage” in the second paragraph?",
    "o": [
     "Most of the money from tourism may leave the destination.",
     "Most of the money from tourism may come from the destination.",
@@ -1039,8 +1039,8 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "type": "single",
    "q": "According to the passage, which of the following statements is NOT true?",
    "o": [
-    "Businesses use the term of low-impact tourism to appeal to travelers without actually having anyenvironmentally responsible policies.",
-    "Travellers are recommended to make conscious, deliberate choices that increase the positiveimpact of travel.",
+    "Businesses use the term of low-impact tourism to appeal to travelers without actually having any environmentally responsible policies.",
+    "Travellers are recommended to make conscious, deliberate choices that increase the positive impact of travel.",
     "Sourcing locally-produced products for restaurants and gift shops should be encouraged.",
     "Low-impact tourism sustains the well-being of the local people."
    ],
@@ -1056,8 +1056,8 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "o": [
     "Local food is the best way to taste the culinary culture of the destination.",
     "Food preparation and related services contribute substantially to tourism employment.",
-    "Quality of taste is a primary motivational factor by visitors to consume local food during theirtrips.",
-    "Local food could be a great medium for differentiating destinations and attract tightly scheduledtravelers."
+    "Quality of taste is a primary motivational factor by visitors to consume local food during their trips.",
+    "Local food could be a great medium for differentiating destinations and attract tightly scheduled travelers."
    ],
    "a": 0,
    "psg": "Tourism represents an important source of income. Most resource-poor countries, therefore, cannot afford to neglect the economic opportunities tourism offers. However, tourism often ends up destroying the landscape and culture that attracted visitors in the first place. Low-impact tourism is sustainable travel and leisure activities that directly benefit local communities. The society and culture and environment of the people who live in the tourist destinations are not damaged or destroyed either. Unfortunately, the environmental impacts of tourism can be devastating when profit takes precedence. As a result, it heavily depends on individuals travel responsibly as a “green tourist”. Being a green tourist starts eating out on trips with a philosophy of “buy local, eat and drink local.” Tourism expenditure within the destination can create induced benefits. Try not to go for the international fast- food chains, because most of the money from tourism may undergo leakage. Furthermore, food is an important part of the culture of a region, through its consumption gaining in-depth knowledge about the local cuisine and of the destination’s culture. Choosing locally made souvenirs and presents is another area where the tourist can be either a help or a hindrance, but never buy anything that’s made from an endangered species. Never pick any plants or flowers either. However, sometimes tourists behave very poorly while traveling. Therefore, the key factor in minimizing damage through tourism is to keep tourist groups to a management size and manage their movements and behavior. In fact, some popular attractions have tourist group size limit. For example, La Boqueria, the most famous market in Barcelona worldwide, banned tourist groups of more than 15 people in 2015.",

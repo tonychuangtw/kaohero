@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['soc-103-1-s003'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "對方案規劃而言，有兩類型的評估：形成性評估（formative evaluation）與總結性評估（summativeevaluation）。下列敘述那一項不符合形成性評估的特性？",
+   "q": "對方案規劃而言，有兩類型的評估：形成性評估（formative evaluation）與總結性評估（summative evaluation）。下列敘述那一項不符合形成性評估的特性？",
    "o": [
     "在方案實際運作期間進行",
     "焦點在於過程目標",

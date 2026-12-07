@@ -427,9 +427,9 @@ window.APP_EXAM_PAPERS['ot-111-2-ot3'] = {
    "type": "single",
    "q": "針對守球員大拇指（gamekeeper's thumb）第三級（Grade III）損傷，下列術後保護性裝具之敘述，何者正確？",
    "o": [
-    "限制手腕及大拇指裝具（wrist and thumb MCP restriction orthosis），並且拇指掌指關節應往尺側偏移（ulnardeviation）",
+    "限制手腕及大拇指裝具（wrist and thumb MCP restriction orthosis），並且拇指掌指關節應往尺側偏移（ulnar deviation）",
     "限制大拇指裝具（thumb MCP restriction orthosis），並且拇指掌指關節應往尺側偏移（ulnar deviation）",
-    "限制手腕及大拇指裝具（wrist and thumb MCP restriction orthosis），並且拇指掌指關節應往橈側偏移（radialdeviation）",
+    "限制手腕及大拇指裝具（wrist and thumb MCP restriction orthosis），並且拇指掌指關節應往橈側偏移（radial deviation）",
     "限制大拇指裝具（thumb MCP restriction orthosis），並且拇指掌指關節應往橈側偏移（radial deviation）"
    ],
    "a": 1,

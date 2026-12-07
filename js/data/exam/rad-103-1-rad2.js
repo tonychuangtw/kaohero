@@ -122,8 +122,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad2'] = {
    "o": [
     "要轉換曝露為空氣克馬，需要射質因數（quality factor, Q）值",
     "要轉換直線能量轉移（linear energy transfer, LET）為比游離（specific ionization），需要W值",
-    "要轉換空氣吸收劑量為組織吸收劑量，需要相對生物效能（relative biological effectiveness,RBE）值",
-    "要轉換能量轉移係數（energy transfer coefficient）為能量吸收係數（energy absorptioncoefficient），需要阻擋本領（stopping power, S）值"
+    "要轉換空氣吸收劑量為組織吸收劑量，需要相對生物效能（relative biological effectiveness, RBE）值",
+    "要轉換能量轉移係數（energy transfer coefficient）為能量吸收係數（energy absorption coefficient），需要阻擋本領（stopping power, S）值"
    ],
    "a": 1,
    "exp": "✅ (B) W 值是形成一對離子所需的平均能量。以每單位路徑轉移的能量除以 W，可換算每單位路徑形成的離子對數。\n❌ (A) 曝露量與空氣碰撞克馬的換算用空氣的 W/e；求總克馬還須考慮輻射損失。\n❌ (C) 光子場中比較介質劑量需考慮質量能量吸收係數；RBE 用於比較生物效應。\n❌ (D) 能量轉移係數乘以 (1－g) 即得能量吸收係數，g 為次級帶電粒子的輻射損失分率。\n📚 出處：W 值、比游離與輻射劑量學量的換算"
@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "三種核種之連續蛻變N1→N2→N3（stable），下列那一個圖為暫態平衡（transientequilibrium）關係？",
+   "q": "三種核種之連續蛻變N1→N2→N3（stable），下列那一個圖為暫態平衡（transient equilibrium）關係？",
    "o": [
     "圖1",
     "圖2",
@@ -1019,7 +1019,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "假設K層電子束縛能為69 keV，L層電子束縛能為11 keV，M層電子束縛能為7 keV，試問KLLAuger電子的動能為何？",
+   "q": "假設K層電子束縛能為69 keV，L層電子束縛能為11 keV，M層電子束縛能為7 keV，試問KLL Auger電子的動能為何？",
    "o": [
     "47 keV",
     "51 keV",

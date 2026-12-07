@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Every day, hundreds of people are ＿＿＿ their lives to cross vast spans of water, struggling to reach the Europeanshore from North Africa and the Middle East to live a better life.",
+   "q": "Every day, hundreds of people are ＿＿＿ their lives to cross vast spans of water, struggling to reach the European shore from North Africa and the Middle East to live a better life.",
    "o": [
     "spending",
     "taking",
@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic002'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "According to the perspectives of the nurture school, which of the following factors may NOT be the one thatinfluences our personality?",
+   "q": "According to the perspectives of the nurture school, which of the following factors may NOT be the one that influences our personality?",
    "o": [
     "Our parents.",
     "Our genes.",

@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph5'] = {
    "type": "single",
    "q": "8歲男童，120cm，23kg，有氣喘病史，長期使用fenoterol metered aerosol 100 mcg IH PRN。今因氣喘急性發作，血氧飽和度降至94%，入急診治療，下列何者為急性處置首選？",
    "o": [
-    "aminophylline injection，loading dose 5.7 mg/kg IF 30 min，then 1 mg/kg/hr cIF，再依theophylline bloodconcentration調整劑量",
+    "aminophylline injection，loading dose 5.7 mg/kg IF 30 min，then 1 mg/kg/hr cIF，再依theophylline blood concentration調整劑量",
     "salbutamol sulfate nebules 2.5 mg IH Q20min，for 3 doses",
     "epinephrine 2 mg SC Q20min，for 3 doses",
     "salmeterol xinafoate / fluticasone propionate evohaler 250/25 mcg 2 puffs IH PRN，Q2H，max 12 doses/day"
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何種calcium channel blocker應避免使用於stable ischemic heart disease（SIHD）或acute coronarysyndrome（ACS）？",
+   "q": "下列何種calcium channel blocker應避免使用於stable ischemic heart disease（SIHD）或acute coronary syndrome（ACS）？",
    "o": [
     "amlodipine",
     "felodipine",
@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "歐女士70歲，罹患乳癌第三B期。治療過程如下：docetaxel+ cisplatin（DC）× 4 cycles後，進行乳房切除手術，之後接受doxorubicin + cyclophosphamide followed by docetaxel and trastuzumab（AC→TH）；estrogenreceptor (+)。依序回答下列三題。歐女士所接受的DC藥品組合屬於下列何種治療？其目的為何？",
+   "q": "歐女士70歲，罹患乳癌第三B期。治療過程如下：docetaxel+ cisplatin（DC）× 4 cycles後，進行乳房切除手術，之後接受doxorubicin + cyclophosphamide followed by docetaxel and trastuzumab（AC→TH）；estrogen receptor (+)。依序回答下列三題。歐女士所接受的DC藥品組合屬於下列何種治療？其目的為何？",
    "o": [
     "neoadjuvant，目的只為縮小腫瘤",
     "neoadjuvant，目的同時為縮小腫瘤及清除micrometastases",

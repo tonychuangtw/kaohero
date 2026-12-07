@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Officers obtain a legal ＿＿＿ from the court, allowing them to search the suspect’s home forevidence related to the burglary.",
+   "q": "Officers obtain a legal ＿＿＿ from the court, allowing them to search the suspect’s home for evidence related to the burglary.",
    "o": [
     "complaint",
     "warrant",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Police initiated a covert ＿＿＿ operation by placing hidden cameras around a suspect’s residenceto gather evidence on possible criminal activity.",
+   "q": "Police initiated a covert ＿＿＿ operation by placing hidden cameras around a suspect’s residence to gather evidence on possible criminal activity.",
    "o": [
     "pursuit",
     "apprehend",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "The woman officially filed a ＿＿＿ against her partner, accusing him of domestic violence andrequesting immediate protection from local authorities.",
+   "q": "The woman officially filed a ＿＿＿ against her partner, accusing him of domestic violence and requesting immediate protection from local authorities.",
    "o": [
     "affidavit",
     "custody order",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Police officers are professionally trained to handle tense or potentially dangerous situations. In manycases, instead of using physical force immediately, officers are expected to apply ＿＿＿ techniquesto calm the individual and reduce the risk of violence.",
+   "q": "Police officers are professionally trained to handle tense or potentially dangerous situations. In many cases, instead of using physical force immediately, officers are expected to apply ＿＿＿ techniquesto calm the individual and reduce the risk of violence.",
    "o": [
     "dispatch",
     "de-escalation",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "As part of community policing strategies, officers are regularly assigned to monitor residential andcommercial areas. During a ＿＿＿ , they remain alert for any signs of suspicious, illegal, or unusualactivity that may pose a threat to public safety.",
+   "q": "As part of community policing strategies, officers are regularly assigned to monitor residential and commercial areas. During a ＿＿＿ , they remain alert for any signs of suspicious, illegal, or unusual activity that may pose a threat to public safety.",
    "o": [
     "traffic stop",
     "routine patrol",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "After conducting a lawful arrest based on sufficient evidence, the police officers decided to placethe suspect into ＿＿＿ to ensure that he would remain under supervision.",
+   "q": "After conducting a lawful arrest based on sufficient evidence, the police officers decided to place the suspect into ＿＿＿ to ensure that he would remain under supervision.",
    "o": [
     "custody",
     "bail",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "At a burglary scene, officers must follow proper procedures when handling physical evidence.Wearing gloves is essential to prevent ＿＿＿ , which could affect the credibility of the evidence incourt.",
+   "q": "At a burglary scene, officers must follow proper procedures when handling physical evidence. Wearing gloves is essential to prevent ＿＿＿ , which could affect the credibility of the evidence in court.",
    "o": [
     "contamination",
     "authorization",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "The witness was ＿＿＿ into silence because her family members were threatened by peopleassociated with the offender.",
+   "q": "The witness was ＿＿＿ into silence because her family members were threatened by people associated with the offender.",
    "o": [
     "tamed",
     "humiliated",

@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "林爺爺今年 67 歲，健康良好無用藥，平時沒有規律運動的習慣。若他要進行漸進式運動測試（gradedexercise testing），下列何種注意事項不適用在林爺爺身上？",
+   "q": "林爺爺今年 67 歲，健康良好無用藥，平時沒有規律運動的習慣。若他要進行漸進式運動測試（graded exercise testing），下列何種注意事項不適用在林爺爺身上？",
    "o": [
     "測試起始的作功量（workload）要輕（＜3 METs），且增加作功量的幅度要小",
     "若使用直立式腳踏車（cycle ergometer）進行測試，可能會因局部肌肉疲乏，導致比用跑步機（treadmill）進行測試時所測到的尖峰攝氧量低",
@@ -767,7 +767,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt6'] = {
    "q": "關於兒童遊戲發展的敘述，下列何者正確？",
    "o": [
     "兒童雖可透過遊戲發展社會情緒能力，但對其他領域發展沒有幫助",
-    "與同儕互動是遊戲過程中不可或缺的一環，因此無所事事（unoccupied behavior）和獨自遊戲（solitaryplay）皆被視為遊戲發展有遲緩",
+    "與同儕互動是遊戲過程中不可或缺的一環，因此無所事事（unoccupied behavior）和獨自遊戲（solitary play）皆被視為遊戲發展有遲緩",
     "平行遊戲（parallel play）過程中，兒童雖不直接介入他人正在進行的活動，但可能會觀察並模仿同儕的行為",
     "結夥遊戲（associative play）在學齡前階段出現，兒童在遊戲過程中會互相交流、並設定分工與共同目標來完成遊戲"
    ],
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "一位患有腦性麻痺的 3 歲兒童，其日常生活的表現如下：要喝飲料時，需要大人協助先鬆開蓋子；畫垂直線或平行線時比一般同儕動作慢，且需要大人提醒手要壓著紙；串四方形有洞珠珠時比一般同儕動作慢，會用一手壓著珠珠於桌上，一手在大人提醒下將線穿過洞。這位兒童屬於迷你徒手能力分類系統（Mini-ManualAbility Classification System）那一級？",
+   "q": "一位患有腦性麻痺的 3 歲兒童，其日常生活的表現如下：要喝飲料時，需要大人協助先鬆開蓋子；畫垂直線或平行線時比一般同儕動作慢，且需要大人提醒手要壓著紙；串四方形有洞珠珠時比一般同儕動作慢，會用一手壓著珠珠於桌上，一手在大人提醒下將線穿過洞。這位兒童屬於迷你徒手能力分類系統（Mini-Manual Ability Classification System）那一級？",
    "o": [
     "第Ⅰ級",
     "第Ⅱ級",
@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "關於發展性協調障礙（developmental coordination disorder）、自閉症類群障礙（autism spectrumdisorder）、注意力不足過動症（attention deficit hyperactivity disorder）的敘述，下列何者錯誤？",
+   "q": "關於發展性協調障礙（developmental coordination disorder）、自閉症類群障礙（autism spectrum disorder）、注意力不足過動症（attention deficit hyperactivity disorder）的敘述，下列何者錯誤？",
    "o": [
     "在學齡期兒童中，盛行率最高的是自閉症類群障礙",
     "一般而言，最早可以診斷的是自閉症類群障礙",

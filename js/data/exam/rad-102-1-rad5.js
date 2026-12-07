@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "人類全身曝露於超過100 Gy的γ射線會導致人類死於腦血管症候群（cerebrovascularsyndrome），為何不會死於造血系統或腸胃道系統的衰竭？",
+   "q": "人類全身曝露於超過100 Gy的γ射線會導致人類死於腦血管症候群（cerebrovascular syndrome），為何不會死於造血系統或腸胃道系統的衰竭？",
    "o": [
     "因為造血系統與腸胃道系統都位於體內深處，不易被放射線破壞",
     "因為造血系統能與腸胃道系統相互供應，避免輻射傷害",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "哺乳動物細胞DNA受輻射損傷時，會有多種修復機制。當細胞之DNA的單一鹼基（base）突變，利用glycosylase/DNA lyase移除突變的鹼基之後，AP內切酶（AP endonuclease）移除鹼基的殘餘物，DNA合成酶β（DNA polymerase β）置換正確的核苷酸（nucleotide），並且由DNAligase III-XRCC1完成連結DNA。上述為何種DNA修復機制？",
+   "q": "哺乳動物細胞DNA受輻射損傷時，會有多種修復機制。當細胞之DNA的單一鹼基（base）突變，利用glycosylase/DNA lyase移除突變的鹼基之後，AP內切酶（AP endonuclease）移除鹼基的殘餘物，DNA合成酶β（DNA polymerase β）置換正確的核苷酸（nucleotide），並且由DNA ligase III-XRCC1完成連結DNA。上述為何種DNA修復機制？",
    "o": [
     "核苷酸切除修復（nucleotide excision repair, NER）",
     "鹼基切除修復（base excision repair, BER）",

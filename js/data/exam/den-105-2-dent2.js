@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列何者金屬材料因為yield strength 與 tensile strength較低，應用於removable partial denture時，須多注意partial dentureframeworks結構的問題（例如：厚度不能太薄）？",
+   "q": "下列何者金屬材料因為yield strength 與 tensile strength較低，應用於removable partial denture時，須多注意partial denture frameworks結構的問題（例如：厚度不能太薄）？",
    "o": [
     "CP Ti",
     "Ni-Cr",

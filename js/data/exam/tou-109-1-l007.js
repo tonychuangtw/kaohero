@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "A: Wie möchten Sie Ihr Steak?B: _____.",
+   "q": "A: Wie möchten Sie Ihr Steak? B: _____.",
    "o": [
     "Durchgebrannt",
     "Es geht",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "A: Was nehmen Sie als Nachspeise?B: Ich möchte _____ einer süßen Nachspeise lieber ein Eis.",
+   "q": "A: Was nehmen Sie als Nachspeise? B: Ich möchte _____ einer süßen Nachspeise lieber ein Eis.",
    "o": [
     "während",
     "für",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "A: Woher kommst du denn?B: Ich komme _____ Zahnarzt und jetzt muss ich noch schnell _____ Einkaufen gehen, denn meinSohn kommt gleich aus der Schule zurück.",
+   "q": "A: Woher kommst du denn? B: Ich komme _____ Zahnarzt und jetzt muss ich noch schnell _____ Einkaufen gehen, denn mein Sohn kommt gleich aus der Schule zurück.",
    "o": [
     "vom … zum",
     "vom … nach",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Bereits 23 Stunden vor Abflug kann man mit Smartphone einchecken, den Sitzplatz reservierenund die mobile Bordkarte empfangen. Welche Aussage ist nicht richtig?",
+   "q": "Bereits 23 Stunden vor Abflug kann man mit Smartphone einchecken, den Sitzplatz reservieren und die mobile Bordkarte empfangen. Welche Aussage ist nicht richtig?",
    "o": [
     "Sie können vor dem Abflug mit Ihrem Smartphone einchecken.",
     "Sie können mit Ihrem Smartphone Ihren Sitzplatz reservieren.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Mit der mobilen Bordkarte spart man wertvolle Zeit: Wenn man lediglich mit Handgepäck reist,kann man sich direkt zur Sicherheitskontrolle und zum Gate _____.",
+   "q": "Mit der mobilen Bordkarte spart man wertvolle Zeit: Wenn man lediglich mit Handgepäck reist, kann man sich direkt zur Sicherheitskontrolle und zum Gate _____.",
    "o": [
     "beschäftigen",
     "begehen",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Ich möchte mir Kontoauszüge ausdrücken, um meinen aktuellen Kontostand zu sehen. Dasbedeutet:",
+   "q": "Ich möchte mir Kontoauszüge ausdrücken, um meinen aktuellen Kontostand zu sehen. Das bedeutet:",
    "o": [
     "Ich möchte mein Konto überprüfen.",
     "Ich möchte Geld einzahlen.",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Du musst dich darauf einstellen, dass du in Jugendherbergen kein eigenes Zimmer hast, sonderndas Zimmer mit anderen Leuten _____.",
+   "q": "Du musst dich darauf einstellen, dass du in Jugendherbergen kein eigenes Zimmer hast, sondern das Zimmer mit anderen Leuten _____.",
    "o": [
     "geteilt hast",
     "teilen haben",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Im Hotel wird Ihnen bei unsachgemäßer Handhabung, Beschädigung oder Verlust der Key-cardein _____ von 25 Euro berechnet.",
+   "q": "Im Hotel wird Ihnen bei unsachgemäßer Handhabung, Beschädigung oder Verlust der Key-card ein _____ von 25 Euro berechnet.",
    "o": [
     "Entschädigungsbetrag",
     "Fehlbetrag",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A: Guten Tag! Ich möchte Geld wechseln.B: _____ möchten Sie denn wechseln?A: Ich möchte die US-Dollar hier in Euro wechseln.",
+   "q": "A: Guten Tag! Ich möchte Geld wechseln. B: _____ möchten Sie denn wechseln? A: Ich möchte die US-Dollar hier in Euro wechseln.",
    "o": [
     "Welche Gebühren",
     "Welcher Wechselkurs",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A: Ziehen Sie doch den Rock an! Der passt Ihnen sicher gut.B: _____ meinen Sie?",
+   "q": "A: Ziehen Sie doch den Rock an! Der passt Ihnen sicher gut. B: _____ meinen Sie?",
    "o": [
     "Was für einen",
     "Welchen",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A: Guten Tag. Kann ich Ihnen behilflich sein?B: Ja. Ich habe die Hose anprobiert. Leider ist sie mir zu eng. _____",
+   "q": "A: Guten Tag. Kann ich Ihnen behilflich sein? B: Ja. Ich habe die Hose anprobiert. Leider ist sie mir zu eng. _____",
    "o": [
     "Das nehme ich gern.",
     "Würden Sie mir die Hose eine Nummer größer bringen?",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Sie erhalten eine Bordkarte, auf der angegeben ist, zu _____ Zeitpunkt Sie spätestens beim Gateeintreffen müssen.",
+   "q": "Sie erhalten eine Bordkarte, auf der angegeben ist, zu _____ Zeitpunkt Sie spätestens beim Gate eintreffen müssen.",
    "o": [
     "der",
     "welchem",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Rezeptionistin: Ihr Zimmer ist noch nicht fertig. Wollen Sie Ihr Gepäck hier lassen? Wir _____ esgern für Sie auf.",
+   "q": "Rezeptionistin: Ihr Zimmer ist noch nicht fertig. Wollen Sie Ihr Gepäck hier lassen? Wir _____ es gern für Sie auf.",
    "o": [
     "öffenen",
     "bewahren",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "A: _____ Mantel hast du gekauft?B: Einen roten Mantel.",
+   "q": "A: _____ Mantel hast du gekauft? B: Einen roten Mantel.",
    "o": [
     "Welcher",
     "Welchen",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "A: Kommt Herr Wu morgen nicht?B: _____, er kommt.",
+   "q": "A: Kommt Herr Wu morgen nicht? B: _____, er kommt.",
    "o": [
     "Ja",
     "Nein",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "Wo wurden die handschriftlichen Aufzeichnungen, die die Brüder Grimm an Brentano geschickthatten, wieder entdeckt?",
+   "q": "Wo wurden die handschriftlichen Aufzeichnungen, die die Brüder Grimm an Brentano geschickt hatten, wieder entdeckt?",
    "o": [
     "An der Universität Marburg.",
     "Im Kloster Oelenberg.",
@@ -1061,10 +1061,10 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "type": "single",
    "q": "Welche Aussage ist nach der Ansicht der Forscher nicht richtig?",
    "o": [
-    "Etwa 60 der gesammelten Märchen können tatsächlich der Gattung des Märchens zugeordnetwerden.",
+    "Etwa 60 der gesammelten Märchen können tatsächlich der Gattung des Märchens zugeordnet werden.",
     "Ein Teil der gesammelten Märchen gilt als Legenden und Fabeln.",
     "Mythen und Schwänke kommen auch in der Märchensammlung vor.",
-    "Alle gesammelten Märchen gehören tatsächlich zur Gattung Märchen.Eine E-MailHallo Tina,"
+    "Alle gesammelten Märchen gehören tatsächlich zur Gattung Märchen. Eine E-MailHallo Tina,"
    ],
    "a": 3,
    "psg": "Die Kinder- und Hausmärchen Das Interesse der Grimms an Märchen wurde durch die beiden Romantiker Clemens Brentano (1778-1842) und Achim von Armin (1781-1831) geweckt, die sie 1803 an der Marburger Universität kennen lernten. Die Brüder begannen 1807 Märchen zu erforschen und aufzuzeichnen. 1810 sandten sie eine erste Fassung an Brentano. Diese handschriftlichen Aufzeichnungen galten lange als verschollen und wurden erst im 20. Jahrhundert im Kloster Oelenberg wieder entdeckt. 1812 erschien die erste gedruckte Ausgabe der Kinder- und Hausmärchen mit 86 Märchen. Ein zweiter Teil mit weiteren 72 Märchen erschien 1815. Mit dem dritten Band mit Varianten und Anmerkungen, der 1822 herauskam, begründeten die Brüder Grimm die wissenschaftliche Märchenforschung. Die Märchenbücher wurden für die weiteren Auflagen erweitert, verändert und ergänzt. Zu Lebzeiten der Brüder Grimm erschienen die Märchen in insgesamt sieben Auflagen und die Sammlung wurde immer wieder auch in sprachlicher Hinsicht umgearbeitet. Die heute gebräuchliche Ausgabe der Kinder- und Hausmärchen ist die Ausgabe „letzter Hand“ von 1857 und umfasst insgesamt 200 Märchen und 10 Kinderlegenden. Darüber hinaus gibt es einen Anhang mit 28 weiteren Märchen. Allerdings gelten nicht alle, gemessen an den oben entwickelten Kriterien, als wirkliche Märchen. Einige Forscher sind der Ansicht, dass nur etwa sechzig der in den Kinder- und Hausmärchen abgedruckten Märchen tatsächlich der Gattung Märchen zuzuordnen sind, die anderen sind zum Beispiel als Legenden, Fabeln, Mythen oder Schwänke einzuordnen.",

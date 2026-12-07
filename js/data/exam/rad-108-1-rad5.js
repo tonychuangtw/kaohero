@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad5'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "關於ARCON（accelerated hyperfractionated radiation therapy while breathing carbogen and with theaddition of nicotinamide）療程特性的敘述，下列何者錯誤？",
+   "q": "關於ARCON（accelerated hyperfractionated radiation therapy while breathing carbogen and with the addition of nicotinamide）療程特性的敘述，下列何者錯誤？",
    "o": [
     "利用加速照射避免腫瘤增生",
     "利用高分次照射減少早期副作用",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列全身高劑量輻射曝露導致的急性致死效應中，依存活時間由長至短排列，何者正確？①cerebrovascularsyndrome ②hematopoietic syndrome ③gastrointestinal syndrome",
+   "q": "下列全身高劑量輻射曝露導致的急性致死效應中，依存活時間由長至短排列，何者正確？①cerebrovascular syndrome ②hematopoietic syndrome ③gastrointestinal syndrome",
    "o": [
     "①②③",
     "③②①",
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "缺氧誘發因子（hypoxia-inducible factor, HIF）與那些腫瘤進展有關？①腫瘤血管新生（tumorangiogenesis） ②腫瘤代謝（tumor metabolism） ③腫瘤轉移（tumor metastasis）",
+   "q": "缺氧誘發因子（hypoxia-inducible factor, HIF）與那些腫瘤進展有關？①腫瘤血管新生（tumor angiogenesis） ②腫瘤代謝（tumor metabolism） ③腫瘤轉移（tumor metastasis）",
    "o": [
     "僅①②",
     "僅②③",
@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "進行第一或二期非小細胞肺癌立體定位軀體放射治療（SBRT）的治療計畫治療時，有關internal targetvolume （ITV）之敘述何者正確？①其範圍代表 CTV移動的範圍 ②其範圍可依照4D CT之最大強度投影（MIP）來獲得 ③PTV通常是以ITV各方向加安全範圍（safe margin）",
+   "q": "進行第一或二期非小細胞肺癌立體定位軀體放射治療（SBRT）的治療計畫治療時，有關internal target volume （ITV）之敘述何者正確？①其範圍代表 CTV移動的範圍 ②其範圍可依照4D CT之最大強度投影（MIP）來獲得 ③PTV通常是以ITV各方向加安全範圍（safe margin）",
    "o": [
     "僅①②",
     "僅②③",
@@ -268,7 +268,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關強度調控放射治療（IMRT）的敘述，下列那些正確？①放射治療計畫大多使用逆向治療計畫（inversetreatment planning） ②劑量分布可達到近接治療的要求，因此可取代大多數的近接治療 ③可使用直線加速器之多葉式準直儀（multi-leaf collimator）進行治療",
+   "q": "有關強度調控放射治療（IMRT）的敘述，下列那些正確？①放射治療計畫大多使用逆向治療計畫（inverse treatment planning） ②劑量分布可達到近接治療的要求，因此可取代大多數的近接治療 ③可使用直線加速器之多葉式準直儀（multi-leaf collimator）進行治療",
    "o": [
     "僅①②",
     "僅①③",
@@ -534,7 +534,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "攝護腺癌之根治性放射治療的治療選項之一，可單獨高劑量率組織插種近接治療（high dose-rate interstitialbrachytherapy），也可以高劑量率近接治療合併體外治療，下列何種攝護腺癌的風險分級病人，可以完全建議單獨使用組織插種近接治療？",
+   "q": "攝護腺癌之根治性放射治療的治療選項之一，可單獨高劑量率組織插種近接治療（high dose-rate interstitial brachytherapy），也可以高劑量率近接治療合併體外治療，下列何種攝護腺癌的風險分級病人，可以完全建議單獨使用組織插種近接治療？",
    "o": [
     "低風險（low risk）",
     "中間風險（intermediate risk）",
@@ -773,7 +773,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad5'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種惡性腫瘤於放射治療計畫時，為減少治療中器官移動所導致的劑量不確定，常使用internal targetvolume（ITV） 的概念？",
+   "q": "下列那一種惡性腫瘤於放射治療計畫時，為減少治療中器官移動所導致的劑量不確定，常使用internal target volume（ITV） 的概念？",
    "o": [
     "乳癌",
     "肺癌",

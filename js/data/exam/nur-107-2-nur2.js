@@ -988,7 +988,7 @@ window.APP_EXAM_PAPERS['nur-107-2-nur2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "醫院護理部延聘學者擔任顧問，協助指導同仁從事護理研究，這是屬於官僚式組織（bureaucracyorganization）中何種類型？",
+   "q": "醫院護理部延聘學者擔任顧問，協助指導同仁從事護理研究，這是屬於官僚式組織（bureaucracy organization）中何種類型？",
    "o": [
     "金字塔型",
     "高聳型",

@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A car driver who causes a car accident may face civil and criminal ＿＿＿ , depending on thecircumstances.",
+   "q": "A car driver who causes a car accident may face civil and criminal ＿＿＿ , depending on the circumstances.",
    "o": [
     "assaults",
     "licenses",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "The exception derives from the interests in officer safety and evidence ＿＿＿ that are typically implicatedin arrest situation.",
+   "q": "The exception derives from the interests in officer safety and evidence ＿＿＿ that are typically implicated in arrest situation.",
    "o": [
     "preservation",
     "prevention",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "is a formal written accusation of a crime, which is presented to a court for prosecution against theaccused person.",
+   "q": "is a formal written accusation of a crime, which is presented to a court for prosecution against the accused person.",
    "o": [
     "Indictment",
     "Conviction",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The mission of the prison is to protect society by ＿＿＿ offenders in the controlled environments ofprisons.",
+   "q": "The mission of the prison is to protect society by ＿＿＿ offenders in the controlled environments of prisons.",
    "o": [
     "confusing",
     "confining",

@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A group of Russian hackers has ＿＿＿ 1.2 billion username and password combinations from Internet userssince 2011.",
+   "q": "A group of Russian hackers has ＿＿＿ 1.2 billion username and password combinations from Internet users since 2011.",
    "o": [
     "gathered",
     "impacted",
@@ -562,7 +562,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Beethoven is regarded as a ______ musician. His classical masterpieces have been highly admired by his fans allover the world.",
+   "q": "Beethoven is regarded as a ______ musician. His classical masterpieces have been highly admired by his fans all over the world.",
    "o": [
     "conservative",
     "invaluable",

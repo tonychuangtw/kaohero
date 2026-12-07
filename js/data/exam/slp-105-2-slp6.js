@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Dollaghan（2011）提出，實證本位醫療（evidence-based practice, EBP）應從原本的 EBP 概念擴展為三面向的實證（E³BP），其中 E³ 所包含的面向除了研究實證（research evidence）以及臨床專業（clinicalexpertise）之外，還應包括下列那一個面向的實證？",
+   "q": "Dollaghan（2011）提出，實證本位醫療（evidence-based practice, EBP）應從原本的 EBP 概念擴展為三面向的實證（E³BP），其中 E³ 所包含的面向除了研究實證（research evidence）以及臨床專業（clinical expertise）之外，還應包括下列那一個面向的實證？",
    "o": [
     "母語文化認同",
     "病患家庭的支持",

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "枕骨下肌群（suboccipital muscles）中，那些肌肉有附著到樞椎（C2）之棘突？① 頭後直大肌（rectus capitisposterior major） ②頭後直小肌（rectus capitis posterior minor） ③上頭斜肌（obliquus capitis superior） ④下頭斜肌（obliquus capitis inferior）",
+   "q": "枕骨下肌群（suboccipital muscles）中，那些肌肉有附著到樞椎（C2）之棘突？① 頭後直大肌（rectus capitis posterior major） ②頭後直小肌（rectus capitis posterior minor） ③上頭斜肌（obliquus capitis superior） ④下頭斜肌（obliquus capitis inferior）",
    "o": [
     "①③④",
     "②③④",
@@ -251,7 +251,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt5'] = {
     "胰臟腫瘤可造成下背部的牽連痛（referred pain）",
     "硬膜（dura）疼痛為非局部性且大面積的疼痛，但往下傳不會到大腿以下",
     "小面關節的骨性關節炎可造成早晨僵硬的情形",
-    "如果仰躺會使下背痛增加，須懷疑是源於神經的疼痛或有椎間盤突出之空間占有型傷害（space-occupyinglesions）"
+    "如果仰躺會使下背痛增加，須懷疑是源於神經的疼痛或有椎間盤突出之空間占有型傷害（space-occupying lesions）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：硬膜受刺激的疼痛可沿神經根路徑往下傳至大腿以下（甚至小腿、足部），故(B)敘述「不會到大腿以下」錯誤。\n❌ (A) 正確：胰臟腫瘤可經內臟牽連造成下背痛。\n❌ (C) 正確：小面關節骨性關節炎會有晨間僵硬。\n❌ (D) 正確：仰躺使下背痛加劇需懷疑神經性或空間占有型病灶。\n📚 出處：Magee《Orthopedic Physical Assessment》腰椎疼痛來源鑑別；硬膜與神經根疼痛特徵。"
@@ -292,7 +292,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt5'] = {
    "o": [
     "伸直導向（extension bias）之下背痛病人，即使脫離急性期，也應教導病人絕對避免彎腰動作與運動，以免背痛復發",
     "當病人呈現屈曲姿以避免誘發症狀，可能是屈曲導向（flexion bias）；這類病人在急性期可考慮穿戴護腰，以提供支持",
-    "若病人身體稍微前彎時，疼痛就會傳至臀部與大腿，若保持直立就較舒服，則可能屬於伸直導向（extensionbias）；在急性期可以鼓勵病人走路做為治療方式，必要時可以撐枴杖",
+    "若病人身體稍微前彎時，疼痛就會傳至臀部與大腿，若保持直立就較舒服，則可能屬於伸直導向（extension bias）；在急性期可以鼓勵病人走路做為治療方式，必要時可以撐枴杖",
     "若病人身體前傾會用兩手支撐體重以減緩疼痛，可能屬於無承重導向（non-weight bearing bias）；在急性期可以牽引治療減輕其症狀"
    ],
    "a": 0,
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "病患主訴在舉手的最後10～20度才會有疼痛，疼痛位於肩峰前方。若懷疑為肩鎖關節（acromioclavicularjoint）夾擠，可用下列何種測試來確定診斷？",
+   "q": "病患主訴在舉手的最後10～20度才會有疼痛，疼痛位於肩峰前方。若懷疑為肩鎖關節（acromioclavicular joint）夾擠，可用下列何種測試來確定診斷？",
    "o": [
     "水平內收測試（horizontal adduction test）",
     "Neer夾擠測試（impingement test）",
@@ -624,7 +624,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下圖為手指伸直機制（extensor mechanism）之背面觀，何處組織斷裂將造成手指鈕扣孔變形（Boutonnièredeformities）？",
+   "q": "下圖為手指伸直機制（extensor mechanism）之背面觀，何處組織斷裂將造成手指鈕扣孔變形（Boutonnière deformities）？",
    "o": [
     "A",
     "B",
@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "髕股關節疼痛患者常見的軟組織緊縮（tightness）包含下列何者？①髕骨肌腱 ②髕骨外側支持帶（lateralretinaculum） ③股內斜肌（vastus medialis obliquus） ④膕肌（popliteus）",
+   "q": "髕股關節疼痛患者常見的軟組織緊縮（tightness）包含下列何者？①髕骨肌腱 ②髕骨外側支持帶（lateral retinaculum） ③股內斜肌（vastus medialis obliquus） ④膕肌（popliteus）",
    "o": [
     "①②",
     "②",

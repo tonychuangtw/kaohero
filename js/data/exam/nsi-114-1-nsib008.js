@@ -492,7 +492,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "假設有一個班級有 100 個學生，每個學生對其他的任一個學生之間都需要交換私密資料，若是採用對稱加密法（symmetric encryption），請問總共需要多少金鑰？若是採用非對稱加密法（asymmetricencryption），請問總共需要多少金鑰？",
+   "q": "假設有一個班級有 100 個學生，每個學生對其他的任一個學生之間都需要交換私密資料，若是採用對稱加密法（symmetric encryption），請問總共需要多少金鑰？若是採用非對稱加密法（asymmetric encryption），請問總共需要多少金鑰？",
    "o": [
     "對稱 4851 非對稱 100",
     "對稱 4900 非對稱 200",

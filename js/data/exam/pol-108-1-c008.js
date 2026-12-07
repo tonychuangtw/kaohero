@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Police officers are sometimes hurt or killed when they are sent to incidents, so they have to carry equipment orweapons to _____ themselves.",
+   "q": "Police officers are sometimes hurt or killed when they are sent to incidents, so they have to carry equipment or weapons to _____ themselves.",
    "o": [
     "attack",
     "defend",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Popular TV shows like CSI（Crime Scene Investigation）have _____ the general public’s knowledge of applying“forensic science” to analyze evidence and solve crimes.",
+   "q": "Popular TV shows like CSI（Crime Scene Investigation）have _____ the general public’s knowledge of applying “forensic science” to analyze evidence and solve crimes.",
    "o": [
     "possessed",
     "decreased",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "The police are responsible for enforcing laws, maintaining public _____, preventing crimes, protecting lives andproperty, etc.",
+   "q": "The police are responsible for enforcing laws, maintaining public _____, preventing crimes, protecting lives and property, etc.",
    "o": [
     "order",
     "health",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c008'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "For dealing with diverse situations, a good police officer should have effective _____ skills, problem-solvingskills, team-working skills, negotiation skills, as well as sound judgment.",
+   "q": "For dealing with diverse situations, a good police officer should have effective _____ skills, problem-solving skills, team-working skills, negotiation skills, as well as sound judgment.",
    "o": [
     "information",
     "communication",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c008'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "In dealing with a disaster, the police are responsible for directing traffic and setting up a safety _____ around thedisaster area.",
+   "q": "In dealing with a disaster, the police are responsible for directing traffic and setting up a safety _____ around the disaster area.",
    "o": [
     "zone",
     "belt",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c008'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Nowadays people have more awareness of human rights and will not _____ being tortured by brutal police incriminal cases.",
+   "q": "Nowadays people have more awareness of human rights and will not _____ being tortured by brutal police in criminal cases.",
    "o": [
     "enjoy",
     "suffer",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "In many countries, there is a common emergency service number that allows the police, firefighters, or medicalservices to be _____ to an emergency.",
+   "q": "In many countries, there is a common emergency service number that allows the police, firefighters, or medical services to be _____ to an emergency.",
    "o": [
     "rendered",
     "moved",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c008'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Every local government in Taiwan has a police department responsible for planning and performing policeoperations within their ＿＿＿ .",
+   "q": "Every local government in Taiwan has a police department responsible for planning and performing police operations within their ＿＿＿ .",
    "o": [
     "condition",
     "position",
@@ -654,7 +654,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following statements correctly translates the sentence “police officers are like living in atransparent fish tank”?",
+   "q": "Which of the following statements correctly translates the sentence “police officers are like living in a transparent fish tank”?",
    "o": [
     "They are treated as valuable golden fish.",
     "They are being watched all the time.",

@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot4'] = {
    "q": "根據DSM-5（精神疾病診斷準則手冊第五版），下列關於智能不足（intellectual disabilities）診斷標準的描述，何者錯誤？",
    "o": [
     "嚴重程度的診斷是根據概念（concept domain）、社會（social domain）及實務（practical domain）這三個領域在智力與適應功能上的缺損程度",
-    "智力功能的缺損可能包含推理（reasoning）、問題解決（problem solving）、抽象思考（abstractthinking）等",
+    "智力功能的缺損可能包含推理（reasoning）、問題解決（problem solving）、抽象思考（abstract thinking）等",
     "智力與適應功能缺損的發生（onset），可能在生命中的任何時期",
     "智力功能的缺損須經由臨床評估及標準化的測驗確認"
    ],
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有關人類職能模式的理論假設，下列何者正確？①任務中若有太多挑戰會讓個人降低探索的慾望 ②無論在何處境之下，個體仍會努力追求生命中的意義與目的 ③個人功能性的職能表現（functional occupationalperformance）應是一種狀態，而非不斷改變的過程",
+   "q": "有關人類職能模式的理論假設，下列何者正確？①任務中若有太多挑戰會讓個人降低探索的慾望 ②無論在何處境之下，個體仍會努力追求生命中的意義與目的 ③個人功能性的職能表現（functional occupational performance）應是一種狀態，而非不斷改變的過程",
    "o": [
     "僅①②",
     "僅②③",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關梅欽鮑姆（Donald Meichenbaum）的認知行為矯正法（cognitive behavior modification），下列敘述何者正確？①自我指導方法（self-instructional methods）是以勝任學習模式（mastery learning model）為基礎發展的 ②自我指導方法是以因應模式（coping model）為基礎發展的 ③放聲思考法（Think Aloudprotocol）較注重技巧勝任（skill mastery）的問題解決方式 ④放聲思考法（Think Aloud protocol）是較注重勝任策略（mastery strategy）的問題解決方式",
+   "q": "有關梅欽鮑姆（Donald Meichenbaum）的認知行為矯正法（cognitive behavior modification），下列敘述何者正確？①自我指導方法（self-instructional methods）是以勝任學習模式（mastery learning model）為基礎發展的 ②自我指導方法是以因應模式（coping model）為基礎發展的 ③放聲思考法（Think Aloud protocol）較注重技巧勝任（skill mastery）的問題解決方式 ④放聲思考法（Think Aloud protocol）是較注重勝任策略（mastery strategy）的問題解決方式",
    "o": [
     "①③",
     "①④",
@@ -654,7 +654,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot4'] = {
     "由於監禁矯治的環境必須維持受刑人的秩序及安全，犯罪者會被剝奪其自由、選擇、隱私和社會外來的刺激等，而限制個案參與所喜愛的活動之意願",
     "監禁場所掌控受刑人的生活作息（如，何時起床、用餐、洗澡等），個案容易失去自己做決定及選擇的能力",
     "當個案出獄後重新踏入社會，容易失去生活結構性，並難以建立規律的生活常規",
-    "個案在監禁的環境裡會對他人的威脅有高度的警戒，對人猜疑和不信任導致個案的社交孤立（socialisolation）。但在個案重返社會後，不影響其社會參與（social participation）的能力"
+    "個案在監禁的環境裡會對他人的威脅有高度的警戒，對人猜疑和不信任導致個案的社交孤立（social isolation）。但在個案重返社會後，不影響其社會參與（social participation）的能力"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：監禁環境造成的猜疑、不信任與社交孤立，出監後仍會持續影響其社會參與能力，故敘述錯誤。\n❌ (A) 監禁剝奪自由、選擇、隱私與外界刺激，降低參與喜愛活動的意願，敘述正確。\n❌ (B) 生活作息受控使個案失去自己做決定與選擇的能力，敘述正確。\n❌ (C) 出獄後失去生活結構，難以建立規律常規，敘述正確。\n📚 出處：精神障礙職能治療學－監禁矯治環境之職能治療挑戰"
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "職能治療師須依據個案認知功能採用不同的領導形式，下列領導形式依適用個案的認知程度由高至低排序：①促進式領導（facilitative leadership） ②建議式領導（advisory leadership） ③指導式領導（directiveleadership）",
+   "q": "職能治療師須依據個案認知功能採用不同的領導形式，下列領導形式依適用個案的認知程度由高至低排序：①促進式領導（facilitative leadership） ②建議式領導（advisory leadership） ③指導式領導（directive leadership）",
    "o": [
     "①②③",
     "②①③",
@@ -1130,7 +1130,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot4'] = {
     "成員的角色會隨職能治療師的領導方式而改變",
     "在建議式領導下（advisory leadership），職能治療師稍微介入，成員即可扮演不同角色並達成團體目標",
     "當成員不願意扮演某角色時，職能治療師應採取參與式領導（participatory leadership）",
-    "促進式領導（facilitative leadership）介於指導式領導（directive leadership）和建議式領導（advisoryleadership）之間"
+    "促進式領導（facilitative leadership）介於指導式領導（directive leadership）和建議式領導（advisory leadership）之間"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：當成員不願扮演某角色時，治療師應先了解原因並調整團體情境，而非一律改採參與式領導；參與式領導指治療師與成員共同分擔領導，與角色問題的處理無必然對應，故敘述錯誤。\n❌ (A) 領導方式會影響成員角色扮演，正確。\n❌ (B) 建議式領導下治療師僅稍加介入，成員即可扮演角色並達成目標，正確。\n❌ (D) 促進式領導的介入程度介於指導式與建議式之間，正確。\n📚 出處：團體動力學——領導形式（directive/participatory/advisory/facilitative）與成員角色"

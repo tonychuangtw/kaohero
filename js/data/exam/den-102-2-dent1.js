@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "雷徹特氏軟骨（Reichert's cartilage）在胚胎發育過程，位於口咽部之第幾咽弓（pharyngealarch）？",
+   "q": "雷徹特氏軟骨（Reichert's cartilage）在胚胎發育過程，位於口咽部之第幾咽弓（pharyngeal arch）？",
    "o": [
     "1",
     "2",

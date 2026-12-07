@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "在全口義齒的製作中，有關咬合堤（occlusion rim）的用途，下列何者正確？ ①協助建立咬合平面 ②協助設計牙弓排牙形態 ③協助取得上下顎中心關係（centric relation）位置 ④協助取得髁導引（condylarguidance） ⑤協助建立平衡咬合（balanced occlusion）",
+   "q": "在全口義齒的製作中，有關咬合堤（occlusion rim）的用途，下列何者正確？ ①協助建立咬合平面 ②協助設計牙弓排牙形態 ③協助取得上下顎中心關係（centric relation）位置 ④協助取得髁導引（condylar guidance） ⑤協助建立平衡咬合（balanced occlusion）",
    "o": [
     "僅①④",
     "僅②③⑤",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "使用鈷-鉻合金（cobalt-chromium alloy）來製作可撤式局部義齒支架（removable partial dentureframework），下列敘述何者為其特徵？ ①比重（density）約為金合金（gold alloy）的二分之一 ②與金合金一樣有很好的組織相容性（tissue compatibility） ③其適合性（fit）比金合金還好 ④楊氏係數（Young’s modulus）和金合金相近 ⑤與金合金一樣有很好的抗腐蝕性（corrosion resistance）",
+   "q": "使用鈷-鉻合金（cobalt-chromium alloy）來製作可撤式局部義齒支架（removable partial denture framework），下列敘述何者為其特徵？ ①比重（density）約為金合金（gold alloy）的二分之一 ②與金合金一樣有很好的組織相容性（tissue compatibility） ③其適合性（fit）比金合金還好 ④楊氏係數（Young’s modulus）和金合金相近 ⑤與金合金一樣有很好的抗腐蝕性（corrosion resistance）",
    "o": [
     "①②③",
     "①②⑤",
@@ -930,7 +930,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent5'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "鑄造溫度是選擇包埋材料種類的重要決定因素，試問為維持石膏結合鑄造用包埋材料（gypsum-bondedinvestment）的穩定，鑄造溫度不可高於多少？",
+   "q": "鑄造溫度是選擇包埋材料種類的重要決定因素，試問為維持石膏結合鑄造用包埋材料（gypsum-bonded investment）的穩定，鑄造溫度不可高於多少？",
    "o": [
     "450℃",
     "550℃",
@@ -961,7 +961,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent5'] = {
    "q": "有關咀嚼肌之神經生理，下列敘述何者正確？",
    "o": [
     "所謂的 motor unit 指的是一個運動神經元（motor neuron）支配一條肌肉纖維",
-    "翼外肌下腹（inferior lateral pterygoid muscle）的運動神經元支配的肌肉纖維數比咬肌（massetermuscle）高",
+    "翼外肌下腹（inferior lateral pterygoid muscle）的運動神經元支配的肌肉纖維數比咬肌（masseter muscle）高",
     "造成肌肉纖維收縮的神經傳導物質是乙醯膽素（acetylcholine）",
     "一個運動神經元（motor neuron）支配的肌肉纖維數目越多，肌肉的動作越細膩"
    ],

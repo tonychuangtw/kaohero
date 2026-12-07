@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e002'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "David was granted a ＿＿＿ on his new invention—a device that can detect the sudden change of the water levelin the river.",
+   "q": "David was granted a ＿＿＿ on his new invention—a device that can detect the sudden change of the water level in the river.",
    "o": [
     "progression",
     "patron",

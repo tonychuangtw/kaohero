@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "病患的潮氣容積（tidal volume, TV）是500 mL，吸氣儲備容積（inspiratory reserve volume, IRV）是2,500 mL，呼氣儲備容積（expiratory reserve volume, ERV）是1,000 mL，而肺餘容積（residualvolume, RV）是1,500 mL，其總肺量（total lung capacity, TLC）是多少mL？",
+   "q": "病患的潮氣容積（tidal volume, TV）是500 mL，吸氣儲備容積（inspiratory reserve volume, IRV）是2,500 mL，呼氣儲備容積（expiratory reserve volume, ERV）是1,000 mL，而肺餘容積（residual volume, RV）是1,500 mL，其總肺量（total lung capacity, TLC）是多少mL？",
    "o": [
     "5,500",
     "5,000",
@@ -751,7 +751,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種線蟲（nematodes）的幼蟲，可寄生於人體腦膜的血管中，引起嗜伊紅性腦膜炎（eosinophilicmeningitis）？",
+   "q": "下列那一種線蟲（nematodes）的幼蟲，可寄生於人體腦膜的血管中，引起嗜伊紅性腦膜炎（eosinophilic meningitis）？",
    "o": [
     "廣東血線蟲（ Angiostrongylus cantonensis）",
     "班氏血絲蟲（Wuchereria bancrofti）",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為惡性高血壓之主要腎病變特徵？①小動脈類纖維樣壞死（fibrinoid necrosis ofarteriole） ②小葉間動脈與小動脈洋蔥皮變化（onion-skin appearance of interlobular artery andarteriole） ③玻璃樣小動脈硬化（hyaline arteriolosclerosis） ④結節狀腎絲球硬化（nodularglemerulosclerosis）",
+   "q": "下列何者為惡性高血壓之主要腎病變特徵？①小動脈類纖維樣壞死（fibrinoid necrosis of arteriole） ②小葉間動脈與小動脈洋蔥皮變化（onion-skin appearance of interlobular artery and arteriole） ③玻璃樣小動脈硬化（hyaline arteriolosclerosis） ④結節狀腎絲球硬化（nodular glemerulosclerosis）",
    "o": [
     "僅①②",
     "僅①②③",

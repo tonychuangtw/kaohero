@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸窘迫症候群（ARDS）病患，臨床上有替代肺保護治療方式（alternative lung protectivestrategies）來幫助二氧化碳（CO₂）排除，下列敘述何者錯誤？",
+   "q": "急性呼吸窘迫症候群（ARDS）病患，臨床上有替代肺保護治療方式（alternative lung protective strategies）來幫助二氧化碳（CO₂）排除，下列敘述何者錯誤？",
    "o": [
     "降低發燒、避免過度灌食（overfeeding）",
     "可考慮使用體外二氧化碳移除機（extracorporeal carbon dioxide removal）",
@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "有關急性呼吸窘迫症候群（acute respiratory distress syndrome）之適當的吐氣末陽壓「optimalpositive end-expiratory pressure（PEEP）」治療，呼吸器設定之 PEEP、建議為何？",
+   "q": "有關急性呼吸窘迫症候群（acute respiratory distress syndrome）之適當的吐氣末陽壓「optimal positive end-expiratory pressure（PEEP）」治療，呼吸器設定之 PEEP、建議為何？",
    "o": [
     "5 ~ 8 cm H₂O",
     "8 ~ 15 cm H₂O",
@@ -100,7 +100,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "一位65 歲男性，因呼吸困難現象來診，於急診之生命跡象：心跳140下／分鐘，收縮血壓 50 mmHg，在急性呼吸衰竭下，予以氣管內管插管，並給予呼吸器支持；胸部 X 光顯示兩側肺部浸潤，但心臟無擴大現象，呼吸器設定 FiO₂：80% 下，PaO₂ 為 60 mm Hg，此時、急診醫師應考慮之診斷為何？",
+   "q": "一位65 歲男性，因呼吸困難現象來診，於急診之生命跡象：心跳140下／分鐘，收縮血壓 50 mm Hg，在急性呼吸衰竭下，予以氣管內管插管，並給予呼吸器支持；胸部 X 光顯示兩側肺部浸潤，但心臟無擴大現象，呼吸器設定 FiO₂：80% 下，PaO₂ 為 60 mm Hg，此時、急診醫師應考慮之診斷為何？",
    "o": [
     "肺炎（pneumonia）",
     "急性肺損傷（acute lung injury）",
@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）與肺栓塞（pulmonaryembolism）之比較，下列敘述何者錯誤？",
+   "q": "急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）與肺栓塞（pulmonary embolism）之比較，下列敘述何者錯誤？",
    "o": [
     "都是急性發作",
     "都有低血氧症（hypoxemia）",
@@ -533,7 +533,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
     "比非慢性阻塞性肺病病人機率高",
     "開刀前，最好能控制到無喘鳴（wheeze）及無活動性感染",
     "穩定氣喘的病患，發生術後肺部併發症的機率比慢性阻塞性肺病病人高",
-    "若術前第一秒用力吐氣容積（FEV₁）少於800 mL，則不建議作肺切除（pulmonaryresection）"
+    "若術前第一秒用力吐氣容積（FEV₁）少於800 mL，則不建議作肺切除（pulmonary resection）"
    ],
    "a": 2
   },
@@ -588,7 +588,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
     "此為靜脈靜脈（venovenous）ECMO裝置",
     "此裝置可以用以治療因成人 ARDS 而導致嚴重呼吸衰竭的病人",
     "此裝置治療因成人 ARDS 導致之嚴重呼吸衰竭的機制是直接改善肺部換氣功能.",
-    "此裝置的機制是讓 ECMO 作大部份的血液氣體交換，以降低呼吸器的 FiO₂ 及 Mean airwaypressure 之設定"
+    "此裝置的機制是讓 ECMO 作大部份的血液氣體交換，以降低呼吸器的 FiO₂ 及 Mean airway pressure 之設定"
    ],
    "a": 2,
    "fig": "img/q/103020_306_55_42.webp",
@@ -1096,7 +1096,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "71歲男性病人，吸菸每天二包30年，漸進性運動喘已15年，全身無力，過去二年因急性呼吸衰竭使用呼吸器，住進加護病房已4次，呼吸時使用呼吸輔助肌肉，其6分鐘走路檢查（6 minutewalking test）結果，如下圖什麼因素造成患者檢查結果？",
+   "q": "71歲男性病人，吸菸每天二包30年，漸進性運動喘已15年，全身無力，過去二年因急性呼吸衰竭使用呼吸器，住進加護病房已4次，呼吸時使用呼吸輔助肌肉，其6分鐘走路檢查（6 minute walking test）結果，如下圖什麼因素造成患者檢查結果？",
    "o": [
     "嚴重的呼吸肌肉無力",
     "動態性肺部氣體過度貯留 （Dynamic hyperinflation）",
@@ -1110,7 +1110,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，我們可以應用那些方式治療病人？①可以使用間歇正壓呼吸（intermittent positivepressure breathing）幫病人清痰 ②可使用負壓通氣（negative pressure ventilation）治療，讓呼吸肌肉放鬆，同時增加肺部換氣 ③可訓練上肢或下肢肌肉，增加運動耐受性 ④加強吸入類固醇劑量與抗生素，可減少呼吸道發炎",
+   "q": "承上題，我們可以應用那些方式治療病人？①可以使用間歇正壓呼吸（intermittent positive pressure breathing）幫病人清痰 ②可使用負壓通氣（negative pressure ventilation）治療，讓呼吸肌肉放鬆，同時增加肺部換氣 ③可訓練上肢或下肢肌肉，增加運動耐受性 ④加強吸入類固醇劑量與抗生素，可減少呼吸道發炎",
    "o": [
     "僅①④",
     "僅②③",

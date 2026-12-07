@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Harry has fished in rough weather several times this summer, so the ＿＿＿ of heavy rain and strong windswould not stop him from going tonight.",
+   "q": "Harry has fished in rough weather several times this summer, so the ＿＿＿ of heavy rain and strong winds would not stop him from going tonight.",
    "o": [
     "atmosphere",
     "calculation",
@@ -576,7 +576,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following people use the same region in their Broca’s area for both the first and the secondlanguages?",
+   "q": "Which of the following people use the same region in their Broca’s area for both the first and the second languages?",
    "o": [
     "People who are slow in learning a second language.",
     "People who learned their first language early in life.",

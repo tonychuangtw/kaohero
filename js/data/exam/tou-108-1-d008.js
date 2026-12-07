@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "¡Atención, atención! Señores pasajeros, con destino a Taipéi, diríjanse ＿＿＿ número seis yfacturen su equipaje.",
+   "q": "¡Atención, atención! Señores pasajeros, con destino a Taipéi, diríjanse ＿＿＿ número seis y facturen su equipaje.",
    "o": [
     "a la puerta de embarque",
     "a la aduana",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: Oiga, por favor, ¿puedo pedir prestados estos dos manuales? ＿＿＿ B: Sí, por supuesto, deme sucredencial, por favor.¿Dónde podrían estar?",
+   "q": "A: Oiga, por favor, ¿puedo pedir prestados estos dos manuales? ＿＿＿ B: Sí, por supuesto, deme su credencial, por favor.¿Dónde podrían estar?",
    "o": [
     "en una ambulancia",
     "en una carnicería",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A: Descansamos un poco, ¿de acuerdo? ＿＿＿ B: Vale, yo también estoy ＿＿＿ , la verdad es que ya nopuedo más.",
+   "q": "A: Descansamos un poco, ¿de acuerdo? ＿＿＿ B: Vale, yo también estoy ＿＿＿ , la verdad es que ya no puedo más.",
    "o": [
     "hecho una sopa",
     "hecho un asco",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "_____ su opinión, el enfermo ya no tiene salvación, puesto que ha tartado demasiado en llegar alhospital.",
+   "q": "_____ su opinión, el enfermo ya no tiene salvación, puesto que ha tartado demasiado en llegar al hospital.",
    "o": [
     "Desde",
     "Según",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Algunos animales de Argentina están en ＿＿＿ : la ballena azul, el yaguareté, el zorro colorado, lachinchilla y el ocelote se ven cada día menos.",
+   "q": "Algunos animales de Argentina están en ＿＿＿ : la ballena azul, el yaguareté, el zorro colorado, la chinchilla y el ocelote se ven cada día menos.",
    "o": [
     "peligro de extinción",
     "vía de desarrollo",

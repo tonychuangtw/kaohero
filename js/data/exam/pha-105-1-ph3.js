@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "已知haloperidol decanoate水溶性比haloperidol lactate差，製劑時選用芝麻油作為製劑載體（vehicle）。由haloperidol製劑體內動態（如下表），請問下列選項中haloperidol decanoate製劑最可能的給藥途徑為何？給藥途徑 吸收百分率 tmax (到達最高血中濃度的時間) 排除相半衰期Decanoate（？） 4-11 days 3 wkLactate orally 60 3-5 hr 24（12~38）hrLactate IM 75 0.33 hr 21（13~36）hrLactate IV 100 immediate 14（10~19）hr",
+   "q": "已知haloperidol decanoate水溶性比haloperidol lactate差，製劑時選用芝麻油作為製劑載體（vehicle）。由haloperidol製劑體內動態（如下表），請問下列選項中haloperidol decanoate製劑最可能的給藥途徑為何？給藥途徑 吸收百分率 tmax (到達最高血中濃度的時間) 排除相半衰期Decanoate（？） 4-11 days 3 wk Lactate orally 60 3-5 hr 24（12~38）hr Lactate IM 75 0.33 hr 21（13~36）hr Lactate IV 100 immediate 14（10~19）hr",
    "o": [
     "Intraveneously",
     "Subcutaneously",
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "某藥物在體內之藥物動力學是遵循二室分室模式，且可以用Cp=Ae-αt+ Be-βt來描述該藥在體內藥物濃度隨時間之變化，其中α >β，已知β=0.20 hr⁻¹，且該藥的排除速率常數（elimination rateconstant），k=0.4 hr⁻¹，如果該藥的擬似分布體積（VD）是40 L，則該藥的清除率是多少L/hr？",
+   "q": "某藥物在體內之藥物動力學是遵循二室分室模式，且可以用Cp=Ae-αt+ Be-βt來描述該藥在體內藥物濃度隨時間之變化，其中α >β，已知β=0.20 hr⁻¹，且該藥的排除速率常數（elimination rate constant），k=0.4 hr⁻¹，如果該藥的擬似分布體積（VD）是40 L，則該藥的清除率是多少L/hr？",
    "o": [
     "8",
     "16",

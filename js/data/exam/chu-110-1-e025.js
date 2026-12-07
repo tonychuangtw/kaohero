@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e025'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "英美編目規則（Anglo-American Cataloguing Rules, AACR）中所規定的資料類型標示（General MaterialDesignation, GMD），在資源描述與檢索（Resource Description & Access, RDA）中被取消，而改由下列何者取代？",
+   "q": "英美編目規則（Anglo-American Cataloguing Rules, AACR）中所規定的資料類型標示（General Material Designation, GMD），在資源描述與檢索（Resource Description & Access, RDA）中被取消，而改由下列何者取代？",
    "o": [
     "生產、出版、經銷、製造",
     "內容類型、媒體類型、載體類型",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e025'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "關於舒伯特所作的鱒魚五重奏（Trout quintet），下列物件在 FRBR 第一組實體中，各為何者？①舒伯特鱒魚五重奏的樂譜 ＿＿＿ ②Emanuel Ax 與 Guarneri String Quartet 所演奏的鱒魚五重奏 ③1997 年由 DeutscheGrammophon 發行的鱒魚五重奏錄音光碟",
+   "q": "關於舒伯特所作的鱒魚五重奏（Trout quintet），下列物件在 FRBR 第一組實體中，各為何者？①舒伯特鱒魚五重奏的樂譜 ＿＿＿ ②Emanuel Ax 與 Guarneri String Quartet 所演奏的鱒魚五重奏 ③1997 年由 Deutsche Grammophon 發行的鱒魚五重奏錄音光碟",
    "o": [
     "①作品（work）、②表現形式（expression）、③表現形式（expression）",
     "①作品（work）、②具體呈現（manifestation）、③表現形式（expression）",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e025'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "圖書館參考模式（Library Reference Model, LRM）共定義五種使用者任務（user task），其中一項使用者任務名稱並未出現在 FRBR 的四種使用者任務項目中，而是來自主題權威資料功能需求（FunctionalRequirements for Subject Authority Data, FRSAD），是下列何項使用者任務名稱？",
+   "q": "圖書館參考模式（Library Reference Model, LRM）共定義五種使用者任務（user task），其中一項使用者任務名稱並未出現在 FRBR 的四種使用者任務項目中，而是來自主題權威資料功能需求（Functional Requirements for Subject Authority Data, FRSAD），是下列何項使用者任務名稱？",
    "o": [
     "尋找（find）",
     "探索（explore）",

@@ -919,7 +919,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "改良式魏德曼翻瓣術（modified Widman flap）的順序為何？①牙齦溝切開，由囊袋底部向牙骨嵴切下 ②內斜切（internalbevel incision），由牙齦邊緣0.5～1 mm向牙骨嵴切下 ③以黏膜剝離器翻開牙齦 ④以牙刮（curette）將牙間骨頭上的軟組織刮除",
+   "q": "改良式魏德曼翻瓣術（modified Widman flap）的順序為何？①牙齦溝切開，由囊袋底部向牙骨嵴切下 ②內斜切（internal bevel incision），由牙齦邊緣0.5～1 mm向牙骨嵴切下 ③以黏膜剝離器翻開牙齦 ④以牙刮（curette）將牙間骨頭上的軟組織刮除",
    "o": [
     "①②④③",
     "②③①④",
@@ -933,7 +933,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "有一位病患在maxillary central與lateral incisors之間有non-3-wall intrabony defect，此兩顆牙齒間的interdental space width＞2 mm，而該患者堅持只進行一次手術，如果要進行GTR的治療，以Cortelini & Tonitti（2005）所提出的GTR evidence-basedoperative decision making流程，下列何種術式與醫材組合最適當？",
+   "q": "有一位病患在maxillary central與lateral incisors之間有non-3-wall intrabony defect，此兩顆牙齒間的interdental space width＞2 mm，而該患者堅持只進行一次手術，如果要進行GTR的治療，以Cortelini & Tonitti（2005）所提出的GTR evidence-based operative decision making流程，下列何種術式與醫材組合最適當？",
    "o": [
     "Modified papilla preservation technique + bone graft + bioresorbable membrane",
     "Modified papilla preservation technique + bone graft + non-bioresorbable membrane",

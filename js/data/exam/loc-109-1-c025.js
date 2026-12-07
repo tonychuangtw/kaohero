@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['loc-109-1-c025'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "我國國家圖書館中文編目何時宣布正式採用新的規範資源描述與檢索（Resource Description & Access,RDA）？",
+   "q": "我國國家圖書館中文編目何時宣布正式採用新的規範資源描述與檢索（Resource Description & Access, RDA）？",
    "o": [
     "105年7月",
     "106年7月",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['loc-109-1-c025'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "巴哈創作的《六首無伴奏大提琴組曲》，下列何者為此作品書目紀錄功能需求（Functional Requirements forBibliographic Records, FRBR）模式的表現形式（expression）？①作曲家的樂譜 ②1983年由馬友友演出的錄音 ③1985年由 CBS Records 出版33 1/3轉的唱片 ④1992年由 CBS Records 重新發行的光碟片",
+   "q": "巴哈創作的《六首無伴奏大提琴組曲》，下列何者為此作品書目紀錄功能需求（Functional Requirements for Bibliographic Records, FRBR）模式的表現形式（expression）？①作曲家的樂譜 ②1983年由馬友友演出的錄音 ③1985年由 CBS Records 出版33 1/3轉的唱片 ④1992年由 CBS Records 重新發行的光碟片",
    "o": [
     "①②",
     "①③",

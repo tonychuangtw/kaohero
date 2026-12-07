@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raic006'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "the project gives us an opportunity to design the best possible framework, it is also a hugely complexundertaking.",
+   "q": "the project gives us an opportunity to design the best possible framework, it is also a hugely complex undertaking.",
    "o": [
     "Because",
     "As if",
@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raic006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "I enjoy writing on my bed; I pile the ＿＿＿ up behind me, settle back, and write by hand with my exercise bookon my knees.",
+   "q": "I enjoy writing on my bed; I pile the ＿＿＿ up behind me, settle back, and write by hand with my exercise book on my knees.",
    "o": [
     "pillows",
     "pans",

@@ -835,7 +835,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "比目魚肌（soleus muscle）與眼肌（ocular muscle）發生單一抽搐所需要的時間（singletwitch duration）分別為150 ms及10 ms，由此判斷兩者的性質，下列敘述何者正確？",
+   "q": "比目魚肌（soleus muscle）與眼肌（ocular muscle）發生單一抽搐所需要的時間（single twitch duration）分別為150 ms及10 ms，由此判斷兩者的性質，下列敘述何者正確？",
    "o": [
     "比目魚肌含有較多的type II肌纖維",
     "眼肌含有較多的type I肌纖維",

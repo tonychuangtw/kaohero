@@ -588,7 +588,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "某位長期洗腎的腎衰竭病患，因肺部發炎致呼吸衰竭，呼吸器（PB 840）設定為A/C volumecontrol mode，tidal volume 600 mL，decelerating flow，peak flow rate 90 L/min，respiratoryrate 16次/min，但是病患呈現呼吸非常急促的現象，將呼吸器移開後以甦醒器維持病患呼吸，發現肺部彈性尚可，呼吸道阻力不大，但呼吸驅動相當強，改成A/C pressure control mode通氣模式，pressure target 20 cm H₂O，I-time 0.90sec，測到tidal volume為1050 mL，呼吸急促現象略微改善，則下列何者最可能解決其問題？",
+   "q": "某位長期洗腎的腎衰竭病患，因肺部發炎致呼吸衰竭，呼吸器（PB 840）設定為A/C volume control mode，tidal volume 600 mL，decelerating flow，peak flow rate 90 L/min，respiratory rate 16次/min，但是病患呈現呼吸非常急促的現象，將呼吸器移開後以甦醒器維持病患呼吸，發現肺部彈性尚可，呼吸道阻力不大，但呼吸驅動相當強，改成A/C pressure control mode通氣模式，pressure target 20 cm H₂O，I-time 0.90sec，測到tidal volume為1050 mL，呼吸急促現象略微改善，則下列何者最可能解決其問題？",
    "o": [
     "病患因焦慮導致呼吸急促，所以建議使用鎮靜藥物",
     "因為有可能導致ARDS，所以應使用低潮氣容積避免急性肺損傷（acute lung injury）",
@@ -700,7 +700,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "對左心衰竭的病人，提高吐氣末陽壓（PEEP），對左心室的前、後負荷（preload andafterload）有何影響？",
+   "q": "對左心衰竭的病人，提高吐氣末陽壓（PEEP），對左心室的前、後負荷（preload and afterload）有何影響？",
    "o": [
     "均降低",
     "降低前負荷，升高後負荷",
@@ -882,7 +882,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "2 歲病童接受心室中膈缺損手術後，使用氣管內管 ID 4.0 mm 及 SIMV 模式，當調整至 pressuresupport 通氣模式時，病童出現躁動、呼吸急促，此時應如何處置？",
+   "q": "2 歲病童接受心室中膈缺損手術後，使用氣管內管 ID 4.0 mm 及 SIMV 模式，當調整至 pressure support 通氣模式時，病童出現躁動、呼吸急促，此時應如何處置？",
    "o": [
     "更換 5.0 mm 的氣管內管",
     "將呼吸器管路更換為成人管路",
@@ -942,7 +942,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
     "檢查病人面罩有無漏氣，若漏氣則適當調整及固定面罩",
     "如果可以調整，調高呼吸器啟動的靈敏度",
     "將吸氣氣道正壓調高至15-18 cm H₂O，希望因此升高每分鐘通氣量",
-    "將吐氣氣道正壓調高至6-8 cm H₂O，希望有助於對抗可能存在的內因性吐氣末陽壓（intrinsicPEEP）"
+    "將吐氣氣道正壓調高至6-8 cm H₂O，希望有助於對抗可能存在的內因性吐氣末陽壓（intrinsic PEEP）"
    ],
    "a": 2,
    "exp": "✅ (C) 最不適當的是只提高 IPAP。自發模式須先偵測到吸氣才會切換至 IPAP；病人幾乎無法觸發時，提高吸氣壓無法解決當前瓶頸。\n❌ (A) 面罩漏氣會干擾觸發訊號，調整密合度有助同步。\n❌ (B) 適度提高靈敏度可降低觸發所需的吸氣努力。\n❌ (D) 若有內因性 PEEP，審慎增加 EPAP 可減輕觸發負荷，仍須追蹤壓力支持差與實際通氣。\n📚 出處：非侵襲性通氣的無效觸發與內因性 PEEP"

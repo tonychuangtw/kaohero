@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['pt-108-2-pt2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "請依下列迴歸分析結果表回答以下3題。迴歸分析結果表呈現的四個因子（年齡、性別、組別、糖尿病）中，會影響患者社會參與（socialparticipation）結果表現的因子有那些？（KCSR=Kansas City Stroke Registry，VA=美國的榮民醫院體系，HMO=美國的健康照護保險體系，DM=糖尿病，parameter=β coefficient，SE=standard error）",
+   "q": "請依下列迴歸分析結果表回答以下3題。迴歸分析結果表呈現的四個因子（年齡、性別、組別、糖尿病）中，會影響患者社會參與（social participation）結果表現的因子有那些？（KCSR=Kansas City Stroke Registry，VA=美國的榮民醫院體系，HMO=美國的健康照護保險體系，DM=糖尿病，parameter=β coefficient，SE=standard error）",
    "o": [
     "年齡、性別、組別、糖尿病",
     "年齡、性別、組別",

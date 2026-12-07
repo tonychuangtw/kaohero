@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "左側偏癱的腦中風患者有下列何種姿勢時，宜採用推者症候臨床量表（clinical assessment scale forcontraversive pushing）進行深入評估？",
+   "q": "左側偏癱的腦中風患者有下列何種姿勢時，宜採用推者症候臨床量表（clinical assessment scale for contraversive pushing）進行深入評估？",
    "o": [
     "坐姿時有明顯的薦骨坐姿（sacral sitting）",
     "站姿時主要以右下肢承重",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "丁先生因車禍造成創傷性腦傷後恢復良好，但經常有頭暈、暈眩和視力模糊而影響平衡與日常活動，下列那些測試適合優先進行以判斷丁先生的問題？①諾丁漢測試（Nottingham test） ②豪派－狄克測試（Hallpike-Dix test） ③福田踏步測試（Fukuda's stepping test） ④眼球平滑追視（smoothpursuit）測試 ⑤動作敏感係數測試（motion sensitivity quotient）",
+   "q": "丁先生因車禍造成創傷性腦傷後恢復良好，但經常有頭暈、暈眩和視力模糊而影響平衡與日常活動，下列那些測試適合優先進行以判斷丁先生的問題？①諾丁漢測試（Nottingham test） ②豪派－狄克測試（Hallpike-Dix test） ③福田踏步測試（Fukuda's stepping test） ④眼球平滑追視（smooth pursuit）測試 ⑤動作敏感係數測試（motion sensitivity quotient）",
    "o": [
     "①②③④⑤",
     "②③④⑤",
@@ -1118,8 +1118,8 @@ window.APP_EXAM_PAPERS['pt-115-1-pt4'] = {
    "o": [
     "以巴氏量表（Barthel index）評估基本日常生活功能，以勞頓量表（Lawton scale）評估工具性日常生活活動能力",
     "以勞頓量表（Lawton scale）評估基本日常生活功能，以巴氏量表（Barthel index）評估工具性日常生活活動能力",
-    "以功能獨立量表（functional independence measure）評估基本日常生活功能，以凱茲量表（Katzindex）評估工具性日常生活活動能力",
-    "以凱茲量表（Katz index）評估基本日常生活功能，以功能獨立量表（functional independencemeasure）評估工具性日常生活活動能力"
+    "以功能獨立量表（functional independence measure）評估基本日常生活功能，以凱茲量表（Katz index）評估工具性日常生活活動能力",
+    "以凱茲量表（Katz index）評估基本日常生活功能，以功能獨立量表（functional independence measure）評估工具性日常生活活動能力"
    ],
    "a": 0,
    "exp": "✅ (A) 長照 2.0 以巴氏量表（Barthel index）評估基本日常生活功能（ADL），並以勞頓量表（Lawton scale）評估工具性日常生活活動能力（IADL），據以判定失能等級與給付。\n❌ (B) 兩量表用途對調，錯誤。\n❌ (C) 功能獨立量表（FIM）非長照 2.0 判定失能等級之主要工具，且凱茲量表屬 ADL 而非 IADL。\n❌ (D) 同樣將凱茲量表與功能獨立量表誤配，且非長照評估之主要工具。\n📚 出處：長期照護政策－長照 2.0 失能評估（巴氏量表、勞頓量表）與給付等級判定。"

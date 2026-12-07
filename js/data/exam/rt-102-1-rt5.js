@@ -157,7 +157,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病可能產生氣胸？①氣喘重積狀態（status asthmaticus） ②蘭蓋罕士氏細胞組織細胞症（Langerhan’s cell histiocytosis） ③肺結核（tuberculosis） ④肺囊蟲（Pneumocystiscarinii）肺炎",
+   "q": "下列何種疾病可能產生氣胸？①氣喘重積狀態（status asthmaticus） ②蘭蓋罕士氏細胞組織細胞症（Langerhan’s cell histiocytosis） ③肺結核（tuberculosis） ④肺囊蟲（Pneumocystis carinii）肺炎",
    "o": [
     "僅①③④",
     "僅①②③",
@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列判讀何者正確？test Actual Predicted %predictedFVC 3.9L 4.8L 81%FEV₁ 3.1L 4.1L 76%FEV₁／FVC 79% 70%",
+   "q": "下列判讀何者正確？test Actual Predicted %predicted FVC 3.9L 4.8L 81%FEV₁ 3.1L 4.1L 76%FEV₁／FVC 79% 70%",
    "o": [
     "Mild diffusion defect",
     "在正常範圍之內",
@@ -268,7 +268,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "73歲的李太太因長期呼吸困難在家使用居家氧氣及藥物治療，但最近突然喘起來被送至醫院急診治療；李太太年輕時（25～50歲）在造船廠工作，退休前就被診斷出有間質性肺疾（interstitiallung disease），下列有關李太太狀況之敘述，何者最不正確？",
+   "q": "73歲的李太太因長期呼吸困難在家使用居家氧氣及藥物治療，但最近突然喘起來被送至醫院急診治療；李太太年輕時（25～50歲）在造船廠工作，退休前就被診斷出有間質性肺疾（interstitial lung disease），下列有關李太太狀況之敘述，何者最不正確？",
    "o": [
     "李太太症狀的惡化可能是其矽肺症增加了肺部感染機會所造成的",
     "因長期居家照護而缺乏活動，要考慮是否有肺栓塞",
@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "一病患的呼吸器設定及其測量數值如下：SIMV rate：20/min；PCV mode，PIP：36 cmH₂O，PEEP：12 cmH₂O，TI：1.5 sec，FiO₂：0.55；inhaled tidal volume：528 mL，exhaled tidalvolume：480 mL；auto-PEEP：16 cmH₂O。病患之static compliance為多少mL/cmH₂O？",
+   "q": "一病患的呼吸器設定及其測量數值如下：SIMV rate：20/min；PCV mode，PIP：36 cmH₂O，PEEP：12 cmH₂O，TI：1.5 sec，FiO₂：0.55；inhaled tidal volume：528 mL，exhaled tidal volume：480 mL；auto-PEEP：16 cmH₂O。病患之static compliance為多少mL/cmH₂O？",
    "o": [
     "22",
     "20",

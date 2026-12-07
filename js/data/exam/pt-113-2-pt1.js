@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['pt-113-2-pt1'] = {
    "type": "single",
    "q": "下列關於薦神經叢（sacral plexus）及其分支（branches）的敘述，何者錯誤？",
    "o": [
-    "坐骨神經（sciatic nerve）是其最大的分支，由脛神經（tibial nerve）與腓總神經（common fibularnerve）組合形成",
+    "坐骨神經（sciatic nerve）是其最大的分支，由脛神經（tibial nerve）與腓總神經（common fibular nerve）組合形成",
     "坐骨神經損傷（sciatic nerve injury）經常是由於腰椎間盤脫出（herniated lumbar disc）壓迫所造成",
     "陰部神經（pudendal nerve）負責支配會陰部（perineum）與肛門（anus）的肌肉",
     "闊筋膜張肌（tensor fasciae latae）由下臀神經（inferior gluteal nerve）所支配"
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['pt-113-2-pt1'] = {
    "type": "single",
    "q": "下列關於內分泌器官 （endocrine organs）結構及功能的敘述，何者正確？",
    "o": [
-    "下視丘神經元（hypothalamic neuron）的軸突（axon）進入腦下垂體前葉（anterior lobe of pituitarygland），以控制荷爾蒙分泌",
+    "下視丘神經元（hypothalamic neuron）的軸突（axon）進入腦下垂體前葉（anterior lobe of pituitary gland），以控制荷爾蒙分泌",
     "胸腺（thymus）為淋巴器官，不具有內分泌腺體的功能",
     "第二型糖尿病（diabetes）通常與胰臟分泌的胰島素（insulin）不足有關，好發於15歲以下的青少年",
     "心臟（heart）分泌的心房利鈉胜肽（atrial natriuretic peptide）可以降低血壓及血液的體積"
@@ -303,8 +303,8 @@ window.APP_EXAM_PAPERS['pt-113-2-pt1'] = {
    "o": [
     "第一型肌肉纖維（type I fiber）較第二型肌肉纖維（type II fiber）更直接利用無氧代謝進行三磷酸腺苷（ATP）合成",
     "第二型A肌肉纖維（type IIa fiber）較第二型B肌肉纖維（type IIb fiber）更直接利用無氧代謝進行三磷酸腺苷（ATP）合成",
-    "支配第一型肌肉纖維（type I fiber）之運動神經元，其神經傳導速度較第二型肌肉纖維（type IIfiber）之運動神經元快",
-    "第二型肌肉纖維（type II fiber）之肌漿網（sarcoplasmic reticulum）較第一型肌肉纖維（type Ifiber）之肌漿網能更快釋放或儲存鈣離子"
+    "支配第一型肌肉纖維（type I fiber）之運動神經元，其神經傳導速度較第二型肌肉纖維（type II fiber）之運動神經元快",
+    "第二型肌肉纖維（type II fiber）之肌漿網（sarcoplasmic reticulum）較第一型肌肉纖維（type I fiber）之肌漿網能更快釋放或儲存鈣離子"
    ],
    "a": 3,
    "exp": "✅ (D) 第二型肌纖維的肌漿網（sarcoplasmic reticulum）較第一型發達，能更快釋放與回收鈣離子，故收縮與放鬆速度皆較快。\n❌ (A) 第一型肌纖維主要靠有氧代謝（氧化磷酸化）產生 ATP，而非無氧代謝。\n❌ (B) 第二型B（IIb/IIx）較第二型A（IIa）更依賴無氧代謝，選項敘述顛倒。\n❌ (C) 支配第一型肌纖維的運動神經元較小、傳導速度較慢，第二型者才較快。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》骨骼肌分類與興奮收縮耦合章節"
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pt-113-2-pt1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "髂股韌帶（iliofemoral ligament）、恥股韌帶（pubofemoral ligament）和坐股韌帶（ischiofemoralligament）在那個姿勢是比較鬆弛的狀態？",
+   "q": "髂股韌帶（iliofemoral ligament）、恥股韌帶（pubofemoral ligament）和坐股韌帶（ischiofemoral ligament）在那個姿勢是比較鬆弛的狀態？",
    "o": [
     "髖內收",
     "髖外展",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pt-113-2-pt1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "骨盆後傾動作，可由下列那些肌肉所形成之力偶（force-couple）收縮達成？①腹直肌（rectusabdominis） ②髂腰肌（iliopsoas） ③臀大肌（gluteus maximus） ④豎棘肌（erector spinae）⑤大腿後肌（hamstrings） ⑥縫匠肌（sartorius）",
+   "q": "骨盆後傾動作，可由下列那些肌肉所形成之力偶（force-couple）收縮達成？①腹直肌（rectus abdominis） ②髂腰肌（iliopsoas） ③臀大肌（gluteus maximus） ④豎棘肌（erector spinae）⑤大腿後肌（hamstrings） ⑥縫匠肌（sartorius）",
    "o": [
     "①③⑤",
     "②④⑥",

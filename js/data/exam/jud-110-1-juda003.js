@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "The challenges created by illegal immigration in the United States are real and complex, anda(n) ＿＿＿ of U.S. immigration law by Congress is long overdue.",
+   "q": "The challenges created by illegal immigration in the United States are real and complex, and a(n) ＿＿＿ of U.S. immigration law by Congress is long overdue.",
    "o": [
     "overhaul",
     "commission",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda003'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "In most countries, there are no duty-free ＿＿＿ on tobacco or alcohol for travelers aged under 18.That is, they are not allowed to bring these products into the countries.",
+   "q": "In most countries, there are no duty-free ＿＿＿ on tobacco or alcohol for travelers aged under 18. That is, they are not allowed to bring these products into the countries.",
    "o": [
     "recessions",
     "processions",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda003'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "As long as malaria persists, challenges in health and human development not only go unresolved, butare ＿＿＿ to perpetuate a cycle of disease, poverty, and conflict.",
+   "q": "As long as malaria persists, challenges in health and human development not only go unresolved, but are ＿＿＿ to perpetuate a cycle of disease, poverty, and conflict.",
    "o": [
     "exaggerated",
     "exempted",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda003'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Young men and women everywhere have to go out into the world and find a partner and a livelihood.It is thus ＿＿＿ that people all over the globe are simply confronted with similar life demands andsocietal expectations.",
+   "q": "Young men and women everywhere have to go out into the world and find a partner and a livelihood. It is thus ＿＿＿ that people all over the globe are simply confronted with similar life demands and societal expectations.",
    "o": [
     "mysterious",
     "abhorrent",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda003'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "The kids would be ＿＿＿ if they knew the old one had died, so I have to get a new goldfish as soonas possible.",
+   "q": "The kids would be ＿＿＿ if they knew the old one had died, so I have to get a new goldfish as soon as possible.",
    "o": [
     "conquered",
     "defended",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda003'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Our racial and cultural differences enhanced our relationship and taught us a great deal abouttolerance, ______, and open-mindedness.",
+   "q": "Our racial and cultural differences enhanced our relationship and taught us a great deal about tolerance, ______, and open-mindedness.",
    "o": [
     "legislature",
     "boycott",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda003'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "The late 1980s saw the ＿＿＿ of new trends in environmentalism and corporate social responsibility,which led to the birth of green marketing.",
+   "q": "The late 1980s saw the ＿＿＿ of new trends in environmentalism and corporate social responsibility, which led to the birth of green marketing.",
    "o": [
     "advent",
     "conclusion",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda003'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Sam came ＿＿＿ quite successfully after combating with several world renowned top players in thesolo games.",
+   "q": "Sam came ＿＿＿ quite successfully after combating with several world renowned top players in the solo games.",
    "o": [
     "across",
     "off",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda003'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "The relation between these two sister schools is not ＿＿＿ . One of the schools show more interestin visiting the other, while the other has no intention of maintaining their partnership.",
+   "q": "The relation between these two sister schools is not ＿＿＿ . One of the schools show more interest in visiting the other, while the other has no intention of maintaining their partnership.",
    "o": [
     "reciprocal",
     "recreational",
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda003'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, what happened after more companies made their data available to thepublic?",
+   "q": "According to the passage, what happened after more companies made their data available to the public?",
    "o": [
     "These companies gained benefits.",
     "Lawyers won more lawsuits for them.",
@@ -519,7 +519,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda003'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "In response to the fast developing drone technology mentioned in this passage, what action should anational security officer take?",
+   "q": "In response to the fast developing drone technology mentioned in this passage, what action should a national security officer take?",
    "o": [
     "Increase the number of drone manufacturers and buyers.",
     "Upgrade the national security and defense system.",

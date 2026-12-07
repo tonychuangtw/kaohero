@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['nut-114-1-nut3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "林先生35歲，身高175公分體重60公斤，因車禍嚴重創傷住進ICU併發急性腎損傷（acute kidneyinjury），使用CVVHD治療期間，他的每日蛋白質需要量為何？",
+   "q": "林先生35歲，身高175公分體重60公斤，因車禍嚴重創傷住進ICU併發急性腎損傷（acute kidney injury），使用CVVHD治療期間，他的每日蛋白質需要量為何？",
    "o": [
     "1.5～2.5 g/kg",
     "1.0～1.2 g/kg",
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['nut-114-1-nut3'] = {
    "o": [
     "接受輸液復甦（fluid resuscitation）治療時，靜脈輸入葡萄糖液及大量制酸劑容易引發低磷血症（hypophosphatemia）",
     "鎂會在受傷傷口處流失，其補充方式為最好使用靜脈給予，以避免腸道的不適",
-    "鋅是參與能量代謝及蛋白質合成的輔因子，因此燒燙傷病人常會給予220 mg的硫酸鋅（zincsulfate）補充",
+    "鋅是參與能量代謝及蛋白質合成的輔因子，因此燒燙傷病人常會給予220 mg的硫酸鋅（zinc sulfate）補充",
     "燒燙傷發生初期所產生的貧血與鐵缺乏相關，可補充鐵劑以防止缺乏"
    ],
    "a": 3,
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['nut-114-1-nut3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "依據2016年Society of Critical Care Medicine（SCCM）及American Society for Parenteraland Enteral Nutrition（ASPEN）對肥胖重症病人其熱量及蛋白質給予建議，下列何者正確？",
+   "q": "依據2016年Society of Critical Care Medicine（SCCM）及American Society for Parenteral and Enteral Nutrition（ASPEN）對肥胖重症病人其熱量及蛋白質給予建議，下列何者正確？",
    "o": [
     "在給予不分肥胖等級的重症病人腸道營養支持時，熱量給予目標以不超過間接能量分析儀（indirect calorimetry）所測得熱量之50％為主",
     "在沒有間接能量分析儀（indirect calorimetry）可使用時，BMI介於30～50的重症病人，其熱量需求可以用11～14 kcal/kg的理想體重計算",

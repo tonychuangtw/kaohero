@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b003'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "衡諸各國經驗，民主轉型並不必然成功。下列國家，何者自冷戰結束後遭遇民主鞏固（democraticconsolidation）失敗，反轉為威權政權？",
+   "q": "衡諸各國經驗，民主轉型並不必然成功。下列國家，何者自冷戰結束後遭遇民主鞏固（democratic consolidation）失敗，反轉為威權政權？",
    "o": [
     "俄羅斯聯邦（Russian Federation）",
     "愛沙尼亞（Estonia）",

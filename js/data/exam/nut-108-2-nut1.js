@@ -499,8 +499,8 @@ window.APP_EXAM_PAPERS['nut-108-2-nut1'] = {
    "o": [
     "兒茶酚胺（catecholamines）在人體僅有一種接受器（receptor）",
     "兒茶酚胺（catecholamines）訊息傳遞（signal transduction）路徑可透過蛋白C（protein C）活化腺苷酸環化酶（adenylate cyclase）",
-    "兒茶酚胺（catecholamines）訊息傳遞（signal transduction）路徑可透過環狀腺苷單磷酸（cyclicAMP, cAMP）為次級訊息傳遞者（second messenger）",
-    "兒茶酚胺（catecholamines）訊息傳遞（signal transduction）路徑可透過活化磷酯酶C （phospholipaseC）終止訊息傳遞"
+    "兒茶酚胺（catecholamines）訊息傳遞（signal transduction）路徑可透過環狀腺苷單磷酸（cyclic AMP, cAMP）為次級訊息傳遞者（second messenger）",
+    "兒茶酚胺（catecholamines）訊息傳遞（signal transduction）路徑可透過活化磷酯酶C （phospholipase C）終止訊息傳遞"
    ],
    "a": 2,
    "exp": "✅ (C) 兒茶酚胺結合 β 腎上腺素受器後，透過 Gs 活化 adenylate cyclase，使 cAMP 上升作為第二傳訊者。\n❌ (A) 兒茶酚胺有多種受器，包括 α1、α2、β1、β2、β3 等，不只一種。\n❌ (B) 活化腺苷酸環化酶的是 Gs 蛋白，不是蛋白 C（protein C，為凝血相關蛋白）。\n❌ (D) 磷酯酶 C 路徑為 α1 受器訊息傳遞，非用於終止訊息。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》細胞訊息傳遞章節；Lehninger 生化學。"

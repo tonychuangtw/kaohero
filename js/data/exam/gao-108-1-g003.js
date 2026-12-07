@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['gao-108-1-g003'] = {
     "屬於「官僚的異議（bureaucratic opposition）」的一種形式",
     "弊端揭發被視為合適，且為行政人員極高道德的表現",
     "有賴於行政人員個人批判反省意識（critical reflexive consciousness）的培養",
-    "在美國，民眾或公務人員對不當行政作為皆可以匿名的方式向國會預算局（CongressionalBudgeting Office）投訴"
+    "在美國，民眾或公務人員對不當行政作為皆可以匿名的方式向國會預算局（Congressional Budgeting Office）投訴"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：美國受理不當行政作為檢舉的機關為特別檢察官辦公室與政府責任署等，並非國會預算局。\n❌ (A) 正確：弊端揭發屬官僚異議的形式之一。\n❌ (B) 正確：其被視為行政人員高度道德勇氣的表現。\n❌ (C) 正確：有賴行政人員批判反省意識的培養。\n📚 出處：行政學－弊端揭發（whistle-blowing）。"

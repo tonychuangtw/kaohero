@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pt-111-2-pt5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "患者在機車摔車意外中，右肩胛骨被拉向前突（protraction），右肩被拉扯往水平內收的位置（horizontaladduction），受傷後阻力測試顯示外展和外轉明顯無力，最可能是下列那條神經受傷？",
+   "q": "患者在機車摔車意外中，右肩胛骨被拉向前突（protraction），右肩被拉扯往水平內收的位置（horizontal adduction），受傷後阻力測試顯示外展和外轉明顯無力，最可能是下列那條神經受傷？",
    "o": [
     "肩胛上神經（suprascapular nerve）",
     "長胸神經（long thoracic nerve）",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pt-111-2-pt5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "肩峰下夾擠症候群（subacrominal impingement syndrome）和後內側夾擠症候群（posterioral internalimpingement syndrome）皆是肩部損傷。下列何者最可能是兩者的相同處？",
+   "q": "肩峰下夾擠症候群（subacrominal impingement syndrome）和後內側夾擠症候群（posterioral internal impingement syndrome）皆是肩部損傷。下列何者最可能是兩者的相同處？",
    "o": [
     "最常發生在游泳選手",
     "旋轉肌肌腱的內側夾在肱骨頭和盂唇之間",
@@ -922,7 +922,7 @@ window.APP_EXAM_PAPERS['pt-111-2-pt5'] = {
     "對於脛後肌功能不良病患，以功能性矯正鞋墊將足踝關節維持在承重時內翻姿勢（inverted position），代償脛後肌功能",
     "對於結構性扁平足患者，墊高內側足弓以代償足弓功能",
     "對於阿基里斯腱炎患者，初期以足跟墊幫助減低阿基里斯腱承受的外力，以減輕症狀",
-    "對於類風濕性關節炎足部嚴重變形患者，給予功能性矯正鞋墊將足踝部保持在承重時正中姿勢（neutralposition），強化足踝部功能"
+    "對於類風濕性關節炎足部嚴重變形患者，給予功能性矯正鞋墊將足踝部保持在承重時正中姿勢（neutral position），強化足踝部功能"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：阿基里斯腱炎初期以足跟墊（heel pad）略微墊高，可減少跟腱牽張張力與負荷，達到症狀緩解，為恰當的鞋墊治療用法。\n❌ (A) 脛後肌功能不良應以鞋墊將足部維持於內翻後足的矯正方向，而非讓足踝內翻，敘述方向相反且錯誤。\n❌ (B) 結構性扁平足屬固定變形，鞋墊僅能支撐、無法真正代償足弓功能。\n❌ (D) 類風濕關節炎嚴重變形者應以鞋具減少壓力與保護關節，功能性矯正鞋墊無法強化已變形之足踝功能。\n📚 出處：骨科物理治療學「足踝輔具與鞋墊處方」原則。"

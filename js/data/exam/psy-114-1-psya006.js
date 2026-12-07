@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya006'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "依據DSM-5，焦慮症中最不可能與物質相關及成癮障礙症（substance-related and addictivedisorders）共病的是下列何者？",
+   "q": "依據DSM-5，焦慮症中最不可能與物質相關及成癮障礙症（substance-related and addictive disorders）共病的是下列何者？",
    "o": [
     "社交焦慮症（social anxiety disorder）",
     "特定對象畏懼症（specific phobia）",
@@ -147,9 +147,9 @@ window.APP_EXAM_PAPERS['psy-114-1-psya006'] = {
    "q": "依據Menzies等人（2008）的研究，下列何者所包含的三個腦部區域，與強迫症及相關障礙症的關聯性最強？",
    "o": [
     "海馬迴（hippocampus）、尾核（caudate nucleus）、杏仁核（amygdala）",
-    "眼窩額葉皮質（orbitofrontal cortex）、杏仁核（amygdala）、前扣帶迴皮質（anteriorcingulate cortex）",
+    "眼窩額葉皮質（orbitofrontal cortex）、杏仁核（amygdala）、前扣帶迴皮質（anterior cingulate cortex）",
     "眼窩額葉皮質（orbitofrontal cortex）、尾核（caudate nucleus）、海馬迴（hippocampus）",
-    "眼窩額葉皮質（orbitofrontal cortex）、尾核（caudate nucleus）、前扣帶迴皮質（anteriorcingulate cortex）"
+    "眼窩額葉皮質（orbitofrontal cortex）、尾核（caudate nucleus）、前扣帶迴皮質（anterior cingulate cortex）"
    ],
    "a": 3,
    "exp": "✅ (D) 題目所指的強迫症模型包括眼窩額葉皮質、尾核與前扣帶迴皮質，涉及行為結果評估、動作選擇及錯誤監控。\n❌ (A) 僅列到尾核，遺漏眼窩額葉與前扣帶迴兩個皮質區域。\n❌ (B) 列到兩個皮質區域，但漏了屬於紋狀體的尾核。\n❌ (C) 海馬迴參與記憶處理，此組合漏了與錯誤監控有關的前扣帶迴皮質。\n📚 出處：[Menzies 等人（2008），強迫症的眼窩額葉－紋狀體模型](https://doi.org/10.1016/j.neubiorev.2007.09.005)"
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya006'] = {
    "type": "single",
    "q": "Davidson等人（2009）提出憂鬱與大腦前額葉活化程度不對稱性（asymmetry）有關，其所謂的前額葉活化程度不對稱性是指下列何者？",
    "o": [
-    "前額葉腹內側（ventromedial prefrontal cortex）活化程度高於前額葉背外側（dorsolateralprefrontal cortex）",
+    "前額葉腹內側（ventromedial prefrontal cortex）活化程度高於前額葉背外側（dorsolateral prefrontal cortex）",
     "前額葉腹內側活化程度低於前額葉背外側",
     "左側半腦前額葉活化程度高於右側半腦前額葉",
     "左側半腦前額葉活化程度低於右側半腦前額葉"
@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "根據Brown與Barlow（2009）的描述，鬱症（major depressive disorder）在正向情感（positiveaffect）與負向情感（negative affect）上較符合下列何項敘述？",
+   "q": "根據Brown與Barlow（2009）的描述，鬱症（major depressive disorder）在正向情感（positive affect）與負向情感（negative affect）上較符合下列何項敘述？",
    "o": [
     "高正向情感 & 高負向情感",
     "高正向情感 & 低負向情感",
@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "依據DSM-5，以下三類憂鬱症12個月的盛行率由高到低依序為下列何者？①鬱症（majordepressive disorder） ②持續性憂鬱症（persistent depressive disorder） ＿＿＿ ③經期前情緒低落症（premenstrual dysphoric disorder）",
+   "q": "依據DSM-5，以下三類憂鬱症12個月的盛行率由高到低依序為下列何者？①鬱症（major depressive disorder） ②持續性憂鬱症（persistent depressive disorder） ＿＿＿ ③經期前情緒低落症（premenstrual dysphoric disorder）",
    "o": [
     "①②③",
     "①③②",

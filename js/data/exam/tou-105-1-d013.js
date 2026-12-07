@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "turista straniero a Venezia potrà scegliere la gondola per abbandonarsi ad un giro romantico eindimenticabile tra i numerosissimi canali della città.",
+   "q": "turista straniero a Venezia potrà scegliere la gondola per abbandonarsi ad un giro romantico e indimenticabile tra i numerosissimi canali della città.",
    "o": [
     "La",
     "Una",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Quel libro ＿＿＿ aveva regalato mio nonno a mia nonna. Se vuoi leggerlo, puoi prenderlo, ma devi staremolto attenta a non rovinarlo.",
+   "q": "Quel libro ＿＿＿ aveva regalato mio nonno a mia nonna. Se vuoi leggerlo, puoi prenderlo, ma devi stare molto attenta a non rovinarlo.",
    "o": [
     "la",
     "l’",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Certamente oggi, grazie al progresso tecnologico, ＿＿＿ meglio, ma è anche vero che i ritmi di vita sisono fatti sempre più frenetici ed è necessario valutare bene le conseguenze di una vita sempre piùstressante.",
+   "q": "Certamente oggi, grazie al progresso tecnologico, ＿＿＿ meglio, ma è anche vero che i ritmi di vita si sono fatti sempre più frenetici ed è necessario valutare bene le conseguenze di una vita sempre più stressante.",
    "o": [
     "si vive",
     "ci si vive",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Secondo il Taipei Times all’inizio del mese il Ministro degli Esteri ＿＿＿ un viaggio all’estero, doveavrebbe incontrato il collega americano.",
+   "q": "Secondo il Taipei Times all’inizio del mese il Ministro degli Esteri ＿＿＿ un viaggio all’estero, dove avrebbe incontrato il collega americano.",
    "o": [
     "sarebbe fatto",
     "sarebbe fatta",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Il Caesar Park Hotel si trova all'estremità orientale del centro abitato di Kenting, a non più di 5 minuti apiedi dai negozi e dall'area del mercato notturno.Con questa frase…",
+   "q": "Il Caesar Park Hotel si trova all'estremità orientale del centro abitato di Kenting, a non più di 5 minuti a piedi dai negozi e dall'area del mercato notturno. Con questa frase…",
    "o": [
     "si vuole spiegare dov’è situato il Caesar Park Hotel.",
     "si vuole spiegare il menù del Caesar Park Hotel.",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Kenting ha due periodi di alta stagione.Questa frase significa:",
+   "q": "Kenting ha due periodi di alta stagione. Questa frase significa:",
    "o": [
     "Kenting ha due periodi in cui fa molto freddo.",
     "Kenting ha due periodi che fa molto caldo.",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Durante un viaggio è buona norma fare una ＿＿＿ in un piccolo centro per assaggiare l’autentica cucinalocale.",
+   "q": "Durante un viaggio è buona norma fare una ＿＿＿ in un piccolo centro per assaggiare l’autentica cucina locale.",
    "o": [
     "sospensione",
     "tappa",
@@ -845,12 +845,12 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "I biglietti per lo spettacolo della Festa di primavera saranno in vendita presso questi sportelli da domani alleore 18:30. Non si effettuano riduzioni, né si accettano prenotazioni.",
+   "q": "I biglietti per lo spettacolo della Festa di primavera saranno in vendita presso questi sportelli da domani alle ore 18:30. Non si effettuano riduzioni, né si accettano prenotazioni.",
    "o": [
     "Leggi un avviso relativo alla vendita dei biglietti per lo spettacolo della Festa di primavera.",
     "Un amico ti dice che da domani puoi comprare il biglietto per lo spettacolo della Festa di primavera.",
-    "L’impiegato dell’ufficio d’informazioni turistiche ti dice che non ci sono riduzioni per lo spettacolo dellaFesta di primavera.",
-    "Dei colleghi di lavoro ti dicono che non c’è bisogno di prenotare i biglietti per lo spettacolo della Festa diprimavera."
+    "L’impiegato dell’ufficio d’informazioni turistiche ti dice che non ci sono riduzioni per lo spettacolo della Festa di primavera.",
+    "Dei colleghi di lavoro ti dicono che non c’è bisogno di prenotare i biglietti per lo spettacolo della Festa di primavera."
    ],
    "a": 0,
    "exp": "✅ (A) 文字為官方公告，內容是春節演出門票自明日起於售票口販售、不折扣、不接受預訂，屬閱讀一則售票公告。\n❌ (B) 並非朋友轉述，而是書面公告。\n❌ (C) 並非旅遊服務中心職員口頭告知。\n❌ (D) 並非同事告知不用預訂。\n📚 出處：義大利語閱讀理解：公共公告文體與售票資訊"
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Il treno freccia rossa proveniente da Milano centrale e diretto a Napoli centrale delle 12 e 25 viaggia con 10minuti di ritardo.",
+   "q": "Il treno freccia rossa proveniente da Milano centrale e diretto a Napoli centrale delle 12 e 25 viaggia con 10 minuti di ritardo.",
    "o": [
     "Alla stazione ferroviaria è annunciato il ritardo di un treno.",
     "Sul treno il controllore ti avverte che siete in ritardo.",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "L’Intercity delle ore 9 e 35, proveniente da Bologna Centrale e diretto a Firenze S. Maria Novella è statosoppresso.",
+   "q": "L’Intercity delle ore 9 e 35, proveniente da Bologna Centrale e diretto a Firenze S. Maria Novella è stato soppresso.",
    "o": [
     "Alla stazione un addetto informa che il treno non arriverà.",
     "Sul treno il controllore avvisa i passeggeri del ritardo.",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Senti, per il nostro pranzo di domani, purtroppo a quell’ora ho una riunione improvvisa di lavoro. Possiamofare dopodomani?",
+   "q": "Senti, per il nostro pranzo di domani, purtroppo a quell’ora ho una riunione improvvisa di lavoro. Possiamo fare dopodomani?",
    "o": [
     "Sei al ristorante e parli col cameriere per annullare la prenotazione per domani a pranzo.",
     "Sei in ufficio e chiedi al tuo capo di spostare la riunione di lavoro a dopodomani.",

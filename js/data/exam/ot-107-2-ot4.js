@@ -51,7 +51,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot4'] = {
    "o": [
     "符合準則A的正性症狀期要至少維持六週以上",
     "已經不包含亞型的診斷（如妄想型、混亂型、緊張型、未分化型、殘餘型等）",
-    "至少要有一項準則A的症狀是妄想（delusion）、僵直症狀（catatonic behaviors）或負性症狀（negativesymptoms）其中一項，才能符合準則A",
+    "至少要有一項準則A的症狀是妄想（delusion）、僵直症狀（catatonic behaviors）或負性症狀（negative symptoms）其中一項，才能符合準則A",
     "若有奇怪妄想（bizarre delusion）的症狀出現，則不需要兩項以上的準則A症狀即可符合準則A"
    ],
    "a": 1,
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "關於精神疾病心理社會之會所模式（psychosocial clubhouse）的國際準則（International Center forClubhouse Development, 2008），下列敘述何者錯誤？",
+   "q": "關於精神疾病心理社會之會所模式（psychosocial clubhouse）的國際準則（International Center for Clubhouse Development, 2008），下列敘述何者錯誤？",
    "o": [
     "會員通常是由醫師轉介評估",
     "會員有權利參與所有會所的會議",

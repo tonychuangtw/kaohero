@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "以認知行為參考架構（Cognitive Behavioral Frame of Reference）或艾倫認知障礙參考架構（Allen's CognitiveDisability Frame of Reference）為理論基礎的團體，下列關於其團體目標設定的敘述，何者錯誤？",
+   "q": "以認知行為參考架構（Cognitive Behavioral Frame of Reference）或艾倫認知障礙參考架構（Allen's Cognitive Disability Frame of Reference）為理論基礎的團體，下列關於其團體目標設定的敘述，何者錯誤？",
    "o": [
     "可測量與觀察的目標，比較容易記錄和說明介入的需求性",
     "對於認知障礙的個案，艾倫認知功能六階層可以作為擬定治療目標的參考依據",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot4'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "職能治療師運用的工作評估（work assessments）包括以下何者？①會談（interviews） ②職能側面圖（theoccupational profile） ③自我報告評估（self-report assessments） ④職能表現分析（analysis of occupationalperformance）",
+   "q": "職能治療師運用的工作評估（work assessments）包括以下何者？①會談（interviews） ②職能側面圖（the occupational profile） ③自我報告評估（self-report assessments） ④職能表現分析（analysis of occupational performance）",
    "o": [
     "僅①④",
     "僅①②③",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Bellack（2006）將精障者的復元區分為科學復原（scientific recovery）、消費者導向復元（consumer-orientedrecovery）兩種模式。下列那些描述屬於消費者導向復元的特點？①發展標準化定義 ②由專家學者所發展③著重個人經驗 ④一段非線性的過程",
+   "q": "Bellack（2006）將精障者的復元區分為科學復原（scientific recovery）、消費者導向復元（consumer-oriented recovery）兩種模式。下列那些描述屬於消費者導向復元的特點？①發展標準化定義 ②由專家學者所發展③著重個人經驗 ④一段非線性的過程",
    "o": [
     "①②",
     "②③",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "一位診斷有思覺失調症之大學生在經歷一次急性住院後，症狀獲得良好控制，但卻因受到歧視與排擠而無法回校完成學業。依據國際健康功能與身心障礙分類（International Classification of Functioning, Disability, andHealth, ICF），此個案是在那個面向遇到問題？",
+   "q": "一位診斷有思覺失調症之大學生在經歷一次急性住院後，症狀獲得良好控制，但卻因受到歧視與排擠而無法回校完成學業。依據國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF），此個案是在那個面向遇到問題？",
    "o": [
     "個人因素（personal factors）",
     "環境因素（environmental factors）",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['loc-113-1-a021'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "In many modern cars, most of the mechanical parts are ＿＿＿ and can only be dismantled by a qualifiedmechanic.",
+   "q": "In many modern cars, most of the mechanical parts are ＿＿＿ and can only be dismantled by a qualified mechanic.",
    "o": [
     "sealed",
     "numbed",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['loc-113-1-a021'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "The ＿＿＿ that the teacher asked his students to role-play for their conversation practice is to act as aboss and an employee.",
+   "q": "The ＿＿＿ that the teacher asked his students to role-play for their conversation practice is to act as a boss and an employee.",
    "o": [
     "savage",
     "sanctuary",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['loc-113-1-a021'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "The company decided to ＿＿＿ its most experienced staff during the restructuring process to ensurecontinuity and expertise.",
+   "q": "The company decided to ＿＿＿ its most experienced staff during the restructuring process to ensure continuity and expertise.",
    "o": [
     "retire",
     "retain",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['loc-113-1-a021'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "After the heavy rain, the once-clear hiking trail became a ＿＿＿ mess, making it difficult to walk withoutslipping.",
+   "q": "After the heavy rain, the once-clear hiking trail became a ＿＿＿ mess, making it difficult to walk without slipping.",
    "o": [
     "muddy",
     "crystal",
@@ -294,7 +294,7 @@ window.APP_EXAM_PAPERS['loc-113-1-a021'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following is NOT mentioned about the environmental artists’concerns?",
+   "q": "According to the passage, which of the following is NOT mentioned about the environmental artists’ concerns?",
    "o": [
     "Pursuing many areas of environmental art in the art world.",
     "Pursuing individual reputation in the area of environmental arts.",

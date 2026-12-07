@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['loc-109-1-c002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "In many countries, an unwritten dress code makes it ＿＿＿ for a man to wear a dark suit and tie to work in companyoffices.",
+   "q": "In many countries, an unwritten dress code makes it ＿＿＿ for a man to wear a dark suit and tie to work in company offices.",
    "o": [
     "momentary",
     "mandatory",

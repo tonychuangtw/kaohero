@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt6'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "一位55歲男性，急診胸部X光發現左下肺浸潤，發燒（39.5℃）並伴隨畏寒發抖致牙齒格格響（chattering chills）、胸痛（pleuritic pain）、咳嗽有鐵鏽色痰液（rust-coloredsputum），此時最有可能之診斷為何？",
+   "q": "一位55歲男性，急診胸部X光發現左下肺浸潤，發燒（39.5℃）並伴隨畏寒發抖致牙齒格格響（chattering chills）、胸痛（pleuritic pain）、咳嗽有鐵鏽色痰液（rust-colored sputum），此時最有可能之診斷為何？",
    "o": [
     "Mycoplasma pneumonia",
     "Pneumococcal pneumonia",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "病人若感染肺炎後，同時發生脾臟肥大，應考慮的診斷可能為？ ①鸚鵡熱（Psittacosis）②腺病毒（Adenovirus） ③Q熱（Q fever） ④呼吸融合病毒（Respiratory syncytialvirus）",
+   "q": "病人若感染肺炎後，同時發生脾臟肥大，應考慮的診斷可能為？ ①鸚鵡熱（Psittacosis）②腺病毒（Adenovirus） ③Q熱（Q fever） ④呼吸融合病毒（Respiratory syncytial virus）",
    "o": [
     "① + ②",
     "③ + ④",
@@ -1006,7 +1006,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "一肝硬化伴隨肝肺症候群無腹水之病人，因肺部灌流/擴散障礙（perfusion/diffusionimpairment）而造成低血氧，下列何者錯誤？",
+   "q": "一肝硬化伴隨肝肺症候群無腹水之病人，因肺部灌流/擴散障礙（perfusion/diffusion impairment）而造成低血氧，下列何者錯誤？",
    "o": [
     "鼓勵使用氧氣，以減少低血氧的症狀",
     "鼓勵採半坐臥式姿勢，因此時功能性肺餘量較仰躺時大",

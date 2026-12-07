@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Dubai has established various free trade zones, where international companies are encouraged to locatewith the _____ of zero percent taxes.",
+   "q": "Dubai has established various free trade zones, where international companies are encouraged to locate with the _____ of zero percent taxes.",
    "o": [
     "decline",
     "obstacle",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "The Transportation Security Administration program has existed since 2010 as an effort to _____ thethreat posed by possible terrorists after identifying people based on their travel history or other criteria.",
+   "q": "The Transportation Security Administration program has existed since 2010 as an effort to _____ the threat posed by possible terrorists after identifying people based on their travel history or other criteria.",
    "o": [
     "mitigate",
     "compensate",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Ireland voted to repeal its near-ban on _____, which previously had subjected many women to cruel andinhuman treatments.",
+   "q": "Ireland voted to repeal its near-ban on _____, which previously had subjected many women to cruel and inhuman treatments.",
    "o": [
     "amusements",
     "abortions",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "The government of Sierra Leone had ordered its people to shelter at home because the Ebola _____ wasout of control. It was time to take desperate measures to stop the spreading of this disease.",
+   "q": "The government of Sierra Leone had ordered its people to shelter at home because the Ebola _____ was out of control. It was time to take desperate measures to stop the spreading of this disease.",
    "o": [
     "epic",
     "evolution",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "The misogynistic politician’s victory in the election _____ a massive wave of protests among activists,especially women.",
+   "q": "The misogynistic politician’s victory in the election _____ a massive wave of protests among activists, especially women.",
    "o": [
     "spared",
     "spoiled",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "The policemen in Australia have identified an _____ serial killer behind three previously unlinkedmurders, but they can’t arrest the suspect due to lack of evidence.",
+   "q": "The policemen in Australia have identified an _____ serial killer behind three previously unlinked murders, but they can’t arrest the suspect due to lack of evidence.",
    "o": [
     "allied",
     "alleged",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A group of Mexican men, all members of an international sex trafficking organization, were _____ to theUnited States and tried for crimes committed in the state of New York.",
+   "q": "A group of Mexican men, all members of an international sex trafficking organization, were _____ to the United States and tried for crimes committed in the state of New York.",
    "o": [
     "escaped",
     "escorted",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "While there has been a considerable population of migrant workers in Taiwan for quite a few years now,it is debatable whether it has become easier for them to _____ into society.",
+   "q": "While there has been a considerable population of migrant workers in Taiwan for quite a few years now, it is debatable whether it has become easier for them to _____ into society.",
    "o": [
     "formulate",
     "accommodate",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "The cruel treatment inflicted upon these prisoners of war irrefutably _____ the UN human rightsconvention, yet little action has been taken against the tyrannical government responsible for the atrocity.",
+   "q": "The cruel treatment inflicted upon these prisoners of war irrefutably _____ the UN human rights convention, yet little action has been taken against the tyrannical government responsible for the atrocity.",
    "o": [
     "contravenes",
     "prohibits",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Given the dismally high numbers of frauds getting past immigration checkpoints this past year, thepassport and identity _____ process could be improved.",
+   "q": "Given the dismally high numbers of frauds getting past immigration checkpoints this past year, the passport and identity _____ process could be improved.",
    "o": [
     "visualization",
     "verification",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Creative methods of drug _____ were devised, with women swallowing plastic baggies of cocaine andtravelling into the country.",
+   "q": "Creative methods of drug _____ were devised, with women swallowing plastic baggies of cocaine and travelling into the country.",
    "o": [
     "smuggling",
     "embezzling",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "When people feel so _____ about staying in their home country, they might presumably seek help to moveto a better place.",
+   "q": "When people feel so _____ about staying in their home country, they might presumably seek help to move to a better place.",
    "o": [
     "numb",
     "cautious",
@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following firms has had ten times more sales from their payingusers than users who pay no fee?",
+   "q": "According to the passage, which of the following firms has had ten times more sales from their paying users than users who pay no fee?",
    "o": [
     "Amazon Prime",
     "Zuora",

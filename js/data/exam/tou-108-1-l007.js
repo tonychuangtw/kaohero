@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Wenn Sie nachts Medikamente kaufen wollen, fragen Sie Ihr Hotelpersonal: „Welche Apothekehat ＿＿＿ ?“",
+   "q": "Wenn Sie nachts Medikamente kaufen wollen, fragen Sie Ihr Hotelpersonal: „Welche Apotheke hat ＿＿＿ ?“",
    "o": [
     "Nachtwache",
     "Nachtzeit",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "„Jede Person, die mit Barmitteln im Gesamtwert von 10.000 Euro oder mehr aus einemNicht-EU-Staat nach Deutschland einreist, muss es bei der Ein- oder Ausreise unaufgefordert beider Zollstelle schriftlich anmelden.“ Das Wort „unaufgefordert“ bedeutet ＿＿＿ .",
+   "q": "„Jede Person, die mit Barmitteln im Gesamtwert von 10.000 Euro oder mehr aus einem Nicht-EU-Staat nach Deutschland einreist, muss es bei der Ein- oder Ausreise unaufgefordert bei der Zollstelle schriftlich anmelden.“ Das Wort „unaufgefordert“ bedeutet ＿＿＿ .",
    "o": [
     "unfreiwillig",
     "unauffällig",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ Schiff steigen wir ein?B: Kommen Sie! Ich zeige es Ihnen.",
+   "q": "A: ＿＿＿ Schiff steigen wir ein? B: Kommen Sie! Ich zeige es Ihnen.",
    "o": [
     "In welches",
     "In welchem",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Sie können mit der U-Bahn oder mit der Straßenbahn zum Hotel „Atlantic“ fahren. Mit derU-Bahn ist es ＿＿＿ mit der Straßenbahn.",
+   "q": "Sie können mit der U-Bahn oder mit der Straßenbahn zum Hotel „Atlantic“ fahren. Mit der U-Bahn ist es ＿＿＿ mit der Straßenbahn.",
    "o": [
     "am billigsten",
     "teuer als",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "A: Fast jeder von unserer Reisegruppe erinnert sich noch ＿＿＿ den schönen Ausflug auf derFraueninsel.B: Wie bitte? ＿＿＿ erinnert ihr euch?",
+   "q": "A: Fast jeder von unserer Reisegruppe erinnert sich noch ＿＿＿ den schönen Ausflug auf der Fraueninsel.B: Wie bitte? ＿＿＿ erinnert ihr euch?",
    "o": [
     "an, Woran",
     "für, Wofür",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Die „Bürger für Hallstatt“ verlangt Beschränkungen bei den Bussen. Aber der Bürgermeister siehtProbleme bei der Umsetzung, weil ＿＿＿ .",
+   "q": "Die „Bürger für Hallstatt“ verlangt Beschränkungen bei den Bussen. Aber der Bürgermeister sieht Probleme bei der Umsetzung, weil ＿＿＿ .",
    "o": [
     "Hallstatt noch die Touristen braucht",
     "man die Durchfahrtstraße nicht einfach sperren lassen kann",
@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "o": [
     "die Politik festgelegt hat, wie viel eine Maß Bier kosten muss.",
     "mehrere Millionen Euro für Sicherheitsvorkehrungen ausgegeben wurden.",
-    "es den Besuchern egal ist, wie teuer das Bier ist. Sie möchten sich nur vom Stress des Alltagserholen.",
+    "es den Besuchern egal ist, wie teuer das Bier ist. Sie möchten sich nur vom Stress des Alltags erholen.",
     "die Wirte oft streiken."
    ],
    "a": 1,

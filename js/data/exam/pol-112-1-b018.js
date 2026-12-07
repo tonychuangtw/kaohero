@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b018'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Dover Port Health Authority is responsible for the control of ＿＿＿ diseases affecting passengersand crew on vessels that arrive in Dover.",
+   "q": "Dover Port Health Authority is responsible for the control of ＿＿＿ diseases affecting passengers and crew on vessels that arrive in Dover.",
    "o": [
     "cautious",
     "incentive",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "When the watch standers received a call informing the vessel’s position, they directed the launch ofa helicopter and ＿＿＿ a vessel to search.",
+   "q": "When the watch standers received a call informing the vessel’s position, they directed the launch of a helicopter and ＿＿＿ a vessel to search.",
    "o": [
     "dispersed",
     "dispatched",
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b018'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Marine pollution ＿＿＿ from many sources: the general public, industry, watercraft, andagriculture.",
+   "q": "Marine pollution ＿＿＿ from many sources: the general public, industry, watercraft, and agriculture.",
    "o": [
     "abolishes",
     "terminates",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b018'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "New depth restrictions would be ＿＿＿ on ships in the Panama Canal after water levels fell atnearby lakes.",
+   "q": "New depth restrictions would be ＿＿＿ on ships in the Panama Canal after water levels fell at nearby lakes.",
    "o": [
     "imposed",
     "impaired",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b018'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "If the captains of vessels behave more ＿＿＿ , there would be far less internal conflict inmanagement.",
+   "q": "If the captains of vessels behave more ＿＿＿ , there would be far less internal conflict in management.",
    "o": [
     "temperately",
     "inexplicably",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b018'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Overfishing is considerably reducing the population of fish in our oceans, and it is linked to thedestruction of underwater foliage and coral reefs. Some even ____ that it could be a major cause ofglobal warming.",
+   "q": "Overfishing is considerably reducing the population of fish in our oceans, and it is linked to the destruction of underwater foliage and coral reefs. Some even ____ that it could be a major cause of global warming.",
    "o": [
     "disparage",
     "conjecture",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b018'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "The torrential rain has not only caused numerous houses near the coast to be ____ but also broughtabout mudslides besides the large-scale flooding.",
+   "q": "The torrential rain has not only caused numerous houses near the coast to be ____ but also brought about mudslides besides the large-scale flooding.",
    "o": [
     "liberated",
     "inundated",

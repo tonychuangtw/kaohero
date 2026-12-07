@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "q": "有關 acute promyelocytic leukemia（APL）之敘述，下列何者錯誤？",
    "o": [
     "大多數病人血癌細胞 MPO（myeloperoxidase）染色為陰性",
-    "大多數病人在初診斷時會有凝血功能的異常（coagulopathy），如 disseminated intravascularcoagulation（DIC）",
+    "大多數病人在初診斷時會有凝血功能的異常（coagulopathy），如 disseminated intravascular coagulation（DIC）",
     "大多數病人血癌細胞的細胞質中，有明顯的 azurophilic granules",
     "三氧化二砷（arsenic trioxide）是很有效的治療藥物"
    ],
@@ -727,7 +727,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Lupus anticoagulant 相關疾病及後天性 A 型血友病（acquired hemophilia A），兩者之病因均與抗體有相關。下列比較何者錯誤？造成 acquired hemophilia A 之抗Lupus anticoagulant 相關抗體體相關臨床症狀 栓塞症狀、流產 出血症狀抗體之特性 自體抗體 異體抗體抗體所對應之抗原 磷脂質 凝血因子APTT 檢測（及加入 APTT 延長，加入 platelet lysate APTT 延長，加入 platelet lysateplatelet lysate） 可以矯正 無法矯正A.B.C.D.",
+   "q": "Lupus anticoagulant 相關疾病及後天性 A 型血友病（acquired hemophilia A），兩者之病因均與抗體有相關。下列比較何者錯誤？造成 acquired hemophilia A 之抗Lupus anticoagulant 相關抗體體相關臨床症狀 栓塞症狀、流產 出血症狀抗體之特性 自體抗體 異體抗體抗體所對應之抗原 磷脂質 凝血因子APTT 檢測（及加入 APTT 延長，加入 platelet lysate APTT 延長，加入 platelet lysate platelet lysate） 可以矯正 無法矯正A.B.C.D.",
    "o": [
     "",
     "",
@@ -813,7 +813,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 APTT 試驗所需的試劑？ 活化劑，例如 celite phospholipid tissue factorthrombin 鈣離子A.B.C.D.",
+   "q": "下列何者為 APTT 試驗所需的試劑？ 活化劑，例如 celite phospholipid tissue factor thrombin 鈣離子A.B.C.D.",
    "o": [
     "",
     "",

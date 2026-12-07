@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最適合用於檢測新型隱球菌（Cryptococcus neoformans）患者CSF中的polysaccharide capsuleantigen？",
+   "q": "下列何者最適合用於檢測新型隱球菌（Cryptococcus neoformans）患者CSF中的polysaccharide capsule antigen？",
    "o": [
     "Indirect fluorescent antibody test間接螢光抗體試驗",
     "Complement fixation test補體固定試驗",

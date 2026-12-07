@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Khi đến Đài Loan du lịch, bạn có thể yên tâm đi lại mà không sợ bị ＿＿＿ , vì các biển chỉ đườngrất rõ ràng và dễ hiểu, được viết bằng hai ngôn ngữ là tiếng Anh và tiếng Trung.",
+   "q": "Khi đến Đài Loan du lịch, bạn có thể yên tâm đi lại mà không sợ bị ＿＿＿ , vì các biển chỉ đường rất rõ ràng và dễ hiểu, được viết bằng hai ngôn ngữ là tiếng Anh và tiếng Trung.",
    "o": [
     "nghẽn đường",
     "tắc đường",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Hệ thống giao thông ở Đài Loan rất tiện lợi, bạn ＿＿＿ có thể sử dụng MRT để di chuyển đến cácđịa điểm tham quan, trung tâm mua sắm và và các khu vui chơi thoải mái, ＿＿＿ có thể sử dụngtàu cao tốc hay xe bus để di chuyển đến các thành phố khác của Đài Loan.",
+   "q": "Hệ thống giao thông ở Đài Loan rất tiện lợi, bạn ＿＿＿ có thể sử dụng MRT để di chuyển đến các địa điểm tham quan, trung tâm mua sắm và và các khu vui chơi thoải mái, ＿＿＿ có thể sử dụng tàu cao tốc hay xe bus để di chuyển đến các thành phố khác của Đài Loan.",
    "o": [
     "không chỉ...bên cạnh",
     "không những...nhưng mà",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Chùa Long Sơn Đài Bắc là một ngôi chùa độc đáo, linh thiêng và là niềm tự hào của người dân ĐàiLoan. Nơi đây không những thờ đạo Phật, mà còn thờ cả ＿＿＿ .",
+   "q": "Chùa Long Sơn Đài Bắc là một ngôi chùa độc đáo, linh thiêng và là niềm tự hào của người dân Đài Loan. Nơi đây không những thờ đạo Phật, mà còn thờ cả ＿＿＿ .",
    "o": [
     "Đạo Giáo và Công Giáo",
     "Nho Giáo và Tin Lành",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Tờ tạp chí Global Traveler công bố kết quả bình chọn \"Phong cách cuộc sống giải trí \" năm 2020,Đài Loan nhận được nhiều giải thưởng. Trong đó, sân bay ＿＿＿ giành được giải 4 trong hạngmục \"Sân bay chuyển tiếp tốt nhất\", trong khu vực Châu Á chỉ đứng sau sân bay Singapore.",
+   "q": "Tờ tạp chí Global Traveler công bố kết quả bình chọn \"Phong cách cuộc sống giải trí \" năm 2020, Đài Loan nhận được nhiều giải thưởng. Trong đó, sân bay ＿＿＿ giành được giải 4 trong hạng mục \"Sân bay chuyển tiếp tốt nhất\", trong khu vực Châu Á chỉ đứng sau sân bay Singapore.",
    "o": [
     "Quốc tế Đào Viên",
     "Quốc tế Đài Trung",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Khi đến Nghi Lan, bạn có thể ngồi thuyền tận mắt ngắm nhìn những đàn ＿＿＿ bơi lội nhảy múanô đùa trên mặt biển.",
+   "q": "Khi đến Nghi Lan, bạn có thể ngồi thuyền tận mắt ngắm nhìn những đàn ＿＿＿ bơi lội nhảy múa nô đùa trên mặt biển.",
    "o": [
     "cá mập",
     "cá sấu",
@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Tây Môn Đình là một trong những điểm tham quan nổi tiếng của du khách trong và ngoài nước. TâyMôn Đình mang đậm phong cách của ＿＿＿ .",
+   "q": "Tây Môn Đình là một trong những điểm tham quan nổi tiếng của du khách trong và ngoài nước. Tây Môn Đình mang đậm phong cách của ＿＿＿ .",
    "o": [
     "Hàn Quốc",
     "Nhật Bản",
@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Cửu Phần là một trong những điểm du lịch nổi tiếng của Đài Loan. Ngoài ra, Cửu Phần còn nổi tiếngvới các món ăn đường phố và cũng là nơi thu hút các fan ＿＿＿ của bộ phim hoạt hình “SpiritedAway”.",
+   "q": "Cửu Phần là một trong những điểm du lịch nổi tiếng của Đài Loan. Ngoài ra, Cửu Phần còn nổi tiếng với các món ăn đường phố và cũng là nơi thu hút các fan ＿＿＿ của bộ phim hoạt hình “Spirited Away”.",
    "o": [
     "hâm hấp",
     "hâm nóng",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "bị phạt /bạn / được /xả rác/hút thuốc lá /nơi /nếu không /có thể / hành chính/không/ bạn/côngcộng/hay.",
+   "q": "bị phạt /bạn / được /xả rác/hút thuốc lá /nơi /nếu không /có thể / hành chính/không/ bạn/công cộng/hay.",
    "o": [
     "Bạn không được xả rác hay hút thuốc lá nơi cộng công nếu không bạn có thể bị phạt hành chính.",
     "Bạn hay không được xả rác hút thuốc lá nơi công cộng nếu không bạn có thể bị phạt hành chính.",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan là một trong những quốc gia có sự đa dạng về văn hóa, trong đó có văn hóa ẩm thực.Chínhvì thế Đài Loan còn được ví như “ ＿＿＿ của ẩm thực Châu Á”.",
+   "q": "Đài Loan là một trong những quốc gia có sự đa dạng về văn hóa, trong đó có văn hóa ẩm thực.Chính vì thế Đài Loan còn được ví như “ ＿＿＿ của ẩm thực Châu Á”.",
    "o": [
     "cái lò",
     "cái nôi",
@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan có đầy đủ thế mạnh từ cảnh quan thiên nhiên, môi trường sinh thái với bản sắc vănhóa ＿＿＿ nhân văn nhân ái.",
+   "q": "Đài Loan có đầy đủ thế mạnh từ cảnh quan thiên nhiên, môi trường sinh thái với bản sắc văn hóa ＿＿＿ nhân văn nhân ái.",
    "o": [
     "khá giả",
     "giàu tính",
@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Sau khi câu được mực ở Lục Đảo lên, tôi ＿＿＿ ăn mực hấp. ＿＿＿ nó ngon ngọt hơn mựcnướng.",
+   "q": "Sau khi câu được mực ở Lục Đảo lên, tôi ＿＿＿ ăn mực hấp. ＿＿＿ nó ngon ngọt hơn mực nướng.",
    "o": [
     "rất thích...nhưng",
     "thú vị...nên",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Một trong những điểm du lịch thu hút khách du lịch ở Đài Loan rất nổi tiếng là ＿＿＿ . Vì ở đâydu khách không chỉ được ăn những món ăn ngon, mà còn được tận hưởng không khí vô cùng náonhiệt.",
+   "q": "Một trong những điểm du lịch thu hút khách du lịch ở Đài Loan rất nổi tiếng là ＿＿＿ . Vì ở đâydu khách không chỉ được ăn những món ăn ngon, mà còn được tận hưởng không khí vô cùng náo nhiệt.",
    "o": [
     "chợ đêm",
     "chợ chiều",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Xin hỏi anh mua bao nhiêu cái ＿＿＿ kiểu này để tôi chuyển đến tận khách sạn cho anh rồi thanhtoán tiền cũng được.",
+   "q": "Xin hỏi anh mua bao nhiêu cái ＿＿＿ kiểu này để tôi chuyển đến tận khách sạn cho anh rồi thanh toán tiền cũng được.",
    "o": [
     "lòng đèn",
     "lòng dạ",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan nổi tiếng bởi các khu suối nước nóng, không chỉ ở đảo chính mà Lục Đảo cũng có khusuối khoáng nóng trên biển, nên khi tới đây, các bạn đừng quên ghé qua khu suối nước nóng TriềuNhật để ngâm mình vào dòng nước nóng giữa biển xanh sóng vỗ, khu suối nước nóng này mở cửatừ 5 giờ sáng cho đến 1giờ đêm.Đoạn văn trên nói về:",
+   "q": "Đài Loan nổi tiếng bởi các khu suối nước nóng, không chỉ ở đảo chính mà Lục Đảo cũng có khu suối khoáng nóng trên biển, nên khi tới đây, các bạn đừng quên ghé qua khu suối nước nóng Triều Nhật để ngâm mình vào dòng nước nóng giữa biển xanh sóng vỗ, khu suối nước nóng này mở cửa từ 5 giờ sáng cho đến 1giờ đêm. Đoạn văn trên nói về:",
    "o": [
     "Lục Đảo tuyệt đẹp.",
     "Suối nước nóng.",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Hiện nay trình trạng người xuất khẩu vào Đài Loan sau khi hết hợp đồng thường bỏ trốn sang nơikhác làm ăn mà không trở về nước theo hợp đồng lao động. Chính phủ Đài Loan đã làm gì để ngănchặn tình trạng này",
+   "q": "Hiện nay trình trạng người xuất khẩu vào Đài Loan sau khi hết hợp đồng thường bỏ trốn sang nơi khác làm ăn mà không trở về nước theo hợp đồng lao động. Chính phủ Đài Loan đã làm gì để ngăn chặn tình trạng này",
    "o": [
     "Xử phạt theo luật.",
     "Cho ở lại tiếp.",
@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Tôi rất vui và có nhiều ＿＿＿ tốt đẹp sau khi trực tiếp xem lễ hội khinh khí cầu thế giới tại ĐàiLoan vào ngày 24 và 25 tháng 7 năm 2020 vừa qua.",
+   "q": "Tôi rất vui và có nhiều ＿＿＿ tốt đẹp sau khi trực tiếp xem lễ hội khinh khí cầu thế giới tại Đài Loan vào ngày 24 và 25 tháng 7 năm 2020 vừa qua.",
    "o": [
     "dấu ấn",
     "ấn nút",
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Trên đảo Kim Môn trưng bày các hiện vật về quân sự như máy bay, tàu chiến, pháo các loại. Ngườidân trên đảo ＿＿＿ rất tự hào ＿＿＿ bảo vệ tốt các di tích này.",
+   "q": "Trên đảo Kim Môn trưng bày các hiện vật về quân sự như máy bay, tàu chiến, pháo các loại. Người dân trên đảo ＿＿＿ rất tự hào ＿＿＿ bảo vệ tốt các di tích này.",
    "o": [
     "không những...mà vẫn",
     "không những...mà còn",
@@ -805,7 +805,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Trong đoàn ＿＿＿ có người cao huyết áp hoặc bị bệnh tim ＿＿＿ không nên cho họ tham giacác hoạt động mạnh, trò chơi mạo hiểm.",
+   "q": "Trong đoàn ＿＿＿ có người cao huyết áp hoặc bị bệnh tim ＿＿＿ không nên cho họ tham gia các hoạt động mạnh, trò chơi mạo hiểm.",
    "o": [
     "nếu...cho",
     "nếu...là",
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Đài Nam là thành phố có ＿＿＿ của Đài Loan, là trung tâm tôn giáo tập trung hàng nghìn đềnchùa, đền thờ Khổng Tử đầu tiên của Đài Loan cũng được xây dựng tại Đài Nam.",
+   "q": "Đài Nam là thành phố có ＿＿＿ của Đài Loan, là trung tâm tôn giáo tập trung hàng nghìn đền chùa, đền thờ Khổng Tử đầu tiên của Đài Loan cũng được xây dựng tại Đài Nam.",
    "o": [
     "lịch sử lâu nhất",
     "lịch sự lâu đời",
@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Vào thế kỉ XVII, Đạm Thủy là nơi đóng đô của người Tây Ban Nha, rồi đến Hà Lan. Năm 1641,người Hà Lan xây dựng cảng Anthonio, vẫn còn được gìn giữ đến ngày nay, với tên gọi lâu đài HồngMao. Đạm Thủy đóng vai trò quan trọng trong lịch sử Đài Loan, từng là cảng lớn nhất quốc đảo vàothế kỉ XIX. Đến thế kỉ XX, do sự tích tụ bùn dưới sông khiến việc vận hành tàu bè trở nên khó khăn,mọi trang thiết bị được dời về cảng Cơ Long ở phía Đông Bắc.Đoạn văn trên đề cập đến nội dung gì?",
+   "q": "Vào thế kỉ XVII, Đạm Thủy là nơi đóng đô của người Tây Ban Nha, rồi đến Hà Lan. Năm 1641, người Hà Lan xây dựng cảng Anthonio, vẫn còn được gìn giữ đến ngày nay, với tên gọi lâu đài Hồng Mao. Đạm Thủy đóng vai trò quan trọng trong lịch sử Đài Loan, từng là cảng lớn nhất quốc đảo vào thế kỉ XIX. Đến thế kỉ XX, do sự tích tụ bùn dưới sông khiến việc vận hành tàu bè trở nên khó khăn, mọi trang thiết bị được dời về cảng Cơ Long ở phía Đông Bắc. Đoạn văn trên đề cập đến nội dung gì?",
    "o": [
     "Giới thiệu về lịch sử cảng biển Đạm Thủy.",
     "Giới thiệu về lịch sử cảng biển Hồng Mao.",
@@ -905,7 +905,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "sự phát triển mạnh mẽ của các ngành nghề nông – lâm – ngư nghiệp chủ yếu dựa vào tàinguyên thiên nhiên phong phú ＿＿＿ , Đài Loan ＿＿＿ phát triển nhanh chóng ＿＿＿ cả cácngành thương mại, kỹ thuật, điện tử hiện đại.",
+   "q": "sự phát triển mạnh mẽ của các ngành nghề nông – lâm – ngư nghiệp chủ yếu dựa vào tài nguyên thiên nhiên phong phú ＿＿＿ , Đài Loan ＿＿＿ phát triển nhanh chóng ＿＿＿ cả cácngành thương mại, kỹ thuật, điện tử hiện đại.",
    "o": [
     "Ngoài...ra...còn...về",
     "Ngoài...ra...về...còn",
@@ -949,10 +949,10 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "type": "single",
    "q": "Đảo Kim Môn/ sân bay/ sát/ có/ và/ bờ biển/ núi. trên/ xuống/ Đứng/ nhìn/ biển cả/ mênh mông/,qua /tàu thuyền/ lại/ khá nhiều.",
    "o": [
-    "Có Đảo Kim Môn sân bay sát bờ biển và núi. Đứng nhìn trên xuống biển cả mênh mông, tàuthuyền lại qua khá nhiều.",
-    "Đảo Kim Môn có sát sân bay bờ biển và núi. Đứng trên nhìn biển cả xuống mênh mông, tàuthuyền nhiều qua lại khá.",
-    "Đảo Kim Môn có sân bay sát bờ biển và núi. Đứng trên nhìn xuống biển cả mênh mông, tàuthuyền qua lại khá nhiều.",
-    "Sân bay Đảo Kim Môn có sát bờ biển và núi. Đứng trên nhìn xuống biển cả mênh mông, qua tàuthuyền lại khá nhiều."
+    "Có Đảo Kim Môn sân bay sát bờ biển và núi. Đứng nhìn trên xuống biển cả mênh mông, tàu thuyền lại qua khá nhiều.",
+    "Đảo Kim Môn có sát sân bay bờ biển và núi. Đứng trên nhìn biển cả xuống mênh mông, tàu thuyền nhiều qua lại khá.",
+    "Đảo Kim Môn có sân bay sát bờ biển và núi. Đứng trên nhìn xuống biển cả mênh mông, tàu thuyền qua lại khá nhiều.",
+    "Sân bay Đảo Kim Môn có sát bờ biển và núi. Đứng trên nhìn xuống biển cả mênh mông, qua tàu thuyền lại khá nhiều."
    ],
    "a": 2,
    "exp": "✅ (C) 「Đảo Kim Môn có sân bay sát bờ biển và núi. Đứng trên nhìn xuống biển cả mênh mông, tàu thuyền qua lại khá nhiều.」主謂賓完整，成語「qua lại」（往返穿梭）符合標準用法。\n❌ (A) 「Có Đảo Kim Môn sân bay」語序混亂，句尾「lại qua」亦非正確常用成語順序。\n❌ (B) 「có sát sân bay bờ biển」動賓錯置，「nhiều qua lại khá」不合文法結構。\n❌ (D) 「qua tàu thuyền lại khá nhiều」中動副詞切斷主詞，語法結構錯誤。\n📚 出處：實用越南語重組句與空間方感動詞搭配"
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
     "Giới thiệu công viên Dương Minh Sơn là công viên quốc gia của Đài Loan.",
     "Giới thiệu công viên Dương Minh Sơn trồng rất nhiều loại hoa và có suối nước nóng.",
     "Giới thiệu phong cảnh và các điểm tham quan du lịch ở công viên Dương Minh Sơn.",
-    "Giới thiệu công viên Dương Minh Sơn chỉ có hoa anh đào và lễ hội hoa kèn nên du khách cầnđến đây du lịch."
+    "Giới thiệu công viên Dương Minh Sơn chỉ có hoa anh đào và lễ hội hoa kèn nên du khách cần đến đây du lịch."
    ],
    "a": 2,
    "psg": "Dương Minh Sơn là một trong 8 công viên quốc gia lớn của Đài Loan. Trước đây, vào năm 1937, công viên còn được gọi với cái tên khác là Thảo Sơn. Năm 1950 nó được đổi tên thành công viên Dương Minh Sơn để tưởng nhớ Vương Dương Minh nhà nghiên cứu thời Minh. Công viên Dương Minh Sơn vô cùng rộng lớn với diện tích hơn 11.338 ha. Công viên Dương Minh Sơn được xếp hạng là khu bảo tồn thiên nhiên quốc gia. Công viên quốc gia Dương Minh Sơn trồng rất nhiều loại hoa như hoa anh đào, hoa đỗ quyên, hoa hải đường dại, hoa loa kèn, hoa hướng dương, hoa trà…Tại Dương Minh Sơn, lễ hội hoa loa kèn ở thường diễn ra vào khoảng tháng 3, tháng 4 hàng năm, và hoa loa kèn trồng ở đây hầu hết có nguồn gốc từ Châu Phi. Đặc biệt vào mùa xuân, bạn có thể xem cảnh hoa anh đào nở không thua kém gì Nhật Bản. Ngoài những loài hoa rực rỡ sắc màu ra, Dương Minh Sơn còn có nhiều những con đường mòn tuyệt đẹp như: Tianmu Trail, Erzihping, đường mòn Jinbaoli,… Những con đường này là những điểm đi bộ và chạy bộ vô cùng lý tưởng. Vào mùa đông, bạn có thể đến đây ngâm mình trong suối nước nóng để thư giãn. Khi ghé thăm Dương Minh Sơn vào mùa hè, bạn nhớ mang theo nhiều nước. Tuy nhiên, thời gian lý tưởng nhất để ghé thăm Dương Minh Sơn là vào mùa xuân và mùa thu.",
@@ -1032,10 +1032,10 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Câu “vào mùa xuân, bạn có thể xem cảnh hoa anh đào nở không thua kém gì Nhật Bản”. Có nghĩalà:",
+   "q": "Câu “vào mùa xuân, bạn có thể xem cảnh hoa anh đào nở không thua kém gì Nhật Bản”. Có nghĩa là:",
    "o": [
     "Cảnh hoa anh đào nở ở công viên Dương Minh Sơn thua xa cảnh hoa anh đào nở ở Nhật Bản.",
-    "Cảnh hoa anh đào nở ở công viên Dương Minh Sơn không đẹp như cảnh hoa anh đào nở ở NhậtBản.",
+    "Cảnh hoa anh đào nở ở công viên Dương Minh Sơn không đẹp như cảnh hoa anh đào nở ở Nhật Bản.",
     "Cảnh hoa anh đào nở ở công viên Dương Minh Sơn đẹp như cảnh hoa anh đào nở ở Nhật Bản.",
     "Cảnh hoa anh đào nở ở công viên Dương Minh Sơn đẹp hơn cảnh hoa anh đào nở ở Nhật Bản."
    ],

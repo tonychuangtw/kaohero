@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "依據Dr. Marc Philippon等學者提出對於股骨髖臼夾擠症候群（femoroacetabular impingement）術後初期處置原則和方法，下列敘述何者正確？①髖屈曲活動度以不超過90度為原則，以避免拉扯後髖唇（posteriorlabrum） ②一週內應避免久坐超過30分鐘 ③應避免以足尖點地（toe-touch）載重方式行走 ④使用枴杖行走訓練時，手術側負重應小於體重的25%",
+   "q": "依據Dr. Marc Philippon等學者提出對於股骨髖臼夾擠症候群（femoroacetabular impingement）術後初期處置原則和方法，下列敘述何者正確？①髖屈曲活動度以不超過90度為原則，以避免拉扯後髖唇（posterior labrum） ②一週內應避免久坐超過30分鐘 ③應避免以足尖點地（toe-touch）載重方式行走 ④使用枴杖行走訓練時，手術側負重應小於體重的25%",
    "o": [
     "僅①④",
     "僅①②",
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt5'] = {
    "o": [
     "研究證據顯示急性期給予單獨的膕旁肌肌力訓練（isolated hamstring strengthening）及牽張運動，效果最佳",
     "漸進性的敏捷度與軀幹穩定訓練可降低膕旁肌傷害復發率",
-    "在亞急性期，不建議單獨膕旁肌的肌力訓練（isolated hamstring strengthening）及無痛牽張（pain-freestretching）",
+    "在亞急性期，不建議單獨膕旁肌的肌力訓練（isolated hamstring strengthening）及無痛牽張（pain-free stretching）",
     "在急性期，患側必須以部分載重方式行走，以避免膕旁肌被過度拉扯"
    ],
    "a": 1,

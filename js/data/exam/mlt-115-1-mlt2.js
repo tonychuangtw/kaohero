@@ -953,10 +953,10 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
    "type": "single",
    "q": "有關白血球之輸血反應作用機轉，下列敘述何者錯誤？",
    "o": [
-    "受血者之白血球抗體對抗輸入之白血球，可導致非溶血性發熱式輸血反應（febrile nonhemolytictransfusion reaction）",
-    "HLA 抗體異體免疫是受血者抗原呈現細胞（antigen presenting cell）造成 HLA 致敏化的關鍵（HLAalloimmunization）",
-    "輸入之淋巴球對抗受血者之反應，可導致輸血相關移植物抗宿主反應（transfusion associated graft vs.host reaction）",
-    "輸入之顆粒球抗體與顆粒球結合，可導致輸血相關急性肺損傷（transfusion related acute lunginjury）"
+    "受血者之白血球抗體對抗輸入之白血球，可導致非溶血性發熱式輸血反應（febrile nonhemolytic transfusion reaction）",
+    "HLA 抗體異體免疫是受血者抗原呈現細胞（antigen presenting cell）造成 HLA 致敏化的關鍵（HLA alloimmunization）",
+    "輸入之淋巴球對抗受血者之反應，可導致輸血相關移植物抗宿主反應（transfusion associated graft vs. host reaction）",
+    "輸入之顆粒球抗體與顆粒球結合，可導致輸血相關急性肺損傷（transfusion related acute lung injury）"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤。HLA 異體免疫主要是受血者（宿主）的免疫系統辨識輸入血品中「捐血者白血球」上的 HLA 抗原而產生抗體，並非受血者自身的抗原呈現細胞被致敏化；抗原呈現細胞只是呈遞抗原，關鍵是供者白血球帶有異體 HLA。\n❌ (A) 受血者白血球抗體對抗輸入白血球，可引發非溶血性發熱輸血反應，正確。\n❌ (C) 輸入淋巴球攻擊受血者組織，可導致輸血相關移植物抗宿主反應（TA-GVHD），正確。\n❌ (D) 顆粒球抗體與顆粒球結合並活化補體，可導致輸血相關急性肺損傷（TRALI），正確。\n📚 出處：血庫學輸血反應章節；HLA 異體免疫機轉、TA-GVHD、TRALI。"

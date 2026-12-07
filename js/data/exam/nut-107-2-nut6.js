@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒會引起發燒或類似感冒的臨床病徵，有時會產生「手足口症（hand-foot-mouthdisease）」？",
+   "q": "下列何種病毒會引起發燒或類似感冒的臨床病徵，有時會產生「手足口症（hand-foot-mouth disease）」？",
    "o": [
     "A 型肝炎病毒（Hepatitis A viruses）",
     "輪狀病毒（Rotavirus）",

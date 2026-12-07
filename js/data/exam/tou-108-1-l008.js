@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "A: Mira esta foto, es de mi madre.B:",
+   "q": "A: Mira esta foto, es de mi madre. B:",
    "o": [
     "¡Qué guapa es!",
     "¡Qué va!",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "A: A mí me encanta el chocolate.B:",
+   "q": "A: A mí me encanta el chocolate. B:",
    "o": [
     "A mí también.",
     "A mí tampoco.",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cuál es tu dirección de correo electrónico?B:",
+   "q": "A: ¿Cuál es tu dirección de correo electrónico? B:",
    "o": [
     "Voy a Barcelona.",
     "cprado@teleline.es",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué vas a hacer este verano?B: Voy a ir a Estambul.A: ¿Otra vez? Por lo menos esta es ＿＿＿ visita que haces a esa ciudad.",
+   "q": "A: ¿Qué vas a hacer este verano? B: Voy a ir a Estambul.A: ¿Otra vez? Por lo menos esta es ＿＿＿ visita que haces a esa ciudad.",
    "o": [
     "tercera",
     "la tres veces",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Muchas gracias por dejarnos otra vez el apartamento de la playa, ＿＿＿ . Los niños están muycontentos.",
+   "q": "Muchas gracias por dejarnos otra vez el apartamento de la playa, ＿＿＿ . Los niños están muy contentos.",
    "o": [
     "por favor",
     "no te preocupes",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Ramón te dijo ayer: “No puedo ir con vosotros al cine porque no tengo dinero”. Se lo dices a tusamigos en la puerta del cine: Ramón me dijo que",
+   "q": "Ramón te dijo ayer: “No puedo ir con vosotros al cine porque no tengo dinero”. Se lo dices a tus amigos en la puerta del cine: Ramón me dijo que",
    "o": [
     "No puede venir con nosotros porque no tiene dinero.",
     "No puedo venir con vosotros porque no tenía dinero.",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A: Me duelen los dientes.B: Yo que tú ＿＿＿ al dentista.",
+   "q": "A: Me duelen los dientes. B: Yo que tú ＿＿＿ al dentista.",
    "o": [
     "vaya",
     "iré",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Te acuerdas ＿＿＿ mí, soy Susana?B: Claro que sí, me alegro de verte.",
+   "q": "A: ¿Te acuerdas ＿＿＿ mí, soy Susana? B: Claro que sí, me alegro de verte.",
    "o": [
     "a",
     "de",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿ ＿＿＿ viajas normalmente?B: En tren.",
+   "q": "A: ¿ ＿＿＿ viajas normalmente? B: En tren.",
    "o": [
     "Cómo",
     "Qué",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Si no reciclamos los papeles, el agujero de la capa de ozono será cada vez mayor, comoconsecuencia, el ＿＿＿ global se acelerará.",
+   "q": "Si no reciclamos los papeles, el agujero de la capa de ozono será cada vez mayor, como consecuencia, el ＿＿＿ global se acelerará.",
    "o": [
     "calentamiento",
     "contaminación",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A: He decidido apuntarme a inglés en una academia.B: Me parece muy bien que ＿＿＿ con clases de inglés.",
+   "q": "A: He decidido apuntarme a inglés en una academia. B: Me parece muy bien que ＿＿＿ con clases de inglés.",
    "o": [
     "vuelves",
     "volvieras",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Hay algo ＿＿＿ dinero en el cajón?B: No, no hay nada.",
+   "q": "A: ¿Hay algo ＿＿＿ dinero en el cajón? B: No, no hay nada.",
    "o": [
     "por",
     "en",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "En el futuro me gustaría conocer Latinoamérica, pero todavía no he ahorrado lo suficiente paraviajar allí. Además, no dispongo ＿＿＿ mucho tiempo para hacerlo.",
+   "q": "En el futuro me gustaría conocer Latinoamérica, pero todavía no he ahorrado lo suficiente para viajar allí. Además, no dispongo ＿＿＿ mucho tiempo para hacerlo.",
    "o": [
     "a",
     "de",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A: Ayer le cogí el coche a mi padre y le di un golpe en la puerta.B: Ojalá puedas arreglarlo antes de que tu padre lo ＿＿＿ .",
+   "q": "A: Ayer le cogí el coche a mi padre y le di un golpe en la puerta. B: Ojalá puedas arreglarlo antes de que tu padre lo ＿＿＿ .",
    "o": [
     "mira",
     "vea",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Han tomado ustedes los medicamentos?B: Sí, ya _________ hemos tomado.",
+   "q": "A: ¿Han tomado ustedes los medicamentos? B: Sí, ya _________ hemos tomado.",
    "o": [
     "les",
     "le",
@@ -1064,7 +1064,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
     "tiene lugar en varios pueblos del centro de España",
     "se celebra tocando el tambor durante un día completo",
     "es declarada como Patrimonio de la Humanidad por UNESCO",
-    "está dedicada a los muertosHola, Bill:"
+    "está dedicada a los muertos Hola, Bill:"
    ],
    "a": 1,
    "psg": "Más fiestas españolas España es uno de los países con más folklore y fiestas populares de toda Europa. Algunas de ellas siguen unidas al calendario religioso, como La Semana Santa, que recuerda la muerte de Jesucristo. Se celebra en primavera. Las principales celebraciones de Semana Santa son las de Castilla y las de Andalucía. Entre los días 7 y 14 de julio se celebra la fiesta mundialmente conocida como los Sanfermines. En estos días, Pamplona recibe a más de un millón y medio de turistas, la mayoría de ellos neozelandeses, australianos, ingleses y franceses, que vienen a correr delante de los toros y a vivir intensamente esta semana. Es tan popular que en Estados Unidos y en algunos países de Europa se retransmite en directo por televisión. Unida tradicionalmente al final del invierno tenemos Las Fallas de Valencia. El fuego, elemento mágico y fundamental de esta fiesta, quema todo lo viejo para dejar entrar a la primavera. Hoy en día se queman enormes esculturas de madera que representan la vida diaria y política del país y del mundo. En Sevilla, una de las ciudades más bellas de Andalucía, se celebra la conocida Feria de Abril. Una semana de cante y baile, de caballos y toros. Como en muchos otros lugares del mundo, en España también se celebran Los Carnavales. En cada lugar los celebran de una forma diferente. Por ello sería interesante poder visitarlos todos. Si no se puede, recomendamos los de Tenerife y los de Cádiz, que son famosos dentro y fuera de España. Son muy diferentes, pero los dos tienen mucho éxito. Y una fiesta muy especial es la conocida como La Tamborrada. Se celebra en San Sebastián. Es un concierto de tambores tocados por niños y adultos durante 24 horas.",

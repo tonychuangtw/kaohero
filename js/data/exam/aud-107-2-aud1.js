@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['aud-107-2-aud1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "在水平半規管（horizontal semicircular canal）中，毛細胞上的動纖毛（kinocilium）折向橢圓囊（towardutricle）時，神經纖維的放電速率（firing rate）變化為下列何者？",
+   "q": "在水平半規管（horizontal semicircular canal）中，毛細胞上的動纖毛（kinocilium）折向橢圓囊（toward utricle）時，神經纖維的放電速率（firing rate）變化為下列何者？",
    "o": [
     "不變",
     "減少",
@@ -689,7 +689,7 @@ window.APP_EXAM_PAPERS['aud-107-2-aud1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "信號偵測理論（theory of signal detection）中的四個計算數值：命中率（hit）、正確除錯率（correctrejection ） 、誤警率（false alarm）、錯失率（miss） 。下列選項那一個與校正後之聽覺敏感度（sensitivity）有關？",
+   "q": "信號偵測理論（theory of signal detection）中的四個計算數值：命中率（hit）、正確除錯率（correct rejection ） 、誤警率（false alarm）、錯失率（miss） 。下列選項那一個與校正後之聽覺敏感度（sensitivity）有關？",
    "o": [
     "錯失率",
     "命中率、錯失率",

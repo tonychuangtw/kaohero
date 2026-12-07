@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "病患因氣道乾燥，醫師囑咐給與 bland aerosol，如選用 untrasonic nebulizer，下列何種因素會影響設備提供的 relative humidity？①霧氣粒子大小（particle size） ②霧氣密度（aerosoldensity） ③霧氣輸出量（aerosol output） ④氣體流速（gas flow rate）",
+   "q": "病患因氣道乾燥，醫師囑咐給與 bland aerosol，如選用 untrasonic nebulizer，下列何種因素會影響設備提供的 relative humidity？①霧氣粒子大小（particle size） ②霧氣密度（aerosol density） ③霧氣輸出量（aerosol output） ④氣體流速（gas flow rate）",
    "o": [
     "①②③④",
     "僅②③",
@@ -1060,7 +1060,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "有關攜帶型壓力式呼吸器（portable pressure ventilator）與攜帶型容積式呼吸器（portablevolume ventilator）的比較，何者正確？",
+   "q": "有關攜帶型壓力式呼吸器（portable pressure ventilator）與攜帶型容積式呼吸器（portable volume ventilator）的比較，何者正確？",
    "o": [
     "前者的尖峰進氣壓（peak inspiratory pressure）較高",
     "前者的漏氣（leak）代償效果較佳",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "在容積控制通氣（volume-control ventilation）時，病人的尖峰氣道壓力（peak inspiratorypressure，PIP），下列何者 PIP 不會上升？",
+   "q": "在容積控制通氣（volume-control ventilation）時，病人的尖峰氣道壓力（peak inspiratory pressure，PIP），下列何者 PIP 不會上升？",
    "o": [
     "將進流量增加時",
     "增加吐氣末正壓（PEEP）時",

@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "est de plus en plus préoccupante. Alors, quand je sors, je porte toujours un masque pour meprotéger.",
+   "q": "est de plus en plus préoccupante. Alors, quand je sors, je porte toujours un masque pour me protéger.",
    "o": [
     "L’alcoolisme",
     "La hausse des impôts",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Regarde : tu n’as qu’à entrer ton adresse et celle de ta destination, et ce site te proposeraplusieurs ＿＿＿ possibles, à toi de choisir celui qui te convient le mieux. C’est pratique, non ?",
+   "q": "Regarde : tu n’as qu’à entrer ton adresse et celle de ta destination, et ce site te proposera plusieurs ＿＿＿ possibles, à toi de choisir celui qui te convient le mieux. C’est pratique, non ?",
    "o": [
     "histoires",
     "identités",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Le temple de Longshan, construit en 1738, est le plus vieux temple de Taipei ＿＿＿ l’on peutadmirer des statues en bronze, des sculptures sur bois et des sculptures sur pierre d’une finitionexceptionnelle.",
+   "q": "Le temple de Longshan, construit en 1738, est le plus vieux temple de Taipei ＿＿＿ l’on peutadmirer des statues en bronze, des sculptures sur bois et des sculptures sur pierre d’une finition exceptionnelle.",
    "o": [
     "où",
     "que",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Regardez. À Taipei, vous pouvez prendre cette carte : elle peut vous servir ＿＿＿ carte de métro,de bus, mais vous pouvez aussi l’utiliser dans certains magasins comme moyen de paiement. Elleest bien pratique.",
+   "q": "Regardez. À Taipei, vous pouvez prendre cette carte : elle peut vous servir ＿＿＿ carte de métro, de bus, mais vous pouvez aussi l’utiliser dans certains magasins comme moyen de paiement. Elle est bien pratique.",
    "o": [
     "à",
     "de",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Selon la réglementation douanière, chaque voyageur ne peut importer en franchise à Taïwan quejusqu’à ＿＿＿ d’alcool.",
+   "q": "Selon la réglementation douanière, chaque voyageur ne peut importer en franchise à Taïwan que jusqu’à ＿＿＿ d’alcool.",
    "o": [
     "un kilo",
     "un litre",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "« On va reprendre l’avion ce soir. Allez, ＿＿＿ ! » Laquelle des répliques suivantes n’est pasappropriée ?",
+   "q": "« On va reprendre l’avion ce soir. Allez, ＿＿＿ ! » Laquelle des répliques suivantes n’est pas appropriée ?",
    "o": [
     "au revoir",
     "bonjour",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "En 2018, à partir du 16 février, ＿＿＿ le nouvel an lunaire, ce sera l’année du chien selon lezodiaque chinois.",
+   "q": "En 2018, à partir du 16 février, ＿＿＿ le nouvel an lunaire, ce sera l’année du chien selon le zodiaque chinois.",
    "o": [
     "avec qui",
     "c’est-à-dire",
@@ -1132,7 +1132,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "type": "single",
    "q": "Lequel des énoncés suivants n’est pas correct selon ce texte ?",
    "o": [
-    "Le pourboire n’est pas obligatoire, mais il faut absolument laisser 50 NT$ au serveur durestaurant.",
+    "Le pourboire n’est pas obligatoire, mais il faut absolument laisser 50 NT$ au serveur du restaurant.",
     "Le change de devise peut se faire dans certains hôtels.",
     "Sur la côte Est et dans l’intérieur du pays, les distributeurs de billets sont moins fréquents.",
     "Les restaurants ajoutent à la note 5 % de TVA et 10 % pour le service."

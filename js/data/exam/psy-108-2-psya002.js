@@ -32,7 +32,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya002'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "DSM-5 的修訂包括回顧在精神疾病的表現中，男女間的潛在差異，其中性別差異（genderdifferences）意指：",
+   "q": "DSM-5 的修訂包括回顧在精神疾病的表現中，男女間的潛在差異，其中性別差異（gender differences）意指：",
    "o": [
     "源自於個人生殖器官和 XX 或 XY 染色體組的差異",
     "源自於生物性別及個人的自我表現的差異",
@@ -123,9 +123,9 @@ window.APP_EXAM_PAPERS['psy-108-2-psya002'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "依據 Kring et al.（2016） ，療效研究法（treatment outcome study）中，被視為有實證療效（empiricallysupported treatments）所需的評估標準，不包括下列何者？",
+   "q": "依據 Kring et al.（2016） ，療效研究法（treatment outcome study）中，被視為有實證療效（empirically supported treatments）所需的評估標準，不包括下列何者？",
    "o": [
-    "需將研究參與者隨機分配到治療組、或與治療組做比較的控制組或對照組（a control orcomparison group）",
+    "需將研究參與者隨機分配到治療組、或與治療組做比較的控制組或對照組（a control or comparison group）",
     "需有足夠大的樣本用於統計分析",
     "需要使用具有信效度的評估工具來對療效進行評估",
     "實驗結果一定要能被類化（generalized）到自然情境（natural settings）"
@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya002'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "依據 DSM-5，關於思覺失調類群及其他精神病症（schizophrenia spectrum and other psychoticdisorders）盛行率的敘述，下列何者正確？",
+   "q": "依據 DSM-5，關於思覺失調類群及其他精神病症（schizophrenia spectrum and other psychotic disorders）盛行率的敘述，下列何者正確？",
    "o": [
     "情感思覺失調症（schizoaffective disorder）的終身盛行率約為 0.7%",
     "短暫精神病症（brief psychotic disorder）在男性群體中比女性群體中更常見",
@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya002'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "臨床心理師面對大學外籍學生的求助問題，想利用世界衛生組織失能評估量表第二版（The WorldHealth Organization Disability Assessment Schedule 2.0, WHODAS 2.0）和文化架構晤談（CulturalFormulation Interview, CFI）評估該學生的社會支持情況，下列何項評估方式不適合該臨床心理師採用？",
+   "q": "臨床心理師面對大學外籍學生的求助問題，想利用世界衛生組織失能評估量表第二版（The World Health Organization Disability Assessment Schedule 2.0, WHODAS 2.0）和文化架構晤談（Cultural Formulation Interview, CFI）評估該學生的社會支持情況，下列何項評估方式不適合該臨床心理師採用？",
    "o": [
     "由該學生自行填答 WHODAS 2.0",
     "由臨床心理師親自填答 WHODAS 2.0",

@@ -697,7 +697,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "甲乙兩個NaI偵檢器在相同度量條件下測得某核種波峰，甲所得之波峰能量為400 keV，半高全寬（FullWidth Half Maximum, FWHM）為35 keV；乙所得之波峰能量為350 keV，FWHM為30 keV，則那個偵檢器解析度較好？",
+   "q": "甲乙兩個NaI偵檢器在相同度量條件下測得某核種波峰，甲所得之波峰能量為400 keV，半高全寬（Full Width Half Maximum, FWHM）為35 keV；乙所得之波峰能量為350 keV，FWHM為30 keV，則那個偵檢器解析度較好？",
    "o": [
     "甲",
     "一樣",

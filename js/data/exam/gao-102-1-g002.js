@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['gao-102-1-g002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "The land is a storehouse of ＿＿＿ for all kinds of plants, and its reserve of nutrients is essential to any successfulagriculture.",
+   "q": "The land is a storehouse of ＿＿＿ for all kinds of plants, and its reserve of nutrients is essential to any successful agriculture.",
    "o": [
     "facilities",
     "fertility",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['gao-102-1-g002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The United States is ＿＿＿ with an energy, a can-do ambition and an entrepreneurial spirit that can only bedescribed as distinctly American.",
+   "q": "The United States is ＿＿＿ with an energy, a can-do ambition and an entrepreneurial spirit that can only be described as distinctly American.",
    "o": [
     "invested",
     "compatible",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['gao-102-1-g002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "The movie was recommended for mature audiences only because there were many scenes of intense violence whichwould be too ＿＿＿ for children.",
+   "q": "The movie was recommended for mature audiences only because there were many scenes of intense violence which would be too ＿＿＿ for children.",
    "o": [
     "authentic",
     "contagious",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['gao-102-1-g002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The restaurant’s advertisement was a bit ＿＿＿ . It said all of the drinks were free, but actually wines were notincluded.",
+   "q": "The restaurant’s advertisement was a bit ＿＿＿ . It said all of the drinks were free, but actually wines were not included.",
    "o": [
     "cautious",
     "pretending",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['gao-102-1-g002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The Colosseum in Rome and sites in the historic walled town of Urbino have suffered damage due tosnow-fall.",
+   "q": "The Colosseum in Rome and sites in the historic walled town of Urbino have suffered damage due to snow-fall.",
    "o": [
     "indispensable",
     "minuscule",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['gao-102-1-g002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Basic ＿＿＿ like greeting people and saying please to show politeness are becoming less common among theyouth.",
+   "q": "Basic ＿＿＿ like greeting people and saying please to show politeness are becoming less common among the youth.",
    "o": [
     "customs",
     "courtesies",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['gao-102-1-g002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The first comprehensive system for nationwide ＿＿＿ was instituted by France for the Napoleonic wars thatfollowed the French Revolution.",
+   "q": "The first comprehensive system for nationwide ＿＿＿ was instituted by France for the Napoleonic wars that followed the French Revolution.",
    "o": [
     "conscription",
     "description",
@@ -626,7 +626,7 @@ window.APP_EXAM_PAPERS['gao-102-1-g002'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A study has shown that a messy environment could make people long for order and inspire them to hastily simplifyand classify things in their minds, which could often lead to discrimination.",
+   "q": "A study has shown that a messy environment could make people long for order and inspire them to hastily simplify and classify things in their minds, which could often lead to discrimination.",
    "o": [
     "Eliminating discrimination can be done by living with a simple and neat mind.",
     "Inspiring simplicity and order is the key to preventing discrimination from happening.",
@@ -640,12 +640,12 @@ window.APP_EXAM_PAPERS['gao-102-1-g002'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Investors and the public are demanding increasingly detailed information on nonfinancial metrics that definesustainability.",
+   "q": "Investors and the public are demanding increasingly detailed information on nonfinancial metrics that define sustainability.",
    "o": [
     "In terms of financial metrics, investors and the public are never satisfied with the sustainable business.",
     "Detailed information on monetary metrics plays a more important role for sustainable investors and the public.",
-    "Other than financial reports, investors and the public are asking for more details about factors indicatingsustainability.",
-    "Investors and the public keep inquiring detailed information on nonfinancial metrics to sustain the validity of thecontract."
+    "Other than financial reports, investors and the public are asking for more details about factors indicating sustainability.",
+    "Investors and the public keep inquiring detailed information on nonfinancial metrics to sustain the validity of the contract."
    ],
    "a": 2,
    "exp": "✅ (C) 原句說投資人與大眾要求關於「非財務指標」的愈來愈詳盡的資訊，而這些指標界定了永續性，即在財務報表之外還要求更多顯示永續性的因素細節。\n❌ (A) 原句談的是非財務指標，不是對財務指標不滿。\n❌ (B) monetary metrics 與原句的 nonfinancial 相反。\n❌ (D) 原句與契約效力的維持無關。\n📚 出處：本題英文原句語意"
@@ -654,7 +654,7 @@ window.APP_EXAM_PAPERS['gao-102-1-g002'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "What great horror movies do is that they show us our fears and make them so beautiful that we can't take our eyesoff the screen.",
+   "q": "What great horror movies do is that they show us our fears and make them so beautiful that we can't take our eyes off the screen.",
    "o": [
     "Great horror movies catch our eyes by showing us our fears in an irresistibly beautiful way on the screen.",
     "Great horror movies force us to examine our fears through frightening but beautiful scenes on the screen.",

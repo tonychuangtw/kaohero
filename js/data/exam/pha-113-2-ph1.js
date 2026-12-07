@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "q": "Sacubitril併用valsartan用於治療心衰竭，可降低死亡率及再住院率，關於其藥理作用機制之敘述，下列何者正確？",
    "o": [
     "產生血管放鬆作用及減少體液滯留，減少心臟前負荷（preload）與後負荷（afterload）",
-    "sacubitril能直接產生血管放鬆作用，且能促進brain natriuretic peptide及atrial natriureticpeptide之生合成，增強血管放鬆作用",
+    "sacubitril能直接產生血管放鬆作用，且能促進brain natriuretic peptide及atrial natriuretic peptide之生合成，增強血管放鬆作用",
     "valsartan能抑制angiotensin II converting enzyme，產生血管放鬆作用",
     "valsartan能抑制angiotensin II活化aldosterone receptor，產生血管放鬆作用"
    ],
@@ -924,7 +924,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "在triamcinolone結構中，那兩個位置之羥基進行丙酮化，可增加對醣皮質醇受體（glucocorticoidreceptor）親和力？",
+   "q": "在triamcinolone結構中，那兩個位置之羥基進行丙酮化，可增加對醣皮質醇受體（glucocorticoid receptor）親和力？",
    "o": [
     "11，16",
     "11，17",

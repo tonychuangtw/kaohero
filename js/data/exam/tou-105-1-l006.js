@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "La tour Eiffel : tour métallique du XIXe siècle ＿＿＿ symbolise Paris et ＿＿＿ le constructeur s’appelle GustaveEiffel.",
+   "q": "La tour Eiffel : tour métallique du XIXe siècle ＿＿＿ symbolise Paris et ＿＿＿ le constructeur s’appelle Gustave Eiffel.",
    "o": [
     "qui/que",
     "que/dont",

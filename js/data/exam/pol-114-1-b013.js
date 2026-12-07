@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b013'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "火場可燃性液體殘跡辨識與偵檢要領，請選出正確者：①縱火劑往低處逸流，滲入木板間隙後持續燃燒，其特徵為池塘狀燒痕（pool pattern） ②黏附於混凝土上之塑膠地板，若滲入液態縱火劑燃燒後，會形成鬼狀痕跡（ghost pattern） ③可燃性液體吸附劑（Ignitable Liquid Absorbent,ILA）為一親水性粉末，灑在可疑位置之表面後，可吸收殘留之可燃性液體殘跡 ④可疑起火處若有多孔性材質要優先採樣 ⑤光離子化偵測器藉由氫氣和氧氣混合將化合物燃燒產生離子和電子，藉由光譜顏色變化分辨可疑氣體",
+   "q": "火場可燃性液體殘跡辨識與偵檢要領，請選出正確者：①縱火劑往低處逸流，滲入木板間隙後持續燃燒，其特徵為池塘狀燒痕（pool pattern） ②黏附於混凝土上之塑膠地板，若滲入液態縱火劑燃燒後，會形成鬼狀痕跡（ghost pattern） ③可燃性液體吸附劑（Ignitable Liquid Absorbent, ILA）為一親水性粉末，灑在可疑位置之表面後，可吸收殘留之可燃性液體殘跡 ④可疑起火處若有多孔性材質要優先採樣 ⑤光離子化偵測器藉由氫氣和氧氣混合將化合物燃燒產生離子和電子，藉由光譜顏色變化分辨可疑氣體",
    "o": [
     "①③④⑤",
     "①②④",
@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b013'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "有關 DNA 鑑定實務，請選出正確者：①dNTP 可使合成中的 DNA 鏈終止反應，故可用來做為定序法之試劑 ②親子指數 PI（Paternity Index）之計算，PI=X/Y，其中 Y 為隨機男子具有此生父必備對偶基因之頻率 ③CODIS 鑑定系統中，作為性別判定的 Amelogenin，其乃是一個基因 ④STRDNA 並非基因，不會產製出蛋白質 ⑤STR 分析出現之 stutter 訊號為偽訊號，非為對偶基因型別",
+   "q": "有關 DNA 鑑定實務，請選出正確者：①dNTP 可使合成中的 DNA 鏈終止反應，故可用來做為定序法之試劑 ②親子指數 PI（Paternity Index）之計算，PI=X/Y，其中 Y 為隨機男子具有此生父必備對偶基因之頻率 ③CODIS 鑑定系統中，作為性別判定的 Amelogenin，其乃是一個基因 ④STR DNA 並非基因，不會產製出蛋白質 ⑤STR 分析出現之 stutter 訊號為偽訊號，非為對偶基因型別",
    "o": [
     "①②③④⑤",
     "②③④⑤",
@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b013'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "與刑事鑑識有關之血清學運用，請選出正確者：①A 型血液是個體之紅血球細胞膜有 A 型抗體物質，會與外來 A 抗原形成凝集反應 ②酸性磷酸酶（ACP）又稱為 PSA，水解後產物可與 Fastblue B 反應 ③血液之結晶試驗，如 Takayama 試驗，其特異性（specificity）很高 ④Luminol 檢測後之血跡仍可進行後續 DNA 檢測 ⑤MUP（4-methylumbelliferyl phosphate）試劑可與酸性磷酸酶反應，在紫外光下呈現螢光反應",
+   "q": "與刑事鑑識有關之血清學運用，請選出正確者：①A 型血液是個體之紅血球細胞膜有 A 型抗體物質，會與外來 A 抗原形成凝集反應 ②酸性磷酸酶（ACP）又稱為 PSA，水解後產物可與 Fast blue B 反應 ③血液之結晶試驗，如 Takayama 試驗，其特異性（specificity）很高 ④Luminol 檢測後之血跡仍可進行後續 DNA 檢測 ⑤MUP（4-methylumbelliferyl phosphate）試劑可與酸性磷酸酶反應，在紫外光下呈現螢光反應",
    "o": [
     "③④⑤",
     "②③④⑤",
@@ -348,7 +348,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b013'] = {
    "type": "single",
    "q": "有一塊磚頭不明原因從天而降，砸死一位路過老婦，鑑識人員於磚頭上發現有數十根可疑紫色纖維，欲對紫色纖維上染料進行鑑定，下列檢驗方法敘述何者錯誤？",
    "o": [
-    "比對顯微鏡法（Comparison microscopy）：將纖維放置在載玻片上，並浸在 XMA mountingmedium 中，先以白光，後以紫外光為光源，觀察並記錄其差異性",
+    "比對顯微鏡法（Comparison microscopy）：將纖維放置在載玻片上，並浸在 XMA mounting medium 中，先以白光，後以紫外光為光源，觀察並記錄其差異性",
     "顯微光譜法（Microspectrophotometry）：將上述載玻片上之纖維以顯微光譜儀繪出波長400～700 nm 的光譜，以為比對",
     "溶液光譜法（Solution spectrometry）：測定纖維染料萃取液在波長 280～580 nm 之紅外光範圍的光譜",
     "薄層層析法（Thin layer chromatography）：可用以進行纖維染料的分離比對"
@@ -363,9 +363,9 @@ window.APP_EXAM_PAPERS['pol-114-1-b013'] = {
    "q": "鑑識人員從一位疑似車禍肇事逃逸之駕駛身上採獲數枚可疑玻璃碎片，欲對這些很少量之玻璃碎片進行非破壞性元素分析，請問下列何種鑑別方法最為適當？",
    "o": [
     "原子吸收光譜法（AAS；Atomic absorption spectroscopy）",
-    "導 感 耦 合 電 漿 原 子 發 射 光 譜 法 （ ICP-AES ； Inductively coupled plasma atomic emissionspectroscopy）",
+    "導 感 耦 合 電 漿 原 子 發 射 光 譜 法 （ ICP-AES ； Inductively coupled plasma atomic emission spectroscopy）",
     "氣相層析質譜法（GC-MS；Gas chromatography mass spectrometry）",
-    "掃描電子顯微鏡/X 光能譜法（SEM/EDX；Scanning electron microscopy/energy dispersive X-rayspectrometry）"
+    "掃描電子顯微鏡/X 光能譜法（SEM/EDX；Scanning electron microscopy/energy dispersive X-ray spectrometry）"
    ],
    "a": 3,
    "exp": "✅ (D) SEM/EDX 不需溶解或消化樣品，把玻璃碎片直接置入樣品室即可同時取得表面形貌與元素能譜，測畢檢體仍完整保留，最適合極微量玻璃碎片的非破壞性元素分析。\n❌ (A) 原子吸收光譜法須先以氫氟酸等強酸把玻璃消化成溶液才能霧化測定，檢體全毀，屬破壞性分析。\n❌ (B) ICP-AES 同樣需酸消化或雷射剝蝕取樣，會消耗檢體，非破壞性不如 SEM/EDX。\n❌ (C) GC-MS 用於可揮發的有機化合物分析，玻璃是無機矽酸鹽，方法根本不適用。\n📚 出處：微物鑑識——玻璃證物之非破壞性元素分析（SEM/EDX）。"

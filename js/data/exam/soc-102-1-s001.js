@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['soc-102-1-s001'] = {
    "type": "single",
    "q": "關於「依附理論」（attachment theory），下列那一個敘述是錯誤的？",
    "o": [
-    "照顧者的心智會與嬰兒的心智相通，稱為「心心相遇的交互主觀」（mind-to-mind encounterintersubjectivity）",
+    "照顧者的心智會與嬰兒的心智相通，稱為「心心相遇的交互主觀」（mind-to-mind encounter intersubjectivity）",
     "兒童要發展出安全的依附關係，需要有敏感而情緒調和的照顧者",
     "照顧者冷漠、嚴苛，或是拒絕孩子的需求，小孩有可能發展出「逃避依附」（avoidant attachment）",
     "「依附理論」（attachment theory）認為依附妨礙獨立，所以主張最好不要依附"

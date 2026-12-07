@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c023'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "R. Sampson and J. Laub（1993）提出的「逐級年齡非正式社會控制理論」（Age-Graded InformalSocial Control Theory of Criminal Behavior）中，有關生涯「轉捩點」（turning points）的概念，在犯罪學領域產生很大迴響。下列何者不屬於他們所提出生涯轉捩點之因素？",
+   "q": "R. Sampson and J. Laub（1993）提出的「逐級年齡非正式社會控制理論」（Age-Graded Informal Social Control Theory of Criminal Behavior）中，有關生涯「轉捩點」（turning points）的概念，在犯罪學領域產生很大迴響。下列何者不屬於他們所提出生涯轉捩點之因素？",
    "o": [
     "婚姻",
     "工作",
@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c023'] = {
    "q": "犯罪學的研究方法中，時間是一個很重要的切入點。根據時間的切入點進行觀察犯罪人犯罪行為之研究，可以區分為橫斷研究（cross-sectional study）與縱貫研究（longitudinal study）。對於縱貫研究之描述，下列何者有誤？",
    "o": [
     "最早採行縱貫研究者，首推哈佛大學 E. Glueck and S. Glueck（1937）在紐約州少年輔育院針對1,000 名少年犯所進行長達 10 至 18 年之久的追蹤調查",
-    "最負盛名的縱貫研究，當屬 M. Wolfgang 與其同僚（1972）針對 1945 年賓州費城出生的小孩，進行 18 年之追蹤至 1963 年為止，並運用此一追蹤調查資料，提出「慢性犯罪人」（chronicoffenders）一詞",
+    "最負盛名的縱貫研究，當屬 M. Wolfgang 與其同僚（1972）針對 1945 年賓州費城出生的小孩，進行 18 年之追蹤至 1963 年為止，並運用此一追蹤調查資料，提出「慢性犯罪人」（chronic offenders）一詞",
     "縱貫研究可以區分為世代（cohort）、定群（panel）與趨勢（trend）三種，其中 M. Wolfgang 等人的「同生群青少年偏差行為之研究」，即屬於世代研究",
     "全美所實施的「全國犯罪被害調查研究」（National Crime Victimization Survey, NCVS），可以說是一種定群研究的代表"
    ],
@@ -207,8 +207,8 @@ window.APP_EXAM_PAPERS['pol-112-1-c023'] = {
    "type": "single",
    "q": "美國學者 M. Wolfgang 是上世紀中葉著名的犯罪學家，其所從事的實證研究與提出的理論，影響當時刑事政策的走向甚鉅。有關其實證研究與理論之描述，下列何者有誤？",
    "o": [
-    "1958 年，其針對費城謀殺案進行研究發現，下階層的謀殺案頗多起因於微不足道的事件，他深信這種現象與下階層的次級文化有關，進而提出「下階層文化衝突理論」 （Subculture ConflictTheory）",
-    "1958 年，他也根據費城謀殺案件進行的研究，提出被害者促發理論（Victim PrecipitationTheory），因為在一些犯罪案件中，有些人是整個犯罪事件的肇始者並進一步導致他們的受傷或死亡",
+    "1958 年，其針對費城謀殺案進行研究發現，下階層的謀殺案頗多起因於微不足道的事件，他深信這種現象與下階層的次級文化有關，進而提出「下階層文化衝突理論」 （Subculture Conflict Theory）",
+    "1958 年，他也根據費城謀殺案件進行的研究，提出被害者促發理論（Victim Precipitation Theory），因為在一些犯罪案件中，有些人是整個犯罪事件的肇始者並進一步導致他們的受傷或死亡",
     "1964 年，M. Wolfgang 發表「犯罪的衡量」（The Measurement of Crime），這是犯罪學界首次對於犯罪行為之測量進行研究",
     "1972 年，M. Wolfgang 與 R. Figlio 和 T. Sellin 等人針對 1945 年代在費城的偏差少年進行世代的追蹤研究後發現，有 6%的少年犯下整個世代過去 18 年全部所犯的 52%刑案和 70%的重罪行為，進而提出「慢性犯罪人」（chronic offenders）的概念"
    ],
@@ -320,7 +320,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c023'] = {
    "q": "立法院於 2023 年將「犯罪被害人保護法」修正為「犯罪被害人權益保障法」並三讀通過修正全文，有關新修正之犯罪被害人權益保障法之特色，下列描述何者錯誤？",
    "o": [
     "將犯罪被害人的保護層級提升至以行政院核定之「加強犯罪被害人保護方案」為基礎",
-    "新法採納歐盟「犯罪與權力濫用被害人之司法基本原則宣言」 （Declaration on the Basic Principlesof Justice for Victims of Crime and Abuse of Power）",
+    "新法採納歐盟「犯罪與權力濫用被害人之司法基本原則宣言」 （Declaration on the Basic Principles of Justice for Victims of Crime and Abuse of Power）",
     "司法人員於偵查或審判時，應依相關法令規定，就犯罪被害人或其家屬的需求，提供必要協助或採取適當保護措施",
     "調整犯罪被害補償金的整體制度，從代位求償改為社會補助，提高遺屬補償金為新臺幣 180 萬元"
    ],

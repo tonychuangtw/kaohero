@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt5'] = {
    "q": "有關下圖髖關節測試之敘述，下列何者錯誤？",
    "o": [
     "此檢查稱為Noble compression測試",
-    "若檢查結果為陽性，則代表髂脛束（iliotibial band）或是闊筋膜張肌（tensor fascialatae）過緊或過短",
+    "若檢查結果為陽性，則代表髂脛束（iliotibial band）或是闊筋膜張肌（tensor fascia latae）過緊或過短",
     "若膝關節水平位置明顯高於髖關節，則代表檢查結果為陽性",
     "有轉子滑囊炎（trochanteric bursitis）之患者，於此測試時可能出現髖關節外側疼痛"
    ],
@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "針對適用伸直原則（extension bias）治療的急性下背痛患者，當運用骨盆傾斜（pelvic tilt）運動於無痛範圍（pain-free range）來進行運動感覺或穩定度訓練（kinesthetic andstabilization training）時，通常較建議以下列何種動作來結束例行練習動作？",
+   "q": "針對適用伸直原則（extension bias）治療的急性下背痛患者，當運用骨盆傾斜（pelvic tilt）運動於無痛範圍（pain-free range）來進行運動感覺或穩定度訓練（kinesthetic and stabilization training）時，通常較建議以下列何種動作來結束例行練習動作？",
    "o": [
     "骨盆前傾（anterior tilt）",
     "維持骨盆正中姿勢（neutral position of pelvis）",
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "職業棒球投手之慣用手與非慣用手肩關節內轉與外轉活動度之差異之原因為：①後面旋轉肌緊縮 ②後關節囊緊縮 ③肱骨後傾（retroversion）角度增大 ④中盂肱韌帶（middleglenohumeral ligament）緊縮",
+   "q": "職業棒球投手之慣用手與非慣用手肩關節內轉與外轉活動度之差異之原因為：①後面旋轉肌緊縮 ②後關節囊緊縮 ③肱骨後傾（retroversion）角度增大 ④中盂肱韌帶（middle glenohumeral ligament）緊縮",
    "o": [
     "僅①②③",
     "僅①②④",
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最有助於在抬臂過程，維持肱骨頭（humeral head）在關節盂（glenoid fossa）內，且若出現肌肉無力問題，可能導致肱骨頭過度向前位移的失穩現象（excessive anteriortranslation and instability）？",
+   "q": "下列何者最有助於在抬臂過程，維持肱骨頭（humeral head）在關節盂（glenoid fossa）內，且若出現肌肉無力問題，可能導致肱骨頭過度向前位移的失穩現象（excessive anterior translation and instability）？",
    "o": [
     "棘上肌（supraspinatus）",
     "棘下肌（infraspinatus）",
@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "當出現拇指、食指、中指與無名指橈側（radial side）感覺異常，並伴隨正中神經（mediannerve）支配肌肉無力，其與下列何者最有相關？",
+   "q": "當出現拇指、食指、中指與無名指橈側（radial side）感覺異常，並伴隨正中神經（median nerve）支配肌肉無力，其與下列何者最有相關？",
    "o": [
     "後骨間神經壓迫（posterior interosseous nerve compression）",
     "肘隧道症候群（cubital tunnel syndrome）",
@@ -920,7 +920,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt5'] = {
    "type": "single",
    "q": "下列關於判斷扁平足嚴重度標準之菲斯線（Feiss line）測試之敘述，何者正確？",
    "o": [
-    "內腳踝尖端（the apex of the medial malleolus）到第一蹠趾關節（the firstmetatarsophalangeal joint）為菲斯線",
+    "內腳踝尖端（the apex of the medial malleolus）到第一蹠趾關節（the first metatarsophalangeal joint）為菲斯線",
     "距骨頭（head of the talus）在菲斯線之上為嚴重扁平足",
     "舟狀骨隆突（navicular tuberosity）在菲斯線之上為嚴重扁平足",
     "距骨頭（head of the talus）到第一蹠骨（first metatarsal bone）為菲斯線"
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt5'] = {
     "骨盆底肌是由多層連接到恥骨及尾骨（coccyx）的肌肉所組成",
     "骨盆底肌的主要肌肉是提肛肌（levator ani）及尾骨肌（coccygeus）",
     "提肛肌（levator ani）主要可分為三部分：恥骨尾肌（pubococcygeus）、恥骨直腸肌（puborectalis）和髂尾肌（iliococcygeus）",
-    "提肛肌（levator ani）中的恥骨直腸肌（puborectalis）是骨盆底肌主作用肌（primemover）"
+    "提肛肌（levator ani）中的恥骨直腸肌（puborectalis）是骨盆底肌主作用肌（prime mover）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：提肛肌整體（如恥骨尾肌、髂尾肌）共同構成骨盆底支持與括約功能，恥骨直腸肌只是其中一束，稱其為唯一的 prime mover 說法錯誤。\n❌ (A) 骨盆底肌由多層肌肉連至恥骨及尾骨：符合解剖，敘述正確。\n❌ (B) 主要肌肉為提肛肌及尾骨肌：正確，兩者構成骨盆底主要肌群。\n❌ (C) 提肛肌分成恥骨尾肌、恥骨直腸肌、髂尾肌：與解剖分類相符。\n📚 出處：骨盆解剖學「骨盆底肌肉群」；levator ani 之組成與功能。"

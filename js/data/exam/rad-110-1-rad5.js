@@ -90,7 +90,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "假設有多位核能工作者意外接受到全身曝露，表現出因輻射造成的低血壓及發燒的前驅症候群（prodromalsyndrome）症狀，下列何者為其後續可能的狀況？",
+   "q": "假設有多位核能工作者意外接受到全身曝露，表現出因輻射造成的低血壓及發燒的前驅症候群（prodromal syndrome）症狀，下列何者為其後續可能的狀況？",
    "o": [
     "所有人皆存活，無其他併發症",
     "所有人皆存活，但發生輻射引起的癌症機率極高",
@@ -828,7 +828,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下圖為一位頭頸癌病人接受強度調控放射治療之劑量–體積直方圖（dose volume histogram），curve A與curveB分別為A與B計畫中脊髓神經之劑量–體積直方圖，請問那一種計畫對病人的脊髓神經較不會有輻射性脊髓炎（radiation myelitis）的危險？",
+   "q": "下圖為一位頭頸癌病人接受強度調控放射治療之劑量–體積直方圖（dose volume histogram），curve A與curve B分別為A與B計畫中脊髓神經之劑量–體積直方圖，請問那一種計畫對病人的脊髓神經較不會有輻射性脊髓炎（radiation myelitis）的危險？",
    "o": [
     "A計畫",
     "B計畫",

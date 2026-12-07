@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['nur-106-4-nur4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "明明，男嬰，新生兒篩檢診斷為葡萄糖－六－磷酸鹽去氫酶缺乏症（glucose-6-phosphate dehydrogenasedeficiency, G-6-PD deficiency），有關此代謝疾病誘發之因子，下列何者錯誤？",
+   "q": "明明，男嬰，新生兒篩檢診斷為葡萄糖－六－磷酸鹽去氫酶缺乏症（glucose-6-phosphate dehydrogenase deficiency, G-6-PD deficiency），有關此代謝疾病誘發之因子，下列何者錯誤？",
    "o": [
     "樟腦丸",
     "蠶豆",

@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya001'] = {
    "o": [
     "銷售員累積一定的業績就會獲得獎勵，此屬於固定時距時制（Fixed-Interval schedule, FI）",
     "有些人能在吃角子老虎機器前一待就是幾天幾夜，是因為此賭博遊戲提供了變動時距時制（Variable-Interval schedule, VI）的增強",
-    "研究顯示，變動時距時制（Variable-Interval schedule, VI）和變動比率時制（Variable-Ratioschedule, VR）的增強會使得操作行為有間斷，而固定時距時制（Fixed-Interval schedule,FI）和固定比率時制（Fixed-Ratio schedule, FR）則會使得操作行為較為連續地出現",
+    "研究顯示，變動時距時制（Variable-Interval schedule, VI）和變動比率時制（Variable-Ratio schedule, VR）的增強會使得操作行為有間斷，而固定時距時制（Fixed-Interval schedule, FI）和固定比率時制（Fixed-Ratio schedule, FR）則會使得操作行為較為連續地出現",
     "變動比率時制（Variable-Ratio schedule, VR）會促使最多的操作行為，並最能抵抗削弱（extinction）"
    ],
    "a": 3,
@@ -367,7 +367,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya001'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "人們除了生理需求外，還有其他心理及社會的需求。對此提出27項心因性需求（psychogenicneeds）的學者是：",
+   "q": "人們除了生理需求外，還有其他心理及社會的需求。對此提出27項心因性需求（psychogenic needs）的學者是：",
    "o": [
     "Gary Latham",
     "Henry Murray",

@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b018'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "After colliding with a fishing boat, the ferry sent a ＿＿＿ signal from about 2.7 kilometres (1.7 mi) offGwanmaedo Island at 08:58.",
+   "q": "After colliding with a fishing boat, the ferry sent a ＿＿＿ signal from about 2.7 kilometres (1.7 mi) off Gwanmaedo Island at 08:58.",
    "o": [
     "distress",
     "disarray",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "To ＿＿＿ sailing security and the lives of people, in accordance with our practical need, Coast Guard shouldincrease the budget for relevant support.",
+   "q": "To ＿＿＿ sailing security and the lives of people, in accordance with our practical need, Coast Guard should increase the budget for relevant support.",
    "o": [
     "spread",
     "allocate",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b018'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Coast Guards are being used more widely for national interest. Sometimes, they are sent as instruments offoreign policy in waters beyond the limits of national ＿＿＿ .",
+   "q": "Coast Guards are being used more widely for national interest. Sometimes, they are sent as instruments of foreign policy in waters beyond the limits of national ＿＿＿ .",
    "o": [
     "jewellery",
     "jurisdiction",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b018'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "By SMCP, choose one of the following terms for expressing: “to evacuate crew and passengers from a vesselfollowing a distress.”",
+   "q": "By SMCP, choose one of the following terms for expressing: “to evacuate crew and passengers from a vessel following a distress.”",
    "o": [
     "Abduce",
     "Abuse",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b018'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "System can deliver the basic information of the ship to the inter-receiving station. By using theimformation, the maritime transport center can control the ship traffic and safeguard the safety of navigation.",
+   "q": "System can deliver the basic information of the ship to the inter-receiving station. By using the imformation, the maritime transport center can control the ship traffic and safeguard the safety of navigation.",
    "o": [
     "Automatic Operating",
     "Automatic Peering",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b018'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "When the free surface effect occurs in the ballast tank of a ship subjected to external excitation, it may ______ anegative metacentric height and endanger the navigational safety.",
+   "q": "When the free surface effect occurs in the ballast tank of a ship subjected to external excitation, it may ______ a negative metacentric height and endanger the navigational safety.",
    "o": [
     "result from",
     "result in",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b018'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "It was reported that Taiwan’s fishermen were ＿＿＿ by a Chinese boat during their offshore operations lastSaturday.",
+   "q": "It was reported that Taiwan’s fishermen were ＿＿＿ by a Chinese boat during their offshore operations last Saturday.",
    "o": [
     "adapted",
     "abducted",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b018'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Damage control aboard ship involves any ＿＿＿ action that will reduce expected damage to the ship andstabilize the situation caused by the damage to the ship.",
+   "q": "Damage control aboard ship involves any ＿＿＿ action that will reduce expected damage to the ship and stabilize the situation caused by the damage to the ship.",
    "o": [
     "prude",
     "prudery",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b018'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "The crew of the Chinese fishing boat are currently in ＿＿＿ after being accused of illegal fishing aroundTaiwan waters.",
+   "q": "The crew of the Chinese fishing boat are currently in ＿＿＿ after being accused of illegal fishing around Taiwan waters.",
    "o": [
     "detent",
     "detention",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b018'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Despite any changes, maritime ＿＿＿ remains a popular way to resolve maritime disputes that arise, in partbecause of the often lower costs involved and the ability to mold the process to the needs of the parties involved.",
+   "q": "Despite any changes, maritime ＿＿＿ remains a popular way to resolve maritime disputes that arise, in part because of the often lower costs involved and the ability to mold the process to the needs of the parties involved.",
    "o": [
     "arbitration",
     "resolution",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b018'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "For the purpose of protecting Taiwan’s coastal order, ensuring national security and safeguarding the people’sinterest, Coast Guard Administration (CGA) has dispatched vessels to patrol the territorial waters adjacentregions, and economic waters. In addition, CGA also has to ＿＿＿ smuggling and illegal entry and maintainocean traffic order according to the laws.",
+   "q": "For the purpose of protecting Taiwan’s coastal order, ensuring national security and safeguarding the people’s interest, Coast Guard Administration (CGA) has dispatched vessels to patrol the territorial waters adjacent regions, and economic waters. In addition, CGA also has to ＿＿＿ smuggling and illegal entry and maintain ocean traffic order according to the laws.",
    "o": [
     "put off",
     "fend off",

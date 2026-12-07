@@ -395,7 +395,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "當 2,000、3,000 及 4,000 Hz 三頻率的平均聽閾變化量大於或等於幾分貝時即存在標準閾移（standardthreshold shift, STS）？",
+   "q": "當 2,000、3,000 及 4,000 Hz 三頻率的平均聽閾變化量大於或等於幾分貝時即存在標準閾移（standard threshold shift, STS）？",
    "o": [
     "30 dB",
     "20 dB",
@@ -507,7 +507,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列那些檢查有助於鑑別診斷耳蝸後病變（retrocochlear lesion）？①ABR ②SISI ③ABLB ④tonedecay ⑤reflex decay",
+   "q": "下列那些檢查有助於鑑別診斷耳蝸後病變（retrocochlear lesion）？①ABR ②SISI ③ABLB ④tone decay ⑤reflex decay",
    "o": [
     "①②③",
     "①③④",
@@ -647,7 +647,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "採用上行-下行法（ascending-descending methods）判斷受試者是否有非器質性聽損（nonorganic hearingloss）時，最可能會出現下列何種情形？",
+   "q": "採用上行-下行法（ascending-descending methods）判斷受試者是否有非器質性聽損（nonorganic hearing loss）時，最可能會出現下列何種情形？",
    "o": [
     "兩種方法所測得的閾值，如果相差超過 6 dB 即可判斷有非器質性聽損",
     "以下行法測得的閾值通常比上行法低",

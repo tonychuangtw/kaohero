@@ -704,7 +704,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "血液中的何種變化會促使血紅素對氧氣的親和力下降，造成氧－血紅素解離曲線（oxygen-hemoglobindissociation curve）往右偏移？",
+   "q": "血液中的何種變化會促使血紅素對氧氣的親和力下降，造成氧－血紅素解離曲線（oxygen-hemoglobin dissociation curve）往右偏移？",
    "o": [
     "酸鹼值下降",
     "溫度降低",

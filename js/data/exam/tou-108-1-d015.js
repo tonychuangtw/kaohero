@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ kamu berwisata ke Taiwan?B: Saya berwisata ke Taiwan di tahun 2018 lalu.Kata yang tepat untuk melengkapi kalimat tanya A adalah:",
+   "q": "A: ＿＿＿ kamu berwisata ke Taiwan? B: Saya berwisata ke Taiwan di tahun 2018 lalu. Kata yang tepat untuk melengkapi kalimat tanya A adalah:",
    "o": [
     "Dengan siapa",
     "Mengapa",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ yang berwisata ke Taiwan?B: Saya dan keluarga saya berwisata ke Taiwan.Kata yang tepat untuk melengkapi kalimat tanya A adalah:",
+   "q": "A: ＿＿＿ yang berwisata ke Taiwan? B: Saya dan keluarga saya berwisata ke Taiwan. Kata yang tepat untuk melengkapi kalimat tanya A adalah:",
    "o": [
     "Siapa",
     "Mengapa",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ kamu memilih berwisata ke Taiwan?B: Karena teman saya bercerita kalau Taiwan memiliki banyak tempat wisata yang menakjubkan.Kata yang tepat untuk melengkapi kalimat tanya A adalah:",
+   "q": "A: ＿＿＿ kamu memilih berwisata ke Taiwan? B: Karena teman saya bercerita kalau Taiwan memiliki banyak tempat wisata yang menakjubkan. Kata yang tepat untuk melengkapi kalimat tanya A adalah:",
    "o": [
     "Siapa",
     "Mengapa",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Udara di lingkungan kami sangat kotor terkena polusi. Polusi udara itu disebabkan oleh asappabrik dan asap kendaraan bermotor. Masyarakat berusaha mengurangi polusi dengan ＿＿＿ .Hal itu diharapkan dapat mengurangi polusi udara dan memperindah pekarangan rumah.Istilah yang tepat untuk melengkapi paragraf di atas adalah:",
+   "q": "Udara di lingkungan kami sangat kotor terkena polusi. Polusi udara itu disebabkan oleh asap pabrik dan asap kendaraan bermotor. Masyarakat berusaha mengurangi polusi dengan ＿＿＿ .Hal itu diharapkan dapat mengurangi polusi udara dan memperindah pekarangan rumah. Istilah yang tepat untuk melengkapi paragraf di atas adalah:",
    "o": [
     "pengundulan",
     "penghijauan",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Melalui berbagai pameran pariwisata yang diadakan di dalam dan luar negeri,pariwisata Taiwan semakin ＿＿＿ , terbukti dari semakin banyaknya turis manca negarayang datang. Kata-kata yang tepat untuk melengkapi kalimat di atas adalah:",
+   "q": "Melalui berbagai pameran pariwisata yang diadakan di dalam dan luar negeri, pariwisata Taiwan semakin ＿＿＿ , terbukti dari semakin banyaknya turis manca negara yang datang. Kata-kata yang tepat untuk melengkapi kalimat di atas adalah:",
    "o": [
     "dikenal dan diminati",
     "ditakuti dan dicela",
@@ -89,11 +89,11 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Setelah tamat kuliah, Tina ingin menjadi seorang pramuwisata, memperkenalkan keindahanTaiwan pada orang-orang yang datang. Makna pramuwisata adalah:",
+   "q": "Setelah tamat kuliah, Tina ingin menjadi seorang pramuwisata, memperkenalkan keindahan Taiwan pada orang-orang yang datang. Makna pramuwisata adalah:",
    "o": [
     "Karyawan perusahaan dagang yang bertugas melayani konsumen.",
-    "Petugas pariwisata yang berkewajiban memberi petunjuk dan informasi yang diperlukanwisatawan.",
-    "Karyawati perusahaan pengangkutan umum (udara, darat, dan laut) yang bertugas melayanipenumpang.",
+    "Petugas pariwisata yang berkewajiban memberi petunjuk dan informasi yang diperlukan wisatawan.",
+    "Karyawati perusahaan pengangkutan umum (udara, darat, dan laut) yang bertugas melayani penumpang.",
     "Orang yang berusaha dalam bidang perdagangan."
    ],
    "a": 1,
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Salah satu perbedaan antara Taiwan dan Indonesia adalah musim. Di Indonesia hanya ada 2 musimsedangkan di Taiwan ada 4 musim, yaitu:",
+   "q": "Salah satu perbedaan antara Taiwan dan Indonesia adalah musim. Di Indonesia hanya ada 2 musim sedangkan di Taiwan ada 4 musim, yaitu:",
    "o": [
     "Musim semi, musim panas, musim gugur, dan musim dingin.",
     "Musim buah, musim panen, musim kabut, dan musim bunga.",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Aktivitas wisata yang melibatkan penggunaan lahan pertanian atau fasilitas terkait yang menjadidaya tarik bagi wisatawan, disebut juga sebagai:",
+   "q": "Aktivitas wisata yang melibatkan penggunaan lahan pertanian atau fasilitas terkait yang menjadi daya tarik bagi wisatawan, disebut juga sebagai:",
    "o": [
     "Agrowisata",
     "Geowisata",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Jadwal perjalanan wisata di musim panas salah satunya adalah ke Taman Nasional Taroko,Hualien. Demi kenyamanan perjalanan, turis-turis sebaiknya:",
+   "q": "Jadwal perjalanan wisata di musim panas salah satunya adalah ke Taman Nasional Taroko, Hualien. Demi kenyamanan perjalanan, turis-turis sebaiknya:",
    "o": [
     "Mengenakan pakaian tebal, topi dan sepatu bertumit tinggi.",
     "Mengenakan pakaian casual (santai) dengan sepatu olah raga yang nyaman.",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Apabila ingin mendapatkan kesenangan atau keberhasilan di kemudian hari haruslah beranibersusah payah terlebih dahulu. Makna kalimat tersebut dapat diungkapkan dengan peribahasa:",
+   "q": "Apabila ingin mendapatkan kesenangan atau keberhasilan di kemudian hari haruslah berani bersusah payah terlebih dahulu. Makna kalimat tersebut dapat diungkapkan dengan peribahasa:",
    "o": [
     "Jual emas beli intan.",
     "Berakit-rakit ke hulu berenang-renang ke tepian.",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Hendra akan menerima permohonan maaf Dermawan.Lawan kata dari menerima pada kalimat tersebut adalah:",
+   "q": "Hendra akan menerima permohonan maaf Dermawan. Lawan kata dari menerima pada kalimat tersebut adalah:",
    "o": [
     "mengambil",
     "meminta",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Indonesia dan Taiwan menggunakan standar voltase yang berbeda. Kata voltase dapatdiganti dengan kata:",
+   "q": "Indonesia dan Taiwan menggunakan standar voltase yang berbeda. Kata voltase dapat diganti dengan kata:",
    "o": [
     "tawaran listrik",
     "tegangan listrik",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Letak Hotel A sangat strategis, berada tepat di tengah kota. Hotel ini juga mudah dijangkau dariberbagai arah. Transportasi umum juga banyak yang melintas di depan hotel tersebut, tidak herankalau banyak wisatawan dalam dan luar negeri menginap di Hotel A. Mengapa banyak wisatawanyang menginap di Hotel A?",
+   "q": "Letak Hotel A sangat strategis, berada tepat di tengah kota. Hotel ini juga mudah dijangkau dari berbagai arah. Transportasi umum juga banyak yang melintas di depan hotel tersebut, tidak heran kalau banyak wisatawan dalam dan luar negeri menginap di Hotel A. Mengapa banyak wisatawan yang menginap di Hotel A?",
    "o": [
     "Karena Hotel A berada di tengah hutan dengan pepohonan tinggi.",
     "Karena Hotel A berada di pinggir sungai dan jarang dilewati transportasi umum.",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Pembeli : Berapa harga tas ini?Penjual : Yang ini NTD1.000,-Pembeli : Wah, mahal sekali. Boleh kurang harganya?Penjual : Sudah harga pas, kualitasnya terjamin, Bu!Pembeli : Oh begitu, saya ambil yang ini saja.Penjual : Baik, Bu. Silahkan membayar di kasir. Terima kasih, Bu.Isi teks negosiasi tersebut adalah:",
+   "q": "Pembeli : Berapa harga tas ini? Penjual : Yang ini NTD1.000,-Pembeli : Wah, mahal sekali. Boleh kurang harganya? Penjual : Sudah harga pas, kualitasnya terjamin, Bu! Pembeli : Oh begitu, saya ambil yang ini saja. Penjual : Baik, Bu. Silahkan membayar di kasir. Terima kasih, Bu. Isi teks negosiasi tersebut adalah:",
    "o": [
     "Penjual dan pembeli bertemu dan berakhir tanpa kesepakatan.",
     "Pembeli dan penjual bertemu serta hanya tawar menawar saja.",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Transportasi umum di Taiwan aman, handal dan efisien. Berikut ini termasuk alat transportasiumum di Taiwan, kecuali:",
+   "q": "Transportasi umum di Taiwan aman, handal dan efisien. Berikut ini termasuk alat transportasi umum di Taiwan, kecuali:",
    "o": [
     "Kereta Api",
     "Bis",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Berwisata ke pantai merupakan pilihan yang tepat dan menyenangkan untuk liburan. Aktivitasyang biasanya dilakukan saat liburan di pantai, kecuali:",
+   "q": "Berwisata ke pantai merupakan pilihan yang tepat dan menyenangkan untuk liburan. Aktivitas yang biasanya dilakukan saat liburan di pantai, kecuali:",
    "o": [
     "Berenang",
     "Berjemur",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Sikap perilaku seseorang yang menunjukkan baik hati, manis tutur kata, suka bergaul danmenyenangkan dalam pergaulan, suka membantu, dan suka tersenyum adalah:",
+   "q": "Sikap perilaku seseorang yang menunjukkan baik hati, manis tutur kata, suka bergaul dan menyenangkan dalam pergaulan, suka membantu, dan suka tersenyum adalah:",
    "o": [
     "Ramah",
     "Tertib",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ kamu berwisata di Taiwan?B: Saya menghabiskan waktu seminggu berwisata di Taiwan .Kata yang tepat untuk melengkapi kalimat tanya A adalah:",
+   "q": "A: ＿＿＿ kamu berwisata di Taiwan? B: Saya menghabiskan waktu seminggu berwisata di Taiwan .Kata yang tepat untuk melengkapi kalimat tanya A adalah:",
    "o": [
     "Dengan siapa",
     "Mengapa",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Steak ayam dan teh susu mutiara merupakan kombinasi makanan kecil yang paling klasik diTaiwan. Sambil minum, onde hitam (mutiara) yang ditambahkan ke dalam teh susu akanmendatangkan pengalaman baru pada lidah kita saat kita ＿＿＿ mutiara yang kenyal ini!",
+   "q": "Lengkapi kalimat di bawah ini! Steak ayam dan teh susu mutiara merupakan kombinasi makanan kecil yang paling klasik di Taiwan. Sambil minum, onde hitam (mutiara) yang ditambahkan ke dalam teh susu akan mendatangkan pengalaman baru pada lidah kita saat kita ＿＿＿ mutiara yang kenyal ini!",
    "o": [
     "mengeluarkan",
     "menyanyikan",
@@ -369,10 +369,10 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Demi mencegah wabah penyakit virus babi Afrika, dilarang membawa produk daging masuk keTaiwan. Manakah pernyataan berikut ini yang benar?",
+   "q": "Demi mencegah wabah penyakit virus babi Afrika, dilarang membawa produk daging masuk ke Taiwan. Manakah pernyataan berikut ini yang benar?",
    "o": [
     "Abon kambing bukan daging babi, jadi tidak termasuk dalam daftar larangan.",
-    "Tidak boleh membawa sendiri maka diganti dengan membeli produk daging via internet untukdikirim ke Taiwan.",
+    "Tidak boleh membawa sendiri maka diganti dengan membeli produk daging via internet untuk dikirim ke Taiwan.",
     "Rendang sapi bukan daging mentah, tidak akan menyebarkan virus.",
     "Segala jenis daging dalam bentuk apa pun tidak boleh dibawa ke Taiwan dengan cara apa pun."
    ],
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Ximending adalah pusat bergaul bagi kawula muda Taiwan. ＿＿＿ berburu kuliner danoleh-oleh, Anda bisa melihat berbagai macam atraksi khas Taiwan.",
+   "q": "Lengkapi kalimat di bawah ini! Ximending adalah pusat bergaul bagi kawula muda Taiwan. ＿＿＿ berburu kuliner dan oleh-oleh, Anda bisa melihat berbagai macam atraksi khas Taiwan.",
    "o": [
     "Karena",
     "Tetapi",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Kuliner khas Taiwan yang sangat berbeda dengan Indonesia mudah ditemukan di pasar malam.Anda bisa mencoba ＿＿＿ yang terkenal memiliki aroma tak sedap, tetapi justru menjadisantapan favorit.",
+   "q": "Lengkapi kalimat di bawah ini! Kuliner khas Taiwan yang sangat berbeda dengan Indonesia mudah ditemukan di pasar malam. Anda bisa mencoba ＿＿＿ yang terkenal memiliki aroma tak sedap, tetapi justru menjadi santapan favorit.",
    "o": [
     "ayam goreng",
     "jengkol balado",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Taipei 101 selalu menggelar pertunjukan kembang api pada perayaan tahun baru. Berikut adalahperlengkapan yang akan dibawa saat menghadiri acara kembang api, kecuali:",
+   "q": "Taipei 101 selalu menggelar pertunjukan kembang api pada perayaan tahun baru. Berikut adalah perlengkapan yang akan dibawa saat menghadiri acara kembang api, kecuali:",
    "o": [
     "jas hujan atau payung.",
     "jaket dan topi karena pada saat itu Taiwan sedang dalam suasana musim dingin.",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "MRT merupakan moda transportasi yang paling praktis dan nyaman di Taipei dan Kaohsiung.Berikut adalah pernyataan tentang MRT yang benar, kecuali:",
+   "q": "MRT merupakan moda transportasi yang paling praktis dan nyaman di Taipei dan Kaohsiung. Berikut adalah pernyataan tentang MRT yang benar, kecuali:",
    "o": [
     "Tidak boleh merokok di dalam stasiun MRT.",
     "Diperbolehkan makan dan minum di dalam kereta MRT.",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Taman Nasional Taroko mempunyai nuansa alam yang sangat indah dan wajib dikunjungi. Tiketmasuk ke Taman Nasional Taroko ＿＿＿ alias tanpa dipungut biaya.",
+   "q": "Lengkapi kalimat di bawah ini! Taman Nasional Taroko mempunyai nuansa alam yang sangat indah dan wajib dikunjungi. Tiket masuk ke Taman Nasional Taroko ＿＿＿ alias tanpa dipungut biaya.",
    "o": [
     "gratis",
     "mahal",
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
     "Segera melapor ke polisi.",
     "Segera memesan tiket yang baru.",
     "Segera melapor ke maskapai penerbangan untuk menunda penerbangan.",
-    "Tidak perlu melakukan apa-apa karena semua data tersimpan dan tersambung di databasemaskapai penerbangan."
+    "Tidak perlu melakukan apa-apa karena semua data tersimpan dan tersambung di database maskapai penerbangan."
    ],
    "a": 3,
    "exp": "✅ (D) 電子機票（e-ticket）的訂位紀錄存在航空公司資料庫中，紙本列印遺失不影響權益，憑護照即可辦理報到，無須特別處理。\n❌ (A) 電子機票遺失並非刑案，不需報警。\n❌ (B) 重新訂票等於多付一次票款，毫無必要。\n❌ (C) 更沒有理由因此要求延後班機。\n📚 出處：航空票務常識—電子機票（e-ticket）性質"
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Pemandu Wisata: Bapak kelihatan capai hari ini. Ada apa?Pak Yono: Kepalaku pusing dan badanku sedikit panas.Pemandu Wisata: Mungkin Bapak kena ＿＿＿ . Sebaiknya saya menemani Bapak ke ＿＿＿ danminta disuntik.",
+   "q": "Pemandu Wisata: Bapak kelihatan capai hari ini. Ada apa? Pak Yono: Kepalaku pusing dan badanku sedikit panas. Pemandu Wisata: Mungkin Bapak kena ＿＿＿ . Sebaiknya saya menemani Bapak ke ＿＿＿ danminta disuntik.",
    "o": [
     "flu, dokter",
     "fungsi, doktor",
@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "q": "Sebutkan tugas dari pramuwisata!",
    "o": [
     "Meminta uang tips dari pengunjung.",
-    "Memberikan petunjuk dan penjelasan mengenai jadwal tur dan objek wisata yang akandikunjungi.",
+    "Memberikan petunjuk dan penjelasan mengenai jadwal tur dan objek wisata yang akan dikunjungi.",
     "Meminta wisatawan untuk membeli barang di toko tertentu.",
     "Mengatur jenis makanan tanpa menghiraukan pantangan atau kebutuhan wisatawan."
    ],
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Sifat Mirna yang ＿＿＿ , suka memandang rendah orang lain membuat Mirna dijauhiteman-temannya.",
+   "q": "Sifat Mirna yang ＿＿＿ , suka memandang rendah orang lain membuat Mirna dijauhi teman-temannya.",
    "o": [
     "angkuh",
     "baik hati",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Perpustakaan sekolah menyediakan buku referensi dan buku bacaan penunjang pelajaran. Bukureferensi biasanya digunakan untuk pembelajaran di kelas. Sedangkan buku penunjang digunakanuntuk memperkaya wawasan siswa. Para siswa bebas memilih sesuai dengan kebutuhannya.Makna kata referensi pada kalimat di atas adalah:",
+   "q": "Perpustakaan sekolah menyediakan buku referensi dan buku bacaan penunjang pelajaran. Buku referensi biasanya digunakan untuk pembelajaran di kelas. Sedangkan buku penunjang digunakan untuk memperkaya wawasan siswa. Para siswa bebas memilih sesuai dengan kebutuhannya. Makna kata referensi pada kalimat di atas adalah:",
    "o": [
     "Pelengkap",
     "Pendamping",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Wisata budaya dan kuliner bisa dilakukan di Bopiliao Historical Block karena",
+   "q": "Lengkapi kalimat di bawah ini! Wisata budaya dan kuliner bisa dilakukan di Bopiliao Historical Block karena",
    "o": [
     "banyak toko buku di sekitarnya.",
     "banyak pasar swalayan dan toserba di sekitarnya.",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Menurut data statistik Kementerian Ketenagakerjaan, hingga akhir November 2017, pekerjamigran asing yang bekerja di Taiwan mencapai angka 670 ribu orang, di antaranya 260 ribu orangberasal dari Indonesia, dan 90% diantaranya adalah Muslim. Pernyataan yang sesuai denganparagraf di atas adalah:",
+   "q": "Menurut data statistik Kementerian Ketenagakerjaan, hingga akhir November 2017, pekerja migran asing yang bekerja di Taiwan mencapai angka 670 ribu orang, di antaranya 260 ribu orang berasal dari Indonesia, dan 90% diantaranya adalah Muslim. Pernyataan yang sesuai dengan paragraf di atas adalah:",
    "o": [
     "Tidak ada pekerja migran yang berasal dari Indonesia.",
     "Pekerja migran asal Indonesia mencapai 90% dari seluruh pekerja migran asing di Taiwan.",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Menyaksikan kota Taipei dari Elephant Hill adalah sesuatu hal yang menyenangkan. ＿＿＿ tanggamenuju ke bukit dan daerah pegunungan sudah rapi, tetapi butuh tenaga ekstra bagi turis yangjarang berolahraga. Jangan lupa untuk ＿＿＿ air minum yang cukup.",
+   "q": "Lengkapi kalimat di bawah ini! Menyaksikan kota Taipei dari Elephant Hill adalah sesuatu hal yang menyenangkan. ＿＿＿ tanggamenuju ke bukit dan daerah pegunungan sudah rapi, tetapi butuh tenaga ekstra bagi turis yang jarang berolahraga. Jangan lupa untuk ＿＿＿ air minum yang cukup.",
    "o": [
     "Meski, menyiapkan",
     "Selain, meminum",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Dalam kehidupan sehari-hari, masyarakat Indonesia lebih mengenal istilah guide ＿＿＿ pemanduwisata maupun pramuwisata.",
+   "q": "Lengkapi kalimat di bawah ini! Dalam kehidupan sehari-hari, masyarakat Indonesia lebih mengenal istilah guide ＿＿＿ pemanduwisata maupun pramuwisata.",
    "o": [
     "untuk",
     "maka",
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Pramuwisata yang baik seharusnya memahami ＿＿＿ wisatawan dan berupaya meyakinkanwisatawan agar mematuhi hukum, peraturan, adat kebiasaan yang berlaku dan ikut melestarikanobjek wisata.",
+   "q": "Lengkapi kalimat di bawah ini! Pramuwisata yang baik seharusnya memahami ＿＿＿ wisatawan dan berupaya meyakinkan wisatawan agar mematuhi hukum, peraturan, adat kebiasaan yang berlaku dan ikut melestarikan objek wisata.",
    "o": [
     "wasiat",
     "persembunyian",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Pramuwisata seharusnya menghindari timbulnya pembicaraan yang mengundang ＿＿＿ mengenaiagama, ras dan politik negara asal wisatawan.",
+   "q": "Lengkapi kalimat di bawah ini! Pramuwisata seharusnya menghindari timbulnya pembicaraan yang mengundang ＿＿＿ mengenaiagama, ras dan politik negara asal wisatawan.",
    "o": [
     "perdebatan",
     "sosialisasi",
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "type": "single",
    "q": "Seandainya wisatawan sakit di perjalanan, berikut adalah tindakan yang harus dilakukan, kecuali:",
    "o": [
-    "Tanyakan apakah yang bersangkutan membawa atau harus minum obat tertentu untukmeredakan sakitnya.",
+    "Tanyakan apakah yang bersangkutan membawa atau harus minum obat tertentu untuk meredakan sakitnya.",
     "Berikan pertolongan pertama.",
     "Berikan obat tidur untuk istirahat.",
     "Apabila sakitnya memburuk, segera merujuk ke rumah sakit terdekat."
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Taiwan kini makin gencar promosikan wisata muslim. ＿＿＿ tidak sulit menemukan makananhalal, ＿＿＿ terdapat tempat beribadah di berbagai spot wisata.",
+   "q": "Lengkapi kalimat di bawah ini! Taiwan kini makin gencar promosikan wisata muslim. ＿＿＿ tidak sulit menemukan makanan halal, ＿＿＿ terdapat tempat beribadah di berbagai spot wisata.",
    "o": [
     "Di dalam, tidak",
     "Sedangkan, karena",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Banyak orang tidak menyadari bahwa menjaga kebersihan tubuh dapat mengurangi resiko terkenapenyakit berbahaya. Sebagian besar penyakit yang diderita manusia, sebenarnya dapat dicegahdengan menjaga kebersihan diri secara menyeluruh, secara teratur dan berkesinambungan. Maknakata berkesinambungan adalah:",
+   "q": "Banyak orang tidak menyadari bahwa menjaga kebersihan tubuh dapat mengurangi resiko terkena penyakit berbahaya. Sebagian besar penyakit yang diderita manusia, sebenarnya dapat dicegah dengan menjaga kebersihan diri secara menyeluruh, secara teratur dan berkesinambungan. Makna kata berkesinambungan adalah:",
    "o": [
     "Bertahap",
     "Bertolak belakang",
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Kegagalan-kegagalan yang pernah aku alami tidak membuat hatiku ciut, aku tetap berusaha. Pucukdicinta ulam tiba, suatu hari kakak sepupu datang dan menawarkan kerja sama untuk membukatoko pakaian, kita mulai dengan kecil-kecilan, tidak disangka upaya kita tidak sia-sia, usaha inimenuai hasil yang gemilang. Watak dari tokoh aku dalam cerita tersebut adalah:",
+   "q": "Kegagalan-kegagalan yang pernah aku alami tidak membuat hatiku ciut, aku tetap berusaha. Pucuk dicinta ulam tiba, suatu hari kakak sepupu datang dan menawarkan kerja sama untuk membuka toko pakaian, kita mulai dengan kecil-kecilan, tidak disangka upaya kita tidak sia-sia, usaha ini menuai hasil yang gemilang. Watak dari tokoh aku dalam cerita tersebut adalah:",
    "o": [
     "Romantis",
     "Hemat",
@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Dalam menghadapi keluhan turis, pramuwisata harus dapat menangani secara arif dan bijaksanadengan menggunakan prinsip-prinsip berikut, kecuali:",
+   "q": "Dalam menghadapi keluhan turis, pramuwisata harus dapat menangani secara arif dan bijaksana dengan menggunakan prinsip-prinsip berikut, kecuali:",
    "o": [
     "mendengarkan",
     "memahami",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Rina adalah anak yang rajin .... Doni adalah anak yang pemalas.Kata konjungsi yang tepat untuk kalimat di atas adalah:",
+   "q": "Rina adalah anak yang rajin .... Doni adalah anak yang pemalas. Kata konjungsi yang tepat untuk kalimat di atas adalah:",
    "o": [
     "atau",
     "sedangkan",
@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Salah satu ＿＿＿ terpopuler bagi para wisatawan yang berlibur ke Taiwan adalah nastar yangbagian luarnya renyah, isinya lembut dan berbau harum nenas.",
+   "q": "Lengkapi kalimat di bawah ini! Salah satu ＿＿＿ terpopuler bagi para wisatawan yang berlibur ke Taiwan adalah nastar yang bagian luarnya renyah, isinya lembut dan berbau harum nenas.",
    "o": [
     "buah nenas",
     "buah tangan",
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Ketika tidak menemukan makanan halal bagi turis muslim, makanan ＿＿＿ bisa menjadi pilihanalternatif yang baik.",
+   "q": "Lengkapi kalimat di bawah ini! Ketika tidak menemukan makanan halal bagi turis muslim, makanan ＿＿＿ bisa menjadi pilihan alternatif yang baik.",
    "o": [
     "vitamin",
     "ringan",
@@ -805,7 +805,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Mi kuah sapi adalah salah satu makanan merakyat Taiwan. Setiap toko mengasah otak dalammengejar pembuatan mi kuah sapi yang sangat enak. Arti kalimat terakhir adalah:",
+   "q": "Mi kuah sapi adalah salah satu makanan merakyat Taiwan. Setiap toko mengasah otak dalam mengejar pembuatan mi kuah sapi yang sangat enak. Arti kalimat terakhir adalah:",
    "o": [
     "Otak sapi diasah untuk membuat mi kuah sapi yang sangat enak.",
     "Kunci keenakan mi kuah sapi pada otak.",
@@ -819,7 +819,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Untuk menikmati sunset dan seafood di Fisherman's wharf, Anda perlu membeli tiketkapal feri di ＿＿＿ dermaga Tamsui.",
+   "q": "Lengkapi kalimat di bawah ini! Untuk menikmati sunset dan seafood di Fisherman's wharf, Anda perlu membeli tiket kapal feri di ＿＿＿ dermaga Tamsui.",
    "o": [
     "loket",
     "Fort San Domingo",
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Turis mancanegara akan tiba di ＿＿＿ internasional Taoyuan pada pukul delapan malam.",
+   "q": "Lengkapi kalimat di bawah ini! Turis mancanegara akan tiba di ＿＿＿ internasional Taoyuan pada pukul delapan malam.",
    "o": [
     "loket",
     "bandara",
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Tina suka membaca buku.Tina menjadi berpengetahuan luas.Penggabungan dua kalimat di atas yang tepat adalah:",
+   "q": "Tina suka membaca buku. Tina menjadi berpengetahuan luas. Penggabungan dua kalimat di atas yang tepat adalah:",
    "o": [
     "Tina suka membaca buku sehingga ia menjadi berpengetahuan luas.",
     "Tina suka membaca buku meskipun ia menjadi berpengetahuan luas.",
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Kawasan wisata Gunung Alishan termasuk dalam denah “Wisata Ramah Muslim”. Beberaparestoran di sana mendapat sertifikasi ＿＿＿ dari Asosiasi Muslim Taiwan yang berpusat diMasjid Besar Taipei.",
+   "q": "Lengkapi kalimat di bawah ini! Kawasan wisata Gunung Alishan termasuk dalam denah “Wisata Ramah Muslim”. Beberapa restoran di sana mendapat sertifikasi ＿＿＿ dari Asosiasi Muslim Taiwan yang berpusat di Masjid Besar Taipei.",
    "o": [
     "ujian",
     "pujian",
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Standar kesehatan yang tinggi, harga barang yang masuk akal, transportasi yang praktis dan pusatperbelanjaan yang menarik membuat Taiwan menjadi sebuah objek yang pantas untuk ＿＿＿ .",
+   "q": "Lengkapi kalimat di bawah ini! Standar kesehatan yang tinggi, harga barang yang masuk akal, transportasi yang praktis dan pusat perbelanjaan yang menarik membuat Taiwan menjadi sebuah objek yang pantas untuk ＿＿＿ .",
    "o": [
     "wisata subak",
     "wisata salju",
@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Pak Tani bekerja begitu keras. Ia nampak bermandikan keringat dibawah terik matahari.Makna kata bermandikan pada kalimat di atas adalah:",
+   "q": "Pak Tani bekerja begitu keras. Ia nampak bermandikan keringat dibawah terik matahari. Makna kata bermandikan pada kalimat di atas adalah:",
    "o": [
     "Menyiramkan tubuhnya dengan.",
     "Mengeluarkan banyak.",
@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Penggemar fotografi bisa ＿＿＿ gawai fotografi terkini maupun edisi kolektor pada CameraStreet yang mempunyai nama resmi Bo-ai Road yang tidak jauh dari Ximending.",
+   "q": "Lengkapi kalimat di bawah ini! Penggemar fotografi bisa ＿＿＿ gawai fotografi terkini maupun edisi kolektor pada Camera Street yang mempunyai nama resmi Bo-ai Road yang tidak jauh dari Ximending.",
    "o": [
     "menemukan",
     "ditemukan",
@@ -917,7 +917,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Gunung Alishan merupakan salah satu objek wisata yang bagus untuk melihat matahari terbitdan ＿＿＿ awan di Taiwan.",
+   "q": "Lengkapi kalimat di bawah ini! Gunung Alishan merupakan salah satu objek wisata yang bagus untuk melihat matahari terbit dan ＿＿＿ awan di Taiwan.",
    "o": [
     "lampu",
     "minyak",
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Informasi yang dibutuhkan oleh pramuwisata haruslah digali dari sumber-sumber yangbenar-benar relevan dan dapat dipercaya ＿＿＿ informasi yang didapat benar-benar berkualitasdan memberikan manfaat ＿＿＿ diharapkan.",
+   "q": "Lengkapi kalimat di bawah ini! Informasi yang dibutuhkan oleh pramuwisata haruslah digali dari sumber-sumber yang benar-benar relevan dan dapat dipercaya ＿＿＿ informasi yang didapat benar-benar berkualitas dan memberikan manfaat ＿＿＿ diharapkan.",
    "o": [
     "karena, seperti",
     "sehingga, sebagaimana",
@@ -961,9 +961,9 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "type": "single",
    "q": "Kalimat manakah yang berkaitan dengan pariwisata?",
    "o": [
-    "Taiwan adalah salah satu dari sedikit negara yang masih menggunakan karakter Cina tradisionaldalam tulisan.",
-    "Di Taiwan, truk sampah dilengkapi dengan musik Für Elise nya Beethoven untuk mengundangorang membawa sampahnya ke truk.",
-    "Taiwan mempunyai banyak museum bersejarah yang besar dan kaya, yang menarik banyak turisberkumpul dan melihat koleksi permata, lukisan dan patung dari banyak dinasti.",
+    "Taiwan adalah salah satu dari sedikit negara yang masih menggunakan karakter Cina tradisional dalam tulisan.",
+    "Di Taiwan, truk sampah dilengkapi dengan musik Für Elise nya Beethoven untuk mengundang orang membawa sampahnya ke truk.",
+    "Taiwan mempunyai banyak museum bersejarah yang besar dan kaya, yang menarik banyak turis berkumpul dan melihat koleksi permata, lukisan dan patung dari banyak dinasti.",
     "Banyak orang menggunakan payung untuk menghindari sengatan sinar matahari di Taiwan."
    ],
    "a": 2,
@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Salah satu jenis jajanan pasar malam khas Taiwan adalah omelet tiram yang ＿＿＿ dari telur,selada, tepung ubi dan tiram segar.",
+   "q": "Lengkapi kalimat di bawah ini! Salah satu jenis jajanan pasar malam khas Taiwan adalah omelet tiram yang ＿＿＿ dari telur,selada, tepung ubi dan tiram segar.",
    "o": [
     "dibuat",
     "dikukus",
@@ -987,12 +987,12 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Wisatawan mempercayakan aktivitasnya kepada pramuwisata. Karena itu, pramuwisata harus ＿＿＿ .",
+   "q": "Lengkapi kalimat di bawah ini! Wisatawan mempercayakan aktivitasnya kepada pramuwisata. Karena itu, pramuwisata harus ＿＿＿ .",
    "o": [
     "memanfaatkan ketidaktahuan wisatawan untuk mengail keuntungan",
     "menaikkan harga barang yang dibeli wisatawan",
     "memaksa untuk memberikan imbalan lebih",
-    "menemani, mengarahkan, membimbing dan memberikan saran yang baik kepada wisatawanKunjungan Wisatawan Mancanegara ke Taiwan Terus Meningkat,"
+    "menemani, mengarahkan, membimbing dan memberikan saran yang baik kepada wisatawan Kunjungan Wisatawan Mancanegara ke Taiwan Terus Meningkat,"
    ],
    "a": 3,
    "exp": "✅ (D) 旅客把行程託付給導遊，導遊理應陪同、引導、帶領並提供良好建議，這是受託者應盡的責任。\n❌ (A) 利用旅客不熟悉當地而牟利，是嚴重的職業失德。\n❌ (B) 哄抬旅客購物價格同屬詐欺行為。\n❌ (C) 強索額外報酬違反導遊人員管理規則。\n📚 出處：導遊職業倫理—誠信與受託義務"
@@ -1076,7 +1076,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Menilik peningkatan jumlah wisatawan yang berkunjung ke Taiwan pada tulisan di atas,pernyataan yang benar adalah:",
+   "q": "Menilik peningkatan jumlah wisatawan yang berkunjung ke Taiwan pada tulisan di atas, pernyataan yang benar adalah:",
    "o": [
     "Yang meningkat 30% adalah wisatawan dari Indonesia.",
     "Yang meningkat 30% adalah wisatawan dari Asia Tenggara.",
@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "o": [
     "Malaysia dan Indonesia menjadi negara penyumbang wisatawan muslim terbanyak bagi Taiwan.",
     "Judul dari tulisan di atas adalah “Lima Destinasi Wisata di Taiwan”.",
-    "Dalam tulisan disebutkan dengan jelas berapa jumlah wisatawan muslim yang berkunjung keTaiwan pada tahun 2017.",
+    "Dalam tulisan disebutkan dengan jelas berapa jumlah wisatawan muslim yang berkunjung ke Taiwan pada tahun 2017.",
     "Taiwan adalah negara muslim karena populasi muslimnya kurang dari 2%."
    ],
    "a": 0,

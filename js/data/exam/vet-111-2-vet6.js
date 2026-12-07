@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "調查收容所的犬隻去勢與生理性尿失禁（PUI）的比例後得知，犬隻去勢與罹患PUI的相對危險比（relativerisk）是14.95，若罹患PUI的犬隻去勢的比例是82.9%，依此推估由去勢造成PUI的群體可歸因百分比（population attributable proportion）為多少？",
+   "q": "調查收容所的犬隻去勢與生理性尿失禁（PUI）的比例後得知，犬隻去勢與罹患PUI的相對危險比（relative risk）是14.95，若罹患PUI的犬隻去勢的比例是82.9%，依此推估由去勢造成PUI的群體可歸因百分比（population attributable proportion）為多少？",
    "o": [
     "77%",
     "93%",

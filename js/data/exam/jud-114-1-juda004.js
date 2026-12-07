@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['jud-114-1-juda004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "After I submitted the receipt, the company agreed to ＿＿＿ me for the travel expenses incurred during thebusiness trip.",
+   "q": "After I submitted the receipt, the company agreed to ＿＿＿ me for the travel expenses incurred during the business trip.",
    "o": [
     "subtract",
     "reimburse",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['jud-114-1-juda004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The team members worked together to ＿＿＿ their efforts, each contributing their skills and expertise toachieve a common goal efficiently and effectively.",
+   "q": "The team members worked together to ＿＿＿ their efforts, each contributing their skills and expertise to achieve a common goal efficiently and effectively.",
    "o": [
     "diminish",
     "divide",
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['jud-114-1-juda004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "The imminent threat of a thunderstorm ＿＿＿ us to quickly gather our belongings and seek shelter indoorsbefore the rain started pouring down.",
+   "q": "The imminent threat of a thunderstorm ＿＿＿ us to quickly gather our belongings and seek shelter indoors before the rain started pouring down.",
    "o": [
     "promoted",
     "prompted",

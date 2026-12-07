@@ -394,7 +394,7 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "重置位（remount）調整全口義齒以達到平衡性咬合的過程中，於側方運動時發現平衡側（balancingside）沒有平衡咬觸，則應調整下列何處？",
+   "q": "重置位（remount）調整全口義齒以達到平衡性咬合的過程中，於側方運動時發現平衡側（balancing side）沒有平衡咬觸，則應調整下列何處？",
    "o": [
     "工作側（working side）上顎的腭側咬頭",
     "工作側下顎的頰側咬頭",
@@ -827,7 +827,7 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt3'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "製作與選擇局部活動義齒的精密附連體時，下列敘述何者錯誤？①使用冠內附連體（intracoronalattachment）可以不需要連接支柱牙也不需要修磨太多的牙齒 ②冠內附連體中的雌部（female part）可以不受空間限制 ③冠內附連體具有美觀、不易塞食物與力量會沿著牙齒長軸 ④需要使用冠外附連體（extracoronal attachment）時，建議支柱牙能夠與鄰接牙相連，減少支柱牙傾斜的可能性⑤minidarbo attachment 屬於冠外附連體中的一種，使用時咬合高度 4 mm 即足夠",
+   "q": "製作與選擇局部活動義齒的精密附連體時，下列敘述何者錯誤？①使用冠內附連體（intracoronal attachment）可以不需要連接支柱牙也不需要修磨太多的牙齒 ②冠內附連體中的雌部（female part）可以不受空間限制 ③冠內附連體具有美觀、不易塞食物與力量會沿著牙齒長軸 ④需要使用冠外附連體（extracoronal attachment）時，建議支柱牙能夠與鄰接牙相連，減少支柱牙傾斜的可能性⑤minidarbo attachment 屬於冠外附連體中的一種，使用時咬合高度 4 mm 即足夠",
    "o": [
     "①②⑤",
     "②③④",
@@ -912,7 +912,7 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt3'] = {
    "type": "single",
    "q": "關於各種局部活動義齒適合的咬合接觸與關係，下列敘述何者錯誤？",
    "o": [
-    "自然牙齒支撐的局部活動義齒（tooth-supported RPD），咬合目標要朝向互相保護性咬合（mutuallyprotected occlusion）",
+    "自然牙齒支撐的局部活動義齒（tooth-supported RPD），咬合目標要朝向互相保護性咬合（mutually protected occlusion）",
     "上顎雙側遠伸性局部義齒（distal extension RPD）離心運動時，只需要工作側有均勻一致的接觸，不需要平衡側的接觸",
     "若一副活動義齒與全口義齒對咬時，雙側平衡性咬合運動（bilateral balanced occlusion）是必須的",
     "下顎單側遠伸性局部義齒離心運動時，不需要平衡側有均勻一致的接觸"

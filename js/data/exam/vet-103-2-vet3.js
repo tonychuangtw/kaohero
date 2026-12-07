@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['vet-103-2-vet3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "依照急性骨髓性白血病之診斷分類，某米格魯犬之骨髓胚細胞占有核細胞總數（all nucleated cells，ANCs）之20％以上，2％之胚細胞為chloroacetateesterase染色陽性，30％胚細胞是CD13和CD33陽性，該犬為下列何種白血病？",
+   "q": "依照急性骨髓性白血病之診斷分類，某米格魯犬之骨髓胚細胞占有核細胞總數（all nucleated cells，ANCs）之20％以上，2％之胚細胞為chloroacetate esterase染色陽性，30％胚細胞是CD13和CD33陽性，該犬為下列何種白血病？",
    "o": [
     "急性未分化型白血病",
     "急性最低度分化骨髓胚細胞性白血病",

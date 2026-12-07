@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['psy-102-1-psya002'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "依據 A. Harvey 等人之理論，下列那兩種思考歷程，是已證實屬於跨診斷取向的重要歷程（definitetransdiagnostic processes）？",
+   "q": "依據 A. Harvey 等人之理論，下列那兩種思考歷程，是已證實屬於跨診斷取向的重要歷程（definite transdiagnostic processes）？",
    "o": [
     "正負向後設認知信念（positive and negative metacognitive beliefs）與思考壓抑（thought suppression）",
     "重覆性思考（recurrent thinking）與來源監控異常（Deficits in source monitoring）",
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['psy-102-1-psya002'] = {
     "基因於此類人格疾患扮演重要角色",
     "基因與此類人格疾患無關",
     "精神分裂症與此類人格疾患之間的關係並無定論",
-    "相較於妄想性人格疾患（paranoid personality disorder），基因在類分裂性人格疾患（schizoid personalitydisorder）扮演較重的角色"
+    "相較於妄想性人格疾患（paranoid personality disorder），基因在類分裂性人格疾患（schizoid personality disorder）扮演較重的角色"
    ],
    "a": 0
   },

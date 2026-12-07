@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b010'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在警察公共政策分析議題中，有以市場機制（解決問題）為中心的政策分析（mechanism-centeredpolicy analysis）取向，這其中包含政府失靈（government failure）的現象。Weimer & Vining 曾提出造成政府失靈的原因，下列何者不是他們所提出的問題？",
+   "q": "在警察公共政策分析議題中，有以市場機制（解決問題）為中心的政策分析（mechanism-centered policy analysis）取向，這其中包含政府失靈（government failure）的現象。Weimer & Vining 曾提出造成政府失靈的原因，下列何者不是他們所提出的問題？",
    "o": [
     "直接民主",
     "代議政府",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b010'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Sherman 等人針對見警率效能進行名為「Minneapolis 市熱點巡邏實驗」（Minneapolis Hot SpotsPatrol Experiment）的實證檢驗。關於該實驗的研究結果，下列敘述何者錯誤？",
+   "q": "Sherman 等人針對見警率效能進行名為「Minneapolis 市熱點巡邏實驗」（Minneapolis Hot Spots Patrol Experiment）的實證檢驗。關於該實驗的研究結果，下列敘述何者錯誤？",
    "o": [
     "警察如果頻繁且隨機在不同熱點之間輪換巡邏，犯罪預防效果較佳",
     "如果長時間在同一熱點內巡邏，效果反而有限",

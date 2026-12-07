@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "平面板陣列影像偵檢器可分為直接偵測（direct detection）與間接偵測（indirectdetection），關於兩者間的差異，下列敘述何者錯誤？",
+   "q": "平面板陣列影像偵檢器可分為直接偵測（direct detection）與間接偵測（indirect detection），關於兩者間的差異，下列敘述何者錯誤？",
    "o": [
     "間接偵測需一層將X光轉換為可見光的物質，但直接偵測不需要",
     "間接偵測之影像需以雷射光激發讀出，但直接偵測不需要",

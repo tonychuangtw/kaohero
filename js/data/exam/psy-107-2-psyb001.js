@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['psy-107-2-psyb001'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Ayduk 等人（2002）指出人們回想被拒絕當時的情緒，若注意力放在冷的焦點（cool attentionalfocus），會有那項特徵？",
+   "q": "Ayduk 等人（2002）指出人們回想被拒絕當時的情緒，若注意力放在冷的焦點（cool attentional focus），會有那項特徵？",
    "o": [
     "感受到的憤怒程度較低",
     "被激發的敵意感較多",

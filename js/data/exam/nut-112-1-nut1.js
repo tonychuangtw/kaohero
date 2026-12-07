@@ -35,7 +35,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
    "type": "single",
    "q": "有關心臟週期（cardiac cycle）的敘述，下列何者錯誤？",
    "o": [
-    "等體積心室舒張期（isovolumetric ventricular relaxation）發生在心室血量射出期（ventricularejection）前",
+    "等體積心室舒張期（isovolumetric ventricular relaxation）發生在心室血量射出期（ventricular ejection）前",
     "心室血量射出期所射出的血量稱之為心搏血量（stroke volume）",
     "動脈切跡（dicrotic notch）發生在心室舒張早期",
     "心室血量射出後所剩餘的血量稱之為收縮末期血量（end-systolic volume）"
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下 列 何種 胺 基 酸 不 會 參 與人體 內嘌呤 核苷 酸（purine nucleotides ） 的 生合成作 用 （ de novosynthesis）？",
+   "q": "下 列 何種 胺 基 酸 不 會 參 與人體 內嘌呤 核苷 酸（purine nucleotides ） 的 生合成作 用 （ de novo synthesis）？",
    "o": [
     "天門冬胺酸（aspartate）",
     "半胱胺酸（cysteine）",

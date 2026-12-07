@@ -38,7 +38,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent4'] = {
     "疤痕組織摸起來硬硬的，是因為缺乏彈性纖維的關係",
     "為了減少三度燒傷所引起的疤痕攣縮，可以皮膚移植改善",
     "異物與壞死組織的存在、傷口缺氧、傷口張力太大都會干擾傷口癒合",
-    "表皮化的過程中，當一端的表皮細胞接觸另一端的表皮細胞即停止migration的現象稱為airinhibition"
+    "表皮化的過程中，當一端的表皮細胞接觸另一端的表皮細胞即停止migration的現象稱為air inhibition"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤在此。上皮細胞相遇即停止移行的現象稱為「接觸抑制（contact inhibition）」，不是 air inhibition。\n❌ (A) 正確。疤痕組織以膠原為主而缺乏彈性纖維，因此質地硬。\n❌ (B) 正確。植皮可有效減少三度燒傷的疤痕攣縮。\n❌ (C) 正確。異物、壞死組織、缺氧與張力都會妨礙癒合。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，傷口癒合章節"
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "一般來說，下列何種顳顎關節疾病必須用手術方法來治療？①囊內骨性關節黏連（intracapsularbony ankylosis） ②類風濕性關節炎（rheumatoid arthritis）",
+   "q": "一般來說，下列何種顳顎關節疾病必須用手術方法來治療？①囊內骨性關節黏連（intracapsular bony ankylosis） ②類風濕性關節炎（rheumatoid arthritis）",
    "o": [
     "只有①",
     "只有②",
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "一位22歲男性患者之環口X光顯示兩側下顎臼齒下方有周界清晰之放射線透性（radiolucent）影像（圖A如箭頭標示），兩側上顎竇亦有放射線不透性（radiopaque）影像，手術發現此病變為齒源性角化囊腫（odontogenic keratocysts）；進一步檢查發現中面部有一潰瘍病變（圖B），腳掌有許多黑色凹點病灶（圖C），臉部呈現眼距過寬，頭部X光可見大腦鐮鈣化（calcification of falxcerebri）（圖D），胸部X光片可見到分歧肋骨（bifid ribs）。根據這些特徵，下列何診斷較可能？",
+   "q": "一位22歲男性患者之環口X光顯示兩側下顎臼齒下方有周界清晰之放射線透性（radiolucent）影像（圖A如箭頭標示），兩側上顎竇亦有放射線不透性（radiopaque）影像，手術發現此病變為齒源性角化囊腫（odontogenic keratocysts）；進一步檢查發現中面部有一潰瘍病變（圖B），腳掌有許多黑色凹點病灶（圖C），臉部呈現眼距過寬，頭部X光可見大腦鐮鈣化（calcification of falx cerebri）（圖D），胸部X光片可見到分歧肋骨（bifid ribs）。根據這些特徵，下列何診斷較可能？",
    "o": [
     "Gardner syndrome",
     "Nevoid basal cell Carcinoma Syndrome",

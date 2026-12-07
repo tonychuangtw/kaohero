@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "肺泡氧分壓（alveolar oxygen partial pressure）與下列何者有關？①肺泡通氣量（alveolar ventilation） ②組織細胞耗氧量（oxygen consumption） ③吸入氧分壓（partial oxygen pressure） ④呼吸交換比（respiratory exchangeratio, R） ⑤體溫壓力飽和度（BTPS）",
+   "q": "肺泡氧分壓（alveolar oxygen partial pressure）與下列何者有關？①肺泡通氣量（alveolar ventilation） ②組織細胞耗氧量（oxygen consumption） ③吸入氧分壓（partial oxygen pressure） ④呼吸交換比（respiratory exchange ratio, R） ⑤體溫壓力飽和度（BTPS）",
    "o": [
     "僅②③⑤",
     "僅①③④⑤",
@@ -884,7 +884,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "有一 33 歲的男性病患因胸悶至醫院就醫，接受了動脈血氣體分析檢查，結果呈現：pH = 7.32，PaO2 = 80 mmHg，PaCO2 = 50 mm Hg，[HCO3⁻] = 25 mEq，下列何者最有可能是他的情況？",
+   "q": "有一 33 歲的男性病患因胸悶至醫院就醫，接受了動脈血氣體分析檢查，結果呈現：pH = 7.32，PaO2 = 80 mm Hg，PaCO2 = 50 mm Hg，[HCO3⁻] = 25 mEq，下列何者最有可能是他的情況？",
    "o": [
     "代謝性酸中毒",
     "慢性呼吸性酸中毒",

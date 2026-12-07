@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psya006'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "根據 Kring 等人（2014）對於強迫症與相關障礙症的暴露及儀式行為防止法（exposure and responseprevention）之敘述，下列何者正確？",
+   "q": "根據 Kring 等人（2014）對於強迫症與相關障礙症的暴露及儀式行為防止法（exposure and response prevention）之敘述，下列何者正確？",
    "o": [
     "先建立暴露層次表，患者一開始就接觸具有高威脅性的刺激，在暴露過程中，禁止患者去做儀式化行為",
     "先建立暴露層次表，患者先開始接觸較具威脅性的刺激，然後逐漸聚焦在較不具威脅性的刺激，直到完成暴露治療，在暴露過程中，禁止患者去做儀式化行為",
@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psya006'] = {
    "q": "有關各心理老化理論（theories of psychological aging）之敘述，下列何者錯誤？",
    "o": [
     "Erikson 的「心理社會發展階段論」奠基於自我（ego）之生涯發展（lifespan development）",
-    "Erikson 的「心理社會發展階段論」認為老年期要面對的是「統整與絕望（integrity versus despaircrisis）」的課題",
+    "Erikson 的「心理社會發展階段論」認為老年期要面對的是「統整與絕望（integrity versus despair crisis）」的課題",
     "Baltes 所提出的「選擇、最適化與補償（selection, optimization, and compensation）」理論，重視的是個人當下的「決策」，相對不重視個人之生命全期觀（lifespan perspective）",
     "依據 Schaie 與 Willis 提出之「認知階段論（stage theory of cognition）」，人到了 60 或 65 歲之後，會進入一個以「再整合（reintegration）」為核心之階段"
    ],

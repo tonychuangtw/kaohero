@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "王先生因酮酸血症（ketoacidosis）住院，入院時抽血檢查，Na⁺ 128 mmol/L，glucose 800 mg/dL，BUN 50mg/dL，其低血鈉屬於下列何種型態？",
+   "q": "王先生因酮酸血症（ketoacidosis）住院，入院時抽血檢查，Na⁺ 128 mmol/L，glucose 800 mg/dL，BUN 50 mg/dL，其低血鈉屬於下列何種型態？",
    "o": [
     "等張性（isotonic）",
     "高張性（hypertonic）",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "甲狀腺功能亢進（hyperthyroidism）病人使用warfarin，下列敘述何者正確？〔註：thyroid peroxidaseantibodies（TPOAb）；vitamin K-dependent coagulation factors（VKDCF）〕",
+   "q": "甲狀腺功能亢進（hyperthyroidism）病人使用warfarin，下列敘述何者正確？〔註：thyroid peroxidase antibodies（TPOAb）；vitamin K-dependent coagulation factors（VKDCF）〕",
    "o": [
     "其TPOAb會與warfarin競爭，warfarin albumin binding下降，較低劑量即可達目標INR",
     "其TPOAb會與warfarin競爭，warfarin albumin binding上升，須較高劑量以達目標INR",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "張女士33歲，有類風濕性關節炎。下列檢驗值中，那些可用於評估其疾病變化及藥品療效？①α-fetoprotein（AFP） ②carcinoembryonic antigen（CEA） ③C-reactive protein（CRP） ④erythrocytesedimentation rate（ESR）",
+   "q": "張女士33歲，有類風濕性關節炎。下列檢驗值中，那些可用於評估其疾病變化及藥品療效？①α-fetoprotein（AFP） ②carcinoembryonic antigen（CEA） ③C-reactive protein（CRP） ④erythrocyte sedimentation rate（ESR）",
    "o": [
     "①②",
     "①④",

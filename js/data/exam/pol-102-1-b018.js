@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "The Coast Guard informed the ＿＿＿ to take oil spill boom, oil sweeping, and skimming equipments tohandle the pollution.",
+   "q": "The Coast Guard informed the ＿＿＿ to take oil spill boom, oil sweeping, and skimming equipments to handle the pollution.",
    "o": [
     "National Fire Agency",
     "Department of Traffic and Transportation",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "The Coast Guard will ＿＿＿ its responsibilities to ensure the country's fishing rights in thearea, stressing that the islands are part of the Republic of China's territory.",
+   "q": "The Coast Guard will ＿＿＿ its responsibilities to ensure the country's fishing rights in the area, stressing that the islands are part of the Republic of China's territory.",
    "o": [
     "carry out",
     "carry away",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Coast guard: ＿＿＿ You are suspected of illegally ＿＿＿ into our territorial water for fishing. Please leave ourterritorial water immediately or you will be arrested.",
+   "q": "Coast guard: ＿＿＿ You are suspected of illegally ＿＿＿ into our territorial water for fishing. Please leave our territorial water immediately or you will be arrested.",
    "o": [
     "invading",
     "intruding",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Fishery resources have been ＿＿＿ in Taiwan in recent years. After the severe cold weather in Penghu inwinter, fish harvest has been far lower than the average before.",
+   "q": "Fishery resources have been ＿＿＿ in Taiwan in recent years. After the severe cold weather in Penghu in winter, fish harvest has been far lower than the average before.",
    "o": [
     "depleting",
     "increasing",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "The Central Weather Bureau has issued sea and land ＿＿＿ as Sakura was upgraded to a typhoon from atropical storm this morning.",
+   "q": "The Central Weather Bureau has issued sea and land ＿＿＿ as Sakura was upgraded to a typhoon from a tropical storm this morning.",
    "o": [
     "reports",
     "announcements",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "The president vowed to ＿＿＿ the nation's sovereignty and fishing rights as he presided overthe commissioning of two new ships of the Coast Guard Administration in southern Taiwan.",
+   "q": "The president vowed to ＿＿＿ the nation's sovereignty and fishing rights as he presided over the commissioning of two new ships of the Coast Guard Administration in southern Taiwan.",
    "o": [
     "fight",
     "combat",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "The ROC Coast Guard has made diligent efforts in preparing for the ＿＿＿ following the devastatingearthquake in Japan on March 11, 2011.",
+   "q": "The ROC Coast Guard has made diligent efforts in preparing for the ＿＿＿ following the devastating earthquake in Japan on March 11, 2011.",
    "o": [
     "turbulence",
     "tsunami",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Coast guard: Where is your current position?Answer:",
+   "q": "Coast guard: Where is your current position? Answer:",
    "o": [
     "Longitude 121 36 E Latitude 25 17 N",
     "Latitude 121 36 E Longitude 25 17 N",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "A 50-foot yacht found demolished offshore Sunday may have been destroyed in a ＿＿＿ with a largership.",
+   "q": "A 50-foot yacht found demolished offshore Sunday may have been destroyed in a ＿＿＿ with a larger ship.",
    "o": [
     "collapse",
     "collision",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "This is Captain Lin of Shin Shen No. 1 calling for rescue. We are experiencing a serious enginebreakdown and have been drifting.",
+   "q": "This is Captain Lin of Shin Shen No. 1 calling for rescue. We are experiencing a serious engine breakdown and have been drifting.",
    "o": [
     "Urgent, urgent.",
     "Emergency, emergency.",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Numerous ＿＿＿ advising equipments (e.g. Automatic Identification System (AIS) and automatic radarplotting aid (ARPA) ) are available on the bridge to avoid vessel collision.",
+   "q": "Numerous ＿＿＿ advising equipments (e.g. Automatic Identification System (AIS) and automatic radar plotting aid (ARPA) ) are available on the bridge to avoid vessel collision.",
    "o": [
     "command",
     "navigational",

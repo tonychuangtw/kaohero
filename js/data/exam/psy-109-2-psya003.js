@@ -110,7 +110,7 @@ window.APP_EXAM_PAPERS['psy-109-2-psya003'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "關於羅夏克墨漬測驗Exner's Comprehensive System中的知覺思考指數（Perceptual Thinking Index,PTI），下列敘述何者錯誤？",
+   "q": "關於羅夏克墨漬測驗Exner's Comprehensive System中的知覺思考指數（Perceptual Thinking Index, PTI），下列敘述何者錯誤？",
    "o": [
     "是由早期的思覺失調指數（Schizophrenia Index, SCZI）修訂而來",
     "並非設計用來診斷思覺失調症",

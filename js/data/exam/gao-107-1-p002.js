@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "AT&T said that it had reached an agreement with America’s biggest satellite television provider, DirecTV, ina ＿＿＿ worth almost $50 billion.",
+   "q": "AT&T said that it had reached an agreement with America’s biggest satellite television provider, DirecTV, in a ＿＿＿ worth almost $50 billion.",
    "o": [
     "motivation",
     "deal",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Our family trip to Yellow Stone National Park last summer is one of the most ＿＿＿ experiences in my life. Iwill never forget all the beautiful sceneries I saw there.",
+   "q": "Our family trip to Yellow Stone National Park last summer is one of the most ＿＿＿ experiences in my life. I will never forget all the beautiful sceneries I saw there.",
    "o": [
     "luxurious",
     "memorable",

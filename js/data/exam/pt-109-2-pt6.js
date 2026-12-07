@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "正常情況下，胸前導程R波的高度會由V1到V5漸次增加。下列何者不是R波進展不良（poor R waveprogression）的成因？",
+   "q": "正常情況下，胸前導程R波的高度會由V1到V5漸次增加。下列何者不是R波進展不良（poor R wave progression）的成因？",
    "o": [
     "前壁心肌梗塞",
     "慢性肺疾病",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "一位患有腦性麻痺的8歲學童在治療室評估時可以自行放手走10公尺，但在學校必須老師提供中度協助才能走到隔壁教室，下列那一個國際健康功能與身心障礙分類系統（International Classification of Functioning,Disability and Health）編碼最能敘述他在學校的行走功能？",
+   "q": "一位患有腦性麻痺的8歲學童在治療室評估時可以自行放手走10公尺，但在學校必須老師提供中度協助才能走到隔壁教室，下列那一個國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability and Health）編碼最能敘述他在學校的行走功能？",
    "o": [
     "d730.12",
     "d730.21",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不包括在應用國際健康功能與身心障礙分類系統（International Classification of Functioning, Disabilityand Health）架構所提出的六個“F-words”中？",
+   "q": "下列何者不包括在應用國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability and Health）架構所提出的六個“F-words”中？",
    "o": [
     "有趣（Fun）",
     "適能（Fitness）",

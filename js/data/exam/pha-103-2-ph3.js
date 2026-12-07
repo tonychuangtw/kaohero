@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "已知drug-A與drug-B皆主要經由為CYP2C9代謝，下圖分別為drug-A（左圖）與drug-B（右圖）經靜脈注射後，在CYP2C9 poor metabolizers（實線）及CYP2C9 extensivemetabolizers（虛線）的血中濃度圖。下列推論何者合理？",
+   "q": "已知drug-A與drug-B皆主要經由為CYP2C9代謝，下圖分別為drug-A（左圖）與drug-B（右圖）經靜脈注射後，在CYP2C9 poor metabolizers（實線）及CYP2C9 extensive metabolizers（虛線）的血中濃度圖。下列推論何者合理？",
    "o": [
     "drug-A為low extraction ratio 藥物",
     "drug-B為low extraction ratio 藥物",

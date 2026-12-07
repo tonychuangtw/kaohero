@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下顎雙側矢向分裂骨切開術（bilateral sagittal split osteotomy）引起下唇永久或暫時神經感覺異常（neurosensorydisturbance），最可能是下列何者受損？",
+   "q": "下顎雙側矢向分裂骨切開術（bilateral sagittal split osteotomy）引起下唇永久或暫時神經感覺異常（neurosensory disturbance），最可能是下列何者受損？",
    "o": [
     "顏面神經（facial nerve）",
     "下齒槽神經（inferior alveolar nerve）",
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent6'] = {
    "type": "single",
    "q": "關於腭擴張（palatal expansion）的敘述，下列何者正確？",
    "o": [
-    "交替快速腭擴張與收縮法（ALT-RAMEC）比傳統的上顎撐寬方式在臨床上對於橫向上的變化（transversechanges）有絕對的優勢",
+    "交替快速腭擴張與收縮法（ALT-RAMEC）比傳統的上顎撐寬方式在臨床上對於橫向上的變化（transverse changes）有絕對的優勢",
     "使用植體支持之腭擴張裝置（implant-supported expander）時，建議採取急速擴張的方式",
     "針對有睡眠呼吸中止的孩童，建議常規使用腭擴張來改善睡眠情形",
     "為防止後牙萌發，在長臉型有開咬傾向的病人，較適用有咬合面之黏著式（bonded-type）的顎擴張裝置"
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "對兒童看牙行為的的臨床分類，下列何者不是Wright（1975）所敘述的有潛力合作能力（potentiallycooperative）型態？",
+   "q": "對兒童看牙行為的的臨床分類，下列何者不是Wright（1975）所敘述的有潛力合作能力（potentially cooperative）型態？",
    "o": [
     "反抗型（defiant）",
     "膽怯型（timid）",
@@ -935,7 +935,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "美國醫學研究所（Institute of Medicine）指出，公共衛生的核心功能包含：評估（assessment）、發展政策（policy development）、確保（assurance）。美國各州及特區牙醫主管學會（Association of State andTerritorial Dental Directors, ASTDD）依此3類核心功能，列出10項牙科公共衛生應有之對應策略，下列何者不屬於「確保」？",
+   "q": "美國醫學研究所（Institute of Medicine）指出，公共衛生的核心功能包含：評估（assessment）、發展政策（policy development）、確保（assurance）。美國各州及特區牙醫主管學會（Association of State and Territorial Dental Directors, ASTDD）依此3類核心功能，列出10項牙科公共衛生應有之對應策略，下列何者不屬於「確保」？",
    "o": [
     "經由組成口腔健康諮詢委員會、社區聯盟、政府機關工作小組，與有志於減輕口腔疾病負荷者建立夥伴關係",
     "建構社區能力使其能執行社區介入措施（community-level interventions）",

@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "若一眼以角膜弧度儀（keratometry）量測出其角膜散光為-2.25 DC×180，則預測其屈光散光（refractiveastigmatism）為何？",
+   "q": "若一眼以角膜弧度儀（keratometry）量測出其角膜散光為-2.25 DC×180，則預測其屈光散光（refractive astigmatism）為何？",
    "o": [
     "-1.75 DC×180",
     "-1.25 DC×180",

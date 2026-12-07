@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "核電站意外事故時，公眾有可能攝入含有放射性的物質，FDA核定的放射性核種清除劑（radionuclideeliminators），下列何者錯誤？",
+   "q": "核電站意外事故時，公眾有可能攝入含有放射性的物質，FDA核定的放射性核種清除劑（radionuclide eliminators），下列何者錯誤？",
    "o": [
     "碘化鉀片",
     "顆粒細胞集落刺激因子（G-CSF）",
@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "線狀射源周圍的曝露率分布可使用斯沃特（Sievert）積分公式計算，此方法將線狀射源分成小單元射源，以求出每個單位射源對周圍計算點的曝露率貢獻並求總和。此方法考慮下列那些修正？①平方反比定律（inverse square law） ②組織衰減（attenuation） ③散射（scatter） ④射源封套過濾修正（filtrationcorrection）",
+   "q": "線狀射源周圍的曝露率分布可使用斯沃特（Sievert）積分公式計算，此方法將線狀射源分成小單元射源，以求出每個單位射源對周圍計算點的曝露率貢獻並求總和。此方法考慮下列那些修正？①平方反比定律（inverse square law） ②組織衰減（attenuation） ③散射（scatter） ④射源封套過濾修正（filtration correction）",
    "o": [
     "①②",
     "①④",

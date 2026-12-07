@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "means the unloading of fishery product on board a fishing vessel to another fishing vessel,or transfer of consignments from one to another.",
+   "q": "means the unloading of fishery product on board a fishing vessel to another fishing vessel, or transfer of consignments from one to another.",
    "o": [
     "Transshipment",
     "Transition",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "is distinct from mitigation because it focuses on enhancing the capacity to respond to anincident or potential incidents.",
+   "q": "is distinct from mitigation because it focuses on enhancing the capacity to respond to an incident or potential incidents.",
    "o": [
     "Recovery",
     "Emigration",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Taiping Island is not only the ＿＿＿ territory of Taiwan, but also an important site throughwhich Taiwan contributes to peace and stability in and around the South China Sea.",
+   "q": "Taiping Island is not only the ＿＿＿ territory of Taiwan, but also an important site through which Taiwan contributes to peace and stability in and around the South China Sea.",
    "o": [
     "sovereign",
     "alienated",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "According to the international laws, ships of all states enjoy the right of ＿＿＿ passage throughthe territorial sea.",
+   "q": "According to the international laws, ships of all states enjoy the right of ＿＿＿ passage through the territorial sea.",
    "o": [
     "immersion",
     "incursion",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan is suffering from massive resource ＿＿＿ due to overfishing, habitat destruction,pollution and invasive species introduction.",
+   "q": "Taiwan is suffering from massive resource ＿＿＿ due to overfishing, habitat destruction, pollution and invasive species introduction.",
    "o": [
     "depletion",
     "synonym",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Old ways of doing things are in ＿＿＿ when the only people who know those traditions grow oldand die.",
+   "q": "Old ways of doing things are in ＿＿＿ when the only people who know those traditions grow old and die.",
    "o": [
     "security",
     "charge",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A building on Changan E Road in Taipei shifted, leading to the ＿＿＿ of 30 people, but wasdeclared safe after an inspection yesterday.",
+   "q": "A building on Changan E Road in Taipei shifted, leading to the ＿＿＿ of 30 people, but was declared safe after an inspection yesterday.",
    "o": [
     "evacuation",
     "transaction",

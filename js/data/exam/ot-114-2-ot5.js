@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot5'] = {
    "q": "有關坐姿骨盆束帶的敘述，下列何者錯誤？",
    "o": [
     "骨盆束帶通常是從椅面及椅背的交接處伸出來，與臀部成60～90度",
-    "對於骨盆控制良好的孩童，骨盆束帶從椅面成90度伸出並與地面垂直，繞於前上髂嵴（anteriorsuperior iliac spine, ASIS）下",
+    "對於骨盆控制良好的孩童，骨盆束帶從椅面成90度伸出並與地面垂直，繞於前上髂嵴（anterior superior iliac spine, ASIS）下",
     "對於骨盆有正中排列但無法維持者，骨盆束帶應綁在前上髂嵴上，並以與地面平行的方式固定於椅背",
     "對於骨盆容易旋轉或歪斜者，可以使用四點固定且加襯墊的骨盆束帶"
    ],
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何者非認知導向日常職能表現（Cognitive Orientation to daily OccupationalPerformance, CO-OP）介入的七大特色之一？",
+   "q": "下列何者非認知導向日常職能表現（Cognitive Orientation to daily Occupational Performance, CO-OP）介入的七大特色之一？",
    "o": [
     "個案選定目標",
     "家長／照顧者參與",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot5'] = {
    "q": "有關職能治療師協助兒童學習從杯子喝水的介入策略，下列敘述何者正確？",
    "o": [
     "對於神經肌肉損傷（neuromuscular impairments）兒童，採用杯蓋有防漏閥（nonspill valves）的杯子可降低難度",
-    "若兒童有伸直姿態（extensor posturing）和較差的頭部控制能力，可學習先從鴨嘴杯（spoutedcup）喝水以降低難度",
+    "若兒童有伸直姿態（extensor posturing）和較差的頭部控制能力，可學習先從鴨嘴杯（spouted cup）喝水以降低難度",
     "若採用剪口杯（cut-out cup），或許能降低兒童喝水時頭頸的伸張（extension）角度，讓治療師較易觀察動作",
     "當兒童從開口杯（open cup）喝水時，應採用半躺姿勢，藉由重力作用協助將液體滑入咽腔（pharyngeal space）"
    ],
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列那些吞嚥階段會隨年紀變化，從反射轉為由意識控制？①口腔預備階段（oral preparatoryphase） ②口腔階段（oral phase） ③咽喉（pharyngeal phase） ④食道階段（esophagealphase）",
+   "q": "下列那些吞嚥階段會隨年紀變化，從反射轉為由意識控制？①口腔預備階段（oral preparatory phase） ②口腔階段（oral phase） ③咽喉（pharyngeal phase） ④食道階段（esophageal phase）",
    "o": [
     "①④",
     "①②",
@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot5'] = {
    "q": "下列評估工具，何者最不適合評估低年級學童書寫相關能力？",
    "o": [
     "明尼蘇達書寫評量（Minnesota Handwriting Assessment, MHA）",
-    "拜瑞布坦尼卡視覺動作整合發展測驗第六版（Beery-Buktenica Developmental Test of VisualMotor Integration-6, VMI-6）",
+    "拜瑞布坦尼卡視覺動作整合發展測驗第六版（Beery-Buktenica Developmental Test of Visual Motor Integration-6, VMI-6）",
     "皮巴迪動作發展量表第二版（Peabody Developmental Motor Scales, 2nd Edition, PDMS-2）",
     "視知覺發展測驗第三版（Developmental Test of Visual Peception-3, DTVP-3）"
    ],
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "費歐娜（Fiona Graham）發展出的「職能表現教練」（Occupational Performance Coaching,OPC），為提供職能治療師協助父母親促進其孩童職能表現的一種治療方式。下列何者非「職能表現教練」所涵蓋的三大要素？",
+   "q": "費歐娜（Fiona Graham）發展出的「職能表現教練」（Occupational Performance Coaching, OPC），為提供職能治療師協助父母親促進其孩童職能表現的一種治療方式。下列何者非「職能表現教練」所涵蓋的三大要素？",
    "o": [
     "情緒的支持",
     "技術的教導",
@@ -987,10 +987,10 @@ window.APP_EXAM_PAPERS['ot-114-2-ot5'] = {
    "type": "single",
    "q": "兒童評估工具依其屬性，可區分成發展性（developmental）、功能性（functional）與健康相關的生活品質（health-related quality of life, HRQL）評估等三大類別。有關評估工具與屬性之配對，下列敘述何者最不適當？",
    "o": [
-    "布－歐氏動作精練度測驗第二版（Bruininks-Oseretsky Test of Motor Proficiency, 2ndEdition, BOT-2）屬於功能性評估",
+    "布－歐氏動作精練度測驗第二版（Bruininks-Oseretsky Test of Motor Proficiency, 2nd Edition, BOT-2）屬於功能性評估",
     "兒童功能獨立性量表（Functional Independence Measure for Children, WeeFIM System）屬於功能性評估",
     "兒童職能自我評估（Child Occupational Self-Assessment, COSA）屬於健康相關的生活品質評估",
-    "拜瑞布坦尼卡視覺動作整合發展測驗（Berry-Buktenica Developmental Test of Visual-MotorIntegration, VMI）屬於發展性評估"
+    "拜瑞布坦尼卡視覺動作整合發展測驗（Berry-Buktenica Developmental Test of Visual-Motor Integration, VMI）屬於發展性評估"
    ],
    "a": 0,
    "exp": "✅ (A) BOT-2 評估精細與粗大動作技巧的品質，屬發展性（developmental）評估，而非功能性評估，故配對最不適當。\n❌ (B) WeeFIM 評估兒童日常自我照顧、移行與認知功能之獨立程度，屬功能性評估，配對正確。\n❌ (C) COSA 評估兒童對自身職能表現與參與的主觀感受，屬健康相關生活品質範疇，配對正確。\n❌ (D) VMI 評估視覺動作整合的發展水準，屬發展性評估，配對正確。\n📚 出處：小兒職能治療學；發展性、功能性與健康相關生活品質三類評估工具之分類"
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "職能治療師運用認知導向日常職能表現（Cognitive Orientation to daily OccupationalPerformance, CO-OP）介入來幫助自閉症兒童建立職能表現行為技能，下列敘述何者錯誤？",
+   "q": "職能治療師運用認知導向日常職能表現（Cognitive Orientation to daily Occupational Performance, CO-OP）介入來幫助自閉症兒童建立職能表現行為技能，下列敘述何者錯誤？",
    "o": [
     "CO-OP是以認知理論及動機理論為基礎",
     "需要兒童本身具備足夠的內在動機及觀察學習的能力",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "脊髓損傷的兒童在最低薦髓段（S4-S5）不具感覺與運動機能，根據美國脊髓損傷協會障礙機能損傷分級法（American Spinal Injury Association Impairment Scale, ASIA ImpairmentScale），其屬於那一級？",
+   "q": "脊髓損傷的兒童在最低薦髓段（S4-S5）不具感覺與運動機能，根據美國脊髓損傷協會障礙機能損傷分級法（American Spinal Injury Association Impairment Scale, ASIA Impairment Scale），其屬於那一級？",
    "o": [
     "AIS A",
     "AIS B",

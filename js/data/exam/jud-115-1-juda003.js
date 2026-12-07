@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "The committee encouraged participants to practice _____ when they expressed opinions online to avoidmean personal attacks.",
+   "q": "The committee encouraged participants to practice _____ when they expressed opinions online to avoid mean personal attacks.",
    "o": [
     "aggression",
     "prejudice",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "As people nowadays spend hours sitting at desks or looking at screens, doctors warn that long periods ofphysical _____ may quietly raise the risk of serious health problems.",
+   "q": "As people nowadays spend hours sitting at desks or looking at screens, doctors warn that long periods of physical _____ may quietly raise the risk of serious health problems.",
    "o": [
     "resilience",
     "attribution",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "To reduce bicycle theft near the train station, the city government installed brighter lights and morecameras to _____ thieves from targeting parked bikes.",
+   "q": "To reduce bicycle theft near the train station, the city government installed brighter lights and more cameras to _____ thieves from targeting parked bikes.",
    "o": [
     "defend",
     "delete",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "To support students from low-income families, the school decided to _____ part of its budget for freelunches and after-school tutoring.",
+   "q": "To support students from low-income families, the school decided to _____ part of its budget for free lunches and after-school tutoring.",
    "o": [
     "allocate",
     "estimate",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "After several schools reported similar data-security problems, the education board decided to _____ nextweek to compare findings and prepare a joint response.",
+   "q": "After several schools reported similar data-security problems, the education board decided to _____ next week to compare findings and prepare a joint response.",
    "o": [
     "reduce",
     "convene",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Under the city’s new policy, residents with low household income are _____ for reduced bus fares if theysubmit proof of address.",
+   "q": "Under the city’s new policy, residents with low household income are _____ for reduced bus fares if they submit proof of address.",
    "o": [
     "eligible",
     "optional",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "By ignoring repeated repair requests about a loose stair rail, the building owner may face legal _____ forany resulting injuries.",
+   "q": "By ignoring repeated repair requests about a loose stair rail, the building owner may face legal _____ for any resulting injuries.",
    "o": [
     "coverage",
     "immunity",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "After the horrible accident, managers were warned that they could not legally _____ safety reports whenregulators requested them.",
+   "q": "After the horrible accident, managers were warned that they could not legally _____ safety reports when regulators requested them.",
    "o": [
     "compile",
     "inspect",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "When food prices rose for the third month in a row, economists saw the trend as a possible _____ ofgrowing inflation pressure.",
+   "q": "When food prices rose for the third month in a row, economists saw the trend as a possible _____ of growing inflation pressure.",
    "o": [
     "oppression",
     "indicator",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "To reduce plastic waste, the city offered a small cash _____ to stores that replaced disposable bags withreusable ones.",
+   "q": "To reduce plastic waste, the city offered a small cash _____ to stores that replaced disposable bags with reusable ones.",
    "o": [
     "complaint",
     "incentive",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Before collecting students’ health data, the app must obtain _____ consent from parents, rather than relyon a general notice hidden in the terms.",
+   "q": "Before collecting students’ health data, the app must obtain _____ consent from parents, rather than rely on a general notice hidden in the terms.",
    "o": [
     "excessive",
     "explicit",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Even with helmets and safety rules, there is an _____ risk in mountain biking because riders move quicklyover uneven ground.",
+   "q": "Even with helmets and safety rules, there is an _____ risk in mountain biking because riders move quickly over uneven ground.",
    "o": [
     "identical",
     "indirect",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "The court’s decision to hold the company responsible for unsafe delivery routes may set a legal _____ forsimilar worker-injury cases.",
+   "q": "The court’s decision to hold the company responsible for unsafe delivery routes may set a legal _____ for similar worker-injury cases.",
    "o": [
     "precedent",
     "promotion",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "The apartment elevator will be closed for scheduled _____ on Friday so technicians can replace worncables before they cause problems.",
+   "q": "The apartment elevator will be closed for scheduled _____ on Friday so technicians can replace worn cables before they cause problems.",
    "o": [
     "maintenance",
     "management",

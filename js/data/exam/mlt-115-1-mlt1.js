@@ -806,7 +806,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "有關金黃色葡萄球菌（Staphylococcus aureus）引起的葡萄球菌性燙傷樣皮膚綜合症（Staphylococcalscalded-skin syndrome）的敘述，下列何者正確？",
+   "q": "有關金黃色葡萄球菌（Staphylococcus aureus）引起的葡萄球菌性燙傷樣皮膚綜合症（Staphylococcal scalded-skin syndrome）的敘述，下列何者正確？",
    "o": [
     "主要是由金黃色葡萄球菌產生的 superantigen 造成",
     "主要是由金黃色葡萄球菌產生的γ-toxin 造成",
@@ -932,7 +932,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "乳癌的重要生物標記（biomarkers）包括：雌激素受體（estrogen receptor, ER）、黃體素受體（progesterone receptor, PR）及人類表皮生長因子受體（human epidermal growth factor receptor 2,HER2）等。在相同的期別（stage）下，乳癌細胞表現出下列那種組合的生物標記其預後（prognosis）相對最差？",
+   "q": "乳癌的重要生物標記（biomarkers）包括：雌激素受體（estrogen receptor, ER）、黃體素受體（progesterone receptor, PR）及人類表皮生長因子受體（human epidermal growth factor receptor 2, HER2）等。在相同的期別（stage）下，乳癌細胞表現出下列那種組合的生物標記其預後（prognosis）相對最差？",
    "o": [
     "ER(＋)、PR(＋)、HER2(－)",
     "ER(＋)、PR(＋)、HER2(＋)",
@@ -1058,7 +1058,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "腦脊髓液中之隱球菌（cryptococcus）最常利用下列何種染色方法觀察其多醣體莢膜（polysaccharidecapsule）？",
+   "q": "腦脊髓液中之隱球菌（cryptococcus）最常利用下列何種染色方法觀察其多醣體莢膜（polysaccharide capsule）？",
    "o": [
     "India ink stain",
     "Sudan black stain",

@@ -360,9 +360,9 @@ window.APP_EXAM_PAPERS['chu-107-1-e018'] = {
    "q": "有關正規化（Normalization）的描述，下列何者正確？",
    "o": [
     "當資料表已符合第三階正規化（third normal form）時，此資料表仍可能存在部分依賴（partial dependency）",
-    "當資料表已符合第二階正規化（second normal form）時，此資料表仍可能存在遞移依賴（transitivedependency）",
-    "當資料表的主鍵（primary key）是組合鍵（composite key）時，此資料表必定符合第三階正規化（thirdnormal form）",
-    "當資料表的主鍵（primary key）是組合鍵（composite key）時，此資料表必定符合第二階正規化（secondnormal form）"
+    "當資料表已符合第二階正規化（second normal form）時，此資料表仍可能存在遞移依賴（transitive dependency）",
+    "當資料表的主鍵（primary key）是組合鍵（composite key）時，此資料表必定符合第三階正規化（third normal form）",
+    "當資料表的主鍵（primary key）是組合鍵（composite key）時，此資料表必定符合第二階正規化（second normal form）"
    ],
    "a": 1,
    "exp": "✅ (B) 第二正規化只消除了部分相依，遞移相依要到第三正規化才消除，故 2NF 的資料表仍可能存在遞移相依。\n❌ (A) 已達 3NF 者必先滿足 2NF，不存在部分相依。\n❌ (C) 主鍵為組合鍵與是否符合 3NF 無必然關係。\n❌ (D) 組合主鍵反而容易產生部分相依，未必符合 2NF。\n📚 出處：資料庫系統（正規化 1NF～3NF）"
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e018'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "使用高階程式語言（High-Level Programming Language）撰寫的程式，可透過下列何者轉成機器碼（MachineCode）？",
+   "q": "使用高階程式語言（High-Level Programming Language）撰寫的程式，可透過下列何者轉成機器碼（Machine Code）？",
    "o": [
     "連結程式（Linker）",
     "組譯器（Assembler）",

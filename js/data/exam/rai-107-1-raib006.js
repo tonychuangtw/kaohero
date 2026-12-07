@@ -220,7 +220,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "已知一個堆疊（stack）的初始內容為 {a,b,c}，頂端指向 a，試問依序執行以下的動作【pop(), push (c), push(d), pop(), push (b)】且無發生錯誤的情況下，最後堆疊的內容為何？",
+   "q": "已知一個堆疊（stack）的初始內容為 {a,b,c}，頂端指向 a，試問依序執行以下的動作【pop(), push (c), push (d), pop(), push (b)】且無發生錯誤的情況下，最後堆疊的內容為何？",
    "o": [
     "{a,b,c,b}",
     "{d,c,b,c}",
@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列的 Java 程式執行後輸出為何？import java.lang.*;import java.util.*;class test{public static void main (String[] argv){List<String> list=new ArrayList<String>();list.add(\"This is a book\");list.add(\"That is a pencil\");list.add(\"There are some students\");list.add(\"These students are hard-working\");Collections.sort(list);System.out.println(list.get(list.size()-1));}}",
+   "q": "下列的 Java 程式執行後輸出為何？import java.lang.*;import java.util.*;class test{public static void main (String[] argv){List<String> list=new ArrayList<String>();list.add(\"This is a book\"); list.add(\"That is a pencil\"); list.add(\"There are some students\"); list.add(\"These students are hard-working\"); Collections.sort(list);System.out.println(list.get(list.size()-1));}}",
    "o": [
     "This is a book",
     "That is a pencil",

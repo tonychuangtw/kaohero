@@ -348,7 +348,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt6'] = {
    "q": "規律的耐力運動訓練後，休息時和運動時的心搏量（stroke volume）皆會明顯增加。造成心搏量增加的原因，下列敘述何者最不可能？",
    "o": [
     "耐力訓練使心肌收縮力增加，致使心收縮末期容積（end-systolic volume）降低",
-    "周邊總阻力（total peripheral resistance）因運動訓練後明顯降低，致使心舒張末期容積（end-diastolicvolume）增加",
+    "周邊總阻力（total peripheral resistance）因運動訓練後明顯降低，致使心舒張末期容積（end-diastolic volume）增加",
     "長時間運動訓練使心率變慢而增加心臟充血時間，致使心舒張末期容積（end-diastolic volume）增加",
     "長時間運動訓練使全身血液量增加，致使心舒張末期容積（end-diastolic volume）增加"
    ],
@@ -625,7 +625,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "根據國際健康功能與身心障礙分類系統（ICF）編碼架構，兒童功能障礙評量表（Pediatric Evaluation ofDisability Inventory，PEDI）中生活自理分量表照顧者協助程度評估結果，可以連結到ICF那個代碼的那個限定值？",
+   "q": "根據國際健康功能與身心障礙分類系統（ICF）編碼架構，兒童功能障礙評量表（Pediatric Evaluation of Disability Inventory，PEDI）中生活自理分量表照顧者協助程度評估結果，可以連結到ICF那個代碼的那個限定值？",
    "o": [
     "d4的表現限定值",
     "d4的能力限定值",

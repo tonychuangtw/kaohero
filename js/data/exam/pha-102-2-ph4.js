@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種溶媒（solvent）由於全身性毒性的關係，「只適用」於外用溶液劑（topicalsolutions）？",
+   "q": "下列那一種溶媒（solvent）由於全身性毒性的關係，「只適用」於外用溶液劑（topical solutions）？",
    "o": [
     "propylene glycol",
     "polyethylene glycol 400",
@@ -315,8 +315,8 @@ window.APP_EXAM_PAPERS['pha-102-2-ph4'] = {
    "type": "single",
    "q": "50歲男性體重60公斤之腎衰竭病人，每週進行血液透析三次，日前因腸胃手術而須以全靜脈營養輸注治療，下列何種靜脈營養配方較為合理？",
    "o": [
-    "50% dextrose solution 400 mL + 12% standard amino acid solution 600 mL + 10% fatemulsion 500 mL",
-    "50% dextrose solution 600 mL + 7% standard amino acid enriched solution 500 mL + 20% fatemulsion 250 mL",
+    "50% dextrose solution 400 mL + 12% standard amino acid solution 600 mL + 10% fat emulsion 500 mL",
+    "50% dextrose solution 600 mL + 7% standard amino acid enriched solution 500 mL + 20% fat emulsion 250 mL",
     "50% dextrose solution 600 mL + 12% branch chain amino acid enriched solution 300 mL +10% fat emulsion 250 mL",
     "50% dextrose solution 200 mL + 7% branch chain amino acid enriched solution 800 mL +20% fat emulsion 100 mL"
    ],

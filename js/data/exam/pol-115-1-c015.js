@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c015'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Training exercises are often held ＿＿＿ to simulate real conditions, so officers can practice working in rough seasand bad weather.",
+   "q": "Training exercises are often held ＿＿＿ to simulate real conditions, so officers can practice working in rough seas and bad weather.",
    "o": [
     "inland",
     "offshore",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c015'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Under international maritime practice, a vessel receiving a valid distress signal has the ＿＿＿ to assist and mustproceed with all speed to the scene.",
+   "q": "Under international maritime practice, a vessel receiving a valid distress signal has the ＿＿＿ to assist and must proceed with all speed to the scene.",
    "o": [
     "option",
     "motion",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "The investigation revealed that the ＿＿＿ between the two boats was caused by poor visibility and a failure tofollow proper navigation rules.",
+   "q": "The investigation revealed that the ＿＿＿ between the two boats was caused by poor visibility and a failure to follow proper navigation rules.",
    "o": [
     "argument",
     "collision",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "When the radar detected an unidentified vessel entering restricted waters, the coast guard operator immediatelyissued a(n) ＿＿＿ to all nearby patrol boats.",
+   "q": "When the radar detected an unidentified vessel entering restricted waters, the coast guard operator immediately issued a(n) ＿＿＿ to all nearby patrol boats.",
    "o": [
     "avert",
     "alert",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The distressed fishing vessel used its radio to send an emergency ＿＿＿ to the coast guard, requesting immediateassistance.",
+   "q": "The distressed fishing vessel used its radio to send an emergency ＿＿＿ to the coast guard, requesting immediate assistance.",
    "o": [
     "situation",
     "single",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "During the boarding search, coast guard officers discovered a large quantity of illegal ＿＿＿ hidden beneath thefishing vessel’s deck.",
+   "q": "During the boarding search, coast guard officers discovered a large quantity of illegal ＿＿＿ hidden beneath the fishing vessel’s deck.",
    "o": [
     "contrast",
     "contradiction",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Before boarding a suspicious vessel, coast guard personnel conduct a thorough ＿＿＿ to ensure no drug is hiddenon board.",
+   "q": "Before boarding a suspicious vessel, coast guard personnel conduct a thorough ＿＿＿ to ensure no drug is hidden on board.",
    "o": [
     "instruction",
     "insistence",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The coast guard’s ＿＿＿ center integrates intelligence from patrol boats, radar stations, and drones to commandjoint interdiction operations.",
+   "q": "The coast guard’s ＿＿＿ center integrates intelligence from patrol boats, radar stations, and drones to command joint interdiction operations.",
    "o": [
     "cooperation",
     "coordination",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c015'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Coast guard personnel discovered a large quantity of chemical solvents and other ＿＿＿ material on the groundedcargo ship requiring immediate emergency response.",
+   "q": "Coast guard personnel discovered a large quantity of chemical solvents and other ＿＿＿ material on the grounded cargo ship requiring immediate emergency response.",
    "o": [
     "hasty",
     "hazardous",
@@ -714,7 +714,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c015'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "What does the term “interoperability” most likely mean as used in the above statement by CGA DeputyCommander Tseng Ho-chia?",
+   "q": "What does the term “interoperability” most likely mean as used in the above statement by CGA Deputy Commander Tseng Ho-chia?",
    "o": [
     "Complete independence in patrol operations.",
     "Patrol focus on economic rather than security cooperation.",

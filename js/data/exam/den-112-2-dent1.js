@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent1'] = {
    "type": "single",
    "q": "關於側向咬合關係（lateral occlusal relations）的敘述，下列何者錯誤？",
    "o": [
-    "從最顏面側（most facial）的接觸點到正中咬合的滑動接觸軌跡，大致與上顎第一大臼齒斜嵴（obliqueridge）平行",
+    "從最顏面側（most facial）的接觸點到正中咬合的滑動接觸軌跡，大致與上顎第一大臼齒斜嵴（oblique ridge）平行",
     "下顎犬齒的咬頭尖（cusp tip）通過上顎側門齒與犬齒的舌側切緣楔隙（embrasure）",
     "工作側上下顎小臼齒的舌側咬頭均有接觸",
     "因咬頭、牙嵴、咬窩和楔隙（embrasure）的形態，使咬合有齒間嵌合（interdigitation）現象而不產生鎖定（locked-in）效應"

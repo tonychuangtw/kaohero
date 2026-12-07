@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "根據美國近接放射治療學會建議，針對 early stage cervical cancer 的患者在遠隔治療後，合併使用 HDRintracavitary brachytherapy，若遠隔治療已給予 45 Gy，HDR intracavitary brachytherapy 之劑量該如何給予？",
+   "q": "根據美國近接放射治療學會建議，針對 early stage cervical cancer 的患者在遠隔治療後，合併使用 HDR intracavitary brachytherapy，若遠隔治療已給予 45 Gy，HDR intracavitary brachytherapy 之劑量該如何給予？",
    "o": [
     "五次，每次 8 Gy",
     "六次，每次 7.5 Gy",

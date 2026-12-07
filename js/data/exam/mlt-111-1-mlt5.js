@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "關於偵測single nucleotide polymorphism（SNP）的方法，下列何種技術是以nondenaturing polyacrylamideelectrophoresis分析？ ①單股結構多型性分析（Single-strand conformation polymorphism analysis） ②雙去氧核糖核酸指紋分析（Dideoxy DNA fingerprinting） ③異源雙股去氧核糖核酸移動性分析（Heteroduplexmobility analysis）",
+   "q": "關於偵測single nucleotide polymorphism（SNP）的方法，下列何種技術是以nondenaturing polyacrylamide electrophoresis分析？ ①單股結構多型性分析（Single-strand conformation polymorphism analysis） ②雙去氧核糖核酸指紋分析（Dideoxy DNA fingerprinting） ③異源雙股去氧核糖核酸移動性分析（Heteroduplex mobility analysis）",
    "o": [
     "①＋②",
     "①＋③",

@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "根據 Rogers 與 Alarcon（1998）的研究，何種評量方式對原發性進行性失語症（primary progressiveaphasia, PPA）患者在說話、語言和認知上的衰退週期和損傷嚴重度的改變最具敏感性？",
+   "q": "根據 Rogers 與 Alarcon（1998）的研究，何種評量方式對原發性進行性失語症（primary progressive aphasia, PPA）患者在說話、語言和認知上的衰退週期和損傷嚴重度的改變最具敏感性？",
    "o": [
     "標準化失語症量表的敏感性優於連續性言語（如重述故事、程序性言談、個人性敘事）",
     "連續性言語（如重述故事、程序性言談、個人性敘事）的敏感性優於標準化失語症量表",

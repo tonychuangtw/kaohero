@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "If the patient keeps bleeding, apply direct ＿＿＿ to the wound by pressing with a piece of sterile gauze. Cover thepatient with a blanket and try to keep him warm.",
+   "q": "If the patient keeps bleeding, apply direct ＿＿＿ to the wound by pressing with a piece of sterile gauze. Cover the patient with a blanket and try to keep him warm.",
    "o": [
     "pleasure",
     "pressure",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "When local governments of the city ＿＿＿ a tsunami warning, assume that a series of dangerous waves is on theway. Stay away from the beach.",
+   "q": "When local governments of the city ＿＿＿ a tsunami warning, assume that a series of dangerous waves is on the way. Stay away from the beach.",
    "o": [
     "issue",
     "appear",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b014'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "In which of the following circumstances is it okay to stretch a hoseline without taking care to not block a rescueattempt?",
+   "q": "In which of the following circumstances is it okay to stretch a hoseline without taking care to not block a rescue attempt?",
    "o": [
     "This is never acceptable.",
     "Once the fire has been put out and salvage operations are underway.",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b014'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "The narrow surrounding passages made ＿＿＿ difficult for the fire services to arrive quickly, so brave neighborsclimbed into the residential house to rescue the old couple before fire engines arrived.",
+   "q": "The narrow surrounding passages made ＿＿＿ difficult for the fire services to arrive quickly, so brave neighbors climbed into the residential house to rescue the old couple before fire engines arrived.",
    "o": [
     "access",
     "regress",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b014'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "The hospital owner asked the local building authority for permission in 2015 to expand the parking lot, but hemodified the space to serve as outpatient units, which was in ＿＿＿ of the Building Control Act 1984.",
+   "q": "The hospital owner asked the local building authority for permission in 2015 to expand the parking lot, but he modified the space to serve as outpatient units, which was in ＿＿＿ of the Building Control Act 1984.",
    "o": [
     "reconciliation",
     "arbitration",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b014'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Confining the fire can be a quick and simple procedure ＿＿＿ saving occupant evacuation time and in locatingthe fire when fire strikes.",
+   "q": "Confining the fire can be a quick and simple procedure ＿＿＿ saving occupant evacuation time and in locating the fire when fire strikes.",
    "o": [
     "logging in",
     "resulting in",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b014'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Nursing homes and elderly care facilities in the jurisdiction area have considerable life risks to occupantsbecause of the large numbers, the difficulty of movement, and the ＿＿＿ to evacuate the residents vertically inthe building.",
+   "q": "Nursing homes and elderly care facilities in the jurisdiction area have considerable life risks to occupants because of the large numbers, the difficulty of movement, and the ＿＿＿ to evacuate the residents vertically in the building.",
    "o": [
     "accessibility",
     "portability",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b014'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Some bodies were so charred that officials were having trouble making ＿＿＿ and planned to use DNA samplesand other methods.",
+   "q": "Some bodies were so charred that officials were having trouble making ＿＿＿ and planned to use DNA samples and other methods.",
    "o": [
     "meditation",
     "identification",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b014'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "The dust explosion in Taiwan Formosa Water Park caused many youngsters to inhale the flammable powder, andto raise the on-site Emergency Medical Services’s concerns that it could have damaged their ＿＿＿ tract andinternal organs.",
+   "q": "The dust explosion in Taiwan Formosa Water Park caused many youngsters to inhale the flammable powder, and to raise the on-site Emergency Medical Services’s concerns that it could have damaged their ＿＿＿ tract andinternal organs.",
    "o": [
     "digestive",
     "conservative",

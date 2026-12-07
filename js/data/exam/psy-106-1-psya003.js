@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['psy-106-1-psya003'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "根據 Polster & Polster（1973），下列那一種不屬於完形治療中的接觸邊界困擾（contact boundarydisturbances）？",
+   "q": "根據 Polster & Polster（1973），下列那一種不屬於完形治療中的接觸邊界困擾（contact boundary disturbances）？",
    "o": [
     "內攝（introjection）",
     "投射（projection）",

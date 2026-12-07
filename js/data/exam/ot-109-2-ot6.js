@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "自閉症的孩童常有固著的行為，例如洗手時會盯著水流，而無法完成洗手的任務。因此職能治療師訓練個案將注意力放在肥皂泡泡上，一邊洗手一邊唸口訣。根據上述主要在處理下列那一項職能型式（patterns ofoccupation）？",
+   "q": "自閉症的孩童常有固著的行為，例如洗手時會盯著水流，而無法完成洗手的任務。因此職能治療師訓練個案將注意力放在肥皂泡泡上，一邊洗手一邊唸口訣。根據上述主要在處理下列那一項職能型式（patterns of occupation）？",
    "o": [
     "角色（roles）",
     "習慣（habits）",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "工作分析以質的分析來看，可分為以下何者？①職業分析（job analysis） ②職場分析（workplaceanalysis） ③職務分析（task analysis） ④職位分析（position analysis）",
+   "q": "工作分析以質的分析來看，可分為以下何者？①職業分析（job analysis） ②職場分析（workplace analysis） ③職務分析（task analysis） ④職位分析（position analysis）",
    "o": [
     "①②④",
     "①②③",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "從橫狀切面觀察，股骨頭與股骨頸（femoral head and neck）的中央連線與股骨內外髁（femoral medial/lateralcondyles）之間的連線所形成的角度，稱之為：",
+   "q": "從橫狀切面觀察，股骨頭與股骨頸（femoral head and neck）的中央連線與股骨內外髁（femoral medial/lateral condyles）之間的連線所形成的角度，稱之為：",
    "o": [
     "Q角（quadriceps angle）",
     "維貝格角（angle of Wiberg）",
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示，此為測試第三指那項肌肉？①屈指淺肌（flexor digitorum superficialis） ②屈指深肌（flexordigitorum profundus） ③蚓狀肌（lumbricals）",
+   "q": "如圖所示，此為測試第三指那項肌肉？①屈指淺肌（flexor digitorum superficialis） ②屈指深肌（flexor digitorum profundus） ③蚓狀肌（lumbricals）",
    "o": [
     "僅①",
     "僅②",

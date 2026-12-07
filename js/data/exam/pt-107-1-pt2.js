@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，對有風險之病患進行運動訓練時，伯格氏自覺用力係數（Borg's rating of perceived exertionscale）不宜超過幾分？",
+   "q": "一般而言，對有風險之病患進行運動訓練時，伯格氏自覺用力係數（Borg's rating of perceived exertion scale）不宜超過幾分？",
    "o": [
     "13",
     "15",

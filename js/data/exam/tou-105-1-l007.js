@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Ich muss noch schnell ＿＿＿ Bank, ich habe kein Geld mehr. Und dann muss ich meine SchwesterBahnhof abholen. Gehst du mit ＿＿＿ Bahnhof?",
+   "q": "Ich muss noch schnell ＿＿＿ Bank, ich habe kein Geld mehr. Und dann muss ich meine Schwester Bahnhof abholen. Gehst du mit ＿＿＿ Bahnhof?",
    "o": [
     "zum, vom, zur",
     "zur, vom, zum",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Wir möchten uns ＿＿＿ das Essen ＿＿＿ . Wir hatten vegetarisches Essen bestellt und es gab nur Gerichtemit Fleisch!",
+   "q": "Wir möchten uns ＿＿＿ das Essen ＿＿＿ . Wir hatten vegetarisches Essen bestellt und es gab nur Gerichte mit Fleisch!",
    "o": [
     "über, beschweren",
     "über, freuen",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Welcher Satz hat die gleiche Bedeutung?Ich habe vor drei Jahren angefangen, Deutsch zu lernen.",
+   "q": "Welcher Satz hat die gleiche Bedeutung? Ich habe vor drei Jahren angefangen, Deutsch zu lernen.",
    "o": [
     "Ich lerne seit drei Jahren Deutsch.",
     "Ich habe ab drei Jahren Deutsch gelernt.",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Sie fahren mit einem Bus, der sehr voll ist. Aus Versehen treten Sie einer anderen Person auf den Fuß. Dakönnen Sie sagen:",
+   "q": "Sie fahren mit einem Bus, der sehr voll ist. Aus Versehen treten Sie einer anderen Person auf den Fuß. Da können Sie sagen:",
    "o": [
     "„Das ist eine Überraschung!“",
     "„Da haben Sie aber wirklich Pech gehabt!“",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Wolfgangs Freundin Julia hat Geburtstag. Sie wünscht sich ein Kochbuch. Sicher erfüllt sich ihr Wunsch.Das heißt:",
+   "q": "Wolfgangs Freundin Julia hat Geburtstag. Sie wünscht sich ein Kochbuch. Sicher erfüllt sich ihr Wunsch. Das heißt:",
    "o": [
     "Er kauft ihr ein Kochbuch.",
     "Er kauft sie es.",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Meine Verwandten, ＿＿＿ ich nie gefehlt habe, interessieren sich plötzlich für mich, seit ich eine MillionEuro im Lotto gewonnen habe.",
+   "q": "Meine Verwandten, ＿＿＿ ich nie gefehlt habe, interessieren sich plötzlich für mich, seit ich eine Million Euro im Lotto gewonnen habe.",
    "o": [
     "die",
     "den",
@@ -1048,7 +1048,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "o": [
     "Es ist zu spät, Gesundheit zu verbessern, wenn man älter als 65 Jahre ist.",
     "Es ist durchaus möglich, Gesundheit zu verbessern, wenn man älter als 65 Jahre ist.",
-    "Mit Sport und Ernährung kann man die typischen Krankheiten des Alters weder vermeiden nochabschwächen, wenn man älter als 65 Jahre ist.",
+    "Mit Sport und Ernährung kann man die typischen Krankheiten des Alters weder vermeiden noch abschwächen, wenn man älter als 65 Jahre ist.",
     "Sport ist gefährlich für die älteren Menschen."
    ],
    "a": 1,

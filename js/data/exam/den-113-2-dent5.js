@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent5'] = {
    "q": "關於義齒性口炎（denture stomatitis）的敘述，下列何者正確？",
    "o": [
     "出現在下顎的比例比上顎高",
-    "根據1962年Newton的分類，第二型狀況是硬腭（hard palate）有出現發炎性的增生（inflammatoryhyperplasia）",
+    "根據1962年Newton的分類，第二型狀況是硬腭（hard palate）有出現發炎性的增生（inflammatory hyperplasia）",
     "口角炎（angular cheilitis）常與念珠菌義齒性口炎（Candida-associated denture stomatitis）相關",
     "口乾症（xerostomia）並非可能的肇因"
    ],
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "單顎全口義齒在排牙時若無法達到雙側平衡咬合（bilateral balanced occlusion），下列何種為合理的方式？①選用更大顆、角度更陡的樹脂牙再進行修改 ②改用注射成型技術（injection moldingtechnique）煮聚樹脂床以減少義齒形變 ③鑄造金屬（cast gold）做出客製化的咬合面覆蓋在樹脂牙上④根據理想的咬合平面修整對咬的自然牙 ⑤排牙前要用面弓轉移置位模型",
+   "q": "單顎全口義齒在排牙時若無法達到雙側平衡咬合（bilateral balanced occlusion），下列何種為合理的方式？①選用更大顆、角度更陡的樹脂牙再進行修改 ②改用注射成型技術（injection molding technique）煮聚樹脂床以減少義齒形變 ③鑄造金屬（cast gold）做出客製化的咬合面覆蓋在樹脂牙上④根據理想的咬合平面修整對咬的自然牙 ⑤排牙前要用面弓轉移置位模型",
    "o": [
     "①②③④",
     "①②③⑤",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "製作全口義齒時，為獲得多個工作側接觸及至少一個平衡側接觸，以獲得平衡咬合（balancedocclusion），下列模式何者最不適用？",
+   "q": "製作全口義齒時，為獲得多個工作側接觸及至少一個平衡側接觸，以獲得平衡咬合（balanced occlusion），下列模式何者最不適用？",
    "o": [
     "採用上顎解剖形態後牙與下顎零度牙後牙排成舌側化咬合（lingualized occlusion）模式",
     "採用零度牙排成平面咬合（monoplane occlusion）模式",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "全口活動義齒換底墊（reline）以及換基底（rebase）時，若採用功能性印模法（functional impressiontechnique），其所使用的組織調理材（tissue conditioner）應達到何種階段？",
+   "q": "全口活動義齒換底墊（reline）以及換基底（rebase）時，若採用功能性印模法（functional impression technique），其所使用的組織調理材（tissue conditioner）應達到何種階段？",
    "o": [
     "塑料期（plastic stage）",
     "彈性期（elastic stage）",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "有關可撤式局部義齒舌側槓（lingual bar）主連接體的敘述，下列何者正確？①舌側槓下緣較舌側槓上緣厚 ②舌側槓上緣離牙齦緣（gingival margin）至少需要6 mm ③適用於齒槽舌溝（alveolar lingualsulcus）與舌側牙齦緣（lingual gingival margin）之間距足夠的病人 ④舌側槓斷面為水梨狀（pearshaped）",
+   "q": "有關可撤式局部義齒舌側槓（lingual bar）主連接體的敘述，下列何者正確？①舌側槓下緣較舌側槓上緣厚 ②舌側槓上緣離牙齦緣（gingival margin）至少需要6 mm ③適用於齒槽舌溝（alveolar lingual sulcus）與舌側牙齦緣（lingual gingival margin）之間距足夠的病人 ④舌側槓斷面為水梨狀（pear shaped）",
    "o": [
     "①③",
     "②④",
@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "關於牙科技工製程數位化積層製造（additive manufacturing）與減材製造（subtractivemanufacturing）的敘述，下列何者錯誤？",
+   "q": "關於牙科技工製程數位化積層製造（additive manufacturing）與減材製造（subtractive manufacturing）的敘述，下列何者錯誤？",
    "o": [
     "以現有技術而言，不論以積層製造或是減材製造方法，都可準確輸出模型及蠟型",
     "金屬結構（如：可撤式義齒支架）若採用積層製造，可以減少材料的浪費",
@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "關於情緒壓力（stress）影響口顎系統的生理與神經機制，下列敘述何者正確？①可能透過降低γ傳出纖維（gamma efferent）的活動，使肌肉張性（muscle tonicity）升高 ②可能透過下視丘（hypothalamus）的活動，影響自主神經系統（autonomic nervous system） ③可能持續提升交感神經系統（sympatheticnervous system）活動，影響肌肉張性 ④個體對壓力源（stressor）主觀感受的程度，有很大的個體差異",
+   "q": "關於情緒壓力（stress）影響口顎系統的生理與神經機制，下列敘述何者正確？①可能透過降低γ傳出纖維（gamma efferent）的活動，使肌肉張性（muscle tonicity）升高 ②可能透過下視丘（hypothalamus）的活動，影響自主神經系統（autonomic nervous system） ③可能持續提升交感神經系統（sympathetic nervous system）活動，影響肌肉張性 ④個體對壓力源（stressor）主觀感受的程度，有很大的個體差異",
    "o": [
     "僅②③",
     "僅①④",

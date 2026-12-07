@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['opt-111-2-opt2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "一材質為樹脂（折射率為 1.50）之稜鏡，其頂角（apical angle）為 25°，此稜鏡之最小偏移角度（minimalangle of deviation）為多少？",
+   "q": "一材質為樹脂（折射率為 1.50）之稜鏡，其頂角（apical angle）為 25°，此稜鏡之最小偏移角度（minimal angle of deviation）為多少？",
    "o": [
     "37.50°",
     "25.00°",

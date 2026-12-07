@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p023'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "關於精簡指令集電腦（Reduced Instruction Set Computer, RISC）與複雜指令集電腦（Complex InstructionSet Computer, CISC）的比較之敘述，下列何者正確？",
+   "q": "關於精簡指令集電腦（Reduced Instruction Set Computer, RISC）與複雜指令集電腦（Complex Instruction Set Computer, CISC）的比較之敘述，下列何者正確？",
    "o": [
     "RISC 是早期且過時的架構，現今的處理器皆為 CISC 架構",
     "在 CISC 上編寫程式，比在 RISC 上編寫程式，來得複雜與困難",

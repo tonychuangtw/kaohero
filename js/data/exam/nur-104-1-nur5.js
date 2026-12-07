@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nur-104-1-nur5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述，何者最符合沙利文（Sullivan）和佩普洛（Peplau）所提出的人際關係模式（InterpersonalModel）？",
+   "q": "下列敘述，何者最符合沙利文（Sullivan）和佩普洛（Peplau）所提出的人際關係模式（Interpersonal Model）？",
    "o": [
     "護理師透過關懷與支持，幫助病人體驗真誠互信的護病關係",
     "協助病人以能減輕焦慮且可被接受的行為取代偏差行為",

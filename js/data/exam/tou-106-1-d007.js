@@ -788,7 +788,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "A: Ich lerne Deutsch, aber der Wortschatz ist schwer und die Grammatik ist kompliziert.B: ...Welche Antwort passt nicht?",
+   "q": "A: Ich lerne Deutsch, aber der Wortschatz ist schwer und die Grammatik ist kompliziert. B: ...Welche Antwort passt nicht?",
    "o": [
     "Es ist unmöglich, dass du alles auf einmal kannst. Nimm dir Zeit!",
     "Hier ist mein Tipp: immer ein Vokabelnheft dabei haben und Wörter lernen.",
@@ -802,7 +802,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "A: Guten Morgen, Herr Vogt! Was ist mit Ihnen passiert?B: Keine Ahnung! Heute ging alles schief.Was ist richtig?",
+   "q": "A: Guten Morgen, Herr Vogt! Was ist mit Ihnen passiert? B: Keine Ahnung! Heute ging alles schief. Was ist richtig?",
    "o": [
     "Heute ist Herr Vogt ein Pechvogel.",
     "Heute ist Herr Vogt krank.",
@@ -844,7 +844,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A: Jochen, wir können heute nicht Fußball spielen. Morgen habe ich eine prüfung.B: Dann drücke ich dir ganz fest die Daumen, Max.Was ist richtig?",
+   "q": "A: Jochen, wir können heute nicht Fußball spielen. Morgen habe ich eine prüfung. B: Dann drücke ich dir ganz fest die Daumen, Max. Was ist richtig?",
    "o": [
     "Jochen findet es schade, dass Max nicht zum Fußball spielen kommen kann.",
     "Jochen wünscht, dass Max viel Erfolg mit der Prüfung hat.",
@@ -900,7 +900,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "A: Wollen Sie ein Glas Bier, Herr Kuhn?B: Danke, wenn es keine Umstände macht.Was ist richtig?",
+   "q": "A: Wollen Sie ein Glas Bier, Herr Kuhn? B: Danke, wenn es keine Umstände macht. Was ist richtig?",
    "o": [
     "Herr Kuhn möchte gern ein Glas Bier.",
     "Herr Kuhn möchte kein Bier trinken.",

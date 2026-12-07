@@ -865,7 +865,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列那些中樞神經退化疾病需要考慮認知障礙的介入？①肌萎縮性側索硬化症（amyotrophic lateralsclerosis） ②多發性硬化症（multiple sclerosis） ③帕金森氏症（Parkinson's disease） ④阿茲海默症（Alzheimer's disease）",
+   "q": "下列那些中樞神經退化疾病需要考慮認知障礙的介入？①肌萎縮性側索硬化症（amyotrophic lateral sclerosis） ②多發性硬化症（multiple sclerosis） ③帕金森氏症（Parkinson's disease） ④阿茲海默症（Alzheimer's disease）",
    "o": [
     "①②③④",
     "僅②③④",

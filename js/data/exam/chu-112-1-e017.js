@@ -394,7 +394,7 @@ window.APP_EXAM_PAPERS['chu-112-1-e017'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "在一個完全隨機實驗設計中有 5 種處理（treatment），共有 45 個受試者。已知總變異量（Sum of SquaresTotal）為 460，組間變異（Sum of Squares Between）為 300。組內均方和（Mean Squared Error, MSE）為何？",
+   "q": "在一個完全隨機實驗設計中有 5 種處理（treatment），共有 45 個受試者。已知總變異量（Sum of Squares Total）為 460，組間變異（Sum of Squares Between）為 300。組內均方和（Mean Squared Error, MSE）為何？",
    "o": [
     "75",
     "60",
@@ -408,7 +408,7 @@ window.APP_EXAM_PAPERS['chu-112-1-e017'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "在一個完全隨機實驗設計中有 5 種處理（treatment），每個處理中有 7 個受試者。已知總變異量（Sum ofSquares Total）為 450，組間變異（Sum of Squares Between）為 300。欲了解 5 種處理之間是否存在顯著差異，檢定統計量為何？",
+   "q": "在一個完全隨機實驗設計中有 5 種處理（treatment），每個處理中有 7 個受試者。已知總變異量（Sum of Squares Total）為 450，組間變異（Sum of Squares Between）為 300。欲了解 5 種處理之間是否存在顯著差異，檢定統計量為何？",
    "o": [
     "75",
     "60",

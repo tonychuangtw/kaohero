@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c023'] = {
    "type": "single",
    "q": "達倫道夫（Dahrendolf）的理論，在當代衝突理論中甚具代表性。下列敘述，何者最適合說明其論點？",
    "o": [
-    "達倫道夫將其對權力、社會及犯罪的概念彙整，提出六個原理來說明犯罪的社會事實（the social realityof crime）",
+    "達倫道夫將其對權力、社會及犯罪的概念彙整，提出六個原理來說明犯罪的社會事實（the social reality of crime）",
     "強調團體間權力的衝突是犯罪問題的核心，沒有一個人在本質上是犯罪的，犯罪的定義是由權勢階級加以界定",
     "主張以「正常的對立」（normal antagonisms）及社會內團體的衝突來解釋犯罪發生的成因，較優勢的團體會影響立法而保護其既得利益",
     "認為社會是一種「強迫性之協調結合」（imperatively coordinated association）；亦即，社會是由各種利益相衝突的團體所構成，彼此間被強迫地集合在一起"
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "奠定現代犯罪學基礎、開啟實證犯罪學新紀元的創始者，而被稱為「犯罪學三聖」（the holy three ofCriminology）的學者為：",
+   "q": "奠定現代犯罪學基礎、開啟實證犯罪學新紀元的創始者，而被稱為「犯罪學三聖」（the holy three of Criminology）的學者為：",
    "o": [
     "邊沁（Bentham）、貝加利亞（Beccaria）、龍布羅梭（Lombroso）",
     "龍布羅梭（Lombroso）、費利（Ferri）、加洛法洛（Garofalo）",

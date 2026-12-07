@@ -119,7 +119,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent1'] = {
    "type": "single",
    "q": "有關口腔腺體的敘述，下列何者正確？",
    "o": [
-    "口腔小唾液腺包括有唇腺（labial gland）、頰腺（buccal gland）、腭腺（palatine gland）、舌腺（lingualgland）、門齒腺（incisive gland）等腺體",
+    "口腔小唾液腺包括有唇腺（labial gland）、頰腺（buccal gland）、腭腺（palatine gland）、舌腺（lingual gland）、門齒腺（incisive gland）等腺體",
     "顎下腺的腺泡細胞主要為黏液腺泡（mucous acini）",
     "舌下腺大部分由漿液腺泡（serous acini）組成",
     "腮腺的唾液產量最高，亦是唾液腺結石發生率最高的腺體"
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent1'] = {
    "type": "single",
    "q": "關於理想咬合（ideal occlusion）的敘述，下列何者錯誤？",
    "o": [
-    "上顎第一大臼齒的近心頰側咬頭（mesiobuccal cusp）是與下顎第一大臼齒的近心頰側溝（mesiobuccalgroove）對齊",
+    "上顎第一大臼齒的近心頰側咬頭（mesiobuccal cusp）是與下顎第一大臼齒的近心頰側溝（mesiobuccal groove）對齊",
     "上顎犬齒會咬在下顎犬齒與下顎第一小臼齒的頰側楔隙（buccal embrasure）之間",
     "上顎牙齒的齒軸方向比起下顎牙齒的齒軸方向偏向舌側",
     "上顎後牙的舌側咬頭是在下顎的咬合窩內"

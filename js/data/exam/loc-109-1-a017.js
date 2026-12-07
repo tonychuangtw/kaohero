@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a017'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "設 ( )= +∑ ( cos + sin )為函數 ( ) = ，− < < 之傅立葉級數（Fourierseries），其中 , , 為常數，下列何者正確？",
+   "q": "設 ( )= +∑ ( cos + sin )為函數 ( ) = ，− < < 之傅立葉級數（Fourier series），其中 , , 為常數，下列何者正確？",
    "o": [
     "",
     "",

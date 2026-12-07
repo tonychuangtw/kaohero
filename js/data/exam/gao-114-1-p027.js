@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p027'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列 Pseudo code:a=1; b=1; c=0;f(a,b,i) { if(i==0) return (a);else { c=a+b; i=i-1;f(c,a,i);}}如果參數 i 的值一開始為 5，執行後 function f()結果為何？",
+   "q": "下列 Pseudo code:a=1; b=1; c=0;f(a,b,i) { if(i==0) return (a); else { c=a+b; i=i-1;f(c,a,i);}}如果參數 i 的值一開始為 5，執行後 function f()結果為何？",
    "o": [
     "13",
     "32",

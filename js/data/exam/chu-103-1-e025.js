@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e025'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "《醫學標題表》（MeSH）的交互參照中，see/X 的關係說明中，如 CancerSee Neoplasms下列敘述何者正確？",
+   "q": "《醫學標題表》（MeSH）的交互參照中，see/X 的關係說明中，如 Cancer See Neoplasms下列敘述何者正確？",
    "o": [
     "See 與 X 表示兩者的階層關係",
     "Cancer 是採用詞",

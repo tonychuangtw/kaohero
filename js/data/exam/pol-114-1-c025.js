@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c025'] = {
    "type": "single",
    "q": "What is the last paragraph mainly about?",
    "o": [
-    "The political value of Churchill’s dinner parties.",
+    "The political value of Churchill’ s dinner parties.",
     "The dishes commonly seen on Churchill’ s dinner table.",
     "The friends and enemies Churchill made at dinner parties.",
     "The sense of humor Churchill displayed at his dining table."

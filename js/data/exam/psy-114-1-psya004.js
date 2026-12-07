@@ -311,7 +311,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya004'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "關於性侵害加害者處遇模式，常用的整合治療計畫有那些？①問題解決導向治療（solution-oriented therapy） ＿＿＿ ②敘事取向治療（narrative approach） ③再犯預防治療（relapseprevention program） ④認知行為治療（cognitive behavior therapy）",
+   "q": "關於性侵害加害者處遇模式，常用的整合治療計畫有那些？①問題解決導向治療（solution-oriented therapy） ＿＿＿ ②敘事取向治療（narrative approach） ③再犯預防治療（relapse prevention program） ④認知行為治療（cognitive behavior therapy）",
    "o": [
     "①②",
     "③④",

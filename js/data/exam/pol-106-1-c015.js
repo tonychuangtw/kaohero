@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "The Coast Guard Administration, Executive Yuan, is ____ to ensuring national maritime security, Taiwan'ssafety in the high seas and coastal areas, protecting the country's oceanic resources, and safeguarding the rightsand interests of the people.",
+   "q": "The Coast Guard Administration, Executive Yuan, is ____ to ensuring national maritime security, Taiwan's safety in the high seas and coastal areas, protecting the country's oceanic resources, and safeguarding the rights and interests of the people.",
    "o": [
     "committed",
     "scheduled",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "The Taiping Island humanitarian rescue exercise on Nov. 29, 2016, conducted as part of President Tsai's policyto ____ Taiping Island into a base for the provision of humanitarian aid and logistical support in the South ChinaSea.",
+   "q": "The Taiping Island humanitarian rescue exercise on Nov. 29, 2016, conducted as part of President Tsai's policy to ____ Taiping Island into a base for the provision of humanitarian aid and logistical support in the South China Sea.",
    "o": [
     "transport",
     "transmit",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "In many maritime regions of the world, illegal fishing has massively contributed to the ___ of fish stocks,especially in developing countries' coastal waters.",
+   "q": "In many maritime regions of the world, illegal fishing has massively contributed to the ___ of fish stocks, especially in developing countries' coastal waters.",
    "o": [
     "boom",
     "index",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "When a maritime accident occurs, Taiwan Coast Guard promptly activates rescue efforts to prevent ____ of thesituation.",
+   "q": "When a maritime accident occurs, Taiwan Coast Guard promptly activates rescue efforts to prevent ____ of the situation.",
    "o": [
     "deterioration",
     "compensation",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Our government initiated an aggressive program against illegal activities which increased the number ofinvestigation, ___________ and fines for violations of fishing regulations occurring within the TCGA-administered waters.",
+   "q": "Our government initiated an aggressive program against illegal activities which increased the number of investigation, ___________ and fines for violations of fishing regulations occurring within the TCGA-administered waters.",
    "o": [
     "expulsions",
     "exculpation",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "The TCGA was recently _______ Taiwanese fishing boats into the disputed waters including the ExclusiveEconomic Zones, which are claimed by Taiwan, Japan, and Philippine.",
+   "q": "The TCGA was recently _______ Taiwanese fishing boats into the disputed waters including the Exclusive Economic Zones, which are claimed by Taiwan, Japan, and Philippine.",
    "o": [
     "sending",
     "requiring",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "To reduce the effects of ________ , it is recommended that vessel hulls have an effective anti-fouling treatmentapplied.",
+   "q": "To reduce the effects of ________ , it is recommended that vessel hulls have an effective anti-fouling treatment applied.",
    "o": [
     "excavation",
     "ecology",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "To prevent all dangers of navigation, the limitation of the vessels proves to be a point of ______ to avoidimmediate danger.",
+   "q": "To prevent all dangers of navigation, the limitation of the vessels proves to be a point of ______ to avoid immediate danger.",
    "o": [
     "departure",
     "deviation",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "According to the International Code of Signals (ICS), each flag represents a letter, signals or numbers and canspell out a word or message. What is the signal of single-flag '' L '' ?",
+   "q": "According to the International Code of Signals (ICS), each flag represents a letter, signals or numbers and can spell out a word or message. What is the signal of single-flag '' L '' ?",
    "o": [
     "You are taking in, or discharging, or carrying dangerous goods.",
     "You should stop your vessel instantly.",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "When radiotelephony is used for the communication between vessels or stations, duty officers should complywith the '' ICS Letter Spelling Table '' to pronounce each letter clearly. If you are the duty officer, how do youspell '' ETA '' ?",
+   "q": "When radiotelephony is used for the communication between vessels or stations, duty officers should comply with the '' ICS Letter Spelling Table '' to pronounce each letter clearly. If you are the duty officer, how do you spell '' ETA '' ?",
    "o": [
     "Estimated Time of Approach",
     "Expected Time of Approval",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "When two power-driven vessels are meeting on reciprocal or nearly reciprocal courses so as to involve risk ofcollision, each shall alter her course to __________ so that each shall pass on the port side of the other.",
+   "q": "When two power-driven vessels are meeting on reciprocal or nearly reciprocal courses so as to involve risk of collision, each shall alter her course to __________ so that each shall pass on the port side of the other.",
    "o": [
     "starboard",
     "right",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Neither the carrier nor the ship shall be responsible for loss or damage of cargo, arising or resulting from arrestor ＿＿＿ ________ of the TCGS, or seizure under legal process.",
+   "q": "Neither the carrier nor the ship shall be responsible for loss or damage of cargo, arising or resulting from arrest or ＿＿＿ ________ of the TCGS, or seizure under legal process.",
    "o": [
     "restraint",
     "restriction",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "One of the most important missions of the TCGA is its ＿＿＿ ___________ ＿＿＿ over the disputed Taiping Island withinthe Spratly Islands in the South China Sea.",
+   "q": "One of the most important missions of the TCGA is its ＿＿＿ ___________ ＿＿＿ over the disputed Taiping Island within the Spratly Islands in the South China Sea.",
    "o": [
     "jurisdiction",
     "commission",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "One of the extraordinary functions of TCGA is to perform intelligence-gathering mission, and while executingthe function, the TCGA is subjected to the supervisory and ________ ＿＿＿ from the National Security Bureau.",
+   "q": "One of the extraordinary functions of TCGA is to perform intelligence-gathering mission, and while executing the function, the TCGA is subjected to the supervisory and ________ ＿＿＿ from the National Security Bureau.",
    "o": [
     "arbitration",
     "coordination",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "The TCGA is committed to ensuring national maritime security, the most important missions are including andnot limited to: the investigation and ＿＿＿ _______ of smuggling operations and illegal vessels or people enteringor exiting the country, search and rescue, and intelligence gathering.",
+   "q": "The TCGA is committed to ensuring national maritime security, the most important missions are including and not limited to: the investigation and ＿＿＿ _______ of smuggling operations and illegal vessels or people entering or exiting the country, search and rescue, and intelligence gathering.",
    "o": [
     "torture",
     "seizure",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "The TCGA takes part in numerous missions such as search and rescue, extradition of ＿＿＿ ________, andanti-smuggling operations.",
+   "q": "The TCGA takes part in numerous missions such as search and rescue, extradition of ＿＿＿ ________, and anti-smuggling operations.",
    "o": [
     "abductor",
     "conductor",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "The new search & rescue (SAR) Patrol Boat is a ______ mode vessel, as the crew does not live onboard, but isbased out of a shore station.",
+   "q": "The new search & rescue (SAR) Patrol Boat is a ______ mode vessel, as the crew does not live onboard, but is based out of a shore station.",
    "o": [
     "crew",
     "light",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "ROC, under the name Chinese Taipei, is a member of Western and Central ______ Fisheries Commission(WCPFC), therefore authorized to execute high sea boarding and inspection by flying the WCPFC inspectionflag.",
+   "q": "ROC, under the name Chinese Taipei, is a member of Western and Central ______ Fisheries Commission (WCPFC), therefore authorized to execute high sea boarding and inspection by flying the WCPFC inspection flag.",
    "o": [
     "Pacific",
     "Patrol",

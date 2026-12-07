@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何種自體抗體與肉芽腫性多血管炎（granulomatosis with polyangiitis）／韋格納氏肉芽腫（Wegner'sgranulomatosis）最相關？",
+   "q": "下列何種自體抗體與肉芽腫性多血管炎（granulomatosis with polyangiitis）／韋格納氏肉芽腫（Wegner's granulomatosis）最相關？",
    "o": [
     "p-ANCA",
     "c-ANCA",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是b型流行性感冒嗜血桿菌（Haemophilus influenzae type b, Hib）的結合型疫苗（conjugatevaccine）特性？",
+   "q": "下列何者不是b型流行性感冒嗜血桿菌（Haemophilus influenzae type b, Hib）的結合型疫苗（conjugate vaccine）特性？",
    "o": [
     "與破傷風類毒素（tetanus toxoid）結合",
     "可活化輔助型T細胞",

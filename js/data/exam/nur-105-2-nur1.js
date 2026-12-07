@@ -988,7 +988,7 @@ window.APP_EXAM_PAPERS['nur-105-2-nur1'] = {
    "o": [
     "全身性紅斑狼瘡（Systemic lupus erythematosus）起因於體內無法清除凋亡細胞，致使細胞核內成分暴露誘發自體抗體的形成",
     "微生物感染過程中，微生物抗原可能引發分子模擬（molecular mimicry）機制，致使抗微生物抗原之抗體攻擊自體器官",
-    "葛瑞夫茲症（Graves' disease）乃自體抗體結合甲狀腺上皮細胞之甲狀腺刺激素受體（thyroidstimulating hormone receptor, TSHR），導致細胞活化增生",
+    "葛瑞夫茲症（Graves' disease）乃自體抗體結合甲狀腺上皮細胞之甲狀腺刺激素受體（thyroid stimulating hormone receptor, TSHR），導致細胞活化增生",
     "自體免疫引起之糖尿病（autoimmune diabetes）乃自體抗體對胰島 β 細胞的破壞，與 T 細胞無關"
    ],
    "a": 3,

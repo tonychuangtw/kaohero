@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psya002'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "「以焦慮症為例，會對畏懼症中的焦慮強度和頻率，依據0到4的量尺進行評分，其中1代表輕度或偶發症狀，4代表持續且嚴重的症狀」，顯示DSM-5較DSM-IV增加了對特定障礙症（specificdisorder）嚴重程度之何方面的評估？",
+   "q": "「以焦慮症為例，會對畏懼症中的焦慮強度和頻率，依據0到4的量尺進行評分，其中1代表輕度或偶發症狀，4代表持續且嚴重的症狀」，顯示DSM-5較DSM-IV增加了對特定障礙症（specific disorder）嚴重程度之何方面的評估？",
    "o": [
     "類別評估",
     "質化評估",
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psya002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "依據Barlow所提出之triple vulnerability theory，邊緣型人格障礙症（borderlinepersonality disorder, BPD）的第一層脆弱性（first vulnerability）是指下列何者？",
+   "q": "依據Barlow所提出之triple vulnerability theory，邊緣型人格障礙症（borderline personality disorder, BPD）的第一層脆弱性（first vulnerability）是指下列何者？",
    "o": [
     "早期教養環境經驗造成的創傷或虐待",
     "大腦涉及情緒經驗和調控區域的功能性連結缺失",
@@ -551,8 +551,8 @@ window.APP_EXAM_PAPERS['psy-115-1-psya002'] = {
    "q": "根據DSM-5，下列何種心理疾患，出現的年齡普遍是在嬰幼兒時期？",
    "o": [
     "注意力不足／過動症（ADHD）、語言障礙症（speech and language disorders）",
-    "自閉症類群障礙症（autism spectrum disorder）、迴避／節制型攝食症（avoidant/restrictivefood intake disorder）",
-    "自閉症類群障礙症（autism spectrum disorder）、對立反抗症（oppositional defiantdisorder）",
+    "自閉症類群障礙症（autism spectrum disorder）、迴避／節制型攝食症（avoidant/restrictive food intake disorder）",
+    "自閉症類群障礙症（autism spectrum disorder）、對立反抗症（oppositional defiant disorder）",
     "智能發展障礙症（intellectual developmental disorder）、焦慮症（anxiety disorder）"
    ],
    "a": 1,

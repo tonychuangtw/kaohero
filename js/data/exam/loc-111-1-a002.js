@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['loc-111-1-a002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "With advances in digital and information technology, the healthcare sector can ＿＿＿ on the use of big dataanalytics.",
+   "q": "With advances in digital and information technology, the healthcare sector can ＿＿＿ on the use of big data analytics.",
    "o": [
     "capitalize",
     "tantalize",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['loc-111-1-a002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "It was impossible to sue them for ＿＿＿ the contract because the deadline for finishing the project had not beenspecified.",
+   "q": "It was impossible to sue them for ＿＿＿ the contract because the deadline for finishing the project had not been specified.",
    "o": [
     "reimbursing",
     "bailing",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['loc-111-1-a002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The game is a typical open-world action game, with a huge city to explore, an ＿＿＿ number of collectibles tofind, and lots of bad guys to beat up.",
+   "q": "The game is a typical open-world action game, with a huge city to explore, an ＿＿＿ number of collectibles to find, and lots of bad guys to beat up.",
    "o": [
     "obscene",
     "obsolete",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['loc-111-1-a002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Studies show that how a teacher ＿＿＿ his classroom assessment policies not only influences what students learnbut also how they learn.",
+   "q": "Studies show that how a teacher ＿＿＿ his classroom assessment policies not only influences what students learn but also how they learn.",
    "o": [
     "achieves",
     "prolongs",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['loc-111-1-a002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The coastline in this country has become a joyful ＿＿＿ for enthusiastic surfers who love going around differentideal spots for surfing.",
+   "q": "The coastline in this country has become a joyful ＿＿＿ for enthusiastic surfers who love going around different ideal spots for surfing.",
    "o": [
     "haste",
     "haul",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['loc-111-1-a002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "People see the woman in white as rather ＿＿＿ because she often wanders around the street holding scissors andcutting off the leaves from the trees along the road.",
+   "q": "People see the woman in white as rather ＿＿＿ because she often wanders around the street holding scissors and cutting off the leaves from the trees along the road.",
    "o": [
     "barren",
     "captive",
@@ -714,7 +714,7 @@ window.APP_EXAM_PAPERS['loc-111-1-a002'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Mary failed her test and was really upset. According to the passage, which of the following measures may NOThelp her feel better?",
+   "q": "Mary failed her test and was really upset. According to the passage, which of the following measures may NOT help her feel better?",
    "o": [
     "Take Mary out for a walk in the woods.",
     "Chat with Mary and let her express her feelings.",

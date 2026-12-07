@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是腸內菌科（Enterobacteriaceae）的共同特性：①glucose fermentation (+) ②motility (+) ③nitratereduction (+)",
+   "q": "下列何者是腸內菌科（Enterobacteriaceae）的共同特性：①glucose fermentation (+) ②motility (+) ③nitrate reduction (+)",
    "o": [
     "僅①②",
     "①②③",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Clinical and Laboratory Standards Institute（CLSI）目前建議採用何種抗生素的紙錠擴散法（disk diffusionmethod）來偵測oxacillin-resistant staphylococci？",
+   "q": "Clinical and Laboratory Standards Institute（CLSI）目前建議採用何種抗生素的紙錠擴散法（disk diffusion method）來偵測oxacillin-resistant staphylococci？",
    "o": [
     "penicillin",
     "cefoxitin",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Exophiala jeanselmei 可引起下列何種疾病？ ①eumycotic mycetoma ②tinea ③subcutaneousphaeohyphomycosis ④thrush",
+   "q": "Exophiala jeanselmei 可引起下列何種疾病？ ①eumycotic mycetoma ②tinea ③subcutaneous phaeohyphomycosis ④thrush",
    "o": [
     "僅①②",
     "僅②③",

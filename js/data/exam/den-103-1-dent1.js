@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "恆牙牙齒形態上有兩個橫嵴（transverse ridge）特徵之牙齒，於International NumberingSystem（= Federation Dentaire Internationale）牙齒命名表示方法，是那顆牙齒之命名？",
+   "q": "恆牙牙齒形態上有兩個橫嵴（transverse ridge）特徵之牙齒，於International Numbering System（= Federation Dentaire Internationale）牙齒命名表示方法，是那顆牙齒之命名？",
    "o": [
     "6",
     "16",
@@ -490,7 +490,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent1'] = {
     "乳牙牙冠的牙本質較薄",
     "乳牙的牙髓角（pulp horn）比較接近咬合面（或切緣）",
     "乳牙的牙釉帽（enamel cap）厚度比較均勻",
-    "乳牙齒頸區的牙釉稜柱（enamel rods）走向越朝向牙骨質牙釉質交界（cementoenameljunction）"
+    "乳牙齒頸區的牙釉稜柱（enamel rods）走向越朝向牙骨質牙釉質交界（cementoenamel junction）"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤在此。乳牙齒頸部的牙釉稜柱是向「咬合面（切緣）」方向斜走，恆牙才是向牙骨質牙釉質交界方向斜走。\n❌ (A) 正確。乳牙牙冠的牙本質較薄。\n❌ (B) 正確。乳牙的牙髓角較高，更接近咬合面。\n❌ (C) 正確。乳牙的牙釉帽厚度約 1 mm 且相當均勻。\n📚 出處：Ten Cate's Oral Histology／乳牙形態學"

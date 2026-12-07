@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp6'] = {
    "type": "single",
    "q": "有關使用聽力檢查儀器的敘述，下列何者錯誤？",
    "o": [
-    "不同型號之氣導耳機有著各自的參考等同閾值聲壓級值（reference equivalent threshold soundpressure levels, RETSPLs）",
+    "不同型號之氣導耳機有著各自的參考等同閾值聲壓級值（reference equivalent threshold sound pressure levels, RETSPLs）",
     "聽力檢查儀器的耳機故障可以直接更換另一部同款型號的耳機使用",
     "每年以電聲檢查（psychoacoustic method）校正聽力儀才能確保聽力測試結果正確",
     "骨導式耳機校正需要使用人工乳突（artificial mastoid）而不是人工耳（artificial ear）"
@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp6'] = {
    "o": [
     "教導聽力損失個案應用放鬆的適應策略（adaptive strategies）",
     "建立最佳的溝通環境，並確定說話者最佳角度的建構策略（constructive strategies）",
-    "教導聽話者專注於語言及臉部線索，由可辨識訊息推測談話內容的專注策略（attendingstragegies）",
+    "教導聽話者專注於語言及臉部線索，由可辨識訊息推測談話內容的專注策略（attending stragegies）",
     "教導聽力損失個案事先準備談話內容的預期策略（anticipatory strategies）"
    ],
    "a": 1,

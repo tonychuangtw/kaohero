@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "If your skin type is _____ oily, the pores around the T-zone would produce the most oil and tend toward blackheadformation.",
+   "q": "If your skin type is _____ oily, the pores around the T-zone would produce the most oil and tend toward blackhead formation.",
    "o": [
     "prehistorically",
     "predominantly",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Many successful leaders believe that a _____ approach should be taken in order to solve complex problems, withfeasible solutions often being preferred over more idealistic ones.",
+   "q": "Many successful leaders believe that a _____ approach should be taken in order to solve complex problems, with feasible solutions often being preferred over more idealistic ones.",
    "o": [
     "resilient",
     "resistant",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The thriller movie had the audience on the _____ of their seats, who eagerly anticipated the next twist and turn inthe plot.",
+   "q": "The thriller movie had the audience on the _____ of their seats, who eagerly anticipated the next twist and turn in the plot.",
    "o": [
     "ledge",
     "surface",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "We were told about the meeting just one day before. Our report was prepared in such a _____ and contained severalmistakes.",
+   "q": "We were told about the meeting just one day before. Our report was prepared in such a _____ and contained several mistakes.",
    "o": [
     "stupor",
     "privilege",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "In Japan, combined junior high and senior high schools are mostly _____, but the number of public ones isincreasing.",
+   "q": "In Japan, combined junior high and senior high schools are mostly _____, but the number of public ones is increasing.",
    "o": [
     "collective",
     "communal",

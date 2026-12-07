@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "當患者肱二頭肌（biceps）失能時，治療師可教導患者利用下列那些肌肉代償做出手肘彎曲的動作？①尺側伸腕肌（extensorcarpi ulnaris） ②肱橈肌（brachioradialis） ③旋前圓肌（pronator teres） ④橈側伸腕長肌（extensor carpi radialislongus）",
+   "q": "當患者肱二頭肌（biceps）失能時，治療師可教導患者利用下列那些肌肉代償做出手肘彎曲的動作？①尺側伸腕肌（extensor carpi ulnaris） ②肱橈肌（brachioradialis） ③旋前圓肌（pronator teres） ④橈側伸腕長肌（extensor carpi radialis longus）",
    "o": [
     "①②③",
     "②③④",
@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "一個案雙側截肢（bilateral amputation），右側截肢高度為長肘上截肢（long transhumeral）、左側為短肘上截肢（shorttranshumeral）。他是一名漁港工人，在工作中經常需要用超過20磅重的握力來抓取深海魚貨，下列何種義肢零件或狀況最適合？",
+   "q": "一個案雙側截肢（bilateral amputation），右側截肢高度為長肘上截肢（long transhumeral）、左側為短肘上截肢（short transhumeral）。他是一名漁港工人，在工作中經常需要用超過20磅重的握力來抓取深海魚貨，下列何種義肢零件或狀況最適合？",
    "o": [
     "兩手均使用手動義肢、不採用任何電子控制義肢",
     "右側套筒（socket）採用內鎖式手肘（internal locking elbow）",
@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot3'] = {
    "o": [
     "自主打開（voluntary open）較自主關閉（voluntary close）常被使用",
     "自主打開（voluntary open）和自主關閉（voluntary close）都是透過義肢上的控制纜線操控之",
-    "自主打開（voluntary open）和自主關閉（voluntary close）都是透過腕單元（wrist unit）連接到前臂套筒（forearmsocket）",
+    "自主打開（voluntary open）和自主關閉（voluntary close）都是透過腕單元（wrist unit）連接到前臂套筒（forearm socket）",
     "自主打開（voluntary open）在機械構造上較自主關閉（voluntary close）複雜"
    ],
    "a": 3,
@@ -834,7 +834,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot3'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為燒燙傷常見的後遺症？①異位骨化症（heterotopic ossification） ②搔癢（pruritus） ③不耐熱（heatintolerance）",
+   "q": "下列何者為燒燙傷常見的後遺症？①異位骨化症（heterotopic ossification） ②搔癢（pruritus） ③不耐熱（heat intolerance）",
    "o": [
     "僅①②",
     "僅②③",

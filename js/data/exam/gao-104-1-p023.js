@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "關聯式資料庫（relational database）中有一個表格 order，根據 SQL 標準執行了下列 SQL 指令“CREATETRIGGER unknown AFTER INSERT ON order……”，則下列敘述何者正確？",
+   "q": "關聯式資料庫（relational database）中有一個表格 order，根據 SQL 標準執行了下列 SQL 指令“CREATE TRIGGER unknown AFTER INSERT ON order……”，則下列敘述何者正確？",
    "o": [
     "當我們對 order 表格新增一筆資料後，此 trigger 內定義的內容會自動被執行",
     "我們可以隨時視需要呼叫此 trigger 執行其定義的內容",
@@ -367,7 +367,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
     "資料鏈結層負責「點對點的資料框（point-to-point frame）」傳送",
     "路由器（router）之架構不包含資料鏈結層",
     "有些資料鏈結層協定也包含錯誤控制（error control）與流量控制（flow control）",
-    "資料鏈結層位址一般稱作實體位址（physical addresses）或媒體存取控制層位址（media access control, orMAC addresses）"
+    "資料鏈結層位址一般稱作實體位址（physical addresses）或媒體存取控制層位址（media access control, or MAC addresses）"
    ],
    "a": 1,
    "exp": "✅ (B) 路由器須在各介面收送資料框，必然包含資料鏈結層，故敘述錯誤。\n❌ (A) 資料鏈結層負責相鄰節點間的資料框傳送。\n❌ (C) 部分協定確實提供錯誤控制與流量控制。\n❌ (D) 該層位址即實體位址或媒體存取控制位址。\n📚 出處：計算機網路－資料鏈結層。"
@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列 Java 程式執行結果輸出為何？import java.lang.*;import java.util.*;class test{public static void main (String[] argv){List<Integer> list=new ArrayList<Integer>();list.add(Integer.valueOf(2));list.add(Integer.valueOf(4));list.add(Integer.valueOf(6));list.add(Integer.valueOf(8));Collections.reverse(list);System.out.println(list.get(0));}}",
+   "q": "下列 Java 程式執行結果輸出為何？import java.lang.*;import java.util.*;class test{public static void main (String[] argv){List<Integer> list=new ArrayList<Integer>();list.add(Integer.valueOf(2));list.add(Integer.valueOf(4));list.add(Integer.valueOf(6));list.add(Integer.valueOf(8));Collections.reverse(list); System.out.println(list.get(0));}}",
    "o": [
     "2",
     "4",
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>main(){int a, b, c;scanf(\"%d\",\"%d\", &a, &b);c=max(a, b);printf(\"%d\\n\", c);system(\"PAUSE\");}",
+   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>main(){int a, b, c;scanf(\"%d\",\"%d\", &a, &b); c=max(a, b);printf(\"%d\\n\", c);system(\"PAUSE\");}",
    "o": [
     "若輸入兩個整數 36,19，則輸出為 36 並跳行",
     "若輸入兩個整數 36,19，則輸出為 19 並跳行",

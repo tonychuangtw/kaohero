@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e024'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "主題式資源指引（Subject Gateway）的五大基本課題為：主題範疇（Subject Scope）、資源品質評鑑標準（Quality Criteria）、資源描述（Resource Description）、分類（Categorization）、維運（Responsibility forMaintenance），試問「資訊必須正確、即時，且來源具有權威性」是屬於何項課題的原則？",
+   "q": "主題式資源指引（Subject Gateway）的五大基本課題為：主題範疇（Subject Scope）、資源品質評鑑標準（Quality Criteria）、資源描述（Resource Description）、分類（Categorization）、維運（Responsibility for Maintenance），試問「資訊必須正確、即時，且來源具有權威性」是屬於何項課題的原則？",
    "o": [
     "主題範疇",
     "資源品質評鑑標準",

@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['nsi-115-1-nsia003'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "The preservation of the natural ecology requires collective action to combat pollution and promotepractices.",
+   "q": "The preservation of the natural ecology requires collective action to combat pollution and promote practices.",
    "o": [
     "superficial",
     "sustainable",

@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列erythropoietin皮下注射給藥之半衰期，由短至長依序排列為何？①epoetin alfa ②darbepoetinalfa ③methoxy polyethylene glycol-epoetin beta",
+   "q": "下列erythropoietin皮下注射給藥之半衰期，由短至長依序排列為何？①epoetin alfa ②darbepoetin alfa ③methoxy polyethylene glycol-epoetin beta",
    "o": [
     "①②③",
     "①③②",
@@ -1106,7 +1106,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph5'] = {
    "q": "陳女士，目前multiple myeloma（MM）控制良好，住院欲收集自體幹細胞保存，以便未來進行自體幹細胞移植。選定cyclophosphamide 2000 mg/m² ＋filgrastim 4 μg/kg/day做為幹細胞收集使用處方，針對幹細胞收集，下列敘述何者錯誤？",
    "o": [
     "MM為血液惡性疾病，故應進行異體幹細胞移植，不建議收集自體幹細胞並進行自體幹細胞移植",
-    "自體幹細胞收集完成後須以-120℃冷凍保存，但為了避免幹細胞受損，通常會使用dimethylsulfoxide（DMSO）做為抗凍劑",
+    "自體幹細胞收集完成後須以-120℃冷凍保存，但為了避免幹細胞受損，通常會使用dimethyl sulfoxide（DMSO）做為抗凍劑",
     "MM病人大多是進行周邊血幹細胞收集。一般而言，周邊血幹細胞單次收集量皆比骨髓幹細胞為多",
     "filgrastim的使用是為了促使骨髓幹細胞移動至周邊血液中，建議劑量通常為10 μg/kg/day，此處方劑量明顯有誤"
    ],

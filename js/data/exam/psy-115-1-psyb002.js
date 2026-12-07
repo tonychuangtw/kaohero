@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psyb002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "關於女性主義治療反對《精神疾病診斷與統計手冊》（Diagnostic and Statistical Manual ofMental Disorders, DSM）的主要理由，下列敘述何者錯誤？",
+   "q": "關於女性主義治療反對《精神疾病診斷與統計手冊》（Diagnostic and Statistical Manual of Mental Disorders, DSM）的主要理由，下列敘述何者錯誤？",
    "o": [
     "診斷本身的標籤化，可能造成對個案的去人性化",
     "在治療過程，DSM診斷無法與治療方法相對應",

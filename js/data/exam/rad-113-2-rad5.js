@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "o": [
     "核苷酸切除修復（NER）路徑有缺陷時，不會增加細胞對紫外線輻射的敏感度",
     "毛細血管擴張性運動失調（Ataxia-Telangiectasia-like disorder）的患者對輻射線非常敏感",
-    "配對錯誤修復（MMR）的參與酵素包括DNA糖苷酶（DNA glycosylase）以及AP核酸內切酶（APendonuclease）",
+    "配對錯誤修復（MMR）的參與酵素包括DNA糖苷酶（DNA glycosylase）以及AP核酸內切酶（AP endonuclease）",
     "范康尼氏貧血（Fanconi anemia）患者對會誘發DNA雙股之交錯連結（cross-linking）的藥物非常不敏感"
    ],
    "a": 1,
@@ -385,10 +385,10 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "type": "single",
    "q": "下圖TMR與PDD的關係，下列敘述何者正確？",
    "o": [
-    "TMR(d,r ) = PDD(d,r,f) / 100 × [(f + d)/(f + d 2d max) ]",
+    "TMR(d,r ) = PDD(d,r,f) / 100 × [(f + d)/(f + d 2 d max) ]",
     "S STMR(d,rd) = PDD(d,r,f) / 100 × [(f + d)/(f + dmax) ]2 × [ p(rd0) / p(rd)]S",
     "TMR(d,rd) = PDD(d,r,f) / 100 × [ p(rd0) / Sp(rd)]",
-    "TMR(d,r ) = PDD(d,r,f) / 100 × [(f + dd2 Smax)/(f + d) ] × [ p(rd0) / Sp(rd)]"
+    "TMR(d,r ) = PDD(d,r,f) / 100 × [(f + d d2 Smax)/(f + d) ] × [ p(rd0) / Sp(rd)]"
    ],
    "a": 1,
    "fig": "img/q/113090_309_55_27.webp",
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "直線加速器治療機，其劑量校正點位於SSD＝100 cm、d 2max＝1.5 cm，照野10×10 cm 處，劑量率 = 1.0 cGy/ MU。若欲在等中心點（SAD＝100 cm），照野7×12 cm2，深度10 cm處的腫瘤給予200 cGy的劑量，則需給予多少MU的照射？Sc S S S【 （8.8×8.8）=0.98， c（7.5×7.5）=0.97， p（8.8×8.8）=0.97， p（7.5×7.5）=0.96，TPR（7×12,10）=0.837，TMR（7×12,10）=0.768】",
+   "q": "直線加速器治療機，其劑量校正點位於SSD＝100 cm、d 2 max＝1.5 cm，照野10×10 cm 處，劑量率 = 1.0 cGy/ MU。若欲在等中心點（SAD＝100 cm），照野7×12 cm2，深度10 cm處的腫瘤給予200 cGy的劑量，則需給予多少MU的照射？Sc S S S【 （8.8×8.8）=0.98， c（7.5×7.5）=0.97， p（8.8×8.8）=0.97， p（7.5×7.5）=0.96，TPR（7×12,10）=0.837，TMR（7×12,10）=0.768】",
    "o": [
     "266",
     "251",

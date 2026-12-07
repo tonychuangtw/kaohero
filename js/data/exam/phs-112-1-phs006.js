@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['phs-112-1-phs006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "對於計畫行為論（Theory of Planned Behavior, TPB）與理性行為理論（Theory of ReasonedAction, TRA）敘述，何者錯誤？",
+   "q": "對於計畫行為論（Theory of Planned Behavior, TPB）與理性行為理論（Theory of Reasoned Action, TRA）敘述，何者錯誤？",
    "o": [
     "理性行為理論認為，個人對特定行為偏好的行為意圖，會受到個人是否認同的態度及重要他人是否支持的主觀規範二者或其中之一的影響",
     "理性行為論較計畫行為論更受學者重視，被認定為較完整的行為意圖模式",
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['phs-112-1-phs006'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "工作壓力對於個體的身心健康有很大的影響，請問根據工作需求控制模式（Job demand controlmodel, Karasek, 1979），下列那種工作狀況會產生最大的壓力？",
+   "q": "工作壓力對於個體的身心健康有很大的影響，請問根據工作需求控制模式（Job demand control model, Karasek, 1979），下列那種工作狀況會產生最大的壓力？",
    "o": [
     "高控制、高需求",
     "低控制、低需求",

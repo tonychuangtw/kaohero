@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "En España, al viajar en un tren de alta velocidad, hay que pasar __________ por el control deseguridad.",
+   "q": "En España, al viajar en un tren de alta velocidad, hay que pasar __________ por el control de seguridad.",
    "o": [
     "los billetes",
     "las maletas",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "La noche del 31 de diciembre es Nochevieja, la gente suele ir a _______, allí está el reloj que va adar las doce campanadas anunciando el nuevo año.",
+   "q": "La noche del 31 de diciembre es Nochevieja, la gente suele ir a _______, allí está el reloj que va a dar las doce campanadas anunciando el nuevo año.",
    "o": [
     "la Puerta de Alcalá de Madrid",
     "la Puerta del Sol de Madrid",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "A: Doctor, me duele mucho la cabeza y tengo gripe. B: Tómese estas pastillas _____ que le baje lafiebre.",
+   "q": "A: Doctor, me duele mucho la cabeza y tengo gripe. B: Tómese estas pastillas _____ que le baje la fiebre.",
    "o": [
     "en",
     "a",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "A: Tengo que enviarle los billetes de tren de alta velocidad a mi padre. B: ¿No ____ has enviadotodavía?",
+   "q": "A: Tengo que enviarle los billetes de tren de alta velocidad a mi padre. B: ¿No ____ has enviado todavía?",
    "o": [
     "se los",
     "les los",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "A: María, ¿cuántas personas van a venir a mi fiesta de cumpleaños? B: Solamente _____ hayasinvitado.",
+   "q": "A: María, ¿cuántas personas van a venir a mi fiesta de cumpleaños? B: Solamente _____ hayas invitado.",
    "o": [
     "quién",
     "que",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "En las vacaciones, los empleados de la compañía aérea suelen _______ para negociar con lossuperiores.",
+   "q": "En las vacaciones, los empleados de la compañía aérea suelen _______ para negociar con los superiores.",
    "o": [
     "hacer juerga",
     "hacer paro",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Ayer tuve un dolor de cabeza terrible, ahora sigo ________ algunas molestias, pero nada encomparación con lo de ayer.",
+   "q": "Ayer tuve un dolor de cabeza terrible, ahora sigo ________ algunas molestias, pero nada en comparación con lo de ayer.",
    "o": [
     "tengo",
     "a tener",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Da la casualidad de que su talla está ____ en este color, pero tenemos otros de color azul y rojo yademás están muy bien de precio.",
+   "q": "Da la casualidad de que su talla está ____ en este color, pero tenemos otros de color azul y rojo y además están muy bien de precio.",
    "o": [
     "gastada",
     "acostada",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A: Estoy agotado, ¡no puedo más! B: No trabajes tanto, no puede ser que sólo _____ cinco horas aldía.",
+   "q": "A: Estoy agotado, ¡no puedo más! B: No trabajes tanto, no puede ser que sólo _____ cinco horas al día.",
    "o": [
     "duermas",
     "duermes",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Cuando voy a un país y no conozco su lengua, aprendo algunas palabras y _______ útiles paracomunicarme con los nativos.",
+   "q": "Cuando voy a un país y no conozco su lengua, aprendo algunas palabras y _______ útiles para comunicarme con los nativos.",
    "o": [
     "mapas",
     "frases",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "En el mundo natural no _____ residuos: los residuos de una especie se convierten en alimentos paraotra.",
+   "q": "En el mundo natural no _____ residuos: los residuos de una especie se convierten en alimentos para otra.",
    "o": [
     "hay",
     "tiene",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "¡Por fin, terminó el curso! Tengo muchos planes para este verano: en julio _____________, porquequiero ahorrar dinero para viajar por Europa.",
+   "q": "¡Por fin, terminó el curso! Tengo muchos planes para este verano: en julio _____________, porque quiero ahorrar dinero para viajar por Europa.",
    "o": [
     "voy a visitar París",
     "voy a trabajar en un Hotel en Cádiz durante un mes",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "En España se hablan cuatro lenguas: español, catalán, gallego y vasco o euskera. El español es___________ de España pero hay varias regiones donde además de español se habla otra lenguaoficial.",
+   "q": "En España se hablan cuatro lenguas: español, catalán, gallego y vasco o euskera. El español es___________ de España pero hay varias regiones donde además de español se habla otra lengua oficial.",
    "o": [
     "el segundo idioma",
     "una lengua extranjera",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Los españoles suelen comer sobre las dos de la tarde y cenan sobre las nueve o las diez de la noche,por eso comen algo _______.",
+   "q": "Los españoles suelen comer sobre las dos de la tarde y cenan sobre las nueve o las diez de la noche, por eso comen algo _______.",
    "o": [
     "al día",
     "entre ambas comidas",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "La dieta mediterránea es _______ que, desde hace varios siglos, siguen los pueblos de la ribera delmar Mediterráneo.",
+   "q": "La dieta mediterránea es _______ que, desde hace varios siglos, siguen los pueblos de la ribera del mar Mediterráneo.",
    "o": [
     "la principal fuente de grasa",
     "la fiesta común",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Normalmente los españoles tienen vacaciones _____________. Casi siempre pasan las vacacionesde Navidad con su familia y las de verano, con su familia o amigos.",
+   "q": "Normalmente los españoles tienen vacaciones _____________. Casi siempre pasan las vacaciones de Navidad con su familia y las de verano, con su familia o amigos.",
    "o": [
     "en dos periodos del año",
     "con muchas nubes",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Clara está organizando su armario. Quiere poner cada _________ en su caja correspondiente, peroestá un poco despistada y necesita ayuda.",
+   "q": "Clara está organizando su armario. Quiere poner cada _________ en su caja correspondiente, pero está un poco despistada y necesita ayuda.",
    "o": [
     "imagen y sonido",
     "casa de verano",
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "No queremos ir a una ciudad; buscamos un lugar rodeado de naturaleza, con selva, de grandesmontañas, para hacer una ruta.",
+   "q": "No queremos ir a una ciudad; buscamos un lugar rodeado de naturaleza, con selva, de grandes montañas, para hacer una ruta.",
    "o": [
     "Lanzarote",
     "Bogotá",
@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Queremos pasar nuestros primeros días de casados en una isla y hacer algo exótico, como pasear encamello y contemplar paisajes volcánicos.",
+   "q": "Queremos pasar nuestros primeros días de casados en una isla y hacer algo exótico, como pasear en camello y contemplar paisajes volcánicos.",
    "o": [
     "Cancún",
     "Bogotá",
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Planeo un viaje de tres meses, primero a una ciudad grande para disfrutar de su oferta cultural;después quiero conocer otras ciudades del mismo país y sus países vecinos.",
+   "q": "Planeo un viaje de tres meses, primero a una ciudad grande para disfrutar de su oferta cultural; después quiero conocer otras ciudades del mismo país y sus países vecinos.",
    "o": [
     "Málaga",
     "Cancún",

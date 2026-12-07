@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['psy-107-1-psya005'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何種注意力功能與前額葉的關聯性最高？①視空間注意力（visuospatial attention） ②專注力（focusedattention） ＿＿＿ ③分散注意力（divided attention） ④持續注意力（sustained attention）",
+   "q": "下列何種注意力功能與前額葉的關聯性最高？①視空間注意力（visuospatial attention） ②專注力（focused attention） ＿＿＿ ③分散注意力（divided attention） ④持續注意力（sustained attention）",
    "o": [
     "①②",
     "①③",
@@ -474,7 +474,7 @@ window.APP_EXAM_PAPERS['psy-107-1-psya005'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "DSM-5 雙相情緒及其相關障礙症（bipolar and related disorders）中混合特徵特性說明（mixed featuresspecifier）之定義為，除了現有之情感狀態外，最近發作還必須出現至少幾項來自不同極向的症狀？",
+   "q": "DSM-5 雙相情緒及其相關障礙症（bipolar and related disorders）中混合特徵特性說明（mixed features specifier）之定義為，除了現有之情感狀態外，最近發作還必須出現至少幾項來自不同極向的症狀？",
    "o": [
     "二項",
     "三項",
@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['psy-107-1-psya005'] = {
     "思覺失調症（Schizophrenia）",
     "類思覺失調症（Schizophreniform Disorder）",
     "短暫精神病症（Brief Psychotic Disorder）",
-    "其他特定的思覺失調類群及其他精神病症（Other Specified Schizophrenia Spectrum and Other PsychoticDisorder）"
+    "其他特定的思覺失調類群及其他精神病症（Other Specified Schizophrenia Spectrum and Other Psychotic Disorder）"
    ],
    "a": 3
   }

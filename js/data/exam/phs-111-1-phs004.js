@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['phs-111-1-phs004'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "民眾搶買防疫險的行為符合那些健康經濟學理論？①道德危險（moral hazard） ②逆選擇（adverseselection） ③風險中立（risk neutral）",
+   "q": "民眾搶買防疫險的行為符合那些健康經濟學理論？①道德危險（moral hazard） ②逆選擇（adverse selection） ③風險中立（risk neutral）",
    "o": [
     "①②③",
     "①③",
@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['phs-111-1-phs004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "全球健康（global health）概念演化過程有四階段，①全球健康（global health） ②公共衛生（publichealth） ③熱帶醫學（tropical medicine） ④國際健康（international health）。請依時間發展順序，選出從以前到現在的排列：",
+   "q": "全球健康（global health）概念演化過程有四階段，①全球健康（global health） ②公共衛生（public health） ③熱帶醫學（tropical medicine） ④國際健康（international health）。請依時間發展順序，選出從以前到現在的排列：",
    "o": [
     "①②③④",
     "③④①②",

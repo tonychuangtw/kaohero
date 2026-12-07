@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "er die Prüfung nicht bestanden hat, ist schon schlimm genug. Du sollst ihn nicht weiter mit deinerFragerei quälen.",
+   "q": "er die Prüfung nicht bestanden hat, ist schon schlimm genug. Du sollst ihn nicht weiter mit deiner Fragerei quälen.",
    "o": [
     "Ob",
     "Weil",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Der Kursleiter hat ＿＿＿ erklärt, dass der Unterricht am Montag ausfallen soll, da der Dienstag einFeiertag ist.",
+   "q": "Der Kursleiter hat ＿＿＿ erklärt, dass der Unterricht am Montag ausfallen soll, da der Dienstag ein Feiertag ist.",
    "o": [
     "sich bereit",
     "sich damit einverstanden",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Nachdem wir eine ganze Stunde lang Schneeballschlacht gemacht hatten, wurden mir alle Finger vorKälte ＿＿＿ .",
+   "q": "Nachdem wir eine ganze Stunde lang Schneeballschlacht gemacht hatten, wurden mir alle Finger vor Kälte ＿＿＿ .",
    "o": [
     "weh",
     "taub",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Die Besitzer haben ＿＿＿ ihres Geschäftes entschlossen. So schwach ist die Konjunktur seit den letztenJahren.",
+   "q": "Die Besitzer haben ＿＿＿ ihres Geschäftes entschlossen. So schwach ist die Konjunktur seit den letzten Jahren.",
    "o": [
     "zum Verlust",
     "sich zum Nachlassen",
@@ -1034,7 +1034,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
     "Ja, nun empfindet der Esel seine Schmerzen nicht mehr und lebt ganz glücklich weiter.",
     "Ja, er hat den Esel zerrissen, damit den Dorn aus seinem Fuß zu ziehen.",
     "Ja, aber nur dem Wortlaut nach. In der Tat jedoch nicht.",
-    "Ja, der Esel ist ihm ein Dorn im Auge, deshalb hat er ihn zerrissen, damit er ihn (den Esel) nicht immersehen muss."
+    "Ja, der Esel ist ihm ein Dorn im Auge, deshalb hat er ihn zerrissen, damit er ihn (den Esel) nicht immer sehen muss."
    ],
    "a": 2,
    "exp": "✅ (C) 狼表面遵守承諾替驢子拔刺，實際上卻趁機把驢子吃掉，故「就字面上是守了諾，實際上卻沒有」。\n❌ (A) 驢子最後被吃掉，並非安然無恙地繼續生活。\n❌ (B) 狼拔刺是為了吃牠，並非因守諾而使牠免於痛苦，敘述顛倒。\n❌ (D) 「眼中釘」的理解雖有趣，但並非原文情節所表達的守諾問題。\n📚 出處：閱讀測驗文本《Der Esel und der Wolf》寓意理解",
@@ -1079,7 +1079,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
     "Klimawandel ist prima, man braucht dann keine Klimaanlage mehr.",
     "Treibhausgase sind gut für die Menschen, weil Benzin und Gas dann billiger werden.",
     "Es handelt sich in diesem kurzen Text um ein ökologisches Problem.",
-    "Erderwärmung geht darauf zurück, dass man zu wenig Auto fährt und zu wenig Rinder und Kühezüchtet."
+    "Erderwärmung geht darauf zurück, dass man zu wenig Auto fährt und zu wenig Rinder und Kühe züchtet."
    ],
    "a": 2,
    "exp": "✅ (C) 文本主題為氣候變遷、溫室效應等，屬生態環境問題，故選「這是有關生態問題的短文」。\n❌ (A) 氣候變遷並非好事，也不會因此不需空調。\n❌ (B) 溫室氣體對人類並非有益，也與油氣價格無關。\n❌ (D) 全球暖化源於人類活動過多（如開車多、畜牧多），而非「太少」，敘述相反。\n📚 出處：閱讀測驗文本《Der Klimawandel》主旨理解",
@@ -1108,7 +1108,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "o": [
     "Wer weniger oder gar kein Rindfleisch isst, lebt umweltverträglicher.",
     "Mit der globalen Erderwärmung erzielt man die ökonomische Globalisierung.",
-    "Die Abgase der Fahrzeuge und der Fabriken sind für den sogenannten Treibhauseffektmitverantwortlich.",
+    "Die Abgase der Fahrzeuge und der Fabriken sind für den sogenannten Treibhauseffekt mitverantwortlich.",
     "Zu viel Kohlendioxid schadet der Luft."
    ],
    "a": 1,
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Welcher Satz hat die gleiche Bedeutung wie die von dem folgenden Satz: Erderwärumg wird durch dieTreibhausgase ausgelöst.",
+   "q": "Welcher Satz hat die gleiche Bedeutung wie die von dem folgenden Satz: Erderwärumg wird durch die Treibhausgase ausgelöst.",
    "o": [
     "Die Erderwärumg besteht aus den Treibhausgasen.",
     "Die Erderwärmung entsteht durch die Treibhausgase.",

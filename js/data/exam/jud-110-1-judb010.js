@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['jud-110-1-judb010'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "美國犯罪學家赫胥（Travis Hirschi）的社會控制理論（Social Control Theory；社會鍵理論 SocialBond Theory），是最具影響力的犯罪學理論之一。有關此理論的內容，下列敘述何者正確？",
+   "q": "美國犯罪學家赫胥（Travis Hirschi）的社會控制理論（Social Control Theory；社會鍵理論 Social Bond Theory），是最具影響力的犯罪學理論之一。有關此理論的內容，下列敘述何者正確？",
    "o": [
     "認為人性是道德或是利他的動物",
     "社會鍵的要素包含依附（attachment）、監督（supervision）及信念（belief）",

@@ -353,7 +353,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "面罩（face mask）用於緊急通氣時，可選擇下列何種形式？①口對面罩（mouth-to-mask） ②袋瓣面罩式甦醒器（bag-valve-mask resuscitators） ③非侵襲性呼吸器對面罩 ④氧驅動式甦醒器（oxygen-poweredresuscitators）對面罩",
+   "q": "面罩（face mask）用於緊急通氣時，可選擇下列何種形式？①口對面罩（mouth-to-mask） ②袋瓣面罩式甦醒器（bag-valve-mask resuscitators） ③非侵襲性呼吸器對面罩 ④氧驅動式甦醒器（oxygen-powered resuscitators）對面罩",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -954,7 +954,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "使用誘發性肺量計法（incentive spirometry）的禁忌症有那些？①胸腔開完刀的病人 ②病人肺活量（vitalcapacity）小於 10 mL/kg ③吸氣量（inspiratory capacity）大於預測值 ④侷限性肺疾（restrictive lungdisease）",
+   "q": "使用誘發性肺量計法（incentive spirometry）的禁忌症有那些？①胸腔開完刀的病人 ②病人肺活量（vital capacity）小於 10 mL/kg ③吸氣量（inspiratory capacity）大於預測值 ④侷限性肺疾（restrictive lung disease）",
    "o": [
     "僅②",
     "僅②③",

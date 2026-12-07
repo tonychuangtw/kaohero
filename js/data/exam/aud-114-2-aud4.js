@@ -660,7 +660,7 @@ window.APP_EXAM_PAPERS['aud-114-2-aud4'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何種聽力損失適合佩戴雙側跨傳式（bilateral contralateral routing of signals,BICROS）助聽器？",
+   "q": "下列何種聽力損失適合佩戴雙側跨傳式（bilateral contralateral routing of signals, BICROS）助聽器？",
    "o": [
     "雙側輕度聽損",
     "一耳極重度聽損；一耳輕度聽損",

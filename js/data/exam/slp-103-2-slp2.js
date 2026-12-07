@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "失語症的治療可分成「以歷程處理為導向（process-oriented treatment」以及「以功能為導向（functionalapproach」，下列何者屬於以歷程處理為導向的治療方式？①Supported conversation intervention②confrontation naming drills ③Sentence Production Program for Aphasia ④Promoting Aphasics’Communicative Effectiveness（PACE） ⑤Semantic Feature Analysis Treatment ⑥Conversationalcoaching①④⑤ ②③⑤ ①④⑥ ②③④",
+   "q": "失語症的治療可分成「以歷程處理為導向（process-oriented treatment」以及「以功能為導向（functional approach」，下列何者屬於以歷程處理為導向的治療方式？①Supported conversation intervention②confrontation naming drills ③Sentence Production Program for Aphasia ④Promoting Aphasics’ Communicative Effectiveness（PACE） ⑤Semantic Feature Analysis Treatment ⑥Conversational coaching①④⑤ ②③⑤ ①④⑥ ②③④",
    "o": [
     "",
     "",
@@ -828,7 +828,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "以下那一項評估工具不是用來評量失語症個案的「功能性溝通能力」（a measure of functionalcommunication）？",
+   "q": "以下那一項評估工具不是用來評量失語症個案的「功能性溝通能力」（a measure of functional communication）？",
    "o": [
     "",
     "",
@@ -930,7 +930,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "在「詞彙提取」（word retrieval）的測驗表現上，治療師發現劉先生對於名詞的提取特別有困難，而另一位個案曹先生則有提取動詞的困難。劉先生和曹先生受損的大腦區域（依序）最可能是？supramarginal gyrus; Left angular gyrusior frontal cortex; Left occipito-parietal junction",
+   "q": "在「詞彙提取」（word retrieval）的測驗表現上，治療師發現劉先生對於名詞的提取特別有困難，而另一位個案曹先生則有提取動詞的困難。劉先生和曹先生受損的大腦區域（依序）最可能是？supramarginal gyrus; Left angular gyrus ior frontal cortex; Left occipito-parietal junction",
    "o": [
     "",
     "",

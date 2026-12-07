@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad3'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "在 SPECT 影像重建中，採用 iterative reconstruction（例如 OSEM）相較於傳統的 filteredbackprojection（FBP）技術，下列敘述何者最適當？",
+   "q": "在 SPECT 影像重建中，採用 iterative reconstruction（例如 OSEM）相較於傳統的 filtered backprojection（FBP）技術，下列敘述何者最適當？",
    "o": [
     "顯著加快計算速度",
     "增加投影角度數以提升空間解析度",

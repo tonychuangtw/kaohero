@@ -858,7 +858,7 @@ window.APP_EXAM_PAPERS['vet-108-2-vet1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "有關牛木舌病 （wooden tongue） 的敘述，何者正確 ？①因為炎症及纖維化造成舌頭變硬及腫大，病變有時會擴及顎下及咽背淋巴結 ②是一種化膿性炎症反應，以嗜中性球浸潤為主 ③是由 Actinobacilluslignieresii 感染所引起",
+   "q": "有關牛木舌病 （wooden tongue） 的敘述，何者正確 ？①因為炎症及纖維化造成舌頭變硬及腫大，病變有時會擴及顎下及咽背淋巴結 ②是一種化膿性炎症反應，以嗜中性球浸潤為主 ③是由 Actinobacillus lignieresii 感染所引起",
    "o": [
     "僅①②",
     "僅①③",

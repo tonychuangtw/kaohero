@@ -76,7 +76,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "q": "有關肺微血管楔壓（pulmonary capillary wedge pressure, PCWP）之敘述，下列何者錯誤？",
    "o": [
     "可於肺動脈置入 Swan-Ganz catheter 測得",
-    "理想情況下，PCWP 相對應於左心室舒張末期壓力（left ventricular end-diastolicpressure）",
+    "理想情況下，PCWP 相對應於左心室舒張末期壓力（left ventricular end-diastolic pressure）",
     "可以用來分辨肺水腫是屬於靜水性（hydrostatic）或非靜水性（non-hydrostatic）",
     "使用較高的吐氣末陽壓（positive end-expiratory pressure, PEEP）時，測到的 PCWP 較低"
    ],
@@ -249,7 +249,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "40歲女病人胸悶，spirometry 如下：下列敘述何者錯誤？test Actual Predicted %predictedFVC 3.2L 4L 80%FEV₁ 1.6L 3.2L 50%FEV₁／FVC 50% 70%",
+   "q": "40歲女病人胸悶，spirometry 如下：下列敘述何者錯誤？test Actual Predicted %predicted FVC 3.2L 4L 80%FEV₁ 1.6L 3.2L 50%FEV₁／FVC 50% 70%",
    "o": [
     "應問病史，來診斷是否氣喘",
     "Obstructive lung disease",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列有關高容積量心臟衰竭（hypervolemic heart failure）病人接受陽壓通氣（positivepressure ventilation）輔助治療之敘述，何者錯誤？",
+   "q": "下列有關高容積量心臟衰竭（hypervolemic heart failure）病人接受陽壓通氣（positive pressure ventilation）輔助治療之敘述，何者錯誤？",
    "o": [
     "改善左心室射出量（left ventricle ejection）",
     "增加心輸出量（cardiac output）",
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "術後病患容易產生肺塌陷（atelectasis）或通氣灌流失衡（ventilation-perfusionmismatch），主要是因為發生下列何種情況？",
+   "q": "術後病患容易產生肺塌陷（atelectasis）或通氣灌流失衡（ventilation-perfusion mismatch），主要是因為發生下列何種情況？",
    "o": [
     "閉合容量（closing capacity）大於功能肺餘量（functional residual capacity）",
     "閉合容量（closing capacity）大於全肺容量（total lung capacity）",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "成人使用 3100B 高頻率振盪通氣（high frequency oscillation ventilation），ABG（arterialblood gas）中，PaCO2 突然上升到 90 mm Hg，應立即處置，下列敘述何者錯誤？",
+   "q": "成人使用 3100B 高頻率振盪通氣（high frequency oscillation ventilation），ABG（arterial blood gas）中，PaCO2 突然上升到 90 mm Hg，應立即處置，下列敘述何者錯誤？",
    "o": [
     "先以甦醒球bagging",
     "用suction tube檢測氣管內管的通暢性",
@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "測量使用呼吸器病人呼吸作功（work of breathing），常以 Campbell diagram 計算，請問三角面積 ABC 代表為何？（CL：代表吸氣始末零流速點 AB點之連線，Ccw：代表胸廓延展線（chest wall compliancecurve）A C點連線，Pes：食道壓）",
+   "q": "測量使用呼吸器病人呼吸作功（work of breathing），常以 Campbell diagram 計算，請問三角面積 ABC 代表為何？（CL：代表吸氣始末零流速點 AB點之連線，Ccw：代表胸廓延展線（chest wall compliance curve）A C點連線，Pes：食道壓）",
    "o": [
     "阻力作功（resistive work）",
     "彈力作功（elastic work）",
@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "噴霧治療（aerosol therapy）時，平均氣霧粒子大小（mass median aerodynamic diameter,MMAD）介於何種範圍時，最可能沉積於下呼吸道？",
+   "q": "噴霧治療（aerosol therapy）時，平均氣霧粒子大小（mass median aerodynamic diameter, MMAD）介於何種範圍時，最可能沉積於下呼吸道？",
    "o": [
     "0.1～1 µm",
     "1～5 µm",
@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "type": "single",
    "q": "使用呼吸器的病患出現支氣管肋膜瘻管（bronchopleural fistula），下列何種處置最不適當？",
    "o": [
-    "使用全通氣支持（total ventilatory support）優於部分通氣支持（partial ventilatorysupport）",
+    "使用全通氣支持（total ventilatory support）優於部分通氣支持（partial ventilatory support）",
     "使用潮氣量 6～8 mL/kg",
     "儘速使病患脫離呼吸器",
     "避免出現呼吸性鹼中毒（respiratory alkalosis）"
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "有關呼吸器病患之營養給予，下列敘述何者正確？①使用全靜脈營養，Total parenteralnutrition（TPN）比使用經腸道營養（enteral tube feedings）較易產生感染 ②使用經腸道營養之患者比使用全靜脈營養者較易產生血糖過高 ③對平躺病患施予經腸道營養較易併發肺炎，病患於餵食時應採半坐姿（semirecumbent position）以減少併發肺炎之機會 ④使用經腸道營養之患者較易出現小腸纖毛萎縮 ⑤給予過多營養量會導致二氧化碳產生過量，不利於呼吸器脫離",
+   "q": "有關呼吸器病患之營養給予，下列敘述何者正確？①使用全靜脈營養，Total parenteral nutrition（TPN）比使用經腸道營養（enteral tube feedings）較易產生感染 ②使用經腸道營養之患者比使用全靜脈營養者較易產生血糖過高 ③對平躺病患施予經腸道營養較易併發肺炎，病患於餵食時應採半坐姿（semirecumbent position）以減少併發肺炎之機會 ④使用經腸道營養之患者較易出現小腸纖毛萎縮 ⑤給予過多營養量會導致二氧化碳產生過量，不利於呼吸器脫離",
    "o": [
     "僅①③⑤",
     "僅①②③④",

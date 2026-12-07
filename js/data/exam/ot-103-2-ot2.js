@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot2'] = {
     "第一次世界大戰期間，職能治療人員在法國醫療基地的傑出表現，讓人們肯定職能治療服務",
     "第二次世界大戰後，出現了大量的傷兵讓職能治療人力需求大增，促進了職能治療助理（certified occupational therapy assistant）的教育課程發展",
     "去機構化運動（deinstitutionalization movement）促進了心理疾病職能治療進入社區",
-    "當美國職能治療師學會（AOTA）協助成立美國職能治療師證照考試中心（National Boardfor Certification in Occupational Terapy）後，使得學會會員人數大增"
+    "當美國職能治療師學會（AOTA）協助成立美國職能治療師證照考試中心（National Board for Certification in Occupational Terapy）後，使得學會會員人數大增"
    ],
    "a": 3,
    "exp": "✅ (D) 此敘述錯誤。NBCOT 於 1986 年自 AOTA 獨立後，證照認證與學會會員資格脫鉤，治療師不必加入學會也能取得並維持執照，AOTA 會員人數因此下降而非大增。\n❌ (A) 正確。一次大戰期間重建助理被派往法國的醫療基地，其成效讓軍方與社會認可職能治療的價值。\n❌ (B) 正確。二戰後傷兵眾多、人力短缺，促成 1950 年代末職能治療助理（COTA）教育課程與認證制度的建立。\n❌ (C) 正確。1960–1970 年代的去機構化運動使精神病患回到社區，帶動社區心理職能治療的發展。\n📚 出處：美國職能治療發展史—AOTA 與 NBCOT 的分立"
@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "標準化評估工具包括常模參照（norm-referenced, NR）與效標參照（criterion-referenced,CR）二種，下列有關二者的比較何者正確？",
+   "q": "標準化評估工具包括常模參照（norm-referenced, NR）與效標參照（criterion-referenced, CR）二種，下列有關二者的比較何者正確？",
    "o": [
     "NR比CR更適合ADL與IADL的評估",
     "CR比NR更適合兒童發展層級的評估",
@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "有關人類職能表現的模式（Model of Human Occupation）表現能力（performancecapacity）的敘述，下列何者最適當？",
+   "q": "有關人類職能表現的模式（Model of Human Occupation）表現能力（performance capacity）的敘述，下列何者最適當？",
    "o": [
     "主要探討生理與心理因素如何影響個人參與職能的動機",
     "指將個人行動組織成模式（patterns）與規律（routines）的過程，強調個人主觀經驗對職能表現的重要性，特別是當職能表現受到限制時",
@@ -1126,10 +1126,10 @@ window.APP_EXAM_PAPERS['ot-103-2-ot2'] = {
    "type": "single",
    "q": "有關美國職能治療系大學生實習細節之規範，為下列何者？",
    "o": [
-    "職能治療師認證教育課程標準（ Standards for an Accredited Education Program for theOccupational Therapist）",
-    "特殊教育認證教育課程標準（ Standards for an Accredited Education Program for theSpecialized Education）",
-    "復健醫學認證教育課程標準（ Standards for an Accredited Education Program for theRehabilitation Medicine）",
-    "臨床醫學認證教育課程標準（ Standards for an Accredited Education Program for theClinical Medicine）"
+    "職能治療師認證教育課程標準（ Standards for an Accredited Education Program for the Occupational Therapist）",
+    "特殊教育認證教育課程標準（ Standards for an Accredited Education Program for the Specialized Education）",
+    "復健醫學認證教育課程標準（ Standards for an Accredited Education Program for the Rehabilitation Medicine）",
+    "臨床醫學認證教育課程標準（ Standards for an Accredited Education Program for the Clinical Medicine）"
    ],
    "a": 0,
    "exp": "✅ (A) 美國職能治療系學生的臨床實習（level I、level II 的時數、督導與內容）規範於《Standards for an Accredited Educational Program for the Occupational Therapist》，由 ACOTE（職能治療教育認證委員會）訂定並據以認證各校課程。\n❌ (B) 特殊教育屬另一專業領域，其認證標準不規範職能治療學生的實習。\n❌ (C) 復健醫學為醫師專科訓練範疇，與職能治療系學生實習規範無關。\n❌ (D) 臨床醫學認證標準規範的是醫學系教育，非職能治療。\n📚 出處：ACOTE《Standards for an Accredited Educational Program for the Occupational Therapist》"

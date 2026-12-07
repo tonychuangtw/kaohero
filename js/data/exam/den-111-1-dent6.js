@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent6'] = {
     "顱側板生長（cranial vault growth）主要是因應腦的生長合併骨縫合生長（suture growth）",
     "顱底（cranial base）主要是以軟骨聯合（synchondrosis）為生長中心（growth center），產生軟骨內生骨的生成（endochondral bone formation）",
     "上顎骨主要是間葉型的骨生成（mesenchymal bone formation）",
-    "下顎骨主要是以髁（condyle）為生長中心（growth center），產生軟骨內生骨的生成（endochondral boneformation）"
+    "下顎骨主要是以髁（condyle）為生長中心（growth center），產生軟骨內生骨的生成（endochondral bone formation）"
    ],
    "a": 3,
    "exp": "✅ (D) 髁軟骨是「生長部位」而不是生長中心——它沒有獨立的生長潛能，而是被動地隨著下顎往前下位移去填補空缺；把它說成生長中心是舊觀念，已被移植實驗推翻，所以這句錯誤。\n❌ (A) 敘述正確：顱蓋隨腦部生長以骨縫方式擴張。\n❌ (B) 敘述正確：顱底的軟骨聯合是真正的生長中心。\n❌ (C) 敘述正確：上顎屬膜內（間葉型）骨生成。\n📚 出處：Proffit, Contemporary Orthodontics, 6th ed.（Sites vs. centers of growth）。"
@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何種裝置較適合用來治療短臉型二級異常咬合？①機能矯正裝置（activator） ②哈柏矯正裝置（Herbstappliance） ③頸部式頭套（cervical headgear） ④高拉式頭套（high-pull headgear）",
+   "q": "下列何種裝置較適合用來治療短臉型二級異常咬合？①機能矯正裝置（activator） ②哈柏矯正裝置（Herbst appliance） ③頸部式頭套（cervical headgear） ④高拉式頭套（high-pull headgear）",
    "o": [
     "①②",
     "③④",
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent6'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "關於上顎生長不足（maxillary deficiency）的生長調控（growth modification），目前針對上顎前拉（maxillaryprotraction）的處置，下列敘述何者錯誤？",
+   "q": "關於上顎生長不足（maxillary deficiency）的生長調控（growth modification），目前針對上顎前拉（maxillary protraction）的處置，下列敘述何者錯誤？",
    "o": [
     "FR-III 功能性矯正裝置（FR-III functional appliance）的效果有限",
     "使用傳統的面罩（facemask）治療，年紀愈大的孩童會有比較多的牙齒移動以及下顎骨向下向後旋轉",
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "可用來矯治第一大臼齒異位萌出（ectopic eruption）的裝置為下列何者？①矯正彈性分離器（orthodonticelastic separator） ②Halterman裝置 ③Humphrey裝置 ④Hyrax裝置",
+   "q": "可用來矯治第一大臼齒異位萌出（ectopic eruption）的裝置為下列何者？①矯正彈性分離器（orthodontic elastic separator） ②Halterman裝置 ③Humphrey裝置 ④Hyrax裝置",
    "o": [
     "①②③④",
     "僅①②③",
@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "有一血友病患者，其白血球計數為3000/mm³，其中分葉嗜中性球（segment neutrophils）占20%，帶狀嗜中性球（band neutrophils）占5%，嗜鹼性球（basophils）占2%，嗜酸性球（eosinophils）占3%，淋巴球（lymphocytes）占65%，單核球（monocyte）占5%，請問其絕對嗜中性球計數（absolute neutrophil count,ANC）為下列何者？",
+   "q": "有一血友病患者，其白血球計數為3000/mm³，其中分葉嗜中性球（segment neutrophils）占20%，帶狀嗜中性球（band neutrophils）占5%，嗜鹼性球（basophils）占2%，嗜酸性球（eosinophils）占3%，淋巴球（lymphocytes）占65%，單核球（monocyte）占5%，請問其絕對嗜中性球計數（absolute neutrophil count, ANC）為下列何者？",
    "o": [
     "600",
     "750",
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "美國醫學研究所（Institute of Medicine）指出，公共衛生的核心功能包含：評估（assessment）、發展政策（policy development）、確保（assurance）。美國各州及特區牙醫主管學會（Association of State andTerritorial Dental Directors, ASTDD）依此3類核心功能，列出10項牙科公共衛生應有之對應策略。下列何者屬於「評估」？",
+   "q": "美國醫學研究所（Institute of Medicine）指出，公共衛生的核心功能包含：評估（assessment）、發展政策（policy development）、確保（assurance）。美國各州及特區牙醫主管學會（Association of State and Territorial Dental Directors, ASTDD）依此3類核心功能，列出10項牙科公共衛生應有之對應策略。下列何者屬於「評估」？",
    "o": [
     "建立並維持口腔健康監測系統",
     "研擬並維持口腔保健改善計畫",
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys, Basic Methods, 5th ed.,WHO, 2013），除了口腔檢查之外，還有何建議？①以問卷蒐集自覺的口腔健康狀況資料 ②不應使用問卷來調查口腔健康相關的生活品質 ③不應將口腔健康整合在非傳染性慢性疾病（noncommunicable chronicdiseases）的監測系統中 ④使用問卷來調查口腔疾病的危險因子",
+   "q": "世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys, Basic Methods, 5th ed.,WHO, 2013），除了口腔檢查之外，還有何建議？①以問卷蒐集自覺的口腔健康狀況資料 ②不應使用問卷來調查口腔健康相關的生活品質 ③不應將口腔健康整合在非傳染性慢性疾病（noncommunicable chronic diseases）的監測系統中 ④使用問卷來調查口腔疾病的危險因子",
    "o": [
     "①③",
     "①④",

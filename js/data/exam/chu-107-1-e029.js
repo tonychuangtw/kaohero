@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e029'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為一直接耦合的串級放大器，兩個電晶體的 β = 100，NPN 電晶體的 VBE,active 與 PNP 電晶體的 VEB,active 均為 0.7 V。計算偏壓電流時可忽略電晶體的基極電流，VT = 25 mV 並忽略爾利效應（Earlyeffect），求小信號增益 vo /vi？",
+   "q": "如圖所示為一直接耦合的串級放大器，兩個電晶體的 β = 100，NPN 電晶體的 VBE,active 與 PNP 電晶體的 VEB,active 均為 0.7 V。計算偏壓電流時可忽略電晶體的基極電流，VT = 25 mV 並忽略爾利效應（Early effect），求小信號增益 vo /vi？",
    "o": [
     "-100",
     "-200",

@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e021'] = {
    "type": "single",
    "q": "關於簡單凱因斯模型（simple Keynesian model）的存貨投資（inventory investment）說法，下列敘述何者正確？",
    "o": [
-    "存貨投資與固定投資（fixed investment）之間的差異在於固定投資從來都不是計畫的投資（plannedinvestment）",
+    "存貨投資與固定投資（fixed investment）之間的差異在於固定投資從來都不是計畫的投資（planned investment）",
     "存貨下降意指正數的存貨投資",
     "只要實際產出低於均衡產出水準，非計畫性的（unplanned）存貨投資將保持負數，廠商的生產將繼續提高",
     "對整個經濟來說，非計畫性的存貨投資增加等於總合需求超過了實際產出"

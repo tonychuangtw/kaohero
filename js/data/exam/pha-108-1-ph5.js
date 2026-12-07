@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "李老太太80歲，serum creatinine突然由1.2 mg/dL升至3.5 mg/dL。她服用之藥品有降血壓之thiazidediuretics，退化性關節炎使用之ibuprofen及胃酸過多時使用之Mg(OH)₂。下列處置何者正確？",
+   "q": "李老太太80歲，serum creatinine突然由1.2 mg/dL升至3.5 mg/dL。她服用之藥品有降血壓之thiazide diuretics，退化性關節炎使用之ibuprofen及胃酸過多時使用之Mg(OH)₂。下列處置何者正確？",
    "o": [
     "增加Mg(OH)₂之劑量為兩倍",
     "停用ibuprofen",

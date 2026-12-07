@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "籃球校隊練習籃球時，教練常會給予選手各種回饋，下列何種回饋屬於表現的回饋（knowledge ofperformance）？",
+   "q": "籃球校隊練習籃球時，教練常會給予選手各種回饋，下列何種回饋屬於表現的回饋（knowledge of performance）？",
    "o": [
     "剛剛那顆球投得很棒",
     "球應該再投高一點",
@@ -807,7 +807,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt4'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "不識字的金婆婆民國15年出生，兒子懷疑她有失智症，經迷你心智量表（mini-mental statusexamination）評估為18分。金婆婆最可能的狀況為何？",
+   "q": "不識字的金婆婆民國15年出生，兒子懷疑她有失智症，經迷你心智量表（mini-mental status examination）評估為18分。金婆婆最可能的狀況為何？",
    "o": [
     "輕度認知功能障礙",
     "輕度失智",

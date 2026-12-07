@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "We should care more about the content of the proposal rather than ＿＿＿ things like how to format sectionheadings.",
+   "q": "We should care more about the content of the proposal rather than ＿＿＿ things like how to format section headings.",
    "o": [
     "superficial",
     "unconscious",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Life seems a little less ＿＿＿ when we can always depend on some people to keep us company, especially whenwe are sad or in trouble.",
+   "q": "Life seems a little less ＿＿＿ when we can always depend on some people to keep us company, especially when we are sad or in trouble.",
    "o": [
     "fragile",
     "hysterical",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "The idyllic image of the Mediterranean is beginning to ＿＿＿ as plane crashes, beach attacks and refugee deathsnow raise tourists’ fears about the region.",
+   "q": "The idyllic image of the Mediterranean is beginning to ＿＿＿ as plane crashes, beach attacks and refugee deaths now raise tourists’ fears about the region.",
    "o": [
     "fade",
     "glow",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Even though Agatha is the best badminton player in our class, she accidentally ＿＿＿ her ankle badly and couldnot represent our class in the upcoming badminton game.",
+   "q": "Even though Agatha is the best badminton player in our class, she accidentally ＿＿＿ her ankle badly and could not represent our class in the upcoming badminton game.",
    "o": [
     "pertained",
     "sprained",

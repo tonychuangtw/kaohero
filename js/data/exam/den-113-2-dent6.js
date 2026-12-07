@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下顎骨的生長高峰通常發生在頸椎骨成熟（cervical vertebral maturation）的那兩個時期（cervicalstage, CS）之間？",
+   "q": "下顎骨的生長高峰通常發生在頸椎骨成熟（cervical vertebral maturation）的那兩個時期（cervical stage, CS）之間？",
    "o": [
     "CS1 和 CS2",
     "CS2 和 CS3",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "將美國牙醫協會（American Dental Association）與美國公共衛生局（U.S. Public Health Service）建議的牙科放射攝影檢查指導方針應用在矯正領域時，下列狀況何者不是加拍根尖放射線攝影（periapicalradiograph）的時機？",
+   "q": "將美國牙醫協會（American Dental Association）與美國公共衛生局（U.S. Public Health Service）建議的牙科放射攝影檢查指導方針應用在矯正領域時，下列狀況何者不是加拍根尖放射線攝影（periapical radiograph）的時機？",
    "o": [
     "懷疑上顎門齒牙根吸收時",
     "看到蛀很深的齲齒",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent6'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何種裝置用來作上顎臼齒遠心移動（molar distalization）時，較不會產生咬合開張（biteopening）及門牙前移的副作用？",
+   "q": "下列何種裝置用來作上顎臼齒遠心移動（molar distalization）時，較不會產生咬合開張（bite opening）及門牙前移的副作用？",
    "o": [
     "高拉式頭套（high-pull headgear）",
     "頸拉式頭套（cervical headgear）",
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "關於玻璃離子體窩溝封劑（glass ionomer cement sealant）與樹脂基質類窩溝封劑（resin-basedsealant）施作，下列敘述何者正確？",
+   "q": "關於玻璃離子體窩溝封劑（glass ionomer cement sealant）與樹脂基質類窩溝封劑（resin-based sealant）施作，下列敘述何者正確？",
    "o": [
     "乳臼齒施作樹脂基質類窩溝封填，無法預防齲齒發生",
     "玻璃離子體窩溝封劑因為可以釋放氟離子，比樹脂基質類窩溝封劑有更好的療效",
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "5歲半兒童上顎門齒因為齲齒而缺失（如下圖），下列敘述何者錯誤？①需要製作空間維持器 ②需要製作固定或活動式義齒（fixed or removable prosthetic appliance） ③需要哈立固定器給予治療（Hawleyappliance）",
+   "q": "5歲半兒童上顎門齒因為齲齒而缺失（如下圖），下列敘述何者錯誤？①需要製作空間維持器 ②需要製作固定或活動式義齒（fixed or removable prosthetic appliance） ③需要哈立固定器給予治療（Hawley appliance）",
    "o": [
     "僅①",
     "僅①②",
@@ -1019,7 +1019,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "依照世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys：BasicMethods, 5th ed., WHO, 2013），在社區進行口腔檢查時如使用非自然光源，建議應以何種色系為佳？",
+   "q": "依照世界衛生組織於2013年發行之第五版口腔健康調查的基本方法（Oral Health Surveys：Basic Methods, 5th ed., WHO, 2013），在社區進行口腔檢查時如使用非自然光源，建議應以何種色系為佳？",
    "o": [
     "黃色系光",
     "藍白色系光",

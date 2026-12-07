@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot2'] = {
    "q": "情境因素中，有關健康狀態與社經地位之敘述，下列何者錯誤？",
    "o": [
     "個人之職能表現、活動參與鮮少受社經地位影響",
-    "社會不平等（social inequality） 和種族、性別、財富不平等有關連，可能因此造成健康差異（healthdisparity）",
+    "社會不平等（social inequality） 和種族、性別、財富不平等有關連，可能因此造成健康差異（health disparity）",
     "社會不平等易與平均餘命較短、疾病有關，而呈現較差的健康狀態",
     "健康差異可能來自於專業人員不當的醫療處置"
    ],
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "依照美國障礙教育法案（Individuals with Disabilities Education Act），關於「計劃如何介入（planningintervention）」的敘述，下列何者正確？",
+   "q": "依照美國障礙教育法案（Individuals with Disabilities Education Act），關於「計劃如何介入（planning intervention）」的敘述，下列何者正確？",
    "o": [
     "個案儘量與一般學生在普通班級上課",
     "必須於個案受限最大的環境中進行治療",

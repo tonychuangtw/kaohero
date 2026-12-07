@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb007'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "90 年代初，國際上對於人口販運受害者之訪談經由執法部門和心理學家合作，開發了一種標準調查性訪談技術 —「和平模型」（PEACE model）的步驟程序，包括：規劃和準備（Planning andpreparation, P）、參與和解釋（Engage and explain, E）、結束（Closure, C）、評估（Evaluation,E）以及下列何項步驟？",
+   "q": "90 年代初，國際上對於人口販運受害者之訪談經由執法部門和心理學家合作，開發了一種標準調查性訪談技術 —「和平模型」（PEACE model）的步驟程序，包括：規劃和準備（Planning and preparation, P）、參與和解釋（Engage and explain, E）、結束（Closure, C）、評估（Evaluation, E）以及下列何項步驟？",
    "o": [
     "敍述（Account, A）",
     "分析（Analysis, A）",

@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "根據美國國家消防協會（National Fire Protection Association, NFPA）及壓縮氣體協會（CompressedGas Association, CGA）對壓縮氣體鋼瓶存放建議，下列何者錯誤？",
+   "q": "根據美國國家消防協會（National Fire Protection Association, NFPA）及壓縮氣體協會（Compressed Gas Association, CGA）對壓縮氣體鋼瓶存放建議，下列何者錯誤？",
    "o": [
     "儲存區中全滿和用完的鋼瓶必須分開放置",
     "儲存室必須是密閉空間",
@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何種器材屬於直接量測容積的裝置？①Wright respirometer ②hot wire anemometer ③dry-rollingseal spirometer ④Stead-Wells spirometer ⑤pressure pneumotachograph ⑥aneroid manomter",
+   "q": "下列何種器材屬於直接量測容積的裝置？①Wright respirometer ②hot wire anemometer ③dry-rolling seal spirometer ④Stead-Wells spirometer ⑤pressure pneumotachograph ⑥aneroid manomter",
    "o": [
     "僅③④",
     "①②③④",

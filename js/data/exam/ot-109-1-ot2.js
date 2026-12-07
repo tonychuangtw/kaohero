@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot2'] = {
    "q": "有關臺灣職能治療教育的相關敘述，以下何者錯誤？",
    "o": [
     "最早的大學部職能治療教育，是民國五十九年的臺大復健醫學系職能治療組",
-    "臺灣職能治療的大學教育必須先通過世界職能治療師聯盟（World Federation of Occupational Therapists,WFOT）的審核方能申請設立",
+    "臺灣職能治療的大學教育必須先通過世界職能治療師聯盟（World Federation of Occupational Therapists, WFOT）的審核方能申請設立",
     "臺灣的職能治療教育目前設有大學部、碩士班及博士班",
     "僅就讀職能治療碩士班並不具備有職能治療師執照考的應試資格"
    ],
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot2'] = {
    "o": [
     "有經驗的職能治療師可以直接觀察到個體內在的調適過程",
     "在調適反應評估次過程（adaptive response evaluation subprocess）中，個體以外界客觀的勝任程度評估調適的成果",
-    "倘若評估的結果是正向的，便會傾向進一步啟動調適反應整合次過程（adaptive response integrationsubprocess）",
+    "倘若評估的結果是正向的，便會傾向進一步啟動調適反應整合次過程（adaptive response integration subprocess）",
     "調適反應機制（adaptive response mechanism）與調適反應型態（adaptive response gestalt）共同作用，乃是因應職能挑戰的首步動作"
    ],
    "a": 3,

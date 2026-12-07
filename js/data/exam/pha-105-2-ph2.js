@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "某一混合物含三個化合物（A，pKa＝5，弱酸；B，pKa＝8.0，弱鹼；C，中性），使用毛細管區帶電泳法（capillary zoneelectrophoresis）分析此混合物，背景電解質組成為30 mM phosphate buffer（pH＝6）（正電壓模式），則其遷移快慢順序為何？",
+   "q": "某一混合物含三個化合物（A，pKa＝5，弱酸；B，pKa＝8.0，弱鹼；C，中性），使用毛細管區帶電泳法（capillary zone electrophoresis）分析此混合物，背景電解質組成為30 mM phosphate buffer（pH＝6）（正電壓模式），則其遷移快慢順序為何？",
    "o": [
     "A B C",
     "B C A",

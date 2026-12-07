@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['vet-103-1-vet5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何種家禽疾病之病原培養時須於培養基中加入V-factor（nicotinamide adeninedinucleotide）？",
+   "q": "下列何種家禽疾病之病原培養時須於培養基中加入V-factor（nicotinamide adenine dinucleotide）？",
    "o": [
     "雛白痢",
     "傳染性可利查",
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['vet-103-1-vet5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病原感染人類時，可引起Fish tank granuloma，又稱為Swimming pooldisease？",
+   "q": "下列何種病原感染人類時，可引起Fish tank granuloma，又稱為Swimming pool disease？",
    "o": [
     "Norcardia seriolae",
     "Mycobacterium marinum",

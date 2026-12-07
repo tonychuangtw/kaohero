@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "正中神經損傷後，可能影響下列那些肌肉的活動？①外展拇短肌（abductor pollicis brevis） ②第一及第二條蚓狀肌（first and second lumbricals） ③內收拇肌（adductor pollicis） ④無名指及小指之屈指深肌（flexordigitorum profundus）",
+   "q": "正中神經損傷後，可能影響下列那些肌肉的活動？①外展拇短肌（abductor pollicis brevis） ②第一及第二條蚓狀肌（first and second lumbricals） ③內收拇肌（adductor pollicis） ④無名指及小指之屈指深肌（flexor digitorum profundus）",
    "o": [
     "①②③④",
     "僅③④",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "肘下義肢之末端裝置可藉由纜線（cable）來操作自主開啟（voluntary open, VO）或自主閉合（voluntary close,VC）。若個案肩部肌肉放鬆未動作時，這兩種末端裝置之狀態為何？",
+   "q": "肘下義肢之末端裝置可藉由纜線（cable）來操作自主開啟（voluntary open, VO）或自主閉合（voluntary close, VC）。若個案肩部肌肉放鬆未動作時，這兩種末端裝置之狀態為何？",
    "o": [
     "VO與VC皆打開",
     "VO閉合，VC打開",

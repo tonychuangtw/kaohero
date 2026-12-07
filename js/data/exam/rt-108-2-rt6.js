@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "關於急性呼吸窘迫症候群（acute respiratory distress syndrome，ARDS），有所謂的柏林定義（Berlindefinition），下列何者不屬於柏林定義？",
+   "q": "關於急性呼吸窘迫症候群（acute respiratory distress syndrome，ARDS），有所謂的柏林定義（Berlin definition），下列何者不屬於柏林定義？",
    "o": [
     "時間短於一星期內的急性發作",
     "胸部X光呈現雙側陰影，且無法用積液、肺塌陷解釋",
@@ -810,7 +810,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "肺癌的附癌症候群（paraneoplastic syndromes）之抗利尿激素不適當分泌症候群（syndrome of inappropriateantidiuretic hormone，SIADH），下列敘述何者正確？",
+   "q": "肺癌的附癌症候群（paraneoplastic syndromes）之抗利尿激素不適當分泌症候群（syndrome of inappropriate antidiuretic hormone，SIADH），下列敘述何者正確？",
    "o": [
     "較常發生於鱗狀細胞肺癌",
     "會造成病患血中鈉離子濃度降低",

@@ -660,7 +660,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為肝功能衰竭可能引發的病症？①肝腦病 ②犬表層壞死溶解性皮膚炎（superficial necrolyticdermatitis） ③草食動物的光敏感症 ④因血中白蛋白減少造成的腹水",
+   "q": "下列何者為肝功能衰竭可能引發的病症？①肝腦病 ②犬表層壞死溶解性皮膚炎（superficial necrolytic dermatitis） ③草食動物的光敏感症 ④因血中白蛋白減少造成的腹水",
    "o": [
     "僅②③",
     "僅①②④",

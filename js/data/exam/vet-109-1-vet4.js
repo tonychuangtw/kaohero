@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['vet-109-1-vet4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病原菌最常造成乾乳牛或分娩前女牛的乳房感染，且其感染多為次臨床型乳房炎（subclinicalmastitis）？",
+   "q": "下列何種病原菌最常造成乾乳牛或分娩前女牛的乳房感染，且其感染多為次臨床型乳房炎（subclinical mastitis）？",
    "o": [
     "金黃色葡萄球菌（Staphylococcus aureus）",
     "大腸桿菌（Escherichia coli）",

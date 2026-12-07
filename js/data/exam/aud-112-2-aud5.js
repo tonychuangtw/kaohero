@@ -135,7 +135,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud5'] = {
    "o": [
     "在會話溝通時採取逃避、假裝理解的策略，屬於被動會話風格（passive conversational style）",
     "會話當中有意識地、習慣性地主導話題的進行，屬於互動型（interactive）溝通行為",
-    "在溝通發生訊息中斷時，聆聽者請說話者換個方式再說一次，屬於非特定修復策略（nonspecific repairstrategy）",
+    "在溝通發生訊息中斷時，聆聽者請說話者換個方式再說一次，屬於非特定修復策略（nonspecific repair strategy）",
     "會談之前，先行準備對話內容與問題，屬於建設性策略（constructive strategy）"
    ],
    "a": 0,
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "小美：「我要一杯無糖去冰可樂」，小明：「蛤？」；小美：「我要一杯無糖去冰可樂」，小明：「你是說，你要一杯無糖去冰可樂嗎？」，小美：「對啊」。以上對話中，何者為小明第二次使用的修補策略（repairstrategies）？①非特定性溝通修補策略 ②表達性修補策略 ③接收性修補策略 ④重複訊息 ⑤確認內容",
+   "q": "小美：「我要一杯無糖去冰可樂」，小明：「蛤？」；小美：「我要一杯無糖去冰可樂」，小明：「你是說，你要一杯無糖去冰可樂嗎？」，小美：「對啊」。以上對話中，何者為小明第二次使用的修補策略（repair strategies）？①非特定性溝通修補策略 ②表達性修補策略 ③接收性修補策略 ④重複訊息 ⑤確認內容",
    "o": [
     "②④⑤",
     "③④⑤",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "在前庭系統健全的前提下，以聲音刺激進行頸前庭誘發肌電位檢查（cervical vestibular evoked myogenicpotential, cVEMP），下列何種情況最不影響肌電位誘發成功的比率（response rate of cVEMP）？",
+   "q": "在前庭系統健全的前提下，以聲音刺激進行頸前庭誘發肌電位檢查（cervical vestibular evoked myogenic potential, cVEMP），下列何種情況最不影響肌電位誘發成功的比率（response rate of cVEMP）？",
    "o": [
     "耳膜破損 60%的無耳漏慢性中耳炎",
     "中耳積液（otitis media with effusion）併有耳膜塌陷",

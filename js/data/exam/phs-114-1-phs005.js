@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['phs-114-1-phs005'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "空氣污染物依照生成方式，可以分為一次污染物（primary pollutant）與二次污染物（secondarypollutant），下列何者為二次污染物？",
+   "q": "空氣污染物依照生成方式，可以分為一次污染物（primary pollutant）與二次污染物（secondary pollutant），下列何者為二次污染物？",
    "o": [
     "一氧化碳（CO）",
     "二氧化硫（SO₂）",
@@ -393,7 +393,7 @@ window.APP_EXAM_PAPERS['phs-114-1-phs005'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下 列 何 者 不 屬 於 美 國 政 府 工 業 衛 生 師 協 會 （ American Conference of Governmental IndustrialHygienists, ACGIH）所訂之恕限值（threshold limit values, TLVs）涵蓋的危害因子？",
+   "q": "下 列 何 者 不 屬 於 美 國 政 府 工 業 衛 生 師 協 會 （ American Conference of Governmental Industrial Hygienists, ACGIH）所訂之恕限值（threshold limit values, TLVs）涵蓋的危害因子？",
    "o": [
     "化學性因子",
     "物理性因子",

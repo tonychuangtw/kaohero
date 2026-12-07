@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "COPD 病人急性惡化（acute exacerbation）時，使用面罩式非侵襲性機械通氣（noninvasivemechanical ventilation）之敘述何者錯誤？",
+   "q": "COPD 病人急性惡化（acute exacerbation）時，使用面罩式非侵襲性機械通氣（noninvasive mechanical ventilation）之敘述何者錯誤？",
    "o": [
     "用於急性呼吸衰竭病人，其成功率少於50%",
     "可改善呼吸性酸中毒及降低病人呼吸次數",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "有關非典型肺炎：退伍軍人症（Legionellosis）之嗜肺退伍軍人菌肺炎（Legionella pneumophilapneumonia），常伴隨肺外之併發症，下列何者錯誤？",
+   "q": "有關非典型肺炎：退伍軍人症（Legionellosis）之嗜肺退伍軍人菌肺炎（Legionella pneumophila pneumonia），常伴隨肺外之併發症，下列何者錯誤？",
    "o": [
     "精神障礙",
     "肝臟功能異常",
@@ -910,7 +910,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "一位 55 歲男性，身體質量指數（BMI）36，因打鼾及嗜睡到門診求診，醫師安排睡眠檢查合併呼吸器滴定測試（split nightpolysomnograph），測試結果前兩個小時呼吸中止指數（AHI）為每小時 80 次，之後進行呼吸器滴定測試由壓力 4 cm H₂O 漸進到壓力16 cm H₂O 時發現如圖現象，下一步處理何者最不適當？",
+   "q": "一位 55 歲男性，身體質量指數（BMI）36，因打鼾及嗜睡到門診求診，醫師安排睡眠檢查合併呼吸器滴定測試（split night polysomnograph），測試結果前兩個小時呼吸中止指數（AHI）為每小時 80 次，之後進行呼吸器滴定測試由壓力 4 cm H₂O 漸進到壓力16 cm H₂O 時發現如圖現象，下一步處理何者最不適當？",
    "o": [
     "開始加上氧氣",
     "改用雙正壓呼吸器（Bilevel positive pressure ventilation）",

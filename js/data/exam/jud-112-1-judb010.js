@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['jud-112-1-judb010'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "關於刑事司法過程模式中，學者 Herbert Packer（1968）所提及的犯罪控制模式（Crime ControlModel），下列敘述何者錯誤？",
+   "q": "關於刑事司法過程模式中，學者 Herbert Packer（1968）所提及的犯罪控制模式（Crime Control Model），下列敘述何者錯誤？",
    "o": [
     "刑事司法體系中最重要的任務與功能是個人權益之維護",
     "刑事司法執行人員未能將犯罪行為做適切控制，則將使社會秩序崩盤，而影響個人自由",

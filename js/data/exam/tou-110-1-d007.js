@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "(Am Schalter im Flughafen) Tourist: Entschuldigen Sie, kann ich jetzt schon für den Flug nachTaipei ＿＿＿ ?Angestellte: Ja, bitte Ihr Ticket und Ihren Pass.",
+   "q": "(Am Schalter im Flughafen) Tourist: Entschuldigen Sie, kann ich jetzt schon für den Flug nach Taipei ＿＿＿ ?Angestellte: Ja, bitte Ihr Ticket und Ihren Pass.",
    "o": [
     "buchen",
     "stornieren",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Frau Meyer geht zur Hochzeit einer Freundin in Taiwan und möchte im Kaufhaus ein passendesKleid kaufen. Welche Kleidung sollte Frau Meyer besser tragen? ＿＿＿ .",
+   "q": "Frau Meyer geht zur Hochzeit einer Freundin in Taiwan und möchte im Kaufhaus ein passendes Kleid kaufen. Welche Kleidung sollte Frau Meyer besser tragen? ＿＿＿ .",
    "o": [
     "Das weiße Brautkleid",
     "Das rote übertriebene Kostüm",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Eine kostenfreie Besichtigung im Nationalen Palastmuseum ist auch für internationale Studierendegültig. Man muss nur vor dem Eintritt den/ die/ das ＿＿＿ zeigen.",
+   "q": "Eine kostenfreie Besichtigung im Nationalen Palastmuseum ist auch für internationale Studierende gültig. Man muss nur vor dem Eintritt den/ die/ das ＿＿＿ zeigen.",
    "o": [
     "Versicherungskarte",
     "Personalausweis",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Zollkontrolle: Ihren Pass und Ihre Zollerklärung, bitte! Haben Sie etwas zu verzollen?Tourist: Nein. Ich habe nichts zu verzollen. Das ist alles für meinen persönlichen ＿＿＿ .",
+   "q": "Zollkontrolle: Ihren Pass und Ihre Zollerklärung, bitte! Haben Sie etwas zu verzollen? Tourist: Nein. Ich habe nichts zu verzollen. Das ist alles für meinen persönlichen ＿＿＿ .",
    "o": [
     "Bedarf",
     "Geschmack",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Ich kann mein Gepäck nicht finden.Gepäckausgabe: Wir stellen eine ＿＿＿ aus. Kommen Sie bitte ins Büro.",
+   "q": "Tourist: Ich kann mein Gepäck nicht finden. Gepäckausgabe: Wir stellen eine ＿＿＿ aus. Kommen Sie bitte ins Büro.",
    "o": [
     "Kofferkuli",
     "Einreiseformular",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "(Am Schalter der Autovermietung) Tourist: Guten Tag. Ich habe einen Wagen reserviert. MeinName ist Jack Chen.Autovermietung: Ja, richtig. Haben Sie ＿＿＿ ?Tourist: Ja, hier bitte.",
+   "q": "(Am Schalter der Autovermietung) Tourist: Guten Tag. Ich habe einen Wagen reserviert. Mein Name ist Jack Chen.Autovermietung: Ja, richtig. Haben Sie ＿＿＿ ?Tourist: Ja, hier bitte.",
    "o": [
     "eine Steuererklärung",
     "einen Stadtplan",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "(An der Hotelrezeption) Tourist: Mein Name ist Müller. Ich habe ein Doppelzimmer mit Badreserviert.Rezeption: Ja, wir haben Ihre Reservierung. Könnte ich bitte ＿＿＿ sehen?Tourist: Hier bitte.",
+   "q": "(An der Hotelrezeption) Tourist: Mein Name ist Müller. Ich habe ein Doppelzimmer mit Bad reserviert.Rezeption: Ja, wir haben Ihre Reservierung. Könnte ich bitte ＿＿＿ sehen?Tourist: Hier bitte.",
    "o": [
     "Ihren Koffer",
     "Ihre Rechnung",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Ich möchte auschecken. Zimmer 420, Müller.Rezeption: Hier ist Ihre ＿＿＿ .Tourist: Kann ich mit Kreditkarte bezahlen?Rezeption: Ja, selbstverständlich.",
+   "q": "Tourist: Ich möchte auschecken. Zimmer 420, Müller. Rezeption: Hier ist Ihre ＿＿＿ .Tourist: Kann ich mit Kreditkarte bezahlen? Rezeption: Ja, selbstverständlich.",
    "o": [
     "Mehrwertsteuer",
     "Rechnung",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "(Im Schnellrestaurant) Tourist: Ich möchte gern einen Hamburger, Pommes frites und eineLimonade.Bedienung: Möchten Sie hier essen?Tourist: Nein, ＿＿＿ , bitte!",
+   "q": "(Im Schnellrestaurant) Tourist: Ich möchte gern einen Hamburger, Pommes frites und eine Limonade.Bedienung: Möchten Sie hier essen? Tourist: Nein, ＿＿＿ , bitte!",
    "o": [
     "zum Annehmen",
     "zum Abnehmen",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant) Tourist: Guten Abend. Haben Sie einen Tisch für zwei Personen frei?Bedienung: Es tut mir leid, alle Tische sind schon ＿＿＿ . Können Sie etwas warten?",
+   "q": "(Im Restaurant) Tourist: Guten Abend. Haben Sie einen Tisch für zwei Personen frei? Bedienung: Es tut mir leid, alle Tische sind schon ＿＿＿ . Können Sie etwas warten?",
    "o": [
     "besetzt",
     "bewegt",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Ist der Hauptbahnhof weit von hier?Peter: Nein, es ＿＿＿ ca. 10 Minuten mit dem Bus.",
+   "q": "Tourist: Ist der Hauptbahnhof weit von hier? Peter: Nein, es ＿＿＿ ca. 10 Minuten mit dem Bus.",
    "o": [
     "dauert",
     "ist",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Ich möchte mit dem Bus fahren. Wo ist die ＿＿＿ Bushaltestelle?Peter: Dort, vor dem Kaufhaus.",
+   "q": "Tourist: Ich möchte mit dem Bus fahren. Wo ist die ＿＿＿ Bushaltestelle? Peter: Dort, vor dem Kaufhaus.",
    "o": [
     "nähste",
     "nahste",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Julia: Wann hast du Geburtstag?Klaus:",
+   "q": "Julia: Wann hast du Geburtstag? Klaus:",
    "o": [
     "Der erste April.",
     "Im ersten April.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Tanja: Morgen fahre ich in Urlaub.Jonas:",
+   "q": "Tanja: Morgen fahre ich in Urlaub. Jonas:",
    "o": [
     "Hals- und Beinbruch!",
     "Mein herzliches Beileid!",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Julia: ＿＿＿ findest du das Hotel?Klaus: Ich finde es groß und elegant.",
+   "q": "Julia: ＿＿＿ findest du das Hotel? Klaus: Ich finde es groß und elegant.",
    "o": [
     "Was",
     "Wo",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Julia: Warum hat dein Vater das Auto nicht gekauft?Klaus: Es ist ＿＿＿ zu teuer.",
+   "q": "Julia: Warum hat dein Vater das Auto nicht gekauft? Klaus: Es ist ＿＿＿ zu teuer.",
    "o": [
     "ihr",
     "sich",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum) Tourist: ＿＿＿ ich hier fotografieren?Angestellte: Nein, es ist hier verboten.",
+   "q": "(Im Museum) Tourist: ＿＿＿ ich hier fotografieren? Angestellte: Nein, es ist hier verboten.",
    "o": [
     "Darf",
     "Möchte",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "(Bei der Touristeninformation) Tourist: Ich möchte an einer Besichtigungstour ＿＿＿ . Können Siemir eine beliebte Tour empfehlen?Angestellte: Ja, gerne. Wir haben eine schöne Tagestour.",
+   "q": "(Bei der Touristeninformation) Tourist: Ich möchte an einer Besichtigungstour ＿＿＿ . Können Siemir eine beliebte Tour empfehlen? Angestellte: Ja, gerne. Wir haben eine schöne Tagestour.",
    "o": [
     "nehmen",
     "teilnehmen",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "(Im Souvenirladen) Tourist: Haben Sie vielleicht Becher mit dem Taiwan-Bären als Motiv darauf?Verkäufer: Leider sind sie ＿＿＿ . Wir bekommen wieder welche, aber erst in zwei Wochen.",
+   "q": "(Im Souvenirladen) Tourist: Haben Sie vielleicht Becher mit dem Taiwan-Bären als Motiv darauf? Verkäufer: Leider sind sie ＿＿＿ . Wir bekommen wieder welche, aber erst in zwei Wochen.",
    "o": [
     "verbraucht",
     "defekt",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "(Im Schuhgeschäft) Verkäufer: Kann ich Ihnen helfen?Tourist: Ja, ich suche braune Stiefel. Kann ich sie ＿＿＿ ?Verkäufer: Natürlich, bitte sehr!Tourist: Die sind mir etwas zu groß.",
+   "q": "(Im Schuhgeschäft) Verkäufer: Kann ich Ihnen helfen? Tourist: Ja, ich suche braune Stiefel. Kann ich sie ＿＿＿ ?Verkäufer: Natürlich, bitte sehr! Tourist: Die sind mir etwas zu groß.",
    "o": [
     "mitnehmen",
     "kaufen",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "(Im Kleidergeschäft) Verkäufer: Guten Tag. Was darf es sein?Tourist: Ich möchte mich nur ＿＿＿ . Danke.",
+   "q": "(Im Kleidergeschäft) Verkäufer: Guten Tag. Was darf es sein? Tourist: Ich möchte mich nur ＿＿＿ . Danke.",
    "o": [
     "herumgehen",
     "umschauen",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "(Im Kleidergeschäft) Verkäufer: Kann ich Ihnen helfen?Tourist: Ja. Mir gefällt die Jacke im Schaufenster. Können Sie mir die Jacke ＿＿＿ zeigen? VielenDank.",
+   "q": "(Im Kleidergeschäft) Verkäufer: Kann ich Ihnen helfen? Tourist: Ja. Mir gefällt die Jacke im Schaufenster. Können Sie mir die Jacke ＿＿＿ zeigen? Vielen Dank.",
    "o": [
     "in meiner Größe",
     "in meiner Figur",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "(Im Hotel) Tourist: Ich habe mich am Fuß verletzt! Es ist ein ＿＿＿ ! Rufen Sie bitte einenKrankenwagen!",
+   "q": "(Im Hotel) Tourist: Ich habe mich am Fuß verletzt! Es ist ein ＿＿＿ ! Rufen Sie bitte einen Krankenwagen!",
    "o": [
     "Notfall",
     "Anfall",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "(Bei der Polizei) Tourist: Meine Brieftasche wurde gestohlen. Stellen Sie mir bitte eineBescheinigung über ＿＿＿ aus.Polizist: Verstehe. Füllen Sie bitte dieses Formular aus.",
+   "q": "(Bei der Polizei) Tourist: Meine Brieftasche wurde gestohlen. Stellen Sie mir bitte eine Bescheinigung über ＿＿＿ aus.Polizist: Verstehe. Füllen Sie bitte dieses Formular aus.",
    "o": [
     "die Untersuchung",
     "den Verkehrsunfall",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Auch morgen bleibt es im Süden Taiwans noch trocken. Meist klar und warm bleibt es im Süden,wo morgen oft die Sonne scheint. Im Norden sorgt tiefe Luft dagegen für teilweilse ergiebigeRegenfälle, teils Sonne, teils Wolken mit Schauern. Ab Samstag wird es deutlich kühler, auf denBergen windiges Wetter mit Schauern.Welche Aussage ist richtig?",
+   "q": "Auch morgen bleibt es im Süden Taiwans noch trocken. Meist klar und warm bleibt es im Süden, wo morgen oft die Sonne scheint. Im Norden sorgt tiefe Luft dagegen für teilweilse ergiebige Regenfälle, teils Sonne, teils Wolken mit Schauern. Ab Samstag wird es deutlich kühler, auf den Bergen windiges Wetter mit Schauern. Welche Aussage ist richtig?",
    "o": [
     "Das Wetter im Süden Taiwans ist schlecht.",
     "Das Wetter im Süden Taiwans ist wechselhaft.",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Was sagt die Mitarbeiterin / der Mitarbeiter beim Check-in?A:B: Nein, danke. Den möchte ich lieber als Handgepäck mit ins Flugzeug nehmen.",
+   "q": "Was sagt die Mitarbeiterin / der Mitarbeiter beim Check-in? A:B: Nein, danke. Den möchte ich lieber als Handgepäck mit ins Flugzeug nehmen.",
    "o": [
     "Haben Sie in Ihrem Handgepäck Flaschen oder Tuben, die mehr als 100 Milliliter fassen?",
     "Haben Sie Ihren Koffer selbst gepackt?",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "(Frau Meyer ist gerade im Hotel angekommen.)Rezeptionistin: Guten Tag.Frau Meyer: Guten Tag. Mein Name ist Meyer, Sabine Meyer aus Berlin.Rezeptionistin: Herzlich willkommen, Frau Meyer.Frau Meyer: Danke, gut.",
+   "q": "(Frau Meyer ist gerade im Hotel angekommen.) Rezeptionistin: Guten Tag. Frau Meyer: Guten Tag. Mein Name ist Meyer, Sabine Meyer aus Berlin. Rezeptionistin: Herzlich willkommen, Frau Meyer. Frau Meyer: Danke, gut.",
    "o": [
     "Haben Sie ein Zimmer reserviert?",
     "Sie kommen zum Kongress, richtig?",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Frau Meyer ist nach einer langen Reise sehr müde und möchte gern am folgenden Morgen in ihremZimmer frühstücken. Bei wem sollte sie das Frühstück bestellen? Beim ＿＿＿ .",
+   "q": "Frau Meyer ist nach einer langen Reise sehr müde und möchte gern am folgenden Morgen in ihrem Zimmer frühstücken. Bei wem sollte sie das Frühstück bestellen? Beim ＿＿＿ .",
    "o": [
     "Zimmerservice",
     "Chef",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Das Doppelzimmer kostet 50 Euro pro Person und Nacht ohne Frühstück. Mit Halbpension kostetes 75 Euro. Warum ist das Zimmer mit Halbpension viel teurer?",
+   "q": "Das Doppelzimmer kostet 50 Euro pro Person und Nacht ohne Frühstück. Mit Halbpension kostet es 75 Euro. Warum ist das Zimmer mit Halbpension viel teurer?",
    "o": [
     "Man kann im Zimmer frühstücken.",
     "Zwei Mahlzeiten sind im Preis enthalten.",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Lesen Sie das Gespräch zwischen der Rezeptionistin A und dem Gast B. Welche Aussage isthöflicher?A: Es tut mir leid, hier dürfen Sie nicht rauchen.B: Oh, Entschuldigung!A: Kein Problem.B: Ja, natürlich.A: Vielen Dank.",
+   "q": "Lesen Sie das Gespräch zwischen der Rezeptionistin A und dem Gast B. Welche Aussage ist höflicher?A: Es tut mir leid, hier dürfen Sie nicht rauchen. B: Oh, Entschuldigung!A: Kein Problem.B: Ja, natürlich.A: Vielen Dank.",
    "o": [
     "Kannst du bitte damit aufhören?",
     "Würdest du bitte nicht rauchen?",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Lesen Sie das Telefongespräch. Wonach soll die Rezeptionistin fragen?Anruferin: Sabine Meyer, guten Tag. Können wir für 20 Uhr einen Tisch reservieren?Rezeptionistin: Guten Tag,",
+   "q": "Lesen Sie das Telefongespräch. Wonach soll die Rezeptionistin fragen? Anruferin: Sabine Meyer, guten Tag. Können wir für 20 Uhr einen Tisch reservieren? Rezeptionistin: Guten Tag,",
    "o": [
     "Für wie viele Personen?",
     "Was kann ich für Sie tun?",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)A: Haben Sie schon bestellt?B: Nein, ich weiß nicht, was ich essen soll.A: ＿＿＿ mit dem Steak? Das schmeckt sehr lecker.B: Au ja! Das klingt gut! Dazu möchte ich gerne noch ein Glas Wein trinken.",
+   "q": "(Im Restaurant)A: Haben Sie schon bestellt? B: Nein, ich weiß nicht, was ich essen soll. A: ＿＿＿ mit dem Steak? Das schmeckt sehr lecker. B: Au ja! Das klingt gut! Dazu möchte ich gerne noch ein Glas Wein trinken.",
    "o": [
     "Was ist",
     "Es ist",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)A: Möchten Sie schon bestellen?B: Ja, ich nehme ein Steak mit Bauernsalat.A:B: Halb durchgebraten. Und den Salat bitte vor dem Steak.",
+   "q": "(Im Restaurant)A: Möchten Sie schon bestellen? B: Ja, ich nehme ein Steak mit Bauernsalat. A:B: Halb durchgebraten. Und den Salat bitte vor dem Steak.",
    "o": [
     "Wie hätten Sie es gern?",
     "Wie bitte?",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Sie empfangen eine moslemische Reisegruppe in Taiwan. Welches Gericht dürfen Sie auf keinenFall für Ihre Gäste bestellen? ＿＿＿ .",
+   "q": "Sie empfangen eine moslemische Reisegruppe in Taiwan. Welches Gericht dürfen Sie auf keinen Fall für Ihre Gäste bestellen? ＿＿＿ .",
    "o": [
     "Fisch",
     "Eisbein",
@@ -876,8 +876,8 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "q": "Frau Meyer möchte gern auf einen Flohmarkt gehen. Welche Anzeige passt?",
    "o": [
     "City-Bike bietet: Kinderräder, Seniorenräder–Ihr Ausflug sollte bei uns beginnen!",
-    "Kunst–und Antikmarkt: Lieben Sie alte Bücher, Kleider und Bilder? Das finden Sie am Sonntagauf dem Rathausplatz.",
-    "Ausflug nach Tainan. Im Stadtzentrum finden Sie interessante Geschäfte, kleine Cafés undelegante Boutiquen.",
+    "Kunst–und Antikmarkt: Lieben Sie alte Bücher, Kleider und Bilder? Das finden Sie am Sonntag auf dem Rathausplatz.",
+    "Ausflug nach Tainan. Im Stadtzentrum finden Sie interessante Geschäfte, kleine Cafés und elegante Boutiquen.",
     "Besuchen Sie den Nachtmarkt und probieren Sie die lokalen Spezialitäten von Taiwan."
    ],
    "a": 1,
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Das Programm ist nass geworden und man kann nur noch die Uhrzeiten erkennen: 9:00 Abfahrt vomHotel–10:00–12:00–13:00–16:00–18:00 RückfahrtNun hören Sie die Ansage im Hotel:„Unser Ausflug geht heute nach Tainan. Und das ist unserProgramm: Zuerst machen wir dort eine Stadtführung. Danach gibt es Mittagessen im Restaurant.Dann machen wir nach dem Mittagessen einen Stadtbummel. Anschließend gehen wir ins Museum.Um 18 Uhr fahren wir dann wieder zurück zum Hotel.”Um wie viel Uhr kann Frau Meyer verschiedene Mitbringsel suchen und einkaufen? Um ＿＿＿ .",
+   "q": "Das Programm ist nass geworden und man kann nur noch die Uhrzeiten erkennen: 9:00 Abfahrt vom Hotel–10:00–12:00–13:00–16:00–18:00 Rückfahrt Nun hören Sie die Ansage im Hotel:„Unser Ausflug geht heute nach Tainan. Und das ist unser Programm: Zuerst machen wir dort eine Stadtführung. Danach gibt es Mittagessen im Restaurant. Dann machen wir nach dem Mittagessen einen Stadtbummel. Anschließend gehen wir ins Museum. Um 18 Uhr fahren wir dann wieder zurück zum Hotel.” Um wie viel Uhr kann Frau Meyer verschiedene Mitbringsel suchen und einkaufen? Um ＿＿＿ .",
    "o": [
     "10:00",
     "12:00",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Frau Meyer möchte abreisen. Lesen Sie das Gespräch und ergänzen Sie die Lücke.A: Ich hoffe, dass es Ihnen bei uns gut gefallen hat.B: Ja, auf jeden Fall. Ich habe mich sehr wohlgefühlt.A: Das freut uns. Dann wünsche ich Ihnen ＿＿＿ . Auf Wiedersehen.B: Auf Wiedersehen.",
+   "q": "Frau Meyer möchte abreisen. Lesen Sie das Gespräch und ergänzen Sie die Lücke. A: Ich hoffe, dass es Ihnen bei uns gut gefallen hat. B: Ja, auf jeden Fall. Ich habe mich sehr wohlgefühlt. A: Das freut uns. Dann wünsche ich Ihnen ＿＿＿ . Auf Wiedersehen. B: Auf Wiedersehen.",
    "o": [
     "eine gute Heimreise",
     "einen schönen Aufenthalt bei uns",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Frau Müller arbeitet im Hotel und kann gut mit den Gästen umgehen. Was sagt sie besser infolgender Situation?Gast: Guten Tag, mein Portemonnaie ist weg. Ich habe es im Hotel-Restaurant vergessen.Frau Müller: ＿＿＿ ! Ich rufe gleich mal im Restaurant an.Gast: Vielen Dank.",
+   "q": "Frau Müller arbeitet im Hotel und kann gut mit den Gästen umgehen. Was sagt sie besser in folgender Situation?Gast: Guten Tag, mein Portemonnaie ist weg. Ich habe es im Hotel-Restaurant vergessen. Frau Müller: ＿＿＿ ! Ich rufe gleich mal im Restaurant an. Gast: Vielen Dank.",
    "o": [
     "Wie bitte",
     "Machen Sie sich keine Sorgen",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Sie empfangen deutschsprachige Gäste aus Europa. Die Gäste kommen aus dem Land, wo Deutschals Amtssprache gesprochen wird. Aus welchem Land könnten Ihre Gäste höchstwahrscheinlichkommen?",
+   "q": "Sie empfangen deutschsprachige Gäste aus Europa. Die Gäste kommen aus dem Land, wo Deutsch als Amtssprache gesprochen wird. Aus welchem Land könnten Ihre Gäste höchstwahrscheinlich kommen?",
    "o": [
     "Lichtenstein",
     "Tschechien",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Wenn man mit dem Zug vom Flughafen nach Nantou fahren möchte, muss man meistens inTaichung ＿＿＿ , weil es keinen Zug gibt, der direkt vom Flughafen nach Nantou fährt.",
+   "q": "Wenn man mit dem Zug vom Flughafen nach Nantou fahren möchte, muss man meistens in Taichung ＿＿＿ , weil es keinen Zug gibt, der direkt vom Flughafen nach Nantou fährt.",
    "o": [
     "umsteigen",
     "besteigen",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "(Im Flugzeug) Als Gast hören Sie: „Sollten Sie weitere Fragen haben, zögern Sie bitte nicht, dieFlugbegleiter anzusprechen.“ Welche Aussage ist richtig?",
+   "q": "(Im Flugzeug) Als Gast hören Sie: „Sollten Sie weitere Fragen haben, zögern Sie bitte nicht, die Flugbegleiter anzusprechen.“ Welche Aussage ist richtig?",
    "o": [
     "Jetzt sollten Sie die Flugbegleiter besser nicht stören.",
     "Sie sollten sitzen bleiben und seien Sie bitte ruhig.",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Die Flugbegleiterinnen bringen Ihnen das Essen. Aber der Fluggast, der vor Ihnen sitzt, schläft noch.Die Flugbegleiterinnen bitten ihn, ＿＿＿ in eine senkrechte Position zu bringen.",
+   "q": "Die Flugbegleiterinnen bringen Ihnen das Essen. Aber der Fluggast, der vor Ihnen sitzt, schläft noch. Die Flugbegleiterinnen bitten ihn, ＿＿＿ in eine senkrechte Position zu bringen.",
    "o": [
     "die Rückenlehne",
     "den Tisch",
@@ -1135,9 +1135,9 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "type": "single",
    "q": "Welche Aussage ist falsch?",
    "o": [
-    "Trotz der ungünstigen Bedingungen für den Teeanbau ist Taiwan berühmt für viele hervorragendeTeesorten.",
-    "In Taiwan kann man überall Tee kaufen. Der Wenshan Pouchong, der Dongding Oolong, derPekoe Oolong und der Tie Kuanyin gelten als die vier wichtigste Teesorten.",
-    "Es gibt mehr als hundert Arten von kandierten Früchten. Die kandierten Früchte aus dem Gebietum Yilan sind besonders gut.",
+    "Trotz der ungünstigen Bedingungen für den Teeanbau ist Taiwan berühmt für viele hervorragende Teesorten.",
+    "In Taiwan kann man überall Tee kaufen. Der Wenshan Pouchong, der Dongding Oolong, der Pekoe Oolong und der Tie Kuanyin gelten als die vier wichtigste Teesorten.",
+    "Es gibt mehr als hundert Arten von kandierten Früchten. Die kandierten Früchte aus dem Gebiet um Yilan sind besonders gut.",
     "Die meistverkauften Ananaskuchen werden von der Li Hu Bäckerei in Keelung produziert."
    ],
    "a": 0,

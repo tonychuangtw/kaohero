@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "醫療人員治療病人的醫學倫理，是基於下列四個倫理法則。尊重自主原則（the principle ofrespect for autonomy）、不傷害原則（the principle of non-maleficence）、行善原則（theprinciple of beneficence）及公平正義原則（the principle of justice）。某日陳先生因下顎義齒不穩定，求診於劉醫師，劉醫師判斷其下顎義齒已不適用，並在病患沒有知情同意（informed and consent）下，便主動替陳先生印模，以重新製作義齒。劉醫師違反了那個倫理法則？",
+   "q": "醫療人員治療病人的醫學倫理，是基於下列四個倫理法則。尊重自主原則（the principle of respect for autonomy）、不傷害原則（the principle of non-maleficence）、行善原則（the principle of beneficence）及公平正義原則（the principle of justice）。某日陳先生因下顎義齒不穩定，求診於劉醫師，劉醫師判斷其下顎義齒已不適用，並在病患沒有知情同意（informed and consent）下，便主動替陳先生印模，以重新製作義齒。劉醫師違反了那個倫理法則？",
    "o": [
     "尊重自主",
     "行善",
@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "可撤式局部義齒之金屬支架設計中，下列何者不是全腭覆蓋式主連接體（complete palatalcoverage major connector）之適應狀況？",
+   "q": "可撤式局部義齒之金屬支架設計中，下列何者不是全腭覆蓋式主連接體（complete palatal coverage major connector）之適應狀況？",
    "o": [
     "僅餘上顎前牙",
     "甘迺迪分類Ⅰ",
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent5'] = {
    "q": "下列有關選用金屬作為可撤式局部義齒基底的敘述，何者錯誤？",
    "o": [
     "當缺牙殘嵴區域需要換底墊（reline）時，金屬基底較樹脂基底來得困難",
-    "金屬基底較為精確，可與底下的組織有緊密接觸，而形成介面間的表面張力（interfacialsurface tension）而增加直接固位性（direct retention）",
+    "金屬基底較為精確，可與底下的組織有緊密接觸，而形成介面間的表面張力（interfacial surface tension）而增加直接固位性（direct retention）",
     "金屬基底對熱的傳導較佳，有助於患者減少對義齒的異物感",
     "金屬作為義齒基底可以與頰側及舌側有較好的接觸，而有助於義齒的固位性"
    ],
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "局部活動義齒金屬支架（metal framework）之製作，下列何者不需要平行封凹（parallelblockout）？",
+   "q": "局部活動義齒金屬支架（metal framework）之製作，下列何者不需要平行封凹（parallel blockout）？",
    "o": [
     "導引面板（guiding plate）覆蓋區",
     "小連結體（minor connector）所覆蓋的鄰接面（interproximal）",
@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent5'] = {
    "type": "single",
    "q": "有關可撤式局部義齒的咬合記錄（bite registration），下列敘述何者錯誤？",
    "o": [
-    "如果剩餘的牙齒無法提供足夠的咬合支撐，咬合記錄時需藉助記錄基底（recordingbase）",
+    "如果剩餘的牙齒無法提供足夠的咬合支撐，咬合記錄時需藉助記錄基底（recording base）",
     "記錄基底（recording base）上的咬合堤與對咬牙的接觸需越重越好，以便於置位（mounting）時模型之定位",
     "咬合記錄時，病人只需輕咬即可",
     "記錄基底（recording base）可藉助鍛造金屬線牙鉤增加固持及穩定度"
@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "患者抱怨製作多年的可撤式局部義齒會晃動，臨床檢查發現：黏膜適合度（mucosaladaptation）不足、義齒支架（framework）的設計和密合度良好、咬合狀況尚可、美觀尚可。下列那一種處置對患者最合適？",
+   "q": "患者抱怨製作多年的可撤式局部義齒會晃動，臨床檢查發現：黏膜適合度（mucosal adaptation）不足、義齒支架（framework）的設計和密合度良好、咬合狀況尚可、美觀尚可。下列那一種處置對患者最合適？",
    "o": [
     "使用義齒黏著劑（denture adhesive）",
     "重新製作新的義齒支架（framework）和義齒",
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "可撤式局部義齒金屬支架（metal framework）之製作過程中，有關瓊膠複製（agarduplication）之敘述，下列何者正確？",
+   "q": "可撤式局部義齒金屬支架（metal framework）之製作過程中，有關瓊膠複製（agar duplication）之敘述，下列何者正確？",
    "o": [
     "複製瓊膠必須降溫到 65℃左右始可複製",
     "複製用瓊膠內含 0.2～0.5％的硼砂（borax），其主要功效是增加瓊膠的彈性及韌性",
@@ -832,7 +832,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列瓷牙外染（external color modification）之目的，何者最容易達成？（使用Vita Luminvaccum shade guide）",
+   "q": "下列瓷牙外染（external color modification）之目的，何者最容易達成？（使用Vita Lumin vaccum shade guide）",
    "o": [
     "將A2改成B2",
     "將A2改成A3",

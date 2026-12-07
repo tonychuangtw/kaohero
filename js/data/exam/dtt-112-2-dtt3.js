@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['dtt-112-2-dtt3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列有關全口活動義齒後牙部人工牙選擇需要考量以下那些因素？①頰舌寬度（buccolingual width）②近遠心寬度（mesiodistal width） ③切緣齒頸徑（incisocervical dimension） ④外廓高隆（contourheight） ⑤牙尖傾斜度（cuspal inclination）",
+   "q": "下列有關全口活動義齒後牙部人工牙選擇需要考量以下那些因素？①頰舌寬度（buccolingual width）②近遠心寬度（mesiodistal width） ③切緣齒頸徑（incisocervical dimension） ④外廓高隆（contour height） ⑤牙尖傾斜度（cuspal inclination）",
    "o": [
     "①②⑤",
     "①②④",

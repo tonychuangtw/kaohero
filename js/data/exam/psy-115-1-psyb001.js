@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psyb001'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "柯斯塔（Paul Costa Jr.）和麥奎（Robert McCrae）提出五大人格特質（Five-Factor Theory ofPersonality）來描述成年人的性格，當一個人是無情、多疑、吝嗇、吹毛求疵，最有可能的性格是？",
+   "q": "柯斯塔（Paul Costa Jr.）和麥奎（Robert McCrae）提出五大人格特質（Five-Factor Theory of Personality）來描述成年人的性格，當一個人是無情、多疑、吝嗇、吹毛求疵，最有可能的性格是？",
    "o": [
     "低友善性（low in agreeableness）",
     "低嚴謹性（low in conscientiousness）",

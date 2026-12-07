@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "關於Frankl行為評估量表（Frankl behavioral rating scale）的敘述，分類與臨床運用下列何者正確？①簡單分類 ②對不合作之行為具敘述性 ③可作為研究的工具 ④\"++\"代表definitely positive ⑤\"-\"代表 lessnegative",
+   "q": "關於Frankl行為評估量表（Frankl behavioral rating scale）的敘述，分類與臨床運用下列何者正確？①簡單分類 ②對不合作之行為具敘述性 ③可作為研究的工具 ④\"++\"代表definitely positive ⑤\"-\"代表 less negative",
    "o": [
     "①②③",
     "①③④",
@@ -891,7 +891,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "美國醫學研究所（Institute of Medicine）指出，公共衛生的核心功能包含：評估（assessment）、發展政策（policy development）、確保（assurance）。美國各州及特區牙醫主管學會（Association of State andTerritorial Dental Directors, ASTDD）依此3類核心功能，列出10項牙科公共衛生應有之對應策略，下列何者屬於「發展政策」？",
+   "q": "美國醫學研究所（Institute of Medicine）指出，公共衛生的核心功能包含：評估（assessment）、發展政策（policy development）、確保（assurance）。美國各州及特區牙醫主管學會（Association of State and Territorial Dental Directors, ASTDD）依此3類核心功能，列出10項牙科公共衛生應有之對應策略，下列何者屬於「發展政策」？",
    "o": [
     "建立並維持口腔健康監測系統",
     "研擬並維持口腔保健改善計畫",

@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Search ＿＿＿ is a written order signed by a judge authorizing a police officer to conduct a search of a specifiedplace and seize the evidences related to a crime.",
+   "q": "Search ＿＿＿ is a written order signed by a judge authorizing a police officer to conduct a search of a specified place and seize the evidences related to a crime.",
    "o": [
     "wanted",
     "warrant",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A suspect of an assault case is being ＿＿＿ at the local Criminal Investigation Squadron to find out the detailsand evidences of the case.",
+   "q": "A suspect of an assault case is being ＿＿＿ at the local Criminal Investigation Squadron to find out the details and evidences of the case.",
    "o": [
     "interrogated",
     "insisted",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "During the traffic ＿＿＿ , people would expect police to regulate the flow of traffic and hopefully to get backhome soon.",
+   "q": "During the traffic ＿＿＿ , people would expect police to regulate the flow of traffic and hopefully to get back home soon.",
    "o": [
     "issue",
     "jam",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "In this car accident, if the victim suffers minor injuries, your driver’s license will be ＿＿＿ for two yearsaccording to the traffic regulation.",
+   "q": "In this car accident, if the victim suffers minor injuries, your driver’s license will be ＿＿＿ for two years according to the traffic regulation.",
    "o": [
     "submitted",
     "renewed",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Indictment is the formal written ____ of a crime, made by a grand jury and presented to a court for prosecutionagainst the suspicious people.",
+   "q": "Indictment is the formal written ____ of a crime, made by a grand jury and presented to a court for prosecution against the suspicious people.",
    "o": [
     "accusation",
     "summon",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Crosswalks at intersection are often marked with white lines, while some crosswalks have flashing light to warnthe drivers that ＿＿＿ may be crossing.",
+   "q": "Crosswalks at intersection are often marked with white lines, while some crosswalks have flashing light to warn the drivers that ＿＿＿ may be crossing.",
    "o": [
     "pedestrians",
     "rioters",

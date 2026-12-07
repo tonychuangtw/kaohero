@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "間質性肺炎（interstitial pneumonia）會造成呼吸困難，主要是因為其影響了呼吸膜（respiratorymembrane）的何種構造？",
+   "q": "間質性肺炎（interstitial pneumonia）會造成呼吸困難，主要是因為其影響了呼吸膜（respiratory membrane）的何種構造？",
    "o": [
     "第Ⅰ型肺泡細胞的細胞膜",
     "第Ⅱ型肺泡細胞的細胞膜",
@@ -788,7 +788,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "假設循環系統血管之灌流壓（perfusion pressure）降低時，經血流自我調節（flowautoregulation）作用後會發生下列何種結果？",
+   "q": "假設循環系統血管之灌流壓（perfusion pressure）降低時，經血流自我調節（flow autoregulation）作用後會發生下列何種結果？",
    "o": [
     "血管阻力增加但血流維持不變",
     "血管阻力下降但血流維持不變",

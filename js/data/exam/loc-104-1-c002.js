@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c002'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following is an essential characteristic of a potential employee in the eyeof the employer?",
+   "q": "According to the passage, which of the following is an essential characteristic of a potential employee in the eye of the employer?",
    "o": [
     "Good command of English.",
     "Attractive appearance.",

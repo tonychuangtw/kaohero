@@ -76,7 +76,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "影響RBE（relative biological effectiveness）的因素有那些？①LET ②number of dose fractions ③dose rate ④biologicalsystem",
+   "q": "影響RBE（relative biological effectiveness）的因素有那些？①LET ②number of dose fractions ③dose rate ④biological system",
    "o": [
     "僅②④",
     "僅①③",
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "有關IGRT的敘述，下列那些正確？①MV比kV影像有更好的軟組織對比 ②可使用online imaging系統 ③MV CBCT與kVCBCT有不同的優缺點 ④超音波的影像亦可用於IGRT",
+   "q": "有關IGRT的敘述，下列那些正確？①MV比kV影像有更好的軟組織對比 ②可使用online imaging系統 ③MV CBCT與kV CBCT有不同的優缺點 ④超音波的影像亦可用於IGRT",
    "o": [
     "①②④",
     "②③④",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "如下圖，European Society for Therapeutic Radiology and Oncology（ESTRO）對於影像導引近接治療（image-guidedbrachytherapy）的建議中，有關危及器官之劑量評估方式為D2cc，在劑量體積直方圖（dose volume histogram）上，D2cc代表的意義為何？",
+   "q": "如下圖，European Society for Therapeutic Radiology and Oncology（ESTRO）對於影像導引近接治療（image-guided brachytherapy）的建議中，有關危及器官之劑量評估方式為D2cc，在劑量體積直方圖（dose volume histogram）上，D2cc代表的意義為何？",
    "o": [
     "2cc危及器官的最高劑量",
     "2cc危及器官的最低劑量",

@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "根據美國國家酒精濫用與酒精中毒研究所（The National Institute on Alcohol Abuse andAlcoholism）制訂的標準，將飲酒行為分為低風險飲酒、高風險飲酒和酒精或其他藥物依賴三大類，其分類的依據為？",
+   "q": "根據美國國家酒精濫用與酒精中毒研究所（The National Institute on Alcohol Abuse and Alcoholism）制訂的標準，將飲酒行為分為低風險飲酒、高風險飲酒和酒精或其他藥物依賴三大類，其分類的依據為？",
    "o": [
     "每日和每週飲酒量",
     "僅每週飲酒量",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "王先生是一位躁鬱症個案，以「精神疾病診斷和統計手冊（Diagnostic and StatisticalManual of Mental Disorders-IV-TR，DSM-IV-TR）」的第二軸而言，下列診斷何項共病可能性較高?",
+   "q": "王先生是一位躁鬱症個案，以「精神疾病診斷和統計手冊（Diagnostic and Statistical Manual of Mental Disorders-IV-TR，DSM-IV-TR）」的第二軸而言，下列診斷何項共病可能性較高?",
    "o": [
     "智能不足",
     "人格疾患",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "當你在評估病人時，可選擇下列何者標準化的成效評量（standardised outcomemeasure）？",
+   "q": "當你在評估病人時，可選擇下列何者標準化的成效評量（standardised outcome measure）？",
    "o": [
     "艾倫認知階層測驗（Allen Cognitive Level Screen）",
     "完句測驗",

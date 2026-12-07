@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Si vous souhaitez rencontrer d’autres professionnels et ＿＿＿ potentiels, c’est au Saloninternational du tourisme que vous devez venir !",
+   "q": "Si vous souhaitez rencontrer d’autres professionnels et ＿＿＿ potentiels, c’est au Salon international du tourisme que vous devez venir !",
    "o": [
     "visiteurs",
     "partageurs",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Passager : S’il vous plaît mademoiselle,Hôtesse : Il se trouve à l’avant de l’avion.",
+   "q": "Passager : S’il vous plaît mademoiselle, Hôtesse : Il se trouve à l’avant de l’avion.",
    "o": [
     "je ne trouve pas mon siège.",
     "pourriez-vous me donner une boisson non alcoolisée ?",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "A : Hôtel IBIS, bonjour.B : Bonjour mademoiselle.A : Vous pouvez me donner les dates qui vous intéressent, s’il vous plaît ?B : Oui, bien sûr. Du 15 au 17 juillet.",
+   "q": "A : Hôtel IBIS, bonjour. B : Bonjour mademoiselle. A : Vous pouvez me donner les dates qui vous intéressent, s’il vous plaît ?B : Oui, bien sûr. Du 15 au 17 juillet.",
    "o": [
     "Que puis-je faire pour vous ?",
     "Je voudrais réserver une chambres pour 2 nuits.",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Passant A : Excusez-moi Monsieur.Passant B : Allez tout droit, puis tournez à droite au premier feu rouge.",
+   "q": "Passant A : Excusez-moi Monsieur. Passant B : Allez tout droit, puis tournez à droite au premier feu rouge.",
    "o": [
     "C’est pour demander un renseignement.",
     "Vous avez l’heure ?",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Excusez-moi, madame, votre carte de crédit n’est plus valide : la date d’ ＿＿＿ de votre carte estle 31 janvier, et on est en mars.",
+   "q": "Excusez-moi, madame, votre carte de crédit n’est plus valide : la date d’ ＿＿＿ de votre carte est le 31 janvier, et on est en mars.",
    "o": [
     "arrêt",
     "expiration",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A : Intervoyages, bonjour.B : Pourrais-je parler à Catherine Legrand, s’il vous plaît ?A : Catherine est occupée,",
+   "q": "A : Intervoyages, bonjour. B : Pourrais-je parler à Catherine Legrand, s’il vous plaît ?A : Catherine est occupée,",
    "o": [
     "je vous la passe.",
     "ne quittez pas.",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Bonjour ! Vous êtes en communication avec ＿＿＿ vocal du musée d’Orsay. Le musée d’Orsayest ouvert du mardi au samedi de 10h à 18h sans interruption.",
+   "q": "Bonjour ! Vous êtes en communication avec ＿＿＿ vocal du musée d’Orsay. Le musée d’Orsay est ouvert du mardi au samedi de 10h à 18h sans interruption.",
    "o": [
     "le signal",
     "le répondeur",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A : Hôtel du Jardin, bonjour.B : Bonjour madame. Je vous téléphone à propos d’une réservation que j’ai pour mardi et mercrediprochain. Je suis obligé de retarder mon voyage et je voudrais donc reporter ma réservation à lasemaine suivante.Qu’est-ce qu’il voudrait, le client ?",
+   "q": "A : Hôtel du Jardin, bonjour. B : Bonjour madame. Je vous téléphone à propos d’une réservation que j’ai pour mardi et mercredi prochain. Je suis obligé de retarder mon voyage et je voudrais donc reporter ma réservation à la semaine suivante.Qu’est-ce qu’il voudrait, le client ?",
    "o": [
     "Annuler sa réservation.",
     "Réserver une chambre pour la semaine prochaine.",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "A : Bonjour monsieur, je voudrais partir au bord de la mer et prendre soin de ma santé.B : Alors, je vous propose ＿＿＿ .",
+   "q": "A : Bonjour monsieur, je voudrais partir au bord de la mer et prendre soin de ma santé. B : Alors, je vous propose ＿＿＿ .",
    "o": [
     "une croisière",
     "un autotour",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "En cas ＿＿＿ du signal d’alarme, regagnez la sortie immédiatement en refermant bien la porte devotre chambre.",
+   "q": "En cas ＿＿＿ du signal d’alarme, regagnez la sortie immédiatement en refermant bien la porte de votre chambre.",
    "o": [
     "de lecture",
     "d’émission",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Depuis juillet 2012, la classification des hôtels en France ＿＿＿ par une nouvelle catégorie : lepalace.",
+   "q": "Depuis juillet 2012, la classification des hôtels en France ＿＿＿ par une nouvelle catégorie : le palace.",
    "o": [
     "est complétée",
     "est caractérisée",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A : J’ai mal aux dents.B : Vous n’avez qu’à ＿＿＿ .",
+   "q": "A : J’ai mal aux dents. B : Vous n’avez qu’à ＿＿＿ .",
    "o": [
     "travailler un peu plus",
     "consulter un voyeur",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Sébastien : Laissez-moi porter vos affaires, nous allons prendre un taxi qui va nous conduire à votre hôtel.Mlle Suzuki : Merci. Tenez.Sébastien :Mlle Suzuki : Non, c’est tout ce que j’ai.",
+   "q": "Sébastien : Laissez-moi porter vos affaires, nous allons prendre un taxi qui va nous conduire à votre hôtel. Mlle Suzuki : Merci. Tenez. Sébastien :Mlle Suzuki : Non, c’est tout ce que j’ai.",
    "o": [
     "Vous avez faim ?",
     "Vous pouvez vous inscrire ?",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "A : Ta sœur n’arrête pas de parler.B: ＿＿＿ !",
+   "q": "A : Ta sœur n’arrête pas de parler. B: ＿＿＿ !",
    "o": [
     "Elle est fière comme un coq",
     "Elle est têtue comme une mule",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "En France, le port de la ＿＿＿ est obligatoire pour tout passager ou conducteur lorsque le véhiculecircule.",
+   "q": "En France, le port de la ＿＿＿ est obligatoire pour tout passager ou conducteur lorsque le véhicule circule.",
    "o": [
     "sécurité sociale",
     "ceinture de sécurité",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Les hôtels de tourisme sont classés par nombre d’ ＿＿＿ selon de nombreux critères : le confortdes chambres, la qualité du service, l’intérêt historique du bâtiment, etc.",
+   "q": "Les hôtels de tourisme sont classés par nombre d’ ＿＿＿ selon de nombreux critères : le confort des chambres, la qualité du service, l’intérêt historique du bâtiment, etc.",
    "o": [
     "hébergements",
     "étiquettes",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Quand un employé est en déplacement ou en voyage pour son activité professionnelle, l’entreprisepeut ＿＿＿ les dépenses.",
+   "q": "Quand un employé est en déplacement ou en voyage pour son activité professionnelle, l’entreprise peut ＿＿＿ les dépenses.",
    "o": [
     "intégrer",
     "annuler",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "D’après le texte, si on invitait un Allemand, un Italien, un Danois et un Hollandais à dîner ensembleà la maison, qui arriverait le premier ?",
+   "q": "D’après le texte, si on invitait un Allemand, un Italien, un Danois et un Hollandais à dîner ensemble à la maison, qui arriverait le premier ?",
    "o": [
     "L’Allemand.",
     "L’Italien.",
@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "Pour remercier la maîtresse de maison de son invitation, les Européens lui offrent souvent des fleurs.Qui offre des fleurs sans emballage ?",
+   "q": "Pour remercier la maîtresse de maison de son invitation, les Européens lui offrent souvent des fleurs. Qui offre des fleurs sans emballage ?",
    "o": [
     "Les Anglais.",
     "Les Autrichiens.",
@@ -1058,7 +1058,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Associez les intitulés suivants aux cinq paragraphes du texte et les mettez en ordre:a.la manière de saluer b.l’heure du dîner c.la manière de se comporter à table d.le cadeaue. l’heure d’arrivée",
+   "q": "Associez les intitulés suivants aux cinq paragraphes du texte et les mettez en ordre: a.la manière de saluer b.l’heure du dîner c.la manière de se comporter à table d.le cadeau e. l’heure d’arrivée",
    "o": [
     "abcde",
     "dceba",
@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Les gens qui travaillent dans les secteurs de la finance, des assurances, du conseil ont affaire à untravail ＿＿＿ .",
+   "q": "Les gens qui travaillent dans les secteurs de la finance, des assurances, du conseil ont affaire à un travail ＿＿＿ .",
    "o": [
     "qui nécessite de la culture entreprise",
     "qui nécessite un contact avec des clients",

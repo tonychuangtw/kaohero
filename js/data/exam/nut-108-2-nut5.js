@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut5'] = {
    "type": "single",
    "q": "有關上臂肌肉面積（Arm Muscle Area, AMA）的敘述，下列何者錯誤？",
    "o": [
-    "上臂肌肉面積可由三頭肌皮下脂肪厚度（triceps skinfold measurement）和上臂圍（midarmcircumference）換算而得",
+    "上臂肌肉面積可由三頭肌皮下脂肪厚度（triceps skinfold measurement）和上臂圍（midarm circumference）換算而得",
     "成人的上臂肌肉面積與全身肌肉組織（total body muscle mass）具有相關性",
     "對於肥胖者而言，計算出來的上臂肌肉面積往往會低估",
     "上臂肌肉面積比上臂圍是更敏感的營養指標"

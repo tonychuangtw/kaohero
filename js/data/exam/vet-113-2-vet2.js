@@ -750,7 +750,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "貓因深層靜脈栓塞以heparin注射後，發生靜脈出血現象，醫師緊急停止投予heparin再靜脈給予protaminesulfate來控制出血，protamine sulfate作用機制為何？",
+   "q": "貓因深層靜脈栓塞以heparin注射後，發生靜脈出血現象，醫師緊急停止投予heparin再靜脈給予protamine sulfate來控制出血，protamine sulfate作用機制為何？",
    "o": [
     "分解heparin",
     "活化凝血機制",

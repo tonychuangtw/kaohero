@@ -711,7 +711,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "某物理治療診所具有以下財務指標：①流動比率（current ratio）＝流動資產（current assets）／流動負債（current liabilities）＝2.1：②應收帳款天數（days receivable）＝應收帳款（accounts receivable）／每日病人收入（patientrevenue per day）＝45 天③營業利益率（operating margin）＝〔營業總收入（total revenues）－營業總支出（totalexpenses）〕／營業總收入＝–2％根據上述指標，下列敘述何者正確？",
+   "q": "某物理治療診所具有以下財務指標：①流動比率（current ratio）＝流動資產（current assets）／流動負債（current liabilities）＝2.1：②應收帳款天數（days receivable）＝應收帳款（accounts receivable）／每日病人收入（patient revenue per day）＝45 天③營業利益率（operating margin）＝〔營業總收入（total revenues）－營業總支出（total expenses）〕／營業總收入＝–2％根據上述指標，下列敘述何者正確？",
    "o": [
     "該診所短期償債能力不足，但營運效率良好",
     "該診所具備足夠流動性，但績效表現不佳",
@@ -965,7 +965,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "糖尿病病患常併發血脂異常症（dyslipidemia），而增加心血管的風險。對未患有心血管疾病的糖尿病病患，下列血脂異常時的治療目標敘述中，何者正確？①低密度脂蛋白膽固醇（Low Density Lipoprotein-Cholesterol，LDL-C）低於 2.6 mmol/L（＜100 mg/dL） ②男性高密度脂蛋白膽固醇（High DensityLipoprotein-Cholesterol，HDL-C）高於 1.1 mmol/L（＞40 mg/dL），女性高密度脂蛋白膽固醇高於 1.38mmol/L（＞50 mg/dL） ③男性高密度脂蛋白膽固醇高於 1.38 mmol/L（＞50 mg/dL），女性高密度脂蛋白膽固醇高於 1.1 mmol/L（＞40 mg/dL） ④所有 40 歲以上的糖尿病患者，無論低密度脂蛋白膽固醇水平如何，均應服用史他汀（statin）類藥物 ⑤三酸甘油酯低於 1.4 mmol/L（＜120 mg/dL）",
+   "q": "糖尿病病患常併發血脂異常症（dyslipidemia），而增加心血管的風險。對未患有心血管疾病的糖尿病病患，下列血脂異常時的治療目標敘述中，何者正確？①低密度脂蛋白膽固醇（Low Density Lipoprotein-Cholesterol，LDL-C）低於 2.6 mmol/L（＜100 mg/dL） ②男性高密度脂蛋白膽固醇（High Density Lipoprotein-Cholesterol，HDL-C）高於 1.1 mmol/L（＞40 mg/dL），女性高密度脂蛋白膽固醇高於 1.38mmol/L（＞50 mg/dL） ③男性高密度脂蛋白膽固醇高於 1.38 mmol/L（＞50 mg/dL），女性高密度脂蛋白膽固醇高於 1.1 mmol/L（＞40 mg/dL） ④所有 40 歲以上的糖尿病患者，無論低密度脂蛋白膽固醇水平如何，均應服用史他汀（statin）類藥物 ⑤三酸甘油酯低於 1.4 mmol/L（＜120 mg/dL）",
    "o": [
     "①②④",
     "①②⑤",

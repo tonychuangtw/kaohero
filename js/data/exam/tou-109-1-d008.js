@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Dado que la Isla de Taiwán es atravesada por el Trópico de ________, el clima de Taiwán estropical marítimo en la costa y subtropical en las zonas de montaña.",
+   "q": "Dado que la Isla de Taiwán es atravesada por el Trópico de ________, el clima de Taiwán es tropical marítimo en la costa y subtropical en las zonas de montaña.",
    "o": [
     "Capricornio",
     "Ecuador",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Recepcionista: Parador Victoria, ¿dígame?Cliente: Buenas tardes. ________",
+   "q": "Recepcionista: Parador Victoria, ¿dígame? Cliente: Buenas tardes. ________",
    "o": [
     "¿Podría decirme si tiene habitaciones libres?",
     "¿Qué desea, doble o individual?",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Cliente: Quería hacer una reserva para mañana a las 6 de la tarde, somos tres.Camarero: Muy bien. ________",
+   "q": "Cliente: Quería hacer una reserva para mañana a las 6 de la tarde, somos tres. Camarero: Muy bien. ________",
    "o": [
     "¿Para cuántas personas?",
     "¿A nombre de quién?",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Antes, mi familia y yo ________ siempre de vacaciones al Monte Yangming, pero el veranopasado ________ a Tamshui.",
+   "q": "Antes, mi familia y yo ________ siempre de vacaciones al Monte Yangming, pero el verano pasado ________ a Tamshui.",
    "o": [
     "vamos / fuimos",
     "fuimos / íbamos",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Cuando salía con mis amigos e íbamos a cenar, dividíamos el dinero de la cuenta y todospagábamos lo mismo.",
+   "q": "Cuando salía con mis amigos e íbamos a cenar, dividíamos el dinero de la cuenta y todos pagábamos lo mismo.",
    "o": [
     "Pagábamos a escote.",
     "Nos íbamos a pique.",

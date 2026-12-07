@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['psy-108-1-psya004'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "老王總是給人好好先生的印象，鄰居都稱他很老實，但某天老王女兒的學校老師通報社工和警察，因懷疑老王可能對女兒做出亂倫的行徑，老王就在警局接受訊問時，雖坦承犯行但也不經意說出「我只是在對女兒做性教育而已」，若由 Bandura 所提出的「道德脫離」理論（moraldisengagement）來看，老王涉入性犯行時可能透過下列那一手段來正當化亂倫犯行？",
+   "q": "老王總是給人好好先生的印象，鄰居都稱他很老實，但某天老王女兒的學校老師通報社工和警察，因懷疑老王可能對女兒做出亂倫的行徑，老王就在警局接受訊問時，雖坦承犯行但也不經意說出「我只是在對女兒做性教育而已」，若由 Bandura 所提出的「道德脫離」理論（moral disengagement）來看，老王涉入性犯行時可能透過下列那一手段來正當化亂倫犯行？",
    "o": [
     "去人性化（dehumanization）",
     "認知重建（cognitive restructuring）",
@@ -282,7 +282,7 @@ window.APP_EXAM_PAPERS['psy-108-1-psya004'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "成癮者通常對上癮問題缺少個人覺察（lack of personal awareness）與欠缺改變意願（unwillingnessto change），此兩點常阻礙成癮問題的治療，因此 Miller 與 Rollnick 曾提出下列那一種治療技術來轉變前述兩點？",
+   "q": "成癮者通常對上癮問題缺少個人覺察（lack of personal awareness）與欠缺改變意願（unwillingness to change），此兩點常阻礙成癮問題的治療，因此 Miller 與 Rollnick 曾提出下列那一種治療技術來轉變前述兩點？",
    "o": [
     "預防再犯法（relapse prevention）",
     "十二步驟法（twelve-steps）",

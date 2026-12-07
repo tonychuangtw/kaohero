@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "行為誘導溝通時，小朋友出現心跳加速（rapid heartbeat）或臉上冒汗（beads ofperspiration on the face），下列代表意義何者最適當？",
+   "q": "行為誘導溝通時，小朋友出現心跳加速（rapid heartbeat）或臉上冒汗（beads of perspiration on the face），下列代表意義何者最適當？",
    "o": [
     "緊張",
     "害怕",
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是小朋友第一次約診前，可用來改變就診行為（pre-appointment behaviormodification）的方式？",
+   "q": "下列何者是小朋友第一次約診前，可用來改變就診行為（pre-appointment behavior modification）的方式？",
    "o": [
     "說－看－作（Tell-Show-Do）",
     "模範病人看診示範（modeling）",
@@ -751,8 +751,8 @@ window.APP_EXAM_PAPERS['den-103-2-dent6'] = {
    "type": "single",
    "q": "關於混合齒列前牙錯咬（anterior crossbite），下列敘述何者錯誤？",
    "o": [
-    "延遲治療會導致牙弓大小（arch dimensions）喪失、中線不對稱（asymmetricmidlines）、外傷性咬合（traumatic occlusion）",
-    "診斷治療依據為包含的牙齒數量、上下門牙傾斜度（inclinations）、顏面形態（facialprofile）、測顱分析（cephalometric analysis）",
+    "延遲治療會導致牙弓大小（arch dimensions）喪失、中線不對稱（asymmetric midlines）、外傷性咬合（traumatic occlusion）",
+    "診斷治療依據為包含的牙齒數量、上下門牙傾斜度（inclinations）、顏面形態（facial profile）、測顱分析（cephalometric analysis）",
     "治療的生物機械因子（biomechanical）含門牙的位置及可得到空間的大小",
     "斜面裝置的製作，其壓克力斜面應與上顎門牙長軸呈45度"
    ],

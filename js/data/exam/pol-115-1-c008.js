@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "At the counter of every convenience store, there is a sign saying that it is ＿＿＿ to force or encourage pregnantwomen to smoke.",
+   "q": "At the counter of every convenience store, there is a sign saying that it is ＿＿＿ to force or encourage pregnant women to smoke.",
    "o": [
     "immortal",
     "illegal",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The victim reported that she had been ＿＿＿ by her ex-boyfriend, who followed her to work and sent herthreatening texts for the past few weeks.",
+   "q": "The victim reported that she had been ＿＿＿ by her ex-boyfriend, who followed her to work and sent her threatening texts for the past few weeks.",
    "o": [
     "stalked",
     "visited",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "The suspect in the random killing on the Taipei Metro was quickly ＿＿＿ by the police as Zhang Wen after thecrime.",
+   "q": "The suspect in the random killing on the Taipei Metro was quickly ＿＿＿ by the police as Zhang Wen after the crime.",
    "o": [
     "retrieved",
     "identified",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A one-year-old boy, nicknamed Kaikai, died in December 2023 due to poor wound healing and impaired bloodcirculation caused by long-term ＿＿＿ by his nannies.",
+   "q": "A one-year-old boy, nicknamed Kaikai, died in December 2023 due to poor wound healing and impaired blood circulation caused by long-term ＿＿＿ by his nannies.",
    "o": [
     "graffiti",
     "abuse",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Law enforcement officers are advised to use ＿＿＿ instead of immediately using firearms when handlinguncontrolled suspects.",
+   "q": "Law enforcement officers are advised to use ＿＿＿ instead of immediately using firearms when handling uncontrolled suspects.",
    "o": [
     "drones",
     "handcuffs",

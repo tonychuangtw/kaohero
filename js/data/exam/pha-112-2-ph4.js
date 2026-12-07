@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Amiodarone在rapid loading之後，slow loading 360 mg IV infusion over 6 hrs，接著maintenance dose 540 mg IVinfusion over 18 hrs。若amiodarone規格為150 mg/amp，有關給藥方式，下列敘述何者正確？",
+   "q": "Amiodarone在rapid loading之後，slow loading 360 mg IV infusion over 6 hrs，接著maintenance dose 540 mg IV infusion over 18 hrs。若amiodarone規格為150 mg/amp，有關給藥方式，下列敘述何者正確？",
    "o": [
     "應將6 amp稀釋於500 mL NS，前6小時slow loading流速為33.3 mL/hr，後18小時maintenance dose流速為16.7mL/hr",
     "應將6 amp稀釋於250 mL D5W，前6小時slow loading流速為33.3 mL/hr，後18小時maintenance dose流速為16.7mL/hr",
@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph4'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是2011年美國Institute for Safe Medication Practices（ISMP）所定義的高警訊藥品（high alertmedications）？",
+   "q": "下列何者不是2011年美國Institute for Safe Medication Practices（ISMP）所定義的高警訊藥品（high alert medications）？",
    "o": [
     "顯影劑注射劑（radiocontrast agents, IV）",
     "20% dextrose",

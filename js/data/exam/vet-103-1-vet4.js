@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['vet-103-1-vet4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "精子（spermatozoan）的那種構造含有分離卵丘細胞（cumulus oophorus）與透明帶（zonapellucida）的酵素？",
+   "q": "精子（spermatozoan）的那種構造含有分離卵丘細胞（cumulus oophorus）與透明帶（zona pellucida）的酵素？",
    "o": [
     "細胞核（nucleus）",
     "尖體（acrosome）",

@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot3'] = {
    "q": "關於任務導向介入方法（task-oriented approach）的理論基礎，下列敘述何者最符合？",
    "o": [
     "強調個體、環境與職能表現任務之間的動態交互作用，而行為是由這種動態交互作用所產生的",
-    "強調開放迴路控制（open-loop control processes），及發展出通用動作程式（generalized motorprogram）",
+    "強調開放迴路控制（open-loop control processes），及發展出通用動作程式（generalized motor program）",
     "強調三階段的學習歷程，包含認知期（cognitive stage）、關連期（associative stage），與自動化期（autonomous stage）",
     "強調刺激－反應的動作控制觀點"
    ],
@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot3'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為認知導向日常生活職能表現模式（Cognitive Orientation to Daily OccupationalPerformance, CO-OP）特色之一？",
+   "q": "下列何者為認知導向日常生活職能表現模式（Cognitive Orientation to Daily Occupational Performance, CO-OP）特色之一？",
    "o": [
     "運用靜態表現分析（static performance analysis）",
     "以職能要素（occupational component）為基礎的介入",
@@ -305,7 +305,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot3'] = {
     "測驗名稱：Tower of London Task；主要篩檢：執行功能的 sustained attentions",
     "測驗名稱：Tower of London Task；主要篩檢：執行功能的 planning",
     "測驗名稱：The Symbol Digit Modalities Test；主要篩檢：執行功能的 organization",
-    "測驗名稱：The Symbol Digit Modalities Test；主要篩檢：執行功能的 alternative and selectiveattentions"
+    "測驗名稱：The Symbol Digit Modalities Test；主要篩檢：執行功能的 alternative and selective attentions"
    ],
    "a": 1,
    "exp": "✅ (B) Tower of London Task 要求受試者依規則移動色球以達成目標排列，主要篩檢執行功能中的計畫（planning）能力。\n❌ (A) 倫敦塔主要測計畫與問題解決，並非持續性注意力（sustained attention）。\n❌ (C) Symbol Digit Modalities Test 屬注意力與處理速度測驗，非此題的三球搬移作業。\n❌ (D) 同上，此測驗不是倫敦塔，且其篩檢重點非選擇性注意力。\n📚 出處：認知功能評估概念（Tower of London/執行功能 planning）"
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "差別性手指肌腱滑動運動（differential digital tendon gliding exercises）有那些姿勢？ ①straighthand ②full fist ③hook fist ④straight fist",
+   "q": "差別性手指肌腱滑動運動（differential digital tendon gliding exercises）有那些姿勢？ ①straight hand ②full fist ③hook fist ④straight fist",
    "o": [
     "①②③④",
     "僅①③",

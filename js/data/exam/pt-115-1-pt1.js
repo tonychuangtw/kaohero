@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt1'] = {
     "節前神經元（preganglionic neuron）的細胞本體位在腦部與脊髓中",
     "自主神經節（autonomic ganglion）是節前神經元（preganglionic neuron）的細胞本體聚集的地方",
     "交感神經節（sympathic ganglion）依照位置，分成交感神經幹神經節（sympathetic trunk ganglia）及椎前神經節（prevertebral ganglia）",
-    "交感神經幹的灰交通支（gray rami communicantes）是節後神經元的軸突，並連結脊神經（spinalnerves）的結構"
+    "交感神經幹的灰交通支（gray rami communicantes）是節後神經元的軸突，並連結脊神經（spinal nerves）的結構"
    ],
    "a": 1,
    "exp": "✅ (B) 自主神經節（autonomic ganglion）是節後神經元（postganglionic neuron）細胞本體聚集處，而非節前神經元；節前神經元細胞本體位於中樞（腦與脊髓）。\n❌ (A) 節前神經元細胞本體確實位於腦幹與脊髓側角，敘述正確。\n❌ (C) 交感神經節依位置分為交感神經幹神經節與椎前神經節，敘述正確。\n❌ (D) 灰交通支為節後神經元軸突，連接脊神經，敘述正確。\n📚 出處：Gray's Anatomy for Students，自主神經系統；Guyton 生理學 自主神經系統"
@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt1'] = {
    "type": "single",
    "q": "下列關於大腦（cerebrum）的結構與功能敘述，何者錯誤？",
    "o": [
-    "無論是周邊或中樞神經系統，灰質（gray matter）通常是神經元細胞本體所在的位置，而白質（whitematter）則是神經元樹突（dendrite）經過的路徑",
+    "無論是周邊或中樞神經系統，灰質（gray matter）通常是神經元細胞本體所在的位置，而白質（white matter）則是神經元樹突（dendrite）經過的路徑",
     "前聯合（anterior commissure）與胼胝體（corpus callosum）負責聯絡大腦左右半球的神經訊息",
     "大腦皮質經由放射冠（corona radiata）和內囊（internal capsule），與大腦以外的神經細胞互相聯絡",
     "腦波（brain waves）是腦中神經元發出的動作電位之神經衝動訊號。臨床上常用的腦波圖（electroencephalogram）紀錄，可以協助診斷許多腦部疾病或腦部是否死亡"
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "骨骼的重塑（bone remodeling）終其一生不斷進行，由骨再吸收（bone resorption）與骨的形成（boneformation）兩者相互配合而進行，這兩項作用分別由何種細胞來完成？",
+   "q": "骨骼的重塑（bone remodeling）終其一生不斷進行，由骨再吸收（bone resorption）與骨的形成（bone formation）兩者相互配合而進行，這兩項作用分別由何種細胞來完成？",
    "o": [
     "骨母細胞（osteoblasts）與骨細胞（osteocytes）",
     "骨母細胞（osteoblasts）與軟骨細胞（chondrocytes）",

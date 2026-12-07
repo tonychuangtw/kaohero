@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['soc-105-2-s003'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "如果在某一社區推動方案，進行方案需求評估，最常用的便捷方法是「社區印象法（community impressionsapproach）」，下列那一個評估作法不屬之？",
+   "q": "如果在某一社區推動方案，進行方案需求評估，最常用的便捷方法是「社區印象法（community impressions approach）」，下列那一個評估作法不屬之？",
    "o": [
     "社區普查（census）",
     "社區會議（community forums）",

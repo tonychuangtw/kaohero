@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "David got Type A influenza last week. After resting and taking medicine for a week, he should be back_____ inno time.",
+   "q": "David got Type A influenza last week. After resting and taking medicine for a week, he should be back_____ in no time.",
    "o": [
     "on hand",
     "on his feet",
@@ -672,7 +672,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda004'] = {
    "q": "Which following definition of the creative and cultural industries corresponds closely to the UK’s version?",
    "o": [
     "They involve an imitation of knowledge and skills in order to open up possibilities for trades and businesses.",
-    "They require originality, skill and talent that can create jobs and generate revenues with the activation ofintellectual property.",
+    "They require originality, skill and talent that can create jobs and generate revenues with the activation of intellectual property.",
     "They entail creativity and culture that inspire individual talent and skills to develop social welfare.",
     "They use intellectual property to protect personal knowledge and skills in order to gain profits in the market."
    ],

@@ -198,7 +198,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "用來提升呼吸照護品質的方式有：①呼吸照護協定書（Respiratory Care Protocols） ②疾病管理（DiseaseManagement） ③監控呼吸照護品質（Monitoring Quality Respiratory Care） ④同儕審核組織（PeerReview Organizations ; PROs）",
+   "q": "用來提升呼吸照護品質的方式有：①呼吸照護協定書（Respiratory Care Protocols） ②疾病管理（Disease Management） ③監控呼吸照護品質（Monitoring Quality Respiratory Care） ④同儕審核組織（Peer Review Organizations ; PROs）",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "有一患者其平均主動脈壓（mean aortic pressure）為 90 mm Hg，平均肺動脈壓（mean pulmonary arterypressure）為 48 mm Hg，左心房壓力（left atrial pressure）為 9 mm Hg，右心房壓力（right atrialpressure）為 24 mm Hg，心輸出量（cardiac output）為 3 L/min，請問其肺血管阻力（pulmonary vascularresistance）為多少？",
+   "q": "有一患者其平均主動脈壓（mean aortic pressure）為 90 mm Hg，平均肺動脈壓（mean pulmonary artery pressure）為 48 mm Hg，左心房壓力（left atrial pressure）為 9 mm Hg，右心房壓力（right atrial pressure）為 24 mm Hg，心輸出量（cardiac output）為 3 L/min，請問其肺血管阻力（pulmonary vascular resistance）為多少？",
    "o": [
     "22 mm Hg/L/min",
     "13 mm Hg/L/min",

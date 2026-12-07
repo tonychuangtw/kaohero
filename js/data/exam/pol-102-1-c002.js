@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Puppy Guesthouse provides reliable sitting service and friendly ＿＿＿ for your pets when you sail away onholidays.",
+   "q": "Puppy Guesthouse provides reliable sitting service and friendly ＿＿＿ for your pets when you sail away on holidays.",
    "o": [
     "instrument",
     "personality",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "An apple a day keeps the doctor away. But eating only an apple a day for three months ＿＿＿ takes you to thedoctor.",
+   "q": "An apple a day keeps the doctor away. But eating only an apple a day for three months ＿＿＿ takes you to the doctor.",
    "o": [
     "narrowly",
     "originally",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "The national health guideline suggests that each adult should take at least 30 minutes of physical exercise ofintensity, three times per week.",
+   "q": "The national health guideline suggests that each adult should take at least 30 minutes of physical exercise of intensity, three times per week.",
    "o": [
     "moderate",
     "vague",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "According to the poll, anti-war ＿＿＿ was gaining ground because people were frightened by the incoming battlesand possible loss of human lives.",
+   "q": "According to the poll, anti-war ＿＿＿ was gaining ground because people were frightened by the incoming battles and possible loss of human lives.",
    "o": [
     "reluctance",
     "seduction",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "The authorities have confirmed the criminal’s whereabouts from ＿＿＿ information sources and are determined tohunt him down.",
+   "q": "The authorities have confirmed the criminal’s whereabouts from ＿＿＿ information sources and are determined to hunt him down.",
    "o": [
     "reliable",
     "portable",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "The evaluation was done ＿＿＿ ; the evaluators were not requested to reveal their names when they filled out thequestionnaire.",
+   "q": "The evaluation was done ＿＿＿ ; the evaluators were not requested to reveal their names when they filled out the questionnaire.",
    "o": [
     "unconsciously",
     "knowingly",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "A: Do you come to concerts like this very often?B: No. ＿＿＿ I have a lot of other interests that keep me pretty busy.A: Really? What kinds of things are you interested in?",
+   "q": "A: Do you come to concerts like this very often? B: No. ＿＿＿ I have a lot of other interests that keep me pretty busy. A: Really? What kinds of things are you interested in?",
    "o": [
     "This is what I do every day.",
     "This is only my second time.",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Sam: You know, I’m not going to John’s party.May: ＿＿＿ Me either.",
+   "q": "Sam: You know, I’m not going to John’s party. May: ＿＿＿ Me either.",
    "o": [
     "You aren’t?",
     "Sure! Why not?",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Linda: Why don’t you quit smoking? Don’t you know it’s bad to your health?Jason: Of course I do. Believe me, I’ve tried.Linda:",
+   "q": "Linda: Why don’t you quit smoking? Don’t you know it’s bad to your health? Jason: Of course I do. Believe me, I’ve tried. Linda:",
    "o": [
     "Seeing is believing.",
     "Glad to know you’ve quit it.",

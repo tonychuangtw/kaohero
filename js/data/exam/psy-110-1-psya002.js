@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['psy-110-1-psya002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "在 DSM-5「可能是臨床關注焦點的其他情況（other conditions that may be a focus of clinicalattention）」中，臨床心理師在考慮與個案的治療或預後時，下列有關職業問題的敘述，何者錯誤？",
+   "q": "在 DSM-5「可能是臨床關注焦點的其他情況（other conditions that may be a focus of clinical attention）」中，臨床心理師在考慮與個案的治療或預後時，下列有關職業問題的敘述，何者錯誤？",
    "o": [
     "對生涯轉換的不確定",
     "有壓力的工作排班表",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['psy-110-1-psya002'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "根據 Harvey 等人（2004）的整理，心理病理學的實徵研究中，下列何種疾患較不認為會出現 recurrentthinking 的問題？",
+   "q": "根據 Harvey 等人（2004）的整理，心理病理學的實徵研究中，下列何種疾患較不認為會出現 recurrent thinking 的問題？",
    "o": [
     "Eating disorders",
     "Social phobia",
@@ -296,7 +296,7 @@ window.APP_EXAM_PAPERS['psy-110-1-psya002'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是「非流暢語言表達型額顳葉神經認知疾患（Nonfluent language-variant frontotemporalneurocognitive disorder）」的腦皮質退化位置？",
+   "q": "下列何者是「非流暢語言表達型額顳葉神經認知疾患（Nonfluent language-variant frontotemporal neurocognitive disorder）」的腦皮質退化位置？",
    "o": [
     "海馬迴（hippocampus）為主",
     "左後側額葉–腦島（left posterior frontal-insular area）為主",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['psy-110-1-psya002'] = {
     "認知能力、情感能力、社會能力（cognitive, affective, social competencies）",
     "認知能力、溝通能力、社會能力（cognitive, communication, social competencies）",
     "溝通能力、持續學習能力、情感能力（communication, continuous learning, affective competencies）",
-    "情感能力、溝通能力、持續學習能力（affective competencies, communication, continuous learningcompetencies）"
+    "情感能力、溝通能力、持續學習能力（affective competencies, communication, continuous learning competencies）"
    ],
    "a": 0
   },

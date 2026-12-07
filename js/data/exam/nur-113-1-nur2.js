@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['nur-113-1-nur2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "林護理師於病房工作1.5年，對病人整體性照護在指導下可完成，剛晉升為N1層級。護理長對於林護理師的領導，適合採用赫爾賽（Hersey） 與布朗查德（Blanchard）之情境領導理論（situationalleadership theory）中的何種領導型態？",
+   "q": "林護理師於病房工作1.5年，對病人整體性照護在指導下可完成，剛晉升為N1層級。護理長對於林護理師的領導，適合採用赫爾賽（Hersey） 與布朗查德（Blanchard）之情境領導理論（situational leadership theory）中的何種領導型態？",
    "o": [
     "告知型（telling）",
     "推銷型（selling）",

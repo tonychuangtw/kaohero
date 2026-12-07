@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "The incident caused 964 residents in nearby areas to visit hospitals ＿＿＿ feeling sick, vomiting or havingdifficulty breathing.",
+   "q": "The incident caused 964 residents in nearby areas to visit hospitals ＿＿＿ feeling sick, vomiting or having difficulty breathing.",
    "o": [
     "on account of",
     "in terms of",
@@ -688,7 +688,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following statements is the reason why some American parents choosenot to have more than two children?",
+   "q": "According to the passage, which of the following statements is the reason why some American parents choose not to have more than two children?",
    "o": [
     "It will increase the birth rate.",
     "It will increase world’s population.",

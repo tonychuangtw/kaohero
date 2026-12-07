@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於發育性齒源性囊腫？①濾泡囊腫（follicular cyst） ②齒源性角化囊腫（odontogenickeratocyst） ③根尖囊腫（radicular cyst） ④鼻腭管囊腫（nasopalatine duct cyst）",
+   "q": "下列何者屬於發育性齒源性囊腫？①濾泡囊腫（follicular cyst） ②齒源性角化囊腫（odontogenic keratocyst） ③根尖囊腫（radicular cyst） ④鼻腭管囊腫（nasopalatine duct cyst）",
    "o": [
     "①②",
     "①③",
@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent4'] = {
    "q": "關於咬合平面（occlusal plane）的敘述，下列何者錯誤？",
    "o": [
     "咬合平面和法蘭克福平面（Frankfort horizontal plane）的夾角，正常範圍為 30 度±2 度",
-    "通常手術增加咬合平面角度（occlusal plane angle），也會增加下顎平面角度（mandibular planeangle）",
+    "通常手術增加咬合平面角度（occlusal plane angle），也會增加下顎平面角度（mandibular plane angle）",
     "高咬合平面顏面形態（high occlusal plane angle facial morphology）的病人較常合併有顳顎關節病變",
     "當上下顎複合體（maxillomandibular complex）以上門牙切端（incisor edge）做逆時針方向旋轉時，後顏面高度（posterior facial height）將會增加"
    ],
@@ -543,7 +543,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent4'] = {
    "o": [
     "瓦新氏腫瘤觸診之感覺較軟，像麵團（doughy）一般",
     "若想進一步進行病理學檢驗，可考慮進行針刺切片檢查（needle biopsy）",
-    "瓦新氏腫瘤在氟化去氧葡萄糖正子攝影檢查（FDG positron emission tomography）呈現高代謝活性（highmetabolic activity）",
+    "瓦新氏腫瘤在氟化去氧葡萄糖正子攝影檢查（FDG positron emission tomography）呈現高代謝活性（high metabolic activity）",
     "瓦新氏腫瘤鎝 99m 閃爍檢查（Technetium-99m scintigraphy）信號呈現常為「冷病灶（cold lesion）」"
    ],
    "a": 3,

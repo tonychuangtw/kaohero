@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent5'] = {
     "甘伯氏平面（Camper's plane）大致平行於咬合平面",
     "由額面觀（frontal view）看時，咬合平面應平行於兩眼瞳孔間之連線",
     "由矢面觀（sagittal view）看時，咬合平面應大致平行於眼眶下緣與耳珠之連線",
-    "下顎咬合平面大致等高於靜止時舌背的高度，可參考嘴角的渦輪（modiolus）與臼齒後墊（retromolarpad）三分之二高度的連線"
+    "下顎咬合平面大致等高於靜止時舌背的高度，可參考嘴角的渦輪（modiolus）與臼齒後墊（retromolar pad）三分之二高度的連線"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此。矢面觀時咬合平面應大致平行於「甘伯氏線（鼻翼耳珠線）」，而不是眼眶下緣與耳珠的連線（法蘭克福平面）。\n❌ (A) 正確。甘伯氏平面與咬合平面大致平行，是常用的參考。\n❌ (B) 正確。正面觀時咬合平面應與瞳孔連線平行以維持對稱。\n❌ (D) 正確。下顎咬合平面約在嘴角渦輪與臼齒後墊三分之二高度的連線上。\n📚 出處：Zarb, Prosthodontic Treatment for Edentulous Patients，咬合平面章節"
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "對於牙鈎金屬線可彎曲性（flexibility of clasp）的描述，下列敘述何者正確？① 鍛製金屬線牙鈎（wroughtwire clasp）的可彎曲性較鑄造牙鈎（cast clasp）佳 ② I型槓（I-bar）長度較長，故其可彎曲性較環周牙鈎（circumferential clasp）佳 ③ 半圓形（half-rounded）牙鈎較圓形（rounded）牙鈎的可彎曲性好 ④抗衡臂（reciprocal arm）必須較固位臂（retentive arm）剛硬（rigid）",
+   "q": "對於牙鈎金屬線可彎曲性（flexibility of clasp）的描述，下列敘述何者正確？① 鍛製金屬線牙鈎（wrought wire clasp）的可彎曲性較鑄造牙鈎（cast clasp）佳 ② I型槓（I-bar）長度較長，故其可彎曲性較環周牙鈎（circumferential clasp）佳 ③ 半圓形（half-rounded）牙鈎較圓形（rounded）牙鈎的可彎曲性好 ④抗衡臂（reciprocal arm）必須較固位臂（retentive arm）剛硬（rigid）",
    "o": [
     "①③",
     "②④",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "牙齒-組織支持（tooth-tissue borne）的可撤式局部義齒，最主要是屬於甘迺迪分類（Kennedyclassification）的那幾類？①第一類（Class I） ②第二類（Class II） ③第三類（Class III） ④第四類（Class IV）",
+   "q": "牙齒-組織支持（tooth-tissue borne）的可撤式局部義齒，最主要是屬於甘迺迪分類（Kennedy classification）的那幾類？①第一類（Class I） ②第二類（Class II） ③第三類（Class III） ④第四類（Class IV）",
    "o": [
     "①②",
     "①③",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "有關甘迺迪第一類（Kennedy Class I）可撤式局部義齒（removable partial denture）在遠心端缺牙牙嵴（distal edentulous ridge）區，若須植入植體（implants）時，下列敘述何者正確？①可撤式局部義齒以植體輔助的最主要好處之一是增加義齒固持性（retention） ②植體置於無牙區越後方區域，義齒越可得到較大的固持性（retention） ③若義齒對咬不規則咬合面（irregular occlusal plane）之自然牙，植體最好使用非彈性（non-resilient）的支柱組成（abutment components） ④若義齒對咬不規則咬合面（irregularocclusal plane）之自然牙，植體最好使用非固持性（non-retentive）的支柱組成（abutment components）",
+   "q": "有關甘迺迪第一類（Kennedy Class I）可撤式局部義齒（removable partial denture）在遠心端缺牙牙嵴（distal edentulous ridge）區，若須植入植體（implants）時，下列敘述何者正確？①可撤式局部義齒以植體輔助的最主要好處之一是增加義齒固持性（retention） ②植體置於無牙區越後方區域，義齒越可得到較大的固持性（retention） ③若義齒對咬不規則咬合面（irregular occlusal plane）之自然牙，植體最好使用非彈性（non-resilient）的支柱組成（abutment components） ④若義齒對咬不規則咬合面（irregular occlusal plane）之自然牙，植體最好使用非固持性（non-retentive）的支柱組成（abutment components）",
    "o": [
     "①②",
     "②③",

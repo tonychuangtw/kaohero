@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "以非高斯分布（nongaussian distribution）設定參考值範圍時，應為：（P: percentile; s: stansarddeviation）",
+   "q": "以非高斯分布（nongaussian distribution）設定參考值範圍時，應為：（P: percentile; s: stansard deviation）",
    "o": [
     "平均值加減1.96 s",
     "平均值加減3 s",

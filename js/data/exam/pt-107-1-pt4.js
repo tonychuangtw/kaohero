@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "根據布朗斯壯分期，中風病患手部動作復原的順序為何？①手指主動完全伸直（full-range voluntaryextension of digits） ②指側捏（lateral prehension） ③指腹捏（palmar prehension） ④多指抓握（mass grasp）",
+   "q": "根據布朗斯壯分期，中風病患手部動作復原的順序為何？①手指主動完全伸直（full-range voluntary extension of digits） ②指側捏（lateral prehension） ③指腹捏（palmar prehension） ④多指抓握（mass grasp）",
    "o": [
     "④②③①",
     "②③④①",

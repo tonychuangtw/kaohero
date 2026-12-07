@@ -634,7 +634,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "特定微血管區段之微血管靜水壓（capillary hydrostatic pressure）為 32 mmHg、組織間隙靜水壓（interstitialhydrostatic pressure）為 -2 mmHg、微血管滲透壓（capillary colloid osmotic pressure）為 25 mmHg、組織間隙滲透壓（interstitial colloid osmotic pressure）為 2 mmHg，則該處微血管液流動形式及總驅動力（net filtrationpressure）分別為何？",
+   "q": "特定微血管區段之微血管靜水壓（capillary hydrostatic pressure）為 32 mmHg、組織間隙靜水壓（interstitial hydrostatic pressure）為 -2 mmHg、微血管滲透壓（capillary colloid osmotic pressure）為 25 mmHg、組織間隙滲透壓（interstitial colloid osmotic pressure）為 2 mmHg，則該處微血管液流動形式及總驅動力（net filtration pressure）分別為何？",
    "o": [
     "再吸收（absorption）流入微血管、7 mmHg",
     "再吸收（absorption）流入微血管、11 mmHg",

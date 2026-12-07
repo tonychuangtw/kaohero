@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "對於一個單質子弱酸（HA）之解離而言，下列何者為Ka（酸解離常數，acid dissociationconstant）之定義？",
+   "q": "對於一個單質子弱酸（HA）之解離而言，下列何者為Ka（酸解離常數，acid dissociation constant）之定義？",
    "o": [
     "Ka= [HA]/[A⁻][H⁺]",
     "Ka= [H⁺][HA]/[A⁻]",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "考量藥物之化學安定性，下列藥物何者較不適合調配於聚乙二醇基劑（polyethylene glycolbase）中？",
+   "q": "考量藥物之化學安定性，下列藥物何者較不適合調配於聚乙二醇基劑（polyethylene glycol base）中？",
    "o": [
     "Zinc undecylenate",
     "Bacitracin",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "依藥典規定，下列各種不同規格的「水」中，那些並未被規定必須為無菌（sterile）？①純淨水（purified water） ②注射用水（water for injection） ③無菌注射用水（sterile waterfor injection） ④加抑菌劑注射用水（bacteriostatic water for injection）",
+   "q": "依藥典規定，下列各種不同規格的「水」中，那些並未被規定必須為無菌（sterile）？①純淨水（purified water） ②注射用水（water for injection） ③無菌注射用水（sterile water for injection） ④加抑菌劑注射用水（bacteriostatic water for injection）",
    "o": [
     "①②",
     "①③",
@@ -965,7 +965,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "已知phenytoin在體內的代謝速率與其血中濃度有關，且代謝速率遵循Michaelis-Mentenequation，並受到親合常數（KM）與最大代謝速率（Vmax）影響。下列何種情形可能增高phenytoin的血中濃度？",
+   "q": "已知phenytoin在體內的代謝速率與其血中濃度有關，且代謝速率遵循Michaelis-Menten equation，並受到親合常數（KM）與最大代謝速率（Vmax）影響。下列何種情形可能增高phenytoin的血中濃度？",
    "o": [
     "增加KM",
     "降低KM",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "某藥物部分經由腎臟排除（fe = 0.8），此藥物在腎功能正常（creatinine clearance = 100mL/min）的病患給藥的方式為每6小時50 mg，則此藥物在腎功能不全（creatinineclearance = 40 mL/min）病患的給藥方式為何？",
+   "q": "某藥物部分經由腎臟排除（fe = 0.8），此藥物在腎功能正常（creatinine clearance = 100mL/min）的病患給藥的方式為每6小時50 mg，則此藥物在腎功能不全（creatinine clearance = 40 mL/min）病患的給藥方式為何？",
    "o": [
     "每6小時50 mg",
     "每6小時26 mg",

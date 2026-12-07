@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Taipeh ist eine Stadt mit vielen Gesichtern, in ＿＿＿ Altes und Modernes nebeneinanderexistieren.",
+   "q": "Taipeh ist eine Stadt mit vielen Gesichtern, in ＿＿＿ Altes und Modernes nebeneinander existieren.",
    "o": [
     "der",
     "das",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "portugiesische Seefahrer vor 400 Jahren die Küste Taiwans erreichten, nannten sie dieInsel Formosa.",
+   "q": "portugiesische Seefahrer vor 400 Jahren die Küste Taiwans erreichten, nannten sie die Insel Formosa.",
    "o": [
     "Wenn",
     "Als",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Urlaub und Sprachkurs miteinander kombinieren möchte, kann auch eine organisierteSprachreise buchen.",
+   "q": "Urlaub und Sprachkurs miteinander kombinieren möchte, kann auch eine organisierte Sprachreise buchen.",
    "o": [
     "Wo",
     "Wer",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Aufgrund ＿＿＿ starken Abhängigkeit vom Außenhandel ist Taiwan eine grundsätzlich offeneVolkswirtschaft.",
+   "q": "Aufgrund ＿＿＿ starken Abhängigkeit vom Außenhandel ist Taiwan eine grundsätzlich offene Volkswirtschaft.",
    "o": [
     "der",
     "des",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Otto und Karin Dorfacker, ein Ehepaar aus Deutschland, reisen nach Taiwan. Am Flughafenwerden sie von ihrem taiwanischen Reiseleiter ＿＿＿ .",
+   "q": "Otto und Karin Dorfacker, ein Ehepaar aus Deutschland, reisen nach Taiwan. Am Flughafen werden sie von ihrem taiwanischen Reiseleiter ＿＿＿ .",
    "o": [
     "geholt",
     "empfangen",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Der Reiseleiter meint: „Es tut mir leid, dass es so kalt ist. Dieses Jahr sind die Temperaturen vielniedriger ＿＿＿ in den letzten Jahren.“",
+   "q": "Der Reiseleiter meint: „Es tut mir leid, dass es so kalt ist. Dieses Jahr sind die Temperaturen viel niedriger ＿＿＿ in den letzten Jahren.“",
    "o": [
     "wie",
     "denn",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Nachdem sie am Hotel angekommen sind, betreten Otto und Karin die Lobby. Dort hängt eingroßes Gemälde einer taiwanischen Landschaft ＿＿＿ Wand.",
+   "q": "Nachdem sie am Hotel angekommen sind, betreten Otto und Karin die Lobby. Dort hängt ein großes Gemälde einer taiwanischen Landschaft ＿＿＿ Wand.",
    "o": [
     "an der",
     "gegen die",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Karin und Otto haben die erste Nacht gut geschlafen. Weil das Besichtigungsprogramm frühbeginnt, ＿＿＿ sie sehr früh ＿＿＿ .",
+   "q": "Karin und Otto haben die erste Nacht gut geschlafen. Weil das Besichtigungsprogramm früh beginnt, ＿＿＿ sie sehr früh ＿＿＿ .",
    "o": [
     "haben ... gestanden auf",
     "haben ... aufgestanden",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Um 9:00 beginnt das Besichtigungsprogramm. Der Reiseleiter erzählt zunächst einige Fakten überTaiwan, z.B.: „Die Stadt Taipeh ist von ＿＿＿ Bergen umgeben.“",
+   "q": "Um 9:00 beginnt das Besichtigungsprogramm. Der Reiseleiter erzählt zunächst einige Fakten über Taiwan, z.B.: „Die Stadt Taipeh ist von ＿＿＿ Bergen umgeben.“",
    "o": [
     "hohen",
     "hochen",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Die Reisegruppe fährt zum Palastmuseum. Auf der Fahrt erklärt der Reiseleiter: „Wir werdenjetzt ＿＿＿ 10:00 ＿＿＿ 12:00 das Museum besichtigen.“",
+   "q": "Die Reisegruppe fährt zum Palastmuseum. Auf der Fahrt erklärt der Reiseleiter: „Wir werden jetzt ＿＿＿ 10:00 ＿＿＿ 12:00 das Museum besichtigen.“",
    "o": [
     "von ... zu",
     "zwischen ... und",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Der Reiseleiter ermahnt die Reisegäste: „Innerhalb ＿＿＿ sind Essen und Trinken nichtgestattet.“",
+   "q": "Der Reiseleiter ermahnt die Reisegäste: „Innerhalb ＿＿＿ sind Essen und Trinken nicht gestattet.“",
    "o": [
     "Museum",
     "dem Museumgeländes",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Nach dem Mittagessen geht das Besichtigungsprogramm mit Taipei 101 weiter. Während der Fahrtzu dem Turm sagt der Reiseleiter: „Wenn Sie jetzt links ＿＿＿ Fenster schauen, sehen Sie dasNationaltheater.“",
+   "q": "Nach dem Mittagessen geht das Besichtigungsprogramm mit Taipei 101 weiter. Während der Fahrt zu dem Turm sagt der Reiseleiter: „Wenn Sie jetzt links ＿＿＿ Fenster schauen, sehen Sie das Nationaltheater.“",
    "o": [
     "durch dem",
     "aus dem",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Der Reiseleiter erklärt: „Taipei 101 war einmal das höchste Gebäude der Welt, aber jetzt ist einGebäude in Dubai ＿＿＿ höher.“",
+   "q": "Der Reiseleiter erklärt: „Taipei 101 war einmal das höchste Gebäude der Welt, aber jetzt ist ein Gebäude in Dubai ＿＿＿ höher.“",
    "o": [
     "trotzdem",
     "sehr",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Für den Abend hat der Reiseleiter eine Besonderheit angekündigt, nämlich einen Besuch auf einemNachtmarkt. Die Gruppe schlendert über den Markt und probiert ＿＿＿ Köstlichkeiten.",
+   "q": "Für den Abend hat der Reiseleiter eine Besonderheit angekündigt, nämlich einen Besuch auf einem Nachtmarkt. Die Gruppe schlendert über den Markt und probiert ＿＿＿ Köstlichkeiten.",
    "o": [
     "exotischen",
     "die exotische",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "In der Nacht wacht Otto mit starken Bauchschmerzen auf. Aufgeregt ruft Karin die Hotelrezeptionan und ＿＿＿ einem Arzt.",
+   "q": "In der Nacht wacht Otto mit starken Bauchschmerzen auf. Aufgeregt ruft Karin die Hotelrezeption an und ＿＿＿ einem Arzt.",
    "o": [
     "fragt über",
     "fragt nach",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Ein Arzt kommt und untersucht Otto. Schließlich kommt er zu dem Schluss, dass OttoVerdauungsprobleme habe. Er gibt ihm einige Medikamente und rät ihm, ＿＿＿ .",
+   "q": "Ein Arzt kommt und untersucht Otto. Schließlich kommt er zu dem Schluss, dass Otto Verdauungsprobleme habe. Er gibt ihm einige Medikamente und rät ihm, ＿＿＿ .",
    "o": [
     "sich in den nächsten Tagen zu erholen",
     "in den nächsten Tagen zu erholen",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Am nächsten Tag fährt die Reisegruppe nach Tamsui und besucht Fort San Domingo. DerReiseleiter erklärt, dass das Fort ＿＿＿ von den Spaniern errichtet wurde.",
+   "q": "Am nächsten Tag fährt die Reisegruppe nach Tamsui und besucht Fort San Domingo. Der Reiseleiter erklärt, dass das Fort ＿＿＿ von den Spaniern errichtet wurde.",
    "o": [
     "17. Jahrhundert",
     "das 17. Jahrhundert",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Nachdem die Spanier einen Kampf gegen die Holländer ＿＿＿ , wurde Fort San Domingo 1644von den Holländern übernommen.",
+   "q": "Nachdem die Spanier einen Kampf gegen die Holländer ＿＿＿ , wurde Fort San Domingo 1644 von den Holländern übernommen.",
    "o": [
     "verloren sind",
     "verloren waren",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Otto, ＿＿＿ es wieder besser geht, findet es sehr interessant, all die Sehenswürdigkeitenanzuschauen.",
+   "q": "Otto, ＿＿＿ es wieder besser geht, findet es sehr interessant, all die Sehenswürdigkeiten anzuschauen.",
    "o": [
     "der",
     "dem",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Otto steht vor dem Buffet. Er sagt: „Karin, das müssen die Meeresfrüchte sein, die uns unserReiseleiter ＿＿＿ .“",
+   "q": "Otto steht vor dem Buffet. Er sagt: „Karin, das müssen die Meeresfrüchte sein, die uns unser Reiseleiter ＿＿＿ .“",
    "o": [
     "hat empfohlen",
     "empfohl",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Otto überlegt: „Ich würde die Meeresfrüchte ja gerne probieren, aber ＿＿＿ habe ich Angst vorVerdauungsproblemen.“",
+   "q": "Otto überlegt: „Ich würde die Meeresfrüchte ja gerne probieren, aber ＿＿＿ habe ich Angst vor Verdauungsproblemen.“",
    "o": [
     "bestenfalls",
     "vergleichsweise",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Am nächsten Tag fährt die Reisegruppe nach Kaohsiung. Während der Fahrt fragen die Reisegästeden Reiseleiter, welche Souvenirs sie am besten kaufen sollten. Der Reiseleiter antwortet, dasshierfür viele lokale Spezialitäten infrage ＿＿＿ .",
+   "q": "Am nächsten Tag fährt die Reisegruppe nach Kaohsiung. Während der Fahrt fragen die Reisegäste den Reiseleiter, welche Souvenirs sie am besten kaufen sollten. Der Reiseleiter antwortet, dass hierfür viele lokale Spezialitäten infrage ＿＿＿ .",
    "o": [
     "kommen würde",
     "seien",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Der Reiseleiter führt aus: „Ananaskuchen sind bei Ausländern sehr beliebt. Ein anderes beliebtesSouvenir ist Tee. Mit beidem kann man seinen Freunden in Deutschland sicher ＿＿＿ .“",
+   "q": "Der Reiseleiter führt aus: „Ananaskuchen sind bei Ausländern sehr beliebt. Ein anderes beliebtes Souvenir ist Tee. Mit beidem kann man seinen Freunden in Deutschland sicher ＿＿＿ .“",
    "o": [
     "erfreuen",
     "glücklich machen",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Bevor sie Souvenirs kaufen können, brauchen Otto und Karin noch Bargeld. Zusammen mit demReiseführer gehen sie zu einer Bank. Dort sagt Otto zu der Bankangestellten: „Guten Tag, wirmöchten Reiseschecks für 200 € ＿＿＿ .“",
+   "q": "Bevor sie Souvenirs kaufen können, brauchen Otto und Karin noch Bargeld. Zusammen mit dem Reiseführer gehen sie zu einer Bank. Dort sagt Otto zu der Bankangestellten: „Guten Tag, wir möchten Reiseschecks für 200 € ＿＿＿ .“",
    "o": [
     "auflösen",
     "verkaufen",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Otto sagt zum Abschied: „ ＿＿＿ ich ein Kind war, habe ich, ＿＿＿ ich Berichte über Asiengelesen habe, immer davon geträumt, einmal hierher zu reisen. Ein Traum ist in Erfüllunggegangen. Vielen Dank für Ihre fachkundige Führung!“",
+   "q": "Otto sagt zum Abschied: „ ＿＿＿ ich ein Kind war, habe ich, ＿＿＿ ich Berichte über Asien gelesen habe, immer davon geträumt, einmal hierher zu reisen. Ein Traum ist in Erfüllung gegangen. Vielen Dank für Ihre fachkundige Führung!“",
    "o": [
     "Wenn ... wenn",
     "Wenn ... als",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Karin meint: „Je länger wir hier waren, desto besser hat es uns gefallen. Wir ＿＿＿ , im nächstenJahr noch einmal zu kommen.“",
+   "q": "Karin meint: „Je länger wir hier waren, desto besser hat es uns gefallen. Wir ＿＿＿ , im nächsten Jahr noch einmal zu kommen.“",
    "o": [
     "vorhaben",
     "haben vor",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "Welcher Tempel wird im Text nicht als Beispiel für die klassische Tempelarchitektur in Taiwanerwähnt?",
+   "q": "Welcher Tempel wird im Text nicht als Beispiel für die klassische Tempelarchitektur in Taiwan erwähnt?",
    "o": [
     "Der Tienhou Tempel in Lukang.",
     "Der Baoan Tempel in Taipeh.",
@@ -1118,12 +1118,12 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Der Satz “Werden dieselben Blätter für weitere Aufgüsse verwendet, muss die Zeitdementsprechend verlängert werden.” kann wie folgt umstrukturiert werden:",
+   "q": "Der Satz “Werden dieselben Blätter für weitere Aufgüsse verwendet, muss die Zeit dementsprechend verlängert werden.” kann wie folgt umstrukturiert werden:",
    "o": [
-    "Nachdem dieselben Blätter für weitere Aufgüsse verwendet werden, muss die Zeitdementsprechend verlängert werden.",
-    "Als dieselben Blätter für weitere Aufgüsse verwendet werden, muss die Zeit dementsprechendverlängert werden.",
-    "Wenn dieselben Blätter für weitere Aufgüsse verwendet werden, muss die Zeitdementsprechend verlängert werden.",
-    "Bevor dieselben Blätter für weitere Aufgüsse verwendet werden, muss die Zeitdementsprechend verlängert werden."
+    "Nachdem dieselben Blätter für weitere Aufgüsse verwendet werden, muss die Zeit dementsprechend verlängert werden.",
+    "Als dieselben Blätter für weitere Aufgüsse verwendet werden, muss die Zeit dementsprechend verlängert werden.",
+    "Wenn dieselben Blätter für weitere Aufgüsse verwendet werden, muss die Zeit dementsprechend verlängert werden.",
+    "Bevor dieselben Blätter für weitere Aufgüsse verwendet werden, muss die Zeit dementsprechend verlängert werden."
    ],
    "a": 2,
    "exp": "✅ (C) 原句是動詞置於句首的無連接詞條件句（Werden dieselben Blätter …），語意等同「如果…」，因此改寫成 wenn 子句最貼切。\n❌ (A) nachdem 表「在…之後」的時間先後，且要求前後時態呼應，會改變原意。\n❌ (B) als 用於過去一次性的事件，與這裡的通則性條件敘述不合。\n❌ (D) bevor 表「在…之前」，會變成沖泡前就得延長時間，與原意相反。\n📚 出處：德語無連接詞條件句（動詞置首）與 wenn 子句的互換",

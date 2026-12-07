@@ -180,7 +180,7 @@ window.APP_EXAM_PAPERS['psy-102-1-psyb005'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "世界衛生組織（WHO）於 2001 年正式公告國際功能、障礙與健康分類系統（International Classification ofFunctioning, Disability, and Health，簡稱 ICF），此一健康分類系統整合醫學與社會觀點，將個人生活世界的所有層面（發展、參與、環境等）均納入個人健康狀態的考量中。這樣的分類系統對心理評估的影響，下列那些狀況較為明顯？①關注情境因素 ②重視標準化測驗 ③強調過程與進展的監測 ④可信賴的第三者（trusted third party）參與",
+   "q": "世界衛生組織（WHO）於 2001 年正式公告國際功能、障礙與健康分類系統（International Classification of Functioning, Disability, and Health，簡稱 ICF），此一健康分類系統整合醫學與社會觀點，將個人生活世界的所有層面（發展、參與、環境等）均納入個人健康狀態的考量中。這樣的分類系統對心理評估的影響，下列那些狀況較為明顯？①關注情境因素 ②重視標準化測驗 ③強調過程與進展的監測 ④可信賴的第三者（trusted third party）參與",
    "o": [
     "①②③",
     "①②④",

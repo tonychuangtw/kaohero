@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot4'] = {
    "type": "single",
    "q": "下列關於團體成員角色的敘述，何者錯誤？",
    "o": [
-    "通常團體中有三種角色，分別是任務型角色（task role）、團體維持角色（group maintenancerole）、個別角色（individual role）",
+    "通常團體中有三種角色，分別是任務型角色（task role）、團體維持角色（group maintenance role）、個別角色（individual role）",
     "在成熟團體（mature group）中，成員可自發性地扮演不同的角色",
     "任務型角色（task role）可促進團體順利進行，團體維持角色（group maintenance role）則是幫助達成團體目標",
     "評估者（evaluator）是屬於任務型角色（task role）的一種"

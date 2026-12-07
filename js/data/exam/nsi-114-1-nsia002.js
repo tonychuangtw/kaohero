@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "We need to develop a framework that crosses the traditional ＿＿＿ between the public and privatesectors.",
+   "q": "We need to develop a framework that crosses the traditional ＿＿＿ between the public and private sectors.",
    "o": [
     "deck",
     "border",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "The space shuttle docked with the Alpha station and began to ＿＿＿ a new crew and its cargo ofscientific equipment.",
+   "q": "The space shuttle docked with the Alpha station and began to ＿＿＿ a new crew and its cargo of scientific equipment.",
    "o": [
     "exert",
     "infer",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Many people take dietary ＿＿＿ such as extra calcium or large doses of vitamin C in the beliefthat they will cure or prevent disease.",
+   "q": "Many people take dietary ＿＿＿ such as extra calcium or large doses of vitamin C in the belief that they will cure or prevent disease.",
    "o": [
     "additives",
     "treatments",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Many customers have complained about the noise from the air conditioning of the restaurant, andthe owner is trying to find ways to ＿＿＿ the noise.",
+   "q": "Many customers have complained about the noise from the air conditioning of the restaurant, and the owner is trying to find ways to ＿＿＿ the noise.",
    "o": [
     "mute",
     "hide",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Even while in the womb, a baby can pick up different sounds and ＿＿＿ between the voice of itsmother and that of another woman.",
+   "q": "Even while in the womb, a baby can pick up different sounds and ＿＿＿ between the voice of its mother and that of another woman.",
    "o": [
     "communicate",
     "distinguish",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "A social ＿＿＿ is a situation in which the seemingly most rewarding short-term choice for anindividual will ultimately lead to negative outcomes for all concerned.",
+   "q": "A social ＿＿＿ is a situation in which the seemingly most rewarding short-term choice for an individual will ultimately lead to negative outcomes for all concerned.",
    "o": [
     "outing",
     "project",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "A generation or two ago, it was considered rude to bring up three topics in conversation, politics,religion, and sex, but nowadays we do not ＿＿＿ to such limitations.",
+   "q": "A generation or two ago, it was considered rude to bring up three topics in conversation, politics, religion, and sex, but nowadays we do not ＿＿＿ to such limitations.",
    "o": [
     "lead",
     "adhere",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "There are good reasons to think TV has a ＿＿＿ influence on children. After all, TV watchingkeeps them from exercising, encourages them to eat unhealthy foods, and teaches them to be violent.",
+   "q": "There are good reasons to think TV has a ＿＿＿ influence on children. After all, TV watching keeps them from exercising, encourages them to eat unhealthy foods, and teaches them to be violent.",
    "o": [
     "judgemental",
     "rudimental",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Scientists find that when people feel “love at first sight,” the pleasure center of the brain sets off achemical that ＿＿＿ the body, causing rapid heartbeat and deep breathing.",
+   "q": "Scientists find that when people feel “love at first sight,” the pleasure center of the brain sets off a chemical that ＿＿＿ the body, causing rapid heartbeat and deep breathing.",
    "o": [
     "relaxes",
     "irritates",
@@ -467,9 +467,9 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "q": "Which of the following sentences best expresses the main idea of the second paragraph?",
    "o": [
     "Microbeads are, in fact, flammable and can easily catch fire in the presence of a heat source.",
-    "Microbeads are travelling through the food chains and gradually spreading into different areas oflife on the planet.",
-    "The increasing presence of microbeads has caused significant damage to the water quality, aquaticlife, and human health.",
-    "Chemicals are attracted to microbeads, and when combined, they become toxic substances that appearas food to fish."
+    "Microbeads are travelling through the food chains and gradually spreading into different areas of life on the planet.",
+    "The increasing presence of microbeads has caused significant damage to the water quality, aquatic life, and human health.",
+    "Chemicals are attracted to microbeads, and when combined, they become toxic substances that appear as food to fish."
    ],
    "psg": "If you are a person who cares about hygiene, you may have noticed little beads in exfoliating facial scrubs and toothpaste. What you may not know is that these microbeads are actually balls of plastic that are smaller than five millimeters in diameter. They were designed to be easily flushed down the drain. However, because water treatment plants were not built to filter them out, microbeads are polluting rivers, oceans, and lakes in a serious yet not immediately obvious way. According to a study that was published in the scientific journal Environmental Science and Technology in 2015, eight trillion microbeads were released into aquatic habitats daily in the US alone. Since then, this estimate has continued to rise, contributing to the ever-growing global microplastic problem. Microbeads aren’t biodegradable, which is bad news for both marine life and humans. The microbeads function as sponges and end up attracting dangerous chemicals like pesticides. Some animals, such as fish, cannot distinguish the beads from good and wind up eating them. In turn, these same animals are then eaten by humans. As a result, these beads radically impact human health as they move from being chemicals in water to being part of the food chain. What’s worse is that because of their size, they are incredibly difficult to clean up. Using them has put us on a surefire path to harming the planet’s wildlife and water quality. “Beat the Microbead” is an international campaign initiated in 2012 by the Plastic Soup Foundation to raise the general public’s awareness about the environmental impact of microbeads. It has pressured cosmetic companies to phase out the use of beads. It has even released an app that allows people to scan the barcodes of products to see whether they contain microbeads. Identifying the complex names in an ingredients list can be difficult for consumers. However, the best solution at hand is to ban the use of microbeads outright and figure out a way to clean our oceans. Another way is to adopt natural alternatives that are non-toxic and biodegradable to replace microbeads. Researchers of the study concluded, “The probability of risk from microbead pollution is high, while the solution to this problem is simple.”",
    "a": 2,
@@ -496,9 +496,9 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "type": "single",
    "q": "Which sentence does NOT provide relevant support for the main idea of the third paragraph?",
    "o": [
-    "It has even released an app that allows people to scan the barcodes of products to see whetherthey contain microbeads.",
+    "It has even released an app that allows people to scan the barcodes of products to see whether they contain microbeads.",
     "Identifying the complex names in an ingredients list can be difficult for consumers.",
-    "However, the best solution at hand is to ban the use of microbeads outright and figure out a wayto clean our oceans.",
+    "However, the best solution at hand is to ban the use of microbeads outright and figure out a way to clean our oceans.",
     "Another way is to adopt natural alternatives that are non-toxic and biodegradable to replace microbeads."
    ],
    "psg": "If you are a person who cares about hygiene, you may have noticed little beads in exfoliating facial scrubs and toothpaste. What you may not know is that these microbeads are actually balls of plastic that are smaller than five millimeters in diameter. They were designed to be easily flushed down the drain. However, because water treatment plants were not built to filter them out, microbeads are polluting rivers, oceans, and lakes in a serious yet not immediately obvious way. According to a study that was published in the scientific journal Environmental Science and Technology in 2015, eight trillion microbeads were released into aquatic habitats daily in the US alone. Since then, this estimate has continued to rise, contributing to the ever-growing global microplastic problem. Microbeads aren’t biodegradable, which is bad news for both marine life and humans. The microbeads function as sponges and end up attracting dangerous chemicals like pesticides. Some animals, such as fish, cannot distinguish the beads from good and wind up eating them. In turn, these same animals are then eaten by humans. As a result, these beads radically impact human health as they move from being chemicals in water to being part of the food chain. What’s worse is that because of their size, they are incredibly difficult to clean up. Using them has put us on a surefire path to harming the planet’s wildlife and water quality. “Beat the Microbead” is an international campaign initiated in 2012 by the Plastic Soup Foundation to raise the general public’s awareness about the environmental impact of microbeads. It has pressured cosmetic companies to phase out the use of beads. It has even released an app that allows people to scan the barcodes of products to see whether they contain microbeads. Identifying the complex names in an ingredients list can be difficult for consumers. However, the best solution at hand is to ban the use of microbeads outright and figure out a way to clean our oceans. Another way is to adopt natural alternatives that are non-toxic and biodegradable to replace microbeads. Researchers of the study concluded, “The probability of risk from microbead pollution is high, while the solution to this problem is simple.”",
@@ -542,9 +542,9 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "q": "What is the writer’s purpose in the second paragraph?",
    "o": [
     "To emphasize the potential risks of AI replacing human labor, specifically through Artisan’s example",
-    "To provide contrasting viewpoints on whether AI will take over jobs or serve as a tool to assistworkers",
+    "To provide contrasting viewpoints on whether AI will take over jobs or serve as a tool to assist workers",
     "To argue that AI will inevitably replace jobs in industries like sales and customer service",
-    "To provide a historical overview of how generative AI evolved, beginning with the launch ofChatGPT"
+    "To provide a historical overview of how generative AI evolved, beginning with the launch of ChatGPT"
    ],
    "psg": "The impact of artificial intelligence on employment is a prominent topic, as highlighted by a sign reading “Stop Hiring Humans” at an AI conference, reflecting the unease surrounding new AI models. Artisan, a startup, exemplifies this shift by offering AI agents like Ava, virtual sales representatives that can identify leads, contact customers, write emails, and schedule appointments, costing 96 percent less than human equivalents. This development is part of the generative AI trend that began with ChatGPT in 2022, where AI increasingly makes decisions traditionally made by humans. While Artisan, one of the key players in this field, is upfront about the possibility of AI replacing certain jobs, many other generative AI companies take a more cautious stance. These companies argue that rather than replacing workers, AI will primarily serve as a tool to enhance human capabilities, allowing individuals to perform their jobs more efficiently and creatively. Predictions regarding AI's impact vary significantly. Goldman Sachs estimates 300 million potential job losses globally. A Metrigy report indicated that 89 percent of surveyed firms reduced customer relations staff due to generative AI. Conversely, the World Economic Forum found that 70 percent of major companies plan to hire workers with AI-related skills. This is seen by some as a “natural evolution,” with new sectors and jobs being created while others are lost, similar to the impact of the car. US Department of Labor data shows a decline in secretarial roles and a rise in computer scientists, coinciding with the rise of office computing. Given the potential for displacement, some advise discretion when promoting AI that replaces parts of a team, with some clients preferring to keep their AI usage confidential. Analysts predict job losses for roles like programmers, call center operators, translators, and travel agents. However, some startups argue that their AI focuses on revenue growth, which can lead to more human jobs. Others note that while companies may not want to lay off staff, they are looking to grow without additional hiring. Transparency about AI's implications is crucial to avoid public backlash, as the development of AI is considered by some to be “inevitable.”",
    "a": 1,
@@ -571,10 +571,10 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "type": "single",
    "q": "What is the main idea of the fourth paragraph?",
    "o": [
-    "While AI might lead to job reductions, it could also create new roles, and organizations must beclear about its impact to manage public perception.",
-    "The growing use of AI technology is inevitable and should be embraced without concern forpotential job losses.",
-    "Companies should avoid using AI to replace human workers and focus only on enhancing currentstaff roles.",
-    "The use of AI in the workplace is primarily beneficial for businesses looking to reduce staff andexpenses."
+    "While AI might lead to job reductions, it could also create new roles, and organizations must be clear about its impact to manage public perception.",
+    "The growing use of AI technology is inevitable and should be embraced without concern for potential job losses.",
+    "Companies should avoid using AI to replace human workers and focus only on enhancing current staff roles.",
+    "The use of AI in the workplace is primarily beneficial for businesses looking to reduce staff and expenses."
    ],
    "psg": "The impact of artificial intelligence on employment is a prominent topic, as highlighted by a sign reading “Stop Hiring Humans” at an AI conference, reflecting the unease surrounding new AI models. Artisan, a startup, exemplifies this shift by offering AI agents like Ava, virtual sales representatives that can identify leads, contact customers, write emails, and schedule appointments, costing 96 percent less than human equivalents. This development is part of the generative AI trend that began with ChatGPT in 2022, where AI increasingly makes decisions traditionally made by humans. While Artisan, one of the key players in this field, is upfront about the possibility of AI replacing certain jobs, many other generative AI companies take a more cautious stance. These companies argue that rather than replacing workers, AI will primarily serve as a tool to enhance human capabilities, allowing individuals to perform their jobs more efficiently and creatively. Predictions regarding AI's impact vary significantly. Goldman Sachs estimates 300 million potential job losses globally. A Metrigy report indicated that 89 percent of surveyed firms reduced customer relations staff due to generative AI. Conversely, the World Economic Forum found that 70 percent of major companies plan to hire workers with AI-related skills. This is seen by some as a “natural evolution,” with new sectors and jobs being created while others are lost, similar to the impact of the car. US Department of Labor data shows a decline in secretarial roles and a rise in computer scientists, coinciding with the rise of office computing. Given the potential for displacement, some advise discretion when promoting AI that replaces parts of a team, with some clients preferring to keep their AI usage confidential. Analysts predict job losses for roles like programmers, call center operators, translators, and travel agents. However, some startups argue that their AI focuses on revenue growth, which can lead to more human jobs. Others note that while companies may not want to lay off staff, they are looking to grow without additional hiring. Transparency about AI's implications is crucial to avoid public backlash, as the development of AI is considered by some to be “inevitable.”",
    "a": 0,

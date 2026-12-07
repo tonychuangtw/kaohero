@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['psy-110-1-psyb005'] = {
    "q": "從個案的思想和言語可以提供診斷的線索，下列敘述何者錯誤？",
    "o": [
     "說話主題不斷改變，組織非常鬆散，語無倫次，這是文字沙拉（word salad）的表現",
-    "個案覺得電視或收音機裡的人一直談論著他，或給他特別的訊息，這是關係妄想（delusions ofreference）",
+    "個案覺得電視或收音機裡的人一直談論著他，或給他特別的訊息，這是關係妄想（delusions of reference）",
     "個案表現出急迫言語（pressured speech）的症狀時，可診斷為妄想障礙症（delusional disorder）",
     "個案常在說話中離題並加入多餘的細節，這是贅述（circumstantiality）的表現"
    ],
@@ -253,7 +253,7 @@ window.APP_EXAM_PAPERS['psy-110-1-psyb005'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於檔案資料？①日記 ②自傳 ③畫人測驗 ④決策樹評估策略（a decision-treeassessment strategy）",
+   "q": "下列何者屬於檔案資料？①日記 ②自傳 ③畫人測驗 ④決策樹評估策略（a decision-tree assessment strategy）",
    "o": [
     "僅①②",
     "僅②③",

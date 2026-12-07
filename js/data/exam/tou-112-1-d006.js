@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "- Hmm, ça a un goût sucré… Qu’est-ce que c’est ＿＿＿ boisson ? - Ça, c’est uneboisson sportive, idéale après des efforts physiques.",
+   "q": "- Hmm, ça a un goût sucré… Qu’est-ce que c’est ＿＿＿ boisson ? - Ça, c’est une boisson sportive, idéale après des efforts physiques.",
    "o": [
     "comme",
     "quelle",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "- Oh non ! Les toilettes sont bouchées. Que faire ?- C’est simple: il suffit de les déboucher ＿＿＿ de l’eau bouillante avec un mélangevinaigre blanc et bicarbonate de soude. C’est très efficace !",
+   "q": "- Oh non ! Les toilettes sont bouchées. Que faire ?- C’est simple: il suffit de les déboucher ＿＿＿ de l’eau bouillante avec un mélange vinaigre blanc et bicarbonate de soude. C’est très efficace !",
    "o": [
     "en y verser",
     "en y versans",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Vous ne savez pas où dormir ? Alors je vous recommande cette auberge de jeunesse:c’est ＿＿＿ de la ville !",
+   "q": "Vous ne savez pas où dormir ? Alors je vous recommande cette auberge de jeunesse: c’est ＿＿＿ de la ville !",
    "o": [
     "la plus bonne",
     "le mieux",
@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "q": "Pour se faire soigner à Taïwan:",
    "o": [
     "il suffit souvent de se rendre directement dans une clinique sans prendre rendez-vous au préalable.",
-    "il faut se munir de sa carte de sécurité sociale, sinon on sera victime d’un refus desoins catégorique.",
+    "il faut se munir de sa carte de sécurité sociale, sinon on sera victime d’un refus de soins catégorique.",
     "il faut à chaque fois payer un frais médical exorbitant.",
     "il faut en général attendre des mois pour accéder au traitement."
    ],
@@ -301,10 +301,10 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "type": "single",
    "q": "Qu’est-ce qui n’est pas vrai par rapport au Festival des Lanternes à Taïwan ?",
    "o": [
-    "Le Festival des Lanternes est une fête moderne et traditionnelle qui chaque annéese tient dans une ville différente de Taïwan.",
-    "Le thème des lanternes artistiques est généralement défini par le signe duzodiaque chinois de l’année en cours.",
-    "Pendant le Festival, à Pingxi, des lanternes volantes sont lâchées dans le ciel,emportant avec elles des vœux de bonne santé et de bonheur.",
-    "En même temps que le Festival des Lanternes, le spectacle pyrotechnique deYenshui à Tainan consiste à faire exploser des lanternes afin de parer lesépidémies."
+    "Le Festival des Lanternes est une fête moderne et traditionnelle qui chaque année se tient dans une ville différente de Taïwan.",
+    "Le thème des lanternes artistiques est généralement défini par le signe du zodiaque chinois de l’année en cours.",
+    "Pendant le Festival, à Pingxi, des lanternes volantes sont lâchées dans le ciel, emportant avec elles des vœux de bonne santé et de bonheur.",
+    "En même temps que le Festival des Lanternes, le spectacle pyrotechnique de Yenshui à Tainan consiste à faire exploser des lanternes afin de parer les épidémies."
    ],
    "a": 3,
    "exp": "✅ (D) 台南鹽水蜂炮傳統習俗施放的是「蜂炮／排炮（pétards）」，藉由萬炮齊發驅除瘟疫，並非將燈籠引爆（faire exploser des lanternes），故此項敘述不正確。\n❌ (A) 台灣燈會自 1990 年創辦以來，結合傳統與現代聲光科技，每年確實輪流於台灣不同縣市輪流舉辦。\n❌ (B) 台灣燈會的主題主燈每年皆以當年的值年生肖（signe du zodiaque chinois）作為造型設計。\n❌ (C) 元宵節期間平溪天燈節施放天燈（lanternes volantes），信眾將健康幸福心願寫在天燈上冉冉升空。\n📚 出處：台灣民俗節慶文化常識（元宵節燈會與鹽水蜂炮）"
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Ce restaurant propose la fondue chinoise de mouton, irrésistible surtout quand il faitfroid.Il s’agit de quelle viande ?",
+   "q": "Ce restaurant propose la fondue chinoise de mouton, irrésistible surtout quand il fait froid.Il s’agit de quelle viande ?",
    "o": [
     "La viande bovine",
     "La viande ovine",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Cette ville donne sur le vaste Océan Pacifique et s’appuie contre la Chaîne Centralemontagneuse de Taïwan. Le peuple d’Amis y vivent depuis des siècles. Il s’agit dequelle ville ?",
+   "q": "Cette ville donne sur le vaste Océan Pacifique et s’appuie contre la Chaîne Centrale montagneuse de Taïwan. Le peuple d’Amis y vivent depuis des siècles. Il s’agit de quelle ville ?",
    "o": [
     "Chiayi",
     "Hualien",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Qu’est-ce qui est vrai concernant le plat taïwanais « Pain cercueil » (ou Guancaibanen pinyin) ?",
+   "q": "Qu’est-ce qui est vrai concernant le plat taïwanais « Pain cercueil » (ou Guancaiban en pinyin) ?",
    "o": [
     "C’est un nom qui porte malheur, alors les gens ne le commandent pas souvent.",
     "Le pain est très dur à croquer, c’est pourquoi on lui donne ce nom de « cercueil ».",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Ce restaurateur français a écrit un livre pour les Taïwanais, ＿＿＿ donnant des idéesde repas « exotiques ».",
+   "q": "Ce restaurateur français a écrit un livre pour les Taïwanais, ＿＿＿ donnant des idées de repas « exotiques ».",
    "o": [
     "le",
     "les",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A l’Épiphanie, la personne qui obtient la fève ＿＿＿ dans la galette devient le roi dela journée et a le droit de porter une couronne de fantaisie.",
+   "q": "A l’Épiphanie, la personne qui obtient la fève ＿＿＿ dans la galette devient le roi de la journée et a le droit de porter une couronne de fantaisie.",
    "o": [
     "vue",
     "obtenue",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "culturel(le) comprend les monuments religieux, les monuments civils, les sitesarchéologiques, les châteaux, les musées, les quartiers anciens, etc.",
+   "q": "culturel(le) comprend les monuments religieux, les monuments civils, les sites archéologiques, les châteaux, les musées, les quartiers anciens, etc.",
    "o": [
     "Le patrimoine",
     "La reconstitution",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Lors de l’enregistrement à l’aéroport, vous devez présenter votre billet ou billetélectronique. Après vérification, le personnel au sol émet une carte de/d’ ＿＿＿ et lecas échéant enregistre vos bagages qui voyageront dans la soute de l’avion.",
+   "q": "Lors de l’enregistrement à l’aéroport, vous devez présenter votre billet ou billet électronique. Après vérification, le personnel au sol émet une carte de/d’ ＿＿＿ et lecas échéant enregistre vos bagages qui voyageront dans la soute de l’avion.",
    "o": [
     "entrée",
     "passe",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Pour ＿＿＿ , nous vous prions d’attacher votre ceinture, de redresser votre dossier desiège et votre tablette.",
+   "q": "Pour ＿＿＿ , nous vous prions d’attacher votre ceinture, de redresser votre dossier de siège et votre tablette.",
    "o": [
     "l’embarquement",
     "la remonte",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Mesdames et messieurs, ici le commandant. Nous allons atteindre dans quelquesminutes notre altitude de croisière de 10,500 mètres. La température extérieure est de-45° centigrades. Dans quinze minutes, nous survolerons la ville de Bâle, puis Zurich.Notre atterrissage est prévu à 17 h 45 (heure locale).Question: Quelle est l’information principale donnée par cette annonce ?",
+   "q": "Mesdames et messieurs, ici le commandant. Nous allons atteindre dans quelques minutes notre altitude de croisière de 10,500 mètres. La température extérieure est de-45° centigrades. Dans quinze minutes, nous survolerons la ville de Bâle, puis Zurich. Notre atterrissage est prévu à 17 h 45 (heure locale). Question: Quelle est l’information principale donnée par cette annonce ?",
    "o": [
     "Les règles de sécurité à respecter avant de descendre.",
     "Le type d’avion.",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Si votre bagage ＿＿＿ est retardé, perdu ou endommagé, veuillez signaler l’incidentau bureau local de l’aéroport ou à l’agent de manutention des bagages dès votrearrivée.",
+   "q": "Si votre bagage ＿＿＿ est retardé, perdu ou endommagé, veuillez signaler l’incident au bureau local de l’aéroport ou à l’agent de manutention des bagages dès votre arrivée.",
    "o": [
     "enregistré",
     "inscrit",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Le client: Bonjour, je voudrais savoir si vous avez une chambre double pour ce soir ?Le réceptionniste: Oui, il ne nous reste qu’une chambre double au prix de 200 eurospar nuit, le petit déjeuner ＿＿＿ .",
+   "q": "Le client: Bonjour, je voudrais savoir si vous avez une chambre double pour ce soir ?Le réceptionniste: Oui, il ne nous reste qu’une chambre double au prix de 200 euros par nuit, le petit déjeuner ＿＿＿ .",
    "o": [
     "compris",
     "conclu",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "La cliente: Qu’est-ce que vous avez comme boissons?Le serveur:",
+   "q": "La cliente: Qu’est-ce que vous avez comme boissons? Le serveur:",
    "o": [
     "Coca, limonade, jus d’orange...",
     "Vanille, fraise, chocolat...",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Femme: Monsieur?Homme: Bonjour, madame, je voudrais un croissant au beurre, deux pains au chocolatet une brioche au sucre, s’il vous plaît.Femme: Oui, monsieur, et avec ceci?Question:Où a lieu la conversation?",
+   "q": "Femme: Monsieur?Homme: Bonjour, madame, je voudrais un croissant au beurre, deux pains au chocolat et une brioche au sucre, s’il vous plaît. Femme: Oui, monsieur, et avec ceci? Question:Où a lieu la conversation?",
    "o": [
     "Dans une épicerie.",
     "Dans une boucherie.",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "En interdisant les voitures dans le centre-ville où aura lieu ＿＿＿ des salariés, onévitera des embouteillages.",
+   "q": "En interdisant les voitures dans le centre-ville où aura lieu ＿＿＿ des salariés, on évitera des embouteillages.",
    "o": [
     "un défilé",
     "un conflit",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Parmi les propositions suivantes, laquelle n’est pas une gare terminus de la SNCF àParis ?",
+   "q": "Parmi les propositions suivantes, laquelle n’est pas une gare terminus de la SNCF à Paris ?",
    "o": [
     "La gare du Nord",
     "La gare du Sud",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Les prospectus et les ＿＿＿ sont offerts dans les syndicats, les offices du tourisme,les musées ou sur les sites visités. Ils contiennent quelques informations pratiques etvantent le « produit » présenté.",
+   "q": "Les prospectus et les ＿＿＿ sont offerts dans les syndicats, les offices du tourisme, les musées ou sur les sites visités. Ils contiennent quelques informations pratiques et vantent le « produit » présenté.",
    "o": [
     "dépliants",
     "agendas",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "À Paris, on peut acheter ＿＿＿ de transport au guichet, auprès d’un agent de la RATPou à un distributeur automatique.",
+   "q": "À Paris, on peut acheter ＿＿＿ de transport au guichet, auprès d’un agent de la RATP ou à un distributeur automatique.",
    "o": [
     "un moyen",
     "une ligne",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "La vendeuse : Monsieur, je peux vous aider ?Le client: Oui, je cherche une paire de chaussures assez sport.La vendeuse: Quelle est votre ＿＿＿ ?Le client: Je fais du 44, je pense.",
+   "q": "La vendeuse : Monsieur, je peux vous aider ?Le client: Oui, je cherche une paire de chaussures assez sport. La vendeuse: Quelle est votre ＿＿＿ ?Le client: Je fais du 44, je pense.",
    "o": [
     "taille",
     "pointure",
@@ -901,12 +901,12 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "A: Bonjour, madame, je voudrais quelque chose pour le rhume, s’il vous plaît.B:",
+   "q": "A: Bonjour, madame, je voudrais quelque chose pour le rhume, s’il vous plaît. B:",
    "o": [
     "Où avez-vous mal ?",
     "Vous avez mangé quelque chose ?",
     "Voilà, je vais vous donner ceci. Vous prenez deux comprimés, deux fois par jour.",
-    "Vous pouvez acheter de l’aspirine seulement dans quelques pharmaciesparticulières."
+    "Vous pouvez acheter de l’aspirine seulement dans quelques pharmacies particulières."
    ],
    "a": 2,
    "exp": "✅ (C) 顧客在藥局表示想買治療感冒的藥品（pour le rhume），藥師回答拿藥並說明指示用量：「我拿這個給您，每次兩錠、每天兩次」，符合藥局配藥情境。\n❌ (A) 「Où avez-vous mal ?」（哪裡痛？）常用於外傷或特定部位疼痛診斷，非針對感冒成藥諮詢的標準應對。\n❌ (B) 詢問是否吃了東西多用於腸胃不適或腹瀉嘔吐之問診，非一般感冒購藥日常對話。\n❌ (D) 阿斯匹靈等非處方感冒退燒藥在法國所有合格藥局均可購買，並非只有少數特定藥局才買得到。\n📚 出處：藥局諮詢與用藥說明情境法語（À la pharmacie）"
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Lequel des mots suivants désigne quelque chose qui ne fait pas partie de la vietraditionnelle d’un homme yami ?",
+   "q": "Lequel des mots suivants désigne quelque chose qui ne fait pas partie de la vie traditionnelle d’un homme yami ?",
    "o": [
     "La pêche",
     "Le bateau",
@@ -1124,7 +1124,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Si on aime la neige, mais qu’on n’aime pas skier, qu’est-ce qu’on peut faire commesport ?",
+   "q": "Si on aime la neige, mais qu’on n’aime pas skier, qu’est-ce qu’on peut faire comme sport ?",
    "o": [
     "Du rafting.",
     "De la planche.",

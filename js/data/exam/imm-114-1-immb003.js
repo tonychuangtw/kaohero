@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['imm-114-1-immb003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "In Pakistan, an airplane was briefly ＿＿＿ when a passenger was suspected of being infected withH5N1.",
+   "q": "In Pakistan, an airplane was briefly ＿＿＿ when a passenger was suspected of being infected with H5N1.",
    "o": [
     "distinguished",
     "quarantined",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['imm-114-1-immb003'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "When Mr. and Mrs. Smith stayed at a hotel, they took ＿＿＿ rooms for themselves and their twochildren.",
+   "q": "When Mr. and Mrs. Smith stayed at a hotel, they took ＿＿＿ rooms for themselves and their two children.",
    "o": [
     "adjacent",
     "glutinous",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['imm-114-1-immb003'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "This is the first study to show how ＿＿＿ to air pollution influences cognitive function in a nationalsample of older men and women.",
+   "q": "This is the first study to show how ＿＿＿ to air pollution influences cognitive function in a national sample of older men and women.",
    "o": [
     "examination",
     "expiration",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['imm-114-1-immb003'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "If a foreign banker knowingly assisted a taxpayer in concealing a foreign account or evading taxes, thebanker can be charged with conspiracy to ＿＿＿ the Ministry of Finance.",
+   "q": "If a foreign banker knowingly assisted a taxpayer in concealing a foreign account or evading taxes, the banker can be charged with conspiracy to ＿＿＿ the Ministry of Finance.",
    "o": [
     "authorize",
     "fraud",
@@ -102,7 +102,7 @@ window.APP_EXAM_PAPERS['imm-114-1-immb003'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "We live at a time in which societies are becoming increasingly ＿＿＿ and multicultural. And,globalization forces us to interact across national, cultural, religious and other boundaries.",
+   "q": "We live at a time in which societies are becoming increasingly ＿＿＿ and multicultural. And, globalization forces us to interact across national, cultural, religious and other boundaries.",
    "o": [
     "equivocal",
     "fallacious",
@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['imm-114-1-immb003'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "In the spring of 1889, Van Gogh entered an ＿＿＿ at Saint-Remy after suffering what he described asmoods of indescribable anguish, following the episode in which he cut off his left ear.",
+   "q": "In the spring of 1889, Van Gogh entered an ＿＿＿ at Saint-Remy after suffering what he described as moods of indescribable anguish, following the episode in which he cut off his left ear.",
    "o": [
     "boycott",
     "forum",
@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['imm-114-1-immb003'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Social media has significantly transformed our communication methods by ＿＿＿ both virality andefficiency.",
+   "q": "Social media has significantly transformed our communication methods by ＿＿＿ both virality and efficiency.",
    "o": [
     "endangering",
     "enhancing",

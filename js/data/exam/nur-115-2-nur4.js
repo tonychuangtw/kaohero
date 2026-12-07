@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['nur-115-2-nur4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "小美，3 歲，罹患癌症需接受化學藥物治療，住院抽血檢查結果，絕對嗜中性白血球（absolute neutrophilcount, ANC）數目為 400/mm³，下列護理措施何者正確？",
+   "q": "小美，3 歲，罹患癌症需接受化學藥物治療，住院抽血檢查結果，絕對嗜中性白血球（absolute neutrophil count, ANC）數目為 400/mm³，下列護理措施何者正確？",
    "o": [
     "教導父母 ANC 是評估血球回升的重要指標",
     "教導父母 ANC 低下可能出現自發性出血，需限制活動",

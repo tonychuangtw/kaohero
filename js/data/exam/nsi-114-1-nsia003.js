@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia003'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "When we slow down, stop the busywork, and take in beautiful natural surroundings, not only do wefeel ＿＿＿ , but our mental performance improves too.",
+   "q": "When we slow down, stop the busywork, and take in beautiful natural surroundings, not only do we feel ＿＿＿ , but our mental performance improves too.",
    "o": [
     "exhaled",
     "exhausted",
@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia003'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The tech industry had a hard hit last year. Many tech companies stumbled, digital ad sales _____, andinvestors lost faith.",
+   "q": "The tech industry had a hard hit last year. Many tech companies stumbled, digital ad sales _____, and investors lost faith.",
    "o": [
     "patented",
     "plunged",
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia003'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The ＿＿＿ painting has been lost for centuries, but it was unexpectedly discovered in a small antique shopin Amsterdam.",
+   "q": "The ＿＿＿ painting has been lost for centuries, but it was unexpectedly discovered in a small antique shop in Amsterdam.",
    "o": [
     "allergic",
     "decent",
@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia003'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "His success in the field of medicine was a ＿＿＿ to his hard work, dedication, and unwavering commitmentto improving the lives of his patients.",
+   "q": "His success in the field of medicine was a ＿＿＿ to his hard work, dedication, and unwavering commitment to improving the lives of his patients.",
    "o": [
     "judgment",
     "movement",
@@ -620,7 +620,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia003'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "This two-week ＿＿＿ English conversation program offers classes three hours a day and five days a weekto help students improve their speaking ability.",
+   "q": "This two-week ＿＿＿ English conversation program offers classes three hours a day and five days a week to help students improve their speaking ability.",
    "o": [
     "intensive",
     "detective",
@@ -634,7 +634,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia003'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "You must visit a Taiwanese night market when you come to Taiwan since it is an ＿＿＿ part of the localexperience.",
+   "q": "You must visit a Taiwanese night market when you come to Taiwan since it is an ＿＿＿ part of the local experience.",
    "o": [
     "assertive",
     "accurate",

@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "進行俯臥屈膝測試（prone knee bend test）時，受力的組織包含下列那些？①坐骨神經（sciaticnerve） ②腰椎神經根（L2-L4 nerve root） ③總腓神經（common peroneal nerve） ④股神經（femoral nerve） ⑤腰薦神經根（lumbosacral roots）",
+   "q": "進行俯臥屈膝測試（prone knee bend test）時，受力的組織包含下列那些？①坐骨神經（sciatic nerve） ②腰椎神經根（L2-L4 nerve root） ③總腓神經（common peroneal nerve） ④股神經（femoral nerve） ⑤腰薦神經根（lumbosacral roots）",
    "o": [
     "②④",
     "①②",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "臨床上評估長短腿時，若觀察到功能性長腿（functional lengthening），可能由下列那些因素造成？①足部旋後（supination） ②髖關節外轉 ③無名骨後轉（posterior rotation ofinnominate）",
+   "q": "臨床上評估長短腿時，若觀察到功能性長腿（functional lengthening），可能由下列那些因素造成？①足部旋後（supination） ②髖關節外轉 ③無名骨後轉（posterior rotation of innominate）",
    "o": [
     "僅①②",
     "僅①③",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌肉具有維持內側縱向足弓（medial longitudinal arch）的功能？①脛前肌（tibialisanterior） ②脛後肌（tibialis posterior） ③屈 長肌（flexor hallucis longus）",
+   "q": "下列那些肌肉具有維持內側縱向足弓（medial longitudinal arch）的功能？①脛前肌（tibialis anterior） ②脛後肌（tibialis posterior） ③屈 長肌（flexor hallucis longus）",
    "o": [
     "僅①②",
     "僅②③",
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt5'] = {
    "o": [
     "疼痛弧（painful arc）、史畢士測試（Speed’s test）",
     "傾空罐測試（empty can test）、降臂測試（drop arm test）",
-    "肩關節歸位與移位測試（load and shift test）、驚恐與復位測試（apprehension andrelocation test）",
+    "肩關節歸位與移位測試（load and shift test）、驚恐與復位測試（apprehension and relocation test）",
     "後拉測試（posterior drawer test）、尼爾測試（Neer test）"
    ],
    "a": 2,
@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt5'] = {
    "type": "single",
    "q": "下列有關尿失禁問題的敘述，何者正確？",
    "o": [
-    "與神經肌肉控制受損（neuromuscular impairment）或是肌肉骨骼控制受損（musculoskeletalimpairment）有關",
+    "與神經肌肉控制受損（neuromuscular impairment）或是肌肉骨骼控制受損（musculoskeletal impairment）有關",
     "只發生在產後的婦女",
     "應力性尿失禁（stress incontinence）只發生在懷孕過程中及產後三個月，之後即會痊癒不再發生",
     "女性是唯一可能發生尿失禁的性別"

@@ -448,7 +448,7 @@ window.APP_EXAM_PAPERS['psy-110-1-psya004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "有關成癮問題的行為基因研究（behavioral genetics）發現了一些共享的環境因素（sharedenvironmental factors）會影響一個人是否上癮，下列敘述何者錯誤？",
+   "q": "有關成癮問題的行為基因研究（behavioral genetics）發現了一些共享的環境因素（shared environmental factors）會影響一個人是否上癮，下列敘述何者錯誤？",
    "o": [
     "就青少年而言，其父母對他們行為監控越多越會使青少年產生上癮問題",
     "當青少年的同儕喝酒人數越多，使該青少年有酒癮問題的可能性越高",

@@ -436,7 +436,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "語言治療師在治療兒童言語失用症（childhood apraxia of speech）時，下列何者屬於以節律（prosodicapproaches）為主的介入方法？",
+   "q": "語言治療師在治療兒童言語失用症（childhood apraxia of speech）時，下列何者屬於以節律（prosodic approaches）為主的介入方法？",
    "o": [
     "讓個案練習在語句中找出強調的詞彙",
     "讓個案不斷練習發出同一個語音",

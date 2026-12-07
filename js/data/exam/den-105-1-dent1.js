@@ -460,7 +460,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent1'] = {
    "q": "有關乳牙上顎犬齒的敘述何者錯誤？",
    "o": [
     "唇側面觀，牙冠近遠心徑在齒頸部較為緊縮（more constricted）",
-    "舌側面觀，舌面嵴（lingual ridge）將舌側分為近舌窩與遠舌窩（mesiolingual anddistolingual fossae）",
+    "舌側面觀，舌面嵴（lingual ridge）將舌側分為近舌窩與遠舌窩（mesiolingual and distolingual fossae）",
     "近心與遠心面觀，牙冠唇舌徑（labiolingual width）在齒頸1/3最大",
     "切端面觀，呈鑽石形且角度比恆牙犬齒圓鈍"
    ],
@@ -824,7 +824,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何種口腔黏膜，每單位面積黏膜中，含有最多數目的結締組織乳頭（connective tissuepapillae）？",
+   "q": "下列何種口腔黏膜，每單位面積黏膜中，含有最多數目的結締組織乳頭（connective tissue papillae）？",
    "o": [
     "頰黏膜（buccal mucosa）",
     "唇黏膜（labial mucosa）",
@@ -936,11 +936,11 @@ window.APP_EXAM_PAPERS['den-105-1-dent1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下圖所示為顳顎關節（temporomandibular joint）矢狀切面在顳骨關節隆突（articulareminence）的組織學表現，①②③所標示的三層組織構造依序是：",
+   "q": "下圖所示為顳顎關節（temporomandibular joint）矢狀切面在顳骨關節隆突（articular eminence）的組織學表現，①②③所標示的三層組織構造依序是：",
    "o": [
     "纖維軟骨（fibrocartilage）、緻密纖維組織（dense fibrous tissue）、增殖區（proliferative zone）",
     "緻密纖維組織（dense fibrous tissue）、纖維軟骨（fibrocartilage）、增殖區（proliferative zone）",
-    "纖維軟骨（fibrocartilage）、增殖區（proliferative zone）、緻密纖維組織（dense fibroustissue）",
+    "纖維軟骨（fibrocartilage）、增殖區（proliferative zone）、緻密纖維組織（dense fibrous tissue）",
     "緻密纖維組織（dense fibrous tissue）、增殖區（proliferative zone）、纖維軟骨（fibrocartilage）"
    ],
    "a": 3,

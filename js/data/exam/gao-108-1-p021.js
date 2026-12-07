@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p021'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "雲端運算依據服務類型分類，可以分為平台服務（platform as a service, PaaS）、軟體服務（softwareas a service, SaaS），以及下列何種服務？",
+   "q": "雲端運算依據服務類型分類，可以分為平台服務（platform as a service, PaaS）、軟體服務（software as a service, SaaS），以及下列何種服務？",
    "o": [
     "知識服務（knowledge as a service）",
     "商務服務（business as a service）",

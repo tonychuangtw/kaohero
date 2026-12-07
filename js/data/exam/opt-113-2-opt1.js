@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "關於淚液系統的敘述，下列何者正確？①淚腺被上眼瞼提肌（levator palpebrae superioris）的腱膜分為大的眼瞼部（palpebral portion）和小的眼窩部（orbital portion） ②Hasner 瓣膜（valve of Hasner）分布在總淚管（common canaliculus）和淚囊（lacrimal sac）之間，防止淚液回流至總淚管 ③淚腺的血液是由淚動脈（lacrimal artery）供應 ④鼻淚管（nasolacrimal duct）的開口是位在下鼻道（inferiormeatus），將淚液流入鼻腔",
+   "q": "關於淚液系統的敘述，下列何者正確？①淚腺被上眼瞼提肌（levator palpebrae superioris）的腱膜分為大的眼瞼部（palpebral portion）和小的眼窩部（orbital portion） ②Hasner 瓣膜（valve of Hasner）分布在總淚管（common canaliculus）和淚囊（lacrimal sac）之間，防止淚液回流至總淚管 ③淚腺的血液是由淚動脈（lacrimal artery）供應 ④鼻淚管（nasolacrimal duct）的開口是位在下鼻道（inferior meatus），將淚液流入鼻腔",
    "o": [
     "①②③④",
     "僅②③④",

@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "總頸動脈（common carotid artery）通常在那個解剖水平分為內外頸動脈（internal & external carotidarteries）？",
+   "q": "總頸動脈（common carotid artery）通常在那個解剖水平分為內外頸動脈（internal & external carotid arteries）？",
    "o": [
     "C1-C2 椎體",
     "C3-C4 椎體",
@@ -418,7 +418,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
    "q": "關於電腦斷層影像中的條紋（streaks）、陰影（shading）及環狀（rings）假影 ，下列敘述何者正確？",
    "o": [
     "條紋假影主要由偵測器損壞或校正不良造成",
-    "陰影假影常由射束硬化（beam hardening）效應、部分體積（partial volume）效應或散射輻射（scatterradiation）造成",
+    "陰影假影常由射束硬化（beam hardening）效應、部分體積（partial volume）效應或散射輻射（scatter radiation）造成",
     "環狀假影通常由病人運動引起，並多出現在影像邊緣",
     "條紋假影的成因僅限於金屬植入物引起的輻射阻擋現象"
    ],

@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "在行走步態中，著地腳在那些階段時地面作用力（ground reaction force）最大？①起始接觸期（initialcontact） ②承重期（loading） ③站立中期（midstance） ④擺盪前期（preswing）",
+   "q": "在行走步態中，著地腳在那些階段時地面作用力（ground reaction force）最大？①起始接觸期（initial contact） ②承重期（loading） ③站立中期（midstance） ④擺盪前期（preswing）",
    "o": [
     "①②",
     "①④",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列那些關節是歸類為馬鞍狀關節（saddle joint）？①拇指之掌指關節（metacarpophalangeal joint） ②拇指腕掌關節（carpometacarpal joint） ③胸鎖關節（sternoclavicular joint） ④橈舟狀關節（radioscaphoidjoint）",
+   "q": "下列那些關節是歸類為馬鞍狀關節（saddle joint）？①拇指之掌指關節（metacarpophalangeal joint） ②拇指腕掌關節（carpometacarpal joint） ③胸鎖關節（sternoclavicular joint） ④橈舟狀關節（radioscaphoid joint）",
    "o": [
     "①②",
     "②③",
@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "學生會認真念書是認為：高學歷在現今社會中是一個必要的生存條件。根據人類職能模式（Model of HumanOccupation）的理論，這是屬於下列那個元素的作用？",
+   "q": "學生會認真念書是認為：高學歷在現今社會中是一個必要的生存條件。根據人類職能模式（Model of Human Occupation）的理論，這是屬於下列那個元素的作用？",
    "o": [
     "興趣（interests）",
     "價值觀（values）",
@@ -932,7 +932,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列職能治療之參考架構，何者可應用於輔助科技與環境介入？①人類職能模式（Model of HumanOccupation） ②心理動力模式（Psychodynamic Model） ③人類表現生態的模式（Ecology of HumanPerformance Model） ④人、環境、與職能表現的模式（Person-Environment-Occupation Performance Model）",
+   "q": "下列職能治療之參考架構，何者可應用於輔助科技與環境介入？①人類職能模式（Model of Human Occupation） ②心理動力模式（Psychodynamic Model） ③人類表現生態的模式（Ecology of Human Performance Model） ④人、環境、與職能表現的模式（Person-Environment-Occupation Performance Model）",
    "o": [
     "①②③④",
     "僅①②③",

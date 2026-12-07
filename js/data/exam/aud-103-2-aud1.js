@@ -826,7 +826,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "中耳的鐙骨肌（stapedius muscle）與鼓膜張肌（tensor tympani muscle）分別受第幾對腦神經（cranialnerve）支配？",
+   "q": "中耳的鐙骨肌（stapedius muscle）與鼓膜張肌（tensor tympani muscle）分別受第幾對腦神經（cranial nerve）支配？",
    "o": [
     "7th 和 8th",
     "5th 和 7th",

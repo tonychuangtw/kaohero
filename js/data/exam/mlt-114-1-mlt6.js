@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列那些細菌必須在生物安全第三等級實驗室操作？①Mycoplasma pneumoniae ②Orientia tsutsugamushi③Francisella tularensis ④Burkholderia pseudomallei ⑤Streptococcus pneumoniae ⑥Vibriocholerae ⑦Brucella spp.",
+   "q": "下列那些細菌必須在生物安全第三等級實驗室操作？①Mycoplasma pneumoniae ②Orientia tsutsugamushi③Francisella tularensis ④Burkholderia pseudomallei ⑤Streptococcus pneumoniae ⑥Vibrio cholerae ⑦Brucella spp.",
    "o": [
     "①②③⑤",
     "③④⑤⑦",

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['nsi-115-1-nsia002'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Many teachers worry that students’ increasing reliance on AI tools may ＿＿＿ these students’ability to think independently and develop essential academic skills.",
+   "q": "Many teachers worry that students’ increasing reliance on AI tools may ＿＿＿ these students’ ability to think independently and develop essential academic skills.",
    "o": [
     "undergo",
     "undermine",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['nsi-115-1-nsia002'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "The scientist’s groundbreaking research ＿＿＿ significant improvements in the treatment of thedisease.",
+   "q": "The scientist’s groundbreaking research ＿＿＿ significant improvements in the treatment of the disease.",
    "o": [
     "predicted",
     "facilitated",
@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['nsi-115-1-nsia002'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "One major criticism of sanctions is that civilians often fall victim to ＿＿＿ damage in broadergeopolitical conflicts.",
+   "q": "One major criticism of sanctions is that civilians often fall victim to ＿＿＿ damage in broader geopolitical conflicts.",
    "o": [
     "collateral",
     "incidental",
@@ -269,7 +269,7 @@ window.APP_EXAM_PAPERS['nsi-115-1-nsia002'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "The report was criticized for trying to ＿＿＿ the serious problems instead of addressing themdirectly.",
+   "q": "The report was criticized for trying to ＿＿＿ the serious problems instead of addressing them directly.",
    "o": [
     "gloss over",
     "bring about",
@@ -477,7 +477,7 @@ window.APP_EXAM_PAPERS['nsi-115-1-nsia002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following best describes the role of technology ingeopolitics？",
+   "q": "According to the passage, which of the following best describes the role of technology in geopolitics？",
    "o": [
     "It is mainly a tool for cultural exchange.",
     "It has limited influence on global competition.",

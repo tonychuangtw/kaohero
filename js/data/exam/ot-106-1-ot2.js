@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列那些人物出席了第一次全國職能治療促進會（National Society for the Promotion of Occupational Therapy）？①EleanorClarke Slagle ②George Edward Barton ③Thomas Bessel Kidner ④Susan Tracy",
+   "q": "下列那些人物出席了第一次全國職能治療促進會（National Society for the Promotion of Occupational Therapy）？①Eleanor Clarke Slagle ②George Edward Barton ③Thomas Bessel Kidner ④Susan Tracy",
    "o": [
     "僅①②",
     "僅②③④",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "美國職能治療學會（AOTA, 2008）認為職能治療過程（occupational therapy process）中的介入（intervention）應包含那些元素？①介入的計畫（intervention plan） ②介入的執行（intervention implementation） ③介入的領域（interventionarea） ④介入元素（intervention component）",
+   "q": "美國職能治療學會（AOTA, 2008）認為職能治療過程（occupational therapy process）中的介入（intervention）應包含那些元素？①介入的計畫（intervention plan） ②介入的執行（intervention implementation） ③介入的領域（intervention area） ④介入元素（intervention component）",
    "o": [
     "①②",
     "①③",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "個案最直接生活的環境，如家裡、學校、工作地點，屬於布朗芬布里納（Bronfenbrenner）生態系統理論（bioecologicaltheory）的那一個系統？",
+   "q": "個案最直接生活的環境，如家裡、學校、工作地點，屬於布朗芬布里納（Bronfenbrenner）生態系統理論（bioecological theory）的那一個系統？",
    "o": [
     "微系統（microsystem）",
     "中系統（mesosystem）",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "有關「人類表現生態的模式（Ecology of Human Performance Model）」、「人、環境與職能表現的模式（Person-Environment-Occupational-Performance Model）」、「人、環境與職能的模式（Person-Environment-OccupationModel）」三個理論之間的共同點的敘述，下列何者正確？",
+   "q": "有關「人類表現生態的模式（Ecology of Human Performance Model）」、「人、環境與職能表現的模式（Person-Environment-Occupational-Performance Model）」、「人、環境與職能的模式（Person-Environment-Occupation Model）」三個理論之間的共同點的敘述，下列何者正確？",
    "o": [
     "皆由社會科學理論延伸而來",
     "對職能與任務的定義相近",

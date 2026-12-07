@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: No me encuentro bien. Creo que tengo fiebre.B: Pues, tienes que ir ＿＿＿ .",
+   "q": "A: No me encuentro bien. Creo que tengo fiebre. B: Pues, tienes que ir ＿＿＿ .",
    "o": [
     "al banco",
     "al hospital",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A: De postre, ¿qué quiere usted?B: ＿＿＿ , por favor.",
+   "q": "A: De postre, ¿qué quiere usted? B: ＿＿＿ , por favor.",
    "o": [
     "Filete de pollo",
     "Pescado a la plancha",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A: Necesitamos tener alojamiento en Sevilla.B: De acuerdo. Ahora llamo ＿＿＿ .",
+   "q": "A: Necesitamos tener alojamiento en Sevilla. B: De acuerdo. Ahora llamo ＿＿＿ .",
    "o": [
     "a los grandes almacenes",
     "al hotel",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A: Los pasajeros tendrán derecho a solicitar la devolución del importe del billete si el avión tieneun retraso de 5 horas.B: ¿Me van a dar ＿＿＿ ?",
+   "q": "A: Los pasajeros tendrán derecho a solicitar la devolución del importe del billete si el avión tiene un retraso de 5 horas.B: ¿Me van a dar ＿＿＿ ?",
    "o": [
     "el coste del billete",
     "el tique del billete",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "A: Les llevo de tapas esta noche.B: ¡Qué bien! Quiero ＿＿＿ .",
+   "q": "A: Les llevo de tapas esta noche. B: ¡Qué bien! Quiero ＿＿＿ .",
    "o": [
     "un libro de ficción",
     "una película de aventuras",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A: El vuelo va a aterrizar en 10 minutos.B: ¡Qué bien! Ya ＿＿＿ dentro de poco.",
+   "q": "A: El vuelo va a aterrizar en 10 minutos. B: ¡Qué bien! Ya ＿＿＿ dentro de poco.",
    "o": [
     "vamos a llegar",
     "vamos a despegar",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A: En esta tienda no se acepta tarjeta de crédito.B: Entonces, tengo que ＿＿＿ .",
+   "q": "A: En esta tienda no se acepta tarjeta de crédito. B: Entonces, tengo que ＿＿＿ .",
    "o": [
     "coger las cosas sin pagar",
     "pagarlo en efectivo",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A: Ana prefiere visitar las ciudades grandes de Colombia.B: ＿＿＿ .",
+   "q": "A: Ana prefiere visitar las ciudades grandes de Colombia. B: ＿＿＿ .",
    "o": [
     "Yo también",
     "Yo tampoco",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "A: Oiga, ¿está el director de la sección de habitaciones?B: Sí, ¿ ＿＿＿ ?A: Soy el guía Fernando Wang.",
+   "q": "A: Oiga, ¿está el director de la sección de habitaciones? B: Sí, ¿ ＿＿＿ ?A: Soy el guía Fernando Wang.",
    "o": [
     "de quién",
     "de parte de quién",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Cuando ＿＿＿ en el extranjero y ＿＿＿ hacer una recarga, podrás hacerlo utilizandocualquiera de las opciones mencionadas en el folleto informativo.",
+   "q": "Cuando ＿＿＿ en el extranjero y ＿＿＿ hacer una recarga, podrás hacerlo utilizando cualquiera de las opciones mencionadas en el folleto informativo.",
    "o": [
     "estás...quieres",
     "estés...quieras",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "La entrada en España para ＿＿＿ no superiores a noventa días durante el semestre, estásometida a las condiciones establecidas por el Reglamento (UE) 2016/399 del Parlamento Europeoy del Consejo, de 9 de marzo de 2016.",
+   "q": "La entrada en España para ＿＿＿ no superiores a noventa días durante el semestre, está sometida a las condiciones establecidas por el Reglamento (UE) 2016/399 del Parlamento Europeo y del Consejo, de 9 de marzo de 2016.",
    "o": [
     "estancias",
     "compras",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Dónde está el cuadro de Velázquez?B: No sé... ＿＿＿ en aquella sala, creo yo.",
+   "q": "A: ¿Dónde está el cuadro de Velázquez? B: No sé... ＿＿＿ en aquella sala, creo yo.",
    "o": [
     "Será",
     "Es",

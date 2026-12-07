@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "某溶液含有 6.6×10⁻² M sodium acetate 及 3.3×10⁻² M acetic acid，則此溶液之 pH 值約為多少？（aceticacid 之 pKa 為 4.74）",
+   "q": "某溶液含有 6.6×10⁻² M sodium acetate 及 3.3×10⁻² M acetic acid，則此溶液之 pH 值約為多少？（acetic acid 之 pKa 為 4.74）",
    "o": [
     "5.04",
     "4.47",

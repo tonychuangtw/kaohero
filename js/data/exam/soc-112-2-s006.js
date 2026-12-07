@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['soc-112-2-s006'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "關於質性資料分析要素的組合，下列何者正確？①數據歸納（statistic induction） ②資料化約（datareduction） ③資料展現（data display） ④推論（inference） ⑤結論（conclusion）",
+   "q": "關於質性資料分析要素的組合，下列何者正確？①數據歸納（statistic induction） ②資料化約（data reduction） ③資料展現（data display） ④推論（inference） ⑤結論（conclusion）",
    "o": [
     "①②⑤",
     "③④⑤",

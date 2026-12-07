@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況的患者較適合接受上顎植體支持覆蓋式義齒（implant-supportedoverdenture）而非植體支持之固定義齒（implant-supported fixed prosthesis）治療？ ①上顎前牙區有大量垂直及水平骨吸收 ②患者口腔衛生的維持能力不良 ③植體的位置在直線上",
+   "q": "下列何種情況的患者較適合接受上顎植體支持覆蓋式義齒（implant-supported overdenture）而非植體支持之固定義齒（implant-supported fixed prosthesis）治療？ ①上顎前牙區有大量垂直及水平骨吸收 ②患者口腔衛生的維持能力不良 ③植體的位置在直線上",
    "o": [
     "僅①",
     "僅①②",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列選項附圖所示的缺牙狀況在缺牙區支柱牙前後各製作一個環周牙鉤（circumferentialclasp），假設製作牙鉤的所有條件都一樣時，那一個設計的固位力（retention force）最佳？",
+   "q": "下列選項附圖所示的缺牙狀況在缺牙區支柱牙前後各製作一個環周牙鉤（circumferential clasp），假設製作牙鉤的所有條件都一樣時，那一個設計的固位力（retention force）最佳？",
    "o": [
     "",
     "",
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下圖顯示在技工室製作金屬支架過程中，在支柱牙放置鑄造環周牙鉤（circumferentialclasp）之部位需作適當的堵凹（blockout）或緩壓（relief），此處之堵凹屬於下列那一類？",
+   "q": "下圖顯示在技工室製作金屬支架過程中，在支柱牙放置鑄造環周牙鉤（circumferential clasp）之部位需作適當的堵凹（blockout）或緩壓（relief），此處之堵凹屬於下列那一類？",
    "o": [
     "成型式堵凹（shaped blockout）",
     "平行式堵凹（parallel blockout）",
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何種咬合方式適合採用功能軌徑生成術（functionally generated path, FGP）來製作後牙區三單位牙橋？①相互保護性咬合（mutually protected articulation） ②單側平衡性咬合（unilaterally balanced articulation） ③雙側平衡性咬合（bilaterally balancedarticulation）",
+   "q": "下列何種咬合方式適合採用功能軌徑生成術（functionally generated path, FGP）來製作後牙區三單位牙橋？①相互保護性咬合（mutually protected articulation） ②單側平衡性咬合（unilaterally balanced articulation） ③雙側平衡性咬合（bilaterally balanced articulation）",
    "o": [
     "僅①②",
     "僅②③",
@@ -1003,7 +1003,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "當下顎向左側進行側突運動（laterotrusive movement）時，對於非工作側（non-workingside）可能的觸碰，下列何者正確？",
+   "q": "當下顎向左側進行側突運動（laterotrusive movement）時，對於非工作側（non-working side）可能的觸碰，下列何者正確？",
    "o": [
     "下顎頰側咬頭的舌側斜面（lingual incline of mandibular buccal cusps）碰觸上顎 側咬頭的 側斜面（palatal incline of maxillary palatal cusps）",
     "下顎頰側咬頭的舌側斜面（lingual incline of mandibular buccal cusps）碰觸上顎 側咬頭的頰側斜面（buccal incline of maxillary palatal cusps）",
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
    "q": "有關下顎側方運動的敘述，下列何者錯誤？",
    "o": [
     "平衡側髁頭會向前、向下及向內側滑動",
-    "平衡側髁頭路徑於水平面上之投影與矢狀面（sagittal plane）形成本奈氏角（Bennettangle）",
+    "平衡側髁頭路徑於水平面上之投影與矢狀面（sagittal plane）形成本奈氏角（Bennett angle）",
     "工作側髁頭可能包含向後或向前的側向移動",
     "泛得繪（pantograph）所得到的軌跡代表顎關節與肌肉造成的運動軌跡，還可以藉此觀察到功能性運動"
    ],
@@ -1060,7 +1060,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "咀嚼功能障礙之病因，可能是： ①肌源性（myogenic type） ②關節源性（arthrogenictype） ③神經性（neurogenic） ④精神性（psychogenic）",
+   "q": "咀嚼功能障礙之病因，可能是： ①肌源性（myogenic type） ②關節源性（arthrogenic type） ③神經性（neurogenic） ④精神性（psychogenic）",
    "o": [
     "僅①②",
     "僅③④",

@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "The CGA is considered a(n) _______ law enforcement agency. During emergencies, however, it may beincorporated as part of the Republic of China Armed Forces.",
+   "q": "The CGA is considered a(n) _______ law enforcement agency. During emergencies, however, it may be incorporated as part of the Republic of China Armed Forces.",
    "o": [
     "autonomous",
     "bureaucratic",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b018'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Two fishing vessels from mainland China were _______ and escorted into Magong Harbor for illegallyfishing in Penghu territory.",
+   "q": "Two fishing vessels from mainland China were _______ and escorted into Magong Harbor for illegally fishing in Penghu territory.",
    "o": [
     "attracted",
     "bewildered",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b018'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "In January 2000, the CGA replaced the ROC Marine Corps stationed in Taiping Island, marking animportant shift in administrative control from military to civilian personnel, which indicates anunderstanding on the part of Taiwanese leaders to _______ the South China Sea.",
+   "q": "In January 2000, the CGA replaced the ROC Marine Corps stationed in Taiping Island, marking an important shift in administrative control from military to civilian personnel, which indicates an understanding on the part of Taiwanese leaders to _______ the South China Sea.",
    "o": [
     "analyze",
     "demilitarize",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Shipboard emergency scenarios include leaking valves, seams, top and side _______, as well as cracks andholes in the walls and doors, which the trainees must successfully repair before the boat fills with water.",
+   "q": "Shipboard emergency scenarios include leaking valves, seams, top and side _______, as well as cracks and holes in the walls and doors, which the trainees must successfully repair before the boat fills with water.",
    "o": [
     "effect",
     "hatch",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b018'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "The possible cause of the “mad dog wave” is suggested to be related to the long wave induced by a pressuresystem. With its high propagating speed, the long wave amplitude is enlarged due to the shallow sea_______ when reaching the seashore.",
+   "q": "The possible cause of the “mad dog wave” is suggested to be related to the long wave induced by a pressure system. With its high propagating speed, the long wave amplitude is enlarged due to the shallow sea_______ when reaching the seashore.",
    "o": [
     "bottom",
     "foam",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b018'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The beginnings of meteorology can be ＿＿＿ back to ancient India, as the Upanishads contain seriousdiscussion about the processes of cloud formation and rain and the seasonal cycles caused by the movementof Earth around the sun.",
+   "q": "The beginnings of meteorology can be ＿＿＿ back to ancient India, as the Upanishads contain serious discussion about the processes of cloud formation and rain and the seasonal cycles caused by the movement of Earth around the sun.",
    "o": [
     "excluded",
     "prohibited",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b018'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "The dogs used for disaster search and rescue use their noses to find living ＿＿＿ who are trapped in thecrannies and voids created when a building collapses due to an earthquake, hurricane or explosion.",
+   "q": "The dogs used for disaster search and rescue use their noses to find living ＿＿＿ who are trapped in the crannies and voids created when a building collapses due to an earthquake, hurricane or explosion.",
    "o": [
     "vegetation",
     "tourists",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b018'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "The Nature of Taiwan Coast Guard Service is charged with maintaining law and order, protecting theresources of the ＿＿＿ waters of Taiwan.",
+   "q": "The Nature of Taiwan Coast Guard Service is charged with maintaining law and order, protecting the resources of the ＿＿＿ waters of Taiwan.",
    "o": [
     "domain",
     "field",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b018'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "The jurisdiction of the Coast Guard Administration (Taiwan) covers the waters ＿＿＿ Kinmen, Matzu,Penghu, and the main island of Taiwan.",
+   "q": "The jurisdiction of the Coast Guard Administration (Taiwan) covers the waters ＿＿＿ Kinmen, Matzu, Penghu, and the main island of Taiwan.",
    "o": [
     "surrounding",
     "neglecting",

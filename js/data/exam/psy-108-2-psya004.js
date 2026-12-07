@@ -492,7 +492,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya004'] = {
    "type": "single",
    "q": "張小姐在與男友分手之後即開始出現明顯憂鬱症狀，根據 DSM-5，若張小姐的症狀已符合鬱症（major depressive disorder）的診斷準則，此時在診斷上：",
    "o": [
-    "應先診斷為適應障礙（adjustment disorder），若症狀持續超過六個月以上，才考慮鬱症（majordepressive disorder）的診斷",
+    "應先診斷為適應障礙（adjustment disorder），若症狀持續超過六個月以上，才考慮鬱症（major depressive disorder）的診斷",
     "應診斷為鬱症（major depressive disorder）",
     "應診斷為適應障礙伴隨憂鬱情緒（adjustment disorder with depressed mood）",
     "應同時給予適應障礙（adjustment disorder）與鬱症（major depressive disorder）的診斷"
@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "根據 DSM-5 的向度取向（dimensional approach）模式，反社會型人格障礙症（antisocial personalitydisorders）具有下列那些不適應的人格特質？①negative affectivity ②antagonism ③detachment④disinhibition ⑤psychoticism",
+   "q": "根據 DSM-5 的向度取向（dimensional approach）模式，反社會型人格障礙症（antisocial personality disorders）具有下列那些不適應的人格特質？①negative affectivity ②antagonism ③detachment④disinhibition ⑤psychoticism",
    "o": [
     "僅①②③④",
     "僅②④",

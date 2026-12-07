@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "醫師為opioid-naïve病人開立自控式止痛（PCA）處方：fentanyl（5 mg in NS 100 mL）25 μgIV on demand; lockout interval 10 min。下列敘述何者正確？",
+   "q": "醫師為opioid-naïve病人開立自控式止痛（PCA）處方：fentanyl（5 mg in NS 100 mL）25 μg IV on demand; lockout interval 10 min。下列敘述何者正確？",
    "o": [
     "應加上basal rate以控制疼痛",
     "若發生breakthrough pain可使用fentanyl buccal patch",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "黃先生，63歲，使用androgen deprivation therapy治療攝護腺癌1年，回診時抱怨出現hotflashes，下列敘述何者錯誤？",
+   "q": "黃先生，63歲，使用androgen deprivation therapy治療攝護腺癌1年，回診時抱怨出現hot flashes，下列敘述何者錯誤？",
    "o": [
     "此現象與norepinephrine和serotonin失衡有關",
     "此現象在男性無法以estrogens治療",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "有關使用anatomic therapeutic chemical/defined daily dose（ATC/DDD）協助進行drugutilization evaluation，下列敘述何者錯誤？",
+   "q": "有關使用anatomic therapeutic chemical/defined daily dose（ATC/DDD）協助進行drug utilization evaluation，下列敘述何者錯誤？",
    "o": [
     "計算DDD比較不同族群藥品使用時，分母為藥品使用總量",
     "ATC/DDD是世界衛生組織所建議的方法",

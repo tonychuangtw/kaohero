@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['tcm-111-2-cmc3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "當被診斷為 S1 神經壓迫時，下列那些肌肉的肌力會受到影響？①腓骨長肌和短肌（peroneus longusand brevis muscles） ②脛骨前肌（tibialis anterior muscle） ③腓腸肌—比目魚肌（gastrocnemius-soleusmuscles） ④臀大肌（gluteus maximus muscle）",
+   "q": "當被診斷為 S1 神經壓迫時，下列那些肌肉的肌力會受到影響？①腓骨長肌和短肌（peroneus longus and brevis muscles） ②脛骨前肌（tibialis anterior muscle） ③腓腸肌—比目魚肌（gastrocnemius-soleus muscles） ④臀大肌（gluteus maximus muscle）",
    "o": [
     "①②③",
     "②③④",

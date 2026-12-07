@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "type": "single",
    "q": "¿Cómo funciona el billete de Inter Rail?",
    "o": [
-    "Durante el viaje, debe presentar el billete junto con un documento de identidad para que seconsidere válido el billete.",
+    "Durante el viaje, debe presentar el billete junto con un documento de identidad para que se considere válido el billete.",
     "El billete de Inter Rail es válido en el país de origen del viajero.",
     "No hay restricciones respecto al billete antes de la fecha caducada.",
     "Durante el viaje, solo debe presentar un billete válido."

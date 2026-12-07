@@ -675,7 +675,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與交感神經刺激所導致的心輸出量變化有關？①增加心肌收縮力 ②增加平均體循環填充壓（meansystemic filling pressure） ③增加靜脈回流的阻力 ④增加肺循環的阻力（pulmonary circulatoryresistance）",
+   "q": "下列何者與交感神經刺激所導致的心輸出量變化有關？①增加心肌收縮力 ②增加平均體循環填充壓（mean systemic filling pressure） ③增加靜脈回流的阻力 ④增加肺循環的阻力（pulmonary circulatory resistance）",
    "o": [
     "僅①②",
     "僅③④",

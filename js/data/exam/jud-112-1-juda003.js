@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda003'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "is a heavy steel device (of variable design) so shaped as to grip the sea bed to hold a vessel oroffshore installation in a desired position.",
+   "q": "is a heavy steel device (of variable design) so shaped as to grip the sea bed to hold a vessel or offshore installation in a desired position.",
    "o": [
     "Tanker",
     "Yatch",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda003'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Tim is known for his warm and friendly nature. Tim easily makes friends with anyone he meets. Hispersonality can be described as ＿＿＿ .",
+   "q": "Tim is known for his warm and friendly nature. Tim easily makes friends with anyone he meets. His personality can be described as ＿＿＿ .",
    "o": [
     "amiable",
     "wavering",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda003'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Emily always pays great attention to details and completes her work with utmost care. Her work ethicis characterized as ＿＿＿ .",
+   "q": "Emily always pays great attention to details and completes her work with utmost care. Her work ethic is characterized as ＿＿＿ .",
    "o": [
     "salient",
     "conscientious",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda003'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "If the company follows its usual ＿＿＿ , the company should announce the purchase numbers to thepublic.",
+   "q": "If the company follows its usual ＿＿＿ , the company should announce the purchase numbers to the public.",
    "o": [
     "backdrop",
     "trajectory",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda003'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Despite facing numerous challenges and setbacks, Sarah remained determined and persevered. Herresponse to adversity demonstrated ＿＿＿ .",
+   "q": "Despite facing numerous challenges and setbacks, Sarah remained determined and persevered. Her response to adversity demonstrated ＿＿＿ .",
    "o": [
     "compliance",
     "contentment",

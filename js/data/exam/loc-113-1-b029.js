@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b029'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "A restaurant ＿＿＿ typically includes the name and address of the restaurant, as well as a list of all theitems ordered, their prices and the total cost.",
+   "q": "A restaurant ＿＿＿ typically includes the name and address of the restaurant, as well as a list of all the items ordered, their prices and the total cost.",
    "o": [
     "receipt",
     "receiver",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b029'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "People who think critically can ＿＿＿ information and make good decisions, rather than blindlyaccepting what they are told.",
+   "q": "People who think critically can ＿＿＿ information and make good decisions, rather than blindly accepting what they are told.",
    "o": [
     "evaluate",
     "dismiss",

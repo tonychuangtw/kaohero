@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "The manager is very careful about quality control; he always says that the problems we ignore now will come backto ＿＿＿ us.",
+   "q": "The manager is very careful about quality control; he always says that the problems we ignore now will come back to ＿＿＿ us.",
    "o": [
     "fascinate",
     "highlight",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "There have been ＿＿＿ discussions with strong negative emotions for the new power plant: Some think it wouldbring jobs, while others say it would damage the natural environment.",
+   "q": "There have been ＿＿＿ discussions with strong negative emotions for the new power plant: Some think it would bring jobs, while others say it would damage the natural environment.",
    "o": [
     "warmly",
     "thermal",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The deadline for voter registration is this Friday; however, if you are ill or out of the country, you may have amonth’s ＿＿＿ .",
+   "q": "The deadline for voter registration is this Friday; however, if you are ill or out of the country, you may have a month’s ＿＿＿ .",
    "o": [
     "extension",
     "intention",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The teachers’ ＿＿＿ methods of students’ performances produce controversial results across the country basedon a core curriculum.",
+   "q": "The teachers’ ＿＿＿ methods of students’ performances produce controversial results across the country based on a core curriculum.",
    "o": [
     "parliament",
     "commandment",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Thanks to modern ＿＿＿ , crops now grow abundantly in areas where once nothing but cacti and sagebrushcould live.",
+   "q": "Thanks to modern ＿＿＿ , crops now grow abundantly in areas where once nothing but cacti and sagebrush could live.",
    "o": [
     "infection",
     "inflation",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Collective trauma finds outlet in public ＿＿＿ of a community or a nation, as it seems to remember or forget apainful period in its history.",
+   "q": "Collective trauma finds outlet in public ＿＿＿ of a community or a nation, as it seems to remember or forget a painful period in its history.",
    "o": [
     "articulation",
     "approbation",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "The committee required that all the sports players undergo a ＿＿＿ drug test before competing in thechampionship.",
+   "q": "The committee required that all the sports players undergo a ＿＿＿ drug test before competing in the championship.",
    "o": [
     "discretional",
     "frivolous",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda002'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Algonkian-speaking Native Americans greeted the Pilgrims who ＿＿＿ on the eastern shores of what is nowNew England.",
+   "q": "Algonkian-speaking Native Americans greeted the Pilgrims who ＿＿＿ on the eastern shores of what is now New England.",
    "o": [
     "steered",
     "stooped",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda002'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "More than 280 people have been ＿＿＿ from a ferry in northwestern Greece that caught fire overnight whileheading to southern Italy in February.",
+   "q": "More than 280 people have been ＿＿＿ from a ferry in northwestern Greece that caught fire overnight while heading to southern Italy in February.",
    "o": [
     "deserted",
     "implemented",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda002'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Instead of concentrating on incentivizing short-term transactive behaviors, today’s firms focus on building authenticand ＿＿＿ relationships with customers.",
+   "q": "Instead of concentrating on incentivizing short-term transactive behaviors, today’s firms focus on building authentic and ＿＿＿ relationships with customers.",
    "o": [
     "transitional",
     "topical",

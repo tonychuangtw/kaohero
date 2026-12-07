@@ -181,8 +181,8 @@ window.APP_EXAM_PAPERS['psy-103-2-psya005'] = {
    "o": [
     "外顯—內隱向度（overt-covert dimension） 和破壞—非破壞向度（destructive-nondestructive dimension）",
     "外顯—內隱向度（overt-covert dimension） 和過度反應—含蓄反應向度（overactive-underactive dimension）",
-    "衝動—非衝動向度（impulsive-non-impulsive dimension）和過度反應—含蓄反應向度（overactive-underactivedimension）",
-    "衝動—非衝動向度（impulsive-non-impulsive dimension）和破壞—非破壞向度（destructive-nondestructivedimension）"
+    "衝動—非衝動向度（impulsive-non-impulsive dimension）和過度反應—含蓄反應向度（overactive-underactive dimension）",
+    "衝動—非衝動向度（impulsive-non-impulsive dimension）和破壞—非破壞向度（destructive-nondestructive dimension）"
    ],
    "a": 0
   },
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['psy-103-2-psya005'] = {
    "q": "有關第二型雙極性疾患（Bipolar II Disorder）的臨床病程特徵之敘述，下列何者正確？",
    "o": [
     "病程中至少有一次輕躁狂發作（Hypomanic Episode），且有一次或多次混合發作（Mixed Episode）",
-    "病程中至少有一次輕躁狂發作（Hypomanic Episode），且有一次或多次重鬱發作（Major DepressiveEpisode）",
+    "病程中至少有一次輕躁狂發作（Hypomanic Episode），且有一次或多次重鬱發作（Major Depressive Episode）",
     "病程中至少有一次輕躁狂發作（Hypomanic Episode），並有多次時期出現憂鬱症狀，但不符合重鬱發作（Major Depressive Episode）準則",
     "有此診斷之患者，可以同時診斷為分裂情感性疾患（Schizoaffective Disorder）"
    ],

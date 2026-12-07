@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad1'] = {
    "type": "single",
    "q": "關於頸部的敘述，下列何者錯誤？",
    "o": [
-    "胸鎖乳突肌（sternocleidomastoid）將頸部分為前頸三角區（anterior triangle）和後頸三角區（posteriortriangle）",
+    "胸鎖乳突肌（sternocleidomastoid）將頸部分為前頸三角區（anterior triangle）和後頸三角區（posterior triangle）",
     "在後頸三角區（posterior triangle）中可以找到舌骨上肌（suprahyoid muscles）",
     "在胸鎖乳突肌（sternocleidomastoid）附近，可以摸到外頸動脈（external carotid artery）的脈搏",
     "胸鎖乳突肌（sternocleidomastoid）連接於胸骨及鎖骨"
@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad1'] = {
    "q": "關於甲狀腺（thyroid gland）的敘述，下列何者錯誤？",
    "o": [
     "甲狀腺濾泡細胞（thyroid follicular cell）負責甲狀腺素（thyroid hormone）的製造",
-    "甲狀腺素（thyroid hormone）的分泌，由腦下腺（pituitary gland）釋放的促甲狀腺素（thyroid-stimulatinghormone）控制",
+    "甲狀腺素（thyroid hormone）的分泌，由腦下腺（pituitary gland）釋放的促甲狀腺素（thyroid-stimulating hormone）控制",
     "降鈣素（calcitonin）由甲狀腺濾泡細胞（thyroid follicular cell）分泌",
     "降鈣素（calcitonin）降低蝕骨細胞（osteoclast）分解骨頭的活性與腎臟對鈣質的吸收，以減低血液中的鈣含量"
    ],
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "病理醫師為一名老年男性進行病理解剖，發現他的心臟較正常小，且呈現黃棕色，此心肌細胞（cardiacmyocytes）的細胞質內最可能有那種色素堆積？",
+   "q": "病理醫師為一名老年男性進行病理解剖，發現他的心臟較正常小，且呈現黃棕色，此心肌細胞（cardiac myocytes）的細胞質內最可能有那種色素堆積？",
    "o": [
     "碳粒（carbon）",
     "黑色素（melanin）",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個B型肝炎病毒蛋白，最有可能充當病毒基因和宿主基因的轉錄激活因子（transcriptionaltransactivator）？",
+   "q": "下列那一個B型肝炎病毒蛋白，最有可能充當病毒基因和宿主基因的轉錄激活因子（transcriptional transactivator）？",
    "o": [
     "HBx",
     "HBs",

@@ -38,7 +38,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt3'] = {
     "LogMAR 視力值與史奈倫視力值（Snellen acuity）並不相同，所以比較不同類型視力表時要小心",
     "LogMAR 視力表視標大小的遞增，是基於字母的關鍵視角取以 10 為底的對數之後的數值",
     "LogMAR 視力表視標的關鍵視角是以角分（minutes of arc）為單位",
-    "病人能看到的 LogMAR 視力表的最小字母，我們可以視為其最大解析角（maximum angle of resolution,MAR）"
+    "病人能看到的 LogMAR 視力表的最小字母，我們可以視為其最大解析角（maximum angle of resolution, MAR）"
    ],
    "a": 3,
    "exp": "✅ (D) MAR 是「最小解析角」。它指剛能辨認視標時，其關鍵細節所張的角度，例如字母的一筆，而非整個字母的視角。\n❌ (A) Snellen 以分數表示視力，logMAR 取解析角的對數，兩者須換算才能比較。\n❌ (B) 標準 logMAR 表相鄰兩行的 logMAR 差固定，字母尺寸因此按固定倍率改變。\n❌ (C) 計算 logMAR 時，使用以角分表示的 MAR 數值。\n📚 出處：最小解析角與 logMAR 視力表設計"
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "對左眼進行四個稜鏡度基底朝外檢測（4 prism diopter base out test）時，發現有同向性轉向運動（versionalmovement） ，但卻沒有看到融像性聚散運動（fusional vergence movement） 。有關上述情形，下列何者正確？",
+   "q": "對左眼進行四個稜鏡度基底朝外檢測（4 prism diopter base out test）時，發現有同向性轉向運動（versional movement） ，但卻沒有看到融像性聚散運動（fusional vergence movement） 。有關上述情形，下列何者正確？",
    "o": [
     "右眼是有問題的眼睛",
     "左眼是有問題的眼睛",

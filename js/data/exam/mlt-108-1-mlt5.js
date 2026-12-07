@@ -846,7 +846,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "已知某癌症病患腫瘤組織座落在第17對染色體的TP53基因有大片段的缺失（deletion）；利用arraycomparative genomic hybridization分析第17對染色體的結果如圖示（正常組織DNA以綠色螢光標定，腫瘤組織DNA以紅色螢光標定）。圖中的區段何者最有可能是TP53基因的位置？",
+   "q": "已知某癌症病患腫瘤組織座落在第17對染色體的TP53基因有大片段的缺失（deletion）；利用array comparative genomic hybridization分析第17對染色體的結果如圖示（正常組織DNA以綠色螢光標定，腫瘤組織DNA以紅色螢光標定）。圖中的區段何者最有可能是TP53基因的位置？",
    "o": [
     "a",
     "b",
@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列那些人類基因體變異是屬於大格局（Large-scale）變異？ ①Short tandem repeats（STR） ②Longterminal repeats（LTR） ③Short interspersed nuclear elements（SINE）",
+   "q": "下列那些人類基因體變異是屬於大格局（Large-scale）變異？ ①Short tandem repeats（STR） ②Long terminal repeats（LTR） ③Short interspersed nuclear elements（SINE）",
    "o": [
     "僅①②",
     "僅②③",
@@ -917,7 +917,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "分子檢驗作為臨床診斷之精確度（Accuracy）的計算為：（TP: true positive, TN: true negative, FP: falsepositive, FN: false negative）",
+   "q": "分子檢驗作為臨床診斷之精確度（Accuracy）的計算為：（TP: true positive, TN: true negative, FP: false positive, FN: false negative）",
    "o": [
     "［（TN＋TP）/（TN＋TP＋FN＋FP）］×100",
     "［（TN＋FN）/（TN＋TP＋FN＋FP）］×100",
@@ -1060,7 +1060,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "乳癌患者可以接受賀爾蒙療法或單株抗體標靶療法，但三陰性的乳癌病患（triple negative breast cancer,TNBC）無法接受這些治療且預後較差。所謂「三陰性」的標記不包含下列何者？",
+   "q": "乳癌患者可以接受賀爾蒙療法或單株抗體標靶療法，但三陰性的乳癌病患（triple negative breast cancer, TNBC）無法接受這些治療且預後較差。所謂「三陰性」的標記不包含下列何者？",
    "o": [
     "Estrogen receptor（ER）",
     "HER2",

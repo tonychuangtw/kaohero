@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一心電圖QRS波記錄顯示導程I的波幅為-5 mm，導程II的波幅為+10 mm。此心電圖QRS波的額平面（frontalplane）向量軸位為：",
+   "q": "一心電圖QRS波記錄顯示導程I的波幅為-5 mm，導程II的波幅為+10 mm。此心電圖QRS波的額平面（frontal plane）向量軸位為：",
    "o": [
     "偏右",
     "偏左",
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "在以流量計測量肺功能時，尖峰呼氣流速（peaked expiratory flow rate, PEFR）與用力肺活量（forced vitalcapacity, FVC）皆低於預測值的80%，則患者最可能是下列何種狀況？",
+   "q": "在以流量計測量肺功能時，尖峰呼氣流速（peaked expiratory flow rate, PEFR）與用力肺活量（forced vital capacity, FVC）皆低於預測值的80%，則患者最可能是下列何種狀況？",
    "o": [
     "阻塞型肺部疾病（obstructive pulmonary disease）",
     "侷限型肺部疾病（restrictive pulmonary disease）",

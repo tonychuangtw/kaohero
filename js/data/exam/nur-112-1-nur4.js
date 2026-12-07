@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['nur-112-1-nur4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "小華，3 歲，在一週前發燒後身上突然出現多處紫斑，經醫師診斷為特發性血小板（IdiopathicThrombocytopenic Purpura, ITP），下列敘述何者錯誤？",
+   "q": "小華，3 歲，在一週前發燒後身上突然出現多處紫斑，經醫師診斷為特發性血小板（Idiopathic Thrombocytopenic Purpura, ITP），下列敘述何者錯誤？",
    "o": [
     "這是一種自體免疫的障礙",
     "使用類固醇治療",

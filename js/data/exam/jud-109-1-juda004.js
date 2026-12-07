@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "The government is considering the creation of a dedicated immigration law to ＿＿＿ manpower shortage inthe country.",
+   "q": "The government is considering the creation of a dedicated immigration law to ＿＿＿ manpower shortage in the country.",
    "o": [
     "tickle",
     "tackle",
@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Until they obtain citizenship through ＿＿＿ , immigrants may be denied full rights of citizenship preciselybecause they are not citizens.",
+   "q": "Until they obtain citizenship through ＿＿＿ , immigrants may be denied full rights of citizenship precisely because they are not citizens.",
    "o": [
     "alienation",
     "internalization",
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "New immigrants not only need to adjust to a new culture, they also, often, must ＿＿＿ with traumaticexperiences from their past.",
+   "q": "New immigrants not only need to adjust to a new culture, they also, often, must ＿＿＿ with traumatic experiences from their past.",
    "o": [
     "come to terms",
     "come in handy",
@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The fact that Taiwan has a lower ＿＿＿ of investment for immigration, compared to other developedcountries, makes the island country more appealing.",
+   "q": "The fact that Taiwan has a lower ＿＿＿ of investment for immigration, compared to other developed countries, makes the island country more appealing.",
    "o": [
     "reputation",
     "threshold",
@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "An immigration officer needs advanced knowledge of the immigration laws and procedures to uncoverpotential complex fraud schemes that ＿＿＿ the integrity of the legal immigration system.",
+   "q": "An immigration officer needs advanced knowledge of the immigration laws and procedures to uncover potential complex fraud schemes that ＿＿＿ the integrity of the legal immigration system.",
    "o": [
     "expose",
     "reinforce",
@@ -508,7 +508,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The Kenyan government spends about US$5 million in 2018 to ＿＿＿ foreigners working in the countryillegally, a significant increase compared to the US$3.6 million spent in the previous year.",
+   "q": "The Kenyan government spends about US$5 million in 2018 to ＿＿＿ foreigners working in the country illegally, a significant increase compared to the US$3.6 million spent in the previous year.",
    "o": [
     "deport",
     "consent",
@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "New luggage ＿＿＿ methods can identify liquid explosives and help track down the dangerous substances inthe airport.",
+   "q": "New luggage ＿＿＿ methods can identify liquid explosives and help track down the dangerous substances in the airport.",
    "o": [
     "acquisition",
     "calculation",
@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "With the recent increase in number of lone wolf terrorist attacks, governments around the world have been onhigh alert for social media outlets that may potentially radicalize ＿＿＿ .",
+   "q": "With the recent increase in number of lone wolf terrorist attacks, governments around the world have been on high alert for social media outlets that may potentially radicalize ＿＿＿ .",
    "o": [
     "individuals",
     "animals",
@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "The task is ＿＿＿ , but he has risen to the challenge with intelligence, creativity, flexibility and commitmentsto excellence.",
+   "q": "The task is ＿＿＿ , but he has risen to the challenge with intelligence, creativity, flexibility and commitments to excellence.",
    "o": [
     "daunting",
     "amusing",

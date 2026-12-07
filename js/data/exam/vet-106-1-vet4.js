@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['vet-106-1-vet4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "一隻罹患肥大性心肌病（HCM）的貓以心電圖檢查，其中第二導程（lead II）的結果如下，以下何者為正確？（from smallanimal internal medicine，lead II，25 mm/sec，1 cm/1 mV）",
+   "q": "一隻罹患肥大性心肌病（HCM）的貓以心電圖檢查，其中第二導程（lead II）的結果如下，以下何者為正確？（from small animal internal medicine，lead II，25 mm/sec，1 cm/1 mV）",
    "o": [
     "心室期外收縮（ventricular premature complex，VPC）",
     "心房提早收縮（atrial premature complex，APC）",

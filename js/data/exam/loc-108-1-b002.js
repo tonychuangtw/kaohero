@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "In the US, it is considered rude to stare; ＿＿＿ , the polite Englishman is taught to pay strict attention to aspeaker.",
+   "q": "In the US, it is considered rude to stare; ＿＿＿ , the polite Englishman is taught to pay strict attention to a speaker.",
    "o": [
     "in consequence",
     "in hindsight",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "John got rid of some old furniture so as to ＿＿＿ the space of his small apartment for accommodating hisfamily of five.",
+   "q": "John got rid of some old furniture so as to ＿＿＿ the space of his small apartment for accommodating his family of five.",
    "o": [
     "capitalize",
     "maximize",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "To develop various skills and a sense of responsibility, college students are encouraged to ＿＿＿ club activitiesoutside of regular school hours.",
+   "q": "To develop various skills and a sense of responsibility, college students are encouraged to ＿＿＿ club activities outside of regular school hours.",
    "o": [
     "abstain from",
     "intercede with",
@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b002'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following statements explains why the author’s wife failed to get a loanfrom the university?",
+   "q": "According to the passage, which of the following statements explains why the author’s wife failed to get a loan from the university?",
    "o": [
     "Her academic performance was poor.",
     "She was married and her husband could support her.",
@@ -684,7 +684,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b002'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following statements best describes the distributing policy of universitystudent loans in the 1960s?",
+   "q": "According to the passage, which of the following statements best describes the distributing policy of university student loans in the 1960s?",
    "o": [
     "Male students and female students had equal chances.",
     "Almost all university student loans were granted to male students.",

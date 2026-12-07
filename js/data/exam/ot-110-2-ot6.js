@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "根據職能治療實務架構（Occupational Therapy Practice Framework, OTPF, 2014），有關表現技巧（performanceskills）的描述，下列何者錯誤？",
+   "q": "根據職能治療實務架構（Occupational Therapy Practice Framework, OTPF, 2014），有關表現技巧（performance skills）的描述，下列何者錯誤？",
    "o": [
     "身體功能與表現技巧息息相關",
     "運用技巧（praxis skills）與知覺技巧（perceptual skills）皆屬於表現技巧",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是國際功能、失能及健康分類系統（International Classification of Functioning, Disability and Health,ICF）身體結構和功能（body structures and functions）範疇所定義的神經肌肉和運動功能（neuromuscular andmovement）？",
+   "q": "下列何者不是國際功能、失能及健康分類系統（International Classification of Functioning, Disability and Health, ICF）身體結構和功能（body structures and functions）範疇所定義的神經肌肉和運動功能（neuromuscular and movement）？",
    "o": [
     "肌力（muscle strength）",
     "肌張力（muscle tone）",
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot6'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌肉和顳顎關節（temporomandibular joint） 的活動有最密切相關？①顴大肌（zygomaticus majormuscle） ②內翼肌（medial pterygoid muscle） ③外翼肌（lateral pterygoid muscles） ④顳肌（temporalismuscle） ⑤咬肌（masseter muscle）",
+   "q": "下列那些肌肉和顳顎關節（temporomandibular joint） 的活動有最密切相關？①顴大肌（zygomaticus major muscle） ②內翼肌（medial pterygoid muscle） ③外翼肌（lateral pterygoid muscles） ④顳肌（temporalis muscle） ⑤咬肌（masseter muscle）",
    "o": [
     "①②③④",
     "①②③⑤",
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot6'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "近年來皮亞傑的認知發展理論受到擴展，關於Commons和Richards（1999）所提的形式後期理論（postformalstages），下列四個次序的敘述何者正確？",
+   "q": "近年來皮亞傑的認知發展理論受到擴展，關於Commons和Richards（1999）所提的形式後期理論（postformal stages），下列四個次序的敘述何者正確？",
    "o": [
     "系統性次序（systematic order）指可以定義系統中的各部分及描述彼此間的關係的能力",
     "典範式的次序（paradigmatic order）指可以比較、對照、整合系統的能力",
@@ -1004,7 +1004,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "在駕駛與社區行動介入中，職能治療師藉由教育創新（educational initiatives）和政策發展與精化（policydevelopment and refinement）以達到損害預防（injury prevention），是針對何種對象之介入？",
+   "q": "在駕駛與社區行動介入中，職能治療師藉由教育創新（educational initiatives）和政策發展與精化（policy development and refinement）以達到損害預防（injury prevention），是針對何種對象之介入？",
    "o": [
     "機構（organization）",
     "個人（person）",
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot6'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "透過教育機構提供個別化的一對一課後輔導，來協助精神障礙問題的學生回歸高等教育體制（postsecondaryeducation），這型態的教育協助方案稱之為：",
+   "q": "透過教育機構提供個別化的一對一課後輔導，來協助精神障礙問題的學生回歸高等教育體制（postsecondary education），這型態的教育協助方案稱之為：",
    "o": [
     "課堂模式（classroom model）",
     "現場模式（onsite model）",
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot6'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "以社區為基礎之介入方案（community-based programming）中，職能為基礎的團體（occupation-based group）可經由下列何項經驗協助兒童與青少年建構自我效能（self-efficacy）的發展？①試誤經驗（erroneousexperiences） ②替代經驗（vicarious experiences） ③直接經驗（direct experiences） ④精熟經驗（mastery experiences）",
+   "q": "以社區為基礎之介入方案（community-based programming）中，職能為基礎的團體（occupation-based group）可經由下列何項經驗協助兒童與青少年建構自我效能（self-efficacy）的發展？①試誤經驗（erroneous experiences） ②替代經驗（vicarious experiences） ③直接經驗（direct experiences） ④精熟經驗（mastery experiences）",
    "o": [
     "①②③④",
     "僅②③④",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "運用PRECEDE-PROCEED 衛生教育及行政診斷模式的教育與生態分析時，下列何者是增強因素（reinforcingfactors）的運用？",
+   "q": "運用PRECEDE-PROCEED 衛生教育及行政診斷模式的教育與生態分析時，下列何者是增強因素（reinforcing factors）的運用？",
    "o": [
     "知識水準高的男性喜歡來參加運動",
     "孩子增加蔬果攝取量，就可以換取零用錢獎勵",

@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "By _____ the translate button, iTranslate APP allows people who speak different languages to communicate witheach other.",
+   "q": "By _____ the translate button, iTranslate APP allows people who speak different languages to communicate with each other.",
    "o": [
     "sewing",
     "poking",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Understanding the _____ —who they are, where they are from, why they are there—helps you deliver a goodspeech in public.",
+   "q": "Understanding the _____ —who they are, where they are from, why they are there—helps you deliver a good speech in public.",
    "o": [
     "technique",
     "artefact",

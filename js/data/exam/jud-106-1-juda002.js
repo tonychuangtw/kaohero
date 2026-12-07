@@ -437,7 +437,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Little Johnny had to redo his homework because his handwriting was so ＿＿＿ that his teacher could hardly tellwhat he wrote on the homework he turned in yesterday.",
+   "q": "Little Johnny had to redo his homework because his handwriting was so ＿＿＿ that his teacher could hardly tell what he wrote on the homework he turned in yesterday.",
    "o": [
     "alternative",
     "fraudulent",
@@ -451,7 +451,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Helen’s students didn’t understand the message she was trying to ＿＿＿ when she wrote down a big questionmark on the white board.",
+   "q": "Helen’s students didn’t understand the message she was trying to ＿＿＿ when she wrote down a big question mark on the white board.",
    "o": [
     "convey",
     "distribute",
@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Students who rent an off-campus apartment in Taiwan often have to pay their ＿＿＿ bill to the landlord alongwith their monthly rent.",
+   "q": "Students who rent an off-campus apartment in Taiwan often have to pay their ＿＿＿ bill to the landlord along with their monthly rent.",
    "o": [
     "utility",
     "tuition",
@@ -507,7 +507,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The social media website Twitter has announced major ＿＿＿ to its service. It no longer counts websiteaddresses as characters in tweets, so users have more space to share their thoughts.",
+   "q": "The social media website Twitter has announced major ＿＿＿ to its service. It no longer counts website addresses as characters in tweets, so users have more space to share their thoughts.",
    "o": [
     "counterparts",
     "disturbances",
@@ -521,7 +521,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Many buildings constructed in the last few years have incorporated energy conservation ＿＿＿ to reduce energyconsumption.",
+   "q": "Many buildings constructed in the last few years have incorporated energy conservation ＿＿＿ to reduce energy consumption.",
    "o": [
     "manuals",
     "measures",
@@ -549,7 +549,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Christine has been ＿＿＿ unreasonable giving everyone in the family a hard time ever since she was fired byher boss last week.",
+   "q": "Christine has been ＿＿＿ unreasonable giving everyone in the family a hard time ever since she was fired by her boss last week.",
    "o": [
     "considerately",
     "horizontally",
@@ -563,7 +563,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "In the past, people owned fewer things, used things longer, and much of their waste decomposed. But today,trash is made from materials that will still be ＿＿＿ when we no longer are.",
+   "q": "In the past, people owned fewer things, used things longer, and much of their waste decomposed. But today, trash is made from materials that will still be ＿＿＿ when we no longer are.",
    "o": [
     "diverse",
     "fragile",

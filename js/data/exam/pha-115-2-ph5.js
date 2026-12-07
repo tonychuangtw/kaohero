@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "76 歲女性，罹患第三期乳癌，已經 neoadjuvant chemotherapy 與手術切除乳房；7 天前開始化學治療：docetaxel 100 mg/m²（doxorubicin and cyclophosphamide followed by docetaxel）。因 febrileneutropenia 入院，經驗性給與 ceftazidime＋gentamicin，同時給與 lenograstim 100 μg SC QD。依序回答下列三題。此時的 lenograstim 目的為何？",
+   "q": "76 歲女性，罹患第三期乳癌，已經 neoadjuvant chemotherapy 與手術切除乳房；7 天前開始化學治療：docetaxel 100 mg/m²（doxorubicin and cyclophosphamide followed by docetaxel）。因 febrile neutropenia 入院，經驗性給與 ceftazidime＋gentamicin，同時給與 lenograstim 100 μg SC QD。依序回答下列三題。此時的 lenograstim 目的為何？",
    "o": [
     "primary prophylaxis",
     "secondary prophylaxis",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "李女士為腎臟透析病人，因肺炎合併呼吸衰竭，住加護病房使用呼吸器已 5 天。因 acute respiratorydistress syndrome（ARDS）欲開始使用 dexamethasone 20 mg QD 治療，有關 stress-related mucosalbleeding 預防用藥建議，下列何者最適當？",
+   "q": "李女士為腎臟透析病人，因肺炎合併呼吸衰竭，住加護病房使用呼吸器已 5 天。因 acute respiratory distress syndrome（ARDS）欲開始使用 dexamethasone 20 mg QD 治療，有關 stress-related mucosal bleeding 預防用藥建議，下列何者最適當？",
    "o": [
     "病人無 stress-related mucosal bleeding 風險因子，不需用藥",
     "sucralfate 1 g QID",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，除非病人對藥品耐受性不佳或有 triglyceride＞500 mg/dL 的問題，則第一線的 lipid loweringtherapy 選擇是那一類藥品？",
+   "q": "一般而言，除非病人對藥品耐受性不佳或有 triglyceride＞500 mg/dL 的問題，則第一線的 lipid lowering therapy 選擇是那一類藥品？",
    "o": [
     "statins",
     "fibrates",
@@ -1057,7 +1057,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph5'] = {
    "type": "single",
    "q": "有關 megaloblastic anemia 之敘述，下列何者正確？",
    "o": [
-    "在 pernicious anemia，由於缺乏 intrinsic factor，Vit. B12 無法經由腸胃道吸收，因此口服補充 Vit.B12 完全沒有助益",
+    "在 pernicious anemia，由於缺乏 intrinsic factor，Vit. B12 無法經由腸胃道吸收，因此口服補充 Vit. B12 完全沒有助益",
     "folic acid 可能增加 phenytoin 血中濃度與毒性；服用 phenytoin 病人補充 folic acid 應加強監測毒性",
     "folic acid 仰賴 Vit. B12 吸收，因此應先補足 Vit. B12",
     "胃切除過的病人發生 Vit. B12 缺乏的風險較高"

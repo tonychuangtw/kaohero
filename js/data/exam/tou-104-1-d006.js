@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Le directeur envisage ＿＿＿ des candidats possédant une expérience professionnelle de trois ans auminimum.",
+   "q": "Le directeur envisage ＿＿＿ des candidats possédant une expérience professionnelle de trois ans au minimum.",
    "o": [
     "de recruter",
     "de licencier",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "-Tu penses qu’ils viendront ?-Ils ne m’ont pas encore donné de réponse. Mais je ＿＿＿ vraiment sur eux. S’ils ne viennent pas, ça nesera pas une vraie fête.",
+   "q": "-Tu penses qu’ils viendront ?-Ils ne m’ont pas encore donné de réponse. Mais je ＿＿＿ vraiment sur eux. S’ils ne viennent pas, ça ne sera pas une vraie fête.",
    "o": [
     "regrette",
     "déteste",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Mettez une préposition convenable : Nous avons loué un gite rural ＿＿＿ massif des Vosges pour unesemaine.",
+   "q": "Mettez une préposition convenable : Nous avons loué un gite rural ＿＿＿ massif des Vosges pour une semaine.",
    "o": [
     "dans le",
     "entre le",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Dans « Le Petit Prince » d'Antoine de Saint-Exupéry, qui dit : « On ne voit bien qu'avec le cœur. L'essentielest invisible pour les yeux. » ?",
+   "q": "Dans « Le Petit Prince » d'Antoine de Saint-Exupéry, qui dit : « On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux. » ?",
    "o": [
     "Le renard",
     "La rose",

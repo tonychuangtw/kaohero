@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "一位82歲女性，慢性阻塞性肺病（COPD）病人，一年間有1次急性惡化需住院治療，就診評估CAT（COPDassessment test）為16分，下列何者為指引建議的藥物治療？",
+   "q": "一位82歲女性，慢性阻塞性肺病（COPD）病人，一年間有1次急性惡化需住院治療，就診評估CAT（COPD assessment test）為16分，下列何者為指引建議的藥物治療？",
    "o": [
     "病人為Group B，使用長效抗膽鹼藥物（LAMA）",
     "病人為Group C，使用吸入型類固醇（ICS）合併長效乙二型交感神經刺激劑（LABA）",
@@ -1085,7 +1085,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "病人接受誘發性肺量計法（incentive spirometry）治療時，每小時的持續性最大吸氣（sustained maximalinspiration，SMI）建議最少要：",
+   "q": "病人接受誘發性肺量計法（incentive spirometry）治療時，每小時的持續性最大吸氣（sustained maximal inspiration，SMI）建議最少要：",
    "o": [
     "30～40次",
     "15～30次",

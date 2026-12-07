@@ -477,7 +477,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
     "美國標準安全系統（American Standard Safety System）提供大鋼瓶與其附件的高壓螺紋接頭的標準",
     "氣閥針指引安全系統（pin-index safety system）提供適用於A至E型小型鋼瓶與其設備的低壓接頭的標準",
     "直徑指引安全系統（diameter-index safety system）適用於低壓200 psi以下",
-    "直徑指引安全系統（diameter-index safety system）接頭常用在中央管道系統出口（outlet of central pipingsystem）"
+    "直徑指引安全系統（diameter-index safety system）接頭常用在中央管道系統出口（outlet of central piping system）"
    ],
    "a": 1,
    "exp": "✅ (B) 小鋼瓶的針位索引接頭位在瓶閥與調壓器之間，此時氣體尚未減壓，故「低壓接頭」錯誤。\n❌ (A) 大型鋼瓶的高壓接頭以不同螺紋規格防止氣體接錯。\n❌ (C) 直徑索引安全系統用於約200 psi以下的低壓端。\n❌ (D) 中央供氣出口可使用氣體專用的直徑索引接頭連接設備。\n📚 出處：醫用氣體供應的高壓鋼瓶接頭與低壓直徑索引系統"
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "一位34歲壯年男性，因慢性腎衰竭未規律洗腎導致代謝性酸中毒，於加護病房使用大容量霧化器（largevolume nebulizer，LVN）FiO₂ 100%，氧氣流速12 L/min，目前洗腎中且無使用呼吸輔助肌，觀察蛇行管有煙霧排出但吸氣末面罩孔無煙霧飄出，假設已知病患所需之流量為36 L，而病患之血液氣體分析pH 7.25，PaCO₂ 26 mm Hg，PaO₂ 120 mm Hg，HCO₃⁻ 12 mEq/L，BE -8 mEq/L，若想提供病患足夠流量，以一位呼吸治療師的角色，何種處理較為適當？",
+   "q": "一位34歲壯年男性，因慢性腎衰竭未規律洗腎導致代謝性酸中毒，於加護病房使用大容量霧化器（large volume nebulizer，LVN）FiO₂ 100%，氧氣流速12 L/min，目前洗腎中且無使用呼吸輔助肌，觀察蛇行管有煙霧排出但吸氣末面罩孔無煙霧飄出，假設已知病患所需之流量為36 L，而病患之血液氣體分析pH 7.25，PaCO₂ 26 mm Hg，PaO₂ 120 mm Hg，HCO₃⁻ 12 mEq/L，BE -8 mEq/L，若想提供病患足夠流量，以一位呼吸治療師的角色，何種處理較為適當？",
    "o": [
     "建議醫師儘速插管",
     "將流量調整至15 L",
@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "有一肺炎病患使用air-entrainment mask，設定為FiO₂ = 40％，氧氣流速10 L/min，總輸出流速（total outputflow rate）為多少L/min？",
+   "q": "有一肺炎病患使用air-entrainment mask，設定為FiO₂ = 40％，氧氣流速10 L/min，總輸出流速（total output flow rate）為多少L/min？",
    "o": [
     "80",
     "60",
@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "當病人使用熱濕交換器（HME）時，若每天更換次數超過幾次以上，應考慮使用主動潮濕裝置（activehumidification）？",
+   "q": "當病人使用熱濕交換器（HME）時，若每天更換次數超過幾次以上，應考慮使用主動潮濕裝置（active humidification）？",
    "o": [
     "2",
     "3",
@@ -842,7 +842,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "美國材料試驗和國際標準組織協會（The American Society for Testing and Materials and theInternational Organization for Standardization），建議一個手動甦醒器須能夠提供至少多少氧氣流速（L/min）及氧氣濃度（％）？",
+   "q": "美國材料試驗和國際標準組織協會（The American Society for Testing and Materials and the International Organization for Standardization），建議一個手動甦醒器須能夠提供至少多少氧氣流速（L/min）及氧氣濃度（％）？",
    "o": [
     "12，100",
     "20，95",
@@ -942,7 +942,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "type": "single",
    "q": "根據美國呼吸照護學會（AARC）臨床指引對間歇正壓呼吸（intermittent positive pressure breathing，IPPB）的敘述，下列敘述何者錯誤？",
    "o": [
-    "當臨床出現顯著肺擴張不全（atelectasis）且其他肺部擴張治療方式如誘發性肺量計（incentivespirometry）、胸部物理治療（chest physiotherapy）、深呼吸運動（deep breathing exercise）等方式無法有效解決問題時，可考慮使用間歇正壓呼吸",
+    "當臨床出現顯著肺擴張不全（atelectasis）且其他肺部擴張治療方式如誘發性肺量計（incentive spirometry）、胸部物理治療（chest physiotherapy）、深呼吸運動（deep breathing exercise）等方式無法有效解決問題時，可考慮使用間歇正壓呼吸",
     "當病人狀況因無法有效通氣（ventilate），致無法有效咳嗽適當清除痰液時，可考慮使用間歇正壓呼吸",
     "未治療的張力性氣胸（tension pneumothorax）為間歇正壓呼吸的絕對禁忌症",
     "一次間歇正壓呼吸所造成肺部擴張的效果約可維持一天"
@@ -1051,7 +1051,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "使用非侵襲性正壓通氣（noninvasive positive pressure ventilation，NPPV）於限制性肺病（restrictive thoracicdisease）的應用之敘述，下列何者錯誤？",
+   "q": "使用非侵襲性正壓通氣（noninvasive positive pressure ventilation，NPPV）於限制性肺病（restrictive thoracic disease）的應用之敘述，下列何者錯誤？",
    "o": [
     "可讓這些病人的呼吸肌肉得以休息",
     "可預防這些病人如Duchenne muscular dystrophy的肌肉萎縮",

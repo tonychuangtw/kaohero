@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e017'] = {
     "枝葉圖（stem and leaf plot）僅適用數值在百位之內的資料",
     "對質的資料（qualitative data）亦可用直方圖（histogram）來呈現",
     "長條圖（bar chart）中長條的高度僅能代表次數（frequency）不能代表相對次數（relative frequency）",
-    "對於數量的資料（quantitative data）所摘要的累積次數（cumulative frequency）可用次數曲線圖（ogiveplot）呈現∑ ∑n nXi =1 i i =1( X i − X )2"
+    "對於數量的資料（quantitative data）所摘要的累積次數（cumulative frequency）可用次數曲線圖（ogive plot）呈現∑ ∑n nXi =1 i i =1( X i − X )2"
    ],
    "a": 3,
    "exp": "✅ (D) 肩形圖（ogive）即以累積次數或累積相對次數對組上界作圖，適用於數量資料。\n❌ (A) 枝葉圖可將高位數作為枝，不限於百位以內。\n❌ (B) 直方圖用於數量資料；質的資料應用長條圖或圓餅圖。\n❌ (C) 長條圖的高度可表示次數，也可表示相對次數或百分比。\n📚 出處：統計學（統計圖表的適用時機）",

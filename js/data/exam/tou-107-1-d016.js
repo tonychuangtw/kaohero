@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Taipei ＿＿＿ menjadi pusat pentadbiran ＿＿＿ menjadi tempat perkembangan politik, ekonomidan kebudayaan.",
+   "q": "Taipei ＿＿＿ menjadi pusat pentadbiran ＿＿＿ menjadi tempat perkembangan politik, ekonomi dan kebudayaan.",
    "o": [
     "selain…sambil",
     "setelah…dan",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Hujan yang turun mencurah-curah ＿＿＿ hampir setengah jam lalu langsung tidak menunjukkantanda-tanda akan reda.",
+   "q": "Hujan yang turun mencurah-curah ＿＿＿ hampir setengah jam lalu langsung tidak menunjukkan tanda-tanda akan reda.",
    "o": [
     "sebelum",
     "selepas",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Taipei seperti ＿＿＿ lembangan yang dikelilingi pegunungan, beriklim tropika, dengan tahapkelembapan yang tinggi.",
+   "q": "Taipei seperti ＿＿＿ lembangan yang dikelilingi pegunungan, beriklim tropika, dengan tahap kelembapan yang tinggi.",
    "o": [
     "sebuah",
     "seketul",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Biskut sejenis ini adalah satu ratus NTD sebungkus, ＿＿＿ yang jenis ini seratus dua puluh NTDsebungkus.",
+   "q": "Biskut sejenis ini adalah satu ratus NTD sebungkus, ＿＿＿ yang jenis ini seratus dua puluh NTD sebungkus.",
    "o": [
     "walaupun",
     "sedangkan",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Kuih Bulan diperbuat ＿＿＿ adunan manis yang berinti kacang merah, atau adunan biji teratai,atau kuning telur masin.",
+   "q": "Kuih Bulan diperbuat ＿＿＿ adunan manis yang berinti kacang merah, atau adunan biji teratai, atau kuning telur masin.",
    "o": [
     "kepada",
     "pada",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "\"Apakah perbezaan ＿＿＿ bandar Taichung dengan bandar Kaoshiung?\" tanya Xiao Xin kepadaDa Hao.",
+   "q": "\"Apakah perbezaan ＿＿＿ bandar Taichung dengan bandar Kaoshiung?\" tanya Xiao Xin kepada Da Hao.",
    "o": [
     "tentang",
     "antara",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Di sana kalian boleh membeli bermacam-macam ＿＿＿ untuk keluarga tercinta, ujar pemandukepada semua pelancong.",
+   "q": "Di sana kalian boleh membeli bermacam-macam ＿＿＿ untuk keluarga tercinta, ujar pemandu kepada semua pelancong.",
    "o": [
     "buah fikiran",
     "buah hati",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Xin Yi seorang pemandu pelancongan yang sopan. Dia menggunakan ＿＿＿ apabila bercakapdengan pelancong.",
+   "q": "Xin Yi seorang pemandu pelancongan yang sopan. Dia menggunakan ＿＿＿ apabila bercakap dengan pelancong.",
    "o": [
     "bahasa rojak",
     "bahasa dalam",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "perjalanan esok hari ke Hualien sangat jauh, pemandu mempersilakan pelancong untukrehat lebih awal.",
+   "q": "perjalanan esok hari ke Hualien sangat jauh, pemandu mempersilakan pelancong untuk rehat lebih awal.",
    "o": [
     "Lantaran",
     "Oleh",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Perayaan mata air panas langkah tahun \"2017-2018 Mata Air Panas Bagus di Taiwan\" dilancarkansecara rasmi pada ＿＿＿ .",
+   "q": "Perayaan mata air panas langkah tahun \"2017-2018 Mata Air Panas Bagus di Taiwan\" dilancarkan secara rasmi pada ＿＿＿ .",
    "o": [
     "tahun depan",
     "tahun lepas",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Antara yang berikut, yang manakah boleh menggantikan perkataan \"menjauhkan\" dalam teks diatas?",
+   "q": "Antara yang berikut, yang manakah boleh menggantikan perkataan \"menjauhkan\" dalam teks di atas?",
    "o": [
     "menyingkirkan",
     "memisahkan",

@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['nur-110-2-nur4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "小玉，3 歲，因原有腦室-腹膜分流管（V-P shunt）感染，已移除並接受腦室外引流（external ventriculardrainage）手術，有關術後護理措施，下列敘述何者正確？",
+   "q": "小玉，3 歲，因原有腦室-腹膜分流管（V-P shunt）感染，已移除並接受腦室外引流（external ventricular drainage）手術，有關術後護理措施，下列敘述何者正確？",
    "o": [
     "引流時需完全平躺，以眼睛高度為壓力零點，嚴禁抬高床頭",
     "此裝置可配合測量顱內壓",

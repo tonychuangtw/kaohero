@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "創傷性腦傷的同側偏盲，是那個腦葉血腫所造成的天幕切跡脫出（herniation throughtentorial notch）而壓迫到那個神經的結果？",
+   "q": "創傷性腦傷的同側偏盲，是那個腦葉血腫所造成的天幕切跡脫出（herniation through tentorial notch）而壓迫到那個神經的結果？",
    "o": [
     "顳葉；壓迫到動眼神經",
     "頂葉；壓迫到動眼神經",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "形成一個動作的過程中，俗稱小人圖的軀體分布圖（homunculus）出現在下列那些區域？①主要運動皮質區 ②主要感覺皮質區 ③脊髓小腦（spinocerebellum） ④腦幹（brainstem）",
+   "q": "形成一個動作的過程中，俗稱小人圖的軀體分布圖（homunculus）出現在下列那些區域？①主要運動皮質區 ②主要感覺皮質區 ③脊髓小腦（spinocerebellum） ④腦幹（brain stem）",
    "o": [
     "僅①",
     "僅②③",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於上運動神經元（upper motor neuron）損傷所造成之正向症狀（positivesign）？",
+   "q": "下列何者不屬於上運動神經元（upper motor neuron）損傷所造成之正向症狀（positive sign）？",
    "o": [
     "陣攣（clonus）",
     "深腱反射（deep tendon reflex）變強",
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列對神經發展治療（neurodevelopment treatment）中，「關鍵點控制 （key point ofcontrol）」的敘述，何者錯誤？",
+   "q": "下列對神經發展治療（neurodevelopment treatment）中，「關鍵點控制 （key point of control）」的敘述，何者錯誤？",
    "o": [
     "關鍵點乃病患身體的某一部位，治療師可藉由控制此一部位來影響病患的動作或姿勢",
     "關鍵點可位於身體近端或遠端",
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列有關老人憂鬱症的敘述，何者正確？①可使用「老人憂鬱量表（Geriatric DepressionScale）」進行評估 ②與健康狀況的改變有關 ③症狀常被誤認為是老化的結果 ④與遺傳無關 ⑤男性較易罹患",
+   "q": "下列有關老人憂鬱症的敘述，何者正確？①可使用「老人憂鬱量表（Geriatric Depression Scale）」進行評估 ②與健康狀況的改變有關 ③症狀常被誤認為是老化的結果 ④與遺傳無關 ⑤男性較易罹患",
    "o": [
     "僅①②③",
     "僅①②④",

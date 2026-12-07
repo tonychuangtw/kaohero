@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt6'] = {
    "type": "single",
    "q": "有關心率控制的敘述，下列何者錯誤？",
    "o": [
-    "中樞神經系統的延腦中有心率加速中心（cardioacceleratory center）以及心率抑制中心（cardioinhibitorycenter）",
+    "中樞神經系統的延腦中有心率加速中心（cardioacceleratory center）以及心率抑制中心（cardioinhibitory center）",
     "血壓上升會使心率增加",
     "調控血壓之頸動脈竇反射的感受器位於內頸動脈上",
     "靜脈壓力增加時會啟動右心房反射"
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "一位3歲半痙攣型雙邊麻痺的女童，粗大動作功能分類系統（Gross Motor Function Classification System）LevelI，媽媽希望可以藉由物理治療誘發其行走能力，治療師欲選擇評估工具作為介入參考，下列評估工具何者不合適？",
+   "q": "一位3歲半痙攣型雙邊麻痺的女童，粗大動作功能分類系統（Gross Motor Function Classification System）Level I，媽媽希望可以藉由物理治療誘發其行走能力，治療師欲選擇評估工具作為介入參考，下列評估工具何者不合適？",
    "o": [
     "嬰幼兒綜合發展測驗（Comprehensive Developmental Inventory for Infants and Toddlers）",
     "阿爾伯塔嬰兒動作量表（Alberta Infant Motor Scale）",

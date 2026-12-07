@@ -532,7 +532,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "請計算下列語言樣本之口吃式言語不流暢（stuttering-like disfluency）與正常言語不流暢（normal/typicaldisfluency）的出現次數：「上個星星期日（延長聲音）天氣很好，爸（雙唇緊閉，一秒後才出聲）爸媽媽帶我我我跟姐姐姐去海海邊玩。我們有堆堆堆沙子，還（延長聲音）有釣魚，還有還有還有吃大的螃螃螃蟹喔！」：",
+   "q": "請計算下列語言樣本之口吃式言語不流暢（stuttering-like disfluency）與正常言語不流暢（normal/typical disfluency）的出現次數：「上個星星期日（延長聲音）天氣很好，爸（雙唇緊閉，一秒後才出聲）爸媽媽帶我我我跟姐姐姐去海海邊玩。我們有堆堆堆沙子，還（延長聲音）有釣魚，還有還有還有吃大的螃螃螃蟹喔！」：",
    "o": [
     "口吃式言語不流暢：10 次；正常言語不流暢：0 次",
     "口吃式言語不流暢：9 次；正常言語不流暢：1 次",
@@ -632,7 +632,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp5'] = {
    "type": "single",
    "q": "Guitar（2014）針對學齡兒童口吃治療提出了治療相關建議。有關其建議使用的治療手法，下列敘述何者錯誤？",
    "o": [
-    "「超級流暢（superfluency）」是指合併流暢塑型法（fluency shaping therapy）與口吃修正法（stutteringmodification therapy）的技巧，創造一個完全流暢的說話方式",
+    "「超級流暢（superfluency）」是指合併流暢塑型法（fluency shaping therapy）與口吃修正法（stuttering modification therapy）的技巧，創造一個完全流暢的說話方式",
     "教導「說話小幫手（speech helpers）」的概念是為了帶領個案探索說話與探索口吃",
     "語言治療師可利用「自願性口吃（voluntary stuttering）」幫助個案降低對口吃過度的情緒反應",
     "「彈性語速（flexible rate）」主要著重於降低預期容易發生口吃字詞的語速，特別是位居首位音節的語速"

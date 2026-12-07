@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列產品何者屬於吸收性基劑（absorption bases）？ Aquabase Eucerin Plastibase AquaphorA.僅B.僅C.D.",
+   "q": "下列產品何者屬於吸收性基劑（absorption bases）？ Aquabase Eucerin Plastibase Aquaphor A.僅B.僅C.D.",
    "o": [
     "",
     "",

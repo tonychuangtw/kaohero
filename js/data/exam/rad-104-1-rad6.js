@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "有關檢查膀胱輸尿管逆流（vesicoureteral reflux）之核醫膀胱造影（radionuclidecystography），下列敘述何者錯誤？",
+   "q": "有關檢查膀胱輸尿管逆流（vesicoureteral reflux）之核醫膀胱造影（radionuclide cystography），下列敘述何者錯誤？",
    "o": [
     "經常用於術後追蹤檢查",
     "直接核醫膀胱造影（direct radionuclide cystography）需經導尿管注入同位素藥物",
@@ -659,7 +659,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "閃爍光譜儀（scintillation spectrometer）測得¹³⁷Cs的能峰為662keV，而FWHM（full widthat half maximum）為53 keV，試問能量解析度為何？",
+   "q": "閃爍光譜儀（scintillation spectrometer）測得¹³⁷Cs的能峰為662keV，而FWHM（full width at half maximum）為53 keV，試問能量解析度為何？",
    "o": [
     "0.08%",
     "8%",
@@ -757,7 +757,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "一位24歲女性患者，因心悸、手抖等症狀求診，醫師安排甲狀腺掃描（⁹⁹ᵐTc thyroid scan,uptake ratio = 12.8%），掃描如下圖，預期她的抽血報告會與下列何者較為接近？（↑：高於正常範圍；↓：低於正常範圍）",
+   "q": "一位24歲女性患者，因心悸、手抖等症狀求診，醫師安排甲狀腺掃描（⁹⁹ᵐTc thyroid scan, uptake ratio = 12.8%），掃描如下圖，預期她的抽血報告會與下列何者較為接近？（↑：高於正常範圍；↓：低於正常範圍）",
    "o": [
     "T3↑，T4↑，TSH↓",
     "T3↑，T4↑，TSH↑",
@@ -899,7 +899,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "type": "single",
    "q": "下列有關¹⁸⁶Re與¹⁸⁸Re之敘述何者錯誤？",
    "o": [
-    "¹⁸⁶Re與¹⁸⁸Re的蛻變（disintegration）型式均為β⁻衰變（β⁻ decay）與電子捕獲（electroncapture）",
+    "¹⁸⁶Re與¹⁸⁸Re的蛻變（disintegration）型式均為β⁻衰變（β⁻ decay）與電子捕獲（electron capture）",
     "¹⁸⁶Re的半衰期大於¹⁸⁸Re的半衰期",
     "¹⁸⁶Re為中子活化產物（neutron activation products）",
     "¹⁸⁶Re的β⁻能量小於¹⁸⁸Re的β⁻能量"
@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "某輻射偵檢器對¹³⁷Cs（photopeak為662 keV）的全寬半高（full width at half maximum,FWHM）為40 keV，則其能量解析度為多少%？",
+   "q": "某輻射偵檢器對¹³⁷Cs（photopeak為662 keV）的全寬半高（full width at half maximum, FWHM）為40 keV，則其能量解析度為多少%？",
    "o": [
     "24%",
     "18%",

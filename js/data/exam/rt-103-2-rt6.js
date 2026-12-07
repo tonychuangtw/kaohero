@@ -410,7 +410,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt6'] = {
    "q": "有關退伍軍人症（Legionellosis）之敘述，下列何者錯誤？",
    "o": [
     "病原菌為 Legionella pneumophila",
-    "導致之肺感染是屬於典型的急性社區型肺炎（typical acute community-acquiredpneumonia）",
+    "導致之肺感染是屬於典型的急性社區型肺炎（typical acute community-acquired pneumonia）",
     "病程極快、有可能在 24～48 小時內，由單肺葉肺炎惡化成多肺葉肺炎",
     "有 10% 病患伴隨肋膜積液"
    ],
@@ -821,7 +821,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt6'] = {
    "q": "關於 narcolepsy 治療，下列敘述何者錯誤？",
    "o": [
     "用於治療嗜睡包括 modafinil（provigil）、methylphenidate（Ritalin）",
-    "用於治療嗜睡包括 Tricylic、monoamine oxidase inhibitor 以及 selective serotoninreuptake inhibitor（SSRI）",
+    "用於治療嗜睡包括 Tricylic、monoamine oxidase inhibitor 以及 selective serotonin reuptake inhibitor（SSRI）",
     "必須包括計畫性的小睡",
     "治療機制在於減少 REM intrusion"
    ],
@@ -864,7 +864,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt6'] = {
    "o": [
     "severe OSA 病人 Pcrit（critical closing pressure）可能為正值",
     "upper airway muscle 活性在清醒或睡眠時皆較正常人為低",
-    "可能會因為 snore 引起的 vibration 而造成 pharyngeal myopathy 及 afferent 和 efferentnerve neuropathy",
+    "可能會因為 snore 引起的 vibration 而造成 pharyngeal myopathy 及 afferent 和 efferent nerve neuropathy",
     "palatal tissue 切片可能會看到許多發炎細胞浸潤"
    ],
    "a": 1,

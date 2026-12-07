@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b018'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Small vessels can approach via rocky shorelines or the edge of ＿＿＿ , using high tide to comeashore.",
+   "q": "Small vessels can approach via rocky shorelines or the edge of ＿＿＿ , using high tide to come ashore.",
    "o": [
     "blackwaters",
     "breakwaters",

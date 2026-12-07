@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何種檢查無法區別診斷環胞子蟲（Cyclospora cayetanensis）及貝氏等胞球蟲（Isosporabelli）的卵囊（oocysts）？",
+   "q": "下列何種檢查無法區別診斷環胞子蟲（Cyclospora cayetanensis）及貝氏等胞球蟲（Isospora belli）的卵囊（oocysts）？",
    "o": [
     "卵囊的大小",
     "卵囊的形狀",
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列那些分子診斷方法用於檢測乙型海洋性貧血？①增幅限制酶切位點（Amplified createdrestriction site; ACRS） ②增幅阻礙突變系統（Amplification refractory mutation system;ARMS） ③DNA定序（Sequencing）",
+   "q": "下列那些分子診斷方法用於檢測乙型海洋性貧血？①增幅限制酶切位點（Amplified created restriction site; ACRS） ②增幅阻礙突變系統（Amplification refractory mutation system; ARMS） ③DNA定序（Sequencing）",
    "o": [
     "僅①③",
     "僅①②",

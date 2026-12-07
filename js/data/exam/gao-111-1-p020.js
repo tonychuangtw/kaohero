@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p020'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "全民健康覆蓋（Universal health coverage, UHC）為所有國民皆能獲得所需要的醫療服務，而且無就醫經濟障礙之健康指標。請問 UHC 其中的服務涵蓋指數（Service Coverage Index, SCI）之測量內容，包括下列那四類？①生產、孕婦、新生兒及兒童照護（Reproductive, maternal, newborn andchild health, RMNCH） ②老年人口照護（elderly health） ③傳染病控制（Infectious diseases）④非傳染性疾病（Noncommunicable diseases, NCDs） ⑤服務能量與可近性（Service capacity andaccess）",
+   "q": "全民健康覆蓋（Universal health coverage, UHC）為所有國民皆能獲得所需要的醫療服務，而且無就醫經濟障礙之健康指標。請問 UHC 其中的服務涵蓋指數（Service Coverage Index, SCI）之測量內容，包括下列那四類？①生產、孕婦、新生兒及兒童照護（Reproductive, maternal, newborn and child health, RMNCH） ②老年人口照護（elderly health） ③傳染病控制（Infectious diseases）④非傳染性疾病（Noncommunicable diseases, NCDs） ⑤服務能量與可近性（Service capacity and access）",
    "o": [
     "①②③④",
     "②③④⑤",

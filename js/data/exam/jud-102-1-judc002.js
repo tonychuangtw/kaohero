@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['jud-102-1-judc002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Learning that he was ＿＿＿ to Harvard University, Shawn didn’t show any sign of excitement because he knewthat he couldn’t afford the high tuition.",
+   "q": "Learning that he was ＿＿＿ to Harvard University, Shawn didn’t show any sign of excitement because he knew that he couldn’t afford the high tuition.",
    "o": [
     "transmitted",
     "permitted",
@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['jud-102-1-judc002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Taylor Swift is undoubtedly a(n) ＿＿＿ artist. Besides singing and songwriting, she can play the banjo guitar,piano, and ukulele.",
+   "q": "Taylor Swift is undoubtedly a(n) ＿＿＿ artist. Besides singing and songwriting, she can play the banjo guitar, piano, and ukulele.",
    "o": [
     "indigenous",
     "versatile",

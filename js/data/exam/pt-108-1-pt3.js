@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "李先生7天前因鈍器外傷導致腓總神經軸索損傷（axonotmesis），在強度時間曲線（strength-durationcurve）的檢查報告中，其基本電流強度（rheobase）與時值（chronaxie）最可能的變化為何？",
+   "q": "李先生7天前因鈍器外傷導致腓總神經軸索損傷（axonotmesis），在強度時間曲線（strength-duration curve）的檢查報告中，其基本電流強度（rheobase）與時值（chronaxie）最可能的變化為何？",
    "o": [
     "基本電流強度增加、時值增加",
     "基本電流強度減少、時值增加",

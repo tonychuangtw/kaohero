@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "為避免 immunoglobulin（Ig）干擾麻疹／腮腺炎／德國麻疹疫苗（measles-mumps-rubellavaccine，MMR）之免疫效果，在施打Ig後至少須隔多久才能再施打MMR疫苗？",
+   "q": "為避免 immunoglobulin（Ig）干擾麻疹／腮腺炎／德國麻疹疫苗（measles-mumps-rubella vaccine，MMR）之免疫效果，在施打Ig後至少須隔多久才能再施打MMR疫苗？",
    "o": [
     "二個星期",
     "一個月",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "張奶奶78歲，患有心房纖維顫動（atrial fibrillation），有收縮性心臟衰竭（systolic heartfailure）的病史，可優先考慮使用下列何種藥品，較不減弱心臟收縮功能？",
+   "q": "張奶奶78歲，患有心房纖維顫動（atrial fibrillation），有收縮性心臟衰竭（systolic heart failure）的病史，可優先考慮使用下列何種藥品，較不減弱心臟收縮功能？",
    "o": [
     "Amiodarone",
     "Digoxin",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "依據Vaughan Williams分類系統，那一類抗心律不整藥能最顯著延長心房與心室纖維的refractoryperiod？",
+   "q": "依據Vaughan Williams分類系統，那一類抗心律不整藥能最顯著延長心房與心室纖維的refractory period？",
    "o": [
     "Class I",
     "Class II",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "吳先生28歲，因多日發燒、頭痛、意識不清、嗜睡而住院治療。WBC 4500 / mm³，seg 89%，Hgb 8.0 g/dL，Hct 24.2%，platelet 110×10³ / mm³，glucose 94 mg/dL；電解質、肝功能、腎功能均在正常範圍。由於懷疑有腦膜炎，腰椎穿刺檢驗的結果顯示WBC=130 / mm³，lymphocyte為主，protein 130 mg/dL，glucose 30 mg/dL，革蘭氏染色陰性、抗酸染色（acidfast stain）陰性、india ink陽性，培養結果尚未報告。請依序回答下列三題。下列何者為最有可能的致病菌？",
+   "q": "吳先生28歲，因多日發燒、頭痛、意識不清、嗜睡而住院治療。WBC 4500 / mm³，seg 89%，Hgb 8.0 g/dL，Hct 24.2%，platelet 110×10³ / mm³，glucose 94 mg/dL；電解質、肝功能、腎功能均在正常範圍。由於懷疑有腦膜炎，腰椎穿刺檢驗的結果顯示WBC=130 / mm³，lymphocyte為主，protein 130 mg/dL，glucose 30 mg/dL，革蘭氏染色陰性、抗酸染色（acid fast stain）陰性、india ink陽性，培養結果尚未報告。請依序回答下列三題。下列何者為最有可能的致病菌？",
    "o": [
     "隱球菌（Cryptococcus neoformans）",
     "結核菌（Mycobacterium tuberculosis）",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "王先生血脂濃度為 total cholesterol 198 mg/dL，TG 160 mg/dL，LDL-C 131 mg/dL，HDL-C 35mg/dL，下列何者正確？",
+   "q": "王先生血脂濃度為 total cholesterol 198 mg/dL，TG 160 mg/dL，LDL-C 131 mg/dL，HDL-C 35 mg/dL，下列何者正確？",
    "o": [
     "首選藥品為statin，應控制LDL-C低於100 mg/dL",
     "首選藥品為statin，應控制LDL-C低於130 mg/dL",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "李女士45歲，主述體重增加、怕冷、月經量增多等症狀，經診斷為Hashimoto’s thyroiditis，目前服用levothyroxine 150 μg qd。另有高脂血症及貧血，分別以cholestyramine 4 g qid及FeSO₄ 325 mg bid治療。最近為預防骨質疏鬆症，增加服用calcium carbonate 1 g bid及raloxifene 60mg qd，但其甲狀腺機能檢驗呈現低下，TSH 21 mIU/L（正常值 0.5~4.7），FT₄ 0.6 ng/dL（正常值0.7~1.9），且cholesterol 250 mg/dL（正常值＜200）。李女士甲狀腺功能低下治療不佳最可能的原因為：",
+   "q": "李女士45歲，主述體重增加、怕冷、月經量增多等症狀，經診斷為Hashimoto’s thyroiditis，目前服用levothyroxine 150 μg qd。另有高脂血症及貧血，分別以cholestyramine 4 g qid及FeSO₄ 325 mg bid治療。最近為預防骨質疏鬆症，增加服用calcium carbonate 1 g bid及raloxifene 60 mg qd，但其甲狀腺機能檢驗呈現低下，TSH 21 mIU/L（正常值 0.5~4.7），FT₄ 0.6 ng/dL（正常值0.7~1.9），且cholesterol 250 mg/dL（正常值＜200）。李女士甲狀腺功能低下治療不佳最可能的原因為：",
    "o": [
     "藥品交互作用",
     "服藥順從性不佳",

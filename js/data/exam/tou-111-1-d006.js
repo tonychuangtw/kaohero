@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Voilà un musée qui se trouve à la bonne adresse : 25, rue du Premier film ! En effet,il raconte l’histoire des inventions des frères Lumière. On dit qu’ils ont inventé lecinéma. Ce qui est sûr, c’est qu’ils ont tourné leur premier film dans ＿＿＿ rue !",
+   "q": "Voilà un musée qui se trouve à la bonne adresse : 25, rue du Premier film ! En effet, il raconte l’histoire des inventions des frères Lumière. On dit qu’ils ont inventé le cinéma. Ce qui est sûr, c’est qu’ils ont tourné leur premier film dans ＿＿＿ rue !",
    "o": [
     "ce",
     "ces",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Le vin est une spécialité ＿＿＿ . Première productrice mondiale, juste devant l’Italie,la France est la terre des vignobles les plus prestigieux de la planète.",
+   "q": "Le vin est une spécialité ＿＿＿ . Première productrice mondiale, juste devant l’Italie, la France est la terre des vignobles les plus prestigieux de la planète.",
    "o": [
     "France",
     "français",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Les vins ＿＿＿ plus réputés sont ceux de Bordeaux, de Bourgogne, d’Alsace, de lavallée du Rhône et de Champagne.",
+   "q": "Les vins ＿＿＿ plus réputés sont ceux de Bordeaux, de Bourgogne, d’Alsace, de la vallée du Rhône et de Champagne.",
    "o": [
     "de",
     "le",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "A : Je cherche le Jardin du Luxembourg.B : C’est ＿＿＿ là !",
+   "q": "A : Je cherche le Jardin du Luxembourg. B : C’est ＿＿＿ là !",
    "o": [
     "à",
     "de",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "On ne voit jamais Gérard : il est toujours en train de lire et d’étudier. C’est unde bibliothèque.",
+   "q": "On ne voit jamais Gérard : il est toujours en train de lire et d’étudier. C’est un de bibliothèque.",
    "o": [
     "chat",
     "chien",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "La grève des transports parisiens a provoqué d’énormes embouteillages aux portes deParis. Les ＿＿＿ ont atteint plusieurs dizaines de kilomètres.",
+   "q": "La grève des transports parisiens a provoqué d’énormes embouteillages aux portes de Paris. Les ＿＿＿ ont atteint plusieurs dizaines de kilomètres.",
    "o": [
     "bouches",
     "bouchées",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "L’histoire de Jeanne d’Arc s’insère dans un long conflit appelé la Guerre de Cent Ans.son nom, cette guerre entre la France et l’Angleterre dure 138 ans (1337-1475).",
+   "q": "L’histoire de Jeanne d’Arc s’insère dans un long conflit appelé la Guerre de Cent Ans. son nom, cette guerre entre la France et l’Angleterre dure 138 ans (1337-1475).",
    "o": [
     "A cause de",
     "Faute de",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Sophie demande à Suzanne d’acheter du pain. Sophie ＿＿＿ demande d’acheteraussi du lait.",
+   "q": "Sophie demande à Suzanne d’acheter du pain. Sophie ＿＿＿ demande d’acheter aussi du lait.",
    "o": [
     "elle",
     "la",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Depuis 1951, le troisième jeudi de novembre, on fête l’arrivée du Beaujolais nouveau.Cette opération de marketing permet de vendre plus du tiers de la production dans lesdeux mois ＿＿＿ suivent les vendanges.",
+   "q": "Depuis 1951, le troisième jeudi de novembre, on fête l’arrivée du Beaujolais nouveau. Cette opération de marketing permet de vendre plus du tiers de la production dans les deux mois ＿＿＿ suivent les vendanges.",
    "o": [
     "où",
     "quand",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "La France exporte beaucoup de ses productions. Elle exporte son métro (à Mexico, àMontréal, etc.), ses produits de luxe (parfums, mode, champagnes, bijoux) et sesproduits culturels (cinéma). C’est aussi une des ＿＿＿ destinations touristiques dumonde.",
+   "q": "La France exporte beaucoup de ses productions. Elle exporte son métro (à Mexico, à Montréal, etc.), ses produits de luxe (parfums, mode, champagnes, bijoux) et ses produits culturels (cinéma). C’est aussi une des ＿＿＿ destinations touristiques du monde.",
    "o": [
     "premier",
     "première",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "la politique centralisatrice de la France et de l’enseignement laïc, cette languen’a pas pu se développer : à certaines périodes de l’histoire, il était même interdit deparler breton !",
+   "q": "la politique centralisatrice de la France et de l’enseignement laïc, cette langue n’a pas pu se développer : à certaines périodes de l’histoire, il était même interdit de parler breton !",
    "o": [
     "A cause de",
     "Grâce à",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "On est libre de donner un ＿＿＿ au café, au restaurant, à l’hôtel. Ce n’est pasobligatoire mais en général, on donne quelque chose (à peu près 10 % du prix).",
+   "q": "On est libre de donner un ＿＿＿ au café, au restaurant, à l’hôtel. Ce n’est pas obligatoire mais en général, on donne quelque chose (à peu près 10 % du prix).",
    "o": [
     "addition",
     "note",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Depuis longtemps, les ＿＿＿ servent surtout à acheter des vêtements, deschaussures. C’est le moment des bonnes affaires : 30 %, 40 %, 50 % moins cher etdans les derniers jours, une nouvelle réduction est faite.",
+   "q": "Depuis longtemps, les ＿＿＿ servent surtout à acheter des vêtements, des chaussures. C’est le moment des bonnes affaires : 30 %, 40 %, 50 % moins cher et dans les derniers jours, une nouvelle réduction est faite.",
    "o": [
     "sauts",
     "sautés",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Le mauvais temps durera jusqu’à vendredi. Mais un peu de patience ! Il fera pluschaud ce week-end et le soleil ＿＿＿ à partir de dimanche.",
+   "q": "Le mauvais temps durera jusqu’à vendredi. Mais un peu de patience ! Il fera plus chaud ce week-end et le soleil ＿＿＿ à partir de dimanche.",
    "o": [
     "revenir",
     "revenira",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Il vaut mieux arriver deux heures ＿＿＿ l’heure du décollage pour enregistrer lesbagages.",
+   "q": "Il vaut mieux arriver deux heures ＿＿＿ l’heure du décollage pour enregistrer les bagages.",
    "o": [
     "après",
     "d’après",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Demain matin, je ne suis pas libre. J’ai un client à ＿＿＿ à l’aéroport. Il vient de laCorée.",
+   "q": "Demain matin, je ne suis pas libre. J’ai un client à ＿＿＿ à l’aéroport. Il vient de la Corée.",
    "o": [
     "arriver",
     "partir",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Voici les tarifs pour une heure de location :Voilier 50 euros ; Planche à voile 20 euros ; Matériel de plongée 20 euros.Choisissez la réponse inexacte :",
+   "q": "Voici les tarifs pour une heure de location :Voilier 50 euros ; Planche à voile 20 euros ; Matériel de plongée 20 euros. Choisissez la réponse inexacte :",
    "o": [
     "Le voilier est moins cher que la planche à voile.",
     "Le voilier coûte plus cher que la planche à voile.",

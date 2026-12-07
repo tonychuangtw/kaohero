@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列那些疾病屬於WHO分類中的mature B-cell neoplasms？①hairy cell leukemia ②plasmacytoma ③mycosisfungoides ④mast cell leukemia ⑤Burkitt lymphoma",
+   "q": "下列那些疾病屬於WHO分類中的mature B-cell neoplasms？①hairy cell leukemia ②plasmacytoma ③mycosis fungoides ④mast cell leukemia ⑤Burkitt lymphoma",
    "o": [
     "①②⑤",
     "②③④",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列那兩種檢查可以協助區分leukemoid reaction與CML？①cytogenetics ②peroxidase stain ③acidphosphatase stain ④LAP score",
+   "q": "下列那兩種檢查可以協助區分leukemoid reaction與CML？①cytogenetics ②peroxidase stain ③acid phosphatase stain ④LAP score",
    "o": [
     "①③",
     "②④",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列那些凝血因子是國人深部靜脈栓塞常見之遺傳性危險因子？①Labile factor deficiency ②Stable factordeficiency ③Protein C deficiency ④Antithrombin deficiency",
+   "q": "下列那些凝血因子是國人深部靜脈栓塞常見之遺傳性危險因子？①Labile factor deficiency ②Stable factor deficiency ③Protein C deficiency ④Antithrombin deficiency",
    "o": [
     "①②",
     "③④",
@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列何種血癌細胞的細胞化學染色為peroxidase (PO) negative, chloroacetate esterase (CAE) negative, periodicacid-Schiff (PAS) diffusely strong positive, terminal deoxynucleotidyl transferase (TdT) negative？",
+   "q": "下列何種血癌細胞的細胞化學染色為peroxidase (PO) negative, chloroacetate esterase (CAE) negative, periodic acid-Schiff (PAS) diffusely strong positive, terminal deoxynucleotidyl transferase (TdT) negative？",
    "o": [
     "Acute myeloid leukemia with maturation (AML M2)",
     "Acute promyelocytic leukemia (AML M3)",

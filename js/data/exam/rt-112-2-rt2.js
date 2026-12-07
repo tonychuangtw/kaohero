@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "一位慢性阻塞性肺病患者使用空氣混入型面罩（air-entrainment mask）氧氣治療，潮氣容積500 mL，呼吸速率20下／分鐘，呼吸治療師想要調高氧氣濃度，理論上下列何者正確？①jet orifice size變大 ②jet orifice size變小 ③引氣孔（air entrainment port）變大 ④引氣孔（air entrainment port）變小 ⑤氣體的總流出量（totaloutput flow）會減少 ⑥氣體的總流出量（total output flow）會變大",
+   "q": "一位慢性阻塞性肺病患者使用空氣混入型面罩（air-entrainment mask）氧氣治療，潮氣容積500 mL，呼吸速率20下／分鐘，呼吸治療師想要調高氧氣濃度，理論上下列何者正確？①jet orifice size變大 ②jet orifice size變小 ③引氣孔（air entrainment port）變大 ④引氣孔（air entrainment port）變小 ⑤氣體的總流出量（total output flow）會減少 ⑥氣體的總流出量（total output flow）會變大",
    "o": [
     "①④⑤",
     "②④⑥",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "誘發型肺量計（incentive spirometry）是透過下列何種方式達到肺擴張的效果？①增加經肺泡壓（transalveolarpressure） ②增加肺泡壓力（alveolar pressure） ③增加肋膜腔壓力（pleural pressure） ④增加經氣道壓力（transairway pressure）",
+   "q": "誘發型肺量計（incentive spirometry）是透過下列何種方式達到肺擴張的效果？①增加經肺泡壓（transalveolar pressure） ②增加肺泡壓力（alveolar pressure） ③增加肋膜腔壓力（pleural pressure） ④增加經氣道壓力（transairway pressure）",
    "o": [
     "①②",
     "①",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "依長期氧療適應症或台灣肺復原實務治療指引之建議，慢性阻塞性肺病（COPD）病人在穩定期且無鬱血性心衰竭及肺動脈高壓，休息狀態血氧飽和度小於或等於多少%，始需建議長期氧氣治療（long term oxygentherapy）？",
+   "q": "依長期氧療適應症或台灣肺復原實務治療指引之建議，慢性阻塞性肺病（COPD）病人在穩定期且無鬱血性心衰竭及肺動脈高壓，休息狀態血氧飽和度小於或等於多少%，始需建議長期氧氣治療（long term oxygen therapy）？",
    "o": [
     "89",
     "88",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "有關慢性阻塞性肺病（chronic obstructive pulmonary disease）的肺功能測試結果，下列敘述何者錯誤？①全肺量（total lung capacity, TLC）降低 ②功能肺餘量（functional residual capacity, FRC）增加 ③肺活量（vitalcapacity, VC） 增加 ④第一秒用力吐氣容積（forced expiratory volume in 1 second, FEV₁）降低 ⑤第一秒用力吐氣容積與肺活量比率（FEV₁/VC）降低 ⑥吐氣中期氣流速度（forced expiratory flow from 25% to 75%）降低",
+   "q": "有關慢性阻塞性肺病（chronic obstructive pulmonary disease）的肺功能測試結果，下列敘述何者錯誤？①全肺量（total lung capacity, TLC）降低 ②功能肺餘量（functional residual capacity, FRC）增加 ③肺活量（vital capacity, VC） 增加 ④第一秒用力吐氣容積（forced expiratory volume in 1 second, FEV₁）降低 ⑤第一秒用力吐氣容積與肺活量比率（FEV₁/VC）降低 ⑥吐氣中期氣流速度（forced expiratory flow from 25% to 75%）降低",
    "o": [
     "①②",
     "⑤⑥",
@@ -944,7 +944,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病FeNO會上升？①氣喘（asthma） ②支氣管擴張症（bronchiectasis） ③肺部類肉瘤病（pulmonary sarcoidosis） ④全身性硬化症（systemic sclerosis） ⑤鐮狀紅血球貧血症（sickle cellanemia） ⑥肺炎（pneumonia） ⑦肺高壓（pulmonary hypertension）",
+   "q": "下列何種疾病FeNO會上升？①氣喘（asthma） ②支氣管擴張症（bronchiectasis） ③肺部類肉瘤病（pulmonary sarcoidosis） ④全身性硬化症（systemic sclerosis） ⑤鐮狀紅血球貧血症（sickle cell anemia） ⑥肺炎（pneumonia） ⑦肺高壓（pulmonary hypertension）",
    "o": [
     "①②③⑥⑦",
     "②④⑤⑥⑦",

@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Given the difficult job the police have, it is easier for them to ＿＿＿ their duties if they have the support of thepublic.",
+   "q": "Given the difficult job the police have, it is easier for them to ＿＿＿ their duties if they have the support of the public.",
    "o": [
     "perform",
     "inform",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Studies indicate that laws establishing administrative license ＿＿＿ have reduced alcohol-related crashes byalmost 40 percent.",
+   "q": "Studies indicate that laws establishing administrative license ＿＿＿ have reduced alcohol-related crashes by almost 40 percent.",
    "o": [
     "revocation",
     "verification",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The woman went to the police station and wanted to file a ＿＿＿ report because someone took her bag by force onthe Main Street 30 minutes ago.",
+   "q": "The woman went to the police station and wanted to file a ＿＿＿ report because someone took her bag by force on the Main Street 30 minutes ago.",
    "o": [
     "burglary",
     "robbery",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c008'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A search ＿＿＿ is a court order issued by a judge that authorizes law enforcement officers to conduct a necessarysearch of a person or a place for criminal evidence.",
+   "q": "A search ＿＿＿ is a court order issued by a judge that authorizes law enforcement officers to conduct a necessary search of a person or a place for criminal evidence.",
    "o": [
     "ticket",
     "allowance",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c008'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "A ＿＿＿ refers to the situation when a person promises you that you can make a lot of money by investing withhim/her, but then just takes your money and disappears.",
+   "q": "A ＿＿＿ refers to the situation when a person promises you that you can make a lot of money by investing with him/her, but then just takes your money and disappears.",
    "o": [
     "fraud",
     "prostitution",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "force is a troubling aspect of police misconduct, because it is not always easy to determine the preciseamount of force that is required in each situation.",
+   "q": "force is a troubling aspect of police misconduct, because it is not always easy to determine the precise amount of force that is required in each situation.",
    "o": [
     "Intensive",
     "Responsive",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The National Police Agency has set up a “165 hotline” for the public to report suspicious phone calls scams andtheft.",
+   "q": "The National Police Agency has set up a “165 hotline” for the public to report suspicious phone calls scams and theft.",
    "o": [
     "property",
     "identity",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A: I would like to report a domestic violence case.B: Sure. Are you a ＿＿＿ of abuse?",
+   "q": "A: I would like to report a domestic violence case. B: Sure. Are you a ＿＿＿ of abuse?",
    "o": [
     "provider",
     "defender",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c008'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "The police themselves emphasize their role as ＿＿＿ fighters and deemphasize their job as peacekeepers andsocial service providers.",
+   "q": "The police themselves emphasize their role as ＿＿＿ fighters and deemphasize their job as peacekeepers and social service providers.",
    "o": [
     "literary",
     "rejection",

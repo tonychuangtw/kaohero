@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "當一個人因為車禍而造成脊髓的右半側受到完全傷害時，也就是所謂的布朗斯夸症候群（Brown-Sequardsyndrome）。下列何者是其最可能表現出之臨床症狀？①受傷節以下左側輕觸覺喪失 ②受傷節以下左側溫度覺與痛覺喪失 ③受傷節以下左側本體感覺喪失 ④受傷節以下右側肢體運動功能喪失",
+   "q": "當一個人因為車禍而造成脊髓的右半側受到完全傷害時，也就是所謂的布朗斯夸症候群（Brown-Sequard syndrome）。下列何者是其最可能表現出之臨床症狀？①受傷節以下左側輕觸覺喪失 ②受傷節以下左側溫度覺與痛覺喪失 ③受傷節以下左側本體感覺喪失 ④受傷節以下右側肢體運動功能喪失",
    "o": [
     "僅①③",
     "僅②④",
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌肉同時通過踝關節橫向軸的前方與距下關節軸（subtalar joint）的外側？ ①脛前肌（tibialisanterior） ②伸趾長肌（extensor digitorum longus） ③伸 長肌（extensor hallucis longus） ④腓骨長肌（peroneus longus）",
+   "q": "下列那些肌肉同時通過踝關節橫向軸的前方與距下關節軸（subtalar joint）的外側？ ①脛前肌（tibialis anterior） ②伸趾長肌（extensor digitorum longus） ③伸 長肌（extensor hallucis longus） ④腓骨長肌（peroneus longus）",
    "o": [
     "①②",
     "②③",

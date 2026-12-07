@@ -169,7 +169,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "當 DNA 受損時，會停滯於各檢查點直至修復後，才會進行細胞週期；關於檢查點路徑（checkpointpathway）的敘述，下列何者錯誤？",
+   "q": "當 DNA 受損時，會停滯於各檢查點直至修復後，才會進行細胞週期；關於檢查點路徑（checkpoint pathway）的敘述，下列何者錯誤？",
    "o": [
     "抑癌基因 p53 和 G1 停滯有密切關係",
     "有 G1/S、S、G2/M，三個主要檢查點功能",
@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是評估近接插種治療計畫品質優劣的指標？①gamma index ②coverage index ③homogeneityindex ④conformation number",
+   "q": "下列那些是評估近接插種治療計畫品質優劣的指標？①gamma index ②coverage index ③homogeneity index ④conformation number",
    "o": [
     "①②③④",
     "僅②③④",
@@ -765,7 +765,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
    "q": "關於全腦脊髓照射（craniospinal irradiation, CSI），下列敘述何者錯誤？",
    "o": [
     "照野交接處常使用移動接合（moving junction）技術，主要目的為增加照野總長度",
-    "可用俯臥或仰臥方式治療，通常頭部會以兩側對照方式，脊椎處多以身體後方入射的角度（posteriorfiled）進行照射",
+    "可用俯臥或仰臥方式治療，通常頭部會以兩側對照方式，脊椎處多以身體後方入射的角度（posterior filed）進行照射",
     "成人進行 CSI，脊椎處通常需要 2 個或以上的照野相接來涵蓋",
     "照射下緣會包含至薦椎第三節（S3）"
    ],

@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "癌症患者的腫瘤組織可以藉由 PCR 放大一段 microsatellite repeat locus 的DNA片段，並由 capillaryelectrophoresis 分析檢測是否具有 loss of heterozygosity（LOH）。正常組織的分析圖型如圖示：下列何種分析圖形出現時可以判斷為該腫瘤具LOH的現象？",
+   "q": "癌症患者的腫瘤組織可以藉由 PCR 放大一段 microsatellite repeat locus 的DNA片段，並由 capillary electrophoresis 分析檢測是否具有 loss of heterozygosity（LOH）。正常組織的分析圖型如圖示：下列何種分析圖形出現時可以判斷為該腫瘤具LOH的現象？",
    "o": [
     "",
     "",
@@ -1123,7 +1123,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt5'] = {
     "G、A、T、C的訊號高度不適合作為核苷酸相對比例的標準",
     "檢測的變異位點愈靠近sequencing primer愈好",
     "應進行雙向（bidirectional）序列分析",
-    "應先訂定訊號強度（peak intensity）、基線波動（baseline fluctuation）、訊號與雜訊比例（signal-to-noiseratio）等判讀標準"
+    "應先訂定訊號強度（peak intensity）、基線波動（baseline fluctuation）、訊號與雜訊比例（signal-to-noise ratio）等判讀標準"
    ],
    "a": 1,
    "exp": "✅ (B) 變異位點若太靠近sequencing primer，雜訊與未反應訊號會干擾判讀，故並非越靠近越好。\n❌ (A) 各核苷酸訊號高度受螢光標定效率影響，不宜作為相對比例標準。\n❌ (C) 應進行雙向定序以確認變異。\n❌ (D) 應先訂定peak intensity、baseline fluctuation、S/N ratio等判讀標準。\n📚 出處：Sanger定序－序列判讀品質標準與引子設計注意事項"

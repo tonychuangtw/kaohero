@@ -105,10 +105,10 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt4'] = {
    "type": "single",
    "q": "下列有關製造免疫球蛋白的敘述，何者錯誤？",
    "o": [
-    "遺傳自母親基因所製造的重鏈（heavy chain）只能與來自母親基因所製造的輕鏈（lightchain）組合",
+    "遺傳自母親基因所製造的重鏈（heavy chain）只能與來自母親基因所製造的輕鏈（light chain）組合",
     "P-addition與N-addition都可增加抗體的多樣性（diversity）",
     "體基因超突變（somatic hypermutation）可提高抗體與抗原結合的親和力",
-    "細胞膜型（membrane bound）抗體可經由選擇性RNA剪接作用（alternative RNAsplicing）轉變為分泌型（secretory）抗體"
+    "細胞膜型（membrane bound）抗體可經由選擇性RNA剪接作用（alternative RNA splicing）轉變為分泌型（secretory）抗體"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：免疫球蛋白重鏈與輕鏈基因分別來自不同染色體，重鏈與輕鏈的組合不受親代來源限制，來自母親基因的重鏈可與任何輕鏈組合，故 A 敘述錯誤。\n❌ (B) P-addition（palindromic）與 N-addition（TdT 添加）皆增加接合多樣性，敘述正確。\n❌ (C) 體基因超突變在生發中心產生突變，可提高抗體親和力，敘述正確。\n❌ (D) 膜型抗體與分泌型抗體由同一轉錄本經選擇性 RNA 剪接產生，敘述正確。\n📚 出處：Janeway's Immunobiology 第 4 章 Ig 基因重組與 RNA 剪接；Abbas 第 4 章。"
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "四位（甲、乙、丙、丁）符合骨髓移植捐贈條件的親屬願意捐贈骨髓給家人，混合淋巴球反應（mixedlymphocyte reaction）的結果如下（以[³H] thymidine嵌入之cpm值表示），那一位最適合？",
+   "q": "四位（甲、乙、丙、丁）符合骨髓移植捐贈條件的親屬願意捐贈骨髓給家人，混合淋巴球反應（mixed lymphocyte reaction）的結果如下（以[³H] thymidine嵌入之cpm值表示），那一位最適合？",
    "o": [
     "甲",
     "乙",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列那一些為螢光顯微鏡中必須之物件？①光源 ②濾光片（filter） ③物鏡（objectivelens） ④純金標定之抗體（colloidal gold-antibody）",
+   "q": "下列那一些為螢光顯微鏡中必須之物件？①光源 ②濾光片（filter） ③物鏡（objective lens） ④純金標定之抗體（colloidal gold-antibody）",
    "o": [
     "①②③",
     "①②④",

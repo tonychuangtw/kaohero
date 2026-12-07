@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位插管使用容積控制型（volume-controlled）通氣模式的病人，其潮氣容積為 600 mL，尖峰氣道壓（peakairway pressure）為 32 cm H₂O，吸氣高原壓（plateau pressure）為26 cm H₂O，吐氣末陽壓（PEEP）為5 cm H₂O，吸氣流速為 46 L/min，而管路的彈性係數為 4 mL/cm H₂O，則其氣道阻力（airway resistance）為多少 cm H₂O/L/sec？",
+   "q": "一位插管使用容積控制型（volume-controlled）通氣模式的病人，其潮氣容積為 600 mL，尖峰氣道壓（peak airway pressure）為 32 cm H₂O，吸氣高原壓（plateau pressure）為26 cm H₂O，吐氣末陽壓（PEEP）為5 cm H₂O，吸氣流速為 46 L/min，而管路的彈性係數為 4 mL/cm H₂O，則其氣道阻力（airway resistance）為多少 cm H₂O/L/sec？",
    "o": [
     "35.22",
     "27.39",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "ARDS病人使用呼吸器 FiO₂ = 100%，PEEP = 10 cm H₂O，潮氣容積 6 mL/kg，此時高原壓（plateaupressure）26 cm H₂O，SaO₂ = 85%，則下一步驟何者較適當？",
+   "q": "ARDS病人使用呼吸器 FiO₂ = 100%，PEEP = 10 cm H₂O，潮氣容積 6 mL/kg，此時高原壓（plateau pressure）26 cm H₂O，SaO₂ = 85%，則下一步驟何者較適當？",
    "o": [
     "調高PEEP",
     "增加潮氣容積",
@@ -751,7 +751,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "平靜呼吸時，動脈收縮血壓會隨著吸吐氣期而改變，當兩者的差距為多少 mm Hg，稱為 pulsusparadoxus？",
+   "q": "平靜呼吸時，動脈收縮血壓會隨著吸吐氣期而改變，當兩者的差距為多少 mm Hg，稱為 pulsus paradoxus？",
    "o": [
     "4~6",
     "> 10",
@@ -946,7 +946,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "急性心因性肺水腫病人發生呼吸困難且氧氣治療無效，如果病人神智清楚但出現心室頻脈（ventriculartachycardia, VT）時，下列何者為最優的治療方式？",
+   "q": "急性心因性肺水腫病人發生呼吸困難且氧氣治療無效，如果病人神智清楚但出現心室頻脈（ventricular tachycardia, VT）時，下列何者為最優的治療方式？",
    "o": [
     "非侵襲性陽壓通氣（NPPV）",
     "持續氣道陽壓（continuous positive airway pressure, CPAP）",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列有關慢性阻塞性肺疾使用非侵襲性陽壓呼吸器時，病人與呼吸器不同步（patient-ventilatorasynchrony）的敘述，何者錯誤？",
+   "q": "下列有關慢性阻塞性肺疾使用非侵襲性陽壓呼吸器時，病人與呼吸器不同步（patient-ventilator asynchrony）的敘述，何者錯誤？",
    "o": [
     "auto-PEEP 是造成的重要原因",
     "較高的吸氣流速可減少此問題",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列那些檢驗結果可協助診斷pernicious anemia？①reticulocyte偏低 ②MCV降低 ③出現hypersegmentedneutrophil ④骨髓檢查通常呈現hypocellularity ⑤骨髓出現巨大的metamyelocytes",
+   "q": "下列那些檢驗結果可協助診斷pernicious anemia？①reticulocyte偏低 ②MCV降低 ③出現hypersegmented neutrophil ④骨髓檢查通常呈現hypocellularity ⑤骨髓出現巨大的metamyelocytes",
    "o": [
     "②③④",
     "①②④",
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "嗜中性白血球過多症（neutrophil leukocytosis）具有下列那些特性？①周邊血的白血球分類計數有「shift tothe right」的現象 ②leukocyte alkaline phosphatase（LAP）score較正常值高 ③嗜中性白血球可能有毒性顆粒與Döhle小體 ④周邊血有大型且過度分葉的嗜中性白血球",
+   "q": "嗜中性白血球過多症（neutrophil leukocytosis）具有下列那些特性？①周邊血的白血球分類計數有「shift to the right」的現象 ②leukocyte alkaline phosphatase（LAP）score較正常值高 ③嗜中性白血球可能有毒性顆粒與Döhle小體 ④周邊血有大型且過度分葉的嗜中性白血球",
    "o": [
     "①②",
     "②③",

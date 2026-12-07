@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['loc-108-1-a010'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "國際會計準則理事會（IASB）的觀念性架構中所提出的強化品質特性（Enhancing qualitativecharacteristics）是用來補充基本品質特性（fundamental qualitative characteristics），請問下列那一項不包含在強化品質特性中？",
+   "q": "國際會計準則理事會（IASB）的觀念性架構中所提出的強化品質特性（Enhancing qualitative characteristics）是用來補充基本品質特性（fundamental qualitative characteristics），請問下列那一項不包含在強化品質特性中？",
    "o": [
     "可比性",
     "中立性",

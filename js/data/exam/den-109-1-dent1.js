@@ -812,7 +812,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent1'] = {
     "大約在胚胎期第7~8週開始發育，在第3個月左右完成",
     "兩側腭突（palatine process）原先並排於舌頭之兩側，後抬升至舌頭上方。與鼻中隔（nasal septum）於中線處相會後，相互融合",
     "兩側腭突之融合是由後側（posterior）往前側（anterior）延伸，最後再與初級腭（primary palate）融合",
-    "兩側腭突融合後所形成之中線上皮縫（midline epithelial seam）是由兩層基底上皮細胞（basal epithelialcells）所構成。此構造必須消失，以確保腭突之完全融合"
+    "兩側腭突融合後所形成之中線上皮縫（midline epithelial seam）是由兩層基底上皮細胞（basal epithelial cells）所構成。此構造必須消失，以確保腭突之完全融合"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此。兩側腭突的融合是由「前往後」延伸（先與初級腭在切齒孔處會合，再往後關到懸壅垂），不是由後往前。\n❌ (A) 正確。次級腭約在胚胎第 7 至 8 週開始發育，第 3 個月左右完成。\n❌ (B) 正確。腭突原先垂直位於舌兩側，舌下降後才抬升到水平並與鼻中隔融合。\n❌ (D) 正確。中線上皮縫由兩層基底上皮細胞構成，必須經凋亡或上皮間葉轉化而消失。\n📚 出處：Ten Cate's Oral Histology，腭部發育章節"

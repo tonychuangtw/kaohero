@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "有多種方法可用於偵測 Staphylococcus spp.是否對 oxacillin 具抗藥性，下列何者被視為標準方法（goldstandard）？",
+   "q": "有多種方法可用於偵測 Staphylococcus spp.是否對 oxacillin 具抗藥性，下列何者被視為標準方法（gold standard）？",
    "o": [
     "Oxacillin disk diffusion test",
     "Oxacillin-salt agar screening test",

@@ -953,7 +953,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "有一犬隻疑似患有內分泌相關疾病，故進行相關檢查，結果如下：Total T4下降、cTSH（canine thyroidstimulating hormone）上升、free T4下降、thyroglobulin autoantibody陽性，此犬最可能罹患：",
+   "q": "有一犬隻疑似患有內分泌相關疾病，故進行相關檢查，結果如下：Total T4下降、cTSH（canine thyroid stimulating hormone）上升、free T4下降、thyroglobulin autoantibody陽性，此犬最可能罹患：",
    "o": [
     "hypothyroidism",
     "euthyroid sick syndrome",

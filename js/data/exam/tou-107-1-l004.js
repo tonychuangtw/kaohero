@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "I enjoyed my vacation in San Francisco. I was most ＿＿＿ by the beautiful scenes along thePacific Coast Highway.",
+   "q": "I enjoyed my vacation in San Francisco. I was most ＿＿＿ by the beautiful scenes along the Pacific Coast Highway.",
    "o": [
     "disgusted",
     "impressed",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "The flu is sending people to hospitals almost everywhere in the country. Several hospitals have setup large tents outside their emergency departments to ＿＿＿ and treat flu patients.",
+   "q": "The flu is sending people to hospitals almost everywhere in the country. Several hospitals have set up large tents outside their emergency departments to ＿＿＿ and treat flu patients.",
    "o": [
     "accommodate",
     "awake",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Climate ＿＿＿ has become human′s great damaging equalizer, leaving no part of the planet safefrom the harm we do.",
+   "q": "Climate ＿＿＿ has become human′s great damaging equalizer, leaving no part of the planet safe from the harm we do.",
    "o": [
     "report",
     "change",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "When it comes to cancer ＿＿＿ , it is well known that we should avoid eating too many sweetsand fast foods and spending too much time on the couch.",
+   "q": "When it comes to cancer ＿＿＿ , it is well known that we should avoid eating too many sweets and fast foods and spending too much time on the couch.",
    "o": [
     "enhancement",
     "upgrade",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Many people think ＿＿＿ time is when the plane takes off. Actually it is when the flight isscheduled to leave the gate.",
+   "q": "Many people think ＿＿＿ time is when the plane takes off. Actually it is when the flight is scheduled to leave the gate.",
    "o": [
     "arrival",
     "exit",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "The police have not ＿＿＿ that the man in the car accident is indeed the suspect of the bankrubbery case.",
+   "q": "The police have not ＿＿＿ that the man in the car accident is indeed the suspect of the bank rubbery case.",
    "o": [
     "constructed",
     "conquered",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "On August 31, 2017, Britain paid tribute to Princess Diana on the twentieth ＿＿＿ of her death.She died in a high-speed car crash in Paris on August 31, 1997.",
+   "q": "On August 31, 2017, Britain paid tribute to Princess Diana on the twentieth ＿＿＿ of her death. She died in a high-speed car crash in Paris on August 31, 1997.",
    "o": [
     "sacrifice",
     "anniversary",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "A couple grieving over the death of their son in a traffic accident blamed his death on the driver′slack of driver training and launched a public campaign calling for ＿＿＿ education for newdrivers.",
+   "q": "A couple grieving over the death of their son in a traffic accident blamed his death on the driver′s lack of driver training and launched a public campaign calling for ＿＿＿ education for new drivers.",
    "o": [
     "voracious",
     "volatile",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "The ＿＿＿ date for a medicine is the last date that the manufacturer guarantees the medicine issafe or effective.",
+   "q": "The ＿＿＿ date for a medicine is the last date that the manufacturer guarantees the medicine is safe or effective.",
    "o": [
     "extension",
     "expiration",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Firms that are less productive will go out of business. This creates an ＿＿＿ for firms to be asproductive as possible.",
+   "q": "Firms that are less productive will go out of business. This creates an ＿＿＿ for firms to be as productive as possible.",
    "o": [
     "incentive",
     "ingredient",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "We ordered two ＿＿＿ , chicken wings and Mozzarella sticks, salad and soup before the maindish.",
+   "q": "We ordered two ＿＿＿ , chicken wings and Mozzarella sticks, salad and soup before the main dish.",
    "o": [
     "envelopes",
     "antiques",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "It was a ＿＿＿ night for travelers at Miami International Airport. Thousands of inboundpassengers were stuck behind customs screening stations for hours due to a computer failure.",
+   "q": "It was a ＿＿＿ night for travelers at Miami International Airport. Thousands of inbound passengers were stuck behind customs screening stations for hours due to a computer failure.",
    "o": [
     "relaxing",
     "rough",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "One of the most common problems for hotel guests is when the neighbors in ＿＿＿ rooms arenoisy. Speaking to the hotel staff to ask for another room is something that can be successful,particularly earlier in the night when not all rooms may be taken.",
+   "q": "One of the most common problems for hotel guests is when the neighbors in ＿＿＿ rooms arenoisy. Speaking to the hotel staff to ask for another room is something that can be successful, particularly earlier in the night when not all rooms may be taken.",
    "o": [
     "distant",
     "frosty",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "New research suggests that our memory can be improved when we give our brain the chance for acomplete recharge with no ＿＿＿ from interventions such as checking emails or surfing the webon a smartphone.",
+   "q": "New research suggests that our memory can be improved when we give our brain the chance for a complete recharge with no ＿＿＿ from interventions such as checking emails or surfing the web on a smartphone.",
    "o": [
     "reactions",
     "attractions",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "As flying becomes increasingly time-consuming and less attractive, a new London-to-Amsterdamrail route could ＿＿＿ passengers from the skies.",
+   "q": "As flying becomes increasingly time-consuming and less attractive, a new London-to-Amsterdam rail route could ＿＿＿ passengers from the skies.",
    "o": [
     "take",
     "steal",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Staying safe when skiing or snowboarding in the mountains is crucial and an important part of thatis being ＿＿＿ of the risk of avalanche.",
+   "q": "Staying safe when skiing or snowboarding in the mountains is crucial and an important part of that is being ＿＿＿ of the risk of avalanche.",
    "o": [
     "aware",
     "capable",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A simple “Please,” “Thank you,” and “I’m sorry” in the local language ＿＿＿ a long way whenyou are on a trip.",
+   "q": "A simple “Please,” “Thank you,” and “I’m sorry” in the local language ＿＿＿ a long way when you are on a trip.",
    "o": [
     "takes",
     "goes",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Gansu’s ＿＿＿ landscapes include the Gobi Desert, the Yellow River, numerous mountainformations, and remnants of the Silk Road and the Great Wall of China.",
+   "q": "Gansu’s ＿＿＿ landscapes include the Gobi Desert, the Yellow River, numerous mountain formations, and remnants of the Silk Road and the Great Wall of China.",
    "o": [
     "designed",
     "divided",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Many of Niseko's resorts offer winter adventure seekers the option to explore off trail skiing. Thebackcountry can be ＿＿＿ through special gates around the resorts or experienced on guidedtours and helicopter tours.",
+   "q": "Many of Niseko's resorts offer winter adventure seekers the option to explore off trail skiing. The backcountry can be ＿＿＿ through special gates around the resorts or experienced on guided tours and helicopter tours.",
    "o": [
     "overheard",
     "expressed",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "If you've chosen a ＿＿＿ holiday, you'll probably have to get around on your own using taxis,buses, subways - or the tube if you're traveling to London.",
+   "q": "If you've chosen a ＿＿＿ holiday, you'll probably have to get around on your own using taxis, buses, subways - or the tube if you're traveling to London.",
    "o": [
     "self-made",
     "self-catering",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "If you are traveling across a body of water, you might make a ferry crossing. You'll have to go toa ＿＿＿ and board before you set sail.",
+   "q": "If you are traveling across a body of water, you might make a ferry crossing. You'll have to go to a ＿＿＿ and board before you set sail.",
    "o": [
     "dodge",
     "dike",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Global Blue Tax Free shopping brings you additional savings on ＿＿＿ at over 300,000 storeacross the world’s best shopping districts.",
+   "q": "Global Blue Tax Free shopping brings you additional savings on ＿＿＿ at over 300,000 store across the world’s best shopping districts.",
    "o": [
     "poles",
     "petition",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Hawaiian Airlines is proud to offer you a taste of the islands even before you land! You’ll enjoy awide array of ＿＿＿ drinks to make your flight as enjoyable as possible.",
+   "q": "Hawaiian Airlines is proud to offer you a taste of the islands even before you land! You’ll enjoy a wide array of ＿＿＿ drinks to make your flight as enjoyable as possible.",
    "o": [
     "circular",
     "ceremonial",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "As more and more people were taking time away from studies and careers to travel and workoverseas, there was increased ＿＿＿ for organized travel programs.",
+   "q": "As more and more people were taking time away from studies and careers to travel and work overseas, there was increased ＿＿＿ for organized travel programs.",
    "o": [
     "charity",
     "demand",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "(In a hotel) Tom calls the front desk: How to set the ＿＿＿ for the safe in my room? I wouldlike to leave my computer in the safe while I’m going out.",
+   "q": "(In a hotel) Tom calls the front desk: How to set the ＿＿＿ for the safe in my room? I would like to leave my computer in the safe while I’m going out.",
    "o": [
     "combination",
     "conflict",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "HOTEL CLERK: The Four Seasons Hotel. How can I help you?JOHN: Hello, My name is Mr.Wong. I'd like to reserve a room. Do you have any ＿＿＿ roomfrom March 10th to March 13th?",
+   "q": "HOTEL CLERK: The Four Seasons Hotel. How can I help you? JOHN: Hello, My name is Mr.Wong. I'd like to reserve a room. Do you have any ＿＿＿ roomfrom March 10th to March 13th?",
    "o": [
     "void",
     "available",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Receptionist: Yes, How can I help you?Tourist: I am looking for a room that would be nice for a romantic weekend. What wouldyou ＿＿＿ ?",
+   "q": "Receptionist: Yes, How can I help you? Tourist: I am looking for a room that would be nice for a romantic weekend. What would you ＿＿＿ ?",
    "o": [
     "comment",
     "recommend",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "William: Excuse me. I am sorry to trouble you, but could you tell me how I can get to the trainstation?Kate: Yes, no problem. It is that way. Keep walking straight ahead. After you pass the library, youhave to turn left. Then ＿＿＿ your first right and it is across from the bus station. You cannotmiss it!",
+   "q": "William: Excuse me. I am sorry to trouble you, but could you tell me how I can get to the train station?Kate: Yes, no problem. It is that way. Keep walking straight ahead. After you pass the library, you have to turn left. Then ＿＿＿ your first right and it is across from the bus station. You cannot miss it!",
    "o": [
     "take",
     "put",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Tom: I would like to ＿＿＿ my flight.Airline: Can I have your name, please?Tom: My name is David T. Jackson.",
+   "q": "Tom: I would like to ＿＿＿ my flight.Airline: Can I have your name, please? Tom: My name is David T. Jackson.",
    "o": [
     "confront",
     "confirm",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "While many people avoid garlic in their food for fear of smelling of it, Romanians have acult-like ＿＿＿ for the plant. It is thought that garlic can protect people and homes from evilspirits.",
+   "q": "While many people avoid garlic in their food for fear of smelling of it, Romanians have a cult-like ＿＿＿ for the plant. It is thought that garlic can protect people and homes from evil spirits.",
    "o": [
     "appreciation",
     "complaint",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "From quality luxury lodges to back-to-nature camping, the selection of ＿＿＿ in New Zealand isvaried and plentiful.",
+   "q": "From quality luxury lodges to back-to-nature camping, the selection of ＿＿＿ in New Zealand is varied and plentiful.",
    "o": [
     "monument",
     "longitude",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Mount Mayon, the Philippines’ most active volcano, violently ＿＿＿ around midday onMonday, leaving a gigantic ash column in the sky and lava fragments crashing down onsurrounding villages.",
+   "q": "Mount Mayon, the Philippines’ most active volcano, violently ＿＿＿ around midday on Monday, leaving a gigantic ash column in the sky and lava fragments crashing down on surrounding villages.",
    "o": [
     "exposed",
     "exploded",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Rumors stemming from Apple analysts suggest that a ＿＿＿ in orders means iPhone Xproduction may cease as early as this summer, which would be the first time Apple hasdiscontinued an iPhone before unveiling a new model.",
+   "q": "Rumors stemming from Apple analysts suggest that a ＿＿＿ in orders means iPhone X production may cease as early as this summer, which would be the first time Apple has discontinued an iPhone before unveiling a new model.",
    "o": [
     "introduction",
     "increase",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "The tiny Pacific island of Palmerston is one of the most ＿＿＿ islands in the world. The journeytakes nine days from Tahiti, and is long and dangerous. However, it is well worth it.",
+   "q": "The tiny Pacific island of Palmerston is one of the most ＿＿＿ islands in the world. The journey takes nine days from Tahiti, and is long and dangerous. However, it is well worth it.",
    "o": [
     "rear",
     "reckless",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Teens looking to drive can start a driver's education course as soon as they turn 14 years old - butthey must wait until they are 15 years of age to be ＿＿＿ for a learner license in Texas.",
+   "q": "Teens looking to drive can start a driver's education course as soon as they turn 14 years old - but they must wait until they are 15 years of age to be ＿＿＿ for a learner license in Texas.",
    "o": [
     "eligible",
     "edible",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A: I just got invited to my boss’s house for dinner! What do you do when you are invited tosomeone’s house here?B: Well, it’s the ＿＿＿ to bring a small gift.",
+   "q": "A: I just got invited to my boss’s house for dinner! What do you do when you are invited to someone’s house here?B: Well, it’s the ＿＿＿ to bring a small gift.",
    "o": [
     "cosmos",
     "cushion",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "A: We should not have invited my wife’s boss to the dinner party yesterday. He kept talking anddidn’t leave until two o’clock in the morning.B: He should not have stayed so late. That was really ＿＿＿ .",
+   "q": "A: We should not have invited my wife’s boss to the dinner party yesterday. He kept talking and didn’t leave until two o’clock in the morning. B: He should not have stayed so late. That was really ＿＿＿ .",
    "o": [
     "inconsiderate",
     "incapable",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Sending text message over the phone is a very ＿＿＿ way to communicate. It is faster and easierthan calling.",
+   "q": "Sending text message over the phone is a very ＿＿＿ way to communicate. It is faster and easier than calling.",
    "o": [
     "professional",
     "efficient",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "When you are traveling, try to avoid ＿＿＿ into bank accounts or entering any passwords whileusing free public WIFI at a place like an airport.",
+   "q": "When you are traveling, try to avoid ＿＿＿ into bank accounts or entering any passwords while using free public WIFI at a place like an airport.",
    "o": [
     "peeping",
     "bumping",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A study points out that when you are in a plane, the sun’s rays are much more harmful, and youface an increased ＿＿＿ of skin damage, skin ageing, and skin cancer.",
+   "q": "A study points out that when you are in a plane, the sun’s rays are much more harmful, and you face an increased ＿＿＿ of skin damage, skin ageing, and skin cancer.",
    "o": [
     "task",
     "risk",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Many airlines operate overbooking policies because a small number of passengers having madetheir bookings, do not ＿＿＿ up for their flights.",
+   "q": "Many airlines operate overbooking policies because a small number of passengers having made their bookings, do not ＿＿＿ up for their flights.",
    "o": [
     "carry",
     "sign",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Earthquakes are not ＿＿＿ for residents in Japan but the 7.1-magnitude quake, one of thestrongest in recent years, came as a shock.",
+   "q": "Earthquakes are not ＿＿＿ for residents in Japan but the 7.1-magnitude quake, one of the strongest in recent years, came as a shock.",
    "o": [
     "uncertain",
     "unpleasant",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Software developers ＿＿＿ AI technology into their products and use it to deal with thecomplicated job of big-data sorting and analysis.",
+   "q": "Software developers ＿＿＿ AI technology into their products and use it to deal with the complicated job of big-data sorting and analysis.",
    "o": [
     "instill",
     "intrude",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "All businesses face competition. Your business competitor could offer a substitute or similarproduct that makes your own ＿＿＿ .",
+   "q": "All businesses face competition. Your business competitor could offer a substitute or similar product that makes your own ＿＿＿ .",
    "o": [
     "redundant",
     "successful",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "There was a permanent ＿＿＿ of tourist hotels in this country because more and more hoteliersand innkeepers expand investment during all these years.",
+   "q": "There was a permanent ＿＿＿ of tourist hotels in this country because more and more hoteliers and innkeepers expand investment during all these years.",
    "o": [
     "unrest",
     "decrease",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "While more firefighters poured in to ＿＿＿ the effort, the desperate firefighting finally broughtforth a glimmer of hope on the fifth day.",
+   "q": "While more firefighters poured in to ＿＿＿ the effort, the desperate firefighting finally brought forth a glimmer of hope on the fifth day.",
    "o": [
     "join",
     "start",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Uber drivers will now be forced to take a six-hour ＿＿＿ after a total of 12 hours of drivingtime. Drivers will not be able to accept new riders during that rest period.",
+   "q": "Uber drivers will now be forced to take a six-hour ＿＿＿ after a total of 12 hours of driving time. Drivers will not be able to accept new riders during that rest period.",
    "o": [
     "turn",
     "shift",

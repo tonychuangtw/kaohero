@@ -976,7 +976,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "某癌症病人的正常組織DNA以綠色螢光標定，腫瘤組織的DNA則以紅色螢光標定，經arraycomparative genomic hybridization分析後其中一染色體的結果如圖示，該染色體區段 a 的基因最有可能發生下列何種情形？",
+   "q": "某癌症病人的正常組織DNA以綠色螢光標定，腫瘤組織的DNA則以紅色螢光標定，經array comparative genomic hybridization分析後其中一染色體的結果如圖示，該染色體區段 a 的基因最有可能發生下列何種情形？",
    "o": [
     "Deletion",
     "Duplication",

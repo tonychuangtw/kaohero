@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt5'] = {
    "type": "single",
    "q": "25歲患者主訴在舉手至60～120度之間肩部前方有疼痛情形，並告知5年前因車禍而肩部脫臼，這5年來曾經有3次脫臼復發。檢查時發現，外展阻力測試有疼痛及無力的現象，則下列那些測試最可能出現陽性反應？",
    "o": [
-    "驚恐與復位測試（apprehension and relocation test）、肩鎖關節水平內收測試（acromioclavicular horizontaladduction test）",
+    "驚恐與復位測試（apprehension and relocation test）、肩鎖關節水平內收測試（acromioclavicular horizontal adduction test）",
     "Hawkins-Kennedy夾擠測試（impingement test）、抬離測試（lift-off test）",
     "驚恐與復位測試（apprehension and relocation test）、Hawkins-Kennedy夾擠測試（impingement test）",
     "肩鎖關節水平內收測試（acromioclavicular horizontal adduction test）、抬離測試（lift-off test）"

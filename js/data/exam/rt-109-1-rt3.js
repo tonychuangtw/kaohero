@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況，不適合使用身體體積描記法（body plethysmography）測量肺功能？①病人軀體以石膏（bodycast）固定 ②病人需使用氧氣 ③病人無法配合吐氣",
+   "q": "下列何種情況，不適合使用身體體積描記法（body plethysmography）測量肺功能？①病人軀體以石膏（body cast）固定 ②病人需使用氧氣 ③病人無法配合吐氣",
    "o": [
     "僅①",
     "僅②③",
@@ -937,7 +937,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "有關下列器材達成肺部擴張效果的敘述，何者正確？ ①顫動閥（flutter valve）是藉由吸氣驅力（inspiratoryeffort） ②正壓吐氣呼吸器（positive expiratory pressure ventilator）是藉由吐氣正壓 ③誘發性肺量計（incentive spirometer）是藉由吸氣驅力（inspiratory effort）",
+   "q": "有關下列器材達成肺部擴張效果的敘述，何者正確？ ①顫動閥（flutter valve）是藉由吸氣驅力（inspiratory effort） ②正壓吐氣呼吸器（positive expiratory pressure ventilator）是藉由吐氣正壓 ③誘發性肺量計（incentive spirometer）是藉由吸氣驅力（inspiratory effort）",
    "o": [
     "僅②③",
     "僅①③",

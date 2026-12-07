@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Quando ho visto alla mostra il quadro ＿＿＿ avevo studiato per anni non potevocredere ai miei occhi.",
+   "q": "Quando ho visto alla mostra il quadro ＿＿＿ avevo studiato per anni non potevo credere ai miei occhi.",
    "o": [
     "su cui",
     "di cui",
@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Taipei sta sperimentando nuove ＿＿＿ non dannose per l’ambiente in merito allaquestione della mobilità urbana.",
+   "q": "Taipei sta sperimentando nuove ＿＿＿ non dannose per l’ambiente in merito alla questione della mobilità urbana.",
    "o": [
     "soluzioni",
     "conclusioni",
@@ -245,11 +245,11 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Ma dove sei? È tutto il giorno che ti chiamo. Stasera andiamo a mangiare tuttiinsieme. Ci vediamo alle sette dal vietnamita. Se ci sono problemi richiamami! Ciao.",
+   "q": "Ma dove sei? È tutto il giorno che ti chiamo. Stasera andiamo a mangiare tutti insieme. Ci vediamo alle sette dal vietnamita. Se ci sono problemi richiamami! Ciao.",
    "o": [
     "È una conversazione telefonica tra due amiche per prendere accordi per uscire.",
     "È la pubblicità dell’apertura di un ristorante di cucina del Vietnam.",
-    "È un messaggio di una ragazza nella segreteria telefonica di un’amica per ricordareun appuntamento.",
+    "È un messaggio di una ragazza nella segreteria telefonica di un’amica per ricordare un appuntamento.",
     "È il cartello dell’orario di apertura di un ristorante."
    ],
    "a": 2,
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "La stazione centrale! Mi raccomando, prenda la strada più veloce, sono in ritardo e hopaura di perdere il treno.",
+   "q": "La stazione centrale! Mi raccomando, prenda la strada più veloce, sono in ritardo e ho paura di perdere il treno.",
    "o": [
     "Chiedi informazioni sugli orari dei treni.",
     "Chiedi qual è la via più rapida per arrivare alla stazione.",
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Sei già uscito di casa? Se non è così, facciamo che ci incontriamo mezz’ora più tardi?Sono appena salito sull’autobus dopo averlo aspettato quaranta minuti!",
+   "q": "Sei già uscito di casa? Se non è così, facciamo che ci incontriamo mezz’ora più tardi? Sono appena salito sull’autobus dopo averlo aspettato quaranta minuti!",
    "o": [
     "Scrivi un messaggio per avvertire che farai tardi.",
     "Protesti con l’autista perché l’autobus è in ritardo.",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "La commessa è stata gentilissima, ed è anche riuscita a trovare ＿＿＿ anche se sonoun po’ robusto.",
+   "q": "La commessa è stata gentilissima, ed è anche riuscita a trovare ＿＿＿ anche se sono un po’ robusto.",
    "o": [
     "la mia tagliatura",
     "la mia taglia",
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Ho usato la carta di credito per ＿＿＿ i soldi da un bancomat locale, ma ho pagatodelle commissioni di cambio veramente alte, quindi valuta bene cosa fare quandoverrai anche tu.",
+   "q": "Ho usato la carta di credito per ＿＿＿ i soldi da un bancomat locale, ma ho pagato delle commissioni di cambio veramente alte, quindi valuta bene cosa fare quando verrai anche tu.",
    "o": [
     "prelevare",
     "versare",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Nella valigia, prima di partire, ho portato una forchetta ed un cucchiaio conpieghevole, perché purtroppo non sono capace di usare i bastoncini.",
+   "q": "Nella valigia, prima di partire, ho portato una forchetta ed un cucchiaio con pieghevole, perché purtroppo non sono capace di usare i bastoncini.",
    "o": [
     "il manico",
     "il maniaco",
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Ho sentito dire che i trasporti pubblici funzionano bene qui. Quali app di trasportotipo Uber sono ＿＿＿ nella zona?",
+   "q": "Ho sentito dire che i trasporti pubblici funzionano bene qui. Quali app di trasporto tipo Uber sono ＿＿＿ nella zona?",
    "o": [
     "positive",
     "negative",
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "C'è qualcosa di cui dovrei essere ＿＿＿ , tipo orari di chiusura della reception oparticolari problemi di traffico nel giorno e all'orario in cui arriverò?",
+   "q": "C'è qualcosa di cui dovrei essere ＿＿＿ , tipo orari di chiusura della reception o particolari problemi di traffico nel giorno e all'orario in cui arriverò?",
    "o": [
     "al concorrente",
     "al corrente",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Buongiorno, non hanno il resto sufficiente, mi può cambiare questabanconota ＿＿＿ cinquecento euro?",
+   "q": "Buongiorno, non hanno il resto sufficiente, mi può cambiare questa banconota ＿＿＿ cinquecento euro?",
    "o": [
     "di",
     "a",
@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "- Mi scusi, purtroppo non ho potuto scegliere il menù sull’App prima di partire, èpossibile avere un pranzo vegetariano?- Penso di sì, faremo il possibile per ＿＿＿ al meglio delle nostre capacità.",
+   "q": "- Mi scusi, purtroppo non ho potuto scegliere il menù sull’App prima di partire, è possibile avere un pranzo vegetariano?- Penso di sì, faremo il possibile per ＿＿＿ al meglio delle nostre capacità.",
    "o": [
     "accontentarLa",
     "renderLa",
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "La compagnia mi ha comunicato ＿＿＿ di orario sul mio volo, ma nel tabellonedegli orari non risulta, a quale orario devo fare riferimento?",
+   "q": "La compagnia mi ha comunicato ＿＿＿ di orario sul mio volo, ma nel tabellone degli orari non risulta, a quale orario devo fare riferimento?",
    "o": [
     "una notizia",
     "una novità",
@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Quando ＿＿＿ voglia di riposarmi, facevo lunghe escursioni sui sentieri dellamontagna.",
+   "q": "Quando ＿＿＿ voglia di riposarmi, facevo lunghe escursioni sui sentieri della montagna.",
    "o": [
     "ho",
     "avevo",
@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Ho ＿＿＿ internazionale e vorrei prendere una macchina in affitto, può indicarmiuna buona compagnia di noleggio che non sia troppo lontana da questo hotel?",
+   "q": "Ho ＿＿＿ internazionale e vorrei prendere una macchina in affitto, può indicarmi una buona compagnia di noleggio che non sia troppo lontana da questo hotel?",
    "o": [
     "la licenza",
     "il certificato",
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Non potresti essere più puntuale? Abbiamo ＿＿＿ di perdere il treno anche questavolta.",
+   "q": "Non potresti essere più puntuale? Abbiamo ＿＿＿ di perdere il treno anche questa volta.",
    "o": [
     "pericolo",
     "vantaggioso",
@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Devo fare una chiamata internazionale. C’è un ＿＿＿ telefonando dal vostroalbergo?",
+   "q": "Devo fare una chiamata internazionale. C’è un ＿＿＿ telefonando dal vostro albergo?",
    "o": [
     "sovraccifra",
     "sovrapprezzo",
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Sarà sicuramente interessante fare ＿＿＿ al mercato tradizionale. Ci sarannotantissimi tipi di frutta che per noi sono proprio inusuali.",
+   "q": "Sarà sicuramente interessante fare ＿＿＿ al mercato tradizionale. Ci saranno tantissimi tipi di frutta che per noi sono proprio inusuali.",
    "o": [
     "un viaggio",
     "una vacanza",
@@ -737,7 +737,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Sono cardiopatico e indosso lo stimolatore cardiaco. Posso ＿＿＿ attraverso il metaldetector?",
+   "q": "Sono cardiopatico e indosso lo stimolatore cardiaco. Posso ＿＿＿ attraverso il metal detector?",
    "o": [
     "andare",
     "venire",
@@ -751,7 +751,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "In lingua taiwanese la parola “ananas” (ong-lai) suona ＿＿＿ una frase che significa“sorgere, prosperare e fiorire”.",
+   "q": "In lingua taiwanese la parola “ananas” (ong-lai) suona ＿＿＿ una frase che significa “sorgere, prosperare e fiorire”.",
    "o": [
     "diverso da",
     "differente da",
@@ -765,7 +765,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Gli elementi scenografici dell’opera cinese sono pochi e semplici, e il loro scopo èsoprattutto quello di suggerire l’ambientazione ＿＿＿ che di rappresentarla.",
+   "q": "Gli elementi scenografici dell’opera cinese sono pochi e semplici, e il loro scopo è soprattutto quello di suggerire l’ambientazione ＿＿＿ che di rappresentarla.",
    "o": [
     "piuttosto",
     "affatto",
@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Se possibile vorrei un menù in inglese e inoltre Le sarei grato se potesse spiegarmi lacomposizione ＿＿＿ perché sono allergico ad alcuni alimenti.",
+   "q": "Se possibile vorrei un menù in inglese e inoltre Le sarei grato se potesse spiegarmi la composizione ＿＿＿ perché sono allergico ad alcuni alimenti.",
    "o": [
     "della cucina",
     "delle posate",
@@ -821,7 +821,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "- Può aiutarmi con il collegamento WiFi di bordo? Non riesco a connettermi.- Certamente, un minuto e sono subito da Lei, probabilmente ha solo commesso unerrore nelle ＿＿＿ del suo smartphone.",
+   "q": "- Può aiutarmi con il collegamento WiFi di bordo? Non riesco a connettermi.- Certamente, un minuto e sono subito da Lei, probabilmente ha solo commesso un errore nelle ＿＿＿ del suo smartphone.",
    "o": [
     "rappresentazioni",
     "impostazioni",
@@ -849,7 +849,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "- Mi faccia controllare... Sì, tutto in regola. Per finire la registrazione guardi latelecamera... e inserisca le sue impronte digitali. È tutto a posto, signore. Benvenuto aTaiwan. Spero che abbia un ＿＿＿ soggiorno.",
+   "q": "- Mi faccia controllare... Sì, tutto in regola. Per finire la registrazione guardi la telecamera... e inserisca le sue impronte digitali. È tutto a posto, signore. Benvenuto a Taiwan. Spero che abbia un ＿＿＿ soggiorno.",
    "o": [
     "amichevole",
     "piacevole",
@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "l’occasione speciale di soggiornare nel nostro hotel per il periodo delcapodanno cinese. Riceverete uno speciale buono per una cena tradizionale in uno deimigliori ristoranti di Taipei.",
+   "q": "l’occasione speciale di soggiornare nel nostro hotel per il periodo del capodanno cinese. Riceverete uno speciale buono per una cena tradizionale in uno dei migliori ristoranti di Taipei.",
    "o": [
     "Avete",
     "Cogliete",
@@ -891,7 +891,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Sei stato al Taipei 101? E all’osservatorio dell’ottantanovesimo piano? Io ci sonostato ieri, ＿＿＿ un panorama stupendo da lassù ma c’era una fila incredibile perriuscire ad accedervi.",
+   "q": "Sei stato al Taipei 101? E all’osservatorio dell’ottantanovesimo piano? Io ci sono stato ieri, ＿＿＿ un panorama stupendo da lassù ma c’era una fila incredibile per riuscire ad accedervi.",
    "o": [
     "si prende",
     "si gode",
@@ -905,7 +905,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Ho letto che c’è un museo ricco di opere. Sembra così interessante che non vorreitornare a casa ＿＿＿ .",
+   "q": "Ho letto che c’è un museo ricco di opere. Sembra così interessante che non vorrei tornare a casa ＿＿＿ .",
    "o": [
     "senza averle viste",
     "vedere tutto",
@@ -919,7 +919,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Ciao Giovanni, ti dico la mia esperienza. Non ho potuto ＿＿＿ i miei Euro in denarolocale prima di partire, perché le banche nel mio paese non tengono questa valuta inbanconote.",
+   "q": "Ciao Giovanni, ti dico la mia esperienza. Non ho potuto ＿＿＿ i miei Euro in denaro locale prima di partire, perché le banche nel mio paese non tengono questa valuta in banconote.",
    "o": [
     "convenire",
     "cambiare",
@@ -947,7 +947,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Ieri sera non sono stato bene, forse ho mangiato qualcosa che mi ha fatto male. Puoiaiutarmi se vado all’ospedale per farmi fare un controllo? Non parlo cinese e hobisogno che tu mi faccia ＿＿＿ .",
+   "q": "Ieri sera non sono stato bene, forse ho mangiato qualcosa che mi ha fatto male. Puoi aiutarmi se vado all’ospedale per farmi fare un controllo? Non parlo cinese e ho bisogno che tu mi faccia ＿＿＿ .",
    "o": [
     "tradurre",
     "da mediano",
@@ -975,7 +975,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Devo fare una chiamata internazionale ＿＿＿ , può indicarmi il prefisso internazionaleda usare qui a Taiwan?",
+   "q": "Devo fare una chiamata internazionale ＿＿＿ , può indicarmi il prefisso internazionale da usare qui a Taiwan?",
    "o": [
     "dall’Italia",
     "nell’Italia",
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "- Scusi, mi potrebbe indicare come posso ＿＿＿ Taipei?- Certamente, può scegliere il taxi, l’autobus o il nuovo servizio di metropolitana cheLa porterà direttamente alla stazione centrale di Taipei.",
+   "q": "- Scusi, mi potrebbe indicare come posso ＿＿＿ Taipei?- Certamente, può scegliere il taxi, l’autobus o il nuovo servizio di metropolitana che La porterà direttamente alla stazione centrale di Taipei.",
    "o": [
     "andare",
     "partire",
@@ -1003,7 +1003,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "In base al brano, se dovessi scegliere una figura per disegnare il senso dello svolgersidel tempo nel film, quale sceglieresti?",
+   "q": "In base al brano, se dovessi scegliere una figura per disegnare il senso dello svolgersi del tempo nel film, quale sceglieresti?",
    "o": [
     "Una linea retta",
     "Una linea a zig zag",
@@ -1067,8 +1067,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "o": [
     "Con Closing time Nicole Vögele è ormai al suo terzo film.",
     "Anche in Europa ci sono città che non dormono mai.",
-    "Tranne che per le chiacchiere dei clienti, il ristorantino è generalmente un postotranquillo.",
-    "Le condizioni atmosferiche simboleggiano uno stato d’animo.A touch of zen, capolavoro di King Hu (Hu Jinquan, 1932-1997), conosciuto in Italia"
+    "Tranne che per le chiacchiere dei clienti, il ristorantino è generalmente un posto tranquillo.",
+    "Le condizioni atmosferiche simboleggiano uno stato d’animo. A touch of zen, capolavoro di King Hu (Hu Jinquan, 1932-1997), conosciuto in Italia"
    ],
    "a": 3,
    "exp": "✅ (D) 文中說颱風帶來的混亂似乎暗示一種愈發明顯的情緒失序（allude a un disordine emotivo），即天候象徵心境。\n❌ (A) 文中提到她「先前的紀錄片」是首部作（opera di debutto），因此本片是第二部。\n❌ (B) 文中說不停運轉的城市對歐洲觀眾仍是難以想像的現實。\n❌ (C) 文中說車流噪音 tremendo（可怕），餐館並不安靜。\n📚 出處：閱讀測驗：正誤敘述比對",
@@ -1112,8 +1112,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "o": [
     "non è conosciuta in occidente nemmeno dagli appassionati di cinema.",
     "non ha una traduzione precisa in italiano.",
-    "indica un genere di film in cui il protagonista compie le sue imprese rispettandocomunque sempre la legge.",
-    "indica un genere di film in cui il protagonista compie le sue imprese al di fuori delsistema di valori di Confucio."
+    "indica un genere di film in cui il protagonista compie le sue imprese rispettando comunque sempre la legge.",
+    "indica un genere di film in cui il protagonista compie le sue imprese al di fuori del sistema di valori di Confucio."
    ],
    "a": 1,
    "exp": "✅ (B) 文中明言 wuxia pian 在義大利語裡 privo di una traduzione… che ne renda perfettamente il senso，只能勉強譯作「cinema di cappa e spada」。\n❌ (A) 文中說這個詞已成為影迷通用語，西方並非不知道。\n❌ (C) 文中說主角 mal tollera l'autorità costituita，難以容忍既有權威，並非事事守法。\n❌ (D) 文中說主角遵循自己的榮譽準則並尊重主要的儒家德行，不是脫離儒家價值。\n📚 出處：閱讀測驗：武俠片定義段落",

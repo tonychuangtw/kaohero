@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "在美國職能治療學會所出版的第三版uniform terminology中，提到感覺過程（SensoryProcessing） 是「解釋、處理感覺刺激（Interpreting sensory stimuli）之過程」，下列何者不被明列？",
+   "q": "在美國職能治療學會所出版的第三版uniform terminology中，提到感覺過程（Sensory Processing） 是「解釋、處理感覺刺激（Interpreting sensory stimuli）之過程」，下列何者不被明列？",
    "o": [
     "疼痛反應",
     "觸覺",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot6'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "依據Allen（1985）及Levy與Burns（2005）的描述，下列何者不是艾倫認知層級（Allen'sCognitive Level）所包含的要素之一？",
+   "q": "依據Allen（1985）及Levy與Burns（2005）的描述，下列何者不是艾倫認知層級（Allen's Cognitive Level）所包含的要素之一？",
    "o": [
     "注意力",
     "情緒控制",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Person-Environment-Occupation Model（PEO）、Person Environment OccupationalPerformance model（PEOP）與 Ecology of Human Performance model（EHP）等三個職能治療之生態模式，最大的差別在於下列何種核心概念？",
+   "q": "Person-Environment-Occupation Model（PEO）、Person Environment Occupational Performance model（PEOP）與 Ecology of Human Performance model（EHP）等三個職能治療之生態模式，最大的差別在於下列何種核心概念？",
    "o": [
     "與「人」（person）相關之概念",
     "與「環境」（environment）相關之概念",

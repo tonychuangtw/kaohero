@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "口服制酸懸液劑配方如下，其中 glycerin 最可能扮演何種角色？aluminum hydroxide compressed gel 163.4 gsorbitol solution 141.0 mLsyrup 46.5 mLglycerin 12.5 mLmethylparaben 0.45 gpropylparaben 0.15 gflavor qspurified water, to make 500.0 mL",
+   "q": "口服制酸懸液劑配方如下，其中 glycerin 最可能扮演何種角色？aluminum hydroxide compressed gel 163.4 g sorbitol solution 141.0 mL syrup 46.5 mLglycerin 12.5 mLmethylparaben 0.45 gpropylparaben 0.15 gflavor qspurified water, to make 500.0 mL",
    "o": [
     "wetting agent",
     "thickening agent",
@@ -1065,7 +1065,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "以 Child-Pugh score 進行肝功能評估時，其評估指標應包括下列那些項目？① international normalizedratio ②alanine aminotransferase/aspartate aminotransferase ③ascites ④bilirubin ⑤alkaline phosphatase",
+   "q": "以 Child-Pugh score 進行肝功能評估時，其評估指標應包括下列那些項目？① international normalized ratio ②alanine aminotransferase/aspartate aminotransferase ③ascites ④bilirubin ⑤alkaline phosphatase",
    "o": [
     "①②⑤",
     "②③④",

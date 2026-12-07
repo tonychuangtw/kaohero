@@ -135,7 +135,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c023'] = {
    "o": [
     "柯恩是一位典型的緊張理論犯罪學家",
     "其理論的基本論點認為，低階層青少年的犯罪行為，事實上是對中產階級文化和價值觀的一種反抗",
-    "其理論認為低階層小孩由於不能達到中產階級衡量尺度（middle-class measuring rods）, 內心產生衝突和挫折，而以街角小孩的角色（the corner boy role）、進取小孩的角色(the college boyrole )和偏差小孩(the delinquent boy role)的三種方式來解決",
+    "其理論認為低階層小孩由於不能達到中產階級衡量尺度（middle-class measuring rods）, 內心產生衝突和挫折，而以街角小孩的角色（the corner boy role）、進取小孩的角色(the college boy role )和偏差小孩(the delinquent boy role)的三種方式來解決",
     "柯恩認為青少年的犯罪副文化，只有 4 種特徵，包括具功利性（utilitarian） 、邪惡性（malicious）、負面性（negativistic）和獨特性（uniqueness）"
    ],
    "a": 3,
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c023'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "根據山普森（Sampson）與勞伯（Laub）的年齡逐級理論，理論核心提及所謂「轉折點」（TurningPoints）之概念，是指某些個體在成年後，因為某些特殊的生命事件，讓原本具有偏差行為傾向的個體脫離犯罪，下列何者不屬於該理論所強調的關鍵轉折點？",
+   "q": "根據山普森（Sampson）與勞伯（Laub）的年齡逐級理論，理論核心提及所謂「轉折點」（Turning Points）之概念，是指某些個體在成年後，因為某些特殊的生命事件，讓原本具有偏差行為傾向的個體脫離犯罪，下列何者不屬於該理論所強調的關鍵轉折點？",
    "o": [
     "個體進入青春期後，生理特徵的快速發育，使個體結束偏差行為念頭",
     "進入一段良好的的婚姻關係，為了家庭而不再涉入犯罪",

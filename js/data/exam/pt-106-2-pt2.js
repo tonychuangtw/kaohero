@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "某治療師負責管理物理治療所，舉凡大小事皆須依照「標準作業程序」（standard operation procedure,SOP）執行。這樣的管理方式，私下被其他員工戲稱為「SOP魔人」。「標準作業程序」的確立，屬於管理學中何項行政機能？",
+   "q": "某治療師負責管理物理治療所，舉凡大小事皆須依照「標準作業程序」（standard operation procedure, SOP）執行。這樣的管理方式，私下被其他員工戲稱為「SOP魔人」。「標準作業程序」的確立，屬於管理學中何項行政機能？",
    "o": [
     "指導",
     "內控",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "物理治療師於臨床執業遇到一預後相關臨床問題，搜尋實證資料發現有兩篇文獻結果不盡相同，他想透過評析（appraisal）了解那篇文獻是品質較高較可採信，請問下列何者為最佳建議搜尋評析工具（appraisaltool）的網站？",
+   "q": "物理治療師於臨床執業遇到一預後相關臨床問題，搜尋實證資料發現有兩篇文獻結果不盡相同，他想透過評析（appraisal）了解那篇文獻是品質較高較可採信，請問下列何者為最佳建議搜尋評析工具（appraisal tool）的網站？",
    "o": [
     "考科藍圖書館（Cochrane Library）",
     "牛津實證醫學中心（Oxford Center for Evidence-based Medicine）",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "呼吸系統生理功能可分三種︰換氣（ventilation）、肺循環（pulmonary circulation）、氣體交換（gasexchange），下列肺臟疾病相關敘述何者正確？",
+   "q": "呼吸系統生理功能可分三種︰換氣（ventilation）、肺循環（pulmonary circulation）、氣體交換（gas exchange），下列肺臟疾病相關敘述何者正確？",
    "o": [
     "依肺功能檢查評估換氣功能，其中forced expiratory volume in one second（FEV1）＜ 0.7表示有限制性肺病",
     "肺功能檢查若出現total lung capacity（TLC）減少，表示有阻塞性肺病",

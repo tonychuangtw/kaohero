@@ -936,7 +936,7 @@ window.APP_EXAM_PAPERS['vet-103-1-vet6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列那些胞子蟲（Sporozoa），可寄生在人類腸道完成繁殖？①Isospora bell ②Sarcocystisspp. ③Cryptosporidium spp. ④Toxoplasma spp.",
+   "q": "下列那些胞子蟲（Sporozoa），可寄生在人類腸道完成繁殖？①Isospora bell ②Sarcocystis spp. ③Cryptosporidium spp. ④Toxoplasma spp.",
    "o": [
     "①②③",
     "②③④",
@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['vet-103-1-vet6'] = {
    "o": [
     "食物本身就有毒素，如河豚毒",
     "細菌污染食物後，經增殖產生的毒素引起人中毒，如肉毒桿菌",
-    "細菌污染食物後，經人採食數個CFU細菌量，可引起非傷寒沙門氏菌症（Non-typhoidsalmonellosis）",
+    "細菌污染食物後，經人採食數個CFU細菌量，可引起非傷寒沙門氏菌症（Non-typhoid salmonellosis）",
     "食物本身就帶有病原而傳染的疾病，如旋毛蟲症"
    ],
    "a": 2

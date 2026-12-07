@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Lower-income consumers are struggling to pay their ＿＿＿ on time, reducing their spending andsearching for deals.",
+   "q": "Lower-income consumers are struggling to pay their ＿＿＿ on time, reducing their spending and searching for deals.",
    "o": [
     "accounts",
     "bills",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Given no ＿＿＿ on how to handle charging, Jeff found himself trying to use Tesla chargers for hisVolkswagen rental car, not initially realizing they would not work.",
+   "q": "Given no ＿＿＿ on how to handle charging, Jeff found himself trying to use Tesla chargers for his Volkswagen rental car, not initially realizing they would not work.",
    "o": [
     "abduction",
     "construction",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "More than 300 million children a year are ＿＿＿ of online sexual exploitation and abuse, accordingto the first global estimate of the scale of the problem published yesterday.",
+   "q": "More than 300 million children a year are ＿＿＿ of online sexual exploitation and abuse, according to the first global estimate of the scale of the problem published yesterday.",
    "o": [
     "contenders",
     "nominees",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Britain’s National Crime Agency ＿＿＿ an alert to hundreds of thousands of teachers, advising themto be aware of the threat their students might face.",
+   "q": "Britain’s National Crime Agency ＿＿＿ an alert to hundreds of thousands of teachers, advising them to be aware of the threat their students might face.",
    "o": [
     "chaired",
     "deducted",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "High power usage is the “Achilles’ heel” of AI applications, as power ＿＿＿ increases with thegreater computing power needed for new-generation AI chips.",
+   "q": "High power usage is the “Achilles’ heel” of AI applications, as power ＿＿＿ increases with the greater computing power needed for new-generation AI chips.",
    "o": [
     "combustion",
     "conduction",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Over the years, music technology has ＿＿＿ from records to cassette tapes to CDs to MP3s tostreaming, but this hasn’t caused the three-minute duration of pop songs to fall out of fashion.",
+   "q": "Over the years, music technology has ＿＿＿ from records to cassette tapes to CDs to MP3s to streaming, but this hasn’t caused the three-minute duration of pop songs to fall out of fashion.",
    "o": [
     "archived",
     "evolved",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Italy has placed a temporary ban on ChatGPT, a chatbot and ＿＿＿ assistant, over privacy concernsand has made plans to penalize the misuse of AI.",
+   "q": "Italy has placed a temporary ban on ChatGPT, a chatbot and ＿＿＿ assistant, over privacy concerns and has made plans to penalize the misuse of AI.",
    "o": [
     "vicious",
     "viral",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "The sad story he shared seemed to ＿＿＿ deeply with the audience. Almost everyone who heard thestory was left in tears.",
+   "q": "The sad story he shared seemed to ＿＿＿ deeply with the audience. Almost everyone who heard the story was left in tears.",
    "o": [
     "play",
     "comply",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Tiffany’s entire family perished in a severe car accident. Upon hearing the tragic news, Maryimmediately wrote her a heartfelt letter of ＿＿＿ to express her strong sympathy and support.",
+   "q": "Tiffany’s entire family perished in a severe car accident. Upon hearing the tragic news, Mary immediately wrote her a heartfelt letter of ＿＿＿ to express her strong sympathy and support.",
    "o": [
     "endorsement",
     "resignation",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "The ticket prices for this concert are considered ＿＿＿ . Most fans either can’t afford them or haveto settle for seats that are way far from the stage.",
+   "q": "The ticket prices for this concert are considered ＿＿＿ . Most fans either can’t afford them or have to settle for seats that are way far from the stage.",
    "o": [
     "reasonable",
     "competitive",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Animal rights activists protested against the merciless ＿＿＿ of animals for their fur and called forstricter regulations on the methods used to obtain it.",
+   "q": "Animal rights activists protested against the merciless ＿＿＿ of animals for their fur and called for stricter regulations on the methods used to obtain it.",
    "o": [
     "exchange",
     "training",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Completing her doctoral dissertation proved to be a ＿＿＿ process, requiring countless hours ofresearch, writing, discussing with her supervisor, and revisions.",
+   "q": "Completing her doctoral dissertation proved to be a ＿＿＿ process, requiring countless hours of research, writing, discussing with her supervisor, and revisions.",
    "o": [
     "detective",
     "formal",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Cancer is still the leading cause of death in Taiwan. According to the latest figure for 2024, cancerranked first for the 43rd consecutive year straight, ＿＿＿ 26% of just over 200,000 deaths.",
+   "q": "Cancer is still the leading cause of death in Taiwan. According to the latest figure for 2024, cancer ranked first for the 43rd consecutive year straight, ＿＿＿ 26% of just over 200,000 deaths.",
    "o": [
     "accounting for",
     "figuring out",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "It clearly wasn’t John’s fault, but the supervisor still called him over and scolded him harshly. Johnfelt very ＿＿＿ when he walked out of the office dejectedly.",
+   "q": "It clearly wasn’t John’s fault, but the supervisor still called him over and scolded him harshly. John felt very ＿＿＿ when he walked out of the office dejectedly.",
    "o": [
     "pleased",
     "guilty",
@@ -586,10 +586,10 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "type": "single",
    "q": "Overall, what is the author’s view on goblin mode?",
    "o": [
-    "To avoid being overwhelmed by a highly competitive society, we should always keep thismode activated.",
-    "Social norms can guide us in the right direction on our life journey, and we should unreservedlyembrace them.",
-    "Humans can’t avoid social expectations, but we must defend our autonomy and not be controlledby others.",
-    "Balancing personal autonomy with social norms is crucial to avoid unforeseen harms and achievewell-being."
+    "To avoid being overwhelmed by a highly competitive society, we should always keep this mode activated.",
+    "Social norms can guide us in the right direction on our life journey, and we should unreservedly embrace them.",
+    "Humans can’t avoid social expectations, but we must defend our autonomy and not be controlled by others.",
+    "Balancing personal autonomy with social norms is crucial to avoid unforeseen harms and achieve well-being."
    ],
    "psg": "Goblin mode is a concept that has gained significant attention in recent years, particularly in the aftermath of the COVID-19 pandemic. During the coronavirus lockdown, going into goblin mode refers to enjoying being stuck at home with minimal social contacts. With the progression of the pandemic, this term gradually evolved. It eventually came to refer to a state of being where individuals embrace a more unapologetic and self-indulgent way of living, often showing no deference to societal expectations and norms. One of the primary strengths of goblin mode is that it can serve as a form of self-care and a way to recharge. In a world that often demands constant productivity, success, and the presentation of a perfect version of oneself, goblin mode can be a liberating experience. It allows individuals to embrace their “inner goblin” and engage in activities that bring them comfort and pleasure, without the pressure to conform to societal expectations. However, the weakness of goblin mode as a way of life are also significant. While embracing one’s inner goblin can be a form of self-care, it can also lead to unhealthy habits, seclusion, alienation and a lack of self-improvement. Completely rejecting societal norms and expectations can have negative consequences, such as development of addictions, poor holistic health, and strained relationships. In conclusion, goblin mode is a complex concept that reflects the stiff challenges and unrelenting pressures of modern life. While it can serve a form of self-care, it is important to strike a balance instead of completely breaking from societal norms. Embracing goblin mode in moderation can be a healthy way to recharge and reconnect with oneself, but it should not become a permanent way of life.",
    "a": 3,

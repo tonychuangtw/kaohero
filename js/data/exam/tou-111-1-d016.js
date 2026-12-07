@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Pergerakan keluar negara di Malaysia kini masih tidak lagi ＿＿＿ kecuali bagi urusan-urusantertentu.",
+   "q": "Pergerakan keluar negara di Malaysia kini masih tidak lagi ＿＿＿ kecuali bagi urusan-urusan tertentu.",
    "o": [
     "diadakan",
     "dibetulkan",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "utama untuk menyediakan kuih ini ialah telur ayam, gula pasir, tepung gandum dan sedikitminyak masak.",
+   "q": "utama untuk menyediakan kuih ini ialah telur ayam, gula pasir, tepung gandum dan sedikit minyak masak.",
    "o": [
     "Bahagian-bahagian",
     "Bahan-bahan",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Tiket bas ekspres untuk pulang ke kampungnya di Taoyuan telah habis dijual. ＿＿＿ , Ting Yi cubauntuk mendapatkan tiket kereta api pula.",
+   "q": "Tiket bas ekspres untuk pulang ke kampungnya di Taoyuan telah habis dijual. ＿＿＿ , Ting Yi cuba untuk mendapatkan tiket kereta api pula.",
    "o": [
     "Tambahan pula",
     "Hal ini demikian kerana",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Jualan kenderaan pada Januari 2022 ＿＿＿ sebanyak 3 peratus berbanding bulan yang sama tahunlepas.",
+   "q": "Jualan kenderaan pada Januari 2022 ＿＿＿ sebanyak 3 peratus berbanding bulan yang sama tahun lepas.",
    "o": [
     "merosak",
     "merosot",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Pihak ＿＿＿ menawarkan hadiah yang lumayan untuk pemenang pertandingan ini, iaitu wang tunaiberserta lawatan ke Malaysia.",
+   "q": "Pihak ＿＿＿ menawarkan hadiah yang lumayan untuk pemenang pertandingan ini, iaitu wang tunai berserta lawatan ke Malaysia.",
    "o": [
     "anjuran",
     "penganjur",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Pengurus kilang membawa kami ke bilik tetamu untuk mendengar ＿＿＿ ringkas tentang caramenghasilkan batik.",
+   "q": "Pengurus kilang membawa kami ke bilik tetamu untuk mendengar ＿＿＿ ringkas tentang cara menghasilkan batik.",
    "o": [
     "alamat",
     "matlamat",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Pihak swasta haruslah bekerjasama dengan pihak kerajaan dalam sektor pelancongan.Perkataan yang sama makna dengan bekerjasama ialah:",
+   "q": "Pihak swasta haruslah bekerjasama dengan pihak kerajaan dalam sektor pelancongan. Perkataan yang sama makna dengan bekerjasama ialah:",
    "o": [
     "terus-menerus",
     "berganding bahu",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Fasih dalam pelbagai bahasa membawa kebaikan ＿＿＿ para pelajar untuk lebih mudahmelanjutkan pelajaran ＿＿＿ peringkat yang lebih tinggi.",
+   "q": "Fasih dalam pelbagai bahasa membawa kebaikan ＿＿＿ para pelajar untuk lebih mudah melanjutkan pelajaran ＿＿＿ peringkat yang lebih tinggi.",
    "o": [
     "…ke...kepada",
     "…kepada…ke",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Kemudahan tempat membeli-belah dan kawasan ＿＿＿ harus disediakan untuk menampungkeperluan pelancong luar negara.",
+   "q": "Kemudahan tempat membeli-belah dan kawasan ＿＿＿ harus disediakan untuk menampung keperluan pelancong luar negara.",
    "o": [
     "bebas cukai",
     "tanpa cukai",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Karya lukisan ini telah menghalang kampung ini daripada terbongkar ＿＿＿ menyelamatkan danmemelihara sejarah kampung ini.",
+   "q": "Karya lukisan ini telah menghalang kampung ini daripada terbongkar ＿＿＿ menyelamatkan dan memelihara sejarah kampung ini.",
    "o": [
     "sekaligus",
     "setidaknya",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Taman pergunungan Yushan yang meliputi ＿＿＿ 103,121 hektar juga dikenali sebagai syurgauntuk pendaki gunung.",
+   "q": "Taman pergunungan Yushan yang meliputi ＿＿＿ 103,121 hektar juga dikenali sebagai syurga untuk pendaki gunung.",
    "o": [
     "sekali-kali",
     "sekaligus",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Dengan banyak aktiviti luar yang ditawarkan, anda boleh menerokai hutan, ＿＿＿ di sungai danberkhemah di tengah-tengah hutan sambil menikmati pemandangan yang ＿＿＿ .",
+   "q": "Dengan banyak aktiviti luar yang ditawarkan, anda boleh menerokai hutan, ＿＿＿ di sungai dan berkhemah di tengah-tengah hutan sambil menikmati pemandangan yang ＿＿＿ .",
    "o": [
     "bekerjasama…kurang indah",
     "mencari rezeki…menarik",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Sebagai seorang pemandu pelancong, anda semestinya ＿＿＿ sikap profesionalisme dan memberikomitmen yang ＿＿＿ .",
+   "q": "Sebagai seorang pemandu pelancong, anda semestinya ＿＿＿ sikap profesionalisme dan memberi komitmen yang ＿＿＿ .",
    "o": [
     "menjaga…penting",
     "mengetahui…cemas",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Saya menuliskan semua ＿＿＿ seperti polis, bomba, ambulans, pengendalian pelancongan dansebagainya di sini.",
+   "q": "Saya menuliskan semua ＿＿＿ seperti polis, bomba, ambulans, pengendalian pelancongan dan sebagainya di sini.",
    "o": [
     "perjanjian",
     "talian kecemasan",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Aktiviti pelancongan ＿＿＿ pertumbuhan ekonomi dunia serta memberi kesan positif terhadappendapatan dan ＿＿＿ .",
+   "q": "Aktiviti pelancongan ＿＿＿ pertumbuhan ekonomi dunia serta memberi kesan positif terhadap pendapatan dan ＿＿＿ .",
    "o": [
     "meningkatkan…habitat binatang liar",
     "menggalakkan…peluang pekerjaan",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Banyak muzium nasional di Taiwan ＿＿＿ perkhidmatan pemandu pelancong dalam beranekabahasa secara ＿＿＿ .",
+   "q": "Banyak muzium nasional di Taiwan ＿＿＿ perkhidmatan pemandu pelancong dalam beraneka bahasa secara ＿＿＿ .",
    "o": [
     "menerima…bantuan",
     "menggalakkan…berharga",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Untuk ＿＿＿ , orang ramai boleh ＿＿＿ akaun sosial rasminya sama ada laman Facebook atauInstagram selain e-mel kepada pihak berkuasa.",
+   "q": "Untuk ＿＿＿ , orang ramai boleh ＿＿＿ akaun sosial rasminya sama ada laman Facebook atau Instagram selain e-mel kepada pihak berkuasa.",
    "o": [
     "hari berkenaan…merancang daripada",
     "maklumat lanjut…berhubung menerusi",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Tiada ＿＿＿ dikumpul semasa pengunjung melayari laman web rasmi kami kecuali maklumatyang ＿＿＿ oleh anda melalui e-mel.",
+   "q": "Tiada ＿＿＿ dikumpul semasa pengunjung melayari laman web rasmi kami kecuali maklumat yang ＿＿＿ oleh anda melalui e-mel.",
    "o": [
     "jawapan betul…ditimbang",
     "maklum balas…diambil alih",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Tiga pakej lawatan berpandu iaitu “Taipei Sightseeing Tour”, “Tainan Panaromic Tour” dan“Pingtung Saturday Fun” yang akan ＿＿＿ pada akhir bulan ini, dijangka akan ＿＿＿ lagi sektorpelancongan di seluruh Taiwan.",
+   "q": "Tiga pakej lawatan berpandu iaitu “Taipei Sightseeing Tour”, “Tainan Panaromic Tour” dan “Pingtung Saturday Fun” yang akan ＿＿＿ pada akhir bulan ini, dijangka akan ＿＿＿ lagi sektorpelancongan di seluruh Taiwan.",
    "o": [
     "dilancarkan…menyemarakkan",
     "diluncurkan…membakar",
@@ -1028,7 +1028,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Antara lokasi pelancongan berikut yang manakah bukan tempat pelancongan yang terletak di pusatbandar Taichung?",
+   "q": "Antara lokasi pelancongan berikut yang manakah bukan tempat pelancongan yang terletak di pusat bandar Taichung?",
    "o": [
     "Muzium Sains Semula Jadi Negara",
     "Muzium Seni Halus Negara Taiwan",
@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Menurut petikan di atas, apakah faktor yang paling penting untuk mengembangkan pasaranpelancongan?",
+   "q": "Menurut petikan di atas, apakah faktor yang paling penting untuk mengembangkan pasaran pelancongan?",
    "o": [
     "pengurusan organisasi yang baik",
     "destinasi pelancongan yang menarik",

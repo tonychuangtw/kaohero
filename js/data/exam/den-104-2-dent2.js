@@ -23,7 +23,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent2'] = {
    "o": [
     "牙釉珠（enamel pearls）最常見於下顎大臼齒",
     "齒頸部牙釉突（cervical enamel extension）之發生率上顎大臼齒多於下顎大臼齒",
-    "齒頸部牙釉突（cervical enamel extension）常造成頰側雙叉囊腫（buccal bifurcationcysts）",
+    "齒頸部牙釉突（cervical enamel extension）常造成頰側雙叉囊腫（buccal bifurcation cysts）",
     "牙釉珠（enamel pearls）和齒頸部牙釉突（cervical enamel extension）與該部位牙周病之形成無關"
    ],
    "a": 2,
@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何種口腔癌前病變（precancerous lesions）之惡性轉變能力（malignant transformationpotential）最高？",
+   "q": "下列何種口腔癌前病變（precancerous lesions）之惡性轉變能力（malignant transformation potential）最高？",
    "o": [
     "增生性疣狀白斑（proliferative verrucous leukoplakia）",
     "紅白斑（erythroleukoplakia）",
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "纖維性發育不良（fibrous dysplasia）的病人，病理切片上各項變化如何？①纖維基質（fibrous stroma） ②織網骨（woven bone） ③夾膜（capsule） ④骨化生（bonemetaplasia）",
+   "q": "纖維性發育不良（fibrous dysplasia）的病人，病理切片上各項變化如何？①纖維基質（fibrous stroma） ②織網骨（woven bone） ③夾膜（capsule） ④骨化生（bone metaplasia）",
    "o": [
     "①存在 ②存在 ③存在 ④存在",
     "①不存在 ②存在 ③存在 ④不存在",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "18歲男病患，於臨床上出現明顯的腸胃病變，如腸絞痛、腹瀉。口腔黏膜出現鵝卵石樣（cobble stone appearance）變化，且有一明顯線樣的潰瘍在頰側前庭區（buccalvestibule）。切片檢查發現此病變呈現肉芽腫性發炎（granulomatous inflammation）。則此病變最可能為下列何者？",
+   "q": "18歲男病患，於臨床上出現明顯的腸胃病變，如腸絞痛、腹瀉。口腔黏膜出現鵝卵石樣（cobble stone appearance）變化，且有一明顯線樣的潰瘍在頰側前庭區（buccal vestibule）。切片檢查發現此病變呈現肉芽腫性發炎（granulomatous inflammation）。則此病變最可能為下列何者？",
    "o": [
     "結核病（tuberculosis）",
     "第三級梅毒（tertiary syphilis）",
@@ -807,7 +807,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "一位25歲男性病患，被診斷得到了愛滋病（acquired immunodeficiency syndrome,AIDS），其口內出現白色斑點及潰爛。下列何者最有可能引起此病患的口腔病變？",
+   "q": "一位25歲男性病患，被診斷得到了愛滋病（acquired immunodeficiency syndrome, AIDS），其口內出現白色斑點及潰爛。下列何者最有可能引起此病患的口腔病變？",
    "o": [
     "Candida species",
     "Cryptococcus species",
@@ -849,7 +849,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "口腔的鏈球菌（oral streptococcus）中，下列何者會製造免疫球蛋白A蛋白分解酶（IgAprotease）？",
+   "q": "口腔的鏈球菌（oral streptococcus）中，下列何者會製造免疫球蛋白A蛋白分解酶（IgA protease）？",
    "o": [
     "Streptococcus faecalis",
     "Streptococcus mitis",
@@ -905,7 +905,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "為了減少牙科治療椅供水線（dental water system）的細菌感染，American DentalAssociation（ADA）建議在治療一個病人結束之後，下一個病人開始以前須讓水流至少多久？",
+   "q": "為了減少牙科治療椅供水線（dental water system）的細菌感染，American Dental Association（ADA）建議在治療一個病人結束之後，下一個病人開始以前須讓水流至少多久？",
    "o": [
     "1～5 秒",
     "6～10秒",
@@ -1003,7 +1003,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗血小板凝集藥物，其作用機轉為直接抑制glycoprotein IIb/IIIa complexreceptors？",
+   "q": "下列何種抗血小板凝集藥物，其作用機轉為直接抑制glycoprotein IIb/IIIa complex receptors？",
    "o": [
     "Aspirin",
     "Abciximab",

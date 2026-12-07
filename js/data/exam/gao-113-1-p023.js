@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {unsigned int c1=0x3a, c2=0xb7, c3=0x69;cout<< (c1&c2|c3) <<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {unsigned int c1=0x3a, c2=0xb7, c3=0x69;cout<< (c1&c2|c3) <<endl; return 0;}",
    "o": [
     "53",
     "79",

@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psya001'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "根據Walter Mischel與Yuichi Shoda所提出的「認知情感處理系統（cognitive-affectiveprocessing system, CAPS）」觀點，下列何者最能描述人格與情境之交互作用？",
+   "q": "根據Walter Mischel與Yuichi Shoda所提出的「認知情感處理系統（cognitive-affective processing system, CAPS）」觀點，下列何者最能描述人格與情境之交互作用？",
    "o": [
     "人格決定行為，因此相同的人在所有情境中都會展現高度一致的反應",
     "行為完全由情境決定，人格差異對行為的預測力極低",

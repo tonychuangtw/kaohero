@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於美國風濕疾病學會（American College of Rheumatology）所提出之謝格連氏症候群（Sjogrensyndrome）診斷條件？",
+   "q": "下列何者不屬於美國風濕疾病學會（American College of Rheumatology）所提出之謝格連氏症候群（Sjogren syndrome）診斷條件？",
    "o": [
     "抗Ro（SS-A）自體抗體或抗 La（SS-B）自體抗體其中之一陽性或兩者皆陽性",
     "風濕因子（rheumatoid factor）陽性且抗核抗體（anti-nuclear antibody）效價大於或等於1:320",
@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent2'] = {
    "type": "single",
    "q": "關於造釉細胞纖維瘤（ameloblastic fibroma）的敘述，下列何者錯誤？",
    "o": [
-    "依據腫瘤細胞來源，造釉細胞纖維瘤應該屬於混合齒源上皮／間質細胞性齒源性腫瘤（mixed odontogenictumor）",
+    "依據腫瘤細胞來源，造釉細胞纖維瘤應該屬於混合齒源上皮／間質細胞性齒源性腫瘤（mixed odontogenic tumor）",
     "患者以50歲以上男性為主，占所有病患的90%",
     "70%左右的病例發生於下顎後牙區（posterior mandible）",
     "造釉細胞纖維瘤的間葉組織部分，組織學形態類似發育中的牙乳頭（developing dental papilla）"
@@ -296,7 +296,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent2'] = {
     "根據分子生物學的研究，該腫瘤可見ETV-6基因重組（gene rearrangement）的現象",
     "患者年紀相當廣泛，但極少發生於50歲以上的患者",
     "接近百分之八十的病例發生於上顎",
-    "可藉由類澱粉染色（amyloid stain）的結果與鈣化上皮齒源腫瘤的亮細胞變異型（clear cell variant of thecalcifying epithelial odontogenic tumor）區分"
+    "可藉由類澱粉染色（amyloid stain）的結果與鈣化上皮齒源腫瘤的亮細胞變異型（clear cell variant of the calcifying epithelial odontogenic tumor）區分"
    ],
    "a": 3,
    "exp": "✅ (D) 鈣化上皮齒源腫瘤的亮細胞變異型會產生類澱粉沉積（剛果紅染色陽性、偏光下呈蘋果綠），亮細胞齒源性癌則沒有——類澱粉染色因此成為兩者最實用的鑑別工具。\n❌ (A) 它的特徵性分子變化是 EWSR1-ATF1 基因融合，不是 ETV6 重組。\n❌ (B) 它反而好發於中老年（50 歲以上）女性。\n❌ (C) 約八成發生在「下顎」而非上顎。\n📚 出處：WHO Classification of Head and Neck Tumours；Neville, 4th ed.（Clear cell odontogenic carcinoma）。"

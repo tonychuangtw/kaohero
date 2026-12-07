@@ -1006,7 +1006,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt1'] = {
     "膝關節的內外轉角度與膝關節的屈曲與伸直有關",
     "在支撐期，膝關節都是處於內轉的位置",
     "在支撐末期（terminal stance）與擺盪前期（pre-swing），腳踝蹠屈約15°",
-    "在承重反應期（loading response）與站立中期（midstance）期間，距下關節（subtalarjoint）約有4°至6°的外翻（eversion）"
+    "在承重反應期（loading response）與站立中期（midstance）期間，距下關節（subtalar joint）約有4°至6°的外翻（eversion）"
    ],
    "a": 1,
    "exp": "✅ (B) 支撐期膝關節並非全程處於內轉位置；膝關節在步態中會有脛骨相對股骨的轉動（screw-home mechanism），支撐期早期偏向內轉、後期轉為外轉，故敘述錯誤。\n❌ (A) 膝關節內外轉與屈曲伸展相關，係因鎖定機制（screw-home mechanism）所致，敘述正確。\n❌ (C) 支撐末期與擺盪前期踝關節蹠屈約 15°，為正常步態表現，敘述正確。\n❌ (D) 承重反應期與站立中期距下關節約有 4～6° 外翻，屬正常範圍，敘述正確。\n📚 出處：Perry, Gait Analysis: Normal and Pathological Function，膝與踝關節步態章節"

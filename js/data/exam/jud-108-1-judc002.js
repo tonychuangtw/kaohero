@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['jud-108-1-judc002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Students should avoid ＿＿＿ while watching television because a majority of research indicates that silence isbest for study.",
+   "q": "Students should avoid ＿＿＿ while watching television because a majority of research indicates that silence is best for study.",
    "o": [
     "study",
     "studying",

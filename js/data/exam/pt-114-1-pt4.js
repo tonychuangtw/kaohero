@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pt-114-1-pt4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "一位50歲左腦缺血性腦中風個案，中風急性期時之美國國家衛生院腦中風評估表（NationalInstitutes of Health Stroke Scale）得分為2分。病患在中風1週後患側手功能恢復相當良好，能用患側手拿筷子夾菜吃飯。中風1週後，當個案在執行患側手拇指腹對食指指腹捏執（palmarpinch）的精細動作時，最可能呈現的腦部活化型態特徵為何？",
+   "q": "一位50歲左腦缺血性腦中風個案，中風急性期時之美國國家衛生院腦中風評估表（National Institutes of Health Stroke Scale）得分為2分。病患在中風1週後患側手功能恢復相當良好，能用患側手拿筷子夾菜吃飯。中風1週後，當個案在執行患側手拇指腹對食指指腹捏執（palmar pinch）的精細動作時，最可能呈現的腦部活化型態特徵為何？",
    "o": [
     "兩側大腦主要（primary）運動與感覺皮質區同時大量活化",
     "兩側大腦輔助動作皮質區（supplementary motor areas）同時大量活化",
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['pt-114-1-pt4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "一位被診斷為左側前庭神經炎的患者，在發作後4週進行前庭復健前評估測試，下列那幾項測試有可能為陽性？①水平追視（horizontal pursuit） ②水平掃視（horizontal saccade） ③搖頭誘發眼震測試（head-shaking induced nystagmus test） ④動態視覺敏銳度測試（dynamic visualacuity test） ⑤豪派－狄克測試（Hallpike-Dix test）",
+   "q": "一位被診斷為左側前庭神經炎的患者，在發作後4週進行前庭復健前評估測試，下列那幾項測試有可能為陽性？①水平追視（horizontal pursuit） ②水平掃視（horizontal saccade） ③搖頭誘發眼震測試（head-shaking induced nystagmus test） ④動態視覺敏銳度測試（dynamic visual acuity test） ⑤豪派－狄克測試（Hallpike-Dix test）",
    "o": [
     "①②",
     "③④",

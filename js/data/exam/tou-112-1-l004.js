@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Please remain ＿＿＿ until the “fasten seat belt” sign is switched off and the aircraft has come to acomplete stop.",
+   "q": "Please remain ＿＿＿ until the “fasten seat belt” sign is switched off and the aircraft has come to a complete stop.",
    "o": [
     "sat",
     "seat",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Normally, checked baggage will be delivered to the ＿＿＿ after the flight arrives depending on thepriority and the position of baggage.",
+   "q": "Normally, checked baggage will be delivered to the ＿＿＿ after the flight arrives depending on the priority and the position of baggage.",
    "o": [
     "carousel",
     "ferris wheel",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Some hotel loyalty programs award elite members ＿＿＿ benefits after staying a certain number ofnights.",
+   "q": "Some hotel loyalty programs award elite members ＿＿＿ benefits after staying a certain number of nights.",
    "o": [
     "degrade",
     "downgrade",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Airline ＿＿＿ programs are designed to encourage customers to collect points which may then beexchanged for air travel rewards.",
+   "q": "Airline ＿＿＿ programs are designed to encourage customers to collect points which may then be exchanged for air travel rewards.",
    "o": [
     "faithlessness",
     "mileage",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Some prescription medications are ＿＿＿ in Taiwan. Authorities may jail or fine you if you havethem.",
+   "q": "Some prescription medications are ＿＿＿ in Taiwan. Authorities may jail or fine you if you have them.",
    "o": [
     "illegal",
     "lawful",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "The water in Sun Moon Lake is green and clear, ＿＿＿ the images of surrounding mountains andserene landscape.",
+   "q": "The water in Sun Moon Lake is green and clear, ＿＿＿ the images of surrounding mountains and serene landscape.",
    "o": [
     "absorbing",
     "devouring",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Effective from October 13, 2022, Taiwan has ＿＿＿ the quarantine requirement for all arrivals, soarriving travelers will no longer be required to quarantine.",
+   "q": "Effective from October 13, 2022, Taiwan has ＿＿＿ the quarantine requirement for all arrivals, so arriving travelers will no longer be required to quarantine.",
    "o": [
     "announced",
     "declared",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Foreigners with a ＿＿＿ passport/travel document and whose stay in R.O.C does not exceed aperiod of 183 days are eligible to apply for a tax refund.",
+   "q": "Foreigners with a ＿＿＿ passport/travel document and whose stay in R.O.C does not exceed a period of 183 days are eligible to apply for a tax refund.",
    "o": [
     "null",
     "revoked",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Muslim visitors to Taiwan will also find many restaurants and other ＿＿＿ available to cater totheir dietary and religious needs.",
+   "q": "Muslim visitors to Taiwan will also find many restaurants and other ＿＿＿ available to cater to their dietary and religious needs.",
    "o": [
     "facilities",
     "instruments",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Many Taipei’s patisseries offer ＿＿＿ dessert options designed to intrigue both Eastern andWestern palates.",
+   "q": "Many Taipei’s patisseries offer ＿＿＿ dessert options designed to intrigue both Eastern and Western palates.",
    "o": [
     "stale",
     "fiasco",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The online food delivery industry has a special relationship with users in a three-way structure thatincludes consumers, restaurants, and ＿＿＿ .",
+   "q": "The online food delivery industry has a special relationship with users in a three-way structure that includes consumers, restaurants, and ＿＿＿ .",
    "o": [
     "clerks",
     "conductors",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Besides your passport, the ground staff also needs to check your COVID-19 ＿＿＿ card during thecheck-in.",
+   "q": "Besides your passport, the ground staff also needs to check your COVID-19 ＿＿＿ card during the check-in.",
    "o": [
     "variety",
     "virus",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A: I feel dizzy and I am about to vomit. B: Are you OK? Here is the ＿＿＿ bag, right in front ofyour seat pocket.",
+   "q": "A: I feel dizzy and I am about to vomit. B: Are you OK? Here is the ＿＿＿ bag, right in front of your seat pocket.",
    "o": [
     "doggie",
     "airsickness",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Changing money at the airport is convenient to get local ＿＿＿ , but you may be charged someservice fees.",
+   "q": "Changing money at the airport is convenient to get local ＿＿＿ , but you may be charged some service fees.",
    "o": [
     "residence",
     "currency",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "The immigration officers will ask you to look at the camera. Also, you have to press the buttons toleave your ＿＿＿ .",
+   "q": "The immigration officers will ask you to look at the camera. Also, you have to press the buttons to leave your ＿＿＿ .",
    "o": [
     "message",
     "numbers",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A: Hello. I would like to stay for two nights. Is there any ＿＿＿ today? B: Yes, we have a standardtwin room available.",
+   "q": "A: Hello. I would like to stay for two nights. Is there any ＿＿＿ today? B: Yes, we have a standard twin room available.",
    "o": [
     "registration",
     "brochure",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A: Is it possible to book an opera ticket and a local tour for me? B: Sure. The ＿＿＿ service in ourhotel can help.",
+   "q": "A: Is it possible to book an opera ticket and a local tour for me? B: Sure. The ＿＿＿ service in our hotel can help.",
    "o": [
     "housekeeping",
     "postal",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "It is relaxing to sit in this café and hang ＿＿＿ with my friends a bit. We can enjoy the riversideview and have a chat.",
+   "q": "It is relaxing to sit in this café and hang ＿＿＿ with my friends a bit. We can enjoy the riverside view and have a chat.",
    "o": [
     "in",
     "out",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "A: The meal is so satisfying. B: I think so. Let me get the ＿＿＿ . It is on me today. You always helpme a lot. A: Thanks.",
+   "q": "A: The meal is so satisfying. B: I think so. Let me get the ＿＿＿ . It is on me today. You always help me a lot. A: Thanks.",
    "o": [
     "bill",
     "menu",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "I am afraid that part of the highway to the airport is under construction, so you may need to takea ＿＿＿ .",
+   "q": "I am afraid that part of the highway to the airport is under construction, so you may need to take a ＿＿＿ .",
    "o": [
     "look",
     "glance",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Instead of driving a long way for vacation, we had a ＿＿＿ , visiting the local museums and stayingin a hotel nearby.",
+   "q": "Instead of driving a long way for vacation, we had a ＿＿＿ , visiting the local museums and staying in a hotel nearby.",
    "o": [
     "pullover",
     "protection",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "A: This red blouse is too ＿＿＿ . Do you have a smaller one to try? B: Yes. Here you are. The fittingroom is right there.",
+   "q": "A: This red blouse is too ＿＿＿ . Do you have a smaller one to try? B: Yes. Here you are. The fitting room is right there.",
    "o": [
     "stock",
     "loose",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Excuse me, could you show me how to make a ＿＿＿ long-distance call from San Diego to NewYork?",
+   "q": "Excuse me, could you show me how to make a ＿＿＿ long-distance call from San Diego to New York?",
    "o": [
     "state",
     "domestic",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "A: I am hungry and want to grab some food. B: Try this ＿＿＿ number 1-800-522-5942 for BurgerHot to order a meal.",
+   "q": "A: I am hungry and want to grab some food. B: Try this ＿＿＿ number 1-800-522-5942 for Burger Hot to order a meal.",
    "o": [
     "personal",
     "public",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "My ＿＿＿ was sprained, so walking was quite hard. I think I may need a wheelchair for assistanceat the airport.",
+   "q": "My ＿＿＿ was sprained, so walking was quite hard. I think I may need a wheelchair for assistance at the airport.",
    "o": [
     "stomach",
     "ankle",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "A: I would like to report a ＿＿＿ . My wallet was gone. B: I see. Please calm down and tell me whathappened.",
+   "q": "A: I would like to report a ＿＿＿ . My wallet was gone. B: I see. Please calm down and tell me what happened.",
    "o": [
     "rob",
     "theft",

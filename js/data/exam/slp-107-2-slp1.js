@@ -35,7 +35,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
    "type": "single",
    "q": "人體呼吸涉及不同的肺容量（lung capacities）和肺容積（lung volumes），下列相關的敘述何者錯誤？",
    "o": [
-    "肺活量（vital capacity）＝吸氣儲備容積（inspiratory reserve volume）＋呼氣儲備容積（expiratory reservevolume）＋潮氣容積（tidal volume）",
+    "肺活量（vital capacity）＝吸氣儲備容積（inspiratory reserve volume）＋呼氣儲備容積（expiratory reserve volume）＋潮氣容積（tidal volume）",
     "吸氣容量（inspiratory capacity）＝吸氣儲備容積＋潮氣容積",
     "功能肺餘容量（functional residual capacity）＝潮氣容積＋呼氣儲備容積＋肺餘容積（residual volume）",
     "肺總容量（total lung capacity）＝肺活量＋肺餘容積"
@@ -465,7 +465,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "何處受損會造成運動機能亢進（hyperkinesia），例如不隨意的動作「手足舞蹈徐動症」（Huntington’schorea）？",
+   "q": "何處受損會造成運動機能亢進（hyperkinesia），例如不隨意的動作「手足舞蹈徐動症」（Huntington’s chorea）？",
    "o": [
     "前運動皮質（premotor cortex）",
     "布洛卡區（Broca’s area）",

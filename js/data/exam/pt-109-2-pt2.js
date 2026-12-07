@@ -909,9 +909,9 @@ window.APP_EXAM_PAPERS['pt-109-2-pt2'] = {
    "type": "single",
    "q": "張先生62歲，為不規律服藥的糖尿病病人，心跳規律，曾有心肌梗塞及腦中風病史，因半身不遂進行復健治療。在進行復健治療中突然覺得頭昏胸悶、呼吸急促，立即不省人事，當下脈搏微弱血壓測不到；心電圖檢查結果如下。張先生應優先接受下列何種處置？",
    "o": [
-    "可能為急性心肌梗塞併發心室顫動（ventricular fibrillation），給予同步體外心臟電擊（synchronized DCshock）200J",
+    "可能為急性心肌梗塞併發心室顫動（ventricular fibrillation），給予同步體外心臟電擊（synchronized DC shock）200J",
     "可能為急性腦幹中風併發心室顫動（ventricular fibrillation），給予氣管插管併體外心臟按摩",
-    "可能為急性心肌梗塞併發心室頻脈（ventricular tachycardia），給予非同步體外心臟電擊（un-synchronizedDC shock）200J",
+    "可能為急性心肌梗塞併發心室頻脈（ventricular tachycardia），給予非同步體外心臟電擊（un-synchronized DC shock）200J",
     "可能為急性大腦出血壓迫腦幹併發心室頻脈（ventricular tachycardia），給予氣管插管併降腦壓劑治療"
    ],
    "a": 2,
@@ -1019,7 +1019,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "大型病例對照研究結果顯示，對照個案之中，高量比適量攝取高脂肪食物之勝算（odds）為0.5；乳癌病患之中，高量比適量攝取高脂肪食物之勝算為1.5。則高量比適量攝取高脂肪食物罹患乳癌之相對危險性（relativerisk）的估計為何？",
+   "q": "大型病例對照研究結果顯示，對照個案之中，高量比適量攝取高脂肪食物之勝算（odds）為0.5；乳癌病患之中，高量比適量攝取高脂肪食物之勝算為1.5。則高量比適量攝取高脂肪食物罹患乳癌之相對危險性（relative risk）的估計為何？",
    "o": [
     "0.3",
     "0.5",

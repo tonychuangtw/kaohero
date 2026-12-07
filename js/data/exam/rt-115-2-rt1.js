@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "50 歲女性（過去病史為 asthma），因車禍大腿骨骨折，且合併呼吸窘迫（respiratory distress）入院，病人呼吸急促且每分鐘通氣量（minute ventilation）高達 20 L/min，呼吸治療師緊急抽取 arterial bloodgas 後測得 PaCO2＝40 mm Hg，此時 PaCO2 仍處在正常範圍最可能的原因為何？",
+   "q": "50 歲女性（過去病史為 asthma），因車禍大腿骨骨折，且合併呼吸窘迫（respiratory distress）入院，病人呼吸急促且每分鐘通氣量（minute ventilation）高達 20 L/min，呼吸治療師緊急抽取 arterial blood gas 後測得 PaCO2＝40 mm Hg，此時 PaCO2 仍處在正常範圍最可能的原因為何？",
    "o": [
     "發燒（fever）",
     "藥物過量（drug overdose）",
@@ -774,7 +774,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "第一度房室傳導阻滯（first-degree atrioventricular block）是指心電圖波形中 PR interval 延長，PRinterval 是指心電圖波形的那一區間？",
+   "q": "第一度房室傳導阻滯（first-degree atrioventricular block）是指心電圖波形中 PR interval 延長，PR interval 是指心電圖波形的那一區間？",
    "o": [
     "a 至 e",
     "a 至 d",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Theophylline 若過量可能會有嚴重的副作用，所以在 COPD 的病人臨床上治療的血液濃度（therapeuticserum concentration）一般建議控制在那個範圍（mcg/mL）？",
+   "q": "Theophylline 若過量可能會有嚴重的副作用，所以在 COPD 的病人臨床上治療的血液濃度（therapeutic serum concentration）一般建議控制在那個範圍（mcg/mL）？",
    "o": [
     "1～3",
     "5～10",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "A Taiwan, si celebra nel settimo mese lunare il mese ＿＿＿ nel quale è meglioevitare il trasloco, nuoto ed uscire di casa in piena notte.",
+   "q": "A Taiwan, si celebra nel settimo mese lunare il mese ＿＿＿ nel quale è meglio evitare il trasloco, nuoto ed uscire di casa in piena notte.",
    "o": [
     "dei Santi",
     "degli Spiriti",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "La Festa delle Lanterne ＿＿＿ la fine della festa di Capodanno e cade il 15° giornodel primo mese lunare.",
+   "q": "La Festa delle Lanterne ＿＿＿ la fine della festa di Capodanno e cade il 15° giorno del primo mese lunare.",
    "o": [
     "segna",
     "marca",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Una buona guida non deve solo avere una buona ＿＿＿ della propria cultura, maanche la curiosità e la mentalità aperta verso quelle altrui, e la sensibilità e l’empatiaper affrontare le divergenze culturali.",
+   "q": "Una buona guida non deve solo avere una buona ＿＿＿ della propria cultura, ma anche la curiosità e la mentalità aperta verso quelle altrui, e la sensibilità e l’empatia per affrontare le divergenze culturali.",
    "o": [
     "riconoscimento",
     "coscienza",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "A Taiwan si vedono spesso le strutture fatte a tetti a falde spioventi con gli spigoliinferiori curvati verso l’alto, sono i ＿＿＿ , un luogo di culto per la religione buddhistae taoista.",
+   "q": "A Taiwan si vedono spesso le strutture fatte a tetti a falde spioventi con gli spigoli inferiori curvati verso l’alto, sono i ＿＿＿ , un luogo di culto per la religione buddhista e taoista.",
    "o": [
     "musei",
     "templi",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "In base al regolamento è vietato trasportare nel bagaglio a mano a bordo di unaeromobile:",
+   "q": "In base al regolamento è vietato trasportare nel bagaglio a mano a bordo di un aeromobile:",
    "o": [
     "Caricabatterie",
     "Bambole di pezza per bambini",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Per chi vorrebbe viaggiare lungo la costa est di Taiwan, il treno è un mezzo di trasportoindispensabile. In caso di treno in ritardo superiore a 45 minuti, i passeggeri hannodiritto al ＿＿＿ dell’importo pagato.",
+   "q": "Per chi vorrebbe viaggiare lungo la costa est di Taiwan, il treno è un mezzo di trasporto indispensabile. In caso di treno in ritardo superiore a 45 minuti, i passeggeri hanno diritto al ＿＿＿ dell’importo pagato.",
    "o": [
     "restituito",
     "sconto",
@@ -145,10 +145,10 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Per noleggiare un’auto, si deve prima di tutto effettuare la prenotazione. Quando seisul posto per ritirare l’auto, è necessario:",
+   "q": "Per noleggiare un’auto, si deve prima di tutto effettuare la prenotazione. Quando sei sul posto per ritirare l’auto, è necessario:",
    "o": [
     "Avere con sè due foto e una polizza d’assicurazione.",
-    "Presentarsi con una patente valida per almeno 12 mesi e un documento d’identitàvalido.",
+    "Presentarsi con una patente valida per almeno 12 mesi e un documento d’identità valido.",
     "Essere accompagnato da un guidatore professionale.",
     "Avere con sè l’Atlante Stradale di Taiwan e il navigatore."
    ],
@@ -159,12 +159,12 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Dihua Street di Taipei fu costruita nei anni ’50 dell’Ottocento con molti negozi cheformarono un importante centro per il commercio di prodotti locali come tessuti, erbemedicinali ecc. Dihua Street di oggi, insieme al quartiere circostante, è il postopreferito per fare la spesa durante la festività del capodanno cinese. Ci sono anchetanti nuovi negozi di souvenir amati dai giovani. Scegliere la frase corretta:",
+   "q": "Dihua Street di Taipei fu costruita nei anni ’50 dell’Ottocento con molti negozi che formarono un importante centro per il commercio di prodotti locali come tessuti, erbe medicinali ecc. Dihua Street di oggi, insieme al quartiere circostante, è il posto preferito per fare la spesa durante la festività del capodanno cinese. Ci sono anche tanti nuovi negozi di souvenir amati dai giovani. Scegliere la frase corretta:",
    "o": [
     "Gli edifici di Dihua Street sono tutti in stile contemporaneo.",
     "Dihua Street è una delle strade più antiche di Taipei.",
     "Solo gli anziani amano frequentare la Dihua Street per fare la spesa.",
-    "I negozi di Dihua Street sono aperti solo durante la festività del capodannocinese."
+    "I negozi di Dihua Street sono aperti solo durante la festività del capodanno cinese."
    ],
    "a": 1,
    "exp": "✅ (B) 迪化街建於19世紀50年代（1850年代），是台北市保存最完整、歷史最悠久的古老街道之一，題幹陳述亦佐證此點。\n❌ (A) 迪化街建築以閩南式、洋樓式及仿巴洛克式等歷史建築為主，並非當代現代風格（contemporaneo）。\n❌ (C) 文中指出許多年輕人也喜愛到新開的紀念品店逛街，並非僅有長者。\n❌ (D) 迪化街店面平日皆有營業，並非僅在農曆春節期間營業。\n📚 出處：觀光導遊實務義大利語：台北歷史街區與景點介紹（Dihua Street）"
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Matteo non si sente molto bene. Ha un po’ di male di testa e gli brucia la gola. Cosagli consigli di fare?",
+   "q": "Matteo non si sente molto bene. Ha un po’ di male di testa e gli brucia la gola. Cosa gli consigli di fare?",
    "o": [
     "Andare da un medico.",
     "Rivolgersi ad un avvocato.",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Penso che non ＿＿＿ giusto visitare un posto con pregiudizio senza prima cercare diconoscere la cultura e l’usanza locale.",
+   "q": "Penso che non ＿＿＿ giusto visitare un posto con pregiudizio senza prima cercare di conoscere la cultura e l’usanza locale.",
    "o": [
     "fosse",
     "sia",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Mi dispiace, risulta che Lei abbia prenotato una stanza singola ma attualmente nonè ＿＿＿ . Potremmo darLe una camera doppia. Preferisce una camera con due lettisingoli o una con un letto matrimoniale?",
+   "q": "Mi dispiace, risulta che Lei abbia prenotato una stanza singola ma attualmente non è ＿＿＿ . Potremmo darLe una camera doppia. Preferisce una camera con due letti singoli o una con un letto matrimoniale?",
    "o": [
     "vuota",
     "aperta",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Come acquistare il biglietto della Ferrovia di Alta Velocità di Taiwan? Sceglierel’opzione errata:",
+   "q": "Come acquistare il biglietto della Ferrovia di Alta Velocità di Taiwan? Scegliere l’opzione errata:",
    "o": [
     "Prenotarlo online, poi ritirarlo al convenience store o alla stazione ferroviaria.",
     "Acquistarlo presso gli sportelli della biglietteria della stazione.",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Mi ha chiamato la compagnia aerea avvisandomi che il mio volo di domani è statocancellato per un problema tecnico, e mi ＿＿＿ in alternativa un altro volo inpartenza.",
+   "q": "Mi ha chiamato la compagnia aerea avvisandomi che il mio volo di domani è stato cancellato per un problema tecnico, e mi ＿＿＿ in alternativa un altro volo in partenza.",
    "o": [
     "domanda",
     "consulta",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "A: Non trovo più il mio passaporto, cosa dovrei fare adesso per rientrare in Italia?B: Prima di tutto, dovrai andare alla Polizia locale e ＿＿＿ lo smarrimento delpassaporto ed ottenere una copia del documento utile per il passo successivo.",
+   "q": "A: Non trovo più il mio passaporto, cosa dovrei fare adesso per rientrare in Italia? B: Prima di tutto, dovrai andare alla Polizia locale e ＿＿＿ lo smarrimento del passaporto ed ottenere una copia del documento utile per il passo successivo.",
    "o": [
     "denunciare",
     "rinunciare",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "La mia amica taiwanese mi ha suggerito un sacco di itinerari molto variegati edinteressanti per visitare diversi quartieri in città. Se ＿＿＿ tempo, mi piacerebbe farlitutti.",
+   "q": "La mia amica taiwanese mi ha suggerito un sacco di itinerari molto variegati ed interessanti per visitare diversi quartieri in città. Se ＿＿＿ tempo, mi piacerebbe farli tutti.",
    "o": [
     "ha",
     "avessi",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan pur essendo un’isola, non ha una sua cultura balneare. Influenzataprincipalmente dalla cultura americana, in alcune zone, per esempio come la costanord-est, è possibile ＿＿＿ il surf ed altri sport acquatici.",
+   "q": "Taiwan pur essendo un’isola, non ha una sua cultura balneare. Influenzata principalmente dalla cultura americana, in alcune zone, per esempio come la costa nord-est, è possibile ＿＿＿ il surf ed altri sport acquatici.",
    "o": [
     "praticare",
     "giocare",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Lo sfruttamento eccessivo delle risorse naturali, l’inquinamento e le specie invasivestanno distruggendo gli ecosistemi di tanti luoghi nel mondo. Per questo motivo,anche nel turismo, la ＿＿＿ è un argomento molto caldo e tutti noi dobbiamocontribuire a viaggiare più responsabilmente.",
+   "q": "Lo sfruttamento eccessivo delle risorse naturali, l’inquinamento e le specie invasive stanno distruggendo gli ecosistemi di tanti luoghi nel mondo. Per questo motivo, anche nel turismo, la ＿＿＿ è un argomento molto caldo e tutti noi dobbiamo contribuire a viaggiare più responsabilmente.",
    "o": [
     "sostegno",
     "sensibilità",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Il cibo è una parte ＿＿＿ per il popolo taiwanese, attentissimo alla freschezza e allaqualità degli ingredienti sani e gustosi, lavorati ed elaborati in tantissime manierediverse.",
+   "q": "Il cibo è una parte ＿＿＿ per il popolo taiwanese, attentissimo alla freschezza e alla qualità degli ingredienti sani e gustosi, lavorati ed elaborati in tantissime maniere diverse.",
    "o": [
     "prescindibile",
     "possibile",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A Taiwan, ＿＿＿ alla piattaforma di Uber Eats, puoi ordinare qualsiasi piatto daristoranti o dalle trattorie senza fare la fila per avere il cibo con consegna a domicilio.",
+   "q": "A Taiwan, ＿＿＿ alla piattaforma di Uber Eats, puoi ordinare qualsiasi piatto da ristoranti o dalle trattorie senza fare la fila per avere il cibo con consegna a domicilio.",
    "o": [
     "aprendo",
     "accedendo",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Nelle grandi città taiwanesi c’è il Sistema di condivisione bici, detto YouBike, cheoffre un mezzo di trasporto comodo a basso costo, con ＿＿＿ di NT.5-10 per i primi30 minuti di utilizzo.",
+   "q": "Nelle grandi città taiwanesi c’è il Sistema di condivisione bici, detto YouBike, che offre un mezzo di trasporto comodo a basso costo, con ＿＿＿ di NT.5-10 per i primi30 minuti di utilizzo.",
    "o": [
     "il prezzo",
     "la paga",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Stai cercando il National Palace Museum? Vai diritto per 100 metri e al primo incrociogira a sinistra, e lo vedi. È facile ＿＿＿ per il suo stile architettonico tradizionalecinese.",
+   "q": "Stai cercando il National Palace Museum? Vai diritto per 100 metri e al primo incrocio gira a sinistra, e lo vedi. È facile ＿＿＿ per il suo stile architettonico tradizionale cinese.",
    "o": [
     "riconoscerlo",
     "conoscerlo",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "È meglio verificare il peso massimo consentito dal tuo biglietto aereo per il bagaglio.Qualora il peso totale ＿＿＿ il limite stabilito, dovrai pagare un supplemento per ilsovrappeso.",
+   "q": "È meglio verificare il peso massimo consentito dal tuo biglietto aereo per il bagaglio. Qualora il peso totale ＿＿＿ il limite stabilito, dovrai pagare un supplemento per il sovrappeso.",
    "o": [
     "passi",
     "superi",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Le Gallerie dell’Accademia sono il luogo ＿＿＿ si può trovare la più grandecollezione al mondo di pittura veneta.",
+   "q": "Le Gallerie dell’Accademia sono il luogo ＿＿＿ si può trovare la più grande collezione al mondo di pittura veneta.",
    "o": [
     "che",
     "ci",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "A: Cerco un pullover da uomo.B: Che ＿＿＿ Le serve?",
+   "q": "A: Cerco un pullover da uomo. B: Che ＿＿＿ Le serve?",
    "o": [
     "taglia",
     "grandezza",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A: Scusi, nel prezzo della stanza è compresa la colazione?B: Sì, la colazione è compresa. Sono compresi anche pranzo e cena.",
+   "q": "A: Scusi, nel prezzo della stanza è compresa la colazione? B: Sì, la colazione è compresa. Sono compresi anche pranzo e cena.",
    "o": [
     "L’albergo è a mezza pensione.",
     "Nel prezzo della stanza non sono inclusi i pasti.",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "L’agriturismo Poggiacolle si trova in provincia di Siena, a soli 2 km da SanGimignano, in una splendida posizione ＿＿＿ , proprio davanti all’antico borgomedievale.",
+   "q": "L’agriturismo Poggiacolle si trova in provincia di Siena, a soli 2 km da San Gimignano, in una splendida posizione ＿＿＿ , proprio davanti all’antico borgo medievale.",
    "o": [
     "scenario",
     "panoramica",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Se volete andare in vacanza in Puglia, vi consiglio di ＿＿＿ una macchina o unmotorino per andare in giro, perché i mezzi di trasporto pubblici lì non sono moltocomodi.",
+   "q": "Se volete andare in vacanza in Puglia, vi consiglio di ＿＿＿ una macchina o un motorino per andare in giro, perché i mezzi di trasporto pubblici lì non sono molto comodi.",
    "o": [
     "noleggiare",
     "acquistare",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Dal porto di Genova a Palermo ci vogliono 21 ore di viaggio. Se invece preferiscepartire da Civitavecchia, il viaggio ＿＿＿ 13 ore.",
+   "q": "Dal porto di Genova a Palermo ci vogliono 21 ore di viaggio. Se invece preferisce partire da Civitavecchia, il viaggio ＿＿＿ 13 ore.",
    "o": [
     "ci vuole",
     "ci mette",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A Siena il Palio è una cosa molto seria. I quartieri (le “contrade”) della città sipreparano per tutto l’anno alla gara, che si corre il 2 luglio e il 16 agosto nel luogo piùimportante della città: Piazza del Campo. Ogni contrada ha la sua bandiera, i suoicolori e naturalmente il suo cavallo.",
+   "q": "A Siena il Palio è una cosa molto seria. I quartieri (le “contrade”) della città si preparano per tutto l’anno alla gara, che si corre il 2 luglio e il 16 agosto nel luogo più importante della città: Piazza del Campo. Ogni contrada ha la sua bandiera, i suoi colori e naturalmente il suo cavallo.",
    "o": [
     "Il Palio si corre dal 2 luglio al 16 agosto.",
     "Tutte le contrade hanno una bandiera con gli stessi colori.",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A: Dottore, ho un forte mal di testa e qualche linea di febbre. Cosa mi consiglia difare?B: ＿＿＿ questa compressa due volte al giorno dopo i pasti.",
+   "q": "A: Dottore, ho un forte mal di testa e qualche linea di febbre. Cosa mi consiglia di fare?B: ＿＿＿ questa compressa due volte al giorno dopo i pasti.",
    "o": [
     "Prendi",
     "Prenda",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Il Parco Nazionale Gran Paradiso è la meta perfetta per chi vuole fare una vacanzacon la natura.",
+   "q": "Il Parco Nazionale Gran Paradiso è la meta perfetta per chi vuole fare una vacanza con la natura.",
    "o": [
     "vicino",
     "a due passi",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A: Buongiorno, dovrei partire per Parigi, ma ho dimenticato di stampare i biglietti.B: Non c’è problema. Può darmi il numero di ＿＿＿ ?A: Certo, KH5TU8.",
+   "q": "A: Buongiorno, dovrei partire per Parigi, ma ho dimenticato di stampare i biglietti. B: Non c’è problema. Può darmi il numero di ＿＿＿ ?A: Certo, KH5TU8.",
    "o": [
     "riserva",
     "prenotazione",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Quando ci si ＿＿＿ sull’aereo è possibile portare con sé un bagaglio a mano di pesoinferiore agli 8 kg.",
+   "q": "Quando ci si ＿＿＿ sull’aereo è possibile portare con sé un bagaglio a mano di peso inferiore agli 8 kg.",
    "o": [
     "sale",
     "imbarca",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Se decidi di cancellare il viaggio e se la tipologia di biglietto che hai acquistato lopermette, puoi chiederne ＿＿＿ .",
+   "q": "Se decidi di cancellare il viaggio e se la tipologia di biglietto che hai acquistato lo permette, puoi chiederne ＿＿＿ .",
    "o": [
     "il rimborso",
     "il prezzo",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Subito dopo aver completato le operazioni di check-in, prima di recarsi all’imbarco, ènecessario effettuare i controlli di sicurezza. I tempi per l’effettuazione dei controllidi sicurezza possono variare anche nel corso di una stessa giornata. Si raccomandapertanto di arrivare in aeroporto sempre con congruo anticipo.",
+   "q": "Subito dopo aver completato le operazioni di check-in, prima di recarsi all’imbarco, è necessario effettuare i controlli di sicurezza. I tempi per l’effettuazione dei controlli di sicurezza possono variare anche nel corso di una stessa giornata. Si raccomanda pertanto di arrivare in aeroporto sempre con congruo anticipo.",
    "o": [
     "Il check-in si fa dopo essersi recati all’imbarco.",
     "I controlli di sicurezza sono opzionali.",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A tutti i passeggeri il cui bagaglio ＿＿＿ il peso consentito, sarà addebitata la tariffain vigore il giorno del viaggio.",
+   "q": "A tutti i passeggeri il cui bagaglio ＿＿＿ il peso consentito, sarà addebitata la tariffa in vigore il giorno del viaggio.",
    "o": [
     "aumenti",
     "alzi",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Non è necessario ＿＿＿ il biglietto del treno Frecciarossa prima di salire, perché èvalido solo per il treno prenotato.",
+   "q": "Non è necessario ＿＿＿ il biglietto del treno Frecciarossa prima di salire, perché è valido solo per il treno prenotato.",
    "o": [
     "autorizzare",
     "firmare",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A: Buongiorno, vorrei acquistare un biglietto del regionale da Cremona a VeneziaSanta Lucia.B: Mi dispiace, ma non ci sono treni diretti da Cremona. Bisogna ＿＿＿ a Brescia oa Mantova.",
+   "q": "A: Buongiorno, vorrei acquistare un biglietto del regionale da Cremona a Venezia Santa Lucia.B: Mi dispiace, ma non ci sono treni diretti da Cremona. Bisogna ＿＿＿ a Brescia oa Mantova.",
    "o": [
     "diventare",
     "cambiare",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "A: Buongiorno, vorrei prenotare una camera per me e mio marito.B: Certo, controllo subito se c’è ＿＿＿ .",
+   "q": "A: Buongiorno, vorrei prenotare una camera per me e mio marito. B: Certo, controllo subito se c’è ＿＿＿ .",
    "o": [
     "posizione",
     "collocazione",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Buongiorno, vorrei avere un’informazione. Se dovessi disdire la mia prenotazione,dovrei pagare una penale?",
+   "q": "Buongiorno, vorrei avere un’informazione. Se dovessi disdire la mia prenotazione, dovrei pagare una penale?",
    "o": [
     "Una cliente prenota un tavolo a un ristorante.",
     "Una cliente vorrebbe uno sconto sul suo biglietto aereo.",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "A: Per il pagamento come funziona?B: Può pagare in ＿＿＿ quando arriva in albergo, oppure pagare in anticipo concarta di credito.",
+   "q": "A: Per il pagamento come funziona? B: Può pagare in ＿＿＿ quando arriva in albergo, oppure pagare in anticipo con carta di credito.",
    "o": [
     "cassa",
     "soldi",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Al Museo Correr arriva l’Offerta Scuola: 5,50 euro a persona (valida per ingresso nelperiodo 1 settembre –15 marzo): per classi di studenti di ogni ordine e gradoaccompagnate dai loro insegnanti, con elenco dei nominativi compilato dall’Istitutodi appartenenza.",
+   "q": "Al Museo Correr arriva l’Offerta Scuola: 5,50 euro a persona (valida per ingresso nel periodo 1 settembre –15 marzo): per classi di studenti di ogni ordine e grado accompagnate dai loro insegnanti, con elenco dei nominativi compilato dall’Istituto di appartenenza.",
    "o": [
     "Gli studenti possono entrare gratuitamente in base ai loro punteggi.",
     "La scuola deve fornire al museo i nomi degli studenti per avere lo sconto.",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "“Sei in vacanza nella capitale, passeggi nel centro storico ed ecco che ti trovi davantial capolavoro di Nicola Salvi: la Fontana di Trevi. Ora, come resistere alla tentazionedi imitare il gesto di migliaia di turisti speranzosi? Persino un romano getterebbe unamoneta nella fontana, anche fosse solo per sfizio!”Secondo il testo:",
+   "q": "“Sei in vacanza nella capitale, passeggi nel centro storico ed ecco che ti trovi davanti al capolavoro di Nicola Salvi: la Fontana di Trevi. Ora, come resistere alla tentazione di imitare il gesto di migliaia di turisti speranzosi? Persino un romano getterebbe una moneta nella fontana, anche fosse solo per sfizio!” Secondo il testo:",
    "o": [
     "Non molti turisti gettano una moneta nella Fontana di Trevi.",
     "I romani non gettano mai monete nella Fontana di Trevi.",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "A: Non mi sento bene. Mi gira la testa e mi sento svenire.B: Forse è meglio se ti portiamo ＿＿＿ .",
+   "q": "A: Non mi sento bene. Mi gira la testa e mi sento svenire. B: Forse è meglio se ti portiamo ＿＿＿ .",
    "o": [
     "alla camera d’emergenza",
     "al pronto soccorso",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Nella frase “Si tratta di un universo affascinante e misterioso, poiché generalmenteprecluso ai visitatori”, la parola “precluso” significa:",
+   "q": "Nella frase “Si tratta di un universo affascinante e misterioso, poiché generalmente precluso ai visitatori”, la parola “precluso” significa:",
    "o": [
     "accessibile",
     "chiuso",
@@ -1076,8 +1076,8 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "type": "single",
    "q": "In base a questo brano, “l’arte senza frontiere” vorrebbe dire:",
    "o": [
-    "L’arte può comunicare la sua bellezza superarando la barriera linguistica eculturale tra i popoli diversi.",
-    "Per tutto il mondo, le opere d’arte sono esenti da imposta e quindi possono essereimportati o esportati senza pagare le relative tasse doganali.",
+    "L’arte può comunicare la sua bellezza superarando la barriera linguistica e culturale tra i popoli diversi.",
+    "Per tutto il mondo, le opere d’arte sono esenti da imposta e quindi possono essere importati o esportati senza pagare le relative tasse doganali.",
     "Tutti gli eventi artistici possono fare la tournée mondiale senza problemi.",
     "Le opere d’arte non sono propietà di nessuno, ma di tutta la umanità."
    ],
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "In base al brano, la fonte d’ispirazione e la caratteristica principale del gruppo di danzafondato dal sacerdote Michelini, qual è?",
+   "q": "In base al brano, la fonte d’ispirazione e la caratteristica principale del gruppo di danza fondato dal sacerdote Michelini, qual è?",
    "o": [
     "La danza classica.",
     "Gli elementi culturali locali ed aborigeni taiwanesi.",
@@ -1123,7 +1123,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "o": [
     "Il gruppo di danza Lanyang è stato fondato in Italia.",
     "Il gruppo di danza Lanyang non si è mai esibito negli Stati Uniti.",
-    "Il gruppo di danza Lanyang ha contributo a promuovere l’arte aborigenataiwanese nel mondo.",
+    "Il gruppo di danza Lanyang ha contributo a promuovere l’arte aborigena taiwanese nel mondo.",
     "Il gruppo di danza Lanyang gode di una storia centenaria."
    ],
    "a": 2,

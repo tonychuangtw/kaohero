@@ -486,7 +486,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent4'] = {
     "若做大幅度移動，下置（inferior reposition）術後穩定性最差",
     "手術切口採上顎前庭切線，切線位於黏膜牙齦交界（mucogingival junction）",
     "必須將上顎與翼板（pterygoid plate）分離",
-    "游離之上顎骨塊其血液供應主要來自升腭動脈（ascending palatine artery）及升咽動脈（ascendingpharyngeal artery）"
+    "游離之上顎骨塊其血液供應主要來自升腭動脈（ascending palatine artery）及升咽動脈（ascending pharyngeal artery）"
    ],
    "a": 1,
    "exp": "✅ (B) Le Fort I 的切線應開在前庭溝的可動黏膜上（約在黏膜牙齦交界上方 5 mm 處），保留一段附著牙齦以利縫合與癒合；直接切在黏膜牙齦交界上會使牙齦邊緣血供受損、傷口難以密合，所以這句錯誤。\n❌ (A) 敘述正確：往下移動因缺乏骨接觸與軟組織阻力，術後穩定性在各方向中最差。\n❌ (C) 敘述正確：必須以彎鑿把上顎結節與翼板分離，骨塊才能下折移動。\n❌ (D) 敘述正確：游離後的上顎骨塊主要依賴腭側軟組織蒂中的升腭動脈與升咽動脈供血。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Le Fort I osteotomy）。"
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列何種骨折適合單用閉合式復位（closed reduction）來處理？①下顎髁頭囊內骨折（intracapsularcondylar fracture） ②斷裂下顎髁頭顱內移位（displacement into the middle cranial fossa） ③兒童之下顎髁頭骨折（condylar fracture） ④下顎髁下柳條狀骨折（greenstick subcondylarfracture）",
+   "q": "下列何種骨折適合單用閉合式復位（closed reduction）來處理？①下顎髁頭囊內骨折（intracapsular condylar fracture） ②斷裂下顎髁頭顱內移位（displacement into the middle cranial fossa） ③兒童之下顎髁頭骨折（condylar fracture） ④下顎髁下柳條狀骨折（greenstick subcondylar fracture）",
    "o": [
     "①②③",
     "①③④",
@@ -721,10 +721,10 @@ window.APP_EXAM_PAPERS['den-113-2-dent4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "心血管系統風險評估是一項重要的手術前準備，下列何種條件最不適合進行非急迫性手術（electivesurgery）？",
+   "q": "心血管系統風險評估是一項重要的手術前準備，下列何種條件最不適合進行非急迫性手術（elective surgery）？",
    "o": [
     "依1999年版Goldman心臟風險指標（revised Goldman cardiac risk index）評估為0分",
-    "依美國心臟病學學院和美國心臟協會於2014年做出的指引，病人無法進行整體代謝當量（total metabolicequivalents, METs）大於4分的活動",
+    "依美國心臟病學學院和美國心臟協會於2014年做出的指引，病人無法進行整體代謝當量（total metabolic equivalents, METs）大於4分的活動",
     "距離前次心肌梗塞時間3個月",
     "經皮冠狀動脈氣球成形術（balloon angioplasty）後10日"
    ],

@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病在根尖X光片會看見牙周韌帶空間變寬（widening of periodontal ligamentspace）？",
+   "q": "下列何種疾病在根尖X光片會看見牙周韌帶空間變寬（widening of periodontal ligament space）？",
    "o": [
     "骨肉瘤（osteosarcoma）",
     "複合性牙瘤（compound odontoma）",
@@ -418,7 +418,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent2'] = {
    "o": [
     "第1到4等級純鈦（commercially pure titanium，CP Ti）之彈性模數（modulus of elasticity）差異約2%以內",
     "鈷（cobalt）的作用，使得鈷鉻鉬（cobalt-chromium-molybdenum）合金具備抗腐蝕能力",
-    "鈦六鋁四釩（Ti-6Al-4V）的彈性模數與降伏強度（yield strength），比純鈦（commerciallypure titanium，CP Ti）高",
+    "鈦六鋁四釩（Ti-6Al-4V）的彈性模數與降伏強度（yield strength），比純鈦（commercially pure titanium，CP Ti）高",
     "陶瓷型人工植體之基準參考的標準（gold standard）材料是氧化鋁（Al₂O₃）"
    ],
    "a": 1,
@@ -838,7 +838,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent2'] = {
    "o": [
     "為革蘭氏陽性厭氣菌",
     "將丙酮酸（pyruvate）及乳酸（lactate）發酵做為能源",
-    "Veillonella存在於牙菌斑時，可降低牙菌斑中具製造齲齒潛力的細菌（caries-producingpotential organisms）",
+    "Veillonella存在於牙菌斑時，可降低牙菌斑中具製造齲齒潛力的細菌（caries-producing potential organisms）",
     "Veillonella parvula為陰性觸酶（catalase）反應"
    ],
    "a": 0,

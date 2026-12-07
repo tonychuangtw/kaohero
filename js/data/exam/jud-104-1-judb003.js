@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['jud-104-1-judb003'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Many parents can relate to Robin Williams’ character in “Mrs. Doubtfire,” which helped families _____ the topic ofdivorce.",
+   "q": "Many parents can relate to Robin Williams’ character in “Mrs. Doubtfire,” which helped families _____ the topic of divorce.",
    "o": [
     "attempt",
     "impose",
@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['jud-104-1-judb003'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan has strongly _____ Chinese obstruction at an academic conference in Portugal and said it has hurtcross-Taiwan Strait relations.",
+   "q": "Taiwan has strongly _____ Chinese obstruction at an academic conference in Portugal and said it has hurt cross-Taiwan Strait relations.",
    "o": [
     "astonished",
     "bleached",
@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['jud-104-1-judb003'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "In the ＿＿＿ age, technology isn’t killing courtship. But for many young couples, it’s redefining what romancelooks like.",
+   "q": "In the ＿＿＿ age, technology isn’t killing courtship. But for many young couples, it’s redefining what romance looks like.",
    "o": [
     "archaic",
     "digital",

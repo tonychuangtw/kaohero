@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細胞參與先天和適應性免疫之交互作用，在抗原刺激後作為專業抗原呈獻細胞（professionalantigen presenting cells）？",
+   "q": "下列何種細胞參與先天和適應性免疫之交互作用，在抗原刺激後作為專業抗原呈獻細胞（professional antigen presenting cells）？",
    "o": [
     "CD4 T 細胞",
     "嗜中性球（neutrophil）",
@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有關 T 細胞受體複合體中訊息傳遞的免疫受體酪氨酸激活基序（immunoreceptor tyrosine-basedactivation motifs, ITAM），下列何者錯誤？",
+   "q": "有關 T 細胞受體複合體中訊息傳遞的免疫受體酪氨酸激活基序（immunoreceptor tyrosine-based activation motifs, ITAM），下列何者錯誤？",
    "o": [
     "此 ITAM 序列被 Lck 激酶活化",
     "ITAM 位於 CD3 的細胞內區域（intracellular domain）",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "活化的肥大細胞和受損的上皮細胞會製造下列何種細胞激素，可直接作用在 Th2 cells 和 type 2 innatelymphoid cells（ILC2）誘發第一型過敏反應？",
+   "q": "活化的肥大細胞和受損的上皮細胞會製造下列何種細胞激素，可直接作用在 Th2 cells 和 type 2 innate lymphoid cells（ILC2）誘發第一型過敏反應？",
    "o": [
     "IL-2",
     "IL-12",

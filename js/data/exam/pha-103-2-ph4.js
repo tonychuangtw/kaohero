@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "調製1 L之0.01% potassium permanganate溶液，應使用多少mL的2% potassiumpermanganate溶液？",
+   "q": "調製1 L之0.01% potassium permanganate溶液，應使用多少mL的2% potassium permanganate溶液？",
    "o": [
     "0.5",
     "5",

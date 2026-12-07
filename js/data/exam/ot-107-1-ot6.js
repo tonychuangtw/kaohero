@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列為Hardy等人（1982）敘述之減敏感層級：①深度按摩（deep massage） ②電振動（electricvibrator） ③蠟療（paraffin） ④工作與日常活動，由低階至高階依序為何？",
+   "q": "下列為Hardy等人（1982）敘述之減敏感層級：①深度按摩（deep massage） ②電振動（electric vibrator） ③蠟療（paraffin） ④工作與日常活動，由低階至高階依序為何？",
    "o": [
     "①②③④",
     "②③①④",

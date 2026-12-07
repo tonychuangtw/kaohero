@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "上顎單顎全活動義齒（upper single denture, USD）與全口義齒的上顎義齒（upper complete denture,UCD）差別有那些？①USD 承受比較多咬合力量 ②USD 通常需要在義齒床內埋入金屬網 ③USD 的咬合設計不應該為雙側平衡咬合 ④USD 與 UCD 的印模方式不同",
+   "q": "上顎單顎全活動義齒（upper single denture, USD）與全口義齒的上顎義齒（upper complete denture, UCD）差別有那些？①USD 承受比較多咬合力量 ②USD 通常需要在義齒床內埋入金屬網 ③USD 的咬合設計不應該為雙側平衡咬合 ④USD 與 UCD 的印模方式不同",
    "o": [
     "①②③④",
     "僅②③",
@@ -147,7 +147,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "全口義齒患者，將記錄基底及咬合堤（occlusion rim）置入口中後，利用生理性靜止位置（physiologicalrest position）法取得垂直距離（vertical dimension），接著取中心關係（centric relation）紀錄，然後在咬合器上排牙。下次患者在戴上已排上義齒之試戴基底（trial base），最常採用何種方法來確認垂直距離是否適當？",
+   "q": "全口義齒患者，將記錄基底及咬合堤（occlusion rim）置入口中後，利用生理性靜止位置（physiological rest position）法取得垂直距離（vertical dimension），接著取中心關係（centric relation）紀錄，然後在咬合器上排牙。下次患者在戴上已排上義齒之試戴基底（trial base），最常採用何種方法來確認垂直距離是否適當？",
    "o": [
     "生理性靜止位置",
     "唇部美觀法（esthetics）",
@@ -264,7 +264,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
     "上顎的預後通常會比下顎來的好",
     "通常會先拔前牙而留下後牙",
     "裝置後，建議患者 24 小時後回診評估其義齒的固著性、支撐性與穩定性",
-    "仍需印製初模（preliminary impression），以達到診斷、治療計畫訂定、與客製化印模托（customimpression tray）製作"
+    "仍需印製初模（preliminary impression），以達到診斷、治療計畫訂定、與客製化印模托（custom impression tray）製作"
    ],
    "a": 1,
    "exp": "✅ (B) 即裝義齒的標準作法是「先拔後牙、保留前牙」：後牙區先癒合並取模，前牙留到最後一刻才拔除並當場戴上義齒，這樣既維持垂直高度與美觀，也能取得可靠的顎位記錄，所以這句寫反了。\n❌ (A) 敘述正確：上顎有腭部提供吸附與支持面積，預後通常優於下顎。\n❌ (C) 敘述正確：裝戴後 24 小時應回診檢查與調整。\n❌ (D) 敘述正確：仍需取初模來做診斷、擬定計畫並製作個人牙托。\n📚 出處：Zarb-Bolender, Prosthodontic Treatment for Edentulous Patients, 13th ed.（Immediate dentures）。"
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "使用舌側板（lingual plate）或舌側槓（lingual bar）為下顎可撤式局部義齒的主連接體（majorconnector）時，下列敘述何者錯誤？",
+   "q": "使用舌側板（lingual plate）或舌側槓（lingual bar）為下顎可撤式局部義齒的主連接體（major connector）時，下列敘述何者錯誤？",
    "o": [
     "可使用牙周探針測量口底的深度來決定下緣的位置",
     "舌側板的上緣不要超過牙齒舌側面中間三分之一的高度",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何種可撤式局部義齒牙鈎（clasp）有減壓作用（stress breaking action）？①鍛製金屬線的組合牙鈎（combination clasp with wrought wire） ②Kratochvil's RPI ③使用近心鈎靠（mesial rest）及遠心倒凹（distal undercut）的反作用牙鈎（reverse action clasp） ④反向迴力牙鈎（reverse backaction clasp） ⑤反向環周牙鈎（reverse circumferential clasp） ⑥雙半牙鈎（half-and-halfclasp）",
+   "q": "下列何種可撤式局部義齒牙鈎（clasp）有減壓作用（stress breaking action）？①鍛製金屬線的組合牙鈎（combination clasp with wrought wire） ②Kratochvil's RPI ③使用近心鈎靠（mesial rest）及遠心倒凹（distal undercut）的反作用牙鈎（reverse action clasp） ④反向迴力牙鈎（reverse back action clasp） ⑤反向環周牙鈎（reverse circumferential clasp） ⑥雙半牙鈎（half-and-half clasp）",
    "o": [
     "①②④",
     "①③④⑤",
@@ -611,7 +611,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列製作上顎可撤式局部義齒金屬支架（metal framework）的技工操作，其步驟之先後次序何者最適當？①翻製耐火模型（refractory cast） ②放置珠狀緣飾（beading） ③去蠟處理與燒卻（wax eliminationand burnout） ④進行封凹與緩壓（blockout and relief） ⑤支架上鑄道處理（spruing theframework） ⑥包埋耐火模型（investing the refractory cast） ⑦蜂蠟浸泡（beeswax dip） ⑧支架蠟型製作（waxing the framework）",
+   "q": "下列製作上顎可撤式局部義齒金屬支架（metal framework）的技工操作，其步驟之先後次序何者最適當？①翻製耐火模型（refractory cast） ②放置珠狀緣飾（beading） ③去蠟處理與燒卻（wax elimination and burnout） ④進行封凹與緩壓（blockout and relief） ⑤支架上鑄道處理（spruing the framework） ⑥包埋耐火模型（investing the refractory cast） ⑦蜂蠟浸泡（beeswax dip） ⑧支架蠟型製作（waxing the framework）",
    "o": [
     "④②⑦①⑧⑤⑥③",
     "②④①⑦⑧⑤⑥③",

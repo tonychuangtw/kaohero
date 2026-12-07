@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['vtr-104-1-vtrb005'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項不是前美國副總統高爾（Al Gore）在「國家績效評估報告（The Report of National PerformanceReview）」中所提出的政府再造基本原則？",
+   "q": "下列那一項不是前美國副總統高爾（Al Gore）在「國家績效評估報告（The Report of National Performance Review）」中所提出的政府再造基本原則？",
    "o": [
     "削減財務開支",
     "加強經濟管制",

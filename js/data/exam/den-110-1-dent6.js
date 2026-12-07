@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "一位8歲女童由家長帶來門診，主訴下顎門齒長在舌側，經測量牙齒近遠心寬度結果分別是：11＝9 mm，21＝9 mm，12＝7 mm，22＝7 mm，31＝5.5 mm，41＝5.5 mm，32＝6 mm，42＝6 mm，根據Tanaka andJohnston研究觀察，進行混合齒列分析時，上顎需加11 mm，下顎需加10.5 mm，此女童尚未萌出之上顎恆犬齒及第一、第二小臼齒之近遠心寬度單側總和應該是多少mm？",
+   "q": "一位8歲女童由家長帶來門診，主訴下顎門齒長在舌側，經測量牙齒近遠心寬度結果分別是：11＝9 mm，21＝9 mm，12＝7 mm，22＝7 mm，31＝5.5 mm，41＝5.5 mm，32＝6 mm，42＝6 mm，根據Tanaka and Johnston研究觀察，進行混合齒列分析時，上顎需加11 mm，下顎需加10.5 mm，此女童尚未萌出之上顎恆犬齒及第一、第二小臼齒之近遠心寬度單側總和應該是多少mm？",
    "o": [
     "27",
     "26.5",
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "一位罹患高血壓但經藥物良好控制的特殊需求（special needs）者，可歸類為美國麻醉醫學會（AmericanSociety of Anesthesiology，ASA）所訂之身體狀況（physical status）分類中的那一類？",
+   "q": "一位罹患高血壓但經藥物良好控制的特殊需求（special needs）者，可歸類為美國麻醉醫學會（American Society of Anesthesiology，ASA）所訂之身體狀況（physical status）分類中的那一類？",
    "o": [
     "ASA Ⅰ",
     "ASA Ⅱ",

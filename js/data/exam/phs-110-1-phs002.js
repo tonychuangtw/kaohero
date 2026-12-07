@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs002'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "某調查想了解民眾對某政策是否贊同，100 位受訪者中，有 55 位回答「贊同」，45 位回答「不贊同」，同意比例的點估計為 55%。有關估算同意比例的 95%信賴區間（95% Confidenceinterval; 95%CI）的方法，下列敘述何者錯誤？",
+   "q": "某調查想了解民眾對某政策是否贊同，100 位受訪者中，有 55 位回答「贊同」，45 位回答「不贊同」，同意比例的點估計為 55%。有關估算同意比例的 95%信賴區間（95% Confidence interval; 95%CI）的方法，下列敘述何者錯誤？",
    "o": [
     "計算 95%CI 會用到 Z 分布的第 95%百分位數（the 95th percentile）",
     "同意比例的標準誤約為 0.05",
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "某研究調查大學生身體活動（PA）與 BMI 的關係。以下為線性迴歸模式的係數估計，BMI 為依變項（dependent variable），PA 為自變項（independent variable）。其中 PA 為身體活動的類別，1 代表經常身體活動（“活動組”），0 代表很少身體活動（“少動組”）。StandardVariable DF Coefficients t value P valueerrorIntercept 1 22.9 1.0 23.8 <.0001PA 1 -0.3 1.1 -0.3 0.81有關分析結果之判讀，下列敘述何者正確？（顯著水準=0.05）",
+   "q": "某研究調查大學生身體活動（PA）與 BMI 的關係。以下為線性迴歸模式的係數估計，BMI 為依變項（dependent variable），PA 為自變項（independent variable）。其中 PA 為身體活動的類別，1 代表經常身體活動（“活動組”），0 代表很少身體活動（“少動組”）。StandardVariable DF Coefficients t value P value errorIntercept 1 22.9 1.0 23.8 <.0001PA 1 -0.3 1.1 -0.3 0.81有關分析結果之判讀，下列敘述何者正確？（顯著水準=0.05）",
    "o": [
     "活動組平均 BMI 為 22.9",
     "活動組 BMI 樣本平均值比少動組 BMI 樣本平均值略低",

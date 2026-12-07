@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['loc-110-1-c026'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "一般檢索系統中，想要進行更精確的檢索，希望查到的結果是檢索詞彙相鄰不分開，例如：查詢 computereducation 不會查到 computer science education。可以使用下列何種運算元？",
+   "q": "一般檢索系統中，想要進行更精確的檢索，希望查到的結果是檢索詞彙相鄰不分開，例如：查詢 computer education 不會查到 computer science education。可以使用下列何種運算元？",
    "o": [
     "/",
     "\" \"",

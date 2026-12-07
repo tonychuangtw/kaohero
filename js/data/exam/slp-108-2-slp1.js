@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下圖中，B、D 各為那一條肌肉？①二腹肌前腹（anterior belly of digastricus） ②頦舌骨肌（geniohyoidmuscle） ③下頷舌骨肌（mylohyoid muscle） ④莖突舌骨肌（stylohyoid muscle） ⑤舌骨舌肌（hyoglossus muscle）",
+   "q": "下圖中，B、D 各為那一條肌肉？①二腹肌前腹（anterior belly of digastricus） ②頦舌骨肌（geniohyoid muscle） ③下頷舌骨肌（mylohyoid muscle） ④莖突舌骨肌（stylohyoid muscle） ⑤舌骨舌肌（hyoglossus muscle）",
    "o": [
     "B=②；D=⑤",
     "B=⑤；D=①",

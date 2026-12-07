@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['loc-105-1-a003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "有關利用市場機制代替直接管制，是屬於美國前副總統高爾（A. Gore）在「國家績效評估報告」（NationalPerformance Review）中揭示政府再造的那一項原則？",
+   "q": "有關利用市場機制代替直接管制，是屬於美國前副總統高爾（A. Gore）在「國家績效評估報告」（National Performance Review）中揭示政府再造的那一項原則？",
    "o": [
     "組織民主，簡化程序",
     "顧客至上，民眾優先",

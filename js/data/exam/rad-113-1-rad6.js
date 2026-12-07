@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "病患進行壓力相心肌灌注檢查而給與 dipyridamole（persantine），出現頭痛、低血壓症狀時，為了改善此狀況，下列何者為可考慮的方法？ 休息 注射 dobutamine 給與氧氣 注射 aminophyllineA.B.C.D.",
+   "q": "病患進行壓力相心肌灌注檢查而給與 dipyridamole（persantine），出現頭痛、低血壓症狀時，為了改善此狀況，下列何者為可考慮的方法？ 休息 注射 dobutamine 給與氧氣 注射 aminophylline A.B.C.D.",
    "o": [
     "",
     "",
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "與 99mTc-MDP 比較，以 18F-FDG 偵測下列何種類型的癌症骨轉移靈敏度較高？ 成骨活性（osteoblasticactivity）明顯的骨轉移 對蝕骨活性（osteoclastic activity）明顯的骨轉移 侵犯骨髓（bonemarrow）",
+   "q": "與 99mTc-MDP 比較，以 18F-FDG 偵測下列何種類型的癌症骨轉移靈敏度較高？ 成骨活性（osteoblastic activity）明顯的骨轉移 對蝕骨活性（osteoclastic activity）明顯的骨轉移 侵犯骨髓（bone marrow）",
    "o": [
     "",
     "",
@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "腎癌患者接受 3 個療程的 131I 標幟單株抗體 chimeric G250 之分次放射免疫療法（fractionatedradioimmunotherapy），圖 a 為接受該標幟單株抗體二天後的診斷影像，圖 b-d 分別為接受該標幟單株抗體1-3 療程後的影像，下列敘述何者最為可能？",
+   "q": "腎癌患者接受 3 個療程的 131I 標幟單株抗體 chimeric G250 之分次放射免疫療法（fractionated radioimmunotherapy），圖 a 為接受該標幟單株抗體二天後的診斷影像，圖 b-d 分別為接受該標幟單株抗體1-3 療程後的影像，下列敘述何者最為可能？",
    "o": [
     "影像顯示腎癌合併肺轉移，即 131I 標幟單株抗體 chimeric G250 被癌細胞所攝取，藉由 131I 加馬射線殺死癌細胞",
     "影像顯示腎癌合併肺轉移，即 131I 標幟單株抗體 chimeric G250 被癌細胞所攝取，藉由 131I 貝他射線殺死癌細胞",

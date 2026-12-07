@@ -513,12 +513,12 @@ window.APP_EXAM_PAPERS['psy-111-1-psya005'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "根據DSM-5，緩解特性說明（remission specifier）不適用在下列何種雙相情緒及其相關障礙症（bipolar andrelated disorders）？",
+   "q": "根據DSM-5，緩解特性說明（remission specifier）不適用在下列何種雙相情緒及其相關障礙症（bipolar and related disorders）？",
    "o": [
     "第二型雙相情緒障礙症（bipolar II disorder）",
     "循環型情緒障礙症（cyclothymic disorder）",
-    "第一型雙相情緒障礙症，目前或最近一次屬鬱症發作（bipolar I disorder, current or most recent episodedepressed）",
-    "第一型雙相情緒障礙症，目前或最近一次屬輕躁症發作（bipolar I disorder, current or most recent episodehypomanic）"
+    "第一型雙相情緒障礙症，目前或最近一次屬鬱症發作（bipolar I disorder, current or most recent episode depressed）",
+    "第一型雙相情緒障礙症，目前或最近一次屬輕躁症發作（bipolar I disorder, current or most recent episode hypomanic）"
    ],
    "a": 1
   },

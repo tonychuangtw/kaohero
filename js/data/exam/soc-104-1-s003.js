@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['soc-104-1-s003'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "在社會工作決策所使用的方法或技術之中，「得爾菲技術法（Delphi technique）」與「名義團體法（nominalgroup technique, NGT）」兩者有無不同？最適合的描述是：",
+   "q": "在社會工作決策所使用的方法或技術之中，「得爾菲技術法（Delphi technique）」與「名義團體法（nominal group technique, NGT）」兩者有無不同？最適合的描述是：",
    "o": [
     "兩者相同，只是時代不同，所以名稱不同",
     "兩者相同，得爾菲法是由得爾菲所倡導，而名義團體法其實是得爾菲法的實際內容",
@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['soc-104-1-s003'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "新管理主義可能造成工作條件惡化，導致員工多樣化的職場抗拒。因此，批判管理研究（critical managementstudies）的倡導者 Alvesson & Willmott 主張：不期待組織在短期內進行重大改變，而應逐步降低組織對員工的限制，讓員工有更高的自主性。這種主張最適合稱為下列何者？",
+   "q": "新管理主義可能造成工作條件惡化，導致員工多樣化的職場抗拒。因此，批判管理研究（critical management studies）的倡導者 Alvesson & Willmott 主張：不期待組織在短期內進行重大改變，而應逐步降低組織對員工的限制，讓員工有更高的自主性。這種主張最適合稱為下列何者？",
    "o": [
     "社會改革（social reform）",
     "意識覺醒（conscious awareness）",
@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['soc-104-1-s003'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "社會工作者在設計及執行社區方案的過程，最適合用於方案監控與方案管理的一種邏輯模式（logicmodelling）是下列何者？",
+   "q": "社會工作者在設計及執行社區方案的過程，最適合用於方案監控與方案管理的一種邏輯模式（logic modelling）是下列何者？",
    "o": [
     "理論導向模式（theories approach models）",
     "成效導向模式（outcome approach models）",

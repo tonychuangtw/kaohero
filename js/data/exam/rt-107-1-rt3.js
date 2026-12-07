@@ -811,7 +811,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "肺部擴張治療當中使用連續呼吸道正壓（CPAP）的儀器，下列何者不是其常見的閾值阻力（thresholdresistor）方式？",
+   "q": "肺部擴張治療當中使用連續呼吸道正壓（CPAP）的儀器，下列何者不是其常見的閾值阻力（threshold resistor）方式？",
    "o": [
     "電阻式",
     "重力球式",
@@ -866,7 +866,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列那些治療可以減少慢性阻塞性肺病患者產生氣體滯積（air-trapping）在肺內的現象？①誘發性肺量計法（incentive spirometry） ②continuous positive airway pressure（CPAP） ③positive expiratorypressure（PEP） ④expiratory positive airway pressure（EPAP）",
+   "q": "下列那些治療可以減少慢性阻塞性肺病患者產生氣體滯積（air-trapping）在肺內的現象？①誘發性肺量計法（incentive spirometry） ②continuous positive airway pressure（CPAP） ③positive expiratory pressure（PEP） ④expiratory positive airway pressure（EPAP）",
    "o": [
     "僅①②③",
     "僅①②④",

@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e008'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "失智症是屬於腦部功能的退化，下列那一項不是失智檢測項目 CDR 之一（CDR: Clinical DementiaRating）？",
+   "q": "失智症是屬於腦部功能的退化，下列那一項不是失智檢測項目 CDR 之一（CDR: Clinical Dementia Rating）？",
    "o": [
     "解決問題能力",
     "社區活動能力",

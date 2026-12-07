@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Dear Leader is a fascinating inside account of how the Kims in North Korea used propaganda to ________ theirhold on power.",
+   "q": "Dear Leader is a fascinating inside account of how the Kims in North Korea used propaganda to ________ their hold on power.",
    "o": [
     "soften",
     "solve",

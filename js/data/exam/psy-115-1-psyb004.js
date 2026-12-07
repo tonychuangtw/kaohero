@@ -507,7 +507,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psyb004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "治療強迫症常用且具實證療效的介入「暴露和反應防止法（exposure and response prevention,ERP）」，下列何者為其主要作用機制？",
+   "q": "治療強迫症常用且具實證療效的介入「暴露和反應防止法（exposure and response prevention, ERP）」，下列何者為其主要作用機制？",
    "o": [
     "永久消除強迫性的想法",
     "漸進式地使個體對其恐懼去敏感化來減輕焦慮",

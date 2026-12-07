@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "有關職能治療之各種理論模式中，下列那些強調環境因素？①人類職能模式（Model of HumanOccupation） ②職能調適（Occupational Adaptation） ③人類表現生態模式（Ecology ofHuman Performance model） ④人－環境－職能－表現模式（Person-Environment-Occupation-Performance model）",
+   "q": "有關職能治療之各種理論模式中，下列那些強調環境因素？①人類職能模式（Model of Human Occupation） ②職能調適（Occupational Adaptation） ③人類表現生態模式（Ecology of Human Performance model） ④人－環境－職能－表現模式（Person-Environment-Occupation-Performance model）",
    "o": [
     "僅①②③",
     "僅③④",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列那些理論模式可歸類於以職能為基礎的實務模式（Occupation-Based Models ofPractice）？①人類職能模式（Model of Human Occupation） ②人－環境－職能－表現（Person-Environment-Occupation-Performance） ③神經發展治療（NeurodevelopmentalTreatment） ④職能調適（Occupational Adaptation） ⑤加拿大職能表現與參與（CanadianModel of Occupational Performance and Engagement） ⑥感覺統合（Sensory Integration）",
+   "q": "下列那些理論模式可歸類於以職能為基礎的實務模式（Occupation-Based Models of Practice）？①人類職能模式（Model of Human Occupation） ②人－環境－職能－表現（Person-Environment-Occupation-Performance） ③神經發展治療（Neurodevelopmental Treatment） ④職能調適（Occupational Adaptation） ⑤加拿大職能表現與參與（Canadian Model of Occupational Performance and Engagement） ⑥感覺統合（Sensory Integration）",
    "o": [
     "②④⑤⑥",
     "①②③⑤",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "關於美國「健康照護機構聯合評鑑委員會」（The Joint Commission on Accreditation ofHealthease Organization）的敘述，下列何者正確？",
+   "q": "關於美國「健康照護機構聯合評鑑委員會」（The Joint Commission on Accreditation of Healthease Organization）的敘述，下列何者正確？",
    "o": [
     "為確保公正，其為公部門組織",
     "其宣言是不斷改善公眾的醫療保健",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "使用標準化的評估（standardized assessments）時，其中的再測信度（test–retestreliability）定義是指以下何者？",
+   "q": "使用標準化的評估（standardized assessments）時，其中的再測信度（test–retest reliability）定義是指以下何者？",
    "o": [
     "對於病況未有太多變化的個案所重複測得的數據應趨一致",
     "不同的治療師針對同一個案所測出的結果應趨一致",

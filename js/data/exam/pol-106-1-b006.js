@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "is the condition of habitually using a narcotic drug having lost the power of self-control with respectto it.",
+   "q": "is the condition of habitually using a narcotic drug having lost the power of self-control with respect to it.",
    "o": [
     "Addiction",
     "Psychological screening",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Police agencies across Michigan are going to be stepping ＿＿＿ drunk driving enforcement in the comingmonths.",
+   "q": "Police agencies across Michigan are going to be stepping ＿＿＿ drunk driving enforcement in the coming months.",
    "o": [
     "of",
     "for",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Security and intelligence agencies that generally operate undercover have played an increasingly importantrole in combating ＿＿＿ , especially since the September 11 attacks in the United States in 2001.",
+   "q": "Security and intelligence agencies that generally operate undercover have played an increasingly important role in combating ＿＿＿ , especially since the September 11 attacks in the United States in 2001.",
    "o": [
     "tournament",
     "tourism",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Many of the Pacific Ocean’s island nations with only a few thousand citizens and no major industries arelimited in preventing their economies from becoming staging grounds for ＿＿＿ crime syndicates.",
+   "q": "Many of the Pacific Ocean’s island nations with only a few thousand citizens and no major industries are limited in preventing their economies from becoming staging grounds for ＿＿＿ crime syndicates.",
    "o": [
     "transcultural",
     "intercultural",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A person can waive constitutionally provided protections against unreasonable searches and seizures andallow an officer to search home, person, and property. Such a search is known as ＿＿＿ .",
+   "q": "A person can waive constitutionally provided protections against unreasonable searches and seizures and allow an officer to search home, person, and property. Such a search is known as ＿＿＿ .",
    "o": [
     "consent search",
     "plain view search",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Policing is most often performed by the public ＿＿＿ forces that patrol public spaces, often in markedcars, and whose members wear a uniform.",
+   "q": "Policing is most often performed by the public ＿＿＿ forces that patrol public spaces, often in marked cars, and whose members wear a uniform.",
    "o": [
     "congressional",
     "constabulary",
@@ -841,7 +841,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b006'] = {
    "o": [
     "NYPD was established more than 170 years ago.",
     "Local control was a political necessity in the middle of 19th century.",
-    "Since the residency requirement was enforced, two-thirds to three-fourths of the police lived in the wardin which they worked.",
+    "Since the residency requirement was enforced, two-thirds to three-fourths of the police lived in the ward in which they worked.",
     "The cost of transportation was one of the reasons why the police would like to live near their workplace."
    ],
    "psg": "When the New York Police Department (NYPD) was established in 1845, Mayor Isaac Varian expressed the hope that the city’s peace officers would be “but a part of the citizens” rather than outsiders. To that end, each ward had its own police station, while policemen were required to live in the precinct. Local control was a political necessity of the time, but with the department established, localism began a long decline. The residency requirement was never strictly enforced, but at first, two-thirds to three-fourths of the police lived in the ward in which they worked. After the requirement was abolished in 1857, the number of local residents dropped to less than half. Regardless of the rules, practical considerations dictated living near the workplace since mass transit was limited and expensive.",
@@ -852,7 +852,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b006'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, what is the most likely percentage of the NYPD officers living in the precinctthey worked in the second half of the 19th century？",
+   "q": "According to the passage, what is the most likely percentage of the NYPD officers living in the precinct they worked in the second half of the 19th century？",
    "o": [
     "3/4",
     "1/4",

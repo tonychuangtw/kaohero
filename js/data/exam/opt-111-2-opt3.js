@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['opt-111-2-opt3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "單一清晰雙眼視覺區域（zone of clear and single binocular vision, ZCSBV）與固視偏差曲線圖（fixationdisparity curve）使用於下列何種分析？",
+   "q": "單一清晰雙眼視覺區域（zone of clear and single binocular vision, ZCSBV）與固視偏差曲線圖（fixation disparity curve）使用於下列何種分析？",
    "o": [
     "調節靈敏度（accommodative facility）",
     "眼球運動功能（ocular motor function）",

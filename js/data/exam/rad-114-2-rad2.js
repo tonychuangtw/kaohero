@@ -946,7 +946,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "有關哺乳動物細胞的輻射敏感度敘述，下列那些正確？①紅血球母細胞屬規則分裂（divideregularly）但沒分化（no differentiation）的細胞，其輻射敏感度高 ②骨髓細胞屬分化分裂（differentiating intermitotic）細胞，其輻射敏感度較高 ③成人肝細胞屬不規則分裂（donot divide regularly），其對輻射有中等的敏感度 ④神經細胞屬不分裂但高度分化細胞，其輻射敏感度低",
+   "q": "有關哺乳動物細胞的輻射敏感度敘述，下列那些正確？①紅血球母細胞屬規則分裂（divide regularly）但沒分化（no differentiation）的細胞，其輻射敏感度高 ②骨髓細胞屬分化分裂（differentiating intermitotic）細胞，其輻射敏感度較高 ③成人肝細胞屬不規則分裂（do not divide regularly），其對輻射有中等的敏感度 ④神經細胞屬不分裂但高度分化細胞，其輻射敏感度低",
    "o": [
     "①②③④",
     "僅①②③",

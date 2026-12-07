@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列為機械通氣的模式，請依照被推出的年代先後順序做正確排列：①assist-control（A/C） ②intermittentmandatory ventilation（IMV） ③mandatory minute volume ventilation（MMV） ④pressure supportventilation（PSV）",
+   "q": "下列為機械通氣的模式，請依照被推出的年代先後順序做正確排列：①assist-control（A/C） ②intermittent mandatory ventilation（IMV） ③mandatory minute volume ventilation（MMV） ④pressure support ventilation（PSV）",
    "o": [
     "①②③④",
     "②③④①",
@@ -928,7 +928,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Intermittent positive pressure breathing（IPPB）治療時建議之最小潮氣容積應占吸氣量（inspiratorycapacity）的多少比率（％）？",
+   "q": "Intermittent positive pressure breathing（IPPB）治療時建議之最小潮氣容積應占吸氣量（inspiratory capacity）的多少比率（％）？",
    "o": [
     "20",
     "25",

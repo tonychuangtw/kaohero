@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Arzt : “Was kann ich für Sie tun?”Patient: ________________",
+   "q": "Arzt : “Was kann ich für Sie tun?” Patient: ________________",
    "o": [
     "Es tut mir leid.",
     "Ich habe Kopfschmerzen.",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: Restaurant König, guten Tag.B: Guten Tag. Ich möchte einen Tisch _______ reservieren.",
+   "q": "A: Restaurant König, guten Tag. B: Guten Tag. Ich möchte einen Tisch _______ reservieren.",
    "o": [
     "für den Namen Lee",
     "zu 15 Personen",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A: Ihr Wasserkocher funktioniert also nicht. Haben Sie denn schon den Stecker kontrolliert?B: Jetzt tun Sie bitte nicht so, _________ ich den Stecker nicht in die Steckdose stecken_________! Daran liegt es wirklich nicht!",
+   "q": "A: Ihr Wasserkocher funktioniert also nicht. Haben Sie denn schon den Stecker kontrolliert? B: Jetzt tun Sie bitte nicht so, _________ ich den Stecker nicht in die Steckdose stecken_________! Daran liegt es wirklich nicht!",
    "o": [
     "ob ... kann",
     "als ob ... könnte",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Kunde: Ich möchte Tabletten kaufen. Da ist die Verpackung.Apotheker: Für diese Tabletten brauchen Sie ein ______. Sie sind verschreibungspflichtig.",
+   "q": "Kunde: Ich möchte Tabletten kaufen. Da ist die Verpackung. Apotheker: Für diese Tabletten brauchen Sie ein ______. Sie sind verschreibungspflichtig.",
    "o": [
     "Rezept",
     "Abholschein",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Gast: Meinem Freund ist extrem schlecht. Er hat sich schon mehrmals ______ und hat starkeBauchschmerzen.Rezeptionist: Was hat er gegessen?",
+   "q": "Gast: Meinem Freund ist extrem schlecht. Er hat sich schon mehrmals ______ und hat starke Bauchschmerzen.Rezeptionist: Was hat er gegessen?",
    "o": [
     "ausgeben",
     "übergeben",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Notrufzentrale: Sie sprechen mit dem Notruf, Müller am Apparat.Reiseführer: Mein Freund ist zusammengebrochen. Er ist ______.",
+   "q": "Notrufzentrale: Sie sprechen mit dem Notruf, Müller am Apparat. Reiseführer: Mein Freund ist zusammengebrochen. Er ist ______.",
    "o": [
     "regsam",
     "munter",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Ich bin jetzt noch auf der Autobahn und stehe schon seit einer Stunde ______, deshalb kann ich nichtam Meeting teilnehmen.",
+   "q": "Ich bin jetzt noch auf der Autobahn und stehe schon seit einer Stunde ______, deshalb kann ich nicht am Meeting teilnehmen.",
    "o": [
     "in der Überschwemmung",
     "in der Landstraße",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Reiseleiter: Gibt es in Dresden eine________ mit dem Bus?B: Ja.",
+   "q": "Reiseleiter: Gibt es in Dresden eine________ mit dem Bus? B: Ja.",
    "o": [
     "Durchgang",
     "Stadtrundfahrt",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "F: Und? Wie gefällt Ihnen die Wohnung?G: Es geht so. Sie ist _________ groß, _________ sie hat keinen Balkon.",
+   "q": "F: Und? Wie gefällt Ihnen die Wohnung? G: Es geht so. Sie ist _________ groß, _________ sie hat keinen Balkon.",
    "o": [
     "so ... dass",
     "nicht nur ... sondern auch",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Fahrgast: Entschuldigung. Vor 5 Minunten bin ich ausgestiegen, aber ich habe mein Handy im Zugvergessen. Wie kann ich es finden?Angestellte: Das _________ ist im zweiten Stock.",
+   "q": "Fahrgast: Entschuldigung. Vor 5 Minunten bin ich ausgestiegen, aber ich habe mein Handy im Zug vergessen. Wie kann ich es finden? Angestellte: Das _________ ist im zweiten Stock.",
    "o": [
     "Verlustbüro",
     "Fundbüro",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Immer mehr Touristen fahren nach Barcelona. Die Stadt leidet unter Wassermangel. Deshalbdemonstrieren viele Einheimische gegen ____________.",
+   "q": "Immer mehr Touristen fahren nach Barcelona. Die Stadt leidet unter Wassermangel. Deshalb demonstrieren viele Einheimische gegen ____________.",
    "o": [
     "das Volle",
     "den Hauptsaison",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A: Stefan macht zwei Wochen Urlaub in Deutschland.B: „Was?! Das kann er sich doch gar nicht leisten!“Welcher der folgenden Sätze sagt sinngemäß das Gleiche?",
+   "q": "A: Stefan macht zwei Wochen Urlaub in Deutschland. B: „Was?! Das kann er sich doch gar nicht leisten!“Welcher der folgenden Sätze sagt sinngemäß das Gleiche?",
    "o": [
     "Dazu ist er viel zu dumm!",
     "Dazu fehlt ihm doch das Geld!",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Im Hotel.Rezeptionist: Was kann ich für Sie tun?Gast: Wir möchten ein anderes Zimmer, denn das Zimmer ______ Zigaretten.",
+   "q": "Im Hotel.Rezeptionist: Was kann ich für Sie tun? Gast: Wir möchten ein anderes Zimmer, denn das Zimmer ______ Zigaretten.",
    "o": [
     "raucht zu",
     "smokt für",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "R: Warum kommen Sie so spät?F: ______ eines Unfalls hat es einen langen Stau gegeben.",
+   "q": "R: Warum kommen Sie so spät? F: ______ eines Unfalls hat es einen langen Stau gegeben.",
    "o": [
     "Deshalb",
     "Darum",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Mann: Wussten Sie, ______ Sie hier nicht parken dürfen?Frau: Entschuldigung! Das wusste ich nicht. Ich fahre gleich weg.",
+   "q": "Mann: Wussten Sie, ______ Sie hier nicht parken dürfen? Frau: Entschuldigung! Das wusste ich nicht. Ich fahre gleich weg.",
    "o": [
     "dass",
     "damit",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Bemerkungen zu einem Theaterbesuch.Welcher Satz passt nicht zu den drei anderen?",
+   "q": "Bemerkungen zu einem Theaterbesuch. Welcher Satz passt nicht zu den drei anderen?",
    "o": [
     "Davon verstehe ich nichts.",
     "Dafür habe ich kein Verständnis.",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Gast: Entschuldigung, gibt es hier ______? Ich möchte ins Internet gehen.Rezeptionist: Ja. Das Passwort steht auf dieser Karte.",
+   "q": "Gast: Entschuldigung, gibt es hier ______? Ich möchte ins Internet gehen. Rezeptionist: Ja. Das Passwort steht auf dieser Karte.",
    "o": [
     "WAIFEI",
     "WAILAN",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Reiseführer: Gestern Abend hat es geregnet und nachts wurde es dann sehr kalt.Busfahrer: Ja, das stimmt. Jetzt ist es total ______ auf den Straßen.",
+   "q": "Reiseführer: Gestern Abend hat es geregnet und nachts wurde es dann sehr kalt. Busfahrer: Ja, das stimmt. Jetzt ist es total ______ auf den Straßen.",
    "o": [
     "glatt",
     "eisnig",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Kunde: Darf ich das Kleid anprobieren?Verkäufer: Ja, da hinten sind die ______.",
+   "q": "Kunde: Darf ich das Kleid anprobieren? Verkäufer: Ja, da hinten sind die ______.",
    "o": [
     "Umziehenzimmer",
     "Umkleidekabinen",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Verkäufer: Diese Hose ist schön!Kunde: Aber sie sieht ein bisschen kurz aus. Ich möchte sie ______ nehmen.",
+   "q": "Verkäufer: Diese Hose ist schön! Kunde: Aber sie sieht ein bisschen kurz aus. Ich möchte sie ______ nehmen.",
    "o": [
     "in anderer Nummer",
     "eine größere Zahl",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Wir konnten diesen Winter nicht in den Skiurlaub fahren, ______ in den Bergen war zu wenigSchnee.",
+   "q": "Wir konnten diesen Winter nicht in den Skiurlaub fahren, ______ in den Bergen war zu wenig Schnee.",
    "o": [
     "deshalb",
     "denn",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "K: Entschuldigung, wann beginnt die nächste ______ durchs Museum?M: Um 11 Uhr.",
+   "q": "K: Entschuldigung, wann beginnt die nächste ______ durchs Museum? M: Um 11 Uhr.",
    "o": [
     "Führung",
     "Rundfahrt",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Kunde: Haben Sie Bier ohne Alkohol?Ober: Ja, wir haben ______ Bier. Hier ist die Getränkekarte.",
+   "q": "Kunde: Haben Sie Bier ohne Alkohol? Ober: Ja, wir haben ______ Bier. Hier ist die Getränkekarte.",
    "o": [
     "alkoholweges",
     "alkoholohnes",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Kunde: Wo ist das Restaurant König?Verkäufer: Das Restaurant König ist im elften Stock. Da ist ______.",
+   "q": "Kunde: Wo ist das Restaurant König? Verkäufer: Das Restaurant König ist im elften Stock. Da ist ______.",
    "o": [
     "die Stromtreppe",
     "der Hochzug",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Kundin: Könnte ich diesen Rock ______? Ich habe ihn gestern bei Ihnen gekauft.Verkäufer: Haben Sie die Quittung dabei?",
+   "q": "Kundin: Könnte ich diesen Rock ______? Ich habe ihn gestern bei Ihnen gekauft. Verkäufer: Haben Sie die Quittung dabei?",
    "o": [
     "zurücknehmen",
     "umtauschen",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "TSMC wird wohl eine neue Fabrik in Dresden errichten.Dresden liegt ________ Deutschland.",
+   "q": "TSMC wird wohl eine neue Fabrik in Dresden errichten. Dresden liegt ________ Deutschland.",
    "o": [
     "östlich von",
     "im Osten um",
@@ -1001,8 +1001,8 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "type": "single",
    "q": "Im Text geht es _____.",
    "o": [
-    "darum, dass die deutsche Bundesregierung bald ein allgemeines Tempolimit auf Autobahnenbeschließen muss",
-    "um Argumente von Befürwortern und Gegnern eines allgemeinen Tempolimits auf deutschenAutobahnen",
+    "darum, dass die deutsche Bundesregierung bald ein allgemeines Tempolimit auf Autobahnen beschließen muss",
+    "um Argumente von Befürwortern und Gegnern eines allgemeinen Tempolimits auf deutschen Autobahnen",
     "darum, wie sich tödliche Verkehrsunfälle auf den Straßen verhindern lassen",
     "um die Produktion von CO2"
    ],

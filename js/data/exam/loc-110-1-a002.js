@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['loc-110-1-a002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "I agree with you and fully ＿＿＿ your opinion that the only way this problem can be solved is by cross-culturallearning.",
+   "q": "I agree with you and fully ＿＿＿ your opinion that the only way this problem can be solved is by cross-cultural learning.",
    "o": [
     "announce",
     "authorize",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['loc-110-1-a002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Airlines should ＿＿＿ passengers who are bumped off overbooked flights by providing them with free meals andaccommodation.",
+   "q": "Airlines should ＿＿＿ passengers who are bumped off overbooked flights by providing them with free meals and accommodation.",
    "o": [
     "arraign",
     "dissemble",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['loc-110-1-a002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "The ＿＿＿ of natural resources is not accidental, because many physical factors need to be in place, such as theland, climate and altitude to form such a wide area of coal mine.",
+   "q": "The ＿＿＿ of natural resources is not accidental, because many physical factors need to be in place, such as the land, climate and altitude to form such a wide area of coal mine.",
    "o": [
     "deprivation",
     "delegation",

@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt4'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "以酵素連結免疫吸附分析（enzyme-linked immunosorbent assay）檢測病毒抗體，加入阻斷液（blockingreagent）的主要目的為何？",
+   "q": "以酵素連結免疫吸附分析（enzyme-linked immunosorbent assay）檢測病毒抗體，加入阻斷液（blocking reagent）的主要目的為何？",
    "o": [
     "減少非專一性抗原抗體結合",
     "區分檢體的 IgG 與 IgM",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列會造成呼吸道感染的病毒，何者屬於副黏液病毒科中的成員？①鼻病毒（rhinovirus） ②流感病毒（influenza virus） ③副流感病毒（parainfluenza virus） ④呼吸道融合病毒（respiratorysyncytial virus） ⑤腮腺炎病毒（mumps virus）",
+   "q": "下列會造成呼吸道感染的病毒，何者屬於副黏液病毒科中的成員？①鼻病毒（rhinovirus） ②流感病毒（influenza virus） ③副流感病毒（parainfluenza virus） ④呼吸道融合病毒（respiratory syncytial virus） ⑤腮腺炎病毒（mumps virus）",
    "o": [
     "①②③",
     "②③④",

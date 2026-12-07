@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列何種染色體基因突變會導致失養素（dystrophin）缺失，而產生裘馨氏肌失養症（Duchennemuscular dystrophy）？",
+   "q": "下列何種染色體基因突變會導致失養素（dystrophin）缺失，而產生裘馨氏肌失養症（Duchenne muscular dystrophy）？",
    "o": [
     "Y染色體",
     "X染色體",

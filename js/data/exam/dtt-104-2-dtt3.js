@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['dtt-104-2-dtt3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列何種印模術應用在下顎遠伸性局部缺牙印模時，最有可能使缺牙區前的遠端支柱牙（distalabutment）在咀嚼時受到最大扭矩（torque）？",
+   "q": "下列何種印模術應用在下顎遠伸性局部缺牙印模時，最有可能使缺牙區前的遠端支柱牙（distal abutment）在咀嚼時受到最大扭矩（torque）？",
    "o": [
     "功能性印模術 （functional impression）",
     "動態印模術（dynamic impression）",

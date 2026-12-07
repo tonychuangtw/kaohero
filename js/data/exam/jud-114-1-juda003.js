@@ -559,7 +559,7 @@ window.APP_EXAM_PAPERS['jud-114-1-juda003'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, what does the idea that mammals had an opportunity to radiate into availableniches imply?",
+   "q": "According to the passage, what does the idea that mammals had an opportunity to radiate into available niches imply?",
    "o": [
     "Mammals struggled for millions of years in the available Mesozoic undergrowth.",
     "Mammals could spread out into new territory due to the extinction of dinosaurs.",

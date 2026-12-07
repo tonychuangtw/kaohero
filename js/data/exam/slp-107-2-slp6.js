@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp6'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "輔助溝通系統介入策略中常教導輔助溝通系統使用者詢問「以夥伴為焦點的問題（partner-focusedquestions）」，下列何項比較可能是「以夥伴為焦點的問題」？",
+   "q": "輔助溝通系統介入策略中常教導輔助溝通系統使用者詢問「以夥伴為焦點的問題（partner-focused questions）」，下列何項比較可能是「以夥伴為焦點的問題」？",
    "o": [
     "「你週末過得如何？」",
     "「今天天氣如何？」",
@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "承上題，該測驗的陽性可能比率（positive likelihood ratio, LR+）和陰性可能比率（negative likelihoodratio, LR-）分別為何？",
+   "q": "承上題，該測驗的陽性可能比率（positive likelihood ratio, LR+）和陰性可能比率（negative likelihood ratio, LR-）分別為何？",
    "o": [
     "LR+ = 0.88，LR- = 0.75",
     "LR+ = 0.75，LR- = 0.88",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Sackett 等人（2000）提出以前景問題（foreground question, FQ）來尋找實證本位服務（Evidence-basedpractice, EBP）的外在證據，FQs 應包括患者或問題（P）、處置方案（I）、比較/對照（C）及成果（O）等四項成分，請問 FQs “失語症患者接受個別治療是否優於團體治療”，缺乏何種成分？",
+   "q": "Sackett 等人（2000）提出以前景問題（foreground question, FQ）來尋找實證本位服務（Evidence-based practice, EBP）的外在證據，FQs 應包括患者或問題（P）、處置方案（I）、比較/對照（C）及成果（O）等四項成分，請問 FQs “失語症患者接受個別治療是否優於團體治療”，缺乏何種成分？",
    "o": [
     "P",
     "I",

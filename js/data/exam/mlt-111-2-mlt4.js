@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列那些細胞具有可識別病原相關分子模式（pathogen-associated molecular patterns, PAMPs）的toll-likereceptor？①巨噬細胞（macrophage） ②樹突細胞（dendritic cell） ③上皮細胞（epithelial cell） ④肥大細胞（mast cell） ⑤B細胞（B cell）",
+   "q": "下列那些細胞具有可識別病原相關分子模式（pathogen-associated molecular patterns, PAMPs）的toll-like receptor？①巨噬細胞（macrophage） ②樹突細胞（dendritic cell） ③上皮細胞（epithelial cell） ④肥大細胞（mast cell） ⑤B細胞（B cell）",
    "o": [
     "僅①②③",
     "僅③④⑤",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "T細胞在胸腺的成熟過程中，會歷經許多不同的階段，下列順序何者正確（DP: double positive; DN:doublenegative; SP: single positive）？",
+   "q": "T細胞在胸腺的成熟過程中，會歷經許多不同的階段，下列順序何者正確（DP: double positive; DN:double negative; SP: single positive）？",
    "o": [
     "DN1→ DN2→ DN3→ DN4→ DP→ SP",
     "SP→ DN1→ DN2→ DN3→ DN4→ DP",

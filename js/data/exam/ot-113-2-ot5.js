@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "對職能治療師而言，在國際健康功能與身心障礙分類系統（International Classification ofFunctioning, Disability, and Health, ICF）中日常生活領域的9個項目，就是職能治療的那一個核心概念？",
+   "q": "對職能治療師而言，在國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability, and Health, ICF）中日常生活領域的9個項目，就是職能治療的那一個核心概念？",
    "o": [
     "職能",
     "個案因子",
@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列職能治療師對學習者的提問，何者運用了促進學習的四象限模式中的「低階提問（lower orderquestions）」？",
+   "q": "下列職能治療師對學習者的提問，何者運用了促進學習的四象限模式中的「低階提問（lower order questions）」？",
    "o": [
     "這裡可能有什麼問題？",
     "接下來你要做什麼？",
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot5'] = {
    "o": [
     "輕度（mild）智能障礙個案在執行基礎日常生活活動（basic activities of daily living）大多能夠自理，且能夠勝任不強調認知技巧的職業",
     "中度（moderate）智能障礙個案大多能參與支持性就業（supported employment），且工具性日常生活活動（instrumental activities of daily living）可獨立執行",
-    "重度（severe）智能障礙個案的語言能力有限，基礎日常生活活動（basic activities of dailyliving）及工具性日常生活活動（instrumental activities of daily living）皆需要他人協助",
+    "重度（severe）智能障礙個案的語言能力有限，基礎日常生活活動（basic activities of daily living）及工具性日常生活活動（instrumental activities of daily living）皆需要他人協助",
     "極重度（profound）智能障礙個案經常出現感覺和身體損傷，且與他人社交互動有困難"
    ],
    "a": 1,

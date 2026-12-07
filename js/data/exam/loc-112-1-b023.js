@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int f(int m, int n){return (m>n)?(m-n):(m+n);}int main() {cout << f(f(3, 4), f(6, 5)) << endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int f(int m, int n){return (m>n)?(m-n):(m+n);}int main() {cout << f(f(3, 4), f(6, 5)) << endl; return 0;}",
    "o": [
     "3",
     "6",
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "呼叫下列 C 函式，若傳入兩字串 \"abcd\" 與 \"babc\"，將會在螢幕上輸出那兩個字母？int f(char *s, char *t){char *p1,*p2;for (p1 = s; *p1; p1++){for (p2 = t; *p2; p2++)if (*p1 == *p2) break;if (*p2 == '\\0') break;}printf(\"%c %c\", *p1, *s);return p1－s;}",
+   "q": "呼叫下列 C 函式，若傳入兩字串 \"abcd\" 與 \"babc\"，將會在螢幕上輸出那兩個字母？int f(char *s, char *t){char *p1,*p2;for (p1 = s; *p1; p1++){for (p2 = t; *p2; p2++)if (*p1 == *p2) break;if (*p2 == '\\0') break;}printf(\"%c %c\", *p1, *s); return p1－s;}",
    "o": [
     "'a' 與 'b'",
     "'b' 與 'c'",
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式，輸出結果為何？#include <stdio.h>int i = 2, j = 1;void sub(int *m, int *n) {*m = i + *n;*n = j + *m;printf(\"(%d, %d)\", *m, *n);printf(\"(%d, %d)\", i++, j++);}int main(void) {sub(&i, &j);printf(\"(%d, %d)\", i, j);return 0;}",
+   "q": "執行下列 C 程式，輸出結果為何？#include <stdio.h>int i = 2, j = 1;void sub(int *m, int *n) {*m = i + *n;*n = j + *m;printf(\"(%d, %d)\", *m, *n); printf(\"(%d, %d)\", i++, j++);}int main(void) {sub(&i, &j);printf(\"(%d, %d)\", i, j); return 0;}",
    "o": [
     "(2, 4) (2, 4) (3, 5)",
     "(3, 4) (3, 4) (4, 5)",

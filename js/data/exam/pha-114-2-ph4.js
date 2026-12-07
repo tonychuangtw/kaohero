@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "醫師處方ampicillin 1,500 mg in 100 mL D5W IV infusion for 30 min，若以20 drops/mL的IVset注射，則infusion rate約多少drops/min？",
+   "q": "醫師處方ampicillin 1,500 mg in 100 mL D5W IV infusion for 30 min，若以20 drops/mL的IV set注射，則infusion rate約多少drops/min？",
    "o": [
     "67",
     "38",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "沈女士，術後經評估須使用total parenteral nutrition（TPN），經計算她每天需要10 gnitrogen，下列何者錯誤？",
+   "q": "沈女士，術後經評估須使用total parenteral nutrition（TPN），經計算她每天需要10 g nitrogen，下列何者錯誤？",
    "o": [
     "相當於每天需要800 mL的10％ amino acid solution",
     "須每週監測albumin",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有關全靜脈營養（TPN）製劑之組成，下列何者為等張溶液？①amino acid solution ②dextrosesolution ③fat emulsion",
+   "q": "有關全靜脈營養（TPN）製劑之組成，下列何者為等張溶液？①amino acid solution ②dextrose solution ③fat emulsion",
    "o": [
     "①③",
     "僅②",
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph4'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "醫師處方cefazolin為心臟手術前預防性抗生素，但病人曾因penicillin發生anaphylacticshock，藥師應如何處理？",
+   "q": "醫師處方cefazolin為心臟手術前預防性抗生素，但病人曾因penicillin發生anaphylactic shock，藥師應如何處理？",
    "o": [
     "覆核通過使用cefazolin",
     "建議醫師將cefazolin換成cephalexin",

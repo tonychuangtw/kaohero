@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "陳小姐20歲，因第一型糖尿病接受insulin injection治療，包括insulin aspart 5 units SC tid ac與insulin glargine 14 units SChs。最近血糖控制良好，惟常有夜間盜汗，作噩夢，睡醒後嚴重頭痛問題，以下是她最近血糖監測結果，其後續治療的建議為何？7 AM 140～240 mg/dLNoon 120～150 mg/dL5 PM 90～130 mg/dL11 PM 90～120 mg/dL3 AM 60～90 mg/dL",
+   "q": "陳小姐20歲，因第一型糖尿病接受insulin injection治療，包括insulin aspart 5 units SC tid ac與insulin glargine 14 units SC hs。最近血糖控制良好，惟常有夜間盜汗，作噩夢，睡醒後嚴重頭痛問題，以下是她最近血糖監測結果，其後續治療的建議為何？7 AM 140～240 mg/dLNoon 120～150 mg/dL5 PM 90～130 mg/dL11 PM 90～120 mg/dL3 AM 60～90 mg/dL",
    "o": [
     "提高早餐前insulin aspart劑量",
     "提高三餐前insulin aspart劑量",

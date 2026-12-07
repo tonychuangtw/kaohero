@@ -1126,7 +1126,7 @@ window.APP_EXAM_PAPERS['tcm-113-1-cmc2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "7歲男孩，早晚容易打噴嚏、流鼻水、鼻塞，西醫小兒科醫師診斷為常年型過敏性鼻炎（perennialallergic rhinitis），以臺灣的情況，下列敘述何者最不適當？",
+   "q": "7歲男孩，早晚容易打噴嚏、流鼻水、鼻塞，西醫小兒科醫師診斷為常年型過敏性鼻炎（perennial allergic rhinitis），以臺灣的情況，下列敘述何者最不適當？",
    "o": [
     "常年型過敏性鼻炎常見對塵蟎（dust mite）過敏",
     "臨床表現類似中醫病名診斷「鼻淵」",

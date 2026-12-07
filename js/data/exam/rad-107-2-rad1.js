@@ -714,7 +714,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "抗利尿激素（antidiuretic hormone, ADH）作用在遠曲小管（distal convoluted tubule）及集尿管（collectingduct）上時，會導致下列何種現象發生？",
+   "q": "抗利尿激素（antidiuretic hormone, ADH）作用在遠曲小管（distal convoluted tubule）及集尿管（collecting duct）上時，會導致下列何種現象發生？",
    "o": [
     "增加水的再吸收",
     "減少水的再吸收",
@@ -769,7 +769,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況會減少25-羥基維生素D（25-OH-vitamin D）轉換成1,25-雙羥維生素D（1,25-(OH)2-vitaminD）？",
+   "q": "下列何種情況會減少25-羥基維生素D（25-OH-vitamin D）轉換成1,25-雙羥維生素D（1,25-(OH)2-vitamin D）？",
    "o": [
     "低鈣飲食",
     "副甲狀腺機能亢進",
@@ -1107,7 +1107,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad1'] = {
    "q": "有關多發性硬化症（multiple sclerosis ）之病理變化，下列何者正確？",
    "o": [
     "大腦內基底核的尾核（caudate nuclei）、殼腦（putamen）和蒼白球 (globus pallidus）內的神經元持續退化",
-    "大腦皮質萎縮，顯微鏡下可見神經細纖維纏結（neurofibrillary tangles）、老化神經斑塊（senile neuriticplaque）、類澱粉血管病（amyloid angiopathy）",
+    "大腦皮質萎縮，顯微鏡下可見神經細纖維纏結（neurofibrillary tangles）、老化神經斑塊（senile neuritic plaque）、類澱粉血管病（amyloid angiopathy）",
     "明顯之髓鞘（myelin sheath）崩解，而其所包圍的神經軸突則是正常的",
     "脊髓前角運動神經元退化"
    ],

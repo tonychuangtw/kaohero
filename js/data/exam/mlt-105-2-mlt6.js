@@ -846,7 +846,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Clinical and Laboratory Standards Institute（CLSI）所定的 fluconazole對Candida spp. MIC（minimal inhibitionconcentration）之判讀是抑制多少%Candida之生長？",
+   "q": "Clinical and Laboratory Standards Institute（CLSI）所定的 fluconazole對Candida spp. MIC（minimal inhibition concentration）之判讀是抑制多少%Candida之生長？",
    "o": [
     "50",
     "70",

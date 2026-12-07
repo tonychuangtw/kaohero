@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['dtt-114-2-dtt2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下顎第一大臼齒咬合面築蠟的步驟，正確順序為何？①形成牙尖嵴（cuspal ridges） ②置放邊緣嵴（marginalridges） ③置放咬頭錐（cones）",
+   "q": "下顎第一大臼齒咬合面築蠟的步驟，正確順序為何？①形成牙尖嵴（cuspal ridges） ②置放邊緣嵴（marginal ridges） ③置放咬頭錐（cones）",
    "o": [
     "①③②",
     "②③①",

@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "當一 MOS 電晶體操作於飽和模式（saturation-mode）時，其汲極電流 ID 與電晶體之過驅電壓（overdrivevoltage）Vov 的關係為：",
+   "q": "當一 MOS 電晶體操作於飽和模式（saturation-mode）時，其汲極電流 ID 與電晶體之過驅電壓（overdrive voltage）Vov 的關係為：",
    "o": [
     "ID 正比於 1/Vov",
     "ID 與 Vov 無關",

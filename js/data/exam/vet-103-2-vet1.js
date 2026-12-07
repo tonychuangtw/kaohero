@@ -884,7 +884,7 @@ window.APP_EXAM_PAPERS['vet-103-2-vet1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "有關良性但具功能性之腎上腺皮質腫瘤的描述，何者正確？①常伴隨另一側腎上腺的萎縮②常會抑制腦下垂體ACTH的分泌 ③萎縮的腎上腺皮質有莢膜纖維及小球帶（zonaglomerulosa）的保留 ④肉眼病變萎縮的腎上腺中髓質亦已消失",
+   "q": "有關良性但具功能性之腎上腺皮質腫瘤的描述，何者正確？①常伴隨另一側腎上腺的萎縮②常會抑制腦下垂體ACTH的分泌 ③萎縮的腎上腺皮質有莢膜纖維及小球帶（zona glomerulosa）的保留 ④肉眼病變萎縮的腎上腺中髓質亦已消失",
    "o": [
     "①②③",
     "①②④",
@@ -912,7 +912,7 @@ window.APP_EXAM_PAPERS['vet-103-2-vet1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列對於功能性副甲狀腺chief cell adenoma的描述，何者正確？①高血鈣症 ②parathyroidhormone分泌量不變 ③破骨細胞作用增強 ④面部骨質增生（facial hyperostosis）",
+   "q": "下列對於功能性副甲狀腺chief cell adenoma的描述，何者正確？①高血鈣症 ②parathyroid hormone分泌量不變 ③破骨細胞作用增強 ④面部骨質增生（facial hyperostosis）",
    "o": [
     "①②③",
     "①②④",

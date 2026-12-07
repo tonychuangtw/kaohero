@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "磁振造影中，若梯度大小（gradient amplitude）為1 G/cm，上升時間（rise time）為0.2 s，則扭轉速率（slewrate）為多少mT/(m．s) ？",
+   "q": "磁振造影中，若梯度大小（gradient amplitude）為1 G/cm，上升時間（rise time）為0.2 s，則扭轉速率（slew rate）為多少mT/(m．s) ？",
    "o": [
     "0.2",
     "2",

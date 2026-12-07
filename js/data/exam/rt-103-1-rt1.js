@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "若肺功能資料顯示：FVC＝80% of predicted；FEV₁/FVC＝55%；FEF25%-75%＝60% ofpredicted；DLco＝95% of predicted。最可能用於診斷下列何種疾病？",
+   "q": "若肺功能資料顯示：FVC＝80% of predicted；FEV₁/FVC＝55%；FEF25%-75%＝60% of predicted；DLco＝95% of predicted。最可能用於診斷下列何種疾病？",
    "o": [
     "肺纖維化（pulmonary fibrosis）",
     "慢性支氣管炎（chronic bronchitis）",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "當動脈血中二氧化碳分壓維持在較正常範圍要高的數值時，則周邊化學受體（peripheralchemoreceptor）對血中氧氣分壓降低的反應會：",
+   "q": "當動脈血中二氧化碳分壓維持在較正常範圍要高的數值時，則周邊化學受體（peripheral chemoreceptor）對血中氧氣分壓降低的反應會：",
    "o": [
     "增加",
     "降低",
@@ -944,7 +944,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列藥品何者是xanthine類化合物中，唯一用來治療氣喘及慢性阻塞性肺部疾病（chronicobstructive pulmonary disease）用藥？",
+   "q": "下列藥品何者是xanthine類化合物中，唯一用來治療氣喘及慢性阻塞性肺部疾病（chronic obstructive pulmonary disease）用藥？",
    "o": [
     "caffeine",
     "theophylline",

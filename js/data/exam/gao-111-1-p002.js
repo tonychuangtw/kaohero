@@ -501,7 +501,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The company worked hard to ____ communication with its customers in the hope of promoting mutualunderstanding.",
+   "q": "The company worked hard to ____ communication with its customers in the hope of promoting mutual understanding.",
    "o": [
     "discourage",
     "enhance",
@@ -529,7 +529,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "To reduce pollution, the government resorts to renewable or ____ energy resources such as solar energy andbioenergy.",
+   "q": "To reduce pollution, the government resorts to renewable or ____ energy resources such as solar energy and bioenergy.",
    "o": [
     "alternative",
     "explicit",
@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The ____ of depression are not fully understood but are likely to be a complex combination of genetic,environmental, and psychosocial factors.",
+   "q": "The ____ of depression are not fully understood but are likely to be a complex combination of genetic, environmental, and psychosocial factors.",
    "o": [
     "causes",
     "effects",
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p002'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following is one of the bad influences that hikikomori impose on Japanesesociety?",
+   "q": "According to the passage, which of the following is one of the bad influences that hikikomori impose on Japanese society?",
    "o": [
     "They make up the main workforce in Japan.",
     "They become financial burdens to the government.",

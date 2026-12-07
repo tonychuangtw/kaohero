@@ -71,7 +71,7 @@ window.APP_EXAM_PAPERS['phs-111-1-phs006'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "個體之健康決控（health locus of control）可能影響其健康行為，一般可分為內控型（internallocus of control）和外控型（external locus of control），下列敘述何者錯誤？",
+   "q": "個體之健康決控（health locus of control）可能影響其健康行為，一般可分為內控型（internal locus of control）和外控型（external locus of control），下列敘述何者錯誤？",
    "o": [
     "屬於內控型者傾向將健康歸因於內部因素，例如：遺傳",
     "屬於內控型者在面對健康問題時可能傾向自己努力去解決問題",
@@ -84,7 +84,7 @@ window.APP_EXAM_PAPERS['phs-111-1-phs006'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "學者 Seyle 曾提出「一般適應症候群（General Adaptation Syndrome）」之概念，以及個體持續面對壓力時可能之不同反應，包含衰竭（exhaustion）、抗拒（resistance）、警覺反應（alarmreaction）等階段，下列何者為正確之順序？",
+   "q": "學者 Seyle 曾提出「一般適應症候群（General Adaptation Syndrome）」之概念，以及個體持續面對壓力時可能之不同反應，包含衰竭（exhaustion）、抗拒（resistance）、警覺反應（alarm reaction）等階段，下列何者為正確之順序？",
    "o": [
     "抗拒期、警覺反應期、衰竭期",
     "衰竭期、抗拒期、警覺反應期",
@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['phs-111-1-phs006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "計畫行為理論（Planned Behavioral Theory）指出，對行為的態度由對「行為的信念（behavioralbelief）」所組成，下列何者屬於對行為的信念的敘述？",
+   "q": "計畫行為理論（Planned Behavioral Theory）指出，對行為的態度由對「行為的信念（behavioral belief）」所組成，下列何者屬於對行為的信念的敘述？",
    "o": [
     "我的同事贊成我吸菸",
     "吸菸可能導致肺癌",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['phs-111-1-phs006'] = {
    "type": "single",
    "q": "下列有關健康促進計畫的評價（evaluation）之敘述，何者錯誤？",
    "o": [
-    "辦完一場工作坊，調查學員對活動的滿意度與感受到的幫助程度，是一種結果評價（outcomeevaluation）",
+    "辦完一場工作坊，調查學員對活動的滿意度與感受到的幫助程度，是一種結果評價（outcome evaluation）",
     "子宮頸癌篩檢可降低子宮頸癌死亡率，政府責成所屬機構配合辦理篩檢場次逐年增加，為一種過程評價（process evaluation）指標",
     "某機構辦理菸害防治宣導活動，了解參與者之菸害知識是否有所提升，是一種結果評價（outcome evaluation）",
     "監控計畫是否按照預定的規劃推動，是一種過程評價（process evaluation）"

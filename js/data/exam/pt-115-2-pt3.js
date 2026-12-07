@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是經皮神經電刺激（TENS）用於疼痛控制之理論基礎？①門閥控制理論（gate controltheory） ②內因嗎啡（endogenous opiates）的生成 ③局部血管擴張效果 ④刺激副交感神經系統",
+   "q": "下列那些是經皮神經電刺激（TENS）用於疼痛控制之理論基礎？①門閥控制理論（gate control theory） ②內因嗎啡（endogenous opiates）的生成 ③局部血管擴張效果 ④刺激副交感神經系統",
    "o": [
     "僅①",
     "僅②③",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列何項工具可以被用來評估關節活動角度？①動作捕捉及分析系統（motion capture and analysissystems） ②陀螺儀（gyroscopes） ③傾角儀（inclinometers）",
+   "q": "下列何項工具可以被用來評估關節活動角度？①動作捕捉及分析系統（motion capture and analysis systems） ②陀螺儀（gyroscopes） ③傾角儀（inclinometers）",
    "o": [
     "僅③",
     "僅①②",

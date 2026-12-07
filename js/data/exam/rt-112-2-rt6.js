@@ -936,7 +936,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "關於肺部黏膜相關淋巴組織淋巴瘤（pulmonary mucosa-associated lymphoid tissue-type lymphoma,MALToma），下列敘述何者錯誤？",
+   "q": "關於肺部黏膜相關淋巴組織淋巴瘤（pulmonary mucosa-associated lymphoid tissue-type lymphoma, MALToma），下列敘述何者錯誤？",
    "o": [
     "屬於low-grade B cell lymphoma",
     "診斷時多為45歲以上，且男性稍微居多",

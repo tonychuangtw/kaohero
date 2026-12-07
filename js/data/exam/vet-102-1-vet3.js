@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['vet-102-1-vet3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "紅血球生成素具有下列那些作用？①減少新形成先祖細胞（progenitor cells）之凋亡 ②使前紅血細胞（prorubricytes）分化為成熟紅血球 ③抑制已分裂紅血球成長過程的細胞（erythroidcells）之血紅素合成 ④阻斷綿羊從成年型之HbA轉變為成年型之HbC的血紅素合成作用",
+   "q": "紅血球生成素具有下列那些作用？①減少新形成先祖細胞（progenitor cells）之凋亡 ②使前紅血細胞（prorubricytes）分化為成熟紅血球 ③抑制已分裂紅血球成長過程的細胞（erythroid cells）之血紅素合成 ④阻斷綿羊從成年型之HbA轉變為成年型之HbC的血紅素合成作用",
    "o": [
     "①②",
     "②③",

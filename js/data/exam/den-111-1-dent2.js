@@ -178,7 +178,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
    "q": "關於疱疹病毒（herpes virus）所引起的疾病或現象，下列敘述何者正確？",
    "o": [
     "急性疱疹性口齦炎（acute herpetic gingivostomatitis）是HHV-8 所引起",
-    "幾乎所有的復發性疱疹性口齦炎（recurrent herpetic gingivostomatitis）都發生在非角化黏膜（non-keratinizedmucosa）",
+    "幾乎所有的復發性疱疹性口齦炎（recurrent herpetic gingivostomatitis）都發生在非角化黏膜（non-keratinized mucosa）",
     "單純疱疹第二型的感染都在腰部以下，不會有口腔內的感染",
     "疱疹性唇炎（herpes labialis）最常出現在嘴唇周邊的皮膚"
    ],
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "35歲女性因舌痛就醫（如圖），自述不吃葷食已經2年，發現自己的舌苔比以前少，則她較可能得了何種疾病？①正中菱形舌炎（median rhomboid glossitis） ② Hunter's glossitis ③再生不良性貧血（aplasticanemia） ④惡性貧血（pernicious anemia）",
+   "q": "35歲女性因舌痛就醫（如圖），自述不吃葷食已經2年，發現自己的舌苔比以前少，則她較可能得了何種疾病？①正中菱形舌炎（median rhomboid glossitis） ② Hunter's glossitis ③再生不良性貧血（aplastic anemia） ④惡性貧血（pernicious anemia）",
    "o": [
     "①③",
     "②④",
@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "針對含有高量氧化矽基質的全瓷系統贋復物，要如何做表面處理才具有較有效的黏著強度（bondingstrength）？",
+   "q": "針對含有高量氧化矽基質的全瓷系統贋復物，要如何做表面處理才具有較有效的黏著強度（bonding strength）？",
    "o": [
     "用磷酸處理後，再塗黏著劑（bonding agent）",
     "用磷酸處理後，再塗矽烷化劑（silane），再塗黏著劑（bonding agent）",

@@ -304,7 +304,7 @@ window.APP_EXAM_PAPERS['pt-111-2-pt1'] = {
     "第一型肌肉纖維（type I fiber）直徑較第二型肌肉纖維（type II fiber）大",
     "第一型肌肉纖維（type I fiber）收縮產生的力量較第二型肌肉纖維（type II fiber）大",
     "和第二型肌肉纖維（type II fiber）相比，第一型肌肉纖維（type I fiber）被較大的運動神經元支配",
-    "第一型肌肉纖維（type II fiber）的肌球蛋白（myosin）上三磷酸腺苷（ATP）酶作用速度較第二型纖維（typeII fiber）肌球蛋白 ATP 酶作用速度慢"
+    "第一型肌肉纖維（type II fiber）的肌球蛋白（myosin）上三磷酸腺苷（ATP）酶作用速度較第二型纖維（type II fiber）肌球蛋白 ATP 酶作用速度慢"
    ],
    "void": true,
    "a": 0

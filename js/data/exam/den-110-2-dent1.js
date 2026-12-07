@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列那一條顏面神經分支，非介於內聽道孔（internal acoustic meatus foramen）及莖乳突孔（stylomastoidforamen）之間分出？",
+   "q": "下列那一條顏面神經分支，非介於內聽道孔（internal acoustic meatus foramen）及莖乳突孔（stylomastoid foramen）之間分出？",
    "o": [
     "鼓索神經",
     "岩大神經",
@@ -431,7 +431,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent1'] = {
    "o": [
     "發生的原因有可能是上顎太大或下顎太小所造成",
     "根據西方統計通常其發生率是高於安格氏分類三級（Angle's classification Class III）",
-    "下顎第一大臼齒的近心頰側溝（mesiobuccal groove）比起上顎第一大臼齒的近心頰側咬頭（mesiobuccalcusp）是偏向遠心",
+    "下顎第一大臼齒的近心頰側溝（mesiobuccal groove）比起上顎第一大臼齒的近心頰側咬頭（mesiobuccal cusp）是偏向遠心",
     "有伴隨嚴重的水平覆蓋（overjet）是屬於第二分類（division 2）"
    ],
    "a": 3,

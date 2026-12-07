@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['opt-106-2-opt5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "葡萄膜炎常見的併發症包括下列何者？①白內障 ②眼瞼下垂 ③青光眼 ④角膜失養症（cornealdystrophy）",
+   "q": "葡萄膜炎常見的併發症包括下列何者？①白內障 ②眼瞼下垂 ③青光眼 ④角膜失養症（corneal dystrophy）",
    "o": [
     "①②",
     "①③",

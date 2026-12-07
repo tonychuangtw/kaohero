@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['jud-114-1-judb010'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "根據彼得・格林伍德（Peter Greenwood）的主張，下列何者最能描述「選擇性監禁（SelectiveIncapacitation）」政策的核心目的與作法？",
+   "q": "根據彼得・格林伍德（Peter Greenwood）的主張，下列何者最能描述「選擇性監禁（Selective Incapacitation）」政策的核心目的與作法？",
    "o": [
     "針對初犯者提早介入並勸導改過",
     "對所有犯罪者實施一致化的矯治處遇方案",

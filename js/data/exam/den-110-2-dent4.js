@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "在美國麻醉學會（ASA）的術前麻醉身體狀態的評估上，患者具有嚴重的全身性疾病（severe systemicdisease），且經常對生命造成威脅，是屬於第幾級分級？",
+   "q": "在美國麻醉學會（ASA）的術前麻醉身體狀態的評估上，患者具有嚴重的全身性疾病（severe systemic disease），且經常對生命造成威脅，是屬於第幾級分級？",
    "o": [
     "ASA III",
     "ASA IV",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "拔除上顎第一大臼齒應阻斷下列那些神經？①posterior superior alveolar nerve ②middle superior alveolarnerve ③anterior superior alveolar nerve ④anterior palatine nerve ⑤nasopalatine nerve",
+   "q": "拔除上顎第一大臼齒應阻斷下列那些神經？①posterior superior alveolar nerve ②middle superior alveolar nerve ③anterior superior alveolar nerve ④anterior palatine nerve ⑤nasopalatine nerve",
    "o": [
     "①②③",
     "①②④",

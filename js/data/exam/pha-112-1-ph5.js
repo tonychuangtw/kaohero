@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "林先生裝有人工關節，罹患 MRSA（methicillin-resistant Staphylococcus aureus）之感染性關節炎（infectiousarthritis），其治療可同時給與 vancomycin 與下列何種抗生素以增加療效？",
+   "q": "林先生裝有人工關節，罹患 MRSA（methicillin-resistant Staphylococcus aureus）之感染性關節炎（infectious arthritis），其治療可同時給與 vancomycin 與下列何種抗生素以增加療效？",
    "o": [
     "amikacin",
     "gentamicin",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "接受化學治療的病人，在給與預防性止吐藥品，仍發生的噁心嘔吐，屬於 chemotherapy-indured nousea andvomiting（CINV）之何種型態？",
+   "q": "接受化學治療的病人，在給與預防性止吐藥品，仍發生的噁心嘔吐，屬於 chemotherapy-indured nousea and vomiting（CINV）之何種型態？",
    "o": [
     "急性（acute）",
     "延遲性（delayed）",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "50 歲男性，180 公分，72 公斤，serum creatinine 濃度為 1.0 mg/dL，以 Cockcroft-Gault 法估計其 creatinineclearance 大約為多少 mL/min？",
+   "q": "50 歲男性，180 公分，72 公斤，serum creatinine 濃度為 1.0 mg/dL，以 Cockcroft-Gault 法估計其 creatinine clearance 大約為多少 mL/min？",
    "o": [
     "100",
     "90",
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列外用類固醇依效力（potency）由強至弱排序，何者正確？①dexamethasone 0.1% cream ②triamcinoloneacetonide 0.1% cream ③mometasone furoate 0.1% ointment ④triamcinolone acetonide 0.1% ointment",
+   "q": "下列外用類固醇依效力（potency）由強至弱排序，何者正確？①dexamethasone 0.1% cream ②triamcinolone acetonide 0.1% cream ③mometasone furoate 0.1% ointment ④triamcinolone acetonide 0.1% ointment",
    "o": [
     "①②③④",
     "①②④③",
@@ -1028,7 +1028,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "王小姐 31 歲，剛生完小孩；近日常頭暈虛弱，其 Hgb 7.6 g/dL、Hct 25%、MCV 75 μm³、MCH 20 pg、serumiron 40 μg/dL、serum ferritin 9 μg/mL，依序回答下列三題。王小姐她可能有下列何種類型貧血？",
+   "q": "王小姐 31 歲，剛生完小孩；近日常頭暈虛弱，其 Hgb 7.6 g/dL、Hct 25%、MCV 75 μm³、MCH 20 pg、serum iron 40 μg/dL、serum ferritin 9 μg/mL，依序回答下列三題。王小姐她可能有下列何種類型貧血？",
    "o": [
     "macrocytic and hypochromic anemia",
     "microcytic and hyperchromic anemia",
@@ -1084,7 +1084,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "有關早期局部（＞1 cm 或腋下淋巴結侵犯陽性）乳癌之治療，下列何者正確？[註：estrogen receptor（ER）；progesterone receptor（PR）；human epidermal growth factor receptor（HER2）；vascular endothelial growth factorreceptor（VEGFR）]",
+   "q": "有關早期局部（＞1 cm 或腋下淋巴結侵犯陽性）乳癌之治療，下列何者正確？[註：estrogen receptor（ER）；progesterone receptor（PR）；human epidermal growth factor receptor（HER2）；vascular endothelial growth factor receptor（VEGFR）]",
    "o": [
     "所有乳癌病人都應該進行 ER/PR/HER2/VEGFR 受體表現的檢測",
     "所有 ER(+)病人都應該接受荷爾蒙治療",

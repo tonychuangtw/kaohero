@@ -104,7 +104,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "依據波士頓失語症診斷分類法（Boston Diagnostic Aphasia Classification），傳導型失語症（conductionaphasia）與跨皮質型失語症（transcortical aphasia）二者最明顯不同之處為下列何者？",
+   "q": "依據波士頓失語症診斷分類法（Boston Diagnostic Aphasia Classification），傳導型失語症（conduction aphasia）與跨皮質型失語症（transcortical aphasia）二者最明顯不同之處為下列何者？",
    "o": [
     "聽覺理解（auditory comprehension）",
     "語句複誦（sentence repetition）",
@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "語言治療師想了解失語症個案在聽覺理解歷程中的「聽覺音韻分析（auditory phonological analysis）」之能力，透過下列何種方式最為適當？①詞彙判斷任務（lexical decision task） ②最小配對判斷（minimal pair discrimination） ③詞彙圖片配對（word-picture matching） ④同義詞判斷（synonymjudgment） ⑤非詞複誦（nonword repetition）",
+   "q": "語言治療師想了解失語症個案在聽覺理解歷程中的「聽覺音韻分析（auditory phonological analysis）」之能力，透過下列何種方式最為適當？①詞彙判斷任務（lexical decision task） ②最小配對判斷（minimal pair discrimination） ③詞彙圖片配對（word-picture matching） ④同義詞判斷（synonym judgment） ⑤非詞複誦（nonword repetition）",
    "o": [
     "②⑤",
     "①④",

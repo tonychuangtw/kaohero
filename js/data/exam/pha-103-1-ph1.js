@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列骨質疏鬆（Osteoporosis）治療藥物中，何者屬於選擇性雌性素受體調節劑（Selectiveestrogen receptor modulators）？",
+   "q": "下列骨質疏鬆（Osteoporosis）治療藥物中，何者屬於選擇性雌性素受體調節劑（Selective estrogen receptor modulators）？",
    "o": [
     "Alendronate",
     "Calcitonin",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "一位Rh-negative母親生下了一個Rho(D)-positive女嬰，這位母親還想再生一個孩子；為了避免之後懷孕引起的新生兒溶血疾病 （hemolytic disease of the newborn，或 erythroblastosisfetalis），醫師必需在生下女嬰後24-72小時內，最好給與該母親何種藥物？",
+   "q": "一位Rh-negative母親生下了一個Rho(D)-positive女嬰，這位母親還想再生一個孩子；為了避免之後懷孕引起的新生兒溶血疾病 （hemolytic disease of the newborn，或 erythroblastosis fetalis），醫師必需在生下女嬰後24-72小時內，最好給與該母親何種藥物？",
    "o": [
     "Rho(D) immunoglobulin",
     "Immunoglobulin intravenous",

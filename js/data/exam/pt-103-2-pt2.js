@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列有關治療項目“Pt. was seen BID for gait & transfer training & LE AROMexercises.”的敘述，何者錯誤？",
+   "q": "下列有關治療項目“Pt. was seen BID for gait & transfer training & LE AROM exercises.”的敘述，何者錯誤？",
    "o": [
     "病患一週要來治療兩次",
     "治療項目之一是步態訓練",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "物理治療師在判斷實證的可靠程度時，下列證據來源可信度（reliability）高低的順序（由高至低）為何？①臨床觀察（clinical observation）結果 ②隨機對照試驗（randomizedcontrolled trials）結果 ③對照試驗（controlled trials）結果",
+   "q": "物理治療師在判斷實證的可靠程度時，下列證據來源可信度（reliability）高低的順序（由高至低）為何？①臨床觀察（clinical observation）結果 ②隨機對照試驗（randomized controlled trials）結果 ③對照試驗（controlled trials）結果",
    "o": [
     "②③①",
     "①②③",

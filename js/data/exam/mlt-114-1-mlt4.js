@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列那個病毒為黃病毒屬，且在其傳播週期（transmission cycle）中，除節肢動物宿主（primaryvector）外，人類是最主要的放大宿主（amplifying host）？",
+   "q": "下列那個病毒為黃病毒屬，且在其傳播週期（transmission cycle）中，除節肢動物宿主（primary vector）外，人類是最主要的放大宿主（amplifying host）？",
    "o": [
     "Chikungunya virus",
     "Japanese encephalitis virus",

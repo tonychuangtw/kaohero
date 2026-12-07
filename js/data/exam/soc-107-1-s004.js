@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['soc-107-1-s004'] = {
    "o": [
     "根據「推動社會福利社區化實施要點」的內容，更名為「福利服務社區化」更為名實相符",
     "服務可近性、社會整合以及福利社會的具體實踐是其目的",
-    "福利社區化包含了在社區中服務（service in the community）以及由社區來服務（service by thecommunity）兩大意涵",
+    "福利社區化包含了在社區中服務（service in the community）以及由社區來服務（service by the community）兩大意涵",
     "政府 80 年代以來的社會福利政策之一，參酌社區照顧的理念，希望社區組織成為「由社區照顧」的服務提供者"
    ],
    "a": 3,

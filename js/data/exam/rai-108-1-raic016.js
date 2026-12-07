@@ -560,7 +560,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "圖電路中雙極性接面電晶體之增益 β = 100，小訊號參數 rπ = 1.44 kΩ，則此電路之轉角頻率（cornerfrequency）約為多少？",
+   "q": "圖電路中雙極性接面電晶體之增益 β = 100，小訊號參數 rπ = 1.44 kΩ，則此電路之轉角頻率（corner frequency）約為多少？",
    "o": [
     "23.2 Hz",
     "30.2 Hz",

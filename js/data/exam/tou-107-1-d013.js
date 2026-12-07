@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Una guida turistica, dunque, deve ＿＿＿ essere ben preparata sul sito da visitare e su usi,costumi e tradizioni legati a quello specifico posto.",
+   "q": "Una guida turistica, dunque, deve ＿＿＿ essere ben preparata sul sito da visitare e su usi, costumi e tradizioni legati a quello specifico posto.",
    "o": [
     "innanzitutto",
     "dopotutto",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "- Stasera vi porto a mangiare il rinomato tofu “puzzolente”.- Bisogna ＿＿＿ ?- No, non importa, non si tratta di un ristorante: al mercato notturno troveremo sicuramente unposto a sedere.",
+   "q": "- Stasera vi porto a mangiare il rinomato tofu “puzzolente”.- Bisogna ＿＿＿ ?- No, non importa, non si tratta di un ristorante: al mercato notturno troveremo sicuramente un posto a sedere.",
    "o": [
     "riservare",
     "prenotare",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Pochi sono ＿＿＿ del fatto che la tanto apprezzata rete metro di Taipei – fiore all’occhiello deitrasporti pubblici della città – sia anche il risultato di una fruttuosa collaborazione con l’Italia,Paese che vanta competenze tecnologiche, ingegneristiche e produttive all’avanguardia innumerosi settori.",
+   "q": "Pochi sono ＿＿＿ del fatto che la tanto apprezzata rete metro di Taipei – fiore all’occhiello dei trasporti pubblici della città – sia anche il risultato di una fruttuosa collaborazione con l’Italia, Paese che vanta competenze tecnologiche, ingegneristiche e produttive all’avanguardia in numerosi settori.",
    "o": [
     "conoscenti",
     "a conoscenza",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Il regista Hu Jinquan, scomparso nel 1997, viene spesso ＿＿＿ con la proiezione retrospettiva dialcuni tra i suoi film più acclamati nei maggiori festival cinematografici dell’isola.",
+   "q": "Il regista Hu Jinquan, scomparso nel 1997, viene spesso ＿＿＿ con la proiezione retrospettiva di alcuni tra i suoi film più acclamati nei maggiori festival cinematografici dell’isola.",
    "o": [
     "ricordato",
     "festeggiato",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Gli appassionati di arte cinese non potranno mancare di ＿＿＿ il Museo Nazionale almeno unavolta durante la loro permanenza a Taipei.",
+   "q": "Gli appassionati di arte cinese non potranno mancare di ＿＿＿ il Museo Nazionale almeno una volta durante la loro permanenza a Taipei.",
    "o": [
     "frequentare",
     "esaminare",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Il grattacielo Taipei 101, conosciuto a livello internazionale per lo spettacolo dei fuochi d’artificioa capodanno, è ＿＿＿ di numerosi uffici.",
+   "q": "Il grattacielo Taipei 101, conosciuto a livello internazionale per lo spettacolo dei fuochi d’artificio a capodanno, è ＿＿＿ di numerosi uffici.",
    "o": [
     "luogo",
     "sede",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "All’interno di un padiglione presso il monumento commemorativo di Chiang Kai-shek c’è unagrande ＿＿＿ dove spesso si tengono esibizioni dell’opera di Pechino o di quella del sud dellaCina.",
+   "q": "All’interno di un padiglione presso il monumento commemorativo di Chiang Kai-shek c’è unagrande ＿＿＿ dove spesso si tengono esibizioni dell’opera di Pechino o di quella del sud della Cina.",
    "o": [
     "camera",
     "stanza",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Durante la vostra visita di Taipei, se siete amanti dei bagni nelle sorgenti termali, è d’obbligo unapiccola ＿＿＿ a Beitou.",
+   "q": "Durante la vostra visita di Taipei, se siete amanti dei bagni nelle sorgenti termali, è d’obbligo una piccola ＿＿＿ a Beitou.",
    "o": [
     "fase",
     "sosta",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Nelle sedi principali della libreria Eslite è possibile trovare una grande ＿＿＿ delle maggioririviste cinematografiche internazionali.",
+   "q": "Nelle sedi principali della libreria Eslite è possibile trovare una grande ＿＿＿ delle maggiori riviste cinematografiche internazionali.",
    "o": [
     "riunione",
     "produzione",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "I turisti cercano ormai gran parte delle informazioni a loro necessarie su internet, evitando così diacquistare e ＿＿＿ una di quelle voluminose e spesso poco aggiornate guide turistiche cheabbondano sugli scaffali di ogni libreria.",
+   "q": "I turisti cercano ormai gran parte delle informazioni a loro necessarie su internet, evitando così di acquistare e ＿＿＿ una di quelle voluminose e spesso poco aggiornate guide turistiche che abbondano sugli scaffali di ogni libreria.",
    "o": [
     "consultare",
     "ammirare",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Per affermarsi sul mercato, questa nuova compagnia telefonica mette a disposizione deisuoi ＿＿＿ quattro ore di telefonate mensili gratuite.",
+   "q": "Per affermarsi sul mercato, questa nuova compagnia telefonica mette a disposizione dei suoi ＿＿＿ quattro ore di telefonate mensili gratuite.",
    "o": [
     "abbonati",
     "consumatori",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Durante ＿＿＿ , secondo la tradizione, si osserva la luna insieme alla famiglia mangiandoyuebing, ossia i dolcetti della luna.",
+   "q": "Durante ＿＿＿ , secondo la tradizione, si osserva la luna insieme alla famiglia mangiando yuebing, ossia i dolcetti della luna.",
    "o": [
     "la Commemorazione dei Defunti",
     "la Festa di Primavera",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Nelle metropoli asiatiche spesso si ha l’impressione che, piuttosto che un ＿＿＿ per migliorarela vita, internet sia ormai divenuto un sostituto della vita reale.",
+   "q": "Nelle metropoli asiatiche spesso si ha l’impressione che, piuttosto che un ＿＿＿ per migliorare la vita, internet sia ormai divenuto un sostituto della vita reale.",
    "o": [
     "procedimento",
     "strumento",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Se sei uno studente, non importa da quale paese tu venga, potrai esibire il tesserino della tuauniversità per ottenere ＿＿＿ sui biglietti dei principali luoghi d’interesse.",
+   "q": "Se sei uno studente, non importa da quale paese tu venga, potrai esibire il tesserino della tua università per ottenere ＿＿＿ sui biglietti dei principali luoghi d’interesse.",
    "o": [
     "riduzioni",
     "saldi",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Tra me e la mia amica non è accaduto niente che una bella ＿＿＿ non possa risolvere. Non v’èalcun motivo di preoccuparsi.",
+   "q": "Tra me e la mia amica non è accaduto niente che una bella ＿＿＿ non possa risolvere. Non v’è alcun motivo di preoccuparsi.",
    "o": [
     "chiacchiera",
     "chiacchierona",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Vorrei andare a Tokyo questo fine settimana, ma non so ancora se mi ＿＿＿ possibile trovare unbiglietto.",
+   "q": "Vorrei andare a Tokyo questo fine settimana, ma non so ancora se mi ＿＿＿ possibile trovare un biglietto.",
    "o": [
     "fosse",
     "è stato",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "questa strada ti troverai in una piccola piazza, da lì prendi il vicolo sulla sinistra e seiarrivato.",
+   "q": "questa strada ti troverai in una piccola piazza, da lì prendi il vicolo sulla sinistra e sei arrivato.",
    "o": [
     "Andando",
     "Seguendo",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Se vuoi visitare il Museo Nazionale, potrai ＿＿＿ facilmente prendendo un autobus dallastazione di Shilin.",
+   "q": "Se vuoi visitare il Museo Nazionale, potrai ＿＿＿ facilmente prendendo un autobus dalla stazione di Shilin.",
    "o": [
     "raggiungere",
     "raggiungerci",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Visitare Alishan durante la primavera, quando i ciliegi sono ＿＿＿ fiore, è un’esperienzaindimenticabile.",
+   "q": "Visitare Alishan durante la primavera, quando i ciliegi sono ＿＿＿ fiore, è un’esperienza indimenticabile.",
    "o": [
     "in",
     "con",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "“I cittadini sono vivamente pregati di collaborare col Comune per la rapida promozione dellaraccolta differenziata”.Questo annuncio parla di ＿＿＿ .",
+   "q": "“I cittadini sono vivamente pregati di collaborare col Comune per la rapida promozione della raccolta differenziata”.Questo annuncio parla di ＿＿＿ .",
    "o": [
     "ecologia",
     "industria",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "“Regola la temperatura sui 200 gradi. Verso la fine accendi il grill superiore per alcuni minuti, finquando si formerà una deliziosa crosticina; non dimenticare però di tenere leggermente aperto losportello per evitare che il calore eccessivo danneggi il vetro”.Di quale elettrodomestico si sta parlando?",
+   "q": "“Regola la temperatura sui 200 gradi. Verso la fine accendi il grill superiore per alcuni minuti, fin quando si formerà una deliziosa crosticina; non dimenticare però di tenere leggermente aperto lo sportello per evitare che il calore eccessivo danneggi il vetro”. Di quale elettrodomestico si sta parlando?",
    "o": [
     "Il forno",
     "Il tostapane",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "“Ecco rovinato tutto il divertimento! Due minuti fa, mentre ero ancora in fila per comprare ilbiglietto, un tizio è uscito dalla sala rivelando di proposito il nome dell’assassino. Perfetto, no?”In cosa consiste il “divertimento” di cui si parla?",
+   "q": "“Ecco rovinato tutto il divertimento! Due minuti fa, mentre ero ancora in fila per comprare il biglietto, un tizio è uscito dalla sala rivelando di proposito il nome dell’assassino. Perfetto, no?” In cosa consiste il “divertimento” di cui si parla?",
    "o": [
     "Leggere un giallo",
     "Guardare un film",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "“Dovrai usare la tessera elettronica appena salito. Nel caso di un tragitto piuttosto lungo, ilconducente ti chiederà di usarla di nuovo prima di scendere”.Stai dando dei consigli a un tuo amico straniero che vuole prendere ＿＿＿ .",
+   "q": "“Dovrai usare la tessera elettronica appena salito. Nel caso di un tragitto piuttosto lungo, il conducente ti chiederà di usarla di nuovo prima di scendere”. Stai dando dei consigli a un tuo amico straniero che vuole prendere ＿＿＿ .",
    "o": [
     "l’autobus",
     "la metropolitana",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Mi chiamo Anna Chen e nel 2015 ＿＿＿ una laurea in Ristorazione e gestione alberghierapresso uno dei maggiori atenei di Taipei.",
+   "q": "Mi chiamo Anna Chen e nel 2015 ＿＿＿ una laurea in Ristorazione e gestione alberghiera presso uno dei maggiori atenei di Taipei.",
    "o": [
     "ho svolto",
     "ho superato",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Per gestire al meglio una situazione di emergenza e prestare assistenza di primo soccorso ènecessario non farsi prendere dal panico e saper ＿＿＿ le persone infortunate.",
+   "q": "Per gestire al meglio una situazione di emergenza e prestare assistenza di primo soccorso è necessario non farsi prendere dal panico e saper ＿＿＿ le persone infortunate.",
    "o": [
     "assicurare",
     "compiangere",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Con un’efficiente rete di trasporti urbani a basso tasso di inquinamento, Taipei è un esempio, nonsolamente in Asia, sui temi di ＿＿＿ e salvaguardia dell’ambiente.",
+   "q": "Con un’efficiente rete di trasporti urbani a basso tasso di inquinamento, Taipei è un esempio, non solamente in Asia, sui temi di ＿＿＿ e salvaguardia dell’ambiente.",
    "o": [
     "mobilità",
     "connettività",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "“Vorrei chiederle, se fosse possibile, di cambiare cuccetta: il tizio sopra di me russa in una manieraincredibile e io ho bisogno di dormire. Domattina, appena arrivato, dovrò partecipare a unaconferenza”.Stai parlando ＿＿＿ .",
+   "q": "“Vorrei chiederle, se fosse possibile, di cambiare cuccetta: il tizio sopra di me russa in una maniera incredibile e io ho bisogno di dormire. Domattina, appena arrivato, dovrò partecipare a una conferenza”.Stai parlando ＿＿＿ .",
    "o": [
     "a un’hostess",
     "a un capostazione",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "“Per risollevare le vendite dei quotidiani in forma cartacea, a partire dal primo del prossimo mesenon dovrai fare altro che venire da me o recarti dal tuo edicolante di fiducia, dove potrai acquistareun abbonamento mensile con uno sconto di ben 40 centesimi su ogni singola copia”.Qual è la professione della persona che parla?",
+   "q": "“Per risollevare le vendite dei quotidiani in forma cartacea, a partire dal primo del prossimo mese non dovrai fare altro che venire da me o recarti dal tuo edicolante di fiducia, dove potrai acquistare un abbonamento mensile con uno sconto di ben 40 centesimi su ogni singola copia”. Qual è la professione della persona che parla?",
    "o": [
     "Capostazione",
     "Bibliotecario",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "“Il condizionatore non funziona; ve l’ho fatto più volte presente, ma non è servito a nulla. Adessoperò pretendo almeno una riduzione sui due pernottamenti”.",
+   "q": "“Il condizionatore non funziona; ve l’ho fatto più volte presente, ma non è servito a nulla. Adesso però pretendo almeno una riduzione sui due pernottamenti”.",
    "o": [
     "Ti lamenti col tuo padrone di casa.",
     "Ti lamenti alla reception dell’albergo.",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "“Mi scusi, vorrei inoltrare domanda per il rimborso del supplemento per l’alta velocità, perchésono arrivato con oltre venti minuti di ritardo”.",
+   "q": "“Mi scusi, vorrei inoltrare domanda per il rimborso del supplemento per l’alta velocità, perché sono arrivato con oltre venti minuti di ritardo”.",
    "o": [
     "Ti scusi per il tuo ritardo al lavoro.",
     "Non vuoi pagare al casello dell’autostrada.",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Non è consentito introdurre nel museo borse voluminose e valigie. È proibito consumare cibi ebevande di qualsiasi genere. È assolutamente vietato toccare le opere d’arte. Non è consentitol’accesso agli animali.",
+   "q": "Non è consentito introdurre nel museo borse voluminose e valigie. È proibito consumare cibi e bevande di qualsiasi genere. È assolutamente vietato toccare le opere d’arte. Non è consentito l’accesso agli animali.",
    "o": [
     "Si tratta del regolamento affisso all’entrata di un museo.",
     "Si tratta di una dichiarazione che ti viene richiesto di firmare prima di entrare in un museo.",
@@ -931,10 +931,10 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "type": "single",
    "q": "Pronto, buongiorno! Sono ancora disponibili i biglietti per lo spettacolo di domani sera?",
    "o": [
-    "Stai chiamando la biglietteria del teatro per disdire la prenotazione di alcuni biglietti per unospettacolo.",
-    "Telefoni ad un amico per chiedergli se ha già provveduto all’acquisto dei biglietti per unospettacolo che volevate vedere insieme.",
+    "Stai chiamando la biglietteria del teatro per disdire la prenotazione di alcuni biglietti per uno spettacolo.",
+    "Telefoni ad un amico per chiedergli se ha già provveduto all’acquisto dei biglietti per uno spettacolo che volevate vedere insieme.",
     "Chiami un’amica per dirle che le hai regalato i biglietti per uno spettacolo di suo interesse.",
-    "Stai telefonando alla biglietteria del teatro per sapere se è ancora possibile acquistare i bigliettiper uno spettacolo."
+    "Stai telefonando alla biglietteria del teatro per sapere se è ancora possibile acquistare i biglietti per uno spettacolo."
    ],
    "a": 3,
    "exp": "✅ (D) Pronto（電話用語）加上「明晚的演出還有票嗎」，是打電話到售票處詢問能否購票。\n❌ (A) 句中是詢問有無餘票，不是取消訂位（disdire）。\n❌ (B) 若對象是朋友，不會用 Pronto, buongiorno 這種對機構的正式問法，也不會問「還有票嗎」。\n❌ (C) 內容並未提到已買票送人，也沒有任何贈票的表達。\n📚 出處：義大利語會話：電話詢問購票（biglietteria、disponibili）"
@@ -943,10 +943,10 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "La Biblioteca Comunale mette a disposizione degli utenti 13 postazioni per la navigazione internet.L’accesso è gratuito ed è riservato a tutti coloro abbiano preso iscrizione al servizio prestiti dellaBiblioteca. Per iscriversi è necessario presentare un documento di riconoscimento valido.",
+   "q": "La Biblioteca Comunale mette a disposizione degli utenti 13 postazioni per la navigazione internet. L’accesso è gratuito ed è riservato a tutti coloro abbiano preso iscrizione al servizio prestiti della Biblioteca. Per iscriversi è necessario presentare un documento di riconoscimento valido.",
    "o": [
-    "Una pubblicità promuove il nuovo servizio offerto dalla Biblioteca Comunale in meritoall’accesso a internet.",
-    "Un dipendente di una biblioteca rimprovera un utente perché non è fornito di regolaredocumento per l’accesso a internet.",
+    "Una pubblicità promuove il nuovo servizio offerto dalla Biblioteca Comunale in merito all’accesso a internet.",
+    "Un dipendente di una biblioteca rimprovera un utente perché non è fornito di regolare documento per l’accesso a internet.",
     "Sei in una biblioteca e leggi l’avviso che spiega le norme di accesso a internet.",
     "Due studenti parlano delle regole di accesso a internet della Biblioteca Comunale."
    ],
@@ -957,12 +957,12 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Buonasera, avvocato, sono Rossi. Ho provato a telefonarle diverse volte in giornata ma non mi harisposto nessuno. È urgente, mi potrebbe richiamare il prima possibile a questo numero?",
+   "q": "Buonasera, avvocato, sono Rossi. Ho provato a telefonarle diverse volte in giornata ma non mi ha risposto nessuno. È urgente, mi potrebbe richiamare il prima possibile a questo numero?",
    "o": [
-    "Si tratta del messaggio che il signor Rossi lascia nella segreteria telefonica del suo avvocato perrinviare l’appuntamento a causa di un impegno imprevisto.",
-    "È il messaggio che la segretaria lascia nella segreteria telefonica di un avvocato per ricordargliun appuntamento con il signor Rossi.",
-    "Si tratta del messaggio vocale che il signor Rossi lascia nella segreteria telefonica del suoavvocato per chiedere di essere richiamato.",
-    "È il messaggio che un avvocato lascia nella segreteria telefonica del signor Rossi perconfermargli l’appuntamento."
+    "Si tratta del messaggio che il signor Rossi lascia nella segreteria telefonica del suo avvocato per rinviare l’appuntamento a causa di un impegno imprevisto.",
+    "È il messaggio che la segretaria lascia nella segreteria telefonica di un avvocato per ricordargli un appuntamento con il signor Rossi.",
+    "Si tratta del messaggio vocale che il signor Rossi lascia nella segreteria telefonica del suo avvocato per chiedere di essere richiamato.",
+    "È il messaggio che un avvocato lascia nella segreteria telefonica del signor Rossi per confermargli l’appuntamento."
    ],
    "a": 2,
    "exp": "✅ (C) 說話者自報姓名、說整天打不通、請律師盡快回電到這個號碼，是留在律師電話答錄機上的請求回電留言。\n❌ (A) 留言未提到改期或任何約定。\n❌ (B) 說話者自稱 sono Rossi 且稱對方 avvocato，是本人打給律師，不是祕書。\n❌ (D) 律師不會對自己稱呼 avvocato 並請對方回電。\n📚 出處：義大利語會話：電話留言用語（segreteria telefonica、richiamare）"
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "“Sì, le sto dicendo che il suono dell’erogazione dei contanti l’ho sentito, il problema è che losportello apposito non si è aperto e io non ho potuto prenderli. Dallo scontrino però risulta che ilprelievo sia avvenuto normalmente!”",
+   "q": "“Sì, le sto dicendo che il suono dell’erogazione dei contanti l’ho sentito, il problema è che lo sportello apposito non si è aperto e io non ho potuto prenderli. Dallo scontrino però risulta che il prelievo sia avvenuto normalmente!”",
    "o": [
     "Hai un problema con la biglietteria automatica della stazione.",
     "Al casello autostradale l’impiegato non ti ha dato il resto.",
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "q": "In base al brano, esistono",
    "o": [
     "tre tipologie di spettri: gli antenati, gli spettri affamati e quelli morti per cause non naturali.",
-    "quattro tipologie di spettri: gli antenati, gli spettri affamati, gli spettri di persone morte per causenon naturali e gli spettri degli annegati.",
+    "quattro tipologie di spettri: gli antenati, gli spettri affamati, gli spettri di persone morte per cause non naturali e gli spettri degli annegati.",
     "due tipologie di spettri: gli antenati e gli spettri affamati.",
     "una sola tipologia di spettri."
    ],

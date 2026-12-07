@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c002'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "During the summer there is always a shortage of cheap ＿＿＿ in Kenting area, so you’d better make a reservationfor the room you want in advance.",
+   "q": "During the summer there is always a shortage of cheap ＿＿＿ in Kenting area, so you’d better make a reservation for the room you want in advance.",
    "o": [
     "affluence",
     "accommodation",
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c002'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Many western countries consider a close embrace and kiss a normal greeting, whereas greetings in other countriesmay not ＿＿＿ touching at all.",
+   "q": "Many western countries consider a close embrace and kiss a normal greeting, whereas greetings in other countries may not ＿＿＿ touching at all.",
    "o": [
     "acquaint",
     "undermine",
@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "India is building massive solar stations, helping to drive a global revolution in ＿＿＿ energy to reduce itsdependence on fossil fuels.",
+   "q": "India is building massive solar stations, helping to drive a global revolution in ＿＿＿ energy to reduce its dependence on fossil fuels.",
    "o": [
     "imperial",
     "obstinate",
@@ -655,7 +655,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c002'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Jennifer is very nervous about her new job because she has a ＿＿＿ period of two months before her contract ismade permanent.",
+   "q": "Jennifer is very nervous about her new job because she has a ＿＿＿ period of two months before her contract is made permanent.",
    "o": [
     "professional",
     "progressive",

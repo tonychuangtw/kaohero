@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['pt-114-1-pt5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "在患者主動肩外展過程中，發現肩胛動作大於肱骨動作（如圖），下列何者為較可能之診斷？①冰凍肩 ②旋轉肌群肌腱斷裂 ③彈響肩胛（snapping scapula） ④胸廓出口症候群（thoracicoutlet syndrome）",
+   "q": "在患者主動肩外展過程中，發現肩胛動作大於肱骨動作（如圖），下列何者為較可能之診斷？①冰凍肩 ②旋轉肌群肌腱斷裂 ③彈響肩胛（snapping scapula） ④胸廓出口症候群（thoracic outlet syndrome）",
    "o": [
     "①",
     "①②",
@@ -698,7 +698,7 @@ window.APP_EXAM_PAPERS['pt-114-1-pt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "一位業餘高爾夫球運動員，苦於右髖外側疼痛，經診斷為大轉子滑囊炎（trochantericbursitis）而接受物理治療，目前已進入回到功能（return to function）階段，下列處理原則和方法，何者錯誤？",
+   "q": "一位業餘高爾夫球運動員，苦於右髖外側疼痛，經診斷為大轉子滑囊炎（trochanteric bursitis）而接受物理治療，目前已進入回到功能（return to function）階段，下列處理原則和方法，何者錯誤？",
    "o": [
     "應增加肌力離心收縮訓練和速度控制下的功能動作訓練",
     "以漸進式閉鎖鏈、功能性訓練，強化平衡、神經肌肉控制和肌耐力",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['pt-114-1-pt5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "患有糖尿症血管不全的病人（diabetic dysvascular patient）接受脛骨截肢（transtibialamputation）後，5年平均死亡率為多少？",
+   "q": "患有糖尿症血管不全的病人（diabetic dysvascular patient）接受脛骨截肢（transtibial amputation）後，5年平均死亡率為多少？",
    "o": [
     "< 10%",
     "15～30%",

@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tea-115-1-t2003'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "幼兒園實施學習評量時，下列何項做法較符合「標準參照評量」(criterion-referencedassessment)的精神？",
+   "q": "幼兒園實施學習評量時，下列何項做法較符合「標準參照評量」(criterion-referenced assessment)的精神？",
    "o": [
     "教師於日常活動中持續觀察幼兒的行為表現，並以書面方式記錄其學習歷程",
     "教師事先設定明確的可觀察規準，並依幼兒的學習表現判斷其是否達成該標準",

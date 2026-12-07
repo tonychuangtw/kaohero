@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs003'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "有關於三角致病模式（the epidemiologic triad or triangle）以及餅狀致病模式（Causal Pies,Rothman, 1976），下列何者正確？",
+   "q": "有關於三角致病模式（the epidemiologic triad or triangle）以及餅狀致病模式（Causal Pies, Rothman, 1976），下列何者正確？",
    "o": [
     "三角致病模式以及餅狀致病模式只能擇一解釋疾病的發生",
     "有人暴露到 SARS-CoV-2 病毒，卻未發病，此類傳染病發病現象須以三角致病模式解釋，無法以餅狀致病模式解釋",
@@ -152,7 +152,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs003'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "世代研究估算暴露組或非暴露組的風險時，可能發生個案觀察時間長短不一或失去追蹤（lostto follow-up）的問題，可以用什麼方式解決？",
+   "q": "世代研究估算暴露組或非暴露組的風險時，可能發生個案觀察時間長短不一或失去追蹤（lost to follow-up）的問題，可以用什麼方式解決？",
    "o": [
     "排除觀察時間不長的個案",
     "納入個案的觀察人時進行分析",
@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs003'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "某學校發生疑似食因性傳染病事件，初步調查發現，出現腸胃道症狀學生的發病時間集中在午餐後 4-10 小時，研判可能與食用午餐的某道沙拉有關。調查人員比較有出現腸胃道症狀的學生與未出現腸胃道症狀的學生，兩組所食用菜餚的差異，計算每道菜餚的勝算比（odds ratio,OR）。請問調查員使用的是何種研究法？",
+   "q": "某學校發生疑似食因性傳染病事件，初步調查發現，出現腸胃道症狀學生的發病時間集中在午餐後 4-10 小時，研判可能與食用午餐的某道沙拉有關。調查人員比較有出現腸胃道症狀的學生與未出現腸胃道症狀的學生，兩組所食用菜餚的差異，計算每道菜餚的勝算比（odds ratio, OR）。請問調查員使用的是何種研究法？",
    "o": [
     "生態研究（ecologic study）",
     "世代研究法（cohort study）",
@@ -235,7 +235,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs003'] = {
     "不同縣市國中生之吸菸率因為是來自個別國中生的吸菸率調查，故屬於個體層次的變項（individual-level variables）",
     "行政院環境保護署空氣品質監測網的全國各地區 PM 2.5 濃度無法反映該地區個人暴露的差異，故並不屬於群體層次的變項（macro-level variables）",
     "各縣市的人口密度以及醫療資源，屬於群體層次的變項（macro-level variables）",
-    "群體層次的變項（macro-level variables）無法用之於個體層次之分析（individual-levelanalysis）"
+    "群體層次的變項（macro-level variables）無法用之於個體層次之分析（individual-level analysis）"
    ],
    "a": 2
   },

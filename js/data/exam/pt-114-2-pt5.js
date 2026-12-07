@@ -51,7 +51,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt5'] = {
    "o": [
     "應訓練橫膈呼吸，避免以口呼吸",
     "應做姿態矯正訓練，避免前位頭部（forward head）姿勢",
-    "舌頭頂住上顎以強化舌骨下肌群（infrahyoid muscles）的肌力來抗衡外翼肌（lateralpterygoid）的肌力",
+    "舌頭頂住上顎以強化舌骨下肌群（infrahyoid muscles）的肌力來抗衡外翼肌（lateral pterygoid）的肌力",
     "避免下顎過早突出（early protrusion），可施以尾向牽拉（caudal distraction）的關節鬆動術，以增加關節內旋轉活動度"
    ],
    "a": 2,
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "使用壓力生物回饋儀（pressure biofeedback unit）在趴姿下進行腹橫肌（transversusabdominis）測試或訓練時，下列敘述何者錯誤？",
+   "q": "使用壓力生物回饋儀（pressure biofeedback unit）在趴姿下進行腹橫肌（transversus abdominis）測試或訓練時，下列敘述何者錯誤？",
    "o": [
     "將壓力生物回饋儀橫放於腹部下，回饋儀的下緣大約在髂前上棘（ASIS）下方",
     "將壓力生物回饋儀充氣到70 mmHg後，開始進行測試或訓練",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "一位抱怨肩部在動作時有無力感的病人，檢查發現肩旋轉肌群無力、肩胛內縮測試（scapularretraction test）結果為陽性。下列何者為對此病人最適當的運動處方？①肩胛穩定肌群肌力訓練 ②肩旋轉肌群肌力訓練 ③肩胛活動度運動",
+   "q": "一位抱怨肩部在動作時有無力感的病人，檢查發現肩旋轉肌群無力、肩胛內縮測試（scapular retraction test）結果為陽性。下列何者為對此病人最適當的運動處方？①肩胛穩定肌群肌力訓練 ②肩旋轉肌群肌力訓練 ③肩胛活動度運動",
    "o": [
     "①②",
     "②",
@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt5'] = {
    "q": "一位主訴左髖疼痛，已經影響日常行走和高爾夫球運動之患者，物理治療師評估後認為是左髖退化性關節炎伴隨肌肉失衡的問題，下列治療原則和方法，何者錯誤？",
    "o": [
     "以個別化、病人為中心設計的治療運動，有助於降低疼痛和改善功能活動",
-    "髖退化性關節炎最大受限之關節活動度為髖外轉，可以用動態關節鬆動術（mobilization withmovement）來改善",
+    "髖退化性關節炎最大受限之關節活動度為髖外轉，可以用動態關節鬆動術（mobilization with movement）來改善",
     "可以從臀大肌與臀中肌的肌力訓練和控制開始，進而改善負重活動下所需之穩定和平衡能力",
     "重建站立和行走時，矢狀面（sagittal plane）、冠狀面（frontal plane）的下肢適當排列（alignment）為訓練目標"
    ],
@@ -823,7 +823,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt5'] = {
    "o": [
     "內側縱弓的足底筋膜可以分散壓力",
     "外側縱弓包含跟骨（calcaneus）、骰骨（cuboid）、第四與第五蹠骨（metatarsal bones）",
-    "橫弓包含舟狀骨（navicular）、楔形骨（cuneiforms）、骰骨（cuboid）以及蹠骨（metatarsalbones）",
+    "橫弓包含舟狀骨（navicular）、楔形骨（cuneiforms）、骰骨（cuboid）以及蹠骨（metatarsal bones）",
     "腓骨短肌從小腿外側繞過骰骨（cuboid），可以穩定橫弓"
    ],
    "a": 3,
@@ -1017,7 +1017,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "正常懷孕之孕婦進行有氧運動時，其強度可用柏格自覺用力係數（Borg scale of perceivedexertion）來監控，適當範圍應為下列何者？",
+   "q": "正常懷孕之孕婦進行有氧運動時，其強度可用柏格自覺用力係數（Borg scale of perceived exertion）來監控，適當範圍應為下列何者？",
    "o": [
     "6～8（非常非常輕鬆）",
     "9～11（有點輕鬆～輕鬆）",
@@ -1031,7 +1031,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "經重量訓練後，選手突然出現嚴重頭痛、視力模糊、頭暈想吐，甚至左側偏盲（lefthemianopia）之症狀，下列判斷與處置何者最正確？",
+   "q": "經重量訓練後，選手突然出現嚴重頭痛、視力模糊、頭暈想吐，甚至左側偏盲（left hemianopia）之症狀，下列判斷與處置何者最正確？",
    "o": [
     "可能是腦部問題，打119，緊急送醫",
     "可能是腦部問題，拿AED急救，並予以CPR",
@@ -1045,7 +1045,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "有一籃球選手上場比賽時因肩膀疼痛而無法投球進籃，暫停下場檢查發現選手明顯圓肩（roundedshoulder），棘上肌肌腱有觸痛，沒有腫脹或無力現象，空罐測試（empty can test）結果為疼痛但有力。冰敷後，做投籃動作的疼痛消失，經判定後可立即回場（return to play）。在選手回場前，下列那一項處置無法協助避免其棘上肌二度傷害？",
+   "q": "有一籃球選手上場比賽時因肩膀疼痛而無法投球進籃，暫停下場檢查發現選手明顯圓肩（rounded shoulder），棘上肌肌腱有觸痛，沒有腫脹或無力現象，空罐測試（empty can test）結果為疼痛但有力。冰敷後，做投籃動作的疼痛消失，經判定後可立即回場（return to play）。在選手回場前，下列那一項處置無法協助避免其棘上肌二度傷害？",
    "o": [
     "對棘上肌執行肌貼（kinesiotaping）",
     "對盂肱關節執行關節鬆動術",

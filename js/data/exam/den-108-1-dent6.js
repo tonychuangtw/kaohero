@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent6'] = {
    "type": "single",
    "q": "下列關於牙齒發育以及咬合關係之敘述，何者錯誤？",
    "o": [
-    "發育空間（developmental space）在前方以及側方分別由靈長空間（primate space）和餘裕空間（leewayspace）提供",
+    "發育空間（developmental space）在前方以及側方分別由靈長空間（primate space）和餘裕空間（leeway space）提供",
     "正常乳齒列時期，後牙臼齒區緊密接觸，萌出的空間仍可由餘裕空間（leeway space）提供",
     "下顎的餘裕空間（leeway space）每側平均約有2.5mm，上顎每側約有1.5mm，此可幫助恆大臼齒過渡到第一類咬合關係",
     "第二乳臼齒遠心階梯（distal step）關係可藉由下顎大臼齒差異性的往後位移，自動調整為第一類的咬合關係"

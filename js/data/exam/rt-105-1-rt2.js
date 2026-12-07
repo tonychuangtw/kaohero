@@ -267,7 +267,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關周圍型發紺（peripheral cyanosis），下列何者正確？①由於周圍血流障礙，cyanosis常出現在肢體的末端與下垂部位 ②周圍型發紺常見原因有分兩大類，即鬱血性及缺血性③鬱血性方面，常見於引起心輸出下降或局部血流障礙性疾病，如休克、暴露在寒冷環境④缺血性方面，常見於引起體循環鬱血、周圍血流緩慢的疾病，如心包填塞（cardiactamponade）、血栓性靜脈炎（thrombophlebitis）",
+   "q": "有關周圍型發紺（peripheral cyanosis），下列何者正確？①由於周圍血流障礙，cyanosis常出現在肢體的末端與下垂部位 ②周圍型發紺常見原因有分兩大類，即鬱血性及缺血性③鬱血性方面，常見於引起心輸出下降或局部血流障礙性疾病，如休克、暴露在寒冷環境④缺血性方面，常見於引起體循環鬱血、周圍血流緩慢的疾病，如心包填塞（cardiac tamponade）、血栓性靜脈炎（thrombophlebitis）",
    "o": [
     "僅①②",
     "僅③④",
@@ -325,7 +325,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "肺功能檢查中，殘餘容積（residual volume）和吐氣儲備容積（expiratory reservevolume）的和稱為：",
+   "q": "肺功能檢查中，殘餘容積（residual volume）和吐氣儲備容積（expiratory reserve volume）的和稱為：",
    "o": [
     "全肺量（total lung capacity）",
     "吐氣容積（expiratory volume）",
@@ -658,7 +658,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "吸入氣體溫度為32℃，如其相對濕度為50%，絕對濕度應為多少？（註：32℃時，waterholding capacity為34 mg/L）",
+   "q": "吸入氣體溫度為32℃，如其相對濕度為50%，絕對濕度應為多少？（註：32℃時，water holding capacity為34 mg/L）",
    "o": [
     "16 mg/L",
     "17 mg/L",

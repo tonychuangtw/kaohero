@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "肝門脈系統（hepatic portal system）包括下列那幾條血管？①肝門靜脈（hepatic portalvein） ②右腎靜脈（right renal vein） ③脾靜脈（splenic vein） ④肝總動脈（commonhepatic artery） ⑤腸繫膜靜脈（mesenteric vein）",
+   "q": "肝門脈系統（hepatic portal system）包括下列那幾條血管？①肝門靜脈（hepatic portal vein） ②右腎靜脈（right renal vein） ③脾靜脈（splenic vein） ④肝總動脈（common hepatic artery） ⑤腸繫膜靜脈（mesenteric vein）",
    "o": [
     "①②④",
     "①③④",
@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何種腦血管疾病在做血管攝影檢查時，較需要提高每秒顯示幀數（frames per second,FPS）？",
+   "q": "下列何種腦血管疾病在做血管攝影檢查時，較需要提高每秒顯示幀數（frames per second, FPS）？",
    "o": [
     "動脈瘤",
     "靜脈竇栓塞",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "相較於SDCT（single detector computed tomography），MDCT（multidetector computedtomography）的特點何者錯誤？",
+   "q": "相較於SDCT（single detector computed tomography），MDCT（multidetector computed tomography）的特點何者錯誤？",
    "o": [
     "較佳的空間與時間解析度",
     "有較高的散射",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "右上腹部超音波掃描時，發現一囊狀構造橫徑超過4公分，壁厚超過3公釐，內有高回音結構且具有後側音影（acoustic shadowing），以及陽性超音波墨菲氏徵象（positive sonographicMurphy's sign），下圖最有可能的診斷為何？",
+   "q": "右上腹部超音波掃描時，發現一囊狀構造橫徑超過4公分，壁厚超過3公釐，內有高回音結構且具有後側音影（acoustic shadowing），以及陽性超音波墨菲氏徵象（positive sonographic Murphy's sign），下圖最有可能的診斷為何？",
    "o": [
     "急性結石性膽囊炎（acute calculous cholecystitis）",
     "急性無結石性膽囊炎（acute acalculous cholecystitis）",
@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "圖中所示，影像經由傅立葉轉換（Fourier Transform）至頻譜空間（frequency domain），並於頻譜空間上進行濾波（filtering），此濾波後之頻譜資訊經由反傅立葉轉換（Inverse FourierTransform）後，其結果為下列何者？",
+   "q": "圖中所示，影像經由傅立葉轉換（Fourier Transform）至頻譜空間（frequency domain），並於頻譜空間上進行濾波（filtering），此濾波後之頻譜資訊經由反傅立葉轉換（Inverse Fourier Transform）後，其結果為下列何者？",
    "o": [
     "",
     "",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "HL7（Health 7）醫療資訊的交換標準，相當於網路七層架構（open system interconnection,OSI）中那一層級協定（protocol layer）？",
+   "q": "HL7（Health 7）醫療資訊的交換標準，相當於網路七層架構（open system interconnection, OSI）中那一層級協定（protocol layer）？",
    "o": [
     "資料連結層（data link layer）",
     "網路層（network layer）",

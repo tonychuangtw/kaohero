@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "肩胛外展（abduction）及向上旋轉（upward rotation）動作主要是前鋸肌（serratusanterior）的作用，以徒手肌力測驗（manual muscle test）檢查之，則下列敘述何者正確？",
+   "q": "肩胛外展（abduction）及向上旋轉（upward rotation）動作主要是前鋸肌（serratus anterior）的作用，以徒手肌力測驗（manual muscle test）檢查之，則下列敘述何者正確？",
    "o": [
     "受測者採俯臥姿勢，使軀幹能藉由床面給予固定",
     "施測等級 3（Fair）或更高等級時，受測者上肢姿勢為肩關節屈曲（shoulder flexion）130度及手肘伸直（elbow extension）",
@@ -655,7 +655,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt3'] = {
     "在進行暖身運動時即可施予 30% 阻力之訓練強度，以獲得最佳之暖身效果",
     "為符合超載訓練原則（overload principle），無論運動型式為何欲增加訓練難度宜優先考慮「增加阻力」而非「增加次數」",
     "一般成人的阻力訓練，通常以抗中度阻力、重複動作 8～12 次為原則",
-    "一般閉氣現象（Valsalva Maneuver）只會出現在高度用力之等長收縮（isometriccontraction），高度用力之離心收縮（eccentric contraction）則不會出現"
+    "一般閉氣現象（Valsalva Maneuver）只會出現在高度用力之等長收縮（isometric contraction），高度用力之離心收縮（eccentric contraction）則不會出現"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：一般成人阻力訓練原則為中強度阻力、每個動作重複 8～12 次（中等負荷、可完成 8～12 下）。\n❌ (A) 暖身應以低阻力、多次數或輕度活動為主，非直接施予 30% 阻力即最佳。\n❌ (B) 超載原則應依運動型式調整，並非一律優先增加阻力而非次數。\n❌ (D) Valsalva 現象在高度用力離心收縮時也可能出現，並非僅限等長收縮。\n📚 出處：運動治療學（阻力訓練原則與超載原則）"
@@ -804,7 +804,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt3'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "執行關節鬆動術時，若一手固定無名指之掌骨，另一手將無名指之近端指骨（proximalphalanx）往橈側（radial）方向滑動，主要是增加無名指掌指（metacarpophalangeal）關節在下列那個動作的活動度？",
+   "q": "執行關節鬆動術時，若一手固定無名指之掌骨，另一手將無名指之近端指骨（proximal phalanx）往橈側（radial）方向滑動，主要是增加無名指掌指（metacarpophalangeal）關節在下列那個動作的活動度？",
    "o": [
     "伸直（extension）及旋後（supination）",
     "屈曲（flexion）及旋前（pronation）",
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt3'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列三種頸部裝具（collar）對於頸部側彎動作（lateral flexion）限制程度依序為何？①費城頸椎裝具（Philadelphia collar） ②耶思本頸椎裝具（Aspen collar） ③軟頸圈（softcollar）",
+   "q": "下列三種頸部裝具（collar）對於頸部側彎動作（lateral flexion）限制程度依序為何？①費城頸椎裝具（Philadelphia collar） ②耶思本頸椎裝具（Aspen collar） ③軟頸圈（soft collar）",
    "o": [
     "①＞②＞③",
     "②＞①＞③",
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "如要選擇一支適合膝關節手術後的患者所使用的復健性膝裝具（rehabilitation kneebrace），下列何條件最不適當？",
+   "q": "如要選擇一支適合膝關節手術後的患者所使用的復健性膝裝具（rehabilitation knee brace），下列何條件最不適當？",
    "o": [
     "可適應不同時期肢體周徑的變化",
     "可調整不同的膝關節活動範圍",

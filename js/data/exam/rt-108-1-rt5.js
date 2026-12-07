@@ -864,7 +864,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "呼吸器相關肺炎（ventilator associated pneumonia，VAP）之病患，保護性套管刷洗（protected sheathbrushing，PSB）的使用，何者錯誤？",
+   "q": "呼吸器相關肺炎（ventilator associated pneumonia，VAP）之病患，保護性套管刷洗（protected sheath brushing，PSB）的使用，何者錯誤？",
    "o": [
     "不適用瀰漫性肺損傷（diffuse lung injury）",
     "使用保護性套管刷洗的菌落＞10³ CFU/mL才有意義",

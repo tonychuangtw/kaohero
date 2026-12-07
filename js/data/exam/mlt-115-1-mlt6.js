@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何者特性最適合用以區別腦膜炎雙球菌（Neisseria meningitidis）與解乳糖雙球菌（Neisserialactamica）？",
+   "q": "下列何者特性最適合用以區別腦膜炎雙球菌（Neisseria meningitidis）與解乳糖雙球菌（Neisseria lactamica）？",
    "o": [
     "生長在 modified Thayer-Martin medium 情形",
     "還原硝酸鹽（nitrate reduction）能力",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何種醣類測試可以區別大部分 Aggregatibacter aphrophilus 與 Aggregatibacteractinomycetemcomitans 菌株？",
+   "q": "下列何種醣類測試可以區別大部分 Aggregatibacter aphrophilus 與 Aggregatibacter actinomycetemcomitans 菌株？",
    "o": [
     "葡萄糖（glucose）",
     "乳糖（lactose）",

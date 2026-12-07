@@ -102,7 +102,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "一數位計算機使用 16 位元指令（instruction） ，該指令分成 3 個欄位：Opcode 欄位、暫存器位址欄位（registeraddress field）、立即運算元（immediate operand）欄位。若該指令集可支援 110 個不同的運算與 32 個暫存器，試問該指令中無號數（unsigned）立即運算元的最可能範圍為何？",
+   "q": "一數位計算機使用 16 位元指令（instruction） ，該指令分成 3 個欄位：Opcode 欄位、暫存器位址欄位（register address field）、立即運算元（immediate operand）欄位。若該指令集可支援 110 個不同的運算與 32 個暫存器，試問該指令中無號數（unsigned）立即運算元的最可能範圍為何？",
    "o": [
     "0~15",
     "0~31",
@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "請研判此 C 語言程式碼在執行後所顯示的結果為何者？#include<stdio.h>#define A(x) B(x)+1int B(int n){return n+2;}int main() {int c=3;printf(\"Output=%d\\n\",A(c));return 0;}",
+   "q": "請研判此 C 語言程式碼在執行後所顯示的結果為何者？#include<stdio.h>#define A(x) B(x)+1int B(int n){return n+2;}int main() {int c=3;printf(\"Output=%d\\n\",A(c)); return 0;}",
    "o": [
     "Output=3",
     "Output=4",
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式的輸出為何？void swap(int a,int b,int *c,int *d){int temp=a;a=b;b=temp;temp=*c;*c=*d;*d=temp;}int main(){int i=1,j=2,m=3,n=4;swap(i,j,&m,&n);printf(\"%d %d %d %d\",i,j,m,n);return 0;}",
+   "q": "執行下列 C 程式的輸出為何？void swap(int a,int b,int *c,int *d){int temp=a;a=b;b=temp;temp=*c;*c=*d;*d=temp;}int main(){int i=1,j=2,m=3,n=4;swap(i,j,&m,&n);printf(\"%d %d %d %d\",i,j,m,n); return 0;}",
    "o": [
     "2143",
     "1243",

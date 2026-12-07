@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有關自嬰幼兒至成人之唇腭裂（cleft lip and palate）序列治療的順序，下列何者正確？①上門牙排整（alignment）及齒槽裂植骨（alveolar bone graft） ②腭裂修補（palate closure） ③唇裂修補（lipclosure） ④正顎手術（orthognathic surgery）",
+   "q": "有關自嬰幼兒至成人之唇腭裂（cleft lip and palate）序列治療的順序，下列何者正確？①上門牙排整（alignment）及齒槽裂植骨（alveolar bone graft） ②腭裂修補（palate closure） ③唇裂修補（lip closure） ④正顎手術（orthognathic surgery）",
    "o": [
     "①②③④",
     "②①④③",

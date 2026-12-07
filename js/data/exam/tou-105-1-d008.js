@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "El profesor se percató en seguida de que aquellos alumnos adolescentes ＿＿＿ , pues hacían preguntas muytriviales.",
+   "q": "El profesor se percató en seguida de que aquellos alumnos adolescentes ＿＿＿ , pues hacían preguntas muy triviales.",
    "o": [
     "tenían la cabeza llena de pájaros",
     "empinaban el codo",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Cuando se casó su hermano mayor, Roberto sintió como si le arrancaran una parte de su cuerpo, pues hastaentonces ＿＿＿ .",
+   "q": "Cuando se casó su hermano mayor, Roberto sintió como si le arrancaran una parte de su cuerpo, pues hasta entonces ＿＿＿ .",
    "o": [
     "habían sido uña y carne",
     "habían dado la talla",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "A: Esta mujer duerme siempre muchísimo, es increíble.B: Déjala, que está muy cansada. Trabaja ＿＿＿ tarde.",
+   "q": "A: Esta mujer duerme siempre muchísimo, es increíble. B: Déjala, que está muy cansada. Trabaja ＿＿＿ tarde.",
    "o": [
     "desde",
     "a",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Una de las reglas de oro de todo profesional del mostrador es atender ＿＿＿ las solicitudes de los clientes,por impertinentes que éstas sean. Ya sé que a veces es difícil, pero hay que intentarlo.",
+   "q": "Una de las reglas de oro de todo profesional del mostrador es atender ＿＿＿ las solicitudes de los clientes, por impertinentes que éstas sean. Ya sé que a veces es difícil, pero hay que intentarlo.",
    "o": [
     "a ojo de buen cubero",
     "a regañadientes",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Al principio, la situación no pudo ser más embarazosa. Todos los invitados nos mirábamos sin chistar.Menos mal que, al final, Luis, con su proverbial extraversión, se decidió a ＿＿＿ .",
+   "q": "Al principio, la situación no pudo ser más embarazosa. Todos los invitados nos mirábamos sin chistar. Menos mal que, al final, Luis, con su proverbial extraversión, se decidió a ＿＿＿ .",
    "o": [
     "echar leña al fuego",
     "romper el hielo",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué le dijiste a la profesora?B: Le dije que estaba empezando a ＿＿＿ las películas en español.",
+   "q": "A: ¿Qué le dijiste a la profesora? B: Le dije que estaba empezando a ＿＿＿ las películas en español.",
    "o": [
     "comprendiendo",
     "comprende",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: Siempre que la miro se pone colorada.B: Eso es que te quiere.",
+   "q": "A: Siempre que la miro se pone colorada. B: Eso es que te quiere.",
    "o": [
     "se pone nervioso.",
     "mira para otro lado.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Por qué no me dijiste esas cosas antes?B: ＿＿＿ dije a mucha gente, pero a ti no podía, eras muy pequeño.",
+   "q": "A: ¿Por qué no me dijiste esas cosas antes? B: ＿＿＿ dije a mucha gente, pero a ti no podía, eras muy pequeño.",
    "o": [
     "Se la",
     "Se las",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A: Estoy preocupado por ____ de Carlos.B: Te entiendo, hombre, pero no hay que preocuparse.",
+   "q": "A: Estoy preocupado por ____ de Carlos. B: Te entiendo, hombre, pero no hay que preocuparse.",
    "o": [
     "los",
     "lo",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A: Siempre llegas tarde a todas partes. Sergio.B: Perdona, pero se me descargó el móvil, ＿＿＿ te pudiera avisar.",
+   "q": "A: Siempre llegas tarde a todas partes. Sergio. B: Perdona, pero se me descargó el móvil, ＿＿＿ te pudiera avisar.",
    "o": [
     "así que",
     "de ahí que no",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "“Ah, perdona, el sábado no fui a la fiesta porque tenía un dolor de muelas tremendo. Al final tuve que ir aldentista. ¿Y sabes qué? Me atendió con unas técnicas nuevas. Me llamó la ＿＿＿ . No las había visto nunca.Y ahora estoy bien.”",
+   "q": "“Ah, perdona, el sábado no fui a la fiesta porque tenía un dolor de muelas tremendo. Al final tuve que ir al dentista. ¿Y sabes qué? Me atendió con unas técnicas nuevas. Me llamó la ＿＿＿ . No las había visto nunca. Y ahora estoy bien.”",
    "o": [
     "criada",
     "compañera",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A: Señora Domínguez, ¿te ha enterado de que los vecinos del primero se han mudado de casa?B: No ＿＿＿ nada, se llevaban muy mal con todo el mundo.",
+   "q": "A: Señora Domínguez, ¿te ha enterado de que los vecinos del primero se han mudado de casa? B: No ＿＿＿ nada, se llevaban muy mal con todo el mundo.",
    "o": [
     "me pasa",
     "me pasó",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Te apetece ＿＿＿ baile con ＿＿＿ hombre guapo, preciosa?B: Pues mira: en primer lugar, tengo ＿＿＿ novio, y solo bailo con él, y en segundo lugar, no me gustannada ＿＿＿ personas tan presuntuosas como tú.",
+   "q": "A: ¿Te apetece ＿＿＿ baile con ＿＿＿ hombre guapo, preciosa? B: Pues mira: en primer lugar, tengo ＿＿＿ novio, y solo bailo con él, y en segundo lugar, no me gustannada ＿＿＿ personas tan presuntuosas como tú.",
    "o": [
     "un, un, -, las",
     "un, un, el, las",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ que me dijiste no me gustó nada.B: Bueno, pues podías haberte comprado ＿＿＿ otro.A: Es que era demasiado caro.B: Bueno, ya sabes que todo ＿＿＿ que tienen allí es caro.",
+   "q": "A: ＿＿＿ que me dijiste no me gustó nada. B: Bueno, pues podías haberte comprado ＿＿＿ otro.A: Es que era demasiado caro. B: Bueno, ya sabes que todo ＿＿＿ que tienen allí es caro.",
    "o": [
     "Lo, lo, -",
     "El, el, lo",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A: Llegaron ＿＿＿ la una, inspector, y estuvieron en mi casa ＿＿＿ la una y media, más o menos. ＿＿＿ lasdos se habían ido, eso seguro.B: ¿Y no puede recordar más exactamente la hora de su llegada?",
+   "q": "A: Llegaron ＿＿＿ la una, inspector, y estuvieron en mi casa ＿＿＿ la una y media, más o menos. ＿＿＿ lasdos se habían ido, eso seguro. B: ¿Y no puede recordar más exactamente la hora de su llegada?",
    "o": [
     "a, hasta, En",
     "hasta, por, Hacia",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Sabes? No me parece que Claudia me ＿＿＿ como me merezco.B: ¿Y qué más quieres que haga la pobre? ¡Hijo mío! ¡Parece que ＿＿＿ el rey del mundo!",
+   "q": "A: ¿Sabes? No me parece que Claudia me ＿＿＿ como me merezco. B: ¿Y qué más quieres que haga la pobre? ¡Hijo mío! ¡Parece que ＿＿＿ el rey del mundo!",
    "o": [
     "está tratando, fueras",
     "está tratando, eres",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A: ¡Huy! ¡Perdón! No me había dado cuenta de que ＿＿＿ cambiándose de ropa, Sra. González.B: Yo tampoco sabía que usted ＿＿＿ llegar a ser tan indiscreto, Sr. García. En fin, ya que ＿＿＿ aquí,pase.",
+   "q": "A: ¡Huy! ¡Perdón! No me había dado cuenta de que ＿＿＿ cambiándose de ropa, Sra. González. B: Yo tampoco sabía que usted ＿＿＿ llegar a ser tan indiscreto, Sr. García. En fin, ya que ＿＿＿ aquí,pase.",
    "o": [
     "está, haya podido, está",
     "estaba, podría, está",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "A: Creo que viene Ander a la fiesta.B: Pues como ＿＿＿ , voy a ponerme a dar saltos de alegría.",
+   "q": "A: Creo que viene Ander a la fiesta. B: Pues como ＿＿＿ , voy a ponerme a dar saltos de alegría.",
    "o": [
     "viene",
     "vendrá",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "A: Coge ＿＿＿ quieras, yo no los necesito.B: ¡Ah!, pues gracias. La verdad es que me vienen muy bien.",
+   "q": "A: Coge ＿＿＿ quieras, yo no los necesito. B: ¡Ah!, pues gracias. La verdad es que me vienen muy bien.",
    "o": [
     "el que",
     "los que",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Lo vas a hacer? ¿Estás seguro?B: Sí, sí, ＿＿＿ surjan problemas.",
+   "q": "A: ¿Lo vas a hacer? ¿Estás seguro? B: Sí, sí, ＿＿＿ surjan problemas.",
    "o": [
     "a no ser que",
     "como",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "A: No sé si comentarle lo de mi ascenso.B: Yo que tú, ＿＿＿ pasar unos días.",
+   "q": "A: No sé si comentarle lo de mi ascenso. B: Yo que tú, ＿＿＿ pasar unos días.",
    "o": [
     "dejaré",
     "dejara",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Por qué has llegado tan tarde a la reunión con el jefe?B: Lo siento, es que he venido ＿＿＿ la autopista y había atasco.",
+   "q": "A: ¿Por qué has llegado tan tarde a la reunión con el jefe? B: Lo siento, es que he venido ＿＿＿ la autopista y había atasco.",
    "o": [
     "en",
     "por",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Por qué llora el niño?B: Es que ＿＿＿ han roto los patines, y ha cogido una rabieta.",
+   "q": "A: ¿Por qué llora el niño? B: Es que ＿＿＿ han roto los patines, y ha cogido una rabieta.",
    "o": [
     "se lo",
     "se los",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "A: Estoy ＿＿＿ comprar la vajilla, me gusta mucho.B: ¿Y por qué no te decides? Está muy bien de precio.",
+   "q": "A: Estoy ＿＿＿ comprar la vajilla, me gusta mucho. B: ¿Y por qué no te decides? Está muy bien de precio.",
    "o": [
     "para",
     "a",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "A: Oye, he notado que últimamente no ＿＿＿ hablar mucho conmigo. ¿Pasa algo?B: No es que no ＿＿＿ hablar contigo, es que ＿＿＿ poco animado últimamente.",
+   "q": "A: Oye, he notado que últimamente no ＿＿＿ hablar mucho conmigo. ¿Pasa algo? B: No es que no ＿＿＿ hablar contigo, es que ＿＿＿ poco animado últimamente.",
    "o": [
     "quieres, quiero, esté",
     "quieres, quiera, estoy",

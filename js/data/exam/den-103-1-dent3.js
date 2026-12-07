@@ -460,8 +460,8 @@ window.APP_EXAM_PAPERS['den-103-1-dent3'] = {
    "q": "關於用於牙釉質的酸蝕劑濃度，下列敘述何者錯誤？",
    "o": [
     "目前一般使用的磷酸濃度為30～40%",
-    "使用濃度50%磷酸酸蝕，會形成不易溶解的雙鈣磷酸鹽水合物（dicalcium phosphatemonohydrate）結晶",
-    "使用濃度低於27%磷酸酸蝕，會形成不易溶解的雙鈣磷酸鹽水合物（dicalcium phosphatemonohydrate）結晶",
+    "使用濃度50%磷酸酸蝕，會形成不易溶解的雙鈣磷酸鹽水合物（dicalcium phosphate monohydrate）結晶",
+    "使用濃度低於27%磷酸酸蝕，會形成不易溶解的雙鈣磷酸鹽水合物（dicalcium phosphate monohydrate）結晶",
     "用於恆牙的磷酸酸蝕時間15秒與60秒的酸蝕效果類似"
    ],
    "a": 1,
@@ -993,7 +993,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent3'] = {
    "type": "single",
    "q": "Lindhe 等學者（1982）提出臨界探測深度（critical probing depth，CPD）的觀念，關於CPD的敘述，下列何者錯誤？",
    "o": [
-    "門牙區初期探測深度為5 mm時，手術治療比非手術治療可得到較多的附連高度（attachmentlevel）",
+    "門牙區初期探測深度為5 mm時，手術治療比非手術治療可得到較多的附連高度（attachment level）",
     "牙周囊袋探測深度若低於CPD時，治療的結果常會造成臨床附連（clinical attachment）喪失",
     "手術療法之CPD通常比非手術療法之CPD高",
     "臼齒區初期探測深度為5 mm時，以手術方式進行牙根清創比非手術方式可以得到較多的附連高度（attachment level）"

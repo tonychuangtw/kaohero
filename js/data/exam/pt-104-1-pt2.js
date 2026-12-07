@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "檢驗中文版與英文版貝萊氏嬰兒量表第二版（Bayley Scale of Infant Development-secondedition）之發展分數間的相關性，稱為何種信度？",
+   "q": "檢驗中文版與英文版貝萊氏嬰兒量表第二版（Bayley Scale of Infant Development-second edition）之發展分數間的相關性，稱為何種信度？",
    "o": [
     "內部一致性（internal consistency）",
     "外部一致性（external consistency）",

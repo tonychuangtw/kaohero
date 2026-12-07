@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['soc-113-2-s003'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "規劃（planning）是重要的社會工作管理職能，依其涉獵的廣度可區分為以下那些類型？①功能性規劃（functional planning） ②權變性規劃（contingency planning） ③回應性規劃（responsiveplanning） ④作業性規劃（operational planning）",
+   "q": "規劃（planning）是重要的社會工作管理職能，依其涉獵的廣度可區分為以下那些類型？①功能性規劃（functional planning） ②權變性規劃（contingency planning） ③回應性規劃（responsive planning） ④作業性規劃（operational planning）",
    "o": [
     "①②③",
     "②③④",
@@ -186,7 +186,7 @@ window.APP_EXAM_PAPERS['soc-113-2-s003'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "「改變舊思維，不要固執己見、本位主義，勇敢突破障礙才能創新」 ，屬於學者彼得．聖吉（PeterM. Senge）所提出學習型組織中的何種要素？",
+   "q": "「改變舊思維，不要固執己見、本位主義，勇敢突破障礙才能創新」 ，屬於學者彼得．聖吉（Peter M. Senge）所提出學習型組織中的何種要素？",
    "o": [
     "自我超越",
     "改進心智模式",

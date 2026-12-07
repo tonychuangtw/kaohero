@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是針對在可見光黃光 589 nm 的點光源下可能產生的像差（aberration）？①側向色像差（lateralchromatic aberration） ②縱向色像差（longitudinal chromatic aberration） ③彗星像差（coma） ④縱向球面像差（longitudinal spherical aberration）",
+   "q": "下列那些是針對在可見光黃光 589 nm 的點光源下可能產生的像差（aberration）？①側向色像差（lateral chromatic aberration） ②縱向色像差（longitudinal chromatic aberration） ③彗星像差（coma） ④縱向球面像差（longitudinal spherical aberration）",
    "o": [
     "①②",
     "①③",

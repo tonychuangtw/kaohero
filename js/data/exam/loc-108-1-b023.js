@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "強化的二次機會演算法（enhanced second chance algorithm）是一種作業系統內部之分頁置換演算法（pagereplacement algorithm）。該演算法除了參考每一個分頁的存取位元（reference bit）外，還參考修改位元（modification bit）之資訊，請問其參考修改位元的主要目的為何？",
+   "q": "強化的二次機會演算法（enhanced second chance algorithm）是一種作業系統內部之分頁置換演算法（page replacement algorithm）。該演算法除了參考每一個分頁的存取位元（reference bit）外，還參考修改位元（modification bit）之資訊，請問其參考修改位元的主要目的為何？",
    "o": [
     "減少分頁置換之時間",
     "減少分頁錯誤率（page fault rate）",
@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式的結果為何？#include<stdio.h>int unknown(int temp[], int size, int key){int i = 0;while( (temp[i] != key) && (i < size))i++;return(i);}void main(){int list[]={1,3,5,7,9,11,13,15};int output =unknown(list, 8, 3);printf(\"%d\", output);}",
+   "q": "執行下列 C 語言程式的結果為何？#include<stdio.h>int unknown(int temp[], int size, int key){int i = 0;while( (temp[i] != key) && (i < size)) i++;return(i);}void main(){int list[]={1,3,5,7,9,11,13,15};int output =unknown(list, 8, 3);printf(\"%d\", output);}",
    "o": [
     "輸出整數 1",
     "輸出整數 3",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式時struct {char d[10];}a,b,c;scanf(\"%s\",a.d);scanf(\"%s\",b.d);strcat(strcpy(c.d,b.d),a.d);printf(\"%s\",c.d);若分別輸入\"abc\"，\"def\"，則輸出為何？",
+   "q": "執行下列 C 程式時struct {char d[10];}a,b,c;scanf(\"%s\",a.d);scanf(\"%s\",b.d);strcat(strcpy(c.d,b.d),a.d); printf(\"%s\",c.d);若分別輸入\"abc\"，\"def\"，則輸出為何？",
    "o": [
     "cbafed",
     "fedabc",

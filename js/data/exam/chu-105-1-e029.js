@@ -378,7 +378,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e029'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "一 N 通道增強型 MOSFET 的 Vt = 2 V，若 VG = 3 V 且 VS = 0 V，又此元件工作於三極區（TriodeRegion），則汲極的電壓 VD 約為：",
+   "q": "一 N 通道增強型 MOSFET 的 Vt = 2 V，若 VG = 3 V 且 VS = 0 V，又此元件工作於三極區（Triode Region），則汲極的電壓 VD 約為：",
    "o": [
     "2.5 V",
     "2.0 V",

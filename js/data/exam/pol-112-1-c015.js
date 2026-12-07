@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c015'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "The pilot training should include discussion of the _____ benefits and limitations associated with Portable PilotUnits.",
+   "q": "The pilot training should include discussion of the _____ benefits and limitations associated with Portable Pilot Units.",
    "o": [
     "potent",
     "potential",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c015'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Pilot organizations deploying a Portable Pilot Unit should make sure the systems they use are _____ in goodworking order.",
+   "q": "Pilot organizations deploying a Portable Pilot Unit should make sure the systems they use are _____ in good working order.",
    "o": [
     "prevented",
     "protracted",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan Coast Guard Administration found 16 bodies in _____ and coastal areas of western Taiwan duringmaritime operations conducted in March.",
+   "q": "Taiwan Coast Guard Administration found 16 bodies in _____ and coastal areas of western Taiwan during maritime operations conducted in March.",
    "o": [
     "offertory",
     "offshore",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "According to the Taiwan Coast Guard Administration, there were no _____ activities identified by the coastalradar in the reported time period.",
+   "q": "According to the Taiwan Coast Guard Administration, there were no _____ activities identified by the coastal radar in the reported time period.",
    "o": [
     "suspensory",
     "suspirational",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "According to the recent news, Taiwan’s new Chiayi-class patrol vessel has a 5044-ton _____, capable ofwithstanding Class 10 winds.",
+   "q": "According to the recent news, Taiwan’s new Chiayi-class patrol vessel has a 5044-ton _____, capable of withstanding Class 10 winds.",
    "o": [
     "replacement",
     "reparation",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "It may be advisable for pilots to carry spare batteries, power cords, or other _____ equipment as needed duringnavigation.",
+   "q": "It may be advisable for pilots to carry spare batteries, power cords, or other _____ equipment as needed during navigation.",
    "o": [
     "ancillary",
     "antecedent",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Vessel upkeep must follow all safety and prevention regulations, which helps to achieve _____ reliability acrossall systems.",
+   "q": "Vessel upkeep must follow all safety and prevention regulations, which helps to achieve _____ reliability across all systems.",
    "o": [
     "optimistic",
     "oppositional",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "In spite of the abundance of _____ electronic navigational aids available today, the human factor is still a majorobstacle to safe navigation.",
+   "q": "In spite of the abundance of _____ electronic navigational aids available today, the human factor is still a major obstacle to safe navigation.",
    "o": [
     "solemn",
     "sophisticated",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The _____ of Australian rock lobsters through Taiwan into China has become rampant as a result of China’sbanning on Australian lobsters.",
+   "q": "The _____ of Australian rock lobsters through Taiwan into China has become rampant as a result of China’s banning on Australian lobsters.",
    "o": [
     "fishing",
     "trafficking",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c015'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Crew managed to safely board the rescued ones and brought them to a nearby port where they were transferred tocustody as per procedure. It means the coastal guards’ duty involving _____.",
+   "q": "Crew managed to safely board the rescued ones and brought them to a nearby port where they were transferred to custody as per procedure. It means the coastal guards’ duty involving _____.",
    "o": [
     "Illegal entry",
     "homicide investigation",

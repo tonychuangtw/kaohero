@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "一位慢性阻塞型肺疾病人戴 2 L/min 氧氣鼻導管，走到浴室需接 30 英吋長的氧氣延長鼻導管，此氧氣鼻導管，連接於壓力代償的索普管流量表（pressure compensated Thorpe tubeflowmeter）。她可得到的氧氣流量約為多少？",
+   "q": "一位慢性阻塞型肺疾病人戴 2 L/min 氧氣鼻導管，走到浴室需接 30 英吋長的氧氣延長鼻導管，此氧氣鼻導管，連接於壓力代償的索普管流量表（pressure compensated Thorpe tube flowmeter）。她可得到的氧氣流量約為多少？",
    "o": [
     "1 L/min",
     "2 L/min",
@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "某品牌的熱濕交換器（HME）在正常狀態下，可提供病人 37.4 mg/L 的絕對濕度（absolutehumidity），則其在體溫 37 ℃ 時之相對濕度（relative humidity）為多少百分比？",
+   "q": "某品牌的熱濕交換器（HME）在正常狀態下，可提供病人 37.4 mg/L 的絕對濕度（absolute humidity），則其在體溫 37 ℃ 時之相對濕度（relative humidity）為多少百分比？",
    "o": [
     "65",
     "75",
@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "有關病人氣道監測圖形的敘述，何者正確？①使用容積控制型通氣 ②使用恆定流量（constantflow pattern） ③吸氣流量設定很適當 ④氣道壓力變化顯示病人和呼吸器搭配不良",
+   "q": "有關病人氣道監測圖形的敘述，何者正確？①使用容積控制型通氣 ②使用恆定流量（constant flow pattern） ③吸氣流量設定很適當 ④氣道壓力變化顯示病人和呼吸器搭配不良",
    "o": [
     "僅①②③",
     "僅①②④",

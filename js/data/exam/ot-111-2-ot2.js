@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "職能治療師在治療多重人格疾患者時，運用正念（mindfulness）技巧、有效地處理人際關係（interpersonaleffectiveness）、接受現實及忍耐情緒上的困擾（distress tolerance）等作法，較符合下列那個理論的執行方式？",
+   "q": "職能治療師在治療多重人格疾患者時，運用正念（mindfulness）技巧、有效地處理人際關係（interpersonal effectiveness）、接受現實及忍耐情緒上的困擾（distress tolerance）等作法，較符合下列那個理論的執行方式？",
    "o": [
     "Bandura 社會學習理論（social learning theory）",
     "Ellis 理情治療（rational emotive therapy）",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "若觀察到兒童有平衡、順序動作或兩側協調困難，此表現為新的感覺處理障礙（Sensory Processing Disorder,SPD）診斷名詞的那項障礙？①感覺調節障礙（sensory modulation disorder） ②感覺相關動作障礙（sensory-based motor disorder） ③感覺區辨障礙（sensory discrimination disorder）",
+   "q": "若觀察到兒童有平衡、順序動作或兩側協調困難，此表現為新的感覺處理障礙（Sensory Processing Disorder, SPD）診斷名詞的那項障礙？①感覺調節障礙（sensory modulation disorder） ②感覺相關動作障礙（sensory-based motor disorder） ③感覺區辨障礙（sensory discrimination disorder）",
    "o": [
     "僅①",
     "僅②",

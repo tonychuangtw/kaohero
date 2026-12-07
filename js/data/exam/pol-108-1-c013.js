@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "detectors are more popular nowadays and almost have replaced traditional fixed devices in fire detectionand alarm systems.",
+   "q": "detectors are more popular nowadays and almost have replaced traditional fixed devices in fire detection and alarm systems.",
    "o": [
     "Addressable",
     "Beam",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c013'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "are important systems relevant to detecting the presence of products of combustion, notifying responseteams, and providing information to building occupants.",
+   "q": "are important systems relevant to detecting the presence of products of combustion, notifying response teams, and providing information to building occupants.",
    "o": [
     "Fire detection and alarm systems",
     "Fire suppression systems",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c013'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Sprinkler and standpipe system ＿＿＿ are typically limited to maximum working pressures of approximately 10Kgf/cm2.",
+   "q": "Sprinkler and standpipe system ＿＿＿ are typically limited to maximum working pressures of approximately 10 Kgf/cm2.",
    "o": [
     "combinations",
     "compartments",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c013'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Because of the construction nature, super tall buildings complicate smoke spread and therefore make smokecontrol more difficult to ＿＿＿ .",
+   "q": "Because of the construction nature, super tall buildings complicate smoke spread and therefore make smoke control more difficult to ＿＿＿ .",
    "o": [
     "achieve",
     "dismiss",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c013'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Firefighters have a wide range of ＿＿＿ , including fire response, emergency medical treatment, and rescueoperations.",
+   "q": "Firefighters have a wide range of ＿＿＿ , including fire response, emergency medical treatment, and rescue operations.",
    "o": [
     "affairs",
     "duties",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "A ＿＿＿ review of the work is carried out by an officer in order to maintain and improve the efficiency of thefire service as a whole.",
+   "q": "A ＿＿＿ review of the work is carried out by an officer in order to maintain and improve the efficiency of the fire service as a whole.",
    "o": [
     "periodic",
     "racial",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c013'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "By the time the fire was ＿＿＿ , hundreds of millions of euros had been pledged towards the cathedral'sreconstruction.",
+   "q": "By the time the fire was ＿＿＿ , hundreds of millions of euros had been pledged towards the cathedral's reconstruction.",
    "o": [
     "ignited",
     "kindled",
@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c013'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following is NOT the most amazing feature of Parisian bees and theirhoney?",
+   "q": "According to the passage, which of the following is NOT the most amazing feature of Parisian bees and their honey?",
    "o": [
     "Amount",
     "Flavor",

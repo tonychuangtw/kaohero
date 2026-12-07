@@ -534,7 +534,7 @@ window.APP_EXAM_PAPERS['aud-113-2-aud5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "當重心超出穩定範圍（limit of stability）時，人體會採用下列何種反射性姿勢控制策略（reflexive posturalcontrol strategy）？",
+   "q": "當重心超出穩定範圍（limit of stability）時，人體會採用下列何種反射性姿勢控制策略（reflexive postural control strategy）？",
    "o": [
     "A",
     "B",

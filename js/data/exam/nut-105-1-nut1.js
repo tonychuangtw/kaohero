@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['nut-105-1-nut1'] = {
    "type": "single",
    "q": "關於飯後血糖上升，同時脂肪酸的代謝也會受到調節，下列敘述何者錯誤？",
    "o": [
-    "細胞內的［NADH］／［NAD⁺］比例上升，會抑制 β-羥基乙醯－輔酶 A 去氫酶（β-hydroxyacyl-CoAdehydrogenase）進而抑制脂肪酸的 β-氧化作用",
+    "細胞內的［NADH］／［NAD⁺］比例上升，會抑制 β-羥基乙醯－輔酶 A 去氫酶（β-hydroxyacyl-CoA dehydrogenase）進而抑制脂肪酸的 β-氧化作用",
     "丙二醯－輔酶 A（malonyl-CoA）的生成會抑制糖解作用之進行，過多的糖可轉成三酸甘油酯貯存起來",
     "胰島素的分泌具有活化乙醯－輔酶 A 羧化酶（acetyl-CoA carboxylase）之作用",
     "肉鹼醯基轉移酶（carnitine acyltransferase）會受抑制，以確保脂肪酸不會進入細胞質而進行氧化反應"

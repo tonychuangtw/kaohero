@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是活化補體並針對病原體進行破壞的機制？①調理作用（opsonization） ②募集白血球（leukocyte recruitment） ③組織胺的分泌（histamine secretion） ④膜攻擊複合體（membraneattack complex）",
+   "q": "下列何者是活化補體並針對病原體進行破壞的機制？①調理作用（opsonization） ②募集白血球（leukocyte recruitment） ③組織胺的分泌（histamine secretion） ④膜攻擊複合體（membrane attack complex）",
    "o": [
     "①②④",
     "①③④",

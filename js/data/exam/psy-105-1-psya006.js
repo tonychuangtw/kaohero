@@ -474,7 +474,7 @@ window.APP_EXAM_PAPERS['psy-105-1-psya006'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "元太想到要看牙齒就壓力很大，每次一看到牙醫就感到非常害怕。你想利用「系統減敏感法（systematicdesensitization）」來協助元太，下列相關敘述中，何者最不恰當？",
+   "q": "元太想到要看牙齒就壓力很大，每次一看到牙醫就感到非常害怕。你想利用「系統減敏感法（systematic desensitization）」來協助元太，下列相關敘述中，何者最不恰當？",
    "o": [
     "系統減敏感法進行時，通常是由放鬆練習（relaxation exercise）開始",
     "在刺激階層（stimulus hierarchy）的進行順序上，請元太「想像陪妹妹來看牙而坐在牙科診所的候診室」會比「自己要看牙而坐在牙科診所的候診室」先進行",

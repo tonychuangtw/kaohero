@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['psy-106-1-psyb004'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "DSM-5 中，反應性依附障礙症（reactive attachment disorder）與失抑制社會交往症（disinhibited socialengagement disorder）共同的診斷準則是下列那個選項？",
+   "q": "DSM-5 中，反應性依附障礙症（reactive attachment disorder）與失抑制社會交往症（disinhibited social engagement disorder）共同的診斷準則是下列那個選項？",
    "o": [
     "兒童經常主動接近陌生成人並與之互動",
     "兒童極少對他人表達出情感反應",

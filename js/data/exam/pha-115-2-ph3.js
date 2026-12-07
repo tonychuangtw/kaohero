@@ -949,7 +949,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "有關 bioavailability 及 bioequivalence 之敘述，下列何者適當？①針對半衰期長的藥品，採用 paralleldesign 較合適 ②為減少個體間的差異，可採用 factorial design 進行試驗 ③進行空腹試驗時，給藥後須持續空腹 4 小時 ④眼用製劑學名藥須進行 bioequivalence 試驗",
+   "q": "有關 bioavailability 及 bioequivalence 之敘述，下列何者適當？①針對半衰期長的藥品，採用 parallel design 較合適 ②為減少個體間的差異，可採用 factorial design 進行試驗 ③進行空腹試驗時，給藥後須持續空腹 4 小時 ④眼用製劑學名藥須進行 bioequivalence 試驗",
    "o": [
     "①②",
     "①③",

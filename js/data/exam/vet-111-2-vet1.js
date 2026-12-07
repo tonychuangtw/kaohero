@@ -317,7 +317,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "有關骨髓異生性症候群（myelodysplastic syndrome），何者正確？①好發於犬及貓 ②貓感染 felineimmunodeficiency virus 會誘發本病發生 ③末梢血液有細胞減少現象（cytopenias） ④腫瘤細胞於骨髓內會出現凋亡現象",
+   "q": "有關骨髓異生性症候群（myelodysplastic syndrome），何者正確？①好發於犬及貓 ②貓感染 feline immunodeficiency virus 會誘發本病發生 ③末梢血液有細胞減少現象（cytopenias） ④腫瘤細胞於骨髓內會出現凋亡現象",
    "o": [
     "①②③",
     "①②④",
@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet1'] = {
    "type": "single",
    "q": "有關椎間板突出，何者錯誤？",
    "o": [
-    "若發生於矮種犬，通常在一歲以前即出現，進程迅速，纖維環（annulus fibrosus）完全破裂，髓核（nucleuspulposus）突出壓迫到脊髓",
+    "若發生於矮種犬，通常在一歲以前即出現，進程迅速，纖維環（annulus fibrosus）完全破裂，髓核（nucleus pulposus）突出壓迫到脊髓",
     "若發生於老年動物，其進程緩慢，通常為纖維環（annulus fibrosus）突出所造成",
     "若向椎體的側面突出，會壓迫到脊神經",
     "若向椎體的腹面或側面突出，將隨時間發展逐漸引發關節硬固（ankylosis）"

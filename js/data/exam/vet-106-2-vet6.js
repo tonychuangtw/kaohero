@@ -865,7 +865,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet6'] = {
    "type": "single",
    "q": "對各種疾病因子（factor）分類之相關舉證敘述，下列何者正確？",
    "o": [
-    "前置因子（predisposing factors）：當前置因子出現時，宿主對疾病之感受力上升，如犬瘟熱（caninedistemper virus）之病毒之出現",
+    "前置因子（predisposing factors）：當前置因子出現時，宿主對疾病之感受力上升，如犬瘟熱（canine distemper virus）之病毒之出現",
     "促進因子（enabling factors）：當促進因子存在時，可促進疾病之表現，如營養不良",
     "誘發因子（precipitating factors）：當誘發因子出現時，對疾病之出現具有決定性之因素，如日夜溫差過大",
     "增強因子（reinforcing factors）：當增強因子出現時，會加劇疾病的呈現，如病媒蚊的出現"
@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "研究者利用皮內結核菌素試驗和巢式聚合酶連鎖反應 2種不同方法檢驗牛隻結核病，檢驗結果如下表，請問此檢驗結果之間的觀察一致性百分比（observed proportion agreement）為：皮內結核菌素試驗巢式聚合酶連鎖反應 positive negative Totalpositive 100 40 140negative 20 40 60Total 120 80 200",
+   "q": "研究者利用皮內結核菌素試驗和巢式聚合酶連鎖反應 2種不同方法檢驗牛隻結核病，檢驗結果如下表，請問此檢驗結果之間的觀察一致性百分比（observed proportion agreement）為：皮內結核菌素試驗巢式聚合酶連鎖反應 positive negative Total positive 100 40 140negative 20 40 60Total 120 80 200",
    "o": [
     "40%",
     "50%",

@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "精子製造完成後，從細精管（seminiferous tubule）由內而外排出的通過順序為何？①輸精管（ductusdeferens） ②副睪（epididymis） ③輸出小管（efferent ductule） ④射精管（ejaculatory duct）⑤直小管（straight tubule） ⑥睪丸網（rete testis）",
+   "q": "精子製造完成後，從細精管（seminiferous tubule）由內而外排出的通過順序為何？①輸精管（ductus deferens） ②副睪（epididymis） ③輸出小管（efferent ductule） ④射精管（ejaculatory duct）⑤直小管（straight tubule） ⑥睪丸網（rete testis）",
    "o": [
     "⑥③⑤②①④",
     "③⑥⑤②④①",
@@ -716,7 +716,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "用肺量計測量結果顯示潮氣容積（tidal volume）為 500 毫升、吸氣容量（inspiratory capacity）為3,000 毫升、吸氣儲備容積（inspiratory reserve volume）為 2,500 毫升、呼氣儲備容積（expiratoryreserve volume）為 1,000 毫升，則肺活量（vital capacity）是多少毫升？",
+   "q": "用肺量計測量結果顯示潮氣容積（tidal volume）為 500 毫升、吸氣容量（inspiratory capacity）為3,000 毫升、吸氣儲備容積（inspiratory reserve volume）為 2,500 毫升、呼氣儲備容積（expiratory reserve volume）為 1,000 毫升，則肺活量（vital capacity）是多少毫升？",
    "o": [
     "3,500",
     "4,000",
@@ -1080,7 +1080,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "子宮頸抹片鏡檢，鱗狀上皮細胞呈現核增大、染色質較粗糙、核膜不規則以及核旁胞質空洞化（koilocyticchange）等細胞形態學特徵時，最可能是感染下列何者？",
+   "q": "子宮頸抹片鏡檢，鱗狀上皮細胞呈現核增大、染色質較粗糙、核膜不規則以及核旁胞質空洞化（koilocytic change）等細胞形態學特徵時，最可能是感染下列何者？",
    "o": [
     "單純疱疹病毒（herpes simplex virus, HSV）",
     "人類乳突瘤病毒（human papillomavirus, HPV）",

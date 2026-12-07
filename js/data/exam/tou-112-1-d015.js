@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Pak Karyo membanting tulang untuk menghidupi keluarganya.Apa arti kata “membanting tulang” pada kalimat di atas?",
+   "q": "Pak Karyo membanting tulang untuk menghidupi keluarganya. Apa arti kata “membanting tulang” pada kalimat di atas?",
    "o": [
     "bekerja keras",
     "suka memukul",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Objek wisata ini sedang naik daun.Apa arti kata “naik daun” pada kalimat di atas?",
+   "q": "Objek wisata ini sedang naik daun. Apa arti kata “naik daun” pada kalimat di atas?",
    "o": [
     "terkenal",
     "terindah",
@@ -89,10 +89,10 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Sebagai pemandu wisata, Anda harus menjelaskan informasi dan budaya setempat kepada tamuAnda. Berikut manakah yang bukan merupakan informasi yang berhubungan dengan kebiasaanmasyarakat Taiwan?",
+   "q": "Sebagai pemandu wisata, Anda harus menjelaskan informasi dan budaya setempat kepada tamu Anda. Berikut manakah yang bukan merupakan informasi yang berhubungan dengan kebiasaan masyarakat Taiwan?",
    "o": [
-    "Ketika pertama kali bertemu atau berkenalan, masyarakat Taiwan tidak terbiasa berjabattangan.",
-    "Masyarakat Taiwan sangat menyukai makan dengan rasa yang kuat sama seperti masakan AsiaTenggara.",
+    "Ketika pertama kali bertemu atau berkenalan, masyarakat Taiwan tidak terbiasa berjabat tangan.",
+    "Masyarakat Taiwan sangat menyukai makan dengan rasa yang kuat sama seperti masakan Asia Tenggara.",
     "Mengunakan sumpit adalah alat makan yang digunakan oleh orang Taiwan.",
     "Toilet Taiwan merupakan toilet kering, sehingga dalam toilet tidak terdapat bak dan gayung."
    ],
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "MRT adalah salah satu alat transportasi yang praktis dan nyaman, tetapi memiliki beberapa laranganyang harus diperhatikan saat bepergian dengan MRT, di antaranya:",
+   "q": "MRT adalah salah satu alat transportasi yang praktis dan nyaman, tetapi memiliki beberapa larangan yang harus diperhatikan saat bepergian dengan MRT, di antaranya:",
    "o": [
     "MRT hanya dapat digunakan dengan uang tunai.",
     "Ada larangan berbicara selama berada dalam MRT.",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Kegiatan tur pertama besok adalah mengunjungi museum pada jam 10 pagi, perjalanan dari tempatpenginapan ke museum memerlukan waktu 40 menit, pemandu wisata mengatakan rombonganharus tiba di sana setengah jam sebelum museum buka, agar bisa tiba tepat waktu, rombongan harusberangkat kapan?",
+   "q": "Kegiatan tur pertama besok adalah mengunjungi museum pada jam 10 pagi, perjalanan dari tempat penginapan ke museum memerlukan waktu 40 menit, pemandu wisata mengatakan rombongan harus tiba di sana setengah jam sebelum museum buka, agar bisa tiba tepat waktu, rombongan harus berangkat kapan?",
    "o": [
     "Sebelum pukul sembilan.",
     "Setelah pukul sembilan.",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Ali: Harga suvenir di toko itu sangat mahal!Mia: Meskipun harganya tinggi, tetapi kualitas barang sangat bagus dan unik.Manakah peribahasa yang cocok untuk ungkapan Mia?",
+   "q": "Ali: Harga suvenir di toko itu sangat mahal! Mia: Meskipun harganya tinggi, tetapi kualitas barang sangat bagus dan unik. Manakah peribahasa yang cocok untuk ungkapan Mia?",
    "o": [
     "Sedikit demi sedikit lama-lama jadi bukit",
     "Ada harga ada rupa",
@@ -243,12 +243,12 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Tugas seorang pemandu wisata adalah memberi kenyamanan dan informasi yang berhubungantempat wisata, di antaranya adalah:",
+   "q": "Tugas seorang pemandu wisata adalah memberi kenyamanan dan informasi yang berhubungan tempat wisata, di antaranya adalah:",
    "o": [
-    "Membantu tamu melakukan hal-hal yang ingin dilakukan tanpa memperhatikan hukum yangberlaku.",
+    "Membantu tamu melakukan hal-hal yang ingin dilakukan tanpa memperhatikan hukum yang berlaku.",
     "Menampilkan kesan yang baik kepada tamu supaya mendapat tamu lebih banyak.",
     "Memberitahu larangan dan peraturan yang harus ditaati selama melakukan perjalanan wisata.",
-    "Menginformasikan agen perjalanan yang baik kepada tamu supaya disukai oleh tamu yangdibawa."
+    "Menginformasikan agen perjalanan yang baik kepada tamu supaya disukai oleh tamu yang dibawa."
    ],
    "a": 2,
    "exp": "✅ (C) 導遊的專業職責之一是向旅客詳細解說旅遊期間應遵守的法規、禁令與安全注意事項（larangan dan peraturan）。\n❌ (A) 導遊應引導旅客守法，不可協助旅客從事無視現行法律（tanpa memperhatikan hukum）的行為。\n❌ (B) 導遊服務核心在於專業與安全，而非單純為了招攬更多私人客源而刻意迎合。\n❌ (D) 向旅客推銷旅行社並非導遊解說服務旅遊景點與維護旅客舒適的專業職責。\n📚 出處：導遊人員實務與執業守則"
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Moda transportasi di Kota Taipei sangat lengkap, wisatawan bisa bepergian dengan praktis. Banyaklokasi wisata yang dapat dicapai dengan menggunakan kendaraan umum. ＿＿＿ , sehingga biayaperjalanan tidak memberatkan wisatawan.",
+   "q": "Moda transportasi di Kota Taipei sangat lengkap, wisatawan bisa bepergian dengan praktis. Banyak lokasi wisata yang dapat dicapai dengan menggunakan kendaraan umum. ＿＿＿ , sehingga biaya perjalanan tidak memberatkan wisatawan.",
    "o": [
     "Ongkos transportasi yang diperlukan juga relatif murah.",
     "Berwisata menghabiskan banyak biaya.",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Berikut adalah peraturan lalu lintas yang harus dipatuhi oleh wisatawan asing saat berwisata keTaiwan, kecuali:",
+   "q": "Berikut adalah peraturan lalu lintas yang harus dipatuhi oleh wisatawan asing saat berwisata ke Taiwan, kecuali:",
    "o": [
     "Berjalan kaki berdasarkan rambu lalu lintas.",
     "Pejalan kaki berjalan di sebelah kanan.",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Pengunjung: Lukisan ini sangat bagus, saya ingin berfoto dengan lukisan ini!Pramuwisata: Maaf, Anda tidak boleh berfoto di sini!Pengunjung: Mengapa?Pramuwisata:Pengunjung: Terima kasih, saya tidak membacanya ketika masuk.",
+   "q": "Pengunjung: Lukisan ini sangat bagus, saya ingin berfoto dengan lukisan ini! Pramuwisata: Maaf, Anda tidak boleh berfoto di sini! Pengunjung: Mengapa?Pramuwisata:Pengunjung: Terima kasih, saya tidak membacanya ketika masuk.",
    "o": [
     "Karena ini bukan tempat yang bagus untuk memotret.",
     "Ini adalah peraturan tidak tertulis yang hanya berlaku untuk wisatawan asing.",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Pengunjung: Permisi, saya ingin tahu apakah baju ini cocok untuk saya apa tidak, di mana ada kamarpas?Pramuniaga: Di belakang kasir.Apa arti “kamar pas” pada kalimat di atas?",
+   "q": "Pengunjung: Permisi, saya ingin tahu apakah baju ini cocok untuk saya apa tidak, di mana ada kamar pas?Pramuniaga: Di belakang kasir. Apa arti “kamar pas” pada kalimat di atas?",
    "o": [
     "Lokasi penitipan barang.",
     "Tempat untuk membayar barang belanjaan.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Musim semi adalah salah satu waktu terbaik untuk berlibur ke Taiwan. Pernyataan yang sesuaidengan situasi musim semi di Taiwan adalah:",
+   "q": "Musim semi adalah salah satu waktu terbaik untuk berlibur ke Taiwan. Pernyataan yang sesuai dengan situasi musim semi di Taiwan adalah:",
    "o": [
     "Berbagai daerah di Taiwan selalu mengadakan festival bunga di saat musim semi.",
     "Kita bisa menikmati keindahan panorama salju di pegunungan saat musim semi.",
@@ -371,9 +371,9 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "type": "single",
    "q": "Apa tugas dari seorang pramuwisata atau pemandu wisata?",
    "o": [
-    "Memberikan informasi terkait warisan kultural, bersejarah, dan kontemporer kepada wisatawanyang berkunjung pada objek, tempat atau daerah tertentu.",
-    "Memberikan ilmu pengetahuan, bimbingan dan informasi bangunan bersejarah kepada paraanak didiknya di sekolah.",
-    "Memberikan penjelasan fasilitas yang ada di dalam kamar dan hotel kepada tamu yangmenginap.",
+    "Memberikan informasi terkait warisan kultural, bersejarah, dan kontemporer kepada wisatawan yang berkunjung pada objek, tempat atau daerah tertentu.",
+    "Memberikan ilmu pengetahuan, bimbingan dan informasi bangunan bersejarah kepada para anak didiknya di sekolah.",
+    "Memberikan penjelasan fasilitas yang ada di dalam kamar dan hotel kepada tamu yang menginap.",
     "Membawa keluarga dan sahabat untuk jalan-jalan ke pegunungan dan objek wisata terkenal."
    ],
    "a": 0,
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Untuk melakukan perjalanan naik pesawat ke luar negeri selama pandemi, calon penumpang harusmelakukan check-in terlebih dahulu. Dokumen apa saja yang perlu disiapkan untuk check-in dibandara?",
+   "q": "Untuk melakukan perjalanan naik pesawat ke luar negeri selama pandemi, calon penumpang harus melakukan check-in terlebih dahulu. Dokumen apa saja yang perlu disiapkan untuk check-in di bandara?",
    "o": [
     "Kartu Askes, SIM, KTP, tiket pesawat",
     "KTP, sertifikat vaksin, SIM, visa, tiket pesawat",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Barang-barang berbahaya berikut selalu diminta petugas bandara untuk ditinggalkan ke dalam kotakdi depan pos pemeriksaan keamanan, kecuali:",
+   "q": "Barang-barang berbahaya berikut selalu diminta petugas bandara untuk ditinggalkan ke dalam kotak di depan pos pemeriksaan keamanan, kecuali:",
    "o": [
     "kembang api dan petasan",
     "masker",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Sebelum terbang, kru pesawat akan mendemonstrasikan prosedur keselamatan dalam pesawattentang sabuk pengaman, masker oksigen, pakaian pelampung, jalur evakuasi dan kartukeselamatan. Kru pesawat yang dimaksud adalah:",
+   "q": "Sebelum terbang, kru pesawat akan mendemonstrasikan prosedur keselamatan dalam pesawat tentang sabuk pengaman, masker oksigen, pakaian pelampung, jalur evakuasi dan kartu keselamatan. Kru pesawat yang dimaksud adalah:",
    "o": [
     "pramugari dan pramugara",
     "saudara dan saudari",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Pemerintah Taiwan secara resmi telah melarang berbagai produk yang mengandung daging untukmasuk ke Taiwan, termasuk:",
+   "q": "Pemerintah Taiwan secara resmi telah melarang berbagai produk yang mengandung daging untuk masuk ke Taiwan, termasuk:",
    "o": [
     "bakso Malang",
     "kue lapis",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Berikut adalah beberapa cara untuk mengurangi risiko bagasi atau koper hilang saat naik pesawat,kecuali:",
+   "q": "Berikut adalah beberapa cara untuk mengurangi risiko bagasi atau koper hilang saat naik pesawat, kecuali:",
    "o": [
     "Memberikan sedikit dekorasi tambahan pada koper.",
     "Menggunakan tanda pengenal yang ditulis dengan spidol permanen.",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Setelah pesawat mendarat, penumpang akan diarahkan ke area pengambilan bagasi di bagianmenuju lobi dan tunggu sekitar 10 menit atau lebih, petugas akan menaruhkan barang penumpangdi ＿＿＿ untuk diambil.",
+   "q": "Setelah pesawat mendarat, penumpang akan diarahkan ke area pengambilan bagasi di bagian menuju lobi dan tunggu sekitar 10 menit atau lebih, petugas akan menaruhkan barang penumpang di ＿＿＿ untuk diambil.",
    "o": [
     "rel berjalan",
     "depan pintu bandara",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan telah menjadi negara pertama di Asia yang ＿＿＿ konsumsi daging anjing dan kucing.Pelanggar akan dikenakan denda maksimum NT$ 250.000.",
+   "q": "Taiwan telah menjadi negara pertama di Asia yang ＿＿＿ konsumsi daging anjing dan kucing. Pelanggar akan dikenakan denda maksimum NT$ 250.000.",
    "o": [
     "mengumumkan",
     "melarang",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Ketika Butet ＿＿＿ tentang waktu penyajian makanan yang lambat, manajer restoran segerameminta maaf.",
+   "q": "Ketika Butet ＿＿＿ tentang waktu penyajian makanan yang lambat, manajer restoran segera meminta maaf.",
    "o": [
     "tertawa",
     "menangis",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ halte bus dari sini?B: Sekitar 100 meter jalan kaki dari sini.",
+   "q": "A: ＿＿＿ halte bus dari sini? B: Sekitar 100 meter jalan kaki dari sini.",
    "o": [
     "Berapa jauh",
     "Berapa lama",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Penghu adalah objek wisata yang sangat ideal karena tersedia restoran yang buka sepanjang hari dankapal pesiar mini yang akan membawa Anda ke tempat-tempat menarik. Kapan waktu terbaik untukmengunjungi Penghu?",
+   "q": "Penghu adalah objek wisata yang sangat ideal karena tersedia restoran yang buka sepanjang hari dan kapal pesiar mini yang akan membawa Anda ke tempat-tempat menarik. Kapan waktu terbaik untuk mengunjungi Penghu?",
    "o": [
     "Musim hujan.",
     "Musim durian.",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "mengunjungi perkebunan teh, wisatawan juga dapat merasakan sendiri pembuatan,penyeduhan dan minum teh di Maokong.",
+   "q": "mengunjungi perkebunan teh, wisatawan juga dapat merasakan sendiri pembuatan, penyeduhan dan minum teh di Maokong.",
    "o": [
     "Kecuali",
     "Selain",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Pada dasarnya, penumpang harus berada di bandara setidaknya 3 jam ＿＿＿ waktu keberangkatanuntuk rute penerbangan internasional.",
+   "q": "Pada dasarnya, penumpang harus berada di bandara setidaknya 3 jam ＿＿＿ waktu keberangkatan untuk rute penerbangan internasional.",
    "o": [
     "ketika",
     "sesudah",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Penumpang: Berapa jatah bagasi saya?Petugas:",
+   "q": "Penumpang: Berapa jatah bagasi saya? Petugas:",
    "o": [
     "Harga bagasi Anda NT$ 2.000.",
     "Untuk kelas ekonomi Anda 20 kg.",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Ani: Bagaimana cuaca hari ini?Budi: Hari ini agak mendung, jangan lupa bawa ＿＿＿ saat keluar.",
+   "q": "Ani: Bagaimana cuaca hari ini? Budi: Hari ini agak mendung, jangan lupa bawa ＿＿＿ saat keluar.",
    "o": [
     "payung",
     "baju",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan terus aktif mengembangkan pariwisata ramah Muslim. Mayoritas hotel di Taiwan juga telahmenyediakan mushola dan ＿＿＿ di kamar-kamarnya.",
+   "q": "Taiwan terus aktif mengembangkan pariwisata ramah Muslim. Mayoritas hotel di Taiwan juga telah menyediakan mushola dan ＿＿＿ di kamar-kamarnya.",
    "o": [
     "sarung",
     "penunjuk arah kiblat",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Salah satu opsi masakan yang bisa dipilih kaum muslim jika tidak ada restoran halal di sekitaradalah:",
+   "q": "Salah satu opsi masakan yang bisa dipilih kaum muslim jika tidak ada restoran halal di sekitar adalah:",
    "o": [
     "masakan Jepang",
     "masakan vegetaris",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Jika koper Anda melebihi batas jumlah, berat dan ukuran ＿＿＿ , Anda akan dikenakan biayakelebihan bagasi.",
+   "q": "Jika koper Anda melebihi batas jumlah, berat dan ukuran ＿＿＿ , Anda akan dikenakan biaya kelebihan bagasi.",
    "o": [
     "jatah bagasi",
     "volume bagasi",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Penumpang: Saya agak terburu-buru. Bisakah Anda mengemudi sedikit lebih cepat?Supir: Maaf, saya sudah sangat cepat dan mendekati ＿＿＿ .",
+   "q": "Penumpang: Saya agak terburu-buru. Bisakah Anda mengemudi sedikit lebih cepat? Supir: Maaf, saya sudah sangat cepat dan mendekati ＿＿＿ .",
    "o": [
     "jalan tol",
     "batas kecepatan",
@@ -939,7 +939,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Berikut ini manakah yang merupakan faktor eksternal yang mempengaruhi pariwisata sebuahnegara?",
+   "q": "Berikut ini manakah yang merupakan faktor eksternal yang mempengaruhi pariwisata sebuah negara?",
    "o": [
     "Pedoman perjalanan yang diterbitkan oleh lembaga pemerintah terkait.",
     "Peraturan standar pengangkutan.",
@@ -984,7 +984,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Di bawah ini merupakan pentingnya kelengkapan unsur eksternal dan internal dalam meningkatkandaya saing pariwisata, kecuali:",
+   "q": "Di bawah ini merupakan pentingnya kelengkapan unsur eksternal dan internal dalam meningkatkan daya saing pariwisata, kecuali:",
    "o": [
     "Menaikkan angka pengunjung.",
     "Dapat meningkatkan industri parisiwata.",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "“Kereta Api Hutan Alishan pertama kali beroperasi pada tahun 1912”. Apa arti kalimat ini dalamtulisan di atas?",
+   "q": "“Kereta Api Hutan Alishan pertama kali beroperasi pada tahun 1912”. Apa arti kalimat ini dalam tulisan di atas?",
    "o": [
     "Kereta api ini mulai digunakan pada tahun 1912.",
     "Pengoperasian kereta api ini berhenti pada tahun 1912.",
@@ -1076,10 +1076,10 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "type": "single",
    "q": "Manakah yang tidak cocok dengan tulisan di atas?",
    "o": [
-    "Pemerintah menggunakan integrasi kebudayaan, periwisata, dan kreativitas untuk membangunnilai khas budaya Alishan.",
+    "Pemerintah menggunakan integrasi kebudayaan, periwisata, dan kreativitas untuk membangun nilai khas budaya Alishan.",
     "Wisatawan dapat menikmati pemandangan ketika menaiki Kereta Api Hutan Alishan.",
     "Kereta Api Hutan Alishan adalah warisan budaya berharga bagi Taiwan.",
-    "Fungsi pemerintah pusat dan pemerintah daerah adalah bekerja sama mengintergrasikankembali jalur Kereta Api Hutan Alisan.Berpetualang di Kampung Suku Asli Taiwan"
+    "Fungsi pemerintah pusat dan pemerintah daerah adalah bekerja sama mengintergrasikan kembali jalur Kereta Api Hutan Alisan.Berpetualang di Kampung Suku Asli Taiwan"
    ],
    "a": 3,
    "exp": "✅ (D) 文中提及中央與地方合作是透過鐵道與林業文化景觀「整合文化、觀光與創意」以塑造文化價值，而非「重新整合鐵道路線（mengintegrasikan kembali jalur）」。\n❌ (A) 符合原文中央與地方政府結合文化、觀光與創意的敘述。\n❌ (B) 符合原文遊客搭乘林鐵時可欣賞壯麗景觀的敘述。\n❌ (C) 符合原文阿里山林鐵為台灣無價文化資產的敘述。\n📚 出處：閱讀測驗細節辨析與推論",
@@ -1154,7 +1154,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
     "Kampung Budaya Aborijin Taiwan berada di dalam Danau Matahari Bulan.",
     "Kampung Budaya Aborijin Taiwan merupakan museum luar ruangan terbesar di Taiwan.",
     "Kampung Budaya Aborijin Taiwan memiliki atraksi free-fall tertinggi di Taiwan.",
-    "Wisatawan juga bisa menikmati keindahan taman dari udara dengan menumpang keretagantung."
+    "Wisatawan juga bisa menikmati keindahan taman dari udara dengan menumpang kereta gantung."
    ],
    "a": 0,
    "exp": "✅ (A) 原文指出九族文化村位於鄰近日月潭的山丘地帶（berada di lokasi perbukitan tak jauh dari Danau），而非「在日月潭裡面（di dalam Danau）」。\n❌ (B) 符合原文九族文化村是台灣最大戶外博物館（museum luar ruangan terbesar）的描述。\n❌ (C) 符合原文園區擁有全台最高自由落體（free-fall tertinggi di Taiwan）之設施。\n❌ (D) 符合原文遊客搭乘纜車（kereta gantung/gondola）由空中鳥瞰園區美景的描述。\n📚 出處：閱讀測驗空間地理與細節理解",

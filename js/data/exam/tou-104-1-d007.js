@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Besonders gefährlich ist es morgens, ＿＿＿ sehr viele Berufstätige mit dem Auto zur Arbeit unterwegssind.",
+   "q": "Besonders gefährlich ist es morgens, ＿＿＿ sehr viele Berufstätige mit dem Auto zur Arbeit unterwegs sind.",
    "o": [
     "wenn",
     "als",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Das Oktoberfest gilt als das größte Volksfest der Welt, denn jährlich ＿＿＿ zwischen sechs und siebenMillionen Besucher erwartet.",
+   "q": "Das Oktoberfest gilt als das größte Volksfest der Welt, denn jährlich ＿＿＿ zwischen sechs und sieben Millionen Besucher erwartet.",
    "o": [
     "wird",
     "wurden",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Die meisten Azubis haben einen Haupt- oder Realschulabschluss, ＿＿＿ es fast nicht möglich ist, eineLehre zu finden.",
+   "q": "Die meisten Azubis haben einen Haupt- oder Realschulabschluss, ＿＿＿ es fast nicht möglich ist, eine Lehre zu finden.",
    "o": [
     "mit dem",
     "ohne die",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Die Stelle wurde bereits vor einem Monat in der Zeitung ausgeschrieben, ＿＿＿ sich möglichst vielebewerben.",
+   "q": "Die Stelle wurde bereits vor einem Monat in der Zeitung ausgeschrieben, ＿＿＿ sich möglichst viele bewerben.",
    "o": [
     "damit",
     "so dass",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Als Sabine nach Hamburg kam, hat sie in der ersten Woche ＿＿＿ übernachtet, weil sie keine Wohnunghatte.",
+   "q": "Als Sabine nach Hamburg kam, hat sie in der ersten Woche ＿＿＿ übernachtet, weil sie keine Wohnung hatte.",
    "o": [
     "bei einer Bekannte",
     "zu einem Bekannte",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Klaus muss ＿＿＿ des Studiums arbeiten, weil ihn seine Eltern finanziell nicht mehr weiter unterstützenkönnen.",
+   "q": "Klaus muss ＿＿＿ des Studiums arbeiten, weil ihn seine Eltern finanziell nicht mehr weiter unterstützen können.",
    "o": [
     "aufgrund",
     "während",

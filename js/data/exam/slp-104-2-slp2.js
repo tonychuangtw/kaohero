@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "上運動神經元對於言語相關的腦神經支配，大多皆為雙側支配，但下列那些為例外？①trigeminalnerve ②facial nerve 上半臉之支配 ③glossopharyngeal nerve ④vagus nerve ⑤hypoglossal nerve⑥facial nerve 下半臉之支配",
+   "q": "上運動神經元對於言語相關的腦神經支配，大多皆為雙側支配，但下列那些為例外？①trigeminal nerve ②facial nerve 上半臉之支配 ③glossopharyngeal nerve ④vagus nerve ⑤hypoglossal nerve⑥facial nerve 下半臉之支配",
    "o": [
     "②⑤",
     "⑤⑥",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "楊奶奶，72 歲，今年 5 月中風後，出現說話不清楚的狀況，診斷為弛緩型吶吃；目前與家人同住，個性較內向、不愛說話。依據世界衛生組織訂定的國際健康功能與身心障礙分類系統（internationalclassification of functioning, disability and health）概念，下列何者正確？",
+   "q": "楊奶奶，72 歲，今年 5 月中風後，出現說話不清楚的狀況，診斷為弛緩型吶吃；目前與家人同住，個性較內向、不愛說話。依據世界衛生組織訂定的國際健康功能與身心障礙分類系統（international classification of functioning, disability and health）概念，下列何者正確？",
    "o": [
     "言語清晰度不佳屬於 impairment 層級",
     "弛緩型吶吃嚴重影響了她在社交活動中的參與度（social participation）",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "根據 Darley、Aronson 及 Brown（DAB）之研究，下列有關不同類型吶吃造成的神經肌肉缺失（neuromuscular deficits）之配對，何者正確？①弛緩型吶吃（flaccid dysarthria）：運動範圍（range of movement）減少②痙攣型吶吃（spastic dysarthria）：個別運動之方向不正確（inaccurate in individual movement direction）③運動失調型吶吃（ataxic dysarthria）：肌肉張力（muscle tone）減低④運動不足型吶吃（hypokinetic dysarthria）：進行重複性動作的速度變快（increased rate in repetitivemovements）⑤運動不足型吶吃（hypokinetic dysarthria）：運動範圍增加⑥痙攣型吶吃（spastic dysarthria）：肌肉張力（muscle tone）增加",
+   "q": "根據 Darley、Aronson 及 Brown（DAB）之研究，下列有關不同類型吶吃造成的神經肌肉缺失（neuromuscular deficits）之配對，何者正確？①弛緩型吶吃（flaccid dysarthria）：運動範圍（range of movement）減少②痙攣型吶吃（spastic dysarthria）：個別運動之方向不正確（inaccurate in individual movement direction）③運動失調型吶吃（ataxic dysarthria）：肌肉張力（muscle tone）減低④運動不足型吶吃（hypokinetic dysarthria）：進行重複性動作的速度變快（increased rate in repetitive movements）⑤運動不足型吶吃（hypokinetic dysarthria）：運動範圍增加⑥痙攣型吶吃（spastic dysarthria）：肌肉張力（muscle tone）增加",
    "o": [
     "①③④⑥",
     "②④⑤⑥",
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列那些治療策略可以使用於該名患者？①轉頭法（turning head during speech） ②用力併攏技巧（effortclosure techniques） ③軟起式發聲（breathy onset） ④誇張構音方式（overarticulation） ⑤ continuouspositive airway pressure（CPAP） ⑥放鬆運動（relaxation exercise）",
+   "q": "下列那些治療策略可以使用於該名患者？①轉頭法（turning head during speech） ②用力併攏技巧（effort closure techniques） ③軟起式發聲（breathy onset） ④誇張構音方式（overarticulation） ⑤ continuous positive airway pressure（CPAP） ⑥放鬆運動（relaxation exercise）",
    "o": [
     "①②④⑤",
     "③④⑤⑥",
@@ -616,7 +616,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "失語症的治療可分成「歷程處理取向（process-oriented approach）」以及「功能性取向（functionalapproach） 」 ， 下 列 何 者 屬 於 「 功 能 性 取 向 」 的 治 療 方 式 ？ ① confrontation naming drills② conversational coaching ③ Promoting Aphasics’ Communicative Effectiveness（ PACE）④ semantic feature analysis treatment ⑤ situation-specific training ⑥ supported conversationintervention",
+   "q": "失語症的治療可分成「歷程處理取向（process-oriented approach）」以及「功能性取向（functional approach） 」 ， 下 列 何 者 屬 於 「 功 能 性 取 向 」 的 治 療 方 式 ？ ① confrontation naming drills② conversational coaching ③ Promoting Aphasics’ Communicative Effectiveness（ PACE）④ semantic feature analysis treatment ⑤ situation-specific training ⑥ supported conversation intervention",
    "o": [
     "①③⑤⑥",
     "②③④⑤",
@@ -799,7 +799,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下圖中的數字代表損傷或其出現的臨床表現，請問下列的配對，何者正確？①Wernicke’s aphasia②Broca’s aphasia ③transcortical sensory aphasia ④transcortical motor aphasia ⑤anomic aphasia⑥transcortical mixed aphasia ⑦pure word deafnessB④ ⑥① ②M A③⑤ ⑦m a",
+   "q": "下圖中的數字代表損傷或其出現的臨床表現，請問下列的配對，何者正確？①Wernicke’s aphasia②Broca’s aphasia ③transcortical sensory aphasia ④transcortical motor aphasia ⑤anomic aphasia⑥transcortical mixed aphasia ⑦pure word deafness B④ ⑥① ②M A③⑤ ⑦m a",
    "o": [
     "①③④⑥",
     "③④⑤⑥",
@@ -1064,7 +1064,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "根據 Bayles 等人（1989）的研究，那些評量工具或方法可以有效地從正常老人中鑑別出輕微的阿茲海默症患者？①波士頓命名測驗（Boston Naming Test） ②畢保德圖畫詞彙測驗（Peabody PictureVocabulary Test） ③色塊測驗（Token Test） ④延遲性故事重述（delayed story retelling） ⑤衍生性命名（generative naming） ⑥手勢動作表達（pantomime expression） ⑦心智狀態（mental status）－對人、地、時的定向和一般性知識",
+   "q": "根據 Bayles 等人（1989）的研究，那些評量工具或方法可以有效地從正常老人中鑑別出輕微的阿茲海默症患者？①波士頓命名測驗（Boston Naming Test） ②畢保德圖畫詞彙測驗（Peabody Picture Vocabulary Test） ③色塊測驗（Token Test） ④延遲性故事重述（delayed story retelling） ⑤衍生性命名（generative naming） ⑥手勢動作表達（pantomime expression） ⑦心智狀態（mental status）－對人、地、時的定向和一般性知識",
    "o": [
     "①③④⑤⑥",
     "②③④⑤⑦",
@@ -1120,7 +1120,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "上述認知歷程所相對應的障礙，下列何者正確？①object recognition：visual agnosia ②motorexecution：apraxia of speech ③activation of semantic memory：dementia 或 aphasia ④activation oflexical memory：aphasia ⑤phonetic programming：apraxia of speech ⑥motor execution：dysarthria⑦phonetic programming：dysarthria",
+   "q": "上述認知歷程所相對應的障礙，下列何者正確？①object recognition：visual agnosia ②motor execution：apraxia of speech ③activation of semantic memory：dementia 或 aphasia ④activation of lexical memory：aphasia ⑤phonetic programming：apraxia of speech ⑥motor execution：dysarthria⑦phonetic programming：dysarthria",
    "o": [
     "①②③",
     "③④⑤⑥⑦",

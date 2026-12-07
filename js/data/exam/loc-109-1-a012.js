@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a012'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列與國際內部稽核協會制定之「國際內部稽核執業準則」（International Standards for theProfessional Practice of Internal Auditing）有關的敘述，何者錯誤？",
+   "q": "下列與國際內部稽核協會制定之「國際內部稽核執業準則」（International Standards for the Professional Practice of Internal Auditing）有關的敘述，何者錯誤？",
    "o": [
     "提供以原則為基礎之架構，便於執行及促進具附加價值之內部稽核服務",
     "可建立內部稽核工作績效評估之基礎，及增進內部稽核人員專業之道德文化",

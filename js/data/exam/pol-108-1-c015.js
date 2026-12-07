@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "In terms of organizational structure, the R.O.C. Coast Guard Administration is directly under the jurisdictionof ＿＿＿ .",
+   "q": "In terms of organizational structure, the R.O.C. Coast Guard Administration is directly under the jurisdiction of ＿＿＿ .",
    "o": [
     "The Ministry of Justice",
     "The Ministry of Interior",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "In major crimes investigation, one of the priorities of the ＿＿＿ unit is to seal off the crime scene and conduct apreliminary examination.",
+   "q": "In major crimes investigation, one of the priorities of the ＿＿＿ unit is to seal off the crime scene and conduct a preliminary examination.",
    "o": [
     "DUI",
     "FBI",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Marine pollution occurs when ＿＿＿ effects result from the entry into the ocean of chemicals, particles, industrial,agricultural, and residential waste, noise, or the spread of invasive organisms.",
+   "q": "Marine pollution occurs when ＿＿＿ effects result from the entry into the ocean of chemicals, particles, industrial, agricultural, and residential waste, noise, or the spread of invasive organisms.",
    "o": [
     "handful",
     "hasty",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Ship ＿＿＿ is the structural impact between two ships or one ship and a floating or still object such asan iceberg.",
+   "q": "Ship ＿＿＿ is the structural impact between two ships or one ship and a floating or still object such as an iceberg.",
    "o": [
     "collaboration",
     "collage",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Connection is so important, but it is so often overlooked and there are few resources ＿＿＿ to teach people howto foster real connection in their lives.",
+   "q": "Connection is so important, but it is so often overlooked and there are few resources ＿＿＿ to teach people how to foster real connection in their lives.",
    "o": [
     "available",
     "allowed",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c015'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A Coast Guard officer in Guam pleaded guilty to using his position to help ＿＿＿ thousands of pounds ofmarijuana.",
+   "q": "A Coast Guard officer in Guam pleaded guilty to using his position to help ＿＿＿ thousands of pounds of marijuana.",
    "o": [
     "smuggle",
     "strangle",

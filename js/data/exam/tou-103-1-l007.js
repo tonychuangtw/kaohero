@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
    "type": "single",
    "q": "Welche Äußerung ist “contra” Computer?",
    "o": [
-    "Wer sich heute nicht schon von Kindheit an mit dem Computer beschäftigt, hat später im Berufslebenkeine Chance.",
+    "Wer sich heute nicht schon von Kindheit an mit dem Computer beschäftigt, hat später im Berufsleben keine Chance.",
     "Computer erleichtern uns das Leben. Ohne Computer müssten wir mehr arbeiten.",
     "Ohne Computer wäre das Leben nicht so vielfältig und bunt.",
     "Die Menschen heutzutage wissen nichts mehr über Natur, aber alles über das Internet."
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Wie alle Industrieländer ist Deutschland seit 2008 von der globalen Banken-, Wirtschafts- undFinanzmarktkriese ＿＿＿ .",
+   "q": "Wie alle Industrieländer ist Deutschland seit 2008 von der globalen Banken-, Wirtschafts- und Finanzmarktkriese ＿＿＿ .",
    "o": [
     "befürchten",
     "befunden",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Namen wie Einstein, Röntgen und Planck begründeten ＿＿＿ Deutschlands als Land der Ingenieure undErfinder.",
+   "q": "Namen wie Einstein, Röntgen und Planck begründeten ＿＿＿ Deutschlands als Land der Ingenieure und Erfinder.",
    "o": [
     "den Ruf",
     "die Beziehung",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Zu Beginn des Jahres 1989 hatte in den beiden Teilen Deutschlands kaum jemand ＿＿＿ , dass die BerlinerMauer verschwinden werde.",
+   "q": "Zu Beginn des Jahres 1989 hatte in den beiden Teilen Deutschlands kaum jemand ＿＿＿ , dass die Berliner Mauer verschwinden werde.",
    "o": [
     "damit gerechnet",
     "darauf gerechnet",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Der Wolkenkratzer Taipeh 101 ist das städtebauliche ＿＿＿ Taipehs und markiert den Fortschritt undWohlstand des neuen Finanzbezirks von Taipeh.",
+   "q": "Der Wolkenkratzer Taipeh 101 ist das städtebauliche ＿＿＿ Taipehs und markiert den Fortschritt und Wohlstand des neuen Finanzbezirks von Taipeh.",
    "o": [
     "Wahrzeichen",
     "Museum",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "A: Wie ist der Verkehr in Taipeh? B: Taipeh verfügt über ein schnelles und sauberes U-Bahnsystem,MRT.",
+   "q": "A: Wie ist der Verkehr in Taipeh? B: Taipeh verfügt über ein schnelles und sauberes U-Bahnsystem, MRT.",
    "o": [
     "genannt",
     "nennt",
@@ -1078,12 +1078,12 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
    "o": [
     "Sie sind meistens Gebäude mit vielen Dekorationen, wie ein Kunstmuseum.",
     "Sie sind Orte, wo Gläubige beten und Gemeindeversammlungen stattfinden.",
-    "Sie wurden meistens von früheren Zuwanderern vom chinesischen Festland aufgebaut, um ihre Baukunstzu zeigen.",
+    "Sie wurden meistens von früheren Zuwanderern vom chinesischen Festland aufgebaut, um ihre Baukunst zu zeigen.",
     "Sie sind Siedlungen für Zuwanderer vom chinesischen Festland."
    ],
    "a": 1,
    "exp": "✅ (B) 台灣廟宇的功能是信徒祈禱與社區聚會之所，即 Gläubige beten und Gemeindeversammlungen，符合廟宇的宗教與社會功能。\n❌ (A) 廟宇雖裝飾豐富，但主要功能非如藝術博物館。\n❌ (C) 移民建廟主因為祈求保佑，非為展示建築藝術。\n❌ (D) 廟宇不是移民的聚落（Siedlungen），混淆概念。\n📚 出處：台灣文化：廟宇的宗教與社會功能（Tempel als Gebets- und Versammlungsort）",
-   "psg": "In Taiwan sind die zahllosen Tempel im ganzen Land nicht nur Orte für Andacht, sondern auch öffentliche Plätzefür Gemeindeversammlungen. In der Geschichte der Besiedlung Taiwans durch die Han-Chinesen zähltenTempel meist zu den ersten Anlagen, welche die frühen Zuwanderer vom chinesischen Festland aufbauten, da dasharte Leben, das sie in ihren neuen Siedlungen erfuhren, einen großen Bedarf für göttlichen Segen mit sichbrachte. Ein namhaftes Beispiel ist der Dalongdong Baoan-Tempel（大龍峒保安宮）im heutigen Westteil vonTaipeh, der im vergangenen Jahrzehnt nach Abschluss eines ausgedehnten Renovierungsprojektes eine gewisseWiederbelebung verzeichnete.Im Jahr 2002 wurde ein siebenjähriges Restaurierungsprojekt des Baoan-Tempelsmit einem Umfang vollendet, der alle Maßnahmen der vorherigen 80 Jahre in den Schatten stellte. Das Projekterntete viel Lob aus dem In- und Ausland, unter anderem gab es Auszeichnungen vom Innenministerium und derStadtverwaltung Taipeh. 2003 wurde der restaurierte Baoan-Tempel von der Organisation der Vereinten Nationenfür Erziehung, Wissenschaft und Kultur (United Nations Educational, Scientific and Cultural Organization,UNESCO) anerkannt, als er eine „lobende Erwähnung“ bei den Asien-Pazifikpreisen für Kultur-Erbe-Bewahrungder Organisation erhielt, einer von neun Preisträgern unter 22 eingereichten Projekten."
+   "psg": "In Taiwan sind die zahllosen Tempel im ganzen Land nicht nur Orte für Andacht, sondern auch öffentliche Plätze für Gemeindeversammlungen. In der Geschichte der Besiedlung Taiwans durch die Han-Chinesen zählten Tempel meist zu den ersten Anlagen, welche die frühen Zuwanderer vom chinesischen Festland aufbauten, da das harte Leben, das sie in ihren neuen Siedlungen erfuhren, einen großen Bedarf für göttlichen Segen mit sich brachte. Ein namhaftes Beispiel ist der Dalongdong Baoan-Tempel（大龍峒保安宮）im heutigen Westteil von Taipeh, der im vergangenen Jahrzehnt nach Abschluss eines ausgedehnten Renovierungsprojektes eine gewisse Wiederbelebung verzeichnete.Im Jahr 2002 wurde ein siebenjähriges Restaurierungsprojekt des Baoan-Tempels mit einem Umfang vollendet, der alle Maßnahmen der vorherigen 80 Jahre in den Schatten stellte. Das Projekt erntete viel Lob aus dem In- und Ausland, unter anderem gab es Auszeichnungen vom Innenministerium und der Stadtverwaltung Taipeh. 2003 wurde der restaurierte Baoan-Tempel von der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur (United Nations Educational, Scientific and Cultural Organization, UNESCO) anerkannt, als er eine „lobende Erwähnung“ bei den Asien-Pazifikpreisen für Kultur-Erbe-Bewahrung der Organisation erhielt, einer von neun Preisträgern unter 22 eingereichten Projekten."
   },
   {
    "n": 77,
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 早期移民渡海來台，生活艱困危險，建廟是為祈求神明保佑（Gottes Segen），故 D 正確。\n❌ (A) 廟宇非移民的住所（Unterkünfte）。\n❌ (B) 展示建築藝術非建廟主要動機。\n❌ (C) 並非因閒暇時間多而建廟。\n📚 出處：台灣文化：早期移民建廟的宗教動機（Lebensnot und Gottes Segen）",
-   "psg": "In Taiwan sind die zahllosen Tempel im ganzen Land nicht nur Orte für Andacht, sondern auch öffentliche Plätzefür Gemeindeversammlungen. In der Geschichte der Besiedlung Taiwans durch die Han-Chinesen zähltenTempel meist zu den ersten Anlagen, welche die frühen Zuwanderer vom chinesischen Festland aufbauten, da dasharte Leben, das sie in ihren neuen Siedlungen erfuhren, einen großen Bedarf für göttlichen Segen mit sichbrachte. Ein namhaftes Beispiel ist der Dalongdong Baoan-Tempel（大龍峒保安宮）im heutigen Westteil vonTaipeh, der im vergangenen Jahrzehnt nach Abschluss eines ausgedehnten Renovierungsprojektes eine gewisseWiederbelebung verzeichnete.Im Jahr 2002 wurde ein siebenjähriges Restaurierungsprojekt des Baoan-Tempelsmit einem Umfang vollendet, der alle Maßnahmen der vorherigen 80 Jahre in den Schatten stellte. Das Projekterntete viel Lob aus dem In- und Ausland, unter anderem gab es Auszeichnungen vom Innenministerium und derStadtverwaltung Taipeh. 2003 wurde der restaurierte Baoan-Tempel von der Organisation der Vereinten Nationenfür Erziehung, Wissenschaft und Kultur (United Nations Educational, Scientific and Cultural Organization,UNESCO) anerkannt, als er eine „lobende Erwähnung“ bei den Asien-Pazifikpreisen für Kultur-Erbe-Bewahrungder Organisation erhielt, einer von neun Preisträgern unter 22 eingereichten Projekten."
+   "psg": "In Taiwan sind die zahllosen Tempel im ganzen Land nicht nur Orte für Andacht, sondern auch öffentliche Plätze für Gemeindeversammlungen. In der Geschichte der Besiedlung Taiwans durch die Han-Chinesen zählten Tempel meist zu den ersten Anlagen, welche die frühen Zuwanderer vom chinesischen Festland aufbauten, da das harte Leben, das sie in ihren neuen Siedlungen erfuhren, einen großen Bedarf für göttlichen Segen mit sich brachte. Ein namhaftes Beispiel ist der Dalongdong Baoan-Tempel（大龍峒保安宮）im heutigen Westteil von Taipeh, der im vergangenen Jahrzehnt nach Abschluss eines ausgedehnten Renovierungsprojektes eine gewisse Wiederbelebung verzeichnete.Im Jahr 2002 wurde ein siebenjähriges Restaurierungsprojekt des Baoan-Tempels mit einem Umfang vollendet, der alle Maßnahmen der vorherigen 80 Jahre in den Schatten stellte. Das Projekt erntete viel Lob aus dem In- und Ausland, unter anderem gab es Auszeichnungen vom Innenministerium und der Stadtverwaltung Taipeh. 2003 wurde der restaurierte Baoan-Tempel von der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur (United Nations Educational, Scientific and Cultural Organization, UNESCO) anerkannt, als er eine „lobende Erwähnung“ bei den Asien-Pazifikpreisen für Kultur-Erbe-Bewahrung der Organisation erhielt, einer von neun Preisträgern unter 22 eingereichten Projekten."
   },
   {
    "n": 78,
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 保安宮最近一次修復工程始於 1995 年，故選 A。\n❌ (B) 2002 年非修復起始年。\n❌ (C) 2003 年非修復起始年。\n❌ (D) 八十年前與文中所述不符。\n📚 出處：台灣文化：台北保安宮修復史（Renovation ab 1995）",
-   "psg": "In Taiwan sind die zahllosen Tempel im ganzen Land nicht nur Orte für Andacht, sondern auch öffentliche Plätzefür Gemeindeversammlungen. In der Geschichte der Besiedlung Taiwans durch die Han-Chinesen zähltenTempel meist zu den ersten Anlagen, welche die frühen Zuwanderer vom chinesischen Festland aufbauten, da dasharte Leben, das sie in ihren neuen Siedlungen erfuhren, einen großen Bedarf für göttlichen Segen mit sichbrachte. Ein namhaftes Beispiel ist der Dalongdong Baoan-Tempel（大龍峒保安宮）im heutigen Westteil vonTaipeh, der im vergangenen Jahrzehnt nach Abschluss eines ausgedehnten Renovierungsprojektes eine gewisseWiederbelebung verzeichnete.Im Jahr 2002 wurde ein siebenjähriges Restaurierungsprojekt des Baoan-Tempelsmit einem Umfang vollendet, der alle Maßnahmen der vorherigen 80 Jahre in den Schatten stellte. Das Projekterntete viel Lob aus dem In- und Ausland, unter anderem gab es Auszeichnungen vom Innenministerium und derStadtverwaltung Taipeh. 2003 wurde der restaurierte Baoan-Tempel von der Organisation der Vereinten Nationenfür Erziehung, Wissenschaft und Kultur (United Nations Educational, Scientific and Cultural Organization,UNESCO) anerkannt, als er eine „lobende Erwähnung“ bei den Asien-Pazifikpreisen für Kultur-Erbe-Bewahrungder Organisation erhielt, einer von neun Preisträgern unter 22 eingereichten Projekten."
+   "psg": "In Taiwan sind die zahllosen Tempel im ganzen Land nicht nur Orte für Andacht, sondern auch öffentliche Plätze für Gemeindeversammlungen. In der Geschichte der Besiedlung Taiwans durch die Han-Chinesen zählten Tempel meist zu den ersten Anlagen, welche die frühen Zuwanderer vom chinesischen Festland aufbauten, da das harte Leben, das sie in ihren neuen Siedlungen erfuhren, einen großen Bedarf für göttlichen Segen mit sich brachte. Ein namhaftes Beispiel ist der Dalongdong Baoan-Tempel（大龍峒保安宮）im heutigen Westteil von Taipeh, der im vergangenen Jahrzehnt nach Abschluss eines ausgedehnten Renovierungsprojektes eine gewisse Wiederbelebung verzeichnete.Im Jahr 2002 wurde ein siebenjähriges Restaurierungsprojekt des Baoan-Tempels mit einem Umfang vollendet, der alle Maßnahmen der vorherigen 80 Jahre in den Schatten stellte. Das Projekt erntete viel Lob aus dem In- und Ausland, unter anderem gab es Auszeichnungen vom Innenministerium und der Stadtverwaltung Taipeh. 2003 wurde der restaurierte Baoan-Tempel von der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur (United Nations Educational, Scientific and Cultural Organization, UNESCO) anerkannt, als er eine „lobende Erwähnung“ bei den Asien-Pazifikpreisen für Kultur-Erbe-Bewahrung der Organisation erhielt, einer von neun Preisträgern unter 22 eingereichten Projekten."
   },
   {
    "n": 79,
@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 保安宮最後一次修復工程歷時七年，故選 D。\n❌ (A) 十年與文中數據不符。\n❌ (B) 十二年與文中數據不符。\n❌ (C) 八年與文中數據不符。\n📚 出處：台灣文化：台北保安宮修復工程期間（sieben Jahre）",
-   "psg": "In Taiwan sind die zahllosen Tempel im ganzen Land nicht nur Orte für Andacht, sondern auch öffentliche Plätzefür Gemeindeversammlungen. In der Geschichte der Besiedlung Taiwans durch die Han-Chinesen zähltenTempel meist zu den ersten Anlagen, welche die frühen Zuwanderer vom chinesischen Festland aufbauten, da dasharte Leben, das sie in ihren neuen Siedlungen erfuhren, einen großen Bedarf für göttlichen Segen mit sichbrachte. Ein namhaftes Beispiel ist der Dalongdong Baoan-Tempel（大龍峒保安宮）im heutigen Westteil vonTaipeh, der im vergangenen Jahrzehnt nach Abschluss eines ausgedehnten Renovierungsprojektes eine gewisseWiederbelebung verzeichnete.Im Jahr 2002 wurde ein siebenjähriges Restaurierungsprojekt des Baoan-Tempelsmit einem Umfang vollendet, der alle Maßnahmen der vorherigen 80 Jahre in den Schatten stellte. Das Projekterntete viel Lob aus dem In- und Ausland, unter anderem gab es Auszeichnungen vom Innenministerium und derStadtverwaltung Taipeh. 2003 wurde der restaurierte Baoan-Tempel von der Organisation der Vereinten Nationenfür Erziehung, Wissenschaft und Kultur (United Nations Educational, Scientific and Cultural Organization,UNESCO) anerkannt, als er eine „lobende Erwähnung“ bei den Asien-Pazifikpreisen für Kultur-Erbe-Bewahrungder Organisation erhielt, einer von neun Preisträgern unter 22 eingereichten Projekten."
+   "psg": "In Taiwan sind die zahllosen Tempel im ganzen Land nicht nur Orte für Andacht, sondern auch öffentliche Plätze für Gemeindeversammlungen. In der Geschichte der Besiedlung Taiwans durch die Han-Chinesen zählten Tempel meist zu den ersten Anlagen, welche die frühen Zuwanderer vom chinesischen Festland aufbauten, da das harte Leben, das sie in ihren neuen Siedlungen erfuhren, einen großen Bedarf für göttlichen Segen mit sich brachte. Ein namhaftes Beispiel ist der Dalongdong Baoan-Tempel（大龍峒保安宮）im heutigen Westteil von Taipeh, der im vergangenen Jahrzehnt nach Abschluss eines ausgedehnten Renovierungsprojektes eine gewisse Wiederbelebung verzeichnete.Im Jahr 2002 wurde ein siebenjähriges Restaurierungsprojekt des Baoan-Tempels mit einem Umfang vollendet, der alle Maßnahmen der vorherigen 80 Jahre in den Schatten stellte. Das Projekt erntete viel Lob aus dem In- und Ausland, unter anderem gab es Auszeichnungen vom Innenministerium und der Stadtverwaltung Taipeh. 2003 wurde der restaurierte Baoan-Tempel von der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur (United Nations Educational, Scientific and Cultural Organization, UNESCO) anerkannt, als er eine „lobende Erwähnung“ bei den Asien-Pazifikpreisen für Kultur-Erbe-Bewahrung der Organisation erhielt, einer von neun Preisträgern unter 22 eingereichten Projekten."
   },
   {
    "n": 80,
@@ -1143,7 +1143,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 全文聚焦介紹台北保安宮的歷史、建築與修復，最適標題為 Der Baoan-Tempel in Taipeh。\n❌ (A) 台灣廟宇眾多僅為背景，非全文主題。\n❌ (C) 修復只是文中一部分，非全文主旨。\n❌ (D) 獎項僅為細節，非貫穿全文的主題。\n📚 出處：德語閱讀理解：文章主旨與標題選定（Texttitel zum Baoan-Tempel）",
-   "psg": "In Taiwan sind die zahllosen Tempel im ganzen Land nicht nur Orte für Andacht, sondern auch öffentliche Plätzefür Gemeindeversammlungen. In der Geschichte der Besiedlung Taiwans durch die Han-Chinesen zähltenTempel meist zu den ersten Anlagen, welche die frühen Zuwanderer vom chinesischen Festland aufbauten, da dasharte Leben, das sie in ihren neuen Siedlungen erfuhren, einen großen Bedarf für göttlichen Segen mit sichbrachte. Ein namhaftes Beispiel ist der Dalongdong Baoan-Tempel（大龍峒保安宮）im heutigen Westteil vonTaipeh, der im vergangenen Jahrzehnt nach Abschluss eines ausgedehnten Renovierungsprojektes eine gewisseWiederbelebung verzeichnete.Im Jahr 2002 wurde ein siebenjähriges Restaurierungsprojekt des Baoan-Tempelsmit einem Umfang vollendet, der alle Maßnahmen der vorherigen 80 Jahre in den Schatten stellte. Das Projekterntete viel Lob aus dem In- und Ausland, unter anderem gab es Auszeichnungen vom Innenministerium und derStadtverwaltung Taipeh. 2003 wurde der restaurierte Baoan-Tempel von der Organisation der Vereinten Nationenfür Erziehung, Wissenschaft und Kultur (United Nations Educational, Scientific and Cultural Organization,UNESCO) anerkannt, als er eine „lobende Erwähnung“ bei den Asien-Pazifikpreisen für Kultur-Erbe-Bewahrungder Organisation erhielt, einer von neun Preisträgern unter 22 eingereichten Projekten."
+   "psg": "In Taiwan sind die zahllosen Tempel im ganzen Land nicht nur Orte für Andacht, sondern auch öffentliche Plätze für Gemeindeversammlungen. In der Geschichte der Besiedlung Taiwans durch die Han-Chinesen zählten Tempel meist zu den ersten Anlagen, welche die frühen Zuwanderer vom chinesischen Festland aufbauten, da das harte Leben, das sie in ihren neuen Siedlungen erfuhren, einen großen Bedarf für göttlichen Segen mit sich brachte. Ein namhaftes Beispiel ist der Dalongdong Baoan-Tempel（大龍峒保安宮）im heutigen Westteil von Taipeh, der im vergangenen Jahrzehnt nach Abschluss eines ausgedehnten Renovierungsprojektes eine gewisse Wiederbelebung verzeichnete.Im Jahr 2002 wurde ein siebenjähriges Restaurierungsprojekt des Baoan-Tempels mit einem Umfang vollendet, der alle Maßnahmen der vorherigen 80 Jahre in den Schatten stellte. Das Projekt erntete viel Lob aus dem In- und Ausland, unter anderem gab es Auszeichnungen vom Innenministerium und der Stadtverwaltung Taipeh. 2003 wurde der restaurierte Baoan-Tempel von der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur (United Nations Educational, Scientific and Cultural Organization, UNESCO) anerkannt, als er eine „lobende Erwähnung“ bei den Asien-Pazifikpreisen für Kultur-Erbe-Bewahrung der Organisation erhielt, einer von neun Preisträgern unter 22 eingereichten Projekten."
   }
  ]
 };

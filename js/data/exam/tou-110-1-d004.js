@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "The greatest tour guides are ＿＿＿ and organized, helping their guests get to where they need to beon time.",
+   "q": "The greatest tour guides are ＿＿＿ and organized, helping their guests get to where they need to be on time.",
    "o": [
     "tardy",
     "punctual",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Many countries closed their ＿＿＿ to flights from the UK due to a new variant of the diseaseCOVID-19 that had been spreading in London and the southeast of England.",
+   "q": "Many countries closed their ＿＿＿ to flights from the UK due to a new variant of the disease COVID-19 that had been spreading in London and the southeast of England.",
    "o": [
     "booths",
     "bombs",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Telluride, a Victorian-era mining town in Colorado, is a winter ＿＿＿ offering plenty to do andisn’t as crowded as some of Colorado’s other destinations.",
+   "q": "Telluride, a Victorian-era mining town in Colorado, is a winter ＿＿＿ offering plenty to do and isn’t as crowded as some of Colorado’s other destinations.",
    "o": [
     "promise",
     "phase",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan has become the first country in Asia to totally ＿＿＿ the eating of dog and cat meat, andviolating the rule is punishable by up to $8,000 in fines.",
+   "q": "Taiwan has become the first country in Asia to totally ＿＿＿ the eating of dog and cat meat, and violating the rule is punishable by up to $8,000 in fines.",
    "o": [
     "permit",
     "prove",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "During the COVID-19 pandemic, travelers should remember to share their previous travel historywith their health care providers and make every effort to ＿＿＿ them by phone before visiting amedical facility.",
+   "q": "During the COVID-19 pandemic, travelers should remember to share their previous travel history with their health care providers and make every effort to ＿＿＿ them by phone before visiting a medical facility.",
    "o": [
     "refer",
     "inform",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Despite global ＿＿＿ on travel due to the coronavirus pandemic, travel between the United Statesand Mexico has continued relatively unchecked through 2020.",
+   "q": "Despite global ＿＿＿ on travel due to the coronavirus pandemic, travel between the United States and Mexico has continued relatively unchecked through 2020.",
    "o": [
     "supports",
     "permission",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "A report indicates that Taiwanese people ＿＿＿ almost 7.9 kilograms of apples per person everyyear, comparable to the quantity of bananas a Taiwanese has a year.",
+   "q": "A report indicates that Taiwanese people ＿＿＿ almost 7.9 kilograms of apples per person every year, comparable to the quantity of bananas a Taiwanese has a year.",
    "o": [
     "cost",
     "compromise",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Summer time is ＿＿＿ the best time to visit Penghu Islands. There are eateries open the whole day,and mini cruise ships would take you to fascinating places.",
+   "q": "Summer time is ＿＿＿ the best time to visit Penghu Islands. There are eateries open the whole day, and mini cruise ships would take you to fascinating places.",
    "o": [
     "doubtfully",
     "definitely",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Before the pandemic, micro trips were becoming ＿＿＿ common because fares were cheap and thesharing economy, like Airbnb, was booming.",
+   "q": "Before the pandemic, micro trips were becoming ＿＿＿ common because fares were cheap and the sharing economy, like Airbnb, was booming.",
    "o": [
     "dully",
     "eternally",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Unexpectedly, a ＿＿＿ number of people turned out at the debut of the movie and made the directorlaugh with tears.",
+   "q": "Unexpectedly, a ＿＿＿ number of people turned out at the debut of the movie and made the director laugh with tears.",
    "o": [
     "miserable",
     "surprising",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "It takes the joint efforts of both the government and the general public to ＿＿＿ the spread of thevirus.",
+   "q": "It takes the joint efforts of both the government and the general public to ＿＿＿ the spread of the virus.",
    "o": [
     "drop",
     "push",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "The yoga instructor believes that yoga should be ＿＿＿ to all people regardless of body-type, levelof athleticism, and age.",
+   "q": "The yoga instructor believes that yoga should be ＿＿＿ to all people regardless of body-type, level of athleticism, and age.",
    "o": [
     "accessible",
     "excusable",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "The Atacama Desert in Peru and Chile ＿＿＿ Mars in many ways. Soil samples taken from Marshave been found to be surprisingly similar to those taken from this desert.",
+   "q": "The Atacama Desert in Peru and Chile ＿＿＿ Mars in many ways. Soil samples taken from Mars have been found to be surprisingly similar to those taken from this desert.",
    "o": [
     "resigns",
     "resents",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "The winner of five Olympic medals participating in the vicious riot was a ＿＿＿ to his sport andhis country.",
+   "q": "The winner of five Olympic medals participating in the vicious riot was a ＿＿＿ to his sport and his country.",
    "o": [
     "disgrace",
     "glory",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Do we want to become a country where the top tier remains wealthy ＿＿＿ , and the rest are workingin jobs that help make the lives of the rich more comfortable?",
+   "q": "Do we want to become a country where the top tier remains wealthy ＿＿＿ , and the rest are working in jobs that help make the lives of the rich more comfortable?",
    "o": [
     "beyond imagination",
     "under construction",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "the pandemic situation, getting out of the city and social distancing up in the hills has neverbeen a better idea in Taiwan.",
+   "q": "the pandemic situation, getting out of the city and social distancing up in the hills has never been a better idea in Taiwan.",
    "o": [
     "Giving",
     "Given",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Maokong in Taipei produces more than 60 tons of tea per year, most of ＿＿＿ is used up in the teahouses spread across Maokong’s hillsides.",
+   "q": "Maokong in Taipei produces more than 60 tons of tea per year, most of ＿＿＿ is used up in the tea houses spread across Maokong’s hillsides.",
    "o": [
     "that",
     "this",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "While many people are ＿＿＿ by the smell of stinky tofu, those who take the plunge are usuallywon over by its unique taste.",
+   "q": "While many people are ＿＿＿ by the smell of stinky tofu, those who take the plunge are usually won over by its unique taste.",
    "o": [
     "pull on",
     "put on",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Planning how to spend next month's income will help you to save money and avoid the temptationto make an ＿＿＿ purchase.",
+   "q": "Planning how to spend next month's income will help you to save money and avoid the temptation to make an ＿＿＿ purchase.",
    "o": [
     "impulse",
     "impact",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "In response to the current virus pandemic, the Tourism Bureau is providing financial aid tocity and county governments to encourage hotels to participate in the “Epidemic PreventionHotels” program.",
+   "q": "In response to the current virus pandemic, the Tourism Bureau is providing financial aid to city and county governments to encourage hotels to participate in the “Epidemic Prevention Hotels” program.",
    "o": [
     "Customs",
     "Emigration",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "The restaurant is well known for its ＿＿＿ Taiwanese cuisines to receive three Michelin stars fortwo consecutive years.",
+   "q": "The restaurant is well known for its ＿＿＿ Taiwanese cuisines to receive three Michelin stars for two consecutive years.",
    "o": [
     "authentic",
     "copy",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Every station has a ticket gate for the ＿＿＿ , wheelchair users, or passengers with strollers or bulkypackages.",
+   "q": "Every station has a ticket gate for the ＿＿＿ , wheelchair users, or passengers with strollers or bulky packages.",
    "o": [
     "able-bodied",
     "disabled",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "According to a newspaper report, blood ＿＿＿ are running low across Taiwan, with blood banksreporting an average of less than five days of stock.",
+   "q": "According to a newspaper report, blood ＿＿＿ are running low across Taiwan, with blood banks reporting an average of less than five days of stock.",
    "o": [
     "needs",
     "supplies",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "By combining traditional culture with ＿＿＿ technology, Taiwan Lantern Festival presents itselfas a shining fest compatible with its international counterparts.",
+   "q": "By combining traditional culture with ＿＿＿ technology, Taiwan Lantern Festival presents itself as a shining fest compatible with its international counterparts.",
    "o": [
     "atrocious",
     "substandard",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "The Visitor Visa Application Form can be ＿＿＿ from the website of the Bureau of ConsularAffairs, Ministry of Foreign Affairs.",
+   "q": "The Visitor Visa Application Form can be ＿＿＿ from the website of the Bureau of Consular Affairs, Ministry of Foreign Affairs.",
    "o": [
     "back loaded",
     "downloaded",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Taiwanese Pork ＿＿＿ are made of pork mixed with almond in the form of a crisp as thin as a pieceof paper.",
+   "q": "Taiwanese Pork ＿＿＿ are made of pork mixed with almond in the form of a crisp as thin as a piece of paper.",
    "o": [
     "Chops",
     "Knuckles",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan’s ＿＿＿ tribes produce a wide variety of products in their local villages and sell assouvenirs.",
+   "q": "Taiwan’s ＿＿＿ tribes produce a wide variety of products in their local villages and sell as souvenirs.",
    "o": [
     "alien",
     "expatriate",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "The Mazu ＿＿＿ from Dajia’s Zhenlan Temple takes place during the third month of the Chineselunar calendar.",
+   "q": "The Mazu ＿＿＿ from Dajia’s Zhenlan Temple takes place during the third month of the Chinese lunar calendar.",
    "o": [
     "collection",
     "fraternization",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following explains “Taiwan is home to many breathtaking mountains, hills, andvalleys”?",
+   "q": "Which of the following explains “Taiwan is home to many breathtaking mountains, hills, and valleys”?",
    "o": [
     "Many people in Taiwan build homes in the breathtaking mountains, hills, and valleys.",
     "Taiwan calls breathtaking mountains, hills, and valleys home.",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following may replace “you are bound to” in the second paragraph of the abovepassage?",
+   "q": "Which of the following may replace “you are bound to” in the second paragraph of the above passage?",
    "o": [
     "you are headed to",
     "you are certain to",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following does NOT support or imply the idea of “multicultural characteristics” ofTaiwan?",
+   "q": "Which of the following does NOT support or imply the idea of “multicultural characteristics” of Taiwan?",
    "o": [
     "Kaleidoscopic cuisines.",
     "From local delicacies to exotic culinary delights.",

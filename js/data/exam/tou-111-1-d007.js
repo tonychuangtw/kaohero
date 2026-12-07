@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Unsere Reisebegleiterin war gestern beim Hotelfriseur und hat ihre Haare __. Ich mag ihre neueFrisur sehr.",
+   "q": "Unsere Reisebegleiterin war gestern beim Hotelfriseur und hat ihre Haare __. Ich mag ihre neue Frisur sehr.",
    "o": [
     "schneiden lassen",
     "geschnitten gelassen",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Mario: __ beschäftigen sich die Moderatoren?Ralf: Sie arbeiten an einem Freizeit-Projekt für junge Touristen.",
+   "q": "Mario: __ beschäftigen sich die Moderatoren? Ralf: Sie arbeiten an einem Freizeit-Projekt für junge Touristen.",
    "o": [
     "Was",
     "Mit was",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "In Deutschland ist die Corona-Lage immer noch sehr ernst. Am Arbeitsplatz und in Bus und Bahngilt die 3G-Regel. Was bedeutet 3G?",
+   "q": "In Deutschland ist die Corona-Lage immer noch sehr ernst. Am Arbeitsplatz und in Bus und Bahn gilt die 3G-Regel. Was bedeutet 3G?",
    "o": [
     "3G steht für vollständig geimpft, genesen oder positiv getestet.",
     "3G steht für vollständig geimpft, genesen oder negativ getestet.",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "__ hygienischen Gründen sind die Touchscreens in den meisten Ausstellungen eingeschränktnutzbar.",
+   "q": "__ hygienischen Gründen sind die Touchscreens in den meisten Ausstellungen eingeschränkt nutzbar.",
    "o": [
     "Aus",
     "Zu",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Ich habe online einen Tisch für 4 Personen für heute Abend im Restaurant zur Post reserviert. Aberich habe noch keine __ vom Restaurant bekommen.",
+   "q": "Ich habe online einen Tisch für 4 Personen für heute Abend im Restaurant zur Post reserviert. Aber ich habe noch keine __ vom Restaurant bekommen.",
    "o": [
     "Bescheid",
     "Bescheidenheit",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "In Taiwan krachen __ um Mitternacht mit Beginn des neuen Jahres. Der laute Lärm soll böse Geistervertreiben.",
+   "q": "In Taiwan krachen __ um Mitternacht mit Beginn des neuen Jahres. Der laute Lärm soll böse Geister vertreiben.",
    "o": [
     "Zündstoffe",
     "Sprengstoffe",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Für Geschäftsreisende und Urlauber ist das Hotel am Hauptbahnhof besonders __. In nur 3 MinutenFußweg erreichen Sie den Hauptbahnhof.",
+   "q": "Für Geschäftsreisende und Urlauber ist das Hotel am Hauptbahnhof besonders __. In nur 3 Minuten Fußweg erreichen Sie den Hauptbahnhof.",
    "o": [
     "zufrieden",
     "geeignet",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Lina: Ich habe Ihnen die Ankunftszeit schon __.Fahrer: Die SMS habe ich schon gelesen. Um 17:20 hole ich Sie und Ihre Gruppe vom Bahnhofab.",
+   "q": "Lina: Ich habe Ihnen die Ankunftszeit schon __.Fahrer: Die SMS habe ich schon gelesen. Um 17:20 hole ich Sie und Ihre Gruppe vom Bahnhof ab.",
    "o": [
     "gesimst",
     "gesmsen",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Sonja: Ninas Vater ist gestern gestorben. Sie muss sofort zurück nach Österreich.Tom: __! Braucht sie Hilfe?",
+   "q": "Sonja: Ninas Vater ist gestern gestorben. Sie muss sofort zurück nach Österreich. Tom: __! Braucht sie Hilfe?",
    "o": [
     "Das ist wirklich eine schöne Bescherung",
     "Viel Erfolg",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "(Am Schalter im Bahnhof)Tourist: Ich brauche eine ___: Wann fährt der nächste Zug nach Bonn?Angestellte: Um 11 Uhr.",
+   "q": "(Am Schalter im Bahnhof) Tourist: Ich brauche eine ___: Wann fährt der nächste Zug nach Bonn? Angestellte: Um 11 Uhr.",
    "o": [
     "Auskunft",
     "Bahn",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Frau Wagner: Guten Tag. Kann ich Ihnen helfen?Tourist: Guten Tag, mein Name ist Meier. ___Frau Wagner: Meier... Ja, Ihr Zimmer ist schon fertig. Bitte kommen Sie mit mir.",
+   "q": "Frau Wagner: Guten Tag. Kann ich Ihnen helfen? Tourist: Guten Tag, mein Name ist Meier. ___Frau Wagner: Meier... Ja, Ihr Zimmer ist schon fertig. Bitte kommen Sie mit mir.",
    "o": [
     "Wir möchten jetzt abbuchen.",
     "Wir haben Hunger.",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Was trinken die Deutschen gern an Weihnachten, besonders auf dem Weihnachtsmarkt? Es ist schönwarm und hat einen ganz besonderen Geschmack.",
+   "q": "Was trinken die Deutschen gern an Weihnachten, besonders auf dem Weihnachtsmarkt? Es ist schön warm und hat einen ganz besonderen Geschmack.",
    "o": [
     "Orangensaft",
     "Bier",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "(Am Flughafen)Angestellte: Schönen guten Morgen, was kann ich für Sie tun?Fluggast: Guten Morgen. Mein Name ist Sherry Su. Ich habe am 31.10. eine Reservierung für dieMaschine nach Taipei. Ich kann leider an dem Tag nicht fliegen und möchte gern meineReservierung auf den 2. 11. ändern. Können Sie bitte für mich ____?",
+   "q": "(Am Flughafen)Angestellte: Schönen guten Morgen, was kann ich für Sie tun? Fluggast: Guten Morgen. Mein Name ist Sherry Su. Ich habe am 31.10. eine Reservierung für die Maschine nach Taipei. Ich kann leider an dem Tag nicht fliegen und möchte gern meine Reservierung auf den 2. 11. ändern. Können Sie bitte für mich ____?",
    "o": [
     "ausbuchen",
     "einbuchen",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "(Am Abfertigungsschalter)Angestellte: Stellen Sie bitte Ihr Gepäck auf die Waage. Ich sehe, Sie haben ______. DieFreigepäckgrenze ist leider nur 25 kg.Fluggast: Kein Problem. Für die restlichen 5 kg kann ich bezahlen.",
+   "q": "(Am Abfertigungsschalter) Angestellte: Stellen Sie bitte Ihr Gepäck auf die Waage. Ich sehe, Sie haben ______. Die Freigepäckgrenze ist leider nur 25 kg. Fluggast: Kein Problem. Für die restlichen 5 kg kann ich bezahlen.",
    "o": [
     "Übergepäck",
     "Übergewicht",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "(Am Zoll)Beamte: Was ist Ihr ____ in Taiwan?Fluggast: Ich mache eine Dienstreise.",
+   "q": "(Am Zoll)Beamte: Was ist Ihr ____ in Taiwan? Fluggast: Ich mache eine Dienstreise.",
    "o": [
     "Aufenhaltserlaubnis",
     "Aufenhaltszweck",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "(Ankunft am Flughafen)Fluggast: Entschuldigung. Ich bin gerade mit dem Flugzeug aus Deutschland gelandet und meinKoffer ist nicht da.Angestellte: Es tut mir leid. ____ Dann suche ich Ihren Koffer sofort für Sie.",
+   "q": "(Ankunft am Flughafen) Fluggast: Entschuldigung. Ich bin gerade mit dem Flugzeug aus Deutschland gelandet und mein Koffer ist nicht da.Angestellte: Es tut mir leid. ____ Dann suche ich Ihren Koffer sofort für Sie.",
    "o": [
     "Können Sie mir Ihr Handy ausleihen?",
     "Darf ich Ihnen einen neuen Koffer geben?",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)Der Gast ist unzufrieden. Wie reagieren Sie?Gast: Ich habe einen Salat ohne Vinaigrette bestellt.Kellner: ____",
+   "q": "(Im Restaurant)Der Gast ist unzufrieden. Wie reagieren Sie? Gast: Ich habe einen Salat ohne Vinaigrette bestellt. Kellner: ____",
    "o": [
     "Ich bringe Ihnen sofort einen neuen Salat.",
     "Der Salat wird immer so gewürzt.",
@@ -761,9 +761,9 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant) (Welche Antwort passt?)Gast: Was passt zum Fischeintopf?Kellner: ____",
+   "q": "(Im Restaurant) (Welche Antwort passt?) Gast: Was passt zum Fischeintopf? Kellner: ____",
    "o": [
-    "Sicher. Möchten Sie Lieber einen roten oder einen weißen Wein? Wir haben auch einen offenenRosé, er ist sehr fruchtig.",
+    "Sicher. Möchten Sie Lieber einen roten oder einen weißen Wein? Wir haben auch einen offenen Rosé, er ist sehr fruchtig.",
     "Zum Fisch empfehle ich Ihnen einen Weißwein, einen trockenen Weißwein.",
     "Nein, es tut mir leid, den Wein haben wir nur in 0,7l Flaschen.",
     "Der Weißwein hier ist sehr lieblich, den sollten Sie mal zum Dessert probieren!"
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant) (Welche Antwort passt?)Kellner: Sie sollten auch die ____ Schokoladenmousse probieren. Eine Empfehlung desKüchenchefs!Gast: Ja, das möchte ich gern probieren.",
+   "q": "(Im Restaurant) (Welche Antwort passt?) Kellner: Sie sollten auch die ____ Schokoladenmousse probieren. Eine Empfehlung des Küchenchefs!Gast: Ja, das möchte ich gern probieren.",
    "o": [
     "breite",
     "spitze",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "(Im Kaufhaus)A: Ich mag die Jacke sehr gern. Wie findest du sie denn?B: Die ____ dir sehr gut.",
+   "q": "(Im Kaufhaus)A: Ich mag die Jacke sehr gern. Wie findest du sie denn? B: Die ____ dir sehr gut.",
    "o": [
     "steht",
     "gefällt",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum)Angestellte: Bitte schön!Gast: Ich möchte eine Karte kaufen. Ich bin eine Studentin. Gibt es ____ für mich?Angestellte: Ja, 40 % .",
+   "q": "(Im Museum)Angestellte: Bitte schön! Gast: Ich möchte eine Karte kaufen. Ich bin eine Studentin. Gibt es ____ für mich? Angestellte: Ja, 40 % .",
    "o": [
     "eine Ermäßigung",
     "einen Studentenausweis",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "(Am Bahnhof)A: Guten Tag, ich hätte gern für morgen eine Zugverbindung nach Taichung.B: Guten Tag, _____________?A: Am Vormittag gegen 10 Uhr.",
+   "q": "(Am Bahnhof)A: Guten Tag, ich hätte gern für morgen eine Zugverbindung nach Taichung. B: Guten Tag, _____________?A: Am Vormittag gegen 10 Uhr.",
    "o": [
     "um welche Uhrzeit",
     "wann möchten Sie fliegen",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "(Bei einer Freundin zu Hause)Julia: Oh, es ist schon fast halb 11. Ich muss heim, weil ich morgen früh noch einen Termin mitmeinem Chef habe.Simona: Na klar. ____! Auf Wiedersehen.",
+   "q": "(Bei einer Freundin zu Hause) Julia: Oh, es ist schon fast halb 11. Ich muss heim, weil ich morgen früh noch einen Termin mit meinem Chef habe.Simona: Na klar. ____! Auf Wiedersehen.",
    "o": [
     "Guten Appetit",
     "Komm gut nach Hause",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "(Durchsage im Warteraum im Flughafen)Liebe Passagiere, willkommen bei der Fluggesellschaft Lufthansa. Ihr Lufthansa Flug 055 ist inwenigen Minuten zum ____ bereit.",
+   "q": "(Durchsage im Warteraum im Flughafen) Liebe Passagiere, willkommen bei der Fluggesellschaft Lufthansa. Ihr Lufthansa Flug 055 ist in wenigen Minuten zum ____ bereit.",
    "o": [
     "Aussteigen",
     "Umsteigen",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Herr Hutmater ist ein Vegetarier. In einem italienischen Restaurant möchte er Spaghetti essen.Welche Speise soll er bestellen?",
+   "q": "Herr Hutmater ist ein Vegetarier. In einem italienischen Restaurant möchte er Spaghetti essen. Welche Speise soll er bestellen?",
    "o": [
     "Spaghetti Bolognese (mit einer Tomaten Hackfleischsauce)",
     "Spaghetti Carbonara (mit Schinken und Ei in einer cremigen Sahnesauce)",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)Gast: Bitte zahlen.Kellner: Ja, hier ist Ihre Rechnung.Gast: Ich zahle nicht für alle.Kellner: Oh, das habe ich missverstanden. ____.",
+   "q": "(Im Restaurant)Gast: Bitte zahlen.Kellner: Ja, hier ist Ihre Rechnung. Gast: Ich zahle nicht für alle. Kellner: Oh, das habe ich missverstanden. ____.",
    "o": [
     "Sie müssen auf jeden Fall für alle zahlen",
     "Ich bringe Ihnen eine neue Rechnung",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Auf der Straße muss man sehr gut aufpassen, weil es viele Autounfälle gibt und viele Fahrer sinddeswegen ____.",
+   "q": "Auf der Straße muss man sehr gut aufpassen, weil es viele Autounfälle gibt und viele Fahrer sind deswegen ____.",
    "o": [
     "aus Leben gekommen",
     "aus dem Leben gekommen",
@@ -1061,8 +1061,8 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "q": "Welche Aussage ist richtig?",
    "o": [
     "Man kann Penghu nicht nur mit dem Flugzeug, sondern auch mit dem Auto besuchen?",
-    "Die meisten Inselteile sind durch Brücken miteinander verbunden, einige Inseln lassen sich abernur mit dem Boot erreichen.",
-    "Die Inseln von Penghu werden auch Pescadoren genannt, wegen der Holländischen Seefahrer,die einst dort angesiedelt waren.",
+    "Die meisten Inselteile sind durch Brücken miteinander verbunden, einige Inseln lassen sich aber nur mit dem Boot erreichen.",
+    "Die Inseln von Penghu werden auch Pescadoren genannt, wegen der Holländischen Seefahrer, die einst dort angesiedelt waren.",
     "Der große Banjan-Baum ist eine der Hauptattraktionen der Stadt Magong. Er steht dort mitten"
    ],
    "a": 1,
@@ -1120,10 +1120,10 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "type": "single",
    "q": "Welche Aussagen sind richtig?",
    "o": [
-    "Guishan Dao ist eine Insel vor der Küste Yilans. Den Namen hat sie, will sie einer im Wasserliegenden Schildkröte gleicht. Der Zutritt ist für Touristen verboten, da es dort eine Militärbasisgibt.",
-    "Guishan Dao ist eine Insel vor der Küste Yilans. Den Namen hat sie, will sie einer im Wasserliegenden Schildkröte gleicht. Im Jahr 2000 wurde auf der Insel zum ersten Mal ein Hotelgebaut.",
-    "Guishan Dao ist eine Insel vor der Küste Yilans. Den Namen hat sie, will sie einem im Wasserliegenden Krokodil gleicht. Die Insel ist ein Naturschutzgebiet, das man nur nach vorherigerAnmeldung betreten darf.",
-    "Guishan Dao ist eine Insel vor der Küste Yilans. Den Namen hat sie, will sie einer im Wasserliegenden Schildkröte gleicht. Die Insel ist ein Naturschutzgebiet. Man darf sie nur nachvorheriger Anmeldung betreten."
+    "Guishan Dao ist eine Insel vor der Küste Yilans. Den Namen hat sie, will sie einer im Wasser liegenden Schildkröte gleicht. Der Zutritt ist für Touristen verboten, da es dort eine Militärbasis gibt.",
+    "Guishan Dao ist eine Insel vor der Küste Yilans. Den Namen hat sie, will sie einer im Wasser liegenden Schildkröte gleicht. Im Jahr 2000 wurde auf der Insel zum ersten Mal ein Hotel gebaut.",
+    "Guishan Dao ist eine Insel vor der Küste Yilans. Den Namen hat sie, will sie einem im Wasser liegenden Krokodil gleicht. Die Insel ist ein Naturschutzgebiet, das man nur nach vorheriger Anmeldung betreten darf.",
+    "Guishan Dao ist eine Insel vor der Küste Yilans. Den Namen hat sie, will sie einer im Wasser liegenden Schildkröte gleicht. Die Insel ist ein Naturschutzgebiet. Man darf sie nur nach vorheriger Anmeldung betreten."
    ],
    "a": 3,
    "psg": "auf dem Hauptplatz des Militärdorfes Duxingshi. Guishan Dao–Von Vulkanen und Schildkröten Guishan Dao ist eine berühmte Landmarke vor der Küste des Landkreises Yilan. Berühmt ist die Insel gleich in mehrfacher Hinsicht. Sie beheimatet 76 einzigen noch aktiven Vulkan in Taiwan und ihre Form ähnelt einer im Wasser liegenden Schildkröte. Daher trägt sie auch den Namen Schildkröteninsel. Obwohl der Vulkan noch aktiv ist, ist er seit dem Jahr 1785 nicht mehr ausgebrochen. Unter Wasser kann man jedoch beobachten, wie vulkanische Gase austreten und das Meer um die Insel herum in eine einzigartige Unterwasserlandschaft verwandeln. Früher diente die Insel dem Militär als Basis. Heute ist sie jedoch eine der berühmtesten Touristenattraktionen Taiwans. Im Jahr 2000 wurde Guishan Dao zum Naturschutzgebiet erklärt. Daher ist die Zahl der Besucher, die zur Insel fahren dürfen, stark 77 . Besucher, die zur Insel möchten, müssen sich vorher anmelden. Auf Guishan Dao gibt es heiße Salzwasser Quellen und man kann zum Teil beobachten, wie heißer Dampf aus dem Boden 78 . Die Gewässer um die Insel herum sind jedoch nicht nur wegen der wunderschönen Landschaft und dem Vulkan ein beliebtes Ziel für Besucher. Viele Touristen fahren auch dorthin, um Wale und Delphine zu beobachten. Wahl- und Delphinbeobachtungen finden jedes Jahr statt. Sie sind jedoch bei Umweltschützern umstritten, denn man nimmt an, dass die Tiere durch die Anwesenheit der Menschen gestört werden.",

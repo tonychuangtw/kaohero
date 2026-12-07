@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['jud-107-1-judb002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "We went to the mall to buy some ＿＿＿ for our new apartment, including a refrigerator, a stove, and adishwasher.",
+   "q": "We went to the mall to buy some ＿＿＿ for our new apartment, including a refrigerator, a stove, and a dishwasher.",
    "o": [
     "facilities",
     "utensils",

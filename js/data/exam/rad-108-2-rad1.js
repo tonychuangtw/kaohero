@@ -917,7 +917,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "EBV病毒（Epstein-Barr virus）與下列何者關係密切？①鼻咽癌 ②Burkitt淋巴瘤 ③尖形濕疣（condylomaacuminatum） ④子宮頸鱗狀細胞癌",
+   "q": "EBV病毒（Epstein-Barr virus）與下列何者關係密切？①鼻咽癌 ②Burkitt淋巴瘤 ③尖形濕疣（condyloma acuminatum） ④子宮頸鱗狀細胞癌",
    "o": [
     "①②",
     "③④",
@@ -1129,10 +1129,10 @@ window.APP_EXAM_PAPERS['rad-108-2-rad1'] = {
    "type": "single",
    "q": "有關神經元退化疾病（neurodegenerative disorder）之敘述，下列何者錯誤？",
    "o": [
-    "帕金森氏病（idiopathic Parkinson disease）之病理變化是腦幹中黑質（substantial nigra）及藍斑（locuscereus）的神經元黑色素消失或減少",
+    "帕金森氏病（idiopathic Parkinson disease）之病理變化是腦幹中黑質（substantial nigra）及藍斑（locus cereus）的神經元黑色素消失或減少",
     "肌萎縮性側索硬化症（amyotrophic lateral sclerosis）病理變化為脊髓後角運動神經元退化",
     "亨丁頓氏舞蹈症（Huntington chorea）之病理變化是大腦內基底核的尾核（caudate nuclei）、殼腦（putamen）和蒼白球（globus pallidus）內的神經元持續退化",
-    "阿茲海默病（Alzheimer disease）病理變化為大腦皮質萎縮，顯微鏡下可見神經細纖維纏結（neurofibrillarytangles）、老化神經斑塊（senile neuritic plaque）、類澱粉血管病（amyloid angiopathy）"
+    "阿茲海默病（Alzheimer disease）病理變化為大腦皮質萎縮，顯微鏡下可見神經細纖維纏結（neurofibrillary tangles）、老化神經斑塊（senile neuritic plaque）、類澱粉血管病（amyloid angiopathy）"
    ],
    "a": 1,
    "exp": "✅ (B) 肌萎縮性側索硬化症累及上、下運動神經元。脊髓下運動神經元位於前角，選項誤寫為主要處理感覺訊息的後角。\n❌ (A) 帕金森氏病可見黑質與藍斑的含色素神經元流失，外觀變淡。\n❌ (C) 亨丁頓病以紋狀體退化最顯著，尤其是尾狀核與殼核，之後也可累及蒼白球。\n❌ (D) 阿茲海默病可見皮質萎縮、神經纖維纏結及神經炎性斑塊，亦常伴類澱粉血管病。\n📚 出處：神經病理〈運動神經元疾病與主要神經退化疾病〉"

@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "A ＿＿＿ room is a room in a hotel made available to guests for a short period of time at noadditional charge.",
+   "q": "A ＿＿＿ room is a room in a hotel made available to guests for a short period of time at no additional charge.",
    "o": [
     "banquet",
     "courtesy",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Tom: What’s the signature dish of your restaurant?Attendant:",
+   "q": "Tom: What’s the signature dish of your restaurant? Attendant:",
    "o": [
     "You don’t need to sign.",
     "We charge 2% commission on traveler’s checks.",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Captain: Laptop computers and other electronic ＿＿＿ cannot be used until 15 minutes aftertake-off, or after the seat belt sign has been turned on prior to landing.",
+   "q": "Captain: Laptop computers and other electronic ＿＿＿ cannot be used until 15 minutes after take-off, or after the seat belt sign has been turned on prior to landing.",
    "o": [
     "components",
     "devices",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Mary: Could you please provide me with some information about accommodation?Travel Agent:",
+   "q": "Mary: Could you please provide me with some information about accommodation? Travel Agent:",
    "o": [
     "How would you like your money?",
     "You can take any bus from number 118 to 120 toward Morden station.",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "If your baggage exceeds the free checked piece and weight ＿＿＿ , excess baggage charges willbe applied.",
+   "q": "If your baggage exceeds the free checked piece and weight ＿＿＿ , excess baggage charges will be applied.",
    "o": [
     "allowance",
     "count",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Receptionist: ABC Hotel, may I help you?Justin: Do you have a ＿＿＿ for a double room on March First?",
+   "q": "Receptionist: ABC Hotel, may I help you? Justin: Do you have a ＿＿＿ for a double room on March First?",
    "o": [
     "allowance",
     "complimentary",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "In the casino, you can try ＿＿＿ machines. You just need to put one coin in and then push thebutton.",
+   "q": "In the casino, you can try ＿＿＿ machines. You just need to put one coin in and then push the button.",
    "o": [
     "Ferris wheel",
     "chip",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "If you discover that your baggage is missing, you can go to the baggage service desk of yourairline to ＿＿＿ your claim.",
+   "q": "If you discover that your baggage is missing, you can go to the baggage service desk of your airline to ＿＿＿ your claim.",
    "o": [
     "apply",
     "ask",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Taking photographs is ＿＿＿ in many museums and historic places. The no-photos policy isnow a worldwide phenomenon.",
+   "q": "Taking photographs is ＿＿＿ in many museums and historic places. The no-photos policy is now a worldwide phenomenon.",
    "o": [
     "admitted",
     "pulled",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Like many other ＿＿＿ animals, sea turtles mistake plastic waste for a viable food source,sometimes causing blockages in their digestive system.",
+   "q": "Like many other ＿＿＿ animals, sea turtles mistake plastic waste for a viable food source, sometimes causing blockages in their digestive system.",
    "o": [
     "exact",
     "marine",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Every passenger should ＿＿＿ up for the roller-coaster ride and keep arms and legs inside thevehicle at all times.",
+   "q": "Every passenger should ＿＿＿ up for the roller-coaster ride and keep arms and legs inside the vehicle at all times.",
    "o": [
     "buckle",
     "hang",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "If you want to buy some old pieces of china, the town of Petworth is nearby and is stuffedwith ＿＿＿ shops.",
+   "q": "If you want to buy some old pieces of china, the town of Petworth is nearby and is stuffed with ＿＿＿ shops.",
    "o": [
     "concert",
     "antique",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Since traffic ＿＿＿ around the airport is expected during the holidays, travelers should leavehome early.",
+   "q": "Since traffic ＿＿＿ around the airport is expected during the holidays, travelers should leave home early.",
    "o": [
     "reduction",
     "forecast",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Dinner features a hot ＿＿＿ of chicken, veal, or lamb. After the main course, dessert will beserved.",
+   "q": "Dinner features a hot ＿＿＿ of chicken, veal, or lamb. After the main course, dessert will be served.",
    "o": [
     "beverage",
     "device",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Many stores guarantee to ＿＿＿ the customers’ money if they are not delighted with theirpurchase.",
+   "q": "Many stores guarantee to ＿＿＿ the customers’ money if they are not delighted with their purchase.",
    "o": [
     "increase",
     "refund",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Most appliances come with a free one-year ＿＿＿ . The goods can be repaired or replaced undercertain conditions.",
+   "q": "Most appliances come with a free one-year ＿＿＿ . The goods can be repaired or replaced under certain conditions.",
    "o": [
     "warranty",
     "belonging",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "We found a ＿＿＿ beach a few miles further on. It is very quiet and private as well as perfect forsnorkeling.",
+   "q": "We found a ＿＿＿ beach a few miles further on. It is very quiet and private as well as perfect for snorkeling.",
    "o": [
     "infectious",
     "fragile",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "The drug will give you ＿＿＿ relief from the pain. However, you need to see a doctor if the painpersists.",
+   "q": "The drug will give you ＿＿＿ relief from the pain. However, you need to see a doctor if the pain persists.",
    "o": [
     "magnificent",
     "holistic",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Mary was coming down the ＿＿＿ from the museum. The sloping surface facilitated hermovement from the wheelchair.",
+   "q": "Mary was coming down the ＿＿＿ from the museum. The sloping surface facilitated her movement from the wheelchair.",
    "o": [
     "yacht",
     "lumber",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "To save the animals in the reserve, police officers are working to ＿＿＿ the anti-poaching lawsin Africa.",
+   "q": "To save the animals in the reserve, police officers are working to ＿＿＿ the anti-poaching laws in Africa.",
    "o": [
     "enforce",
     "prohibit",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "There are many natural ＿＿＿ to help people fight common illness such as colds and upsetstomachs.",
+   "q": "There are many natural ＿＿＿ to help people fight common illness such as colds and upset stomachs.",
    "o": [
     "properties",
     "corridors",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "A marriage ＿＿＿ is an official statement that two people are married. In most countries, it isissued by a government official only after the civil registration of the marriage.",
+   "q": "A marriage ＿＿＿ is an official statement that two people are married. In most countries, it is issued by a government official only after the civil registration of the marriage.",
    "o": [
     "requirement",
     "estimate",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "John: Do you have any other facilities in the hotel?Hotel clerk:",
+   "q": "John: Do you have any other facilities in the hotel? Hotel clerk:",
    "o": [
     "Breakfast is served every morning from 07:00 to 10:00 a.m.",
     "We provide free shuttle services.",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "In many companies, employees will be ＿＿＿ for paying business travel expenses from theirown funds.",
+   "q": "In many companies, employees will be ＿＿＿ for paying business travel expenses from their own funds.",
    "o": [
     "determined",
     "reimbursed",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Last night a ＿＿＿ was held at Buckingham Palace. All the members of The Royal Familyattended the dinner party.",
+   "q": "Last night a ＿＿＿ was held at Buckingham Palace. All the members of The Royal Family attended the dinner party.",
    "o": [
     "cafeteria",
     "banquet",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Which is the best paraphrase of the last sentence in the second paragraph? “What we finddisgusting has to be learned—it's purely cultural.”",
+   "q": "Which is the best paraphrase of the last sentence in the second paragraph? “What we find disgusting has to be learned—it's purely cultural.”",
    "o": [
     "People need to appreciate every food culture even it is disgusting.",
     "People learn what food to be disgusted through their own culture.",

@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['loc-113-1-a002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Liability car insurance pays for your legal defense and judgments or ＿＿＿ if you’re sued because of a caraccident.",
+   "q": "Liability car insurance pays for your legal defense and judgments or ＿＿＿ if you’re sued because of a car accident.",
    "o": [
     "settlements",
     "parliaments",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['loc-113-1-a002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "None of the employees expected a pay raise for next year. ＿＿＿ to what they thought, the boss announced araise for all employees at the annual budget meeting.",
+   "q": "None of the employees expected a pay raise for next year. ＿＿＿ to what they thought, the boss announced a raise for all employees at the annual budget meeting.",
    "o": [
     "Contrary",
     "Diverse",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['loc-113-1-a002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Thanks to the frequent rainfall in spring, there should be an ＿＿＿ supply of fresh water for the villagers thissummer.",
+   "q": "Thanks to the frequent rainfall in spring, there should be an ＿＿＿ supply of fresh water for the villagers this summer.",
    "o": [
     "abundant",
     "explicit",
@@ -714,7 +714,7 @@ window.APP_EXAM_PAPERS['loc-113-1-a002'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following can be inferred about the route through the Great Pacific GarbagePatch?",
+   "q": "According to the passage, which of the following can be inferred about the route through the Great Pacific Garbage Patch?",
    "o": [
     "From Tokyo to Seattle.",
     "From London to Rio de Janeiro.",

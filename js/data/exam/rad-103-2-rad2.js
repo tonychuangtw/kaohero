@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "對於高能電子射束而言，若以游離腔為量測工具，百分深度游離量曲線（percent depthionization curve）必須透過下列何者的修正，才可求得百分深度劑量曲線（percent depth dosecurve）？",
+   "q": "對於高能電子射束而言，若以游離腔為量測工具，百分深度游離量曲線（percent depth ionization curve）必須透過下列何者的修正，才可求得百分深度劑量曲線（percent depth dose curve）？",
    "o": [
     "質能吸收係數比",
     "直線衰減係數比",
@@ -791,7 +791,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "某一用來校正Ｘ光機之游離腔體積為5 cm³，在STP狀況下充填空氣（Wair＝33.85 eV / ionpair）。若此游離腔產生3.36×10⁻¹⁰C電量，則其空氣之吸收劑量為多少mGy？（空氣密度＝1.293 kg/m³在STP，1 e＝1.6×10⁻¹⁹ C，1 eV＝1.6×10⁻¹⁹ J）",
+   "q": "某一用來校正Ｘ光機之游離腔體積為5 cm³，在STP狀況下充填空氣（Wair＝33.85 eV / ion pair）。若此游離腔產生3.36×10⁻¹⁰C電量，則其空氣之吸收劑量為多少mGy？（空氣密度＝1.293 kg/m³在STP，1 e＝1.6×10⁻¹⁹ C，1 eV＝1.6×10⁻¹⁹ J）",
    "o": [
     "1.76",
     "2.14",

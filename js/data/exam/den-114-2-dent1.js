@@ -132,7 +132,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下圖為臨床可見之口咽構造，其中標示為①的構造又稱為咽門後柱（posterior faucialpillar），其組成肌肉為下列何者？",
+   "q": "下圖為臨床可見之口咽構造，其中標示為①的構造又稱為咽門後柱（posterior faucial pillar），其組成肌肉為下列何者？",
    "o": [
     "腭舌肌",
     "腭咽肌",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列何牙位在通用命名法（Universal numbering system）與國際牙科聯盟命名法（FDInumbering system）中，皆不屬於下顎前牙？",
+   "q": "下列何牙位在通用命名法（Universal numbering system）與國際牙科聯盟命名法（FDI numbering system）中，皆不屬於下顎前牙？",
    "o": [
     "12",
     "22",
@@ -569,10 +569,10 @@ window.APP_EXAM_PAPERS['den-114-2-dent1'] = {
    "type": "single",
    "q": "關於上顎恆大臼齒的敘述，下列何者錯誤？",
    "o": [
-    "由頰側觀，上顎第一大臼齒的遠心頰側咬頭（distobuccal cusp）較近心頰側咬頭（mesiobuccalcusp）短",
+    "由頰側觀，上顎第一大臼齒的遠心頰側咬頭（distobuccal cusp）較近心頰側咬頭（mesiobuccal cusp）短",
     "上顎第二大臼齒的近心舌側咬頭（mesiolingual cusp）具有卡拉貝利咬頭（cusp of Carabelli）",
     "上顎第一大臼齒咬合面觀通常呈現菱形",
-    "由頰側觀，上顎第一大臼齒的近心頰側牙根（mesiobuccal root）較遠心頰側（distobuccalroot）長"
+    "由頰側觀，上顎第一大臼齒的近心頰側牙根（mesiobuccal root）較遠心頰側（distobuccal root）長"
    ],
    "a": 1,
    "exp": "✅ (B) 卡拉貝利咬頭（結節）是上顎「第一」大臼齒近心舌側咬頭的特徵；上顎第二大臼齒不但沒有它，遠心舌側咬頭還常退化縮小，所以這句錯誤。\n❌ (A) 敘述正確：上顎第一大臼齒的遠心頰側咬頭比近心頰側咬頭短。\n❌ (C) 敘述正確：上顎第一大臼齒咬合面觀近似菱形（斜方形）。\n❌ (D) 敘述正確：近心頰側牙根較遠心頰側牙根長且寬。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Ch.9（Maxillary molars）。"
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "牙釉柱（enamel rod）與柱間牙釉質（interrod enamel）中之氫氧磷灰石結晶（hydroxyapatitecrystal）的最大不同點為下列何者？",
+   "q": "牙釉柱（enamel rod）與柱間牙釉質（interrod enamel）中之氫氧磷灰石結晶（hydroxyapatite crystal）的最大不同點為下列何者？",
    "o": [
     "結晶成分（crystal component）",
     "結晶結構（crystal structure）",

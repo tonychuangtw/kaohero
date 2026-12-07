@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['nur-115-2-nur1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "藥物代謝過程中，經由加入葡萄糖醛酸（glucuronide）、硫酸、醋酸或胺基酸等之接合反應（conjugationreaction），其主要目的為何？",
+   "q": "藥物代謝過程中，經由加入葡萄糖醛酸（glucuronide）、硫酸、醋酸或胺基酸等之接合反應（conjugation reaction），其主要目的為何？",
    "o": [
     "增加水溶性",
     "增加藥效",

@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "根據適應參考架構（coping frame of reference），下列何者為加強個案的適應資源（enhancingcoping resources）的例子？",
+   "q": "根據適應參考架構（coping frame of reference），下列何者為加強個案的適應資源（enhancing coping resources）的例子？",
    "o": [
     "根據個案的語言理解能力來給指導語",
     "教導個案如何有效控制及表達憤怒的情緒",
@@ -750,7 +750,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "在感覺統合臨床觀察中，下列何者最適合用來測試兩側整合與排序（bilateral integration andsequencing）障礙？",
+   "q": "在感覺統合臨床觀察中，下列何者最適合用來測試兩側整合與排序（bilateral integration and sequencing）障礙？",
    "o": [
     "伸肌張力（extensor muscle tone）",
     "混合慣用手（mixed hand preference）",

@@ -22,8 +22,8 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "q": "有關community-acquired pneumonia（CAP）的治療，下列敘述何者正確？",
    "o": [
     "可以使用CURB-65來預測CAP的死亡率及做為收治住院的標準",
-    "CURB-65兩分且無drug-resistant Streptococcus pneumoniae風險的病人，可於門診服用azithromycinmonotherapy",
-    "pulmonary severity index（PSI）class III，且無methicillin-resistant Staphylococcusaureus（MRSA）風險的病人，可empirical使用ciprofloxacin monotherapy",
+    "CURB-65兩分且無drug-resistant Streptococcus pneumoniae風險的病人，可於門診服用azithromycin monotherapy",
+    "pulmonary severity index（PSI）class III，且無methicillin-resistant Staphylococcus aureus（MRSA）風險的病人，可empirical使用ciprofloxacin monotherapy",
     "CAP病人具有methicillin-resistant Staphylococcus aureus（MRSA）風險時，可使用daptomycin合併respiratory fluoroquinolone"
    ],
    "a": 0,
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "57歲女性，過去曾因penicillin產生過敏性休克。因發燒、頻尿、排尿困難、腰痛，診斷有acutecomplicated urinary infection，下列何者不可作為empirical antibiotic therapy？",
+   "q": "57歲女性，過去曾因penicillin產生過敏性休克。因發燒、頻尿、排尿困難、腰痛，診斷有acute complicated urinary infection，下列何者不可作為empirical antibiotic therapy？",
    "o": [
     "norfloxacin",
     "moxifloxacin",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "王先生無penicillin過敏史，下列何者最適合治療其methicillin-sensitive Staphylococcus aureusendocarditis？",
+   "q": "王先生無penicillin過敏史，下列何者最適合治療其methicillin-sensitive Staphylococcus aureus endocarditis？",
    "o": [
     "penicillin G",
     "clindamycin",
@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "COPD病人，其spirometry檢查值：FEV₁/FVC＜70%、FEV₁＝85% of predicted，其呼氣氣流受阻（airflowobstruction）程度為何？",
+   "q": "COPD病人，其spirometry檢查值：FEV₁/FVC＜70%、FEV₁＝85% of predicted，其呼氣氣流受阻（airflow obstruction）程度為何？",
    "o": [
     "輕度",
     "中度",
@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是peritoneal dialysis且免疫功能正常之病人發生首次peritonitis，最合理的empiricalantibiotics？",
+   "q": "下列何者是peritoneal dialysis且免疫功能正常之病人發生首次peritonitis，最合理的empirical antibiotics？",
    "o": [
     "tigecycline IVF＋vancomycin IVF",
     "cefazolin IP＋ceftazidime IP",
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "林爺爺BMI 21 kg/m²，有高血壓及慢性腎臟病（eGFR=20 mL/min/1.73m²），可優先選擇下列何者治療type 2DM？",
+   "q": "林爺爺BMI 21 kg/m²，有高血壓及慢性腎臟病（eGFR=20 mL/min/1.73m²），可優先選擇下列何者治療type 2 DM？",
    "o": [
     "dapagliflozin",
     "linagliptin",
@@ -1072,7 +1072,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "李女士，27歲，近1個月反覆發燒、常覺得虛弱、易流鼻血，抽血檢驗值：WBC 72,300 cells/μL、leukemic blast 42%、platelet 18,000 cells/μL，Hb 7.4 g/dL；骨髓抹片檢查診斷為acute myeloidleukemia（AML），下列敘述何者正確？",
+   "q": "李女士，27歲，近1個月反覆發燒、常覺得虛弱、易流鼻血，抽血檢驗值：WBC 72,300 cells/μL、leukemic blast 42%、platelet 18,000 cells/μL，Hb 7.4 g/dL；骨髓抹片檢查診斷為acute myeloid leukemia（AML），下列敘述何者正確？",
    "o": [
     "AML為成人最常見之急性白血病，其中又以帶有第15及第17對染色體轉位突變的預後最差",
     "AML帶有許多基因突變，皆影響其預後，例如： NPM1、FLT3-ITD皆為不佳的基因突變",
@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "周女士，63歲，診斷為急性淋巴性白血病（ALL），Philadelphia chromosome (+)，目前已達完全緩解，住院預計接受親屬間異體幹細胞移植，因病人年事已高，欲選用reduced-intensity conditioning（RIC），藥品包含busulfan、fludarabine及cyclophosphamide，下列敘述何者錯誤？[註：myeloablativeconditioning（MAC）]",
+   "q": "周女士，63歲，診斷為急性淋巴性白血病（ALL），Philadelphia chromosome (+)，目前已達完全緩解，住院預計接受親屬間異體幹細胞移植，因病人年事已高，欲選用reduced-intensity conditioning（RIC），藥品包含busulfan、fludarabine及cyclophosphamide，下列敘述何者錯誤？[註：myeloablative conditioning（MAC）]",
    "o": [
     "移植前conditioning regimen根據藥品組成及劑量不同，可分為 MAC及RIC",
     "RIC的治療相關毒性較MAC低，但缺點為治療強度較弱，無法完全清除受贈者體內的造血細胞",
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "承上題，有關其RIC處方之注意事項，下列敘述何者錯誤？[註：sinusoidal obstructivesyndrome（SOS）]",
+   "q": "承上題，有關其RIC處方之注意事項，下列敘述何者錯誤？[註：sinusoidal obstructive syndrome（SOS）]",
    "o": [
     "busulfan可能引起癲癇發作，故應於給藥前至少12小時開始使用levetiracetam預防癲癇發作",
     "cyclophosphamide可能引起出血性膀胱炎，除大量IV fluid補充外，應建議病人多喝水，並給與mesna預防",

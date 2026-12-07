@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "There are ＿＿＿ reasons why food prices seem to be immune to the general downturn: poor harvests,international trade barriers, the war in Ukraine, high costs for raw materials and rising labor costs.",
+   "q": "There are ＿＿＿ reasons why food prices seem to be immune to the general downturn: poor harvests, international trade barriers, the war in Ukraine, high costs for raw materials and rising labor costs.",
    "o": [
     "numerous",
     "few",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "India is expected to overtake China as the world’s most ＿＿＿ country with almost 3 million morepeople by the middle of this year, according to UN figures.",
+   "q": "India is expected to overtake China as the world’s most ＿＿＿ country with almost 3 million more people by the middle of this year, according to UN figures.",
    "o": [
     "popular",
     "populate",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "With borders as its theme, the 11th edition of Kyoto’s citywide festival ______ a range of issues includinggrief, dementia, discrimination and migration with artists from as far afield as Ivory Coast and Hackney.",
+   "q": "With borders as its theme, the 11th edition of Kyoto’s citywide festival ______ a range of issues including grief, dementia, discrimination and migration with artists from as far afield as Ivory Coast and Hackney.",
    "o": [
     "explores",
     "exposes",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Heat-related deaths are expected to treble by 2050. Currently 7 million people die ______ each year fromair pollution, more than the death toll during the entire pandemic.",
+   "q": "Heat-related deaths are expected to treble by 2050. Currently 7 million people die ______ each year from air pollution, more than the death toll during the entire pandemic.",
    "o": [
     "inevitably",
     "anonymously",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Excessive alcohol intake can play havoc with hydration and fatigue, ______ performance and satisfactionlevels.",
+   "q": "Excessive alcohol intake can play havoc with hydration and fatigue, ______ performance and satisfaction levels.",
    "o": [
     "inhibiting",
     "enhancing",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Although John had been away from home for a long time, when he came near his home, everythingsuddenly became ______.",
+   "q": "Although John had been away from home for a long time, when he came near his home, everything suddenly became ______.",
    "o": [
     "familiar",
     "martial",
@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following did NOT contribute to the rapid construction of high-rise buildings in New YorkCity?",
+   "q": "Which of the following did NOT contribute to the rapid construction of high-rise buildings in New York City?",
    "o": [
     "the expansion of industry",
     "improved elevator systems",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, the suborder of Mysticeti is distinguished from the suborder of Odotoceti bythe absence of ______.",
+   "q": "According to the passage, the suborder of Mysticeti is distinguished from the suborder of Odotoceti by the absence of ______.",
    "o": [
     "ears",
     "fins",
@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following is mentioned by the author as a reason why the baleen whale population has beenreduced?",
+   "q": "Which of the following is mentioned by the author as a reason why the baleen whale population has been reduced?",
    "o": [
     "disease",
     "hunting",

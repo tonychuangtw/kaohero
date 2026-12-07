@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut2'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "以下是某食品的部分營養標示內容，其中容易增加心血管疾病風險的成分是那些？NUTRITION FACTSServing Size 1 Tbsp (14 g)Servings 1Amount Per Serving\nCalories 100｜Calories from Fat 100\n% Daily Value*\nTotal Fat 11 g｜17%｜①\nSaturated Fat 2.5 g｜12%｜②\nTrans Fat 2.5 g｜……｜③\nCholesterol 30 mg｜10%｜④\nProtein 0 g｜0%｜⑤",
+   "q": "以下是某食品的部分營養標示內容，其中容易增加心血管疾病風險的成分是那些？NUTRITION FACTSServing Size 1 Tbsp (14 g) Servings 1Amount Per Serving\nCalories 100｜Calories from Fat 100\n% Daily Value*\nTotal Fat 11 g｜17%｜①\nSaturated Fat 2.5 g｜12%｜②\nTrans Fat 2.5 g｜……｜③\nCholesterol 30 mg｜10%｜④\nProtein 0 g｜0%｜⑤",
    "o": [
     "①②④⑤",
     "①②③④",

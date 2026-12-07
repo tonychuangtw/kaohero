@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "在很多牙科臨床操作，都需要用到酸蝕（acid etching）牙釉質表面的步驟，例如使用溝隙封塡劑（fissure sealant）、作為填補樹脂的黏著（bonding）、黏著矯正器（cementing of orthodonticbrackets）等。酸蝕之目的在：",
+   "q": "在很多牙科臨床操作，都需要用到酸蝕（acid etching）牙釉質表面的步驟，例如使用溝隙封塡劑（fissure sealant）、作為填補樹脂的黏著（bonding）、黏著矯正器（cementing of orthodontic brackets）等。酸蝕之目的在：",
    "o": [
     "促進再礦化",
     "減少摩擦力",
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是四氫葉酸（tetrahydrofolate）之N⁵或N¹⁰位置所攜帶的單碳基（one-carbongroup）構造？",
+   "q": "下列何者不是四氫葉酸（tetrahydrofolate）之N⁵或N¹⁰位置所攜帶的單碳基（one-carbon group）構造？",
    "o": [
     "—COO⁻（carboxyl）",
     "—CH₂—（methylene）",

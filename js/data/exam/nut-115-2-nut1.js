@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "人體細胞暴露於氰化物（cyanide）後，會造成粒線體（mitochondria）之氧化磷酸化（oxidativephosphorylation）的作用被抑制。此抑制效應對於細胞運輸（cell transport）作用的影響，下列敘述何者最不適當？",
+   "q": "人體細胞暴露於氰化物（cyanide）後，會造成粒線體（mitochondria）之氧化磷酸化（oxidative phosphorylation）的作用被抑制。此抑制效應對於細胞運輸（cell transport）作用的影響，下列敘述何者最不適當？",
    "o": [
     "非載體運輸擴散（non-carrier-mediated diffusion）作用於此狀況下尚能繼續運作",
     "會促使細胞膜上的鈣離子幫浦（calcium pump）引起跨膜之鈣離子濃度梯度差",

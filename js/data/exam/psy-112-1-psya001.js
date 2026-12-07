@@ -515,7 +515,7 @@ window.APP_EXAM_PAPERS['psy-112-1-psya001'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "在「思考可能性模式」（elaboration likelihood model）的說服論述中，影響個人是否會運用中央途徑（centralroute）來處理訊息的主要因素為：",
+   "q": "在「思考可能性模式」（elaboration likelihood model）的說服論述中，影響個人是否會運用中央途徑（central route）來處理訊息的主要因素為：",
    "o": [
     "動機與能力",
     "動機與情緒",

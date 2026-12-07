@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Although the President has been frequently criticized for making politically incorrect remarks, one humanquality upon which even his critics agree is his ＿＿＿ of racism.",
+   "q": "Although the President has been frequently criticized for making politically incorrect remarks, one human quality upon which even his critics agree is his ＿＿＿ of racism.",
    "o": [
     "indifference",
     "irrelevance",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Despite the popularity of English, the Maori language persisted in New Zealand until the Second World Warwhen a large-scale urbanization began.",
+   "q": "Despite the popularity of English, the Maori language persisted in New Zealand until the Second World War when a large-scale urbanization began.",
    "o": [
     "After the Second World War, more natives started to use English.",
     "The Maori language maintained its post-war dominance despite the urge to use English.",
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Why did people in the earlier period have a better familial interaction and a greater sense of interdependencethan people in today’s society?",
+   "q": "Why did people in the earlier period have a better familial interaction and a greater sense of interdependence than people in today’s society?",
    "o": [
     "Because most family functions were not clearly segregated by age.",
     "Because there were more elderly people in the family.",
@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following is a possible way to reduce the sense of isolation of olderpeople?",
+   "q": "According to the passage, which of the following is a possible way to reduce the sense of isolation of older people?",
    "o": [
     "To abolish the structure of the traditional family",
     "To integrate older people into mixed age family groups",

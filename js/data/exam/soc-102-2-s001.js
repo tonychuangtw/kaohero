@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['soc-102-2-s001'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在社會工作專業倫理中，文獻常引用美國學者 Beauchamp 及 Childress 提出的生物醫學倫理（biomedicalethics）四項原則，下列何者是正確的？",
+   "q": "在社會工作專業倫理中，文獻常引用美國學者 Beauchamp 及 Childress 提出的生物醫學倫理（biomedical ethics）四項原則，下列何者是正確的？",
    "o": [
     "自主原則、責任原則、善待原則、正義原則",
     "自主原則、不傷害原則、善待原則、正義原則",

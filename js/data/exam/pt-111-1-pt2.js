@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "物理治療師記錄「患者右肩關節外旋角度不足，影響日常生活」，這是個案處理模式（patient/clientmanagement model）中那一種要素？",
+   "q": "物理治療師記錄「患者右肩關節外旋角度不足，影響日常生活」，這是個案處理模式（patient/client management model）中那一種要素？",
    "o": [
     "檢查（examination）",
     "評量（evaluation）",
@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列研究設計證據力等級由高至低依序為何？①世代追蹤研究（cohort study） ②臨床控制研究（clinicalcontrol trial） ③病例對照研究（case control study）",
+   "q": "下列研究設計證據力等級由高至低依序為何？①世代追蹤研究（cohort study） ②臨床控制研究（clinical control trial） ③病例對照研究（case control study）",
    "o": [
     "②①③",
     "③②①",

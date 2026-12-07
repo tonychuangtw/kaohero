@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['nur-111-1-nur4'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "咚咚，4 個月大，疑似泌尿道感染（urinary tract infection）住院，經排尿性膀胱尿道攝影（Voidingcystourethrogram, VCUG）檢查，確認為第三級，下列敘述何者正確？",
+   "q": "咚咚，4 個月大，疑似泌尿道感染（urinary tract infection）住院，經排尿性膀胱尿道攝影（Voiding cystourethrogram, VCUG）檢查，確認為第三級，下列敘述何者正確？",
    "o": [
     "屬輕微的尿液逆流，不需治療會自行痊癒",
     "出院後每 3 個月做 1 次尿液培養至少 1 年",

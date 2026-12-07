@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp4'] = {
    "q": "清喉嚨是臨床上常見造成聲帶創傷的不當用聲行為，嗓音衛教是主要的嗓音處置方式。關於清喉嚨的原因及衛教，下列敘述何者正確？",
    "o": [
     "清喉嚨都是因為喉部有黏液或聲帶病灶所引發的行為，如鼻涕倒流、聲帶水腫",
-    "為了避免用力清喉嚨造成聲帶受傷，可以使用 modified Valsalva 手法或用力吞嚥法（forcefulswallow），避免聲帶用力撞擊受傷",
+    "為了避免用力清喉嚨造成聲帶受傷，可以使用 modified Valsalva 手法或用力吞嚥法（forceful swallow），避免聲帶用力撞擊受傷",
     "病人清喉嚨的行為，通常是有意識的動作，是為了改善喉部的異物感或改善發聲",
     "喊叫及清喉嚨也是兒童常發生的不當行為，因兒童的配合度不佳，通常只能透過記錄喊叫次數以及不斷口頭提醒來減少此行為"
    ],
@@ -417,7 +417,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp4'] = {
    "o": [
     "呼吸道保護不足，易造成吞嚥時及吞嚥後誤吸（aspiration during and after swallowing）",
     "食物淤積（pooling）在咽部，易造成吞嚥前誤吸（aspiration before swallowing）",
-    "會厭後翻不足（decreased epiglottic deflection），易造成吞嚥時誤吸（aspiration duringswallowing）",
+    "會厭後翻不足（decreased epiglottic deflection），易造成吞嚥時誤吸（aspiration during swallowing）",
     "食團過早溢出（premature spillage)，易造成吞嚥前誤吸（aspiration before swallowing）"
    ],
    "a": 1
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "有關氣管切開造口術（tracheotomy）導致生理狀況改變，下列敘述何者正確？①吞嚥過程中，聲門下壓（subglottic pressure）提高 ②有效咳嗽（effective cough）的能力降低 ③聲門閉合（glottisclosure）及協調能力減少 ④呼吸道阻力（airway resistance）減少，喉部上抬增加",
+   "q": "有關氣管切開造口術（tracheotomy）導致生理狀況改變，下列敘述何者正確？①吞嚥過程中，聲門下壓（subglottic pressure）提高 ②有效咳嗽（effective cough）的能力降低 ③聲門閉合（glottis closure）及協調能力減少 ④呼吸道阻力（airway resistance）減少，喉部上抬增加",
    "o": [
     "①②③",
     "②③④",

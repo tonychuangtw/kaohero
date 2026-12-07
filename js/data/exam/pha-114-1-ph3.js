@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "某懸液劑之配方中，除主成分藥品外，且須包括①suspending agent ②cationic adsorbent ③anionicflocculant，則下列添加順序何者較能製備成安定之懸液劑？",
+   "q": "某懸液劑之配方中，除主成分藥品外，且須包括①suspending agent ②cationic adsorbent ③anionic flocculant，則下列添加順序何者較能製備成安定之懸液劑？",
    "o": [
     "②③①",
     "①②③",

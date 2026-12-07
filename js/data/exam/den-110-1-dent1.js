@@ -769,7 +769,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent1'] = {
    "q": "關於顱顏骨發育的敘述，下列何者錯誤？",
    "o": [
     "顱頂（cranial vault）的發育主要是透過軟骨內骨化（endochondral ossification）而形成；因此嬰兒有囟門（fontanel）之軟骨構造",
-    "顏面（face）骨的骨化機制與顱底（cranial base）骨不同，主要是透過膜內骨化（intramembranousossification）而形成",
+    "顏面（face）骨的骨化機制與顱底（cranial base）骨不同，主要是透過膜內骨化（intramembranous ossification）而形成",
     "上、下顎骨皆由第一對鰓弓發育而來",
     "顴骨（zygomatic bone）主要是由兩側的上顎突（maxillary process）發育而來"
    ],
@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent1'] = {
     "臨床牙科多種處置方式，例如探針（probe）的機械性接觸（mechanical contact），都有可能誘發牙本質的敏感，令患者感到疼痛",
     "與身體其他組織部位相同，組織胺（histamine）可誘發牙本質敏感，產生疼痛的感覺",
     "牙本質敏感沒有明顯的進化優勢（evolutionary benefits）",
-    "有證據顯示，牙髓的傳入神經（afferent nerve）可以區分機械性（mechanical）以及觸覺刺激（tactilestimuli），但都以某種程度的不舒服（discomfort）呈現"
+    "有證據顯示，牙髓的傳入神經（afferent nerve）可以區分機械性（mechanical）以及觸覺刺激（tactile stimuli），但都以某種程度的不舒服（discomfort）呈現"
    ],
    "a": 1,
    "exp": "✅ (B) 組織胺是身體其他部位典型的致痛與致癢物質，但把它塗在暴露的牙本質上「不會」引起疼痛——牙本質的敏感只對造成液體流動的刺激（冷、乾燥、高張溶液、機械觸碰）有反應，所以這句錯誤。\n❌ (A) 敘述正確：探針的機械接觸即可誘發疼痛。\n❌ (C) 敘述正確：牙本質敏感沒有明顯的演化上的好處。\n❌ (D) 敘述正確：牙髓傳入神經可區分刺激型態，但都以不適感呈現。\n📚 出處：Nanci, Ten Cate's Oral Histology, 9th ed.（Dentin sensitivity）。"
@@ -920,7 +920,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "純漿液型（pure serous）小唾液腺（minor salivary gland）分泌的唾液，會直接清洗下列何處之味蕾（tastebud）？ ①蕈狀乳頭（fungiform papilla） ②葉狀乳頭（foliate papilla） ③ 輪廓乳頭（circumvallatepapilla）",
+   "q": "純漿液型（pure serous）小唾液腺（minor salivary gland）分泌的唾液，會直接清洗下列何處之味蕾（taste bud）？ ①蕈狀乳頭（fungiform papilla） ②葉狀乳頭（foliate papilla） ③ 輪廓乳頭（circumvallate papilla）",
    "o": [
     "僅①②",
     "僅①③",

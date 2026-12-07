@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Aujourd’hui, avec Internet, tout est plus rapide. Il ne faut que ＿＿＿ minutes pour acheter et télécharger dela musique.",
+   "q": "Aujourd’hui, avec Internet, tout est plus rapide. Il ne faut que ＿＿＿ minutes pour acheter et télécharger de la musique.",
    "o": [
     "certains",
     "quelque",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Aujourd’hui, on trouve de plus en plus d’habits biologiques, c’est-à-dire des vêtements fabriqués avec desmatières respectant ＿＿＿ .",
+   "q": "Aujourd’hui, on trouve de plus en plus d’habits biologiques, c’est-à-dire des vêtements fabriqués avec des matières respectant ＿＿＿ .",
    "o": [
     "la loi",
     "les règlements",
@@ -518,7 +518,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 信件開頭明言「vous demandez le remboursement de votre billet de train」，即要求退還火車票款，故選 D。\n❌ (A) 信中為火車票（billet de train），非機票（billet d’avion）。\n❌ (B) 並非詢問火車票資訊，而是要求退費。\n❌ (C) 並非詢問路線資訊，而是要求退款。\n📚 出處：法語閱讀理解（書信體：辨識 demande 的內容）",
-   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajetAéroport Charles-de-Gaulle-Lille du 30 août.J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
+   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajet Aéroport Charles-de-Gaulle-Lille du 30 août. J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
   },
   {
    "n": 37,
@@ -533,7 +533,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 信中寫道「J’ai le regret de vous informer que ce remboursement n’est pas possible」，即給予否定的答覆，故選 C。\n❌ (A) 並非要求對方補充說明，而是直接回覆。\n❌ (B) 信中為壞消息（無法退款），非好消息。\n❌ (D) 信中明確拒絕退款，並非提議退款。\n📚 出處：法語閱讀理解（書信體：辨識答覆的性質 positive/négative）",
-   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajetAéroport Charles-de-Gaulle-Lille du 30 août.J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
+   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajet Aéroport Charles-de-Gaulle-Lille du 30 août. J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
   },
   {
    "n": 38,
@@ -548,7 +548,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
    ],
    "a": 0,
    "exp": "✅ (A) SNCF 為「Société nationale des chemins de fer français」的縮寫，即法國國家鐵路公司，故選 A。\n❌ (B) 「cheminées françaises」意為法國煙囪，與鐵路無關。\n❌ (C) 「clientèles fidèles」意為忠實客戶，非 SNCF 全稱。\n❌ (D) 「charges français」意為法國負擔，與鐵路公司無關。\n📚 出處：法國國家鐵路公司 SNCF 全稱（Société nationale des chemins de fer français）",
-   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajetAéroport Charles-de-Gaulle-Lille du 30 août.J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
+   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajet Aéroport Charles-de-Gaulle-Lille du 30 août. J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
   },
   {
    "n": 39,
@@ -563,7 +563,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「flexi-prime」為可更改、可換票的彈性車票，故選 modifiable（可修改的）。\n❌ (B) 「payable」意為應付費的，與彈性票種的意義不符。\n❌ (C) 「validé」意為已驗證的，非 flexi-prime 的特徵。\n❌ (D) 「régulier」意為規則的、定期的，無法表達可更改之意。\n📚 出處：法國 TGV 車票種類（flexi-prime 為可更改的彈性票）",
-   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajetAéroport Charles-de-Gaulle-Lille du 30 août.J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
+   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajet Aéroport Charles-de-Gaulle-Lille du 30 août. J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
   },
   {
    "n": 40,
@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 文中建議為完成訂購須提供所有必要資訊（donner toutes les informations nécessaires），故選 C。\n❌ (A) 並非建議不要提供個人資訊。\n❌ (B) 並非建議提供較少資訊。\n❌ (D) 並非只提供部分必要資訊，而是全部必要資訊。\n📚 出處：法語閱讀理解（E. Gendron 對完成訂購的建議）",
-   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajetAéroport Charles-de-Gaulle-Lille du 30 août.J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
+   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajet Aéroport Charles-de-Gaulle-Lille du 30 août. J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
   },
   {
    "n": 41,
@@ -626,7 +626,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Tu viens avec moi à la bibliothèque ? Je dois ＿＿＿ des livres pour réviser l’examen de la semaineprochaine.",
+   "q": "Tu viens avec moi à la bibliothèque ? Je dois ＿＿＿ des livres pour réviser l’examen de la semaine prochaine.",
    "o": [
     "prêter",
     "poser",
@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Pendant que tu finis ton travail, je répare les vélos. Comme ça, quand tu ＿＿＿ ton travail, nous irons nouspromener.",
+   "q": "Pendant que tu finis ton travail, je répare les vélos. Comme ça, quand tu ＿＿＿ ton travail, nous irons nous promener.",
    "o": [
     "seras fini",
     "as fini",

@@ -830,7 +830,7 @@ window.APP_EXAM_PAPERS['vet-114-2-vet6'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列何種人畜共通病原主要以小型齧齒類動物為保毒儲主？①壁蝨媒介性腦炎（tick-borne encephalitis,TBE） ②亨德拉病毒（Hendra virus） ③M 痘病毒（Mpox virus） ④伊波拉病毒（Ebola virus） ⑤馬爾堡病毒（Marburg virus）",
+   "q": "下列何種人畜共通病原主要以小型齧齒類動物為保毒儲主？①壁蝨媒介性腦炎（tick-borne encephalitis, TBE） ②亨德拉病毒（Hendra virus） ③M 痘病毒（Mpox virus） ④伊波拉病毒（Ebola virus） ⑤馬爾堡病毒（Marburg virus）",
    "o": [
     "①②",
     "①③",
@@ -1107,7 +1107,7 @@ window.APP_EXAM_PAPERS['vet-114-2-vet6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "根據水污染防治法所訂定的放流水標準，養雞畜牧業排放廢水中所含之生化需氧量（biochemical oxygendemand, BOD）之限值為多少 mg/L？",
+   "q": "根據水污染防治法所訂定的放流水標準，養雞畜牧業排放廢水中所含之生化需氧量（biochemical oxygen demand, BOD）之限值為多少 mg/L？",
    "o": [
     "80",
     "200",

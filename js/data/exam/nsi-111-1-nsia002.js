@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "He liked this ＿＿＿ turn in his affairs to become a sailor, which promised an opening into novelscenes and excitements.",
+   "q": "He liked this ＿＿＿ turn in his affairs to become a sailor, which promised an opening into novel scenes and excitements.",
    "o": [
     "argumentative",
     "adventurous",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Shopping experts advise consumers to approach liquidation sales ＿＿＿ , since there is no guaranteethat they have the lowest prices and the intended quality.",
+   "q": "Shopping experts advise consumers to approach liquidation sales ＿＿＿ , since there is no guarantee that they have the lowest prices and the intended quality.",
    "o": [
     "fearlessly",
     "cautiously",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Many public welfare organizations aggressively participated in the quake relief efforts; in fact,their ＿＿＿ of relief supplies was much faster than the government's.",
+   "q": "Many public welfare organizations aggressively participated in the quake relief efforts; in fact, their ＿＿＿ of relief supplies was much faster than the government's.",
    "o": [
     "motivation",
     "performance",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "According to the governor, the wild fire has ＿＿＿ the state and wiped out more than 650,000 acresof forest and residential areas.",
+   "q": "According to the governor, the wild fire has ＿＿＿ the state and wiped out more than 650,000 acres of forest and residential areas.",
    "o": [
     "annotated",
     "devastated",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Mass production is ＿＿＿ only if it is accompanied by mass consumptions, and both need to besupported by mass distribution.",
+   "q": "Mass production is ＿＿＿ only if it is accompanied by mass consumptions, and both need to be supported by mass distribution.",
    "o": [
     "obsolete",
     "feasible",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Charles Dickens was one of the most ＿＿＿ writers of his era, producing fifteen extraordinarynovels and a great number of works in different genres.",
+   "q": "Charles Dickens was one of the most ＿＿＿ writers of his era, producing fifteen extraordinary novels and a great number of works in different genres.",
    "o": [
     "traumatic",
     "inundated",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Mr. Cooper is rough in manner and responds ＿＿＿ when asked a question, but he is actually avery gentle person.",
+   "q": "Mr. Cooper is rough in manner and responds ＿＿＿ when asked a question, but he is actually a very gentle person.",
    "o": [
     "benignly",
     "gruffly",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "John must have been hungry for a whole day; he ＿＿＿ the whole pizza and twelve chicken legs infifteen minutes.",
+   "q": "John must have been hungry for a whole day; he ＿＿＿ the whole pizza and twelve chicken legs in fifteen minutes.",
    "o": [
     "begged off",
     "doled out",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Obese workers often experience injuries that are more ＿＿＿ because extra weight generatesincreased force during an accident.",
+   "q": "Obese workers often experience injuries that are more ＿＿＿ because extra weight generates increased force during an accident.",
    "o": [
     "saturated",
     "savage",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Sweet potatoes are rich in ＿＿＿ for they are an excellent source of beta-carotene, Vitamin C, andpotassium.",
+   "q": "Sweet potatoes are rich in ＿＿＿ for they are an excellent source of beta-carotene, Vitamin C, and potassium.",
    "o": [
     "compartments",
     "compliments",
@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "o": [
     "Processing will be delayed if the petition is incomplete.",
     "The applicant will receive a receipt in the mail after filing an I-730 petition.",
-    "The person who filed the petition may be required to appear for an interview with an immigrationofficer.",
+    "The person who filed the petition may be required to appear for an interview with an immigration officer.",
     "If the relative is granted refugee status through filing an I-730, he or she cannot file a form I-730for other family members."
    ],
    "psg": "If you are currently in refugee or asylee status, you may be able to help your relative obtain asylee or refugee status. You can start the process by filing a Form I-730, Refugee/Asylee Relative Petition. Filing instructions and forms are available on our Web site at www.uscis.gov. If you were admitted to the United States as a refugee or were granted asylum less than 2 years ago, you may file an I-730 for the following relatives： • Husband or wife; • Unmarried children who were under age 21 at the time you were admitted as a refugee or granted asylum in the United States. An I-730 petition must be filed within 2 years of being admitted as a refugee or being granted asylum. If it has been longer than 2 years since you were admitted as a refugee or were granted asylum, you may want to get legal advice to determine if there are any other immigration benefits available to your relative. After you file the I-730 petition, we will mail you a receipt so you know we received it for processing. If your petition is incomplete, we may have to reject it, or ask you for more evidence or information, which will delay processing. Please send all required information the first time to avoid delay. If your relative is in the United States, we may require him or her to appear for an interview with an immigration officer. We will notify you when we make a decision regarding your case. If we approve your petition, and your relative is in the United States, we will send you an approval notice, notifying you that your relative has been granted derivative refugee or asylee status and what steps to take next. If we approve your petition and your relative is outside the United States, we will send you an approval notice and forward your petition to the U.S. Embassy or consulate nearest your relative. The U.S. Embassy or consulate will notify your relative when and where to appear, inviting him or her to apply for travel authorization to enter the United States. The time it takes to process and approve your relative’s petition depends on a number of factors. Once you file, we will send you a receipt. You can check and monitor current processing times on our Website. Also, if you marry after I become a refugee or asylee, you cannot file an I-730 for your husband or wife if the marriage occurred after you become a refugee or asylee. However, you may want to get legal advice to determine if there are any other immigration benefits available to your spouse. The law limits eligibility to the relatives listed in this guide shown above. If your relative was granted refugee or asylee status based on his or her relationship to you, the relative cannot file a Form I-730 for other family members.",
@@ -556,8 +556,8 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "type": "single",
    "q": "Why is the $50,000 cap a desirable measure in the author's opinion?",
    "o": [
-    "It makes the proposal's budget plan more viable, so there would be less resistance amongtaxpayers.",
-    "It is fair since people who took on more debt to get a higher degree still have to pay back the restof their loans.",
+    "It makes the proposal's budget plan more viable, so there would be less resistance among taxpayers.",
+    "It is fair since people who took on more debt to get a higher degree still have to pay back the rest of their loans.",
     "It is the average amount of student loans of poorer students.",
     "It is a necessary measure since college education is expensive."
    ],
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "According to the author, which of the following is the most desirable way to relocate federaleducation funds?",
+   "q": "According to the author, which of the following is the most desirable way to relocate federal education funds?",
    "o": [
     "Making all public colleges in the U.S. tuition-free.",
     "Allocating funding according to academic performances of colleges.",

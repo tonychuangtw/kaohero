@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut1'] = {
    "o": [
     "胰島素（insulin）透過將HMG CoA reductase磷酸化使其活化",
     "昇糖素（glucagon）透過將HMG CoA reductase去磷酸化使其活化",
-    "細胞內膽固醇濃度低時，會經由SREBP（sterol regulatory element-binding proteins）活化HMG CoAreductase的轉錄作用",
+    "細胞內膽固醇濃度低時，會經由SREBP（sterol regulatory element-binding proteins）活化HMG CoA reductase的轉錄作用",
     "細胞內膽固醇濃度高時，會經由LXR（liver X receptor）活化HMG CoA reductase的轉錄作用"
    ],
    "a": 2,

@@ -478,7 +478,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "50歲男性病人肺部呈現兩側浸潤，到院時動脈血氧為40 mm Hg，在使用100%氧氣治療後，動脈血氧為45 mmHg，病人低血氧最可能的原因是：",
+   "q": "50歲男性病人肺部呈現兩側浸潤，到院時動脈血氧為40 mm Hg，在使用100%氧氣治療後，動脈血氧為45 mm Hg，病人低血氧最可能的原因是：",
    "o": [
     "無效腔",
     "分流（Shunt）",
@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列那些可以有效預防止深層靜脈血栓形成？①抗凝血療法 ②臥床休息 ③氣動壓縮套（pneumaticboots） ④早期步行",
+   "q": "下列那些可以有效預防止深層靜脈血栓形成？①抗凝血療法 ②臥床休息 ③氣動壓縮套（pneumatic boots） ④早期步行",
    "o": [
     "僅①②",
     "僅①③④",
@@ -816,7 +816,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "關於oxygen transport parameters，下列敘述何者錯誤？（DO₂=oxygen delivery；SaO₂/SvO₂=oxyhemoglobinsaturation in arterial/mixed venous blood；CI=cardiac index；CaO₂/CvO₂=oxygen concentration in arterial/venousblood；VO₂=oxygen uptake；O₂ ER=oxygen extraction ratio）",
+   "q": "關於oxygen transport parameters，下列敘述何者錯誤？（DO₂=oxygen delivery；SaO₂/SvO₂=oxyhemoglobin saturation in arterial/mixed venous blood；CI=cardiac index；CaO₂/CvO₂=oxygen concentration in arterial/venousblood；VO₂=oxygen uptake；O₂ ER=oxygen extraction ratio）",
    "o": [
     "DO₂=CI×（1.3×Hb×SaO₂）",
     "VO₂=CI×1.3×Hb×（SaO₂﹣SvO₂）",
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
     "其心雜音與發紺的嚴重程度主要決定於心室中膈缺損的大小",
     "發紺發作（blue spell）的治療包括給予氧氣、嗎啡並使患者採膝－胸屈曲姿勢（knee-chest position）",
     "法洛氏四重症患者的胸部X光常可見雪人（snowman）徵象",
-    "法洛氏四重症的四項特徵分別為右心室出口阻塞、心室中膈缺損、主動脈跨於心室中膈上方（overridingaorta）與左心室肥大"
+    "法洛氏四重症的四項特徵分別為右心室出口阻塞、心室中膈缺損、主動脈跨於心室中膈上方（overriding aorta）與左心室肥大"
    ],
    "a": 1,
    "exp": "✅ (B) 發紺發作時讓患兒採膝胸姿勢，可提高全身血管阻力、減少右向左分流。給氧及適當使用嗎啡可協助改善缺氧與躁動。\n❌ (A) 發紺程度主要取決於右心室出口阻塞與分流量，典型心室中膈缺損通常很大。\n❌ (C) 法洛氏四重症典型影像為靴形心，雪人徵象見於部分心上型全肺靜脈回流異常。\n❌ (D) 第四項是右心室肥大，源於右心室長期承受壓力負荷。\n📚 出處：兒童先天性心臟病－法洛氏四重症的解剖與缺氧性發作。"

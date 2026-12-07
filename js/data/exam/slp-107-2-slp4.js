@@ -205,7 +205,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp4'] = {
     "屬於症狀性嗓音治療法的一種，主要適用對象是發聲功能不足（hypofunction）者，如老年性嗓音",
     "有四項發聲練習，主要的目的是促進聲帶閉合",
     "強調有系統的發聲練習，持續 8～10 週即可達到良好的維持效果",
-    "所有的發聲練習都是在儘可能輕柔（softly）的發聲狀態下進行，但要有好的聲帶振動型態（vocal foldengagement）"
+    "所有的發聲練習都是在儘可能輕柔（softly）的發聲狀態下進行，但要有好的聲帶振動型態（vocal fold engagement）"
    ],
    "a": 3,
    "exp": "✅ (D) 練習要以儘可能輕柔的聲音維持清楚、穩定的振動；若聲音變得漏氣，就失去有效發聲的要求。\n❌ (A) 嗓音功能運動屬生理性治療，也可用於改善過度用力者的協調。\n❌ (B) 四項練習涵蓋暖聲、伸展、收縮與持續發聲，目標包括氣流與振動的協調。\n❌ (C) 維持效果取決於個別反應及後續練習，無法用固定週數保證。\n📚 出處：[ASHA〈嗓音障礙〉嗓音功能運動](https://www.asha.org/practice-portal/clinical-topics/voice-disorders/)"
@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "生理性嗓音治療法（physiologic voice therapy）之理論基礎為統整呼吸、發聲及共鳴系統以改善嗓音，下列何者屬於生理性嗓音治療法？①重音治療法（accent method） ②共鳴嗓音治療法（resonant voicetherapy）③症狀性嗓音治療法（symptomatic voice therapy） ④層級分析法（hierarchy analysis）",
+   "q": "生理性嗓音治療法（physiologic voice therapy）之理論基礎為統整呼吸、發聲及共鳴系統以改善嗓音，下列何者屬於生理性嗓音治療法？①重音治療法（accent method） ②共鳴嗓音治療法（resonant voice therapy）③症狀性嗓音治療法（symptomatic voice therapy） ④層級分析法（hierarchy analysis）",
    "o": [
     "①②",
     "②③",
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp4'] = {
    "q": "關於手指按壓手法（digital manipulation）之敘述，下列何者正確？",
    "o": [
     "輕壓甲狀軟骨前端將其輕往後推可縮短聲帶長度，降低發聲基頻，可運用於使用假聲說話男性患者",
-    "使用手指輕壓側甲狀軟骨壁及同時考量是否合併轉頭技巧，可改善肌肉緊張性嗓音異常（muscle tensiondysphonia）患者之嗓音音質",
+    "使用手指輕壓側甲狀軟骨壁及同時考量是否合併轉頭技巧，可改善肌肉緊張性嗓音異常（muscle tension dysphonia）患者之嗓音音質",
     "針對音高變異性過大及因喉部縱向運動過度而產生不當張力之患者，可將手指置於環狀軟骨處，於發聲時監控喉部的高度",
     "於甲狀軟骨下方往上施加壓力以增加聲帶之閉合，可有效協助單側聲帶麻痺之患者，發出較佳且較具功能性的嗓音"
    ],
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp4'] = {
    "q": "關於聲帶麻痺之敘述，下列何者正確？",
    "o": [
     "造成單側聲帶麻痺的常見原因為單側喉返神經受損，右側較左側易受到創傷性或手術的損傷",
-    "針對單側聲帶麻痺之手術處置包括聲帶內移術（vocal fold medialization）、聲帶神經再支配（vocal foldreinnervation）及肉毒桿菌注射治療",
+    "針對單側聲帶麻痺之手術處置包括聲帶內移術（vocal fold medialization）、聲帶神經再支配（vocal fold reinnervation）及肉毒桿菌注射治療",
     "許多創傷性單側聲帶麻痺難自發性恢復，須立即進行手術治療",
     "雙側外展肌麻痺造成雙側聲帶維持中線位置，大部分病患因此有呼吸困難症狀"
    ],
@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "關於喉部病理學之分類，下列何者屬於嗓音使用不當所造成之嗓音異常？①肌肉緊張性嗓音異常（muscletension dysphonia） ②假聲帶發聲（ventricular phonation） ③變聲性假聲（mutational flasetto） ④痙攣型嗓音異常（spasmodic dysphonia）",
+   "q": "關於喉部病理學之分類，下列何者屬於嗓音使用不當所造成之嗓音異常？①肌肉緊張性嗓音異常（muscle tension dysphonia） ②假聲帶發聲（ventricular phonation） ③變聲性假聲（mutational flasetto） ④痙攣型嗓音異常（spasmodic dysphonia）",
    "o": [
     "①②④",
     "①③④",

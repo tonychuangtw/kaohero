@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a003'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "我國針對公務人員任用與保障有不同的作法，下列何者較符合「代表性官僚」（Representativebureaucracy）的精神？",
+   "q": "我國針對公務人員任用與保障有不同的作法，下列何者較符合「代表性官僚」（Representative bureaucracy）的精神？",
    "o": [
     "規定行政機關進用身心障礙人員之比例",
     "放寬雙重國籍公民擔任公務人員的限制",

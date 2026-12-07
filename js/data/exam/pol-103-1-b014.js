@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "As early as 1735, Englishman Obadiah Wild secured a flame retardant technology patent forcombustible substances from flaming.",
+   "q": "As early as 1735, Englishman Obadiah Wild secured a flame retardant technology patent for combustible substances from flaming.",
    "o": [
     "preserving",
     "predicting",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Firefighters are instructed to take the stairs when possible and take ＿＿＿ in elevators, including inspectingopen shafts for smoke and stopping at least two floors below the fire to walk the rest of the way.",
+   "q": "Firefighters are instructed to take the stairs when possible and take ＿＿＿ in elevators, including inspecting open shafts for smoke and stopping at least two floors below the fire to walk the rest of the way.",
    "o": [
     "precedence",
     "presumptions",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "There are two types of heat detectors. One type senses a fixed temperature that is considered to be indicative of afire. The other senses ＿＿＿ .",
+   "q": "There are two types of heat detectors. One type senses a fixed temperature that is considered to be indicative of a fire. The other senses ＿＿＿ .",
    "o": [
     "products of combustion",
     "a rate of rise in temperature",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Most deaths resulting from fires do not result from burns. Nearly two thirds of all fire-related deaths resultfrom ＿＿＿ of carbon monoxide, smoke or toxic gases, and asphyxiation.",
+   "q": "Most deaths resulting from fires do not result from burns. Nearly two thirds of all fire-related deaths result from ＿＿＿ of carbon monoxide, smoke or toxic gases, and asphyxiation.",
    "o": [
     "inhalation",
     "ingredients",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "What type of fires, which produce significant yields of CO, can lead to incapacitation in roughly 1 to 2 hours intypical dwelling spaces?",
+   "q": "What type of fires, which produce significant yields of CO, can lead to incapacitation in roughly 1 to 2 hours in typical dwelling spaces?",
    "o": [
     "Smoldering",
     "Premixed",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Just before World War I, a new agent, methyl bromide, was introduced in Europe for fire suppression purposes.This agent was extremely effective and outperformed CO2 on both flammable liquids and, because of its poorconductivity, ＿＿＿ fires.",
+   "q": "Just before World War I, a new agent, methyl bromide, was introduced in Europe for fire suppression purposes. This agent was extremely effective and outperformed CO2 on both flammable liquids and, because of its poor conductivity, ＿＿＿ fires.",
    "o": [
     "pool",
     "water reactive",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A mouth-to-mask ventilation device consists of a mask that fits over the victim’s face, a one-way valve, and amouthpiece through which the rescuer breathes. Because mouth-to-mask devices prevent direct contact with thevictim, they reduce the risk of ＿＿＿ .",
+   "q": "A mouth-to-mask ventilation device consists of a mask that fits over the victim’s face, a one-way valve, and a mouthpiece through which the rescuer breathes. Because mouth-to-mask devices prevent direct contact with the victim, they reduce the risk of ＿＿＿ .",
    "o": [
     "foreign body airway obstructions",
     "transmitting infectious diseases",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A charred V-pattern on a wall indicates that fire spread up and out from something at the base of the V, while aninverted V-pattern on a wall could indicate that a flammable liquid was used along the base of the wall to set thefire intentionally. A fire burning across a wide area at the floor level can funnel into a thermal column as it ＿＿＿ ,creating the inverted-V pattern.",
+   "q": "A charred V-pattern on a wall indicates that fire spread up and out from something at the base of the V, while an inverted V-pattern on a wall could indicate that a flammable liquid was used along the base of the wall to set the fire intentionally. A fire burning across a wide area at the floor level can funnel into a thermal column as it ＿＿＿ ,creating the inverted-V pattern.",
    "o": [
     "filters",
     "snuffs",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Secondary contamination occurs when a person or object transfers the contamination or the source ofcontamination to another person or object by ＿＿＿ . In such cases, fire fighters may become contaminatedand if they subsequently handle tools and equipment, and touch door handles or other responders, they willspread the contamination.",
+   "q": "Secondary contamination occurs when a person or object transfers the contamination or the source of contamination to another person or object by ＿＿＿ . In such cases, fire fighters may become contaminated and if they subsequently handle tools and equipment, and touch door handles or other responders, they will spread the contamination.",
    "o": [
     "water spray",
     "chemical reaction",

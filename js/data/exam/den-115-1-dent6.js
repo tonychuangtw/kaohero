@@ -263,7 +263,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent6'] = {
     "高拉式頭套（high-pull headgear）合併咬合塊（bite block）",
     "功能性矯正裝置合併後牙咬合塊（functional appliance with bite block）",
     "頸部式頭套（cervical headgear）合併咬合塊（bite block）",
-    "高拉式頭套（high-pull headgear）合併功能性矯正裝置及咬合塊（functional appliance with biteblock）"
+    "高拉式頭套（high-pull headgear）合併功能性矯正裝置及咬合塊（functional appliance with bite block）"
    ],
    "a": 2,
    "exp": "✅ (C) 最不適當的是這一個：頸部式頭套的施力方向會把上顎第一大臼齒往「下後方」拉、使下顎後旋，對長臉型開咬病人只會讓垂直高度更糟。\n❌ (A) 適當：高拉式頭套加咬合塊可壓制上顎後牙垂直高度。\n❌ (B) 適當：功能性裝置加後牙咬合塊可控制後牙萌出。\n❌ (D) 適當：兩者合併使用是長臉型第二類的常見組合。\n📚 出處：Proffit's Contemporary Orthodontics, 6th ed.（Treatment of vertical problems：headgear selection）。"
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent6'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "使用生長修飾（growth modification）的方式，來治療第三級異常咬合且下顎生長過多（excessivemandibular growth）的病人，下列敘述何者正確？",
+   "q": "使用生長修飾（growth modification）的方式，來治療第三級異常咬合且下顎生長過多（excessive mandibular growth）的病人，下列敘述何者正確？",
    "o": [
     "Chin-cup 治療可有效抑制下顎生長",
     "可以使用 activator 功能性矯正裝置抑制下顎生長",
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "小王的哥哥罹患口腔癌，使小王開始警覺需要戒除檳榔，請問此概念屬於健康信念模式（health beliefmodel）中之何種構念（construct）？",
+   "q": "小王的哥哥罹患口腔癌，使小王開始警覺需要戒除檳榔，請問此概念屬於健康信念模式（health belief model）中之何種構念（construct）？",
    "o": [
     "自覺嚴重性（perceived severity）",
     "自覺罹患性（perceived susceptibility）",
@@ -1087,7 +1087,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent6'] = {
    "q": "按照美國麻醉學會（American Society of Anesthesiology, ASA）對病人生理狀況風險評估分類的說明，下列敘述何者錯誤？",
    "o": [
     "ASA III 是指患有嚴重系統性疾病的狀態",
-    "ASA III 包括控制不好或難控制的糖尿病或慢性阻塞性肺病（chronic obstructive pulmonary disease,COPD）",
+    "ASA III 包括控制不好或難控制的糖尿病或慢性阻塞性肺病（chronic obstructive pulmonary disease, COPD）",
     "ASA III 包括 BMI ≥30 的肥胖症、血壓超過 130/90 mmHg 的高血壓",
     "ASA II 包括控制良好的心律不整（arrhythmia）"
    ],

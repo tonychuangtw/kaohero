@@ -350,7 +350,7 @@ window.APP_EXAM_PAPERS['mid-105-1-mid3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "護理師依醫囑給與表面張力素，以治療新生兒呼吸窘迫症候群（respiratory distresssyndrome, RDS），下列何者為其給藥途徑？",
+   "q": "護理師依醫囑給與表面張力素，以治療新生兒呼吸窘迫症候群（respiratory distress syndrome, RDS），下列何者為其給藥途徑？",
    "o": [
     "靜脈注射",
     "皮下注射",

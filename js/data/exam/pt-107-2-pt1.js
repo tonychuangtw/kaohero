@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "當手提重物時，下列那一塊肌肉最能夠穩固肩關節（shoulder joint），並且防止肱骨向下脫臼（downwarddislocation of humerus）？",
+   "q": "當手提重物時，下列那一塊肌肉最能夠穩固肩關節（shoulder joint），並且防止肱骨向下脫臼（downward dislocation of humerus）？",
    "o": [
     "棘上肌（supraspinatus）",
     "棘下肌（infraspinatus）",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "當一個神經細胞的膜電位（membrane potential）等於鈉離子（sodium ions）的平衡電位（equilibriumpotential）時，下列何現象最有可能發生？",
+   "q": "當一個神經細胞的膜電位（membrane potential）等於鈉離子（sodium ions）的平衡電位（equilibrium potential）時，下列何現象最有可能發生？",
    "o": [
     "鈉離子會依循電化學梯度（electrochemical gradient）往細胞內流動",
     "鈉離子會依循電化學梯度（electrochemical gradient）往細胞外流動",

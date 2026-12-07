@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "5 mL potassium permanganate stock solution 可稀釋成 1 L 1:5,000 solution。欲製備 400 mL stocksolution，應秤取 potassium permanganate 多少公克？",
+   "q": "5 mL potassium permanganate stock solution 可稀釋成 1 L 1:5,000 solution。欲製備 400 mL stock solution，應秤取 potassium permanganate 多少公克？",
    "o": [
     "4",
     "8",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "薛先生，94 歲，高血壓長期服用 enalapril。因為呼吸困難至急診，診斷為肺水腫，接受 furosemide 20 mgIV injection 後，開立 furosemide 40 mg PO QD 出院。下列敘述何者最正確？",
+   "q": "薛先生，94 歲，高血壓長期服用 enalapril。因為呼吸困難至急診，診斷為肺水腫，接受 furosemide 20 mg IV injection 後，開立 furosemide 40 mg PO QD 出院。下列敘述何者最正確？",
    "o": [
     "furosemide 與 enalapril 併用易產生高血鉀",
     "furosemide 與 enalapril 併用的交互作用來自於肝臟代謝上的相互干擾",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "承上題，薛先生回診之身體檢查如圖示，血壓 88/65 mmHg；抽血檢查 BUN 45.6 mg/dL、Scr 1.3 mg/dL、eGFR54.3 mL/min/1.73 m²、Na 139 mmol/L、K 4.3 mmol/L、Ca 2.07 mmol/L、Cl 100 mmol/L、UA 7.3 mg/dL、Mg 0.94 mmol/L、Alb 3.0 g/dL、free T4 0.71 ng/dL (ref 0.89～1.79 ng/dL)、hsTSH 26.85 μIU/mL(ref 0.25～4.00 μIU/mL)。下列敘述何者最適當？",
+   "q": "承上題，薛先生回診之身體檢查如圖示，血壓 88/65 mmHg；抽血檢查 BUN 45.6 mg/dL、Scr 1.3 mg/dL、eGFR54.3 mL/min/1.73 m²、Na 139 mmol/L、K 4.3 mmol/L、Ca 2.07 mmol/L、Cl 100 mmol/L、UA 7.3 mg/dL、Mg 0.94 mmol/L、Alb 3.0 g/dL、free T4 0.71 ng/dL (ref 0.89～1.79 ng/dL)、hsTSH 26.85 μIU/mL (ref 0.25～4.00 μIU/mL)。下列敘述何者最適當？",
    "o": [
     "hypothyroidism 會造成雙腿水腫，應評估甲狀腺低下的原因",
     "hypoalbuminemia 會造成 furosemide 藥效減弱，將 furosemide 40 mg QD 改為 40 mg TID",
@@ -776,7 +776,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "王先生，長期使用 haloperidol，一週前加上 clozapine，今天因高燒（＞40℃）、肌肉僵硬、creatinekinase＞10,000 U/L 而入院治療。他最可能發生下列何種 ADR？",
+   "q": "王先生，長期使用 haloperidol，一週前加上 clozapine，今天因高燒（＞40℃）、肌肉僵硬、creatine kinase＞10,000 U/L 而入院治療。他最可能發生下列何種 ADR？",
    "o": [
     "malignant hyperthermia",
     "neuroleptic malignant syndrome",
@@ -849,9 +849,9 @@ window.APP_EXAM_PAPERS['pha-115-2-ph4'] = {
    "q": "有關有效溝通之敘述，下列何者錯誤？",
    "o": [
     "物理屏障（例如：藥局櫃檯）可能對於有效溝通產生阻礙",
-    "在溝通的過程中，真正說的內容（the talking）只占了訊息表達的 10％，其他 90％則由說的方式（how itis said）以及肢體語言所構成",
+    "在溝通的過程中，真正說的內容（the talking）只占了訊息表達的 10％，其他 90％則由說的方式（how it is said）以及肢體語言所構成",
     "詢問病人情況時應儘量使用開放式問句",
-    "在 Calgary-Cambridge model 中，病人的期待（例如：服用藥後可以立即改善症狀）在 gatheringinformation 的階段不須考慮，在 closing the section 階段再給予回應即可"
+    "在 Calgary-Cambridge model 中，病人的期待（例如：服用藥後可以立即改善症狀）在 gathering information 的階段不須考慮，在 closing the section 階段再給予回應即可"
    ],
    "a": 3,
    "exp": "✅ (D) 敘述錯誤。Calgary-Cambridge 模式明確要求在蒐集資訊階段就探詢病人的想法、擔憂與期待（ICE），因為這些期待會左右後續的解釋與共同決策；拖到結尾才回應，整段衛教都可能沒有對到病人真正的疑慮。\n❌ (A) 敘述正確。高櫃檯、玻璃隔板等物理屏障會拉開距離、阻擋非語言訊息，是常被忽略的溝通障礙。\n❌ (B) 敘述正確。溝通研究常引用的比例是語言內容只占一小部分，語調與肢體語言占絕大多數。\n❌ (C) 敘述正確。開放式問句能讓病人自由陳述，取得的資訊比是非題豐富得多。\n📚 出處：Calgary-Cambridge 醫病溝通模式與溝通障礙，藥事執業。"
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "陳先生 53 歲，服用下列藥品：nitroglycerin（NTG）0.6 mg/tab 1 tab SL PRN；isosorbide dinitrate 10mg/tab 1 tab PO TID；metoprolol 50 mg/tab 1 tab PO TID。下列用藥指導內容，何者正確？",
+   "q": "陳先生 53 歲，服用下列藥品：nitroglycerin（NTG）0.6 mg/tab 1 tab SL PRN；isosorbide dinitrate 10 mg/tab 1 tab PO TID；metoprolol 50 mg/tab 1 tab PO TID。下列用藥指導內容，何者正確？",
    "o": [
     "NTG 的用法是當病人感覺心悸時，服用 1 顆；經過 5 秒若仍心悸，可再服第 2 顆，5 秒後若仍未改善就要立即送醫",
     "為避免藥效重複，如果當天已服用過 NTG，isosorbide dinitrate 就可以少服 1 次",

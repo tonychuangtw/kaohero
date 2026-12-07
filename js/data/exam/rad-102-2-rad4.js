@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為數位透視攝影（digital radiography-fluoroscopy）優於傳統透視攝影（conventionalfilm-screen fluoroscopy）之處？",
+   "q": "下列何者為數位透視攝影（digital radiography-fluoroscopy）優於傳統透視攝影（conventional film-screen fluoroscopy）之處？",
    "o": [
     "需要使用片匣（cassettes）",
     "只有一種成像格式（frame format）",
@@ -1031,7 +1031,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "2002年後，美國放射學院（ACR）要求乳房攝影X光機使用自動曝露控制（automatic exposurecontrol，AEC）時，照射2至6公分厚度的假體，所造成影像上的光密度（OD）之再現性（reproducibility）測試結果不可超過多少？",
+   "q": "2002年後，美國放射學院（ACR）要求乳房攝影X光機使用自動曝露控制（automatic exposure control，AEC）時，照射2至6公分厚度的假體，所造成影像上的光密度（OD）之再現性（reproducibility）測試結果不可超過多少？",
    "o": [
     "0.30",
     "0.20",

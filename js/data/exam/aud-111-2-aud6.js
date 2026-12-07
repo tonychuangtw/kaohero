@@ -268,7 +268,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者非遺傳因素造成聽覺障礙的原因？①德國麻疹（German measles） ②單純疱疹病毒（herpessimplex） ③第二型神經纖維瘤（neurofibromatosis type 2）",
+   "q": "下列何者非遺傳因素造成聽覺障礙的原因？①德國麻疹（German measles） ②單純疱疹病毒（herpes simplex） ③第二型神經纖維瘤（neurofibromatosis type 2）",
    "o": [
     "僅①②",
     "僅②③",

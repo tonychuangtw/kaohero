@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['vet-103-1-vet3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何種白血病之細胞化學染色結果為chloroacetate esterase（CAE）陽性、nonspecificesterase（NSE）陰性、peroxidase陽性、Sudan black B陽性？",
+   "q": "下列何種白血病之細胞化學染色結果為chloroacetate esterase（CAE）陽性、nonspecific esterase（NSE）陰性、peroxidase陽性、Sudan black B陽性？",
    "o": [
     "巨核球性白血病",
     "骨髓單核球性白血病",

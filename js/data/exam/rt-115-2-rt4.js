@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列 dual control modes 中何者為 dual control breath-to-breath、pressure-limited、flow-cycledventilation？",
+   "q": "下列 dual control modes 中何者為 dual control breath-to-breath、pressure-limited、flow-cycled ventilation？",
    "o": [
     "pressure-regulated volume control",
     "volume support ventilation",

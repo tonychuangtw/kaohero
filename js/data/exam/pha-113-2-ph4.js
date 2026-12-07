@@ -792,7 +792,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph4'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Acetaminophen在非成年人發燒的建議劑量如下：10-15 mg/kg Q4-6H；maximal dose 75 mg/kg/day (notto exceed 4,000 mg)。目前藥局備有兩種品項：syrup 24 mg/mL (60 mL/bottle)，以及500 mg/tab。下列劑量何者最不適當？",
+   "q": "Acetaminophen在非成年人發燒的建議劑量如下：10-15 mg/kg Q4-6H；maximal dose 75 mg/kg/day (not to exceed 4,000 mg)。目前藥局備有兩種品項：syrup 24 mg/mL (60 mL/bottle)，以及500 mg/tab。下列劑量何者最不適當？",
    "o": [
     "6個月大嬰兒，6公斤：syrup 3 mL Q6H",
     "7歲兒童，22公斤：開方syrup 13 mL Q6H PRN",
@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "65歲李太太有心臟衰竭（NYHA分級第三級），腎功能穩定，CLcr約22 mL/min，醫師處方digoxin 125 µgQD，2週後回診，digoxin serum concentration 3 ng/mL，serum potassium 5.2 mmole/L，HR 60beats/min，下列敘述何者錯誤？",
+   "q": "65歲李太太有心臟衰竭（NYHA分級第三級），腎功能穩定，CLcr約22 mL/min，醫師處方digoxin 125 µg QD，2週後回診，digoxin serum concentration 3 ng/mL，serum potassium 5.2 mmole/L，HR 60 beats/min，下列敘述何者錯誤？",
    "o": [
     "血中濃度降到目標值後，劑量改為62.5 µg Q2D",
     "心臟衰竭血中濃度目標值一般為0.5～0.9 ng/mL",

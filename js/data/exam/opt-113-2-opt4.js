@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt4'] = {
    "type": "single",
    "q": "有關軟式隱形眼鏡保養液的敘述，下列何者正確？",
    "o": [
-    "平常使用多功能保養液（multi-purpose solution, MPS）的人，如果覺得眼乾，改成雙氧保養液（hydrogenperoxide）後無法改善其眼乾的症狀",
+    "平常使用多功能保養液（multi-purpose solution, MPS）的人，如果覺得眼乾，改成雙氧保養液（hydrogen peroxide）後無法改善其眼乾的症狀",
     "多功能保養液比雙氧保養液更不會造成角膜的發炎",
     "多功能保養液比雙氧保養液更會造成角膜的染色（staining）",
     "與雙氧保養液比較，較早期的多功能保養液對於棘狀阿米巴原蟲（acanthamoeba）的殺除效果較好"
@@ -233,8 +233,8 @@ window.APP_EXAM_PAPERS['opt-113-2-opt4'] = {
    "type": "single",
    "q": "有關角膜地圖儀各項參數的敘述，下列何者錯誤？",
    "o": [
-    "比較相隔 180 度的軸線等距離對應點屈光度的差值，稱作角膜表面非對稱指數（Surface Asymmetry Index,SAI），角膜的對稱性愈高，非對稱指數 SAI 的數值就愈低",
-    "最常使用來偵測角膜不規則率及圓錐角膜的指數是下上角膜屈光值差異（Inferior-Superior value, I-Svalue）",
+    "比較相隔 180 度的軸線等距離對應點屈光度的差值，稱作角膜表面非對稱指數（Surface Asymmetry Index, SAI），角膜的對稱性愈高，非對稱指數 SAI 的數值就愈低",
+    "最常使用來偵測角膜不規則率及圓錐角膜的指數是下上角膜屈光值差異（Inferior-Superior value, I-S value）",
     "角膜表面規則指數（Surface Regularity Index, SRI）是指角膜表面平滑度，主要是測量角膜中心與中心旁（Paracentral）的角膜規則度，表面愈不規則，SRI 值愈大",
     "偏心率（Eccentricity, E 值），正常值約在 0.40～0.57 之間。E 值愈低，表示角膜周邊愈平坦"
    ],

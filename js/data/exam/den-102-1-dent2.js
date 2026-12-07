@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "根據顯微鏡的發現（如下圖），病患的口腔病灶的病理診斷為鱗狀細胞癌（squamous cellcarcinoma），此癌症屬：",
+   "q": "根據顯微鏡的發現（如下圖），病患的口腔病灶的病理診斷為鱗狀細胞癌（squamous cell carcinoma），此癌症屬：",
    "o": [
     "分化良好（well-differentiated）",
     "中度分化（moderatelly-differentiated）",
@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "由梭狀細胞（spindle cell）組成之口腔軟組織病變，且細胞呈陽性之平滑肌肌動蛋白（smoothmuscle actin）免疫組織染色，最可能之病變為：",
+   "q": "由梭狀細胞（spindle cell）組成之口腔軟組織病變，且細胞呈陽性之平滑肌肌動蛋白（smooth muscle actin）免疫組織染色，最可能之病變為：",
    "o": [
     "纖維性組織細胞瘤（fibrous histiocytoma）",
     "肌纖維瘤（myofibroma）",
@@ -417,7 +417,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "國際照明委員會（CIE）訂定了人類肉眼對紅、綠和藍三種主要色的刺激數值（stimulusvalues），並將其定名為何？",
+   "q": "國際照明委員會（CIE）訂定了人類肉眼對紅、綠和藍三種主要色的刺激數值（stimulus values），並將其定名為何？",
    "o": [
     "透射數值（transmission values）",
     "三刺激數值（tristimulus values）",
@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "在胰島素製劑中呈混濁狀態，可以靜脈注射的是下列何種？①短效之常規型胰島素（regularinsulin） ②中長效之NPH型胰島素（NPH insulin） ③中長效之lente型胰島素（lenteinsulin）",
+   "q": "在胰島素製劑中呈混濁狀態，可以靜脈注射的是下列何種？①短效之常規型胰島素（regular insulin） ②中長效之NPH型胰島素（NPH insulin） ③中長效之lente型胰島素（lente insulin）",
    "o": [
     "僅①",
     "僅②",

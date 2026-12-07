@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['psy-106-2-psya006'] = {
    "q": "下列有關長期壓力之生理反應的描述，何者最正確？",
    "o": [
     "長期壓力造成 HPA 過度反應，使可體松（cortisol）持續分泌，並發生海馬迴（hippocampus）細胞死亡之情況",
-    "長期壓力造成交感神經系統（sympathetic nervous system）反應衰減，使促腎上腺皮質素（adrenocorticotropichormone）分泌過少",
+    "長期壓力造成交感神經系統（sympathetic nervous system）反應衰減，使促腎上腺皮質素（adrenocorticotropic hormone）分泌過少",
     "長期壓力造成 HPA 過度反應，而使「腰－臀比（waist-to-hip ratio）」的數值變小",
     "長期壓力造成交感神經系統過度反應，使心跳及心跳變異率（heart rate variability）均上升"
    ],

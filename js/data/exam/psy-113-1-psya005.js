@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['psy-113-1-psya005'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "根據DSM-5，有關對立反抗症（oppositional defiant disorder, ODD）與行為規範障礙症（conductdisorder, CD）之異同處，下列敘述何者正確？",
+   "q": "根據DSM-5，有關對立反抗症（oppositional defiant disorder, ODD）與行為規範障礙症（conduct disorder, CD）之異同處，下列敘述何者正確？",
    "o": [
     "相較於ODD的行為問題，CD的行為問題通常較不嚴重",
     "兩者的共同點，是皆與個體會與成人或其他權威人物（例如：老師、工作督導）起衝突的行為問題有關",

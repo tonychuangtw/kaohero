@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "有關人類絨毛膜性腺激素（hCG）的檢測，下列何者常用於協助評估妊娠滋養層疾病（gestationaltrophoblastic disease）？",
+   "q": "有關人類絨毛膜性腺激素（hCG）的檢測，下列何者常用於協助評估妊娠滋養層疾病（gestational trophoblastic disease）？",
    "o": [
     "血清游離β-hCG與甲型胎兒蛋白（AFP）的比值",
     "血清游離β-hCG與總hCG的比值",
@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "由全轉錄體定序（whole transcriptome sequencing）產出用於敘述各個基因產物豐度的 fragments perkilobase of transcript per million mapped reads（FPKM）值，最不會受到下列那個因子的影響？",
+   "q": "由全轉錄體定序（whole transcriptome sequencing）產出用於敘述各個基因產物豐度的 fragments per kilobase of transcript per million mapped reads（FPKM）值，最不會受到下列那個因子的影響？",
    "o": [
     "定序基因產物的長度",
     "可正確比對至定序基因產物的讀長數（mapped reads）",
@@ -907,7 +907,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會影響臨床分子檢測的敏感度（sensitivity）？① cross contamination ② inefficientextraction ③ nucleic acid degradation ④ specimen inhibitors",
+   "q": "下列何者會影響臨床分子檢測的敏感度（sensitivity）？① cross contamination ② inefficient extraction ③ nucleic acid degradation ④ specimen inhibitors",
    "o": [
     "①②③",
     "②③④",

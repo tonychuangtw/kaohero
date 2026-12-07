@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "人體吸入下列何種黴菌之關節孢子（arthrospore），會造成全身性黴菌感染症（systemicmycoses）？",
+   "q": "人體吸入下列何種黴菌之關節孢子（arthrospore），會造成全身性黴菌感染症（systemic mycoses）？",
    "o": [
     "Coccidioides immitis",
     "Paracoccidioides brasiliensis",

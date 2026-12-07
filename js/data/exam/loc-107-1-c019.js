@@ -187,12 +187,12 @@ window.APP_EXAM_PAPERS['loc-107-1-c019'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "雙連結串列（doubly linked list）資料結構宣告如下。若需要刪除節點 curNode，且該節點為串列中間的某一個節點，非第一個或最後一個節點，下列何者是刪除該節點的程式碼？#include<stdio.h>#include<stdlib.h>struct Node {int data;struct Node* next;struct Node* prev;};struct Node* head; // global variable - pointer to head node//Creates a new Node and returns pointer to it.struct Node* GetNewNode(int x){struct Node* newNode=(struct Node*)malloc(sizeof(struct Node));newNode->data = x;newNode->prev = NULL;newNode->next = NULL;return newNode;}",
+   "q": "雙連結串列（doubly linked list）資料結構宣告如下。若需要刪除節點 curNode，且該節點為串列中間的某一個節點，非第一個或最後一個節點，下列何者是刪除該節點的程式碼？#include<stdio.h>#include<stdlib.h>struct Node {int data;struct Node* next;struct Node* prev;};struct Node* head; // global variable - pointer to head node//Creates a new Node and returns pointer to it. struct Node* GetNewNode(int x){struct Node* newNode=(struct Node*)malloc(sizeof(struct Node)); newNode->data = x;newNode->prev = NULL;newNode->next = NULL;return newNode;}",
    "o": [
     "curNode->prev->next = curNode->next;",
-    "curNode->prev->prev = curNode->prev;curNode->next->prev = curNode->prev; ＿＿＿ curNode->next->next = curNode->next;",
+    "curNode->prev->prev = curNode->prev; curNode->next->prev = curNode->prev; ＿＿＿ curNode->next->next = curNode->next;",
     "curNode->prev->next = curNode->prev;",
-    "curNode->next->next = curNode->next;curNode->next->prev = curNode->next; ＿＿＿ curNode->prev->prev = curNode->prev;"
+    "curNode->next->next = curNode->next; curNode->next->prev = curNode->next; ＿＿＿ curNode->prev->prev = curNode->prev;"
    ],
    "a": 0,
    "exp": "✅ (A) 刪除中間節點須將前一節點的 next 指向後一節點，本選項即為其中正確的一行。\n❌ (B) 其中 curNode->prev->prev 與 curNode->next->next 的改寫會破壞前後節點的連結。\n❌ (C) 將前一節點的 next 指回自己的 prev，形成錯誤連結。\n❌ (D) 改寫 next->next 與 prev->prev 同樣破壞串列結構。\n📚 出處：雙向連結串列的刪除操作。"
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['loc-107-1-c019'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "本題所列之 java 程式片段的執行，將印出下列何者？int numA = 10; int numB = 888; int numC = 6666;if (numA > numB)if (numB > numC)System.out.println (numB);else System.out.println (numA);System.out.println (numC);",
+   "q": "本題所列之 java 程式片段的執行，將印出下列何者？int numA = 10; int numB = 888; int numC = 6666;if (numA > numB)if (numB > numC)System.out.println (numB); else System.out.println (numA); System.out.println (numC);",
    "o": [
     "10",
     "6666",

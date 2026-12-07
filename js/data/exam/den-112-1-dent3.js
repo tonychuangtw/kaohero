@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent3'] = {
    "type": "single",
    "q": "關於牙齒漂白藥劑的敘述，下列何者錯誤？",
    "o": [
-    "過硼酸鈉（sodium perborate）與水混合後會釋放出偏硼酸鈉（sodium metaborate）與過氧化氫（hydrogenperoxide)",
+    "過硼酸鈉（sodium perborate）與水混合後會釋放出偏硼酸鈉（sodium metaborate）與過氧化氫（hydrogen peroxide)",
     "與30%過氧化氫相比較，過硼酸鈉較被建議用於內部漂白（internal bleaching）",
     "10%過碳酸醯胺（carbamide peroxide）微弱酸性，pH=5.0～6.5",
     "10%尿素過氧化氫（urea hydrogen peroxide）約可釋放6%的過氧化氫"
@@ -812,7 +812,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent3'] = {
     "在牙齒的咬合面裂溝中，較多的細菌為葡萄球菌（staphylococci ）",
     "在牙齒與牙齒之鄰接面（approximal surface）存在較多嗜氣細菌（aerobic species）",
     "微生物組成不受到唾液分泌、食物及刷牙的影響",
-    "在牙齦溝中（gingival crevice）因為low Eh（oxidation-reduction potential）所以存在大量厭氣細菌（anaerobicspecies）"
+    "在牙齦溝中（gingival crevice）因為low Eh（oxidation-reduction potential）所以存在大量厭氣細菌（anaerobic species）"
    ],
    "a": 3,
    "exp": "✅ (D) 牙齦溝深處被上皮與滲出液封閉、氧化還原電位低，形成適合絕對厭氧菌生長的環境——這正是牙周致病菌相以厭氧的革蘭氏陰性桿菌為主的原因。\n❌ (A) 咬合面窩溝中以鏈球菌與放線菌為主，葡萄球菌並非優勢菌。\n❌ (B) 鄰接面接觸點下方通氣差，反而以兼性與厭氧菌居多。\n❌ (C) 唾液流量、飲食與清潔習慣都會明顯改變菌相組成。\n📚 出處：Newman and Carranza's Clinical Periodontology, 13th ed.（Dental biofilm microbiology）。"

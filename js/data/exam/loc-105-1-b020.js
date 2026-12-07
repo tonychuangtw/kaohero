@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b020'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "目前世界衛生組織會員國採用的疾病編碼系統（INTERNATIONAL CLASSIFICATION OF DISEASE, INJURIESAND DEATH, ICD）新加入那些疾病分類以反映 WHO 由原先以疾病為中心，轉化為關心影響醫療照護體系的社經因素？",
+   "q": "目前世界衛生組織會員國採用的疾病編碼系統（INTERNATIONAL CLASSIFICATION OF DISEASE, INJURIES AND DEATH, ICD）新加入那些疾病分類以反映 WHO 由原先以疾病為中心，轉化為關心影響醫療照護體系的社經因素？",
    "o": [
     "ICPM, ICD-9-CM",
     "ICIDH, ICD-9-CM",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b020'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "衛生福利部為呼應聯合國性別主流化之主張，訂定「衛生福利部推動性別主流化實施計畫」，103 年計畫目標為：加強性別觀點融入機關業務，落實消除對婦女一切形式歧視公約（Convention on the Elimination of All Forms ofDiscrimination against Women，簡稱 CEDAW），下列那一項不是性別主流化相關業務重點？",
+   "q": "衛生福利部為呼應聯合國性別主流化之主張，訂定「衛生福利部推動性別主流化實施計畫」，103 年計畫目標為：加強性別觀點融入機關業務，落實消除對婦女一切形式歧視公約（Convention on the Elimination of All Forms of Discrimination against Women，簡稱 CEDAW），下列那一項不是性別主流化相關業務重點？",
    "o": [
     "透過落實危險評估機制，及早辨識親密關係暴力之高危險案件並介入處置，以減緩被害人再受暴之風險",
     "建構普及長照服務網絡，強化長照人力培訓，提升整體長照服務效能，提供失能者及其家庭照顧者適切之長照服務",

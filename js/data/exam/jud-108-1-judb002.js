@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['jud-108-1-judb002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Everyone is supposed to be equal but I’ve heard a great many men make unfavorable comments to embarrassor ＿＿＿ women.",
+   "q": "Everyone is supposed to be equal but I’ve heard a great many men make unfavorable comments to embarrass or ＿＿＿ women.",
    "o": [
     "accommodate",
     "subordinate",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['jud-108-1-judb002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Tim doesn’t know English, so he has to rely on his wife to ＿＿＿ everything for him while travelling inAmerica.",
+   "q": "Tim doesn’t know English, so he has to rely on his wife to ＿＿＿ everything for him while travelling in America.",
    "o": [
     "transfer",
     "transform",
@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['jud-108-1-judb002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A majority of unemployed families depend for their survival on the financial ＿＿＿ that was offered by thelocal government.",
+   "q": "A majority of unemployed families depend for their survival on the financial ＿＿＿ that was offered by the local government.",
    "o": [
     "shortage",
     "souvenir",
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['jud-108-1-judb002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Like human beings, stars have a full life cycle. Born out of interstellar clouds, stars go on to have calmand ＿＿＿ lives as adults, and then die quietly.",
+   "q": "Like human beings, stars have a full life cycle. Born out of interstellar clouds, stars go on to have calm and ＿＿＿ lives as adults, and then die quietly.",
    "o": [
     "steep",
     "stable",

@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tcm-115-1-cmc2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "病人因為有下尿路症狀，小便澀痛，持尿液常規報告至門診，內容如下：Sugar：Negative mg/dL，Bilirubin：Negative mg/dL，Ketone：Negative mg/dL， Specific Gravity：1.020，Occult Blood：2+，PH：7， Protein：Negative mg/dL，Urobilinogen：< 1.5 mg/dL，Nitrite：Negative，Leukocyteesterase：Negative，Microscopic EXAM：RBC：20 /HPF，WBC：4 /HPF，Epith.Cell：0 /uL，Cast：-/LPF，Crystal：- /HPF， Bacteria：- /HPF。依據《諸病源候論》的記載，病人屬於下列何種淋症？",
+   "q": "病人因為有下尿路症狀，小便澀痛，持尿液常規報告至門診，內容如下：Sugar：Negative mg/dL，Bilirubin：Negative mg/dL，Ketone：Negative mg/dL， Specific Gravity：1.020，Occult Blood：2+，PH：7， Protein：Negative mg/dL，Urobilinogen：< 1.5 mg/dL，Nitrite：Negative，Leukocyte esterase：Negative，Microscopic EXAM：RBC：20 /HPF，WBC：4 /HPF，Epith.Cell：0 /uL，Cast：-/LPF，Crystal：- /HPF， Bacteria：- /HPF。依據《諸病源候論》的記載，病人屬於下列何種淋症？",
    "o": [
     "熱淋",
     "氣淋",

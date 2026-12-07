@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "根據 Govaerts 等人（1999）及 Madden 等人（2003）的研究，約 17～38%的前庭導水管擴大症（large vestibularaqueduct syndrome）個案會出現下列何種聽力損失？",
+   "q": "根據 Govaerts 等人（1999）及 Madden 等人（2003）的研究，約 17～38%的前庭導水管擴大症（large vestibular aqueduct syndrome）個案會出現下列何種聽力損失？",
    "o": [
     "高頻感音神經型聽力損失",
     "低頻傳導型聽力損失",
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud2'] = {
    "type": "single",
    "q": "關於句子整合測驗（The synthetic sentence identification, SSI），下列敘述何者正確？",
    "o": [
-    "若個案的病灶位置在腦幹，則 SSI-ICM（ipsilateral competing message）的結果較 SSI-CCM（contralateralcompeting message）差",
+    "若個案的病灶位置在腦幹，則 SSI-ICM（ipsilateral competing message）的結果較 SSI-CCM（contralateral competing message）差",
     "若個案的病灶位置在腦幹，則 SSI-CCM 的結果較 SSI-ICM 差",
     "此測驗無法區分個案的病灶位置在腦幹，還是聽覺皮質",
     "測驗結果以 SSI-ICM 的分數與 SSI-CCM 的分數相減後，比對常模數值判斷"
@@ -409,7 +409,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "對於行為觀察聽力檢查的描述，下列何者正確？①聲場檢測中無法獲得分耳的測試結果 ②習慣化是指經過幾次相同刺激後，反應次數消失 ③因聲音出現而安靜下來眼睛轉向音源稱為聽瞼反射（auropalpebralreflex, APR） ④嬰幼兒年齡越小需要較大的刺激音強產生反應",
+   "q": "對於行為觀察聽力檢查的描述，下列何者正確？①聲場檢測中無法獲得分耳的測試結果 ②習慣化是指經過幾次相同刺激後，反應次數消失 ③因聲音出現而安靜下來眼睛轉向音源稱為聽瞼反射（auropalpebral reflex, APR） ④嬰幼兒年齡越小需要較大的刺激音強產生反應",
    "o": [
     "①②③",
     "②③④",

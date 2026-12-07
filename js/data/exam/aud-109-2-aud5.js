@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "中樞聽覺處理異常學童的介入，美國教育聽力學學會建議分為三種類型：直接治療（direct therapy）、環 境 調 整 （ environmental modifications ） 以 及 因 應 和 問 題 解 決 策 略 （ coping and problem-solvingstrategies）。下列那一項活動不屬於直接治療？",
+   "q": "中樞聽覺處理異常學童的介入，美國教育聽力學學會建議分為三種類型：直接治療（direct therapy）、環 境 調 整 （ environmental modifications ） 以 及 因 應 和 問 題 解 決 策 略 （ coping and problem-solving strategies）。下列那一項活動不屬於直接治療？",
    "o": [
     "讓學童尋找教室中發出的某一聲音來自那個方向",
     "指導學童做筆記時利用畫圖表達口語訊息中的重要概念",
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud5'] = {
    "q": "小兒科轉介四歲的小華去做聽力檢查。母親抱怨相同的話必須重複好幾次，他才能聽懂，在噪音環境下尤其嚴重。幼兒園老師也提到她必須講慢一點，否則小華會有困惑的表情；和同學互動還算正常，只是容易分心。純音聽檢、聲導抗、耳聲傳射、聽性腦幹反應之結果都正常。下列何者最不適合？",
    "o": [
     "應加做言語辨識（speech discrimination）與噪音聽取（hearing in noise）測試",
-    "懷疑聽神經病變譜系異常（auditory neuropathy spectrum disorder），應加做耳蝸微音電位（cochlearmicrophonics）測試",
+    "懷疑聽神經病變譜系異常（auditory neuropathy spectrum disorder），應加做耳蝸微音電位（cochlear microphonics）測試",
     "雖然純音聽閾正常，但仍建議上課時使用調頻聆聽輔具（FM listening device）",
     "建議轉介小兒神經科與語言治療師進行多團隊診斷"
    ],
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud5'] = {
    "o": [
     "文獻顯示認知行為治療法（cognitive behavioral therapy, CBT）可有效舒緩耳鳴",
     "治療耳鳴的策略之一，是改變病人對於耳鳴的反應",
-    "耳鳴諮商（counseling）的治療策略，主要是希望降低或去除病人對於耳鳴的物理感知（physicalperception）",
+    "耳鳴諮商（counseling）的治療策略，主要是希望降低或去除病人對於耳鳴的物理感知（physical perception）",
     "透顱磁刺激（transcranial magnetic stimulation）的治療策略，主要是希望降低或去除病人對於耳鳴的物理感知"
    ],
    "a": 2,
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud5'] = {
    "q": "有關以手術方式治療前庭疾病或障礙，下列敘述何者正確？",
    "o": [
     "這類手術的目的皆是修補性質，藉由手術消除或減低造成前庭障礙的因素，以增進或改善前庭功能",
-    "治療梅尼爾氏症（Meniere's disease）的手術方式中，最常見者為前庭神經切斷術（vestibularneurectomy）",
+    "治療梅尼爾氏症（Meniere's disease）的手術方式中，最常見者為前庭神經切斷術（vestibular neurectomy）",
     "協助診斷上半規管間隙症（superior canal dehiscence）及其修補手術適應症的影像檢查，主要是頭部顳骨的核磁共振檢查",
     "臨床上決定是否進行外淋巴瘻管（perilymphatic fistula）修補手術，常需由醫師依臨床病史及症狀判斷，而非根據影像檢查結果來決定"
    ],
@@ -689,7 +689,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "有關耳石復位術治療項目中，有一種令病人朝較不暈之側轉 90 度，再如同烤肉方式旋轉（Barbecuerotation）360 度。此種復位方式最適合治療下列何種病症？",
+   "q": "有關耳石復位術治療項目中，有一種令病人朝較不暈之側轉 90 度，再如同烤肉方式旋轉（Barbecue rotation）360 度。此種復位方式最適合治療下列何種病症？",
    "o": [
     "後半規管－良性姿態性陣發性眩暈（p-BPPV）",
     "水平半規管－良性姿態性陣發性眩暈（h-BPPV）",

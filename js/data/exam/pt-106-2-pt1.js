@@ -52,7 +52,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt1'] = {
     "成骨細胞（osteoblast）主要負責分泌類骨質（osteoid）",
     "哈氏系統（Haversian system）是構成硬骨的基本單位",
     "蝕骨細胞（osteoclast）主要位於骨隙（lacunae）",
-    "骨化（ossification）可分為軟骨內骨化（endochondral ossification）及膜內骨化（intramembranousossification）兩種"
+    "骨化（ossification）可分為軟骨內骨化（endochondral ossification）及膜內骨化（intramembranous ossification）兩種"
    ],
    "a": 2,
    "exp": "✅ (C) 蝕骨細胞（osteoclast）為大型多核細胞，位於骨表面（Howship's lacuna，吸收陷窩）進行骨吸收；骨隙（lacunae）內住的是骨細胞（osteocyte），故本敘述錯誤。\n❌ (A) 成骨細胞負責合成並分泌類骨質（osteoid），之後再礦化。\n❌ (B) 哈氏系統（骨元，osteon）是緻密骨的基本構造單位。\n❌ (D) 骨化分為軟骨內骨化與膜內骨化兩種，敘述正確。\n📚 出處：Histology for Pathologists／Bone tissue 章節；Moore's Clinically Oriented Anatomy 骨組織學"
@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt1'] = {
    "q": "來自十二指腸（duodenum）的靜脈血往心臟方向回流時，會經過下列血管，其正確順序為何？",
    "o": [
     "腸繫膜上靜脈（superior mesenteric vein）→肝門靜脈（portal vein）→下腔靜脈（inferior vena cava）",
-    "腸繫膜下靜脈（inferior mesenteric vein）→腸繫膜上靜脈（superior mesenteric vein）→下腔靜脈（inferiorvena cava）",
+    "腸繫膜下靜脈（inferior mesenteric vein）→腸繫膜上靜脈（superior mesenteric vein）→下腔靜脈（inferior vena cava）",
     "腸繫膜上靜脈（superior mesenteric vein）→腎靜脈（renal vein）→下腔靜脈（inferior vena cava）",
     "腸繫膜上靜脈（superior mesenteric vein）→下腔靜脈（inferior vena cava）→肝門靜脈（portal vein）"
    ],
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "吸入異物時，異物常會卡在右初級支氣管（right primary bronchus），而非左初級支氣管（left primarybronchus）。下列何者不是主要原因？",
+   "q": "吸入異物時，異物常會卡在右初級支氣管（right primary bronchus），而非左初級支氣管（left primary bronchus）。下列何者不是主要原因？",
    "o": [
     "右初級支氣管的直徑較左初級支氣管寬",
     "右初級支氣管的長度較左初級支氣管短",
@@ -1071,7 +1071,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下圖為自由式游泳時的上肢動作，分為滑水前期（early pull-through, A→B）、滑水後期（late pull-through,B→C） 、回臂前期（early recovery, C→D）和回臂後期（late recovery, D→A），下列敘述何者錯誤？",
+   "q": "下圖為自由式游泳時的上肢動作，分為滑水前期（early pull-through, A→B）、滑水後期（late pull-through, B→C） 、回臂前期（early recovery, C→D）和回臂後期（late recovery, D→A），下列敘述何者錯誤？",
    "o": [
     "前臂處於旋前的姿勢有助於滑水",
     "軀幹會配合上肢動作左右旋轉",

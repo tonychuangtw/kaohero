@@ -101,7 +101,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psyb001'] = {
    "o": [
     "兩者皆同意 J. Piaget 的論點，知識的起源始於新生兒未分化的原始反射（primitive reflex）",
     "前者主張嬰兒天生擁有概念知識的能力，這些知識支持嬰兒早期的快速發展；後者認為與生俱來的知識並不完備，需經過後天經驗不斷解釋、修正，才能成熟",
-    "前者以演化論及具特定影響的大腦模組（domain-specific brain modules）作為天生知識的論述基礎；後者認為嬰兒從頭至尾透過自己的探索，建構物理、心理、生物及心智理論（theory ofmind）等四大知識系統",
+    "前者以演化論及具特定影響的大腦模組（domain-specific brain modules）作為天生知識的論述基礎；後者認為嬰兒從頭至尾透過自己的探索，建構物理、心理、生物及心智理論（theory of mind）等四大知識系統",
     "前者結合天生論與建構論，又稱為初始狀態的建構論（starting-state constructivism）；後者結合演化論與模組論，又稱為新天生論（neonativism）"
    ],
    "a": 1

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mid-113-2-mid5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "關於葡萄糖-六-磷酸鹽去氫酵素缺乏症（glucose-6-phosphate dehydrogenase deficiency, G6PDdeficiency）遺傳機率的敘述，下列何者錯誤？",
+   "q": "關於葡萄糖-六-磷酸鹽去氫酵素缺乏症（glucose-6-phosphate dehydrogenase deficiency, G6PD deficiency）遺傳機率的敘述，下列何者錯誤？",
    "o": [
     "若母親為帶因者，父親正常，男性新生兒的罹病率為50％",
     "若父親為患病者，母親為帶因者，男性新生兒的罹病率為50％",

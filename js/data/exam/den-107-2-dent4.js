@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是雙側矢向劈裂截骨術（bilateral sagittal split ostetomy）術後產生髁頭吸收（condyleresorption）的危險因子？",
+   "q": "下列何者不是雙側矢向劈裂截骨術（bilateral sagittal split ostetomy）術後產生髁頭吸收（condyle resorption）的危險因子？",
    "o": [
     "anterior facial height比 posterior facial height 長",
     "術前有顳顎關節障礙（temporomandibular disorder）之患者",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列那些頭部放射線檢查的影像最適合用來診斷「zygomatic complex fracture」與「zygomatic archfracture」？",
+   "q": "下列那些頭部放射線檢查的影像最適合用來診斷「zygomatic complex fracture」與「zygomatic arch fracture」？",
    "o": [
     "skull PA view + skull lateral view",
     "skull PA view + Waters’ view",
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent4'] = {
    "type": "single",
    "q": "有關咬合板之敘述，下列何者錯誤？",
    "o": [
-    "咬合板的設計主要可分為自動復位式咬合板（autorepositioning splints）及前復位式咬合板（anteriorrepositioning splints）",
+    "咬合板的設計主要可分為自動復位式咬合板（autorepositioning splints）及前復位式咬合板（anterior repositioning splints）",
     "自動復位式咬合板調整時，應與所有牙齒均勻接觸，且咬合板表面不能有斜坡或凹陷等干擾",
     "使用自動復位式咬合板時，髁頭會位於關節窩的中央",
     "前復位式咬合板會使下顎位於向前突出位置"
@@ -667,7 +667,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent4'] = {
    "o": [
     "關節盤些微前位移，關節盤後緣略增厚",
     "關節盤向前位移，關節盤變形、後緣增厚",
-    "早期至中度退化（degenerative change），隆凸扁平化（flattening of eminence），髁頭變形（deformedcondylar head）",
+    "早期至中度退化（degenerative change），隆凸扁平化（flattening of eminence），髁頭變形（deformed condylar head）",
     "關節盤穿孔（perforation），關節盤及硬組織顯著變形，退化性關節變化（degenerative arthritic change）"
    ],
    "a": 1,
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "根據1981年世界醫學聯盟在里斯本所作成的病人權利宣言（Declaration of Lisbon on the Rights of thePatient），病人應有自主決定的權利。依據病人權利宣言之精神，病人可以決定下列那些事項？①自己的健康 ②治療方式與程度 ③生命意義",
+   "q": "根據1981年世界醫學聯盟在里斯本所作成的病人權利宣言（Declaration of Lisbon on the Rights of the Patient），病人應有自主決定的權利。依據病人權利宣言之精神，病人可以決定下列那些事項？①自己的健康 ②治療方式與程度 ③生命意義",
    "o": [
     "只有①②",
     "只有②③",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "在上顎正中前牙的根尖片中（periapical film）可見到前鼻棘（anterior nasal spine）約在齒槽嵴（alveolarcrest）的上方多少公分出現？",
+   "q": "在上顎正中前牙的根尖片中（periapical film）可見到前鼻棘（anterior nasal spine）約在齒槽嵴（alveolar crest）的上方多少公分出現？",
    "o": [
     "0.1",
     "0.5",
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何種齒源性病變，其顎骨X光影像，最有可能呈現多房性放射線透過性病變（multilocular radiolucentlesion），且其中可能有如網球拍或摺梯樣之格子線（tennis racket-like or stepladder-like pattern）？",
+   "q": "下列何種齒源性病變，其顎骨X光影像，最有可能呈現多房性放射線透過性病變（multilocular radiolucent lesion），且其中可能有如網球拍或摺梯樣之格子線（tennis racket-like or stepladder-like pattern）？",
    "o": [
     "中心性齒源性纖維瘤（central odontogenic fibroma）",
     "鈣化上皮齒源性腫瘤（calcifying epithelial odontogenic tumor）",
@@ -986,7 +986,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何病變不會造成如附圖所示之帶骨性中隔（bony septa）的多房性放射線透過性病灶（multilocularradiolucent lesions）？",
+   "q": "下列何病變不會造成如附圖所示之帶骨性中隔（bony septa）的多房性放射線透過性病灶（multilocular radiolucent lesions）？",
    "o": [
     "造釉細胞瘤（ameloblastoma）",
     "纖維性發育不良（fibrous dysplasia）",

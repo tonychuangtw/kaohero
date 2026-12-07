@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
    "type": "single",
    "q": "螺旋式CT（spiral/helical CT）的影像重建（image reconstruction）與傳統CT有何不同？",
    "o": [
-    "均使用濾器反投影法（filtered back-projection），但傳統CT採用高通濾波（high-passfilter），螺旋式CT則採用低通濾波（low-pass filter）",
+    "均使用濾器反投影法（filtered back-projection），但傳統CT採用高通濾波（high-pass filter），螺旋式CT則採用低通濾波（low-pass filter）",
     "均使用濾器反投影法（filtered back-projection），但螺旋式CT必須在做反投影法（back-projection）之前藉由內插法（interpolation）補足數據",
     "均使用濾器反投影法（filtered back-projection），但螺旋式CT必須在做完反投影（back-projection）後藉由內插法（interpolation）補足數據",
     "傳統CT採用濾器反投影法（filtered back-projection），螺旋式CT則普遍採用傅利葉影像重建法（Fourier transformation），但過程中必須藉由內插法（interpolation）補足數據，才能執行傅利葉逆轉換得到重建的影像"
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
    "q": "下列有關超音波的敘述，何者錯誤？",
    "o": [
     "脈衝重複頻率（pulse repetition frequency，PRF）愈高，責任因子（duty factor，DF）值愈大",
-    "脈衝重複頻率（pulse repetition frequency，PRF）愈高，脈衝重複週期（pulse repetitionperiod，PRP）愈小",
+    "脈衝重複頻率（pulse repetition frequency，PRF）愈高，脈衝重複週期（pulse repetition period，PRP）愈小",
     "對連續波超音波（continuous wave ultrasound）其責任因子（duty factor，DF）值為100%",
     "脈衝持續時間（pulse duration）增加，責任因子（duty factor，DF）值減小"
    ],

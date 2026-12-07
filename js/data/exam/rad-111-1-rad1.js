@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列腹肌的排列由淺層至深層何者正確？①腹外斜肌（external oblique） ②腹橫肌（transversusabdominis） ③腹內斜肌（internal oblique）",
+   "q": "下列腹肌的排列由淺層至深層何者正確？①腹外斜肌（external oblique） ②腹橫肌（transversus abdominis） ③腹內斜肌（internal oblique）",
    "o": [
     "①②③",
     "①③②",

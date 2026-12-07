@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "The notification and coordination of maritime rescue operations in the surrounding waters of Taiwan is mainlyconducted by NRCC. What does the abbreviation “NRCC” stand for?",
+   "q": "The notification and coordination of maritime rescue operations in the surrounding waters of Taiwan is mainly conducted by NRCC. What does the abbreviation “NRCC” stand for?",
    "o": [
     "National Rescue Command Center",
     "National Rescue Community Council",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Fighting against smuggling and illicit entry/exit, the personnel of the Coast Guard shall ＿＿＿ any suspect theydiscover in the course of duty to the authorities.",
+   "q": "Fighting against smuggling and illicit entry/exit, the personnel of the Coast Guard shall ＿＿＿ any suspect they discover in the course of duty to the authorities.",
    "o": [
     "drop off",
     "pick out",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "All mobile investigative groups of the Coast Guard Administration are ＿＿＿ to perform intelligence-gatheringmission of State Security.",
+   "q": "All mobile investigative groups of the Coast Guard Administration are ＿＿＿ to perform intelligence-gathering mission of State Security.",
    "o": [
     "tasked",
     "forced",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A full safety ＿＿＿ of the vessel was carried out immediately after learning that illegal drugs might be kept on thevessel.",
+   "q": "A full safety ＿＿＿ of the vessel was carried out immediately after learning that illegal drugs might be kept on the vessel.",
    "o": [
     "custody",
     "inspection",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Mooring and unmooring services are ＿＿＿ both to ensuring vessel safety and handling ship cargoes efficientlyand effectively.",
+   "q": "Mooring and unmooring services are ＿＿＿ both to ensuring vessel safety and handling ship cargoes efficiently and effectively.",
    "o": [
     "optional",
     "justified",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The United Nations was informed by some ＿＿＿ sources that certain European companies had been dumpingtoxic and nuclear waste off the Somali coastline.",
+   "q": "The United Nations was informed by some ＿＿＿ sources that certain European companies had been dumping toxic and nuclear waste off the Somali coastline.",
    "o": [
     "reliable",
     "intense",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "To prevent avian flu viruses from invading Taiwan via fowl-smuggling passages or illegal immigrants, the CoastGuard works closely with Center for Disease Control to keep ＿＿＿ out.",
+   "q": "To prevent avian flu viruses from invading Taiwan via fowl-smuggling passages or illegal immigrants, the Coast Guard works closely with Center for Disease Control to keep ＿＿＿ out.",
    "o": [
     "epidemics",
     "academics",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "To ＿＿＿ the efficiency of maritime search and rescue operations, the Coast Guard has operational procedurespertinent to emergency response organization in order to set up joint command centers and dispatch rescueresources.",
+   "q": "To ＿＿＿ the efficiency of maritime search and rescue operations, the Coast Guard has operational procedures pertinent to emergency response organization in order to set up joint command centers and dispatch rescue resources.",
    "o": [
     "announce",
     "enhance",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A Canadian cargo ship carrying 3,000 brand new cars sank soon after departure. An investigation wasimmediately ＿＿＿ by the Canadian authorities into the cause of the accident.",
+   "q": "A Canadian cargo ship carrying 3,000 brand new cars sank soon after departure. An investigation was immediately ＿＿＿ by the Canadian authorities into the cause of the accident.",
    "o": [
     "delivered",
     "launched",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "If proved to be doing illegal activities such as smuggling and stowaway, the vessel could be ＿＿＿ in port and thecrew subject to interrogation/prosecution by the local authorities.",
+   "q": "If proved to be doing illegal activities such as smuggling and stowaway, the vessel could be ＿＿＿ in port and the crew subject to interrogation/prosecution by the local authorities.",
    "o": [
     "advanced",
     "helped",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "The Taitung Vessel, the newest addition to the Taiwan’s Coast Guard Fleet, is one of four 1,000-ton patrol vesselsbeing built to ＿＿＿ the Coast Guard’s ability to enforce maritime law.",
+   "q": "The Taitung Vessel, the newest addition to the Taiwan’s Coast Guard Fleet, is one of four 1,000-ton patrol vessels being built to ＿＿＿ the Coast Guard’s ability to enforce maritime law.",
    "o": [
     "boost",
     "legalize",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "In order to improve the ＿＿＿ of local coastguardsmen, Taiwan’s Coast Guard Administration is planning to invitesome senior Coast Guard personnel from other countries to hold lectures as part of a training program.",
+   "q": "In order to improve the ＿＿＿ of local coastguardsmen, Taiwan’s Coast Guard Administration is planning to invite some senior Coast Guard personnel from other countries to hold lectures as part of a training program.",
    "o": [
     "competition",
     "performance",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "When at rest on even keel, the vessel’s centre of buoyancy is directly below the centre of ＿＿＿ as well as belowthe metacenter.",
+   "q": "When at rest on even keel, the vessel’s centre of buoyancy is directly below the centre of ＿＿＿ as well as below the metacenter.",
    "o": [
     "velocity",
     "speed",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Having a lifesaver ＿＿＿ a self-igniting light on your boat at all times helps you respond well if you find yourselfin an emergency situation.",
+   "q": "Having a lifesaver ＿＿＿ a self-igniting light on your boat at all times helps you respond well if you find yourself in an emergency situation.",
    "o": [
     "opposed to",
     "come across",

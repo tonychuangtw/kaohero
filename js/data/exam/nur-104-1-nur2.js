@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['nur-104-1-nur2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "有關薪資與工作滿意度之關係，C 代表工作能力（capacity）、W 代表工作表現或成果（workperformance）、P 代表薪資等級（pay level），下列何種關係形式會讓員工感到衝突而逐漸疏離工作與組織目標？",
+   "q": "有關薪資與工作滿意度之關係，C 代表工作能力（capacity）、W 代表工作表現或成果（work performance）、P 代表薪資等級（pay level），下列何種關係形式會讓員工感到衝突而逐漸疏離工作與組織目標？",
    "o": [
     "P > C = W",
     "C = W > P",
@@ -1073,7 +1073,7 @@ window.APP_EXAM_PAPERS['nur-104-1-nur2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "藉由謙虛的個性和事業的堅持，建立持久的卓越績效，下列那一項不屬第五級領導人（the fifthleadership）的特質？",
+   "q": "藉由謙虛的個性和事業的堅持，建立持久的卓越績效，下列那一項不屬第五級領導人（the fifth leadership）的特質？",
    "o": [
     "具有謙沖為懷的個性",
     "在逆境中會歸咎於運氣不好",

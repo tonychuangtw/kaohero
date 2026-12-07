@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud4'] = {
    "o": [
     "先確認個案分耳各四個頻率（500、1,000、2,000、4,000 Hz）聽力閾值才能開始選配助聽器",
     "利用 NAL-NL2 或 DSLm[i/o]處方公式軟體計算真耳飽和反應（real-ear saturation response, RESR）處方目標值，以免助聽器音量過大造成個案殘存聽力受損",
-    "利用處方公式軟體計算至少 40 dB SPL 及 65 dB SPL 輸入音的真耳佩戴增益（real-ear aided gain,REAG）處方目標值，確保小音量輸入的可聽度",
+    "利用處方公式軟體計算至少 40 dB SPL 及 65 dB SPL 輸入音的真耳佩戴增益（real-ear aided gain, REAG）處方目標值，確保小音量輸入的可聽度",
     "按照個案的年齡選用對應的真耳耦合差異（real-ear-to-coupler difference, RECD）平均值，不可實際測量 RECD，避免探管造成個案疼痛或鼓膜受傷"
    ],
    "a": 1,
@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "以真耳測量驗證現代非線性壓縮處方的助聽器，若測試音為平均語音音量的國際語音測試訊號（international speech test signal, ISTS），則驗證目標應該設定成那些頻率的真耳佩戴反應（real-earaided response, REAR）數值必須大於聽力閾值？",
+   "q": "以真耳測量驗證現代非線性壓縮處方的助聽器，若測試音為平均語音音量的國際語音測試訊號（international speech test signal, ISTS），則驗證目標應該設定成那些頻率的真耳佩戴反應（real-ear aided response, REAR）數值必須大於聽力閾值？",
    "o": [
     "500、800、1,600、2,500 Hz",
     "500、1,000、2,000、3,000 Hz",
@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "依個案聽力損失情況選配助聽器時，下列那些功能可以應用？①自適性降噪（adaptive noisereduction） ②移頻（frequency lowering） ③減低回授（feedback reduction） ④語音線索提升（speechcue enhancement） ⑤立體跨傳（stereo CROS） ⑥自適性麥克風陣列（adaptive microphone array）",
+   "q": "依個案聽力損失情況選配助聽器時，下列那些功能可以應用？①自適性降噪（adaptive noise reduction） ②移頻（frequency lowering） ③減低回授（feedback reduction） ④語音線索提升（speech cue enhancement） ⑤立體跨傳（stereo CROS） ⑥自適性麥克風陣列（adaptive microphone array）",
    "o": [
     "①②③⑤",
     "①③④⑥",
@@ -743,7 +743,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "以真耳測量驗證若採用 NAL-NL2 處方公式之助聽器，測試音為國際語音測試訊號（internationalspeech test signal, ISTS）。當測試音量為 55 dB SPL 時，下列何種測量結果最符合處方公式目標？",
+   "q": "以真耳測量驗證若採用 NAL-NL2 處方公式之助聽器，測試音為國際語音測試訊號（international speech test signal, ISTS）。當測試音量為 55 dB SPL 時，下列何種測量結果最符合處方公式目標？",
    "o": [
     "REAR 數值全部小於聽力閾值",
     "REAR 數值非常靠近 UCL，但皆小於 UCL",
@@ -757,7 +757,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "以真耳測量驗證聽覺輔具效益時，若採用 REM 儀器內建的真耳轉換差異（real-ear to dial difference,REDD）平均值，下列何種器材測量個案的裸耳聽力閾值，其誤差範圍最小？",
+   "q": "以真耳測量驗證聽覺輔具效益時，若採用 REM 儀器內建的真耳轉換差異（real-ear to dial difference, REDD）平均值，下列何種器材測量個案的裸耳聽力閾值，其誤差範圍最小？",
    "o": [
     "Etymotic ER-3A 耳機",
     "Telephonics TDH39 耳機",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud4'] = {
    "o": [
     "成人個案與兒童個案測得相同的 SII 數值，表示兒童個案的語音清晰度優於成人個案的語音清晰度",
     "聽力正常個案與佩戴助聽器的聽力損失個案量得相同的 SII 數值，表示兩者的語音清晰度相等",
-    "根據 SII 驗證結果以調整助聽器增益值設定時，需考慮聽力損失敏感度減低（hearing lossdesensitization）的影響",
+    "根據 SII 驗證結果以調整助聽器增益值設定時，需考慮聽力損失敏感度減低（hearing loss desensitization）的影響",
     "同一名個案在嘗試兩種不同的助聽器調整設定時，可以根據 SII 數值得知何者較佳"
    ],
    "a": 2,
@@ -911,7 +911,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "美國食品藥物管理署（FDA）於西元 2000 年批准 Nucleus 人工腦幹植入器（auditory brainstem implants,ABI），這種醫療器材與現今人工耳蝸的相異之處，下列敘述何者正確？",
+   "q": "美國食品藥物管理署（FDA）於西元 2000 年批准 Nucleus 人工腦幹植入器（auditory brainstem implants, ABI），這種醫療器材與現今人工耳蝸的相異之處，下列敘述何者正確？",
    "o": [
     "現今人工耳蝸採用多頻道電極陣列，人工腦幹植入器採用單頻道電極陣列",
     "現今人工耳蝸的體內元件包含磁鐵，人工腦幹植入器的體內元件無磁鐵",
@@ -924,7 +924,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "根據 Lawson 等人（1996）的研究指出，人工耳蝸使用連續插入取樣（continuous interleaved sampling,CIS）處理策略時，可使效益隨著電極數量增加的上限為何？",
+   "q": "根據 Lawson 等人（1996）的研究指出，人工耳蝸使用連續插入取樣（continuous interleaved sampling, CIS）處理策略時，可使效益隨著電極數量增加的上限為何？",
    "o": [
     "4～6 個",
     "7～8 個",

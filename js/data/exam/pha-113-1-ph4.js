@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為unit-dose packaging？①blister packs ②aerosol packs ③strip packs ④dropperbottles for ear",
+   "q": "下列何者為unit-dose packaging？①blister packs ②aerosol packs ③strip packs ④dropper bottles for ear",
    "o": [
     "①②③④",
     "僅①③",

@@ -1012,7 +1012,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "正常人下列何種物質的腎血漿清除率（renal plasma clearance）小於腎絲球過濾速率（glomerular filtrationrate）？",
+   "q": "正常人下列何種物質的腎血漿清除率（renal plasma clearance）小於腎絲球過濾速率（glomerular filtration rate）？",
    "o": [
     "菊糖（inulin）",
     "尿素（urea）",

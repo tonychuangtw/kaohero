@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Der auf der Insel Lanyu (Orchideeninsel, 蘭嶼) ＿＿＿ Yami-Stamm der Ureinwohner ist berühmt fürseine schönen Topfarbeiten und Webarbeiten.",
+   "q": "Der auf der Insel Lanyu (Orchideeninsel, 蘭嶼) ＿＿＿ Yami-Stamm der Ureinwohner ist berühmt für seine schönen Topfarbeiten und Webarbeiten.",
    "o": [
     "leben",
     "belebt",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "interessieren Sie sich?Ich interessiere mich für Tanzen.",
+   "q": "interessieren Sie sich? Ich interessiere mich für Tanzen.",
    "o": [
     "Was",
     "Wofür",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Jeder Reiseveranstalter muss eine Versicherung gegen Zahlungsunfähigkeit ＿＿＿ haben. Damit ist essicher, dass der Kunde keine finanziellen Nachteile haben, wenn das Reisebüro schließen muss.",
+   "q": "Jeder Reiseveranstalter muss eine Versicherung gegen Zahlungsunfähigkeit ＿＿＿ haben. Damit ist es sicher, dass der Kunde keine finanziellen Nachteile haben, wenn das Reisebüro schließen muss.",
    "o": [
     "stattfinden",
     "abschließen",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Aus einer Umfrage eines Instituts für Demoskopie geht hervor: Für immer mehr Deutsche liegt der Sinn desLebens im Glücklichsein. Das bedeutet, immer mehr Deutsche glauben, der Sinn des Lebens liegt darin,",
+   "q": "Aus einer Umfrage eines Instituts für Demoskopie geht hervor: Für immer mehr Deutsche liegt der Sinn des Lebens im Glücklichsein. Das bedeutet, immer mehr Deutsche glauben, der Sinn des Lebens liegt darin,",
    "o": [
     "ob man glücklicherweise vor anderen gehen kann.",
     "ob man glücklicherweise etwas fragen darf.",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Er ist vor kurzem in die Stadt umgezogen. Erst nach einer Woche ist er imstande, sich allein in der Stadtzurechtzufinden. Das heißt:",
+   "q": "Er ist vor kurzem in die Stadt umgezogen. Erst nach einer Woche ist er imstande, sich allein in der Stadt zurechtzufinden. Das heißt:",
    "o": [
     "Er hat früher in der Stadt gewohnt.",
     "Er fühlte sich sehr wohl in der Stadt.",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A: Wir möchten für drei Tage in die Berge fahren.B: Wissen Sie schon, ＿＿＿ Sie möchten?",
+   "q": "A: Wir möchten für drei Tage in die Berge fahren. B: Wissen Sie schon, ＿＿＿ Sie möchten?",
    "o": [
     "warum",
     "ob",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A: Warum kommst du nicht mit ins Theater?B: Oh! Das Problem besteht ＿＿＿ , dass an dem Tag alle Karten schon ausverkauft sind.",
+   "q": "A: Warum kommst du nicht mit ins Theater? B: Oh! Das Problem besteht ＿＿＿ , dass an dem Tag alle Karten schon ausverkauft sind.",
    "o": [
     "darauf",
     "daraus",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A: Wie findest du Karl?B: Was soll ich sagen? Karl ist ＿＿＿ nicht dumm, ＿＿＿ leider zu jung für mich.",
+   "q": "A: Wie findest du Karl? B: Was soll ich sagen? Karl ist ＿＿＿ nicht dumm, ＿＿＿ leider zu jung für mich.",
    "o": [
     "zwar, aber",
     "entweder, oder",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "A: Gehst du nicht ins Konzert?B: ＿＿＿ , ich mag Musik.",
+   "q": "A: Gehst du nicht ins Konzert? B: ＿＿＿ , ich mag Musik.",
    "o": [
     "Ja",
     "Nie",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Bei dieser Gelegenheit möchte ich mich ＿＿＿ noch einmal herzlich dafür bedanken, dass du mir dieseStelle angeboten hast.",
+   "q": "Bei dieser Gelegenheit möchte ich mich ＿＿＿ noch einmal herzlich dafür bedanken, dass du mir diese Stelle angeboten hast.",
    "o": [
     "bei dir",
     "mit Ihnen",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Seit drei Monaten reise ich durch Europa und ich habe schon viel gesehen. Am ＿＿＿ hat mir bis jetztDeutschland gefallen.",
+   "q": "Seit drei Monaten reise ich durch Europa und ich habe schon viel gesehen. Am ＿＿＿ hat mir bis jetzt Deutschland gefallen.",
    "o": [
     "besten",
     "schönsten",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A: Kennen Sie die Firma BASF? ＿＿＿ Produkte stellt sie her?B: Arzneimittel.",
+   "q": "A: Kennen Sie die Firma BASF? ＿＿＿ Produkte stellt sie her? B: Arzneimittel.",
    "o": [
     "Welchen",
     "Was für eine",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A: Julia, denk bitte an deinen Termin mit Herrn Wagner um 16 Uhr.B: Danke, dass du mich ＿＿＿ erinnerst. Das habe ich wirklich vergessen.",
+   "q": "A: Julia, denk bitte an deinen Termin mit Herrn Wagner um 16 Uhr. B: Danke, dass du mich ＿＿＿ erinnerst. Das habe ich wirklich vergessen.",
    "o": [
     "daran",
     "damit",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "A: Es tut mir leid, hier im Museum ＿＿＿ Sie leise sein.B: Oh, Entschuldigung!",
+   "q": "A: Es tut mir leid, hier im Museum ＿＿＿ Sie leise sein. B: Oh, Entschuldigung!",
    "o": [
     "dürfen",
     "müssen",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "Auf der Frankfurter Buchmesse ist die Digitalisierung von Büchern als ein Hauptthema besondersdiskutiert, weil",
+   "q": "Auf der Frankfurter Buchmesse ist die Digitalisierung von Büchern als ein Hauptthema besonders diskutiert, weil",
    "o": [
     "Schriftsteller in Zukunft ihre Bücher durch Crowdfunding finanzieren sollen.",
     "Deutschland den gleichen Weg wie die USA nehmen soll.",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Manche Leute sind davon überzeugt, dass die kleinen Kuchen wegen ＿＿＿ zum Verkaufsschlagergeworden sind.",
+   "q": "Manche Leute sind davon überzeugt, dass die kleinen Kuchen wegen ＿＿＿ zum Verkaufsschlager geworden sind.",
    "o": [
     "des besonderen Geschmacks",
     "der Stadtverwaltung",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Mit Blick auf einen Anteil an einem so lukrativen Markt haben viele alteingesessene Bäckereien undKonditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neueGeschäfte. Das bedeutet, dass",
+   "q": "Mit Blick auf einen Anteil an einem so lukrativen Markt haben viele alteingesessene Bäckereien und Konditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neue Geschäfte. Das bedeutet, dass",
    "o": [
     "man damit bekannt werden kann.",
     "man damit viel Geld verdienen kann.",

@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "世界衛生組織於 2021 年修訂之評估「嬰幼兒餵食指標（Indicators for infant and young child feedingpractices）」不包括下列何項？",
+   "q": "世界衛生組織於 2021 年修訂之評估「嬰幼兒餵食指標（Indicators for infant and young child feeding practices）」不包括下列何項？",
    "o": [
     "6 到 8 個月大嬰幼兒開始餵食副食品的比例",
     "6 到 23 個月大嬰幼兒最低用餐頻率",

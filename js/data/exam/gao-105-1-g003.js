@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['gao-105-1-g003'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "1990 年代是「新績效預算制度」（New Performance-Based Budgeting）或稱「企業化預算制度」（EntrepreneurialBudgeting）的年代，這一波的預算改革雖擷取部分績效預算制度與設計計畫預算制度的概念與作法，但仍有相當的差異。下列何者為新績效預算制度的特色？",
+   "q": "1990 年代是「新績效預算制度」（New Performance-Based Budgeting）或稱「企業化預算制度」（Entrepreneurial Budgeting）的年代，這一波的預算改革雖擷取部分績效預算制度與設計計畫預算制度的概念與作法，但仍有相當的差異。下列何者為新績效預算制度的特色？",
    "o": [
     "關注施政的成果（results）",
     "關注行政部門的投入（inputs）",

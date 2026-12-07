@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent2'] = {
    "type": "single",
    "q": "關於惡性混合瘤（malignant mixed tumor）的敘述，下列何者錯誤？",
    "o": [
-    "外生多形性腺癌（carcinoma ex pleomorphic adenoma）常呈現分化良好的腺癌（well-differentiatedadenocarcinoma）",
+    "外生多形性腺癌（carcinoma ex pleomorphic adenoma）常呈現分化良好的腺癌（well-differentiated adenocarcinoma）",
     "癌肉瘤（carcinosarcoma）之肉瘤（sarcoma）部分，常較上皮癌（carcinoma）部分為多",
     "轉移性混合瘤（metastasizing mixed tumor）具有與良性混合瘤相同之病理表徵，且最易轉移至骨骼或肺臟",
     "主要治療方式為手術切除"
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "口腔的鱗狀上皮乳頭瘤（squamous papilloma）和上呼吸道的再發性呼吸道乳頭瘤病（recurrent respiratorypapillomatosis）兩者都和人類乳頭瘤病毒（HPV）那幾型有關？",
+   "q": "口腔的鱗狀上皮乳頭瘤（squamous papilloma）和上呼吸道的再發性呼吸道乳頭瘤病（recurrent respiratory papillomatosis）兩者都和人類乳頭瘤病毒（HPV）那幾型有關？",
    "o": [
     "HPV types 1、4",
     "HPV types 16、18",

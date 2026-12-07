@@ -781,7 +781,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent3'] = {
    "type": "single",
    "q": "有關牙齦（gingiva）之敘述，下列何者錯誤？",
    "o": [
-    "游離（free）牙齦和附連（attached）牙齦都是屬於上皮角化的咀嚼性黏膜（masticatorymucosa）",
+    "游離（free）牙齦和附連（attached）牙齦都是屬於上皮角化的咀嚼性黏膜（masticatory mucosa）",
     "游離（free）牙齦和附連（attached）牙齦是以游離牙齦溝（free gingival groove）為界，其相對位置是齒槽嵴尖（alveolar crest）",
     "上皮角化的咀嚼性黏膜（masticatory mucosa）和未角化的口腔黏膜（oral mucosa）是以mucogingival junction為界",
     "牙齒完整萌發後初期，游離牙齦的邊緣（free gingival margin）約在牙骨質牙釉質交界（cemento-enamel junction）上1.5～2 mm"
@@ -835,7 +835,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent3'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "根據McGuire 1991年牙周疾病預後的分類，大臼齒有grade I到II的根叉侵犯（furcationinvolvement），伴隨有牙齒動搖的現象，為不易清潔的區域。則應將此顆牙的預後歸為何者較適當？",
+   "q": "根據McGuire 1991年牙周疾病預後的分類，大臼齒有grade I到II的根叉侵犯（furcation involvement），伴隨有牙齒動搖的現象，為不易清潔的區域。則應將此顆牙的預後歸為何者較適當？",
    "o": [
     "Fair prognosis",
     "Poor prognosis",

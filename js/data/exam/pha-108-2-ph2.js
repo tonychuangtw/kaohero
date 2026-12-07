@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "有關 molar absorptivity（ε）之敘述，下列何者錯誤？（A: absorbance; b: path length, cm; c, concentration,mole/L）",
+   "q": "有關 molar absorptivity（ε）之敘述，下列何者錯誤？（A: absorbance; b: path length, cm; c, concentration, mole/L）",
    "o": [
     "A＝εbc",
     "ε值會隨著藥物濃度不同而改變",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列三種化合物a:CH₃CH₂CH₂CH₃；b:CH₃CH₂CH₂CHO；c:CH₃CH₂CH₂COOH以矽膠管柱（silica gelcolumn）配合適當溶媒進行分離，其滯留時間（tR）值關係為何？",
+   "q": "下列三種化合物a:CH₃CH₂CH₂CH₃；b:CH₃CH₂CH₂CHO；c:CH₃CH₂CH₂COOH以矽膠管柱（silica gel column）配合適當溶媒進行分離，其滯留時間（tR）值關係為何？",
    "o": [
     "a＞b＞c",
     "b＞a＞c",

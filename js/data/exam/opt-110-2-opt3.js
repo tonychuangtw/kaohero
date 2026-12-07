@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "調節檢查中發現患者的虛性相對調節（negative relative accommodation）數值低於期待值，與下列何種視覺異常可能較相關？①聚合過度（convergence excess） ②聚合不足（convergence insufficiency） ③調節過度（accommodation excess） ④調節不足（accommodation insufficiency） ⑤調節不靈敏（accommodationinfacility）",
+   "q": "調節檢查中發現患者的虛性相對調節（negative relative accommodation）數值低於期待值，與下列何種視覺異常可能較相關？①聚合過度（convergence excess） ②聚合不足（convergence insufficiency） ③調節過度（accommodation excess） ④調節不足（accommodation insufficiency） ⑤調節不靈敏（accommodation infacility）",
    "o": [
     "①③",
     "①③⑤",
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "將+3.00 DS 凸透鏡放置於正視眼眼前，測得調節近點為眼前 10 cm，此眼之調節幅度（accommodativeamplitude）為多少？",
+   "q": "將+3.00 DS 凸透鏡放置於正視眼眼前，測得調節近點為眼前 10 cm，此眼之調節幅度（accommodative amplitude）為多少？",
    "o": [
     "3D",
     "7D",
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列何者比較可能有正常之 AC/A 值？①內聚力過度（convergence excess） ②開散力不足（divergenceinsufficiency） ③基本內隱斜位（basic esophoria） ④融像聚散功能不良（fusional vergence dysfunction）",
+   "q": "下列何者比較可能有正常之 AC/A 值？①內聚力過度（convergence excess） ②開散力不足（divergence insufficiency） ③基本內隱斜位（basic esophoria） ④融像聚散功能不良（fusional vergence dysfunction）",
    "o": [
     "①②",
     "③④",

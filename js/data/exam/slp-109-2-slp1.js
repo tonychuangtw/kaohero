@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下 列 那些 肌肉 作用 會 造成 軟 顎下 降？ ① levator veli palatini ② musculus uvulae ③ tensor velipalatini ④palatoglossus ⑤palatopharyngeus",
+   "q": "下 列 那些 肌肉 作用 會 造成 軟 顎下 降？ ① levator veli palatini ② musculus uvulae ③ tensor veli palatini ④palatoglossus ⑤palatopharyngeus",
    "o": [
     "①②",
     "④⑤",

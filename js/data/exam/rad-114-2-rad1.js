@@ -914,7 +914,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "p53 變異與下列那些癌症印記（hallmarks of cancer）有明確的相關性？①逃避生長抑制訊號（evasion ofgrowth suppressors） ②改變細胞代謝（altered cellular metabolism） ③逃避細胞死亡（evasion ofcell death） ④維持血管生成（sustained angiogenesis）",
+   "q": "p53 變異與下列那些癌症印記（hallmarks of cancer）有明確的相關性？①逃避生長抑制訊號（evasion of growth suppressors） ②改變細胞代謝（altered cellular metabolism） ③逃避細胞死亡（evasion of cell death） ④維持血管生成（sustained angiogenesis）",
    "o": [
     "僅①③",
     "僅①②④",
@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad1'] = {
    "q": "下列關於瓣膜性心臟病（valvular heart disease）的敘述，何者最正確？",
    "o": [
     "主動脈瓣狹窄（aortic stenosis）最常見的原因是主動脈瓣發生黏液狀變性（myxomatous degeneration）而增厚，導致狹窄發生",
-    "後天性二尖瓣狹窄（acquired mitral stenosis）最常見的原因是風濕性心臟病（rheumatic heartdisease）",
+    "後天性二尖瓣狹窄（acquired mitral stenosis）最常見的原因是風濕性心臟病（rheumatic heart disease）",
     "風濕病小體（Aschoff bodies）是風濕性心臟病的典型變化，指的是瓣膜邊緣突起的贅疣（vegetation）",
     "感染性心內膜炎（infective endocarditis）也會造成瓣膜的感染，最常見的致病病原體是病毒（virus）"
    ],

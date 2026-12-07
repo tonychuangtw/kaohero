@@ -107,7 +107,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt4'] = {
    "o": [
     "Dectin-1及CR1（complement receptor 1）屬於C-type lectin的吞噬細胞表面接受體，能夠辨識包含黴菌、細菌及病毒等病原體脂表面抗原成分",
     "MARCO（macrophage receptor with a collagenous structure）為scavenger receptors的成員，具有fibronectin-like domain之三聚體構造特徵",
-    "巨噬細胞表面接受體CD36能夠辨識病原體表面許多抗原性成分，但是並不包含長鏈脂肪酸（long-chainfatty acids）",
+    "巨噬細胞表面接受體CD36能夠辨識病原體表面許多抗原性成分，但是並不包含長鏈脂肪酸（long-chain fatty acids）",
     "fMLF（formyl Met-Leu-Phe）receptor與C5a receptor屬於G-protein-coupled receptors之成員，能夠辨識病原體表面抗原成分，促進殺菌能力"
    ],
    "a": 3,
@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列那些病毒在市面上同時有去活性疫苗（inactivated vaccine）及活性減毒疫苗（attenuatedvaccine）兩種型式疫苗可供使用？①B型肝炎病毒 ②小兒麻痺病毒 ③流感病毒 ④德國麻疹病毒",
+   "q": "下列那些病毒在市面上同時有去活性疫苗（inactivated vaccine）及活性減毒疫苗（attenuated vaccine）兩種型式疫苗可供使用？①B型肝炎病毒 ②小兒麻痺病毒 ③流感病毒 ④德國麻疹病毒",
    "o": [
     "①②",
     "②③",

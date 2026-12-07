@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "勞等人（Law et al.）所發展的「加拿大職能表現評量（Canadian OccupationalPerformance Measure）」最主要是評估職能參考架構（occupational frame of reference）中那一個層次的職能表現？",
+   "q": "勞等人（Law et al.）所發展的「加拿大職能表現評量（Canadian Occupational Performance Measure）」最主要是評估職能參考架構（occupational frame of reference）中那一個層次的職能表現？",
    "o": [
     "參與（participation）",
     "複合工作表現（complex task performance）",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "「獲得參考架構」最常用到的兩個職能治療正規工具（legitimate tool）為何？ ①意識的運用自我（conscious use of self） ②活動（activities） ③教與學的過程（teaching-learningprocess） ④非人環境（nonhuman environment）",
+   "q": "「獲得參考架構」最常用到的兩個職能治療正規工具（legitimate tool）為何？ ①意識的運用自我（conscious use of self） ②活動（activities） ③教與學的過程（teaching-learning process） ④非人環境（nonhuman environment）",
    "o": [
     "①②",
     "②③",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "希望孩童永久學得一項行為，且此行為不易消除，應使用下列何種增強程序（schedules ofreinforcement）？",
+   "q": "希望孩童永久學得一項行為，且此行為不易消除，應使用下列何種增強程序（schedules of reinforcement）？",
    "o": [
     "持續增強",
     "部分增強",
@@ -543,7 +543,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot5'] = {
    "o": [
     "皮巴迪動作發展量表（Peabody Developmental Motor Scales）",
     "動作及處理技巧評量（Assessment of Motor and Process Skills）",
-    "視覺動作整合發展測驗（The Berry-Butenica Developmental Test of Visual MotorIntegration）",
+    "視覺動作整合發展測驗（The Berry-Butenica Developmental Test of Visual Motor Integration）",
     "視知覺技巧測驗（Test of Visual Perceptual Skills）"
    ],
    "a": 1,

@@ -403,7 +403,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "3.承上題，若此患者之腫瘤為2.2 cm，腫瘤侵犯深度0.4 cm，並無侵犯到舌外在肌（tongue extrinsicmuscles），同側頸部有一個1 cm大小的轉移淋巴結，無淋巴結外侵犯（extra-nodal extension），無已知遠端轉移，則此病患之TNM分期為何？",
+   "q": "3.承上題，若此患者之腫瘤為2.2 cm，腫瘤侵犯深度0.4 cm，並無侵犯到舌外在肌（tongue extrinsic muscles），同側頸部有一個1 cm大小的轉移淋巴結，無淋巴結外侵犯（extra-nodal extension），無已知遠端轉移，則此病患之TNM分期為何？",
    "o": [
     "Stage I",
     "Stage II",

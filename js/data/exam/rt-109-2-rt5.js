@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt5'] = {
    "type": "single",
    "q": "有關慢性阻塞性肺病病人居家使用氧氣治療之敘述，下列何者錯誤？",
    "o": [
-    "慢性阻塞性肺病病人休息狀態時，吸空氣的 PaO₂≦55 mm Hg 需持續使用氧氣治療（continuous oxygentherapy）",
+    "慢性阻塞性肺病病人休息狀態時，吸空氣的 PaO₂≦55 mm Hg 需持續使用氧氣治療（continuous oxygen therapy）",
     "併有肺心症的慢性阻塞性肺病病人休息狀態吸空氣的 PaO₂ 56～59 mm Hg時，需持續使用氧氣治療",
     "運動時PaO₂≦55 mm Hg之慢性阻塞性肺病病人，必須於運動時使用氧氣",
     "重度慢性阻塞性肺病病人只於睡覺時使用氧氣，即可降低因慢性阻塞性肺病而死亡之機率"
@@ -311,7 +311,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "敗血性休克患者之典型血行動力學，有關central venous pressure（CVP）、cardiac output（CO）及systemicvascular resistance（SVR）之變化，下列敘述何者正確？",
+   "q": "敗血性休克患者之典型血行動力學，有關central venous pressure（CVP）、cardiac output（CO）及systemic vascular resistance（SVR）之變化，下列敘述何者正確？",
    "o": [
     "低 CVP／低 CO／低 SVR",
     "低 CVP／低 CO／高 SVR",

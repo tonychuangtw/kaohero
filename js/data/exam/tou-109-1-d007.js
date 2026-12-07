@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Der Taroko Nationalpark besteht hauptsächlich ＿＿＿ einer beeindruckenden Schlucht mittürkisfarbenem Fluss.",
+   "q": "Der Taroko Nationalpark besteht hauptsächlich ＿＿＿ einer beeindruckenden Schlucht mit türkisfarbenem Fluss.",
    "o": [
     "von",
     "nach",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Hotelrezeption: Was kann ich Ihnen helfen?Der Kunde: Ich möchte ein Doppelzimmer ＿＿＿ .",
+   "q": "Hotelrezeption: Was kann ich Ihnen helfen? Der Kunde: Ich möchte ein Doppelzimmer ＿＿＿ .",
    "o": [
     "mieten",
     "reservieren",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Herr Müller: Peter, in Nordtaiwan ist es ja nasskalt. Ich habe so Kopfschmerzen. Ich glaube, dassich erkältet bin.Der Reiseleiter: Oje, ich fahre Sie gleich ＿＿＿ .",
+   "q": "Herr Müller: Peter, in Nordtaiwan ist es ja nasskalt. Ich habe so Kopfschmerzen. Ich glaube, dass ich erkältet bin.Der Reiseleiter: Oje, ich fahre Sie gleich ＿＿＿ .",
    "o": [
     "ins Bett",
     "zum Arzt",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Die Jacke gefällt Kerstin sehr. Aber sie ist unschlüssig. Die Verkäuferin sagt: “Sie können siegern ＿＿＿ .”",
+   "q": "Die Jacke gefällt Kerstin sehr. Aber sie ist unschlüssig. Die Verkäuferin sagt: “Sie können sie gern ＿＿＿ .”",
    "o": [
     "ausprobieren",
     "probieren",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Die Jacke steht Kerstin sehr gut. Sie möchte die kaufen, und zwar güngstig.Sie fragt die Verkäuferin: “ Bekomme ich dafür ＿＿＿ ?”Die Verkäuferin: “ Ja, 20%.”",
+   "q": "Die Jacke steht Kerstin sehr gut. Sie möchte die kaufen, und zwar güngstig. Sie fragt die Verkäuferin: “ Bekomme ich dafür ＿＿＿ ?”Die Verkäuferin: “ Ja, 20%.”",
    "o": [
     "einen Geschenk",
     "eine Fahrkarte",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Man möchte in einem Hotel übernachten. Was muss man zuerst bei der Ankunft an der Rezeptiondes Hotels zeigen?",
+   "q": "Man möchte in einem Hotel übernachten. Was muss man zuerst bei der Ankunft an der Rezeption des Hotels zeigen?",
    "o": [
     "Führerschein",
     "Reservierungsbestätigung",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Ein Gast beschwert sich ＿＿＿ der Bedienung: “ Entschuldigung, aber die Suppe ist leider vielzu salzig.”",
+   "q": "Ein Gast beschwert sich ＿＿＿ der Bedienung: “ Entschuldigung, aber die Suppe ist leider viel zu salzig.”",
    "o": [
     "zu",
     "durch",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "In Taiwan gibt es überall “ ＿＿＿ - Restaurants.”Es ist sehr praktisch, dass man einfach dasgewünschte Essen bestellt und es ruhig zu Hause oder im Büro genießt.",
+   "q": "In Taiwan gibt es überall “ ＿＿＿ - Restaurants.”Es ist sehr praktisch, dass man einfach das gewünschte Essen bestellt und es ruhig zu Hause oder im Büro genießt.",
    "o": [
     "Kostenlose",
     "Zum Mitnehmen",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Mutter: Julian, als du 5 Jahre alt war, bist du mit uns nach Taiwan in Urlaub geflogen.Julian: ＿＿＿ kann ich mich gar nicht mehr erinnern.",
+   "q": "Mutter: Julian, als du 5 Jahre alt war, bist du mit uns nach Taiwan in Urlaub geflogen. Julian: ＿＿＿ kann ich mich gar nicht mehr erinnern.",
    "o": [
     "Darauf",
     "Dafür",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Herr Ueding möchte gern die Kultur der taiwanischen Ureinwohner kennenlernen. Sein Freundschlägt ihm vor: “ Du sollst unbedingt ＿＿＿ die Ostküste fahren.”",
+   "q": "Herr Ueding möchte gern die Kultur der taiwanischen Ureinwohner kennenlernen. Sein Freund schlägt ihm vor: “ Du sollst unbedingt ＿＿＿ die Ostküste fahren.”",
    "o": [
     "an",
     "auf",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Herr Richter hat eine Kaffeemaschine für seinen Freund in Taiwan mitgebracht. Er ist nicht sicher,ob er dafür ＿＿＿ bezahlen muss.",
+   "q": "Herr Richter hat eine Kaffeemaschine für seinen Freund in Taiwan mitgebracht. Er ist nicht sicher, ob er dafür ＿＿＿ bezahlen muss.",
    "o": [
     "Zinsen",
     "Zoll",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Julia und Kerstin möchten ein paar Tage in Berlin verbringen und suchen eineÜbernachtungsmöglichkeit. Welchen Link klicken sie an?",
+   "q": "Julia und Kerstin möchten ein paar Tage in Berlin verbringen und suchen eine Übernachtungsmöglichkeit. Welchen Link klicken sie an?",
    "o": [
     "Touristische Informationen & Service",
     "Städtetouren",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Entschuldigen Sie, wir stehen jetzt auf der Autobahn im ＿＿＿ und kommen etwa eine halbeStunde zu spät.",
+   "q": "Entschuldigen Sie, wir stehen jetzt auf der Autobahn im ＿＿＿ und kommen etwa eine halbe Stunde zu spät.",
    "o": [
     "Weg",
     "Stau",
@@ -691,12 +691,12 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Bei vielen Billigfliegern werden die Maße und das Gewicht des Handgepäcks streng kontrolliert.Welche Aussage ist richtig?",
+   "q": "Bei vielen Billigfliegern werden die Maße und das Gewicht des Handgepäcks streng kontrolliert. Welche Aussage ist richtig?",
    "o": [
-    "Bei vielen Billigfliegern wird entweder die Maße oder das Gewicht des Handgepäcks strengkontrolliert.",
-    "Bei vielen Billigfliegern wird entweder die Maße oder das Gewicht des Handgepäcks strengkontrolliert.",
-    "Bei vielen Billigfliegern werden sowohl die Maße als auch das Gewicht des Handgepäcksstreng kontrolliert.",
-    "Bei vielen Billigfliegern wird nicht die Maße, sondern das Gewicht des Handgepäcks strengkontrolliert."
+    "Bei vielen Billigfliegern wird entweder die Maße oder das Gewicht des Handgepäcks streng kontrolliert.",
+    "Bei vielen Billigfliegern wird entweder die Maße oder das Gewicht des Handgepäcks streng kontrolliert.",
+    "Bei vielen Billigfliegern werden sowohl die Maße als auch das Gewicht des Handgepäcks streng kontrolliert.",
+    "Bei vielen Billigfliegern wird nicht die Maße, sondern das Gewicht des Handgepäcks streng kontrolliert."
    ],
    "a": 2,
    "exp": "✅ (C) 原句主詞是 die Maße und das Gewicht（尺寸與重量兩者），改寫要用 sowohl … als auch 表「兩者皆」。\n❌ (A) entweder … oder 是二擇一，與原句「兩項都查」不符，動詞也應隨之改變。\n❌ (B) 本選項文字與 (A) 完全相同（試卷重複），同樣錯在二擇一的語意。\n❌ (D) nicht …, sondern … 否定尺寸只留重量，與原句兩者並列矛盾。\n📚 出處：雙連接詞 sowohl … als auch／entweder … oder"
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Sie können U-Bahn-Fahrkarten am Automaten an allen U-Bahn-Stationen erwerben. Oder Siekönnen auch eine Easycard, eine ＿＿＿ Chipkarte, kaufen.",
+   "q": "Sie können U-Bahn-Fahrkarten am Automaten an allen U-Bahn-Stationen erwerben. Oder Sie können auch eine Easycard, eine ＿＿＿ Chipkarte, kaufen.",
    "o": [
     "wiederaufladbare",
     "wiederkehrende",
@@ -761,9 +761,9 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Die Hoteleigenen Parkplätze hinter unserem Haus stehen nur unseren Hotelgästen kostenlos zurVerfügung. Welche Aussage ist richtig?",
+   "q": "Die Hoteleigenen Parkplätze hinter unserem Haus stehen nur unseren Hotelgästen kostenlos zur Verfügung. Welche Aussage ist richtig?",
    "o": [
-    "Für unsere Gäste ist das Abstellen von Pkw auf den Hotelparkflächen gegen geringe Gebührgestattet.",
+    "Für unsere Gäste ist das Abstellen von Pkw auf den Hotelparkflächen gegen geringe Gebühr gestattet.",
     "Unsere Hotelgäste können unsere Parkplätze gratis benutzen.",
     "Bei uns gibt es kostenpflichtige Parkplätze für unsere Hotelgäste.",
     "Unsere Hotelgäste können kostenlos in der Tiefgarage parken."
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Gehen Sie immer geradeaus die Bahnhofstraße ＿＿＿ bis zur Kreuzung, dann links in dieMuseumsstraße.",
+   "q": "Gehen Sie immer geradeaus die Bahnhofstraße ＿＿＿ bis zur Kreuzung, dann links in die Museumsstraße.",
    "o": [
     "gegenüber",
     "vorbei",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ habt ihr euch den ganzen Abend unterhalten? B: Über die Lungenentzündung und denMundschutz.",
+   "q": "A: ＿＿＿ habt ihr euch den ganzen Abend unterhalten? B: Über die Lungenentzündung und den Mundschutz.",
    "o": [
     "Wovon",
     "Wofür",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Die Pension liegt in einer sehr zentralen ＿＿＿ , nur 10 Gehminuten vom Taipeh Hauptbahnhofentfernt.",
+   "q": "Die Pension liegt in einer sehr zentralen ＿＿＿ , nur 10 Gehminuten vom Taipeh Hauptbahnhof entfernt.",
    "o": [
     "Situation",
     "Atmosphäre",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Vor dem Urlaub in Taiwan haben die Touristen schon eine Auslandsreisekrankenversicherung inDeutschland ＿＿＿ .",
+   "q": "Vor dem Urlaub in Taiwan haben die Touristen schon eine Auslandsreisekrankenversicherung in Deutschland ＿＿＿ .",
    "o": [
     "verschlossen",
     "abgeschlossen",
@@ -1046,10 +1046,10 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "type": "single",
    "q": "Welche Aussage ist richtig?",
    "o": [
-    "Die Tao-Minderheit ist die kleinste Volksgruppe von Taiwan. Die streitsüchtigen Tao bewahrenund pflegen ihre Sitten und Bräuche.",
-    "Die Orchideeninsel ist die Heimat der Tao. Dort gibt es sechs Dörfer, wo man traditionelleSteinhäuser besichtigen kann.",
-    "Lanyu liegt im Pazifik. Das symbolkräftige Boot wird in Handarbeit hergestellt und ist derwichtigste Besitz eines Tao-Manns.",
-    "Die Orchideeninsel hat ihren Namen von den dort wachsenden Blumen. Wegen des tropischenKlimas ist die Insel für den Reisanbau geeignet."
+    "Die Tao-Minderheit ist die kleinste Volksgruppe von Taiwan. Die streitsüchtigen Tao bewahren und pflegen ihre Sitten und Bräuche.",
+    "Die Orchideeninsel ist die Heimat der Tao. Dort gibt es sechs Dörfer, wo man traditionelle Steinhäuser besichtigen kann.",
+    "Lanyu liegt im Pazifik. Das symbolkräftige Boot wird in Handarbeit hergestellt und ist der wichtigste Besitz eines Tao-Manns.",
+    "Die Orchideeninsel hat ihren Namen von den dort wachsenden Blumen. Wegen des tropischen Klimas ist die Insel für den Reisanbau geeignet."
    ],
    "a": 2,
    "exp": "✅ (C) 文中說蘭嶼是太平洋上的火山島，達悟男子最珍貴的財產是手工打造、帶紅黑圖騰的白色拼板舟，三項細節都與原文相符。\n❌ (A) 原文說達悟人固守傳統，並以協商化解爭端，並未說他們「好爭吵（streitsüchtig）」。\n❌ (B) 原文明說六個海岸村落中「只有兩個村」還能看到傳統石屋，不是六村都可參觀。\n❌ (D) 原文說島民以漁撈、種植芋頭與養豬為生，未提及適合種稻。\n📚 出處：閱讀理解：Lanyu 短文細節比對",

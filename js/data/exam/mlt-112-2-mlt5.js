@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "某癌症病人的血液與腫瘤組織的DNA以PCR放大一個microsatellite repeat locus的片段。其PCR產物經由DNAsequencer及Genescan分析後的結果如圖示。此病人的腫瘤DNA最可能具有下列何種特性？",
+   "q": "某癌症病人的血液與腫瘤組織的DNA以PCR放大一個microsatellite repeat locus的片段。其PCR產物經由DNA sequencer及Genescan分析後的結果如圖示。此病人的腫瘤DNA最可能具有下列何種特性？",
    "o": [
     "gene mutation",
     "chromosome duplication",

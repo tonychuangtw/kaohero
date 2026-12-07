@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent6'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "使用全口18-系統的edgewise矯正器治療咬合不正，下列何者是最不適合的初始排齊（initialalignment）超彈性鎳鈦（nickel-titanium）矯正弓線？",
+   "q": "使用全口18-系統的edgewise矯正器治療咬合不正，下列何者是最不適合的初始排齊（initial alignment）超彈性鎳鈦（nickel-titanium）矯正弓線？",
    "o": [
     "18 mil（0.018 inch）",
     "16 mil（0.016 inch）",
@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "根據世界衛生組織（WHO）2013年出版的口腔健康調查基本方法（Oral health surveys, basicmethods）第五版標準，下圖箭頭所指的牙齒，其牙齒狀況應記錄為何？",
+   "q": "根據世界衛生組織（WHO）2013年出版的口腔健康調查基本方法（Oral health surveys, basic methods）第五版標準，下圖箭頭所指的牙齒，其牙齒狀況應記錄為何？",
    "o": [
     "健康（sound）",
     "齲蝕（caries）",

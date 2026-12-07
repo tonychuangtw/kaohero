@@ -1065,7 +1065,7 @@ window.APP_EXAM_PAPERS['vet-108-2-vet5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列有關肺囊蟲（Pneumocystis）之敘述，何者正確？①是一種酵母菌 ②是一種原蟲 ③Pneumocystiscarinii可同時感染免疫缺陷與具免疫能力的大鼠，且均會引起肺臟組織病變 ④感染Pneumocystis carinii的免疫缺陷大鼠，常應用為免疫缺陷病人Pneumocystis jirocevii肺炎的動物模式",
+   "q": "下列有關肺囊蟲（Pneumocystis）之敘述，何者正確？①是一種酵母菌 ②是一種原蟲 ③Pneumocystis carinii可同時感染免疫缺陷與具免疫能力的大鼠，且均會引起肺臟組織病變 ④感染Pneumocystis carinii的免疫缺陷大鼠，常應用為免疫缺陷病人Pneumocystis jirocevii肺炎的動物模式",
    "o": [
     "①③",
     "①④",

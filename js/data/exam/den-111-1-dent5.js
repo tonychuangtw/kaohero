@@ -35,7 +35,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    "type": "single",
    "q": "下顎單顎全口義齒（single complete denture）有時需利用彈性底墊（resilient liner）以降低基底（denture base）對牙床之壓力，下列關於彈性底墊的敘述何者正確？",
    "o": [
-    "矽膠底墊（silicon liner）較組織調理劑（tissue conditioner）性質不穩定且與壓克力樹脂床（acrylic denturebase）之黏著效果佳",
+    "矽膠底墊（silicon liner）較組織調理劑（tissue conditioner）性質不穩定且與壓克力樹脂床（acrylic denture base）之黏著效果佳",
     "彈性底墊會增加整體義齒基底床之強度",
     "彈性底墊較易滋生白色念珠菌（candida albicans），應建議患者就寢時將義齒浸泡於具抗菌效果的義齒清潔劑中",
     "彈性底墊其生物相容性（biocompatibility）與硬質壓克力樹脂床相似，可以放心長期使用"
@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "當依循平面咬合（monoplane occlusion）觀念，並選用零度牙製作全口義齒時，下列排牙前準備工作何者正確？①只需要上下顎的中心關係（centric relation）咬合紀錄 ②需要中心關係以及前突（protrusive）的咬合紀錄 ③可以僅使用簡單型咬合器（simple articulator） ④應使用半調節式咬合器（semiadjustablearticulator）",
+   "q": "當依循平面咬合（monoplane occlusion）觀念，並選用零度牙製作全口義齒時，下列排牙前準備工作何者正確？①只需要上下顎的中心關係（centric relation）咬合紀錄 ②需要中心關係以及前突（protrusive）的咬合紀錄 ③可以僅使用簡單型咬合器（simple articulator） ④應使用半調節式咬合器（semiadjustable articulator）",
    "o": [
     "①③",
     "①④",
@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "全口無牙患者會因為殘嵴吸收以及下顎習慣位置的改變，造成義齒整體的移動。關於下顎旋轉運動（rotarymovement）可能發生的現象，下列敘述何者錯誤？",
+   "q": "全口無牙患者會因為殘嵴吸收以及下顎習慣位置的改變，造成義齒整體的移動。關於下顎旋轉運動（rotary movement）可能發生的現象，下列敘述何者錯誤？",
    "o": [
     "不影響義齒中心關係咬合（centric relation occlusion）",
     "造成支持上顎義齒的結構組織改變",
@@ -599,10 +599,10 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    "type": "single",
    "q": "鑄造活動義齒支架（framework）使用的金屬、翻模的材料和灌出翻模的包埋材料會影響義齒支架的密合度，下列何項組合最佳？",
    "o": [
-    "低溫合金（lower-heat alloy）＋可逆性水凝膠（reversible hydrocolloid）＋石膏系包埋粉（gypsum-bondedinvestments）",
-    "低溫合金（lower-heat alloy）＋甘油基底膠體（glycerin-based colloid）＋磷酸系包埋粉（phosphate-bondedinvestments）",
-    "高溫合金（high-heat alloy）＋甘油基底膠體（glycerin-based colloid）＋石膏系包埋粉（gypsum-bondedinvestments）",
-    "高溫合金（high-heat alloy）＋可逆性水凝膠（reversible hydrocolloid）＋磷酸系包埋粉（phosphate-bondedinvestments）"
+    "低溫合金（lower-heat alloy）＋可逆性水凝膠（reversible hydrocolloid）＋石膏系包埋粉（gypsum-bonded investments）",
+    "低溫合金（lower-heat alloy）＋甘油基底膠體（glycerin-based colloid）＋磷酸系包埋粉（phosphate-bonded investments）",
+    "高溫合金（high-heat alloy）＋甘油基底膠體（glycerin-based colloid）＋石膏系包埋粉（gypsum-bonded investments）",
+    "高溫合金（high-heat alloy）＋可逆性水凝膠（reversible hydrocolloid）＋磷酸系包埋粉（phosphate-bonded investments）"
    ],
    "a": 0,
    "exp": "✅ (A) 低溫合金的鑄造收縮較小，搭配可逆性水膠體複製與石膏系包埋粉這組低膨脹的材料，收縮與膨脹恰好互相匹配，支架的密合度最好。\n❌ (B) 甘油基底膠體與磷酸系包埋粉的膨脹量對低溫合金而言過大。\n❌ (C) 高溫合金配上不耐高溫的石膏系包埋粉，包埋材會分解。\n❌ (D) 這個組合的膨脹補償與合金收縮不相稱。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（Casting the framework）。"
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "進行多顆固定義齒重建時，常需要進行選擇性咬合調整以去除咬合干擾，對於安格氏一級咬合（Angle's classI occlusion）患者，下列那個位置應避免修磨？",
+   "q": "進行多顆固定義齒重建時，常需要進行選擇性咬合調整以去除咬合干擾，對於安格氏一級咬合（Angle's class I occlusion）患者，下列那個位置應避免修磨？",
    "o": [
     "上顎後牙的頰側咬頭",
     "上顎後牙的邊緣嵴",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "頭頸部肌筋膜痛（myofascial pain）的症狀有那些？①口腔顏面的痠痛 ②咀嚼肌壓痛 ③主動張口（activeopening）小於 40 mm ④在運動範圍內有關節噪音（joint noise）",
+   "q": "頭頸部肌筋膜痛（myofascial pain）的症狀有那些？①口腔顏面的痠痛 ②咀嚼肌壓痛 ③主動張口（active opening）小於 40 mm ④在運動範圍內有關節噪音（joint noise）",
    "o": [
     "僅①②",
     "僅③④",

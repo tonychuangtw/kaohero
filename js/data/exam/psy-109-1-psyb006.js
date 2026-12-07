@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psyb006'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "關於 Meichenbaum（1985, 1986, 1993, 2003）所發展的壓力預防訓練（stress inoculation training,SIT），下列敘述何者正確？",
+   "q": "關於 Meichenbaum（1985, 1986, 1993, 2003）所發展的壓力預防訓練（stress inoculation training, SIT），下列敘述何者正確？",
    "o": [
     "對壓力情境的認知重構（cognitive restructuring）會發生在 SIT 的第一階段",
     "在 SIT 的應用與實現（follow-through）階段，會在團體中重覆練習壓力管理技術",

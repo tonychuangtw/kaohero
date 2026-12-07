@@ -148,7 +148,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "q": "關於間質性肺病變（interstitial lung disease），下列敘述何者錯誤？",
    "o": [
     "育齡女性若同時合併氣胸，應考慮 lymphangioleiomyomatosis（LAM）",
-    "respiratory bronchiolitis-associated interstitial lung disease（RB-ILD）以及pulmonary Langerhans cellhistiocytosis（PLCH）與抽菸相關",
+    "respiratory bronchiolitis-associated interstitial lung disease（RB-ILD）以及pulmonary Langerhans cell histiocytosis（PLCH）與抽菸相關",
     "間質性肺病變可以藉由定期胸部X光片追蹤，來判定疾病程度",
     "癌症化學治療有時也會引起間質性肺病變"
    ],
@@ -347,7 +347,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
     "SOFA score 10分以上病人的死亡率將上升到40%以上",
     "SOFA score可以區分病人的感染來源",
     "SOFA score 評估不包含意識評估",
-    "對於預測院內死亡率，傳統的SIRS（systemic inflammatory response syndrome）criteria反而比SOFAscore好"
+    "對於預測院內死亡率，傳統的SIRS（systemic inflammatory response syndrome）criteria反而比SOFA score好"
    ],
    "a": 0,
    "exp": "✅ (A) 傳統 SOFA 達 10 分以上代表多器官功能障礙嚴重，早期加護病房研究中的死亡率可超過四成。實際風險仍隨族群及分數趨勢而變。\n❌ (B) SOFA 衡量器官功能，無法定位感染來源。\n❌ (C) 神經系統項目以格拉斯哥昏迷指數評估意識。\n❌ (D) 在疑似感染的加護病房族群，SOFA 對院內死亡的區辨力優於 SIRS。\n📚 出處：[SOFA 序列評估與重症死亡率研究](https://pubmed.ncbi.nlm.nih.gov/11594901/)、[Sepsis-3 臨床指標驗證](https://jamanetwork.com/journals/jama/fullarticle/2492875)"
@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "type": "single",
    "q": "小豪為4歲男童，近一個月來有體重減輕、蒼白及輕微發燒至門診就診，經住院檢查後確診為急性淋巴性白血病（acute lymphoblastic leukemia，ALL），進行第一次化學治療，下列敘述何者正確？",
    "o": [
-    "小豪在接受治療後隔天尿量減少抽血發現尿酸值為9.5 mg/dL，應考慮腫瘤溶解症候群（tumor lysissyndrome）",
+    "小豪在接受治療後隔天尿量減少抽血發現尿酸值為9.5 mg/dL，應考慮腫瘤溶解症候群（tumor lysis syndrome）",
     "急性淋巴性白血病預後極差，5年存活率低於10%",
     "小豪應接受全身輻射照射治療（total body radiation）以加強化學治療的效果",
     "小豪在接受一週的治療後突然發高燒，經檢查發現白血球數為300/µL，此時如果無其他症狀可先予退燒再觀察"

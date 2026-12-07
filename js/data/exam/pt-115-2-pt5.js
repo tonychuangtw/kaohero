@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "一位 70 歲女性患者主述在整天使用平板電腦追劇後，頸部活動會受限；物理治療師檢查發現在其轉頭及側彎受限角度下，給予加壓（overpressure）時，終末感覺（end feel）是僵硬無彈性（hard），且出現下頸椎局部疼痛。依據美國物理治療學會（APTA）在 2017 年提出之頸痛臨床執業指引（clinical practiceguideline），下列何者為其最恰當分類？",
+   "q": "一位 70 歲女性患者主述在整天使用平板電腦追劇後，頸部活動會受限；物理治療師檢查發現在其轉頭及側彎受限角度下，給予加壓（overpressure）時，終末感覺（end feel）是僵硬無彈性（hard），且出現下頸椎局部疼痛。依據美國物理治療學會（APTA）在 2017 年提出之頸痛臨床執業指引（clinical practice guideline），下列何者為其最恰當分類？",
    "o": [
     "頸痛合併動作缺失（neck pain with mobility deficit）",
     "頸痛合併動作協調障礙（neck pain with movement coordination impairment）",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "有關物理治療師使用 Stabilizer pressure biofeedback unit 教導腹橫肌學習腹部內縮（abdominaldrawing-in）訓練。下列敘述何者正確？",
+   "q": "有關物理治療師使用 Stabilizer pressure biofeedback unit 教導腹橫肌學習腹部內縮（abdominal drawing-in）訓練。下列敘述何者正確？",
    "o": [
     "病患採俯臥，將 Stabilizer 氣囊放置於腹部下方並充氣至 70 mmHg",
     "病患採仰躺姿，將 Stabilizer 氣囊放置於下背腰椎區域並充氣至 70 mmHg",

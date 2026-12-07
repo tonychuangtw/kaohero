@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "使用喉頻閃攝影術檢查嗓音異常病人時，下列何者是經由頻閃攝影才觀察得到的結果？①假聲帶閉合情形（ventricular phonation） ②聲帶黏膜波大小（mucosa wave） ③杓狀軟骨壓迫情形（arytenoidscompression） ④聲帶振動時相位的一致性（phase symmetry）",
+   "q": "使用喉頻閃攝影術檢查嗓音異常病人時，下列何者是經由頻閃攝影才觀察得到的結果？①假聲帶閉合情形（ventricular phonation） ②聲帶黏膜波大小（mucosa wave） ③杓狀軟骨壓迫情形（arytenoids compression） ④聲帶振動時相位的一致性（phase symmetry）",
    "o": [
     "①②④",
     "②③④",
@@ -620,7 +620,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列對有關嗓音異常生活品質的量表，何者可以運用？①pediatric voice handicap index ②adult voicehandicap index ③voice handicap index-10 ④voice handicap index",
+   "q": "下列對有關嗓音異常生活品質的量表，何者可以運用？①pediatric voice handicap index ②adult voice handicap index ③voice handicap index-10 ④voice handicap index",
    "o": [
     "①②③",
     "①②④",

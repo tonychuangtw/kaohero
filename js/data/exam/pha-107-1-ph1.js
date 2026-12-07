@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物可抑制人類免疫缺乏病毒（Human immunodeficiency virus）之反轉錄酶（Reversetranscriptase），可作為愛滋病治療用藥？",
+   "q": "下列何種藥物可抑制人類免疫缺乏病毒（Human immunodeficiency virus）之反轉錄酶（Reverse transcriptase），可作為愛滋病治療用藥？",
    "o": [
     "Acyclovir",
     "Amantadine",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗心絞痛藥物最可能會使病人之心臟舒張期體積增加，並且使心臟血液射出之時間（ejectiontime）延長？",
+   "q": "下列何種抗心絞痛藥物最可能會使病人之心臟舒張期體積增加，並且使心臟血液射出之時間（ejection time）延長？",
    "o": [
     "Atenolol",
     "Nifedipine",

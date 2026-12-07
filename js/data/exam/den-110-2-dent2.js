@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "化學聚合樹脂（chemically activated denture base resin）相較於一般熱聚合樹脂（heat-activated denturebase resin），下列敘述何者正確？",
+   "q": "化學聚合樹脂（chemically activated denture base resin）相較於一般熱聚合樹脂（heat-activated denture base resin），下列敘述何者正確？",
    "o": [
     "聚合度（degree of polymerization）較高",
     "殘餘單體（residual monomer）較少",

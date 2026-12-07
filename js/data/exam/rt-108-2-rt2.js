@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "進行心肌灌流造影（myocardial perfusion imaging）時，若偵測到可逆性灌流缺損（reversible perfusiondefect）表示病人出現何種狀況？",
+   "q": "進行心肌灌流造影（myocardial perfusion imaging）時，若偵測到可逆性灌流缺損（reversible perfusion defect）表示病人出現何種狀況？",
    "o": [
     "胸痛時心肌灌流不足（hypoperfusion），疼痛解除後灌流恢復",
     "運動時心肌灌流不足（hypoperfusion），休息後灌流恢復",
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列有關低流速氧氣供應系統之敘述何者正確？①理論上鼻管（nasal cannula）在1/4〜6 L/min可提供22～40% FiO₂ ②簡單型面罩（simple mask）在5～10 L/min時可提供35～50% FiO₂ ③部分再吸入面罩（partialrebreathing mask）大於10 L/min時可提供40%〜70% FiO₂",
+   "q": "下列有關低流速氧氣供應系統之敘述何者正確？①理論上鼻管（nasal cannula）在1/4〜6 L/min可提供22～40% FiO₂ ②簡單型面罩（simple mask）在5～10 L/min時可提供35～50% FiO₂ ③部分再吸入面罩（partial rebreathing mask）大於10 L/min時可提供40%〜70% FiO₂",
    "o": [
     "①②③",
     "僅①②",
@@ -661,7 +661,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "吸入氣體在通過 isothermic saturation boundary（ISB）後，氣體狀況為何？①達BTPS狀況 ②absolutehumidity：47 mg/L ③temperature：37 ℃ ④relative humidity：100％ ⑤body humidity：37％",
+   "q": "吸入氣體在通過 isothermic saturation boundary（ISB）後，氣體狀況為何？①達BTPS狀況 ②absolute humidity：47 mg/L ③temperature：37 ℃ ④relative humidity：100％ ⑤body humidity：37％",
    "o": [
     "僅①③⑤",
     "僅②④⑤",
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "o": [
     "在正常呼吸時是1～5 μm大小的顆粒沉積（deposition）的主要機制",
     "主要發生在中央呼吸道（central airways）",
-    "10秒鐘的屏息（breath hold）可增加10%氣霧沉積（aerosol deposition）以及增加4倍沉積在肺實質（lungparenchyma）對中央呼吸道（central airway）的比例",
+    "10秒鐘的屏息（breath hold）可增加10%氣霧沉積（aerosol deposition）以及增加4倍沉積在肺實質（lung parenchyma）對中央呼吸道（central airway）的比例",
     "質量（mass）越大沉降（sedimentation）越慢"
    ],
    "a": 3,
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "type": "single",
    "q": "有關人體咳嗽功能四個時期的敘述，下列何者錯誤？",
    "o": [
-    "刺激期（irritation）：當呼吸道接受咳嗽刺激物質時，此訊息由末梢神經纖維上傳至大腦皮質（cerebralcortex）",
+    "刺激期（irritation）：當呼吸道接受咳嗽刺激物質時，此訊息由末梢神經纖維上傳至大腦皮質（cerebral cortex）",
     "吸氣期（inspiration）：接受訊息刺激後，咳嗽中樞產生反射刺激呼吸肌肉產生深吸氣",
     "壓縮期（compression）：聲門關閉及吐氣肌肉用力收縮導致肋膜及肺泡壓力急遽增加",
     "排除期（expulsion）：聲門開啟，肺部及大氣間的巨大壓力差引起劇烈高速的氣流，將呼吸道內黏液及異物自下呼吸道送至上呼吸道"
@@ -914,7 +914,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "一位胸腔手術後併發肺擴張不全（atelectasis）的病人，接受間歇正壓呼吸（intermittent positive pressurebreathing，IPPB）三天，該以那些方式評估其成效？①胸部X光片 ②呼吸音 ③尖峰流速（peak flow）④全血計數（complete blood count，CBC） ⑤傷口疼痛程度",
+   "q": "一位胸腔手術後併發肺擴張不全（atelectasis）的病人，接受間歇正壓呼吸（intermittent positive pressure breathing，IPPB）三天，該以那些方式評估其成效？①胸部X光片 ②呼吸音 ③尖峰流速（peak flow）④全血計數（complete blood count，CBC） ⑤傷口疼痛程度",
    "o": [
     "①②③",
     "③④⑤",

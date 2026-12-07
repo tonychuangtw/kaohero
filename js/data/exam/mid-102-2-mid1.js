@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['mid-102-2-mid1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "每一分鐘由左心室射入主動脈的血液量為心輸出量（cardiac output）；若心搏量（strokevolume）為 70 mL，心跳每分鐘 72 次，心輸出量約多少公升？",
+   "q": "每一分鐘由左心室射入主動脈的血液量為心輸出量（cardiac output）；若心搏量（stroke volume）為 70 mL，心跳每分鐘 72 次，心輸出量約多少公升？",
    "o": [
     "3",
     "4",
@@ -562,7 +562,7 @@ window.APP_EXAM_PAPERS['mid-102-2-mid1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列 H₂ receptor blocker 類的抗消化性潰瘍藥物，何者具有抑制細胞色素 P-450（cytochromeP-450）酵素作用？",
+   "q": "下列 H₂ receptor blocker 類的抗消化性潰瘍藥物，何者具有抑制細胞色素 P-450（cytochrome P-450）酵素作用？",
    "o": [
     "ranitidine",
     "cimetidine",

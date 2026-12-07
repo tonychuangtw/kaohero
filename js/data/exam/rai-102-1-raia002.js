@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "To ＿＿＿ foreign cultures into language curriculum, teachers would introduce particular activities of festivals orcelebrations to their students.",
+   "q": "To ＿＿＿ foreign cultures into language curriculum, teachers would introduce particular activities of festivals or celebrations to their students.",
    "o": [
     "concede",
     "devote",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The authorities concerned investigate banks and brokers ＿＿＿ of discriminating against minority applicants whoneed loans to buy houses.",
+   "q": "The authorities concerned investigate banks and brokers ＿＿＿ of discriminating against minority applicants who need loans to buy houses.",
    "o": [
     "comprised",
     "deprived",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Starting January 1, 2012, one of the ＿＿＿ Taipei City Government uses to encourage childbirth is to offerfamilies a one-time payment of NT$20,000 per child.",
+   "q": "Starting January 1, 2012, one of the ＿＿＿ Taipei City Government uses to encourage childbirth is to offer families a one-time payment of NT$20,000 per child.",
    "o": [
     "formulas",
     "guidelines",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Screening does not reduce cancer-related mortality. In fact, it may increase mortality by increasing the number ofmedical procedures carried out.",
+   "q": "Screening does not reduce cancer-related mortality. In fact, it may increase mortality by increasing the number of medical procedures carried out.",
    "o": [
     "interventional",
     "invasive",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The presidential candidate avoided talking much about ＿＿＿ issues related to national health insurance and taxincrease.",
+   "q": "The presidential candidate avoided talking much about ＿＿＿ issues related to national health insurance and tax increase.",
    "o": [
     "concomitant",
     "hedonistic",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Tourism is a dynamic and competitive industry that requires the ability to constantly ＿＿＿ to customers’changing needs and desires.",
+   "q": "Tourism is a dynamic and competitive industry that requires the ability to constantly ＿＿＿ to customers’ changing needs and desires.",
    "o": [
     "adapt",
     "addict",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Melissa is very into politics. In fact, she has had ＿＿＿ to become the first female prime minister of the countrysince she was a little girl.",
+   "q": "Melissa is very into politics. In fact, she has had ＿＿＿ to become the first female prime minister of the country since she was a little girl.",
    "o": [
     "alienation",
     "annihilation",
@@ -611,12 +611,12 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "The US is not a homogeneous country, and each state has a different appetite for different things, which poses achallenge for other countries that wish to target the US market.",
+   "q": "The US is not a homogeneous country, and each state has a different appetite for different things, which poses a challenge for other countries that wish to target the US market.",
    "o": [
     "The US is particularly challenging for foreign businesses that are unaware of the homogeneous taste of the US market.",
-    "Countries that prefer regional differences will have greater success in the US market because it is not ahomogeneous country.",
-    "The US market shows that foreign businesses that are not familiar with regional preferences can be successful ina homogeneous counrty.",
-    "Other countries that are not familiar with US regional preferences find it challenging to target the US market dueto its non-homogeneous nature."
+    "Countries that prefer regional differences will have greater success in the US market because it is not a homogeneous country.",
+    "The US market shows that foreign businesses that are not familiar with regional preferences can be successful in a homogeneous counrty.",
+    "Other countries that are not familiar with US regional preferences find it challenging to target the US market due to its non-homogeneous nature."
    ],
    "a": 3,
    "exp": "✅ (D) 原文指出美國並非同質國家且各州偏好不同，D 選項準確重述不熟悉美國區域偏好的國家，因其非同質特性而在鎖定美國市場時面臨挑戰。\n❌ (A) 誤指美國市場具有「homogeneous taste（同質品味）」，與原文 not a homogeneous country 相反。\n❌ (B) 聲稱偏好區域差異的國家會取得更大成功，為原文未提及之無端推論。\n❌ (C) 誤指美國為同質國家且不熟悉區域偏好者亦能成功，與原文內容完全相反。\n📚 出處：英語句意理解與同義重述"
@@ -639,12 +639,12 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "The paper presents the hypothesis that human emotion originates biochemically without scanting the likelihood thatcultural influences are almost equally important.",
+   "q": "The paper presents the hypothesis that human emotion originates biochemically without scanting the likelihood that cultural influences are almost equally important.",
    "o": [
-    "In the paper, it is contended that human emotion is created by biochemical processes of the human bodyrather than by cultural factors.",
-    "The paper asserts that human emotion is the result of biochemical processes which are in turn shaped by culturalinfluences.",
-    "The paper hypothesizes that there is a biochemical foundation for human emotion, while admitting that culturalinfluences cannot be neglected.",
-    "It is hypothesized in the paper that human emotion has a biochemical origin and is exempted from culturalinfluences."
+    "In the paper, it is contended that human emotion is created by biochemical processes of the human body rather than by cultural factors.",
+    "The paper asserts that human emotion is the result of biochemical processes which are in turn shaped by cultural influences.",
+    "The paper hypothesizes that there is a biochemical foundation for human emotion, while admitting that cultural influences cannot be neglected.",
+    "It is hypothesized in the paper that human emotion has a biochemical origin and is exempted from cultural influences."
    ],
    "a": 2,
    "exp": "✅ (C) 「without scanting」意為「未低估」。論文假設情緒有生化基礎，也承認文化影響可能幾乎同等重要，符合「cannot be neglected」（不可忽視）。\n❌ (A) 「rather than」排除了文化因素，改變原意。\n❌ (B) 「in turn shaped by」把文化寫成塑造生化過程的原因，原句未提出這層因果關係。\n❌ (D) 「exempted from」表示情緒不受文化影響，與原意相反。\n📚 出處：英文句意改寫｜否定片語與因果關係辨析"

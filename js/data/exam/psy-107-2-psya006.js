@@ -240,7 +240,7 @@ window.APP_EXAM_PAPERS['psy-107-2-psya006'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "若從腦照影研究來看，當憂鬱個體進行情緒調節時，①杏仁核（amygdala） ②前扣帶迴膝下區（subgenual anterior cingulate） ③海馬迴（hippocampus） ④背外側前額葉（dorsolateral prefrontalcortex），上述四區的大腦結構活化程度依序為？",
+   "q": "若從腦照影研究來看，當憂鬱個體進行情緒調節時，①杏仁核（amygdala） ②前扣帶迴膝下區（subgenual anterior cingulate） ③海馬迴（hippocampus） ④背外側前額葉（dorsolateral prefrontal cortex），上述四區的大腦結構活化程度依序為？",
    "o": [
     "升高、減少、減少、升高",
     "升高、升高、減少、升高",

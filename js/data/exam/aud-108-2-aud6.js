@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "世界衛生組織（WHO）於 2001 年公布的國際健康功能與身心障礙分類（International Classification ofFunctioning, Disability, and Health, ICF）說明「損傷（impairment）」、「失能（disability）」和「障礙（handicap）」三者關係，下列何項敘述最正確？",
+   "q": "世界衛生組織（WHO）於 2001 年公布的國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF）說明「損傷（impairment）」、「失能（disability）」和「障礙（handicap）」三者關係，下列何項敘述最正確？",
    "o": [
     "所有「障礙（handicap）」都造成「失能（disability）」",
     "所有「損傷（impairment）」都造成「失能（disability）」",
@@ -380,7 +380,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列那些因素比較可能造成感覺神經型聽力損失（sensorineural hearing loss）？①德國麻疹（maternalrubella） ②外耳道閉鎖症（atresia） ③腦膜炎（meningitis） ④耳硬化症（otosclerosis） ⑤美尼爾氏症（Ménière’s disease） ⑥中耳炎（otitis media）",
+   "q": "下列那些因素比較可能造成感覺神經型聽力損失（sensorineural hearing loss）？①德國麻疹（maternal rubella） ②外耳道閉鎖症（atresia） ③腦膜炎（meningitis） ④耳硬化症（otosclerosis） ⑤美尼爾氏症（Ménière’s disease） ⑥中耳炎（otitis media）",
    "o": [
     "①③⑤",
     "①④⑥",
@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud6'] = {
    "type": "single",
    "q": "嬰孩學習說話，充滿許多的變化，下列敘述何者錯誤？",
    "o": [
-    "在八個月大時，嬰孩的聲音類型發生改變，包括：鸚鵡式的複誦和各式各樣的牙牙學語（variegatedbabbling）。嬰孩開始模仿別人溝通的樣子，稱之為鸚鵡式仿說（echolalia）",
+    "在八個月大時，嬰孩的聲音類型發生改變，包括：鸚鵡式的複誦和各式各樣的牙牙學語（variegated babbling）。嬰孩開始模仿別人溝通的樣子，稱之為鸚鵡式仿說（echolalia）",
     "嬰孩開始模仿他人說話的言語聲時，一開始只有那些他已會自發性說出的語音，但在短短的幾個月內，嬰孩會開始使用他所模仿來的語音擴展和調節自己的語音資料庫",
     "在第一年中，嬰孩的平均句長是少於一秒，在沒有重複的情況下，不會超過三個音。在他們說出的第一個字，嬰孩只會發出一到二個音節的音",
     "在疊字音牙牙學語（reduplicated babbling）階段，單音和「子音—母音」音節重複的數量會減少，但在出現各式各樣的牙牙學語前，會有一段穩定的低谷期"
@@ -576,7 +576,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud6'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "世界衛生組織(WHO)於 2001 年公布國際健康功能與身心障礙分類（International Classification ofFunctioning, Disability, and Health, ICF)，下列何項描述 ICF 比較適當？",
+   "q": "世界衛生組織(WHO)於 2001 年公布國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF)，下列何項描述 ICF 比較適當？",
    "o": [
     "每一個編碼都是彼此之間互排斥的",
     "醫療模式主要影響 ICF 的觀念架構",

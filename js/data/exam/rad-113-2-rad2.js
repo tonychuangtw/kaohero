@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "某元素的K、L、M層束縛能分別為60 keV、11 keV及2.5 keV，當K層電子被游離後，KLL的奧杰電子（Augerelectron）之動能約為多少 keV？",
+   "q": "某元素的K、L、M層束縛能分別為60 keV、11 keV及2.5 keV，當K層電子被游離後，KLL的奧杰電子（Auger electron）之動能約為多少 keV？",
    "o": [
     "49",
     "38",
@@ -543,7 +543,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad2'] = {
    "q": "關於磁振造影訊號來源的敘述，下列何者正確？",
    "o": [
     "不同元素的原子核其自旋量子數皆不同",
-    "若一原子帶有未成對的電子，當主磁場B₀出現時，便可測得此原子產生的磁偶極矩（magnetic dipolemoments）",
+    "若一原子帶有未成對的電子，當主磁場B₀出現時，便可測得此原子產生的磁偶極矩（magnetic dipole moments）",
     "在主磁場B₀出現時，氫原子本身的排列會與主磁場B₀平行或反平行",
     "主磁場B₀越大，淨磁偶極矩（net magnetic dipole moments）也越大"
    ],

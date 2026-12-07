@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "評估一位使用呼吸器的患者時，當患者劇烈咳嗽導致呼吸管脫落，則呼吸器上那些警示燈會亮起？①lowpower ②low volume ③low pressure ④low FiO₂",
+   "q": "評估一位使用呼吸器的患者時，當患者劇烈咳嗽導致呼吸管脫落，則呼吸器上那些警示燈會亮起？①low power ②low volume ③low pressure ④low FiO₂",
    "o": [
     "僅①③",
     "僅②④",

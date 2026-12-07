@@ -77,9 +77,9 @@ window.APP_EXAM_PAPERS['rt-114-2-rt4'] = {
    "type": "single",
    "q": "下列有關肺泡壓（alveolar pressure）的敘述，何者錯誤？",
    "o": [
-    "肺泡壓（alveolar pressure）也可稱為肺內壓（intrapulmonary pressure）、或肺壓（lungpressure）",
+    "肺泡壓（alveolar pressure）也可稱為肺內壓（intrapulmonary pressure）、或肺壓（lung pressure）",
     "肺泡壓（alveolar pressure）隨肋膜壓（pleural pressure）的變化而變化",
-    "在自然呼吸時，不論吸吐氣，肺泡壓（alveolar pressure）均高於體表壓（body surfacepressure）",
+    "在自然呼吸時，不論吸吐氣，肺泡壓（alveolar pressure）均高於體表壓（body surface pressure）",
     "肺泡壓（alveolar pressure）在自然呼吸時，壓力的變化約為2 cm H₂O"
    ],
    "a": 2,
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是經呼吸系統壓（transrespiratory pressure [P TR]）？（P awo - Mouth or airwaypressure，P bs - Body surface pressure，P alv - Alveolar pressure，P pl - Pleural pressure）",
+   "q": "下列何者是經呼吸系統壓（transrespiratory pressure [P TR]）？（P awo - Mouth or airway pressure，P bs - Body surface pressure，P alv - Alveolar pressure，P pl - Pleural pressure）",
    "o": [
     "P awo–P bs",
     "P awo–P alv",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "正壓呼吸器設定FiO₂：0.4、PEEP：5 cm H₂O、VE：6.5L、Ti：1 sec、RR：14次／分、triggersensitivity：-2 cm H₂O，是下列何種通氣模式？",
+   "q": "正壓呼吸器設定FiO₂：0.4、PEEP：5 cm H₂O、VE：6.5L、Ti：1 sec、RR：14次／分、trigger sensitivity：-2 cm H₂O，是下列何種通氣模式？",
    "o": [
     "volume control ventilation",
     "pressure control ventilation",

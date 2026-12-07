@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A primary objective of the criminal investigation process is to reconstruct events at crime scenes throughcomplete and impartial ＿＿＿ .",
+   "q": "A primary objective of the criminal investigation process is to reconstruct events at crime scenes through complete and impartial ＿＿＿ .",
    "o": [
     "ridicule",
     "scant",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "The powers of the police to use coercive force are controlled by procedural requirements. Police actionsmust be ＿＿＿ to be considered appropriate.",
+   "q": "The powers of the police to use coercive force are controlled by procedural requirements. Police actions must be ＿＿＿ to be considered appropriate.",
    "o": [
     "programed",
     "translated",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Peter went to the police ＿＿＿ to make a police incident report because his neighbor Ted had been sendingletters to harass all the residents in the building.",
+   "q": "Peter went to the police ＿＿＿ to make a police incident report because his neighbor Ted had been sending letters to harass all the residents in the building.",
    "o": [
     "precinct",
     "district",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "The police tried to ＿＿＿ protesters during a demonstration in Miaoli County against a wind turbineproject by German wind power company.",
+   "q": "The police tried to ＿＿＿ protesters during a demonstration in Miaoli County against a wind turbine project by German wind power company.",
    "o": [
     "eliminate",
     "dispel",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Due to the rise in the number of ＿＿＿ committed in the area, the house price of this district has dropped alot in the past 6 months.",
+   "q": "Due to the rise in the number of ＿＿＿ committed in the area, the house price of this district has dropped a lot in the past 6 months.",
    "o": [
     "immigration",
     "detection",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Individuals who are knowingly involved in the supply, prescription, delivery, storage and display ofcounterfeit and controlled drugs could ＿＿＿ imprisonment of up to seven years, plus a fine of up to NT$5million, the law stipulates.",
+   "q": "Individuals who are knowingly involved in the supply, prescription, delivery, storage and display of counterfeit and controlled drugs could ＿＿＿ imprisonment of up to seven years, plus a fine of up to NT$5million, the law stipulates.",
    "o": [
     "be tantamount to",
     "be accustomed to",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "The townsmen were relieved when the media reported the ＿＿＿ of the terrorists in the early hours of thismorning.",
+   "q": "The townsmen were relieved when the media reported the ＿＿＿ of the terrorists in the early hours of this morning.",
    "o": [
     "coercion",
     "compensation",
@@ -822,7 +822,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Based on the article, what would NOT happen if an emergent call reaches a policeman of the NYPD who isusing the dashboard?",
+   "q": "Based on the article, what would NOT happen if an emergent call reaches a policeman of the NYPD who is using the dashboard?",
    "o": [
     "An interactive map of the neighborhood would show on computer screen.",
     "An alert would pop on computer screen.",

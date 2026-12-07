@@ -147,7 +147,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp4'] = {
    "q": "關於青春期嗓音的變化，下列敘述何者錯誤？",
    "o": [
     "此時期喉部的發育，會使男性音高降低一個八度音（octave），女性降低2～3個半音",
-    "男性喉部構造趨於成熟，若聲音沒有聲學上的改變，使用假音說話可稱為變聲性假聲（mutationalfalsetto）",
+    "男性喉部構造趨於成熟，若聲音沒有聲學上的改變，使用假音說話可稱為變聲性假聲（mutational falsetto）",
     "puberphonia患者發聲時，因沒有形成合適的聲門下壓，所以音量不足，常主訴嗓音音高過高及無法大聲說話",
     "juvenile voice是女性喉部提高、舌位往前的高舌位，以及甲杓肌（thyroarytenoid muscle）機能過度收縮的發聲方式"
    ],
@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "處理功能性假聲（functional falsetto）時，語言治療師會利用各種方法使個案發出真聲（modalregister），但不包含下列何者？",
+   "q": "處理功能性假聲（functional falsetto）時，語言治療師會利用各種方法使個案發出真聲（modal register），但不包含下列何者？",
    "o": [
     "硬起聲（hard glottal attack）",
     "利用壓舌板將舌下壓（tongue depression）",
@@ -605,7 +605,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列有喉部上抬不足現象的吞嚥障礙個案，何者最不適用孟德森吞嚥手法（Mendelsohnmaneuver）？",
+   "q": "下列有喉部上抬不足現象的吞嚥障礙個案，何者最不適用孟德森吞嚥手法（Mendelsohn maneuver）？",
    "o": [
     "創傷性腦傷，目前Ranchos Los Amigos量表level Ⅲ（可遵從簡單口語指令）的個案",
     "頸椎受傷接受前頸椎融合術（anterior cervical fusion）的個案",

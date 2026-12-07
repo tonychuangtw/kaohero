@@ -406,7 +406,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "使用呼吸器病人吸入氣體加濕方式：加熱型（heated）濕化器和熱濕交換器（heat and moistureexchanger，HME）的比較，下列何者正確？",
+   "q": "使用呼吸器病人吸入氣體加濕方式：加熱型（heated）濕化器和熱濕交換器（heat and moisture exchanger，HME）的比較，下列何者正確？",
    "o": [
     "HME較少呼吸器相關感染",
     "HME較少人工氣道閉塞",
@@ -420,7 +420,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "23歲女性氣喘（asthma）病人，因呼吸困難住院，痰很多又黏稠，使用高流量鼻導管（high flow nasalcannula），氧氣濃度40%，流速40公升/分，應使用何種濕化設備？",
+   "q": "23歲女性氣喘（asthma）病人，因呼吸困難住院，痰很多又黏稠，使用高流量鼻導管（high flow nasal cannula），氧氣濃度40%，流速40公升/分，應使用何種濕化設備？",
    "o": [
     "氣泡型（bubble）濕化器",
     "吹過型（passover）濕化器",
@@ -894,7 +894,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "有關高頻胸壁壓迫治療（high-frequency chest wall compression）與高頻胸壁振盪治療（high-frequencychest wall oscillation）設備之敘述，下列何者正確？",
+   "q": "有關高頻胸壁壓迫治療（high-frequency chest wall compression）與高頻胸壁振盪治療（high-frequency chest wall oscillation）設備之敘述，下列何者正確？",
    "o": [
     "高頻胸壁振盪治療是利用龜殼包覆前胸",
     "高頻胸壁壓迫治療儀器可以調整吸吐氣壓力",
@@ -950,7 +950,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何種肺部擴張治療是以正壓呼吸作用於吸氣期？①間歇正壓呼吸（IPPB） ②連續呼吸道正壓（CPAP） ③吐氣正壓（positive expiratory pressure，PEP） ④誘發性肺量計法（incentivespirometry）",
+   "q": "下列何種肺部擴張治療是以正壓呼吸作用於吸氣期？①間歇正壓呼吸（IPPB） ②連續呼吸道正壓（CPAP） ③吐氣正壓（positive expiratory pressure，PEP） ④誘發性肺量計法（incentive spirometry）",
    "o": [
     "僅①",
     "僅①④",

@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "60Co治療機之射源直徑為1.5 cm，SSD=100 cm，SDD=50 cm，請問皮膚下面10 cm深處之幾何半影（geometricpenumbra）大小（cm）為何？",
+   "q": "60Co治療機之射源直徑為1.5 cm，SSD=100 cm，SDD=50 cm，請問皮膚下面10 cm深處之幾何半影（geometric penumbra）大小（cm）為何？",
    "o": [
     "1.2",
     "1.5",

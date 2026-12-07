@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌之染色形態為細長、二端尖（fusiform），能在固體培養基表面呈滑行運動（glidingmotility）？",
+   "q": "下列何種細菌之染色形態為細長、二端尖（fusiform），能在固體培養基表面呈滑行運動（gliding motility）？",
    "o": [
     "Actinobacillus actinomycetemcomitans",
     "Capnocytophaga orchracea",

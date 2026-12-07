@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列那些牙齒從頰側或舌側觀，其近遠心徑（mesiodistal dimension）大於咬合齒頸徑（occlusocervicaldimension）？",
+   "q": "下列那些牙齒從頰側或舌側觀，其近遠心徑（mesiodistal dimension）大於咬合齒頸徑（occlusocervical dimension）？",
    "o": [
     "上顎第一小臼齒",
     "下顎第一小臼齒",

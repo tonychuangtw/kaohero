@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "①Gunung ＿＿＿ ②Kuil ③Pasar malam ④Museum ⑤Pantai.Manakah yang merupakan tempat wisata alam?",
+   "q": "①Gunung ＿＿＿ ②Kuil ③Pasar malam ④Museum ⑤Pantai. Manakah yang merupakan tempat wisata alam?",
    "o": [
     "①dan②",
     "①dan⑤",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Pernyataan berikut di bawah ini manakah yang merupakan perlengkapan standar yang harusdibawa saat wisata ke wilayah pegunungan?",
+   "q": "Pernyataan berikut di bawah ini manakah yang merupakan perlengkapan standar yang harus dibawa saat wisata ke wilayah pegunungan?",
    "o": [
     "Membawa peralatan untuk memasak",
     "Membawa peralatan untuk memanggang",
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "type": "single",
    "q": "Apa arti kata “akomodasi”dalam pariwisata?",
    "o": [
-    "Menyediakan kebutuhan tempat menginap atau tempat tinggal sementara bagi orang yangbepergian",
+    "Menyediakan kebutuhan tempat menginap atau tempat tinggal sementara bagi orang yang bepergian",
     "Menyediakan kebutuhan sandang bagi orang bepergian",
     "Menyediakan kebutuhan tersier bagi orang yang melakukan perjalanan",
     "Menyediakan kebutuhan pokok bagi orang yang bepergian"
@@ -302,9 +302,9 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "q": "Apa arti istilah “wisata bahari”dalam pariwisata?",
    "o": [
     "Kegiatan wisata yang aktifitasnya dilakukan di daerah perkotaan yang meliputi daerah kota.",
-    "Kegiatan wisata yang aktifitasnya dilakukan di daerah pergunungan yang meliputi daerah gunungdan danau.",
-    "Kegiatan wisata yang aktifitasnya dilakukan di daerah perkotaan dan pegunungan yang meliputikota dan gunung.",
-    "Kegiatan wisata yang aktifitasnya dilakukan pada media kelautan serta meliputi daerah pantaidan pulau-pulau sekitamya."
+    "Kegiatan wisata yang aktifitasnya dilakukan di daerah pergunungan yang meliputi daerah gunung dan danau.",
+    "Kegiatan wisata yang aktifitasnya dilakukan di daerah perkotaan dan pegunungan yang meliputi kota dan gunung.",
+    "Kegiatan wisata yang aktifitasnya dilakukan pada media kelautan serta meliputi daerah pantai dan pulau-pulau sekitamya."
    ],
    "a": 3,
    "exp": "✅ (D) wisata bahari 即海洋觀光，指在海域進行、範圍涵蓋海岸與周邊島嶼的旅遊活動，如浮潛、遊艇、海釣。\n❌ (A) 在都市地區進行的是 wisata kota（都市觀光）。\n❌ (B) 在山區與湖泊進行的屬於山岳、生態觀光。\n❌ (C) 同時涵蓋都市與山區，與 bahari（海洋的）字義不符。\n📚 出處：觀光類型術語 wisata bahari（海洋觀光）"
@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
     "Museum dan art gallery adalah tempat wisata untuk wisatawan yang suka barang antik",
     "Museum dan art gallery adalah tempat wisata untuk wisatawan yang suka karya seni",
     "Museum dan art gallery adalah tempat wisata untuk wisatawan yang gemar melihat koleksi seni",
-    "Museum dan art gallery adalah tempat wisata untuk wisatawan yang gemar menikmati pemandanganalam"
+    "Museum dan art gallery adalah tempat wisata untuk wisatawan yang gemar menikmati pemandangan alam"
    ],
    "a": 3,
    "exp": "✅ (D) 本題問何者錯誤。博物館與美術館展示的是文物與藝術品，不是自然風景；想賞自然景色應到山林、海濱，故 D 敘述錯誤。\n❌ (A) 博物館常收藏古物，適合喜愛古董的遊客，敘述正確。\n❌ (B) 美術館展示藝術創作，敘述正確。\n❌ (C) 兩者都有藝術收藏可供欣賞，敘述正確。\n📚 出處：觀光景點屬性—博物館與美術館"
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "o": [
     "Pantai adalah tempat wisata yang tepat untuk melihat karya seni",
     "Pantai adalah tempat wisata yang bagus untuk berbelanja keperluan rumah tangga",
-    "Pantai adalah tempat yang cocok untuk wisatawan yang suka berjemur matahari dan permainanolahraga air",
+    "Pantai adalah tempat yang cocok untuk wisatawan yang suka berjemur matahari dan permainan olahraga air",
     "Pantai adalah tempat wisata yang sejuk sepanjang tahun"
    ],
    "a": 2,
@@ -355,10 +355,10 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Cuaca Taiwan sangat berbeda dengan cuaca di Indonesia terutama pada akhir dan awal tahunberikutnya. Apa arti pernyataan tersebut?",
+   "q": "Cuaca Taiwan sangat berbeda dengan cuaca di Indonesia terutama pada akhir dan awal tahun berikutnya. Apa arti pernyataan tersebut?",
    "o": [
-    "Pada akhir tahun dan awal tahun berikutnya Taiwan sedang dalam suasana musim dingin, dan Indonesiajuga",
-    "Pada akhir tahun dan awal tahun berikutnya Indonesia sedang dalam suasana musim dingin,sedangkan Taiwan tidak",
+    "Pada akhir tahun dan awal tahun berikutnya Taiwan sedang dalam suasana musim dingin, dan Indonesia juga",
+    "Pada akhir tahun dan awal tahun berikutnya Indonesia sedang dalam suasana musim dingin, sedangkan Taiwan tidak",
     "Indonesia dan Taiwan mempunyai musim yang tidak sama",
     "Indonesia dan Taiwan mempunyai persamaan cuaca pada awal dan akhir tahun"
    ],
@@ -369,10 +369,10 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Sebagai pemadu wisata Anda wajib mengetahui dengan jelas siapa tamu yang akan Anda bawaselama mereka wisata di Taiwan, jika semua tamu Anda adalah muslim, apa yang harus Andalakukan?",
+   "q": "Sebagai pemadu wisata Anda wajib mengetahui dengan jelas siapa tamu yang akan Anda bawa selama mereka wisata di Taiwan, jika semua tamu Anda adalah muslim, apa yang harus Anda lakukan?",
    "o": [
     "Menghindari kegiatan luar ruangan, karena mereka tidak suka panas",
-    "Membawa mereka menikmati makanan khas Taiwan tanpa mempertimbangkan apakah halalatau tidak",
+    "Membawa mereka menikmati makanan khas Taiwan tanpa mempertimbangkan apakah halal atau tidak",
     "Memperhatikan pantangan makanan mereka dan ada jadwal untuk mereka melakukan sholat",
     "Menyediakan banyak minuman keras untuk mereka"
    ],
@@ -397,9 +397,9 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Peribahasa “Sedikit-sedikit lama-lama jadi bukit” biasanya digunakan untuk menjelaskan tentangapa?",
+   "q": "Peribahasa “Sedikit-sedikit lama-lama jadi bukit” biasanya digunakan untuk menjelaskan tentang apa?",
    "o": [
-    "Kebiasaan menabung, sekalipun jumlahnya kecil kalau berkelanjutan, seiring waktu akan semakinbanyak",
+    "Kebiasaan menabung, sekalipun jumlahnya kecil kalau berkelanjutan, seiring waktu akan semakin banyak",
     "Kebiasaan berbelanja, belanja dalam jumlah kecil dan semakin lama semakin banyak",
     "Kebiasaan bekerja, bekerja sedikit seiring waktu akan selesai juga",
     "Kebiasaan makan, makan dengan sedikit-sedikit jangan terlalu banyak"
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Sup misoa tiram adalah salah satu kuliner terkenal Taiwan, makanan ini sangat mewakili Taiwan.Bagaimana cara kamu memperkenalkan makanan ini kepada peserta tur kamu?",
+   "q": "Sup misoa tiram adalah salah satu kuliner terkenal Taiwan, makanan ini sangat mewakili Taiwan. Bagaimana cara kamu memperkenalkan makanan ini kepada peserta tur kamu?",
    "o": [
     "Makanan ini dimasak dengan cara digoreng dan harus dimakan dalam keadaan dingin",
     "Makanan ini adalah masakan khas salah satu suku aborigin Taiwan",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "\"Saya puas berbelanja di koperasi karena barangnya bagus dan harganya murah.\"Kalimat di atas menyatakan.",
+   "q": "\"Saya puas berbelanja di koperasi karena barangnya bagus dan harganya murah.\" Kalimat di atas menyatakan.",
    "o": [
     "harapan",
     "kepuasan",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Tujuh puluh lima rupiah lima puluh sen.Jika ditulis dalam bentuk angka, penulisannya yang benar adalah ＿＿＿ .",
+   "q": "Tujuh puluh lima rupiah lima puluh sen. Jika ditulis dalam bentuk angka, penulisannya yang benar adalah ＿＿＿ .",
    "o": [
     "Rp 75,50",
     "Rp 755,0",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "adalah senjata tradisional dari Indonesia yang diyakini mengandung kekuatan magis atausupranatural.",
+   "q": "adalah senjata tradisional dari Indonesia yang diyakini mengandung kekuatan magis atau supranatural.",
    "o": [
     "Keris",
     "Pisau",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Lugang ＿＿＿ tempat bagi banyak kuil terbuka, bangunan tradisional, dan tempat-tempatbesar ＿＿＿ mengandung nuansa lokal otentik.",
+   "q": "Lugang ＿＿＿ tempat bagi banyak kuil terbuka, bangunan tradisional, dan tempat-tempat besar ＿＿＿ mengandung nuansa lokal otentik.",
    "o": [
     "untuk, dan",
     "adalah, yang",
@@ -607,11 +607,11 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Sebagai seorang pemandu wisata Anda akan memperkenalkan Taiwan dalam segala sisi, danmemberitahukan kepada peserta tur untuk memperhatikan hal-hal kecil penting selama kunjunganke Taiwan. Pernyataan di bawah ini manakah yang benar?",
+   "q": "Sebagai seorang pemandu wisata Anda akan memperkenalkan Taiwan dalam segala sisi, dan memberitahukan kepada peserta tur untuk memperhatikan hal-hal kecil penting selama kunjungan ke Taiwan. Pernyataan di bawah ini manakah yang benar?",
    "o": [
-    "Peserta tur harus memberi tip untuk semua pelayanan yang diterima, misalnya hotel, pemangkasrambut",
+    "Peserta tur harus memberi tip untuk semua pelayanan yang diterima, misalnya hotel, pemangkas rambut",
     "Taiwan menggunakan dan menerima mata uang EURO, USD bahkan Rupiah",
-    "Taiwan menggunakan tegangan listrik 110V, maka yang negara asalnya menggunakan 220V harusmenggunakan adaptor",
+    "Taiwan menggunakan tegangan listrik 110V, maka yang negara asalnya menggunakan 220V harus menggunakan adaptor",
     "Penukaran uang hanya bisa dilakukan di hotel dan tempat makan"
    ],
    "a": 2,
@@ -635,12 +635,12 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Berikut adalah istilah yang berhubungan dengan jenis pemandu wisata. Manakah dari istilahberikut yang artinya salah?",
+   "q": "Berikut adalah istilah yang berhubungan dengan jenis pemandu wisata. Manakah dari istilah berikut yang artinya salah?",
    "o": [
-    "Walking Guide merupakan pemandu wisata yang bertugas untuk memandu wisatawan dalamsuatu tour",
-    "Local Guide merupakan pemandu wisata yang dapat melakukan kegiatan baik transfer maupuntour",
+    "Walking Guide merupakan pemandu wisata yang bertugas untuk memandu wisatawan dalam suatu tour",
+    "Local Guide merupakan pemandu wisata yang dapat melakukan kegiatan baik transfer maupun tour",
     "Driver Guide merupakan pengemudi yang sekaligus berperan sebagai pemandu wisata",
-    "Transfer Guide merupakan pemandu wisata yang kegiatannya menjemput wisatawan di bandara,stasiun, pelabuhan menuju hotel atau sebaliknya"
+    "Transfer Guide merupakan pemandu wisata yang kegiatannya menjemput wisatawan di bandara, stasiun, pelabuhan menuju hotel atau sebaliknya"
    ],
    "a": 1,
    "exp": "✅ (B) 本題問何者解釋錯誤。Local guide 是在特定景點或特定地區執業的在地導覽員；能同時承接接送（transfer）與全程導覽的是綜合性的 general guide，故 B 的定義張冠李戴。\n❌ (A) Walking guide 在行程中帶旅客步行導覽，敘述相符。\n❌ (C) Driver guide 為司機兼導遊，敘述正確。\n❌ (D) Transfer guide 負責機場、車站、港口與飯店間的接送，敘述正確。\n📚 出處：導遊種類（transfer guide／local guide／driver guide／walking guide）"
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Travel check ini tidak bisa diuangkan, karena ＿＿＿ yang ada di bagian atas tidak sama denganyang ada di bawah ini.",
+   "q": "Travel check ini tidak bisa diuangkan, karena ＿＿＿ yang ada di bagian atas tidak sama dengan yang ada di bawah ini.",
    "o": [
     "coretan",
     "lukisan",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Suhu udara di gunung Taiping jauh lebih rendah dari suhu di Taipei, maka hendaknyamembawa ＿＿＿ kalau ke sana.",
+   "q": "Suhu udara di gunung Taiping jauh lebih rendah dari suhu di Taipei, maka hendaknya membawa ＿＿＿ kalau ke sana.",
    "o": [
     "mantel tebal",
     "sepatu sandal",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Sebagian besar harga barang di toko-toko besar ＿＿＿ , jarang bisa ditawar lagi, kecuali adadiskon.",
+   "q": "Sebagian besar harga barang di toko-toko besar ＿＿＿ , jarang bisa ditawar lagi, kecuali ada diskon.",
    "o": [
     "gratis semua",
     "berharga pas",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Hualien kaya akan adat budaya berbagai suku aborigin Taiwan seperti: Amis, Atayal, Taroko,Bunun, Sakizaya, ＿＿＿ .",
+   "q": "Hualien kaya akan adat budaya berbagai suku aborigin Taiwan seperti: Amis, Atayal, Taroko, Bunun, Sakizaya, ＿＿＿ .",
    "o": [
     "Indian",
     "Bali",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Kalau naik bus umum di Taiwan, anda bisa mengecek jam dan rutenya di internet atau melihatlangsung di ＿＿＿ .",
+   "q": "Kalau naik bus umum di Taiwan, anda bisa mengecek jam dan rutenya di internet atau melihat langsung di ＿＿＿ .",
    "o": [
     "gedung bioskop",
     "toko",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Waduk Shimen di Taoyuan juga menjadi tempat wisata kuliner, anda bisa menikmati masakanyang khas di sana.",
+   "q": "Waduk Shimen di Taoyuan juga menjadi tempat wisata kuliner, anda bisa menikmati masakan yang khas di sana.",
    "o": [
     "ikan aneka ragam",
     "pertunjukkan",
@@ -943,10 +943,10 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Kebudayaan merupakan daya tarik utama Pulau Bali. Berikut di bawah ini adalah hal-hal yang harusdiperhatikan saat mengunjungi Pulau Bali, kecuali:",
+   "q": "Kebudayaan merupakan daya tarik utama Pulau Bali. Berikut di bawah ini adalah hal-hal yang harus diperhatikan saat mengunjungi Pulau Bali, kecuali:",
    "o": [
-    "Saat hari raya Nyepi, semua orang dilarang untuk menghidupkan lampu, keluar rumah, ataubepergian, terkecuali untuk hal-hal darurat",
-    "Perempuan yang sedang mengalami menstruasi dilarang masuk area pura dan tempat-tempatyang dianggap suci",
+    "Saat hari raya Nyepi, semua orang dilarang untuk menghidupkan lampu, keluar rumah, atau bepergian, terkecuali untuk hal-hal darurat",
+    "Perempuan yang sedang mengalami menstruasi dilarang masuk area pura dan tempat-tempat yang dianggap suci",
     "Dilarang untuk sengaja menginjak persembahan bunga maupun dupa yang terdapat di jalan",
     "Saat mengunjungi pura dilarang mengenakan sarung, kain atau selendang"
    ],
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Berikut adalah hal-hal yang harus diperhatikan saat mengunjungi restoran yang ada di Indonesia,kecuali:",
+   "q": "Berikut adalah hal-hal yang harus diperhatikan saat mengunjungi restoran yang ada di Indonesia, kecuali:",
    "o": [
     "Anda harus memberi uang tip setelah menikmati makanan",
     "Semua restoran Indonesia harus makan dengan menggunakan tangan",

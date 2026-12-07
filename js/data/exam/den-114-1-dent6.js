@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent6'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列那些裝置在牙弓擴張（arch expansion）時是屬於被動擴張（passive expansion）？①四環擴張器（quad-helix appliance） ②法蘭克矯正裝置（Frankel appliance） ③張開螺旋矯正裝置（jackscrewappliance） ④唇擋裝置（lip bumper）",
+   "q": "下列那些裝置在牙弓擴張（arch expansion）時是屬於被動擴張（passive expansion）？①四環擴張器（quad-helix appliance） ②法蘭克矯正裝置（Frankel appliance） ③張開螺旋矯正裝置（jackscrew appliance） ④唇擋裝置（lip bumper）",
    "o": [
     "①③",
     "②④",
@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "關於全口固定矯正治療咬合不正合併中度擁擠（moderate crowding）時，使用的初始排齊（initialalignment）矯正線，下列敘述何者錯誤？",
+   "q": "關於全口固定矯正治療咬合不正合併中度擁擠（moderate crowding）時，使用的初始排齊（initial alignment）矯正線，下列敘述何者錯誤？",
    "o": [
     "通常使用圓線",
     "提供大約 300 公克且連續的力量",
@@ -893,7 +893,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "2009 年英國衛生部門（Department of Health, England）發行之實證口腔保健指引（Delivering BetterOral Health：An Evidence-Based Toolkit for Prevention），明列 3～6 歲之兒童刷牙之時機，為下列何者？",
+   "q": "2009 年英國衛生部門（Department of Health, England）發行之實證口腔保健指引（Delivering Better Oral Health：An Evidence-Based Toolkit for Prevention），明列 3～6 歲之兒童刷牙之時機，為下列何者？",
    "o": [
     "起床後",
     "早餐後",
@@ -1005,7 +1005,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "依據世界衛生組織的「口腔健康檢查基本方法」進行齲齒檢查時，下列何者不能記錄為牙冠齲齒（cariouscrown）？",
+   "q": "依據世界衛生組織的「口腔健康檢查基本方法」進行齲齒檢查時，下列何者不能記錄為牙冠齲齒（carious crown）？",
    "o": [
     "下陷性牙釉質（undermined enamel）",
     "有暫時性的填補物（temporary filling）",

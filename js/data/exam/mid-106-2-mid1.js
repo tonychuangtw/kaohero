@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['mid-106-2-mid1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "急性心肌梗塞（acute myocardial infarction）後，大約多久在壞死區開始出現明顯肉芽組織（granulationtissue）？",
+   "q": "急性心肌梗塞（acute myocardial infarction）後，大約多久在壞死區開始出現明顯肉芽組織（granulation tissue）？",
    "o": [
     "1 至 2 小時",
     "1 至 2 天",

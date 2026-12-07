@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot3'] = {
    "type": "single",
    "q": "關於臨床上常見數種病理性步態（pathological gait）的敘述，下列何者正確？",
    "o": [
-    "半側偏癱病患之步態（hemiplegic gait）患側下肢之擺盪期（swing phase）相較於站立期（stancephase）要來的更長",
+    "半側偏癱病患之步態（hemiplegic gait）患側下肢之擺盪期（swing phase）相較於站立期（stance phase）要來的更長",
     "搖擺式步態（waddling gait）可讓人體的質心（COM）在步行中更加平順有較小的位移量",
     "剪刀型步態（scissors gait）的成因多為病患有過度低張的下肢，導致髖關節外展肌無法抗衡不當之關節力矩所致",
     "反屈型步態（recurvatum gait）之病患多用膝關節前側之軟組織來支撐地面反作用力所帶來的關節力矩"

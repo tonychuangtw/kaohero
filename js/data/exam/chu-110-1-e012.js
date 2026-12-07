@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e012'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "甲對於線條、形狀、形式及它們之間關係有很高的敏感度，學習時善用圖像來思考問題。根據加德納（H.Gardner）的多元智能論，甲在下列何項智能較為突出？",
+   "q": "甲對於線條、形狀、形式及它們之間關係有很高的敏感度，學習時善用圖像來思考問題。根據加德納（H. Gardner）的多元智能論，甲在下列何項智能較為突出？",
    "o": [
     "數理智能（logic-mathematical intelligence）",
     "空間智能（spatial intelligence）",

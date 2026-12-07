@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列參數何者符合病人脫離呼吸器之條件？①淺快呼吸指數（f / VT）< 105 breaths/min/L ②VD/ VT < 0.6 ③P0.1 < -6 cm H₂O ④CROP指數 > 13 mL/ breaths/min（compliance, respiratory rate, oxygenation, inspiratory pressure,CROP）",
+   "q": "下列參數何者符合病人脫離呼吸器之條件？①淺快呼吸指數（f / VT）< 105 breaths/min/L ②VD/ VT < 0.6 ③P0.1 < -6 cm H₂O ④CROP指數 > 13 mL/ breaths/min（compliance, respiratory rate, oxygenation, inspiratory pressure, CROP）",
    "o": [
     "僅①②③",
     "僅①③④",
@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列有關氣體在呼吸系統內流動的公式，何者正確？（Pvent= ventilator pressure，Pmus=musclepressure）",
+   "q": "下列有關氣體在呼吸系統內流動的公式，何者正確？（Pvent= ventilator pressure，Pmus=muscle pressure）",
    "o": [
     "Pvent＝resistance × flow",
     "Pmus＝compliance/volume",
@@ -607,8 +607,8 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "type": "single",
    "q": "下列圖形顯示病人使用的通氣模式為何？",
    "o": [
-    "容積目標同步間歇強制型通氣合併壓力支持型通氣（volume-targeted synchronizedintermittent mandatory ventilation with pressure support ventilation）",
-    "壓力目標同步間歇強制型通氣合併壓力支持型通氣（pressure-targeted synchronizedintermittent mandatory ventilation with pressure support ventilation）",
+    "容積目標同步間歇強制型通氣合併壓力支持型通氣（volume-targeted synchronized intermittent mandatory ventilation with pressure support ventilation）",
+    "壓力目標同步間歇強制型通氣合併壓力支持型通氣（pressure-targeted synchronized intermittent mandatory ventilation with pressure support ventilation）",
     "壓力支持型通氣（pressure support ventilation）",
     "比例輔助型通氣（proportional assist ventilation）"
    ],
@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是平躺時陽壓通氣得以改善通氣／血流灌注搭配不良（ventilation/perfusionmismatch， mismatch）的原因？",
+   "q": "下列何者是平躺時陽壓通氣得以改善通氣／血流灌注搭配不良（ventilation/perfusion mismatch， mismatch）的原因？",
    "o": [
     "雖然無效腔增加，但潮氣容積增加更多，可降低無效腔與潮氣容積比值（VD/VT）",
     "血流灌注流向下肺區可改善陽壓呼吸對通氣／血流灌注搭配不良",

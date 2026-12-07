@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e018'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "作業系統必須支援下列那個功能，才能改善 SSD（solid-state drive）固態硬碟的寫入放大效應（writeamplification）影響效能問題？",
+   "q": "作業系統必須支援下列那個功能，才能改善 SSD（solid-state drive）固態硬碟的寫入放大效應（write amplification）影響效能問題？",
    "o": [
     "Cache",
     "Trim",
@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e018'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列 SELECT 結合 UNION 指令的語法，何者錯誤？SELECT Name, Address, City FROM Table1 WHERE City='臺北' ORDER BY CityUNIONSELECT Name, Address, City FROM Table2 WHERE City='新北市' ORDER BY City",
+   "q": "下列 SELECT 結合 UNION 指令的語法，何者錯誤？SELECT Name, Address, City FROM Table1 WHERE City='臺北' ORDER BY City UNIONSELECT Name, Address, City FROM Table2 WHERE City='新北市' ORDER BY City",
    "o": [
     "第一個 SELECT 中，不必 ORDER BY 子句",
     "每個 SELECT 中，不允許有 WHERE 子句",

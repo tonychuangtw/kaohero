@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['soc-106-2-s006'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "信賴區間乃利用樣本統計量 （sample statistic）加上誤差的考量，形成數值區間來推論群體的參數 （populationparameter），下列有關「信賴區間」的敘述，何者錯誤？",
+   "q": "信賴區間乃利用樣本統計量 （sample statistic）加上誤差的考量，形成數值區間來推論群體的參數 （population parameter），下列有關「信賴區間」的敘述，何者錯誤？",
    "o": [
     "信賴區間的寬窄會受到樣本大小及群體標準差大小的影響",
     "當樣本增大時信賴區間的寬度會變窄",

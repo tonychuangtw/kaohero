@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud4'] = {
     "RECD＝耳道內聲壓級（canal SPL）＋耦合器聲壓級（coupler SPL）",
     "對成人而言，女性的RECD數值一般比男性多出1～2 dB",
     "HA2耦合器產生比HA1耦合器更大的高頻音壓值",
-    "真耳旋鈕差異（real-ear-to-dial difference, REDD）＝RECD＋參考等閾聲壓級（referenceequivalent threshold SPL, RETSPL）"
+    "真耳旋鈕差異（real-ear-to-dial difference, REDD）＝RECD＋參考等閾聲壓級（reference equivalent threshold SPL, RETSPL）"
    ],
    "a": 0,
    "exp": "✅ (A) 同一訊號在同一頻率下，RECD＝真耳耳道聲壓級－耦合器聲壓級。例如兩者為 80 與 75 dB SPL，RECD 就是 5 dB。\n❌ (B) 成人女性耳道容積平均較小，同一輸入可產生略高聲壓，部分頻率的 RECD 因而略大。\n❌ (C) HA2 與 HA1 的聲學耦合不同，HA2 在部分高頻可測得較高輸出。\n❌ (D) 採相容的耳機與耦合條件時，REDD＝RETSPL＋RECD，可將聽力計讀值換算為真耳聲壓級。\n📚 出處：真耳與耦合器的聲壓換算、[HA1 與 HA2 的高頻輸出比較](https://pubs.asha.org/doi/10.1044/1059-0889.0401.43)"
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud4'] = {
    "q": "評估助聽器佩戴後之直接改變的效益問卷，下列敘述何者正確？",
    "o": [
     "直接評估佩戴後的效益問卷種類比佩戴前、後效益評估的問卷更多",
-    "研究顯示Shortened Hearing Performance Inventory for the Elderly（SHAPIE）比HearingHandicap Inventory for the Elderly（HHIE）和Profile of Hearing Aid Benefit（PHAB）問卷對評估佩戴效益的敏感度和可信度更高",
+    "研究顯示Shortened Hearing Performance Inventory for the Elderly（SHAPIE）比Hearing Handicap Inventory for the Elderly（HHIE）和Profile of Hearing Aid Benefit（PHAB）問卷對評估佩戴效益的敏感度和可信度更高",
     "評估直接改變方式的問卷，都是針對助聽器佩戴後的效益評估，不包括評估助聽器外觀、可靠性和便利性",
     "Client Oriented Scale of Improvement（COSI）是評估直接改變的一種問卷，評估內容包括安靜和噪音下各五種情境的問題"
    ],
@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "人工耳蝸術後調頻需要測量出病人的upper-stimulation level，除了利用psychophysicalloudness scaling之外，還可以利用什麼方法？",
+   "q": "人工耳蝸術後調頻需要測量出病人的upper-stimulation level，除了利用psychophysical loudness scaling之外，還可以利用什麼方法？",
    "o": [
     "NRT",
     "ESRT",
@@ -702,7 +702,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "ANSI S12.60（2010）聲學環境規範中建議：中等大小的教室環境之殘響時間（reverberationtime）應在幾秒？",
+   "q": "ANSI S12.60（2010）聲學環境規範中建議：中等大小的教室環境之殘響時間（reverberation time）應在幾秒？",
    "o": [
     "0.25",
     "0.40",

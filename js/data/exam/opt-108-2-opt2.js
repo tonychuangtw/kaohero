@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['opt-108-2-opt2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "在光學系統中，單色光可以分成五種賽德爾像差（Seidel aberration），分別為①球面像差（sphericalaberration） ②彗星像差（coma） ③徑向散光（radial astigmatism） ④場曲（curvature of field）⑤畸變（distortion）。在眼鏡鏡片的驗配選擇上，相對重要的是那三個？",
+   "q": "在光學系統中，單色光可以分成五種賽德爾像差（Seidel aberration），分別為①球面像差（spherical aberration） ②彗星像差（coma） ③徑向散光（radial astigmatism） ④場曲（curvature of field）⑤畸變（distortion）。在眼鏡鏡片的驗配選擇上，相對重要的是那三個？",
    "o": [
     "①②③",
     "②③④",

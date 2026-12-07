@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "併用 aminoglycoside 與 penicillin G 治療 enterococci 引起的成人心內膜炎，下列敘述何者正確？①gentamicin peak level 必須＞8 mg/L ②gentamicin peak level 維持在 3 mg/L ③gentamicin troughlevel＜1 mg/L ④腎功能正常者，gentamicin 劑量為 5～7 mg/kg Q24H ⑤腎功能正常者，gentamicin 劑量為 1 mg/kg Q8H ⑥aminoglycoside 只須使用 3～5 天",
+   "q": "併用 aminoglycoside 與 penicillin G 治療 enterococci 引起的成人心內膜炎，下列敘述何者正確？①gentamicin peak level 必須＞8 mg/L ②gentamicin peak level 維持在 3 mg/L ③gentamicin trough level＜1 mg/L ④腎功能正常者，gentamicin 劑量為 5～7 mg/kg Q24H ⑤腎功能正常者，gentamicin 劑量為 1 mg/kg Q8H ⑥aminoglycoside 只須使用 3～5 天",
    "o": [
     "①③④",
     "②③⑤",

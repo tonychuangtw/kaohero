@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "胚胎發育的過程中，形成心房間隔（interatrial septum）與心室間隔（interventricularseptum）將心臟完整分成四個腔室是在下列何時？",
+   "q": "胚胎發育的過程中，形成心房間隔（interatrial septum）與心室間隔（interventricular septum）將心臟完整分成四個腔室是在下列何時？",
    "o": [
     "第一到二週",
     "第三到四週",

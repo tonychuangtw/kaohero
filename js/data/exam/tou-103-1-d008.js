@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Sí, claro que tenemos cosas en la casa, pero no son bonitas, son funcionales y, además son _______ segundamano.",
+   "q": "Sí, claro que tenemos cosas en la casa, pero no son bonitas, son funcionales y, además son _______ segunda mano.",
    "o": [
     "por",
     "en",
@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Si no os importa, dejamos la reunión para las doce. Es que a las once me es imposible porque va a venir uncliente.Usted quiere ______________ una reunión.",
+   "q": "Si no os importa, dejamos la reunión para las doce. Es que a las once me es imposible porque va a venir un cliente.Usted quiere ______________ una reunión.",
    "o": [
     "cancelar",
     "convocar",
@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Llévate el paraguas. Puede llover.Usted _____________.",
+   "q": "Llévate el paraguas. Puede llover. Usted _____________.",
    "o": [
     "está comprando un paraguas",
     "va a salir a la calle",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Buenas tardes, quería __________ la reserva que tenía para el fin de semana, porque mi esposa se ha puestoenferma y no podemos ir.",
+   "q": "Buenas tardes, quería __________ la reserva que tenía para el fin de semana, porque mi esposa se ha puesto enferma y no podemos ir.",
    "o": [
     "reclamar",
     "confirmar",
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "¿En qué situación utilizarías esta expresión?Las entradas están agotadas.",
+   "q": "¿En qué situación utilizarías esta expresión? Las entradas están agotadas.",
    "o": [
     "Estás en la taquilla de un cine.",
     "Estás en una tienda de ropa.",
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "¿En qué situación utilizarías esta expresión?A mí me da igual, Marta.",
+   "q": "¿En qué situación utilizarías esta expresión? A mí me da igual, Marta.",
    "o": [
     "Estás rechazando una propuesta que te hace Marta.",
     "Estás aceptando una propuesta que te hace Marta.",

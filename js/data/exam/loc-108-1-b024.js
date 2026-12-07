@@ -90,7 +90,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b024'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "不同的計算機系列使用不同的指令集（Instruction Sets）。指令集設計有複雜指令集計算機（ComplexInstruction Set Computer，CISC）與精簡指令集計算機（Reduced Instruction Set Computer，RISC）兩大主要趨勢。針對兩者的比較，一般而言下列敘述何者錯誤？",
+   "q": "不同的計算機系列使用不同的指令集（Instruction Sets）。指令集設計有複雜指令集計算機（Complex Instruction Set Computer，CISC）與精簡指令集計算機（Reduced Instruction Set Computer，RISC）兩大主要趨勢。針對兩者的比較，一般而言下列敘述何者錯誤？",
    "o": [
     "CISC 的指令格式較多",
     "CISC 的指令執行速度較慢，且不易於提升運作時脈",

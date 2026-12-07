@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p023'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "我們會使用Pipeline來加速程式的執行速度，但執行過程可能會遭遇Data Hazard，下列何者為非常見之DataHazard？",
+   "q": "我們會使用Pipeline來加速程式的執行速度，但執行過程可能會遭遇Data Hazard，下列何者為非常見之Data Hazard？",
    "o": [
     "WAW",
     "WAR",
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列的Java語言程式執行後之輸出為何？import java.lang.*;import java.util.*;class test{public static void main(String argv[]){StringBuilder sb=new StringBuilder();StringTokenizer st;for(int i=0;i<5;i++)if ((i & 0x00000001)==0)sb.append(\"This is a test\");elsesb.append(\"That is a pencil\");st=new StringTokenizer(sb.toString(),\"ts\");System.out.println(st.countTokens());}}",
+   "q": "下列的Java語言程式執行後之輸出為何？import java.lang.*;import java.util.*;class test{public static void main(String argv[]){StringBuilder sb=new StringBuilder();StringTokenizer st;for(int i=0;i<5;i++)if ((i & 0x00000001)==0)sb.append(\"This is a test\"); elsesb.append(\"That is a pencil\"); st=new StringTokenizer(sb.toString(),\"ts\"); System.out.println(st.countTokens());}}",
    "o": [
     "16",
     "20",
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列C程式執行時若輸入下列6個字元：'1'、'2'、'3'、'4'、'5'以及'\\n'，則輸出為何？void fn(char str[],int n){char ch;int i=0;while (ch=getchar()!='\\n')if (i<n)str[i++]=ch;str[i]='\\0';}int main(){char c[5];fn(c, 4);puts(c);return 0;}",
+   "q": "下列C程式執行時若輸入下列6個字元：'1'、'2'、'3'、'4'、'5'以及'\\n'，則輸出為何？void fn(char str[],int n){char ch;int i=0;while (ch=getchar()!='\\n') if (i<n)str[i++]=ch;str[i]='\\0';}int main(){char c[5];fn(c, 4);puts(c);return 0;}",
    "o": [
     "12",
     "123",

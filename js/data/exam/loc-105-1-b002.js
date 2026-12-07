@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "We have arrived at the airport ______ before the plane leaves. Therefore, we still have plenty of time to browsearound the duty free shop.",
+   "q": "We have arrived at the airport ______ before the plane leaves. Therefore, we still have plenty of time to browse around the duty free shop.",
    "o": [
     "at one time",
     "in good time",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "According to American officials and Arab diplomats, the United States is unlikely to _______ any militarystrikes against extremists in Iraq before a new government is formed.",
+   "q": "According to American officials and Arab diplomats, the United States is unlikely to _______ any military strikes against extremists in Iraq before a new government is formed.",
    "o": [
     "undertake",
     "offend",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The number of the endangered Lowland Gorillas has been dropping ＿＿＿ due to habitat loss and illegalhunting.",
+   "q": "The number of the endangered Lowland Gorillas has been dropping ＿＿＿ due to habitat loss and illegal hunting.",
    "o": [
     "dramatically",
     "scarcely",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "When Ofisa Treviranus learned that he was selected to the Rugby World Cup squad, he felt that all the sacrificeshe had made to play rugby had finally ＿＿＿ .",
+   "q": "When Ofisa Treviranus learned that he was selected to the Rugby World Cup squad, he felt that all the sacrifices he had made to play rugby had finally ＿＿＿ .",
    "o": [
     "came off",
     "put off",
@@ -701,7 +701,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b002'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following statements describes an advantage of a suspension bridge over some other types ofbridges?",
+   "q": "Which of the following statements describes an advantage of a suspension bridge over some other types of bridges?",
    "o": [
     "It is easier to complete.",
     "It is stretchable in length.",

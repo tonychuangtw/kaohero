@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列有關國際醫藥法規協合會（International Conference on Harmonisation, ICH）在其臨床試驗的最新準則（Technical Requirments for Registration of Pharmaceuticals for HumanUse）中對於倫理委員會的敘述，何者錯誤？",
+   "q": "下列有關國際醫藥法規協合會（International Conference on Harmonisation, ICH）在其臨床試驗的最新準則（Technical Requirments for Registration of Pharmaceuticals for Human Use）中對於倫理委員會的敘述，何者錯誤？",
    "o": [
     "我國也遵守此規範",
     "至少要有五名成員",
@@ -866,7 +866,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt2'] = {
    "q": "下列關於腹水的敘述，何者錯誤？",
    "o": [
     "在美國及臺灣，肝硬化皆是重要的原因",
-    "分類腹水不同原因的最可靠方法是血清－腹水白蛋白梯度法（serum-ascites albumingradient, SAAG）",
+    "分類腹水不同原因的最可靠方法是血清－腹水白蛋白梯度法（serum-ascites albumin gradient, SAAG）",
     "施行腹水穿刺放液（paracentesis）時，位置通常選擇下腹部",
     "當腹水的嗜中性白血球量大於250/mm³時，最常見的病因為次發性細菌性腹膜炎"
    ],
@@ -1031,7 +1031,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "某實驗調查干擾波治療對於上背痛患者疼痛程度之療效，研究者以視覺類比量表（visualanalog scale）來評估治療前後疼痛感覺，結果發現治療有效。則下列那一個指標最有助於了解干擾波治療有效的程度？",
+   "q": "某實驗調查干擾波治療對於上背痛患者疼痛程度之療效，研究者以視覺類比量表（visual analog scale）來評估治療前後疼痛感覺，結果發現治療有效。則下列那一個指標最有助於了解干擾波治療有效的程度？",
    "o": [
     "患者治療前後分數差異",
     "患者治療前後分數差異之標準差（standard deviation）",

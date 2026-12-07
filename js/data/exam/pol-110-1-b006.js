@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "While it is important to recognize that police officers have a dangerous job, it is also important torealize that killing unarmed citizens is a ＿＿＿ of the oath they have taken.",
+   "q": "While it is important to recognize that police officers have a dangerous job, it is also important to realize that killing unarmed citizens is a ＿＿＿ of the oath they have taken.",
    "o": [
     "distinction",
     "graduation",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Illegal immigrants awaiting ＿＿＿ will be put into one of these detention centers before they aretransported back to their countries.",
+   "q": "Illegal immigrants awaiting ＿＿＿ will be put into one of these detention centers before they are transported back to their countries.",
    "o": [
     "detention",
     "determination",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "You should show the residents of the household the search ＿＿＿ before you enter the property toconduct a search.",
+   "q": "You should show the residents of the household the search ＿＿＿ before you enter the property to conduct a search.",
    "o": [
     "warrant",
     "proscription",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "She not only refused to cooperate with the field sobriety test but also began to quarrel with theofficers, so they charged her with ＿＿＿ the work of the police.",
+   "q": "She not only refused to cooperate with the field sobriety test but also began to quarrel with the officers, so they charged her with ＿＿＿ the work of the police.",
    "o": [
     "operating",
     "negotiating",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The police ＿＿＿ the nightclub in the middle of the party and found weapons and illegal drugsinside.",
+   "q": "The police ＿＿＿ the nightclub in the middle of the party and found weapons and illegal drugs inside.",
    "o": [
     "raided",
     "fortified",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "The women appear to have been kidnapped from their native villages and forced to provide sexualservices; they are likely the victims of ＿＿＿ .",
+   "q": "The women appear to have been kidnapped from their native villages and forced to provide sexual services; they are likely the victims of ＿＿＿ .",
    "o": [
     "social work",
     "heroin addiction",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Those who plan to travel abroad are urged to have the COVID-19 ＿＿＿ before their departure tobuild immunity against the virus.",
+   "q": "Those who plan to travel abroad are urged to have the COVID-19 ＿＿＿ before their departure to build immunity against the virus.",
    "o": [
     "vaccine",
     "accentuation",
@@ -843,7 +843,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b006'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Based on the following sentence, what can you infer about the meaning of the italicized word?“Many police departments in the US have pointed to strategies aimed at tackling implicit bias asevidence of their attempts to root out racism from their ranks.”",
+   "q": "Based on the following sentence, what can you infer about the meaning of the italicized word? “Many police departments in the US have pointed to strategies aimed at tackling implicit bias as evidence of their attempts to root out racism from their ranks.”",
    "o": [
     "Grades achieved by the police.",
     "Qualities involving in the police.",

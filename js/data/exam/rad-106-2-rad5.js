@@ -556,7 +556,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列那些器具可應用於高劑量率近接治療？①rectal applicator ②vaginal cylinder ③nasopharyngealapplicator ④intraluminal catheter",
+   "q": "下列那些器具可應用於高劑量率近接治療？①rectal applicator ②vaginal cylinder ③nasopharyngeal applicator ④intraluminal catheter",
    "o": [
     "僅①②",
     "僅③④",

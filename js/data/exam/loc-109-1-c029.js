@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['loc-109-1-c029'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "圖示電路中場效電晶體（FET）之 Vt = −0.7 V，下列電壓何者可使電晶體工作在三極管區（TriodeRegion）？",
+   "q": "圖示電路中場效電晶體（FET）之 Vt = −0.7 V，下列電壓何者可使電晶體工作在三極管區（Triode Region）？",
    "o": [
     "VG = 1 V、VD = 1 V",
     "VG = 2 V、VD = 3 V",

@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "依照柴斯（Chess）和湯瑪斯（Thomas）的觀點，有關「慢熱型兒童（slow-to-warm upchild）」的氣質特性之敘述，下列何者正確？",
+   "q": "依照柴斯（Chess）和湯瑪斯（Thomas）的觀點，有關「慢熱型兒童（slow-to-warm up child）」的氣質特性之敘述，下列何者正確？",
    "o": [
     "情緒強度（intensity）高",
     "感覺閾值（sensory threshold）極低",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "國際健康功能與障礙分類系統（ICF）列出9種活動及參與領域（activities andparticipation），這些領域對應於職能治療實務架構（occupational therapy practiceframework）中的何種面向？",
+   "q": "國際健康功能與障礙分類系統（ICF）列出9種活動及參與領域（activities and participation），這些領域對應於職能治療實務架構（occupational therapy practice framework）中的何種面向？",
    "o": [
     "表現技巧（performance skills）",
     "活動需求（activity demands）",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "根據Dunn所提出的感覺處理模式（sensory processing model），出現過度反應（sensorysensitivity）行為的個案，最可能是下列何種情況？",
+   "q": "根據Dunn所提出的感覺處理模式（sensory processing model），出現過度反應（sensory sensitivity）行為的個案，最可能是下列何種情況？",
    "o": [
     "感覺閾值高，行為反應為被動",
     "感覺閾值高，行為反應為主動",

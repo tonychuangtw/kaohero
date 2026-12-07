@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "心動週期（cardiac cycle）中，有關左心室（left ventricle）的等容舒張期（isovolumetric relaxationphase），下列敘述何者正確？",
+   "q": "心動週期（cardiac cycle）中，有關左心室（left ventricle）的等容舒張期（isovolumetric relaxation phase），下列敘述何者正確？",
    "o": [
     "緊跟在第一心音（S1）之後發生",
     "此期間主動脈瓣（aortic valve）開啟",
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "史達林心臟定律（Starling's law of the heart）指出，當心室舒張末期容積（end-diastolicventricular volume）增加時，心臟收縮將增強。主要原因為何？",
+   "q": "史達林心臟定律（Starling's law of the heart）指出，當心室舒張末期容積（end-diastolic ventricular volume）增加時，心臟收縮將增強。主要原因為何？",
    "o": [
     "血液中鈣離子濃度上升",
     "心肌纖維被拉長",
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "人體發生呼吸性鹼中毒（respiratory alkalosis）時，腎臟會進行下列何種代償作用（renalcompensation）？",
+   "q": "人體發生呼吸性鹼中毒（respiratory alkalosis）時，腎臟會進行下列何種代償作用（renal compensation）？",
    "o": [
     "減少分泌（secrete）氫離子",
     "加強再吸收碳酸氫根（HCO3⁻）離子",

@@ -940,7 +940,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列治療骨轉移疼痛之放射核種，何者在組織中具有最短之β粒子最大射程（maximumrange）？",
+   "q": "下列治療骨轉移疼痛之放射核種，何者在組織中具有最短之β粒子最大射程（maximum range）？",
    "o": [
     "⁸⁹Sr",
     "32P",

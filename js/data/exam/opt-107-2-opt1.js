@@ -21,7 +21,7 @@ window.APP_EXAM_PAPERS['opt-107-2-opt1'] = {
    "type": "single",
    "q": "有關視網膜色素上皮（retinal pigment epithelium）和視網膜神經感覺層（neurosensory retina）之胚胎發育來源的敘述，下列何者正確？",
    "o": [
-    "視網膜色素上皮來自神經外胚層（neural ectoderm）；視網膜神經感覺層來自體表外胚層（surfaceectoderm）",
+    "視網膜色素上皮來自神經外胚層（neural ectoderm）；視網膜神經感覺層來自體表外胚層（surface ectoderm）",
     "兩者皆來自於神經外胚層",
     "兩者皆來自於體表外胚層",
     "視網膜色素上皮來自體表外胚層；視網膜神經感覺層來自神經外胚層"
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['opt-107-2-opt1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列那些血管系統若發生嚴重的病變且壓迫神經後，可能會引起左側單眼視野全盲？①右側眼動脈瘤（ophthalmic artery aneurysm） ②左側眼動脈瘤 ③右側前脈絡叢動脈阻塞（occlusion of anteriorchoroidal artery） ④左側前脈絡叢動脈阻塞",
+   "q": "下列那些血管系統若發生嚴重的病變且壓迫神經後，可能會引起左側單眼視野全盲？①右側眼動脈瘤（ophthalmic artery aneurysm） ②左側眼動脈瘤 ③右側前脈絡叢動脈阻塞（occlusion of anterior choroidal artery） ④左側前脈絡叢動脈阻塞",
    "o": [
     "①③",
     "僅②",
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['opt-107-2-opt1'] = {
    "q": "有關眼部靜脈循環的敘述，下列何者錯誤？",
    "o": [
     "中心視網膜靜脈流入上眼靜脈（superior ophthalmic vein）",
-    "渦狀靜脈（vortex vein）收集來自虹膜，睫狀體和脈絡膜的血流，匯入上眼靜脈和下眼靜脈（inferiorophthalmic vein）",
+    "渦狀靜脈（vortex vein）收集來自虹膜，睫狀體和脈絡膜的血流，匯入上眼靜脈和下眼靜脈（inferior ophthalmic vein）",
     "視網膜靜脈的直徑比視網膜動脈的直徑小",
     "眼部靜脈最後匯入海綿靜脈竇（cavernous sinus）"
    ],

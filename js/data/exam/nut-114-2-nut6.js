@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut6'] = {
    "q": "有關健康食品安全性評估試驗，下列敘述何者錯誤？",
    "o": [
     "依據「分層試驗法（tiered approach）」概念，由急性毒性試驗取得NOEL量，得依序執行相關試驗",
-    "得依據經濟合作暨發展組織（OECD）化學品測試指引方法（Guidelines for the Testing ofChemicals）來實施",
+    "得依據經濟合作暨發展組織（OECD）化學品測試指引方法（Guidelines for the Testing of Chemicals）來實施",
     "實驗動物的測試樣品每日介入量應低於每日總飲食攝取量的5％",
     "應優先採用國際認可之減量、減低痛苦或縮短時程之活體試驗方法"
    ],

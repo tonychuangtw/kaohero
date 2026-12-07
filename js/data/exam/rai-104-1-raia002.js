@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raia002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "She loved being out on the mountains. There was something special about stepping out of a tent into the pristineearly morning and being ＿＿＿ by the solitude and beauty around her.",
+   "q": "She loved being out on the mountains. There was something special about stepping out of a tent into the pristine early morning and being ＿＿＿ by the solitude and beauty around her.",
    "o": [
     "undermined",
     "substituted",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raia002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Because of the soldier’s open ＿＿＿ of established rules, the commander decided to confine him to the barrack aspunishment.",
+   "q": "Because of the soldier’s open ＿＿＿ of established rules, the commander decided to confine him to the barrack as punishment.",
    "o": [
     "residence",
     "defiance",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raia002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Much as we care about profit making, our company ＿＿＿ the principle of making business deals on an honest andmutually beneficial basis.",
+   "q": "Much as we care about profit making, our company ＿＿＿ the principle of making business deals on an honest and mutually beneficial basis.",
    "o": [
     "advocates",
     "decays",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raia002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "When the fire started, the security guard acted ＿＿＿ to first call 119 and then turned on the broadcasting systemto get all the residents out of the apartment building quickly.",
+   "q": "When the fire started, the security guard acted ＿＿＿ to first call 119 and then turned on the broadcasting system to get all the residents out of the apartment building quickly.",
    "o": [
     "congenially",
     "prominently",

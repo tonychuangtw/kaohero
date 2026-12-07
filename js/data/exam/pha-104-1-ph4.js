@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "調製1% atropine sulfate溶液15 mL，須加多少mg的NaCl使成等張溶液？（1 g atropinesulfate的NaCl equivalent為0.13 g）",
+   "q": "調製1% atropine sulfate溶液15 mL，須加多少mg的NaCl使成等張溶液？（1 g atropine sulfate的NaCl equivalent為0.13 g）",
    "o": [
     "39.2",
     "57.6",
@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何類治療過敏性鼻炎鼻噴劑藥品，不建議長期使用，否則易引起rhinitismedicamentosa？",
+   "q": "下列何類治療過敏性鼻炎鼻噴劑藥品，不建議長期使用，否則易引起rhinitis medicamentosa？",
    "o": [
     "anticholinergics",
     "antihistamines",

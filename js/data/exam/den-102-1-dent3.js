@@ -137,7 +137,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent3'] = {
     "為了得到更可靠測試結果，冷溫試驗（cold test）應伴隨電髓試驗（EPT）",
     "成熟且未受外傷之牙齒對冷溫試驗（cold test）及電髓試驗（EPT）無反應，該牙齒應考慮為失活牙",
     "窩洞測試（test cavity）方法最常用於牙髓活性測試",
-    "咬合測試（biting test）為正反應時，代表可能有斷裂咬頭（fractured cusp）或裂齒（crackedtooth）現象存在"
+    "咬合測試（biting test）為正反應時，代表可能有斷裂咬頭（fractured cusp）或裂齒（cracked tooth）現象存在"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此。窩洞測試是破壞性的最後手段，只在其他測試無法判定時才使用，絕不是「最常用」的方法。\n❌ (A) 正確。冷測與電髓測試併用可提高診斷的可靠度。\n❌ (B) 正確。成熟且無外傷史的牙齒對兩種測試都無反應時應視為失活。\n❌ (D) 正確。咬合測試陽性提示咬頭斷裂或裂齒。\n📚 出處：Cohen's Pathways of the Pulp，牙髓診斷章節"
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "有關interleukin-1 genotype positive與negative的病人，在牙周維護性治療（supportiveperiodontal therapy, SPT）的回診調查敘述，下列何者正確？①在一年的回診調查中，bleedingon probing的比例，genotype positive的病人比negative的病人高 ②在一年的回診調查中，bleeding on probing改善程度的比例，genotype positive的病人比negative的病人高 ③在五年的回診調查中，牙周囊袋的深度數值比，genotype positive的病人比negative的病人高",
+   "q": "有關interleukin-1 genotype positive與negative的病人，在牙周維護性治療（supportive periodontal therapy, SPT）的回診調查敘述，下列何者正確？①在一年的回診調查中，bleeding on probing的比例，genotype positive的病人比negative的病人高 ②在一年的回診調查中，bleeding on probing改善程度的比例，genotype positive的病人比negative的病人高 ③在五年的回診調查中，牙周囊袋的深度數值比，genotype positive的病人比negative的病人高",
    "o": [
     "僅②",
     "①②",

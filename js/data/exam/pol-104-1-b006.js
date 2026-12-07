@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A new bill urging US President Obama to push for observer ＿＿＿ for Taiwan in the International CriminalPolice Organization (Interpol) was introduced into the US Congress.",
+   "q": "A new bill urging US President Obama to push for observer ＿＿＿ for Taiwan in the International Criminal Police Organization (Interpol) was introduced into the US Congress.",
    "o": [
     "squad",
     "squat",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A passenger plane was forced to make an emergency ＿＿＿ yesterday after an air traffic control received abomb threat.",
+   "q": "A passenger plane was forced to make an emergency ＿＿＿ yesterday after an air traffic control received a bomb threat.",
    "o": [
     "exit",
     "landing",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "After a fatal traffic accident, authorities urge motorists to obey road safety rules and ＿＿＿ to vehicles withright of way.",
+   "q": "After a fatal traffic accident, authorities urge motorists to obey road safety rules and ＿＿＿ to vehicles with right of way.",
    "o": [
     "bow",
     "dedicate",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A series of traffic control measures were ＿＿＿ on all freeways throughout Taiwan during the Tomb-SweepingFestival from April 3-6.",
+   "q": "A series of traffic control measures were ＿＿＿ on all freeways throughout Taiwan during the Tomb-Sweeping Festival from April 3-6.",
    "o": [
     "dismantled",
     "implemented",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan and the Kingdom of Swaziland have signed a memorandum of understanding (MOU) to cooperate onanti-terrorism, immigration affairs, and the prevention of human ＿＿＿ .",
+   "q": "Taiwan and the Kingdom of Swaziland have signed a memorandum of understanding (MOU) to cooperate on anti-terrorism, immigration affairs, and the prevention of human ＿＿＿ .",
    "o": [
     "hygiene",
     "longevity",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The White House says U.S. President Barack Obama is removing Cuba from a list of state sponsors of terrorism.The removal is an important step in the president’s efforts to ＿＿＿ relations between the two countries.",
+   "q": "The White House says U.S. President Barack Obama is removing Cuba from a list of state sponsors of terrorism. The removal is an important step in the president’s efforts to ＿＿＿ relations between the two countries.",
    "o": [
     "designate",
     "impress",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "One billion teenagers and young adults around the world risk losing their hearing by listening to loud music. TheU.N. agency is asking young people to turn down the volume to prevent ＿＿＿ damage to their hearing.",
+   "q": "One billion teenagers and young adults around the world risk losing their hearing by listening to loud music. The U.N. agency is asking young people to turn down the volume to prevent ＿＿＿ damage to their hearing.",
    "o": [
     "reluctant",
     "intimate",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A 100-year-old Japanese woman Ms.Nagaoka became the world’s first centenarian to complete a 1,500-meterfreestyle swimming competition in a 25-meter pool. Her race was not a race of speed but of ＿＿＿ , or not givingup.",
+   "q": "A 100-year-old Japanese woman Ms.Nagaoka became the world’s first centenarian to complete a 1,500-meter freestyle swimming competition in a 25-meter pool. Her race was not a race of speed but of ＿＿＿ , or not giving up.",
    "o": [
     "frustration",
     "endurance",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "At least 33 miners are confirmed dead from an explosion at a coal mine in the Ukrainian city of Donetsk. Mostof the injured miners are suffering from severe burns, smoke ＿＿＿ and shock and are treated in the hospital.",
+   "q": "At least 33 miners are confirmed dead from an explosion at a coal mine in the Ukrainian city of Donetsk. Most of the injured miners are suffering from severe burns, smoke ＿＿＿ and shock and are treated in the hospital.",
    "o": [
     "ignorance",
     "paradox",
@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b006'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, how many departments have a distinct policy for domestic violence concerningofficers?",
+   "q": "According to the passage, how many departments have a distinct policy for domestic violence concerning officers?",
    "o": [
     "1",
     "3",

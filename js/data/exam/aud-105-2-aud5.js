@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['aud-105-2-aud5'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "根據美國耳鼻喉頭頸外科學會 1995 年的臨床指引，下列何者是確切診斷美尼爾氏症（Meniere’sdisease）的條件之一？",
+   "q": "根據美國耳鼻喉頭頸外科學會 1995 年的臨床指引，下列何者是確切診斷美尼爾氏症（Meniere’s disease）的條件之一？",
    "o": [
     "耳蝸電圖（electrocochleography）SP/AP 比值變大",
     "前庭誘發頸肌電位（cVEMP）p13-n23 振幅變大",
@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['aud-105-2-aud5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "溝通策略的運用中，特定性修補策略（specific repair strategy）和非特定性修補策略（nonspecific repairstrategy）的差別為何？",
+   "q": "溝通策略的運用中，特定性修補策略（specific repair strategy）和非特定性修補策略（nonspecific repair strategy）的差別為何？",
    "o": [
     "非特定性修補策略提供明確的方式，引導溝通夥伴進一步提供溝通訊息",
     "特定性修補策略提供明確的方式，引導溝通夥伴進一步提供溝通訊息",
@@ -1078,7 +1078,7 @@ window.APP_EXAM_PAPERS['aud-105-2-aud5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "進行語詞辨識聽力測驗時，可比較那些施測情境的得分，以評估個案的讀話增強能力（speechreadingenhancement）？①僅聽覺 ②僅視覺 ③聽覺加視覺",
+   "q": "進行語詞辨識聽力測驗時，可比較那些施測情境的得分，以評估個案的讀話增強能力（speechreading enhancement）？①僅聽覺 ②僅視覺 ③聽覺加視覺",
    "o": [
     "僅②③",
     "僅①③",

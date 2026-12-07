@@ -840,7 +840,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud3'] = {
    "type": "single",
    "q": "關於頸前庭誘發肌電位（cervical VEMP）的敘述，下列何者正確？",
    "o": [
-    "神經傳導路徑為 superior vestibular nerve→lateral vestibular nucleus→medial vestibulospinaltract→SCM muscle",
+    "神經傳導路徑為 superior vestibular nerve→lateral vestibular nucleus→medial vestibulospinal tract→SCM muscle",
     "最穩定存在的組成波為 p13 和 n23 波，以 p13 潛時和 p13-n23 波幅相對大小為判讀主要依據",
     "p13-n23 波幅大小在不同個體間差異大，但個體內變化小",
     "傳導性聽損不會影響頸前庭誘發肌電位的出現"
@@ -992,7 +992,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "3 歲兒童被轉介聽力檢查，結果如下：無法取得行為聽閾，鼓室圖為 type B，通過 DPOAE screeningmode，下列敘述何者正確？",
+   "q": "3 歲兒童被轉介聽力檢查，結果如下：無法取得行為聽閾，鼓室圖為 type B，通過 DPOAE screening mode，下列敘述何者正確？",
    "o": [
     "可以確定沒有感音性聽損",
     "可以確定有顯著的傳導性聽損成分",

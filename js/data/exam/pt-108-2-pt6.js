@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['pt-108-2-pt6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "正常足月新生兒於出生3天時進行中文版神經行為發展評估（Neonatal Neurobehavioral Examination-ChineseVersion），最可能出現下列那種表現？",
+   "q": "正常足月新生兒於出生3天時進行中文版神經行為發展評估（Neonatal Neurobehavioral Examination-Chinese Version），最可能出現下列那種表現？",
    "o": [
     "手臂彈回（arm recoil）： 2～3秒內手臂屈曲小於100度",
     "圍巾反應（scarf）：手臂拉向對側肩膀過身體中線時，未出現阻力",

@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "使用nasal cannula時，呼吸型態的變化會影響吸入氧濃度（FiO₂），下列那些狀況會造成FiO₂增加？①mouth-open breathing ②high inspiratory flow ③fast rate of breathing ④small minuteventilation ⑤long inspiratory time ⑥high I：E ratio",
+   "q": "使用nasal cannula時，呼吸型態的變化會影響吸入氧濃度（FiO₂），下列那些狀況會造成FiO₂增加？①mouth-open breathing ②high inspiratory flow ③fast rate of breathing ④small minute ventilation ⑤long inspiratory time ⑥high I：E ratio",
    "o": [
     "僅②③⑥",
     "僅④⑤⑥",

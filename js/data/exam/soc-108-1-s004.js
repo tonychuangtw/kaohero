@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['soc-108-1-s004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "導致社區居民只能「在社區受照顧」（care in the community）而無法「由社區照顧」（care by thecommunity）之因素，下列何者正確？①社區志工主觀性過強 ②社區財務能力不穩定 ③社區資源過於豐沛多元 ④社區服務持續力有限",
+   "q": "導致社區居民只能「在社區受照顧」（care in the community）而無法「由社區照顧」（care by the community）之因素，下列何者正確？①社區志工主觀性過強 ②社區財務能力不穩定 ③社區資源過於豐沛多元 ④社區服務持續力有限",
    "o": [
     "①②",
     "②④",

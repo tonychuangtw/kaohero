@@ -938,7 +938,7 @@ window.APP_EXAM_PAPERS['vet-106-1-vet1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "有關 E. coli O157:H7的敘述何者正確？①常造成家畜的感染及發病 ②在人常造成腸出血性大腸桿菌症（enterohemorrhagiccolibacillosis） ③人的感染常與食用未經煮熟的污染牛絞肉（ground beef）有關",
+   "q": "有關 E. coli O157:H7的敘述何者正確？①常造成家畜的感染及發病 ②在人常造成腸出血性大腸桿菌症（enterohemorrhagic colibacillosis） ③人的感染常與食用未經煮熟的污染牛絞肉（ground beef）有關",
    "o": [
     "僅①②",
     "僅①③",
@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['vet-106-1-vet1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "有關犬先天性門脈體循環分流 （congenital portosystemic shunt） 的敘述何者正確 ？①患犬容易因肝腦病（hepaticencephalopathy）產生昏迷 ②肝臟因嚴重纖維化呈灰白及萎縮狀 ③組織病變的特徵是門脈區小動脈增生",
+   "q": "有關犬先天性門脈體循環分流 （congenital portosystemic shunt） 的敘述何者正確 ？①患犬容易因肝腦病（hepatic encephalopathy）產生昏迷 ②肝臟因嚴重纖維化呈灰白及萎縮狀 ③組織病變的特徵是門脈區小動脈增生",
    "o": [
     "僅①②",
     "僅①③",

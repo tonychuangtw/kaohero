@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['nur-113-1-nur1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最可能同時降低動脈血壓波振幅（arterial pulse wave）與動脈血壓波速度（pulse wavevelocity）？",
+   "q": "下列何者最可能同時降低動脈血壓波振幅（arterial pulse wave）與動脈血壓波速度（pulse wave velocity）？",
    "o": [
     "粥狀動脈硬化",
     "動脈老化",

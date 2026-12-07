@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "As fires can be caused by or involve many _____ sources and fuels, fire investigators need to know not onlythe science of fire behavior, but also to have a working understanding of many different areas of studies,including construction, electricity, human behavior, and mechanical devices.",
+   "q": "As fires can be caused by or involve many _____ sources and fuels, fire investigators need to know not only the science of fire behavior, but also to have a working understanding of many different areas of studies, including construction, electricity, human behavior, and mechanical devices.",
    "o": [
     "confession",
     "ignition",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Changes in a building’s _____ or presence of an external wind can increase the energy release of a fire andthe spread of fire gases.",
+   "q": "Changes in a building’s _____ or presence of an external wind can increase the energy release of a fire and the spread of fire gases.",
    "o": [
     "foundation",
     "conclusion",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A huge fire, apparently started _____, tore through the Grande-Synthe refugee camp in France andfirefighters said at least 10 people had been injured in the blaze at the camp.",
+   "q": "A huge fire, apparently started _____, tore through the Grande-Synthe refugee camp in France and firefighters said at least 10 people had been injured in the blaze at the camp.",
    "o": [
     "conservatively",
     "deliberately",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Generally, the time a fire drill takes to evacuate is measured to _____ that it occurs within a reasonablelength of time.",
+   "q": "Generally, the time a fire drill takes to evacuate is measured to _____ that it occurs within a reasonable length of time.",
    "o": [
     "ensure",
     "reward",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A fire extinguisher consists of a hand-held _____ pressure vessel containing an agent which can bedischarged to extinguish a fire.",
+   "q": "A fire extinguisher consists of a hand-held _____ pressure vessel containing an agent which can be discharged to extinguish a fire.",
    "o": [
     "regional",
     "industrial",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b014'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "After the bridge collapsed, local residents and firefighters tried to rescue people trapped under the _____ formany hours.",
+   "q": "After the bridge collapsed, local residents and firefighters tried to rescue people trapped under the _____ for many hours.",
    "o": [
     "cripples",
     "debris",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b014'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A fire believed to be caused by a lightning bolt forced the shutdown of an oil-capturing system near thegushing Gulf oil well; fortunately it was quickly ______ without injuries.",
+   "q": "A fire believed to be caused by a lightning bolt forced the shutdown of an oil-capturing system near the gushing Gulf oil well; fortunately it was quickly ______ without injuries.",
    "o": [
     "investigated",
     "distinguished",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b014'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "A ______ is a dramatic event caused by a fire, resulting from rapid re-introduction of oxygen to combustionin an oxygen-depleted environment; for example, the breaking of a window or opening of a door to anenclosed space.",
+   "q": "A ______ is a dramatic event caused by a fire, resulting from rapid re-introduction of oxygen to combustion in an oxygen-depleted environment; for example, the breaking of a window or opening of a door to an enclosed space.",
    "o": [
     "backdoor",
     "backdrop",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b014'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Four people were killed and thirteen injured in a fire that swept through a nursing home in Taoyuan. Afterinvestigating the cause of the fire, the fire department said the nursing home appeared to have _____ firecodes several times in the past.",
+   "q": "Four people were killed and thirteen injured in a fire that swept through a nursing home in Taoyuan. After investigating the cause of the fire, the fire department said the nursing home appeared to have _____ fire codes several times in the past.",
    "o": [
     "arrested",
     "impressed",

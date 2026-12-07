@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "嗜中性白血球滲出血管（neutrophil extravasation）的過程，由先到後之順序為何？①transendothelialmigration ②arrest/adhesion ③activation ④rolling",
+   "q": "嗜中性白血球滲出血管（neutrophil extravasation）的過程，由先到後之順序為何？①transendothelial migration ②arrest/adhesion ③activation ④rolling",
    "o": [
     "①②③④",
     "③②④①",

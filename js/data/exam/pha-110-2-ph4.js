@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何項靜脈注射劑，因添加有機溶媒做為助溶劑，若以一般靜脈輸液稀釋可能沉澱析出，故不宜以IVinfusion方式給藥？",
+   "q": "下列何項靜脈注射劑，因添加有機溶媒做為助溶劑，若以一般靜脈輸液稀釋可能沉澱析出，故不宜以IV infusion方式給藥？",
    "o": [
     "diazepam",
     "aminophylline",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "依據USP <797> Sterile Preparations之規範，low-risk compounded sterile preparations於冷藏條件下，beyond-usedate最長為多少天？",
+   "q": "依據USP <797> Sterile Preparations之規範，low-risk compounded sterile preparations於冷藏條件下，beyond-use date最長為多少天？",
    "o": [
     "7",
     "14",

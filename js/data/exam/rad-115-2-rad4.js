@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "一般 X 光檢查，當管電壓為 90 kVp 的時候，過濾後的制動輻射能譜（filtered bremsstrahlungspectrum），不可能出現下列那些能量的 X 光？①5 keV ②25 keV ③75 keV ④95 keV",
+   "q": "一般 X 光檢查，當管電壓為 90 kVp 的時候，過濾後的制動輻射能譜（filtered bremsstrahlung spectrum），不可能出現下列那些能量的 X 光？①5 keV ②25 keV ③75 keV ④95 keV",
    "o": [
     "①②",
     "②③",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "CT 分別使用①75kVp、②100 kVp、③125 kVp、④150 kVp 四種管電壓，其水的線性衰減係數（linearattenuation coefficients）及 CT 值（computed tomography number），由大至小依序為何？",
+   "q": "CT 分別使用①75kVp、②100 kVp、③125 kVp、④150 kVp 四種管電壓，其水的線性衰減係數（linear attenuation coefficients）及 CT 值（computed tomography number），由大至小依序為何？",
    "o": [
     "線性衰減係數：①＞②＞③＞④；CT 值：①＞②＞③＞④",
     "線性衰減係數：④＞③＞②＞①；CT 值：④＞③＞②＞①",
@@ -784,7 +784,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "在成像序列中，相位編碼梯度磁場通常會在切面選擇編碼梯度與頻率編碼梯度兩者之間開啟",
     "當相位編碼梯度磁場開啟時，沿相位編碼方向上每個不同位置的質子會產生不同的旋進頻率（即相位差）",
     "當相位編碼梯度磁場關閉後，沿相位編碼方向上每個不同位置的質子間之相位差就馬上消失",
-    "在成像序列中，相位編碼梯度改變的次數決定影像中相位編碼方向的個數（number of phase-encodingsteps）"
+    "在成像序列中，相位編碼梯度改變的次數決定影像中相位編碼方向的個數（number of phase-encoding steps）"
    ],
    "a": 2,
    "exp": "✅ (C) 相位梯度關閉後，各位置由該梯度造成的頻率差消失，但已累積的相位差會保留，後續才能依相位重建位置。\n❌ (A) 在傳統二維序列中，相位編碼梯度通常設於切面激發後、讀出梯度前。\n❌ (B) 梯度開啟期間，各位置的旋進頻率不同，經過一段時間就累積出不同相位。\n❌ (D) 使用不同的相位編碼梯度面積可取得不同的 k 空間線，構成相位編碼步數。\n📚 出處：MRI 相位編碼梯度與梯度關閉後的相位保留"

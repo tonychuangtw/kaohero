@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Chaque jour, la SNCF fait circuler en moyenne 15,000 trains commerciaux ettransporte cinq millions de ＿＿＿ .",
+   "q": "Chaque jour, la SNCF fait circuler en moyenne 15,000 trains commerciaux et transporte cinq millions de ＿＿＿ .",
    "o": [
     "voyageurs",
     "piétons",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "La Marseillaise est un chant patriotique de la Révolution française. Elle est adoptéecomme ＿＿＿ national français.",
+   "q": "La Marseillaise est un chant patriotique de la Révolution française. Elle est adoptée comme ＿＿＿ national français.",
    "o": [
     "hymne",
     "drapeau",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Notre-Dame de Paris est l’un des ＿＿＿ les plus emblématiques de Paris et de laFrance.",
+   "q": "Notre-Dame de Paris est l’un des ＿＿＿ les plus emblématiques de Paris et de la France.",
    "o": [
     "monuments",
     "établissements",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Béatrice voudrait acheter un appartement, mais elle n’a pas assez d’argent. Elledoit ＿＿＿ de l’argent à la banque.",
+   "q": "Béatrice voudrait acheter un appartement, mais elle n’a pas assez d’argent. Elle doit ＿＿＿ de l’argent à la banque.",
    "o": [
     "prêter",
     "retirer",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Le travail de l’hôtesse de l’air et ＿＿＿ est d’accueillir les passagers en avion et deservir les repas.",
+   "q": "Le travail de l’hôtesse de l’air et ＿＿＿ est d’accueillir les passagers en avion et de servir les repas.",
    "o": [
     "du pilote",
     "du contrôleur aérien",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A: Excusez-moi, je voudrais me ＿＿＿ sur le Musée du Louvre. B: L’office dutourisme est là-bas.",
+   "q": "A: Excusez-moi, je voudrais me ＿＿＿ sur le Musée du Louvre. B: L’office du tourisme est là-bas.",
    "o": [
     "rendre",
     "trouver",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Serveur: ＿＿＿ vous prenez comme boisson?Client: Je voudrais un café au lait, s’il vous plaît.",
+   "q": "Serveur: ＿＿＿ vous prenez comme boisson? Client: Je voudrais un café au lait, s’il vous plaît.",
    "o": [
     "Qu’est-ce qui",
     "Qu’est-ce que",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A: Tu as demandé une brochure sur l’Andalousie à l’agent de l’acceuil de l’office dutourisme ?B: Oui, je ＿＿＿ ai demandé une hier après mon travail.",
+   "q": "A: Tu as demandé une brochure sur l’Andalousie à l’agent de l’acceuil de l’office du tourisme ?B: Oui, je ＿＿＿ ai demandé une hier après mon travail.",
    "o": [
     "lui l’",
     "la lui",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Hôtesse: Est-ce qu’il y a quelqu’un pour vous accompagner à l’aéroport?Voyageur: Non, ＿＿＿ pour nous accompagner.",
+   "q": "Hôtesse: Est-ce qu’il y a quelqu’un pour vous accompagner à l’aéroport? Voyageur: Non, ＿＿＿ pour nous accompagner.",
    "o": [
     "il n’y a plus de personne",
     "il n’y a rien",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Le Musée d’Orsay fermera au public ＿＿＿ dix minutes et n’accueillira plus devisiteurs.",
+   "q": "Le Musée d’Orsay fermera au public ＿＿＿ dix minutes et n’accueillira plus de visiteurs.",
    "o": [
     "il y a",
     "depuis",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Voyageuse: Pouvez-vous m’indiquer ＿＿＿ aller à la gare?Agent de l’accueil: C’est facile, prenez la première rue à gauche et continuez toutdroit.",
+   "q": "Voyageuse: Pouvez-vous m’indiquer ＿＿＿ aller à la gare? Agent de l’accueil: C’est facile, prenez la première rue à gauche et continuez tout droit.",
    "o": [
     "où",
     "quand",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "On va se loger à l’Hôtel de l’Or. C’est un ＿＿＿ avec une vue magnifique en pleincoeur de Paris.",
+   "q": "On va se loger à l’Hôtel de l’Or. C’est un ＿＿＿ avec une vue magnifique en plein coeur de Paris.",
    "o": [
     "beau hôtel",
     "nouvel hôtel",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Dépêchez-vous, le guide nous ＿＿＿ dans le hall de l’hôtel! On va découvrirAmsterdam et déguster des produits locaux.",
+   "q": "Dépêchez-vous, le guide nous ＿＿＿ dans le hall de l’hôtel! On va découvrir Amsterdam et déguster des produits locaux.",
    "o": [
     "attends",
     "attend",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "En France, le dîner doit être un peu plus léger que le déjeuner. Selon le vieux dictonfrançais, 《Il faut prendre le petit-déjeuner comme un roi, déjeuner comme un prince,dîner comme ＿＿＿ .》",
+   "q": "En France, le dîner doit être un peu plus léger que le déjeuner. Selon le vieux dicton français, 《Il faut prendre le petit-déjeuner comme un roi, déjeuner comme un prince, dîner comme ＿＿＿ .》",
    "o": [
     "une princesse",
     "un enfant",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A: Où est mon portefeuille? Je ne le trouve plus.B: Tu dois aller au commissariat pour ＿＿＿ le vol.",
+   "q": "A: Où est mon portefeuille? Je ne le trouve plus. B: Tu dois aller au commissariat pour ＿＿＿ le vol.",
    "o": [
     "discuter",
     "faire",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Bonjour, madame. Je suis votre client. J’ai séjourné dans votre hôtel les 2 et 3janvier. ＿＿＿ j’ai été très déçu de mon séjour. En effet, le service dans les étagesétait tout à fait insatisfaisant.",
+   "q": "Bonjour, madame. Je suis votre client. J’ai séjourné dans votre hôtel les 2 et 3 janvier. ＿＿＿ j’ai été très déçu de mon séjour. En effet, le service dans les étages était tout à fait insatisfaisant.",
    "o": [
     "D’abord",
     "Cependant",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Cliente: Est-ce que je peux essayer cette jupe, s’il vous plaît?La vendeuse: Oui, madame, ＿＿＿ d’essayage sont au fond.",
+   "q": "Cliente: Est-ce que je peux essayer cette jupe, s’il vous plaît? La vendeuse: Oui, madame, ＿＿＿ d’essayage sont au fond.",
    "o": [
     "les chambres",
     "les toilettes",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Client: Où est-ce que je peux trouver un rasoir électrique ?Vendeuse: ＿＿＿ , monsieur. C’est au deuxième étage, à gauche en sortant del’escalator.",
+   "q": "Client: Où est-ce que je peux trouver un rasoir électrique ?Vendeuse: ＿＿＿ , monsieur. C’est au deuxième étage, à gauche en sortant de l’escalator.",
    "o": [
     "Au rayon parfumerie",
     "Au rayon vêtements",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Client: Monsieur, je viens ＿＿＿ l’avion pour Amsterdam! Est-ce que vous pouvezme mettre sur un autre vol?Vendeur: Oui, mais vos billets ne sont pas remboursables.",
+   "q": "Client: Monsieur, je viens ＿＿＿ l’avion pour Amsterdam! Est-ce que vous pouvez me mettre sur un autre vol? Vendeur: Oui, mais vos billets ne sont pas remboursables.",
    "o": [
     "de prendre",
     "de faire",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ un rhume en attendant le bus dans le froid.B: Va chercher de l’aspirine à la pharmacie.",
+   "q": "A: ＿＿＿ un rhume en attendant le bus dans le froid. B: Va chercher de l’aspirine à la pharmacie.",
    "o": [
     "Tu as eu",
     "Tu as été",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Patient: Docteur, j’ai mal à la tête et à la gorge.Docteur: ＿＿＿ ?Patient: Oui, 39.2℃.",
+   "q": "Patient: Docteur, j’ai mal à la tête et à la gorge. Docteur: ＿＿＿ ?Patient: Oui, 39.2℃.",
    "o": [
     "Vous toussez",
     "Vous avez de la fièvre",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Après avoir confirmé leur réservation, les clients doivent verser ＿＿＿ total un moisavant leur départ.",
+   "q": "Après avoir confirmé leur réservation, les clients doivent verser ＿＿＿ total un mois avant leur départ.",
    "o": [
     "le montant",
     "le prix",
@@ -1042,7 +1042,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "n’est pas un cadeau convenable à offrir quand on est invité à dîner chez unami.",
+   "q": "n’est pas un cadeau convenable à offrir quand on est invité à dîner chez un ami.",
    "o": [
     "Un livre",
     "Un bouquet de fleurs",
@@ -1132,7 +1132,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Parmi les monuments parisiens suivants, lequel n’est pas encore apparu au XIXesiècle?",
+   "q": "Parmi les monuments parisiens suivants, lequel n’est pas encore apparu au XIXe siècle?",
    "o": [
     "Grand Palais",
     "Tour Eiffel",

@@ -277,7 +277,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent2'] = {
    "q": "關於造釉細胞纖維瘤（ameloblastic fibroma）的敘述，下列何者正確？",
    "o": [
     "增生的齒源上皮與間葉細胞均為腫瘤細胞",
-    "若發生惡性化（ameloblastic fibrosarcoma）時，齒源上皮及間葉細胞會出現細胞異型（cytologicatypia）",
+    "若發生惡性化（ameloblastic fibrosarcoma）時，齒源上皮及間葉細胞會出現細胞異型（cytologic atypia）",
     "若發生惡性化（ameloblastic fibrosarcoma）時，僅齒源上皮會出現細胞異型（cytologic atypia）",
     "僅增生的齒源上皮為腫瘤細胞"
    ],
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列材料熱膨脹係數（coefficient of thermal expansion）最高與最低分別是何者？①牙本質（dentin） ②牙釉質（enamel） ③金鈀合金（gold-palladium alloy） ④第二型玻璃離子體（typeII glass ionomer）",
+   "q": "下列材料熱膨脹係數（coefficient of thermal expansion）最高與最低分別是何者？①牙本質（dentin） ②牙釉質（enamel） ③金鈀合金（gold-palladium alloy） ④第二型玻璃離子體（type II glass ionomer）",
    "o": [
     "最高①；最低②",
     "最高③；最低①",

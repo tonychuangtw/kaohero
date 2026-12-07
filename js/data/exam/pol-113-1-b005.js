@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b005'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "社會學家米爾斯（C. Wright Millis）曾強調社會學可增進人們的「社會學的想像」（sociologicalimagination）。下列何者不是米爾斯所主張之社會學想像的內容？",
+   "q": "社會學家米爾斯（C. Wright Millis）曾強調社會學可增進人們的「社會學的想像」（sociological imagination）。下列何者不是米爾斯所主張之社會學想像的內容？",
    "o": [
     "社會學關心個人的各種議題",
     "社會學嘗試了解個人與所處社會的關係",
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b005'] = {
    "q": "下列關於古典社會學家所提出之相關理論或觀念的陳述，何者正確？",
    "o": [
     "馬克思（Karl Marx）的許多論述主要都是針對社會主義的生產制度提出嚴厲的批判",
-    "涂爾幹（Emile Durkheim）所提出的社會分工論，主要是在說明現代社會秩序的維持，是從過去人與人之間有機連結（organic solidarity）為基礎的社會，轉換成以機械連結（mechanicalsolidarity）為基礎的社會",
+    "涂爾幹（Emile Durkheim）所提出的社會分工論，主要是在說明現代社會秩序的維持，是從過去人與人之間有機連結（organic solidarity）為基礎的社會，轉換成以機械連結（mechanical solidarity）為基礎的社會",
     "韋伯（Max Weber）的社會學可稱之為「詮釋社會學」，因為他認為在社會中人的行動是具有主觀意識，因此必須從「行動者」的角度來理解其意義",
     "馬克思（Karl Marx）所提出的迷亂理論（anomie theory），主要在說明現代社會中工人所從事的生產工作與其生活產生脫節，而失去對生活控制的現象"
    ],

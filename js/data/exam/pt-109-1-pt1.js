@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "材料性質在應力—應變曲線圖中的彈性區域內有較高斜率時，表示此材料：①有較低的彈性模量（elasticmodulus） ②有較高的彈性模量 ③容易變形 ④不易變形",
+   "q": "材料性質在應力—應變曲線圖中的彈性區域內有較高斜率時，表示此材料：①有較低的彈性模量（elastic modulus） ②有較高的彈性模量 ③容易變形 ④不易變形",
    "o": [
     "僅①③",
     "僅①④",
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "執行下頷骨向左側移（left lateral excursion of the mandible）活動時，需要那些肌肉參與？①內翼肌（medialpterygoid muscle） ②外翼肌（lateral pterygoid muscle） ③咬肌（masseter） ④顳肌（temporalis）",
+   "q": "執行下頷骨向左側移（left lateral excursion of the mandible）活動時，需要那些肌肉參與？①內翼肌（medial pterygoid muscle） ②外翼肌（lateral pterygoid muscle） ③咬肌（masseter） ④顳肌（temporalis）",
    "o": [
     "僅①②",
     "僅③④",
@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下圖為高爾夫的揮杆動作，分為擊球準備期（approach）、舉杆期（backswing）、下杆期（forwardswing）、加速期（acceleration）、隨勢早期（early follow-through）與隨勢晚期（late follow-through）六個階段，下列敘述何者錯誤？",
+   "q": "下圖為高爾夫的揮杆動作，分為擊球準備期（approach）、舉杆期（backswing）、下杆期（forward swing）、加速期（acceleration）、隨勢早期（early follow-through）與隨勢晚期（late follow-through）六個階段，下列敘述何者錯誤？",
    "o": [
     "高爾夫揮杆動作需要複雜的肩關節肌肉協調",
     "舉杆期的主要動作是軀幹和頭部的旋轉，眼睛要注視著移動的球杆",

@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "一位認知功能在瑞秋洛斯阿米哥斯認知功能程度量表（Rancho Los Amigos Levels of CognitiveFunctioning）第四期的創傷性腦傷患者，若要訓練其走路功能，依據Gentile的環境分類方法，在何種環境下進行訓練較為安全且適當？",
+   "q": "一位認知功能在瑞秋洛斯阿米哥斯認知功能程度量表（Rancho Los Amigos Levels of Cognitive Functioning）第四期的創傷性腦傷患者，若要訓練其走路功能，依據Gentile的環境分類方法，在何種環境下進行訓練較為安全且適當？",
    "o": [
     "靜態一致",
     "靜態變化",
@@ -722,7 +722,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "巴金森氏病患者容易出現下列那些問題？①傾向增加步頻來加快行走速度 ②時而凍結步態（freezinggait）、時而拖曳步態（shuffling gait） ③屈肌會趨向縮短、伸肌會趨向伸長 ④走路轉彎時，會跨大步加速轉彎",
+   "q": "巴金森氏病患者容易出現下列那些問題？①傾向增加步頻來加快行走速度 ②時而凍結步態（freezing gait）、時而拖曳步態（shuffling gait） ③屈肌會趨向縮短、伸肌會趨向伸長 ④走路轉彎時，會跨大步加速轉彎",
    "o": [
     "僅①②③",
     "僅①②④",

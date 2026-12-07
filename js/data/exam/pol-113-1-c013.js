@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Building standards in disaster-prone areas ＿＿＿ that buildings must be strong and resistant to damage orcollapse.",
+   "q": "Building standards in disaster-prone areas ＿＿＿ that buildings must be strong and resistant to damage or collapse.",
    "o": [
     "recommend",
     "permit",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Emergency medical technicians are trained to provide ＿＿＿ care and administer the right treatment to save thevictim’s life before help arrives.",
+   "q": "Emergency medical technicians are trained to provide ＿＿＿ care and administer the right treatment to save the victim’s life before help arrives.",
    "o": [
     "prolonged",
     "delayed",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Particular programs such as rescue operations in high mountains require ＿＿＿ navigation skills for an orderlyevacuation.",
+   "q": "Particular programs such as rescue operations in high mountains require ＿＿＿ navigation skills for an orderly evacuation.",
    "o": [
     "advanced",
     "limited",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A good communication plan must be in place for emergency management to ensure everyone knows what to do,and all team members ＿＿＿ their tasks.",
+   "q": "A good communication plan must be in place for emergency management to ensure everyone knows what to do, and all team members ＿＿＿ their tasks.",
    "o": [
     "overlook",
     "underestimate",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Some environmental conditions such as gusty wind can enlarge a wildfire and contribute to the occurrence ofextreme fire ＿＿＿ .",
+   "q": "Some environmental conditions such as gusty wind can enlarge a wildfire and contribute to the occurrence of extreme fire ＿＿＿ .",
    "o": [
     "behavior",
     "pattern",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "When the carbon monoxide detector triggers an alarm, you are advised to ＿＿＿ the monitored area and turn offfuel-burning appliances immediately.",
+   "q": "When the carbon monoxide detector triggers an alarm, you are advised to ＿＿＿ the monitored area and turn off fuel-burning appliances immediately.",
    "o": [
     "vacate",
     "light up",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "In order to prevent safety issues caused by overcrowding, the ＿＿＿ of public places such as shopping malls,department stores, exhibition halls should be regulated clearly.",
+   "q": "In order to prevent safety issues caused by overcrowding, the ＿＿＿ of public places such as shopping malls, department stores, exhibition halls should be regulated clearly.",
    "o": [
     "size",
     "capacity",

@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "This company has been ＿＿＿ . It makes products ranging from aircraft engines to insurance, medicaltechnology and plastics.",
+   "q": "This company has been ＿＿＿ . It makes products ranging from aircraft engines to insurance, medical technology and plastics.",
    "o": [
     "diversified",
     "shortened",

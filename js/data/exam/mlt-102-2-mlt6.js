@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何種菌感染後，最可能併發風濕熱（rheumatic fever）或急性腎絲球體腎炎（acuteglomerulonephritis）？",
+   "q": "下列何種菌感染後，最可能併發風濕熱（rheumatic fever）或急性腎絲球體腎炎（acute glomerulonephritis）？",
    "o": [
     "Abiotrophia defectiva",
     "Enterococcus faecalis",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "從尿液分離之革蘭氏陽性球菌，catalase (＋)，coagulase (－)，對0.04 unit bacitracin及5 μgnovobiocin紙錠均呈抗性，此菌最可能為：",
+   "q": "從尿液分離之革蘭氏陽性球菌，catalase (＋)，coagulase (－)，對0.04 unit bacitracin及5 μg novobiocin紙錠均呈抗性，此菌最可能為：",
    "o": [
     "Aerococcus urinae",
     "Micrococcus luteus",

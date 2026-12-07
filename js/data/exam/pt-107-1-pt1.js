@@ -655,7 +655,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt1'] = {
    "type": "single",
    "q": "下列有關盂肱關節穩定性的敘述，何者錯誤？",
    "o": [
-    "肩關節外展0度時，上盂肱韌帶（superior glenohumeral ligament）和喙肱韌帶（coracohumeralligament）可以限制肱骨頭向下位移",
+    "肩關節外展0度時，上盂肱韌帶（superior glenohumeral ligament）和喙肱韌帶（coracohumeral ligament）可以限制肱骨頭向下位移",
     "肩關節外展小於45度時，中盂肱韌帶（middle glenohumeral ligament）可以限制肱骨頭向後位移",
     "肩關節外展大於45度時，下盂肱韌帶（inferior glenohumeral ligament）可以限制肱骨頭向前位移",
     "喙肱韌帶（coracohumeral ligament）可以限制肱骨頭向上位移"

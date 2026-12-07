@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['opt-106-2-opt3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "「折射性屈光度不等（refractive anisometropia）較適合配戴隱型眼鏡；而軸向性屈光度不等（axialanisometropia）則適合配戴框架眼鏡。」為下列那一種準則之敘述？",
+   "q": "「折射性屈光度不等（refractive anisometropia）較適合配戴隱型眼鏡；而軸向性屈光度不等（axial anisometropia）則適合配戴框架眼鏡。」為下列那一種準則之敘述？",
    "o": [
     "珀西瓦爾的標準（Percival’s criteria）",
     "30 法則（rule of 30）",

@@ -746,7 +746,7 @@ window.APP_EXAM_PAPERS['vet-104-1-vet2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Enrofloxacin可使theophylline的血中最高濃度（Cmax）增大，並使全身性廓清率（systemicclearance）減少，主要是因：",
+   "q": "Enrofloxacin可使theophylline的血中最高濃度（Cmax）增大，並使全身性廓清率（systemic clearance）減少，主要是因：",
    "o": [
     "減慢theophylline的吸收速率",
     "增加theophylline的分布體積",

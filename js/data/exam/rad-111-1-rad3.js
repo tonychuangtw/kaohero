@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "電腦放射攝影（computed radiography）所使用影像板（imaging plate）之光激發機制（photostimulationmechanism）與下列何種元件或技術相同？",
+   "q": "電腦放射攝影（computed radiography）所使用影像板（imaging plate）之光激發機制（photostimulation mechanism）與下列何種元件或技術相同？",
    "o": [
     "光刺激發光",
     "軟片沖洗技術",
@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "正子斷層掃描的 FDG 核醫藥物用於癌症造影時，通常利用標準攝取值（SUV）來評估相關組織的 FDG 攝取量。SUV 如何由以下三種測量值獲得？ 體重（body weight） 單位體積的藥物活度濃度（concentration ofactivity） 注射到體內的藥物活度（injected activity）",
+   "q": "正子斷層掃描的 FDG 核醫藥物用於癌症造影時，通常利用標準攝取值（SUV）來評估相關組織的 FDG 攝取量。SUV 如何由以下三種測量值獲得？ 體重（body weight） 單位體積的藥物活度濃度（concentration of activity） 注射到體內的藥物活度（injected activity）",
    "o": [
     "",
     "",

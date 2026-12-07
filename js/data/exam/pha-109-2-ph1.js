@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列合併用藥之組合何者最適合用於治療Plasmodium falciparum瘧原蟲引起之惡性瘧疾（falciparummalaria）？",
+   "q": "下列合併用藥之組合何者最適合用於治療Plasmodium falciparum瘧原蟲引起之惡性瘧疾（falciparum malaria）？",
    "o": [
     "artesunate－amodiaquine",
     "isoniazid－rifampin",

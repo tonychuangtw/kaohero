@@ -205,7 +205,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent4'] = {
    "q": "關於齒源性感染的敘述，下列何者正確？",
    "o": [
     "大部分齒源性上顎竇炎都是由犬齒感染引起",
-    "上顎犬齒感染位置若在提口角肌（levator anguli oris）的下方時，可造成眼眶下間隙（infraorbitalspace）的感染",
+    "上顎犬齒感染位置若在提口角肌（levator anguli oris）的下方時，可造成眼眶下間隙（infraorbital space）的感染",
     "上顎臼齒感染，若感染源比頰肌的附著處高，可能發展成頰間隙（buccal space）的感染",
     "下顎第二大臼齒的感染不易擴展至顎下間隙（submandibular space）"
    ],
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "有關雙側矢向分裂截骨術（bilateral sagittal split osteotomy）與下顎枝垂直截骨術（vertical ramusosteotomy）用於治療下顎前突症，下列敘述何者錯誤？",
+   "q": "有關雙側矢向分裂截骨術（bilateral sagittal split osteotomy）與下顎枝垂直截骨術（vertical ramus osteotomy）用於治療下顎前突症，下列敘述何者錯誤？",
    "o": [
     "兩者之骨接合處皆是鬆質骨（cancellous bone）對鬆質骨之骨癒合",
     "前者較後者容易傷到下齒槽神經",
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent4'] = {
    "type": "single",
    "q": "關於傳入神經阻滯所引發牙齒疼痛（odontalgia resulting from deafferentation）的敘述，下列何者錯誤？",
    "o": [
-    "多為持續性的悶痛或燒灼痛（aching or burning pain），也可能會有尖銳的陣發性疼痛（sharpparoxysms）",
+    "多為持續性的悶痛或燒灼痛（aching or burning pain），也可能會有尖銳的陣發性疼痛（sharp paroxysms）",
     "因周邊神經過度活躍（peripheral hyperactivity）引起疼痛時，無法以阻斷麻醉止痛",
     "症狀常持續 4～6 個月以上",
     "通常有手術或外傷的病史"
@@ -1109,7 +1109,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何種囊腫，位於上顎兩正中門齒牙根之間或牙根尖區域（periapical area），且其 X 光影像為單房、放射線透過性病變（unilocular radiolucent lesion），形狀可能為圓形、卵圓形、倒梨形（inverted pearshape）或心臟形（heart shape）？",
+   "q": "下列何種囊腫，位於上顎兩正中門齒牙根之間或牙根尖區域（periapical area），且其 X 光影像為單房、放射線透過性病變（unilocular radiolucent lesion），形狀可能為圓形、卵圓形、倒梨形（inverted pear shape）或心臟形（heart shape）？",
    "o": [
     "鰓裂囊腫（branchial cleft cyst）",
     "甲狀腺舌管囊腫（thyroglossal duct cyst）",
@@ -1123,7 +1123,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "病人在其 skull bone 影像上發現\"punched out lesion\"，且於下顎骨 X 光片中出現如圖之\"scooped outimage\"，則此病人最可能罹患下列何種病變？",
+   "q": "病人在其 skull bone 影像上發現\"punched out lesion\"，且於下顎骨 X 光片中出現如圖之\"scooped out image\"，則此病人最可能罹患下列何種病變？",
    "o": [
     "纖維性發育不良（fibrous dysplasia）",
     "蘭格罕氏細胞組織細胞增多症（Langerhans cell histiocytosis）",

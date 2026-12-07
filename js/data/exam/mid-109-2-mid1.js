@@ -171,7 +171,7 @@ window.APP_EXAM_PAPERS['mid-109-2-mid1'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "收縮壓（systolic pressure）為120 mmHg，舒張壓（diastolic pressure）為90 mmHg，平均動脈壓（mean arterialpressure）最接近下列何值（mmHg）？",
+   "q": "收縮壓（systolic pressure）為120 mmHg，舒張壓（diastolic pressure）為90 mmHg，平均動脈壓（mean arterial pressure）最接近下列何值（mmHg）？",
    "o": [
     "100",
     "110",

@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['mid-115-2-mid1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "腦室系統的那一構造具有開口（aperture），腦脊髓液可經由這些開口流入蜘蛛膜下腔（subarachnoidspace）？",
+   "q": "腦室系統的那一構造具有開口（aperture），腦脊髓液可經由這些開口流入蜘蛛膜下腔（subarachnoid space）？",
    "o": [
     "左側腦室（left lateral ventricle）",
     "右側腦室（right lateral ventricle）",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['mid-115-2-mid1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "呼氣儲備容積（expiratory reserve volume）與下列何者之總和為功能肺餘容量（functional residualcapacity）？",
+   "q": "呼氣儲備容積（expiratory reserve volume）與下列何者之總和為功能肺餘容量（functional residual capacity）？",
    "o": [
     "潮氣容積（tidal volume）",
     "吸氣儲備容積（inspiratory reserve volume）",

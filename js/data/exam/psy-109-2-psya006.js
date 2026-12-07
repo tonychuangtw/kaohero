@@ -114,7 +114,7 @@ window.APP_EXAM_PAPERS['psy-109-2-psya006'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "根據 Chavira、Stein 和 Malcarne（2002）的觀點，下列那項特質常與社交焦慮症（social anxietydisorder）和畏避型性格障礙症（avoidant personality disorder）有關？",
+   "q": "根據 Chavira、Stein 和 Malcarne（2002）的觀點，下列那項特質常與社交焦慮症（social anxiety disorder）和畏避型性格障礙症（avoidant personality disorder）有關？",
    "o": [
     "歇斯底里（hysteria）",
     "害羞（shyness）",
@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['psy-109-2-psya006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是常用於類睡症當中的非快速動眼睡醒障礙症（non-rapid eye movement sleep arousaldisorders）的治療？",
+   "q": "下列何者不是常用於類睡症當中的非快速動眼睡醒障礙症（non-rapid eye movement sleep arousal disorders）的治療？",
    "o": [
     "計畫性喚醒（scheduled awakenings）",
     "避免睡眠剝奪",
@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['psy-109-2-psya006'] = {
    "q": "下列有關「社會支持」的敘述，何者最不恰當？",
    "o": [
     "個人的「社會網絡（social network）」組成，例如個人是否為家庭、學校或社區的一份子，是評估社會支持的方式之一",
-    "個人主觀認知他人能否在他需要的時候，提供安慰、照護、或協助，稱為「接受到的支持（receivedsupport）」",
+    "個人主觀認知他人能否在他需要的時候，提供安慰、照護、或協助，稱為「接受到的支持（received support）」",
     "提供建議、指引方向或給予回饋，亦為一種社會支持，稱為「訊息支持（informational support）」",
     "沒有提供任何實質上的幫助，單純陪在需要的人身邊，亦為一種社會支持，稱為「陪伴支持（companion support）」"
    ],
@@ -519,7 +519,7 @@ window.APP_EXAM_PAPERS['psy-109-2-psya006'] = {
    "type": "single",
    "q": "有關 Moos 所提出之慢性病「危機理論（crisis theory）」中「因應歷程（coping process）」的敘述，下列何者錯誤？",
    "o": [
-    "因應歷程的第一步為認知評估（cognitive appraisal），覺察此疾病對他的主觀意義（perceivedmeaning of illness）",
+    "因應歷程的第一步為認知評估（cognitive appraisal），覺察此疾病對他的主觀意義（perceived meaning of illness）",
     "因應任務（tasks）主要分為「與疾病或治療相關」 ，以及「與整體心理社會功能相關」兩大部分",
     "先預想未來可能發生的事件（considering possible future events），例如糖尿病患者可能會視力減退，是有用的因應技巧（coping skills）之一",
     "「否認或最小化（denial or minimizing）」是慢性病人常用的因應策略，但此策略對病人來說並無助益"

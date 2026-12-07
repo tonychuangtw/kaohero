@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['loc-107-1-a002'] = {
     "Street food will cease to be a part of Bangkok life.",
     "Street food will remain a part of Bangkok life, but with certain constraints.",
     "Street food will remain a part of Bangkok life without any alterations.",
-    "Street food will never cease to be a part of Bangkok life unless the vendors themselves decide todo so."
+    "Street food will never cease to be a part of Bangkok life unless the vendors themselves decide to do so."
    ],
    "psg": "In a city where eating well is an obsession, a statement by a senior official published in a national newspaper caused a public outcry. Vallop Suwandee, who chairs an advisory board to the governor of Bangkok, was quoted as saying that street vendors would be removed from all 50 districts of the city. It seemed that one of the most popular and distinctive aspects of Bangkok life was to be wiped out, days after CNN had voted Bangkok the best place in the world for street food, and just two months before the city government was planning to hold a street-food festival. Mr. Vallop now says he was misquoted: “Let me be clear, on behalf of the city of Bangkok. Street food will continue to be part of Bangkok life, on the condition that there will not be obstructions for pedestrians, and that the vendors observe sanitary rules in the interest of public health. We will allow them to be in certain areas, under strict conditions.” This is not the first time the Bangkok Metropolitan Authority (BMA), which is responsible for running the city, has tried to impose order and standards on the hundreds of thousands of food vendors operating on the streets. Right after the BMA was first established in 1972, it launched a similar campaign to force the vendors to operate in designated markets instead. Variations of that campaign were revived every few years but implementation has always been weak because the BMA recognised the vital role street vending played in providing a source of income in difficult economic times. Most of the time it has quietly chosen not to push too hard. This time may be different. The number of officially approved locations for street food vendors has been cut dramatically, from a peak of 726 four years ago to 243 by the end of last year. Tens of thousands of vendors have been forced to move already, leaving many downtown areas like Siam Square, Asok and Silom with few or no street-food stalls now visible during the day and night. The most recent area to be cleared is the increasingly wealthy neighbourhood of Thonglor. A small side street, or soi, which for many years had been famous for its street food, is no more, although city officials say the vendors were offered alternative locations in smaller sois further away.",
    "a": 1,
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['loc-107-1-a002'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following statements about the benefits of music can NOTbe inferred?",
+   "q": "According to the passage, which of the following statements about the benefits of music can NOT be inferred?",
    "o": [
     "Music can cure one’s attention deficit or the hyperactivity disorder.",
     "Music can enhance one’s awareness of his/her own and other’s emotions.",
@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['loc-107-1-a002'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, why is it possible for children to develop a better memory afterreceiving musical training?",
+   "q": "According to the passage, why is it possible for children to develop a better memory after receiving musical training?",
    "o": [
     "Because musical training may make brain activities less intense.",
     "Because musical training may help to release more memory space.",

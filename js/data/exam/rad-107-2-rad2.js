@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "若已知某位置的假體劑量為Dmed，對電子射束而言，在電子通量不變的情形下，其相對應等效位置的水中劑量Dwater為下列何者？（ ：mean mass energy absorption coefficient， ：average restricted masscollision stopping power， ：mass attenuation coefficient， ：average mass stopping power）",
+   "q": "若已知某位置的假體劑量為Dmed，對電子射束而言，在電子通量不變的情形下，其相對應等效位置的水中劑量Dwater為下列何者？（ ：mean mass energy absorption coefficient， ：average restricted mass collision stopping power， ：mass attenuation coefficient， ：average mass stopping power）",
    "o": [
     "",
     "",
@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "有關超音波探頭內的元件敘述，下列那些正確？①匹配層（matching layers）阻抗比組織小，可以減少超音波於換能器表面的反射 ②阻尼材料（damping material）可使超音波頻寬增加 ③阻尼材料（dampingmaterial）可拉長超音波脈衝 ④壓電元件（piezoelectric element）是利用陶瓷在高溫高電場下製造 ⑤壓電元件（piezoelectric element）可將超音波脈衝轉換成為交流電",
+   "q": "有關超音波探頭內的元件敘述，下列那些正確？①匹配層（matching layers）阻抗比組織小，可以減少超音波於換能器表面的反射 ②阻尼材料（damping material）可使超音波頻寬增加 ③阻尼材料（damping material）可拉長超音波脈衝 ④壓電元件（piezoelectric element）是利用陶瓷在高溫高電場下製造 ⑤壓電元件（piezoelectric element）可將超音波脈衝轉換成為交流電",
    "o": [
     "①②④",
     "①③⑤",
@@ -556,7 +556,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "在3 T MR造影儀內，使用頻寬為850 Hz的射頻脈衝（RF pulse）、磁梯度Gx＝1 mT/m，則選層厚度（slicethickness）為多少cm？",
+   "q": "在3 T MR造影儀內，使用頻寬為850 Hz的射頻脈衝（RF pulse）、磁梯度Gx＝1 mT/m，則選層厚度（slice thickness）為多少cm？",
    "o": [
     "1",
     "2",

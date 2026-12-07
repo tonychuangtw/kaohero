@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "根據霍頓氏（Odvar Holten）所提出之最大阻力錐形圖（1-RM, 100% resistancemaximum）之概念，下列敘述何者較符合一位手指屈肌斷裂（finger flexor tendon rupture）縫合術後 6 週病患之肌力訓練劑量？",
+   "q": "根據霍頓氏（Odvar Holten）所提出之最大阻力錐形圖（1-RM, 100% resistance maximum）之概念，下列敘述何者較符合一位手指屈肌斷裂（finger flexor tendon rupture）縫合術後 6 週病患之肌力訓練劑量？",
    "o": [
     "執行 1 次的 100% 最大阻力",
     "執行 7 次的 85% 最大阻力",
@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列部分腳掌截肢，那些是屬於中足部截肢（midfoot amputation）？①賽姆截肢（Symeamputation） ②波以德截肢（Boyd amputation） ③丘巴特截肢（Chopart amputation）④里斯佛綸斯截肢（Lisfranc’s amputation）",
+   "q": "下列部分腳掌截肢，那些是屬於中足部截肢（midfoot amputation）？①賽姆截肢（Syme amputation） ②波以德截肢（Boyd amputation） ③丘巴特截肢（Chopart amputation）④里斯佛綸斯截肢（Lisfranc’s amputation）",
    "o": [
     "僅①②",
     "僅③④",

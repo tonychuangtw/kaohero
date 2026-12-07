@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A well-designed ＿＿＿ can help people travel quickly from any location in a building to a safeplace in the event of a safety emergency.",
+   "q": "A well-designed ＿＿＿ can help people travel quickly from any location in a building to a safe place in the event of a safety emergency.",
    "o": [
     "fire extinguisher",
     "evacuation route",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "When a ＿＿＿ fire occurs, you are strongly advised to turn off the heat immediately and put a lidback on the frying pan to prevent a kitchen fire from growing into greater blaze.",
+   "q": "When a ＿＿＿ fire occurs, you are strongly advised to turn off the heat immediately and put a lid back on the frying pan to prevent a kitchen fire from growing into greater blaze.",
    "o": [
     "grease",
     "bush",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "First ＿＿＿ refer to those professionals who are the first line of defense against disasters. They areamong the first to arrive at the scene of an emergency and provide assistance to examine, analyze,weigh up, and cope with the hazardous situations. EMT is a case in point.",
+   "q": "First ＿＿＿ refer to those professionals who are the first line of defense against disasters. They are among the first to arrive at the scene of an emergency and provide assistance to examine, analyze, weigh up, and cope with the hazardous situations. EMT is a case in point.",
    "o": [
     "aids",
     "correspondents",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Carrying out a rapid and correct ＿＿＿ of how the fire will affect the construction components ofthe buildings on the fireground is a crucial skill for firefighters.",
+   "q": "Carrying out a rapid and correct ＿＿＿ of how the fire will affect the construction components of the buildings on the fireground is a crucial skill for firefighters.",
    "o": [
     "treatment",
     "handling",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "EMTs were using the automated external defibrillators (AEDs) at the scene to revive peoplesuffering from ＿＿＿ .",
+   "q": "EMTs were using the automated external defibrillators (AEDs) at the scene to revive people suffering from ＿＿＿ .",
    "o": [
     "bone fracture",
     "asthma",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Sleeping with the bedroom door closed may help ＿＿＿ in case of fire, keeping smoke and flamesout of your room for a while and gaining more time to get to safety.",
+   "q": "Sleeping with the bedroom door closed may help ＿＿＿ in case of fire, keeping smoke and flames out of your room for a while and gaining more time to get to safety.",
    "o": [
     "segregate",
     "compartmentalize",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The authorities concerned have announced that traffic will be ＿＿＿ through the side streets whilethe main road is resurfaced.",
+   "q": "The authorities concerned have announced that traffic will be ＿＿＿ through the side streets while the main road is resurfaced.",
    "o": [
     "deterred",
     "diverted",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b014'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "These strategies adopted in the remaining chapters are not new at all; they are ＿＿＿ of those we’vealready seen for decades.",
+   "q": "These strategies adopted in the remaining chapters are not new at all; they are ＿＿＿ of those we’ve already seen for decades.",
    "o": [
     "tedious",
     "tentative",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b014'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A succession of scandals and controversies has seriously ＿＿＿ the government’s prestige over thepast few year.",
+   "q": "A succession of scandals and controversies has seriously ＿＿＿ the government’s prestige over the past few year.",
    "o": [
     "certified",
     "navigated",
@@ -841,10 +841,10 @@ window.APP_EXAM_PAPERS['pol-111-1-b014'] = {
    "type": "single",
    "q": "Which of the following statements is TRUE?",
    "o": [
-    "When firefighters concede they are traumatized by what they have been through, they areadmitting defeat.",
-    "Sharing painful experience is tantamount to whining, so it is the last thing a brave firefightershould do.",
-    "Combat veterans are more vulnerable to PTSD than firefighters, and the consequences are usuallyfar more serious.",
-    "Firefighters are advised to confront PTSD with the same courage and determination with whichthey beat back fire on the fireground."
+    "When firefighters concede they are traumatized by what they have been through, they are admitting defeat.",
+    "Sharing painful experience is tantamount to whining, so it is the last thing a brave firefighter should do.",
+    "Combat veterans are more vulnerable to PTSD than firefighters, and the consequences are usually far more serious.",
+    "Firefighters are advised to confront PTSD with the same courage and determination with which they beat back fire on the fireground."
    ],
    "psg": "More often, people have heard about PTSD (post-traumatic stress disorder) in the context of war, with combat -exposed veterans. While combat veterans often return to the normality of the civilian life after deployment, the job of firefighters, police officers and emergency medical services workers involves regular, routine exposure to all types of traumas, for years and decades of their careers. Research shows that 20% of firefighters pass the diagnostic threshold for PTSD at some point in their career. The symptoms developed include frequent nightmares, flashbacks, avoiding reminders of trauma and being easily startled. Depression, anxiety, and substance use are the consequences caused by cumulative trauma exposure. The problem-solving and “being in charge” work attitude that is a strength of firefighters can sometimes become a barrier in seeking help, as they might see vulnerability as a sign of failure. It is often heard from firefighters the feeling of shame and worries that others might see them as weak for sharing and discussing the traumatic experience they have being through. Consequently, firefighters’ tough work ceases to be the conversation topic at their family dinner table. Left unaddressed, trauma and chronic stress can lead to not only mental health consequences but also physical illness. Fortunately, serious efforts are being made to spread awareness and fight stigma related to mental health. A variety of programs are launched to fight stigma by explaining the mechanisms of trauma and stress in the body and brain. This approach can also reframe these traumatic experiences as vulnerability rather than weakness. The “don’t quit” mentality of firefighters can be shifted toward encouraging fighting the mental health consequences of trauma, instead of avoiding and denying it.",
    "a": 3,
@@ -854,7 +854,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b014'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "When we say “there is a social stigma attached to PTSD,” it means there is a strong feeling in societythat PTSD is something to be ＿＿＿ .",
+   "q": "When we say “there is a social stigma attached to PTSD,” it means there is a strong feeling in society that PTSD is something to be ＿＿＿ .",
    "o": [
     "ashamed of",
     "proud of",

@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psya001'] = {
     "和固定時距酬賞（fixed interval reinforcement）相比，動物在連續酬賞（continuous reinforcement）中得到的食物較多，因此制約行為較不易消除",
     "含有暴力情節的電視節目具有增強效果，會增加孩童出現暴力行為的頻率",
     "與連續酬賞（continuous reinforcement）相比，採用變動時距酬賞（variable interval reinforcement）訓練的動物，其制約行為很難消除",
-    "母親答應小孩，如果在超市不到處亂跑，就買冰淇淋給他吃。這算是一種負增強（negativereinforcement）"
+    "母親答應小孩，如果在超市不到處亂跑，就買冰淇淋給他吃。這算是一種負增強（negative reinforcement）"
    ],
    "a": 2
   },

@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何種生化特性可以區別克雷伯氏肺炎桿菌（Klebsiella pneumoniae）及奇異變形桿菌（Proteusmirabilis）？",
+   "q": "下列何種生化特性可以區別克雷伯氏肺炎桿菌（Klebsiella pneumoniae）及奇異變形桿菌（Proteus mirabilis）？",
    "o": [
     "在TSI培養基中產生硫化氫（hydrogen sulfide）",
     "具有精氨酸去氫酶（arginine dehydrolase）",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt6'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列何種生化反應無法區別沙雷氏黏質桿菌（Serratia marcescens）及卡他性莫拉克氏球菌（Moraxellacatarrhalis）？",
+   "q": "下列何種生化反應無法區別沙雷氏黏質桿菌（Serratia marcescens）及卡他性莫拉克氏球菌（Moraxella catarrhalis）？",
    "o": [
     "氧化酶",
     "去氧核糖核酸酶",

@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會導致心肌炎？①Trypanosoma cruzi ②Pneumonyssus simicola ③canine parvovirus ④foot andmouth disease virus",
+   "q": "下列何者會導致心肌炎？①Trypanosoma cruzi ②Pneumonyssus simicola ③canine parvovirus ④foot and mouth disease virus",
    "o": [
     "②③④",
     "①③④",
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列神經組織受損後的病理變化，何者圖片與病變皆正確？①Wallerian degeneration（如圖1） ②Walleriandegeneration（如圖2） ③神經細胞有central chromatolysis（如圖1）④神經細胞有central chromatolysis（如圖2）",
+   "q": "下列神經組織受損後的病理變化，何者圖片與病變皆正確？①Wallerian degeneration（如圖1） ②Wallerian degeneration（如圖2） ③神經細胞有central chromatolysis（如圖1）④神經細胞有central chromatolysis（如圖2）",
    "o": [
     "①②",
     "①④",

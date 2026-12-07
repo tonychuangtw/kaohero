@@ -195,7 +195,7 @@ window.APP_EXAM_PAPERS['psy-107-2-psya004'] = {
    "o": [
     "從「挫折攻擊假說」（frustration-aggression hypothesis）來看，某甲可能在工作或學業上無法達成自己預期的目標而遭受挫折，進而醞釀憤怒、不滿的情緒，導致暴力攻擊行為發生",
     "以激動遷移理論（excitation transfer theory）來看，某甲是把內心醞釀已久的不滿情緒透過暴力攻擊發洩出來",
-    "若以 Feshbach 的攻擊分類來看，某甲的暴力攻擊行為屬於「工具性攻擊」（instrumentalaggression）",
+    "若以 Feshbach 的攻擊分類來看，某甲的暴力攻擊行為屬於「工具性攻擊」（instrumental aggression）",
     "依 Berkowitz 的「認知新聯結模式」（cognitive-neoassociation model），歷經一整天的不順遂，某甲內在認知結構受到啟動產生聯結反應（associative process）而引發暴力行為"
    ],
    "a": 0

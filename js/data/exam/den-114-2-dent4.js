@@ -358,8 +358,8 @@ window.APP_EXAM_PAPERS['den-114-2-dent4'] = {
    "q": "關於顎骨肉瘤（sarcoma of jaw）的敘述，下列何者正確？",
    "o": [
     "對於骨肉瘤（osteosarcoma）的手術治療，雖然臨床及影像學檢查未發現淋巴轉移，仍應進行選擇性頸部淋巴廓清術（elective neck dissection）",
-    "低度惡性纖維肉瘤（low-grade fibrosarcoma）應以廣泛性切除手術搭配輔助性放射治療（adjuvantradiotherapy），以求好的疾病控制",
-    "對於手術治療後發現高度惡性脂肪肉瘤（liposarcoma），則應加入輔助性放射治療（adjuvantradiotherapy）",
+    "低度惡性纖維肉瘤（low-grade fibrosarcoma）應以廣泛性切除手術搭配輔助性放射治療（adjuvant radiotherapy），以求好的疾病控制",
+    "對於手術治療後發現高度惡性脂肪肉瘤（liposarcoma），則應加入輔助性放射治療（adjuvant radiotherapy）",
     "細胞型態對於橫紋肌肉瘤（rhabdomyosarcoma）是一個重要的預後指標，在 10 歲以上兒童族群，以胚胎型橫紋肌肉瘤（embryonal rhabdomyosarcoma）最為常見"
    ],
    "a": 2,
@@ -976,7 +976,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "38 歲女性，主訴右側牙齦持續腫脹、咬痛數週，口檢時發現右下第二小臼齒頰側黏膜牙齦連接（mucogingival junction）附近有膿腫（abscess），電髓試驗結果 10/10。環口放射線攝影（panoramicradiography）與牙根尖放射線攝影（periapical radiography）結果如附圖。有關箭頭所標示的放射線透過性（radiolucent）區域，下列敘述何者正確？",
+   "q": "38 歲女性，主訴右側牙齦持續腫脹、咬痛數週，口檢時發現右下第二小臼齒頰側黏膜牙齦連接（mucogingival junction）附近有膿腫（abscess），電髓試驗結果 10/10。環口放射線攝影（panoramic radiography）與牙根尖放射線攝影（periapical radiography）結果如附圖。有關箭頭所標示的放射線透過性（radiolucent）區域，下列敘述何者正確？",
    "o": [
     "a 是根尖炎性疾病（periapical inflammatory disease）造成的；b 是頦孔（mental foramen）",
     "a 與 b 都是根尖炎性疾病（periapical inflammatory disease）造成的",

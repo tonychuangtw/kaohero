@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Nachdem der Flug Ihrer Reisegruppe gelandet ist, warten Sie _____, dass Ihre Schützlinge diePass- und Zollkontrolle passieren.",
+   "q": "Nachdem der Flug Ihrer Reisegruppe gelandet ist, warten Sie _____, dass Ihre Schützlinge die Pass- und Zollkontrolle passieren.",
    "o": [
     "auf",
     "damit",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Das Gepäck eines der Mitglieder Ihrer Reisegruppe _____ am Flughafen in Frankfurt _____ undmuss nachgeschickt werden.",
+   "q": "Das Gepäck eines der Mitglieder Ihrer Reisegruppe _____ am Flughafen in Frankfurt _____ und muss nachgeschickt werden.",
    "o": [
     "wird … vergessen",
     "wurde … vergegessen",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Sie begrüßen die Reisegruppe am Flughafen in Taoyuan: „Willkommen in Taiwan! Es ist mir eineFreude, Sie _____ den nächsten zwei Wochen _____ Taiwan zu begleiten.“",
+   "q": "Sie begrüßen die Reisegruppe am Flughafen in Taoyuan: „Willkommen in Taiwan! Es ist mir eine Freude, Sie _____ den nächsten zwei Wochen _____ Taiwan zu begleiten.“",
    "o": [
     "für … durch",
     "für … in",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Im Hotel kommt ein Ehepaar aus Ihrer Gruppe aufgeregt in die Hotellobby. In _____ Zimmer gibtes ein Problem.",
+   "q": "Im Hotel kommt ein Ehepaar aus Ihrer Gruppe aufgeregt in die Hotellobby. In _____ Zimmer gibt es ein Problem.",
    "o": [
     "ihrem",
     "seinem",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Im Zimmer eines Ehepaars Ihrer Reisegruppe ist die Toilettenspülung defekt. Sie _____ und diebeiden erleichterten Deutschen bekommen ein neues Zimmer.",
+   "q": "Im Zimmer eines Ehepaars Ihrer Reisegruppe ist die Toilettenspülung defekt. Sie _____ und die beiden erleichterten Deutschen bekommen ein neues Zimmer.",
    "o": [
     "kümmern darum",
     "kümmern sich um",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "(Im Hotelzimmer)Tourist: Hier ist Zimmer 815. Ich möchte morgen um 8 Uhr das Frühstück ＿＿＿ Zimmerbestellen.Rezeption: Was möchten Sie haben?Tourist: Ich möchte gern 2 Brötchen, ein gekochtes Ei und Kaffee.",
+   "q": "(Im Hotelzimmer)Tourist: Hier ist Zimmer 815. Ich möchte morgen um 8 Uhr das Frühstück ＿＿＿ Zimmerbestellen.Rezeption: Was möchten Sie haben? Tourist: Ich möchte gern 2 Brötchen, ein gekochtes Ei und Kaffee.",
    "o": [
     "durch das",
     "ans",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Sie fahren nach Tamsui. Beim Einsteigen in den Bus möchten einige Reisende wissen, _____ dieFahrt dauert.",
+   "q": "Sie fahren nach Tamsui. Beim Einsteigen in den Bus möchten einige Reisende wissen, _____ die Fahrt dauert.",
    "o": [
     "wie oft",
     "wie lange",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Durch die Ausstellung erfahren die deutschen Gäste, dass George Mackay, nachdem er aus Kanadanach Taiwan ______, 1880 das erste westliche Krankenhaus in Nordtaiwan gründete.",
+   "q": "Durch die Ausstellung erfahren die deutschen Gäste, dass George Mackay, nachdem er aus Kanada nach Taiwan ______, 1880 das erste westliche Krankenhaus in Nordtaiwan gründete.",
    "o": [
     "gekommen hatte",
     "gekommen hat",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Sie klären Ihre Reisegruppe darüber auf, dass es in Taipei günstige U-Bahn Karten für Touristengibt, _____ bis zu 72 Stunden das gesamte Streckennetz unbeschränkt nutzen kann.",
+   "q": "Sie klären Ihre Reisegruppe darüber auf, dass es in Taipei günstige U-Bahn Karten für Touristen gibt, _____ bis zu 72 Stunden das gesamte Streckennetz unbeschränkt nutzen kann.",
    "o": [
     "mit denen",
     "die erlauben",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Die Damen in Ihrer Reisegruppe möchten einen Einkaufsbummel machen und fragen Sie, welcheArtikel hier günstiger _____ in Deutschland sind.",
+   "q": "Die Damen in Ihrer Reisegruppe möchten einen Einkaufsbummel machen und fragen Sie, welche Artikel hier günstiger _____ in Deutschland sind.",
    "o": [
     "wie",
     "ob",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Einige Mitglieder Ihrer Reisegruppe haben auf dem Nachtmarkt einen Stand mit taiwanischenSüßigkeiten entdeckt. Sie sind zunächst skeptisch, aber _____ mehr sie davon essen, _____ besserschmeckt es ihnen.",
+   "q": "Einige Mitglieder Ihrer Reisegruppe haben auf dem Nachtmarkt einen Stand mit taiwanischen Süßigkeiten entdeckt. Sie sind zunächst skeptisch, aber _____ mehr sie davon essen, _____ besser schmeckt es ihnen.",
    "o": [
     "je … dann",
     "je … desto",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Karin fragt, welche typischen taiwanischen Spezialitäten sie als Mitbringsel für Verwandte undFreunde in Deutschland ___________.",
+   "q": "Karin fragt, welche typischen taiwanischen Spezialitäten sie als Mitbringsel für Verwandte und Freunde in Deutschland ___________.",
    "o": [
     "mitnehmen kann",
     "kann mitnehmen",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Die Reise geht zu Ende. ____ einiger Widrigkeiten und Probleme haben die zwei Wochen in Taiwanallen Mitgliedern der Reisegruppe gefallen.",
+   "q": "Die Reise geht zu Ende. ____ einiger Widrigkeiten und Probleme haben die zwei Wochen in Taiwan allen Mitgliedern der Reisegruppe gefallen.",
    "o": [
     "Trotzdem",
     "Obwohl",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Sie fragen die Teilnehmer: „Was hat in den vergangenen zwei Wochen ______ bei Ihnenhinterlassen?“",
+   "q": "Sie fragen die Teilnehmer: „Was hat in den vergangenen zwei Wochen ______ bei Ihnen hinterlassen?“",
    "o": [
     "den höchsten Überdruck",
     "den größten Eindruck",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Karin ist sehr aufgeregt, _____ ihr Reisepass und die Bordkarte sind verschwunden, _____ findensie sich schnell wieder in ihrer großen Tasche.",
+   "q": "Karin ist sehr aufgeregt, _____ ihr Reisepass und die Bordkarte sind verschwunden, _____ finden sie sich schnell wieder in ihrer großen Tasche.",
    "o": [
     "weil … trotzdem",
     "weil … infolgedessen",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "(Am Schalter im Flughafen)Tourist: Ist mein Sitzplatz am ____________ oder am Fenster?Angestellte: Ihr Sitzplatz ist am Fenster.",
+   "q": "(Am Schalter im Flughafen) Tourist: Ist mein Sitzplatz am ____________ oder am Fenster? Angestellte: Ihr Sitzplatz ist am Fenster.",
    "o": [
     "Toilette",
     "Gang",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "(Im Flugzeug)Flugbegleiterin: Was möchten Sie zum Trinken?Tourist: Was für ____________ haben Sie?Flugbegleiterin: Wir haben Kaffee, Tee, Saft, Cola, Bier und Wein.Tourist: Ich hätte gern ein Bier.",
+   "q": "(Im Flugzeug)Flugbegleiterin: Was möchten Sie zum Trinken? Tourist: Was für ____________ haben Sie? Flugbegleiterin: Wir haben Kaffee, Tee, Saft, Cola, Bier und Wein. Tourist: Ich hätte gern ein Bier.",
    "o": [
     "Alkohol",
     "Desserts",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "(Im Flugzeug)Tourist: Entschuldigung! Mir ist schlecht. Haben Sie Medikamente ____________ Luftkrankheit?Flugbegleiterin: Ja. Einen Moment, bitte.",
+   "q": "(Im Flugzeug)Tourist: Entschuldigung! Mir ist schlecht. Haben Sie Medikamente ____________ Luftkrankheit? Flugbegleiterin: Ja. Einen Moment, bitte.",
    "o": [
     "für",
     "über",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Passkontrolle: Was ist der ____________ Ihrer Reise?Tourist: Urlaubsreise.",
+   "q": "Passkontrolle: Was ist der ____________ Ihrer Reise? Tourist: Urlaubsreise.",
    "o": [
     "Ziel",
     "Aufenthalt",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Passkontrolle: ____________ bleiben Sie hier?Tourist: 10 Tage.",
+   "q": "Passkontrolle: ____________ bleiben Sie hier? Tourist: 10 Tage.",
    "o": [
     "Wie lange",
     "Wie viel",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Ich möchte ein Hotelzimmer für heute Abend buchen. Könnten Sie mir ein nicht zu teuresHotel empfehlen?Touristeninformation: Wie viel möchten Sie ____________?Tourist: Ungefähr 80 Euro für eine Nacht.",
+   "q": "Tourist: Ich möchte ein Hotelzimmer für heute Abend buchen. Könnten Sie mir ein nicht zu teures Hotel empfehlen?Touristeninformation: Wie viel möchten Sie ____________?Tourist: Ungefähr 80 Euro für eine Nacht.",
    "o": [
     "bekommen",
     "wechseln",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Könnten Sie mir ein Hotel mit schönem ____________ empfehlen?Touristeninformation: Ja, kein Problem. Das Hotel Hilton liegt am See. Dort kann man den Seesehr gut betrachten.",
+   "q": "Tourist: Könnten Sie mir ein Hotel mit schönem ____________ empfehlen? Touristeninformation: Ja, kein Problem. Das Hotel Hilton liegt am See. Dort kann man den See sehr gut betrachten.",
    "o": [
     "Aussicht",
     "Einsicht",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "(An der Hotelrezeption)Tourist: Mein Name ist Julia Chang. Ich habe ein Einzelzimmer reserviert.Rezeption: Ja, wir haben Ihre Reservierung. Könnten Sie bitte dieses Anmeldeformular ________?",
+   "q": "(An der Hotelrezeption) Tourist: Mein Name ist Julia Chang. Ich habe ein Einzelzimmer reserviert. Rezeption: Ja, wir haben Ihre Reservierung. Könnten Sie bitte dieses Anmeldeformular ________?",
    "o": [
     "ausfüllen",
     "aufschreiben",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "(An der Hotelrezeption)Tourist: Ich möchte _________. Zimmer 820, Müller. Die Rechnung, bitte!Rezeption: Hier ist Ihre Rechnung. Es macht insgesamt 350 Euro.",
+   "q": "(An der Hotelrezeption) Tourist: Ich möchte _________. Zimmer 820, Müller. Die Rechnung, bitte! Rezeption: Hier ist Ihre Rechnung. Es macht insgesamt 350 Euro.",
    "o": [
     "einchecken",
     "eintragen",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "(An der Hotelrezeption)Tourist: Ich glaube, in meiner Rechnung stimmt etwas nicht. Ich habe nichts aus der Minibargenommen.Rezeption: Lassen Sie mich das ____________! Ich bitte um Entschuldigung. Es war ein Fehler.",
+   "q": "(An der Hotelrezeption) Tourist: Ich glaube, in meiner Rechnung stimmt etwas nicht. Ich habe nichts aus der Minibar genommen.Rezeption: Lassen Sie mich das ____________! Ich bitte um Entschuldigung. Es war ein Fehler.",
    "o": [
     "reparieren",
     "nachprüfen",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "(Am Telefon)Tourist: Ich möchte für heute Abend um 19 Uhr einen Tisch reservieren.Restaurant: ____________ wie viele Personen, bitte?Tourist: Wir sind 4 Personen.",
+   "q": "(Am Telefon)Tourist: Ich möchte für heute Abend um 19 Uhr einen Tisch reservieren. Restaurant: ____________ wie viele Personen, bitte? Tourist: Wir sind 4 Personen.",
    "o": [
     "Zu",
     "Um",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)Tourist: Könnten Sie mir einen guten Wein empfehlen?Bedienung: Ich empfehle Ihnen einen Weißwein ____________ den Meeresfrüchten.",
+   "q": "(Im Restaurant)Tourist: Könnten Sie mir einen guten Wein empfehlen? Bedienung: Ich empfehle Ihnen einen Weißwein ____________ den Meeresfrüchten.",
    "o": [
     "mit",
     "für",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)Bedienung: Hat es Ihnen geschmeckt?Tourist: Ja, es hat mir sehr gut geschmeckt. Aber es ist mir zu viel, ich kann nicht alles essen.Kann ich das ____________?Bedienung: Ja, selbstverständlich. Einen Moment, bitte.",
+   "q": "(Im Restaurant)Bedienung: Hat es Ihnen geschmeckt? Tourist: Ja, es hat mir sehr gut geschmeckt. Aber es ist mir zu viel, ich kann nicht alles essen. Kann ich das ____________?Bedienung: Ja, selbstverständlich. Einen Moment, bitte.",
    "o": [
     "abräumen",
     "mitnehmen",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)Tourist: Ich bezahle mit Kreditkarte, ____________ inbegriffen.Bedienung: Vielen Dank!",
+   "q": "(Im Restaurant)Tourist: Ich bezahle mit Kreditkarte, ____________ inbegriffen. Bedienung: Vielen Dank!",
    "o": [
     "die Rechnung",
     "die Anzahlung",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "(Im Taxi)Taxifahrer: ____________ möchten Sie?Tourist: Bringen Sie mich bitte zu dieser Adresse.",
+   "q": "(Im Taxi)Taxifahrer: ____________ möchten Sie? Tourist: Bringen Sie mich bitte zu dieser Adresse.",
    "o": [
     "Wo",
     "Woher",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Gibt es eine City-Tour hier in der Nähe?Touristeninformation: Ja, Sie können sich bei mir ____________. Ich gebe Ihnen schon mal denProspekt.",
+   "q": "Tourist: Gibt es eine City-Tour hier in der Nähe? Touristeninformation: Ja, Sie können sich bei mir ____________. Ich gebe Ihnen schon mal den Prospekt.",
    "o": [
     "anmelden",
     "unterhalten",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum)Tourist: Ich hätte gern 2 ____________ für Erwachsene, bitte.Angestellte: 12 Euro. Hier sind Ihre Karten.",
+   "q": "(Im Museum)Tourist: Ich hätte gern 2 ____________ für Erwachsene, bitte. Angestellte: 12 Euro. Hier sind Ihre Karten.",
    "o": [
     "Fahrkarten",
     "Visitenkarten",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum)Angestellte: Die Ausstellung befindet sich im Raum 3. Hier ____________ man nichtfotografieren.Tourist: Ja, ich sehe das Verbotsschild.",
+   "q": "(Im Museum)Angestellte: Die Ausstellung befindet sich im Raum 3. Hier ____________ man nicht fotografieren.Tourist: Ja, ich sehe das Verbotsschild.",
    "o": [
     "muss",
     "darf",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum)Tourist: Gibt es ____________ für Studenten?Angestellte: Ja, wir haben günstige Studentenkarten. Haben Sie Ihren Studentenausweis dabei?",
+   "q": "(Im Museum)Tourist: Gibt es ____________ für Studenten? Angestellte: Ja, wir haben günstige Studentenkarten. Haben Sie Ihren Studentenausweis dabei?",
    "o": [
     "Buchungen",
     "Bestellungen",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Haben Sie einen kostenlosen ____________?Touristeninformation: Ja, hier bitte.Tourist: Ich möchte zum Palastmuseum. Könnten Sie mir auf dieser Karte den Weg zeigen?Touristeninformation: Ja, selbstverständlich.",
+   "q": "Tourist: Haben Sie einen kostenlosen ____________?Touristeninformation: Ja, hier bitte. Tourist: Ich möchte zum Palastmuseum. Könnten Sie mir auf dieser Karte den Weg zeigen? Touristeninformation: Ja, selbstverständlich.",
    "o": [
     "Plan",
     "Zeitplan",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Entschuldigung. Ich habe mich __________. Könnten Sie mir bitte zeigen, wo ich jetzt bin?Passant: Ja, Sie sind in der Nähe vom Bahnhof.",
+   "q": "Tourist: Entschuldigung. Ich habe mich __________. Könnten Sie mir bitte zeigen, wo ich jetzt bin? Passant: Ja, Sie sind in der Nähe vom Bahnhof.",
    "o": [
     "verschwunden",
     "vergessen",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Entschuldigung. Ich suche eine Bank. Gibt es eine Bank in der Nähe?Passant: ____________ der Schillerstraße ist eine Bank. Gehen Sie diese Straße geradeaus weiter,dann sehen Sie die Bank.",
+   "q": "Tourist: Entschuldigung. Ich suche eine Bank. Gibt es eine Bank in der Nähe? Passant: ____________ der Schillerstraße ist eine Bank. Gehen Sie diese Straße geradeaus weiter, dann sehen Sie die Bank.",
    "o": [
     "In",
     "Aus",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum)Tourist: ____________ beginnt die Führung?Angestellte: In zwanzig Minuten.",
+   "q": "(Im Museum)Tourist: ____________ beginnt die Führung? Angestellte: In zwanzig Minuten.",
    "o": [
     "Wo",
     "Wie lange",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "(Im Modegeschäft)Julia: ____________ welchem Material ist das Kleid?Verkäuferin: Das ist ein Seidenkleid.",
+   "q": "(Im Modegeschäft)Julia: ____________ welchem Material ist das Kleid? Verkäuferin: Das ist ein Seidenkleid.",
    "o": [
     "In",
     "Für",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "(Im Modegeschäft)Julia: Ich nehme die Jacke, die Bluse, das T-Shirt und das Kleid. Wo kann ich das alles bezahlen?Verkäuferin: Kommen Sie bitte mit zur ____________.",
+   "q": "(Im Modegeschäft)Julia: Ich nehme die Jacke, die Bluse, das T-Shirt und das Kleid. Wo kann ich das alles bezahlen? Verkäuferin: Kommen Sie bitte mit zur ____________.",
    "o": [
     "Kasse",
     "Umkleidekabine",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "(Im Kaufhaus)Julia: Was ____________ das alles zusammen?Verkäuferin: 330 Euro.",
+   "q": "(Im Kaufhaus)Julia: Was ____________ das alles zusammen? Verkäuferin: 330 Euro.",
    "o": [
     "hat",
     "kostet",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "(Im Kaufhaus)Tourist: Kann ich die Kamera mit dem „Tax Free“ kaufen?Verkäufer: Ja. Hier ist das Formular für die ____________. Haben Sie Ihren Pass dabei?",
+   "q": "(Im Kaufhaus)Tourist: Kann ich die Kamera mit dem „Tax Free“ kaufen? Verkäufer: Ja. Hier ist das Formular für die ____________. Haben Sie Ihren Pass dabei?",
    "o": [
     "Steuererklärung",
     "Gebrauchsanweisung",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "(An der Hotelrezeption)Tourist: Kann ich mit diesem Telefon ins Ausland anrufen?Rezeption: Ja, bitte schön.Tourist: Ich möchte nach Taiwan anrufen. Wie ist die internationale ____________ von Taiwan?Rezeption: 886.",
+   "q": "(An der Hotelrezeption) Tourist: Kann ich mit diesem Telefon ins Ausland anrufen? Rezeption: Ja, bitte schön. Tourist: Ich möchte nach Taiwan anrufen. Wie ist die internationale ____________ von Taiwan? Rezeption: 886.",
    "o": [
     "Auswahl",
     "Vorwahl",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "(Auf dem Polizeirevier)Tourist: Meine Tasche wurde gestohlen! Ich möchte den Diebstahl _______________!Polizist: Sind Wertsachen in der Tasche?Tourist: Mein Geldbeutel und mein Pass.",
+   "q": "(Auf dem Polizeirevier) Tourist: Meine Tasche wurde gestohlen! Ich möchte den Diebstahl _______________!Polizist: Sind Wertsachen in der Tasche? Tourist: Mein Geldbeutel und mein Pass.",
    "o": [
     "verhindern",
     "begehen",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Teetrinken ist zu einem wichtigen Teil des taiwanischen Lebens geworden. Am bekanntesten istdabei der Milch-Tee mit Tapioca-Perlen, _______________ inzwischen auf der ganzen Weltverbreitet ist.",
+   "q": "Teetrinken ist zu einem wichtigen Teil des taiwanischen Lebens geworden. Am bekanntesten ist dabei der Milch-Tee mit Tapioca-Perlen, _______________ inzwischen auf der ganzen Welt verbreitet ist.",
    "o": [
     "der",
     "den",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "Wenn man innerhalb von zwei Tagen viermal mit dem Taroko Shuttle-Bus zum Park fährt, ist dasmit der EasyCard _____ mit dem 2-Tages-Pass.",
+   "q": "Wenn man innerhalb von zwei Tagen viermal mit dem Taroko Shuttle-Bus zum Park fährt, ist das mit der EasyCard _____ mit dem 2-Tages-Pass.",
    "o": [
     "genauso teuer wie",
     "60 TWD teurer als",
@@ -1137,9 +1137,9 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "q": "Welche Aussage ist falsch?",
    "o": [
     "Genauso wie beim Ahnengedenkfest geht es beim Geisterfest darum, die Vorfahren zu verehren.",
-    "Am 15. Tag des Geistermonats bietet man bei den Opferzeremonien in den Tempeln Obst, Fleischund Fisch an.",
-    "In Taiwan feiern ausschließlich Buddhisten und Taoisten das Geisterfest, weil sie an das Reichder Toten glauben.",
-    "Man feiert das Geisterfest, damit die Geister zufrieden sind und den Lebenden kein Unglückbringen."
+    "Am 15. Tag des Geistermonats bietet man bei den Opferzeremonien in den Tempeln Obst, Fleisch und Fisch an.",
+    "In Taiwan feiern ausschließlich Buddhisten und Taoisten das Geisterfest, weil sie an das Reich der Toten glauben.",
+    "Man feiert das Geisterfest, damit die Geister zufrieden sind und den Lebenden kein Unglück bringen."
    ],
    "a": 2,
    "psg": "Monat der Geister Der Geistermonat ist sehr bedeutend in Taiwan, weil die Menschen sehr viel Wert auf die 76 ihrer Vorfahren legen und auch der Geistermonat ist ein Beispiel dafür, wie tief die Ahnenverehrung im Brauchtum der Taiwaner*innen verankert ist. Der Geistermonat fällt auf den siebten Monat des chinesischen Mondkalenders, d.h. zwischen August und September nach dem gregorianischen Kalender. Im Unterschied zum Ahnengedenkfest, bei dem die lebenden 77 ihren verstorbenen Vorfahren huldigen, besuchen während des Geistermonats die Verstorbenen die Lebenden. Am ersten Tag des Monats wird die Tür der Unterwelt geöffnet, und die Geister können einen Monat lang in der Welt der Lebenden bleiben und es sich gut gehen lassen. Der Geistermonat und das Geisterfest sind ein sehr wichtiger Teil von Taiwans traditionellen Bräuchen. Anhänger des Buddhismus und des Taoismus glauben, dass der Tod nicht das Ende ist, sondern dass man nach dem Tod auf andere Art im Jenseits weiterlebt. Die Geister und unsere Vorfahren können während des Geistermonats die irdische Welt besuchen. Am 15. Tag des Geistermonats finden große Opferfeste, auf Chinesisch als „Zhongyuan Pudu“bekannt, in den Tempeln des ganzen Landes statt. Man bereitet viele 78 vor, wie zum Beispiel Früchte und die „drei Tiere“. Darunter versteht man Schweinefleischstücke mit Haut, ein ganzes Huhn und einen ganzen Fisch. Man verbrennt auch Papiergeld für die Geister, damit diese im Jenseits ein gutes Leben mit ausreichenden Mitteln führen können. Darüber hinaus setzt man Lampions in der Form von Häusern auf das Wasser und verbrennt sie. Das Ziel des Geisterfests ist es, die Geister zu bewirten und zu befriedigen, so dass sie niemanden belästigen oder sogar jemanden ins Reich der Toten holen.",

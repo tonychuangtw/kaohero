@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tea-101-1-t2005'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "一歲半的小英和媽媽、爸爸、哥哥、爺爺及奶奶都建立了「情感依附」(emotionalattachment)，這表示小英的依附發展在下列哪一個階段？",
+   "q": "一歲半的小英和媽媽、爸爸、哥哥、爺爺及奶奶都建立了「情感依附」(emotional attachment)，這表示小英的依附發展在下列哪一個階段？",
    "o": [
     "非社會期(the asocial phase)",
     "特定依附期(the specific attachment phase)",

@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['soc-102-1-s003'] = {
     "結果評估（evaluation of outcome）與適切性評估（evaluation of adequacy）",
     "結果評估（evaluation of outcome）與成效評估（evaluation of effectiveness）",
     "適切性評估（evaluation of adequacy）與成效評估（evaluation of effectiveness）",
-    "結果評估（evaluation of outcome）、適切性評估（evaluation of adequacy）及成效評估（evaluation ofeffectiveness）"
+    "結果評估（evaluation of outcome）、適切性評估（evaluation of adequacy）及成效評估（evaluation of effectiveness）"
    ],
    "a": 3,
    "exp": "✅ (D) 總結評估要完整判斷方案優缺點，應同時包含結果評估（產生了什麼結果）、適切性評估（是否足夠滿足需求）、成效評估（是否達成目標）。\n❌ (A) 少了成效評估，無法判斷方案是否達成目標。\n❌ (B) 少了適切性評估，無法判斷服務量與內容是否足以回應需求。\n❌ (C) 少了結果評估，不能掌握方案實際產生的結果。\n📚 出處：社會工作管理「方案評估」章：總結評估的內涵"

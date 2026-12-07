@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Facial _____ check-in programs have been installed in hotels and airports to quickly identify people by scanningtheir faces.",
+   "q": "Facial _____ check-in programs have been installed in hotels and airports to quickly identify people by scanning their faces.",
    "o": [
     "admission",
     "awareness",

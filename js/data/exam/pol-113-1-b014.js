@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "The customs officers conducted _____ searches to uncover attempts to smuggle prohibited itemsthrough the airport.",
+   "q": "The customs officers conducted _____ searches to uncover attempts to smuggle prohibited items through the airport.",
    "o": [
     "restless",
     "reckless",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "In _____ of their life-risking dedication, the city honored the firefighters who responded to thedevastating wildfire.",
+   "q": "In _____ of their life-risking dedication, the city honored the firefighters who responded to the devastating wildfire.",
    "o": [
     "disregard",
     "distribution",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "The government implemented _____ penalties for offenders as part of its efforts to curb crime andimprove public safety.",
+   "q": "The government implemented _____ penalties for offenders as part of its efforts to curb crime and improve public safety.",
    "o": [
     "strict",
     "loose",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "It is essential for leaders to _____ conflicts within their teams to keep a harmonious workenvironment and foster collaboration.",
+   "q": "It is essential for leaders to _____ conflicts within their teams to keep a harmonious work environment and foster collaboration.",
    "o": [
     "magnify",
     "mediate",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "The police undergo rigorous training to protect communities from _____ by those seeking to profitfrom illicit ventures.",
+   "q": "The police undergo rigorous training to protect communities from _____ by those seeking to profit from illicit ventures.",
    "o": [
     "integration",
     "exploration",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The firefighters _____ specialized equipment to attack the fire and prevent it from spreading tonearby homes.",
+   "q": "The firefighters _____ specialized equipment to attack the fire and prevent it from spreading to nearby homes.",
    "o": [
     "misused",
     "positioned",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b014'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "If the ladder loaded on a fire engine is not long enough, a _____ ladder will be radioed to assist atthe fire site.",
+   "q": "If the ladder loaded on a fire engine is not long enough, a _____ ladder will be radioed to assist at the fire site.",
    "o": [
     "roundtable",
     "timetable",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b014'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Passers-by will often witness rescuers using a _____ to force open a crashed car and release trappedpeople in a road traffic collision.",
+   "q": "Passers-by will often witness rescuers using a _____ to force open a crashed car and release trapped people in a road traffic collision.",
    "o": [
     "spreader",
     "dehumidifier",
@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b014'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following is most likely to cause firefighters to suffer fromdamage to their lungs?",
+   "q": "According to the passage, which of the following is most likely to cause firefighters to suffer from damage to their lungs?",
    "o": [
     "Assisting flooded people.",
     "Sucking in hazardous fume.",

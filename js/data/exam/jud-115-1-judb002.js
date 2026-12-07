@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['jud-115-1-judb002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The committee wanted to take the time to consider all options carefully, ＿＿＿ the temptation to make hastydecisions.",
+   "q": "The committee wanted to take the time to consider all options carefully, ＿＿＿ the temptation to make hasty decisions.",
    "o": [
     "assisting",
     "consisting",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['jud-115-1-judb002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The government's new student ＿＿＿ forgiveness program helped to ease the burden of debt for many recentgraduates.",
+   "q": "The government's new student ＿＿＿ forgiveness program helped to ease the burden of debt for many recent graduates.",
    "o": [
     "asset",
     "benefit",

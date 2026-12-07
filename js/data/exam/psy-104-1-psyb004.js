@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['psy-104-1-psyb004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "有關 DSM-5 的依賴型人格障礙症（dependent personality disorder）或畏避型人格障礙症 ＿＿＿ （avoidant personalitydisorder）的症狀描述，下列何者正確？",
+   "q": "有關 DSM-5 的依賴型人格障礙症（dependent personality disorder）或畏避型人格障礙症 ＿＿＿ （avoidant personality disorder）的症狀描述，下列何者正確？",
    "o": [
     "畏避型人格障礙症（avoidant personality disorder）個案，會迎合別人去做一些自己不想做的事",
     "依賴型人格障礙症（dependent personality disorder）個案，害怕遭受羞辱或嘲笑而拒絕親密人際",

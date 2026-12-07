@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nur-114-1-nur1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會導致電位過極化（hyperpolarizing），進而誘發抑制性突觸後電位（inhibitorypostsynaptic potential, IPSP）的表現？",
+   "q": "下列何者會導致電位過極化（hyperpolarizing），進而誘發抑制性突觸後電位（inhibitory postsynaptic potential, IPSP）的表現？",
    "o": [
     "Cl – channel open；K ＋ channel open",
     "Na ＋ channel open；K ＋ channel open",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['nur-114-1-nur1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "特定微血管區段之微血管靜水壓（capillary hydrostatic pressure）為24 mmHg、組織間隙靜水壓（interstitial hydrostatic pressure）為0 mmHg、微血管滲透壓（capillary colloid osmoticpressure）為12 mmHg、組織間隙滲透壓（interstitial colloid osmotic pressure）為2 mmHg，則該處微血管液流動形式及總驅動力（net filtration pressure）分別為何？",
+   "q": "特定微血管區段之微血管靜水壓（capillary hydrostatic pressure）為24 mmHg、組織間隙靜水壓（interstitial hydrostatic pressure）為0 mmHg、微血管滲透壓（capillary colloid osmotic pressure）為12 mmHg、組織間隙滲透壓（interstitial colloid osmotic pressure）為2 mmHg，則該處微血管液流動形式及總驅動力（net filtration pressure）分別為何？",
    "o": [
     "再吸收（absorption）流入微血管：7 mmHg",
     "再吸收（absorption）流入微血管：14 mmHg",

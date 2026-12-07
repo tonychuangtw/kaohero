@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "身體活動遊戲（physical activity play）大致分為下列三類，其發展順序何項正確？①狂野嬉鬧類遊戲（rough-and-tumble play），如同儕互踢和摔角 ②規律刻板之動作類遊戲（rhythmic and stereotyped activity withoutobvious purpose），如身體擺動與晃腳 ③運動類遊戲（exercise play），如攀爬與追跑",
+   "q": "身體活動遊戲（physical activity play）大致分為下列三類，其發展順序何項正確？①狂野嬉鬧類遊戲（rough-and-tumble play），如同儕互踢和摔角 ②規律刻板之動作類遊戲（rhythmic and stereotyped activity without obvious purpose），如身體擺動與晃腳 ③運動類遊戲（exercise play），如攀爬與追跑",
    "o": [
     "③→②→①",
     "②→③→①",
@@ -697,7 +697,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt6'] = {
    "q": "下列那一量表適用評估3歲智能障礙兒童的認知發展？",
    "o": [
     "皮巴迪動作量表第二版（Peabody Developmental Motor Scales-Second Edition）",
-    "布魯茵克斯－歐西瑞斯基動作精練度測驗第二版（Bruininks-Oseretsky Test of Motor Proficiency-SecondEdition）",
+    "布魯茵克斯－歐西瑞斯基動作精練度測驗第二版（Bruininks-Oseretsky Test of Motor Proficiency-Second Edition）",
     "貝萊氏嬰幼兒發展量表第三版（Bayley Scales of Infant and Toddler Development-Third Edition）",
     "簡易兒童發展量表（Simplified Child Developmental Screening Test）"
    ],

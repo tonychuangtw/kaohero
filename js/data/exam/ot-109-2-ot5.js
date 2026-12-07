@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "感覺統合之神經動作臨床觀察（clinical observation of neuromotor performance）中有關趴姿伸展（proneextension）的描述，下列何者錯誤？",
+   "q": "感覺統合之神經動作臨床觀察（clinical observation of neuromotor performance）中有關趴姿伸展（prone extension）的描述，下列何者錯誤？",
    "o": [
     "儘快擺到標準姿勢",
     "頭須抬離地面約45度位置",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列那些工具較適合評量孩童對執行日常生活活動之感受（如勝任感、重要性）？①兒童及青少年參與及環境量表（Participation and Environment Measure for Children and Youth） ②兒童職能自我評估量表（ChildOccupation Self-Assessment） ③動作與處理技巧評量表（Assessment of Motor and Process Skills） ④加拿大職能表現量表（Canadian Occupational Performance Measure）",
+   "q": "下列那些工具較適合評量孩童對執行日常生活活動之感受（如勝任感、重要性）？①兒童及青少年參與及環境量表（Participation and Environment Measure for Children and Youth） ②兒童職能自我評估量表（Child Occupation Self-Assessment） ③動作與處理技巧評量表（Assessment of Motor and Process Skills） ④加拿大職能表現量表（Canadian Occupational Performance Measure）",
    "o": [
     "①②",
     "②③",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列有關兒童生活功能量表電腦化適性測驗（Pediatric Evaluation of Disability Inventory-Computer AdaptiveTest）之敘述，何者錯誤？",
+   "q": "下列有關兒童生活功能量表電腦化適性測驗（Pediatric Evaluation of Disability Inventory-Computer Adaptive Test）之敘述，何者錯誤？",
    "o": [
     "用來評量孩童的日常生活活動及工具性日常生活活動",
     "測驗針對0～6歲一般發展孩童所設計，但適用到12歲身心障礙孩童",
@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot5'] = {
    "type": "single",
    "q": "在美國，有關個別化家庭服務計畫（individualized family service plan, IFSP），下列敘述何者錯誤？",
    "o": [
-    "計畫之執行受到「身心障礙者教育改進法案（The Individuals with Disabilities Education Improvement Act,IDEA）」的規範",
+    "計畫之執行受到「身心障礙者教育改進法案（The Individuals with Disabilities Education Improvement Act, IDEA）」的規範",
     "屬於一種動態的服務計畫",
     "需每年檢視一次服務內容",
     "某些州已可讓職能治療師透過遠距照護（telehealth）作為提供服務的方式"
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "阿滴表現出混淆和躁動行為，可以在最大協助下開始參與日常生活活動。則他的瑞裘認知功能階級（RanchoLos Amigos Levels of Cognitive Function）屬於那一個等級？",
+   "q": "阿滴表現出混淆和躁動行為，可以在最大協助下開始參與日常生活活動。則他的瑞裘認知功能階級（Rancho Los Amigos Levels of Cognitive Function）屬於那一個等級？",
    "o": [
     "2",
     "3",
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "灣灣是一位腦性麻痺的12歲孩童，主要使用手動輪椅移行，無法使用助行器行走，且用手操弄物體困難，若職能治療師先把這些物體調整到適合他操弄的角度時，則他可以獨立完成活動。根據粗大動作功能分類系統（Gross Motor Function Classification System, GMFCS）和徒手能力分類系統（Manual Ability ClassificationSystem, MACS），他的分級為何？",
+   "q": "灣灣是一位腦性麻痺的12歲孩童，主要使用手動輪椅移行，無法使用助行器行走，且用手操弄物體困難，若職能治療師先把這些物體調整到適合他操弄的角度時，則他可以獨立完成活動。根據粗大動作功能分類系統（Gross Motor Function Classification System, GMFCS）和徒手能力分類系統（Manual Ability Classification System, MACS），他的分級為何？",
    "o": [
     "GMFCS 第五級，MACS 第二級",
     "GMFCS 第一級，MACS 第二級",

@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列的肺功能參數，何者符合美國呼吸照護學會（AARC）臨床準則中，需要使用間歇正壓通氣（intermittentpositive airway pressure breathing）的標準？①FEV₁＜75% predicted ②FVC＜70% predicted ③MVV＜65%predicted ④VC＜10 mL/kg",
+   "q": "下列的肺功能參數，何者符合美國呼吸照護學會（AARC）臨床準則中，需要使用間歇正壓通氣（intermittent positive airway pressure breathing）的標準？①FEV₁＜75% predicted ②FVC＜70% predicted ③MVV＜65%predicted ④VC＜10 mL/kg",
    "o": [
     "②③④",
     "①③④",
@@ -1108,7 +1108,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列何種系統可提供固定的氧氣濃度？①air-entrainment mask ②partial rebreathing mask ③mustachereservoir cannula ④transtracheal catheter",
+   "q": "下列何種系統可提供固定的氧氣濃度？①air-entrainment mask ②partial rebreathing mask ③mustache reservoir cannula ④transtracheal catheter",
    "o": [
     "①②",
     "①④",

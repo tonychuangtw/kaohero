@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "His speech wasn’t just inspiring—it was also ＿＿＿ , packed with enormous amount of data and real-lifeexperience.",
+   "q": "His speech wasn’t just inspiring—it was also ＿＿＿ , packed with enormous amount of data and real-life experience.",
    "o": [
     "vague",
     "boring",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Although we can’t afford to buy the house in cash, we can get a ＿＿＿ from the bank and use it to cover the costof the house.",
+   "q": "Although we can’t afford to buy the house in cash, we can get a ＿＿＿ from the bank and use it to cover the cost of the house.",
    "o": [
     "credit",
     "loss",

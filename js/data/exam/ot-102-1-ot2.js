@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "根據動作處理技能評估（Assessment of Motor and Process Skills），一個時序組織（temporalorganization）好的人應在下列那一項有好的表現？",
+   "q": "根據動作處理技能評估（Assessment of Motor and Process Skills），一個時序組織（temporal organization）好的人應在下列那一項有好的表現？",
    "o": [
     "整個活動中維持適當的步調（paces）",
     "可以毫無猶疑的開始一個活動（initiates）",
@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "o": [
     "Kielhofner 倡導職能科學（ Occupational Science）",
     "美國南加州大學首先發展職能科學",
-    "Holm發展出人－環境－職能－表現模式（Person-Environment-Occupation-PerformanceModel）",
+    "Holm發展出人－環境－職能－表現模式（Person-Environment-Occupation-Performance Model）",
     "Christiansen 及 Baum 提出職能調適模式（ Occupational Adaptation Model）"
    ],
    "a": 1,
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "有關職能調適理論（Occupational Adaptation Theory）所提出的職能調適過程（occupationaladaptation process），下列敘述何者正確？",
+   "q": "有關職能調適理論（Occupational Adaptation Theory）所提出的職能調適過程（occupational adaptation process），下列敘述何者正確？",
    "o": [
     "可分為人、職能環境、職能活動三個部分來分析",
     "目標為掌控環境（ mastery of the environment）",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "「確保消費者可以在無障礙環境中生活」，屬於復健機構認證委員會（ Commission onAccreditation of Rehabilitation Facilities，CARF） 那一項目標政策（ ends policies） ？",
+   "q": "「確保消費者可以在無障礙環境中生活」，屬於復健機構認證委員會（ Commission on Accreditation of Rehabilitation Facilities，CARF） 那一項目標政策（ ends policies） ？",
    "o": [
     "確保消費者有機會獲得自我實現的人生（ fulfilling lives）",
     "確保消費者有機會獲得高品質的服務（ high quality services）",

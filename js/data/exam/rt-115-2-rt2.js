@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "某種廠牌的 hygroscopic heat and moisture exchanger（HHME），如可提供絕對濕度 26 mg/L，其 bodyhumidity 約為多少％？",
+   "q": "某種廠牌的 hygroscopic heat and moisture exchanger（HHME），如可提供絕對濕度 26 mg/L，其 body humidity 約為多少％？",
    "o": [
     "55",
     "60",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "o": [
     "正常的咳嗽分為四個階段：刺激期（irritation）、吸氣期（inspiration）、壓縮期（compression）、排除期（expulsion）",
     "咳嗽的刺激物質可為發炎性（inflammatory）、機械性（mechanical）、化學性（chemical）或溫度性（thermal）",
-    "當呼吸道接受咳嗽刺激物質時，此訊息由末梢神經纖維上傳至腦部延髓的咳嗽中樞（medullary coughcenter）",
+    "當呼吸道接受咳嗽刺激物質時，此訊息由末梢神經纖維上傳至腦部延髓的咳嗽中樞（medullary cough center）",
     "呼吸道暢通與否，與咳嗽功能並無關聯"
    ],
    "a": 3,

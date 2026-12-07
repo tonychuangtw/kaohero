@@ -737,7 +737,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "以次世代定序（next-generation sequencing, NGS）進行實體腫瘤組織樣本突變檢測，並用桑格定序法（Sangersequencing）進行確認；結果如圖所示：Ⅰ、Ⅱ、Ⅲ、Ⅳ是四個單一核苷酸變異（single nucleotide variation,SNV）位點，下列那一個變異位點最有可能是種系突變（germline mutation）？",
+   "q": "以次世代定序（next-generation sequencing, NGS）進行實體腫瘤組織樣本突變檢測，並用桑格定序法（Sanger sequencing）進行確認；結果如圖所示：Ⅰ、Ⅱ、Ⅲ、Ⅳ是四個單一核苷酸變異（single nucleotide variation, SNV）位點，下列那一個變異位點最有可能是種系突變（germline mutation）？",
    "o": [
     "Ⅰ",
     "Ⅱ",

@@ -924,7 +924,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "一位男性病人50歲，體重 70 公斤，有抽菸史，入院進行肝癌切除手術，術前肺活量（vitalcapacity）是 25 mL/kg，術後胸部 X 光片顯示右下肺葉擴張不全（atelectasis），病人意識清醒且可合作，抱怨深呼吸時傷口疼痛，此時你會建議何種肺部擴張治療？",
+   "q": "一位男性病人50歲，體重 70 公斤，有抽菸史，入院進行肝癌切除手術，術前肺活量（vital capacity）是 25 mL/kg，術後胸部 X 光片顯示右下肺葉擴張不全（atelectasis），病人意識清醒且可合作，抱怨深呼吸時傷口疼痛，此時你會建議何種肺部擴張治療？",
    "o": [
     "拍痰背心（The vest airway clearance system）",
     "誘發性肺量計法（incentive spirometry）",

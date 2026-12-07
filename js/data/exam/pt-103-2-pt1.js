@@ -813,7 +813,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt1'] = {
     "垂足（drop foot），脛前肌（tibialis anterior）",
     "內翻足（pes varus），腓長肌（peroneus longus）與腓短肌（peroneus brevis）",
     "仰趾足（pes calcaneus），腓腸肌（gastrocnemius）與比目魚肌（soleus）",
-    "外翻足（pes valgus），伸趾長肌（extensor digitorum longus）與伸 長肌（extensorhallucis longus）"
+    "外翻足（pes valgus），伸趾長肌（extensor digitorum longus）與伸 長肌（extensor hallucis longus）"
    ],
    "a": 3,
    "exp": "✅ (D) 外翻足（pes valgus）主要因腓骨肌群麻痺或脛前肌過度作用所致，並非伸趾長肌與伸拇長肌麻痺，故配對錯誤。\n❌ (A) 脛前肌麻痺造成垂足，正確。\n❌ (B) 腓長肌與腓短肌麻痺造成內翻足，正確。\n❌ (C) 腓腸肌與比目魚肌麻痺造成仰趾足，正確。\n📚 出處：Kisner & Colby《Therapeutic Exercise》常見足部畸形與肌力不平衡",
@@ -939,7 +939,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt1'] = {
    "o": [
     "通過胸椎左右兩個肋骨橫突關節（costotransverse joint）的連線",
     "通過胸椎左右兩個肋骨椎體關節（costovertebral joint）的連線",
-    "通過胸椎該側肋骨橫突關節（costotransverse joint）與肋骨椎體關節（costovertebraljoint）的連線",
+    "通過胸椎該側肋骨橫突關節（costotransverse joint）與肋骨椎體關節（costovertebral joint）的連線",
     "通過該節軀幹中心矢狀面的前後軸"
    ],
    "a": 2,

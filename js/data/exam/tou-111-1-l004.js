@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Airline agent: Are there any ＿＿＿ items in your luggage, such as hairspray or scissors?Traveler: No, sir. There is none.",
+   "q": "Airline agent: Are there any ＿＿＿ items in your luggage, such as hairspray or scissors? Traveler: No, sir. There is none.",
    "o": [
     "banned",
     "disabled",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "The coach is leaving Taipei on Friday half an hour later, at a quarter ＿＿＿ seven in the morning,not a quarter past six.",
+   "q": "The coach is leaving Taipei on Friday half an hour later, at a quarter ＿＿＿ seven in the morning, not a quarter past six.",
    "o": [
     "on",
     "off",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Would the white wine go well with my meal?Waiter: Yes, the wine should ＿＿＿ it nicely.",
+   "q": "Guest: Would the white wine go well with my meal? Waiter: Yes, the wine should ＿＿＿ it nicely.",
    "o": [
     "compile",
     "compete",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Grandpa: Where are your table ＿＿＿ ? Sit up straight and get your elbows off the table.Grandson: Okay, my bad.",
+   "q": "Grandpa: Where are your table ＿＿＿ ? Sit up straight and get your elbows off the table. Grandson: Okay, my bad.",
    "o": [
     "manners",
     "matters",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Ladies and gentlemen, please return to your seats and fasten your seatbelts. We will experiencesoon. Please remain seated for your own safety.",
+   "q": "Ladies and gentlemen, please return to your seats and fasten your seatbelts. We will experience soon. Please remain seated for your own safety.",
    "o": [
     "turbo",
     "trouble",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I’d like to shop at the night market if they accept ＿＿＿ payment such as Line Pay, ApplePay, or Google Pay.Tour guide: Some vendors even accept Taiwan Pay or JKO Pay. Let’s give it a try.",
+   "q": "Guest: I’d like to shop at the night market if they accept ＿＿＿ payment such as Line Pay, Apple Pay, or Google Pay.Tour guide: Some vendors even accept Taiwan Pay or JKO Pay. Let’s give it a try.",
    "o": [
     "device",
     "engine",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Could I pay with traveler’s checks?Clerk: Sorry, Sir. Traveler’s checks are no longer accepted. They can’t be easily cashed, even at thebanks that ＿＿＿ them.",
+   "q": "Guest: Could I pay with traveler’s checks? Clerk: Sorry, Sir. Traveler’s checks are no longer accepted. They can’t be easily cashed, even at the banks that ＿＿＿ them.",
    "o": [
     "pursued",
     "issued",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: I’d like to report a theft case.Police: Could you ＿＿＿ the situation? I’ll create a record for your case. You may need to stop bythe police station.",
+   "q": "Tourist: I’d like to report a theft case. Police: Could you ＿＿＿ the situation? I’ll create a record for your case. You may need to stop by the police station.",
    "o": [
     "decide",
     "describe",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Sir, a car accident just happened across the street.Police: Do they need an ambulance?Tourist: No, Sir. But I think they need help.Police: OK, I’ll ＿＿＿ a police squad, and it will be there within five minutes.",
+   "q": "Tourist: Sir, a car accident just happened across the street. Police: Do they need an ambulance? Tourist: No, Sir. But I think they need help. Police: OK, I’ll ＿＿＿ a police squad, and it will be there within five minutes.",
    "o": [
     "dispatch",
     "dismiss",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "In 1666, the Great Fire burnt for three days and destroyed most buildings in London. The famousarchitect, Christopher Wren, ＿＿＿ many buildings after the Great Fire.",
+   "q": "In 1666, the Great Fire burnt for three days and destroyed most buildings in London. The famous architect, Christopher Wren, ＿＿＿ many buildings after the Great Fire.",
    "o": [
     "designed",
     "disobeyed",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Door man: Good day, Ma’am. You like watermelon, don’t you?Guest: Yes, I do. It tastes great and is inexpensive. This melon only ＿＿＿ me $200 dollars.",
+   "q": "Door man: Good day, Ma’am. You like watermelon, don’t you? Guest: Yes, I do. It tastes great and is inexpensive. This melon only ＿＿＿ me $200 dollars.",
    "o": [
     "spends",
     "borrows",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "International calls to mobile phones registered in another country are ＿＿＿ higher rates. The firstzero of an international number must be deleted since it is a “trunk prefix” only for domestic callswithin many countries.",
+   "q": "International calls to mobile phones registered in another country are ＿＿＿ higher rates. The first zero of an international number must be deleted since it is a “trunk prefix” only for domestic calls within many countries.",
    "o": [
     "told",
     "changed",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: I think my visa is no longer valid.Border agent: Yes, you are right. Please ＿＿＿ to the immigration service counter.",
+   "q": "Traveler: I think my visa is no longer valid. Border agent: Yes, you are right. Please ＿＿＿ to the immigration service counter.",
    "o": [
     "plead",
     "preach",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Kaeng Krachan Forest Complex is ＿＿＿ as a UNESCO World Heritage Site in 2021. This area islocated between the Himalayan, Indochina, and Sumatran faunal with rich biodiversity and home tomany endangered plants and wildlife species.",
+   "q": "Kaeng Krachan Forest Complex is ＿＿＿ as a UNESCO World Heritage Site in 2021. This area is located between the Himalayan, Indochina, and Sumatran faunal with rich biodiversity and home to many endangered plants and wildlife species.",
    "o": [
     "designated",
     "diminished",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Those who overstay their visa need to fill out an application form, provide a copy of passport, anda ticket to leave the country in 7 days.",
+   "q": "Those who overstay their visa need to fill out an application form, provide a copy of passport, and a ticket to leave the country in 7 days.",
    "o": [
     "push",
     "loose",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Customer: Could you give me a 30% discount for this shirt?Vendor: No. It is already a real ＿＿＿ . That’s the best we can offer.",
+   "q": "Customer: Could you give me a 30% discount for this shirt? Vendor: No. It is already a real ＿＿＿ . That’s the best we can offer.",
    "o": [
     "bargain",
     "parade",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Your suitcase ＿＿＿ the weight limit by two kilograms. You might want to give up some items, orput them away in your carry-on bag.",
+   "q": "Your suitcase ＿＿＿ the weight limit by two kilograms. You might want to give up some items, or put them away in your carry-on bag.",
    "o": [
     "expresses",
     "excludes",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I ＿＿＿ if I could have a straw for the juice.Flight attendant: Sorry, Sir. Due to environmental concern, we do not provide straws to ourcustomers.",
+   "q": "Guest: I ＿＿＿ if I could have a straw for the juice. Flight attendant: Sorry, Sir. Due to environmental concern, we do not provide straws to our customers.",
    "o": [
     "wander",
     "wonder",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Reclaim on Demand is an automated system designed for the future of ＿＿＿ . It gives passengersvisibility into when and where their bags will appear. Passengers will be contacted via an in-appmessage to collect their bags.",
+   "q": "Reclaim on Demand is an automated system designed for the future of ＿＿＿ . It gives passengers visibility into when and where their bags will appear. Passengers will be contacted via an in-app message to collect their bags.",
    "o": [
     "air circulation",
     "baggage claim",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A cellphone parking lot is a parking lot where people wait for their friends to complete theirprocedures.",
+   "q": "A cellphone parking lot is a parking lot where people wait for their friends to complete their procedures.",
    "o": [
     "validating",
     "constructing",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Ground staff: You have been selected for a ＿＿＿ luggage search. Please open your luggage.Traveler: Sure, no problem.",
+   "q": "Ground staff: You have been selected for a ＿＿＿ luggage search. Please open your luggage. Traveler: Sure, no problem.",
    "o": [
     "resourceful",
     "spacious",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Hotel Customer: Do you provide ＿＿＿ for disabled people, such as adjustable beds, shower chairs,and barrier-free paths?",
+   "q": "Hotel Customer: Do you provide ＿＿＿ for disabled people, such as adjustable beds, shower chairs, and barrier-free paths?",
    "o": [
     "premises",
     "facilities",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Excuse me. Where is the nearest drugstore?Tour leader: Turn right when you leave the hotel. Keep walking for 5 minutes. The drugstore is threeaway from the hotel.",
+   "q": "Guest: Excuse me. Where is the nearest drugstore? Tour leader: Turn right when you leave the hotel. Keep walking for 5 minutes. The drugstore is three away from the hotel.",
    "o": [
     "bricks",
     "blocks",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Foreign guest: Where could I find a(n) ＿＿＿ phone? My cellphone doesn’t work here.Tour leader: You can probably find one at a gas station or a convenience store.",
+   "q": "Foreign guest: Where could I find a(n) ＿＿＿ phone? My cellphone doesn’t work here. Tour leader: You can probably find one at a gas station or a convenience store.",
    "o": [
     "direct",
     "milky",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Receptionist: How may I direct your call?Guest: Please ＿＿＿ my call to an international operator.Receptionist: I’ll put you through. One moment, please.",
+   "q": "Receptionist: How may I direct your call? Guest: Please ＿＿＿ my call to an international operator. Receptionist: I’ll put you through. One moment, please.",
    "o": [
     "transfer",
     "transcend",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Customer: I would like to ＿＿＿ my flight from Taipei to Los Angeles.Airline agent: May I have your name and ticket number, please?",
+   "q": "Customer: I would like to ＿＿＿ my flight from Taipei to Los Angeles. Airline agent: May I have your name and ticket number, please?",
    "o": [
     "target",
     "confirm",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Flight attendant: I am sorry. Your bag is too large to take on board. Since we have a full flight today,we have to be strict about ＿＿＿ .Passenger: But I never had any problem with this bag before.Flight attendant: I am afraid we have to check in your suitcase at the boarding gate.",
+   "q": "Flight attendant: I am sorry. Your bag is too large to take on board. Since we have a full flight today, we have to be strict about ＿＿＿ .Passenger: But I never had any problem with this bag before. Flight attendant: I am afraid we have to check in your suitcase at the boarding gate.",
    "o": [
     "expansion",
     "charge",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Flight attendant: Your flight has been cancelled due to a hurricane in Florida.Passenger: Will the airline company arrange ＿＿＿ for us?",
+   "q": "Flight attendant: Your flight has been cancelled due to a hurricane in Florida. Passenger: Will the airline company arrange ＿＿＿ for us?",
    "o": [
     "application",
     "accommodation",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: Could you show me how to operate the in-flight ＿＿＿ ?Flight attendant: You can start by touching the screen. It covers music, movies, news, information,video games, TV shows, and radio programs. You can also switch languages on the screen.",
+   "q": "Passenger: Could you show me how to operate the in-flight ＿＿＿ ?Flight attendant: You can start by touching the screen. It covers music, movies, news, information, video games, TV shows, and radio programs. You can also switch languages on the screen.",
    "o": [
     "safety",
     "newspaper",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: Excuse me, sir.Flight attendant: How may I help you?Passenger: I feel like vomiting.Flight attendant: Here is a ＿＿＿ bag. Now, please cover your mouth and nose with it. Then, youcould breathe slowly through your mouth till you feel much better.",
+   "q": "Passenger: Excuse me, sir. Flight attendant: How may I help you? Passenger: I feel like vomiting. Flight attendant: Here is a ＿＿＿ bag. Now, please cover your mouth and nose with it. Then, you could breathe slowly through your mouth till you feel much better.",
    "o": [
     "hand",
     "post",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "I hereby certify that I have made a truthful ＿＿＿ . I understand that if I provide false information, Imay be issued with a fixed penalty notice and/or a direction to return home.",
+   "q": "I hereby certify that I have made a truthful ＿＿＿ . I understand that if I provide false information, I may be issued with a fixed penalty notice and/or a direction to return home.",
    "o": [
     "declaration",
     "prescription",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: Excuse me. I would like to report a missing suitcase. I just arrived on flight 714 fromTokyo.Airline representative: Please fill out this form. We’ll ＿＿＿ you for up to $100 so that you couldbuy the things you need. We will try our best to locate your suitcase as quickly as possible.",
+   "q": "Passenger: Excuse me. I would like to report a missing suitcase. I just arrived on flight 714 from Tokyo.Airline representative: Please fill out this form. We’ll ＿＿＿ you for up to $100 so that you could buy the things you need. We will try our best to locate your suitcase as quickly as possible.",
    "o": [
     "relay",
     "review",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Many hotels in New York provide free airport ＿＿＿ service. You could also take the subway ifyou are comfortable with public transportation.",
+   "q": "Many hotels in New York provide free airport ＿＿＿ service. You could also take the subway if you are comfortable with public transportation.",
    "o": [
     "shuttle",
     "chanting",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Receptionist: The Sheraton Hotel. How can I help you?Tourist: I would like to reserve a room for this weekend. Is there any suite ＿＿＿ ?",
+   "q": "Receptionist: The Sheraton Hotel. How can I help you? Tourist: I would like to reserve a room for this weekend. Is there any suite ＿＿＿ ?",
    "o": [
     "alone",
     "available",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: I would like to check out. My room number is 608 and here is the room key.Receptionist: OK, sir. You pay a deposit in advance to ＿＿＿ the reservation. In total, your bill is800, including taxes and 15% service charge. How would you like to pay?",
+   "q": "Traveler: I would like to check out. My room number is 608 and here is the room key. Receptionist: OK, sir. You pay a deposit in advance to ＿＿＿ the reservation. In total, your bill is800, including taxes and 15% service charge. How would you like to pay?",
    "o": [
     "commit",
     "secure",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Visitor Information Center could ＿＿＿ regional tourism since it provides free information andencourages tourists to participate in local events and visit local attractions.",
+   "q": "Visitor Information Center could ＿＿＿ regional tourism since it provides free information and encourages tourists to participate in local events and visit local attractions.",
    "o": [
     "delay",
     "juggle",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: How much is this coat?Clerk: It’s 200 dollars.Tourist: One hundred and fifty. This is my final ＿＿＿ .",
+   "q": "Tourist: How much is this coat? Clerk: It’s 200 dollars.Tourist: One hundred and fifty. This is my final ＿＿＿ .",
    "o": [
     "index",
     "offer",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Visitors to the EU may buy goods free of VAT at the check-out. The clerk will ask you to show yourpassport and fill out a tax ＿＿＿ form.",
+   "q": "Visitors to the EU may buy goods free of VAT at the check-out. The clerk will ask you to show your passport and fill out a tax ＿＿＿ form.",
    "o": [
     "independence",
     "conduct",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "If you are sick when travelling, you could call the hospital and schedule an appointment. When youvisit the hospital, you need to bring your health ＿＿＿ policy documents.",
+   "q": "If you are sick when travelling, you could call the hospital and schedule an appointment. When you visit the hospital, you need to bring your health ＿＿＿ policy documents.",
    "o": [
     "notation",
     "insurance",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "In a Japanese restaurant, your personal chef brings in the ＿＿＿ and cooks the food in front of you.He then serves the steaming hot gourmet dish.",
+   "q": "In a Japanese restaurant, your personal chef brings in the ＿＿＿ and cooks the food in front of you. He then serves the steaming hot gourmet dish.",
    "o": [
     "purses",
     "ingredients",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "There are many kinds of short-term ＿＿＿ jobs in the touring industry. People doing these jobsneed to respond to different challenges every day.",
+   "q": "There are many kinds of short-term ＿＿＿ jobs in the touring industry. People doing these jobs need to respond to different challenges every day.",
    "o": [
     "apparent",
     "souvenir",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Hello, I would like to schedule an appointment to see a doctor. I have a high fever and feelterrible now.Hospital staff: Please directly come to our ＿＿＿ room now.",
+   "q": "Tourist: Hello, I would like to schedule an appointment to see a doctor. I have a high fever and feel terrible now.Hospital staff: Please directly come to our ＿＿＿ room now.",
    "o": [
     "veterinary",
     "fatal",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Most people were vaccinated last year, but Mary refused to get the vaccination because she had aabout needles.",
+   "q": "Most people were vaccinated last year, but Mary refused to get the vaccination because she had a about needles.",
    "o": [
     "demand",
     "phobia",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Many factors ＿＿＿ to increased level of toxic gases and one factor which is often ignored bypeople is the emissions of the public transportation.",
+   "q": "Many factors ＿＿＿ to increased level of toxic gases and one factor which is often ignored by people is the emissions of the public transportation.",
    "o": [
     "align",
     "contribute",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "At public places such as libraries, hotels, and airports, free Wi-Fi is very convenient but not secure.Travelers should avoid ＿＿＿ into bank accounts and entering passwords at these public areasbecause someone else might see them.",
+   "q": "At public places such as libraries, hotels, and airports, free Wi-Fi is very convenient but not secure. Travelers should avoid ＿＿＿ into bank accounts and entering passwords at these public areas because someone else might see them.",
    "o": [
     "reading",
     "writing",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "John: Some customers mentioned that the meals are good but they are a bit expensive.Mary: We could provide them with some more ＿＿＿ side dishes such as salad. Most customersfeel like getting something free.",
+   "q": "John: Some customers mentioned that the meals are good but they are a bit expensive. Mary: We could provide them with some more ＿＿＿ side dishes such as salad. Most customers feel like getting something free.",
    "o": [
     "empty",
     "covert",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Receptionist: Good afternoon. Welcome to the Sheraton hotel. How can I help you?Tourist: Good afternoon. I have a ＿＿＿ for two nights and here is my confirmation number.",
+   "q": "Receptionist: Good afternoon. Welcome to the Sheraton hotel. How can I help you? Tourist: Good afternoon. I have a ＿＿＿ for two nights and here is my confirmation number.",
    "o": [
     "conversation",
     "preservation",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: Is there any chance for a(n) ＿＿＿ to the business class?Check-in clerk: Let me check if there are any business class seats available.",
+   "q": "Passenger: Is there any chance for a(n) ＿＿＿ to the business class? Check-in clerk: Let me check if there are any business class seats available.",
    "o": [
     "dismay",
     "installment",
@@ -1058,7 +1058,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, what may not be the incentive for people to use the service of Ele. mefood delivery?",
+   "q": "According to the passage, what may not be the incentive for people to use the service of Ele. me food delivery?",
    "o": [
     "lower cost",
     "faster delivery",
@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "What does the author mean “Virtual reality can give you an edge over rivals who have not yetadopted it”?",
+   "q": "What does the author mean “Virtual reality can give you an edge over rivals who have not yet adopted it”?",
    "o": [
     "Virtual reality pushes tourism industry to the corner.",
     "Virtual reality makes tourism industry recognize the reality.",

@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['psy-112-1-psya006'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是實證研究中治療強迫症（obsessive-compulsive disorder）、身體臆形症（body dysmorphicdisorder）及儲物症（ hoarding disorder）最有療效的心理治療法？",
+   "q": "下列何者是實證研究中治療強迫症（obsessive-compulsive disorder）、身體臆形症（body dysmorphic disorder）及儲物症（ hoarding disorder）最有療效的心理治療法？",
    "o": [
     "正念減壓介入",
     "古典精神分析",

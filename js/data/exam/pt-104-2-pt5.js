@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "病患之盂肱關節前向滑動（glenohumeral anterior glide）、肩峰鎖骨關節頭向與腹向滑動（acromioclavicular cranioventral glide）、胸鎖關節上向滑動（sternoclavicular superiorglide）受限時，最可能造成下列那些肩部活動受限？",
+   "q": "病患之盂肱關節前向滑動（glenohumeral anterior glide）、肩峰鎖骨關節頭向與腹向滑動（acromioclavicular cranioventral glide）、胸鎖關節上向滑動（sternoclavicular superior glide）受限時，最可能造成下列那些肩部活動受限？",
    "o": [
     "肩外轉、鎖骨下沉（depression）",
     "肩內轉、鎖骨下沉（depression）",
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "患者在肩外展至170-180度左右產生之疼痛弧（painful arc），較可能與下列那些組織傷害相關？①盂肱關節黏連（glenohumeral adhesion） ②肩峰鎖骨關節損傷（acromioclavicularjoint lesion） ③肩夾擠症（positive impingement） ④肩峰下滑液囊炎（subacromialbursitis）",
+   "q": "患者在肩外展至170-180度左右產生之疼痛弧（painful arc），較可能與下列那些組織傷害相關？①盂肱關節黏連（glenohumeral adhesion） ②肩峰鎖骨關節損傷（acromioclavicular joint lesion） ③肩夾擠症（positive impingement） ④肩峰下滑液囊炎（subacromial bursitis）",
    "o": [
     "僅①②",
     "僅②③④",
@@ -695,12 +695,12 @@ window.APP_EXAM_PAPERS['pt-104-2-pt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "內側半月軟骨傷害（medial meniscus injury）與髕骨內皺襞症候群（mediopatellar plicasyndrome）患者在檢查時最大的不同點為：",
+   "q": "內側半月軟骨傷害（medial meniscus injury）與髕骨內皺襞症候群（mediopatellar plica syndrome）患者在檢查時最大的不同點為：",
    "o": [
     "前者的等長阻力測試會出現疼痛，而後者不會",
     "前者無法深蹲（deep squat），而後者無法直膝久站（prolonged standing）",
     "前者較少腫脹，而後者多有關節滑囊腫（synovial swelling）",
-    "前者關節活動時較常出現鎖住（locking）現象，而後者活動時較常出現不穩失控（givingway）現象"
+    "前者關節活動時較常出現鎖住（locking）現象，而後者活動時較常出現不穩失控（giving way）現象"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：內側半月軟骨破裂常見機械性症狀，如關節活動時出現鎖住（locking）或卡住感；髕骨內皺襞症候群則常表現為不穩失控（giving way）與前膝痛，此為二者最大鑑別點。\n❌ (A) 等長阻力測試痛：兩者都可能因發炎出現疼痛，非最大區別。\n❌ (B) 深蹲與直膝久站：為症狀表現差異，但非最具鑑別意義的特徵。\n❌ (C) 腫脹有無：半月軟骨傷常有關節積液，皺襞症候群亦可能腫脹，無法據此區分。\n📚 出處：Magee《Orthopedic Physical Assessment》knee—meniscus vs plica syndrome；骨科物理治療學膝部。"
@@ -993,7 +993,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt5'] = {
    "type": "single",
    "q": "下列有關足部疼痛的鑑別診斷，何者錯誤？",
    "o": [
-    "足跟脂肪墊萎縮造成的疼痛，可能會出現在蹠骨頭或蹠趾關節（metatarsophalangealjoint）處",
+    "足跟脂肪墊萎縮造成的疼痛，可能會出現在蹠骨頭或蹠趾關節（metatarsophalangeal joint）處",
     "摩頓氏神經瘤（Morton’s neuroma）的疼痛，會出現在第二和第三蹠骨頭間或第三和第四蹠骨頭間",
     "內側蹠神經（medial plantar nerve）的感覺異常出現在整個腳掌（plantar side）",
     "蹠趾關節炎的疼痛通常會出現在蹠骨頭或蹠趾關節（metatarsophalangeal joint）處"
@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列有關燒傷病患的敘述，那些正確？①感染與肺炎是燒傷病患死亡的主要原因 ②燒傷病患因代謝增加，體溫較高，體重快速降低 ③燒傷面積小者，易有異位性骨化（heterotopicossification）與周邊神經病變 ④增生疤痕（hypertrophic scar）與關節攣縮沒有必然的關係",
+   "q": "下列有關燒傷病患的敘述，那些正確？①感染與肺炎是燒傷病患死亡的主要原因 ②燒傷病患因代謝增加，體溫較高，體重快速降低 ③燒傷面積小者，易有異位性骨化（heterotopic ossification）與周邊神經病變 ④增生疤痕（hypertrophic scar）與關節攣縮沒有必然的關係",
    "o": [
     "①③④",
     "①②④",

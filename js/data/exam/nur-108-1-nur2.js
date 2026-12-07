@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['nur-108-1-nur2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "對於傷口培養有抗二甲氧基苯青黴素性之金黃色葡萄球菌（Methicillin-Resistant StaphylococcusAureus, MRSA）之病人，其隔離措施之敘述，下列何者正確？",
+   "q": "對於傷口培養有抗二甲氧基苯青黴素性之金黃色葡萄球菌（Methicillin-Resistant Staphylococcus Aureus, MRSA）之病人，其隔離措施之敘述，下列何者正確？",
    "o": [
     "安排居住單人負壓病房",
     "照護人員需要戴過濾式口罩",

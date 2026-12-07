@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tea-104-1-t4006'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "根據奧蘇貝爾(D. Ausubel)的學習理論，諾瓦克(J. Novak)發展出以「概念構圖」(conceptmapping)作為教學評量工具。請問，下列有關概念構圖的敘述較為正確？",
+   "q": "根據奧蘇貝爾(D. Ausubel)的學習理論，諾瓦克(J. Novak)發展出以「概念構圖」(concept mapping)作為教學評量工具。請問，下列有關概念構圖的敘述較為正確？",
    "o": [
     "無法用來客觀計分",
     "難以評估學習者的創造力",

@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p026'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "假設有一個 AB 正反器（flip-flop），當輸入為 00、01、10、11 時，其動作分別是將輸出設為一（set to 1）、不變（no change） 、清除為零（clear to 0）、互補（complement） 。則此正反器之特徵方程式（characteristicequation）應為：",
+   "q": "假設有一個 AB 正反器（flip-flop），當輸入為 00、01、10、11 時，其動作分別是將輸出設為一（set to 1）、不變（no change） 、清除為零（clear to 0）、互補（complement） 。則此正反器之特徵方程式（characteristic equation）應為：",
    "o": [
     "AQ+BQ",
     "AQ′+B′Q′",
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p026'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列的 Java 語言程式執行後輸出為何？import java.lang.*;import java.util.EnumSet;enum Tshirt{S(''S'', 10, 3),M(''M'', 20, 2),XXL(''XXL'', 30, 1),XL(''XL'', 40, 1),L(''L'', 50, 1);private String size;private int price;private int num;Tshirt(String size, int price, int num){this.size=size;this.price=price;this.num=num;}public int getPrice(){ return price; }public int getNum(){ return num; }}class test{public static void main (String[] argv){int total=0;for(Tshirt t : EnumSet.range(Tshirt.M, Tshirt.L))total+=t.getNum()*t.getPrice();System.out.println(total);}}",
+   "q": "下列的 Java 語言程式執行後輸出為何？import java.lang.*;import java.util.EnumSet; enum Tshirt{S(''S'', 10, 3),M(''M'', 20, 2),XXL(''XXL'', 30, 1),XL(''XL'', 40, 1),L(''L'', 50, 1);private String size;private int price;private int num;Tshirt(String size, int price, int num){this.size=size;this.price=price;this.num=num;}public int getPrice(){ return price; }public int getNum(){ return num; }}class test{public static void main (String[] argv){int total=0;for(Tshirt t : EnumSet.range(Tshirt.M, Tshirt.L)) total+=t.getNum()*t.getPrice();System.out.println(total);}}",
    "o": [
     "190",
     "160",
@@ -446,7 +446,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p026'] = {
    "type": "single",
    "q": "假設使用 802.11 無線網路傳輸資料的電腦 A,B 與 C，其中 A 與 C 在 B 的無線傳輸範圍內；A 的無線傳輸範圍內只有 B；C 的無線傳輸範圍內也只有 B。下列敘述何者錯誤？",
    "o": [
-    "當 C 正在傳送封包給 B 時，由於 A 不在 C 的傳輸範圍內，因此 A 並不曉得 C 正在傳送封包給 B。若 A 也同時傳送封包給 B，則該封包會和 C 送給 B 的封包發生碰撞。這個問題稱做 exposed terminalproblem",
+    "當 C 正在傳送封包給 B 時，由於 A 不在 C 的傳輸範圍內，因此 A 並不曉得 C 正在傳送封包給 B。若 A 也同時傳送封包給 B，則該封包會和 C 送給 B 的封包發生碰撞。這個問題稱做 exposed terminal problem",
     "若採用 CSMA/CA 與 RTS/CTS 技術，則 A 要傳送資料給 B 時，會先傳送 RTS 封包給 B；B 收到 A的 RTS 封包之後會回傳 CTS 封包給 A；A 在收到 B 的 CTS 封包後開始傳送資料給 B；B 收到資料後會再回傳 ACK 給 A",
     "RTS/CTS 可以用來紓緩 hidden terminal problem 造成的問題",
     "當欲傳輸資料量小於某特定值時，為了不造成過度額外負擔，不會啟動 RTS/CTS 技術"

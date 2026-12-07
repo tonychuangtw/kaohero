@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Sarapan pagi yang terkenal di kota Tainan adalah ＿＿＿ yang jarang ditemukan di kota lain, maka jangansampai dilewatkan.",
+   "q": "Sarapan pagi yang terkenal di kota Tainan adalah ＿＿＿ yang jarang ditemukan di kota lain, maka jangan sampai dilewatkan.",
    "o": [
     "sup daging sapi",
     "ayam goreng Kalasan Indonesia",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Pelayan restoran: Ibu mau makan apa?Muryanti: Minta satu ＿＿＿ nasi goreng, lima tusuk sate ayam dan satu botol Coca Cola.",
+   "q": "Pelayan restoran: Ibu mau makan apa? Muryanti: Minta satu ＿＿＿ nasi goreng, lima tusuk sate ayam dan satu botol Coca Cola.",
    "o": [
     "potong",
     "porsi",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Beberapa jenis minuman Taiwan berbahan dasar teh, ＿＿＿ teh ulong, teh bunga melati dan ChenchuNaicha.",
+   "q": "Beberapa jenis minuman Taiwan berbahan dasar teh, ＿＿＿ teh ulong, teh bunga melati dan Chenchu Naicha.",
    "o": [
     "sama-sama",
     "seperti",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Sebelum mendaki gunung bersama-sama tamu anda, sebaiknya diperiksa dulu keperluan yang harus dibawaseperti ＿＿＿ .",
+   "q": "Sebelum mendaki gunung bersama-sama tamu anda, sebaiknya diperiksa dulu keperluan yang harus dibawa seperti ＿＿＿ .",
    "o": [
     "koper",
     "sepatu khusus untuk mendaki gunung",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Untuk menjaga kelestarian alam, pendaki gunung sebaiknya ＿＿＿ sampah-sampah yang diciptakannya diatas gunung.",
+   "q": "Untuk menjaga kelestarian alam, pendaki gunung sebaiknya ＿＿＿ sampah-sampah yang diciptakannya di atas gunung.",
    "o": [
     "meninggalkan begitu saja",
     "membuat lubang di gunung untuk menimbun",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Memandu wisatawan rombongan kecil dari Taipei ke Taichung, anda bisa mengajak mereka naik keretacepat THSR atau ＿＿＿ biasa untuk menikmati pemandangan indah sepanjang perjalanan.",
+   "q": "Memandu wisatawan rombongan kecil dari Taipei ke Taichung, anda bisa mengajak mereka naik kereta cepat THSR atau ＿＿＿ biasa untuk menikmati pemandangan indah sepanjang perjalanan.",
    "o": [
     "bersepeda",
     "kereta api",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Berkunjung ke pasar-pasar malam di Taiwan, hendaknya menasehati tamu agar berhati-hati denganadanya ＿＿＿ .",
+   "q": "Berkunjung ke pasar-pasar malam di Taiwan, hendaknya menasehati tamu agar berhati-hati dengan adanya ＿＿＿ .",
    "o": [
     "penyamun",
     "pencopet",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Ia menyembunyikan pisau buah di dalam dompetnya. Menurut anda apakah ia bisa membawanya naik kekabin pesawat?",
+   "q": "Ia menyembunyikan pisau buah di dalam dompetnya. Menurut anda apakah ia bisa membawanya naik ke kabin pesawat?",
    "o": [
     "Bisa saja karena Ia telah membawa buah-buahan untuk dimakan di dalam pesawat.",
     "Tentu tidak bermasalah.",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Bagi turis di Taipei, sangat mudah untuk berkunjung ke Tamsui karena bisa dijangkau dengan naiksaja, cepat dan murah.",
+   "q": "Bagi turis di Taipei, sangat mudah untuk berkunjung ke Tamsui karena bisa dijangkau dengan naik saja, cepat dan murah.",
    "o": [
     "kuda",
     "sepeda",
@@ -775,9 +775,9 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Dadar telur Oacien tradisional Taiwan sangat disukai turis domestik maupun asing karena isinyaada ＿＿＿ .",
+   "q": "Dadar telur Oacien tradisional Taiwan sangat disukai turis domestik maupun asing karena isinya ada ＿＿＿ .",
    "o": [
-    "tiram, sayuran dan adonan kental dari tepung dicampurkan dalam telur yang membuat dadar tiram menjadigurih",
+    "tiram, sayuran dan adonan kental dari tepung dicampurkan dalam telur yang membuat dadar tiram menjadi gurih",
     "keju dan taoge",
     "ikan asin dan sayuran",
     "ikan bandeng Tainan"
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Pasar malam di seluruh Taiwan selalu dibuka mulai sore hari hingga larut malam, di sana banyakdijual ＿＿＿ .",
+   "q": "Pasar malam di seluruh Taiwan selalu dibuka mulai sore hari hingga larut malam, di sana banyak dijual ＿＿＿ .",
    "o": [
     "hanya ada pemandangan malam saja",
     "tempat barter barang untuk kawula muda",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Seorang pemandu wisata yang baik, tidak hanya bisa berbahasa asing juga harus sedikit banyakmengetahui ＿＿＿ .",
+   "q": "Seorang pemandu wisata yang baik, tidak hanya bisa berbahasa asing juga harus sedikit banyak mengetahui ＿＿＿ .",
    "o": [
     "cara membuat mereka agar menukar uang kepada anda dengan kurs yang tinggi",
     "latar budaya negara asal tamu yang dipandu agar tidak mengesankan kurang professional",
@@ -1104,11 +1104,11 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Jalan Dihua menjadi pusat grosir semua barang kebutuhan hampir seluruh pedagang di Taiwan, inimengartikan bahwa ＿＿＿ .",
+   "q": "Jalan Dihua menjadi pusat grosir semua barang kebutuhan hampir seluruh pedagang di Taiwan, ini mengartikan bahwa ＿＿＿ .",
    "o": [
     "para pedagang seluruh Taiwan menjadi grosir di jalan Dihua",
     "tidak ada pedagang yang membeli barang di jalan Dihua",
-    "pertokoan di jalan Dihua menjadi grosir hampir semua barang yang diperlukan para pedagang di seluruhTaiwan",
+    "pertokoan di jalan Dihua menjadi grosir hampir semua barang yang diperlukan para pedagang di seluruh Taiwan",
     "jalan Dihua menjadi tempat tinggal sementara para pedagang dari seluruh Taiwan"
    ],
    "a": 2,
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Selain berwisata budaya menikmati pertokoan dalam bentuk bangunan kuno, dan membeli bahan makanan,juga bisa berwisata boga karena ＿＿＿ .",
+   "q": "Selain berwisata budaya menikmati pertokoan dalam bentuk bangunan kuno, dan membeli bahan makanan, juga bisa berwisata boga karena ＿＿＿ .",
    "o": [
     "tidak ada penjual makanan di sana",
     "dilarang berjualan makanan khas Taiwan di sana",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Pelajar-pelajar sekolah perancang busana, suka berbelanja barang kebutuhan sekolah di jalan Dihua,karena ＿＿＿ .",
+   "q": "Pelajar-pelajar sekolah perancang busana, suka berbelanja barang kebutuhan sekolah di jalan Dihua, karena ＿＿＿ .",
    "o": [
     "mereka membuka toko teh susu mutiara",
     "di sana juga terdapat pusat grosir kain yang mereka perlukan untuk tugas sekolah",

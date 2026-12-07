@@ -242,7 +242,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Natural disasters, such as earthquakes and typhoons, may cost people dearly in terms of lives, damage, andeconomic _____.association ＿＿＿ disruption ＿＿＿ invasion ＿＿＿ regulation30140-3034030740-30940請依下文回答第 18 題至第 21 題Philosophers, artists, mystics, and scientists have long debated the nature of color. For more than a thousand",
+   "q": "Natural disasters, such as earthquakes and typhoons, may cost people dearly in terms of lives, damage, and economic _____.association ＿＿＿ disruption ＿＿＿ invasion ＿＿＿ regulation30140-3034030740-30940請依下文回答第 18 題至第 21 題Philosophers, artists, mystics, and scientists have long debated the nature of color. For more than a thousand",
    "o": [
     "",
     "",
@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "What is the best title for this passage?Democracy ＿＿＿ The Harmony of a Multicultural SocietyEthnic Problems ＿＿＿ Hawaiian Culture30140-3034030740-30940請依下文回答第 30 題至第 32 題Anxiety disorders have been in the news a lot lately, thanks to the finding that one variety, the extreme fear of",
+   "q": "What is the best title for this passage? Democracy ＿＿＿ The Harmony of a Multicultural Society Ethnic Problems ＿＿＿ Hawaiian Culture30140-3034030740-30940請依下文回答第 30 題至第 32 題Anxiety disorders have been in the news a lot lately, thanks to the finding that one variety, the extreme fear of",
    "o": [
     "",
     "",

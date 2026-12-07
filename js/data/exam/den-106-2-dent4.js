@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列何術式可用來治療下顎前突症（mandibular prognathism）？①口內兩側垂直下顎枝骨切開術（intraoralbilateral vertical ramus osteotomy） ②兩側矢向劈裂骨切開術（bilateral sagittal split osteotomy）",
+   "q": "下列何術式可用來治療下顎前突症（mandibular prognathism）？①口內兩側垂直下顎枝骨切開術（intraoral bilateral vertical ramus osteotomy） ②兩側矢向劈裂骨切開術（bilateral sagittal split osteotomy）",
    "o": [
     "只有①",
     "只有②",
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "若不考量被照物及底片的距離（object-film distance），不正確的X-ray水平照射角度（horizontalangulation）會造成下列那個現象？",
+   "q": "若不考量被照物及底片的距離（object-film distance），不正確的X-ray水平照射角度（horizontal angulation）會造成下列那個現象？",
    "o": [
     "影像的延長（elongation）",
     "影像的縮短（foreshortening）",

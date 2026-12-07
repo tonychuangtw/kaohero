@@ -534,7 +534,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic006'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "All information is correct at the time of going to press, but readers are urged to ＿＿＿ dates with organizersbefore attending the concert.",
+   "q": "All information is correct at the time of going to press, but readers are urged to ＿＿＿ dates with organizers before attending the concert.",
    "o": [
     "charm",
     "confirm",

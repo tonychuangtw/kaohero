@@ -22,9 +22,9 @@ window.APP_EXAM_PAPERS['den-114-2-dent3'] = {
    "q": "關於牙髓內免疫細胞的敘述，下列何者正確？",
    "o": [
     "樹狀突細胞（dendritic cell）是牙髓內抗體呈現細胞（anti-body presenting cell）",
-    "樹狀突細胞（dendritic cell）具有第一型（class I）主要組織相容複合體（major histocompatibilitycomplex, MHC）",
+    "樹狀突細胞（dendritic cell）具有第一型（class I）主要組織相容複合體（major histocompatibility complex, MHC）",
     "在正常牙髓內可發現細胞毒殺型（cytotoxic）與輔助型（helper）T 淋巴細胞（T lymphocyte）",
-    "樹狀突細胞（dendritic cell）的第一型（class I）主要組織相容複合體（major histocompatibilitycomplex, MHC）與毒殺型（cytotoxic）T 淋巴細胞（T lymphocyte）結合"
+    "樹狀突細胞（dendritic cell）的第一型（class I）主要組織相容複合體（major histocompatibility complex, MHC）與毒殺型（cytotoxic）T 淋巴細胞（T lymphocyte）結合"
    ],
    "a": 2,
    "exp": "✅ (C) 即使是完全正常、沒有發炎的牙髓，切片上也能找到少量的 CD8 毒殺型與 CD4 輔助型 T 淋巴細胞，它們與樹狀突細胞共同構成牙髓的常駐免疫監視系統。\n❌ (A) 樹狀突細胞是「抗原」呈現細胞（antigen presenting cell），不是抗體呈現細胞。\n❌ (B) MHC class I 是所有有核細胞都表現的分子，並非樹狀突細胞的特徵；它的招牌是高度表現 MHC class II。\n❌ (D) 樹狀突細胞在牙髓內的主要功能是以 MHC class II 把抗原呈現給輔助型 T 細胞，把它的角色寫成經 class I 與毒殺型 T 細胞結合並不正確。\n📚 出處：Hargreaves & Berman, Cohen's Pathways of the Pulp, 12th ed.（Pulp immunology）。"
@@ -177,7 +177,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent3'] = {
    "o": [
     "硬化機轉為水合作用（hydration），初步硬化時間約 2 小時 45 分鐘",
     "混合調拌硬化 21 天後抗壓強度（compressive strength）及酸鹼值 pH 才達到最高值",
-    "主成分有 calcium silicate, calcium carbonate, calcium sulfate, calcium aluminate 以及 bismuthoxide",
+    "主成分有 calcium silicate, calcium carbonate, calcium sulfate, calcium aluminate 以及 bismuth oxide",
     "灰色 MTA 及白色 MTA 的放射線不透過性（radiopacity）相當於 3.04 mm 厚的鋁金屬"
    ],
    "a": 1,
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent3'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "使用三種抗生素糊劑（triple antibiotic paste, TAP）或氫氧化鈣做為再生牙髓治療步驟（regenerativeendodontic procedures, REPs）的根管內用藥，下列敘述何者錯誤？",
+   "q": "使用三種抗生素糊劑（triple antibiotic paste, TAP）或氫氧化鈣做為再生牙髓治療步驟（regenerative endodontic procedures, REPs）的根管內用藥，下列敘述何者錯誤？",
    "o": [
     "TAP 為 ciprofloxacin、metronidazole 與 minocycline 的混合物",
     "短期使用氫氧化鈣根管用藥，不會顯著降低牙根抗斷裂性質（fracture resistance）",
@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "相較於標準混雜型樹脂（standard hybrid resin composite），關於流動性複合樹脂（flowable resincomposite）的敘述，下列何者錯誤？",
+   "q": "相較於標準混雜型樹脂（standard hybrid resin composite），關於流動性複合樹脂（flowable resin composite）的敘述，下列何者錯誤？",
    "o": [
     "聚合收縮較高",
     "樹脂基質（resin matrix）含量較高",

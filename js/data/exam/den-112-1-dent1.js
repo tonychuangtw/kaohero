@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "在通用命名法（Universal numbering system）中，下列那顆牙齒的牙冠通常具備遠心舌向扭轉（distolingualtwist）的特徵？",
+   "q": "在通用命名法（Universal numbering system）中，下列那顆牙齒的牙冠通常具備遠心舌向扭轉（distolingual twist）的特徵？",
    "o": [
     "7",
     "11",

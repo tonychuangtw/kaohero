@@ -304,7 +304,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot6'] = {
    "o": [
     "氣質（temperament）是由先天與後天共同形塑出來的人格，與因應型態有高度關聯",
     "困難型氣質（difficult temperament）者可能會遭遇社會與行為困難，並有罹患心理健康問題的風險",
-    "根據 Dyson 等人（2012）針對學齡前兒童的研究，兒童有比較高度正向的情緒與努力控制（effortfulcontrol），會傾向去尋求支持，使用主動的認知因應策略",
+    "根據 Dyson 等人（2012）針對學齡前兒童的研究，兒童有比較高度正向的情緒與努力控制（effortful control），會傾向去尋求支持，使用主動的認知因應策略",
     "根據 Dyson 等人（2012）針對學齡前兒童的研究，兒童有比較高度負向的情緒，對於新的或壓力的情境會有高度警覺性，傾向使用逃避的因應策略"
    ],
    "a": 0,
@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "職能治療師在設計烹飪團體時，規劃 6 人一組合作完成 4 項菜餚。在活動分析時，社會需求（socialdemands）應描述下列那些項目？①成員之間的關係與角色 ②動作能力 ③活動在文化的意義 ④自我表達的能力 ⑤活動發生的場所與空間",
+   "q": "職能治療師在設計烹飪團體時，規劃 6 人一組合作完成 4 項菜餚。在活動分析時，社會需求（social demands）應描述下列那些項目？①成員之間的關係與角色 ②動作能力 ③活動在文化的意義 ④自我表達的能力 ⑤活動發生的場所與空間",
    "o": [
     "③⑤",
     "②④",
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability andHealth, ICF）職業重建核心碼（Vocational Rehabilitation Core Set）的「活動與參與」（d 碼）不包括下列那一項？",
+   "q": "國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability and Health, ICF）職業重建核心碼（Vocational Rehabilitation Core Set）的「活動與參與」（d 碼）不包括下列那一項？",
    "o": [
     "非口語訊息溝通－接受",
     "使用設備四處移動",

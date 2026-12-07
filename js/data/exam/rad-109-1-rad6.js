@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何種檢查最適合用來區別病人為原發性顫抖症（essential tremor）或是巴金森氏症候群（Parkinsoniansyndrome）？",
+   "q": "下列何種檢查最適合用來區別病人為原發性顫抖症（essential tremor）或是巴金森氏症候群（Parkinsonian syndrome）？",
    "o": [
     "¹⁸F-FDG PET",
     "⁹⁹ᵐTc-HMPAO SPECT",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "要以平面心臟平衡性血池造影（multiple gated acquisition, MUGA）求得受檢者左心室射出分率（leftventricular ejection fraction, LVEF），通常採用何種角度取像？",
+   "q": "要以平面心臟平衡性血池造影（multiple gated acquisition, MUGA）求得受檢者左心室射出分率（left ventricular ejection fraction, LVEF），通常採用何種角度取像？",
    "o": [
     "正前方（anterior view）",
     "左前方45度（45° left anterior oblique view）",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "受檢者罹患下列何種疾病則不適合以dipyridamole進行壓力相心肌灌注掃描（stress myocardial perfusionscan）？",
+   "q": "受檢者罹患下列何種疾病則不適合以dipyridamole進行壓力相心肌灌注掃描（stress myocardial perfusion scan）？",
    "o": [
     "糖尿病（diabetes mellitus）",
     "甲狀腺機能亢進（hyperthyroidism）",
@@ -675,7 +675,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "受檢者在⁹⁹ᵐTc-IDA肝膽造影前使用下列何者，最可能導致肝臟至十二指腸通過時間（liver-to-duodenumtransit time）加長？",
+   "q": "受檢者在⁹⁹ᵐTc-IDA肝膽造影前使用下列何者，最可能導致肝臟至十二指腸通過時間（liver-to-duodenum transit time）加長？",
    "o": [
     "麻醉止痛藥（narcotic analgesics）",
     "epinephrine",

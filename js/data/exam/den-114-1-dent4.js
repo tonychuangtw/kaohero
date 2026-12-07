@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "咽後間隙（retropharyngeal space）緊鄰下列那些筋膜？ ①superficial cervical fascia ②alarfascia ③prevertebral fascia ④investing fascia",
+   "q": "咽後間隙（retropharyngeal space）緊鄰下列那些筋膜？ ①superficial cervical fascia ②alar fascia ③prevertebral fascia ④investing fascia",
    "o": [
     "①②③",
     "①③④",
@@ -599,8 +599,8 @@ window.APP_EXAM_PAPERS['den-114-1-dent4'] = {
    "type": "single",
    "q": "針對上顎骨骨折（maxillary fracture）之治療，下列敘述何者錯誤？",
    "o": [
-    "對於勒福一式上顎骨骨折（Le Fort Ⅰ maxillary fracture），可將鼻上顎支柱（nasomaxillarybuttress）及顴上顎支柱（zygomaticomaxillary buttress）加以復位固定",
-    "對於勒福二式上顎骨骨折（Le Fort Ⅱ maxillary fracture），可將額顴骨縫（frontozygomaticsuture）及顴上顎骨縫（zygomaticomaxillary suture）加以復位固定",
+    "對於勒福一式上顎骨骨折（Le Fort Ⅰ maxillary fracture），可將鼻上顎支柱（nasomaxillary buttress）及顴上顎支柱（zygomaticomaxillary buttress）加以復位固定",
+    "對於勒福二式上顎骨骨折（Le Fort Ⅱ maxillary fracture），可將額顴骨縫（frontozygomatic suture）及顴上顎骨縫（zygomaticomaxillary suture）加以復位固定",
     "如骨折處不易移動進行復位，可以考慮進行截骨術（osteotomy）來幫助復位",
     "若合併腭部骨折（palatal fracture），製作手術咬合板（surgical splint）可幫助維持上顎寬徑"
    ],
@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent4'] = {
    "type": "single",
    "q": "關於正子攝影的敘述，下列何者錯誤？",
    "o": [
-    "最常使用的顯影劑為 2-[¹⁸F] fluoro-2-deoxy-D-glucose（FDG），配合細胞的高糖解活性（glycolyticactivity）",
+    "最常使用的顯影劑為 2-[¹⁸F] fluoro-2-deoxy-D-glucose（FDG），配合細胞的高糖解活性（glycolytic activity）",
     "正子掃描需配合核磁共振攝影，將兩者重疊而得最後影像",
     "可用於評估骨代謝疾病、原發或復發之惡性腫瘤、骨髓炎",
     "一次檢查可同時獲得形態及功能性資訊"

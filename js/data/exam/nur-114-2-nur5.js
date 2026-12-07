@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['nur-114-2-nur5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "民眾因不確定帶狀疱疹疫苗是否可有效預防其染病，故未施打疫苗。此敘述是屬於健康信念模式（HealthBelief Model）中之何種概念？",
+   "q": "民眾因不確定帶狀疱疹疫苗是否可有效預防其染病，故未施打疫苗。此敘述是屬於健康信念模式（Health Belief Model）中之何種概念？",
    "o": [
     "自覺嚴重性（perceived severity）",
     "自覺罹患性（perceived susceptibility）",

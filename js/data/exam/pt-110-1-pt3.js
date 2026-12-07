@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt3'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "針對下背痛患者施行腰椎關節矯正術（joint manipulation）時，下列那一項臨床預測準則（clinical predictionrules）可以用來預測腰椎關節矯正術對患者會有良好的效果？",
+   "q": "針對下背痛患者施行腰椎關節矯正術（joint manipulation）時，下列那一項臨床預測準則（clinical prediction rules）可以用來預測腰椎關節矯正術對患者會有良好的效果？",
    "o": [
     "久坐辦公室的上班族群",
     "45到65歲之中年人",

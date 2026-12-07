@@ -437,7 +437,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Studies have shown that individuals tend to evaluate the implementation of testing programs asless ＿＿＿ when fair procedures have been used.",
+   "q": "Studies have shown that individuals tend to evaluate the implementation of testing programs as less ＿＿＿ when fair procedures have been used.",
    "o": [
     "objectified",
     "objective",
@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "I always try hard to imprint features of a new acquaintance on my memory. Yet chances are the next timewhen I ＿＿＿ into him, I won’t know who he is.",
+   "q": "I always try hard to imprint features of a new acquaintance on my memory. Yet chances are the next time when I ＿＿＿ into him, I won’t know who he is.",
    "o": [
     "knock",
     "slam",

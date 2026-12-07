@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot2'] = {
    "q": "有關西元1900～1919年間職能治療專業發展，下列敘述何者錯誤？",
    "o": [
     "第一次世界大戰使職能治療開始為傷兵提供服務",
-    "本時期重要影響人物包括Susan Tracy、George Barton、Ruth Robinson以及MargaretRood等人",
+    "本時期重要影響人物包括Susan Tracy、George Barton、Ruth Robinson以及Margaret Rood等人",
     "本時期革新運動（progressive movement）導致美國政治與社會結構的重組並影響職能治療的發展",
     "本時期的藝術及手工藝運動（arts and crafts movement）因應工業現代化而產生且影響職能治療的發展"
    ],
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列那些美國法案的通過導致受僱於學校場所的職能治療工作人員數量的增加？ ①復健法（Rehabilitation Act of 1973） ②全體障礙兒童教育法（Education for All HandicappedChildren Act of 1975） ③障礙嬰幼兒法（Handicapped Infants and Toddlers Act） ④障礙者相關科技輔助法（Technology Related Assistance for Individuals with Disabilities Act of1988）",
+   "q": "下列那些美國法案的通過導致受僱於學校場所的職能治療工作人員數量的增加？ ①復健法（Rehabilitation Act of 1973） ②全體障礙兒童教育法（Education for All Handicapped Children Act of 1975） ③障礙嬰幼兒法（Handicapped Infants and Toddlers Act） ④障礙者相關科技輔助法（Technology Related Assistance for Individuals with Disabilities Act of1988）",
    "o": [
     "①②",
     "②③",
@@ -229,12 +229,12 @@ window.APP_EXAM_PAPERS['ot-105-1-ot2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個評估工具最適合用來評估個案的工具性日常生活活動（instrumental activities ofdaily living, IADL）之能力？",
+   "q": "下列那一個評估工具最適合用來評估個案的工具性日常生活活動（instrumental activities of daily living, IADL）之能力？",
    "o": [
     "功能獨立評量（Functional Independence Measure）",
     "學校功能表現（School Function Assessment）",
     "克門生活技巧量表（Kohlman Evaluation of Living Skills）",
-    "慢性精神病患日常生活功能之評估（Bay Area Functional Performance Evaluation,BaFPE）"
+    "慢性精神病患日常生活功能之評估（Bay Area Functional Performance Evaluation, BaFPE）"
    ],
    "a": 2,
    "exp": "✅ (C) 克門生活技巧量表（KELS）以實作方式評估自我照顧、安全與健康、金錢管理、交通與電話使用、工作與休閒等項目，正是典型的工具性日常生活活動（IADL）評估。\n❌ (A) 功能獨立評量（FIM）測的是基本日常生活活動（進食、盥洗、移位）與溝通認知，不涵蓋理財、交通等 IADL。\n❌ (B) 學校功能表現（SFA）評估學童在學校環境中的參與與任務支持，屬教育場域工具。\n❌ (D) BaFPE 以任務導向方式評估慢性精神病患的一般功能表現與社會互動，非專門的 IADL 量表。\n📚 出處：KELS（Kohlman Evaluation of Living Skills）評估向度"
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個評估工具可以測得職能治療實務架構（Occupational Therapy PracticeFramework）中之表現型態（performance patterns）的範疇？",
+   "q": "下列那一個評估工具可以測得職能治療實務架構（Occupational Therapy Practice Framework）中之表現型態（performance patterns）的範疇？",
    "o": [
     "畢堡得發展性動作評量（Peabody Developmental Motor Scales）",
     "適應量表（Coping Inventory）",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "根據美國職能治療學會2014年所制定的職能治療實務架構第三版（Occupational TherapyPractice Framework, 3rd Edition），下列何項敘述，不屬於時間情境（temporal contexts）的討論範疇？",
+   "q": "根據美國職能治療學會2014年所制定的職能治療實務架構第三版（Occupational Therapy Practice Framework, 3rd Edition），下列何項敘述，不屬於時間情境（temporal contexts）的討論範疇？",
    "o": [
     "烹飪團體將在每週三上午10點開始",
     "阿亮透過簡訊傳遞與朋友聯繫",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列對於專業推理（professional reasoning）的例子，何者較不屬於科學推理（scientificreasoning）的範疇？",
+   "q": "下列對於專業推理（professional reasoning）的例子，何者較不屬於科學推理（scientific reasoning）的範疇？",
    "o": [
     "嘗試以破鏡理論（broken mirror theory）為基礎，發展自閉症孩童的介入模式",
     "思覺失調症（schizophrenia）通常在執行功能（executive function）上有受損的現象",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "職能治療臨床實務上會使用到的資料形式包含：①口語 ②書面 ③電子資料 ④輔助性（augmentative）資料，根據美國職能治療倫理的規範與守則（Occupational Therapy Codeof Ethics and Ethics Standards）中，自主及保密的原則，職能治療臨床人員應維護那些資料的保密性？",
+   "q": "職能治療臨床實務上會使用到的資料形式包含：①口語 ②書面 ③電子資料 ④輔助性（augmentative）資料，根據美國職能治療倫理的規範與守則（Occupational Therapy Code of Ethics and Ethics Standards）中，自主及保密的原則，職能治療臨床人員應維護那些資料的保密性？",
    "o": [
     "僅②③④",
     "僅①②",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "職能治療從業人員在臨床實務上會接觸到以下人員：①接受治療的個案 ②學生 ③研究參與者 ④雇員，根據美國職能治療倫理的規範與守則（Occupational Therapy Code ofEthics and Ethics Standards）中，無害（nonmaleficence）的原則是指臨床人員應避免對那些人員造成傷害？",
+   "q": "職能治療從業人員在臨床實務上會接觸到以下人員：①接受治療的個案 ②學生 ③研究參與者 ④雇員，根據美國職能治療倫理的規範與守則（Occupational Therapy Code of Ethics and Ethics Standards）中，無害（nonmaleficence）的原則是指臨床人員應避免對那些人員造成傷害？",
    "o": [
     "僅①③④",
     "僅②④",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "根據職能調適理論（Occupational Adaptation Theory），當個體應用調適能量（adaptationenergy）來達到任務目標時，需要由初級與次級兩個層級的認知察覺（cognitiveawareness）來產生適當的調適反應，有關這二個層級的調適反應，下列敘述何者正確？",
+   "q": "根據職能調適理論（Occupational Adaptation Theory），當個體應用調適能量（adaptation energy）來達到任務目標時，需要由初級與次級兩個層級的認知察覺（cognitive awareness）來產生適當的調適反應，有關這二個層級的調適反應，下列敘述何者正確？",
    "o": [
     "初級策略比次級策略所需大腦資源更多",
     "初級策略是個體執行日常規律活動的調適",

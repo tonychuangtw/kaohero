@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列那些理論被歸類為「交互運作論」的語言發展理論？①行為學派（behavioral theory） ②認知發展論（semantic/cognitive model） ③先天論（nativist theory） ④訊息處理論（information processingtheory） ⑤ 語用－交互運作論（pragmatic-interactionist model） ⑥ 語言決定思考論（linguisticdeterminism）",
+   "q": "下列那些理論被歸類為「交互運作論」的語言發展理論？①行為學派（behavioral theory） ②認知發展論（semantic/cognitive model） ③先天論（nativist theory） ④訊息處理論（information processing theory） ⑤ 語用－交互運作論（pragmatic-interactionist model） ⑥ 語言決定思考論（linguistic determinism）",
    "o": [
     "僅⑤⑥",
     "①②⑤",
@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "研究者（如：Gaulin 與 Campbell, 1994）以「語言訊息同步處理作業」（competing language processingtask, CLPT）來評估與了解特定型語言障礙（specific language impairment, SLI）兒童的語言缺損問題。下列何者最能說明此派學者對於 SLI 兒童語言障礙成因的看法？",
+   "q": "研究者（如：Gaulin 與 Campbell, 1994）以「語言訊息同步處理作業」（competing language processing task, CLPT）來評估與了解特定型語言障礙（specific language impairment, SLI）兒童的語言缺損問題。下列何者最能說明此派學者對於 SLI 兒童語言障礙成因的看法？",
    "o": [
     "SLI 兒童的語言障礙來自於他們的中樞聽覺處理異常",
     "SLI 兒童在音韻短期記憶（phonological short-term memory）上的缺陷是其語言障礙的成因",
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是屬於「泛自閉症障礙」（autism spectrum disorders）？①亞斯伯格症（Asperger’s syndrome）②透納氏症（Turner’s syndrome） ③X 染色體脆折症（fragile X syndrome） ④兒童期崩解症（childhooddisintegrative disorders） ⑤雷特氏症（Rett’s disorder） ⑥妥瑞氏症（Tourette’s syndrome）",
+   "q": "下列那些是屬於「泛自閉症障礙」（autism spectrum disorders）？①亞斯伯格症（Asperger’s syndrome）②透納氏症（Turner’s syndrome） ③X 染色體脆折症（fragile X syndrome） ④兒童期崩解症（childhood disintegrative disorders） ⑤雷特氏症（Rett’s disorder） ⑥妥瑞氏症（Tourette’s syndrome）",
    "o": [
     "①②④⑥",
     "①②③⑤",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "o": [
     "目標導向介入（targeted interventions）、特殊教育之鑑定與安置（specialized treatment）、融合式教育（inclusive education）",
     "一般教學（universal instruction）、目標導向介入（targeted interventions）、特殊教育之鑑定與安置（specialized treatment）",
-    "融合式教育（inclusive education）、目標導向介入（targeted interventions）、一般教學（universalinstruction）",
+    "融合式教育（inclusive education）、目標導向介入（targeted interventions）、一般教學（universal instruction）",
     "特殊教育之鑑定與安置（specialized treatment） 、目標導向介入（targeted interventions）、融合式教育 （inclusive education）"
    ],
    "a": 1,
@@ -535,7 +535,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Bernstein 與 Tiegerman-Farber（2008）建議，語言治療師如以效標參照評量（criterion-referencedassessment）之方式評估文化和語言多元兒童個案（culturally and linguistically diverse children），應再蒐集那兩項重要的相關資料？",
+   "q": "Bernstein 與 Tiegerman-Farber（2008）建議，語言治療師如以效標參照評量（criterion-referenced assessment）之方式評估文化和語言多元兒童個案（culturally and linguistically diverse children），應再蒐集那兩項重要的相關資料？",
    "o": [
     "個案以其母語受測的非語文智商評量、閱讀理解能力與敘事樣本",
     "個案的疾病史和在原生文化或母國時的學業成績",
@@ -743,7 +743,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "「圖片交換溝通系統」（picture exchange communication system, PECS）的訓練階段，由初階至高階的排列順序，應為下列何者？ ①回答問題（answer question） ②發表意見（comment） ③擴展溝通自發性（expanding spontaneity） ④ 圖 物 交 換 （ physical exchange ） ⑤ 圖 片 區 辨 （ picturediscrimination） ⑥ 語句建構（sentence structure）",
+   "q": "「圖片交換溝通系統」（picture exchange communication system, PECS）的訓練階段，由初階至高階的排列順序，應為下列何者？ ①回答問題（answer question） ②發表意見（comment） ③擴展溝通自發性（expanding spontaneity） ④ 圖 物 交 換 （ physical exchange ） ⑤ 圖 片 區 辨 （ picture discrimination） ⑥ 語句建構（sentence structure）",
    "o": [
     "④③⑤⑥①②",
     "⑤⑥①③④②",
@@ -978,7 +978,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "語料分析（language sample analysis）時，語言治療師利用下列何者線索，決定語句的段落（utterancesegment）？",
+   "q": "語料分析（language sample analysis）時，語言治療師利用下列何者線索，決定語句的段落（utterance segment）？",
    "o": [
     "話語的詞數",
     "大於一秒的停頓",

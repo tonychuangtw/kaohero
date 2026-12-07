@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "一位 75 歲長期抽菸男性，其肺功能檢查為 FEV₁/FVC = 0.35，FEV₁ 為 45％ 預測值，去年有兩次急性發作，COPDassessment test（CAT）為 15 分，病人走路時需要停下來休息，其治療藥物之選擇，根據 2011 年版 GOLD 指引，應以下列何者為首選？",
+   "q": "一位 75 歲長期抽菸男性，其肺功能檢查為 FEV₁/FVC = 0.35，FEV₁ 為 45％ 預測值，去年有兩次急性發作，COPD assessment test（CAT）為 15 分，病人走路時需要停下來休息，其治療藥物之選擇，根據 2011 年版 GOLD 指引，應以下列何者為首選？",
    "o": [
     "需要時使用短效吸入型支氣管擴張劑",
     "每日使用長效吸入型乙二型交感神經刺激劑（ß₂-agonist）",
@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "30 歲男性，每天抽一包菸已 10 年，主訴呼吸困難及咳血，胸部 X 光顯示兩側肺野有瀰漫肺泡型浸潤（diffuse alveolarinfiltrates），尿液檢查發現血尿及蛋白尿，下列敘述何者正確？",
+   "q": "30 歲男性，每天抽一包菸已 10 年，主訴呼吸困難及咳血，胸部 X 光顯示兩側肺野有瀰漫肺泡型浸潤（diffuse alveolar infiltrates），尿液檢查發現血尿及蛋白尿，下列敘述何者正確？",
    "o": [
     "其血清中可能有抗腎小球基底膜抗體（anti-GBM antibody）",
     "其尿液之肺炎球菌抗原（pneumococcal antigen）可能為陽性",

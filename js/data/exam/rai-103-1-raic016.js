@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示一放大器，外接電容為 CC1、CC2 和 CS，MOSFET 的寄生電容為 Cgs 和 Cgd。有關此放大器電路在中頻的增益（Mid-band gain），下列敘述何者正確？主要是受外接電容的影響主要是受 MOSFET 寄生電容的影響受外接電容與 MOSFET 寄生電容的影響程度均相同 VDD均不受外接電容與 MOSFET 寄生電容的影響 RDVoRS CC1 CC2RLVsigRG CS－Vss",
+   "q": "如圖所示一放大器，外接電容為 CC1、CC2 和 CS，MOSFET 的寄生電容為 Cgs 和 Cgd。有關此放大器電路在中頻的增益（Mid-band gain），下列敘述何者正確？主要是受外接電容的影響主要是受 MOSFET 寄生電容的影響受外接電容與 MOSFET 寄生電容的影響程度均相同 VDD均不受外接電容與 MOSFET 寄生電容的影響 RD VoRS CC1 CC2RLVsigRG CS－Vss",
    "o": [
     "",
     "",

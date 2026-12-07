@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺疾病的病人確診後，下列各項肺功能測試參數的變化何者正確？①吸氣儲備量（inspiratoryreserve volume） ②用力肺活量（forced vital capacity） ③吐氣儲備量（expiratory reserve volume） ④肺殘餘量（residual volume） ⑤潮氣量（tidal volume）",
+   "q": "慢性阻塞性肺疾病的病人確診後，下列各項肺功能測試參數的變化何者正確？①吸氣儲備量（inspiratory reserve volume） ②用力肺活量（forced vital capacity） ③吐氣儲備量（expiratory reserve volume） ④肺殘餘量（residual volume） ⑤潮氣量（tidal volume）",
    "o": [
     "①變大、③變小",
     "②變大、④變小",
@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "有關APC（atrial premature contraction）、JPC（junctional premature contraction）及VPC（ventricular prematurecontraction），下列敘述何者錯誤？",
+   "q": "有關APC（atrial premature contraction）、JPC（junctional premature contraction）及VPC（ventricular premature contraction），下列敘述何者錯誤？",
    "o": [
     "不同P波波形為APC判別指標",
     "APC與JPC屬於異位性心室上心律不整",
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "關於運動前自我篩檢量表，Physical Activity Readiness Questionnaire（PAR-Q）及Physical Activity ReadinessQuestionnaire+（PAR-Q+）的敘述，下列何者正確？①PAR-Q+可以減少篩檢的偽陽性發生率 ②改良後的PAR-Q+表格較短且填寫較PAR-Q容易 ③兩者都有詢問病人的病史及症狀 ④填寫PAR-Q的認知能力需求較高，需旁人協助才能完成",
+   "q": "關於運動前自我篩檢量表，Physical Activity Readiness Questionnaire（PAR-Q）及Physical Activity Readiness Questionnaire+（PAR-Q+）的敘述，下列何者正確？①PAR-Q+可以減少篩檢的偽陽性發生率 ②改良後的PAR-Q+表格較短且填寫較PAR-Q容易 ③兩者都有詢問病人的病史及症狀 ④填寫PAR-Q的認知能力需求較高，需旁人協助才能完成",
    "o": [
     "①②",
     "①③",
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "張先生65歲，今進行漸進式運動測試（graded exercise testing），下列那些條件出現，代表張先生已經盡力到達體能極限？①心率已達預測最大心率的85%以上 ②自覺用力係數（rating of perceived exertion, RPE）已達17分以上（6～20分） ③運動後血中乳酸濃度大於4.0 mmol/L ④呼吸交換率（respiratory exchange ratio,RER）≧1.10",
+   "q": "張先生65歲，今進行漸進式運動測試（graded exercise testing），下列那些條件出現，代表張先生已經盡力到達體能極限？①心率已達預測最大心率的85%以上 ②自覺用力係數（rating of perceived exertion, RPE）已達17分以上（6～20分） ③運動後血中乳酸濃度大於4.0 mmol/L ④呼吸交換率（respiratory exchange ratio, RER）≧1.10",
    "o": [
     "①②",
     "③④",
@@ -713,7 +713,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt6'] = {
    "o": [
     "藉由主要照顧人填寫問卷完成",
     "「0～3歲嬰幼兒版」由3個分量表組成：「反應度」（Responsivity）、「接納度」（Acceptance）和「學習材料」（Learning materials）",
-    "「3～6歲早期兒童版」由4個分量表組成：「學習材料」（Learning materials）、 「語言刺激」（Languagestimulation）、「物理性環境」（Physical environment）和「接納度」（Acceptance）",
+    "「3～6歲早期兒童版」由4個分量表組成：「學習材料」（Learning materials）、 「語言刺激」（Language stimulation）、「物理性環境」（Physical environment）和「接納度」（Acceptance）",
     "根據年齡與有無障礙分為九個版本，適用0～15歲一般兒童及身心障礙兒童"
    ],
    "a": 3,
@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "腦性麻痺兒童接受連續肉毒桿菌注射，兩次之間需至少間隔多久，以減少發生抗體中和（neutralizingantibodies）的機會？",
+   "q": "腦性麻痺兒童接受連續肉毒桿菌注射，兩次之間需至少間隔多久，以減少發生抗體中和（neutralizing antibodies）的機會？",
    "o": [
     "2週",
     "4週",
@@ -951,7 +951,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt6'] = {
    "o": [
     "急性期處置要預防攣縮、保持關節活動度以及適當擺位",
     "選取治療活動要符合兒童年齡及動作與認知功能發展",
-    "需要評估兒童生活功能表現，學齡前期兒童可以使用兒童版功能獨立量表（Functional Independence Measurefor Children）進行評估",
+    "需要評估兒童生活功能表現，學齡前期兒童可以使用兒童版功能獨立量表（Functional Independence Measure for Children）進行評估",
     "治療低認知程度的外傷性腦部損傷兒童，應儘量少給予聽覺、視覺及嗅覺等感覺刺激"
    ],
    "a": 3,

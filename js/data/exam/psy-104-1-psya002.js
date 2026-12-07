@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['psy-104-1-psya002'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "依據神經生物研究，強迫症與那些腦部的異常活動有關？①orbitofrontal cortex ②amygdala ③anteriorcingulate ④caudate nucleus",
+   "q": "依據神經生物研究，強迫症與那些腦部的異常活動有關？①orbitofrontal cortex ②amygdala ③anterior cingulate ④caudate nucleus",
    "o": [
     "①②③",
     "②③④",

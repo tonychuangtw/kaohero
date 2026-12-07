@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 17α-hydroxylase 抑制劑，可抑制雄性素生合成，而用於治療轉移性前列腺癌（metastaticprostate cancer）？",
+   "q": "下列何者為 17α-hydroxylase 抑制劑，可抑制雄性素生合成，而用於治療轉移性前列腺癌（metastatic prostate cancer）？",
    "o": [
     "desogestrel",
     "mestranol",
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於毒蕈鹼受體致效劑（muscarinic agonist），可用於治療修格蘭氏症候群（Sjögrensyndrome）病人之口乾症？",
+   "q": "下列何者屬於毒蕈鹼受體致效劑（muscarinic agonist），可用於治療修格蘭氏症候群（Sjögren syndrome）病人之口乾症？",
    "o": [
     "pyridostigmine",
     "pilocarpine",
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "抗癌藥 nilotinib（結構如下圖），下列何種基團除了增加親水性，同時產生疏水相互作用（hydrophobicinteraction），而提高對酪胺酸激酶的親和力？",
+   "q": "抗癌藥 nilotinib（結構如下圖），下列何種基團除了增加親水性，同時產生疏水相互作用（hydrophobic interaction），而提高對酪胺酸激酶的親和力？",
    "o": [
     "amide",
     "methylimidazole",

@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p014'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "若某些投票者的偏好為多峰偏好型態（multiple-peaked preferences），在採用簡單多數決投票法則（majorityvoting rule）下，下列敘述何者正確？",
+   "q": "若某些投票者的偏好為多峰偏好型態（multiple-peaked preferences），在採用簡單多數決投票法則（majority voting rule）下，下列敘述何者正確？",
    "o": [
     "必然會出現投票循環問題",
     "確定會存在政治均衡",

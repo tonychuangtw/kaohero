@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Dr. Lee’s research into diet and stress-managing brought him international ＿＿＿ ; everybody praises him for his discovery.damage ＿＿＿ acclaim ＿＿＿ climax ＿＿＿ acrimony30140-3034030640-30840",
+   "q": "Dr. Lee’s research into diet and stress-managing brought him international ＿＿＿ ; everybody praises him for his discovery. damage ＿＿＿ acclaim ＿＿＿ climax ＿＿＿ acrimony30140-3034030640-30840",
    "o": [
     "",
     "",
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "q": "Any discussion of ''manipulated'' photography must begin with the recognition that photography itself is an ＿＿＿ inherent manipulation, a manipulation of light, a process with many steps and stages, all subject to the biases and ＿＿＿ interpretations of the photographer, printer, editor, or viewer.",
    "o": [
     "Photography presents absolute reality.",
-    "Photography is manipulated by the difference in light, and the photographer’s interpretation or editors’ viewsdo not matter.",
+    "Photography is manipulated by the difference in light, and the photographer’s interpretation or editors’ views do not matter.",
     "The photographer manipulates the photograph to include views from the editor, printer and viewer.",
     "Photography is not unqualified truth; it is not purely objective."
    ],
@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "especially the confidence to convince the publisherplus the ability to do researchand it is better to be a publisher yourselfplus the ability to see a market",
+   "q": "especially the confidence to convince the publisher plus the ability to do research and it is better to be a publisher yourself plus the ability to see a market",
    "o": [
     "",
     "",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "readers may want to make profit by reading historical storiesreaders may give up everything to finish reading the novelreaders may befriend writers in readingreaders may be seeking escapism by imagining they are living in the past",
+   "q": "readers may want to make profit by reading historical stories readers may give up everything to finish reading the novel readers may befriend writers in reading readers may be seeking escapism by imagining they are living in the past",
    "o": [
     "",
     "",
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "We have the whole of history and the entire human race to explore.After all, they can always find historical gossips on the streets.There are lots of mysterious events in the universe.We have almost explored everything.請依下文回答第 29 題至第 33 題：Years ago, many scientists assumed that a woman’s heart worked pretty much the same as a man’s. But as more",
+   "q": "We have the whole of history and the entire human race to explore. After all, they can always find historical gossips on the streets. There are lots of mysterious events in the universe. We have almost explored everything.請依下文回答第 29 題至第 33 題：Years ago, many scientists assumed that a woman’s heart worked pretty much the same as a man’s. But as more",
    "o": [
     "",
     "",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The purpose of the underlined word \"hormones\" is to point outchemical signals that are common among insectsspecific responses of various species to chemical signalssimilarities between two chemical substanceshow insects produce different chemical substances",
+   "q": "The purpose of the underlined word \"hormones\" is to point out chemical signals that are common among insects specific responses of various species to chemical signals similarities between two chemical substances how insects produce different chemical substances",
    "o": [
     "",
     "",
@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following statements is true?When mating, the male invests much less than the female in total.When mating, the total investment of the male is roughly the same as that of the female.When mating, the female contributes much more than the male in total.When mating, the male contributes much more than the female in total.",
+   "q": "Which of the following statements is true? When mating, the male invests much less than the female in total. When mating, the total investment of the male is roughly the same as that of the female. When mating, the female contributes much more than the male in total. When mating, the male contributes much more than the female in total.",
    "o": [
     "",
     "",
@@ -602,7 +602,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, why has the female not automatically lost the game of chicken before the moment ofconception?The male does not invest as little as we may think.The female does not invest as little as we may think.The female does not invest as much as we may think.Neither of the male and the female invests as much as we think.",
+   "q": "According to the passage, why has the female not automatically lost the game of chicken before the moment of conception?The male does not invest as little as we may think. The female does not invest as little as we may think. The female does not invest as much as we may think. Neither of the male and the female invests as much as we think.",
    "o": [
     "",
     "",

@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot3'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列那一條肌肉同時為肩關節屈曲（shoulder flexion）及肘關節屈曲（elbow flexion）的主要收縮肌肉（primemovers）之一？",
+   "q": "下列那一條肌肉同時為肩關節屈曲（shoulder flexion）及肘關節屈曲（elbow flexion）的主要收縮肌肉（prime movers）之一？",
    "o": [
     "肱肌（brachialis）",
     "肱橈肌（brachioradialis）",
@@ -1126,7 +1126,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "某腦傷患者，對於刺激的反應能夠有目標導向，但需要提示，此病患在瑞裘認知功能層級（Rancho LosAmigos Levels of Cognitive Functioning）中屬於那一個等級？",
+   "q": "某腦傷患者，對於刺激的反應能夠有目標導向，但需要提示，此病患在瑞裘認知功能層級（Rancho Los Amigos Levels of Cognitive Functioning）中屬於那一個等級？",
    "o": [
     "V",
     "VI",

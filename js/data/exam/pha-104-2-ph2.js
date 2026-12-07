@@ -782,7 +782,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph2'] = {
    "type": "single",
    "q": "下列有關萜類之生合成敘述，何者錯誤？",
    "o": [
-    "單萜類由一個DMAPP（3,3-dimethylallyl pyrophosphate）與一個IPP（isopentenylpyrophosphate）組成",
+    "單萜類由一個DMAPP（3,3-dimethylallyl pyrophosphate）與一個IPP（isopentenyl pyrophosphate）組成",
     "倍半萜類由一個DMAPP與二個IPP組成",
     "雙萜類由二個isoprene units組成",
     "三萜類由二個DMAPP與四個IPP組成"

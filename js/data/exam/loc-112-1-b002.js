@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The meeting finally came to an end when the committee members reached a ＿＿＿ on adding an additional prizewinner.",
+   "q": "The meeting finally came to an end when the committee members reached a ＿＿＿ on adding an additional prize winner.",
    "o": [
     "consultant",
     "consensus",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Schools should train students to think ＿＿＿ and creatively in order to make sound decisions and solve complexproblems.",
+   "q": "Schools should train students to think ＿＿＿ and creatively in order to make sound decisions and solve complex problems.",
    "o": [
     "drunkenly",
     "logically",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Firearms ＿＿＿ nearly 19% of childhood deaths in 2021, according to the Center for Disease Control andPrevention.",
+   "q": "Firearms ＿＿＿ nearly 19% of childhood deaths in 2021, according to the Center for Disease Control and Prevention.",
    "o": [
     "counted against",
     "accounted by",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "On March 30, 1923, the world’s first continuous passenger cruise ship arrived back in New York City aftercompleting a 130-day ＿＿＿ .",
+   "q": "On March 30, 1923, the world’s first continuous passenger cruise ship arrived back in New York City after completing a 130-day ＿＿＿ .",
    "o": [
     "voyage",
     "volume",

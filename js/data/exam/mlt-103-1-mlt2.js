@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "抗癌藥Rituximab（Mabthera）的作用機制為何？①antibody dependent cell-mediatedcytotoxicity ②complement mediated lysis of tumor cells ③direct apoptosis of the target cell④inhibition of tyrosine kinase",
+   "q": "抗癌藥Rituximab（Mabthera）的作用機制為何？①antibody dependent cell-mediated cytotoxicity ②complement mediated lysis of tumor cells ③direct apoptosis of the target cell④inhibition of tyrosine kinase",
    "o": [
     "僅①④",
     "僅②④",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "某69歲男性，因員工健康檢查發現有貧血但沒有其他臨床症狀，經轉介至血液科門診複診。理學檢查發現結膜微蒼白，沒有肝脾腫大。血液報告RBC=3.2×10⁶/μL、Hb=9.6 g/dL、MCV=102fL、reticulocyte 1.5%、WBC=6,500/μL；WBC 分類正常（segmented neutrophil 62%、lymphocyte 30%）；血小板=240,000/μL；血液抹片觀察到neutrophil hypogranulation與pseudoPelger-Huët cells；vitamin B₁₂、folic acid及ferritin濃度皆正常，同時病患沒有服用任何中藥或西藥；骨髓檢查結果：moderately hypercellularity、blast占2.4%，出現明顯dyserythropoiesis變化；則推測最可能罹患下列何種疾病？",
+   "q": "某69歲男性，因員工健康檢查發現有貧血但沒有其他臨床症狀，經轉介至血液科門診複診。理學檢查發現結膜微蒼白，沒有肝脾腫大。血液報告RBC=3.2×10⁶/μL、Hb=9.6 g/dL、MCV=102fL、reticulocyte 1.5%、WBC=6,500/μL；WBC 分類正常（segmented neutrophil 62%、lymphocyte 30%）；血小板=240,000/μL；血液抹片觀察到neutrophil hypogranulation與pseudo Pelger-Huët cells；vitamin B₁₂、folic acid及ferritin濃度皆正常，同時病患沒有服用任何中藥或西藥；骨髓檢查結果：moderately hypercellularity、blast占2.4%，出現明顯dyserythropoiesis變化；則推測最可能罹患下列何種疾病？",
    "o": [
     "aplastic anemia",
     "paroxysmal nocturnal hemoglbinuria",
@@ -791,7 +791,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "18歲男性，在拔完智齒後發生出血不止；其血液檢驗結果如下：血色素13.6 g/dL、血小板180,000/μL、PT正常、PTT延長、出血時間正常、第八因子偏低、第九因子正常、ristocetincofactor assay異常，則最可能之診斷為何？",
+   "q": "18歲男性，在拔完智齒後發生出血不止；其血液檢驗結果如下：血色素13.6 g/dL、血小板180,000/μL、PT正常、PTT延長、出血時間正常、第八因子偏低、第九因子正常、ristocetin cofactor assay異常，則最可能之診斷為何？",
    "o": [
     "A型血友病",
     "B型血友病",
@@ -1086,7 +1086,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "某患者Hb=10.5 g/dL，Hct=42%，RBC= 5.25 × 10⁶/μL，則 mean corpuscular hemoglobinconcentration（MCHC）為多少g/dL？",
+   "q": "某患者Hb=10.5 g/dL，Hct=42%，RBC= 5.25 × 10⁶/μL，則 mean corpuscular hemoglobin concentration（MCHC）為多少g/dL？",
    "o": [
     "20",
     "25",

@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒感染，會造成唾液腺管道上皮細胞如下圖，呈現貓頭鷹眼之變化（owl eyealterations）？",
+   "q": "下列何種病毒感染，會造成唾液腺管道上皮細胞如下圖，呈現貓頭鷹眼之變化（owl eye alterations）？",
    "o": [
     "HHV-1",
     "HHV-3",
@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列全身性疾病（systemic disorders）中，何者與復發性口瘡性口炎（recurrent aphthousstomatitis）無關？",
+   "q": "下列全身性疾病（systemic disorders）中，何者與復發性口瘡性口炎（recurrent aphthous stomatitis）無關？",
    "o": [
     "Cyclic neutropenia",
     "Vitamin B1、B2、B6、B12 deficiency",
@@ -302,7 +302,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "骨質石化病（osteopetrosis）的病人，若骨頭做病理切片檢查，下列各項會有那些變化？①層狀骨小樑（lamellar trabeculae） ②球狀無形的骨沈積（globular amorphous bonedeposition） ③骨贅（osteophyte） ④豪攝氏陷窩（Howship’s lacunae）",
+   "q": "骨質石化病（osteopetrosis）的病人，若骨頭做病理切片檢查，下列各項會有那些變化？①層狀骨小樑（lamellar trabeculae） ②球狀無形的骨沈積（globular amorphous bone deposition） ③骨贅（osteophyte） ④豪攝氏陷窩（Howship’s lacunae）",
    "o": [
     "①存在 ②存在 ③存在 ④存在",
     "①存在 ②不存在 ③不存在 ④存在",
@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "牙骨質-骨質發育不良（cemento-osseous dysplasia）病理切片可見到下列那些組織？①織網骨（woven bone） ②層狀骨（lamellar bone） ③類牙骨質顆粒（cementum-likeparticles） ④牙本質（dentin）",
+   "q": "牙骨質-骨質發育不良（cemento-osseous dysplasia）病理切片可見到下列那些組織？①織網骨（woven bone） ②層狀骨（lamellar bone） ③類牙骨質顆粒（cementum-like particles） ④牙本質（dentin）",
    "o": [
     "①②③",
     "①②④",
@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "不鏽鋼材質的抗蝕性質，是因為表面形成下列何種物質阻止了氧的擴散（oxygendiffusion）？",
+   "q": "不鏽鋼材質的抗蝕性質，是因為表面形成下列何種物質阻止了氧的擴散（oxygen diffusion）？",
    "o": [
     "Cr₂O₃",
     "(CrFe)₄C",
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "做完牙齒美白後，若要進行複合樹脂充填，需隔多久才有足夠的黏著強度（bondingstrength）？",
+   "q": "做完牙齒美白後，若要進行複合樹脂充填，需隔多久才有足夠的黏著強度（bonding strength）？",
    "o": [
     "至少1星期",
     "24小時",

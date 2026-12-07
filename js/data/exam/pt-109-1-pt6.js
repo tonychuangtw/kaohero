@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "為讓15歲大的輕度認知損傷青少年養成運動習慣，根據「運動習慣養成之理論模式」（Theoretical Model ofExercise Habit Formation），下列何者比較不是物理治療師考慮的阻礙或促進因素？",
+   "q": "為讓15歲大的輕度認知損傷青少年養成運動習慣，根據「運動習慣養成之理論模式」（Theoretical Model of Exercise Habit Formation），下列何者比較不是物理治療師考慮的阻礙或促進因素？",
    "o": [
     "不了解運動對健康之好處",
     "運動之成果無法在短期呈現",

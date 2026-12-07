@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['psy-104-2-psya005'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者，不屬於 DSM-5 的決裂性、衝動控制及品行疾患類別（disruptive, impulse control, and conductdisorders）？",
+   "q": "下列何者，不屬於 DSM-5 的決裂性、衝動控制及品行疾患類別（disruptive, impulse control, and conduct disorders）？",
    "o": [
     "注意力缺失和過動疾患（attention-deficit/hyperactivity disorder）",
     "對立反抗疾患（oppositional defiant disorder）",

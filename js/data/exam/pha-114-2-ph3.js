@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Mineral oil emulsion 口服乳劑配方如下，下列敘述何者最不適當？mineral oil 500 mLacacia (finely powder) 125 gsyrup 100 mLvanillin 40 mgalcohol 60 mLpurified water, to make 1000 mL",
+   "q": "Mineral oil emulsion 口服乳劑配方如下，下列敘述何者最不適當？mineral oil 500 mLacacia (finely powder) 125 g syrup 100 mLvanillin 40 mgalcohol 60 mLpurified water, to make 1000 mL",
    "o": [
     "此配方為 o/w 型乳劑",
     "alcohol 於配方中可作為 preservative",

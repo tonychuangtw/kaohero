@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "人體肝臟 CYP2D6 酵素在許多藥物的代謝過程扮演重要角色，依其基因型可分為超快速代謝者（ultrarapidmetabolizer）及低度代謝者（poor metabolizer）兩種不同表現型，有關此兩種表現型的敘述，下列何者正確？",
+   "q": "人體肝臟 CYP2D6 酵素在許多藥物的代謝過程扮演重要角色，依其基因型可分為超快速代謝者（ultrarapid metabolizer）及低度代謝者（poor metabolizer）兩種不同表現型，有關此兩種表現型的敘述，下列何者正確？",
    "o": [
     "以 tamoxifen 治療低度代謝者之乳癌時，應降低其劑量，以免代謝物蓄積過多而中毒",
     "以 nortriptyline 治療超快速代謝者之憂鬱症時，應提高劑量，以維持有效治療濃度",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Amphotericin B 與下列何者藥物併用時，具有協同殺菌作用，對隱球菌導致的腦膜炎（cryptococcalmeningitis）有較佳的療效？",
+   "q": "Amphotericin B 與下列何者藥物併用時，具有協同殺菌作用，對隱球菌導致的腦膜炎（cryptococcal meningitis）有較佳的療效？",
    "o": [
     "voriconazole",
     "caspofungin",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可以抑制 5α-reductase 而抑制二氫睪固酮的生成，用於治療良性前列腺肥大（benign prostatichyperplasia）？",
+   "q": "下列何者可以抑制 5α-reductase 而抑制二氫睪固酮的生成，用於治療良性前列腺肥大（benign prostatic hyperplasia）？",
    "o": [
     "clomiphene",
     "finasteride",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列何種中草藥可經由抑制 5α-reductase 減少 dihydrotestosterone 產生，具有改善攝護腺肥大（benignprostatic hyperplasia）之作用？",
+   "q": "下列何種中草藥可經由抑制 5α-reductase 減少 dihydrotestosterone 產生，具有改善攝護腺肥大（benign prostatic hyperplasia）之作用？",
    "o": [
     "saw palmetto",
     "milk thistle",

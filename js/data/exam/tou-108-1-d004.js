@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Some airlines might give you toothpaste and other personal ＿＿＿ when you took a long flight inthe past.",
+   "q": "Some airlines might give you toothpaste and other personal ＿＿＿ when you took a long flight in the past.",
    "o": [
     "embarkations",
     "publications",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Sorry for the inconvenience of the tap dripping in the room; ＿＿＿ will be by shortly to fix theproblem.",
+   "q": "Sorry for the inconvenience of the tap dripping in the room; ＿＿＿ will be by shortly to fix the problem.",
    "o": [
     "complaint",
     "request",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Many tourists ＿＿＿ relaxing activities by participating in outdoor sports such as diving, cycling,and hiking.",
+   "q": "Many tourists ＿＿＿ relaxing activities by participating in outdoor sports such as diving, cycling, and hiking.",
    "o": [
     "take visit of",
     "take advantage of",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "In Taiwan, there are many extinct or ＿＿＿ volcanoes, which provide hot water for Taiwan’shealth-promoting hot springs.",
+   "q": "In Taiwan, there are many extinct or ＿＿＿ volcanoes, which provide hot water for Taiwan’s health-promoting hot springs.",
    "o": [
     "dormant",
     "fertile",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Through holding many festivals and exhibitions, the government ＿＿＿ promoting Taiwanesetraditional crafts and performing arts.",
+   "q": "Through holding many festivals and exhibitions, the government ＿＿＿ promoting Taiwanese traditional crafts and performing arts.",
    "o": [
     "is deducted to",
     "is dedicated to",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Oyster omelets ＿＿＿ eggs, oysters, and vegetables and are eaten with special sauce. Sometimes,oysters are replaced with shrimp or squid.",
+   "q": "Oyster omelets ＿＿＿ eggs, oysters, and vegetables and are eaten with special sauce. Sometimes, oysters are replaced with shrimp or squid.",
    "o": [
     "are made up of",
     "are made from",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan is home to several ＿＿＿ bird species such as the Taiwan Blue Magpie, which can onlybe seen in Taiwan. Fortunate tourists may encounter these eye-catching birds.",
+   "q": "Taiwan is home to several ＿＿＿ bird species such as the Taiwan Blue Magpie, which can only be seen in Taiwan. Fortunate tourists may encounter these eye-catching birds.",
    "o": [
     "gorgeous",
     "prehistoric",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Confucius was a great ＿＿＿ and teacher in ancient China. Today, Confucian temples are seen inTaiwan in honor of this great mentor.",
+   "q": "Confucius was a great ＿＿＿ and teacher in ancient China. Today, Confucian temples are seen in Taiwan in honor of this great mentor.",
    "o": [
     "philosopher",
     "physician",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "In addition to native festivals, Taiwan hosts many modern cultural festivals as well. The TaiwanInternational Festival of the Art and Spring Scream is one of the _____.",
+   "q": "In addition to native festivals, Taiwan hosts many modern cultural festivals as well. The Taiwan International Festival of the Art and Spring Scream is one of the _____.",
    "o": [
     "commissioners",
     "messengers",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "The statue of divinity, dancing lions and dragons, performing teams, and exploding firecrackers allform a big part of religious ＿＿＿ processions in Taiwan.",
+   "q": "The statue of divinity, dancing lions and dragons, performing teams, and exploding firecrackers all form a big part of religious ＿＿＿ processions in Taiwan.",
    "o": [
     "funeral",
     "mourner",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "During Chinese New Year, houses ＿＿＿ fresh flowers, Spring Festival Couplets and traditionallucky knots.",
+   "q": "During Chinese New Year, houses ＿＿＿ fresh flowers, Spring Festival Couplets and traditional lucky knots.",
    "o": [
     "are garnished for",
     "are ornamenting with",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "To celebrate traditional festivals, various activities are held in streets and in temples. Firecrackersare ＿＿＿ and people go out to enjoy the folk performances.",
+   "q": "To celebrate traditional festivals, various activities are held in streets and in temples. Firecrackers are ＿＿＿ and people go out to enjoy the folk performances.",
    "o": [
     "set on",
     "set off",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A crazy Lantern Festival takes place in Yanshui. Rockets and fireworks are aimed at the crowdsand explode around them. ＿＿＿ must wear a helmet and protective clothing to prevent injury.",
+   "q": "A crazy Lantern Festival takes place in Yanshui. Rockets and fireworks are aimed at the crowds and explode around them. ＿＿＿ must wear a helmet and protective clothing to prevent injury.",
    "o": [
     "Pedestrians",
     "Predecessors",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Some people think it is ＿＿＿ , but many people believe that the doors of the underworld openonce a year during Chinese Ghost Month.",
+   "q": "Some people think it is ＿＿＿ , but many people believe that the doors of the underworld open once a year during Chinese Ghost Month.",
    "o": [
     "suspensory",
     "suppressive",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Never make jokes about bombing, terrorism, smuggling, etc., as policemen of the airport arerequired to take all ＿＿＿ seriously.",
+   "q": "Never make jokes about bombing, terrorism, smuggling, etc., as policemen of the airport are required to take all ＿＿＿ seriously.",
    "o": [
     "treats",
     "threats",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Although giving gifts is quite popular in Taiwan, it is rude to bring ＿＿＿ gifts such as a clock,umbrella, shoes, and so on.",
+   "q": "Although giving gifts is quite popular in Taiwan, it is rude to bring ＿＿＿ gifts such as a clock, umbrella, shoes, and so on.",
    "o": [
     "inefficient",
     "inconvenient",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Please put your suitcase ＿＿＿ . The baggage allowance for economy class is 20 kilos. Overweightbaggage will incur an additional fee.",
+   "q": "Please put your suitcase ＿＿＿ . The baggage allowance for economy class is 20 kilos. Overweight baggage will incur an additional fee.",
    "o": [
     "on the trail",
     "on the track",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "When a passenger’s ＿＿＿ exceeds a certain amount at the airport, he or she may receive asignificant discount or bonus gift.",
+   "q": "When a passenger’s ＿＿＿ exceeds a certain amount at the airport, he or she may receive a significant discount or bonus gift.",
    "o": [
     "spieling",
     "speeding",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "After leaving the aircraft, follow signs for arrivals and go through ＿＿＿ . You must follow thecorrect signs and show all your travel documents.",
+   "q": "After leaving the aircraft, follow signs for arrivals and go through ＿＿＿ . You must follow the correct signs and show all your travel documents.",
    "o": [
     "customs",
     "baggage claim area",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "is a venue to where travelers can relax. Accordingly, they emphasize recreational amenitiessuch as saunas, swimming pools, etc.",
+   "q": "is a venue to where travelers can relax. Accordingly, they emphasize recreational amenities such as saunas, swimming pools, etc.",
    "o": [
     "A B&B",
     "A youth hostel",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "In Taiwan, guests of the hotel cannot drink the ＿＿＿ water. The hotel usually provides twocomplimentary bottles of water instead.",
+   "q": "In Taiwan, guests of the hotel cannot drink the ＿＿＿ water. The hotel usually provides two complimentary bottles of water instead.",
    "o": [
     "tab",
     "tap",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "To meet customers’ ＿＿＿ and to improve the quality of the meals, a restaurant mustobtain feedback from its patrons.",
+   "q": "To meet customers’ ＿＿＿ and to improve the quality of the meals, a restaurant must obtain feedback from its patrons.",
    "o": [
     "satisfy",
     "expectations",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Stinky tofu is a distinctive snack in the night market. The tofu is left in ＿＿＿ milk and someingredients for months, making it pungent and tasty.",
+   "q": "Stinky tofu is a distinctive snack in the night market. The tofu is left in ＿＿＿ milk and some ingredients for months, making it pungent and tasty.",
    "o": [
     "fascinated",
     "fertilized",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "The communists strategically targeted Kinmen during their military operations. Since the ＿＿＿ ofthe conflict over two decades ago, many people have visited the island, which boasts famousspecialties and souvenirs.",
+   "q": "The communists strategically targeted Kinmen during their military operations. Since the ＿＿＿ ofthe conflict over two decades ago, many people have visited the island, which boasts famous specialties and souvenirs.",
    "o": [
     "turnover",
     "continuation",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Taroko National Park is a well-known natural attraction. We will drive along the gorge road to enjoythe breathtaking beauty of this ＿＿＿ canyon.",
+   "q": "Taroko National Park is a well-known natural attraction. We will drive along the gorge road to enjoy the breathtaking beauty of this ＿＿＿ canyon.",
    "o": [
     "granite",
     "cement",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Many people enjoy the Flower Festival at Yangmingshan National Park. During the festival, anincredible variety of elegant flowers ＿＿＿ throughout the well-kept grounds.",
+   "q": "Many people enjoy the Flower Festival at Yangmingshan National Park. During the festival, an incredible variety of elegant flowers ＿＿＿ throughout the well-kept grounds.",
    "o": [
     "blossomed",
     "blossoming",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "_____ is a common affliction that sometimes strikes tourists a few days after their arrival in anunfamiliar country.",
+   "q": "_____ is a common affliction that sometimes strikes tourists a few days after their arrival in an unfamiliar country.",
    "o": [
     "Diabetes",
     "Hypertension",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "According to the article, which of the following does not explain why Taiwan is disadvantageousfor the development of large-scale, internationally competitive hot spring resort centers?",
+   "q": "According to the article, which of the following does not explain why Taiwan is disadvantageous for the development of large-scale, internationally competitive hot spring resort centers?",
    "o": [
     "Most of the hot springs are in high mountain areas",
     "Because of its late start, the scale of the industry is small",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "According to the history of spa medical development, which of the following was not the purposeof hot springs?",
+   "q": "According to the history of spa medical development, which of the following was not the purpose of hot springs?",
    "o": [
     "beauty",
     "relaxation",
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "What kind of technology does the tour trader use to provide a personalized virtual tour guideservice in a museum or any other sightseeing place?",
+   "q": "What kind of technology does the tour trader use to provide a personalized virtual tour guide service in a museum or any other sightseeing place?",
    "o": [
     "VR (Virtual Reality)",
     "AR (Augmented Reality)",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "By using travel technology, what kind of sightseeing experience visitors cannot achieve throughvisuals?",
+   "q": "By using travel technology, what kind of sightseeing experience visitors cannot achieve through visuals?",
    "o": [
     "moon sightseeing",
     "tour of Ancient Roman Arena",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "What kind of tool do people in the tourism industry use to analyze travelers’ behavior patterns,change the way they interact with tourists, and seize the business opportunities of futuresightseeing?",
+   "q": "What kind of tool do people in the tourism industry use to analyze travelers’ behavior patterns, change the way they interact with tourists, and seize the business opportunities of future sightseeing?",
    "o": [
     "robot",
     "big data",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Which kind of technology enables tourism businesses and visitors to use video to interact andprovide services through the virtual assistant platform?",
+   "q": "Which kind of technology enables tourism businesses and visitors to use video to interact and provide services through the virtual assistant platform?",
    "o": [
     "mobile device",
     "database bank",

@@ -45,7 +45,7 @@ window.APP_EXAM_PAPERS['psy-106-1-psya005'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何項 neurocognitive disorders 初期發病難以覺察（insidious onset），而功能逐漸退化（gradualprogression）？①with Lewy bodies ②due to HIV infection ③due to Huntington's disease ④due to Priondisease",
+   "q": "下列何項 neurocognitive disorders 初期發病難以覺察（insidious onset），而功能逐漸退化（gradual progression）？①with Lewy bodies ②due to HIV infection ③due to Huntington's disease ④due to Prion disease",
    "o": [
     "①②",
     "②③",

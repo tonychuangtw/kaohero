@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raia002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "The Meakambut, a nomadic tribe in Papua New Guinea, are on the edge of ＿＿＿ because they are dying fromeasily contagious illnesses.",
+   "q": "The Meakambut, a nomadic tribe in Papua New Guinea, are on the edge of ＿＿＿ because they are dying from easily contagious illnesses.",
    "o": [
     "extinction",
     "replication",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raia002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The human body is made of some 50 to 100 trillion cells. Inside each cell, genes ＿＿＿ a “blueprint” for proteinproduction that determines how the cell will function.",
+   "q": "The human body is made of some 50 to 100 trillion cells. Inside each cell, genes ＿＿＿ a “blueprint” for protein production that determines how the cell will function.",
    "o": [
     "wreck",
     "eliminate",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raia002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "It has been increasingly seen around the world that ＿＿＿ climate events such as super typhoons and hurricanescould have a serious impact on a region’s economy.",
+   "q": "It has been increasingly seen around the world that ＿＿＿ climate events such as super typhoons and hurricanes could have a serious impact on a region’s economy.",
    "o": [
     "catastrophic",
     "prospective",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raia002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Creutzfeldt-Jakob disease is a rare but ＿＿＿ illness for it is always fatal and most patients sadly die within sixweeks of diagnosis.",
+   "q": "Creutzfeldt-Jakob disease is a rare but ＿＿＿ illness for it is always fatal and most patients sadly die within six weeks of diagnosis.",
    "o": [
     "challenged",
     "devastating",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raia002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "As most people in the audience have never heard of cloud computing before, how to clearly explain it tothese ＿＿＿ is a big challenge to Prof. Lin.",
+   "q": "As most people in the audience have never heard of cloud computing before, how to clearly explain it to these ＿＿＿ is a big challenge to Prof. Lin.",
    "o": [
     "adherents",
     "apprentices",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raia002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "If you consistently make financial contributions to your company, you will become ＿＿＿ at work even whenlayoffs are being made all around you.",
+   "q": "If you consistently make financial contributions to your company, you will become ＿＿＿ at work even when layoffs are being made all around you.",
    "o": [
     "domineering",
     "independent",

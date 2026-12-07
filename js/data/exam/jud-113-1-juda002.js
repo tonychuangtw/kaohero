@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "I can’t tell you ＿＿＿ what the ingredients are for that cake, but I’ll phone you when I get home and have a lookat my recipe book.",
+   "q": "I can’t tell you ＿＿＿ what the ingredients are for that cake, but I’ll phone you when I get home and have a look at my recipe book.",
    "o": [
     "offhand",
     "onward",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Dana and Joe fell in love ＿＿＿ with each other, which neither of them ever expected to happen, after gettingtogether again at the class reunion.",
+   "q": "Dana and Joe fell in love ＿＿＿ with each other, which neither of them ever expected to happen, after getting together again at the class reunion.",
    "o": [
     "accidentally",
     "effectively",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "The sudden news of this world-renowned company’s bankruptcy filled the employees with ＿＿＿ and uncertaintyabout their near future.",
+   "q": "The sudden news of this world-renowned company’s bankruptcy filled the employees with ＿＿＿ and uncertainty about their near future.",
    "o": [
     "discrepancy",
     "distinction",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Lucy worked diligently to finish writing up the project her boss assigned to her. In fact, she ＿＿＿ to help out withthe part her colleague was supposed to do.",
+   "q": "Lucy worked diligently to finish writing up the project her boss assigned to her. In fact, she ＿＿＿ to help out with the part her colleague was supposed to do.",
    "o": [
     "went an extra mile",
     "drew the line",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Walking into an interview with a panel of stern-faced executives can be quite ＿＿＿ for even the most confidentjob applicant.",
+   "q": "Walking into an interview with a panel of stern-faced executives can be quite ＿＿＿ for even the most confident job applicant.",
    "o": [
     "intimate",
     "intelligent",

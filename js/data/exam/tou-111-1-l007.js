@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Von 1949 bis 1990 war Deutschland in die zwei Staaten BRD und DDR ___. Berlin war von einerMauer umgeben.",
+   "q": "Von 1949 bis 1990 war Deutschland in die zwei Staaten BRD und DDR ___. Berlin war von einer Mauer umgeben.",
    "o": [
     "teilen",
     "geteilen",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Die fünf neuen Bundesländer, die nach der deutschen Einheit aus den ehemaligen 15 Bezirken derDDR gebildet wurden, sind Brandenburg, Sachsen, Sachsen-Anhalt, Mecklenburg-Vorpommernund Thüringen.",
+   "q": "Die fünf neuen Bundesländer, die nach der deutschen Einheit aus den ehemaligen 15 Bezirken der DDR gebildet wurden, sind Brandenburg, Sachsen, Sachsen-Anhalt, Mecklenburg-Vorpommern und Thüringen.",
    "o": [
     "Sachsen gehörte nicht zum Staatsgebiet der DDR",
     "Sachsen gehörte nicht zum Staatsgebiet der BRD",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Wenn Sie ___ für die Geschichte der Speicherstadt ___, können Sie dem Speicherstadtmuseum einenBesuch abstatten.",
+   "q": "Wenn Sie ___ für die Geschichte der Speicherstadt ___, können Sie dem Speicherstadtmuseum einen Besuch abstatten.",
    "o": [
     "an … interessiert sind",
     "sich … interessieren",
@@ -271,11 +271,11 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Der ___ Naumburger Dom mit seinen Stifterfiguren und die fast vollständig erhaltene historischeAltstadt von Naumburg ___",
+   "q": "Der ___ Naumburger Dom mit seinen Stifterfiguren und die fast vollständig erhaltene historische Altstadt von Naumburg ___",
    "o": [
     "altertümliche … gehen wir ein Bier genießen.",
     "großer … ist weltbekannt und wunderschön.",
-    "weltberühmte mittelalterliche … gehören zu den bekanntesten Sehenswürdigkeiten desBurgenlandkreises.",
+    "weltberühmte mittelalterliche … gehören zu den bekanntesten Sehenswürdigkeiten des Burgenlandkreises.",
     "wunderschöne riesengroße … können Touristen nach Herzenslust herumlaufen und einkaufen."
    ],
    "a": 2,
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Die Barockkirche ist ___ besonders alt, ___ besonders groß, aber weil sie die einzige Kirche amPlatz ist, ist sie wichtig.",
+   "q": "Die Barockkirche ist ___ besonders alt, ___ besonders groß, aber weil sie die einzige Kirche am Platz ist, ist sie wichtig.",
    "o": [
     "zwar … aber ist",
     "weniger … um so",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Die Bewohner der Großstädte beschweren sich ____ über die vielen lauten und unhöflichenTouristen, ___ Einkommen.",
+   "q": "Die Bewohner der Großstädte beschweren sich ____ über die vielen lauten und unhöflichen Touristen, ___ Einkommen.",
    "o": [
     "auf der einen Seite … auf der anderen Seite sind sie aber auch froh über das zusätzliche",
     "einerseits … andererseits suchen sie",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Der ___ ist der größte Seehafen Deutschlands und nach den Häfen von Rotterdam und Antwerpender drittgrößte in Europa.",
+   "q": "Der ___ ist der größte Seehafen Deutschlands und nach den Häfen von Rotterdam und Antwerpen der drittgrößte in Europa.",
    "o": [
     "Hamburger Hafen",
     "Kieler Hafen",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Der ___ wurde 1969 errichtet und gehört mit seinen 368 Metern zu den zehn beliebtestenSehenswürdigkeiten Deutschlands.",
+   "q": "Der ___ wurde 1969 errichtet und gehört mit seinen 368 Metern zu den zehn beliebtesten Sehenswürdigkeiten Deutschlands.",
    "o": [
     "Chinesische Turm im Englischen Garten",
     "Taiwan 101",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Schifffahrten ___ bieten eine neue Perspektive für das Dreiländereck mit Deutschland, Österreichund der Schweiz.",
+   "q": "Schifffahrten ___ bieten eine neue Perspektive für das Dreiländereck mit Deutschland, Österreich und der Schweiz.",
    "o": [
     "im Hamburger Hafen",
     "über den Bodensee",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "„Die Leiden des jungen Werthers“ von ___ gehört zu den berühmtesten Büchern der deutschenLiteratur.",
+   "q": "„Die Leiden des jungen Werthers“ von ___ gehört zu den berühmtesten Büchern der deutschen Literatur.",
    "o": [
     "Ludwig van Beethoven",
     "Johann Christoph Friedrich Schiller",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Während der aktuellen Corona-Krise müssen Reisende ab sechs Jahren sowohl beim Boarding alsauch an Bord eine medizinische Schutzmaske ＿＿＿ .",
+   "q": "Während der aktuellen Corona-Krise müssen Reisende ab sechs Jahren sowohl beim Boarding als auch an Bord eine medizinische Schutzmaske ＿＿＿ .",
    "o": [
     "tragen",
     "ziehen",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Im Inland genügt bei einer Passkontrolle der Personalausweis. ＿＿＿ man sich hingegen im Ausland,wird häufig ein Reisepass verlangt.",
+   "q": "Im Inland genügt bei einer Passkontrolle der Personalausweis. ＿＿＿ man sich hingegen im Ausland, wird häufig ein Reisepass verlangt.",
    "o": [
     "Reist",
     "Bewegt",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A: Darf ich im Hotel übernachten? B: Ja, dürfen Sie. ＿＿＿ das Übernachten in einem Hotel brauchenSie einen negativen Corona-test.",
+   "q": "A: Darf ich im Hotel übernachten? B: Ja, dürfen Sie. ＿＿＿ das Übernachten in einem Hotel brauchen Sie einen negativen Corona-test.",
    "o": [
     "Für",
     "Wegen",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Man kann überall in der Nähe von Hauptbahnhof den Imbiss finden, bei dem es unter anderem dieleckeren Bratwürste zu kaufen .",
+   "q": "Man kann überall in der Nähe von Hauptbahnhof den Imbiss finden, bei dem es unter anderem die leckeren Bratwürste zu kaufen .",
    "o": [
     "gibt",
     "kommt",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "In einem Fahrplan, stehen immer der Abfahrtsort und die Abfahrtszeit. Neben den Abfahrzeitennoch die Verkehrstage, die Ankunftszeiten und der Ankunftsort angegeben.",
+   "q": "In einem Fahrplan, stehen immer der Abfahrtsort und die Abfahrtszeit. Neben den Abfahrzeiten noch die Verkehrstage, die Ankunftszeiten und der Ankunftsort angegeben.",
    "o": [
     "müssen",
     "haben",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "A: Wie komme ich zu Museum mit dem Bus? B: Klicke auf die Bus-Route, ＿＿＿ Schritt für SchrittWegbeschreibungen mit Karten, Ankunftszeiten und aktualisierten Zeitplänen zu sehen.",
+   "q": "A: Wie komme ich zu Museum mit dem Bus? B: Klicke auf die Bus-Route, ＿＿＿ Schritt für Schritt Wegbeschreibungen mit Karten, Ankunftszeiten und aktualisierten Zeitplänen zu sehen.",
    "o": [
     "für",
     "auf",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Am Telefon ist der Gesprächspartner nicht zu sehen, sondern nur zu hören. Gestik und Mimik sindalso keine Hilfe. ＿＿＿ ist das Telefonieren in einer Fremdsprache manchmal besonders schwierig.",
+   "q": "Am Telefon ist der Gesprächspartner nicht zu sehen, sondern nur zu hören. Gestik und Mimik sind also keine Hilfe. ＿＿＿ ist das Telefonieren in einer Fremdsprache manchmal besonders schwierig.",
    "o": [
     "Aber",
     "Trotzdem",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Wenn Sie bei der Polizei eine Anzeige ＿＿＿ möchten, ist dies über das Internet mit Hilfe einesFormulars möglich.",
+   "q": "Wenn Sie bei der Polizei eine Anzeige ＿＿＿ möchten, ist dies über das Internet mit Hilfe eines Formulars möglich.",
    "o": [
     "beschuldigen",
     "vermuten",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Wenn Sie während eines vorübergehenden Auslandsaufenthalts einen Arzt aufsuchen, sollten SieIhre Krankenversicherungskarte ＿＿＿ sich haben.",
+   "q": "Wenn Sie während eines vorübergehenden Auslandsaufenthalts einen Arzt aufsuchen, sollten Sie Ihre Krankenversicherungskarte ＿＿＿ sich haben.",
    "o": [
     "bei",
     "an",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Eine biometrische Gesichtserkennung ermöglicht Reisenden den Zugang ＿＿＿ den Sicherheitskontrollenund Boarding-Gates kontaktlos zu passieren.",
+   "q": "Eine biometrische Gesichtserkennung ermöglicht Reisenden den Zugang ＿＿＿ den Sicherheitskontrollen und Boarding-Gates kontaktlos zu passieren.",
    "o": [
     "zu",
     "für",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Reisende können sich an die Fluggesellschaften ＿＿＿ , wenn sie ihren Flug bei einem Vermittlergebucht haben und Schwierigkeiten haben, eine Erstattung der Ticketkosten zu erhalten.",
+   "q": "Reisende können sich an die Fluggesellschaften ＿＿＿ , wenn sie ihren Flug bei einem Vermittler gebucht haben und Schwierigkeiten haben, eine Erstattung der Ticketkosten zu erhalten.",
    "o": [
     "stellen",
     "anbinden",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Ihre nächste Reise ist gebucht, die Vorfreude steigt und die Planung für Ihren Aufenthalt ist in vollemGange. Mit der Reisebank können Sie ganz bequem online Ihre Währung ＿＿＿ und nach Hauseliefern lassen.",
+   "q": "Ihre nächste Reise ist gebucht, die Vorfreude steigt und die Planung für Ihren Aufenthalt ist in vollem Gange. Mit der Reisebank können Sie ganz bequem online Ihre Währung ＿＿＿ und nach Hause liefern lassen.",
    "o": [
     "abstellen",
     "fälschen",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Die Büros der Mietwagenfirmen am Flughafen Salzburg finden Sie im Erdgeschoss des Parkhauses,dem Flughafenterminal.",
+   "q": "Die Büros der Mietwagenfirmen am Flughafen Salzburg finden Sie im Erdgeschoss des Parkhauses, dem Flughafenterminal.",
    "o": [
     "gegen",
     "durch",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "In unserem Restaurant verwöhnen wir Sie mit gutbürgerlicher Küche, Spezialitäten undabwechslungsreichen Mittagsmenüs. Wir freuen uns ＿＿＿ Ihre Reservation.",
+   "q": "In unserem Restaurant verwöhnen wir Sie mit gutbürgerlicher Küche, Spezialitäten und abwechslungsreichen Mittagsmenüs. Wir freuen uns ＿＿＿ Ihre Reservation.",
    "o": [
     "auf",
     "mit",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "der Panoramafreiheit, auch Strassenbildfreiheit genannt, dürfen in der Öffentlichkeiterlaubnisfrei fotografiert werden.",
+   "q": "der Panoramafreiheit, auch Strassenbildfreiheit genannt, dürfen in der Öffentlichkeit erlaubnisfrei fotografiert werden.",
    "o": [
     "Aufgrund",
     "Mit",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Wenn Sie heutzutage auf Reisen gehen oder sich für fremde Städte und Orte interessieren und sehenkönnen, dann nehmen Sie eine Karte hervor und studieren diese, um sich ＿＿＿ Kirchen, Museen,Parks und ähnliche Dinge zu informieren.",
+   "q": "Wenn Sie heutzutage auf Reisen gehen oder sich für fremde Städte und Orte interessieren und sehen können, dann nehmen Sie eine Karte hervor und studieren diese, um sich ＿＿＿ Kirchen, Museen, Parks und ähnliche Dinge zu informieren.",
    "o": [
     "gegen",
     "auf",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Wir verstehen uns als kompetenter Partner allderjenigen, ＿＿＿ für ihre Reisegruppe sprechen, planenund organisieren.",
+   "q": "Wir verstehen uns als kompetenter Partner allderjenigen, ＿＿＿ für ihre Reisegruppe sprechen, planen und organisieren.",
    "o": [
     "denen",
     "das",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "In der heutigen Zeit, ＿＿＿ fast alle eine Handy haben und auch nutzen, ist es gar nicht so leicht, nochTelefonzellen zu finden.",
+   "q": "In der heutigen Zeit, ＿＿＿ fast alle eine Handy haben und auch nutzen, ist es gar nicht so leicht, noch Telefonzellen zu finden.",
    "o": [
     "damit",
     "darum",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Das gesundheitliche Risiko hängt unter anderem von der Art der Reise, der Reisezeit, der Reisedauerund auch dem Alter des Reisenden ＿＿＿ .",
+   "q": "Das gesundheitliche Risiko hängt unter anderem von der Art der Reise, der Reisezeit, der Reisedauer und auch dem Alter des Reisenden ＿＿＿ .",
    "o": [
     "ab",
     "an",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "Was bedeutet die folgende Aussage? „Je weniger Personen potenziell mit Erkrankten in Kontaktkommen, desto geringer wird die Wahrscheinlichkeit, dass sich die Infektion weiter ausbreitet.“",
+   "q": "Was bedeutet die folgende Aussage? „Je weniger Personen potenziell mit Erkrankten in Kontakt kommen, desto geringer wird die Wahrscheinlichkeit, dass sich die Infektion weiter ausbreitet.“",
    "o": [
     "Es bezieht sich auf die Funktion von der Quarantäne.",
     "Es bezieht sich auf die Nebenwirkung von der Quarantäne.",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Die Autorin schreibt: „Ich würde ja gerne in unserem Büro bleiben, aber verstehen kann ich auchdie Argumente meines Mannes, immerhin geht es ja um unser sauer verdientes Geld.“Was bedeutethier „sauer“?",
+   "q": "Die Autorin schreibt: „Ich würde ja gerne in unserem Büro bleiben, aber verstehen kann ich auch die Argumente meines Mannes, immerhin geht es ja um unser sauer verdientes Geld.“Was bedeutet hier „sauer“?",
    "o": [
     "garstig",
     "grantig",

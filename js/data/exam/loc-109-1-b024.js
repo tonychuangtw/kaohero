@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b024'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "提升計算機效率的方法中，有一種叫做管道化處理（pipelining），可以用來改善中央處理單元（centralprocessing unit, CPU）的效率，其改善效率的方式為何？",
+   "q": "提升計算機效率的方法中，有一種叫做管道化處理（pipelining），可以用來改善中央處理單元（central processing unit, CPU）的效率，其改善效率的方式為何？",
    "o": [
     "增加單位時間的指令完成個數",
     "增加中央處理單元中每個元件的運作速度",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b024'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "相較於動態隨機存取記憶體（dynamic random access memory, DRAM） ＿＿＿ ，靜態隨機存取記憶體（static randomaccess memory, SRAM）的優點為何？",
+   "q": "相較於動態隨機存取記憶體（dynamic random access memory, DRAM） ＿＿＿ ，靜態隨機存取記憶體（static random access memory, SRAM）的優點為何？",
    "o": [
     "單位資料的存取速度較快",
     "單位面積所能儲存資料量較小",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b024'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "假設一台單 CPU 的電腦採用循環（round-robin）分時多工作業系統，而且每次進行上下文交換（contextswitch）所花的時間是500微秒（microseconds）。假設現在所有的工作都是純粹的計算行為，I/O 部分的量小到可以忽略，而且所有工作的優先權一樣高。如果要讓上下文交換的執行時間占 CPU 總時間的比例不大於5%，那麼系統的時間片斷（time slice）至少要定為多少毫秒（milliseconds）？",
+   "q": "假設一台單 CPU 的電腦採用循環（round-robin）分時多工作業系統，而且每次進行上下文交換（context switch）所花的時間是500微秒（microseconds）。假設現在所有的工作都是純粹的計算行為，I/O 部分的量小到可以忽略，而且所有工作的優先權一樣高。如果要讓上下文交換的執行時間占 CPU 總時間的比例不大於5%，那麼系統的時間片斷（time slice）至少要定為多少毫秒（milliseconds）？",
    "o": [
     "10",
     "9.5",

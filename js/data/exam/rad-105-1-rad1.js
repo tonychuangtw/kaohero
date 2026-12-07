@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "患者肺活量（vital capacity）約為正常者的60%，第一秒用力呼氣容積（forced expiratoryvolume）約為肺活量的93%，下列何者是此病患最可能的診斷？",
+   "q": "患者肺活量（vital capacity）約為正常者的60%，第一秒用力呼氣容積（forced expiratory volume）約為肺活量的93%，下列何者是此病患最可能的診斷？",
    "o": [
     "氣喘（asthma）",
     "肺氣腫（emphysema）",
@@ -837,7 +837,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "在正常生理情況下，人體血液中嗜中性白血球（neutrophils）數目占總白血球（totalleucocytes）數目的百分比為何？",
+   "q": "在正常生理情況下，人體血液中嗜中性白血球（neutrophils）數目占總白血球（total leucocytes）數目的百分比為何？",
    "o": [
     "50%～70%",
     "1%～4%",

@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['psy-111-1-psya004'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "根據DSM-5，有關妄想型人格障礙症（paranoid personality disorder）與思覺失調型人格障礙症（schizotypalpersonality disorder）的異同，下列敘述何者正確？",
+   "q": "根據DSM-5，有關妄想型人格障礙症（paranoid personality disorder）與思覺失調型人格障礙症（schizotypal personality disorder）的異同，下列敘述何者正確？",
    "o": [
     "兩者都會對他人高度猜疑",
     "兩者都有不適切的行為與穿著",

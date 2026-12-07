@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "若有 22 個節點形成一棵完整二元樹（Complete Binary Tree） ，第 4 階層（Level 4）有幾個是樹葉節點（LeafNode）？（假設樹根為第 1 階層，往下之子節點層數遞增）",
+   "q": "若有 22 個節點形成一棵完整二元樹（Complete Binary Tree） ，第 4 階層（Level 4）有幾個是樹葉節點（Leaf Node）？（假設樹根為第 1 階層，往下之子節點層數遞增）",
    "o": [
     "3",
     "4",

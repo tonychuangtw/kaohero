@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e025'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "在書目紀錄功能需求（Functional Requirements for Bibliographic Records, FRBR）的第二群組（group 2）定義兩種智慧與藝術創作的負責者實體（entities），至權威資料功能需求（Functional Requirements forAuthority Data, FRAD）時，則將前述實體加以擴增。下列那一個選項屬於 FRAD 新增的智慧與藝術創作的負責者實體？",
+   "q": "在書目紀錄功能需求（Functional Requirements for Bibliographic Records, FRBR）的第二群組（group 2）定義兩種智慧與藝術創作的負責者實體（entities），至權威資料功能需求（Functional Requirements for Authority Data, FRAD）時，則將前述實體加以擴增。下列那一個選項屬於 FRAD 新增的智慧與藝術創作的負責者實體？",
    "o": [
     "個人（person）",
     "家族（family）",

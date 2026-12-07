@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細胞化學染色的組合最適合區分 acute myelomonocytic leukemia（M4）與 acute monocyticleukemia （M5）？",
+   "q": "下列何種細胞化學染色的組合最適合區分 acute myelomonocytic leukemia（M4）與 acute monocytic leukemia （M5）？",
    "o": [
     "Non-specific esterase／chloroacetate esterase",
     "Alkaline phosphatase／acid phosphatase",
@@ -724,7 +724,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "從三群人檢測血中血小板生成素（thrombopoietin, TPO）濃度：正常對照組、再生不良性貧血（aplasticanemia）及原發性血小板過多症（essential thrombocythemia）。結果如圖所示，各組排列最可能是下列何者？",
+   "q": "從三群人檢測血中血小板生成素（thrombopoietin, TPO）濃度：正常對照組、再生不良性貧血（aplastic anemia）及原發性血小板過多症（essential thrombocythemia）。結果如圖所示，各組排列最可能是下列何者？",
    "o": [
     "①正常對照組，②再生不良性貧血，③原發性血小板過多症",
     "①正常對照組，②原發性血小板過多症，③再生不良性貧血",

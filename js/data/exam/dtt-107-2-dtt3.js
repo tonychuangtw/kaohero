@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "關於全口活動義齒製作過程當中，幾個重要基本步驟的順序，下列何者正確？①取得中心咬合關係（centricrelation）紀錄 ②調整咬合器髁傾斜（condyle inclination） ③決定咬合垂直距離（vertical dimension）④決定咬合平面（occlusal plane） ⑤面弓轉移（face-bow transfer）",
+   "q": "關於全口活動義齒製作過程當中，幾個重要基本步驟的順序，下列何者正確？①取得中心咬合關係（centric relation）紀錄 ②調整咬合器髁傾斜（condyle inclination） ③決定咬合垂直距離（vertical dimension）④決定咬合平面（occlusal plane） ⑤面弓轉移（face-bow transfer）",
    "o": [
     "③→①→④→②→⑤",
     "②→④→③→①→⑤",
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "關於可撤式局部義齒支架（removable partial denture framework）連結樹脂床的小連接體（minor connector）和主連接體（major connector）形成終接線（finishing line），試問下列敘述何者正確？①外終接線（externalfinishing line）是在刻蠟型（wax pattern）時形成 ②可使樹脂和支架間有理想之交接面 ③內終接線（internal finishing line）是在封凹及緩壓（blockout and relief）形成 ④內、外終接線在金屬支架上，與主連接體（major connector）形成一個鈍角以增加樹脂與金屬支架的固持（retention ） ⑤外終接線位於組織面（tissue surface）上，樹脂與金屬支架的交界",
+   "q": "關於可撤式局部義齒支架（removable partial denture framework）連結樹脂床的小連接體（minor connector）和主連接體（major connector）形成終接線（finishing line），試問下列敘述何者正確？①外終接線（external finishing line）是在刻蠟型（wax pattern）時形成 ②可使樹脂和支架間有理想之交接面 ③內終接線（internal finishing line）是在封凹及緩壓（blockout and relief）形成 ④內、外終接線在金屬支架上，與主連接體（major connector）形成一個鈍角以增加樹脂與金屬支架的固持（retention ） ⑤外終接線位於組織面（tissue surface）上，樹脂與金屬支架的交界",
    "o": [
     "①②③",
     "②③④",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下圖為一個牙鉤（clasp）的舌側(a)、遠心側(b)、與頰側觀(c)，牙冠上所標示的為析量線（survey line）。試問下列敘述何者錯誤？①這種牙鉤稱為楔隙牙鉤（embrasure clasp） ②在舌側的是抗衡臂（reciprocalarm） ③在頰側的是抗衡臂（reciprocal arm） ④頰側的牙鉤臂應漸細 ⑤固位臂（retentive arm）一定要放在頰側之近心側",
+   "q": "下圖為一個牙鉤（clasp）的舌側(a)、遠心側(b)、與頰側觀(c)，牙冠上所標示的為析量線（survey line）。試問下列敘述何者錯誤？①這種牙鉤稱為楔隙牙鉤（embrasure clasp） ②在舌側的是抗衡臂（reciprocal arm） ③在頰側的是抗衡臂（reciprocal arm） ④頰側的牙鉤臂應漸細 ⑤固位臂（retentive arm）一定要放在頰側之近心側",
    "o": [
     "①②③",
     "①③⑤",

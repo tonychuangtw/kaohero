@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "若每一個 NADH 氧化可產生 3 個 ATP，FADH2 可產生 2 個 ATP，則 1 莫耳（mole）的乙醯輔酶 A（acetylcoA）在檸檬酸循環中完全氧化，共產生多少個 ATP？",
+   "q": "若每一個 NADH 氧化可產生 3 個 ATP，FADH2 可產生 2 個 ATP，則 1 莫耳（mole）的乙醯輔酶 A（acetyl coA）在檸檬酸循環中完全氧化，共產生多少個 ATP？",
    "o": [
     "8",
     "12",

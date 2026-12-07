@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt6'] = {
    "o": [
     "當併發pulmonary contusion時，會引起肺部的急性發炎",
     "pulmonary contusion可能會併發後續的細菌性或病毒性肺炎",
-    "當發生嚴重的myocardial contusion時，病人最常出現的症狀是心跳停止（cardiac arrest）與心臟破裂（cardiacrupture）",
+    "當發生嚴重的myocardial contusion時，病人最常出現的症狀是心跳停止（cardiac arrest）與心臟破裂（cardiac rupture）",
     "發生diaphragmatic rupture的病人，需要緊急接受手術治療"
    ],
    "a": 2,

@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c013'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Before entering a burning building, firefighters must check their oxygen ＿＿＿ to ensure they have enoughair supply.",
+   "q": "Before entering a burning building, firefighters must check their oxygen ＿＿＿ to ensure they have enough air supply.",
    "o": [
     "distinguisher",
     "cylinder",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c013'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "The rescue squad worked quickly to clear the ＿＿＿ and search for survivors after the devastatingearthquake.",
+   "q": "The rescue squad worked quickly to clear the ＿＿＿ and search for survivors after the devastating earthquake.",
    "o": [
     "foundation",
     "rubble",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c013'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Faced with unexpected challenges, the police chief decided to ＿＿＿ new protocols to enhance officersafety.",
+   "q": "Faced with unexpected challenges, the police chief decided to ＿＿＿ new protocols to enhance officer safety.",
    "o": [
     "reinstate",
     "complicate",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c013'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "To ensure the safety of elderly residents, nursing homes must have a clear ＿＿＿ plan in case of a fireemergency.",
+   "q": "To ensure the safety of elderly residents, nursing homes must have a clear ＿＿＿ plan in case of a fire emergency.",
    "o": [
     "evacuation",
     "extension",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The experience of Black Summer left many Australians feeling that they were witnessing the effects ofclimate change not as a future threat but as a ＿＿＿ .",
+   "q": "The experience of Black Summer left many Australians feeling that they were witnessing the effects of climate change not as a future threat but as a ＿＿＿ .",
    "o": [
     "personal tragedy",
     "media exaggeration",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The professor emphasized the importance of incorporating advanced climate projections into wildfire riskmanagement to ＿＿＿ .",
+   "q": "The professor emphasized the importance of incorporating advanced climate projections into wildfire risk management to ＿＿＿ .",
    "o": [
     "lower public awareness",
     "decrease funding for research",

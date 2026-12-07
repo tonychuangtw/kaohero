@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['dtt-105-2-dtt3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列那些甘迺迪（Kennedy）活動局部義齒分類中，印模時建議需要進行修正模型印模法（altered castimpression）？①下顎 Kennedy Class I Modification 1 ②下顎 Kennedy Class II Modification 2③下顎 Kennedy Class III Modification 2 ④上顎 Kennedy Class III Modification 3",
+   "q": "下列那些甘迺迪（Kennedy）活動局部義齒分類中，印模時建議需要進行修正模型印模法（altered cast impression）？①下顎 Kennedy Class I Modification 1 ②下顎 Kennedy Class II Modification 2③下顎 Kennedy Class III Modification 2 ④上顎 Kennedy Class III Modification 3",
    "o": [
     "僅①②",
     "僅②③",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['dtt-105-2-dtt3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "關於活動局部義齒設計時，為避免腭側的自然輪廓受到改變，上顎腭板主連接體（palatal plate majorconnector）與小連接體（minor connector）之間，其終接線（finishing line）應落在欲重建之人工牙舌側面連線的何處？",
+   "q": "關於活動局部義齒設計時，為避免腭側的自然輪廓受到改變，上顎腭板主連接體（palatal plate major connector）與小連接體（minor connector）之間，其終接線（finishing line）應落在欲重建之人工牙舌側面連線的何處？",
    "o": [
     "內側（medial）2 mm",
     "外側（lateral）2 mm",

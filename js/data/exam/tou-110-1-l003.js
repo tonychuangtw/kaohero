@@ -289,7 +289,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l003'] = {
    "o": [
     "阿拉伯人在莎珊（Sassanid）波斯帝國與拜占庭帝國於七世紀相互纏鬥多年、兩敗俱傷之下迅速崛起",
     "埃及奴隸士兵馬木路克（Mamluk）於西元 1260 年在今日以色列境內阿音札魯特（Ain Jalut）擊退西征的蒙古人",
-    "拜占庭首都君士坦丁堡（Constantinople）在西元 1453 年被鄂圖曼（Ottoman）蘇丹蘇里曼（Suleiman theMagnificent）攻下",
+    "拜占庭首都君士坦丁堡（Constantinople）在西元 1453 年被鄂圖曼（Ottoman）蘇丹蘇里曼（Suleiman the Magnificent）攻下",
     "伊斯蘭的「火砲帝國」是指鄂圖曼、薩發維（Safavid）以及蒙兀兒（Mughal）三個帝國"
    ],
    "a": 2,

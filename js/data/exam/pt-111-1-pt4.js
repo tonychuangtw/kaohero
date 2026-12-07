@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "72歲婆婆因中風導致右側肢體偏癱，坐在床緣時須以雙手支撐才能維持靜態坐姿平衡，且無法放手獨自坐著。治療師可以採用下列那些本體感覺神經肌肉誘發技巧來改善靜態坐姿平衡？①穩定反轉（stabilizationreversal） ②固定－放鬆（hold-relax） ③快速牽張（quick stretch） ④節律性穩定（rhythmicstabilization）",
+   "q": "72歲婆婆因中風導致右側肢體偏癱，坐在床緣時須以雙手支撐才能維持靜態坐姿平衡，且無法放手獨自坐著。治療師可以採用下列那些本體感覺神經肌肉誘發技巧來改善靜態坐姿平衡？①穩定反轉（stabilization reversal） ②固定－放鬆（hold-relax） ③快速牽張（quick stretch） ④節律性穩定（rhythmic stabilization）",
    "o": [
     "①③",
     "②③",

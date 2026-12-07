@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "線對測試假體（line pair test pattern）所能看清楚的鉛條寬度為 0.4 mm，則其空間解析度（spatialresolution）為何？",
+   "q": "線對測試假體（line pair test pattern）所能看清楚的鉛條寬度為 0.4 mm，則其空間解析度（spatial resolution）為何？",
    "o": [
     "25 lp/cm",
     "12.5 lp/cm",
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何者通常無法以經皮膽道引流術（percutaneous transhepatic cholangiography and drainage,PTCD）達到降低黃疸指數之目的？",
+   "q": "下列何者通常無法以經皮膽道引流術（percutaneous transhepatic cholangiography and drainage, PTCD）達到降低黃疸指數之目的？",
    "o": [
     "總膽管下端結石",
     "壺腹（ampulla of Vater）腫瘤",
@@ -740,7 +740,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何原因最可能在 MRI T1 weighted image 及 T2 weighted image 上皆呈現無訊號（no signalintensity）？",
+   "q": "下列何原因最可能在 MRI T1 weighted image 及 T2 weighted image 上皆呈現無訊號（no signal intensity）？",
    "o": [
     "edema",
     "infection",

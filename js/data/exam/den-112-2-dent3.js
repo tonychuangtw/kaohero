@@ -38,7 +38,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent3'] = {
     "牙齒主要由外胚層間葉組織（ectomesenchyme）與中胚層發育而來",
     "外胚層間葉組織（ectomesenchyme）分化為造釉母細胞（ameloblast）",
     "鐘型期（bell stage）於牙本質與牙釉質形成之後，感覺神經進入牙乳頭（dental papilla）",
-    "造成C形牙根是因舌側赫威氏上皮根鞘（Hertwig's root sheath）無法結合所致，因此常造成舌側溝（lingualgroove）"
+    "造成C形牙根是因舌側赫威氏上皮根鞘（Hertwig's root sheath）無法結合所致，因此常造成舌側溝（lingual groove）"
    ],
    "a": 2,
    "exp": "✅ (C) 感覺神經纖維在鐘狀期就已抵達牙乳頭周圍，但真正穿入牙本質小管要等牙本質與牙釉質開始形成之後——這也是剛萌發的牙齒對刺激反應較遲鈍的原因。\n❌ (A) 牙齒源自口腔外胚層上皮與神經嵴來源的外胚間葉，中胚層並不參與。\n❌ (B) 外胚間葉分化的是造牙本質細胞；造釉母細胞來自上皮的內釉上皮。\n❌ (D) C 形根管來自「頰側或舌側」根鞘融合失敗，把它一律歸給舌側並不正確。\n📚 出處：Nanci, Ten Cate's Oral Histology, 9th ed., Ch.5（Tooth development）。"
@@ -557,8 +557,8 @@ window.APP_EXAM_PAPERS['den-112-2-dent3'] = {
    "q": "複合樹脂在磨光（polish）後，隨著長期接觸飲料與食物後，下列敘述何者正確？",
    "o": [
     "最易保持光澤：奈米粒子型複合樹脂（nanofilled composite），最易失去光澤：巨粒子型複合樹脂（macrofilled composite）",
-    "最易保持光澤：巨粒子型複合樹脂（macrofilled composite），最易失去光澤：混雜型複合樹脂（hybridcomposite）",
-    "最易保持光澤：混雜型複合樹脂（hybrid composite），最易失去光澤：奈米粒子型複合樹脂（nanofilledcomposite）",
+    "最易保持光澤：巨粒子型複合樹脂（macrofilled composite），最易失去光澤：混雜型複合樹脂（hybrid composite）",
+    "最易保持光澤：混雜型複合樹脂（hybrid composite），最易失去光澤：奈米粒子型複合樹脂（nanofilled composite）",
     "最易保持光澤：巨粒子型複合樹脂（macrofilled composite），最易失去光澤：奈米粒子型複合樹脂（nanofilled composite）"
    ],
    "a": 0,
@@ -946,7 +946,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "改良式魏德曼翻瓣術（modified Widman flap procedure）的操作步驟，下列順序何者正確？①以外斜面切開（external bevel incision）由牙齦邊緣以下2 mm處向牙骨質牙釉質交界切下 ②以齒間切開（interdentalincision）去除齒間組織及牙齦邊緣組織（gingival collar） ③以牙齦溝切開（crevicular incision）向牙骨嵴切下 ④以扇形邊內斜面切開（scalloped internal bevel incision）方式由牙齦邊緣以下0.5至1 mm處向牙骨嵴切下",
+   "q": "改良式魏德曼翻瓣術（modified Widman flap procedure）的操作步驟，下列順序何者正確？①以外斜面切開（external bevel incision）由牙齦邊緣以下2 mm處向牙骨質牙釉質交界切下 ②以齒間切開（interdental incision）去除齒間組織及牙齦邊緣組織（gingival collar） ③以牙齦溝切開（crevicular incision）向牙骨嵴切下 ④以扇形邊內斜面切開（scalloped internal bevel incision）方式由牙齦邊緣以下0.5至1 mm處向牙骨嵴切下",
    "o": [
     "④③②",
     "③④②",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent3'] = {
     "下顎第一大臼齒第三級根叉侵犯（furcation involvement）",
     "上顎第一小臼齒近心側第二級根叉侵犯（furcation involvement）",
     "下顎第二小臼齒近心側4 mm深之三壁（three-wall），且無根叉侵犯（furcation involvement）的骨內缺損",
-    "上顎第二大臼齒遠心側1 mm深之三壁（three-wall）骨內缺損結合遠心第二級根叉侵犯（furcationinvolvement）"
+    "上顎第二大臼齒遠心側1 mm深之三壁（three-wall）骨內缺損結合遠心第二級根叉侵犯（furcation involvement）"
    ],
    "a": 2,
    "exp": "✅ (C) 深而窄的「三壁」骨內缺損是再生手術的最佳適應症——三面骨壁圍出一個天然的容器，血塊與骨移植材放得住、膜也撐得穩，加上沒有根分叉侵犯的干擾，再生的成功率最高。\n❌ (A) 第三級（貫通）根分叉沒有可封閉的空間，再生手術效果最差。\n❌ (B) 上顎小臼齒的根分叉位置極深又被鄰牙擋住，器械與膜都無法就位。\n❌ (D) 只有 1 mm 深的缺損本來就沒有再生空間，加上第二級根分叉更不利。\n📚 出處：Newman and Carranza's Clinical Periodontology, 13th ed.（Regenerative therapy：case selection）。"

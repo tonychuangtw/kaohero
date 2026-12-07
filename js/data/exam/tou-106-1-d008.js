@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "-Luisa, la primera vez que tuvo que hablar en público, se quedó en blanco durante unos segundos que le parecieronhoras.",
+   "q": "-Luisa, la primera vez que tuvo que hablar en público, se quedó en blanco durante unos segundos que le parecieron horas.",
    "o": [
     "Sí, me lo contó; pero reaccionó muy bien y todo fue estupendamente.",
     "¿Podrías explicarme, por favor, qué pasó con el vestido?",
@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "El clima de una zona geográfica depende de su localización en el globo terráqueo y ＿＿＿ las característica físicade la zona.",
+   "q": "El clima de una zona geográfica depende de su localización en el globo terráqueo y ＿＿＿ las característica física de la zona.",
    "o": [
     "de",
     "hacia",

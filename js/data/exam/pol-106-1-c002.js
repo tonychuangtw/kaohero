@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "This is a good hotel to stay in because it provides many _________ such as a fitness center, swimming pools, abusiness center, and wireless internet connection for their guests to use.",
+   "q": "This is a good hotel to stay in because it provides many _________ such as a fitness center, swimming pools, a business center, and wireless internet connection for their guests to use.",
    "o": [
     "facilities",
     "staircases",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "The county government invites many musicians from the world to ______ in a jazz concert held over theweekend.",
+   "q": "The county government invites many musicians from the world to ______ in a jazz concert held over the weekend.",
    "o": [
     "memorize",
     "estimate",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "The ______ works of William Shakespeare, an eminent dramatist in the 17th century, include plays, sonnets,narrative poems, verses, etc.",
+   "q": "The ______ works of William Shakespeare, an eminent dramatist in the 17th century, include plays, sonnets, narrative poems, verses, etc.",
    "o": [
     "complete",
     "internal",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Her ____ for learning French is quite strong because she is going to move to France after graduating fromcollege.",
+   "q": "Her ____ for learning French is quite strong because she is going to move to France after graduating from college.",
    "o": [
     "judgment",
     "fulfillment",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Louis Schwartzberg is best known for his time-lapse photography, a technique that __________ images on filmvery slowly.",
+   "q": "Louis Schwartzberg is best known for his time-lapse photography, a technique that __________ images on film very slowly.",
    "o": [
     "removes",
     "captures",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "In Kariba, it is very common to see many wild animals walking down the street. Kariba is a very harmonic placethat shows how humans and animals can live __________ together in the city.",
+   "q": "In Kariba, it is very common to see many wild animals walking down the street. Kariba is a very harmonic place that shows how humans and animals can live __________ together in the city.",
    "o": [
     "particularly",
     "peacefully",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Plenty of online information is now available to help people __________ in the job market and better sellthemselves to companies.",
+   "q": "Plenty of online information is now available to help people __________ in the job market and better sell themselves to companies.",
    "o": [
     "pioneer",
     "declare",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "When I traveled by myself in Europe for two months, I received a lot of _______ from strangers. I appreciatedtheir help very much.",
+   "q": "When I traveled by myself in Europe for two months, I received a lot of _______ from strangers. I appreciated their help very much.",
    "o": [
     "silence",
     "balance",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "The year 1998 saw many technological ______: Apple unveiled the iMac, Google was launched, ande-commerce took off on the Internet.",
+   "q": "The year 1998 saw many technological ______: Apple unveiled the iMac, Google was launched, and e-commerce took off on the Internet.",
    "o": [
     "destinations",
     "milestones",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "The Amazonian Rainforest, which is roughly the size of Europe, is the home of more than half the plant andanimal _____ known to man.",
+   "q": "The Amazonian Rainforest, which is roughly the size of Europe, is the home of more than half the plant and animal _____ known to man.",
    "o": [
     "specters",
     "spectrums",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "The fashion industry has been promoting dangerously thin body image, which has caused some models todevelop eating _______.",
+   "q": "The fashion industry has been promoting dangerously thin body image, which has caused some models to develop eating _______.",
    "o": [
     "disembarks",
     "disorders",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Sending too many attachments or photos by an email may accidentally ______ your receivers' computers whenthey open all the files at the same time.",
+   "q": "Sending too many attachments or photos by an email may accidentally ______ your receivers' computers when they open all the files at the same time.",
    "o": [
     "gum up",
     "make up",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "After studying the data reported in the newspaper, the scientist figured out a possible __________ to theproblem.",
+   "q": "After studying the data reported in the newspaper, the scientist figured out a possible __________ to the problem.",
    "o": [
     "solidity",
     "solution",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "It is fun to take a trip to an open wildlife ______ in Australia, where you could play with animals such askangaroos and koalas.",
+   "q": "It is fun to take a trip to an open wildlife ______ in Australia, where you could play with animals such as kangaroos and koalas.",
    "o": [
     "boundary",
     "landmark",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Middle-aged people may have a feeling of dissatisfaction with one's life and _______ for something fresh,exciting and different.",
+   "q": "Middle-aged people may have a feeling of dissatisfaction with one's life and _______ for something fresh, exciting and different.",
    "o": [
     "stand",
     "answer",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The _____ shop offers a variety of stylish school and office supplies to attract potential customers in theneighborhood.",
+   "q": "The _____ shop offers a variety of stylish school and office supplies to attract potential customers in the neighborhood.",
    "o": [
     "fashion",
     "stationery",
@@ -672,7 +672,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Regular exercise of any kind and amount has been proven beneficial for ________ health as it could help reduceanxiety and negative mood.",
+   "q": "Regular exercise of any kind and amount has been proven beneficial for ________ health as it could help reduce anxiety and negative mood.",
    "o": [
     "fiscal",
     "metal",

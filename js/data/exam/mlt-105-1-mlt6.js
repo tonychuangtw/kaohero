@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt6'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Ziehl-Neelsen染色套組包含那些試劑？①methylene blue ②95% ethyl alcohol ③crystalviolet ④carbolfuchsin ⑤safranin O ⑥auramine O ⑦iodine ⑧3% HCl in alcohol",
+   "q": "Ziehl-Neelsen染色套組包含那些試劑？①methylene blue ②95% ethyl alcohol ③crystal violet ④carbolfuchsin ⑤safranin O ⑥auramine O ⑦iodine ⑧3% HCl in alcohol",
    "o": [
     "①②⑧",
     "③⑤⑦",
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "為防止院內感染，常對病房的醫護人員檢查是否存在著MRSA（Methicillin-resistantStaphylococcus aureus） ，以採集下列何種檢體最佳？",
+   "q": "為防止院內感染，常對病房的醫護人員檢查是否存在著MRSA（Methicillin-resistant Staphylococcus aureus） ，以採集下列何種檢體最佳？",
    "o": [
     "bronchoalveolar lavage",
     "rectal swab",

@@ -934,7 +934,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "有關陣發性冷型血色素尿症（paroxysmal cold hemoglobinuria）與冷凝集素症（coldhemagglutinin disease）比較之敘述，下列何者正確？",
+   "q": "有關陣發性冷型血色素尿症（paroxysmal cold hemoglobinuria）與冷凝集素症（cold hemagglutinin disease）比較之敘述，下列何者正確？",
    "o": [
     "均是造成血管外溶血",
     "引起症狀之抗體均為IgG",

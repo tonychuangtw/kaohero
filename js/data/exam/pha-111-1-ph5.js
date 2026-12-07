@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "65歲王太太有慢性腎臟疾病，門診檢驗數值：serum creatinine 4.2 mg/dL、albumin 4.0 g/dL、AST 40 U/L、ALT 39 U/L、WBC 6300 cells/mm³ with segs 50%、RBC 3.1×10⁵ cells/mm³、Hgb 7.2 g/dL、Hct 24%、MCV 91fL、platelet 280,000 cells/mm³、ferritin 330 ng/mL。王太太的情況最符合下列何者？",
+   "q": "65歲王太太有慢性腎臟疾病，門診檢驗數值：serum creatinine 4.2 mg/dL、albumin 4.0 g/dL、AST 40 U/L、ALT 39 U/L、WBC 6300 cells/mm³ with segs 50%、RBC 3.1×10⁵ cells/mm³、Hgb 7.2 g/dL、Hct 24%、MCV 91 fL、platelet 280,000 cells/mm³、ferritin 330 ng/mL。王太太的情況最符合下列何者？",
    "o": [
     "anemia",
     "neutropenia",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "38歲男性，175公分，108公斤，無過去病史。因左下肢紅、腫、熱、痛而住院，診斷為深層靜脈血栓（deepvein thrombosis, DVT），入院後醫師立即以heparin治療，在劑量穩定前，應至少隔多久評估一次activatedpartial thromboplastin time（aPTT）？",
+   "q": "38歲男性，175公分，108公斤，無過去病史。因左下肢紅、腫、熱、痛而住院，診斷為深層靜脈血栓（deep vein thrombosis, DVT），入院後醫師立即以heparin治療，在劑量穩定前，應至少隔多久評估一次activated partial thromboplastin time（aPTT）？",
    "o": [
     "每2小時",
     "每6小時",

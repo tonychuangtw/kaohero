@@ -235,7 +235,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp5'] = {
     "Locke’s SP-PT（speech production-perception task）有 18 個標準化的聽辨判斷題項",
     "若個案說話時有/s/→/ts/的語音錯誤，可使用 Locke’s SP-PT 測試/s/ vs. /ts/的最小音素對比聽覺區辨能力",
     "Locke’s SP-PT 是一種全面性的語音區辨作業，可診斷出兒童語音知覺的問題",
-    "Locke’s SP-PT 作業中所選用的控制音素（control phoneme, CP）是需在聽知覺上和刺激音素（stimulusphoneme, SP）相近似的語音"
+    "Locke’s SP-PT 作業中所選用的控制音素（control phoneme, CP）是需在聽知覺上和刺激音素（stimulus phoneme, SP）相近似的語音"
    ],
    "a": 3
   },
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp5'] = {
    "type": "single",
    "q": "自我監控（self-monitoring）可促進構音／音韻治療的類化（generalization），下列敘述何者正確？",
    "o": [
-    "協 助 個 案 建 立 自 我 監 控 （ self-monitoring ） 的 技 巧 ， 前 期 通 常 要 避 免 外 部 的 監 控 （ externaldiscrimination/monitoring）",
+    "協 助 個 案 建 立 自 我 監 控 （ self-monitoring ） 的 技 巧 ， 前 期 通 常 要 避 免 外 部 的 監 控 （ external discrimination/monitoring）",
     "自我監控（self-monitoring）技巧的使用不受個案的生理及社會心理能力限制",
     "讓個案將自己的語音錄起來並加以評判是一種內在監控（internal monitoring）的技巧",
     "在治療室內及外均能使用自我監控（self-monitoring）技巧的個案，較能促進類化"
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp5'] = {
    "q": "目前有關口吃者大腦組織與運作的研究結果，下列敘述何者錯誤？",
    "o": [
     "Ingham（2000）發現當口吃者唸出聲音時口吃，左腦負責聽覺處理的顳葉區不活化；其默唸文章時，左腦聽覺皮質始有活化反應",
-    "Webster（1993）研究受試者雙手執行不同任務的表現，發現口吃者左腦的輔助運動區（supplementarymotor area）特別容易受到其他腦區活動的干擾",
+    "Webster（1993）研究受試者雙手執行不同任務的表現，發現口吃者左腦的輔助運動區（supplementary motor area）特別容易受到其他腦區活動的干擾",
     "Kent（1984）認為口吃者的右腦發展較左腦成熟，其左腦處理言語時序（timing）的能力不足",
     "Yairi 和 Seery（2015）歸納過去研究發現口吃者左側腦神經纖維之白質減少，其組織和髓鞘化異常"
    ],
@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Van Riper 的口吃修正法包含以下三種策略：取消（cancellation）、拉出（pull-out）和作準備（preparatorysets），在口吃行為發生當下（moment of stuttering），下列何者為口吃者應使用的順序？",
+   "q": "Van Riper 的口吃修正法包含以下三種策略：取消（cancellation）、拉出（pull-out）和作準備（preparatory sets），在口吃行為發生當下（moment of stuttering），下列何者為口吃者應使用的順序？",
    "o": [
     "取消，拉出，作準備",
     "拉出，取消，作準備",

@@ -375,7 +375,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt5'] = {
     "關節的主動動作是向前和稍微向內",
     "上下排牙齒的接觸最多時，稱為中央咬合（centric occlusion）",
     "關節動作的第一階段主要是發生在上關節腔的轉動（rotation）",
-    "關節動作的第二階段主要是下頜骨（mandible）在不動的關節盤（disc）上做前向滑行（anteriortranslation）"
+    "關節動作的第二階段主要是下頜骨（mandible）在不動的關節盤（disc）上做前向滑行（anterior translation）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：上下排牙齒接觸面積最大、最密合的位置稱為中央咬合（centric occlusion），是咀嚼時下頜的參考位置，敘述正確。\n❌ (A) 關節的主動動作是向前和稍微向內：顳頜關節主要動作為張口（下頜下降、伴隨向前滑行）、閉口與側向、前伸，並非以向前加向內為主動動作。\n❌ (C) 第一階段主要是上關節腔的轉動：張口初期為下頜骨在關節盤下轉動（下關節腔），後期才伴隨上關節腔的前向滑行，敘述相反。\n❌ (D) 第二階段為下頜骨在不動關節盤上滑行：第二階段是下頜骨與關節盤一起在顳骨關節面（上關節腔）向前滑行，並非關節盤不動。\n📚 出處：骨科物理治療學「顳頜關節解剖與生物力學」；Magee, Orthopedic Physical Assessment 顳頜關節章節。"
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt5'] = {
    "o": [
     "有可能是拇指掌指關節之尺側韌帶（ulnar collateral ligament）扭傷或是撕裂性骨折（avulsion fracture）",
     "將病患大拇指握在伸直位置，由尺側給予掌指關節外翻力量（valgus stress），若外翻角度大於30～35度，則可能尺側與副側韌帶（ulnar collateral ligament and accessory collateral ligament）皆完全斷裂",
-    "將病患大拇指握在伸直位置，給予掌指關節外翻力量（valgus stress），僅會測試到尺側韌帶（ulnarcollateral ligament）穩定性，不會測到副側韌帶（accessory collateral ligament）",
+    "將病患大拇指握在伸直位置，給予掌指關節外翻力量（valgus stress），僅會測試到尺側韌帶（ulnar collateral ligament）穩定性，不會測到副側韌帶（accessory collateral ligament）",
     "若韌帶完全斷裂且關節不穩定，則可以建議手術治療"
    ],
    "a": 2,

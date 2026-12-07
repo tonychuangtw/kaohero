@@ -805,7 +805,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Green 等人於 1980 年提出之 PRECEDE（Predisposing, Reinforcing, and Enabling Causes in EducationalDiagnosis and Evaluation）模式中，「流行病學診斷」的主要目的是：",
+   "q": "Green 等人於 1980 年提出之 PRECEDE（Predisposing, Reinforcing, and Enabling Causes in Educational Diagnosis and Evaluation）模式中，「流行病學診斷」的主要目的是：",
    "o": [
     "評估生活品質",
     "確定健康問題",

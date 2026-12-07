@@ -727,7 +727,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot1'] = {
     "50%發生在遠曲小管（distal tubule）",
     "分泌氫離子可以再吸收氯離子，兩者同時發生",
     "在遠曲小管（distal tubule）分泌氫離子，要有鉀離子存在",
-    "在近曲小管（proximal tubule）分泌氫離子為一種次級主動運輸（secondary activetransport）"
+    "在近曲小管（proximal tubule）分泌氫離子為一種次級主動運輸（secondary active transport）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：近曲小管分泌氫離子主要靠管腔膜上Na⁺-H⁺交換器（NHE3），利用Na⁺濃度梯度提供的能量，屬次級主動運輸；同時H⁺分泌與HCO3⁻再吸收偶聯。\n❌ (A) 氫離子排泄約80～90%在近曲小管，遠曲小管占比很少。\n❌ (B) 氫離子分泌主要伴隨鈉與碳酸氫根的交換，與氯離子再吸收並非直接同時配對。\n❌ (C) 遠曲小管α-intercalated cell的H⁺-ATP酶與K⁺無直接依賴關係，氫鉀交換主要在集尿管。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》腎臟酸化機制與氫離子排泄章節。"
@@ -922,7 +922,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot1'] = {
    "o": [
     "內肋間肌（internal intercostal muscle）收縮時，可增加胸腔前後徑的長度",
     "橫膈肌（diaphragm）收縮時，可增加胸腔前後徑的長度",
-    "在正常休息時，吐氣需要外肋間肌（external intercostal muscle）及腹肌（abdominalmuscle）的收縮",
+    "在正常休息時，吐氣需要外肋間肌（external intercostal muscle）及腹肌（abdominal muscle）的收縮",
     "橫膈肌（diaphragm）與外肋間肌（external intercostal muscle）是吸氣肌"
    ],
    "a": 3,

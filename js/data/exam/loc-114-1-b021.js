@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b021'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "圖書館自動化系統由 1980 年代發展至今，目前多被稱為整合式圖書館管理系統（integrated librarymanagement system, ILMS）。雲端圖書館管理系統是現今最先進的圖書館管理系統，其服務模式為下列何者？",
+   "q": "圖書館自動化系統由 1980 年代發展至今，目前多被稱為整合式圖書館管理系統（integrated library management system, ILMS）。雲端圖書館管理系統是現今最先進的圖書館管理系統，其服務模式為下列何者？",
    "o": [
     "SaaS（Software as a Service）",
     "PaaS（Platform as a Service）",

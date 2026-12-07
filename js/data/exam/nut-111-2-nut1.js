@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "關於糖質新生起始步驟：丙酮酸（pyruvate）轉變為草醯醋酸（OAA）反應（pyruvate + CO₂ + ATP→ OAA + ADP + Pi）， 下 列 敘 述 何 者 正 確？ ① 此 反 應 由 磷 酸 烯 醇 丙 酮 酸 羧 基 激 酶（phosphoenolpyruvate carboxykinase）所催化 ② 催化此反應之酵素受高濃度乙醯-輔酶 A（acetylCoA）活化 ③ 吡哆醛磷酸（PLP）為此催化反應所必需 ④ 此反應由丙酮酸羧化酶（pyruvatecarboxylase）所催化",
+   "q": "關於糖質新生起始步驟：丙酮酸（pyruvate）轉變為草醯醋酸（OAA）反應（pyruvate + CO₂ + ATP→ OAA + ADP + Pi）， 下 列 敘 述 何 者 正 確？ ① 此 反 應 由 磷 酸 烯 醇 丙 酮 酸 羧 基 激 酶（phosphoenolpyruvate carboxykinase）所催化 ② 催化此反應之酵素受高濃度乙醯-輔酶 A（acetyl CoA）活化 ③ 吡哆醛磷酸（PLP）為此催化反應所必需 ④ 此反應由丙酮酸羧化酶（pyruvate carboxylase）所催化",
    "o": [
     "①③",
     "①②",
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
    "o": [
     "轉胺作用需要 transaminase 及 aminotransferase 酵素的參與",
     "轉胺作用需要維生素 B₆ 作為輔酶來催化反應",
-    "臨床上常利用檢測血清中 GOT（glutamate-oxaloacetate transaminase）及 GPT（glutamate-pyruvatetransaminase）酵素含量作為肝功能指標",
+    "臨床上常利用檢測血清中 GOT（glutamate-oxaloacetate transaminase）及 GPT（glutamate-pyruvate transaminase）酵素含量作為肝功能指標",
     "麩胺酸（glutamate）若進行轉胺作用後，會產生一個 β-ketoglutarate 的中間產物"
    ],
    "a": 3,

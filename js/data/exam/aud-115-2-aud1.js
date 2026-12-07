@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "內側橄欖耳蝸反射（medial olivocochlear reflex），始於內側橄欖耳蝸（medialolivocochlear）系統的活化，並導致耳蝸毛細胞的何種變化？",
+   "q": "內側橄欖耳蝸反射（medial olivocochlear reflex），始於內側橄欖耳蝸（medial olivocochlear）系統的活化，並導致耳蝸毛細胞的何種變化？",
    "o": [
     "外毛細胞電生理可動性（electromotility）降低",
     "外毛細胞電生理可動性（electromotility）增加",
@@ -283,7 +283,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "依據Epstein及Florentine的發現，下列何種聆聽狀況所產生的雙耳聆聽響度加成（binauralloudness summation），其雙耳對單耳比率（binaural-to-monaural ratio, BMR）的數值會是最小？",
+   "q": "依據Epstein及Florentine的發現，下列何種聆聽狀況所產生的雙耳聆聽響度加成（binaural loudness summation），其雙耳對單耳比率（binaural-to-monaural ratio, BMR）的數值會是最小？",
    "o": [
     "使用揚聲器（loudspeaker）聆聽，無視覺線索（即：不看說話者的臉）",
     "使用揚聲器（loudspeaker）聆聽，加上視覺線索（即：看說話者的臉）",
@@ -480,8 +480,8 @@ window.APP_EXAM_PAPERS['aud-115-2-aud1'] = {
    "q": "有關上橄欖核複合體（superior olivary complex, SOC）的敘述，下列何者錯誤？",
    "o": [
     "上橄欖核複合體組成上行性聽覺路徑的第二站，並且為接收兩側聽覺資訊之最低解剖位置",
-    "上橄欖核複合體由內側上橄欖核（medial superior olive）、外側上橄欖核（lateral superiorolive）、斜方體內核（medial nucleus of the trapezoid body）以及外周橄欖核（periolivarynuclei）所組成",
-    "內側上橄欖核（medial superior olive）接收來自兩側後腹側耳蝸神經核（posterior ventralcochlear nucleus）的輸入並傳至同側的下丘（inferior colliculus）",
+    "上橄欖核複合體由內側上橄欖核（medial superior olive）、外側上橄欖核（lateral superior olive）、斜方體內核（medial nucleus of the trapezoid body）以及外周橄欖核（periolivary nuclei）所組成",
+    "內側上橄欖核（medial superior olive）接收來自兩側後腹側耳蝸神經核（posterior ventral cochlear nucleus）的輸入並傳至同側的下丘（inferior colliculus）",
     "外側上橄欖核（lateral superior olive）傳遞至兩側的下丘（inferior colliculus）"
    ],
    "a": 2,
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud1'] = {
     "下丘（inferior colliculus）",
     "內側上橄欖核（medial superior olive, MSO）",
     "外側上橄欖核（lateral superior olive, LSO）",
-    "內側上橄欖核（medial superior olive, MSO）與外側上橄欖核（lateral superior olive,LSO）"
+    "內側上橄欖核（medial superior olive, MSO）與外側上橄欖核（lateral superior olive, LSO）"
    ],
    "a": 2,
    "exp": "✅ (C) 外側上橄欖核（LSO）比較同側耳的興奮性輸入與對側耳經斜方體內核傳來的抑制性輸入，藉此編碼雙耳音強差。\n❌ (A) 下丘會整合雙耳定位資訊，但音強差的典型腦幹比較迴路已在LSO形成。\n❌ (B) 內側上橄欖核（MSO）主要比較兩耳訊息的到達時間。\n❌ (D) 兩核都參與定位，但題目限定音強差，應對應到LSO。\n📚 出處：雙耳聽覺生理「雙耳音強差與外側上橄欖核」"

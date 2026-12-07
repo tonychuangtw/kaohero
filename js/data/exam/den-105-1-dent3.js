@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "牙髓隨著年齡的增長會發生形態變化（morphologic changes）與生理變化（physiologicchanges）。有關形態變化的敘述，下列何者錯誤？",
+   "q": "牙髓隨著年齡的增長會發生形態變化（morphologic changes）與生理變化（physiologic changes）。有關形態變化的敘述，下列何者錯誤？",
    "o": [
     "隨著年齡增加，牙髓腔的體積會因為二級、三級牙本質（secondary and tertiary dentin）沉積而減少",
     "大臼齒牙髓腔中的牙本質沉積在頂端（roof）與底部（floor）比頰舌側或近遠心側少",
@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent3'] = {
    "q": "下列有關牙齒外傷之敘述何者錯誤？",
    "o": [
     "以偏移角度來做根尖片X光照射，有助於判別牙根的內吸收或外吸收",
-    "發炎性牙根外吸收（external inflammatory root resorption）常伴隨齒槽骨的吸收（boneresorption）",
+    "發炎性牙根外吸收（external inflammatory root resorption）常伴隨齒槽骨的吸收（bone resorption）",
     "當牙髓產生轉移性鈣化（calcific metamorphosis）時，大部分之牙髓通常已壞死，要儘快進行根管治療",
     "牙根發生外吸收的機會比發生牙根內吸收高"
    ],
@@ -234,7 +234,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent3'] = {
     "根管銼針的橫切面為三角形，根管鑽針的橫切面為正方形",
     "根管銼針為不銹鋼材質，根管鑽針則為碳鋼材質",
     "每單位的長度中，根管銼針的切削刃比根管鑽針多",
-    "根管銼針只能使用銼修動作（filing action），根管鑽針只能使用鑽修動作（reamingaction）"
+    "根管銼針只能使用銼修動作（filing action），根管鑽針只能使用鑽修動作（reaming action）"
    ],
    "a": 2,
    "exp": "✅ (C) 銼針每單位長度上的切削刃數目多於鑽針，因此適合以提拉的銼修動作刮削管壁；鑽針刃數少、螺距長，適合旋轉推進。\n❌ (A) 橫斷面恰好相反：K 型銼針多為正方形，鑽針為三角形。\n❌ (B) 兩者材質相同，早期為碳鋼、現多為不銹鋼或鎳鈦。\n❌ (D) 銼針也可做旋轉動作，鑽針同樣能提拉，並非只能單一動作。\n📚 出處：Cohen's Pathways of the Pulp，根管器械章節"
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "相較於汞齊，後牙複合樹脂之彈性模數（modulus of elasticity）與彈性變形量（elasticdeformation）之敘述，下列何者正確？",
+   "q": "相較於汞齊，後牙複合樹脂之彈性模數（modulus of elasticity）與彈性變形量（elastic deformation）之敘述，下列何者正確？",
    "o": [
     "具較低的彈性模數，因此彈性變形量較高",
     "具較低的彈性模數，因此彈性變形量較低",
@@ -962,7 +962,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent3'] = {
    "q": "下列關於骨手術（osseous surgery）的敘述何者錯誤？",
    "o": [
     "逆結構（reverse architecture）是因為喪失齒間骨質（interdental bone）而形成的",
-    "骨切除手術（osseous resective surgery）是最可期待的牙周囊袋減少（pocketreduction）的技術",
+    "骨切除手術（osseous resective surgery）是最可期待的牙周囊袋減少（pocket reduction）的技術",
     "一骨壁骨缺損（one-wall bony defect）以骨切除手術為最佳選擇",
     "骨成形術（osteoplasty）需去除牙齒支持骨（tooth-supporting bone）"
    ],
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "藉生物性的改變牙根表面（biomodification of root surface）以促進產生新附連（newattachment），下列敘述何者錯誤？",
+   "q": "藉生物性的改變牙根表面（biomodification of root surface）以促進產生新附連（new attachment），下列敘述何者錯誤？",
    "o": [
     "檸檬酸（citric acid）在狗與人類的研究皆有相同的良好效果",
     "纖維黏連蛋白（fibronectin）可以在牙根上形成新附連",
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "有關植體和固定補綴物存活率的影響敘述，下列何者正確？①粗糙面的植體（rough implantsurface）存活率高 ② 機械面的植體（machined implant）存活率高 ③植入在移植後的骨（grafted bone）區域的植體存活率高 ④植牙數目多存活率高 ⑤植牙分布均衡存活率高",
+   "q": "有關植體和固定補綴物存活率的影響敘述，下列何者正確？①粗糙面的植體（rough implant surface）存活率高 ② 機械面的植體（machined implant）存活率高 ③植入在移植後的骨（grafted bone）區域的植體存活率高 ④植牙數目多存活率高 ⑤植牙分布均衡存活率高",
    "o": [
     "①②③",
     "①④⑤",

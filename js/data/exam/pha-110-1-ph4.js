@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "依據 ICH（International Conference on Harmonization），新藥送審時，至少需有幾個月的long-term stabilitytesting資料？",
+   "q": "依據 ICH（International Conference on Harmonization），新藥送審時，至少需有幾個月的long-term stability testing資料？",
    "o": [
     "3",
     "6",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "王女士，60公斤，將開始dopamine IV infusion治療，使用premixed dopamine 400 mg/250 mL加上dopamineinjection 200 mg/amp 兩支，以5 μg/kg/min開始；下列輸注速度何者正確？",
+   "q": "王女士，60公斤，將開始dopamine IV infusion治療，使用premixed dopamine 400 mg/250 mL加上dopamine injection 200 mg/amp 兩支，以5 μg/kg/min開始；下列輸注速度何者正確？",
    "o": [
     "5.6 mL/hr",
     "3 mL/hr",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "有關endometriosis治療藥品gonadotropin-releasing hormone agonist，下列選項何者正確？①goserelin（Zoladex®）SC 3.6 mg/month ②goserelin（Zoladex®）IM 10.8 mg/every 3 months③goserelin（Zoladex®）SC 10.8 mg/month ④leuprorelin depot（Lupron®）IM 3.75 mg/month ⑤leuprorelindepot（Lupron®）SC 11.25 mg/month ⑥leuprorelin depot（Lupron®）IM 3.75 mg/ every 3 months",
+   "q": "有關endometriosis治療藥品gonadotropin-releasing hormone agonist，下列選項何者正確？①goserelin（Zoladex®）SC 3.6 mg/month ②goserelin（Zoladex®）IM 10.8 mg/every 3 months③goserelin（Zoladex®）SC 10.8 mg/month ④leuprorelin depot（Lupron®）IM 3.75 mg/month ⑤leuprorelin depot（Lupron®）SC 11.25 mg/month ⑥leuprorelin depot（Lupron®）IM 3.75 mg/ every 3 months",
    "o": [
     "②⑤",
     "③⑤",

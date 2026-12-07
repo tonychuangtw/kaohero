@@ -674,7 +674,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b002'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, what caused the decline in the use of traditional windmills during the IndustrialRevolution?",
+   "q": "According to the passage, what caused the decline in the use of traditional windmills during the Industrial Revolution?",
    "o": [
     "The widespread occurrence of flooding.",
     "The creation of the first wind turbine.",
@@ -704,7 +704,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b002'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, what was the effect of the Oil Crisis of the 1970s on people’s perception of windenergy?",
+   "q": "According to the passage, what was the effect of the Oil Crisis of the 1970s on people’s perception of wind energy?",
    "o": [
     "It renewed enthusiasm for wind power as a renewable resource.",
     "It decreased popularity and acceptance of wind energy.",

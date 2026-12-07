@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['nut-115-1-nut5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "根據心血管疾病流行病學研究指出，下列那些選項用於預測心臟血管疾病的危險性相對較敏感？①Hip-circumference ②Body weight ③Waist circumference ④Sagittal abdominaldiameter（SAD） ⑤Knee-height",
+   "q": "根據心血管疾病流行病學研究指出，下列那些選項用於預測心臟血管疾病的危險性相對較敏感？①Hip-circumference ②Body weight ③Waist circumference ④Sagittal abdominal diameter（SAD） ⑤Knee-height",
    "o": [
     "①②",
     "③④",

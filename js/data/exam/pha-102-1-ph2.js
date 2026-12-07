@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "依Van Deemter equation，下列何者非UPLC（ultra-HPLC）減少帶加寬效應（bandbroadening）之項目？",
+   "q": "依Van Deemter equation，下列何者非UPLC（ultra-HPLC）減少帶加寬效應（band broadening）之項目？",
    "o": [
     "漩渦擴散（Eddy diffusion）",
     "縱向擴散（Longitudinal diffusion）",

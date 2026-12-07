@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "併用那兩類藥品最可能導致serotonin syndrome？①monoamine oxidase inhibitors（MAOI） ②selectiveserotonin reuptake inhibitors（SSRI） ③anticholinergics ④dopamine antagonists",
+   "q": "併用那兩類藥品最可能導致serotonin syndrome？①monoamine oxidase inhibitors（MAOI） ②selective serotonin reuptake inhibitors（SSRI） ③anticholinergics ④dopamine antagonists",
    "o": [
     "①②",
     "①③",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "王先生67歲，75公斤，無藥物過敏史，口服藥慢性處方箋如下：metformin 500 mg BID；omeprazole 20 mgQD；atorvastatin 20 mg QD；amlodipine 5 mg QD。新增處方ledipasvir 90 mg/sofosbuvir 400 mg（Harvoni®）QD PO。下列敘述何者正確？",
+   "q": "王先生67歲，75公斤，無藥物過敏史，口服藥慢性處方箋如下：metformin 500 mg BID；omeprazole 20 mg QD；atorvastatin 20 mg QD；amlodipine 5 mg QD。新增處方ledipasvir 90 mg/sofosbuvir 400 mg（Harvoni®）QD PO。下列敘述何者正確？",
    "o": [
     "此處方無疑義，可進行調劑",
     "此處方有重複用藥問題",

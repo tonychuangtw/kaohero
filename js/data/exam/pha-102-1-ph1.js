@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物最適合用於促進胎兒肺部成熟，以預防早產嬰兒呼吸窘迫症候群（respiratorydistress syndrome）之問題？",
+   "q": "下列何種藥物最適合用於促進胎兒肺部成熟，以預防早產嬰兒呼吸窘迫症候群（respiratory distress syndrome）之問題？",
    "o": [
     "Hydrocortisone",
     "Prednisolone",
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於非核苷反轉錄酶抑制劑（nonnucleoside reverse transcriptase inhibitors;NNRTIs）？",
+   "q": "下列何者屬於非核苷反轉錄酶抑制劑（nonnucleoside reverse transcriptase inhibitors; NNRTIs）？",
    "o": [
     "",
     "",

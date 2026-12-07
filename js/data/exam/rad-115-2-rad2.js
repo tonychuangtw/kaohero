@@ -403,7 +403,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "核子醫學影像均勻性測試中，內在均勻性（intrinsic uniformity）與外在均勻性（extrinsicuniformity）之差異為何？",
+   "q": "核子醫學影像均勻性測試中，內在均勻性（intrinsic uniformity）與外在均勻性（extrinsic uniformity）之差異為何？",
    "o": [
     "是否校正時間漂移",
     "是否使用準直儀",
@@ -571,7 +571,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "關於水與脂肪的弛緩（relaxation），下列敘述何者正確？①水分子與脂肪分子中的氫原子其 Larmor 頻率一樣 ②脂肪較容易吸收及釋放能量給周遭晶格，因此具有較短的自旋晶格弛緩時間（spin-latticerelaxation） ③水分子有較高的固有能量（inherent energy）及較高的分子流動性（molecularmobility），因此較易發生自旋晶格弛緩 ④脂肪分子排列較為緊密，因此較易發生自旋－自旋交互作用（spin-spin interaction）",
+   "q": "關於水與脂肪的弛緩（relaxation），下列敘述何者正確？①水分子與脂肪分子中的氫原子其 Larmor 頻率一樣 ②脂肪較容易吸收及釋放能量給周遭晶格，因此具有較短的自旋晶格弛緩時間（spin-lattice relaxation） ③水分子有較高的固有能量（inherent energy）及較高的分子流動性（molecular mobility），因此較易發生自旋晶格弛緩 ④脂肪分子排列較為緊密，因此較易發生自旋－自旋交互作用（spin-spin interaction）",
    "o": [
     "僅①②",
     "僅②④",

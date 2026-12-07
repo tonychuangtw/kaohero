@@ -556,7 +556,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The past years have seen many ＿＿＿ in the telecommunications industry, such as the development of phonesthat can receive e-mail and images.",
+   "q": "The past years have seen many ＿＿＿ in the telecommunications industry, such as the development of phones that can receive e-mail and images.",
    "o": [
     "innovations",
     "invitations",
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "We decided to take our vacation during the winter this year ＿＿＿ we realized that we could save a lot of moneythat way.",
+   "q": "We decided to take our vacation during the winter this year ＿＿＿ we realized that we could save a lot of money that way.",
    "o": [
     "till",
     "then",
@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I have made a reservation for a suite overnight.Clerk: Yes, we have your reservation right here. Would you please fill out this ＿＿＿ form and show me your ID?",
+   "q": "Guest: I have made a reservation for a suite overnight. Clerk: Yes, we have your reservation right here. Would you please fill out this ＿＿＿ form and show me your ID?",
    "o": [
     "reimbursement",
     "registration",
@@ -724,7 +724,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan Mountain Tea and Red Sprout Mountain Tea are ＿＿＿ subspecies of the island. They were discovered inTaiwan in the 17th century.",
+   "q": "Taiwan Mountain Tea and Red Sprout Mountain Tea are ＿＿＿ subspecies of the island. They were discovered in Taiwan in the 17th century.",
    "o": [
     "inscribed",
     "indigenous",
@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Wild Formosa Sika deer became ＿＿＿ due to extensive hunting of the animal during the Dutch colonizationperiod.",
+   "q": "Wild Formosa Sika deer became ＿＿＿ due to extensive hunting of the animal during the Dutch colonization period.",
    "o": [
     "extinct",
     "excite",
@@ -808,7 +808,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Getting ＿＿＿ the city in a foreign country can be tricky as many locals don’t speak English or welcomeforeigners.",
+   "q": "Getting ＿＿＿ the city in a foreign country can be tricky as many locals don’t speak English or welcome foreigners.",
    "o": [
     "around",
     "up",
@@ -864,7 +864,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "The term rites of passage was introduced by the Flemish anthropologist Arnold van Gennep in 1090 to describe thethat make important transitions in people’s lives.",
+   "q": "The term rites of passage was introduced by the Flemish anthropologist Arnold van Gennep in 1090 to describe the that make important transitions in people’s lives.",
    "o": [
     "cemeteries",
     "certainties",
@@ -892,7 +892,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "One of the most important parts of these activities is for students to share the ＿＿＿ of a group discussion withthe rest of the class.",
+   "q": "One of the most important parts of these activities is for students to share the ＿＿＿ of a group discussion with the rest of the class.",
    "o": [
     "lowlights",
     "brightlights",
@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Client: Are there any direct flights to Paris?Clerk: No, you would have to ＿＿＿ in Amsterdam.",
+   "q": "Client: Are there any direct flights to Paris? Clerk: No, you would have to ＿＿＿ in Amsterdam.",
    "o": [
     "transfer",
     "transport",
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "on the board for more than two decades, the president knows all the details necessary to persuade the newmembers.",
+   "q": "on the board for more than two decades, the president knows all the details necessary to persuade the new members.",
    "o": [
     "Having served",
     "Serving",
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "the use of personal pronouns such as he or she, it can be used to refer to an entire idea or concept that iscomprehensive and complex.",
+   "q": "the use of personal pronouns such as he or she, it can be used to refer to an entire idea or concept that is comprehensive and complex.",
    "o": [
     "In order to",
     "In reference to",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "This sleek and sophisticated design might be ＿＿＿ to some of you who don’t believe in the aesthetics ofproducts.",
+   "q": "This sleek and sophisticated design might be ＿＿＿ to some of you who don’t believe in the aesthetics of products.",
    "o": [
     "an eye opener",
     "a can opener",

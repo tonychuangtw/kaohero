@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot4'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "針對思覺失調症患者提供全方位的復健服務，除了藥物治療，還應包含？①以跨理論模式（TranstheoreticalModel）瞭解個案改變的意願強度 ②積極社區治療（Assertive Community Treatment） ③社交技巧訓練④支持性就業",
+   "q": "針對思覺失調症患者提供全方位的復健服務，除了藥物治療，還應包含？①以跨理論模式（Transtheoretical Model）瞭解個案改變的意願強度 ②積極社區治療（Assertive Community Treatment） ③社交技巧訓練④支持性就業",
    "o": [
     "②③④",
     "①②④",

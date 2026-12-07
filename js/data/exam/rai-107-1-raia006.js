@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raia006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者包含在公司的財務預算？①資本預算（capital expenditures budget） ②預計資產負債表（budgetedbalance sheet） ③現金預算（cash budget）",
+   "q": "下列何者包含在公司的財務預算？①資本預算（capital expenditures budget） ②預計資產負債表（budgeted balance sheet） ③現金預算（cash budget）",
    "o": [
     "僅①",
     "僅①②",

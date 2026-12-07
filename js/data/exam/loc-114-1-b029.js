@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b029'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Tourists may enjoy a wine tasting and ＿＿＿ lunch at award-winning vineyards in New Zealand wherethe food is fresh and delicious.",
+   "q": "Tourists may enjoy a wine tasting and ＿＿＿ lunch at award-winning vineyards in New Zealand where the food is fresh and delicious.",
    "o": [
     "abusive",
     "distinct",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b029'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Obesity, which is caused by a poor diet and lack of exercise, reduces your life ＿＿＿ between 3 and 10years.",
+   "q": "Obesity, which is caused by a poor diet and lack of exercise, reduces your life ＿＿＿ between 3 and 10 years.",
    "o": [
     "expansion",
     "expiration",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b029'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Many employees in our institute work too many hours in a week; they work ＿＿＿ hours because theythink it is their duty.",
+   "q": "Many employees in our institute work too many hours in a week; they work ＿＿＿ hours because they think it is their duty.",
    "o": [
     "extreme",
     "external",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b029'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "The politician’s speech ＿＿＿ with voters’ expectations due to its emphasis on the rights of indigenouscommunities, which echoed the public’s major request.",
+   "q": "The politician’s speech ＿＿＿ with voters’ expectations due to its emphasis on the rights of indigenous communities, which echoed the public’s major request.",
    "o": [
     "recommended",
     "reincarnated",

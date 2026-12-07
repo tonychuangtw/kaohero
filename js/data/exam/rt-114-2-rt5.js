@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列那些指標可以用來評估休克病人的組織血液灌流或氧合程度？①血清乳酸濃度（serumlactate） ②動脈血氧飽和度（arterial O₂ saturation, SaO₂） ③混合靜脈血氧飽和度（mixed venous oxygen saturation, SvO₂） ④中心靜脈壓（central venous pressure, CVP）",
+   "q": "下列那些指標可以用來評估休克病人的組織血液灌流或氧合程度？①血清乳酸濃度（serum lactate） ②動脈血氧飽和度（arterial O₂ saturation, SaO₂） ③混合靜脈血氧飽和度（mixed venous oxygen saturation, SvO₂） ④中心靜脈壓（central venous pressure, CVP）",
    "o": [
     "僅①③",
     "僅②④",
@@ -908,7 +908,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "有關小兒嚴重呼吸窘迫症候群，欲將傳統模式呼吸器轉換為高頻振盪通氣（high-frequencyoscillatory ventilation, HFOV），初始設定下列何者最不恰當？",
+   "q": "有關小兒嚴重呼吸窘迫症候群，欲將傳統模式呼吸器轉換為高頻振盪通氣（high-frequency oscillatory ventilation, HFOV），初始設定下列何者最不恰當？",
    "o": [
     "bias flow 10～20 L/min",
     "mean airway pressure 3～45 cm H₂O",
@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "診斷呼吸器相關肺炎常用的3種檢驗方式，包含從氣管抽痰培養、使用有保護套的氣管刷（protected specimen brushing）、用支氣管鏡進行支氣管肺泡灌洗（bronchoalveolarlavage），下列敘述何者正確？",
+   "q": "診斷呼吸器相關肺炎常用的3種檢驗方式，包含從氣管抽痰培養、使用有保護套的氣管刷（protected specimen brushing）、用支氣管鏡進行支氣管肺泡灌洗（bronchoalveolar lavage），下列敘述何者正確？",
    "o": [
     "用支氣管鏡進行支氣管肺泡灌洗培養的敏感性（sensitivity）最好",
     "使用有保護套的氣管刷培養的專一性（specificity）最好",

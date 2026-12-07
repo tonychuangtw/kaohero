@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The traffic policewoman had Linda _____ while doing her speed patrols because Linda had driven too fast andviolated the traffic regulation.",
+   "q": "The traffic policewoman had Linda _____ while doing her speed patrols because Linda had driven too fast and violated the traffic regulation.",
    "o": [
     "broken in",
     "called off",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The police try very hard to find the evidence to convict the murderer. They _____ on the most likely suspect whocannot provide the alibi.",
+   "q": "The police try very hard to find the evidence to convict the murderer. They _____ on the most likely suspect who cannot provide the alibi.",
    "o": [
     "do a runner",
     "drop the hammer",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c008'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The woman who was riding a scooter refused to be investigated by the police. She was hence sent to the policestation in _____.",
+   "q": "The woman who was riding a scooter refused to be investigated by the police. She was hence sent to the police station in _____.",
    "o": [
     "handcuffs",
     "drones",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Tim commits _____ as he set fire to scooters that had parked outside the apartment, causing flame and heavysmoke inside the building that killed many people.",
+   "q": "Tim commits _____ as he set fire to scooters that had parked outside the apartment, causing flame and heavy smoke inside the building that killed many people.",
    "o": [
     "arson",
     "assault",
@@ -671,9 +671,9 @@ window.APP_EXAM_PAPERS['pol-112-1-c008'] = {
    "type": "single",
    "q": "Which of the following statements is NOT true?",
    "o": [
-    "Ponzi schemes only ask for investments, while pyramid schemes also require an entrance fee and/or purchaseof products.",
+    "Ponzi schemes only ask for investments, while pyramid schemes also require an entrance fee and/or purchase of products.",
     "Ponzi schemes only ask people to invest money, but pyramid schemes ask people to recruit new members.",
-    "All investors in a Ponzi scheme can become victims, but late comers to a pyramid scheme usually bear thehighest risk.",
+    "All investors in a Ponzi scheme can become victims, but late comers to a pyramid scheme usually bear the highest risk.",
     "Ponzi schemes yield higher profits than pyramid schemes."
    ],
    "psg": "Ponzi and pyramid schemes are both investment frauds. They both involve deceiving others by promising substantial income or returns on an investor’s initial investment. Unlike a regular investment, these schemes can offer consistent profits only as long as the number of investors continues to increase. Once the number tapers off, so does the money. But there are inherent differences between the two. The investment manager of a Ponzi scheme will promise you substantially higher returns than any traditional investment with little to no risk. Investment strategies are often too complicated to understand and you may not receive any financial documents. The “returns” actually come from the incoming funds contributed by later investors. Pyramid schemes similarly offer big returns for little investment capital. However, they require individuals to pay an entrance fee and/or purchase products/services in order to participate. These people are then required to bring in more people to the scheme. People at the top are paid the most, receiving a portion of the money that the new recruits contribute. Those at the bottom of the pyramid make little to nothing, especially when no new individuals are recruited.",

@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp3'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "2 歲前的學步兒使用的表達策略有那些？①快速連配（fast mapping） ②選擇性模仿（selectiveimitation） ③疑問詞句（interrogative utterance） ④語意促發（semantic bootstrapping） ⑤重複學習（repeated learning）",
+   "q": "2 歲前的學步兒使用的表達策略有那些？①快速連配（fast mapping） ②選擇性模仿（selective imitation） ③疑問詞句（interrogative utterance） ④語意促發（semantic bootstrapping） ⑤重複學習（repeated learning）",
    "o": [
     "僅②③",
     "①②③",

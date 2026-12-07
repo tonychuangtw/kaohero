@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何者符合語言學家 Noam Chomsky 和 Morris Hallé（1968）所提出的語音區辨特徵（distinctivefeatures）的相關論述？",
+   "q": "下列何者符合語言學家 Noam Chomsky 和 Morris Hallé（1968）所提出的語音區辨特徵（distinctive features）的相關論述？",
    "o": [
     "是一種二元特徵，例如音素可被分為鼻音或非鼻音",
     "是一種關於神經系統控制構音動作正確與否的論述",
@@ -228,7 +228,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "語言治療師記錄某位 4 歲兒童評估結果為：有構音錯誤不一致，發音時有搜尋試誤（groping），序列性動作速率（sequential motion rate, SMR）0.63 音節／秒，交替性動作速度（alternating motion rate,AMR）2.8 音節／秒。此兒童較少會發生下列何項情形？",
+   "q": "語言治療師記錄某位 4 歲兒童評估結果為：有構音錯誤不一致，發音時有搜尋試誤（groping），序列性動作速率（sequential motion rate, SMR）0.63 音節／秒，交替性動作速度（alternating motion rate, AMR）2.8 音節／秒。此兒童較少會發生下列何項情形？",
    "o": [
     "常省略聲母，且聲調、語調怪異、省略鼻韻",
     "正確仿說長語句有困難",

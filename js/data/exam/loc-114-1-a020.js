@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a020'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "考慮一個兩人賽局，參賽者 1 可以選取 U，C 及 D，而參賽者 2 可以選取 L，M 及 R。參賽者 1 及 2 所對應的報酬如下表，以下賽局中，有幾個純粹策略的奈許均衡解（pure-strategyNash equilibrium）？",
+   "q": "考慮一個兩人賽局，參賽者 1 可以選取 U，C 及 D，而參賽者 2 可以選取 L，M 及 R。參賽者 1 及 2 所對應的報酬如下表，以下賽局中，有幾個純粹策略的奈許均衡解（pure-strategy Nash equilibrium）？",
    "o": [
     "0個",
     "1個",

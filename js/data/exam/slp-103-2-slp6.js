@@ -885,7 +885,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "制 約 遊 戲 式 聽 力 檢 查 法 （ conditioned play audiometry, CPA ） 及 視 覺 回 饋 聽 力 檢 查 法 （ visualreinforcement audiometry），兩者比較，何者適用心理年齡較小孩童？",
+   "q": "制 約 遊 戲 式 聽 力 檢 查 法 （ conditioned play audiometry, CPA ） 及 視 覺 回 饋 聽 力 檢 查 法 （ visual reinforcement audiometry），兩者比較，何者適用心理年齡較小孩童？",
    "o": [
     "制約遊戲式聽力檢查法（conditioned play audiometry, CPA）",
     "視覺回饋聽力檢查法（visual reinforcement audiometry, VRA）",
@@ -927,7 +927,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Martin 與 Clark（1996）的研究顯示正常聽力發展之嬰幼兒對於聲場的最小反應音量（minimumresponse level）在出生幾個月後，對於語音（speech）反應音量，低於噪音（noisemakers）與顫音（warble tones）至少 20 分貝？",
+   "q": "Martin 與 Clark（1996）的研究顯示正常聽力發展之嬰幼兒對於聲場的最小反應音量（minimum response level）在出生幾個月後，對於語音（speech）反應音量，低於噪音（noisemakers）與顫音（warble tones）至少 20 分貝？",
    "o": [
     "0 到 4 個月",
     "4 到 6 個月",

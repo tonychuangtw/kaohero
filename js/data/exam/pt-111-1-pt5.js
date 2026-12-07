@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是下肢截肢患者因肢體疼痛而容易出現的姿勢？①髖屈曲（hip flexion） ②髖內收（hipadduction） ③髖外轉（external rotation） ④膝屈曲（knee flexion）",
+   "q": "下列那些是下肢截肢患者因肢體疼痛而容易出現的姿勢？①髖屈曲（hip flexion） ②髖內收（hip adduction） ③髖外轉（external rotation） ④膝屈曲（knee flexion）",
    "o": [
     "①②③",
     "②③④",

@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "與傳統的擴散張量造影（diffusion tensor imaging, DTI）比較，高角度解析度擴散造影（high angularresolution diffusion imaging, HARDI）技術具有之特色，下列何者錯誤？",
+   "q": "與傳統的擴散張量造影（diffusion tensor imaging, DTI）比較，高角度解析度擴散造影（high angular resolution diffusion imaging, HARDI）技術具有之特色，下列何者錯誤？",
    "o": [
     "最大擴散梯度磁場（diffusion gradient）強度較大",
     "擴散編碼（diffusion-encoding）方向與數目較多",

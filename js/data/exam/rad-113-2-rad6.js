@@ -286,8 +286,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "type": "single",
    "q": "有關核醫腦神經藥物的敘述，下列何者錯誤？",
    "o": [
-    "99mTc-TRODAT-1在腦內行特異性結合的部位為節前（pre-synaptic）神經元的多巴胺轉運體（dopaminetransporter）",
-    "123I-IBZM在腦內行特異性結合的部位為節後（post-synaptic）神經元的多巴胺受體（dopaminereceptor）",
+    "99mTc-TRODAT-1在腦內行特異性結合的部位為節前（pre-synaptic）神經元的多巴胺轉運體（dopamine transporter）",
+    "123I-IBZM在腦內行特異性結合的部位為節後（post-synaptic）神經元的多巴胺受體（dopamine receptor）",
     "18F-DOPA在腦內行特異性結合的部位為血清素轉運體（serotonin transporter）",
     "18F-norepinephrine在腦內行特異性結合的部位為囊泡單胺轉運體（vesicular monoamine transporter）"
    ],
@@ -624,10 +624,10 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "type": "single",
    "q": "神經內分泌腫瘤（neuroendocrine tumor, NET）患者的⁶⁸Ga-DOTATOC及¹⁸F-FDG PET/CT造影影像如下圖所示，下列診斷何者最為可能？",
    "o": [
-    "患處68Ga-DOTATOC PET/CT及18F-FDG PET/CT均未呈現放射活性增加，不建議使用peptide receptorradionuclide therapy",
-    "患處68Ga-DOTATOC PET/CT及18F-FDG PET/CT均呈現放射活性增加，可以使用peptide receptorradionuclide therapy",
-    "患處68Ga-DOTATOC PET/CT呈現放射活性增加，而18F-FDG PET/CT未呈現放射活性增加，可以使用peptidereceptor radionuclide therapy",
-    "患處68Ga-DOTATOC PET/CT及18F-FDG PET/CT均未呈現放射活性增加，可以使用peptide receptorradionuclide therapy"
+    "患處68Ga-DOTATOC PET/CT及18F-FDG PET/CT均未呈現放射活性增加，不建議使用peptide receptor radionuclide therapy",
+    "患處68Ga-DOTATOC PET/CT及18F-FDG PET/CT均呈現放射活性增加，可以使用peptide receptor radionuclide therapy",
+    "患處68Ga-DOTATOC PET/CT呈現放射活性增加，而18F-FDG PET/CT未呈現放射活性增加，可以使用peptide receptor radionuclide therapy",
+    "患處68Ga-DOTATOC PET/CT及18F-FDG PET/CT均未呈現放射活性增加，可以使用peptide receptor radionuclide therapy"
    ],
    "a": 2,
    "fig": "img/q/113090_309_66_44.webp",
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "人工髖關節（hip prosthetics）、牙科填充物（dental fillings）、化療人工血管（chemotherapyport）等植入物會在PET/CT影像中造成何種假影（artifacts）？",
+   "q": "人工髖關節（hip prosthetics）、牙科填充物（dental fillings）、化療人工血管（chemotherapy port）等植入物會在PET/CT影像中造成何種假影（artifacts）？",
    "o": [
     "truncation artifacts",
     "motion artifacts",

@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "單光子斷層心肌灌注掃描（SPECT MPI）的影像分析軟體常會將左心室的心肌區分為17或20個節段，分別與三條主要的冠狀動脈對應，以下各節段中那些是對應到右冠狀動脈？①basal inferior ②basal anterior ③mid anterolateral ④basal anteroseptal ⑤basalinferoseptal",
+   "q": "單光子斷層心肌灌注掃描（SPECT MPI）的影像分析軟體常會將左心室的心肌區分為17或20個節段，分別與三條主要的冠狀動脈對應，以下各節段中那些是對應到右冠狀動脈？①basal inferior ②basal anterior ③mid anterolateral ④basal anteroseptal ⑤basal inferoseptal",
    "o": [
     "①⑤",
     "②③",
@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "正子造影中，射出性影像（emission scan）乘上衰減校正因子（attenuation correctionfactor）即可完成衰減校正，試問衰減校正因子公式為下列何者？（T為transmission scan，B為blank scan）",
+   "q": "正子造影中，射出性影像（emission scan）乘上衰減校正因子（attenuation correction factor）即可完成衰減校正，試問衰減校正因子公式為下列何者？（T為transmission scan，B為blank scan）",
    "o": [
     "B/T",
     "T/B",
@@ -968,7 +968,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "加馬造影儀（gamma camera）進行SPECT取像時，相較於平行孔準直儀（parallel holecollimator），扇形準直儀（fan-beam collimator）具有下列何種特性？",
+   "q": "加馬造影儀（gamma camera）進行SPECT取像時，相較於平行孔準直儀（parallel hole collimator），扇形準直儀（fan-beam collimator）具有下列何種特性？",
    "o": [
     "靈敏度較好，空間解析度較差",
     "靈敏度較差，空間解析度較好",

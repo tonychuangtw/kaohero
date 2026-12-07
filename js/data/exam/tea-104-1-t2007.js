@@ -304,7 +304,7 @@ window.APP_EXAM_PAPERS['tea-104-1-t2007'] = {
     "作品取樣系統評量(Work Sampling System)",
     "貝萊嬰兒發展量表(Bayley Scales of Infant Development)",
     "幼兒氣質量表(Temperament Assessment Battery for Children, TABC)",
-    "魏氏兒童智力量表─修訂版(Wechsler Preschool and Primary Scale ofIntelligence-revised, WPPSI-R)"
+    "魏氏兒童智力量表─修訂版(Wechsler Preschool and Primary Scale of Intelligence-revised, WPPSI-R)"
    ],
    "a": 0,
    "exp": "✅ (A) 作品取樣系統是以觀察、作品與發展檢核為主的真實性評量系統，不屬標準化測驗。\n❌ (B) 貝萊嬰兒發展量表是標準化的發展測驗。\n❌ (C) 幼兒氣質量表為標準化量表。\n❌ (D) 魏氏幼兒智力量表是典型的標準化測驗。\n📚 出處：幼兒評量工具的類型"

@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "當聽障成人在對話中遇有語音辨認困難時，可採用促進性溝通策略（facilitative communicationstrategies），下列敘述何者最正確？",
+   "q": "當聽障成人在對話中遇有語音辨認困難時，可採用促進性溝通策略（facilitative communication strategies），下列敘述何者最正確？",
    "o": [
     "建構策略（constructive strategies）用於改善聽障者言語辨認技巧",
     "修復策略（repair strategies）用於改善溝通情境",

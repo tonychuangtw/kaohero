@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "某國小實施多喝牛奶長高高計畫，下面策略何者屬於PRECEDE-PROCEED的增強因素（reinforcingfactor）？",
+   "q": "某國小實施多喝牛奶長高高計畫，下面策略何者屬於PRECEDE-PROCEED的增強因素（reinforcing factor）？",
    "o": [
     "牛奶試喝活動",
     "牛奶與健康畫畫比賽",

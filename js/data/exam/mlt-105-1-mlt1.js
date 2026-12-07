@@ -374,10 +374,10 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt1'] = {
    "type": "single",
    "q": "在以流量計測量混合型肺部疾病（mixed pulmonary disease）患者之肺功能時，最可能發生下列何種狀況？",
    "o": [
-    "最大呼氣流速（peak expiratory flow rate, PEFR）接近正常值，但用力肺活量（forcedvital capacity, FVC）低於預測值的 80%",
+    "最大呼氣流速（peak expiratory flow rate, PEFR）接近正常值，但用力肺活量（forced vital capacity, FVC）低於預測值的 80%",
     "最大呼氣流速（peak expiratory flow rate, PEFR）低於預測值的 80%，但用力肺活量（forced vital capacity, FVC）接近正常值",
-    "最大呼氣流速（peak expiratory flow rate, PEFR）與用力肺活量（forced vital capacity,FVC）皆低於預測值的80%",
-    "最大呼氣流速（peak expiratory flow rate, PEFR）與用力肺活量（forced vital capacity,FVC）皆接近正常值"
+    "最大呼氣流速（peak expiratory flow rate, PEFR）與用力肺活量（forced vital capacity, FVC）皆低於預測值的80%",
+    "最大呼氣流速（peak expiratory flow rate, PEFR）與用力肺活量（forced vital capacity, FVC）皆接近正常值"
    ],
    "a": 2,
    "exp": "✅ (C) 混合型肺疾病同時具阻塞性與限制性成分：阻塞使呼氣流速下降（PEFR 低於預測值 80%），限制使肺容積縮小（FVC 亦低於預測值 80%），故兩項同時偏低。\n❌ (A) 流速接近正常而僅 FVC 下降，是單純限制型（如肺纖維化、胸廓變形）的表現。\n❌ (B) 流速下降而 FVC 接近正常，是單純阻塞型（如氣喘、早期慢性阻塞性肺病）的表現。\n❌ (D) 兩者皆接近正常代表肺功能正常，不符合任何肺部疾病的判讀。\n📚 出處：臨床生理學－肺功能檢查，阻塞性／限制性／混合型通氣障礙之判讀"
@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt1'] = {
     "RB腫瘤抑制基因之先天性突變之遺傳模式為體染色體顯性（autosomal dominant）",
     "Li-Fraumeni症候群是p53腫瘤抑制基因之先天性突變造成",
     "Li-Fraumeni症候群其遺傳模式為體染色體顯性（autosomal dominant）",
-    "乳癌有關之BRCA1與BRCA2家族性基因突變，其遺傳模式為體染色體隱性（autosomalrecessive）"
+    "乳癌有關之BRCA1與BRCA2家族性基因突變，其遺傳模式為體染色體隱性（autosomal recessive）"
    ],
    "a": 3,
    "exp": "✅ (D) BRCA1 與 BRCA2 突變引起的家族性乳癌／卵巢癌症候群屬體染色體顯性遺傳，故「體染色體隱性」的敘述錯誤。\n❌ (A) 遺傳性視網膜母細胞瘤為 RB 基因先天性突變，遺傳模式為體染色體顯性，敘述正確。\n❌ (B) Li-Fraumeni 症候群為 TP53 基因種系突變造成，已於敘述中正確說明。\n❌ (C) Li-Fraumeni 症候群為體染色體顯性遺傳，敘述正確。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease，癌症傾向症候群（RB、TP53、BRCA）章節"

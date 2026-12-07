@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "在斜視的情況下，患者視物時常會以異常的頭部姿勢來適應，稱為斜視的運動適應（motor adaptation tostrabismus），下列有關斜視的運動適應之敘述何者錯誤？",
+   "q": "在斜視的情況下，患者視物時常會以異常的頭部姿勢來適應，稱為斜視的運動適應（motor adaptation to strabismus），下列有關斜視的運動適應之敘述何者錯誤？",
    "o": [
     "若使眼球向右看的肌肉其中之一麻痺了（例如右眼外直肌麻痺），患者臉部將轉向左側視物",
     "若雙眼任何一提升肌（elevator muscle）無力，患者下巴將抬高視物",
@@ -311,7 +311,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "虹彩血管血液供應主要來自那幾條血管？①中心網膜動脈（central retinal artery） ②短後睫狀動脈（shortposterior ciliary artery） ③長後睫狀動脈（long posterior ciliary artery） ④前睫狀動脈（anterior ciliary artery）",
+   "q": "虹彩血管血液供應主要來自那幾條血管？①中心網膜動脈（central retinal artery） ②短後睫狀動脈（short posterior ciliary artery） ③長後睫狀動脈（long posterior ciliary artery） ④前睫狀動脈（anterior ciliary artery）",
    "o": [
     "①④",
     "②③",

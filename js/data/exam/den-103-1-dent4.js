@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "一般成年人萎縮的齒槽骨在放入骨牽引裝置（distraction device）後，其延遲期（latencyperiod）通常約為幾天？",
+   "q": "一般成年人萎縮的齒槽骨在放入骨牽引裝置（distraction device）後，其延遲期（latency period）通常約為幾天？",
    "o": [
     "少於2天",
     "4～7天",

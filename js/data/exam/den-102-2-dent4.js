@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "19歲之女性因對自己顏面外觀不喜歡，經醫師診斷有 anterior open bite 及 lipincompetency, gummy smile, Angle's class II, mandibular high angle，下巴後縮，經過術前齒列矯正，下列何種手術矯正較為適合？",
+   "q": "19歲之女性因對自己顏面外觀不喜歡，經醫師診斷有 anterior open bite 及 lip incompetency, gummy smile, Angle's class II, mandibular high angle，下巴後縮，經過術前齒列矯正，下列何種手術矯正較為適合？",
    "o": [
     "maxillary anterior osteotomy",
     "bilateral maxillary posterior osteotomy",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列那些骨折最容易發生骨折後鼻淚管堵塞？①LeFort I fracture ②LeFort II fracture ③LeFortIII fracture ④nasoorbital-ethmoid complex fracture ⑤pure blow-out fracture",
+   "q": "下列那些骨折最容易發生骨折後鼻淚管堵塞？①LeFort I fracture ②LeFort II fracture ③LeFort III fracture ④nasoorbital-ethmoid complex fracture ⑤pure blow-out fracture",
    "o": [
     "①④",
     "②③",
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "一男性腭裂患者經手術修復腭裂後，再因上顎發育不全（maxillary hypoplasia）施行上顎前移（maxillary advancement）手術，但術後發現有咽腭帆關閉不全（velopharyngealinsufficiency）之現象，應觀察至少多久再評估是否須後續矯治手術？",
+   "q": "一男性腭裂患者經手術修復腭裂後，再因上顎發育不全（maxillary hypoplasia）施行上顎前移（maxillary advancement）手術，但術後發現有咽腭帆關閉不全（velopharyngeal insufficiency）之現象，應觀察至少多久再評估是否須後續矯治手術？",
    "o": [
     "2個月",
     "4個月",

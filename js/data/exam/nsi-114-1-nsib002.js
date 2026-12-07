@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "People with higher education are normally more ＿＿＿ in their work than those without a similarbackground.",
+   "q": "People with higher education are normally more ＿＿＿ in their work than those without a similar background.",
    "o": [
     "disabled",
     "ridiculous",

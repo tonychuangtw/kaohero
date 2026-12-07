@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "周先生70歲，BMI 22 kg/m²，eGFR 30 mL/min，罹患腎細胞癌第四期肝轉移，長期服用oxycodone extendedrelease tablet 40 mg Q12H。今入院治療gastric ulcer，醫師希望可轉換為morphine IV PCA，依序回答下列3題。下列PCA處方之basal rate 為若干mg/hour最適當？（已知on demand dose=1 mg，lockout interval=10 minutes；oral oxycodone 15～20 mg=oral morphine 30 mg=IV morphine 10 mg）",
+   "q": "周先生70歲，BMI 22 kg/m²，eGFR 30 mL/min，罹患腎細胞癌第四期肝轉移，長期服用oxycodone extended release tablet 40 mg Q12H。今入院治療gastric ulcer，醫師希望可轉換為morphine IV PCA，依序回答下列3題。下列PCA處方之basal rate 為若干mg/hour最適當？（已知on demand dose=1 mg，lockout interval=10 minutes；oral oxycodone 15～20 mg=oral morphine 30 mg=IV morphine 10 mg）",
    "o": [
     "不須使用basal",
     "1",
@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "陳先生180公分，70公斤，開始unfractionated heparin治療。loading dose 80 U/kg，maintenance dose 18U/kg/hr，若heparin規格為25,000 U/vial，第一天至少需要幾個vial？",
+   "q": "陳先生180公分，70公斤，開始unfractionated heparin治療。loading dose 80 U/kg，maintenance dose 18 U/kg/hr，若heparin規格為25,000 U/vial，第一天至少需要幾個vial？",
    "o": [
     "1",
     "2",

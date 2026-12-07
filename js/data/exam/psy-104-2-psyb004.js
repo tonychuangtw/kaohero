@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['psy-104-2-psyb004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "較為普遍的兒童期障礙症經常被分為外化行為障礙（externalizing disorder）與內化行為障礙（internalizingdisorder），下列何者較不屬於內化行為障礙？",
+   "q": "較為普遍的兒童期障礙症經常被分為外化行為障礙（externalizing disorder）與內化行為障礙（internalizing disorder），下列何者較不屬於內化行為障礙？",
    "o": [
     "社會退縮",
     "不服從",

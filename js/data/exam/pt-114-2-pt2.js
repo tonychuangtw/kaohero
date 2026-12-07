@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt2'] = {
    "type": "single",
    "q": "有關實證醫學及實證物理治療學，下列敘述何者正確？",
    "o": [
-    "實證醫學概念用於醫療教育的推廣，最早的一本教科書「Evidence-based Medicine: How toPractice and Teach EBM」是由考科藍協作網（Cochrane Collaboration）所出版",
+    "實證醫學概念用於醫療教育的推廣，最早的一本教科書「Evidence-based Medicine: How to Practice and Teach EBM」是由考科藍協作網（Cochrane Collaboration）所出版",
     "因應實證醫學的興起，英國的考科藍協作網（Cochrane Collaboration）於1993年正式成立，主要提供各種定期更新的臨床指引資料",
     "澳洲物理治療學會於1999年建立的皮卓實證資料庫（PEDro），初期主要提供物理治療師們高品質的隨機分組臨床實驗療效研究成果，近期也有系統性文獻回顧和臨床指引等資料",
     "美國的健康與臨床卓越機構（National Institute for Health & Clinical Excellence）的網站主要提供高品質的系統性文獻回顧和統合分析類型文章"
@@ -817,10 +817,10 @@ window.APP_EXAM_PAPERS['pt-114-2-pt2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "針對一個診斷／測量工具要制定一個測量結果的分界點（cutting point），以判斷測量結果為陽性或陰性時，常利用接收者操作特徵曲線（receiver operating characteristic curve, ROCcurve）。如下圖所示，構成該曲線圖形的X軸和Y軸分別為何？",
+   "q": "針對一個診斷／測量工具要制定一個測量結果的分界點（cutting point），以判斷測量結果為陽性或陰性時，常利用接收者操作特徵曲線（receiver operating characteristic curve, ROC curve）。如下圖所示，構成該曲線圖形的X軸和Y軸分別為何？",
    "o": [
-    "X軸為陽性概似比（positive likelihood ratio）、Y軸為陰性概似比（negative likelihoodratio）",
-    "X軸為陽性預測值（positive predictive value）、Y軸為陰性預測值（negative predictivevalue）",
+    "X軸為陽性概似比（positive likelihood ratio）、Y軸為陰性概似比（negative likelihood ratio）",
+    "X軸為陽性預測值（positive predictive value）、Y軸為陰性預測值（negative predictive value）",
     "X軸為1-敏感度（sensitivity）、Y軸為特異度（specificity）",
     "X軸為1-特異度（specificity）、Y軸為敏感度（sensitivity）"
    ],
@@ -906,8 +906,8 @@ window.APP_EXAM_PAPERS['pt-114-2-pt2'] = {
    "o": [
     "診斷為心房撲動併 2︰1心室傳導，應給與乙型阻斷劑（β-adrenergic blocker）",
     "診斷為病竇症候群（sick sinus syndrome），應給與置放永久性心臟節律器",
-    "診斷為WPW症候群（Wolff-Parkinson-White syndrome），應給與鈣離子阻斷劑（calcium channelblocker）",
-    "診斷為第三度房室傳導阻滯（third degree AV block），應給與乙型興奮劑（β-adrenergicagonist）"
+    "診斷為WPW症候群（Wolff-Parkinson-White syndrome），應給與鈣離子阻斷劑（calcium channel blocker）",
+    "診斷為第三度房室傳導阻滯（third degree AV block），應給與乙型興奮劑（β-adrenergic agonist）"
    ],
    "a": 1,
    "fig": "img/q/114090_311_0705_64.webp"

@@ -61,9 +61,9 @@ window.APP_EXAM_PAPERS['den-104-1-dent3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "有關使用水動力機制（hydrodynamic mechanism）來解釋牙本質敏感（sensitivity ofdentin），下列敘述何者正確？",
+   "q": "有關使用水動力機制（hydrodynamic mechanism）來解釋牙本質敏感（sensitivity of dentin），下列敘述何者正確？",
    "o": [
-    "牙本質敏感的疼痛主要是因為牙本質小管內液體流動而刺激位在拉士克神經叢（plexus ofRaschkow）的感覺神經",
+    "牙本質敏感的疼痛主要是因為牙本質小管內液體流動而刺激位在拉士克神經叢（plexus of Raschkow）的感覺神經",
     "比起牙本質小管內的液體往內移動，牙本質小管內的液體往外移動會引起較強烈的神經反應",
     "熱刺激會造成牙本質小管的液體往外移動",
     "吹風（blast of air）刺激會造成牙本質小管外的液體往內移動"
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent3'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細胞的表面會出現RANK（receptor activator of NF-κB），可與RANKL（receptoractivator of NF-κB ligand）結合？",
+   "q": "下列何種細胞的表面會出現RANK（receptor activator of NF-κB），可與RANKL（receptor activator of NF-κB ligand）結合？",
    "o": [
     "造纖維細胞",
     "破骨細胞",
@@ -920,7 +920,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent3'] = {
     "PDGF是液態，臨床上使用顯示可以刺激牙周傷口癒合（牙周韌帶與骨形成）的功能",
     "PDGF是一種polypeptide hormone的growth factor",
     "Nevin 2005的研究顯示，PDGF的濃度越高（1 mg/ml＞0.3 mg/ml），它在骨缺損再生的效果越好",
-    "Nevin 2005在牙周再生的研究，比較PDGF混合β-TCP與β-TCP單獨使用在clinicalattachment gain上，兩者效果相同"
+    "Nevin 2005在牙周再生的研究，比較PDGF混合β-TCP與β-TCP單獨使用在clinical attachment gain上，兩者效果相同"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此。Nevins 2005 年的研究顯示濃度 0.3 mg/ml 的效果反而優於 1.0 mg/ml，並非濃度愈高愈好。\n❌ (A) 正確。PDGF 為液態製劑，可刺激牙周韌帶與骨的再生。\n❌ (B) 正確。它屬多胜肽類生長因子。\n❌ (D) 正確。該研究中臨床附連增加量兩組相近，差異主要在骨填充。\n📚 出處：Nevins et al., 2005；Carranza 牙周病學"

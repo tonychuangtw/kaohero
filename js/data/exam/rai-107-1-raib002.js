@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "The number of moviegoers dropped ＿＿＿ after the negative comments by the film critic appeared in thenewspapers.",
+   "q": "The number of moviegoers dropped ＿＿＿ after the negative comments by the film critic appeared in the newspapers.",
    "o": [
     "generously",
     "reliably",
@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Doing your ＿＿＿ to find out as much as you can about the company you would like to work for can help youdo well at the job interview.",
+   "q": "Doing your ＿＿＿ to find out as much as you can about the company you would like to work for can help you do well at the job interview.",
    "o": [
     "construction",
     "measurement",
@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following beliefs is a key obstacle to women’s participation in sports inAfghanistan?",
+   "q": "According to the passage, which of the following beliefs is a key obstacle to women’s participation in sports in Afghanistan?",
    "o": [
     "Regular exercise must be done indoors.",
     "Exercising can do harm to a woman’s health.",
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following is one of the rules given by experts on Islam for women in Afghanistan when theyexercise?",
+   "q": "Which of the following is one of the rules given by experts on Islam for women in Afghanistan when they exercise?",
    "o": [
     "Making sure that they do not spend money.",
     "Considering family needs as the most important.",

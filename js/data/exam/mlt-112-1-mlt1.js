@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt1'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "成人的神經受傷造成肌肉失去神經支配，大約需經多久時間肌電圖檢查會出現肌纖維震顫電位（fibrillationpotentials）？",
+   "q": "成人的神經受傷造成肌肉失去神經支配，大約需經多久時間肌電圖檢查會出現肌纖維震顫電位（fibrillation potentials）？",
    "o": [
     "1 小時",
     "24 小時",
@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "以下何種病灶在病理變化上最常出現粉紅色的網狀物（eosinophilic meshwork）或無定形之凝塊（amorphouscoagulum）？",
+   "q": "以下何種病灶在病理變化上最常出現粉紅色的網狀物（eosinophilic meshwork）或無定形之凝塊（amorphous coagulum）？",
    "o": [
     "纖維蛋白性炎症（fibrinous inflammation）",
     "化膿性炎症（purulent inflammation）",

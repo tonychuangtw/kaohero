@@ -191,7 +191,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c011'] = {
    "o": [
     "「增加警察的責任心與成就感」是社區警政的四大工作要項之一",
     "「CAMPS」係學者 Bayley 參考日本警政制度後，提出之社區警政操作性定義",
-    "CAMPS 係由諮詢（Consultation）、分析（Analysis）、動員（Mobilization）、問題解決（ProblemSolving）等單字的第 1 個字母縮寫而成",
+    "CAMPS 係由諮詢（Consultation）、分析（Analysis）、動員（Mobilization）、問題解決（Problem Solving）等單字的第 1 個字母縮寫而成",
     "社區警政將巡邏活動重組成預警式巡邏，亦即機動巡邏、刑警與社區警察巡邏勤務等的重組與合作"
    ],
    "a": 2,

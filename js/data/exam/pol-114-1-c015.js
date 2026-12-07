@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "The ＿＿＿ , as the backbone of the ship, provides structural support and helps the vessel maintain balance in roughseas.",
+   "q": "The ＿＿＿ , as the backbone of the ship, provides structural support and helps the vessel maintain balance in rough seas.",
    "o": [
     "deck",
     "hull",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "When arriving at a maritime collision, coast guards must first ＿＿＿ the area to prevent further accidentsinvolving people and nearby vessels.",
+   "q": "When arriving at a maritime collision, coast guards must first ＿＿＿ the area to prevent further accidents involving people and nearby vessels.",
    "o": [
     "disturb",
     "leave",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "As part of their resource ＿＿＿ duties, they work to combat illegitimate fishing and overfishing in order toprotect marine biodiversity.",
+   "q": "As part of their resource ＿＿＿ duties, they work to combat illegitimate fishing and overfishing in order to protect marine biodiversity.",
    "o": [
     "allocation",
     "conservation",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "To make an approaching ship realize a serious problem, the officer warns it by saying, “You are runningdanger.”",
+   "q": "To make an approaching ship realize a serious problem, the officer warns it by saying, “You are running danger.”",
    "o": [
     "with",
     "away",

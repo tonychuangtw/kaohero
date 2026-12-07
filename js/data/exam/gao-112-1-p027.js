@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p027'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "關於Windows Threads、POSIX Threads（Pthreads）以及Java Threads三種常用的執行緒程式庫（ThreadLibrary），下列何者正確？",
+   "q": "關於Windows Threads、POSIX Threads（Pthreads）以及Java Threads三種常用的執行緒程式庫（Thread Library），下列何者正確？",
    "o": [
     "Pthreads可以在使用者層次（User-level）或核心層次（Kernel）執行",
     "Java Threads只可以在核心層次（Kernel）執行",

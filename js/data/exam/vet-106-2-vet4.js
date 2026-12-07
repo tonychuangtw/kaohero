@@ -1019,7 +1019,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "犬的關節軟骨（articular cartilage）共可分為四層，下列何項具有將關節軟骨固定於軟骨下骨（subchondralbone）的功用？",
+   "q": "犬的關節軟骨（articular cartilage）共可分為四層，下列何項具有將關節軟骨固定於軟骨下骨（subchondral bone）的功用？",
    "o": [
     "表面層（superficial zone）",
     "過渡層（transitional zone）",

@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['nur-113-2-nur2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "王女士乳癌，行右側乳房切除術，今抽血鉀離子：3.0 mEq/L，醫師開立 0.9% N/S 500 mL +15% KCL 15 mEqIVD Keep 10 hrs stat.。將使用精密輸液套管（microdrip set）滴注，下列措施何者正確？",
+   "q": "王女士乳癌，行右側乳房切除術，今抽血鉀離子：3.0 mEq/L，醫師開立 0.9% N/S 500 mL +15% KCL 15 mEq IVD Keep 10 hrs stat.。將使用精密輸液套管（microdrip set）滴注，下列措施何者正確？",
    "o": [
     "右側上、下肢禁止施打靜脈注射",
     "備藥時以 15 % KCL 20 mEq/10 mL/amp 抽取 1.5 mL，加入 500 mL N/S 中",

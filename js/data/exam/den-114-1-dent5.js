@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "關於以記錄基底（record base）與咬合蠟堤（occlusal wax rim）決定垂直咬合高度（verticaldimension of occlusion）的敘述，下列何者錯誤？",
+   "q": "關於以記錄基底（record base）與咬合蠟堤（occlusal wax rim）決定垂直咬合高度（vertical dimension of occlusion）的敘述，下列何者錯誤？",
    "o": [
     "發S音時，如果上、下蠟堤會相互撞擊，有可能是垂直咬合高度太高",
     "發S音時，如果上、下蠟堤會相互撞擊，有可能是記錄基底不穩",
@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent5'] = {
     "屬於Angle class Ⅱ division Ⅰ的患者通常需要有明顯的垂直覆蓋（overbite）與水平覆蓋（overjet）",
     "屬於Angle class Ⅱ division Ⅱ的患者通常只需排列4顆小臼齒",
     "屬於Angle class Ⅲ的患者，上顎前牙通常會排成切端對切端（end-to-end）的關係",
-    "屬於Angle class Ⅲ的患者，後牙常排成錯咬（crossbite），並且會加深史比曲線（curve ofSpee）"
+    "屬於Angle class Ⅲ的患者，後牙常排成錯咬（crossbite），並且會加深史比曲線（curve of Spee）"
    ],
    "a": 3,
    "exp": "✅ (D) 第三類（下顎前突）的病人後牙常需排成錯咬沒錯，但史比曲線應該「減平」以配合較平的下顎運動並維持平衡，加深曲線只會讓咬合更不穩定，所以這句錯誤。\n❌ (A) 敘述正確：第二類第一分類上顎前突明顯，需要較大的垂直與水平覆蓋。\n❌ (B) 敘述正確：第二類第二分類因空間關係，後牙區有時只排四顆小臼齒（省略一顆臼齒）。\n❌ (C) 敘述正確：第三類病人的上下前牙常排成切端對切端的關係。\n📚 出處：Zarb-Bolender, Prosthodontic Treatment for Edentulous Patients, 13th ed.（Tooth arrangement in Class II and Class III jaw relations）。"
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "單顎全口活動義齒比起全口活動義齒更不容易達到雙側平衡咬合（bilateral balancedocclusion）最主要的原因為下列何者？",
+   "q": "單顎全口活動義齒比起全口活動義齒更不容易達到雙側平衡咬合（bilateral balanced occlusion）最主要的原因為下列何者？",
    "o": [
     "樹脂牙的咬頭形態（cusp form）與自然牙相同",
     "樹脂牙的硬度與自然牙不同",
@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列那些工具可放置析量臂中協助析量？①尼氏蠟刀（Ney wax trimmer） ②麥特蠟刀（Mattwax trimmer） ③金尼可倒凹尺（Jelenko undercut guage） ④尼氏倒凹尺（Ney undercutguage）",
+   "q": "下列那些工具可放置析量臂中協助析量？①尼氏蠟刀（Ney wax trimmer） ②麥特蠟刀（Matt wax trimmer） ③金尼可倒凹尺（Jelenko undercut guage） ④尼氏倒凹尺（Ney undercut guage）",
    "o": [
     "①②③④",
     "僅①③④",
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "可撤式局部義齒的咬合，下列敘述何者正確？①最大咬合嵌合位置（maximal intercuspalposition）是指牙齒最完整的嵌合位置（complete interdigitation），與髁突位置（condylar position）有關 ②中心咬合位置（centric occlusion position）是指當下顎髁頭（mandibular condyles）位於中心關係位置（centric relation position）時，牙齒發生第一次接觸的關係位置 ③牙齒經過適當調整，最大咬合嵌合位置和中心關係位置可以重合 ④中心關係位置是由牙齒與牙齒的關係（tooth-to-tooth relationships）來決定的上下顎關係（maxillomandibular relationship） ⑤最大咬合嵌合位置是由骨與骨關係（bone-to-bonerelationships）決定的上下顎關係",
+   "q": "可撤式局部義齒的咬合，下列敘述何者正確？①最大咬合嵌合位置（maximal intercuspal position）是指牙齒最完整的嵌合位置（complete interdigitation），與髁突位置（condylar position）有關 ②中心咬合位置（centric occlusion position）是指當下顎髁頭（mandibular condyles）位於中心關係位置（centric relation position）時，牙齒發生第一次接觸的關係位置 ③牙齒經過適當調整，最大咬合嵌合位置和中心關係位置可以重合 ④中心關係位置是由牙齒與牙齒的關係（tooth-to-tooth relationships）來決定的上下顎關係（maxillomandibular relationship） ⑤最大咬合嵌合位置是由骨與骨關係（bone-to-bone relationships）決定的上下顎關係",
    "o": [
     "①②③④⑤",
     "僅①③④",
@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "可撤式局部義齒金屬支架製作過程中，義齒基底（denture base）覆蓋區若有組織倒凹（tissueundercut）情形時，應進行何種封凹（blockout）？",
+   "q": "可撤式局部義齒金屬支架製作過程中，義齒基底（denture base）覆蓋區若有組織倒凹（tissue undercut）情形時，應進行何種封凹（blockout）？",
    "o": [
     "平行封凹（parallel blockout）",
     "成型封凹（shaped blockout）",
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於贋復牙科診斷指數（Prosthodontics Diagnostic Index）的分類四（classIV）？",
+   "q": "下列何者不屬於贋復牙科診斷指數（Prosthodontics Diagnostic Index）的分類四（class IV）？",
    "o": [
     "垂直高度需要重建",
     "口腔癌放射線治療患者",

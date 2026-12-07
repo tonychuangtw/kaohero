@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Navigational communications from ships to ships and from ships to shore (or vice versa) should be preciseand ＿＿＿ so as to avoid confusion and error.",
+   "q": "Navigational communications from ships to ships and from ships to shore (or vice versa) should be precise and ＿＿＿ so as to avoid confusion and error.",
    "o": [
     "unambiguous",
     "rudimentary",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b018'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Passengers have to go to the assembly station when the emergency alarm is sounded, which consists ofseven short blasts and one ＿＿＿ blast that lasts several seconds.",
+   "q": "Passengers have to go to the assembly station when the emergency alarm is sounded, which consists of seven short blasts and one ＿＿＿ blast that lasts several seconds.",
    "o": [
     "embraced",
     "inherited",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b018'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "More than 150 whales became stranded in Hamelin Bay in western Australia. However, rescue operationswere hampered by ＿＿＿ weather conditions.",
+   "q": "More than 150 whales became stranded in Hamelin Bay in western Australia. However, rescue operations were hampered by ＿＿＿ weather conditions.",
    "o": [
     "deteriorating",
     "detonating",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b018'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A major issue facing the government is how to prevent, ＿＿＿ , or reduce the impact that major marinepollution incidents can pose on human health, marine ecosystems, and physical assets.",
+   "q": "A major issue facing the government is how to prevent, ＿＿＿ , or reduce the impact that major marine pollution incidents can pose on human health, marine ecosystems, and physical assets.",
    "o": [
     "accelerate",
     "engrave",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "When dealing with the ocean oil spill cases, the EPA relies on OILMAP simulation software to predict oilslick dispersal ＿＿＿ as quickly as possible.",
+   "q": "When dealing with the ocean oil spill cases, the EPA relies on OILMAP simulation software to predict oil slick dispersal ＿＿＿ as quickly as possible.",
    "o": [
     "compensations",
     "patterns",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b018'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "To ＿＿＿ planning, coordination and implementation of marine-related policy, as well as to conductaffairs related to waters and coast guarding, marine conservation and marine research, the Executive Yuanestablishes the Ocean Affairs of Council.",
+   "q": "To ＿＿＿ planning, coordination and implementation of marine-related policy, as well as to conduct affairs related to waters and coast guarding, marine conservation and marine research, the Executive Yuan establishes the Ocean Affairs of Council.",
    "o": [
     "abbreviate",
     "escort",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b018'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The CGA is in charge of boarding, inspection, and criminal investigation of the Republic of China vesselsor foreign vessels subject to international ＿＿＿ on the high seas.",
+   "q": "The CGA is in charge of boarding, inspection, and criminal investigation of the Republic of China vessels or foreign vessels subject to international ＿＿＿ on the high seas.",
    "o": [
     "convictions",
     "contours",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b018'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "The CGA works with experts and specialists in marine science, ＿＿＿ the agency’s work process, andraises public awareness for marine conservation and sustainability by exploiting the power of social media.",
+   "q": "The CGA works with experts and specialists in marine science, ＿＿＿ the agency’s work process, and raises public awareness for marine conservation and sustainability by exploiting the power of social media.",
    "o": [
     "depreciates",
     "hypothesizes",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b018'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "The Kaohsiung Marine Bureau thought that if the fishermen were given ＿＿＿ for recycling their nets,they would not get rid of them by throwing them in the water, and would instead take them to the recyclingzone and benefit from the effort.",
+   "q": "The Kaohsiung Marine Bureau thought that if the fishermen were given ＿＿＿ for recycling their nets, they would not get rid of them by throwing them in the water, and would instead take them to the recycling zone and benefit from the effort.",
    "o": [
     "affiliations",
     "incentives",

@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何種身體組成測量方法較適合進行田野研究（field research）？①皮層厚度（skinfoldthickness） ②水中秤重法（underwater weighing） ③雙能量 X-光吸收儀（dual energy X-rayabsorptiometry） ④生物電阻（bioelectrical impedance） ⑤電腦斷層（computed tomography）",
+   "q": "下列何種身體組成測量方法較適合進行田野研究（field research）？①皮層厚度（skinfold thickness） ②水中秤重法（underwater weighing） ③雙能量 X-光吸收儀（dual energy X-ray absorptiometry） ④生物電阻（bioelectrical impedance） ⑤電腦斷層（computed tomography）",
    "o": [
     "①②",
     "①④",

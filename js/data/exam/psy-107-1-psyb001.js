@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['psy-107-1-psyb001'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下週社會心理學的上課內容有關態度改變，老師即將講授耶魯態度改變取向（Yale attitude changeapproach），下列何者應該會是講授的三大主題？",
+   "q": "下週社會心理學的上課內容有關態度改變，老師即將講授耶魯態度改變取向（Yale attitude change approach），下列何者應該會是講授的三大主題？",
    "o": [
     "溝通訊息的來源；認知需求；說服路徑",
     "溝通訊息的來源；說服路徑；聽眾的內隱態度",

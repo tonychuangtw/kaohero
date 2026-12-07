@@ -269,7 +269,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c015'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "我國的高級中等教育，係相當於國際教育標準分類（International Standard Classification of Education,ISCED）的第幾級？",
+   "q": "我國的高級中等教育，係相當於國際教育標準分類（International Standard Classification of Education, ISCED）的第幾級？",
    "o": [
     "第二級（Level 2）",
     "第三級（Level 3）",

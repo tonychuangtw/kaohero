@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a005'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "根據交易方程式（equation of exchange），假設貨幣交易流通速度（transaction velocity of circulationof money）固定，當貨幣數量成為原來的 2 倍時，下列敘述何者正確？",
+   "q": "根據交易方程式（equation of exchange），假設貨幣交易流通速度（transaction velocity of circulation of money）固定，當貨幣數量成為原來的 2 倍時，下列敘述何者正確？",
    "o": [
     "物價必定成為原來的 2 倍",
     "實質產出必定成為原來的 2 倍",

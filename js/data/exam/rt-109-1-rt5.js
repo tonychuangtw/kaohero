@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "病人因肺炎導致呼吸衰竭，已達急性呼吸窘迫症候群標準使用呼吸器治療。在使用低潮氣容積換氣（low tidalvolume ventilation）的策略時，何者錯誤？",
+   "q": "病人因肺炎導致呼吸衰竭，已達急性呼吸窘迫症候群標準使用呼吸器治療。在使用低潮氣容積換氣（low tidal volume ventilation）的策略時，何者錯誤？",
    "o": [
     "潮氣容積應從6 mL/kg開始",
     "起始潮氣容積之體重計算應使用病人實際體重",
@@ -492,7 +492,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "有一位住在神經科病房70公斤重症肌無力的病人，使用呼吸器，床邊偵測到下列數據：自主潮氣容積（spontaneous tidal volume）250 ml，每分鐘通氣量：7.5 L/min，vital capacity：700 mL，maximal inspiratorypressure：-28 cm H₂O。根據上述測量結果，你的建議為何？",
+   "q": "有一位住在神經科病房70公斤重症肌無力的病人，使用呼吸器，床邊偵測到下列數據：自主潮氣容積（spontaneous tidal volume）250 ml，每分鐘通氣量：7.5 L/min，vital capacity：700 mL，maximal inspiratory pressure：-28 cm H₂O。根據上述測量結果，你的建議為何？",
    "o": [
     "開始T piece Trial",
     "使用pressure support protocol準備weaning",
@@ -713,7 +713,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "一個病人因急性呼吸窘迫症候群使用呼吸器併靜脈靜脈型體外膜性氧合機（extracorporeal membraneoxygenation，ECMO），完成裝置後測得血氧飽和度為85%，下列處置中何者最有效？",
+   "q": "一個病人因急性呼吸窘迫症候群使用呼吸器併靜脈靜脈型體外膜性氧合機（extracorporeal membrane oxygenation，ECMO），完成裝置後測得血氧飽和度為85%，下列處置中何者最有效？",
    "o": [
     "調高呼吸器吸入氧分率",
     "調高呼吸器吐氣末正壓",
@@ -782,7 +782,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "關於肺動脈導管測量參數對各項休克的敘述，何者錯誤？（CVP= central venous pressure；CO=cardiacoutput；SVR=systemic vascular resistance；PAWP=pulmonary artery wedge pressure；VO₂=oxygen uptake）",
+   "q": "關於肺動脈導管測量參數對各項休克的敘述，何者錯誤？（CVP= central venous pressure；CO=cardiac output；SVR=systemic vascular resistance；PAWP=pulmonary artery wedge pressure；VO₂=oxygen uptake）",
    "o": [
     "low CVP，low CO，high SVR可能為hypovolemic shock",
     "low PAWP，low SVR，high CO可能為septic shock",

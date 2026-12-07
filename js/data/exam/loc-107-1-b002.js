@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "James was arrested at the airport for attempting to ＿＿＿ the artifacts that he illegally took from a foreignmuseum.",
+   "q": "James was arrested at the airport for attempting to ＿＿＿ the artifacts that he illegally took from a foreign museum.",
    "o": [
     "snuggle",
     "snuffle",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "We need to establish prices that are high enough to ＿＿＿ demand but low enough to prevent the continuationof a black market.",
+   "q": "We need to establish prices that are high enough to ＿＿＿ demand but low enough to prevent the continuation of a black market.",
    "o": [
     "curb",
     "endorse",

@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent3'] = {
    "q": "病人左下第二小臼齒活髓測試無反應，第一大臼齒為做過根管治療的牙齒，兩顆牙齒的牙周囊袋都深入到牙根尖，X光影像如圖示，此診斷為下列那一種牙髓－牙周病灶？",
    "o": [
     "原發性牙周病灶（primary periodontal lesions）",
-    "原發性牙周病灶，繼發性牙髓病灶（primary periodontal lesions with secondary endodonticinvolvement）",
+    "原發性牙周病灶，繼發性牙髓病灶（primary periodontal lesions with secondary endodontic involvement）",
     "真正的合併病灶（true combined lesions）",
     "伴隨的牙髓和牙周病灶（concomitant pulpal and periodontal lesions）"
    ],
@@ -654,7 +654,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "在下列何種情形下，窩洞修形時應考慮使用覆嵌（onlay）或其他冠外修復體（extracoronalrestoration）來保護咬頭？",
+   "q": "在下列何種情形下，窩洞修形時應考慮使用覆嵌（onlay）或其他冠外修復體（extracoronal restoration）來保護咬頭？",
    "o": [
     "寬度為頰-舌咬頭間距離的1/2",
     "寬度為1 mm",
@@ -794,7 +794,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "如果有兩位病人，分別為60歲及40歲，檢查後發現他們剩下的結締組織附連（connective tissueattachment）及齒槽骨狀況相近，對於預後（prognosis）而言，下列那一敘述最適當？",
+   "q": "如果有兩位病人，分別為60歲及40歲，檢查後發現他們剩下的結締組織附連（connective tissue attachment）及齒槽骨狀況相近，對於預後（prognosis）而言，下列那一敘述最適當？",
    "o": [
     "60歲病人一般預後較好，因為其平均餘命較短",
     "60歲病人一般預後較好，因為40歲病人牙周破壞的平均速度較快",
@@ -878,7 +878,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "在2017 World Workshop公布的牙周病新分類中，關於評估牙周炎級別（Grade）的危險因子（riskfactors）之定義，下列敘述何者錯誤？",
+   "q": "在2017 World Workshop公布的牙周病新分類中，關於評估牙周炎級別（Grade）的危險因子（risk factors）之定義，下列敘述何者錯誤？",
    "o": [
     "調節級別的危險因子為抽菸、糖尿病",
     "Grade A：無抽菸、或從未被診斷為糖尿病之患者",
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為糖尿病影響牙周病機轉的路徑順序？①AGE/RAGE ②hyperglycemia ③ecological shift inperiodontal microbiome ④endothelial cell dysfunction",
+   "q": "下列何者為糖尿病影響牙周病機轉的路徑順序？①AGE/RAGE ②hyperglycemia ③ecological shift in periodontal microbiome ④endothelial cell dysfunction",
    "o": [
     "①②③④",
     "①②④③",

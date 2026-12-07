@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為引起雛火雞腸炎症候群（poult enteritis syndrome）和雛火雞腸炎致死症候群 （poult enteritis andmortality syndrome）的主要病原？",
+   "q": "下列何者為引起雛火雞腸炎症候群（poult enteritis syndrome）和雛火雞腸炎致死症候群 （poult enteritis and mortality syndrome）的主要病原？",
    "o": [
     "小病毒",
     "冠狀病毒",

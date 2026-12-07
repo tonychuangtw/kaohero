@@ -132,7 +132,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "醫院內供應氣體之管路系統（piping system）建置時每區均會安裝區域關閉閥（zone shutoffvalve），其主要作用除便於日後之維修保養之外，尚有一個更重要的功能是：",
+   "q": "醫院內供應氣體之管路系統（piping system）建置時每區均會安裝區域關閉閥（zone shutoff valve），其主要作用除便於日後之維修保養之外，尚有一個更重要的功能是：",
    "o": [
     "建築法規範需要",
     "可以節省氣體",
@@ -317,7 +317,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "q": "下列有關血液氣體分析檢查 pH 電極的敘述，何者錯誤？",
    "o": [
     "pH 電極又通稱 Sanz 電極（Sanz electrode）",
-    "pH 電極偵測半電池（measurement half-cell），具有特殊玻璃膜（glass membrane）可讓氫離子（H⁺）自由穿透。偵測電極（measuring electrode）的材質是氯化亞汞（Hg/Hg₂Cl₂ [calomel]），浸泡在 pH 為 7.00 的飽和 KCl 溶液中。另一個半電池是參考半電池（referencehalf-cell），由銀－氯化銀電極（Ag/AgCl）組成，浸泡在磷酸鹽緩衝液（phosphate buffersolution）中",
+    "pH 電極偵測半電池（measurement half-cell），具有特殊玻璃膜（glass membrane）可讓氫離子（H⁺）自由穿透。偵測電極（measuring electrode）的材質是氯化亞汞（Hg/Hg₂Cl₂ [calomel]），浸泡在 pH 為 7.00 的飽和 KCl 溶液中。另一個半電池是參考半電池（reference half-cell），由銀－氯化銀電極（Ag/AgCl）組成，浸泡在磷酸鹽緩衝液（phosphate buffer solution）中",
     "pH 電極根據能斯特方程式（Nernst equation），當 H⁺ 離子通過玻璃膜時會產生電壓，依照電壓的改變而測得溶液的 pH 值",
     "pH 電極可因電極損耗或破裂、蛋白質沉澱，而影響 H⁺ 離子透過玻璃膜造成干擾，並會造成數據的誤差"
    ],
@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "化學發光監測器（chemiluminescence monitoring）比電化學監測器（electrochemicalmonitoring）之相對優點為何？",
+   "q": "化學發光監測器（chemiluminescence monitoring）比電化學監測器（electrochemical monitoring）之相對優點為何？",
    "o": [
     "較便宜",
     "準確性較高",
@@ -844,7 +844,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "type": "single",
    "q": "關於 Puritan Bennett PR 系列呼吸器（ventilators）中的 PR-1，PR-2 的敘述，下列何者錯誤？",
    "o": [
-    "PR-1 及 PR-2 呼吸器是屬於電力動能（electrically powered）的 intermittent positive pressurebreathing（IPPB）機器",
+    "PR-1 及 PR-2 呼吸器是屬於電力動能（electrically powered）的 intermittent positive pressure breathing（IPPB）機器",
     "PR-1 及 PR-2 呼吸器是屬於流量循環型（flow cycled）和壓力限制型（pressure limited）",
     "PR-1 及 PR-2 呼吸器可以設定時間循環（time cycled），當成控制型短期的呼吸器使用",
     "PR-1 及 PR-2 呼吸器可以提供100％及混合氣體濃度的 FiO₂"
@@ -898,7 +898,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "肺部擴張治療，下列何者有作用於吐氣期？①間歇正壓呼吸（IPPB） ②連續呼吸道正壓（CPAP） ③吐氣正壓（positive expiratory pressure，PEP） ④吐氣氣道正壓（expiratorypositive airway pressure，EPAP）",
+   "q": "肺部擴張治療，下列何者有作用於吐氣期？①間歇正壓呼吸（IPPB） ②連續呼吸道正壓（CPAP） ③吐氣正壓（positive expiratory pressure，PEP） ④吐氣氣道正壓（expiratory positive airway pressure，EPAP）",
    "o": [
     "僅①②",
     "僅①②③",
@@ -1065,7 +1065,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "依據美國疾病管制局（CDC）分類，以下那一種溶液可以達到中層次消毒（intermediatedisinfection）？",
+   "q": "依據美國疾病管制局（CDC）分類，以下那一種溶液可以達到中層次消毒（intermediate disinfection）？",
    "o": [
     "醋酸（acetic acid）",
     "石碳酸（phenols）",

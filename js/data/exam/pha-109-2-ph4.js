@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "術後自控式止痛（PCA）處方：morphine（1 mg/mL, 100 mg/bag for PCA）1 mg IV if pain（4 hr max 20mg），下列敘述何者正確？",
+   "q": "術後自控式止痛（PCA）處方：morphine（1 mg/mL, 100 mg/bag for PCA）1 mg IV if pain（4 hr max 20 mg），下列敘述何者正確？",
    "o": [
     "可用於術後插管，以midazolam鎮靜且意識不清的病人",
     "需要加上1個continuous infusion的劑量",
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "18歲男性，osteosarcoma手術後接受high dose methotrexate。Methotrexate 20 g（12 g/m²）in NS 500 mL IVinfusion 4 hrs，leucovorin 15 mg IV Q6H beginning at hour 24。Methotrexate血中濃度於第4、48及72小時，分別為1,300、4.5及1.2 µM；目前腎功能未發生明顯變化。下列敘述何者正確？",
+   "q": "18歲男性，osteosarcoma手術後接受high dose methotrexate。Methotrexate 20 g（12 g/m²）in NS 500 mL IV infusion 4 hrs，leucovorin 15 mg IV Q6H beginning at hour 24。Methotrexate血中濃度於第4、48及72小時，分別為1,300、4.5及1.2 µM；目前腎功能未發生明顯變化。下列敘述何者正確？",
    "o": [
     "methotrexate排除延遲，應增加leucovorin劑量以減輕毒性",
     "methotrexate排除延遲，應增加leucovorin劑量以促進methotrexate排除",

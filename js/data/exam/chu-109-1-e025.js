@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['chu-109-1-e025'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "描述作品的不同出版形式等相關資訊，如紙本圖書與電子書，屬於書目框架（Bibliographic Framework,BIBFRAME）第二版的那一類別（class）？",
+   "q": "描述作品的不同出版形式等相關資訊，如紙本圖書與電子書，屬於書目框架（Bibliographic Framework, BIBFRAME）第二版的那一類別（class）？",
    "o": [
     "作品（work）",
     "實例（instance）",
@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['chu-109-1-e025'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "IFLA 圖書館參考模式（IFLA Library Reference Model, IFLA-LRM）除了權威資料功能需求（FunctionalRequirements for Authority Data, FRAD）的融入上下文中（contextualize）使用者任務（user task）未被採納外，還有那一項使用者任務也未被 IFLA-LRM 採用？",
+   "q": "IFLA 圖書館參考模式（IFLA Library Reference Model, IFLA-LRM）除了權威資料功能需求（Functional Requirements for Authority Data, FRAD）的融入上下文中（contextualize）使用者任務（user task）未被採納外，還有那一項使用者任務也未被 IFLA-LRM 採用？",
    "o": [
     "尋找（find）",
     "識別（identify）",

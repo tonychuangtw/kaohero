@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psyb004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "國小三年級的小明被診斷為「社交（語用）溝通障礙症（social（pragmatic）communicationdisorder）」，諮商心理師對他的處理策略，不需包括下列何者？",
+   "q": "國小三年級的小明被診斷為「社交（語用）溝通障礙症（social（pragmatic）communication disorder）」，諮商心理師對他的處理策略，不需包括下列何者？",
    "o": [
     "正向增強小明啟動對話的行為",
     "與小明直接說明不開口講話的缺點並訂定罰則",

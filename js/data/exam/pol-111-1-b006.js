@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "The Ministry of Justice launched three mobile units outfitted with forensic imaging systems to bettersupport prosecutors and police investigations. The truck can go wherever needed for post-_____examinations, and the new scanning devices provide better-quality images, helping solve criminalcases and providing easy access to digital data for presentation at court hearings.",
+   "q": "The Ministry of Justice launched three mobile units outfitted with forensic imaging systems to better support prosecutors and police investigations. The truck can go wherever needed for post-_____examinations, and the new scanning devices provide better-quality images, helping solve criminal cases and providing easy access to digital data for presentation at court hearings.",
    "o": [
     "trauma",
     "perseverance",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "On April 16, Kaohsiung’s police bureau clarified the origins of footage showing police shooting amobster dead in a recent disinformation video that has been widely circulating on social media. Thepolice repeated their request that the public _____ from sharing this video so as not to cause unduepanic in the community.",
+   "q": "On April 16, Kaohsiung’s police bureau clarified the origins of footage showing police shooting a mobster dead in a recent disinformation video that has been widely circulating on social media. The police repeated their request that the public _____ from sharing this video so as not to cause undue panic in the community.",
    "o": [
     "integrate",
     "counterfeit",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "The man accused of shooting 10 people on a Brooklyn subway train was arrested on Wednesday andcharged with a federal terrorism offense after the suspect called police to come get him. Frank James,62, was taken into _____ about 30 hours after the violence on a rush-hour train, which left peoplearound the city on edge.",
+   "q": "The man accused of shooting 10 people on a Brooklyn subway train was arrested on Wednesday and charged with a federal terrorism offense after the suspect called police to come get him. Frank James,62, was taken into _____ about 30 hours after the violence on a rush-hour train, which left people around the city on edge.",
    "o": [
     "transformation",
     "accommodation",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Tainan police began to search for Chang after the prosecutors’ office issued a warrant for his arrest.Chang, a former elementary-school teacher from Tainan, who was convicted of sexually_____ oneof his students, had been wanted, after he failed to hand himself over to the authorities to start servinghis prison sentence.",
+   "q": "Tainan police began to search for Chang after the prosecutors’ office issued a warrant for his arrest. Chang, a former elementary-school teacher from Tainan, who was convicted of sexually_____ one of his students, had been wanted, after he failed to hand himself over to the authorities to start serving his prison sentence.",
    "o": [
     "supervising",
     "banishing",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Taichung police reported a physical _____ between scooter riders who tried to cross Dajia RiverBridge while the Dajia Matsu procession was also crossing.",
+   "q": "Taichung police reported a physical _____ between scooter riders who tried to cross Dajia River Bridge while the Dajia Matsu procession was also crossing.",
    "o": [
     "condemn",
     "altercation",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "The Ciaotou District Court has sentenced a farmer to one year and four months in prison and finedhim NT$30,000 for modifying an airsoft gun to make it more dangerous. The collegiate bench ruledthat the farmer’s_____ was minor and handed down a lighter punishment.",
+   "q": "The Ciaotou District Court has sentenced a farmer to one year and four months in prison and fined him NT$30,000 for modifying an airsoft gun to make it more dangerous. The collegiate bench ruled that the farmer’s_____ was minor and handed down a lighter punishment.",
    "o": [
     "transaction",
     "announcement",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "reporting of any suspicious activity to the Police Department can help us prevent furthercrimes, apprehend the suspects and provide accurate data for federally mandated statistical reporting.",
+   "q": "reporting of any suspicious activity to the Police Department can help us prevent further crimes, apprehend the suspects and provide accurate data for federally mandated statistical reporting.",
    "o": [
     "Hesitating",
     "Violent",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A person who ＿＿＿ a minor under the age of twenty to leave his or her family or guardian, shallbe sentenced to imprisonment for no more than three years.",
+   "q": "A person who ＿＿＿ a minor under the age of twenty to leave his or her family or guardian, shall be sentenced to imprisonment for no more than three years.",
    "o": [
     "counterfeits",
     "forges",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Laos police have seized a record haul of illicit drugs in the Golden Triangle region. More than 55million methamphetamine tablets and over 1.5 tons of crystal methamphetamine were ＿＿＿ byLaos police.",
+   "q": "Laos police have seized a record haul of illicit drugs in the Golden Triangle region. More than 55 million methamphetamine tablets and over 1.5 tons of crystal methamphetamine were ＿＿＿ byLaos police.",
    "o": [
     "accused",
     "served",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Anyone filing a false police report may be prosecuted under ＿＿＿ accusation section of theCriminal Code.",
+   "q": "Anyone filing a false police report may be prosecuted under ＿＿＿ accusation section of the Criminal Code.",
    "o": [
     "mutual",
     "benevolent",
@@ -841,7 +841,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "q": "What is the purpose of this passage?",
    "o": [
     "It provides solutions to combat these two types of crimes.",
-    "It argues that organized crime groups and terrorist groups can be reconciled if ideologicalproblems can be resolved.",
+    "It argues that organized crime groups and terrorist groups can be reconciled if ideological problems can be resolved.",
     "It shows how terrorist groups finance organized crime groups for their operations.",
     "It shows how these organized crime groups and terrorist groups are often united."
    ],
@@ -853,7 +853,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "What does the pronoun “they” refer to in the last sentence of the first paragraph?“Rather than aiming to effect political change, the disruption they seek to impose on territories underState authority is meant to perpetuate conditions that are beneficial to their operations.”",
+   "q": "What does the pronoun “they” refer to in the last sentence of the first paragraph? “Rather than aiming to effect political change, the disruption they seek to impose on territories under State authority is meant to perpetuate conditions that are beneficial to their operations.”",
    "o": [
     "the terrorist groups.",
     "the organized crime groups.",

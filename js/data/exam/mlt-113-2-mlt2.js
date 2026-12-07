@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "有些治療癌症的藥物可能在若干年後反而會誘發治療性相關的血癌（therapy-related acute myeloidleukemia, t-AML）。如果之前是使用topoisomerase-II抑制劑的病患，不幸得到上述的t-AML，這t-AML染色體變化最可能有下列何者？",
+   "q": "有些治療癌症的藥物可能在若干年後反而會誘發治療性相關的血癌（therapy-related acute myeloid leukemia, t-AML）。如果之前是使用topoisomerase-II抑制劑的病患，不幸得到上述的t-AML，這t-AML染色體變化最可能有下列何者？",
    "o": [
     "Monosomy 5",
     "11q23 translocation",

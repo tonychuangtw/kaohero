@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "會影響下顎義齒顎舌骨肌後窩（retromylohyoid fossa）邊界的肌肉，下列何者正確？①下顎舌骨肌（mylohyoidmuscle） ②腭舌肌（palatoglossus muscle） ③上縮肌（superior constrictor muscle）",
+   "q": "會影響下顎義齒顎舌骨肌後窩（retromylohyoid fossa）邊界的肌肉，下列何者正確？①下顎舌骨肌（mylohyoid muscle） ②腭舌肌（palatoglossus muscle） ③上縮肌（superior constrictor muscle）",
    "o": [
     "僅①②",
     "僅②③",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "對於RPI的敘述，下列何者正確？①I型槓（I-bar）接觸支柱牙（abutment）上下距離至少為3 mm ②鈎靠（rest）必須放置於支柱牙近心咬合面（mesial occlusal） ③遠端引導面（distal guiding plane）修磨從支柱牙中段1/3與咬合1/3交界（junction of middle third and occlusal third）向下延伸到中段1/3與齒頸1/3交界（junctionof middle third and cervical third） ④連結近心咬合鈎靠（mesial occlusal rest） 的小連接體（minorconnector）向咬合面延伸通過支柱牙與其臨接牙隙縫，但是小連接體不可接觸到臨接牙",
+   "q": "對於RPI的敘述，下列何者正確？①I型槓（I-bar）接觸支柱牙（abutment）上下距離至少為3 mm ②鈎靠（rest）必須放置於支柱牙近心咬合面（mesial occlusal） ③遠端引導面（distal guiding plane）修磨從支柱牙中段1/3與咬合1/3交界（junction of middle third and occlusal third）向下延伸到中段1/3與齒頸1/3交界（junction of middle third and cervical third） ④連結近心咬合鈎靠（mesial occlusal rest） 的小連接體（minor connector）向咬合面延伸通過支柱牙與其臨接牙隙縫，但是小連接體不可接觸到臨接牙",
    "o": [
     "①②",
     "②③",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "有關可撤式局部義齒咬合鈎座（occlusal rest seat）的修磨，下列敘述何者正確？①頂端為圓三角形（roundedtriangle），指向支柱牙咬合中心 ②在邊緣嵴（marginal ridge）上頰-舌方向至少3.5 mm長 ③在邊緣嵴（marginal ridge）上咬合-齒頸方向至少2.0 mm深 ④咬合鈎靠與垂直小連接體（minor connector）形成的夾角必須小於90度",
+   "q": "有關可撤式局部義齒咬合鈎座（occlusal rest seat）的修磨，下列敘述何者正確？①頂端為圓三角形（rounded triangle），指向支柱牙咬合中心 ②在邊緣嵴（marginal ridge）上頰-舌方向至少3.5 mm長 ③在邊緣嵴（marginal ridge）上咬合-齒頸方向至少2.0 mm深 ④咬合鈎靠與垂直小連接體（minor connector）形成的夾角必須小於90度",
    "o": [
     "①③",
     "②④",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是可撤式局部義齒之頰側基底延伸不足的缺點？①容易卡入食物 ②臉頰支撐度不足（inadequatefacial contour） ③固位性不良，易鬆脫",
+   "q": "下列何者是可撤式局部義齒之頰側基底延伸不足的缺點？①容易卡入食物 ②臉頰支撐度不足（inadequate facial contour） ③固位性不良，易鬆脫",
    "o": [
     "僅①②",
     "僅①③",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "甘迺迪第三類（Kennedy Class III）可撤式局部義齒置換底墊（reline）的敘述，下列何者正確？①可重新建立缺牙牙嵴組織對義齒基底的支持（support） ②印模時可選用閉口取模技術（closed-mouth impressionmethod） ③印模時可選用張口取模技術（open-mouth impression method）",
+   "q": "甘迺迪第三類（Kennedy Class III）可撤式局部義齒置換底墊（reline）的敘述，下列何者正確？①可重新建立缺牙牙嵴組織對義齒基底的支持（support） ②印模時可選用閉口取模技術（closed-mouth impression method） ③印模時可選用張口取模技術（open-mouth impression method）",
    "o": [
     "僅①②",
     "僅①③",
@@ -792,7 +792,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "使用醋酸纖維素（cellulose acetate）的預製牙冠外殼（preformed crown form）製作暫用性牙冠（interimcrown）的敘述，下列何者正確？",
+   "q": "使用醋酸纖維素（cellulose acetate）的預製牙冠外殼（preformed crown form）製作暫用性牙冠（interim crown）的敘述，下列何者正確？",
    "o": [
     "醋酸纖維素材質會影響完成後暫用牙冠的色調（shade）",
     "使用的自聚樹脂與醋酸纖維素形成化學鍵結（chemical bond）",
@@ -1005,7 +1005,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "當引導病人下顎進入中心關係（centric relation）位置後，再使其緊咬時，下顎會滑入中心咬合（centricocclusion）位置，所以在二者之間可記錄到一段很短的距離，這個短距離的滑動稱為中心內滑動（slide incentric），這個滑動通常包含下列何者？",
+   "q": "當引導病人下顎進入中心關係（centric relation）位置後，再使其緊咬時，下顎會滑入中心咬合（centric occlusion）位置，所以在二者之間可記錄到一段很短的距離，這個短距離的滑動稱為中心內滑動（slide in centric），這個滑動通常包含下列何者？",
    "o": [
     "向前、側方及上下的運動",
     "向後、側方及上下的運動",

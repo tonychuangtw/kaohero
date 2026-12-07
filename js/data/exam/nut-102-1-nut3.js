@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列重症病人中何者較適用間接熱量檢驗儀（indirect calorimetry）測量休息時熱量消耗量（resting energyexpenditure）？",
+   "q": "下列重症病人中何者較適用間接熱量檢驗儀（indirect calorimetry）測量休息時熱量消耗量（resting energy expenditure）？",
    "o": [
     "插胸管（chest tube）病人",
     "酸中毒病人",

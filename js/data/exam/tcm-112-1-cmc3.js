@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['tcm-112-1-cmc3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "關於橈骨莖突狹窄性腱鞘炎，下列何者正確？①患者多見有急性外傷史 ②與外展拇長肌（musculus abductorpollicis longus）及伸拇短肌（musculus extensor pollicis brevis）有關 ③Finkelstein's test通常為陽性 ④抗阻力伸腕試驗通常為陽性",
+   "q": "關於橈骨莖突狹窄性腱鞘炎，下列何者正確？①患者多見有急性外傷史 ②與外展拇長肌（musculus abductor pollicis longus）及伸拇短肌（musculus extensor pollicis brevis）有關 ③Finkelstein's test通常為陽性 ④抗阻力伸腕試驗通常為陽性",
    "o": [
     "①②",
     "②③",

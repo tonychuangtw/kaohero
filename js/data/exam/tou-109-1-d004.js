@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Reservation: Hello, Hotel Four Corners. How may I help you?John: Hello, I would like to ＿＿＿ a room for three days.",
+   "q": "Reservation: Hello, Hotel Four Corners. How may I help you? John: Hello, I would like to ＿＿＿ a room for three days.",
    "o": [
     "place",
     "order",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Local tour guide: Good morning everyone. Today, I will take you touring the city to somefamous ＿＿＿ , such as Taipei 101, National Palace Museum, Chiang Kai Sheck Memorial Park,and many more.",
+   "q": "Local tour guide: Good morning everyone. Today, I will take you touring the city to some famous ＿＿＿ , such as Taipei 101, National Palace Museum, Chiang Kai Sheck Memorial Park, and many more.",
    "o": [
     "areas",
     "shops",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Visitor: How often does the bus run from here to the airport?Receptionist:",
+   "q": "Visitor: How often does the bus run from here to the airport? Receptionist:",
    "o": [
     "The plane leaves in an hour.",
     "Every 20 minutes.",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Visitor: I’d like some information about accommodations, please.Information center:",
+   "q": "Visitor: I’d like some information about accommodations, please. Information center:",
    "o": [
     "The hotel price in this area ranges from 2,000 to 3,000 NT dollars.",
     "There are a lot of foreign visitors from Japan and Korea.",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I’d like to reserve a table for a party of five tonight at 7 o’clock, please.Receptionist:",
+   "q": "Guest: I’d like to reserve a table for a party of five tonight at 7 o’clock, please. Receptionist:",
    "o": [
     "Yes, it is 120 dollars.",
     "Oh, that will be too much.",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "If you wish to return the product within 7 days, most stores will give you a ____ with no questionsasked.",
+   "q": "If you wish to return the product within 7 days, most stores will give you a ____ with no questions asked.",
    "o": [
     "check",
     "refund",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "for a vacation is a nightmare. I wish someone could do it for me. It took me so long to geteverything needed in place.",
+   "q": "for a vacation is a nightmare. I wish someone could do it for me. It took me so long to get everything needed in place.",
    "o": [
     "Looking",
     "Packing",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Why is my order taking so long?Server: I’m sorry, sir.",
+   "q": "Guest: Why is my order taking so long? Server: I’m sorry, sir.",
    "o": [
     "I’ll check on it right now. It shouldn’t be too long.",
     "I have nothing to do with this delay.",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Is the tip included in the bill?Server:",
+   "q": "Guest: Is the tip included in the bill? Server:",
    "o": [
     "The tip is extra, sir.",
     "Tipping is appreciated.",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A: Excuse me. I ordered a Big Mac, not a chicken sandwich.B: ＿＿＿ I’ll get your order fixed right now.",
+   "q": "A: Excuse me. I ordered a Big Mac, not a chicken sandwich. B: ＿＿＿ I’ll get your order fixed right now.",
    "o": [
     "What did you say?",
     "Did you say that?",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The Taipei Rapid Transit Corporation planned to change the harsh mechanical beeping of the cardreaders at the entry gates to the Taipei Metro system to a ＿＿＿ piano tone, thereby making asmall change in the soundscape design of the city.",
+   "q": "The Taipei Rapid Transit Corporation planned to change the harsh mechanical beeping of the card readers at the entry gates to the Taipei Metro system to a ＿＿＿ piano tone, thereby making a small change in the soundscape design of the city.",
    "o": [
     "rough",
     "high",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan Railways Administration offers bento, the Japanese name for a boxed meal, transportingmemories, ＿＿＿ for home, and tales of goodness.",
+   "q": "Taiwan Railways Administration offers bento, the Japanese name for a boxed meal, transporting memories, ＿＿＿ for home, and tales of goodness.",
    "o": [
     "crowd",
     "rush",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan’s North Coast provides a special cycling experience because it features a windingcoastline, geologic ＿＿＿ , and marvelously shaped rocks.",
+   "q": "Taiwan’s North Coast provides a special cycling experience because it features a winding coastline, geologic ＿＿＿ , and marvelously shaped rocks.",
    "o": [
     "landscapes",
     "volcanos",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The procession for the goddess Mazu is a century-old tradition that ＿＿＿ the collectivememories of Taiwanese people.",
+   "q": "The procession for the goddess Mazu is a century-old tradition that ＿＿＿ the collective memories of Taiwanese people.",
    "o": [
     "extends",
     "embodies",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Chishang’s Autumn Rice Harvest Arts Festival is not merely an arts event, but also a meaningfulone ＿＿＿ its locality.",
+   "q": "Chishang’s Autumn Rice Harvest Arts Festival is not merely an arts event, but also a meaningful one ＿＿＿ its locality.",
    "o": [
     "celebrated",
     "celebrating",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The Trending Taiwan channel on YouTube ＿＿＿ in 2015 presents short films that share theimpressive scenes of Taiwan and its people with people around the globe.",
+   "q": "The Trending Taiwan channel on YouTube ＿＿＿ in 2015 presents short films that share the impressive scenes of Taiwan and its people with people around the globe.",
    "o": [
     "launched",
     "appeared",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "To share the sights of his native Taiwan, Chen Guan-zhou used over 40,000 Lego pieces to makeLong-shan Temple, which made him ＿＿＿ to fame in the field.",
+   "q": "To share the sights of his native Taiwan, Chen Guan-zhou used over 40,000 Lego pieces to make Long-shan Temple, which made him ＿＿＿ to fame in the field.",
    "o": [
     "rocket",
     "rockets",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "The National Taiwan Museum as the gateway to 228 Memorial Park tells Taiwan’sstories, ＿＿＿ her history, and serves as a museum truly for and about the people.",
+   "q": "The National Taiwan Museum as the gateway to 228 Memorial Park tells Taiwan’s stories, ＿＿＿ her history, and serves as a museum truly for and about the people.",
    "o": [
     "confronts",
     "encounters",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Customs officer: What is the purpose of your visit?Tourist:Customs officer: No problem.",
+   "q": "Customs officer: What is the purpose of your visit? Tourist:Customs officer: No problem.",
    "o": [
     "My uncle lives here.",
     "I've booked a hotel for my trip.",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A hotel usually has a ＿＿＿ , who will help you organize a local tour, make a restaurantreservation, buy tickets to the theatre or sports games－anything you want to do outside the hotel.",
+   "q": "A hotel usually has a ＿＿＿ , who will help you organize a local tour, make a restaurant reservation, buy tickets to the theatre or sports games－anything you want to do outside the hotel.",
    "o": [
     "concierge",
     "porter",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "In addition to your passport, you need a ＿＿＿ that lets you pass through security and into theairport.",
+   "q": "In addition to your passport, you need a ＿＿＿ that lets you pass through security and into the airport.",
    "o": [
     "reservation card",
     "carry-on backpack",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A:Excuse me. Where can I find some jackets?B:A: Medium should be fine.",
+   "q": "A:Excuse me. Where can I find some jackets? B:A: Medium should be fine.",
    "o": [
     "Do you want to request a refund?",
     "What size do you wear?",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Visiting the museum of modern art, a lady turned to an attendant ＿＿＿ nearby and asked aboutthe painting.",
+   "q": "Visiting the museum of modern art, a lady turned to an attendant ＿＿＿ nearby and asked about the painting.",
    "o": [
     "stood",
     "stand",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "We are now crossing a zone of ＿＿＿ . Please return to your seats and keep your seat beltsfastened.",
+   "q": "We are now crossing a zone of ＿＿＿ . Please return to your seats and keep your seat belts fastened.",
    "o": [
     "atmosphere",
     "airflow",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "A: Do you need anything else?B: No, that will be ＿＿＿ . Thanks.",
+   "q": "A: Do you need anything else? B: No, that will be ＿＿＿ . Thanks.",
    "o": [
     "nice",
     "all",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "If you find your baggage ＿＿＿ after the arrival of your flight, report to the Airport ServiceOffice immediately.",
+   "q": "If you find your baggage ＿＿＿ after the arrival of your flight, report to the Airport Service Office immediately.",
    "o": [
     "damaged",
     "damages",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Caoling was attacked by the 1999’s Jiji Earthquake, but its new “flying mountain” and barrier lakeattracted the attention of the general public, sparking a new wave of ＿＿＿ .",
+   "q": "Caoling was attacked by the 1999’s Jiji Earthquake, but its new “flying mountain” and barrier lake attracted the attention of the general public, sparking a new wave of ＿＿＿ .",
    "o": [
     "disorder",
     "rescue",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "According to the article, which museum would you go if you were about to ask someone to marryyou?",
+   "q": "According to the article, which museum would you go if you were about to ask someone to marry you?",
    "o": [
     "Palazzo Filomela",
     "Chocolate Museum",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "The number shown in the data of UNWTO concerning international tourists to France is anindication of ＿＿＿ .",
+   "q": "The number shown in the data of UNWTO concerning international tourists to France is an indication of ＿＿＿ .",
    "o": [
     "Wonderful trip",
     "Romantic tour",

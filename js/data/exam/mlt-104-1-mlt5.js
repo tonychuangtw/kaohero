@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "南方墨點法之探針，其序列為5'-GGACCGTAAGCATCTAGGTCG-3'，此探針的meltingpoint（Tm值）大約是多少℃？",
+   "q": "南方墨點法之探針，其序列為5'-GGACCGTAAGCATCTAGGTCG-3'，此探針的melting point（Tm值）大約是多少℃？",
    "o": [
     "55",
     "60",
@@ -1126,7 +1126,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，下列何種分子檢驗方法適合用來分析該基因是否在腫瘤組織中有突變的情形？①Hybrid capture ②Sequence-specific primer-PCR ③Single-strand conformationpolymorphism ④Direct sequencing",
+   "q": "承上題，下列何種分子檢驗方法適合用來分析該基因是否在腫瘤組織中有突變的情形？①Hybrid capture ②Sequence-specific primer-PCR ③Single-strand conformation polymorphism ④Direct sequencing",
    "o": [
     "僅①②",
     "僅①②④",

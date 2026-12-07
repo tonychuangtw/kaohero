@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['gao-105-1-g002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Christine longed for some breathing space in her relationship because she felt ＿＿＿ by his nearly 24-hourcompany over the past few weeks.",
+   "q": "Christine longed for some breathing space in her relationship because she felt ＿＿＿ by his nearly 24-hour company over the past few weeks.",
    "o": [
     "delighted",
     "dedicated",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['gao-105-1-g002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The US Supreme Court rules that, barring circumstances like child abduction or a ticking time bomb, the FourthAmendment of the US Constitution requires police to get a warrant before examining a cell phone after an arrest.This ruling makes our digital privacy no \"less worthy of the protection for which the Founders of our nationfought.\"",
+   "q": "The US Supreme Court rules that, barring circumstances like child abduction or a ticking time bomb, the Fourth Amendment of the US Constitution requires police to get a warrant before examining a cell phone after an arrest. This ruling makes our digital privacy no \"less worthy of the protection for which the Founders of our nation fought.\"",
    "o": [
     "Under certain extreme conditions, the Fourth Amendment can be temporarily suspended.",
     "The Fourth Amendment is considered a ticking time bomb by the US Constitution.",

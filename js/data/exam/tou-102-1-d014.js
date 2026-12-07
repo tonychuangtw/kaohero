@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "___________Đài Bắc thì thời tiết ở Đài Nam nóng hơn.Phải, thời tiết ở Đài Nam rất nóng.",
+   "q": "___________Đài Bắc thì thời tiết ở Đài Nam nóng hơn. Phải, thời tiết ở Đài Nam rất nóng.",
    "o": [
     "Ở",
     "Thực ra",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Nghe nói anh ấy _________đi Việt Nam du lịch rồi.Phải, anh ấy sẽ đi Việt Nam du lịch với gia đình.",
+   "q": "Nghe nói anh ấy _________đi Việt Nam du lịch rồi. Phải, anh ấy sẽ đi Việt Nam du lịch với gia đình.",
    "o": [
     "sắp",
     "sẽ",
@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Tùy theo các hệ thống cửa hàng khác nhau, nếu bạn không hài lòng về một mặt hàng nào đó thì có thể trảlại hàng trong vòng bao lâu ?",
+   "q": "Tùy theo các hệ thống cửa hàng khác nhau, nếu bạn không hài lòng về một mặt hàng nào đó thì có thể trả lại hàng trong vòng bao lâu ?",
    "o": [
     "Trong vòng 3 ngày đến 20 ngày.",
     "Trong vòng 5 ngày đến 30 ngày.",

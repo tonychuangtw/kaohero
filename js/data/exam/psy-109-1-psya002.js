@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psya002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "2003 年 美 國智能和 發展 障 礙協會（ American Association on Intellectual and DevelopmentalDisabilities, AAIDD）依據五項必要的條件，重新定義智能不足（Intellectual Disabilities），下列敘述何者不合宜？",
+   "q": "2003 年 美 國智能和 發展 障 礙協會（ American Association on Intellectual and Developmental Disabilities, AAIDD）依據五項必要的條件，重新定義智能不足（Intellectual Disabilities），下列敘述何者不合宜？",
    "o": [
     "對個體而言，有限制也意謂個體有優點與其限制同時共存",
     "清楚描述個體限制的重要目的是為了發展個體需要的各種支援",

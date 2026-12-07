@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "要得到以下二組（4張）乳房攝影（mammography）影像，合理的攝影距離（source-to-image receptor distance,SID）通常為多少公分？",
+   "q": "要得到以下二組（4張）乳房攝影（mammography）影像，合理的攝影距離（source-to-image receptor distance, SID）通常為多少公分？",
    "o": [
     "10～40",
     "50～80",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "在數位透視攝影中，使用平板影像接收器（FPIR）優於電荷耦合元件（CCD）影像增強管（image intensifiertube）之敘述，下列何者錯誤？",
+   "q": "在數位透視攝影中，使用平板影像接收器（FPIR）優於電荷耦合元件（CCD）影像增強管（image intensifier tube）之敘述，下列何者錯誤？",
    "o": [
     "增進整體影像之對比解析度",
     "有較低之偵測量子效率（DQE）",

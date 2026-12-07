@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "當原始的造牙本質細胞（odontoblasts）死亡，而由新分化的類造牙本質細胞（differentiated odontoblast-likecells）所分泌形成的牙本質，稱為：",
+   "q": "當原始的造牙本質細胞（odontoblasts）死亡，而由新分化的類造牙本質細胞（differentiated odontoblast-like cells）所分泌形成的牙本質，稱為：",
    "o": [
     "球狀牙本質（globular dentin）",
     "修復性牙本質（reparative dentin）",
@@ -275,8 +275,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent3'] = {
    "q": "有關前牙髓腔開擴的步驟，下列敘述何者錯誤？",
    "o": [
     "首先使用兩側平行（parallel side）的鑽石不銹鋼磨針，以垂直牙釉質表面90°方向進行髓腔開口",
-    "磨針感覺進入牙髓腔後，修磨方向改變為平行牙齒長軸（long axis），而形成直線開口（straight lineaccess）的形狀",
-    "使用尖端有切削（cutting tip）能力的磨針修飾髓腔開口（refine access），形成合適固持形狀（retentionform）",
+    "磨針感覺進入牙髓腔後，修磨方向改變為平行牙齒長軸（long axis），而形成直線開口（straight line access）的形狀",
+    "使用尖端有切削（cutting tip）能力的磨針修飾髓腔開口（refine access），形成合適固持形狀（retention form）",
     "清除齒質突出（overhang）或髓角處（pulp horn）的牙髓組織污染"
    ],
    "a": 2,
@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列有關牙科治療計畫的階段排序，何者正確？①緊急階段（urgent phase） ②再評估階段（re-evaluationphase） ③明確／改正治療階段（definitive / corrective phase） ④控制階段（control phase） ⑤重新照顧階段（recare and re-assessment phase）",
+   "q": "下列有關牙科治療計畫的階段排序，何者正確？①緊急階段（urgent phase） ②再評估階段（re-evaluation phase） ③明確／改正治療階段（definitive / corrective phase） ④控制階段（control phase） ⑤重新照顧階段（recare and re-assessment phase）",
    "o": [
     "①④②③⑤",
     "①②⑤③④",
@@ -867,7 +867,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "李醫師以checkerboard DNA-DNA hybridization方式測試某一患者在某處牙齦下牙周囊袋內是否含有redcomplex（1998年Socransky的分類）的細菌，下列何種細菌不屬於李醫師要測試的細菌？",
+   "q": "李醫師以checkerboard DNA-DNA hybridization方式測試某一患者在某處牙齦下牙周囊袋內是否含有red complex（1998年Socransky的分類）的細菌，下列何種細菌不屬於李醫師要測試的細菌？",
    "o": [
     "P. gingivalis",
     "T. forsythia",

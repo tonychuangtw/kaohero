@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['dtt-105-2-dtt2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "前牙缺牙時，最常發生上顎殘嵴的高度與寬度的喪失，請問這是屬於第幾類的殘嵴變形缺陷（ridgedefects）？",
+   "q": "前牙缺牙時，最常發生上顎殘嵴的高度與寬度的喪失，請問這是屬於第幾類的殘嵴變形缺陷（ridge defects）？",
    "o": [
     "第一類",
     "第二類",
@@ -562,7 +562,7 @@ window.APP_EXAM_PAPERS['dtt-105-2-dtt2'] = {
    "type": "single",
    "q": "磷酸鹽系（phosphate-bonded）包埋材與石膏系（gypsum-bonded）包埋材，最主要的不同是什麼？",
    "o": [
-    "結合劑（binder）不同，磷酸鹽系（phosphate-bonded）包埋材是由磷酸銨（ammonium phosphatecompound）加入氧化鉀（potassium oxide）當成結合劑（binder）",
+    "結合劑（binder）不同，磷酸鹽系（phosphate-bonded）包埋材是由磷酸銨（ammonium phosphate compound）加入氧化鉀（potassium oxide）當成結合劑（binder）",
     "熔蠟溫度（burnout temperatures）在高溫，約 1000℃時仍非常穩定",
     "不能經由改變水/粉比（water/powder ratio）來改變凝固膨脹（setting expansion）",
     "磷酸鹽系包埋材調拌時，會使用特殊專用液來混合包埋粉"

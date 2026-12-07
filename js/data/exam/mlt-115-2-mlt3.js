@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "醫學實驗室的品質成本（quality costs）分為符合性成本（costs of conformance）與不符合性成本（costsof nonconformance）。下列何者屬於不符合性成本？",
+   "q": "醫學實驗室的品質成本（quality costs）分為符合性成本（costs of conformance）與不符合性成本（costs of nonconformance）。下列何者屬於不符合性成本？",
    "o": [
     "檢驗人員訓練",
     "儀器設備維護",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可用來區分腦下腺性庫欣病（pituitary Cushing disease）及腎上腺性庫欣症候群（adrenalCushing syndrome）？",
+   "q": "下列何者可用來區分腦下腺性庫欣病（pituitary Cushing disease）及腎上腺性庫欣症候群（adrenal Cushing syndrome）？",
    "o": [
     "腎上腺皮質刺激素（ACTH）",
     "抗利尿激素（ADH）",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個技術不屬於高通量定序（massively parallel sequencing）或次世代定序（next-generationsequencing）？",
+   "q": "下列那一個技術不屬於高通量定序（massively parallel sequencing）或次世代定序（next-generation sequencing）？",
    "o": [
     "nanopore sequencing",
     "single molecule sequencing",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "天平之靈敏度需求（sensitivity requirement）為 5 mg，秤重時為避免誤差超過 5%，其最小秤取量（minimumweighable quantity）為若干 mg？",
+   "q": "天平之靈敏度需求（sensitivity requirement）為 5 mg，秤重時為避免誤差超過 5%，其最小秤取量（minimum weighable quantity）為若干 mg？",
    "o": [
     "10",
     "50",

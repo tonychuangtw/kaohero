@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt1'] = {
    "q": "下列關於大腦基底核（basal nuclei）的敘述，何者正確？",
    "o": [
     "由於內囊（internal capsule）部分纖維會通過殼核（putamen）和豆狀核（lentiform nucleus），故殼核和豆狀核合稱為紋狀體（striatum）",
-    "間腦的底丘腦核（subthalamic nucleus）屬於基底核迴路的一部分，此處多巴胺神經元（dopaminergicneurons）的退化死亡會導致帕金森氏病（Parkinson's disease）",
+    "間腦的底丘腦核（subthalamic nucleus）屬於基底核迴路的一部分，此處多巴胺神經元（dopaminergic neurons）的退化死亡會導致帕金森氏病（Parkinson's disease）",
     "基底核迴路可以調控大腦皮質欲執行的動作之啟動與停止",
     "基底核迴路以調控動作功能為主，因此與神經退化性疾病較有關係，並不參與精神疾病的病理機制"
    ],
@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt1'] = {
     "全部屈曲過程中，肱二頭肌為主動肌（agonist），作正功（positive work）",
     "全部伸直過程中，肱三頭肌為主動肌（agonist），作負功（negative work）",
     "屈曲超過 90 度到完全屈曲（圖二）的過程，肱三頭肌為主動肌（agonist），作正功（positive work）",
-    "伸直超過 90 度到近乎完全伸直（圖三）的過程，肱二頭肌為主動肌（agonist），作負功（negativework）"
+    "伸直超過 90 度到近乎完全伸直（圖三）的過程，肱二頭肌為主動肌（agonist），作負功（negative work）"
    ],
    "void": true,
    "a": 0,
@@ -936,7 +936,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列腳踝韌帶之強度，由強至弱順序，何者是正確的？①三角（deltoid）韌帶 ②前距腓（anteriortalofibular）韌帶 ③跟腓（calcaneofibular）韌帶 ④後距腓（posterior talofibular）韌帶",
+   "q": "下列腳踝韌帶之強度，由強至弱順序，何者是正確的？①三角（deltoid）韌帶 ②前距腓（anterior talofibular）韌帶 ③跟腓（calcaneofibular）韌帶 ④後距腓（posterior talofibular）韌帶",
    "o": [
     "①②③④",
     "①③④②",

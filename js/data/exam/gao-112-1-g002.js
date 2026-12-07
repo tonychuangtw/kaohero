@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['gao-112-1-g002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "The goverment plans to ＿＿＿ a new tax on luxury goods in order to generate additional revenue for social welfareprograms.",
+   "q": "The goverment plans to ＿＿＿ a new tax on luxury goods in order to generate additional revenue for social welfare programs.",
    "o": [
     "impose",
     "impair",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['gao-112-1-g002'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Inadequacy of security measures is hard to be tackled, because community policing is expensive and, in an era ofbudget cuts, increasingly ＿＿＿ .",
+   "q": "Inadequacy of security measures is hard to be tackled, because community policing is expensive and, in an era of budget cuts, increasingly ＿＿＿ .",
    "o": [
     "lush",
     "rare",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['gao-112-1-g002'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "The willingness of readers to ＿＿＿ on the content of the stories rather than to accumulate knowledge of conceptsor terms will make the reading easier and more pleasant.",
+   "q": "The willingness of readers to ＿＿＿ on the content of the stories rather than to accumulate knowledge of concepts or terms will make the reading easier and more pleasant.",
    "o": [
     "reflate",
     "reflect",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['gao-112-1-g002'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "The charity was established to offer essential assitance to ＿＿＿ children who lack access to basic education andhealthcare.",
+   "q": "The charity was established to offer essential assitance to ＿＿＿ children who lack access to basic education and healthcare.",
    "o": [
     "overpassing",
     "underdeveloped",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['gao-112-1-g002'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "The industry is being ＿＿＿ by high interest rates and inflation; investors and economists are seriously worriedabout the current situation.",
+   "q": "The industry is being ＿＿＿ by high interest rates and inflation; investors and economists are seriously worried about the current situation.",
    "o": [
     "dispensed",
     "prevailed",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['gao-112-1-g002'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Despite the chaos and commotion around him, the wise old man remained _____ and continued to meditate inpeace.",
+   "q": "Despite the chaos and commotion around him, the wise old man remained _____ and continued to meditate in peace.",
    "o": [
     "intrusive",
     "devastated",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['gao-112-1-g002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "My art teacher always says that using the non-dominant hand could lift the spirits, free the imagination, and, mostimportantly, _____ creativity.",
+   "q": "My art teacher always says that using the non-dominant hand could lift the spirits, free the imagination, and, most importantly, _____ creativity.",
    "o": [
     "lease",
     "unleash",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['gao-112-1-g002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Plastic bags are not _____, that is, decades after they are buried in a landfill, they become nothing but still plasticbags.",
+   "q": "Plastic bags are not _____, that is, decades after they are buried in a landfill, they become nothing but still plastic bags.",
    "o": [
     "combustible",
     "reusable",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['gao-112-1-g002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The project deadline happens to _____ with my vacation plans, so I need to ensure that all work will be completedbefore I leave.",
+   "q": "The project deadline happens to _____ with my vacation plans, so I need to ensure that all work will be completed before I leave.",
    "o": [
     "cooperate",
     "coincide",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['gao-112-1-g002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The red carpet was filled with excited fans and flashing cameras as the _____ couple made their grand entrance tothe movie premiere.",
+   "q": "The red carpet was filled with excited fans and flashing cameras as the _____ couple made their grand entrance to the movie premiere.",
    "o": [
     "acquaitence",
     "celebrity",
@@ -684,7 +684,7 @@ window.APP_EXAM_PAPERS['gao-112-1-g002'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following factors is NOT the challenge to the research about the jellyfishTurritopsis dohrnii?",
+   "q": "According to the passage, which of the following factors is NOT the challenge to the research about the jellyfish Turritopsis dohrnii?",
    "o": [
     "The data collected is not enough, and the research is not continuous.",
     "Turritopsis dohrnii are under threat of too many predators.",
@@ -699,7 +699,7 @@ window.APP_EXAM_PAPERS['gao-112-1-g002'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following is the main factor how Turritopsis dohrnii might help to solve theproblem of ageing?",
+   "q": "According to the passage, which of the following is the main factor how Turritopsis dohrnii might help to solve the problem of ageing?",
    "o": [
     "People consume Turritopsis dohrnii to help fight diseases.",
     "Its gene may turn on or off the mechanism of cell trans-differentiation.",

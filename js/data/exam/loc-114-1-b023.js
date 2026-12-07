@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b023'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "為能夠在資料儲存或傳輸有更好的效率，使用壓縮技術。一個有名的技術稱為霍夫曼樹編碼（HuffmanTree Coding）。假設在一篇文章裡，出現 A 的次數是 45 次，B 是 20 次，C 是 25 次，D 是 6 次，E是 33 次，而 T 是 28 次，以此數據建構一棵霍夫曼樹。有關編碼 ACAT 需要多少位元？",
+   "q": "為能夠在資料儲存或傳輸有更好的效率，使用壓縮技術。一個有名的技術稱為霍夫曼樹編碼（Huffman Tree Coding）。假設在一篇文章裡，出現 A 的次數是 45 次，B 是 20 次，C 是 25 次，D 是 6 次，E是 33 次，而 T 是 28 次，以此數據建構一棵霍夫曼樹。有關編碼 ACAT 需要多少位元？",
    "o": [
     "7",
     "8",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "考慮以下 C 語言程式片段，執行後 data[]的內容，下列何者正確？int data[]={10,20,30,40,50},n=5,i;for(i=0;i<n/2;i++){data[n-i-1]+=data[i];data[i]=data[n-i-1]-data[i];data[n-i-1]-=data[i];}",
+   "q": "考慮以下 C 語言程式片段，執行後 data[]的內容，下列何者正確？int data[]={10,20,30,40,50},n=5,i; for(i=0;i<n/2;i++){data[n-i-1]+=data[i];data[i]=data[n-i-1]-data[i];data[n-i-1]-=data[i];}",
    "o": [
     "10,20,30,40,50",
     "50,40,30,20,10",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b023'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "邊界閘道協定（Border Gateway Protocol, BGP）是用於網際網路中，自治系統（Autonomous System,AS）之間交換路由資訊的標準協定。有關 BGP 中的 AS_PATH 屬性，可以用來達成下列何種功能？",
+   "q": "邊界閘道協定（Border Gateway Protocol, BGP）是用於網際網路中，自治系統（Autonomous System, AS）之間交換路由資訊的標準協定。有關 BGP 中的 AS_PATH 屬性，可以用來達成下列何種功能？",
    "o": [
     "防止路由迴圈",
     "實現負載均衡",

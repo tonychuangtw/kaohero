@@ -427,9 +427,9 @@ window.APP_EXAM_PAPERS['gao-111-1-p016'] = {
    "type": "single",
    "q": "有關失業的成本（costs of the unemployment），下列敘述何者錯誤？",
    "o": [
-    "失業的成本包括產出下滑等經濟成本（economic costs） ＿＿＿ 、失業者抑鬱和自尊受損等心理成本（psychologicalcosts），和自殺與犯罪率增加等社會成本（social costs）",
+    "失業的成本包括產出下滑等經濟成本（economic costs） ＿＿＿ 、失業者抑鬱和自尊受損等心理成本（psychological costs），和自殺與犯罪率增加等社會成本（social costs）",
     "失業的經濟成本（economic costs）完全是由失業者自己承擔，因為失業者失去了工作收入；而經濟社會並沒有承擔任何的經濟成本，社會承擔的是自殺與犯罪率增加等的社會成本",
-    "失業救濟金（unemployment benefits）可以部分降低失業者的經濟壓力、心理及社會成本（psychologicaland social costs），但卻可能拖長了失業期間",
+    "失業救濟金（unemployment benefits）可以部分降低失業者的經濟壓力、心理及社會成本（psychological and social costs），但卻可能拖長了失業期間",
     "失業期間越長，人們面臨的經濟與心理成本就越高，解決失業的代價就越高"
    ],
    "a": 1,
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p016'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "內生成長模型（endogenous growth model）指出，研究與發展（research and development）與創新（innovation）是驅動每人所得（per capita income）永續增長的因素之一，而熊彼特（Schumpeter）的「創造性破壞（creativedestruction）」理論則說明：",
+   "q": "內生成長模型（endogenous growth model）指出，研究與發展（research and development）與創新（innovation）是驅動每人所得（per capita income）永續增長的因素之一，而熊彼特（Schumpeter）的「創造性破壞（creative destruction）」理論則說明：",
    "o": [
     "既有生產者（incumbent producers）透過創新方法，以破壞經濟秩序來獲取利益，造成經濟進步",
     "新產品生產者（new product producers）藉由創新新產品，將既有生產者（incumbent producers）驅離產業，並驅動經濟進步",

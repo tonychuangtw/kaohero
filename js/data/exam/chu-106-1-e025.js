@@ -465,7 +465,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e025'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "國際檔案權威檔團體、個人與家族標準（International Standard Archival Authority Record for Corporate Body,Persons and Families）是由下列那一單位所制定？",
+   "q": "國際檔案權威檔團體、個人與家族標準（International Standard Archival Authority Record for Corporate Body, Persons and Families）是由下列那一單位所制定？",
    "o": [
     "國際檔案協會（International Council on Archives）",
     "國際圖書館協會聯盟（International Federation of Library Associations and Institutions）",

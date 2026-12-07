@@ -228,7 +228,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "關於華語兒童構音與音韻測驗（Articulatory and Phonological Test for Mandarin-SpeakingChildren, APTMC）的內容與施測方式，下列何者正確？",
+   "q": "關於華語兒童構音與音韻測驗（Articulatory and Phonological Test for Mandarin-Speaking Children, APTMC）的內容與施測方式，下列何者正確？",
    "o": [
     "可用於3歲孩童",
     "內容屬於單詞類型的構音測驗",
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "根據口腔構音動作複雜度分析，在複誦下列那一個短語時，對發展性言語失用症（developmentalapraxia of speech）兒童來說最為困難？",
+   "q": "根據口腔構音動作複雜度分析，在複誦下列那一個短語時，對發展性言語失用症（developmental apraxia of speech）兒童來說最為困難？",
    "o": [
     "筆記本",
     "太辣了",

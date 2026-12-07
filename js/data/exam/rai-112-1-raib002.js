@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raib002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "This area used to be an agricultural land with dozens of farms, but the ＿＿＿ of factories has changed itslandscape.",
+   "q": "This area used to be an agricultural land with dozens of farms, but the ＿＿＿ of factories has changed its landscape.",
    "o": [
     "association",
     "construction",

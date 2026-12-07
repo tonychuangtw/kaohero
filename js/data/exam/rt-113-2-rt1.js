@@ -410,7 +410,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列那些部位含有吸氣神經元？①呼吸調節中樞（pneumotaxic center） ②長吸中樞（apneusticcenter） ③背側呼吸群（dorsal respiratory groups） ④腹側呼吸群（ventral respiratorygroups）中的疑核（nucleus ambiguus） ⑤腹側呼吸群（ventral respiratory groups）中的後疑核（nucleus retroambiguus） ⑥Bötzinger complex",
+   "q": "下列那些部位含有吸氣神經元？①呼吸調節中樞（pneumotaxic center） ②長吸中樞（apneustic center） ③背側呼吸群（dorsal respiratory groups） ④腹側呼吸群（ventral respiratory groups）中的疑核（nucleus ambiguus） ⑤腹側呼吸群（ventral respiratory groups）中的後疑核（nucleus retroambiguus） ⑥Bötzinger complex",
    "o": [
     "①②③④",
     "②③④⑤",
@@ -856,7 +856,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "人體血液中的酸鹼平衡，會遵循下方所列之「亨德森-哈塞爾巴爾赫方程式」（Henderson-Hasselbalchequation）。若血液pH = 7.4，PaCO₂ = 40 mm Hg時，[HCO₃⁻]應為多少mEq/L？",
+   "q": "人體血液中的酸鹼平衡，會遵循下方所列之「亨德森-哈塞爾巴爾赫方程式」（Henderson-Hasselbalch equation）。若血液pH = 7.4，PaCO₂ = 40 mm Hg時，[HCO₃⁻]應為多少mEq/L？",
    "o": [
     "16",
     "20",
@@ -1066,7 +1066,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列抗憂鬱藥物（antidepressants）中，何者屬於選擇性血清素回收抑制劑（selective serotoninreuptake inhibitor）？",
+   "q": "下列抗憂鬱藥物（antidepressants）中，何者屬於選擇性血清素回收抑制劑（selective serotonin reuptake inhibitor）？",
    "o": [
     "bupropion",
     "fluoxetine",

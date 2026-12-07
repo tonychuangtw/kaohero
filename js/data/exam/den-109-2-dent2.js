@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下圖（白色箭頭所指）所見為多核巨細胞內之微生物，經特殊染色後呈現圖中左下方塊之米老鼠耳朵（MickeyMouse ears）外觀，是下列何種疾病之特徵？",
+   "q": "下圖（白色箭頭所指）所見為多核巨細胞內之微生物，經特殊染色後呈現圖中左下方塊之米老鼠耳朵（Mickey Mouse ears）外觀，是下列何種疾病之特徵？",
    "o": [
     "南美釀母菌病（paracoccidioidomycosis）",
     "組織漿球菌病（histoplasmosis）",

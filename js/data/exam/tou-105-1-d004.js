@@ -51,7 +51,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Jet _______ is a temporary sleep problem that can affect anyone who quickly travels across multiple timezones.eg",
+   "q": "Jet _______ is a temporary sleep problem that can affect anyone who quickly travels across multiple time zones.eg",
    "o": [
     "",
     "",
@@ -83,7 +83,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan's railroads are far more than just a tool of _______; they embody a deep affinity with thedevelopment of local culture and society.",
+   "q": "Taiwan's railroads are far more than just a tool of _______; they embody a deep affinity with the development of local culture and society.",
    "o": [
     "",
     "",
@@ -99,7 +99,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Front Desk: How may we help you?Guest: I didn’t make a(n) _______, but I’m wondering if you have any rooms available for tonight.conclusion ＿＿＿ inclusion",
+   "q": "Front Desk: How may we help you? Guest: I didn’t make a(n) _______, but I’m wondering if you have any rooms available for tonight. conclusion ＿＿＿ inclusion",
    "o": [
     "",
     "",
@@ -195,7 +195,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Sally is a shopaholic. Whenever there is a _______of the kind where you can buy three items and only payfor two, she goes completely mad and feels a need to buy all items in the store.nt",
+   "q": "Sally is a shopaholic. Whenever there is a _______of the kind where you can buy three items and only pay for two, she goes completely mad and feels a need to buy all items in the store. nt",
    "o": [
     "",
     "",
@@ -211,7 +211,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "The Alishan area was originally settled by the Tsou tribe of the Taiwanese aborigines; the name _______from the aboriginal word Jarissang.divides ＿＿＿ drives",
+   "q": "The Alishan area was originally settled by the Tsou tribe of the Taiwanese aborigines; the name _______from the aboriginal word Jarissang. divides ＿＿＿ drives",
    "o": [
     "",
     "",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "The UK Home Office has announced the expansion of its _______ Traveller service to Hong Kong,Singapore, South Korea and Taiwan on 25 January, 2016.",
+   "q": "The UK Home Office has announced the expansion of its _______ Traveller service to Hong Kong, Singapore, South Korea and Taiwan on 25 January, 2016.",
    "o": [
     "",
     "",
@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Tour leaders need knowledge of the places they are visiting, and they are also _______ the logistics andplanning of a trip, ensuring everything runs smoothly.covered with",
+   "q": "Tour leaders need knowledge of the places they are visiting, and they are also _______ the logistics and planning of a trip, ensuring everything runs smoothly. covered with",
    "o": [
     "",
     "",
@@ -323,7 +323,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "The couple hoped that going on a trip together would _______ their relationship.into",
+   "q": "The couple hoped that going on a trip together would _______ their relationship. into",
    "o": [
     "",
     "",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Despite a kid, Nezha saved his town people from the Sea Dragon King’s _______ at the price of his life.Because of his bravery and compassion, he was later regarded as the Third Prince Deity worshipped inmany temples in Taiwan.",
+   "q": "Despite a kid, Nezha saved his town people from the Sea Dragon King’s _______ at the price of his life. Because of his bravery and compassion, he was later regarded as the Third Prince Deity worshipped in many temples in Taiwan.",
    "o": [
     "",
     "",
@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "At the start of the bridge is the stairway _______ down to the trail.putting ＿＿＿ writing",
+   "q": "At the start of the bridge is the stairway _______ down to the trail. putting ＿＿＿ writing",
    "o": [
     "",
     "",
@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "The _______ zone is a great place to watch crabs and other wildlife as you enjoy the sound of the wavescrashing against the shore.",
+   "q": "The _______ zone is a great place to watch crabs and other wildlife as you enjoy the sound of the waves crashing against the shore.",
    "o": [
     "",
     "",
@@ -451,7 +451,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A number of Taiwanese artists have strived to convert old sugar _______ into exhibition and performancespace.",
+   "q": "A number of Taiwanese artists have strived to convert old sugar _______ into exhibition and performance space.",
    "o": [
     "",
     "",
@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Founded in 1999, Yunlin International Puppet Arts Festival has supported a variety of performing schoolsto _______ the heritage of glove puppetry culture.",
+   "q": "Founded in 1999, Yunlin International Puppet Arts Festival has supported a variety of performing schools to _______ the heritage of glove puppetry culture.",
    "o": [
     "",
     "",
@@ -529,7 +529,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Chiayi City International Band Festival has recently _______ many performing teams from all over theworld, transforming itself from a southern town into a band music city.",
+   "q": "Chiayi City International Band Festival has recently _______ many performing teams from all over the world, transforming itself from a southern town into a band music city.",
    "o": [
     "",
     "",
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Since 2001, local governments have competed to _______ Taiwan Lantern Festival, which wasrecommended as one of the best holiday celebration events by the Discovery Channel in 2007.reduce",
+   "q": "Since 2001, local governments have competed to _______ Taiwan Lantern Festival, which was recommended as one of the best holiday celebration events by the Discovery Channel in 2007. reduce",
    "o": [
     "",
     "",
@@ -561,7 +561,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Formosa coast of Taidong is recognized as the latest surfing competition _______ in Asia by the AsianSurfing Championship (ASC), demonstrating its potential for international sports tourism.",
+   "q": "Formosa coast of Taidong is recognized as the latest surfing competition _______ in Asia by the Asian Surfing Championship (ASC), demonstrating its potential for international sports tourism.",
    "o": [
     "",
     "",
@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Artists from home and abroad _______ and exhibited their sand sculptures along the northeast coast in theFulong International Sand Sculpture Festival.",
+   "q": "Artists from home and abroad _______ and exhibited their sand sculptures along the northeast coast in the Fulong International Sand Sculpture Festival.",
    "o": [
     "",
     "",
@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "In recent years, many disused industrial sites around Taiwan have been _______ into cultural-creative hubs,where local residents and international travelers like to check out shops selling creative-design householdgoods and decorations.",
+   "q": "In recent years, many disused industrial sites around Taiwan have been _______ into cultural-creative hubs, where local residents and international travelers like to check out shops selling creative-design household goods and decorations.",
    "o": [
     "",
     "",
@@ -625,7 +625,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "In a recent online _______, camping enthusiasts voted for Taiwan’s best campsites, which are surroundedby breathtaking scenery and are close to mountain trails.",
+   "q": "In a recent online _______, camping enthusiasts voted for Taiwan’s best campsites, which are surrounded by breathtaking scenery and are close to mountain trails.",
    "o": [
     "",
     "",
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "To _______ a friendly tourism environment, the Taiwan Tourism Bureau sets up the Information Stationmobile website, which can be found by searching for “Taiwan ask me.”",
+   "q": "To _______ a friendly tourism environment, the Taiwan Tourism Bureau sets up the Information Station mobile website, which can be found by searching for “Taiwan ask me.”",
    "o": [
     "",
     "",
@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "One of the most exhilarating outings in the Taipei area is a trip to Jiufen and Jinguashi, twin historic miningsettlements _______ the northeast coast, with a vast swath of blue ocean laid out far below.",
+   "q": "One of the most exhilarating outings in the Taipei area is a trip to Jiufen and Jinguashi, twin historic mining settlements _______ the northeast coast, with a vast swath of blue ocean laid out far below.",
    "o": [
     "",
     "",
@@ -673,7 +673,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "The skywalk allows tourists to take in the breathtaking mountain view of the narrow deep valley downwhich the torrents of the waterfall _______.",
+   "q": "The skywalk allows tourists to take in the breathtaking mountain view of the narrow deep valley down which the torrents of the waterfall _______.",
    "o": [
     "",
     "",
@@ -753,7 +753,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The bicycle path gives cyclists a close and personal feel with the rural valley full of _______ fields and fruitplantations, which are crisscrossed by a network of irrigation canals.ulder",
+   "q": "The bicycle path gives cyclists a close and personal feel with the rural valley full of _______ fields and fruit plantations, which are crisscrossed by a network of irrigation canals. ulder",
    "o": [
     "",
     "",
@@ -783,7 +783,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Generally speaking, tour guides are _______ to know a city (or country) intimately and offer guestsinterpretive information such as history and anecdotes on all sites.predicted",
+   "q": "Generally speaking, tour guides are _______ to know a city (or country) intimately and offer guests interpretive information such as history and anecdotes on all sites. predicted",
    "o": [
     "",
     "",
@@ -799,7 +799,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "In the water-theme park, kids as well as adults can _______ around water fountains or ride swan-shapedpaddleboats on the lake.flex ＿＿＿ stalk",
+   "q": "In the water-theme park, kids as well as adults can _______ around water fountains or ride swan-shaped paddleboats on the lake.flex ＿＿＿ stalk",
    "o": [
     "",
     "",
@@ -815,7 +815,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Traditional Chinese food can be found all over Taiwan, but the island's night markets are the placeswhere _______ can be found in abundance.sickles ＿＿＿ shacks ＿＿＿ sacks",
+   "q": "Traditional Chinese food can be found all over Taiwan, but the island's night markets are the places where _______ can be found in abundance. sickles ＿＿＿ shacks ＿＿＿ sacks",
    "o": [
     "",
     "",
@@ -863,7 +863,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "The Taipei Metro is both cheap and easy to use. Transfers between lines are _______ close to each other,and the stations serve most areas of Taipei.",
+   "q": "The Taipei Metro is both cheap and easy to use. Transfers between lines are _______ close to each other, and the stations serve most areas of Taipei.",
    "o": [
     "",
     "",
@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "The Fort San Domingo was originally a wooden fort built by the Spanish in 1629 at Tamsui District, NewTaipei City, Taiwan. It _______ near Hobe Fort, which was built during Qing rule.",
+   "q": "The Fort San Domingo was originally a wooden fort built by the Spanish in 1629 at Tamsui District, New Taipei City, Taiwan. It _______ near Hobe Fort, which was built during Qing rule.",
    "o": [
     "",
     "",
@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Because of inexperience, John is not very _______ in handling such a big team of people.onsiderate",
+   "q": "Because of inexperience, John is not very _______ in handling such a big team of people. onsiderate",
    "o": [
     "",
     "",
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "The old picture always _______ me of the pleasant holiday I had with my friends.admires ＿＿＿ inspires",
+   "q": "The old picture always _______ me of the pleasant holiday I had with my friends. admires ＿＿＿ inspires",
    "o": [
     "",
     "",
@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Check your bags and clothing to make sure you are not carrying any _______ items or substances into yourdestination country.",
+   "q": "Check your bags and clothing to make sure you are not carrying any _______ items or substances into your destination country.",
    "o": [
     "",
     "",
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "With so many legal hotel _______, let’s give up risking a short-term rental.gulations",
+   "q": "With so many legal hotel _______, let’s give up risking a short-term rental. gulations",
    "o": [
     "",
     "",
@@ -1131,7 +1131,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "What happened when the earliest example of “pâte-de-verre” was discovered in 1968?liuli works quickly began to drop.terest in the art form.liuli works.",
+   "q": "What happened when the earliest example of “pâte-de-verre” was discovered in 1968?liuli works quickly began to drop. terest in the art form.liuli works.",
    "o": [
     "",
     "",
@@ -1148,7 +1148,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following statements about liuli is NOT true?Liuli artists often use many different colors to liven up their works.liuli works.",
+   "q": "Which of the following statements about liuli is NOT true? Liuli artists often use many different colors to liven up their works. liuli works.",
    "o": [
     "",
     "",
@@ -1165,7 +1165,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "How can we best describe the history of Liuligongfang?s when it was founded in 1987.",
+   "q": "How can we best describe the history of Liuligongfang? s when it was founded in 1987.",
    "o": [
     "",
     "",
@@ -1182,7 +1182,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "According to the article, what are the founders of Liuligongfang trying to achieve with their work?liuli with current ideas.liuli works more affordable for common people.liuli so it can be produced faster.liuli artists to try and replicate works from the Zhou Dynasty.",
+   "q": "According to the article, what are the founders of Liuligongfang trying to achieve with their work? liuli with current ideas. liuli works more affordable for common people. liuli so it can be produced faster. liuli artists to try and replicate works from the Zhou Dynasty.",
    "o": [
     "",
     "",
@@ -1199,7 +1199,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "What would be the most suitable title for this article?Liuliary Technique of Glass CastingThis is my first time volunteering at an organic farm in Taiwan. I have learnt a lot about organic farming",
+   "q": "What would be the most suitable title for this article? Liuliary Technique of Glass Casting This is my first time volunteering at an organic farm in Taiwan. I have learnt a lot about organic farming",
    "o": [
     "",
     "",
@@ -1267,7 +1267,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "What would Sally NOT like to share with visitors?al issues",
+   "q": "What would Sally NOT like to share with visitors? al issues",
    "o": [
     "",
     "",
@@ -1284,7 +1284,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d004'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "What might the volunteer NOT learn from the farm experience?diagnosis",
+   "q": "What might the volunteer NOT learn from the farm experience? diagnosis",
    "o": [
     "",
     "",

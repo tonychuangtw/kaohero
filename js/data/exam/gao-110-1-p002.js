@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "The candidate had been ＿＿＿ that he could beat his rival and win the election; the result, however, turned out tobe the opposite.",
+   "q": "The candidate had been ＿＿＿ that he could beat his rival and win the election; the result, however, turned out to be the opposite.",
    "o": [
     "accused",
     "convinced",

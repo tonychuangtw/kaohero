@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['vet-104-2-vet5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於世界動物衛生組織（OIE）定義之多種動物傳染病（multiple speciesdiseases）？",
+   "q": "下列何者不屬於世界動物衛生組織（OIE）定義之多種動物傳染病（multiple species diseases）？",
    "o": [
     "假性狂犬病",
     "傳染性華氏囊病",

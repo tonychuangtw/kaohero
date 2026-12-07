@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p009'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "有關「社區資源缺乏（deficiency of community based approach）」與「社區資產累積（asset based communitydevelopment）」取向的敘述，下列何者正確？",
+   "q": "有關「社區資源缺乏（deficiency of community based approach）」與「社區資產累積（asset based community development）」取向的敘述，下列何者正確？",
    "o": [
     "社區資源缺乏取向，比較重視自我動力、強調推展社區本身的資源、希望透過互助合作滿足需求",
     "社區資產累積取向，比較看重發掘社會問題、評估社區底層缺乏的需求、期望引入捐獻填補需求",

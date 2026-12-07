@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "運動神經傳導檢查，量測距離（distance）、近端潛值（proximal latency）與遠端潛值（distallatency），則神經傳導速度（motor NCV）為何？",
+   "q": "運動神經傳導檢查，量測距離（distance）、近端潛值（proximal latency）與遠端潛值（distal latency），則神經傳導速度（motor NCV）為何？",
    "o": [
     "距離 ÷（近端潛值－遠端潛值）",
     "距離 ÷（遠端潛值－近端潛值）",
@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "胃食道逆流的病人，食道的鱗狀上皮（squamous epithelium）被腸道柱狀上皮（intestinal-type columnarepithelium）取代，這種變化稱為下列何者？",
+   "q": "胃食道逆流的病人，食道的鱗狀上皮（squamous epithelium）被腸道柱狀上皮（intestinal-type columnar epithelium）取代，這種變化稱為下列何者？",
    "o": [
     "增生（hyperplasia）",
     "肥大（hypertrophy）",
@@ -741,7 +741,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "結核病的結節（tubercle），在病理切片檢查可以觀察到下列何種組織病理的特徵？①脂肪皂化（fatsaponification） ②肉芽腫性發炎（granulomatous inflammation） ③乾酪性壞死（caseousnecrosis） ④出血性壞死（hemorrhagic necrosis） ⑤氣性壞疽（gas gangrene）",
+   "q": "結核病的結節（tubercle），在病理切片檢查可以觀察到下列何種組織病理的特徵？①脂肪皂化（fat saponification） ②肉芽腫性發炎（granulomatous inflammation） ③乾酪性壞死（caseous necrosis） ④出血性壞死（hemorrhagic necrosis） ⑤氣性壞疽（gas gangrene）",
    "o": [
     "①②",
     "②③",

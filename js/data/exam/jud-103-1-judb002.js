@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['jud-103-1-judb002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Leonardo da Vinci was _____ by mathematics, applied it to his paintings and for many years thought it containedthe key to all knowledge.",
+   "q": "Leonardo da Vinci was _____ by mathematics, applied it to his paintings and for many years thought it contained the key to all knowledge.",
    "o": [
     "besieged",
     "fascinated",
@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['jud-103-1-judb002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following correctly describes the values and beliefs of Columbus and most European travelers of histime?",
+   "q": "Which of the following correctly describes the values and beliefs of Columbus and most European travelers of his time?",
    "o": [
     "They believed that all men were created equal.",
     "They considered it wrong to change people’s religious faith.",

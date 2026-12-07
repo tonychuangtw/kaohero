@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病在FAB的分類系統中是屬於骨髓分化不良症候群（myelodysplastic syndrome），但是在2008年出版的WHO分類系統中，被歸類為MDS/MPN（myelodysplasticsyndrome/myeloproliferative neoplasms）？",
+   "q": "下列何種疾病在FAB的分類系統中是屬於骨髓分化不良症候群（myelodysplastic syndrome），但是在2008年出版的WHO分類系統中，被歸類為MDS/MPN（myelodysplastic syndrome/myeloproliferative neoplasms）？",
    "o": [
     "chronic myeloid leukemia",
     "chronic myelomonocytic leukemia",
@@ -798,7 +798,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "與dense granules有關",
     "與alpha granules有關",
     "以epinephrine誘導血小板凝集時，反應曲線之初級波（primary wave）發生異常",
-    "Hermansky-Pudlak syndrome是指與白化症（oculocutaneous albinism）相關的storage pooldisease"
+    "Hermansky-Pudlak syndrome是指與白化症（oculocutaneous albinism）相關的storage pool disease"
    ],
    "a": 2,
    "exp": "✅ (C) Storage pool deficiency 主要造成血小板致凝劑（如 epinephrine、collagen、ADP）誘導之凝集「第二波（secondary wave）」異常，初級波通常正常；epinephrine 誘導之反應本就常僅有初級波後不再上升，故此敘述錯誤，選 C。\n❌ (A) 與 dense granule 缺乏有關（如 δ-storage pool disease）。\n❌ (B) 亦與 alpha granule 缺乏有關（如 gray platelet syndrome）。\n❌ (D) Hermansky-Pudlak syndrome 為 dense granule 缺乏合併 oculocutaneous albinism。\n📚 出處：血小板 storage pool deficiency 之病理與凝集試驗特徵。"

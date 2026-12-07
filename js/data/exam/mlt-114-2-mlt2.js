@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是急性淋巴性白血病（acute lymphoblastic leukemia, ALL）或慢性骨髓性白血病（chronicmyeloid leukemia, CML）的病人常見之 BCR::ABL1 fusion proteins？",
+   "q": "下列何者不是急性淋巴性白血病（acute lymphoblastic leukemia, ALL）或慢性骨髓性白血病（chronic myeloid leukemia, CML）的病人常見之 BCR::ABL1 fusion proteins？",
    "o": [
     "p170",
     "p190",
@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt2'] = {
    "type": "single",
    "q": "關於 T lymphocytes 的功能，下列敘述何者最不適當？",
    "o": [
-    "Th2 cells（helper T cells, type 2）製造 IL-2、IFN-γ及 TNF-α，以促進 cell-mediated immuneresponse",
+    "Th2 cells（helper T cells, type 2）製造 IL-2、IFN-γ及 TNF-α，以促進 cell-mediated immune response",
     "gamma/delta（γ/δ）T lymphocytes 在胸腺發育後轉移到上皮組織，是執行防禦外來病源的第一道防線",
     "cytotoxic T lymphocyte 表達 CD8，能殺死腫瘤細胞以及受病毒或細菌感染的細胞",
     "regulatory T lymphocyte 的作用，是抑制其他 T 細胞的免疫反應"

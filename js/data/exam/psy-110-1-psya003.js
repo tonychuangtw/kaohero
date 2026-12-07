@@ -32,7 +32,7 @@ window.APP_EXAM_PAPERS['psy-110-1-psya003'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "對於「心理計量取向（psychometric approach）」與「心理衡鑑取向（psychological assessmentapproach）」之間的比較，下列敘述何者錯誤？",
+   "q": "對於「心理計量取向（psychometric approach）」與「心理衡鑑取向（psychological assessment approach）」之間的比較，下列敘述何者錯誤？",
    "o": [
     "前者以資料描述為導向；後者以問題解決為導向",
     "前者的資料蒐集完全依賴客觀的心理測驗；後者的資料蒐集完全依賴主觀的晤談與行為觀察",

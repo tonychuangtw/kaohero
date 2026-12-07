@@ -21,7 +21,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b009'] = {
    "type": "single",
    "q": "關於「破窗理論」（Broken Window Theory）警政策略之敘述，下列何者錯誤？",
    "o": [
-    "破窗理論係美國學者 Wilson 與 Kelling 於「警察與社區安全：破窗（Police and NeighborhoodSafety：Broken Windows）」提出",
+    "破窗理論係美國學者 Wilson 與 Kelling 於「警察與社區安全：破窗（Police and Neighborhood Safety：Broken Windows）」提出",
     "破窗理論衍生的警政模式，即為著名的「情資導向警政策略」（Intelligence-Led Policing）",
     "破窗理論認為警察不應僅關注重大犯罪，也應該留意轄區中的輕微犯罪",
     "破窗理論是一種以預防為主的警政模式"

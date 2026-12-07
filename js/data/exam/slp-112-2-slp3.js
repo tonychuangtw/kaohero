@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['slp-112-2-slp3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "依序排列出學齡前幼兒的溝通意圖發展順序：①是非問題（yes/no question） ②間接請求（indirectrequest） ③誘發重述（elicited repetition） ④請求同意（request permission）",
+   "q": "依序排列出學齡前幼兒的溝通意圖發展順序：①是非問題（yes/no question） ②間接請求（indirect request） ③誘發重述（elicited repetition） ④請求同意（request permission）",
    "o": [
     "④②③①",
     "①③②④",

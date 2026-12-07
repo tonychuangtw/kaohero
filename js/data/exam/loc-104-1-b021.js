@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b021'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "在「題內關鍵字索引」（Keyword-in-Context Index）及「專題選粹系統」（Selective Dissemination of Information, SDI）有重要貢獻，並且於 1964 年獲得「美國資訊科學與技術學會」（ASIS&T）最佳貢獻獎(Award of Merit)的資訊科學先驅（Pioneerof Information Science）是：",
+   "q": "在「題內關鍵字索引」（Keyword-in-Context Index）及「專題選粹系統」（Selective Dissemination of Information, SDI）有重要貢獻，並且於 1964 年獲得「美國資訊科學與技術學會」（ASIS&T）最佳貢獻獎(Award of Merit)的資訊科學先驅（Pioneer of Information Science）是：",
    "o": [
     "約瑟夫．貝克（Joseph Becker）",
     "漢茲．彼得．魯恩（Hans Peter Luhn）",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b021'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "依據美國 RUSA（參考服務及使用者服務學會）訂定之\"Guidelines for Behavioral Performance of Reference and InformationService Providers\"，有關參考館員的行為準則，何者錯誤？",
+   "q": "依據美國 RUSA（參考服務及使用者服務學會）訂定之\"Guidelines for Behavioral Performance of Reference and Information Service Providers\"，有關參考館員的行為準則，何者錯誤？",
    "o": [
     "讓讀者感覺可以自在地接近參考館員並詢問問題",
     "顯示對任何讀者提問的興趣",

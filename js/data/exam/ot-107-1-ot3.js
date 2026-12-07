@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列有關羅文史坦職能治療認知評估（Loewenstein Occupational Therapy Cognitive Assessment,LOTCA）的敘述，何者錯誤？",
+   "q": "下列有關羅文史坦職能治療認知評估（Loewenstein Occupational Therapy Cognitive Assessment, LOTCA）的敘述，何者錯誤？",
    "o": [
     "評估內容包括定向感、注意力及思考操作（thinking operations）",
     "評估的範圍概念屬職能表現要素（performance components）",

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "根據Enlow的發現，有關maxilla 和mandible在生長發育過程中的骨重塑（boneremodeling），下列敘述何者錯誤？",
+   "q": "根據Enlow的發現，有關maxilla 和mandible在生長發育過程中的骨重塑（bone remodeling），下列敘述何者錯誤？",
    "o": [
     "maxilla的前緣為骨吸收",
     "鼻腔底部為骨沈積",
@@ -768,7 +768,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent6'] = {
    "q": "關於吸指癖（digit sucking habits），下列敘述何者錯誤？",
    "o": [
     "兩歲前小孩具有吸指癖是正常的",
-    "吸指癖持續超過四歲，易導致上顎前牙唇側傾斜及空隙（labial flaring and protrusivespacing）",
+    "吸指癖持續超過四歲，易導致上顎前牙唇側傾斜及空隙（labial flaring and protrusive spacing）",
     "吸指癖不會干擾下顎門牙萌發，也不會導致前牙開咬",
     "阻斷性治療時機取決於病人的年齡、心理狀況、合作意願"
    ],

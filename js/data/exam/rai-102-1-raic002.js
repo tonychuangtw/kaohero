@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Cashier: The total is $2,500. Will this be cash or charge?Mary:Cashier: No, I’m afraid not.",
+   "q": "Cashier: The total is $2,500. Will this be cash or charge? Mary:Cashier: No, I’m afraid not.",
    "o": [
     "How will you like it?",
     "Do you take JCB Card?",
@@ -519,7 +519,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Diane: You’ll never believe this!Jane: ＿＿＿ ?Diane: I got an A on my math test.Jane: That’s great. Congratulations!",
+   "q": "Diane: You’ll never believe this! Jane: ＿＿＿ ?Diane: I got an A on my math test. Jane: That’s great. Congratulations!",
    "o": [
     "How’s it going?",
     "How’ve you been?",

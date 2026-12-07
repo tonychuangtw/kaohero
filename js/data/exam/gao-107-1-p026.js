@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p026'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "為了檢查資料是否正確，電腦常在每筆資料後增加一個位元核對，這個位元稱為同位核對位元（ParityCheck Bit），請問當資料為 01101011 時，若採用偶數同位核對，則該同位核對位元應為：",
+   "q": "為了檢查資料是否正確，電腦常在每筆資料後增加一個位元核對，這個位元稱為同位核對位元（Parity Check Bit），請問當資料為 01101011 時，若採用偶數同位核對，則該同位核對位元應為：",
    "o": [
     "10010100",
     "10100100",
@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p026'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列的 Java 程式執行後輸出為何？import java.lang.*;class test{public static void main (String[] argv){int x=0, y=0;String a=new String(\"test\");String b=new String(\"test\");if (a==b) x++;if (a.compareTo(b)==0) y++;System.out.println(x+\" \"+y);}}",
+   "q": "下列的 Java 程式執行後輸出為何？import java.lang.*;class test{public static void main (String[] argv){int x=0, y=0;String a=new String(\"test\"); String b=new String(\"test\"); if (a==b) x++;if (a.compareTo(b)==0) y++;System.out.println(x+\" \"+y);}}",
    "o": [
     "00",
     "01",

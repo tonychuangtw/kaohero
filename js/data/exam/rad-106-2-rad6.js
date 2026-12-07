@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列放射藥物何者最適於用在心電圖閘門心肌灌注單光子電腦斷層掃描（ECG-gated myocardial perfusionSPECT），計算心臟射出分率（ejection fraction）和評估局部心壁運動（regional wall motion）？",
+   "q": "下列放射藥物何者最適於用在心電圖閘門心肌灌注單光子電腦斷層掃描（ECG-gated myocardial perfusion SPECT），計算心臟射出分率（ejection fraction）和評估局部心壁運動（regional wall motion）？",
    "o": [
     "201Tl-TlCl",
     "99mTc-labeled red blood cells",
@@ -1056,7 +1056,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "PET系統所偵測到的訊號之random coincidence rate的定義為何？（假設每一支detector的偵測效率皆相同，Rs: single channel noncoincidence rate, Rt: random coincidence count rate, ∆T: coincidence timingwindow）",
+   "q": "PET系統所偵測到的訊號之random coincidence rate的定義為何？（假設每一支detector的偵測效率皆相同，Rs: single channel noncoincidence rate, Rt: random coincidence count rate, ∆T: coincidence timing window）",
    "o": [
     "R =∆T×Rt s",
     "R =∆T×R ×Rt s s",

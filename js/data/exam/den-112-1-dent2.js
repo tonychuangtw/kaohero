@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "牙科陶瓷依結晶（crystalline）相和玻璃（glassy）相組成的比例可分為長石系陶瓷（feldspathic ceramics）、玻璃質陶瓷（glass-dominated ceramics）、結晶質陶瓷（crystalline-dominated ceramics）和全結晶陶瓷（crystallineceramics）等四種，下列敘述何者錯誤？",
+   "q": "牙科陶瓷依結晶（crystalline）相和玻璃（glassy）相組成的比例可分為長石系陶瓷（feldspathic ceramics）、玻璃質陶瓷（glass-dominated ceramics）、結晶質陶瓷（crystalline-dominated ceramics）和全結晶陶瓷（crystalline ceramics）等四種，下列敘述何者錯誤？",
    "o": [
     "長石系陶瓷具有良好的美觀性，可用於前牙牙冠鑲面（veneer）",
     "白榴石玻璃陶瓷為玻璃質陶瓷，常用於後牙高咬合乘載區",
@@ -738,7 +738,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於積層製造技術（additive manufacturing technology）？①computer-aided milling（CAM） ②fuseddeposition modeling（FDM） ③stereolithography（SLA） ④selective laser melting（SLM） ⑤direct metal lasersintering（DMLS）",
+   "q": "下列何者屬於積層製造技術（additive manufacturing technology）？①computer-aided milling（CAM） ②fused deposition modeling（FDM） ③stereolithography（SLA） ④selective laser melting（SLM） ⑤direct metal laser sintering（DMLS）",
    "o": [
     "①②③④",
     "①②③⑤",
@@ -1092,7 +1092,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent2'] = {
     "內在凝血路徑中，凝血酶原（prothrombin）會在鈣與磷脂質（phosphatidylserine）與 Va、VIIIa、Xa、IXa 凝血因子存在下，轉化為凝血酶 （thrombin）",
     "抗凝血酶 III（antithrombin III）是一種絲氨酸蛋白酶，可以經由與凝血酶（thrombin）和 IXa、Xa 及 XIIa 等因子結合，抑制血栓形成",
     "血栓溶解劑鏈球菌激酶（streptokinase）為一種可以直接將胞漿素原（plasminogen）轉化成胞漿素（plasmin），促進血栓溶解的酵素",
-    "維生素 K 環氧化物還原酶（vitamin K epoxide reductase）負責將 vitamin K-epoxide 還原為具有活性的 vitaminK，進而協助合成凝血因子 II、VII、IX 及 X"
+    "維生素 K 環氧化物還原酶（vitamin K epoxide reductase）負責將 vitamin K-epoxide 還原為具有活性的 vitamin K，進而協助合成凝血因子 II、VII、IX 及 X"
    ],
    "a": 2,
    "exp": "✅ (C) 鏈球菌激酶本身「不是酵素」——它沒有蛋白酶活性，必須先與一分子胞漿素原結合形成複合物，再由這個複合物去活化其他的胞漿素原；說它直接催化轉化並不正確，所以這句錯誤。\n❌ (A) 敘述正確：凝血酶原複合體需要鈣、磷脂與 Va、Xa 等因子共同作用。\n❌ (B) 敘述正確：抗凝血酶 III 是絲胺酸蛋白酶抑制劑，可中和凝血酶與多個活化因子。\n❌ (D) 敘述正確：維生素 K 環氧化物還原酶是華法林的作用標的，負責回收活性維生素 K。\n📚 出處：Yagiela, Pharmacology and Therapeutics for Dentistry, 7th ed.（Coagulation and fibrinolysis）。"

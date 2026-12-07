@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是在全膝關節置換術（total knee arthroplasty）後使用連續被動關節活動儀（continuous passivemotion）之臨床效益？",
+   "q": "下列何者不是在全膝關節置換術（total knee arthroplasty）後使用連續被動關節活動儀（continuous passive motion）之臨床效益？",
    "o": [
     "避免關節僵硬",
     "降低術後疼痛",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Mario, te había dado permiso para salir por la noche, pero no para volver ＿＿＿ . El próximo fin de semanate quedas en casa.",
+   "q": "Mario, te había dado permiso para salir por la noche, pero no para volver ＿＿＿ . El próximo fin de semana te quedas en casa.",
    "o": [
     "estar de pena",
     "ya verás",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "A: Nos vamos de excursión a Barcelona.B:",
+   "q": "A: Nos vamos de excursión a Barcelona. B:",
    "o": [
     "¡Que te divertes!",
     "¡Que os divirtáis!",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Dónde has comprado esa corbata tan moderna?B: ＿＿＿ regaló mi mujer en mi cumpleaños.",
+   "q": "A: ¿Dónde has comprado esa corbata tan moderna? B: ＿＿＿ regaló mi mujer en mi cumpleaños.",
    "o": [
     "Me lo",
     "Me la",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Le has traído a la abuela su regalo?B: Sí, ＿＿＿ he traído esta mañana.",
+   "q": "A: ¿Le has traído a la abuela su regalo? B: Sí, ＿＿＿ he traído esta mañana.",
    "o": [
     "le lo",
     "le la",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ a mi oficina, quiero hablar con usted.B: Ahora mismo.",
+   "q": "A: ＿＿＿ a mi oficina, quiero hablar con usted. B: Ahora mismo.",
    "o": [
     "Vienes",
     "Venga",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "con la espalda recta y apoya bien los pies en el suelo. Si mantienes esa postura y haces algo deejercicio, verás como mejoras.",
+   "q": "con la espalda recta y apoya bien los pies en el suelo. Si mantienes esa postura y haces algo de ejercicio, verás como mejoras.",
    "o": [
     "Siéntese",
     "Sientas",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Según el texto, ...Chile inicia una estrategia exportadora de gran envergadura..., ¿Qué significa la palabraenvergadura?",
+   "q": "Según el texto, ...Chile inicia una estrategia exportadora de gran envergadura..., ¿Qué significa la palabra envergadura?",
    "o": [
     "calidad",
     "precio",

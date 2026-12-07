@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "在聲門張開的情況下，甲先生吸氣前的肋膜內壓（intrapleural pressure）為-5.0 cmH₂O，而吸入一口0.5 L（公升）後之肋膜內壓變為-7.5 cmH₂O。甲先生的肺順應性（lungcompliance）是：",
+   "q": "在聲門張開的情況下，甲先生吸氣前的肋膜內壓（intrapleural pressure）為-5.0 cmH₂O，而吸入一口0.5 L（公升）後之肋膜內壓變為-7.5 cmH₂O。甲先生的肺順應性（lung compliance）是：",
    "o": [
     "0.1 L/cmH₂O",
     "0.2 L/cmH₂O",
@@ -1126,7 +1126,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，此人的腎血漿流（renal plasma flow）為0.1 L/min，則此人過濾分率（filtrationfraction）為何？",
+   "q": "承上題，此人的腎血漿流（renal plasma flow）為0.1 L/min，則此人過濾分率（filtration fraction）為何？",
    "o": [
     "0.25",
     "0.5",

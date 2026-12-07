@@ -60,7 +60,7 @@ window.APP_EXAM_PAPERS['imm-115-1-immb008'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Whatever the long-term ＿＿＿ to Taiwan’s birthrate crisis, there should be a solution that doesn’tendanger the harmony that Taiwanese society enjoys.",
+   "q": "Whatever the long-term ＿＿＿ to Taiwan’s birthrate crisis, there should be a solution that doesn’t endanger the harmony that Taiwanese society enjoys.",
    "o": [
     "dedication",
     "remedy",
@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['imm-115-1-immb008'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "National Crime Agency leads a UK taskforce ＿＿＿ organized crime groups that threaten Europethrough the Mediterranean region and the UK.",
+   "q": "National Crime Agency leads a UK taskforce ＿＿＿ organized crime groups that threaten Europe through the Mediterranean region and the UK.",
    "o": [
     "targeting",
     "boosting",
@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['imm-115-1-immb008'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "The new policy reduces fines by half for foreign nationals who have overstayed, encouraging them toself-report to the authorities to ＿＿＿ an opportunity for prompt repatriation.",
+   "q": "The new policy reduces fines by half for foreign nationals who have overstayed, encouraging them to self-report to the authorities to ＿＿＿ an opportunity for prompt repatriation.",
    "o": [
     "entrust",
     "secure",
@@ -262,7 +262,7 @@ window.APP_EXAM_PAPERS['imm-115-1-immb008'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "In the sentence “sharing children’s photos online can compromise their safety and privacy,” what doesthe word compromise most nearly mean？",
+   "q": "In the sentence “sharing children’s photos online can compromise their safety and privacy,” what does the word compromise most nearly mean？",
    "o": [
     "balance two different interests",
     "expose to possible harm or danger",

@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "根據聽覺行波理論（traveling wave theory），當高音頻聲音刺激內耳時，耳蝸基底膜（basilarmembrane）的最大位移（maximal displacement）會出現在何處？",
+   "q": "根據聽覺行波理論（traveling wave theory），當高音頻聲音刺激內耳時，耳蝸基底膜（basilar membrane）的最大位移（maximal displacement）會出現在何處？",
    "o": [
     "靠近底圈（base）處",
     "靠近頂圈（apex）處",

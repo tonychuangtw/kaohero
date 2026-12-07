@@ -240,7 +240,7 @@ window.APP_EXAM_PAPERS['psy-111-1-psya006'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "有關解離性身份障礙症（dissociative identity disorder, DID）與創傷後壓力症（posttraumatic stress disorder,PTSD）的鑑別診斷，下列何者錯誤？",
+   "q": "有關解離性身份障礙症（dissociative identity disorder, DID）與創傷後壓力症（posttraumatic stress disorder, PTSD）的鑑別診斷，下列何者錯誤？",
    "o": [
     "DID的失憶包含每天生活的許多經驗；PTSD的失憶僅侷限於創傷事件相關的內容",
     "DID可能不記得解離性再現（dissociative flashback）的內容，PTSD通常記得",

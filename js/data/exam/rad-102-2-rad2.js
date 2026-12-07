@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "每秒發射2.05×10⁶之中子點射源，其外使用25公分之水屏蔽，假設水之移除截面（removal crosssection）為0.103 cm⁻¹，增建因數為5，則在屏蔽外之等效劑量率約降為無水屏蔽時的多少%？",
+   "q": "每秒發射2.05×10⁶之中子點射源，其外使用25公分之水屏蔽，假設水之移除截面（removal cross section）為0.103 cm⁻¹，增建因數為5，則在屏蔽外之等效劑量率約降為無水屏蔽時的多少%？",
    "o": [
     "14",
     "26",
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為光子可能與物質發生的作用（不考慮後續反應）？①成對發生（pair production）②制動輻射（bremsstrahlung） ③產生δ-ray ④Bragg curve現象 ⑤瑞利散射（Rayleighscattering） ⑥光核反應（photonuclear interaction）",
+   "q": "下列何者為光子可能與物質發生的作用（不考慮後續反應）？①成對發生（pair production）②制動輻射（bremsstrahlung） ③產生δ-ray ④Bragg curve現象 ⑤瑞利散射（Rayleigh scattering） ⑥光核反應（photonuclear interaction）",
    "o": [
     "②③⑤",
     "②④⑤",

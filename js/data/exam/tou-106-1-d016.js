@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Murid-murid di dalam kelas itu mengutamakan kebersihan. ＿＿＿ ingin belajar dalam suasana yangceria.",
+   "q": "Murid-murid di dalam kelas itu mengutamakan kebersihan. ＿＿＿ ingin belajar dalam suasana yang ceria.",
    "o": [
     "Mereka",
     "Kita",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Pendaki yang hilang semasa mendaki Gunung Yang Ming Shan telah ＿＿＿ di kawasan hutan tebal dikaki bukit.",
+   "q": "Pendaki yang hilang semasa mendaki Gunung Yang Ming Shan telah ＿＿＿ di kawasan hutan tebal di kaki bukit.",
    "o": [
     "diduduki",
     "didatangi",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Bangunan baru yang dibina itu tidaklah ＿＿＿ Menara Taipei 101 yang merupakan binaan tertinggi diTaiwan.",
+   "q": "Bangunan baru yang dibina itu tidaklah ＿＿＿ Menara Taipei 101 yang merupakan binaan tertinggi di Taiwan.",
    "o": [
     "secantik",
     "seperti",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Pegawai yang angkuh itu telah diberi amaran oleh ketua pejabatnya supaya lebih bersopan ketika berurusandengan orang ramai. Erti kata angkuh adalah ＿＿＿ .",
+   "q": "Pegawai yang angkuh itu telah diberi amaran oleh ketua pejabatnya supaya lebih bersopan ketika berurusan dengan orang ramai. Erti kata angkuh adalah ＿＿＿ .",
    "o": [
     "jahat",
     "bengis",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "“Taiwan merupakan negara Asia yang paling menarik!” kata Menteri Pelancongan Taiwan kepadapara ＿＿＿ di majlis pembukaan Pesta Tahun Melancong Taiwan.",
+   "q": "“Taiwan merupakan negara Asia yang paling menarik!” kata Menteri Pelancongan Taiwan kepada para ＿＿＿ di majlis pembukaan Pesta Tahun Melancong Taiwan.",
    "o": [
     "wartawan",
     "seniman",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Dia adalah pemimpin yang amanah, jujur dan tegas, ＿＿＿ masih saja ada orang yang inginmenjatuhkannya.",
+   "q": "Dia adalah pemimpin yang amanah, jujur dan tegas, ＿＿＿ masih saja ada orang yang ingin menjatuhkannya.",
    "o": [
     "meskipun demikian",
     "kalau begitu",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Pameran Pelancongan dan Kebudayaan yang ＿＿＿ di Hualien dijangka akan dirasmikan oleh MenteriPelancongan Taiwan.",
+   "q": "Pameran Pelancongan dan Kebudayaan yang ＿＿＿ di Hualien dijangka akan dirasmikan oleh Menteri Pelancongan Taiwan.",
    "o": [
     "berlangsung",
     "berenang",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Jika mahu berjaya dalam hidup kita harus teruskan usaha, perbaiki ＿＿＿ dan sentiasa merendah diridalam apa jua keadaan.",
+   "q": "Jika mahu berjaya dalam hidup kita harus teruskan usaha, perbaiki ＿＿＿ dan sentiasa merendah diri dalam apa jua keadaan.",
    "o": [
     "kelemahan",
     "kelebihan",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Semua pelajar ＿＿＿ berada dalam keadaan selamat selepas ＿＿＿ berukuran 6.5 pada skala Richtermenggegarkan Yilan, Taiwan.",
+   "q": "Semua pelajar ＿＿＿ berada dalam keadaan selamat selepas ＿＿＿ berukuran 6.5 pada skala Richter menggegarkan Yilan, Taiwan.",
    "o": [
     "dikhabarkan…banjir",
     "diakibatkan…tsunami",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Pihak berkuasa harus berganding bahu, “ ＿＿＿ ”, dan melakukan tindakan yang sepatutnya untukmemastikan semua pelajar mematuhi peraturan sekolah.",
+   "q": "Pihak berkuasa harus berganding bahu, “ ＿＿＿ ”, dan melakukan tindakan yang sepatutnya untuk memastikan semua pelajar mematuhi peraturan sekolah.",
    "o": [
     "bagai aur dengan tebing",
     "seperti anjing dengan kucing",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Dengan ＿＿＿ kemudahan pengangkutan yang baik, pelancong mudah untuk bergerak ke destinasi yangdiingini. Hal ini demikian akan ＿＿＿ kedatangan pelancong asing.",
+   "q": "Dengan ＿＿＿ kemudahan pengangkutan yang baik, pelancong mudah untuk bergerak ke destinasi yang diingini. Hal ini demikian akan ＿＿＿ kedatangan pelancong asing.",
    "o": [
     "menyediakan…menggalakkan",
     "mempersiapkan…menghantar",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Sektor pertanian negara ＿＿＿ bertambah maju dengan perhatian khusus yang telah diberi olehpihak-pihak yang berkenaan.",
+   "q": "Sektor pertanian negara ＿＿＿ bertambah maju dengan perhatian khusus yang telah diberi oleh pihak-pihak yang berkenaan.",
    "o": [
     "semakin",
     "tidak akan",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Masyarakat dunia mula sedar akan kepentingan pemakanan halal. ＿＿＿ , Taiwan perlu mengambilpeluang untuk memajukan produk halal ini dengan potensinya yang amat tinggi.",
+   "q": "Masyarakat dunia mula sedar akan kepentingan pemakanan halal. ＿＿＿ , Taiwan perlu mengambil peluang untuk memajukan produk halal ini dengan potensinya yang amat tinggi.",
    "o": [
     "Jangan-jangan",
     "Setidak-tidaknya",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Walaupun mempunyai permintaan produk halal yang ______ dan pasaran ______, namun setakat ini tidakada perjanjian perdagangan diwujudkan antara negara-negara bukan Islam.",
+   "q": "Walaupun mempunyai permintaan produk halal yang ______ dan pasaran ______, namun setakat ini tidak ada perjanjian perdagangan diwujudkan antara negara-negara bukan Islam.",
    "o": [
     "luas…lebar",
     "tinggi…meluas",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Pemimpin perlu tegas dengan ＿＿＿ tindakan undang-undang terhadap mana-mana pegawainya yangterlibat dengan rasuah, salahguna kuasa atau masalah disiplin.",
+   "q": "Pemimpin perlu tegas dengan ＿＿＿ tindakan undang-undang terhadap mana-mana pegawainya yang terlibat dengan rasuah, salahguna kuasa atau masalah disiplin.",
    "o": [
     "memberikan",
     "memastikan",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Mereka yang disebut ＿＿＿ pada abad ke-21 bukanlah orang yang tidak tahu membaca dan menulis,namun mereka yang tidak tahu belajar dengan cara yang betul.",
+   "q": "Mereka yang disebut ＿＿＿ pada abad ke-21 bukanlah orang yang tidak tahu membaca dan menulis, namun mereka yang tidak tahu belajar dengan cara yang betul.",
    "o": [
     "masuk angin",
     "buta huruf",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Kalau kamu berputus asa sekarang tanpa mencuba sampai saat yang terakhir, kamu memangbersikap ＿＿＿ .",
+   "q": "Kalau kamu berputus asa sekarang tanpa mencuba sampai saat yang terakhir, kamu memang bersikap ＿＿＿ .",
    "o": [
     "bagai api dengan asap",
     "hangat-hangat tahi ayam",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "“Berat sama dipikul, ringan sama dijinjing,” adalah semangat yang harus kita pupuk sejak kecil lagi.Peribahasa ini bermaksud ＿＿＿ .",
+   "q": "“Berat sama dipikul, ringan sama dijinjing,” adalah semangat yang harus kita pupuk sejak kecil lagi. Peribahasa ini bermaksud ＿＿＿ .",
    "o": [
     "belajarlah sungguh-sungguh jangan tanggung-tanggung",
     "makin berilmu tidak sombong",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Selepas bertahun-tahun mengambil peperiksaan, akhirnya dia berjaya menjadi pemandu pelancong yangberlayak. Semangat ini seakan-akan ＿＿＿ .",
+   "q": "Selepas bertahun-tahun mengambil peperiksaan, akhirnya dia berjaya menjadi pemandu pelancong yang berlayak. Semangat ini seakan-akan ＿＿＿ .",
    "o": [
     "seorang makan cempedak, semua kena getahnya",
     "ada asap, ada api",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Langkah-langkah keselamatan juga perlu diambil bagi ＿＿＿ kepuasan dan kesejahteraan pelancongsemasa berada di negara kita.",
+   "q": "Langkah-langkah keselamatan juga perlu diambil bagi ＿＿＿ kepuasan dan kesejahteraan pelancong semasa berada di negara kita.",
    "o": [
     "melebihi",
     "menjamin",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "20 pelajar, guru dan guru besar daripada 10 sekolah rendah dan menengah di daerah ini menerimasijil anugerah cemerlang.",
+   "q": "20 pelajar, guru dan guru besar daripada 10 sekolah rendah dan menengah di daerah ini menerima sijil anugerah cemerlang.",
    "o": [
     "Setingginya",
     "Seramai",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Sikap ＿＿＿ rakyat negara kita yang tidak mesra terhadap pelancong turut menjejaskan industripelancongan negara kita.",
+   "q": "Sikap ＿＿＿ rakyat negara kita yang tidak mesra terhadap pelancong turut menjejaskan industri pelancongan negara kita.",
    "o": [
     "semua",
     "seluruh",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Pihak berkuasa harus melipatgandakan usaha untuk menyedarkan ＿＿＿ agar lebih bertanggungjawab danberetika semasa di jalan raya.",
+   "q": "Pihak berkuasa harus melipatgandakan usaha untuk menyedarkan ＿＿＿ agar lebih bertanggungjawab dan beretika semasa di jalan raya.",
    "o": [
     "orang ramai",
     "penjahat",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Industri pelancongan merupakan salah satu aktiviti ekonomi yang semakin berkembang pesat di negarakita. Erti bagi pesat adalah ＿＿＿ .",
+   "q": "Industri pelancongan merupakan salah satu aktiviti ekonomi yang semakin berkembang pesat di negara kita. Erti bagi pesat adalah ＿＿＿ .",
    "o": [
     "tinggi",
     "panjang",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Mengapa kedatangan pelancong mungkin akan menghakis nilai-nilai murni dalam kalangan masyarakattempatan?",
+   "q": "Mengapa kedatangan pelancong mungkin akan menghakis nilai-nilai murni dalam kalangan masyarakat tempatan?",
    "o": [
     "Pelancong asing mempunyai lebih banyak wang untuk diberikan kepada masyarakat tempatan.",
     "Pelancong asing memiliki pemikiran dan sikap yang tidak sama dengan masyarakat tempatan.",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Dengan ini diharapkan sektor pelancongan dapat dimajukan dan hanya meninggalkan kesan positif kepadamasyarakat tempatan. Erti bagi diharapkan adalah ＿＿＿ .",
+   "q": "Dengan ini diharapkan sektor pelancongan dapat dimajukan dan hanya meninggalkan kesan positif kepada masyarakat tempatan. Erti bagi diharapkan adalah ＿＿＿ .",
    "o": [
     "berjenis-jenis",
     "semoga",

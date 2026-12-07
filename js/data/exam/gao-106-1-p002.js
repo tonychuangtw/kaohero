@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan’s higher production costs in farming have remained a key obstacle ＿＿＿ local farmers from competingagainst imports.",
+   "q": "Taiwan’s higher production costs in farming have remained a key obstacle ＿＿＿ local farmers from competing against imports.",
    "o": [
     "promoting",
     "preventing",

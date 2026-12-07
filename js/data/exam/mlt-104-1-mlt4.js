@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt4'] = {
    "q": "欲從檢體中檢測病毒感染，下列各項檢體及病毒的配對，何者錯誤？",
    "o": [
     "尿液檢體／巨細胞病毒（cytomegalovirus）",
-    "氣管刷洗（bronchial and bronchoalveolar washes）檢體／人類流感病毒（humaninfluenza virus）",
+    "氣管刷洗（bronchial and bronchoalveolar washes）檢體／人類流感病毒（human influenza virus）",
     "rectal swabs and stool specimens ／輪狀病毒（rotavirus）",
     "blood／人類鼻病毒（human rhinovirus）"
    ],

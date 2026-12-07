@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "在執行營養照護的過程中，必須提供具有實證的營養施行指南（evidence-based nutrition practiceguidelines），這些證據通常來自於不同類型的文獻研究，但不包括下列那一類？",
+   "q": "在執行營養照護的過程中，必須提供具有實證的營養施行指南（evidence-based nutrition practice guidelines），這些證據通常來自於不同類型的文獻研究，但不包括下列那一類？",
    "o": [
     "隨機對照實驗（randomized controlled trails）",
     "系統性文獻回顧（systematic reviews）",

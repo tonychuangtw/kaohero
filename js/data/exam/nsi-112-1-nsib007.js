@@ -310,7 +310,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib007'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列為 C 語言的程式碼，請問執行 f(16)後其回傳值為何？int f(int n){int value=0;for(int i=1; i<=n; i++){if(i%3==0) value = value + 2*i;else i = i+1;}}",
+   "q": "下列為 C 語言的程式碼，請問執行 f(16)後其回傳值為何？int f(int n){int value=0;for(int i=1; i<=n; i++){if(i%3==0) value = value + 2*i; else i = i+1;}}",
    "o": [
     "16",
     "18",

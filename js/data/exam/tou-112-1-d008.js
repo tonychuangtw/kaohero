@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "El cierre de fronteras con escasa o ninguna antelación durante la crisis de la COVID-19 dejó amillones de turistas ____ en el extranjero.",
+   "q": "El cierre de fronteras con escasa o ninguna antelación durante la crisis de la COVID-19 dejó a millones de turistas ____ en el extranjero.",
    "o": [
     "extinguidos",
     "descaminados",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "La selección Argentina se consagró campeón del mundo en Qatar 2022. Lionel Messi no es unfutbolista _________.",
+   "q": "La selección Argentina se consagró campeón del mundo en Qatar 2022. Lionel Messi no es un futbolista _________.",
    "o": [
     "cualquier",
     "cualquiera",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Fuimos asaltadas por dos personas al salir de la discoteca. Nos quitaron las carteras y los móviles.Nos quedamos allí como congeladas.¿De qué hablan?",
+   "q": "Fuimos asaltadas por dos personas al salir de la discoteca. Nos quitaron las carteras y los móviles. Nos quedamos allí como congeladas.¿De qué hablan?",
    "o": [
     "Fueron atacadas por los ladrones.",
     "Del placer en una discoteca.",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Tienes que ______ antes de subir al avión porque en el avión solo está permitida una maleta porpasajero.",
+   "q": "Tienes que ______ antes de subir al avión porque en el avión solo está permitida una maleta por pasajero.",
    "o": [
     "facturar tu equipaje",
     "confirmar una reserva",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "La policía suele ofrecer consejos para evitar ______ producidos a través de páginas web o de lasredes sociales.",
+   "q": "La policía suele ofrecer consejos para evitar ______ producidos a través de páginas web o de las redes sociales.",
    "o": [
     "mimos",
     "fraudes",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "El gobierno intenta promover inversiones en turismo que ______ el crecimiento comercial y lacreación de empleo.",
+   "q": "El gobierno intenta promover inversiones en turismo que ______ el crecimiento comercial y la creación de empleo.",
    "o": [
     "impulsen",
     "impulsaran",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "El aeropuerto está cerrado de forma temporal por las adversas condiciones meteorológicas. Lapalabra subrayada significa:",
+   "q": "El aeropuerto está cerrado de forma temporal por las adversas condiciones meteorológicas. La palabra subrayada significa:",
    "o": [
     "desfavorables",
     "anticuadas",

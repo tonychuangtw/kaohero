@@ -240,7 +240,7 @@ window.APP_EXAM_PAPERS['psy-107-2-psya005'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "品行問題中，有兩種家庭困擾（family disturbance）類型，其中所謂的一般家庭困擾（general familydisturbance）不包括下列何者？",
+   "q": "品行問題中，有兩種家庭困擾（family disturbance）類型，其中所謂的一般家庭困擾（general family disturbance）不包括下列何者？",
    "o": [
     "父母的心理健康問題",
     "父母的反社會行為問題",
@@ -305,7 +305,7 @@ window.APP_EXAM_PAPERS['psy-107-2-psya005'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "DSM-5 中有關社交溝通障礙（social communication disorder）和自閉症類群障礙症 ＿＿＿ （autism spectrumdisorder）的鑑別診斷，主要的區分為何？",
+   "q": "DSM-5 中有關社交溝通障礙（social communication disorder）和自閉症類群障礙症 ＿＿＿ （autism spectrum disorder）的鑑別診斷，主要的區分為何？",
    "o": [
     "語言溝通障礙",
     "非語言溝通障礙",

@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "一張胸腔X光片，在肺影像區，光透過量僅占原入射光的0.15%，試問光密度（opticaldensity）值為多少？",
+   "q": "一張胸腔X光片，在肺影像區，光透過量僅占原入射光的0.15%，試問光密度（optical density）值為多少？",
    "o": [
     "1.4",
     "2.0",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "都卜勒超音波心臟圖（Doppler echocardiography）中描述血流流過狹窄（stenosis）造成壓降（pressure drop, millimeters of mercury, ∆P）的計算公式，壓降與血流流速（flow speed,meters / second, v）的關係是：",
+   "q": "都卜勒超音波心臟圖（Doppler echocardiography）中描述血流流過狹窄（stenosis）造成壓降（pressure drop, millimeters of mercury, ∆P）的計算公式，壓降與血流流速（flow speed, meters / second, v）的關係是：",
    "o": [
     "∆P＝v²",
     "∆P＝4v²",
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad3'] = {
    "o": [
     "迴旋加速器（cyclotron）和同步加速器（synchrotron）皆常用來加速質子",
     "迴旋加速器的固定能量範圍較大",
-    "同步加速器產生的質子須透過能量降低器（energy degraders）以實現SOBP（spread-outBragg peak）",
+    "同步加速器產生的質子須透過能量降低器（energy degraders）以實現SOBP（spread-out Bragg peak）",
     "同步加速器產生的質子射束強度較高"
    ],
    "a": 2

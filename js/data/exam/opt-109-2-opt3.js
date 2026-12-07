@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "視力表依所測視力功能的不同，可分為數種形式。下列何種視力表可用以檢測偵測型視力（detectionacuity）？",
+   "q": "視力表依所測視力功能的不同，可分為數種形式。下列何種視力表可用以檢測偵測型視力（detection acuity）？",
    "o": [
     "柵欄視力表（grating chart）",
     "C 字視力表（Landolt C chart）",
@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt3'] = {
    "type": "single",
    "q": "有關像差的敘述，下列何者最不適當？",
    "o": [
-    "因為眼睛的像差（ocular aberrations） ，所以瞳孔的各個部分，並非都能測量到相同的屈光度數（refractivepower）",
+    "因為眼睛的像差（ocular aberrations） ，所以瞳孔的各個部分，並非都能測量到相同的屈光度數（refractive power）",
     "測量高階像差（higher-order aberrations）的儀器，是指測量瞳孔中心 2.0 mm 直徑範圍以內的屈光狀態",
     "我們可以用澤氏多項式（Zernike polynomials）來描述這些像差（aberrations）",
     "所謂像差是指實際光學系統（optical system）中的前導波（wavefront）偏離了理想的前導波"
@@ -650,7 +650,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "內隱斜位（esophoria）的受測者閱讀時，常出現頭痛及眼睛不舒適的症狀，考慮到他的隱斜位需求（phoriademand）時，下列何者最為重要？",
+   "q": "內隱斜位（esophoria）的受測者閱讀時，常出現頭痛及眼睛不舒適的症狀，考慮到他的隱斜位需求（phoria demand）時，下列何者最為重要？",
    "o": [
     "基底朝外到模糊點（base out to blur point）",
     "基底朝內到模糊點（base in to blur point）",

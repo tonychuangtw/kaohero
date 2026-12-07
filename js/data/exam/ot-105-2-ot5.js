@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot5'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列測驗中，何者同時屬於常模參照及效標參照測驗？①貝萊嬰兒發展量表修訂版（Bayley Scales of Infant Development,revised） ②皮巴迪動作發展量表（Peabody Developmental Motor Scales） ③兒童障礙評估量表（Pediatric Evaluation ofDisability Inventory）",
+   "q": "下列測驗中，何者同時屬於常模參照及效標參照測驗？①貝萊嬰兒發展量表修訂版（Bayley Scales of Infant Development, revised） ②皮巴迪動作發展量表（Peabody Developmental Motor Scales） ③兒童障礙評估量表（Pediatric Evaluation of Disability Inventory）",
    "o": [
     "僅②",
     "僅③",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "在感覺統合及運用能力測驗（Sensory Integration and Praxis Tests）中，下列那一項子測驗是評估觸覺操作（hapticmanipulation）的能力？",
+   "q": "在感覺統合及運用能力測驗（Sensory Integration and Praxis Tests）中，下列那一項子測驗是評估觸覺操作（haptic manipulation）的能力？",
    "o": [
     "運動覺（Kinesthesia）",
     "手指區辨（Finger Identification）",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列那些評估工具適合做為第一層級（first level）的兒童發展篩選工具？ ①年齡與進程問卷（Ages and StagesQuestionnaires） ②丹佛發展篩選測驗第II版（Denver Developmental Screening Test-II） ③感覺史量表－簡短版（ShortSensory Profile） ④布－歐氏動作能力測驗－簡短版（Bruininks-Oseretsky Test of Motor Proficiency-2, Short Form）",
+   "q": "下列那些評估工具適合做為第一層級（first level）的兒童發展篩選工具？ ①年齡與進程問卷（Ages and Stages Questionnaires） ②丹佛發展篩選測驗第II版（Denver Developmental Screening Test-II） ③感覺史量表－簡短版（Short Sensory Profile） ④布－歐氏動作能力測驗－簡短版（Bruininks-Oseretsky Test of Motor Proficiency-2, Short Form）",
    "o": [
     "僅①②",
     "僅①③",
@@ -1045,7 +1045,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot5'] = {
    "o": [
     "花更多時間在物件遊戲（object play），且物品的操作多專注於自我刺激行為，較少探索物品的特性",
     "常會發展出對於物體關聯性遊戲（relational object play）強烈的興趣及優勢能力",
-    "出現較多以洋娃娃為引導的功能性遊戲（doll-directed functional play），較少自我引導的功能性遊戲（self-directedfunctional play）",
+    "出現較多以洋娃娃為引導的功能性遊戲（doll-directed functional play），較少自我引導的功能性遊戲（self-directed functional play）",
     "在結構化的情境下，可出現較多功能性與象徵性遊戲"
    ],
    "a": 2,

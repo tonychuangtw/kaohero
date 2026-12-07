@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "根據國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability, and Health,ICF），下列那一項不屬於兒童職能治療領域所關心之「以職能為基礎的生活面向」？",
+   "q": "根據國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability, and Health, ICF），下列那一項不屬於兒童職能治療領域所關心之「以職能為基礎的生活面向」？",
    "o": [
     "一般任務與要求",
     "自然環境與人為改變環境",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "根據Nelson（1994），使用職能分析（occupational analysis）時，外顯技巧（overt skill）與內隱技巧（covertskill）的評估很重要，下列敘述何者正確？",
+   "q": "根據Nelson（1994），使用職能分析（occupational analysis）時，外顯技巧（overt skill）與內隱技巧（covert skill）的評估很重要，下列敘述何者正確？",
    "o": [
     "外顯技巧屬於職能表現（occupational performance），內隱技巧屬於職能形式（occupational form）",
     "內隱技巧主要反映職能習慣",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Bouffard and Wall（1990）提出以問題解決為架構來引導動作獲得技巧，由前至後的順序排列，下列何者正確？ ①進展評估（evaluation of progress） ②問題展現（problem representation） ③確定問題（problemidentification） ④建立計畫（plan construction） ⑤計畫執行（plan execution）",
+   "q": "Bouffard and Wall（1990）提出以問題解決為架構來引導動作獲得技巧，由前至後的順序排列，下列何者正確？ ①進展評估（evaluation of progress） ②問題展現（problem representation） ③確定問題（problem identification） ④建立計畫（plan construction） ⑤計畫執行（plan execution）",
    "o": [
     "①②③④⑤",
     "③①②④⑤",
@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot5'] = {
     "視知覺技巧測驗（Test of Visual-Perceptual Skill, TVPS-R）",
     "視知覺發展測驗（Developmental Test of Visual Perception, DTVP-3）",
     "視覺－動作整合發展測驗修訂版（Developmental Test of Visual-Motor Integration, revised, VMI）",
-    "第二版布魯茵克斯－歐西瑞斯基動作精練度測驗（Bruininks-Oseretsky Test of Motor Proficiency 2nd edition,BOT-2）"
+    "第二版布魯茵克斯－歐西瑞斯基動作精練度測驗（Bruininks-Oseretsky Test of Motor Proficiency 2nd edition, BOT-2）"
    ],
    "a": 0,
    "exp": "✅ (A) TVPS-R為純視知覺技巧測驗，不涉及動作反應，無法評估手眼協調能力，故選A。\n❌ (B) DTVP-3含視動整合分測驗，可評估手眼協調。\n❌ (C) VMI評量視覺與動作整合，可用於評估手眼協調。\n❌ (D) BOT-2含手部靈巧與上肢協調分測驗，可評估手眼協調。\n📚 出處：小兒職能治療學；視知覺與手眼協調評估工具"
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Smilansky（1976）提出孩童遊戲參與的發展歷程，由先至後排序，何者正確？①戲劇性遊戲（dramaticplay） ②建構性遊戲（constructive play） ③規則性遊戲（game with rules） ④功能性遊戲（functionalplay）",
+   "q": "Smilansky（1976）提出孩童遊戲參與的發展歷程，由先至後排序，何者正確？①戲劇性遊戲（dramatic play） ②建構性遊戲（constructive play） ③規則性遊戲（game with rules） ④功能性遊戲（functional play）",
    "o": [
     "②①③④",
     "④②①③",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "美國學校心理健康（school mental health）採用多層級（multitiered）模式，社會與情緒學習（social andemotional learning, SEL）及正向行為介入與支持（positive behavioral interventions and supports, PBIS）等方式適合職能治療師於下列何種層級使用？",
+   "q": "美國學校心理健康（school mental health）採用多層級（multitiered）模式，社會與情緒學習（social and emotional learning, SEL）及正向行為介入與支持（positive behavioral interventions and supports, PBIS）等方式適合職能治療師於下列何種層級使用？",
    "o": [
     "全校層級（層級一）",
     "目標介入層級（層級二）",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "有關個別化家庭服務計畫（individualized family service plan, IFSP）與個別化教育計畫（individualizededucation plan, IEP）之敘述，下列何者錯誤？",
+   "q": "有關個別化家庭服務計畫（individualized family service plan, IFSP）與個別化教育計畫（individualized education plan, IEP）之敘述，下列何者錯誤？",
    "o": [
     "同一位個案不會同時擁有個別化家庭服務計畫與個別化教育計畫",
     "兩項計畫的規範均源自「美國身心障礙者教育法案（Individuals with Disabilities Education Act, IDEA）」",

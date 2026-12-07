@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Find out why customers have come on holidays, what they want to do, and then help them to ____ theirdream.",
+   "q": "Find out why customers have come on holidays, what they want to do, and then help them to ____ their dream.",
    "o": [
     "alternate",
     "achieve",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "____ is a sum of money that is paid back to you, especially because you have paid too much or you are nothappy with something you have.",
+   "q": "____ is a sum of money that is paid back to you, especially because you have paid too much or you are not happy with something you have.",
    "o": [
     "Premium",
     "Interest",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "If you want to change your booking, we will try to help you, but we cannot ____ that we will be able to dothis.",
+   "q": "If you want to change your booking, we will try to help you, but we cannot ____ that we will be able to do this.",
    "o": [
     "assess",
     "guarantee",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Anybody looking for a truly heavenly experience will think that they have walked into ____ at theChocolate Show in New York.",
+   "q": "Anybody looking for a truly heavenly experience will think that they have walked into ____ at the Chocolate Show in New York.",
    "o": [
     "lounge",
     "paradise",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Your local travel agent can make a booking. Your booking must be _____ by a 10 percent deposit of thetotal amount of the fee.",
+   "q": "Your local travel agent can make a booking. Your booking must be _____ by a 10 percent deposit of the total amount of the fee.",
    "o": [
     "accommodated",
     "accompanied",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Hungry visitors mean good business, not only for our restauranteurs, but also for the farmers and fishermenwho are their ____.",
+   "q": "Hungry visitors mean good business, not only for our restauranteurs, but also for the farmers and fishermen who are their ____.",
    "o": [
     "spices",
     "starters",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "There is a piece of advice that responsible tourism organizations often give to travelers: “ Take onlyphotographs; leave only ____”.",
+   "q": "There is a piece of advice that responsible tourism organizations often give to travelers: “ Take only photographs; leave only ____”.",
    "o": [
     "footprints",
     "guidelines",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "A: Do you know____ tomorrow?B: I am afraid that it will have heavy showers.",
+   "q": "A: Do you know____ tomorrow? B: I am afraid that it will have heavy showers.",
    "o": [
     "what will the weather like",
     "what the weather will be like",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A: Which job might require some catering or ____ experience?B: Banquet server.",
+   "q": "A: Which job might require some catering or ____ experience? B: Banquet server.",
    "o": [
     "culinary",
     "secretarial",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: May I take pictures here?Receptionist:____",
+   "q": "Tourist: May I take pictures here? Receptionist:____",
    "o": [
     "Uh-huh, that’s interesting.",
     "Oh, sorry! That’s not allowed.",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Most visitors to Easter Island come specifically to see the 887 moai, _____ statues carved out of volcanicrock, scattered around the island.",
+   "q": "Most visitors to Easter Island come specifically to see the 887 moai, _____ statues carved out of volcanic rock, scattered around the island.",
    "o": [
     "instinctive",
     "infinitesimal",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Over the years, Red Square has witnessed some of the most dramatic scenes in Russia’s noble but troubledhistory, from joyous _____ to bloody executions.",
+   "q": "Over the years, Red Square has witnessed some of the most dramatic scenes in Russia’s noble but troubled history, from joyous _____ to bloody executions.",
    "o": [
     "innoculation",
     "coronations",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Cross India, poverty and a _____ environment are two increasingly difficult issues. Forests and glaciers aredwindling, air and land are being polluted, and coastlines are disappearing.",
+   "q": "Cross India, poverty and a _____ environment are two increasingly difficult issues. Forests and glaciers are dwindling, air and land are being polluted, and coastlines are disappearing.",
    "o": [
     "degraded",
     "fermented",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Until the 1970s, the Inuit people of North Canada _____ isolated and traditional lives, untouched bymodern media and high technology.",
+   "q": "Until the 1970s, the Inuit people of North Canada _____ isolated and traditional lives, untouched by modern media and high technology.",
    "o": [
     "found",
     "were",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "While both a social business and a business run by an _____ need to be profitable, the bottom line for asocial business is how much impact it makes on society, not how much money it returns to the investors.",
+   "q": "While both a social business and a business run by an _____ need to be profitable, the bottom line for a social business is how much impact it makes on society, not how much money it returns to the investors.",
    "o": [
     "accelerator",
     "entrepreneur",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "If you need some cash, the new credit card will allow you to ＿＿＿ _____ up to $300 a day from a cashdispenser.",
+   "q": "If you need some cash, the new credit card will allow you to ＿＿＿ _____ up to $300 a day from a cash dispenser.",
    "o": [
     "withdraw",
     "deposit",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Escalators carry foot passengers from the _____ on the ground floor to gangway level where a coveredwalkway leads to the ship gangway.",
+   "q": "Escalators carry foot passengers from the _____ on the ground floor to gangway level where a covered walkway leads to the ship gangway.",
    "o": [
     "concordance",
     "collateral",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "One _____ flight per week commence in November and will run for an initial period of six months fromTaipei to Tokyo.",
+   "q": "One _____ flight per week commence in November and will run for an initial period of six months from Taipei to Tokyo.",
    "o": [
     "charter",
     "aircraft",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "The unusually noxious _____ in Peijing was caused by several factors, including industrial pollution andauto emission trapped by cold and windless weather.",
+   "q": "The unusually noxious _____ in Peijing was caused by several factors, including industrial pollution and auto emission trapped by cold and windless weather.",
    "o": [
     "haze",
     "steam",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "If you are up for a luxury _____ adventure, then try the fugu sashimi, which is made from the fresh of thepoisonous puffer fish.",
+   "q": "If you are up for a luxury _____ adventure, then try the fugu sashimi, which is made from the fresh of the poisonous puffer fish.",
    "o": [
     "culinary",
     "cookery",

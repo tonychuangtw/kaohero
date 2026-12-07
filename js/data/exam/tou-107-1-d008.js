@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Buscaré una revista de español que ＿＿＿ información de Taiwán, porque voy de viaje aTaiwán.",
+   "q": "Buscaré una revista de español que ＿＿＿ información de Taiwán, porque voy de viaje a Taiwán.",
    "o": [
     "tiene",
     "tenga",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "A: Ya son las cinco de la tarde y mi habitación todavía no está hecha.B: ＿＿＿ .",
+   "q": "A: Ya son las cinco de la tarde y mi habitación todavía no está hecha. B: ＿＿＿ .",
    "o": [
     "La camarera se las sube ahora",
     "Ha sido un olvido, perdone",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Tengo que pagar ＿＿＿ efectivo o con tarjeta de crédito?B: Como usted quiera.",
+   "q": "A: ¿Tengo que pagar ＿＿＿ efectivo o con tarjeta de crédito? B: Como usted quiera.",
    "o": [
     "con",
     "en",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "En Nochevieja los españoles suelen reunirse en la Puerta del Sol de Madrid, allí está el reloj que vaa dar las doce campanadas anunciando el nuevo año, con cada campanada se come ＿＿＿ y alterminar se brinda con cava.",
+   "q": "En Nochevieja los españoles suelen reunirse en la Puerta del Sol de Madrid, allí está el reloj que va a dar las doce campanadas anunciando el nuevo año, con cada campanada se come ＿＿＿ y alterminar se brinda con cava.",
    "o": [
     "una almendra",
     "un caramelo",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Mi amiga Marisol no puede ir al viaje conmigo, porque tiene que ＿＿＿ en casa para cuidar desu madre.",
+   "q": "Mi amiga Marisol no puede ir al viaje conmigo, porque tiene que ＿＿＿ en casa para cuidar de su madre.",
    "o": [
     "quedar",
     "se queda",
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "A: Te presento a July.B:",
+   "q": "A: Te presento a July. B:",
    "o": [
     "Sí, soy yo.",
     "¡Muy bien, gracias!",
@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "Según el autor, ¿qué ha aportado una increíble cantidad de vida y actividad comercial a lacuidad? ＿＿＿ .",
+   "q": "Según el autor, ¿qué ha aportado una increíble cantidad de vida y actividad comercial a la cuidad? ＿＿＿ .",
    "o": [
     "Los mercados nocturnos",
     "Los mercados nocturnos en zonas a cubierto",
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "o": [
     "Se ubica en la zona moderna de la ciudad",
     "Sirven platos únicos en el mundo pero también se pueden encontrar en otros lugares",
-    "Este lugar ha obtenido mucha fama por los alimentos elaborados con la sangre o la carne deserpientes",
+    "Este lugar ha obtenido mucha fama por los alimentos elaborados con la sangre o la carne de serpientes",
     "El mercado tiene dos partes diferenciadas, pero todas son de venta de alimentos"
    ],
    "a": 2,

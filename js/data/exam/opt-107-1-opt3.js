@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['opt-107-1-opt3'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "欲檢查患者那一條眼外肌麻痺，利用 Parks 三步驟（Parks three-step），當右眼為上偏位眼（hyperdeviatedeye），向右看時眼位更偏移，且頭部傾斜向右側時偏移更大，患者是那一條眼外肌麻痺？",
+   "q": "欲檢查患者那一條眼外肌麻痺，利用 Parks 三步驟（Parks three-step），當右眼為上偏位眼（hyperdeviated eye），向右看時眼位更偏移，且頭部傾斜向右側時偏移更大，患者是那一條眼外肌麻痺？",
    "o": [
     "左眼下斜肌",
     "右眼下斜肌",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['opt-107-1-opt3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "一眼視力正常，另一眼只有 20/30，立體感比正常稍差的患者，您懷疑他有單眼注視症候群（monofixationsyndrome），下列敘述何者錯誤？",
+   "q": "一眼視力正常，另一眼只有 20/30，立體感比正常稍差的患者，您懷疑他有單眼注視症候群（monofixation syndrome），下列敘述何者錯誤？",
    "o": [
     "14 稜鏡度基底向外檢測是否有小的中央盲區（central scotoma）",
     "您用稜鏡檢查發現他可能有 4 稜鏡度的內斜視",

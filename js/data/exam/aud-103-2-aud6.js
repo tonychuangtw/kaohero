@@ -597,7 +597,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "基因症候群導致之聽損為下列何者？①酒精胎兒症候群 ②唐氏症 ③Usher 氏症候群 ④TreacherCollins 氏症候群 ⑤Waardenburg 氏症候群",
+   "q": "基因症候群導致之聽損為下列何者？①酒精胎兒症候群 ②唐氏症 ③Usher 氏症候群 ④Treacher Collins 氏症候群 ⑤Waardenburg 氏症候群",
    "o": [
     "僅④⑤",
     "僅①②⑤",
@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "由於分子生物學的進步和人體基因體的解碼，最近數年人們對於導致遺傳性聽損的研究有著顯著的進步，以下有關其非症候群型基因突變的成因，何者最正確？①粒線體缺損（mitochondrial defects）②體染色體顯性遺傳（autosomal dominant inheritance） ③體染色體隱性遺傳（autosomal recessiveinheritance） ④性聯遺傳（X-linked inheritance）",
+   "q": "由於分子生物學的進步和人體基因體的解碼，最近數年人們對於導致遺傳性聽損的研究有著顯著的進步，以下有關其非症候群型基因突變的成因，何者最正確？①粒線體缺損（mitochondrial defects）②體染色體顯性遺傳（autosomal dominant inheritance） ③體染色體隱性遺傳（autosomal recessive inheritance） ④性聯遺傳（X-linked inheritance）",
    "o": [
     "僅①",
     "僅②③",

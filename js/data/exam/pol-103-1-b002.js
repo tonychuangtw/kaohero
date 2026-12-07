@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A multiple murder on Friday night left two people dead. The police did not release the names of the victimsout of _____ for their family members.",
+   "q": "A multiple murder on Friday night left two people dead. The police did not release the names of the victims out of _____ for their family members.",
    "o": [
     "consideration",
     "disclosure",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Since first impressions are so important, it is necessary that we deliver a _____ and positive one every timewe make a new professional or social acquaintance.",
+   "q": "Since first impressions are so important, it is necessary that we deliver a _____ and positive one every time we make a new professional or social acquaintance.",
    "o": [
     "deliberate",
     "favorable",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "The residents finally stopped and caught the drunk man after he had ______ more than ten cars in theneighborhood.",
+   "q": "The residents finally stopped and caught the drunk man after he had ______ more than ten cars in the neighborhood.",
    "o": [
     "penalized",
     "scandalized",
@@ -486,7 +486,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b002'] = {
     "Your interest will drive you to initiate yourself into something and gain knowledge.",
     "You will not truly realize your interest until you gain knowledge from what you have taken to.",
     "Whether you become initiated into something depends on whether you gain knowledge from it or not.",
-    "You will never truly become initiated into something and gain knowledge until your interest seriouslyawakens."
+    "You will never truly become initiated into something and gain knowledge until your interest seriously awakens."
    ],
    "a": 1,
    "exp": "✅ (B) 原句使用「It is not until... that...」句型，表示「唯有在入門某事物並獲取知識後，興趣才會真正覺醒」，與選項 (B)「在從喜好事物獲取知識前不會真正意識到興趣」文意最相符。\n❌ (A) 該選項表示「興趣驅使你去入門並獲取知識」，將原句「先獲取知識後萌發興趣」之因果關係顛倒。\n❌ (C) 該選項指出「能否入門取決於是否獲得知識」，偏離原句強調獲取知識後喚醒興趣之核心論點。\n❌ (D) 該選項表示「在興趣覺醒前永遠無法入門獲取知識」，因果邏輯與原句完全相反。\n📚 出處：英文句型結構與同義改寫（not until...）"
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Steve Jobs was to technology like John Lennon was to music. They both revolutionized their respectivefields and both were taken from the world far too soon.",
+   "q": "Steve Jobs was to technology like John Lennon was to music. They both revolutionized their respective fields and both were taken from the world far too soon.",
    "o": [
     "People consider Jobs and Lennon as the two greatest people of the century.",
     "Jobs and Lennon would be remembered for leaving their fields far too soon.",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "It is one of those beautiful compensations of this life that no one can sincerely try to help another withouthelping himself.",
+   "q": "It is one of those beautiful compensations of this life that no one can sincerely try to help another without helping himself.",
    "o": [
     "When you sincerely help others, you are bound to receive a beautiful compensation in the future.",
     "No one can sincerely help others without feeling the beauty of getting compensations in return.",
@@ -565,12 +565,12 @@ window.APP_EXAM_PAPERS['pol-103-1-b002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Chinese medicine offers a different vision of health and disease; it refuses to see the individual as an entityseparate from his or her environment.",
+   "q": "Chinese medicine offers a different vision of health and disease; it refuses to see the individual as an entity separate from his or her environment.",
    "o": [
     "A different system, Chinese medicine has its strengths and weaknesses.",
-    "Chinese medicine does not produce side effects because it is balanced to reflect a patient’s entireenvironment.",
+    "Chinese medicine does not produce side effects because it is balanced to reflect a patient’s entire environment.",
     "Chinese medicine is often criticized for the absence of scientific research support.",
-    "Chinese medicine seeks to locate illness within the context involving an individual and his or herenvironment."
+    "Chinese medicine seeks to locate illness within the context involving an individual and his or her environment."
    ],
    "a": 3,
    "exp": "✅ (D) 原句指中醫不將個人與所處環境割裂看待，選項 (D) 指出中醫「將疾病置於包含個人及其環境的整體脈絡中予以探究」，切合天人合一的整體觀。\n❌ (A) 該選項提及中醫有其優缺點，原句並未探討中醫之長處與短處。\n❌ (B) 該選項宣稱中醫不產生副作用，屬於原句未提及的主觀斷言。\n❌ (C) 該選項提及中醫常被批評缺乏科學研究支持，偏離原句對中醫健康視角的客觀闡述。\n📚 出處：英文閱讀與文意轉述"
@@ -579,12 +579,12 @@ window.APP_EXAM_PAPERS['pol-103-1-b002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "The writer is looked after by a very competent secretary. The routines of life are lifted from him, thusaccentuating his inwardness.",
+   "q": "The writer is looked after by a very competent secretary. The routines of life are lifted from him, thus accentuating his inwardness.",
    "o": [
-    "Thanks to the effort of the secretary, the introverted writer can concentrate on his work and thus becomehighly praised.",
+    "Thanks to the effort of the secretary, the introverted writer can concentrate on his work and thus become highly praised.",
     "The inner life of the writer remains secret. Only his secretary knows why he focuses on his writing.",
     "The tedious routine life is too much for the writer to bear, so he needs a secretary to help him.",
-    "The writer becomes even more concentrated because everything in life has been taken care of by hissecretary."
+    "The writer becomes even more concentrated because everything in life has been taken care of by his secretary."
    ],
    "a": 3,
    "exp": "✅ (D) 原句指出秘書打理生活瑣事使作家能更專注於內心世界，選項 (D)「因生活中一切均由秘書照料妥當，作家得以更加專注」能完整對應文意。\n❌ (A) 該選項多出了「因此備受讚譽（become highly praised）」之內容，原文並未提及。\n❌ (B) 該選項將 inwardness 誤解為「內心生活保持秘密（remains secret）」，扭曲字詞意義。\n❌ (C) 該選項稱瑣碎日常令作家無法承受，偏離原句強調日常生活負擔卸除後促進內心專注之因果關聯。\n📚 出處：英文句意理解與同義改寫"
@@ -670,10 +670,10 @@ window.APP_EXAM_PAPERS['pol-103-1-b002'] = {
    "type": "single",
    "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "This is not to suggest that there was no organized travel in premodern societies, but it was very much thepreserve of the elite.",
+    "This is not to suggest that there was no organized travel in premodern societies, but it was very much the preserve of the elite.",
     "And it is this which is the central characteristic of mass tourism in modern societies.",
-    "There have always been periods in which much of the mass of the population have engaged in play orrecreation.",
-    "But people in premodern societies already had the idea of traveling to demonstrate their power andwealth."
+    "There have always been periods in which much of the mass of the population have engaged in play or recreation.",
+    "But people in premodern societies already had the idea of traveling to demonstrate their power and wealth."
    ],
    "a": 0,
    "exp": "✅ (A) 選項 (A) 指出前現代社會亦有組織化旅行但僅限於菁英階層，承接前文現代旅遊之普及，並完美開啟後句古羅馬帝國菁英階層享樂文化旅行之實例。\n❌ (B) 該選項探討現代大眾旅遊的核心特徵，無法承上啟下引出後句古羅馬菁英旅行之古代範例。\n❌ (C) 該選項論述大眾人口之娛樂休閒，與後文緊接著強調「for the elite（專屬菁英）」之歷史實例相互矛盾。\n❌ (D) 該選項雖提及前現代社會，但缺乏與前文現代對比之轉折語氣，且文意承接不及選項 (A) 之 preserve of the elite 精確。\n📚 出處：英文篇章結構題（前後文脈絡銜接）",
@@ -686,8 +686,8 @@ window.APP_EXAM_PAPERS['pol-103-1-b002'] = {
    "q": "依短文選出第 48 格最適合的答案",
    "o": [
     "And it is this which is the central characteristic of mass tourism in modern societies.",
-    "There have always been periods in which much of the mass of the population have engaged in play orrecreation.",
-    "Over this period, treaties on travel shifted from a scholastic emphasis on touring as an opportunity fordiscourse, to travel as an eyewitness observation.",
+    "There have always been periods in which much of the mass of the population have engaged in play or recreation.",
+    "Over this period, treaties on travel shifted from a scholastic emphasis on touring as an opportunity for discourse, to travel as an eyewitness observation.",
     "Travel was considered an essential part of education, which led to the emergence of travel writing."
    ],
    "a": 2,
@@ -702,8 +702,8 @@ window.APP_EXAM_PAPERS['pol-103-1-b002'] = {
    "o": [
     "And it is this which is the central characteristic of mass tourism in modern societies.",
     "Travel was considered an essential part of education, which led to the emergence of travel writing.",
-    "But people in premodern societies already had the idea of traveling to demonstrate their power andwealth.",
-    "There have always been periods in which much of the mass of the population have engaged in play orrecreation."
+    "But people in premodern societies already had the idea of traveling to demonstrate their power and wealth.",
+    "There have always been periods in which much of the mass of the population have engaged in play or recreation."
    ],
    "a": 3,
    "exp": "✅ (D) 前句敘述專屬菁英的溫泉社交生活，選項 (D) 轉折指出大眾群體（mass of the population）歷來亦有參與休閒娛樂之時期，順利帶出後文鄉村市集（fairs）中庶民工作與娛樂交織之實態。\n❌ (A) 本段探討的是 18 世紀至 19 世紀以前的溫泉市鎮與鄉村市集歷史，並非現代社會的大眾旅遊特徵。\n❌ (B) 該段落焦點在溫泉休閒與鄉村市集活動，與教育目的或旅行文學寫作無關。\n❌ (C) 鄉村市集是平民大眾的交易與娛樂結合，並非為了「展示權力與財富（demonstrate power and wealth）」。\n📚 出處：英文篇章結構題（菁英至大眾階層之對比轉折）",
@@ -717,8 +717,8 @@ window.APP_EXAM_PAPERS['pol-103-1-b002'] = {
    "o": [
     "Travel was considered an essential part of education, which led to the emergence of travel writing.",
     "And it is this which is the central characteristic of mass tourism in modern societies.",
-    "There have always been periods in which much of the mass of the population have engaged in play orrecreation.",
-    "This is not to suggest that there was no organized travel in premodern societies, but it was very much thepreserve of the elite."
+    "There have always been periods in which much of the mass of the population have engaged in play or recreation.",
+    "This is not to suggest that there was no organized travel in premodern societies, but it was very much the preserve of the elite."
    ],
    "a": 1,
    "exp": "✅ (B) 前文指出 19 世紀前鮮少有非上層階級為了與工作無關的目的純粹出遊觀光，選項 (B)「這正是現代社會大眾旅遊的核心特徵」以「this」承接純粹休閒旅遊之概念，並銜接後文現代旅遊佔用 40% 空閒時間之論述。\n❌ (A) 該句處於文章結尾總結現代大眾休閒旅遊的重要地位，與早期菁英階層將旅行視為教育一部分無涉。\n❌ (C) 選項 (C) 已在第 49 題用於引導鄉村大眾市集之歷史脈絡，不應重複使用於總結現代大眾旅遊。\n❌ (D) 選項 (D) 已在第 47 題引導古羅馬帝國菁英旅行之論述，放在文末現代旅遊統計數據前完全不搭。\n📚 出處：英文篇章結構題（篇章結論與主旨呼應）",

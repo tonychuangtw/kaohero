@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "物質濫用患者開始察覺自己行為有問題，並且希望改變現狀，請問這是波巧斯卡（James Prochaska）及笛可利米堤（CarloDiClemente）在1982年所提的「改變模式（a model of change）」的那一個階段？",
+   "q": "物質濫用患者開始察覺自己行為有問題，並且希望改變現狀，請問這是波巧斯卡（James Prochaska）及笛可利米堤（Carlo DiClemente）在1982年所提的「改變模式（a model of change）」的那一個階段？",
    "o": [
     "前思考期（precontemplation）",
     "思考期（contemplation）",

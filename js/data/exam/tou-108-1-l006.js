@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "A : S’il vous plaît, passez-moi Monsieur Bernard.B:",
+   "q": "A : S’il vous plaît, passez-moi Monsieur Bernard. B:",
    "o": [
     "N’ayez pas peur, s’il vous plaît.",
     "Ne partez pas, s’il vous plaît.",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "A : Permettez-moi de vous présenter Monsieur Dupont, journaliste de Figaro.B:",
+   "q": "A : Permettez-moi de vous présenter Monsieur Dupont, journaliste de Figaro. B:",
    "o": [
     "Je le connais à peine.",
     "Enchanté. Ravi de faire votre connaissance.",
@@ -103,12 +103,12 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "A : Julie, tu es Parisienne. Tu es pour ou contre le Vélib’ (vélos en libre-service àParis) ?B:",
+   "q": "A : Julie, tu es Parisienne. Tu es pour ou contre le Vélib’ (vélos en libre-service à Paris) ?B:",
    "o": [
     "Pour, parce que c’est la pagaille partout.",
     "Pour, parce que j’aime être servie à Paris.",
     "Pour, parce que c’est économique, écologique et très sympa.",
-    "Pour, parce que c’est très dangereux de circuler ensemble, les voitures, les vélos,les piétons."
+    "Pour, parce que c’est très dangereux de circuler ensemble, les voitures, les vélos, les piétons."
    ],
    "a": 2,
    "exp": "✅ (C) 回答既已表明 Pour（贊成），後面的理由必須是正面的：便宜、環保又好用，邏輯一致。\n❌ (A) 「到處亂糟糟」是反對的理由，與 Pour 前後矛盾。\n❌ (B) 把 libre-service（自助）誤解成「被人服侍」，語意錯誤。\n❌ (D) 「汽車、單車、行人一起通行很危險」同樣是反對理由。\n📚 出處：法語閱讀理解（意見表達的前後邏輯一致）"
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Si vous êtes déjà en possession de votre carte d’embarquement, mobile, en ligne oupapier, vous pouvez ＿＿＿ vous-même vos bagages à un comptoir dépose-bagagesautomatique.",
+   "q": "Si vous êtes déjà en possession de votre carte d’embarquement, mobile, en ligne ou papier, vous pouvez ＿＿＿ vous-même vos bagages à un comptoir dépose-bagages automatique.",
    "o": [
     "afficher",
     "poser",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Le vol Air France 128 à destination de Paris est retardé pour des raisonstechniques. Nous invitons ＿＿＿ à prendre contact avec nos hôtesses pour deplus amples informations.",
+   "q": "Le vol Air France 128 à destination de Paris est retardé pour des raisons techniques. Nous invitons ＿＿＿ à prendre contact avec nos hôtesses pour de plus amples informations.",
    "o": [
     "les coureurs",
     "les spectateurs",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Est-ce que vous avez bien pesé votre valise ? Attention ! Tout dépassement dela ＿＿＿ autorisée sera considéré comme un excédent de bagages et feral’objet d’un supplément à payer.",
+   "q": "Est-ce que vous avez bien pesé votre valise ? Attention ! Tout dépassement de la ＿＿＿ autorisée sera considéré comme un excédent de bagages et fera l’objet d’un supplément à payer.",
    "o": [
     "mesure",
     "quantité",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Nous vous rappelons qu’il est interdit de transporter des produits de beauté de plusde 100 ml dans vos bagages à main. Nous vous recommandons ＿＿＿ .",
+   "q": "Nous vous rappelons qu’il est interdit de transporter des produits de beauté de plus de 100 ml dans vos bagages à main. Nous vous recommandons ＿＿＿ .",
    "o": [
     "d’annuler le voyage",
     "de les placer dans les valises qui iront dans les soutes de l’avion",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Mademoiselle, j’ai déjà mis mon sac sous le siège avant. Vous pouviez m’aider àplacer ma valse dans les ＿＿＿ à bagages ?",
+   "q": "Mademoiselle, j’ai déjà mis mon sac sous le siège avant. Vous pouviez m’aider à placer ma valse dans les ＿＿＿ à bagages ?",
    "o": [
     "coffres",
     "places",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "À votre arrivée en France et à votre départ de France, les capitaux d’un montant égalou supérieur à 10 000 € (ou son équivalent en devises) que vous transportez doiventêtre ＿＿＿ à la douane.",
+   "q": "À votre arrivée en France et à votre départ de France, les capitaux d’un montant égal ou supérieur à 10 000 € (ou son équivalent en devises) que vous transportez doivent être ＿＿＿ à la douane.",
    "o": [
     "appelés",
     "interpellés",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Madame, pour faire suite à notre conversation téléphonique de ce jour, je vousconfirme ＿＿＿ d’une chambre pour deux personnes, grand lit, vue mer pour lesnuits des 10 et 11 février prochain.",
+   "q": "Madame, pour faire suite à notre conversation téléphonique de ce jour, je vous confirme ＿＿＿ d’une chambre pour deux personnes, grand lit, vue mer pour les nuits des 10 et 11 février prochain.",
    "o": [
     "la garde",
     "l’enregistrement",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Nous faisons tout ce que nous pouvons pour faciliter votre voyage : retenir l’aller etretour, réserver la chambre, et surtout un guide-intreprète vous accompagne, ilarrange tout pour vous et donne des explications dans toutes vos visites en France.Pour ce voyage organisé, ＿＿＿ est de 2,000 euros.",
+   "q": "Nous faisons tout ce que nous pouvons pour faciliter votre voyage : retenir l’aller et retour, réserver la chambre, et surtout un guide-intreprète vous accompagne, il arrange tout pour vous et donne des explications dans toutes vos visites en France. Pour ce voyage organisé, ＿＿＿ est de 2,000 euros.",
    "o": [
     "l’argent complet",
     "le tarif forfaitaire",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Salut, c’est Olivier. Claire, j’ai réservé ta place pour Luxembourg pour le samedi 10octobre. Ton avion c’est le AF 308 d’Air France. Il part d’Orly-Ouest à 9h15 et ilarrivera à 11h05. Le billet aller fait 191 €. Tu as ＿＿＿ de 25 % parce que tu asmoins de 26 ans. N’oublie pas de prendre ta carte d’identité. Voilà ! Envoie-moi unecarte et bonnes vacances.",
+   "q": "Salut, c’est Olivier. Claire, j’ai réservé ta place pour Luxembourg pour le samedi 10 octobre. Ton avion c’est le AF 308 d’Air France. Il part d’Orly-Ouest à 9h15 et il arrivera à 11h05. Le billet aller fait 191 €. Tu as ＿＿＿ de 25 % parce que tu as moins de 26 ans. N’oublie pas de prendre ta carte d’identité. Voilà ! Envoie-moi une carte et bonnes vacances.",
    "o": [
     "une réduction",
     "une braderie",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "La distance de politesse que l’on s’impose plus ou moins consciemment lorsque l’ondiscute avec une personne de façon cordiale :",
+   "q": "La distance de politesse que l’on s’impose plus ou moins consciemment lorsque l’on discute avec une personne de façon cordiale :",
    "o": [
     "on peut la toucher souvent.",
     "on peut se coller à elle.",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Mon chéri, peux-tu chercher un petit cadeau de Londres pour moi ? J’ai très envied’un pull en cachemire bleu-marine. Je fais du 42 en ＿＿＿ française et si c’estpossible, avec une paire de chaussures noires ＿＿＿ 24 en plus. Merci de tout moncœur.",
+   "q": "Mon chéri, peux-tu chercher un petit cadeau de Londres pour moi ? J’ai très envie d’un pull en cachemire bleu-marine. Je fais du 42 en ＿＿＿ française et si c’est possible, avec une paire de chaussures noires ＿＿＿ 24 en plus. Merci de tout mon cœur.",
    "o": [
     "mètre, point",
     "mesure, pointe",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Monsieur, comment souhaitez-vous payer ? En espèces, par chèque ou avec unecarte de crédit ? Je vais préparer un relevé de vos achats et ＿＿＿ pour vous tout desuite.",
+   "q": "Monsieur, comment souhaitez-vous payer ? En espèces, par chèque ou avec une carte de crédit ? Je vais préparer un relevé de vos achats et ＿＿＿ pour vous tout de suite.",
    "o": [
     "un dossier",
     "un papier",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A : S’il vous plaît, Madame. Comment téléphoner à l’étranger de ma chambre ?B : Composez le 0, puis composez 00 suivi de ＿＿＿ du pays et de la ville ou de lazone puis le n° de votre correspondant.",
+   "q": "A : S’il vous plaît, Madame. Comment téléphoner à l’étranger de ma chambre ?B : Composez le 0, puis composez 00 suivi de ＿＿＿ du pays et de la ville ou de la zone puis le n° de votre correspondant.",
    "o": [
     "l’indicatif",
     "l’indication",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A : Bonjour Monsieur, un homme m’a injurié et frappé du poing quand j’ai essayéd’ouvrir la porte d’un restarant, qu’est-ce que je dois faire ?B:",
+   "q": "A : Bonjour Monsieur, un homme m’a injurié et frappé du poing quand j’ai essayé d’ouvrir la porte d’un restarant, qu’est-ce que je dois faire ?B:",
    "o": [
     "Payez une amende.",
     "Demandez un renseignement.",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "A : J’ai mal à la gorge et j’ai eu des quintes de toux violentes dans la nuit.B : Vous avez une inflammation à la gorge. Déboutonnez le vêtement, je vais vous ＿＿＿ .",
+   "q": "A : J’ai mal à la gorge et j’ai eu des quintes de toux violentes dans la nuit. B : Vous avez une inflammation à la gorge. Déboutonnez le vêtement, je vais vous ＿＿＿ .",
    "o": [
     "occuper",
     "auditionner",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Vous êtes tout rouge et votre pouls bat à toute vitesse. Je vous conseille de vous soumettreà ＿＿＿ pour une analyse chimique.",
+   "q": "Vous êtes tout rouge et votre pouls bat à toute vitesse. Je vous conseille de vous soumettre à ＿＿＿ pour une analyse chimique.",
    "o": [
     "un texte de sang",
     "une prise de sang",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "La chambre est équipée d’un lit double. Si vous avez besoin d’une autre couette,n’hésitez pas à nous ＿＿＿ demander à l’accueil.",
+   "q": "La chambre est équipée d’un lit double. Si vous avez besoin d’une autre couette, n’hésitez pas à nous ＿＿＿ demander à l’accueil.",
    "o": [
     "en",
     "lui",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A : Prenons le car place de l’Étoile pour aller à l’aéroport.B : Ah ? Le car ? On ne prend pas plutôt le RER ?A : Non, je préfère y aller ＿＿＿ car.",
+   "q": "A : Prenons le car place de l’Étoile pour aller à l’aéroport. B : Ah ? Le car ? On ne prend pas plutôt le RER ?A : Non, je préfère y aller ＿＿＿ car.",
    "o": [
     "à",
     "avec",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Nous avons eu un hôtel magnifique à Nice. Par contre, ＿＿＿ de Toulouse a étébeaucoup moins bien.",
+   "q": "Nous avons eu un hôtel magnifique à Nice. Par contre, ＿＿＿ de Toulouse a été beaucoup moins bien.",
    "o": [
     "celui",
     "celle",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A : Ça ne m’intéresse pas.B : D’accord, je sais seulement maintenant que tu ne ＿＿＿ pas, mais on est venuspour ça !",
+   "q": "A : Ça ne m’intéresse pas. B : D’accord, je sais seulement maintenant que tu ne ＿＿＿ pas, mais on est venus pour ça !",
    "o": [
     "t’en intéresses",
     "t’y intéresses",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "J’essaie d’écouter le guide, mais cette salle résonne terriblement. Et avec sonaccent ＿＿＿ !",
+   "q": "J’essaie d’écouter le guide, mais cette salle résonne terriblement. Et avec son accent ＿＿＿ !",
    "o": [
     "personne ne comprend pas",
     "une personne ne le comprend",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Il y avait une femme enceinte avec sa fillette de quatre ans. Comme la femme avaitdu mal à monter dans les escaliers, je ＿＿＿ vers l’ascenseur quand cela étaitpossible.",
+   "q": "Il y avait une femme enceinte avec sa fillette de quatre ans. Comme la femme avait du mal à monter dans les escaliers, je ＿＿＿ vers l’ascenseur quand cela était possible.",
    "o": [
     "leur ai toujours emmené",
     "les ai toujours emmenées",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "A : Oh, il pleut !B : ＿＿＿ c’est comme ça, on ira pique-niquer un autre jour, quand il fera plusbeau.",
+   "q": "A : Oh, il pleut !B : ＿＿＿ c’est comme ça, on ira pique-niquer un autre jour, quand il fera plus beau.",
    "o": [
     "Puisque",
     "Parce que",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Ah mince ! C’est une voie ＿＿＿ . On ne peut pas sortir par là. Il faut fairedemi-tour.",
+   "q": "Ah mince ! C’est une voie ＿＿＿ . On ne peut pas sortir par là. Il faut faire demi-tour.",
    "o": [
     "avec issue",
     "sans issue",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Pour faire ＿＿＿ , vous pouvez venir dans cette pièce pour utiliser une machine àlaver.",
+   "q": "Pour faire ＿＿＿ , vous pouvez venir dans cette pièce pour utiliser une machine à laver.",
    "o": [
     "la cuisine",
     "la lessive",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "« A : On achète les billets d’entrée ?B : Mais non ! Regarde, c’est marqué ici : c’est gratuit le premier dimanche dechaque mois.A : Super ! Alors on y va ! »Cette conversation a lieu probablement où ?",
+   "q": "« A : On achète les billets d’entrée ?B : Mais non ! Regarde, c’est marqué ici : c’est gratuit le premier dimanche de chaque mois.A : Super ! Alors on y va ! »Cette conversation a lieu probablement où ?",
    "o": [
     "Devant la billetterie du Musée d’Orsay.",
     "Devant l’entrée principale de la Sorbonne.",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Ce voyageur avec une jambe dans le plâtre a besoin d’un ＿＿＿ à son arrivée àl’aéroport. Choisissez la meilleure réponse.",
+   "q": "Ce voyageur avec une jambe dans le plâtre a besoin d’un ＿＿＿ à son arrivée à l’aéroport. Choisissez la meilleure réponse.",
    "o": [
     "appareil dentaire",
     "chaise à roulettes",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "A : Cette mission est vraiment difficile.B : Allez, ＿＿＿ ! Ne t’inquiète pas, je suis sûr que tu vas y arriver.",
+   "q": "A : Cette mission est vraiment difficile. B : Allez, ＿＿＿ ! Ne t’inquiète pas, je suis sûr que tu vas y arriver.",
    "o": [
     "bon courage",
     "tant pis",
@@ -934,7 +934,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
     "Du pâté de campagne.",
     "De la profiterole à la crème.",
     "De la salade de tomate.",
-    "Du saucission sec.h"
+    "Du saucission sec. h"
    ],
    "a": 1,
    "exp": "✅ (B) profiterole à la crème 是內餡奶油、淋巧克力醬的泡芙，屬於甜點 dessert，不會當作前菜。\n❌ (A) pâté de campagne 鄉村肉醬是典型的法式前菜。\n❌ (C) 番茄沙拉是常見的清爽前菜。\n❌ (D) saucisson sec 乾式香腸常切片作開胃前菜。\n📚 出處：法式套餐結構（entrée / plat / dessert）"
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "A : Pardon Madame, vous auriez un plat sans oeuf ? Je suis allergique.B : Oui, Monsieur, nous vous proposons ＿＿＿ , il n’y a pas d’oeuf dedans.",
+   "q": "A : Pardon Madame, vous auriez un plat sans oeuf ? Je suis allergique. B : Oui, Monsieur, nous vous proposons ＿＿＿ , il n’y a pas d’oeuf dedans.",
    "o": [
     "un blanc de poulet aux oignons",
     "un croque-madame",
@@ -1118,12 +1118,12 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Lequel des arguments suivants n’est pas utilisé par l’auteur de ce document poursusciter l’intérêt de ses lecteurs sur son sujet ?",
+   "q": "Lequel des arguments suivants n’est pas utilisé par l’auteur de ce document pour susciter l’intérêt de ses lecteurs sur son sujet ?",
    "o": [
     "La Corse fait partie des plus belles îles du monde.",
-    "La Corse offre à ses visiteurs de sublimes panoramas, mêlant mer et montagne,plage et nature sauvage.",
-    "La Corse se trouve tout près de l’Hexagone et possède un paysage et une culturetrès similaires à ceux de la France métropolitaine.",
-    "Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreusesspécialités culinaires de la Corse."
+    "La Corse offre à ses visiteurs de sublimes panoramas, mêlant mer et montagne, plage et nature sauvage.",
+    "La Corse se trouve tout près de l’Hexagone et possède un paysage et une culture très similaires à ceux de la France métropolitaine.",
+    "Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreuses spécialités culinaires de la Corse."
    ],
    "a": 2,
    "psg": "Croisières avec escale en Corse\nProche et pourtant si dépaysante, la Corse fait partie des plus belles îles du monde, à juste titre ! Véritable montagne dans la mer, elle offre à ses visiteurs de sublimes panoramas, mêlant mer et montagne, plage et nature sauvage... L’Île de Beauté est un véritable joyau de la Méditerranée ! Découvrez nos offres de croisières en Corse, et embarquez à bord d’un somptueux navire. Vous découvrirez les côtes sauvages de la Corse de la plus belle des manières qui soit : depuis la mer. Chaque escale sera l’occasion de visites enrichissantes et de belles découvertes gastronomiques. Bastia la spectaculaire avec ses maisons accrochées au flanc de la montagne, Ajaccio, ville natale de Bonaparte, son vieux port, et ses nombreuses plages aux eaux turquoises… Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreuses spécialités culinaires de la Corse : le Brocciu et les fromages de brebis et chèvre, les coppa, lonzu, Figatelli, et saucissons corses au goût si particulier, sans oublier les Canistrelli et le miel corse, produit dans l’île depuis l’antiquité. Tout est réuni sur l’île de Beauté pour rendre votre croisière en Corse inoubliable!",
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Choisissez la réponse qui ne désigne pas une spécialité culinaire de la Corse évoquéedans ce document :",
+   "q": "Choisissez la réponse qui ne désigne pas une spécialité culinaire de la Corse évoquée dans ce document :",
    "o": [
     "Les fromages de brebis",
     "Les saucissons corses",

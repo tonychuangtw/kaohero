@@ -51,7 +51,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "o": [
     "目前僅有少數致病菌的基因組攜帶有致病島，且單一細菌基因組只會帶有一個致病島",
     "致病島通常是細菌基因組毒力因子（virulence factors）叢聚的位置",
-    "致病島經常源自於潛溶性噬菌體（lysogenic bacteriophages），並且可以進行橫向傳播（horizontaltransfer）",
+    "致病島經常源自於潛溶性噬菌體（lysogenic bacteriophages），並且可以進行橫向傳播（horizontal transfer）",
     "幽門螺旋桿菌的 cagA致癌基因座落在致病島上"
    ],
    "a": 0,
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "有關革蘭氏染色試劑與使用順序下列何者正確？①3％ HCl ②95％ ethyl alcohol ③iodine ④safraninO ⑤Tergitol ⑥10％ KOH ⑦crystal violet ⑧methylene blue",
+   "q": "有關革蘭氏染色試劑與使用順序下列何者正確？①3％ HCl ②95％ ethyl alcohol ③iodine ④safranin O ⑤Tergitol ⑥10％ KOH ⑦crystal violet ⑧methylene blue",
    "o": [
     "③⑧①④",
     "⑦③②④",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Modified Thayer-Martin medium（MTM）成分中，下列何者最主要的作用為抑制變形桿菌屬（ Proteusspp.）游走？",
+   "q": "Modified Thayer-Martin medium（MTM）成分中，下列何者最主要的作用為抑制變形桿菌屬（ Proteus spp.）游走？",
    "o": [
     "黏菌素（colistin）",
     "萬古黴素（vanconycin）",

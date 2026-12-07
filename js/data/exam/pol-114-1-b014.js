@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "The emergency responders checked their breathing ＿＿＿ before entering the smoke-filledbuilding.",
+   "q": "The emergency responders checked their breathing ＿＿＿ before entering the smoke-filled building.",
    "o": [
     "hierarchy",
     "compartment",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Homes across various regions began incorporating fire-safe features to make newly built structuresproperly fire ＿＿＿ .",
+   "q": "Homes across various regions began incorporating fire-safe features to make newly built structures properly fire ＿＿＿ .",
    "o": [
     "restraint",
     "resistant",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "The rescue squad reported that they were not provided with protective ＿＿＿ or warned about therisks of hazardous materials encountered during operations.",
+   "q": "The rescue squad reported that they were not provided with protective ＿＿＿ or warned about the risks of hazardous materials encountered during operations.",
    "o": [
     "gear",
     "spur",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "In an emergency, a victim could use their own or other people’s items, such as a big bag, toimportant body parts from being stabbed by an attacker.",
+   "q": "In an emergency, a victim could use their own or other people’s items, such as a big bag, to important body parts from being stabbed by an attacker.",
    "o": [
     "activate",
     "shield",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "from the aircraft, including fuel tanks and metal fragments, caused a fire to break out at thecrash site.",
+   "q": "from the aircraft, including fuel tanks and metal fragments, caused a fire to break out at the crash site.",
    "o": [
     "Debris",
     "Obstacles",
@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b014'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, for firefighters, what is one of the advantages of using Blaze-Out’s VirtualSizer?",
+   "q": "According to the passage, for firefighters, what is one of the advantages of using Blaze-Out’s Virtual Sizer?",
    "o": [
     "They receive precise measurements for their gear and minimize safety risks.",
     "They revolutionize the gear structure and augment the movement.",
@@ -856,7 +856,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b014'] = {
    "type": "single",
    "q": "According to the passage, which of the following is false?",
    "o": [
-    "The Virtual Sizer has already proved its effectiveness by showing results equivalent to those oftraditional measurement.",
+    "The Virtual Sizer has already proved its effectiveness by showing results equivalent to those of traditional measurement.",
     "The more data from firefighters included in this technology, the better it would become.",
     "To ensure firefighters receive gear precisely tailored, the Virtual Sizer takes time for the measurement.",
     "Correct fit of the gear leads to effective comfort, safety, and effective performance."

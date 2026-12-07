@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c015'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "One of the responsibilities of Taiwan Coast Guard is to ______ the interests of our fishermen and the resources ofour fishing industry.",
+   "q": "One of the responsibilities of Taiwan Coast Guard is to ______ the interests of our fishermen and the resources of our fishing industry.",
    "o": [
     "offend",
     "define",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "On April 16, 2014, the South Korean ferry Sewol ＿＿＿ while carrying 459 people, including 30 crew membersand hundreds of passengers.",
+   "q": "On April 16, 2014, the South Korean ferry Sewol ＿＿＿ while carrying 459 people, including 30 crew members and hundreds of passengers.",
    "o": [
     "crashed",
     "capsized",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Many ships had come to the ＿＿＿ about 30 minutes before the South Korean Coast Guard and Navy shipsarried.",
+   "q": "Many ships had come to the ＿＿＿ about 30 minutes before the South Korean Coast Guard and Navy ships arried.",
    "o": [
     "screen",
     "siren",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Some specialists ＿＿＿ the cause of the tragedy to cargo overloading and a sharp turn made by an inexperiencedthird mate.",
+   "q": "Some specialists ＿＿＿ the cause of the tragedy to cargo overloading and a sharp turn made by an inexperienced third mate.",
    "o": [
     "contributed",
     "distributed",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "As the ＿＿＿ equipment was not working properly, the crew was told to personally order the passengers to wearlife jackets and more clothing.",
+   "q": "As the ＿＿＿ equipment was not working properly, the crew was told to personally order the passengers to wear life jackets and more clothing.",
    "o": [
     "machinery",
     "navigation",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "USCG helicopters are equipped with hoists to rescue survivors and also play a major role in law enforcement. Thehelicopters are able to land and take off from USCG ______, making them an indispensable tool in fighting illegaldrug traffic and the influx of illegal immigrants.",
+   "q": "USCG helicopters are equipped with hoists to rescue survivors and also play a major role in law enforcement. The helicopters are able to land and take off from USCG ______, making them an indispensable tool in fighting illegal drug traffic and the influx of illegal immigrants.",
    "o": [
     "cutters",
     "satellites",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c015'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "During wartime, some national Coast Guard organizations might have responsibilities in ______ defenses, portsecurity, naval counter-intelligence and coastal patrols.",
+   "q": "During wartime, some national Coast Guard organizations might have responsibilities in ______ defenses, port security, naval counter-intelligence and coastal patrols.",
    "o": [
     "lake",
     "harbor",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Clean-up and recovery from an oil spill is difficult and depends upon many ______, including the type of oilspilled, the temperature of the water, and the types of shorelines and beaches involved.",
+   "q": "Clean-up and recovery from an oil spill is difficult and depends upon many ______, including the type of oil spilled, the temperature of the water, and the types of shorelines and beaches involved.",
    "o": [
     "authorities",
     "directions",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "An oil spill is the release of a liquid petroleum hydrocarbon into the environment, especially marine areas, due tohuman activity, and is a form of pollution. The term is usually applied to marine oil spills, where oil is released intothe ocean or ______ waters, but spills may also occur on land.",
+   "q": "An oil spill is the release of a liquid petroleum hydrocarbon into the environment, especially marine areas, due to human activity, and is a form of pollution. The term is usually applied to marine oil spills, where oil is released into the ocean or ______ waters, but spills may also occur on land.",
    "o": [
     "coastal",
     "coaster",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c015'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Oil penetrates into the structure of the plumage of birds and the fur of mammals, reducing its insulating ability, andmaking them more vulnerable to temperature fluctuations and much less ________ in the water.",
+   "q": "Oil penetrates into the structure of the plumage of birds and the fur of mammals, reducing its insulating ability, and making them more vulnerable to temperature fluctuations and much less ________ in the water.",
    "o": [
     "buoy",
     "buoyage",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c015'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "In the United Kingdom, ______ search and rescue is coordinated by the Coastguard Agency while aeronauticalrescue is delegated through the UK Ministry of Defence to the Royal Air Force, and land-based operations areusually coordinated by the local police force.",
+   "q": "In the United Kingdom, ______ search and rescue is coordinated by the Coastguard Agency while aeronautical rescue is delegated through the UK Ministry of Defence to the Royal Air Force, and land-based operations are usually coordinated by the local police force.",
    "o": [
     "marina",
     "maritime",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c015'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "When there is danger of ______ chemicals, all crew members should put on protective clothing and breathingapparatus.",
+   "q": "When there is danger of ______ chemicals, all crew members should put on protective clothing and breathing apparatus.",
    "o": [
     "emerging",
     "toxic",

@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph5'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "黃小弟弟6歲，感染中耳炎併有鼓膜穿孔（otitis media with perforated tympanicmembrane），則其需要幾天的抗生素療程？",
+   "q": "黃小弟弟6歲，感染中耳炎併有鼓膜穿孔（otitis media with perforated tympanic membrane），則其需要幾天的抗生素療程？",
    "o": [
     "3",
     "5",
@@ -741,7 +741,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "陳先生測得收縮壓為180 mmHg，舒張壓為120 mmHg，則他的平均動脈壓（mean arterialpressure）為多少mmHg？",
+   "q": "陳先生測得收縮壓為180 mmHg，舒張壓為120 mmHg，則他的平均動脈壓（mean arterial pressure）為多少mmHg？",
    "o": [
     "160",
     "150",
@@ -811,7 +811,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "吳小姐40歲，有四年的糖尿病史。近日的健康檢查發現其血清肌酸酐（serum creatinine）為3 mg/dL。平常使用的藥品為metformin 0.5 g tid，glipizide 5 mg bid，pravastatin 40 mgqd，acetaminophen 500 mg prn。吳小姐目前的用藥中，何者需要停用？",
+   "q": "吳小姐40歲，有四年的糖尿病史。近日的健康檢查發現其血清肌酸酐（serum creatinine）為3 mg/dL。平常使用的藥品為metformin 0.5 g tid，glipizide 5 mg bid，pravastatin 40 mg qd，acetaminophen 500 mg prn。吳小姐目前的用藥中，何者需要停用？",
    "o": [
     "Acetaminophen",
     "Glipizide",
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "陳先生40歲，3年前因胃癌胃全切除，最近手指感覺麻麻的，對於震動的感覺比過去不敏感，且常覺得肌肉無力。過去一年並未服用任何藥品，飲食正常，現在hemoglobin 11g/dL、mean corpuscular volume（MCV）108 fL，請依序回答下列四題。陳先生的貧血最可能是缺乏下列何者所引起？",
+   "q": "陳先生40歲，3年前因胃癌胃全切除，最近手指感覺麻麻的，對於震動的感覺比過去不敏感，且常覺得肌肉無力。過去一年並未服用任何藥品，飲食正常，現在hemoglobin 11 g/dL、mean corpuscular volume（MCV）108 fL，請依序回答下列四題。陳先生的貧血最可能是缺乏下列何者所引起？",
    "o": [
     "Iron",
     "Vitamin B₁₂",

@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt3'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "執行關節鬆動術時，治療師不同的施力方式將直接導致病人關節受到角度牽張（angularstretch）或滑動牽張（glide-stretch），下列關於兩者比較之敘述，何者錯誤？",
+   "q": "執行關節鬆動術時，治療師不同的施力方式將直接導致病人關節受到角度牽張（angular stretch）或滑動牽張（glide-stretch），下列關於兩者比較之敘述，何者錯誤？",
    "o": [
     "角度牽張對關節面產生較大壓迫（compression）",
     "滑動牽張所產生的力矩（moment）較大",
@@ -993,7 +993,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt3'] = {
     "後葉式（posterior leaf spring type）：適合下肢高張力的患者",
     "地面反作用式（floor reaction type）：適合下肢無力垂足的患者",
     "固定踝關節式（solid ankle type）：適合有膝反曲（genu recurvatum）的患者",
-    "關節式加蹠屈阻擋（hinged type with plantarflexion stop）：適合有蹲伏步態（crouchgait）的腦性麻痺兒童"
+    "關節式加蹠屈阻擋（hinged type with plantarflexion stop）：適合有蹲伏步態（crouch gait）的腦性麻痺兒童"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：固定踝關節式 AFO 將踝關節完全固定、阻止背屈，可限制膝關節前傾，適用於有膝反曲（genu recurvatum）之患者，敘述正確。\n❌ (A) 後葉式 AFO 順應性高，適合垂足但張力低、肌力弱者，下肢高張力者易被抵抗變形，並不適合。\n❌ (B) 地面反作用式 AFO 主要用於避免膝屈曲、控制膝關節不穩，非典型用於單純垂足。\n❌ (D) 蹲伏步態（crouch gait）已呈膝過度屈曲，加蹠屈阻擋反而更限制背屈、加重蹲伏，不適合。\n📚 出處：裝具學（各型踝足裝具之適應症與力學原理）"
@@ -1060,7 +1060,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "有關各種義肢膝關節的適用性，下列敘述何者正確？①重量啟動站立期控制式（weight activatedstance control type）適合年長且活動性不高的患者 ②多中心式（polycentric type）適合殘肢髖伸直肌無力的患者 ③微處理器控制式（microprocessor controlled type）常使用在高活動性的跑步或競賽選手 ④手動鎖定式（manual locking type）適合初次裝配義肢的患者在訓練初期使用",
+   "q": "有關各種義肢膝關節的適用性，下列敘述何者正確？①重量啟動站立期控制式（weight activated stance control type）適合年長且活動性不高的患者 ②多中心式（polycentric type）適合殘肢髖伸直肌無力的患者 ③微處理器控制式（microprocessor controlled type）常使用在高活動性的跑步或競賽選手 ④手動鎖定式（manual locking type）適合初次裝配義肢的患者在訓練初期使用",
    "o": [
     "僅①②④",
     "僅①③④",

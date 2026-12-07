@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Genie: Excuse me.John: Take the first right after the post office.Genie: Thank you very much.",
+   "q": "Genie: Excuse me.John: Take the first right after the post office. Genie: Thank you very much.",
    "o": [
     "Is it far away from the post office?",
     "I think you are standing in my way.",
@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Louise: You look nice in your new dress. Where did you buy it?Francis: Oh,",
+   "q": "Louise: You look nice in your new dress. Where did you buy it? Francis: Oh,",
    "o": [
     "I bought it an hour ago.",
     "I bought it with my mother.",

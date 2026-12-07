@@ -549,7 +549,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "電腦編譯器的工作包括：①語法分析（parsing） ②語意分析（semantic analysis） ③機器碼產生（codegeneration） ④語彙分析（lexical analysis），以上編譯器的工作其正確的執行順序為：",
+   "q": "電腦編譯器的工作包括：①語法分析（parsing） ②語意分析（semantic analysis） ③機器碼產生（code generation） ④語彙分析（lexical analysis），以上編譯器的工作其正確的執行順序為：",
    "o": [
     "①②③④",
     "①②④③",

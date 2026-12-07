@@ -1121,7 +1121,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "type": "single",
    "q": "下列關於腦傷病人的評估何者錯誤？",
    "o": [
-    "可使用Lowenstein Occupational Therapy Cognitive Assessment 評估知覺能力（ perceptualfunction ）",
+    "可使用Lowenstein Occupational Therapy Cognitive Assessment 評估知覺能力（ perceptual function ）",
     "有酒癮病史的腦傷病人需評估休閒模式（ leisure patterns ）",
     "有必要了解腦傷病人受傷前的人格",
     "評估視力相關能力前須先做知覺評估"

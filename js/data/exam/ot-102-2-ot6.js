@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "右手伸出將置於右腳側邊地上的公事包提起來，此種動作屬於PNF（ProprioceptiveNeuromuscular Facilitation）的那個動作？",
+   "q": "右手伸出將置於右腳側邊地上的公事包提起來，此種動作屬於PNF（Proprioceptive Neuromuscular Facilitation）的那個動作？",
    "o": [
     "D1 with Flexion",
     "D1 with Extension",

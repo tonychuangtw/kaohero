@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['nur-107-1-nur3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "有關早期慢性腎臟病病人服用血管收縮素轉化酶抑制劑（Angiotensin Converting Enzyme Inhibitors,ACEI）之敘述，下列何者錯誤？",
+   "q": "有關早期慢性腎臟病病人服用血管收縮素轉化酶抑制劑（Angiotensin Converting Enzyme Inhibitors, ACEI）之敘述，下列何者錯誤？",
    "o": [
     "可預防蛋白尿之產生",
     "易有乾咳副作用",

@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "On joue Molière, en français ou dans sa langue locale, dans son temple de Paris: la Comédie française ou à l’autreextrémité de la Terre, partout où il y a des hommes ＿＿＿ aiment le théâtre et la liberté.",
+   "q": "On joue Molière, en français ou dans sa langue locale, dans son temple de Paris: la Comédie française ou à l’autre extrémité de la Terre, partout où il y a des hommes ＿＿＿ aiment le théâtre et la liberté.",
    "o": [
     "qui",
     "que",

@@ -485,7 +485,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad1'] = {
    "o": [
     "1 顆初級精母細胞（primary spermatocyte）經過減數分裂（meiosis）形成 4 顆精細胞（spermatid）",
     "精細胞（spermatid）在曲細精管（seminiferous tubule）中發育與成熟，離開睪丸時就具備游泳和與卵子結合的能力",
-    "1 顆卵母細胞（primary oocyte）經過減數分裂（meiosis）形成 1 顆卵（ovum）和 3 顆極體（polarbody）",
+    "1 顆卵母細胞（primary oocyte）經過減數分裂（meiosis）形成 1 顆卵（ovum）和 3 顆極體（polar body）",
     "卵與精子受精的的當下才會完成第二次減數分裂（meiosis II）"
    ],
    "a": 1,

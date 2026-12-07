@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列治療淋巴瘤藥物CHOP合併用藥中，何者最會產生出血性膀胱炎（Hemorrhagiccystitis）的副作用？",
+   "q": "下列治療淋巴瘤藥物CHOP合併用藥中，何者最會產生出血性膀胱炎（Hemorrhagic cystitis）的副作用？",
    "o": [
     "Cyclophosphamide",
     "Hydroxydaunorubicin",

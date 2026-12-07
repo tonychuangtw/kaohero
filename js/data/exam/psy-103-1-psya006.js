@@ -58,7 +58,7 @@ window.APP_EXAM_PAPERS['psy-103-1-psya006'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "根據 Davison、Neale 與 Kring（2004）的整理，心因性厭食症的心理治療中，主要是雙階歷程（two-tieredprocess）的治療，其中核心治療步驟通常包括：",
+   "q": "根據 Davison、Neale 與 Kring（2004）的整理，心因性厭食症的心理治療中，主要是雙階歷程（two-tiered process）的治療，其中核心治療步驟通常包括：",
    "o": [
     "對失控暴食行為的嫌惡制約",
     "提供安全的住院環境",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['psy-103-1-psya006'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有關傳統的生物醫學模式（Biomedical Model）與健康心理學所強調的身心社會模式（BiopsychosocialModel）之敘述，下列何者錯誤？",
+   "q": "有關傳統的生物醫學模式（Biomedical Model）與健康心理學所強調的身心社會模式（Biopsychosocial Model）之敘述，下列何者錯誤？",
    "o": [
     "對於疾病發生的過程，生物醫學模式僅強調生理因素的影響，身心社會模式則增加社會與心理因素影響的探討",
     "生物醫學模式將身心視為是一體的，故以單一因子來解釋疾病；身心社會模式則是身心二元論（mind-body dualism）",

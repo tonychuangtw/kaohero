@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "單側膝上截肢患者穿戴義肢行走時，可能產生異常步態的評估，下列敘述何者正確？①行走時出現好腳踮腳尖（vaulting）現象時，可能是由於義肢側髖屈肌太緊 ②行走時出現軀幹向義肢側彎曲（lateral trunkbending）的情形，可能是由於義肢側膝關節屈曲攣縮 ③行走時若出現腰椎過度前凸（excessive lumbarlordosis），可能是套筒裝配不適當屈曲角度 ④膝關節若在行走時的擺盪末期（terminal swing）出現過大的撞擊聲，可能是膝關節的摩擦力太小",
+   "q": "單側膝上截肢患者穿戴義肢行走時，可能產生異常步態的評估，下列敘述何者正確？①行走時出現好腳踮腳尖（vaulting）現象時，可能是由於義肢側髖屈肌太緊 ②行走時出現軀幹向義肢側彎曲（lateral trunk bending）的情形，可能是由於義肢側膝關節屈曲攣縮 ③行走時若出現腰椎過度前凸（excessive lumbar lordosis），可能是套筒裝配不適當屈曲角度 ④膝關節若在行走時的擺盪末期（terminal swing）出現過大的撞擊聲，可能是膝關節的摩擦力太小",
    "o": [
     "僅①②",
     "僅②③",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列何種膝下義肢套筒不需要吊帶固定？①髕骨韌帶承重式（patellar tendon-bearing） ②KBM式（Kondylen Bettung Münster） ③傳統式（thigh corset） ④髕骨韌帶髁上式（patellar tendonsupracondylar）",
+   "q": "下列何種膝下義肢套筒不需要吊帶固定？①髕骨韌帶承重式（patellar tendon-bearing） ②KBM式（Kondylen Bettung Münster） ③傳統式（thigh corset） ④髕骨韌帶髁上式（patellar tendon supracondylar）",
    "o": [
     "僅①④",
     "僅①③",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p022'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "假設某一經濟體系只生產 X 與 Y 兩種財貨。當該經濟體系已經在生產可能曲線（production possibilitiesfrontier）線上生產時，在其他條件不變下：",
+   "q": "假設某一經濟體系只生產 X 與 Y 兩種財貨。當該經濟體系已經在生產可能曲線（production possibilities frontier）線上生產時，在其他條件不變下：",
    "o": [
     "X 與 Y 的產量可以同時增加",
     "X 與 Y 的產量無法同時增加",

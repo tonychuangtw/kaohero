@@ -51,7 +51,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "何者是下列反應的主要產物？過量HBr加熱 ＿＿＿ ？OCH3CH2OCH2CH3 ＿＿＿ CH3CH2CH2CH2OH 和 CH3CH2CH2CH2BrBrCH2CH2CH2CH2OH 和 BrCH2CH2CH2CH2Br ＿＿＿ Br",
+   "q": "何者是下列反應的主要產物？過量HBr加熱 ＿＿＿ ？OCH3CH2OCH2CH3 ＿＿＿ CH3CH2CH2CH2OH 和 CH3CH2CH2CH2Br BrCH2CH2CH2CH2OH 和 BrCH2CH2CH2CH2Br ＿＿＿ Br",
    "o": [
     "",
     "",

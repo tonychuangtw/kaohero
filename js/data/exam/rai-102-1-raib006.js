@@ -406,7 +406,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "有關下列 C 語言程式的敘述，何者正確？#include <stdio.h>main() {int S = 0, i;for( i = 1; i < 10; i++) S +=i;printf(“%d\\n”, S);}",
+   "q": "有關下列 C 語言程式的敘述，何者正確？#include <stdio.h>main() {int S = 0, i;for( i = 1; i < 10; i++) S +=i; printf(“%d\\n”, S);}",
    "o": [
     "for 迴圈未使用大括號({})，因此不算是結構化程式",
     "for 迴圈執行結束時，變數 i 的值為 10",
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
    "q": "下列有關 IP 安全通訊協定（Internet protocol security, 簡稱 IPSec）的敘述，何者錯誤？",
    "o": [
     "是一套開放標準網路安全協定，可以實現資料的機密性（confidentiality）、鑑定性（authentication）、完整性（integrity）及存取控制（access control）等安全服務",
-    "包含 AH（authentication header）、ESP（encapsulation security playload）與 HMAC（hash messageauthentication code）三個運作協定",
+    "包含 AH（authentication header）、ESP（encapsulation security playload）與 HMAC（hash message authentication code）三個運作協定",
     "提供傳輸模式（transportation mode）與隧道模式（tunnel mode）二種通訊模式",
     "是虛擬私人網路（virtual private network, VPN）的安全通訊協定之一"
    ],

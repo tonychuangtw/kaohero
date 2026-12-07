@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "執行血液氣體分析儀的校正，以達到品質控管（quality control）與保證（qualityassurance），下列何者錯誤？",
+   "q": "執行血液氣體分析儀的校正，以達到品質控管（quality control）與保證（quality assurance），下列何者錯誤？",
    "o": [
     "單點校正（one-point calibration）約每 1 小時執行一次",
     "雙點校正（two-point calibration）約每 8 小時執行一次",
@@ -816,7 +816,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt3'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "測量功能性肺餘量（functional residual capacity），可採用那些方法？①bodyplethysmography ②nitrogen washout test ③helium dilution method ④single nitrogenwashout test",
+   "q": "測量功能性肺餘量（functional residual capacity），可採用那些方法？①body plethysmography ②nitrogen washout test ③helium dilution method ④single nitrogen washout test",
    "o": [
     "僅①③",
     "僅①②",
@@ -955,7 +955,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "病人的那些肺功能測量值下降，容易咳嗽無效？①用力肺活量（forced vital capacity）< 預期值的 70％ ②肺活量（vital capacity）< 10 mL/kg ③最大自主通氣量（maximalvoluntary ventilation）< 預期值的 70％ ④FEV₁ < 預期值的 70％",
+   "q": "病人的那些肺功能測量值下降，容易咳嗽無效？①用力肺活量（forced vital capacity）< 預期值的 70％ ②肺活量（vital capacity）< 10 mL/kg ③最大自主通氣量（maximal voluntary ventilation）< 預期值的 70％ ④FEV₁ < 預期值的 70％",
    "o": [
     "僅①②",
     "僅①②③",

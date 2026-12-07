@@ -24,7 +24,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
     "應會與該受體作用劑（agonist）競爭相同的結合位點，可使該受體作用劑（agonist）的 EC50 改變",
     "應會與該受體進行不可逆的共價鍵結合（covalent binding），可使該受體作用劑（agonist）的 EC50 改變",
     "若該藥物屬不可逆拮抗劑，當過量中毒時，可透過增加該受體作用劑（agonist）的劑量而解毒",
-    "若該藥物屬不可逆拮抗劑，其作用期間（duration of action）主要取決該受體的代謝速率（turnoverrate）"
+    "若該藥物屬不可逆拮抗劑，其作用期間（duration of action）主要取決該受體的代謝速率（turnover rate）"
    ],
    "a": 3,
    "exp": "✅ (D) 不可逆拮抗劑與受體形成共價鍵後，該受體分子等於永久失去功能；作用要消退只能等細胞合成新的受體來替換，因此作用期間取決於受體的更新（turnover）速率，而不是藥物本身的血中半衰期。\n❌ (A) 與致效劑競爭同一結合位並使 EC50 右移的是「競爭性」拮抗劑；非競爭性拮抗劑作用於別構位置或使受體失效，改變的是最大反應而非 EC50。\n❌ (B) 非競爭性拮抗未必透過共價鍵（可以是可逆的別構結合），且它的特徵是壓低最大反應，不是移動 EC50。\n❌ (C) 不可逆拮抗無法藉由增加致效劑濃度來克服，這正是它與競爭性拮抗最大的區別。\n📚 出處：競爭性與非競爭性拮抗的藥效學特徵，藥理學總論。"
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是α2 adrenergic agonist，主要用途作為中樞性肌肉鬆弛劑（centrally acting musclerelaxant）？",
+   "q": "下列何者是α2 adrenergic agonist，主要用途作為中樞性肌肉鬆弛劑（centrally acting muscle relaxant）？",
    "o": [
     "tizanidine",
     "formoterol",
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列抗憂鬱藥物（antidepressants）中，何者屬於選擇性血清素回收抑制劑（selective serotoninreuptake inhibitor）？",
+   "q": "下列抗憂鬱藥物（antidepressants）中，何者屬於選擇性血清素回收抑制劑（selective serotonin reuptake inhibitor）？",
    "o": [
     "mirtazapine",
     "fluoxetine",

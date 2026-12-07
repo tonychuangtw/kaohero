@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列包裝方式中，那些可應用於單一劑量之包裝？①blister pack ②strip pack ③patient pack ④airtightcontainers",
+   "q": "下列包裝方式中，那些可應用於單一劑量之包裝？①blister pack ②strip pack ③patient pack ④airtight containers",
    "o": [
     "①②",
     "①④",
@@ -218,7 +218,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "王先生56歲，腎功能不佳，無癲癇病史，服用procainamide治療心律不整。近日使用meperidine 100 mg imq4h，數天後發生癲癇，最可能之原因為何？",
+   "q": "王先生56歲，腎功能不佳，無癲癇病史，服用procainamide治療心律不整。近日使用meperidine 100 mg im q4h，數天後發生癲癇，最可能之原因為何？",
    "o": [
     "procainamide抑制meperidine代謝，造成meperidine蓄積",
     "meperidine促進procainamide代謝，造成procainamide代謝物蓄積",
@@ -764,7 +764,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "依據美國Institute for Safe Medication Practices建議，下列何者應優先以「高警訊藥品」（high-alertmedications）管理？",
+   "q": "依據美國Institute for Safe Medication Practices建議，下列何者應優先以「高警訊藥品」（high-alert medications）管理？",
    "o": [
     "amiodarone, oral",
     "dextrose 5%, IV infusion",

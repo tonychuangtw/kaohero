@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['soc-104-1-s001'] = {
    "type": "single",
    "q": "問題解決學派對於社會工作理論的發展，有重大影響。下列關於問題解決學派的敘述，何者錯誤？",
    "o": [
-    "皮爾曼（Perlman）於 1957 年出版《社會個案工作：一個問題解決的過程》（Social Casework：A ProblemSolving Process）",
+    "皮爾曼（Perlman）於 1957 年出版《社會個案工作：一個問題解決的過程》（Social Casework：A Problem Solving Process）",
     "問題解決學派提出的 4P 是指：person, place, professional, process",
     "人一生都會不斷面對許多問題，因此協助案主解決問題，需要長時間的逐步介入",
     "工作方法強調界定問題、討論目標與策略、評估執行情形，都需與案主一同討論"

@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "For government institutions, information ＿＿＿ is required by the law so that the public can monitor theiroperations.",
+   "q": "For government institutions, information ＿＿＿ is required by the law so that the public can monitor their operations.",
    "o": [
     "gathering",
     "disclosure",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c013'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "It is important for fire police to know how to deal with ＿＿＿ stress because they work in a high pressureenvironment.",
+   "q": "It is important for fire police to know how to deal with ＿＿＿ stress because they work in a high pressure environment.",
    "o": [
     "physic",
     "psychic",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "After retirement, the firefighter works as a ＿＿＿ social worker to serve the neighboring communities, whichenriches his life.",
+   "q": "After retirement, the firefighter works as a ＿＿＿ social worker to serve the neighboring communities, which enriches his life.",
    "o": [
     "cyclone",
     "depressed",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c013'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Besides the strict enforcement of laws against drunk driving, our government should strengthen public educationto alert people to the dangers of drunk driving to ＿＿＿ their safety.",
+   "q": "Besides the strict enforcement of laws against drunk driving, our government should strengthen public education to alert people to the dangers of drunk driving to ＿＿＿ their safety.",
    "o": [
     "ensure",
     "overload",
@@ -714,7 +714,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c013'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Which word is closest in meaning to ‘lessen’ in the sentence “People have tried different ways to lessen the damagefires can do”?",
+   "q": "Which word is closest in meaning to ‘lessen’ in the sentence “People have tried different ways to lessen the damage fires can do”?",
    "o": [
     "Learn",
     "Reduce",

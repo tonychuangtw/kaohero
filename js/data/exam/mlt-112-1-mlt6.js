@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt6'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "根據 Clinical and Laboratory Standard Institute 定義，vancomycin 對 Staphylococcus aureus 的 minimal inhibitoryconcentration 為多少時，可將其判定為 vancomycin-intermediate Staphylococcus aureus？",
+   "q": "根據 Clinical and Laboratory Standard Institute 定義，vancomycin 對 Staphylococcus aureus 的 minimal inhibitory concentration 為多少時，可將其判定為 vancomycin-intermediate Staphylococcus aureus？",
    "o": [
     "≤ 2 μg/mL",
     "4～8 μg/mL",

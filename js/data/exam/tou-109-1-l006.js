@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "A l’aéroport, l’heure limite d’ _____ varie en fonction des destinations et descompagnies aériennes, entre 40 minutes et 3 heures avant le décollage.",
+   "q": "A l’aéroport, l’heure limite d’ _____ varie en fonction des destinations et des compagnies aériennes, entre 40 minutes et 3 heures avant le décollage.",
    "o": [
     "enregistrement",
     "administration",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "A : _____ je peux aller en Belgique, à Bruxelles ?B : Vous avez un train à 13h00 pour Paris. Vous avez une correspondance avec letrain de Bruxelles.",
+   "q": "A : _____ je peux aller en Belgique, à Bruxelles ?B : Vous avez un train à 13h00 pour Paris. Vous avez une correspondance avec le train de Bruxelles.",
    "o": [
     "Est-ce que",
     "Où",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "A : Bonjour, Monsieur. Je suis nouveau dans le quartier. Je voudrais aller à la poste.B : La poste ? _____.",
+   "q": "A : Bonjour, Monsieur. Je suis nouveau dans le quartier. Je voudrais aller à la poste. B : La poste ? _____.",
    "o": [
     "C’est une porte verte",
     "C’est tout près d’ici",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Un client : Bonjour, Madame. Je voudrais faire cadeau à mon amie.Une vendeuse de bijouterie : Oui, Monsieur, _____, à peu près ?",
+   "q": "Un client : Bonjour, Madame. Je voudrais faire cadeau à mon amie. Une vendeuse de bijouterie : Oui, Monsieur, _____, à peu près ?",
    "o": [
     "c’est hors de prix",
     "vous voulez mettre combien",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Nous avons une chambre de service à vendre dans l’immeuble A, 6, place de laLibération. Pour toute information complémentaire, appelez _____ 01 42 22 03 04.",
+   "q": "Nous avons une chambre de service à vendre dans l’immeuble A, 6, place de la Libération. Pour toute information complémentaire, appelez _____ 01 42 22 03 04.",
    "o": [
     "chez",
     "à",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A : Allô, Jean Dubois _____. Je voudrais parler à M. Robert.B : Ah, je suis désolée. M. Robert est occupé.",
+   "q": "A : Allô, Jean Dubois _____. Je voudrais parler à M. Robert. B : Ah, je suis désolée. M. Robert est occupé.",
    "o": [
     "à l’appareil",
     "c’est moi",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A la sortie du magasin, _____ sonne.L’agent de sécurité : Monsieur, s’il vous plaît, est-ce que vous pouvez ouvrir votresac ?",
+   "q": "A la sortie du magasin, _____ sonne. L’agent de sécurité : Monsieur, s’il vous plaît, est-ce que vous pouvez ouvrir votre sac ?",
    "o": [
     "la montre",
     "le bip",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A : Bonjour, Messieurs Dames, contrôle de billet.B : Le billet, où est-ce que je l’ai mis ? Oh, le voilà, tenez.A : Merci. Mais Monsieur, vous n’avez pas _____ le billet avant de monter dans letrain.",
+   "q": "A : Bonjour, Messieurs Dames, contrôle de billet. B : Le billet, où est-ce que je l’ai mis ? Oh, le voilà, tenez. A : Merci. Mais Monsieur, vous n’avez pas _____ le billet avant de monter dans le train.",
    "o": [
     "composté",
     "composé",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Nous allons traverser une zone de turbulences. Veuillez _____ vos sièges et attachervos ceintures.",
+   "q": "Nous allons traverser une zone de turbulences. Veuillez _____ vos sièges et attacher vos ceintures.",
    "o": [
     "rentrer",
     "regagner",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "A : J’ai besoin d’un manteau.B : Vous faites quelle _____ ?",
+   "q": "A : J’ai besoin d’un manteau. B : Vous faites quelle _____ ?",
    "o": [
     "taille",
     "mesure",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A : Quel numéro demandez-vous ? Désolé, il n’y a personne de ce nom ici.B : Excusez-moi. Je me suis ＿＿＿ de numéro.",
+   "q": "A : Quel numéro demandez-vous ? Désolé, il n’y a personne de ce nom ici. B : Excusez-moi. Je me suis ＿＿＿ de numéro.",
    "o": [
     "trempé",
     "trompé",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A : Qu’est-ce que c’est le poulet du chef ?B : C’est un poulet _____ au vin blanc, servi avec des champignons et une sauce à lacrème.",
+   "q": "A : Qu’est-ce que c’est le poulet du chef ?B : C’est un poulet _____ au vin blanc, servi avec des champignons et une sauce à la crème.",
    "o": [
     "acheté",
     "composé",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Au commissariat :A : Alors, Madame, décrivez-moi votre agresseur.B : C’était un homme d’un certain âge, _____ l’allure bizarre.",
+   "q": "Au commissariat :A : Alors, Madame, décrivez-moi votre agresseur. B : C’était un homme d’un certain âge, _____ l’allure bizarre.",
    "o": [
     "en",
     "à",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "C’est un hôtel quatre étoiles. Vous avez tout _____. L’hôtel offre de nombreuxservices.",
+   "q": "C’est un hôtel quatre étoiles. Vous avez tout _____. L’hôtel offre de nombreux services.",
    "o": [
     "le temps",
     "le monde",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Vous avez vu un produit moins cher, mais faites attention. Notre prix _____ lesupplément pour la chambre individuelle et le séjour en pension complète.",
+   "q": "Vous avez vu un produit moins cher, mais faites attention. Notre prix _____ le supplément pour la chambre individuelle et le séjour en pension complète.",
    "o": [
     "est",
     "comprend",

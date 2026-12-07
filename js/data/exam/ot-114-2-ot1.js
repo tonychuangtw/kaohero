@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot1'] = {
    "q": "交感神經興奮刺激心臟竇房結（sinoatrial node, SA node）時，會造成下列何種效應？",
    "o": [
     "促進鉀離子通道（potassium channel）開啟",
-    "促進過極化活化的環核苷酸門控通道（hyperpolarization-activated cyclic nucleotide-gatedchannel, HCN）開啟",
+    "促進過極化活化的環核苷酸門控通道（hyperpolarization-activated cyclic nucleotide-gated channel, HCN）開啟",
     "心率（heart rate）減慢",
     "心肌細胞（cardiomyocyte）過極化（hyperpolarization）"
    ],

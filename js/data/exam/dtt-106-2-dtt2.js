@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt2'] = {
    "q": "關於連接體的敘述，下列何者錯誤？",
    "o": [
     "固定牙橋（fixed bridge）製作方法，可分為一體鑄造法（one-piece cast method）、連接部銲接法，或是雷射熔接法",
-    "陶瓷融合金屬牙橋（porcelain fused to metal bridge）的銲接中，陶瓷後銲法（soldering after bakingporcelain）的強度比陶瓷前銲法（soldering before baking porcelain）弱",
+    "陶瓷融合金屬牙橋（porcelain fused to metal bridge）的銲接中，陶瓷後銲法（soldering after baking porcelain）的強度比陶瓷前銲法（soldering before baking porcelain）弱",
     "牙橋連接體的強度，會因長度的變化量而呈 3 次方的反比例",
     "因支柱牙的平行性欠缺時，可使用可撤式牙橋（removable bridge）"
    ],
@@ -437,7 +437,7 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "關於長石質瓷、鋁化瓷（aluminous porcelain）和部分燒結型氧化鋯陶瓷（partially sintered state zirconiumdioxide ceramics）的烘烤收縮率比較，下列何者正確？",
+   "q": "關於長石質瓷、鋁化瓷（aluminous porcelain）和部分燒結型氧化鋯陶瓷（partially sintered state zirconium dioxide ceramics）的烘烤收縮率比較，下列何者正確？",
    "o": [
     "長石質瓷 >鋁化瓷 >部分燒結型氧化鋯陶瓷",
     "長石質瓷 >部分燒結型氧化鋯陶瓷 >鋁化瓷",
@@ -1076,7 +1076,7 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt2'] = {
    "o": [
     "所謂 CAD（Computer Aided Design）就是電腦支援設計",
     "掃描時使用雷射（laser）光學式照相是非接觸型",
-    "使用加工數據來實施電腦控制的加工操作，就是電腦支援加工，稱為 CAM（Computer AidedManufacturing）",
+    "使用加工數據來實施電腦控制的加工操作，就是電腦支援加工，稱為 CAM（Computer Aided Manufacturing）",
     "目前能夠銑削（milling）加工的材料侷限在樹脂、陶瓷"
    ],
    "a": 3,

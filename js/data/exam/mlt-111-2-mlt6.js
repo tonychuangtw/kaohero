@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Mannitol Salt Agar 為下列何種培養基？①enriched media ②transport media ③selective media ④differentialmedia",
+   "q": "Mannitol Salt Agar 為下列何種培養基？①enriched media ②transport media ③selective media ④differential media",
    "o": [
     "①④",
     "②③",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "在Sabouraud’s dextrose agar上呈現灰白色絨毛狀的菌落，顯微鏡下觀察見sporangia，無中隔菌絲（nonseptatehyphae），無假根構造，此菌最可能為下列何者？",
+   "q": "在Sabouraud’s dextrose agar上呈現灰白色絨毛狀的菌落，顯微鏡下觀察見sporangia，無中隔菌絲（nonseptate hyphae），無假根構造，此菌最可能為下列何者？",
    "o": [
     "Aspergillus",
     "Fusarium",

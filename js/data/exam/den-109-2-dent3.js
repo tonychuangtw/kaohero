@@ -862,7 +862,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "隨著炎性病灶演進時（early→ established→ more advanced lesions），其主要的炎性細胞的變化（shift ofinflammatory cells），下列敘述何者正確？",
+   "q": "隨著炎性病灶演進時（early→ established→ more advanced lesions），其主要的炎性細胞的變化（shift of inflammatory cells），下列敘述何者正確？",
    "o": [
     "從neutrophils→mast cells→macrophages",
     "從neutrophils→plasma cells→lymphocytes",

@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "當全口義齒製作完成後以及回診時，臨床上評估義齒基底的貼合會使用壓力顯示膏（pressure-indicatingpaste）如下圖，關於使用壓力顯示膏的敘述，下列何者錯誤？",
+   "q": "當全口義齒製作完成後以及回診時，臨床上評估義齒基底的貼合會使用壓力顯示膏（pressure-indicating paste）如下圖，關於使用壓力顯示膏的敘述，下列何者錯誤？",
    "o": [
     "塗壓力顯示膏於義齒基底時需要同一方向且薄薄的一層",
     "圖中1的位置是因為義齒放入口內頰側黏膜擦拭到的，不需要調整",
@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent5'] = {
    "q": "關於上顎可撤式局部義齒腭板主連接體（palatal plate major connector）的敘述，下列何者錯誤？",
    "o": [
     "後緣位於後腭封區（posterior palatal seal）之後",
-    "前緣沿著皺摺間的凹處（valleys between rugae）不可往前延伸超越位於第一小臼齒處的間接固位體（indirectretainer）",
+    "前緣沿著皺摺間的凹處（valleys between rugae）不可往前延伸超越位於第一小臼齒處的間接固位體（indirect retainer）",
     "經常使用Kennedy class I的義齒設計",
     "全覆蓋腭板主連接體（complete coverage palatal major connector）建議使用於Kennedy class I最後僅存支柱牙為犬齒或第一小臼齒"
    ],
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "關於不可復性關節盤移位（disc displacement without reduction）的治療，下列敘述何者正確？①對於急性發生的病例，可嘗試給予手動操作（manual manipulation）使關節盤復位 ②可使用前置位咬合板（anteriorposition splint），以減輕關節盤後組織（retrodiscal tissue）的壓力 ③對於同時伴有夜間磨牙的病人，可給予穩定型咬合板（stabilization splint） ④對於疼痛的病人，可先用關節穿刺（arthrocentesis）法，經由沖洗去除發炎物質",
+   "q": "關於不可復性關節盤移位（disc displacement without reduction）的治療，下列敘述何者正確？①對於急性發生的病例，可嘗試給予手動操作（manual manipulation）使關節盤復位 ②可使用前置位咬合板（anterior position splint），以減輕關節盤後組織（retrodiscal tissue）的壓力 ③對於同時伴有夜間磨牙的病人，可給予穩定型咬合板（stabilization splint） ④對於疼痛的病人，可先用關節穿刺（arthrocentesis）法，經由沖洗去除發炎物質",
    "o": [
     "僅①③",
     "②④",

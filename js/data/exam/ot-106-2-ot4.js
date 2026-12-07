@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "在佛洛依德的理論中，為了控制衝動及減少焦慮或罪惡感，下列何者發展出防衛機轉（defensemechanisms）以保護自己？",
+   "q": "在佛洛依德的理論中，為了控制衝動及減少焦慮或罪惡感，下列何者發展出防衛機轉（defense mechanisms）以保護自己？",
    "o": [
     "本我（id）",
     "自我（ego）",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關艾理斯（Ellis）的理情治療之敘述下列何者正確？①因其不滿意佛洛伊德的心理分析治療效果而生 ②操作制約（operant conditioning）可作為理情療法所使用的技術之一 ③無條件接納（unconditionalacceptance）不包含在理情治療所使用的技術之一",
+   "q": "有關艾理斯（Ellis）的理情治療之敘述下列何者正確？①因其不滿意佛洛伊德的心理分析治療效果而生 ②操作制約（operant conditioning）可作為理情療法所使用的技術之一 ③無條件接納（unconditional acceptance）不包含在理情治療所使用的技術之一",
    "o": [
     "僅①②",
     "僅②③",

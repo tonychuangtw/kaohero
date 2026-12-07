@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p021'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "LibQUAL+量表包含下列那些構面？①服務感受（service affect） ＿＿＿ ②學習與成長（learning andgrowth） ③資訊控制（information control） ④圖書館環境（library as place）",
+   "q": "LibQUAL+量表包含下列那些構面？①服務感受（service affect） ＿＿＿ ②學習與成長（learning and growth） ③資訊控制（information control） ④圖書館環境（library as place）",
    "o": [
     "①②③",
     "①②④",

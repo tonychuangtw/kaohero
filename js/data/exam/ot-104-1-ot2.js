@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "有關國際功能、失能、健康分類（International Classification of Functioning, Disability, andHealth）的敘述，下列何者錯誤？",
+   "q": "有關國際功能、失能、健康分類（International Classification of Functioning, Disability, and Health）的敘述，下列何者錯誤？",
    "o": [
     "強調環境因素（contextual factors）對個人功能的影響",
     "健康可以從身體結構與功能、活動、生活參與、個人因素、情境因素等面向討論",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot2'] = {
    "q": "職能表現分析（performance analysis）與任務分析（task analysis）的相同處在於：",
    "o": [
     "重點都在了解個案於從事特定職能活動時，職能表現技巧（performance skills）層次的分析",
-    "目標為了解個案於從事特定職能活動時，個人因素與身體功能（personal factors, bodyfunctions）層次的分析",
+    "目標為了解個案於從事特定職能活動時，個人因素與身體功能（personal factors, body functions）層次的分析",
     "都需要藉由觀察來得到所需要的資料",
     "對分析結果的詮釋著重在找出導致職能表現不佳的原因"
    ],
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot2'] = {
    "o": [
     "Ayres：感覺統合理論（Sensory Integration Theory）",
     "Winnie Dunn：人類表現之生態學理論（Ecology of Human Performance）",
-    "WHO：國際功能疾病與健康分類（International Classification of Functioning, Disability,and Health）",
+    "WHO：國際功能疾病與健康分類（International Classification of Functioning, Disability, and Health）",
     "Fisher：職能治療介入過程模式（Occupational Therapy Intervention Process Model）"
    ],
    "a": 0,
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "有關職能治療在疼痛處理（pain management）之角色，包含下列那幾項？①減低疼痛經驗②強化對疼痛的耐受程度 ③改善功能層次（functional level） ④改善應對策略（copingstrategy） ⑤改良評估工具",
+   "q": "有關職能治療在疼痛處理（pain management）之角色，包含下列那幾項？①減低疼痛經驗②強化對疼痛的耐受程度 ③改善功能層次（functional level） ④改善應對策略（coping strategy） ⑤改良評估工具",
    "o": [
     "僅①③⑤",
     "僅①②④",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "根據人類職能模式（MOHO），個體要有適切的職能調適（occupational adaptation）應該具備那些要素？①職能表現（occupational performance） ②職能勝任（occupationalcompetence） ③職能技巧（occupational skill） ④職能認同（occupational identity）",
+   "q": "根據人類職能模式（MOHO），個體要有適切的職能調適（occupational adaptation）應該具備那些要素？①職能表現（occupational performance） ②職能勝任（occupational competence） ③職能技巧（occupational skill） ④職能認同（occupational identity）",
    "o": [
     "①③",
     "②④",

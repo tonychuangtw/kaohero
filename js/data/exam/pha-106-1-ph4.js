@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "心臟內科處方箋：病人李○華，男性，67歲；診斷：高血壓、血脂異常。藥品：Adalat® OROS® 30 mg 1 tab qd po，CaduetFC® （amlodipine 5 mg / atorvastatin 10 mg）1 tab qd po。此處方主要的問題為何？",
+   "q": "心臟內科處方箋：病人李○華，男性，67歲；診斷：高血壓、血脂異常。藥品：Adalat® OROS® 30 mg 1 tab qd po，Caduet FC® （amlodipine 5 mg / atorvastatin 10 mg）1 tab qd po。此處方主要的問題為何？",
    "o": [
     "重複用藥",
     "藥品交互作用",

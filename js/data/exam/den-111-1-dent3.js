@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "使用電髓活性測試（electric pulp test）檢測牙髓組織活性時，下列何者可能會造成假陽性反應（false-positiveresponses）？",
+   "q": "使用電髓活性測試（electric pulp test）檢測牙髓組織活性時，下列何者可能會造成假陽性反應（false-positive responses）？",
    "o": [
     "牙髓組織局部壞死（partial pulp necrosis）",
     "根管有鈣化情形（canal with calcific obliteration）",
@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "根據International Standards Organization（ISO）、American National Standards Institute（ANSI）與AmericanDental Association（ADA）共同規範的35號手用器械（hand instrument），其器械尖端之直徑（tip diameter,mm）與錐度（taper, mm/mm）分別為下列何者？",
+   "q": "根據International Standards Organization（ISO）、American National Standards Institute（ANSI）與American Dental Association（ADA）共同規範的35號手用器械（hand instrument），其器械尖端之直徑（tip diameter, mm）與錐度（taper, mm/mm）分別為下列何者？",
    "o": [
     "0.035；0.02",
     "0.035；0.04",

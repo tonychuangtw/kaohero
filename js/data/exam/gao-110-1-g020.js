@@ -291,7 +291,7 @@ window.APP_EXAM_PAPERS['gao-110-1-g020'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有兩個隨機變數 X 與 Y，我們以 PXY (x,y)=Prob(X=x,Y=y) 來代表其合併機率函數（joint probabilityfunction），且其值如下所示： PXY (1,1)=0.07 、 PXY (1,2)=0.09 、 PXY (1,3)=0.12 、 PXY (2,1)=0.25 、PXY (2,2)=0.07 、 PXY (2,3)=0.18 、 PXY (3,1)=0.06 、 PXY (3,2)=0.07 、 PXY (3,3)=0.09 。請計算下列條件機率之值： Prob( Y=3 X=2)= ？",
+   "q": "有兩個隨機變數 X 與 Y，我們以 PXY (x,y)=Prob(X=x,Y=y) 來代表其合併機率函數（joint probability function），且其值如下所示： PXY (1,1)=0.07 、 PXY (1,2)=0.09 、 PXY (1,3)=0.12 、 PXY (2,1)=0.25 、PXY (2,2)=0.07 、 PXY (2,3)=0.18 、 PXY (3,1)=0.06 、 PXY (3,2)=0.07 、 PXY (3,3)=0.09 。請計算下列條件機率之值： Prob( Y=3 X=2)= ？",
    "o": [
     "0.25",
     "0.36",

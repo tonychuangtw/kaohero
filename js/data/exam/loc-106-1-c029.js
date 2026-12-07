@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['loc-106-1-c029'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一幾何比 W/L、爾利電壓（Early voltage）皆固定的場效電晶體（FET），當過驅電壓 VOV（OverdriveVoltage）變為原來的 2 倍，則本質增益（Intrinsic Gain）將變為原來的：",
+   "q": "一幾何比 W/L、爾利電壓（Early voltage）皆固定的場效電晶體（FET），當過驅電壓 VOV（Overdrive Voltage）變為原來的 2 倍，則本質增益（Intrinsic Gain）將變為原來的：",
    "o": [
     "0.25 倍",
     "0.5 倍",

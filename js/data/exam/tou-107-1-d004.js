@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "The traveling office ＿＿＿ 10 locations to offer people multiple choices to enjoy themagnificent sunsets in a relaxing way.",
+   "q": "The traveling office ＿＿＿ 10 locations to offer people multiple choices to enjoy the magnificent sunsets in a relaxing way.",
    "o": [
     "criticized",
     "prevented",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Be prepared to ＿＿＿ your country, because many foreigners will expect you to know a lotabout history and culture in your home country.",
+   "q": "Be prepared to ＿＿＿ your country, because many foreigners will expect you to know a lot about history and culture in your home country.",
    "o": [
     "elect",
     "govern",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Your flight could be ＿＿＿ for many reasons, such as terrible weather, mechanical issues withthe aircraft, and many other reasons.",
+   "q": "Your flight could be ＿＿＿ for many reasons, such as terrible weather, mechanical issues with the aircraft, and many other reasons.",
    "o": [
     "delayed",
     "enforced",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "National Taichung Theater was ＿＿＿ by the internationally acclaimed Japanese architect, ToyoIto.",
+   "q": "National Taichung Theater was ＿＿＿ by the internationally acclaimed Japanese architect, Toyo Ito.",
    "o": [
     "assigned",
     "designed",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Tour guides will meet guests from all over the globe and all walks of life, so the best guides needto be ＿＿＿ to cultural differences.",
+   "q": "Tour guides will meet guests from all over the globe and all walks of life, so the best guides need to be ＿＿＿ to cultural differences.",
    "o": [
     "critical",
     "humorous",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan has some ＿＿＿ fruit that you are not going to see anywhere else, such as pink guava,wax apples, and “Buddha’s head.”",
+   "q": "Taiwan has some ＿＿＿ fruit that you are not going to see anywhere else, such as pink guava, wax apples, and “Buddha’s head.”",
    "o": [
     "plastic",
     "precise",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "A tour guide needs to be people-friendly, ＿＿＿ about travel, and able to work in stressfulcircumstances.",
+   "q": "A tour guide needs to be people-friendly, ＿＿＿ about travel, and able to work in stressful circumstances.",
    "o": [
     "adorable",
     "favorite",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Most people ＿＿＿ using both verbal and nonverbal communications, so paying attention tofacial expressions can help you read a situation.",
+   "q": "Most people ＿＿＿ using both verbal and nonverbal communications, so paying attention to facial expressions can help you read a situation.",
    "o": [
     "commute",
     "interact",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Wang Ye and Matsu are two of the most common gods according to folk belief in Taiwan, but therituals of ＿＿＿ these gods differ.",
+   "q": "Wang Ye and Matsu are two of the most common gods according to folk belief in Taiwan, but the rituals of ＿＿＿ these gods differ.",
    "o": [
     "praying",
     "devoting",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "The hot ＿＿＿ at Guanziling are located on the side of Zhentou Mountain in southern Taiwan,and due to subterranean rocks, their water is abundant in minerals.",
+   "q": "The hot ＿＿＿ at Guanziling are located on the side of Zhentou Mountain in southern Taiwan, and due to subterranean rocks, their water is abundant in minerals.",
    "o": [
     "mud",
     "tubs",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan allows visa-free entry for certain passport holders. To be approved for visa-free entry, thepassport should have at least six months of ＿＿＿ remaining.",
+   "q": "Taiwan allows visa-free entry for certain passport holders. To be approved for visa-free entry, the passport should have at least six months of ＿＿＿ remaining.",
    "o": [
     "expiration",
     "quality",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Miaoli offers a wide ＿＿＿ of classic souvenirs ranging from wood craft, Tung blossom art, andHakka cuisine.",
+   "q": "Miaoli offers a wide ＿＿＿ of classic souvenirs ranging from wood craft, Tung blossom art, and Hakka cuisine.",
    "o": [
     "account",
     "pluralist",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A: There are a lot of good restaurants near National Taiwan Museum of Fine Arts.B: Great! How can we ＿＿＿ the Museum from here?",
+   "q": "A: There are a lot of good restaurants near National Taiwan Museum of Fine Arts. B: Great! How can we ＿＿＿ the Museum from here?",
    "o": [
     "arrive in",
     "come at",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "One of the issues that come up in the modern life is people using their electronic devices whilewalking. When they do so, it is very difficult to be ＿＿＿ of what is going on around them.",
+   "q": "One of the issues that come up in the modern life is people using their electronic devices while walking. When they do so, it is very difficult to be ＿＿＿ of what is going on around them.",
    "o": [
     "filled",
     "astonished",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "The city government legislated an increase in fines for those who do not ＿＿＿ their seat belts.The new rule becomes effective next month.",
+   "q": "The city government legislated an increase in fines for those who do not ＿＿＿ their seat belts. The new rule becomes effective next month.",
    "o": [
     "tie",
     "swipe",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "The store adjacent to the hotel is a convenience store which provides a range of everyday itemssuch as ＿＿＿ , snacks, or drinks.",
+   "q": "The store adjacent to the hotel is a convenience store which provides a range of everyday items such as ＿＿＿ , snacks, or drinks.",
    "o": [
     "groceries",
     "techniques",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "When the athlete ＿＿＿ one of his greatest performances, he received a standing ovation fromthe audience.",
+   "q": "When the athlete ＿＿＿ one of his greatest performances, he received a standing ovation from the audience.",
    "o": [
     "referred to",
     "pulled off",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "The Michelin Guide Taipei, also known as the bible for global fine ＿＿＿ , will be available inTaiwan in the first quarter of 2018.",
+   "q": "The Michelin Guide Taipei, also known as the bible for global fine ＿＿＿ , will be available in Taiwan in the first quarter of 2018.",
    "o": [
     "cruise",
     "supper",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "The National Palace Museum provides a special children’s audio guide to allow children to learnmore about the ＿＿＿ on display.",
+   "q": "The National Palace Museum provides a special children’s audio guide to allow children to learn more about the ＿＿＿ on display.",
    "o": [
     "presentations",
     "exhibitions",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "The museum audio guide is available in several languages, such as English, Japanese and Spanish,at a cost of NT$150 per ＿＿＿ .",
+   "q": "The museum audio guide is available in several languages, such as English, Japanese and Spanish, at a cost of NT$150 per ＿＿＿ .",
    "o": [
     "inventor",
     "value",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Even though a rising population and booming economy have brought great benefits to SoutheastAsian countries, the major problem of traffic ＿＿＿ has resulted, leading to pollution and delays.",
+   "q": "Even though a rising population and booming economy have brought great benefits to Southeast Asian countries, the major problem of traffic ＿＿＿ has resulted, leading to pollution and delays.",
    "o": [
     "conjunction",
     "congestion",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Located in the northeast part of Chiayi County in Taiwan, Alishan is home to some of Taiwan’smost astonishing natural ＿＿＿ and landscapes.",
+   "q": "Located in the northeast part of Chiayi County in Taiwan, Alishan is home to some of Taiwan’s most astonishing natural ＿＿＿ and landscapes.",
    "o": [
     "regard",
     "scenery",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Nature ＿＿＿ are established to protect iconic, special, and endangered species of plants andanimals.",
+   "q": "Nature ＿＿＿ are established to protect iconic, special, and endangered species of plants and animals.",
    "o": [
     "conserves",
     "conventions",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "One of the most famous traditional arts in Taiwan is glove ＿＿＿ . Even though the dummieshave no obvious expressions on their wooden heads, professional performers use their hands andvoices to embody them with the lively appearance of human actions and emotions.",
+   "q": "One of the most famous traditional arts in Taiwan is glove ＿＿＿ . Even though the dummies have no obvious expressions on their wooden heads, professional performers use their hands and voices to embody them with the lively appearance of human actions and emotions.",
    "o": [
     "doll",
     "weaving",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "One tip for dealing with difficult customers is to put your emotions aside when listening totheir ＿＿＿ or concerns and sincerely thank them for sharing.",
+   "q": "One tip for dealing with difficult customers is to put your emotions aside when listening to their ＿＿＿ or concerns and sincerely thank them for sharing.",
    "o": [
     "complaints",
     "compliments",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "The Hakka town of Meinong in southern Taiwan is famous for its ＿＿＿ , which not only provideshelter from the sun but also symbolize good fortune.",
+   "q": "The Hakka town of Meinong in southern Taiwan is famous for its ＿＿＿ , which not only provide shelter from the sun but also symbolize good fortune.",
    "o": [
     "oil paper umbrellas",
     "Chinese knots",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Due to increased competition from foreign travel agencies, local travel agencies were forcedto ＿＿＿ the prices of package tours to attract tourists.",
+   "q": "Due to increased competition from foreign travel agencies, local travel agencies were forced to ＿＿＿ the prices of package tours to attract tourists.",
    "o": [
     "rise",
     "lower",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "This building is renowned for its ＿＿＿ design. For example, people with injuries or inwheelchairs can use the elevator to reach the observatory.",
+   "q": "This building is renowned for its ＿＿＿ design. For example, people with injuries or in wheelchairs can use the elevator to reach the observatory.",
    "o": [
     "fragile",
     "sturdy",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "If you want to use the hotel ＿＿＿ service, you need to fill out the attached card indicatingwhich items of clothing have been placed in the bag.",
+   "q": "If you want to use the hotel ＿＿＿ service, you need to fill out the attached card indicating which items of clothing have been placed in the bag.",
    "o": [
     "laundry",
     "entertainment",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "is considered not just a form of writing, but rather is viewed as the most appreciated visualform of all Chinese art.",
+   "q": "is considered not just a form of writing, but rather is viewed as the most appreciated visual form of all Chinese art.",
    "o": [
     "Drama",
     "Calligraphy",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Please take the free ＿＿＿ , which begins its route at North Park Station, so that we can keep theair in the park as clean and pure as possible.",
+   "q": "Please take the free ＿＿＿ , which begins its route at North Park Station, so that we can keep the air in the park as clean and pure as possible.",
    "o": [
     "shelter",
     "butler",

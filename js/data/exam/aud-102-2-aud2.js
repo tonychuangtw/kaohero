@@ -548,7 +548,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Punch、Rakerd 與 Joseph（2004）研究測試 MCL（most comfortable level）和 UCL（uncomfortablelevel）的順序時發現，MCL 會受到前置音之強弱影響，而高估或低估實際 MCL 值，因此臨床應用施測最好的是下列那一種方法？",
+   "q": "Punch、Rakerd 與 Joseph（2004）研究測試 MCL（most comfortable level）和 UCL（uncomfortable level）的順序時發現，MCL 會受到前置音之強弱影響，而高估或低估實際 MCL 值，因此臨床應用施測最好的是下列那一種方法？",
    "o": [
     "先測 UCL 值，再測 MCL 值",
     "使用上升法（ascending）找出 MCL 值",
@@ -590,7 +590,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "評估極重度聽損（profound hearing impairment）的言語知覺與辨識能力，由學者 Owens 等、Tyler 等、Osberger 等、Beiter 與 Brimacombe 等人研發，多種評估材料稱為最小聽覺能力測試群（minimalauditory capabilities，簡稱 MAC）依受測者的聽覺表現深淺度選擇適當材料測試，如：①母音測驗②單音節字測驗 ③同重音雙音節字測驗 ④字首子音（initial consonants）測驗 ⑤雙音節字相同／相異測驗，測驗難度由簡單到困難排列，下列何者最適當？",
+   "q": "評估極重度聽損（profound hearing impairment）的言語知覺與辨識能力，由學者 Owens 等、Tyler 等、Osberger 等、Beiter 與 Brimacombe 等人研發，多種評估材料稱為最小聽覺能力測試群（minimal auditory capabilities，簡稱 MAC）依受測者的聽覺表現深淺度選擇適當材料測試，如：①母音測驗②單音節字測驗 ③同重音雙音節字測驗 ④字首子音（initial consonants）測驗 ⑤雙音節字相同／相異測驗，測驗難度由簡單到困難排列，下列何者最適當？",
    "o": [
     "⑤④①③②",
     "⑤①④②③",
@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "阿弟念國小三年級，自出生時被篩檢出雙側對稱感音性聽損，聽力圖自 250 Hz 起呈現每一音程（oneoctave）自 30 dB HL 下降 15 dB 之斜率到 8 kHz 為 105 dB HL；臨床聽力師應該意識到阿弟的言語知覺會有困難，下列敘述何者正確？",
+   "q": "阿弟念國小三年級，自出生時被篩檢出雙側對稱感音性聽損，聽力圖自 250 Hz 起呈現每一音程（one octave）自 30 dB HL 下降 15 dB 之斜率到 8 kHz 為 105 dB HL；臨床聽力師應該意識到阿弟的言語知覺會有困難，下列敘述何者正確？",
    "o": [
     "對於/m/和/n/產生混淆",
     "對於/ee/和/oo/產生混淆，因為它們的辨識線索在第二共振峰",
@@ -740,7 +740,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "遮蔽噪音過量（overmasking）與不足（undermasking）在做臨床聽力評估時都應儘量避免發生。下面何者可能出現檢查遮蔽噪音過量？（EM=effective making, AC=air conduction, BC=bone conduction,IA=interaural attenuation）",
+   "q": "遮蔽噪音過量（overmasking）與不足（undermasking）在做臨床聽力評估時都應儘量避免發生。下面何者可能出現檢查遮蔽噪音過量？（EM=effective making, AC=air conduction, BC=bone conduction, IA=interaural attenuation）",
    "o": [
     "EM（非測試耳噪音量）≥AC 測試耳＋IA",
     "EM（非測試耳噪音量）≤BC 測試耳＋IA",

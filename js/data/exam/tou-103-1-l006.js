@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "J’aime beaucoup les romans de Victor Hugo ＿＿＿ tout le monde sait ＿＿＿ est l’un des écrivains français lesplus importants du XIX siècle.",
+   "q": "J’aime beaucoup les romans de Victor Hugo ＿＿＿ tout le monde sait ＿＿＿ est l’un des écrivains français les plus importants du XIX siècle.",
    "o": [
     "dont, qu’il",
     "que, qui",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Cette émotion que l’on affecte me paraît tellement excessive et tellement artificielle que je ne puis y voir autrequ’une manoeuvre arbitraire ＿＿＿ l’encontre de mon pays.",
+   "q": "Cette émotion que l’on affecte me paraît tellement excessive et tellement artificielle que je ne puis y voir autre qu’une manoeuvre arbitraire ＿＿＿ l’encontre de mon pays.",
    "o": [
     "pour",
     "à",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Si les tentatives françaises de s’installer en Italie ont échoué, les rois ont ramené avec eux des artistes italienscomme Léonard de Vinci qui deviendra ami de ＿＿＿ et mourra en France.",
+   "q": "Si les tentatives françaises de s’installer en Italie ont échoué, les rois ont ramené avec eux des artistes italiens comme Léonard de Vinci qui deviendra ami de ＿＿＿ et mourra en France.",
    "o": [
     "Napoléon",
     "Louis XIV",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Un Français ＿＿＿ trois navigue sur Internet. Les internautes sont plus souvent de hommes mariés, qui ont 37 ansen moyenne et qui ont fait des études à l’université et gagnent quelque 3000 euros par mois.",
+   "q": "Un Français ＿＿＿ trois navigue sur Internet. Les internautes sont plus souvent de hommes mariés, qui ont 37 ans en moyenne et qui ont fait des études à l’université et gagnent quelque 3000 euros par mois.",
    "o": [
     "parmi",
     "sur",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Quand Jacqueline est pressée, elle achète des plats ＿＿＿ préparés chez le traiteur, ou elle sort des surgelés ducongélateur et les met au four à micro-ondes, et c’est vite prêt.",
+   "q": "Quand Jacqueline est pressée, elle achète des plats ＿＿＿ préparés chez le traiteur, ou elle sort des surgelés du congélateur et les met au four à micro-ondes, et c’est vite prêt.",
    "o": [
     "tous",
     "tout",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Joël Aragon, caporal des pompiers de Montpellier, s’est élancé le 21 juin au matin pour un tour de France cyclisteen 20 étapes.",
+   "q": "Joël Aragon, caporal des pompiers de Montpellier, s’est élancé le 21 juin au matin pour un tour de France cycliste en 20 étapes.",
    "o": [
     "s’est précipité",
     "a pris son temps",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Quels sont, selon le philosophe Michel Lacroix, les deux désirs très contemporains au carrefour desquels setrouvent leurs actions?",
+   "q": "Quels sont, selon le philosophe Michel Lacroix, les deux désirs très contemporains au carrefour desquels se trouvent leurs actions?",
    "o": [
     "quête de sens et de gloriole médiatique",
     "démarches exemplaires et surenchères compassionnelles",

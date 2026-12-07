@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "病人接受CHOP的處方治療，如下：CHOP RegimenPre-medicationDexamethasone 10 mg IV infusion 5 min, 15 min before C/TMetoclopramide 10 mg IV over 15 min, 30 min before C/T, then 10 mg IV q6h × 1 dayGranisetron 2 mg PO, 60 min before C/TChemotherapyCyclophosphamide 750 mg/m² IV slowly push 3-5 min on day 1; thenDoxorubicin 40 mg/m² IV slowly push 3-5 min on day 1; thenVincristine 1.4 mg/m² IV slowly push on day 1 (max. 2 mg ); thenPrednisolone 40 mg/m²/day PO bid × 5 daysAllopurinol 100 mg PO tid x 5 days started on day before chemotherapyCumulative dose of doxorubicin after this chemotherapy: 64 mg/m² 依序回答下列三題。CHOP處方中何者血管外滲（extravasation）會造成嚴重傷害？",
+   "q": "病人接受CHOP的處方治療，如下：CHOP RegimenPre-medicationDexamethasone 10 mg IV infusion 5 min, 15 min before C/T Metoclopramide 10 mg IV over 15 min, 30 min before C/T, then 10 mg IV q6h × 1 day Granisetron 2 mg PO, 60 min before C/T ChemotherapyCyclophosphamide 750 mg/m² IV slowly push 3-5 min on day 1; then Doxorubicin 40 mg/m² IV slowly push 3-5 min on day 1; then Vincristine 1.4 mg/m² IV slowly push on day 1 (max. 2 mg ); then Prednisolone 40 mg/m²/day PO bid × 5 days Allopurinol 100 mg PO tid x 5 days started on day before chemotherapy Cumulative dose of doxorubicin after this chemotherapy: 64 mg/m² 依序回答下列三題。CHOP處方中何者血管外滲（extravasation）會造成嚴重傷害？",
    "o": [
     "cyclophosphamide",
     "dexamethasone",

@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "社會情緒學習（social and emotional learning）的實務技巧中，角色扮演（role-play）或行為演練（behavioralrehearsal）較符合下列那項訓練所使用的技巧？",
+   "q": "社會情緒學習（social and emotional learning）的實務技巧中，角色扮演（role-play）或行為演練（behavioral rehearsal）較符合下列那項訓練所使用的技巧？",
    "o": [
     "順序性（sequenced）",
     "主動學習性（active learning）",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "有關簡短智能評估量表（Mini-Mental State Examination）和蒙特利爾認知評估量表（Montreal CognitiveAssessment）之敘述，下列何者最不適切？",
+   "q": "有關簡短智能評估量表（Mini-Mental State Examination）和蒙特利爾認知評估量表（Montreal Cognitive Assessment）之敘述，下列何者最不適切？",
    "o": [
     "均屬於認知篩檢工具",
     "滿分均是30分",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是美國職能治療學會（AOTA）的官方出版品？①American Journal of Occupational Therapy（AJOT） ②OT Practice ③Occupational Therapy Journal of Research（OTJR）： Occupation, Participation andHealth",
+   "q": "下列何者是美國職能治療學會（AOTA）的官方出版品？①American Journal of Occupational Therapy（AJOT） ②OT Practice ③Occupational Therapy Journal of Research（OTJR）： Occupation, Participation and Health",
    "o": [
     "僅①②",
     "僅①③",

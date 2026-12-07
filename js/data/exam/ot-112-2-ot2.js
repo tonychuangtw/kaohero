@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "職能治療師必須發展與不同背景的同事或個案有效溝通的能力，是屬於繼續能力標準（standards of continuingcompetence）中的那一項標準？",
+   "q": "職能治療師必須發展與不同背景的同事或個案有效溝通的能力，是屬於繼續能力標準（standards of continuing competence）中的那一項標準？",
    "o": [
     "知識",
     "人際能力",

@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "病人Pseudomonas aeruginosa 感染（MIC 2 μg/mL），CLCr 90 mL/min，若使用gentamicin extended-intervaldosing治療，gentamicin建議血中濃度，下列何者最適當？",
+   "q": "病人Pseudomonas aeruginosa 感染（MIC 2 μg/mL），CLCr 90 mL/min，若使用gentamicin extended-interval dosing治療，gentamicin建議血中濃度，下列何者最適當？",
    "o": [
     "peak：40～50 mg/L",
     "trough：2 μg/mL",

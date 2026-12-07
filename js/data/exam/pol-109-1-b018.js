@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Lawfully operating fishing vessels are fearful of ＿＿＿ on the high seas, and that fear isunderstandable and must be acknowledged.",
+   "q": "Lawfully operating fishing vessels are fearful of ＿＿＿ on the high seas, and that fear is understandable and must be acknowledged.",
    "o": [
     "agreement",
     "extortion",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b018'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "The crew of a large ship is typically organized into divisions, each with its own specialty. Forexample, the ＿＿＿ division would be responsible for boat handling and general maintenance.",
+   "q": "The crew of a large ship is typically organized into divisions, each with its own specialty. For example, the ＿＿＿ division would be responsible for boat handling and general maintenance.",
    "o": [
     "deck",
     "bulge",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b018'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "The interactions between the atmosphere and the ocean create a unique dynamical framework forthe fundamental principles of marine ＿＿＿ .",
+   "q": "The interactions between the atmosphere and the ocean create a unique dynamical framework for the fundamental principles of marine ＿＿＿ .",
    "o": [
     "astrology",
     "astronomy",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b018'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Last Monday, the coastguard team ＿＿＿ a fishing boat to safety after it got into difficulty east ofthe island.",
+   "q": "Last Monday, the coastguard team ＿＿＿ a fishing boat to safety after it got into difficulty east of the island.",
    "o": [
     "attended",
     "escorted",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Vessel traffic operators generally operate radar and radio equipment, make use of nautical charts torecord a ship’s current position, plot courses, and ＿＿＿ traffic flows.",
+   "q": "Vessel traffic operators generally operate radar and radio equipment, make use of nautical charts to record a ship’s current position, plot courses, and ＿＿＿ traffic flows.",
    "o": [
     "devastate",
     "forecast",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b018'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "The complex task of ＿＿＿ two warships with fuel oil and fresh water at the same time requires ahigh degree of seamanship, especially in rough weather conditions.",
+   "q": "The complex task of ＿＿＿ two warships with fuel oil and fresh water at the same time requires a high degree of seamanship, especially in rough weather conditions.",
    "o": [
     "resuming",
     "relocating",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b018'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "A vessel traffic controller is responsible for the ＿＿＿ of ships within the port or harbor in order toavoid collisions by managing ship movements from a control center.",
+   "q": "A vessel traffic controller is responsible for the ＿＿＿ of ships within the port or harbor in order to avoid collisions by managing ship movements from a control center.",
    "o": [
     "collocation",
     "contention",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b018'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "One purpose of the at-sea inspection is to find out whether fishing vessels’ fishing operations arein ＿＿＿ with the terms of the license, legislation and approved fishing plan.",
+   "q": "One purpose of the at-sea inspection is to find out whether fishing vessels’ fishing operations are in ＿＿＿ with the terms of the license, legislation and approved fishing plan.",
    "o": [
     "compliance",
     "supplement",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b018'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "About 17.6 billion pounds of plastic is dumped into the oceans every year. Even the Antarctic seaice has been ＿＿＿ .",
+   "q": "About 17.6 billion pounds of plastic is dumped into the oceans every year. Even the Antarctic sea ice has been ＿＿＿ .",
    "o": [
     "associated",
     "incorporated",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b018'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Shipmasters are expected to make proper arrangements for ＿＿＿ in order to always keep theirships in a safe and seaworthy condition.",
+   "q": "Shipmasters are expected to make proper arrangements for ＿＿＿ in order to always keep their ships in a safe and seaworthy condition.",
    "o": [
     "persistence",
     "qualification",

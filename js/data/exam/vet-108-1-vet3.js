@@ -1050,7 +1050,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "一隻8歲齡患有糖尿病的母犬，其血液檢查數值如下：glucose 509 mg/dL、Na⁺ 142 mmol/L、K⁺ 4.7mmol/L、Cl⁻ 100 mmol/L、pH 7.359、PCO₂ 35.8 mmHg、PO₂ 75 mmHg、HCO₃⁻ 18.9 mmol/L，其aniongap為多少mmol/L？",
+   "q": "一隻8歲齡患有糖尿病的母犬，其血液檢查數值如下：glucose 509 mg/dL、Na⁺ 142 mmol/L、K⁺ 4.7mmol/L、Cl⁻ 100 mmol/L、pH 7.359、PCO₂ 35.8 mmHg、PO₂ 75 mmHg、HCO₃⁻ 18.9 mmol/L，其anion gap為多少mmol/L？",
    "o": [
     "27.8",
     "-27.8",

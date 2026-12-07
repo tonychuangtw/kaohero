@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Selon l’Insee, la France métropolitaine compte 64513242 habitants au 1er janvier 2016. Dans cette phrase, commentse lit (ou s’écrit) le nombre « 64513242 » en lettres françaises?",
+   "q": "Selon l’Insee, la France métropolitaine compte 64513242 habitants au 1er janvier 2016. Dans cette phrase, comment se lit (ou s’écrit) le nombre « 64513242 » en lettres françaises?",
    "o": [
     "soixante-quatre cinquante et un trente-deux quarante-deux",
     "soixante-quatre millions cinq cent treize mille deux cent quatre-vingts",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Notre chambre d’hôte ＿＿＿ sur la rue et de plus, elle est mal insonorisée. Tant pis! De toute façon, on s’en va trèstôt demain matin.",
+   "q": "Notre chambre d’hôte ＿＿＿ sur la rue et de plus, elle est mal insonorisée. Tant pis! De toute façon, on s’en va très tôt demain matin.",
    "o": [
     "donne",
     "face",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Maintenant, vous pouvez vous promener tranquillement dans ce quartier ＿＿＿ et découvrir les petites boutiquescharmantes à vos pieds.",
+   "q": "Maintenant, vous pouvez vous promener tranquillement dans ce quartier ＿＿＿ et découvrir les petites boutiques charmantes à vos pieds.",
    "o": [
     "piétiné",
     "piétiner",

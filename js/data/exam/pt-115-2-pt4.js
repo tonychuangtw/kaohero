@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt4'] = {
     "神經膠質細胞生成（gliogenesis）在各時期皆持續發生，神經元生成（neurogenesis）則在進入成人期後停止",
     "在胚胎時期，神經細胞生成順序依序為神經元（neurons）、神經膠質細胞（glia）、放射狀神經膠質細胞（radical glial cells）",
     "神經膠質細胞生成（gliogenesis）在進入成人期後，主要發生區域限於腦部及脊髓",
-    "探究胚胎時期起源，神經元（neurons）與神經膠質細胞（glia）是由不同的神經祖細胞（neuralprogenitor cells）分化而成"
+    "探究胚胎時期起源，神經元（neurons）與神經膠質細胞（glia）是由不同的神經祖細胞（neural progenitor cells）分化而成"
    ],
    "a": 2,
    "exp": "✅ (C) 成人期神經膠質細胞生成主要局限於特定區域（如腦室下區、海馬齒狀回等中樞特定區域），此敘述稱「限於腦部及脊髓」為正確描述。\n❌ (A) 神經元生成在成人期並非完全停止，特定區域（如海馬）仍有神經新生。\n❌ (B) 發生順序應為放射狀神經膠質細胞先出現，再生成神經元與神經膠質細胞，敘述順序有誤。\n❌ (D) 神經元與神經膠質細胞可由同一神經祖細胞分化而來，非不同祖細胞。\n📚 出處：神經發育與神經可塑性（neurogenesis、gliogenesis、radial glia）"
@@ -884,7 +884,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "使用新版世界動作障礙學會巴金森氏病綜合評量表（MDS-unified Parkinson's disease rating scale,MDS-UPDRS）評估圖示個案的姿勢（項目 3.13），下列敘述何者正確？",
+   "q": "使用新版世界動作障礙學會巴金森氏病綜合評量表（MDS-unified Parkinson's disease rating scale, MDS-UPDRS）評估圖示個案的姿勢（項目 3.13），下列敘述何者正確？",
    "o": [
     "觀察僅限於軀幹的駝背",
     "評估時可提醒病患矯正，例如口頭提示或視覺提示",
@@ -983,7 +983,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "一名 50 歲病患前臂內側不慎遭重物壓傷，經診斷為尺神經二級損傷（桑德連分類法，Sunderlandclassification），若受傷位置距離小指掌骨基部 18 公分，病患小指外展動作之預後如何？",
+   "q": "一名 50 歲病患前臂內側不慎遭重物壓傷，經診斷為尺神經二級損傷（桑德連分類法，Sunderland classification），若受傷位置距離小指掌骨基部 18 公分，病患小指外展動作之預後如何？",
    "o": [
     "此情況小指外展動作本來就不受影響",
     "不需手術，平均二個月左右可恢復動作",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt4'] = {
    "type": "single",
    "q": "一位 58 歲男性，因突發性眩暈、嘔吐及步態不穩就醫。眼震圖檢查顯示靜態時無眼震，平滑追蹤及掃視正常。測試結果顯示右側半規管功能減弱 100％，左側半規管功能正常，並有自發性眼震，診斷為右側周邊前庭神經炎。下列何者最符合此個案之評估結果？",
    "o": [
-    "在頭部向右快速轉動的頭部脈衝測試（head impulse test）中，眼睛會出現向左的追趕性掃視（catch-upsaccade）",
+    "在頭部向右快速轉動的頭部脈衝測試（head impulse test）中，眼睛會出現向左的追趕性掃視（catch-up saccade）",
     "初期在黑暗環境無注視的情境下進行眼震觀察時，自發性眼震（spontaneous nystagmus）會被抑制",
     "動態視力檢查（dynamic visual acuity）中，頭部水平轉動時，視力與靜態視力檢查結果一致",
     "在前庭眼動反射取消測試（vestibulo-ocular reflex cancellation test）中，眼睛無法維持注視在隨著頭部移動的目標上"

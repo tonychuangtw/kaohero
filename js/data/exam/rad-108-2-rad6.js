@@ -805,7 +805,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "使用⁹⁹ᵐTc-MAA進行肺臟灌注造影（lung perfusion imaging），若患者有明顯心臟右－左分流（right to leftshunting），則可能發現：",
+   "q": "使用⁹⁹ᵐTc-MAA進行肺臟灌注造影（lung perfusion imaging），若患者有明顯心臟右－左分流（right to left shunting），則可能發現：",
    "o": [
     "膀胱尿液有放射活性積聚",
     "肺臟呈現局部放射活性灌注缺損",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "PET系統偵測到的訊號包括true coincidence、random coincidence及scatter coincidence，其中對於randomcoincidence rate的定義何者正確？（假設每一支detector的偵測效率皆相同，Rs：single channel noncoincidencerate, Rt：random coincidence count rate, t：coincidence resolving time）",
+   "q": "PET系統偵測到的訊號包括true coincidence、random coincidence及scatter coincidence，其中對於random coincidence rate的定義何者正確？（假設每一支detector的偵測效率皆相同，Rs：single channel noncoincidence rate, Rt：random coincidence count rate, t：coincidence resolving time）",
    "o": [
     "Rt=2×t×Rs",
     "Rt=2×t×Rs×Rs",

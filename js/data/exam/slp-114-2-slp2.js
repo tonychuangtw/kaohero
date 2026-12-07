@@ -189,8 +189,8 @@ window.APP_EXAM_PAPERS['slp-114-2-slp2'] = {
    "q": "關於失語症測驗，下列敘述何者正確？",
    "o": [
     "波區溝通能力指數（Porch Index of Communicative Ability, PICA）是依心理計量的原理設計，計分方式嚴謹，但無法預測預後",
-    "波士頓動作命名測驗（Boston Action Naming Test）屬於波士頓失語症診斷測驗（BostonDiagnostic Aphasia Examination, BDAE）測驗的一部分",
-    "失語症患者心理語言評估測驗（Psycholinguistic Assessments of Language Processing inAphasia, PALPA）是依認知心理學歷程基礎設計，需整套施測",
+    "波士頓動作命名測驗（Boston Action Naming Test）屬於波士頓失語症診斷測驗（Boston Diagnostic Aphasia Examination, BDAE）測驗的一部分",
+    "失語症患者心理語言評估測驗（Psycholinguistic Assessments of Language Processing in Aphasia, PALPA）是依認知心理學歷程基礎設計，需整套施測",
     "西方失語症測驗修訂版（Western Aphasia Battery-Revised, WAB-R）能做失語症分類診斷，並有簡版可供床邊測試使用"
    ],
    "a": 3,
@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列那種失語症測驗可以用來為失語症分類？①MTDDA（Minnesota Test for DifferentialDiagnosis of Aphasia） ②BDAE（Boston Diagnostic Aphasia Examination） ③WAB（Western Aphasia Battery） ④PICA（Porch Index of Communicative Ability） ⑤PALPA（Psycholinguistic Assessments of Language Processing in Aphasia）",
+   "q": "下列那種失語症測驗可以用來為失語症分類？①MTDDA（Minnesota Test for Differential Diagnosis of Aphasia） ②BDAE（Boston Diagnostic Aphasia Examination） ③WAB（Western Aphasia Battery） ④PICA（Porch Index of Communicative Ability） ⑤PALPA（Psycholinguistic Assessments of Language Processing in Aphasia）",
    "o": [
     "①②③",
     "②④⑤",
@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp2'] = {
    "o": [
     "其失語症類型為布洛卡失語症（Broca's aphasia）",
     "其後大腦動脈梗塞（infarction）之機率高於中大腦動脈梗塞",
-    "可考量使用功能性溝通策略，如：限制誘發語言治療法（constraint-induced languagetherapy）提升個案之溝通效度",
+    "可考量使用功能性溝通策略，如：限制誘發語言治療法（constraint-induced language therapy）提升個案之溝通效度",
     "可考量使用反應擴充治療法（response elaboration training）增加個案語句表達長度"
    ],
    "a": 3,
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是運動不及型吶吃的言語特徵？①monopitch ②reduced stress ③slow andirregular AMRs ④decreased overall rate ⑤monoloudness ⑥inappropriate silences⑦coprolalia",
+   "q": "下列那些是運動不及型吶吃的言語特徵？①monopitch ②reduced stress ③slow and irregular AMRs ④decreased overall rate ⑤monoloudness ⑥inappropriate silences⑦coprolalia",
    "o": [
     "①②③④",
     "④⑤⑥⑦",

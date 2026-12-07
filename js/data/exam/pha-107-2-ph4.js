@@ -1003,7 +1003,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "王先生55歲，送到急診時血壓220/145 mmHg，醫師處方nitroprusside IV infusion。有關nitroprusside IVinfusion之敘述，下列何者錯誤？",
+   "q": "王先生55歲，送到急診時血壓220/145 mmHg，醫師處方nitroprusside IV infusion。有關nitroprusside IV infusion之敘述，下列何者錯誤？",
    "o": [
     "以D5W稀釋至100 µg/mL",
     "以D5W稀釋至50 µg/mL",

@@ -283,7 +283,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "橫膈疲勞無力時，會出現下列何種特異性的呼吸模式？①胸腹呼吸運動反常（abdominalparadox） ②呼吸交替（respiratory alternans） ③淺快呼吸（rapid shallow respiration）",
+   "q": "橫膈疲勞無力時，會出現下列何種特異性的呼吸模式？①胸腹呼吸運動反常（abdominal paradox） ②呼吸交替（respiratory alternans） ③淺快呼吸（rapid shallow respiration）",
    "o": [
     "僅①②",
     "僅②③",
@@ -508,7 +508,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "心跳變快對那些狀況較不利？①二尖瓣狹窄 ②消化道出血時之竇性頻脈（sinus tachycardia,HR ＜150 beats/min） ③冠狀動脈疾病 ④考試緊張時",
+   "q": "心跳變快對那些狀況較不利？①二尖瓣狹窄 ②消化道出血時之竇性頻脈（sinus tachycardia, HR ＜150 beats/min） ③冠狀動脈疾病 ④考試緊張時",
    "o": [
     "僅①③",
     "僅②④",
@@ -908,7 +908,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列那種痰液清除治療，適合肌力較弱的病人（muscular dystrophy, poliomyelitis…）？①activecycle breathing ②exercise ③positive expiratory pressure（PEP） ④directed cough⑤mechanical insufflation exsufflation（MIE）",
+   "q": "下列那種痰液清除治療，適合肌力較弱的病人（muscular dystrophy, poliomyelitis…）？①active cycle breathing ②exercise ③positive expiratory pressure（PEP） ④directed cough⑤mechanical insufflation exsufflation（MIE）",
    "o": [
     "僅①③④",
     "僅①②④",
@@ -1019,7 +1019,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "病患肩負的可攜式液態氧子瓶，若依據其規格尺寸以預估其鋼瓶換算係數（cylinder conversionfactor），以下何項最接近正確？",
+   "q": "病患肩負的可攜式液態氧子瓶，若依據其規格尺寸以預估其鋼瓶換算係數（cylinder conversion factor），以下何項最接近正確？",
    "o": [
     "0.28",
     "2.42",
@@ -1033,7 +1033,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "某病人因慢性阻塞性肺疾（COPD）急性發作，使用非侵襲性正壓通氣（noninvasive positivepressure ventilation，NPPV）設定完後，抽動脈血分析 PaO₂ = 70 mm Hg，PaCO₂ = 65 mmHg，PH = 7.20，HCO₃⁻ = 48，此時應如何調整呼吸器設定？",
+   "q": "某病人因慢性阻塞性肺疾（COPD）急性發作，使用非侵襲性正壓通氣（noninvasive positive pressure ventilation，NPPV）設定完後，抽動脈血分析 PaO₂ = 70 mm Hg，PaCO₂ = 65 mmHg，PH = 7.20，HCO₃⁻ = 48，此時應如何調整呼吸器設定？",
    "o": [
     "提高進氣正壓（IPAP）以 PaCO₂ 降到 35-45 mm Hg為目標",
     "提高進氣正壓（IPAP）以 pH 提高到 7.35-7.45 為目標",
@@ -1051,7 +1051,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
     "有一些前瞻性、隨機對照組比較結果顯示 2/3 的病患可藉第一次 T 形管嘗試就能成功脫離",
     "對於第一次T形管嘗試失敗者再用 T 形管（T-piece trial）或壓力支持型通氣（PSV）協助脫離，預後並無差異",
     "以同步間歇性強制通氣（synchronized intermittent mandatory ventilator，SIMV）協助脫離，預後較壓力支持型通氣（PSV）或T形管（T-piece trial）為佳",
-    "對於一些慢性阻塞性肺疾（COPD）病患，拔管後給予非侵襲性正壓通氣（noninvasivepositive pressure ventilation，NPPV）可縮短呼吸器使用時間"
+    "對於一些慢性阻塞性肺疾（COPD）病患，拔管後給予非侵襲性正壓通氣（noninvasive positive pressure ventilation，NPPV）可縮短呼吸器使用時間"
    ],
    "a": 2
   },

@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "The head of the stockbroker firm admitted his ＿＿＿ for the illegal business practices that members of his firmhad been following.",
+   "q": "The head of the stockbroker firm admitted his ＿＿＿ for the illegal business practices that members of his firm had been following.",
    "o": [
     "culpability",
     "culinary",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c008'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "If she continues to be a model prisoner for the next couple of years, the judge will likely ＿＿＿ her sentence fromtwenty to ten years.",
+   "q": "If she continues to be a model prisoner for the next couple of years, the judge will likely ＿＿＿ her sentence from twenty to ten years.",
    "o": [
     "accuse",
     "browse",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c008'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "The prosecutor is studying the evidence to decide whether to ask a grand jury to ＿＿＿ driver for vehicularmanslaughter.",
+   "q": "The prosecutor is studying the evidence to decide whether to ask a grand jury to ＿＿＿ driver for vehicular manslaughter.",
    "o": [
     "verdict",
     "invincible",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The court ＿＿＿ ordered him to stay at least three miles away from his former wife because of his previousphysical abuse of her.",
+   "q": "The court ＿＿＿ ordered him to stay at least three miles away from his former wife because of his previous physical abuse of her.",
    "o": [
     "inclination",
     "injunction",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c008'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "The protestors were warned that they would be charged with a ＿＿＿ unless they stopped blocking the entranceto the government building.",
+   "q": "The protestors were warned that they would be charged with a ＿＿＿ unless they stopped blocking the entrance to the government building.",
    "o": [
     "miscellaneous",
     "advertisement",
@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c008'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "To ＿＿＿ the “Quiet City Project”, law-enforcing officers stopped 80 vehicles yesterday to examine whether themufflers were modified to make much noise.",
+   "q": "To ＿＿＿ the “Quiet City Project”, law-enforcing officers stopped 80 vehicles yesterday to examine whether the mufflers were modified to make much noise.",
    "o": [
     "implement",
     "remove",
@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Given the increase in confirmed COVID-19 cases, the police have strengthened their ＿＿＿ of employees’ andcustomers’ vaccination status at specific entertainment venues.",
+   "q": "Given the increase in confirmed COVID-19 cases, the police have strengthened their ＿＿＿ of employees’ and customers’ vaccination status at specific entertainment venues.",
    "o": [
     "instruction",
     "injection",
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c008'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "After receiving the report that a bus has broken down and blocked an intersection, several police officers rushedto the scene to ＿＿＿ the intersection.",
+   "q": "After receiving the report that a bus has broken down and blocked an intersection, several police officers rushed to the scene to ＿＿＿ the intersection.",
    "o": [
     "activate",
     "evacuate",
@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c008'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Jaywalking has taken many children’s lives, and so parents are advised to constantly educate their children howto ＿＿＿ a road correctly.",
+   "q": "Jaywalking has taken many children’s lives, and so parents are advised to constantly educate their children how to ＿＿＿ a road correctly.",
    "o": [
     "across",
     "pass",

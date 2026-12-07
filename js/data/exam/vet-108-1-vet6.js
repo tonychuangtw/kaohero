@@ -1060,7 +1060,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列寄生蟲中，何者可經由皮膚侵入人體後再經氣管途徑做體內移行？①十二指腸鈎蟲（Ancylostomaduodenale） ②人蛔蟲（Ascaris lumbricoides） ③糞桿線蟲（Strongyloides stercoralis） ④猬粒絛蟲（Echinococcus granulosus）",
+   "q": "下列寄生蟲中，何者可經由皮膚侵入人體後再經氣管途徑做體內移行？①十二指腸鈎蟲（Ancylostoma duodenale） ②人蛔蟲（Ascaris lumbricoides） ③糞桿線蟲（Strongyloides stercoralis） ④猬粒絛蟲（Echinococcus granulosus）",
    "o": [
     "①②",
     "②④",

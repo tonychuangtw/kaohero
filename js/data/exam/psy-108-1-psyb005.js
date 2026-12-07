@@ -166,7 +166,7 @@ window.APP_EXAM_PAPERS['psy-108-1-psyb005'] = {
    "o": [
     "「我能夠和外太空的生物取得聯繫。」—最可能是孤僻型人格（schizoid personality）",
     "「多半人都不值得信賴，他們總想占我便宜。」—最可能是畏避型人格（avoidant personality）",
-    "「我有豐富的感情，我喜歡成為眾人注目的焦點。」—最可能是自戀型人格（narcissisticpersonality）",
+    "「我有豐富的感情，我喜歡成為眾人注目的焦點。」—最可能是自戀型人格（narcissistic personality）",
     "「你不能離開我，我願意為你做牛做馬。」—最可能是依賴型人格（dependent personality）"
    ],
    "a": 3

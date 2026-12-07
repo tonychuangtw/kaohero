@@ -776,7 +776,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列那些指標可以用來敘述一組數據的分散狀況？①中位數（median） ②四分位數（interquartilerange） ③變異數（variance） ④眾數（mode） ⑤全距（range）",
+   "q": "下列那些指標可以用來敘述一組數據的分散狀況？①中位數（median） ②四分位數（interquartile range） ③變異數（variance） ④眾數（mode） ⑤全距（range）",
    "o": [
     "①③④",
     "②③⑤",

@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "經皮給藥後，由外層到深層，依序要經過那些細胞層？①stratum corneum ②stratum lucidum ③stratumgranulosum ④stratum spinosum ⑤stratum germinativum",
+   "q": "經皮給藥後，由外層到深層，依序要經過那些細胞層？①stratum corneum ②stratum lucidum ③stratum granulosum ④stratum spinosum ⑤stratum germinativum",
    "o": [
     "①②③④⑤",
     "①③②④⑤",
@@ -457,7 +457,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "依據 biopharmaceutics classification system（BCS）分類，下列何類型藥物最易獲得 IVIVC（in vitro-in vivocorrelation）關係？",
+   "q": "依據 biopharmaceutics classification system（BCS）分類，下列何類型藥物最易獲得 IVIVC（in vitro-in vivo correlation）關係？",
    "o": [
     "class 1",
     "class 2",

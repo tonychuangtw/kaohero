@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "小蘭用鉛筆寫字，當寫錯字時，無法單手將鉛筆旋轉過來使用橡皮擦擦錯字，小蘭的那一項手內操作技巧（in-handmanipulation skills）需加強？",
+   "q": "小蘭用鉛筆寫字，當寫錯字時，無法單手將鉛筆旋轉過來使用橡皮擦擦錯字，小蘭的那一項手內操作技巧（in-hand manipulation skills）需加強？",
    "o": [
     "手掌到手指傳送（palm-to-finger translation）",
     "移位（shift）",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "「小勇參與社團活動時表現被動，對於老師的指令不當一回事」，這是屬於大衛森（Davidson）所提出的社會適宜程度（levelof social appropriateness）的第幾級？",
+   "q": "「小勇參與社團活動時表現被動，對於老師的指令不當一回事」，這是屬於大衛森（Davidson）所提出的社會適宜程度（level of social appropriateness）的第幾級？",
    "o": [
     "第一級",
     "第二級",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "依據美國身心障礙者教育法案（Individuals with Disabilities Education Act）與職能治療實務架構（Occupational TherapyPractice Framework），目的在於獲得學生在特定領域能力之方式稱為：",
+   "q": "依據美國身心障礙者教育法案（Individuals with Disabilities Education Act）與職能治療實務架構（Occupational Therapy Practice Framework），目的在於獲得學生在特定領域能力之方式稱為：",
    "o": [
     "評估（evaluation）",
     "評量（assessment）",

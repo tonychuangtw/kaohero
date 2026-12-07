@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nut-114-1-nut1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "當暴露在有機磷（organophosphate）環境下，可能會對於神經肌肉接合處（neuromuscularjunction）之神經肌肉傳導（neuromuscular transmission）造成什麼效應？",
+   "q": "當暴露在有機磷（organophosphate）環境下，可能會對於神經肌肉接合處（neuromuscular junction）之神經肌肉傳導（neuromuscular transmission）造成什麼效應？",
    "o": [
     "周邊神經釋放於突觸間隙（synaptic cleft）的乙醯膽鹼（acetylcholine）濃度會下降",
     "肌肉細胞膜會持續去極化（depolarization）而不再產生動作電位（action potential）",
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['nut-114-1-nut1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種疾病可能導致肺順應性（lung compliance）降低？①新生兒呼吸窘迫症候群（newbornrespiratory distress syndrome） ②肺纖維化（pulmonary fibrosis） ③肺氣腫（emphysema）",
+   "q": "下列那一種疾病可能導致肺順應性（lung compliance）降低？①新生兒呼吸窘迫症候群（newborn respiratory distress syndrome） ②肺纖維化（pulmonary fibrosis） ③肺氣腫（emphysema）",
    "o": [
     "①②",
     "僅②",

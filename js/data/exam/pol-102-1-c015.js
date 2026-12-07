@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c015'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "The Coast Guard shall investigate and seize smuggling and prevention of ＿＿＿ entry or exit at the waters, thecoast, estuaries or non-trading ports.",
+   "q": "The Coast Guard shall investigate and seize smuggling and prevention of ＿＿＿ entry or exit at the waters, the coast, estuaries or non-trading ports.",
    "o": [
     "illicit",
     "illiterate",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "The personnel of the Coast Guard shall ＿＿＿ to the customs the findings of their investigation work and whateversmuggled goods they have seized.",
+   "q": "The personnel of the Coast Guard shall ＿＿＿ to the customs the findings of their investigation work and whatever smuggled goods they have seized.",
    "o": [
     "take over",
     "take off",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "According to SOLAS 1974, ＿＿＿ are required to install onboard for identifying the location of ships or survivalcrafts once in emergency.",
+   "q": "According to SOLAS 1974, ＿＿＿ are required to install onboard for identifying the location of ships or survival crafts once in emergency.",
    "o": [
     "search and rescue transponders",
     "bow thrusters",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The vertical distance between the center of gravity (G) and metacenter (M) of a ship is crucial for the transverseof the vessel.",
+   "q": "The vertical distance between the center of gravity (G) and metacenter (M) of a ship is crucial for the transverse of the vessel.",
    "o": [
     "speed",
     "stability",

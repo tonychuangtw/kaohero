@@ -347,8 +347,8 @@ window.APP_EXAM_PAPERS['den-103-1-dent2'] = {
    "q": "有關齒源性腫瘤（odontogenic tumors）與其組織病理發現的配對，下列何者錯誤？",
    "o": [
     "鈣化上皮齒源性瘤（calcifying epithelial odontogenic tumor）-鬼細胞（ghost cell）",
-    "腺瘤樣齒源性瘤（adenomatoid odontogenic tumor）-內襯柱狀上皮之管狀結構（duct-likestructures of columnar epithelium）",
-    "造釉細胞瘤（ameloblastoma）-腫瘤柱狀基底細胞呈柵狀排列（palisading of columnar basalcells）",
+    "腺瘤樣齒源性瘤（adenomatoid odontogenic tumor）-內襯柱狀上皮之管狀結構（duct-like structures of columnar epithelium）",
+    "造釉細胞瘤（ameloblastoma）-腫瘤柱狀基底細胞呈柵狀排列（palisading of columnar basal cells）",
     "齒源性黏液瘤（odontogenic myxoma）-黏液狀基質（myxomatous stroma）"
    ],
    "a": 0,
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "40歲女士有一個不甚明顯的小腫瘤，位於口內左側舌尖，大小約0.6 × 0.4公分；腫瘤外面覆蓋正常的黏膜，但病患覺得有疼痛現象，尤其是在碰觸時；鏡下腫瘤呈現多處密集梭狀細胞（spindlecell）呈柵狀平行排列，並圍繞在一些無細胞區域，或是腫瘤細胞分散在稀疏的黏液樣背景裡。試問此一腫瘤最有可能為下列何者？",
+   "q": "40歲女士有一個不甚明顯的小腫瘤，位於口內左側舌尖，大小約0.6 × 0.4公分；腫瘤外面覆蓋正常的黏膜，但病患覺得有疼痛現象，尤其是在碰觸時；鏡下腫瘤呈現多處密集梭狀細胞（spindle cell）呈柵狀平行排列，並圍繞在一些無細胞區域，或是腫瘤細胞分散在稀疏的黏液樣背景裡。試問此一腫瘤最有可能為下列何者？",
    "o": [
     "顆粒細胞瘤（granular cell tumor）",
     "肌纖維瘤（myofibroma）",

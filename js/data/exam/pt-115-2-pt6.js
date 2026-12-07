@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列關於國際健康功能與身心障礙分類系統（International Classification of Functioning, Disabilityand Health）的敘述，何者最不適當？",
+   "q": "下列關於國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability and Health）的敘述，何者最不適當？",
    "o": [
     "此分類系統以失能模式建構對醫療服務的架構",
     "對所有年齡層的人適用",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt6'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "基於生態系統學理論（ecological systems theory），有關家庭環境評量表（Home Observation forMeasurement of the Environment Inventory）的敘述，下列何者正確？",
+   "q": "基於生態系統學理論（ecological systems theory），有關家庭環境評量表（Home Observation for Measurement of the Environment Inventory）的敘述，下列何者正確？",
    "o": [
     "觀察家庭環境與親子互動情況",
     "於家中進行兒童發展評估",
@@ -822,7 +822,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt6'] = {
    "q": "有關 0 至 15 歲患有腦性麻痺兒童之痙攣，下列敘述何者錯誤？",
    "o": [
     "根據 Linden O.（2019 年）的研究顯示，多數個案之腓腸比目魚肌（gastrosoleus muscle），其痙攣程度在生命前五年有逐漸上升傾向",
-    "腓腸比目魚肌（gastrosoleus muscle）痙攣程度可以用修正版艾許沃斯氏量表（Modified AshworthScale, MAS）量測",
+    "腓腸比目魚肌（gastrosoleus muscle）痙攣程度可以用修正版艾許沃斯氏量表（Modified Ashworth Scale, MAS）量測",
     "粗大動作功能分類系統（Gross Motor Function Classification System）第Ⅳ級兒童的修正版艾許沃斯氏量表（Modified Ashworth Scale, MAS）評分大多會高於分類為第Ⅰ級的兒童",
     "痙攣對個案的功能影響完全是負面，一定都要降低"
    ],
@@ -917,7 +917,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "物理治療師透過行為改變技術促進智能障礙幼兒主動翻身的動機。下列那一項最符合正增強（positivereinforcement）的原則？",
+   "q": "物理治療師透過行為改變技術促進智能障礙幼兒主動翻身的動機。下列那一項最符合正增強（positive reinforcement）的原則？",
    "o": [
     "每當幼兒拒絕翻身時，即暫停活動讓其安靜下來",
     "幼兒主動翻身後，給予拍手鼓勵或播放其喜愛的音樂",
@@ -1034,7 +1034,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt6'] = {
     "六分鐘行走測試為臨床常使用的評估方法",
     "呼吸困難指數（dyspnea index）是患童對自己整體感受的評估",
     "每星期至少應有三次的訓練，才能增加有氧能力及耐力",
-    "除了非常虛弱的患童，運動強度應該達到伯格式自覺用力係數（Borg rate of perceived exertionscale）11～15"
+    "除了非常虛弱的患童，運動強度應該達到伯格式自覺用力係數（Borg rate of perceived exertion scale）11～15"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：呼吸困難指數（dyspnea index）是對「呼吸困難症狀」的評估，並非患童對整體健康或生活感受的整體性評估；整體感受應以生活品質或自覺健康量表評估，故敘述錯誤。\n❌ (A) 說明：六分鐘行走測試是臨床評估心臟病童運動耐力與有氧能力的常用方法。\n❌ (C) 說明：每週至少三次訓練是增進有氧能力與耐力的一般建議。\n❌ (D) 說明：除極虛弱者外，訓練強度宜達 Borg 自覺用力係數 11～15 的中等強度。\n📚 出處：兒童心臟疾病心肺復健與有氧訓練評估原則"

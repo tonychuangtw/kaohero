@@ -216,10 +216,10 @@ window.APP_EXAM_PAPERS['aud-103-2-aud5'] = {
    "type": "single",
    "q": "聽覺技巧（auditory skill）訓練發展之順序：",
    "o": [
-    "auditory comprehension → auditory discrmination → short-term auditory memory → linguistic auditoryprocessing",
-    "auditory discrmination → auditory comprehension → short-term auditory memory → linguistic auditoryprocessing",
-    "auditory comprehension → auditory discrimination → linguistic auditory processing → short-termauditory memory",
-    "auditory discrimination → auditory comprehension → linguistic auditory processing → short-termauditory memory"
+    "auditory comprehension → auditory discrmination → short-term auditory memory → linguistic auditory processing",
+    "auditory discrmination → auditory comprehension → short-term auditory memory → linguistic auditory processing",
+    "auditory comprehension → auditory discrimination → linguistic auditory processing → short-term auditory memory",
+    "auditory discrimination → auditory comprehension → linguistic auditory processing → short-term auditory memory"
    ],
    "a": 1,
    "exp": "✅ (B) 依功能性聽覺表現指標（FAPI），先分辨聲音差異，再聽懂簡單訊息，接著練習記住序列，最後運用語法等線索處理較複雜的語言。\n❌ (A) 將聽覺理解排在分辨聲音差異之前。\n❌ (C) 同時顛倒了分辨與理解、短期記憶與語言處理兩組次序。\n❌ (D) 前兩項順序正確，但把較複雜的語言處理放在短期聽覺記憶之前。\n📚 出處：[FAPI 功能性聽覺表現指標，第 IV 至 VII 類](https://www.phonak.com/content/dam/phonak/en/documents/evidence/child_hearing_assessment_functional_auditory_performance_indicators_fapi-V1.10.pdf.coredownload.pdf)"
@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "耳石復位術治療項目中，令病患朝較不暈側轉 90 度，身體再如同烤肉方式旋轉 360 度。此種 barbecuerotation 復健方式，適合下列何種病況？",
+   "q": "耳石復位術治療項目中，令病患朝較不暈側轉 90 度，身體再如同烤肉方式旋轉 360 度。此種 barbecue rotation 復健方式，適合下列何種病況？",
    "o": [
     "前半規管-良性陣發性頭位眩暈症（a-BPPV）",
     "後半規管-良性陣發性頭位眩暈症（p-BPPV）",
@@ -725,7 +725,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "莉琪是認知功能嚴重缺損的聽障學生，她的左右耳在 500 Hz 至 2000 Hz 平均聽力閾值分別為 38 dBHL 及 40 dB HL，下列那一項是莉琪在進行聽語復健最困難的部分？",
+   "q": "莉琪是認知功能嚴重缺損的聽障學生，她的左右耳在 500 Hz 至 2000 Hz 平均聽力閾值分別為 38 dB HL 及 40 dB HL，下列那一項是莉琪在進行聽語復健最困難的部分？",
    "o": [
     "語意",
     "語用",

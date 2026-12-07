@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c015'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Last month, the Taiwan Coast Guard conducted an inspection and seized approximately 136 kg of cocaine intendedto ＿＿＿ into Taiwan.",
+   "q": "Last month, the Taiwan Coast Guard conducted an inspection and seized approximately 136 kg of cocaine intended to ＿＿＿ into Taiwan.",
    "o": [
     "steal",
     "swap",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "The Taiwan CGA is effective in protecting and ＿＿＿ Taiwanese maritime rights and interests in the East andSouth China Sea.",
+   "q": "The Taiwan CGA is effective in protecting and ＿＿＿ Taiwanese maritime rights and interests in the East and South China Sea.",
    "o": [
     "relegating",
     "regulating",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "The authorities said that dozens of people trapped on a scuba diving boat that caught fire off the Southern Californiacoast appear to have died from smoke ＿＿＿ , not burns.",
+   "q": "The authorities said that dozens of people trapped on a scuba diving boat that caught fire off the Southern California coast appear to have died from smoke ＿＿＿ , not burns.",
    "o": [
     "discrimination",
     "orientation",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "illegal fishing activities from neighboring nations is an area of increasing emphasis for the Taiwan CoastGuard Administration.",
+   "q": "illegal fishing activities from neighboring nations is an area of increasing emphasis for the Taiwan Coast Guard Administration.",
    "o": [
     "Grabbing guns toward",
     "Cracking down on",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The investigation and ＿＿＿ of illegal vessels or people entering or exiting the country is one of the missions ofthe Taiwan Coast Guard.",
+   "q": "The investigation and ＿＿＿ of illegal vessels or people entering or exiting the country is one of the missions of the Taiwan Coast Guard.",
    "o": [
     "seizure",
     "selection",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Many countries have taken steps to control the spread of the virus within the services, including stopping themovement of troops between ＿＿＿ worldwide and canceling training exercises and even delaying some basictraining for recruits.",
+   "q": "Many countries have taken steps to control the spread of the virus within the services, including stopping the movement of troops between ＿＿＿ worldwide and canceling training exercises and even delaying some basic training for recruits.",
    "o": [
     "installations",
     "confrontations",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Authorities have ＿＿＿ their search for two fishermen who went missing after their boat collided with a chemicaltanker off the coat. First responders searched more than 49 square miles before the operation was called off.",
+   "q": "Authorities have ＿＿＿ their search for two fishermen who went missing after their boat collided with a chemical tanker off the coat. First responders searched more than 49 square miles before the operation was called off.",
    "o": [
     "comprised",
     "suspended",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Since hundreds of thousands of migrants flooded into that country, it's far-right leader defended his position not toallow more than 100 migrants, who had been rescued at sea, to ＿＿＿ from a coast guard vessel.",
+   "q": "Since hundreds of thousands of migrants flooded into that country, it's far-right leader defended his position not to allow more than 100 migrants, who had been rescued at sea, to ＿＿＿ from a coast guard vessel.",
    "o": [
     "sponsor",
     "disembark",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The US Coast Guard said there are 114 cruise ships either in or near US ports and waters. This includes 73 cruise ships,moored or anchored in US ports and anchorages. Another 41 cruise ships are underway and still in the ＿＿＿ of theUnited States.",
+   "q": "The US Coast Guard said there are 114 cruise ships either in or near US ports and waters. This includes 73 cruise ships, moored or anchored in US ports and anchorages. Another 41 cruise ships are underway and still in the ＿＿＿ of theUnited States.",
    "o": [
     "ingenuity",
     "vicinity",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c015'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Border and coast guards in Britain and France have recently ＿＿＿ several attempted crossings. They rescued 31migrants trying to cross the English Channel overnight after the engine of one small boat cut out.",
+   "q": "Border and coast guards in Britain and France have recently ＿＿＿ several attempted crossings. They rescued 31 migrants trying to cross the English Channel overnight after the engine of one small boat cut out.",
    "o": [
     "interpreted",
     "fluctuated",

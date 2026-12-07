@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The government's new well-acclaimed policy seeks to improve people's lives by ______ the gap between the richand the poor.",
+   "q": "The government's new well-acclaimed policy seeks to improve people's lives by ______ the gap between the rich and the poor.",
    "o": [
     "widening",
     "bridging",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Spreading false information on social media can seriously ______ public trust in official institutions, making itharder for people to distinguish facts from misinformation.",
+   "q": "Spreading false information on social media can seriously ______ public trust in official institutions, making it harder for people to distinguish facts from misinformation.",
    "o": [
     "enhance",
     "restore",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Analysts estimate sales could reach $300 million a year once regulatory ______ are cleared and full marketing getsunder way.",
+   "q": "Analysts estimate sales could reach $300 million a year once regulatory ______ are cleared and full marketing gets under way.",
    "o": [
     "hurdles",
     "pillars",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Aware of the potential consequences, he found it impossible to resist the overwhelming ______ to check his phoneduring the important meeting.",
+   "q": "Aware of the potential consequences, he found it impossible to resist the overwhelming ______ to check his phone during the important meeting.",
    "o": [
     "compensation",
     "determination",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Research has frequently discussed the potential ______ consequences of lack of exercise, stressing its threat on ourhealth.",
+   "q": "Research has frequently discussed the potential ______ consequences of lack of exercise, stressing its threat on our health.",
    "o": [
     "evolutionary",
     "deferential",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Teachers may encourage their students to ______ more persuasive language into their writing so as to convince theaudience of their viewpoints effectively.",
+   "q": "Teachers may encourage their students to ______ more persuasive language into their writing so as to convince the audience of their viewpoints effectively.",
    "o": [
     "inhale",
     "collaborate",

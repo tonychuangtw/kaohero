@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "當增加壓力支持通氣（pressure support ventilation）的吐氣啟動敏感度（expiratory triggersensitivity）% 時，病患呼吸型態最不可能的改變為：",
+   "q": "當增加壓力支持通氣（pressure support ventilation）的吐氣啟動敏感度（expiratory trigger sensitivity）% 時，病患呼吸型態最不可能的改變為：",
    "o": [
     "吸氣期延長",
     "潮氣容積減少",
@@ -534,7 +534,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列那些疾病會造成急性高二氧化碳血症呼吸衰竭（acute hypercapnic respiratoryfailure）？ ①重症肌無力 ②肉毒桿菌中毒 ③細菌性肺炎 ④肺纖維化 ⑤肌萎縮性脊隨側索硬化症（ALS）",
+   "q": "下列那些疾病會造成急性高二氧化碳血症呼吸衰竭（acute hypercapnic respiratory failure）？ ①重症肌無力 ②肉毒桿菌中毒 ③細菌性肺炎 ④肺纖維化 ⑤肌萎縮性脊隨側索硬化症（ALS）",
    "o": [
     "僅①②③",
     "僅①②④",

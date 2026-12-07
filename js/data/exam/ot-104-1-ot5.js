@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot5'] = {
    "type": "single",
    "q": "關於建構能力（constructional ability）的敘述，下列何者正確？",
    "o": [
-    "仿畫線條（imitation of drawing strokes）的發展睌於仿製火柴棒組成的模形（copy modelswith sticks）",
+    "仿畫線條（imitation of drawing strokes）的發展睌於仿製火柴棒組成的模形（copy models with sticks）",
     "建構能力通常可分為畫（drawing）與記憶任務（memory task）兩種表現",
     "要求畫出現在不存在但之前看過的模型，是一種純知覺任務",
     "頂葉受傷的個案較顳葉受傷者容易出現嚴重的建構能力障礙"
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "在活動團體（activity group）進行一段時間後，治療師常會面臨所謂的團體阻力（groupresistance）。下列何者是處理團體阻力的正確原則？",
+   "q": "在活動團體（activity group）進行一段時間後，治療師常會面臨所謂的團體阻力（group resistance）。下列何者是處理團體阻力的正確原則？",
    "o": [
     "治療師應突顯其本身指導者及矯正者的權威角色（authority figure）",
     "有時治療師可以運用其幽默感來引導團體成員重新聚焦在活動上",
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot5'] = {
    "q": "當想要瞭解孩童寫字的可讀性時，治療師可使用下列何種評估方法？",
    "o": [
     "學校功能評量（School Function Assessment）",
-    "拜瑞布坦尼卡視覺動作整合發展測驗-5（Beery-Buktenica Development Test of VisualMotor Integration-5）",
+    "拜瑞布坦尼卡視覺動作整合發展測驗-5（Beery-Buktenica Development Test of Visual Motor Integration-5）",
     "視知覺發展測驗-2（Development Test of Visual Perception-2）",
     "檢視教室及家中完成的書寫作業"
    ],
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "小梅調整縫衣針要將線穿入針孔時，使用的是下列何種手中操作技巧（in-handmanipulation）？",
+   "q": "小梅調整縫衣針要將線穿入針孔時，使用的是下列何種手中操作技巧（in-hand manipulation）？",
    "o": [
     "手指到手掌轉移（finger-to-palm translation）",
     "手掌到手指轉移（palm-to-finger translation）",
@@ -743,7 +743,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot5'] = {
     "評估整體的發展應使用標準化評估工具，因其能力可和一般孩童作比較",
     "使用效標參照測驗較常模參照測驗適合",
     "除評估其視覺功能外，評估孩童在家庭及學校環境中的參與亦十分重要",
-    "跨專業以遊戲為本位之評估－第二版（Transdisciplinary Play-Based Assessment, 2ndedition）是適合的評估工具"
+    "跨專業以遊戲為本位之評估－第二版（Transdisciplinary Play-Based Assessment, 2nd edition）是適合的評估工具"
    ],
    "a": 0,
    "exp": "✅ (A) 標準化常模工具多半依賴視覺，視障孩童難以與一般孩童公平比較，評估整體發展時不宜單用標準化工具，故A敘述錯誤。\n❌ (B) 效標參照測驗較能反映視障孩童可達成的功能標準，較適合。\n❌ (C) 評估除視覺功能外，亦須了解家庭與學校環境中的參與。\n❌ (D) 跨專業遊戲本位評估第二版（TPBA-2）適合視障孩童。\n📚 出處：小兒職能治療學；視覺障礙孩童之評估原則（效標參照優於常模參照）"
@@ -813,7 +813,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot5'] = {
     "空間視覺化（space visualization）是量測手眼協調及動作控制能力",
     "共包含15項分測驗",
     "兩側動作協調（bilateral motor coordination）是量測雙手與雙腳協調動作之能力",
-    "姿勢性動作運用（postural praxis）是量測對於手及手臂位置與動作的體知覺（somaticperception）"
+    "姿勢性動作運用（postural praxis）是量測對於手及手臂位置與動作的體知覺（somatic perception）"
    ],
    "a": 2,
    "exp": "✅ (C) SIPT中的雙側動作協調分測驗評量雙手與雙腳協調動作之能力，敘述正確。\n❌ (A) 空間視覺化評量視覺空間能力，非手眼協調與動作控制。\n❌ (B) SIPT共包含17項分測驗，非15項。\n❌ (D) 姿勢性動作運用評量姿勢與動作運用能力，而非手及手臂位置體知覺（後者為體知覺分測驗）。\n📚 出處：小兒職能治療學；感覺統合與動作運用測驗（SIPT）分測驗內容"
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "在臨床觀察的雙側整合（bilateral integration）測驗中，下列何者的信度最高（mostreliable）？",
+   "q": "在臨床觀察的雙側整合（bilateral integration）測驗中，下列何者的信度最高（most reliable）？",
    "o": [
     "單足跳（hopping）",
     "跑跳步（skipping）",

@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "教導病人先用卡片練習分類後，讓個案實際做資源分類，相當於何種程度的學習轉移（transferof learning）？",
+   "q": "教導病人先用卡片練習分類後，讓個案實際做資源分類，相當於何種程度的學習轉移（transfer of learning）？",
    "o": [
     "近端（near）轉移",
     "中間（intermediate）轉移",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot4'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "根據艾瑞克生（Erikson）的發展階段青少年早期（13～17歲）發展之核心歷程（centralprocess）為：",
+   "q": "根據艾瑞克生（Erikson）的發展階段青少年早期（13～17歲）發展之核心歷程（central process）為：",
    "o": [
     "模仿（imitation）",
     "教育（education）",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot4'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "陳姓個案接受職業輔導評量，在評量過程中職能治療師選擇傑考氏職前技巧測驗（JacobsPrevocational Skills Assessment），此測驗為具有明確目的、有操作性且可模擬一個或一群真實工作所用到的工具；故此測驗屬於那一類評估工具？",
+   "q": "陳姓個案接受職業輔導評量，在評量過程中職能治療師選擇傑考氏職前技巧測驗（Jacobs Prevocational Skills Assessment），此測驗為具有明確目的、有操作性且可模擬一個或一群真實工作所用到的工具；故此測驗屬於那一類評估工具？",
    "o": [
     "工作樣本",
     "情境評量",

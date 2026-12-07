@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "The government has trained police officers as child car seat ＿＿＿ to check and make sure child car seats aresafely installed.",
+   "q": "The government has trained police officers as child car seat ＿＿＿ to check and make sure child car seats are safely installed.",
    "o": [
     "detectors",
     "inspectors",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "In recent years, this city's quality of life has been enhanced with ＿＿＿ art schools, gourmet restaurants, fine hotelson every block.",
+   "q": "In recent years, this city's quality of life has been enhanced with ＿＿＿ art schools, gourmet restaurants, fine hotels on every block.",
    "o": [
     "renowned",
     "rewarded",
@@ -699,7 +699,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b002'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "What message can we infer from the final sentence, \"We don't just use our smartphones for everything—we relyon them.\"?",
+   "q": "What message can we infer from the final sentence, \"We don't just use our smartphones for everything—we rely on them.\"?",
    "o": [
     "New brands of cellphones will soon be on the markets.",
     "We should not be controlled by cellphones.",

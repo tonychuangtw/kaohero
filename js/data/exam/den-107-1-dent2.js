@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent2'] = {
    "type": "single",
    "q": "有關細菌間相互作用的敘述，下列何者錯誤？",
    "o": [
-    "牙菌斑中之Peptostreptococci和Eubacteria可產生二氧化碳，而促進Capnocytophaga菌與Aggregatibacteractinomycetemcomitans之生長",
+    "牙菌斑中之Peptostreptococci和Eubacteria可產生二氧化碳，而促進Capnocytophaga菌與Aggregatibacter actinomycetemcomitans之生長",
     "放線菌（Actinomyces）能產生乳酸，作為Veillonella 與Neisseria菌的能量來源",
     "Prevotella及Porphyromonas分解代謝牙齦溝液，產生butyrate抑制Treponema生長",
     "Veillonella能合成vitamin K，作為P. gingivalis及P. intermedia之營養物"

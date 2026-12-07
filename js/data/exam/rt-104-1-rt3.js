@@ -870,7 +870,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Puritan Bennett 公司出產兩款呼吸器，可用於呼吸道正壓治療（positive airway pressuretherapy），下列敘述何者正確？①Bennett PR2 是靠電力驅動（electrically powered）②Bennett AP-5 是靠氣體驅動（gas powered） ③Bennett AP-5 擁有內建的壓縮機（compressor）",
+   "q": "Puritan Bennett 公司出產兩款呼吸器，可用於呼吸道正壓治療（positive airway pressure therapy），下列敘述何者正確？①Bennett PR2 是靠電力驅動（electrically powered）②Bennett AP-5 是靠氣體驅動（gas powered） ③Bennett AP-5 擁有內建的壓縮機（compressor）",
    "o": [
     "僅②",
     "僅①②",
@@ -926,7 +926,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種病人不適合進行姿勢引流（postural drainage）？①顱內壓力（intracranialpressure）大於 20 mm Hg ②急性脊椎損傷（acute spinal injury） ③膿胸（empyema）④休克",
+   "q": "下列那一種病人不適合進行姿勢引流（postural drainage）？①顱內壓力（intracranial pressure）大於 20 mm Hg ②急性脊椎損傷（acute spinal injury） ③膿胸（empyema）④休克",
    "o": [
     "僅①③④",
     "僅②③",

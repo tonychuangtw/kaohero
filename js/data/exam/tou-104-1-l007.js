@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Ich bin aufgestanden, weil mich das Gewitter geweckt hat. Sonst ＿＿＿ ich heute am Sonntag sicherlänger geschlafen.",
+   "q": "Ich bin aufgestanden, weil mich das Gewitter geweckt hat. Sonst ＿＿＿ ich heute am Sonntag sicher länger geschlafen.",
    "o": [
     "würde",
     "konnte",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Die meisten Jugendlichen hören gern sehr laute Musik, ＿＿＿ die meisten Eltern wenig Verständnishaben.",
+   "q": "Die meisten Jugendlichen hören gern sehr laute Musik, ＿＿＿ die meisten Eltern wenig Verständnis haben.",
    "o": [
     "woran",
     "wogegen",
@@ -1033,9 +1033,9 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
    "type": "single",
    "q": "Welcher Satz ist richtig?",
    "o": [
-    "Der Titel „Flucht vor Diktatur und Unfreiheit“ bedeutet, dass die Menschen ihre Gedanken frei diktierenkönnen.",
+    "Der Titel „Flucht vor Diktatur und Unfreiheit“ bedeutet, dass die Menschen ihre Gedanken frei diktieren können.",
     "Die Menschen hatten Angst vor Diktatur und Unfreiheit und wollten fliehen.",
-    "Je perfektionierter die Selbstschussanlagen wurden, desto mehr Menschen konnten problemlos in dieFreiheit gelangen.",
+    "Je perfektionierter die Selbstschussanlagen wurden, desto mehr Menschen konnten problemlos in die Freiheit gelangen.",
     "Die Regierung der DDR hat 17 Millionen Ostdeutsche ins Gefängnis gesteckt."
    ],
    "a": 1,
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Wie lange hat die Berliner Mauer die Menschen von der DDR und der Bundesrepublik Deutschlandgetrennt?",
+   "q": "Wie lange hat die Berliner Mauer die Menschen von der DDR und der Bundesrepublik Deutschland getrennt?",
    "o": [
     "Vier Jahre.",
     "54 Jahre.",
@@ -1076,7 +1076,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Wie viele Menschen sind nach offiziellen Angaben bei dem Fluchtversuch vom Osten in den Westengestorben?",
+   "q": "Wie viele Menschen sind nach offiziellen Angaben bei dem Fluchtversuch vom Osten in den Westen gestorben?",
    "o": [
     "191 Menschen.",
     "160 Menschen.",

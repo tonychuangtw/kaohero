@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "根據CLSI M100文件的推薦，下列何種藥物最適合用於disk diffusion測定mecA-mediatedmethicillin-resistant Staphylococcus？",
+   "q": "根據CLSI M100文件的推薦，下列何種藥物最適合用於disk diffusion測定mecA-mediated methicillin-resistant Staphylococcus？",
    "o": [
     "Cefoxitin",
     "Methicillin",

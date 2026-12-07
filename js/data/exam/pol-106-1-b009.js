@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b009'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Jeremy Travis 與 Christopher Stone 所倡議的警察新專業主義（New Professionalism）思維，強調下列何者？①防恐（Anti-terrorism） ②正當合法性（Legitimacy） ③課（當）責（Accountability） ④社群媒體（SocialMedia） ⑤創新（Innovation） ⑥國家凝聚力（National Cohesion）",
+   "q": "Jeremy Travis 與 Christopher Stone 所倡議的警察新專業主義（New Professionalism）思維，強調下列何者？①防恐（Anti-terrorism） ②正當合法性（Legitimacy） ③課（當）責（Accountability） ④社群媒體（Social Media） ⑤創新（Innovation） ⑥國家凝聚力（National Cohesion）",
    "o": [
     "①②④⑥",
     "①③④⑤",

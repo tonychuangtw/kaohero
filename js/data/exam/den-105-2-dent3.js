@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "發現牙齒根尖放射線透射區時，最常用以鑑別診斷齒源性病變（odontogenic lesion）或非齒源性病變（nonodontogeniclesion）的方法為那一項？",
+   "q": "發現牙齒根尖放射線透射區時，最常用以鑑別診斷齒源性病變（odontogenic lesion）或非齒源性病變（nonodontogenic lesion）的方法為那一項？",
    "o": [
     "牙髓活性測試",
     "偏一角度的根尖片",
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "有一組牙本質黏著劑，其中甲劑成分是2-Hydroxyethyl methacrylate（HEMA）、樹脂單體，乙劑成分是磷酸酯（phosphoricester）、水、樹脂單體，下列何者敘述錯誤？",
+   "q": "有一組牙本質黏著劑，其中甲劑成分是2-Hydroxyethyl methacrylate（HEMA）、樹脂單體，乙劑成分是磷酸酯（phosphoric ester）、水、樹脂單體，下列何者敘述錯誤？",
    "o": [
     "這是一組自酸蝕（self-etch）黏著劑",
     "甲劑是黏著劑（adhesive），乙劑是酸蝕處理劑（acidic primer）",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "患者於左側上顎小臼齒近心頰側面處齒頸部有明顯V形窩洞，邊緣尖銳，表面平整，經檢查咬合有離中心咬合接觸（eccentricocclusal contact），其最可能的診斷為何？",
+   "q": "患者於左側上顎小臼齒近心頰側面處齒頸部有明顯V形窩洞，邊緣尖銳，表面平整，經檢查咬合有離中心咬合接觸（eccentric occlusal contact），其最可能的診斷為何？",
    "o": [
     "酸蝕（erosion）",
     "咬耗（attrition）",
@@ -1132,7 +1132,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "前牙美觀區的植牙，為了美觀考量，植體上緣平台面須放置於比鄰牙唇側之牙骨質－牙釉質交界處（cemento-enameljunction），更往根尖向多少毫米（mm）？",
+   "q": "前牙美觀區的植牙，為了美觀考量，植體上緣平台面須放置於比鄰牙唇側之牙骨質－牙釉質交界處（cemento-enamel junction），更往根尖向多少毫米（mm）？",
    "o": [
     "0",
     "1～2",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列有關此三項經調製處方：chloral hydrate elixir，diamorphine linctus及potassium citratemixture之共同點敘述，何項錯誤？",
+   "q": "下列有關此三項經調製處方：chloral hydrate elixir，diamorphine linctus及potassium citrate mixture之共同點敘述，何項錯誤？",
    "o": [
     "使用前需振搖均勻",
     "於冷處乾燥處貯存",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "林小姐對penicillin過敏且長期服用warfarin，今處方為sulfamethoxazole 400 mg/trimethoprim 80mg，每日二次共三天，藥師提供諮詢最適當的溝通模式為何？",
+   "q": "林小姐對penicillin過敏且長期服用warfarin，今處方為sulfamethoxazole 400 mg/trimethoprim 80 mg，每日二次共三天，藥師提供諮詢最適當的溝通模式為何？",
    "o": [
     "請林小姐自行回診間告訴醫師改其他的抗生素",
     "打電話給醫師，請醫師降低warfarin一半的劑量",

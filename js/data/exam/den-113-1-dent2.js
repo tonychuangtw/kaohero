@@ -282,9 +282,9 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "q": "下列配對中，何者不是周邊型與中心型病變之對應疾病（counterpart）？",
    "o": [
     "成人牙齦囊腫（gingival cyst of the adult）與側位牙周囊腫（lateral periodontal cyst）",
-    "周邊型骨化性纖維瘤（peripheral ossifying fibroma）與中心型骨化性纖維瘤（central ossifyingfibroma）",
+    "周邊型骨化性纖維瘤（peripheral ossifying fibroma）與中心型骨化性纖維瘤（central ossifying fibroma）",
     "周邊型造釉細胞瘤（peripheral ameloblastoma）與中心型造釉細胞瘤（central ameloblastoma）",
-    "周邊型巨細胞肉芽腫（peripheral giant cell granuloma）與中心型巨細胞肉芽腫（central giant cellgranuloma）"
+    "周邊型巨細胞肉芽腫（peripheral giant cell granuloma）與中心型巨細胞肉芽腫（central giant cell granuloma）"
    ],
    "a": 1,
    "exp": "✅ (B) 名字雖然只差「周邊」與「中心」，兩者本質卻完全不同：周邊型骨化性纖維瘤是牙齦上因刺激而生的反應性增生（源自牙周韌帶），中心型骨化性纖維瘤則是骨內真正的良性腫瘤，並非同一病變的軟硬組織對應版本。\n❌ (A) 成人牙齦囊腫與側位牙周囊腫的組織學相同，只差在軟組織內或骨內，是標準的對應關係。\n❌ (C) 周邊型與中心型造釉細胞瘤同源於齒源性上皮，僅發生位置不同。\n❌ (D) 兩型巨細胞肉芽腫的組織學表現一致，同樣是對應病變。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Peripheral and central lesions）。"
@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "關於流動性複合樹脂（flowable composite）的敘述，下列何者正確？ 可當作溝隙封劑（fissuresealant） 因聚合收縮小常用於窩洞填補底層 因無機填料粒子較大，抗磨耗性高 因填料比例低，所以黏度低A.僅B.僅C.D.僅",
+   "q": "關於流動性複合樹脂（flowable composite）的敘述，下列何者正確？ 可當作溝隙封劑（fissure sealant） 因聚合收縮小常用於窩洞填補底層 因無機填料粒子較大，抗磨耗性高 因填料比例低，所以黏度低A.僅B.僅C.D.僅",
    "o": [
     "",
     "",
@@ -846,7 +846,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
     "口腔細菌的感染與某些系統性疾病相關，如吸入性肺炎（aspiration pneumonia）",
     "口腔黏膜的破損，可能使口腔細菌進入血液中，導致短暫的全身性菌血症（bacteremia）",
     "造成 infective endocarditis 的口腔細菌包括 Clostridium botulinum，但與口腔的 Streptococcus 無關",
-    "口腔中的正常共生細菌（commensal bacteria），若進入血液循環系統，可能造成 infectiveendocarditis"
+    "口腔中的正常共生細菌（commensal bacteria），若進入血液循環系統，可能造成 infective endocarditis"
    ],
    "a": 2,
    "exp": "✅ (C) 造成感染性心內膜炎最典型的口腔細菌，正是牙菌斑中的「草綠色鏈球菌」；肉毒桿菌是產神經毒素的厭氧芽孢桿菌，與心內膜炎毫無關係，所以這句錯誤。\n❌ (A) 敘述正確：口腔細菌隨分泌物吸入下呼吸道，是吸入性肺炎的重要來源。\n❌ (B) 敘述正確：刷牙、洗牙或拔牙後都可能出現短暫菌血症。\n❌ (D) 敘述正確：口腔的共生菌一旦進入血流並附著在受損的瓣膜上，就可能引發心內膜炎。\n📚 出處：Murray, Medical Microbiology, 9th ed.（Infective endocarditis：viridans streptococci）。"
@@ -1086,7 +1086,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "type": "single",
    "q": "關於紅血球生成素（Erythropoietin, EPO）的敘述，下列何者錯誤？",
    "o": [
-    "epoetin alfa 含有三個 N-linked oligosaccharide chains，而 darbepoetin alfa 含有五個 N-linkedoligosaccharide chains",
+    "epoetin alfa 含有三個 N-linked oligosaccharide chains，而 darbepoetin alfa 含有五個 N-linked oligosaccharide chains",
     "darbepoetin alfa 血中半衰期比 epoetin alfa 長",
     "epoetin alfa 經由靜脈內注射途徑，其半衰期較經由皮下注射途徑長",
     "未受控制的高血壓或對白蛋白和哺乳類細胞衍生物過敏，為使用紅血球生成素的禁忌症"

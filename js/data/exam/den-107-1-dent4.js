@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "一位15歲女學生，其環口放射線影像（panorex）顯示左側下顎小臼齒與大臼齒區域有一個單室性囊狀病灶（unicystic radiolucency），最大徑約4公分而且明顯將同側mandibular canal向下推擠至下顎骨下緣（lowerborder），電腦斷層掃描影像顯示病灶周圍皮質骨膨脹但仍完整無破損。經切片檢查後證實為齒源性囊腫，但其中也有部分囊腫的上皮發生造釉細胞瘤的變化（如下圖所示）。（請依序回答下列2題）1.下列敘述那一項正確？",
+   "q": "一位15歲女學生，其環口放射線影像（panorex）顯示左側下顎小臼齒與大臼齒區域有一個單室性囊狀病灶（unicystic radiolucency），最大徑約4公分而且明顯將同側mandibular canal向下推擠至下顎骨下緣（lower border），電腦斷層掃描影像顯示病灶周圍皮質骨膨脹但仍完整無破損。經切片檢查後證實為齒源性囊腫，但其中也有部分囊腫的上皮發生造釉細胞瘤的變化（如下圖所示）。（請依序回答下列2題）1.下列敘述那一項正確？",
    "o": [
     "Mural unicystic ameloblastoma",
     "Intramural ameloblastoma",

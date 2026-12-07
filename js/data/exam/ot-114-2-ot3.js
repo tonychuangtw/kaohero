@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "依據美國「Healthy People 2030」，下列那些是影響人們健康狀態的重要指標（indicators）？①心理健康（mental health） ②社會因子（social determinants） ③健康服務的取得（access to health services） ④營養、身體活動及肥胖（nutrition, physical activity,and obesity）",
+   "q": "依據美國「Healthy People 2030」，下列那些是影響人們健康狀態的重要指標（indicators）？①心理健康（mental health） ②社會因子（social determinants） ③健康服務的取得（access to health services） ④營養、身體活動及肥胖（nutrition, physical activity, and obesity）",
    "o": [
     "僅①④",
     "僅①②③",
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot3'] = {
    "q": "有關纖維肌痛症（fibromyalgia）的病因、機轉與敘述，下列何者較無相關？",
    "o": [
     "中樞神經系統的異常疼痛傳輸機制",
-    "可能因身心壓力引發下視丘－腦下垂體－腎上腺路徑（hypothalamic-pituitary-adrenalpathway）異常",
+    "可能因身心壓力引發下視丘－腦下垂體－腎上腺路徑（hypothalamic-pituitary-adrenal pathway）異常",
     "屬慢性疼痛症狀",
     "起因於周邊神經髓鞘病變"
    ],
@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot3'] = {
    "o": [
     "骨折初期水腫嚴重時，建議可利用抗重力性的動作（against-gravity movement）來消除水腫",
     "骨折初期至骨癒合期，建議可加強徒手關節鬆動（joint mobilization）活動來避免患肢僵硬的發生",
-    "骨折初期至骨癒合期，建議可給予漸進式阻力性訓練（progressive resistanceexercise program）以減少肌力的流失",
+    "骨折初期至骨癒合期，建議可給予漸進式阻力性訓練（progressive resistance exercise program）以減少肌力的流失",
     "職能治療師以被動移動個案患肢，同時個案主動維持姿勢的等長收縮模式以促進循環及骨癒合"
    ],
    "a": 3,
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot3'] = {
     "末端裝置的打開：好手手動調整開合",
     "肘關節鎖住與開啟：肩胛下壓（depression）與肩關節內收（adduction）同時伸展（extension）",
     "上臂內外旋：肩胛外展（scapular abduction）與肩關節屈曲（shoulder flexion）控制肘旋轉盤達成",
-    "肘關節屈曲：於肘關節解開的情況下，肩胛外展（scapular abduction）與肩關節屈曲（shoulderflexion）"
+    "肘關節屈曲：於肘關節解開的情況下，肩胛外展（scapular abduction）與肩關節屈曲（shoulder flexion）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：雙重操控下，於肘關節解開時以肩胛外展合併肩屈曲牽引纜線產生肘屈曲，故正確。\n❌ (A) 身體動力型義肢的末端裝置開合由纜線控制，並非好手手動調整。\n❌ (B) 肘關節鎖住與解開通常由肩胛前突或肩屈曲控制，敘述的肩下壓合併內收伸展錯誤。\n❌ (C) 上臂內外旋由肩胛外展與肩屈曲控制肘旋轉盤，此與肘屈曲控制混淆。\n📚 出處：身體動力型肘上義肢雙重操控（dual control）纜線控制原理；義肢學"

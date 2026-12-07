@@ -269,7 +269,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下圖顯示一個助聽器在全開（full on）模式下，分別輸入 90 dB SPL 與 60 dB SPL 的各頻率純音所量測到的曲線。根據 ANSI S3.22 的規範，其 OSPL90 的尖峰與 OSPL90 的高頻平均（high frequencyaverage, HFA）依序為多少？",
+   "q": "下圖顯示一個助聽器在全開（full on）模式下，分別輸入 90 dB SPL 與 60 dB SPL 的各頻率純音所量測到的曲線。根據 ANSI S3.22 的規範，其 OSPL90 的尖峰與 OSPL90 的高頻平均（high frequency average, HFA）依序為多少？",
    "o": [
     "119 dB SPL；114 dB SPL",
     "85 dB SPL；97 dB SPL",

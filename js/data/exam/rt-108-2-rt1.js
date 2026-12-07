@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列有關肺泡壓（alveolar pressure, PA）、肺回彈壓（lung elastic recoil pressure, Pel）與肋膜壓（pleuralpressure, Ppl）間的關係，何者正確？",
+   "q": "下列有關肺泡壓（alveolar pressure, PA）、肺回彈壓（lung elastic recoil pressure, Pel）與肋膜壓（pleural pressure, Ppl）間的關係，何者正確？",
    "o": [
     "Pel＝PA＋Ppl",
     "PA＝Pel＋Ppl",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "病人肺動脈導管測量之平均肺動脈壓14 mm Hg、肺微血管楔壓（pulmonary capillary wedge pressure）8 mmHg、心輸出量5 L/min、中心靜脈壓2 mm Hg，肺循環阻力為多少mm Hg/L/min？",
+   "q": "病人肺動脈導管測量之平均肺動脈壓14 mm Hg、肺微血管楔壓（pulmonary capillary wedge pressure）8 mm Hg、心輸出量5 L/min、中心靜脈壓2 mm Hg，肺循環阻力為多少mm Hg/L/min？",
    "o": [
     "1.2",
     "2.4",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列有關肺泡－動脈氧壓差（alveolar arterial oxygen tension gradient，P(A-a)O₂）的敘述，何者正確？①肺泡中氧分壓是由氧分率（FiO₂）、二氧化碳分壓（PaCO₂）及組織二氧化碳與氧交換率（respiratory exchangeratio, R）決定 ②當P(A-a)O₂越低時，代表肺泡交換效益越差 ③在不同的氧分率（FiO₂）下，P(A-a)O₂也不會有固定的正常值",
+   "q": "下列有關肺泡－動脈氧壓差（alveolar arterial oxygen tension gradient，P(A-a)O₂）的敘述，何者正確？①肺泡中氧分壓是由氧分率（FiO₂）、二氧化碳分壓（PaCO₂）及組織二氧化碳與氧交換率（respiratory exchange ratio, R）決定 ②當P(A-a)O₂越低時，代表肺泡交換效益越差 ③在不同的氧分率（FiO₂）下，P(A-a)O₂也不會有固定的正常值",
    "o": [
     "僅①②",
     "僅①③",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "病人以肺動脈導管測量肺動脈收縮壓＝40 mm Hg、舒張壓＝25 mm Hg、肺微血管楔壓（pulmonary capillarywedge pressure, PCWP）＝10 mm Hg，下列敘述何者正確？",
+   "q": "病人以肺動脈導管測量肺動脈收縮壓＝40 mm Hg、舒張壓＝25 mm Hg、肺微血管楔壓（pulmonary capillary wedge pressure, PCWP）＝10 mm Hg，下列敘述何者正確？",
    "o": [
     "肺循環阻力未顯著增加",
     "左心室收縮功能不佳是此病人肺動脈高壓的主因",

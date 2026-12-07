@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['gao-108-1-g002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "When you read this introductory chapter, list the points you have identified as especially _____ to yourorganization and keep them in mind.",
+   "q": "When you read this introductory chapter, list the points you have identified as especially _____ to your organization and keep them in mind.",
    "o": [
     "relevant",
     "incompetent",
@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['gao-108-1-g002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "We may easily _____ salespeople who approach us on the street, but we often surrender without knowing it tothe ultimate salesman: mass media.",
+   "q": "We may easily _____ salespeople who approach us on the street, but we often surrender without knowing it to the ultimate salesman: mass media.",
    "o": [
     "rebound",
     "reject",
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['gao-108-1-g002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The _____ factor that contributes to having so many immigrants move into this country is mainly abouteconomic reasons.",
+   "q": "The _____ factor that contributes to having so many immigrants move into this country is mainly about economic reasons.",
    "o": [
     "risk",
     "push",
@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['gao-108-1-g002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Malaria was believed to be on the verge of _____ when people thought that the introduction of insecticidessignaled the end of the malaria-carrying mosquito.",
+   "q": "Malaria was believed to be on the verge of _____ when people thought that the introduction of insecticides signaled the end of the malaria-carrying mosquito.",
    "o": [
     "persuasion",
     "eradication",
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['gao-108-1-g002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Lured by false promises of a good job, a stable conflict-free environment or even a loving romantic relationship,victims of human _____ are then pushed into forced labor or sexual exploitation.",
+   "q": "Lured by false promises of a good job, a stable conflict-free environment or even a loving romantic relationship, victims of human _____ are then pushed into forced labor or sexual exploitation.",
    "o": [
     "trafficking",
     "slavery",

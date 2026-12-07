@@ -271,9 +271,9 @@ window.APP_EXAM_PAPERS['pol-113-1-b010'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "加拿大犯罪學家 Pat Brantingham 及 Paul Brantingham 提出的「犯罪型態理論」（Crime PatternTheory），是犯罪預防的重要理論之一。下列有關犯罪型態理論的敘述，何者正確？",
+   "q": "加拿大犯罪學家 Pat Brantingham 及 Paul Brantingham 提出的「犯罪型態理論」（Crime Pattern Theory），是犯罪預防的重要理論之一。下列有關犯罪型態理論的敘述，何者正確？",
    "o": [
-    "本理論係結合理性選擇理論（Rational Choice Theory）與生活方式暴露理論（Lifestyle ExposureTheory），對於犯罪發生的地點具有預測及解釋力",
+    "本理論係結合理性選擇理論（Rational Choice Theory）與生活方式暴露理論（Lifestyle Exposure Theory），對於犯罪發生的地點具有預測及解釋力",
     "本理論主要探究犯罪者與其所處的物理、社會環境之間，影響犯罪者選擇標的互動關係",
     "這兩位學者建構出一個由犯罪者居住地點、工作地點、遊蕩地點所組成的三角圖，說明犯罪者會在這三個點的周遭及三條路徑旁，尋找或是發現犯罪機會",
     "本理論認為，標的物是否被潛在犯罪者發現或注意，主要是受到潛在犯罪者的個人特質與理性選擇所影響"

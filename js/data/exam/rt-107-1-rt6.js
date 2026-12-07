@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "氣喘急性發作（acute asthma attack），病情惡化，動脈血氣體分析狀況如下表，何者最危急？血氧分析狀況 PaO₂ PaCO₂ pHI normal decreased increasedII decreased decreased increasedIII decreased normal normal",
+   "q": "氣喘急性發作（acute asthma attack），病情惡化，動脈血氣體分析狀況如下表，何者最危急？血氧分析狀況 PaO₂ PaCO₂ pHI normal decreased increased II decreased decreased increased III decreased normal normal",
    "o": [
     "I",
     "II",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "type": "single",
    "q": "關於潛伏結核感染，下列敘述何者錯誤？",
    "o": [
-    "診斷的主要工具為皮膚結核菌素試驗（tuberculin skin test）或丙型干擾素血液測驗（interferon-γ releaseassays，IGRA）",
+    "診斷的主要工具為皮膚結核菌素試驗（tuberculin skin test）或丙型干擾素血液測驗（interferon-γ release assays，IGRA）",
     "若胸部X光檢查發現肺部僅具輕微活動性肺結核病灶，應接受潛伏結核感染的治療",
     "若被診斷為潛伏結核感染，可接受9個月的每日isoniazid治療",
     "若被診斷為潛伏結核感染，可接受3個月、共12個劑量的每星期一次isoniazid及rifapentine合併治療"
@@ -913,7 +913,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
     "為重度睡眠呼吸中止症，安排Auto-CPAP以決定適當治療壓力",
     "疑似有換氣低下狀況，安排晨間動脈氣體檢查以及經皮二氧化碳測試之CPAP調整測試，以決定適當治療壓力",
     "病人明顯有持續性低血氧，懷疑慢性阻塞性肺病引發，須安排肺功能檢查；另亦須肺部高解析度電腦斷層檢查（HRCT），以釐清是否有肺間質病變",
-    "屬於複雜性睡眠呼吸中止症（complex sleep apnea），CPAP與BiPAP效果不佳，宜安排ASV（adaptiveservo ventilation）調整測試"
+    "屬於複雜性睡眠呼吸中止症（complex sleep apnea），CPAP與BiPAP效果不佳，宜安排ASV（adaptive servo ventilation）調整測試"
    ],
    "a": 1,
    "fig": "img/q/107020_313_66_65.webp",

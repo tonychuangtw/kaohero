@@ -51,7 +51,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent3'] = {
    "o": [
     "初期根管感染多為革蘭氏陰性菌（gram-negative bacteria）",
     "次氯酸鈉對革蘭氏陽性菌（gram-positive bacteria）比革蘭氏陰性菌（gram-negative bacteria）有更佳的殺菌效果",
-    "Enterococcus faecalis 是屬於兼性厭氧革蘭氏陽性菌（facultative anaerobic gram-positivebacteria）",
+    "Enterococcus faecalis 是屬於兼性厭氧革蘭氏陽性菌（facultative anaerobic gram-positive bacteria）",
     "唾液的一些成分可進到根管裡變成微生物的營養來源"
    ],
    "a": 1,
@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent3'] = {
    "type": "single",
    "q": "病人例行口腔檢查發現上顎左側第一大臼齒咬合面與遠心側有深部齲齒（deep caries），X 光片如圖所示，於探測時齲齒已深入牙髓腔。病人無自發性疼痛、冰與熱刺激皆有反應、無咬痛、敲診與觸診正常。針對上顎左側第一大臼齒的診斷何者正確？",
    "o": [
-    "牙髓診斷：可逆性牙髓炎（reversible pulpitis）；牙根尖周圍診斷：正常根尖組織（normal apicaltissue）",
+    "牙髓診斷：可逆性牙髓炎（reversible pulpitis）；牙根尖周圍診斷：正常根尖組織（normal apical tissue）",
     "牙髓診斷：無症狀型不可逆性牙髓炎（asymptomatic irreversible pulpitis）；牙根尖周圍診斷：正常根尖組織（normal apical tissue）",
     "牙髓診斷：無症狀型不可逆性牙髓炎（asymptomatic irreversible pulpitis）；牙根尖周圍診斷：無症狀型根尖周圍炎（asymptomatic apical periodontitis）",
     "牙髓診斷：有症狀型不可逆性牙髓炎（symptomatic irreversible pulpitis）；牙根尖周圍診斷：無症狀型根尖周圍炎（asymptomatic apical periodontitis）"
@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "執行失活齒內漂白（internal bleaching），進行下列何種處理會增加牙根外吸收（external rootresorption）風險？①強光照射 ②加熱處理 ③使用 30%過氧化氫（hydrogen peroxide） ④使用 10%碳醯胺過氧化物（carbamide peroxide）",
+   "q": "執行失活齒內漂白（internal bleaching），進行下列何種處理會增加牙根外吸收（external root resorption）風險？①強光照射 ②加熱處理 ③使用 30%過氧化氫（hydrogen peroxide） ④使用 10%碳醯胺過氧化物（carbamide peroxide）",
    "o": [
     "①②③",
     "僅①②",

@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Regardez ! Sur votre droite, vous avez le ＿＿＿ , qui est le plus grand château du Pays de la Loire, construitpar le Roi ＿＿＿ .",
+   "q": "Regardez ! Sur votre droite, vous avez le ＿＿＿ , qui est le plus grand château du Pays de la Loire, construit par le Roi ＿＿＿ .",
    "o": [
     "Château Blois/Louis XIV",
     "Château Chambord/Louis XIV",

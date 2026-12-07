@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['vet-114-2-vet4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "一隻 12 歲馬爾濟斯犬經由心臟聽診發現第四級收縮期心雜音，且聽診雜音最大強度位置（point of maximalintensity, PMI）在左側心基部（left base）。依據以上結果應診斷為下列那種心臟病？",
+   "q": "一隻 12 歲馬爾濟斯犬經由心臟聽診發現第四級收縮期心雜音，且聽診雜音最大強度位置（point of maximal intensity, PMI）在左側心基部（left base）。依據以上結果應診斷為下列那種心臟病？",
    "o": [
     "二尖瓣逆流（mitral regurgitation）",
     "三尖瓣逆流（tricuspid regurgitation）",
@@ -772,7 +772,7 @@ window.APP_EXAM_PAPERS['vet-114-2-vet4'] = {
     "好發於早期絕育且肥胖的母貓",
     "好發於 2 歲左右",
     "雙側好發，但不一定同時發生",
-    "拍攝髖關節延展腹背照（extended hip ventrodorsal radiograph）及彎曲蛙腿照（flexed radiograph,frog-leg）有助於診斷此疾病"
+    "拍攝髖關節延展腹背照（extended hip ventrodorsal radiograph）及彎曲蛙腿照（flexed radiograph, frog-leg）有助於診斷此疾病"
    ],
    "a": 0,
    "exp": "✅ (A) 典型病例是年輕、已去勢且過重的公貓。生長板延遲閉合與負重增加，可使股骨頭骨骺在沒有明顯外傷下滑脫。\n❌ (B) 約 2 歲仍可發病，與患貓的生長板延遲閉合相符。\n❌ (C) 兩側都可能受累，對側有時在首側發病後才出現病變。\n❌ (D) 伸展腹背照與蛙腿位可互補，有助發現生長板分離及股骨頭移位。\n📚 出處：貓骨科－自發性股骨頭生長板骨折。"
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['vet-114-2-vet4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列何種內泌素，可促使睪丸的賽托利細胞（Sertoli cell）分泌雄性素結合蛋白（androgen bindingprotein）？",
+   "q": "下列何種內泌素，可促使睪丸的賽托利細胞（Sertoli cell）分泌雄性素結合蛋白（androgen binding protein）？",
    "o": [
     "腎上腺皮質刺激素（ACTH）",
     "濾泡刺激素（FSH）",

@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "治療師考量個案家庭環境與文化因素，提供兒童適當的玩具，屬於下列何種職能治療合法工具（legitimatetool）的應用原則？",
+   "q": "治療師考量個案家庭環境與文化因素，提供兒童適當的玩具，屬於下列何種職能治療合法工具（legitimate tool）的應用原則？",
    "o": [
     "意識的運用自我（conscious use of self）",
     "有目的的活動（purposeful activities）",

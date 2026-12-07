@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Les voyageurs sont tous tenus de présenter un ＿＿＿ , avant d’être autorisés à embarquer sur leurvol pour Taïwan.",
+   "q": "Les voyageurs sont tous tenus de présenter un ＿＿＿ , avant d’être autorisés à embarquer sur leur vol pour Taïwan.",
    "o": [
     "certificat de résultat négatif du test COVID-19",
     "certificat de résultat positif du test COVID-19",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Tous les voyageurs arrivant à Taïwan, quelle que soit leur nationalité, doivent effectuer unequarantaine stricte ＿＿＿ la durée est généralement de 14 jours.",
+   "q": "Tous les voyageurs arrivant à Taïwan, quelle que soit leur nationalité, doivent effectuer une quarantaine stricte ＿＿＿ la durée est généralement de 14 jours.",
    "o": [
     "dont",
     "dans",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "– Oh, mon portable doit être rechargé bientôt, mais j’ai laissé la batterie externe à l’hôtel. – Je peuxvous prêter ＿＿＿ si vous voulez.",
+   "q": "– Oh, mon portable doit être rechargé bientôt, mais j’ai laissé la batterie externe à l’hôtel. – Je peux vous prêter ＿＿＿ si vous voulez.",
    "o": [
     "ma mienne",
     "la mienne",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Choisissez des ＿＿＿ vous protégeant des rayons ultra-violets, du vent et de la poussière lorsquevous êtes en vélo.",
+   "q": "Choisissez des ＿＿＿ vous protégeant des rayons ultra-violets, du vent et de la poussière lorsque vous êtes en vélo.",
    "o": [
     "lunettes",
     "collier",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Chaque ville a un marché nocturne attirant aussi bien les touristes que les Taïwanais. Onpeut ＿＿＿ manger et faire ses courses jusqu’à l’aube.",
+   "q": "Chaque ville a un marché nocturne attirant aussi bien les touristes que les Taïwanais. On peut ＿＿＿ manger et faire ses courses jusqu’à l’aube.",
    "o": [
     "en",
     "le",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Excusez-moi, monsieur, y a-t-il un ascenseur ici ? Mon père se déplace en ＿＿＿ alors il ne peutpas prendre les escalators.",
+   "q": "Excusez-moi, monsieur, y a-t-il un ascenseur ici ? Mon père se déplace en ＿＿＿ alors il ne peut pas prendre les escalators.",
    "o": [
     "fauteuil roulant",
     "chaise ambulante",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Le Guide Michelin intègre les adresses de Taichung pour la première fois. Dans l’édition 2020, cesont 4 nouveaux restaurants étoilés à Taipei et 4 nouvelles adresses récompensées à Taichung. Ladernière édition Michelin illustre de nouveau la richesse ＿＿＿ de Taïwan.",
+   "q": "Le Guide Michelin intègre les adresses de Taichung pour la première fois. Dans l’édition 2020, ce sont 4 nouveaux restaurants étoilés à Taipei et 4 nouvelles adresses récompensées à Taichung. La dernière édition Michelin illustre de nouveau la richesse ＿＿＿ de Taïwan.",
    "o": [
     "culinaire",
     "culturel",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Malgré le dynamisme de la ville dans le domaine de l’art moderne par la présence de ses jeunesdesigners, la plus ancienne ville du pays et ancienne capitale de Taïwan, sur la côte sud de l’île, estun lieu où le passé est encore très présent. De quelle ville s’agit-il ?",
+   "q": "Malgré le dynamisme de la ville dans le domaine de l’art moderne par la présence de ses jeunes designers, la plus ancienne ville du pays et ancienne capitale de Taïwan, sur la côte sud de l’île, est un lieu où le passé est encore très présent. De quelle ville s’agit-il ?",
    "o": [
     "Taipei",
     "Taichung",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Cette petite ville romantique, autrefois ville des chercheurs d’or, avec ses charmantes échoppes dethé, se situe sur la côte Nord-Est de Taïwan. Les sentiers de randonnée des montagnes environnantessont bien accessibles et offrent un panorama fantastique sur les alentours. De quelle ville s’agit-il ?",
+   "q": "Cette petite ville romantique, autrefois ville des chercheurs d’or, avec ses charmantes échoppes de thé, se situe sur la côte Nord-Est de Taïwan. Les sentiers de randonnée des montagnes environnantes sont bien accessibles et offrent un panorama fantastique sur les alentours. De quelle ville s’agit-il ?",
    "o": [
     "Jiufen",
     "Daxi",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "À Taïwan, dans les boutiques, les petits magasins et sur les marchés nocturnes, lesquels n’acceptentgénéralement que les paiements en espèce, les prix sont souvent ＿＿＿ dans les grands magasins.",
+   "q": "À Taïwan, dans les boutiques, les petits magasins et sur les marchés nocturnes, lesquels n’acceptent généralement que les paiements en espèce, les prix sont souvent ＿＿＿ dans les grands magasins.",
    "o": [
     "plus importants que",
     "moins intéressants que",
@@ -1136,7 +1136,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "type": "single",
    "q": "Lequel des énoncés suivants n’est pas correct selon le texte ?",
    "o": [
-    "L’Association taïwanaise de thérapie forestière co-organise ce programme d’immersion dans lanature.",
+    "L’Association taïwanaise de thérapie forestière co-organise ce programme d’immersion dans la nature.",
     "Ce programme se déroule sur deux jours et une nuit.",
     "Le prix de participation au programme est de 3500 dollars taïwanais par personne.",
     "Vingt places gratuites sont offertes et peuvent être réservées en ligne."

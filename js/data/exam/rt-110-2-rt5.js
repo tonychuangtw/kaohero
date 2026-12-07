@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt5'] = {
     "增生期（proliferative phase）在肺部傷害後第2天開始",
     "增生期（proliferative phase）時，肺部組織中的炎症反應已近消失",
     "纖維化（fibrosis）會造成肺泡阻塞，喪失肺部功能單位（functional lung unit）",
-    "滲出期（exudative phase）屬於最初期的變化，在肺泡可以見到第二型肺泡細胞增生（alveolar type II cellproliferation）"
+    "滲出期（exudative phase）屬於最初期的變化，在肺泡可以見到第二型肺泡細胞增生（alveolar type II cell proliferation）"
    ],
    "a": 2,
    "exp": "✅ (C) 纖維化可使肺泡腔閉塞、肺泡壁增厚，減少可參與氣體交換的肺單位。\n❌ (A) 各期可重疊，增生修復通常在第一週後段漸趨明顯，沒有固定從第 2 天開始的分界。\n❌ (B) 增生期的組織修復可與發炎並存。\n❌ (D) 滲出期的典型所見是肺泡水腫與透明膜，第二型肺泡細胞增生是修復期的特徵。\n📚 出處：[瀰漫性肺泡損傷的組織病理分期](https://pubmed.ncbi.nlm.nih.gov/24429204/)"
@@ -419,9 +419,9 @@ window.APP_EXAM_PAPERS['rt-110-2-rt5'] = {
    "type": "single",
    "q": "有關敗血症患者產生靜脈血栓的預防，下列敘述何者最不適當？",
    "o": [
-    "如果沒有血小板低下及嚴重凝血病變，可以給予low dose unfractionated heparin（UFH）或 low-molecularweight heparin（LMWH）",
+    "如果沒有血小板低下及嚴重凝血病變，可以給予low dose unfractionated heparin（UFH）或 low-molecular weight heparin（LMWH）",
     "如果有血小板低下或嚴重凝血病變，可以給予壓力襪",
-    "如果病人有高度風險有深層靜脈栓塞，low dose unfractionated heparin（UFH）比 low-molecular weightheparin（LMWH）要好",
+    "如果病人有高度風險有深層靜脈栓塞，low dose unfractionated heparin（UFH）比 low-molecular weight heparin（LMWH）要好",
     "有深層靜脈栓塞病史、創傷、接受骨科手術的病人，有高度風險產生深層靜脈栓塞"
    ],
    "a": 2,
@@ -431,7 +431,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "65歲女性病患（體重60公斤）因尿路感染導致敗血性休克，目前已接受廣效型抗生素治療，血壓為74/43 mmHg，中心靜脈壓為5 cm H₂O，前4小時尿量為72毫升，下列何者是治療的最優先步驟？",
+   "q": "65歲女性病患（體重60公斤）因尿路感染導致敗血性休克，目前已接受廣效型抗生素治療，血壓為74/43 mm Hg，中心靜脈壓為5 cm H₂O，前4小時尿量為72毫升，下列何者是治療的最優先步驟？",
    "o": [
     "給予升壓劑，以提升平均動脈壓至高於65 mm Hg",
     "給予靜脈輸液，以提升中心靜脈壓為高於8 cm H₂O",

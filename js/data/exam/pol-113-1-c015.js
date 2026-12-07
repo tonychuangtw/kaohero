@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c015'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Under the Ocean Affairs Council are three ＿＿＿ agencies: the Coast Guard Administration, the OceanConservation Administration, and the National Academy of Marine Research.",
+   "q": "Under the Ocean Affairs Council are three ＿＿＿ agencies: the Coast Guard Administration, the Ocean Conservation Administration, and the National Academy of Marine Research.",
    "o": [
     "substitute",
     "subordinate",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c015'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "According to Article 5 of The Police Personnel Regulations, police officers are divided into superintendents,inspectors, and ＿＿＿ .",
+   "q": "According to Article 5 of The Police Personnel Regulations, police officers are divided into superintendents, inspectors, and ＿＿＿ .",
    "o": [
     "surveys",
     "surgeries",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A woman may only be searched by a female member of the Coast Guard. However, if no such a female memberis available, the entire ＿＿＿ of the body search shall be video recorded as evidence.",
+   "q": "A woman may only be searched by a female member of the Coast Guard. However, if no such a female member is available, the entire ＿＿＿ of the body search shall be video recorded as evidence.",
    "o": [
     "problems",
     "pollution",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "The right of hot pursuit ＿＿＿ as soon as the ship pursued enters the territorial sea of its own State or of a thirdState.",
+   "q": "The right of hot pursuit ＿＿＿ as soon as the ship pursued enters the territorial sea of its own State or of a third State.",
    "o": [
     "proceeds",
     "ceases",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Distress flares signal that you are in trouble and provide an exact location for searching vessels. The use of themindicates that there is grave and ＿＿＿ danger to life or a vessel.",
+   "q": "Distress flares signal that you are in trouble and provide an exact location for searching vessels. The use of them indicates that there is grave and ＿＿＿ danger to life or a vessel.",
    "o": [
     "commemorative",
     "delegated",
@@ -699,7 +699,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c015'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following is a clue for TCGA to find out that the drug did not come from the traditional GoldenTriangle region?",
+   "q": "Which of the following is a clue for TCGA to find out that the drug did not come from the traditional Golden Triangle region?",
    "o": [
     "The suspects’ appearance and accent",
     "The suspects’ communication and the drug packing materials",

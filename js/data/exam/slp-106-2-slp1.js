@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下 列 要 發 出 ① 有 聲 擦 音 ② 母 音 ③ 有 聲 塞 音 ， 所 需 要 的 跨 聲 門 壓 差 （ transglottal pressuredifferential），其大小排序何者正確？",
+   "q": "下 列 要 發 出 ① 有 聲 擦 音 ② 母 音 ③ 有 聲 塞 音 ， 所 需 要 的 跨 聲 門 壓 差 （ transglottal pressure differential），其大小排序何者正確？",
    "o": [
     "①>③>②",
     "②>③>①",
@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "俯視喉部橫狀面（transverse plane），下列解剖構造由外而內之順序是何者？①環狀軟骨（cricoidcartilage） ②甲狀軟骨（thyroid cartilage） ③甲杓肌（thyroarytenoid muscle） ④聲韌帶（vocalligament） ⑤聲門（glottis）",
+   "q": "俯視喉部橫狀面（transverse plane），下列解剖構造由外而內之順序是何者？①環狀軟骨（cricoid cartilage） ②甲狀軟骨（thyroid cartilage） ③甲杓肌（thyroarytenoid muscle） ④聲韌帶（vocal ligament） ⑤聲門（glottis）",
    "o": [
     "①②③④⑤",
     "①②④③⑤",

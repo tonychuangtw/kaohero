@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Khu thắng cảnh nào dưới đây có nhiệt độ trong ngày chênh lệch lớn nhất vào mùa hè, để chú ý nhắckhách du lịch mang theo áo ấm.",
+   "q": "Khu thắng cảnh nào dưới đây có nhiệt độ trong ngày chênh lệch lớn nhất vào mùa hè, để chú ý nhắc khách du lịch mang theo áo ấm.",
    "o": [
     "Công viên quốc gia Kenting",
     "Khu vui chơi trong rừng vườn quốc gia núi Alishan",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Vào mùa đông ở Đài Loan, cũng là mùa ngâm suối nước nóng. Cục du lịch thuộc Bộ giao thông ĐàiLoan sẽ tổ chức hoạt động lễ hội “Suối nóng - Ẩm thực” ở",
+   "q": "Vào mùa đông ở Đài Loan, cũng là mùa ngâm suối nước nóng. Cục du lịch thuộc Bộ giao thông Đài Loan sẽ tổ chức hoạt động lễ hội “Suối nóng - Ẩm thực” ở",
    "o": [
     "10 khu suối nước nóng",
     "17 khu suối nước nóng",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Thời nhà Thanh, người Hán từ nhiều nơi khác nhau ở phía Nam Trung Quốc di cư đến Đài Loan.Do vậy, các vị thần linh mà họ thờ là không giống nhau. Nhưng có vị thần mà tất cả người Hán dicư đều thờ, đó là vị thần nào?",
+   "q": "Thời nhà Thanh, người Hán từ nhiều nơi khác nhau ở phía Nam Trung Quốc di cư đến Đài Loan. Do vậy, các vị thần linh mà họ thờ là không giống nhau. Nhưng có vị thần mà tất cả người Hán di cư đều thờ, đó là vị thần nào?",
    "o": [
     "Ma Tổ",
     "Bảo Sinh Đại đế",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Hiện nay, việc …………. đến Đài Loan rất ………….. bởi có rất nhiều các chuyến bay thẳng từthành phố Hồ Chí Minh và Hà Nội qua Đài Loan.",
+   "q": "Hiện nay, việc …………. đến Đài Loan rất ………….. bởi có rất nhiều các chuyến bay thẳng từ thành phố Hồ Chí Minh và Hà Nội qua Đài Loan.",
    "o": [
     "di cư … bất tiện",
     "di chuyển … không tiện",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Người Việt Nam hiện có visa còn hạn hoặc hết hạn trong vòng 10 năm của các nước Mỹ, Canada,Anh, Hàn Quốc, EU Schengen thì có thể được xem xét miễn Visa nhập cảnh vào Đài Loan trongthời gian",
+   "q": "Người Việt Nam hiện có visa còn hạn hoặc hết hạn trong vòng 10 năm của các nước Mỹ, Canada, Anh, Hàn Quốc, EU Schengen thì có thể được xem xét miễn Visa nhập cảnh vào Đài Loan trong thời gian",
    "o": [
     "28 ngày",
     "14 ngày",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "…………. bờ biển phía đông của Đài Loan, Taroko ………….. 7 công viên quốc gia của ĐàiLoan.",
+   "q": "…………. bờ biển phía đông của Đài Loan, Taroko ………….. 7 công viên quốc gia của Đài Loan.",
    "o": [
     "Nhìn dọc theo …… là ……",
     "Đứng dọc theo …… là một trong ……",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Xin hỏi quầy làm thủ tục đi Đài Loan ở đâu, chị nhỉ? Tôi đi lên đi xuống mấy vòng rồi mà không tàinào tìm ra.",
+   "q": "Xin hỏi quầy làm thủ tục đi Đài Loan ở đâu, chị nhỉ? Tôi đi lên đi xuống mấy vòng rồi mà không tài nào tìm ra.",
    "o": [
     "Ngoài bến xe.",
     "Trong căng tin nhà hàng.",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Làm thủ tục lên máy bay đi trong nước cần những loại giấy tờ gì, cô nhỉ? Tôi loay hoay tìm mãi màkhông biết gồm những loại giấy tờ nào.",
+   "q": "Làm thủ tục lên máy bay đi trong nước cần những loại giấy tờ gì, cô nhỉ? Tôi loay hoay tìm mãi mà không biết gồm những loại giấy tờ nào.",
    "o": [
     "Giấy tờ tùy thân",
     "Căn cước công dân/ Chứng minh nhân dân, vé máy bay",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Cô có thể giúp tôi để hành lí xách tay này lên giá để đồ không? Vì tay tôi bị thương nên không xáchđược đồ nặng, mong cô thông cảm.",
+   "q": "Cô có thể giúp tôi để hành lí xách tay này lên giá để đồ không? Vì tay tôi bị thương nên không xách được đồ nặng, mong cô thông cảm.",
    "o": [
     "Bà ấy nhờ anh tiếp viên bỏ đồ hành lí lên giá để đồ.",
     "Bà ấy nhờ cô tiếp viên chỉ chỗ ngồi.",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Em đã nhận đủ 02 kiện ………kí gửi 30 kg trên chuyến bay VNH783 ……… anh ạ. Nên kịp thờigian để ………. chuyến bay sang Úc.",
+   "q": "Em đã nhận đủ 02 kiện ………kí gửi 30 kg trên chuyến bay VNH783 ……… anh ạ. Nên kịp thời gian để ………. chuyến bay sang Úc.",
    "o": [
     "thùng…….máy bay…………chuyền",
     "bao…….lần này………..chuyện",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Gần đây thị trường giá cả không ổn định nhưng……. Đài tệ hôm nay là 800 VNĐ, vẫn cao hơn sovới đô la.",
+   "q": "Gần đây thị trường giá cả không ổn định nhưng……. Đài tệ hôm nay là 800 VNĐ, vẫn cao hơn so với đô la.",
    "o": [
     "tỉ số",
     "tỉ giá",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Tòa tháp 101 ở Đài Bắc được thiết kế ……….. tích hợp các yếu tố truyền thống và hiện đại của kiếntrúc châu Á,……….. thiết kế cơ bản ……….. cảm hứng từ hình ảnh của một thân tre vươn cao lênkhông trung. Tòa nhà hiện là cấu trúc cao thứ chín trên thế giới.",
+   "q": "Tòa tháp 101 ở Đài Bắc được thiết kế ……….. tích hợp các yếu tố truyền thống và hiện đại của kiến trúc châu Á,……….. thiết kế cơ bản ……….. cảm hứng từ hình ảnh của một thân tre vươn cao lên không trung. Tòa nhà hiện là cấu trúc cao thứ chín trên thế giới.",
    "o": [
     "phương thức ..... cùng ....có",
     "cách……với…… có",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Trong những tháng ……, người dân Đài Loan thường ăn…… loại thực phẩm mà trong y học cổtruyền được ……với những đặc tính làm ấm của chúng.",
+   "q": "Trong những tháng ……, người dân Đài Loan thường ăn…… loại thực phẩm mà trong y học cổ truyền được ……với những đặc tính làm ấm của chúng.",
    "o": [
     "mùa đông……một số……biết đến",
     "mùa thu……một số……hiểu đến",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Đến thăm Cố Cung, một điểm du lịch ở Đài Loan mà tôi rất thích, vì ở đây………. có phong cảnhđẹp,………. có cơ hội xem những cổ vật đã có từ hàng nghìn năm trước.",
+   "q": "Đến thăm Cố Cung, một điểm du lịch ở Đài Loan mà tôi rất thích, vì ở đây………. có phong cảnh đẹp,………. có cơ hội xem những cổ vật đã có từ hàng nghìn năm trước.",
    "o": [
     "vì thế….. cho nên",
     "do vậy ……mà",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "…………. tập quán truyền thống và văn hóa ẩm thực phong phú của Đài Loan đã thu hút khách dulịch đến nơi đây.",
+   "q": "…………. tập quán truyền thống và văn hóa ẩm thực phong phú của Đài Loan đã thu hút khách du lịch đến nơi đây.",
    "o": [
     "Phong cách",
     "Phong cảnh",
@@ -890,9 +890,9 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "q": "Hãy chọn câu đúng sau đây:",
    "o": [
     "Du lịch đi tôi lần này thương mại lớn Đài Bắc mua sắm đủ thứ như: túi xách, giày da, quần áo…",
-    "Đi du lịch lần này, tôi vào trung tâm thương mại lớn ở Đài Bắc mua sắm nhiều thứ như: túi xách,giày da, quần áo…",
-    "Đi du lịch trung tâm lần này tôi vào thương mại lớn ở Đài Bắc mua bán nhiều thứ như: túi xách,giày da, quần áo…",
-    "Đi du lịch lần này tôi vào trung tâm lớn ở Đài Bắc mua rất nhiều thứ như: túi xách, giày da, quầnáo…"
+    "Đi du lịch lần này, tôi vào trung tâm thương mại lớn ở Đài Bắc mua sắm nhiều thứ như: túi xách, giày da, quần áo…",
+    "Đi du lịch trung tâm lần này tôi vào thương mại lớn ở Đài Bắc mua bán nhiều thứ như: túi xách, giày da, quần áo…",
+    "Đi du lịch lần này tôi vào trung tâm lớn ở Đài Bắc mua rất nhiều thứ như: túi xách, giày da, quần áo…"
    ],
    "a": 1,
    "exp": "✅ (B) 該句結構完整、語序標準（時間狀語在前，主謂賓結構層次分明），詞彙搭配「trung tâm thương mại lớn」（大型購物中心）完全正確。\n❌ (A) 語序嚴重倒錯（「Du lịch đi tôi lần này」），違反越南語基本句法結構。\n❌ (C) 「Đi du lịch trung tâm lần này」語法錯亂，「vào thương mại lớn」遺漏核心名詞「trung tâm」。\n❌ (D) 「trung tâm lớn」缺少修飾限制詞「thương mại」，使得所進入之機構性質不明確。\n📚 出處：越南語語法（正確語序與旅遊購物長句結構）"
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "……….này giảm giá 20% chỉ còn 8.900.000 đồng, điều hòa ………15% còn 5.650.000, máy giặtgiảm giá 12%. Em sẽ …….cái máy giặt này vì cái máy ở nhà cũ quá rồi.",
+   "q": "……….này giảm giá 20% chỉ còn 8.900.000 đồng, điều hòa ………15% còn 5.650.000, máy giặt giảm giá 12%. Em sẽ …….cái máy giặt này vì cái máy ở nhà cũ quá rồi.",
    "o": [
     "Tủ lạnh…….. giảm…….. mua",
     "Máy giặt…….giảm………..bán",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Đến cảng biển Đạm Thủy bạn sẽ được ……..những quán cà phê, cửa hàng, nhà hàng và cả nhữngquầy bán hàng rong, những hoạt động …….. mà bạn có thể làm như đi dạo ven bờ cảng, hay ngồicâu cá để tâm hồn ……..hơn.",
+   "q": "Đến cảng biển Đạm Thủy bạn sẽ được ……..những quán cà phê, cửa hàng, nhà hàng và cả những quầy bán hàng rong, những hoạt động …….. mà bạn có thể làm như đi dạo ven bờ cảng, hay ngồi câu cá để tâm hồn ……..hơn.",
    "o": [
     "khai phá……thư giãn……… thanh tịnh",
     "khám phá……thư giãn…… thanh tịnh",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Ở Đài Loan, món lẩu vô cùng ……… đặc biệt được yêu thích ở xứ sở này. Đây cũng là bữaăn………vào mùa đông. Lẩu thịt dê sử dụng rượu gạo làm nền cho nước dùng, giúp bữa ăn lên một……….. mới.",
+   "q": "Ở Đài Loan, món lẩu vô cùng ……… đặc biệt được yêu thích ở xứ sở này. Đây cũng là bữa ăn………vào mùa đông. Lẩu thịt dê sử dụng rượu gạo làm nền cho nước dùng, giúp bữa ăn lên một……….. mới.",
    "o": [
     "phổ thông …… hoàn tất….. tầm cao",
     "phổ cập……… hoàn chỉnh ….. tầm cao",
@@ -958,7 +958,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Tôi bị mất hộ chiếu trong sân bay. Bây giờ tôi phải làm như thế nào? Trước mắt bạn báo cho lựclượng an ninh hàng không ở …….và nhờ họ thông báo ……..nếu ai nhặt được họ sẽ trả lại, nếukhông bạn sẽ gặp ………khi làm thủ tục xuất nhập cảnh đấy.",
+   "q": "Tôi bị mất hộ chiếu trong sân bay. Bây giờ tôi phải làm như thế nào? Trước mắt bạn báo cho lực lượng an ninh hàng không ở …….và nhờ họ thông báo ……..nếu ai nhặt được họ sẽ trả lại, nếu không bạn sẽ gặp ………khi làm thủ tục xuất nhập cảnh đấy.",
    "o": [
     "nơi mình cư trú…….tìm giúp………khó khan",
     "sân bay…… tìm giúp……. rắc rối",
@@ -1051,7 +1051,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "o": [
     "Phong thủy hữu tình, thiên nhiên ban tặng cho nhiều vấn đề nan giải.",
     "Vùng đất mới lạ, vừa hiện đại, vừa mang đậm nét cổ xưa.",
-    "Những hoạt động thú vị tại núi A Lí Sơn. Những trò chơi tiêu khiển thú vị tại Cảng biển ĐạmThủy.",
+    "Những hoạt động thú vị tại núi A Lí Sơn. Những trò chơi tiêu khiển thú vị tại Cảng biển Đạm Thủy.",
     "Không có gì đặc biệt cho lắm, chỉ đơn giản là một hòn đảo được bao bọc bởi xung quanh là biển."
    ],
    "a": 1,

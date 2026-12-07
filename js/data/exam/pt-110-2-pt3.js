@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "長期下背痛患者常合併有腰椎活動度降低的問題，下列何種牽引方式最可以達到脊椎關節鬆動（jointmobilization）的效果？",
+   "q": "長期下背痛患者常合併有腰椎活動度降低的問題，下列何種牽引方式最可以達到脊椎關節鬆動（joint mobilization）的效果？",
    "o": [
     "姿位牽引（positional traction）",
     "持續性牽引（sustained traction）",
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt3'] = {
    "q": "Loading response是步態中重要的一環，下列敘述何者正確？",
    "o": [
     "當左腳抬離地面進入擺盪期時，右腳的loading response才開始",
-    "loading response時，踝關節大約呈背屈（dorsiflexion）5度，腓腸肌做離心收縮，目的是為了吸震（shockabsorption）",
+    "loading response時，踝關節大約呈背屈（dorsiflexion）5度，腓腸肌做離心收縮，目的是為了吸震（shock absorption）",
     "loading response時，若股四頭肌的肌力不足，可能會出現軀幹向前傾的代償動作",
     "loading response時，地面反作用力對髖關節造成伸直力矩（extensor moment），故膕旁肌收縮協助將髖關節維持在正中位置"
    ],
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "電動輪椅控制器的控制方式，可分為比例式控制（proportional control）及非比例式控制（non-proportionalcontrol）2種，下列敘述何者錯誤？",
+   "q": "電動輪椅控制器的控制方式，可分為比例式控制（proportional control）及非比例式控制（non-proportional control）2種，下列敘述何者錯誤？",
    "o": [
     "大部分的比例式及非比例式控制器，都能夠透過程式編輯器，為使用者進行個別化控制程式編輯的服務",
     "相較於以多按鍵（multiple switches）控制方式操作非比例式控制器，手功能正常的人使用搖桿操作的比例式控制器，是比較有效率的控制方式",

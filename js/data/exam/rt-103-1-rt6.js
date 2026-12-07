@@ -37,7 +37,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt6'] = {
    "q": "要鑑別呼吸困難的原因是來自心臟或肺臟時，下列敘述何者錯誤？",
    "o": [
     "慢性氣道阻塞病人，經常有吐氣延長（prolongation of expiration）或呼吸喘鳴聲（wheezes）的現象",
-    "心臟衰竭病人，經常心臟較大，下肢與眼皮浮腫，聽診有爆裂音（crackles），血液中 brainnatriuretic peptide（BNP）上升",
+    "心臟衰竭病人，經常心臟較大，下肢與眼皮浮腫，聽診有爆裂音（crackles），血液中 brain natriuretic peptide（BNP）上升",
     "給予氧氣治療後，呼吸困難即獲舒緩，其原因應是慢性氣道阻塞",
     "慢性氣道阻塞的病人，通常 PEF（peak expiratory flow）和 PaO₂ 的乘積，比心臟衰竭病人的數值低"
    ],

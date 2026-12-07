@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "執行最大運動測試時，採用主觀或客觀參數以評估受測者是否已達最大努力狀態（maximaleffort），而下列參數何者正確？ ①當運動強度增加，通氣量無法繼續上升 ②呼吸氣體交換率（RER）等於 1 ③當運動強度增加，攝氧量（VO2）達成高原期 ④自覺用力指數（RPE）等於15 （6～20分）",
+   "q": "執行最大運動測試時，採用主觀或客觀參數以評估受測者是否已達最大努力狀態（maximal effort），而下列參數何者正確？ ①當運動強度增加，通氣量無法繼續上升 ②呼吸氣體交換率（RER）等於 1 ③當運動強度增加，攝氧量（VO2）達成高原期 ④自覺用力指數（RPE）等於15 （6～20分）",
    "o": [
     "僅③",
     "僅①②",
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt6'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何種呼吸輔助方式，最適合因肥胖而造成“睡眠呼吸中止症（sleep apneasyndrome）”的病人？",
+   "q": "下列何種呼吸輔助方式，最適合因肥胖而造成“睡眠呼吸中止症（sleep apnea syndrome）”的病人？",
    "o": [
     "T型管",
     "氧氣面罩",
@@ -1140,7 +1140,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt6'] = {
     "粗大動作功能量表（Gross Motor Function Measure）",
     "兒童動作ABC量表（Movement Assessment Battery for Children）",
     "學校功能評估（School Function Assessment）",
-    "布魯茵克斯─歐西瑞斯基動作精練度測驗（Bruininks-Oseretsky Test of MotorProficiency）"
+    "布魯茵克斯─歐西瑞斯基動作精練度測驗（Bruininks-Oseretsky Test of Motor Proficiency）"
    ],
    "a": 2,
    "exp": "✅ (C) 學校功能評估（School Function Assessment, SFA）專為評估身心障礙學童在學校環境中參與活動與所需支持程度而設計，可直接了解其學校參與狀況。\n❌ (A) 粗大動作功能量表評估腦性麻痺兒童的粗大動作能力，非學校參與。\n❌ (B) 兒童動作 ABC 量表用於篩檢動作協調障礙，與學校參與無關。\n❌ (D) 布魯茵克斯─歐西瑞斯基動作精練度測驗評估精細與粗大動作技巧，非學校情境參與。\n📚 出處：小兒物理治療評估工具；School Function Assessment 之用途。"

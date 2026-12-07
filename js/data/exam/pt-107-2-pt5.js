@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt5'] = {
    "q": "關於腰椎椎間盤突出症狀的敘述，下列何者錯誤？",
    "o": [
     "最常見為後外向突出，引起的疼痛可能延伸至臀部或大腿",
-    "腰椎第二節以下的正後向突出，會出現走路不穩、失去平衡，但不會有膀胱失調、鞍狀麻木（saddleanesthesia）等症狀",
+    "腰椎第二節以下的正後向突出，會出現走路不穩、失去平衡，但不會有膀胱失調、鞍狀麻木（saddle anesthesia）等症狀",
     "前向突出可能會壓迫到前縱韌帶而引起腰痛，但不會有神經症狀",
     "好發於腰椎第四、第五節之間或腰椎第五節、薦椎第一節之間"
    ],
@@ -317,7 +317,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt5'] = {
    "type": "single",
    "q": "關於脊椎的退化階段（phase of degeneration），下列何者錯誤？",
    "o": [
-    "可分為三個時期：早期失能期（early dysfunction phase）、中期不穩定期（intermediate instabilityphase）、晚期穩定期（final stabilization phase）",
+    "可分為三個時期：早期失能期（early dysfunction phase）、中期不穩定期（intermediate instability phase）、晚期穩定期（final stabilization phase）",
     "早期失能期（early dysfunction phase），症狀多為可逆的，且病因多為滑液囊炎（synovitis）",
     "中期不穩定期（intermediate instability phase）的成因主要是因為前側關節囊的鬆弛",
     "椎間盤破裂的位置如果在較外側，較易復原，反之則較難"
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "單腳站姿下檢查站立側的骨盆排列，下列何者為陰性反應？①髂骨前旋（ilium anteriorly rotated） ②髂骨後旋（ilium posteriorly rotated） ③薦骨反屈（sacrum counternutation） ④薦骨前屈（sacrumnutation）",
+   "q": "單腳站姿下檢查站立側的骨盆排列，下列何者為陰性反應？①髂骨前旋（ilium anteriorly rotated） ②髂骨後旋（ilium posteriorly rotated） ③薦骨反屈（sacrum counternutation） ④薦骨前屈（sacrum nutation）",
    "o": [
     "僅①③",
     "僅①④",

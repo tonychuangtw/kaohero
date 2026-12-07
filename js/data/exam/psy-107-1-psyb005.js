@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['psy-107-1-psyb005'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "企業界的心理測量最常被研究的評等量尺之一就是「行為定錨評等量尺」（behaviorally anchored ratingscales，BARS），下列那一項並非 BARS 的主要特性？",
+   "q": "企業界的心理測量最常被研究的評等量尺之一就是「行為定錨評等量尺」（behaviorally anchored rating scales，BARS），下列那一項並非 BARS 的主要特性？",
    "o": [
     "定錨須與個人期待有關",
     "定錨須與工作環境相關",

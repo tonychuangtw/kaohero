@@ -23,7 +23,7 @@ window.APP_EXAM_PAPERS['soc-108-2-s004'] = {
    "o": [
     "主張要「和案主一起做（do with）」，而不是「為他們做（do for）」",
     "接受精神分析論主張「人的潛意識會影響行為和行動」的論點",
-    "以「個人的社會工作實施（social work practice with individual）」取代「社會個案工作（socialcasework）」的稱呼",
+    "以「個人的社會工作實施（social work practice with individual）」取代「社會個案工作（social casework）」的稱呼",
     "認為人的意志（will）和機構功能是促成處遇成功的重要基礎"
    ],
    "a": 2,
@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['soc-108-2-s004'] = {
    "type": "single",
    "q": "帕波爾與樓斯門（Papell and Rothman）認為團體工作三大模型，下列何者錯誤？",
    "o": [
-    "社會目標模型（social goals model）中心概念是社會意識（social consciousness）和社會責任（socialresponsibility）",
+    "社會目標模型（social goals model）中心概念是社會意識（social consciousness）和社會責任（social responsibility）",
     "治療模型（remedial model）將團體視為一種治療工具，工作者是使能者（enabler），案主則是受苦於某種適應不良的結果",
     "互惠模型（reciprocal model）在助人過程的焦點是個人和社會",
     "團體是互惠模型的中心，團體是團體工作者心中的案主"

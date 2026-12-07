@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['loc-110-1-a016'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "已知甲的所得為$50,000，假設甲有 0.1 的機率生病，生病時的所得為$20,000，確定等值（certaintyequivalent）為$46,500。在完全保險的情形下，甲的精算公平保險費（actuarially fair insurancepremium）為何？",
+   "q": "已知甲的所得為$50,000，假設甲有 0.1 的機率生病，生病時的所得為$20,000，確定等值（certainty equivalent）為$46,500。在完全保險的情形下，甲的精算公平保險費（actuarially fair insurance premium）為何？",
    "o": [
     "$2,000",
     "$3,000",

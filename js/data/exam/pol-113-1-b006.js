@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Some officials were accused of _____ the stolen funds overseas before returning them to theircountry.",
+   "q": "Some officials were accused of _____ the stolen funds overseas before returning them to their country.",
    "o": [
     "laundering",
     "lauding",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Jennifer was charged for committing credit card _____ because she had secretly made severaltransactions by using many people's card accounts.",
+   "q": "Jennifer was charged for committing credit card _____ because she had secretly made several transactions by using many people's card accounts.",
    "o": [
     "fraught",
     "freight",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "The April 3 earthquake in Taiwan was a _____ event for Ms. Wang because she lost her only sonduring this big disaster. Overwhelmed with great sadness, she often wept day and night whenevershe was alone in her house.",
+   "q": "The April 3 earthquake in Taiwan was a _____ event for Ms. Wang because she lost her only son during this big disaster. Overwhelmed with great sadness, she often wept day and night whenever she was alone in her house.",
    "o": [
     "traumatic",
     "terrestrial",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Much of Taiwan's dominance can be _____ to TSMC, the world's largest contract chip manufacturerthat counts Apple and Nvidia its biggest clients.",
+   "q": "Much of Taiwan's dominance can be _____ to TSMC, the world's largest contract chip manufacturer that counts Apple and Nvidia its biggest clients.",
    "o": [
     "apprehended",
     "appropriated",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Nowadays the rapid development of AI has made it difficult for the police to detect and preventcybercrimes because criminals usually use some AI techniques to _____ malicious URLs to trickusers into clicking on those phishing links.",
+   "q": "Nowadays the rapid development of AI has made it difficult for the police to detect and prevent cybercrimes because criminals usually use some AI techniques to _____ malicious URLs to trick users into clicking on those phishing links.",
    "o": [
     "distinguish",
     "disguise",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Because of a previous ________, the judge refused to grant David bail, so he had to spend Christmasin the jail this year.",
+   "q": "Because of a previous ________, the judge refused to grant David bail, so he had to spend Christmas in the jail this year.",
    "o": [
     "convention",
     "conservation",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "With new technological means, _____ warfare sets agendas and spreads disinformation, to changepeople's perceptions and thus alter their self-identity. As a result, many people are unable todifferentiate between legitimate and manipulated information.",
+   "q": "With new technological means, _____ warfare sets agendas and spreads disinformation, to change people's perceptions and thus alter their self-identity. As a result, many people are unable to differentiate between legitimate and manipulated information.",
    "o": [
     "collaborative",
     "cognitive",
@@ -794,7 +794,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b006'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "What is the main challenge mentioned regarding the impact of artificial intelligence on theworkforce?",
+   "q": "What is the main challenge mentioned regarding the impact of artificial intelligence on the workforce?",
    "o": [
     "Loss of jobs to machines.",
     "Evolution of workforce responsibilities.",
@@ -824,7 +824,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b006'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Based on the above passage, what is cited as an example of the economic, legal, and politicalchallenges posed by artificial intelligence?",
+   "q": "Based on the above passage, what is cited as an example of the economic, legal, and political challenges posed by artificial intelligence?",
    "o": [
     "Global autonomous arms race.",
     "Breakdown of autonomous vehicles on the streets.",

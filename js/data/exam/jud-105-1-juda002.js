@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "I always try hard to imprint features of a new acquaintance on my memory. Yet chances are the next timewhen I ＿＿＿ into him, I won’t know who he is.",
+   "q": "I always try hard to imprint features of a new acquaintance on my memory. Yet chances are the next time when I ＿＿＿ into him, I won’t know who he is.",
    "o": [
     "knock",
     "slam",

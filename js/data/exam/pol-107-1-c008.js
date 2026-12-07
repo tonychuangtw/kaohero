@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Murder and ＿＿＿ are the most serious homicides which can result in lengthy prison terms or a deathsentence.",
+   "q": "Murder and ＿＿＿ are the most serious homicides which can result in lengthy prison terms or a death sentence.",
    "o": [
     "assault",
     "manslaughter",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Drug ＿＿＿ target students both as carriers as well as clients. It’s high time for teachers and parents to workagainst and eradicate this evil force.",
+   "q": "Drug ＿＿＿ target students both as carriers as well as clients. It’s high time for teachers and parents to work against and eradicate this evil force.",
    "o": [
     "dieters",
     "dealers",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c008'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Police investigators across the globe are using ＿＿＿ from surveillance cameras in their investigations ofcrimes.",
+   "q": "Police investigators across the globe are using ＿＿＿ from surveillance cameras in their investigations of crimes.",
    "o": [
     "heritage",
     "footage",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c008'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "On Saturday, Belgian law enforcement units ＿＿＿ over 70 youths who smashed shop windows and policevehicles.",
+   "q": "On Saturday, Belgian law enforcement units ＿＿＿ over 70 youths who smashed shop windows and police vehicles.",
    "o": [
     "will be detained",
     "were detained",

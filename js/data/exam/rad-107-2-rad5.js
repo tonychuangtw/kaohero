@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "在放射治療品質保證中，關於遙控後荷式治療機（remote afterloaders）的驗收程序（acceptanceprocedure），大致上可分為幾個部分，下列何者不應在此驗收程序中？",
+   "q": "在放射治療品質保證中，關於遙控後荷式治療機（remote afterloaders）的驗收程序（acceptance procedure），大致上可分為幾個部分，下列何者不應在此驗收程序中？",
    "o": [
     "後荷式治療機元件的測試",
     "設施的輻射安全確認",

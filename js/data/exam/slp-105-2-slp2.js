@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "承上題，王女士的言語特徵應該會包含下列何種特徵？①strained-strangled voice quality ②nasalemission ③breathiness ④slow and regular AMRs ⑤inappropriate silences ⑥rapid and slurredAMRs ⑦palilalia ⑧stridor",
+   "q": "承上題，王女士的言語特徵應該會包含下列何種特徵？①strained-strangled voice quality ②nasal emission ③breathiness ④slow and regular AMRs ⑤inappropriate silences ⑥rapid and slurred AMRs ⑦palilalia ⑧stridor",
    "o": [
     "①④",
     "②③⑧",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在與運動言語相關的神經構造中，不同結構出現異常會出現不同的臨床表徵，在下列中的配對關係，何者正確？①hypoactive gag reflex：upper motor neurons ②positive snout reflex：upper motorneurons ③head tremor：basal ganglia ④facial grimacing：cerebellum ⑤dysmetria：cerebellum⑥facial myokymia：lower motor neurons ⑦hypotonia：basal ganglia",
+   "q": "在與運動言語相關的神經構造中，不同結構出現異常會出現不同的臨床表徵，在下列中的配對關係，何者正確？①hypoactive gag reflex：upper motor neurons ②positive snout reflex：upper motor neurons ③head tremor：basal ganglia ④facial grimacing：cerebellum ⑤dysmetria：cerebellum⑥facial myokymia：lower motor neurons ⑦hypotonia：basal ganglia",
    "o": [
     "②③⑤⑥",
     "①②③⑤",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "根據 世界 衛 生組 織之 健 康功 能與 身 心障 礙分 類 系統 （World Health Organization’s InternationalClassification of Functioning, Disability and Health），語言治療師評估後發現一名言語失用症之個案的言語清晰度不佳，是屬於下列那個層級？",
+   "q": "根據 世界 衛 生組 織之 健 康功 能與 身 心障 礙分 類 系統 （World Health Organization’s International Classification of Functioning, Disability and Health），語言治療師評估後發現一名言語失用症之個案的言語清晰度不佳，是屬於下列那個層級？",
    "o": [
     "body functions",
     "activity",
@@ -1094,7 +1094,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Rehabilitation Institute of Chicago evaluation of communicative problems in right-hemisphere-dysfunctionrevised（RICE-R, Halper, 1996）是用來評估右腦傷患者常見障礙的測驗，下列何者不是其中的評估項目？",
+   "q": "Rehabilitation Institute of Chicago evaluation of communicative problems in right-hemisphere-dysfunction revised（RICE-R, Halper, 1996）是用來評估右腦傷患者常見障礙的測驗，下列何者不是其中的評估項目？",
    "o": [
     "對話時的表情及眼神接觸",
     "對話時是否注意輪流",

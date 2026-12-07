@@ -343,10 +343,10 @@ window.APP_EXAM_PAPERS['ot-108-2-ot4'] = {
    "type": "single",
    "q": "依據DSM-5的各精神疾病與所屬診斷類別之分類配對，下列何者錯誤？",
    "o": [
-    "暴露症（Exhibitionistic Disorder）屬於侵擾行為、衝動控制及行為規範障礙症（Disruptive, Impulse-Control,and Conduct Disorders）",
+    "暴露症（Exhibitionistic Disorder）屬於侵擾行為、衝動控制及行為規範障礙症（Disruptive, Impulse-Control, and Conduct Disorders）",
     "選擇性不語症（Selective Mutism）屬於焦慮症（Anxiety Disorders）",
-    "身體臆形症（Body Dysmorphic Disorder）屬於強迫症及相關障礙症（Obsessive-Compulsive and RelatedDisorders）",
-    "失抑制性社會交往症（Disinhibited Social Engagement Disorder）屬於創傷及壓力相關障礙症（Trauma- andStress-Related Disorders）"
+    "身體臆形症（Body Dysmorphic Disorder）屬於強迫症及相關障礙症（Obsessive-Compulsive and Related Disorders）",
+    "失抑制性社會交往症（Disinhibited Social Engagement Disorder）屬於創傷及壓力相關障礙症（Trauma- and Stress-Related Disorders）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：DSM-5 中暴露症（Exhibitionistic Disorder）屬於「性偏好症」（Paraphilic Disorders），並非侵擾行為、衝動控制及行為規範障礙症，此配對錯誤。\n❌ (B) 選擇性不語症確實歸類於焦慮症，配對正確。\n❌ (C) 身體臆形症歸於強迫症及相關障礙症，配對正確。\n❌ (D) 失抑制性社會交往症歸於創傷及壓力相關障礙症，配對正確。\n📚 出處：DSM-5 診斷類別分類（Paraphilic Disorders 含 Exhibitionistic Disorder）"
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "整合性心理治療（Integrated Psychological Therapy，IPT）正確的步驟次序為：①社會知覺（socialperception） ②認知區辨（cognitive differentiation） ③口語溝通（verbal communication） ④人際問題解決（interpersonal problem-solving） ⑤社交勝任能力（social competence）",
+   "q": "整合性心理治療（Integrated Psychological Therapy，IPT）正確的步驟次序為：①社會知覺（social perception） ②認知區辨（cognitive differentiation） ③口語溝通（verbal communication） ④人際問題解決（interpersonal problem-solving） ⑤社交勝任能力（social competence）",
    "o": [
     "②①③⑤④",
     "①②③④⑤",

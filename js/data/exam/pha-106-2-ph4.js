@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "依美國FDA規定，若藥品經評估須進行藥品風險評估暨管控計畫（risk evaluation and mitigation strategy,REMS），廠商接獲通知後幾天內須完成送件？",
+   "q": "依美國FDA規定，若藥品經評估須進行藥品風險評估暨管控計畫（risk evaluation and mitigation strategy, REMS），廠商接獲通知後幾天內須完成送件？",
    "o": [
     "180",
     "120",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph4'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "陳先生53歲，服用下列藥品：nitroglycerin (NTG) 0.6 mg/tab 1 tab SL prn；isosorbide dinitrate 10 mg/tab 1tab tid；metoprolol 50 mg/tab 1 tab tid。有關用藥指導，下列何者正確？",
+   "q": "陳先生53歲，服用下列藥品：nitroglycerin (NTG) 0.6 mg/tab 1 tab SL prn；isosorbide dinitrate 10 mg/tab 1 tab tid；metoprolol 50 mg/tab 1 tab tid。有關用藥指導，下列何者正確？",
    "o": [
     "服用NTG 24小時後，就可以安全的使用vardenafil",
     "應提醒病人避免服用sildenafil",

@@ -996,7 +996,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何種胃部疾病與幽門桿菌（Helicobacter pylori）的感染有關？①胃消化性潰瘍（gastric peptic ulcer） ②胃神經內分泌腫瘤（gastric neuroendocrine tumor） ③胃黏膜相關淋巴組織淋巴瘤（gastric mucosa-associatedlymphoid tissue lymphoma） ④胃腸基質腫瘤（gastrointestinal stromal tumor） ⑤胃息肉（gastric polyp）",
+   "q": "下列何種胃部疾病與幽門桿菌（Helicobacter pylori）的感染有關？①胃消化性潰瘍（gastric peptic ulcer） ②胃神經內分泌腫瘤（gastric neuroendocrine tumor） ③胃黏膜相關淋巴組織淋巴瘤（gastric mucosa-associated lymphoid tissue lymphoma） ④胃腸基質腫瘤（gastrointestinal stromal tumor） ⑤胃息肉（gastric polyp）",
    "o": [
     "①②",
     "③④",

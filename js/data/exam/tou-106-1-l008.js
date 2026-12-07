@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué vamos a poner de cena?B: Tenemos pescado; ＿＿＿ no pongas cuchillos de carne.",
+   "q": "A: ¿Qué vamos a poner de cena? B: Tenemos pescado; ＿＿＿ no pongas cuchillos de carne.",
    "o": [
     "por lo tanto",
     "más bien",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Quieres comer algo más?B: No, gracias, abuela, no ＿＿＿ hambre.",
+   "q": "A: ¿Quieres comer algo más? B: No, gracias, abuela, no ＿＿＿ hambre.",
    "o": [
     "quiero",
     "estoy",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "A: Desde que perdí mi trabajo no duermo bien. Me cuesta mucho coger el sueño. ¿Algún consejo?B: Yo que tú me ＿＿＿ un baño todas las noches antes de ir a la cama, para relajarme.",
+   "q": "A: Desde que perdí mi trabajo no duermo bien. Me cuesta mucho coger el sueño. ¿Algún consejo? B: Yo que tú me ＿＿＿ un baño todas las noches antes de ir a la cama, para relajarme.",
    "o": [
     "tomarás",
     "tomaré",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Por qué me dices que apague la radio?B: Porque estoy harto ＿＿＿ música todo el día.",
+   "q": "A: ¿Por qué me dices que apague la radio? B: Porque estoy harto ＿＿＿ música todo el día.",
    "o": [
     "de oír",
     "que oiga",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cómo ＿＿＿ la fiesta de cumpleaños?B: Estupenda. Lo pasamos muy bien.",
+   "q": "A: ¿Cómo ＿＿＿ la fiesta de cumpleaños? B: Estupenda. Lo pasamos muy bien.",
    "o": [
     "fue",
     "era",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "A: Hola, Joaquín, enhorabuena por la boda. Yo creo que nos lo pasaremos muy bien.B: Gracias. Estoy muy contento. ＿＿＿ ¿cómo son las bodas en Guatemala?",
+   "q": "A: Hola, Joaquín, enhorabuena por la boda. Yo creo que nos lo pasaremos muy bien. B: Gracias. Estoy muy contento. ＿＿＿ ¿cómo son las bodas en Guatemala?",
    "o": [
     "Sin embargo,",
     "Entonces,",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: Ya viene Rosalía. Vamos a escondernos.B: A Rosalía no le gustan las bromas, ＿＿＿ dejadla en paz.",
+   "q": "A: Ya viene Rosalía. Vamos a escondernos. B: A Rosalía no le gustan las bromas, ＿＿＿ dejadla en paz.",
    "o": [
     "ya que",
     "así que",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cómo te van a enviar los discos que has pedido?B: Seguramente los enviarán ＿＿＿ reembolso.",
+   "q": "A: ¿Cómo te van a enviar los discos que has pedido? B: Seguramente los enviarán ＿＿＿ reembolso.",
    "o": [
     "de",
     "por",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cómo quieres que haga el arroz? ¿Con pollo o con pescado?B: Como tú ＿＿＿ . A mí me da exactamente igual.",
+   "q": "A: ¿Cómo quieres que haga el arroz? ¿Con pollo o con pescado? B: Como tú ＿＿＿ . A mí me da exactamente igual.",
    "o": [
     "quieres",
     "pongas",

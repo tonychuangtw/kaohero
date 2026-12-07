@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列那些治療方法對於緊張性頭痛（tension headache）最為恰當？①放鬆頭直後大肌（rectus capitisposterior major） ②牽張頭長肌（longus capitis） ③訓練前鋸肌（serratus anterior）肌耐力 ④訓練提肩胛肌（levator scapulae）肌耐力",
+   "q": "下列那些治療方法對於緊張性頭痛（tension headache）最為恰當？①放鬆頭直後大肌（rectus capitis posterior major） ②牽張頭長肌（longus capitis） ③訓練前鋸肌（serratus anterior）肌耐力 ④訓練提肩胛肌（levator scapulae）肌耐力",
    "o": [
     "①②",
     "③④",
@@ -1135,7 +1135,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "訓練一膝下截肢（transtibial amputation）患者使用義肢行走時，發現在義肢側的步態承重期（loadingresponse phase），其膝關節的動作不穩定，甚至會出現膝過度屈曲（excessive knee flexion）的現象，下列何者較不可能？",
+   "q": "訓練一膝下截肢（transtibial amputation）患者使用義肢行走時，發現在義肢側的步態承重期（loading response phase），其膝關節的動作不穩定，甚至會出現膝過度屈曲（excessive knee flexion）的現象，下列何者較不可能？",
    "o": [
     "髖伸肌無力",
     "膝伸肌無力",

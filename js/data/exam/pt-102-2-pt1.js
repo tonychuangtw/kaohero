@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "強而有力的握拳需要那些肌肉的參與？①屈腕橈肌（flexor carpi radialis） ②掌長肌（palmarislongus） ③屈指淺肌（flexor digitorum superficialis） ④屈指深肌（flexor digitorumprofundus） ⑤指間肌（interossei） ⑥伸腕橈長肌（extensor carpi radialis longus）",
+   "q": "強而有力的握拳需要那些肌肉的參與？①屈腕橈肌（flexor carpi radialis） ②掌長肌（palmaris longus） ③屈指淺肌（flexor digitorum superficialis） ④屈指深肌（flexor digitorum profundus） ⑤指間肌（interossei） ⑥伸腕橈長肌（extensor carpi radialis longus）",
    "o": [
     "僅①②③④",
     "僅③④⑤⑥",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "肘關節在下列那一個位置時，鷹嘴突（olecranon process）會最進入到鷹嘴窩（olecranonfossa）？",
+   "q": "肘關節在下列那一個位置時，鷹嘴突（olecranon process）會最進入到鷹嘴窩（olecranon fossa）？",
    "o": [
     "完全伸直",
     "屈曲60度",
@@ -950,7 +950,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
    "q": "比較恥骨聯合與胸鎖關節的關節構造，下列何者錯誤？",
    "o": [
     "多數人的恥骨聯合是纖維軟骨關節（fibrocartilage joint）；而多數人的胸鎖關節是滑囊關節（synovial joint）",
-    "多數人的恥骨聯合是平面關節（plane joint）；而多數人的胸鎖關節是馬鞍型關節（saddlejoint）",
+    "多數人的恥骨聯合是平面關節（plane joint）；而多數人的胸鎖關節是馬鞍型關節（saddle joint）",
     "多數人沒有肌肉經過恥骨聯合；而多數人會有肌肉經過胸鎖關節",
     "多數人的恥骨聯合與胸鎖關節在關節內都有一個間盤（disc）結構"
    ],

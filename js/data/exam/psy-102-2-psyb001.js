@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['psy-102-2-psyb001'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "近年有關成人依附的相關研究結果發現，如對他人是正向，而對自我是負向的內在運作模式（internalworking model），此歸屬於何種類型的依附關係？",
+   "q": "近年有關成人依附的相關研究結果發現，如對他人是正向，而對自我是負向的內在運作模式（internal working model），此歸屬於何種類型的依附關係？",
    "o": [
     "無組織型依附（disorganized/disoriented attachment）",
     "安全依附（secure attachment）",
@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['psy-102-2-psyb001'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "華 人 社 會 心 理 學 家 黃 光 國 提 出 對 儒 家 社 會 中 的 文 化 敏 感 之 心 理 諮 商 與 治 療 （ culturally sensitivepsychotherapies）中，最需要注意儒釋道文化影響下的什麼概念？",
+   "q": "華 人 社 會 心 理 學 家 黃 光 國 提 出 對 儒 家 社 會 中 的 文 化 敏 感 之 心 理 諮 商 與 治 療 （ culturally sensitive psychotherapies）中，最需要注意儒釋道文化影響下的什麼概念？",
    "o": [
     "集體主義",
     "超個人主義",

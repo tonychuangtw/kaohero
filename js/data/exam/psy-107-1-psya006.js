@@ -71,7 +71,7 @@ window.APP_EXAM_PAPERS['psy-107-1-psya006'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "從遺傳與神經生理的角度來說，強迫症（obsessive-compulsive disorder, OCD）在病因上與下列何種 mentaldisorder 最為相近？",
+   "q": "從遺傳與神經生理的角度來說，強迫症（obsessive-compulsive disorder, OCD）在病因上與下列何種 mental disorder 最為相近？",
    "o": [
     "創傷後壓力症（posttraumatic stress disorder）",
     "身體臆形症（body dysmorphic disorder）",
@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['psy-107-1-psya006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "依據 Putnam（1991），個體在經歷童年受虐經驗之後是否容易發展成解離性身分障礙症（dissociativeidentity disorder），通常與下列何種特徵關係最強？",
+   "q": "依據 Putnam（1991），個體在經歷童年受虐經驗之後是否容易發展成解離性身分障礙症（dissociative identity disorder），通常與下列何種特徵關係最強？",
    "o": [
     "猜疑性（suspiciousness）",
     "受催眠性（hypnotizability）",

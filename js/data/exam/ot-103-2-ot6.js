@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "關於針對腦傷個案的認知或知覺功能障礙所採取的各種功能性療法（functionalapproaches），下列敘述何者錯誤？",
+   "q": "關於針對腦傷個案的認知或知覺功能障礙所採取的各種功能性療法（functional approaches），下列敘述何者錯誤？",
    "o": [
     "艾倫（Allen）所提出的認知障礙療法（cognitive disability approach）即屬於活動或環境調整（adaptation）的一種療法",
     "功能性工作訓練（functional task training）經常運用正向增強等行為技巧",
@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "兒童在處理環境中之壓力、威脅、傷害、困難或挑戰時，有效之應變策略（functionalcoping style）不包括下列那項內涵？",
+   "q": "兒童在處理環境中之壓力、威脅、傷害、困難或挑戰時，有效之應變策略（functional coping style）不包括下列那項內涵？",
    "o": [
     "反應符合情境需要",
     "反應符合年紀表現",
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Ross依據感覺統合理論發展五個階段的團體活動，在那個階段提供認知刺激（cognitivestimulation）較適合？",
+   "q": "Ross依據感覺統合理論發展五個階段的團體活動，在那個階段提供認知刺激（cognitive stimulation）較適合？",
    "o": [
     "階段二",
     "階段三",
@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何種生態模式將職能（occupation）定義為個體所從事之自我導向任務（self-directedtasks）？",
+   "q": "下列何種生態模式將職能（occupation）定義為個體所從事之自我導向任務（self-directed tasks）？",
    "o": [
     "Person-Environment-Occupation model（PEO）",
     "Person Environment Occupational Performance model（PEOP）",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot6'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "有位下半身癱瘓之病患，病前為水泥工，職能治療師在職場評量後，建議讓該患者從事傳真／聯絡／總機性質的工作，該建議事項屬於下列何種人因工程介入（ergonomicinterventions）？",
+   "q": "有位下半身癱瘓之病患，病前為水泥工，職能治療師在職場評量後，建議讓該患者從事傳真／聯絡／總機性質的工作，該建議事項屬於下列何種人因工程介入（ergonomic interventions）？",
    "o": [
     "行政管理控制（administrative controls）",
     "工程控制（engineering controls）",

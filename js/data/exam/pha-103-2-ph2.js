@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "以carbowax層析管分析薄荷油中的各成分時，若limonene、menthone、menthol與menthylacetate之Kovats指數分別1206、1480、1686及1578，則何者的滯留時間最長？",
+   "q": "以carbowax層析管分析薄荷油中的各成分時，若limonene、menthone、menthol與menthyl acetate之Kovats指數分別1206、1480、1686及1578，則何者的滯留時間最長？",
    "o": [
     "Limonene",
     "Menthone",
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "蓖麻油（Castor oil）因所含的triricinoleoylglycerol在十二指腸被胰脂肪酶（pancreaticlipase）水解，釋放下列何種成分，而具瀉下作用？",
+   "q": "蓖麻油（Castor oil）因所含的triricinoleoylglycerol在十二指腸被胰脂肪酶（pancreatic lipase）水解，釋放下列何種成分，而具瀉下作用？",
    "o": [
     "[R-(Z,Z)]-12-Hydroxy-9,12-octadecenoic acid",
     "[R-(Z)]-12-Hydroxy-9-octadecenoic acid",

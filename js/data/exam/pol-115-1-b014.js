@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Fires generate pressure that moves from high-pressure zones, such as the fire room itself, towardlow-pressure areas like any opening away from the blaze, creating what firefighters call a ＿＿＿ .",
+   "q": "Fires generate pressure that moves from high-pressure zones, such as the fire room itself, toward low-pressure areas like any opening away from the blaze, creating what firefighters call a ＿＿＿ .",
    "o": [
     "neutral buoyancy",
     "stagnant pocket",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Understanding fire safety precautions serves as the foundation for a secure environment, requiringa strategy that will ＿＿＿ hazard awareness, preventive measures, equipment proficiency, and theformulation of efficient emergency response plans.",
+   "q": "Understanding fire safety precautions serves as the foundation for a secure environment, requiring a strategy that will ＿＿＿ hazard awareness, preventive measures, equipment proficiency, and the formulation of efficient emergency response plans.",
    "o": [
     "circumscribe",
     "circumvent",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "As firefighters crowded around a partly dismantled massage chair to rescue a trapped cat, theirattempts to gently ＿＿＿ it out only exacerbated the animal’s painful cries.",
+   "q": "As firefighters crowded around a partly dismantled massage chair to rescue a trapped cat, their attempts to gently ＿＿＿ it out only exacerbated the animal’s painful cries.",
    "o": [
     "maneuver",
     "dispose",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan is ＿＿＿ earthquakes, typhoons, heaving rains, droughts, mudslides, and overflows ofbarrier lakes, all of which severely endanger life and property.",
+   "q": "Taiwan is ＿＿＿ earthquakes, typhoons, heaving rains, droughts, mudslides, and overflows of barrier lakes, all of which severely endanger life and property.",
    "o": [
     "stagnant with",
     "exempt from",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Organized by the Fire Bureau, the recall training aims to ensure that reservist draftees acquireessential knowledge they may have missed and to replace traditional lectures and video-watchingwith ＿＿＿ practice.",
+   "q": "Organized by the Fire Bureau, the recall training aims to ensure that reservist draftees acquire essential knowledge they may have missed and to replace traditional lectures and video-watching with ＿＿＿ practice.",
    "o": [
     "hand-on",
     "virtual",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The primary goal of installing fire-rated doors and compartments is ＿＿＿ , ensuring the blaze doesnot spread to other sections of the building.",
+   "q": "The primary goal of installing fire-rated doors and compartments is ＿＿＿ , ensuring the blaze does not spread to other sections of the building.",
    "o": [
     "eliminating oxygen",
     "confining the fire",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "In a mass casualty incident, AI-integrated software can assist in ＿＿＿ by prioritizing patientsbased on the severity of their injuries.",
+   "q": "In a mass casualty incident, AI-integrated software can assist in ＿＿＿ by prioritizing patients based on the severity of their injuries.",
    "o": [
     "recruitment",
     "triage",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "The transport of ＿＿＿ requires strict adherence to international safety protocols to preventaccidental leaks or explosions.",
+   "q": "The transport of ＿＿＿ requires strict adherence to international safety protocols to prevent accidental leaks or explosions.",
    "o": [
     "perishable goods",
     "office stationery",
@@ -707,9 +707,9 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
    "type": "single",
    "q": "Which of the following statements is incorrect?",
    "o": [
-    "Flashover is the transition phase in which all combustible materials in an enclosed area ignitenearly simultaneously due to rapid heat buildup.",
-    "Backdraft occurs when accumulated hot gases in an oxygen-deprived space ignite explosivelyafter fresh air is introduced.",
-    "Thermal layering is the stratification of heat and smoke into layers, with hotter gases accumulatingnear the ceiling.",
+    "Flashover is the transition phase in which all combustible materials in an enclosed area ignite nearly simultaneously due to rapid heat buildup.",
+    "Backdraft occurs when accumulated hot gases in an oxygen-deprived space ignite explosively after fresh air is introduced.",
+    "Thermal layering is the stratification of heat and smoke into layers, with hotter gases accumulating near the ceiling.",
     "Fire load is the total number of firefighters assigned to an emergency incident."
    ],
    "a": 3,
@@ -794,12 +794,12 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, what is the historical progression of the fireproofing method involvingalum and vinegar?",
+   "q": "According to the passage, what is the historical progression of the fireproofing method involving alum and vinegar?",
    "o": [
     "It was invented by the Romans and later adopted by Chinese shipbuilders.",
-    "It was a Chinese innovation later utilized by Romans for maritime protection and UK theatres forstage safety.",
-    "It was first used in UK theatres in the 1500s before being adapted for use in modern oil fireextinguishers.",
-    "It was developed simultaneously in China and Rome to protect wooden structures from clayencasement."
+    "It was a Chinese innovation later utilized by Romans for maritime protection and UK theatres for stage safety.",
+    "It was first used in UK theatres in the 1500s before being adapted for use in modern oil fire extinguishers.",
+    "It was developed simultaneously in China and Rome to protect wooden structures from clay encasement."
    ],
    "psg": "The use of fire-resistant materials dates back centuries. A method of containing fire, including coating wood in vinegar and alum before encasing it in clay, was first used in China. It would then, many centuries later, be replicated by the Romans to protect their boats. And theatres in the UK used a similar method as recently as the 1500s to prevent stage curtains from setting alight. Alum is still used today in chemical and oil fire extinguishers. In more recent times, asbestos was commonly used as a fireproofing material, either alone or in combination with binders like cement. It was applied in different forms, such as sprayed coatings, pressed sheets, or as an additive in various products, including protective clothing fabrics and building materials. However, its use was banned in the UK in 1999 following evidence linking it to cancer. Asbestos was used from around the 1930s and was a particularly popular choice from the 1960s onwards, making it common in homes built or refurbished at this time. As a result, an entire industry dedicated to its removal and safe disposal has arisen. While asbestos is no longer deemed a suitable option, endothermic materials such as gypsum are still widely used. Fire doors, for example, use fire-resistant materials such as steel, gypsum, and aluminium. Fire door windows are made from borosilicate or ceramic glass, which provides higher fire resistance than regular glass.",
    "a": 1,
@@ -814,7 +814,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
     "It is most likely to be found in homes constructed immediately after the 1999 ban.",
     "It was primarily used in the 1930s, making it rare in houses built during the 1960s.",
     "Properties renovated or constructed after 1950 have a higher probability of containing it.",
-    "Its use was restricted exclusively to protective clothing and industrial cement binders rather thandomestic buildings."
+    "Its use was restricted exclusively to protective clothing and industrial cement binders rather than domestic buildings."
    ],
    "psg": "The use of fire-resistant materials dates back centuries. A method of containing fire, including coating wood in vinegar and alum before encasing it in clay, was first used in China. It would then, many centuries later, be replicated by the Romans to protect their boats. And theatres in the UK used a similar method as recently as the 1500s to prevent stage curtains from setting alight. Alum is still used today in chemical and oil fire extinguishers. In more recent times, asbestos was commonly used as a fireproofing material, either alone or in combination with binders like cement. It was applied in different forms, such as sprayed coatings, pressed sheets, or as an additive in various products, including protective clothing fabrics and building materials. However, its use was banned in the UK in 1999 following evidence linking it to cancer. Asbestos was used from around the 1930s and was a particularly popular choice from the 1960s onwards, making it common in homes built or refurbished at this time. As a result, an entire industry dedicated to its removal and safe disposal has arisen. While asbestos is no longer deemed a suitable option, endothermic materials such as gypsum are still widely used. Fire doors, for example, use fire-resistant materials such as steel, gypsum, and aluminium. Fire door windows are made from borosilicate or ceramic glass, which provides higher fire resistance than regular glass.",
    "a": 2,
@@ -824,7 +824,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following is categorized by the text as an “endothermic material” currently used in firesafety?",
+   "q": "Which of the following is categorized by the text as an “endothermic material” currently used in fire safety?",
    "o": [
     "Borosilicate glass",
     "Asbestos binders",

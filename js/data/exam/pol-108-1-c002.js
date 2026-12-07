@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c002'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "The whole country was in a state of shock when the national football team was ＿＿＿ from the World Cup rightafter the first game.",
+   "q": "The whole country was in a state of shock when the national football team was ＿＿＿ from the World Cup right after the first game.",
    "o": [
     "alleviated",
     "relieved",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c002'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Empathy and patience are crucial when we console those who are in the midst of ＿＿＿ over the loss of theirloved ones.",
+   "q": "Empathy and patience are crucial when we console those who are in the midst of ＿＿＿ over the loss of their loved ones.",
    "o": [
     "grieving",
     "oppressing",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Dozens of buildings in the town were destroyed in the earthquake; fortunately the 100-year-old churchremained ＿＿＿ .",
+   "q": "Dozens of buildings in the town were destroyed in the earthquake; fortunately the 100-year-old church remained ＿＿＿ .",
    "o": [
     "neutral",
     "edible",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c002'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Learning that he was ＿＿＿ to Harvard University, Shawn didn’t show any sign of excitement but worrybecause he couldn’t afford it.",
+   "q": "Learning that he was ＿＿＿ to Harvard University, Shawn didn’t show any sign of excitement but worry because he couldn’t afford it.",
    "o": [
     "transmitted",
     "permitted",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c002'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "If an earthquake occurs while you are driving, the standard operating ＿＿＿ to be followed is to stop the car andstay in it until the shaking stops.",
+   "q": "If an earthquake occurs while you are driving, the standard operating ＿＿＿ to be followed is to stop the car and stay in it until the shaking stops.",
    "o": [
     "potential",
     "precaution",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c002'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Jenny believed that it was her ＿＿＿ , not a mere coincidence, that she had come all the way to this farawayplace to meet and marry her husband.",
+   "q": "Jenny believed that it was her ＿＿＿ , not a mere coincidence, that she had come all the way to this faraway place to meet and marry her husband.",
    "o": [
     "destiny",
     "splendor",

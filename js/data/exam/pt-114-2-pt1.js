@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt1'] = {
    "o": [
     "硬腦膜（dura mater）的外層和內層之間形成硬膜靜脈竇（dural venous sinus）",
     "蛛網膜（arachnoid mater）會形成大腦鐮（falx cerebri）分隔左右大腦半球",
-    "蛛網膜（arachnoid mater）與軟腦膜（pia mater）之間稱作蛛網膜下腔（subarachnoidspace），充滿腦脊髓液（cerebrospinal fluid）",
+    "蛛網膜（arachnoid mater）與軟腦膜（pia mater）之間稱作蛛網膜下腔（subarachnoid space），充滿腦脊髓液（cerebrospinal fluid）",
     "腦室內的脈絡叢（choroid plexus）負責製造腦脊髓液（cerebrospinal fluid）"
    ],
    "a": 1,
@@ -234,7 +234,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt1'] = {
    "o": [
     "圍繞在鼻腔周圍，為含有空氣的空腔",
     "位於顴骨（zygomatic bone）、蝶骨（sphenoid bone）、鼻骨（nasal bone）及上頜骨（maxillary bone）中",
-    "腔室內皆襯有呼吸黏膜（respiratory mucosa），上皮組織為單層立方上皮（simple cuboidalepithelium）",
+    "腔室內皆襯有呼吸黏膜（respiratory mucosa），上皮組織為單層立方上皮（simple cuboidal epithelium）",
     "每個副鼻竇皆是封閉獨立的空間"
    ],
    "a": 0,
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "膽汁（bile）由肝細胞（hepatocyte）分泌後，若不經過膽囊（gallbladder）濃縮直接進入十二指腸（duodenum），其路徑順序下列何者正確？①總膽管（common bile duct） ②左右肝管（left/right hepatic duct） ③膽小管（bile canaliculi） ④總肝管（common hepaticduct） ⑤ 肝胰壺腹（hepatopancreatic amuplla）",
+   "q": "膽汁（bile）由肝細胞（hepatocyte）分泌後，若不經過膽囊（gallbladder）濃縮直接進入十二指腸（duodenum），其路徑順序下列何者正確？①總膽管（common bile duct） ②左右肝管（left/right hepatic duct） ③膽小管（bile canaliculi） ④總肝管（common hepatic duct） ⑤ 肝胰壺腹（hepatopancreatic amuplla）",
    "o": [
     "③④①②⑤",
     "③②④①⑤",
@@ -262,7 +262,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt1'] = {
    "o": [
     "鐮狀韌帶（falciform ligament）將肝臟固定於後腹壁（posterior abdominal wall）",
     "橫結腸繫膜（transverse mesocolon）可將空腸（jejunum）及迴腸（ileum）固定於後腹壁（posterior abdominal wall）",
-    "腸繫膜（mesentery）可將空腸（jejunum）及迴腸（ileum）固定於後腹壁（posterior abdominalwall）",
+    "腸繫膜（mesentery）可將空腸（jejunum）及迴腸（ileum）固定於後腹壁（posterior abdominal wall）",
     "十二指腸（duodenum）為腹膜內器官（intraperitoneal organ），由腸繫膜（mesentery）固定於後腹壁（posterior abdominal wall）"
    ],
    "a": 2,
@@ -288,10 +288,10 @@ window.APP_EXAM_PAPERS['pt-114-2-pt1'] = {
    "type": "single",
    "q": "下列關於下視丘（hypothalamus）調控腦下腺（pituitary gland）荷爾蒙分泌的敘述，何者正確？",
    "o": [
-    "下視丘的視上核（supraoptic nucleus）會將神經軸突（axon）投射到腦下腺前葉（anteriorlobe of pituitary gland），以調控其荷爾蒙分泌",
+    "下視丘的視上核（supraoptic nucleus）會將神經軸突（axon）投射到腦下腺前葉（anterior lobe of pituitary gland），以調控其荷爾蒙分泌",
     "下視丘的室旁核（paraventricular nucleus）會將神經軸突（axon）投射到腦下腺後葉（posterior lobe of pituitary gland），以調控其荷爾蒙分泌",
     "腦下腺門脈系統（hypophyseal portal system）是將下視丘分泌的荷爾蒙送至腦下腺後葉（posterior lobe of pituitary gland）",
-    "下視丘只會分泌釋放激素（releasing hormone）促進腦下腺前葉（anterior lobe ofpituitary gland）的分泌"
+    "下視丘只會分泌釋放激素（releasing hormone）促進腦下腺前葉（anterior lobe of pituitary gland）的分泌"
    ],
    "a": 1,
    "exp": "✅ (B) 室旁核（paraventricular nucleus）神經元軸突投射至腦下腺後葉，釋放催產素與血管加壓素。\n❌ (A) 視上核軸突投射至後葉，非前葉。\n❌ (C) 腦下腺門脈系統將下視丘激素送至前葉，非後葉；後葉由神經軸突直接支配。\n❌ (D) 下視丘亦分泌抑制激素（如dopamine抑制泌乳素），非僅釋放激素。\n📚 出處：Guyton & Hall 生理學，下視丘-腦下腺軸（hypothalamic-pituitary axis）"
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "運動過程中若無法散熱，可能會引起熱病（heat illness）。有關影響熱耐受力（heattolerance）的因子，下列何者錯誤？",
+   "q": "運動過程中若無法散熱，可能會引起熱病（heat illness）。有關影響熱耐受力（heat tolerance）的因子，下列何者錯誤？",
    "o": [
     "訓練狀態；在熱環境中訓練者或體能較強者較能調適熱壓力，顯示耐受力較佳",
     "年紀；年紀越大的長者在同樣強度運動中有較高心率，顯示年紀越大耐受力越差",
@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "三角肌收縮做出肩外展時，可能造成肱骨頭過度位移，撞擊肩峰喙突弓（coracoacromialarch），下列那一條肌肉收縮最無法防止此情形發生？",
+   "q": "三角肌收縮做出肩外展時，可能造成肱骨頭過度位移，撞擊肩峰喙突弓（coracoacromial arch），下列那一條肌肉收縮最無法防止此情形發生？",
    "o": [
     "棘下肌（infraspinatus）",
     "小圓肌（teres minor）",
@@ -792,7 +792,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "一足球員準備開自由球的過程中某個瞬間，測量到小腿／足部角加速度為30 rad/s²，此時髕腱與脛骨夾30度，肌腱距離膝關節旋轉中心3公分，小腿／足部的質量為3公斤，轉動慣量（moment ofInertia）為0.25 kg×m²，髕腱上的張力應為多少牛頓？",
+   "q": "一足球員準備開自由球的過程中某個瞬間，測量到小腿／足部角加速度為30 rad/s²，此時髕腱與脛骨夾30度，肌腱距離膝關節旋轉中心3公分，小腿／足部的質量為3公斤，轉動慣量（moment of Inertia）為0.25 kg×m²，髕腱上的張力應為多少牛頓？",
    "o": [
     "1500",
     "1000",
@@ -849,7 +849,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌肉收縮不產生踝關節外翻動作？①脛後肌（tibialis posterior） ②腓長肌（peroneus longus） ③腓腸肌（gastrocnemius） ④伸趾長肌（extensor digitorumlongus）",
+   "q": "下列那些肌肉收縮不產生踝關節外翻動作？①脛後肌（tibialis posterior） ②腓長肌（peroneus longus） ③腓腸肌（gastrocnemius） ④伸趾長肌（extensor digitorum longus）",
    "o": [
     "①②",
     "③④",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "足球運動中常使用的腳背踢（instep kicking）動作，當踢球腳在加速期間（accelerationphase）時，下列那條肌肉的收縮速度最快？",
+   "q": "足球運動中常使用的腳背踢（instep kicking）動作，當踢球腳在加速期間（acceleration phase）時，下列那條肌肉的收縮速度最快？",
    "o": [
     "股直肌（rectus femoris）",
     "腓腸肌（gastrocnemius）",
@@ -1130,7 +1130,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下圖為肌肉肌腱單元（musculotendinous unit）的模擬圖，與收縮元件（contractilecomponent）並聯的彈性元件（parallel elastic component ）所模擬的是那些組織？①肌膜（sarcolemma）②肌腱（tendons）③肌外膜（epimysium） ④肌束膜（perimysium）",
+   "q": "下圖為肌肉肌腱單元（musculotendinous unit）的模擬圖，與收縮元件（contractile component）並聯的彈性元件（parallel elastic component ）所模擬的是那些組織？①肌膜（sarcolemma）②肌腱（tendons）③肌外膜（epimysium） ④肌束膜（perimysium）",
    "o": [
     "①②③",
     "①③④",

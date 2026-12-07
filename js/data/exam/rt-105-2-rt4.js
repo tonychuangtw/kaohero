@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "有關通氣模式的啟動（trigger）和週期（cycle）變數的敘述如下表，何者錯誤？〔VS : Volume support；PRVC : Pressureregulated volume control；PAug : Pressure augmentation；APRV : Airway pressure release ventilation〕",
+   "q": "有關通氣模式的啟動（trigger）和週期（cycle）變數的敘述如下表，何者錯誤？〔VS : Volume support；PRVC : Pressure regulated volume control；PAug : Pressure augmentation；APRV : Airway pressure release ventilation〕",
    "o": [
     "①",
     "②",
@@ -650,8 +650,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "type": "single",
    "q": "下列圖形顯示病人使用的通氣模式為何？",
    "o": [
-    "容積目標同步間歇強制型通氣合併壓力支持型通氣（volume targeted synchronized intermittent mandatory ventilation withpressure support ventilation）",
-    "壓力目標同步間歇強制型通氣合併壓力支持型通氣（pressure targeted synchronized intermittent mandatory ventilation withpressure support ventilation）",
+    "容積目標同步間歇強制型通氣合併壓力支持型通氣（volume targeted synchronized intermittent mandatory ventilation with pressure support ventilation）",
+    "壓力目標同步間歇強制型通氣合併壓力支持型通氣（pressure targeted synchronized intermittent mandatory ventilation with pressure support ventilation）",
     "壓力支持型通氣（pressure support ventilation）",
     "比例輔助型通氣（proportional assist ventilation）"
    ],

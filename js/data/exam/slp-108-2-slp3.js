@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "5 歲兒童跟媽媽說：「小明說他想跟我們去動物園。」從上述語言樣本中，可觀察到兒童那些語言相關能力的萌發？①情境語言（contextualized） ②象徵性語言（figurative language） ③心智理論（theory ofmind） ④去情境語言（decontextualized） ⑤後設語言（metalinguistic）",
+   "q": "5 歲兒童跟媽媽說：「小明說他想跟我們去動物園。」從上述語言樣本中，可觀察到兒童那些語言相關能力的萌發？①情境語言（contextualized） ②象徵性語言（figurative language） ③心智理論（theory of mind） ④去情境語言（decontextualized） ⑤後設語言（metalinguistic）",
    "o": [
     "僅①②",
     "①②⑤",

@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e016'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "保險契約期間型態的損失分擔方式，主要包含試保期間（probationary period）與免責期間（eliminationperiod），請問下列何者敘述錯誤？",
+   "q": "保險契約期間型態的損失分擔方式，主要包含試保期間（probationary period）與免責期間（elimination period），請問下列何者敘述錯誤？",
    "o": [
     "保險契約生效後，承保責任必須經過一段時間才開始，稱之為試保期間",
     "保險事故發生之日至保險給付開始之間的期間，稱之為免責期間",
@@ -479,7 +479,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e016'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "保險公司在設計保險契約時，可採取那些方式來防阻逆選擇與道德危險的發生？①保單限額（PolicyLimits） ②除斥期間（Scheduled Period） ③自負額（Deductible） ④經驗費率（Experience Rating）",
+   "q": "保險公司在設計保險契約時，可採取那些方式來防阻逆選擇與道德危險的發生？①保單限額（Policy Limits） ②除斥期間（Scheduled Period） ③自負額（Deductible） ④經驗費率（Experience Rating）",
    "o": [
     "①②③",
     "①②④",

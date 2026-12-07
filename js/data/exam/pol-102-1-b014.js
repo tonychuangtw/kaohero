@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "The expedient and accurate ＿＿＿ of fire alarms or calls are significant factors in the successful outcomeof any incident.",
+   "q": "The expedient and accurate ＿＿＿ of fire alarms or calls are significant factors in the successful outcome of any incident.",
    "o": [
     "deleting",
     "shifting",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "By definition, an automatic fire suppression system can operate without human intervention. To do so itmust possess a means of detection, ＿＿＿ and delivery.",
+   "q": "By definition, an automatic fire suppression system can operate without human intervention. To do so it must possess a means of detection, ＿＿＿ and delivery.",
    "o": [
     "observation",
     "station",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Firefighters are ＿＿＿ extensively trained in firefighting, primarily to extinguish hazardous fires thatthreaten property and civilian or natural populations.",
+   "q": "Firefighters are ＿＿＿ extensively trained in firefighting, primarily to extinguish hazardous fires that threaten property and civilian or natural populations.",
    "o": [
     "investigators",
     "negotiators",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Buildings that are made of ＿＿＿ materials such as wood are different from so called \"fire-resistant\"buildings such as concrete high-rises.",
+   "q": "Buildings that are made of ＿＿＿ materials such as wood are different from so called \"fire-resistant\" buildings such as concrete high-rises.",
    "o": [
     "green",
     "flammable",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The images of fire professionals we see on television and in film are often romanticized versions ofday-to-day life on the job. For firefighters, no two days are alike, and the work is as varied as it is ＿＿＿ .",
+   "q": "The images of fire professionals we see on television and in film are often romanticized versions of day-to-day life on the job. For firefighters, no two days are alike, and the work is as varied as it is ＿＿＿ .",
    "o": [
     "unpredictable",
     "unnecessary",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b014'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "When called on to a medical emergency to care for a patient with a history of respiratory distress, it is bestto place the patient in a ＿＿＿ position.",
+   "q": "When called on to a medical emergency to care for a patient with a history of respiratory distress, it is best to place the patient in a ＿＿＿ position.",
    "o": [
     "supine",
     "sitting",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Fire control consists of depriving a fire of fuel, ＿＿＿ , heat and/or the chemical chain reaction that arenecessary to sustain itself or re-kindle.",
+   "q": "Fire control consists of depriving a fire of fuel, ＿＿＿ , heat and/or the chemical chain reaction that are necessary to sustain itself or re-kindle.",
    "o": [
     "oxygen",
     "liquid",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b014'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "While sometimes fires can be ＿＿＿ to small areas of a structure, wider collateral damage due to smoke,water, and burning embers is common.",
+   "q": "While sometimes fires can be ＿＿＿ to small areas of a structure, wider collateral damage due to smoke, water, and burning embers is common.",
    "o": [
     "limited",
     "dependent",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b014'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "The ＿＿＿ of modern industrialized life with a greater prominence of hazards has created an increase inthe skills needed in firefighting technology.",
+   "q": "The ＿＿＿ of modern industrialized life with a greater prominence of hazards has created an increase in the skills needed in firefighting technology.",
    "o": [
     "complexity",
     "simply",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b014'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "The fire department of Taipei City conducted a ＿＿＿ yesterday simulating the transfer of a suspectedH7N9 avian influenza patient to a hospital by using an ambulance with the driver's cabin isolated from therear cabin.",
+   "q": "The fire department of Taipei City conducted a ＿＿＿ yesterday simulating the transfer of a suspected H7N9 avian influenza patient to a hospital by using an ambulance with the driver's cabin isolated from the rear cabin.",
    "o": [
     "citation",
     "investigation",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b014'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Fire ＿＿＿ systems have a proven record for controlling and extinguishing unwanted fires. Many fireofficials recommend that every building, including residences, have fire sprinkler systems.",
+   "q": "Fire ＿＿＿ systems have a proven record for controlling and extinguishing unwanted fires. Many fire officials recommend that every building, including residences, have fire sprinkler systems.",
    "o": [
     "assistance",
     "suppression",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b014'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "You are fighting a fire with a hose in a large storeroom and find that the situation is too dangerous for youto remain there any longer. The room is so dark and so filled with thick smoke that you cannot see even ashort distance. You can best find your way out by ＿＿＿ .",
+   "q": "You are fighting a fire with a hose in a large storeroom and find that the situation is too dangerous for you to remain there any longer. The room is so dark and so filled with thick smoke that you cannot see even a short distance. You can best find your way out by ＿＿＿ .",
    "o": [
     "lighting a match",
     "using your recollection of where the door is located",

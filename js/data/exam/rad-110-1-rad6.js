@@ -930,7 +930,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為胜肽受體放射核種治療（peptide receptor radionuclide therapy）的劑量限制器官（dose-limitingorgan）？",
+   "q": "下列何者為胜肽受體放射核種治療（peptide receptor radionuclide therapy）的劑量限制器官（dose-limiting organ）？",
    "o": [
     "腦",
     "膀胱",

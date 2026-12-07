@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "關於自發性語言產生（spontaneous speech）的大腦處理歷程依序為下列何者？①運動皮質（motorcortex） ②渥尼克區（Wernicke's area） ③弓狀束（arcuate fasciculus） ④前運動皮質（premotorcortex）",
+   "q": "關於自發性語言產生（spontaneous speech）的大腦處理歷程依序為下列何者？①運動皮質（motor cortex） ②渥尼克區（Wernicke's area） ③弓狀束（arcuate fasciculus） ④前運動皮質（premotor cortex）",
    "o": [
     "②③①④",
     "④①③②",
@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "有 一 個 中 風 病 人 ， 視 力 及 聽 力 均 正 常 ， 在 波 士 頓 失 語 症 診 斷 測 驗 （ Boston Diagnostic AphasiaExamination, BDAE）上的表現如下：圖物唸名測驗（confrontation naming）分測驗得滿分，在語詞理解（word comprehension）得零分。請問他最可能的診斷是什麼？",
+   "q": "有 一 個 中 風 病 人 ， 視 力 及 聽 力 均 正 常 ， 在 波 士 頓 失 語 症 診 斷 測 驗 （ Boston Diagnostic Aphasia Examination, BDAE）上的表現如下：圖物唸名測驗（confrontation naming）分測驗得滿分，在語詞理解（word comprehension）得零分。請問他最可能的診斷是什麼？",
    "o": [
     "失智症（dementia）",
     "渥尼克失語症（Wernicke's aphasia）",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列運動言語障礙評估工具中，那些是以 ICF 架構中的活動與參與要素作為評估的目標？①FrenchayDysarthria Assessment ② Motor Speech Functional Communication Measures ③ Dysarthria ImpactProfile ④Communicative Participation Item Bank ⑤Munich Intelligibility Profile ⑥Apraxia Batteryfor Adults",
+   "q": "下列運動言語障礙評估工具中，那些是以 ICF 架構中的活動與參與要素作為評估的目標？①Frenchay Dysarthria Assessment ② Motor Speech Functional Communication Measures ③ Dysarthria Impact Profile ④Communicative Participation Item Bank ⑤Munich Intelligibility Profile ⑥Apraxia Battery for Adults",
    "o": [
     "②⑤⑥",
     "①③⑤",
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp2'] = {
    "o": [
     "運動過度型吶吃（hyperkinetic dysarthria）：感覺性小技巧（sensory tricks）",
     "運動不及型吶吃（hypokinetic dysarthria） ：延宕聽覺回饋（delayed auditory feedback）",
-    "單側上運動神經元型吶吃（unilateral upper motor neuron dysarthria）：最佳呼吸群（optimal breathgroup）",
+    "單側上運動神經元型吶吃（unilateral upper motor neuron dysarthria）：最佳呼吸群（optimal breath group）",
     "各類型之吶吃：對比重音練習（contrastive stress tasks）"
    ],
    "a": 2,

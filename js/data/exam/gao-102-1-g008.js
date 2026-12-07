@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['gao-102-1-g008'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "若縱軸為私有財的消費數量，而橫軸為地方公共財的提供數量。下列何者可表達「限額配合補助金」（closed-endedmatching grant）對地方政府預算限制式之影響？",
+   "q": "若縱軸為私有財的消費數量，而橫軸為地方公共財的提供數量。下列何者可表達「限額配合補助金」（closed-ended matching grant）對地方政府預算限制式之影響？",
    "o": [
     "",
     "",

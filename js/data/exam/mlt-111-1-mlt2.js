@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列那種組合最能區分急性淋巴球性白血病（acute lymphoblastic leukemia, ALL）與急性骨髓性白血病（acutemyeloid leukemia, AML）？",
+   "q": "下列那種組合最能區分急性淋巴球性白血病（acute lymphoblastic leukemia, ALL）與急性骨髓性白血病（acute myeloid leukemia, AML）？",
    "o": [
     "ALL：SBB(+)；AML：MPO(+)",
     "ALL：NSE(+)；AML：ACE(+)",
@@ -837,7 +837,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "病人檢驗結果為APTT 63秒，PT 39秒；APTT品管檢體為45秒，PT品管檢體為13秒；正常混合血漿（normalpooled plasma）之APTT平均45秒且PT平均為10秒。下列敘述何者正確？",
+   "q": "病人檢驗結果為APTT 63秒，PT 39秒；APTT品管檢體為45秒，PT品管檢體為13秒；正常混合血漿（normal pooled plasma）之APTT平均45秒且PT平均為10秒。下列敘述何者正確？",
    "o": [
     "當ISI為1.0時，INR為3.9",
     "當ISI為1.0時，INR為3.0",
@@ -935,7 +935,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗原其抗體最常見於國人新生兒同種免疫性嗜中性球缺乏症（neonatal alloimmune neutropenia,NAIN）？",
+   "q": "下列何種抗原其抗體最常見於國人新生兒同種免疫性嗜中性球缺乏症（neonatal alloimmune neutropenia, NAIN）？",
    "o": [
     "HNA-1a",
     "HNA-1c",

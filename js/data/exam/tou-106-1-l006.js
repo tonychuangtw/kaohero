@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Avant la Révolution, le peuple de Paris souffrait souvent de la faim. Le 14 juillet ＿＿＿ , les Parisiens se sontrévoltés et ont pris la prison de la Bastille.",
+   "q": "Avant la Révolution, le peuple de Paris souffrait souvent de la faim. Le 14 juillet ＿＿＿ , les Parisiens se sont révoltés et ont pris la prison de la Bastille.",
    "o": [
     "1798",
     "1879",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "La pyramide du Louvre a été conçue par l’architecte sino-américain ＿＿＿ . Elle est constituée de verre et de métal,située au milieu de la cour Napoléon du musée du Louvre à Paris.",
+   "q": "La pyramide du Louvre a été conçue par l’architecte sino-américain ＿＿＿ . Elle est constituée de verre et de métal, située au milieu de la cour Napoléon du musée du Louvre à Paris.",
    "o": [
     "Frédéric Borel",
     "Roland Castro",
@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Mesdames et messieurs, votre commandant ＿＿＿ bord, M. Lee, et l’ensemble de notre équipe voussouhaitent ＿＿＿ bienvenue à bord du vol Air France 330 à destination de Paris.",
+   "q": "Mesdames et messieurs, votre commandant ＿＿＿ bord, M. Lee, et l’ensemble de notre équipe vous souhaitent ＿＿＿ bienvenue à bord du vol Air France 330 à destination de Paris.",
    "o": [
     "du, le",
     "de, la",
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "D’après vos conditions de vente, les délais de livraison sont d’une semaine. ＿＿＿ , je n’ai toujours pas reçu lesarticles.",
+   "q": "D’après vos conditions de vente, les délais de livraison sont d’une semaine. ＿＿＿ , je n’ai toujours pas reçu les articles.",
    "o": [
     "Car",
     "Or",
@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "C’est un hôtel de quatre étoiles. Vous avez tout ce qu’il faut. Si vous avez besoin de quoi ＿＿＿ , vous pourrezappeler la réception.",
+   "q": "C’est un hôtel de quatre étoiles. Vous avez tout ce qu’il faut. Si vous avez besoin de quoi ＿＿＿ , vous pourrez appeler la réception.",
    "o": [
     "que",
     "ce soit",

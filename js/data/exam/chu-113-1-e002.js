@@ -714,7 +714,7 @@ window.APP_EXAM_PAPERS['chu-113-1-e002'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "According to this passage, which of the following is NOT mentioned among the most salient agents for advancinga nation’s culture?",
+   "q": "According to this passage, which of the following is NOT mentioned among the most salient agents for advancing a nation’s culture?",
    "o": [
     "Literature.",
     "Folklores.",

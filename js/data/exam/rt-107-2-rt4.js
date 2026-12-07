@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型（volume-controlled）通氣模式，潮氣容積設定為600 mL，吸氣為恆定波形（constantflow），流速（flow rate）設定 36 L/min，呼吸速率設定為15 bpm，請問其吸氣時間為何？",
+   "q": "病人使用容積控制型（volume-controlled）通氣模式，潮氣容積設定為600 mL，吸氣為恆定波形（constant flow），流速（flow rate）設定 36 L/min，呼吸速率設定為15 bpm，請問其吸氣時間為何？",
    "o": [
     "0.8秒",
     "1秒",
@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "有關壓力控制型通氣（pressure control ventilation）的控制變數（control variable）、限制變數（limitvariable）和週期變數（cycle variable）之敘述，何者正確？ ①控制變數為壓力 ②限制變數為時間 ③週期變數為流速 ④限制變數為壓力",
+   "q": "有關壓力控制型通氣（pressure control ventilation）的控制變數（control variable）、限制變數（limit variable）和週期變數（cycle variable）之敘述，何者正確？ ①控制變數為壓力 ②限制變數為時間 ③週期變數為流速 ④限制變數為壓力",
    "o": [
     "僅②③",
     "僅①③④",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "仰躺的急性呼吸衰竭病人，其肺部灌流較易重新分布至腹側，下列何者為最可能的機轉？ ①背側血管缺氧收縮（hypoxic vasoconstriction） ②腹部器官擠壓橫膈 ③外在性血管被壓縮（extrinsic vesselcompression）",
+   "q": "仰躺的急性呼吸衰竭病人，其肺部灌流較易重新分布至腹側，下列何者為最可能的機轉？ ①背側血管缺氧收縮（hypoxic vasoconstriction） ②腹部器官擠壓橫膈 ③外在性血管被壓縮（extrinsic vessel compression）",
    "o": [
     "僅②③",
     "僅①②",

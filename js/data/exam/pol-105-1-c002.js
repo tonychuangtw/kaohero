@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c002'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Capital punishment is a ＿＿＿ in modern societies. Many people today insist that no one has the right to takeanother person’s life, not even the criminal’s.",
+   "q": "Capital punishment is a ＿＿＿ in modern societies. Many people today insist that no one has the right to take another person’s life, not even the criminal’s.",
    "o": [
     "dispute",
     "distribution",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c002'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Nobody expects corruption to be ＿＿＿ in China. It is built into the system, a system without checks andbalances.",
+   "q": "Nobody expects corruption to be ＿＿＿ in China. It is built into the system, a system without checks and balances.",
    "o": [
     "detained",
     "eradicated",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c002'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "She works in a social ＿＿＿ dedicated to radically increasing the scale of energy access in developingcountries.",
+   "q": "She works in a social ＿＿＿ dedicated to radically increasing the scale of energy access in developing countries.",
    "o": [
     "installment",
     "enterprise",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c002'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "FoodCloud is a nonprofit food-sharing service that connects businesses, such as supermarkets or bakeries, withcharities seeking food ＿＿＿ .",
+   "q": "FoodCloud is a nonprofit food-sharing service that connects businesses, such as supermarkets or bakeries, with charities seeking food ＿＿＿ .",
    "o": [
     "career",
     "donation",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c002'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Renting a car in Morocco isn’t cheap, but it is possible to strike very good ＿＿＿ with some of the smallerdealers.",
+   "q": "Renting a car in Morocco isn’t cheap, but it is possible to strike very good ＿＿＿ with some of the smaller dealers.",
    "o": [
     "allies",
     "bargains",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c002'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "There is no shortage of challenging destinations for drivers in China, but Tibet is widely regarded as theone.",
+   "q": "There is no shortage of challenging destinations for drivers in China, but Tibet is widely regarded as the one.",
    "o": [
     "equivalent",
     "fragile",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c002'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Jack’s telephone bill is due today. He needs to pay it by midnight tonight; ＿＿＿ , the telephone company willdisconnect him.",
+   "q": "Jack’s telephone bill is due today. He needs to pay it by midnight tonight; ＿＿＿ , the telephone company will disconnect him.",
    "o": [
     "after all",
     "furthermore",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c002'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "The receptionist at the front desk looked busy; after he stopped to give us directions to the waiting area,he ＿＿＿ doing what he was previously busy with right away.",
+   "q": "The receptionist at the front desk looked busy; after he stopped to give us directions to the waiting area, he ＿＿＿ doing what he was previously busy with right away.",
    "o": [
     "maintained",
     "preserved",

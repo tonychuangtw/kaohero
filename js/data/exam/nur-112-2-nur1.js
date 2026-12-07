@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['nur-112-2-nur1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "尿 素 和 下 列 那 一 種 物 質 的 累 積 會 造 成 腎 臟 髓 質 組 織 間 的 高 滲 透 度 （ hyperosmolar medullary renalinterstitium）？",
+   "q": "尿 素 和 下 列 那 一 種 物 質 的 累 積 會 造 成 腎 臟 髓 質 組 織 間 的 高 滲 透 度 （ hyperosmolar medullary renal interstitium）？",
    "o": [
     "二氧化碳",
     "葡萄糖",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['nur-112-2-nur1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "李先生因持續便血而至醫院看診，醫師為他做了大腸鏡切片發現是乙狀結腸癌（Sigmoid Colon Cancer），且肝臟有一可疑病灶。手術切除大腸與部分肝臟之後的病理診斷為分化差的腺癌（poorly-differentiatedadenocarcinoma），分期為 T3N1M0。從這個診斷中可以得知下列那項資訊？",
+   "q": "李先生因持續便血而至醫院看診，醫師為他做了大腸鏡切片發現是乙狀結腸癌（Sigmoid Colon Cancer），且肝臟有一可疑病灶。手術切除大腸與部分肝臟之後的病理診斷為分化差的腺癌（poorly-differentiated adenocarcinoma），分期為 T3N1M0。從這個診斷中可以得知下列那項資訊？",
    "o": [
     "此惡性腫瘤來自間質細胞（mesenchymal cells）",
     "分化差（poorly-differentiated）是指腫瘤細胞和正常結腸細胞十分相似",

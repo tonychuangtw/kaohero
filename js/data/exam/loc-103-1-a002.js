@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['loc-103-1-a002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "the brave general who sacrificed his life in the war, the city built a statue of him and placed it in front of theCity Hall.",
+   "q": "the brave general who sacrificed his life in the war, the city built a statue of him and placed it in front of the City Hall.",
    "o": [
     "By means of",
     "At the cost of",
@@ -645,12 +645,12 @@ window.APP_EXAM_PAPERS['loc-103-1-a002'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "The city council wants traders to sign up to a voluntary code of conduct agreeing not to sell lagers and cidersstronger than 5.5 percent in a bid to stamp out drink-fuelled anti-social behavior.",
+   "q": "The city council wants traders to sign up to a voluntary code of conduct agreeing not to sell lagers and ciders stronger than 5.5 percent in a bid to stamp out drink-fuelled anti-social behavior.",
    "o": [
-    "The city council wants traders to voluntarily limit the sale of lagers and ciders to 5.5 percent of their dailybusinesses in order to reduce cases of anti-social behavior in the city.",
-    "The city council has asked traders in the city to agree to a proposal that no more than 5.5 percent of lagers andciders can be sold through bidding for the sake of social order.",
-    "The city council wants traders to sign a voluntary contract limiting the sale of lagers and ciders that areoverpriced so as to reduce anti-social behavior.",
-    "The city council has made a plan with traders to clear higher-strength lagers and ciders from shop shelves aroundthe city so as to curb anti-social behavior."
+    "The city council wants traders to voluntarily limit the sale of lagers and ciders to 5.5 percent of their daily businesses in order to reduce cases of anti-social behavior in the city.",
+    "The city council has asked traders in the city to agree to a proposal that no more than 5.5 percent of lagers and ciders can be sold through bidding for the sake of social order.",
+    "The city council wants traders to sign a voluntary contract limiting the sale of lagers and ciders that are overpriced so as to reduce anti-social behavior.",
+    "The city council has made a plan with traders to clear higher-strength lagers and ciders from shop shelves around the city so as to curb anti-social behavior."
    ],
    "a": 3,
    "exp": "✅ (D) 原句意為市議會希望業者簽署自願性行為準則，不販售酒精濃度高於 5.5% 的啤酒與蘋果酒，以杜絕酒後脫序行為；D 正確轉述為讓高酒精濃度飲品下架以抑制脫序行為。\n❌ (A) 誤把 5.5% 當成營業額比例，原句指的是酒精濃度。\n❌ (B) 誤將 bid 解為競標，原句的 in a bid to 是「試圖」。\n❌ (C) 原句限制的是酒精濃度，不是價格過高的商品。\n📚 出處：閱讀理解題，in a bid to 與 stronger than 5.5 percent 的語意"

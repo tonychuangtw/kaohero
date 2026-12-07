@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "對下列那幾條血管栓塞之中風病患，治療師應仔細評估運動失調（ataxia）的問題？①中大腦動脈（middlecerebral artery） ②後大腦動脈（posterior cerebral artery） ③基底動脈（basilar artery） ④椎動脈（vertebral artery）",
+   "q": "對下列那幾條血管栓塞之中風病患，治療師應仔細評估運動失調（ataxia）的問題？①中大腦動脈（middle cerebral artery） ②後大腦動脈（posterior cerebral artery） ③基底動脈（basilar artery） ④椎動脈（vertebral artery）",
    "o": [
     "①②③",
     "②③④",

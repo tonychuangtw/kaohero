@@ -371,8 +371,8 @@ window.APP_EXAM_PAPERS['phs-114-1-phs003'] = {
    "o": [
     "回憶偏差（recall bias）是一種訊息偏差（information bias）",
     "差別性分類錯誤（differential misclassification）可能造成原本無相關變成有相關，或原本有相關變成無相關",
-    "若有三組暴露組（例如：輕度、中度、重度吸菸），無差別性分類錯誤（nondifferentialmisclassification）對相對危險性（relative risk, RR）或勝算比（odds ratio, OR）的影響是趨向1",
-    "想要興訟的人，過度強調職場有關的暴露，這是願望偏差（wish bias） ，是報告偏差（reportingbias）的一種"
+    "若有三組暴露組（例如：輕度、中度、重度吸菸），無差別性分類錯誤（nondifferential misclassification）對相對危險性（relative risk, RR）或勝算比（odds ratio, OR）的影響是趨向1",
+    "想要興訟的人，過度強調職場有關的暴露，這是願望偏差（wish bias） ，是報告偏差（reporting bias）的一種"
    ],
    "a": 2,
    "exp": "✅ (C) 暴露有三個以上等級時，各組可彼此錯分，組間 RR 或 OR 可能靠近或遠離 1，無法一概判定方向。\n❌ (A) 病例與對照回憶過去暴露的準確度不同，屬訊息偏差。\n❌ (B) 差異性錯分可誇大、削弱甚至反轉原有關聯。\n❌ (D) 因期待訴訟結果而過度報告暴露，屬受個人願望影響的報告偏差。\n📚 出處：流行病學概念「多分類暴露的非差異性錯分與報告偏差」"

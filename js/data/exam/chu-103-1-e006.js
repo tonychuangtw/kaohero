@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e006'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Some people think that BMI is too general to be really useful. Despite the ＿＿＿ , there are strong positive aspectsof it.",
+   "q": "Some people think that BMI is too general to be really useful. Despite the ＿＿＿ , there are strong positive aspects of it.",
    "o": [
     "crisis",
     "conflict",

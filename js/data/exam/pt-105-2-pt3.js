@@ -818,7 +818,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt3'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "對於慢性棘上肌肌腱發炎（supraspinatus tendonitis）的治療，可採用何項治療最能有效促進新生的膠原纖維（collagenfiber）排列整齊？",
+   "q": "對於慢性棘上肌肌腱發炎（supraspinatus tendonitis）的治療，可採用何項治療最能有效促進新生的膠原纖維（collagen fiber）排列整齊？",
    "o": [
     "休息不動",
     "深部摩擦按摩（deep friction massage）",

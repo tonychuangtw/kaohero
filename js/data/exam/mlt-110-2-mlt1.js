@@ -810,7 +810,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "在全身性紅斑狼瘡（systemic lupus erythematosus）合併的廣泛性增生性腎絲球腎炎（diffuseglomerulonephritis）病變中，腎絲球出現金屬環（wire loop）變化的主要原因為下列何者？",
+   "q": "在全身性紅斑狼瘡（systemic lupus erythematosus）合併的廣泛性增生性腎絲球腎炎（diffuse glomerulonephritis）病變中，腎絲球出現金屬環（wire loop）變化的主要原因為下列何者？",
    "o": [
     "T細胞刺激腎絲球內環間膜細胞（intraglomerular mesangial cell）增生",
     "自體抗體與腎絲球內環間膜細胞（intraglomerular mesangial cell）結合，引發細胞傷害",
@@ -866,7 +866,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "多發性內分泌腫瘤症候群（multiple endocrine neoplasia syndrome）第一型（MEN-1）主要包含那幾種腫瘤或增生性病變？ ①甲狀腺髓樣癌（medullary carcinoma of thyroid） ②副甲狀腺增生或腺瘤（parathyroidhyperplasia or adenoma） ③胰臟內分泌細胞瘤（endocrine tumor of pancreas） ④腎上腺嗜鉻細胞瘤（phenochromocytoma of adrenal gland） ⑤腦下垂體腺瘤（pituitary adenoma）",
+   "q": "多發性內分泌腫瘤症候群（multiple endocrine neoplasia syndrome）第一型（MEN-1）主要包含那幾種腫瘤或增生性病變？ ①甲狀腺髓樣癌（medullary carcinoma of thyroid） ②副甲狀腺增生或腺瘤（parathyroid hyperplasia or adenoma） ③胰臟內分泌細胞瘤（endocrine tumor of pancreas） ④腎上腺嗜鉻細胞瘤（phenochromocytoma of adrenal gland） ⑤腦下垂體腺瘤（pituitary adenoma）",
    "o": [
     "①②④",
     "①③⑤",

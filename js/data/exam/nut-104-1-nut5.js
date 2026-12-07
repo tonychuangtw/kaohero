@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "足夠攝取量（Adequate Intakes, AI）是指當數據不足無法定出 RDA 值時，以健康者實際攝取量的數據衍算出來之營養素量，則下列何種營養素在國人膳食營養素參考攝取量修訂第七版（Dietary ReferenceIntakes, DRIs）中是以 AI 表示？",
+   "q": "足夠攝取量（Adequate Intakes, AI）是指當數據不足無法定出 RDA 值時，以健康者實際攝取量的數據衍算出來之營養素量，則下列何種營養素在國人膳食營養素參考攝取量修訂第七版（Dietary Reference Intakes, DRIs）中是以 AI 表示？",
    "o": [
     "鐵",
     "熱量",
@@ -362,7 +362,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut5'] = {
     "理性行動論（theory of reasoned action）為其前身",
     "自我效能（self-efficacy）是計畫行為理論中所新增的影響因子",
     "行為意向（behavioral intention）是決定某種行為是否發生的最直接影響因子",
-    "對於某些個人飲食行為而言，例如：是否攝取低脂飲食，態度（attitude）的影響比主觀規範（subjectivenorm）為大"
+    "對於某些個人飲食行為而言，例如：是否攝取低脂飲食，態度（attitude）的影響比主觀規範（subjective norm）為大"
    ],
    "a": 1,
    "exp": "✅ (B) 計畫行為理論新增的影響因子是「知覺行為控制（perceived behavioral control）」，自我效能只是知覺行為控制底下的次概念之一，故選項敘述不精確而為錯誤。\n❌ (A) 計畫行為理論由理性行動論延伸而來，加入知覺行為控制，敘述正確。\n❌ (C) 行為意向是預測行為最直接的前置因子，敘述正確。\n❌ (D) 對低脂飲食等個人飲食行為，態度通常比主觀規範更具影響力，敘述正確。\n📚 出處：Ajzen 計畫行為理論（Theory of Planned Behavior）；《營養教育與行為改變》"

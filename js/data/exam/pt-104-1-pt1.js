@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt1'] = {
     "髂股（iliofemoral）韌帶，又稱作Y韌帶，位於髖關節後方及上方，會限制其內收動作範圍",
     "恥股（pubofemoral）韌帶，位於髖關節後方及下方，會限制其內轉動作範圍",
     "坐股（ischiofemoral）韌帶，位於髖關節前方及下方，會限制其外轉動作範圍",
-    "髖關節外展動作範圍，是由恥股（pubofemoral ligament）和坐股（ischiofemoralligament）兩條韌帶限制"
+    "髖關節外展動作範圍，是由恥股（pubofemoral ligament）和坐股（ischiofemoral ligament）兩條韌帶限制"
    ],
    "a": 3,
    "exp": "✅ (D) 髖關節外展動作範圍受恥股韌帶（pubofemoral ligament）與坐股韌帶（ischiofemoral ligament）限制，故(D)正確。\n❌ (A) 髂股韌帶（Y 韌帶）位於髖關節前方，非後方，主要限制伸展與外轉。\n❌ (B) 恥股韌帶位於髖關節前下方，限制外展與伸展。\n❌ (C) 坐股韌帶位於髖關節後方，主要限制內轉與伸展。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，髖關節韌帶與動作限制"

@@ -572,7 +572,7 @@ window.APP_EXAM_PAPERS['chu-112-1-e029'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "圖示為一施加負偏壓之反相施密特觸發器，OPA 之輸出飽和電壓為 ± 10 V，若其遲滯電壓（hysteresisvoltage） VH 為 4 V，則該電路之 R1 電阻值為何？",
+   "q": "圖示為一施加負偏壓之反相施密特觸發器，OPA 之輸出飽和電壓為 ± 10 V，若其遲滯電壓（hysteresis voltage） VH 為 4 V，則該電路之 R1 電阻值為何？",
    "o": [
     "5 kΩ",
     "10 kΩ",

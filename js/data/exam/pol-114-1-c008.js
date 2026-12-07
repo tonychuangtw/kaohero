@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Premeditated murder is a ＿＿＿ , so it is common for the judge to sentence the guilty person to a prison term ofover 10 years.",
+   "q": "Premeditated murder is a ＿＿＿ , so it is common for the judge to sentence the guilty person to a prison term of over 10 years.",
    "o": [
     "witness",
     "felony",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c008'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Due to the rising concerns about public safely, education programs have been implemented to deal withdrug ＿＿＿ , juvenile delinquency, and gang crimes.",
+   "q": "Due to the rising concerns about public safely, education programs have been implemented to deal with drug ＿＿＿ , juvenile delinquency, and gang crimes.",
    "o": [
     "attention",
     "abortion",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "While many countries require police officers to have a university degree, most forces in the US just need theof a high-school diploma.",
+   "q": "While many countries require police officers to have a university degree, most forces in the US just need the of a high-school diploma.",
    "o": [
     "prevalence",
     "extension",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "An industry operator was ＿＿＿ upon arrival in Hong Kong over an alleged crime and prohibited from goinganywhere.",
+   "q": "An industry operator was ＿＿＿ upon arrival in Hong Kong over an alleged crime and prohibited from going anywhere.",
    "o": [
     "derailed",
     "detained",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Owing to sufficient evidence, it is not surprising that the police have ＿＿＿ the suspect ＿＿＿ rape and sexualassault.",
+   "q": "Owing to sufficient evidence, it is not surprising that the police have ＿＿＿ the suspect ＿＿＿ rape and sexual assault.",
    "o": [
     "conducted . . . by",
     "confused . . . with",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The Taichung City Police Department announced that technology like ＿＿＿ will be used to enhance publicsafety during this year’s Dajia Matsu Pilgrimage.",
+   "q": "The Taichung City Police Department announced that technology like ＿＿＿ will be used to enhance public safety during this year’s Dajia Matsu Pilgrimage.",
    "o": [
     "rings",
     "drones",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Yunlin District Prosecutor’s Office ＿＿＿ a press release, saying they would investigate a suspect involved inmanufacturing illegal weapons.",
+   "q": "Yunlin District Prosecutor’s Office ＿＿＿ a press release, saying they would investigate a suspect involved in manufacturing illegal weapons.",
    "o": [
     "issued",
     "deciphered",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "When you violate traffic ＿＿＿ , such as running a red light or speeding, the police will pull you over first, thenquestion you and finally give you a ticket.",
+   "q": "When you violate traffic ＿＿＿ , such as running a red light or speeding, the police will pull you over first, then question you and finally give you a ticket.",
    "o": [
     "detections",
     "validations",

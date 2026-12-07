@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "顎骨囊腫手術（jaw bone cyst）中，治療目的相同的術式為下列何者？①減壓術（decompression） ②Partschoperation ③造袋術（marsupialization） ④刮除術（curettage）",
+   "q": "顎骨囊腫手術（jaw bone cyst）中，治療目的相同的術式為下列何者？①減壓術（decompression） ②Partsch operation ③造袋術（marsupialization） ④刮除術（curettage）",
    "o": [
     "①②④",
     "②③④",

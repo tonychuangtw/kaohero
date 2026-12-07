@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
     "當人類以類似其他野生物種的方式，自然地生活，大自然本身就會賦予我們健康的生活方式",
     "當生病時，生活在大自然的人常藉由諮詢部落中其他人，以決定何種職能活動對其較有益",
     "人造的環境（artifical environment），就像大自然，本身就能提供我們健康生活的機會",
-    "生活在大自然中，促進本身健康的職能活動是源於一種內建的求生機制（survivalmechanism）"
+    "生活在大自然中，促進本身健康的職能活動是源於一種內建的求生機制（survival mechanism）"
    ],
    "a": 2,
    "exp": "✅ (C) 此敘述錯誤。人造環境（都市、辦公室、機械化生活）並不會像大自然一樣自動提供健康的職能機會，反而常造成久坐、活動單調、作息失衡等健康問題，必須靠有意識的設計與選擇才能創造健康的職能生活。\n❌ (A) 正確：Wilcock 認為依自然方式生活時，求生所需的狩獵採集等職能自然帶來規律活動與健康。\n❌ (B) 正確：傳統部落社會生病時常請教族人或長者，以決定該做哪些活動來恢復健康。\n❌ (D) 正確：職能被視為源於內建的求生機制，人透過做事滿足生存與適應需求。\n📚 出處：Wilcock《An Occupational Perspective of Health》——職能與健康的演化觀點"
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "根據美國職能治療學會 2002 年所制定的職能治療實務架構（ Occupational Therapy PracticeFramework） ，下列何者不屬於職能表現型式（ performance patterns） 的層次所呈現的問題？",
+   "q": "根據美國職能治療學會 2002 年所制定的職能治療實務架構（ Occupational Therapy Practice Framework） ，下列何者不屬於職能表現型式（ performance patterns） 的層次所呈現的問題？",
    "o": [
     "個案常因為忘了把車子停在哪裡，而不能回家",
     "小朋友因過動行為，常破壞上課秩序",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者對當時職能治療專業發展感到憂慮，而提出「出軌的職能治療（ derailment ofoccupational therapy）」 一詞？",
+   "q": "下列何者對當時職能治療專業發展感到憂慮，而提出「出軌的職能治療（ derailment of occupational therapy）」 一詞？",
    "o": [
     "Mary Reilly",
     "Phil Shannon",
@@ -791,7 +791,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "type": "single",
    "q": "有關物理儀器治療（ physical modality） 之敘述，下列何者錯誤？",
    "o": [
-    "主動運動（ active exercise） 、被動牽張（ passive stretching） 和關節鬆動（ jointmobilization） 之前，可以先提供熱敷（ hot packs） 、蠟療（ paraffin wax） 、和水療（ fluidotherapy） 等",
+    "主動運動（ active exercise） 、被動牽張（ passive stretching） 和關節鬆動（ joint mobilization） 之前，可以先提供熱敷（ hot packs） 、蠟療（ paraffin wax） 、和水療（ fluidotherapy） 等",
     "循環（ circulation） 不佳和敏感度（ sensibility） 不佳者，適宜提供熱敷（ hot packs） 、蠟療（ paraffin wax） 和水療（ fluidotherapy） 等",
     "急性發炎期過後為了增進組織修復（ tissue healing） ，可以先提供熱敷（ hot packs） 、蠟療 （paraffin wax） 和水療（ fluidotherapy） 等",
     "有水腫（ edema） 之患部，不建議提供熱敷（ hot packs） 、蠟療（ paraffin wax） 和水療（ fluidotherapy ）等"
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "根據美國職能治療學會於2008年發表的職能治療實務架構（Occupational Therapy PracticeFramework-II），下列何者不屬於表現技巧（performance skills）範圍？",
+   "q": "根據美國職能治療學會於2008年發表的職能治療實務架構（Occupational Therapy Practice Framework-II），下列何者不屬於表現技巧（performance skills）範圍？",
    "o": [
     "認知技巧（cognitive skills）",
     "處理技巧（processing skills）",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "有關職能調適理論（Occupational Adaptation Theory）所提出的職能調適過程（occupationaladaptation process），下列敘述何者錯誤？",
+   "q": "有關職能調適理論（Occupational Adaptation Theory）所提出的職能調適過程（occupational adaptation process），下列敘述何者錯誤？",
    "o": [
     "一個較好的調適過程是一種平衡（ equilibrium，homeostasis） 的狀態",
     "引用動態系統理論（ dynamic systems theory） 的概念來解釋職能調適過程",

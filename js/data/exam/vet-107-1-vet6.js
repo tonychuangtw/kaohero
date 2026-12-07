@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會造成嚴重軟組織感染？①土拉倫法氏菌（Francisella tularensis） ②小螺旋菌 （Spirillumminus） ③金黃色葡萄球菌（Staphylococcus aureus） ④創傷性弧菌（Vibrio vulnificus）",
+   "q": "下列何者會造成嚴重軟組織感染？①土拉倫法氏菌（Francisella tularensis） ②小螺旋菌 （Spirillum minus） ③金黃色葡萄球菌（Staphylococcus aureus） ④創傷性弧菌（Vibrio vulnificus）",
    "o": [
     "①②",
     "③④",

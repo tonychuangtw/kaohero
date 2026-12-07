@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "腕關節作橈側偏移（radial deviation）動作時，其中雙 V 韌帶系統（double V system）那二條韌帶會被拉緊？①掌側腕間韌帶內側肢（medial arm of palmar intercarpal ligament） ②掌側腕間韌帶外側肢（lateral arm of palmarintercarpal ligament） ③尺月韌帶（ulnolunate ligament） ④橈月韌帶（radiolunate ligament）",
+   "q": "腕關節作橈側偏移（radial deviation）動作時，其中雙 V 韌帶系統（double V system）那二條韌帶會被拉緊？①掌側腕間韌帶內側肢（medial arm of palmar intercarpal ligament） ②掌側腕間韌帶外側肢（lateral arm of palmar intercarpal ligament） ③尺月韌帶（ulnolunate ligament） ④橈月韌帶（radiolunate ligament）",
    "o": [
     "①③",
     "①④",

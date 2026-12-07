@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['imm-114-1-immc006'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是美國 2023 年「四年期國土安全總檢討」（Quadrennial Homeland Security Review,QHSR）所揭示的六項國土安全任務（missions）之一？",
+   "q": "下列何者是美國 2023 年「四年期國土安全總檢討」（Quadrennial Homeland Security Review, QHSR）所揭示的六項國土安全任務（missions）之一？",
    "o": [
     "防止新興傳染病的爆發和擴散",
     "建立一套天然災害的預測系統",

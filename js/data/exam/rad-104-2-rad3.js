@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "目前於數位化乳房攝影（digital mammography）中多數使用硒（selenium, Se）或碘化銫（鉈（CsI(Tl)）材質當作影像接收器（image receptor），試比較與一般增感屏X光片（screen film）於空間頻率（spatial frequency）與調制轉換函數（modulationtransfer function, MTF）的關係，下圖的A、B、C各代表何者？",
+   "q": "目前於數位化乳房攝影（digital mammography）中多數使用硒（selenium, Se）或碘化銫（鉈（CsI(Tl)）材質當作影像接收器（image receptor），試比較與一般增感屏X光片（screen film）於空間頻率（spatial frequency）與調制轉換函數（modulation transfer function, MTF）的關係，下圖的A、B、C各代表何者？",
    "o": [
     "A為screen film；B為Se；C為CsI(Tl)",
     "A為CsI(Tl)；B為screen film；C為Se",

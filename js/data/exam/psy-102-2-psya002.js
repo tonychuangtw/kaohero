@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['psy-102-2-psya002'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "根據 Harvey 等人（2004）對思考功能心理病理學實徵研究的整理，認為何種焦慮疾患較少被探究 recurrentthinking 的問題？",
+   "q": "根據 Harvey 等人（2004）對思考功能心理病理學實徵研究的整理，認為何種焦慮疾患較少被探究 recurrent thinking 的問題？",
    "o": [
     "特定畏懼症（Specific phobia）",
     "社交畏懼症（Social phobia）",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['psy-102-2-psya002'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何種人格疾患較可能與創傷後壓力症候群（post-traumatic stress disorder）或情感性疾患（mooddisorder）共病？",
+   "q": "下列何種人格疾患較可能與創傷後壓力症候群（post-traumatic stress disorder）或情感性疾患（mood disorder）共病？",
    "o": [
     "邊緣性（borderline）",
     "強迫型（obsessive-compulsive）",

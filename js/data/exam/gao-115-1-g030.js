@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['gao-115-1-g030'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "當政府對商品課稅導致價格改變因而產生所得效果（Income Effect）、替代效果（SubstitutionEffect），則下列何種情形下的超額負擔會愈大？",
+   "q": "當政府對商品課稅導致價格改變因而產生所得效果（Income Effect）、替代效果（Substitution Effect），則下列何種情形下的超額負擔會愈大？",
    "o": [
     "當所得效果愈小",
     "當所得效果愈大",

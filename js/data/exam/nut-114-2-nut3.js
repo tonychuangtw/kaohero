@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "依據美國心臟協會（American Heart Association）和美國心臟醫學會（American College ofCardiology）於2018年所提出的飲食減鈉指引，下列何者錯誤？",
+   "q": "依據美國心臟協會（American Heart Association）和美國心臟醫學會（American College of Cardiology）於2018年所提出的飲食減鈉指引，下列何者錯誤？",
    "o": [
     "血壓偏高的成年人應將每日鈉攝取量減至1,500 mg以下",
     "血壓正常的成年人每日不宜攝取超過6 g的鹽",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "依據2013年美國心臟醫學會（American College of Cardiology）／美國心臟協會（AmericanHeart Association）發表的臨床指引，下列何種運動型態最適合用於防治高血壓？",
+   "q": "依據2013年美國心臟醫學會（American College of Cardiology）／美國心臟協會（American Heart Association）發表的臨床指引，下列何種運動型態最適合用於防治高血壓？",
    "o": [
     "中至高強度的有氧運動，每週至少3～4次，平均每次40分鐘",
     "輕至中強度的有氧運動，每週至少3～4次，平均每次40分鐘",

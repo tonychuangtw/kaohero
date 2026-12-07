@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "DSM-5修訂過程中提出有關DSM-IV之缺點，下列何者為正確？①共病狀況太多 ②共病狀況太少 ③未分類（not otherwisespecified）之診斷太多 ④未分類之診斷太少",
+   "q": "DSM-5修訂過程中提出有關DSM-IV之缺點，下列何者為正確？①共病狀況太多 ②共病狀況太少 ③未分類（not otherwise specified）之診斷太多 ④未分類之診斷太少",
    "o": [
     "①③",
     "②④",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "根據DSM-5（精神疾病診斷準則手冊第五版），下列何者不屬於思覺失調類群及其他精神病症（schizophrenia spectrum andother psychotic disorders）分項？",
+   "q": "根據DSM-5（精神疾病診斷準則手冊第五版），下列何者不屬於思覺失調類群及其他精神病症（schizophrenia spectrum and other psychotic disorders）分項？",
    "o": [
     "情感思覺失調症（schizoaffective disorder）",
     "妄想型思覺失調症（paranoid schizophrenia）",
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot4'] = {
    "q": "職能治療師在社區心理衛生的服務中，以職能的觀點找出社區復元及治療的潛力；下列敘述何者錯誤？",
    "o": [
     "職能科學對社區心理衛生實務具影響力，因其描述社會與社區重要的職能本質",
-    "職能風險因素（occupational risk factors）是指職能剝奪（occupational deprivation）、職能疏離（occupationalalienation）及職能失衡（occupational imbalance）",
+    "職能風險因素（occupational risk factors）是指職能剝奪（occupational deprivation）、職能疏離（occupational alienation）及職能失衡（occupational imbalance）",
     "職能風險因素有助於其他專業人員對職能治療的了解",
     "在社區服務中，從職能治療師為個人設計的虛擬環境，能使個案獲得生活技能"
    ],
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列領導形式對團體的控制程度，由高至低加以排序：①促進式領導（facilitate leadership） ②諮詢式領導（advisoryleadership） ③指導式領導（directive leadership）",
+   "q": "下列領導形式對團體的控制程度，由高至低加以排序：①促進式領導（facilitate leadership） ②諮詢式領導（advisory leadership） ③指導式領導（directive leadership）",
    "o": [
     "③①②",
     "①②③",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "摩西（Mosey）提出的六種適應技巧，依個體發展正確的次序為：①知覺動作（perceptual motor） ②認知（cognitive）③自我認同（self-identity） ④性別認同（sexual identity） ⑤雙人互動（dyadic interaction） ⑥團體互動（groupinteraction）",
+   "q": "摩西（Mosey）提出的六種適應技巧，依個體發展正確的次序為：①知覺動作（perceptual motor） ②認知（cognitive）③自我認同（self-identity） ④性別認同（sexual identity） ⑤雙人互動（dyadic interaction） ⑥團體互動（group interaction）",
    "o": [
     "①②③④⑤⑥",
     "①②⑤⑥③④",

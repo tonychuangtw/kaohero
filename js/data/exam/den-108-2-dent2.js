@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "關於造釉細胞瘤（ameloblastoma）的顯微型態（microscopic pattern），主要可以分為濾泡型（follicularpattern）、叢狀型（plexiform pattern）、棘皮瘤型（acanthomatous pattern）、顆粒細胞型（granular cellpattern）、基底細胞型（basal cell pattern）， 以及纖維緻密型（desmoplastic pattern） 等六大類型，下列敘述何者錯誤？",
+   "q": "關於造釉細胞瘤（ameloblastoma）的顯微型態（microscopic pattern），主要可以分為濾泡型（follicular pattern）、叢狀型（plexiform pattern）、棘皮瘤型（acanthomatous pattern）、顆粒細胞型（granular cell pattern）、基底細胞型（basal cell pattern）， 以及纖維緻密型（desmoplastic pattern） 等六大類型，下列敘述何者錯誤？",
    "o": [
     "其中最罕見的顯微型態為基底細胞型",
     "濾泡型是造釉細胞瘤最常見的顯微型態之一",

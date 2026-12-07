@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['nut-109-1-nut1'] = {
    "o": [
     "一氧化氮（nitric oxide, NO）是一種氣體非自由基之訊號分子",
     "一氧化氮（nitric oxide, NO）可刺激鳥苷酸環化酶（guanylate cyclase）活性",
-    "一氧化氮合成酶（nitric oxide synthase, NOS）需要鉀離子活化後，合成一氧化氮（nitric oxide,NO）",
+    "一氧化氮合成酶（nitric oxide synthase, NOS）需要鉀離子活化後，合成一氧化氮（nitric oxide, NO）",
     "一氧化氮經由訊號傳遞路徑後，可刺激血管收縮"
    ],
    "a": 1,

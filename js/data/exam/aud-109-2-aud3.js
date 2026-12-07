@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關耳蝸麥克風（cochlear microphonic, CM）、總和電位（summating potential, SP）及複合動作電位（compoundaction potential, CAP）的敘述，下列何者正確？",
+   "q": "有關耳蝸麥克風（cochlear microphonic, CM）、總和電位（summating potential, SP）及複合動作電位（compound action potential, CAP）的敘述，下列何者正確？",
    "o": [
     "測量 SP 及 AP 的波幅時，通常使用峰間（peak-to-peak）振幅",
     "將負極放置在測試耳同側會得到負向的 CAP",

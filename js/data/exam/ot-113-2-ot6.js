@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "根據職能治療實務架構（Occupational Therapy Practice Framework, OTPF, 2014）和世界衛生組織之國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability, andHealth, ICF），下列那些是職能治療常考量的身體結構（body structures）因素？①神經系統 ②嗅覺③皮膚 ④肌張力 ⑤內分泌系統",
+   "q": "根據職能治療實務架構（Occupational Therapy Practice Framework, OTPF, 2014）和世界衛生組織之國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability, and Health, ICF），下列那些是職能治療常考量的身體結構（body structures）因素？①神經系統 ②嗅覺③皮膚 ④肌張力 ⑤內分泌系統",
    "o": [
     "②④⑤",
     "①③⑤",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "關於標準化表現分析（standardized performance analysis）及非標準化表現分析（nonstandardizedperformance analysis）的比較，下列何者最不適當？",
+   "q": "關於標準化表現分析（standardized performance analysis）及非標準化表現分析（nonstandardized performance analysis）的比較，下列何者最不適當？",
    "o": [
     "標準化表現分析有客觀一致的評估流程，方便比較不同個案間的結果",
     "標準化表現分析較具彈性，可以分析各種不同情境下的活動表現",
@@ -432,7 +432,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot6'] = {
     "表面效度（face validity）指評估工具可測量到特定理論概念及其潛在之組成",
     "因素分析（factor analysis）是驗證評估工具之效標效度（criterion validity）的一種方法",
     "一般來說，若專家認為「評估項目內容與特定主題有關」之一致性達50%，則可宣稱該項目具備內容效度（content validity）",
-    "同時效度（concurrent validity）與預測效度（predictive validity）都屬於效標效度（criterionvalidity）的範疇"
+    "同時效度（concurrent validity）與預測效度（predictive validity）都屬於效標效度（criterion validity）的範疇"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：效標效度（criterion validity）依時間關係分為同時效度（concurrent validity）與預測效度（predictive validity），此敘述正確。\n❌ (A) 表面效度指工具在外觀上看似能測量某概念，而非能測到理論概念與組成（此為建構效度）。\n❌ (B) 因素分析用以驗證建構效度，非效標效度。\n❌ (C) 內容效度須專家一致性達一定標準（一般建議至少0.8以上），50%不足以宣稱具內容效度。\n📚 出處：心理計量學效度分類（表面、內容、建構、效標效度）。"
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列關於評估之敘述，何者正確？①動態評估（dynamic evaluation）能涵蓋靜態評估（staticevaluation）之作用 ②動態評估不能取代靜態評估 ③動態評估比靜態評估更能指出問題之所在及預測病患對治療之反應 ④靜態評估比動態評估更能指出問題之所在及預測病患對治療之反應",
+   "q": "下列關於評估之敘述，何者正確？①動態評估（dynamic evaluation）能涵蓋靜態評估（static evaluation）之作用 ②動態評估不能取代靜態評估 ③動態評估比靜態評估更能指出問題之所在及預測病患對治療之反應 ④靜態評估比動態評估更能指出問題之所在及預測病患對治療之反應",
    "o": [
     "①③",
     "①④",
@@ -697,7 +697,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot6'] = {
    "q": "有關站立平衡維持，下列敘述何者最不適當？",
    "o": [
     "當身體重心受到大的干擾時，人傾向使用踝關節策略（ankle strategy）去維持平衡",
-    "當身體平衡受到干擾往前晃動時，比目魚肌（soleus muscle）會活化，執行踝關節策略（anklestrategy）以維持平衡",
+    "當身體平衡受到干擾往前晃動時，比目魚肌（soleus muscle）會活化，執行踝關節策略（ankle strategy）以維持平衡",
     "髖關節策略（hip strategy）主要是由髖關節、骨盆、軀幹共同作用，以維持平衡",
     "當身體重心受到快速干擾時，人傾向使用跨步策略（stepping strategy）去維持平衡，避免跌倒"
    ],
@@ -1017,7 +1017,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "針對社區基層照護（primary care）服務中，職能治療師可使用的健康促進方式（health promotionapproaches），下列敘述何者錯誤？",
+   "q": "針對社區基層照護（primary care）服務中，職能治療師可使用的健康促進方式（health promotion approaches），下列敘述何者錯誤？",
    "o": [
     "簡短辦公室介入（brief office interventions）為個案與健康專業人員間簡短、有目標性的互動介入，主要目標為改變健康行為",
     "健康素養介入（health literacy interventions）促進個案有能力獲得、理解與處理基本健康資訊，不包括可進行適當的健康相關決定",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項美國法案提供關於公共交通、輔助運輸客運系統或其他公共運行服務之特定規則（specificrules）？",
+   "q": "下列那一項美國法案提供關於公共交通、輔助運輸客運系統或其他公共運行服務之特定規則（specific rules）？",
    "o": [
     "1973年復健法（The Rehabilitation Act of 1973）",
     "1990年身心障礙者教育法案（Individuals with Disabilities Education Act of 1990）",

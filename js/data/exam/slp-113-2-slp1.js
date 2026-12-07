@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp1'] = {
    "type": "single",
    "q": "關於肌彈性空氣動力學理論（myoelastic-aerodynamic theory of phonation）之敘述，下列何者正確？",
    "o": [
-    "要起始發聲，聲帶需要內收以關閉聲門，這個動作是由杓間肌（interarytenoid muscle）與後環杓肌（posteriorcricoarytenoid muscle）共同完成",
+    "要起始發聲，聲帶需要內收以關閉聲門，這個動作是由杓間肌（interarytenoid muscle）與後環杓肌（posterior cricoarytenoid muscle）共同完成",
     "聲門關閉，聲門下的氣壓（聲門下壓）就會開始上升，當聲門下壓夠大時，會將聲帶撐開",
     "聲帶一被撐開，杓間肌（interarytenoid muscle）與後環杓肌（posterior cricoarytenoid muscle）就會主動動作，讓聲帶再次閉合",
     "聲帶再次閉合之後，形成一個狹窄的通道，使得聲帶間的壓力更大，而將聲帶再次擠開"

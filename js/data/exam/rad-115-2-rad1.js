@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "當每分鐘通氣量（minute ventilation）不變時，下列何種呼吸方式會有最大的肺泡通氣量（alveolarventilation）？",
+   "q": "當每分鐘通氣量（minute ventilation）不變時，下列何種呼吸方式會有最大的肺泡通氣量（alveolar ventilation）？",
    "o": [
     "以正常平靜狀態下的呼吸方式",
     "以小口且快速的呼吸方式",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Il était président du Front national(FN) de sa création, en 1972. Il a créé la surprise, le 21 avril 2002, en accédant ausecond tour des élections présidentielles face à Jacques Chirac. Il s’agit ＿＿＿ .",
+   "q": "Il était président du Front national(FN) de sa création, en 1972. Il a créé la surprise, le 21 avril 2002, en accédant au second tour des élections présidentielles face à Jacques Chirac. Il s’agit ＿＿＿ .",
    "o": [
     "d’Alain Juppé",
     "de Lionel Jospin",
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "\" Excusez-moi, madame, puis-je ＿＿＿ notre rendez-vous au lendemain? \" Parmi les quatre réponses suivantes,laquelle ne convient pas à la situation?",
+   "q": "\" Excusez-moi, madame, puis-je ＿＿＿ notre rendez-vous au lendemain? \" Parmi les quatre réponses suivantes, laquelle ne convient pas à la situation?",
    "o": [
     "rejeter",
     "remettre",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "est un des Châteaux de la Loire. Il est connu par son jardin potager. L'ensemble des jardins comprend unlabyrinthe planté de charmilles.",
+   "q": "est un des Châteaux de la Loire. Il est connu par son jardin potager. L'ensemble des jardins comprend un labyrinthe planté de charmilles.",
    "o": [
     "Le château d’Amboise",
     "Le château de Cheverny",
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Après le décollage, nous vous prions de rester à votre place, jusqu’à ce que le capitaine ＿＿＿ éteint le signal deceinture.",
+   "q": "Après le décollage, nous vous prions de rester à votre place, jusqu’à ce que le capitaine ＿＿＿ éteint le signal de ceinture.",
    "o": [
     "aurais",
     "ait",
@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "\"...ces îlots dont l'altitude ne dépasse pas 3 mètres au-dessus de la mer devraient être engloutis dans une cinquantained'années. \" Que signifie cette phrase?",
+   "q": "\"...ces îlots dont l'altitude ne dépasse pas 3 mètres au-dessus de la mer devraient être engloutis dans une cinquantaine d'années. \" Que signifie cette phrase?",
    "o": [
     "Ces îlots devraient agrandir.",
     "Ces îlots devraient disparaître.",

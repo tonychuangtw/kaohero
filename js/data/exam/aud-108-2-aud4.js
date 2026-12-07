@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud4'] = {
    "type": "single",
    "q": "關於使用皮質聽覺誘發電位（cortical auditory evoked potentials, CAEPs）評估嬰幼兒對聲音的接收能力，下列敘述何者正確？",
    "o": [
-    "CAEPs 需依賴神經同步放電而產生，因此對於聽神經頻譜病變（auditory neuropathy spectrumdisorder, ANSD）者，無法提供有用的訊息",
+    "CAEPs 需依賴神經同步放電而產生，因此對於聽神經頻譜病變（auditory neuropathy spectrum disorder, ANSD）者，無法提供有用的訊息",
     "CAEPs 只可使用語音來誘發",
     "不同音素誘發的 CAEPs 波形差異很大，所以只能使用特定音素來誘發，才容易辨識結果",
     "CAEPs 產生自聽覺皮質，因此可測試完整的聽覺系統"

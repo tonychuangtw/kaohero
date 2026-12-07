@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "依定義如ED₅₀表示藥物之median有效劑量（median effective dose），而LD₅₀表示其median致死劑量（medianlethal dose），則下列何藥之治療指數（therapeutic index）最小？",
+   "q": "依定義如ED₅₀表示藥物之median有效劑量（median effective dose），而LD₅₀表示其median致死劑量（median lethal dose），則下列何藥之治療指數（therapeutic index）最小？",
    "o": [
     "ED₅₀ = 0.1；LD₅₀ =1",
     "ED₅₀ = 1；LD₅₀ = 5",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "降血脂藥fenofibrate可運用於治療高VLDL之三酸甘油酯症（hypertriglyceridemias）。此藥可增加lipoproteinlipase（LPL）及apo A-I/II含量，也提升肝臟及骨骼肌內脂肪之氧化。下列何者為其作用標的？",
+   "q": "降血脂藥fenofibrate可運用於治療高VLDL之三酸甘油酯症（hypertriglyceridemias）。此藥可增加lipoprotein lipase（LPL）及apo A-I/II含量，也提升肝臟及骨骼肌內脂肪之氧化。下列何者為其作用標的？",
    "o": [
     "AMP-activated protein kinase（AMPK）",
     "peroxisome proliferator-activated receptor-alpha（PPAR-alpha）",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Spironolactone屬於保鉀利尿劑（potassium-sparing diuretics），其主要作用機制在拮抗集尿小管（collectingtubules）之上皮細胞內何種介質受體？",
+   "q": "Spironolactone屬於保鉀利尿劑（potassium-sparing diuretics），其主要作用機制在拮抗集尿小管（collecting tubules）之上皮細胞內何種介質受體？",
    "o": [
     "aldosterone",
     "androgen",

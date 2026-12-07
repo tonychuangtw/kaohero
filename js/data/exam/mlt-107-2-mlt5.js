@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "一癌症病人的正常組織DNA以綠色螢光標定，腫瘤組織的DNA則以紅色螢光標定，經array comparativegenomic hybridization分析後其中一染色體的結果如圖示，該染色體區段 a 的基因最有可能發生下列何種情形？",
+   "q": "一癌症病人的正常組織DNA以綠色螢光標定，腫瘤組織的DNA則以紅色螢光標定，經array comparative genomic hybridization分析後其中一染色體的結果如圖示，該染色體區段 a 的基因最有可能發生下列何種情形？",
    "o": [
     "基因倍增（Amplification）",
     "基因缺失（Deletion）",
@@ -804,7 +804,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "分子檢驗項目的開立，須提供臨床特異性（Clinical specificity）的資訊，下列何者正確？（TP: true positive,TN: true negative, FP: false positive, FN: false negative）",
+   "q": "分子檢驗項目的開立，須提供臨床特異性（Clinical specificity）的資訊，下列何者正確？（TP: true positive, TN: true negative, FP: false positive, FN: false negative）",
    "o": [
     "［TP /（TP＋FN）］×100",
     "［FN /（TP＋FN）］×100",
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "關於雜交捕獲技術（hybrid capture technology）檢測高危險型人類乳突病毒（Human Papillomavirus,HPV）感染的操作步驟順序，何者正確？①RNA/DNA雜交體被微孔板上的雜交體特異抗體捕獲②RNA/DNA雜交體與結合鹼性磷酸酯酶之游離型雜交體特異抗體反應 ③鹼性磷酸酯酶水解化學發光受質④HPV DNA與特異性RNA探針雜交 ⑤測量相對發光值",
+   "q": "關於雜交捕獲技術（hybrid capture technology）檢測高危險型人類乳突病毒（Human Papillomavirus, HPV）感染的操作步驟順序，何者正確？①RNA/DNA雜交體被微孔板上的雜交體特異抗體捕獲②RNA/DNA雜交體與結合鹼性磷酸酯酶之游離型雜交體特異抗體反應 ③鹼性磷酸酯酶水解化學發光受質④HPV DNA與特異性RNA探針雜交 ⑤測量相對發光值",
    "o": [
     "④①②③⑤",
     "①②③⑤④",

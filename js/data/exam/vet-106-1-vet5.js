@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['vet-106-1-vet5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列有關豬呼吸道冠狀病毒（porcine respiratory coronavirus，PRCV）與傳染性胃腸炎病毒（transmissible gastroenteritisvirus，TGEV）的敘述，何者錯誤？",
+   "q": "下列有關豬呼吸道冠狀病毒（porcine respiratory coronavirus，PRCV）與傳染性胃腸炎病毒（transmissible gastroenteritis virus，TGEV）的敘述，何者錯誤？",
    "o": [
     "兩者的基因非常相似",
     "PRCV是TGEV的變異株",

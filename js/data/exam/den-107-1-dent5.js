@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent5'] = {
     "先達成中心咬合的最大咬頭嵌合（maximum intercuspation）才進行側方運動以及前突運動的咬合調整",
     "調整最大咬頭嵌合（maximum intercuspation）時，咬合器應鎖定在中心位置（centric position）",
     "此時過早接觸最常出現在下顎牙齒的咬窩或邊緣嵴以及上顎舌側咬頭的舌側面",
-    "最大咬頭嵌合（maximum intercuspation）是要建立上顎後牙的舌側咬頭為主要的支持咬頭（supportingcusp）"
+    "最大咬頭嵌合（maximum intercuspation）是要建立上顎後牙的舌側咬頭為主要的支持咬頭（supporting cusp）"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此。中心咬合的早期接觸應出現在下顎的咬窩與邊緣嵴，以及上顎舌側咬頭的「內（頰）斜面」，不是舌側面。\n❌ (A) 正確。先完成中心的均勻接觸，才調整偏心運動。\n❌ (B) 正確。調整最大嵌合時咬合器必須鎖定在中心位。\n❌ (D) 正確。上顎舌側咬頭是全口義齒的主要支持咬頭。\n📚 出處：Zarb, Prosthodontic Treatment for Edentulous Patients，咬合調整章節"
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "醫療人員治療病人的醫學倫理，是基於下列四個倫理法則。尊重自主原則（the principle of respect forautonomy）、不傷害原則（the principle of non-maleficence）、行善原則（the principle of beneficence）及公平正義原則（the principle of justice）。一患者的上顎正中門齒斷裂，已無足夠圍箍效應（ferruleeffect），為保留此牙齒，而將此牙齒復形，除了做牙套之外，還必須施與牙冠增長術。當醫師在考量治療計畫時，符合上述那兩個原則？",
+   "q": "醫療人員治療病人的醫學倫理，是基於下列四個倫理法則。尊重自主原則（the principle of respect for autonomy）、不傷害原則（the principle of non-maleficence）、行善原則（the principle of beneficence）及公平正義原則（the principle of justice）。一患者的上顎正中門齒斷裂，已無足夠圍箍效應（ferrule effect），為保留此牙齒，而將此牙齒復形，除了做牙套之外，還必須施與牙冠增長術。當醫師在考量治療計畫時，符合上述那兩個原則？",
    "o": [
     "尊重自主和公平正義",
     "行善和不傷害",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "有關舌側板（lingual plate）之敘述，下列何者正確？①不需加鈎靠（rest）就具有間接固位體（indirectretainer）的功能 ②下緣須做成半梨狀以增加硬度 ③牙齦溝處須做平行封凹（parallel blockout）",
+   "q": "有關舌側板（lingual plate）之敘述，下列何者正確？①不需加鈎靠（rest）就具有間接固位體（indirect retainer）的功能 ②下緣須做成半梨狀以增加硬度 ③牙齦溝處須做平行封凹（parallel blockout）",
    "o": [
     "僅①②",
     "僅②③",
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "病患陳先生求診時，主訴是下顎前牙短且小，並且對冷熱有不舒服感，口內檢查如下圖所示。陳先生的口內狀況，根據American College of Prosthodontists（ACP）所訂定的PDI（Prosthodontic DiagnosticIndex），是屬於那一個Class？",
+   "q": "病患陳先生求診時，主訴是下顎前牙短且小，並且對冷熱有不舒服感，口內檢查如下圖所示。陳先生的口內狀況，根據American College of Prosthodontists（ACP）所訂定的PDI（Prosthodontic Diagnostic Index），是屬於那一個Class？",
    "o": [
     "Class I",
     "Class II",
@@ -1020,7 +1020,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent5'] = {
     "牙齒咬合急速的改變（acute change）可促使肌肉出現協同收縮 （co-contraction）並升高肌肉的緊張度（muscle tonus）",
     "緩慢的咬合改變（chronic change）可影響肌肉結構產生一定程度的調適反應（adaptive response）",
     "牙齒的咬合干擾是引起夜間磨牙的最主要因素之一",
-    "當下顎前突時，若有後牙的過早接觸（premature contact）使得前牙開咬，可謂之前突干擾（protrusiveinterference）"
+    "當下顎前突時，若有後牙的過早接觸（premature contact）使得前牙開咬，可謂之前突干擾（protrusive interference）"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此。現行證據並不支持咬合干擾是夜間磨牙的主要成因；夜間磨牙主要與中樞神經、睡眠喚醒反應與心理壓力有關。\n❌ (A) 正確。急遽的咬合改變會引起保護性的肌肉協同收縮與張力上升。\n❌ (B) 正確。緩慢的咬合改變可被肌肉系統逐步調適。\n❌ (D) 正確。前突時後牙的早接觸使前牙分開，即為前突干擾。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion，咬合與功能障礙章節"

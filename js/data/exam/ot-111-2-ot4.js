@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "時間的管理和運用受社會文化的情境所影響，下列那一個例子最符合24小時鐘點時間管理技術（24-hour clocktime-keeping technologies）的應用？",
+   "q": "時間的管理和運用受社會文化的情境所影響，下列那一個例子最符合24小時鐘點時間管理技術（24-hour clock time-keeping technologies）的應用？",
    "o": [
     "農民曆的節氣",
     "家庭的休閒活動規劃",
@@ -601,8 +601,8 @@ window.APP_EXAM_PAPERS['ot-111-2-ot4'] = {
    "o": [
     "TIC（task interfering cognition）TOC（task oriented cognition）技術強調任務引發的相關思考內容",
     "不良功能思考記錄表（Dysfunctional Thought Record），包含情境、行為、非理性信念的記錄",
-    "不良功能思考記錄表（Dysfunctional Thought Record），與TIC（task interfering cognition）TOC（taskoriented cognition）技術均是結合貝克（A. Beck）的認知治療概念使用",
-    "不良功能思考記錄表（Dysfunctional Thought Record），與TIC（task interfering cognition）TOC（taskoriented cognition）技術均是由職能治療師評估後填寫"
+    "不良功能思考記錄表（Dysfunctional Thought Record），與TIC（task interfering cognition）TOC（task oriented cognition）技術均是結合貝克（A. Beck）的認知治療概念使用",
+    "不良功能思考記錄表（Dysfunctional Thought Record），與TIC（task interfering cognition）TOC（task oriented cognition）技術均是由職能治療師評估後填寫"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：TIC（task interfering cognition，干擾任務的認知）與 TOC（task oriented cognition，任務導向認知）係由職能治療師觀察個案在實際任務中出現的思考內容，強調「任務引發」的相關思考，屬認知信念介入的一環。\n❌ (B) 不良功能思考記錄表記錄的是情境、自動化思考、情緒與替代性想法，並非記錄「行為」與「非理性信念」。\n❌ (C) 不良功能思考記錄表源自貝克認知治療，但 TIC／TOC 並非直接結合貝克認知治療概念使用，兩者取向不同。\n❌ (D) 兩項工具主要由個案自行記錄（如思考記錄表為個案回家作業），並非均由治療師評估後填寫。\n📚 出處：認知行為介入與職能治療認知參考架構（TIC/TOC 技術）；Beck 認知治療思考記錄表"
@@ -905,7 +905,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "在促進個案身體活動參與時，特別注重個案是否有達到自己訂下的目標，是應用人類職能模式（Model ofHuman Occupation）中的那一個概念？",
+   "q": "在促進個案身體活動參與時，特別注重個案是否有達到自己訂下的目標，是應用人類職能模式（Model of Human Occupation）中的那一個概念？",
    "o": [
     "職能表現",
     "習慣",
@@ -961,7 +961,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是Russinova（1999）提出心理衛生專業人員須具備的激勵希望能力（hope-inspiringcompetence）？",
+   "q": "下列何者不是Russinova（1999）提出心理衛生專業人員須具備的激勵希望能力（hope-inspiring competence）？",
    "o": [
     "相信精障者有復元的潛能",
     "對於不確定的未來／結果能有容忍力",

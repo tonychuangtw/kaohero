@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent3'] = {
    "q": "下列有關造牙本質細胞層（odontoblast layer）之敘述，何者錯誤？",
    "o": [
     "造牙本質細胞層位於健康的牙髓組織的最內層",
-    "牙冠（coronal）的牙髓組織的造牙本質細胞層的細胞密度比根管牙髓組織（radicularpulp）的高",
+    "牙冠（coronal）的牙髓組織的造牙本質細胞層的細胞密度比根管牙髓組織（radicular pulp）的高",
     "靠近根管的造牙本質細胞層細胞形狀較為扁平（cuboidal）",
     "較年輕的牙髓組織其造牙本質細胞（odontoblast）為較長的圓柱狀（tall columnar form）"
    ],
@@ -77,10 +77,10 @@ window.APP_EXAM_PAPERS['den-103-2-dent3'] = {
    "type": "single",
    "q": "下列對於牙髓組織神經發育與功能的敘述，何者正確？",
    "o": [
-    "有髓鞘的A神經纖維（myelinated A fiber）發育比無髓鞘的C神經纖維（unmyelinated Cfiber）早",
+    "有髓鞘的A神經纖維（myelinated A fiber）發育比無髓鞘的C神經纖維（unmyelinated C fiber）早",
     "牙髓組織中的A fiber約有90％為A-delta fiber，主要負責痛覺（pain）與本體感覺（proprioception）",
     "進行電刺激牙髓組織活性測試時，對電流刺激產生痛覺反應的神經纖維主要為A-delta fiber",
-    "牙髓組織中的交感神經纖維（sympathetic nerve fiber）來自頸中神經節（middle cervicalganglion）"
+    "牙髓組織中的交感神經纖維（sympathetic nerve fiber）來自頸中神經節（middle cervical ganglion）"
    ],
    "a": 2,
    "exp": "✅ (C) 電髓測試刺激的是有髓鞘的 A-delta 纖維，因此病人的感覺是短暫而尖銳的刺痛。\n❌ (A) 無髓鞘的 C 纖維發育「較早」。\n❌ (B) 牙髓中的 A 纖維約九成是 A-delta，負責的是痛覺而不是本體感覺（牙髓沒有本體感覺受器）。\n❌ (D) 牙髓的交感神經來自「頸上」神經節。\n📚 出處：Cohen's Pathways of the Pulp，牙髓神經生理章節"
@@ -1005,7 +1005,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent3'] = {
    "type": "single",
    "q": "有關根向復位翻瓣手術（apically repositioned flap）的敘述，下列何者正確？",
    "o": [
-    "它是囊袋減少手術（pocket reduction surgery），而非囊袋去除手術（pocket eliminationsurgery）",
+    "它是囊袋減少手術（pocket reduction surgery），而非囊袋去除手術（pocket elimination surgery）",
     "可做全皮層瓣（full-thickness flap）或半層皮瓣（partial-thickness flap）",
     "不可做垂直鬆弛性切開（vertical releasing incision）",
     "不可同時進行修骨手術（osseous surgery）"
@@ -1020,7 +1020,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent3'] = {
    "q": "下列有關同種異體骨移植體（allograft）的敘述何者正確？",
    "o": [
     "Allograft是在donor死亡後24小時內就要取出骨頭進行處理",
-    "FDBA（freeze-dried bone allograft）有osteoinduction的效果比DFDBA（decalcifiedfreeze-dried bone allograft）好",
+    "FDBA（freeze-dried bone allograft）有osteoinduction的效果比DFDBA（decalcified freeze-dried bone allograft）好",
     "FDBA會釋放出BMPs（bone morphogenetic proteins）",
     "臨床研究發現bone fill的效果，cortical DFDBA優於cancellous DFDBA"
    ],
@@ -1091,7 +1091,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent3'] = {
    "o": [
     "Streptococcus sanguis和Prevotella intermedia",
     "Prevotella intermedia和Prophyromonas gingivalis",
-    "Aggregatibacter actinomycetemcomitans和Tannerella forsythia（原Bacteriodesforsythus）",
+    "Aggregatibacter actinomycetemcomitans和Tannerella forsythia（原Bacteriodes forsythus）",
     "Streptococcus sanguis和Prophyromonas gingivalis"
    ],
    "a": 3,

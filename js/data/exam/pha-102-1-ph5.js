@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "若病人對penicillin的過敏是屬於type I反應，則下列何種抗生素可用來治療Streptococcuspneumoniae所引起的中耳炎？",
+   "q": "若病人對penicillin的過敏是屬於type I反應，則下列何種抗生素可用來治療Streptococcus pneumoniae所引起的中耳炎？",
    "o": [
     "Cefdinir",
     "Cefpodoxime",
@@ -484,10 +484,10 @@ window.APP_EXAM_PAPERS['pha-102-1-ph5'] = {
    "type": "single",
    "q": "根除Helicobacter pylori 感染之最佳bismuth-based 四合一療法之組合為何？",
    "o": [
-    "Omeprazole 20 mg 一天一次＋bismuth subsalicylate 525 mg 一天兩次＋metronidazole 500mg一天兩次＋tetracycline 500 mg一天兩次",
-    "Lansoprazole 30 mg一天一次＋bismuth subsalicylate 525 mg 一天兩次＋metronidazole 500mg一天兩次＋tetracycline 500 mg一天兩次",
-    "Pantoprazole 40 mg一天一次＋bismuth subsalicylate 525 mg 一天四次＋metronidazole 500mg一天四次＋tetracycline 500 mg一天四次",
-    "Rabeprazole 20 mg一天一次＋bismuth subsalicylate 525 mg 一天四次＋metronidazole 500mg一天四次＋tetracycline 500 mg一天四次"
+    "Omeprazole 20 mg 一天一次＋bismuth subsalicylate 525 mg 一天兩次＋metronidazole 500 mg一天兩次＋tetracycline 500 mg一天兩次",
+    "Lansoprazole 30 mg一天一次＋bismuth subsalicylate 525 mg 一天兩次＋metronidazole 500 mg一天兩次＋tetracycline 500 mg一天兩次",
+    "Pantoprazole 40 mg一天一次＋bismuth subsalicylate 525 mg 一天四次＋metronidazole 500 mg一天四次＋tetracycline 500 mg一天四次",
+    "Rabeprazole 20 mg一天一次＋bismuth subsalicylate 525 mg 一天四次＋metronidazole 500 mg一天四次＋tetracycline 500 mg一天四次"
    ],
    "a": 3,
    "exp": "✅ (D) 鉍劑四合一療法為質子幫浦抑制劑一天一至兩次，加上鉍劑、metronidazole 與 tetracycline 各一天四次。\n❌ (A) 三種抗菌成分的頻次不足。\n❌ (B) 同樣頻次不足。\n❌ (C) 鉍劑與抗生素頻次雖對，但整體組合非最佳選項。\n📚 出處：ACG H. pylori Treatment Guidelines"
@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列藥品何者會直接造成胃腸黏膜受損？①acetaminophen ②bisphosphonates ③ethacrynicacid ④amiodarone ⑤potassium chloride ⑥allopurinol",
+   "q": "下列藥品何者會直接造成胃腸黏膜受損？①acetaminophen ②bisphosphonates ③ethacrynic acid ④amiodarone ⑤potassium chloride ⑥allopurinol",
    "o": [
     "①④⑥",
     "②③⑤",
@@ -932,7 +932,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph5'] = {
    "type": "single",
    "q": "有關使用niacin（nicotinic acid）治療血脂異常的敘述，下列何者錯誤？",
    "o": [
-    "適合單一藥物治療，或合併膽酸清除劑，用於治療原發性高膽固醇血症（primaryhypercholesterolemia）",
+    "適合單一藥物治療，或合併膽酸清除劑，用於治療原發性高膽固醇血症（primary hypercholesterolemia）",
     "可作為治療高三酸甘油脂血症或糖尿病性血脂異常（diabetic dyslipidemia）之首選藥品",
     "常會引起臉紅與皮膚癢的不良反應，可於使用前服用325 mg aspirin以減輕不良反應",
     "與 laropiprant（一種 prostaglandin D₂ 拮抗劑）併服，會顯著增強臉紅與皮膚癢的不良反應"

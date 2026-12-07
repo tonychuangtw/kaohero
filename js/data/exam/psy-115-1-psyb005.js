@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psyb005'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Prochasks, DiClemente和Norcross（1992）認為個案對諮商的準備度有五個階段：前沉思期（precontemplation stage）、沉思期（contemplation stage）、準備期（preparationstage）、行動期（action stage）和維持期（maintenance stage），下列敘述何者正確？",
+   "q": "Prochasks, DiClemente和Norcross（1992）認為個案對諮商的準備度有五個階段：前沉思期（precontemplation stage）、沉思期（contemplation stage）、準備期（preparation stage）、行動期（action stage）和維持期（maintenance stage），下列敘述何者正確？",
    "o": [
     "因關心他們的人堅持下才尋求諮商的個案，處在「維持期」",
     "在「沉思期」階段，個案已經意識到自己的問題，但尚未認真承諾做出任何改變",

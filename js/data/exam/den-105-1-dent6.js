@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "在牙齒萌發期（eruptive phase）中，下列何者屬於功能性萌發期（functional eruptivephase）？",
+   "q": "在牙齒萌發期（eruptive phase）中，下列何者屬於功能性萌發期（functional eruptive phase）？",
    "o": [
     "牙齒與對咬牙接觸",
     "牙根開始形成",
@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "根據Frankl 的行為評估量表（Frankl Behavioral Rating Scale）可以將孩童看牙的合作與不合作行為分成四個類別變項，並且可以用\"+\"、\"-\" 符號來表示，對於明確不合作（definitelynegative）的行為可以記錄為：",
+   "q": "根據Frankl 的行為評估量表（Frankl Behavioral Rating Scale）可以將孩童看牙的合作與不合作行為分成四個類別變項，並且可以用\"+\"、\"-\" 符號來表示，對於明確不合作（definitely negative）的行為可以記錄為：",
    "o": [
     "\"+\"",
     "\"++\"",

@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['opt-107-2-opt2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "對於一個無水晶體的患者，合併有高度角膜散光，在驗配隱形眼鏡時，輔助以角膜地形圖（cornealtopography）之檢查，何種檢查資料對於驗配此患者提供最有用的資訊？",
+   "q": "對於一個無水晶體的患者，合併有高度角膜散光，在驗配隱形眼鏡時，輔助以角膜地形圖（corneal topography）之檢查，何種檢查資料對於驗配此患者提供最有用的資訊？",
    "o": [
     "角膜屈度圖（dioptric map）",
     "角膜標高圖（elevation map）",
@@ -620,7 +620,7 @@ window.APP_EXAM_PAPERS['opt-107-2-opt2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "陳先生的-6.00 D 近視眼可以完全被雙焦附加眼鏡（bifocal spectacles）所矯正，透過他的雙焦附加（bifocaladd），他的明視範圍（clear range of vision）從 100 cm 到 20 cm，全景深為 1.50 D，則他真正的調節幅度（true amplitude of accomodation）為何？",
+   "q": "陳先生的-6.00 D 近視眼可以完全被雙焦附加眼鏡（bifocal spectacles）所矯正，透過他的雙焦附加（bifocal add），他的明視範圍（clear range of vision）從 100 cm 到 20 cm，全景深為 1.50 D，則他真正的調節幅度（true amplitude of accomodation）為何？",
    "o": [
     "1.00 D",
     "1.50 D",

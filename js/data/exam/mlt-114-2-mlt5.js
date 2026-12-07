@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "假性乳糜性積液（pseudochylous effusion）有下列何種結晶出現，可與真性乳糜性積液（chylouseffusion）做區分？",
+   "q": "假性乳糜性積液（pseudochylous effusion）有下列何種結晶出現，可與真性乳糜性積液（chylous effusion）做區分？",
    "o": [
     "尿酸",
     "膽固醇",
@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "針對單一核苷酸多型性（single nucleotide polymorphism, SNP）或單一核苷酸變異（single nucleotidevariation, SNV）晶片的臨床檢驗應用，下列敘述何者最不適當？",
+   "q": "針對單一核苷酸多型性（single nucleotide polymorphism, SNP）或單一核苷酸變異（single nucleotide variation, SNV）晶片的臨床檢驗應用，下列敘述何者最不適當？",
    "o": [
     "可用於已知 HLA 相關藥物基因體檢測",
     "可以檢驗受試者具有特定疾病的發生風險",
@@ -796,7 +796,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt5'] = {
    "o": [
     "二維電泳分析（2D-PAGE）",
     "磁珠親和分離法（Beadbased affinity fractionation）",
-    "螢光染劑標示二維凝膠電泳（fluorescent two dimensional difference in-gel electrophoresis,fluorescent 2D-DIGE）",
+    "螢光染劑標示二維凝膠電泳（fluorescent two dimensional difference in-gel electrophoresis, fluorescent 2D-DIGE）",
     "膠體過濾層析法（gel filtration chromatography）"
    ],
    "a": 2,
@@ -992,7 +992,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt5'] = {
    "q": "選擇適合的分子檢驗方法進行細菌分型鑑定時，下列敘述何者最不適當？",
    "o": [
     "聚合酶連鎖反應分型法的準確性略低於脈衝式電泳分型法（pulsed field gel electrophoresis）",
-    "配合 DNA 雜交法可以增加限制酶片段長度多型性分型法（restriction fragment length polymorphism,RFLP）的辨識性與應用性",
+    "配合 DNA 雜交法可以增加限制酶片段長度多型性分型法（restriction fragment length polymorphism, RFLP）的辨識性與應用性",
     "若無已建立之標準資料庫，不易比對不同地區之菌株資訊",
     "脈衝式電泳分型法（pulsed field gel electrophoresis）可以得到欲鑑定細菌的基因序列"
    ],

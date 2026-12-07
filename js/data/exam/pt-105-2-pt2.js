@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "美國物理治療學會（American Physical Therapy Association, APTA）在西元 2002 年所訂定的 7 個專業核心價值（corevalues），其中不包括：",
+   "q": "美國物理治療學會（American Physical Therapy Association, APTA）在西元 2002 年所訂定的 7 個專業核心價值（core values），其中不包括：",
    "o": [
     "利他（altruism）",
     "正直（integrity）",

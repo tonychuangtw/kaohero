@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "一位22歲男性，在一次身體例行檢查中發現週邊血液白血球215,720/µL， 血小板719,000/µL，血紅素12.0 g/dL；白血球分類結果blast 1%、promyelocyte 12.75%、myelocyte 22.75%、metamyelocyte 8%、band neutrophil 12.5%、segmentedneutrophil 34.25%、eosinophil 3.75%、basophil 3.5%；理學檢查有脾腫大，leukocytealkaline phosphatase（LAP）score 19（參考值為75～175），則此人最有可能罹患下列何種疾病？",
+   "q": "一位22歲男性，在一次身體例行檢查中發現週邊血液白血球215,720/µL， 血小板719,000/µL，血紅素12.0 g/dL；白血球分類結果blast 1%、promyelocyte 12.75%、myelocyte 22.75%、metamyelocyte 8%、band neutrophil 12.5%、segmented neutrophil 34.25%、eosinophil 3.75%、basophil 3.5%；理學檢查有脾腫大，leukocyte alkaline phosphatase（LAP）score 19（參考值為75～175），則此人最有可能罹患下列何種疾病？",
    "o": [
     "chronic myeloid leukemia",
     "acute myeloid leukemia",
@@ -765,7 +765,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "34歲女性，因出血問題就診，實驗室檢驗如下：血色素11.6 g/dL、血小板180,000/mm³、PT 13.8秒（參考值11.3～14.6秒）、PTT 99秒（參考值25～34秒）、出血時間正常、PTTmixing test 70秒、dRVVT檢查78秒（參考值29.6～42.9秒）、第八因子78%（參考值50～158%），則最可能之診斷為何？",
+   "q": "34歲女性，因出血問題就診，實驗室檢驗如下：血色素11.6 g/dL、血小板180,000/mm³、PT 13.8秒（參考值11.3～14.6秒）、PTT 99秒（參考值25～34秒）、出血時間正常、PTT mixing test 70秒、dRVVT檢查78秒（參考值29.6～42.9秒）、第八因子78%（參考值50～158%），則最可能之診斷為何？",
    "o": [
     "後天A型血友病",
     "A型血友病",
@@ -864,7 +864,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "遺傳性血小板疾病中，血小板數目低，出血時間延長，顯微鏡下血小板體積偏小（meanplatelet volume低於正常）；則下列何種疾病最符合鑑別診斷？",
+   "q": "遺傳性血小板疾病中，血小板數目低，出血時間延長，顯微鏡下血小板體積偏小（mean platelet volume低於正常）；則下列何種疾病最符合鑑別診斷？",
    "o": [
     "MYH9 mutation",
     "Bernard Soulier syndrome",

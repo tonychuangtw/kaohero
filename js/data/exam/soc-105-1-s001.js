@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['soc-105-1-s001'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列有關十八世紀末「慈善組織會社（Charity Organization Society）」與「睦鄰公社運動（SettlementMovement）」的敘述，何者錯誤？",
+   "q": "下列有關十八世紀末「慈善組織會社（Charity Organization Society）」與「睦鄰公社運動（Settlement Movement）」的敘述，何者錯誤？",
    "o": [
     "當代社會工作的歷史緣起，幾乎都可以追溯自這兩個組織的各種行動方針與原則",
     "「慈善組織會社」傾向認為個人是社會問題產生的原因，友善訪問員則是運用科學慈善方法變遷個人的工具",

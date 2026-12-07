@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psyb004'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "趙小姐是科技公司的中階主管，工作時間長壓力大，最近被診斷患有大腸激躁症（irritable bowelsyndrome, IBS），下列有關 IBS 的敘述何者錯誤？",
+   "q": "趙小姐是科技公司的中階主管，工作時間長壓力大，最近被診斷患有大腸激躁症（irritable bowel syndrome, IBS），下列有關 IBS 的敘述何者錯誤？",
    "o": [
     "壓力可能影響 IBS 的發作",
     "IBS 的發作也會成為患者的壓力源",

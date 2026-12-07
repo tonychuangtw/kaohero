@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt1'] = {
     "眼窩內壁（medial wall）由上頜骨（maxillary bone）、腭骨（palatine bone）、淚骨（lacrimal bone）和蝶骨​（ sphenoid bone）組成",
     "眼窩外壁（lateral wall）由蝶骨（sphenoid bone）和顴骨（zygomatic bone）組成",
     "眼窩頂（roof）由蝶骨（sphenoid bone）和額骨（ frontal bone）組成",
-    "眼窩地板（floor）由顴骨（zygomatic bone）、上頜骨（maxillary bone）和腭骨（palatinebone）組成"
+    "眼窩地板（floor）由顴骨（zygomatic bone）、上頜骨（maxillary bone）和腭骨（palatine bone）組成"
    ],
    "a": 0,
    "exp": "✅ (A) 眼窩內壁由上頜骨額突、淚骨、篩骨紙板及蝶骨體構成。此項漏列篩骨，誤列屬於眼窩底的腭骨。\n❌ (B) 外壁前方為顴骨，後方為蝶骨大翼。\n❌ (C) 眼窩頂主要由額骨眶板構成，後方有蝶骨小翼。\n❌ (D) 眼窩底以頭側緊鄰上頜竇的上頜骨為主，另有顴骨及少部分腭骨。\n📚 出處：眼窩解剖學「骨性眼窩四壁」"
@@ -245,8 +245,8 @@ window.APP_EXAM_PAPERS['opt-115-2-opt1'] = {
    "type": "single",
    "q": "關於視覺路徑之血液供應，下列何者正確？",
    "o": [
-    "視輻射 （optic radiation）和視覺皮質（visual cortex）之血液供應來自大腦中動脈（middlecerebral artery）和大腦後動脈 （posterior cerebral artery）",
-    "大腦中動脈（middel cerebral artery）阻塞會產生黃斑保留同側一致性（macular-sparingcongruous homonymous）的視野缺損",
+    "視輻射 （optic radiation）和視覺皮質（visual cortex）之血液供應來自大腦中動脈（middle cerebral artery）和大腦後動脈 （posterior cerebral artery）",
+    "大腦中動脈（middel cerebral artery）阻塞會產生黃斑保留同側一致性（macular-sparing congruous homonymous）的視野缺損",
     "眼內視神經（intraocular portion of optic nerve）的血液供應唯一來自中心網膜動脈（central retinal artery）",
     "大腦枕葉的血液（occipital lobe）是由大腦中動脈（middle cerebral artery）供應"
    ],
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt1'] = {
    "type": "single",
    "q": "正常的視野檢查報告中，在靠兩眼的顳側會有1個盲點（blind spot），有關盲點之敘述下列何者錯誤？",
    "o": [
-    "盲點是視神經頭中凹陷的杯狀部分（up of optic nerve head），所以杯盤比（cup to discratio）越大的病人，盲點範圍也越大",
+    "盲點是視神經頭中凹陷的杯狀部分（up of optic nerve head），所以杯盤比（cup to disc ratio）越大的病人，盲點範圍也越大",
     "這個部分沒有視網膜的錐狀和桿狀細胞，所以對光沒有反應",
     "這個部位主要由視網膜的神經節細胞軸突（retinal ganglion cell axons）組成",
     "正常情況下，在眼球內部這裡的神經軸突沒有髓鞘包覆（unmyelinated axons），到達鞏膜篩板（lamina cribrosa）後才有髓鞘包覆"
@@ -306,7 +306,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt1'] = {
     "小美“忽見左方有一肌肉猛男走來......”，此「忽見」反應引起 小美眼球向左快速動作，乃由小美雙眼左側周邊視野影像訊息傳入右側大腦前運動皮質區（premotor cortex），再傳入左側橋腦中央旁網狀形成（pontine paramedian reticular formation，PPRF），發生向左掃視運動（saccadic movement）",
     "左側橋腦中央旁網狀形成（pontine paramedian reticular formation，PPRF） 可經右側的內側縱束（medial longitudinal fasciculus, MLF）到右側動眼神經核，引起右眼內直肌收縮",
     "小美“目不轉睛地追隨猛男的身影直到他走到右方一穿比基尼泳裝美女處.........”，此「目不轉睛地追隨猛男的身影走到右方」之眼球水平動作乃視網膜中央凹附近的影像移動引發向右追視運動（pursuit movement）",
-    "向右追視運動（pursuit movement） 由左側的橋腦中央旁網狀形成（pontine paramedianreticular formation，PPRF） 所掌控"
+    "向右追視運動（pursuit movement） 由左側的橋腦中央旁網狀形成（pontine paramedian reticular formation，PPRF） 所掌控"
    ],
    "a": 3,
    "exp": "✅ (D) 向右平滑追視仰賴視覺運動皮質、橋腦核與小腦等路徑。左側 PPRF 主要驅動向左的水平掃視。\n❌ (A) 左側目標出現在右半球的視野表徵區，右側額葉眼動區可驅動左側 PPRF，使雙眼迅速轉向左方。\n❌ (B) 左側 PPRF 經左外展神經核的中間神經元，沿右內側縱束連到右動眼神經核，使右眼內收。\n❌ (C) 目標影像在中央凹附近滑動可引發追視，讓雙眼跟上向右移動的目標。\n📚 出處：眼球運動生理學「水平掃視與平滑追視的中樞路徑」"
@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt1'] = {
    "o": [
     "其副交感神經的節後纖維由睫狀神經節（ciliary ganglion）發出並投射到淚腺",
     "其交感神經源自頸上神經節（superior cervical ganglion）並通過翼腭神經節（pterygopalatine ganglion）投射到淚腺",
-    "其交感神經源自頸上神經節（superior cervical ganglion）並通過睫狀神經節（ciliaryganglion）投射到淚腺",
+    "其交感神經源自頸上神經節（superior cervical ganglion）並通過睫狀神經節（ciliary ganglion）投射到淚腺",
     "支配淚腺的交感與副交感神經皆起源於第 7 對腦神經副核"
    ],
    "a": 1,
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "光照時錐狀細胞光感受器電位發生機制，依序為何？①激活磷酸二酯酶，把環鳥苷單磷酸（cyclicguanosine monophosphate，cGMP）水解為鳥苷酸，降低了cGMP的濃度 ②視網膜視光素（photopsin）蛋白結構改變，激活三磷酸腺苷結合蛋白 ③鈉離子通道關閉 ④突觸區遞質釋放減少",
+   "q": "光照時錐狀細胞光感受器電位發生機制，依序為何？①激活磷酸二酯酶，把環鳥苷單磷酸（cyclic guanosine monophosphate，cGMP）水解為鳥苷酸，降低了cGMP的濃度 ②視網膜視光素（photopsin）蛋白結構改變，激活三磷酸腺苷結合蛋白 ③鈉離子通道關閉 ④突觸區遞質釋放減少",
    "o": [
     "②①③④",
     "①③②④",

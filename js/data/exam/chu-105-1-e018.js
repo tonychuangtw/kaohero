@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e018'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "有一字串如下：Received: from mail174.nps.gov (202.61.254.180) by mail174.nps.gov (202.61.254.180) withMicrosoft SMTP Server (TLS) id 11.0.123.7; Fri, 20 Nov 2015 14:10:55 +0800，試問 SMTP 指的是什麼？",
+   "q": "有一字串如下：Received: from mail174.nps.gov (202.61.254.180) by mail174.nps.gov (202.61.254.180) with Microsoft SMTP Server (TLS) id 11.0.123.7; Fri, 20 Nov 2015 14:10:55 +0800，試問 SMTP 指的是什麼？",
    "o": [
     "Simulation Mail Transfer Protocol",
     "Syntax Mail Transfer Protocol",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e018'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "為了確保資料處理的安全性，政府機關通常會導入「資訊安全管理系統（Information Security ManagementSystem, ISMS）」，此處所指的「系統」是：",
+   "q": "為了確保資料處理的安全性，政府機關通常會導入「資訊安全管理系統（Information Security Management System, ISMS）」，此處所指的「系統」是：",
    "o": [
     "資訊系統",
     "網站系統",
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e018'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列 Visual Basic 程式執行後，會印出什麼結果？Dim A(3,3),B,C As IntegerFor C=1 To 3For B=1 To 3A(B,C)= A(B-1,C-1)+(B+C)*2Next BNext CPrint A(3,3)",
+   "q": "下列 Visual Basic 程式執行後，會印出什麼結果？Dim A(3,3),B,C As Integer For C=1 To 3For B=1 To 3A(B,C)= A(B-1,C-1)+(B+C)*2Next BNext CPrint A(3,3)",
    "o": [
     "16",
     "24",

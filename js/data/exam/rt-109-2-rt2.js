@@ -449,7 +449,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "關於醫療用氧氣輸送和調節的系統中，下列那一個系統是用來避免低壓（低於200 psi）氣體連結器（gasconnector）意外錯接？",
+   "q": "關於醫療用氧氣輸送和調節的系統中，下列那一個系統是用來避免低壓（低於200 psi）氣體連結器（gas connector）意外錯接？",
    "o": [
     "ASSS（American Standard Safety System）",
     "PISS（Pin-Index Safety System）",
@@ -713,7 +713,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "使用吸藥輔助器，如附單向閥之手持藥腔（valved holding chambers），定量噴霧吸入劑（metered doseinhaler）的使用技巧，下列敘述何者錯誤？",
+   "q": "使用吸藥輔助器，如附單向閥之手持藥腔（valved holding chambers），定量噴霧吸入劑（metered dose inhaler）的使用技巧，下列敘述何者錯誤？",
    "o": [
     "用手或身體讓pMDI回溫",
     "pMDI初使用時或一段時間未使用後，使用前應先搖一搖（shaking）下壓（actuating）活塞2次以上，待噴出藥物後才開始吸藥",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "在急性呼吸窘迫症候群（ARDS）的病患，設定吐氣末正壓（PEEP）由零到理想的吐氣末正壓（optimalPEEP）過程中，下列各參數均會上升，但何者不一定上升？",
+   "q": "在急性呼吸窘迫症候群（ARDS）的病患，設定吐氣末正壓（PEEP）由零到理想的吐氣末正壓（optimal PEEP）過程中，下列各參數均會上升，但何者不一定上升？",
    "o": [
     "心輸出量（cardiac output）",
     "動脈血氧濃度（PaO₂）",

@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "請依序排列吸入空氣時，從鼻腔進入到肺部的路徑：①primary bronchi ②segmental bronchi ③alveolarduct ④alveoli ⑤trachea ⑥bronchioles ⑦lobar bronchi ⑧terminal bronchioles ⑨alveolar sacs⑩respiratory bronchioles",
+   "q": "請依序排列吸入空氣時，從鼻腔進入到肺部的路徑：①primary bronchi ②segmental bronchi ③alveolar duct ④alveoli ⑤trachea ⑥bronchioles ⑦lobar bronchi ⑧terminal bronchioles ⑨alveolar sacs⑩respiratory bronchioles",
    "o": [
     "⑤①②⑦⑧⑥⑩③⑨④",
     "⑤①⑦②⑥⑧⑩③⑨④",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "與肺臟有關的血管，下列何者直接與心臟相連？①肺動脈幹（pulmonary trunk） ②支氣管動脈（bronchialartery） ③肺靜脈（pulmonary vein） ④肺動脈（pulmonary artery）",
+   "q": "與肺臟有關的血管，下列何者直接與心臟相連？①肺動脈幹（pulmonary trunk） ②支氣管動脈（bronchial artery） ③肺靜脈（pulmonary vein） ④肺動脈（pulmonary artery）",
    "o": [
     "①④",
     "②③",
@@ -276,7 +276,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "q": "心臟受傷時，流出的血液最常堆積在那兩層心包膜（pericardium）之間？",
    "o": [
     "纖維性心包膜（fibrous pericardium）與漿膜性心包膜體壁層（parietal layer of serous pericardium）",
-    "漿膜性心包膜體壁層（parietal layer of serous pericardium）與漿膜性心包膜臟壁層（visceral layer of serouspericardium）",
+    "漿膜性心包膜體壁層（parietal layer of serous pericardium）與漿膜性心包膜臟壁層（visceral layer of serous pericardium）",
     "纖維性心包膜（fibrous pericardium）與漿膜性心包膜臟壁層（visceral layer of serous pericardium）",
     "漿膜性心包膜臟壁層（visceral layer of serous pericardium）與心內膜（endocardium）"
    ],
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列有關血氧解離曲線的臨床意義，何者正確？①當血氧分壓在60～100 mm Hg時，血氧飽和度均維持在90%以上 ②曲線後半段呈平緩上升，代表飽和度安全區 ③曲線後半段平緩上升，意謂血氧分壓超過100 mmHg，可大幅增加攜氧量",
+   "q": "下列有關血氧解離曲線的臨床意義，何者正確？①當血氧分壓在60～100 mm Hg時，血氧飽和度均維持在90%以上 ②曲線後半段呈平緩上升，代表飽和度安全區 ③曲線後半段平緩上升，意謂血氧分壓超過100 mm Hg，可大幅增加攜氧量",
    "o": [
     "僅①③",
     "①②③",

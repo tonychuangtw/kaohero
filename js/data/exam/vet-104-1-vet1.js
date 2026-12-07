@@ -311,7 +311,7 @@ window.APP_EXAM_PAPERS['vet-104-1-vet1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列有關表觀遺傳學的機制（epigenetic mechanism），在腫瘤產生上所扮演的角色，何者正確？①組蛋白的修飾（histone modification）屬於此種機制 ②胞嘧啶甲基化（cytosinemethylation）屬於此種機制 ③此機制牽涉基因突變或序列改變 ④此機制牽涉基因表現的改變",
+   "q": "下列有關表觀遺傳學的機制（epigenetic mechanism），在腫瘤產生上所扮演的角色，何者正確？①組蛋白的修飾（histone modification）屬於此種機制 ②胞嘧啶甲基化（cytosine methylation）屬於此種機制 ③此機制牽涉基因突變或序列改變 ④此機制牽涉基因表現的改變",
    "o": [
     "①②③",
     "①②④",
@@ -367,7 +367,7 @@ window.APP_EXAM_PAPERS['vet-104-1-vet1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列有關動脈壁鈣化的原因，何者正確？①calcinogenic plant toxicosis ②vitamin Dtoxicosis ③renal insufficiency ④bovine tuberculosis",
+   "q": "下列有關動脈壁鈣化的原因，何者正確？①calcinogenic plant toxicosis ②vitamin D toxicosis ③renal insufficiency ④bovine tuberculosis",
    "o": [
     "①②③",
     "①②④",
@@ -996,7 +996,7 @@ window.APP_EXAM_PAPERS['vet-104-1-vet1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列有關油膩豬病（greasy pig disease）的描述，何者正確？①亦稱為exudativeepidermitis ②屬於自體免疫性疾病 ③早期病變為subcorneal pustular dermatitis ④可造成superficial suppurative folliculitis",
+   "q": "下列有關油膩豬病（greasy pig disease）的描述，何者正確？①亦稱為exudative epidermitis ②屬於自體免疫性疾病 ③早期病變為subcorneal pustular dermatitis ④可造成superficial suppurative folliculitis",
    "o": [
     "①②③",
     "①②④",

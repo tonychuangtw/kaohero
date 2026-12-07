@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Monica’s ambition is to become a doctor one day; ＿＿＿ , she is determined to pass the exam so that she can studyin a medical school.",
+   "q": "Monica’s ambition is to become a doctor one day; ＿＿＿ , she is determined to pass the exam so that she can study in a medical school.",
    "o": [
     "however",
     "moreover",

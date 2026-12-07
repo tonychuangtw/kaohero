@@ -104,7 +104,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "使用間接免疫螢光（indirect immunofluorescence）對免疫球蛋白 G（IgG）染色，有所謂的珍珠串（stringof pearl）現象。此現象最常見於藥物引起的何種黏膜反應？",
+   "q": "使用間接免疫螢光（indirect immunofluorescence）對免疫球蛋白 G（IgG）染色，有所謂的珍珠串（string of pearl）現象。此現象最常見於藥物引起的何種黏膜反應？",
    "o": [
     "類似扁平苔癬樣反應（lichenoid eruptions）",
     "類似紅斑性狼瘡樣反應（lupus erythematosus-like eruptions）",

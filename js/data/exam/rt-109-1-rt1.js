@@ -602,7 +602,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下圖為single breath nitrogen washout test，A面積為10 cm²，B面積為40 cm²，總吐出的容積（total expiredvolume）為500 mL，無效腔容積（dead space volume）為多少mL？",
+   "q": "下圖為single breath nitrogen washout test，A面積為10 cm²，B面積為40 cm²，總吐出的容積（total expired volume）為500 mL，無效腔容積（dead space volume）為多少mL？",
    "o": [
     "100",
     "150",

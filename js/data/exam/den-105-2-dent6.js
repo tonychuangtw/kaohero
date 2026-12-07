@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "測顱分析（cephalometric analysis）中的McNamara Analysis是用下列那一個測量項目來評估上顎前突（maxillaryprotrusion）？",
+   "q": "測顱分析（cephalometric analysis）中的McNamara Analysis是用下列那一個測量項目來評估上顎前突（maxillary protrusion）？",
    "o": [
     "SNA",
     "上顎門牙到NA line的距離",

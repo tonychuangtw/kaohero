@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "1970年代有那些職能治療的代表人物力促專業回歸其職能的根本？ ①Elizabeth Yerxa ②Mary Reilly ③PhilShannon ④Jean Ayres",
+   "q": "1970年代有那些職能治療的代表人物力促專業回歸其職能的根本？ ①Elizabeth Yerxa ②Mary Reilly ③Phil Shannon ④Jean Ayres",
    "o": [
     "僅③④",
     "僅①②④",
@@ -806,7 +806,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "市場分析（market analysis）包含組織評估（organizational assessment）與環境評估（environmentalassessment），下列何者屬於環境評估？",
+   "q": "市場分析（market analysis）包含組織評估（organizational assessment）與環境評估（environmental assessment），下列何者屬於環境評估？",
    "o": [
     "組織的優劣勢與顧客服務面",
     "目標族群的消費行為與需求",

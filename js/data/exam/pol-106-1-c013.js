@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "When a fire ______ sounded, each firefighting volunteer immediately came with a salvage bag and a bucket tothe fire ambulance.",
+   "q": "When a fire ______ sounded, each firefighting volunteer immediately came with a salvage bag and a bucket to the fire ambulance.",
    "o": [
     "alarm",
     "arena",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Firefighters who ______ someone's prized wedding album from wreckage can win respect and support in thecommunity.",
+   "q": "Firefighters who ______ someone's prized wedding album from wreckage can win respect and support in the community.",
    "o": [
     "coerce",
     "swap",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Light search-and-rescue operations are often conducted by firefighters, but other ______ workers may assist insimilar operations.",
+   "q": "Light search-and-rescue operations are often conducted by firefighters, but other ______ workers may assist in similar operations.",
    "o": [
     "emergency",
     "orphanage",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Schools, office buildings, factories, and other commercial buildings have benefited from fireprotection ______ systems for over a century.",
+   "q": "Schools, office buildings, factories, and other commercial buildings have benefited from fire protection ______ systems for over a century.",
    "o": [
     "split",
     "crucial",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "With regard to the positioning of heat and smoke detectors, ______ has to be taken of the convective movementof fire products from the fire to the detector.",
+   "q": "With regard to the positioning of heat and smoke detectors, ______ has to be taken of the convective movement of fire products from the fire to the detector.",
    "o": [
     "size",
     "account",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The invention of ______in 1801 means there was no more need for firefighters to carry water-filled buckets tothe fire.",
+   "q": "The invention of ______in 1801 means there was no more need for firefighters to carry water-filled buckets to the fire.",
    "o": [
     "hydrants",
     "engines",

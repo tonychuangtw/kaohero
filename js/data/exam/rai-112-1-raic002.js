@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raic002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "This new ＿＿＿ is well-known for its user-friendly interface and fancy pictures, and it has become very popularamong teenagers.",
+   "q": "This new ＿＿＿ is well-known for its user-friendly interface and fancy pictures, and it has become very popular among teenagers.",
    "o": [
     "pressure",
     "furniture",

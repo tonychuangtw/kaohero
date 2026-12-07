@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['vet-103-1-vet1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "犬性染色體遺傳（X-linked）Duchenne’s type肌肉營養不良症（musculardystrophy）的早期病變主要是：",
+   "q": "犬性染色體遺傳（X-linked）Duchenne’s type肌肉營養不良症（muscular dystrophy）的早期病變主要是：",
    "o": [
     "部份肌纖維萎縮，殘存肌纖維代償性肥大",
     "部份肌纖維壞死與再生",

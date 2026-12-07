@@ -646,7 +646,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "心臟收縮末期的體積（end-systolic volume）為60 mL，而舒張末期的體積（end-diastolicvolume）為140 mL，則射出率（ejection fraction）約為多少%？",
+   "q": "心臟收縮末期的體積（end-systolic volume）為60 mL，而舒張末期的體積（end-diastolic volume）為140 mL，則射出率（ejection fraction）約為多少%？",
    "o": [
     "43",
     "57",

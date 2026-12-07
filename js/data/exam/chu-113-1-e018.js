@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['chu-113-1-e018'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言敘述片段執行結果為何？int q=30,a,b,c,d;a= (q>30 && q<40);b= (q>= 30 || q<80);c= (q>90 || q<=20);d =!q;printf(\"%d%d%d%d\",a,b,c,d);return 0;",
+   "q": "下列 C 語言敘述片段執行結果為何？int q=30,a,b,c,d;a= (q>30 && q<40);b= (q>= 30 || q<80);c= (q>90 || q<=20);d =!q;printf(\"%d%d%d%d\",a,b,c,d); return 0;",
    "o": [
     "0101",
     "0100",

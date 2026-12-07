@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt3'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "依據Kaltenborn的脊椎徒手治療，第三級牽張關節鬆動術（stretch mobilization）之特定禁忌（specificcontraindication），下列敘述何者錯誤？",
+   "q": "依據Kaltenborn的脊椎徒手治療，第三級牽張關節鬆動術（stretch mobilization）之特定禁忌（specific contraindication），下列敘述何者錯誤？",
    "o": [
     "在活動度不足的方向，關節內活動（joint play）減少且出現堅硬、非彈性之終末感覺",
     "當椎動脈篩檢測試為陽性反應時",
@@ -960,7 +960,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "一位長年有糖尿病史的患者，近日因足踝腫脹疼痛前來就診，醫學影像顯示有夏柯氏關節病變（Charcotarthropathy），發現在足底處已有壓瘡，使用下列何種處置最不合適？",
+   "q": "一位長年有糖尿病史的患者，近日因足踝腫脹疼痛前來就診，醫學影像顯示有夏柯氏關節病變（Charcot arthropathy），發現在足底處已有壓瘡，使用下列何種處置最不合適？",
    "o": [
     "短腿步行器（short leg walker）",
     "全接觸式石膏（total contact cast）",
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是訓練肘上截肢者使用自體操控（body-powered control）義肢的前側操控纜索（anterior controlledcable）來將義肢肘關節上鎖或解鎖時所需的動作？",
+   "q": "下列何者不是訓練肘上截肢者使用自體操控（body-powered control）義肢的前側操控纜索（anterior controlled cable）來將義肢肘關節上鎖或解鎖時所需的動作？",
    "o": [
     "肩關節伸直（shoulder extension）",
     "肩關節下壓（shoulder depression）",

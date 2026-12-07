@@ -132,7 +132,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "有關舌之外在肌（extrinsic muscles）之敘述，下列何者正確？①運動神經皆來自舌下神經（hypoglossalnerve） ②腭舌肌（palatoglossus muscle）收縮時可將舌頭往下拉動，使咽部變窄 ③舌動脈（lingualartery）有時會貫穿舌骨舌肌（hyoglossus muscle） ④頦舌肌（genioglossus muscle）是外在肌中最強壯的",
+   "q": "有關舌之外在肌（extrinsic muscles）之敘述，下列何者正確？①運動神經皆來自舌下神經（hypoglossal nerve） ②腭舌肌（palatoglossus muscle）收縮時可將舌頭往下拉動，使咽部變窄 ③舌動脈（lingual artery）有時會貫穿舌骨舌肌（hyoglossus muscle） ④頦舌肌（genioglossus muscle）是外在肌中最強壯的",
    "o": [
     "①③",
     "②④",
@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "氣管切開術（tracheotomy）依筋膜層次由皮膚淺層到氣管之順序為何？①頸部覆蓋筋膜（the investingfascia of the neck） ②皮膚和皮下組織（skin and subcutaneous tissue） ③舌骨下筋膜（theinfrahyoid fascia） ④氣管筋膜（the tracheal fascia） ⑤胸骨上間隙之結締組織（connectivetissue contained in the suprasternal space of Burns）",
+   "q": "氣管切開術（tracheotomy）依筋膜層次由皮膚淺層到氣管之順序為何？①頸部覆蓋筋膜（the investing fascia of the neck） ②皮膚和皮下組織（skin and subcutaneous tissue） ③舌骨下筋膜（the infrahyoid fascia） ④氣管筋膜（the tracheal fascia） ⑤胸骨上間隙之結締組織（connective tissue contained in the suprasternal space of Burns）",
    "o": [
     "②①⑤③④",
     "②⑤①③④",
@@ -933,7 +933,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent1'] = {
    "type": "single",
    "q": "關於顳顎關節周邊組織結構之敘述，下列何者正確？",
    "o": [
-    "顳顎韌帶（temporomandibular ligament）包覆在關節內側，避免顳顎關節盤向前脫位（anteriordislocation）",
+    "顳顎韌帶（temporomandibular ligament）包覆在關節內側，避免顳顎關節盤向前脫位（anterior dislocation）",
     "蝶骨下顎韌帶（sphenomandibular ligament）從蝶骨棘連接至下顎骨角後緣",
     "外耳道緊鄰顳顎關節後方",
     "關節隆突（articular eminence）為下顎骨開始移動（translation）的起點"

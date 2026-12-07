@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The family that just moved into the community treated their neighbors with cold ＿＿＿ even when they weregreeted warmly.",
+   "q": "The family that just moved into the community treated their neighbors with cold ＿＿＿ even when they were greeted warmly.",
    "o": [
     "significance",
     "indifference",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Alex told Alice he really admired her paintings, and she returned the ＿＿＿ by saying she was a fan of hissculptures.",
+   "q": "Alex told Alice he really admired her paintings, and she returned the ＿＿＿ by saying she was a fan of his sculptures.",
    "o": [
     "retrenchment",
     "compliment",
@@ -495,11 +495,11 @@ window.APP_EXAM_PAPERS['pol-105-1-b002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The Japanese are said to have a penchant for adopting foreign cultures. They blend them with traditions and thendevelop a distinctive mix of both.",
+   "q": "The Japanese are said to have a penchant for adopting foreign cultures. They blend them with traditions and then develop a distinctive mix of both.",
    "o": [
     "The Japanese are not very good at adapting to foreign cultures; they are very traditional in their ways.",
     "The Japanese language is a distinctive blend of traditional and foreign vernacular.",
-    "The Japanese are adroit at incorporating foreign cultures into their traditions and developing a distinctivelyhybrid way of life.",
+    "The Japanese are adroit at incorporating foreign cultures into their traditions and developing a distinctively hybrid way of life.",
     "The Japanese include foreign cultures in their way of life but keeps them separate from their traditions."
    ],
    "a": 2,

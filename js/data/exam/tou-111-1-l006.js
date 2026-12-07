@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Vous pourriez m’aider ＿＿＿ mettre mon sac dans le compartiment à bagages, s’ilvous plaît ?",
+   "q": "Vous pourriez m’aider ＿＿＿ mettre mon sac dans le compartiment à bagages, s’il vous plaît ?",
    "o": [
     "dans",
     "en",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "A : Monsieur, vous désirez ?B : Bonjour, j’aurais voulu des mocassins marron, pour aller avec ce costume.A : Oui, Monsieur, je vais voir, ＿＿＿ ?B : Je chausse du 43.",
+   "q": "A : Monsieur, vous désirez ?B : Bonjour, j’aurais voulu des mocassins marron, pour aller avec ce costume. A : Oui, Monsieur, je vais voir, ＿＿＿ ?B : Je chausse du 43.",
    "o": [
     "quel est votre costume",
     "quelle est votre taille",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Je voudrais contacter mon ambassade. Où ＿＿＿ le Bureau de Représentation deTaipei en France ?",
+   "q": "Je voudrais contacter mon ambassade. Où ＿＿＿ le Bureau de Représentation de Taipei en France ?",
    "o": [
     "en",
     "a",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Le médecin : Alors, Monsieur,M. Giraud : Eh bien, depuis un certain temps, j’ai du mal à dormir, et je n’ai presqueplus d’appétit. Je me sens déprimé.",
+   "q": "Le médecin : Alors, Monsieur, M. Giraud : Eh bien, depuis un certain temps, j’ai du mal à dormir, et je n’ai presque plus d’appétit. Je me sens déprimé.",
    "o": [
     "qu’est-ce qui ne va pas ?",
     "qu’est-ce que c’est ?",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Nous avons le plaisir de ＿＿＿ la réservation suivante : date d’arrivée : lundi 06juillet ; date de départ : mercredi 08 juillet.",
+   "q": "Nous avons le plaisir de ＿＿＿ la réservation suivante : date d’arrivée : lundi 06 juillet ; date de départ : mercredi 08 juillet.",
    "o": [
     "confirmer",
     "réserver",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Nous souhaitons réserver 10 chambres doubles avec petit-déjeuner pour 3 nuits.Pouvez-vous nous adresser ＿＿＿ tarifs groupe et vos conditions de réservation ?",
+   "q": "Nous souhaitons réserver 10 chambres doubles avec petit-déjeuner pour 3 nuits. Pouvez-vous nous adresser ＿＿＿ tarifs groupe et vos conditions de réservation ?",
    "o": [
     "votre",
     "nos",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Nous sommes désolés, mais du 20 au 23 mai, nous n’avons plus de chambre doubleavec bain. Nous ＿＿＿ vous proposer 5 chambres doubles avec douche.",
+   "q": "Nous sommes désolés, mais du 20 au 23 mai, nous n’avons plus de chambre double avec bain. Nous ＿＿＿ vous proposer 5 chambres doubles avec douche.",
    "o": [
     "peuvent",
     "pouvez",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "« Christine voulait partir en Mongolie, mais le voyage a été annulé à la dernièreminute. » Quelle est sa réaction ?",
+   "q": "« Christine voulait partir en Mongolie, mais le voyage a été annulé à la dernière minute. » Quelle est sa réaction ?",
    "o": [
     "Elle est contente.",
     "Elle est très déçue.",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A Paris, on peut prendre le bateau ＿＿＿ sur la Seine pour voir le magnifiquepaysage de nuit.",
+   "q": "A Paris, on peut prendre le bateau ＿＿＿ sur la Seine pour voir le magnifique paysage de nuit.",
    "o": [
     "monnaie",
     "moche",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "L’employé : Vous voulez un hôtel dans le centre ?Mme Le Troadec : Oui, c’est loin du musée des Beaux-Arts ?L’employé : Non, je vais vous proposer un hôtel dans le quartier des mussée... Vousavez des chambres à l’hôtel Flaubert ?Mme Le Troadec : Flaubert ? ＿＿＿ ?L’employé : F-L-A-U-B-E-R-T. Il est situé derrière la mairie.",
+   "q": "L’employé : Vous voulez un hôtel dans le centre ?Mme Le Troadec : Oui, c’est loin du musée des Beaux-Arts ?L’employé : Non, je vais vous proposer un hôtel dans le quartier des mussée... Vous avez des chambres à l’hôtel Flaubert ?Mme Le Troadec : Flaubert ? ＿＿＿ ?L’employé : F-L-A-U-B-E-R-T. Il est situé derrière la mairie.",
    "o": [
     "Quelle catégorie",
     "Ça s’écrit comment",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Transformez en interrogation indirecte:Qu’est-ce qu’elle a appris ? → Je sais ＿＿＿ .",
+   "q": "Transformez en interrogation indirecte: Qu’est-ce qu’elle a appris ? → Je sais ＿＿＿ .",
    "o": [
     "si elle a appris",
     "comment elle a appris",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Maintenant, quand on voyage, il faut porter un ＿＿＿ pour se protéger contre levirus.",
+   "q": "Maintenant, quand on voyage, il faut porter un ＿＿＿ pour se protéger contre le virus.",
    "o": [
     "pull",
     "foulard",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "Selon Justine Carré, une bonne gouvernante ne dérange jamais les clients mais elle resteà leur ＿＿＿ ?",
+   "q": "Selon Justine Carré, une bonne gouvernante ne dérange jamais les clients mais elle reste à leur ＿＿＿ ?",
    "o": [
     "besoin",
     "disposition",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Qu’est-ce qu’elle fait avec les objets trouvés que les clients ont oubliés dans leschambres ?",
+   "q": "Qu’est-ce qu’elle fait avec les objets trouvés que les clients ont oubliés dans les chambres ?",
    "o": [
     "Elle les a jetés.",
     "Elle les a rangés.",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Dans Paris on peut circuler avec trois sortes de transports. Lequel n’est pas mentionnédans le texte ?",
+   "q": "Dans Paris on peut circuler avec trois sortes de transports. Lequel n’est pas mentionné dans le texte ?",
    "o": [
     "Le train.",
     "Le métro.",

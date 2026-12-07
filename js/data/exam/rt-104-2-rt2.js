@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "根據 E. H. Spaulding，下列醫療用品何者為導致 semicritical 院內感染之風險？①aerosolface mask ②ventilator ③endotracheal tube ④Foley's catheter ⑤ECMO device⑥intravenous catheter",
+   "q": "根據 E. H. Spaulding，下列醫療用品何者為導致 semicritical 院內感染之風險？①aerosol face mask ②ventilator ③endotracheal tube ④Foley's catheter ⑤ECMO device⑥intravenous catheter",
    "o": [
     "僅①③④",
     "僅③④",
@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "引起端坐呼吸（orthopnea），常見的原因為何？①心臟衰竭 ②severe asthma ③COPDwith acute exacerbation ④兩側橫膈膜麻痺",
+   "q": "引起端坐呼吸（orthopnea），常見的原因為何？①心臟衰竭 ②severe asthma ③COPD with acute exacerbation ④兩側橫膈膜麻痺",
    "o": [
     "僅②④",
     "僅①②④",
@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt2'] = {
     "心搏血量（stroke volume）＝ 舒張末期容積（end-diastolic volume）－ 收縮末期容積（end-systolic volume）",
     "正常之心搏血量（stroke volume）約為 120 mL",
     "舒張末期血量（end-diastolic volume）臨床上反應的是前負荷（preload）",
-    "心室收縮射出功率（ventricle ejection fraction）＝ 心搏血量／舒張末期血量（strokevolume/ end- diastolic volume）"
+    "心室收縮射出功率（ventricle ejection fraction）＝ 心搏血量／舒張末期血量（stroke volume/ end- diastolic volume）"
    ],
    "a": 1,
    "exp": "✅ (B) 靜息成人心搏量常以約 70 mL 為代表值。例如舒張末期 120 mL、收縮末期 50 mL，心搏量即為 70 mL。\n❌ (A) 每搏射出的血量等於收縮前後的心室容積差，公式正確。\n❌ (C) 舒張末期容積反映收縮前心室充盈程度，可作為前負荷指標。\n❌ (D) 射出分率＝心搏量÷舒張末期容積，若用百分比表示再乘 100%。\n📚 出處：心動週期的心搏量、前負荷與射出分率"
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "量測霧氣粒子大小有許多方法，測量單位如為MMAD（mass median aerodynamicdiameter），表示其測量方法為：",
+   "q": "量測霧氣粒子大小有許多方法，測量單位如為MMAD（mass median aerodynamic diameter），表示其測量方法為：",
    "o": [
     "散光法（Light-scattering method）或雷射分光法（laser diffraction）",
     "碰撞法（Inertial method）或階層撞擊法（cascade impaction）",

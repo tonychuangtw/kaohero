@@ -844,7 +844,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為單株抗體製備之正確步驟？①immunization ②production of monoclonalantibody ③selection of hybridoma ④fusion of cells ⑤preservation of hybridoma cells⑥cloning of hybridoma ⑦screening of antibody",
+   "q": "下列何者為單株抗體製備之正確步驟？①immunization ②production of monoclonal antibody ③selection of hybridoma ④fusion of cells ⑤preservation of hybridoma cells⑥cloning of hybridoma ⑦screening of antibody",
    "o": [
     "①②③④⑤⑥⑦",
     "①④②⑤③⑦⑥",
@@ -1081,7 +1081,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "正子斷層造影儀之閃爍晶體（scintilating material）中，何者之相對光輸出（relative lightyield）最高？",
+   "q": "正子斷層造影儀之閃爍晶體（scintilating material）中，何者之相對光輸出（relative light yield）最高？",
    "o": [
     "bismuth germanate",
     "barium fluoride",

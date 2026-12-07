@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['mid-102-1-mid3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "朱小弟，1 歲 3 個月，因持續發燒、口腔黏膜發紅破損而入院，醫師診斷為川崎氏症（Kawasakidisease），給予高劑量靜脈注射免疫球蛋白（intravenous immune globulin）治療，下列護理措施何者錯誤？",
+   "q": "朱小弟，1 歲 3 個月，因持續發燒、口腔黏膜發紅破損而入院，醫師診斷為川崎氏症（Kawasaki disease），給予高劑量靜脈注射免疫球蛋白（intravenous immune globulin）治療，下列護理措施何者錯誤？",
    "o": [
     "注射免疫球蛋白時需觀測血壓變化",
     "密切觀察腦神經病變之合併症狀",

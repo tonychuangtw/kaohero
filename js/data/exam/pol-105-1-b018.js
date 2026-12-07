@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Despite the best efforts to prevent accidents, manmade and natural disasters will _____ occur because the sea isan unforgiving environment.",
+   "q": "Despite the best efforts to prevent accidents, manmade and natural disasters will _____ occur because the sea is an unforgiving environment.",
    "o": [
     "approximately",
     "bashfully",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b018'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Marine pollution incidents may be rare, but potentially more severe because of the increased volumes andbroader array of _____ materials carried by ships.",
+   "q": "Marine pollution incidents may be rare, but potentially more severe because of the increased volumes and broader array of _____ materials carried by ships.",
    "o": [
     "industrious",
     "innocuous",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b018'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Economic pressure often forces fishing vessels to carry out their missions in a highly _____ environment, puttingthe fleet and crew at risk.",
+   "q": "Economic pressure often forces fishing vessels to carry out their missions in a highly _____ environment, putting the fleet and crew at risk.",
    "o": [
     "benevolent",
     "hostile",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b018'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "It is difficult to prevent accidents at sea because they are often _____ by a succession of unrecognizable humanerrors.",
+   "q": "It is difficult to prevent accidents at sea because they are often _____ by a succession of unrecognizable human errors.",
    "o": [
     "triggered",
     "scrutinized",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b018'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Coastal states and states fishing on the high seas are required under the 1995 Fish Stocks Agreement toimplement and enforce conservation and management measures through effective monitoring, control, and_____.",
+   "q": "Coastal states and states fishing on the high seas are required under the 1995 Fish Stocks Agreement to implement and enforce conservation and management measures through effective monitoring, control, and_____.",
    "o": [
     "surveillance",
     "perversity",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b018'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "At sea, the regulations set out to protect the individual can be difficult to apply, partly because of purelygeographical conditions, and partly because the basis for _____ and enforcement may vary.",
+   "q": "At sea, the regulations set out to protect the individual can be difficult to apply, partly because of purely geographical conditions, and partly because the basis for _____ and enforcement may vary.",
    "o": [
     "discrepancy",
     "fortitude",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b018'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Changes in Arctic sea ice, and the geopolitics of _____ of the outer continental shelf, are influencing futuregovernance and uses of the Arctic Ocean.",
+   "q": "Changes in Arctic sea ice, and the geopolitics of _____ of the outer continental shelf, are influencing future governance and uses of the Arctic Ocean.",
    "o": [
     "decomposition",
     "deduction",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b018'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "According to the World Bank report, the massive over-capacity in the world’s fishing fleets means that thepotential benefits are _____ through excessive fishing effort.",
+   "q": "According to the World Bank report, the massive over-capacity in the world’s fishing fleets means that the potential benefits are _____ through excessive fishing effort.",
    "o": [
     "dissipated",
     "empowered",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b018'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Mariners have a right to a hearing before the suspension or _____ of their credentials when they are believed tohave violated law or regulation regarding alcohol or drug use.",
+   "q": "Mariners have a right to a hearing before the suspension or _____ of their credentials when they are believed to have violated law or regulation regarding alcohol or drug use.",
    "o": [
     "conjugation",
     "enunciation",

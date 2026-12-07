@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['dtt-113-2-dtt1'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "依照國際牙科聯盟系統（FDI system）命名為 54 的牙齒，其對應的繼發齒若以通用號碼系統（universalnotation system）命名，應如何標示？",
+   "q": "依照國際牙科聯盟系統（FDI system）命名為 54 的牙齒，其對應的繼發齒若以通用號碼系統（universal notation system）命名，應如何標示？",
    "o": [
     "2",
     "4",

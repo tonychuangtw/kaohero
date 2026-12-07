@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "2020世界衛生大會（WHA）提出因應高齡化社會的整合性照護（Integrated Care for OlderPeople, ICOPE），並以推廣至臺灣社區。下列ICOPE評估項目，何者錯誤？",
+   "q": "2020世界衛生大會（WHA）提出因應高齡化社會的整合性照護（Integrated Care for Older People, ICOPE），並以推廣至臺灣社區。下列ICOPE評估項目，何者錯誤？",
    "o": [
     "聽力",
     "牙齒數量",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "以學校為場域，提升同校學生認同多吃蔬果，屬於計畫行為理論（The Theory of PlannedBehavior）中的那個因素？",
+   "q": "以學校為場域，提升同校學生認同多吃蔬果，屬於計畫行為理論（The Theory of Planned Behavior）中的那個因素？",
    "o": [
     "行為態度",
     "主觀規範",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "有關聯合國糧食及農業組織（Food And Agricalture Organization of the UnitedNations, FAO）所公告之2021年世界糧食安全和營養狀況，下列敘述何者錯誤？",
+   "q": "有關聯合國糧食及農業組織（Food And Agricalture Organization of the United Nations, FAO）所公告之2021年世界糧食安全和營養狀況，下列敘述何者錯誤？",
    "o": [
     "糧食安全程度使用家庭糧食不安全獲取量表（Household Food Insecurity Access Scale）評估",
     "2020年，全球近三分之一的人無法獲得足夠的食物",

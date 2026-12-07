@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "構音錯誤之嚴重程度的判定，臨床上可透過計算構音正確的聲母比例（percentage of consonantscorrect, PCC）來加以衡量，下列有關嚴重程度的歸類，何者正確？",
+   "q": "構音錯誤之嚴重程度的判定，臨床上可透過計算構音正確的聲母比例（percentage of consonants correct, PCC）來加以衡量，下列有關嚴重程度的歸類，何者正確？",
    "o": [
     "PCC < 60%：重度",
     "PCC > 95%：輕度",
@@ -395,7 +395,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列那種分析較無法用來鑑別個案之語音錯誤本質上是屬於構音異常或音韻異常？①語音庫存表（phonetic inventory） ②音素對比（phonemic contrasts） ③錯誤構音之一致性（consistency of errorsounds） ④可誘發性（stimulability）",
+   "q": "下列那種分析較無法用來鑑別個案之語音錯誤本質上是屬於構音異常或音韻異常？①語音庫存表（phonetic inventory） ②音素對比（phonemic contrasts） ③錯誤構音之一致性（consistency of error sounds） ④可誘發性（stimulability）",
    "o": [
     "①④",
     "②③",
@@ -938,7 +938,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp5'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "依據目前所知之預測口吃發展危險因子的研究結果，下列那位個案成為持續性口吃（persistentstuttering）患者的機率最高？",
+   "q": "依據目前所知之預測口吃發展危險因子的研究結果，下列那位個案成為持續性口吃（persistent stuttering）患者的機率最高？",
    "o": [
     "小莉，女生，剛滿 3 歲，3 個月前開始出現口吃，口吃的嚴重度為重度，語言及音韻發展皆在正常範圍，家中其他人皆無口吃問題",
     "小明，男生，剛滿 8 歲，5 歲時開始出現口吃，口吃嚴重度為輕度，有音韻障礙，爸爸及爺爺為口吃患者",
@@ -955,7 +955,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp5'] = {
    "q": "下列有關次發性行為（secondary behaviors）的敘述，何者錯誤？",
    "o": [
     "最常見的次發性行為是四肢怪異的動作及引人分心的聲音，例如喘氣聲",
-    "許 多 正 式 評 量 工 具 皆 將 其 列 為 口 吃 嚴 重 度 的 評 量 向 度 之 一 ， 例 如 Stuttering SeverityInstrument-Fourth Edition（SSI-4; Riley, 2009）",
+    "許 多 正 式 評 量 工 具 皆 將 其 列 為 口 吃 嚴 重 度 的 評 量 向 度 之 一 ， 例 如 Stuttering Severity Instrument-Fourth Edition（SSI-4; Riley, 2009）",
     "是區別兒童正常不流暢與初期口吃時的診斷性指標",
     "次發性行為是個案用以逃離或逃避（escape or avoidance）口吃的行為"
    ],

@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['phs-113-1-phs002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "某個關於美國高中校園靜脈注射毒品的研究，收集了以下變項。毒品使用（drug use） ：1 代表在過去一年中有使用毒品，0 代表沒有使用毒品；是否有接受 HIV 教育（HIV instruction） ：1（yes）與 0（no）；年紀（age, 單位：歲）；性別（gender）：1（male）與 0（female）；具有 HIV 常識（HIV knowledge）：1（yes）與 0（no），以羅吉斯迴歸分析使用毒品的機率並考慮交互作用項（HIV instruction × gender）得到以下結果。HIV HIVVariable Intercept age gender HIV instruction × genderinstruction knowledgeCoefficient -1.18 0.04 -0.16 1.21 -0.19 -0.66Std Error 0.86 0.42 0.09 0.42 0.05 0.51（註：exp(1.21)=3.3535、exp(0.04)=1.0408、exp(-0.16)=0.8521、exp(-0.19)=0.8270、exp(-0.66)=0.5169、exp(-1.18)=0.3073、exp(-2.88)=0.0561）一位 18 歲的女高中生無接受 HIV 教育、亦無 HIV 常識，試問她有使用毒品的機率？",
+   "q": "某個關於美國高中校園靜脈注射毒品的研究，收集了以下變項。毒品使用（drug use） ：1 代表在過去一年中有使用毒品，0 代表沒有使用毒品；是否有接受 HIV 教育（HIV instruction） ：1（yes）與 0（no）；年紀（age, 單位：歲）；性別（gender）：1（male）與 0（female）；具有 HIV 常識（HIV knowledge）：1（yes）與 0（no），以羅吉斯迴歸分析使用毒品的機率並考慮交互作用項（HIV instruction × gender）得到以下結果。HIV HIVVariable Intercept age gender HIV instruction × gender instruction knowledgeCoefficient -1.18 0.04 -0.16 1.21 -0.19 -0.66Std Error 0.86 0.42 0.09 0.42 0.05 0.51（註：exp(1.21)=3.3535、exp(0.04)=1.0408、exp(-0.16)=0.8521、exp(-0.19)=0.8270、exp(-0.66)=0.5169、exp(-1.18)=0.3073、exp(-2.88)=0.0561）一位 18 歲的女高中生無接受 HIV 教育、亦無 HIV 常識，試問她有使用毒品的機率？",
    "o": [
     "0.03274",
     "0.02506",
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['phs-113-1-phs002'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "研究顯示，美國女性罹患乳癌的平均年齡比加拿大女性乳癌患者年輕。分析美國某醫院女性乳癌患者的年齡資料，檢定其平均年齡是否不同於 2020 年加拿大女性乳癌患者的平均年齡（單位：歲）如下表。假設該醫院的女性乳癌患者年齡之母體平均為μA，α=0.05，下列敘述何者錯誤？Test value = 5495% C.I. of the differencet df Sig.(two-tailed) Mean differenceLower UpperAge（years） 6.224 1,206 < 0.001 2.388 1.64 3.14",
+   "q": "研究顯示，美國女性罹患乳癌的平均年齡比加拿大女性乳癌患者年輕。分析美國某醫院女性乳癌患者的年齡資料，檢定其平均年齡是否不同於 2020 年加拿大女性乳癌患者的平均年齡（單位：歲）如下表。假設該醫院的女性乳癌患者年齡之母體平均為μA，α=0.05，下列敘述何者錯誤？Test value = 5495% C.I. of the difference t df Sig.(two-tailed) Mean difference Lower UpperAge（years） 6.224 1,206 < 0.001 2.388 1.64 3.14",
    "o": [
     "納入分析的女性乳癌患者共 1,206 人",
     "此檢定的對立假說為 H1：μA≠54",

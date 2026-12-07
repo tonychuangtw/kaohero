@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['nur-113-3-nur1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物中，何者為 calcitonin gene-related peptide（CGRP）受體拮抗劑，除了可緩解急性偏頭痛（acutemigraine）症狀，亦可用於預防偏頭痛？",
+   "q": "下列藥物中，何者為 calcitonin gene-related peptide（CGRP）受體拮抗劑，除了可緩解急性偏頭痛（acute migraine）症狀，亦可用於預防偏頭痛？",
    "o": [
     "propranolol",
     "sumatriptan",

@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p020'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列有關「全民健康覆蓋（Universal Health Coverage, UHC）」中「服務涵蓋指數（Service CoverageIndex, SCI）」之敘述，何者正確？",
+   "q": "下列有關「全民健康覆蓋（Universal Health Coverage, UHC）」中「服務涵蓋指數（Service Coverage Index, SCI）」之敘述，何者正確？",
    "o": [
     "用來衡量國民平均收入高低",
     "用來評估民眾獲得基本健康服務的涵蓋程度",

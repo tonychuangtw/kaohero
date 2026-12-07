@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Als Reiseführer muss man die Geschichte der Zielländer lernen, ＿＿＿ man den Touristen wasInteressantes vorstellen kann.",
+   "q": "Als Reiseführer muss man die Geschichte der Zielländer lernen, ＿＿＿ man den Touristen was Interessantes vorstellen kann.",
    "o": [
     "dass",
     "damit",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Frau Schmidt! Schmeckt ＿＿＿ der Schinkensalat von diesem Restaurant? ＿＿＿ -- Ja, der schmecktganz gut.",
+   "q": "Frau Schmidt! Schmeckt ＿＿＿ der Schinkensalat von diesem Restaurant? ＿＿＿ -- Ja, der schmeckt ganz gut.",
    "o": [
     "dir…mir",
     "Ihnen… mir",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Die Bundesrepublik Deutschland ＿＿＿ 16 Bundesländern. Davon sind die Städte Berlin, Hamburgund Bremen auch Bundesländer.",
+   "q": "Die Bundesrepublik Deutschland ＿＿＿ 16 Bundesländern. Davon sind die Städte Berlin, Hamburg und Bremen auch Bundesländer.",
    "o": [
     "besteht aus",
     "zusammensetzt von",
@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
     "Kismet El Sayed muss arbeiten, um sich das Leben zu leisten.",
     "Ein internationaler Fernstudiengang findet normalerweise auf English statt.",
     "Beim Fernstudiengang hat man keine Möglichkeit, die Kommilitonen persönlich zu sehen.",
-    "Der Fernstudiengang „Executive Master in International Media Innovation Management“ wird von einerdeutschen Universität angeboten."
+    "Der Fernstudiengang „Executive Master in International Media Innovation Management“ wird von einer deutschen Universität angeboten."
    ],
    "a": 2,
    "exp": "✅ (C) 本題問「哪一項敘述是錯的」；文中提到遠距課程仍可能透過網路見到同學，並非完全沒有機會，故「完全無法見到同學」的敘述錯誤。\n❌ (A) 文中提及 Kismet 必須工作以負擔生活，此敘述正確。\n❌ (B) 文中指出國際遠距課程通常以英語進行，此敘述正確。\n❌ (D) 文中提到該課程由一所德國大學提供，此敘述正確。\n📚 出處：閱讀測驗文章〈Zu Hause studieren〉綜合判斷",
@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "o": [
     "Das Gericht hat entschieden, Menschen mit dunkler Hautfarbe verstärkt zu kontrollieren.",
     "Der dunkelhäutige Mann wurde aufgefordert, gegen die Polizisten zu klagen.",
-    "Das Gericht behauptet, dass die Polizei bei der Kontrolle auf Hautfarbe, Sprache oder Kleidung achtendarf, damit sie gegen die illegale Einwanderung gut vorgehen kann.",
+    "Das Gericht behauptet, dass die Polizei bei der Kontrolle auf Hautfarbe, Sprache oder Kleidung achten darf, damit sie gegen die illegale Einwanderung gut vorgehen kann.",
     "Das Urteil des Gerichtes wurde von meisten deutschen Staatsbürgern kritisiert."
    ],
    "a": 2,
@@ -729,7 +729,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Der Kaffee duftet; ein Korb mit Brötchen steht ＿＿＿ Kaffeekanne und auch die Zeitung liegt auf demTisch.",
+   "q": "Der Kaffee duftet; ein Korb mit Brötchen steht ＿＿＿ Kaffeekanne und auch die Zeitung liegt auf dem Tisch.",
    "o": [
     "über der",
     "in der",
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Lesen Sie den Text „Du brauchst Mut um Nein zu sagen“. Was verstehen Sie hier unter dem Motto „Bleibstark!“",
+   "q": "Lesen Sie den Text „Du brauchst Mut um Nein zu sagen“. Was verstehen Sie hier unter dem Motto „Bleib stark!“",
    "o": [
     "Man sollte stärker sein als die anderen, damit man in Streit gewinnt.",
     "Man sollte nicht gewalttätig werden, um seine Stärke zu zeigen.",

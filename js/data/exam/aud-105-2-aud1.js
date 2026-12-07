@@ -240,7 +240,7 @@ window.APP_EXAM_PAPERS['aud-105-2-aud1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何種結構以胼胝體（corpus callosum）做為左右兩側神經訊息交通的聯合纖維（commissuralfibers）？",
+   "q": "下列何種結構以胼胝體（corpus callosum）做為左右兩側神經訊息交通的聯合纖維（commissural fibers）？",
    "o": [
     "聽覺皮質",
     "內側膝狀體",

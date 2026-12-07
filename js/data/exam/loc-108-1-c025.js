@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c025'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "在權威資料功能需求（Functional Requirements for Authority Data，FRAD）其中一項使用者任務（usertask），旨在「記載權威資料建立者為受控檢索點選擇名稱及其形式的理由」，下列何者使用者任務係屬於 FRAD？",
+   "q": "在權威資料功能需求（Functional Requirements for Authority Data，FRAD）其中一項使用者任務（user task），旨在「記載權威資料建立者為受控檢索點選擇名稱及其形式的理由」，下列何者使用者任務係屬於 FRAD？",
    "o": [
     "尋找（find）",
     "識別（identify）",

@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "一位 47 歲病人，因氣喘急性惡化住院，急診量測血壓時發現，病人在呼吸周期吐氣期血壓為 165/90 mmHg，吸氣期血壓為 145/85 mm Hg，這個現象稱為下列何者？",
+   "q": "一位 47 歲病人，因氣喘急性惡化住院，急診量測血壓時發現，病人在呼吸周期吐氣期血壓為 165/90 mm Hg，吸氣期血壓為 145/85 mm Hg，這個現象稱為下列何者？",
    "o": [
     "雙峰脈（pulsus bisferiens）",
     "二聯脈（pulsus bigeminus）",
@@ -674,7 +674,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "一位罹患間質性肺病（interstitial lung disease）的年輕女性病人，同時合併有咳血（hemoptysis）與右側氣胸（pneumothorax），經置放右側胸管引流後，發現有右側乳糜胸水積液（chylous pleuraleffusion），下列那一項是引起此間質性肺病的最可能病因？",
+   "q": "一位罹患間質性肺病（interstitial lung disease）的年輕女性病人，同時合併有咳血（hemoptysis）與右側氣胸（pneumothorax），經置放右側胸管引流後，發現有右側乳糜胸水積液（chylous pleural effusion），下列那一項是引起此間質性肺病的最可能病因？",
    "o": [
     "結締組織疾病（connective tissue disease）",
     "類肉瘤症（sarcoidosis）",

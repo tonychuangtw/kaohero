@@ -710,12 +710,12 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Police: Please put your carry-on bag on the conveyor belt.Mr. Jackson: Do I also need to put my personal electronic devices into the bin?Police: Yes, please do.",
+   "q": "Police: Please put your carry-on bag on the conveyor belt. Mr. Jackson: Do I also need to put my personal electronic devices into the bin? Police: Yes, please do.",
    "o": [
     "Put your luggage on the scale. And give me your passport and ticket.",
     "What is the purpose of your visit? Do you have anything to declare?",
     "Passengers on Flight BA910 to Seoul, please proceed to Gate 13 for boarding.",
-    "Now take off your shoes and any metal accessories. And then walk through the metal detector,please."
+    "Now take off your shoes and any metal accessories. And then walk through the metal detector, please."
    ],
    "a": 3,
    "exp": "✅ (D) 對話情境為機場安檢，警員指示受檢者將行李與電子產品放上輸送帶後，接續要求脫鞋、卸下金屬配件並走過金屬探測門，符合安檢流程。\n❌ (A) 此為航空公司地勤櫃檯辦理登機報到與行李秤重託運之用語，非安檢處之指示。\n❌ (B) 此為移民官或海關詢問入境目的與報稅之用語，非安全檢查之對話。\n❌ (C) 此為候機室登機門之登機廣播，非安檢人員對旅客之指示應答。\n📚 出處：警察專業英文（情境對話與機場安檢執法用語）。"
@@ -724,7 +724,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Nigel Nelson, a 33-year-old naturalized American citizen, married with two sons living inManhattan, New York, was arrested because he was found setting up a car bomb near bustling TimeSquare with an attempt to kill dozens of his fellow countrymen. The capture of Mr. Nelson hasindicated the emergence of ＿＿＿ , one that worries the police.",
+   "q": "Nigel Nelson, a 33-year-old naturalized American citizen, married with two sons living in Manhattan, New York, was arrested because he was found setting up a car bomb near bustling Time Square with an attempt to kill dozens of his fellow countrymen. The capture of Mr. Nelson has indicated the emergence of ＿＿＿ , one that worries the police.",
    "o": [
     "drug trafficking",
     "armed robbery",
@@ -738,7 +738,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "has been a rampant crime occurring transnationally. Many young women in distress fromEast Europe have been taken abroad to more affluent countries in West Europe and forced intoprostitution.",
+   "q": "has been a rampant crime occurring transnationally. Many young women in distress from East Europe have been taken abroad to more affluent countries in West Europe and forced into prostitution.",
    "o": [
     "Human trafficking",
     "Smuggling",
@@ -766,7 +766,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "In order to increase the efficiency of the police force, many ＿＿＿ systems have been employed.One of these systems involves efficient handling of the database of driver’s licenses. This systemcan issue driver’s licenses daily, prevent the false acquisition of the licenses and enforceadministrative punishment of those who have traffic violations and so on.",
+   "q": "In order to increase the efficiency of the police force, many ＿＿＿ systems have been employed. One of these systems involves efficient handling of the database of driver’s licenses. This system can issue driver’s licenses daily, prevent the false acquisition of the licenses and enforce administrative punishment of those who have traffic violations and so on.",
    "o": [
     "forensic engineering",
     "information management",
@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "A ＿＿＿ system combining wireless, database, and applications technologies has been set up toassist the police in decreasing paperwork, increasing data accuracy, sharing knowledge andinformation and even providing a problem solving kit.",
+   "q": "A ＿＿＿ system combining wireless, database, and applications technologies has been set up to assist the police in decreasing paperwork, increasing data accuracy, sharing knowledge and information and even providing a problem solving kit.",
    "o": [
     "police cruiser",
     "handgun holster",
@@ -794,7 +794,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "In recent years, people have paid much attention to the high frequency of ＿＿＿ . This involves theuse of the Internet to create public turmoil and death threat, some of which even lead to thedemolishment of a nation’s economic and technological infrastructure.",
+   "q": "In recent years, people have paid much attention to the high frequency of ＿＿＿ . This involves the use of the Internet to create public turmoil and death threat, some of which even lead to the demolishment of a nation’s economic and technological infrastructure.",
    "o": [
     "email hacking",
     "internet fraud",
@@ -808,7 +808,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "The National Immigration Agency has utilized information technology such as Advanced PassengerInformation System (APIS) and Advanced Passenger Processing System (APPS) to monitor thelikely appearance of suspected travelers and other restricted passengers in order to safeguard ournational territory and ＿＿＿ .",
+   "q": "The National Immigration Agency has utilized information technology such as Advanced Passenger Information System (APIS) and Advanced Passenger Processing System (APPS) to monitor the likely appearance of suspected travelers and other restricted passengers in order to safeguard our national territory and ＿＿＿ .",
    "o": [
     "border security",
     "crime scene",
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "When the police started shooting at some of the student protestors out of their misintepretation ofstudents’ behaviors, they have been strongly criticized as enacting ＿＿＿ .",
+   "q": "When the police started shooting at some of the student protestors out of their misintepretation of students’ behaviors, they have been strongly criticized as enacting ＿＿＿ .",
    "o": [
     "domestic abuse",
     "restorative justice",
@@ -850,12 +850,12 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Mr. Thompson:I feel I have been overcharged when I purchased an online game. What can I do toget my money back?Police:",
+   "q": "Mr. Thompson:I feel I have been overcharged when I purchased an online game. What can I do to get my money back?Police:",
    "o": [
-    "You should think before you post any message online. Everything you do through the Internet isirretrievable.",
-    "I will contact our Netsafe unit to help deal with this case about the Internet scam. Tell me exactlywhat happened.",
+    "You should think before you post any message online. Everything you do through the Internet is irretrievable.",
+    "I will contact our Netsafe unit to help deal with this case about the Internet scam. Tell me exactly what happened.",
     "If you consider yourself a victim of cyberbullying, please dial immediately our hotline for help.",
-    "Send us any obscene images or photos you see online so that we are able to trace the occurrenceof cybercrimes."
+    "Send us any obscene images or photos you see online so that we are able to trace the occurrence of cybercrimes."
    ],
    "a": 1,
    "exp": "✅ (B) 民眾詢問線上遊戲消費疑遭超額扣款之追回方式，員警表示將聯絡網路安全單位協助處理網路詐騙（Internet scam）並詢問經過，應對最適切。\n❌ (A) 該選項係勸告大眾在網路留言前應三思，與線上遊戲交易扣款糾紛無關。\n❌ (C) cyberbullying 意為「網路霸凌」，題幹係線上消費退款諮詢，非遭遇網路言語暴力或霸凌。\n❌ (D) 該選項要求民眾傳送網路猥褻色情照片，與線上消費詐騙爭議毫無關聯。\n📚 出處：警察專業英文（科技詐欺與為民服務情境會話）。"

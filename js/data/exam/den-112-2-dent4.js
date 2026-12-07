@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "以下是人體中可能發生三種不同型態的唾液腺惡性腫瘤：①多形性低度腺癌（polymorphous low-gradeadenocarcinoma） ②腺樣囊狀癌（adenoid cystic carcinoma） ③黏液表皮樣瘤（mucoepidermoidcarcinoma） 依腫瘤發生頻率的高低，其正確的順序為？",
+   "q": "以下是人體中可能發生三種不同型態的唾液腺惡性腫瘤：①多形性低度腺癌（polymorphous low-grade adenocarcinoma） ②腺樣囊狀癌（adenoid cystic carcinoma） ③黏液表皮樣瘤（mucoepidermoid carcinoma） 依腫瘤發生頻率的高低，其正確的順序為？",
    "o": [
     "②③①",
     "①③②",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "40歲女性病人因長期顳顎關節疾病困擾就醫，在進行核磁共振造影（MRI）檢查後得出T1-weighted影像如左、右二圖。左圖為閉口時所代表之矢狀面（sagittal view）影像，右圖為最大張口時之矢狀面（sagittalview）影像。由左右二圖對於顳顎關節盤診斷，下列何者正確？",
+   "q": "40歲女性病人因長期顳顎關節疾病困擾就醫，在進行核磁共振造影（MRI）檢查後得出T1-weighted影像如左、右二圖。左圖為閉口時所代表之矢狀面（sagittal view）影像，右圖為最大張口時之矢狀面（sagittal view）影像。由左右二圖對於顳顎關節盤診斷，下列何者正確？",
    "o": [
     "right disc displacement with reduction",
     "right disc displacement without reduction",

@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "新藥發展程序之順序為何？①申請進行人體臨床試驗（IND） ②新化合物分子（NewChemical Entity） ③申請新藥上市（NDA） ④前臨床試驗（Preclinical studies） ⑤第四階段人體臨床試驗（Phase IV）",
+   "q": "新藥發展程序之順序為何？①申請進行人體臨床試驗（IND） ②新化合物分子（New Chemical Entity） ③申請新藥上市（NDA） ④前臨床試驗（Preclinical studies） ⑤第四階段人體臨床試驗（Phase IV）",
    "o": [
     "①②③④⑤",
     "②④①③⑤",

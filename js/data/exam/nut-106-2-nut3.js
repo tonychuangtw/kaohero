@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "有關成人營養不良分類之一的「急性疾病或受傷相關的嚴重營養不良（acute disease or injury-related severemalnutrition）」，下列那一項非其診斷標準？",
+   "q": "有關成人營養不良分類之一的「急性疾病或受傷相關的嚴重營養不良（acute disease or injury-related severe malnutrition）」，下列那一項非其診斷標準？",
    "o": [
     "中度至嚴重的體液累積",
     "1 週內體重減輕大於 2%通常體重（UBW）",

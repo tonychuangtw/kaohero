@@ -737,7 +737,7 @@ window.APP_EXAM_PAPERS['vet-104-1-vet5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "貓隻被攜有心絲蟲幼蟲之蚊蟲叮咬後，相較於犬，多數貓血液中未成熟之幼絲蟲（juvenileworms）經歷多久後會死亡，而無法完成生活史？",
+   "q": "貓隻被攜有心絲蟲幼蟲之蚊蟲叮咬後，相較於犬，多數貓血液中未成熟之幼絲蟲（juvenile worms）經歷多久後會死亡，而無法完成生活史？",
    "o": [
     "1至2個月",
     "3至4個月",
@@ -991,7 +991,7 @@ window.APP_EXAM_PAPERS['vet-104-1-vet5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是白蝦感染傳染性皮下組織及造血組織壞死病毒（infectious hypodermal andhematopoietic necrosis virus）的主要病徵？",
+   "q": "下列何者是白蝦感染傳染性皮下組織及造血組織壞死病毒（infectious hypodermal and hematopoietic necrosis virus）的主要病徵？",
    "o": [
     "矮小畸形症候群（runt-deformity syndrome）",
     "貧血",

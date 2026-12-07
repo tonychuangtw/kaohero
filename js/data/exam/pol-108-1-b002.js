@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "When Amy frowned upon Alex's comment on her seemingly overweight body, Alex knew right away thathe had made a social _____ about a woman's weight.",
+   "q": "When Amy frowned upon Alex's comment on her seemingly overweight body, Alex knew right away that he had made a social _____ about a woman's weight.",
    "o": [
     "blunder",
     "deposit",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The parents didn't believe that their son could have committed such a brutal murder and they _____ thejudge to release their innocent son from jail.",
+   "q": "The parents didn't believe that their son could have committed such a brutal murder and they _____ the judge to release their innocent son from jail.",
    "o": [
     "condemned",
     "importuned",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "While Jane is excited about a business trip to Europe, she is also a little _____ since she has never beenabroad.",
+   "q": "While Jane is excited about a business trip to Europe, she is also a little _____ since she has never been abroad.",
    "o": [
     "addicted",
     "practicing",
@@ -572,8 +572,8 @@ window.APP_EXAM_PAPERS['pol-108-1-b002'] = {
    "q": "依短文選出第 40 格最適合的答案",
    "o": [
     "It's a distance that is so minute that comparing it to anything in the regular world is a bit of a joke.",
-    "Nanotechnology matters because familiar materials begin to develop odd properties when they'renanosize.",
-    "Nanotechnology has been around for two decades, but the first wave of applications is only nowbeginning to break.",
+    "Nanotechnology matters because familiar materials begin to develop odd properties when they're nanosize.",
+    "Nanotechnology has been around for two decades, but the first wave of applications is only now beginning to break.",
     "Not all nanosize materials can change properties so usefully, but the fact that some do is a boon."
    ],
    "psg": "A tsunami is unnoticeable in the open ocean－a long, low wave whose power becomes clear only when it reaches shore and breaks. 36 Spotting the wave while it's still crossing the ocean is tricky, which explains why so few of us are aware of the one that's approaching. 37 As it does, it will make the computer revolution look like small change. It will affect everything from the batteries we use to the pants we wear to the way we treat cancer. The main thing to know about nanotechnology is that it's small. Really small. Nano, a prefix that means \"dwarf\" in Greek, is shorthand for nanometer, one-billionth of a meter. 38 This comma, for instance, spans about half a million nanometers. To put it another way, a nanometer is the amount a man's beard grows in the time it takes him to lift a razor to his face. 39 Tear a piece of aluminum foil into tiny strips, and it will still behave like aluminum－even after the strips have become so small that you need a microscope to see them. But keep chopping them smaller, and at some point－20 to 30 nanometers, in this case－ the pieces can explode. 40 With them, scientists can engineer a cornucopia of exotic new materials, such as plastic that conducts electricity and coatings that prevent iron from rusting.",
@@ -659,7 +659,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b002'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Compared to the ancient world, what is the chief factor that causes the loss of hearing in the modernindustrial world?",
+   "q": "Compared to the ancient world, what is the chief factor that causes the loss of hearing in the modern industrial world?",
    "o": [
     "virus",
     "noise",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b002'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "To fully develop the main idea of the whole article, what do you expect the following paragraph, which isnot presented here, will be about?",
+   "q": "To fully develop the main idea of the whole article, what do you expect the following paragraph, which is not presented here, will be about?",
    "o": [
     "The description about the hearing loss in elderly people.",
     "The description about the lifestyle of the ancient world.",

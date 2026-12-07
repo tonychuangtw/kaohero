@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['psy-113-1-psya002'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為單一受試者實驗設計（single-subject experimental designs）的優點？①可控制內在效度（internal validity） ②可控制外在效度（external validity） ③個人特殊面向（a uniqueaspect）可以被深入探討 ④實驗結果可幫助研究人員決定是否需要進行團體實驗",
+   "q": "下列何者為單一受試者實驗設計（single-subject experimental designs）的優點？①可控制內在效度（internal validity） ②可控制外在效度（external validity） ③個人特殊面向（a unique aspect）可以被深入探討 ④實驗結果可幫助研究人員決定是否需要進行團體實驗",
    "o": [
     "①②③",
     "①②④",

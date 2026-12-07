@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "有一犬隻懷疑患有封魏氏病（von Willebrand disease），其凝血相關測試：血小板數量、口腔黏膜出血時間（buccal mucosal bleeding time, BMBT）、活化部分成栓質時間（activated partial thromboplastintime, APTT）、凝血酶原時間（prothrombin time, PT）、凝血酶時間（thrombin time, TT）的檢驗結果變化為何？",
+   "q": "有一犬隻懷疑患有封魏氏病（von Willebrand disease），其凝血相關測試：血小板數量、口腔黏膜出血時間（buccal mucosal bleeding time, BMBT）、活化部分成栓質時間（activated partial thromboplastin time, APTT）、凝血酶原時間（prothrombin time, PT）、凝血酶時間（thrombin time, TT）的檢驗結果變化為何？",
    "o": [
     "血小板數量正常、BMBT延長、APTT正常、PT正常、TT正常",
     "血小板數量異常、BMBT延長、APTT正常、PT正常、TT正常",
@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet3'] = {
    "q": "有關胰臟功能性試驗之敘述，下列何者最適當？",
    "o": [
     "trypsin-like immunoreactivity（TLI）在診斷胰臟炎上具有好的敏感性與特異性",
-    "pancreatic lipase immunoreactivity（PLI）在診斷胰外分泌不足（exocrine pancreaticinsufficiency, EPI）上具有好的敏感性與特異性",
+    "pancreatic lipase immunoreactivity（PLI）在診斷胰外分泌不足（exocrine pancreatic insufficiency, EPI）上具有好的敏感性與特異性",
     "腎衰竭時不會影響 trypsin-like immunoreactivity（TLI）之檢測結果",
     "腎絲球體濾過率之變化較不會影響 pancreatic lipase immunoreactivity（PLI）之檢測結果"
    ],
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet3'] = {
    "o": [
     "貓的腎小管可以將吸收的血紅素（hemoglobin）轉換為結合態膽紅素（conjugated bilirubin）",
     "正常貓的尿中出現的膽紅素只有非結合態（unconjugated）",
-    "正常貓的尿液中會有一些非結合態膽紅素（unconjugated bilirubin）和少許結合態膽紅素（conjugatedbilirubin）",
+    "正常貓的尿液中會有一些非結合態膽紅素（unconjugated bilirubin）和少許結合態膽紅素（conjugated bilirubin）",
     "正常貓的尿液中不應該出現結合態膽紅素（conjugated bilirubin）"
    ],
    "a": 3,

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Ali Bey sabah on bir uçağı için havaalanına geldi ve işlemleri tamamladı. Anonsta yolcuların uçağınkalkmasından yirmi dakika önce uçağa binmiş olmaları rica olunur diye duyuldu. Ali Bey en geç nezaman uçağa binmiş olmalı?",
+   "q": "Ali Bey sabah on bir uçağı için havaalanına geldi ve işlemleri tamamladı. Anonsta yolcuların uçağın kalkmasından yirmi dakika önce uçağa binmiş olmaları rica olunur diye duyuldu. Ali Bey en geç ne zaman uçağa binmiş olmalı?",
    "o": [
     "Saat ona yirmi kala.",
     "Saat onbiri yirmi geçe.",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Gara beş dakika geç geldiğimde otobüsü ＿＿＿ sandım ama yola çıkmadan önce otobüsün kırıkaynası değiştirildiği için peronda kısa bir süre kaldı ve tam o sırada otobüsü ＿＿＿ . Çok ＿＿＿ .",
+   "q": "Gara beş dakika geç geldiğimde otobüsü ＿＿＿ sandım ama yola çıkmadan önce otobüsün kırık aynası değiştirildiği için peronda kısa bir süre kaldı ve tam o sırada otobüsü ＿＿＿ . Çok ＿＿＿ .",
    "o": [
     "kaçırdığımı / yakalayamadım / şanssızım",
     "kaçacağımı / binecektim / şanslyım",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Mehmet Bey ile Melek Hanım üniversitede aynı sınıftaydı ve şimdi de tesadüfen aynı firmaya girdi.Demek ikisi hem sınıf arkadaşı hem de ＿＿＿ arkadaşı oldu.Aşağıdakilerden hangisi doğrudur?",
+   "q": "Mehmet Bey ile Melek Hanım üniversitede aynı sınıftaydı ve şimdi de tesadüfen aynı firmaya girdi. Demek ikisi hem sınıf arkadaşı hem de ＿＿＿ arkadaşı oldu. Aşağıdakilerden hangisi doğrudur?",
    "o": [
     "masa",
     "mesai",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "söylemedim. Biraz önce hostes ＿＿＿ bize yemeğimiz ne olsun diye sordu ama o sıradauyuyordun ve seni uyandıramadım.",
+   "q": "söylemedim. Biraz önce hostes ＿＿＿ bize yemeğimiz ne olsun diye sordu ama o sırada uyuyordun ve seni uyandıramadım.",
    "o": [
     "Doğru / gerçek",
     "Gerçek / gerçekte",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Önceden vize alması gerekmeyen pasaport sahipleri, yabancı bir ülkeye vardıkları zaman girişişlemlerini sınır kapısında yaptırabilirler. Bu cümledeki ‘sınır kapısı’ nerede bulunmaz?",
+   "q": "Önceden vize alması gerekmeyen pasaport sahipleri, yabancı bir ülkeye vardıkları zaman giriş işlemlerini sınır kapısında yaptırabilirler. Bu cümledeki ‘sınır kapısı’ nerede bulunmaz?",
    "o": [
     "Uluslararası limanda.",
     "Emniyet kapısında.",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Turizm işlerimizle yakından ilgilenmek amacıyla İstanbul’da büro açmak üzere geldik ama firmamıztarafından verilen ＿＿＿ yanımıza almadığımız için üç gün turist gibi dolaştık ve hiçbir resmî işlemyapamadık.",
+   "q": "Turizm işlerimizle yakından ilgilenmek amacıyla İstanbul’da büro açmak üzere geldik ama firmamız tarafından verilen ＿＿＿ yanımıza almadığımız için üç gün turist gibi dolaştık ve hiçbir resmî işlem yapamadık.",
    "o": [
     "diplomayı",
     "davetiyeyi",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Kabin içinde video sesleri video seyreden yolcunun yakınındaki yolcuların rahatsız olmaması içinher koltukta birer ＿＿＿ bulunur.",
+   "q": "Kabin içinde video sesleri video seyreden yolcunun yakınındaki yolcuların rahatsız olmaması için her koltukta birer ＿＿＿ bulunur.",
    "o": [
     "maske",
     "mendil",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Bu havayolunun uçağına ＿＿＿ binmeyeceğim ＿＿＿ daima ＿＿＿ rezervasyon alıyor ve binişsırasında sorunu çözemiyor.",
+   "q": "Bu havayolunun uçağına ＿＿＿ binmeyeceğim ＿＿＿ daima ＿＿＿ rezervasyon alıyor ve biniş sırasında sorunu çözemiyor.",
    "o": [
     "bir kez daha / neden / yeterli",
     "daha az / gerçek / fazla",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Kültür ve Turizm Bakanlığının verilerine göre, koronavirüs hastalığının (COVİD-19’un)devam ＿＿＿ rağmen 2022 yılında Türkiye’yi yüzde 84.77 ＿＿＿ 42 milyondan fazla yabancıziyaret etti.",
+   "q": "Kültür ve Turizm Bakanlığının verilerine göre, koronavirüs hastalığının (COVİD-19’un) devam ＿＿＿ rağmen 2022 yılında Türkiye’yi yüzde 84.77 ＿＿＿ 42 milyondan fazla yabancı ziyaret etti.",
    "o": [
     "edilmesine / artışı",
     "edilerek / azalışla",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: Bakar mısınız? Kolu biraz kısa kaldı.B: Öyle mi? Bir bakayım. Aslında takımın kolu gömlek kolundan azıcık kısa olması resmî veuygundur. Merak etmeyin.Bu konuşma nerede olmaz?",
+   "q": "A: Bakar mısınız? Kolu biraz kısa kaldı. B: Öyle mi? Bir bakayım. Aslında takımın kolu gömlek kolundan azıcık kısa olması resmî ve uygundur. Merak etmeyin.Bu konuşma nerede olmaz?",
    "o": [
     "terzi dükkânında",
     "konfeksiyoncuda",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A: Hediye paketiniz hazır, buyurun.B: Sağ ＿＿＿ . Size zahmet oldu.",
+   "q": "A: Hediye paketiniz hazır, buyurun. B: Sağ ＿＿＿ . Size zahmet oldu.",
    "o": [
     "olur",
     "olursun",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A: Niçin herkes emniyet kemerini bağladı?B:Aşağıdaki yanıtlardan hangisi olmaz?",
+   "q": "A: Niçin herkes emniyet kemerini bağladı? B:Aşağıdaki yanıtlardan hangisi olmaz?",
    "o": [
     "Uçak havalanmak üzeredir.",
     "Havaalanına iniyoruz. Fark etmedin mi?",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Şoför: Alışveriş merkezine geldik efendim.Yolcu: Teşekkür ederim, ＿＿＿ ne kadar?Şoför: ＿＿＿ yirmi lira efendim.Yolcu: Buyurun, işte elli lira.Şoför: Bu da para ＿＿＿ . İyi günler, iyi gezmeler dilerim.",
+   "q": "Şoför: Alışveriş merkezine geldik efendim. Yolcu: Teşekkür ederim, ＿＿＿ ne kadar?Şoför: ＿＿＿ yirmi lira efendim. Yolcu: Buyurun, işte elli lira. Şoför: Bu da para ＿＿＿ . İyi günler, iyi gezmeler dilerim.",
    "o": [
     "para / Saate göre / fazlası",
     "ücretim / Genel olarak / üstelik",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Anne: Bu kazak çok şık, tam teyzene göre. Yalnız bedenine uyar mı?Kız: ＿＿＿ . Hemen al ve ona hediye et.Aşağıdaki yanıtlardan hangisi diyalogdaki anlama olumsuz gelir?",
+   "q": "Anne: Bu kazak çok şık, tam teyzene göre. Yalnız bedenine uyar mı? Kız: ＿＿＿ . Hemen al ve ona hediye et. Aşağıdaki yanıtlardan hangisi diyalogdaki anlama olumsuz gelir?",
    "o": [
     "Süphesiz",
     "Süphem yok",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Hüseyin: Anne, çok acıktım!Anne: Tamam oğlum! ＿＿＿ yaptım.",
+   "q": "Hüseyin: Anne, çok acıktım! Anne: Tamam oğlum! ＿＿＿ yaptım.",
    "o": [
     "Su",
     "Yemek",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "① Yiyecek ve içecek getirmeyiniz! ② Yüksek sesle konuşmayınız! ③ Çimlere basmayınız!④ Yaşlı, hamile ve engellilere yer veriniz!Bu kurallara nerede uyulur?",
+   "q": "① Yiyecek ve içecek getirmeyiniz! ② Yüksek sesle konuşmayınız! ③ Çimlere basmayınız!④ Yaşlı, hamile ve engellilere yer veriniz! Bu kurallara nerede uyulur?",
    "o": [
     "hastane - spor salonu - otobüs - hastane",
     "sinema - park - kütüphane - hastane",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Bugün çok mutluyum çünkü babam doğum günümde bana telefon aldı. Telefonun rengi kırmızı,ekranı büyük ve kamerası çok iyi.Metinde telefonla ilgili hangi sorunun cevabı yoktur?",
+   "q": "Bugün çok mutluyum çünkü babam doğum günümde bana telefon aldı. Telefonun rengi kırmızı, ekranı büyük ve kamerası çok iyi. Metinde telefonla ilgili hangi sorunun cevabı yoktur?",
    "o": [
     "Ekranı nasıl?",
     "Kim aldı?",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Sayın Ankara yolcuları! Lütfen, 120 numaralı ＿＿＿ geliniz! Otobüs 5 dakika sonra hareketedecektir.",
+   "q": "Sayın Ankara yolcuları! Lütfen, 120 numaralı ＿＿＿ geliniz! Otobüs 5 dakika sonra hareket edecektir.",
    "o": [
     "ücrete",
     "perona",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Altın Portakal Film Festivali’nin dokuzuncusu Antalya’da yapıldı. Festivalde 40 film yarıştı.Portakal Çiçeği filmi birinci oldu.Metinde festivalle ilgili hangi sorunun cevabı yoktur?",
+   "q": "Altın Portakal Film Festivali’nin dokuzuncusu Antalya’da yapıldı. Festivalde 40 film yarıştı. Portakal Çiçeği filmi birinci oldu. Metinde festivalle ilgili hangi sorunun cevabı yoktur?",
    "o": [
     "Festival nerede yapıldı?",
     "Festival kaçıncı kez yapıldı?",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Değerli Müşterimiz, 0 585 790 85 numaralı hattınıza ait faturanın son ödeme tarihi 12.03.2023’tür.Fatura tutarınız 50 TL’dir. Ödemenizi www.simcel.com.tr adresinden yapabilirsiniz. Müşteriyegelen mesaj hangi faturayla ilgilidir?",
+   "q": "Değerli Müşterimiz, 0 585 790 85 numaralı hattınıza ait faturanın son ödeme tarihi 12.03.2023’tür. Fatura tutarınız 50 TL’dir. Ödemenizi www.simcel.com.tr adresinden yapabilirsiniz. Müşteriye gelen mesaj hangi faturayla ilgilidir?",
    "o": [
     "Su",
     "Telefon",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Dikkat dikkat! TK 7146 sefer sayılı Adana uçağı yolcuları 110 numaralı kapıya gidiniz. Bu çağrıAdana uçağı yolcuları için yapılan son çağrıdır.Metinde hangi bilgi yoktur?",
+   "q": "Dikkat dikkat! TK 7146 sefer sayılı Adana uçağı yolcuları 110 numaralı kapıya gidiniz. Bu çağrı Adana uçağı yolcuları için yapılan son çağrıdır. Metinde hangi bilgi yoktur?",
    "o": [
     "Uçağın sefer sayısı",
     "Yolculuğun süresi",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Hasan müzik dersini çok seviyor. O keman, saz ve piyano çalmayı biliyor. Hasan’ın hayali AntalyaAspendos Antik Tiyatrosu’nda ＿＿＿ vermektir.",
+   "q": "Hasan müzik dersini çok seviyor. O keman, saz ve piyano çalmayı biliyor. Hasan’ın hayali Antalya Aspendos Antik Tiyatrosu’nda ＿＿＿ vermektir.",
    "o": [
     "konser",
     "piyano",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Mahir Bey, Ankara’da yaşıyor ve otuz altı yaşında. 18 yaşından beri ＿＿＿ yapıyor. Doktor vehemşireler onu çok seviyor.",
+   "q": "Mahir Bey, Ankara’da yaşıyor ve otuz altı yaşında. 18 yaşından beri ＿＿＿ yapıyor. Doktor ve hemşireler onu çok seviyor.",
    "o": [
     "para",
     "kan bağışı",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "① Arkadaşımızla konuşuruz. ② Ekranı vardır. ③ Mesaj yazarız. ④ Numaralar vardır.Bilgiler hangi ürünlere aittir?",
+   "q": "① Arkadaşımızla konuşuruz. ② Ekranı vardır. ③ Mesaj yazarız. ④ Numaralar vardır. Bilgiler hangi ürünlere aittir?",
    "o": [
     "telefon",
     "bilgisayar",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Bugün bütün ürünlerde %10 ＿＿＿ var. 100 TL ve üzerine alışverişlerinizde servislerimizikullanabilirsiniz.",
+   "q": "Bugün bütün ürünlerde %10 ＿＿＿ var. 100 TL ve üzerine alışverişlerinizde servislerimizi kullanabilirsiniz.",
    "o": [
     "indirim",
     "transfer",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Film, 5 dakika içinde başlayacaktır. Lütfen telefonlarınızı ＿＿＿ alınız. Salona, dışarıdan yiyecekve içecek getirmeyiniz.",
+   "q": "Film, 5 dakika içinde başlayacaktır. Lütfen telefonlarınızı ＿＿＿ alınız. Salona, dışarıdan yiyecek ve içecek getirmeyiniz.",
    "o": [
     "içecek",
     "sessize",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Merhaba ben Zeynep. Bu hafta sonu arkadaşlarımla sinemaya gittim. Ancak ben filmi sevmedim,çünkü korku filmiydi. Ben daha çok komedi ve macera filmlerini severim. Zeynep’le ilgili hangisidoğrudur?",
+   "q": "Merhaba ben Zeynep. Bu hafta sonu arkadaşlarımla sinemaya gittim. Ancak ben filmi sevmedim, çünkü korku filmiydi. Ben daha çok komedi ve macera filmlerini severim. Zeynep’le ilgili hangisi doğrudur?",
    "o": [
     "Sık sık arkadaşlarıyla buluşur.",
     "Komedi filmlerini sever.",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Lezzetli ve sağlıklı yemeklerimiz... Temiz, geniş ve rahat odalarımız... Güler yüzlü ve başarılıekibimiz... ile 7/24 hizmetinizdeyiz.Metinde otel ile ilgili hangi özellik yoktur?",
+   "q": "Lezzetli ve sağlıklı yemeklerimiz... Temiz, geniş ve rahat odalarımız... Güler yüzlü ve başarılı ekibimiz... ile 7/24 hizmetinizdeyiz. Metinde otel ile ilgili hangi özellik yoktur?",
    "o": [
     "Havuzu vardır.",
     "Odalar temizdir.",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "① İstanbul, Türkiye’nin en kalabalık şehridir. ② Avrupa ve Asya kıtası üzerinde yer almaktadır.③ Şehirde pek çok tarihî eser ve doğal güzellik bulunmaktadır. ④ İstanbul dünyanın en güzelşehridir diyebilirim. ⑤ Pek çok turist İstanbul’u ziyaret etmektedir.Metinde geçen cümlelerden hangisi kişisel görüş bildirmektedir?",
+   "q": "① İstanbul, Türkiye’nin en kalabalık şehridir. ② Avrupa ve Asya kıtası üzerinde yer almaktadır.③ Şehirde pek çok tarihî eser ve doğal güzellik bulunmaktadır. ④ İstanbul dünyanın en güzel şehridir diyebilirim. ⑤ Pek çok turist İstanbul’u ziyaret etmektedir. Metinde geçen cümlelerden hangisi kişisel görüş bildirmektedir?",
    "o": [
     "②",
     "③",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Üç gün sonra okullar tatil olacak. Murat Ankara’ya gidecek. Dayısını ve amcasını ziyaret edecek.O, akrabalarını göreceği için çok heyecanlı.Murat niçin heyecanlı?",
+   "q": "Üç gün sonra okullar tatil olacak. Murat Ankara’ya gidecek. Dayısını ve amcasını ziyaret edecek. O, akrabalarını göreceği için çok heyecanlı. Murat niçin heyecanlı?",
    "o": [
     "Ankara’ya gideceğinden",
     "Okullar tatil olacağından",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "120 km/s hızı geçmeyin. Yola çöp atmayın. Emniyet kemerinizi takın. Yolda durmayın.Yukarıdaki kurallara nerede dikkat edilmelidir?",
+   "q": "120 km/s hızı geçmeyin. Yola çöp atmayın. Emniyet kemerinizi takın. Yolda durmayın. Yukarıdaki kurallara nerede dikkat edilmelidir?",
    "o": [
     "Okulda",
     "Hastanede",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Aysel 1990 yılında, Haziran’ın ikisinde doğdu.Buna göre Aysel’in doğum tarihi nedir?",
+   "q": "Aysel 1990 yılında, Haziran’ın ikisinde doğdu. Buna göre Aysel’in doğum tarihi nedir?",
    "o": [
     "06.02.1990",
     "02.06.1990",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Türk bilim insanı Aziz Sancar, 8 Eylül 1946’da Mardin’de dünyaya geldi.Bu metinde geçen “dünyaya gelmek” ifadesi yerine aşağıdakilerden hangisi kullanılabilir?",
+   "q": "Türk bilim insanı Aziz Sancar, 8 Eylül 1946’da Mardin’de dünyaya geldi. Bu metinde geçen “dünyaya gelmek” ifadesi yerine aşağıdakilerden hangisi kullanılabilir?",
    "o": [
     "doğdu",
     "yaşadı",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Metne göre tümcedeki boş yere aşağıdakilerden hangisi gelemez?“Eğer ＿＿＿ televizyon bağımlısı olabilirsiniz.”",
+   "q": "Metne göre tümcedeki boş yere aşağıdakilerden hangisi gelemez? “Eğer ＿＿＿ televizyon bağımlısı olabilirsiniz.”",
    "o": [
     "yalnızca kafa dağıtmak için televizyon izliyorsanız",
     "televizyon programlarını kaçırmamak için planlarınızı erteliyorsanız",
@@ -1034,7 +1034,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "Yeni teknolojilere uyum sağlamak bir medeniyet göstergesi olarak kabul edilir.",
     "Televizyon izlemek genellikle bir boş zaman aktivitesidir.",
     "Televizyon günümüzde hayatımızdan tamamen çıkarmamız gereken bir araçtır.",
-    "Televizyon bağımlılığı özellikle yoksunluk belirtileri açısından madde bağımlılığı ile benzerlikgösterir."
+    "Televizyon bağımlılığı özellikle yoksunluk belirtileri açısından madde bağımlılığı ile benzerlik gösterir."
    ],
    "a": 2,
    "psg": "Televizyon, bilgisayar, akıllı telefon gibi yeni teknolojiler ve iletişim araçları insanlara büyük kolaylık sağladığından onlara ayak uydurmak bir çağdaşlık göstergesi kabul edilir. Ayrıca bu iletişim araçlarından televizyon, eğitim ve propaganda alanlarında da en güçlü yayın organları arasında yer almaktadır. Çoğunlukla televizyon boş geçen saatlerin verdiği kaygıdan, iş bıkkınlığından, can sıkıntısından uzaklaşmak, sadece oyalanmak için seyredilir. Kumandayı elimize aldığımızda televizyonu yönettiğimizi sanırız. Oysa kumandaya hâkim olan çok az insan vardır, kumandayı elimize alır almaz televizyon bizi yönetmeye başlar. Eve gelir gelmez ilk işiniz televizyonu açmak oluyorsa, televizyon seyrederken araya giren birilerine sinirleniyorsanız, yemeğinizi yerken televizyon seyrediyorsanız, televizyon programını kaçırmamak için arkadaşlarınızla buluşmayı veya ailecek yapılacak işleri erteliyorsanız, pek çok programın kanalını ve başlama saatini ezbere biliyorsanız televizyon bağımlısı olabileceğinizi düşünmeye başlayabilirsiniz. Son yıllarda bilim insanlarının televizyon bağımlılığına olan ilgisi artmış durumda. Alkol, uyuşturucu gibi madde bağımlılıkları için geçerli olan kriterleri incelediğimizde televizyon düşkünü pek çok insana uyduğunu ve televizyon bağımlılığının artık gerçek bir kavram olduğunu anlayabiliriz. Bazı araştırmacılara göre televizyon bağımlılığı ile madde bağımlılığı arasındaki en önemli benzerlik, televizyon bağımlısı insanların televizyon seyretmeyi azalttıkları ya da bıraktıklarında madde kesilince ortaya çıkan belirtileri (yoksunluk) yaşamaları. Kişiler de televizyon izlemeyi bıraktıklarında kendilerini daha az rahatlamış hissedeceklerinden televizyonu kapatmıyorlar ve sürekli daha fazla seyretmek istiyorlar. Televizyon bağımlılığı aile içi ilişkileri azaltmakta, ebeveynler çocuklarıyla oynamaktansa televizyonun karşısına geçmeyi tercih etmekte, anne-babasıyla iyi diyalog kuramayan çocuk hırçınlaşmakta, televizyonda gördüğü anne-baba karakterleriyle kendininkileri karşılaştırmaktadır. İnsanlar arasındaki sohbetin, konuşarak anlaşmanın, okumanın yerini gittikçe artan zamanlarda televizyon seyretmek almaktadır. Sayılan tüm zararlarına rağmen TV, bilgilenme, haber alma, eğitim, öğretim ve eğlenme hakkının kullanılmasında en önemli araçlardan birisidir. Asıl sorun, çok fazla ve uzun süreli ve bilinçsiz seyretmekle birlikte geliyor. Bu yüzden televizyonu yaşantımızdan çıkarmak yerine, kumandanın bizi yönettiği değil, bizim kumandaya hâkim olduğumuz bir televizyon izleme alışkanlığının geliştirilmesi uygundur.",

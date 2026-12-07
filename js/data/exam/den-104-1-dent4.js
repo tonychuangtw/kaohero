@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列那顆牙拔除時要注射後上齒槽神經阻斷麻醉，及前腭神經阻斷麻醉（anterior palatinenerve block），還要外加中上齒槽神經麻醉？",
+   "q": "下列那顆牙拔除時要注射後上齒槽神經阻斷麻醉，及前腭神經阻斷麻醉（anterior palatine nerve block），還要外加中上齒槽神經麻醉？",
    "o": [
     "上顎正中門牙",
     "上顎犬齒",
@@ -332,8 +332,8 @@ window.APP_EXAM_PAPERS['den-104-1-dent4'] = {
    "o": [
     "下顎無牙嵴的前庭成形術只能做於頰側",
     "下顎無牙嵴的前庭成形術可能唇側（頰側）及舌側都必須做",
-    "當下顎骨的高度只有0.6公分時，必須先做齒槽嵴增高術（alveolar ridgeaugmentation），幾個月後再做前庭成形術",
-    "下顎無牙嵴的前庭成形術：同時移植自體皮膚（skin graft）或腭側黏膜（palatal mucosalgraft）會有比較穩定的效果"
+    "當下顎骨的高度只有0.6公分時，必須先做齒槽嵴增高術（alveolar ridge augmentation），幾個月後再做前庭成形術",
+    "下顎無牙嵴的前庭成形術：同時移植自體皮膚（skin graft）或腭側黏膜（palatal mucosal graft）會有比較穩定的效果"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤在此。下顎的前庭成形術可以只做唇頰側，也可以「唇頰側與舌側同時進行」（如下降口底術），不是只能做頰側。\n❌ (B) 正確。必要時唇頰側與舌側都需處理。\n❌ (C) 正確。骨高度僅 0.6 公分時應先做齒槽嵴增高再做前庭成形。\n❌ (D) 正確。合併皮膚或腭側黏膜移植可獲得較穩定的深度。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，義齒前手術章節"
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "顎骨腫瘤的手術治療方式大致分成：Enucleation with or without curettage；Marginalresection；Composite resection。下列那一項疾病最不適用Marginal resection？",
+   "q": "顎骨腫瘤的手術治療方式大致分成：Enucleation with or without curettage；Marginal resection；Composite resection。下列那一項疾病最不適用Marginal resection？",
    "o": [
     "Ameloblastoma",
     "Compound odontoma",
@@ -1005,7 +1005,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病，其疾病中期顎骨X光影像，較常呈現毛玻璃狀（ground glassappearance），病變周圍界線不清楚，且較好犯於年輕患者之上顎骨？",
+   "q": "下列何種疾病，其疾病中期顎骨X光影像，較常呈現毛玻璃狀（ground glass appearance），病變周圍界線不清楚，且較好犯於年輕患者之上顎骨？",
    "o": [
     "增生性骨膜炎（proliferative periostitis）",
     "纖維性發育不良（fibrous dysplasia）",

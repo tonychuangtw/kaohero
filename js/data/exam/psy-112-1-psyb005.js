@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['psy-112-1-psyb005'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "在會談過程中，諮商心理師發現個案有詐病的可能性，進一步透過明尼蘇答多相人格測驗（MinnesotaMuliphasic Personality Inventory-2, MMPI-2）加以評估。下列四個MMPI-2量尺中，何者可協助諮商心理師衡量上述現象？",
+   "q": "在會談過程中，諮商心理師發現個案有詐病的可能性，進一步透過明尼蘇答多相人格測驗（Minnesota Muliphasic Personality Inventory-2, MMPI-2）加以評估。下列四個MMPI-2量尺中，何者可協助諮商心理師衡量上述現象？",
    "o": [
     "撒謊量尺（L）",
     "罕見反應量尺（F）",

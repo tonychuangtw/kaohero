@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "在電腦放射攝影（computed radiography）影像系統中，下列有關被激發輻射（stimulatedemission）與雷射光（laser light）的敘述，何者錯誤？",
+   "q": "在電腦放射攝影（computed radiography）影像系統中，下列有關被激發輻射（stimulated emission）與雷射光（laser light）的敘述，何者錯誤？",
    "o": [
     "被激發輻射為影像訊號來源",
     "兩者均為單一波長（monochromatic emission）",
@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "柵控X光管（grid-controlled X-ray tube）為下列何種影像系統所使用？①digital radiography②digital subtraction angiography ③cineradiography ④portable capacitor dischargeimaging system",
+   "q": "柵控X光管（grid-controlled X-ray tube）為下列何種影像系統所使用？①digital radiography②digital subtraction angiography ③cineradiography ④portable capacitor discharge imaging system",
    "o": [
     "僅①③④",
     "僅①②③",
@@ -410,7 +410,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "若超音波脈衝持續時間（pulse duration）為2 ms，脈衝重複頻率（pulse repetitionfrequency）為 5 kHz，責任因子（duty factor）其值為何？",
+   "q": "若超音波脈衝持續時間（pulse duration）為2 ms，脈衝重複頻率（pulse repetition frequency）為 5 kHz，責任因子（duty factor）其值為何？",
    "o": [
     "10",
     "0.05",
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "若超音波空間脈衝長度（spatial pulse length, SPL）為2 mm，超音波軸向解析度（axialresolution）為多少mm？",
+   "q": "若超音波空間脈衝長度（spatial pulse length, SPL）為2 mm，超音波軸向解析度（axial resolution）為多少mm？",
    "o": [
     "0.5",
     "1",

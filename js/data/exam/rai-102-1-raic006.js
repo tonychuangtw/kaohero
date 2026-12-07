@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Waiter: Are you ready to order?Leo: Ahh…not yet.Waiter: OK. ＿＿＿ . Just call me when you are ready.",
+   "q": "Waiter: Are you ready to order? Leo: Ahh…not yet.Waiter: OK. ＿＿＿ . Just call me when you are ready.",
    "o": [
     "See you later",
     "Wait a minute",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Mike: May I speak with Lee?Lucy: I’m sorry. But he’s not in.Mike: This is Mike. I’ll call him later.",
+   "q": "Mike: May I speak with Lee? Lucy: I’m sorry. But he’s not in. Mike: This is Mike. I’ll call him later.",
    "o": [
     "Do you have notes?",
     "Is he there?",

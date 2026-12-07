@@ -588,7 +588,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raia002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "What is the preferred consensus proposed for the end-of-year social event by the Sports and SocialCommittee?",
+   "q": "What is the preferred consensus proposed for the end-of-year social event by the Sports and Social Committee?",
    "o": [
     "To have an office party.",
     "To plan a meal out.",

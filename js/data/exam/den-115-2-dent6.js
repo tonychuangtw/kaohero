@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "拔除第二小臼齒並採用最小錨定（minimum anchorage）關閉拔牙空間時，增加前牙錨定（anterioranchorage）的方式，不包括下列何者？",
+   "q": "拔除第二小臼齒並採用最小錨定（minimum anchorage）關閉拔牙空間時，增加前牙錨定（anterior anchorage）的方式，不包括下列何者？",
    "o": [
     "增加 anterior anchor 的牙齒數量",
     "矯正弓線門齒區彎折 labial root torque",
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "關於乳前牙的牙套製作，下列那些敘述正確？①strip crown 之牙齒修型，頰側可設計些許倒凹（undercut） ②strip crown 之牙齒修型，應設計為羽毛形邊緣（feather edge margin） ③zirconiacrown 在黏著時，可使用光固化型黏著劑 ④zirconia crown 在黏著後，通常會施行咬合調整",
+   "q": "關於乳前牙的牙套製作，下列那些敘述正確？①strip crown 之牙齒修型，頰側可設計些許倒凹（undercut） ②strip crown 之牙齒修型，應設計為羽毛形邊緣（feather edge margin） ③zirconia crown 在黏著時，可使用光固化型黏著劑 ④zirconia crown 在黏著後，通常會施行咬合調整",
    "o": [
     "①②③",
     "②③④",
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "關於橡皮障在兒童牙科應用的好處，下列選項何者正確？①避免異物吞入或吸入 ②減少 Formocresolpulpotomy 等待止血的時間 ③方便衛教家長 ④避免兒童一直漱口耽誤療程",
+   "q": "關於橡皮障在兒童牙科應用的好處，下列選項何者正確？①避免異物吞入或吸入 ②減少 Formocresol pulpotomy 等待止血的時間 ③方便衛教家長 ④避免兒童一直漱口耽誤療程",
    "o": [
     "僅①②③",
     "僅②③④",

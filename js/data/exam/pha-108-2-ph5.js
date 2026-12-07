@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "藥品引起肝損傷對下列四項抽血檢驗值的可能影響，何者正確？[註：ALT: alanine aminotransferase; ALP:alkaline phosphatase; INR: international normalized ratio]",
+   "q": "藥品引起肝損傷對下列四項抽血檢驗值的可能影響，何者正確？[註：ALT: alanine aminotransferase; ALP: alkaline phosphatase; INR: international normalized ratio]",
    "o": [
     "ALT上升，ALP下降，INR上升，albumin上升",
     "ALT下降，ALP上升，INR上升，albumin上升",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列那些生物指標可以用來早期偵測急性腎衰竭的發生？①B-type natriuretic peptide（BNP） ②neutrophilgelatinase-associated lipocalin（NGAL） ③tissue inhibitor of metalloproteinases 2（TIMP-2）",
+   "q": "下列那些生物指標可以用來早期偵測急性腎衰竭的發生？①B-type natriuretic peptide（BNP） ②neutrophil gelatinase-associated lipocalin（NGAL） ③tissue inhibitor of metalloproteinases 2（TIMP-2）",
    "o": [
     "僅①②",
     "僅①③",

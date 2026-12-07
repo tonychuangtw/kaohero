@@ -420,7 +420,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "個案若有意表現非器質性聽損，大部分的反應都依據他心中的那把尺做反應音量標準。有鑑於此，Martin 學者建議整套臨床診斷工具應依照順序排列，下列何者的排序最適合？①ABR ②OAE③Immittance measures ④SRT ⑤Air-Conduction Threshold，如果需要的話含 Stenger Test ⑥WordRecognition Test（使用 PB word lists at low SLs） ⑦Bone-conduction Threshold",
+   "q": "個案若有意表現非器質性聽損，大部分的反應都依據他心中的那把尺做反應音量標準。有鑑於此，Martin 學者建議整套臨床診斷工具應依照順序排列，下列何者的排序最適合？①ABR ②OAE③Immittance measures ④SRT ⑤Air-Conduction Threshold，如果需要的話含 Stenger Test ⑥Word Recognition Test（使用 PB word lists at low SLs） ⑦Bone-conduction Threshold",
    "o": [
     "④⑥⑤⑦③①②",
     "③④⑤⑥⑦②①",

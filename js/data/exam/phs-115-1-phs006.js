@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['phs-115-1-phs006'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "計畫行為理論（Theory of Planned Behavior, TPB）的基礎為理性行動論（Theory of ReasonedAction, TRA）。有關兩者共同點的敘述，何者錯誤？",
+   "q": "計畫行為理論（Theory of Planned Behavior, TPB）的基礎為理性行動論（Theory of Reasoned Action, TRA）。有關兩者共同點的敘述，何者錯誤？",
    "o": [
     "兩者皆強調行為意圖是行為的重要預測因子",
     "兩者皆認為自覺行為控制是影響行為意圖的重要因素",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['phs-115-1-phs006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "心理學家 Lazarus 與 Folkman 於 1984 年提出壓力和因應的交易模型（Transactional Model ofStress and Coping），以解釋人們在處理壓力時對環境的感受以及其選擇的因應方式。下列何者錯誤？",
+   "q": "心理學家 Lazarus 與 Folkman 於 1984 年提出壓力和因應的交易模型（Transactional Model of Stress and Coping），以解釋人們在處理壓力時對環境的感受以及其選擇的因應方式。下列何者錯誤？",
    "o": [
     "當人們面臨的需求大於可用於滿足這些需求的資源時，就會產生壓力",
     "初級評估（Primary appraisal）指的是個體覺知自己可以解決或改變問題的程度",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['phs-115-1-phs006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "依據 WHO 與 UNESCO 健康促進學校全球標準與指標（Global Standards and Indicators forHealth Promoting Schools），下列何者較不符合健康促進學校的推動精神？",
+   "q": "依據 WHO 與 UNESCO 健康促進學校全球標準與指標（Global Standards and Indicators for Health Promoting Schools），下列何者較不符合健康促進學校的推動精神？",
    "o": [
     "學校將學生健康與福祉納入校務發展計畫，並定期檢視執行情形",
     "學校將健康議題融入課程，並培養學生生活技能與健康決策能力",

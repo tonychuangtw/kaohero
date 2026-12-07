@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "肺癌患者接受肺葉切除手術，最常見的兩種手術切口為？ ①正中開胸術（sternotomy） ②側後開胸術（posterolateralthoracotomy） ③前外側開胸術（anterolateral thoracotomy） ④雙前側開胸術（bilateral anterior thoracotomy）",
+   "q": "肺癌患者接受肺葉切除手術，最常見的兩種手術切口為？ ①正中開胸術（sternotomy） ②側後開胸術（posterolateral thoracotomy） ③前外側開胸術（anterolateral thoracotomy） ④雙前側開胸術（bilateral anterior thoracotomy）",
    "o": [
     "僅①②",
     "僅②③",

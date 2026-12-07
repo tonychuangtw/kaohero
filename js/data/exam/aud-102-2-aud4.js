@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud4'] = {
    "type": "single",
    "q": "助聽器效益評估中使用真耳測試所得到的塞入增益值（insertion gain）比起聲場中所量得的功能性增益（functional gain）相較下有許多優點，以下那一項錯誤？",
    "o": [
-    "塞入增益值（insertion gain）測量可以顯示連續頻率的數值，臨床使用上較功能性增益（functionalgain）佳",
+    "塞入增益值（insertion gain）測量可以顯示連續頻率的數值，臨床使用上較功能性增益（functional gain）佳",
     "塞入增益值（insertion gain）數值較為客觀，且可以在較短時間內完成",
     "塞入增益值（insertion gain）量測時可以使用不同輸入音強測量",
     "塞入增益值（insertion gain）的量測可以表現出助聽器配戴後聽力的進步"
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "根據美國國家標準局（ANSI S3.22）助聽器檢驗規範之定義中，高頻聲壓增益平均值（high-frequencyaverage, HFA）是指那幾個頻率的平均值？",
+   "q": "根據美國國家標準局（ANSI S3.22）助聽器檢驗規範之定義中，高頻聲壓增益平均值（high-frequency average, HFA）是指那幾個頻率的平均值？",
    "o": [
     "500 Hz、800 Hz、1600 Hz",
     "800 Hz、1000 Hz、2500 Hz",
@@ -392,7 +392,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "助聽器使用壓縮技術的主要目的中，有一項原因在於提升助聽器使用時的舒適感（compression toincrease comfort），關於此項策略的敘述，以下何者不恰當？",
+   "q": "助聽器使用壓縮技術的主要目的中，有一項原因在於提升助聽器使用時的舒適感（compression to increase comfort），關於此項策略的敘述，以下何者不恰當？",
    "o": [
     "建議使用輸入控制壓縮處理（input-controlled compression）",
     "壓縮閾值（compression threshold）設定值建議使用 60 dB SPL 較為適合",
@@ -409,9 +409,9 @@ window.APP_EXAM_PAPERS['aud-102-2-aud4'] = {
    "q": "關於助聽器數位訊號處理中的各項特性，下列敘述何者錯誤？",
    "o": [
     "類比數位轉換器中所描述的解析度通常以位元（bit）為單位，位元數越高所產生的量化噪音（quantization noise）越大",
-    "類比數位轉換器經常所描述的取樣速度（sampling rate）通常也就是指採樣頻率（samplingfrequency）",
+    "類比數位轉換器經常所描述的取樣速度（sampling rate）通常也就是指採樣頻率（sampling frequency）",
     "輸入訊號的數位取樣速度（sampling rate）為避免雜訊產生，通常取樣速度至少要為訊號頻率的兩倍以上",
-    "輸入訊號進入類比數位轉換器（analog to digital converter）前必須先經過低通濾波器（low-passfilter）"
+    "輸入訊號進入類比數位轉換器（analog to digital converter）前必須先經過低通濾波器（low-pass filter）"
    ],
    "a": 0,
    "exp": "✅ (A) 在相同輸入範圍下，位元數每增加 1，量化階數就加倍、階距減半，所以量化誤差與量化噪音通常會減小。\n❌ (B) 取樣速率就是每秒取樣次數，單位為 Hz。\n❌ (C) 依取樣定理，取樣速率至少須達訊號最高頻率的兩倍，才能避免頻譜混疊。\n❌ (D) 轉換前的抗混疊低通濾波器可衰減超過可取樣頻帶的成分。\n📚 出處：類比數位轉換的取樣定理、抗混疊與量化噪音"

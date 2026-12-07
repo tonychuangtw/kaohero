@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Being a tour guide, one needs to be more concerned about the major important matters instead of spending toomuch time on ＿＿＿ issues.",
+   "q": "Being a tour guide, one needs to be more concerned about the major important matters instead of spending too much time on ＿＿＿ issues.",
    "o": [
     "sensible",
     "voluble",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Tourism usually brings much-needed money to developing countries. ＿＿＿ , it provides employment for the localpeople.",
+   "q": "Tourism usually brings much-needed money to developing countries. ＿＿＿ , it provides employment for the local people.",
    "o": [
     "However",
     "Therefore",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Worker: If you’re on an international flight, I believe you have to check in three hours before your flight.Tourist: And for ＿＿＿ flights?Worker: On those flights you have to check in one and a half hours before.",
+   "q": "Worker: If you’re on an international flight, I believe you have to check in three hours before your flight. Tourist: And for ＿＿＿ flights?Worker: On those flights you have to check in one and a half hours before.",
    "o": [
     "domestic",
     "country",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Worker: Excuse me, sir. One of your bags is overweight. I’m going to have to charge you for the excess weight.Tourist: I see. How much ＿＿＿ do I have to pay? And can I pay by credit card?Worker: 30 dollars, sir, and yes, we do accept credit cards.",
+   "q": "Worker: Excuse me, sir. One of your bags is overweight. I’m going to have to charge you for the excess weight. Tourist: I see. How much ＿＿＿ do I have to pay? And can I pay by credit card? Worker: 30 dollars, sir, and yes, we do accept credit cards.",
    "o": [
     "cash",
     "over",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Dihua Street is a great place to purchase traditional Chinese foods which ＿＿＿ great gifts, and many shops willseal purchases for plane travel.",
+   "q": "Dihua Street is a great place to purchase traditional Chinese foods which ＿＿＿ great gifts, and many shops will seal purchases for plane travel.",
    "o": [
     "making",
     "make",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "The second floor explores aboriginal culture, ＿＿＿ visitors about the aboriginal tribes so important to Taiwanesehistory.",
+   "q": "The second floor explores aboriginal culture, ＿＿＿ visitors about the aboriginal tribes so important to Taiwanese history.",
    "o": [
     "teaches",
     "taught",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "With special rates and ＿＿＿ breakfasts for two, our Bed & Breakfast packages are the perfect way for you torelax and recharge.",
+   "q": "With special rates and ＿＿＿ breakfasts for two, our Bed & Breakfast packages are the perfect way for you to relax and recharge.",
    "o": [
     "complimentary",
     "compulsory",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Anything that gives travelers a taste of the local culture or a personal greeting upon arrival ＿＿＿ the favorableexperience of an airport and the city or country where it’s located.",
+   "q": "Anything that gives travelers a taste of the local culture or a personal greeting upon arrival ＿＿＿ the favorable experience of an airport and the city or country where it’s located.",
    "o": [
     "is available for",
     "adjusts to",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Most people will tell you that using a phone at the table is not polite while simultaneously ________ to being guiltyof having used their phone at the table.",
+   "q": "Most people will tell you that using a phone at the table is not polite while simultaneously ________ to being guilty of having used their phone at the table.",
    "o": [
     "conducted",
     "admitting",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Online classes ＿＿＿ enabling teachers and students to communicate, even when they are across the world fromeach other.",
+   "q": "Online classes ＿＿＿ enabling teachers and students to communicate, even when they are across the world from each other.",
    "o": [
     "take care of",
     "make up",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Hand soaps ＿＿＿ in restrooms in public venues have been found to contain exceedingly high numbers of viablebacteria.",
+   "q": "Hand soaps ＿＿＿ in restrooms in public venues have been found to contain exceedingly high numbers of viable bacteria.",
    "o": [
     "provide",
     "providing",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "allowing people to buy single shoes, once a season the single shoes bank gives unwanted single shoes tomembers for free.",
+   "q": "allowing people to buy single shoes, once a season the single shoes bank gives unwanted single shoes to members for free.",
    "o": [
     "Before",
     "On the contrary",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Twins aren’t always twice as nice; they have much higher risks of being born ＿＿＿ and having serious healthproblems.",
+   "q": "Twins aren’t always twice as nice; they have much higher risks of being born ＿＿＿ and having serious health problems.",
    "o": [
     "preliterate",
     "premature",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "A: Excuse me, sir. We are going to leave early tomorrow morning for our flight schedule. Shall we have an earlybreakfast arrangement for my group?B:",
+   "q": "A: Excuse me, sir. We are going to leave early tomorrow morning for our flight schedule. Shall we have an early breakfast arrangement for my group? B:",
    "o": [
     "Sure. The breakfast is not available in the morning.",
     "What time do you want to have breakfast?",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "It is always a good idea to buy ＿＿＿ . If you get sick or lose one of your possessions while traveling, the insurancecompany will pay your medical expenses or give you money.",
+   "q": "It is always a good idea to buy ＿＿＿ . If you get sick or lose one of your possessions while traveling, the insurance company will pay your medical expenses or give you money.",
    "o": [
     "medicines",
     "travel guide",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "A national bird survey is to be conducted around the New Year’s Day holiday to both celebrate the new yearand ＿＿＿ public awareness about wildlife protection.",
+   "q": "A national bird survey is to be conducted around the New Year’s Day holiday to both celebrate the new year and ＿＿＿ public awareness about wildlife protection.",
    "o": [
     "raise",
     "switch",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A: I see your company has invested in some new machinery.B:",
+   "q": "A: I see your company has invested in some new machinery. B:",
    "o": [
     "Yes, they are cutting down on new machines.",
     "Yes, and it’s already up and running.",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A: How many countries are you going to visit when you go on vacation to Asia?B:",
+   "q": "A: How many countries are you going to visit when you go on vacation to Asia? B:",
    "o": [
     "Korea is the country I love best.",
     "Unfortunately I don’t have much time left.",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A: My husband and I are leaving for Paris. We are taking a second honey moon.B:",
+   "q": "A: My husband and I are leaving for Paris. We are taking a second honey moon. B:",
    "o": [
     "Oh, nice! Business or pleasure?",
     "How romantic. Paris is a beautiful city.",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "At the end of the train there is an open ＿＿＿ car where you can stand and smell the jungle, listen to the birds, andbreathe in the sweet Asian air.",
+   "q": "At the end of the train there is an open ＿＿＿ car where you can stand and smell the jungle, listen to the birds, and breathe in the sweet Asian air.",
    "o": [
     "primary",
     "installation",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Many tourists arriving in Japan naturally ＿＿＿ their sightseeing in large cities such as Tokyo, Osaka, and Kyoto,not far from the international airports where they arrive.",
+   "q": "Many tourists arriving in Japan naturally ＿＿＿ their sightseeing in large cities such as Tokyo, Osaka, and Kyoto, not far from the international airports where they arrive.",
    "o": [
     "commence",
     "embrace",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "China Airlines said yesterday it will work with U.S. based GE Aviation to improve the carrier’s fuelefficiency ＿＿＿ the volatile nature of fuel prices.",
+   "q": "China Airlines said yesterday it will work with U.S. based GE Aviation to improve the carrier’s fuel efficiency ＿＿＿ the volatile nature of fuel prices.",
    "o": [
     "in light of",
     "in spite of",

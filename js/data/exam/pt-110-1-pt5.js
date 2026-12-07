@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "根據Neer對原發性肩關節夾擠症候群（primary shoulder impingement syndrome）之分期，在第一時期（stageI）時，下列那一種症狀最不可能出現？",
+   "q": "根據Neer對原發性肩關節夾擠症候群（primary shoulder impingement syndrome）之分期，在第一時期（stage I）時，下列那一種症狀最不可能出現？",
    "o": [
     "在肱骨大結節（greater tuberosity）附近會有壓痛點",
     "肩外展60度到120度，會有疼痛弧（painful arc）",
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt5'] = {
    "type": "single",
    "q": "有關足部疼痛的鑑別診斷，下列何者錯誤？",
    "o": [
-    "疼痛發生在足部內側，且在內踝下方有Tinel sign的話，最有可能是跗骨隧道症候群（tarsal tunnelsyndrome）",
+    "疼痛發生在足部內側，且在內踝下方有Tinel sign的話，最有可能是跗骨隧道症候群（tarsal tunnel syndrome）",
     "疼痛發生在足底偏足跟附近，最有可能是足底筋膜炎",
     "疼痛發生在足底前方，最有可能是附生舟狀骨症候群（accessory navicular syndrome）",
     "疼痛發生在跟骨後方位置，最有可能是阿基里斯腱發炎"

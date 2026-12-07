@@ -165,7 +165,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "在 ANSI S3.22 的規範中，助聽器輸出範圍的增益值應低於高頻平均增益值（high-frequency averagegain）多少分貝？",
+   "q": "在 ANSI S3.22 的規範中，助聽器輸出範圍的增益值應低於高頻平均增益值（high-frequency average gain）多少分貝？",
    "o": [
     "12 dB",
     "15 dB",
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud4'] = {
    "type": "single",
    "q": "有關人工耳蝸刺激速率，下列敘述何者錯誤？",
    "o": [
-    "慢速的刺激速率僅能提供振幅包絡（amplitude envelope）信息，無法提供精細時間結構（fine temporalstructure）信息，因此會影響噪音下的語音辨識",
+    "慢速的刺激速率僅能提供振幅包絡（amplitude envelope）信息，無法提供精細時間結構（fine temporal structure）信息，因此會影響噪音下的語音辨識",
     "慢速的刺激速率，會使得聽神經以高度同步的方式放電，並隨後同時進入不反應期，因此聽覺系統將無法跟上快速變化的聲音刺激",
     "越快的刺激速率越能幫助植入者提高聽覺表現，但大多數的植入者在使用超過 1000～2000 pps 的刺激速率時，聽覺表現卻不再提升",
     "根據研究，每個植入者達到最佳聆聽表現的刺激速率都不同，因此要為植入者選擇能提供最高總刺激速率（total stimulation rate）的產品"

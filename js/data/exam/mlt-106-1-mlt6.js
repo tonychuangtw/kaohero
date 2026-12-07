@@ -958,7 +958,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "皮下黴菌感染症（subcutaneous mycoses）引起產色黴菌病（chromoblastomycosis）的致病菌是：①Pseudallescheriaboydii ②Cladophialophora carrionii ③Sporothrix schenckii ④Fonsecaea pedrosoi",
+   "q": "皮下黴菌感染症（subcutaneous mycoses）引起產色黴菌病（chromoblastomycosis）的致病菌是：①Pseudallescheria boydii ②Cladophialophora carrionii ③Sporothrix schenckii ④Fonsecaea pedrosoi",
    "o": [
     "①②",
     "②④",

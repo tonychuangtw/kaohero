@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "體外規格中何者有最大機會與體內生體可用率建立體內體外相關性（in vivo-in vitrocorrelation）？",
+   "q": "體外規格中何者有最大機會與體內生體可用率建立體內體外相關性（in vivo-in vitro correlation）？",
    "o": [
     "含量均一度",
     "重量偏差度",

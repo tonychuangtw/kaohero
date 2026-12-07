@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "一位 65 歲男性，體重 60 公斤，因急性呼吸窘迫症候群（acute respiratory distresssyndrome），予以氣管內管插管，並給予呼吸器支持；醫師考慮 permissive hypercapniaventilation，呼吸器調整之依據為何？",
+   "q": "一位 65 歲男性，體重 60 公斤，因急性呼吸窘迫症候群（acute respiratory distress syndrome），予以氣管內管插管，並給予呼吸器支持；醫師考慮 permissive hypercapnia ventilation，呼吸器調整之依據為何？",
    "o": [
     "維持動脈血 PaCO₂：50~60 mm Hg；pH：7.25~7.35",
     "維持動脈血 PaCO₂：60~70 mm Hg；pH：7.20~7.25",
@@ -129,7 +129,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "急性肺損傷（acute lung injury）患者有較高機會惡化成急性呼吸窘迫症候群（acute respiratorydistress syndrome, ARDS）的情況，下列何者錯誤？",
+   "q": "急性肺損傷（acute lung injury）患者有較高機會惡化成急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）的情況，下列何者錯誤？",
    "o": [
     "肝疾患",
     "男性",
@@ -142,7 +142,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）的滲出期（exudativephase），下列敘述何者正確？",
+   "q": "急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）的滲出期（exudative phase），下列敘述何者正確？",
    "o": [
     "發生於三到七天",
     "第一型肺細胞（type I pneumocytes）被破壞",
@@ -228,9 +228,9 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "q": "有關慢性阻塞性肺病（COPD）患者當呼吸衰竭使用呼吸器時，下列敘述何者正確？",
    "o": [
     "常使用吐氣末陽壓（PEEP）來改善患者的動脈血氧分壓（PaO₂）",
-    "只要plateau pressure不超過35 cm H₂O，即不會引起肺過度充氣引起的傷害（overdistensioninjury）",
+    "只要plateau pressure不超過35 cm H₂O，即不會引起肺過度充氣引起的傷害（overdistension injury）",
     "患者常用高的氧氣濃度（high FiO₂）才能維持足夠的氧合作用SaO₂＞88%",
-    "必要時儘量減少潮氣容積（tidal volume）並允許高動脈血二氧化碳分壓（permissivehypercapnia）甚至pH達7.10～7.20"
+    "必要時儘量減少潮氣容積（tidal volume）並允許高動脈血二氧化碳分壓（permissive hypercapnia）甚至pH達7.10～7.20"
    ],
    "a": 3
   },
@@ -459,7 +459,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "依據 sequential organ failure assessment（SOFA） score 來評估嚴重敗血症（severesepsis），下列何者不是評估項目 ？",
+   "q": "依據 sequential organ failure assessment（SOFA） score 來評估嚴重敗血症（severe sepsis），下列何者不是評估項目 ？",
    "o": [
     "平均動脈壓或升壓劑（如dopamine）使用量",
     "血小板數目",
@@ -865,7 +865,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
     "急性腎小管壞死為可能的致病機轉之一",
     "因為敗血症為決定死亡的最強因素，有急性腎衰竭之病患與無急性腎衰竭之病患死亡率相同",
     "血液透析為治療的選項之一",
-    "若病患之血壓過低可使用連續性腎替代性療法 CRRT（continuous renal replacementtherapy）"
+    "若病患之血壓過低可使用連續性腎替代性療法 CRRT（continuous renal replacement therapy）"
    ],
    "a": 1,
    "exp": "✅ (B) 敗血症合併急性腎損傷通常代表器官功能障礙更重，死亡風險較高，不能推論兩組死亡率相同。\n❌ (A) 腎小管損傷乃至壞死是可能機轉，發炎及微循環異常也可參與。\n❌ (C) 遇難治性高血鉀、酸中毒或體液過多時，血液透析是選項之一。\n❌ (D) 血壓不穩時可用連續性腎替代療法，較緩慢地移除水分與溶質。\n📚 出處：敗血症相關急性腎損傷的預後與腎替代療法"

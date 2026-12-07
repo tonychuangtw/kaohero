@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psyb002'] = {
    "type": "single",
    "q": "關於意義治療法的敘述，下列何者正確？",
    "o": [
-    "在尋找人生意義的過程中，因一時找不到任何意義而對人生失望，即存在的虛無感（existentialvacuum）",
+    "在尋找人生意義的過程中，因一時找不到任何意義而對人生失望，即存在的虛無感（existential vacuum）",
     "意義治療的發展並不是要取代心理治療，而是重要的補強劑",
     "存在的挫折感（existential frustration）指人所處環境缺乏意義和希望時，空虛與無助會讓人對生存失去動力",
     "抉擇理論（choice theory）是意義治療的基礎"

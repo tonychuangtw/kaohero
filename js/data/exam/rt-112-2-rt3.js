@@ -269,7 +269,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt3'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關居家型氧氣濃縮機的敘述，下列何者正確？①分子篩式的主要成分為矽酸鋁鈉（sodium-aluminumsilicate） ②半透膜式（semipermeable membranes）的膜片上含有矽酸鋁鈉（sodium-aluminum silicate） ③分子篩式透過壓力變換吸附法（pressure swing absorption method）清洗吸附的氮氣和水分 ④分子篩式須利用壓縮機，以15〜25 psig的壓力將室内空氣抽入",
+   "q": "有關居家型氧氣濃縮機的敘述，下列何者正確？①分子篩式的主要成分為矽酸鋁鈉（sodium-aluminum silicate） ②半透膜式（semipermeable membranes）的膜片上含有矽酸鋁鈉（sodium-aluminum silicate） ③分子篩式透過壓力變換吸附法（pressure swing absorption method）清洗吸附的氮氣和水分 ④分子篩式須利用壓縮機，以15〜25 psig的壓力將室内空氣抽入",
    "o": [
     "②③④",
     "①③④",
@@ -906,7 +906,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為簡易肺量計（simple spirometer）可以測得的數值？①residual volume（RV） ②functional residualcapacity（FRC） ③inspiratory reserve volume（IRV） ④inspiratoey capacity（IC） ⑤FEF25%-75% ⑥forcedvital capacity（FVC）",
+   "q": "下列何者為簡易肺量計（simple spirometer）可以測得的數值？①residual volume（RV） ②functional residual capacity（FRC） ③inspiratory reserve volume（IRV） ④inspiratoey capacity（IC） ⑤FEF25%-75% ⑥forced vital capacity（FVC）",
    "o": [
     "①③④⑤",
     "①②⑤⑥",
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列那些裝置屬於震盪型吐氣正壓裝置（OPEP）？①Flutter® ②Acapella® ③Quake® ④Vest® ⑤HayekRTX®",
+   "q": "下列那些裝置屬於震盪型吐氣正壓裝置（OPEP）？①Flutter® ②Acapella® ③Quake® ④Vest® ⑤Hayek RTX®",
    "o": [
     "①②⑤",
     "①②③",

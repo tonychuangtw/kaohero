@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raib006'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "在 UNIX 系統中，當某 process 執行 fork 系統呼叫（system call）時，下列屬性何者不會複製到 childprocess 中？",
+   "q": "在 UNIX 系統中，當某 process 執行 fork 系統呼叫（system call）時，下列屬性何者不會複製到 child process 中？",
    "o": [
     "virtual memory 的內容",
     "process control block 的內容",
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raib006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言的程式產生的輸出為何？int a[6]={1, 3, 5, 2, 4, 6},*p=a, *q=a+5,temp;while (p < q){temp = *p;*p++ = *q;*q-- = temp;}for (p=a; p < a+5; p++)printf(\"%d \", *p);",
+   "q": "執行下列 C 語言的程式產生的輸出為何？int a[6]={1, 3, 5, 2, 4, 6},*p=a, *q=a+5,temp; while (p < q){temp = *p;*p++ = *q;*q-- = temp;}for (p=a; p < a+5; p++)printf(\"%d \", *p);",
    "o": [
     "123456",
     "654321",

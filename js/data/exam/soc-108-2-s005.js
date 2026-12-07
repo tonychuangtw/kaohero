@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['soc-108-2-s005'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是「ABC-X 家庭壓力模式」中所稱「B：家庭擁有的資源或家庭優勢（the familyresources or strength）」的概念內涵？",
+   "q": "下列何者不是「ABC-X 家庭壓力模式」中所稱「B：家庭擁有的資源或家庭優勢（the family resources or strength）」的概念內涵？",
    "o": [
     "溝通能力",
     "凝聚力",

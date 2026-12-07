@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "依據我國食品中污染物質及毒素衛生標準及其附表，我國木薯粉和即食木薯片的氫氰酸（Hydrocyanicacid）限量標準為：",
+   "q": "依據我國食品中污染物質及毒素衛生標準及其附表，我國木薯粉和即食木薯片的氫氰酸（Hydrocyanic acid）限量標準為：",
    "o": [
     "0.5 ppm",
     "2 ppm",

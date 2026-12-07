@@ -464,7 +464,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Humpback whale’s digestive tube is only about the size of a grapefruit, making it _____ to swallow big creatureslike sea lions.",
+   "q": "Humpback whale’s digestive tube is only about the size of a grapefruit, making it _____ to swallow big creatures like sea lions.",
    "o": [
     "impossible",
     "possible",
@@ -492,7 +492,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Laughter has the same stress-relieving effects as exercise; a good hearty laugh is the _____ to several minutes ofexercise.",
+   "q": "Laughter has the same stress-relieving effects as exercise; a good hearty laugh is the _____ to several minutes of exercise.",
    "o": [
     "consensus",
     "equivalent",
@@ -534,7 +534,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The retired CEO had been in excellent physical health, but recently he _____ pneumonia in both lungs and passedaway in two weeks.",
+   "q": "The retired CEO had been in excellent physical health, but recently he _____ pneumonia in both lungs and passed away in two weeks.",
    "o": [
     "acquired",
     "contracted",

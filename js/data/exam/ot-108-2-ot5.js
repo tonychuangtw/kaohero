@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot5'] = {
    "type": "single",
    "q": "有關動作與程序技巧評量工具（Assessment of Motor and Process Skills）之敘述，下列何者正確？",
    "o": [
-    "評量孩童在不同情境下的日常生活活動（activities of daily living）以及工具性日常生活活動（instrumentalactivities of daily living）之表現技巧",
+    "評量孩童在不同情境下的日常生活活動（activities of daily living）以及工具性日常生活活動（instrumental activities of daily living）之表現技巧",
     "僅適用於學齡前孩童（3～6歲）",
     "使用由下至上（bottom-up）的方式評量，完整了解孩童如何有效率且安全的執行活動",
     "此工具著重於評量孩童在熟悉環境下執行活動的情況"
@@ -932,7 +932,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot5'] = {
    "q": "有關「免費且適當的公眾教育（free and appropriate public education, FAPE）」之敘述，下列何者正確？",
    "o": [
     "內容制定於「不讓任何孩子落後（No Child Left Behind, NCLB）」法案",
-    "「免費且適當的公眾教育」之提供必須與「個別化家庭服務計劃（Individualized Family Service Plans,IFSPs）」一致",
+    "「免費且適當的公眾教育」之提供必須與「個別化家庭服務計劃（Individualized Family Service Plans, IFSPs）」一致",
     "「免費」係指涵蓋所有學習階段的學費",
     "「適當」意指特殊需求孩童要能獲得符合其獨特需求之支持與服務"
    ],
@@ -946,7 +946,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot5'] = {
    "q": "現今的美國教育推廣「多層次教育模式（multitiered model of education）」，並藉此取代執行多年之「雙層次教育模式（two-tiered model of education）」。針對此轉變，下列敘述何者錯誤？",
    "o": [
     "轉變乃基於預防勝於治療的觀念",
-    "造成改變的法律依據是美國2004年修訂後的「美國身心障礙者教育法案（Individuals with DisabilitiesEducation Act, IDEA）」",
+    "造成改變的法律依據是美國2004年修訂後的「美國身心障礙者教育法案（Individuals with Disabilities Education Act, IDEA）」",
     "在「多層次教育模式」下，早期介入服務（early intervening services, EIS）讓更多重度障礙的幼兒，得以獲得專業的服務",
     "在「多層次教育模式」下，可以接受層級三（密集個別化介入）服務的學生約佔5%"
    ],
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot5'] = {
    "type": "single",
    "q": "下列何種評估工具，可讓不同團隊成員（如：家長、教師、治療師）共同評估個案表現？",
    "o": [
-    "拜瑞－布坦尼卡視覺－動作統整發展測驗（Beery-Buktenica Developmental Test of Visual-Motor Integration,VMI）",
+    "拜瑞－布坦尼卡視覺－動作統整發展測驗（Beery-Buktenica Developmental Test of Visual-Motor Integration, VMI）",
     "學校功能評量（School Function Assessment, SFA）",
     "學校設施訪談（School Setting Interview, SSI）",
     "布魯茵克斯－歐西瑞斯基動作熟練度評量工具（Bruininks-Oseretsky Test of Motor Proficiency, BOT-2）"
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot5'] = {
     "在應用行為分析（applied behavior analysis）中，職能治療師獎勵適當的行為表現",
     "在地板時間（floor time）中，治療師使用目標—計畫—執行—檢查（goal-plan-do-check）的策略",
     "在發展、個別差異及關係基礎模式（the developmental, individual difference, relationship based model, DIR）中，主要考量孩童的情緒發展階段",
-    "在感覺統合理論（sensory integration theory）中，職能治療師會調整環境來改善自閉症類群障礙（autismspectrum disorder）孩童參與活動的經驗"
+    "在感覺統合理論（sensory integration theory）中，職能治療師會調整環境來改善自閉症類群障礙（autism spectrum disorder）孩童參與活動的經驗"
    ],
    "a": 1,
    "exp": "✅ (B) 目標—計畫—執行—檢查（goal-plan-do-check）是 CO-OP 認知導向策略，並非地板時間（floor time／DIR）所使用的方法，故敘述錯誤。\n❌ (A) 應用行為分析以獎勵適當行為來增進行為，敘述正確。\n❌ (C) DIR／地板時間確實以孩童情緒發展階段為介入核心，敘述正確。\n❌ (D) 感覺統合治療會調整環境以改善自閉症孩童的活動參與經驗，敘述正確。\n📚 出處：自閉症介入模式；DIR／floor time 與 CO-OP 之區別（Greenspan）"

@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "限制型肺疾病的病人確診後，下列肺功能測試參數的變化，何者正確？①吸氣儲備量（inspiratoryreserve volume） ②用力肺活量（forced vital capacity） ③吐氣儲備量（expiratoryreserve volume） ④肺殘餘量（residual volume） ⑤全肺量（total lung capacity）",
+   "q": "限制型肺疾病的病人確診後，下列肺功能測試參數的變化，何者正確？①吸氣儲備量（inspiratory reserve volume） ②用力肺活量（forced vital capacity） ③吐氣儲備量（expiratory reserve volume） ④肺殘餘量（residual volume） ⑤全肺量（total lung capacity）",
    "o": [
     "①②③④⑤均變小",
     "①②③④⑤均變大",
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "對於先前沒有重量訓練的初學者來說，下列何種拉筋方式較有可能發生延遲性肌肉痠痛（delayedmuscle soreness）？",
+   "q": "對於先前沒有重量訓練的初學者來說，下列何種拉筋方式較有可能發生延遲性肌肉痠痛（delayed muscle soreness）？",
    "o": [
     "本體感覺促進式技巧（PNF techniques）",
     "彈震式拉筋（Ballistic stretching）",
@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt6'] = {
     "粗大動作功能量表（Gross Motor Function Measure）",
     "皮巴迪動作量表第二版（Peabody Developmental Motor Scale-second edition）",
     "兒童動作評量測驗檢核表（Movement Assessment Battery for Children Checklist）",
-    "嬰幼兒綜合發展測驗－篩檢量表（Comprehensive Developmental Inventory for Infants andToddlers-Screening Test）"
+    "嬰幼兒綜合發展測驗－篩檢量表（Comprehensive Developmental Inventory for Infants and Toddlers-Screening Test）"
    ],
    "a": 2,
    "exp": "✅ (C) 兒童動作評量測驗檢核表（MABC Checklist）為家長或教師填答的篩檢工具，用於快速找出疑似動作協調問題的學齡兒童，適合作為初步篩檢。\n❌ (A) GMFM 用於評估腦性麻痺兒童粗大動作功能變化，非篩檢工具。\n❌ (B) PDMS-2 為完整診斷性動作評估，耗時且非設計為篩檢。\n❌ (D) 嬰幼兒綜合發展測驗篩檢量表適用 0～6 歲，以嬰幼兒為主，對 7 歲學齡兒童不適用。\n📚 出處：小兒物理治療學（發展評估工具章節）；MABC Checklist 用途。"
@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt6'] = {
    "q": "下列那個評估工具對於矯正年齡為3個月大的嬰兒，預測其未來發展為腦性麻痺的預測率較高？",
    "o": [
     "整體動作評估（General Movement Assessment）",
-    "貝萊氏嬰幼兒發展量表第三版（Bayley Scales of Infant and Toddler Development-thirdedition）",
+    "貝萊氏嬰幼兒發展量表第三版（Bayley Scales of Infant and Toddler Development-third edition）",
     "皮巴迪動作量表第二版（Peabody Developmental Motor Scales-second edition）",
     "神經感覺動作發展評估（NeuroSensory Motor Development Assessment）"
    ],
@@ -922,7 +922,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt6'] = {
    "o": [
     "修正版艾許沃斯氏量表（Modified Ashworth Scale）",
     "兒童生活功能量表（Pediatric Evaluation of Disability Inventory）",
-    "脊隨損傷神經分類國際標準（International Standards for Neurological Classification ofSpinal Cord Injury）",
+    "脊隨損傷神經分類國際標準（International Standards for Neurological Classification of Spinal Cord Injury）",
     "粗大動作功能量表（Gross Motor Function Measure）"
    ],
    "a": 1,

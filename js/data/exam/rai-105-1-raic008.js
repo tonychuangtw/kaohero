@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "某公司的平均存貨為$20,000，若該公司的年銷貨成本為$200,000，則該公司年存貨週轉率（inventoryturnover rate）為多少次？",
+   "q": "某公司的平均存貨為$20,000，若該公司的年銷貨成本為$200,000，則該公司年存貨週轉率（inventory turnover rate）為多少次？",
    "o": [
     "5",
     "10",

@@ -302,7 +302,7 @@ window.APP_EXAM_PAPERS['gao-113-1-g002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Pretending to be a superhero allows a child to act out and process any anxiety he/she has, thereby resolving orreducing ____ fears.",
+   "q": "Pretending to be a superhero allows a child to act out and process any anxiety he/she has, thereby resolving or reducing ____ fears.",
    "o": [
     "underwriting",
     "underlying",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['gao-113-1-g002'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Since the war broke out, the whole world has been suffering from ____; hence, the prices for goods andservices have been continuously rising.",
+   "q": "Since the war broke out, the whole world has been suffering from ____; hence, the prices for goods and services have been continuously rising.",
    "o": [
     "inflation",
     "expansion",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['gao-113-1-g002'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "No matter how consistent you are with your habits and good disciplines, it is ____ that life will interrupt you atsome point.",
+   "q": "No matter how consistent you are with your habits and good disciplines, it is ____ that life will interrupt you at some point.",
    "o": [
     "discontinuous",
     "discontent",
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['gao-113-1-g002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "This family’s mealtime conversations often ____ around their children’s schoolwork activities to monitor theirprogress.",
+   "q": "This family’s mealtime conversations often ____ around their children’s schoolwork activities to monitor their progress.",
    "o": [
     "dissolved",
     "revolved",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['gao-113-1-g002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Instead of working on her own, Jane enjoys doing her class assignments and projects through ____ with herclassmates.",
+   "q": "Instead of working on her own, Jane enjoys doing her class assignments and projects through ____ with her classmates.",
    "o": [
     "collaboration",
     "exaggeration",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['gao-113-1-g002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan’s Centers for Disease Control advised citizens to have at least four vaccination shots against Covid-19 whenthe ____ raged across the island.",
+   "q": "Taiwan’s Centers for Disease Control advised citizens to have at least four vaccination shots against Covid-19 when the ____ raged across the island.",
    "o": [
     "entertainment",
     "pandemic",
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['gao-113-1-g002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Some people like buying high street clothes to wear, whereas others prefer outfits with designer brands as they tendto ____ their high social status.",
+   "q": "Some people like buying high street clothes to wear, whereas others prefer outfits with designer brands as they tend to ____ their high social status.",
    "o": [
     "perceive",
     "relinquish",
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['gao-113-1-g002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The ____ of the company’s financial records was discovered during an internal audit, leading to a legal investigationby regulatory authorities.",
+   "q": "The ____ of the company’s financial records was discovered during an internal audit, leading to a legal investigation by regulatory authorities.",
    "o": [
     "exhibition",
     "assumption",
@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['gao-113-1-g002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Polly has been under stress from work and family, but she doesn’t know how to ____ her anxiety to her husband orfriends.",
+   "q": "Polly has been under stress from work and family, but she doesn’t know how to ____ her anxiety to her husband or friends.",
    "o": [
     "articulate",
     "cumulate",

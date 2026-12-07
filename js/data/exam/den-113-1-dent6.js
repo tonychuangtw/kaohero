@@ -276,7 +276,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent6'] = {
    "o": [
     "鐘擺式矯正裝置（pendulum appliance）主要用來將下顎大臼齒向遠心移動",
     "唇擋裝置（lip bumper）主要用來將上顎大臼齒向遠心移動",
-    "Pendex鐘擺撐寬裝置是將鐘擺式矯正裝置（pendulum appliance）加上腭弓擴張器（palatal expansionscrew）的裝置",
+    "Pendex鐘擺撐寬裝置是將鐘擺式矯正裝置（pendulum appliance）加上腭弓擴張器（palatal expansion screw）的裝置",
     "鐘擺式矯正裝置（pendulum appliance）使用32 mil的不鏽鋼線製作最適當"
    ],
    "a": 2,
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "關於行為誘導的敘述，下列何者正確？①正向加強分為實質物質（貼紙，小禮物等）及言語的稱讚兩種 ②正向加強愈即時，效果愈好 ③「今天穿得很漂亮」是正向加強 ④操作性條件反射（operantconditioning）是言語稱讚而後加上有形物質獎賞的方法，適用於一系列長時間約診的治療",
+   "q": "關於行為誘導的敘述，下列何者正確？①正向加強分為實質物質（貼紙，小禮物等）及言語的稱讚兩種 ②正向加強愈即時，效果愈好 ③「今天穿得很漂亮」是正向加強 ④操作性條件反射（operant conditioning）是言語稱讚而後加上有形物質獎賞的方法，適用於一系列長時間約診的治療",
    "o": [
     "①②③④",
     "僅①③④",
@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent6'] = {
    "type": "single",
    "q": "關於齲齒致病菌 Mutans Streptococci的傳染，下列敘述何者正確？",
    "o": [
-    "牙齒長出來後Mutans Streptococci很容易在口內聚集成菌落，但在無牙的嬰兒口內也可以檢測出MutansStreptococci的存在",
+    "牙齒長出來後Mutans Streptococci很容易在口內聚集成菌落，但在無牙的嬰兒口內也可以檢測出Mutans Streptococci的存在",
     "即使宿主沒有吃蔗糖或精緻的碳水化合物，Mutans Streptococci也可以產酸來破壞牙齒結構",
     "兒童口內的Mutans Streptococci基本上是由媽媽傳染的，在托兒所的兒童不會相互傳染",
     "媽媽以氟、木醣醇等物質降低口內細菌，也無法減少傳染Mutans Streptococci給兒童的機會"
@@ -764,7 +764,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "關於恆牙外傷時需施做「根尖成形術（apexification）」與「再生牙髓治療（regenerative endodonticprocedures）」，下列敘述何者錯誤？",
+   "q": "關於恆牙外傷時需施做「根尖成形術（apexification）」與「再生牙髓治療（regenerative endodontic procedures）」，下列敘述何者錯誤？",
    "o": [
     "二者通常用在牙根尚未發育成熟閉合而牙髓壞死的狀況",
     "根尖成形術是將整個牙髓組織都移除，常使用矽酸鈣材料誘導根尖閉合",
@@ -975,7 +975,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "牙醫師提醒一位牙周病治療中的患者，吸菸有礙牙周病治療預後，請問此概念屬於社會學習理論（sociallearning model）中的那個變項？",
+   "q": "牙醫師提醒一位牙周病治療中的患者，吸菸有礙牙周病治療預後，請問此概念屬於社會學習理論（social learning model）中的那個變項？",
    "o": [
     "自我效能",
     "結果期望",

@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "臨床用電子射束在水假體中傳播時，常用下列何種概念來處理射束在不同深度的射束發散（beamdivergence）？",
+   "q": "臨床用電子射束在水假體中傳播時，常用下列何種概念來處理射束在不同深度的射束發散（beam divergence）？",
    "o": [
     "effective source",
     "virtual source",
@@ -508,7 +508,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "關於 T2 權重磁振影像，應用於下列腦部病灶組織時，其影像亮度由大到小排序何者正確？①血鐵質（hemosiderin） ②白質（white matter） ③水腫（edema） ④細胞內變性血紅素（intracellularmethemoglobin）",
+   "q": "關於 T2 權重磁振影像，應用於下列腦部病灶組織時，其影像亮度由大到小排序何者正確？①血鐵質（hemosiderin） ②白質（white matter） ③水腫（edema） ④細胞內變性血紅素（intracellular methemoglobin）",
    "o": [
     "①②③④",
     "③②④①",

@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['soc-107-1-s003'] = {
    "o": [
     "它是組織策略規劃後的實踐與管理工具",
     "組織的策略地圖（strategy map）將組織願景、策略目標（strategic objectives）及績效指標串連起來",
-    "關鍵績效指標（key performance indicators）又可分為領先指標（leading indicators）及風險指標（riskindicators）",
+    "關鍵績效指標（key performance indicators）又可分為領先指標（leading indicators）及風險指標（risk indicators）",
     "關鍵績效指標（key performance indicators）源自於策略目標（strategic objectives）的選取結果"
    ],
    "a": 2,

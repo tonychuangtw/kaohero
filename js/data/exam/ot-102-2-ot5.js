@@ -177,7 +177,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot5'] = {
    "type": "single",
    "q": "有關兒童餵食問題的評估，下列何者錯誤？",
    "o": [
-    "評估必須包含兩大部分—發展因素（developmental factors）及表現因素（performancefactors）",
+    "評估必須包含兩大部分—發展因素（developmental factors）及表現因素（performance factors）",
     "應使用標準化的評估工具",
     "神經動作表現（neuromotor performance）包括肌肉張力、反射及姿勢控制等都包含在餵食評估內",
     "有關餵食機能的身體構造完整性（structural integrity）亦屬職能治療評估的範圍"
@@ -727,7 +727,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "王小明今年8歲，經過職能治療師施予「兒童動作評量」（Movement Assessment Battery forChildren）評估後，他的總分依據年齡換算成百分位是25，這代表什麼意義？",
+   "q": "王小明今年8歲，經過職能治療師施予「兒童動作評量」（Movement Assessment Battery for Children）評估後，他的總分依據年齡換算成百分位是25，這代表什麼意義？",
    "o": [
     "他的發展年齡大約是6歲",
     "在100名孩童中，小明的表現優於25名小朋友",

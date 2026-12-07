@@ -24,7 +24,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp2'] = {
     "A 為前大腦動脈（anterior cerebral artery），為內頸動脈（internal carotid artery）之分支，供應血液至額葉前部、胼胝體（corpus callosum）及額葉與頂葉的內部",
     "B 為中大腦動脈（middle cerebral artery），屬於 F 基底動脈（basilar artery）之分支，供應血液至額葉後側部、顳葉及頂葉側部",
     "C 為後大腦動脈（posterior cerebral artery），屬於 F 基底動脈（basilar artery）之分支，供應血液至枕葉、顳葉後部及基底核（basal ganglia）",
-    "威利氏環（circle of Willis）連結頸動脈系統及椎動脈系統，包含 D 後交通動脈（posteriorcommunicating artery）及 E 前交通動脈（anterior communicating artery）"
+    "威利氏環（circle of Willis）連結頸動脈系統及椎動脈系統，包含 D 後交通動脈（posterior communicating artery）及 E 前交通動脈（anterior communicating artery）"
    ],
    "a": 0,
    "fig": "img/q/115100_105_0502_1.webp",
@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "語言治療師欲以國際健康功能與身心障礙分類（International Classification of Functioning,Disability, and Health, ICF）之架構進行失語症之評估，下列何評估方式最能代表 ICF 中的「環境」因素？",
+   "q": "語言治療師欲以國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF）之架構進行失語症之評估，下列何評估方式最能代表 ICF 中的「環境」因素？",
    "o": [
     "使用簡明失語症測驗進行評估",
     "設計不同的情境（例如：去診所看醫生），與個案進行角色扮演，由個案示範在該情境中如何表達自己的需求",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者臨床徵狀，最可能為小腦受損造成？①靜止性顫抖（resting tremor） ②意向性顫抖（intentiontremor） ③低肌張力（hypotonia） ④動作不連貫（decomposition of movement） ⑤動作遲緩（bradykinesia）",
+   "q": "下列何者臨床徵狀，最可能為小腦受損造成？①靜止性顫抖（resting tremor） ②意向性顫抖（intention tremor） ③低肌張力（hypotonia） ④動作不連貫（decomposition of movement） ⑤動作遲緩（bradykinesia）",
    "o": [
     "①④⑤",
     "②③④",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp2'] = {
    "type": "single",
    "q": "承上題，關於該個案可能之臨床表現以及可運用之治療方式。下列敘述何者最為適切？",
    "o": [
-    "說話時伴隨緊壓的嗓音（strained-strangled voice）：可嘗試於說話時運用氣息聲起始（breathyonset）以及嘆氣技巧",
+    "說話時伴隨緊壓的嗓音（strained-strangled voice）：可嘗試於說話時運用氣息聲起始（breathy onset）以及嘆氣技巧",
     "舌頭無力、肌張力變高：加強舌頭肌肉力量訓練為增加言語清晰度最佳練習方式",
     "說話速度變慢：可運用節拍器調整其說話速度",
     "說話時鼻音過重：可練習用力併攏技巧（effortful closure techniques）以改善腭咽閉鎖功能異常"
@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "在吶吃的言語治療中，語言治療師會針對患者缺損的言語次系統（speech subsystem）選擇合適的治療策略，在下列的配對關係中，何者正確？①turn head during speech：phonation ②breathy onset：resonance ③pacing devices：prosody ④Lee Silverman Voice Treatment：respiration ⑤optimalbreath group：respiration ⑥speak at onset of exhalation：resonance",
+   "q": "在吶吃的言語治療中，語言治療師會針對患者缺損的言語次系統（speech subsystem）選擇合適的治療策略，在下列的配對關係中，何者正確？①turn head during speech：phonation ②breathy onset：resonance ③pacing devices：prosody ④Lee Silverman Voice Treatment：respiration ⑤optimal breath group：respiration ⑥speak at onset of exhalation：resonance",
    "o": [
     "①③⑤",
     "①②⑥",

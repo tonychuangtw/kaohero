@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya005'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "根據 DSM-5，Neurocognitive disorder due to HIV infection 會出現下列那些主要症狀或認知缺損？①slow of processing speed ②visual hallucination ③difficulty in attention task ④rapideye movement sleep behavior disorder",
+   "q": "根據 DSM-5，Neurocognitive disorder due to HIV infection 會出現下列那些主要症狀或認知缺損？①slow of processing speed ②visual hallucination ③difficulty in attention task ④rapid eye movement sleep behavior disorder",
    "o": [
     "①②",
     "①③",
@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya005'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下 列 何 者 不 屬 於 品 行 疾 患 在 DSM-5 所 論 述 的 有 利 社 會 情 緒 不 足 （ limited prosocialemotions）？",
+   "q": "下 列 何 者 不 屬 於 品 行 疾 患 在 DSM-5 所 論 述 的 有 利 社 會 情 緒 不 足 （ limited prosocial emotions）？",
    "o": [
     "缺乏罪惡感",
     "缺乏同理心",

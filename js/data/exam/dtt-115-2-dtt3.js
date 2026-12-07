@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['dtt-115-2-dtt3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "活動局部義齒製作於排列臼齒部時，有關中心關係（centric relation, CR）的咬合接觸（centric relationcontact, CRC）與最大咬合嵌合（maximal intercuspal position, MIP）的敍述，下列何者錯誤？",
+   "q": "活動局部義齒製作於排列臼齒部時，有關中心關係（centric relation, CR）的咬合接觸（centric relation contact, CRC）與最大咬合嵌合（maximal intercuspal position, MIP）的敍述，下列何者錯誤？",
    "o": [
     "CR 是上、下顎骨與骨之間的關係，MIP 是上、下牙弓牙齒與牙齒之間的關係",
     "絕大多數人的 CRC 與 MIP 並不在同一位置，且通常 MIP 在 CRC 之前方",

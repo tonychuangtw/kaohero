@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "根據職能治療實務運用架構（occupational therapy practice framework），當孩童轉介至職能治療後，評估的內容包括五個步驟，依評估的先後順序排列為何？①訂定治療計畫並執行 ②建立孩童的職能史（occupational profile） ③根據評估結果，訂定功能性目標及建議 ④分析孩童的職能表現（occupationalperformance） ⑤執行評估",
+   "q": "根據職能治療實務運用架構（occupational therapy practice framework），當孩童轉介至職能治療後，評估的內容包括五個步驟，依評估的先後順序排列為何？①訂定治療計畫並執行 ②建立孩童的職能史（occupational profile） ③根據評估結果，訂定功能性目標及建議 ④分析孩童的職能表現（occupational performance） ⑤執行評估",
    "o": [
     "②④⑤③①",
     "⑤③②④①",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "根據Warren的視知覺評估與治療階層理論，視知覺技巧由高而低排列順序為何？①視覺注意力（visualattention） ②視覺認知（visual cognition） ③掃描（scanning） ④視覺記憶（visual memory）",
+   "q": "根據Warren的視知覺評估與治療階層理論，視知覺技巧由高而低排列順序為何？①視覺注意力（visual attention） ②視覺認知（visual cognition） ③掃描（scanning） ④視覺記憶（visual memory）",
    "o": [
     "②④③①",
     "②④①③",
@@ -934,8 +934,8 @@ window.APP_EXAM_PAPERS['ot-107-2-ot5'] = {
    "q": "關於抓握方式的發展順序，下列何者正確？",
    "o": [
     "掌側抓握（palmar grasp）→尺側抓握（ulnar grasp）→橈側抓握（radial grasp）",
-    "掌側接觸（palmar contact）→手指指腹接觸（finger pad contact）→手指表面接觸（finger surfacecontact）",
-    "使用長手指屈肌（long finger flexors）→使用內部和外部手指肌肉（intrinsic muscles with extrinsicmuscles）",
+    "掌側接觸（palmar contact）→手指指腹接觸（finger pad contact）→手指表面接觸（finger surface contact）",
+    "使用長手指屈肌（long finger flexors）→使用內部和外部手指肌肉（intrinsic muscles with extrinsic muscles）",
     "鉗狀抓握（pincer grasp）→強力抓握（power grasp）→圓形抓握（spherical grasp）"
    ],
    "a": 2,

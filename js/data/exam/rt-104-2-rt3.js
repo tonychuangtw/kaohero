@@ -313,9 +313,9 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
    "q": "60歲男性患者動脈血氧氣體分析檢查的結果為︰PaO₂＝50 mm Hg，pH＝7.2，PaCO₂＝100 mm Hg，HCO₃⁻＝35 mmol/L，FiO₂＝0.30，Hb＝18 g/dL，下列敘述何者最為正確？",
    "o": [
     "慢性呼吸性酸中毒急性發作（acute on chronic respiratory acidosis）",
-    "慢性病情穩定呼吸性酸中毒完全代謝性代償（completly compensated chronic stablerespiratory acidosis）",
+    "慢性病情穩定呼吸性酸中毒完全代謝性代償（completly compensated chronic stable respiratory acidosis）",
     "急性代謝性酸中毒部分呼吸代償（partially compensated acute metabolic acidosis）",
-    "急性呼吸性酸中毒合併急性代謝性酸中毒（acute respiratory acidosis combined withacute metabolic acidosis）"
+    "急性呼吸性酸中毒合併急性代謝性酸中毒（acute respiratory acidosis combined with acute metabolic acidosis）"
    ],
    "a": 0,
    "exp": "✅ (A) PaCO₂ 比 40 高 60 mmHg。單純急性變化時 HCO₃⁻ 預期約 24＋6＝30，慢性則約 45～48 mmol/L。實測 35 且 pH 7.2，最符合慢性滯留再急性惡化。\n❌ (B) HCO₃⁻ 未達穩定慢性代償的預期值，且仍明顯酸血。\n❌ (C) 代謝性酸中毒應見 HCO₃⁻ 降低，呼吸代償會降低 PaCO₂。\n❌ (D) 合併代謝性酸中毒時，HCO₃⁻ 應低於單純急性呼吸性酸中毒的預期值。\n📚 出處：呼吸性酸中毒的急性與慢性代償公式"
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何項不常見於氣切管留置的病人？①氣管軟化（tracheomalacia） ②氣管狹窄（tracheal stenosis） ③聲門水腫（glottic edema） ④聲帶肉芽腫（vocal cordgranuloma）",
+   "q": "下列何項不常見於氣切管留置的病人？①氣管軟化（tracheomalacia） ②氣管狹窄（tracheal stenosis） ③聲門水腫（glottic edema） ④聲帶肉芽腫（vocal cord granuloma）",
    "o": [
     "僅①②",
     "僅②③",

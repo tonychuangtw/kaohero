@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "While TSMC (Taiwan Semiconductor Manufacturing Company) claimed the April-third earthquake didnot have a major ＿＿＿ on its production, it saw some disruption to its operations.",
+   "q": "While TSMC (Taiwan Semiconductor Manufacturing Company) claimed the April-third earthquake did not have a major ＿＿＿ on its production, it saw some disruption to its operations.",
    "o": [
     "satisfaction",
     "impact",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Those who facilitate or aid foreigners to engage in activities in Taiwan that are inconsistent with thereasons of their permitted visit or residence shall be ＿＿＿ to a fine of NT$200,000 or more and up toNT $1 million.",
+   "q": "Those who facilitate or aid foreigners to engage in activities in Taiwan that are inconsistent with the reasons of their permitted visit or residence shall be ＿＿＿ to a fine of NT$200,000 or more and up to NT $1 million.",
    "o": [
     "subject",
     "object",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Before arriving in Taiwan, please ＿＿＿ an online immigration arrival card on the website of theNational Immigration Agency.",
+   "q": "Before arriving in Taiwan, please ＿＿＿ an online immigration arrival card on the website of the National Immigration Agency.",
    "o": [
     "communicate",
     "complete",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "The maximum duration of prohibition from entering Taiwan for foreigners who overstay beyond theperiod of visit or residence in Taiwan has been revised from 3 years to 7 years.",
+   "q": "The maximum duration of prohibition from entering Taiwan for foreigners who overstay beyond the period of visit or residence in Taiwan has been revised from 3 years to 7 years.",
    "o": [
     "improved",
     "sensible",
@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "For foreigners who have no certain domicile or residence in Taiwan, the National Immigration Agencyof the Ministry of the Interior may order such foreigners to exit the State voluntarily within ten days priorto the forcible ＿＿＿ .",
+   "q": "For foreigners who have no certain domicile or residence in Taiwan, the National Immigration Agency of the Ministry of the Interior may order such foreigners to exit the State voluntarily within ten days prior to the forcible ＿＿＿ .",
    "o": [
     "deportation",
     "importation",
@@ -88,7 +88,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Nationals without household registration who hold a valid R.O.C. (Taiwan) biometric passport andpossess a return ticket are ＿＿＿ from applying for an entry permit.",
+   "q": "Nationals without household registration who hold a valid R.O.C. (Taiwan) biometric passport and possess a return ticket are ＿＿＿ from applying for an entry permit.",
    "o": [
     "excelled",
     "examined",
@@ -102,7 +102,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Law enforcement agencies have ＿＿＿ 11 people who ran a food fraud operation that produced morethan 68,000 gallons of olive oil unfit for consumption.",
+   "q": "Law enforcement agencies have ＿＿＿ 11 people who ran a food fraud operation that produced more than 68,000 gallons of olive oil unfit for consumption.",
    "o": [
     "occupied",
     "rested",
@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "On February 14th, a Chinese fishing boat overturned while being chased by the Taiwanese coast guards,killing two Chinese fishermen on board. While ＿＿＿ between Taiwan and China soared,disinformation about the incident also took off.",
+   "q": "On February 14th, a Chinese fishing boat overturned while being chased by the Taiwanese coast guards, killing two Chinese fishermen on board. While ＿＿＿ between Taiwan and China soared, disinformation about the incident also took off.",
    "o": [
     "peace",
     "tension",
@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "For any applicant who is unable to pay the fee, he/she may request a fee ＿＿＿ by submitting his/hercase for further consideration.",
+   "q": "For any applicant who is unable to pay the fee, he/she may request a fee ＿＿＿ by submitting his/her case for further consideration.",
    "o": [
     "increase",
     "expansion",
@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Remember to ＿＿＿ your address with this office to ensure that you can receive all correspondence andnotifications from us in a timely manner.",
+   "q": "Remember to ＿＿＿ your address with this office to ensure that you can receive all correspondence and notifications from us in a timely manner.",
    "o": [
     "fill",
     "retrieve",
@@ -278,7 +278,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, what is the main contributor to the decline in the unauthorized immigrantpopulation in 2017?",
+   "q": "According to the passage, what is the main contributor to the decline in the unauthorized immigrant population in 2017?",
    "o": [
     "The implementation of new immigration laws in the US.",
     "The undercount adjustment to the census data.",
@@ -295,7 +295,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "type": "single",
    "q": "According to the passage, which of the following statistics is NOT correct?",
    "o": [
-    "Ever since the US immigration laws replaced a national quota system in 1965, the number ofimmigrants living in the US has grown more than six times.",
+    "Ever since the US immigration laws replaced a national quota system in 1965, the number of immigrants living in the US has grown more than six times.",
     "In 1970, immigrants accounted for 4.8% of the US population.",
     "In 2017, about 23% of all immigrants were unauthorized immigrants.",
     "In 2017, unauthorized immigrants in the US accounted for 3.2% of the US population."

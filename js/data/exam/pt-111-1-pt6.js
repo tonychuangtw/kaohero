@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "陳先生在5年前被診斷有高血壓，目前定期服藥且血壓控制良好。若陳先生要進行漸進式運動測試（gradedexercise testing），下列測試的注意事項何者適用於陳先生？",
+   "q": "陳先生在5年前被診斷有高血壓，目前定期服藥且血壓控制良好。若陳先生要進行漸進式運動測試（graded exercise testing），下列測試的注意事項何者適用於陳先生？",
    "o": [
     "進行測試前先不要服用降血壓藥，以免影響運動測試時對血壓的判讀",
     "服用β-blocker藥物會影響心率反應，可能會降低最大運動能力",
@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt6'] = {
     "反射層次模式（Reflex Hierarchy Model）至系統模式（Systems Model）",
     "以兒童為中心服務（Child-Centered Service）至以家庭為中心服務（Family-Centered Service）",
     "以家庭為基地（Home-Based Delivery）至以機構為基地（Center-Based Delivery）",
-    "失能模式（Disablement Model）至國際健康功能與身心障礙分類系統（International Classification ofFunctioning, Disability and Health）"
+    "失能模式（Disablement Model）至國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability and Health）"
    ],
    "a": 2,
    "exp": "✅ (C) 早期療育的服務演進應是由機構為基地（center-based）走向以家庭為基地（home-based）與自然環境，此選項方向相反，故錯誤。\n❌ (A) 由反射層次模式演進到系統模式，敘述正確。\n❌ (B) 由以兒童為中心演進到以家庭為中心，敘述正確。\n❌ (D) 由失能模式演進到 ICF，敘述正確。\n📚 出處：早期療育服務模式演進（小兒物理治療學）；ICF 架構。"
@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "有關腦性麻痺兒童的肉毒桿菌毒素（botulinum toxin）注射和選擇性背根神經切除術（selective dorsalrhizotomy），下列敘述何者錯誤？",
+   "q": "有關腦性麻痺兒童的肉毒桿菌毒素（botulinum toxin）注射和選擇性背根神經切除術（selective dorsal rhizotomy），下列敘述何者錯誤？",
    "o": [
     "兩者主要都是降低過強的肌肉張力",
     "後者的效果較持久",

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b010'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "根據 Dunn（2012）主張的公共政策分析，下列何者不是其政策資訊要素（policy-informationcomponents）：",
+   "q": "根據 Dunn（2012）主張的公共政策分析，下列何者不是其政策資訊要素（policy-information components）：",
    "o": [
     "政策問題",
     "政策方案",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b010'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "柯恩（Cohen）與費爾遜（Felson）的日常活動理論發現，潛在犯罪者與被害者的日常活動對於犯罪的發生影響甚鉅，對於情境犯罪預防策略的發展貢獻良多。下列有關日常活動理論的敘述何者正確？①柯恩與費爾遜以 VIVA 來描述犯罪的合適標的，VIVA 指的是價值（Value）、慣性（Inertia）、可見性（Visibility）及可接近性（Access） ②此理論的驗證，以財產犯罪（propertycrime）為對象，無法適用於其他犯罪 ③柯恩與費爾遜發現人們在戶外停留的時間，與犯罪數量無顯著相關 ④犯罪的發生，需要三個條件，分別是合適標的（suitable target）、有動機的犯罪者（motivated offender）以及缺乏監控（absence of guardians）",
+   "q": "柯恩（Cohen）與費爾遜（Felson）的日常活動理論發現，潛在犯罪者與被害者的日常活動對於犯罪的發生影響甚鉅，對於情境犯罪預防策略的發展貢獻良多。下列有關日常活動理論的敘述何者正確？①柯恩與費爾遜以 VIVA 來描述犯罪的合適標的，VIVA 指的是價值（Value）、慣性（Inertia）、可見性（Visibility）及可接近性（Access） ②此理論的驗證，以財產犯罪（property crime）為對象，無法適用於其他犯罪 ③柯恩與費爾遜發現人們在戶外停留的時間，與犯罪數量無顯著相關 ④犯罪的發生，需要三個條件，分別是合適標的（suitable target）、有動機的犯罪者（motivated offender）以及缺乏監控（absence of guardians）",
    "o": [
     "①④",
     "①③",

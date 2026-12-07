@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Betamethasone valerate ointment用於皮膚時，中華藥典第七版要求應進行下列何種菌的微生物限量試驗（microbiallimits）？",
+   "q": "Betamethasone valerate ointment用於皮膚時，中華藥典第七版要求應進行下列何種菌的微生物限量試驗（microbial limits）？",
    "o": [
     "肺炎球菌",
     "黴菌",

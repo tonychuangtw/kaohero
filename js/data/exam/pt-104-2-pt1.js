@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt1'] = {
    "q": "下列那些肌肉群皆不參與腕關節之偏移（deviation）活動？",
    "o": [
     "掌長肌（palmaris longus）與橈側伸腕長肌（extensor carpi radialis longus）",
-    "橈側伸腕長肌（extensor carpi radialis longus）與橈側伸腕短肌（extensor carpi radialisbrevis）",
+    "橈側伸腕長肌（extensor carpi radialis longus）與橈側伸腕短肌（extensor carpi radialis brevis）",
     "掌長肌（palmaris longus）與橈側伸腕短肌（extensor carpi radialis brevis）",
     "掌長肌（palmaris longus）與尺側伸腕肌（extensor carpi ulnaris）"
    ],

@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['psy-110-1-psyb004'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "根據 DSM-5，有關阿茲海默症（Alzheimer’s disease）引起的認知障礙症（major neurocognitivedisorder）與輕型認知障礙症（mild neurocognitive disorder）之敘述，下列何者錯誤？",
+   "q": "根據 DSM-5，有關阿茲海默症（Alzheimer’s disease）引起的認知障礙症（major neurocognitive disorder）與輕型認知障礙症（mild neurocognitive disorder）之敘述，下列何者錯誤？",
    "o": [
     "認知障礙症必須至少出現兩種認知範疇的減損",
     "輕型認知障礙症的認知缺損會干擾患者獨立進行日常活動",

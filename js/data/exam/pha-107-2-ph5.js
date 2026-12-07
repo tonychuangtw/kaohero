@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "感染human immunodeficiency virus（HIV）時，最有可能得到下列何種伺機性感染（opportunisticinfection）？",
+   "q": "感染human immunodeficiency virus（HIV）時，最有可能得到下列何種伺機性感染（opportunistic infection）？",
    "o": [
     "不動桿菌（Acinetobacter）肺炎",
     "流行性感冒（influenza）",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "王先生38歲，因高血壓已服用atenolol 100 mg qd三個月，但血壓仍為150/95 mmHg。加上那一個calciumchannel blocker，有文獻證明不會惡化心臟收縮力？",
+   "q": "王先生38歲，因高血壓已服用atenolol 100 mg qd三個月，但血壓仍為150/95 mmHg。加上那一個calcium channel blocker，有文獻證明不會惡化心臟收縮力？",
    "o": [
     "amlodipine",
     "diltiazem",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "type": "single",
    "q": "有關5-fluorouracil（5-FU）的敘述，下列何者正確？",
    "o": [
-    "5-FU的作用機轉：continuous IV infusion時可以嵌入RNA；而intermittent IV bolus時抑制thymidylatesynthase",
+    "5-FU的作用機轉：continuous IV infusion時可以嵌入RNA；而intermittent IV bolus時抑制thymidylate synthase",
     "leucovorin與5-FU合併使用的目的為減少5-FU對癌細胞的毒性",
     "capecitabine是5-FU的prodrug",
     "capecitabine引起副作用之型態，比較接近intermittent IV bolus 5-FU"
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "高女士目前服用藥品包括metformin 500 mg PO bid for 4 years、propranolol 20 mg PO bid for 2 years、nitroglycerin 0.4 mg SL prn for chest pain、aspirin 325 mg PO qd for 4 months、amitriptyline 100 mg PObid for 3 weeks。下列何者最有可能是高女士罹患尿道感染的風險因素？",
+   "q": "高女士目前服用藥品包括metformin 500 mg PO bid for 4 years、propranolol 20 mg PO bid for 2 years、nitroglycerin 0.4 mg SL prn for chest pain、aspirin 325 mg PO qd for 4 months、amitriptyline 100 mg PO bid for 3 weeks。下列何者最有可能是高女士罹患尿道感染的風險因素？",
    "o": [
     "metformin",
     "propranolol",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "林先生66歲，吸菸25年，診斷有慢性阻塞性肺疾（COPD）stageⅡ，已戒菸，單獨使用inhaled albuterolprn，但症狀控制不佳，下列處置何者最正確？",
+   "q": "林先生66歲，吸菸25年，診斷有慢性阻塞性肺疾（COPD）stageⅡ，已戒菸，單獨使用inhaled albuterol prn，但症狀控制不佳，下列處置何者最正確？",
    "o": [
     "將albuterol改為每日2次",
     "加上tiotropium每日2次",

@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['opt-108-1-opt1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何者血管狹窄時，會讓眼睛血液供應減少而使視力下降，稱為暫時性黑矇症（amaurosis fugax）？①共同頸動脈（common carotid artery） ②內頸動脈（internal carotid artery） ③外頸動脈（external carotidartery） ④眼動脈（ophthalmic artery）",
+   "q": "下列何者血管狹窄時，會讓眼睛血液供應減少而使視力下降，稱為暫時性黑矇症（amaurosis fugax）？①共同頸動脈（common carotid artery） ②內頸動脈（internal carotid artery） ③外頸動脈（external carotid artery） ④眼動脈（ophthalmic artery）",
    "o": [
     "僅②④",
     "②③④",
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['opt-108-1-opt1'] = {
    "type": "single",
    "q": "有關複視的敘述，下列何者錯誤？",
    "o": [
-    "一般斜視病患中，要避免複視有兩個機制，一個是抑制（suppression），一個是異常網膜對應（abnormalretinal correspondence）",
+    "一般斜視病患中，要避免複視有兩個機制，一個是抑制（suppression），一個是異常網膜對應（abnormal retinal correspondence）",
     "相較於成人後天性的斜視，斜視的小孩比較容易會有複視",
     "斜視以視覺訓練（VT, vision therapy）訓練，有可能會造成無法回復的複視現象（intractable diplopia）",
     "複視的病患可以用遮蓋單眼或是稜鏡眼鏡治療，例如內斜病患配戴基底朝外的稜鏡鏡片"

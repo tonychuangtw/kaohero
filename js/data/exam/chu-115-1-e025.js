@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e025'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "有關美國蓋提研究所（Getty Research Institute）發展的藝術與建築索引典（Art & Architecture Thesaurus,AAT），下列敘述何者錯誤？",
+   "q": "有關美國蓋提研究所（Getty Research Institute）發展的藝術與建築索引典（Art & Architecture Thesaurus, AAT），下列敘述何者錯誤？",
    "o": [
     "是一套單語索引典",
     "具有等同、層級及聯想關係",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e025'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "整合書目紀錄功能需求（Functional Requirements for Bibliographic Records, FRBR）、權威資料功能需求（Functional Requirements for Authority Data, FRAD）與主題權威資料功能需求（Functional Requirementsfor Subject Authority Data, FRSAD）等三者於一身，是下列何種概念模式？",
+   "q": "整合書目紀錄功能需求（Functional Requirements for Bibliographic Records, FRBR）、權威資料功能需求（Functional Requirements for Authority Data, FRAD）與主題權威資料功能需求（Functional Requirements for Subject Authority Data, FRSAD）等三者於一身，是下列何種概念模式？",
    "o": [
     "IFLA 圖書館參考模式（IFLA Library Reference Model, IFLA-LRM）",
     "物件導向書目紀錄功能需求（FRBR object-oriented, FRBRoo）",

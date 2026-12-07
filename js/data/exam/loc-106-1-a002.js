@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['loc-106-1-a002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "In China, matchmaking agencies often ＿＿＿ the perception that being “leftover” is the worst thing everhappening to a woman.",
+   "q": "In China, matchmaking agencies often ＿＿＿ the perception that being “leftover” is the worst thing ever happening to a woman.",
    "o": [
     "conclude",
     "delay",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['loc-106-1-a002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The department manager received an ＿＿＿ letter, complaining about the service of the clerk, but thename of the writer was unknown.",
+   "q": "The department manager received an ＿＿＿ letter, complaining about the service of the clerk, but the name of the writer was unknown.",
    "o": [
     "antagonist",
     "antecedent",
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['loc-106-1-a002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "After months of staying home doing nothing at all, Mark was ready to get out of his ＿＿＿ life because hefinally realized that it was not the end of the world to break up with his girlfriend.",
+   "q": "After months of staying home doing nothing at all, Mark was ready to get out of his ＿＿＿ life because he finally realized that it was not the end of the world to break up with his girlfriend.",
    "o": [
     "cumulative",
     "admirable",
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['loc-106-1-a002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Being the first female CEO of the company, Ellen believes that the secret to success is a long-termcommitment to working ＿＿＿ because there’s no such thing as overnight success.",
+   "q": "Being the first female CEO of the company, Ellen believes that the secret to success is a long-term commitment to working ＿＿＿ because there’s no such thing as overnight success.",
    "o": [
     "arduously",
     "furtively",
@@ -605,7 +605,7 @@ window.APP_EXAM_PAPERS['loc-106-1-a002'] = {
    "o": [
     "But he was reticent about publishing his work, fearing controversy and criticism.",
     "He invented calculus, independently of Gottfried Leibniz, feuding with him over who was first.",
-    "It was common at the time for Cambridge faculty members (all of the men) to take holy orders in theChurch of England; Newton, true to himself, refused.",
+    "It was common at the time for Cambridge faculty members (all of the men) to take holy orders in the Church of England; Newton, true to himself, refused.",
     "He was a family man."
    ],
    "a": 1,
@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['loc-106-1-a002'] = {
    "type": "single",
    "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "The solitary and eccentric Newton apparently saved everything he wrote; among his papers are recipesfor ink that he scribbled as a scholar at Cambridge.",
+    "The solitary and eccentric Newton apparently saved everything he wrote; among his papers are recipes for ink that he scribbled as a scholar at Cambridge.",
     "Conduitt had a vested interest in guarding Newton’s reputation as a paragon of science.",
     "At the age of 26, he was made Lucasian professor of mathematics.",
     "Keynes wrote after reading Newton’s manuscripts: “he was the last of the magicians.”"
@@ -635,8 +635,8 @@ window.APP_EXAM_PAPERS['loc-106-1-a002'] = {
    "o": [
     "He was interred in Westminster Abbey.",
     "A lifelong bachelor, Newton died without leaving a will.",
-    "At his death, more than half of his writings were unpublished, including all his thoughts on religion andalchemy.",
-    "Sarah Dry’s engaging book The Newton Papers traces what happened to Newton’s unpublished manuscriptafter his death."
+    "At his death, more than half of his writings were unpublished, including all his thoughts on religion and alchemy.",
+    "Sarah Dry’s engaging book The Newton Papers traces what happened to Newton’s unpublished manuscript after his death."
    ],
    "a": 0,
    "exp": "✅ (A) 前句說他去世時已成國家象徵、任皇家學會會長與鑄幣廠長，故補「他長眠於西敏寺」作為段落收束。\n❌ (B) 終身未婚且未立遺囑為手稿流散的背景，屬下一段。\n❌ (C) 過半著作未出版亦屬手稿段落的內容。\n❌ (D) 提及 Sarah Dry 的書同樣屬後續論述。\n📚 出處：句子插入題（段落收束）",
@@ -648,8 +648,8 @@ window.APP_EXAM_PAPERS['loc-106-1-a002'] = {
    "type": "single",
    "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "The Newton that emerges from the manuscripts is far from the popular image of a rational practitioner ofcold and pure reason.",
-    "These included drafts of successive editions of his crowning achievement, Philosophiae Naturalis PrincipiaMathematica, as well as his treatise on light Opticks.",
+    "The Newton that emerges from the manuscripts is far from the popular image of a rational practitioner of cold and pure reason.",
+    "These included drafts of successive editions of his crowning achievement, Philosophiae Naturalis Principia Mathematica, as well as his treatise on light Opticks.",
     "Conduitt started an effort to publish a biography of Newton, but in the end it was unsuccessful.",
     "However, the vastness of the archive and its often abstruse nature thwarted easy categorisation."
    ],

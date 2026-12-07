@@ -60,7 +60,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "如圖，左邊曲線為腫瘤控制曲線，右邊為正常組織傷害曲線，計算劑量為40單位時的治療比（therapeuticratio）？",
+   "q": "如圖，左邊曲線為腫瘤控制曲線，右邊為正常組織傷害曲線，計算劑量為40單位時的治療比（therapeutic ratio）？",
    "o": [
     "0.4",
     "0.2",

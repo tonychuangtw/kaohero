@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['tea-113-1-t5004'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "依據多元族群優勢智能發展模式(Discovering Intellectual Strengths and Capabilities whileObserving Varied Ethnic Responses, DISCOVER)的六個問題層次，下列哪些作法較為適切？甲、學生每一節課都應該經歷六種不同類型的問題乙、學生可依據多元智能的優勢能力展現不同成果丙、教師應該按問題類型的順序依序進行教學活動丁、課程應該強調高層思考與問題解決能力的培養",
+   "q": "依據多元族群優勢智能發展模式(Discovering Intellectual Strengths and Capabilities while Observing Varied Ethnic Responses, DISCOVER)的六個問題層次，下列哪些作法較為適切？甲、學生每一節課都應該經歷六種不同類型的問題乙、學生可依據多元智能的優勢能力展現不同成果丙、教師應該按問題類型的順序依序進行教學活動丁、課程應該強調高層思考與問題解決能力的培養",
    "o": [
     "甲乙",
     "甲丙",
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['tea-113-1-t5004'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "在 評 定 創 造 力 作 品 或 提 案 時 常 邀 請 跨 領 域 專 家 進 行 共 識 或 合 意 評 量 (consensualassessment)。下列有關共識或合意評量的敘述何者較為適切？",
+   "q": "在 評 定 創 造 力 作 品 或 提 案 時 常 邀 請 跨 領 域 專 家 進 行 共 識 或 合 意 評 量 (consensual assessment)。下列有關共識或合意評量的敘述何者較為適切？",
    "o": [
     "邀請跨領域專家對作品進行評定，屬於結果導向的評量",
     "專家須先對作品的評量建立共識，以符合評量的信效度",

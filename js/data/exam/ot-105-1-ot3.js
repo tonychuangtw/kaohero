@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "從身體失能之身體活動量表（Physical Activity Scale for Individuals with PhysicalDisabilities）的結果，可獲得身體活動的那種訊息？",
+   "q": "從身體失能之身體活動量表（Physical Activity Scale for Individuals with Physical Disabilities）的結果，可獲得身體活動的那種訊息？",
    "o": [
     "時間",
     "強度",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關最早提出「修正式」侷限－誘發動作治療（modified constraint-induced movementtherapy）用於中風神經復健之敘述，下列何者錯誤？",
+   "q": "有關最早提出「修正式」侷限－誘發動作治療（modified constraint-induced movement therapy）用於中風神經復健之敘述，下列何者錯誤？",
    "o": [
     "由Page等學者提出",
     "療程縮短為2週",
@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
     "中風衝擊量表（Stroke Impact Scale）",
     "動作與處理技巧評量（ Assessment of Motor and Process Skills ）",
     "活動卡片分類（Activity Card Sort ）",
-    "Arnadottir 職能治療日常生活活動神經行為評估表（Arnadottir OT-ADL NeurobehavioralEvaluation）"
+    "Arnadottir 職能治療日常生活活動神經行為評估表（Arnadottir OT-ADL Neurobehavioral Evaluation）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：中風衝擊量表（Stroke Impact Scale）屬自陳式量表，由個案自覺中風對生活各面向的困難與影響程度。\n❌ (B) AMPS 為治療師觀察個案實際操作表現後評分，非自覺量表。\n❌ (C) 活動卡片分類評估個案實際參與活動的改變，由訪談／分類結果呈現，非自覺困難程度。\n❌ (D) Arnadottir OT-ADL 神經行為評估由治療師觀察評定神經行為缺損，非自覺評量。\n📚 出處：中風評估工具（Stroke Impact Scale：self-perceived difficulty／participation）"
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何項評估較強調個案的一般能力，而非分析工作或特定工作所需的能力（requirementsof the job）？",
+   "q": "下列何項評估較強調個案的一般能力，而非分析工作或特定工作所需的能力（requirements of the job）？",
    "o": [
     "功能性能力評估（functional capacity evaluation）",
     "工作分析（job analysis）",
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列那些方法可以有效適用於「半側忽略（hemi-neglect）」的評估？①面談（interview）②中線切截（line bisection） ③刪除測驗（cancellation test） ④姿勢模仿（postureimitation） ⑤圖畫測驗（drawing and copying）",
+   "q": "下列那些方法可以有效適用於「半側忽略（hemi-neglect）」的評估？①面談（interview）②中線切截（line bisection） ③刪除測驗（cancellation test） ④姿勢模仿（posture imitation） ⑤圖畫測驗（drawing and copying）",
    "o": [
     "②③④",
     "①②③",

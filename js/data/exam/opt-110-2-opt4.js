@@ -547,7 +547,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "當一患者的右眼度數為 OD：-2.00DS/-1.00DC×180，左眼度數為 OS：-3.50 DS，若主要參考點（majorreference point, MRP）上的高度是 26 mm，鏡框垂直尺寸（B-box）為 50 mm，則主要參考點上的位移量是多少？",
+   "q": "當一患者的右眼度數為 OD：-2.00DS/-1.00DC×180，左眼度數為 OS：-3.50 DS，若主要參考點（major reference point, MRP）上的高度是 26 mm，鏡框垂直尺寸（B-box）為 50 mm，則主要參考點上的位移量是多少？",
    "o": [
     "0.5 mm",
     "2 mm",

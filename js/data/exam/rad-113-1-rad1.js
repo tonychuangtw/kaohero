@@ -922,7 +922,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "一位病人患有過敏性鼻炎及氣喘，有周邊血液嗜酸性顆粒球（eosinophil）增多，病理下有壞死性肉芽腫血管炎，嗜酸性顆粒球的血管周邊組織浸潤的表現，MPO-ANCA（Anti-myeloperoxidase anti-neutrophilcytoplasmic antibodies）為陽性，最有可能是下列何種血管疾病？",
+   "q": "一位病人患有過敏性鼻炎及氣喘，有周邊血液嗜酸性顆粒球（eosinophil）增多，病理下有壞死性肉芽腫血管炎，嗜酸性顆粒球的血管周邊組織浸潤的表現，MPO-ANCA（Anti-myeloperoxidase anti-neutrophil cytoplasmic antibodies）為陽性，最有可能是下列何種血管疾病？",
    "o": [
     "Henoch-Schonlein紫斑（Henoch-Schonlein purpura）",
     "Churg-Strauss症候群（Churg-Strauss syndrome）",
@@ -964,7 +964,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列的各種疝氣（hernia）中，何者屬於腹壁疝氣（abdominal herniation）？①鉤疝氣（uncalherniation） ②臍疝氣（umbilical herniation） ③鼠蹊疝氣（inguinal herniation） ④鐮下疝氣（subfalcine herniation）",
+   "q": "下列的各種疝氣（hernia）中，何者屬於腹壁疝氣（abdominal herniation）？①鉤疝氣（uncal herniation） ②臍疝氣（umbilical herniation） ③鼠蹊疝氣（inguinal herniation） ④鐮下疝氣（subfalcine herniation）",
    "o": [
     "①②",
     "②③",

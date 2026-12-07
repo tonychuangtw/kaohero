@@ -389,7 +389,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
     "葛瑞夫茲氏病病人甲狀腺組織可發現淋巴球或纖維化情形",
     "橋本氏症病人常見血中TSH濃度較高，T3及T4則有下降之趨勢",
     "超過90%葛瑞夫茲氏病病人血中可測得Anti-TPO抗體",
-    "TSH受體抗體（TSH receptor antibody）之測定可用於鑑別橋本氏症與毒性結節性甲狀腺腫（toxic nodulargoiter）"
+    "TSH受體抗體（TSH receptor antibody）之測定可用於鑑別橋本氏症與毒性結節性甲狀腺腫（toxic nodular goiter）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：橋本氏症為甲狀腺功能低下，因甲狀腺素合成不足，負回饋使腦下垂體分泌更多 TSH，故血中 TSH 升高、T3/T4 下降，敘述正確。\n❌ (A) 葛瑞夫茲氏病為甲狀腺機能亢進，其組織學為瀰漫性增生而非淋巴球浸潤與纖維化（後者為橋本氏症特徵），敘述錯誤。\n❌ (C) 葛瑞夫茲氏病以 anti-TSH receptor 抗體為主，anti-TPO 較常見於橋本氏症，此處敘述的盛行率與抗體種類不正確。\n❌ (D) TSH 受體抗體用於診斷葛瑞夫茲氏病，並不能鑑別橋本氏症與毒性結節性甲狀腺腫。\n📚 出處：甲狀腺自體免疫疾病血清學；Williams Textbook of Endocrinology 甲狀腺章節、臨床免疫學。"
@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒具有雙層蛋白衣（double-layered capsid），經胰蛋白酶消化成中間型次病毒顆粒（intermediatesubviral particle, ISVP）後，其感染能力會增強？",
+   "q": "下列何種病毒具有雙層蛋白衣（double-layered capsid），經胰蛋白酶消化成中間型次病毒顆粒（intermediate subviral particle, ISVP）後，其感染能力會增強？",
    "o": [
     "諾羅病毒（Norovirus）",
     "輪狀病毒（Rotavirus）",

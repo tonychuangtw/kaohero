@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有關腭柱（palatine pillar）之敘述，下列何者正確？①前腭柱又稱為腭舌皺摺（palatoglossal fold）②後腭柱又稱為腭咽皺摺（palatopharyngeal fold） ③前後腭柱之間的空間主要包含舌扁桃腺（lingualtonsil）",
+   "q": "有關腭柱（palatine pillar）之敘述，下列何者正確？①前腭柱又稱為腭舌皺摺（palatoglossal fold）②後腭柱又稱為腭咽皺摺（palatopharyngeal fold） ③前後腭柱之間的空間主要包含舌扁桃腺（lingual tonsil）",
    "o": [
     "僅①②",
     "僅②③",
@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "在一顆被拔下來的牙齒上面發現有 3 個咬頭（cusp）並且是單牙根，根據通用命名法（Universal numberingsystem）最可能是下列那一顆牙齒？",
+   "q": "在一顆被拔下來的牙齒上面發現有 3 個咬頭（cusp）並且是單牙根，根據通用命名法（Universal numbering system）最可能是下列那一顆牙齒？",
    "o": [
     "4",
     "15",
@@ -375,7 +375,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
    "o": [
     "從任何一面觀察，其寬度都比乳門齒大",
     "牙根長度約為牙冠長度的兩倍",
-    "舌側有 lingual ridge 將舌側面分為近心舌側窩（mesiolingual fossa）和遠心舌側窩（distolingualfossa）",
+    "舌側有 lingual ridge 將舌側面分為近心舌側窩（mesiolingual fossa）和遠心舌側窩（distolingual fossa）",
     "通常不具有舌側隆凸（cingulum）的結構"
    ],
    "a": 3,
@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
    "q": "關於上顎骨發育之敘述，下列何者錯誤？",
    "o": [
     "主要由兩側上顎突（maxillary process）之外胚層間葉組織（ectomesenchyme）發育而來",
-    "最早之骨化中心發生於眶下神經（infraorbital nerve）分出前上齒槽神經（anterior superior alveolarnerve）處的附近",
+    "最早之骨化中心發生於眶下神經（infraorbital nerve）分出前上齒槽神經（anterior superior alveolar nerve）處的附近",
     "主要經由膜內骨化（intramembranous ossification）而形成，沒有次級軟骨（secondary cartilage）的參與",
     "上顎竇（maxillary sinus）於出生時尚未發育完全，約只有豌豆大小"
    ],

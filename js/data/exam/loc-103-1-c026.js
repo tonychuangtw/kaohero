@@ -22,9 +22,9 @@ window.APP_EXAM_PAPERS['loc-103-1-c026'] = {
    "q": "下列何者為美國資訊科學學會（American Society for Information Science, ASIS）之前身？",
    "o": [
     "美國計算機學會（Association for Computing Machinery, ACM）",
-    "美國圖書館學會（American Library Association, ALA）文獻學委員會（Interdivision Committee onDocumentation）",
+    "美國圖書館學會（American Library Association, ALA）文獻學委員會（Interdivision Committee on Documentation）",
     "美國文獻學學會（American Documentation Institute, ADI）",
-    "美國圖書館學會（American Library Association, ALA）資訊科學與自動化委員會（Information Science andAutomation Division）"
+    "美國圖書館學會（American Library Association, ALA）資訊科學與自動化委員會（Information Science and Automation Division）"
    ],
    "a": 2,
    "exp": "✅ (C) 美國資訊科學學會（ASIS）的前身為 1937 年成立的美國文獻學學會（American Documentation Institute, ADI），1968 年改名。\n❌ (A) ACM 為計算機領域的專業學會，與 ASIS 無淵源。\n❌ (B) ALA 的文獻學委員會非 ASIS 的前身。\n❌ (D) ALA 的資訊科學與自動化委員會後來發展為 LITA。\n📚 出處：美國資訊科學學會的沿革"

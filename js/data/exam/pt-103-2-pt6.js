@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "一患有格林－巴利症候群（Guillain-Barre syndrome）的患者，出現呼吸形式不協調（paradoxical breathing）、無咳嗽能力（inability to cough）、及吸吐氣流降低等臨床症狀者，依據美國物理治療學會物理治療較佳職業類型（preferred physical therapist practicepatterns）的職業指引建議，最主要之介入類型應為？",
+   "q": "一患有格林－巴利症候群（Guillain-Barre syndrome）的患者，出現呼吸形式不協調（paradoxical breathing）、無咳嗽能力（inability to cough）、及吸吐氣流降低等臨床症狀者，依據美國物理治療學會物理治療較佳職業類型（preferred physical therapist practice patterns）的職業指引建議，最主要之介入類型應為？",
    "o": [
     "類型6C：和呼吸道清潔功能障礙（airway clearance dysfunction）有關的換氣不良、呼吸/氣體交換不良與有氧能力/耐力受損",
     "類型6B：和體能退化（deconditioning）相關的有氧能力/耐力受損",
@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列不同受傷部位的脊髓損傷患者，何者不會產生自主反射異常（autonomicdysreflexia）？",
+   "q": "下列不同受傷部位的脊髓損傷患者，何者不會產生自主反射異常（autonomic dysreflexia）？",
    "o": [
     "C4",
     "C6",
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt6'] = {
    "o": [
     "粗大動作功能量表（Gross Motor Function Measure）",
     "皮巴迪動作量表第二版（Peabody Developmental Motor Scales 2nd Edition）",
-    "嬰幼兒綜合發展測驗（Comprehensive Developmental Interventory for Infants andToddlers）",
+    "嬰幼兒綜合發展測驗（Comprehensive Developmental Interventory for Infants and Toddlers）",
     "貝萊氏嬰兒發展量表（Bayley Scales of Infant Development）"
    ],
    "a": 0,

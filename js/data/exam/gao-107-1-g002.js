@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['gao-107-1-g002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "In Philadelphia, a new kind of trash can is ＿＿＿ waste management via cutting down on air pollution andpotentially saving the city millions in the process.",
+   "q": "In Philadelphia, a new kind of trash can is ＿＿＿ waste management via cutting down on air pollution and potentially saving the city millions in the process.",
    "o": [
     "revolutionizing",
     "comprehending",
@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['gao-107-1-g002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Obviously, Joe thought too highly of himself and enjoyed behaving ＿＿＿ to draw the attention of peoplearound him.",
+   "q": "Obviously, Joe thought too highly of himself and enjoyed behaving ＿＿＿ to draw the attention of people around him.",
    "o": [
     "concordantly",
     "pretentiously",
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['gao-107-1-g002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Dolphins and sharks are natural enemies. Sharks are ＿＿＿ of dolphins, and will kill and eat young dolphins ifthey can.",
+   "q": "Dolphins and sharks are natural enemies. Sharks are ＿＿＿ of dolphins, and will kill and eat young dolphins if they can.",
    "o": [
     "predators",
     "protectors",
@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['gao-107-1-g002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Scientists have been searching for better, faster and cleaner ＿＿＿ sources of energy in order to create betterlives and help solve the pollution problem.",
+   "q": "Scientists have been searching for better, faster and cleaner ＿＿＿ sources of energy in order to create better lives and help solve the pollution problem.",
    "o": [
     "allusive",
     "allocative",
@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['gao-107-1-g002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "We essentially know the world in terms of a specific cultural package or preconception, and we are so unawareof it that the most liberal of us go through life with a kind of ethnocentricity that automatically rules out all otherways of seeing the world.",
+   "q": "We essentially know the world in terms of a specific cultural package or preconception, and we are so unaware of it that the most liberal of us go through life with a kind of ethnocentricity that automatically rules out all other ways of seeing the world.",
    "o": [
     "We pursue diversity in our lives and are always aware of different cultures.",
     "We have a clear understanding that we need to incorporate different cultures in our ways of life.",
@@ -584,12 +584,12 @@ window.APP_EXAM_PAPERS['gao-107-1-g002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Locational changes have been made possible by easy access to IT networks, so much so that financial and officefunctions no longer require spatial proximity.",
+   "q": "Locational changes have been made possible by easy access to IT networks, so much so that financial and office functions no longer require spatial proximity.",
    "o": [
-    "Companies and offices do not require a great amount of space simply because of the availability of Internetconnection.",
+    "Companies and offices do not require a great amount of space simply because of the availability of Internet connection.",
     "The spread of IT networks has resulted in a change in financial and office functions, as well as in locations.",
     "IT networks that are widespread in the modern world have helped reduce the running cost of businesses.",
-    "Locational changes are made possible due to widespread Internet connection; financial and office functions nolonger require physical adjacency."
+    "Locational changes are made possible due to widespread Internet connection; financial and office functions no longer require physical adjacency."
    ],
    "a": 3,
    "exp": "✅ (D) 原句說因為易於連上資訊網路而使地點的改變成為可能，以致財務與辦公功能不再需要空間上的鄰近；D 完整對應 locational changes、Internet connection 與 physical adjacency 三個要素。\n❌ (A) 原句講的不是所需空間大小，而是彼此不必比鄰。\n❌ (B) 因果關係顛倒：是網路普及使地點得以改變，不是網路改變了財務與辦公功能。\n❌ (C) 原句未提降低營運成本。\n📚 出處：本題英文原句語意"

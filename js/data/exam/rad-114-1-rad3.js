@@ -339,7 +339,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "若CTDIvol是18.0 mGy，有效劑量轉換因子是0.014（mSv‧mGy⁻¹‧cm⁻¹），有效劑量（effectivedose）是0.7 mSv，則照射劑量長度的乘積（dose-length product）是多少mGy-cm？",
+   "q": "若CTDIvol是18.0 mGy，有效劑量轉換因子是0.014（mSv‧mGy⁻¹‧cm⁻¹），有效劑量（effective dose）是0.7 mSv，則照射劑量長度的乘積（dose-length product）是多少mGy-cm？",
    "o": [
     "200",
     "150",

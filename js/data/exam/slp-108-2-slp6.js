@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "根據國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health,ICF），下列何者是「活動」和「參與」的定義？",
+   "q": "根據國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF），下列何者是「活動」和「參與」的定義？",
    "o": [
     "「活動」是指一個人所經驗的日常生活；「參與」是指一個人可以執行一項任務或活動",
     "「活動」是指一個人在目前情況下的表現；「參與」是指一個人在生活情況下的表現",
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "根據國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health,ICF），下列何者為「能力（capacity）」和「表現（performance）」的定義？",
+   "q": "根據國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF），下列何者為「能力（capacity）」和「表現（performance）」的定義？",
    "o": [
     "「能力」是一個人在目前環境下可以做什麼事；「表現」是一個人在理想環境下可達到的最高功能",
     "「能力」是一個人在目前環境下可達到的最高功能；「表現」是一個人在理想環境下可以做什麼事",
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "依據國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health,ICF）對「失能」的描述，下列何者錯誤？",
+   "q": "依據國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF）對「失能」的描述，下列何者錯誤？",
    "o": [
     "「生物社會心理模式」（biopsychosocial model）定義失能為生活環境中的障礙",
     "「醫療模式」（medical model）定義失能是依據一個人的身體機能來決定",
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "依據國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health,ICF），下列對「障礙」（disability）的敘述何者正確？",
+   "q": "依據國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF），下列對「障礙」（disability）的敘述何者正確？",
    "o": [
     "障礙是一個完全情境性的社會層面",
     "障礙是個人內在生理或功能的狀態",

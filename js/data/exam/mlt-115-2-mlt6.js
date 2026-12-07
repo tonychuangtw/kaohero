@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "一位養豬場獸醫師手指浮腫且出現紫斑，反覆發燒，經血液培養為革蘭氏陽性桿菌，Columbia blood agarplate（BAP）上呈現α-溶血，catalase (－)，oxidase (－)，具 gelatinase，最可能為下列何種病原菌？",
+   "q": "一位養豬場獸醫師手指浮腫且出現紫斑，反覆發燒，經血液培養為革蘭氏陽性桿菌，Columbia blood agar plate（BAP）上呈現α-溶血，catalase (－)，oxidase (－)，具 gelatinase，最可能為下列何種病原菌？",
    "o": [
     "Erysipelothrix rhusiopathiae",
     "Listeria monocytogenes",

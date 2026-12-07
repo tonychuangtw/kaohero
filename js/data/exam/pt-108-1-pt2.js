@@ -776,7 +776,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "在進行治療效果的系統性回顧（systematic review）時，下列那些總結證據的方式能提供介入效果大小的估計？①計票法（vote counting） ②統合分析（meta-analysis） ③評量、發展與評估之建議分級（Grading of Recommendation Assessment, Development and Evaluation） ④證據等級（levels ofevidence）",
+   "q": "在進行治療效果的系統性回顧（systematic review）時，下列那些總結證據的方式能提供介入效果大小的估計？①計票法（vote counting） ②統合分析（meta-analysis） ③評量、發展與評估之建議分級（Grading of Recommendation Assessment, Development and Evaluation） ④證據等級（levels of evidence）",
    "o": [
     "僅②③",
     "僅①②",
@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "張先生65歲，身高174公分、體重70公斤，腹圍101 cm，為規律服用metformin藥物控制的糖尿病病人，空腹血糖130 mg/dL，HbA1C為 6.9%，血壓 140/85 mmHg，HDL cholesterol 45 mg/dL，triglycerides 144mg/dL，下列何者為必要治療？",
+   "q": "張先生65歲，身高174公分、體重70公斤，腹圍101 cm，為規律服用metformin藥物控制的糖尿病病人，空腹血糖130 mg/dL，HbA1C為 6.9%，血壓 140/85 mmHg，HDL cholesterol 45 mg/dL，triglycerides 144 mg/dL，下列何者為必要治療？",
    "o": [
     "減輕體重",
     "增加metformin藥物劑量",

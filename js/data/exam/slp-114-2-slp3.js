@@ -21,7 +21,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp3'] = {
    "type": "single",
    "q": "何者不是Scarborough（2003）「Reading Rope」（閱讀繩）的概念？",
    "o": [
-    "熟練閱讀（skilled reading）包含識字（word recognition）和閱讀理解（readingcomprehension）",
+    "熟練閱讀（skilled reading）包含識字（word recognition）和閱讀理解（reading comprehension）",
     "閱讀理解主要依賴於音韻覺識技能",
     "熟練的閱讀（skilled reading）需要流暢整合單字（詞）及文本的辨認、理解",
     "閱讀理解（reading comprehension）包涵對文字概念、規則的基本知識以及傳統使用於敘事中的語言模式"

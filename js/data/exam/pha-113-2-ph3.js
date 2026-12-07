@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "當A和B二種固體化合物混合後，若於其相圖上（binary phase diagram）呈現簡單型共融混合物（simpleeutectic mixture）時，下列敘述何者錯誤？",
+   "q": "當A和B二種固體化合物混合後，若於其相圖上（binary phase diagram）呈現簡單型共融混合物（simple eutectic mixture）時，下列敘述何者錯誤？",
    "o": [
     "混合A和B後，有時於常溫即會呈液化狀態",
     "若改變A和B混合比例時，將隨即影響化合物A之熔點",
@@ -625,7 +625,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "依USP藥典規定，下列何者不可用於補充體液、營養或電解質的大體積注射液（large volumeinjections）？",
+   "q": "依USP藥典規定，下列何者不可用於補充體液、營養或電解質的大體積注射液（large volume injections）？",
    "o": [
     "phosphoric acid salts",
     "sodium metabisulfite",

@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A sea turtle was found ＿＿＿ in a fixed fishing net area, and it was immediately rescued andtransferred to the R.O.C. Coast Guard Security Inspection Station for subsequent placement andrelease into the wild.",
+   "q": "A sea turtle was found ＿＿＿ in a fixed fishing net area, and it was immediately rescued and transferred to the R.O.C. Coast Guard Security Inspection Station for subsequent placement and release into the wild.",
    "o": [
     "occupied",
     "secured",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b018'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "After one fisherman reported that two boats ＿＿＿ at sea, the Coast Guard Administrationdispatched a rescue operation immediately.",
+   "q": "After one fisherman reported that two boats ＿＿＿ at sea, the Coast Guard Administration dispatched a rescue operation immediately.",
    "o": [
     "collided",
     "combined",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b018'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "The investigation of criminal acts shall be based on the principles of territorial ＿＿＿ , nationality,the principle of nationality of the victim, and the principle of protection.",
+   "q": "The investigation of criminal acts shall be based on the principles of territorial ＿＿＿ , nationality, the principle of nationality of the victim, and the principle of protection.",
    "o": [
     "fumigation",
     "jurisdiction",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b018'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "The R.O.C. Coast Guard is ＿＿＿ the security inspection of vessels or other water transportvehicles entering and leaving the port and personnel at trading ports.",
+   "q": "The R.O.C. Coast Guard is ＿＿＿ the security inspection of vessels or other water transport vehicles entering and leaving the port and personnel at trading ports.",
    "o": [
     "in case of",
     "in charge of",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "In 2018, the Coast Guard Administration was changed to be ＿＿＿ to the Ocean Affairs Councilto continue to perform maritime and coastal patrol law enforcement work.",
+   "q": "In 2018, the Coast Guard Administration was changed to be ＿＿＿ to the Ocean Affairs Council to continue to perform maritime and coastal patrol law enforcement work.",
    "o": [
     "affiliated",
     "deviated",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b018'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "The effectiveness of coast guards in ＿＿＿ the impact of natural disasters, by reducing damageand saving lives, is vital for protecting coastal communities.",
+   "q": "The effectiveness of coast guards in ＿＿＿ the impact of natural disasters, by reducing damage and saving lives, is vital for protecting coastal communities.",
    "o": [
     "dodging",
     "escalating",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b018'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The Coast Guard intercepted a vessel ＿＿＿ of smuggling drugs off the southern shorelinebecause its erratic course and heavy cargo raised red flags.",
+   "q": "The Coast Guard intercepted a vessel ＿＿＿ of smuggling drugs off the southern shoreline because its erratic course and heavy cargo raised red flags.",
    "o": [
     "suspected",
     "alleged",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b018'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Enforcing documentation requirements is a critical part of the coast guards’ mission to prevent illegaltrafficking of ＿＿＿ goods, such as those that are flammable, corrosive, or poisonous.",
+   "q": "Enforcing documentation requirements is a critical part of the coast guards’ mission to prevent illegal trafficking of ＿＿＿ goods, such as those that are flammable, corrosive, or poisonous.",
    "o": [
     "valuable",
     "commercial",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b018'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Maritime police training emphasizes the ability to differentiate between legitimate maritimepractices and illegal ones, enabling them to ＿＿＿ , or capture and detain, individuals attemptingto conduct smuggling operations.",
+   "q": "Maritime police training emphasizes the ability to differentiate between legitimate maritime practices and illegal ones, enabling them to ＿＿＿ , or capture and detain, individuals attempting to conduct smuggling operations.",
    "o": [
     "comprehend",
     "apprehend",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b018'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "To ensure environmental protection, maritime police employ various ＿＿＿ methods, includingremote sensing technology like aerial patrols and underwater sonar, to monitor maritime activitiesand detect illegal dumping or fishing.",
+   "q": "To ensure environmental protection, maritime police employ various ＿＿＿ methods, including remote sensing technology like aerial patrols and underwater sonar, to monitor maritime activities and detect illegal dumping or fishing.",
    "o": [
     "surveillance",
     "training",

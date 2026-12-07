@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "足夠的蛋白質供應可提升重症病患的存活率，下列那些狀態應避免給予蛋白質至每公斤體重 2.0～2.5 公克？①refractory hypotension ②overwhelming sepsis ③severe liver disease ④acutekidney injury undergoing continuous renal replacement therapy（CRRT）",
+   "q": "足夠的蛋白質供應可提升重症病患的存活率，下列那些狀態應避免給予蛋白質至每公斤體重 2.0～2.5 公克？①refractory hypotension ②overwhelming sepsis ③severe liver disease ④acute kidney injury undergoing continuous renal replacement therapy（CRRT）",
    "o": [
     "僅①②③",
     "僅②③④",

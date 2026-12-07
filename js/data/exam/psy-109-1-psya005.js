@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psya005'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "根據 Barlow & Durand（2012），有關思覺失調症患者的心理社會介入方案（psychosocialinterventions）的敘述，下列何者最正確？",
+   "q": "根據 Barlow & Durand（2012），有關思覺失調症患者的心理社會介入方案（psychosocial interventions）的敘述，下列何者最正確？",
    "o": [
     "沒有藥物治療而僅以社交技巧訓練的療效約 50%",
     "合併藥物治療，任何一種社會心理介入方案的療效均相同",

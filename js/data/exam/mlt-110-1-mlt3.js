@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "以Cellulose acetate進行血清蛋白質電泳分析，發現Albumin area為120 units，β-Globulin area為20 units，Totalarea為180 units，Total protein為6.3 g/dL，則β-Globulin的含量為多少g/dL？",
+   "q": "以Cellulose acetate進行血清蛋白質電泳分析，發現Albumin area為120 units，β-Globulin area為20 units，Total area為180 units，Total protein為6.3 g/dL，則β-Globulin的含量為多少g/dL？",
    "o": [
     "4.2",
     "2.7",

@@ -478,7 +478,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "During the summer, a lot of ＿＿＿ hotels are full in Paris, so it is best to make reservations in advance if youwant to travel economically.",
+   "q": "During the summer, a lot of ＿＿＿ hotels are full in Paris, so it is best to make reservations in advance if you want to travel economically.",
    "o": [
     "budget",
     "luxurious",

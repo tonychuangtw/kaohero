@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan không ＿＿＿ với quốc gia hay vùng lãnh thổ nào trên đất liền, xung quanh ĐàiLoan toàn là biển.",
+   "q": "Đài Loan không ＿＿＿ với quốc gia hay vùng lãnh thổ nào trên đất liền, xung quanh Đài Loan toàn là biển.",
    "o": [
     "tiếp giáp",
     "tiếp xúc",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Hoạt động du lịch sinh thái và du lịch văn hóa ＿＿＿ không nhỏ vào việc thúc đẩy hợp tác,củng cố tình hữu nghị giữa các dân tộc và các nước trên thế giới.",
+   "q": "Hoạt động du lịch sinh thái và du lịch văn hóa ＿＿＿ không nhỏ vào việc thúc đẩy hợp tác, củng cố tình hữu nghị giữa các dân tộc và các nước trên thế giới.",
    "o": [
     "góp vốn",
     "góp hàng",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Tân Trúc là một thành phố vừa cổ kính vừa ＿＿＿ , một miền đất phồn hoa đô hội với nhữngsắc thái văn hóa đa dạng.",
+   "q": "Tân Trúc là một thành phố vừa cổ kính vừa ＿＿＿ , một miền đất phồn hoa đô hội với những sắc thái văn hóa đa dạng.",
    "o": [
     "hiện đại",
     "hiện tiền",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Nghề hướng dẫn du lịch khá phức tạp và quan trọng , đòi hỏi hướng dẫn viên phải có nghiệpvụ ＿＿＿ khi đảm nhận công việc.",
+   "q": "Nghề hướng dẫn du lịch khá phức tạp và quan trọng , đòi hỏi hướng dẫn viên phải có nghiệp vụ ＿＿＿ khi đảm nhận công việc.",
    "o": [
     "béo",
     "gầy",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan có ＿＿＿ về biển, có điều kiện để phát triển hàng hải, hàng không, du lịch biển vànuôi trồng thủy hải sản.",
+   "q": "Đài Loan có ＿＿＿ về biển, có điều kiện để phát triển hàng hải, hàng không, du lịch biển và nuôi trồng thủy hải sản.",
    "o": [
     "lợi thế",
     "thế gian",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Đến thành phố Cao Hùng, ＿＿＿ bạn nhớ đi tàu điện ngầm đến trạm Formosa Boulevard nhé,đó là một trong những ga tàu điện ngầm đẹp nhất thế giới.",
+   "q": "Đến thành phố Cao Hùng, ＿＿＿ bạn nhớ đi tàu điện ngầm đến trạm Formosa Boulevard nhé, đó là một trong những ga tàu điện ngầm đẹp nhất thế giới.",
    "o": [
     "hai",
     "đón",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Sau khi Đài Loan miễn visa du lịch cho một số nước Đông Nam Á, số khách du lịch đến từ nhữngnước này đã ＿＿＿ rõ rệt.",
+   "q": "Sau khi Đài Loan miễn visa du lịch cho một số nước Đông Nam Á, số khách du lịch đến từ những nước này đã ＿＿＿ rõ rệt.",
    "o": [
     "tăng lên",
     "giảm xuống",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Thành phố Cao Hùng, thành phố Đài Bắc, thành phố Đài Nam, thành phố Đài Trung, thành phốĐào Viên và thành phố Tân Bắc là ＿＿＿ thành phố trực thuộc trung ương Đài Loan.",
+   "q": "Thành phố Cao Hùng, thành phố Đài Bắc, thành phố Đài Nam, thành phố Đài Trung, thành phố Đào Viên và thành phố Tân Bắc là ＿＿＿ thành phố trực thuộc trung ương Đài Loan.",
    "o": [
     "mười",
     "chín",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Bạn ＿＿＿ luôn học hỏi và xây dựng hình ảnh của một hướng dẫn viên du lịch chuyênnghiệp.",
+   "q": "Bạn ＿＿＿ luôn học hỏi và xây dựng hình ảnh của một hướng dẫn viên du lịch chuyên nghiệp.",
    "o": [
     "trái phải",
     "cần phải",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Hiện nay thành phố Đài Bắc Đài Loan là ＿＿＿ hai mươi lăm thành phố có hệ thống giaothông công cộng tuyệt vời nhất thế giới.",
+   "q": "Hiện nay thành phố Đài Bắc Đài Loan là ＿＿＿ hai mươi lăm thành phố có hệ thống giao thông công cộng tuyệt vời nhất thế giới.",
    "o": [
     "trong lòng",
     "trong lành",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Cảng Cao Hùng là một trong bốn cảng lớn nhất thế giới và cũng là ＿＿＿ ngành công nghiệpđóng tàu của Đài Loan.",
+   "q": "Cảng Cao Hùng là một trong bốn cảng lớn nhất thế giới và cũng là ＿＿＿ ngành công nghiệp đóng tàu của Đài Loan.",
    "o": [
     "trung thành",
     "trung tâm",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Hướng dẫn viên du lịch trở thành người bạn ＿＿＿ của du khách trong suốt chuyến thamquan, từ các hoạt động ăn uống, nghỉ dưỡng cho đến các hoạt động vui chơi, giải trí, muasắm,v.v…khi du khách đặt chân đến Đài Loan.",
+   "q": "Hướng dẫn viên du lịch trở thành người bạn ＿＿＿ của du khách trong suốt chuyến tham quan, từ các hoạt động ăn uống, nghỉ dưỡng cho đến các hoạt động vui chơi, giải trí, mua sắm,v.v…khi du khách đặt chân đến Đài Loan.",
    "o": [
     "đồng hành",
     "đông vui",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Trong các điểm du lịch nổi tiếng ở phía bắc Đài Loan, có một thác nước được ví gọi là ThácNiagara Đài Loan là thác: ＿＿＿ .",
+   "q": "Trong các điểm du lịch nổi tiếng ở phía bắc Đài Loan, có một thác nước được ví gọi là Thác Niagara Đài Loan là thác: ＿＿＿ .",
    "o": [
     "Thác nước Thập Phân",
     "Thác nước Vân Long",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Những đặc điểm nào khiến Đài Nam lọt vào Top 10 điểm du lịch mới được yêu thích nhất ChâuÁ?",
+   "q": "Những đặc điểm nào khiến Đài Nam lọt vào Top 10 điểm du lịch mới được yêu thích nhất Châu Á?",
    "o": [
     "Suối nước nóng",
     "Phong cảnh đẹp như hồ Nhật Nguyệt",

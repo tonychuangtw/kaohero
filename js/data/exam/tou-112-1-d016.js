@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Perjalanan ke Pulau Pinang kita boleh ___ bas, kapal terbang, kereta dan pengangkutan awamlain-lain.",
+   "q": "Perjalanan ke Pulau Pinang kita boleh ___ bas, kapal terbang, kereta dan pengangkutan awam lain-lain.",
    "o": [
     "berjalan",
     "dengan",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Datuk Seri Anwar bin Ibrahim ialah Perdana Menteri Malaysia yang ke-10. ___ sangat dihormatioleh pemimpin dari dalam dan luar negara.",
+   "q": "Datuk Seri Anwar bin Ibrahim ialah Perdana Menteri Malaysia yang ke-10. ___ sangat dihormati oleh pemimpin dari dalam dan luar negara.",
    "o": [
     "Nya",
     "Saya",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Perdana Menteri Malaysia menyeru rakyat negara ini supaya mementingkan ___ demi kesejahteraanbersama.",
+   "q": "Perdana Menteri Malaysia menyeru rakyat negara ini supaya mementingkan ___ demi kesejahteraan bersama.",
    "o": [
     "perpaduan",
     "persatuan",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Penyelam itu menemui batu karang dan spesies ikan yang cantik semasa menyelam di ___ laut PulauRedang.",
+   "q": "Penyelam itu menemui batu karang dan spesies ikan yang cantik semasa menyelam di ___ laut Pulau Redang.",
    "o": [
     "samping",
     "dasar",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Para penonton boleh mengikuti ___ perlawanan bola sepak itu menerusi saluran TV Sukan padapukul 8.00 malam.",
+   "q": "Para penonton boleh mengikuti ___ perlawanan bola sepak itu menerusi saluran TV Sukan pada pukul 8.00 malam.",
    "o": [
     "seni kata",
     "urus setia",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Tan Sri P. Ramlee dianugerahi gelaran seniman negara bagi ___ jasanya dalam bidang perfilemanMelayu.",
+   "q": "Tan Sri P. Ramlee dianugerahi gelaran seniman negara bagi ___ jasanya dalam bidang perfileman Melayu.",
    "o": [
     "menghargai",
     "menjemput",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Jangan bawa apa-apa yang anda tidak perlukan dalam perjalanan dan memasukkannya ke dalambagasi. Fikirkan ia sebagai ruang lebihan untuk apa sahaja yang anda mungkin ingin beli sepanjangperjalanan.Perkataan yang sama makna dengan Fikirkan ialah:",
+   "q": "Jangan bawa apa-apa yang anda tidak perlukan dalam perjalanan dan memasukkannya ke dalam bagasi. Fikirkan ia sebagai ruang lebihan untuk apa sahaja yang anda mungkin ingin beli sepanjang perjalanan.Perkataan yang sama makna dengan Fikirkan ialah:",
    "o": [
     "Bincangkan",
     "Merenungkan",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Untuk penerbangan antarabangsa, syarikat penerbangan memerlukan pelanggan mendaftar masukdua jam _______, waktu berlepas yang dijadualkan.",
+   "q": "Untuk penerbangan antarabangsa, syarikat penerbangan memerlukan pelanggan mendaftar masuk dua jam _______, waktu berlepas yang dijadualkan.",
    "o": [
     "sekurang-kurangnya",
     "selepas",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Penumpang: _______ saya bertanya beberapa soalan tentang arahan dalam penerbangan?Pramugari: Saya berbesar hati untuk membantu anda menjelaskan apa sahaja yang anda perlukan______.",
+   "q": "Penumpang: _______ saya bertanya beberapa soalan tentang arahan dalam penerbangan? Pramugari: Saya berbesar hati untuk membantu anda menjelaskan apa sahaja yang anda perlukan______.",
    "o": [
     "Adakah, tahu",
     "Apakah, tolong",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Pastikan tali pinggang keledar anda diikat pada setiap masa. Jika anda tertidur, pastikan ia diikatdengan longgar kerana mungkin mengalami _____ tanpa diduga.",
+   "q": "Pastikan tali pinggang keledar anda diikat pada setiap masa. Jika anda tertidur, pastikan ia diikat dengan longgar kerana mungkin mengalami _____ tanpa diduga.",
    "o": [
     "olakan",
     "pengolakan",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Selepas masuk ke dalam ______, jika anda tidak tahu di mana tempat duduk, anda boleh memintapramugari untuk membantu anda.",
+   "q": "Selepas masuk ke dalam ______, jika anda tidak tahu di mana tempat duduk, anda boleh meminta pramugari untuk membantu anda.",
    "o": [
     "gudang",
     "kabin",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Orang yang tidak ______ Taiwan harus pergi ke kiri dan mengikut arahan yang diberikan kepadamereka. Beg mereka sudah pun dihantar ke destinasi _____ mereka.",
+   "q": "Orang yang tidak ______ Taiwan harus pergi ke kiri dan mengikut arahan yang diberikan kepada mereka. Beg mereka sudah pun dihantar ke destinasi _____ mereka.",
    "o": [
     "memasuki...terakhir",
     "masuk...akhir",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "S: Adakah saya perlu mengisi borang pengisytiharan ini sebelum saya tiba?J: Ya, borang pengisytiharan ini mesti ____________ di pusat pemeriksaan Jabatan Kastam DirajaMalaysia.",
+   "q": "S: Adakah saya perlu mengisi borang pengisytiharan ini sebelum saya tiba? J: Ya, borang pengisytiharan ini mesti ____________ di pusat pemeriksaan Jabatan Kastam Diraja Malaysia.",
    "o": [
     "dikirim",
     "diserahkan",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Jika anda selalu melancong, cari ________ pelancongan yang boleh menukar ______ wang asingsecara langsung adalah lebih menjimatkan masa.",
+   "q": "Jika anda selalu melancong, cari ________ pelancongan yang boleh menukar ______ wang asing secara langsung adalah lebih menjimatkan masa.",
    "o": [
     "agensi...mata",
     "syarikat...tempat",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Penyambut tetamu: Selamat pagi, puan. Sudahkah anda membuat tempahan dengan kami?Irina Leskova: Selamat pagi. Ya, suami saya sudah ________ bilik untuk saya semalam.",
+   "q": "Penyambut tetamu: Selamat pagi, puan. Sudahkah anda membuat tempahan dengan kami? Irina Leskova: Selamat pagi. Ya, suami saya sudah ________ bilik untuk saya semalam.",
    "o": [
     "tempahan",
     "menempah",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Burger restoran ini dibuat dengan sos istimewa tersendiri yang _________ pada roti dan dagingayam yang banyak airnya serta bahan-bahan segar.",
+   "q": "Burger restoran ini dibuat dengan sos istimewa tersendiri yang _________ pada roti dan daging ayam yang banyak airnya serta bahan-bahan segar.",
    "o": [
     "disapu",
     "digabung",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Kebanyakan muzium nasional __________ perkhidmatan pemandu pelancong dalam pelbagai jenisbahasa secara ___________.",
+   "q": "Kebanyakan muzium nasional __________ perkhidmatan pemandu pelancong dalam pelbagai jenis bahasa secara ___________.",
    "o": [
     "menolak...bantuan",
     "menggalakkan...bayaran",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Untuk _________ tentang tempat pelancongan, orang ramai boleh _______ kementerianpelancongan tempatan melalui telefon, faks atau e-mel.",
+   "q": "Untuk _________ tentang tempat pelancongan, orang ramai boleh _______ kementerian pelancongan tempatan melalui telefon, faks atau e-mel.",
    "o": [
     "dapatan berkenaan...menyoal kepada",
     "maklumat lanjut...berhubung dengan",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Anda boleh membuat panggilan tempatan dan antarabangsa ________ had ke mana-mana negaraterus dari bilik penginapan anda.",
+   "q": "Anda boleh membuat panggilan tempatan dan antarabangsa ________ had ke mana-mana negara terus dari bilik penginapan anda.",
    "o": [
     "tanpa",
     "hanya",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Setiap pelancong yang menyertai kumpulan lawatan syarikat kami mesti ______ semua________peribadi, seperti mencuci dan menyeterika pakaian, menggunakan barangan petik sejuk di dalambilik hotel, membuat panggilan antarabangsa, dan lain-lain.",
+   "q": "Setiap pelancong yang menyertai kumpulan lawatan syarikat kami mesti ______ semua________peribadi, seperti mencuci dan menyeterika pakaian, menggunakan barangan petik sejuk di dalam bilik hotel, membuat panggilan antarabangsa, dan lain-lain.",
    "o": [
     "bertanggung...perbelanjaan",
     "menanggung...belanjaan",
@@ -959,10 +959,10 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "type": "single",
    "q": "Pilih ayat perbualan yang betul.",
    "o": [
-    "Orang awam: Tuan, saya menghilangkan telefon saya semalam.Polis: Di manakah anda menghilangkannya?",
-    "Orang awam: Abang, mana telefon saya?Polis: Mana anda hilang?",
-    "Orang awam: Adik, boleh tahu mana telefon saya?Polis: Di manakah anda sekarang?",
-    "Orang awam: Aduh, telefon saya hilang.Polis: Di mana anda beli?"
+    "Orang awam: Tuan, saya menghilangkan telefon saya semalam. Polis: Di manakah anda menghilangkannya?",
+    "Orang awam: Abang, mana telefon saya? Polis: Mana anda hilang?",
+    "Orang awam: Adik, boleh tahu mana telefon saya? Polis: Di manakah anda sekarang?",
+    "Orang awam: Aduh, telefon saya hilang. Polis: Di mana anda beli?"
    ],
    "a": 0,
    "exp": "✅ (A) 報案者用語禮貌正式（Tuan...），警方詢問失落地點句型正確，符合標準警民對話規範。\n❌ (B) 報案者稱呼警察為 Abang（老哥）過於輕率，且 Mana anda hilang 語法錯誤（變成「你在哪裡失蹤」）。\n❌ (C) 稱呼警方為 Adik（小弟/小妹）不符場合尊卑，且警方反問目前人在哪裡不符尋物邏輯。\n❌ (D) Aduh 為感嘆詞顯得隨便，且警方詢問購買地點與報案失物處理不合邏輯。\n📚 出處：馬來語警民日常情境對話與禮貌用語"
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Pesakit: Saya perlukan ________ doktor dengan segera!Jururawat: Adakah ini kecemasan?Pesakit: Saya mengalami masalah bernafas.",
+   "q": "Pesakit: Saya perlukan ________ doktor dengan segera! Jururawat: Adakah ini kecemasan? Pesakit: Saya mengalami masalah bernafas.",
    "o": [
     "berjumpa",
     "panggilan",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Sekiranya penulis bertolak dari Lapangan Terbang Senai pada jam 11.00 pagi, jam berapakahmereka akan sampai di Kuching?",
+   "q": "Sekiranya penulis bertolak dari Lapangan Terbang Senai pada jam 11.00 pagi, jam berapakah mereka akan sampai di Kuching?",
    "o": [
     "11.25 pagi",
     "12.25 tengah hari",

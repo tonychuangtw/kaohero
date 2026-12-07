@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "為提高運算效能，超純量（superscalar）處理器通常採用亂序（out-of-order）及預測式執行（speculativeexecution）的方式執行指令。然而，當指令發生例外（exception）狀況或遇到中斷（interrupt）時，可能必須刪除某些已預先執行指令的結果，使處理器的狀態倒回某循序指令結束時的狀態，做到 preciseinterrupt。下列超純量處理器中的微架構機制，何者是用於實現 precise interrupt 的必要機制？",
+   "q": "為提高運算效能，超純量（superscalar）處理器通常採用亂序（out-of-order）及預測式執行（speculative execution）的方式執行指令。然而，當指令發生例外（exception）狀況或遇到中斷（interrupt）時，可能必須刪除某些已預先執行指令的結果，使處理器的狀態倒回某循序指令結束時的狀態，做到 precise interrupt。下列超純量處理器中的微架構機制，何者是用於實現 precise interrupt 的必要機制？",
    "o": [
     "instruction dispatcher",
     "reservation window",
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++ 程式碼後，螢幕印出的數字為何？int f(int x){if(x%2==0) return 2*x;return x+1;}int main( ) {cout<< f(f(f(2)+f(3))) <<endl;return 0;}",
+   "q": "執行下列 C++ 程式碼後，螢幕印出的數字為何？int f(int x){if(x%2==0) return 2*x;return x+1;}int main( ) {cout<< f(f(f(2)+f(3))) <<endl; return 0;}",
    "o": [
     "21",
     "24",
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++ 程式碼後，螢幕印出的數字為何？int f(int m){static int n=0;n++;return (m+n);}int main( ) {cout << f(f(f(3))) << endl;return 0;}",
+   "q": "執行下列 C++ 程式碼後，螢幕印出的數字為何？int f(int m){static int n=0;n++;return (m+n);}int main( ) {cout << f(f(f(3))) << endl; return 0;}",
    "o": [
     "7",
     "8",

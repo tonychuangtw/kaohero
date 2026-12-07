@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "關於糞便的潛血試驗，下列何者是利用逆被動紅血球凝集法（reverse passivehemagglutination）？",
+   "q": "關於糞便的潛血試驗，下列何者是利用逆被動紅血球凝集法（reverse passive hemagglutination）？",
    "o": [
     "HemeQuant",
     "HemeSelect",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病因長時間積水，細胞脂質分解而形成假性乳糜性積液（pseudochylouseffusion）？",
+   "q": "下列何種疾病因長時間積水，細胞脂質分解而形成假性乳糜性積液（pseudochylous effusion）？",
    "o": [
     "類風濕性胸膜炎",
     "細菌性肺炎",
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "焦磷酸定序（Pyrosequencing）需四種酵素來完成反應，其順序為：①Luciferase ②DNApolymerase ③Apyrase ④Sulfurylase",
+   "q": "焦磷酸定序（Pyrosequencing）需四種酵素來完成反應，其順序為：①Luciferase ②DNA polymerase ③Apyrase ④Sulfurylase",
    "o": [
     "②④①③",
     "①②④③",
@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "以STR進行刑事鑑定時，如果檢體DNA量過低會影響到：①PCR specificity ②PCRsensitivity ③Positive control ④Negative control",
+   "q": "以STR進行刑事鑑定時，如果檢體DNA量過低會影響到：①PCR specificity ②PCR sensitivity ③Positive control ④Negative control",
    "o": [
     "僅②",
     "僅①③",

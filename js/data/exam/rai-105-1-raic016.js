@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "一個兩級串接放大器電路，其第一級放大器之低 3 分貝頻率（Lower 3 dB Frequency）與高 3 分貝頻率（Upper 3 dB Frequency）分別為 1 kHz 與 1 MHz。電路中第二級放大器之低 3 分貝頻率（Lower 3dB Frequency）與高 3 分貝頻率（Upper 3 dB Frequency）分別為 10 kHz 與 2 MHz。則此放大器之頻寬約為：",
+   "q": "一個兩級串接放大器電路，其第一級放大器之低 3 分貝頻率（Lower 3 dB Frequency）與高 3 分貝頻率（Upper 3 dB Frequency）分別為 1 kHz 與 1 MHz。電路中第二級放大器之低 3 分貝頻率（Lower 3 dB Frequency）與高 3 分貝頻率（Upper 3 dB Frequency）分別為 10 kHz 與 2 MHz。則此放大器之頻寬約為：",
    "o": [
     "990 kHz",
     "999 kHz",

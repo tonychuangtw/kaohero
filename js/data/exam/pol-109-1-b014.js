@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Fire scenes are ＿＿＿ and can change in the blink of an eye. When we focus on a task, the bigpicture at a fire scene can blur.",
+   "q": "Fire scenes are ＿＿＿ and can change in the blink of an eye. When we focus on a task, the big picture at a fire scene can blur.",
    "o": [
     "static",
     "exclusive",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "is a chemical reaction that occurs when heat, oxygen, and a fuel are combined,producing fire.",
+   "q": "is a chemical reaction that occurs when heat, oxygen, and a fuel are combined, producing fire.",
    "o": [
     "Hydration",
     "Thermal burn",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Officials will determine the areas to be ＿＿＿ and escape routes to use for the residents dependingupon the fire’s location, behavior, winds, terrain, etc.",
+   "q": "Officials will determine the areas to be ＿＿＿ and escape routes to use for the residents depending upon the fire’s location, behavior, winds, terrain, etc.",
    "o": [
     "evacuated",
     "dispatching",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "People can help firefighters by keeping roads clear of ＿＿＿ , enabling them to move in and out ofthe area, and thereby doing their job.",
+   "q": "People can help firefighters by keeping roads clear of ＿＿＿ , enabling them to move in and out of the area, and thereby doing their job.",
    "o": [
     "corporation",
     "congestion",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "The department will send a supervisor to visit your ＿＿＿ to ensure that you have taken thenecessary precautions to manage fire hazards within your organization.",
+   "q": "The department will send a supervisor to visit your ＿＿＿ to ensure that you have taken the necessary precautions to manage fire hazards within your organization.",
    "o": [
     "substances",
     "incidents",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "There are many types of fuel, and one of them is solid ＿＿＿ materials that are not metals, includingwood, plastic, trash, cloth, etc.",
+   "q": "There are many types of fuel, and one of them is solid ＿＿＿ materials that are not metals, including wood, plastic, trash, cloth, etc.",
    "o": [
     "flammable",
     "responsible",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "State and federal authorities are struggling to ＿＿＿ the massive blazes, even with firefightingassistance from other countries.",
+   "q": "State and federal authorities are struggling to ＿＿＿ the massive blazes, even with firefighting assistance from other countries.",
    "o": [
     "contain",
     "declare",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "The police have charged at least 5 people with ＿＿＿ starting bushfires, and have taken legal actionagainst 10 people for fire-related offenses.",
+   "q": "The police have charged at least 5 people with ＿＿＿ starting bushfires, and have taken legal action against 10 people for fire-related offenses.",
    "o": [
     "exceptionally",
     "hydraulically",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Protective hoods are ＿＿＿ fabric coverings that protect your ears, neck, and face from exposureto heat, embers, and debris.",
+   "q": "Protective hoods are ＿＿＿ fabric coverings that protect your ears, neck, and face from exposure to heat, embers, and debris.",
    "o": [
     "self-contained",
     "fire-resistant",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Many departments ＿＿＿ each firefighter an individual facepiece that is not shared with otherfirefighters.",
+   "q": "Many departments ＿＿＿ each firefighter an individual facepiece that is not shared with other firefighters.",
    "o": [
     "issue",
     "deliver",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Breathing air that has been heated to flame temperatures normally found during a structure fire canseriously damage the ＿＿＿ .",
+   "q": "Breathing air that has been heated to flame temperatures normally found during a structure fire can seriously damage the ＿＿＿ .",
    "o": [
     "escape route",
     "air cylinder",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "The thermal environment will heat the exterior of the PPE (personal protection equipment) resultingin ＿＿＿ that can cause contact burns.",
+   "q": "The thermal environment will heat the exterior of the PPE (personal protection equipment) resulting in ＿＿＿ that can cause contact burns.",
    "o": [
     "air drop",
     "air pack",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "If ventilation and fire attack are ＿＿＿ , venting over the fire provides the most efficient flow of hotsmoke, fire gases, and air.",
+   "q": "If ventilation and fire attack are ＿＿＿ , venting over the fire provides the most efficient flow of hot smoke, fire gases, and air.",
    "o": [
     "coordinated",
     "compartmentalized",
@@ -849,12 +849,12 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following statements about the stop, drop, and roll technique may the writer agreewith?",
+   "q": "Which of the following statements about the stop, drop, and roll technique may the writer agree with?",
    "o": [
-    "It is a useful technique but younger children may not be able to actually apply it in case ofemergency.",
+    "It is a useful technique but younger children may not be able to actually apply it in case of emergency.",
     "Statistics have shown that this technique may lead to worse burns in a state of extreme panic.",
-    "More research is needed for knowing how we can best perform this technique and whether weshould teach it to children.",
-    "Many people don’t realize that this technique is only effective when the fire starts on one’sclothing."
+    "More research is needed for knowing how we can best perform this technique and whether we should teach it to children.",
+    "Many people don’t realize that this technique is only effective when the fire starts on one’s clothing."
    ],
    "psg": "Stop, drop and roll is a simple fire safety technique taught to children, emergency services personnel and industrial workers as a component of health and safety training. Primarily, it is a method to extinguish a fire on a person’s clothes or hair without, or in addition to, the use of conventional firefighting equipment. In addition to extinguishing the fire, stop, drop and roll is thought to be an effective psychological tool, providing those in a fire situation, particularly children, with a routine that can be focused on in order to avoid panic. The technique of stop, drop and roll works for the following reasons: Stop: Running adds oxygen to the fire, or it can be thought of as fanning the flames. Running does not allow for a “smothering” of the fire. It may also prevent bystanders, who may be willing to provide assistance, from smothering the fire with their jackets or other form of clothing, from dowsing the fire with water, or even using a fire extinguisher they might have available. Drop: By dropping to the prone position (face down) you immediately reduce your body surface area that can receive oxygen. In this position the person should immediately cover their face from the flames to prevent burn injury and the difficult disfiguring effects of burned skin. With the body against the ground, it smothers the fire, by reducing the oxygen that is available for the fire. Further, fire burns upward, and by dropping to the prone position, you retard the fire’s ability to burn upward. Roll: Because a person’s clothing (fuel source) circumferences their entire body, the roll portion of the technique ensures that all clothing that may be on fire is smothered (depriving it from oxygen) against the ground, and not just the front or abdominal surface of the body of the prone position. The person should continue “rolling” back and forth until the fire is fully extinguished. Although stop, drop, and roll is a useful technique, some people are skeptical about its true effectiveness. It’s one thing to be so-called “book-smart” about the dos and don’ts of the stop, drop, and roll technique, but it’s another thing to be able to actually perform the technique when your clothes are on fire. You’re feeling the pain of the burn, and you enter panic mode. After all, we have all seen YouTube videos of adults catching fire, and then start running around and flapping their arms in the panic of their situation. With a real and present risk of a child being involved in some type of fire incident, how do we go about trying to teach young children to effectively perform the stop, drop, and roll technique? They may not even really understand what fire is or the danger it presents. They are likely to panic in fear if they catch fire, and their physical capabilities to extinguish themselves may be limited.",
    "a": 0,

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為哲學認識論（epistemology）所衍生之職能治療核心觀念？①將人視為主動的個體（activebeing） ②職能是方法也是目的 ③人類學習需要經驗、思考、感覺及實做 ④每一個人都有調適的潛能",
+   "q": "下列何者為哲學認識論（epistemology）所衍生之職能治療核心觀念？①將人視為主動的個體（active being） ②職能是方法也是目的 ③人類學習需要經驗、思考、感覺及實做 ④每一個人都有調適的潛能",
    "o": [
     "僅①",
     "僅①②③",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Mosey根據成員的參與度與團體領導者介入程度的不同，提出五種不同型態的發展性團體（developmentalgroup）模式，下列那一種型態的團體對團體領導者的依賴性最少？",
+   "q": "Mosey根據成員的參與度與團體領導者介入程度的不同，提出五種不同型態的發展性團體（developmental group）模式，下列那一種型態的團體對團體領導者的依賴性最少？",
    "o": [
     "合作性團體（cooperative group）",
     "自我中心－合作性團體（egocentric cooperative group）",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "探討療效的研究，有下列幾種研究設計法：①個案控制研究（case-control studies） ②世代研究（cohortstudies） ③系統性回顧隨機控制試驗研究（systematic review of randomized controlled trial studies） ④隨機控制試驗研究（randomized controlled trial studies）。依照實證證據的強度，由強到弱，依序為何？",
+   "q": "探討療效的研究，有下列幾種研究設計法：①個案控制研究（case-control studies） ②世代研究（cohort studies） ③系統性回顧隨機控制試驗研究（systematic review of randomized controlled trial studies） ④隨機控制試驗研究（randomized controlled trial studies）。依照實證證據的強度，由強到弱，依序為何？",
    "o": [
     "④①③②",
     "②①④③",
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列那些參考架構是根基於學習觀點？①認知障礙（cognitive disability） ②生物力學（biomechanics）③行為主義（behaviorism） ④多情境治療（multicontext treatment） ⑤人類表現生態學（ecology ofhuman performance）",
+   "q": "下列那些參考架構是根基於學習觀點？①認知障礙（cognitive disability） ②生物力學（biomechanics）③行為主義（behaviorism） ④多情境治療（multicontext treatment） ⑤人類表現生態學（ecology of human performance）",
    "o": [
     "①③④",
     "②③④",

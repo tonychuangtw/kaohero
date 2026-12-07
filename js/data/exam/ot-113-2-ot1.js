@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "關於泌尿器官的敘述，下列何者正確？①兩個輸尿管開口（uretic orifice）和尿道內口（internalurethral orifice）界定了膀胱三角（trigone of bladder） ②膀胱位於恥骨聯合（pubic symphysis）後方",
+   "q": "關於泌尿器官的敘述，下列何者正確？①兩個輸尿管開口（uretic orifice）和尿道內口（internal urethral orifice）界定了膀胱三角（trigone of bladder） ②膀胱位於恥骨聯合（pubic symphysis）後方",
    "o": [
     "①②皆正確",
     "①②皆錯誤",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Gentile學者在其動作技巧學習的兩階段論（Two-stage model）中認為，在第二階段中對於封閉性技巧（closedskills）的學習應著重下列何者？",
+   "q": "Gentile學者在其動作技巧學習的兩階段論（Two-stage model）中認為，在第二階段中對於封閉性技巧（closed skills）的學習應著重下列何者？",
    "o": [
     "獲得動作的基本概念",
     "建立能達到動作目標的動作策略",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列那項關節動作，與其他三者不屬於同一本體感覺神經肌肉誘發技巧之上肢對角線模組（diagonalpattern）？",
+   "q": "下列那項關節動作，與其他三者不屬於同一本體感覺神經肌肉誘發技巧之上肢對角線模組（diagonal pattern）？",
    "o": [
     "肩關節屈曲",
     "肩關節外轉",
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "創傷性腦傷病患出現行為怪異、有躁動及攻擊傾向，根據瑞秋洛斯阿米哥斯認知功能程度量表（Rancho LosAmigos Levels of Cognitive Functioning），應該歸類為那一分期？",
+   "q": "創傷性腦傷病患出現行為怪異、有躁動及攻擊傾向，根據瑞秋洛斯阿米哥斯認知功能程度量表（Rancho Los Amigos Levels of Cognitive Functioning），應該歸類為那一分期？",
    "o": [
     "III",
     "IV",
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "阮柏氏測試（Romberg test）可藉由比較張眼與閉眼時的表現，分辨因小腦功能不佳與脊髓後柱（posteriorcolumn）損傷所產生的運動失調（ataxia），下列敘述何者正確？",
+   "q": "阮柏氏測試（Romberg test）可藉由比較張眼與閉眼時的表現，分辨因小腦功能不佳與脊髓後柱（posterior column）損傷所產生的運動失調（ataxia），下列敘述何者正確？",
    "o": [
     "脊髓後柱損傷患者，在張眼時比較晃；而小腦損傷患者，在閉眼時比較晃",
     "脊髓後柱損傷患者，在閉眼時比較晃；而小腦損傷患者，在張眼時比較晃",

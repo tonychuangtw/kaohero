@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['aud-107-2-aud2'] = {
    "type": "single",
    "q": "下列那一個中樞聽覺處理異常（CAPD）的聽力學評估結果，最可能懷疑有大腦皮質功能異常？",
    "o": [
-    "雙耳遮蔽級差異（masking level differences, MLDs）測驗顯示雙耳遮蔽解除（binaural release frommasking）消失",
+    "雙耳遮蔽級差異（masking level differences, MLDs）測驗顯示雙耳遮蔽解除（binaural release from masking）消失",
     "時長型態測驗（Duration Pattern Test）得分低",
     "合成語句辨識測驗（Synthetic Sentence Identification, SSI）得分低",
     "雙耳融合測驗（binaural Fusion Test）得分低"
@@ -590,7 +590,7 @@ window.APP_EXAM_PAPERS['aud-107-2-aud2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "根據美國國家標準局（ANSI, 2002）建議，在教室的學習環境，兒童最小信噪比（signal-to-noise ratio,SNR）值至少要有：",
+   "q": "根據美國國家標準局（ANSI, 2002）建議，在教室的學習環境，兒童最小信噪比（signal-to-noise ratio, SNR）值至少要有：",
    "o": [
     "5 dB",
     "10 dB",

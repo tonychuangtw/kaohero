@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "使用 Crane pick elevator 拔牙的基本力學原理是下列何者？①換位 displacement ②槓桿 lever action ③軸向 axialaction",
+   "q": "使用 Crane pick elevator 拔牙的基本力學原理是下列何者？①換位 displacement ②槓桿 lever action ③軸向 axial action",
    "o": [
     "僅①",
     "僅②③",
@@ -302,7 +302,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent4'] = {
    "type": "single",
    "q": "關於植體（implant）與自然齒（nature tooth）周圍之結締組織（connective tissue）的敘述，下列何者正確？",
    "o": [
-    "相較於自然齒，植體周圍之結締組織不易產生細菌引起之發炎破壞（bacterial-induced inflammatorybreakdown）",
+    "相較於自然齒，植體周圍之結締組織不易產生細菌引起之發炎破壞（bacterial-induced inflammatory breakdown）",
     "植體周圍之結締組織相較自然齒而言，有較少的血液循環",
     "自然齒周圍之結締組織連接至富含細胞之牙骨質（cellular cementum）",
     "植體周圍之結締組織纖維垂直於植體表面"
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent4'] = {
    "q": "關於下顎發育異常的敘述，下列何者錯誤？",
    "o": [
     "過深的唇頦皺裂，下唇外翻，上唇位置異常",
-    "患有下顎骨過長（mandibular excess）之病人，常會有第一大臼齒及犬齒均為第三級咬合關係（Class IIIrelationship）",
+    "患有下顎骨過長（mandibular excess）之病人，常會有第一大臼齒及犬齒均為第三級咬合關係（Class III relationship）",
     "頦成形術（genioplasty）可以矯正顏面的不對稱",
     "患有下顎骨過長（mandibular excess）之病人，嚴重時會使嘴唇閉合困難"
    ],
@@ -488,7 +488,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent4'] = {
     "好發 40 歲以下",
     "致病原因為 giant cell granulomatous reaction",
     "常因咀嚼肌痛導致咀嚼功能不良（jaw claudication）症狀而就診",
-    "若病人因急性頭痛，臆斷是顳部動脈炎（temporal arteritis），接下來應抽血檢查紅血球沈降率（erythrocytesedimentation rate）幫助鑑別診斷"
+    "若病人因急性頭痛，臆斷是顳部動脈炎（temporal arteritis），接下來應抽血檢查紅血球沈降率（erythrocyte sedimentation rate）幫助鑑別診斷"
    ],
    "a": 0,
    "exp": "✅ (A) 顳動脈炎幾乎只發生在 50 歲「以上」的族群（平均約 70 歲），50 歲以下極為罕見——把好發年齡寫成 40 歲以下與流行病學完全相反，所以這句錯誤。\n❌ (B) 敘述正確：病理上是巨細胞性肉芽腫性血管炎。\n❌ (C) 敘述正確：咀嚼時因肌肉缺血而疼痛（下顎跛行）是典型症狀。\n❌ (D) 敘述正確：紅血球沉降率大幅升高是重要的診斷線索，且須緊急處理以免失明。\n📚 出處：Okeson, Bell's Oral and Facial Pain, 7th ed.（Temporal arteritis）。"
@@ -740,7 +740,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent4'] = {
     "艾迪生氏病（Addison's disease）",
     "克新氏症候群（Cushing's syndrome）",
     "長期糖尿病（diabetes mellitus）引起的缺血性病變導致腎上腺組織壞死",
-    "長期服用皮質類固醇（corticosteroid）引起的繼發性腎上腺皮質功能不足（secondary adrenocorticalinsufficiency）"
+    "長期服用皮質類固醇（corticosteroid）引起的繼發性腎上腺皮質功能不足（secondary adrenocortical insufficiency）"
    ],
    "a": 3,
    "exp": "✅ (D) 臨床上絕大多數的腎上腺皮質功能不足是「醫源性」的——長期使用類固醇抑制了下視丘與腦下垂體的訊號，腎上腺因而萎縮；這比原發性的自體免疫破壞常見得多。\n❌ (A) 艾迪生氏病屬原發性，發生率遠低於藥物引起的繼發性。\n❌ (B) 克新氏症候群是皮質醇「過多」，方向相反。\n❌ (C) 糖尿病造成的腎上腺缺血壞死極為罕見。\n📚 出處：Little & Falace, Dental Management of the Medically Compromised Patient, 9th ed.。"

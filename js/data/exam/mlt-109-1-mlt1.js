@@ -504,7 +504,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "心肌細胞的絕對不反應期（absolute refractory period）不會出現在穿膜動作電位（transmembrane actionpotential）的第幾期：",
+   "q": "心肌細胞的絕對不反應期（absolute refractory period）不會出現在穿膜動作電位（transmembrane action potential）的第幾期：",
    "o": [
     "1",
     "2",

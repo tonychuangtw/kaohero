@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "治療師先講解枴杖使用方法，以建立中風患者使用枴杖的正確觀念，為之後的步行訓練做準備。根據Fitts andPosner的動作分期學說，患者在學習使用枴杖時，是處於那一個學習階段？",
+   "q": "治療師先講解枴杖使用方法，以建立中風患者使用枴杖的正確觀念，為之後的步行訓練做準備。根據Fitts and Posner的動作分期學說，患者在學習使用枴杖時，是處於那一個學習階段？",
    "o": [
     "認知期",
     "連結期",
@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "訓練一位創傷性腦傷病患步行功能時，採用先練完5回5公尺無障礙平地走路，再練習5回8階樓梯之上下階梯，最後練習5回5公尺平地跨越障礙走路。練習當中，治療師要求病患走固定的步態，並給予病患大量正向回饋。此病患最可能是處於那兩個瑞秋洛斯阿米哥斯認知功能程度量表（Rancho Los Amigos Levels ofCognitive Functioning）等級？",
+   "q": "訓練一位創傷性腦傷病患步行功能時，採用先練完5回5公尺無障礙平地走路，再練習5回8階樓梯之上下階梯，最後練習5回5公尺平地跨越障礙走路。練習當中，治療師要求病患走固定的步態，並給予病患大量正向回饋。此病患最可能是處於那兩個瑞秋洛斯阿米哥斯認知功能程度量表（Rancho Los Amigos Levels of Cognitive Functioning）等級？",
    "o": [
     "IV、V",
     "V、VI",
@@ -862,7 +862,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "有關肢體起始（limb-onset）與延髓起始（bulbar-onset）之肌萎縮性側索硬化症（amyotrophic lateralsclerosis）的比較，下列敘述何者正確？",
+   "q": "有關肢體起始（limb-onset）與延髓起始（bulbar-onset）之肌萎縮性側索硬化症（amyotrophic lateral sclerosis）的比較，下列敘述何者正確？",
    "o": [
     "延髓起始患者早期最常見的症狀為呼吸困難",
     "大部分的患者為肢體起始",

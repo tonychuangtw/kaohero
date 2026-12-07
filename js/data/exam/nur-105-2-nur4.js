@@ -926,7 +926,7 @@ window.APP_EXAM_PAPERS['nur-105-2-nur4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "琪琪，女嬰，新生兒篩檢診斷為葡萄糖－6－磷酸鹽去氫酶缺乏症（Glucose-6-Phosphate DehydrogenaseDeficiency, G-6-PD Deficiency），下列有關此代謝疾病之敘述，何者錯誤？",
+   "q": "琪琪，女嬰，新生兒篩檢診斷為葡萄糖－6－磷酸鹽去氫酶缺乏症（Glucose-6-Phosphate Dehydrogenase Deficiency, G-6-PD Deficiency），下列有關此代謝疾病之敘述，何者錯誤？",
    "o": [
     "此疾病主要由父親傳給小孩，以女嬰居多",
     "易發生溶血性貧血及高膽紅素血症",

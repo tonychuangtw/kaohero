@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "肺高壓患者，在執行運動訓練時，需注意下列那些事項？ ①需避免閉氣用力（Valsalvamaneuver） ②避免手搖車運動（avoid arm ergometry） ③避免進行高強度運動訓練④避免血氧大於90%",
+   "q": "肺高壓患者，在執行運動訓練時，需注意下列那些事項？ ①需避免閉氣用力（Valsalva maneuver） ②避免手搖車運動（avoid arm ergometry） ③避免進行高強度運動訓練④避免血氧大於90%",
    "o": [
     "①②③④",
     "僅①③",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "一位 5 歲腦性麻痺女童的粗大動作功能分類系統（Gross Motor Function ClassificationSystem）為第三級。物理治療師預估她 15 歲時將如何？",
+   "q": "一位 5 歲腦性麻痺女童的粗大動作功能分類系統（Gross Motor Function Classification System）為第三級。物理治療師預估她 15 歲時將如何？",
    "o": [
     "不需任何輔具，能獨立地在有無障礙設施的校園行走",
     "僅穿著矯正鞋，但不需要行走輔具，就可行走在有無障礙設施的百貨公司逛街",

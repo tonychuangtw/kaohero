@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "根據臺灣營養健康變遷調查尿碘分析結果，國人碘營養狀況，下列那個族群低於 WHO（World HealthOrganization）監控標準範圍？",
+   "q": "根據臺灣營養健康變遷調查尿碘分析結果，國人碘營養狀況，下列那個族群低於 WHO（World Health Organization）監控標準範圍？",
    "o": [
     "國小男童",
     "國小女童",

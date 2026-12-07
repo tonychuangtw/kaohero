@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "親水性纖維素基質錠片（matrix tablets）的製備常採用直接打錠方式。當高速旋轉式打錠機（rotary tablettingmachine）的轉速越快，則對此類錠片打錠最常見之影響為何？",
+   "q": "親水性纖維素基質錠片（matrix tablets）的製備常採用直接打錠方式。當高速旋轉式打錠機（rotary tabletting machine）的轉速越快，則對此類錠片打錠最常見之影響為何？",
    "o": [
     "重量偏差度可能越大",
     "錠片的硬度可能增大",

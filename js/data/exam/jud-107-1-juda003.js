@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "I will let you know what our chair says about the project, and in the ＿＿＿ I will ask others fortheir opinions about it as well.",
+   "q": "I will let you know what our chair says about the project, and in the ＿＿＿ I will ask others for their opinions about it as well.",
    "o": [
     "nutshell",
     "moment",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "The United States has returned hundreds of ＿＿＿ artifacts stolen from religious sites fivehundred years ago to the government of India.",
+   "q": "The United States has returned hundreds of ＿＿＿ artifacts stolen from religious sites five hundred years ago to the government of India.",
    "o": [
     "ancient",
     "ambiguous",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "The bank requires a written ＿＿＿ from their clients in order to prevent fraud or update theinformation.",
+   "q": "The bank requires a written ＿＿＿ from their clients in order to prevent fraud or update the information.",
    "o": [
     "audition",
     "admission",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "If you want to travel to an English speaking country, you need to overcome thelanguage ＿＿＿ between you and English speaking people, so that you won’t havecommunication problems.",
+   "q": "If you want to travel to an English speaking country, you need to overcome the language ＿＿＿ between you and English speaking people, so that you won’t have communication problems.",
    "o": [
     "tension",
     "barrier",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Scientists have found evidence that certain birth defects are ＿＿＿ with certain chemicals in ourenvironment. But often the chemical industry refused to accept the connection between theirproducts and birth defects.",
+   "q": "Scientists have found evidence that certain birth defects are ＿＿＿ with certain chemicals in our environment. But often the chemical industry refused to accept the connection between their products and birth defects.",
    "o": [
     "satisfied",
     "aware",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "The number of households relying on various social ＿＿＿ programs to get by has increasedsignificantly since the recent poor economic performance.",
+   "q": "The number of households relying on various social ＿＿＿ programs to get by has increased significantly since the recent poor economic performance.",
    "o": [
     "costume",
     "mischief",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Language ability has traditionally been considered, by language teachers and language testersalike, to ＿＿＿ of four skills.",
+   "q": "Language ability has traditionally been considered, by language teachers and language testers alike, to ＿＿＿ of four skills.",
    "o": [
     "consist",
     "insist",
@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
    "q": "依短文選出第 22 格最適合的答案",
    "o": [
     "Happiness provides an index to our wealth.",
-    "It is easier for a camel to go through the eye of a needle than for the rich to enter the kingdom ofGod.",
+    "It is easier for a camel to go through the eye of a needle than for the rich to enter the kingdom of God.",
     "Such actions imbue us with “self-efficacy.”",
     "Wealth can solve a host of problems."
    ],

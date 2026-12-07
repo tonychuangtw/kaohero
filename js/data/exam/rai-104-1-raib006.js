@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "若微處理器指令集架構可區分為 RISC（Reduced Instruction Set Computer）和 CISC（Complex Instruction SetComputer）兩種，則下列何者是 CISC 架構的微處理器？①ARM ②Intel x86 ③PowerPC ④AMD Opteron",
+   "q": "若微處理器指令集架構可區分為 RISC（Reduced Instruction Set Computer）和 CISC（Complex Instruction Set Computer）兩種，則下列何者是 CISC 架構的微處理器？①ARM ②Intel x86 ③PowerPC ④AMD Opteron",
    "o": [
     "①②③④",
     "①②③",
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列 C++程式的執行結果輸出為何？#include <vector>#include <algorithm>#include <iostream>using namespace std;int main(){vector<int>v(4);vector<int>::iterator it;v[0]=6;v[1]=8;v[2]=4;v[3]=2;sort(v.begin()+1,v.end());cout<<v[0];}",
+   "q": "下列 C++程式的執行結果輸出為何？#include <vector>#include <algorithm>#include <iostream>using namespace std;int main(){vector<int>v(4);vector<int>::iterator it; v[0]=6;v[1]=8;v[2]=4;v[3]=2;sort(v.begin()+1,v.end());cout<<v[0];}",
    "o": [
     "2",
     "4",
@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C++語言撰寫的程式編譯及執行後的輸出為何？#include <iostream>#include <cstdlib>using namespace std;class P {public:P() { cout <<'P'; }};int main() {P *p = (P*)malloc(sizeof(P));free(p);return 0;}",
+   "q": "下列以 C++語言撰寫的程式編譯及執行後的輸出為何？#include <iostream>#include <cstdlib>using namespace std;class P {public:P() { cout <<'P'; }};int main() {P *p = (P*)malloc(sizeof(P)); free(p);return 0;}",
    "o": [
     "Ｐ",
     "空白無輸出",

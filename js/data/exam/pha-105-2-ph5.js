@@ -753,7 +753,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列各項insulin製劑之作用時間，由短到長依序排列為何？①NPH insulin ②insulin glulisine ③insulin glargine ④regularinsulin",
+   "q": "下列各項insulin製劑之作用時間，由短到長依序排列為何？①NPH insulin ②insulin glulisine ③insulin glargine ④regular insulin",
    "o": [
     "④②①③",
     "③①④②",

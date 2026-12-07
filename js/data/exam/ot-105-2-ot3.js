@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "為促進頸髓第六節完全損傷個案獨立進食，下列那些輔具可建議使用？①tenodesis splint ②universal cuff ③longopponens splint ④plate guard",
+   "q": "為促進頸髓第六節完全損傷個案獨立進食，下列那些輔具可建議使用？①tenodesis splint ②universal cuff ③long opponens splint ④plate guard",
    "o": [
     "僅②④",
     "①③④",
@@ -819,7 +819,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot3'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "一個案跌倒造成橈骨頭（radial head）及喙狀突（coronoid process）骨折，且其肘關節內側副韌帶（medial collateralligament）及後外側韌帶（posterolateral ligament）斷裂，其診斷為何？",
+   "q": "一個案跌倒造成橈骨頭（radial head）及喙狀突（coronoid process）骨折，且其肘關節內側副韌帶（medial collateral ligament）及後外側韌帶（posterolateral ligament）斷裂，其診斷為何？",
    "o": [
     "肘隧道症候群（cubital tunnel syndrome）",
     "恐怖三聯症（terrible triad）",

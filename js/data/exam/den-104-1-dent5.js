@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "若全口義齒患者出現廣泛性疼痛或不適，可能原因為何？ ①咬合垂直距離（verticaldimension）過高 ②營養或內分泌問題 ③口腔衛生不良 ④咬合問題",
+   "q": "若全口義齒患者出現廣泛性疼痛或不適，可能原因為何？ ①咬合垂直距離（vertical dimension）過高 ②營養或內分泌問題 ③口腔衛生不良 ④咬合問題",
    "o": [
     "僅①③",
     "僅②③④",
@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent5'] = {
    "o": [
     "U 形腭連接體（U-shaped palatal connector）",
     "單腭帶（single palatal strap）",
-    "前後腭帶聯合連接體（combination of anterior and posterior palatal strap-typeconnector）",
+    "前後腭帶聯合連接體（combination of anterior and posterior palatal strap-type connector）",
     "腭板（palatal plate）"
    ],
    "a": 2,
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Craig認為理想的直接固持體（direct retainer），應該至少有多大的屈伏強度（yieldstrength）？",
+   "q": "Craig認為理想的直接固持體（direct retainer），應該至少有多大的屈伏強度（yield strength）？",
    "o": [
     "600 psi",
     "6000 psi",
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "髁頭作側方運動時，在水平面上，平衡側（balancing side）運動途徑舆矢向面（sagittalplane）形成的角度稱為何者？",
+   "q": "髁頭作側方運動時，在水平面上，平衡側（balancing side）運動途徑舆矢向面（sagittal plane）形成的角度稱為何者？",
    "o": [
     "法蘭克福角（Frankfort angle）",
     "費沙氏角（Fisher angle）",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "製作義齒時，下列何者會影響後牙咬頭的高度？ ①顎關節髁頭的導引（condylarguidance） ②咬合平面 ③史比曲線（curve of Spee） ④咬力的大小 ⑤下顎瞬間側移（immediate side shift）的大小",
+   "q": "製作義齒時，下列何者會影響後牙咬頭的高度？ ①顎關節髁頭的導引（condylar guidance） ②咬合平面 ③史比曲線（curve of Spee） ④咬力的大小 ⑤下顎瞬間側移（immediate side shift）的大小",
    "o": [
     "僅①②④",
     "僅①③④",

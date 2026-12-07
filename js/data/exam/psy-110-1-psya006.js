@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['psy-110-1-psya006'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "根據精神疾病診斷與統計手冊第五版（DSM-5）診斷標準，某個案原被診斷為厭食症（anorexianervosa）–暴食／催吐型，在他的體重上升回一般人的正常水準後，若他的其他症狀均沒有改變，則此時此個案的診斷應為：",
+   "q": "根據精神疾病診斷與統計手冊第五版（DSM-5）診斷標準，某個案原被診斷為厭食症（anorexia nervosa）–暴食／催吐型，在他的體重上升回一般人的正常水準後，若他的其他症狀均沒有改變，則此時此個案的診斷應為：",
    "o": [
     "厭食症",
     "暴食症（bulimia nervosa）",
@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['psy-110-1-psya006'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "在一個針對強迫症（obsessive-compulsive disorder）治療療效進行後設分析的研究中（Rosa-Alcazar et al., 2008），研究者比較暴露及儀式行為防止法（exposure and response prevention,ERP）組與控制組的療效，發現 ERP 對於減少那些強迫症症狀是有效的？",
+   "q": "在一個針對強迫症（obsessive-compulsive disorder）治療療效進行後設分析的研究中（Rosa-Alcazar et al., 2008），研究者比較暴露及儀式行為防止法（exposure and response prevention, ERP）組與控制組的療效，發現 ERP 對於減少那些強迫症症狀是有效的？",
    "o": [
     "僅強迫想法有效",
     "僅強迫行為有效",
@@ -467,8 +467,8 @@ window.APP_EXAM_PAPERS['psy-110-1-psya006'] = {
    "q": "有關「壓力管理（stress management）」訓練的敘述，下列何者最不正確？",
    "o": [
     "要辨認壓力：個案要先學習壓力是一種心理評估歷程，而非固有於事件本身中（inherent in event）",
-    "要指認出壓力的先行物：個案要學習明確辨認（pinpointing）出引發壓力感受（initiate feelingof stress）的情境",
-    "要設定新目標：設定新目標可協助個案去區分那些壓力該逃避、忍受或克服（to be avoided,tolerated, or overcome）",
+    "要指認出壓力的先行物：個案要學習明確辨認（pinpointing）出引發壓力感受（initiate feeling of stress）的情境",
+    "要設定新目標：設定新目標可協助個案去區分那些壓力該逃避、忍受或克服（to be avoided, tolerated, or overcome）",
     "避免負向自我對話：個案要學習直接告訴自己不要有負向自我對話（negative self-talk），而不是去記錄或連結它"
    ],
    "a": 3
@@ -490,7 +490,7 @@ window.APP_EXAM_PAPERS['psy-110-1-psya006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "依據 Taylor（2012）所整理的「因應歷程（coping process）」模式，主要包含①因應作業（copingtask） ②初級評估（primary appraisal） ③因應反應（coping response） ④因應結果（copingoutcome） ⑤社會支持（social support） ⑥次級評估（secondary appraisal）等概念，若將之依時序排列（註[ ]內代表同時），下列何者最為恰當？",
+   "q": "依據 Taylor（2012）所整理的「因應歷程（coping process）」模式，主要包含①因應作業（coping task） ②初級評估（primary appraisal） ③因應反應（coping response） ④因應結果（coping outcome） ⑤社會支持（social support） ⑥次級評估（secondary appraisal）等概念，若將之依時序排列（註[ ]內代表同時），下列何者最為恰當？",
    "o": [
     "②→⑥→[①⑤]→③→④",
     "[②⑥]→[①⑤]→③→④",

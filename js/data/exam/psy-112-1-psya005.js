@@ -32,7 +32,7 @@ window.APP_EXAM_PAPERS['psy-112-1-psya005'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為DSM-5建議之認知障礙症（Major Neurocognitive Disorders, Major NCDs）與輕型認知障礙症（MildNeurocognitive Disorders, Mild NCDs）診斷間的主要區別？",
+   "q": "下列何者為DSM-5建議之認知障礙症（Major Neurocognitive Disorders, Major NCDs）與輕型認知障礙症（Mild Neurocognitive Disorders, Mild NCDs）診斷間的主要區別？",
    "o": [
     "Major NCDs患者具有較廣泛之認知功能受損",
     "Mild NCDs患者基本日常生活功能未受損",
@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['psy-112-1-psya005'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "根據Solanto等人（2007）的研究發現，注意力不足／過動症（attention-deficit/hyperactivity disorder, ADHD）–過動／衝動表現型（predominantly hyperactive/impulsive presentation）相較於ADHD–混合表現型（combinedpresentation）之兒童，有較高的可能在下列那兩項功能上皆出現問題？",
+   "q": "根據Solanto等人（2007）的研究發現，注意力不足／過動症（attention-deficit/hyperactivity disorder, ADHD）–過動／衝動表現型（predominantly hyperactive/impulsive presentation）相較於ADHD–混合表現型（combined presentation）之兒童，有較高的可能在下列那兩項功能上皆出現問題？",
    "o": [
     "持續性注意力、工作記憶",
     "行為抑制、行為持久性（behavioral persistence）",
@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['psy-112-1-psya005'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "問題解決技巧訓練（problem-solving skills training）已被一些研究證實，能有效處理行為規範障礙症（conductdisorder），下列敘述何者正確？",
+   "q": "問題解決技巧訓練（problem-solving skills training）已被一些研究證實，能有效處理行為規範障礙症（conduct disorder），下列敘述何者正確？",
    "o": [
     "屬於案主中心治療中的一種",
     "著重於處理具行為規範障礙問題兒童及青少年在人際互動情境中所產生的認知缺陷與曲解",

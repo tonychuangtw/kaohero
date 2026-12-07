@@ -121,9 +121,9 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "q": "有關跨皮質型失語症（transcortical aphasia）之敘述，下列何者錯誤？",
    "o": [
     "跨皮質混合型失語症（transcortical mixed aphasia）的個案的 Wernicke’s area、Broca’s area 以及弓狀束沒有出現損傷，但是腦部其他區域的連結出現問題，因此又稱為孤立症候群（isolation syndrome）",
-    "常見的病灶發生在環繞外側裂周邊皮質的分水嶺地區（watershed region surrounding the perisylviancortex）",
+    "常見的病灶發生在環繞外側裂周邊皮質的分水嶺地區（watershed region surrounding the perisylvian cortex）",
     "跨皮質型失語症的個案覆誦能力沒有顯著異常",
-    "跨 皮 質 感 覺 型 失 語 症 （ transcortical sensory aphasia ） 又 稱 前 側 孤 立 症 候 群 （ anterior isolationsyndrome）；而跨皮質運動型失語症（transcortical motor aphasia）又稱後側孤立症候群（posteriorisolation syndrome）"
+    "跨 皮 質 感 覺 型 失 語 症 （ transcortical sensory aphasia ） 又 稱 前 側 孤 立 症 候 群 （ anterior isolation syndrome）；而跨皮質運動型失語症（transcortical motor aphasia）又稱後側孤立症候群（posterior isolation syndrome）"
    ],
    "a": 3,
    "exp": "✅ (D) 前後名稱顛倒了。跨皮質運動型屬前側孤立，突出困難是啟動言語。跨皮質感覺型屬後側孤立，突出困難是理解語意。\n❌ (A) 混合型的典型解釋是外側裂周圍語言網路相對保留，但與其他聯合皮質的連結中斷。\n❌ (B) 環繞外側裂語言區的分水嶺梗塞，確實可能造成跨皮質型失語症。\n❌ (C) 與自發表達或理解相比，複誦相對保留是各跨皮質型的共同線索。\n📚 出處：跨皮質型失語症與語言區孤立症候群"
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列那種腦傷閱讀障礙患者，無法由全字直接閱讀，只能利用形音轉換規則（grapheme-phonemeconversion rule）有邊讀邊，以致常將不規則字規則化，例如把 eye 由 唸 成 /i/ 、「 猜 」 唸 成「情」？",
+   "q": "下列那種腦傷閱讀障礙患者，無法由全字直接閱讀，只能利用形音轉換規則（grapheme-phoneme conversion rule）有邊讀邊，以致常將不規則字規則化，例如把 eye 由 唸 成 /i/ 、「 猜 」 唸 成「情」？",
    "o": [
     "音韻型失讀症（phonological dyslexia）",
     "表層失讀症（surface dyslexia）",
@@ -159,11 +159,11 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "關於美國聽語學會溝通功能評估工具（American Speech-Language-Hearing Association FunctionalAssessment of Communication Skills, ASHA FACS）的敘述，下列何者正確？",
+   "q": "關於美國聽語學會溝通功能評估工具（American Speech-Language-Hearing Association Functional Assessment of Communication Skills, ASHA FACS）的敘述，下列何者正確？",
    "o": [
     "採用七點量表來評估各項目的溝通獨立性（communication independence） ，分數越高代表越需要他人的幫忙才能執行該項目",
-    "除了評量個案的溝通獨立性，也會針對個案溝通的質性面向來評分（qualitative dimensions ofcommunication）",
-    "評分內容分為五大領域，分別是社交溝通（social communication），基本需求溝通（communicationof basic need），每日計畫（daily planning） ，閱讀／書寫／數字使用（reading/writing/number concepts） ，以及認知溝通（cognitive communication）",
+    "除了評量個案的溝通獨立性，也會針對個案溝通的質性面向來評分（qualitative dimensions of communication）",
+    "評分內容分為五大領域，分別是社交溝通（social communication），基本需求溝通（communication of basic need），每日計畫（daily planning） ，閱讀／書寫／數字使用（reading/writing/number concepts） ，以及認知溝通（cognitive communication）",
     "「能辨認出熟悉的臉孔／聲音」這項行為被歸類在社交溝通的範圍內"
    ],
    "a": 1,
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列那些失語症測驗可以得到明確的嚴重度分數，因此常被用來量化追蹤病人的恢復狀 況 ？ ①MDTTA（Minnesota Test for Differential Diagnosis of Aphasia） ②BDAE（Boston DiagnosticAphasia Examination） ③WAB（Western Aphasia Battery） ④PICA（Porch Index of CommunicativeAbility）",
+   "q": "下列那些失語症測驗可以得到明確的嚴重度分數，因此常被用來量化追蹤病人的恢復狀 況 ？ ①MDTTA（Minnesota Test for Differential Diagnosis of Aphasia） ②BDAE（Boston Diagnostic Aphasia Examination） ③WAB（Western Aphasia Battery） ④PICA（Porch Index of Communicative Ability）",
    "o": [
     "①②③",
     "②③④",
@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "依據陳先生腦部磁振造影（MRI）影像如下圖所示，下列何者最有可能為簡明失語症測驗（ConciseChinese Aphasia Test, CCAT）各測驗平均得分的評估結果？",
+   "q": "依據陳先生腦部磁振造影（MRI）影像如下圖所示，下列何者最有可能為簡明失語症測驗（Concise Chinese Aphasia Test, CCAT）各測驗平均得分的評估結果？",
    "o": [
     "聽覺理解 10.6，口語敘述 9.7，語詞表達 5.8，複誦句子 10.7 分，平均句長為 9 個字",
     "聽覺理解 5.6，口語敘述 5.2，語詞表達 6.8，複誦句子 4.8 分，平均句長為 8 個字",
@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "type": "single",
    "q": "有關言語失用症（apraxia of speech），下列敘述何者正確？",
    "o": [
-    "主要病灶位置為左腦，有可能為布洛卡區（Broca’s area） 、島腦（insula） 、輔助運動區（supplementarymotor area）等",
+    "主要病灶位置為左腦，有可能為布洛卡區（Broca’s area） 、島腦（insula） 、輔助運動區（supplementary motor area）等",
     "兒童發展性言語失用症為後天腦神經受損引起",
     "下運動神經元損傷，可能造成言語失用症",
     "言語失用症為動作系統中（motor system）最高階的動作計畫（motor planning）障礙所致"
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列那些治療方式不適合使用於痙攣型吶語症的個案？①effort closure technique ②breathy onset ③collageninjection into vocal fold ④glottal attack ⑤relaxation exercise ⑥stretching exercise",
+   "q": "下列那些治療方式不適合使用於痙攣型吶語症的個案？①effort closure technique ②breathy onset ③collagen injection into vocal fold ④glottal attack ⑤relaxation exercise ⑥stretching exercise",
    "o": [
     "②④⑥",
     "①③④",

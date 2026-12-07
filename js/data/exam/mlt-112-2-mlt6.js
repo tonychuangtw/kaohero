@@ -978,7 +978,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "某病人之組織檢體培養在攝氏25度，觀察到具有約3～6 μm大小之桶狀關節孢子（barrel-shapedarthroconidia），孢子間有所謂的clear cell，此病人最可能罹患下列那種疾病？",
+   "q": "某病人之組織檢體培養在攝氏25度，觀察到具有約3～6 μm大小之桶狀關節孢子（barrel-shaped arthroconidia），孢子間有所謂的clear cell，此病人最可能罹患下列那種疾病？",
    "o": [
     "芽生黴菌症（Blastomycosis）",
     "球孢子菌症（Coccidioidomycosis）",
@@ -1048,7 +1048,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "冷增菌法（cold enrichment）常用來提高下列那兩種細菌之分離率？①Listeria monocytogenes ②Vibrioparahaemolyticus ③Campylobacter jejuni ④Yersinia enterocolitica",
+   "q": "冷增菌法（cold enrichment）常用來提高下列那兩種細菌之分離率？①Listeria monocytogenes ②Vibrio parahaemolyticus ③Campylobacter jejuni ④Yersinia enterocolitica",
    "o": [
     "①②",
     "②③",

@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "依發生阻生齒機率由高而低排列，下列順序何者正確？①maxillary canine ②mandibular premolar ③maxillarypremolar ④second molars ⑤maxillary and mandibular 3rd molars",
+   "q": "依發生阻生齒機率由高而低排列，下列順序何者正確？①maxillary canine ②mandibular premolar ③maxillary premolar ④second molars ⑤maxillary and mandibular 3rd molars",
    "o": [
     "⑤②③①④",
     "⑤①③②④",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "有關多顆牙拔牙順序，下列何者較恰當？①mandibular canine ②maxillary canine ③mandibular posteriorteeth ④maxillary posterior teeth ⑤mandibular anterior teeth，leaving the canine ⑥maxillary anterior teeth，leaving the canine",
+   "q": "有關多顆牙拔牙順序，下列何者較恰當？①mandibular canine ②maxillary canine ③mandibular posterior teeth ④maxillary posterior teeth ⑤mandibular anterior teeth，leaving the canine ⑥maxillary anterior teeth，leaving the canine",
    "o": [
     "③④①②⑤⑥",
     "④③②①⑥⑤",
@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent4'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "進行唇繫帶切除手術（labial frenectomy）時，下列何種術式不是以繼生性上皮形成（secondaryepithelialization）的方式癒合？",
+   "q": "進行唇繫帶切除手術（labial frenectomy）時，下列何種術式不是以繼生性上皮形成（secondary epithelialization）的方式癒合？",
    "o": [
     "simple excision technique",
     "Z-plasty technique",

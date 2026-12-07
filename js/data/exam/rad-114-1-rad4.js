@@ -49,9 +49,9 @@ window.APP_EXAM_PAPERS['rad-114-1-rad4'] = {
    "type": "single",
    "q": "關於評估尾骨（coccyx）時放射攝影方法的敘述，下列何者正確？",
    "o": [
-    "angle CR（central ray）10° caudad. direct CR 2 inches（5 cm）superior to symphysispubis.",
+    "angle CR（central ray）10° caudad. direct CR 2 inches（5 cm）superior to symphysis pubis.",
     "angle CR（central ray）15° caudad. direct CR to symphysis pubis.",
-    "angle CR（central ray）10° cephalad. direct CR 2 inches（5 cm）superior to symphysispubis.",
+    "angle CR（central ray）10° cephalad. direct CR 2 inches（5 cm）superior to symphysis pubis.",
     "angle CR（central ray）15° cephalad. direct CR to symphysis pubis."
    ],
    "a": 0,
@@ -893,7 +893,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "腎臟超音波掃描，發現多處的腎盞（calyxes）呈現高回音性病灶併有後方回音陰影（posterioracoustic shadows）如下圖，最有可能的診斷為何？",
+   "q": "腎臟超音波掃描，發現多處的腎盞（calyxes）呈現高回音性病灶併有後方回音陰影（posterior acoustic shadows）如下圖，最有可能的診斷為何？",
    "o": [
     "鹿角結石 （staghorn stone）",
     "腎臟血管肌肉脂肪瘤（renal angiomyolipoma）",

@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "壞死處為無定形的粒狀碎屑（amorphous granular debris），周圍有一圈肉芽腫發炎（granulomatousinflammation）是形容下列何種壞死？",
+   "q": "壞死處為無定形的粒狀碎屑（amorphous granular debris），周圍有一圈肉芽腫發炎（granulomatous inflammation）是形容下列何種壞死？",
    "o": [
     "凝固性壞死",
     "液化性壞死",

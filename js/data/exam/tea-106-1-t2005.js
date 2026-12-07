@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['tea-106-1-t2005'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "林老師帶領幼兒完全依照食譜烘烤餅乾，並引導討論，讓他們說出烤餅乾時觀察到的事情。以卡蜜(C. Kamii)對知識的觀點，下列敘述何者屬於邏輯─數學知識(logicalmathematical knowledge)？",
+   "q": "林老師帶領幼兒完全依照食譜烘烤餅乾，並引導討論，讓他們說出烤餅乾時觀察到的事情。以卡蜜(C. Kamii)對知識的觀點，下列敘述何者屬於邏輯─數學知識(logical mathematical knowledge)？",
    "o": [
     "麵糰烤得愈久，顏色愈深",
     "廚房阿姨示範如何揉麵糰",

@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Some young people learn to be more ＿＿＿ and responsible after they go to college and live away fromhome.",
+   "q": "Some young people learn to be more ＿＿＿ and responsible after they go to college and live away from home.",
    "o": [
     "fearful",
     "independent",
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "If you think that skiing is so easy, ＿＿＿ you should go to Switzerland and try to ski on one of themountains there.",
+   "q": "If you think that skiing is so easy, ＿＿＿ you should go to Switzerland and try to ski on one of the mountains there.",
    "o": [
     "then",
     "but",

@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "汞齊合金（amalgam alloy）中那一種金屬容易被水氣、唾液汚染，引起汞齊產生延緩膨脹（delayexpansion）？",
+   "q": "汞齊合金（amalgam alloy）中那一種金屬容易被水氣、唾液汚染，引起汞齊產生延緩膨脹（delay expansion）？",
    "o": [
     "銀",
     "鋅",
@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "當眼睛直視牙齒太久，視覺可能會發生顏色疲勞（color fatigue），以致對於黃－橙色（yellow-orangeshades）較不敏感，此時要如何才能快速恢復正常？",
+   "q": "當眼睛直視牙齒太久，視覺可能會發生顏色疲勞（color fatigue），以致對於黃－橙色（yellow-orange shades）較不敏感，此時要如何才能快速恢復正常？",
    "o": [
     "看紅色的物體或背景",
     "看綠色的物體或背景",

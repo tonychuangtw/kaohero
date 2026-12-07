@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "執行以下的 C 程式，結果為下列何者？#include <stdio.h>int main() {int data[]= {10, 20, 30, 40};int *ptr = data;printf(\"%d:%d-\", data[0], *ptr);ptr++;printf(\"%d:%d\", data[0], *ptr);}",
+   "q": "執行以下的 C 程式，結果為下列何者？#include <stdio.h>int main() {int data[]= {10, 20, 30, 40};int *ptr = data;printf(\"%d:%d-\", data[0], *ptr); ptr++;printf(\"%d:%d\", data[0], *ptr);}",
    "o": [
     "10:10-10:10",
     "10:10-10:11",
@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行以下的 C 程式，並輸入“aabbccd”，程式的輸出為何？#include <stdio.h>int main() {char token;int n=0;for (token=getchar(); token!='d'; token=getchar()){if (token=='a' || token == 'b')continue;n++;}printf(\"%d\", n);}",
+   "q": "執行以下的 C 程式，並輸入“aabbccd”，程式的輸出為何？#include <stdio.h>int main() {char token;int n=0;for (token=getchar(); token!='d'; token=getchar()){if (token=='a' || token == 'b') continue;n++;}printf(\"%d\", n);}",
    "o": [
     "2",
     "4",
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列所定義之 C 語言的字串變數 s,char s[] = \"Computer\", *p;for (p = s; *p; p++)--*p;puts(s);經過上述處理後將輸出何者？",
+   "q": "下列所定義之 C 語言的字串變數 s,char s[] = \"Computer\", *p; for (p = s; *p; p++)--*p;puts(s);經過上述處理後將輸出何者？",
    "o": [
     "Computer",
     "retupmoc",

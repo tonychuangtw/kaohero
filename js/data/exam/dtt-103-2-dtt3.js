@@ -908,7 +908,7 @@ window.APP_EXAM_PAPERS['dtt-103-2-dtt3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "有關活動局部義齒之環周牙鉤（circumferential clasp）的固位臂（retentive arm）和拮抗臂（reciprocalarm）的比較，下列敘述何者錯誤？",
+   "q": "有關活動局部義齒之環周牙鉤（circumferential clasp）的固位臂（retentive arm）和拮抗臂（reciprocal arm）的比較，下列敘述何者錯誤？",
    "o": [
     "固位臂的寬度（width）會漸細（taper），而拮抗臂不會",
     "固位臂的末端三分之二會進入固位倒凹（retentive undercut），而拮抗臂不會進入固位倒凹",

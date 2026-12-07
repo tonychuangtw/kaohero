@@ -459,7 +459,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The runner is very ＿＿＿ after running a non-stop 50 kilometers marathon that was held in the mountainousarea.",
+   "q": "The runner is very ＿＿＿ after running a non-stop 50 kilometers marathon that was held in the mountainous area.",
    "o": [
     "worry",
     "weary",
@@ -473,7 +473,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Pope Benedict XVI’s resignation ＿＿＿ the world’s attention, and rightly. It is the first papal resignation innearly six centuries.",
+   "q": "Pope Benedict XVI’s resignation ＿＿＿ the world’s attention, and rightly. It is the first papal resignation in nearly six centuries.",
    "o": [
     "adopted",
     "captured",

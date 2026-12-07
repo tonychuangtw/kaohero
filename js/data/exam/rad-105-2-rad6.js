@@ -296,7 +296,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "心肌灌注掃描的心臟下壁衰減假影可用下列那些方式來改善或辨別？①掃描時將雙手放下 ②改以俯臥的姿勢（proneposition）進行掃描 ③以⁹⁹ᵐTc標記的藥物來取代²⁰¹Tl ④採用門控（gated）的方式收取影像，分析其心壁增厚（wall-thickening）之情形",
+   "q": "心肌灌注掃描的心臟下壁衰減假影可用下列那些方式來改善或辨別？①掃描時將雙手放下 ②改以俯臥的姿勢（prone position）進行掃描 ③以⁹⁹ᵐTc標記的藥物來取代²⁰¹Tl ④採用門控（gated）的方式收取影像，分析其心壁增厚（wall-thickening）之情形",
    "o": [
     "①②③",
     "②③④",
@@ -659,7 +659,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "在進行核醫食道通過時間（esophageal transit time）檢查或胃食道逆流掃描後，可以在隔天加照一組胸部延遲影像（delayedimages），其目的為何？",
+   "q": "在進行核醫食道通過時間（esophageal transit time）檢查或胃食道逆流掃描後，可以在隔天加照一組胸部延遲影像（delayed images），其目的為何？",
    "o": [
     "評估食道痙癴現像（esophageal spasm）",
     "觀察是否有肺部（或氣管）吸入情形（pulmonary aspiration）",

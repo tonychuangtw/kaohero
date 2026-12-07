@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "對安格氏二級咬合異常，且上顎牙齒前突的患者，下列那些是其在青少年期接受矯正治療（adolescenttreatment）可使用的方法？①面罩（face mask） ②頭帽（headgear）牽引 ③上顎所有牙齒裝上矯正托架（bracket）或帶環（band），合併裝上矯正弧線",
+   "q": "對安格氏二級咬合異常，且上顎牙齒前突的患者，下列那些是其在青少年期接受矯正治療（adolescent treatment）可使用的方法？①面罩（face mask） ②頭帽（headgear）牽引 ③上顎所有牙齒裝上矯正托架（bracket）或帶環（band），合併裝上矯正弧線",
    "o": [
     "僅①②",
     "僅①③",

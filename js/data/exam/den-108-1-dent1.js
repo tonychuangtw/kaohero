@@ -786,7 +786,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent1'] = {
    "q": "有關齒槽骨（alveolar bone）的敘述，下列何者錯誤？",
    "o": [
     "類骨質（osteoids）的主要成分是膠原蛋白（collagen）、醣蛋白（glycoprotein）及蛋白多醣（proteoglycans）",
-    "造骨細胞（osteoblasts）與骨細胞（osteocytes）在小管（canaliculi）內以細胞質突網（network ofcytoplasmic projections）相連接",
+    "造骨細胞（osteoblasts）與骨細胞（osteocytes）在小管（canaliculi）內以細胞質突網（network of cytoplasmic projections）相連接",
     "新形成的骨與被吸收的骨之間是以休止線（resting lines）分開",
     "骨的吸收主要由噬骨細胞（osteoclasts）執行，但也可由單核球（monocytes）及造骨細胞（osteoblasts）來執行"
    ],
@@ -969,7 +969,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Hexokinase（EC.2.7.1.1）參與糖解反應（glycolysis），主要是催化glucose與ATP反應來產生glucose-6-phosphate和ADP。根據國際純化學暨應用化學學會（International Union of Pure and Applied Chemistry,IUPAC）對酶的分類，其反應歸類為下列何者？",
+   "q": "Hexokinase（EC.2.7.1.1）參與糖解反應（glycolysis），主要是催化glucose與ATP反應來產生glucose-6-phosphate和ADP。根據國際純化學暨應用化學學會（International Union of Pure and Applied Chemistry, IUPAC）對酶的分類，其反應歸類為下列何者？",
    "o": [
     "oxidoreductases",
     "lyases",

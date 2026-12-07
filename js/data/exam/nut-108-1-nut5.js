@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['nut-108-1-nut5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "在營養諮詢的過程中，病患的眼睛一直注視著牆壁上的掛畫，此為非語言行為（nonverbalbehavior）的何種類型？",
+   "q": "在營養諮詢的過程中，病患的眼睛一直注視著牆壁上的掛畫，此為非語言行為（nonverbal behavior）的何種類型？",
    "o": [
     "生物力學（biomechanics）",
     "動作學（kinesics）",

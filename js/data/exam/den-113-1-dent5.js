@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病可能與唾液分泌過多（hypersalivation）具有相關性？①帕金森氏症（Parkinson’sdisease） ②腦性麻痺（cerebral palsy） ③糖尿病（diabetes mellitis） ④類風濕關節炎（rheumatoid arthritis）",
+   "q": "下列何種疾病可能與唾液分泌過多（hypersalivation）具有相關性？①帕金森氏症（Parkinson’s disease） ②腦性麻痺（cerebral palsy） ③糖尿病（diabetes mellitis） ④類風濕關節炎（rheumatoid arthritis）",
    "o": [
     "①②",
     "③④",
@@ -119,7 +119,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent5'] = {
    "type": "single",
    "q": "針對全口義齒的舌側咬合（lingualized articulation），下列敘述何者錯誤？",
    "o": [
-    "咬合接觸區是在上顎腭側咬頭（palatal cusp）及下顎中心窩（central fossae）和頰側構造（buccalanatomy）",
+    "咬合接觸區是在上顎腭側咬頭（palatal cusp）及下顎中心窩（central fossae）和頰側構造（buccal anatomy）",
     "上下顎的頰側咬頭（buccal cusp）在咬合與側方運動時都無接觸",
     "舌側咬合（lingualized articulation）的美觀效果通常被認為比平坦咬合面（flat occlusal surface）佳",
     "應遵循中立區（neutral zone）的概念，將下顎牙齒排成符合史比曲線（curve of Spee）與魏爾生曲線（curve of Wilson）的補償曲線（compensating curve）"
@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent5'] = {
    "q": "全口義齒製作時，關於咬合垂直距離（vertical dimension of occlusion）的敘述，下列何者最不適當？",
    "o": [
     "拔牙前的咬合垂直距離為最值得信賴的參考數據",
-    "當下顎處於生理性靜止位置（physiological rest position）時，上、下顎的牙齒或蠟堤（occlusalrim）間應有一定的空間",
+    "當下顎處於生理性靜止位置（physiological rest position）時，上、下顎的牙齒或蠟堤（occlusal rim）間應有一定的空間",
     "可藉由判斷整體的臉部美觀支撐來決定咬合垂直距離",
     "藉由發音測試（phonetic tests），可用來評估適當的咬合垂直距離"
    ],
@@ -189,10 +189,10 @@ window.APP_EXAM_PAPERS['den-113-1-dent5'] = {
    "type": "single",
    "q": "全口活動義齒採用30度牙排成Angle's class Ⅰ咬合關係時，下列敘述何者最不適當？",
    "o": [
-    "下顎向右突出時，咬合器門齒導柱離開門齒導引檯超過3mm，需檢查下顎左側頰咬頭之舌斜面（lingualincline of buccal cusp）",
+    "下顎向右突出時，咬合器門齒導柱離開門齒導引檯超過3mm，需檢查下顎左側頰咬頭之舌斜面（lingual incline of buccal cusp）",
     "下顎向左突出時，咬合器門齒導柱離開門齒導引檯約1.5mm，兩側後牙皆有接觸為可接受的平衡式咬合（balanced occlusion）",
-    "下顎向右突出時第一大臼齒有工作側干擾，應先修磨右側上顎第一大臼齒的頰咬頭之腭斜面（palatalincline of buccal cusp）",
-    "下顎向左突出時有平衡側干擾，應修磨左側上顎第一大臼齒的頰咬頭之腭斜面（palatal incline ofbuccal cusp）"
+    "下顎向右突出時第一大臼齒有工作側干擾，應先修磨右側上顎第一大臼齒的頰咬頭之腭斜面（palatal incline of buccal cusp）",
+    "下顎向左突出時有平衡側干擾，應修磨左側上顎第一大臼齒的頰咬頭之腭斜面（palatal incline of buccal cusp）"
    ],
    "a": 3,
    "exp": "✅ (D) 下顎向左突出時，左側是「工作側」、右側才是平衡側；把左側說成有平衡側干擾，前提就自相矛盾，所以這個處置最不適當。\n❌ (A) 下顎向右時左側為平衡側，檢查下顎左側頰咬頭的舌斜面（LL）是正確的方向。\n❌ (B) 離開量約 1.5 mm 且兩側都有接觸，符合可接受的平衡咬合。\n❌ (C) 工作側干擾依 BULL 法則修磨上顎頰咬頭的腭斜面（BU），做法正確。\n📚 出處：Zarb-Bolender, Prosthodontic Treatment for Edentulous Patients, 13th ed.（Occlusal equilibration：BULL rule）。"
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "可撤式局部義齒設計時，間接固位（indirect retention）的考量，下列敘述何者正確？①Kennedy classIV的義齒設計無需考慮間接固位 ②設計時間接固位體（indirect retainer）應儘可能遠離可撤式局部義齒做旋轉運動時的支點線（fulcrum line） ③特別是在缺牙區較長的情況下，Kennedy class IV的義齒設計應被視為Kennedy class I反向可撤式局部義齒 ④Kennedy class II的義齒設計必須考慮 I 和 III類設計的特徵",
+   "q": "可撤式局部義齒設計時，間接固位（indirect retention）的考量，下列敘述何者正確？①Kennedy class IV的義齒設計無需考慮間接固位 ②設計時間接固位體（indirect retainer）應儘可能遠離可撤式局部義齒做旋轉運動時的支點線（fulcrum line） ③特別是在缺牙區較長的情況下，Kennedy class IV的義齒設計應被視為Kennedy class I反向可撤式局部義齒 ④Kennedy class II的義齒設計必須考慮 I 和 III類設計的特徵",
    "o": [
     "①②③④",
     "僅①③",
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "製作可撤式局部義齒金屬支架（metal framework）主模型時，下列那一部位最需要做外形封凹（shapedblockout）？",
+   "q": "製作可撤式局部義齒金屬支架（metal framework）主模型時，下列那一部位最需要做外形封凹（shaped blockout）？",
    "o": [
     "小連接體（minor connector）所覆蓋之深層鄰接空間",
     "堅硬的連接體所要跨越過的組織倒凹（tissue undercut）",
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "關於顳顎關節（temporomandibular joint）韌帶的敘述，下列何者正確？①顳顎韌帶（temporomandibularligaments）限制髁突與關節盤的分離 ②顳顎韌帶限制下顎旋轉 ③莖突下顎韌帶（stylomandibularligaments）限制下顎往前運動 ④莖突下顎韌帶限制下顎的邊緣運動",
+   "q": "關於顳顎關節（temporomandibular joint）韌帶的敘述，下列何者正確？①顳顎韌帶（temporomandibular ligaments）限制髁突與關節盤的分離 ②顳顎韌帶限制下顎旋轉 ③莖突下顎韌帶（stylomandibular ligaments）限制下顎往前運動 ④莖突下顎韌帶限制下顎的邊緣運動",
    "o": [
     "①②",
     "②③",
@@ -865,7 +865,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent5'] = {
     "應盡可能用力地將下顎後推，方能取得正確的位置",
     "使用bimanual manipulation technique時，大拇指應施力向下，其他四指應稍微向上施力，將關節髁及關節盤推向關節窩的位置",
     "使用single-handed technique時，手指應施力朝上，使用此法較難確保關節髁位於正確的位置",
-    "當CR與最大咬頭嵌合（MI）位置不一致時，可先使用anterior deprogramming devices來處理（例如Luciajig）"
+    "當CR與最大咬頭嵌合（MI）位置不一致時，可先使用anterior deprogramming devices來處理（例如Lucia jig）"
    ],
    "a": 0,
    "exp": "✅ (A) 用力把下顎往後推是取中心關係最典型的錯誤——強迫後推會引發肌肉的保護性收縮、也把髁頭壓向後上方的關節盤後組織（該處富含神經血管），取到的位置既不生理也會造成疼痛，所以這句錯誤。\n❌ (B) 敘述正確：雙手法以拇指下壓頦部、其餘四指上托下顎緣，把髁頭導向前上方的關節窩位置。\n❌ (C) 敘述正確：單手法施力方向朝上，但穩定度不如雙手法，較難確保髁頭到位。\n❌ (D) 敘述正確：先以前牙去程式化裝置解除肌肉記憶，再取紀錄會更可靠。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion, 8th ed.（Bimanual manipulation）。"
@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent5'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列黏合劑何者適用於瓷鑲面（ceramic veneer）？①強化氧化鋅丁香油酚（reinforced ZOE） ②樹脂離子體（resin ionomer） ③黏著樹脂（adhesive resin） ④自酸蝕黏著樹脂（self-etch adhesiveresin）",
+   "q": "下列黏合劑何者適用於瓷鑲面（ceramic veneer）？①強化氧化鋅丁香油酚（reinforced ZOE） ②樹脂離子體（resin ionomer） ③黏著樹脂（adhesive resin） ④自酸蝕黏著樹脂（self-etch adhesive resin）",
    "o": [
     "①②",
     "②③",
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "使用前置位咬合板（anterior position splint）治療可復性關節盤移位（disc displacement withreduction），若造成後牙開咬，下列何種解釋被認為是最可能的原因？",
+   "q": "使用前置位咬合板（anterior position splint）治療可復性關節盤移位（disc displacement with reduction），若造成後牙開咬，下列何種解釋被認為是最可能的原因？",
    "o": [
     "配戴前置位咬合板的時間不夠長所致",
     "上外翼肌（superior lateral pterygoid muscle）纖維化肌短縮（myofibrotic contracture）",

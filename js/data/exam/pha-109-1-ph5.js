@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可用於治療不適當的抗利尿激素分泌症候群（syndrome of inappropriate secretion of antidiuretichormone, SIADH）所導致的低血鈉症？①desmopressin ②demeclocycline ③furosemide ④tolvaptan",
+   "q": "下列何者可用於治療不適當的抗利尿激素分泌症候群（syndrome of inappropriate secretion of antidiuretic hormone, SIADH）所導致的低血鈉症？①desmopressin ②demeclocycline ③furosemide ④tolvaptan",
    "o": [
     "①②③",
     "①②④",

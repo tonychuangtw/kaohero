@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是胎兒酒精譜系障礙（fetal alcohol spectrum disorders）患者的臉部區分特徵（discriminatingfeatures）？",
+   "q": "下列何者不是胎兒酒精譜系障礙（fetal alcohol spectrum disorders）患者的臉部區分特徵（discriminating features）？",
    "o": [
     "中臉部較平（flat midface）",
     "鼻子較短（short nose）",

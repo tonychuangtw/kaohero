@@ -185,7 +185,7 @@ window.APP_EXAM_PAPERS['vet-109-1-vet1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "吞噬細胞在接觸首次入侵的細菌病原時，藉由下列何種機制協同補體執行吞噬作用？①由吞噬細胞上patternrecognition receptors辨認該病原 ②藉由補體活化傳統路徑 ③藉由補體活化替代路徑 ④藉由mannose-binding lectin pathway",
+   "q": "吞噬細胞在接觸首次入侵的細菌病原時，藉由下列何種機制協同補體執行吞噬作用？①由吞噬細胞上pattern recognition receptors辨認該病原 ②藉由補體活化傳統路徑 ③藉由補體活化替代路徑 ④藉由mannose-binding lectin pathway",
    "o": [
     "①③④",
     "僅①②",
@@ -885,7 +885,7 @@ window.APP_EXAM_PAPERS['vet-109-1-vet1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "有關transmissible venereal tumor之敘述，何者正確？①腫瘤細胞以組織細胞為表現型（histiocyticimmunophenotype cells） ②腫瘤細胞的染色體為78個 ③腫瘤細胞的染色體平均為59個 ④屬於圓形細胞瘤",
+   "q": "有關transmissible venereal tumor之敘述，何者正確？①腫瘤細胞以組織細胞為表現型（histiocytic immunophenotype cells） ②腫瘤細胞的染色體為78個 ③腫瘤細胞的染色體平均為59個 ④屬於圓形細胞瘤",
    "o": [
     "僅①③",
     "僅②④",

@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "依據本國「身心障礙者權益保障法」訂定的「身心障礙者職務再設計實施方式及補助準則」第 3 條，職務再設計的服務項目可分為改善職場工作環境、工作設備、工作條件、提供就業所需之輔具及調整工作方法之措施。針對這些服務項目所提供的建議，可能與促進性溝通策略（facilitative communicationstrategies）有關。下列那一項職務再設計不屬於促進性溝通策略的運用？",
+   "q": "依據本國「身心障礙者權益保障法」訂定的「身心障礙者職務再設計實施方式及補助準則」第 3 條，職務再設計的服務項目可分為改善職場工作環境、工作設備、工作條件、提供就業所需之輔具及調整工作方法之措施。針對這些服務項目所提供的建議，可能與促進性溝通策略（facilitative communication strategies）有關。下列那一項職務再設計不屬於促進性溝通策略的運用？",
    "o": [
     "開會前先閱讀書面資料，了解開會討論的議題",
     "請主要工作夥伴簡化工作流程中的常用語",
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列那些項目檢查會出現的眼振（nystagmus），一般視為正常的反應？①視動眼振（optokineticnystagmus, OKN）②搖頭後眼振（post-head-shake nystagmus） ③姿勢變換引發眼振（positional testinduced nystagmus） ④溫差測試（caloric test） ⑤終點眼振（end-point nystagmus）",
+   "q": "下列那些項目檢查會出現的眼振（nystagmus），一般視為正常的反應？①視動眼振（optokinetic nystagmus, OKN）②搖頭後眼振（post-head-shake nystagmus） ③姿勢變換引發眼振（positional test induced nystagmus） ④溫差測試（caloric test） ⑤終點眼振（end-point nystagmus）",
    "o": [
     "②③④",
     "②④⑤",

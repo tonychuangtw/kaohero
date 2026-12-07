@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['phs-113-1-phs006'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "壓力因應的功能可分為「情緒焦點因應（emotion focused coping）」與「問題焦點因應（problemfocused coping）」兩種，下列何者非屬情緒焦點因應策略？",
+   "q": "壓力因應的功能可分為「情緒焦點因應（emotion focused coping）」與「問題焦點因應（problem focused coping）」兩種，下列何者非屬情緒焦點因應策略？",
    "o": [
     "透過運動或聽音樂改變不愉快的感受",
     "以不同觀點或想法重新詮釋所經歷到的壓力情境",

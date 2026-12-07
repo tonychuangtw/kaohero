@@ -88,7 +88,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "使用一柵比為10：1的平行光柵（parallel grid），已知SID為100 cm，若所搭配使用的影像接受器（imagereceptor）尺寸水平方向長度為36 cm，則在影像接受器水平方向上產生光柵截止（grid cutoff）距離共有多少公分？",
+   "q": "使用一柵比為10：1的平行光柵（parallel grid），已知SID為100 cm，若所搭配使用的影像接受器（image receptor）尺寸水平方向長度為36 cm，則在影像接受器水平方向上產生光柵截止（grid cutoff）距離共有多少公分？",
    "o": [
     "8",
     "10",
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "在影像矩陣（matrix）取樣中，最小可辨別頻率（discernible frequency）應小於或等於多少Nyquistfrequency（cycles / pixel）？",
+   "q": "在影像矩陣（matrix）取樣中，最小可辨別頻率（discernible frequency）應小於或等於多少Nyquist frequency（cycles / pixel）？",
    "o": [
     "0.5",
     "1",

@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psyb001'] = {
    "o": [
     "人們可以控制自己的表現或看法，逐漸形成內隱態度（implicit attitudes）",
     "制約（conditioning）可以形成以情感為基礎的態度",
-    "「計畫行為理論（theory of planned behavior）」認為，態度可提取性（attitudeaccessibility）可預測人們的行為意圖",
+    "「計畫行為理論（theory of planned behavior）」認為，態度可提取性（attitude accessibility）可預測人們的行為意圖",
     "「態度免疫（attitude inoculation）」是指，因為對態度對象抱持強烈價值觀，以致難以透過說服而改變態度"
    ],
    "a": 1,
@@ -562,7 +562,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psyb001'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "在態度與態度改變的理論中，有所謂的「雙歷程模式」（Dual Process Model）。以下四個理論：①認知失調理論（Cognitive Dissonance Model） ②深思可能性模式（Elaboration LikelihoodModel） ③自我知覺理論（Self-perception Theory） ④系統—法則模式（Systematic-heuristic Model），何者被視為雙歷程模式？",
+   "q": "在態度與態度改變的理論中，有所謂的「雙歷程模式」（Dual Process Model）。以下四個理論：①認知失調理論（Cognitive Dissonance Model） ②深思可能性模式（Elaboration Likelihood Model） ③自我知覺理論（Self-perception Theory） ④系統—法則模式（Systematic-heuristic Model），何者被視為雙歷程模式？",
    "o": [
     "①②③④",
     "僅②④",

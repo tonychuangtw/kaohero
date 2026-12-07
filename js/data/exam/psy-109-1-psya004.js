@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psya004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下 列 何 者 不 屬 於 一 般 性 格 和 社 會 心 理 觀 點 解 釋 犯 罪 行 為 （ General Personality and SocialPsychological Perspective on Criminal Conduct, GPSPP）所認為的三類直接導致犯罪的因子（causalfactors）？",
+   "q": "下 列 何 者 不 屬 於 一 般 性 格 和 社 會 心 理 觀 點 解 釋 犯 罪 行 為 （ General Personality and Social Psychological Perspective on Criminal Conduct, GPSPP）所認為的三類直接導致犯罪的因子（causal factors）？",
    "o": [
     "犯罪當下之立即情境（immediate situation），如：高風險情境",
     "早年生命經驗的問題（early childhood experiences），如：家暴",
@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psya004'] = {
    "o": [
     "研究指出，青少年酒精成癮問題受到同儕飲酒行為的影響，若同儕中飲酒的人數越多，青少年飲酒問題會更嚴重",
     "個體的基因和環境因素都會影響成癮行為，不因是那一種成癮性物質而有所改變",
-    "亞洲人相對較少出現酒精成癮問題，主要是因為體內含有較大量的酒精去氫酶（alcoholdehydrogenases）",
+    "亞洲人相對較少出現酒精成癮問題，主要是因為體內含有較大量的酒精去氫酶（alcohol dehydrogenases）",
     "研究發現，尼古丁（nicotine）能促使多巴胺在突觸末梢的釋放，對此機制較敏感的個體將更有機會成為吸菸的癮君子"
    ],
    "a": 2
@@ -476,8 +476,8 @@ window.APP_EXAM_PAPERS['psy-109-1-psya004'] = {
    "type": "single",
    "q": "根據 DSM-5，下列有關 B 群（B cluster）人格障礙症的敘述，何者錯誤？",
    "o": [
-    "自戀型人格障礙症（narcissistic personality disorder）與做作型人格障礙症（histrionic personalitydisorder）會過於需要他人的注意",
-    "反社會型人格障礙症（antisocial personality disorder）與邊緣型人格障礙症（borderline personalitydisorder）經常與物質關聯障礙症（substance-related disorders）共病",
+    "自戀型人格障礙症（narcissistic personality disorder）與做作型人格障礙症（histrionic personality disorder）會過於需要他人的注意",
+    "反社會型人格障礙症（antisocial personality disorder）與邊緣型人格障礙症（borderline personality disorder）經常與物質關聯障礙症（substance-related disorders）共病",
     "在 B 群人格障礙症中，只有做作型人格障礙症是女性多於男性，其它都是男女比例相當",
     "在 B 群人格障礙症中，邊緣型人格障礙症是臨床族群中最常見的人格障礙症"
    ],

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "After several decades caught in scientific backwaters, gene therapy has entered a golden age, asscientists have recently _____ its components and applications.",
+   "q": "After several decades caught in scientific backwaters, gene therapy has entered a golden age, as scientists have recently _____ its components and applications.",
    "o": [
     "mastered",
     "restored",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "A recent large-scale study _____ that those with higher body fat levels tend to show differences inbrain structure.",
+   "q": "A recent large-scale study _____ that those with higher body fat levels tend to show differences in brain structure.",
    "o": [
     "confirms",
     "connects",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "The landline still _____ in communications, but with online calling services and virtual phonenumbers, its slow death is all but certain.",
+   "q": "The landline still _____ in communications, but with online calling services and virtual phone numbers, its slow death is all but certain.",
    "o": [
     "costs a lot",
     "makes a call",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Long ago I learned that, as a waiter in private clubs, I could _____ economic flux by the tips peoplegave.",
+   "q": "Long ago I learned that, as a waiter in private clubs, I could _____ economic flux by the tips people gave.",
    "o": [
     "gulp",
     "grind",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "The government _____ many doctors to move from the cities to the rural areas by paying them bettersalaries.",
+   "q": "The government _____ many doctors to move from the cities to the rural areas by paying them better salaries.",
    "o": [
     "deterred",
     "dissuaded",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Many candidates believe that the public is so _____ that they can win numerous votes by makingempty campaign promises.",
+   "q": "Many candidates believe that the public is so _____ that they can win numerous votes by making empty campaign promises.",
    "o": [
     "colossal",
     "elusive",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "An _____ is a mutation, or genetic change, that helps an organism, such as a plant or animal, survivein its environment.",
+   "q": "An _____ is a mutation, or genetic change, that helps an organism, such as a plant or animal, survive in its environment.",
    "o": [
     "adaptation",
     "asylum",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "If you _____ the latter with the earlier edition, you will find that many parts in this book have beenrewritten.",
+   "q": "If you _____ the latter with the earlier edition, you will find that many parts in this book have been rewritten.",
    "o": [
     "collate",
     "coincide",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Powerful search engines, such as Google and Yahoo, can assist users to expeditiously_____, find andutilize online resources.",
+   "q": "Powerful search engines, such as Google and Yahoo, can assist users to expeditiously_____, find and utilize online resources.",
    "o": [
     "navigate",
     "sustain",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Most of the American poet Emily Dickinson’s writing was published _____ because she was shy anddidn’t seek public attention during her lifetime.",
+   "q": "Most of the American poet Emily Dickinson’s writing was published _____ because she was shy and didn’t seek public attention during her lifetime.",
    "o": [
     "animatedly",
     "bewilderingly",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Technology may facilitate the police to file investigative reports as long as the essential elements toproducing a valid document are not _____.",
+   "q": "Technology may facilitate the police to file investigative reports as long as the essential elements to producing a valid document are not _____.",
    "o": [
     "compromised",
     "created",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, what is the major feature of online communication that attracts someonewith poor social skills to choose to present an “online self”?",
+   "q": "According to the passage, what is the major feature of online communication that attracts someone with poor social skills to choose to present an “online self”?",
    "o": [
     "Its immediacy.",
     "Its convenience.",
@@ -555,10 +555,10 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "type": "single",
    "q": "Which of the following statements can be inferred from the passage?",
    "o": [
-    "Greater use of online communication is associated with declines in communication with the sizeof social circles.",
+    "Greater use of online communication is associated with declines in communication with the size of social circles.",
     "Health is likely to be more negatively affected if people are passively engaging in social media.",
-    "The biggest challenge for people poor at social skills is to start online conversations to presentthemselves.",
-    "Online communication may reduce the difficulty experienced by those deficient in social skillsduring face-to-face interaction."
+    "The biggest challenge for people poor at social skills is to start online conversations to present themselves.",
+    "Online communication may reduce the difficulty experienced by those deficient in social skills during face-to-face interaction."
    ],
    "psg": "Technological advancements offer a number of novel ways to communicate with others such as online chat, instant messaging, email, text messages, and social network sites, above and beyond existing channels of communication such as face-to-face contact, phone calls, and conventional mail. Given the plethora of social communication channels available, people often need to choose one channel over the others to communicate with others. A recent poll conducted by the Swedish furniture giant IKEA shows that 68% of the 12,000 respondents in 12 big cities around the world prefer communicating with other people online. The question is, why do some people prefer online communication over face-to-face interaction when communicating with their friends? Among a number of factors such as the content of the communication, the nature of the relationships involved, and geographic distances, individual differences, like social skills, have also been identified to be associated with preference for online communication. Social skills can be defined as one’s ability to interact with others in an appropriate way, and to offer complex, strategic self-presentations in response to a wide variety of verbal and nonverbal cues and social contexts. Since one major difference between online communication and face-to-face interaction lies in the diminished nonverbal cues, individuals with poor social skills may thus be attracted to online communication. With diminished nonverbal cues, online social communication is possibly much simpler and easier for them to handle. In addition, given the relative anonymity provided by online communication, individuals with poor social skills may have an opportunity to develop and present “online selves” that replace their real selves. This means online communication may also increase individuals’ ability to edit their social behavior and present themselves selectively before real or imagined friends.",
    "a": 3,
@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following can best explain why certain people lacking social skills favor onlinecommunication?",
+   "q": "Which of the following can best explain why certain people lacking social skills favor online communication?",
    "o": [
     "They do not need to deal with cues like facial expressions or body language.",
     "They could enhance their social skills via both verbal and non-verbal expressions.",

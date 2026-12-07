@@ -311,7 +311,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "肺炎併肋膜腔積液，檢驗室告知肋膜腔積液有革蘭氏陽性的柳葉刀狀雙球菌 （gram-positivelancet-shaped diplococci），接下來該如何處置？",
+   "q": "肺炎併肋膜腔積液，檢驗室告知肋膜腔積液有革蘭氏陽性的柳葉刀狀雙球菌 （gram-positive lancet-shaped diplococci），接下來該如何處置？",
    "o": [
     "症狀治療為主、給予退燒藥",
     "馬上使用口服抗生素治療",
@@ -808,7 +808,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "CPAP 呼吸器，可用來治療阻塞型睡眠呼吸中止症候群（obstructive sleep apneasyndrome）和預防上氣道阻塞，其是利用何種機制？",
+   "q": "CPAP 呼吸器，可用來治療阻塞型睡眠呼吸中止症候群（obstructive sleep apnea syndrome）和預防上氣道阻塞，其是利用何種機制？",
    "o": [
     "增加上呼吸道水腫",
     "增加快速動眼睡眠期睡眠",
@@ -925,7 +925,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
     "是中樞性睡眠呼吸中止症（central sleep apnea syndromes）的一種",
     "可發生在心臟衰竭（heart failure）的病人身上",
     "可發生在腦中風（stroke）的病人身上",
-    "不會與阻塞性睡眠呼吸中止（obstructive sleep apnea）同時發生在心臟衰竭（heartfailure）的病人身上"
+    "不會與阻塞性睡眠呼吸中止（obstructive sleep apnea）同時發生在心臟衰竭（heart failure）的病人身上"
    ],
    "a": 3,
    "exp": "✅ (D) 心衰竭病人可同時有通氣控制不穩及咽部易塌陷，同一晚能記錄到陳施氏呼吸與阻塞型事件。\n❌ (A) 睡眠時的陳施氏呼吸伴中樞性呼吸中止，屬中樞型睡眠呼吸障礙。\n❌ (B) 心衰竭是此種週期性呼吸的典型相關疾病。\n❌ (C) 腦中風後也可能出現呼吸漸強、漸弱與暫停的週期。\n📚 出處：陳施氏呼吸的相關疾病與中樞型、阻塞型事件共存"
@@ -937,9 +937,9 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
    "q": "下列關於 congenital hypoventilation 敘述，何者錯誤？",
    "o": [
     "多有明顯的家族史",
-    "成人發作的 congenital hypoventilation 多為 PHOX2B gene 25 polyalanine repeatmutation",
+    "成人發作的 congenital hypoventilation 多為 PHOX2B gene 25 polyalanine repeat mutation",
     "主要病徵為睡眠時產生 hypoventilation",
-    "治療方法為睡眠時經由 face mask 或 tracheostomy，給予 positive airway pressureventilation"
+    "治療方法為睡眠時經由 face mask 或 tracheostomy，給予 positive airway pressure ventilation"
    ],
    "a": 0,
    "exp": "✅ (A) 先天性中樞低通氣症候群常由新生的 PHOX2B 致病變異引起，因此許多病人沒有明顯家族史。\n❌ (B) 較短的多聚丙胺酸擴增，如 20/25 基因型，可見於遲發或成年才辨識的病例。\n❌ (C) 睡眠時自主呼吸驅動不足最典型，可導致二氧化碳滯留。\n❌ (D) 可經面罩或氣切提供具備用呼吸頻率的正壓通氣，以維持換氣。\n📚 出處：PHOX2B 相關先天性中樞低通氣症候群的遺傳與通氣支持"

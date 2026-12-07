@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "臨床流行病學用於解釋診斷測試（diagnostic）與黃金標準（gold standard）的機會表（contingencytable）如下圖，下列敘述何者錯誤？",
+   "q": "臨床流行病學用於解釋診斷測試（diagnostic）與黃金標準（gold standard）的機會表（contingency table）如下圖，下列敘述何者錯誤？",
    "o": [
     "B區域表示虛正反應（false positive）",
     "D區域表示實負反應（true negative）",
@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "角質細胞（keratinocyte）於下列那一層開始出現電子緻密透明角質體（electron-dense keratohyalinbodies）？",
+   "q": "角質細胞（keratinocyte）於下列那一層開始出現電子緻密透明角質體（electron-dense keratohyalin bodies）？",
    "o": [
     "基底層（stratum basale）",
     "棘細胞層（stratum spinosum）",
@@ -954,7 +954,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent3'] = {
     "根據Lindhe等學者（1982）提出的臨界探測深度（critical probing depth）理論，臼齒區域的初期牙周探測深度（initial probing depth）大於6 mm，翻瓣手術的效果才會優於非手術治療",
     "非手術治療後，牙周探測深度仍大於4 mm且有探測出血（bleeding on probing）的齒位，建議手術治療",
     "牙齒的動搖度及牙根的長度為手術治療的評估因子之一",
-    "當殘餘囊袋合併有骨內缺損（intrabony defects）時，乳頭保存翻瓣手術（papilla preservationflap）的效果會優於傳統翻瓣手術（modified Widman flap）"
+    "當殘餘囊袋合併有骨內缺損（intrabony defects）時，乳頭保存翻瓣手術（papilla preservation flap）的效果會優於傳統翻瓣手術（modified Widman flap）"
    ],
    "a": 0,
    "exp": "✅ (A) Lindhe 等人的臨界探測深度指的是：探測深度超過約 2.9 mm 時刮治才開始有淨增益，超過約 4.2 mm 時翻瓣手術的效果才開始優於非手術治療；把門檻寫成 6 mm 與原始研究的數值不符，所以這句錯誤。\n❌ (B) 敘述正確：非手術治療後仍有 ≥4～5 mm 囊袋且探測出血者，是手術的常見適應症。\n❌ (C) 敘述正確：牙齒動搖度與牙根長度（支持比）都是決定是否手術與能否保留的因子。\n❌ (D) 敘述正確：乳頭保存翻瓣在骨內缺損的病例可獲得較好的軟組織覆蓋與再生結果。\n📚 出處：Lindhe et al.（1982）；Newman and Carranza's Clinical Periodontology, 13th ed.（Critical probing depth）。"

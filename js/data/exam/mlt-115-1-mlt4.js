@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列那種疾病腦脊髓液會出現寡株（oligoclonal）γ球蛋白？①多發性硬化症（multiple sclerosis） ②神經性梅毒皮膚感覺異常（neurosyphilis-paresthesia） ③慢性結核菌及黴菌性腦膜炎（chronicmycobacterial and fungal meningitis） ④大腦梗塞（cerebral infarction） ⑤重症肌無力（myasthenia gravis）",
+   "q": "下列那種疾病腦脊髓液會出現寡株（oligoclonal）γ球蛋白？①多發性硬化症（multiple sclerosis） ②神經性梅毒皮膚感覺異常（neurosyphilis-paresthesia） ③慢性結核菌及黴菌性腦膜炎（chronic mycobacterial and fungal meningitis） ④大腦梗塞（cerebral infarction） ⑤重症肌無力（myasthenia gravis）",
    "o": [
     "①②⑤",
     "僅③④",
@@ -628,7 +628,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt4'] = {
     "巨細胞病毒在免疫不全的病人中可能造成致死性的神經系統感染",
     "麻疹病毒在免疫不全的病人可造成巨細胞肺炎（giant cell syncytial pneumonia）",
     "BK 病毒在免疫不全的病人中可造成視網膜炎（retinitis）",
-    "JC 病毒在免疫不全的病人中可造成進行性多病灶腦白質病（progressive multifocalleukoencephalopathy）"
+    "JC 病毒在免疫不全的病人中可造成進行性多病灶腦白質病（progressive multifocal leukoencephalopathy）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：BK 病毒在免疫不全病人主要引起出血性膀胱炎及輸尿管狹窄，造成視網膜炎的是巨細胞病毒，故配對錯誤。\n❌ (A) CMV 可致免疫不全者視網膜炎、腦炎等致死性中樞神經感染，正確。\n❌ (B) 麻疹病毒在免疫不全者可造成巨細胞肺炎（Hecht giant cell pneumonia），正確。\n❌ (D) JC 病毒再活化造成進行性多病灶腦白質病（PML），正確。\n📚 出處：Murray Medical Microbiology 疱疹病毒、多瘤病毒及麻疹病毒章節。"

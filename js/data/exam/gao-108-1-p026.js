@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p026'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "假設有一個程序（process）僅能使用三個實體記憶體分頁框（physical memory page frames），且該程序的分頁 1、分頁 2、分頁 3 已依序載入主記憶體中。考慮該程序的記憶體分頁使用順序如下：分頁 1、分頁 2、分頁 3、分頁 4、分頁 1、分頁 2、分頁 3、分頁 4、分頁 1，若採用先進先出分頁替換演算法（first-in,first-out page replacement algorithm），則產生分頁錯誤（page faults）的次數為何？",
+   "q": "假設有一個程序（process）僅能使用三個實體記憶體分頁框（physical memory page frames），且該程序的分頁 1、分頁 2、分頁 3 已依序載入主記憶體中。考慮該程序的記憶體分頁使用順序如下：分頁 1、分頁 2、分頁 3、分頁 4、分頁 1、分頁 2、分頁 3、分頁 4、分頁 1，若採用先進先出分頁替換演算法（first-in, first-out page replacement algorithm），則產生分頁錯誤（page faults）的次數為何？",
    "o": [
     "0",
     "3",

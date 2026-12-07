@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "關於「國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability and Health,ICF）」之敘述，下列何者正確？",
+   "q": "關於「國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability and Health, ICF）」之敘述，下列何者正確？",
    "o": [
     "ICF是一個醫療模式",
     "ICF視個人的健康功能為疾病與環境因素交互作用之結果",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "根據職能調適理論（Theory of Occupational Adaptation），調適性反應行為（adaptive responsebehaviors）分為三種：穩定的（hyperstable）、變化的（hypermobile）與混合的（blended），下列有關這三種反應的敘述何者正確？",
+   "q": "根據職能調適理論（Theory of Occupational Adaptation），調適性反應行為（adaptive response behaviors）分為三種：穩定的（hyperstable）、變化的（hypermobile）與混合的（blended），下列有關這三種反應的敘述何者正確？",
    "o": [
     "穩定的反應行為即為最有效率的調適行為",
     "變化的反應行為有利於個案因應不同的職能挑戰",
@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "依據目的性關係模式（intentional relationship model, IRM），下列何者屬於同理模式（empathizingmode）？",
+   "q": "依據目的性關係模式（intentional relationship model, IRM），下列何者屬於同理模式（empathizing mode）？",
    "o": [
     "確保個案的權利",
     "期待個案主動參與治療",
@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "策略計畫是整體策略管理過程中的重要元素，其步驟包括：①environmental analysis ②identification ofstrategies for goal achievement ③creation of possible strategic scenario ④prioritization of strategicgoals ⑤review of mission and vision ⑥plan evaluation，其正確執行的先後順序為下列何者？",
+   "q": "策略計畫是整體策略管理過程中的重要元素，其步驟包括：①environmental analysis ②identification of strategies for goal achievement ③creation of possible strategic scenario ④prioritization of strategic goals ⑤review of mission and vision ⑥plan evaluation，其正確執行的先後順序為下列何者？",
    "o": [
     "⑤→①→③→④→②→⑥",
     "①→②→⑤→④→③→⑥",

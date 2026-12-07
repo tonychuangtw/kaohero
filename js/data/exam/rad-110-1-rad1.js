@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "如果一位成年人的有效腎血漿流量（effective renal plasma flow, ERPF）是630 mL/min，人體對胺馬尿酸（p-aminohippuric acid, PAH）測出的平均血漿清除率（clearance）是0.9，則此人實際腎血漿流量（actual renalplasma flow）應為多少mL/min ？",
+   "q": "如果一位成年人的有效腎血漿流量（effective renal plasma flow, ERPF）是630 mL/min，人體對胺馬尿酸（p-aminohippuric acid, PAH）測出的平均血漿清除率（clearance）是0.9，則此人實際腎血漿流量（actual renal plasma flow）應為多少mL/min ？",
    "o": [
     "567",
     "778",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "刷狀緣（brush border）是判斷組織屬於近曲小管（proximal convoluted tubule）或遠曲小管（distal convolutedtubule）的快速方法，其主要由下列何者組成？",
+   "q": "刷狀緣（brush border）是判斷組織屬於近曲小管（proximal convoluted tubule）或遠曲小管（distal convoluted tubule）的快速方法，其主要由下列何者組成？",
    "o": [
     "纖維素（cellulose）",
     "鞭毛（flagella）",

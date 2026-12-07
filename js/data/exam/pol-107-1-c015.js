@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c015'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Since prosecutors failed to prove that the defendants had committed the crimes they were charged with, theywere found “ ＿＿＿ ”of all charges.",
+   "q": "Since prosecutors failed to prove that the defendants had committed the crimes they were charged with, they were found “ ＿＿＿ ”of all charges.",
    "o": [
     "not guilty",
     "no intension",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c015'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Ignoring typhoon alarm, the captain made the determination to go ahead with the route as planned, unfortunately,the vessel ＿＿＿ during the crossing and he and 10 other people perished.",
+   "q": "Ignoring typhoon alarm, the captain made the determination to go ahead with the route as planned, unfortunately, the vessel ＿＿＿ during the crossing and he and 10 other people perished.",
    "o": [
     "capsized",
     "experienced",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c015'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "The ferry sent a distress call from its location about 20 kilometers offshore, notifying the authorities that the shipwas ＿＿＿ badly to one side and taking on water.",
+   "q": "The ferry sent a distress call from its location about 20 kilometers offshore, notifying the authorities that the ship was ＿＿＿ badly to one side and taking on water.",
    "o": [
     "listing",
     "standing",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "This vessel was seriously damaged in the course of an ordinary ＿＿＿ for which the defendant’s ship wasresponsible.",
+   "q": "This vessel was seriously damaged in the course of an ordinary ＿＿＿ for which the defendant’s ship was responsible.",
    "o": [
     "voyage",
     "visage",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A new radar ＿＿＿ system which monitors Taiwan’s northern territory waters was commissioned lastDecember.",
+   "q": "A new radar ＿＿＿ system which monitors Taiwan’s northern territory waters was commissioned last December.",
    "o": [
     "corporation",
     "supervision",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "This device was a high-end maritime receiver that is capable of picking up ship transmissions whilecontinuously ＿＿＿ a preset frequency range.",
+   "q": "This device was a high-end maritime receiver that is capable of picking up ship transmissions while continuously ＿＿＿ a preset frequency range.",
    "o": [
     "scanning",
     "contaminating",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Tear gas and expandable baton are ＿＿＿ weapons of Taiwan Coast Guard boarding team in law enforcementoperations.",
+   "q": "Tear gas and expandable baton are ＿＿＿ weapons of Taiwan Coast Guard boarding team in law enforcement operations.",
    "o": [
     "non-lethal",
     "low firepower",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "During investigation and surveillance, seasoned detectives usually have their own To-Do List, including (1) toobtain any documentary evidence, (2) to check the criminal histories or (3) to link ＿＿＿ to other crimes bymodus operandi analysis.",
+   "q": "During investigation and surveillance, seasoned detectives usually have their own To-Do List, including (1) to obtain any documentary evidence, (2) to check the criminal histories or (3) to link ＿＿＿ to other crimes by modus operandi analysis.",
    "o": [
     "suspects",
     "netizens",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "The Coast Guard has the authority to ＿＿＿ recreational and uninspected passenger vessels from crossing abar in rough conditions by regulations.",
+   "q": "The Coast Guard has the authority to ＿＿＿ recreational and uninspected passenger vessels from crossing a bar in rough conditions by regulations.",
    "o": [
     "restrict",
     "pretend",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "On the bridge the watch officer and ＿＿＿ personnel should work as a team to ensure safe navigationespecially in narrow channel.",
+   "q": "On the bridge the watch officer and ＿＿＿ personnel should work as a team to ensure safe navigation especially in narrow channel.",
    "o": [
     "lookout",
     "time-out",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Large marine protected areas (MPAs) closed to fishing are one component of the solution to the problemof ＿＿＿ . MPAs can preserve biodiversity and promote recovery of many species.",
+   "q": "Large marine protected areas (MPAs) closed to fishing are one component of the solution to the problem of ＿＿＿ . MPAs can preserve biodiversity and promote recovery of many species.",
    "o": [
     "overfishing",
     "stock-fishing",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "manipulation of a vessel is defined as operation which disregards the safety or rights of others orendangers the person or property of others.",
+   "q": "manipulation of a vessel is defined as operation which disregards the safety or rights of others or endangers the person or property of others.",
    "o": [
     "Careful",
     "Reckless",

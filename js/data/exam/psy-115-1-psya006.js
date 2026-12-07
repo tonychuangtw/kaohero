@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psya006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "使用包含暴露（exposure）之認知行為治療來治療強迫症（obsessive-compulsive disorder,OCD）的臨床心理師，對於強迫症之心理病理核心觀點較可能包含下列何者？①因為小時候的排便訓練過早或過於嚴格，形成肛門滯留人格（anal retentiveness） ②對條件刺激（conditionedstimulus）形成過度的焦慮反應 ③學會用某些行為來減少過度的焦慮反應 ④對於強迫意念（obsession）之出現有過強的責任感或罪惡感，覺得自己不該讓這種想法發生 ⑤有失功能的恐懼網絡（fear network） ⑥幼時對於過於嚴厲、甚至是有不當教養行為的教養者（如父母），產生高度攻擊性，但無法外化而形成不恰當的防衛機轉",
+   "q": "使用包含暴露（exposure）之認知行為治療來治療強迫症（obsessive-compulsive disorder, OCD）的臨床心理師，對於強迫症之心理病理核心觀點較可能包含下列何者？①因為小時候的排便訓練過早或過於嚴格，形成肛門滯留人格（anal retentiveness） ②對條件刺激（conditioned stimulus）形成過度的焦慮反應 ③學會用某些行為來減少過度的焦慮反應 ④對於強迫意念（obsession）之出現有過強的責任感或罪惡感，覺得自己不該讓這種想法發生 ⑤有失功能的恐懼網絡（fear network） ⑥幼時對於過於嚴厲、甚至是有不當教養行為的教養者（如父母），產生高度攻擊性，但無法外化而形成不恰當的防衛機轉",
    "o": [
     "①②⑤⑥",
     "①③④⑥",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psya006'] = {
    "q": "關於心理神經免疫學中，良好的心理社會因素對免疫功能有利的研究結果，下列敘述何者錯誤？",
    "o": [
     "樂觀與良好的因應策略與自然殺手細胞的細胞毒殺能力（natural killer cell cytotoxicity）較低有關（Segerstrom et al., 1998）",
-    "老年人的研究發現，放鬆訓練組在介入後，其自然殺手細胞活性明顯高於介入前（Kiecolt-Glaseret al., 1985）",
+    "老年人的研究發現，放鬆訓練組在介入後，其自然殺手細胞活性明顯高於介入前（Kiecolt-Glaser et al., 1985）",
     "低個人控制感（personal control）、覺得自己無法因應壓力事件的人，其循環系統中的 B 細胞（circulating B cells）濃度較低（Zautra et al., 1989）",
     "悲觀與逃避因應策略與 T 細胞數量（T cells counts）較少有關（Segerstrom et al., 1998）"
    ],

@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['psy-106-1-psya002'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "為 評 估 個 案 精 神 症 狀 的 嚴 重 程 度 ， DSM-5 設 計 可 供 臨 床 工 作 者 使 用 的 評 估 量 表 （ Clinician-RatedDimensions of Psychosis Symptom Severity），關於此量表的敘述，下列何者錯誤？",
+   "q": "為 評 估 個 案 精 神 症 狀 的 嚴 重 程 度 ， DSM-5 設 計 可 供 臨 床 工 作 者 使 用 的 評 估 量 表 （ Clinician-Rated Dimensions of Psychosis Symptom Severity），關於此量表的敘述，下列何者錯誤？",
    "o": [
     "共評估 8 項主要的精神症狀",
     "評估的期間為過去 7 天內",
@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['psy-106-1-psya002'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "依據 Price 等人（2009）的研究，身體症狀（somatic symptom）所涉及的大腦病變區域為①anterior cingulatecortex ②parietal lobes ③occipital lobes ④anterior insula",
+   "q": "依據 Price 等人（2009）的研究，身體症狀（somatic symptom）所涉及的大腦病變區域為①anterior cingulate cortex ②parietal lobes ③occipital lobes ④anterior insula",
    "o": [
     "①②",
     "②③",

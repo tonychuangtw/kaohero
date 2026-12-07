@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "操作物件時，可以平穩且順利地使用手與手腕動作。此定義最符合下列那一種表現技巧（performanceskills）？",
+   "q": "操作物件時，可以平穩且順利地使用手與手腕動作。此定義最符合下列那一種表現技巧（performance skills）？",
    "o": [
     "流暢（flows）",
     "抬起（lifts）",
@@ -866,7 +866,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot6'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "根據Kaplan & Sadok（2003）對於防衛機轉的分類，下列何者不屬於自戀型防衛機轉（narcissisticdefenses）？",
+   "q": "根據Kaplan & Sadok（2003）對於防衛機轉的分類，下列何者不屬於自戀型防衛機轉（narcissistic defenses）？",
    "o": [
     "否認（denial）",
     "扭曲（distortion）",

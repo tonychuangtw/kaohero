@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b022'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "我國為了履行聯合國保障婦女人權的精神，立法通過消除對婦女一切形式歧視公約施行法（Convention onthe Elimination of all Form of Discrimination against Women，簡稱 CEDAW 施行法），該法從何時開始施行？",
+   "q": "我國為了履行聯合國保障婦女人權的精神，立法通過消除對婦女一切形式歧視公約施行法（Convention on the Elimination of all Form of Discrimination against Women，簡稱 CEDAW 施行法），該法從何時開始施行？",
    "o": [
     "民國 99 年 1 月 1 日",
     "民國 100 年 1 月 1 日",

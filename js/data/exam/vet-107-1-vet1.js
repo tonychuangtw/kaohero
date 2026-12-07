@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列有關豬桑葚心病的描述，何者正確？①因維生素D中毒 ②屬於食因性微血管病（dietarymicroangiopathy） ③心肌出血及壞死 ④小動脈血管壁可見類纖維素變性",
+   "q": "下列有關豬桑葚心病的描述，何者正確？①因維生素D中毒 ②屬於食因性微血管病（dietary microangiopathy） ③心肌出血及壞死 ④小動脈血管壁可見類纖維素變性",
    "o": [
     "①②③",
     "①②④",

@@ -132,7 +132,7 @@ window.APP_EXAM_PAPERS['slp-112-2-slp2'] = {
    "type": "single",
    "q": "有關深層失讀症（deep alexia）之敘述，下列何者正確？",
    "o": [
-    "是由於在 Coltheart 所提出的雙路徑閱讀模式（dual route model）中的形音轉換（grapheme-phonemeconversion）路徑受損所致",
+    "是由於在 Coltheart 所提出的雙路徑閱讀模式（dual route model）中的形音轉換（grapheme-phoneme conversion）路徑受損所致",
     "個案常出現語意型的錯誤",
     "規律字（例如：裡、理、鯉）的表現顯著優於不規律字（例如：情、猜）",
     "當要求個案唸出一連串符合音韻規則的假字時，個案的正確率很高"

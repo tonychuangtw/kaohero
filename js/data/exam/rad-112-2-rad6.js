@@ -624,10 +624,10 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "type": "single",
    "q": "人的兩側腎約有170～240萬個腎元，每個腎元包括絲球體（glomerulus）、鮑氏囊（Bowman's capsule）、近端和遠端腎小管（proximal and distal tubules）。有關腎臟核醫藥物的功能，下列敘述何者正確？",
    "o": [
-    "99m Tc-DTPA用於腎絲球過濾率；⁹⁹ᵐTc-MAG3用於腎小管分泌；⁹⁹ᵐTc-DMSA用於腎皮質結合（corticalbinding）",
-    "99mTc-DMSA用於腎絲球過濾率；⁹⁹ᵐTc-MAG3用於腎小管分泌；⁹⁹ᵐ Tc-DTPA用於腎皮質結合（corticalbinding）",
-    "131I-OIH用於腎絲球過濾率；⁹⁹ᵐTc-MAG3用於腎小管分泌；⁹⁹ᵐTc-DMSA用於腎皮質結合（corticalbinding）",
-    "99mTc-DTPA用於腎絲球過濾率；⁹⁹ᵐTc-DMSA用於腎小管分泌；¹³¹I-OIH用於腎皮質結合（corticalbinding）"
+    "99m Tc-DTPA用於腎絲球過濾率；⁹⁹ᵐTc-MAG3用於腎小管分泌；⁹⁹ᵐTc-DMSA用於腎皮質結合（cortical binding）",
+    "99mTc-DMSA用於腎絲球過濾率；⁹⁹ᵐTc-MAG3用於腎小管分泌；⁹⁹ᵐ Tc-DTPA用於腎皮質結合（cortical binding）",
+    "131I-OIH用於腎絲球過濾率；⁹⁹ᵐTc-MAG3用於腎小管分泌；⁹⁹ᵐTc-DMSA用於腎皮質結合（cortical binding）",
+    "99mTc-DTPA用於腎絲球過濾率；⁹⁹ᵐTc-DMSA用於腎小管分泌；¹³¹I-OIH用於腎皮質結合（cortical binding）"
    ],
    "a": 0,
    "exp": "✅ (A) DTPA 經腎絲球過濾，可估算 GFR。MAG3 主要由近端腎小管分泌。DMSA 滯留於腎皮質，可顯示皮質缺損。\n❌ (B) 此項把 DTPA 的過濾功能與 DMSA 的皮質滯留對調。\n❌ (C) OIH 的清除以腎小管分泌為主，不能當作單純的腎絲球過濾指標。\n❌ (D) DMSA 是皮質造影劑，OIH 是以腎小管分泌為主的動態造影劑，兩者用途對調。\n📚 出處：腎臟核醫藥物的腎絲球過濾、腎小管分泌與皮質滯留"

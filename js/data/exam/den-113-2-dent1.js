@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "關於上下顎恆犬齒比較的敘述，下列何者正確？①上顎牙冠的近遠心徑大於下顎 ②上顎切緣咬頭的角度（cusp angle）大於下顎 ③上顎牙冠的長度（crown length）大於下顎 ④上顎鄰接面接觸點（proximalcontacts）比下顎更接近齒頸部",
+   "q": "關於上下顎恆犬齒比較的敘述，下列何者正確？①上顎牙冠的近遠心徑大於下顎 ②上顎切緣咬頭的角度（cusp angle）大於下顎 ③上顎牙冠的長度（crown length）大於下顎 ④上顎鄰接面接觸點（proximal contacts）比下顎更接近齒頸部",
    "o": [
     "僅①④",
     "①②④",
@@ -784,7 +784,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent1'] = {
     "有機成份約70%由膠原蛋白（collagen）所組成",
     "牙本質磷蛋白（dentin phosphoprotein）具有高正電荷（positive charge）",
     "牙本質涎蛋白（dentin sialoprotein）能促進牙本質小管（dentinal tubule）的閉合",
-    "牙本質基質蛋白-1（dentin matrix protein-1）可能與第三型牙本質形成不良（dentinogenesisimperfecta）有關"
+    "牙本質基質蛋白-1（dentin matrix protein-1）可能與第三型牙本質形成不良（dentinogenesis imperfecta）有關"
    ],
    "a": 3,
    "exp": "✅ (D) 牙本質基質蛋白-1（DMP-1）與牙本質的礦化調控密切相關，其基因異常被認為與牙本質形成不良（含第三型）以及低磷酸血症性佝僂病有關。\n❌ (A) 牙本質有機成分中膠原蛋白約占 90%，不是 70%。\n❌ (B) 牙本質磷蛋白因大量磷酸化的絲胺酸而帶高「負」電荷，才能吸引鈣離子。\n❌ (C) 牙本質涎蛋白參與的是礦化的調控，並非促進牙本質小管閉合。\n📚 出處：Nanci, Ten Cate's Oral Histology, 9th ed., Ch.8（Non-collagenous proteins of dentin）。"
@@ -935,7 +935,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent1'] = {
    "type": "single",
    "q": "下圖為成人顳顎關節（temporomandibular joint）的關節隆突（articular eminence）組織學表現。A、B、C、D所標示的組織構造依序分別為下列何者？",
    "o": [
-    "纖維軟骨區（fibrocartilaginous zone）、關節盤（articular disk)、增殖區（proliferativezone）、關節面區（articular zone）",
+    "纖維軟骨區（fibrocartilaginous zone）、關節盤（articular disk)、增殖區（proliferative zone）、關節面區（articular zone）",
     "關節面區（articular zone）、增殖區（proliferative zone）、關節盤（articular disk）、纖維軟骨區（fibrocartilaginous zone）",
     "關節面區（articular zone）、關節盤（articular disk）、增殖區（(proliferative zone）、纖維軟骨區（(fibrocartilaginous zone）",
     "關節盤（articular disk）、關節面區（articular zone）、增殖區（proliferative zone）、纖維軟骨區（fibrocartilaginous zone）"
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "人類大腸細胞發生hMSH1或hMLH1基因變異，會誘導遺傳性非息肉大腸癌（hereditary nonpolyposiscolorectal cancer），主因是喪失何種DNA修復能力？",
+   "q": "人類大腸細胞發生hMSH1或hMLH1基因變異，會誘導遺傳性非息肉大腸癌（hereditary nonpolyposis colorectal cancer），主因是喪失何種DNA修復能力？",
    "o": [
     "mismatch repair",
     "base excision repair",
@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "核糖體負責將信使核糖核酸的訊息翻譯為蛋白質，因此需要有一個讓信使核糖核酸進入核糖體的通道（mRNAentry tunnel），以及讓已合成完畢的胜肽鍊離開核糖體的通道（peptide exit tunnel）。mRNA進入通道及peptide的離開通道，依序在核糖體的那個次單元中？",
+   "q": "核糖體負責將信使核糖核酸的訊息翻譯為蛋白質，因此需要有一個讓信使核糖核酸進入核糖體的通道（mRNA entry tunnel），以及讓已合成完畢的胜肽鍊離開核糖體的通道（peptide exit tunnel）。mRNA進入通道及peptide的離開通道，依序在核糖體的那個次單元中？",
    "o": [
     "大次單元；小次單元",
     "小次單元；大次單元",

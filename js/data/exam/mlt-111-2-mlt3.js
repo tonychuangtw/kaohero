@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt3'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "在腎絲球損傷（glomerular injury）影響到腎絲球過濾（glomerular filtration）功能，下列何種血清蛋白（serumprotein）會最容易出現尿液中？",
+   "q": "在腎絲球損傷（glomerular injury）影響到腎絲球過濾（glomerular filtration）功能，下列何種血清蛋白（serum protein）會最容易出現尿液中？",
    "o": [
     "α-球蛋白（α-globulin）",
     "β-球蛋白（β-globulin）",
@@ -919,7 +919,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "要區分甲狀腺功能低下（hypothyroidism）的三個成因，可注射甲狀腺促素釋素（thyrotropin-releasinghormone, TRH）後，於 0、20、60 分鐘檢測甲狀腺促素（thyroid-stimulating hormone, TSH）濃度。下列何種患者檢測結果 TSH 不會顯著上升或下降？",
+   "q": "要區分甲狀腺功能低下（hypothyroidism）的三個成因，可注射甲狀腺促素釋素（thyrotropin-releasing hormone, TRH）後，於 0、20、60 分鐘檢測甲狀腺促素（thyroid-stimulating hormone, TSH）濃度。下列何種患者檢測結果 TSH 不會顯著上升或下降？",
    "o": [
     "原發性甲狀腺功能低下（primary hypothyroidism）",
     "腦下垂體性甲狀腺功能低下（pituitary hypothyroidism）",
@@ -961,7 +961,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "因自體免疫性腎上腺炎（autoimmune adrenalitis）引起的腎上腺機能不足，則腎上腺皮質的束狀層（zonafasciculata），網狀層（zona reticularis），絲球層（zona glomerulosa）或髓質層會受到破壞？",
+   "q": "因自體免疫性腎上腺炎（autoimmune adrenalitis）引起的腎上腺機能不足，則腎上腺皮質的束狀層（zona fasciculata），網狀層（zona reticularis），絲球層（zona glomerulosa）或髓質層會受到破壞？",
    "o": [
     "皮質三層與髓質層均被破壞",
     "皮質三層均被破壞，髓質層未被破壞",

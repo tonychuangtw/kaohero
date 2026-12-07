@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "想要以本體感覺神經肌肉誘發技巧同時增進患者右側肩部的控制性活動度（controlled mobility）以及動態穩定度（dynamicstability），下列敘述那一治療程序並不恰當？",
+   "q": "想要以本體感覺神經肌肉誘發技巧同時增進患者右側肩部的控制性活動度（controlled mobility）以及動態穩定度（dynamic stability），下列敘述那一治療程序並不恰當？",
    "o": [
     "狗爬姿勢下，身體前後搖動（rocking），治療時控制兩肩",
     "修正式四足著地姿勢下，緩慢反轉（Slow Reversal），治療時控制兩肩",

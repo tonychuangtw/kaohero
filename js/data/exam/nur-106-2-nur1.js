@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['nur-106-2-nur1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種人類白血球抗原（human leukocyte antigen, HLA）專屬於抗原呈現細胞（antigen presentingcell），允許 CD4 輔助性 T 細胞辨識外來抗原，產生免疫反應？",
+   "q": "下列那一種人類白血球抗原（human leukocyte antigen, HLA）專屬於抗原呈現細胞（antigen presenting cell），允許 CD4 輔助性 T 細胞辨識外來抗原，產生免疫反應？",
    "o": [
     "HLA-A",
     "HLA-B",

@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "核醫心肌灌注斷層掃描的影像在處理成極式圖（polar map）時，常將心肌區分為三條主要冠狀動脈的分布區域；請問是以下那三條血管？①left anterior descending artery ②left anteriorascending artery ③right coronary artery ④right circumflex artery ⑤left circumflex artery⑥left coronary artery",
+   "q": "核醫心肌灌注斷層掃描的影像在處理成極式圖（polar map）時，常將心肌區分為三條主要冠狀動脈的分布區域；請問是以下那三條血管？①left anterior descending artery ②left anterior ascending artery ③right coronary artery ④right circumflex artery ⑤left circumflex artery⑥left coronary artery",
    "o": [
     "①③④",
     "②④⑥",
@@ -786,7 +786,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "有位慢性B型肝炎患者定期接受抽血追蹤，某次抽血發現甲型胎兒球蛋白（alphafetoprotein,AFP）濃度是38 ng/mL（參考範圍＜10 ng/mL），試問下列敘述何者較為合宜？",
+   "q": "有位慢性B型肝炎患者定期接受抽血追蹤，某次抽血發現甲型胎兒球蛋白（alphafetoprotein, AFP）濃度是38 ng/mL（參考範圍＜10 ng/mL），試問下列敘述何者較為合宜？",
    "o": [
     "患者腫瘤標記升高，代表其B型肝炎已經發展為肝癌",
     "急性肝炎可能會有暫時性AFP升高，建議相隔數週後再抽血一次",
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "加馬造影儀的碘化鈉晶體，對於能量低於多少keV的加馬射線較易進行光電效應（photoelectriceffect）？",
+   "q": "加馬造影儀的碘化鈉晶體，對於能量低於多少keV的加馬射線較易進行光電效應（photoelectric effect）？",
    "o": [
     "150",
     "400",

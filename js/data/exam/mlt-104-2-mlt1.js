@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt1'] = {
    "type": "single",
    "q": "下列何者是血液氣體分析檢驗中之氧氣飽和度 （SO₂）之定義？",
    "o": [
-    "血紅素氧氣含量（hemoglobin oxygen content）／血紅素氧能力（hemoglobin oxygencapacity）",
+    "血紅素氧氣含量（hemoglobin oxygen content）／血紅素氧能力（hemoglobin oxygen capacity）",
     "血紅素總量（hemoglobin content）／血紅素氧能力（hemoglobin oxygen capacity）",
     "血紅素氧氣含量（hemoglobin oxygen content）／血紅素總量（hemoglobin content）",
     "血紅素氧氣含量（hemoglobin oxygen content）／總氧氣含量（total oxygen content）"
@@ -345,10 +345,10 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt1'] = {
    "type": "single",
    "q": "在以流量計測量侷限型肺部疾病（restrictive pulmonary disease）患者之肺功能時，最可能發生下列何種狀況？",
    "o": [
-    "最大呼氣流速（peak expiratory flow rate, PEFR）接近正常值，但用力肺活量（forcedvital capacity, FVC）低於預測值的 80%",
+    "最大呼氣流速（peak expiratory flow rate, PEFR）接近正常值，但用力肺活量（forced vital capacity, FVC）低於預測值的 80%",
     "最大呼氣流速（peak expiratory flow rate, PEFR）低於預測值的 80%，但用力肺活量（forced vital capacity, FVC）接近正常值",
-    "最大呼氣流速（peak expiratory flow rate, PEFR）與用力肺活量（forced vital capacity,FVC）皆低於預測值的 80%",
-    "最大呼氣流速（peak expiratory flow rate, PEFR）與用力肺活量（forced vital capacity,FVC）皆接近正常值"
+    "最大呼氣流速（peak expiratory flow rate, PEFR）與用力肺活量（forced vital capacity, FVC）皆低於預測值的 80%",
+    "最大呼氣流速（peak expiratory flow rate, PEFR）與用力肺活量（forced vital capacity, FVC）皆接近正常值"
    ],
    "a": 0,
    "exp": "✅ (A) 侷限型肺部疾病的特徵是肺容積減少（FVC 下降），但氣道通暢，故最大呼氣流速（PEFR）相對保留、接近正常，形成 FVC 低而 PEFR 正常的型態。\n❌ (B) PEFR 明顯下降而 FVC 正常，是阻塞型（如氣喘、COPD）的典型表現，與侷限型相反。\n❌ (C) 兩者皆明顯下降多見於混合型或嚴重阻塞性疾病。\n❌ (D) 兩者皆正常即無肺功能障礙，不符合侷限型疾病。\n📚 出處：臨床生理學－肺功能檢查，侷限型與阻塞型肺部疾病之鑑別（FVC、PEFR、FEV1/FVC）"
@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "關於遺傳性非息肉結直腸癌症候群（hereditary nonpolyposis colorectal cancer syndrome,HNPCC）之敘述，下列何者錯誤？",
+   "q": "關於遺傳性非息肉結直腸癌症候群（hereditary nonpolyposis colorectal cancer syndrome, HNPCC）之敘述，下列何者錯誤？",
    "o": [
     "與 MLH1 或 MSH2基因突變有關",
     "主要致病機轉為微小衛星去氧核醣核酸不穩定（microsatellite DNA instability）",

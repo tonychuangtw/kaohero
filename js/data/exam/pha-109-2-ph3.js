@@ -862,7 +862,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何種方式可用於評估biopharmaceutics classification system（BCS）中藥品的滲透性（permeability）：①insitu intestinal perfusion study in rats ②in vitro permeation experiments across a monolayer of cultured Caco-2cells ③in vivo intestinal perfusion studies in humans ④octanol/water partition coefficient",
+   "q": "下列何種方式可用於評估biopharmaceutics classification system（BCS）中藥品的滲透性（permeability）：①in situ intestinal perfusion study in rats ②in vitro permeation experiments across a monolayer of cultured Caco-2cells ③in vivo intestinal perfusion studies in humans ④octanol/water partition coefficient",
    "o": [
     "①②③",
     "②③④",
@@ -946,7 +946,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "某藥物在腸道之穿透甚佳且吸收相當好，但其溶解度不佳。若依生物藥劑分類系統（biopharmaceuticsclassification system）分類，其最可能屬下列何者？",
+   "q": "某藥物在腸道之穿透甚佳且吸收相當好，但其溶解度不佳。若依生物藥劑分類系統（biopharmaceutics classification system）分類，其最可能屬下列何者？",
    "o": [
     "Class 1",
     "Class 2",

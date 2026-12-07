@@ -51,7 +51,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "o": [
     "在密閉容器中的定量氣體，在恆溫時氣體的壓力和體積呈正比關係",
     "在密閉容器中的定量氣體，在恆溫時氣體的壓力和體積呈平行關係",
-    "可以用來解釋在高壓氧治療中，病人如果有氣胸，在減壓時，可能會造成壓力性氣胸（tensionpneumothorax）",
+    "可以用來解釋在高壓氧治療中，病人如果有氣胸，在減壓時，可能會造成壓力性氣胸（tension pneumothorax）",
     "不用在密閉容器中氣體，在恆溫時氣體的壓力和體積成反比關係"
    ],
    "a": 2,
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "醫護人員照護下列那一類感染病人需配戴N95口罩？ ①measles ②H. influenzae ③HIV ④Straptococcuspneumonia ⑤chickenpox",
+   "q": "醫護人員照護下列那一類感染病人需配戴N95口罩？ ①measles ②H. influenzae ③HIV ④Straptococcus pneumonia ⑤chickenpox",
    "o": [
     "僅②③④",
     "僅②④",

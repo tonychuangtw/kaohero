@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['nut-102-2-nut3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "飲食生活型態與癌症之發生密切相關，依據 World Cancer Research Fund/American Institute for CancerResearch 收集實證醫學研究報告（2007 年）內容，下列何者最可能增加肺癌發生風險？",
+   "q": "飲食生活型態與癌症之發生密切相關，依據 World Cancer Research Fund/American Institute for Cancer Research 收集實證醫學研究報告（2007 年）內容，下列何者最可能增加肺癌發生風險？",
    "o": [
     "beta-carotene supplements",
     "foods containing carotenoids",

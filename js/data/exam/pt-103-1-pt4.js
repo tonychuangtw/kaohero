@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "給予腦中風患者支撐部分體重之跑步機步行訓練（partial body weight supported treadmilltraining）時，下列何者正確？",
+   "q": "給予腦中風患者支撐部分體重之跑步機步行訓練（partial body weight supported treadmill training）時，下列何者正確？",
    "o": [
     "第一次練習時，跑步機速度最好設定在患者之平地步行舒適速度以下",
     "適用於所有的腦中風病患",
@@ -652,10 +652,10 @@ window.APP_EXAM_PAPERS['pt-103-1-pt4'] = {
    "type": "single",
    "q": "下列何種練習方式之組合較能有效增進一位瑞秋洛斯阿米哥斯（Rancho Los Amigos）認知功能量表第四期之腦部外傷病患之動作學習能力？",
    "o": [
-    "集中大量練習（massed practice）、固定練習（constant practice）、隨機練習（randompractice）",
-    "集中大量練習（massed practice）、變異練習（variable practice）、段落練習（blockedpractice）",
-    "分散練習（distributed practice）、變異練習（variable practice）、隨機練習（randompractice）",
-    "分散練習（distributed practice）、固定練習（constant practice）、段落練習（blockedpractice）"
+    "集中大量練習（massed practice）、固定練習（constant practice）、隨機練習（random practice）",
+    "集中大量練習（massed practice）、變異練習（variable practice）、段落練習（blocked practice）",
+    "分散練習（distributed practice）、變異練習（variable practice）、隨機練習（random practice）",
+    "分散練習（distributed practice）、固定練習（constant practice）、段落練習（blocked practice）"
    ],
    "a": 3,
    "exp": "✅ (D) Rancho Los Amigos 第四期屬「混亂－躁動」階段，認知與注意力差，學習需低刺激、結構化且反覆的環境；分散練習（避免疲勞）＋固定練習（同一情境反覆）＋段落練習（同一動作熟練後再換）最適合此階段。\n❌ (A) 集中大量練習、變異與隨機練習需較高認知與注意力，第四期患者難以負荷。\n❌ (B) 集中大量練習與變異練習對躁動、注意力短的患者不適當。\n❌ (C) 變異與隨機練習同樣超出第四期患者的認知能力。\n📚 出處：神經物理治療學－創傷性腦傷 Rancho Los Amigos 認知功能分級與動作學習策略。"

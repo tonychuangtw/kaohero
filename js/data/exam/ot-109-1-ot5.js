@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "有關Giangreco等人發展之給孩童選擇及調整的課程（Choosing Options and Accommodations for Children,COACH），下列敘述何者正確？",
+   "q": "有關Giangreco等人發展之給孩童選擇及調整的課程（Choosing Options and Accommodations for Children, COACH），下列敘述何者正確？",
    "o": [
     "最主要用在輕度障礙的孩童，職能治療師使用COACH確認主要關心的領域",
     "優先針對學業環境了解照顧者的優先次序、成效以及需要提供的協助",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列那些工具適合評估孩童的社交障礙？①Preschool and Kindergarten Behavior Scales ②Child BehaviorChecklist ③Social Communication Questionnaire ④Friendship Qualities Scale",
+   "q": "下列那些工具適合評估孩童的社交障礙？①Preschool and Kindergarten Behavior Scales ②Child Behavior Checklist ③Social Communication Questionnaire ④Friendship Qualities Scale",
    "o": [
     "僅①③",
     "僅③④",

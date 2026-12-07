@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "張同學在國中三年級被診斷是圓錐角膜（keratoconus），現在是大學三年級學生，覺得戴眼鏡時視力越來越模糊，下列敘述何者正確？①在細隙燈檢查下可發現 Fleischer's ring ②角膜斷層掃描（cornealtomography）可見角膜最薄處在下輪部（limbus）往上 2 mm 處 ③角膜地形圖（corneal topography）不會有不規則散光 ④可嘗試驗配硬式透氧隱形眼鏡",
+   "q": "張同學在國中三年級被診斷是圓錐角膜（keratoconus），現在是大學三年級學生，覺得戴眼鏡時視力越來越模糊，下列敘述何者正確？①在細隙燈檢查下可發現 Fleischer's ring ②角膜斷層掃描（corneal tomography）可見角膜最薄處在下輪部（limbus）往上 2 mm 處 ③角膜地形圖（corneal topography）不會有不規則散光 ④可嘗試驗配硬式透氧隱形眼鏡",
    "o": [
     "①③",
     "②④",
@@ -228,7 +228,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "孫先生長年配戴隱形眼鏡，被發現有角膜內皮細胞變異（polymegethism），下列敘述何者為正確？①內皮細胞形狀明顯不同 ②內皮細胞面積大小明顯不同 ③可把隱形眼鏡更換成較高傳氧率（oxygentransmission）的型號 ④可把日戴型隱形眼鏡換成延長配戴型，增加配戴時間",
+   "q": "孫先生長年配戴隱形眼鏡，被發現有角膜內皮細胞變異（polymegethism），下列敘述何者為正確？①內皮細胞形狀明顯不同 ②內皮細胞面積大小明顯不同 ③可把隱形眼鏡更換成較高傳氧率（oxygen transmission）的型號 ④可把日戴型隱形眼鏡換成延長配戴型，增加配戴時間",
    "o": [
     "①④",
     "①③",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt4'] = {
    "type": "single",
    "q": "關於多焦點（multifocal）隱形眼鏡設計與夜間像差之關係，下列何者正確？",
    "o": [
-    "同步視覺（simultaneous vision）設計因具有多重成像區，可在夜間降低高階像差（higher-orderaberration, HOA）",
+    "同步視覺（simultaneous vision）設計因具有多重成像區，可在夜間降低高階像差（higher-order aberration, HOA）",
     "中心視近（center-near）設計於瞳孔放大時，可能使周邊區過度參與成像而增加像差",
     "若鏡片完美對準角膜中心，即可避免夜間所有高階像差（higher-order aberration, HOA）",
     "夜間高階像差（higher-order aberration, HOA）的增加多源自鏡片材料特性，與光學區分布無關"
@@ -619,7 +619,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "一副鏡架方框標示為 52□18 且有效直徑為 57 mm，若配戴者的瞳距為 64 mm，則所需最小鏡胚尺寸（minimumblank size）為何？",
+   "q": "一副鏡架方框標示為 52□18 且有效直徑為 57 mm，若配戴者的瞳距為 64 mm，則所需最小鏡胚尺寸（minimum blank size）為何？",
    "o": [
     "58 mm",
     "62 mm",

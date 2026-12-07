@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "若某一個神經細胞的絕對不反應期（absolute refractory period）為1 ms，而相對不反應期（relative refractoryperiod）為5 ms，此神經細胞能產生連續二個動作電位的最短時間間隔約為多少ms？",
+   "q": "若某一個神經細胞的絕對不反應期（absolute refractory period）為1 ms，而相對不反應期（relative refractory period）為5 ms，此神經細胞能產生連續二個動作電位的最短時間間隔約為多少ms？",
    "o": [
     "1",
     "5",
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt3'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌肉之肌力測試必須考慮三角肌（deltoid）肌力而改變阻力（resistance）位置？①菱形肌（rhomboid） ②中斜方肌（middle fiber of trapezius） ③闊背肌（latissimus dorsi） ④前鋸肌（serratusanterior）",
+   "q": "下列那些肌肉之肌力測試必須考慮三角肌（deltoid）肌力而改變阻力（resistance）位置？①菱形肌（rhomboid） ②中斜方肌（middle fiber of trapezius） ③闊背肌（latissimus dorsi） ④前鋸肌（serratus anterior）",
    "o": [
     "①④",
     "僅①②",

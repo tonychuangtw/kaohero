@@ -766,8 +766,8 @@ window.APP_EXAM_PAPERS['vet-114-2-vet2'] = {
    "type": "single",
    "q": "下列有關 trilostane 用於治療 hyperadrenocorticism 的敘述，何者正確？",
    "o": [
-    "對 pituitary dependent hyperadrenocorticism（PDH）有效，但對 adrenal dependenthyperadrenocorticism（ADH）無效",
-    "對 pituitary dependent hyperadrenocorticism（PDH）無效，但對 adrenal dependenthyperadrenocorticism（ADH）有效",
+    "對 pituitary dependent hyperadrenocorticism（PDH）有效，但對 adrenal dependent hyperadrenocorticism（ADH）無效",
+    "對 pituitary dependent hyperadrenocorticism（PDH）無效，但對 adrenal dependent hyperadrenocorticism（ADH）有效",
     "對 pituitary dependent hyperadrenocorticism（PDH）和 adrenal dependent hyperadrenocorticism（ADH）皆有效",
     "對 pituitary dependent hyperadrenocorticism（PDH）和 adrenal dependent hyperadrenocorticism（ADH）皆無效"
    ],

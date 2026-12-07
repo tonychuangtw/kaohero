@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "To make the contract more complete, the hockey star ＿＿＿ a clause that would guarantee him 50% of hissalary if an injury ended his career.",
+   "q": "To make the contract more complete, the hockey star ＿＿＿ a clause that would guarantee him 50% of his salary if an injury ended his career.",
    "o": [
     "renounced",
     "inserted",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The police ＿＿＿ themselves as tourists, secretly videotaping visitors as they moved round the exhibitionsite.",
+   "q": "The police ＿＿＿ themselves as tourists, secretly videotaping visitors as they moved round the exhibition site.",
    "o": [
     "consigned",
     "harmonized",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "New satellite images of Antarctica just revealed a number of Emperor penguin colonies that scientists werenot ＿＿＿ of in their early research.",
+   "q": "New satellite images of Antarctica just revealed a number of Emperor penguin colonies that scientists were not ＿＿＿ of in their early research.",
    "o": [
     "anxious",
     "aware",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "In a democratic country, everyone is ＿＿＿ to the freedom of speech and expression. This right is protectedby the law.",
+   "q": "In a democratic country, everyone is ＿＿＿ to the freedom of speech and expression. This right is protected by the law.",
    "o": [
     "empowered",
     "enabled",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "After his heart attack, the doctor put him on a strict ＿＿＿ , and regular appointments are scheduled for furthercheckups.",
+   "q": "After his heart attack, the doctor put him on a strict ＿＿＿ , and regular appointments are scheduled for further checkups.",
    "o": [
     "decency",
     "regimen",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "One benefit of working past the normal retirement age is the ability to ＿＿＿ current standard of living byincreasing lifetime income.",
+   "q": "One benefit of working past the normal retirement age is the ability to ＿＿＿ current standard of living by increasing lifetime income.",
    "o": [
     "maintain",
     "mandate",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Patrick is such a good-natured person; he practices ＿＿＿ faithfully and is always more than ready to helpneedy people.",
+   "q": "Patrick is such a good-natured person; he practices ＿＿＿ faithfully and is always more than ready to help needy people.",
    "o": [
     "altruism",
     "cynicism",
@@ -659,7 +659,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda002'] = {
     "At the beginning, there were less than 1,000 colleges with 160,000 students existing in the US.",
     "In the 1830s, state colleges and universities were set up to train teachers for the explosive growth of K–12education.",
     "Junior colleges were usually set up by city school systems starting in the 1930s.",
-    "Community colleges were renamed from junior colleges as low-cost institutions with a strong componentof vocational education."
+    "Community colleges were renamed from junior colleges as low-cost institutions with a strong component of vocational education."
    ],
    "psg": "At the beginning of the 20th century, less than 1,000 colleges with 160,000 students existed in the US. The number of colleges skyrocketed in waves, during the early and mid 20th century. State universities grew from small institutions of fewer than 1,000 students to campuses with 40,000 more students, with networks of regional campuses around the state. In turn, regional campuses broke away and became separate universities. To handle the explosive growth of K–12 education, every state set up a network of teachers’ colleges, beginning with Massachusetts in the 1830s. After 1950, they became state colleges and then state universities with a broad curriculum. Major new trends included the development of the junior colleges. They were usually set up by city school systems starting in the 1920s. By the 1960s they were renamed as “community colleges.” Junior colleges grew from 20 in number in 1909, to 170 in 1919. By 1922, 37 states had set up 70 junior colleges, enrolling about 150 students each. Meanwhile, another 137 were privately operated, with about 60 students each. Rapid expansion continued in the 1920s, with 440 junior colleges in 1930 enrolling about 70,000 students. The peak year for private institutions came in 1949, when there were 322 junior colleges in all; 180 were affiliated with churches, 108 were independent and non-profit, and 34 were private schools being run for-profit. Many factors contributed to rapid growth of community colleges. Students parents and businessmen wanted nearby, low-cost schools to provide training for the growing white-collar labor force, as well as for more advanced technical jobs in the blue-collar sphere. Four-year colleges were also growing, albeit not as fast; however, many of them were located in rural or small-town areas away from the fast-growing metropolis. Community colleges continue as open-enrollment, low-cost institutions with a strong component of vocational education, as well as a low-cost preparation for transfer students into four-year schools. They appeal to a poorer, older, less prepared element.",
    "a": 3,
@@ -688,8 +688,8 @@ window.APP_EXAM_PAPERS['jud-110-1-juda002'] = {
    "o": [
     "It is a major new trend to include as many rural students as possible.",
     "The purpose is to handle the explosive growth of K–12 education.",
-    "Parents and businessmen wanted nearby, low-cost schools in rural or small-town areas to provide trainingfor the growing white-collar labor force.",
-    "Many community colleges were located in the center of the fast-growing metropolis to provide moreadvanced technical jobs in the blue-collar sphere."
+    "Parents and businessmen wanted nearby, low-cost schools in rural or small-town areas to provide training for the growing white-collar labor force.",
+    "Many community colleges were located in the center of the fast-growing metropolis to provide more advanced technical jobs in the blue-collar sphere."
    ],
    "psg": "At the beginning of the 20th century, less than 1,000 colleges with 160,000 students existed in the US. The number of colleges skyrocketed in waves, during the early and mid 20th century. State universities grew from small institutions of fewer than 1,000 students to campuses with 40,000 more students, with networks of regional campuses around the state. In turn, regional campuses broke away and became separate universities. To handle the explosive growth of K–12 education, every state set up a network of teachers’ colleges, beginning with Massachusetts in the 1830s. After 1950, they became state colleges and then state universities with a broad curriculum. Major new trends included the development of the junior colleges. They were usually set up by city school systems starting in the 1920s. By the 1960s they were renamed as “community colleges.” Junior colleges grew from 20 in number in 1909, to 170 in 1919. By 1922, 37 states had set up 70 junior colleges, enrolling about 150 students each. Meanwhile, another 137 were privately operated, with about 60 students each. Rapid expansion continued in the 1920s, with 440 junior colleges in 1930 enrolling about 70,000 students. The peak year for private institutions came in 1949, when there were 322 junior colleges in all; 180 were affiliated with churches, 108 were independent and non-profit, and 34 were private schools being run for-profit. Many factors contributed to rapid growth of community colleges. Students parents and businessmen wanted nearby, low-cost schools to provide training for the growing white-collar labor force, as well as for more advanced technical jobs in the blue-collar sphere. Four-year colleges were also growing, albeit not as fast; however, many of them were located in rural or small-town areas away from the fast-growing metropolis. Community colleges continue as open-enrollment, low-cost institutions with a strong component of vocational education, as well as a low-cost preparation for transfer students into four-year schools. They appeal to a poorer, older, less prepared element.",
    "a": 3,

@@ -995,7 +995,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "格林－巴利症候群（Guillain-Barré syndrome）就是急性原發脫髓鞘多發神經病變（acute idiopathicdemyelinating polyneuropathy, AIDP），此疾病是因什麼抗體造成？",
+   "q": "格林－巴利症候群（Guillain-Barré syndrome）就是急性原發脫髓鞘多發神經病變（acute idiopathic demyelinating polyneuropathy, AIDP），此疾病是因什麼抗體造成？",
    "o": [
     "anti-GBM antibodies",
     "antiglycolipid antibodies",

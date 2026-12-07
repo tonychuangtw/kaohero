@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['chu-112-1-e014'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可能是布坎南（J. M. Buchanan）與杜洛克（G. Tullock）最適憲政模型（the optimal constitutionmodel）中的外部成本函數（EC）？其中 P 為贊成議案的人數比例，且 P 大於 0。",
+   "q": "下列何者可能是布坎南（J. M. Buchanan）與杜洛克（G. Tullock）最適憲政模型（the optimal constitution model）中的外部成本函數（EC）？其中 P 為贊成議案的人數比例，且 P 大於 0。",
    "o": [
     "EC=P+1",
     "EC=1-P",

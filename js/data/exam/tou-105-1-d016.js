@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "“ ＿＿＿ , kamu telah mendapat keputusan yang cemerlang dalam peperiksaan ini!” kata cikgu Ani kepadaMutu.",
+   "q": "“ ＿＿＿ , kamu telah mendapat keputusan yang cemerlang dalam peperiksaan ini!” kata cikgu Ani kepada Mutu.",
    "o": [
     "Wah",
     "Eh",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Melalui ＿＿＿ pelancongan domestik di Pusat Konvensyen Kuala Lumpur akan dapat menggalakkan lebihramai rakyat melancong dalam negara.",
+   "q": "Melalui ＿＿＿ pelancongan domestik di Pusat Konvensyen Kuala Lumpur akan dapat menggalakkan lebih ramai rakyat melancong dalam negara.",
    "o": [
     "agensi",
     "bagasi",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Pakcik Maniam sering makan di restoran bandar lama itu kerana masakannya sedap belaka. Erti berlawananbagi sering adalah ＿＿＿ .",
+   "q": "Pakcik Maniam sering makan di restoran bandar lama itu kerana masakannya sedap belaka. Erti berlawanan bagi sering adalah ＿＿＿ .",
    "o": [
     "jarang",
     "sentiasa",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Kita perlu peka terhadap isu-isu yang ＿＿＿ alam sekitar demi menjamin suasana persekitaran yang bersihdan selesa.",
+   "q": "Kita perlu peka terhadap isu-isu yang ＿＿＿ alam sekitar demi menjamin suasana persekitaran yang bersih dan selesa.",
    "o": [
     "meningkatkan",
     "membabitkan",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Zi Xian ＿＿＿ hendak melanjutkan pelajaran di luar negara setelah mendapat dorongan yang tinggidaripada keluarganya.",
+   "q": "Zi Xian ＿＿＿ hendak melanjutkan pelajaran di luar negara setelah mendapat dorongan yang tinggi daripada keluarganya.",
    "o": [
     "isi hati",
     "besar hati",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Perkhidmatan ＿＿＿ disediakan di kota-kota besar dan bandar-bandar kecil di persisiran barat dan timurTaiwan.",
+   "q": "Perkhidmatan ＿＿＿ disediakan di kota-kota besar dan bandar-bandar kecil di persisiran barat dan timur Taiwan.",
    "o": [
     "lori",
     "keretapi",
@@ -512,9 +512,9 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "q": "Setiap pemandu pelancong harus mematuhi tata etika berikut kecuali ＿＿＿ .",
    "o": [
     "sentiasa kemas, bersopan santun, jujur, amanah dan berdedikasi",
-    "melibatkan diri dalam apa-apa kelakuan atau tindakan yang memudaratkan imej profesional industripelancong dan nama baik negara",
+    "melibatkan diri dalam apa-apa kelakuan atau tindakan yang memudaratkan imej profesional industri pelancong dan nama baik negara",
     "memastikan bahawa pelancong tidak akan menhadapi apa-apa bahaya yang tidak dijangkakan",
-    "sentiasa mengemaskinikan maklumat dan bahan-bahanya mengenai sejarah dan kebudayaan negara dandasar-dasar kerajaan bagi membantu tugasnya dengan lebih baik dan berkesan"
+    "sentiasa mengemaskinikan maklumat dan bahan-bahanya mengenai sejarah dan kebudayaan negara dan dasar-dasar kerajaan bagi membantu tugasnya dengan lebih baik dan berkesan"
    ],
    "a": 1,
    "exp": "✅ (B) 此項「涉及任何損害旅遊業專業形象及國家名譽的行為」是導遊應避免的禁止事項，非應遵守的倫理，故為「除外」答案。\n❌ (A) 保持整潔、有禮、誠實、盡責，屬導遊應遵守的倫理。\n❌ (C) 確保旅客不遭遇不可預期的危險，屬導遊職責倫理。\n❌ (D) 持續更新歷史文化及政府政策資訊，屬導遊專業倫理。\n📚 出處：導遊人員職業倫理／觀光從業人員道德規範"
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Pencemaran laut di Taiwan bertambah ＿＿＿ kerana tidak mendapat kerjasama daripada kerajaan dan orangramai.",
+   "q": "Pencemaran laut di Taiwan bertambah ＿＿＿ kerana tidak mendapat kerjasama daripada kerajaan dan orang ramai.",
    "o": [
     "besar",
     "cepat",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Semua murid menumpukan perhatian ＿＿＿ ceramah yang disampaikan oleh penolong kanan di dewansekolah itu.",
+   "q": "Semua murid menumpukan perhatian ＿＿＿ ceramah yang disampaikan oleh penolong kanan di dewan sekolah itu.",
    "o": [
     "terhadap",
     "pada",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Kita sangat bangga kerana ＿＿＿ orang murid sekolah kita dipilih untuk mewakili sekolah dalampertandingan badminton peringkat negeri.",
+   "q": "Kita sangat bangga kerana ＿＿＿ orang murid sekolah kita dipilih untuk mewakili sekolah dalam pertandingan badminton peringkat negeri.",
    "o": [
     "hanya satu",
     "tidak ada",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Encik Barudin tetap meluangkan masa untuk menemani keluarganya, ＿＿＿ sibuk dengan kerjanya sebagaipeniaga.",
+   "q": "Encik Barudin tetap meluangkan masa untuk menemani keluarganya, ＿＿＿ sibuk dengan kerjanya sebagai peniaga.",
    "o": [
     "dengan",
     "tidak",
@@ -621,12 +621,12 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Pilih ayat yang sama erti dengan ayat yang diberikan.Nisah Haron membeli senaskhah majalah remaja yang bertajuk “Bella” di Kedai Buku Mak Ali minggulalu.",
+   "q": "Pilih ayat yang sama erti dengan ayat yang diberikan. Nisah Haron membeli senaskhah majalah remaja yang bertajuk “Bella” di Kedai Buku Mak Ali minggu lalu.",
    "o": [
     "Majalah remaja yang berjudul “Bella” dibeli oleh Nisah Haron di Kedai Buku Mak Ali minggu lalu.",
     "Minggu depan Nisah Haron ke kedai Buku Mak Ali untuk membeli Majalah “Bella”.",
     "“Bella” ialah majalah remaja yang akan dibeli oleh Nisah Haron di Kedai Buku Mak Ali.",
-    "Majalah remaja ‘Mak Ali’ telah dibeli oleh Nisah Haron di sebuah kedai buku yang amat disukainyaminggu lalu."
+    "Majalah remaja ‘Mak Ali’ telah dibeli oleh Nisah Haron di sebuah kedai buku yang amat disukainya minggu lalu."
    ],
    "a": 0,
    "exp": "✅ (A) 將原句改為被動式，主語、動詞 dibeli、地點 Kedai Buku Mak Ali、時間 minggu lalu 均與原句相同，語意一致。\n❌ (B) minggu depan（下週）與原句 minggu lalu（上週）矛盾。\n❌ (C) akan dibeli（將被買）表未來，與原句已完成的動作不符。\n❌ (D) 誤把 Mak Ali 當成雜誌名，且地點資訊錯誤。\n📚 出處：馬來語句型轉換：主動式改被動式（ayat aktif→ayat pasif）"
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Pilih ayat-ayat yang menggunakan perkataan bergaris dengan betul.I Saya tinggal dengan nenek sejak kecil lagi.II Buah itu sedap sekali, tapi tinggal satu saja.III Adik suka tinggal di atas kerusi merah itu.IV Ayah suka tinggal baju semasa tidur.",
+   "q": "Pilih ayat-ayat yang menggunakan perkataan bergaris dengan betul. I Saya tinggal dengan nenek sejak kecil lagi. II Buah itu sedap sekali, tapi tinggal satu saja. III Adik suka tinggal di atas kerusi merah itu. IV Ayah suka tinggal baju semasa tidur.",
    "o": [
     "I , II dan III",
     "IV sahaja",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Pilih ayat-ayat yang menggunakan perkataan bergaris dengan betul.I Kalau panas, buka tingkap sajalah!II Gadis itu sanggup buka baju di depan orang ramai.III Jangan buka mata kamu.IV Saya suka membaca buka.",
+   "q": "Pilih ayat-ayat yang menggunakan perkataan bergaris dengan betul. I Kalau panas, buka tingkap sajalah! II Gadis itu sanggup buka baju di depan orang ramai. III Jangan buka mata kamu. IV Saya suka membaca buka.",
    "o": [
     "Semuanya betul.",
     "I sahaja",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Puan Nisah: Selamat petang, encik. Apa khabar?Encik Tan:",
+   "q": "Puan Nisah: Selamat petang, encik. Apa khabar? Encik Tan:",
    "o": [
     "Selamat petang. Khabar baik.",
     "Jangan tanya.",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Nantou terletak di kawasan pedalaman Taiwan, oleh kerana itu, pemandangan ＿＿＿ yang indah menarikperhatian para pelancong.",
+   "q": "Nantou terletak di kawasan pedalaman Taiwan, oleh kerana itu, pemandangan ＿＿＿ yang indah menarik perhatian para pelancong.",
    "o": [
     "gunung dan hutan",
     "laut dan pantai",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Hujan sangat lebat. Kampung Sungkak telah dilanda ＿＿＿ .Penduduk kampung akan dipindahkan kepenempatan ＿＿＿ .",
+   "q": "Hujan sangat lebat. Kampung Sungkak telah dilanda ＿＿＿ .Penduduk kampung akan dipindahkan ke penempatan ＿＿＿ .",
    "o": [
     "kebakaran…tadi",
     "kebersihan…nanti",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Hassan suka sejarah dan dia akan melawat ke Taiwan minggu depan, kamu akan mencadangkannya untukmembuat lawatan ke ＿＿＿ .",
+   "q": "Hassan suka sejarah dan dia akan melawat ke Taiwan minggu depan, kamu akan mencadangkannya untuk membuat lawatan ke ＿＿＿ .",
    "o": [
     "zoo negara",
     "muzium",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "“ ＿＿＿ , Taiwan mempunyai banyak tempat pelancongan yang ＿＿＿ ,” kata pegawai pelancongan itukepada wartawan asing.",
+   "q": "“ ＿＿＿ , Taiwan mempunyai banyak tempat pelancongan yang ＿＿＿ ,” kata pegawai pelancongan itu kepada wartawan asing.",
    "o": [
     "Sebenarnya…menarik",
     "Setidaknya…tarik",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Apakah punca yang menyebabkan ramai pesakit diabetes tidak sedar menghidap penyakit itu pada peringkatawal?",
+   "q": "Apakah punca yang menyebabkan ramai pesakit diabetes tidak sedar menghidap penyakit itu pada peringkat awal?",
    "o": [
     "Merokok",
     "Jarang bersenam",
@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
     "ramai orang mengambil peluang menyertai peperiksaan perubatan",
     "banyak farmasi dan makmal swasta menyediakan kemudahan ujian darah",
     "rangkaian kemudahan kesihatan adalah luas di seluruh negara terutama klinik swasta dan kerajaan",
-    "sebahagian daripada rakyat tidak menggunakan kemudahan kesihatan dengan optimum untuk mengetahuisama ada mereka mempunyai penyakit kencing manis atau tidak"
+    "sebahagian daripada rakyat tidak menggunakan kemudahan kesihatan dengan optimum untuk mengetahui sama ada mereka mempunyai penyakit kencing manis atau tidak"
    ],
    "a": 0,
    "exp": "✅ (A) 引文談糖尿病與驗血，並未提及「許多人參加醫學考試」，此項與主題無關。\n❌ (B) 藥局與私人實驗室提供驗血設施為文中所述，與主題相關。\n❌ (C) 全國公私醫療網絡廣泛為文中所述。\n❌ (D) 部分民眾未善用醫療設施檢驗糖尿病，為文中主旨之一。\n📚 出處：閱讀理解：段落主題與無關資訊之判斷",

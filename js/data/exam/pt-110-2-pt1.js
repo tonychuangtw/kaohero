@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為將胃小彎（lesser curvature）與十二指腸（duodenum）連接到肝臟（liver）的腹膜褶襞（peritonealfold）？",
+   "q": "下列何者為將胃小彎（lesser curvature）與十二指腸（duodenum）連接到肝臟（liver）的腹膜褶襞（peritoneal fold）？",
    "o": [
     "大網膜（greater omentum）",
     "小網膜（lesser omentum）",
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt1'] = {
    "q": "關於嗅覺的敘述，下列何者錯誤？",
    "o": [
     "辨別氣味的能力會隨著年齡增長而下降，有些年長者甚至無法感受氣味",
-    "有些人因為基因的缺陷而嗅覺異常，如Kallmann氏症候群為X染色體末端的基因缺陷而造成嗅球（olfactorybulbs）發育缺損",
+    "有些人因為基因的缺陷而嗅覺異常，如Kallmann氏症候群為X染色體末端的基因缺陷而造成嗅球（olfactory bulbs）發育缺損",
     "嗅覺訊號須先經過視丘，再傳到大腦嗅皮質（olfactory cortex）",
     "從嗅球（olfactory bulbs）而來的訊號除連結到嗅皮質（olfactory cortex）外，也會連結到部分邊緣系統（limbic system）"
    ],
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt1'] = {
    "type": "single",
    "q": "關於精神物質（psychoactive substances）的敘述，下列何者錯誤？",
    "o": [
-    "精神物質濫用常會造成臨床精神疾患，以前稱為成癮或物質依賴，現在被歸類為物質使用疾患（substanceuse disorder）",
+    "精神物質濫用常會造成臨床精神疾患，以前稱為成癮或物質依賴，現在被歸類為物質使用疾患（substance use disorder）",
     "常見的精神物質包含酒精、香菸、大麻、鴉片、安非他命等，而這些物質的結構常與神經傳導物質相似",
     "幾乎所有的影響精神物質都會直接或間接改變神經傳導物質與其受體間相互作用",
     "乙醯膽鹼（Ach）會讓人有愉快的感覺，因此許多影響精神物質的化學結構常與乙醯膽鹼相近"
@@ -791,7 +791,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何者肌力變弱，最不可能造成髕骨產生過大的外側偏移軌跡，進而產生髕股疼痛症候群（patellofemoralpain syndrome）？",
+   "q": "下列何者肌力變弱，最不可能造成髕骨產生過大的外側偏移軌跡，進而產生髕股疼痛症候群（patellofemoral pain syndrome）？",
    "o": [
     "髖外轉與外展肌（hip external rotator and abductor muscles）",
     "股內側斜肌（vastus medialis, oblique fibers）",
@@ -805,7 +805,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下圖為正常行走步態中膝關節的角度與力矩變化，前十字韌帶受損後常見的股四頭肌迴避步態（quadricepsavoidance gait）最主要的變化為圖中的那部分？",
+   "q": "下圖為正常行走步態中膝關節的角度與力矩變化，前十字韌帶受損後常見的股四頭肌迴避步態（quadriceps avoidance gait）最主要的變化為圖中的那部分？",
    "o": [
     "①",
     "②",

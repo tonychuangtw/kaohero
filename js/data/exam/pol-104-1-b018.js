@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "The difference between a technologist and an intelligent criminal ＿＿＿ how he or she defines the purpose forperforming the action.",
+   "q": "The difference between a technologist and an intelligent criminal ＿＿＿ how he or she defines the purpose for performing the action.",
    "o": [
     "turns into",
     "lies in",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b018'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "The surviving logs sometimes can provide the most accurate known positions of a loss, but many shipswere ＿＿＿ precisely because their officers did not know where they were.",
+   "q": "The surviving logs sometimes can provide the most accurate known positions of a loss, but many ships were ＿＿＿ precisely because their officers did not know where they were.",
    "o": [
     "found",
     "wrecked",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "The Norwegian Cruise Line canceled three more sailings after one of its liners ＿＿＿ with a cargo ship in theEnglish Channel affecting more than 2,000 passengers.",
+   "q": "The Norwegian Cruise Line canceled three more sailings after one of its liners ＿＿＿ with a cargo ship in the English Channel affecting more than 2,000 passengers.",
    "o": [
     "tangled",
     "stumbled",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b018'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Since its ＿＿＿ in February 1, 2000, the Coast Guard Administration has been responsible for the safety andsecurity of Taiwan’s coastline and waters.",
+   "q": "Since its ＿＿＿ in February 1, 2000, the Coast Guard Administration has been responsible for the safety and security of Taiwan’s coastline and waters.",
    "o": [
     "establishment",
     "precedence",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b018'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Drug abuse and trafficking of drugs continue to spread worldwide and almost every country in the world suffersa broad range of drug-related crime and violence. What does trafficking of mean in this sentence?",
+   "q": "Drug abuse and trafficking of drugs continue to spread worldwide and almost every country in the world suffers a broad range of drug-related crime and violence. What does trafficking of mean in this sentence?",
    "o": [
     "damage from",
     "transforming of",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b018'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "The captain cautioned all mariners that accidents could occur quickly and without warning to even the mostexperienced boaters, ＿＿＿ little or no time for anyone to put on a life jacket.",
+   "q": "The captain cautioned all mariners that accidents could occur quickly and without warning to even the most experienced boaters, ＿＿＿ little or no time for anyone to put on a life jacket.",
    "o": [
     "leaves",
     "leaving",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b018'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "At approximately 8:50 a.m. Badu Coast Guard received a call reporting that a vessel had ＿＿＿ due to a roguewave and that people on board were in need of immediate assistance.",
+   "q": "At approximately 8:50 a.m. Badu Coast Guard received a call reporting that a vessel had ＿＿＿ due to a rogue wave and that people on board were in need of immediate assistance.",
    "o": [
     "decomposed",
     "capsized",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b018'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "The system ＿＿＿ 17 radar installations deployed along the nation’s shore and is set to obtain more informationon surface currents, such as the Kuroshio current, as well as the tidal movement of the ocean.",
+   "q": "The system ＿＿＿ 17 radar installations deployed along the nation’s shore and is set to obtain more information on surface currents, such as the Kuroshio current, as well as the tidal movement of the ocean.",
    "o": [
     "undermines",
     "estimates",

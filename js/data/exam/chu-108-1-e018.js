@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e018'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "資料探勘（Data Mining）演算法或稱數據挖掘（Data Mining，DM）又稱資料庫中的知識發現（KnowledgeDiscover in Database，KDD）是指從大量資料中擷取出有意義的資訊，以便達成有效業務統計的一種資料分析方法。不包含下列何項？",
+   "q": "資料探勘（Data Mining）演算法或稱數據挖掘（Data Mining，DM）又稱資料庫中的知識發現（Knowledge Discover in Database，KDD）是指從大量資料中擷取出有意義的資訊，以便達成有效業務統計的一種資料分析方法。不包含下列何項？",
    "o": [
     "空間序列分析（Space Series Forecasting analysis）",
     "分類分析（Classification analysis）",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e018'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "在圖形（graph）上做廣度優先式搜尋（Breadth First Search, BFS），下列何者為最適用的資料結構（datastructure）？",
+   "q": "在圖形（graph）上做廣度優先式搜尋（Breadth First Search, BFS），下列何者為最適用的資料結構（data structure）？",
    "o": [
     "佇列（queue）",
     "連結串列（linked list）",

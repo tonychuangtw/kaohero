@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "在個案無關節活動度受限的情況下，以下那些關節活動度的測量，量角器的固定臂及移動臂一開始的擺放應呈90度？①髖關節外展（hip abduction） ②踝關節背屈（ankle dorsiflexion） ③踝關節外翻（ankleeversion）",
+   "q": "在個案無關節活動度受限的情況下，以下那些關節活動度的測量，量角器的固定臂及移動臂一開始的擺放應呈90度？①髖關節外展（hip abduction） ②踝關節背屈（ankle dorsiflexion） ③踝關節外翻（ankle eversion）",
    "o": [
     "僅①",
     "僅①②",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "個案在中樞神經系統受損後，姿勢控制的能力很可能會受到影響，治療師應針對有姿勢控制問題的中風個案，優先評估以下那些主要的項目，以確認個案姿勢控制機制？①翻正反應（righting reaction） ②正支持反應（positive supporting reaction） ③平衡反應（equilibrium reaction） ④ 聯合反應（associatedreaction） ⑤保護反應（protective reaction）",
+   "q": "個案在中樞神經系統受損後，姿勢控制的能力很可能會受到影響，治療師應針對有姿勢控制問題的中風個案，優先評估以下那些主要的項目，以確認個案姿勢控制機制？①翻正反應（righting reaction） ②正支持反應（positive supporting reaction） ③平衡反應（equilibrium reaction） ④ 聯合反應（associated reaction） ⑤保護反應（protective reaction）",
    "o": [
     "①②③",
     "②③④",

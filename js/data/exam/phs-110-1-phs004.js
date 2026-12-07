@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs004'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "社會學者 Ronald Andersen 1968 年提出健康服務利用行為模式（Behavioral Model of Health ServicesUtilization），用以探討不同因素對於病人醫療需求的影響。下列何者不包含在健康服務利用行為模式之中？",
+   "q": "社會學者 Ronald Andersen 1968 年提出健康服務利用行為模式（Behavioral Model of Health Services Utilization），用以探討不同因素對於病人醫療需求的影響。下列何者不包含在健康服務利用行為模式之中？",
    "o": [
     "個人特質（predisposition characteristics）",
     "能力因素（enabling characteristics）",

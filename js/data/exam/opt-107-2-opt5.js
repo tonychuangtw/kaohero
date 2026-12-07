@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['opt-107-2-opt5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "若幫一位有黃斑部病變低視能的病患配近用的眼鏡，其遠距離最佳矯正視力為 0.2，則依據 Kestenbaumrule，其參考的閱讀老花加入度（reading add）為多少？",
+   "q": "若幫一位有黃斑部病變低視能的病患配近用的眼鏡，其遠距離最佳矯正視力為 0.2，則依據 Kestenbaum rule，其參考的閱讀老花加入度（reading add）為多少？",
    "o": [
     "+2.00 D",
     "+3.00 D",

@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "在下列的 C 程式片段中，定義了一個結構和一個副程式：struct node {int data;struct node *next;};……void unknown(struct node *x, int value) {struct node *y = malloc(sizeof(struct node));y ->data = value;y ->next = x;x = y;}假設指標 p 指向一個以 struct node 建立起來的鏈結串列（linked list），且 node 內的 data 值依序為 1、2、3。則若執行完 unknown(p, 4)後，指標 p 指向的鏈結串列其 node 內的 data 值依序為何？",
+   "q": "在下列的 C 程式片段中，定義了一個結構和一個副程式：struct node {int data;struct node *next;};……void unknown(struct node *x, int value) {struct node *y = malloc(sizeof(struct node)); y ->data = value;y ->next = x;x = y;}假設指標 p 指向一個以 struct node 建立起來的鏈結串列（linked list），且 node 內的 data 值依序為 1、2、3。則若執行完 unknown(p, 4)後，指標 p 指向的鏈結串列其 node 內的 data 值依序為何？",
    "o": [
     "1、2、3、4",
     "1、2、3",
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "以國際標準組織（ISO）所制定的開放系統互連架構（OSI）為主，下列何種工作是呈現層（presentationlayer）所規範？",
+   "q": "以國際標準組織（ISO）所制定的開放系統互連架構（OSI）為主，下列何種工作是呈現層（presentation layer）所規範？",
    "o": [
     "錯誤更正",
     "最佳路徑選擇",

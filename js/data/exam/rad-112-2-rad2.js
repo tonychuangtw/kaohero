@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "有關化學位移假影（chemical shift artifact）的敘述，下列那些正確？①傳統梯度回訊（gradient echo）造影下，沿著頻率編碼（frequency encoding）方向產生 ②傳統梯度回訊造影下，沿著相位編碼（phaseencoding）方向產生 ③面回訊造影（echo planar imaging, EPI）下，沿著頻率編碼方向產生 ④面回訊造影（echo planar imaging, EPI）下，沿著相位編碼方向產生",
+   "q": "有關化學位移假影（chemical shift artifact）的敘述，下列那些正確？①傳統梯度回訊（gradient echo）造影下，沿著頻率編碼（frequency encoding）方向產生 ②傳統梯度回訊造影下，沿著相位編碼（phase encoding）方向產生 ③面回訊造影（echo planar imaging, EPI）下，沿著頻率編碼方向產生 ④面回訊造影（echo planar imaging, EPI）下，沿著相位編碼方向產生",
    "o": [
     "①③",
     "①④",

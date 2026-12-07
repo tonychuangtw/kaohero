@@ -1006,7 +1006,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "K 是Michaelis constant；VM max是代謝酵素最大排除速率。已知酒精的KM是100 mg/L，Vmax是12.8 mL/h；生體可用率為100 %。若今知一般交通法規所允許的呼氣酒精濃度為0.25 mg/L（相當於血液濃度525mg/L），此時酒精代謝速率為何（mL/h）？",
+   "q": "K 是Michaelis constant；V M max是代謝酵素最大排除速率。已知酒精的KM是100 mg/L，Vmax是12.8 mL/h；生體可用率為100 %。若今知一般交通法規所允許的呼氣酒精濃度為0.25 mg/L（相當於血液濃度525mg/L），此時酒精代謝速率為何（mL/h）？",
    "o": [
     "0.025",
     "0.032",

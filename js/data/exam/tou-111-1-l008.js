@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l008'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Mi abuelo nació en un pequeño pueblo de Salamanca. Cuando ＿＿＿ (tener) 16 años empezó atrabajar en la capital.",
+   "q": "Mi abuelo nació en un pequeño pueblo de Salamanca. Cuando ＿＿＿ (tener) 16 años empezó a trabajar en la capital.",
    "o": [
     "tiene",
     "tuviera",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l008'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A: Perdone, para ir al museo Prado?B: Siga todo recto. ＿＿＿ en la plaza López, lo encuentra a la derecha.",
+   "q": "A: Perdone, para ir al museo Prado? B: Siga todo recto. ＿＿＿ en la plaza López, lo encuentra a la derecha.",
    "o": [
     "Una vez",
     "Un momento",

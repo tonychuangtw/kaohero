@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在酒精代謝過程，下列那些酵素或代謝系統可將酒精（ethanol）代謝成 acetaldehyde？①alcoholdehydrogenase ②pyruvate dehydrogenase ③peroxisomal fatty acid oxidation system ④microsomalethanol oxidizing system",
+   "q": "在酒精代謝過程，下列那些酵素或代謝系統可將酒精（ethanol）代謝成 acetaldehyde？①alcohol dehydrogenase ②pyruvate dehydrogenase ③peroxisomal fatty acid oxidation system ④microsomal ethanol oxidizing system",
    "o": [
     "①③",
     "②③",

@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "顎舌肌（palatoglossus muscle），上咽縮肌（superior pharyngeal constrictor），莖突舌肌（styloglossusmuscle）有什麼共同作用？",
+   "q": "顎舌肌（palatoglossus muscle），上咽縮肌（superior pharyngeal constrictor），莖突舌肌（styloglossus muscle）有什麼共同作用？",
    "o": [
     "控制腭咽閥門（velopharyngeal valve）",
     "控制聲帶振動基頻",

@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['imm-114-1-immb007'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "美國於 2021 年 6 月發布首份「打擊國內恐怖主義國家戰略」(National Strategy for CounterDomestic Terrorism)，該文件在國家戰略中指出，國內暴力極端分子，尤其是認同那一種主義與反政府民兵意識形態者，對美國構成最持久和最致命的威脅？",
+   "q": "美國於 2021 年 6 月發布首份「打擊國內恐怖主義國家戰略」(National Strategy for Counter Domestic Terrorism)，該文件在國家戰略中指出，國內暴力極端分子，尤其是認同那一種主義與反政府民兵意識形態者，對美國構成最持久和最致命的威脅？",
    "o": [
     "理想主義",
     "白人至上主義",

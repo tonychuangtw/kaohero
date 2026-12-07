@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列那些方法適用於治療機能過度嗓音異常（hyperfunctional dysphonia）？①硬起聲法（hard attack）②哈欠－嘆氣法（yawn-sigh） ③吸氣發聲法（inhalation phonation） ④喉部周圍徒手按摩（manualcircumlaryngeal massage）",
+   "q": "下列那些方法適用於治療機能過度嗓音異常（hyperfunctional dysphonia）？①硬起聲法（hard attack）②哈欠－嘆氣法（yawn-sigh） ③吸氣發聲法（inhalation phonation） ④喉部周圍徒手按摩（manual circumlaryngeal massage）",
    "o": [
     "僅②④",
     "僅①③",
@@ -367,7 +367,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "吞嚥時，以下何者肌肉負責縮小咽部管徑得以擠壓食團往下傳送？①cricopharyngeus ②inferior pharyngealconstrictor ③stylopharyngeus ④superior pharyngeal constrictor ⑤middle pharyngeal constrictor",
+   "q": "吞嚥時，以下何者肌肉負責縮小咽部管徑得以擠壓食團往下傳送？①cricopharyngeus ②inferior pharyngeal constrictor ③stylopharyngeus ④superior pharyngeal constrictor ⑤middle pharyngeal constrictor",
    "o": [
     "①②④",
     "②④⑤",

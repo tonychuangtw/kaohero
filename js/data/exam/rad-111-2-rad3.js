@@ -1045,7 +1045,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "在正子電腦斷層造影儀中，下列何種方法可以減少互毀光子與偵檢器的作用深度效應（depth-of-interactioneffect）影響？",
+   "q": "在正子電腦斷層造影儀中，下列何種方法可以減少互毀光子與偵檢器的作用深度效應（depth-of-interaction effect）影響？",
    "o": [
     "使用電腦斷層掃描進行衰減校正",
     "增大正子斷層造影儀的晶體圓環大小",

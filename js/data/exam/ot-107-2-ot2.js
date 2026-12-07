@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "串珠飾是一種藉由選擇大小、顏色、形狀不一的塑膠彩珠，並透過特殊編織技巧將彩珠串起的自己動手做（DIY）休閒活動。根據美國職能治療學會2014年所制定的職能治療實務架構第三版（OccupationalTherapy Practice Framework, 3rd Edition），串珠飾這個活動，比較不需要下列那一種動作技巧（motorskill）？",
+   "q": "串珠飾是一種藉由選擇大小、顏色、形狀不一的塑膠彩珠，並透過特殊編織技巧將彩珠串起的自己動手做（DIY）休閒活動。根據美國職能治療學會2014年所制定的職能治療實務架構第三版（Occupational Therapy Practice Framework, 3rd Edition），串珠飾這個活動，比較不需要下列那一種動作技巧（motor skill）？",
    "o": [
     "操弄（manipulates）",
     "步調（paces）",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "當你在臨床上遇到即將出院的病人，詢問是否能額外付你費用，請你到家中繼續提供治療。你清楚地回答目前為全職的工作，並沒有多餘的時間能為他提供額外的治療，這是屬與那一種人際事件（interpersonalevents）？",
+   "q": "當你在臨床上遇到即將出院的病人，詢問是否能額外付你費用，請你到家中繼續提供治療。你清楚地回答目前為全職的工作，並沒有多餘的時間能為他提供額外的治療，這是屬與那一種人際事件（interpersonal events）？",
    "o": [
     "權力兩難（power dilemma）",
     "危機狀況（crisis point）",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "某醫院的職能治療管理者欲思考該部門之市場定位（positioning），這是屬於策略計畫（strategicplanning）的那一部分？",
+   "q": "某醫院的職能治療管理者欲思考該部門之市場定位（positioning），這是屬於策略計畫（strategic planning）的那一部分？",
    "o": [
     "選擇策略目標（selection of strategic goals）",
     "股東參與（stakeholder participation）",

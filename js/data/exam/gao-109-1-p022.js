@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p022'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "以兩期跨期消費模型分析社會安全計畫對儲蓄的影響時，退休效果（retirement effect）及遺產效果（bequesteffect）兩者對私人儲蓄的影響，下列敘述何者正確？",
+   "q": "以兩期跨期消費模型分析社會安全計畫對儲蓄的影響時，退休效果（retirement effect）及遺產效果（bequest effect）兩者對私人儲蓄的影響，下列敘述何者正確？",
    "o": [
     "兩者皆減少",
     "兩者皆增加",

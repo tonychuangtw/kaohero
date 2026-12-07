@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "與直接技術（direct technique）相比，間接技術（indirect technique）製作暫用性固定義齒（interim fixed partialdenture）的優點，下列敘述何者正確？①沒有聚合收縮（polymerization shrinkage） ②較精確的牙冠邊緣③較快速 ④較簡單",
+   "q": "與直接技術（direct technique）相比，間接技術（indirect technique）製作暫用性固定義齒（interim fixed partial denture）的優點，下列敘述何者正確？①沒有聚合收縮（polymerization shrinkage） ②較精確的牙冠邊緣③較快速 ④較簡單",
    "o": [
     "①②",
     "③④",
@@ -944,7 +944,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent5'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "關於口腔顏面肌肉功能的敘述，下列何者正確？①等張收縮（isotonic contraction）常見於關閉下顎咬穿食物時 ②等長收縮（isometric contraction）常見於上下齒間咬住東西（例如咬鉛筆）時 ③離心收縮（eccentriccontraction）意味著肌肉進行收縮時其長度卻伸長",
+   "q": "關於口腔顏面肌肉功能的敘述，下列何者正確？①等張收縮（isotonic contraction）常見於關閉下顎咬穿食物時 ②等長收縮（isometric contraction）常見於上下齒間咬住東西（例如咬鉛筆）時 ③離心收縮（eccentric contraction）意味著肌肉進行收縮時其長度卻伸長",
    "o": [
     "僅①",
     "僅①②",
@@ -1087,7 +1087,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent5'] = {
    "q": "關於顳顎關節障礙症的處理，以下敘述何者有誤？",
    "o": [
     "一般來說，應優先考慮採取可逆（reversible）且較不侵入性（non-invasive）的治療為主",
-    "常用的藥物包含非類固醇的消炎藥（non-steroid anti-inflammatory drugs，NSAID）與肌肉鬆弛劑（musclerelaxants）",
+    "常用的藥物包含非類固醇的消炎藥（non-steroid anti-inflammatory drugs，NSAID）與肌肉鬆弛劑（muscle relaxants）",
     "咬合板治療的有效機轉仍未完全明瞭，但是研究顯示其療效（treatment efficacy）可達百分之七十以上",
     "研究顯示，不可逆的手術治療方式雖具風險，但與長期療效明顯優於保守的可逆治療法"
    ],

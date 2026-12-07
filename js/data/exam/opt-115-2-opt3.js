@@ -23,7 +23,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt3'] = {
    "o": [
     "如果沒有破裂現象（break phenomenon），表示沒有散光",
     "可以利用厚度現象（thickness phenomenon）來找出散光的主要經緯度（principle meridians）",
-    "可以利用歪斜現象（skew phenomenon）來判斷是否找到散光的主要經緯度（principlemeridians）",
+    "可以利用歪斜現象（skew phenomenon）來判斷是否找到散光的主要經緯度（principle meridians）",
     "逆動（against motion）比順動（with motion），容易觀察與中和"
    ],
    "a": 3
@@ -90,7 +90,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt3'] = {
    "o": [
     "屈光性的兩眼不等視（anisometropia），宜選用隱形眼鏡，以減少兩眼不等像",
     "軸性的兩眼不等視，宜選用一般眼鏡，以減少兩眼不等像",
-    "軸性兩眼不等視在配戴一般眼鏡閱讀時，可能造成兩眼上下斜位（vertical misalignment of thetwo retinal images）",
+    "軸性兩眼不等視在配戴一般眼鏡閱讀時，可能造成兩眼上下斜位（vertical misalignment of the two retinal images）",
     "根據納普定律（Knapp's law）軸性兩眼不等視，配戴隱形眼鏡才不會有兩眼不等像"
    ],
    "a": 3,
@@ -169,7 +169,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "基底朝內聚散範圍（base in vergence range）：7/20/10 ，而基底朝外聚散範圍（base outvergence range）：15/25/10 ，下列何者為總融像聚散範圍（total fusional vergencerange）？",
+   "q": "基底朝內聚散範圍（base in vergence range）：7/20/10 ，而基底朝外聚散範圍（base out vergence range）：15/25/10 ，下列何者為總融像聚散範圍（total fusional vergence range）？",
    "o": [
     "15",
     "20",
@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "融像聚散功能不良（fusional vergence dysfunction）與眼調節功能不良（accommodativedysfunction）呈現類似的症狀。下列那兩方面的檢測可區分這兩種功能異常？①正負相對調節力（positive and negative relative accommodation） ②雙眼調節靈敏度（binocularaccommodative facility） ③聚散靈敏度（vergence facility） ④單眼調節靈敏度（monocular accommodative facility）",
+   "q": "融像聚散功能不良（fusional vergence dysfunction）與眼調節功能不良（accommodative dysfunction）呈現類似的症狀。下列那兩方面的檢測可區分這兩種功能異常？①正負相對調節力（positive and negative relative accommodation） ②雙眼調節靈敏度（binocular accommodative facility） ③聚散靈敏度（vergence facility） ④單眼調節靈敏度（monocular accommodative facility）",
    "o": [
     "僅①②",
     "僅③④",
@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt3'] = {
    "type": "single",
    "q": "關於利用動態網膜鏡檢查（dynamic retinoscopy）的方法與結果，下列何者最不適當？",
    "o": [
-    "配合單眼評估法（monocular estimation method），有異常代表病人對近工作距離（nearworking distance）的調節反應異常",
+    "配合單眼評估法（monocular estimation method），有異常代表病人對近工作距離（near working distance）的調節反應異常",
     "單眼評估法（monocular estimation method）小卡（MEM card）宜請病人用手拿著，在他習慣的工作距離操作",
     "配合貝氏網膜鏡（Bell retinoscopy）檢查，有異常代表病人對於移動目標有調節遲滯（accommodative lag）",
     "貝氏網膜鏡（Bell retinoscopy）檢查，由順動變成逆動的距離正常是15英吋（15 inches）左右"

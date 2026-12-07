@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e012'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "在教育組織文化中，下列何種敘述不符合謝恩（E. H. Schein）所主張的組織文化「基本假設」（basicassumption）的理念？",
+   "q": "在教育組織文化中，下列何種敘述不符合謝恩（E. H. Schein）所主張的組織文化「基本假設」（basic assumption）的理念？",
    "o": [
     "是對人際關係的假設",
     "是對人性本質之假設",

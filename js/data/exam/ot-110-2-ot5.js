@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "根據臨床觀察（Clinical Observation of Neuromotor Performance）評估，下列何者不是姿勢動作障礙（difficultywith posture）的臨床觀察表現？",
+   "q": "根據臨床觀察（Clinical Observation of Neuromotor Performance）評估，下列何者不是姿勢動作障礙（difficulty with posture）的臨床觀察表現？",
    "o": [
     "伸肌肌肉張力低",
     "平衡反應不良",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "動作技巧發展包含三個時期：認知期（cognitive stage）、聯結期（associative stage）、自動期（autonomousstage）。三種練習：①區段練習（blocked practice） ②隨機練習（random practice） ③分散練習（distributed practice）分別適合那個時期，請依序排列：",
+   "q": "動作技巧發展包含三個時期：認知期（cognitive stage）、聯結期（associative stage）、自動期（autonomous stage）。三種練習：①區段練習（blocked practice） ②隨機練習（random practice） ③分散練習（distributed practice）分別適合那個時期，請依序排列：",
    "o": [
     "①②③",
     "①③②",
@@ -444,7 +444,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot5'] = {
     "類別性任務困難（nominal task difficulty）取決於執行一項任務所需要的動作與知覺能力",
     "功能性任務困難（functional task difficulty）需考量執行任務者的技巧與練習狀況",
     "對同一件事情而言，初學者的功能性任務困難（functional task difficulty）較有經驗者高",
-    "隨機練習（random practice）比區段練習（blocked practice）更會增加類別性任務困難度（nominal taskdifficulty）"
+    "隨機練習（random practice）比區段練習（blocked practice）更會增加類別性任務困難度（nominal task difficulty）"
    ],
    "a": 3,
    "exp": "✅ (D) 隨機練習增加的是功能性任務困難（個案當下面對的挑戰），而非類別性任務困難；類別性任務困難由任務本身所需的動作與知覺能力決定，與練習安排無關，故錯誤。\n❌ (A) 類別性任務困難確實取決於任務本身所需的動作與知覺能力，敘述正確。\n❌ (B) 功能性任務困難須考量個案技巧與練習狀況，敘述正確。\n❌ (C) 同一任務對初學者的功能性任務困難較有經驗者高，敘述正確。\n📚 出處：動作學習理論；nominal vs. functional task difficulty（Gentile）"

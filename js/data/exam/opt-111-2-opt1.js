@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['opt-111-2-opt1'] = {
    "type": "single",
    "q": "有關光線由眼球進入大腦的視覺路徑的順序，下列何者正確？",
    "o": [
-    "視網膜→視神經（optic nerve）→視交叉（optic chiasma）→視徑（optic tract）→外側膝狀體（lateral geniculatebody）→視放射（optic radiation）→視覺皮質（visual cortex）",
+    "視網膜→視神經（optic nerve）→視交叉（optic chiasma）→視徑（optic tract）→外側膝狀體（lateral geniculate body）→視放射（optic radiation）→視覺皮質（visual cortex）",
     "視網膜→視神經→視徑→視交叉→外側膝狀體→視放射→視覺皮質",
     "視網膜→視神經→視交叉→外側膝狀體→視徑→視放射→視覺皮質",
     "視網膜→視神經→視徑→外側膝狀體→視交叉→視放射→視覺皮質"

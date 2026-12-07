@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A fire ＿＿＿ is a method of practicing how a building would be evacuated in the event of a fire orother emergencies.",
+   "q": "A fire ＿＿＿ is a method of practicing how a building would be evacuated in the event of a fire or other emergencies.",
    "o": [
     "drill",
     "alarm",
@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Firefighters and other officials have been ＿＿＿ to monitor the affected areas, as burning offarmlands and illegal foraging occur during this time of the year.",
+   "q": "Firefighters and other officials have been ＿＿＿ to monitor the affected areas, as burning of farmlands and illegal foraging occur during this time of the year.",
    "o": [
     "conducted",
     "controlled",
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Most policies of insurance against property damage do not provide ＿＿＿ for the consequence ofacts of God.",
+   "q": "Most policies of insurance against property damage do not provide ＿＿＿ for the consequence of acts of God.",
    "o": [
     "commendation",
     "compensation",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Firefighters battled the flames for almost ten hours, but were hampered with water supply issuesstemming from the nearest fire ＿＿＿ being over 3000 feet away.",
+   "q": "Firefighters battled the flames for almost ten hours, but were hampered with water supply issues stemming from the nearest fire ＿＿＿ being over 3000 feet away.",
    "o": [
     "hazard",
     "arson",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "The smoke emitted from oil ＿＿＿ contains gases and particulates that may have toxic effects onour bodies, much like exhaust emissions from motor vehicles or smoke from wood stoves.",
+   "q": "The smoke emitted from oil ＿＿＿ contains gases and particulates that may have toxic effects on our bodies, much like exhaust emissions from motor vehicles or smoke from wood stoves.",
    "o": [
     "conformation",
     "combustion",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b014'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Forest fires in northern Thailand are threatening to worsen the country’s air pollution, which hassent nearly 2 million people to hospitals with ＿＿＿ illnesses since the beginning of the year.",
+   "q": "Forest fires in northern Thailand are threatening to worsen the country’s air pollution, which has sent nearly 2 million people to hospitals with ＿＿＿ illnesses since the beginning of the year.",
    "o": [
     "respiratory",
     "reciprocated",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A fire is an emergent situation in any location. In a hospital with ＿＿＿ materials and gases, thesense of emergency is heightened.",
+   "q": "A fire is an emergent situation in any location. In a hospital with ＿＿＿ materials and gases, the sense of emergency is heightened.",
    "o": [
     "fireproof",
     "flammable",
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b014'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Fire doors are specialist doors which have been tested against the elements and purpose-built towithstand roaring fires for as long as possible. They enable buildings to ＿＿＿ and delay the spreadof fire from one area to another, and form a crucial part of a passive fire protection strategy.",
+   "q": "Fire doors are specialist doors which have been tested against the elements and purpose-built to withstand roaring fires for as long as possible. They enable buildings to ＿＿＿ and delay the spread of fire from one area to another, and form a crucial part of a passive fire protection strategy.",
    "o": [
     "compartmentalize",
     "communicate",
@@ -825,7 +825,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b014'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, what has the industry done to reduce fatalities, injuries, and propertydamage due to fire?",
+   "q": "According to the passage, what has the industry done to reduce fatalities, injuries, and property damage due to fire?",
    "o": [
     "Adjust fire safety strategies continuously.",
     "Deregulate safety regulations targeting buildings specifically.",
@@ -842,10 +842,10 @@ window.APP_EXAM_PAPERS['pol-112-1-b014'] = {
    "type": "single",
    "q": "According to the passage, what is required to ensure fire safety in buildings?",
    "o": [
-    "Fire safety facilities and adequate training are both needed to enable adequate fire responseperformances by the building’s occupants.",
-    "Building industries reduce the uses of plastics in a wide and growing range of building andconstruction applications.",
-    "Civil servants implement national and regional fire safety regulations targeting buildingsspecifically.",
-    "The management leaves the responsibility for independent and adequate fire responseperformances to building occupants."
+    "Fire safety facilities and adequate training are both needed to enable adequate fire response performances by the building’s occupants.",
+    "Building industries reduce the uses of plastics in a wide and growing range of building and construction applications.",
+    "Civil servants implement national and regional fire safety regulations targeting buildings specifically.",
+    "The management leaves the responsibility for independent and adequate fire response performances to building occupants."
    ],
    "psg": "Fire is one of humankind’s most significant discoveries, but it can also be a great source of danger in accidents. On average 8 in 1,000,000 people are killed annually in Europe, and more are hospitalized due to fire. Fortunately, governments that have continuously adjusted fire safety strategies have addressed this risk. As a positive result, in the past 30 years, fire deaths dropped by 65% in Europe. Buildings notably represent an important part of the places where fire has fatal consequences. Therefore, numerous national and regional fire safety regulations have been implemented targeting buildings specifically. Plastics are used in various building and construction applications, from durable pipes and window frames to state-of-the-art insulation solutions. Over the years, the industry has increased efforts to develop plastic materials, products, and construction solutions with lower ignitability and limited impact on fire spread, contributing to the ongoing reduction of fatalities, injuries, and property damage due to fire. The most crucial aspect of a building’s safety in the face of fire is the possibility of a safe escape. A necessary precondition is that fire safety facilities enable independent and adequate fire response performances by the building’s occupants. In practice, the measures currently required by law do not always provide the support people need in burning buildings. Fire evacuation is essential to bring fire safety measures into line with occupants’ needs during an incident. Training and education at all levels play a vital part in this. The management responsible for a building must ensure that the occupants understand how to behave in the event of a fire. Fire safety has always been and continues to be a major objective for the industry and an integral part of product design and manufacturing. However, to provide adequate fire safety in buildings, consideration must be given to various connected design and use aspects. In addition, training and education to help building occupants respond adequately in the face of fire also plays a vital role in building fire safety.",
    "a": 0,

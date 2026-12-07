@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['vet-109-1-vet2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "於兩相式模式（two-state model）中，Neutral agonists 的作用大約相似於典型受體理論（classic receptortheory）中的：",
+   "q": "於兩相式模式（two-state model）中，Neutral agonists 的作用大約相似於典型受體理論（classic receptor theory）中的：",
    "o": [
     "全致效劑（full agonists）",
     "部分拮抗劑（partial agonists）",

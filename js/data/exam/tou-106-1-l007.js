@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "In der Öffentlichkeit wie z.B. am Flughafen oder am Bahnhof ist Rauchen streng ______. Man soll daraufachten.",
+   "q": "In der Öffentlichkeit wie z.B. am Flughafen oder am Bahnhof ist Rauchen streng ______. Man soll darauf achten.",
    "o": [
     "verbieten",
     "verbietend",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "In Wien kommen jedes Jahr Millionen Besucher. Es gibt viele ______ in der Stadt, wie z.B. Hofburg,Schloss Schönbrunn, usw.",
+   "q": "In Wien kommen jedes Jahr Millionen Besucher. Es gibt viele ______ in der Stadt, wie z.B. Hofburg, Schloss Schönbrunn, usw.",
    "o": [
     "Sehenswürdigkeiten",
     "Spezialitäten",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Die Deutschen haben viel Urlaub und reisen gern. Die ______ Reiseländer sind Spanien, Italien undÖsterreich.",
+   "q": "Die Deutschen haben viel Urlaub und reisen gern. Die ______ Reiseländer sind Spanien, Italien und Österreich.",
    "o": [
     "beliebte",
     "beliebter",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Kein anderes Volk auf der Welt fährt so oft in den Urlaub, wie Deutschen. Mehr als drei ______ allerBundesbürger verlassen mindestens einmal pro Jahr ihre eigenen vier Wände.",
+   "q": "Kein anderes Volk auf der Welt fährt so oft in den Urlaub, wie Deutschen. Mehr als drei ______ aller Bundesbürger verlassen mindestens einmal pro Jahr ihre eigenen vier Wände.",
    "o": [
     "vierte",
     "viertel",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Am Bodensee grenzen drei ______ Länder aneinander: Deutschland, Österreich und die Schweiz. Hiernennt man Dreiländereck.",
+   "q": "Am Bodensee grenzen drei ______ Länder aneinander: Deutschland, Österreich und die Schweiz. Hier nennt man Dreiländereck.",
    "o": [
     "deutschsprachige",
     "deutschsprachiger",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "In Taiwan gibt es eine Geschwindigkeitsbeschränkung. Wenn ein Autofahrer zu schnell fährt, wird ein Fotovon ihm gemacht. Und die Polizei schickt ______ _______ später.",
+   "q": "In Taiwan gibt es eine Geschwindigkeitsbeschränkung. Wenn ein Autofahrer zu schnell fährt, wird ein Foto von ihm gemacht. Und die Polizei schickt ______ _______ später.",
    "o": [
     "ihm, es",
     "es, ihm",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Wer einen Überblick ______ Hamburg bekommen möchte, fährt am besten zur Hauptkirche SanktMichaelis, ein Wahrzeichen der Hansestadt.",
+   "q": "Wer einen Überblick ______ Hamburg bekommen möchte, fährt am besten zur Hauptkirche Sankt Michaelis, ein Wahrzeichen der Hansestadt.",
    "o": [
     "über",
     "an",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Wir wollen in die Innenstadt fahren. Zuerst fahren wir geradeaus, ______ das Museum herum, dann links indie Goethestraße.",
+   "q": "Wir wollen in die Innenstadt fahren. Zuerst fahren wir geradeaus, ______ das Museum herum, dann links in die Goethestraße.",
    "o": [
     "an",
     "um",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: Peter, du warst gestern bei dem Vortrag von Herrn Weber. Wie war es?B: Na ja, ich fand es nichtssagend.Wie fand Peter den Vortrag?",
+   "q": "A: Peter, du warst gestern bei dem Vortrag von Herrn Weber. Wie war es? B: Na ja, ich fand es nichtssagend. Wie fand Peter den Vortrag?",
    "o": [
     "Er ist sprachlos.",
     "Er möchte nicht sagen.",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A: Hast du deinem Vater schon zum Geburtstag gratuliert?B: ...Welche Antwort passt nicht?",
+   "q": "A: Hast du deinem Vater schon zum Geburtstag gratuliert? B: ...Welche Antwort passt nicht?",
    "o": [
     "Na klar. Ich habe ihn gerade angerufen.",
     "Am Samstagmittag findet eine Geburtstagsparty bei ihm statt.",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A: Morgen, Frau Roth. Na, Sie sehen ganz erholt aus.B: ...Welche Antwort passt nicht?",
+   "q": "A: Morgen, Frau Roth. Na, Sie sehen ganz erholt aus. B: ...Welche Antwort passt nicht?",
    "o": [
     "Oh ja, meine Familie und ich sind gerade vom Urlaub zurückgekommen.",
     "Danke. Sie sind auch sehr erfrischt und munter.",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A: ...B: Einen Augenblick bitte. Ich komme gleich.Welche Frage passt nicht?",
+   "q": "A: ...B: Einen Augenblick bitte. Ich komme gleich. Welche Frage passt nicht?",
    "o": [
     "Könnten Sie mir bitte etwas Eissig bringen?",
     "Die Rechnung, bitte!",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A: ...B: Moment ... , richtig, ein Einzelzimmer mit Dusche für zwei Nächte.Welche Aussage passt nicht?",
+   "q": "A: ...B: Moment ... , richtig, ein Einzelzimmer mit Dusche für zwei Nächte. Welche Aussage passt nicht?",
    "o": [
     "Guten Tag, mein Name ist Hartmann. Ich habe reserviert.",
     "Hallo, ich würde mich gern anmelden.",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A: ...B: Ich kann mich noch nicht entscheiden.Welche Frage passt nicht?",
+   "q": "A: ...B: Ich kann mich noch nicht entscheiden. Welche Frage passt nicht?",
    "o": [
     "Dürfte ich Sie etwas fragen?",
     "Sie wünschen?",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "______mein Opa zu Besuch kam, brachte er uns immer Geschenke mit. Er ist aber leider im letzten Jahrverstorben.",
+   "q": "______mein Opa zu Besuch kam, brachte er uns immer Geschenke mit. Er ist aber leider im letzten Jahr verstorben.",
    "o": [
     "Als",
     "Wenn",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Lisa ist nächsten Monat zu einer Hochzeitsfeier eingeladen. Aber sie macht sich schon jetzt Sorgen, was siesich anziehen soll. Welches Sprichwort kann man ihr am besten dazu sagen?",
+   "q": "Lisa ist nächsten Monat zu einer Hochzeitsfeier eingeladen. Aber sie macht sich schon jetzt Sorgen, was sie sich anziehen soll. Welches Sprichwort kann man ihr am besten dazu sagen?",
    "o": [
     "Kommt Zeit, kommt Rat.",
     "Wer anderen eine Grube gräbt, fällt selbst hinein.",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Tut mir leid! Ich habe ______Bargeld ______Kreditkarte dabei. Ich habe meine Geldbörse zu Hausevergessen.",
+   "q": "Tut mir leid! Ich habe ______Bargeld ______Kreditkarte dabei. Ich habe meine Geldbörse zu Hause vergessen.",
    "o": [
     "nicht nur, sondern auch",
     "entweder, oder",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Auf einer Reise in Deutschland bekommt Gabis Vater Kopfschmerzen. Wo kann sie Aspirin-Tabletten fürihn kaufen?",
+   "q": "Auf einer Reise in Deutschland bekommt Gabis Vater Kopfschmerzen. Wo kann sie Aspirin-Tabletten für ihn kaufen?",
    "o": [
     "In einer Bäckerei.",
     "In einer Apotheke.",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Andreas war krank und konnte nicht zum Unterricht kommen. Zur Entschuldigung legte er dem Kursleiterein ärztliches ______vor.",
+   "q": "Andreas war krank und konnte nicht zum Unterricht kommen. Zur Entschuldigung legte er dem Kursleiter ein ärztliches ______vor.",
    "o": [
     "Urkunde",
     "Attest",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "A: Entschuldigung! Wie komme ich zum Brandenburger Tor? B: Sie können an der Bushaltestelle dortgegenüber ______nehmen.",
+   "q": "A: Entschuldigung! Wie komme ich zum Brandenburger Tor? B: Sie können an der Bushaltestelle dort gegenüber ______nehmen.",
    "o": [
     "einen der demnächst kommenden Busse",
     "einen demnächst kommenden Busse",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Die Welt verändert sich stetig und immer schneller in allen Bereichen. Neue Technologien verändernunsere Lebensgewohnheiten. Was heute gut ist, ist morgen schon ______.",
+   "q": "Die Welt verändert sich stetig und immer schneller in allen Bereichen. Neue Technologien verändern unsere Lebensgewohnheiten. Was heute gut ist, ist morgen schon ______.",
    "o": [
     "warme Milch",
     "süßer Wein",

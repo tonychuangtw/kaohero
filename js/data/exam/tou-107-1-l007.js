@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Die Tasche habe ich in KDW gekauft, ＿＿＿ ich letzten Sommer in Berlin Urlaub gemachthabe.",
+   "q": "Die Tasche habe ich in KDW gekauft, ＿＿＿ ich letzten Sommer in Berlin Urlaub gemacht habe.",
    "o": [
     "wenn",
     "als",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Ich studiere ＿＿＿ drei Jahren in Berlin und nächstes Jahr werde ich ＿＿＿ acht Wochen nachJapan fahren und da ein Praktikum machen.",
+   "q": "Ich studiere ＿＿＿ drei Jahren in Berlin und nächstes Jahr werde ich ＿＿＿ acht Wochen nach Japan fahren und da ein Praktikum machen.",
    "o": [
     "für … mit",
     "seit … für",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "(Am Telefon): “Guten Tag. Mein Name ist Claudia Hoffmann. Ich habe Ihre Anzeige gelesen. Siesuchen eine Praktikantin im ＿＿＿ Tourismus. Ist die ＿＿＿ noch frei?”",
+   "q": "(Am Telefon): “Guten Tag. Mein Name ist Claudia Hoffmann. Ich habe Ihre Anzeige gelesen. Sie suchen eine Praktikantin im ＿＿＿ Tourismus. Ist die ＿＿＿ noch frei?”",
    "o": [
     "Abteilung … Praktikum",
     "Beruf … Arbeit",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "A: Wir machen morgen einen Ausflug am Bodensee. Kommst du mit?B: Nein, tut mir leid.A: Ach, du ＿＿＿ kommen, da bin ich mir ganz sicher, aber du ＿＿＿ einfach nicht.",
+   "q": "A: Wir machen morgen einen Ausflug am Bodensee. Kommst du mit? B: Nein, tut mir leid.A: Ach, du ＿＿＿ kommen, da bin ich mir ganz sicher, aber du ＿＿＿ einfach nicht.",
    "o": [
     "sollst … kannst",
     "kannst … willst",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Möchten Sie ein Auto in Deutschland mieten? Dann ＿＿＿ Sie zuerst einen internationalenhaben.",
+   "q": "Möchten Sie ein Auto in Deutschland mieten? Dann ＿＿＿ Sie zuerst einen internationalen haben.",
    "o": [
     "können … Ausweis",
     "brauchen … Pass",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "A: Wenn es am Wochenende regnet, was soll ich tun?B: ＿＿＿ dich zu Hause aus und ＿＿＿ fern.",
+   "q": "A: Wenn es am Wochenende regnet, was soll ich tun? B: ＿＿＿ dich zu Hause aus und ＿＿＿ fern.",
    "o": [
     "Ruh … sieh",
     "Ruhst … sieh",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Für den ＿＿＿ ins Museum müssen Kinder und Schüler nicht den Normalpreis zahlen. Siebekommen eine ＿＿＿ .",
+   "q": "Für den ＿＿＿ ins Museum müssen Kinder und Schüler nicht den Normalpreis zahlen. Sie bekommen eine ＿＿＿ .",
    "o": [
     "Besichtigung … Einführung",
     "Besuch … Sonderangebot",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "A: Entschuldigung, wie komme ich zum Bahnhof?B: Gehen Sie immer geradeaus ＿＿＿ Bahnhofstraße, dann links.",
+   "q": "A: Entschuldigung, wie komme ich zum Bahnhof? B: Gehen Sie immer geradeaus ＿＿＿ Bahnhofstraße, dann links.",
    "o": [
     "zum",
     "bis zur",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Das Auto war erst ＿＿＿ einem Monat in Reparatur, aber ＿＿＿ drei Tagen funktioniert eswieder nicht mehr.",
+   "q": "Das Auto war erst ＿＿＿ einem Monat in Reparatur, aber ＿＿＿ drei Tagen funktioniert es wieder nicht mehr.",
    "o": [
     "seit … vor",
     "vor … für",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: Na, wie ist deine Arbeit? Bist du zufrieden?B: Na ja, das Gehalt ist in Ordnung, aber ich möchte ＿＿＿ nur halbtags arbeiten.",
+   "q": "A: Na, wie ist deine Arbeit? Bist du zufrieden? B: Na ja, das Gehalt ist in Ordnung, aber ich möchte ＿＿＿ nur halbtags arbeiten.",
    "o": [
     "anderes",
     "besser",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ Theaterticket ist das?B: Das ist das Theaterticket von meiner Frau.",
+   "q": "A: ＿＿＿ Theaterticket ist das? B: Das ist das Theaterticket von meiner Frau.",
    "o": [
     "Wer",
     "Wessen",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Trotz des heftigen Regens besichtigt die Reisegruppe das Schloss Neuschwanstein. WelcheAussage ist richtig?",
+   "q": "Trotz des heftigen Regens besichtigt die Reisegruppe das Schloss Neuschwanstein. Welche Aussage ist richtig?",
    "o": [
     "Da es heftig regnet, besucht die Reisegruppe das Schloss Neuschwanstein nicht.",
     "Obwohl die Reisegruppe das Schloss Neuschwanstein besichtigt, regnet es heftig.",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Das Schloss Neuschwanstein ist eine der bekanntesten Sehenswürdigkeiten Deutschlands. Dasheißt:",
+   "q": "Das Schloss Neuschwanstein ist eine der bekanntesten Sehenswürdigkeiten Deutschlands. Das heißt:",
    "o": [
     "Das Schloss Neuschwanstein ist die bekannteste Sehenswürdigkeit in Deutschland.",
     "Das Schloss Neuschwanstein ist eine deutsche Sehenswürdigkeit.",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Tageskarte Sommersaison 2018 im Angebot (Normaltarif:€47,50): Kinder unter 4 Jahren: Eintrittfrei; Kinder: ab 4 Jahre bis einschließlich 11 Jahre €37,00; Gäste 60+ €37,00. Sven ist 11 Jahre alt.Was kostet sein Tagesticket?",
+   "q": "Tageskarte Sommersaison 2018 im Angebot (Normaltarif:€47,50): Kinder unter 4 Jahren: Eintritt frei; Kinder: ab 4 Jahre bis einschließlich 11 Jahre €37,00; Gäste 60+ €37,00. Sven ist 11 Jahre alt. Was kostet sein Tagesticket?",
    "o": [
     "Kostenlos.",
     "€47,50.",
@@ -719,12 +719,12 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Touristen aus Ländern außerhalb der EU können in Deutschland einkaufen und bekommen bei derAusreise einen Teil der Mehrwertsteuer zurück. Welche Aussage ist richtig?",
+   "q": "Touristen aus Ländern außerhalb der EU können in Deutschland einkaufen und bekommen bei der Ausreise einen Teil der Mehrwertsteuer zurück. Welche Aussage ist richtig?",
    "o": [
     "In Deutschland können alle Touristen bei der Ausreise die Mehrwertsteuer zurückbekommen.",
-    "Bei der Ausreise kann den Touristen aus Ländern außerhalb der EU die Mehrwertsteuer vollrückerstattet werden.",
+    "Bei der Ausreise kann den Touristen aus Ländern außerhalb der EU die Mehrwertsteuer voll rückerstattet werden.",
     "In Deutschland gibt es nur beim Kauf von Luxusartikeln die Mehrwertsteuer.",
-    "In Deutschland kann den Touristen aus Ländern außerhalb der EU die Mehrwertsteuer teilweiserückerstattet werden."
+    "In Deutschland kann den Touristen aus Ländern außerhalb der EU die Mehrwertsteuer teilweise rückerstattet werden."
    ],
    "a": 3,
    "exp": "✅ (D) 原文說歐盟以外國家的旅客在出境時可取回「一部分」加值稅（einen Teil der Mehrwertsteuer），與 D 的 teilweise rückerstattet 完全對應。\n❌ (A) 錯在「所有旅客」，退稅僅限歐盟以外國家的旅客。\n❌ (B) 錯在「全額」（voll），原文只說部分退還。\n❌ (C) 加值稅適用於一般商品，並非只有奢侈品才課徵。\n📚 出處：德語閱讀：Mehrwertsteuer 退稅規定與語意等值"
@@ -915,11 +915,11 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Wenn am Flughafen das eigene Gepäck fehlt, sollte man gleich den Lost-&-Found-Schalteraufsuchen. Was ist richtig?",
+   "q": "Wenn am Flughafen das eigene Gepäck fehlt, sollte man gleich den Lost-&-Found-Schalter aufsuchen. Was ist richtig?",
    "o": [
-    "Wenn man am Flughafen sein Gepäck nicht findet, sollte man gleich die Gepäckvermittlungaufsuchen.",
+    "Wenn man am Flughafen sein Gepäck nicht findet, sollte man gleich die Gepäckvermittlung aufsuchen.",
     "Wenn man einen Diebstahl anzeigt, geht man gleich zur Gepäckvermittlung.",
-    "Wenn man am Flughafen Übergepäck hat, sollte man gleich den Lost-&-Found-Schalteraufsuchen.",
+    "Wenn man am Flughafen Übergepäck hat, sollte man gleich den Lost-&-Found-Schalter aufsuchen.",
     "Der Lost-&-Found-Schalter am Flughafen hilft bei der Gepäckkontrolle."
    ],
    "a": 0,
@@ -929,12 +929,12 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Die drei Bundesländer mit den meisten Staumeldungen waren 2017 Nordrhein-Westfalen, Bayernund Baden-Württemberg. Was ist richtig?",
+   "q": "Die drei Bundesländer mit den meisten Staumeldungen waren 2017 Nordrhein-Westfalen, Bayern und Baden-Württemberg. Was ist richtig?",
    "o": [
-    "2017 gab es in den drei Bundesländern Nordrhein-Westfalen, Bayern und Baden-Württembergdie meisten Staus.",
-    "2017 standen die Autofahrer aus Nordrhein-Westfalen, Bayern und Baden-Württemberg ständigim Stau.",
-    "2017 haben die Autofahrer aus Nordrhein-Westfalen, Bayern und Baden-Württemberg kaum imStau gestanden.",
-    "2017 war der Verkehr auf den Autobahnen in Nordrhein-Westfalen, Bayern undBaden-Württemberg sehr fließend."
+    "2017 gab es in den drei Bundesländern Nordrhein-Westfalen, Bayern und Baden-Württemberg die meisten Staus.",
+    "2017 standen die Autofahrer aus Nordrhein-Westfalen, Bayern und Baden-Württemberg ständig im Stau.",
+    "2017 haben die Autofahrer aus Nordrhein-Westfalen, Bayern und Baden-Württemberg kaum im Stau gestanden.",
+    "2017 war der Verkehr auf den Autobahnen in Nordrhein-Westfalen, Bayern und Baden-Württemberg sehr fließend."
    ],
    "a": 0,
    "exp": "✅ (A) die meisten Staumeldungen 指塞車通報數量最多，等同這三個邦的塞車情形最多，A 與原句完全對應。\n❌ (B) ständig im Stau（一直塞在路上）把程度誇大成持續狀態，原句只說通報數最多。\n❌ (C) kaum（幾乎不）與「最多」相反。\n❌ (D) 交通順暢與塞車通報最多互相矛盾。\n📚 出處：德語閱讀：Stau 相關詞彙與最高級語意判讀"
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Reiseführer: “Lernen Sie den Rhein kennen und ＿＿＿ Sie die Tour auf unserem PanoramaschiffLoreley!”",
+   "q": "Reiseführer: “Lernen Sie den Rhein kennen und ＿＿＿ Sie die Tour auf unserem Panoramaschiff Loreley!”",
    "o": [
     "vereinbaren",
     "genießen",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "Der etwa 4 km lange Rundweg bietet die schönsten Stadtansichten von Heidelberg. Was zähltnicht dazu?",
+   "q": "Der etwa 4 km lange Rundweg bietet die schönsten Stadtansichten von Heidelberg. Was zählt nicht dazu?",
    "o": [
     "Die Heidelberger Altstadt.",
     "Die Alte Brücke.",

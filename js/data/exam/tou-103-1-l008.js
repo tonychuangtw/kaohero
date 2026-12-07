@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Durante las vacaciones en Cancún el año pasado, todos los días Ana _________ en el restaurante cerca de lapiscina.",
+   "q": "Durante las vacaciones en Cancún el año pasado, todos los días Ana _________ en el restaurante cerca de la piscina.",
    "o": [
     "comía",
     "come",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "También les hago a _________ las reservaciones en los hoteles y los conecto con hermosas giras y excursiones engrupos.",
+   "q": "También les hago a _________ las reservaciones en los hoteles y los conecto con hermosas giras y excursiones en grupos.",
    "o": [
     "mis clientes",
     "mi agente",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A:Alicia está colada por Gonzalo, es evidente.B:________________",
+   "q": "A:Alicia está colada por Gonzalo, es evidente. B:________________",
    "o": [
     "Sí, a él también le gusta ella.",
     "¿Y no se aburre?",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A: Y, ¿viste a Antonio?B:Sí, pasó a nuestro lado pero se hizo el sueco.",
+   "q": "A: Y, ¿viste a Antonio? B:Sí, pasó a nuestro lado pero se hizo el sueco.",
    "o": [
     "No nos vio.",
     "Hizo como que no nos conocía, no nos saludó.",

@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "The officers carefully searched the area for any ＿＿＿ that could help identify the suspect involvedin the robbery.",
+   "q": "The officers carefully searched the area for any ＿＿＿ that could help identify the suspect involved in the robbery.",
    "o": [
     "equipment",
     "audience",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Many road accidents happen because drivers are ＿＿＿ by their mobile phones and fail to see thered light.",
+   "q": "Many road accidents happen because drivers are ＿＿＿ by their mobile phones and fail to see the red light.",
    "o": [
     "distracted",
     "delivered",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "When officers are driving through the neighborhood, it is important to ＿＿＿ any suspiciousbehavior and report it to the station immediately.",
+   "q": "When officers are driving through the neighborhood, it is important to ＿＿＿ any suspicious behavior and report it to the station immediately.",
    "o": [
     "utilize",
     "observe",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "According to the Domestic Violence Prevention Act, medical professionals are ＿＿＿ reporterswith a legal obligation to report suspected cases. Whenever they treat a patient with injuries relatedto domestic violence, they are duty-bound to notify the local competent authority.",
+   "q": "According to the Domestic Violence Prevention Act, medical professionals are ＿＿＿ reporterswith a legal obligation to report suspected cases. Whenever they treat a patient with injuries related to domestic violence, they are duty-bound to notify the local competent authority.",
    "o": [
     "mandatory",
     "reliable",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "The main responsibility of a traffic officer is to ＿＿＿ road safety laws, such as speed limits, toprevent accidents.",
+   "q": "The main responsibility of a traffic officer is to ＿＿＿ road safety laws, such as speed limits, to prevent accidents.",
    "o": [
     "enforce",
     "endure",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Despite the absence of a signed treaty, Taiwanese law enforcement agencies still strived to obtainbank records from Singapore for the corruption case via mutual legal ＿＿＿ channels.",
+   "q": "Despite the absence of a signed treaty, Taiwanese law enforcement agencies still strived to obtain bank records from Singapore for the corruption case via mutual legal ＿＿＿ channels.",
    "o": [
     "action",
     "assistance",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "In an effort to solve this criminal case as quickly as possible, the investigative team has set upa ＿＿＿ for members of the public to call in and provide reports.",
+   "q": "In an effort to solve this criminal case as quickly as possible, the investigative team has set up a ＿＿＿ for members of the public to call in and provide reports.",
    "o": [
     "hotline",
     "committee",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "The police will set up DUI checkpoints on several main streets every holiday weekend. Once theofficer smells alcohol inside the car, the driver will be requested to perform the field ＿＿＿ test bythe roadside.",
+   "q": "The police will set up DUI checkpoints on several main streets every holiday weekend. Once the officer smells alcohol inside the car, the driver will be requested to perform the field ＿＿＿ test bythe roadside.",
    "o": [
     "blood",
     "sobriety",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "The department decided to increase patrols in the city center to ＿＿＿ potential criminals fromcommitting robberies during the holiday season.",
+   "q": "The department decided to increase patrols in the city center to ＿＿＿ potential criminals from committing robberies during the holiday season.",
    "o": [
     "detach",
     "declare",

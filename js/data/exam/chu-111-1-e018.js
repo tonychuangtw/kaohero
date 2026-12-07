@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e018'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "現代的作業系統通常在下列那兩種模式下交互運行？①使用者模式（user mode） ②實體模式（physicalmode） ③特權模式（privileged mode） ④核心模式（kernel mode）",
+   "q": "現代的作業系統通常在下列那兩種模式下交互運行？①使用者模式（user mode） ②實體模式（physical mode） ③特權模式（privileged mode） ④核心模式（kernel mode）",
    "o": [
     "使用者模式與實體模式",
     "實體模式與特權模式",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e018'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "若關聯綱要（relation schema）R（A, B, C, D, E）已符合 1NF（第一正規式） ，但具有以下功能相依（functionaldependency）：{B}→{C}以及{D}→{E}。下列敘述何者正確？",
+   "q": "若關聯綱要（relation schema）R（A, B, C, D, E）已符合 1NF（第一正規式） ，但具有以下功能相依（functional dependency）：{B}→{C}以及{D}→{E}。下列敘述何者正確？",
    "o": [
     "將 R 拆解為 R1（A, B, C）與 R2（D, E）可以符合 2NF（第二正規式）",
     "將 R 拆解為 R1（A, D, E）與 R2（B, C）可以符合 2NF（第二正規式）",

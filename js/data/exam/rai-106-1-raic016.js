@@ -533,7 +533,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "如圖變壓器交連電晶體放大器，若電晶體 Q 的電流增益為 β = 100，Is = 10 mA，熱電壓（thermalvoltage）VT = 25 mV，圈數比 n = 10；試求由負載端 RL 側看入的輸出阻抗 Ro 約為多少？",
+   "q": "如圖變壓器交連電晶體放大器，若電晶體 Q 的電流增益為 β = 100，Is = 10 mA，熱電壓（thermal voltage）VT = 25 mV，圈數比 n = 10；試求由負載端 RL 側看入的輸出阻抗 Ro 約為多少？",
    "o": [
     "250 mΩ",
     "25 mΩ",

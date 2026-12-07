@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Erhardt Developmental Vision Assessment量測嬰兒視覺的動作成分（motor components ofvision），不包括以下何要素？",
+   "q": "Erhardt Developmental Vision Assessment量測嬰兒視覺的動作成分（motor components of vision），不包括以下何要素？",
    "o": [
     "眼球注視（fixation）",
     "反射視覺型態（reflexive visual patterns）",
@@ -582,9 +582,9 @@ window.APP_EXAM_PAPERS['ot-103-1-ot5'] = {
    "q": "關於兒童職能治療領域使用的標準化測驗之內容和「國際健康功能與身心障礙分類」（International Classification of Functioning, Disability, and Health）之關係，下列敘述何者正確？",
    "o": [
     "加拿大職能表現評量（Canadian Occupational Performance Measure）主要是測量身體功能（body function）",
-    "學校功能評量表（School Function Assessment）主要是測量活動及參與（activity andparticipation）",
+    "學校功能評量表（School Function Assessment）主要是測量活動及參與（activity and participation）",
     "兒童身心障礙評估量表（Pediatric Evaluation of Disability Inventory）主要是測量環境因素（environmental factor）",
-    "感覺處理能力剖析量表（Sensory Profile）主要是測量活動及參與（activity andparticipation）"
+    "感覺處理能力剖析量表（Sensory Profile）主要是測量活動及參與（activity and participation）"
    ],
    "a": 1,
    "exp": "✅ (B) 學校功能評量表（SFA）評量學童在學校環境中的功能性任務與活動表現，屬於 ICF 中「活動及參與」面向的測驗。\n❌ (A) 加拿大職能表現評量（COPM）以個案自評職能表現與滿意度，屬活動及參與，並非身體功能。\n❌ (C) 兒童身心障礙評估量表（PEDI）評估功能性技巧與照顧者協助程度，屬活動及參與，而非環境因素。\n❌ (D) 感覺處理能力剖析量表（Sensory Profile）評量感覺處理模式，屬身體功能層面，非活動及參與。\n📚 出處：小兒職能治療學；ICF 架構與常用標準化測驗之對應（SFA、PEDI、COPM、Sensory Profile）"
@@ -765,8 +765,8 @@ window.APP_EXAM_PAPERS['ot-103-1-ot5'] = {
    "type": "single",
    "q": "下列有關選擇輪椅的敘述，何者錯誤？",
    "o": [
-    "若孩童的頭部及軀幹控制較差，需要減輕骨盆的壓力時，可使用空間傾斜式輪椅（tilt-in-spacewheelchair）",
-    "對於進食後有腸胃問題的孩童，或有換尿布需求的孩童，可使用可躺式輪椅（recliningwheelchair）",
+    "若孩童的頭部及軀幹控制較差，需要減輕骨盆的壓力時，可使用空間傾斜式輪椅（tilt-in-space wheelchair）",
+    "對於進食後有腸胃問題的孩童，或有換尿布需求的孩童，可使用可躺式輪椅（reclining wheelchair）",
     "對於軀幹控制較差的孩童，可選擇背靠（backrest）較低的輪椅",
     "站立式輪椅（sit-to-stand wheelchair）可提供孩童下肢承重的機會"
    ],

@@ -277,7 +277,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列疾病中，何者會有亮細胞（clear cell）存在？①腺泡細胞癌（acinic cell carcinoma） ②骨內黏液表皮樣瘤（intraosseous mucoepidermoid carcinoma） ③鈣化上皮齒源瘤（calcifying epithelialodontogenic tumor） ④轉移腎臟癌（metastatic renal cell carcinoma）",
+   "q": "下列疾病中，何者會有亮細胞（clear cell）存在？①腺泡細胞癌（acinic cell carcinoma） ②骨內黏液表皮樣瘤（intraosseous mucoepidermoid carcinoma） ③鈣化上皮齒源瘤（calcifying epithelial odontogenic tumor） ④轉移腎臟癌（metastatic renal cell carcinoma）",
    "o": [
     "①②③④",
     "僅①③④",
@@ -324,8 +324,8 @@ window.APP_EXAM_PAPERS['den-114-2-dent2'] = {
    "o": [
     "前者以黏膜病灶居多，後者以皮膚病灶居多",
     "前者以皮膚病灶居多，後者以黏膜病灶居多",
-    "前者組織學特徵為上皮下裂解（subepithelial cleft），後者組織學特徵為上皮內裂解（intraepithelialcleft）",
-    "前者組織學特徵為上皮內裂解（intraepithelial cleft），後者組織學特徵為上皮下裂解（subepithelialcleft）"
+    "前者組織學特徵為上皮下裂解（subepithelial cleft），後者組織學特徵為上皮內裂解（intraepithelial cleft）",
+    "前者組織學特徵為上皮內裂解（intraepithelial cleft），後者組織學特徵為上皮下裂解（subepithelial cleft）"
    ],
    "a": 0,
    "exp": "✅ (A) 黏膜類天疱瘡以口腔、結膜等黏膜病灶為主（皮膚受侵犯的比例低），大疱性類天疱瘡則以皮膚的張力性水疱為主要表現，只有少數病人會有黏膜病灶。\n❌ (B) 兩者的好發部位剛好被寫反了。\n❌ (C) 兩者的組織學特徵相同，都是「上皮下」裂解（基底膜區的半橋粒被破壞）。\n❌ (D) 同樣錯誤：上皮內裂解是天疱瘡（pemphigus）的特徵，不是類天疱瘡。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Mucous membrane pemphigoid；Bullous pemphigoid）。"

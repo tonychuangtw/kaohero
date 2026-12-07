@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列研究設計對研究偏差（bias）之控制，由最佳至最差之排列順序為：①類實驗型研究（quasi-experimentalstudy） ②觀察型研究（observational study） ③個案研究（case study）",
+   "q": "下列研究設計對研究偏差（bias）之控制，由最佳至最差之排列順序為：①類實驗型研究（quasi-experimental study） ②觀察型研究（observational study） ③個案研究（case study）",
    "o": [
     "①②③",
     "②③①",

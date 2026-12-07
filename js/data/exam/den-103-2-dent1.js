@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "與下顎神經（mandibular nerve）相關的副交感神經節為何？①顎下神經節（submandibularganglion） ②翼腭神經節（pterygopalatine ganglion）③睫狀神經節（ciliary ganglion）④耳神經節（otic ganglion）",
+   "q": "與下顎神經（mandibular nerve）相關的副交感神經節為何？①顎下神經節（submandibular ganglion） ②翼腭神經節（pterygopalatine ganglion）③睫狀神經節（ciliary ganglion）④耳神經節（otic ganglion）",
    "o": [
     "①②",
     "②④",
@@ -403,7 +403,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent1'] = {
    "o": [
     "從唇側面觀，其牙冠與牙根之近遠心徑較正中門齒為寬",
     "從唇側面觀，其近心斜坡（mesial slope）要比遠心斜坡（distal slope）短",
-    "從唇側面觀，有三個發育葉（developmental lobe），且其中以近心發育葉（mesiallobe）為最大",
+    "從唇側面觀，有三個發育葉（developmental lobe），且其中以近心發育葉（mesial lobe）為最大",
     "通常其牙根在根尖三分之一處會有往近心側彎曲的傾向"
    ],
    "a": 1,

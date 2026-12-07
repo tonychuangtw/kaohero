@@ -305,7 +305,7 @@ window.APP_EXAM_PAPERS['psy-111-1-psyb001'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "沉迷於賭博的人，不容易戒掉賭博的行為，主要是因為賭博是屬於何種增強時制（schedule ofreinforcement）？",
+   "q": "沉迷於賭博的人，不容易戒掉賭博的行為，主要是因為賭博是屬於何種增強時制（schedule of reinforcement）？",
    "o": [
     "固定時距",
     "固定比率",

@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['jud-105-1-judb003'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "My illness had left me ＿＿＿ in one ear; that excluded me from entering any of the professions for which goodhearing is required.",
+   "q": "My illness had left me ＿＿＿ in one ear; that excluded me from entering any of the professions for which good hearing is required.",
    "o": [
     "blind",
     "scared",
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['jud-105-1-judb003'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Barking is a normal behavior for dogs; however, when they bark ＿＿＿ , they become a nuisance to their ownersand the neighborhood.",
+   "q": "Barking is a normal behavior for dogs; however, when they bark ＿＿＿ , they become a nuisance to their owners and the neighborhood.",
    "o": [
     "earnestly",
     "explicitly",

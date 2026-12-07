@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b009'] = {
    "q": "下列關於「破窗理論」（Broken Windows Theory）之相關敘述，何者錯誤？",
    "o": [
     "美國學者威爾森（James Q. Wilson）、凱林 （George L. Kelling），首先使用「破窗」一詞",
-    "該理論首先發表於「警察與鄰里安全：破窗」（The Police and Neighborhood Safety: BrokenWindows）論文中",
+    "該理論首先發表於「警察與鄰里安全：破窗」（The Police and Neighborhood Safety: Broken Windows）論文中",
     "該理論極力促請警察人員應多注意嚴重的犯罪（crime）行為",
     "當破窗無法被有效控制，即代表監控力量減弱"
    ],

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Rombongan kami ＿＿＿ banyak sekali baju di pasar malam, harganya murah sekali, sampai lupa untuktawar menawar.",
+   "q": "Rombongan kami ＿＿＿ banyak sekali baju di pasar malam, harganya murah sekali, sampai lupa untuk tawar menawar.",
    "o": [
     "jual",
     "tukar",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Dalam perjalanan dari Taipei ke Hualien, saya ＿＿＿ posisi dengan Lena sebagai pemandu wisatarombongan ini.",
+   "q": "Dalam perjalanan dari Taipei ke Hualien, saya ＿＿＿ posisi dengan Lena sebagai pemandu wisata rombongan ini.",
    "o": [
     "bergantian",
     "berebut",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Besok sore Saya akan ＿＿＿ kalian di bagian kedatangan domestik, selamat berlibur ke Penghu, sampaiberjumpa besok!",
+   "q": "Besok sore Saya akan ＿＿＿ kalian di bagian kedatangan domestik, selamat berlibur ke Penghu, sampai berjumpa besok!",
    "o": [
     "menjemput",
     "tiba",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Kalau bergaul dengan orang Indonesia, sebaiknya jangan menyodorkan barang kepadanya dengantangan ＿＿＿ .",
+   "q": "Kalau bergaul dengan orang Indonesia, sebaiknya jangan menyodorkan barang kepadanya dengan tangan ＿＿＿ .",
    "o": [
     "kanan",
     "kedua tangan",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Di sebelah ＿＿＿ anda, terbentang luas sawah tanaman bunga lotus yang menjadi ciri khas desa GuanYin,Taoyuan.",
+   "q": "Di sebelah ＿＿＿ anda, terbentang luas sawah tanaman bunga lotus yang menjadi ciri khas desa GuanYin, Taoyuan.",
    "o": [
     "kiri dan kanan",
     "atas",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A: Berapa nomor tempat duduk anda ? punya saya nomor 43.B: Nomor saya 42, Oh, ternyata ＿＿＿ .",
+   "q": "A: Berapa nomor tempat duduk anda ? punya saya nomor 43. B: Nomor saya 42, Oh, ternyata ＿＿＿ .",
    "o": [
     "tempat dudukmu begitu jauh dari tempat duduk saya",
     "kamu tidak punya tempat duduk",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "q": "Ketika tamu anda membuang kertas pembungkus makanan secara sembarangan, anda ＿＿＿ .",
    "o": [
     "ikut-ikutan membuang sampah seenaknya",
-    "memungut dan membuangnya ke tong sampah, dan secara halus meminta mereka untuk memperhatikanhal ini",
+    "memungut dan membuangnya ke tong sampah, dan secara halus meminta mereka untuk memperhatikan hal ini",
     "memarahi mereka secara langsung",
     "berpura-pura tidak melihatnya karena tidak termasuk dalam tanggung jawab pekerjaan anda"
    ],
@@ -481,11 +481,11 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Semalam anda tidak bisa tidur nyenyak, sehingga hari ini anda ngantuk sekali, sebagai pemandu wisataanda ＿＿＿ .",
+   "q": "Semalam anda tidak bisa tidur nyenyak, sehingga hari ini anda ngantuk sekali, sebagai pemandu wisata anda ＿＿＿ .",
    "o": [
     "tidur di kamar salah seorang tamu dan meminta mereka pergi sendiri dengan bus yang sudah tersedia",
-    "mengumumkan bahwa anda sedang ngantuk maka tidak akan memperkenalkan obyek wisata selama diperjalanan",
-    "meminta sopir bus menjadi guide dengan sambil menyetir sambil memperkenalkan obyek wisata selamaperjalanan",
+    "mengumumkan bahwa anda sedang ngantuk maka tidak akan memperkenalkan obyek wisata selama di perjalanan",
+    "meminta sopir bus menjadi guide dengan sambil menyetir sambil memperkenalkan obyek wisata selama perjalanan",
     "tetap bekerja sesuai dengan jadwal perjalanan tanpa lengah sedikitpun"
    ],
    "a": 3,
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Salah seorang anggota rombongan tamu anda batuk-batuk di dalam bus, anda memberikan maskerkepadanya. Mengapa ?",
+   "q": "Salah seorang anggota rombongan tamu anda batuk-batuk di dalam bus, anda memberikan masker kepadanya. Mengapa ?",
    "o": [
     "suara batuknya terlalu keras.",
     "agar tamu itu tidur.",
@@ -523,9 +523,9 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Menjadi pemandu wisata yang profesional setidaknya mempunyai pengetahuan luas tentang adat budayasetiap obyek wisata dalam jadwal perjalanan yang dipandu. Menurut anda :",
+   "q": "Menjadi pemandu wisata yang profesional setidaknya mempunyai pengetahuan luas tentang adat budaya setiap obyek wisata dalam jadwal perjalanan yang dipandu. Menurut anda :",
    "o": [
-    "Penting sekali diceritakan kepada para wisatawan yang dipandu agar bisa menikmati tur wisatanyadengan puas.",
+    "Penting sekali diceritakan kepada para wisatawan yang dipandu agar bisa menikmati tur wisatanya dengan puas.",
     "Tidak perlu, karena para wisatawan yang anda pandu mungkin sudah tahu.",
     "Tidak perlu, karena para wisatawan ingin tidur dan beristirahat daripada mendengar anda bercerita.",
     "Membagikan brosur tertulis sudah cukup, tidak perlu repot bercerita panjang lebar sepanjang perjalanan."
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Pelayanan pokok untuk rombongan wisatawan asing adalah menyediakan jadwal kunjungan yang jelas,transportasi, tempat menginap, tur wisata dan juga sebagai penerjemah bila perlu. Menurut anda :",
+   "q": "Pelayanan pokok untuk rombongan wisatawan asing adalah menyediakan jadwal kunjungan yang jelas, transportasi, tempat menginap, tur wisata dan juga sebagai penerjemah bila perlu. Menurut anda :",
    "o": [
     "Tanggung jawab pemandu wisata cukup menemani mereka saja agar tidak ada yang ketinggalan.",
     "Tergantung wisatawannya, kalau menyenangkan maka anda akan memberikan pelayanan yang bagus.",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Pemandu wisata meskipun adalah usaha jasa, melayani para wisatawan, tetapi sikap dan mental harus penuhoptimistik dan terbuka, jangan sampai merasa minder. Karena :",
+   "q": "Pemandu wisata meskipun adalah usaha jasa, melayani para wisatawan, tetapi sikap dan mental harus penuh optimistik dan terbuka, jangan sampai merasa minder. Karena :",
    "o": [
     "Bertugas seperti pelayan sehingga gampang frustasi karena minder.",
     "Status pemandu wisata sama rata dengan status wisatawan, sehingga jangan sampai merasa lebih rendah.",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Pemandu wisata yang ideal membutuhkan pengetahuan yang cukup di berbagai bidang a.l.: seni budaya,sejarah, arsitektur, ＿＿＿ .",
+   "q": "Pemandu wisata yang ideal membutuhkan pengetahuan yang cukup di berbagai bidang a.l.: seni budaya, sejarah, arsitektur, ＿＿＿ .",
    "o": [
     "berjudi",
     "adat istiadat, agama, sastra dll",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Selain pulau Taiwan, anda bisa mengatur jadwal wisata ke pulau-pulau kecil di daerah sekitar sepertiLanyu, Penghu, ＿＿＿ dll.",
+   "q": "Selain pulau Taiwan, anda bisa mengatur jadwal wisata ke pulau-pulau kecil di daerah sekitar seperti Lanyu, Penghu, ＿＿＿ dll.",
    "o": [
     "Jepang",
     "Matsu, Ludao, Kinmen",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Kata kedaluwarsa berasal dari bahasa Jawa, dan telah dijadikan istilah Bahasa Indonesia dalampengertian ＿＿＿ .",
+   "q": "Kata kedaluwarsa berasal dari bahasa Jawa, dan telah dijadikan istilah Bahasa Indonesia dalam pengertian ＿＿＿ .",
    "o": [
     "masuk ke dalam",
     "setahun",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Teman Indonesia yang ingin berkunjung ke Taiwan pada bulan Januari, hendaknya membawapakaian ＿＿＿ karena suhu udara masih rendah.",
+   "q": "Teman Indonesia yang ingin berkunjung ke Taiwan pada bulan Januari, hendaknya membawa pakaian ＿＿＿ karena suhu udara masih rendah.",
    "o": [
     "musim dingin",
     "musim panas",

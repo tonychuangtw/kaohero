@@ -132,7 +132,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是肺動脈導管可測得的壓力？①肺微血管楔壓（pulmonary capillary wedgepressure） ②肺動脈壓（pulmonary artery pressure） ③肺靜脈壓（pulmonary venouspressure） ④中心靜脈壓（central venous pressure）",
+   "q": "下列何者是肺動脈導管可測得的壓力？①肺微血管楔壓（pulmonary capillary wedge pressure） ②肺動脈壓（pulmonary artery pressure） ③肺靜脈壓（pulmonary venous pressure） ④中心靜脈壓（central venous pressure）",
    "o": [
     "僅①②③",
     "僅①②④",

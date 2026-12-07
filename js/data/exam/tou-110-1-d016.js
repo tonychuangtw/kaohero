@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Kematian akibat deman denggi semakin meningkat kebelakangan ini.Perkataan kebelakangan dalam ayat di atas boleh digantikan dengan ＿＿＿ .",
+   "q": "Kematian akibat deman denggi semakin meningkat kebelakangan ini. Perkataan kebelakangan dalam ayat di atas boleh digantikan dengan ＿＿＿ .",
    "o": [
     "akhir-akhir",
     "masa",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Keadaan di kampung ini ＿＿＿ apabila kebanyakan penduduknya telah berpindah ke tempat lainkerana penularan wabak.",
+   "q": "Keadaan di kampung ini ＿＿＿ apabila kebanyakan penduduknya telah berpindah ke tempat lain kerana penularan wabak.",
    "o": [
     "seperti negeri dikalahkan geruda",
     "seperti aur dengan tebing",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Bandaraya Taichung menawarkan sesuatu untuk semua pengunjung, tidak kira jika anda sukaberhibur sehingga larut malam, kaki makan lewat malam atau suka ＿＿＿ di tepi sungai.",
+   "q": "Bandaraya Taichung menawarkan sesuatu untuk semua pengunjung, tidak kira jika anda suka berhibur sehingga larut malam, kaki makan lewat malam atau suka ＿＿＿ di tepi sungai.",
    "o": [
     "bersiar-siar",
     "bersia-sia",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Saya memilih tempat duduk dekat dengan ＿＿＿ supaya dapat melihat pemandangan dariketinggian.",
+   "q": "Saya memilih tempat duduk dekat dengan ＿＿＿ supaya dapat melihat pemandangan dari ketinggian.",
    "o": [
     "jendela",
     "sayap",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Anda boleh menggabungkan bagasi berdaftar anda dengan teman seperjalanan.Erti berdaftar ialah ＿＿＿ .",
+   "q": "Anda boleh menggabungkan bagasi berdaftar anda dengan teman seperjalanan. Erti berdaftar ialah ＿＿＿ .",
    "o": [
     "tercatat",
     "rasmi",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Sewaktu ＿＿＿ wabak, perkhidmatan KIOSK Daftar Masuk Layan Diri dihentikan buatsementara waktu.",
+   "q": "Sewaktu ＿＿＿ wabak, perkhidmatan KIOSK Daftar Masuk Layan Diri dihentikan buat sementara waktu.",
    "o": [
     "perkembangan",
     "pemerebakan",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Penumpang dinasihati memakai tali pinggang keledar walaupun isyarat memakainya telahdimatikan ＿＿＿ keselamatan sendiri.",
+   "q": "Penumpang dinasihati memakai tali pinggang keledar walaupun isyarat memakainya telah dimatikan ＿＿＿ keselamatan sendiri.",
    "o": [
     "supaya",
     "demi",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Penumpang boleh meminta ＿＿＿ dan ＿＿＿ daripada pramugari semasa penerbangan jikaperlu.",
+   "q": "Penumpang boleh meminta ＿＿＿ dan ＿＿＿ daripada pramugari semasa penerbangan jika perlu.",
    "o": [
     "semut…bantai",
     "selimut…bantai",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Semasa penularan COVID-19, semua orang yang mamasuki Taiwan mesti menunjukkansurat ＿＿＿ kesihatan.",
+   "q": "Semasa penularan COVID-19, semua orang yang mamasuki Taiwan mesti menunjukkan surat ＿＿＿ kesihatan.",
    "o": [
     "penerangan",
     "keterangan",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Saya tidak ada cukup wang ＿＿＿ untuk membayar caj bagasi lebihan yang dikenakan, sayaterpaksa menukarkan wang dahulu.",
+   "q": "Saya tidak ada cukup wang ＿＿＿ untuk membayar caj bagasi lebihan yang dikenakan, saya terpaksa menukarkan wang dahulu.",
    "o": [
     "tulen",
     "tumis",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Bahan kimia dan toksik dilarang daripada dibawa dalam bagasi. Antara yang berikut, yang manakahialah bahan toksik?",
+   "q": "Bahan kimia dan toksik dilarang daripada dibawa dalam bagasi. Antara yang berikut, yang manakah ialah bahan toksik?",
    "o": [
     "bateri litium",
     "senapang",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Tujuan saya ke mari adalah untuk menyertai festival Chun Na yang akan ＿＿＿ selama tiga haridi Kenting.",
+   "q": "Tujuan saya ke mari adalah untuk menyertai festival Chun Na yang akan ＿＿＿ selama tiga hari di Kenting.",
    "o": [
     "berturut",
     "berlangsung",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Adakah hotel kamu menyediakan perkhidmatan penghantaran ulang-alik lapangan terbang?Sinonim ulang-alik ialah ＿＿＿ .",
+   "q": "Adakah hotel kamu menyediakan perkhidmatan penghantaran ulang-alik lapangan terbang? Sinonim ulang-alik ialah ＿＿＿ .",
    "o": [
     "bolak-balik",
     "ubah ansur",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Pilih ayat tanya yang sesuai bagi jawapan yang diberikan.Sewa bilik bukan sahaja termasuk cukai, tetapi juga sarapan.",
+   "q": "Pilih ayat tanya yang sesuai bagi jawapan yang diberikan. Sewa bilik bukan sahaja termasuk cukai, tetapi juga sarapan.",
    "o": [
     "Berapakah sewa bilik sehari?",
     "Adakah sewa bilik termasuk cukai?",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Pilih jawapan yang sesuai bagi soalan yang diberikan.Encik mahu apa sebagai pencuci mulut?",
+   "q": "Pilih jawapan yang sesuai bagi soalan yang diberikan. Encik mahu apa sebagai pencuci mulut?",
    "o": [
     "Saya mahu seekor ikan panggang dan sepinggan nasi goreng.",
     "Saya mahu sepuluh cucuk sate.",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Terdapatnya berbagai-bagai restoran di sepajang jalan ini, seperti restoran makanan ＿＿＿ yangdisukai oleh kaum muda, restoran makanan ＿＿＿ untuk orang Muslim, restoran vegeterian dansebagainya.",
+   "q": "Terdapatnya berbagai-bagai restoran di sepajang jalan ini, seperti restoran makanan ＿＿＿ yangdisukai oleh kaum muda, restoran makanan ＿＿＿ untuk orang Muslim, restoran vegeterian dan sebagainya.",
    "o": [
     "laju…halia",
     "laju…halal",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A: Saya ingin memesan makanan, bolehkah restoran kamu menghantarkannya kepada saya?B: Minta maaf, kami ＿＿＿ menyediakan perkhidmatan bawa pulang.",
+   "q": "A: Saya ingin memesan makanan, bolehkah restoran kamu menghantarkannya kepada saya? B: Minta maaf, kami ＿＿＿ menyediakan perkhidmatan bawa pulang.",
    "o": [
     "cuma",
     "melainkan",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Pergilah ke jalan itu, ＿＿＿ ke kiri, jalan ＿＿＿ sampai anda berjumpa bangunan yangberwarna merah.",
+   "q": "Pergilah ke jalan itu, ＿＿＿ ke kiri, jalan ＿＿＿ sampai anda berjumpa bangunan yang berwarna merah.",
    "o": [
     "terus…belok",
     "belok…belok",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Pengunjung 10 orang ke atas diharuskan membeli tiket kumpulan dan ＿＿＿ menyewa sistem alatpemandu audio sebelum masuk ke ruang pameran.",
+   "q": "Pengunjung 10 orang ke atas diharuskan membeli tiket kumpulan dan ＿＿＿ menyewa sistem alat pemandu audio sebelum masuk ke ruang pameran.",
    "o": [
     "ditanggung",
     "diwajibkan",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Selain daripada New Taiwan Dollar, kebanyakan kedai di Pusat membeli-belah ini juga menerimawang ＿＿＿ seperti Yen dan Renminbi.",
+   "q": "Selain daripada New Taiwan Dollar, kebanyakan kedai di Pusat membeli-belah ini juga menerima wang ＿＿＿ seperti Yen dan Renminbi.",
    "o": [
     "luar",
     "asing",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Masa yang diperlukan bergantung kepada cara pengiriman. Kalau dengan pos kapal laut, lebihkurang dua minggu baru sampai. Kalau dengan pos udara, ＿＿＿ lima hari sahaja.",
+   "q": "Masa yang diperlukan bergantung kepada cara pengiriman. Kalau dengan pos kapal laut, lebih kurang dua minggu baru sampai. Kalau dengan pos udara, ＿＿＿ lima hari sahaja.",
    "o": [
     "secepat-cepatnya",
     "sepanjang-panjangnya",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Pil-pil ini mesti ＿＿＿ tiga kali sehari, manakala ubat cair ini harus ＿＿＿ satu camca besarpenuh dua kali sehari.",
+   "q": "Pil-pil ini mesti ＿＿＿ tiga kali sehari, manakala ubat cair ini harus ＿＿＿ satu camca besar penuh dua kali sehari.",
    "o": [
     "bermakan…berminum",
     "memakan…meminum",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Saya ingin ＿＿＿ pencurian, Encik. Jumlah nilai tiga ribu ringgit dan telefon bimbit saya dicuridi hotel.",
+   "q": "Saya ingin ＿＿＿ pencurian, Encik. Jumlah nilai tiga ribu ringgit dan telefon bimbit saya dicuri di hotel.",
    "o": [
     "menyaksikan",
     "mendakwa",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "adalah salah satu makanan yang terkenal di pasar malam Taiwan, makanan ini bolehdigoreng atau direbus dan dimakan dengan sos cili.",
+   "q": "adalah salah satu makanan yang terkenal di pasar malam Taiwan, makanan ini boleh digoreng atau direbus dan dimakan dengan sos cili.",
    "o": [
     "Kuih nanas",
     "Tauhu busuk",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Hotel Yuanshan beri eBaucar untuk bercuti dengan ＿＿＿ penginapan bermula TWD 1800hingga TWD 4500 satu malam.",
+   "q": "Hotel Yuanshan beri eBaucar untuk bercuti dengan ＿＿＿ penginapan bermula TWD 1800 hingga TWD 4500 satu malam.",
    "o": [
     "jumlah promosi",
     "berapa",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Tunjukkan paspot atau kad pelancong anda boleh dapat ＿＿＿ untuk membeli-belah di jenamabebas cukai lapangan terbang.",
+   "q": "Tunjukkan paspot atau kad pelancong anda boleh dapat ＿＿＿ untuk membeli-belah di jenama bebas cukai lapangan terbang.",
    "o": [
     "kurang",
     "diskaun",
@@ -1028,7 +1028,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Apakah langkah yang diambil oleh peniaga makanan untuk mengekalkan penjarakan fizikalpelanggan?",
+   "q": "Apakah langkah yang diambil oleh peniaga makanan untuk mengekalkan penjarakan fizikal pelanggan?",
    "o": [
     "Meja disusun lebih satu kilometer antara satu sama lain.",
     "Menyediakan jarak satu meter bagi pelanggan beratur.",

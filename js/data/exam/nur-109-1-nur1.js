@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['nur-109-1-nur1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物可抑制 tumor tyrosine kinase 活性，因而可用於 chronic myeloid leukemia 及 gastrointestinalstromal tumor？",
+   "q": "下列何種藥物可抑制 tumor tyrosine kinase 活性，因而可用於 chronic myeloid leukemia 及 gastrointestinal stromal tumor？",
    "o": [
     "Irinotecan",
     "Etoposide",

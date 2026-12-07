@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "關於認知信念的敘述，下列何者正確？①憂鬱症患者習慣將環境中的事件解讀為具有威脅性 ②焦慮症患者習慣將環境中的事件解讀為具有威脅性 ③物質濫用者會把物質使用合理化 ④認知行為治療（cognitivebehavioral therapy）可作為認知信念扭曲的介入方式 ⑤認知矯正治療（cognitive remediationtherapy）可作為認知信念扭曲的介入方式",
+   "q": "關於認知信念的敘述，下列何者正確？①憂鬱症患者習慣將環境中的事件解讀為具有威脅性 ②焦慮症患者習慣將環境中的事件解讀為具有威脅性 ③物質濫用者會把物質使用合理化 ④認知行為治療（cognitive behavioral therapy）可作為認知信念扭曲的介入方式 ⑤認知矯正治療（cognitive remediation therapy）可作為認知信念扭曲的介入方式",
    "o": [
     "①③⑤",
     "②④",
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "霍姆斯（Holmes）和雷赫（Rahe）於 1967 年所發展的社會再適應量表（Social Readjustment RatingScale）至今仍廣泛用來評量個案的何種屬性？",
+   "q": "霍姆斯（Holmes）和雷赫（Rahe）於 1967 年所發展的社會再適應量表（Social Readjustment Rating Scale）至今仍廣泛用來評量個案的何種屬性？",
    "o": [
     "壓力",
     "情緒調節",
@@ -709,8 +709,8 @@ window.APP_EXAM_PAPERS['ot-114-2-ot4'] = {
    "q": "在精神疾病患者的日常生活功能評估中，臨床上何項工具被廣泛使用來測量健康狀況對日常功能的影響？",
    "o": [
     "國際疾病分類第 10 版（The International Classification of Diseases 10 th Revision）",
-    "國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability andHealth, ICF）",
-    "精神疾病診斷與統計手冊第 5 版（Diagnostic and Statistical Manual of Mental Disorders, FifthEdition）",
+    "國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability and Health, ICF）",
+    "精神疾病診斷與統計手冊第 5 版（Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition）",
     "正性與負性症狀量表（Positive and Negative Syndrome Scale, PANSS）"
    ],
    "a": 1,
@@ -748,7 +748,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Hamera & Brown 等人（2002）發展的個案日常生活購物採買技巧訓練（grocery shopping skillstraining），透過詢問下列那些問題，可以協助個案學習精確、有效率且經濟實惠的購物技巧？①這是最低的價格嗎？ ②這包裝精美嗎？ ③這是我要找的商品嗎？ ④我要的商品放在那裡？",
+   "q": "Hamera & Brown 等人（2002）發展的個案日常生活購物採買技巧訓練（grocery shopping skills training），透過詢問下列那些問題，可以協助個案學習精確、有效率且經濟實惠的購物技巧？①這是最低的價格嗎？ ②這包裝精美嗎？ ③這是我要找的商品嗎？ ④我要的商品放在那裡？",
    "o": [
     "①②③④",
     "僅①②③",
@@ -919,7 +919,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot4'] = {
    "q": "有關跨專業身心障礙模式（Transdisciplinary Model of Disability）的敘述，下列何者錯誤？",
    "o": [
     "復元模式（Recovery model）是其中一種模式",
-    "國際健康功能與身心障礙分類（International Classification of Functioning, Disability, andHealth, ICF）是其中一種模式",
+    "國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF）是其中一種模式",
     "職能治療師可以運用 ICF 模式是為了瞭解個案疾病的診斷及症狀表現",
     "職能治療師運用跨專業模式可以了解個案的職能表現及影響因素"
    ],

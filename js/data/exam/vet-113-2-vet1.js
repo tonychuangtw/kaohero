@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "白血球由血液中移行至血管外時，需藉由何種分子與血管內皮細胞上的ICAM1結合，形成穩定黏附（stableadhesion）？",
+   "q": "白血球由血液中移行至血管外時，需藉由何種分子與血管內皮細胞上的ICAM1結合，形成穩定黏附（stable adhesion）？",
    "o": [
     "β₂ integrins（CD11/CD18）",
     "P-selectin",

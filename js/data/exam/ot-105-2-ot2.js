@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "人類職能模式（Model of Human Occupation, MOHO）將doing分成不同的層級，在非政府組織（non-governmentorganization）擔任志工是屬於那一層級？",
+   "q": "人類職能模式（Model of Human Occupation, MOHO）將doing分成不同的層級，在非政府組織（non-government organization）擔任志工是屬於那一層級？",
    "o": [
     "occupational skill",
     "occupational participation",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列那些評估工具，適合評量7歲孩童的日常生活功能？①Functional Independence Measure ( FIM) ②Assessment ofMotor and Process Skills (AMPS) ③Canadian Occupational Performance Measure (COPM) ④Wee FIM ⑤PediatricEvaluation of Disability Inventory (PEDI)",
+   "q": "下列那些評估工具，適合評量7歲孩童的日常生活功能？①Functional Independence Measure ( FIM) ②Assessment of Motor and Process Skills (AMPS) ③Canadian Occupational Performance Measure (COPM) ④Wee FIM ⑤Pediatric Evaluation of Disability Inventory (PEDI)",
    "o": [
     "僅④⑤",
     "僅②③④",

@@ -178,7 +178,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e029'] = {
    "type": "single",
    "q": "關於 BJT 電晶體之敘述，下列何者正確？",
    "o": [
-    "電晶體操作在飽和（saturation）區時之轉導值 （transconductance）較操作於順向主動區（forwardactive region）時為大",
+    "電晶體操作在飽和（saturation）區時之轉導值 （transconductance）較操作於順向主動區（forward active region）時為大",
     "電晶體操作在飽和區時之輸出阻抗 ro 較操作於順向主動區時為大",
     "操作於放大器模式時，基集極接面應避免順向偏壓",
     "電晶體操作在截止（cutoff）區時，基射極接面必為順向偏壓"
@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e029'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "某 β = 100 之 npn 雙極性接面電晶體，若 IB = 10 μA，下列何者顯示電晶體工作在飽和區（SaturationRegion）？",
+   "q": "某 β = 100 之 npn 雙極性接面電晶體，若 IB = 10 μA，下列何者顯示電晶體工作在飽和區（Saturation Region）？",
    "o": [
     "IC = 1 mA、IE = 1.01 mA",
     "IC = 0.5 mA、IE = 0.51 mA",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "In Italia ＿＿＿ maggiori per superficie sono, rispettivamente: la Sicilia, il Piemonte, la Sardegna e laLombardia.",
+   "q": "In Italia ＿＿＿ maggiori per superficie sono, rispettivamente: la Sicilia, il Piemonte, la Sardegna e la Lombardia.",
    "o": [
     "le quattro regioni",
     "le quattro isole",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "L’Italia ＿＿＿ piace molto: ci torno ogni volta che posso; adoro il suo clima, l’eleganza delle sue cittàd’arte, la sua cultura gastronomica.",
+   "q": "L’Italia ＿＿＿ piace molto: ci torno ogni volta che posso; adoro il suo clima, l’eleganza delle sue città d’arte, la sua cultura gastronomica.",
    "o": [
     "la",
     "mi",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "I tesori del National Palace Museum, ＿＿＿ l'insieme delle collezioni imperiali, rappresentano il 75% dellacollezione mondiale di arte cinese.",
+   "q": "I tesori del National Palace Museum, ＿＿＿ l'insieme delle collezioni imperiali, rappresentano il 75% della collezione mondiale di arte cinese.",
    "o": [
     "che",
     "con cui",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "L'arte Taiwanese delle marionette è una tra le più sofisticate al mondo, ＿＿＿ riunisce la raffinatezza deicostumi tradizionali alla vivacità dei gesti e dei dialoghi.",
+   "q": "L'arte Taiwanese delle marionette è una tra le più sofisticate al mondo, ＿＿＿ riunisce la raffinatezza dei costumi tradizionali alla vivacità dei gesti e dei dialoghi.",
    "o": [
     "anche se",
     "eppure",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Il piatto che assaggerete oggi non è altro che una frittata con le ostriche ＿＿＿ da una salsina dolce dicolore rosso.",
+   "q": "Il piatto che assaggerete oggi non è altro che una frittata con le ostriche ＿＿＿ da una salsina dolce di colore rosso.",
    "o": [
     "aggiunta",
     "unita",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "L'isola di Taiwan si trova in una regione dalla forte attività ＿＿＿ : si raccomanda di informarsi bene sulcomportamento da tenere in caso di terremoto.",
+   "q": "L'isola di Taiwan si trova in una regione dalla forte attività ＿＿＿ : si raccomanda di informarsi bene sul comportamento da tenere in caso di terremoto.",
    "o": [
     "sismica",
     "finanziaria",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Se avete intenzione di cambiare ＿＿＿ , portate solo banconote da 10 e 50 euro, che sono le più diffuse eaccettate nel mondo.",
+   "q": "Se avete intenzione di cambiare ＿＿＿ , portate solo banconote da 10 e 50 euro, che sono le più diffuse e accettate nel mondo.",
    "o": [
     "contanti",
     "cassa",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Il nome della cittadina di Lukang ＿＿＿ significa “Porto dei cervi” ma forse questa denominazione non haniente a che fare con tale animale.",
+   "q": "Il nome della cittadina di Lukang ＿＿＿ significa “Porto dei cervi” ma forse questa denominazione non ha niente a che fare con tale animale.",
    "o": [
     "speditamente",
     "in diretta",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Non sono presenti ambasciate, ma è operativo un Ufficio di Promozione Economica, Commerciale eCulturale che fornisce servizi consolari ai cittadini italiani ＿＿＿ .",
+   "q": "Non sono presenti ambasciate, ma è operativo un Ufficio di Promozione Economica, Commerciale e Culturale che fornisce servizi consolari ai cittadini italiani ＿＿＿ .",
    "o": [
     "residenti",
     "abitanti",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Se vi serve dell’acqua minerale prendetela qui, ＿＿＿ sulla strada rischiate di non trovare negozi peralmeno un’ora.",
+   "q": "Se vi serve dell’acqua minerale prendetela qui, ＿＿＿ sulla strada rischiate di non trovare negozi per almeno un’ora.",
    "o": [
     "piuttosto",
     "pertanto",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Gli oggetti in marmo, bambù, laccati, in rame o vimini, il mobilio decorato con madreperla, i tappeti e iricami ＿＿＿ l’alta qualità dell’artigianato locale.",
+   "q": "Gli oggetti in marmo, bambù, laccati, in rame o vimini, il mobilio decorato con madreperla, i tappeti e i ricami ＿＿＿ l’alta qualità dell’artigianato locale.",
    "o": [
     "rinviano",
     "risultano",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Sulla costa meridionale, a Chialoshui, la spiaggia è interamente ＿＿＿ da blocchi di corallo, bucati comespugne.",
+   "q": "Sulla costa meridionale, a Chialoshui, la spiaggia è interamente ＿＿＿ da blocchi di corallo, bucati come spugne.",
    "o": [
     "compiuta",
     "costituita",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Si consiglia di stipulare, ＿＿＿ partenza, un’assicurazione sanitaria che preveda l’eventuale rimpatriosanitario aereo.",
+   "q": "Si consiglia di stipulare, ＿＿＿ partenza, un’assicurazione sanitaria che preveda l’eventuale rimpatrio sanitario aereo.",
    "o": [
     "prima della",
     "nonostante la",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "La principale attrattiva di Tienhsiang è la Gola di Taroko, che si trova nei pressi e che forse è il luogopiù ＿＿＿ di tutta Taiwan.",
+   "q": "La principale attrattiva di Tienhsiang è la Gola di Taroko, che si trova nei pressi e che forse è il luogo più ＿＿＿ di tutta Taiwan.",
    "o": [
     "unificante",
     "eccitato",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "“Per mettere il dispositivo in modalità standby premere e rilasciare il pulsante di accensione; apparirà ilsalvaschermo. Per riattivarlo, premere il pulsante di accensione.”Dove si può leggere una frase del genere?",
+   "q": "“Per mettere il dispositivo in modalità standby premere e rilasciare il pulsante di accensione; apparirà il salvaschermo. Per riattivarlo, premere il pulsante di accensione.” Dove si può leggere una frase del genere?",
    "o": [
     "Su un cartello stradale.",
     "In un biglietto natalizio.",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Egregio Dott. Rossi, abbiamo visionato il Suo curriculum e saremmo interessati a organizzare un colloquiocon Lei in data 18 gennaio alle 15, presso la nostra sede di Varese. Cordiali saluti, Edel SPA.”Da questo messaggio si capisce che Rossi…",
+   "q": "Egregio Dott. Rossi, abbiamo visionato il Suo curriculum e saremmo interessati a organizzare un colloquio con Lei in data 18 gennaio alle 15, presso la nostra sede di Varese. Cordiali saluti, Edel SPA.” Da questo messaggio si capisce che Rossi…",
    "o": [
     "…è in cerca di un’occupazione presso la Edel SPA.",
     "…è un impiegato della Edel SPA.",

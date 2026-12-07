@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "有關藥品包材：低密度聚乙烯（low-density polyethylene）及高密度聚乙烯（high-densitypolyethylene）之敘述，下列何者錯誤？",
+   "q": "有關藥品包材：低密度聚乙烯（low-density polyethylene）及高密度聚乙烯（high-density polyethylene）之敘述，下列何者錯誤？",
    "o": [
     "會被香料及芳香油軟化",
     "適合用於包裝易氧化的藥品",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "醫師開立化療處方：Paclitaxel 260 mg in 0.9% NaCl 500 mL IV infusion over 180minutes，依序回答下列三題。調製前藥師無須確認下列何項資訊？",
+   "q": "醫師開立化療處方：Paclitaxel 260 mg in 0.9% NaCl 500 mL IV infusion over 180 minutes，依序回答下列三題。調製前藥師無須確認下列何項資訊？",
    "o": [
     "醫師是否開立預防噁心嘔吐的藥品",
     "醫師是否開立口服ranitidine 150 mg於6小時前給藥",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "院內若有下列幾種大瓶輸液，最建議將稀釋液更改為何者？①1000 mL normal saline（glassbottle） ②500 mL 5% dextrose solution （glass bottle） ③250 mL normal saline（PVCbag） ④250 mL 5% dextrose solution（PVC bag） ⑤400 mL 5% dextrose in Ringer'ssolution（polyolefin bottle）",
+   "q": "院內若有下列幾種大瓶輸液，最建議將稀釋液更改為何者？①1000 mL normal saline（glass bottle） ②500 mL 5% dextrose solution （glass bottle） ③250 mL normal saline（PVC bag） ④250 mL 5% dextrose solution（PVC bag） ⑤400 mL 5% dextrose in Ringer's solution（polyolefin bottle）",
    "o": [
     "②或⑤",
     "①或②",

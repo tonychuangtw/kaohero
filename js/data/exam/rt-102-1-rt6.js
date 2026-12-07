@@ -46,7 +46,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "20 歲男性，突然感覺右胸疼痛、呼吸困難而求診，發現右胸叩診呈現超回音（hyperresonanceor increased resonance），右胸聽診呼吸音減弱，下列何者最有可能？",
+   "q": "20 歲男性，突然感覺右胸疼痛、呼吸困難而求診，發現右胸叩診呈現超回音（hyperresonance or increased resonance），右胸聽診呼吸音減弱，下列何者最有可能？",
    "o": [
     "右側自發性氣胸（right spontaneous pneumothorax）",
     "右肺動脈栓塞（right pulmonary embolism）",
@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "胸腔創傷病人，胸壁缺損直徑大於氣管的管徑約多少時，容易發生開放性氣胸（openpneumothorax）？",
+   "q": "胸腔創傷病人，胸壁缺損直徑大於氣管的管徑約多少時，容易發生開放性氣胸（open pneumothorax）？",
    "o": [
     "1/4",
     "1/3",
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，該病人接受 polysomnography 檢查顯示 apnea-hypopnea index 為 43/hr，oxygendesaturation index 為 35/hr，你會建議什麼治療？",
+   "q": "承上題，該病人接受 polysomnography 檢查顯示 apnea-hypopnea index 為 43/hr，oxygen desaturation index 為 35/hr，你會建議什麼治療？",
    "o": [
     "uvulopalatopharyngoplasty（UPPP）",
     "以 laser turbinoplasty 解決鼻塞問題",

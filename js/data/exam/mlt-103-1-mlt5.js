@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為棘阿米巴（Acanthamoeba spp.）引起肉芽腫性腦炎 （granulomatus amebicencephalitis）常見的情況？",
+   "q": "下列何者為棘阿米巴（Acanthamoeba spp.）引起肉芽腫性腦炎 （granulomatus amebic encephalitis）常見的情況？",
    "o": [
     "因游泳嗆水感染",
     "常發生在健康的年輕人",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何種核苷酸是luciferase的受質，在焦磷酸定序（Pyrosequencing）反應中需以modifieddeoxynucleotide取代？",
+   "q": "下列何種核苷酸是luciferase的受質，在焦磷酸定序（Pyrosequencing）反應中需以modified deoxynucleotide取代？",
    "o": [
     "dATP",
     "dCTP",
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "以polymerase chain reaction-allele-specific oligonucleotide（PCR-ASO）probe偵測singlenucleotide polymorphism（SNP），欲分析之SNP最適合設計於ASO probe的何處？",
+   "q": "以polymerase chain reaction-allele-specific oligonucleotide（PCR-ASO）probe偵測single nucleotide polymorphism（SNP），欲分析之SNP最適合設計於ASO probe的何處？",
    "o": [
     "5' 端第一個核苷酸",
     "3' 端最後一個核苷酸",
@@ -837,8 +837,8 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt5'] = {
    "o": [
     "可以定量病毒DNA，作為藥效評估",
     "比起丙型肝炎病毒，乙型肝炎病毒基因型的差異對於藥物反應差別大，因此在使用藥物前，乙型肝炎病毒基因分型被廣泛應用",
-    "對於已知抗藥性突變點，可以用直接基因定序分析（Sequencing）或LCR（Ligase chainreaction）來偵測抗藥性乙型肝炎病毒的存在",
-    "可以用分子檢測法來偵測乙型肝炎病毒核基因啟動子突變（Core promoter / precoremutation）的存在"
+    "對於已知抗藥性突變點，可以用直接基因定序分析（Sequencing）或LCR（Ligase chain reaction）來偵測抗藥性乙型肝炎病毒的存在",
+    "可以用分子檢測法來偵測乙型肝炎病毒核基因啟動子突變（Core promoter / precore mutation）的存在"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：B 型肝炎病毒基因型對藥物反應差異不如 C 型肝炎明顯，臨床上用藥前並不廣泛以基因分型作為給藥依據。\n❌ (A) 正確：可定量 HBV DNA 評估抗病毒藥效。\n❌ (C) 正確：已知抗藥性突變點可用定序或 LCR 偵測。\n❌ (D) 正確：分子檢測可偵測 core promoter/precore 突變。\n📚 出處：臨床病毒學／B 型肝炎病毒分子檢測與抗藥性分析"

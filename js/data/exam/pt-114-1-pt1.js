@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pt-114-1-pt1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下圖投球連續動作中，若分為Phase A～D四個狀態，當慣用右手的右投手轉身將球投出時，Phase B轉至Phase C主要會收縮下列那些肌肉？①右腹內斜肌（right internal abdominal oblique） ②左腹內斜肌（left internal abdominal oblique） ③右腹外斜肌（right external abdominaloblique） ④左腹外斜肌（left external abdominal oblique）",
+   "q": "下圖投球連續動作中，若分為Phase A～D四個狀態，當慣用右手的右投手轉身將球投出時，Phase B轉至Phase C主要會收縮下列那些肌肉？①右腹內斜肌（right internal abdominal oblique） ②左腹內斜肌（left internal abdominal oblique） ③右腹外斜肌（right external abdominal oblique） ④左腹外斜肌（left external abdominal oblique）",
    "o": [
     "①②",
     "②③",
@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['pt-114-1-pt1'] = {
    "type": "single",
    "q": "下列有關脊髓（spinal cord）結構的敘述，何者錯誤？",
    "o": [
-    "脊髓灰質（gray matter）的外側角（lateral horn）含有副交感神經元（parasympatheticneurons）的細胞本體",
+    "脊髓灰質（gray matter）的外側角（lateral horn）含有副交感神經元（parasympathetic neurons）的細胞本體",
     "脊髓主要有兩個膨大處，頸膨大（cervical enlargement）位在脊椎骨C4～T1高度，腰膨大（lumbar enlargement）位於脊椎骨T9～T12的高度",
     "脊髓灰質位於中間H型區域，白質（white matter）包圍在外圍",
     "脊髓灰質的前角（anterior horn）含有運動神經元（motor neuron），控制骨骼肌的收縮"

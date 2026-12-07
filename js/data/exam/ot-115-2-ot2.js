@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "人類表現生態模式（Ecology of Human Performance Model）、人－環境－職能－表現模式（Person-Environment-Occupational-Performance Model）、人－環境－職能模式（Person-Environment-OccupationModel）三個職能理論模式的共同點為何？",
+   "q": "人類表現生態模式（Ecology of Human Performance Model）、人－環境－職能－表現模式（Person-Environment-Occupational-Performance Model）、人－環境－職能模式（Person-Environment-Occupation Model）三個職能理論模式的共同點為何？",
    "o": [
     "從神經學理論衍生而來",
     "提出明確的評估治療步驟",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "以職能調適（Occupational Adaptation）為基礎的介入，強調應如何增進個體的適應能力（adaptivecapacity）？",
+   "q": "以職能調適（Occupational Adaptation）為基礎的介入，強調應如何增進個體的適應能力（adaptive capacity）？",
    "o": [
     "改善個體的職能表現",
     "促進個體有效地使用自身的調適能力",

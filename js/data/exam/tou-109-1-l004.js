@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: Could you describe to me what your bag looks like?Traveler:",
+   "q": "Clerk: Could you describe to me what your bag looks like? Traveler:",
    "o": [
     "I cannot find my luggage at the carousel.",
     "Two of my carrying bags have been missing.",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: I cannot find my ticket. I think I have misplaced it.Ticket collector:",
+   "q": "Passenger: I cannot find my ticket. I think I have misplaced it. Ticket collector:",
    "o": [
     "The train will reach the destination in ten minutes.",
     "We will have to send you to the fire station.",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: When is your connecting flight?Traveler:",
+   "q": "Clerk: When is your connecting flight? Traveler:",
    "o": [
     "I feel nervous about taking the train.",
     "I'm flying to Hong Kong.",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Although most snakes in the park are not ＿＿＿ , you need to watch carefully where you put yourhands and feet.",
+   "q": "Although most snakes in the park are not ＿＿＿ , you need to watch carefully where you put your hands and feet.",
    "o": [
     "eternal",
     "extensive",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Please check with your airline and look at the ＿＿＿ Articles Guidelines before packing yoursuitcases.",
+   "q": "Please check with your airline and look at the ＿＿＿ Articles Guidelines before packing your suitcases.",
    "o": [
     "Reconstructed",
     "Reassigned",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "The receptionist in the Tourist Information Center asks a guest to ＿＿＿ the brochure first andthen he will answer his inquiry later.",
+   "q": "The receptionist in the Tourist Information Center asks a guest to ＿＿＿ the brochure first and then he will answer his inquiry later.",
    "o": [
     "look through",
     "rule out",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "The view outside the train was suddenly gone because it went through a(n) ＿＿＿ and it was darkoutside.",
+   "q": "The view outside the train was suddenly gone because it went through a(n) ＿＿＿ and it was dark outside.",
    "o": [
     "errand",
     "magnet",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Customer: What is the exchange rate for Indian rupee?Clerk:",
+   "q": "Customer: What is the exchange rate for Indian rupee? Clerk:",
    "o": [
     "One Indian rupee is worth about 1.5 Japanese yen today.",
     "There is no exchange rate for Indian rupees.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Natalie: I like the atmosphere in your restaurant. It’s so bright and cheerful! And everyone leaveswith a smile on their face.Ms. Hall:",
+   "q": "Natalie: I like the atmosphere in your restaurant. It’s so bright and cheerful! And everyone leaves with a smile on their face. Ms. Hall:",
    "o": [
     "We offer an expensive buffet in our restaurant.",
     "I’m pleased that you rank our restaurant highly.",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Welcome ＿＿＿ board. This is Captain Cook speaking. Our cabinet crew here will serve you toyour satisfaction during your long flight from Taipei to New York.",
+   "q": "Welcome ＿＿＿ board. This is Captain Cook speaking. Our cabinet crew here will serve you to your satisfaction during your long flight from Taipei to New York.",
    "o": [
     "on",
     "at",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The reason why the tour guide was hired was that she could speak ＿＿＿ languages, includingEnglish, Korean, German, and Russian.",
+   "q": "The reason why the tour guide was hired was that she could speak ＿＿＿ languages, including English, Korean, German, and Russian.",
    "o": [
     "genuine",
     "multiple",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The agent in a car rental company ＿＿＿ that he would reserve a car for Nancy if she could pay adeposit to confirm her reservation.",
+   "q": "The agent in a car rental company ＿＿＿ that he would reserve a car for Nancy if she could pay a deposit to confirm her reservation.",
    "o": [
     "declined",
     "featured",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Cindy: Would you like to go on a backpacking tour?Danial:",
+   "q": "Cindy: Would you like to go on a backpacking tour? Danial:",
    "o": [
     "Yes, the museum is worth visiting.",
     "Yes, I prefer other outdoors activities.",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: Do you know what a stored-value card is for?Traveler:",
+   "q": "Clerk: Do you know what a stored-value card is for? Traveler:",
    "o": [
     "Yes, you use a machine to add value to your card.",
     "Yes, you use it to pay for things instead of using cash.",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Front desk clerk: What seems to be the problem with your invoice?Hotel Guest:",
+   "q": "Front desk clerk: What seems to be the problem with your invoice? Hotel Guest:",
    "o": [
     "I don't think you offer excellent facilities.",
     "I need to reserve a room at the front desk.",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "The large area of ＿＿＿ and redness is caused by insect bites. Urgent medical attention isnecessary.",
+   "q": "The large area of ＿＿＿ and redness is caused by insect bites. Urgent medical attention is necessary.",
    "o": [
     "swamp",
     "swallow",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: We’re thinking of doing something cultural. Do you have any tour that we could join?Clerk:",
+   "q": "Traveler: We’re thinking of doing something cultural. Do you have any tour that we could join? Clerk:",
    "o": [
     "I recommend the National Palace Museum with lots of artifacts.",
     "We offer other physical activities as well if you’re interested in.",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Nick: I’m hungry. Let's grab some snacks to eat.Lisa:",
+   "q": "Nick: I’m hungry. Let's grab some snacks to eat. Lisa:",
    "o": [
     "How do you want to shorten your pants?",
     "A new bookstore has just opened recently.",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: Are you looking for some souvenirs?Guest:",
+   "q": "Clerk: Are you looking for some souvenirs? Guest:",
    "o": [
     "Yes, where is the boarding gate for Flight 209?",
     "No, I've never visited any of the duty free shops.",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: Can I help you find anything?Customer:",
+   "q": "Clerk: Can I help you find anything? Customer:",
    "o": [
     "They have called for the police.",
     "This is an ethical issue.",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "To ease the customer’s anger, the manager offered her a free meal to ＿＿＿ the problem. But shestill felt displeased.",
+   "q": "To ease the customer’s anger, the manager offered her a free meal to ＿＿＿ the problem. But she still felt displeased.",
    "o": [
     "add up to",
     "get on with",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "While we’re on board, we can get some great ＿＿＿ of the waterfront. They will be wonderfulpictures.",
+   "q": "While we’re on board, we can get some great ＿＿＿ of the waterfront. They will be wonderful pictures.",
    "o": [
     "traps",
     "shots",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Since most people now travel with cell phones, ＿＿＿ calls are rarely used and have becomealmost obsolete.",
+   "q": "Since most people now travel with cell phones, ＿＿＿ calls are rarely used and have become almost obsolete.",
    "o": [
     "collect",
     "channel",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "The ＿＿＿ desk in large hotels is responsible for helping anything guests require such as buyingtickets for theaters and arranging transport.",
+   "q": "The ＿＿＿ desk in large hotels is responsible for helping anything guests require such as buying tickets for theaters and arranging transport.",
    "o": [
     "diagnosis",
     "concierge",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: Will a banqueting hall that holds 200 people be sufficient?Guest:",
+   "q": "Clerk: Will a banqueting hall that holds 200 people be sufficient? Guest:",
    "o": [
     "Yes, a set meal for each one of them should be enough.",
     "No, we haven't settled on a date for our wedding.",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Passengers can stay connected with onboard WiFi or enjoy films, music, and other inflightavailable during their flight.",
+   "q": "Passengers can stay connected with onboard WiFi or enjoy films, music, and other inflight available during their flight.",
    "o": [
     "cloakroom",
     "quarantine",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Please keep your seat belt fastened at any time you are seated – in case your flight comes acrossunexpected ＿＿＿ .",
+   "q": "Please keep your seat belt fastened at any time you are seated – in case your flight comes across unexpected ＿＿＿ .",
    "o": [
     "turbulence",
     "occurrence",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Linda: The tour we booked begins in ten minutes, but there's no way we'll get there in time withsuch heavy traffic.Steven:",
+   "q": "Linda: The tour we booked begins in ten minutes, but there's no way we'll get there in time with such heavy traffic.Steven:",
    "o": [
     "Let’s wait for the bus to come here in ten minutes.",
     "If we run to the station now, maybe we can catch the plane.",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: What currency would you like to have your money changed, sir?Customer:",
+   "q": "Clerk: What currency would you like to have your money changed, sir? Customer:",
    "o": [
     "I have been waiting in line for so long.",
     "I need some Japanese yen, please.",
@@ -985,12 +985,12 @@ window.APP_EXAM_PAPERS['tou-109-1-l004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Flight attendants can help senior citizens to lift and ＿＿＿ their hand carry luggage to theoverhead bins.",
+   "q": "Flight attendants can help senior citizens to lift and ＿＿＿ their hand carry luggage to the overhead bins.",
    "o": [
     "stow",
     "alter",
     "refill",
-    "transitCreative Restaurant Reviewby Rebecca Wong"
+    "transitCreative Restaurant Review by Rebecca Wong"
    ],
    "a": 0,
    "exp": "✅ (A) stow 意為「收放、安置（行李）」，空服員協助年長旅客把手提行李舉起並放入頭頂行李櫃，是標準用語。\n❌ (B) alter 意為修改（衣服、計畫）。\n❌ (C) refill 意為再次填滿、續杯。\n❌ (D) transit 多作名詞指過境、轉運，不能表示放置行李。\n📚 出處：客艙服務英語、stow luggage in the overhead bin"

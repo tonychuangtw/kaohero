@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b005'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "英國學者佩頓（Roberg A. Paton）及麥克卡爾曼（James McCalman）提出「特洛皮克斯」測試法（TROPICSTest），以協助了解組織變革衝擊的規模，以及最適當的因應變革方法。下列何者錯誤？",
+   "q": "英國學者佩頓（Roberg A. Paton）及麥克卡爾曼（James McCalman）提出「特洛皮克斯」測試法（TROPICS Test），以協助了解組織變革衝擊的規模，以及最適當的因應變革方法。下列何者錯誤？",
    "o": [
     "T：time scale，指變革發生時間的長短",
     "R：resources，指資源的來源",

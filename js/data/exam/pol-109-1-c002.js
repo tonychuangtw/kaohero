@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c002'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "The squirrel is by nature a very ＿＿＿ creature, springing about from tree to tree and playing among the leafybranches almost incessantly.",
+   "q": "The squirrel is by nature a very ＿＿＿ creature, springing about from tree to tree and playing among the leafy branches almost incessantly.",
    "o": [
     "agile",
     "crisp",
@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c002'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Scholars from more than twenty countries will attend an international ＿＿＿ on environmental issues to discussnew clean energy projects.",
+   "q": "Scholars from more than twenty countries will attend an international ＿＿＿ on environmental issues to discuss new clean energy projects.",
    "o": [
     "conference",
     "emergency",
@@ -122,7 +122,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c002'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Guided relaxation helps to deeply calm the mind and body, and it directly prevents reactions that increasedistress, ＿＿＿ and pain.",
+   "q": "Guided relaxation helps to deeply calm the mind and body, and it directly prevents reactions that increase distress, ＿＿＿ and pain.",
    "o": [
     "delight",
     "leisure",
@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c002'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "The ＿＿＿ broke into the house, shone his flashlight around, and opened the safe, only to find there was nothingvaluable to steal.",
+   "q": "The ＿＿＿ broke into the house, shone his flashlight around, and opened the safe, only to find there was nothing valuable to steal.",
    "o": [
     "calendar",
     "magnifier",
@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c002'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "What does the word siblings refer to in “Caregivers must also learn to be assertive and ask for help from others,especially siblings?”",
+   "q": "What does the word siblings refer to in “Caregivers must also learn to be assertive and ask for help from others, especially siblings?”",
    "o": [
     "Husband and wife.",
     "Brothers and sisters.",
@@ -697,7 +697,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c002'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "In many Asian countries, speaking about death on the New Year Day is ＿＿＿ , because people believe it maybring bad luck for the entire year.",
+   "q": "In many Asian countries, speaking about death on the New Year Day is ＿＿＿ , because people believe it may bring bad luck for the entire year.",
    "o": [
     "concealed",
     "prohibited",
@@ -711,7 +711,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c002'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Since job interviews are formal occasions, it is important that we dress ＿＿＿ ; for men, for example, suit and tieis a must.",
+   "q": "Since job interviews are formal occasions, it is important that we dress ＿＿＿ ; for men, for example, suit and tie is a must.",
    "o": [
     "accordingly",
     "functionally",
@@ -725,7 +725,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c002'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "After receiving a bomb warning, the security guards checked every corner of the football stadium but did notfind ＿＿＿ devices.",
+   "q": "After receiving a bomb warning, the security guards checked every corner of the football stadium but did not find ＿＿＿ devices.",
    "o": [
     "dynamic",
     "admirable",

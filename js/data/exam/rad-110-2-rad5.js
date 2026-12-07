@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "依據Casarett的分類標準，將下列細胞型態的輻射敏感度由大至小排列順序為何？①differentiating intermitoticcell ②fixed postmitotic cell ③vegetative intermitotic cell ④reverting postmitotic cell",
+   "q": "依據Casarett的分類標準，將下列細胞型態的輻射敏感度由大至小排列順序為何？①differentiating intermitotic cell ②fixed postmitotic cell ③vegetative intermitotic cell ④reverting postmitotic cell",
    "o": [
     "③①④②",
     "④②③①",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是實施強度調控放射治療時的常用設備？①conventional simulator ②block cutter ③inverse planningsystem ④MLC",
+   "q": "下列何者是實施強度調控放射治療時的常用設備？①conventional simulator ②block cutter ③inverse planning system ④MLC",
    "o": [
     "①②",
     "②③",

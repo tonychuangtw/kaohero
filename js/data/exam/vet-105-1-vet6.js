@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet6'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可以在 4～10℃冷藏食品中生長繁殖，造成食介感染？ ①創傷性弧菌（Vibriovulnificus） ②小腸結腸耶氏菌（Yersinia enterocolitica） ③金黃色葡萄球菌（Staphylococcus aureus） ④李斯特菌（Listeria monocytogenes）",
+   "q": "下列何者可以在 4～10℃冷藏食品中生長繁殖，造成食介感染？ ①創傷性弧菌（Vibrio vulnificus） ②小腸結腸耶氏菌（Yersinia enterocolitica） ③金黃色葡萄球菌（Staphylococcus aureus） ④李斯特菌（Listeria monocytogenes）",
    "o": [
     "①②",
     "③④",

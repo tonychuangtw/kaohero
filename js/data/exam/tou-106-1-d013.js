@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d013'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Siamo stati davvero fortunati - se vi fosse stata la foschia, come spesso accade, non avremmo visto nientedei bei panorami!",
+   "q": "Siamo stati davvero fortunati - se vi fosse stata la foschia, come spesso accade, non avremmo visto niente dei bei panorami!",
    "o": [
     "Spesso c’è la foschia per cui è sconsigliabile viaggiare d’inverno.",
     "Hanno avuto buona fortuna perché non c’era la foschia.",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d013'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Il parco nazionale di Yangmingshan è un luogo paradisiaco che offre uno splendido panorama su Taipei. Cisono anche fonti d’acqua calda e diverse fumarole, che emettono ancora gas solforico.",
+   "q": "Il parco nazionale di Yangmingshan è un luogo paradisiaco che offre uno splendido panorama su Taipei. Ci sono anche fonti d’acqua calda e diverse fumarole, che emettono ancora gas solforico.",
    "o": [
     "Dal parco nazionale di Yangmingshan si può vedere il mare.",
     "Le fumarole di Yangmingshan sono pericolose.",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d013'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Il cliente vorrebbe un itinerario facilmente adattabile a gusti ed esigenze specifiche per vedere tutta l’isola diTaiwan in soli cinque giorni!",
+   "q": "Il cliente vorrebbe un itinerario facilmente adattabile a gusti ed esigenze specifiche per vedere tutta l’isola di Taiwan in soli cinque giorni!",
    "o": [
     "Il cliente vorrebbe un itinerario flessibile che permetta di visitare Taiwan nell’arco di cinque giorni.",
     "Il cliente vorrebbe un itinerario dettagliato che permetta di visitare Taiwan nel giro di cinque giorni.",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d013'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Vorrei cambiare subito camera. Quella che ci avete dato non assomiglia per niente alle foto nelle vostrepubblicità! Se avessimo saputo che ci avreste offerto una camera così piccola e rumorosa non avremmo maiscelto la vostra agenzia!",
+   "q": "Vorrei cambiare subito camera. Quella che ci avete dato non assomiglia per niente alle foto nelle vostre pubblicità! Se avessimo saputo che ci avreste offerto una camera così piccola e rumorosa non avremmo mai scelto la vostra agenzia!",
    "o": [
     "Il cliente dice che la camera è troppo cara.",
     "Il cliente dice che non vuole pagare per la camera.",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d013'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Nel 1946 le donne italiane votarono per la prima volta e da allora hanno fatto molta strada nella conquistadella loro libertà, anche se la lotta a volte è stata proprio dura.",
+   "q": "Nel 1946 le donne italiane votarono per la prima volta e da allora hanno fatto molta strada nella conquista della loro libertà, anche se la lotta a volte è stata proprio dura.",
    "o": [
     "Nel 1946 le donne hanno conquistato la libertà.",
     "Nel 1946 le donne italiane votarono per la libertà.",

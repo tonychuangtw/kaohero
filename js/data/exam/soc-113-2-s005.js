@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['soc-113-2-s005'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "對於生理老化的學說，大體可以區分成遺傳因素（genetic program）和破壞因素（stochastic or randomdamage）兩大類，下列那些學說屬於破壞因素類理論？",
+   "q": "對於生理老化的學說，大體可以區分成遺傳因素（genetic program）和破壞因素（stochastic or random damage）兩大類，下列那些學說屬於破壞因素類理論？",
    "o": [
     "剝奪理論、細胞耗竭理論",
     "老化錯誤理論、耗損理論",

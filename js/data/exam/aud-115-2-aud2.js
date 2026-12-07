@@ -102,7 +102,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "小花在醫院接受純音聽力檢查，結果為250 Hz是35 dB HL、500 Hz是35 dB HL、1000 Hz是55 dBHL、2000 Hz是75 dB HL、4000 Hz是90 dB HL、8000 Hz是110 dB HL，最不可能的語音辨識閾（SRT）是：",
+   "q": "小花在醫院接受純音聽力檢查，結果為250 Hz是35 dB HL、500 Hz是35 dB HL、1000 Hz是55 dB HL、2000 Hz是75 dB HL、4000 Hz是90 dB HL、8000 Hz是110 dB HL，最不可能的語音辨識閾（SRT）是：",
    "o": [
     "35 dB HL",
     "45 dB HL",
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud2'] = {
    "q": "有關語音辨識－音量函數（performance-intensity, PI function）的敘述，下列何者錯誤？",
    "o": [
     "為了找出最高字詞辨識分數，應以一種以上音量進行字詞辨識測驗",
-    "神經性老年聽損（neural presbycusis）病患也有可能會出現異常的PI函數回跌指數（rolloverindex, RI）",
+    "神經性老年聽損（neural presbycusis）病患也有可能會出現異常的PI函數回跌指數（rollover index, RI）",
     "當得到的最大字詞辨識分數相對於病患的聽力圖而言分數過低時，就要考慮耳蝸後病變的風險",
     "不同的語音材料PI函數回跌指數（rollover index, RI）限值皆為0.45"
    ],
@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "成人個案在耳鼻喉科診間主訴雙耳突然聽不見，聽力師進行常規檢查後發現個案雙耳鼓室圖typeA；聽反射正常；純音聽力檢查呈現雙耳重度到極重度感音神經性聽損（參見附圖），下列何者是較為可能之臨床診斷？",
+   "q": "成人個案在耳鼻喉科診間主訴雙耳突然聽不見，聽力師進行常規檢查後發現個案雙耳鼓室圖type A；聽反射正常；純音聽力檢查呈現雙耳重度到極重度感音神經性聽損（參見附圖），下列何者是較為可能之臨床診斷？",
    "o": [
     "雙側突發性耳聾",
     "功能性聽損",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud2'] = {
    "type": "single",
    "q": "54歲張先生主訴右耳耳鳴，純音聽力檢查結果：右耳高頻輕度至中重度聽力損失，左耳聽力正常；語音辨識閾右耳15分貝，左耳10分貝；語音辨識率右耳使用30 dB SL為56％，左耳使用30 dB SL為96％，下列何種測試無法協助進一步鑑別診斷？",
    "o": [
-    "不同音量的語音音素均衡（phonemically balanced, PB）字所得的PI-PB函數，判斷是否PIrollover",
+    "不同音量的語音音素均衡（phonemically balanced, PB）字所得的PI-PB函數，判斷是否PI rollover",
     "短增強敏感度指數（short increment sensitivity index, SISI）測驗",
     "聽性腦幹反應（auditory brainstem response, ABR）",
     "聽反射檢查（acoustic reflex test, ART）"

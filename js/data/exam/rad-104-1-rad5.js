@@ -77,7 +77,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列輻射的relative biological effectiveness（RBE）由高至低排列的順序為何？①10 MeVproton ②14 MeV neutron ③Co-60 γ-ray ④250 kV X-ray",
+   "q": "下列輻射的relative biological effectiveness（RBE）由高至低排列的順序為何？①10 MeV proton ②14 MeV neutron ③Co-60 γ-ray ④250 kV X-ray",
    "o": [
     "①②③④",
     "④③②①",
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "一病人腫瘤深度為10 cm，照野為20×20 cm²，使用10 MV光子射束治療，機器在深度5 cm及照野10×10 cm²的輸出劑量率為1 cGy/MU，若Sc(20×20)=1.015，Sp(20×20)=1.01，TPR(10, 20×20)=0.85，處方劑量為2 Gy，且有加上楔形濾器，而楔形濾器因子（wedge factor,WF）=0.45，則MU值應設定為何？",
+   "q": "一病人腫瘤深度為10 cm，照野為20×20 cm²，使用10 MV光子射束治療，機器在深度5 cm及照野10×10 cm²的輸出劑量率為1 cGy/MU，若Sc(20×20)=1.015，Sp(20×20)=1.01，TPR(10, 20×20)=0.85，處方劑量為2 Gy，且有加上楔形濾器，而楔形濾器因子（wedge factor, WF）=0.45，則MU值應設定為何？",
    "o": [
     "320",
     "306",
@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "血管腔內治療（intraluminal irradiation）可使用暫時性的血管內放射線植入（intravascularimplant），其射源可使用β或γ射源，下列何者不是適合的β射源？",
+   "q": "血管腔內治療（intraluminal irradiation）可使用暫時性的血管內放射線植入（intravascular implant），其射源可使用β或γ射源，下列何者不是適合的β射源？",
    "o": [
     "strontium-90",
     "yttrium-90",
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "使用¹⁰³Pd插種治療前列腺（prostate）癌，其使用的活度與最低邊緣劑量（minimumperipheral dose, MPD），各為何？",
+   "q": "使用¹⁰³Pd插種治療前列腺（prostate）癌，其使用的活度與最低邊緣劑量（minimum peripheral dose, MPD），各為何？",
    "o": [
     "0.3 mCi與14.4 Gy",
     "1.7 mCi與125 Gy",

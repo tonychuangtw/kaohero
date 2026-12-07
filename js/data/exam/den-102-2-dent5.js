@@ -191,7 +191,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent5'] = {
    "q": "當全口義齒依循平衡咬合（balanced occlusion）觀念並選用 20～30 度人工牙時，下列敘述何者錯誤？",
    "o": [
     "需要中心關係（centric relation）以及前突（protrusive）的咬合紀錄",
-    "相對於使用零度牙，選用有咬頭之後牙（cusped teeth）可大幅提高咀嚼效率（chewingefficiency）",
+    "相對於使用零度牙，選用有咬頭之後牙（cusped teeth）可大幅提高咀嚼效率（chewing efficiency）",
     "相對於使用零度牙，選用有咬頭之後牙（cusped teeth）有較自然的外觀",
     "宜使用半調節式咬合器（semiadjustable articulator）"
    ],
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "可撤式局部義齒之間接固位體（indirect retainer）的特徵中，有那些正確？ ①緩壓（stressbreaking）作用 ②防止義齒的轉動 ③抵抗義齒的脫離移位 ④離缺牙區較遠較好 ⑤抑制義齒基底床的下沉",
+   "q": "可撤式局部義齒之間接固位體（indirect retainer）的特徵中，有那些正確？ ①緩壓（stress breaking）作用 ②防止義齒的轉動 ③抵抗義齒的脫離移位 ④離缺牙區較遠較好 ⑤抑制義齒基底床的下沉",
    "o": [
     "①②③",
     "②③④",
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關局部活動義齒金屬支架（metal framework）之製作，下列何者不需要成型封凹（shapedblockout）？",
+   "q": "有關局部活動義齒金屬支架（metal framework）之製作，下列何者不需要成型封凹（shaped blockout）？",
    "o": [
     "固位鉤臂（retentive clasp arm）",
     "拮抗鉤臂（reciprocal clasp arm）",
@@ -895,7 +895,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent5'] = {
     "高貴金屬合金中，需含重量百分比至少40%之黃金",
     "合金中常含有錫（tin）及銦（indium），氧化後可和瓷形成化學鍵結",
     "金-鉑-鈀（Au-Pt-Pd）合金製作的贋復物，較金-鈀-銀（Au-Pd-Ag）合金能抵抗咀嚼力",
-    "金-鈀-銀（Au-Pd-Ag）合金中的銀和有些瓷粉一起使用時，會造成瓷綠變色（greendiscoloration）"
+    "金-鈀-銀（Au-Pd-Ag）合金中的銀和有些瓷粉一起使用時，會造成瓷綠變色（green discoloration）"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此。金鈀銀合金的強度與彈性模數高於較軟的金鉑鈀合金，抵抗咀嚼力的能力反而較好。\n❌ (A) 正確。高貴金屬合金需含至少 40% 的金。\n❌ (B) 正確。錫與銦氧化後形成與瓷結合的氧化層。\n❌ (D) 正確。金鈀銀合金中的銀可能使某些瓷粉產生綠變色。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，金屬瓷合金章節"
@@ -1005,7 +1005,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "一般說來，排列整齊的自然齒列（natural dentition），下列那些牙齒不會向近心側傾（mesiallyinclined）？",
+   "q": "一般說來，排列整齊的自然齒列（natural dentition），下列那些牙齒不會向近心側傾（mesially inclined）？",
    "o": [
     "下顎前牙",
     "下顎臼齒",
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent5'] = {
     "應於下顎處在穩定的肌肉骨骼位置（musculoskeletally stable）後，開始進行調整",
     "下顎的穩定位置可經由雙手操作法（bimanual manipulation technique）， 或是利用患者之前使用的咬合板裝置來協助取得",
     "若暫時無法取得穩定的肌肉骨骼位置（musculoskeletally stable）時，則可以先進行中心咬合干擾的牙齒修磨調整",
-    "咬合調整後，當下顎前突時，前牙的咬合導引會使得後牙咬合分離（disocclude the posteriorteeth）"
+    "咬合調整後，當下顎前突時，前牙的咬合導引會使得後牙咬合分離（disocclude the posterior teeth）"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此。在尚未取得穩定的肌肉骨骼位置之前絕不可開始不可逆的修磨，否則會把牙齒磨到錯誤的顎位上。\n❌ (A) 正確。必須先讓下顎處於穩定的肌肉骨骼位置。\n❌ (B) 正確。可用雙手操作法或先前的咬合板協助取得。\n❌ (D) 正確。調整完成後前伸時應由前牙導引使後牙分離。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion，咬合調整章節"
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "在波氏多面體（Posselt's polygon）中，圖中的 Ａ 代表中心咬合位（centric occlusionposition），那麼 Ｇ 點代表的是什麼位置？",
+   "q": "在波氏多面體（Posselt's polygon）中，圖中的 Ａ 代表中心咬合位（centric occlusion position），那麼 Ｇ 點代表的是什麼位置？",
    "o": [
     "後退中心位（retrusive position）",
     "最大側向運動終點位（end position of lateral excursion）",

@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c015'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "All Coast Guard crew members are required to have sufficient strength, flexibility, and endurance to safely performduties during normal and ＿＿＿ conditions.",
+   "q": "All Coast Guard crew members are required to have sufficient strength, flexibility, and endurance to safely perform duties during normal and ＿＿＿ conditions.",
    "o": [
     "advent",
     "advert",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Five crew members involved in the smuggling scheme were arrested, ＿＿＿ guilty to conspiracy to possess withintent to distribute cocaine, and have previously been sentenced based on their participation in the scheme.",
+   "q": "Five crew members involved in the smuggling scheme were arrested, ＿＿＿ guilty to conspiracy to possess with intent to distribute cocaine, and have previously been sentenced based on their participation in the scheme.",
    "o": [
     "stipulated",
     "pleaded",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Coast Guard crew members spend many hundreds of thousands of hours on ＿＿＿ missions, radio operations,training or maintenance work each year.",
+   "q": "Coast Guard crew members spend many hundreds of thousands of hours on ＿＿＿ missions, radio operations, training or maintenance work each year.",
    "o": [
     "surf and turf",
     "safe and green",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "When a foreign flagged ship is found to be not ＿＿＿ applicable convention requirements, a deficiency may beraised.",
+   "q": "When a foreign flagged ship is found to be not ＿＿＿ applicable convention requirements, a deficiency may be raised.",
    "o": [
     "in lieu of",
     "in awe of",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Illegal fishing is a key driver of global ＿＿＿ , it threatens marine ecosystems, puts food security and regionalstability at risk, and is linked to major human rights violations and even organized crime.",
+   "q": "Illegal fishing is a key driver of global ＿＿＿ , it threatens marine ecosystems, puts food security and regional stability at risk, and is linked to major human rights violations and even organized crime.",
    "o": [
     "warming",
     "community",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "You should plan and practice ＿＿＿ arrangements to deal with marine casualties in or adjacent to sites, includingresponses to environmental pollution.",
+   "q": "You should plan and practice ＿＿＿ arrangements to deal with marine casualties in or adjacent to sites, including responses to environmental pollution.",
    "o": [
     "contingency",
     "leasing",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Electric car sales soared in 2021, but a(n) ＿＿＿ lack of computer chips left dealers struggling to get hold of manynew conventional models.",
+   "q": "Electric car sales soared in 2021, but a(n) ＿＿＿ lack of computer chips left dealers struggling to get hold of many new conventional models.",
    "o": [
     "apathetic",
     "acute",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c015'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "If an incident involves a passenger vessel, or a vessel carrying dangerous and polluting cargo, it could have seriousconsequences for the public and the environment, both at sea and ＿＿＿ .",
+   "q": "If an incident involves a passenger vessel, or a vessel carrying dangerous and polluting cargo, it could have serious consequences for the public and the environment, both at sea and ＿＿＿ .",
    "o": [
     "abroad",
     "ashore",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c015'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "The world needs to collectively continue to fight the scourge of illegal, unreported, and unregulated fishing inorder to protect sensitive marine environments and food ＿＿＿ .",
+   "q": "The world needs to collectively continue to fight the scourge of illegal, unreported, and unregulated fishing in order to protect sensitive marine environments and food ＿＿＿ .",
    "o": [
     "allergy",
     "additive",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c015'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan ranked 1st out of 59 destinations for the third year ＿＿＿ in the Expat Insider 2021 survey byInterNations.",
+   "q": "Taiwan ranked 1st out of 59 destinations for the third year ＿＿＿ in the Expat Insider 2021 survey by InterNations.",
    "o": [
     "in a roll",
     "in a rut",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "除了動態三指握法（dynamic tripod）外，下列那些也是屬於成熟型態的握筆法？①側邊三指握法（lateraltripod） ②動態四指握法（dynamic quadrupod） ③側邊四指握法（lateral quadrupod）",
+   "q": "除了動態三指握法（dynamic tripod）外，下列那些也是屬於成熟型態的握筆法？①側邊三指握法（lateral tripod） ②動態四指握法（dynamic quadrupod） ③側邊四指握法（lateral quadrupod）",
    "o": [
     "僅①②",
     "僅②③",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "孩童在排隊買麥當勞時，先口頭演練要對店員說的話，此策略屬於促進學習的四象限模式（four-quadrantmodel of facilitated learning）中的那一個象限？",
+   "q": "孩童在排隊買麥當勞時，先口頭演練要對店員說的話，此策略屬於促進學習的四象限模式（four-quadrant model of facilitated learning）中的那一個象限？",
    "o": [
     "象限一：任務說明（task specification）",
     "象限二：做決策（decision making）",
@@ -891,7 +891,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot5'] = {
    "o": [
     "效能察覺及目標設立系統（The Perceived Efficacy and Goal Setting System）",
     "兒童身心障礙評估量表（Pediatric Evaluation of Disability Inventory）",
-    "拜瑞－布坦尼卡視覺動作整合發展測驗（Beery-Buktenica Developmental Test of Visual MotorIntegration）",
+    "拜瑞－布坦尼卡視覺動作整合發展測驗（Beery-Buktenica Developmental Test of Visual Motor Integration）",
     "皮巴迪動作發展量表第二版（Peabody Developmental Motor Scales-Second Edition）"
    ],
    "a": 0,

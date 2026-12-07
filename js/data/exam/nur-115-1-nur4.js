@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['nur-115-1-nur4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "小彤接受化學治療中，其白血球檢驗值如下：白血球 1,000 /µL、成熟嗜中性白血球（segment）26%、不成熟嗜中性白血球（band）2%、淋巴球 68%、單核球 4%，小彤的絕對嗜中性白血球（Absolutely NeutrophilCount, ANC）值為多少？",
+   "q": "小彤接受化學治療中，其白血球檢驗值如下：白血球 1,000 /µL、成熟嗜中性白血球（segment）26%、不成熟嗜中性白血球（band）2%、淋巴球 68%、單核球 4%，小彤的絕對嗜中性白血球（Absolutely Neutrophil Count, ANC）值為多少？",
    "o": [
     "680",
     "320",

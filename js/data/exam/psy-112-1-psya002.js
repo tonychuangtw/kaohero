@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['psy-112-1-psya002'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是世界衛生組織失能評估量表第二版（The World Health Organization Disability AssessmentSchedule 2.0, WHODAS 2.0）評估的個案功能領域？",
+   "q": "下列何者不是世界衛生組織失能評估量表第二版（The World Health Organization Disability Assessment Schedule 2.0, WHODAS 2.0）評估的個案功能領域？",
    "o": [
     "自我照顧",
     "家事活動",

@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "心包腔（pericardial cavity）位於下列那兩層之間？①心內膜（endocardium） ②心肌層（myocardium）③漿膜性心包膜臟層（visceral layer of serous pericardium） ④漿膜性心包膜壁層（parietal layer of serouspericardium） ⑤纖維性心包膜（fibrous pericardium）",
+   "q": "心包腔（pericardial cavity）位於下列那兩層之間？①心內膜（endocardium） ②心肌層（myocardium）③漿膜性心包膜臟層（visceral layer of serous pericardium） ④漿膜性心包膜壁層（parietal layer of serous pericardium） ⑤纖維性心包膜（fibrous pericardium）",
    "o": [
     "①②",
     "②③",

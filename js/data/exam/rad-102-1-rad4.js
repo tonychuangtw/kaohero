@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "通常影像壓縮時會移除資料的那些冗餘性（redundancy）？①編碼的冗餘性（coding redundancy） ②像素間的冗餘性（interpixelredundancy） ③檔頭的冗餘性（header's redundancy） ④視覺心理的冗餘性（psychovisual redundancy）",
+   "q": "通常影像壓縮時會移除資料的那些冗餘性（redundancy）？①編碼的冗餘性（coding redundancy） ②像素間的冗餘性（interpixel redundancy） ③檔頭的冗餘性（header's redundancy） ④視覺心理的冗餘性（psychovisual redundancy）",
    "o": [
     "僅②③",
     "僅①②",

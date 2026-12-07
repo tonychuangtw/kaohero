@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tea-104-1-t4005'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "以政的父母對他的管教是以溫暖的態度和堅定的要求教導他遵從規範。根據包姆林(D.Baumrind)的觀點，這比較屬於下列哪一種方式？",
+   "q": "以政的父母對他的管教是以溫暖的態度和堅定的要求教導他遵從規範。根據包姆林(D. Baumrind)的觀點，這比較屬於下列哪一種方式？",
    "o": [
     "溫暖型(warmth style)",
     "威信型(authoritative style)",

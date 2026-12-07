@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['loc-108-1-a002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Permanence, grandeur, deliberation, lucidity and calm are ＿＿＿ virtues of the art of painting which have beenemphasized by critics for centuries.",
+   "q": "Permanence, grandeur, deliberation, lucidity and calm are ＿＿＿ virtues of the art of painting which have been emphasized by critics for centuries.",
    "o": [
     "paramount",
     "superfluous",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['loc-108-1-a002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The job provides fantastic benefits, including insurance, meals, vacations, and ＿＿＿ . Thus, a retirement plan isin place.",
+   "q": "The job provides fantastic benefits, including insurance, meals, vacations, and ＿＿＿ . Thus, a retirement plan is in place.",
    "o": [
     "tension",
     "ransom",
@@ -625,7 +625,7 @@ window.APP_EXAM_PAPERS['loc-108-1-a002'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following groups of applicants – others being equal – has a better chance of being admitted toHarvard?",
+   "q": "Which of the following groups of applicants – others being equal – has a better chance of being admitted to Harvard?",
    "o": [
     "African-American.",
     "Vietnamese-American.",

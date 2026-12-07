@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Hobi ＿＿＿ adalah melancong. Negara yang ＿＿＿ saya melancong adalah seperti Taiwan, Jepun danIndonesia.",
+   "q": "Hobi ＿＿＿ adalah melancong. Negara yang ＿＿＿ saya melancong adalah seperti Taiwan, Jepun dan Indonesia.",
    "o": [
     "kamu...hingga",
     "saya...pernah",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "“ ＿＿＿ ada keperluan, sila beritahu saya bila-bila masa saja,” kata pemandu pelancong kepada semuapelancong.",
+   "q": "“ ＿＿＿ ada keperluan, sila beritahu saya bila-bila masa saja,” kata pemandu pelancong kepada semua pelancong.",
    "o": [
     "Kalau",
     "Tidak",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Saya ＿＿＿ seorang siswa yang belajar di universiti, ＿＿＿ saya harus mendapat permit untuk bekerja diTaiwan.",
+   "q": "Saya ＿＿＿ seorang siswa yang belajar di universiti, ＿＿＿ saya harus mendapat permit untuk bekerja di Taiwan.",
    "o": [
     "masih belum...jangan-jangan",
     "belum...kalau begitu",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Sempena Hari Raya di Taiwan, pelancong haruslah membeli tiket bas atau kereta api ＿＿＿ kerana banyakorang balik kampung pada waktu tersebut juga.",
+   "q": "Sempena Hari Raya di Taiwan, pelancong haruslah membeli tiket bas atau kereta api ＿＿＿ kerana banyak orang balik kampung pada waktu tersebut juga.",
    "o": [
     "dengan banyak",
     "yang mahal",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Puan Susanti: Selamat jalan dan jumpa lagi.Encik Tan:",
+   "q": "Puan Susanti: Selamat jalan dan jumpa lagi. Encik Tan:",
    "o": [
     "Tidak apa-apa, saya baik juga.",
     "Sama dengan anda, saya kesal sekali.",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Di rumah nenek banyak ditemui barang-barang kuno.Erti berlawanan bagi kuno adalah ＿＿＿ .",
+   "q": "Di rumah nenek banyak ditemui barang-barang kuno. Erti berlawanan bagi kuno adalah ＿＿＿ .",
    "o": [
     "cepat",
     "moden",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Bangunan di seberang jalan itu dibangun kira-kira satu abad yang lalu.Erti bagi satu abad adalah ＿＿＿ .",
+   "q": "Bangunan di seberang jalan itu dibangun kira-kira satu abad yang lalu. Erti bagi satu abad adalah ＿＿＿ .",
    "o": [
     "1000 tahun",
     "100 tahun",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Keelung, Hsinchu dan Yilan di Taiwan berdekatan dengan laut, oleh itu kamu dapat menikmati makananlaut yang ＿＿＿ di sana.",
+   "q": "Keelung, Hsinchu dan Yilan di Taiwan berdekatan dengan laut, oleh itu kamu dapat menikmati makanan laut yang ＿＿＿ di sana.",
    "o": [
     "banyak dan berbau",
     "sedap dan busuk",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Hobi ibu saya adalah menanam bunga dan memasak. Besok hari jadinya, hadiah yang mana lebih sesuaiuntuknya?",
+   "q": "Hobi ibu saya adalah menanam bunga dan memasak. Besok hari jadinya, hadiah yang mana lebih sesuai untuknya?",
    "o": [
     "rambut panjang",
     "baju merah",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Chee Hong sanggup mengorbankan masa cutinya ＿＿＿ menyediakan projek yang diarahkan olehpengarahnya.",
+   "q": "Chee Hong sanggup mengorbankan masa cutinya ＿＿＿ menyediakan projek yang diarahkan oleh pengarahnya.",
    "o": [
     "tentang",
     "hingga",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Zhong Hua membalut luka orang tua itu dengan menggunakan se ＿＿＿ kain sebelum menghantarnya kehospital dengan menaiki se ＿＿＿ kereta.",
+   "q": "Zhong Hua membalut luka orang tua itu dengan menggunakan se ＿＿＿ kain sebelum menghantarnya ke hospital dengan menaiki se ＿＿＿ kereta.",
    "o": [
     "helai...batang",
     "utas...bentuk",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Tindakan yang sewajarnya perlu diambil terhadap peniaga yang ＿＿＿ harga barangan dengan sesuka hatitanpa mendapat kelulusan kerajaan.",
+   "q": "Tindakan yang sewajarnya perlu diambil terhadap peniaga yang ＿＿＿ harga barangan dengan sesuka hati tanpa mendapat kelulusan kerajaan.",
    "o": [
     "menurunkan",
     "menambahkan",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Kerajaan perlu ＿＿＿ usaha penyelidikan untuk mencari sumber alternatif kepada keperluan petrol sepertiminyak kelapa sawit.",
+   "q": "Kerajaan perlu ＿＿＿ usaha penyelidikan untuk mencari sumber alternatif kepada keperluan petrol seperti minyak kelapa sawit.",
    "o": [
     "menggiatkan",
     "menguruskan",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "“Segala budi baik Makcik sekeluarga akan terus bersemadi di sanubari saya,” kata Ali.Erti bagi bersemadi adalah ＿＿＿ .",
+   "q": "“Segala budi baik Makcik sekeluarga akan terus bersemadi di sanubari saya,” kata Ali. Erti bagi bersemadi adalah ＿＿＿ .",
    "o": [
     "kekal",
     "mekar",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Orang yang berada itu selalu berderma kepada rumah orang tua.Erti berlawanan bagi berada adalah ＿＿＿ .",
+   "q": "Orang yang berada itu selalu berderma kepada rumah orang tua. Erti berlawanan bagi berada adalah ＿＿＿ .",
    "o": [
     "miskin",
     "kaya",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Ayat-ayat yang menggunakan perkataan berhuruf condong adalah betul kecualiI Datuk berasa selesa apabila duduk di kerusi yang enak ini.II Mi kari yang dimasak oleh Suhaila sangat enak rasanya.III Badan Chien Tong berasa tidak enak kerana diserang demam.IV Song Huat memerhatikan muka York Cai dengan pandangan yang kurang enak.",
+   "q": "Ayat-ayat yang menggunakan perkataan berhuruf condong adalah betul kecuali I Datuk berasa selesa apabila duduk di kerusi yang enak ini. II Mi kari yang dimasak oleh Suhaila sangat enak rasanya. III Badan Chien Tong berasa tidak enak kerana diserang demam. IV Song Huat memerhatikan muka York Cai dengan pandangan yang kurang enak.",
    "o": [
     "I sahaja",
     "II sahaja",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "mempersembahkan drama tradisi Cina dengan menggunakan peralatan pentas dan teknik produksimoden.",
+   "q": "mempersembahkan drama tradisi Cina dengan menggunakan peralatan pentas dan teknik produksi moden.",
    "o": [
     "Persembahan tarian singa",
     "Pertunjukkan ukiran kayu",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "Orang ramai dari luar negara datang untuk menikmati keindahan Pulau Penghu. Banyak orang tempatanmenjelaskan pemandangan dan sejarah tempat tersebut kepada mereka.Orang ramai dari luar negara disebut ＿＿＿ dan orang yang memberi penjelasan disebut ＿＿＿ .",
+   "q": "Orang ramai dari luar negara datang untuk menikmati keindahan Pulau Penghu. Banyak orang tempatan menjelaskan pemandangan dan sejarah tempat tersebut kepada mereka. Orang ramai dari luar negara disebut ＿＿＿ dan orang yang memberi penjelasan disebut ＿＿＿ .",
    "o": [
     "mahasiswa...ilmuwan",
     "seniman...tukang beca",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Adanya peribahasa yang bererti suasana atau keadaan yang tidak sempat diselamatkan atau dipulihkan.Ianya sama erti seperti ＿＿＿ .",
+   "q": "Adanya peribahasa yang bererti suasana atau keadaan yang tidak sempat diselamatkan atau dipulihkan. Ianya sama erti seperti ＿＿＿ .",
    "o": [
     "Bagai kacang lupakan kulit",
     "Bagai pinang dibelah dua",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Menurut teks di atas, mengapakah industri pelancongan harus digalakkan dan dilaksanakan di sesebuahnegara itu?",
+   "q": "Menurut teks di atas, mengapakah industri pelancongan harus digalakkan dan dilaksanakan di sesebuah negara itu?",
    "o": [
     "Kerana ada banyak pelancong di negara tersebut yang suka melancong.",
     "Kerana industri pelancongan adalah salah satu sumber pendapatan utama bagi negara.",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Menurut teks di atas, pihak berikut yang bertanggungjawab untuk memajukan industri pelancongankecuali ＿＿＿ .",
+   "q": "Menurut teks di atas, pihak berikut yang bertanggungjawab untuk memajukan industri pelancongan kecuali ＿＿＿ .",
    "o": [
     "kedai cenderamata khas",
     "agensi swasta seperti pengurusan tempat penginapan",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Anita yang baru melancong di Taiwan mendapati Taiwan adalah tempat yang senang dan mudahdikunjungi. Inilah kerana ＿＿＿ .",
+   "q": "Anita yang baru melancong di Taiwan mendapati Taiwan adalah tempat yang senang dan mudah dikunjungi. Inilah kerana ＿＿＿ .",
    "o": [
     "Anita boleh menaiki kereta api dari Taipei ke Taitung",
     "Anita boleh berenang di merata tempat",

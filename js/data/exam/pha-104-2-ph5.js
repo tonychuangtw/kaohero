@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗病毒製劑療法最適合做為human immunodeficiency virus（HIV）感染者之首次治療？NRTI：nucleoside reverse transcriptase inhibitor；NNRTI：nonnucleoside reversetranscriptase inhibitor；PI：protease inhibitor",
+   "q": "下列何種抗病毒製劑療法最適合做為human immunodeficiency virus（HIV）感染者之首次治療？NRTI：nucleoside reverse transcriptase inhibitor；NNRTI：nonnucleoside reverse transcriptase inhibitor；PI：protease inhibitor",
    "o": [
     "1個NRTI加上2個NNRTIs",
     "2個NRTIs加上1個NNRTI",
@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "有關selective serotonin reuptake inhibitors（SSRIs）antidepressants優於tricyclicantidepressants（TCAs）之特點，下列敘述何者錯誤？",
+   "q": "有關selective serotonin reuptake inhibitors（SSRIs）antidepressants優於tricyclic antidepressants（TCAs）之特點，下列敘述何者錯誤？",
    "o": [
     "cardiovascular副作用較低",
     "weight gain副作用較少",
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "依據美國NCEP/ATPIII的指導方針，下列何項是被視為冠心症（CHD）的 negative riskfactor？",
+   "q": "依據美國NCEP/ATPIII的指導方針，下列何項是被視為冠心症（CHD）的 negative risk factor？",
    "o": [
     "男性年齡≦45 歲",
     "女性年齡≦55 歲",
@@ -946,7 +946,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "李先生40歲，剛被診斷罹患Parkinson's disease；為延緩L-dopa製劑的使用，避免motorcomplications，第一線藥物治療宜優先選用",
+   "q": "李先生40歲，剛被診斷罹患Parkinson's disease；為延緩L-dopa製劑的使用，避免motor complications，第一線藥物治療宜優先選用",
    "o": [
     "amantadine",
     "pramipexole",
@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "林小姐有第一型糖尿病，近來夜間常睡不安穩，偶有惡夢。最近之胰島素劑量為insulinglargine 14 units qam；insulin aspart 6 units tid ac。其血糖值如後：7 am（早餐前）180-220 mg/dL；noon（中餐前）120-140 mg/dL；5 pm（晚餐前）90~130 mg/dL；3 am60~90 mg/dL。下列何者最不可能是清晨空腹血糖偏高及夜間睡不安穩的原因？",
+   "q": "林小姐有第一型糖尿病，近來夜間常睡不安穩，偶有惡夢。最近之胰島素劑量為insulin glargine 14 units qam；insulin aspart 6 units tid ac。其血糖值如後：7 am（早餐前）180-220 mg/dL；noon（中餐前）120-140 mg/dL；5 pm（晚餐前）90~130 mg/dL；3 am60~90 mg/dL。下列何者最不可能是清晨空腹血糖偏高及夜間睡不安穩的原因？",
    "o": [
     "夜間低血糖",
     "Somogyi effect",
@@ -1086,7 +1086,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "55歲女性，身高155.7 cm，體重55 kg，serum creatinine 1.5 mg/dL，罹患high grade B celllymphoma。依序回答下列四題。下列何種regimen最適用於此病人？",
+   "q": "55歲女性，身高155.7 cm，體重55 kg，serum creatinine 1.5 mg/dL，罹患high grade B cell lymphoma。依序回答下列四題。下列何種regimen最適用於此病人？",
    "o": [
     "VAD（vincristine，doxorubicin，dexamethasone）",
     "ABVD（doxorubicin，bleomycin，vinblastine，dacarbazine）",

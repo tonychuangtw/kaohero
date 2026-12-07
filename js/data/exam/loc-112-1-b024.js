@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b024'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "若一個最大堆積樹（Max Heap）如圖所示，加入一個新節點 9 後，則此最大堆積樹中序走訪（InorderTraversal）的結果為何？",
+   "q": "若一個最大堆積樹（Max Heap）如圖所示，加入一個新節點 9 後，則此最大堆積樹中序走訪（Inorder Traversal）的結果為何？",
    "o": [
     "462789",
     "462798",

@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "已排序（sorted）的表格資料如下：1, 4, 7, 9, 11, 14, 15, 19, 27, 33, 39, 40, 43, 48, 50，以二元搜尋法（binarysearch）取得 11，需比較幾次？",
+   "q": "已排序（sorted）的表格資料如下：1, 4, 7, 9, 11, 14, 15, 19, 27, 33, 39, 40, 43, 48, 50，以二元搜尋法（binary search）取得 11，需比較幾次？",
    "o": [
     "3",
     "4",
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式執行後呈現的結果應為何者？#include<stdio.h>void swap(int a, int b){int temp;temp = a; a = b; b = temp;}int main(){int a = 1, b = 2, c = 3;swap(a, b); swap(b, c); swap(c, a);printf(\"a = %d, b = %d, c = %d\\n\", a, b, c);}",
+   "q": "下列 C 語言程式執行後呈現的結果應為何者？#include<stdio.h>void swap(int a, int b){int temp;temp = a; a = b; b = temp;}int main(){int a = 1, b = 2, c = 3;swap(a, b); swap(b, c); swap(c, a); printf(\"a = %d, b = %d, c = %d\\n\", a, b, c);}",
    "o": [
     "a = 1, b = 2, c = 3",
     "a = 1, b = 3, c = 2",

@@ -88,7 +88,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "電腦放射攝影（computed radiography）系統的讀取裝置（reader）中，多面旋轉鏡（rotatingpolygon mirror）與擺動鏡（oscillating mirror）兩者為雷射光的偏向系統（deflection device），兩者在IP板（imaging plate）產生雷射光掃描線是根據光的何種原理？",
+   "q": "電腦放射攝影（computed radiography）系統的讀取裝置（reader）中，多面旋轉鏡（rotating polygon mirror）與擺動鏡（oscillating mirror）兩者為雷射光的偏向系統（deflection device），兩者在IP板（imaging plate）產生雷射光掃描線是根據光的何種原理？",
    "o": [
     "餘弦定理",
     "平方反比定律",
@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "在影像增強管（image intensifier tube）中，何種裝置負責將電子輸入至磷光面（outputphosphor）時面積縮小？",
+   "q": "在影像增強管（image intensifier tube）中，何種裝置負責將電子輸入至磷光面（output phosphor）時面積縮小？",
    "o": [
     "光陰極（photocathode）",
     "陽極（anode）",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad3'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "數位放射攝影（digital radiography）系統中，若某一組織水平方向的空間頻率（spatialfrequency）為8 lp/mm，則此組織水平方向的大小為：",
+   "q": "數位放射攝影（digital radiography）系統中，若某一組織水平方向的空間頻率（spatial frequency）為8 lp/mm，則此組織水平方向的大小為：",
    "o": [
     "8 mm",
     "0.125 mm",
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad3'] = {
    "type": "single",
    "q": "下列有關第四代CT的敘述何者錯誤？",
    "o": [
-    "掃描系統為射源旋轉、偵測器固定的模式（rotate-stationary type），不會有環狀假影（ringartifact）的困擾",
+    "掃描系統為射源旋轉、偵測器固定的模式（rotate-stationary type），不會有環狀假影（ring artifact）的困擾",
     "在對病人掃描時，X光管可不需繞360度",
     "焦斑（focal spot）到每一個偵測器的距離並不相等，因此每一個偵測器的準直儀無法以X光管焦斑為聚焦中心",
     "由於偵測器的數目較多，可能會使價格高於第三代CT，但第四代CT可降低病人的劑量"
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列關於影像增強管（image-intensifier tube）的計算方式，何者可被稱為轉換因子（conversionfactor）？",
+   "q": "下列關於影像增強管（image-intensifier tube）的計算方式，何者可被稱為轉換因子（conversion factor）？",
    "o": [
     "輸出磷光物質（output phosphor）所釋出的光子數與射入於輸入磷光物質（input phosphor）X射線光子數的比值",
     "影像增強管X光射入端面積與光子輸出端面積的比值",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "進行磁振造影時，若其它狀況皆相同，下列何者最可能產生最大的比吸收率（specific absorptionrate）？",
+   "q": "進行磁振造影時，若其它狀況皆相同，下列何者最可能產生最大的比吸收率（specific absorption rate）？",
    "o": [
     "在1.5T進行fast spin echo掃描",
     "在1.5T進行spoiled gradient-recalled echo掃描",
@@ -792,7 +792,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "在設計製作組織補償器（compensator）時，其厚度 tc、組織缺陷厚度TD、厚度比值（thicknessratio, τ）與補償器材質密度ρc之間的關係為：",
+   "q": "在設計製作組織補償器（compensator）時，其厚度 tc、組織缺陷厚度TD、厚度比值（thickness ratio, τ）與補償器材質密度ρc之間的關係為：",
    "o": [
     "tc＝TD ×（τ÷ρc）",
     "tc＝TD ÷（τ×ρc）",

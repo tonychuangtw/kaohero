@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['loc-111-1-c002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The Department of Cultural Affairs makes efforts to preserve the historic ＿＿＿ in order to cherish andprotect the local cultures.",
+   "q": "The Department of Cultural Affairs makes efforts to preserve the historic ＿＿＿ in order to cherish and protect the local cultures.",
    "o": [
     "advantage",
     "boundary",
@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['loc-111-1-c002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "According to this passage, what does \"If you live each day as if it was your last, someday you'll most certainlybe right.\" mean?",
+   "q": "According to this passage, what does \"If you live each day as if it was your last, someday you'll most certainly be right.\" mean?",
    "o": [
     "Life is short, so we should always try our best to make ourselves happy.",
     "Life is full of dangers, so we should always be careful.",

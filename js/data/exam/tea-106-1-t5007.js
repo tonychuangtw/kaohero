@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tea-106-1-t5007'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "李老師發現直接教學法對不同程度學生的學習反映出「性向與處理交互作用」(aptitudetreatment interaction)現象。下列何種情形較符合李老師的發現？",
+   "q": "李老師發現直接教學法對不同程度學生的學習反映出「性向與處理交互作用」(aptitude treatment interaction)現象。下列何種情形較符合李老師的發現？",
    "o": [
     "不同程度學生的學習效果無法確定",
     "高、中、低程度學生的學習都沒有效果",

@@ -1006,7 +1006,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種病毒之結構具有雙層殼體（double-layered capsid）及雙股基因片段（double-stranded genomicsegments）的特性？",
+   "q": "下列那一種病毒之結構具有雙層殼體（double-layered capsid）及雙股基因片段（double-stranded genomic segments）的特性？",
    "o": [
     "小RNA病毒科（Picornaviridae）",
     "呼腸孤病毒科（Reoviridae）",

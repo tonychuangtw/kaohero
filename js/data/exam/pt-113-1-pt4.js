@@ -464,7 +464,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt4'] = {
     "左側視神經（optic nerve）病灶會造成雙眼右側同側偏盲（right homonymous hemianopia）",
     "左側視覺皮質（visual cortex）病灶會造成雙眼顳側偏盲（bitemporal hemianopia）",
     "左側視徑（optic tract）病灶會造成雙眼右側同側偏盲（right homonymous hemianopia）",
-    "視神經交叉（optic chiasma）病灶會先產生雙眼右下同側四分之一象限視野缺損（right inferiorquadrantanopia）"
+    "視神經交叉（optic chiasma）病灶會先產生雙眼右下同側四分之一象限視野缺損（right inferior quadrantanopia）"
    ],
    "a": 2,
    "exp": "✅ (C) 視徑（optic tract）為視神經交叉後傳入同側視覺皮質的路徑，左側視徑病灶會造成兩眼右側同側偏盲（right homonymous hemianopia）。\n❌ (A) 左側視神經病灶（交叉前）只造成左眼單眼視野缺損（左眼盲或視野缺損），不會產生同側偏盲。\n❌ (B) 左側視覺皮質病灶造成兩眼右側同側偏盲，而非顳側偏盲；雙顳側偏盲是視神經交叉正中病灶所致。\n❌ (D) 視神經交叉病灶造成雙顳側偏盲，同側下象限偏盲為視徑或皮質部分病灶所致，非交叉病灶典型表現。\n📚 出處：神經物理治療學－視覺路徑與視野缺損（偏盲類型）章節。"

@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Polatajko & Mandich 提出的認知導向職能表現（Cognitive Orientation to Occupational Performance,CO-OP），以下敘述何者正確？",
+   "q": "Polatajko & Mandich 提出的認知導向職能表現（Cognitive Orientation to Occupational Performance, CO-OP），以下敘述何者正確？",
    "o": [
     "結合壓力免疫訓練管理日常的壓力源",
     "最早是用於精障者的認知訓練",
@@ -958,7 +958,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "國際健康功能與身心障礙分類（International Classification of Functioning, Disability andHealth，ICF）的行動（mobility）面向中，有心理衛生問題或疾病者在那些項目較容易出現問題？①開車 ②搭乘大眾運輸工具 ③攜帶物品 ④步行",
+   "q": "國際健康功能與身心障礙分類（International Classification of Functioning, Disability and Health，ICF）的行動（mobility）面向中，有心理衛生問題或疾病者在那些項目較容易出現問題？①開車 ②搭乘大眾運輸工具 ③攜帶物品 ④步行",
    "o": [
     "①②",
     "②③",
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot4'] = {
    "o": [
     "住院治療時允許個案在安全的環境下處理其危機突發狀況、認識其疾病、與相似問題的個案分享經驗並進行治療",
     "大部分的精神科個案居住在社區，僅少數因急性精神症狀影響個人及他人生命安全而需住院治療",
-    "職能治療師於個案住院治療期間提供賦能（empowerment）及自我決定策略（self-determinationstrategies）可幫助個案面對並接受其復元的過程",
+    "職能治療師於個案住院治療期間提供賦能（empowerment）及自我決定策略（self-determination strategies）可幫助個案面對並接受其復元的過程",
     "個案住院治療建構在以最嚴格限制的環境下提供其團隊照護服務，並向個案及其家屬介紹可運用的醫療資源"
    ],
    "a": 3,

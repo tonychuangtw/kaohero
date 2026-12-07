@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia003'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Unfortunately, many could see that the public health insurance and its new regulations could _____ the poor fromgetting the medical care they need.",
+   "q": "Unfortunately, many could see that the public health insurance and its new regulations could _____ the poor from getting the medical care they need.",
    "o": [
     "invade",
     "inhibit",
@@ -508,7 +508,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia003'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Geographically _____ animal populations of the same species often inhabit in decidedly different ecologicalconditions.",
+   "q": "Geographically _____ animal populations of the same species often inhabit in decidedly different ecological conditions.",
    "o": [
     "conducted",
     "dedicated",
@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia003'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Predation by avian predators is an important cause of _____ in some bird species during all life stages and hasbeen linked to impaired reproductive performance.",
+   "q": "Predation by avian predators is an important cause of _____ in some bird species during all life stages and has been linked to impaired reproductive performance.",
    "o": [
     "mentality",
     "majority",
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia003'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The author makes the relationship of the humanities and environment a core concern, insisting on the profoundimportance of their _____.",
+   "q": "The author makes the relationship of the humanities and environment a core concern, insisting on the profound importance of their _____.",
    "o": [
     "ambiguity",
     "hostility",
@@ -620,7 +620,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia003'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "The interdependence of nature and humankind serves to stress the mutual obligations that should evoke a sense ofuniversal _____.",
+   "q": "The interdependence of nature and humankind serves to stress the mutual obligations that should evoke a sense of universal _____.",
    "o": [
     "fraternity",
     "frivolity",
@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia003'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "The United States has experienced a dramatic increase in overdose deaths over the past 20 years, which has beenwell documented and largely _____ to what has been termed the opioid crisis or opioid epidemic.",
+   "q": "The United States has experienced a dramatic increase in overdose deaths over the past 20 years, which has been well documented and largely _____ to what has been termed the opioid crisis or opioid epidemic.",
    "o": [
     "accumulated",
     "attributed",
@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia003'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Cosmestics sales went up to 50% when the ladies who wish to brighten up their skins heard that the new liquidconcealer could _____ the complexion.",
+   "q": "Cosmestics sales went up to 50% when the ladies who wish to brighten up their skins heard that the new liquid concealer could _____ the complexion.",
    "o": [
     "illuminate",
     "amplify",
@@ -690,7 +690,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia003'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "The surgeon was pleased with the result and scheduled a _____ meeting with the patient one week after the surgeryto make sure that everything is under control.",
+   "q": "The surgeon was pleased with the result and scheduled a _____ meeting with the patient one week after the surgery to make sure that everything is under control.",
    "o": [
     "choke-up",
     "make-up",
@@ -704,7 +704,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia003'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Innovations, such as the steam engine, electrification and digitalization, have _____ radical changes in the way inwhich we produce goods and services.",
+   "q": "Innovations, such as the steam engine, electrification and digitalization, have _____ radical changes in the way in which we produce goods and services.",
    "o": [
     "underpinned",
     "underestimated",

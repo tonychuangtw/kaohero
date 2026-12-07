@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Over 50% of the members claimed to have participated in those activities ＿＿＿ , while only 32% attendedregularly.",
+   "q": "Over 50% of the members claimed to have participated in those activities ＿＿＿ , while only 32% attended regularly.",
    "o": [
     "occasionally",
     "generously",

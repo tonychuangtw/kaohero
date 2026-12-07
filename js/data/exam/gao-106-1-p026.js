@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p026'] = {
     "資料表中主鍵（Primary key）為可唯一識別該表中之記錄（Record）的欄位",
     "資料表正規化（Normalization）是一資料表合併的法則",
     "符合第一正規化形式（First Normal Form）的資料表，表中有主鍵，而其它所有的欄位都相依於主鍵",
-    "符合第二正規化形式（Second Normal Form）的資料表中，各欄位與主鍵間沒有部分相依（PartialDependency）的關係"
+    "符合第二正規化形式（Second Normal Form）的資料表中，各欄位與主鍵間沒有部分相依（Partial Dependency）的關係"
    ],
    "a": 1,
    "exp": "✅ (B) 正規化是把資料表分解以消除重複與異常的法則，不是合併，故敘述錯誤。\n❌ (A) 主鍵可唯一識別資料表中的每一筆紀錄。\n❌ (C) 第一正規化要求欄位具單元值且有主鍵。\n❌ (D) 第二正規化要求消除對主鍵的部分相依。\n📚 出處：資料庫系統－正規化。"
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p026'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式的輸出為何？struct Score{int score1,score2,score3;}s1={98,99,100}, s2={99,100,98},*p;printf(\"%d\",s1.score1);p=&s2;printf(\"%d\",p->score3);",
+   "q": "執行下列 C 程式的輸出為何？struct Score{int score1,score2,score3;}s1={98,99,100}, s2={99,100,98},*p; printf(\"%d\",s1.score1);p=&s2;printf(\"%d\",p->score3);",
    "o": [
     "98 99",
     "99 98",

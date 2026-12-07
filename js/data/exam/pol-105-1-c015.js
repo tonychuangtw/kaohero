@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Australian police have charged five men suspected of planning to travel by a small boat to Syria to join IslamicState, ＿＿＿ Indonesia and the Philippines.",
+   "q": "Australian police have charged five men suspected of planning to travel by a small boat to Syria to join Islamic State, ＿＿＿ Indonesia and the Philippines.",
    "o": [
     "at",
     "on",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Two Chinese fighter aircraft carried out an “unsafe” ＿＿＿ of a United States reconnaissance aircraft ininternational airspace over the South China Sea.",
+   "q": "Two Chinese fighter aircraft carried out an “unsafe” ＿＿＿ of a United States reconnaissance aircraft in international airspace over the South China Sea.",
    "o": [
     "combat",
     "expedition",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Police in Colombia seized eight tons of cocaine from a gang in a series of ＿＿＿ across the country in recentdays.",
+   "q": "Police in Colombia seized eight tons of cocaine from a gang in a series of ＿＿＿ across the country in recent days.",
    "o": [
     "authorities",
     "capacities",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "In this rescue effort, Coast Guard boats and helicopters have been ＿＿＿ to locate the ship in distress.Coordinates are crucial to conduct search and rescue effectively.",
+   "q": "In this rescue effort, Coast Guard boats and helicopters have been ＿＿＿ to locate the ship in distress. Coordinates are crucial to conduct search and rescue effectively.",
    "o": [
     "developed",
     "dismissed",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A foreign-flagged ship is in distress and requires assistance after ＿＿＿ with an unknown freighter near thePescadores. The stern of the ship is seriously damaged.",
+   "q": "A foreign-flagged ship is in distress and requires assistance after ＿＿＿ with an unknown freighter near the Pescadores. The stern of the ship is seriously damaged.",
    "o": [
     "colliding",
     "contesting",

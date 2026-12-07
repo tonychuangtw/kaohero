@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
    "q": "下列關於淋巴球的敘述，何者錯誤？",
    "o": [
     "在血液中T細胞的數量較B細胞多",
-    "T細胞與B細胞表面皆具有受體（receptor），T細胞表面的受體是膜上的免疫球蛋白（membrane-boundimmunoglobulin）",
+    "T細胞與B細胞表面皆具有受體（receptor），T細胞表面的受體是膜上的免疫球蛋白（membrane-bound immunoglobulin）",
     "T細胞的來源器官為胸腺，B細胞為骨髓",
     "T細胞可以再分為CD4+與CD8+細胞，在周邊血液中CD4+細胞數量較CD8+細胞多"
    ],
@@ -846,7 +846,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "老張70歲，患多年胃痛及脹氣，最近胃鏡檢查發現有瀰漫性胃炎，病理切片發現其黏膜下層（submucosallayer）皆為小淋巴球浸潤，且有數個淋巴上皮病灶（lymphoepithelial lesion）及幽門螺旋桿菌（Helicobacter pylori），下列何種診斷最有可能？",
+   "q": "老張70歲，患多年胃痛及脹氣，最近胃鏡檢查發現有瀰漫性胃炎，病理切片發現其黏膜下層（submucosal layer）皆為小淋巴球浸潤，且有數個淋巴上皮病灶（lymphoepithelial lesion）及幽門螺旋桿菌（Helicobacter pylori），下列何種診斷最有可能？",
    "o": [
     "良性淋巴增生（benign lymphoid hyperplasia）",
     "胃癌（gastric carcinoma）",

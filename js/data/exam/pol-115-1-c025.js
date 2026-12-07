@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c025'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "There is an immediate and ＿＿＿ demand for rain-proof dwellings in the flooded areas caused by the recentrainfall.",
+   "q": "There is an immediate and ＿＿＿ demand for rain-proof dwellings in the flooded areas caused by the recent rainfall.",
    "o": [
     "casual",
     "dense",

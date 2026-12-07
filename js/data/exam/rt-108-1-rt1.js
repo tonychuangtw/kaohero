@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "當劇烈運動之後，體內的2,3-diphosphoglycerate（2,3-DPG）上升，會造成血氧解離曲線（oxyhemoglobindissociation curve）的變化為何？",
+   "q": "當劇烈運動之後，體內的2,3-diphosphoglycerate（2,3-DPG）上升，會造成血氧解離曲線（oxyhemoglobin dissociation curve）的變化為何？",
    "o": [
     "向右移位，氧對血紅素的親和力上升",
     "向左移位，氧對血紅素的親和力上升",

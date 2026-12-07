@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "肺炎黴漿菌（Mycoplasma pneumoniae）對內醯胺類（β-lactams）抗生素呈現先天內源性抗藥（intrinsicresistance）主要的機轉為何？",
+   "q": "肺炎黴漿菌（Mycoplasma pneumoniae）對內醯胺類（β-lactams）抗生素呈現先天內源性抗藥（intrinsic resistance）主要的機轉為何？",
    "o": [
     "利用外排幫浦將藥物排出",
     "蛋白通道突變",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌具有形成孢子的能力？①Bacteroides fragilis ②Bacillus cereus ③Clostridioidesdifficile ④Mycobacterium tuberculosis",
+   "q": "下列何種細菌具有形成孢子的能力？①Bacteroides fragilis ②Bacillus cereus ③Clostridioides difficile ④Mycobacterium tuberculosis",
    "o": [
     "①②",
     "②③",

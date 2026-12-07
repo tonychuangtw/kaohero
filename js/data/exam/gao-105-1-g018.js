@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['gao-105-1-g018'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "在其他情況不變下，衡量所得稅與消費稅之公平性的基礎，若由年度所得（annual income）改為終身所得（lifetimeincome），則所得稅的累進性（IP）與消費稅的累退性（CR）將分別為：",
+   "q": "在其他情況不變下，衡量所得稅與消費稅之公平性的基礎，若由年度所得（annual income）改為終身所得（lifetime income），則所得稅的累進性（IP）與消費稅的累退性（CR）將分別為：",
    "o": [
     "IP 提高、CR 降低",
     "IP 降低、CR 提高",

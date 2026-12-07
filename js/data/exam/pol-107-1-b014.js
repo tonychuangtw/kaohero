@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "many fire fighters working over-time frequently, how to reduce working hours becomes a bigissue.",
+   "q": "many fire fighters working over-time frequently, how to reduce working hours becomes a big issue.",
    "o": [
     "In view of",
     "In spite of",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "If a firefighter enters the fire scene without any consideration, he might be ＿＿＿ in a room filled withdangers.",
+   "q": "If a firefighter enters the fire scene without any consideration, he might be ＿＿＿ in a room filled with dangers.",
    "o": [
     "detected",
     "trapped",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "the emergency medical services from fire units, the gas explosion in Kaohsiung might be muchmore serious.",
+   "q": "the emergency medical services from fire units, the gas explosion in Kaohsiung might be much more serious.",
    "o": [
     "Now that",
     "In light of",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "should any fireman get into a fire scene all alone, because teamwork is the basic requirement infire-fighting.",
+   "q": "should any fireman get into a fire scene all alone, because teamwork is the basic requirement in fire-fighting.",
    "o": [
     "On no account",
     "On account of",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "in a room has been interpreted as thermal instability caused by the heat generation rate increasingfaster with temperature than the rate of aggregated heat losses.",
+   "q": "in a room has been interpreted as thermal instability caused by the heat generation rate increasing faster with temperature than the rate of aggregated heat losses.",
    "o": [
     "Boil-over",
     "Flashover",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "There is no ＿＿＿ that brave firemen play very important roles in our life, and they always rescue theinjured from fire scenes regardless of personal safety.",
+   "q": "There is no ＿＿＿ that brave firemen play very important roles in our life, and they always rescue the injured from fire scenes regardless of personal safety.",
    "o": [
     "reason",
     "doubt",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "If someone opens a door just before self-extinguishment is achieved, the entire room may turn into flameswith fresh air flowing into the hot fire source and mixing with the unburned fuel volatiles. Thisphenomenon is known as ＿＿＿ .",
+   "q": "If someone opens a door just before self-extinguishment is achieved, the entire room may turn into flames with fresh air flowing into the hot fire source and mixing with the unburned fuel volatiles. This phenomenon is known as ＿＿＿ .",
    "o": [
     "Backdraught",
     "Smoldering",

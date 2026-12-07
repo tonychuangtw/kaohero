@@ -682,7 +682,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "q": "有關類風濕性關節炎腕關節變形的敘述，下列何者錯誤？",
    "o": [
     "關節軟骨退化（cartilage degradation）多發生在晚期",
-    "滑液擴散（synovial expansion）引起的骨頭浸蝕，易造成屈拇長肌（flexor pollicislongus）的肌腱斷裂",
+    "滑液擴散（synovial expansion）引起的骨頭浸蝕，易造成屈拇長肌（flexor pollicis longus）的肌腱斷裂",
     "關節軟骨退化造成韌帶鬆弛，進而使關節穩定度下降",
     "滑液擴散會造成近端掌骨（proximal row of the carpal bone）向掌面半脫垂"
    ],

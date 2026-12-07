@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['nur-111-1-nur1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Dobutamine 可用於增加急性鬱血性心臟衰竭（congestive heart failure）病人的心輸出量（cardiacoutput），其作用主要是透過活化下列何種受體而產生？",
+   "q": "Dobutamine 可用於增加急性鬱血性心臟衰竭（congestive heart failure）病人的心輸出量（cardiac output），其作用主要是透過活化下列何種受體而產生？",
    "o": [
     "β₁ 腎上腺素受體（β₁ adrenergic receptor）",
     "β₂ 腎上腺素受體（β₂ adrenergic receptor）",

@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "單光子電腦斷層掃描（SPECT）的心肌灌注造影所使用的影像分析軟體通常將左心室心肌分為 17 個節段，下列各節段何者對應到右冠狀動脈？①mid inferior ②apical anterior ③basal anterolateral ④basalanteroseptal ⑤basal inferoseptal",
+   "q": "單光子電腦斷層掃描（SPECT）的心肌灌注造影所使用的影像分析軟體通常將左心室心肌分為 17 個節段，下列各節段何者對應到右冠狀動脈？①mid inferior ②apical anterior ③basal anterolateral ④basal anteroseptal ⑤basal inferoseptal",
    "o": [
     "①⑤",
     "②③",
@@ -865,7 +865,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "醫學體內輻射劑量（medical internal radiation dose, MIRD）中的 S value 與下列何者有關？①absorbedfraction ②organ mass ③mean energy of the particle ④radioactivity ⑤effective half-life",
+   "q": "醫學體內輻射劑量（medical internal radiation dose, MIRD）中的 S value 與下列何者有關？①absorbed fraction ②organ mass ③mean energy of the particle ④radioactivity ⑤effective half-life",
    "o": [
     "①②③④⑤",
     "僅①②③④",

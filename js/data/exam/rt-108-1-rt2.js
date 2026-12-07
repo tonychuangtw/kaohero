@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "一位年輕人因摩托車車禍送進急診室，剛開始的評估發現該名患者臉色蒼白，脈搏微弱，此時你無法獲得穩定的脈衝式血氧飽和度測定儀（pulse oximeter）之測量，下列何者為最可能的原因？①低周邊灌流量（lowperfusion state） ②一氧化碳血紅素（carboxyhemoglobin）增加 ③低動脈血氧（low PaO₂） ④貧血（anemia）",
+   "q": "一位年輕人因摩托車車禍送進急診室，剛開始的評估發現該名患者臉色蒼白，脈搏微弱，此時你無法獲得穩定的脈衝式血氧飽和度測定儀（pulse oximeter）之測量，下列何者為最可能的原因？①低周邊灌流量（low perfusion state） ②一氧化碳血紅素（carboxyhemoglobin）增加 ③低動脈血氧（low PaO₂） ④貧血（anemia）",
    "o": [
     "僅①",
     "僅①②",
@@ -956,7 +956,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
    "o": [
     "運動時直接將氧氣流速增加2 L/min",
     "最好在睡眠時也作oxymeter紀錄來調整睡眠時應用的氧氣流速",
-    "用間歇流量給氧系統（intermittent-flow O₂ delivery devices）應做夜間氧氣飽和度測定（overnightoximetry）以測試設備是否在睡眠時可以正常運作",
+    "用間歇流量給氧系統（intermittent-flow O₂ delivery devices）應做夜間氧氣飽和度測定（overnight oximetry）以測試設備是否在睡眠時可以正常運作",
     "供氧設備在高海拔處仍可提供一樣的氧氣流速"
    ],
    "a": 0

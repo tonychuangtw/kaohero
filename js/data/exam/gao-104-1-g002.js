@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['gao-104-1-g002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "This new approach to second language learning claims that it can successfully ＿＿＿ the experience of learningyour mother tongue: rapid, easy, natural.",
+   "q": "This new approach to second language learning claims that it can successfully ＿＿＿ the experience of learning your mother tongue: rapid, easy, natural.",
    "o": [
     "reprimand",
     "redeem",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['gao-104-1-g002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Research found that those who slept either too much or too little and ＿＿＿ from brain-stimulating activities likereading were at increased risk of developing cognitive impairment.",
+   "q": "Research found that those who slept either too much or too little and ＿＿＿ from brain-stimulating activities like reading were at increased risk of developing cognitive impairment.",
    "o": [
     "abstained",
     "entertained",

@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下顎智齒感染，穿通舌側皮質板（lingual cortical plate perforation）並侷限在下顎舌骨肌（mylohyoidmuscle）以上，將引起下列何間隙（space）之感染？",
+   "q": "下顎智齒感染，穿通舌側皮質板（lingual cortical plate perforation）並侷限在下顎舌骨肌（mylohyoid muscle）以上，將引起下列何間隙（space）之感染？",
    "o": [
     "下顎舌骨間隙（mylohyoid space）",
     "下顎下間隙（submandibular space）",
@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "拔完牙後將骨移植（bone graft）置入齒槽（socket），做為齒槽嵴保存術（alveolar ridgepreservation），應放入多少數量的移植骨較為適合？",
+   "q": "拔完牙後將骨移植（bone graft）置入齒槽（socket），做為齒槽嵴保存術（alveolar ridge preservation），應放入多少數量的移植骨較為適合？",
    "o": [
     "齒槽嵴深度的四分之三",
     "齒槽嵴深度的一半",

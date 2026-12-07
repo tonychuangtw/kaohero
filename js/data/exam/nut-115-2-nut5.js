@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "我國自那一年開始辦理一系列之「臺灣國民營養健康狀況變遷調查（Nutrition and HealthSurvey in Taiwan, NAHSIT）」，分別辦理不同年齡層人口群之國民營養調查計畫？",
+   "q": "我國自那一年開始辦理一系列之「臺灣國民營養健康狀況變遷調查（Nutrition and Health Survey in Taiwan, NAHSIT）」，分別辦理不同年齡層人口群之國民營養調查計畫？",
    "o": [
     "1980年",
     "1993年",

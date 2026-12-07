@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "圖示電路中場效電晶體 FET 之 VT = -0.5 V、μpCox(W/L) = 2 mA/V²，欲此電晶體工作在飽和區（SaturationRegion），電壓 vG 應如何？",
+   "q": "圖示電路中場效電晶體 FET 之 VT = -0.5 V、μpCox(W/L) = 2 mA/V²，欲此電晶體工作在飽和區（Saturation Region），電壓 vG 應如何？",
    "o": [
     "0.5 V ≤ vG ≤ 3.5 V",
     "1.5 V ≤ vG ≤ 3.5 V",

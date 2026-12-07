@@ -339,7 +339,7 @@ window.APP_EXAM_PAPERS['slp-110-2-slp6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "使用輔助溝通系統（AAC）兒童常有「輸入（augmented communication input）和輸出（augmentedcommunication output）不對稱性的關係」，這句話是什麼意思？",
+   "q": "使用輔助溝通系統（AAC）兒童常有「輸入（augmented communication input）和輸出（augmented communication output）不對稱性的關係」，這句話是什麼意思？",
    "o": [
     "符號不對稱",
     "輔具不對稱",
@@ -367,7 +367,7 @@ window.APP_EXAM_PAPERS['slp-110-2-slp6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何項是國際健康功能與身心障礙分類（International Classification of Functioning, Disability, andHealth, ICF）第一層的最基本構造？",
+   "q": "下列何項是國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF）第一層的最基本構造？",
    "o": [
     "b 身體功能、s 身體構造、d 活動與參與、e 環境因素",
     "l 身體限制、i 身體損傷、d 身體失能、e 環境因素",

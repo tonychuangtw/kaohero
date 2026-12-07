@@ -917,7 +917,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "張先生55歲，身高168公分、體重70公斤，身體一向健康，但常因肌肉痠痛求診復健科。最近張先生的抽血報告內容如下︰空腹Glucose 109 mg/dL（正常值65～95 mg/dL）；AST 20 U/L（正常值12～38 U/L）；ALT 28U/L（正常值7～40 U/L）；Uric acid 5.3 mg/dL（男性正常值3.1～7.0 mg/dL）；Creatinine 0.93 mg/dL（男性正常值 0.6～1.2 mg/dL）；Cholesterol 220 mg/dL（正常值＜200 mg/dL）；TG 141 mg/dL（正常值30～200mg/dL）；HDL 38 mg/dL（正常值≧40 mg/dL）；LDL 182 mg/dL（正常值＜100 mg/dL）。下列對張先生的治療建議，何者最適當？",
+   "q": "張先生55歲，身高168公分、體重70公斤，身體一向健康，但常因肌肉痠痛求診復健科。最近張先生的抽血報告內容如下︰空腹Glucose 109 mg/dL（正常值65～95 mg/dL）；AST 20 U/L（正常值12～38 U/L）；ALT 28 U/L（正常值7～40 U/L）；Uric acid 5.3 mg/dL（男性正常值3.1～7.0 mg/dL）；Creatinine 0.93 mg/dL（男性正常值 0.6～1.2 mg/dL）；Cholesterol 220 mg/dL（正常值＜200 mg/dL）；TG 141 mg/dL（正常值30～200mg/dL）；HDL 38 mg/dL（正常值≧40 mg/dL）；LDL 182 mg/dL（正常值＜100 mg/dL）。下列對張先生的治療建議，何者最適當？",
    "o": [
     "若無心血管疾病，會先建議非藥物治療，調整生活方式，如規律運動及飲食中減少脂質攝取",
     "血糖及血脂肪微量超過正常標準，只需減少飲食中蛋白質的攝取",

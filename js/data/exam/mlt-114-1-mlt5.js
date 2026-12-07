@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "美國分子病理學會（Association for Molecular Pathology, AMP）在 2017 年公布\"巨量平行定序（massiveparallel sequencing）\"在臨床應用的守則，讓臨床工作人員因此有所依據，該守則中沒有針對下列那一項進行規範？",
+   "q": "美國分子病理學會（Association for Molecular Pathology, AMP）在 2017 年公布\"巨量平行定序（massive parallel sequencing）\"在臨床應用的守則，讓臨床工作人員因此有所依據，該守則中沒有針對下列那一項進行規範？",
    "o": [
     "定序深度",
     "定序品質",

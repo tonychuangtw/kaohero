@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['mid-102-1-mid5'] = {
    "o": [
     "主要複製過程包括雙股DNA鬆開、鹼基配對及接合等步驟",
     "鹼基配對是指在DNA聚合酶的作用之下，互補的核苷酸不斷配對鍵結到模板上",
-    "複製後，由原來一個雙股DNA變成二個雙股DNA，此即為半保留複製（semiconservativereplication）",
+    "複製後，由原來一個雙股DNA變成二個雙股DNA，此即為半保留複製（semiconservative replication）",
     "接合是指經過減數分裂後的染色體在複製後互相纏繞"
    ],
    "a": 3,

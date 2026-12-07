@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['jud-111-1-judb002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "John drank a lot of beer and whisky and got completely drunk last night because all the alcoholic drinks in thehotel room are _____.",
+   "q": "John drank a lot of beer and whisky and got completely drunk last night because all the alcoholic drinks in the hotel room are _____.",
    "o": [
     "complimentary",
     "substantial",

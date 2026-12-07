@@ -463,7 +463,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "進行磁振造影時，若其他狀況皆相同，下列何者最可能產生最大的特定吸收率（specific absorption rate,SAR）？",
+   "q": "進行磁振造影時，若其他狀況皆相同，下列何者最可能產生最大的特定吸收率（specific absorption rate, SAR）？",
    "o": [
     "在3T MRI進行fast spin echo掃描",
     "在3T MRI進行EPI掃描",

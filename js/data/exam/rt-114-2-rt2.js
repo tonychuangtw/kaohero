@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "關於居家使用液態氧（liquid oxygen）與壓縮氧氣（compressed oxygen）及氧氣製造機（oxygenconcentrator）的比較，何者正確？",
+   "q": "關於居家使用液態氧（liquid oxygen）與壓縮氧氣（compressed oxygen）及氧氣製造機（oxygen concentrator）的比較，何者正確？",
    "o": [
     "壓縮氧氣保存方式為低壓系統（<25 psi）",
     "三者均無氧氣浪費或散失問題",
@@ -422,7 +422,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "4 歲男童患有延髓性漸凍人症（bulbar amyotrophic lateral sclerosis），因肺炎感染住院，胸部 X 光顯示右下肺葉因痰液浸潤增加，並且該病人無法深呼吸且易有上呼吸道閉合（closure），請問此病人最適合執行那些氣道清除技術？①autogenic drainage ②active cycle of breathing ③mechanicalinsufflator-exsufflator ④high-frequency chest wall oscillation ⑤postural drainage",
+   "q": "4 歲男童患有延髓性漸凍人症（bulbar amyotrophic lateral sclerosis），因肺炎感染住院，胸部 X 光顯示右下肺葉因痰液浸潤增加，並且該病人無法深呼吸且易有上呼吸道閉合（closure），請問此病人最適合執行那些氣道清除技術？①autogenic drainage ②active cycle of breathing ③mechanical insufflator-exsufflator ④high-frequency chest wall oscillation ⑤postural drainage",
    "o": [
     "僅④⑤",
     "僅②④",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt2'] = {
    "o": [
     "病人入住具有排氣過濾系統的負壓隔離病房",
     "佩戴 N95 或以上等級的口罩",
-    "當醫護人員無法佩戴密合的呼吸防護口罩時，可採用動力式空氣淨化呼吸防護具（powered air-purifyingrespirator）",
+    "當醫護人員無法佩戴密合的呼吸防護口罩時，可採用動力式空氣淨化呼吸防護具（powered air-purifying respirator）",
     "佩戴外科口罩"
    ],
    "a": 3,
@@ -1051,7 +1051,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "急救時即時監測，下列那一個臨床情形最不可能在心電圖顯示出現無脈搏電氣活動（pulseless electricalactivity, PEA）？",
+   "q": "急救時即時監測，下列那一個臨床情形最不可能在心電圖顯示出現無脈搏電氣活動（pulseless electrical activity, PEA）？",
    "o": [
     "張力性氣胸（tension pneumothorax）",
     "心肌梗塞（myocardial infarction）",
@@ -1122,7 +1122,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺病病人需外出就醫，家中的液態氧鋼瓶中的液態氧重量約 1.1 kg，目前病人使用 nasalcannula 2 L/min，請問該鋼瓶可提供氧氣多少分鐘？",
+   "q": "慢性阻塞性肺病病人需外出就醫，家中的液態氧鋼瓶中的液態氧重量約 1.1 kg，目前病人使用 nasal cannula 2 L/min，請問該鋼瓶可提供氧氣多少分鐘？",
    "o": [
     "350 分鐘",
     "430 分鐘",

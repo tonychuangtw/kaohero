@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "轉錄過程中，不同的蛋白質會先後結合到RNA polymerase II，下列蛋白質或蛋白質複合物結合到RNApolymerase II的先後順序為：①Capping enzymes ②Polyadenylation and cleavage factors ③Elongationfactor hSPT5 ④Components of splicing machinery",
+   "q": "轉錄過程中，不同的蛋白質會先後結合到RNA polymerase II，下列蛋白質或蛋白質複合物結合到RNA polymerase II的先後順序為：①Capping enzymes ②Polyadenylation and cleavage factors ③Elongation factor hSPT5 ④Components of splicing machinery",
    "o": [
     "①②③④",
     "③①④②",

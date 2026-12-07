@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['opt-107-1-opt2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "十字（cross）物體位於透鏡前 50 cm，透鏡屈光度是 +7.00DS/-2.00DC×090，最小模糊圈（circle of leastconfusion）距離透鏡多少 cm？",
+   "q": "十字（cross）物體位於透鏡前 50 cm，透鏡屈光度是 +7.00DS/-2.00DC×090，最小模糊圈（circle of least confusion）距離透鏡多少 cm？",
    "o": [
     "14.29 cm",
     "20.00 cm",

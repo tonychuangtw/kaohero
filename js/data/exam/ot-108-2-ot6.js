@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "身心障礙者若要有成功的生涯發展及生活技能，需接受那些方面的知識與指導？①學業技能（academicskills） ②表現技能（performance skills） ③日常生活技能（daily living skills） ④個人－社會技能（personal-social skills） ⑤職業技能（occupational skills）",
+   "q": "身心障礙者若要有成功的生涯發展及生活技能，需接受那些方面的知識與指導？①學業技能（academic skills） ②表現技能（performance skills） ③日常生活技能（daily living skills） ④個人－社會技能（personal-social skills） ⑤職業技能（occupational skills）",
    "o": [
     "②③④",
     "①③④⑤",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "對提供職業重建服務之專業人員而言，世界衛生組織之國際功能、失能及健康分類系統（InternationalClassification of Functioning, Disability, and Health, ICF）最不適合下列何者之應用？",
+   "q": "對提供職業重建服務之專業人員而言，世界衛生組織之國際功能、失能及健康分類系統（International Classification of Functioning, Disability, and Health, ICF）最不適合下列何者之應用？",
    "o": [
     "找出影響個案成功就業或失敗之因素",
     "列出個案之優勢與弱勢",
@@ -624,7 +624,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot6'] = {
    "type": "single",
    "q": "針對姿勢游移（postural sway）的敘述，下列何者正確？",
    "o": [
-    "為直立時利用長時間大幅度位移和矯正方式，使質量中心（center of mass）維持在身體支持表面（base ofsupport）的動作",
+    "為直立時利用長時間大幅度位移和矯正方式，使質量中心（center of mass）維持在身體支持表面（base of support）的動作",
     "游移僅發生於前後方向",
     "主要發生在足踝部位，主要為脛前肌（anterior tibialis）與腓腸肌（gastrocnemius）間交替收縮而完成",
     "姿勢游移增加與年長者跌倒的發生率有高度相關"
@@ -1057,7 +1057,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "有效率的職能治療創業者通常會具有以下那五個特質？①有遠見（be visionary & future oriented） ②保持樂觀（maintain optimism） ③能承擔危機（be a risk-taker） ④會有效把握機會（take advantage ofopportunities） ⑤能精打細算（be thrifty） ⑥會宣傳（be advertised） ⑦能堅持（be persistent）",
+   "q": "有效率的職能治療創業者通常會具有以下那五個特質？①有遠見（be visionary & future oriented） ②保持樂觀（maintain optimism） ③能承擔危機（be a risk-taker） ④會有效把握機會（take advantage of opportunities） ⑤能精打細算（be thrifty） ⑥會宣傳（be advertised） ⑦能堅持（be persistent）",
    "o": [
     "①②⑤⑥⑦",
     "①②③④⑦",

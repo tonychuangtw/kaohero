@@ -60,7 +60,7 @@ window.APP_EXAM_PAPERS['opt-108-2-opt1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列那些腺體與淚膜的水份層分泌有關？①沃夫寧氏腺（gland of Wolfring） ②瞼板腺（meibomiangland） ③淚腺（lacrimal gland） ④蔡氏腺（gland of Zeis）",
+   "q": "下列那些腺體與淚膜的水份層分泌有關？①沃夫寧氏腺（gland of Wolfring） ②瞼板腺（meibomian gland） ③淚腺（lacrimal gland） ④蔡氏腺（gland of Zeis）",
    "o": [
     "②④",
     "③④",
@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['opt-108-2-opt1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者血管系統可支配外側膝狀體（lateral geniculate body）的循環？①大腦中動脈（middle cerebralartery） ②大腦前動脈（anterior cerebral artery） ③前脈絡叢動脈（anterior choroidal artery）④外頸動脈（external carotid artery）",
+   "q": "下列何者血管系統可支配外側膝狀體（lateral geniculate body）的循環？①大腦中動脈（middle cerebral artery） ②大腦前動脈（anterior cerebral artery） ③前脈絡叢動脈（anterior choroidal artery）④外頸動脈（external carotid artery）",
    "o": [
     "①②",
     "①③",
@@ -353,7 +353,7 @@ window.APP_EXAM_PAPERS['opt-108-2-opt1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列有關眼瞼部淋巴系統之敘述，何者正確？①上眼瞼和外眥部（lateral canthus）回流到耳後淋巴結（retroauricular lymph node） ②下眼瞼和內眥部（medial canthus）回流到下頷淋巴結（mandibularlymph node） ③下眼瞼和內眥部回流到耳下淋巴結（infra-auricular lymph node） ④上眼瞼和外眥部回流到耳前淋巴結（preauricular lymph node）",
+   "q": "下列有關眼瞼部淋巴系統之敘述，何者正確？①上眼瞼和外眥部（lateral canthus）回流到耳後淋巴結（retroauricular lymph node） ②下眼瞼和內眥部（medial canthus）回流到下頷淋巴結（mandibular lymph node） ③下眼瞼和內眥部回流到耳下淋巴結（infra-auricular lymph node） ④上眼瞼和外眥部回流到耳前淋巴結（preauricular lymph node）",
    "o": [
     "①③",
     "②④",

@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b005'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "聯合國強調電子化政府應作為永續發展的平台，以達成永續發展目標（Sustainable Development Goals,SDGs）為依歸，下列何者非屬 SDGs？",
+   "q": "聯合國強調電子化政府應作為永續發展的平台，以達成永續發展目標（Sustainable Development Goals, SDGs）為依歸，下列何者非屬 SDGs？",
    "o": [
     "建立具有韌性的基礎建設，促進包容且永續的工業，並加速創新",
     "消除各地一切形式的貧窮",

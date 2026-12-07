@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['loc-102-1-a002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Color photographs will _____ damage even if we use proper materials and keep the prints in temperature- andhumidity-controlled environments.",
+   "q": "Color photographs will _____ damage even if we use proper materials and keep the prints in temperature- and humidity-controlled environments.",
    "o": [
     "incur",
     "launch",
@@ -513,8 +513,8 @@ window.APP_EXAM_PAPERS['loc-102-1-a002'] = {
    "o": [
     "People can medicate their depression with sugar.",
     "Baby mice suffered so much from isolation that they should be given some sweet food to relieve their pain.",
-    "The soothing effect of sugar is not just something psychological but has a lot to do with an actual chemicalreaction.",
-    "The result of the mice experiment suggests that people should take more sweet substances to cope withdepression."
+    "The soothing effect of sugar is not just something psychological but has a lot to do with an actual chemical reaction.",
+    "The result of the mice experiment suggests that people should take more sweet substances to cope with depression."
    ],
    "a": 2,
    "psg": "Animal studies confirm that the relief some of us get from eating sugar is not just psychological—it is an actual brain-chemistry reaction. In one experiment, Blass and colleagues studied two groups of baby mice who were separated from their mothers and left alone for six minutes. Their resulting “isolation distress” was considered to be a kind of animal equivalent to our human version of depression. The depressed mice who were given sugar water cried only seventy-five times during their isolation—as compared to the more than three hundred cries that came from the mice left alone with no sweet treat to alleviate their emotional pain. Apparently, the young mice were literally “medicating” their depression with sugar. Why did sugar have this remarkable effect? Researchers thought that perhaps the sweet food stimulated the release of extra beta-endorphin molecules. Since these molecules help us cope with physical and emotional pain, the sugar had a literally soothing effect. Researchers confirmed their theory by giving both groups of mice Naltrexone, a drug that blocks beta-endorphin receptors. If you take Naltrexone, it does not matter how many beta-endorphins you release—you will not get any relief from pain. Sure enough, when the sugar-fed mice were given Naltrexone, they lost all interest in the sweet substance, suggesting that their only reason for their sweet tooth had been to stimulate the release of beta-endorphins. Numbed by Naltrexone, both groups of mice cried equally often. The poor baby mice were still depressed—but now even sugar could not make them feel better. 請依上文回答第 36 題至第 39 題",
@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['loc-102-1-a002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "After the disastrous flooding in Thailand, the dead poultry and the messy environment are now a _____ threat ofinfectious disease.",
+   "q": "After the disastrous flooding in Thailand, the dead poultry and the messy environment are now a _____ threat of infectious disease.",
    "o": [
     "flattering",
     "caculating",
@@ -597,7 +597,7 @@ window.APP_EXAM_PAPERS['loc-102-1-a002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "The government officials promised to find out who should have been held _____ for the 250 deaths in the planecrash tragedy.",
+   "q": "The government officials promised to find out who should have been held _____ for the 250 deaths in the plane crash tragedy.",
    "o": [
     "accountable",
     "discernable",
@@ -611,7 +611,7 @@ window.APP_EXAM_PAPERS['loc-102-1-a002'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "The photo awards are not so much about the award winners as about the power of a photograph, simple andunadorned, to tell a story in ways that words cannot.",
+   "q": "The photo awards are not so much about the award winners as about the power of a photograph, simple and unadorned, to tell a story in ways that words cannot.",
    "o": [
     "The photo awards are given to the winners who can inspire the power of pictures they take.",
     "The photo awards are more a celebration of the power of photographs than the talents of photographers.",
@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['loc-102-1-a002'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Museums should not only be a place to see art but, thanks to their architectural quality, should be an aestheticexperience in themselves.",
+   "q": "Museums should not only be a place to see art but, thanks to their architectural quality, should be an aesthetic experience in themselves.",
    "o": [
     "More than a place to display art, museums themselves are recognized as a piece of art.",
     "People can experience a trip of beauty if they know the value of architectural quality.",
@@ -711,7 +711,7 @@ window.APP_EXAM_PAPERS['loc-102-1-a002'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following statements best captures the author’s view on repackaging old products as a marketingstrategy?",
+   "q": "Which of the following statements best captures the author’s view on repackaging old products as a marketing strategy?",
    "o": [
     "It will not help promote the products at all.",
     "The author has contradictory ideas about the effect of this marketing strategy.",

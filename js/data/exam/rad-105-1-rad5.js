@@ -135,7 +135,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
    "o": [
     "細胞週期通常比潛在腫瘤倍增時間（Tpot）長，是因為細胞群中具有不分裂的細胞",
     "潛在腫瘤倍增時間（Tpot）通常比實際腫瘤倍增時間（Td）短，是因為生長分率小於100%",
-    "潛在腫瘤倍增時間（Tpot）長的腫瘤適合使用加速放射治療策略（acceleratedradiotherapy）",
+    "潛在腫瘤倍增時間（Tpot）長的腫瘤適合使用加速放射治療策略（accelerated radiotherapy）",
     "若無細胞損失狀況，潛在腫瘤倍增時間（Tpot）與實際腫瘤倍增時間（Td）相等"
    ],
    "a": 3,
@@ -615,7 +615,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
     "正子造影可提供代謝生理方面的資訊，可協助定義治療標的（target）",
     "可以得到準確的PET及CT的融合（coregistration）影像",
     "為減少患者取像時間，可單獨直接取顯影電腦斷層（contrast-enhanced CT）影像，做為衰減校正（attenuation correction）之用",
-    "低劑量（low-dose）及切面較厚的電腦斷層資料，亦可用於衰減校正（attenuationcorrection）"
+    "低劑量（low-dose）及切面較厚的電腦斷層資料，亦可用於衰減校正（attenuation correction）"
    ],
    "a": 2
   },
@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "如下圖，European Society for Therapeutic Radiology and Oncology（ESTRO）對於影像導引近接治療（image-guidedbrachytherapy）的建議中，有關高風險clinical target volume（HR-CTV）之劑量評估方式為D90，在劑量體積直方圖（dose volumehistogram）上，D90代表的意義為何？",
+   "q": "如下圖，European Society for Therapeutic Radiology and Oncology（ESTRO）對於影像導引近接治療（image-guided brachytherapy）的建議中，有關高風險clinical target volume（HR-CTV）之劑量評估方式為D90，在劑量體積直方圖（dose volume histogram）上，D90代表的意義為何？",
    "o": [
     "90%之HR-CTV體積所接受的最高劑量",
     "90%之HR-CTV體積所接受的最低劑量",

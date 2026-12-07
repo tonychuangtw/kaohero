@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "華 語 個 案 在 對 話 時 ， 隨 著 語 速 增 加 ， 下 列 何 者 語 音 情 境 的 調 整 可 能 出 現 （ Context-DependentModification）：",
+   "q": "華 語 個 案 在 對 話 時 ， 隨 著 語 速 增 加 ， 下 列 何 者 語 音 情 境 的 調 整 可 能 出 現 （ Context-Dependent Modification）：",
    "o": [
     "有聲子音無聲化",
     "側音無聲化",
@@ -937,7 +937,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp5'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "關於修訂中文口吃嚴重度評估工具（成人版）（SSI-4）（Stuttering Severity Instrument-ForthEdition），下列敘述何者正確？",
+   "q": "關於修訂中文口吃嚴重度評估工具（成人版）（SSI-4）（Stuttering Severity Instrument-Forth Edition），下列敘述何者正確？",
    "o": [
     "評估 12 歲以上青少年及成人口吃嚴重度",
     "評估向度與 SSI-3 完全相同，包括口吃事件發生頻率、口吃事件平均時長、以及可觀察的身體伴隨行為",
@@ -951,7 +951,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "關於修訂中文口吃嚴重度評估工具（兒童版）（SSI-3）（Stuttering Severity Instrument-ThirdEdition），下列敘述何者正確？",
+   "q": "關於修訂中文口吃嚴重度評估工具（兒童版）（SSI-3）（Stuttering Severity Instrument-Third Edition），下列敘述何者正確？",
    "o": [
     "將輕微口吃設定為總分 3 分以上，與 Relay（1994）設定 0 分以上為非常輕微口吃有所不同",
     "非閱讀者以一般對話或看圖說話方式蒐集至少 4 個語言樣本",
@@ -1009,7 +1009,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp5'] = {
    "type": "single",
    "q": "關於青少年及成人的口吃評估，下列敘述何者正確？",
    "o": [
-    "評估後決定個案的口吃發展／治療階段為中階口吃（intermediate stuttering）或進階口吃（advancedstuttering），大多取決於個案的年紀",
+    "評估後決定個案的口吃發展／治療階段為中階口吃（intermediate stuttering）或進階口吃（advanced stuttering），大多取決於個案的年紀",
     "進行青少年口吃評估，僅需與個案面談",
     "評估包含嘗試性治療，建議針對所有口吃個案先採用流暢塑造治療導向技巧",
     "不要在首次面談時請個案針對口吃的評估與治療提問"

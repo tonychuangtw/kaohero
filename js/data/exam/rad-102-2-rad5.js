@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "經過輻射照射後，會有早期的症狀出現，此症狀會持續短暫的時間稱之為先兆症候群（prodromalsyndrome）。下列那些是先兆症候群會出現的症狀？①噁心（nausea） ②嘔吐（vomiting） ③腹瀉（diarrhea）",
+   "q": "經過輻射照射後，會有早期的症狀出現，此症狀會持續短暫的時間稱之為先兆症候群（prodromal syndrome）。下列那些是先兆症候群會出現的症狀？①噁心（nausea） ②嘔吐（vomiting） ③腹瀉（diarrhea）",
    "o": [
     "僅①②",
     "僅①③",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "治療射束經過深度15 cm的組織，其中包含10 cm的正常肺組織，請問總有效深度（total effectivepath length）為多少cm？（lung density為0.3 g/cm³）",
+   "q": "治療射束經過深度15 cm的組織，其中包含10 cm的正常肺組織，請問總有效深度（total effective path length）為多少cm？（lung density為0.3 g/cm³）",
    "o": [
     "8",
     "10",
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "依據輻射醫療曝露品質保證標準規定，遙控後荷式近接治療設備（remote after-loadingbrachytherapy）進行輻射源擦拭試驗測試頻次為：",
+   "q": "依據輻射醫療曝露品質保證標準規定，遙控後荷式近接治療設備（remote after-loading brachytherapy）進行輻射源擦拭試驗測試頻次為：",
    "o": [
     "每日",
     "每月",

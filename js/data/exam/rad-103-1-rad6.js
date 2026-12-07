@@ -183,7 +183,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何種放射藥物可用於神經母細胞瘤（neuroblastoma）與神經內分泌瘤（neuroendocrinetumor）之治療？",
+   "q": "下列何種放射藥物可用於神經母細胞瘤（neuroblastoma）與神經內分泌瘤（neuroendocrine tumor）之治療？",
    "o": [
     "¹³¹I-MIBG",
     "131I",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "o": [
     "血流相（blood flow）、血池相（blood pool）、延遲相（delayed image）皆呈現正常",
     "血流相（blood flow）、血池相（blood pool）、延遲相（delayed image）皆呈現異常放射活度增加",
-    "血流相（blood flow）、血池相（blood pool）呈現異常放射活度增加，但延遲相（delayedimage）則正常",
+    "血流相（blood flow）、血池相（blood pool）呈現異常放射活度增加，但延遲相（delayed image）則正常",
     "血流相（blood flow）、血池相（blood pool）呈現正常，但延遲相（delayed image）則異常放射活度增加"
    ],
    "a": 2,

@@ -530,7 +530,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raic002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "After accepting help from the Board of International Education, she was finally able to realize her dream ofstudying _____.",
+   "q": "After accepting help from the Board of International Education, she was finally able to realize her dream of studying _____.",
    "o": [
     "abroad",
     "aboard",
@@ -614,7 +614,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raic002'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Due to the Covid-19 pandemic, no foreign visitors are allowed to transfer or _____ at this international airportfor their connecting flights.",
+   "q": "Due to the Covid-19 pandemic, no foreign visitors are allowed to transfer or _____ at this international airport for their connecting flights.",
    "o": [
     "transform",
     "testify",

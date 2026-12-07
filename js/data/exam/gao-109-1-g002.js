@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['gao-109-1-g002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "As an accomplished popular science writer, Richard Rhodes brings his _____ to bear and provides an accessiblebut detailed history of energy use since about 1600.",
+   "q": "As an accomplished popular science writer, Richard Rhodes brings his _____ to bear and provides an accessible but detailed history of energy use since about 1600.",
    "o": [
     "execution",
     "expectancy",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['gao-109-1-g002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The beer market currently faces its fifth consecutive year of overall volume losses, and the sales of light beers havebeen consistently _____.",
+   "q": "The beer market currently faces its fifth consecutive year of overall volume losses, and the sales of light beers have been consistently _____.",
    "o": [
     "dwindling",
     "expanding",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['gao-109-1-g002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Lung cancer deaths _____ a quarter of all American cancer deaths, killing more people every year than prostate,breast, and colon cancer combined.",
+   "q": "Lung cancer deaths _____ a quarter of all American cancer deaths, killing more people every year than prostate, breast, and colon cancer combined.",
    "o": [
     "account for",
     "emerge as",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['gao-109-1-g002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The U.S. has hiked the tariffs on $200 billion of Chinese goods from 10% to 25% overnight, _____ the battlebetween the two economic powers.",
+   "q": "The U.S. has hiked the tariffs on $200 billion of Chinese goods from 10% to 25% overnight, _____ the battle between the two economic powers.",
    "o": [
     "colluding",
     "debilitating",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['gao-109-1-g002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "This case is said to be the most insulting instance of attempting to abuse the very machinery of justice for anindividual's own _____ end.",
+   "q": "This case is said to be the most insulting instance of attempting to abuse the very machinery of justice for an individual's own _____ end.",
    "o": [
     "novel",
     "lofty",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['gao-109-1-g002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Some academic conference events were attended because of their potential for _____ rather than as an imperativefor research.",
+   "q": "Some academic conference events were attended because of their potential for _____ rather than as an imperative for research.",
    "o": [
     "leisure",
     "boycott",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['gao-109-1-g002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "To improve the air quality of the city, it is _____ that all residents join hands to cut down air pollution by 20% inthe next five years.",
+   "q": "To improve the air quality of the city, it is _____ that all residents join hands to cut down air pollution by 20% in the next five years.",
    "o": [
     "adaptable",
     "eccentric",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['gao-109-1-g002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The long-run Broadway musical Cats in New York city has featured many of the most _____ performers to attractmillions of viewers each year.",
+   "q": "The long-run Broadway musical Cats in New York city has featured many of the most _____ performers to attract millions of viewers each year.",
    "o": [
     "liberated",
     "pronounced",

@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['loc-106-1-c009'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "J. Bradshaw 將需求區分為幾個類型，根據國際功能、障礙與健康分類（the International Classification ofFunctioning, Disability and Health, ICF）決定身心障礙者的資格是屬於下列何種需求類型？",
+   "q": "J. Bradshaw 將需求區分為幾個類型，根據國際功能、障礙與健康分類（the International Classification of Functioning, Disability and Health, ICF）決定身心障礙者的資格是屬於下列何種需求類型？",
    "o": [
     "感覺性需求",
     "表達性需求",

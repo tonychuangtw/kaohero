@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['loc-106-1-c002'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Many of our grandmothers lived through the Depression and the war and they told us that money can’t buyhappiness. What is our response to their advice？",
+   "q": "Many of our grandmothers lived through the Depression and the war and they told us that money can’t buy happiness. What is our response to their advice？",
    "o": [
     "We listen attentively.",
     "We are convinced that money can’t buy happiness.",

@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列有關呼吸器脫離方法的描述，何者正確？①強迫式每分鐘通氣量通氣（mandatory mimute volumeventilation）優於自發呼吸測試（spontaneous breathing trial）或壓力支持通氣（pressure support ventilation）②強迫式每分鐘通氣量通氣和順應性支持通氣（adaptive support ventilation ） 都是以設定的每分鐘通氣量為輔助目標 ③ 順應性支持通氣優於自發呼吸測試 ④自動管路補償（automatic tube compensation）通氣優於自發呼吸測試或壓力支持通氣",
+   "q": "下列有關呼吸器脫離方法的描述，何者正確？①強迫式每分鐘通氣量通氣（mandatory mimute volume ventilation）優於自發呼吸測試（spontaneous breathing trial）或壓力支持通氣（pressure support ventilation）②強迫式每分鐘通氣量通氣和順應性支持通氣（adaptive support ventilation ） 都是以設定的每分鐘通氣量為輔助目標 ③ 順應性支持通氣優於自發呼吸測試 ④自動管路補償（automatic tube compensation）通氣優於自發呼吸測試或壓力支持通氣",
    "o": [
     "僅①②③",
     "僅②③④",

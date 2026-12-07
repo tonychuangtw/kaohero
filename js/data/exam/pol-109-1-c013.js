@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "It is futile trying to use water to extinguish a fire fueled by liquids or gases. We should use carbondioxide to dilute the oxygen available and stop the burning.",
+   "q": "It is futile trying to use water to extinguish a fire fueled by liquids or gases. We should use carbon dioxide to dilute the oxygen available and stop the burning.",
    "o": [
     "combustible",
     "fireproof",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "We sell a large variety of fire-fighting equipment, including fire kits, ladders, light portable pumps,breathing ＿＿＿ , and so on.",
+   "q": "We sell a large variety of fire-fighting equipment, including fire kits, ladders, light portable pumps, breathing ＿＿＿ , and so on.",
    "o": [
     "incubator",
     "purifier",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "The city plans to restrict the use of firefighting ＿＿＿ containing certain chemicals that could contaminategroundwater.",
+   "q": "The city plans to restrict the use of firefighting ＿＿＿ containing certain chemicals that could contaminate groundwater.",
    "o": [
     "forum",
     "foam",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "When we hear a ＿＿＿ , we should not panic. We should distinguish whether it’s produced by ambulances, policecars, fire trucks, or one indicating air-raid, and then act accordingly.",
+   "q": "When we hear a ＿＿＿ , we should not panic. We should distinguish whether it’s produced by ambulances, police cars, fire trucks, or one indicating air-raid, and then act accordingly.",
    "o": [
     "shout",
     "blame",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "With the pandemic around, when someone calls 911, the ＿＿＿ will ask questions about recent travel andsymptoms to screen for coronavirus issues.",
+   "q": "With the pandemic around, when someone calls 911, the ＿＿＿ will ask questions about recent travel and symptoms to screen for coronavirus issues.",
    "o": [
     "designer",
     "dispatcher",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Unauthorized alterations to a building’s fire safety provisions may reduce their fire ＿＿＿ properties and thus thefire safety of the building.",
+   "q": "Unauthorized alterations to a building’s fire safety provisions may reduce their fire ＿＿＿ properties and thus the fire safety of the building.",
    "o": [
     "resisting",
     "stimulation",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "To comply with the fire safety directions, fire-rated doors shall be checked and certified in terms of integrityand ＿＿＿ .",
+   "q": "To comply with the fire safety directions, fire-rated doors shall be checked and certified in terms of integrity and ＿＿＿ .",
    "o": [
     "illustration",
     "implementation",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The firefighter’s ＿＿＿ is first and foremost designed to protect a firefighter from falling debris and injury to thehead while fighting a fire.",
+   "q": "The firefighter’s ＿＿＿ is first and foremost designed to protect a firefighter from falling debris and injury to the head while fighting a fire.",
    "o": [
     "hat",
     "helmet",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "A fire ＿＿＿ is a connection point by which firefighters can tap into a water supply. It is a component of activefire protection.",
+   "q": "A fire ＿＿＿ is a connection point by which firefighters can tap into a water supply. It is a component of active fire protection.",
    "o": [
     "hose",
     "line",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "of fire fighting, communication and evacuation shall be carried out at least once half a year, with eachsession not less than four hours.",
+   "q": "of fire fighting, communication and evacuation shall be carried out at least once half a year, with each session not less than four hours.",
    "o": [
     "Drama",
     "Drill",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A fire safety plan outlines how people should escape a burning house or ＿＿＿ a building when a fire threatensthe structure.",
+   "q": "A fire safety plan outlines how people should escape a burning house or ＿＿＿ a building when a fire threatens the structure.",
    "o": [
     "identify",
     "push",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "In order to extinguish an indoor fire quickly, the ＿＿＿ could be mounted on the ceiling of every room in thehouse.",
+   "q": "In order to extinguish an indoor fire quickly, the ＿＿＿ could be mounted on the ceiling of every room in the house.",
    "o": [
     "fire extinguisher",
     "smoke detector",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "The cause of the fire has not yet been determined, but investigators suspect ＿＿＿ because they found gasolinecontainers and lighters on the site.",
+   "q": "The cause of the fire has not yet been determined, but investigators suspect ＿＿＿ because they found gasoline containers and lighters on the site.",
    "o": [
     "arson",
     "backfire",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Studies suggest that the higher ＿＿＿ rates among males than females are due to riskier behaviour such asswimming alone, drinking alcohol before swimming alone and boating.",
+   "q": "Studies suggest that the higher ＿＿＿ rates among males than females are due to riskier behaviour such as swimming alone, drinking alcohol before swimming alone and boating.",
    "o": [
     "drown",
     "drowned",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Fire ＿＿＿ are able to determine the original location of a fire through clues such as char patterns and heatshadows.",
+   "q": "Fire ＿＿＿ are able to determine the original location of a fire through clues such as char patterns and heat shadows.",
    "o": [
     "spectators",
     "investigators",

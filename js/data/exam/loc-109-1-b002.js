@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The young activist for female education noted in her speech that under no ＿＿＿ should human rights be violatedor sacrificed.",
+   "q": "The young activist for female education noted in her speech that under no ＿＿＿ should human rights be violated or sacrificed.",
    "o": [
     "replacements",
     "substitutions",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "The protester claimed that he was ＿＿＿ of his basic human rights because his request to see his lawyer had beendenied.",
+   "q": "The protester claimed that he was ＿＿＿ of his basic human rights because his request to see his lawyer had been denied.",
    "o": [
     "assigned",
     "comprised",

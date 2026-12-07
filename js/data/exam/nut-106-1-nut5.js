@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "膳食營養素參考攝取量（Dietary Reference Intakes, DRIs）在建議攝取量（Recommended Dietary Allowance,RDA）時，滿足特定年齡層及性別的健康人群中 97~98%的人一日所需攝取量，其計算公式為何？",
+   "q": "膳食營養素參考攝取量（Dietary Reference Intakes, DRIs）在建議攝取量（Recommended Dietary Allowance, RDA）時，滿足特定年齡層及性別的健康人群中 97~98%的人一日所需攝取量，其計算公式為何？",
    "o": [
     "Estimated average requirement (EAR) +1SDEAR",
     "Estimated average requirement (EAR) + 2SDEAR",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "某社區營養師在提出社區營養服務計畫時，以 SWOT 分析此項計畫的優勢（strength, S）、劣勢（weakness,W）、機會（opportunity, O）、威脅（threat, T）情勢，該團隊皆為在地人且地方語言流利，社區得到政府經費補助，就此分析屬於下列那一種情勢？",
+   "q": "某社區營養師在提出社區營養服務計畫時，以 SWOT 分析此項計畫的優勢（strength, S）、劣勢（weakness, W）、機會（opportunity, O）、威脅（threat, T）情勢，該團隊皆為在地人且地方語言流利，社區得到政府經費補助，就此分析屬於下列那一種情勢？",
    "o": [
     "ST",
     "SO",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "「1999～2000 年老人國民營養健康狀況變遷調查」之調查結果發現，老人營養素攝取量與 DietaryReference Intakes（DRIs）比較，下列何者最低？",
+   "q": "「1999～2000 年老人國民營養健康狀況變遷調查」之調查結果發現，老人營養素攝取量與 Dietary Reference Intakes（DRIs）比較，下列何者最低？",
    "o": [
     "磷",
     "鎂",

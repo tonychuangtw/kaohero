@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent3'] = {
    "type": "single",
    "q": "關於複合樹脂之敘述，下列何者正確？",
    "o": [
-    "微粒子型複合樹脂（microfilled resin composite）長期顏色穩定度低於混成型複合樹脂（hybrid resincomposite）",
+    "微粒子型複合樹脂（microfilled resin composite）長期顏色穩定度低於混成型複合樹脂（hybrid resin composite）",
     "微粒子型複合樹脂（microfilled resin composite）填料成分約占80%重量比",
     "增加填料比例可以增加複合樹脂之熱膨脹係數（coefficient of thermal expansion）",
     "微粒子型複合樹脂（microfilled resin composite）平均粒子大小約為 0.04nm"

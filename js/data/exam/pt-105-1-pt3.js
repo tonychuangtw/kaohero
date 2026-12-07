@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt3'] = {
    "type": "single",
    "q": "關於協助脊髓損傷患者轉位時，應注意的事項，下列敘述何者錯誤？",
    "o": [
-    "剛受傷的患者，常裝有內/外固定器，因此可執行單人提起轉位法（one-person lifttransfer）",
+    "剛受傷的患者，常裝有內/外固定器，因此可執行單人提起轉位法（one-person lift transfer）",
     "剛受傷的患者，翻身時應採用圓木翻滾（log-rolling）",
     "轉位到特定姿勢，應提供適當的支撐物與限制物（restraints）",
     "損傷超過數月或數年的患者，轉位時應留意不要給下肢與脊椎骨太大的負重或應變"
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "患者抱怨有足底疼痛的問題，經評估發現他在不承重時候有約8度的後足內翻（rearfootvarus），而承重站立時有低足弓與跟骨外翻（calcaneus valgus）現象，則下列何種裝具最適合此患者？",
+   "q": "患者抱怨有足底疼痛的問題，經評估發現他在不承重時候有約8度的後足內翻（rearfoot varus），而承重站立時有低足弓與跟骨外翻（calcaneus valgus）現象，則下列何種裝具最適合此患者？",
    "o": [
     "半硬軟式的UCBL裝具（University of California Biomechanics Laboratory orthosis）",
     "軟性的內側楔形墊（medial sole wedge）",
@@ -1061,7 +1061,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt3'] = {
    "q": "下列敘述何者不是功能性足部支架（functional foot orthosis）的主要目的？",
    "o": [
     "直接提供內側縱向足弓（medial longitudinal arch）之支持",
-    "改善因後足變形（rearfoot deformities）造成之過度距下關節旋前（subtalar jointpronation）",
+    "改善因後足變形（rearfoot deformities）造成之過度距下關節旋前（subtalar joint pronation）",
     "重新分配足底壓力",
     "改善走路腳跟著地時跟骨（calcaneus）位置"
    ],

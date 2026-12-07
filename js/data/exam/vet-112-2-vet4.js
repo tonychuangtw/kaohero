@@ -444,7 +444,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Schober KE在2011年的研究中指出當狗在接受心衰竭治療時，飼主於家中計算患犬靜息呼吸速率（restingrespiratory rate）每分鐘多少標準值以下，可預測其心衰竭的控制是良好的？",
+   "q": "Schober KE在2011年的研究中指出當狗在接受心衰竭治療時，飼主於家中計算患犬靜息呼吸速率（resting respiratory rate）每分鐘多少標準值以下，可預測其心衰竭的控制是良好的？",
    "o": [
     "<100次",
     "<60次",

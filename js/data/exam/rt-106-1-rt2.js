@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "正常心肺功能者進行高壓氧治療時可能之併發症為何？①hypoventilation ②reversible visual change ③decreased cardiacoutput ④bradycardia ⑤sympathetic overactivity ⑥reversible hypertension",
+   "q": "正常心肺功能者進行高壓氧治療時可能之併發症為何？①hypoventilation ②reversible visual change ③decreased cardiac output ④bradycardia ⑤sympathetic overactivity ⑥reversible hypertension",
    "o": [
     "僅②③",
     "僅①③",
@@ -670,7 +670,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "氣切病患使用 pneumatic jet nebulizer 做濕氣和氧氣治療，FiO₂：40％，flow rate：7 L/min，如設備所提供的 absolutehumidity 為 30 mg/L，請問病患的 humidity deficit 為多少？",
+   "q": "氣切病患使用 pneumatic jet nebulizer 做濕氣和氧氣治療，FiO₂：40％，flow rate：7 L/min，如設備所提供的 absolute humidity 為 30 mg/L，請問病患的 humidity deficit 為多少？",
    "o": [
     "10 mg/L",
     "12 mg/L",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "當針對神經張力異常的患者進行神經鬆動術時，倘若治療手法依序為腕伸直（wrist extension）與前臂旋後（forearmsupination）、肘屈曲（elbow flexion）、之後壓低肩膀（shoulder girdle depression）、進行肩外轉與外展（shoulderexternal rotation and abduction）、然後令病患頸側彎至對側（contralateral cervical side flexion）。此手法主要是治療下列那條神經？",
+   "q": "當針對神經張力異常的患者進行神經鬆動術時，倘若治療手法依序為腕伸直（wrist extension）與前臂旋後（forearm supination）、肘屈曲（elbow flexion）、之後壓低肩膀（shoulder girdle depression）、進行肩外轉與外展（shoulder external rotation and abduction）、然後令病患頸側彎至對側（contralateral cervical side flexion）。此手法主要是治療下列那條神經？",
    "o": [
     "正中神經（median nerve）",
     "橈神經（radial nerve）",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下背部與右腳疼痛的患者作直膝抬腿（straight leg raise）測試時，左側抬到 50 度時即在右腳產生神經根疼痛（radicularpain），測試其右側也在右腳產生神經根疼痛，則最有可能是：",
+   "q": "下背部與右腳疼痛的患者作直膝抬腿（straight leg raise）測試時，左側抬到 50 度時即在右腳產生神經根疼痛（radicular pain），測試其右側也在右腳產生神經根疼痛，則最有可能是：",
    "o": [
     "在右腰神經根內緣，有相當大的椎間盤突出",
     "兩側坐骨神經都有損傷",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "進行肩關節被動動作測試時，動作過程中並未感覺阻力，但病人堅持要治療師停止更進一步的動作，下列何種終末感覺（endfeel）較符合此敘述？",
+   "q": "進行肩關節被動動作測試時，動作過程中並未感覺阻力，但病人堅持要治療師停止更進一步的動作，下列何種終末感覺（end feel）較符合此敘述？",
    "o": [
     "tissue approximation",
     "capsular",

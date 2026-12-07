@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "臨床醫療人員在病歷書寫（medical record charting）時，依據ADIME（assessment, diagnosis,intervention, monitoring, evaluation）的格式，下列敘述何者錯誤？",
+   "q": "臨床醫療人員在病歷書寫（medical record charting）時，依據ADIME（assessment, diagnosis, intervention, monitoring, evaluation）的格式，下列敘述何者錯誤？",
    "o": [
     "assessment：王先生62歲、身高162公分，理想體重58公斤",
     "intervention：給與王先生糖尿病飲食原則與食物代換表的指導",
@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut3'] = {
    "q": "下列對於使用管灌營養支持時所發生之不良症狀敘述何者錯誤？",
    "o": [
     "為了避免管灌時所引發之吸入性嗆傷（aspiration），可將頭部及肩膀調整至高於胸部的位置",
-    "對於長期管灌情況穩定的病人，並不需要規律的檢測灌食後胃殘留量（gastric residualvolumes）來確認是否有吸入性嗆傷的可能",
+    "對於長期管灌情況穩定的病人，並不需要規律的檢測灌食後胃殘留量（gastric residual volumes）來確認是否有吸入性嗆傷的可能",
     "腹瀉是管灌常見的併發症狀，當腹瀉發生時常優先給與預先水解配方（predigested formula）來緩解",
     "便秘是管灌常見的併發症，有可能會因補充鐵劑造成此問題"
    ],
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "有關注意力不足過動症（attention-deficit/hyperactivity disorder）、自閉症類群障礙（autism spectrum disorder）或典型發育中的敏感兒童等神經行為障礙（neurobehavioraldisability）的飲食治療可以藉由去除合成食用色素的飲食（food dye-free diet）來減少過動和注意力問題。其中不包含下列那一個食用色素？",
+   "q": "有關注意力不足過動症（attention-deficit/hyperactivity disorder）、自閉症類群障礙（autism spectrum disorder）或典型發育中的敏感兒童等神經行為障礙（neurobehavioral disability）的飲食治療可以藉由去除合成食用色素的飲食（food dye-free diet）來減少過動和注意力問題。其中不包含下列那一個食用色素？",
    "o": [
     "食用紅色40號",
     "食用紅色6號",

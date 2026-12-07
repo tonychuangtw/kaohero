@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "正常咬合狀態下，以通用命名法（universal numbering system）編號的牙齒中，何者沒有犬齒導引（canineguidance）的功能？",
+   "q": "正常咬合狀態下，以通用命名法（universal numbering system）編號的牙齒中，何者沒有犬齒導引（canine guidance）的功能？",
    "o": [
     "8",
     "11",

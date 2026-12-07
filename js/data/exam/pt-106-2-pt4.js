@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "改善多發性硬化症患者疲勞狀況的治療計畫中，最好應該同時包含下列那兩個核心元素？①有氧運動訓練②進行性肌力訓練 ③法朗克氏運動（Frenkel exercise） ④能量效益促進策略（energy effectivenessstrategy）的衛教",
+   "q": "改善多發性硬化症患者疲勞狀況的治療計畫中，最好應該同時包含下列那兩個核心元素？①有氧運動訓練②進行性肌力訓練 ③法朗克氏運動（Frenkel exercise） ④能量效益促進策略（energy effectiveness strategy）的衛教",
    "o": [
     "①②",
     "②③",

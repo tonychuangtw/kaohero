@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "The family followed the road to a _____ where three roads met and turned left to a big open area. That's wherethey saw a large number of colorful mushrooms.",
+   "q": "The family followed the road to a _____ where three roads met and turned left to a big open area. That's where they saw a large number of colorful mushrooms.",
    "o": [
     "junction",
     "reservoir",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Delegates from different countries participated in the forum to discuss how to _____ their trade relations andpromote economic growth.",
+   "q": "Delegates from different countries participated in the forum to discuss how to _____ their trade relations and promote economic growth.",
    "o": [
     "strengthen",
     "contempt",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "You should avoid _____ words or phrases to make sure that every word you use adds something new to your pieceof writing.",
+   "q": "You should avoid _____ words or phrases to make sure that every word you use adds something new to your piece of writing.",
    "o": [
     "redundant",
     "secondary",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Landscapes existed before they were constructed as national landscapes and before nationalism _____ as adominant political ideology.",
+   "q": "Landscapes existed before they were constructed as national landscapes and before nationalism _____ as a dominant political ideology.",
    "o": [
     "acquired",
     "disappeared",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Most companies now rely on search engine optimization to improve visibility of their websites, _____ brandawareness and build relationships with customers and prospects.",
+   "q": "Most companies now rely on search engine optimization to improve visibility of their websites, _____ brand awareness and build relationships with customers and prospects.",
    "o": [
     "bombard",
     "bolster",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The destruction of rain forests disturbs the _____ balance because it eliminates animals’ natural habitats in thoseareas.",
+   "q": "The destruction of rain forests disturbs the _____ balance because it eliminates animals’ natural habitats in those areas.",
    "o": [
     "ecological",
     "evolutionary",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "The visitors were amazed at the _____ or the giant mass of ice moving slowly down the valley and spreadingoutward on the land surface.",
+   "q": "The visitors were amazed at the _____ or the giant mass of ice moving slowly down the valley and spreading outward on the land surface.",
    "o": [
     "icebergs",
     "snowstorms",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "We rushed to the mountain top hoping to see snow, only to find that the white snow _____ in the sunlight made itextremely difficult to drive.",
+   "q": "We rushed to the mountain top hoping to see snow, only to find that the white snow _____ in the sunlight made it extremely difficult to drive.",
    "o": [
     "boasting",
     "glaring",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b002'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "The telescope which the astronomer designed made it possible for him to clearly see the stars and planets that hadonly been dimly _____ before.",
+   "q": "The telescope which the astronomer designed made it possible for him to clearly see the stars and planets that had only been dimly _____ before.",
    "o": [
     "perspicuous",
     "inconspicuous",

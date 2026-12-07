@@ -194,7 +194,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列的病變，何者屬於腫瘤（neoplasm），而不屬於反應性增生或變化（reactivehyperplasia or change）？",
+   "q": "下列的病變，何者屬於腫瘤（neoplasm），而不屬於反應性增生或變化（reactive hyperplasia or change）？",
    "o": [
     "Pyogenic granuloma",
     "Epulis fissuratum",
@@ -306,7 +306,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病，在 X光片上最可能會同時有放射線透射及放射線不透射病變（mixedradiolucent and radiopaque lesion）？",
+   "q": "下列何種疾病，在 X光片上最可能會同時有放射線透射及放射線不透射病變（mixed radiolucent and radiopaque lesion）？",
    "o": [
     "骨肉瘤（osteosarcoma）",
     "創傷性骨囊腫（traumatic bone cyst）",
@@ -376,12 +376,12 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "有關尋常性天疱瘡（pemphigus vulgaris）與黏膜類天疱瘡（mucous membranepemphigoid）的同異處，下列敘述何者正確？",
+   "q": "有關尋常性天疱瘡（pemphigus vulgaris）與黏膜類天疱瘡（mucous membrane pemphigoid）的同異處，下列敘述何者正確？",
    "o": [
     "尋常性天疱瘡（pemphigus vulgaris）的表皮與結締組織分離在基底細胞層下方（sub-basal cell layer）",
     "黏膜類天疱瘡（mucous membrane premphigoid）在免疫螢光染色（immunofluorescence）時，會出現表皮細胞間（intercellular）的染色",
     "黏膜類天疱瘡（mucous membrane premphigoid）若影響到眼結膜（conjunctiva）可能會引起失明",
-    "尋常性天疱瘡（pemphigus vulgaris）發病時，在口內可以輕易的看到水疱（vesicles orbullae）"
+    "尋常性天疱瘡（pemphigus vulgaris）發病時，在口內可以輕易的看到水疱（vesicles or bullae）"
    ],
    "a": 2,
    "exp": "✅ (C) 黏膜類天疱瘡侵犯眼結膜時會造成瘢痕性結膜炎與眼瞼黏連，最嚴重可導致失明，因此必須及早會診眼科。\n❌ (A) 尋常性天疱瘡的分離發生在「上皮內」棘細胞層，基底細胞仍附著在基底膜上。\n❌ (B) 細胞間染色是尋常性天疱瘡的免疫螢光特徵；類天疱瘡呈基底膜帶線狀染色。\n❌ (D) 尋常性天疱瘡的水疱極脆，口內看到的多半已是破裂後的糜爛面。\n📚 出處：Neville, Oral and Maxillofacial Pathology，免疫水疱性疾病章節"
@@ -614,7 +614,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "牙科微粒型複合樹脂（microfilled composites）的聚合收縮量（free volumetricpolymerization shrinkage）約為：",
+   "q": "牙科微粒型複合樹脂（microfilled composites）的聚合收縮量（free volumetric polymerization shrinkage）約為：",
    "o": [
     "0.2%～0.3%",
     "0.4%～1.6%",
@@ -670,7 +670,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述何者正確？①一般smear layer厚約1～2 µm，含有smear plugs在牙本質小管末端②smear layer在高速磨牙下產生的幾乎全部都屬hydroxyapatite成分 ③在切磨介面產生高溫會使牙齒表面的有機物造成熱分解（pyrolize）現象 ④酸蝕牙本質表面會將intertubulardentin表面及最外面的牙本質小管周圍hydroxyapatite晶體溶解",
+   "q": "下列敘述何者正確？①一般smear layer厚約1～2 µm，含有smear plugs在牙本質小管末端②smear layer在高速磨牙下產生的幾乎全部都屬hydroxyapatite成分 ③在切磨介面產生高溫會使牙齒表面的有機物造成熱分解（pyrolize）現象 ④酸蝕牙本質表面會將intertubular dentin表面及最外面的牙本質小管周圍hydroxyapatite晶體溶解",
    "o": [
     "僅①②",
     "僅①③④",
@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
    "q": "下列有關牙齒黏著過程（bonding process）的敘述，何者錯誤？",
    "o": [
     "在清潔的表面上，通常其表面能量（surface energy）較高，不易吸附外界物質",
-    "一般而言，含奈米填料較不含奈米填料的同質黏著劑有較強的黏著強度（bondingstrength）",
+    "一般而言，含奈米填料較不含奈米填料的同質黏著劑有較強的黏著強度（bonding strength）",
     "經過漂白（bleaching）後的牙齒，必須等一個星期後才可以用樹脂黏著（bonding）",
     "若酸蝕過後的牙釉質被唾液污染，則表面須再進行酸蝕10秒，沖洗吹乾後黏著劑才可以產生黏著效果"
    ],

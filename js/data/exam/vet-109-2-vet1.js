@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['vet-109-2-vet1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "有關脂褐質（lipofuscin），何者正確？①常見於慢性消耗性疾病或惡病質動物的心肌細胞 ②常見於老年動物腦神經元細胞質中 ③為吞噬作用攝入溶素體內的外源性色素 ④又稱為棕色萎縮色素（pigment of brownatrophy）",
+   "q": "有關脂褐質（lipofuscin），何者正確？①常見於慢性消耗性疾病或惡病質動物的心肌細胞 ②常見於老年動物腦神經元細胞質中 ③為吞噬作用攝入溶素體內的外源性色素 ④又稱為棕色萎縮色素（pigment of brown atrophy）",
    "o": [
     "①③④",
     "①②③",

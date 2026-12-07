@@ -968,7 +968,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "承上題，該患者此時接受溫差測試、前庭誘發頸肌電位檢查（cervical evoked vestibular myogenicpotential, cVEMP）及前庭誘發眼肌電位檢查（ocular evoked vestibular myogenic potential, oVEMP）的結果分別是：",
+   "q": "承上題，該患者此時接受溫差測試、前庭誘發頸肌電位檢查（cervical evoked vestibular myogenic potential, cVEMP）及前庭誘發眼肌電位檢查（ocular evoked vestibular myogenic potential, oVEMP）的結果分別是：",
    "o": [
     "異常、正常、異常",
     "異常、異常、正常",

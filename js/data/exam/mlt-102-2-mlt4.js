@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "進行strand displacement amplification（SDA）檢測時會利用到下列何者進行反應？①reversetranscriptase ②exonuclease-deficient Bst DNA polymerase ③restriction enzyme ④T7RNA polymerase",
+   "q": "進行strand displacement amplification（SDA）檢測時會利用到下列何者進行反應？①reverse transcriptase ②exonuclease-deficient Bst DNA polymerase ③restriction enzyme ④T7RNA polymerase",
    "o": [
     "①②",
     "①④",

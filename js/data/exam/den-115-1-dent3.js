@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "在急性根尖周圍炎（acute apical periodontitis）中嗜中性多形核白血球（polymorphonuclearneutrophilic leukocytes）的量何時達到最多？",
+   "q": "在急性根尖周圍炎（acute apical periodontitis）中嗜中性多形核白血球（polymorphonuclear neutrophilic leukocytes）的量何時達到最多？",
    "o": [
     "6～12 小時",
     "13～23 小時",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "在施行根管治療或補綴治療時常用的局部麻醉藥物（local anesthetics）的建議最大劑量（typicalmaximum dose），下列何者正確？",
+   "q": "在施行根管治療或補綴治療時常用的局部麻醉藥物（local anesthetics）的建議最大劑量（typical maximum dose），下列何者正確？",
    "o": [
     "2% Lidocaine, 1:100,000 epinephrine, 13 cartridges",
     "2% Lidocaine, 1:50,000 epinephrine, 8 cartridges",

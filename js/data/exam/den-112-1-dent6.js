@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何種裝置有促進下顎臼齒萌發的功能，最適合使用在治療短臉型（short-face）二級異常咬合（Class IImalocclusion）合併下顎後縮的孩童？",
+   "q": "下列何種裝置有促進下顎臼齒萌發的功能，最適合使用在治療短臉型（short-face）二級異常咬合（Class II malocclusion）合併下顎後縮的孩童？",
    "o": [
     "頸部用頭部牽引器（cervical headgear）",
     "活動式功能矯正裝置（removable functional appliance）",
@@ -1001,7 +1001,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "推動臺灣口腔健康促進網－口腔監測系統（Taiwan Oral Health Promotion System / Taiwan National Oral HealthSurveillance System, TOHPS / T-NOHSS）的第一步為成立地方口腔健康促進委員會，此委員會的任務不包括下列何者？",
+   "q": "推動臺灣口腔健康促進網－口腔監測系統（Taiwan Oral Health Promotion System / Taiwan National Oral Health Surveillance System, TOHPS / T-NOHSS）的第一步為成立地方口腔健康促進委員會，此委員會的任務不包括下列何者？",
    "o": [
     "提供口腔健康相關的參考數據",
     "尋求並整合各方面社區資源",

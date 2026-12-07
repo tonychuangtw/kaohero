@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['loc-105-1-c006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Penny: Will you visit me during Chinese New Year?Paul: ＿＿＿ .Penny: OK. I’ll pick you up at the train station.",
+   "q": "Penny: Will you visit me during Chinese New Year? Paul: ＿＿＿ .Penny: OK. I’ll pick you up at the train station.",
    "o": [
     "I am flying from the south",
     "I plan to arrive on New Year’s Eve",

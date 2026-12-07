@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為腦脊髓液正確的循環方向？①側腦室（lateral ventricle） ②第三腦室（third ventricle） ③大腦導水管（cerebral aqueduct） ④第四腦室（fourth ventricle） ⑤ 正中孔（median aperture）與側孔（lateralaperture） ⑥蜘蛛網膜下腔（subarachnoid space）",
+   "q": "下列何者為腦脊髓液正確的循環方向？①側腦室（lateral ventricle） ②第三腦室（third ventricle） ③大腦導水管（cerebral aqueduct） ④第四腦室（fourth ventricle） ⑤ 正中孔（median aperture）與側孔（lateral aperture） ⑥蜘蛛網膜下腔（subarachnoid space）",
    "o": [
     "①②③④⑤⑥",
     "①③②④⑤⑥",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot1'] = {
    "q": "心包腔（pericardial carvity）位於下列何處？",
    "o": [
     "心臟與漿液臟層心包膜（visceral layer of serous pericardium）之間",
-    "漿液臟層心包膜（visceral layer of serous pericardium）與漿液壁層心包膜（parietal layer of serouspericardium）之間",
+    "漿液臟層心包膜（visceral layer of serous pericardium）與漿液壁層心包膜（parietal layer of serous pericardium）之間",
     "纖維心包膜（fibrous pericardium）與漿液壁層心包膜（parietal layer of serous pericardium）之間",
     "二層纖維心包膜（fibrous pericardium）之間"
    ],

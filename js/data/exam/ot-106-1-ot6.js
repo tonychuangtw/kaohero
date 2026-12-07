@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot6'] = {
    "type": "single",
    "q": "下列關於活動介入方法的敘述，何者正確？",
    "o": [
-    "建議家屬將家中洗衣機按鍵貼上字體較大的指示標籤，以利家中有視力問題的老人家使用，此為活動調適（activityadaptation）",
+    "建議家屬將家中洗衣機按鍵貼上字體較大的指示標籤，以利家中有視力問題的老人家使用，此為活動調適（activity adaptation）",
     "在吵雜的環境中讓個案戴耳罩隔音，使注意力不集中個案完成作業為活動分級（activity grading）",
     "增加或減少活動重複的次數為活動調適（activity adaptation）",
     "讓下背痛患者使用長柄夾拿取地上物品為活動分級（activity grading）"

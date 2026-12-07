@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "林先生是缺血性心臟病患者，一個半月前接受經皮冠狀動脈介入手術（percutaneous coronaryintervention），於門診進行運動訓練已6週。某日進行運動訓練時，林先生呼吸較平日喘，且抱怨左胸有壓迫感，下列處置何者最適當？",
+   "q": "林先生是缺血性心臟病患者，一個半月前接受經皮冠狀動脈介入手術（percutaneous coronary intervention），於門診進行運動訓練已6週。某日進行運動訓練時，林先生呼吸較平日喘，且抱怨左胸有壓迫感，下列處置何者最適當？",
    "o": [
     "持續運動，但降低運動強度並密切觀察",
     "先停止運動，待休息數分後若症狀解除可再繼續運動",
@@ -1078,7 +1078,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "根據美國精神科醫學會最新的診斷標準，一位被診斷為發展性協調障礙（developmental coordinationdisorder）的兒童最不可能同時合併有下列那種問題？",
+   "q": "根據美國精神科醫學會最新的診斷標準，一位被診斷為發展性協調障礙（developmental coordination disorder）的兒童最不可能同時合併有下列那種問題？",
    "o": [
     "泛自閉症障礙症候群（autism spectrum disorders）",
     "智能障礙（intellectual disability）",
@@ -1123,7 +1123,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt6'] = {
    "q": "有關分娩過程發生之臂神經叢損傷（obstetric brachial plexus injury）各項介入的敘述，下列何者正確？",
    "o": [
     "建議側躺在患側，藉由身體的重量，提供患側上肢長時間的感覺輸入",
-    "對於患側上肢功能幾乎完全喪失的患童，使用限制－誘發運動治療（constraint-induced movementtherapy）的效果最好",
+    "對於患側上肢功能幾乎完全喪失的患童，使用限制－誘發運動治療（constraint-induced movement therapy）的效果最好",
     "神經修復顯微手術應於發現臂神經叢受傷後馬上進行，以避免神經壞死",
     "少數個案需要進行肌腱轉移手術以改善功能，一般而言，術後肌力會較術前低一個等級，因此必須慎選適合的肌肉"
    ],

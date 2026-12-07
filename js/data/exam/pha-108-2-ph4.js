@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "某藥品原液為100 mg/10 mL/vial，欲以normal saline配製500 mL之800 mg/L IV infusion時，須自500 mL normalsaline中替換若干mL的藥品原液？",
+   "q": "某藥品原液為100 mg/10 mL/vial，欲以normal saline配製500 mL之800 mg/L IV infusion時，須自500 mL normal saline中替換若干mL的藥品原液？",
    "o": [
     "20",
     "40",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "醫師處方1% tobramycin ophthalmic solution 5 mL，因藥局無此濃度之製劑，藥師欲以0.3% tobramycinophthalmic solution 與 tobramycin injection（40 mg/mL）製備，應各取多少量？",
+   "q": "醫師處方1% tobramycin ophthalmic solution 5 mL，因藥局無此濃度之製劑，藥師欲以0.3% tobramycin ophthalmic solution 與 tobramycin injection（40 mg/mL）製備，應各取多少量？",
    "o": [
     "tobramycin ophthalmic solution 0.95 mL＋tobramycin injection 4.05 mL",
     "tobramycin ophthalmic solution 4.05 mL＋tobramycin injection 0.95 mL",

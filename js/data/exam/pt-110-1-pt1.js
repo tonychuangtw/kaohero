@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "何種運動方式最容易造成延遲性肌肉痠痛（delayed-onset muscle soreness, DOMS）？①離心收縮（eccentriccontraction） ②向心收縮（concentric contraction） ③上坡（uphill） ④下坡（downhill）",
+   "q": "何種運動方式最容易造成延遲性肌肉痠痛（delayed-onset muscle soreness, DOMS）？①離心收縮（eccentric contraction） ②向心收縮（concentric contraction） ③上坡（uphill） ④下坡（downhill）",
    "o": [
     "①③",
     "②④",
@@ -851,7 +851,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A君咀嚼食物時下巴偏移右側以磨碎食物，下列那些肌肉是主要參與者？①左側外翼肌 （lateral pterygoidmuscle） ②右側外翼肌（lateral pterygoid muscle） ③左側內翼肌（medial pterygoid muscle） ④右側內翼肌（medial pterygoid muscle）",
+   "q": "A君咀嚼食物時下巴偏移右側以磨碎食物，下列那些肌肉是主要參與者？①左側外翼肌 （lateral pterygoid muscle） ②右側外翼肌（lateral pterygoid muscle） ③左側內翼肌（medial pterygoid muscle） ④右側內翼肌（medial pterygoid muscle）",
    "o": [
     "①③",
     "①④",

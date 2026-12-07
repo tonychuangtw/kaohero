@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c002'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Richard Carpenter was a talented musician with jazz training, creating unique ＿＿＿ with interesting chordchanges.",
+   "q": "Richard Carpenter was a talented musician with jazz training, creating unique ＿＿＿ with interesting chord changes.",
    "o": [
     "instances",
     "melodies",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c002'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "There’s no need to start from ＿＿＿ : you’ll see that you can capitalize on what already exists and make the mostof it.",
+   "q": "There’s no need to start from ＿＿＿ : you’ll see that you can capitalize on what already exists and make the most of it.",
    "o": [
     "border",
     "center",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c002'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "The charity provides free meals and warm clothing to ＿＿＿ families who cannot afford the basic necessities oflife.",
+   "q": "The charity provides free meals and warm clothing to ＿＿＿ families who cannot afford the basic necessities of life.",
    "o": [
     "needy",
     "wealthy",

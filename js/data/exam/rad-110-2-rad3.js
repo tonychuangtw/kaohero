@@ -885,7 +885,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "在質子治療中，為了散開布拉格峰（Bragg peak）以便治療大體積的腫瘤，下列何者不能達到 SOBP（spread-outBragg peak）效果？",
+   "q": "在質子治療中，為了散開布拉格峰（Bragg peak）以便治療大體積的腫瘤，下列何者不能達到 SOBP（spread-out Bragg peak）效果？",
    "o": [
     "改變質子能量",
     "使用 energy degrader",
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "有一 SPECT 儀器執行品質保證，量測固有解析度（intrinsic resolution）與準直儀之解析度（collimatorresolution），結果分別為 MTFint = 0.8 與 MTFcoll = 0.6，將此準直儀裝上此 SPECT 後，系統之 MTFsys 為何？",
+   "q": "有一 SPECT 儀器執行品質保證，量測固有解析度（intrinsic resolution）與準直儀之解析度（collimator resolution），結果分別為 MTFint = 0.8 與 MTFcoll = 0.6，將此準直儀裝上此 SPECT 後，系統之 MTFsys 為何？",
    "o": [
     "0.48",
     "0.75",

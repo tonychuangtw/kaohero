@@ -81,7 +81,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp2'] = {
     "趙爺爺中風後出現一側肢體無力，造成此表現之病灶位置可能為前運動皮質區（premotor cortex），為標示 A 之區域",
     "錢奶奶頭部外傷後抽象思考及問題解決能力受損，造成此表現之病灶位置可能為前額葉聯合皮質區（prefrontal association cortex），為標示 B 之區域",
     "孫小姐因腦腫瘤導致無法適切遵守指令及與人對談，命名困難，常仿說對方的話，造成此表現之病灶位置可能為主要聽覺皮質區（primary auditory cortex），為標示 C 之區域",
-    "李先生因血管瘤破裂導致一側視野缺失，造成此表現之病灶位置可能為視覺皮質區（visualcortex），為標示 D 之區域"
+    "李先生因血管瘤破裂導致一側視野缺失，造成此表現之病灶位置可能為視覺皮質區（visual cortex），為標示 D 之區域"
    ],
    "a": 1,
    "fig": "img/q/108110_109_0802_5.webp",
@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列那種失語症測驗可量化病患的嚴重程度，故常被用來追蹤病人的恢復狀況？①明尼蘇達失語症鑑別診斷測驗（Minnesota Test for Differential Diagnosis of Aphasia, MTDDA） ②西方失語症測驗（ Western Aphasia Battery, WAB ） ③ 波 士 頓 失 語 症 診 斷 測 驗 （ Boston Diagnostic AphasiaExamination, BDAE） ④波契溝通能力指數（Porch Index of Communicative Ability, PICA）",
+   "q": "下列那種失語症測驗可量化病患的嚴重程度，故常被用來追蹤病人的恢復狀況？①明尼蘇達失語症鑑別診斷測驗（Minnesota Test for Differential Diagnosis of Aphasia, MTDDA） ②西方失語症測驗（ Western Aphasia Battery, WAB ） ③ 波 士 頓 失 語 症 診 斷 測 驗 （ Boston Diagnostic Aphasia Examination, BDAE） ④波契溝通能力指數（Porch Index of Communicative Ability, PICA）",
    "o": [
     "①②",
     "③④",
@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下圖為注意力測驗：Symbol Digit Modalities Test（SDMT）的內容。上方列的每個符號都有其相對應的數字，受試者需根據此線索完成測試題（下方列），將每個符號相對應的數字填在空格內。此測驗在測試下列那些注意力？①持續性注意力（sustained attention） ②選擇性注意力（selectiveattention） ③分散型注意力（divided attention） ④輪替性注意力（alternative attention）",
+   "q": "下圖為注意力測驗：Symbol Digit Modalities Test（SDMT）的內容。上方列的每個符號都有其相對應的數字，受試者需根據此線索完成測試題（下方列），將每個符號相對應的數字填在空格內。此測驗在測試下列那些注意力？①持續性注意力（sustained attention） ②選擇性注意力（selective attention） ③分散型注意力（divided attention） ④輪替性注意力（alternative attention）",
    "o": [
     "①②",
     "①④",
@@ -220,7 +220,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp2'] = {
    "q": "研究發現有關聽覺理解評估的影響因子，下列敘述何者正確？",
    "o": [
     "詞彙理解可能受到語音相似度影響，因此單一詞彙之音節數越長，越不容易被辨識",
-    "句子理解可能受到內容合理性與預測性（predictability）影響，因此應使用可逆句（reversiblesentence）來評估句法能力",
+    "句子理解可能受到內容合理性與預測性（predictability）影響，因此應使用可逆句（reversible sentence）來評估句法能力",
     "對話內容的理解可能受到說話速度影響，但實際上放慢速度、縮短句長並無法增加對話內容的理解",
     "句子理解可能受到詞彙難度、句長與句法複雜度影響，其中詞彙難度之影響最大"
    ],
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp2'] = {
    "q": "有關運動言語障礙患者「調律（prosody）」的治療策略，下列敘述何者正確？",
    "o": [
     "提升吶語症患者調律能力，應考量依據其言語呼吸群（breath group）在斷句停頓換氣時以音節數為主要考量，優先於文法邏輯，即可提升言語的被理解度（comprehensibility）",
-    "對比重音練習（contrastive stress tasks），可透過腳本（scripted）練習各種語境的重音模式（stresspattern）",
+    "對比重音練習（contrastive stress tasks），可透過腳本（scripted）練習各種語境的重音模式（stress pattern）",
     "放慢速度對於肌陣攣（myoclonus）的吶語症患者的說話清晰度效果不大",
     "控制「言語呼吸群長短（breath group duration）」和「調整音節數與停頓時間（modify syllable duration& pause time）」的策略，只限於適用帕金森氏症（Parkinson’s disease）患者"
    ],

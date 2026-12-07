@@ -79,7 +79,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "o": [
     "耳蝸麥克風（cochlear microphonic, CM）主要來自耳蝸頂端（apical turn）的毛細胞",
     "總和電位（summating potential, SP）是來自於血管紋（stria vascularis）的細胞電位",
-    "動作電位（action potential, AP）的 N1 波主要來自於最近端的聽神經（proximal portion of auditorynerve）",
+    "動作電位（action potential, AP）的 N1 波主要來自於最近端的聽神經（proximal portion of auditory nerve）",
     "內耳蝸電位（endocochlear potential, EP）在沒有聲音刺激時也能測到"
    ],
    "a": 3,
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "某醫院總共出生 38000 名新生兒，其中 36000 名接受聽力篩檢，初篩異常有 720 名需轉介，實際有700 名回院接受近一步複篩的聽力檢查（如 aABR），請問該醫院的新生兒聽力複篩率（return rate ofoutpatient rescreening）是多少？",
+   "q": "某醫院總共出生 38000 名新生兒，其中 36000 名接受聽力篩檢，初篩異常有 720 名需轉介，實際有700 名回院接受近一步複篩的聽力檢查（如 aABR），請問該醫院的新生兒聽力複篩率（return rate of outpatient rescreening）是多少？",
    "o": [
     "94.7%",
     "97.2%",
@@ -654,7 +654,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "根據目前的研究，耳聲傳射（otoacoustic emission, OAE）的來源是下列何者？①外毛細胞（outer haircell, OHC）的細胞體運動（somatic mobility） ②OHC 纖毛產生的機械扭曲（mechanical distortion fromstereocillia） ③OHC 的膜電位（membrane potential）變化",
+   "q": "根據目前的研究，耳聲傳射（otoacoustic emission, OAE）的來源是下列何者？①外毛細胞（outer hair cell, OHC）的細胞體運動（somatic mobility） ②OHC 纖毛產生的機械扭曲（mechanical distortion from stereocillia） ③OHC 的膜電位（membrane potential）變化",
    "o": [
     "①②",
     "①②③",
@@ -682,7 +682,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "聽性誘發電位（auditory evoked potentials）可以分為兩類，其中一類是感覺誘發電位（sensory evokedpotentials），下列何種反應不屬於這一類？",
+   "q": "聽性誘發電位（auditory evoked potentials）可以分為兩類，其中一類是感覺誘發電位（sensory evoked potentials），下列何種反應不屬於這一類？",
    "o": [
     "Cochlear microphonic",
     "ABR",
@@ -785,7 +785,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "o": [
     "不同相位（phase）對低頻刺激音（low frequency tone burst）的 ABR 波峰潛時（peak latency）影響較大",
     "一般耳神經學檢查（otoneurologic application）的 ABR 不建議使用交叉相位（alternating phase）的聲音刺激",
-    "低頻刺激音 ABR 的反應潛時（latency） 比高頻的長，原因是低頻音有較長的行波延遲 （traveling wavedelay）",
+    "低頻刺激音 ABR 的反應潛時（latency） 比高頻的長，原因是低頻音有較長的行波延遲 （traveling wave delay）",
     "以插入式耳機（insert earphone）來操作 ABR 檢查，作 0.9 ms 的潛時校正是因為耳機常有機械延遲反應"
    ],
    "a": 3,
@@ -799,7 +799,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "o": [
     "短聲（click）之 ABR 閾值與 2 kHz 與 4 kHz 的 ASSR 閾值相關性最高",
     "檢查重度聽損的病患時，最大音強的短爆音（tone burst）ABR 無反應，ASSR 亦無反應",
-    "在陡峭型聽損（steep sloping sensorineural hearing loss）的病患，以 ASSR 預測行為聽閾（behaviorthreshold）比 ABR 來得準確",
+    "在陡峭型聽損（steep sloping sensorineural hearing loss）的病患，以 ASSR 預測行為聽閾（behavior threshold）比 ABR 來得準確",
     "ASSR 比 ABR 較可以避免人工判讀的誤差"
    ],
    "a": 1,
@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "聽性穩定狀態反應（ASSR）產生調幅率之電位反應（response at modulation frequency）的來源（neuralgenerator），應該來自於下列那一個機轉？",
+   "q": "聽性穩定狀態反應（ASSR）產生調幅率之電位反應（response at modulation frequency）的來源（neural generator），應該來自於下列那一個機轉？",
    "o": [
     "外毛細胞的耳蝸放大作用（cochlear amplifier）的調變（modulation）造成的電位調變",
     "內毛細胞的膜性電位（membrane potential）的調變造成的電位調變",
@@ -856,7 +856,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
     "偵測小聽神經瘤（<1 cm），敏感度（sensitivity）比標準 click ABR 高，但特異性（specificity）欠佳（<70%）",
     "對於有重度聽損（劣於 60 dB nHL）的病患不適合這種檢查",
     "利用兩側反應潛時差異（latency difference）是否超過 10%來判斷是否有病變",
-    "反應波形需先用短聲（click）以及低通噪音遮蔽（low-pass noises）來得到各頻帶的反應（derived-bandABR）再加以組合而得"
+    "反應波形需先用短聲（click）以及低通噪音遮蔽（low-pass noises）來得到各頻帶的反應（derived-band ABR）再加以組合而得"
    ],
    "a": 1,
    "exp": "✅ (B) 堆疊 ABR 須先辨識各頻帶的 V 波，再對齊相加。重度聽損時，多個頻帶可能缺乏可辨反應，堆疊振幅便難用於判斷耳蝸後病變。\n❌ (A) 小型腫瘤研究曾得敏感度 95%、特異性 88%，並不支持特異性必低於 70%。\n❌ (C) 核心指標是堆疊後的 V 波振幅及耳間振幅差。\n❌ (D) 傳統方法用高通噪音遮蔽，再由相鄰遮蔽條件相減取得各頻帶反應。\n📚 出處：堆疊 ABR 與小型聽神經瘤篩檢。[Don 等人的研究](https://karger.com/aud/article-abstract/10/5/274/43874/The-Stacked-ABR-A-Sensitive-and-Specific-Screening)"
@@ -865,7 +865,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "51 歲男性，主訴右耳輕微聽損及偶發頭暈半年。純音聽力檢查如下左圖。兩側 SRT（speech receptionthreshold）都是 10 dB HL, WRS（word recognition score）兩耳都是 100%。短聲（click）ABR 與堆疊ABR 的結果如下右圖。請問該病患右耳診斷最有可能是下列何者？",
+   "q": "51 歲男性，主訴右耳輕微聽損及偶發頭暈半年。純音聽力檢查如下左圖。兩側 SRT（speech reception threshold）都是 10 dB HL, WRS（word recognition score）兩耳都是 100%。短聲（click）ABR 與堆疊ABR 的結果如下右圖。請問該病患右耳診斷最有可能是下列何者？",
    "o": [
     "1 公分聽神經瘤",
     "梅尼爾氏症",
@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "45 歲男性主訴昏眩，耳鳴半年。聽力圖如下，鼓室圖兩側都是 type A。聽反射閾值（acoustic reflexthreshold）與反射衰減（reflex decay）結果如下表。該患者最可能的聽力學診斷是下列何者？Acoustic Reflex Threshold AR（dB HL） Decay500 Hz 1000 Hz 2000 Hz 500 HzRight110 115 125 PositiveContralateralLeft110 120 NR PositiveContralateralRight80 80 85 NegativeIpsilateralLeft80 80 85 NegativeIpsilateralNR, no response; AR, acoustic reflex",
+   "q": "45 歲男性主訴昏眩，耳鳴半年。聽力圖如下，鼓室圖兩側都是 type A。聽反射閾值（acoustic reflex threshold）與反射衰減（reflex decay）結果如下表。該患者最可能的聽力學診斷是下列何者？Acoustic Reflex Threshold AR（dB HL） Decay500 Hz 1000 Hz 2000 Hz 500 Hz Right110 115 125 PositiveContralateralLeft110 120 NR PositiveContralateralRight80 80 85 NegativeIpsilateralLeft80 80 85 NegativeIpsilateralNR, no response; AR, acoustic reflex",
    "o": [
     "兩側聽神經瘤（acoustic neuroma）",
     "腦幹中風（brainstem infarction）",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "以頻率特定的聽性腦幹反應（frequency-specific ABR）來檢查嬰幼兒的聽閾，記錄窗值（recordingwindow）的選擇最少（essential）是下列何者？",
+   "q": "以頻率特定的聽性腦幹反應（frequency-specific ABR）來檢查嬰幼兒的聽閾，記錄窗值（recording window）的選擇最少（essential）是下列何者？",
    "o": [
     "10 ms",
     "15 ms",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "基因異常會造成重度聽損。根據文獻，顯性遺傳（autosomal dominant）佔非綜合症聽損（non-syndromichearing loss）的比率約為下列何者？",
+   "q": "基因異常會造成重度聽損。根據文獻，顯性遺傳（autosomal dominant）佔非綜合症聽損（non-syndromic hearing loss）的比率約為下列何者？",
    "o": [
     "1% ~ 2%",
     "15% ~18%",

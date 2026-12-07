@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "高頻呼吸器（high frequency ventilation）治療急性呼吸窘迫症候群（acute respiratorydistress syndrome）的預後是：",
+   "q": "高頻呼吸器（high frequency ventilation）治療急性呼吸窘迫症候群（acute respiratory distress syndrome）的預後是：",
    "o": [
     "比傳統呼吸器更能改善死亡率",
     "與傳統呼吸器有類似的死亡率",
@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）後的肺重塑（lungremodeling），下列敘述何者正確？",
+   "q": "急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）後的肺重塑（lung remodeling），下列敘述何者正確？",
    "o": [
     "每個患者的重塑（remodeling）過程都一樣",
     "每個患者都會有廣泛的肺纖維化（pulmonary fibrosis）",
@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "支氣管擴張症病患痰液分泌過量，有效治療可改善病人症狀，下列敘述何者正確？①使用吸入性Gentamycin可造成嗜中性白血球凋零，減少痰液分泌 ②間歇正壓呼吸（intermittentpositive pressure breathing）可以增加肺部換氣，改善痰液清除 ③負壓通氣（negativepressure ventilation）治療，易導致血液回流至胸腔，不適合使用於支氣管擴張症病患之痰液清除 ④姿位引流（posture drainage）可使痰液由遠端氣道引流至近端氣道，增加病人痰液清除能力",
+   "q": "支氣管擴張症病患痰液分泌過量，有效治療可改善病人症狀，下列敘述何者正確？①使用吸入性Gentamycin可造成嗜中性白血球凋零，減少痰液分泌 ②間歇正壓呼吸（intermittent positive pressure breathing）可以增加肺部換氣，改善痰液清除 ③負壓通氣（negative pressure ventilation）治療，易導致血液回流至胸腔，不適合使用於支氣管擴張症病患之痰液清除 ④姿位引流（posture drainage）可使痰液由遠端氣道引流至近端氣道，增加病人痰液清除能力",
    "o": [
     "①②③④",
     "僅①②③",
@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "o": [
     "外傷可以引起全身性發炎反應症候群",
     "敗血症（sepsis）的定義為全身性發炎反應症候群加上體溫高於攝氏38.5度",
-    "全身性發炎反應症候群有可能演變成多重器官衰竭症候群（multiple organ dysfunctionsyndrome）",
+    "全身性發炎反應症候群有可能演變成多重器官衰竭症候群（multiple organ dysfunction syndrome）",
     "全身性發炎反應症候群有可能因胰臟炎而引起"
    ],
    "a": 1,
@@ -378,7 +378,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "ARDS 的病人導致 multiple organ dysfunction syndrome 時，通常會伴隨有嚴重的pulmonary edema，關於肺臟在正常的生理狀況下如何清除過多水分之敘述，下列何者錯誤？①正常情況下，microvascularhydrostatic pressure (Pmv) + interstitial osmotic pressure(TTi) 會大於 microvascular osmotic pressure (TTmv) +interstitial hydrostatic pressure (Pi)②正常情況下，microvascular hydrostatic pressure (Pmv) + interstitial osmotic pressure(TTi )會小於 microvascularosmotic pressure (TTmv) + interstitial hydrostatic pressure (Pi)③lymphatic drainage system is the primary operant system under nonpathologic conditions④dense connective tissue 位於 peribronchovascular space 可以儲存正常肺內水量2倍的水⑤Drainage 會受到呼吸時 intrathoracic pressure 的影響",
+   "q": "ARDS 的病人導致 multiple organ dysfunction syndrome 時，通常會伴隨有嚴重的pulmonary edema，關於肺臟在正常的生理狀況下如何清除過多水分之敘述，下列何者錯誤？①正常情況下，microvascularhydrostatic pressure (Pmv) + interstitial osmotic pressure (TTi) 會大於 microvascular osmotic pressure (TTmv) +interstitial hydrostatic pressure (Pi)②正常情況下，microvascular hydrostatic pressure (Pmv) + interstitial osmotic pressure (TTi )會小於 microvascularosmotic pressure (TTmv) + interstitial hydrostatic pressure (Pi)③lymphatic drainage system is the primary operant system under nonpathologic conditions④dense connective tissue 位於 peribronchovascular space 可以儲存正常肺內水量2倍的水⑤Drainage 會受到呼吸時 intrathoracic pressure 的影響",
    "o": [
     "僅①③",
     "僅②③",
@@ -632,7 +632,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "o": [
     "CPAP可降低左心室的後負荷（afterload）",
     "CPAP的效果不一定要插管才看得到",
-    "使用CPAP後，病人吸吐胸內壓變化會變大（increased negative swing in intrathoracicpressure）",
+    "使用CPAP後，病人吸吐胸內壓變化會變大（increased negative swing in intrathoracic pressure）",
     "心衰竭病人於使用CPAP後心輸出量有可能增加"
    ],
    "a": 2,
@@ -699,7 +699,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "全身麻醉且使用呼吸器病人（定流速且容積控制型呼吸器模式 constant flow and volumecontrol ventilation, pressure trigger -4 cm H₂O）接受支氣管鏡檢查時，您預期呼吸器最可能出現何種警告信號（alarm）？",
+   "q": "全身麻醉且使用呼吸器病人（定流速且容積控制型呼吸器模式 constant flow and volume control ventilation, pressure trigger -4 cm H₂O）接受支氣管鏡檢查時，您預期呼吸器最可能出現何種警告信號（alarm）？",
    "o": [
     "高每分鐘換氣量警告信號（High minute ventilation alarm）",
     "高潮氣量警告信號（High tidal volume alarm）",

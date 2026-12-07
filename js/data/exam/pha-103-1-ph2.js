@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列有關“誤差”之敘述，何者正確？（固定誤差determinate errors；不定誤差indeterminateerrors）",
+   "q": "下列有關“誤差”之敘述，何者正確？（固定誤差determinate errors；不定誤差indeterminate errors）",
    "o": [
     "未校正儀器的誤差屬於固定誤差",
     "儀器故障屬於不定誤差",
@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "質譜分析中，下列離子化（ionization）方法，何者最容易產生多倍數帶電離子（multiplycharged ions）？",
+   "q": "質譜分析中，下列離子化（ionization）方法，何者最容易產生多倍數帶電離子（multiply charged ions）？",
    "o": [
     "Electron impact（EI）",
     "Fast atom bombardment（FAB）",

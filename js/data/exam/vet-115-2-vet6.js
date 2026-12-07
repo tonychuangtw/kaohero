@@ -1107,7 +1107,7 @@ window.APP_EXAM_PAPERS['vet-115-2-vet6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "根據水污染防治法所訂定的放流水標準，養牛畜牧業排放廢水中所含之化學需氧量（chemical oxygendemand, COD）之限值為多少 mg/L？",
+   "q": "根據水污染防治法所訂定的放流水標準，養牛畜牧業排放廢水中所含之化學需氧量（chemical oxygen demand, COD）之限值為多少 mg/L？",
    "o": [
     "80",
     "100",

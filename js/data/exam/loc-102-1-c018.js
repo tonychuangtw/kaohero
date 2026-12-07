@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c018'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "當一個點估計式（point estimator）的期望值，等於此點估計式所要估計的母體參數（populationparameter）之值，此一估計式的特性為：",
+   "q": "當一個點估計式（point estimator）的期望值，等於此點估計式所要估計的母體參數（population parameter）之值，此一估計式的特性為：",
    "o": [
     "不偏性",
     "一致性",
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c018'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "在簡單線性迴歸分析中，若判定係數（coefficient of determination）等於 1 時，則 SSE（sum of squaredue to error）為何？",
+   "q": "在簡單線性迴歸分析中，若判定係數（coefficient of determination）等於 1 時，則 SSE（sum of square due to error）為何？",
    "o": [
     "0",
     "1",

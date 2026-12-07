@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "New headphones, with the ability to _____ and record your heart rate whenever you are wearing them, have beeninvented.",
+   "q": "New headphones, with the ability to _____ and record your heart rate whenever you are wearing them, have been invented.",
    "o": [
     "measure",
     "press",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Working hard day and night for six months, Deborah finally won a pay raise and _____. She is now the salesmanager.",
+   "q": "Working hard day and night for six months, Deborah finally won a pay raise and _____. She is now the sales manager.",
    "o": [
     "emphasis",
     "guardian",
@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "The global financial system remains stagnant especially because reforms _____ in the post-recession economicslump.",
+   "q": "The global financial system remains stagnant especially because reforms _____ in the post-recession economic slump.",
    "o": [
     "bog down",
     "peel off",

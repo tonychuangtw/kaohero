@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p020'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "依據美國病歷協會（Medical Records Institute, MRI）定義電子病歷發展的五個階段：①電腦化病歷（computerizedmedical record, CMR） ②自動化病歷（automated medical record, AMR） ③電子病患紀錄（electronic patient record,EPR） ④電子病歷（electronic medical record, EMR） ⑤電子健康紀錄（electronic health record, EHR），請依序排列：",
+   "q": "依據美國病歷協會（Medical Records Institute, MRI）定義電子病歷發展的五個階段：①電腦化病歷（computerized medical record, CMR） ②自動化病歷（automated medical record, AMR） ③電子病患紀錄（electronic patient record, EPR） ④電子病歷（electronic medical record, EMR） ⑤電子健康紀錄（electronic health record, EHR），請依序排列：",
    "o": [
     "①②③④⑤",
     "①②④③⑤",

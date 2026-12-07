@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式，並輸入「10 10 9」，下列何者為程式的輸出？#include <stdio.h>#include<iostream>int main() {int count =0, x=10, next;scanf(\"%d\", &next);while (next == x){count++;scanf(\"%d\", &next);}printf(\"%d\", count);}",
+   "q": "執行下列 C 程式，並輸入「10 10 9」，下列何者為程式的輸出？#include <stdio.h>#include<iostream>int main() {int count =0, x=10, next; scanf(\"%d\", &next);while (next == x){count++;scanf(\"%d\", &next);}printf(\"%d\", count);}",
    "o": [
     "2",
     "3",
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "以下 C 語言中的結構變數定義：struct A{union{struct{unsigned int i; } B;struct{unsigned short s1; unsigned short s2;} C;struct{unsigned char c1; unsigned char c2; unsigned char c3; unsigned char c4;} D;};};struct A a;a.B.i = 0x01020304;下列敘述何者正確？",
+   "q": "以下 C 語言中的結構變數定義：struct A{union{struct{unsigned int i; } B; struct{unsigned short s1; unsigned short s2;} C; struct{unsigned char c1; unsigned char c2; unsigned char c3; unsigned char c4;} D;};};struct A a;a.B.i = 0x01020304;下列敘述何者正確？",
    "o": [
     "執行 printf（\"%hx\", a.C.s1）將會輸出 102",
     "執行 printf（\"%hx\", a.C.s2）將會輸出 304",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p023'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式以指標處理陣列，執行後會產生何種輸出？int a[] = {1, 2, 3, 4}, n = sizeof(a)/sizeof(int), *p = a, *q = &a[n-1], temp;while (p < q){temp = *p;*p++ = *q;*q-- = temp;}printf(\"%d %d %d %d\", a[0], a[1], a[2], a[3]);",
+   "q": "下列 C 程式以指標處理陣列，執行後會產生何種輸出？int a[] = {1, 2, 3, 4}, n = sizeof(a)/sizeof(int), *p = a, *q = &a[n-1], temp; while (p < q){temp = *p;*p++ = *q;*q-- = temp;}printf(\"%d %d %d %d\", a[0], a[1], a[2], a[3]);",
    "o": [
     "1 2 3 4",
     "2 3 4 1",

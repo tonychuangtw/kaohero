@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種影像接收器（image receptor），需使用光纖（fiber）作為耦合元件（coupling element），將捕獲元件（captureelement）的訊號傳送到收集元件（collection element）？",
+   "q": "下列那一種影像接收器（image receptor），需使用光纖（fiber）作為耦合元件（coupling element），將捕獲元件（capture element）的訊號傳送到收集元件（collection element）？",
    "o": [
     "CsI + CCD",
     "CsI + a-Si + TFT",
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "多切面電腦斷層掃描儀通常有兩個準直儀，對於病人前準直儀（prepatient collimator）及偵檢器前準直儀（predetectorcollimator）的功能敘述，何者錯誤？",
+   "q": "多切面電腦斷層掃描儀通常有兩個準直儀，對於病人前準直儀（prepatient collimator）及偵檢器前準直儀（predetector collimator）的功能敘述，何者錯誤？",
    "o": [
     "病人前準直儀會影響病人的輻射劑量",
     "病人前準直儀定義射束寬度",

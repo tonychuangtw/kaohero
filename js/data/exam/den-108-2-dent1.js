@@ -233,10 +233,10 @@ window.APP_EXAM_PAPERS['den-108-2-dent1'] = {
    "type": "single",
    "q": "有關外頸動脈（external carotid artery）分出前側及後側分枝之位置，下列敘述何者錯誤？",
    "o": [
-    "外頸動脈約略在總頸動脈（common carotid artery）二分叉處或稍上方處向前分出上甲狀腺動脈（superiorthyroid artery）",
+    "外頸動脈約略在總頸動脈（common carotid artery）二分叉處或稍上方處向前分出上甲狀腺動脈（superior thyroid artery）",
     "外頸動脈約略在同舌骨大角近似高度處向前分出舌動脈（lingual artery）",
     "外頸動脈約略在同二腹肌後腹（posterior belly of digastric muscle）近似高度稍下方處向前分出顏面動脈（facial artery）",
-    "外頸動脈約略在同二腹肌後腹（posterior belly of digastric muscle）近似高度處向後分出耳後動脈（posteriorauricular artery）"
+    "外頸動脈約略在同二腹肌後腹（posterior belly of digastric muscle）近似高度處向後分出耳後動脈（posterior auricular artery）"
    ],
    "a": 3,
    "exp": "✅ (D) 敘述錯誤：耳後動脈是在二腹肌後腹與莖突舌骨肌「上緣之上」才由外頸動脈後方分出；與二腹肌後腹下緣近似高度往後分出的是枕動脈，兩者不可混淆。\n❌ (A) 上甲狀腺動脈是外頸動脈最下方的前側分枝，起點就在總頸動脈分叉處或稍上方，敘述正確。\n❌ (B) 舌動脈在舌骨大角高度由外頸動脈前側分出，舌骨大角是術中辨識舌動脈的標準標誌，敘述正確。\n❌ (C) 顏面動脈起於舌動脈稍上方、走在二腹肌後腹深面，位置約在後腹高度的稍下方，敘述正確。\n📚 出處：Gray's Anatomy（external carotid artery 分枝順序：superior thyroid、ascending pharyngeal、lingual、facial、occipital、posterior auricular 及其與 digastric 後腹的關係）。"
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "牙科文獻上採用國際牙科聯盟（FDI）系統命名法為44的牙齒，若以通用命名系統（universal numberingsystem）時應為下列何者？",
+   "q": "牙科文獻上採用國際牙科聯盟（FDI）系統命名法為44的牙齒，若以通用命名系統（universal numbering system）時應為下列何者？",
    "o": [
     "21",
     "28",
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "當誘導下顎進入中心關係咬合（centric relation occlusion）位置時，上顎第一大臼齒的最初期接觸點（initialcontact）為下列何者？",
+   "q": "當誘導下顎進入中心關係咬合（centric relation occlusion）位置時，上顎第一大臼齒的最初期接觸點（initial contact）為下列何者？",
    "o": [
     "近心邊緣嵴（mesial marginal ridge）",
     "斜嵴（oblique ridge）",
@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent1'] = {
    "type": "single",
    "q": "有關牙骨質（cementum）的敘述，下列何者錯誤？",
    "o": [
-    "牙骨質約含45%至50%的氫氧磷灰石（hydroxyapatite）及50%的膠原與非膠原基質蛋白（collagen andnoncollagenous matrix protein）",
+    "牙骨質約含45%至50%的氫氧磷灰石（hydroxyapatite）及50%的膠原與非膠原基質蛋白（collagen and noncollagenous matrix protein）",
     "牙骨質的有機質組成中大部分為第 I 型與第 III 型膠原蛋白",
     "鹼性磷酸酶（alkaline phosphatase）在牙骨質形成上佔有一重要角色",
     "牙骨質含牙釉質形成素（amelogenin）"
@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "每顆牙齒萌出的時程有明顯的一致性，主要是由萌出牙齒局部組織所釋放的系列性細胞間訊息（cascade ofintercellular signals）所引導。下列何者啟動這些訊息的釋放？",
+   "q": "每顆牙齒萌出的時程有明顯的一致性，主要是由萌出牙齒局部組織所釋放的系列性細胞間訊息（cascade of intercellular signals）所引導。下列何者啟動這些訊息的釋放？",
    "o": [
     "噬骨細胞（osteoclast）",
     "退化性牙釉上皮（reduced enamel epithelium）",
@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "顳顎關節（temporomandibular joint）可分為上關節腔（superior joint cavity）及下關節腔（inferior jointcavity），功能上可將之視為二個關節，下列何者正確？",
+   "q": "顳顎關節（temporomandibular joint）可分為上關節腔（superior joint cavity）及下關節腔（inferior joint cavity），功能上可將之視為二個關節，下列何者正確？",
    "o": [
     "兩者均容許旋轉運動（rotation）",
     "兩者均容許滑動（sliding）",

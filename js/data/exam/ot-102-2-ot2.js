@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "根據動作處理技能評估（Assessment of Motor and Process Skills），一個心智體力（mentalenergy）好的人應在下列那一項有好的表現？",
+   "q": "根據動作處理技能評估（Assessment of Motor and Process Skills），一個心智體力（mental energy）好的人應在下列那一項有好的表現？",
    "o": [
     "可以將注意力維持專注在活動上（attends）",
     "可以根據自己的目的選擇適當的工具（chooses）",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "type": "single",
    "q": "陳先生是一位慢性疲勞症候群（ chronic fatigue syndrome） 的患者，下列何者是最適合的職能治療目標？",
    "o": [
-    "以抗最大阻力且強調運動重複性之運動來提升個案從事重度負重居家管理活動（homemanagement） 的能力",
+    "以抗最大阻力且強調運動重複性之運動來提升個案從事重度負重居家管理活動（home management） 的能力",
     "以抗最大阻力且少量多次重複之運動來提升個案從事重度負重居家管理活動的能力",
     "以抗一般阻力且不造成個案過度疲勞為原則之運動，提升個案居家管理活動之獨立性",
     "要多休息且避免從事任何形式的居家管理活動"
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "根據美國職能治療學會於2008年發表的職能治療實務架構（Occupational Therapy PracticeFramework-II），關於「職能領域（areas of occupation）」的敘述，下列何者最適當？",
+   "q": "根據美國職能治療學會於2008年發表的職能治療實務架構（Occupational Therapy Practice Framework-II），關於「職能領域（areas of occupation）」的敘述，下列何者最適當？",
    "o": [
     "可分為習慣（habits）、規律（routines）、角色（roles）三個方向來分析",
     "傳統上分為有生產性的工作與非生產性的工作",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "「消費者可以主動參與影響個人生活之決策」，屬於復健機構認證委員會（ Commission onAccredition of Rehabilitation Facilities，CARF） 那一項目標政策（ ends policies） ？",
+   "q": "「消費者可以主動參與影響個人生活之決策」，屬於復健機構認證委員會（ Commission on Accredition of Rehabilitation Facilities，CARF） 那一項目標政策（ ends policies） ？",
    "o": [
     "確保消費者有機會獲得自我實現的人生（ fulfilling lives）",
     "確保消費者有機會獲得高品質的服務（ high quality services）",

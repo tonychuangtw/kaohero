@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['opt-108-1-opt2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "一點光源位於處方為：+2.00DS/+2.00DC×180 眼鏡前方 100 cm 處，其成像的最小模糊圈（circle of leastconfusion）位於眼鏡後方何處？",
+   "q": "一點光源位於處方為：+2.00DS/+2.00DC×180 眼鏡前方 100 cm 處，其成像的最小模糊圈（circle of least confusion）位於眼鏡後方何處？",
    "o": [
     "25.0 cm",
     "33.3 cm",

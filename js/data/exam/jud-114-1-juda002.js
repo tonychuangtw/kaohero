@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The team members worked together to ＿＿＿ their efforts, each contributing their skills and expertise to achievea common goal efficiently and effectively.",
+   "q": "The team members worked together to ＿＿＿ their efforts, each contributing their skills and expertise to achieve a common goal efficiently and effectively.",
    "o": [
     "diminish",
     "divide",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "The imminent threat of a thunderstorm ＿＿＿ us to quickly gather our belongings and seek shelter indoors beforethe rain started pouring down.",
+   "q": "The imminent threat of a thunderstorm ＿＿＿ us to quickly gather our belongings and seek shelter indoors before the rain started pouring down.",
    "o": [
     "promoted",
     "prompted",

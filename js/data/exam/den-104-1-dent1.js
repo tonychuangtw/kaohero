@@ -390,7 +390,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent1'] = {
    "type": "single",
    "q": "比較上顎第一、第二小臼齒的特徵，下列敘述何者正確？",
    "o": [
-    "從頰側面觀（buccal view），上顎第二小臼齒具較突出的肩狀構造及較有稜角（bulgingshoulders & angular outline）",
+    "從頰側面觀（buccal view），上顎第二小臼齒具較突出的肩狀構造及較有稜角（bulging shoulders & angular outline）",
     "從咬合面觀（occlusal view），上顎第二小臼齒的輪廓較呈卵圓形（oval outline）",
     "從鄰接面（proximal view）觀，上顎第二小臼齒的頰側咬頭（buccal cusp）與舌側咬頭（lingual cusp）的高度差較多",
     "從牙根數比較，上顎第二小臼齒通常為2個牙根，上顎第一小臼齒為1個牙根"
@@ -490,7 +490,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent1'] = {
    "o": [
     "頰側面觀，比起恆牙上顎第一大臼齒，牙冠在齒頸部較窄縮（narrower）",
     "舌側面觀，可見兩個牙根，其中舌側根較長且寬",
-    "近心面觀，牙冠的頰舌徑（buccolingual width）最大處，位於偏向咬合側1/3（occlusalthird）",
+    "近心面觀，牙冠的頰舌徑（buccolingual width）最大處，位於偏向咬合側1/3（occlusal third）",
     "遠心面觀，可見兩個牙根，其分叉處（bifurcation）距齒頸線約2~3 mm"
    ],
    "a": 0,

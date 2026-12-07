@@ -366,7 +366,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "o": [
     "安非他命抑制正腎上腺素或多巴胺代謝酵素monoamine oxidase",
     "安非他命可藉由細胞膜上之正腎上腺素轉運體（norepinephrine transporter, NET）進入突觸前神經末梢，促使突觸前神經末梢內生物胺神經傳導物質排空",
-    "安非他命在突觸前神經末梢內，可藉由抑制突觸小囊之單胺類轉運體（vesicular monoamine transporter,VMAT），導致生物胺類神經傳導物不易進入突觸小囊",
+    "安非他命在突觸前神經末梢內，可藉由抑制突觸小囊之單胺類轉運體（vesicular monoamine transporter, VMAT），導致生物胺類神經傳導物不易進入突觸小囊",
     "安非他命藉由抑制細胞膜上之正腎上腺素轉運體（norepinephrine transporter, NET），抑制突觸間隙之正腎上腺素被突觸前神經末梢再回收"
    ],
    "a": 3,

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Tourists may ＿＿＿ themselves in the city if there is a giant map at the exit of each MRT stationin Taipei.",
+   "q": "Tourists may ＿＿＿ themselves in the city if there is a giant map at the exit of each MRT station in Taipei.",
    "o": [
     "attend",
     "orient",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "all COVID-19 restrictions lifted, overseas visitors to Taiwan won’t be required to undergoany kind of quarantine.",
+   "q": "all COVID-19 restrictions lifted, overseas visitors to Taiwan won’t be required to undergo any kind of quarantine.",
    "o": [
     "As",
     "While",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Guabao, a steamed sandwich, ＿＿＿ a hamburger that has a soft white bun filled with braised pork,pickled vegetables, peanut powder, and cilantro.",
+   "q": "Guabao, a steamed sandwich, ＿＿＿ a hamburger that has a soft white bun filled with braised pork, pickled vegetables, peanut powder, and cilantro.",
    "o": [
     "assembles",
     "dissembles",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "A day to Yilan is the ideal holiday ＿＿＿ for you to stay away from the frenetic pace of life inTaipei.",
+   "q": "A day to Yilan is the ideal holiday ＿＿＿ for you to stay away from the frenetic pace of life in Taipei.",
    "o": [
     "portal",
     "gateway",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "you have any questions regarding the loss of your wallet and passport abroad, feel free tocontact us anytime during office hours.",
+   "q": "you have any questions regarding the loss of your wallet and passport abroad, feel free to contact us anytime during office hours.",
    "o": [
     "Should",
     "Had",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Simply give our customer service a call, and we will gladly ＿＿＿ your trips to match any particularrequirements or interests you may have.",
+   "q": "Simply give our customer service a call, and we will gladly ＿＿＿ your trips to match any particular requirements or interests you may have.",
    "o": [
     "accustom",
     "assimilate",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Yingge District in New Taipei City has been renowned for its ＿＿＿ for a long time, but recently,tourists have realized that this area offers so much more.",
+   "q": "Yingge District in New Taipei City has been renowned for its ＿＿＿ for a long time, but recently, tourists have realized that this area offers so much more.",
    "o": [
     "boutique",
     "bazaar",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "beef may seem like a great choice for holidays and other special occasions, some researchsuggests it may not be the healthiest option.",
+   "q": "beef may seem like a great choice for holidays and other special occasions, some research suggests it may not be the healthiest option.",
    "o": [
     "Since",
     "While",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "tourism is a sort of tourism in which tourists visit locations where they may learn familyhistory and develop family connections.",
+   "q": "tourism is a sort of tourism in which tourists visit locations where they may learn family history and develop family connections.",
    "o": [
     "Ecological",
     "Ancestry",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "To compensate for the loss of foreign tourists caused by COVID-19 restrictions, Taiwanese travelbusinesses have shifted ＿＿＿ towards domestic trips.",
+   "q": "To compensate for the loss of foreign tourists caused by COVID-19 restrictions, Taiwanese travel businesses have shifted ＿＿＿ towards domestic trips.",
    "o": [
     "gears",
     "commands",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "The Dragon Boat Festival ＿＿＿ Qu-Yuan, an old poet who drowned himself when a ruler ignoredhis advice.",
+   "q": "The Dragon Boat Festival ＿＿＿ Qu-Yuan, an old poet who drowned himself when a ruler ignored his advice.",
    "o": [
     "chastises",
     "comforts",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan’s ＿＿＿ shows have reached a new level of creativity and artistic excellence through thehard work of the Huang family in Yuenlin.",
+   "q": "Taiwan’s ＿＿＿ shows have reached a new level of creativity and artistic excellence through the hard work of the Huang family in Yuenlin.",
    "o": [
     "figurine",
     "dragon dancing",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "A: Does your restaurant supply a continental breakfast?B: ____",
+   "q": "A: Does your restaurant supply a continental breakfast? B: ____",
    "o": [
     "We serve it from 6:00 a.m. to 10:00 a.m.",
     "Yes, it is.",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A: Can I use my EasyCard to rent YouBikes?B:",
+   "q": "A: Can I use my EasyCard to rent YouBikes? B:",
    "o": [
     "Yes, it can be purchased at any convenience store.",
     "It costs 5 dollars for the first 30 minutes.",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A: I’m Emily Smith in 316. I’m checking out.B:",
+   "q": "A: I’m Emily Smith in 316. I’m checking out. B:",
    "o": [
     "Very good. The invoice is included.",
     "I’ll be right over, Ms. Smith.",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "A: I love this breeze.B:",
+   "q": "A: I love this breeze. B:",
    "o": [
     "Is there a tornado coming?",
     "I didn’t know that.",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A: You’ve traveled to Europe before.B:",
+   "q": "A: You’ve traveled to Europe before. B:",
    "o": [
     "Maybe. Where would you like to visit?",
     "Yes, that’s true. Do you want to go on a trip?",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Usually a ＿＿＿ passenger will change from one plane to another and stop over at a midpoint forat most 24 hours before continuing the next journey.",
+   "q": "Usually a ＿＿＿ passenger will change from one plane to another and stop over at a midpoint for at most 24 hours before continuing the next journey.",
    "o": [
     "transformed",
     "transfer",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "We have been committed to delivering the best service and are always working to conductbusiness ＿＿＿ as smoothly as possible.",
+   "q": "We have been committed to delivering the best service and are always working to conduct business ＿＿＿ as smoothly as possible.",
    "o": [
     "implants",
     "employments",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "In the travel ＿＿＿ , you’ll find information about tours, itineraries, maps, discounts and coupons,or package holidays.",
+   "q": "In the travel ＿＿＿ , you’ll find information about tours, itineraries, maps, discounts and coupons, or package holidays.",
    "o": [
     "brochures",
     "brides",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "A: Good afternoon. May I help you?B: We have been waiting in the ＿＿＿ for one and a half hours, but some of our group membersstill can’t find their luggage.",
+   "q": "A: Good afternoon. May I help you? B: We have been waiting in the ＿＿＿ for one and a half hours, but some of our group members still can’t find their luggage.",
    "o": [
     "departure lounge",
     "boarding gate",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: I’d like to make a long distance call to New York.Hotel Clerk: Yes.Tourist: Yes, I would.",
+   "q": "Tourist: I’d like to make a long distance call to New York. Hotel Clerk: Yes.Tourist: Yes, I would.",
    "o": [
     "Would you mind holding for a moment?",
     "Can you put me through to Peter Scott?",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Tourist : Could you tell me the international country code for France, please?Hotel Clerk:",
+   "q": "Tourist : Could you tell me the international country code for France, please? Hotel Clerk:",
    "o": [
     "33 is the country calling code assigned to France.",
     "There is no one by Tom Dunkley registered at this hotel.",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Information Desk Clerk: Are you lost? How may I help you?Tourist:",
+   "q": "Information Desk Clerk: Are you lost? How may I help you? Tourist:",
    "o": [
     "I’d like to order take-out here.",
     "A one-way ticket to Chicago, please.",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Flight attendant: Ladies and gentlemen, soon we will be landing at O’Hare International Airport.Please fasten your seat belts and observe the ＿＿＿ sign.",
+   "q": "Flight attendant: Ladies and gentlemen, soon we will be landing at O’Hare International Airport. Please fasten your seat belts and observe the ＿＿＿ sign.",
    "o": [
     "No Spitting",
     "No Parking",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Doctor: Hello, Janet. What seems to be the problem?Janet: I ＿＿＿ well since I joined a tour group last Monday.",
+   "q": "Doctor: Hello, Janet. What seems to be the problem? Janet: I ＿＿＿ well since I joined a tour group last Monday.",
    "o": [
     "didn’t feel",
     "hadn’t been feeling",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "A ＿＿＿ is someone who is employed in a hotel to help guests arrange things, such as local tours,theatre tickets and restaurant reservations.",
+   "q": "A ＿＿＿ is someone who is employed in a hotel to help guests arrange things, such as local tours, theatre tickets and restaurant reservations.",
    "o": [
     "concierge",
     "security guard",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Before going abroad, you need to understand the current exchange rates and have some New Taiwandollars ＿＿＿ into U.S. dollars.",
+   "q": "Before going abroad, you need to understand the current exchange rates and have some New Taiwan dollars ＿＿＿ into U.S. dollars.",
    "o": [
     "convert",
     "converting",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Attendant: Oh, I’m afraid your bag has exceeded the maximum baggage ＿＿＿ , so you’ll have topay the excess fare.Mr. Brown: Oh, right.",
+   "q": "Attendant: Oh, I’m afraid your bag has exceeded the maximum baggage ＿＿＿ , so you’ll have to pay the excess fare.Mr. Brown: Oh, right.",
    "o": [
     "allowance",
     "receipt",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Ladies and gentlemen, please be careful while opening the overhead ＿＿＿ as any items stowedinside might fall out, and take all your personal belongings with you.",
+   "q": "Ladies and gentlemen, please be careful while opening the overhead ＿＿＿ as any items stowed inside might fall out, and take all your personal belongings with you.",
    "o": [
     "aircraft",
     "compartment",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Hotel clerk: How may I help you?Guest: Yes. Could you tell me about your hotel ＿＿＿ ?Hotel clerk: We have a bar, a gym, a swimming pool, tennis courts and a buffet restaurant.Guest: Great. Thanks for the information.",
+   "q": "Hotel clerk: How may I help you? Guest: Yes. Could you tell me about your hotel ＿＿＿ ?Hotel clerk: We have a bar, a gym, a swimming pool, tennis courts and a buffet restaurant. Guest: Great. Thanks for the information.",
    "o": [
     "vacancies",
     "appointments",
@@ -1048,7 +1048,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
     "Austria and France have announced their plans to use electric air travel by 2030.",
     "Sweden and Denmark have enacted bans on short-haul domestic flights.",
     "Airplanes are predicted to double their CO2 emissions by 2050 if left unchecked now.",
-    "In the United States of America, the government is also pushing to reduce CO2 emissionsthrough clean-energy transportation."
+    "In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation."
    ],
    "a": 3,
    "psg": "In the past few years, most major airlines have announced their plans to use commercial electric airplanes. Travelers can soon travel to different places via an electric aircraft. Take United Airlines for example. They will offer fossil fuel-free domestic flights by 2026. In addition, Sweden and Denmark also declared their plans to use fossil fuel-free electric-powered airplanes by 2030. Electric air travel (i.e. traveling with an electric-powered aircraft) is going mainstream. There are various methods to supply electricity; however, the most common way is to use batteries. The climate crisis has been worsening these past few years. One of the major contributors to this environmental problem is air transportation. The aviation sector has released huge amounts of carbon dioxide (CO2) into the atmosphere every year. Unfortunately, airplanes are predicted to triple their CO2 emissions by 2050 if left unchecked now. Most major airlines have thus signed up to meet the targeted net-zero carbon emissions by 2050. Governments from many different countries are establishing policies to help protect the environment. Austria and France have enacted bans on short-haul domestic flights. In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation. As presented, the use of small electric airplanes is the first step towards greener air travel. The development of larger electric planes may take several years. Still, you can expect to hear that electric air travel will be going mainstream in the coming years.",
@@ -1108,7 +1108,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
     "He was surrounded by the most breathtaking landscapes he had ever seen.",
     "He had the chance to see a pack of wild dogs up close.",
     "He could experience the beauty and diversity of the natural world.",
-    "He could get close to some of the most famous and endangered animals in the world, like lionsand gorillas."
+    "He could get close to some of the most famous and endangered animals in the world, like lions and gorillas."
    ],
    "a": 1,
    "psg": "I was filled with excitement and awe as our vehicle jolted down the muddy paths of the wildlife reserve. Incredible creatures roamed the savannah, and the sceneries itself were some of the most stunning I’ve ever seen. Safari traveling is a thrilling and one-of-a-kind opportunity to take in the splendor and variety of the natural world. In order to see and photograph wild creatures in their natural environment, safari vacationers often visit an African wildlife reserve or national park. In my experience, seeing iconic and endangered animals like lions, elephants, and gorillas in their natural habitats is expected to be a staple of a safari vacation. My favorite part of the trip was getting to see a group of wild canine animals in their natural habitat. I’d never had such a good look at these endangered creatures before. Aside from getting an up-close glimpse at the animals, tourists can receive insight into their habits and routines from knowledgeable guides on several safari programs that include guided drives within the park. Safaris sometimes involve more than just visits to zoos and sanctuaries to see animals; they often provide opportunities for hiking, birdwatching, and cultural immersion. Memories created on the safari journey will last a lifetime since it was truly once in a lifetime opportunity. I think a trip to Africa for a safari would be amazing if you have the chance to go. You won’t soon forget this incredible journey.",
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "According to this passage, which of the following is NOT included in safari vacations besides animalsightings?",
+   "q": "According to this passage, which of the following is NOT included in safari vacations besides animal sightings?",
    "o": [
     "Hiking.",
     "Observing birds.",

@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c026'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "館藏深度的層級，以國際圖書館協會聯盟（IFLA）發布的館藏發展政策指南（Guidelines for a CollectionDevelopment Policy Using the Conspectus Model）為例，分為下列那些層級？",
+   "q": "館藏深度的層級，以國際圖書館協會聯盟（IFLA）發布的館藏發展政策指南（Guidelines for a Collection Development Policy Using the Conspectus Model）為例，分為下列那些層級？",
    "o": [
     "0~4 層級",
     "0~5 層級",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c026'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是由原英國圖書館學會（Library Association）與原英國資訊科學家學會（Institute of InformationScientists）合併而成的圖書館專業組織？",
+   "q": "下列何者是由原英國圖書館學會（Library Association）與原英國資訊科學家學會（Institute of Information Scientists）合併而成的圖書館專業組織？",
    "o": [
     "Chartered Institute of Library and Information Professionals",
     "International Federation of Library Associations and Institutions",

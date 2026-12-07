@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "請依時間先後，排列出放射治療模擬治療（virtual simulation）之順序：①等中心（isocenter）的計算 ②治療照野的設計 ③數位重組影像（digitally reconstructedradiographs, DRR）的產生 ④定義正常組織及治療標的（target）",
+   "q": "請依時間先後，排列出放射治療模擬治療（virtual simulation）之順序：①等中心（isocenter）的計算 ②治療照野的設計 ③數位重組影像（digitally reconstructed radiographs, DRR）的產生 ④定義正常組織及治療標的（target）",
    "o": [
     "①②③④",
     "④①②③",
@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列那些可用於評估治療計畫的優劣？①isodose distribution ②beam’s eye view ③depthdose distribution ④DVH",
+   "q": "下列那些可用於評估治療計畫的優劣？①isodose distribution ②beam’s eye view ③depth dose distribution ④DVH",
    "o": [
     "①②③④",
     "僅①②③",
@@ -964,7 +964,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "血管腔內治療（intraluminal irradiation）可使用暫時性的血管內放射線植入（intravascularimplant），其射源可使用β或γ射源，相較於使用Ir-192為γ射源，下列何者不是使用β射源（如strontium-90）的優點？",
+   "q": "血管腔內治療（intraluminal irradiation）可使用暫時性的血管內放射線植入（intravascular implant），其射源可使用β或γ射源，相較於使用Ir-192為γ射源，下列何者不是使用β射源（如strontium-90）的優點？",
    "o": [
     "特異活度（specific activity）高",
     "劑量率（dose rate）較高",

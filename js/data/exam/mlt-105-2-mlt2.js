@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一男性55歲病患，CBC檢查發現Hb=8.9 g/dL、WBC=1,500/µL、Platelet=47,000/µL；血液抹片發現許多multinuclearpolychromatic erythroblasts、pseudo Pelger-Huët cells與hypogranular neutrophils，則此病患最有可能是下列何種疾病？",
+   "q": "一男性55歲病患，CBC檢查發現Hb=8.9 g/dL、WBC=1,500/µL、Platelet=47,000/µL；血液抹片發現許多multinuclear polychromatic erythroblasts、pseudo Pelger-Huët cells與hypogranular neutrophils，則此病患最有可能是下列何種疾病？",
    "o": [
     "myelodysplastic syndrome",
     "iron deficiency anemia",

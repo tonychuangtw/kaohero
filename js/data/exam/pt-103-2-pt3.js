@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt3'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述何者是大腳趾之掌趾（metatarsophalangeal）關節的休息位置（restingposition）？",
+   "q": "下列敘述何者是大腳趾之掌趾（metatarsophalangeal）關節的休息位置（resting position）？",
    "o": [
     "微彎（slight flexion）",
     "5 度外展（abduction）",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列那些支架可以矯治脊椎側彎（scoliosis）？①波士頓支架（Boston brace） ②密爾瓦基支架（Milwaukee brace） ③威廉支架（Williams orthoses） ④奈特支架（Knightorthoses）",
+   "q": "下列那些支架可以矯治脊椎側彎（scoliosis）？①波士頓支架（Boston brace） ②密爾瓦基支架（Milwaukee brace） ③威廉支架（Williams orthoses） ④奈特支架（Knight orthoses）",
    "o": [
     "僅①②",
     "僅②③",

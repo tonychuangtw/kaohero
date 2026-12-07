@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "會引起胸廓出口症候群（thoracic outlet syndrome）的組織為那些？①提肩胛肌（levatorscapulae） ②斜角肌（scalenus） ③胸大肌 ④胸小肌",
+   "q": "會引起胸廓出口症候群（thoracic outlet syndrome）的組織為那些？①提肩胛肌（levator scapulae） ②斜角肌（scalenus） ③胸大肌 ④胸小肌",
    "o": [
     "①④",
     "②③",
@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt5'] = {
     "若有相關肌肉深腱反射（deep tendon reflex）降低的情況是神經鬆動術之禁忌症",
     "被動的頸椎關節鬆動術有助於減緩神經組織之機械刺激",
     "神經病理性疼痛（neuropathic pain）可能與神經的微循環異常有關",
-    "利用頸椎側移（cervical lateral glide）技術治療時，治療師應將患者頭頸部被動地側移（lateralglide）到患側"
+    "利用頸椎側移（cervical lateral glide）技術治療時，治療師應將患者頭頸部被動地側移（lateral glide）到患側"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：頸椎側移（cervical lateral glide）神經鬆動術治療時，應將頭頸部被動側移至「對側」（遠離患側），以增加神經路徑滑動、降低張力，選項稱移向患側錯誤。\n❌ (A) 深腱反射降低為神經鬆動術禁忌症：正確，代表神經傳導受損，鬆動可能加重傷害。\n❌ (B) 被動頸椎關節鬆動有助減緩神經機械刺激：正確，可改善神經活動度。\n❌ (C) 神經病理性疼痛可能與微循環異常有關：正確，神經缺血是致病機制之一。\n📚 出處： Butler, Mobilisation of the Nervous System；Shacklock 神經動態學；骨科物理治療學神經鬆動術章節。"
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt5'] = {
    "o": [
     "可能造成肩內外轉肌力（shoulder rotator strength）受損",
     "小圓肌（teres minor）肌力不受影響",
-    "可能與神經受到直接壓迫或在肩胛前突（protraction）合併手臂水平內收（horizontaladduction）姿勢下的過度拉扯有關",
+    "可能與神經受到直接壓迫或在肩胛前突（protraction）合併手臂水平內收（horizontal adduction）姿勢下的過度拉扯有關",
     "病人可能感覺肩關節後側疼痛，且疼痛可能下傳至手臂"
    ],
    "void": true,
@@ -459,7 +459,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "在抬臂過程中，為控制肩胛骨位置，以維持有效的肌肉長度張力關係（length-tensionrelationship）與正常的肩胛肱骨節律（scapulohumeral rhythm），上下斜方肌（trapezius）需配合下列何者進行收縮，以產生足夠的肩胛向上旋轉（upward rotation）？",
+   "q": "在抬臂過程中，為控制肩胛骨位置，以維持有效的肌肉長度張力關係（length-tension relationship）與正常的肩胛肱骨節律（scapulohumeral rhythm），上下斜方肌（trapezius）需配合下列何者進行收縮，以產生足夠的肩胛向上旋轉（upward rotation）？",
    "o": [
     "菱形肌（rhomboid）",
     "前鋸肌（serratus anterior）",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是髕股關節疼痛（patellofemoral pain）的可能原因？①股外側肌無力（vastus lateralisweakness） ②股內側肌無力（vastus medialis weakness） ③膝外側支持帶（lateralretinaculum）緊縮 ④膝內側支持帶緊縮",
+   "q": "下列何者是髕股關節疼痛（patellofemoral pain）的可能原因？①股外側肌無力（vastus lateralis weakness） ②股內側肌無力（vastus medialis weakness） ③膝外側支持帶（lateral retinaculum）緊縮 ④膝內側支持帶緊縮",
    "o": [
     "①②",
     "②③",
@@ -763,8 +763,8 @@ window.APP_EXAM_PAPERS['pt-102-2-pt5'] = {
    "type": "single",
    "q": "下列那些因子與膝關節炎的產生相關性最高？",
    "o": [
-    "過重（overweight）、關節傷害（knee joint trauma）、股四頭肌無力（quadricepsweakness）",
-    "性別（gender）、參與運動（sports participation）、社經地位低（low socioeconomicstatus）",
+    "過重（overweight）、關節傷害（knee joint trauma）、股四頭肌無力（quadriceps weakness）",
+    "性別（gender）、參與運動（sports participation）、社經地位低（low socioeconomic status）",
     "年齡（age）、營養攝取（nutrition intake）、膕旁肌無力（hamstrings weakness）",
     "基因（genetics）、腿長不等（leg length discrepancy）、靜態工作（sedentary work）"
    ],
@@ -847,10 +847,10 @@ window.APP_EXAM_PAPERS['pt-102-2-pt5'] = {
    "type": "single",
    "q": "最不利於髕股關節穩定的排列（miserable malalignment syndrome）包括：",
    "o": [
-    "股骨頭前轉角度過大（excessive anteversion）、膝外翻（genu valgum）、脛骨外轉（tibiallateral rotation）",
-    "股骨頭前轉角度過大（excessive anteversion）、膝內翻（genu varum）、脛骨內轉（tibialmedial rotation）",
-    "股骨頭後轉角度過大（retroversion）、膝外翻（genu valgum）、脛骨內轉（tibial medialrotation）",
-    "股骨頭後轉角度過大（retroversion）、膝內翻（genu varum）、脛骨外轉（tibial lateralrotation）"
+    "股骨頭前轉角度過大（excessive anteversion）、膝外翻（genu valgum）、脛骨外轉（tibial lateral rotation）",
+    "股骨頭前轉角度過大（excessive anteversion）、膝內翻（genu varum）、脛骨內轉（tibial medial rotation）",
+    "股骨頭後轉角度過大（retroversion）、膝外翻（genu valgum）、脛骨內轉（tibial medial rotation）",
+    "股骨頭後轉角度過大（retroversion）、膝內翻（genu varum）、脛骨外轉（tibial lateral rotation）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：miserable malalignment syndrome 為股骨前傾角過大（excessive anteversion）、膝外翻（genu valgum）與脛骨外轉三者並存，會使髕骨受外側拉力增加，造成髕股關節極度不穩定與疼痛。\n❌ (B) 膝內翻、脛骨內轉：膝內翻為 O 型腿，方向相反，非此症候群。\n❌ (C) 股骨後傾、脛骨內轉：後傾與內轉不符合此症候群特徵。\n❌ (D) 股骨後傾、膝內翻、脛骨外轉：後傾與膝內翻組合不符。\n📚 出處：骨科物理治療學「髕股關節排列不良」；miserable malalignment 為前傾＋外翻＋外轉。"
@@ -864,7 +864,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt5'] = {
     "膝外側冰敷（cryotherapy）、股四頭肌伸展（stretch）、膝屈肌向心收縮訓練",
     "膝外側深層摩擦按摩（deep friction massage）、股二頭肌伸展（stretch）、股二頭肌離心收縮訓練",
     "膝外側超音波治療（ultrasound therapy）、髂脛束伸展（stretch）、膝伸肌向心收縮訓練",
-    "膝部肌群干擾波電療（interferential current electrotherapy）、闊筋膜張肌（tensor fascialata）伸展（stretch）、髖外展肌離心收縮訓練"
+    "膝部肌群干擾波電療（interferential current electrotherapy）、闊筋膜張肌（tensor fascia lata）伸展（stretch）、髖外展肌離心收縮訓練"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：膝外側疼痛、Ober's test 陰性表示非髂脛束緊繃所致；阻力性膝屈曲及外轉重現症狀則指向股二頭肌（膕旁肌外側）病灶。治療應以局部深層摩擦按摩、股二頭肌伸展及離心收縮訓練為主。\n❌ (A) 冰敷、股四頭肌伸展、膝屈肌向心訓練：方向不符，且未針對股二頭肌。\n❌ (C) 超音波、髂脛束伸展、膝伸肌向心訓練：Ober's 陰性即排除髂脛束緊繃，伸展髂脛束無益。\n❌ (D) 干擾波、闊筋膜張肌伸展、髖外展肌離心訓練：闊筋膜張肌／髂脛束也非此陰性個案的主因。\n📚 出處：骨科物理治療學「膝外側疼痛與股二頭肌傷害」；深層橫向摩擦按摩及離心訓練為肌腱病變常用療法。"

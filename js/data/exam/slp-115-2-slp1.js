@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "圖中所標示之喉內肌由 A 至 D，依序為下列何者？①甲杓肌（thyroarytenoid muscle） ②側環杓肌（lateral cricoarytenoid muscle） ③後環杓肌（posterior cricoarynoid muscle） ④杓間橫肌（transverse arytenoid muscle） ⑤杓間斜肌（oblique arytenoid muscle） ⑥環甲肌（cricothyroidmuscle）",
+   "q": "圖中所標示之喉內肌由 A 至 D，依序為下列何者？①甲杓肌（thyroarytenoid muscle） ②側環杓肌（lateral cricoarytenoid muscle） ③後環杓肌（posterior cricoarynoid muscle） ④杓間橫肌（transverse arytenoid muscle） ⑤杓間斜肌（oblique arytenoid muscle） ⑥環甲肌（cricothyroid muscle）",
    "o": [
     "④②⑤③",
     "①②⑥③",
@@ -317,10 +317,10 @@ window.APP_EXAM_PAPERS['slp-115-2-slp1'] = {
    "type": "single",
    "q": "關於會厭谿（valleculae）的位置，下列敘述何者正確？",
    "o": [
-    "覆蓋於舌會厭側韌帶（lateral glossoepiglottic ligament）與舌會厭正中韌帶（medianglossoepiglottic ligament）",
+    "覆蓋於舌會厭側韌帶（lateral glossoepiglottic ligament）與舌會厭正中韌帶（median glossoepiglottic ligament）",
     "位於甲狀舌骨正中韌帶（median thyrohyoid ligament）與舌骨會厭韌帶（hyoepiglottic ligament）",
     "覆蓋於環狀氣管韌帶（cricotracheal ligament）",
-    "位於甲狀舌骨側韌帶（lateral thyrohyoid ligament）與甲狀舌骨正中韌帶（median thyrohyoidligament）之間"
+    "位於甲狀舌骨側韌帶（lateral thyrohyoid ligament）與甲狀舌骨正中韌帶（median thyrohyoid ligament）之間"
    ],
    "a": 0
   },

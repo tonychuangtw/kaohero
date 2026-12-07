@@ -444,7 +444,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt1'] = {
    "q": "關於神經細胞膜上的接受器（receptor）蛋白特性的敘述，下列何者錯誤？",
    "o": [
     "接受器有專一性",
-    "促離子性接受器（ionotropic receptor）可經配體（ligand）與受體結合後，造成離子的運輸，引起目標細胞快速反應（fastresponse）",
+    "促離子性接受器（ionotropic receptor）可經配體（ligand）與受體結合後，造成離子的運輸，引起目標細胞快速反應（fast response）",
     "促代謝性受體（metabotropic receptor）須藉由G蛋白質去激活目標細胞的一連串生化反應或打開離子管道，產生細胞快速反應",
     "接受器長期暴露在它的專一結合物下，會導致接受器的去敏感現象（desensitization）"
    ],
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌肉與指間關節伸直有關？①蚓狀肌（lumbricals） ②腹側指間肌（palmar interossei） ③背側指間肌（dorsalinterossei） ④尺側伸腕肌（extensor carpi ulnaris）",
+   "q": "下列那些肌肉與指間關節伸直有關？①蚓狀肌（lumbricals） ②腹側指間肌（palmar interossei） ③背側指間肌（dorsal interossei） ④尺側伸腕肌（extensor carpi ulnaris）",
    "o": [
     "僅①②③",
     "僅①",

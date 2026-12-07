@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "為脊髓損傷病人進行活動分析（activity analysis）時，有關活動的表現範圍（performanceareas）中，何者不歸類於日常生活自理項目（ADL）？",
+   "q": "為脊髓損傷病人進行活動分析（activity analysis）時，有關活動的表現範圍（performance areas）中，何者不歸類於日常生活自理項目（ADL）？",
    "o": [
     "如廁衛生（toilet hygiene）",
     "穿衣（dressing）",
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "為脊髓損傷病人進行活動分析（activity analysis）時，有關活動的表現要素（performancecomponents）中，何者不屬於知覺處理（perceptual processing）之範圍？",
+   "q": "為脊髓損傷病人進行活動分析（activity analysis）時，有關活動的表現要素（performance components）中，何者不屬於知覺處理（perceptual processing）之範圍？",
    "o": [
     "物體辨識（stereognosis）",
     "肌動覺（kinesthesia）",
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "在動作學習（motor learning）中，當個案練習工作模擬組件（work simulator）例如Baltimoretherapeutic equipment時，符合下列那個選項？",
+   "q": "在動作學習（motor learning）中，當個案練習工作模擬組件（work simulator）例如Baltimore therapeutic equipment時，符合下列那個選項？",
    "o": [
     "distributed practice",
     "part practice",
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬the Model of Human Occupation（MOHO）參考架構的治療性推理（therapeuticreasoning）步驟？",
+   "q": "下列何者不屬the Model of Human Occupation（MOHO）參考架構的治療性推理（therapeutic reasoning）步驟？",
    "o": [
     "敘事推理之後採實務推理",
     "蒐集病患資訊",
@@ -986,7 +986,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "依據神經發展治療（neurodevelopmental treatment）理論，下列關於「關鍵點控制」（keypoints of control）之敘述，何者正確？",
+   "q": "依據神經發展治療（neurodevelopmental treatment）理論，下列關於「關鍵點控制」（key points of control）之敘述，何者正確？",
    "o": [
     "與穿戴副木有等同效果",
     "髖關節屬於近端關鍵點",

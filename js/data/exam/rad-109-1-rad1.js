@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "眼外肌（extrinsic eye muscles）中的那兩條肌肉，其起端（origin）皆不是位於總腱環（common tendinousring）？",
+   "q": "眼外肌（extrinsic eye muscles）中的那兩條肌肉，其起端（origin）皆不是位於總腱環（common tendinous ring）？",
    "o": [
     "上直肌（superior rectus）與下直肌（inferior rectus）",
     "上斜肌（superior oblique）與下斜肌（inferior oblique）",

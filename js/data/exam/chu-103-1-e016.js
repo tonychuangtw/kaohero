@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e016'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "保險經營必須運用大數法則（law of large numbers），此原則係說明危險與不確定性隨著暴露單位（exposureunits）的增加而：",
+   "q": "保險經營必須運用大數法則（law of large numbers），此原則係說明危險與不確定性隨著暴露單位（exposure units）的增加而：",
    "o": [
     "減少",
     "增加",

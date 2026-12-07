@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['nut-107-1-nut5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "學校輔導校園周遭商店販售高鈣食物，提升學生含鈣食物的可近性，此屬於社會生態模式（social ecologicalmodel）的那一種層次？",
+   "q": "學校輔導校園周遭商店販售高鈣食物，提升學生含鈣食物的可近性，此屬於社會生態模式（social ecological model）的那一種層次？",
    "o": [
     "個人層面",
     "人際層面",

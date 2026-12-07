@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya003'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "「個人可以用延宕、控制及組織的方式來處理自身情緒」，此陳述反映羅夏克墨漬測驗Exner'sComprehensive System中那一項決定因子的內涵？",
+   "q": "「個人可以用延宕、控制及組織的方式來處理自身情緒」，此陳述反映羅夏克墨漬測驗Exner's Comprehensive System中那一項決定因子的內涵？",
    "o": [
     "Animal Movement（FM）",
     "Form-Color（FC）",

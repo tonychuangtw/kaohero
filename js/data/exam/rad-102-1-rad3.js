@@ -619,7 +619,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "產生中子的方法是利用低能100－300 keV的氘（deuteron）去撞擊氚靶（tritiumtarget）， ，下列敘述何者錯誤？",
+   "q": "產生中子的方法是利用低能100－300 keV的氘（deuteron）去撞擊氚靶（tritium target）， ，下列敘述何者錯誤？",
    "o": [
     "中子獲得能量大於氦原子核",
     "兩個粒子所獲得能量幾乎是單一能量",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad3'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "在平行孔準直儀中，孔徑大小與長度如何改變，可以獲得最好的空間解析度（spatialresolution）？",
+   "q": "在平行孔準直儀中，孔徑大小與長度如何改變，可以獲得最好的空間解析度（spatial resolution）？",
    "o": [
     "長度加長，孔徑變寬",
     "長度減短，孔徑變寬",

@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp5'] = {
    "q": "心理學相關論點一直在口吃發生理論上占有重要的地位，有關此部分論點之敘述，下列何者錯誤？",
    "o": [
     "Sheehan（1958）認為當口吃者說話的慾望低於逃避說話的驅力時，口吃的發生機率較高",
-    "Bloodstein（1995）提出兒童因過度害怕或遲疑，在初期，會造成單純的口語重複，此為初級口吃（primarystuttering）",
+    "Bloodstein（1995）提出兒童因過度害怕或遲疑，在初期，會造成單純的口語重複，此為初級口吃（primary stuttering）",
     "Van Riper（1937）認為當預期要說困難的字詞時，個體會把肌肉和心理狀態設罝在口吃的情境中，此將導致口吃的發生",
     "Wischner（1952）指出因口吃而產生的預期性焦慮情緒，會在口吃發生後降低，此可能會對口吃行為產生增強效果"
    ],
@@ -634,7 +634,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp5'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Neilson 與 Andrews 根據流暢塑型法（fluency shaping therapy）提出密集流暢性訓練（intensive fluencytraining）。關於此方案的敘述，下列何者錯誤？",
+   "q": "Neilson 與 Andrews 根據流暢塑型法（fluency shaping therapy）提出密集流暢性訓練（intensive fluency training）。關於此方案的敘述，下列何者錯誤？",
    "o": [
     "訓練個案使用高度意識的順暢技巧來因應感覺—動作處理的缺失",
     "以每分鐘 100 個音節數起始，可流暢控制說話後再逐次增加音節數",
@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Guitar（2014）提及在進行學齡口吃兒童的試驗性治療時，下列何者是屬於流暢塑型法（fluency shapingtherapy）的治療技巧？",
+   "q": "Guitar（2014）提及在進行學齡口吃兒童的試驗性治療時，下列何者是屬於流暢塑型法（fluency shaping therapy）的治療技巧？",
    "o": [
     "語言治療師自己假裝口吃，請小朋友扮演小偵探，去找出治療師的口吃行為",
     "請小朋友假裝口吃，由語言治療師去找出他的口吃行為",

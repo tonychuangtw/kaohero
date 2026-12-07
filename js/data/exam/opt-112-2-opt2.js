@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['opt-112-2-opt2'] = {
    "o": [
     "近視眼的遠點 MR（far point）成像於視網膜前方",
     "遠視眼的遠點 MR 成像於視網膜後方",
-    "具有未矯正散光度數的眼睛，其第一焦線（first focal line）成像會恰好落在最小模糊圈（circle of leastconfusion）的後方",
+    "具有未矯正散光度數的眼睛，其第一焦線（first focal line）成像會恰好落在最小模糊圈（circle of least confusion）的後方",
     "未矯正眼之視力值會取決於模糊圈（blur circle）之大小或最小模糊圈之位置"
    ],
    "a": 2

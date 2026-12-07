@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['gao-114-1-g002'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Even with the restaurant’s the-customer-is-always-right policy, the waiter was still ＿＿＿ by the guests’ rudeattitudes and languages.",
+   "q": "Even with the restaurant’s the-customer-is-always-right policy, the waiter was still ＿＿＿ by the guests’ rude attitudes and languages.",
    "o": [
     "irritated",
     "furnished",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['gao-114-1-g002'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "A ＿＿＿ of 7.0 earthquake attacked the northern part of the country so harshly that it caused hundreds of peopleto lose their lives and properties.",
+   "q": "A ＿＿＿ of 7.0 earthquake attacked the northern part of the country so harshly that it caused hundreds of people to lose their lives and properties.",
    "o": [
     "magnitude",
     "maintenance",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['gao-114-1-g002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "International trade allows countries to expand their markets and access goods that may not have beenavailable ＿＿＿ .",
+   "q": "International trade allows countries to expand their markets and access goods that may not have been available ＿＿＿ .",
    "o": [
     "domestically",
     "analytically",

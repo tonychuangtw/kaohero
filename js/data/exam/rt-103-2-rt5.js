@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "一位 60 歲男性，體重 50 公斤，因急性呼吸窘迫症候群（acute respiratory distresssyndrome），予以氣管內管插管，並給予呼吸器支持；在加護病房之胸部 X 光顯示兩側下肺葉浸潤，呼吸器設定 FiO₂: 60%下，PaO₂ 為 90 mm Hg，吐氣末陽壓（PEEP）：12 cm H₂O，肺順應性（compliance）：35 mL/cm H₂O，根據 murray ARDS scoring system，病患是屬於：",
+   "q": "一位 60 歲男性，體重 50 公斤，因急性呼吸窘迫症候群（acute respiratory distress syndrome），予以氣管內管插管，並給予呼吸器支持；在加護病房之胸部 X 光顯示兩側下肺葉浸潤，呼吸器設定 FiO₂: 60%下，PaO₂ 為 90 mm Hg，吐氣末陽壓（PEEP）：12 cm H₂O，肺順應性（compliance）：35 mL/cm H₂O，根據 murray ARDS scoring system，病患是屬於：",
    "o": [
     "無肺損傷",
     "輕度肺損傷",
@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "有關急性呼吸窘迫症候群（acute respiratory distress syndrome）之低潮氣容積通氣（low tidalvolume ventilation）治療，對於呼吸器設定之潮氣容積，其建議為何？",
+   "q": "有關急性呼吸窘迫症候群（acute respiratory distress syndrome）之低潮氣容積通氣（low tidal volume ventilation）治療，對於呼吸器設定之潮氣容積，其建議為何？",
    "o": [
     "2 to 4 mL/kg predicted body weight",
     "4 to 8 mL/kg predicted body weight",
@@ -93,7 +93,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "o": [
     "過度充氣（overdistention）會破壞肺泡與微血管間的屏障（alveolar capillary barrier）",
     "發炎細胞與蛋白物質會進入肺泡造成肺浸潤（pulmonary infiltrates）",
-    "嗜中性血球（neutrophils）會釋放細胞激素（cytokines）造成肺浸潤（pulmonaryinfiltrates）",
+    "嗜中性血球（neutrophils）會釋放細胞激素（cytokines）造成肺浸潤（pulmonary infiltrates）",
     "細胞激素（cytokines）不會進入循環系統（systemic circulation）造成全身多器官的發炎性傷害（inflammatory injury）"
    ],
    "a": 3,
@@ -267,7 +267,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "一位55歲加護病房男性病患，某日突然發燒（38.5℃），伴隨嘔吐、嚴重之腹痛，移動身體時腹痛會加劇，於加護病房之生命跡象：心跳120下/分鐘，收縮血壓70 mm Hg，仔細理學檢查，發現有明顯腹部壓痛及彈回痛（rebound tenderness），診斷為腹內敗血症 （intra-abdominalsepsis），下列那些是最有可能之致病菌？①Pseudomonas aeruginosa ②Escherichia coli③Staphylococcus epidermidis ④Bacteroides fragilis",
+   "q": "一位55歲加護病房男性病患，某日突然發燒（38.5℃），伴隨嘔吐、嚴重之腹痛，移動身體時腹痛會加劇，於加護病房之生命跡象：心跳120下/分鐘，收縮血壓70 mm Hg，仔細理學檢查，發現有明顯腹部壓痛及彈回痛（rebound tenderness），診斷為腹內敗血症 （intra-abdominal sepsis），下列那些是最有可能之致病菌？①Pseudomonas aeruginosa ②Escherichia coli③Staphylococcus epidermidis ④Bacteroides fragilis",
    "o": [
     "①②③④",
     "僅①②③",
@@ -281,7 +281,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "目前對於嚴重敗血症和敗血性休克之治療，建議採取早期目標引導治療法（early goal-directedtherapy，EGDT），主要是於早期讓一些臨床指標控制在正常範圍，其所包括之臨床指標為何？",
+   "q": "目前對於嚴重敗血症和敗血性休克之治療，建議採取早期目標引導治療法（early goal-directed therapy，EGDT），主要是於早期讓一些臨床指標控制在正常範圍，其所包括之臨床指標為何？",
    "o": [
     "Pulmonary capillary wedge pressure + mean arterial pressure + urine output + SvO₂",
     "Central venous pressure + mean arterial pressure + cardiac output + SvO₂",
@@ -377,7 +377,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何種共病（comorbid diseases） 較易使 ARDS 的病人快速進展到 MODS （multiple organdysfunction syndrome）？①cardiac vascular disease ②lung cancer ③chronic kidneydisease ④ anemia ⑤ hypothyroidism",
+   "q": "下列何種共病（comorbid diseases） 較易使 ARDS 的病人快速進展到 MODS （multiple organ dysfunction syndrome）？①cardiac vascular disease ②lung cancer ③chronic kidney disease ④ anemia ⑤ hypothyroidism",
    "o": [
     "僅①②③",
     "僅①②③④",
@@ -390,7 +390,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "microvascular thrombosis in DIC 易造成 multiple organ dysfunction，下列有關 scoring systemfor disseminated intravascular coagulation之敘述，何者錯誤？",
+   "q": "microvascular thrombosis in DIC 易造成 multiple organ dysfunction，下列有關 scoring system for disseminated intravascular coagulation之敘述，何者錯誤？",
    "o": [
     "評分項目包含 platelet, D-dimer, fibrinogen, and prothrombin index",
     "大於五分以上代表是 DIC",
@@ -403,7 +403,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項治療不是用來增加多重器官衰竭症候群（MODS）病人的氧氣輸送（oxygendelivery）？",
+   "q": "下列那一項治療不是用來增加多重器官衰竭症候群（MODS）病人的氧氣輸送（oxygen delivery）？",
    "o": [
     "以紅血球濃縮液輸血（packed red blood cells transfusion）",
     "輸液療法（volume expansion by fluid infusion）",
@@ -431,7 +431,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "75 歲的王女士因兩肺肺炎併成人呼吸窘迫症候群，呼吸衰竭住進加護病房，下列敘述何者正確？①使用機械通氣，潮氣容積的目標是 6 mL/kg ②要測量 plateau pressure，plateaupressure 的 upper limit 要 ≦ 30 cm H₂O，而且要把胸壁的順應性考慮在內 ③要設定 PEEP來避免吐氣末肺泡的塌陷 ④病床床頭搖高 50～60 度來避免吸入風險及呼吸器相關肺炎（ventilator-associated pneumonia）",
+   "q": "75 歲的王女士因兩肺肺炎併成人呼吸窘迫症候群，呼吸衰竭住進加護病房，下列敘述何者正確？①使用機械通氣，潮氣容積的目標是 6 mL/kg ②要測量 plateau pressure，plateau pressure 的 upper limit 要 ≦ 30 cm H₂O，而且要把胸壁的順應性考慮在內 ③要設定 PEEP來避免吐氣末肺泡的塌陷 ④病床床頭搖高 50～60 度來避免吸入風險及呼吸器相關肺炎（ventilator-associated pneumonia）",
    "o": [
     "①②③",
     "①③④",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，對於此臨床狀況，如何處理是恰當？①可先使用非侵襲性正壓呼吸器（non-invasivepositive pressure ventilation）治療 ②此病患不適合使用PEEP ③可使用吸入氣管擴張劑④如果病患痰液多，建議氣管插管，使用機械呼吸器治療",
+   "q": "承上題，對於此臨床狀況，如何處理是恰當？①可先使用非侵襲性正壓呼吸器（non-invasive positive pressure ventilation）治療 ②此病患不適合使用PEEP ③可使用吸入氣管擴張劑④如果病患痰液多，建議氣管插管，使用機械呼吸器治療",
    "o": [
     "僅①②③",
     "僅①③④",

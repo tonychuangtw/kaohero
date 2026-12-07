@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "On the scene of fires, a fire captain is expected to make an evaluation of the fire to ＿＿＿ how the firefightersshould respond.",
+   "q": "On the scene of fires, a fire captain is expected to make an evaluation of the fire to ＿＿＿ how the firefighters should respond.",
    "o": [
     "appreciate",
     "determine",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Firefighters are often called to other emergencies that do not necessarily ＿＿＿ “fires,” such as medical calls,industrial accidents, and various types of rescues.",
+   "q": "Firefighters are often called to other emergencies that do not necessarily ＿＿＿ “fires,” such as medical calls, industrial accidents, and various types of rescues.",
    "o": [
     "consume",
     "ensure",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "In the US, a ＿＿＿ firefighter refers to a new firefighter undergoing training or one under the legal age to beconsidered a firefighter.",
+   "q": "In the US, a ＿＿＿ firefighter refers to a new firefighter undergoing training or one under the legal age to be considered a firefighter.",
    "o": [
     "cadet",
     "veteran",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "To avoid the pumps being shut down due to malfunction in the control system, they can only be switchedoff ＿＿＿ by a firefighter.",
+   "q": "To avoid the pumps being shut down due to malfunction in the control system, they can only be switched off ＿＿＿ by a firefighter.",
    "o": [
     "momentarily",
     "severely",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "It was reported that a firefighter in Taoyuan was so ＿＿＿ helping a pregnant woman in labor that he did noteven recognize that the woman was his wife.",
+   "q": "It was reported that a firefighter in Taoyuan was so ＿＿＿ helping a pregnant woman in labor that he did not even recognize that the woman was his wife.",
    "o": [
     "famous for",
     "suspicious of",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "In a major earthquake, collapsed structures may contain voids in which ＿＿＿ persons can survive forcomparatively long periods of time.",
+   "q": "In a major earthquake, collapsed structures may contain voids in which ＿＿＿ persons can survive for comparatively long periods of time.",
    "o": [
     "disabled",
     "displaced",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b014'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "At least 5,000 people have died in the quake and that number is expected to double as rescuers continueto ＿＿＿ through the rubble.",
+   "q": "At least 5,000 people have died in the quake and that number is expected to double as rescuers continue to ＿＿＿ through the rubble.",
    "o": [
     "sift",
     "seep",

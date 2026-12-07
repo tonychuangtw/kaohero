@@ -102,7 +102,7 @@ window.APP_EXAM_PAPERS['aud-113-2-aud4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "助聽器的濾波器架構（filter structures）有不同的設計型態，其中序列－平行架構（serial-parallelstructures）設計最能有效避免下列何種問題？",
+   "q": "助聽器的濾波器架構（filter structures）有不同的設計型態，其中序列－平行架構（serial-parallel structures）設計最能有效避免下列何種問題？",
    "o": [
     "不平順的增益頻率反應曲線",
     "有限的頻率反應選擇",
@@ -367,7 +367,7 @@ window.APP_EXAM_PAPERS['aud-113-2-aud4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "關於真耳－耦合器差值（real-ear-to-coupler difference, RECD）與真耳撥換差值（real-ear-to-dial difference,REDD）之間的相互關係，下列何者錯誤？",
+   "q": "關於真耳－耦合器差值（real-ear-to-coupler difference, RECD）與真耳撥換差值（real-ear-to-dial difference, REDD）之間的相互關係，下列何者錯誤？",
    "o": [
     "RECD＝REDD＋參考等閾聲壓值（reference equivalent threshold SPL, RETSPL）",
     "REDD＝耦合器聲壓值（Coupler SPL）－聽檢儀刻度音量（Dial HL）",

@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "當呼吸環境空氣的溫度（temperature）為22℃、相對濕度（relative humidity）為50%及絕對濕度（absolutehumidity）為10 mg/L，下列有關呼吸道潮濕化的敘述，何者錯誤？",
+   "q": "當呼吸環境空氣的溫度（temperature）為22℃、相對濕度（relative humidity）為50%及絕對濕度（absolute humidity）為10 mg/L，下列有關呼吸道潮濕化的敘述，何者錯誤？",
    "o": [
     "在上呼吸道會增加20 mg/L的水蒸氣（water vapor）",
     "在下呼吸道會增加13.9 mg/L的水蒸氣（water vapor）",
@@ -925,7 +925,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "肺部擴張治療的儀器中，何者也是呼吸器？①肺內叩擊通氣（intrapulmonary percussive ventilation）②Hayek振盪器（oscillator） ③咳痰機（mechanical insufflation-exsufflation） ④拍痰背心（the VestAirway Clearance System）",
+   "q": "肺部擴張治療的儀器中，何者也是呼吸器？①肺內叩擊通氣（intrapulmonary percussive ventilation）②Hayek振盪器（oscillator） ③咳痰機（mechanical insufflation-exsufflation） ④拍痰背心（the Vest Airway Clearance System）",
    "o": [
     "僅①③",
     "僅①②③",

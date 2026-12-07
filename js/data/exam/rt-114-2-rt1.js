@@ -591,7 +591,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "一位病人潮氣容積（tidal volume）345 mL，呼吸次數每分鐘12下，解剖性無效腔（anatomicdead space）為145 mL，且肺泡無效腔（alveolar dead space）為20 mL，此病人的肺泡通氣量（alveolar ventilation）為多少mL/min？",
+   "q": "一位病人潮氣容積（tidal volume）345 mL，呼吸次數每分鐘12下，解剖性無效腔（anatomic dead space）為145 mL，且肺泡無效腔（alveolar dead space）為20 mL，此病人的肺泡通氣量（alveolar ventilation）為多少mL/min？",
    "o": [
     "2400",
     "2160",
@@ -730,7 +730,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "引起肋膜積液（pleural effusion）的可能原因，下列何者正確？ ①淋巴回流受阻（blockage oflymphatic drainage） ②肺微血管壓力（pulmonary capillary pressure）升高 ③血漿膠體滲透壓（plasma colloid osmotic pressure）過高 ④肋膜腔表面微血管通透性增加 ⑤肺微血管通透性（pulmonary capillary permeability）增加",
+   "q": "引起肋膜積液（pleural effusion）的可能原因，下列何者正確？ ①淋巴回流受阻（blockage of lymphatic drainage） ②肺微血管壓力（pulmonary capillary pressure）升高 ③血漿膠體滲透壓（plasma colloid osmotic pressure）過高 ④肋膜腔表面微血管通透性增加 ⑤肺微血管通透性（pulmonary capillary permeability）增加",
    "o": [
     "①②④",
     "②③⑤",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列治療肺結核之第一線用藥中，何者須併用pyridoxine來預防產生周邊神經炎（peripheralneuritis）？",
+   "q": "下列治療肺結核之第一線用藥中，何者須併用pyridoxine來預防產生周邊神經炎（peripheral neuritis）？",
    "o": [
     "rifampin",
     "ethambutol",

@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Boston Marathon bomber Dzhokhar Tsarnaev was ＿＿＿ to death penalty for killing three and injuring 264people. However, he wouldn’t be executed anytime soon.",
+   "q": "Boston Marathon bomber Dzhokhar Tsarnaev was ＿＿＿ to death penalty for killing three and injuring 264 people. However, he wouldn’t be executed anytime soon.",
    "o": [
     "judged",
     "prisoned",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c008'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "The police must convince the judge that a crime has been committed in order to obtain a ＿＿＿ to search thesuspect’s house or arrest the suspect.",
+   "q": "The police must convince the judge that a crime has been committed in order to obtain a ＿＿＿ to search the suspect’s house or arrest the suspect.",
    "o": [
     "wiretap",
     "witness",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "The talented young chess player ＿＿＿ laid himself open to attack, made himself look vulnerable and thencheckmated his opponent when least expected.",
+   "q": "The talented young chess player ＿＿＿ laid himself open to attack, made himself look vulnerable and then checkmated his opponent when least expected.",
    "o": [
     "deficiently",
     "deliberately",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c008'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Having been ＿＿＿ for more than ten hours and asked the same questions repeatedly, the suspect finallyconfessed that he murdered the two people.",
+   "q": "Having been ＿＿＿ for more than ten hours and asked the same questions repeatedly, the suspect finally confessed that he murdered the two people.",
    "o": [
     "arrogated",
     "convicted",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c008'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Non-profit organizations that advocate for the rights of children, primarily in the ＿＿＿ justice and childwelfare systems, are commonly found in Western countries.",
+   "q": "Non-profit organizations that advocate for the rights of children, primarily in the ＿＿＿ justice and child welfare systems, are commonly found in Western countries.",
    "o": [
     "juvenile",
     "immature",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c008'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "You have the right to ＿＿＿ silent. If you do say anything, what you say can be used against you in a court oflaw.",
+   "q": "You have the right to ＿＿＿ silent. If you do say anything, what you say can be used against you in a court of law.",
    "o": [
     "stand",
     "say",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Peter spent 20 years in and out of the drug rehabilitation centers only to find himself relapsing intodrug ＿＿＿ over and over again.",
+   "q": "Peter spent 20 years in and out of the drug rehabilitation centers only to find himself relapsing into drug ＿＿＿ over and over again.",
    "o": [
     "addition",
     "addiction",

@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "The building had recently been inspected, but it seemed that the ＿＿＿ system was not working when the firebroke out.",
+   "q": "The building had recently been inspected, but it seemed that the ＿＿＿ system was not working when the fire broke out.",
    "o": [
     "immune",
     "circulatory",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Paramedics are always first at the scene to ＿＿＿ life-saving procedures, such as to supply splints to limbs, todress wounds, and to set up drips.",
+   "q": "Paramedics are always first at the scene to ＿＿＿ life-saving procedures, such as to supply splints to limbs, to dress wounds, and to set up drips.",
    "o": [
     "administer",
     "attach",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Defining the fire ＿＿＿ in a tunnel generally involves a high level of uncertainty due to variation in fuel,ventilation, and tunnel geometry.",
+   "q": "Defining the fire ＿＿＿ in a tunnel generally involves a high level of uncertainty due to variation in fuel, ventilation, and tunnel geometry.",
    "o": [
     "anticipation",
     "decision",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Most fire service staff will be familiar with the type of ＿＿＿ used for monitoring premises for security purposes,either in shops, car parks, or remote fire stations.",
+   "q": "Most fire service staff will be familiar with the type of ＿＿＿ used for monitoring premises for security purposes, either in shops, car parks, or remote fire stations.",
    "o": [
     "VPN",
     "LAN",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "By keeping doors and windows closed, it is possible for a fire to become ＿＿＿ of oxygen and self-extinguish asa result, if the enclosure in which fire occurs is relatively small.",
+   "q": "By keeping doors and windows closed, it is possible for a fire to become ＿＿＿ of oxygen and self-extinguish as a result, if the enclosure in which fire occurs is relatively small.",
    "o": [
     "away",
     "gone",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Almost every ＿＿＿ training program would involve the drill to find the lost, injured or trapped firefighter, workthrough the problem, and remove the firefighter from harm.",
+   "q": "Almost every ＿＿＿ training program would involve the drill to find the lost, injured or trapped firefighter, work through the problem, and remove the firefighter from harm.",
    "o": [
     "infernal",
     "mayday",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "The firefighter at the ＿＿＿ should be able to communicate by radio with the pump operator to provide feedbackabout water flow.",
+   "q": "The firefighter at the ＿＿＿ should be able to communicate by radio with the pump operator to provide feedback about water flow.",
    "o": [
     "apparatus",
     "hatchet",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A defibrillator is a device that releases a brief but powerful electric charge to restore normal heart rhythm aftercardiac ＿＿＿ .",
+   "q": "A defibrillator is a device that releases a brief but powerful electric charge to restore normal heart rhythm after cardiac ＿＿＿ .",
    "o": [
     "arrest",
     "blockade",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "If part of a fire-resisting enclosure, required by the regulations at the time of construction, were illegally removedby an occupier as part of an ＿＿＿ , he or she would be guilty of an offence.",
+   "q": "If part of a fire-resisting enclosure, required by the regulations at the time of construction, were illegally removed by an occupier as part of an ＿＿＿ , he or she would be guilty of an offence.",
    "o": [
     "undertaking",
     "exception",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mid-112-2-mid3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "病人會自動睜眼；人、地定向感清楚，但時間混淆，能遵照指示做出正確的動作，其Glasgow ComaScale（GCS）昏迷量表評估結果，下列何者正確？",
+   "q": "病人會自動睜眼；人、地定向感清楚，但時間混淆，能遵照指示做出正確的動作，其Glasgow Coma Scale（GCS）昏迷量表評估結果，下列何者正確？",
    "o": [
     "E3V4M5",
     "E3V5M5",

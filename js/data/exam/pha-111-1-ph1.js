@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物在體內受到乙醯轉移酶（N-acetyltransferase）代謝後，會產生類紅斑性狼瘡（lupus erythematoidsyndrome）之副作用？",
+   "q": "下列何種藥物在體內受到乙醯轉移酶（N-acetyltransferase）代謝後，會產生類紅斑性狼瘡（lupus erythematoid syndrome）之副作用？",
    "o": [
     "amantadine",
     "benzocaine",
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "皮下注射 mipomersen 能降低血中 LDL 及 lipoprotein（a），用於治療同合子家族性高膽固醇血症（homozygousfamilial hypercholesterolemia），其作用機制為何？",
+   "q": "皮下注射 mipomersen 能降低血中 LDL 及 lipoprotein（a），用於治療同合子家族性高膽固醇血症（homozygous familial hypercholesterolemia），其作用機制為何？",
    "o": [
     "Apo-E 20-mer antisense oligonucleotide",
     "antisense oligonucleotide target to cholesteryl ester transfer protein",

@@ -169,7 +169,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列化學小分子結構已經使用於監測阿爾茨海默氏症（Alzheimer’s）患者澱粉樣斑塊（amyloidplaques）的發展（J. Med. Chem. 2011, 949）。那個序列按照氮（nitrogen）的 pKb 值，增加的順序是正確排列？",
+   "q": "下列化學小分子結構已經使用於監測阿爾茨海默氏症（Alzheimer’s）患者澱粉樣斑塊（amyloid plaques）的發展（J. Med. Chem. 2011, 949）。那個序列按照氮（nitrogen）的 pKb 值，增加的順序是正確排列？",
    "o": [
     "2<3<1",
     "3<2<1",

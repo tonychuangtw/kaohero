@@ -459,7 +459,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "五十肩患者主訴之一為無法拿取置於後褲袋內之皮夾，欲增加肩關節活動度使能達到此功能，其肩關節鬆動方向為：①後滑（posterior glide） ②上滑（superior glide） ③外拉（lateraltraction） ④下滑（inferior glide）",
+   "q": "五十肩患者主訴之一為無法拿取置於後褲袋內之皮夾，欲增加肩關節活動度使能達到此功能，其肩關節鬆動方向為：①後滑（posterior glide） ②上滑（superior glide） ③外拉（lateral traction） ④下滑（inferior glide）",
    "o": [
     "①③",
     "②④",
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt5'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "有關膝後十字韌帶損傷（posterior cruciate ligament injury）患者，其初期承重（weightbearing）限制之敘述，下列何者正確？",
+   "q": "有關膝後十字韌帶損傷（posterior cruciate ligament injury）患者，其初期承重（weight bearing）限制之敘述，下列何者正確？",
    "o": [
     "未接受手術治療之輕度損傷患者，承重時不需要穿戴膝關節護具（knee brace）",
     "未接受手術治療之輕度損傷患者，承重時需要穿戴膝關節護具（knee brace），活動範圍限制在膝屈曲0°-30°",
@@ -851,7 +851,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "膝膕肌（popliteus）最主要可以限制下列那些方向的股骨對脛骨動作（femur-on-tibiamovement）？",
+   "q": "膝膕肌（popliteus）最主要可以限制下列那些方向的股骨對脛骨動作（femur-on-tibia movement）？",
    "o": [
     "後移、外轉",
     "前移、外轉",

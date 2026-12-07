@@ -115,7 +115,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "當族群內某疾病之盛行率上升時，則predictive value of a positive test（PVPT）和predictive value of a negativetest（PVNT）將呈現何種變化？",
+   "q": "當族群內某疾病之盛行率上升時，則predictive value of a positive test（PVPT）和predictive value of a negative test（PVNT）將呈現何種變化？",
    "o": [
     "PVPT上升",
     "PVPT下降",
@@ -424,7 +424,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "血小板數正常，ACT、APTT及OSPT延長，TT、纖維素原及FDP正常，最有可能為何種疾病？（activatedclotting time, ACT; activated partial thromboplastin time, APTT; one-stage prothrombin time, OSPT; thrombin time,TT）",
+   "q": "血小板數正常，ACT、APTT及OSPT延長，TT、纖維素原及FDP正常，最有可能為何種疾病？（activated clotting time, ACT; activated partial thromboplastin time, APTT; one-stage prothrombin time, OSPT; thrombin time, TT）",
    "o": [
     "艾利希體病早期",
     "膽汁不足引起之脂肪吸收障礙",
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "血管內皮細胞會分泌下列那些物質，抑制止血作用？①fibronectin ②prostacyclin ③tissue plasminogenactivator ④antithrombin III",
+   "q": "血管內皮細胞會分泌下列那些物質，抑制止血作用？①fibronectin ②prostacyclin ③tissue plasminogen activator ④antithrombin III",
    "o": [
     "①②③",
     "①②④",

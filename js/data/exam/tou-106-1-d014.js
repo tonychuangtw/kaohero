@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Khi đến Đài Nam, ngoài những trung tâm thương mại lớn tha hồ mua sắm, quý khách còn có thể đắm mìnhtrong những câu chuyện lịch sử bi tráng tại những di tích lịch sử ở đây.Câu này có nghĩa là:",
+   "q": "Khi đến Đài Nam, ngoài những trung tâm thương mại lớn tha hồ mua sắm, quý khách còn có thể đắm mình trong những câu chuyện lịch sử bi tráng tại những di tích lịch sử ở đây. Câu này có nghĩa là:",
    "o": [
     "Đài Nam không có nhiều di tích lịch sử.",
     "Đài Nam là một thành phố có giàu tính nhân văn.",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Nếu bạn muốn mua vé tàu cao tốc hay tàu thường, ngoài các ga tàu thì bạn còn có thể mua ở cáchoặc mua qua mạng.",
+   "q": "Nếu bạn muốn mua vé tàu cao tốc hay tàu thường, ngoài các ga tàu thì bạn còn có thể mua ở các hoặc mua qua mạng.",
    "o": [
     "ngân hàng",
     "trạm đổ xăng",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Không giống như ở Việt Nam, tại Đài Loan, ngoài Tết Nguyên Đán thì tết Thanh Minh, tết Đoan Ngọ và tếtTrung Thu cũng đều là ngày nghỉ lễ. Câu này có nghĩa là:",
+   "q": "Không giống như ở Việt Nam, tại Đài Loan, ngoài Tết Nguyên Đán thì tết Thanh Minh, tết Đoan Ngọ và tết Trung Thu cũng đều là ngày nghỉ lễ. Câu này có nghĩa là:",
    "o": [
     "Tết Nguyên Đán ở Đài Loan không phải là ngày nghỉ lễ.",
     "Ở Việt Nam chỉ được nghỉ lễ vào Tết Nguyên Đán.",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Hướng dẫn viên đưa các bạn đi ＿＿＿ thì các bạn đi ＿＿＿ . Nếu không chúng tôi sẽ không chịu tráchnhiệm khi các bạn bị lạc đường.",
+   "q": "Hướng dẫn viên đưa các bạn đi ＿＿＿ thì các bạn đi ＿＿＿ . Nếu không chúng tôi sẽ không chịu trách nhiệm khi các bạn bị lạc đường.",
    "o": [
     "nếu .......... thì",
     "nào .......... nấy",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Vì ảnh hưởng của bão, chuyến bay VN587 từ Cao Hùng tới Hà Nội sẽ bị hoãn tới 10 giờ sáng ngàymai ＿＿＿ bay.",
+   "q": "Vì ảnh hưởng của bão, chuyến bay VN587 từ Cao Hùng tới Hà Nội sẽ bị hoãn tới 10 giờ sáng ngày mai ＿＿＿ bay.",
    "o": [
     "vừa",
     "mới",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Từ ngày 1 tháng 9 năm 2016, công dân thuộc các nước ＿＿＿ , nếu có visa Mỹ, Canada, Nhật, Schengen,Australia, New Zealand và Hàn Quốc còn hạn hoặc hết hạn cách ngày nhập cảnh không quá 10 năm, sẽđược xem xét miễn visa Đài Loan trong 30 ngày.",
+   "q": "Từ ngày 1 tháng 9 năm 2016, công dân thuộc các nước ＿＿＿ , nếu có visa Mỹ, Canada, Nhật, Schengen, Australia, New Zealand và Hàn Quốc còn hạn hoặc hết hạn cách ngày nhập cảnh không quá 10 năm, sẽ được xem xét miễn visa Đài Loan trong 30 ngày.",
    "o": [
     "Việt Nam, Lào, Campuchia, Myanmar, Iran, Philippines, Thái Lan và Ấn Độ",
     "Việt Nam, Lào, Campuchia, Mongolia, Indonesia, Philippines, Thái Lan và Ấn Độ",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Trường Đại học Thành Công ＿＿＿ là một trường đại học trọng điểm của khu vực phía Nam ĐàiLoan ＿＿＿ là một di tích lịch sử cấp quốc gia.",
+   "q": "Trường Đại học Thành Công ＿＿＿ là một trường đại học trọng điểm của khu vực phía Nam Đài Loan ＿＿＿ là một di tích lịch sử cấp quốc gia.",
    "o": [
     "không phải .......... chỉ",
     "không chỉ .......... mà còn",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Nếu khách du lịch Việt Nam bị thất lạc hộ chiếu trong khi đi du lịch tại Đài Loan thì họ có thể yêucầu ＿＿＿ cấp hộ chiếu tạm thời để xuất cảnh.",
+   "q": "Nếu khách du lịch Việt Nam bị thất lạc hộ chiếu trong khi đi du lịch tại Đài Loan thì họ có thể yêu cầu ＿＿＿ cấp hộ chiếu tạm thời để xuất cảnh.",
    "o": [
     "Văn phòng Kinh tế Văn hóa Việt Nam tại Đài Bắc",
     "Bộ Ngoại giao Đài Loan",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan hiện cấm hút thuốc lá tại các khu vực công cộng trong nhà thuộc các nơi như viện bảo tàng, thưviện, bệnh viện, trường học v.v. Nếu khách du lịch bị phát hiện hút thuốc tại phòng trưng bày hiện vật củaCố Cung, họ sẽ bị phạt tiền cao nhất là:",
+   "q": "Đài Loan hiện cấm hút thuốc lá tại các khu vực công cộng trong nhà thuộc các nơi như viện bảo tàng, thưviện, bệnh viện, trường học v.v. Nếu khách du lịch bị phát hiện hút thuốc tại phòng trưng bày hiện vật của Cố Cung, họ sẽ bị phạt tiền cao nhất là:",
    "o": [
     "3,000NT",
     "10,000NT",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Cao Hùng và Đài Bắc đều là hai thành phố lớn, nhưng ＿＿＿ Cao Hùng thì Đài Bắc rộng hơn và nhộnnhịp hơn.",
+   "q": "Cao Hùng và Đài Bắc đều là hai thành phố lớn, nhưng ＿＿＿ Cao Hùng thì Đài Bắc rộng hơn và nhộn nhịp hơn.",
    "o": [
     "so với",
     "so sánh",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Hội chợ thuỷ sản lớn nhất Đông Nam Á tổ chức ở Cao Hùng sẽ ＿＿＿ khai mạc vào lúc 9 giờ sáng ngàymai.",
+   "q": "Hội chợ thuỷ sản lớn nhất Đông Nam Á tổ chức ở Cao Hùng sẽ ＿＿＿ khai mạc vào lúc 9 giờ sáng ngày mai.",
    "o": [
     "xảy ra",
     "xuất hiện",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan không chỉ có cảnh núi non mà còn ＿＿＿ không thua kém gì Phú Quốc hay Nha Trang của ViệtNam.",
+   "q": "Đài Loan không chỉ có cảnh núi non mà còn ＿＿＿ không thua kém gì Phú Quốc hay Nha Trang của Việt Nam.",
    "o": [
     "siêu thị rất sầm uất và phong phú",
     "khu phố cổ ở đây yên tĩnh",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方：Khi mua hàng bạn nên trả giá bằng cách bấm máy tính, có sẵn tại các quầy, tuy nhiên người bán thường chỉbớt từ 10% – 20%, họ vui vẻ thì ra không có sự khó chịu khi bạn không chọn mua hàng.",
+   "q": "在以下句子尋找錯誤的地方：Khi mua hàng bạn nên trả giá bằng cách bấm máy tính, có sẵn tại các quầy, tuy nhiên người bán thường chỉ bớt từ 10% – 20%, họ vui vẻ thì ra không có sự khó chịu khi bạn không chọn mua hàng.",
    "o": [
     "khi",
     "bằng cách",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方：Ở Đài Loan, wifi có ở tất cả ga MRT, ngay cả 7-eleven cũng có cả nhưng cài mật khẩu, bạn phải có simcard Đài Loan mới đăng nhập sử dụng được.",
+   "q": "在以下句子尋找錯誤的地方：Ở Đài Loan, wifi có ở tất cả ga MRT, ngay cả 7-eleven cũng có cả nhưng cài mật khẩu, bạn phải có sim card Đài Loan mới đăng nhập sử dụng được.",
    "o": [
     "tất cả",
     "ngay cả",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方：Đài Nam là thành phố lâu đời nhất của Đài Loan, nếp sống thanh bình, giản dị của người dân nơi đây thíchhợp cho những đoàn khách nghỉ dưỡng và những người đam mê khám phá văn hoá truyền thống cổtrang của Đài Loan.",
+   "q": "在以下句子尋找錯誤的地方：Đài Nam là thành phố lâu đời nhất của Đài Loan, nếp sống thanh bình, giản dị của người dân nơi đây thích hợp cho những đoàn khách nghỉ dưỡng và những người đam mê khám phá văn hoá truyền thống cổ trang của Đài Loan.",
    "o": [
     "thành phố lâu đời",
     "nếp sống thanh bình, giản dị",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方：Alishan từ lâu đã là một trong những điểm tham quan tạo khá nhiều ấn tượng khó quên với du khách cơ hộiđến tham quan, với phong cảnh núi non hùng vĩ và khí hậu dịu mát trong lành, Alishan thực sự là một nơinghỉ dưỡng lý tưởng dành cho những ai muốn tìm về với thiên nhiên, tạm xa lánh nhịp sống hối hả thườngnhật.",
+   "q": "在以下句子尋找錯誤的地方：Alishan từ lâu đã là một trong những điểm tham quan tạo khá nhiều ấn tượng khó quên với du khách cơ hội đến tham quan, với phong cảnh núi non hùng vĩ và khí hậu dịu mát trong lành, Alishan thực sự là một nơi nghỉ dưỡng lý tưởng dành cho những ai muốn tìm về với thiên nhiên, tạm xa lánh nhịp sống hối hả thường nhật.",
    "o": [
     "một trong những",
     "cơ hội",
@@ -1028,7 +1028,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Công dân thuộc 8 nước gồm Việt Nam, Lào, Campuchia, Myanmar, Indonesia, Philippines, Thái Lan và ẤnĐộ ngoài việc có visa Mỹ, Canada, Nhật, Schengen, Australia, New Zealand và Hàn Quốc còn hạn hoặc hếthạn cách ngày nhập cảnh không quá 10 năm, việc xem xét miễn visa Đài Loan còn cần có điềukiện ＿＿＿ .",
+   "q": "Công dân thuộc 8 nước gồm Việt Nam, Lào, Campuchia, Myanmar, Indonesia, Philippines, Thái Lan và Ấn Độ ngoài việc có visa Mỹ, Canada, Nhật, Schengen, Australia, New Zealand và Hàn Quốc còn hạn hoặc hết hạn cách ngày nhập cảnh không quá 10 năm, việc xem xét miễn visa Đài Loan còn cần có điều kiện ＿＿＿ .",
    "o": [
     "hộ chiếu còn hạn dưới 3 tháng, có vé máy bay khứ hồi và là người chưa từng đi lao động Đài Loan",
     "hộ chiếu còn hạn dưới 6 tháng, có vé máy bay khứ hồi và đã từng đi lao động Đài Loan",
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "“Khắp Đài Loan, từ Bắc chí Nam, từ Đông sang Tây đâu đâu cũng có những suối nước nóng.” Câu này cónghĩa là:",
+   "q": "“Khắp Đài Loan, từ Bắc chí Nam, từ Đông sang Tây đâu đâu cũng có những suối nước nóng.” Câu này có nghĩa là:",
    "o": [
     "Đài Loan không có suối nước nóng.",
     "Miền Trung Đài Loan không có suối nước nóng.",

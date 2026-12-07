@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "根據DSM-5（精神疾病診斷準則手冊第五版），下列何診斷不屬於焦慮症（anxietydisorders）分項？",
+   "q": "根據DSM-5（精神疾病診斷準則手冊第五版），下列何診斷不屬於焦慮症（anxiety disorders）分項？",
    "o": [
     "選擇性不語症（selective mutism）",
     "特定畏懼症（specific phobia）",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "有關Csikszentmihalyi提出的有意義的生活目標包含下列何者？①理想中的目標（idealisticgoal） ②概念性的目標（ideational goal） ③感受型的目標（sensate goal）",
+   "q": "有關Csikszentmihalyi提出的有意義的生活目標包含下列何者？①理想中的目標（idealistic goal） ②概念性的目標（ideational goal） ③感受型的目標（sensate goal）",
    "o": [
     "僅②③",
     "僅①③",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "有關班杜拉（Bandura）的社會學習理論中對於增強物的敘述，下列何者正確？①外在增強物（external reinforcers）包含食物、金錢、與處罰 ②替代增強物（vicariousreinforcers）包含個人對於成功或失敗的想像和界定的價值 ③初級增強物（initialreinforcers）是指個人的成就感和勝任感",
+   "q": "有關班杜拉（Bandura）的社會學習理論中對於增強物的敘述，下列何者正確？①外在增強物（external reinforcers）包含食物、金錢、與處罰 ②替代增強物（vicarious reinforcers）包含個人對於成功或失敗的想像和界定的價值 ③初級增強物（initial reinforcers）是指個人的成就感和勝任感",
    "o": [
     "僅①②",
     "僅②③",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "針對情感性精神病（mood disorders）患者其疾病病程處於嚴重鬱期或躁期（severedepression or hypermania）時，有關職能治療介入情形，下列描述何者錯誤？",
+   "q": "針對情感性精神病（mood disorders）患者其疾病病程處於嚴重鬱期或躁期（severe depression or hypermania）時，有關職能治療介入情形，下列描述何者錯誤？",
    "o": [
     "職能治療師設計的治療活動須具體實際，且活動內容以簡單、容易成功為主",
     "治療環境宜佈置各類活動成品或多種衛教海報等，以提供病人豐富的疾病衛教資訊及生活環境訊息",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "心理社會之會所模式（psychosocial clubhouse）服務的對象（International Center forClubhouse Development, 2008）為下列何者？",
+   "q": "心理社會之會所模式（psychosocial clubhouse）服務的對象（International Center for Clubhouse Development, 2008）為下列何者？",
    "o": [
     "現有或曾有精神疾病者",
     "所有人，無任何限制",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "與邊緣人（people on the margins）合作時，會以社區導向的復健方法（community-basedrehabilitation, CBR）進行，下列關於CBR的描述何者正確？",
+   "q": "與邊緣人（people on the margins）合作時，會以社區導向的復健方法（community-based rehabilitation, CBR）進行，下列關於CBR的描述何者正確？",
    "o": [
     "屬於短暫、密集的訓練",
     "處理貧困社區問題的方法",

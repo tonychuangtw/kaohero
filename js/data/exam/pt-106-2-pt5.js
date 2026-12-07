@@ -21,10 +21,10 @@ window.APP_EXAM_PAPERS['pt-106-2-pt5'] = {
    "type": "single",
    "q": "有關頸椎相關解剖位置由前至後之排列，下列敘述何者正確？",
    "o": [
-    "前枕骨寰椎膜（anterior atlanto-occipital membrane）－後枕骨寰椎膜（posterior atlanto-occipitalmembrane）－覆膜（tectorial membrane）",
+    "前枕骨寰椎膜（anterior atlanto-occipital membrane）－後枕骨寰椎膜（posterior atlanto-occipital membrane）－覆膜（tectorial membrane）",
     "前枕骨寰椎膜（anterior atlanto-occipital membrane）－覆膜（tectorial membrane）－後枕骨寰椎膜（posterior atlanto-occipital membrane）",
     "橫韌帶（transverse ligament）－前枕骨寰椎膜（anterior atlanto-occipital membrane）－後枕骨寰椎膜（posterior atlanto-occipital membrane）",
-    "前枕骨寰椎膜（anterior atlanto-occipital membrane）－後枕骨寰椎膜（posterior atlanto-occipitalmembrane）－橫韌帶（transverse ligament）"
+    "前枕骨寰椎膜（anterior atlanto-occipital membrane）－後枕骨寰椎膜（posterior atlanto-occipital membrane）－橫韌帶（transverse ligament）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：樞椎（C2）以上由前至後的排列為前枕骨寰椎膜、樞椎齒突、覆膜、後枕骨寰椎膜，故覆膜位於前、後枕骨寰椎膜之間，此即為正確順序。\n❌ (A) 將前、後枕骨寰椎膜併列即錯，覆膜須夾在兩者之間。\n❌ (C) 橫韌帶位於齒突後方、覆膜之前，並非在最前面。\n❌ (D) 橫韌帶屬寰樞關節構造，不會排在後枕骨寰椎膜之後。\n📚 出處：Neumann《Kinesiology of the Musculoskeletal System》頸椎關節解剖；Netter 解剖學圖譜寰樞區韌帶排列。"
@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "採用肌肉能量技術（muscle energy technique）治療髂骨後旋轉失能（iliac posterior rotationdysfunction），常利用下列那一肌肉收縮？",
+   "q": "採用肌肉能量技術（muscle energy technique）治療髂骨後旋轉失能（iliac posterior rotation dysfunction），常利用下列那一肌肉收縮？",
    "o": [
     "梨狀肌（piriformis）",
     "股直肌（rectus femoris）",
@@ -724,7 +724,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "梨狀肌等髖外轉短肌群緊繃，容易伴隨下列那些問題？①平背姿勢 ②搖擺背姿勢（sway back posture）③坐骨神經夾擠 ④閉孔神經（obturator nerve）夾擠 ⑤股骨髖臼夾擠症候群（femoroacetabularimpingement syndrome） ⑥股骨前滑症候群（femoral anterior glide syndrome）",
+   "q": "梨狀肌等髖外轉短肌群緊繃，容易伴隨下列那些問題？①平背姿勢 ②搖擺背姿勢（sway back posture）③坐骨神經夾擠 ④閉孔神經（obturator nerve）夾擠 ⑤股骨髖臼夾擠症候群（femoroacetabular impingement syndrome） ⑥股骨前滑症候群（femoral anterior glide syndrome）",
    "o": [
     "僅①③⑤",
     "僅③④⑥",

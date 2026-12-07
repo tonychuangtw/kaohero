@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mid-115-2-mid3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是腦膜炎會出現的徵象？①巴特爾氏徵象（Battle’s sign） ②布魯辛斯基氏徵象（Brudzinskisign） ③克尼格氏徵象（Kernig sign） ④頸部僵硬（nuchal rigidity）",
+   "q": "下列何者是腦膜炎會出現的徵象？①巴特爾氏徵象（Battle’s sign） ②布魯辛斯基氏徵象（Brudzinski sign） ③克尼格氏徵象（Kernig sign） ④頸部僵硬（nuchal rigidity）",
    "o": [
     "①②③",
     "①②④",

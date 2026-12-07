@@ -22,8 +22,8 @@ window.APP_EXAM_PAPERS['den-108-2-dent5'] = {
    "q": "全口無牙患者全身性健康狀況會影響到口腔黏膜組織，而造成全口義齒的預後不佳，下列敘述何者錯誤？",
    "o": [
     "口腔扁平苔藓（oral lichen planus）的患者，其口腔黏膜組織容易遭受刺激而疼痛，因而造成全口義齒適應的困難",
-    "多形性紅斑（erythema multiforme）或黏膜類天皰瘡（mucous membrane pemphigoid）與口腔扁平苔藓（orallichen planus）的狀況相似",
-    "全身性紅斑狼瘡（systemic lupus erythematosis）會造成口腔黏膜上皮細胞下發炎（subepithelialinflammation），容易產生口腔潰瘍，因而不易承受全口義齒的壓力",
+    "多形性紅斑（erythema multiforme）或黏膜類天皰瘡（mucous membrane pemphigoid）與口腔扁平苔藓（oral lichen planus）的狀況相似",
+    "全身性紅斑狼瘡（systemic lupus erythematosis）會造成口腔黏膜上皮細胞下發炎（subepithelial inflammation），容易產生口腔潰瘍，因而不易承受全口義齒的壓力",
     "全身性紅斑狼瘡（systemic lupus erythematosis）屬於自體免疫第三類的過敏反應，且男女發生機率相似"
    ],
    "a": 3,
@@ -650,7 +650,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是前牙部分鑲面牙冠（partial veneer crown）的禁忌症（contraindications）？①活性齒（vitalteeth） ②球狀齒（bulbous teeth） ③齒頸部齲齒（cervical caries） ④較長的牙冠（longer crown）",
+   "q": "下列何者不是前牙部分鑲面牙冠（partial veneer crown）的禁忌症（contraindications）？①活性齒（vital teeth） ②球狀齒（bulbous teeth） ③齒頸部齲齒（cervical caries） ④較長的牙冠（longer crown）",
    "o": [
     "①③",
     "②④",
@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "關於前牙黏著牙橋（adhesion bridge）及其支柱牙修磨的敘述，下列何者正確？①由於高貴金屬生物相容性佳，常用於黏著牙橋義齒支架（framework）製作 ②支柱牙舌溝（lingual grooves）修磨必須約1 mm深，0.75 mm寬，5 mm長 ③支柱牙舌溝修磨必須要相互平行 ④鄰接於缺牙區的鄰接面溝（interproximalgroove），用以抵抗頰舌方向的位移",
+   "q": "關於前牙黏著牙橋（adhesion bridge）及其支柱牙修磨的敘述，下列何者正確？①由於高貴金屬生物相容性佳，常用於黏著牙橋義齒支架（framework）製作 ②支柱牙舌溝（lingual grooves）修磨必須約1 mm深，0.75 mm寬，5 mm長 ③支柱牙舌溝修磨必須要相互平行 ④鄰接於缺牙區的鄰接面溝（interproximal groove），用以抵抗頰舌方向的位移",
    "o": [
     "①②",
     "③④",

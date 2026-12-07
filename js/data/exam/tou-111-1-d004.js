@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "If your flight has been canceled by the airline, you are ＿＿＿ to a refund that only applies toservices you have not received.",
+   "q": "If your flight has been canceled by the airline, you are ＿＿＿ to a refund that only applies to services you have not received.",
    "o": [
     "conferred",
     "enabled",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Customs Duty is a tax ＿＿＿ on imports and exports of goods in accordance with the CustomsImport Tariff.",
+   "q": "Customs Duty is a tax ＿＿＿ on imports and exports of goods in accordance with the Customs Import Tariff.",
    "o": [
     "alleviated",
     "imposed",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "A: May I have your passport and customs ＿＿＿ form, please?B: Sure, here you are.",
+   "q": "A: May I have your passport and customs ＿＿＿ form, please? B: Sure, here you are.",
    "o": [
     "declaration",
     "denunciation",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Tourism is vital to the economy of a country; as a result, the National Tourism Authorities alwaystry to promote its national ＿＿＿ image.",
+   "q": "Tourism is vital to the economy of a country; as a result, the National Tourism Authorities always try to promote its national ＿＿＿ image.",
    "o": [
     "brand",
     "flag",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Customers are very much in the ＿＿＿ seat today given all the options for choosing what’s in theirfavor on the internet.",
+   "q": "Customers are very much in the ＿＿＿ seat today given all the options for choosing what’s in their favor on the internet.",
    "o": [
     "captain’s",
     "driver’s",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "tourism is an umbrella term which refers to a specific tourism product tailored to the needsof a particular audience.",
+   "q": "tourism is an umbrella term which refers to a specific tourism product tailored to the needs of a particular audience.",
    "o": [
     "Mass",
     "Religious",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "The Formosan black bear is a species ＿＿＿ to Taiwan and currently listed as “endangered” underTaiwan’s Wildlife Conservation Act.",
+   "q": "The Formosan black bear is a species ＿＿＿ to Taiwan and currently listed as “endangered” under Taiwan’s Wildlife Conservation Act.",
    "o": [
     "alien",
     "extrinsic",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "In order to enhance our service, we need to be ＿＿＿ against the leading hotels with a reputationfor high quality.",
+   "q": "In order to enhance our service, we need to be ＿＿＿ against the leading hotels with a reputation for high quality.",
    "o": [
     "benchmarked",
     "embarked",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Those who gave valedictory speeches paid their ＿＿＿ to one of the most iconic figures in thehistory of contemporary music.",
+   "q": "Those who gave valedictory speeches paid their ＿＿＿ to one of the most iconic figures in the history of contemporary music.",
    "o": [
     "attribute",
     "credit",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "You should contact the nearest embassy or ＿＿＿ for assistance if your passport is lost or stolenwhile traveling abroad.",
+   "q": "You should contact the nearest embassy or ＿＿＿ for assistance if your passport is lost or stolen while traveling abroad.",
    "o": [
     "conventions",
     "consulate",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Our last holiday was a five-day trip to Bali. We enjoyed ＿＿＿ weather during our vacation on thetropical island.",
+   "q": "Our last holiday was a five-day trip to Bali. We enjoyed ＿＿＿ weather during our vacation on the tropical island.",
    "o": [
     "literary",
     "heavenly",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "In Taiwan, people ＿＿＿ tap water first before drinking it; however, in Japan, people don’t haveto.",
+   "q": "In Taiwan, people ＿＿＿ tap water first before drinking it; however, in Japan, people don’t have to.",
    "o": [
     "bump",
     "solve",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "People from Australia, where the air is usually dry, have a tough time getting used to theweather in Taiwan.",
+   "q": "People from Australia, where the air is usually dry, have a tough time getting used to the weather in Taiwan.",
    "o": [
     "humid",
     "arid",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Before going abroad, make sure that your passport must be ＿＿＿ for another six months beforeyou depart for international travel.",
+   "q": "Before going abroad, make sure that your passport must be ＿＿＿ for another six months before you depart for international travel.",
    "o": [
     "related",
     "plain",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Please empty ＿＿＿ your pocket. Put your bag, phone and other electronic devices, belt or metalobjects on the tray.",
+   "q": "Please empty ＿＿＿ your pocket. Put your bag, phone and other electronic devices, belt or metal objects on the tray.",
    "o": [
     "up",
     "in",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "The museum of nature science’s ＿＿＿ exhibits provides children with a hands-on experience andimmediate feedback.",
+   "q": "The museum of nature science’s ＿＿＿ exhibits provides children with a hands-on experience and immediate feedback.",
    "o": [
     "flat",
     "vocal",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "You can make big ＿＿＿ with your credit card. That way, you don’t have to carry large amountsof cash.",
+   "q": "You can make big ＿＿＿ with your credit card. That way, you don’t have to carry large amounts of cash.",
    "o": [
     "assets",
     "purchases",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "If you are trapped in an elevator, ＿＿＿ as much energy as you can and call 9-1-1 with your cellphone if you have service.",
+   "q": "If you are trapped in an elevator, ＿＿＿ as much energy as you can and call 9-1-1 with your cell phone if you have service.",
    "o": [
     "undo",
     "abandon",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "A: I’m thirsty. Can I have a glass of water?B:",
+   "q": "A: I’m thirsty. Can I have a glass of water? B:",
    "o": [
     "Yes, we’ll be closed at 10:00 p.m.",
     "Yes, I’ll give it to you right away.",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "A: Can I pick up the car at the airport?B:",
+   "q": "A: Can I pick up the car at the airport? B:",
    "o": [
     "Yes. Make sure you go as fast as you can.",
     "No, but we can arrange for transportation to our lot.",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ is the taxi stand nearby?B: It’s just one mile away. You can walk there if you want.",
+   "q": "A: ＿＿＿ is the taxi stand nearby? B: It’s just one mile away. You can walk there if you want.",
    "o": [
     "How old",
     "How far",
@@ -1028,7 +1028,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following statements is NOT true about the infrastructures in line three of paragraphtwo?",
+   "q": "Which of the following statements is NOT true about the infrastructures in line three of paragraph two?",
    "o": [
     "It refers to the basic physical and organizational structures and facilities.",
     "It can include buildings, roads, power supplies, transportation systems, and so on.",

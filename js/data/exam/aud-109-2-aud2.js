@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "語音聽力檢查的表現—強度函數（performance-intensity function）研究中發現，使用揚揚格語詞（spondaicwords）類別語詞與單音節語詞比較後，其差異為何？",
+   "q": "語音聽力檢查的表現—強度函數（performance-intensity function）研究中發現，使用揚揚格語詞（spondaic words）類別語詞與單音節語詞比較後，其差異為何？",
    "o": [
     "在低強度即可達到高聽辨率",
     "在較高強度才能達到 50%聽辨率",

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['vet-103-2-vet6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列那些病毒性人畜共通疾病主要經由接觸囓齒類動物排泄物感染人？①拉薩熱（Lassafever） ②漢他出血熱（Hanta hemorrhagic fever） ③阿根廷出血熱（Argentinehemorrhagic fever） ④里夫谷熱（Rift Valley fever）",
+   "q": "下列那些病毒性人畜共通疾病主要經由接觸囓齒類動物排泄物感染人？①拉薩熱（Lassa fever） ②漢他出血熱（Hanta hemorrhagic fever） ③阿根廷出血熱（Argentine hemorrhagic fever） ④里夫谷熱（Rift Valley fever）",
    "o": [
     "①②④",
     "①②③",
@@ -449,7 +449,7 @@ window.APP_EXAM_PAPERS['vet-103-2-vet6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "以下何者為直接傳播型（Orthozoonoses）之人畜共通傳染病？①里夫谷熱（Rift Valleyfever） ②拉薩熱（Lassa fever） ③淋巴球性脈絡叢腦膜炎（Lymphocyticchoriomeningitis） ④日本腦炎（Japanese encephalitis） ⑤狂犬病（Rabies）",
+   "q": "以下何者為直接傳播型（Orthozoonoses）之人畜共通傳染病？①里夫谷熱（Rift Valley fever） ②拉薩熱（Lassa fever） ③淋巴球性脈絡叢腦膜炎（Lymphocytic choriomeningitis） ④日本腦炎（Japanese encephalitis） ⑤狂犬病（Rabies）",
    "o": [
     "①②③",
     "②③⑤",
@@ -476,7 +476,7 @@ window.APP_EXAM_PAPERS['vet-103-2-vet6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "以下所列之人畜共通傳染病，何者並非藉由蚊子叮咬而傳播？①阿根廷出血熱（Argentinehemorrhagic fever） ②波瓦尚腦炎（Powassan encephalitis） ③剛果出血熱（Crimean-Congo hemorrhagic fever） ④屈公病毒熱（Chikungunya fever） ⑤黃熱病（Yellowfever）",
+   "q": "以下所列之人畜共通傳染病，何者並非藉由蚊子叮咬而傳播？①阿根廷出血熱（Argentine hemorrhagic fever） ②波瓦尚腦炎（Powassan encephalitis） ③剛果出血熱（Crimean-Congo hemorrhagic fever） ④屈公病毒熱（Chikungunya fever） ⑤黃熱病（Yellow fever）",
    "o": [
     "①②⑤",
     "①②③",
@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['vet-103-2-vet6'] = {
     "經由空氣或直接接觸傳染",
     "人感染主要的症狀為腦膜炎、心內膜炎及敗血症",
     "不易藉由加熱及消毒水殺滅",
-    "具有兩種產生毒力的特殊蛋白質即Muramidase related protein（MRP）及Extracellularfactor（EF）"
+    "具有兩種產生毒力的特殊蛋白質即Muramidase related protein（MRP）及Extracellular factor（EF）"
    ],
    "a": 2
   },

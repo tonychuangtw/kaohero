@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
    "q": "下列有關陰道疾病的敘述，何者正確？",
    "o": [
     "胚胎型橫紋肌肉瘤（embryonal rhabdomyosarcoma）好發於中老年人",
-    "亮細胞腺癌（clear cell adenocarcinoma）可能與病人母親懷孕時服用安胎劑己烯雌酚（diethylstilbestrol,DES）有關",
+    "亮細胞腺癌（clear cell adenocarcinoma）可能與病人母親懷孕時服用安胎劑己烯雌酚（diethylstilbestrol, DES）有關",
     "陰道腺體增生（vaginal adenosis）與人類乳突瘤病毒（human papillomavirus）的感染有關",
     "亮細胞腺癌（clear cell adenocarcinoma）好發於中老年人"
    ],
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "腎臟切片鏡檢發現多處腎絲球出血，及小動脈管壁呈現如onion-skin狀增厚合併纖維蛋白樣壞死（fibrinoidnecrosis）。最可能診斷為下列何者？",
+   "q": "腎臟切片鏡檢發現多處腎絲球出血，及小動脈管壁呈現如onion-skin狀增厚合併纖維蛋白樣壞死（fibrinoid necrosis）。最可能診斷為下列何者？",
    "o": [
     "動脈性腎硬化（arterionephrosclerosis）",
     "溶血性尿毒症候群（hemolytic uremic syndrome）",

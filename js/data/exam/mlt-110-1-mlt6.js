@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列那些試驗可用來區分Enterococcus和Group D streptococci？①Hydrolysis of PYR ②Hydrolysis of bileesculin ③Growth in 6.5% NaCl",
+   "q": "下列那些試驗可用來區分Enterococcus和Group D streptococci？①Hydrolysis of PYR ②Hydrolysis of bile esculin ③Growth in 6.5% NaCl",
    "o": [
     "僅①②",
     "僅②③",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "院內感染爆發（outbreak）時，分析爆發感染菌株的方法中，下列何者是屬於核酸分子分型方法（moleculartyping method）？",
+   "q": "院內感染爆發（outbreak）時，分析爆發感染菌株的方法中，下列何者是屬於核酸分子分型方法（molecular typing method）？",
    "o": [
     "Pulsed-field gel electrophoresis（PFGE）",
     "Biotyping",

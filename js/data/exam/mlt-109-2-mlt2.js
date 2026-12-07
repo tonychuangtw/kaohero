@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "一位因藥物中毒的病人，其周邊血液數據顯示，WBC為25,000/μL，其中myelocyte 2%、metamyelocyte 8%、band form 8%、segmented neutrophil 70%、lymphocyte 10%、monocyte 2%，則此病人的absolute neutrophilcount為多少？",
+   "q": "一位因藥物中毒的病人，其周邊血液數據顯示，WBC為25,000/μL，其中myelocyte 2%、metamyelocyte 8%、band form 8%、segmented neutrophil 70%、lymphocyte 10%、monocyte 2%，則此病人的absolute neutrophil count為多少？",
    "o": [
     "22,000/μL",
     "19,500/μL",
@@ -824,7 +824,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "張太太最近兩週突然臉色蒼白，眼睛發黃，緊急抽血如下：Hb 7.2 g/dL、Hct 27%、reticulocyte 33.6%、bilirubin（total） 4.2 mg/dL（ref 0.2-1.2）、bilirubin（direct）1.1 mg/dL（ref 0.0-0.4）。則reticulocyteproduction index（RPI,%）是多少？",
+   "q": "張太太最近兩週突然臉色蒼白，眼睛發黃，緊急抽血如下：Hb 7.2 g/dL、Hct 27%、reticulocyte 33.6%、bilirubin（total） 4.2 mg/dL（ref 0.2-1.2）、bilirubin（direct）1.1 mg/dL（ref 0.0-0.4）。則reticulocyte production index（RPI,%）是多少？",
    "o": [
     "2.08",
     "5.08",

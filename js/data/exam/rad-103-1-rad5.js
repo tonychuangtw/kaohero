@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列那些因素會影響早期反應組織的反應？①總治療劑量（total dose）②分次劑量（fractionsize）③總治療時間",
+   "q": "下列那些因素會影響早期反應組織的反應？①總治療劑量（total dose）②分次劑量（fraction size）③總治療時間",
    "o": [
     "僅①②",
     "僅①③",
@@ -624,7 +624,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "強度調控放射治療（IMRT）可使用那幾種方式進行？①多分段靜態照野傳輸（multisegmentedstatic fields delivery） ②動態傳輸（dynamic delivery） ③強度調控弧形治療（intensity-modulated arc therapy） ④螺旋刀（helical Tomotherapy）",
+   "q": "強度調控放射治療（IMRT）可使用那幾種方式進行？①多分段靜態照野傳輸（multisegmented static fields delivery） ②動態傳輸（dynamic delivery） ③強度調控弧形治療（intensity-modulated arc therapy） ④螺旋刀（helical Tomotherapy）",
    "o": [
     "①②③④",
     "僅①②④",
@@ -920,7 +920,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "近接治療可用高劑量率後荷式（HDR afterloading）與低劑量率永久插種（LDR permanentimplant）的射源，下列敘述何者正確？①劑量均勻性（dose homogeneity）：HDR優於LDR ②劑量均勻性：LDR優於HDR ③劑量順形性（dose conformity）：HDR優於LDR ④劑量順形性：LDR優於HDR",
+   "q": "近接治療可用高劑量率後荷式（HDR afterloading）與低劑量率永久插種（LDR permanent implant）的射源，下列敘述何者正確？①劑量均勻性（dose homogeneity）：HDR優於LDR ②劑量均勻性：LDR優於HDR ③劑量順形性（dose conformity）：HDR優於LDR ④劑量順形性：LDR優於HDR",
    "o": [
     "①③",
     "①④",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Ali membeli sehelai baju yang berharga lima ratus empat puluh NTD, dia membayar denganseribu, berapa yang harus dikembalikan oleh penjual?",
+   "q": "Ali membeli sehelai baju yang berharga lima ratus empat puluh NTD, dia membayar dengan seribu, berapa yang harus dikembalikan oleh penjual?",
    "o": [
     "Enam ratus empat puluh.",
     "Lima ratus tiga puluh.",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Di Taiwan ada empat musim. Kebanyakan pelancong suka datang melancong di Taiwan padamusim ＿＿＿ kerana cuaca yang sejuk.",
+   "q": "Di Taiwan ada empat musim. Kebanyakan pelancong suka datang melancong di Taiwan pada musim ＿＿＿ kerana cuaca yang sejuk.",
    "o": [
     "panas",
     "dingin",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan adalah tempat yang sesuai untuk menanam buah-buahan. Di Taiwan ada banyakbuah-buahan yang sedap dan manis, ＿＿＿ nanas dan pisang adalah yang paling terkenal.",
+   "q": "Taiwan adalah tempat yang sesuai untuk menanam buah-buahan. Di Taiwan ada banyak buah-buahan yang sedap dan manis, ＿＿＿ nanas dan pisang adalah yang paling terkenal.",
    "o": [
     "di antaranya",
     "kecuali",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Kita dinasihatkan untuk sampai di lapangan terbang untuk ＿＿＿ sekurang-kurangnya sembilanpuluh minit sebelum waktu penerbangan kita.",
+   "q": "Kita dinasihatkan untuk sampai di lapangan terbang untuk ＿＿＿ sekurang-kurangnya sembilan puluh minit sebelum waktu penerbangan kita.",
    "o": [
     "menjadi ketua",
     "mendaftar masuk",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Sekarang dengan teknologi yang canggih, semasa kita ingin daftar masuk di lapangan terbang, kitasudah boleh mencetak pas masuk atau ＿＿＿ nya ke telefon bimbit kita.",
+   "q": "Sekarang dengan teknologi yang canggih, semasa kita ingin daftar masuk di lapangan terbang, kita sudah boleh mencetak pas masuk atau ＿＿＿ nya ke telefon bimbit kita.",
    "o": [
     "menghantar",
     "menolak",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Kalau inginkan perjalanan yang lancar, pastikan anda tiba sekurang-kurangnya sembilan puluhminit lebih awal untuk penerbangan ＿＿＿ dan penerbangan domestik.",
+   "q": "Kalau inginkan perjalanan yang lancar, pastikan anda tiba sekurang-kurangnya sembilan puluh minit lebih awal untuk penerbangan ＿＿＿ dan penerbangan domestik.",
    "o": [
     "pertolongan",
     "pertemuan",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Di kaunter daftar masuk, biarkan ＿＿＿ kami yang ＿＿＿ membantu anda dengan semuakeperluan daftar masuk anda.",
+   "q": "Di kaunter daftar masuk, biarkan ＿＿＿ kami yang ＿＿＿ membantu anda dengan semua keperluan daftar masuk anda.",
    "o": [
     "pelancong…banyak",
     "pegawai…kejam",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Pramugari: Apa yang ingin anda makan untuk hari ini?Hassan: Ada apa yang pedas?Pramugari: Anda boleh ＿＿＿ nasi lemak.",
+   "q": "Pramugari: Apa yang ingin anda makan untuk hari ini? Hassan: Ada apa yang pedas? Pramugari: Anda boleh ＿＿＿ nasi lemak.",
    "o": [
     "cuba",
     "lihat",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "“Terima kasih kerana ＿＿＿ untuk terbang bersama kami,” kata perempuan berseragam merahitu.",
+   "q": "“Terima kasih kerana ＿＿＿ untuk terbang bersama kami,” kata perempuan berseragam merah itu.",
    "o": [
     "memilih",
     "memiliki",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Hassan: Saya ＿＿＿ dan sedikit pening kepala, ada ubat di dalam kapal terbang?Pramugari: Ada. Sila tunggu sebentar.",
+   "q": "Hassan: Saya ＿＿＿ dan sedikit pening kepala, ada ubat di dalam kapal terbang? Pramugari: Ada. Sila tunggu sebentar.",
    "o": [
     "suka hati",
     "demam",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Pegawai: Apa ＿＿＿ anda datang ke Taiwan?Azmin: Untuk melancong.Pegawai: ＿＿＿ perjalanan anda?Azmin: Lebih kurang seminggu.",
+   "q": "Pegawai: Apa ＿＿＿ anda datang ke Taiwan? Azmin: Untuk melancong.Pegawai: ＿＿＿ perjalanan anda? Azmin: Lebih kurang seminggu.",
    "o": [
     "keadaan…Berapa lama",
     "sebab…Berapa banyak",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Pegawai: Sila ＿＿＿ alamat anda semasa di Taiwan.Nul: Maaf, saya tidak ＿＿＿ alamat hotel saya.",
+   "q": "Pegawai: Sila ＿＿＿ alamat anda semasa di Taiwan. Nul: Maaf, saya tidak ＿＿＿ alamat hotel saya.",
    "o": [
     "tuliskan…ingat",
     "daftarkan…mahu",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Setiap pelancong ke Taiwan dikehendaki ＿＿＿ borang kemasukan sebelum pemeriksaanimigresen di kastam.",
+   "q": "Setiap pelancong ke Taiwan dikehendaki ＿＿＿ borang kemasukan sebelum pemeriksaan imigresen di kastam.",
    "o": [
     "mengingat",
     "mengisi",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Sekiranya anda tidak kisah terhadap kadar pertukaran mata wang dan ingin bertukar mata wang diTaiwan, terdapat juga bank-bank di lapangan terbang yang ＿＿＿ perkhidmatan pertukaran matawang.",
+   "q": "Sekiranya anda tidak kisah terhadap kadar pertukaran mata wang dan ingin bertukar mata wang di Taiwan, terdapat juga bank-bank di lapangan terbang yang ＿＿＿ perkhidmatan pertukaran mata wang.",
    "o": [
     "menjadikan",
     "mengeluarkan",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Voltan di Taiwan ialah 110V dan kebanyakan barang elektronik sekarang menyokong voltansebanyak 110V-220V, jadi para pelancong ＿＿＿ membawa pengubah voltan ke Taiwan.",
+   "q": "Voltan di Taiwan ialah 110V dan kebanyakan barang elektronik sekarang menyokong voltan sebanyak 110V-220V, jadi para pelancong ＿＿＿ membawa pengubah voltan ke Taiwan.",
    "o": [
     "tidak perlu",
     "harus",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Setiap pelancong yang ＿＿＿ Taiwan tidak ＿＿＿ membawa lebih daripada NTD 100,000 atauUSD 10,000.",
+   "q": "Setiap pelancong yang ＿＿＿ Taiwan tidak ＿＿＿ membawa lebih daripada NTD 100,000 atau USD 10,000.",
    "o": [
     "datang…disambutkan",
     "berkunjung…dijemput",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Peraturan jalan raya Taiwan ＿＿＿ setiap penumpang dalam kereta ＿＿＿ tali pinggang keledarsepanjang perjalanan.",
+   "q": "Peraturan jalan raya Taiwan ＿＿＿ setiap penumpang dalam kereta ＿＿＿ tali pinggang keledar sepanjang perjalanan.",
    "o": [
     "mewajibkan…mengikat",
     "mengizinkan…memotong",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Laluan-laluan tren di Taiwan meliputi ＿＿＿ Taiwan dan banyak laluan ini melintasikawasan ＿＿＿ dan pedalaman.",
+   "q": "Laluan-laluan tren di Taiwan meliputi ＿＿＿ Taiwan dan banyak laluan ini melintasi kawasan ＿＿＿ dan pedalaman.",
    "o": [
     "tempat-tempat di…pergunungan",
     "semua…perumahan",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Teksi di Taiwan berwarna kuning dan mudah dikenalpasti. ＿＿＿ teksi biasanya dikira dengansistem bermeter.",
+   "q": "Teksi di Taiwan berwarna kuning dan mudah dikenalpasti. ＿＿＿ teksi biasanya dikira dengan sistem bermeter.",
    "o": [
     "Waktu",
     "Pemandu",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan dikenali sebagai negara yang termasyhur dengan buah-buahan. Perkataan yang samamakna dengan termasyhur ialah:",
+   "q": "Taiwan dikenali sebagai negara yang termasyhur dengan buah-buahan. Perkataan yang sama makna dengan termasyhur ialah:",
    "o": [
     "sedap sekali",
     "terlupa",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Perpustakaan Beitou yang merupakan perpustakaan yang ＿＿＿ di Taiwan pernah mendapatanugerah arkitektur.",
+   "q": "Perpustakaan Beitou yang merupakan perpustakaan yang ＿＿＿ di Taiwan pernah mendapat anugerah arkitektur.",
    "o": [
     "sangat halus",
     "tidak cantik",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Kedai soya di Taiwan ＿＿＿ kedai sarapan yang terkenal dan memulakan perniagaan dari waktumalam hingga ＿＿＿ nya.",
+   "q": "Kedai soya di Taiwan ＿＿＿ kedai sarapan yang terkenal dan memulakan perniagaan dari waktu malam hingga ＿＿＿ nya.",
    "o": [
     "merupakan…keesokan hari",
     "adalah…malam hari",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Teh Taiwan ＿＿＿ terdapat pelbagai jenis ＿＿＿ memiliki cita rasa dan aroma yang khas dantersendiri.",
+   "q": "Teh Taiwan ＿＿＿ terdapat pelbagai jenis ＿＿＿ memiliki cita rasa dan aroma yang khas dan tersendiri.",
    "o": [
     "bukan sahaja…demikian",
     "tetapi juga…namun demikian",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Kebelakangan ini, Taiwan telah meluluskan pelancong-pelancong dari lebih daripada 40negara, ＿＿＿ negara-negara Asia Tenggara seperti Brunei, Malaysia, Singapura, Thailanddan Filipina untuk ＿＿＿ di Taiwan selama 30 hari tanpa visa.",
+   "q": "Kebelakangan ini, Taiwan telah meluluskan pelancong-pelancong dari lebih daripada 40 negara, ＿＿＿ negara-negara Asia Tenggara seperti Brunei, Malaysia, Singapura, Thailand dan Filipina untuk ＿＿＿ di Taiwan selama 30 hari tanpa visa.",
    "o": [
     "selain daripada…menetap",
     "bukan sahaja…bersinggah",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Semasa melancong di luar negara, kita harus senantiasa ＿＿＿ supaya pasport atau dokumenperjalanan tidak ＿＿＿ .",
+   "q": "Semasa melancong di luar negara, kita harus senantiasa ＿＿＿ supaya pasport atau dokumen perjalanan tidak ＿＿＿ .",
    "o": [
     "berhati-hati…hilang",
     "berwaspada…basah",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Hafiz: Encik, saya ingin melapor kepada polis.Polis: Apa yang berlaku?Hafiz: Dompet saya hilang. ＿＿＿ .",
+   "q": "Hafiz: Encik, saya ingin melapor kepada polis. Polis: Apa yang berlaku?Hafiz: Dompet saya hilang. ＿＿＿ .",
    "o": [
     "Tidak sampai hati",
     "Sudah hujan lebat",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "“Sekiranya anda tersesat jalan, ＿＿＿ malu untuk bertanya dengan orang,” pesan pemandukepada para pelancong.",
+   "q": "“Sekiranya anda tersesat jalan, ＿＿＿ malu untuk bertanya dengan orang,” pesan pemandu kepada para pelancong.",
    "o": [
     "sila",
     "jangan",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A: Ekspo Flora Dunia akan berlangsung selama 173 hari di Taichung.B: Wah, bagaimana caranya untuk pergi ke sana?A: ＿＿＿ .",
+   "q": "A: Ekspo Flora Dunia akan berlangsung selama 173 hari di Taichung. B: Wah, bagaimana caranya untuk pergi ke sana? A: ＿＿＿ .",
    "o": [
     "Mungkin anda boleh berenang ke sana",
     "Pameran tersebut sangat menarik",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "“ ＿＿＿ perhatian kepada penumpang, sila duduk di tempat masing-masing kerana kita akanmendarat sebentar lagi,” kata pramugari itu.",
+   "q": "“ ＿＿＿ perhatian kepada penumpang, sila duduk di tempat masing-masing kerana kita akan mendarat sebentar lagi,” kata pramugari itu.",
    "o": [
     "Sila",
     "Jangan",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "lapangan terbang itu sedang menyampaikan taklimat kepada pelancong tentang penundaanpenerbangan.",
+   "q": "lapangan terbang itu sedang menyampaikan taklimat kepada pelancong tentang penundaan penerbangan.",
    "o": [
     "Jurubahasa",
     "Jurucakap",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Ketika melihat pemandangan pergunungan Ali, Xiao Man berkata, “ ＿＿＿ , sungguh indahnyapergunungan ini!”",
+   "q": "Ketika melihat pemandangan pergunungan Ali, Xiao Man berkata, “ ＿＿＿ , sungguh indahnya pergunungan ini!”",
    "o": [
     "alamak",
     "cis",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Pada malam tahun baharu, bandar Taipei ＿＿＿ dengan pertunjukan konsert muzik dan bungaapi.",
+   "q": "Pada malam tahun baharu, bandar Taipei ＿＿＿ dengan pertunjukan konsert muzik dan bunga api.",
    "o": [
     "hingar-bingar",
     "gilang-gemilang",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Pelancong yang bernama Xiao Hong, Da Wang dan Huang Yi baru sahaja pulang ke hoteldaripada ＿＿＿ bunga api di gedung 101.",
+   "q": "Pelancong yang bernama Xiao Hong, Da Wang dan Huang Yi baru sahaja pulang ke hotel daripada ＿＿＿ bunga api di gedung 101.",
    "o": [
     "mengikuti",
     "memandang",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Daerah sekitar gedung 101 mulai sesak selepas pukul lima petang pada malam perayaan tahunbaharu. Pilih perkataan antonim bagi sesak.",
+   "q": "Daerah sekitar gedung 101 mulai sesak selepas pukul lima petang pada malam perayaan tahun baharu. Pilih perkataan antonim bagi sesak.",
    "o": [
     "tegang",
     "lenggang",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Pilih ayat tanya yang sesuai bagi jawapan yang diberikan.Perjalanan ke Hualian terpaksa ditangguhkan kerana taufan dan hujan lebat.",
+   "q": "Pilih ayat tanya yang sesuai bagi jawapan yang diberikan. Perjalanan ke Hualian terpaksa ditangguhkan kerana taufan dan hujan lebat.",
    "o": [
     "Adakah perjalanan ke Hualian ditangguhkan?",
     "Mengapakah perjalanan ke Hualian terpaksa ditangguhkan?",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Badan Ming Hao berasa ＿＿＿ dan bersemangat selepas mandi air panas di Zhiben pemandian airpanas.",
+   "q": "Badan Ming Hao berasa ＿＿＿ dan bersemangat selepas mandi air panas di Zhiben pemandian air panas.",
    "o": [
     "calar-balar",
     "basah-kuyup",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Baju yang dibeli oleh ibu di pasar malam Feng Chia itu sangat pendek. Pilih perkataan antonimbagi pendek.",
+   "q": "Baju yang dibeli oleh ibu di pasar malam Feng Chia itu sangat pendek. Pilih perkataan antonim bagi pendek.",
    "o": [
     "lonjong",
     "panjang",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Banyak pelancong _____ datang untuk membeli-belah sempena jualan gudang yang dibuat dikedai pakaian di pasar malam itu.",
+   "q": "Banyak pelancong _____ datang untuk membeli-belah sempena jualan gudang yang dibuat di kedai pakaian di pasar malam itu.",
    "o": [
     "berlonjak-lonjak",
     "berjengket-jengket",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Kita semua menginap di hotel itu selama lima hari empat malam, ucap pemandu itu kepadakawannya. Pilih ayat tanya yang sesuai bagi jawapan yang diberi.",
+   "q": "Kita semua menginap di hotel itu selama lima hari empat malam, ucap pemandu itu kepada kawannya. Pilih ayat tanya yang sesuai bagi jawapan yang diberi.",
    "o": [
     "Mengapakah kamu semua menginap di hotel itu?",
     "Bilakah kamu semua menginap di hotel itu?",
@@ -817,10 +817,10 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Pilih ayat yang sama maksud dengan ayat yang diberi.Pemandu Amir mengarahkan para peserta percutian supaya berbaris dalam kumpulanmasing-masing untuk daftar masuk penerbangan.",
+   "q": "Pilih ayat yang sama maksud dengan ayat yang diberi. Pemandu Amir mengarahkan para peserta percutian supaya berbaris dalam kumpulan masing-masing untuk daftar masuk penerbangan.",
    "o": [
-    "Para peserta perkhemahan berbaris dalam kumpulan masing-masing setelah diarahkan olehpemandu Amir.",
-    "Pemandu Amir mengagihkan para peserta percutian yang sedang berbaris kepada beberapakumpulan.",
+    "Para peserta perkhemahan berbaris dalam kumpulan masing-masing setelah diarahkan oleh pemandu Amir.",
+    "Pemandu Amir mengagihkan para peserta percutian yang sedang berbaris kepada beberapa kumpulan.",
     "Semua peserta percutian diarahkan oleh Pemandu Amir agar beratur dalam kumpulan masing-masing.",
     "Pemandu Amir diarahkan oleh para peserta percutian agar berbaris bersama-sama dengan mereka."
    ],
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Pilih ayat yang sama maksud dengan ayat yang diberi.Pelancong itu mempelawa tetamunya supaya minum teh susu dan makan snek yang tersedia itu.",
+   "q": "Pilih ayat yang sama maksud dengan ayat yang diberi. Pelancong itu mempelawa tetamunya supaya minum teh susu dan makan snek yang tersedia itu.",
    "o": [
     "Tetamu pelancong dipersilakan minum teh susu dan makan snek yang tersedia itu.",
     "Tetamu serta pelancong dipelawa minum teh susu dan makan snek yang tersedia itu.",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan sedang menggalakkan percutian _____ sehingga pelancong muslim tidak perlu khuatiruntuk datang ke Taiwan.",
+   "q": "Taiwan sedang menggalakkan percutian _____ sehingga pelancong muslim tidak perlu khuatir untuk datang ke Taiwan.",
    "o": [
     "baik",
     "harum",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Dalam penerbangan menuju ke Taiwan, ada pengumuman bahawa membawa makanan yangmengandung daging adalah dilarang.Apa erti dilarang?",
+   "q": "Dalam penerbangan menuju ke Taiwan, ada pengumuman bahawa membawa makanan yang mengandung daging adalah dilarang. Apa erti dilarang?",
    "o": [
     "Dibenarkan",
     "Tidak dibenarkan",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Esok hari mungkin akan turun hujan, _____ lupa _____ payung. Pesan pemandu kepada pelancongyang mahu pergi ke Zoo Negara esok.",
+   "q": "Esok hari mungkin akan turun hujan, _____ lupa _____ payung. Pesan pemandu kepada pelancong yang mahu pergi ke Zoo Negara esok.",
    "o": [
     "bukan…jangan",
     "jangan…dibawa",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "_____ esok pukul lima pagi harus bangun untuk pergi ke Kaoshiung, pemandu mempersilakansemua pelancong untuk rehat lebih awal.",
+   "q": "_____ esok pukul lima pagi harus bangun untuk pergi ke Kaoshiung, pemandu mempersilakan semua pelancong untuk rehat lebih awal.",
    "o": [
     "Oleh",
     "Masih",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "_____ pun dijalankan oleh pihak polis lapangan terbang sebelum mengambil tindakan terhadaplelaki itu.",
+   "q": "_____ pun dijalankan oleh pihak polis lapangan terbang sebelum mengambil tindakan terhadap lelaki itu.",
    "o": [
     "Menyiasat",
     "Siasatan",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Penyidai pakaian tradisional Formosa itu mempunyai _____ yang unik dan mesra pengguna,sehingga banyak pelancong yang membelinya.",
+   "q": "Penyidai pakaian tradisional Formosa itu mempunyai _____ yang unik dan mesra pengguna, sehingga banyak pelancong yang membelinya.",
    "o": [
     "reka bentuk",
     "reka cipta",
@@ -1073,7 +1073,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Menurut petikan di atas, apakah usaha yang paling utama bagi rancangan “Dasar Menuju ke ArahSelatan Baru” yang dilaksanakan di Taiwan?",
+   "q": "Menurut petikan di atas, apakah usaha yang paling utama bagi rancangan “Dasar Menuju ke Arah Selatan Baru” yang dilaksanakan di Taiwan?",
    "o": [
     "Mempromosikan negara-negara Asia Tenggara kepada orang Taiwan.",
     "Meningkatkan tarikan pelancongan Taiwan terhadap negara-negara Asia Tenggara.",
@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Apakah sebab utama bagi destinasi-desitinasi yang tertentu untuk menyediakan kemudahan wudukdan surau?",
+   "q": "Apakah sebab utama bagi destinasi-desitinasi yang tertentu untuk menyediakan kemudahan wuduk dan surau?",
    "o": [
     "Untuk menjual barang atau produk halal kepada pelawat Muslim.",
     "Supaya boleh mempromosikan Taipei dengan cara yang kurang sopan.",

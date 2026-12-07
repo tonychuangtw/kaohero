@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列有關分析方法之偵測極限（limit of detection; LoD）和定量極限（limit of quantification;LoQ）之敘述，何者正確？",
+   "q": "下列有關分析方法之偵測極限（limit of detection; LoD）和定量極限（limit of quantification; LoQ）之敘述，何者正確？",
    "o": [
     "LoQ值會低於LoD值",
     "LoQ值的決定需作精密度之測試",

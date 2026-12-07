@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "語言治療師若要提供團體的治療，最好選擇：①提示治療法（PROMPT） ②關鍵詞配對治療法（paired-stimuli approach） ③多音素治療法（multiple phonemic approach） ④楔型治療法（wedgeapproach） ⑤運動知覺治療法（motokinesthetic approach）",
+   "q": "語言治療師若要提供團體的治療，最好選擇：①提示治療法（PROMPT） ②關鍵詞配對治療法（paired-stimuli approach） ③多音素治療法（multiple phonemic approach） ④楔型治療法（wedge approach） ⑤運動知覺治療法（motokinesthetic approach）",
    "o": [
     "①④",
     "①②⑤",
@@ -991,7 +991,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp5'] = {
    "o": [
     "口吃修正法的目標為建立一個輕鬆口吃（easy stuttering）的說話方式，流暢塑型法的目標則為建構一個無口吃的說話型態（stutter-free speech）",
     "口吃修正法著力於提升及維持說話的順暢度，流暢塑型法則著力於改變口吃型式與提升整體的溝通效度",
-    "口吃修正法的主要技巧為放慢語速與取消（cancellation），流暢塑型法的主要技巧為輕鬆起始（easyonset）與母音延長（stretched vowels）",
+    "口吃修正法的主要技巧為放慢語速與取消（cancellation），流暢塑型法的主要技巧為輕鬆起始（easy onset）與母音延長（stretched vowels）",
     "口吃修正法的缺點為初期會說話極不自然，流暢塑型法則容易造成負面情緒與想法增加"
    ],
    "a": 0,
@@ -1070,7 +1070,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 Guitar（2014）學齡兒童口吃治療方案中「探索口吃核心行為（exploring the core behaviors ofstuttering）」策略之敘述，何者錯誤？",
+   "q": "下列有關 Guitar（2014）學齡兒童口吃治療方案中「探索口吃核心行為（exploring the core behaviors of stuttering）」策略之敘述，何者錯誤？",
    "o": [
     "語言治療師可利用「假裝口吃（pseudo-stuttering）」的技巧，展現自己不懼怕口吃",
     "語言治療師可教導個案何謂「說話小幫手（speech helper）」以探討說話歷程",

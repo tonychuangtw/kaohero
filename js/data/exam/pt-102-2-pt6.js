@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "有關新生兒的姿位引流須注意但非禁忌的項目包括：①未經治療的壓力性氣胸（tensionpneumothorax）採用俯臥姿勢 ②有臍動脈導管（umbilical arterial catheter）採用俯臥姿勢③未經治療的壓力性氣胸者採用頭低腳高的引流姿勢 ④餵食後1小時用頭低腳高的姿位引流姿勢 ⑤小於妊娠週數28週的新生兒使用頭低腳高的引流姿勢",
+   "q": "有關新生兒的姿位引流須注意但非禁忌的項目包括：①未經治療的壓力性氣胸（tension pneumothorax）採用俯臥姿勢 ②有臍動脈導管（umbilical arterial catheter）採用俯臥姿勢③未經治療的壓力性氣胸者採用頭低腳高的引流姿勢 ④餵食後1小時用頭低腳高的姿位引流姿勢 ⑤小於妊娠週數28週的新生兒使用頭低腳高的引流姿勢",
    "o": [
     "②④⑤",
     "①④⑤",
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt6'] = {
    "type": "single",
    "q": "漸進式運動測試(graded exercise test)的運動強度超過無氧閾值（anaerobic threshold）時，下列何者正確？",
    "o": [
-    "二氧化碳換氣當量（ventilatory equivalents for CO₂）會增加的比氧氣換氣當量（ventilatoryequivalents for O₂）更快",
+    "二氧化碳換氣當量（ventilatory equivalents for CO₂）會增加的比氧氣換氣當量（ventilatory equivalents for O₂）更快",
     "運動中的肌肉細胞不再發生有氧呼吸",
     "二氧化碳產生量（）的增加率會較攝氧量（）快",
     "呼吸交換率（respiratory exchange ratio）將少於0.9"

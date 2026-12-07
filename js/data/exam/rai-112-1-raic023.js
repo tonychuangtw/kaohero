@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raic023'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "有關金屬切削之正交切削模型（orthogonal cutting model）在切屑與刀具接觸面之第二剪切區（secondaryshear zone）所產生的力，何者正確？",
+   "q": "有關金屬切削之正交切削模型（orthogonal cutting model）在切屑與刀具接觸面之第二剪切區（secondary shear zone）所產生的力，何者正確？",
    "o": [
     "剪力（shear force）",
     "摩擦力（friction force）",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raic023'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "金屬端銑（end-milling）切削參數包括： 進給（feed）、切削速度（cutting speed）、主軸轉速（spindlespeed）、刀具齒數（number of teeth on the cutter），有關端銑加工的進給率（feedrate），可以從那一項計算獲得？",
+   "q": "金屬端銑（end-milling）切削參數包括： 進給（feed）、切削速度（cutting speed）、主軸轉速（spindle speed）、刀具齒數（number of teeth on the cutter），有關端銑加工的進給率（feedrate），可以從那一項計算獲得？",
    "o": [
     "進給×切削速度×刀具齒數",
     "進給×主軸轉速×刀具齒數",
@@ -353,7 +353,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raic023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "有關提升鍛造加工溫度對應變速率敏感指數（strain rate sensitivity exponent）m 及材料強度係數（strengthconstant）C 之影響，何者正確？",
+   "q": "有關提升鍛造加工溫度對應變速率敏感指數（strain rate sensitivity exponent）m 及材料強度係數（strength constant）C 之影響，何者正確？",
    "o": [
     "C 上升；m 上升",
     "C 下降；m 上升",

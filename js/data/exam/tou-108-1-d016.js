@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "musim sejuk secara beransur-ansur secara rasmi menandakan bermulanya kemuncakmusim mata air panas Taiwan!",
+   "q": "musim sejuk secara beransur-ansur secara rasmi menandakan bermulanya kemuncak musim mata air panas Taiwan!",
    "o": [
     "Kepulangan",
     "Kedatangan",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "\"Bunga Api Beehive Yanshuei (Yanshui)\" disenaraikan sebagai perayaan rakyat ketiga terbesar didunia dan merupakan salah satu acara ＿＿＿ paling terkenal di seluruh Taiwan.",
+   "q": "\"Bunga Api Beehive Yanshuei (Yanshui)\" disenaraikan sebagai perayaan rakyat ketiga terbesar di dunia dan merupakan salah satu acara ＿＿＿ paling terkenal di seluruh Taiwan.",
    "o": [
     "keagamaan",
     "wisata",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "paspot anda dan Kad Pelancong TAIPEI 101, anda boleh mendapat banyak tawaranistimewa, termasuk 10% diskaun untuk tiket balai cerap TAIPEI 101!",
+   "q": "paspot anda dan Kad Pelancong TAIPEI 101, anda boleh mendapat banyak tawaran istimewa, termasuk 10% diskaun untuk tiket balai cerap TAIPEI 101!",
    "o": [
     "Simpan",
     "Belikan",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Mata air panas Xinbeitou merupakan salah sebuah mata air panas termal tulen purba yang keluardari bumi Taiwan. Erti dari kata tulen ialah:",
+   "q": "Mata air panas Xinbeitou merupakan salah sebuah mata air panas termal tulen purba yang keluar dari bumi Taiwan. Erti dari kata tulen ialah:",
    "o": [
     "Murni",
     "Cahaya",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Salah satu bentuk hiburan ialah berjalan-jalan di pasar-pasar malam yang hingar-bingar. Erti darikata hingar-bingar ialah:",
+   "q": "Salah satu bentuk hiburan ialah berjalan-jalan di pasar-pasar malam yang hingar-bingar. Erti dari kata hingar-bingar ialah:",
    "o": [
     "heboh",
     "sunyi",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Kerja sebagai seorang anggota ＿＿＿ adalah untuk menangkap dan membawa penjenayah kemuka pengadilan.",
+   "q": "Kerja sebagai seorang anggota ＿＿＿ adalah untuk menangkap dan membawa penjenayah ke muka pengadilan.",
    "o": [
     "tentera",
     "polis",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "\" ＿＿＿ Pak Adib dan isterinya akan berangkat ke Pasar Malam?\" tanya Haji Sudin kepadaisterinya.",
+   "q": "\" ＿＿＿ Pak Adib dan isterinya akan berangkat ke Pasar Malam?\" tanya Haji Sudin kepada isterinya.",
    "o": [
     "Bilakah",
     "Siapakah",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Puan Astrid Leong tidak tahu sama ada hendak memakai ceongsam ＿＿＿ baju kebaya untukmenghadiri konvokesyen anaknya.",
+   "q": "Puan Astrid Leong tidak tahu sama ada hendak memakai ceongsam ＿＿＿ baju kebaya untuk menghadiri konvokesyen anaknya.",
    "o": [
     "dan",
     "serta",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Keadaan di pasar itu penuh sesak dengan orang ramai ＿＿＿ pasar raya itu mengadakan jualanmurah.",
+   "q": "Keadaan di pasar itu penuh sesak dengan orang ramai ＿＿＿ pasar raya itu mengadakan jualan murah.",
    "o": [
     "kerana",
     "agar",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Oleh sebab hujan lebat, ＿＿＿ perjalanan ke Yeh Liu National Geographic Park terpaksadibatalkan.",
+   "q": "Oleh sebab hujan lebat, ＿＿＿ perjalanan ke Yeh Liu National Geographic Park terpaksa dibatalkan.",
    "o": [
     "atau",
     "melainkan",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Musim tengkujuh yang melanda pantai timur menyebabkan para nelayan kehilangan sumberpendapatan. Perkataan berlawan bagi tengkujuh ialah ＿＿＿ .",
+   "q": "Musim tengkujuh yang melanda pantai timur menyebabkan para nelayan kehilangan sumber pendapatan. Perkataan berlawan bagi tengkujuh ialah ＿＿＿ .",
    "o": [
     "kaki",
     "kemarau",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Kita hendaklah menutup telinga apabila kedengaran bunyi yang kuat agar ＿＿＿ telinga kita tidakcedera.",
+   "q": "Kita hendaklah menutup telinga apabila kedengaran bunyi yang kuat agar ＿＿＿ telinga kita tidak cedera.",
    "o": [
     "bergugus-gugus",
     "gegendang",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "\"Letakkan buku-buku ＿＿＿ di ＿＿＿ . Nanti saya akan menyusunkannya,\" kata Cikgu Maimunkepada ketua kelasnya yang berdiri di hadapan mejanya.",
+   "q": "\"Letakkan buku-buku ＿＿＿ di ＿＿＿ . Nanti saya akan menyusunkannya,\" kata Cikgu Maimun kepada ketua kelasnya yang berdiri di hadapan mejanya.",
    "o": [
     "itu…sini",
     "depan…itu",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Kebanyakan kedai tidak ada membekalkan beg plastik, jadi pelancong yang ingin membelibarang-barang harus membawa ＿＿＿ .",
+   "q": "Kebanyakan kedai tidak ada membekalkan beg plastik, jadi pelancong yang ingin membeli barang-barang harus membawa ＿＿＿ .",
    "o": [
     "beg sekolah",
     "piring",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Ali Mohamad telah ＿＿＿ pemain yang paling berbakat dalam acara badminton MajlisSukan-sukan Sekolah Malaysia pada tahun 2018.",
+   "q": "Ali Mohamad telah ＿＿＿ pemain yang paling berbakat dalam acara badminton Majlis Sukan-sukan Sekolah Malaysia pada tahun 2018.",
    "o": [
     "mendapat",
     "memandaikan",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "\" ＿＿＿ kah kakak saudara kamu? Kenapa dia berdiri bersendirian di ＿＿＿ ?\" tanya Paramkepada Siti sambil menunjuk ke arah pemuda berbaju kuning yang jauh darinya.",
+   "q": "\" ＿＿＿ kah kakak saudara kamu? Kenapa dia berdiri bersendirian di ＿＿＿ ?\" tanya Param kepada Siti sambil menunjuk ke arah pemuda berbaju kuning yang jauh darinya.",
    "o": [
     "Apa…sini",
     "Belok…situ",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Penoreh getah yang berpengalaman itu boleh menoreh dua ＿＿＿ pokok getah dalam masa limabelas minit.",
+   "q": "Penoreh getah yang berpengalaman itu boleh menoreh dua ＿＿＿ pokok getah dalam masa lima belas minit.",
    "o": [
     "kaki",
     "bentuk",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Bangunan TAIPEI 101 adalah bangunan ＿＿＿ di Taiwan, ramai pelancong suka melawat ketempat itu.",
+   "q": "Bangunan TAIPEI 101 adalah bangunan ＿＿＿ di Taiwan, ramai pelancong suka melawat ke tempat itu.",
    "o": [
     "terlihat",
     "tertinggi",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Pusat permainan komputer mudah mempengaruhi anak-anak muda. ＿＿＿ ibu bapa harusmengawasi kegiatan luar anak-anak mereka.",
+   "q": "Pusat permainan komputer mudah mempengaruhi anak-anak muda. ＿＿＿ ibu bapa harus mengawasi kegiatan luar anak-anak mereka.",
    "o": [
     "Walau bagaimana",
     "Biarpun begitu",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Esok kita mahu pergi ke Zoo Taipei, kita berkumpul ＿＿＿ dewan ＿＿＿ pukul lapan setengahpagi.",
+   "q": "Esok kita mahu pergi ke Zoo Taipei, kita berkumpul ＿＿＿ dewan ＿＿＿ pukul lapan setengah pagi.",
    "o": [
     "di…pada",
     "ke…kepada",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Pasukan A akhirnya mengangkat ＿＿＿ selepas bertarung selama sejam dalam kejohanan ragbiitu.",
+   "q": "Pasukan A akhirnya mengangkat ＿＿＿ selepas bertarung selama sejam dalam kejohanan ragbi itu.",
    "o": [
     "bendera putih",
     "kera sumbang",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Peringatan kepada pelancong-pelancong yang mahu pergi ke pantai Kenting esok,lupa ＿＿＿ baju renang dan tuala.",
+   "q": "Peringatan kepada pelancong-pelancong yang mahu pergi ke pantai Kenting esok, lupa ＿＿＿ baju renang dan tuala.",
    "o": [
     "jangan…membawa",
     "bukan…dibawa",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Cik Miya membeli sepuluh ＿＿＿ bunga, dua ＿＿＿ sarung tangan dan sebungus kacangmerah di pasaraya Carrefour.",
+   "q": "Cik Miya membeli sepuluh ＿＿＿ bunga, dua ＿＿＿ sarung tangan dan sebungus kacang merah di pasaraya Carrefour.",
    "o": [
     "buah…helai",
     "kuntum…pasang",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Kakak Aminah suka melancong, dia selalu berkongsi pengalamannya di ＿＿＿ negara dengankawannya.",
+   "q": "Kakak Aminah suka melancong, dia selalu berkongsi pengalamannya di ＿＿＿ negara dengan kawannya.",
    "o": [
     "situ",
     "luar",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Pemandu bas pelancong yang membawa pelancong-pelancong muslim, tidak dibenarkan memakaipakaian dengan ＿＿＿ .",
+   "q": "Pemandu bas pelancong yang membawa pelancong-pelancong muslim, tidak dibenarkan memakai pakaian dengan ＿＿＿ .",
    "o": [
     "baju ada lengan dan seluar panjang",
     "pakaian tidak boleh mendedahkan",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Sekiranya anda tergerak hati ingin melancong ke Taiwan buat kali pertama atau melawatinyasekali lagi, inilah peluang keemasan anda untuk melawat pulau ini. Erti dari kata peluang ialah:",
+   "q": "Sekiranya anda tergerak hati ingin melancong ke Taiwan buat kali pertama atau melawatinya sekali lagi, inilah peluang keemasan anda untuk melawat pulau ini. Erti dari kata peluang ialah:",
    "o": [
     "kesempatan",
     "keluasan",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Keseronokan yang dialami di Taiwan yang mempunyai iklim, budaya, warisan dan makanan yangberbeza, merupakan sesuatu yang boleh merapatkan hubungan di antara satu sama lain. Bukan ertidari kata keseronokan ialah:",
+   "q": "Keseronokan yang dialami di Taiwan yang mempunyai iklim, budaya, warisan dan makanan yang berbeza, merupakan sesuatu yang boleh merapatkan hubungan di antara satu sama lain. Bukan erti dari kata keseronokan ialah:",
    "o": [
     "kenikmatan",
     "kegembiraan",
@@ -1136,9 +1136,9 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "type": "single",
    "q": "Taiwan merupakan tempat bagi pelancong menjadi syurga buat shopaholics, kecuali:",
    "o": [
-    "banyak pusat membeli-belah yang besar dan rangkaian kedai boleh didapati di seluruh pulauTaiwan.",
+    "banyak pusat membeli-belah yang besar dan rangkaian kedai boleh didapati di seluruh pulau Taiwan.",
     "boleh membeli apa-apa sahaja yang anda perlukan.",
-    "pelbagai jenis pakaian yang berharga berpatutan, barangan kulit dan produk berjenama bolehdidapati di hujung jari anda.",
+    "pelbagai jenis pakaian yang berharga berpatutan, barangan kulit dan produk berjenama boleh didapati di hujung jari anda.",
     "tokoh-tokoh politik yang bermacam-macam."
    ],
    "a": 3,

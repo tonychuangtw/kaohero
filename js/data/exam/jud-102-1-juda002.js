@@ -449,7 +449,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "When our ancestors received the land from the bountiful hand of Nature, it was ＿＿＿ with a magnificent andall-pervading supply of valuable wild creatures.",
+   "q": "When our ancestors received the land from the bountiful hand of Nature, it was ＿＿＿ with a magnificent and all-pervading supply of valuable wild creatures.",
    "o": [
     "embraced",
     "endorsed",
@@ -463,7 +463,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "The terms “blue collar” and “white collar” are occupational ＿＿＿ that distinguish workers who perform manuallabor from workers who perform professional jobs.",
+   "q": "The terms “blue collar” and “white collar” are occupational ＿＿＿ that distinguish workers who perform manual labor from workers who perform professional jobs.",
    "o": [
     "engagements",
     "classifications",
@@ -477,7 +477,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "While we may notice slight ＿＿＿ in our eye color depending on our emotional state or what we wear, our eyecolor generally remains the same throughout our lives.",
+   "q": "While we may notice slight ＿＿＿ in our eye color depending on our emotional state or what we wear, our eye color generally remains the same throughout our lives.",
    "o": [
     "contradictions",
     "flexibilities",
@@ -491,7 +491,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "To avoid mixed-proficiency groups, the school used an English placement test to ensure that students in eachEnglish class were ＿＿＿ in their English proficiency.",
+   "q": "To avoid mixed-proficiency groups, the school used an English placement test to ensure that students in each English class were ＿＿＿ in their English proficiency.",
    "o": [
     "heterogeneous",
     "homogeneous",
@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Football is fun to watch because of its fast-paced action, but much of the sport’s ＿＿＿ is in the excitementbrought by the marching bands, cheerleaders, and costumed mascots.",
+   "q": "Football is fun to watch because of its fast-paced action, but much of the sport’s ＿＿＿ is in the excitement brought by the marching bands, cheerleaders, and costumed mascots.",
    "o": [
     "appeal",
     "capacity",
@@ -519,7 +519,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "College students worry about the uncertainty of entering the labor market during a ＿＿＿ when economic activityslows down and the unemployment rate rises.",
+   "q": "College students worry about the uncertainty of entering the labor market during a ＿＿＿ when economic activity slows down and the unemployment rate rises.",
    "o": [
     "cycle",
     "deadline",
@@ -547,11 +547,11 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The specter of politicians and judges meddling in the most private and intimate spheres of our lives is deeplyunappealing.",
+   "q": "The specter of politicians and judges meddling in the most private and intimate spheres of our lives is deeply unappealing.",
    "o": [
     "No one would welcome the prospect that our private and intimate affairs are interfered by politicians and judges.",
-    "Politicians and judges are not supposed to interfere with the private affairs of our lives except in the court ofappeal.",
-    "It is very unpleasant to know that politicians and judges are granted unquestionable authority over our privatelives.",
+    "Politicians and judges are not supposed to interfere with the private affairs of our lives except in the court of appeal.",
+    "It is very unpleasant to know that politicians and judges are granted unquestionable authority over our private lives.",
     "The job of supervising the private and intimate lives of politicians and judges is very unattractive."
    ],
    "a": 0,
@@ -575,12 +575,12 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Linguistically the Jicarillas are of the same stock as the Apache of Arizona; but here the relationship ceases, for thetwo peoples have virtually no knowledge of each other.",
+   "q": "Linguistically the Jicarillas are of the same stock as the Apache of Arizona; but here the relationship ceases, for the two peoples have virtually no knowledge of each other.",
    "o": [
-    "Although the Arizona Apache and the Jicarillas share the same linguistic root, they are actually unaware of eachother.",
-    "The language of the Jicarillas is similar to that of the Arizona Apache, but the relationship between the twogroups came to an end because they failed to understand each other.",
-    "The languages of the Jicarillas and the Arizona Apache have many common features, but the two groups nolonger share the same virtues.",
-    "The Jicarillas and the Arizona Apache have not only a common linguistic root but also similar social and culturalbackgrounds."
+    "Although the Arizona Apache and the Jicarillas share the same linguistic root, they are actually unaware of each other.",
+    "The language of the Jicarillas is similar to that of the Arizona Apache, but the relationship between the two groups came to an end because they failed to understand each other.",
+    "The languages of the Jicarillas and the Arizona Apache have many common features, but the two groups no longer share the same virtues.",
+    "The Jicarillas and the Arizona Apache have not only a common linguistic root but also similar social and cultural backgrounds."
    ],
    "a": 0,
    "exp": "✅ (A) 「of the same stock」在語言層面指同源。「here the relationship ceases」限定共同點僅止於此，兩族實際上對彼此幾乎一無所知。\n❌ (B) 把關聯僅止於語言誤讀成兩族曾有往來，後來才斷絕關係。\n❌ (C) 「virtually」意為幾乎，原文未談兩族是否有共同美德。\n❌ (D) 此項增添社會與文化背景相似的說法，超出原句限定的範圍。\n📚 出處：英文句意改寫，轉折與範圍限定「here the relationship ceases」"
@@ -606,8 +606,8 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "q": "Without a forgiving nature, there is little a poor memory can do to help one forgive and forget.",
    "o": [
     "It takes more than a poor memory to forgive other people and forget the hateful things they did to us.",
-    "Even with a poor memory, we won’t be able to forgive others for the hateful things they did to us unless we havea forgiving nature.",
-    "A forgiving nature and a poor memory work hand in hand to help people forgive others for the hateful thingsthey did to us.",
+    "Even with a poor memory, we won’t be able to forgive others for the hateful things they did to us unless we have a forgiving nature.",
+    "A forgiving nature and a poor memory work hand in hand to help people forgive others for the hateful things they did to us.",
     "Even before we can truly forgive others, it will be hard for us to forget the hateful things they did to us."
    ],
    "a": 1,

@@ -591,7 +591,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "近年來，臨床上會使用抗血管內皮細胞生長因子（anti-vascular endothelial growth factor,Anti-VEGF）的注射藥物治療下列那些疾病？①糖尿病黃斑部水腫 ②白內障 ③幼兒型青光眼④濕性老年性黃斑部病變（wet type age-related macular degeneration）",
+   "q": "近年來，臨床上會使用抗血管內皮細胞生長因子（anti-vascular endothelial growth factor, Anti-VEGF）的注射藥物治療下列那些疾病？①糖尿病黃斑部水腫 ②白內障 ③幼兒型青光眼④濕性老年性黃斑部病變（wet type age-related macular degeneration）",
    "o": [
     "①②",
     "③④",

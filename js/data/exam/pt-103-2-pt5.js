@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt5'] = {
    "o": [
     "肩胛附近區域的疼痛可能來自於頸椎椎間盤突出",
     "頸椎之小面關節疼痛常是頸部揮鞭式創傷（whiplash injury）常見的後遺症",
-    "頸髓病變（myelopathy）的患者在壓迫節以下，不會出現上運動神經元（upper motorneuron）徵候",
+    "頸髓病變（myelopathy）的患者在壓迫節以下，不會出現上運動神經元（upper motor neuron）徵候",
     "頸椎神經根病變（radiculopathy）的患者可能出現深腱反射降低的情形"
    ],
    "a": 2,
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何種問題的治療計畫中，最需要納入腰肌（psoas）與闊筋膜張肌（tensor fasciaelatae）的拉筋運動，並加強腹肌與臀大肌之肌力訓練？",
+   "q": "下列何種問題的治療計畫中，最需要納入腰肌（psoas）與闊筋膜張肌（tensor fasciae latae）的拉筋運動，並加強腹肌與臀大肌之肌力訓練？",
    "o": [
     "無名骨外展（innominate outflare）",
     "無名骨內收（innominate inflare）",
@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "針對適用伸直原則（extension bias）治療的急性背痛患者，進行神經鬆動技巧（nervemobilization）以維持神經活動度時，下列手法何者最正確？",
+   "q": "針對適用伸直原則（extension bias）治療的急性背痛患者，進行神經鬆動技巧（nerve mobilization）以維持神經活動度時，下列手法何者最正確？",
    "o": [
     "教導患者主動抬腿，同時伴隨間歇式屈膝與直膝動作",
     "教導患者主動進行直膝抬腿動作，同時伴隨間歇式踝背屈與蹠屈動作",
@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt5'] = {
     "棘突上（supraspinous）韌帶、棘突間（interspinous）韌帶、腸腰（iliolumbar）韌帶",
     "黃韌帶（ligamentum flavum）、後縱（posterior longitudinal）韌帶、腸腰（iliolumbar）韌帶",
     "關節囊（capsular）韌帶、棘突上（supraspinous）韌帶、前縱（anterior longitudinal）韌帶",
-    "後縱（posterior longitudinal）韌帶、棘突間（interspinous）韌帶、前縱（anteriorlongitudinal）韌帶"
+    "後縱（posterior longitudinal）韌帶、棘突間（interspinous）韌帶、前縱（anterior longitudinal）韌帶"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：腰椎前彎時後方結構被拉長，最易受傷者為棘突上韌帶、棘突間韌帶及腸腰韌帶，此三者在屈曲時承受最大張力而扭傷。\n❌ (B) 黃韌帶與後縱韌帶位於椎管內，前彎時張力增加有限，且非典型前彎傷害標的。\n❌ (C) 前縱韌帶位於椎體前緣，於後仰時才被拉緊，前彎時反而放鬆不易受傷。\n❌ (D) 前縱韌帶於前彎時放鬆，且後縱韌帶非主要受力結構，組合不符。\n📚 出處：骨科物理治療學「腰椎韌帶解剖與傷害機轉」；Neumann 肌肉骨骼系統運動學腰椎章節。"
@@ -448,8 +448,8 @@ window.APP_EXAM_PAPERS['pt-103-2-pt5'] = {
    "o": [
     "肩夾擠症與胸小肌功能在臨床上無顯著的相關性",
     "肩夾擠症之疼痛，造成不正常之胸小肌代償現象，限制肱骨頭在盂肱關節上抬時的正常位移，造成肩關節活動度降低",
-    "胸小肌緊縮限制盂肱關節上抬時肩胛骨的正常上轉後傾（upward rotation and posteriortilt）動作，造成肱骨頭與肩峰的不正常接觸，易引發肩夾擠",
-    "胸小肌肌力不足，造成盂肱關節上抬時，肱骨頭不正常向上位移（upwarddisplacement），造成肩夾擠"
+    "胸小肌緊縮限制盂肱關節上抬時肩胛骨的正常上轉後傾（upward rotation and posterior tilt）動作，造成肱骨頭與肩峰的不正常接觸，易引發肩夾擠",
+    "胸小肌肌力不足，造成盂肱關節上抬時，肱骨頭不正常向上位移（upward displacement），造成肩夾擠"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：胸小肌緊縮會限制肩胛骨在肱骨上抬時所需的上轉與後傾，使肩峰下空間變窄，肱骨頭與肩峰不正常接觸，因而引發夾擠。\n❌ (A) 臨床上胸小肌緊縮與肩夾擠具顯著相關，已有多篇研究支持，敘述錯誤。\n❌ (B) 因果方向錯誤，是胸小肌緊縮造成肩胛動作異常而引發夾擠，非疼痛造成代償。\n❌ (D) 胸小肌問題為過緊而非肌力不足，且機轉描述與實際不符。\n📚 出處：骨科物理治療學「肩夾擠症候群與肩胛運動障礙」；Sahrmann 動作系統障礙肩部章節。"
@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列那些原因與造成肱骨頭下壓機制（humeral head depressor mechanism）的缺損相關？①C5-C6神經根損傷（C5-C6 radiculopathy） ②上肩胛神經損傷（suprascapular nervepalsy） ③旋轉肌袖斷裂（rotator cuff tears） ④肱二頭肌長頭斷裂",
+   "q": "下列那些原因與造成肱骨頭下壓機制（humeral head depressor mechanism）的缺損相關？①C5-C6神經根損傷（C5-C6 radiculopathy） ②上肩胛神經損傷（suprascapular nerve palsy） ③旋轉肌袖斷裂（rotator cuff tears） ④肱二頭肌長頭斷裂",
    "o": [
     "僅①②④",
     "僅①②③",
@@ -754,7 +754,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "以髕骨肌腱重建前十字韌帶（ACL reconstruction with bone-patellar tendon-bonefixation），術後立即承重（weight bearing）對預後的影響為何？",
+   "q": "以髕骨肌腱重建前十字韌帶（ACL reconstruction with bone-patellar tendon-bone fixation），術後立即承重（weight bearing）對預後的影響為何？",
    "o": [
     "不會造成關節穩定度或功能的下降，且可減少術後軟組織不適的併發症",
     "不會造成關節穩定度或功能的下降，但可能增加術後軟組織不適的併發症",
@@ -978,7 +978,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "青少年棒球投手常見的肘部傷害包括下列那些？①內側上髁骨突炎（medial epicondylarapophysitis） ②肱骨小頭剝離性骨軟骨炎（osteochondrosis of the capitellum） ③尺骨肥大（hypertrophy of the ulna） ④鷹嘴突骨折（olecranon fracture）",
+   "q": "青少年棒球投手常見的肘部傷害包括下列那些？①內側上髁骨突炎（medial epicondylar apophysitis） ②肱骨小頭剝離性骨軟骨炎（osteochondrosis of the capitellum） ③尺骨肥大（hypertrophy of the ulna） ④鷹嘴突骨折（olecranon fracture）",
    "o": [
     "僅①②③",
     "僅①②④",
@@ -1076,7 +1076,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "有關燒傷病患的疤痕照護，下列敘述那些正確？①絕大多數深層之部分厚度（deep partialthickness）燒傷的傷口，都需穿戴壓力衣 ②壓力衣應一直穿戴至傷口成熟為止，可能需一年至一年半 ③還有大面積開放傷口（open wound）時，可用繃帶包紮取代壓力衣 ④壓力衣的壓力，至少要50 mmHg",
+   "q": "有關燒傷病患的疤痕照護，下列敘述那些正確？①絕大多數深層之部分厚度（deep partial thickness）燒傷的傷口，都需穿戴壓力衣 ②壓力衣應一直穿戴至傷口成熟為止，可能需一年至一年半 ③還有大面積開放傷口（open wound）時，可用繃帶包紮取代壓力衣 ④壓力衣的壓力，至少要50 mmHg",
    "o": [
     "僅①②③",
     "僅②③④",

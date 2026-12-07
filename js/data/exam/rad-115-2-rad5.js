@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列工具何者適合用於量測3D近接治療計畫系統，所計算之等劑量曲線分布？①TLD ②diodedetector ③Farmer type chamber ④Well type chamber",
+   "q": "下列工具何者適合用於量測3D近接治療計畫系統，所計算之等劑量曲線分布？①TLD ②diode detector ③Farmer type chamber ④Well type chamber",
    "o": [
     "僅①②",
     "僅③④",

@@ -862,7 +862,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Infectious mononucleosis的血液檢驗變化包括下列何者？①lymphocytosis ②pleomorphic atypicallymphocytes ③antibody against EBV ④heterophile antibody",
+   "q": "Infectious mononucleosis的血液檢驗變化包括下列何者？①lymphocytosis ②pleomorphic atypical lymphocytes ③antibody against EBV ④heterophile antibody",
    "o": [
     "①②③④",
     "僅①②③",

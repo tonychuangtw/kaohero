@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c013'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "The death ＿＿＿ in the train derailment accident rose to 50 after the body of the last passenger trapped inside hadbeen found.",
+   "q": "The death ＿＿＿ in the train derailment accident rose to 50 after the body of the last passenger trapped inside had been found.",
    "o": [
     "fall",
     "tow",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c013'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Wildfires on the mountains are fairly common during the hot, dry summer months but are sometimes fanned intohuge, uncontrollable ＿＿＿ by strong winds.",
+   "q": "Wildfires on the mountains are fairly common during the hot, dry summer months but are sometimes fanned into huge, uncontrollable ＿＿＿ by strong winds.",
    "o": [
     "blazes",
     "flashes",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c013'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Fire Services Act has been incorporated for ＿＿＿ fire disaster and providing rescue operation and first aid tomaintain public safety, and protect life and property of the people.",
+   "q": "Fire Services Act has been incorporated for ＿＿＿ fire disaster and providing rescue operation and first aid to maintain public safety, and protect life and property of the people.",
    "o": [
     "presenting",
     "pretending",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c013'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Older adults and people of any age who have serious underlying medical conditions may be at higher risk for moreserious ＿＿＿ from COVID-19.",
+   "q": "Older adults and people of any age who have serious underlying medical conditions may be at higher risk for more serious ＿＿＿ from COVID-19.",
    "o": [
     "applications",
     "complications",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c013'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "To maximize passive fire ＿＿＿ of buildings, building materials and furnishings are tested for fire-resistance,combustibility and flammability.",
+   "q": "To maximize passive fire ＿＿＿ of buildings, building materials and furnishings are tested for fire-resistance, combustibility and flammability.",
    "o": [
     "direction",
     "protection",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "An Emergency Medical Service (or EMS) does not exist in isolation, but is ＿＿＿ with other services and systemsintended to maintain and enhance the community's health and safety.",
+   "q": "An Emergency Medical Service (or EMS) does not exist in isolation, but is ＿＿＿ with other services and systems intended to maintain and enhance the community's health and safety.",
    "o": [
     "framed",
     "informed",

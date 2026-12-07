@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列疾病何者會有口顏部肉芽腫病（orofacial granulomafosis），且最有可能與胃腸病變（gastrointestinallesions）有關？",
+   "q": "下列疾病何者會有口顏部肉芽腫病（orofacial granulomafosis），且最有可能與胃腸病變（gastrointestinal lesions）有關？",
    "o": [
     "肺結核（tuberculosis）",
     "克隆氏病（Crohn's disease）",
@@ -390,7 +390,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent2'] = {
    "q": "下列關於erythema multiforme的敘述，何者錯誤？",
    "o": [
     "臨床醫師可以在50%的病例中，發現患者發病之前曾有單純疱疹病毒（herpes simplex virus）的感染或是服用過某些藥物",
-    "嚴重的病例可能是由於服用某些藥物所引起，會影響包括生殖器及眼睛的黏膜，又稱為Peutz-Jegherssyndrome",
+    "嚴重的病例可能是由於服用某些藥物所引起，會影響包括生殖器及眼睛的黏膜，又稱為Peutz-Jeghers syndrome",
     "一部分的病人除了有口腔徵兆外，還會有皮膚上的病灶，稱為target lesion",
     "大部分早期病患都以全身性類固醇治療"
    ],
@@ -626,7 +626,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述何者正確？①在複合樹脂中，coupling agent的作用是將filler與樹脂結合 ②最常用organic siliconcompounds稱為silane作為coupling agent ③複合樹脂的filler通常是無機的成分 ④複合樹脂中常用camphorquinone以作為photo-activator",
+   "q": "下列敘述何者正確？①在複合樹脂中，coupling agent的作用是將filler與樹脂結合 ②最常用organic silicon compounds稱為silane作為coupling agent ③複合樹脂的filler通常是無機的成分 ④複合樹脂中常用camphorquinone以作為photo-activator",
    "o": [
     "僅①②",
     "僅①③④",

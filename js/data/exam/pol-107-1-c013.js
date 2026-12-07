@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Do not park in front of fire ＿＿＿ ; otherwise, firefighters may smash the car windows to feed the hose throughyour car in an emergency.",
+   "q": "Do not park in front of fire ＿＿＿ ; otherwise, firefighters may smash the car windows to feed the hose through your car in an emergency.",
    "o": [
     "hydrants",
     "reservoirs",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "These function-oriented firefighter squadrons are specialized in rescue in various ＿＿＿ , including rescue onland, on water, in the mountains and in the air.",
+   "q": "These function-oriented firefighter squadrons are specialized in rescue in various ＿＿＿ , including rescue on land, on water, in the mountains and in the air.",
    "o": [
     "factors",
     "domains",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "The new ＿＿＿ surveillance unit is the first in the country to use drones to watch over disaster scenes andprovide vital information for the commanders.",
+   "q": "The new ＿＿＿ surveillance unit is the first in the country to use drones to watch over disaster scenes and provide vital information for the commanders.",
    "o": [
     "aerial",
     "avatar",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Smoke is thought to be the main cause of death in fires. If fires can be rapidly ＿＿＿ and extinguished, thenumber of deaths can be greatly reduced.",
+   "q": "Smoke is thought to be the main cause of death in fires. If fires can be rapidly ＿＿＿ and extinguished, the number of deaths can be greatly reduced.",
    "o": [
     "diverged",
     "postponed",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The driver who escaped from the bus that exploded last Friday died from ＿＿＿ arising from his burns lastnight.",
+   "q": "The driver who escaped from the bus that exploded last Friday died from ＿＿＿ arising from his burns last night.",
    "o": [
     "intrusions",
     "interferences",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "HIV patients must make their conditions known. If they hide their conditions ＿＿＿ , the health of theemergency medical technicians on an ambulance may be endangered.",
+   "q": "HIV patients must make their conditions known. If they hide their conditions ＿＿＿ , the health of the emergency medical technicians on an ambulance may be endangered.",
    "o": [
     "imprecisely",
     "impressively",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following responses is unsuitable?Informant: The building is on fire!Deputy desk:",
+   "q": "Which of the following responses is unsuitable? Informant: The building is on fire! Deputy desk:",
    "o": [
     "Please stay calm. We will do our best to help you.",
     "Jump off the building immediately.",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "If you are trapped under debris following an earthquake, shouting can cause you to ＿＿＿ dangerous amountsof dust.",
+   "q": "If you are trapped under debris following an earthquake, shouting can cause you to ＿＿＿ dangerous amounts of dust.",
    "o": [
     "inhale",
     "exhale",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "According to fire dynamics, which of the following terms refers to “the transition to a state of total surfaceinvolvement in a fire of combustible material within an enclosure from the growth period to the fully developedstage in fire development”?",
+   "q": "According to fire dynamics, which of the following terms refers to “the transition to a state of total surface involvement in a fire of combustible material within an enclosure from the growth period to the fully developed stage in fire development”?",
    "o": [
     "Heat release rate",
     "Flashover",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Fireman: What ＿＿＿ does he have?Passerby: He has the breathing difficulty.",
+   "q": "Fireman: What ＿＿＿ does he have? Passerby: He has the breathing difficulty.",
    "o": [
     "syllabus",
     "symptoms",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Civilian: Mrs. Lee has labor pains in the abdomen. It seems that she is going to ＿＿＿ a baby.Fire department: Ask her to relax and breathe through her mouth. Tell her not to push. Reassure Mrs. Lee. Tellher you have dispatched aid.",
+   "q": "Civilian: Mrs. Lee has labor pains in the abdomen. It seems that she is going to ＿＿＿ a baby.Fire department: Ask her to relax and breathe through her mouth. Tell her not to push. Reassure Mrs. Lee. Tell her you have dispatched aid.",
    "o": [
     "discharge",
     "release",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Civilian: Someone is about to commit suicide by jumping off a building!Fire department: We will dispatch ＿＿＿ to you right now.",
+   "q": "Civilian: Someone is about to commit suicide by jumping off a building! Fire department: We will dispatch ＿＿＿ to you right now.",
    "o": [
     "propellers",
     "paramedics",

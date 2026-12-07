@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "患有創傷性腦傷的陳先生正處於認知復原的中期（Rancho 認知功能四和五級），DeRuyter 和 Kennedy（ 1991 ） 建 議 下 列 何 項 溝 通 目 的 之 語 彙 對 陳 先 生 比 較 重 要 ？ ① 表 達 需 求 （ communication ofneeds/wants） ②訊息傳遞（information transferring） ③社會親密（social closeness） ④社交禮儀（social etiquette）",
+   "q": "患有創傷性腦傷的陳先生正處於認知復原的中期（Rancho 認知功能四和五級），DeRuyter 和 Kennedy（ 1991 ） 建 議 下 列 何 項 溝 通 目 的 之 語 彙 對 陳 先 生 比 較 重 要 ？ ① 表 達 需 求 （ communication of needs/wants） ②訊息傳遞（information transferring） ③社會親密（social closeness） ④社交禮儀（social etiquette）",
    "o": [
     "①②",
     "③④",
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "關於世界衛生組織（WHO）於 2001 年公布之國際健康功能與身心障礙分類（International Classificationof Functioning, Disability, and Health, ICF），下列何項描述正確？",
+   "q": "關於世界衛生組織（WHO）於 2001 年公布之國際健康功能與身心障礙分類（International Classification of Functioning, Disability, and Health, ICF），下列何項描述正確？",
    "o": [
     "單一目的性之分類系統",
     "著重於功能喪失的原因",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "世界衛生組織（WHO）建議之國際健康功能與身心障礙分類：孩童與青少年版（InternationalClassification of Functioning, Disability and Health for Children and Youth, ICF-CY）第二層級代碼能用於調查和健康成效評估。下列那一層級代碼可以用於評估復健結果？",
+   "q": "世界衛生組織（WHO）建議之國際健康功能與身心障礙分類：孩童與青少年版（International Classification of Functioning, Disability and Health for Children and Youth, ICF-CY）第二層級代碼能用於調查和健康成效評估。下列那一層級代碼可以用於評估復健結果？",
    "o": [
     "第一層級",
     "第三層級",

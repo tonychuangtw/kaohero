@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph5'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "49 歲男性，有 acute myeloid leukemia（AML）。接受 HLA 5/10 allogenic hematopoietic stem celltransplantation（allo HSCT），抗排斥藥包括 cyclosporine 與 mycophenolate mofetil，下列預防病毒感染之組合藥品何者最為適當？",
+   "q": "49 歲男性，有 acute myeloid leukemia（AML）。接受 HLA 5/10 allogenic hematopoietic stem cell transplantation（allo HSCT），抗排斥藥包括 cyclosporine 與 mycophenolate mofetil，下列預防病毒感染之組合藥品何者最為適當？",
    "o": [
     "letermovir 240 mg QD",
     "letermovir 240 mg QD＋valacyclovir",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "承上題，病人完成 allo HSCT 出院後約 3 週，因發燒、嚴重腹瀉再度住院，接受大腸鏡切片檢查，確診為 CMVcolitis，下列何者為最適當之治療藥品？",
+   "q": "承上題，病人完成 allo HSCT 出院後約 3 週，因發燒、嚴重腹瀉再度住院，接受大腸鏡切片檢查，確診為 CMV colitis，下列何者為最適當之治療藥品？",
    "o": [
     "valacyclovir",
     "famciclovir",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "69 歲林女士，有 atrial fibrillation、hypertension 和 type 2 DM 病史，目前服用 carvedilol 25 mgBID、enalapril 5 mg BID 和 metformin 500 mg BID。回診時，兩次血壓為 148/92 mmHg、145/84 mmHg，HR50 beats/min，urine albumin/creatinine ratio 400 mg/g。她抱怨上次回診後，胃灼熱、乾咳、便秘，尤其是在運動時感覺嚴重疲勞。有關她用藥的調整，下列何者最適當？",
+   "q": "69 歲林女士，有 atrial fibrillation、hypertension 和 type 2 DM 病史，目前服用 carvedilol 25 mg BID、enalapril 5 mg BID 和 metformin 500 mg BID。回診時，兩次血壓為 148/92 mmHg、145/84 mmHg，HR50 beats/min，urine albumin/creatinine ratio 400 mg/g。她抱怨上次回診後，胃灼熱、乾咳、便秘，尤其是在運動時感覺嚴重疲勞。有關她用藥的調整，下列何者最適當？",
    "o": [
     "只需將 carvedilol 由 25 mg BID 減量為 12.5 mg BID",
     "將 carvedilol 由 25 mg BID 減量為 12.5 mg BID，同時將 enalapril 5 mg BID 改為 irbesartan 300 mg QD",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "40 歲女性憂鬱症病人，長期服用 sertraline、bromazepam，憂鬱症發作時自行使用 moclobemide。某日因大量嘔吐和意識不清而送入急診，BP 80/35 mmHg，BT 41.5℃，HR 156 bpm，RR 33 breaths/min，coma scaleE3M4V3，肌肉僵直且不停冒汗。血液檢查：WBC 7,300/μL，Hgb 15.1 g/dL，platelet 400,000/uL，生化檢查：myoglobin 81.7 U/L，CPK 120 U/L，creatinine 1.2 mg/dL，Na 145 mEq/L，K 4.0 mEq/L。此病人發生了什麼事？給與何種藥物治療最適當？",
+   "q": "40 歲女性憂鬱症病人，長期服用 sertraline、bromazepam，憂鬱症發作時自行使用 moclobemide。某日因大量嘔吐和意識不清而送入急診，BP 80/35 mmHg，BT 41.5℃，HR 156 bpm，RR 33 breaths/min，coma scale E3M4V3，肌肉僵直且不停冒汗。血液檢查：WBC 7,300/μL，Hgb 15.1 g/dL，platelet 400,000/uL，生化檢查：myoglobin 81.7 U/L，CPK 120 U/L，creatinine 1.2 mg/dL，Na 145 mEq/L，K 4.0 mEq/L。此病人發生了什麼事？給與何種藥物治療最適當？",
    "o": [
     "neuroleptic malignant syndrome；dopamine antagonists",
     "neuroleptic malignant syndrome；dopamine agonists",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "60 歲男性，具有 hypertension 與 myocardial infarction 病史，肝腎功能正常，無特殊過敏史，血脂檢查如下：total cholesterol 204 mg/dL、LDL-C 140 mg/dL、TG 91 mg/dL。下列何者是適當的 lipidlowering therapy？",
+   "q": "60 歲男性，具有 hypertension 與 myocardial infarction 病史，肝腎功能正常，無特殊過敏史，血脂檢查如下：total cholesterol 204 mg/dL、LDL-C 140 mg/dL、TG 91 mg/dL。下列何者是適當的 lipid lowering therapy？",
    "o": [
     "fenofibrate 160 mg",
     "ezetimibe 10 mg",

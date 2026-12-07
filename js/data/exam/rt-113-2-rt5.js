@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "有關神經肌肉阻斷劑（neuromuscular blocker, NMB）在急性呼吸窘迫症候群（acute respiratorydistress syndrome, ARDS）的應用，下列敘述何者錯誤？",
+   "q": "有關神經肌肉阻斷劑（neuromuscular blocker, NMB）在急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）的應用，下列敘述何者錯誤？",
    "o": [
     "可以改善氧合（oxygenation）",
     "可以改善肺部的順從性（compliance）",
@@ -88,7 +88,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "一位病 因急性心肌梗塞併發肺水腫及急性呼吸衰竭，呼吸器的吸入氧分率為100%，動脈氧分壓為55 mmHg，動脈二氧化碳分壓為50 mm Hg，血壓為90/60 mm Hg且已使用高劑量的升壓劑藥物，下列何種設備較適合裝置？",
+   "q": "一位病 因急性心肌梗塞併發肺水腫及急性呼吸衰竭，呼吸器的吸入氧分率為100%，動脈氧分壓為55 mm Hg，動脈二氧化碳分壓為50 mm Hg，血壓為90/60 mm Hg且已使用高劑量的升壓劑藥物，下列何種設備較適合裝置？",
    "o": [
     "靜脈-動脈型體外膜性氧合機（VA-ECMO）",
     "靜脈-靜脈型體外膜性氧合機（VV-ECMO）",
@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是inflammatory shock syndrome？①cardiogenic shock ②septic shock ③anaphylacticshock ④hemorrhagic shock",
+   "q": "下列何者是inflammatory shock syndrome？①cardiogenic shock ②septic shock ③anaphylactic shock ④hemorrhagic shock",
    "o": [
     "①②",
     "③④",
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "未使用呼吸器的敗血症休克病人須升壓劑治療。有關治療目標，下列何者正確？①中央靜脈壓＝8～12 mmHg ②平均動脈壓≧65 mm Hg ③最低初始輸液（crystalloids）為20 mL/kg ④dopamine為第一線升壓劑",
+   "q": "未使用呼吸器的敗血症休克病人須升壓劑治療。有關治療目標，下列何者正確？①中央靜脈壓＝8～12 mm Hg ②平均動脈壓≧65 mm Hg ③最低初始輸液（crystalloids）為20 mL/kg ④dopamine為第一線升壓劑",
    "o": [
     "①③",
     "②④",
@@ -801,7 +801,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "q": "下列有關法洛式四重症（tetralogy of Fallot）的臨床表現和病程，何者錯誤？",
    "o": [
     "疾病的嚴重度不一，輕者多在幼年早期診斷，重者在新生兒就可診斷",
-    "典型症狀包括心雜音和間歇性的發紺發作（cyanotic spells），常見病童以膝觸胸的姿勢（knee-chestposition）或蹲下（squatting）減緩不適",
+    "典型症狀包括心雜音和間歇性的發紺發作（cyanotic spells），常見病童以膝觸胸的姿勢（knee-chest position）或蹲下（squatting）減緩不適",
     "胸部X光可見心臟呈現水袋狀（water-bottle sign）",
     "大部分法洛式四重症患者可用手術方式治療"
    ],

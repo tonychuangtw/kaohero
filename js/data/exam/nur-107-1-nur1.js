@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['nur-107-1-nur1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列甲狀腺病變中，何者的細胞核呈現出毛玻璃樣（ground-glass）的變化，且有明顯的核溝（nucleargroove）？",
+   "q": "下列甲狀腺病變中，何者的細胞核呈現出毛玻璃樣（ground-glass）的變化，且有明顯的核溝（nuclear groove）？",
    "o": [
     "濾泡狀癌（follicular carcinoma）",
     "髓狀癌（medullary carcinoma）",

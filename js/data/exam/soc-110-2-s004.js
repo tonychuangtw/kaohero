@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['soc-110-2-s004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "心理暨社會學派曾經提出了支持性技術（sustaining procedures） ＿＿＿ ，下列那些技術屬於支持性技術？①接納（acceptance） ②鼓勵（encouragement） ③實質伸援（reaching out） ④堅持（urgingor insisting） ⑤建議（making a suggestion）",
+   "q": "心理暨社會學派曾經提出了支持性技術（sustaining procedures） ＿＿＿ ，下列那些技術屬於支持性技術？①接納（acceptance） ②鼓勵（encouragement） ③實質伸援（reaching out） ④堅持（urging or insisting） ⑤建議（making a suggestion）",
    "o": [
     "①④⑤",
     "③④⑤",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['soc-110-2-s004'] = {
    "type": "single",
    "q": "團體成效評估，關於評量方式的敘述，下列何者正確？",
    "o": [
-    "內在效標（internal criterion）指的是評量與團體工作內容無直接有關的事項；外在效標（externalcriterion）則是指測量與團體工作內容有直接相關的變項",
+    "內在效標（internal criterion）指的是評量與團體工作內容無直接有關的事項；外在效標（external criterion）則是指測量與團體工作內容有直接相關的變項",
     "領導者是團體運作成敗的關鍵人物，有效的團體領導較傾向平衡式的領導即九九式領導，或統合式的領導即五五式領導",
     "針對領導效能觀察員觀察團體帶領者反應之評量，評量項目包括反應技巧、交互作用技巧、行動的技巧",
     "幫助成員對於團體領導者行為的有效性作一個深入了解，該量表稱之為「團體過程成員回饋表」"

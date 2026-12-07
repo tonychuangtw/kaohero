@@ -953,7 +953,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt1'] = {
    "q": "有關庫欣氏症候群（Cushing syndrome）之敘述，下列何者錯誤？",
    "o": [
     "如因庫欣氏病（Cushing disease）所引起的，血液中促腎上腺皮質素（adrenocorticotrophic hormone, ACTH）值會下降",
-    "如因腎上腺腺瘤（adrenocortical adenoma）所引起的，血液中促腎上腺皮質素（adrenocorticotrophic hormone,ACTH）值會下降",
+    "如因腎上腺腺瘤（adrenocortical adenoma）所引起的，血液中促腎上腺皮質素（adrenocorticotrophic hormone, ACTH）值會下降",
     "肺小細胞癌（small cell carcinoma）可引起此一症候群",
     "長期服用類固醇（steroid）藥物是臨床上造成此一症候群最常見的原因"
    ],

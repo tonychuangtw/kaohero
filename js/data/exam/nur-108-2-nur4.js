@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['nur-108-2-nur4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "彤彤，因母親懷孕 30 週時突然破水致早產，出生體重 1020 公克，併有腦室內出血（intraventricularhemorrhage, IVH），下列護理措施，何者錯誤？",
+   "q": "彤彤，因母親懷孕 30 週時突然破水致早產，出生體重 1020 公克，併有腦室內出血（intraventricular hemorrhage, IVH），下列護理措施，何者錯誤？",
    "o": [
     "抬高床頭 15～20 度，以減少顱內壓",
     "密切監測出血徵狀，如血壓降低、血比容下降",

@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['opt-109-1-opt4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "為減少硬式隱形眼鏡對角膜壓迫傷害及促進淚液交換，硬式隱形眼鏡片軸性邊緣淨空值（axial edgeclearance）至少要為何？",
+   "q": "為減少硬式隱形眼鏡對角膜壓迫傷害及促進淚液交換，硬式隱形眼鏡片軸性邊緣淨空值（axial edge clearance）至少要為何？",
    "o": [
     "30 - 50 μm",
     "60 - 80 μm",

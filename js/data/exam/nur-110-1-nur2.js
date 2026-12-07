@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['nur-110-1-nur2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "張小姐，30 歲，因過敏性眼瞼結膜炎，醫囑開立 Rinteron solution 1 gtt.O.U. q6h 及 Tetracycline oint.O.U. q6h，護理師進行眼藥滴入時，下列何者為正確給藥方式？",
+   "q": "張小姐，30 歲，因過敏性眼瞼結膜炎，醫囑開立 Rinteron solution 1 gtt.O.U. q6h 及 Tetracycline oint. O.U. q6h，護理師進行眼藥滴入時，下列何者為正確給藥方式？",
    "o": [
     "先以棉球由眼外眥往內眥擦拭分泌物",
     "先使用 Tetracycline oint.，再使用 Rinteron solution 1 gtt.",

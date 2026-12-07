@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['nut-108-1-nut3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "治療類風濕性關節炎，通常併用「疾病修飾抗風濕藥物」（Disease Modifying Anti-RheumaticDrug，DMARD），Methotrexate（MTX）即屬於此類。服用 MTX 通常會降低下列何種營養素血中濃度？",
+   "q": "治療類風濕性關節炎，通常併用「疾病修飾抗風濕藥物」（Disease Modifying Anti-Rheumatic Drug，DMARD），Methotrexate（MTX）即屬於此類。服用 MTX 通常會降低下列何種營養素血中濃度？",
    "o": [
     "鐵",
     "葉酸",

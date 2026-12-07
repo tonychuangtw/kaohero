@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['chu-109-1-e015'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "在某金融市場上，1 年期債券年利率為 2%，2 年期債券年利率為 3%，2 年期債券的流動性溢酬（liquiditypremium）為 1%。依據預期理論（expectations theory），1 年後的 1 年期債券利率為 ；另依據流動性溢酬理論（liquidity premium theory），1 年後的 1 年期債券利率為 。空格處依序填入：",
+   "q": "在某金融市場上，1 年期債券年利率為 2%，2 年期債券年利率為 3%，2 年期債券的流動性溢酬（liquidity premium）為 1%。依據預期理論（expectations theory），1 年後的 1 年期債券利率為 ；另依據流動性溢酬理論（liquidity premium theory），1 年後的 1 年期債券利率為 。空格處依序填入：",
    "o": [
     "2%, 2%",
     "2%, 4%",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['chu-109-1-e015'] = {
    "type": "single",
    "q": "下列敘述何者正確？",
    "o": [
-    "相較於貨幣制度，物物交換制度（barter system）的最大難題是交換雙方的需求要雙重吻合（doublecoincidence of wants）",
+    "相較於貨幣制度，物物交換制度（barter system）的最大難題是交換雙方的需求要雙重吻合（double coincidence of wants）",
     "信用卡俗稱塑膠貨幣，因此信用卡的使用額度將列入在我國中央銀行的廣義貨幣定義之中",
     "M1B 與 M₂ 年增率的消長常被用來推測股市資金動能的消長，金融實務界所謂的「黃金交叉」是指 M₂ 年增率高於 M1B 年增率的交叉點時",
     "郵政儲金匯業局只有存款業務沒有放款業務，是以郵政儲金總數並沒有計算在臺灣的廣義貨幣 M₂ 定義中"
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['chu-109-1-e015'] = {
    "o": [
     "到期期限在一年以下的短期債務工具交易市場稱為貨幣市場",
     "金融機構間的同業拆款屬於貨幣市場的金融交易工具",
-    "依照金融交易工具是否為首次發行，可將金融市場分為初級市場（primary market）與次級市場（secondarymarket）",
+    "依照金融交易工具是否為首次發行，可將金融市場分為初級市場（primary market）與次級市場（secondary market）",
     "股票上市一段時間後的現金增資（seasoned equity offerings）是屬於次級市場的範圍"
    ],
    "a": 3,

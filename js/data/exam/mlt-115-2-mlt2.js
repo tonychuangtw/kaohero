@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者參與紅血球細胞膜的錨蛋白（ankyrin）和 band 3 蛋白形成的垂直交互作用（verticalinteraction）？",
+   "q": "下列何者參與紅血球細胞膜的錨蛋白（ankyrin）和 band 3 蛋白形成的垂直交互作用（vertical interaction）？",
    "o": [
     "protein 4.1",
     "protein 4.2",
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Eosin-5'-maleimide（EMA）與紅血球的何種膜蛋白結合後，經流式細胞儀分析可協助 hereditaryspherocytosis 的診斷？",
+   "q": "Eosin-5'-maleimide（EMA）與紅血球的何種膜蛋白結合後，經流式細胞儀分析可協助 hereditary spherocytosis 的診斷？",
    "o": [
     "band 3",
     "ankyrin",
@@ -867,7 +867,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
    "type": "single",
    "q": "有關正常成人血管損傷後，受刺激的血小板產生的變化，下列何者錯誤？",
    "o": [
-    "血小板膜上的組織因子（tissue factor）進行移位及暴露出來，進而啟動凝血路徑（coagulationcascade）的進行",
+    "血小板膜上的組織因子（tissue factor）進行移位及暴露出來，進而啟動凝血路徑（coagulation cascade）的進行",
     "血小板表面 GPIIb/IIIa 的結構發生改變，促使血小板凝集",
     "血小板 dense granules 釋放 ADP 與血小板表面受器結合，進而影響鈣離子的移動及濃度變化",
     "血小板合成及分泌 thromboxane A2，以強化更多血小板的活化作用"

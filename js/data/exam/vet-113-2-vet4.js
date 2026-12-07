@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下圖（from Textbook of Veterinary Internal Medicine, Stephen J. Ettinger）為一隻犬以心電圖LeadII, 25 mm/sec, 1 cm = 1 mV所記錄之結果，其心跳數最接近以下那個數值？",
+   "q": "下圖（from Textbook of Veterinary Internal Medicine, Stephen J. Ettinger）為一隻犬以心電圖Lead II, 25 mm/sec, 1 cm = 1 mV所記錄之結果，其心跳數最接近以下那個數值？",
    "o": [
     "80/min",
     "70/min",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "一隻14歲未絕育雌貓，飼主發現牠食慾下降和活動力減少已逾2週，這兩天又出現頸部腹側屈曲（neckventroflexion）。這隻貓在3個月前已被診斷出患有慢性腎病（CKD），但未作任何治療。理學檢查未發現脫水現象，黏膜蒼白，體重2.5 公斤，心跳每分鐘 150次，血壓收縮壓165 mmHg。下表是患貓的血液和尿液檢查結果。根據International Renal Interest Society（IRIS）的分級，此貓的慢性腎病分級為：",
+   "q": "一隻14歲未絕育雌貓，飼主發現牠食慾下降和活動力減少已逾2週，這兩天又出現頸部腹側屈曲（neck ventroflexion）。這隻貓在3個月前已被診斷出患有慢性腎病（CKD），但未作任何治療。理學檢查未發現脫水現象，黏膜蒼白，體重2.5 公斤，心跳每分鐘 150次，血壓收縮壓165 mmHg。下表是患貓的血液和尿液檢查結果。根據International Renal Interest Society（IRIS）的分級，此貓的慢性腎病分級為：",
    "o": [
     "stage III borderline proteinuria hypertension",
     "stage III proteinuria severe hypertension",

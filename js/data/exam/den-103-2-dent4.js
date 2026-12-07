@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "咽腭帆關閉不全（velopharyngeal insufficiency）可應用上基底咽島瓣（superiorly basedpharyngeal flap）矯治，關於此術式之敘述，下列何者錯誤？",
+   "q": "咽腭帆關閉不全（velopharyngeal insufficiency）可應用上基底咽島瓣（superiorly based pharyngeal flap）矯治，關於此術式之敘述，下列何者錯誤？",
    "o": [
     "此島瓣嵌入軟腭而將鼻咽通道分隔成左右兩個側孔",
     "成功率約50%左右",
@@ -819,7 +819,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "依英國放射線保護協會（NRPB）之調查，一個人一年所受的背景輻射（backgroundradiation）劑量約為多少？",
+   "q": "依英國放射線保護協會（NRPB）之調查，一個人一年所受的背景輻射（background radiation）劑量約為多少？",
    "o": [
     "2 mSv",
     "6 mSv",
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "根據1990年ICRP的準則，非職業性曝露於放射線下，其年有效劑量（annual effectivedose）不得超過多少劑量，否則會造成皮膚永久性損傷？",
+   "q": "根據1990年ICRP的準則，非職業性曝露於放射線下，其年有效劑量（annual effective dose）不得超過多少劑量，否則會造成皮膚永久性損傷？",
    "o": [
     "2 mSv",
     "15 mSv",
@@ -1036,7 +1036,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列病變何者在放射線檢查時會發現大牙髓腔及根管（large pulp chambers and rootcanals）？",
+   "q": "下列病變何者在放射線檢查時會發現大牙髓腔及根管（large pulp chambers and root canals）？",
    "o": [
     "Taurodontism and osteomalacia",
     "Hyperthyroidism and hypoparathyroidism",

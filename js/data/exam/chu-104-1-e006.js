@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "An ocean tour that follows Darwin’s journeys would take you to see the unusual ＿＿＿ on remote islands in thePacific.",
+   "q": "An ocean tour that follows Darwin’s journeys would take you to see the unusual ＿＿＿ on remote islands in the Pacific.",
    "o": [
     "history museums",
     "natural species",

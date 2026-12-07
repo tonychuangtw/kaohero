@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "使用下列何種檢體檢測氯離子，最適合用來診斷病患是否罹患先天低氯血性鹼中毒（congenitalhypochloremic alkalosis）？",
+   "q": "使用下列何種檢體檢測氯離子，最適合用來診斷病患是否罹患先天低氯血性鹼中毒（congenital hypochloremic alkalosis）？",
    "o": [
     "血液",
     "尿液",
@@ -975,7 +975,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "在系統性發炎症候群（systemic inflammatory response syndrome, SIRS，或舊稱 acute-phaseresponse, APR）時，對血中維生素會有什麼樣的影響？",
+   "q": "在系統性發炎症候群（systemic inflammatory response syndrome, SIRS，或舊稱 acute-phase response, APR）時，對血中維生素會有什麼樣的影響？",
    "o": [
     "維生素 A 會上升",
     "維生素 C 會下降",

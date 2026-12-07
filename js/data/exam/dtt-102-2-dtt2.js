@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "根據美國牙醫學會（American Dental Association, ADA）的分類，高強度牙科硬石膏（high-strengthdental stone），屬於那一類牙用石膏製品（dental gypsum products）？",
+   "q": "根據美國牙醫學會（American Dental Association, ADA）的分類，高強度牙科硬石膏（high-strength dental stone），屬於那一類牙用石膏製品（dental gypsum products）？",
    "o": [
     "第二類（type II）",
     "第三類（type III）",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "根據 Siebert 對於缺牙殘留牙嵴形變（residual ridge deformity）的分類，下列何者是第一類缺損（ClassI defect）的分類？",
+   "q": "根據 Siebert 對於缺牙殘留牙嵴形變（residual ridge deformity）的分類，下列何者是第一類缺損（Class I defect）的分類？",
    "o": [
     "牙嵴頰舌側寬度與牙嵴高度不變",
     "牙嵴頰舌側寬度不變，牙嵴高度變低",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "A: Affedersiniz. Sizde taze süt var mı?B: ＿＿＿ . Ama size kahve kreması verebilirim.",
+   "q": "A: Affedersiniz. Sizde taze süt var mı? B: ＿＿＿ . Ama size kahve kreması verebilirim.",
    "o": [
     "Olmaz",
     "Olur",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Turist: Acaba fotoğraf çekebilir miyim?Görevli: Tabii. Fotoğraf çekebilirsiniz. Yalnız flaş kullanmak ＿＿＿ .",
+   "q": "Turist: Acaba fotoğraf çekebilir miyim? Görevli: Tabii. Fotoğraf çekebilirsiniz. Yalnız flaş kullanmak ＿＿＿ .",
    "o": [
     "lazım",
     "yasak",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "A: Vitrindekini beğendim. Bakabilir miyim?B: Tabii, kaç beden giyiyorsunuz?A: ＿＿＿ .",
+   "q": "A: Vitrindekini beğendim. Bakabilir miyim? B: Tabii, kaç beden giyiyorsunuz? A: ＿＿＿ .",
    "o": [
     "Ucuz olsun",
     "Bir kilo",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "A: Buyurun, size nasıl yardımcı olabilirim?B: ＿＿＿ var mı? Buraya ilk kez geldim.A: Maalesef kalmadı. Ama karşıda bir kitapçı var. Oradan bakabilirsiniz.B: Teşekkür ederim.",
+   "q": "A: Buyurun, size nasıl yardımcı olabilirim? B: ＿＿＿ var mı? Buraya ilk kez geldim. A: Maalesef kalmadı. Ama karşıda bir kitapçı var. Oradan bakabilirsiniz. B: Teşekkür ederim.",
    "o": [
     "Rezervasyonunuz",
     "Otobüs bileti",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Arkadaşlar, saatimize dikkat edelim. Otobüs saat iki buçukta kalkacak. ＿＿＿ burada buluşalım,tamam mı?",
+   "q": "Arkadaşlar, saatimize dikkat edelim. Otobüs saat iki buçukta kalkacak. ＿＿＿ burada buluşalım, tamam mı?",
    "o": [
     "Ne zaman",
     "Sakın",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Türkçe, Türkiye Cumhuriyeti devletinin ＿＿＿ dil olması nedeniyle, Türk kökenli olan veolmayan bütün Türkiye Cumhuriyeti vatandaşlarının ortak dilidir.",
+   "q": "Türkçe, Türkiye Cumhuriyeti devletinin ＿＿＿ dil olması nedeniyle, Türk kökenli olan ve olmayan bütün Türkiye Cumhuriyeti vatandaşlarının ortak dilidir.",
    "o": [
     "tarihî",
     "resmî",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Yaz tatili için teyzemin evine gittim. Teyzemin çocukları ile top oynadık. Altı çizili kelimelerinyerine hangisi gelebilir?",
+   "q": "Yaz tatili için teyzemin evine gittim. Teyzemin çocukları ile top oynadık. Altı çizili kelimelerin yerine hangisi gelebilir?",
    "o": [
     "Arkadaşlarım",
     "Kuzenlerim",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "içilen ve içilmeyen seçeneklerin sunulduğu odalarda çay, kahve misafirler için ücretsizolarak bulunmaktadır.",
+   "q": "içilen ve içilmeyen seçeneklerin sunulduğu odalarda çay, kahve misafirler için ücretsiz olarak bulunmaktadır.",
    "o": [
     "Sigara",
     "Kettle",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "“Rahatsız edilmek istemeyenler, biraz da manzaranın tadını çıkaracaklar cam kenarınınmüdavimleri arasında.” tümcesinde “müdavim” sözcüğü ne anlama gelir?",
+   "q": "“Rahatsız edilmek istemeyenler, biraz da manzaranın tadını çıkaracaklar cam kenarının müdavimleri arasında.” tümcesinde “müdavim” sözcüğü ne anlama gelir?",
    "o": [
     "Bir işi sürekli yapan kimse",
     "İşini hep başkasına yaptıran kimse",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "Rahat bir uçuş deneyimini elde etmek için aşağıdaki hangisi yolcular tarafından alınan bir önlemdeğildir?",
+   "q": "Rahat bir uçuş deneyimini elde etmek için aşağıdaki hangisi yolcular tarafından alınan bir önlem değildir?",
    "o": [
     "Ücret ödeyip istediği koltuğu seçmek",
     "Uçağın check-in’i açılır açılmaz hemen koltuk seçmeye çalışmak",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "“Uçuş süresi uzadıkça orta koltuklar yolcuya azap haline gelmeye başlıyor.” tümcesinde “azap”sözcüğünün yerine hangi sözcük kullanılabilir?",
+   "q": "“Uçuş süresi uzadıkça orta koltuklar yolcuya azap haline gelmeye başlıyor.” tümcesinde “azap” sözcüğünün yerine hangi sözcük kullanılabilir?",
    "o": [
     "eziyet",
     "eğlence",

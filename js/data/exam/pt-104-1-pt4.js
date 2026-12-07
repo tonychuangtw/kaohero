@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "中風患者手部呈爪形的姿勢（clawed position），大小魚際肌（thenar, hypothenarmuscles）明顯萎縮，是屬於自主神經反射異常（reflex sympathetic dystrophy）的那一期？",
+   "q": "中風患者手部呈爪形的姿勢（clawed position），大小魚際肌（thenar, hypothenar muscles）明顯萎縮，是屬於自主神經反射異常（reflex sympathetic dystrophy）的那一期？",
    "o": [
     "I",
     "II",

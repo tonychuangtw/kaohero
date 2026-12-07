@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "歐伯氏測試（Ober's test）呈現陽性反應時，比較可能與下列何種問題相關？①大轉子滑囊炎（trochantericbursitis） ②坐骨滑囊炎（ischial bursitis） ③內側彈響髖症候群（internal snapping hip syndrome） ④外側彈響髖症候群（external snapping hip syndrome） ⑤髕股疼痛症候群（patellofemoral pain syndrome） ⑥髖關節不穩定（hip instability）",
+   "q": "歐伯氏測試（Ober's test）呈現陽性反應時，比較可能與下列何種問題相關？①大轉子滑囊炎（trochanteric bursitis） ②坐骨滑囊炎（ischial bursitis） ③內側彈響髖症候群（internal snapping hip syndrome） ④外側彈響髖症候群（external snapping hip syndrome） ⑤髕股疼痛症候群（patellofemoral pain syndrome） ⑥髖關節不穩定（hip instability）",
    "o": [
     "僅①③⑤",
     "僅②④⑥",
@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "步態站立期出現全碟倫伯格氏徵象（Trendelenburg sign），若懷疑是周圍神經病變造成的肌肉無力，須測試那些肌肉證實之？①腰方肌（quadratus lumborum） ②臀中肌 ③臀小肌 ④闊筋膜張肌（tensor fascialata） ⑤梨狀肌（piriformis）",
+   "q": "步態站立期出現全碟倫伯格氏徵象（Trendelenburg sign），若懷疑是周圍神經病變造成的肌肉無力，須測試那些肌肉證實之？①腰方肌（quadratus lumborum） ②臀中肌 ③臀小肌 ④闊筋膜張肌（tensor fascia lata） ⑤梨狀肌（piriformis）",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -907,7 +907,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt5'] = {
    "o": [
     "仰臥，執行股四頭肌定位等長收縮（quadriceps setting）運動",
     "仰臥，執行主動直膝抬腿運動",
-    "短坐姿，執行60～75度之主動膝關節最大阻力伸直運動（active resisted knee extension exercise in shortsitting）",
+    "短坐姿，執行60～75度之主動膝關節最大阻力伸直運動（active resisted knee extension exercise in short sitting）",
     "站姿， 執行0～45度蹲踞運動（squatting exercise）"
    ],
    "a": 2,

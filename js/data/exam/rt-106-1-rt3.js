@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "吸入 30 ℃ 氣體其絕對濕度（absolute humidity）或實際含水量為 20 mg/L，已知 30 ℃ 和 37 ℃ 時氣體之最大含水量（water-holding capacity）分別為 30 mg/L 和 44 mg/L，則此時之氣體相對濕度（relative humidity）、吸入體內後相對濕度（relativehumidity）以及humidity deficit分別為：",
+   "q": "吸入 30 ℃ 氣體其絕對濕度（absolute humidity）或實際含水量為 20 mg/L，已知 30 ℃ 和 37 ℃ 時氣體之最大含水量（water-holding capacity）分別為 30 mg/L 和 44 mg/L，則此時之氣體相對濕度（relative humidity）、吸入體內後相對濕度（relative humidity）以及humidity deficit分別為：",
    "o": [
     "57%、45%、24 mg/L",
     "57%、45%、10 mg/L",

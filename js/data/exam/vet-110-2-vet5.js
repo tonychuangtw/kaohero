@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "豬萎縮性鼻炎的致病機制，一般認為是下列那一種細菌先刺激豬隻鼻腔黏膜後，促使鼻甲骨對Pasteurellamultocida的真皮壞死性毒素（dermonecrotic toxin）感受性增加，最後導致鼻甲骨萎縮？",
+   "q": "豬萎縮性鼻炎的致病機制，一般認為是下列那一種細菌先刺激豬隻鼻腔黏膜後，促使鼻甲骨對Pasteurella multocida的真皮壞死性毒素（dermonecrotic toxin）感受性增加，最後導致鼻甲骨萎縮？",
    "o": [
     "Actinobacillus pleuropneumoniae",
     "Bordetella bronchiseptica",

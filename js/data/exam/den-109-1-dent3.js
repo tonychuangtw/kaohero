@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "左下顎第一與第二小臼齒需要根管再治療（圖A），圖B以X光平行儀（cone indicator）正角度照射（facialprojection），圖A與圖C為近心側往遠心側照射 （mesial projection），則左下顎第一小臼齒於根管再治療前遺漏了那一個根管？",
+   "q": "左下顎第一與第二小臼齒需要根管再治療（圖A），圖B以X光平行儀（cone indicator）正角度照射（facial projection），圖A與圖C為近心側往遠心側照射 （mesial projection），則左下顎第一小臼齒於根管再治療前遺漏了那一個根管？",
    "o": [
     "頰側根管（buccal canal）",
     "舌側根管（lingual canal）",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "患者因正中門齒外傷來院就診，根尖放射片及錐狀射束電腦斷層掃描（cone-beam computed tomography,CBCT）檢查，最可能的診斷為何？",
+   "q": "患者因正中門齒外傷來院就診，根尖放射片及錐狀射束電腦斷層掃描（cone-beam computed tomography, CBCT）檢查，最可能的診斷為何？",
    "o": [
     "側向脫位（lateral luxation）",
     "突出脫位（extrusive luxation）",
@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
    "type": "single",
    "q": "有關被動式注射筒根管沖洗（passive syringe irrigation）的敘述，何者正確？",
    "o": [
-    "根管沖洗液到達距離大約在沖洗針頭往根尖處約5 mm，因此建議針頭置於髓腔處根管開口（canalorifice），以避免沖洗液超出根管",
+    "根管沖洗液到達距離大約在沖洗針頭往根尖處約5 mm，因此建議針頭置於髓腔處根管開口（canal orifice），以避免沖洗液超出根管",
     "針頭粗細的選擇與根管大小有關，根管開口30號，建議使用23 gauge的針頭",
     "根管沖洗液到達距離大約在沖洗針頭往根尖處約1～1.5 mm，因此建議針頭置於根尖稍短於工作長度，以有效清潔根管",
     "以同樣的力量使用較小的針頭能有較強且遠的沖洗渦流，較能有效清潔根管"
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "關於牙菌斑形成階段的敘述，下列何者正確？①後天性牙釉質薄膜（acquired enamel pellicle）在刷牙後12小時開始形成 ②12-24小時左右，表面開始出現球狀菌（cocci） ③1-3天左右，絲狀菌叢（Filamentousbacteria）開始生長",
+   "q": "關於牙菌斑形成階段的敘述，下列何者正確？①後天性牙釉質薄膜（acquired enamel pellicle）在刷牙後12小時開始形成 ②12-24小時左右，表面開始出現球狀菌（cocci） ③1-3天左右，絲狀菌叢（Filamentous bacteria）開始生長",
    "o": [
     "僅①②",
     "僅①③",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示，傳統近心-咬合窩洞製備（MO tooth preparation）中，下列何者通常不會與牙齒表面（toothsurface）相連？",
+   "q": "如圖所示，傳統近心-咬合窩洞製備（MO tooth preparation）中，下列何者通常不會與牙齒表面（tooth surface）相連？",
    "o": [
     "頰側壁（buccal wall）",
     "遠心壁（distal wall）",
@@ -784,7 +784,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
    "type": "single",
    "q": "關於牙齦結締組織結構的敘述，下列何者錯誤？",
    "o": [
-    "蛋白多醣（proteoglycans）為基質的成分，呈現過碘酸希夫染色陽性反應（periodic acid-Schiff-positivereaction）",
+    "蛋白多醣（proteoglycans）為基質的成分，呈現過碘酸希夫染色陽性反應（periodic acid-Schiff-positive reaction）",
     "牙齦主要的結締組織纖維是第一型膠原纖維",
     "第三型膠原纖維用以連續基底膜的纖維與血管壁",
     "纖維黏連蛋白（fibronectin）為基質的成分，可幫助調節細胞的黏著與移動"

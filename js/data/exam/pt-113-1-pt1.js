@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列那一選項的肌肉與踝關節（ankle joint）的內翻（inversion）有關？①脛後肌（tibialisposterior） ②脛前肌（tibialis anterior） ③腓腸肌（gastrocnemius） ④腓短肌（fibularisbrevis） ⑤屈趾長肌（flexor digitorum longus）",
+   "q": "下列那一選項的肌肉與踝關節（ankle joint）的內翻（inversion）有關？①脛後肌（tibialis posterior） ②脛前肌（tibialis anterior） ③腓腸肌（gastrocnemius） ④腓短肌（fibularis brevis） ⑤屈趾長肌（flexor digitorum longus）",
    "o": [
     "①③",
     "①⑤",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌肉收縮，會造成肩關節的內旋（medial rotation）動作？①小圓肌（teres minor） ②大圓肌（teres major） ③肩胛下肌（subscapularis） ④棘下肌（infraspinatus） ⑤胸大肌（pectoralismajor）",
+   "q": "下列那些肌肉收縮，會造成肩關節的內旋（medial rotation）動作？①小圓肌（teres minor） ②大圓肌（teres major） ③肩胛下肌（subscapularis） ④棘下肌（infraspinatus） ⑤胸大肌（pectoralis major）",
    "o": [
     "①③⑤",
     "②③⑤",
@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt1'] = {
     "大部分梭外肌纖維由γ（gamma）運動神經元控制",
     "肌梭（muscle spindle）存在於梭外肌纖維，並提供有關肌纖維長度的本體感覺",
     "梭內肌纖維受伸展而產生感覺衝動，傳遞到脊髓後興奮α-運動神經元，引發牽張反射（stretch reflex）",
-    "肌梭（muscle spindle）對肌肉被牽張之速度的反應，肌梭內次要感覺神經纖維（flower-sprayendings）較主要感覺神經纖維（annulospiral nerve fiber）敏感"
+    "肌梭（muscle spindle）對肌肉被牽張之速度的反應，肌梭內次要感覺神經纖維（flower-spray endings）較主要感覺神經纖維（annulospiral nerve fiber）敏感"
    ],
    "a": 0,
    "alt": [
@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "依組織化學角度分類的肌肉有快速糖酵解（fast glycolytic, FG）、快速氧化糖酵解（fast oxidativeglycolytic, FOG）與慢氧化（slow oxidative, SO）三種纖維，下列何者錯誤？",
+   "q": "依組織化學角度分類的肌肉有快速糖酵解（fast glycolytic, FG）、快速氧化糖酵解（fast oxidative glycolytic, FOG）與慢氧化（slow oxidative, SO）三種纖維，下列何者錯誤？",
    "o": [
     "依據尺寸原則，肌肉被徵召的順序為 SO → FOG → FG",
     "FG所屬運動單元（motor unit）之神經元體積最大",
@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt1'] = {
    "o": [
     "快速疲乏（fast fatigable）運動單元具有大的神經元與支配較多的肌肉纖維",
     "快速疲乏（fast fatigable）運動單元產生抽搐反應（twitch response）到達尖峰值所需的時間約為100毫秒",
-    "快速－抗疲乏（fast fatigue-resistant）運動單元為支配快速氧化糖酵解（fast oxidativeglycolytic）肌纖維",
+    "快速－抗疲乏（fast fatigue-resistant）運動單元為支配快速氧化糖酵解（fast oxidative glycolytic）肌纖維",
     "快速－抗疲乏（fast fatigue-resistant）運動單元對抵抗神經衝動疲乏不超過1小時"
    ],
    "a": 1,
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "肱骨頭與骨幹所構成的傾角（inclination angle）及肱骨頭與肱骨遠端所構成的後傾角（retroversionangle）各約為幾度？",
+   "q": "肱骨頭與骨幹所構成的傾角（inclination angle）及肱骨頭與肱骨遠端所構成的後傾角（retroversion angle）各約為幾度？",
    "o": [
     "165度，30度",
     "165度，45度",
@@ -835,7 +835,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "在閉嘴過程，下頜骨上抬，需要那些肌肉參與？①外翼肌上頭纖維（superior head of lateralpterygoid） ②外翼肌下頭纖維（inferior head of lateral pterygoid） ③內翼肌（medialpterygoid） ④顳肌（temporalis） ⑤嚼肌（masseter） ⑥舌骨上肌群（suprahyoid muscles）",
+   "q": "在閉嘴過程，下頜骨上抬，需要那些肌肉參與？①外翼肌上頭纖維（superior head of lateral pterygoid） ②外翼肌下頭纖維（inferior head of lateral pterygoid） ③內翼肌（medial pterygoid） ④顳肌（temporalis） ⑤嚼肌（masseter） ⑥舌骨上肌群（suprahyoid muscles）",
    "o": [
     "①②⑥",
     "④⑤",

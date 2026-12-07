@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['nur-109-1-nur4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "李女士，子宮頸口開 4 公分，擬採腰椎硬脊膜外阻斷麻醉。護理師先行給予林格氏液 Lactated Ringer’ssolution 500 c.c.，其維持靜脈輸液的主要目的是：",
+   "q": "李女士，子宮頸口開 4 公分，擬採腰椎硬脊膜外阻斷麻醉。護理師先行給予林格氏液 Lactated Ringer’s solution 500 c.c.，其維持靜脈輸液的主要目的是：",
    "o": [
     "減輕噁心嘔吐",
     "預防血壓過低",

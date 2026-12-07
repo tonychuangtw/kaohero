@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot5'] = {
    "type": "single",
    "q": "小寶和同學遊戲時，即使同學生氣，小寶也無法發現別人的情緒狀態。當治療師欲評估及介入小寶的問題時，最應該先考慮採用那一個參考架構？",
    "o": [
-    "促進兒童職能的參考架構（frame of reference to enhance childhood occupations:SCOPE-IT）",
+    "促進兒童職能的參考架構（frame of reference to enhance childhood occupations: SCOPE-IT）",
     "獲得參考架構（acquisitional fame of reference）",
     "促進教學的參考架構（frame of reference to enhance teaching-learning）",
     "促進社會參與的參考架構（frame of reference to enhance social participation）"
@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列有關神經發展治療參考架構（frame of reference for neuro-developmental treatment,NDT）中徒手操作（handling）的敘述，何者錯誤？",
+   "q": "下列有關神經發展治療參考架構（frame of reference for neuro-developmental treatment, NDT）中徒手操作（handling）的敘述，何者錯誤？",
    "o": [
     "徒手操作時控制的關鍵點（key points of control）可能在近端 （肩、軀幹、骨盆）或遠端（頭、手、腳）",
     "當孩童有足夠的近端控制時，使用遠端的控制點（key points of control）才會有效",
@@ -220,7 +220,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot5'] = {
    "type": "single",
    "q": "下列有關如何處理練習變項以達到最佳挑戰點（optimal challenge point）的敘述，何者錯誤？",
    "o": [
-    "對於功能性困難低（low functional difficulty）的任務，學習初期使用區段式練習（blockedpractice）最為有效",
+    "對於功能性困難低（low functional difficulty）的任務，學習初期使用區段式練習（blocked practice）最為有效",
     "對於已具備某些任務技巧的學習者，隨機練習（random practice）較能保留任務的學習效果",
     "區段式結果之回饋（blocked knowledge of results）的學習效果較隨機式結果之回饋（random schedule of knowledge of results）的學習效果佳",
     "對於類別困難度高（high nominal difficulty）的任務，應即時頻繁提供練習的結果回饋（knowledge of results）最為有效，且效果的保留愈佳"
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "「小利是10歲具有注意力不足過動症的小男孩，由於注意力短暫，無法收拾好自己的房間，需要父母許多的協助才能參與社區活動」。根據職能治療實務架構（Occupational TherapyPractice Framework）第二版，小利是何職能領域（areas of occupation）有困難？",
+   "q": "「小利是10歲具有注意力不足過動症的小男孩，由於注意力短暫，無法收拾好自己的房間，需要父母許多的協助才能參與社區活動」。根據職能治療實務架構（Occupational Therapy Practice Framework）第二版，小利是何職能領域（areas of occupation）有困難？",
    "o": [
     "習慣",
     "情緒調節技巧",
@@ -532,7 +532,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot5'] = {
    "o": [
     "6歲的孩童可以展現戲劇性遊戲（dramatic play），會將每天的生活經驗、社會角色或童話故事在遊戲中演出來",
     "孩童在象徵性遊戲（symbolic play）階段及簡單建構性遊戲（simple constructive play）階段時，他們由單獨遊戲（solitary play）轉換至平行遊戲（parallel play）",
-    "10歲的孩童開始出現競爭性的運動（competitive sports）或參與服務性社團（serviceclubs）",
+    "10歲的孩童開始出現競爭性的運動（competitive sports）或參與服務性社團（service clubs）",
     "孩童的容器遊戲（container play）屬於感覺動作遊戲（sensorimotor play）階段"
    ],
    "a": 2,
@@ -561,7 +561,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot5'] = {
     "測驗測量抽象概念或建構的能力，稱為「效標關聯效度（criterion-related validity）」",
     "一般而言，再測信度（test-retest reliability）的施測時間間隔，對於年齡較小的嬰幼兒應在1週內，對於年齡較大的兒童則在2週內",
     "在評估治療療效時，應特別考量標準測量誤（standard error of measurement, SEM）及信賴區間（confidence interval）",
-    "新發展的測驗評估時間較短，若其與原始黃金標準測驗的同時效度高（concurrentvalidity），則顯示新測驗可能可以取代原始的黃金測驗"
+    "新發展的測驗評估時間較短，若其與原始黃金標準測驗的同時效度高（concurrent validity），則顯示新測驗可能可以取代原始的黃金測驗"
    ],
    "a": 0,
    "exp": "✅ (A) 測量抽象概念或建構（construct）的能力稱為建構效度（construct validity），非效標關聯效度，故敘述錯誤。\n❌ (B) 嬰幼兒變化快，再測間隔宜短（約1週內），較大兒童可2週內，敘述正確。\n❌ (C) 評估療效時須考量SEM與信賴區間，以判斷變化是否真實，敘述正確。\n❌ (D) 新測驗同時效度高，可支持其取代原黃金標準測驗，敘述正確。\n📚 出處：小兒職能治療學；標準化測驗心理計量特性"
@@ -867,7 +867,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "學校系統職能治療師可利用block scheduling的排課方式協助整合性服務（integratedservices）之執行，下列對此排課方式之敘述何者正確？",
+   "q": "學校系統職能治療師可利用block scheduling的排課方式協助整合性服務（integrated services）之執行，下列對此排課方式之敘述何者正確？",
    "o": [
     "將治療的療程安排在一個較長的教學時段中，讓職能治療師有足夠的時間執行治療計畫",
     "將治療療程分割，安排於不同區段的課程中，以漸進式方式執行治療計畫",

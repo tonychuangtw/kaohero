@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['loc-111-1-c029'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "某雙極性接面電晶體（BJT）在主動區（active region）的 β= 120，當此電晶體工作在飽和區（saturationregion）時，下列何者不可能是其 IC/IB 值？",
+   "q": "某雙極性接面電晶體（BJT）在主動區（active region）的 β= 120，當此電晶體工作在飽和區（saturation region）時，下列何者不可能是其 IC/IB 值？",
    "o": [
     "125",
     "115",

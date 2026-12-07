@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c008'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Many governments pass law to protect animals in danger, such as the tigers which are still ＿＿＿ hunted for theirfur.",
+   "q": "Many governments pass law to protect animals in danger, such as the tigers which are still ＿＿＿ hunted for their fur.",
    "o": [
     "immortally",
     "illegally",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c008'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Intellectual property laws protect rights of the creators of ＿＿＿ works such as writing, painting, photos, musicand movies.",
+   "q": "Intellectual property laws protect rights of the creators of ＿＿＿ works such as writing, painting, photos, music and movies.",
    "o": [
     "original",
     "instant",
@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Only after testimonial statements made by out-of-court declarants are tested in the crucible of cross-examination,may such evidence be ＿＿＿ in a criminal trial without violating the defendant’s confrontation rights.",
+   "q": "Only after testimonial statements made by out-of-court declarants are tested in the crucible of cross-examination, may such evidence be ＿＿＿ in a criminal trial without violating the defendant’s confrontation rights.",
    "o": [
     "admitted",
     "permitted",
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Death penalty or ＿＿＿ punishment is a legal process whereby a person is put to death by the law of the countryas a punishment for a crime.",
+   "q": "Death penalty or ＿＿＿ punishment is a legal process whereby a person is put to death by the law of the country as a punishment for a crime.",
    "o": [
     "common",
     "community",
@@ -626,7 +626,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c008'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "The right-of-way means the right of one vehicle or pedestrian to ＿＿＿ in a lawful manner on a public roadwayin preference to another vehicle or pedestrian.",
+   "q": "The right-of-way means the right of one vehicle or pedestrian to ＿＿＿ in a lawful manner on a public roadway in preference to another vehicle or pedestrian.",
    "o": [
     "parole",
     "patrol",
@@ -654,7 +654,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "When the police respond to a citizen’s report and learn that a crime has been ＿＿＿ , a preliminary investigationwill be initiated.",
+   "q": "When the police respond to a citizen’s report and learn that a crime has been ＿＿＿ , a preliminary investigation will be initiated.",
    "o": [
     "contained",
     "convicted",
@@ -682,7 +682,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c008'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Being married in one state but ＿＿＿ that valid marriage denied in another is one of the most perplexing anddistressing complications in the law of domestic relations.",
+   "q": "Being married in one state but ＿＿＿ that valid marriage denied in another is one of the most perplexing and distressing complications in the law of domestic relations.",
    "o": [
     "having",
     "being have",
@@ -696,7 +696,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c008'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Suicide ＿＿＿ cop is an act whereby a person takes a person captive and poses a threat to a police officer tocompel the officer to use deadly force to take his life.",
+   "q": "Suicide ＿＿＿ cop is an act whereby a person takes a person captive and poses a threat to a police officer to compel the officer to use deadly force to take his life.",
    "o": [
     "as",
     "on",

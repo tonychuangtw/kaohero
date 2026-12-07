@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Because John did not get enough exposure to sunlight, his test results showed that he was at the risk of vitaminD ＿＿＿ .",
+   "q": "Because John did not get enough exposure to sunlight, his test results showed that he was at the risk of vitamin D ＿＿＿ .",
    "o": [
     "deficiency",
     "superfluity",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "He didn’t feel any ＿＿＿ for his school days, which were nothing but exams and unreasonable expectations fromparents and teachers.",
+   "q": "He didn’t feel any ＿＿＿ for his school days, which were nothing but exams and unreasonable expectations from parents and teachers.",
    "o": [
     "commencement",
     "nostalgia",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "He lives in the immediate ＿＿＿ of the school, not only shortening the time on commuting but also sparing moretime for sleep.",
+   "q": "He lives in the immediate ＿＿＿ of the school, not only shortening the time on commuting but also sparing more time for sleep.",
    "o": [
     "veracity",
     "velocity",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Sarah has been a hard-working employee in the company, but ＿＿＿ speaking, she needs more professional expertisebefore she can be promoted.",
+   "q": "Sarah has been a hard-working employee in the company, but ＿＿＿ speaking, she needs more professional expertise before she can be promoted.",
    "o": [
     "frequently",
     "previously",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Lina is the leader of this group project; she needs to ＿＿＿ and help improve her group members’ workperformance.",
+   "q": "Lina is the leader of this group project; she needs to ＿＿＿ and help improve her group members’ work performance.",
    "o": [
     "boycott",
     "duplicate",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "We are often ＿＿＿ of the amount of salt we consume. Hence, we should check nutrition labels to see how muchsodium is in a product before purchasing it.",
+   "q": "We are often ＿＿＿ of the amount of salt we consume. Hence, we should check nutrition labels to see how much sodium is in a product before purchasing it.",
    "o": [
     "independent",
     "fond",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "According to the report, the government is to increase spending next year in a bid to stimulate domestic demandand GDP growth as exports might continue to fall due to a ＿＿＿ global economy.",
+   "q": "According to the report, the government is to increase spending next year in a bid to stimulate domestic demand and GDP growth as exports might continue to fall due to a ＿＿＿ global economy.",
    "o": [
     "booming",
     "sluggish",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "The high-tech company planned to _______ new program engineers who specialized in troubleshooting computersystems.",
+   "q": "The high-tech company planned to _______ new program engineers who specialized in troubleshooting computer systems.",
    "o": [
     "recur",
     "recollect",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "The lawyer’s ＿＿＿ argument, with its logical reasoning and supporting evidence, convinced the jury of hisclient’s innocence.",
+   "q": "The lawyer’s ＿＿＿ argument, with its logical reasoning and supporting evidence, convinced the jury of his client’s innocence.",
    "o": [
     "feeble",
     "ineffective",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The new smartphone ＿＿＿ a high-resolution camera that can capture great photographs even in low-lightconditions.",
+   "q": "The new smartphone ＿＿＿ a high-resolution camera that can capture great photographs even in low-light conditions.",
    "o": [
     "overthrows",
     "abandons",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Nowadays, it is essential for salespeople to learn some problem-solving ＿＿＿ to cope with difficult situationsthey will encounter in the workplace.",
+   "q": "Nowadays, it is essential for salespeople to learn some problem-solving ＿＿＿ to cope with difficult situations they will encounter in the workplace.",
    "o": [
     "facilities",
     "strategies",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The newly-married couple found it hard to save money because they had to spend a large ＿＿＿ of their budgeton food and rent.",
+   "q": "The newly-married couple found it hard to save money because they had to spend a large ＿＿＿ of their budget on food and rent.",
    "o": [
     "proportion",
     "proposal",
@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following is NOT done by ChatGPT designers in order to reducedisinformation?",
+   "q": "According to the passage, which of the following is NOT done by ChatGPT designers in order to reduce disinformation?",
    "o": [
     "Warning users that ChatGPT may sometimes respond with biased answers.",
     "Using humans and algorithms to check improper content generated by ChatGPT.",

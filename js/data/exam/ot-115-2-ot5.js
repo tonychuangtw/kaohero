@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列何者較適合用於因力氣不足而無法長時間使用一般鍵盤與滑鼠的孩童？①搖桿式滑鼠（joystickmouse） ②軌跡球滑鼠（trackball mouse） ③擴大型鍵盤（BigKeys keyboard） ④薄膜式鍵盤（membrane keyboard）",
+   "q": "下列何者較適合用於因力氣不足而無法長時間使用一般鍵盤與滑鼠的孩童？①搖桿式滑鼠（joystick mouse） ②軌跡球滑鼠（trackball mouse） ③擴大型鍵盤（BigKeys keyboard） ④薄膜式鍵盤（membrane keyboard）",
    "o": [
     "③④",
     "①③",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "小榮為 6 歲的重度腦性麻痺孩童，Gross Motor Function Classification System（GMFCS）為 5，ManualAbility Classification System for Children（MACS）為 4。職能治療師如欲介入小榮的進食技巧後，下列何者最適合用來當作成效評量工具？",
+   "q": "小榮為 6 歲的重度腦性麻痺孩童，Gross Motor Function Classification System（GMFCS）為 5，Manual Ability Classification System for Children（MACS）為 4。職能治療師如欲介入小榮的進食技巧後，下列何者最適合用來當作成效評量工具？",
    "o": [
     "Adaptive Behavior Assessment",
     "Goal Attainment Scales",
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列那些工具可用來評量孩童的日常生活活動（activities of daily living, ADL）？①目標達成量表（Goal Attainment Scaling） ②兒童生活功能量表－電腦化適性測驗（Pediatric Evaluation ofDisability Inventory Computer Adaptive Test, PEDI-CAT） ③兒童協助：責任、期待與支持（ChildrenHelping Out: Responsibilities, Expectations, and Supports） ④兒童職能自我評量（ChildOccupation Self-Assessment）",
+   "q": "下列那些工具可用來評量孩童的日常生活活動（activities of daily living, ADL）？①目標達成量表（Goal Attainment Scaling） ②兒童生活功能量表－電腦化適性測驗（Pediatric Evaluation of Disability Inventory Computer Adaptive Test, PEDI-CAT） ③兒童協助：責任、期待與支持（Children Helping Out: Responsibilities, Expectations, and Supports） ④兒童職能自我評量（Child Occupation Self-Assessment）",
    "o": [
     "①②③④",
     "僅①②③",
@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列有關教學介入反應（Response to Intervention, RTI）結合支持性多層次系統（Multi-Tiered Systemof Support, MTSS）之說明，何者敘述最適當？",
+   "q": "下列有關教學介入反應（Response to Intervention, RTI）結合支持性多層次系統（Multi-Tiered System of Support, MTSS）之說明，何者敘述最適當？",
    "o": [
     "MTSS 的第一層次提供全校性課業、行為以及社交支持，通常有 60％的學生可受益",
     "RTI 強調收集學童的進步資料以支持兒童於學業、日常生活以及休閒娛樂之表現",
@@ -1071,7 +1071,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "當發展性協調障礙兒童使用認知導向日常職能表現（Cognitive Orientation to daily OccupationalPerformance, CO-OP）介入學習騎腳踏車時，兒童一邊練習騎腳踏車，口中一直自言自語說「我會成功，再練習幾次我就會騎腳踏車了」，此為何種認知策略？",
+   "q": "當發展性協調障礙兒童使用認知導向日常職能表現（Cognitive Orientation to daily Occupational Performance, CO-OP）介入學習騎腳踏車時，兒童一邊練習騎腳踏車，口中一直自言自語說「我會成功，再練習幾次我就會騎腳踏車了」，此為何種認知策略？",
    "o": [
     "整體問題解決策略（global problem solving strategy）",
     "自我教練策略（self-coaching strategy）",
@@ -1085,7 +1085,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列疾病的患者，那些可能會出現社交障礙（social impairment）？①胎兒酒精類群障礙（Fetal AlcoholSpectrum Disorder） ②注意力不足過動症（Attention Deficit Hyperactivity Disorder） ③焦慮症（Anxiety Disorder） ④學習障礙（Learning Disabilities） ⑤情緒障礙症（Mood Disorders）",
+   "q": "下列疾病的患者，那些可能會出現社交障礙（social impairment）？①胎兒酒精類群障礙（Fetal Alcohol Spectrum Disorder） ②注意力不足過動症（Attention Deficit Hyperactivity Disorder） ③焦慮症（Anxiety Disorder） ④學習障礙（Learning Disabilities） ⑤情緒障礙症（Mood Disorders）",
    "o": [
     "僅②③④⑤",
     "僅②③⑤",

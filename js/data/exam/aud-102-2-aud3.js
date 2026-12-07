@@ -68,7 +68,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud3'] = {
     "外毛細胞（outer hair cell）、內毛細胞（inner hair cell）、聽神經（8th nerve fiber）",
     "內毛細胞（inner hair cell）、外毛細胞（outer hair cell）、外毛細胞（outer hair cell）與內毛細胞（inner hair cell）",
     "內毛細胞（inner hair cell）、外毛細胞（outer hair cell）、聽神經（8th nerve fiber）",
-    "外毛細胞（outer hair cell）、外毛細胞（outer hair cell）與內毛細胞（inner hair cell）、聽神經（8thnerve fiber）"
+    "外毛細胞（outer hair cell）、外毛細胞（outer hair cell）與內毛細胞（inner hair cell）、聽神經（8th nerve fiber）"
    ],
    "a": 3,
    "exp": "✅ (D) 耳蝸微音電位（CM）主要來自外毛細胞，總和電位（SP）有內、外毛細胞參與，複合動作電位（AP）則來自聽神經纖維同步放電。\n❌ (A) SP 的毛細胞來源還包括外毛細胞。\n❌ (B) 把 CM 的主要來源寫成內毛細胞，又把神經性的 AP 歸給毛細胞。\n❌ (C) AP 的來源正確，但 CM 主要來自外毛細胞，SP 也不限於外毛細胞。\n📚 出處：耳蝸電圖各成分的生理來源"

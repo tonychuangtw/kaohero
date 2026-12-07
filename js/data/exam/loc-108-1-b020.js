@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b020'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "目前食品生產管制策略中，用來預防、發現並降低問題最常用的方法為食品安全管制系統（HazardAnalysis and Critical Control Point, HACCP），由七項基本原則所組成，下列何者錯誤？",
+   "q": "目前食品生產管制策略中，用來預防、發現並降低問題最常用的方法為食品安全管制系統（Hazard Analysis and Critical Control Point, HACCP），由七項基本原則所組成，下列何者錯誤？",
    "o": [
     "健康評估",
     "決定管制重點",

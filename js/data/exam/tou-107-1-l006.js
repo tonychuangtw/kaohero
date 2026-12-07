@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Vendeur : Alors, je peux vous proposer ce modèle en M qui existe en bleu.Vous : ＿＿＿ ?",
+   "q": "Vendeur : Alors, je peux vous proposer ce modèle en M qui existe en bleu. Vous : ＿＿＿ ?",
    "o": [
     "Quelle est la taille",
     "Il est de quelle couleur",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Je travaille dans une agence de voyage. Je m’occupe des clients. Je vends des titres de transport etdes forfaits touristiques. Je suis ＿＿＿ .",
+   "q": "Je travaille dans une agence de voyage. Je m’occupe des clients. Je vends des titres de transport et des forfaits touristiques. Je suis ＿＿＿ .",
    "o": [
     "billettiste",
     "steward",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Lors de la réservation, vous devez préciser à votre client : « Les ＿＿＿ ne sont pas remboursablesen cas d’annulation de votre part. »",
+   "q": "Lors de la réservation, vous devez préciser à votre client : « Les ＿＿＿ ne sont pas remboursables en cas d’annulation de votre part. »",
    "o": [
     "forfaits",
     "commissions",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Vous informez un client mécontent que, s’il n’est pas satisfait de la qualité des services et qu’ilsouhaite porter plainte, il doit adresser ses ＿＿＿ au service des ventes.",
+   "q": "Vous informez un client mécontent que, s’il n’est pas satisfait de la qualité des services et qu’il souhaite porter plainte, il doit adresser ses ＿＿＿ au service des ventes.",
    "o": [
     "justifications",
     "indications",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Pour le mois de novembre, le(la/l’) ＿＿＿ culturel de la ville est très riche, avec de nombreuxconcerts et spectacles.",
+   "q": "Pour le mois de novembre, le(la/l’) ＿＿＿ culturel de la ville est très riche, avec de nombreux concerts et spectacles.",
    "o": [
     "affiche",
     "programme",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Le Dôme des Invalides, qui abrite le tombeau de ＿＿＿ est un monument incontournable dansl’espace parisien.",
+   "q": "Le Dôme des Invalides, qui abrite le tombeau de ＿＿＿ est un monument incontournable dans l’espace parisien.",
    "o": [
     "Louis XIV",
     "Henri IV",

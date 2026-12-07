@@ -104,7 +104,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "已知6 MeV的X光在軟組織中的質量衰減係數µ/ρ＝0.02743 cm²/g，軟組織的密度ρ＝1.040 g/cm³，則其平均自由行程（meanfree path）約為多少cm？",
+   "q": "已知6 MeV的X光在軟組織中的質量衰減係數µ/ρ＝0.02743 cm²/g，軟組織的密度ρ＝1.040 g/cm³，則其平均自由行程（mean free path）約為多少cm？",
    "o": [
     "35.05",
     "36.12",
@@ -317,7 +317,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "一頭頸部腫瘤之病患，使用6 MV之X光射束，進行兩側平行對照（parallel-opposed fields）治療，等中心點位置之照野為17cm×23 cm，病患治療體厚為16 cm，兩照野之比重相同，定在中軸位置之處方劑量為 200 cGy。應用下列TPR及PDD數據，試計算在距體表0.3 cm處之劑量為多少cGy？Depth 0.3 cm 1.5 cm 8.0 cm 15.7 cmTPR(20×20) 0.915 1.076 0.926 0.735PDD(20×20) 75.71 100.0 76.74 53.34",
+   "q": "一頭頸部腫瘤之病患，使用6 MV之X光射束，進行兩側平行對照（parallel-opposed fields）治療，等中心點位置之照野為17cm×23 cm，病患治療體厚為16 cm，兩照野之比重相同，定在中軸位置之處方劑量為 200 cGy。應用下列TPR及PDD數據，試計算在距體表0.3 cm處之劑量為多少cGy？Depth 0.3 cm 1.5 cm 8.0 cm 15.7 cm TPR(20×20) 0.915 1.076 0.926 0.735PDD(20×20) 75.71 100.0 76.74 53.34",
    "o": [
     "168",
     "178",
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "磁振造影技術中，使用梯度回訊（gradient echo）脈衝序列，應選擇下列何者，以便得到T1加權影像（T1-weightedimage）？",
+   "q": "磁振造影技術中，使用梯度回訊（gradient echo）脈衝序列，應選擇下列何者，以便得到T1加權影像（T1-weighted image）？",
    "o": [
     "翻轉角度小、TR長、TE長",
     "翻轉角度小、TR短、TE短",
@@ -711,7 +711,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "以同一偵檢器量測某輻射樣品10分鐘得計數為1420，量測90分鐘得背景計數為2520，其淨計數在68%信賴水準（confidencelevel）下之變異係數（coefficient of variation; CV）約為多少？",
+   "q": "以同一偵檢器量測某輻射樣品10分鐘得計數為1420，量測90分鐘得背景計數為2520，其淨計數在68%信賴水準（confidence level）下之變異係數（coefficient of variation; CV）約為多少？",
    "o": [
     "0.01",
     "0.03",

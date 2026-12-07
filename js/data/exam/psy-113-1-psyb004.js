@@ -535,7 +535,7 @@ window.APP_EXAM_PAPERS['psy-113-1-psyb004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "關於強迫症（obsessive-compulsive disorder）的「暴露及儀式行為防止法」（exposure and responseprevention, ERP）與藥物介入，下列敘述何者正確？",
+   "q": "關於強迫症（obsessive-compulsive disorder）的「暴露及儀式行為防止法」（exposure and response prevention, ERP）與藥物介入，下列敘述何者正確？",
    "o": [
     "藥物介入的療效較ERP好",
     "ERP通常從較不具威脅性的刺激開始",

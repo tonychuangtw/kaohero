@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability and Health, ICF）中所稱之身體功能與結構（body functions and structures），相當於職能治療實務架構（Occupational TherapyPratice Framework, OTPF, 2014）中的那些項目？",
+   "q": "國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability and Health, ICF）中所稱之身體功能與結構（body functions and structures），相當於職能治療實務架構（Occupational Therapy Pratice Framework, OTPF, 2014）中的那些項目？",
    "o": [
     "個案因素（client factors）和職能領域 （areas of occupation）",
     "表現技巧（performance skills）和職能領域（areas of occupation）",
@@ -699,7 +699,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot6'] = {
     "屬於杵臼（ball-and-socket）關節",
     "關節盂（glenoid fossa）形狀為上半部較寬、下半部較窄",
     "肱二頭肌（biceps brachii）較長的一端附著在關節盂（glenoid fossa）上方",
-    "喙肱韌帶（coracohumeral ligament）的主要功能之一是在休息狀態下，抵抗重力以避免肱骨頭（humeralhead）被往下拉"
+    "喙肱韌帶（coracohumeral ligament）的主要功能之一是在休息狀態下，抵抗重力以避免肱骨頭（humeral head）被往下拉"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：關節盂（glenoid fossa）呈倒梨形，上窄下寬，而非上寬下窄；故敘述錯誤。\n❌ (A) 肩關節屬杵臼（ball-and-socket）關節，敘述正確。\n❌ (C) 肱二頭肌長頭附著於關節盂上緣（supraglenoid tubercle），敘述正確。\n❌ (D) 喙肱韌帶可限制肱骨頭下移，在休息時抵抗重力，敘述正確。\n📚 出處：肩關節解剖學「glenoid fossa 構造與關節囊韌帶功能」。"
@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示，方向盤右轉時，左手由10點鐘方向移動到12點鐘方向，執行此動作之水平方向的力量是由那兩條肌肉收縮所致？①肱二頭肌（biceps brachii） ②肱三頭肌（triceps brachii） ③胸大肌（pectoralismajor） ④前三角肌（anterior deltoid）",
+   "q": "如圖所示，方向盤右轉時，左手由10點鐘方向移動到12點鐘方向，執行此動作之水平方向的力量是由那兩條肌肉收縮所致？①肱二頭肌（biceps brachii） ②肱三頭肌（triceps brachii） ③胸大肌（pectoralis major） ④前三角肌（anterior deltoid）",
    "o": [
     "①③",
     "①④",
