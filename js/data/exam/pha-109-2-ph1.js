@@ -863,7 +863,8 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
     "制酸"
    ],
    "a": 2,
-   "fig": "img/q/109100_305_11_60.webp"
+   "fig": "img/q/109100_305_11_60.webp",
+   "exp": "✅ (C) 此結構為 quinazolin-4-one 骨架，帶有 7-Cl 與 6-磺醯胺基（－SO₂NH₂），是以 C＝O 取代 thiazide 環上 SO₂ 的類 thiazide 利尿劑，如 quinethazone、metolazone。其抑制遠曲小管的 Na⁺/Cl⁻ 共同運輸蛋白，促進鈉與水排出而利尿。\n❌ (A) 同為 quinazolinone 的安眠藥 methaqualone，是在環上接甲基與芳基，並沒有 6-磺醯胺與 7-氯這組利尿劑的特徵基團。\n❌ (B) 抗炎藥如 NSAIDs 多為芳基烷酸類；celecoxib 雖有磺醯胺，但骨架是二芳基取代的雜環，與此結構不同。\n❌ (D) 制酸劑為氫氧化鋁、氫氧化鎂、碳酸鈣等無機鹼類，用以中和胃酸，與此有機結構無關。\n📚 出處：藥物化學－利尿劑（thiazide-like 利尿劑：quinazolinone 衍生物 quinethazone、metolazone）"
   },
   {
    "n": 61,

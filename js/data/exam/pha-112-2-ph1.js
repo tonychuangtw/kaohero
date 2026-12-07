@@ -876,7 +876,8 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
     "d"
    ],
    "a": 2,
-   "fig": "img/q/112100_305_11_61.webp"
+   "fig": "img/q/112100_305_11_61.webp",
+   "exp": "✅ (C) 在 acetazolamide 的 thiadiazole 環上 c 位置的氮導入甲基，即得 methazolamide。環的雙鍵移位成為 thiadiazoline，原本可解離的醯胺 N－H 消失，極性降低、脂溶性提高，因此較易滲透進入眼液，用於降低眼壓。\n❌ (A) a 為乙醯胺基的氮，methazolamide 的甲基不在此處，而是接在環上的氮；此醯胺氮在產物中成為亞胺型（C＝N）。\n❌ (B) b 為環上的硫，中性 thiadiazole 的硫若再接甲基會形成帶正電的鋶鹽，反而不利穿透生物膜。\n❌ (D) d 為磺醯胺的 －NH₂，是與碳酸酐酶活性中心鋅離子結合的必要基團，須保持未取代，甲基化會使活性大幅喪失。\n📚 出處：藥物化學－利尿劑（碳酸酐酶抑制劑 acetazolamide 與 methazolamide 之構效關係）"
   },
   {
    "n": 62,
@@ -991,7 +992,8 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
     "4"
    ],
    "a": 0,
-   "fig": "img/q/112100_305_11_69.webp"
+   "fig": "img/q/112100_305_11_69.webp",
+   "exp": "✅ (A) 位置 1 為吲哚環的 N－H，其孤對電子參與芳香環共振，親核性低，不是 tegaserod 進行 N-glucuronidation 的位置。Tegaserod 的直接葡萄糖醛酸結合發生在側鏈的胍基（guanidine）氮上，生成三種 N-glucuronide 異構物。\n❌ (B) 位置 2 為胺基胍側鏈上的氮，屬胍基系統的一部分，可與葡萄糖醛酸結合生成 N-glucuronide。\n❌ (C) 位置 3 為胍基的亞胺氮，可與葡萄糖醛酸結合生成 N-glucuronide。\n❌ (D) 位置 4 為胍基上連接戊基的氮，同樣可生成 N-glucuronide。\n📚 出處：藥物化學－腸胃道用藥（5-HT₄ 致效劑 tegaserod 之代謝：胍基 N-glucuronidation）"
   },
   {
    "n": 70,

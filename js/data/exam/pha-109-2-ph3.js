@@ -996,7 +996,8 @@ window.APP_EXAM_PAPERS['pha-109-2-ph3'] = {
     "volume of distribution: drug A= drug B= drug C"
    ],
    "a": 1,
-   "fig": "img/q/109100_305_33_70.webp"
+   "fig": "img/q/109100_305_33_70.webp",
+   "exp": "✅ (B) 輸注速率 R＝Css×CL（1 μg/mL＝1 mg/L）：A＝10×10＝100 mg/h，B＝50×5＝250 mg/h，C＝30×2＝60 mg/h，故 B＞A＞C，敘述正確。\n❌ (A) 到達穩定狀態的時間與半衰期成正比，半衰期為 A（10 h）＞B（5 h）＞C（2 h），故順序應為 A＞B＞C。\n❌ (C) 速效劑量＝Css×V：A≒10×144＝1440 mg，B≒50×36＝1800 mg，C≒30×5.8＝174 mg，應為 B＞A＞C。\n❌ (D) V＝CL×半衰期/0.693：A≒144 L，B≒36 L，C≒5.8 L，三者不相等，為 A＞B＞C。\n📚 出處：生物藥劑學與藥物動力學－靜脈輸注（輸注速率、速效劑量與穩定狀態）"
   },
   {
    "n": 71,
@@ -1097,7 +1098,8 @@ window.APP_EXAM_PAPERS['pha-109-2-ph3'] = {
     "20"
    ],
    "a": 1,
-   "fig": "img/q/109100_305_33_77.webp"
+   "fig": "img/q/109100_305_33_77.webp",
+   "exp": "✅ (B) 穩定狀態時 R＝Vmax×Css/(KM＋Css)，取倒數得 1/R＝(KM/Vmax)(1/Css)＋1/Vmax。圖中 1/Css＝0 時，縱軸截距 1/R＝0.1 h/mg，即 1/Vmax＝0.1，故 Vmax＝10 mg/h。\n❌ (A) 若 Vmax 為 5 mg/h，縱軸截距應為 0.2，與圖中的 0.1 不符。\n❌ (C) 若 Vmax 為 15 mg/h，縱軸截距應約為 0.067，與圖不符。\n❌ (D) 若 Vmax 為 20 mg/h，縱軸截距應為 0.05，與圖不符；注意圖的左側邊線是 1/Css＝−0.05，不是縱軸截距的位置。\n📚 出處：生物藥劑學與藥物動力學－非線性藥物動力學（Michaelis-Menten 方程式之雙倒數作圖）"
   },
   {
    "n": 78,

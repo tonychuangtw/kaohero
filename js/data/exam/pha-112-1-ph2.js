@@ -269,7 +269,8 @@ window.APP_EXAM_PAPERS['pha-112-1-ph2'] = {
     "4"
    ],
    "a": 0,
-   "fig": "img/q/112020_305_22_18.webp"
+   "fig": "img/q/112020_305_22_18.webp",
+   "exp": "✅ (A) OH 為推電子共振基，使鄰、對位電子密度增加、受遮蔽而化學位移變小；COOH 為拉電子基，使鄰、對位氫去遮蔽而位移變大，且鄰位受影響最明顯。1 號氫在 OH 鄰位，又在 COOH 對位，未受羧基鄰位的強去遮蔽，位移最小（約 7.0 ppm）。\n❌ (B) 2 號氫位於 OH 與 COOH 的間位，得不到 OH 推電子共振的遮蔽，位移較 1 號氫大（約 7.3 ppm）。\n❌ (C) 3 號氫雖在 OH 對位，但緊鄰 COOH，受羧基鄰位去遮蔽，位移較大。\n❌ (D) 4 號氫雖在 OH 鄰位，但同時在 COOH 鄰位，去遮蔽效應抵銷了部分遮蔽，位移仍大於 1 號氫。\n📚 出處：儀器分析－氫核磁共振光譜（芳香環取代基對化學位移之影響）"
   },
   {
    "n": 19,
@@ -1098,7 +1099,8 @@ window.APP_EXAM_PAPERS['pha-112-1-ph2'] = {
     "eugenol之構造為"
    ],
    "a": 3,
-   "fig": "img/q/112020_305_22_77.webp"
+   "fig": "img/q/112020_305_22_77.webp",
+   "exp": "✅ (D) 此敘述錯誤。eugenol（丁香酚）為 4-allyl-2-methoxyphenol，側鏈應為烯丙基 －CH₂－CH＝CH₂，雙鍵在末端、不與苯環共軛。圖中側鏈為 －CH＝CH－CH₃（1-propenyl），雙鍵與苯環共軛，是 isoeugenol（異丁香酚）。\n❌ (A) 敘述正確：丁香基原為桃金孃科植物 Syzygium aromaticum（異名 Eugenia caryophyllata）。\n❌ (B) 敘述正確：丁香的藥用部位為乾燥花蕾，生藥拉丁名為 Caryophylli Flos，Flos 即指花。\n❌ (C) 敘述正確：丁香油主成分為 eugenol，具局部麻醉、止痛與防腐作用，傳統上用於緩解牙痛。\n📚 出處：生藥學－揮發油類生藥（酚類揮發油：丁香與 eugenol）"
   },
   {
    "n": 78,

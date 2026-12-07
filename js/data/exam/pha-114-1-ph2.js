@@ -349,7 +349,8 @@ window.APP_EXAM_PAPERS['pha-114-1-ph2'] = {
     "5，1：4：6：4：1"
    ],
    "a": 1,
-   "fig": "img/q/114020_305_0402_24.webp"
+   "fig": "img/q/114020_305_0402_24.webp",
+   "exp": "✅ (B) 化合物為 CH₃CH₂CH₂Cl，劃底線的是與 Cl 相連之 CH₂ 的氫。其相鄰碳只有中間的 CH₂，共 2 個等價氫，依 n＋1 規則分裂為 2＋1＝3 重峰，依巴斯卡三角形，峰面積比為 1：2：1。\n❌ (A) 二重峰（1：1）需相鄰碳上只有 1 個氫，此處相鄰為 CH₂，有 2 個氫。\n❌ (C) 四重峰（1：3：3：1）需相鄰 3 個等價氫；末端 CH₃ 與該 CH₂ 之間還隔著一個碳，不會造成明顯分裂。\n❌ (D) 五重峰（1：4：6：4：1）需相鄰 4 個等價氫，此處僅有 2 個。\n📚 出處：儀器分析－氫核磁共振光譜（自旋－自旋分裂、n＋1 規則與巴斯卡三角形）"
   },
   {
    "n": 25,
@@ -1040,7 +1041,8 @@ window.APP_EXAM_PAPERS['pha-114-1-ph2'] = {
     "：butylidene phthalide"
    ],
    "a": 0,
-   "fig": "img/q/114020_305_0402_73.webp"
+   "fig": "img/q/114020_305_0402_73.webp",
+   "exp": "✅ (A) 此配對錯誤。ligustilide 為 3-butylidene-4,5-dihydrophthalide，C-3 與側鏈之間應為環外雙鍵（C＝CH－C₃H₇）；圖中 C-3 接的是飽和正丁基（3-butyl-4,5-dihydrophthalide），應為 senkyunolide A。\n❌ (B) 配對正確：cnidilide 的 C-3 接正丁基，六員環只有 C6＝C7 一個雙鍵，兩環接合處的碳為飽和碳。\n❌ (C) 配對正確：neocnidilide 的 C-3 接正丁基，六員環的雙鍵位於 C7＝C7a，與內酯羰基共軛。\n❌ (D) 配對正確：butylidene phthalide 為完整苯環併內酯，C-3 以環外雙鍵連接亞丁基，與圖相符。\n📚 出處：生藥學－揮發油類生藥（當歸、川芎之 phthalide 類成分）"
   },
   {
    "n": 74,

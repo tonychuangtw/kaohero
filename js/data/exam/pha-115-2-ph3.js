@@ -719,7 +719,8 @@ window.APP_EXAM_PAPERS['pha-115-2-ph3'] = {
     "600"
    ],
    "a": 1,
-   "fig": "img/q/115090_305_0403_49.webp"
+   "fig": "img/q/115090_305_0403_49.webp",
+   "exp": "✅ (B) 由圖讀得病人 D 單次靜脈注射 200 mg 的 AUC 為 8 mg·hr/L，清除率 CL＝Dose/AUC＝200/8＝25 L/hr。排除速率常數 k＝0.693/10＝0.0693 hr⁻¹，分布體積 V＝CL/k＝25/0.0693≒360 L。\n❌ (A) 若 V 為 240 L，CL＝240×0.0693≒16.6 L/hr，AUC 應約為 12 mg·hr/L，與圖中的 8 不符。\n❌ (C) 若 V 為 480 L，CL≒33.3 L/hr，AUC 應約為 6 mg·hr/L，那是病人 C 的 AUC 而非病人 D。\n❌ (D) 若 V 為 600 L，CL≒41.6 L/hr，AUC 應約為 4.8 mg·hr/L，與圖中的 8 不符。\n📚 出處：生物藥劑學與藥物動力學－一室模式靜脈注射（CL＝Dose/AUC、V＝CL/k）"
   },
   {
    "n": 51,

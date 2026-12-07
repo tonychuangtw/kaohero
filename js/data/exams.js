@@ -15116,7 +15116,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（二）",
   "label": "115 年第二次　藥學（二）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 90
  },
  {
@@ -15130,7 +15130,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（三）",
   "label": "115 年第二次　藥學（三）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 90
  },
  {
@@ -15200,7 +15200,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（二）",
   "label": "114 年第一次　藥學（二）",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 90
  },
  {
@@ -15214,7 +15214,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（三）",
   "label": "114 年第一次　藥學（三）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 90
  },
  {
@@ -15368,7 +15368,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（二）",
   "label": "113 年第一次　藥學（二）",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -15382,7 +15382,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（三）",
   "label": "113 年第一次　藥學（三）",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -15438,7 +15438,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（一）",
   "label": "113 年第二次　藥學（一）",
   "n": 80,
-  "exp": 76,
+  "exp": 78,
   "mins": 90
  },
  {
@@ -15466,7 +15466,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（三）",
   "label": "113 年第二次　藥學（三）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 90
  },
  {
@@ -15536,7 +15536,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（二）",
   "label": "112 年第一次　藥學（二）",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -15550,7 +15550,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（三）",
   "label": "112 年第一次　藥學（三）",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -15606,7 +15606,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（一）",
   "label": "112 年第二次　藥學（一）",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -15648,7 +15648,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（四）",
   "label": "112 年第二次　藥學（四）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -15718,7 +15718,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（三）",
   "label": "111 年第一次　藥學（三）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -15788,7 +15788,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（二）",
   "label": "111 年第二次　藥學（二）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -15802,7 +15802,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（三）",
   "label": "111 年第二次　藥學（三）",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -15970,7 +15970,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（三）",
   "label": "110 年第二次　藥學（三）",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -15998,7 +15998,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（五）",
   "label": "110 年第二次　藥學（五）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -16054,7 +16054,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（三）",
   "label": "109 年第一次　藥學（三）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -16110,7 +16110,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（一）",
   "label": "109 年第二次　藥學（一）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -16124,7 +16124,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（二）",
   "label": "109 年第二次　藥學（二）",
   "n": 80,
-  "exp": 76,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -16138,7 +16138,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（三）",
   "label": "109 年第二次　藥學（三）",
   "n": 80,
-  "exp": 76,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -62422,7 +62422,7 @@ window.APP_EXAMS = [
   "subjName": "消防警察情境實務",
   "label": "102 年　三等考試　消防警察情境實務",
   "n": 20,
-  "exp": 18,
+  "exp": 20,
   "mins": 60
  },
  {

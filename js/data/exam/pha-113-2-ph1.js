@@ -630,7 +630,8 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
     "glucuronidation"
    ],
    "a": 2,
-   "fig": "img/q/113090_305_11_44.webp"
+   "fig": "img/q/113090_305_11_44.webp",
+   "exp": "✅ (C) 反應為苯甲酸（benzoic acid）的羧基與甘胺酸（H₂N－CH₂－COOH）的胺基形成醯胺鍵，生成馬尿酸（hippuric acid）。羧酸先活化為 acyl-CoA，再與甘胺酸結合，屬第二相代謝的 glycine conjugation。\n❌ (A) acetylation 是由 acetyl-CoA 將乙醯基（CH₃CO－）接到胺基等官能基上，產物應多出乙醯基，而非 －NHCH₂COOH。\n❌ (B) glutathione conjugation 是麩胱甘肽以硫醇基攻擊親電子性基團，產物含硫（後續可成 mercapturic acid），圖中產物不含硫。\n❌ (D) glucuronidation 是由 UDPGA 提供葡萄糖醛酸，羧酸受質會生成含糖環的酯型（acyl）glucuronide，圖中沒有糖環。\n📚 出處：藥物化學－藥物代謝第二相反應（胺基酸結合反應）"
   },
   {
    "n": 45,
@@ -845,7 +846,8 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
     "X = N，Y = CH₂"
    ],
    "a": 3,
-   "fig": "img/q/113090_305_11_59.webp"
+   "fig": "img/q/113090_305_11_59.webp",
+   "exp": "✅ (D) Ticagrelor 屬 cyclopentyl-triazolopyrimidine 類的 P2Y₁₂ 可逆拮抗劑。其雙環為 1,2,3-triazolo[4,5-d]pyrimidine，五員環有三個連續的氮，故 X＝N；連接的五員環是環戊烷而非核糖，故 Y＝CH₂。\n❌ (A) X＝CH 會成為嘌呤環，Y＝O 則為呋喃醣環，這是腺苷類核苷的骨架，兩處都不符合 ticagrelor。\n❌ (B) Y＝CH₂ 正確，但 X＝CH 為嘌呤環；ticagrelor 是 triazolopyrimidine，X 應為 N。\n❌ (C) X＝N 正確，但 Y＝O 為呋喃醣環；ticagrelor 以環戊烷取代核糖，Y 應為 CH₂。\n📚 出處：藥物化學－抗血小板藥物（P2Y₁₂ 受體拮抗劑 ticagrelor 之結構）"
   },
   {
    "n": 60,
