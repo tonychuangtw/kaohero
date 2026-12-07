@@ -345,13 +345,11 @@ window.APP_EXAM_PAPERS['tou-105-1-l001'] = {
    "type": "single",
    "q": "旅行社安排國外團體包辦旅遊時，依規定須指派領隊帶團，當領隊兼導遊時在實務上稱該領隊為：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Local Guide",
+    "Tour Leader",
+    "Through Guide",
+    "Through Leader"
    ],
-   "needfig": true,
-   "fig": "img/q/105040_601_0101_24.webp",
    "a": 2,
    "exp": "✅ (C) 旅行社辦理國外團體包辦旅遊，依規定須指派領隊全程隨團服務；若該領隊在目的地同時兼任導遊解說工作、不另聘當地導遊，實務上稱為「Through Guide」（全程導遊，亦稱 Through out Guide），即領隊兼導遊的一條龍帶團方式。\n❌ (A)「Local Guide」是當地導遊，由目的地旅行社派任、僅負責該地解說，並非領隊本人。\n❌ (B)「Tour Leader」只是領隊的一般稱呼，指帶團出國的隨團人員，未含兼任導遊之意。\n❌ (D)「Through Leader」並非旅遊實務上的專業術語，屬混淆用字。\n📚 出處：領隊實務／領隊與導遊之分工及 Through Guide（領隊兼導遊）之定義"
   },
@@ -375,13 +373,11 @@ window.APP_EXAM_PAPERS['tou-105-1-l001'] = {
    "type": "single",
    "q": "北韓（North Korea）首都平壤（Pyong Yang）的城市代號（City Code）為：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "FJN",
+    "FNJ",
+    "PYN",
+    "PNY"
    ],
-   "needfig": true,
-   "fig": "img/q/105040_601_0101_26.webp",
    "a": 1,
    "exp": "✅ (B) 依 IATA 三字城市代碼，北韓首都平壤（Pyongyang）為「FNJ」，取自其國際機場平壤順安國際機場（Sunan International Airport）的代碼，屬不依城市拼音命名的特例，需直接記憶。\n❌ (A)「FJN」為中國福州（Fuzhou）的舊式混淆寫法，非平壤，且與 FNJ 僅字母順序不同，屬典型誘答。\n❌ (C)「PYN」為哥倫比亞 Payán 機場代碼，與平壤無關。\n❌ (D)「PNY」為印度 Pondicherry（本地治里）機場代碼，並非平壤，不可由 Pyongyang 拼音自行推想。\n📚 出處：航空票務／IATA 三字代碼（City Code / Airport Code）常考城市"
   },
@@ -487,14 +483,13 @@ window.APP_EXAM_PAPERS['tou-105-1-l001'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "根據下面顯示的航班資料，從 TPE 到 VIE，預計總共花多久時間？22JAN FLT SEGMENT DPTR ARVL MEALS EQP ELPD MILES SM1 BR61 TPE BKK 2340 0230 ¥ M 332 3.50 1546 N DEP-TERMINAL 2 ARR-INTERNATIONAL TERMINAL BKK VIE 0340 0930 M 332 11.50 5256 N3 小時 50 分鐘 11 小時 50 分鐘 15 小時 40 分鐘 16 小時 50 分鐘",
+   "q": "根據下面顯示的航班資料，從 TPE 到 VIE，預計總共花多久時間？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "3 小時 50 分鐘",
+    "11 小時 50 分鐘",
+    "15 小時 40 分鐘",
+    "16 小時 50 分鐘"
    ],
-   "needfig": true,
    "fig": "img/q/105040_601_0101_34.webp",
    "a": 3,
    "exp": "✅ (D) 總旅行時間＝各段飛行時間＋轉機等候時間。第一段 TPE→BKK 的 ELPD 為 3.50（即 3 小時 50 分），第二段 BKK→VIE 為 11.50（11 小時 50 分），飛行合計 15 小時 40 分；另在曼谷 0230 抵達、0340 起飛，候機 1 小時 10 分。15:40＋1:10＝16 小時 50 分鐘。\n❌ (A) 3 小時 50 分僅為 TPE→BKK 單一航段的飛行時間。\n❌ (B) 11 小時 50 分僅為 BKK→VIE 單一航段的飛行時間。\n❌ (C) 15 小時 40 分只是兩段飛行時間相加，漏算曼谷 1 小時 10 分的轉機等候。\n📚 出處：航空票務實務／OAG 班表判讀與 ELPD（Elapsed Time）總旅行時間計算"
@@ -772,13 +767,11 @@ window.APP_EXAM_PAPERS['tou-105-1-l001'] = {
    "type": "single",
    "q": "當飛機機位無法正常提供給旅行團時，領團人員應積極向原航空公司要求准許將機票背書轉讓給其他航空公司，俾轉搭該公司班機前往目的地，請問「背書轉讓」以英文該如何表達？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Endorsement",
+    "Enforcement",
+    "Refund",
+    "Reroute"
    ],
-   "needfig": true,
-   "fig": "img/q/105040_601_0101_54.webp",
    "a": 0,
    "exp": "✅ (A) 機票「背書轉讓」的英文為「Endorsement」，指原承運航空公司在機票上簽註同意，將該票轉由其他航空公司承運；機票上若印有「Non-endorsable」即表示不得轉讓他航。\n❌ (B)「Enforcement」意為執行、強制實施（如法令執行），與機票轉讓無關，屬拼字相近的誘答。\n❌ (C)「Refund」是退票退款，指機票未使用而向售票單位申請退還票款，並非改由他航搭乘。\n❌ (D)「Reroute」是更改行程或航路，即變更原訂航線或停留點，與是否轉讓給其他航空公司屬不同概念。\n📚 出處：航空票務實務／機票限制條款（Endorsement、Non-endorsable、Reroute、Refund）"
   },
@@ -899,13 +892,11 @@ window.APP_EXAM_PAPERS['tou-105-1-l001'] = {
    "type": "single",
    "q": "班機抵達目的地機場後，如發現託運行李未到，應前往何處辦理協尋登記？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "CHECK IN COUNTER",
+    "LOST AND FOUND",
+    "IMMIGRATION",
+    "QUARANTINE"
    ],
-   "needfig": true,
-   "fig": "img/q/105040_601_0101_63.webp",
    "a": 1,
    "exp": "✅ (B) 託運行李未隨機抵達時，旅客應在提領行李區、出關前前往航空公司或機場的「LOST AND FOUND」（行李遺失查詢櫃檯）辦理協尋，填寫 PIR（Property Irregularity Report）行李事故報告書並保留行李條，才能據以求償與追蹤。\n❌ (A)「CHECK IN COUNTER」是出發時辦理報到與行李託運的櫃檯，位於出境大廳，不受理抵達後的行李協尋。\n❌ (C)「IMMIGRATION」為證照查驗（入出境查驗）單位，只處理旅客身分與簽證，不管行李。\n❌ (D)「QUARANTINE」為檢疫單位，負責人員、動植物與食品的防疫檢查，非行李遺失受理單位。\n📚 出處：領隊實務／行李遺失處理程序（Lost and Found、PIR 行李事故報告書）"
   },

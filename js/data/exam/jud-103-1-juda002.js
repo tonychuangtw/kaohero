@@ -315,15 +315,13 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "甲為乙（主債務人）的債務作保證，並代為清償完畢，事後發現保證契約及主債務契約皆無效。債權人應向誰返還所收受之給付？甲 乙向甲、乙任一人為返還，因為甲、乙為連帶債權人 向甲、乙共同返還，因為甲、乙為不可分債權人",
+   "q": "甲為乙（主債務人）的債務作保證，並代為清償完畢，事後發現保證契約及主債務契約皆無效。債權人應向誰返還所收受之給付？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "甲",
+    "乙",
+    "向甲、乙任一人為返還，因為甲、乙為連帶債權人",
+    "向甲、乙共同返還，因為甲、乙為不可分債權人"
    ],
-   "needfig": true,
-   "fig": "img/q/103120_101_0412_22.webp",
    "a": 0,
    "exp": "✅ (A) 甲為履行自己以為存在的保證債務而付款。保證契約與主債務契約均無效，債權人受領欠缺法律上原因，應向給付人甲返還。\n❌ (B) 乙雖被列為主債務人，卻未向債權人給付，不能以自己的名義取回甲付的款項。\n❌ (C) 本件返還請求權屬於甲，沒有使甲、乙成為連帶債權人的依據。\n❌ (D) 乙沒有共同受領的權利，金錢給付本身也可分割。\n📚 出處：[民法第179條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=B0000001&flno=179)（給付型不當得利）"
   },
@@ -675,15 +673,13 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Onsite is one of a number of programs and workshops devoted to money disorders. However, the fields of psychology and financial planning have been slow to link money and emotion. In addition, research studies have been conducted to examine the state and treatment of money disorders. With the field of financial therapy so new, Dr. Klontz and others tried to have their voices heard about the murky ethics.",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Onsite is one of a number of programs and workshops devoted to money disorders.",
+    "However, the fields of psychology and financial planning have been slow to link money and emotion.",
+    "In addition, research studies have been conducted to examine the state and treatment of money disorders.",
+    "With the field of financial therapy so new, Dr. Klontz and others tried to have their voices heard about the murky ethics."
    ],
-   "needfig": true,
-   "fig": "img/q/103120_101_0412_47.webp",
    "a": 1,
    "psg": "Even in this modern, high-tech age, money is still a great cultural taboo that is rarely discussed openly in the United States, experts say. People can find advice from many self-help books on how to become rich. （47） Not until recently, with large numbers of people afflicted by what psychologists call “money disorders,” psychologists and financial planners seem to have found a way to join forces in the budding field of financial therapy, where budget planning meets psychological counseling.\nWhile it is difficult to pinpoint the number of patients or practitioners, experts in psychology and financial planning say the number of professionals offering to treat money disorders has multiplied in the last few years. （48） For example, Dr. Brad Klontz, a financial psychologist, in his study looked at various money disorders at a treatment center, Onsite, in Nashville. （49） It costs $2,650 and involves six days of group therapy and financial counseling to treat a wide variety of unhealthy and self-destructive behaviors that are not as extreme as pathological gambling or compulsive shopping. Nevertheless, under the American Psychological Association’s professional code of ethics, therapist should not enter into outside relationships with clients, including business arrangements like financial planning. （50） “It could violate the ethical standards of the mental health field if a financial planner who was also trained as a therapist crossed the boundary from asset management or coaching into the realm of providing therapy,” said Dr. Klontz.",
    "exp": "✅ (B) 「However」點出反差：致富指南很多，心理學與財務規劃兩界卻遲遲未將金錢與情緒連結。下句「Not until recently」接著說明兩界直到最近才合作。\n❌ (A) 此處尚未提到「Onsite」，直接介紹其療程會打斷對兩界合作背景的說明。\n❌ (C) 前句談致富書籍，缺少可用「In addition」接續的研究話題。\n❌ (D) 此處尚未介紹克隆茲博士，也還沒談到專業倫理爭議。\n📚 出處：英語篇章結構－轉折語與時間線索"
@@ -692,15 +688,13 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Onsite is one of a number of programs and workshops devoted to money disorders. However, the fields of psychology and financial planning have been slow to link money and emotion. In addition, research studies have been conducted to examine the state and treatment of money disorders. Problematic money behaviors like gambling and compulsive shopping are treated at more traditional rehab facilities.",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Onsite is one of a number of programs and workshops devoted to money disorders.",
+    "However, the fields of psychology and financial planning have been slow to link money and emotion.",
+    "In addition, research studies have been conducted to examine the state and treatment of money disorders.",
+    "Problematic money behaviors like gambling and compulsive shopping are treated at more traditional rehab facilities."
    ],
-   "needfig": true,
-   "fig": "img/q/103120_101_0412_48.webp",
    "a": 2,
    "psg": "Even in this modern, high-tech age, money is still a great cultural taboo that is rarely discussed openly in the United States, experts say. People can find advice from many self-help books on how to become rich. （47） Not until recently, with large numbers of people afflicted by what psychologists call “money disorders,” psychologists and financial planners seem to have found a way to join forces in the budding field of financial therapy, where budget planning meets psychological counseling.\nWhile it is difficult to pinpoint the number of patients or practitioners, experts in psychology and financial planning say the number of professionals offering to treat money disorders has multiplied in the last few years. （48） For example, Dr. Brad Klontz, a financial psychologist, in his study looked at various money disorders at a treatment center, Onsite, in Nashville. （49） It costs $2,650 and involves six days of group therapy and financial counseling to treat a wide variety of unhealthy and self-destructive behaviors that are not as extreme as pathological gambling or compulsive shopping. Nevertheless, under the American Psychological Association’s professional code of ethics, therapist should not enter into outside relationships with clients, including business arrangements like financial planning. （50） “It could violate the ethical standards of the mental health field if a financial planner who was also trained as a therapist crossed the boundary from asset management or coaching into the realm of providing therapy,” said Dr. Klontz.",
    "exp": "✅ (C) 前句說提供治療的專業人士增加，「In addition」補充金錢失調也已成為研究主題。下句用「For example」舉克隆茲博士的研究為例。\n❌ (A) 下句舉例的重點是博士做了什麼研究，且到句末才介紹「Onsite」這所中心。\n❌ (B) 回頭談兩界合作緩慢，無法說明下句的研究是哪一類例子。\n❌ (D) 下句談的是金錢失調研究，沒有以傳統復健機構治療賭博或強迫購物為例。\n📚 出處：英語篇章結構－遞進與舉例"
@@ -709,15 +703,13 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Onsite is one of a number of programs and workshops devoted to money disorders. In addition, research studies have been conducted to examine the state and treatment of money disorders. Problematic money behaviors like gambling and compulsive shopping are treated at more traditional rehab facilities.And when people come for help around money, “it goes so much deeper than what is in their bank accounts,” said Dr. Klontz.",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Onsite is one of a number of programs and workshops devoted to money disorders.",
+    "In addition, research studies have been conducted to examine the state and treatment of money disorders.",
+    "Problematic money behaviors like gambling and compulsive shopping are treated at more traditional rehab facilities.",
+    "And when people come for help around money, “it goes so much deeper than what is in their bank accounts,” said Dr. Klontz."
    ],
-   "needfig": true,
-   "fig": "img/q/103120_101_0412_49.webp",
    "a": 0,
    "psg": "Even in this modern, high-tech age, money is still a great cultural taboo that is rarely discussed openly in the United States, experts say. People can find advice from many self-help books on how to become rich. （47） Not until recently, with large numbers of people afflicted by what psychologists call “money disorders,” psychologists and financial planners seem to have found a way to join forces in the budding field of financial therapy, where budget planning meets psychological counseling.\nWhile it is difficult to pinpoint the number of patients or practitioners, experts in psychology and financial planning say the number of professionals offering to treat money disorders has multiplied in the last few years. （48） For example, Dr. Brad Klontz, a financial psychologist, in his study looked at various money disorders at a treatment center, Onsite, in Nashville. （49） It costs $2,650 and involves six days of group therapy and financial counseling to treat a wide variety of unhealthy and self-destructive behaviors that are not as extreme as pathological gambling or compulsive shopping. Nevertheless, under the American Psychological Association’s professional code of ethics, therapist should not enter into outside relationships with clients, including business arrangements like financial planning. （50） “It could violate the ethical standards of the mental health field if a financial planner who was also trained as a therapist crossed the boundary from asset management or coaching into the realm of providing therapy,” said Dr. Klontz.",
    "exp": "✅ (A) 前句剛提到「Onsite」，此句接著說它是治療金錢失調的方案之一。下句「It costs」便可自然接上該方案的收費與天數。\n❌ (B) 前句已舉出具體研究，此處再泛談研究，無法銜接療程收費。\n❌ (C) 轉談其他復健機構會使焦點偏離「Onsite」，也沒有指出下句要介紹哪個療程。\n❌ (D) 博士的話說明金錢困擾有深層原因，無法引出特定療程的價格。\n📚 出處：英語篇章結構－主題延續與代名詞指涉"
@@ -726,15 +718,13 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "In addition, research studies have been conducted to examine the state and treatment of money disorders. Problematic money behaviors like gambling and compulsive shopping are treated at more traditional rehab facilities.With the field of financial therapy so new, Dr. Klontz and others tried to have their voices heard about the murky ethics.And when people come for help around money, “it goes so much deeper than what is in their bank accounts,” said Dr. Klontz.",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "In addition, research studies have been conducted to examine the state and treatment of money disorders.",
+    "Problematic money behaviors like gambling and compulsive shopping are treated at more traditional rehab facilities.",
+    "With the field of financial therapy so new, Dr. Klontz and others tried to have their voices heard about the murky ethics.",
+    "And when people come for help around money, “it goes so much deeper than what is in their bank accounts,” said Dr. Klontz."
    ],
-   "needfig": true,
-   "fig": "img/q/103120_101_0412_50.webp",
    "a": 2,
    "psg": "Even in this modern, high-tech age, money is still a great cultural taboo that is rarely discussed openly in the United States, experts say. People can find advice from many self-help books on how to become rich. （47） Not until recently, with large numbers of people afflicted by what psychologists call “money disorders,” psychologists and financial planners seem to have found a way to join forces in the budding field of financial therapy, where budget planning meets psychological counseling.\nWhile it is difficult to pinpoint the number of patients or practitioners, experts in psychology and financial planning say the number of professionals offering to treat money disorders has multiplied in the last few years. （48） For example, Dr. Brad Klontz, a financial psychologist, in his study looked at various money disorders at a treatment center, Onsite, in Nashville. （49） It costs $2,650 and involves six days of group therapy and financial counseling to treat a wide variety of unhealthy and self-destructive behaviors that are not as extreme as pathological gambling or compulsive shopping. Nevertheless, under the American Psychological Association’s professional code of ethics, therapist should not enter into outside relationships with clients, including business arrangements like financial planning. （50） “It could violate the ethical standards of the mental health field if a financial planner who was also trained as a therapist crossed the boundary from asset management or coaching into the realm of providing therapy,” said Dr. Klontz.",
    "exp": "✅ (C) 「murky ethics」承接前句所述的倫理規範，指出新興的財務治療仍有界線待釐清。下句便引用博士的話，說明理財顧問跨入心理治療可能違反專業倫理。\n❌ (A) 研究現況與療效無法銜接前後兩句共同討論的執業界線。\n❌ (B) 賭博與強迫購物在哪裡治療，與顧問兼任治療師的倫理問題無關。\n❌ (D) 這段引言強調金錢困擾超越帳戶餘額，沒有談到專業角色的衝突。\n📚 出處：英語篇章結構－主題連貫與引語銜接"

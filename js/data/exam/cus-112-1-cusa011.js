@@ -75,16 +75,14 @@ window.APP_EXAM_PAPERS['cus-112-1-cusa011'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "= ((1,0,0,0),(0,0,0,1))為R4 的子空間，則向量 u=(1,1,3,5)和 S 的最短距離為何？",
+   "q": "S=span((1,0,0,0),(0,0,0,1)) 為 R⁴ 的子空間，則向量 u=(1,1,3,5) 和 S 的最短距離為何？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "5",
+    "√10",
+    "3",
+    "√2"
    ],
-   "a": 1,
-   "fig": "img/q/112050_309_1607_5.webp",
-   "needfig": true
+   "a": 1
   },
   {
    "n": 6,
@@ -135,29 +133,25 @@ window.APP_EXAM_PAPERS['cus-112-1-cusa011'] = {
    "type": "single",
    "q": "考慮複變函數cos(z)，其實部為 u(x,y)，虛部為 v(x,y)且 z = x+iy。關於cos(z)敘述，下列何者正確？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "d/dz cos(z)=sin(z)",
+    "∂v/∂x=−∂u/∂y",
+    "u(x,y)=cos(x)(e^y−e^(−y))",
+    "v(x,y)=sin(x)(e^y−e^(−y))"
    ],
-   "a": 1,
-   "fig": "img/q/112050_309_1607_9.webp",
-   "needfig": true
+   "a": 1
   },
   {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "複數z = x+iy滿足e2z+ln(2) =1+i，則 z 為下列何者？1 π 1 π",
+   "q": "複數 z=x+iy 滿足 e^(2z+ln(2))=1+i，則 z 為下列何者？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "z=−(1/2)ln(2)+iπ/4",
+    "z=(1/2)ln(2)+iπ/4",
+    "z=−(1/4)ln(2)+iπ/8",
+    "z=(1/4)ln(2)+iπ/8"
    ],
-   "a": 2,
-   "fig": "img/q/112050_309_1607_10.webp",
-   "needfig": true
+   "a": 2
   },
   {
    "n": 11,
@@ -221,16 +215,14 @@ window.APP_EXAM_PAPERS['cus-112-1-cusa011'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "微分方程式 y′+xy=0 的級數解為 y(x)=∑aₙxⁿ（n 由 0 到 ∞），a₀≠0。對 n=1,2,3,…，aₙ 滿足下列那一個關係式？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "a_(n+1)=−(1/(n+1))a_n",
+    "a_(n+1)=−(1/n)a_n",
+    "a_(n+1)=−(1/(n+1))a_(n−1)",
+    "a_(n+1)=−(1/n)a_(n−1)"
    ],
-   "a": 2,
-   "fig": "img/q/112050_309_1607_15.webp",
-   "needfig": true
+   "a": 2
   },
   {
    "n": 16,
@@ -251,16 +243,14 @@ window.APP_EXAM_PAPERS['cus-112-1-cusa011'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "設 f (x)在-L < x <L的傅立葉級數（Fourier series）為af (x) = 0 + ∑∞n=1(an cos(Ax)+bn sin(Ax))，下列敘述何者正確？",
+   "q": "設 f(x) 在 −L<x<L 的傅立葉級數（Fourier series）為 f(x)=a₀/2+∑(aₙcos(Ax)+bₙsin(Ax))（n 由 1 到 ∞），下列敘述何者正確？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "f(x)為偶函數（even function），a₀=0",
+    "f(x)為奇函數（odd function），bₙ=0",
+    "A=2nπ/L",
+    "f(x)為奇函數，級數在 x=L 的左極限（left-hand limit）收斂到零"
    ],
-   "a": 3,
-   "fig": "img/q/112050_309_1607_17.webp",
-   "needfig": true
+   "a": 3
   },
   {
    "n": 18,
