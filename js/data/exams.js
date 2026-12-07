@@ -14444,7 +14444,7 @@ window.APP_EXAMS = [
   "subjName": "中醫基礎醫學（二）",
   "label": "105 年第二次　中醫基礎醫學（二）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 90
  },
  {
@@ -18994,7 +18994,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "106 年第二次　內外科護理學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -19008,7 +19008,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "106 年第二次　產兒科護理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -19106,7 +19106,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "105 年第一次　基礎醫學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22046,7 +22046,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "115 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -68722,7 +68722,7 @@ window.APP_EXAMS = [
   "subjName": "領隊實務（一）",
   "label": "106 年　領隊人員　領隊實務（一）",
   "n": 80,
-  "exp": 77,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -69212,7 +69212,7 @@ window.APP_EXAMS = [
   "subjName": "導遊實務（一）",
   "label": "104 年　導遊人員　導遊實務（一）",
   "n": 80,
-  "exp": 74,
+  "exp": 73,
   "mins": 60
  },
  {
@@ -70192,7 +70192,7 @@ window.APP_EXAMS = [
   "subjName": "觀光資源概要（外語組）",
   "label": "102 年　領隊人員　觀光資源概要（外語組）",
   "n": 80,
-  "exp": 77,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -71256,7 +71256,7 @@ window.APP_EXAMS = [
   "subjName": "人類行為與社會環境",
   "label": "110 年第二次　人類行為與社會環境",
   "n": 40,
-  "exp": 37,
+  "exp": 36,
   "mins": 120
  },
  {

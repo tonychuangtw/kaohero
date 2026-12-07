@@ -455,7 +455,8 @@ window.APP_EXAM_PAPERS['psy-106-2-psya004'] = {
     "schizoid personality disorder",
     "schizotypal personality disorder"
    ],
-   "a": 0
+   "a": 0,
+   "void": true
   },
   {
    "n": 35,

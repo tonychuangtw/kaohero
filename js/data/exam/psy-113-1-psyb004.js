@@ -459,7 +459,8 @@ window.APP_EXAM_PAPERS['psy-113-1-psyb004'] = {
     "催眠",
     "年齡回歸（age regression）技術"
    ],
-   "a": 0
+   "a": 0,
+   "void": true
   },
   {
    "n": 33,

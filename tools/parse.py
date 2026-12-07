@@ -236,6 +236,7 @@ def parse_corrections(pdf):
       第48題答Ｄ給分。
       第13題答Ｂ或Ｄ或BD者均給分。
       第27題一律給分。
+      第31題除未作答者不給分外，其餘均給分。（＝送分，句子裡沒有 A~D）
     所以不寫死句型：先把備註切成一句一句（以「第N題」為界），再從那一句裡撿 A~D。
     """
     t = half(text(pdf))
@@ -247,7 +248,7 @@ def parse_corrections(pdf):
     for i, h in enumerate(hits):
         seg = s[h.end(): hits[i + 1].start() if i + 1 < len(hits) else len(s)]
         n = int(h.group(1))
-        if '一律給分' in seg or '均給分' in seg and len(set(re.findall(r'[A-D]', seg))) >= 4:
+        if '一律給分' in seg or '除未作答' in seg or '均給分' in seg and len(set(re.findall(r'[A-D]', seg))) >= 4:
             out[n] = set('ABCD'); continue
         letters = set(re.findall(r'[A-D]', seg))
         if letters: out[n] = letters

@@ -1032,7 +1032,8 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt1'] = {
     "①②④",
     "①②③"
    ],
-   "a": 3
+   "a": 3,
+   "void": true
   },
   {
    "n": 74,

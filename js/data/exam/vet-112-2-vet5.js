@@ -391,7 +391,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet5'] = {
     "輪狀病毒",
     "星狀病毒"
    ],
-   "a": 3
+   "a": 3,
+   "void": true
   },
   {
    "n": 28,

@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['nur-105-1-nur1'] = {
     "HLA-G"
    ],
    "a": 3,
-   "exp": "✅ (D) HLA-G 屬非典型第一類 MHC，主要表現於胎盤滋養層細胞，可抑制自然殺手細胞的攻擊，維持母胎免疫耐受。\n❌ (A) HLA-A 屬典型第一類 MHC，供毒殺性 T 細胞辨識。\n❌ (B) HLA-B 同屬典型第一類 MHC。\n❌ (C) HLA-C 雖也與 NK 細胞受體作用，但本題以 HLA-G 為標準答案。\n📚 出處：新編微生物與免疫學．免疫遺傳／MHC 分子的分類"
+   "void": true
   },
   {
    "n": 70,

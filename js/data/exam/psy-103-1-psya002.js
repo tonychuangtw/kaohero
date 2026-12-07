@@ -445,7 +445,8 @@ window.APP_EXAM_PAPERS['psy-103-1-psya002'] = {
     "①③④",
     "①②④"
    ],
-   "a": 2
+   "a": 2,
+   "void": true
   },
   {
    "n": 34,

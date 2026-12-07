@@ -494,7 +494,8 @@ window.APP_EXAM_PAPERS['psy-108-2-psya002'] = {
     "焦慮症",
     "物質相關成癮症"
    ],
-   "a": 0
+   "a": 0,
+   "void": true
   },
   {
    "n": 38,

@@ -1061,7 +1061,8 @@ window.APP_EXAM_PAPERS['dtt-103-2-dtt4'] = {
     "背信罪",
     "工商秘密罪"
    ],
-   "a": 1
+   "a": 1,
+   "void": true
   },
   {
    "n": 76,

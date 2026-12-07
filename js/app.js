@@ -1144,7 +1144,7 @@
 
     var wrongList = [];
     quiz.ans.forEach(function (a, i) {
-      if (a != null && !quiz.qs[i].void && a !== quiz.qs[i].a) wrongList.push({ i: i, q: quiz.qs[i], a: a });
+      if (a != null && !isRight(quiz.qs[i], a)) wrongList.push({ i: i, q: quiz.qs[i], a: a });
     });
     if (wrongList.length) {
       var wc = el('section', 'sec'); wc.style.marginTop = '16px';

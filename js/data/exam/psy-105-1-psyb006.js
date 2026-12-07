@@ -52,7 +52,8 @@ window.APP_EXAM_PAPERS['psy-105-1-psyb006'] = {
     "協助成員回顧團體的經驗",
     "鞏固成員將所學付諸行動"
    ],
-   "a": 3
+   "a": 3,
+   "void": true
   },
   {
    "n": 4,
