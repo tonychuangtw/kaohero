@@ -18,7 +18,7 @@ loc-108-1-c018:17 loc-110-1-b026:18 phs-110-1-phs002:37 phs-110-1-phs002:38 phs-
 rai-103-1-raic008:16 rai-110-1-raic016:4 slp-110-2-slp2:32 tea-103-1-t3008:19 tea-103-1-t5010:29 tea-104-1-t3008:22 tea-110-1-t3003:25
 tea-113-1-t3004:12 tea-113-1-t5004:18 tea-114-1-t5004:9 tou-104-1-d001:64 tou-105-1-l010:38 vet-111-2-vet3:74
 tou-108-1-d014:71 tou-108-1-d014:72 tou-108-1-d014:73 tou-108-1-d014:74 tou-108-1-d014:75 tou-102-1-d005:2 tou-102-1-d005:20 rai-104-1-raic014:34 tou-105-1-l008:70
-chu-111-1-e002:46 chu-111-1-e002:47 chu-111-1-e002:48 chu-111-1-e002:49 chu-111-1-e002:50'''.split())
+chu-111-1-e002:46 chu-111-1-e002:47 chu-111-1-e002:48 chu-111-1-e002:49 chu-111-1-e002:50 tou-106-1-d008:76'''.split())
 
 
 def table(t):
@@ -69,17 +69,51 @@ def linear(path):
     return ''.join(text), marks
 
 
-def restore(t, T, marks):
-    idx = [i for i, c in enumerate(t) if not c.isspace() and c not in '_＿']
+THAI = re.compile('[\u0e01-\u0e2e\u0e40-\u0e44A-Za-z0-9]')
+
+
+LANG = re.compile(r'^tou-\d+-\d-(d00[4-9]|d01[0-69]|l00[4-8])$')   # 導遊領隊外語卷
+
+
+def restore(t, T, marks, loose):
+    thai = bool(re.search('[\u0e00-\u0e7f]{3}', t))
+    if thai:   # 泰文的聲調、上下母音在文字層順序不定，只拿子音與前置母音比對
+        pos, T2 = [0], []
+        for c in T:
+            ok = THAI.match(c)
+            if ok:
+                T2.append(c)
+            pos.append(len(T2))
+        T, marks = ''.join(T2), {pos[m] for m in marks}
+    idx = [i for i, c in enumerate(t) if (THAI.match(c) if thai else not c.isspace() and c not in '_＿')]
     key = ''.join(t[i] for i in idx)
     if len(key) < 5:
         return None
     at = T.find(key)
-    if at < 0 or T.find(key, at + 1) >= 0:
+    if at >= 0 and T.find(key, at + 1) < 0:
+        ms = [m - at for m in sorted(marks) if at <= m <= at + len(key)]
+    elif not loose:
         return None
-    ms = [m - at for m in sorted(marks) if at <= m <= at + len(key)]
+    else:      # 整段對不上：拿空格前後各 9 字比對
+        ms = set()
+        for m in marks:
+            pre, post = T[max(0, m - 9):m], T[m:m + 9]
+            if key.count(pre + post) == 1 and len(pre + post) == 18:
+                ms.add(key.find(pre + post) + 9)
+            elif key.startswith(T[m:m + 14]) and re.match(r'[\d.、]', T[m - 1:m] or 'x'):
+                ms.add(0)
+            elif key.endswith(T[max(0, m - 14):m]) and len(key) > 14:
+                ms.add(len(key))
+        ms = sorted(ms)
     if not ms:
         return None
+    if thai:   # 空格要落在子音後面那串聲調、母音之後
+        for k, m in enumerate(ms):
+            if m:
+                j = idx[m - 1] + 1
+                while j < len(t) and not t[j].isspace() and j < (idx[m] if m < len(idx) else len(t)):
+                    j += 1
+                idx[m - 1] = j - 1
     out, prev = '', 0
     for m in ms:
         a = idx[m - 1] + 1 if m else 0
@@ -109,7 +143,7 @@ def one(a):
     for q in qs:
         for f in ('q', 'psg'):
             if q.get(f):
-                n = restore(q[f], T, marks)
+                n = restore(q[f], T, marks, LANG.match(pid))
                 if n and n != q[f] and f'{pid}:{q["n"]}' not in SKIP and not table(n):
                     R.append(dict(pid=pid, n=q['n'], f=f, i=None, old=q[f], new=n))
     return pid, R, ''
