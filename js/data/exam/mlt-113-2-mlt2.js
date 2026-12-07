@@ -767,7 +767,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "有關immune thrombocytopenic purpura （ITP）與後天性thrombotic thrombocytopenic purpura（TTP）兩者的比較，下列何者錯誤？ITP 後天性TTP①臨床表現 血小板減少，出血疾病 血小板減少，微小血管栓塞②紅血球形狀 正常 Fragmented RBC增加③Coombs' test 通常陽性 通常陰性④相關檢驗 檢出Platelet-associated IgG ADAMTS-13活性減少",
+   "q": "有關immune thrombocytopenic purpura （ITP）與後天性thrombotic thrombocytopenic purpura（TTP）兩者的比較，下列何者錯誤？\nITP｜後天性TTP\n①臨床表現｜血小板減少，出血疾病｜血小板減少，微小血管栓塞\n②紅血球形狀｜正常｜Fragmented RBC增加\n③Coombs' test｜通常陽性｜通常陰性\n④相關檢驗｜檢出Platelet-associated IgG ADAMTS-13活性減少",
    "o": [
     "①",
     "②",
@@ -775,13 +775,14 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "④"
    ],
    "a": 2,
-   "exp": "✅ (C) 本題問錯誤者。ITP 為免疫破壞血小板造成出血，並非自體免疫溶血，Coombs' test 通常為陰性；後天性 TTP 亦為陰性，故③「ITP Coombs' 通常陽性」敘述錯誤。\n❌ (A) ① ITP 表現血小板減少與出血；TTP 表現血小板減少與微血管栓塞，敘述正確。\n❌ (B) ② ITP 紅血球形狀多正常；TTP 因微血管病變碎裂產生 schistocyte，敘述正確。\n❌ (D) ④ ITP 可見 platelet-associated IgG；TTP 為 ADAMTS-13 活性減少，敘述正確。\n📚 出處：Williams Hematology ITP 與 TTP 章節；兩者臨床與實驗室特徵比較。"
+   "exp": "✅ (C) 本題問錯誤者。ITP 為免疫破壞血小板造成出血，並非自體免疫溶血，Coombs' test 通常為陰性；後天性 TTP 亦為陰性，故③「ITP Coombs' 通常陽性」敘述錯誤。\n❌ (A) ① ITP 表現血小板減少與出血；TTP 表現血小板減少與微血管栓塞，敘述正確。\n❌ (B) ② ITP 紅血球形狀多正常；TTP 因微血管病變碎裂產生 schistocyte，敘述正確。\n❌ (D) ④ ITP 可見 platelet-associated IgG；TTP 為 ADAMTS-13 活性減少，敘述正確。\n📚 出處：Williams Hematology ITP 與 TTP 章節；兩者臨床與實驗室特徵比較。",
+   "fig": "img/q/113090_308_22_54.webp"
   },
   {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "有關hemophilia A 與von Willebrand disease之比較，下列何者錯誤？von WillebrandHemophilia Adisease①臨床表現 關節出血 黏膜出血，皮下出血②Prothrombin time Normal Prolonged③PFA-100 closure time Normal 通常陰性④遺傳 性聯遺傳 性聯遺傳",
+   "q": "有關hemophilia A 與von Willebrand disease之比較，下列何者錯誤？von WillebrandHemophilia Adisease\n①臨床表現｜關節出血｜黏膜出血，皮下出血\n②Prothrombin time｜Normal｜Prolonged\n③PFA-100 closure time Normal｜通常陰性\n④遺傳｜性聯遺傳｜性聯遺傳",
    "o": [
     "①",
     "②",
@@ -792,7 +793,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
    "alt": [
     2,
     3
-   ]
+   ],
+   "fig": "img/q/113090_308_22_55.webp"
   },
   {
    "n": 56,

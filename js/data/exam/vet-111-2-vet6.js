@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下表是兩位獸醫師對相同100隻豬的肺臟病變指數判定II級和III級的結果，兩位獸醫師診斷一致性Kappa值為何？獸醫師A獸醫師B II級 III級 TotalII級 20 30 50III級 10 40 50Total 30 70 100",
+   "q": "下表是兩位獸醫師對相同100隻豬的肺臟病變指數判定II級和III級的結果，兩位獸醫師診斷一致性Kappa值為何？獸醫師A\n獸醫師B｜II級｜III級｜Total\nII級｜20｜30｜50\nIII級｜10｜40｜50\nTotal｜30｜70｜100",
    "o": [
     "0.2",
     "0.3",

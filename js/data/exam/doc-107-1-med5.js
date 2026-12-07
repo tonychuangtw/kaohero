@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "低血容性休克（hypovolemic shock）是下列那一個情形？ 中心靜脈壓 動脈壓 心輸出量 混合靜脈血氧飽和度 A ↓ ↓ ↓ ↓ B ↑ ↓ ↓ ↓ C ↑ ↓ ↓ ↑ D ↑ ↑ ↑ ↓ 中心靜脈壓（central venous pressure），動脈壓（arterial blood pressure），心輸出量（cardiac output）， 混合靜脈血氧飽和度（mixed venous oxygenation saturation）",
+   "q": "低血容性休克（hypovolemic shock）是下列那一個情形？ 中心靜脈壓 動脈壓 心輸出量 混合靜脈血氧飽和度\nA｜↓｜↓｜↓｜↓\nB｜↑｜↓｜↓｜↓\nC｜↑｜↓｜↓｜↑\nD｜↑｜↑｜↑｜↓\n中心靜脈壓（central venous pressure），動脈壓（arterial blood pressure），心輸出量（cardiac output）， 混合靜脈血氧飽和度（mixed venous oxygenation saturation）",
    "o": [
     "A",
     "B",
@@ -125,7 +125,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "D"
    ],
    "a": 0,
-   "exp": "✅ (A) 低血容積性休克的四項指標「全部下降」：血量減少使中心靜脈壓下降 → 心輸出量下降 → 動脈壓下降；組織為維持代謝而增加氧氣萃取，混合靜脈血氧飽和度隨之下降。\n❌ (B) 中心靜脈壓上升合併心輸出量下降，是心因性或阻塞性休克的型態。\n❌ (C) 中心靜脈壓上升且混合靜脈血氧飽和度上升（氧氣利用障礙），較符合敗血性休克的後期表現。\n❌ (D) 動脈壓與心輸出量同時上升，根本不是休克。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Shock（Hemodynamic profiles）。"
+   "exp": "✅ (A) 低血容積性休克的四項指標「全部下降」：血量減少使中心靜脈壓下降 → 心輸出量下降 → 動脈壓下降；組織為維持代謝而增加氧氣萃取，混合靜脈血氧飽和度隨之下降。\n❌ (B) 中心靜脈壓上升合併心輸出量下降，是心因性或阻塞性休克的型態。\n❌ (C) 中心靜脈壓上升且混合靜脈血氧飽和度上升（氧氣利用障礙），較符合敗血性休克的後期表現。\n❌ (D) 動脈壓與心輸出量同時上升，根本不是休克。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Shock（Hemodynamic profiles）。",
+   "fig": "img/q/107020_302_33_8.webp"
   },
   {
    "n": 9,

@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下述情況，會發生在何種病患？肺微血管楔壓 （pulmonary 心輸出量 全身血管阻力 （systemic 混合靜脈血氧飽和度 （mixed venouscapillary wedge pressure） （cardiac output） vascular resistance） oxygensaturation）上升 下降 上升 下降",
+   "q": "下述情況，會發生在何種病患？\n肺微血管楔壓 （pulmonary｜心輸出量｜全身血管阻力 （systemic｜混合靜脈血氧飽和度 （mixed venous\ncapillary wedge pressure）｜（cardiac output） vascular resistance）｜oxygensaturation）\n上升｜下降｜上升｜下降",
    "o": [
     "低血容積性休克（hypovolemic shock）",
     "心因性休克（cardiogenic shock）",
@@ -396,7 +396,8 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
     "神經性休克（neurogenic shock）"
    ],
    "a": 1,
-   "exp": "✅ (B) 左心泵衰竭使血液回堵，肺微血管楔壓升高；向前輸出減少，周邊血管代償收縮，組織增加攝氧，使混合靜脈血氧飽和度下降。\n❌ (A) 低血容積性休克的心輸出量也低，但心臟充填不足，楔壓通常下降。\n❌ (C) 敗血性休克典型為血管擴張、全身血管阻力下降，早期心輸出量常升高。\n❌ (D) 神經性休克因交感張力喪失而擴張血管，與題示的高血管阻力不符。\n📚 出處：休克類型的血行動力學鑑別。"
+   "exp": "✅ (B) 左心泵衰竭使血液回堵，肺微血管楔壓升高；向前輸出減少，周邊血管代償收縮，組織增加攝氧，使混合靜脈血氧飽和度下降。\n❌ (A) 低血容積性休克的心輸出量也低，但心臟充填不足，楔壓通常下降。\n❌ (C) 敗血性休克典型為血管擴張、全身血管阻力下降，早期心輸出量常升高。\n❌ (D) 神經性休克因交感張力喪失而擴張血管，與題示的高血管阻力不符。\n📚 出處：休克類型的血行動力學鑑別。",
+   "fig": "img/q/106020_313_55_28.webp"
   },
   {
    "n": 29,

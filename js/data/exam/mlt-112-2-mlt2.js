@@ -921,7 +921,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "有關下列表中病患血型抗體普檢結果之判讀，何者最適當？Cell IS 37°C AHG (poly)SC I 2+ 0 1+SC II 3+ 1+ 2+Auto 0 0 0",
+   "q": "有關下列表中病患血型抗體普檢結果之判讀，何者最適當？\nCell｜IS｜37°C｜AHG (poly)\nSC I｜2+｜0｜1+\nSC II｜3+｜1+｜2+\nAuto｜0｜0｜0",
    "o": [
     "僅有單一IgM溫型抗體，無IgG抗體",
     "有多種IgG冷型抗體及IgM溫型抗體",

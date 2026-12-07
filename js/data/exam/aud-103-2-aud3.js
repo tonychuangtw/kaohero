@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "45 歲女性病患，初診主訴 15 天前第一次暈眩發作，經治療已經改善，聽力檢查結果如下圖，溫差測試（caloric test）時刺激左耳有明顯暈眩發作，右耳則沒有感覺，下列敘述何者正確？Rt LtSRT 20 dB 20 dBPB score 100% 100%",
+   "q": "45 歲女性病患，初診主訴 15 天前第一次暈眩發作，經治療已經改善，聽力檢查結果如下圖，溫差測試（caloric test）時刺激左耳有明顯暈眩發作，右耳則沒有感覺，下列敘述何者正確？\nRt｜Lt\nSRT｜20 dB｜20 dB\nPB score｜100%｜100%",
    "o": [
     "兩耳聽力正常，左耳前庭平衡功能異常",
     "兩耳聽力正常，兩耳前庭平衡功能異常",
@@ -953,7 +953,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下表是一個電生理檢查，在給予有訊號的刺激音（stimulus trial）100 次以及沒有訊號的刺激音（catchtrial）100 次時受測者的反應（response）統計。受試者有反應（次數） 受試者無反應（次數）有訊號的刺激音（次數） 80 20無訊號刺激音（次數） 10 90根據訊號偵測理論（theory of signal detection）的計算，請問該檢查的修正後正確率（corrected hit rate）是下列何者？",
+   "q": "下表是一個電生理檢查，在給予有訊號的刺激音（stimulus trial）100 次以及沒有訊號的刺激音（catchtrial）100 次時受測者的反應（response）統計。受試者有反應（次數） 受試者無反應（次數）\n有訊號的刺激音（次數）｜80｜20\n無訊號刺激音（次數）｜10｜90\n根據訊號偵測理論（theory of signal detection）的計算，請問該檢查的修正後正確率（corrected hit rate）是下列何者？",
    "o": [
     "0.90",
     "0.80",

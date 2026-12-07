@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "有關下列處方之敘述，何者正確？Rx：ketotifen elixir（含ketotifen 1 mg/ 5 mL）Mitte 300 mLSig 7.5 mL bid",
+   "q": "有關下列處方之敘述，何者正確？Rx：ketotifen elixir（含ketotifen 1 mg/ 5 mL）\nMitte｜300 mL\nSig｜7.5 mL bid",
    "o": [
     "每次服用劑量為1.5 mg，可服用20天",
     "每次服用劑量為2.5 mg，可服用40天",
@@ -1021,7 +1021,8 @@ window.APP_EXAM_PAPERS['pha-105-1-ph4'] = {
     "每次服用劑量為2.5 mg，可服用20天"
    ],
    "a": 0,
-   "exp": "✅ (A) 7.5 mL×(1 mg/5 mL)＝1.5 mg；每日用量 15 mL，300÷15＝20 天。\n❌ (B) 劑量與天數都算錯。\n❌ (C) 天數多算了一倍。\n❌ (D) 單次劑量算錯。\n📚 出處：Ansel's Pharmaceutical Calculations"
+   "exp": "✅ (A) 7.5 mL×(1 mg/5 mL)＝1.5 mg；每日用量 15 mL，300÷15＝20 天。\n❌ (B) 劑量與天數都算錯。\n❌ (C) 天數多算了一倍。\n❌ (D) 單次劑量算錯。\n📚 出處：Ansel's Pharmaceutical Calculations",
+   "fig": "img/q/105020_306_44_72.webp"
   },
   {
    "n": 73,

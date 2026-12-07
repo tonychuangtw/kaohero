@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med5'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "心因性休克（cardiogenic shock）是下列那一個情形？ 中心靜脈壓 動脈壓 心輸出量 混合靜脈血氧飽和度 A ↓ ↓ ↓ ↓ B ↑ ↓ ↓ ↓ C ↑ ↓ ↓ ↑ D ↑ ↑ ↑ ↓ 中心靜脈壓（central venous pressure），動脈壓（arterial blood pressure），心輸出量（cardiac output）， 混合靜脈血氧飽和度（mixed venous oxygenation saturation）",
+   "q": "心因性休克（cardiogenic shock）是下列那一個情形？\n中心靜脈壓｜動脈壓｜心輸出量｜混合靜脈血氧飽和度\nA｜↓｜↓｜↓｜↓\nB｜↑｜↓｜↓｜↓\nC｜↑｜↓｜↓｜↑\nD｜↑｜↑｜↑｜↓\n中心靜脈壓（central venous pressure），動脈壓（arterial blood pressure），心輸出量（cardiac output）， 混合靜脈血氧飽和度（mixed venous oxygenation saturation）",
    "o": [
     "A",
     "B",
@@ -154,7 +154,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med5'] = {
     "D"
    ],
    "a": 1,
-   "exp": "✅ (B) 心因性休克是「幫浦失能」——心臟打不動使前方輸出減少（動脈壓與心輸出量下降），血液鬱積在靜脈端（中心靜脈壓升高）；組織為維持代謝而多攝取氧，混合靜脈血氧飽和度因此下降。\n❌ (A) 中心靜脈壓下降是低血容積性休克。\n❌ (C) 混合靜脈血氧飽和度上升見於敗血性休克（分佈性）。\n❌ (D) 動脈壓與心輸出量上升與休克定義矛盾。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Shock（Hemodynamic profiles）。"
+   "exp": "✅ (B) 心因性休克是「幫浦失能」——心臟打不動使前方輸出減少（動脈壓與心輸出量下降），血液鬱積在靜脈端（中心靜脈壓升高）；組織為維持代謝而多攝取氧，混合靜脈血氧飽和度因此下降。\n❌ (A) 中心靜脈壓下降是低血容積性休克。\n❌ (C) 混合靜脈血氧飽和度上升見於敗血性休克（分佈性）。\n❌ (D) 動脈壓與心輸出量上升與休克定義矛盾。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Shock（Hemodynamic profiles）。",
+   "fig": "img/q/104030_102_0105_10.webp"
   },
   {
    "n": 11,

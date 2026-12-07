@@ -45,7 +45,7 @@ window.APP_EXAM_PAPERS['phs-111-1-phs003'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "某研究者進行世代研究，分析 SARS-CoV-2 確診個案體內維生素 D 狀況與後續是否發生重症的機率，得到以下資料（數字皆為人數），請問下列敘述何者正確？維生素 D 缺乏 維生素 D 正常重症 30 30無重症 120 270",
+   "q": "某研究者進行世代研究，分析 SARS-CoV-2 確診個案體內維生素 D 狀況與後續是否發生重症的機率，得到以下資料（數字皆為人數），請問下列敘述何者正確？\n維生素 D 缺乏｜維生素 D 正常\n重症｜30｜30\n無重症｜120｜270",
    "o": [
     "維生素 D 缺乏與重症發生的勝算比（odds ratio）為 2.0",
     "維生素 D 缺乏與重症發生的風險比（risk ratio）為 2.0",
@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['phs-111-1-phs003'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下表是一個探討兩種抗血栓藥物（Aspirin, Warfarin）與發生缺血性心臟疾病的隨機對照試驗研究數據，包含四組治療組：安慰劑、單獨使用 Aspirin、單獨使用 Warfarin、合併使用 Aspirin及 Warfarin，下列敘述何者錯誤？治療組別 缺血性心臟疾病發生率/1000 人年Double placebo 13.3Aspirin alone 10.3Warfarin alone 10.2Aspirin and Warfarin 8.7",
+   "q": "下表是一個探討兩種抗血栓藥物（Aspirin, Warfarin）與發生缺血性心臟疾病的隨機對照試驗研究數據，包含四組治療組：安慰劑、單獨使用 Aspirin、單獨使用 Warfarin、合併使用 Aspirin及 Warfarin，下列敘述何者錯誤？\n治療組別｜缺血性心臟疾病發生率/1000 人年\nDouble placebo｜13.3\nAspirin alone｜10.3\nWarfarin alone｜10.2\nAspirin and Warfarin｜8.7",
    "o": [
     "單獨使用 Aspirin 會減少 3.0/1000 人年的缺血性心臟疾病發生率",
     "單獨使用 Warfarin 會減少 3.1/1000 人年的缺血性心臟疾病發生率",

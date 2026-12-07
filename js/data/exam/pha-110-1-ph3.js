@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Aluminum hydroxide懸液劑之處方如下，則選項中所列，何者作為防腐劑使用？Aluminum hydroxide compressed gel 326.8 gSorbitol solution 282 mLSyrup 93 mLGlycerin 25 mLMethylparaben 0.9 gPropylparaben 0.3 gFlavor qsPurified water,to make 1,000 mL",
+   "q": "Aluminum hydroxide懸液劑之處方如下，則選項中所列，何者作為防腐劑使用？\nAluminum hydroxide compressed gel｜326.8 g\nSorbitol solution｜282 mL\nSyrup｜93 mL\nGlycerin｜25 mL\nMethylparaben｜0.9 g\nPropylparaben｜0.3 g\nFlavor｜qs\nPurified water,to make｜1,000 mL",
    "o": [
     "sorbitol solution",
     "syrup",

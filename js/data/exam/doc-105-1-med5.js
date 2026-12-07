@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "心包填塞（cardiac tamponade）是下列那一個情形？ 中心靜脈壓 動脈壓 心輸出量 混合靜脈血氧飽和度 A ↓ ↓ ↓ ↓ B ↑ ↓ ↓ ↓ C ↑ ↓ ↓ ↑ D ↑ ↑ ↑ ↓ 中心靜脈壓（central venous pressure），動脈壓（arterial blood pressure），心輸出量（cardiac output），混合靜脈血 氧飽和度（mixed venous oxygenation saturation）",
+   "q": "心包填塞（cardiac tamponade）是下列那一個情形？ 中心靜脈壓 動脈壓 心輸出量 混合靜脈血氧飽和度\nA｜↓｜↓｜↓｜↓\nB｜↑｜↓｜↓｜↓\nC ↑｜↓｜↓｜↑\nD ↑｜↑｜↑｜↓\n中心靜脈壓（central venous pressure），動脈壓（arterial blood pressure），心輸出量（cardiac output），混合靜脈血 氧飽和度（mixed venous oxygenation saturation）",
    "o": [
     "A",
     "B",
@@ -139,7 +139,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med5'] = {
     "D"
    ],
    "a": 1,
-   "exp": "✅ (B) 心包填塞屬「阻塞性休克」——心包腔壓力上升使心室無法充填：中心靜脈壓「升高」（頸靜脈怒張）、動脈壓下降、心輸出量下降，組織為維持代謝而攝取更多氧，混合靜脈血氧飽和度因此「下降」。\n❌ (A) 中心靜脈壓下降是「低血容積性」休克的型態（出血、脫水）。\n❌ (C) 混合靜脈血氧飽和度上升見於敗血性休克（組織無法利用氧）。\n❌ (D) 動脈壓與心輸出量上升與休克的定義相矛盾。\n📚 出處：ATLS Student Course Manual, 10th ed.（Shock: hemodynamic profiles）；Schwartz's, 11th ed.。"
+   "exp": "✅ (B) 心包填塞屬「阻塞性休克」——心包腔壓力上升使心室無法充填：中心靜脈壓「升高」（頸靜脈怒張）、動脈壓下降、心輸出量下降，組織為維持代謝而攝取更多氧，混合靜脈血氧飽和度因此「下降」。\n❌ (A) 中心靜脈壓下降是「低血容積性」休克的型態（出血、脫水）。\n❌ (C) 混合靜脈血氧飽和度上升見於敗血性休克（組織無法利用氧）。\n❌ (D) 動脈壓與心輸出量上升與休克的定義相矛盾。\n📚 出處：ATLS Student Course Manual, 10th ed.（Shock: hemodynamic profiles）；Schwartz's, 11th ed.。",
+   "fig": "img/q/105020_302_33_9.webp"
   },
   {
    "n": 10,

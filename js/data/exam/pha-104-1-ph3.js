@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "已知下列藥品相關資訊如下表所示：Propranolol Meperidine Tolbutamide Theophylline抽提率 0.6~0.8 0.6~0.95 0.02 0.09血中蛋白質結合率（%） 93 60 98 59判斷下列對藥品肝臟排除的主要機轉之敘述，何者錯誤？",
+   "q": "已知下列藥品相關資訊如下表所示：Propranolol Meperidine Tolbutamide Theophylline\n抽提率｜0.6~0.8｜0.6~0.95 0.02｜0.09\n血中蛋白質結合率（%） 93｜60｜98｜59\n判斷下列對藥品肝臟排除的主要機轉之敘述，何者錯誤？",
    "o": [
     "Propranolol在肝臟的排除主要受肝血流影響，也會因血漿蛋白結合率改變而改變",
     "Meperidine在肝臟的排除主要受肝血流影響，但血漿蛋白結合率改變則影響不大",
@@ -713,7 +713,8 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
     "Theophylline在肝臟的排除會受酵素固生性清除率的影響，但血漿蛋白結合率改變則影響不大"
    ],
    "a": 0,
-   "exp": "✅ (A) 本題選錯誤者。propranolol 抽提率 0.6～0.8 屬高抽提率，清除主要受肝血流限制，蛋白結合率改變的影響「不大」。\n❌ (B) meperidine 高抽提率，敘述正確。\n❌ (C) tolbutamide 抽提率極低且蛋白結合率 98%，受兩者影響，敘述正確。\n❌ (D) theophylline 低抽提率但蛋白結合率僅 59%，敘述正確。\n📚 出處：Shargel, Hepatic Clearance"
+   "exp": "✅ (A) 本題選錯誤者。propranolol 抽提率 0.6～0.8 屬高抽提率，清除主要受肝血流限制，蛋白結合率改變的影響「不大」。\n❌ (B) meperidine 高抽提率，敘述正確。\n❌ (C) tolbutamide 抽提率極低且蛋白結合率 98%，受兩者影響，敘述正確。\n❌ (D) theophylline 低抽提率但蛋白結合率僅 59%，敘述正確。\n📚 出處：Shargel, Hepatic Clearance",
+   "fig": "img/q/104020_312_33_50.webp"
   },
   {
    "n": 51,
@@ -1119,7 +1120,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "已知phenobarbital之藥動參數如下：藥品 擬似分布體積（L） 清除率（mL/min）phenobarbital 50 5今在一洗腎病患上，得到下列數據：引血流到血液透析儀之血流速率為350 mL/min。藥品濃度分析顯示：phenobarbital進與出透析儀之濃度分別為：30及24 mg/L。請估算phenobarbital在此血液透析儀的透析清除率（dialysance，dialysis clearance）？",
+   "q": "已知phenobarbital之藥動參數如下：\n藥品｜擬似分布體積（L） 清除率（mL/min）\nphenobarbital｜50｜5\n今在一洗腎病患上，得到下列數據：引血流到血液透析儀之血流速率為350 mL/min。藥品濃度分析顯示：phenobarbital進與出透析儀之濃度分別為：30及24 mg/L。請估算phenobarbital在此血液透析儀的透析清除率（dialysance，dialysis clearance）？",
    "o": [
     "12 mL/min",
     "70 mL/min",
@@ -1127,7 +1128,8 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
     "350 mL/min"
    ],
    "a": 1,
-   "exp": "✅ (B) 透析清除率＝血流速率×(Cin−Cout)/Cin＝350×(30−24)/30＝70 mL/min。\n❌ (A) 12 mL/min 不符計算。\n❌ (C) 280 mL/min 是把比例算反。\n❌ (D) 350 mL/min 是血流速率本身。\n📚 出處：Shargel, Hemodialysis"
+   "exp": "✅ (B) 透析清除率＝血流速率×(Cin−Cout)/Cin＝350×(30−24)/30＝70 mL/min。\n❌ (A) 12 mL/min 不符計算。\n❌ (C) 280 mL/min 是把比例算反。\n❌ (D) 350 mL/min 是血流速率本身。\n📚 出處：Shargel, Hemodialysis",
+   "fig": "img/q/104020_312_33_79.webp"
   },
   {
    "n": 80,

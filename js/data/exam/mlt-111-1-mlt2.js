@@ -738,7 +738,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "有關hemophilia A 與 acquired hemophilia A 比較，下列何者錯誤？Hemophilia A Acquired hemophilia A遺傳性疾病，第八凝血因 因使用人類來源第八凝血因子產①原因子製造缺陷 生抗第八凝血因子抗體②APTT Prolonged Prolonged③APTT mixing test（withCorrected Not correctednormal plasma）④PFA-100 closure time 正常 正常",
+   "q": "有關hemophilia A 與 acquired hemophilia A 比較，下列何者錯誤？\nHemophilia A｜Acquired hemophilia A\n遺傳性疾病，第八凝血因 因使用人類來源第八凝血因子產\n①原因\n子製造缺陷｜生抗第八凝血因子抗體\n②APTT｜Prolonged｜Prolonged\n③APTT mixing test（with\nCorrected｜Not corrected\nnormal plasma）\n④PFA-100 closure time｜正常｜正常",
    "o": [
     "①",
     "②",
@@ -746,7 +746,8 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
     "④"
    ],
    "a": 0,
-   "exp": "✅ (A) Acquired hemophilia A 是因後天產生抗第八凝血因子自體抗體所致，並非遺傳性疾病，故①敘述錯誤，為本題答案。\n❌ (B) 兩者 APTT 皆延長，②正確。\n❌ (C) 遺傳性 hemophilia A 的 mixing test 可被正常血漿校正，後天型因有抑制抗體不被校正，③正確。\n❌ (D) 兩者 PFA-100 closure time 通常正常（血小板功能正常），④正確。\n📚 出處：Wintrobe's Clinical Hematology；hemophilia A 與 acquired hemophilia A 之比較。"
+   "exp": "✅ (A) Acquired hemophilia A 是因後天產生抗第八凝血因子自體抗體所致，並非遺傳性疾病，故①敘述錯誤，為本題答案。\n❌ (B) 兩者 APTT 皆延長，②正確。\n❌ (C) 遺傳性 hemophilia A 的 mixing test 可被正常血漿校正，後天型因有抑制抗體不被校正，③正確。\n❌ (D) 兩者 PFA-100 closure time 通常正常（血小板功能正常），④正確。\n📚 出處：Wintrobe's Clinical Hematology；hemophilia A 與 acquired hemophilia A 之比較。",
+   "fig": "img/q/111020_308_22_52.webp"
   },
   {
    "n": 53,

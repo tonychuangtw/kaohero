@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下方表格是抗體基因重組作用（rearrangement）以及類別轉換作用（class switch）的比較，何者錯誤？Rearrangement Class switch①抗體作用位置 重輕鏈之變異區 重輕鏈之固定區②地點 Bone marrow Secondary lymphoid tissue③與抗原結合 有關 有關④參與細胞或酵素 RAG1/2，TdT Helper T cell",
+   "q": "下方表格是抗體基因重組作用（rearrangement）以及類別轉換作用（class switch）的比較，何者錯誤？\nRearrangement｜Class switch\n①抗體作用位置｜重輕鏈之變異區｜重輕鏈之固定區\n②地點｜Bone marrow｜Secondary lymphoid tissue\n③與抗原結合｜有關｜有關\n④參與細胞或酵素｜RAG1/2，TdT｜Helper T cell",
    "o": [
     "①④",
     "①③",
@@ -167,7 +167,8 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
     "③④"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：①抗體作用位置方面，rearrangement 作用於重鏈與輕鏈的變異區（正確）；③與抗原結合方面，class switch 只改變重鏈固定區，不改變抗原結合特異性，故 class switch 與抗原結合「有關」為錯誤敘述。①③為錯誤項。\n❌ (A) ①④中④「class switch 參與細胞為 helper T cell」正確，但①亦正確，不構成錯誤組合。\n❌ (C) ②③中②「class switch 於次級淋巴組織」正確，但③為錯誤項，此選項混入正確的②。\n❌ (D) ③④中④正確但③錯誤，亦非全錯組合。\n📚 出處：Janeway's Immunobiology 抗體基因重排與類別轉換章節。"
+   "exp": "✅ (B) 說明：①抗體作用位置方面，rearrangement 作用於重鏈與輕鏈的變異區（正確）；③與抗原結合方面，class switch 只改變重鏈固定區，不改變抗原結合特異性，故 class switch 與抗原結合「有關」為錯誤敘述。①③為錯誤項。\n❌ (A) ①④中④「class switch 參與細胞為 helper T cell」正確，但①亦正確，不構成錯誤組合。\n❌ (C) ②③中②「class switch 於次級淋巴組織」正確，但③為錯誤項，此選項混入正確的②。\n❌ (D) ③④中④正確但③錯誤，亦非全錯組合。\n📚 出處：Janeway's Immunobiology 抗體基因重排與類別轉換章節。",
+   "fig": "img/q/111020_308_66_11.webp"
   },
   {
    "n": 12,

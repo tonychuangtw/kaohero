@@ -501,7 +501,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "有關執行下列兩個 C 語言程式結果的比較，何者正確？程式 P₁ 程式 P₂ #include<stdio.h> #include<stdio.h>int n=0; int n=0;#define f(x) n = x; void f(int x) {n = x;}main() { main() {int n = 0; int n = 0;f(1); f(1);printf(“%d\\n”, n); printf(“%d\\n”, n);} }",
+   "q": "有關執行下列兩個 C 語言程式結果的比較，何者正確？\n程式 P₁｜程式 P₂\n#include<stdio.h>｜#include<stdio.h>\nint n=0;｜int n=0;\n#define f(x) n = x;｜void f(int x) {n = x;}\nmain() {｜main() {\nint n = 0;｜int n = 0;\nf(1);｜f(1);\nprintf(“%d\\n”, n);｜printf(“%d\\n”, n);\n}｜}",
    "o": [
     "兩個程式的輸出都是 0",
     "兩個程式的輸出都是 1",
@@ -509,7 +509,8 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
     "程式片段 P₁ 的輸出為 1，程式片段 P₂ 的輸出為 0"
    ],
    "a": 3,
-   "exp": "✅ (D) P1 的巨集展開後在 main 內直接對區域變數 n 賦值，印出 1；P2 呼叫函式修改的是全域 n，區域 n 仍為 0，印出 0。\n❌ (A) P1 的輸出為 1。\n❌ (B) P2 的輸出為 0。\n❌ (C) 兩者恰好顛倒。\n📚 出處：程式語言－巨集展開與變數範圍。"
+   "exp": "✅ (D) P1 的巨集展開後在 main 內直接對區域變數 n 賦值，印出 1；P2 呼叫函式修改的是全域 n，區域 n 仍為 0，印出 0。\n❌ (A) P1 的輸出為 1。\n❌ (B) P2 的輸出為 0。\n❌ (C) 兩者恰好顛倒。\n📚 出處：程式語言－巨集展開與變數範圍。",
+   "fig": "img/q/102090_439_1504_35.webp"
   },
   {
    "n": 36,

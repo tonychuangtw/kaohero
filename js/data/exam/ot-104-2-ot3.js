@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下表為四種不同材料特性的副木材料，較建議新手治療師先運用何種材料練習？材料名稱 Orthoplast Aquaplast-T Orfit-Classic Orfit Soft-Fit記憶性 無 有 有 無彈性 有 無 有（不顯著） 無懸垂性 無 有（不顯著） 有（不顯著） 有有（需刮除表 有（需刮除表 有（需刮除自黏性 有面） 面） 表面）",
+   "q": "下表為四種不同材料特性的副木材料，較建議新手治療師先運用何種材料練習？\n材料名稱｜Orthoplast｜Aquaplast-T｜Orfit-Classic｜Orfit Soft-Fit\n記憶性｜無｜有｜有｜無\n彈性｜有｜無｜有（不顯著）｜無\n懸垂性｜無｜有（不顯著）｜有（不顯著）｜有\n有（需刮除表｜有（需刮除表｜有（需刮除\n自黏性｜有\n面）｜面）｜表面）",
    "o": [
     "Orthoplast",
     "Aquaplast-T",
