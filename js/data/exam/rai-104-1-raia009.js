@@ -193,7 +193,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raia009'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "求解微分方程 = b[( ) cosθ + r sin θ ], r ( ) = π , 0 < b < 1 ：dθ dθ 2",
+   "q": "求解微分方程 dr/dθ = b[(dr/dθ)cosθ + r sinθ]，r(π/2) = π，0 < b < 1：",
    "o": [
     "r = π (1 − b cosθ )",
     "r = π (1 + b cosθ )",

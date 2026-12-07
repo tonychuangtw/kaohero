@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "假設一個表格定義了四個屬性（attribute），分別名為：A、B、C、D，如下表中的第 1 列所示。根據目前表格內所記錄的兩筆資料列（tuple），如下表中的第 2-3 列所示，以下那個屬性集合不可能是該表格的主鍵（primary key）？A B C Daa1 bb1 cc1 dd1aa2 bb2 cc1 dd2",
+   "q": "假設一個表格定義了四個屬性（attribute），分別名為：A、B、C、D，如下表中的第 1 列所示。根據目前表格內所記錄的兩筆資料列（tuple），如下表中的第 2-3 列所示，以下那個屬性集合不可能是該表格的主鍵（primary key）？\nA｜B｜C｜D\naa1｜bb1｜cc1｜dd1\naa2｜bb2｜cc1｜dd2",
    "o": [
     "{A}",
     "{B}",

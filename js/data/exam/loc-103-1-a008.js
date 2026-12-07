@@ -35,13 +35,11 @@ window.APP_EXAM_PAPERS['loc-103-1-a008'] = {
    "type": "single",
    "q": "廠商之邊際生產成本為 MPC，污染之邊際社會傷害為 MSD，消費者之邊際效益為 MPB。則最適產量條件是：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "MPC＋MSD－MPB＝0",
+    "MPC－MSD－MPB＝0",
+    "MPC－MSD＋MPB＝0",
+    "MPC＋MSD＋MPB＝0"
    ],
-   "needfig": true,
-   "fig": "img/q/103180_313_1012_2.webp",
    "a": 0,
    "exp": "✅ (A) 社會最適產量的條件為邊際社會效益等於邊際社會成本，即 MPB＝MPC＋MSD，移項後得 MPC＋MSD−MPB＝0。\n❌ (B) 把外部傷害當作減項，方向相反。\n❌ (C) 效益與外部成本的符號均有誤。\n❌ (D) 將效益也視為成本相加，不符最適條件。\n📚 出處：外部性下的社會最適產量"
   },

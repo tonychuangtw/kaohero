@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下圖表示 4×4 乘法器（4×4 multiplier）之部分積（partial products），其具有 2 個 4 位元的輸入變數(x₃x₂x₁x₀)₂ 與(y₃y₂y₁y₀)₂，試問下列敘述何者錯誤？x₃y₀ x₂y₀ x₁y₀ x₀y₀ x₃y₁ x₂y₁ x₁y₁ x₀y₁ x₃y₂ x₂y₂ x₁y₂ x₀y₂ x₃y₃ x₂y₃ x₁y₃ x₀y₃",
+   "q": "下圖表示 4×4 乘法器（4×4 multiplier）之部分積（partial products），其具有 2 個 4 位元的輸入變數(x₃x₂x₁x₀)₂ 與(y₃y₂y₁y₀)₂，試問下列敘述何者錯誤？",
    "o": [
     "此乘法器為無號數（unsigned）乘法器",
     "此乘法器為浮點（floating-point）乘法器",

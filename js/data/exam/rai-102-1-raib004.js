@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raib004'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "某一消費者僅消費 X 財與 Y 財，PX 與 PY 分別為 X 財與 Y 財的價格，MUX 與 MUY 分別為 X 財與 Y 財的邊MU X MU Y際效用，當 = 時，關於此消費者的敘述，下列何者正確？PX PY",
+   "q": "某一消費者僅消費 X 財與 Y 財，PX 與 PY 分別為 X 財與 Y 財的價格，MUX 與 MUY 分別為 X 財與 Y 財的邊際效用，當 MUX/PX = MUY/PY 時，關於此消費者的敘述，下列何者正確？",
    "o": [
     "已達最大所得",
     "多消費 Y 財、少消費 X 財，即可增加總效用",

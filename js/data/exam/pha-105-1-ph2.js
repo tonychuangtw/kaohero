@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "以毛細管區帶電泳（CZE）分析Voriconazole、Naphthalene及Aspirin三個藥物，在正常電極模式（normal polarity）下其遷移時間由短至長之順序為何（背景緩衝液pH=5.0）？Voriconazole Naphthalene Aspirin (pKa 1.8, 5.0, and 11.5) (pKa 3.5)",
+   "q": "以毛細管區帶電泳（CZE）分析Voriconazole、Naphthalene及Aspirin三個藥物，在正常電極模式（normal polarity）下其遷移時間由短至長之順序為何（背景緩衝液pH=5.0）？",
    "o": [
     "Voriconazole＜Naphthalene＜Aspirin",
     "Voriconazole＜Aspirin＜Naphthalene",

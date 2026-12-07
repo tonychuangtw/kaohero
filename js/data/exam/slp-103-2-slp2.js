@@ -464,13 +464,11 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "type": "single",
    "q": "承上題，語言治療師在擬定張先生的治療計畫時，使用了一種治療方式，利用本體感覺提示、壓力提示，與肌肉動覺的提示，使張先生了解在說話時須如何排序口腔動作，請問此種治療法稱為：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Melodic Intonation Therapy",
+    "The Eight-Step Continuum Treatment",
+    "Motor-Learning Guided Therapy",
+    "Prompts for Restructuring Oral Muscular Targets"
    ],
-   "needfig": true,
-   "fig": "img/q/103100_112_0802_32.webp",
    "a": 3,
    "exp": "✅ (D) PROMPT 以觸覺、壓力、本體覺與動覺線索引導下顎、唇等構音器官，讓個案感受發音動作的方向、幅度與次序。\n❌ (A) 旋律語調治療以音高、節律與吟誦帶出口語。\n❌ (B) 八步連續治療以示範、同步說、模仿等步驟逐漸減少協助。\n❌ (C) 動作學習導向治療強調練習安排與回饋，題中具辨識力的是直接的觸動覺提示。\n📚 出處：言語動作治療．PROMPT 觸覺－動覺提示"
   },
@@ -831,13 +829,11 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "type": "single",
    "q": "以下那一項評估工具不是用來評量失語症個案的「功能性溝通能力」（a measure of functional communication）？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ASHA Functional Assessment of Communication Skills for Adults（ASHA FACS）",
+    "Communication Abilities of Daily Living（CADL）",
+    "Communicative Effectiveness Index（CETI）",
+    "Quality of Communication Life Scale（QCL）"
    ],
-   "needfig": true,
-   "fig": "img/q/103100_112_0802_58.webp",
    "a": 3,
    "exp": "✅ (D) QCL 著重個案自評溝通對參與、人際關係與生活品質的影響。題目要區別的是生活品質與日常溝通能力兩種評量目標。\n❌ (A) ASHA FACS 評估執行日常溝通活動時的獨立程度。\n❌ (B) CADL 透過生活情境任務觀察實際溝通能力。\n❌ (C) CETI 由熟悉個案者評定其在日常情境中的溝通成效。\n📚 出處：失語症功能評估．功能性溝通與溝通生活品質"
   },
@@ -950,13 +946,11 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "type": "single",
    "q": "治療師：「請告訴我什麼是『槌子』。」 個案：「槌子…槌子…槌子…有這個字嗎？」治療師：「有這個詞。請告訴我什麼是『槌子』。」 個案：「你是說，ㄔ-ㄨ-ㄟˊ ㄗ˙嗎？」治療師：「是的！ㄔ-ㄨ-ㄟˊ ㄗ˙，槌子。」 個案：「我覺得我知道它的意思，可是我想不起來…」治療師：「想想看你的工具箱裡有什麼可以用來釘釘子…」 個案：「啊！對啦！槌子是用來釘釘子，把釘子敲打進牆壁或木板裡的工具啦！」對話中的個案最可能是以下那一類型的忘名型失語症（anomic aphasia）？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "anomia of the angular gyrus",
+    "anomia of the inferior temporal gyrus",
+    "anomia as an expression of residual aphasia",
+    "frontal anomia"
    ],
-   "needfig": true,
-   "fig": "img/q/103100_112_0802_66.webp",
    "a": 0,
    "exp": "✅ (A) 個案能複述「槌子」，卻一時覺得這個熟詞陌生，直到聽見用途才接回詞義。這是古典角迴型忘名症描述的詞義疏離現象。\n❌ (B) 下顳迴型較典型的是看見物品卻難以提取名稱，本例是聽到詞卻一時不解其義。\n❌ (C) 殘餘型須有先前較廣泛失語障礙逐漸恢復的病史。\n❌ (D) 額葉型較著重主動產詞與搜尋困難，較難解釋熟詞突然顯得陌生。\n📚 出處：忘名型失語症．角迴病灶與詞義疏離"
   },

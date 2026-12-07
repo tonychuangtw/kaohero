@@ -135,16 +135,14 @@ window.APP_EXAM_PAPERS['gao-108-1-g020'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "求複變級數 ∑ ＿＿＿ ( z + i)2 n 之中心點（center）及收斂半徑（radius of convergence）：n = 0 n!",
+   "q": "求複變級數 ∑ (nⁿ/n!)(z + i)²ⁿ（n = 0 到 ∞）之中心點（center）及收斂半徑（radius of convergence）：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "中心點（center）為 i，收斂半徑為 e",
+    "中心點（center）為 -i，收斂半徑為 1/e",
+    "中心點（center）為 -i，收斂半徑為 1/√e",
+    "中心點（center）為 i，收斂半徑為 √e"
    ],
-   "a": 2,
-   "fig": "img/q/108090_266_1401_9.webp",
-   "needfig": true
+   "a": 2
   },
   {
    "n": 10,

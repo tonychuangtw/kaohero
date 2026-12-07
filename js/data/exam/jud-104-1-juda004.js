@@ -598,15 +598,13 @@ window.APP_EXAM_PAPERS['jud-104-1-juda004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "you have been to the lecture, can you tell me what the speaker said?Just now ＿＿＿ Now that ＿＿＿ As much as ＿＿＿ As a result",
+   "q": "＿＿＿ you have been to the lecture, can you tell me what the speaker said?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Just now",
+    "Now that",
+    "As much as",
+    "As a result"
    ],
-   "needfig": true,
-   "fig": "img/q/104120_201_0310_42.webp",
    "a": 1,
    "exp": "✅ (B) 「Now that」是「既然」，引導表示原因的子句。「既然你去聽了演講，可以告訴我講者說了什麼嗎？」語意通順。\n❌ (A) 「Just now」是副詞片語，意思是剛才，不能引導子句連接兩個句子。\n❌ (C) 「As much as」表示「儘管」或「和…一樣多」，放在這裡語意不通。\n❌ (D) 「As a result」是轉折副詞片語，意思是因此，表示結果，不能引導從屬子句表示原因。\n📚 出處：英文文法－副詞子句連接詞（now that 表原因）"
   },
