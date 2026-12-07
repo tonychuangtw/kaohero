@@ -35682,7 +35682,7 @@ window.APP_EXAMS = [
   "subjName": "有機化學概要",
   "label": "106 年　普通考試　有機化學概要",
   "n": 25,
-  "exp": 21,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -35710,7 +35710,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（工業行政組）",
   "label": "106 年　普通考試　計算機概要（工業行政組）",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -35836,7 +35836,7 @@ window.APP_EXAMS = [
   "subjName": "民法（財稅行政組）",
   "label": "105 年　高考三級　民法（財稅行政組）",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -35934,7 +35934,7 @@ window.APP_EXAMS = [
   "subjName": "成本與管理會計",
   "label": "105 年　高考三級　成本與管理會計",
   "n": 25,
-  "exp": 22,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -35962,7 +35962,7 @@ window.APP_EXAMS = [
   "subjName": "會計審計法規",
   "label": "105 年　高考三級　會計審計法規",
   "n": 25,
-  "exp": 21,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -35976,7 +35976,7 @@ window.APP_EXAMS = [
   "subjName": "審計學（財務審計組）",
   "label": "105 年　高考三級　審計學（財務審計組）",
   "n": 25,
-  "exp": 22,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -36032,7 +36032,7 @@ window.APP_EXAMS = [
   "subjName": "行政學概要",
   "label": "105 年　普通考試　行政學概要",
   "n": 50,
-  "exp": 48,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -36046,7 +36046,7 @@ window.APP_EXAMS = [
   "subjName": "公共管理概要",
   "label": "105 年　普通考試　公共管理概要",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -36158,7 +36158,7 @@ window.APP_EXAMS = [
   "subjName": "民法概要",
   "label": "105 年　普通考試　民法概要",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -36242,7 +36242,7 @@ window.APP_EXAMS = [
   "subjName": "成本與管理會計概要",
   "label": "105 年　普通考試　成本與管理會計概要",
   "n": 20,
-  "exp": 19,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -36256,7 +36256,7 @@ window.APP_EXAMS = [
   "subjName": "審計學概要",
   "label": "105 年　普通考試　審計學概要",
   "n": 20,
-  "exp": 18,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -36312,7 +36312,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（電子工程組）",
   "label": "105 年　普通考試　計算機概要（電子工程組）",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -36326,7 +36326,7 @@ window.APP_EXAMS = [
   "subjName": "有機化學概要",
   "label": "105 年　普通考試　有機化學概要",
   "n": 25,
-  "exp": 20,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -36340,7 +36340,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（資訊處理組）",
   "label": "105 年　普通考試　計算機概要（資訊處理組）",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -36494,7 +36494,7 @@ window.APP_EXAMS = [
   "subjName": "會計學",
   "label": "104 年　高考三級　會計學",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -36746,7 +36746,7 @@ window.APP_EXAMS = [
   "subjName": "移民法規概要",
   "label": "104 年　普通考試　移民法規概要",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -36928,7 +36928,7 @@ window.APP_EXAMS = [
   "subjName": "有機化學概要",
   "label": "104 年　普通考試　有機化學概要",
   "n": 25,
-  "exp": 23,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -37558,7 +37558,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（工業行政組）",
   "label": "103 年　普通考試　計算機概要（工業行政組）",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 60
  },
  {
