@@ -218,13 +218,14 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "type": "single",
    "q": "將羧酸溶於 H₂¹⁸O 中，請問下列平衡式何者為最可能的現象？",
    "o": [
-    "R C OH ＋H₂¹⁸ O R C ¹⁸OH ＋H₂OO ¹⁸O",
-    "R C OH ＋H₂¹⁸ O R C OH ＋H₂OO O",
-    "R C OH ＋H₂¹⁸ O R C ¹⁸OH ＋ H₂OO ¹⁸O",
-    "R C OH ＋H₂¹⁸O R C O ＋ H₂O"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 0,
-   "fig": "img/q/105080_445_2007_14.webp"
+   "fig": "img/q/105080_445_2007_14.webp",
+   "needfig": true
   },
   {
    "n": 15,

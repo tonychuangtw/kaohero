@@ -1136,7 +1136,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad4'] = {
     ""
    ],
    "a": 3,
-   "fig": "img/q/113090_309_44_80.webp",
+   "fig": "img/q/113090_309_44_80b.webp",
    "needfig": true
   }
  ]

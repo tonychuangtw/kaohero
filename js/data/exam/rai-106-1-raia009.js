@@ -182,7 +182,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raia009'] = {
     "e^x",
     "xln(x)",
     "e²+ x²",
-    "x² cos(5 ln( x ))"
+    "x^(√2) cos(5 ln(x))"
    ],
    "a": 0
   },

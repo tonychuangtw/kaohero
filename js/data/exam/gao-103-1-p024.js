@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
     ""
    ],
    "needfig": true,
-   "fig": "img/q/103080_446_1807_20.webp",
+   "fig": "img/q/103080_446_1807_20b.webp",
    "a": 1
   },
   {
