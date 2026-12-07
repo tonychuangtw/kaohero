@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusa011'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "考慮複變函數cos(z)，其實部為 u(x,y)，虛部為 v(x,y)且 z = x+iy。關於cos(z)敘述，下列何者正確？d ∂v ∂u",
+   "q": "考慮複變函數cos(z)，其實部為 u(x,y)，虛部為 v(x,y)且 z = x+iy。關於cos(z)敘述，下列何者正確？",
    "o": [
     "",
     "",

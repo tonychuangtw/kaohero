@@ -602,16 +602,14 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, why has the female not automatically lost the game of chicken before the moment of conception?The male does not invest as little as we may think. The female does not invest as little as we may think. The female does not invest as much as we may think. Neither of the male and the female invests as much as we think.",
+   "q": "According to the passage, why has the female not automatically lost the game of chicken before the moment of conception?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "The male does not invest as little as we may think.",
+    "The female does not invest as little as we may think.",
+    "The female does not invest as much as we may think.",
+    "Neither of the male and the female invests as much as we think."
    ],
    "psg": "All of us know from experience that we are much more reluctant to walk away from an ongoing enterprise in which we have invested a lot than from one in which we have invested only a little. That is true of our investment in human relationships, in business projects, or in the stock market. It is true regardless of whether our investment is in the form of money, time, or effort. The same principle applies to parental investment in potential offspring. Even at the moment when an egg is fertilized by a sperm, the resulting fertilized embryo generally represents a greater investment for the female than for the male, because in most animal species the egg is much larger than the sperm. While both eggs and sperms contain chromosomes, the egg in addition must contain enough nutrients and metabolic machinery to support the embryo’s further development for some time, at least until the embryo can start feeding itself. Sperms, in contrast, need contain only a flagellar motor and sufficient energy to drive that motor and support swimming for at most a few days. As a result, a mature human egg has roughly one million times the mass of the sperm that fertilizes it. Hence a fertilized embryo, viewed simply as an early-stage construction project, represents an utterly trivial investment of its father’s body mass compared to its mother’s. But, that doesn’t mean the female has automatically lost the game of chicken before the moment of conception. Along with the one sperm that fertilized the egg, the male may have produced several hundred million other sperms in the ejaculation, so that his total investment may be not dissimilar to the female.",
-   "needfig": true,
-   "fig": "img/q/104120_201_0202_40.webp",
    "a": 0,
    "exp": "✅ (A) 女性並未在受孕前就輸掉這場膽小鬼遊戲，是因為男性連同數億個未受精的精子一起計算，總投入並不像我們以為的那麼少。\n❌ (B) 文中一向說女性投入很大，不是「女性投入沒有想像中少」。\n❌ (C) 文中沒有說女性投入比想像中少，卵子質量約是精子的百萬倍。\n❌ (D) 文中重新評估的是男性投入變多，而非雙方都投入較少。\n📚 出處：英文閱讀—因果推論"
   }
