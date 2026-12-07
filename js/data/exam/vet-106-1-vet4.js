@@ -677,7 +677,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet4'] = {
     "心室性心搏過速（ventricular tachycardia，VT）"
    ],
    "a": 0,
-   "fig": "img/q/106020_314_44_48.webp"
+   "fig": "img/q/106020_314_44_48.webp",
+   "exp": "✅ (A) 圖中兩個深而向下的 QRS 波群均提早出現，較竇性搏動寬，前方看不到對應的 P 波，符合心室期外收縮。\n❌ (B) 心房提早收縮先出現異常 P 波，衝動通常沿正常傳導系統下傳，QRS 多與原本的窄波群相似。\n❌ (C) 右束支阻滯可使 QRS 變寬，但單純束支傳導延遲無法解釋搏動提早出現。\n❌ (D) 心室性心搏過速須有快速連續的心室搏動，圖中兩個異常搏動之間隔著三個竇性搏動。\n📚 出處：《Merck Veterinary Manual》[犬貓心臟傳導異常章：心室期外收縮](https://www.merckvetmanual.com/circulatory-system/heart-disease-conduction-abnormalities-in-dogs-and-cats/heart-disease-conduction-abnormalities-in-dogs-and-cats)"
   },
   {
    "n": 49,
@@ -788,7 +789,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet4'] = {
     "氣管斷裂"
    ],
    "a": 2,
-   "fig": "img/q/106020_314_44_56.webp"
+   "fig": "img/q/106020_314_44_56.webp",
+   "exp": "✅ (C) 箭頭處可見氣管外壁的輪廓。游離氣體進入縱膈後，氣管壁內外都有氣體襯托，使原本難以辨認的管壁清楚顯影。\n❌ (A) 皮下氣腫的氣體位於胸壁外，會在皮下軟組織間形成透亮條紋，與箭頭位置不同。\n❌ (B) 氣胸的氣體位於胸膜腔，典型表現是肺葉邊緣回縮，與胸壁之間出現無肺血管紋理的透亮區。\n❌ (D) 氣管斷裂可能造成縱膈積氣，但箭頭僅顯示管壁外有氣體，未顯示管壁中斷。\n📚 出處：世界小動物獸醫師協會（WSAVA）[縱膈放射線學：縱膈積氣](https://www.vin.com/apputil/content/defaultadv1.aspx?catId=29497&id=3846217&ind=106&meta=generic&objTypeID=17&pId=11147)"
   },
   {
    "n": 57,
