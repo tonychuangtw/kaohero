@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Multiple days of heavy rains had flooded this city, so a team of rescuers was dispatched to residents trapped by rising waters.",
+   "q": "Multiple days of heavy rains had flooded this city, so a team of rescuers was dispatched to ＿＿＿ residents trapped by rising waters.",
    "o": [
     "export",
     "exclude",
@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Criminology states that criminality is inherited; studies show that a significant number of youths have criminal fathers.",
+   "q": "Criminology states that criminality is inherited; studies show that a significant number of ＿＿＿ youths have criminal fathers.",
    "o": [
     "muscular",
     "superficial",

@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "vous rendre au service bagages d’AIR FRANCE.",
+   "q": "＿＿＿ vous rendre au service bagages d’AIR FRANCE.",
    "o": [
     "Veuillez",
     "Voulez",
@@ -930,7 +930,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "vous ne pourriez être là avant 20h, pourriez-vous nous prévenir?",
+   "q": "＿＿＿ vous ne pourriez être là avant 20h, pourriez-vous nous prévenir?",
    "o": [
     "À moins que",
     "Au cas où",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "n’est pas un cadeau convenable à offrir quand on est invité à dîner chez un ami.",
+   "q": "＿＿＿ n’est pas un cadeau convenable à offrir quand on est invité à dîner chez un ami.",
    "o": [
     "Un livre",
     "Un bouquet de fleurs",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Selon le texte,",
+   "q": "Selon le texte, ＿＿＿",
    "o": [
     "Les enfants partagent souvent le repas avec des invités adultes.",
     "Dès que le repas est terminé, les invités doivent s’en aller.",

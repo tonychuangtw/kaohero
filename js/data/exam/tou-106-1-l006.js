@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "passeport et ＿＿＿ visa, vous ne pourrez pas aller en Chine.",
+   "q": "＿＿＿ passeport et ＿＿＿ visa, vous ne pourrez pas aller en Chine.",
    "o": [
     "Sans, ni",
     "Sans, sans",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Parmi les réponses, laquelle ne représente pas « un voyage sur mesure » ?",
+   "q": "Parmi les réponses, laquelle ne représente pas « un voyage sur mesure » ? ＿＿＿",
    "o": [
     "un incentive",
     "un congrès",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Quelle est l’organisation de la promotion touristique au niveau national en France ?",
+   "q": "Quelle est l’organisation de la promotion touristique au niveau national en France ? ＿＿＿",
    "o": [
     "Maison de la France",
     "Office de tourisme",
@@ -844,7 +844,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "est la police des frontières.",
+   "q": "＿＿＿ est la police des frontières.",
    "o": [
     "Le doyen",
     "Le voyageur",

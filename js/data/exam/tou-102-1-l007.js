@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "A: Wer ist eigentlich Frau Müller? B:",
+   "q": "A: Wer ist eigentlich Frau Müller? B: ＿＿＿",
    "o": [
     "Ach, das ist die Lehrerin aus Köln, sie immer einen Hut trägt.",
     "Ach, das ist die Lehrerin aus Köln, dessen Mann vor kurzem gestorben ist.",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A: Der Film ist wirklich sehr empfehlenswert. B:",
+   "q": "A: Der Film ist wirklich sehr empfehlenswert. B: ＿＿＿",
    "o": [
     "Da bin ich ganz deine Meinung.",
     "Damit ich bin nicht einverstanden.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Er ist schwer krank, aber trotzdem geht er ins Büro. B:",
+   "q": "Er ist schwer krank, aber trotzdem geht er ins Büro. B: ＿＿＿",
    "o": [
     "Wäre ich schwer krank, würde ich im Bett bleiben.",
     "Wenn ich schwer krank wäre, dann ich würde im Bett bleiben.",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A: Wie fährt die Linie 2? B:",
+   "q": "A: Wie fährt die Linie 2? B: ＿＿＿",
    "o": [
     "Von der Uni bis dem Hauptbahnhof.",
     "Von Uni bis zum Hauptbahnhof.",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "freuen Sie sich am meisten?",
+   "q": "＿＿＿ freuen Sie sich am meisten?",
    "o": [
     "Wo rüber",
     "Wo über",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "er die Prüfung nicht bestanden hat, ist schon schlimm genug. Du sollst ihn nicht weiter mit deiner Fragerei quälen.",
+   "q": "＿＿＿ er die Prüfung nicht bestanden hat, ist schon schlimm genug. Du sollst ihn nicht weiter mit deiner Fragerei quälen.",
    "o": [
     "Ob",
     "Weil",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "der Unterstützung von einigen namhaften Unternehmen konnte das Projekt durchgeführt werden.",
+   "q": "＿＿＿ der Unterstützung von einigen namhaften Unternehmen konnte das Projekt durchgeführt werden.",
    "o": [
     "Zu",
     "Dank",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "macht er einmal Urlaub in Deutschland, und zwar für einen ganzen Monat.",
+   "q": "＿＿＿ macht er einmal Urlaub in Deutschland, und zwar für einen ganzen Monat.",
    "o": [
     "Alle drei Jahre",
     "Jede drei Jahre",

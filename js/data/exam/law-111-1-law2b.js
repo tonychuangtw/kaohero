@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['law-111-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Eric was next door to Ben. Eric decided to build a new swimming pool in his backyard. After the construction was done, Ben found the pool was partly built on his land. It is a if Eric intentionally built his pool on other’s land.",
+   "q": "Eric was next door to Ben. Eric decided to build a new swimming pool in his backyard. After the construction was done, Ben found the pool was partly built on his land. It is a ＿＿＿ if Eric intentionally built his pool on other’s land.",
    "o": [
     "trespass",
     "battery",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['law-111-1-law2b'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "When the director and the corporation are both parties to a transaction which involves a director's conflicting interests. The director cannot participate in the corporate decision-making process that approves the transaction in order to avoid violating the to the corporation.",
+   "q": "When the director and the corporation are both parties to a transaction which involves a director's conflicting interests. The director cannot participate in the corporate decision-making process that approves the transaction in order to avoid violating the ＿＿＿ to the corporation.",
    "o": [
     "duty of care",
     "duty of loyalty",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['law-111-1-law2b'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "If a Supreme Court Justice agrees with the outcome of the case, but not the majority’s rationale for it, that Justice may write a opinion.",
+   "q": "If a Supreme Court Justice agrees with the outcome of the case, but not the majority’s rationale for it, that Justice may write a ＿＿＿ opinion.",
    "o": [
     "dissenting",
     "majority",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['law-111-1-law2b'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Mary tried to collect on an airline trip insurance policy she had purchased, but was refused by the insurance company on the ground that the policy applied only to a trip on “scheduled airline” and that “technically” under some obscure regulations Mary’s flight was not “scheduled,” even though she had every reason to believe that it was. The court held in favor of Mary on the ground that ordinary insurance buyer’s understanding should apply, since this was a contract .",
+   "q": "Mary tried to collect on an airline trip insurance policy she had purchased, but was refused by the insurance company on the ground that the policy applied only to a trip on “scheduled airline” and that “technically” under some obscure regulations Mary’s flight was not “scheduled,” even though she had every reason to believe that it was. The court held in favor of Mary on the ground that ordinary insurance buyer’s understanding should apply, since this was a contract ＿＿＿.",
    "o": [
     "of beneficence",
     "of adhesion",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['law-111-1-law2b'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Sean submitted and Rene accepted a bid to supply approximately 4,000 tons of trap rock for an airport at a unit price. The parties executed a standard form of “Invitation, Bid, and Acceptance (Short From Contract)” supplied by Rene, including typed terms “to be delivered to project as required,” “delivery to start immediately,” and “cancellation by Rene may be effected at any time.” However, requires that Rene orders and accepts the rock within a reasonable time unless Rene has given Sean a notice of intent to cancel.",
+   "q": "Sean submitted and Rene accepted a bid to supply approximately 4,000 tons of trap rock for an airport at a unit price. The parties executed a standard form of “Invitation, Bid, and Acceptance (Short From Contract)” supplied by Rene, including typed terms “to be delivered to project as required,” “delivery to start immediately,” and “cancellation by Rene may be effected at any time.” However, ＿＿＿ requires that Rene orders and accepts the rock within a reasonable time unless Rene has given Sean a notice of intent to cancel.",
    "o": [
     "good faith",
     "good feeling",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['law-111-1-law2b'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "is a public offer to stockholders of a listed company to exchange their shares for cash or securities bypassing the centralized securities exchange market or the over-the-counter market.",
+   "q": "＿＿＿ is a public offer to stockholders of a listed company to exchange their shares for cash or securities bypassing the centralized securities exchange market or the over-the-counter market.",
    "o": [
     "Public issuing",
     "Treasury stock",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['law-111-1-law2b'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Adoption of criminal statutes requiring consideration of impact statements during the sentencing stage aims to provide various information about the crime with the court.",
+   "q": "Adoption of criminal statutes requiring consideration of ＿＿＿ impact statements during the sentencing stage aims to provide various information about the crime with the court.",
    "o": [
     "victory",
     "victim",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['law-111-1-law2b'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "could be awarded in addition to actual damages when the defendant acted with recklessness, malice, or deceit.",
+   "q": "＿＿＿ could be awarded in addition to actual damages when the defendant acted with recklessness, malice, or deceit.",
    "o": [
     "Compensatory damages",
     "Nominal damages",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['law-111-1-law2b'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "The 1943 decision, West Virginia State Board of Education v. Barnette, a law compelling public school students to salute the flag. Justice Jackson wrote that“[I]f there is any fixed star in our constitutional constellation, it is that no official, high or petty, can prescribe what shall be orthodox in politics, nationalism, religion or other matters of opinion, or force citizens to confess by word or act their faith therein.”",
+   "q": "The 1943 decision, West Virginia State Board of Education v. Barnette, ＿＿＿ a law compelling public school students to salute the flag. Justice Jackson wrote that“[I]f there is any fixed star in our constitutional constellation, it is that no official, high or petty, can prescribe what shall be orthodox in politics, nationalism, religion or other matters of opinion, or force citizens to confess by word or act their faith therein.”",
    "o": [
     "upheld",
     "struck down",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['law-111-1-law2b'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "In this case we are asked to reconsider Austin v. Michigan Chamber of Commerce, 494 U.S. 652 (1990). It has been noted that “Austin was a significant departure from ancient First Amendment principles.” We agree with that conclusion and hold that stare decisis does not compel the continued of Austin.",
+   "q": "In this case we are asked to reconsider Austin v. Michigan Chamber of Commerce, 494 U.S. 652 (1990). It has been noted that “Austin was a significant departure from ancient First Amendment principles.” We agree with that conclusion and hold that stare decisis does not compel the continued ＿＿＿ of Austin.",
    "o": [
     "resistance",
     "forbearance",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['law-111-1-law2b'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "In a civil case, are a trivial sum of money awarded to a plaintiff whose legal right has been technically violated but who has not established that they are entitled to compensatory damages because there was no accompanying loss or harm.",
+   "q": "In a civil case, ＿＿＿ are a trivial sum of money awarded to a plaintiff whose legal right has been technically violated but who has not established that they are entitled to compensatory damages because there was no accompanying loss or harm.",
    "o": [
     "nominal damages",
     "trivial awards",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['law-111-1-law2b'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "A is a ruling entered by a trial judge after determining that there is no legally sufficient evidentiary basis for a reasonable jury to reach a different conclusion.",
+   "q": "A ＿＿＿ is a ruling entered by a trial judge after determining that there is no legally sufficient evidentiary basis for a reasonable jury to reach a different conclusion.",
    "o": [
     "summary judgement",
     "directed verdict",

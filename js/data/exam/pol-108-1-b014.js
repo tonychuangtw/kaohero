@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Thousands of Parisians watched in horror from behind police cordons as a ferocious devastated Notre Dame Cathedral.",
+   "q": "Thousands of Parisians watched in horror from behind police cordons as a ferocious ＿＿＿ devastated Notre Dame Cathedral.",
    "o": [
     "blaze",
     "breeze",

@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Conduct and attitude appropriate and respectable for an athlete, especially grace in losing, can best be termed .",
+   "q": "Conduct and attitude appropriate and respectable for an athlete, especially grace in losing, can best be termed ＿＿＿.",
    "o": [
     "philosophy",
     "religion",

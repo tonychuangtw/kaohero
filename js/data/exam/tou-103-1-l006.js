@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "s’est vu décerner le prix Nobel de littérature en 1957.",
+   "q": "＿＿＿ s’est vu décerner le prix Nobel de littérature en 1957.",
    "o": [
     "Jean-Paul Sartre",
     "Albert Camus",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "être fou, il n’est pas possible de raisonner ainsi.",
+   "q": "＿＿＿ être fou, il n’est pas possible de raisonner ainsi.",
    "o": [
     "A condition de",
     "A moins de",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "est le chef-lieu de la région Bourgogne.",
+   "q": "＿＿＿ est le chef-lieu de la région Bourgogne.",
    "o": [
     "Besançon",
     "Dijon",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "que de t’énerver, réfléchis!",
+   "q": "＿＿＿ que de t’énerver, réfléchis!",
    "o": [
     "Tantôt",
     "Plus tôt",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "le feu éprouve l’or, de même l’adversité éprouve l’homme courageux.",
+   "q": "＿＿＿ le feu éprouve l’or, de même l’adversité éprouve l’homme courageux.",
    "o": [
     "Alors que",
     "Pendant que",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Pierre soit malade, il va à l’école.",
+   "q": "＿＿＿ Pierre soit malade, il va à l’école.",
    "o": [
     "Alors",
     "Quoique",

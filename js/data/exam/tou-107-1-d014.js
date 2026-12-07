@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d014'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "ở Đài Loan là ngọn núi cao nhất Đông Á, với chiều cao 3,952 m.",
+   "q": "＿＿＿ ở Đài Loan là ngọn núi cao nhất Đông Á, với chiều cao 3,952 m.",
    "o": [
     "Núi Tuyết Sơn",
     "Núi Ngọc Sơn",

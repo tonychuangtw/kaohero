@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "is a formal written accusation of a crime, which is presented to a court for prosecution against the accused person.",
+   "q": "＿＿＿ is a formal written accusation of a crime, which is presented to a court for prosecution against the accused person.",
    "o": [
     "Indictment",
     "Conviction",

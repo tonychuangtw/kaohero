@@ -508,7 +508,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic006'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "My eyes haven’t to the dark yet; therefore, I can’t see anything now.",
+   "q": "My eyes haven’t ＿＿＿ to the dark yet; therefore, I can’t see anything now.",
    "o": [
     "accessed",
     "absorbed",

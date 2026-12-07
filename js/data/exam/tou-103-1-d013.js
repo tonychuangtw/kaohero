@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "quelli gialli o Le piacciono di più quelli rossi?",
+   "q": "＿＿＿ quelli gialli o Le piacciono di più quelli rossi?",
    "o": [
     "Preferiscono",
     "Preferisci",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d013'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "asciugamani e ＿＿＿ lenzuola ormai sono da cambiare: lasciamo tutto per terra.",
+   "q": "＿＿＿ asciugamani e ＿＿＿ lenzuola ormai sono da cambiare: lasciamo tutto per terra.",
    "o": [
     "gli / le",
     "l’ / la",

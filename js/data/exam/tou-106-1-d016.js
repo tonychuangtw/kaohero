@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "itu diminati kerana kelunakan suaranya apabila beliau mendendangkan lagu.",
+   "q": "＿＿＿ itu diminati kerana kelunakan suaranya apabila beliau mendendangkan lagu.",
    "o": [
     "Penari",
     "Pelawak",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "saya menetap di Taiwan, saya pernah bekerja di Malaysia.",
+   "q": "＿＿＿ saya menetap di Taiwan, saya pernah bekerja di Malaysia.",
    "o": [
     "Setelah",
     "Sebelum",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "harga sekilogram buah rambutan ini?",
+   "q": "＿＿＿ harga sekilogram buah rambutan ini?",
    "o": [
     "Dimanakah",
     "Bilakah",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "caranya kamu mendapat keputusan yang cemerlang dalam peperiksaan?",
+   "q": "＿＿＿ caranya kamu mendapat keputusan yang cemerlang dalam peperiksaan?",
    "o": [
     "Bilakah",
     "Berapakah",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "menetap di kawasan perumahan itu, belum pernah terjadi kejadian buruk di kawasan itu.",
+   "q": "＿＿＿ menetap di kawasan perumahan itu, belum pernah terjadi kejadian buruk di kawasan itu.",
    "o": [
     "Sementara",
     "Selama",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "banyak bermain daripada belajar, dia telah gagal dalam peperiksaan akhir semester baru-baru ini.",
+   "q": "＿＿＿ banyak bermain daripada belajar, dia telah gagal dalam peperiksaan akhir semester baru-baru ini.",
    "o": [
     "Lantaran",
     "Jika",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "bertanggung jawab untuk mempersiapkan siswa menjadi warga negara yang baik.",
+   "q": "＿＿＿ bertanggung jawab untuk mempersiapkan siswa menjadi warga negara yang baik.",
    "o": [
     "Pelajar",
     "Wartawan",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "alam yang indah membuat kita lupa akan hiruk pikuk kehidupan di bandar.",
+   "q": "＿＿＿ alam yang indah membuat kita lupa akan hiruk pikuk kehidupan di bandar.",
    "o": [
     "Pembahagian",
     "Perbaikan",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "20 pelajar, guru dan guru besar daripada 10 sekolah rendah dan menengah di daerah ini menerima sijil anugerah cemerlang.",
+   "q": "＿＿＿ 20 pelajar, guru dan guru besar daripada 10 sekolah rendah dan menengah di daerah ini menerima sijil anugerah cemerlang.",
    "o": [
     "Setingginya",
     "Seramai",

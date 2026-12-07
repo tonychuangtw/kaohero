@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "anda ada waktu luang hari Selasa? Kita mau makan malam bersama-sama.",
+   "q": "＿＿＿ anda ada waktu luang hari Selasa? Kita mau makan malam bersama-sama.",
    "o": [
     "Apakah",
     "Mengapakah",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "kita berkunjung ke pasar malam, dompet dan hp harus disimpan baik-baik.",
+   "q": "＿＿＿ kita berkunjung ke pasar malam, dompet dan hp harus disimpan baik-baik.",
    "o": [
     "Kapan",
     "Mengapa",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "makan makanan di dalam museum.",
+   "q": "＿＿＿ makan makanan di dalam museum.",
    "o": [
     "Mari",
     "Dijalan",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "menyalahkan dia, karena dia tidak sengaja.",
+   "q": "＿＿＿ menyalahkan dia, karena dia tidak sengaja.",
    "o": [
     "Silakan",
     "Tolong",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Gereja adalah satu tempat beribadah, tapi Gereja Sepatu Tinggi dan Gereja The Luce Chapel yang hanya kita boleh ambil foto saja, kedua-dua gereja adalah di Daerah",
+   "q": "Gereja adalah satu tempat beribadah, tapi Gereja Sepatu Tinggi dan Gereja The Luce Chapel yang hanya kita boleh ambil foto saja, kedua-dua gereja adalah di Daerah ＿＿＿",
    "o": [
     "Chiayi dan Taichung",
     "Kaohsiung dan Tainan",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "adalah peramalan dengan menggunakan kerang (benda berbentuk kerang), yang kemudian dilempar untuk mendapat jawaban ya, tidak, atau ragu-ragu (terserah).",
+   "q": "＿＿＿ adalah peramalan dengan menggunakan kerang (benda berbentuk kerang), yang kemudian dilempar untuk mendapat jawaban ya, tidak, atau ragu-ragu (terserah).",
    "o": [
     "Poapoe",
     "Ciamsi",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "saja yang ikut saya ke stasiun kereta api?",
+   "q": "＿＿＿ saja yang ikut saya ke stasiun kereta api?",
    "o": [
     "Siapa",
     "Apa",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "hanya sedikit restoran halal yang dapat ditemukan, namun wisatawan muslim tetap dapat menemukan restoran vegetarian yang sangat bervariasi menu makanannya dan tentunya lezat dan halal.",
+   "q": "＿＿＿ hanya sedikit restoran halal yang dapat ditemukan, namun wisatawan muslim tetap dapat menemukan restoran vegetarian yang sangat bervariasi menu makanannya dan tentunya lezat dan halal.",
    "o": [
     "Walaupun",
     "Bagaimanapun",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Pak Joko: “Apakah anda tahu di mana restoran halal di Taipei?” Kasim: “Saya tahu, Pak. Mari saya antar!” Pak Joko:",
+   "q": "Pak Joko: “Apakah anda tahu di mana restoran halal di Taipei?” Kasim: “Saya tahu, Pak. Mari saya antar!” Pak Joko: ＿＿＿",
    "o": [
     "Di mana restorannya?",
     "Maaf, saya tidak suka di antar.",

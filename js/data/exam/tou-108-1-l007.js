@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "ich gehört habe, kommt der Reisebus gleich.",
+   "q": "＿＿＿ ich gehört habe, kommt der Reisebus gleich.",
    "o": [
     "Was",
     "Wo",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Wo ist die Toilette?",
+   "q": "＿＿＿ Wo ist die Toilette?",
    "o": [
     "Achtung!",
     "Es ist schade!",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "mein Onkel in Paris war, hat man ihm den Pass gestohlen.",
+   "q": "＿＿＿ mein Onkel in Paris war, hat man ihm den Pass gestohlen.",
    "o": [
     "Wenn",
     "Als",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "A: Guten Tag! Könnten Sie mir helfen? B: Selbstverständlich!",
+   "q": "A: Guten Tag! Könnten Sie mir helfen? B: Selbstverständlich! ＿＿＿",
    "o": [
     "Da bin ich aber froh.",
     "Kann ich Ihnen helfen?",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "ist die Umsatzsteuer für Übernachtungen in deiner Hotelrechnung?",
+   "q": "＿＿＿ ist die Umsatzsteuer für Übernachtungen in deiner Hotelrechnung?",
    "o": [
     "Wie teuer",
     "Wie viele",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "die Feriengäste morgens ausschlafen, bereitet Frau Baumann das Frühstück vor.",
+   "q": "＿＿＿ die Feriengäste morgens ausschlafen, bereitet Frau Baumann das Frühstück vor.",
    "o": [
     "Während",
     "Als",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A: Wie war der Flug? B:",
+   "q": "A: Wie war der Flug? B: ＿＿＿",
    "o": [
     "Der Flugkapitän ist leider krank.",
     "Ich bin geflogen.",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Dieses Jahr müssen die Besucher für die Maß Bier mehr bezahlen, weil",
+   "q": "Dieses Jahr müssen die Besucher für die Maß Bier mehr bezahlen, weil ＿＿＿",
    "o": [
     "die Politik festgelegt hat, wie viel eine Maß Bier kosten muss.",
     "mehrere Millionen Euro für Sicherheitsvorkehrungen ausgegeben wurden.",

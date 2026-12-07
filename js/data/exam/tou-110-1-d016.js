@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "kad Sim perlancongan prabayar ini, anda akan dapat 800MB data selama 14 hari ＿＿＿ daripengaktifan pertama.",
+   "q": "＿＿＿ kad Sim perlancongan prabayar ini, anda akan dapat 800MB data selama 14 hari ＿＿＿ daripengaktifan pertama.",
    "o": [
     "Melalui…berkekalan",
     "Dengan…berkekalan",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "hari Mak Kiah menjual nasi lemak di hadapan rumahnya.",
+   "q": "＿＿＿ hari Mak Kiah menjual nasi lemak di hadapan rumahnya.",
    "o": [
     "Cuti",
     "Tiap-tiap",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "adalah salah satu makanan yang terkenal di pasar malam Taiwan, makanan ini boleh digoreng atau direbus dan dimakan dengan sos cili.",
+   "q": "＿＿＿ adalah salah satu makanan yang terkenal di pasar malam Taiwan, makanan ini boleh digoreng atau direbus dan dimakan dengan sos cili.",
    "o": [
     "Kuih nanas",
     "Tauhu busuk",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "adalah kegemaran para pelancong.",
+   "q": "＿＿＿ adalah kegemaran para pelancong.",
    "o": [
     "Kuih nanas",
     "Kuai",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Guest: My friend has just fallen over and cut his leg badly. It is Ms. Lin from room 510. Clerk:",
+   "q": "Guest: My friend has just fallen over and cut his leg badly. It is Ms. Lin from room 510. Clerk: ＿＿＿",
    "o": [
     "That’s right, ma’am. I hope you will have a good rest.",
     "I’m afraid we do not have any ambulance.",
@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Sharon:Front desk: Local calls and room to room calls are free of charge. Domestic long distance calls are3 dollars per minute. International calls are various depending on which country.",
+   "q": "Sharon: ＿＿＿ Front desk: Local calls and room to room calls are free of charge. Domestic long distance calls are3 dollars per minute. International calls are various depending on which country.",
    "o": [
     "How do you charge for each call?",
     "Do you have Wi-Fi services?",
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "shopping is a kind of mental health disorder in which an individual cannot resist the temptation to buy something, even if one does not need it.",
+   "q": "＿＿＿ shopping is a kind of mental health disorder in which an individual cannot resist the temptation to buy something, even if one does not need it.",
    "o": [
     "Comparable",
     "Compatible",
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Angela: Don’t I get a discount? That sign on the wall says 20 percent off on all purchases. Clerk:",
+   "q": "Angela: Don’t I get a discount? That sign on the wall says 20 percent off on all purchases. Clerk: ＿＿＿",
    "o": [
     "It is a good offer.",
     "Yes, but the discount doesn’t apply to sales items.",
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I’d like to make an international call to Taiwan. Operator: Certainly, sir. Is this a paid call? Guest:",
+   "q": "Guest: I’d like to make an international call to Taiwan. Operator: Certainly, sir. Is this a paid call? Guest: ＿＿＿",
    "o": [
     "It is a collect call.",
     "The phone number is 2-234-5678.",
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Waitress: You order one Farmer’s Breakfast. How would you like your eggs? Guest:",
+   "q": "Waitress: You order one Farmer’s Breakfast. How would you like your eggs? Guest: ＿＿＿",
    "o": [
     "I like them very much.",
     "Over-easy.",
@@ -571,7 +571,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Emily: I would like to claim a tax refund. Clerk: Sure, please have a seat. You need to fill in this application form and also provide me all that you need to refund, and a 5% fee will be charged from the total amount.",
+   "q": "Emily: I would like to claim a tax refund. Clerk: Sure, please have a seat. You need to fill in this application form and also provide me all ＿＿＿ that you need to refund, and a 5% fee will be charged from the total amount.",
    "o": [
     "receipts",
     "recipes",
@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Lisa:Hotel clerk: You can go to the 15th floor where our gym is and as long as you have running shoes with you, you can use all of our equipment with no extra charge.",
+   "q": "Lisa: ＿＿＿ Hotel clerk: You can go to the 15th floor where our gym is and as long as you have running shoes with you, you can use all of our equipment with no extra charge.",
    "o": [
     "How would you like your room?",
     "Do you want a non-smoking room?",
@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Mary: I love seafood. What would you recommend me to order? Attendant:",
+   "q": "Mary: I love seafood. What would you recommend me to order? Attendant: ＿＿＿",
    "o": [
     "You will love to have an ice cream.",
     "How about our signature house steak?",
@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: May I pay by new Taiwan dollar here? Clerk:",
+   "q": "Traveler: May I pay by new Taiwan dollar here? Clerk: ＿＿＿",
    "o": [
     "Sorry, we only take US dollar.",
     "How would you like the shirt?",
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: Excuse me, I need some hot water to make the milk for my baby. Flight attendant:",
+   "q": "Traveler: Excuse me, I need some hot water to make the milk for my baby. Flight attendant: ＿＿＿",
    "o": [
     "Yes, I can give you a blanket.",
     "Sure, I can fill the bottle for you.",
@@ -697,7 +697,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: May I have a local map? Receptionist:",
+   "q": "Traveler: May I have a local map? Receptionist: ＿＿＿",
    "o": [
     "Sure, here is the menu.",
     "Sure, here you go.",

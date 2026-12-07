@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Julia:Klaus: Es ist acht Uhr.",
+   "q": "Julia: ＿＿＿ Klaus: Es ist acht Uhr.",
    "o": [
     "Wie früh ist es?",
     "Wie spät ist es?",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Julia:Klaus: Heute ist Mittwoch.",
+   "q": "Julia: ＿＿＿ Klaus: Heute ist Mittwoch.",
    "o": [
     "Welcher Tag ist heute?",
     "Welches Datum ist heute?",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Julia: Wann hast du Geburtstag? Klaus:",
+   "q": "Julia: Wann hast du Geburtstag? Klaus: ＿＿＿",
    "o": [
     "Der erste April.",
     "Im ersten April.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Tanja: Morgen fahre ich in Urlaub. Jonas:",
+   "q": "Tanja: Morgen fahre ich in Urlaub. Jonas: ＿＿＿",
    "o": [
     "Hals- und Beinbruch!",
     "Mein herzliches Beileid!",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Tanja:Jonas: Ich höre gern Musik. Und ich gehe gern ins Kino.",
+   "q": "Tanja: ＿＿＿ Jonas: Ich höre gern Musik. Und ich gehe gern ins Kino.",
    "o": [
     "Was sind deine Hobbys?",
     "Hast du heute etwas vor?",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Tanja:Jonas: Sie ist 25.",
+   "q": "Tanja: ＿＿＿ Jonas: Sie ist 25.",
    "o": [
     "Wie alt bist du?",
     "Wie alt ist deine Schwester?",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Peter:Herr Müller: Ich bin Journalist.",
+   "q": "Peter: ＿＿＿ Herr Müller: Ich bin Journalist.",
    "o": [
     "Wie heißen Sie?",
     "Wo arbeiten Sie?",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Peter:Herr Müller: Ich spreche Englisch und Deutsch.",
+   "q": "Peter: ＿＿＿ Herr Müller: Ich spreche Englisch und Deutsch.",
    "o": [
     "Was sind Ihre Lieblingssprachen?",
     "Welche Sprachen sprechen Sie?",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum) Tourist:Angestellte: Um 14 Uhr.",
+   "q": "(Im Museum) Tourist: ＿＿＿ Angestellte: Um 14 Uhr.",
    "o": [
     "Wie lange dauert die Führung?",
     "Gibt es eine Führung auf Englisch?",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Was sagt die Mitarbeiterin / der Mitarbeiter beim Check-in? A:B: Nein, danke. Den möchte ich lieber als Handgepäck mit ins Flugzeug nehmen.",
+   "q": "Was sagt die Mitarbeiterin / der Mitarbeiter beim Check-in? A: ＿＿＿ B: Nein, danke. Den möchte ich lieber als Handgepäck mit ins Flugzeug nehmen.",
    "o": [
     "Haben Sie in Ihrem Handgepäck Flaschen oder Tuben, die mehr als 100 Milliliter fassen?",
     "Haben Sie Ihren Koffer selbst gepackt?",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "(Frau Meyer ist gerade im Hotel angekommen.) Rezeptionistin: Guten Tag. Frau Meyer: Guten Tag. Mein Name ist Meyer, Sabine Meyer aus Berlin. Rezeptionistin: Herzlich willkommen, Frau Meyer. Frau Meyer: Danke, gut.",
+   "q": "(Frau Meyer ist gerade im Hotel angekommen.) Rezeptionistin: Guten Tag. Frau Meyer: Guten Tag. Mein Name ist Meyer, Sabine Meyer aus Berlin. Rezeptionistin: Herzlich willkommen, Frau Meyer. ＿＿＿ Frau Meyer: Danke, gut.",
    "o": [
     "Haben Sie ein Zimmer reserviert?",
     "Sie kommen zum Kongress, richtig?",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Lesen Sie das Gespräch zwischen der Rezeptionistin A und dem Gast B. Welche Aussage ist höflicher?A: Es tut mir leid, hier dürfen Sie nicht rauchen. B: Oh, Entschuldigung!A: Kein Problem.B: Ja, natürlich.A: Vielen Dank.",
+   "q": "Lesen Sie das Gespräch zwischen der Rezeptionistin A und dem Gast B. Welche Aussage ist höflicher?A: Es tut mir leid, hier dürfen Sie nicht rauchen. B: Oh, Entschuldigung!A: Kein Problem. ＿＿＿ B: Ja, natürlich.A: Vielen Dank.",
    "o": [
     "Kannst du bitte damit aufhören?",
     "Würdest du bitte nicht rauchen?",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Lesen Sie das Telefongespräch. Wonach soll die Rezeptionistin fragen? Anruferin: Sabine Meyer, guten Tag. Können wir für 20 Uhr einen Tisch reservieren? Rezeptionistin: Guten Tag,",
+   "q": "Lesen Sie das Telefongespräch. Wonach soll die Rezeptionistin fragen? Anruferin: Sabine Meyer, guten Tag. Können wir für 20 Uhr einen Tisch reservieren? Rezeptionistin: Guten Tag, ＿＿＿",
    "o": [
     "Für wie viele Personen?",
     "Was kann ich für Sie tun?",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)A: Möchten Sie schon bestellen? B: Ja, ich nehme ein Steak mit Bauernsalat. A:B: Halb durchgebraten. Und den Salat bitte vor dem Steak.",
+   "q": "(Im Restaurant)A: Möchten Sie schon bestellen? B: Ja, ich nehme ein Steak mit Bauernsalat. A: ＿＿＿ B: Halb durchgebraten. Und den Salat bitte vor dem Steak.",
    "o": [
     "Wie hätten Sie es gern?",
     "Wie bitte?",

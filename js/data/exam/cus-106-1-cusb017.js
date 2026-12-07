@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['cus-106-1-cusb017'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "is king in Paris. Restaurants provide varied and refined menus to tempt the palate.",
+   "q": "＿＿＿ is king in Paris. Restaurants provide varied and refined menus to tempt the palate.",
    "o": [
     "Autonomy",
     "Gastronomy",

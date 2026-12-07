@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c002'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "can cause painful emotions and even drive lovers to lose their reason and act foolishly.",
+   "q": "＿＿＿ can cause painful emotions and even drive lovers to lose their reason and act foolishly.",
    "o": [
     "Courage",
     "Jealousy",

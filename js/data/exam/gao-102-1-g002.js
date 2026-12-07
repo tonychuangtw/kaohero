@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['gao-102-1-g002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The Colosseum in Rome and sites in the historic walled town of Urbino have suffered damage due to snow-fall.",
+   "q": "The Colosseum in Rome and sites in the historic walled town of Urbino have suffered damage due to ＿＿＿ snow-fall.",
    "o": [
     "indispensable",
     "minuscule",

@@ -193,7 +193,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "leer en el periódico una noticia muy interesante hace poco.",
+   "q": "＿＿＿ leer en el periódico una noticia muy interesante hace poco.",
    "o": [
     "",
     "",
@@ -1019,7 +1019,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "mejor que no hubiera tales noticias, pero ellas representan hechos reales.",
+   "q": "＿＿＿ mejor que no hubiera tales noticias, pero ellas representan hechos reales.",
    "o": [
     "",
     "",

@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d013'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "non è un fiume italiano.",
+   "q": "＿＿＿ non è un fiume italiano.",
    "o": [
     "Il Danubio",
     "Il Tevere",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d013'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "è considerata la capitale industriale d’Italia.",
+   "q": "＿＿＿ è considerata la capitale industriale d’Italia.",
    "o": [
     "Milano",
     "Torino",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "non è un’isola italiana.",
+   "q": "＿＿＿ non è un’isola italiana.",
    "o": [
     "La Sardegna",
     "La Sicilia",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d013'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Il Palio di Siena si svolge",
+   "q": "Il Palio di Siena si svolge ＿＿＿",
    "o": [
     "una volta all’anno.",
     "due volte all’anno.",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d013'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "è il suo numero di telefono?",
+   "q": "＿＿＿ è il suo numero di telefono?",
    "o": [
     "qual",
     "come",

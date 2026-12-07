@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Bei einer Passkontrolle oder auch Ausweiskontrolle wird die Identität einer Person .",
+   "q": "Bei einer Passkontrolle oder auch Ausweiskontrolle wird die Identität einer Person ＿＿＿.",
    "o": [
     "übergeprüft",
     "geüberprüft",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A: Guten Abend, haben Sie reserviert? B: Ja, einen für zwei auf den Namen Müller.",
+   "q": "A: Guten Abend, haben Sie reserviert? B: Ja, einen ＿＿＿ für zwei auf den Namen Müller.",
    "o": [
     "Löffel",
     "Stuhl",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Man kann überall in der Nähe von Hauptbahnhof den Imbiss finden, bei dem es unter anderem die leckeren Bratwürste zu kaufen .",
+   "q": "Man kann überall in der Nähe von Hauptbahnhof den Imbiss finden, bei dem es unter anderem die leckeren Bratwürste zu kaufen ＿＿＿.",
    "o": [
     "gibt",
     "kommt",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "In einem Fahrplan, stehen immer der Abfahrtsort und die Abfahrtszeit. Neben den Abfahrzeiten noch die Verkehrstage, die Ankunftszeiten und der Ankunftsort angegeben.",
+   "q": "In einem Fahrplan, stehen immer der Abfahrtsort und die Abfahrtszeit. Neben den Abfahrzeiten ＿＿＿ noch die Verkehrstage, die Ankunftszeiten und der Ankunftsort angegeben.",
    "o": [
     "müssen",
     "haben",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Die Büros der Mietwagenfirmen am Flughafen Salzburg finden Sie im Erdgeschoss des Parkhauses, dem Flughafenterminal.",
+   "q": "Die Büros der Mietwagenfirmen am Flughafen Salzburg finden Sie im Erdgeschoss des Parkhauses, ＿＿＿ dem Flughafenterminal.",
    "o": [
     "gegen",
     "durch",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "der Panoramafreiheit, auch Strassenbildfreiheit genannt, dürfen in der Öffentlichkeit erlaubnisfrei fotografiert werden.",
+   "q": "＿＿＿ der Panoramafreiheit, auch Strassenbildfreiheit genannt, dürfen in der Öffentlichkeit erlaubnisfrei fotografiert werden.",
    "o": [
     "Aufgrund",
     "Mit",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l007'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "bestimmten Voraussetzungen sind die Waren und Geschenke in Ihrem Gepäck zollfrei.",
+   "q": "＿＿＿ bestimmten Voraussetzungen sind die Waren und Geschenke in Ihrem Gepäck zollfrei.",
    "o": [
     "Mit",
     "Auf",

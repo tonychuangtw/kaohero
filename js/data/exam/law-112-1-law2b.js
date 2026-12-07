@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Under Article 191-3 of R.O.C. Civil Code, a person who engages in activities is liable for damage characteristic to nature of the activity and resulting from it.",
+   "q": "Under Article 191-3 of R.O.C. Civil Code, a person who engages in ＿＿＿ activities is liable for damage characteristic to nature of the activity and resulting from it.",
    "o": [
     "innocuous",
     "ultra-hazardous",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "In tort law, a is a hypothetical person used as a legal standard, especially to determine whether someone acted with negligence.",
+   "q": "In tort law, a ＿＿＿ is a hypothetical person used as a legal standard, especially to determine whether someone acted with negligence.",
    "o": [
     "artificial person",
     "control person",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "A court-appointed guardian persuades his twelve-year-old charge to lend him NTD100,000 from his trust fund, free of interest. The loan contract would be unenforceable because of .",
+   "q": "A court-appointed guardian persuades his twelve-year-old charge to lend him NTD100,000 from his trust fund, free of interest. The loan contract would be unenforceable because of ＿＿＿.",
    "o": [
     "unilateral mistake",
     "lack of capacity to make loan contract by a teenager",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Danny bought a calf from Happy Farm. After Danny paid, Happy Farm delivered the calf to him. Suddenly, a car rushed out of nowhere and hit the calf. Under Article 373 of R.O.C. Civil Code, Happy Farm is not liable for Danny's loss because Danny has to undertake the when it delivered the calf to Danny.",
+   "q": "Danny bought a calf from Happy Farm. After Danny paid, Happy Farm delivered the calf to him. Suddenly, a car rushed out of nowhere and hit the calf. Under Article 373 of R.O.C. Civil Code, Happy Farm is not liable for Danny's loss because Danny has to undertake the ＿＿＿ when it delivered the calf to Danny.",
    "o": [
     "crisis",
     "hazaed",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan’s Company Law concerning “Short-Form” merger (parent merges with 90 percent owned subsidiary) relies on to assure dissenting shareholders have the right to opt-out.",
+   "q": "Taiwan’s Company Law concerning “Short-Form” merger (parent merges with 90 percent owned subsidiary) relies on ＿＿＿ to assure dissenting shareholders have the right to opt-out.",
    "o": [
     "proposal rights",
     "appraisal rights",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A director of a company limited by shares may be at will by a special resolution of a shareholders' meeting.",
+   "q": "A director of a company limited by shares may be ＿＿＿ at will by a special resolution of a shareholders' meeting.",
    "o": [
     "discontinued",
     "discharged",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "John, a trader, imports a cargo of cigarettes without declaring to the customs and import duties chargeable upon them. He is said to have committed .",
+   "q": "John, a trader, imports a cargo of cigarettes without declaring to the customs and import duties chargeable upon them. He is said to have committed ＿＿＿.",
    "o": [
     "slander",
     "smuggling",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "According to Article 17 of the Constitution, the people shall have the right of election, , initiative and referendum.",
+   "q": "According to Article 17 of the Constitution, the people shall have the right of election, ＿＿＿, initiative and referendum.",
    "o": [
     "reelection",
     "recall",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Judicial Yuan Interpretation No. 748 indicates that different treatment based on sexual orientation should be subject to heightened .",
+   "q": "Judicial Yuan Interpretation No. 748 indicates that different treatment based on sexual orientation should be subject to heightened ＿＿＿.",
    "o": [
     "criterion",
     "certiorari",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "The Commerce Clause refers to Article 1, Section 8, Clause 3 of the U.S. Constitution, which gives Congress the power “to regulate commerce with foreign nations, and among the several states, and with the Indian tribes.” Our case law firmly establishes Congress’ Commerce Clause power to regulate purely local activities that are part of an economic “class of activities” that have a substantial effect on .",
+   "q": "The Commerce Clause refers to Article 1, Section 8, Clause 3 of the U.S. Constitution, which gives Congress the power “to regulate commerce with foreign nations, and among the several states, and with the Indian tribes.” Our case law firmly establishes Congress’ Commerce Clause power to regulate purely local activities that are part of an economic “class of activities” that have a substantial effect on ＿＿＿.",
    "o": [
     "state affairs",
     "intrastate commerce",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "In the event that any director, supervisor, managerial officer or shareholder holding more than 10% shares of a company sells the listed shares within six months after its acquisition, the company shall recover from such persons any profits made in the transactions.",
+   "q": "In the event that any director, supervisor, managerial officer or shareholder holding more than 10% shares of a company sells the listed shares within six months after its acquisition, the company shall recover from such persons any profits made in the ＿＿＿ transactions.",
    "o": [
     "short selling",
     "short swing",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "John, an electronic engineer, was fired by his company. To express his anguish, John maliciously started a fire to destroy his boss’s house. He is said to have committed .",
+   "q": "John, an electronic engineer, was fired by his company. To express his anguish, John maliciously started a fire to destroy his boss’s house. He is said to have committed ＿＿＿.",
    "o": [
     "arraign",
     "arrest",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "A Justice who agrees with the holding of the decision but is not fully satisfied with its reasoning may issue a opinion.",
+   "q": "A Justice who agrees with the holding of the decision but is not fully satisfied with its reasoning may issue a ＿＿＿ opinion.",
    "o": [
     "dissenting",
     "minority",

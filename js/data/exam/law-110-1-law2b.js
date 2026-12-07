@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['law-110-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "is the term used to describe the tort of making a false statement of fact that injures someone’s reputation.",
+   "q": "＿＿＿ is the term used to describe the tort of making a false statement of fact that injures someone’s reputation.",
    "o": [
     "Misrepresentation",
     "Adulation",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['law-110-1-law2b'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "While a crime such as murder or shoplifting is a wrong committed against society, a tort is a committed against an individual.",
+   "q": "While a crime such as murder or shoplifting is a wrong committed against society, a tort is a ＿＿＿ committed against an individual.",
    "o": [
     "private wrong",
     "civil wrong",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['law-110-1-law2b'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Rachel is a babysitter. She left Michael, a two-year-old boy, at home alone and sneaked out to go shopping. After 30 minutes, Michael put a fork into an electric plug and was seriously injured. Rachel was negligent for breaching of .",
+   "q": "Rachel is a babysitter. She left Michael, a two-year-old boy, at home alone and sneaked out to go shopping. After 30 minutes, Michael put a fork into an electric plug and was seriously injured. Rachel was negligent for breaching of ＿＿＿.",
    "o": [
     "care of duty",
     "duty of care",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['law-110-1-law2b'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "According to the Restatement (Second) of Contracts, a natural person who manifests assent to a transaction has full legal capacity to incur contractual duties thereby unless he is under guardianship, an infant, mentally ill or defective, or .",
+   "q": "According to the Restatement (Second) of Contracts, a natural person who manifests assent to a transaction has full legal capacity to incur contractual duties thereby unless he is under guardianship, an infant, mentally ill or defective, or ＿＿＿.",
    "o": [
     "intoxicated",
     "unconscious",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['law-110-1-law2b'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "prescribes that all evidence obtained directly by illegal searches and seizures shall be excluded and is inadmissible at trial.",
+   "q": "＿＿＿ prescribes that all evidence obtained directly by illegal searches and seizures shall be excluded and is inadmissible at trial.",
    "o": [
     "Exclusionary rule",
     "Fruit of poisonous tree doctrine",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['law-110-1-law2b'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "According to Article 156(2) of the Code of Criminal Procedure, a conviction cannot be solely based on the of the accused.",
+   "q": "According to Article 156(2) of the Code of Criminal Procedure, a conviction cannot be solely based on the ＿＿＿ of the accused.",
    "o": [
     "confession",
     "allegation",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['law-110-1-law2b'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "“ ” refers to evidence that is applied to the principal fact, indirectly, or through the medium of other facts, by establishing certain circumstances or minor facts, already described as evidentiary. Which of the following is suitable for the blank in the sentence?",
+   "q": "“＿＿＿” refers to evidence that is applied to the principal fact, indirectly, or through the medium of other facts, by establishing certain circumstances or minor facts, already described as evidentiary. Which of the following is suitable for the blank in the sentence?",
    "o": [
     "Direct evidence",
     "Circumstantial evidence",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['law-110-1-law2b'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "A person or group who is not a party to an action, but has a strong interest in the matter, will petition the court for permission to submit a brief in the action with the intent of influencing the court’s decision. Such briefs are called “ briefs.”",
+   "q": "A person or group who is not a party to an action, but has a strong interest in the matter, will petition the court for permission to submit a brief in the action with the intent of influencing the court’s decision. Such briefs are called “＿＿＿ briefs.”",
    "o": [
     "petitioner’s",
     "amicus",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['law-110-1-law2b'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Given that homosexuals have been a discrete and insular minority in the society, different treatment based on sexual orientation should be subject to heightened .",
+   "q": "Given that homosexuals have been a discrete and insular minority in the society, different treatment based on sexual orientation should be subject to heightened ＿＿＿.",
    "o": [
     "regulation",
     "probe",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['law-110-1-law2b'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "When an application of an outdoor parade presents no , the government that denies the application simply based on its discretion is prone to infringe upon the freedom of assembly.",
+   "q": "When an application of an outdoor parade presents no ＿＿＿, the government that denies the application simply based on its discretion is prone to infringe upon the freedom of assembly.",
    "o": [
     "overinclusiveness",
     "vagueness",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['law-110-1-law2b'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "The U.S. Supreme Court ruled that the law, which allows union organizers to enter farms to speak to workers during nonworking hours, unconstitutionally private land by allowing organizers to go on farm property.",
+   "q": "The U.S. Supreme Court ruled that the law, which allows union organizers to enter farms to speak to workers during nonworking hours, unconstitutionally ＿＿＿ private land by allowing organizers to go on farm property.",
    "o": [
     "benefits",
     "appropriates",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['law-110-1-law2b'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "is a specific doctrine that precludes re-litigation of claims and issues arising from the same cause of action between the same parties and their privies after a final judgment on the merits by a competent tribunal or after some other final determination having the same effect.",
+   "q": "＿＿＿ is a specific doctrine that precludes re-litigation of claims and issues arising from the same cause of action between the same parties and their privies after a final judgment on the merits by a competent tribunal or after some other final determination having the same effect.",
    "o": [
     "Counter-claim",
     "Cross-claim",

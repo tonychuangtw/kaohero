@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b018'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "is the change in stability of a vessel caused by liquids moving about freely in a tank or hold.",
+   "q": "＿＿＿ is the change in stability of a vessel caused by liquids moving about freely in a tank or hold.",
    "o": [
     "Side effect",
     "Free surge effect",

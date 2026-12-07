@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "mis alumnos no son europeos.",
+   "q": "＿＿＿ mis alumnos no son europeos.",
    "o": [
     "Un tercio de",
     "Tercios",
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "En los autorretratos de Picasso",
+   "q": "En los autorretratos de Picasso ＿＿＿",
    "o": [
     "aparecen los paisajes malagueños de su infancia.",
     "está presente el arte del momento.",
@@ -1120,7 +1120,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "En 1945 Picasso",
+   "q": "En 1945 Picasso ＿＿＿",
    "o": [
     "retrata la cabeza de algún anciano.",
     "en el autorretrato quiere recordar su juventud.",
@@ -1135,7 +1135,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Un año antes de fallecer, Picasso",
+   "q": "Un año antes de fallecer, Picasso ＿＿＿",
    "o": [
     "pinta dos autorretratos sobre la muerte.",
     "deja de pintar porque ya está muy mayor.",

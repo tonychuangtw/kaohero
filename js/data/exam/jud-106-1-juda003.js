@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "pressure can lead to stress, and this in turn can result in bad performance at work.",
+   "q": "＿＿＿ pressure can lead to stress, and this in turn can result in bad performance at work.",
    "o": [
     "Progressive",
     "Regressive",

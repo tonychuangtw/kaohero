@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "turista straniero a Venezia potrà scegliere la gondola per abbandonarsi ad un giro romantico e indimenticabile tra i numerosissimi canali della città.",
+   "q": "＿＿＿ turista straniero a Venezia potrà scegliere la gondola per abbandonarsi ad un giro romantico e indimenticabile tra i numerosissimi canali della città.",
    "o": [
     "La",
     "Una",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "già molte volte a Gaoxiong, conosco parecchi locali interessanti.",
+   "q": "＿＿＿ già molte volte a Gaoxiong, conosco parecchi locali interessanti.",
    "o": [
     "Essendo stato",
     "Ero stato",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "tanto per il mondo, mio nonno conosceva tante storielle interessanti.",
+   "q": "＿＿＿ tanto per il mondo, mio nonno conosceva tante storielle interessanti.",
    "o": [
     "Viaggiato",
     "Avendo viaggiato",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "ho capito che conosce davvero molte cose della città.",
+   "q": "＿＿＿ ho capito che conosce davvero molte cose della città.",
    "o": [
     "Parlandogli",
     "Parlandovi",

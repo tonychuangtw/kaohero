@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cuándo empiezas las vacaciones? B:",
+   "q": "A: ¿Cuándo empiezas las vacaciones? B: ＿＿＿",
    "o": [
     "Lo tomamos a las 2 de la tarde.",
     "Las traigo yo.",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "A: Toma, pruébate esta chaqueta, es muy bonita. B:",
+   "q": "A: Toma, pruébate esta chaqueta, es muy bonita. B: ＿＿＿",
    "o": [
     "Te quedan bien los vaqueros.",
     "¿Es esta camisa para mí?",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué llevas en esa bolsa? B:",
+   "q": "A: ¿Qué llevas en esa bolsa? B: ＿＿＿",
    "o": [
     "El primer cajón.",
     "Los regalos de Navidad.",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "A: Buenas tardes, tengo una reserva. B:",
+   "q": "A: Buenas tardes, tengo una reserva. B: ＿＿＿",
    "o": [
     "Tengo problema con la calefacción.",
     "¿A qué nombre, por favor?",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: Perdone, ¿dónde está la oficina de turismo, por favor? B:",
+   "q": "A: Perdone, ¿dónde está la oficina de turismo, por favor? B: ＿＿＿",
    "o": [
     "Lo siento, no soy de aquí.",
     "Es una sorpresa.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿A qué hora llegaremos? B:",
+   "q": "A: ¿A qué hora llegaremos? B: ＿＿＿",
    "o": [
     "Pongan su asiento en posición vertical.",
     "Para más información, consulten el folleto del asiento.",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A: Mesa para dos, por favor. B:",
+   "q": "A: Mesa para dos, por favor. B: ＿＿＿",
    "o": [
     "¿Tiene reserva?",
     "¡La cuenta, por favor!",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A: Quiero alquilar un coche. B:",
+   "q": "A: Quiero alquilar un coche. B: ＿＿＿",
    "o": [
     "En caso de accidente llámame.",
     "Buscamos un viaje organizado.",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Perdone, queremos dos billetes de metro, por favor? B:",
+   "q": "A: ¿Perdone, queremos dos billetes de metro, por favor? B: ＿＿＿",
    "o": [
     "¿Puedes ir en tren?",
     "La décima estación es Goya.",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿De dónde eres? B:",
+   "q": "A: ¿De dónde eres? B: ＿＿＿",
    "o": [
     "Me llamo Paco, ¿y tú?",
     "¿Cómo te apellidas?",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Hay un metro cerca? B:",
+   "q": "A: ¿Hay un metro cerca? B: ＿＿＿",
    "o": [
     "No, no está al final de esta calle.",
     "Sí, el más próximo está a la derecha, en el parque.",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "“No es nada caro” quiere decir",
+   "q": "“No es nada caro” quiere decir ＿＿＿",
    "o": [
     "“es muy aburrido”.",
     "“es muy barato”.",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Si estornudas en primavera,",
+   "q": "Si estornudas en primavera, ＿＿＿",
    "o": [
     "tienes fiebre.",
     "estás afónico.",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l008'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "es el dinero extra que una persona deja como muestra de satisfacción por el servicio que ha recibido en determinados lugares como restaurantes u hoteles durante su estancia.",
+   "q": "＿＿＿ es el dinero extra que una persona deja como muestra de satisfacción por el servicio que ha recibido en determinados lugares como restaurantes u hoteles durante su estancia.",
    "o": [
     "La propiedad",
     "El prejuicio",

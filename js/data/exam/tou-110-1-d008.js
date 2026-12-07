@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Cliente: Buenas tardes, señorita, quería hacer una reclamación. Recepcionista:",
+   "q": "Cliente: Buenas tardes, señorita, quería hacer una reclamación. Recepcionista: ＿＿＿",
    "o": [
     "Pues no se preocupe. Tengo muchos amigos.",
     "¿Qué le pasa, señor?",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "nervioso porque iré de viaje a Vietnam la semana que viene.",
+   "q": "＿＿＿ nervioso porque iré de viaje a Vietnam la semana que viene.",
    "o": [
     "Soy",
     "Estoy",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "más despacio para que podamos comprenderte.",
+   "q": "＿＿＿ más despacio para que podamos comprenderte.",
    "o": [
     "Háblate",
     "Háblale",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "mi casa se puede ver el edificio 101.",
+   "q": "＿＿＿ mi casa se puede ver el edificio 101.",
    "o": [
     "Desde",
     "A",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿De dónde eres? B:",
+   "q": "A: ¿De dónde eres? B: ＿＿＿",
    "o": [
     "Mucho gusto.",
     "Vivo en la calle Mayor.",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué haces? B:",
+   "q": "A: ¿Qué haces? B: ＿＿＿",
    "o": [
     "Me gusta leer.",
     "Soy médico.",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cuánto cuesta ese reloj? B:",
+   "q": "A: ¿Cuánto cuesta ese reloj? B: ＿＿＿",
    "o": [
     "Es de Suiza.",
     "No me gusta.",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué tiempo hace en Madrid en otoño? B:",
+   "q": "A: ¿Qué tiempo hace en Madrid en otoño? B: ＿＿＿",
    "o": [
     "A mí me gusta el otoño.",
     "Es una ciudad moderna.",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Has visitado el Museo del Prado? B:",
+   "q": "A: ¿Has visitado el Museo del Prado? B: ＿＿＿",
    "o": [
     "No, todavía no.",
     "Sí, conozco bien el país.",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "A: Perdone, ¿sabe dónde hay una tienda de recuerdos por aquí cerca? B:",
+   "q": "A: Perdone, ¿sabe dónde hay una tienda de recuerdos por aquí cerca? B: ＿＿＿",
    "o": [
     "¡Qué bien! Muchas gracias por su ayuda.",
     "Es verdad, en los lugares turísticos hay muchas tiendas para comprar recuerdos.",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Azafada: Buenos días, señor. ¿Puede dejarme su billete? Pasajero:",
+   "q": "Azafada: Buenos días, señor. ¿Puede dejarme su billete? Pasajero: ＿＿＿",
    "o": [
     "A ver…este es mi billete.",
     "Sí dos maletas y un bolso de mano.",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿A qué hora sale el avión? B:",
+   "q": "A: ¿A qué hora sale el avión? B: ＿＿＿",
    "o": [
     "A las 10:30.",
     "Son las 10:30.",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Te han dado las informaciones del viaje? B:",
+   "q": "A: ¿Te han dado las informaciones del viaje? B: ＿＿＿",
    "o": [
     "Sí, me gusta mucho viajar sola.",
     "Sí, no es verdad.",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Cliente: ¿Tienen alguna oferta para viajar por Europa? Agencia de viaje:",
+   "q": "Cliente: ¿Tienen alguna oferta para viajar por Europa? Agencia de viaje: ＿＿＿",
    "o": [
     "Sí, deben pagar 300 euros.",
     "Sí tenemos un paquete muy económico para viajar por Francia.",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Has ido al spa del hotel esta mañana? B:",
+   "q": "A: ¿Has ido al spa del hotel esta mañana? B: ＿＿＿",
    "o": [
     "Sí, ya he ido.",
     "Sí, el desayuno del hotel es muy bueno.",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Cliente: Perdone, creo que se ha equivocado, este zumo no es para mí. Camarero:",
+   "q": "Cliente: Perdone, creo que se ha equivocado, este zumo no es para mí. Camarero: ＿＿＿",
    "o": [
     "Sí, sí, perdone, no bebo mucho.",
     "Muy bien. ¿Desean algo de comer los señores?",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A: ¡Buenos días! ¿Me pone con el señor González, por favor? B:",
+   "q": "A: ¡Buenos días! ¿Me pone con el señor González, por favor? B: ＿＿＿",
    "o": [
     "¿Quién le llama, por favor?",
     "El señor González se pone muy bien.",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "A: ¡Qué lío! Resulta que había olvidado que hoy era nuestro aniversario…¡María va a matarme!B:",
+   "q": "A: ¡Qué lío! Resulta que había olvidado que hoy era nuestro aniversario…¡María va a matarme!B: ＿＿＿",
    "o": [
     "Yo que tú le mandaría a María un ramo de flores a la oficina y, mientras tanto, reservaría unamesa en un restaurante.",
     "María está muerta.",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué horario tiene los sábados en España? B:",
+   "q": "A: ¿Qué horario tiene los sábados en España? B: ＿＿＿",
    "o": [
     "Los españoles se levantan más tarde los domingos.",
     "Los sábados abren solo por la mañana los centros oficiales.",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cómo vas a visitar el Museo Nacional Centro de Arte Reina Sofía? B:",
+   "q": "A: ¿Cómo vas a visitar el Museo Nacional Centro de Arte Reina Sofía? B: ＿＿＿",
    "o": [
     "En metro.",
     "Para taxi.",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Cliente: Perdone, ¿nos puede traer otra botella de vino? Camarero:",
+   "q": "Cliente: Perdone, ¿nos puede traer otra botella de vino? Camarero: ＿＿＿",
    "o": [
     "Sí, señor, ¿quieren también agua?",
     "Sí, la botella de agua es grande.",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Aduanero: Por favor, déjeme su pasaporte. Pasajero:",
+   "q": "Aduanero: Por favor, déjeme su pasaporte. Pasajero: ＿＿＿",
    "o": [
     "El número de mi pasaporte es: X0103950.",
     "¡Buen viaje!",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué sitio prefieres en el avión? B:",
+   "q": "A: ¿Qué sitio prefieres en el avión? B: ＿＿＿",
    "o": [
     "Estoy mareadísimo.",
     "Me encantan las comidas del avión.",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Te ha molestado que no venga Sara? B:",
+   "q": "A: ¿Te ha molestado que no venga Sara? B: ＿＿＿",
    "o": [
     "No, en absoluto.",
     "Pues me alegro de verte.",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A: Disculpe, ¿dónde está la aduana? B:",
+   "q": "A: Disculpe, ¿dónde está la aduana? B: ＿＿＿",
    "o": [
     "En estas tiendas puedes comprar cosas libres de impuestos.",
     "Está al fondo del pasillo a la izquierda.",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Vas a ir al cóctel de la Embajada? B:",
+   "q": "A: ¿Vas a ir al cóctel de la Embajada? B: ＿＿＿",
    "o": [
     "Estupendo, es un día maravilloso.",
     "La verdad es que no tengo muchas ganas de ir.",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Podemos dejar las motos aquí? B:",
+   "q": "A: ¿Podemos dejar las motos aquí? B: ＿＿＿",
    "o": [
     "Las motos son preciosas.",
     "¡Ojalá no te equivoques!",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cuánto cuesta ese bolso rojo? B:",
+   "q": "A: ¿Cuánto cuesta ese bolso rojo? B: ＿＿＿",
    "o": [
     "La verdad es que no me gusta el rojo.",
     "El trabajo no cuesta mucho.",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cuál es la moneda de España? B:",
+   "q": "A: ¿Cuál es la moneda de España? B: ＿＿＿",
    "o": [
     "Es cierto que la vida en España es cara.",
     "España está situada en el suroeste de Europa.",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "A: Me gusta mucho este cuadro de Joan Miró. ¿Y tú? B:",
+   "q": "A: Me gusta mucho este cuadro de Joan Miró. ¿Y tú? B: ＿＿＿",
    "o": [
     "¿Es muy pesado?",
     "¿Tienes dos entradas para su exposición?",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Este jersey azul es muy caro? B:",
+   "q": "A: ¿Este jersey azul es muy caro? B: ＿＿＿",
    "o": [
     "Me han puesto una multa.",
     "Lo he comprador por 10 euros.",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Ves la televisión mientras desayunas, comes o cenas? B:",
+   "q": "A: ¿Ves la televisión mientras desayunas, comes o cenas? B: ＿＿＿",
    "o": [
     "Me gusta ver la televisión.",
     "Prefiero cenar fuera.",
@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Inter Rail es una línea ferroviaria que",
+   "q": "Inter Rail es una línea ferroviaria que ＿＿＿",
    "o": [
     "se extiende solo por países de la Unión Europea.",
     "permite viajar por varios países europeos y Marruecos.",
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "¿Ya sabes algo sobre el precio del billete de Inter Rail?",
+   "q": "¿Ya sabes algo sobre el precio del billete de Inter Rail? ＿＿＿",
    "o": [
     "Los viajeros que sean mayores o jóvenes pagarán lo mismo.",
     "El precio depende de la edad, las zonas y la duración del viaje.",

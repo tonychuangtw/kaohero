@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "hört ihr Vorträge? ￚ Dreimal in der Woche.",
+   "q": "＿＿＿ hört ihr Vorträge? ￚ Dreimal in der Woche.",
    "o": [
     "Wie lange",
     "Wie oft",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "er kam, war die Party sehr langweilig.",
+   "q": "＿＿＿ er kam, war die Party sehr langweilig.",
    "o": [
     "Zuvor",
     "Vordem",

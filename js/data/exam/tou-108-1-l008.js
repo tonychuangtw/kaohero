@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "hay menos accidentes en las carreteras.",
+   "q": "＿＿＿ hay menos accidentes en las carreteras.",
    "o": [
     "Últimamente",
     "Solamente",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cuántos días de vacaciones tiene su mujer?B:",
+   "q": "A: ¿Cuántos días de vacaciones tiene su mujer?B: ＿＿＿",
    "o": [
     "A las tres.",
     "Por la mañana.",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "A: Mira esta foto, es de mi madre. B:",
+   "q": "A: Mira esta foto, es de mi madre. B: ＿＿＿",
    "o": [
     "¡Qué guapa es!",
     "¡Qué va!",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "A: A mí me encanta el chocolate. B:",
+   "q": "A: A mí me encanta el chocolate. B: ＿＿＿",
    "o": [
     "A mí también.",
     "A mí tampoco.",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Tiene otra habitación libre?B:",
+   "q": "A: ¿Tiene otra habitación libre?B: ＿＿＿",
    "o": [
     "Sí, quiero otro plato.",
     "Sí, me gustan casi todos.",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "A: Voy a preparar café, ¿quieres uno?B:",
+   "q": "A: Voy a preparar café, ¿quieres uno?B: ＿＿＿",
    "o": [
     "No, no tengo tiempo para preparar.",
     "Lo siento, hoy estoy ocupado.",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cuál es tu dirección de correo electrónico? B:",
+   "q": "A: ¿Cuál es tu dirección de correo electrónico? B: ＿＿＿",
    "o": [
     "Voy a Barcelona.",
     "cprado@teleline.es",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué tiempo hace en Sevilla en verano?B:",
+   "q": "A: ¿Qué tiempo hace en Sevilla en verano?B: ＿＿＿",
    "o": [
     "Hay Feria.",
     "Hace mucho calor y llueve muy poco.",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Juan no puede dormir.",
+   "q": "Juan no puede dormir. ＿＿＿",
    "o": [
     "Está despierto.",
     "Está vacío.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Luis nunca viaja en avión, prefiere el tren.",
+   "q": "Luis nunca viaja en avión, prefiere el tren. ＿＿＿",
    "o": [
     "A lo mejor no oye el timbre.",
     "Tal vez esté en un atasco.",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Ramón te dijo ayer: “No puedo ir con vosotros al cine porque no tengo dinero”. Se lo dices a tus amigos en la puerta del cine: Ramón me dijo que",
+   "q": "Ramón te dijo ayer: “No puedo ir con vosotros al cine porque no tengo dinero”. Se lo dices a tus amigos en la puerta del cine: Ramón me dijo que ＿＿＿",
    "o": [
     "No puede venir con nosotros porque no tiene dinero.",
     "No puedo venir con vosotros porque no tenía dinero.",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": ", capital de Bolivia, es la capital más alta del mundo.",
+   "q": "＿＿＿, capital de Bolivia, es la capital más alta del mundo.",
    "o": [
     "Santiago",
     "La Paz",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "es un dulce típico que se come durante la Navidad.",
+   "q": "＿＿＿ es un dulce típico que se come durante la Navidad.",
    "o": [
     "El churro",
     "El buñuelo",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "es el malestar que sufre al despertar quien ha bebido alcohol en exceso.",
+   "q": "＿＿＿ es el malestar que sufre al despertar quien ha bebido alcohol en exceso.",
    "o": [
     "Tener cosquillas",
     "Tener agujetas",

@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb029'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "increases when the rain season comes.",
+   "q": "＿＿＿ increases when the rain season comes.",
    "o": [
     "Humidity",
     "Loyalty",

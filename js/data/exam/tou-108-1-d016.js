@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "musim sejuk secara beransur-ansur secara rasmi menandakan bermulanya kemuncak musim mata air panas Taiwan!",
+   "q": "＿＿＿ musim sejuk secara beransur-ansur secara rasmi menandakan bermulanya kemuncak musim mata air panas Taiwan!",
    "o": [
     "Kepulangan",
     "Kedatangan",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "paspot anda dan Kad Pelancong TAIPEI 101, anda boleh mendapat banyak tawaran istimewa, termasuk 10% diskaun untuk tiket balai cerap TAIPEI 101!",
+   "q": "＿＿＿ paspot anda dan Kad Pelancong TAIPEI 101, anda boleh mendapat banyak tawaran istimewa, termasuk 10% diskaun untuk tiket balai cerap TAIPEI 101!",
    "o": [
     "Simpan",
     "Belikan",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "adalah paling utama ketika kita melancong di mana-mana ibukota sesebuah negara.",
+   "q": "＿＿＿ adalah paling utama ketika kita melancong di mana-mana ibukota sesebuah negara.",
    "o": [
     "Kebingungan",
     "Keselamatan",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "harga sekilogram buah nona ini?",
+   "q": "＿＿＿ harga sekilogram buah nona ini?",
    "o": [
     "Di manakah",
     "Berapakah",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "kamu akan bertolak ke Yilan?",
+   "q": "＿＿＿ kamu akan bertolak ke Yilan?",
    "o": [
     "Bilakah",
     "Berapakah",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "pelancong yang datang ke negara ini mestilah mempunyai dokumen perjalanan yang sah.",
+   "q": "＿＿＿ pelancong yang datang ke negara ini mestilah mempunyai dokumen perjalanan yang sah.",
    "o": [
     "Berbagai-bagai",
     "Sekalian",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "merokok ketika berada di dalam kawasan tertutup.",
+   "q": "＿＿＿ merokok ketika berada di dalam kawasan tertutup.",
    "o": [
     "Jangan",
     "Tolong",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d016'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Peringatan kepada pelancong-pelancong yang mahu pergi ke pantai Kenting esok, lupa ＿＿＿ baju renang dan tuala.",
+   "q": "Peringatan kepada pelancong-pelancong yang mahu pergi ke pantai Kenting esok, ＿＿＿ lupa ＿＿＿ baju renang dan tuala.",
    "o": [
     "jangan…membawa",
     "bukan…dibawa",

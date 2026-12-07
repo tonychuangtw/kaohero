@@ -77,7 +77,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之理想放大器電路，求 vo/vi。5RRvi voR5R",
+   "q": "如圖所示之理想放大器電路，求 vo/vi。＿＿＿ 5R ＿＿＿ R ＿＿＿ vi ＿＿＿ voR5R",
    "o": [
     "0",
     "-5",

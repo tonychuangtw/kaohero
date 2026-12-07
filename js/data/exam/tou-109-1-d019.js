@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "A: Ne iş yapıyorsunuz.B:",
+   "q": "A: Ne iş yapıyorsunuz.B: ＿＿＿",
    "o": [
     "Evde kahvaltı yapıyorum.",
     "Avukatlık yapıyorum.",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "A: Buyurun, şikâyetiniz ne?B:",
+   "q": "A: Buyurun, şikâyetiniz ne?B: ＿＿＿",
    "o": [
     "Cüzdanımı kaybettim.",
     "Çocuklar top oynuyorlar.",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "dişçiyim. ＿＿＿ polis. ＿＿＿ doktorsun. ＿＿＿ müdürsünüz.",
+   "q": "＿＿＿ dişçiyim. ＿＿＿ polis. ＿＿＿ doktorsun. ＿＿＿ müdürsünüz.",
    "o": [
     "Ben /O / Sen / Siz",
     "Ben / Siz / O / Sen",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "1.Turist ＿＿＿ 2. Döviz ＿＿＿ 3. Rezervasyon",
+   "q": "1.Turist ＿＿＿ 2. Döviz ＿＿＿ 3. Rezervasyon ＿＿＿",
    "o": [
     "yaptırmak /bozdurmak /gezdirmek",
     "bozdurmak / yaptırmak /gezdirmek",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "içilen ve içilmeyen seçeneklerin sunulduğu odalarda çay, kahve misafirler için ücretsiz olarak bulunmaktadır.",
+   "q": "＿＿＿ içilen ve içilmeyen seçeneklerin sunulduğu odalarda çay, kahve misafirler için ücretsiz olarak bulunmaktadır.",
    "o": [
     "Sigara",
     "Kettle",

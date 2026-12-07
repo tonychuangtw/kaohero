@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "all COVID-19 restrictions lifted, overseas visitors to Taiwan won’t be required to undergo any kind of quarantine.",
+   "q": "＿＿＿ all COVID-19 restrictions lifted, overseas visitors to Taiwan won’t be required to undergo any kind of quarantine.",
    "o": [
     "As",
     "While",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "you have any questions regarding the loss of your wallet and passport abroad, feel free to contact us anytime during office hours.",
+   "q": "＿＿＿ you have any questions regarding the loss of your wallet and passport abroad, feel free to contact us anytime during office hours.",
    "o": [
     "Should",
     "Had",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "beef may seem like a great choice for holidays and other special occasions, some research suggests it may not be the healthiest option.",
+   "q": "＿＿＿ beef may seem like a great choice for holidays and other special occasions, some research suggests it may not be the healthiest option.",
    "o": [
     "Since",
     "While",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "tourism is a sort of tourism in which tourists visit locations where they may learn family history and develop family connections.",
+   "q": "＿＿＿ tourism is a sort of tourism in which tourists visit locations where they may learn family history and develop family connections.",
    "o": [
     "Ecological",
     "Ancestry",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A: How does Mexican cuisine taste?B:",
+   "q": "A: How does Mexican cuisine taste?B: ＿＿＿",
    "o": [
     "Taco and burrito.",
     "It has a spicy and heavy flavor.",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A: Can I use my EasyCard to rent YouBikes? B:",
+   "q": "A: Can I use my EasyCard to rent YouBikes? B: ＿＿＿",
    "o": [
     "Yes, it can be purchased at any convenience store.",
     "It costs 5 dollars for the first 30 minutes.",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A: I’m Emily Smith in 316. I’m checking out. B:",
+   "q": "A: I’m Emily Smith in 316. I’m checking out. B: ＿＿＿",
    "o": [
     "Very good. The invoice is included.",
     "I’ll be right over, Ms. Smith.",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "A: I love this breeze. B:",
+   "q": "A: I love this breeze. B: ＿＿＿",
    "o": [
     "Is there a tornado coming?",
     "I didn’t know that.",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A: You’ve traveled to Europe before. B:",
+   "q": "A: You’ve traveled to Europe before. B: ＿＿＿",
    "o": [
     "Maybe. Where would you like to visit?",
     "Yes, that’s true. Do you want to go on a trip?",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A: Have you had any issues renewing your visa?B:",
+   "q": "A: Have you had any issues renewing your visa?B: ＿＿＿",
    "o": [
     "Good idea, I’m ready.",
     "No, nothing worked out for me.",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: I’d like to make a long distance call to New York. Hotel Clerk: Yes.Tourist: Yes, I would.",
+   "q": "Tourist: I’d like to make a long distance call to New York. Hotel Clerk: Yes. ＿＿＿ Tourist: Yes, I would.",
    "o": [
     "Would you mind holding for a moment?",
     "Can you put me through to Peter Scott?",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Tourist : Could you tell me the international country code for France, please? Hotel Clerk:",
+   "q": "Tourist : Could you tell me the international country code for France, please? Hotel Clerk: ＿＿＿",
    "o": [
     "33 is the country calling code assigned to France.",
     "There is no one by Tom Dunkley registered at this hotel.",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Information Desk Clerk: Are you lost? How may I help you? Tourist:",
+   "q": "Information Desk Clerk: Are you lost? How may I help you? Tourist: ＿＿＿",
    "o": [
     "I’d like to order take-out here.",
     "A one-way ticket to Chicago, please.",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Passenger:John: Two dollars one way, three dollars round trip.",
+   "q": "Passenger: ＿＿＿ John: Two dollars one way, three dollars round trip.",
    "o": [
     "How often do the buses run?",
     "What’s the bus fare to The Metropolitan Museum of Art?",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Patient:Pharmacist: The directions are in the medicine bag. Read them carefully before you use it.",
+   "q": "Patient: ＿＿＿ Pharmacist: The directions are in the medicine bag. Read them carefully before you use it.",
    "o": [
     "How much is the medicine?",
     "How long have you been to the clinic?",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Waiter:Guest: Medium-well, please.",
+   "q": "Waiter: ＿＿＿ Guest: Medium-well, please.",
    "o": [
     "May I show you the dessert menu?",
     "Would you like more?",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Customs:Vincent: I’m visiting some friends and relatives.",
+   "q": "Customs: ＿＿＿ Vincent: I’m visiting some friends and relatives.",
    "o": [
     "How long do you plan to stay?",
     "Where will you be staying?",

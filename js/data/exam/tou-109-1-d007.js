@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "arbeiten Sie schon als Reiseleiter?",
+   "q": "＿＿＿ arbeiten Sie schon als Reiseleiter?",
    "o": [
     "Seit wann",
     "Wann",

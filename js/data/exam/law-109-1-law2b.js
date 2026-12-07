@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['law-109-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "While negligence law most often imposes liability on the basis of individual “fault,” the concept of has held some people responsible for the injuries negligently caused by others.",
+   "q": "While negligence law most often imposes liability on the basis of individual “fault,” the concept of ＿＿＿ has held some people responsible for the injuries negligently caused by others.",
    "o": [
     "current liability",
     "vicarious liability",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['law-109-1-law2b'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "According to the Restatement (Second) of Torts, a public is an unreasonable interference with a right common to the general public. For example, a conduct involves a significant interference with the public health or safety is considered as unreasonable.",
+   "q": "According to the Restatement (Second) of Torts, a public ＿＿＿ is an unreasonable interference with a right common to the general public. For example, a conduct involves a significant interference with the public health or safety is considered as unreasonable.",
    "o": [
     "repugnant",
     "nuisance",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['law-109-1-law2b'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Peter sets fire to Mary’s house for the purpose to kill her. Peter knows that Mary’s son, Tom is home with Mary at that time. Peter does not want to harm Tom but he knows the fire is substantially certain to do so. Tom is injured in the fire. Peter is .",
+   "q": "Peter sets fire to Mary’s house for the purpose to kill her. Peter knows that Mary’s son, Tom is home with Mary at that time. Peter does not want to harm Tom but he knows the fire is substantially certain to do so. Tom is injured in the fire. Peter is ＿＿＿.",
    "o": [
     "liable to Tom for an intentional tort",
     "liable to Tom for a negligent tort",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['law-109-1-law2b'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Under article 158 of Taiwan Civil Code, an offeree’s power of is terminated at the time specified in the offer.",
+   "q": "Under article 158 of Taiwan Civil Code, an offeree’s power of ＿＿＿ is terminated at the time specified in the offer.",
    "o": [
     "attorney",
     "revocation",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['law-109-1-law2b'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "According to the Restatement (Second) of Torts, is the maker who is not confident in the accuracy or knows he has no basis of his representation.",
+   "q": "According to the Restatement (Second) of Torts, ＿＿＿ is the maker who is not confident in the accuracy or knows he has no basis of his representation.",
    "o": [
     "invalid misrepresentation",
     "nuisance",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['law-109-1-law2b'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "The right of is supposed to guarantee the accused the right to know his or her accuser.",
+   "q": "The right of ＿＿＿ is supposed to guarantee the accused the right to know his or her accuser.",
    "o": [
     "privacy",
     "confrontation",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['law-109-1-law2b'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "The right of the people to be secure in their persons, houses, papers, and effects, against searches and seizures, shall not be violated.",
+   "q": "The right of the people to be secure in their persons, houses, papers, and effects, against ＿＿＿ searches and seizures, shall not be violated.",
    "o": [
     "unchallengeable",
     "uncertain",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['law-109-1-law2b'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "The act of implicating oneself in a crime or exposing oneself to criminal prosecution is called .",
+   "q": "The act of implicating oneself in a crime or exposing oneself to criminal prosecution is called ＿＿＿.",
    "o": [
     "self-incrimination",
     "self-governance",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['law-109-1-law2b'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "A is an official restriction imposed upon speech or other forms of expression in advance of actual publication.",
+   "q": "A ＿＿＿ is an official restriction imposed upon speech or other forms of expression in advance of actual publication.",
    "o": [
     "prior notification",
     "prior consent",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['law-109-1-law2b'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "In Palko v. Connecticut, the petitioner argued that the Fourteenth Amendment , as against the States, the Fifth Amendment requirement that no person “be subject for the same offence to be twice put in jeopardy of life or limb.” The Court disagreed, holding that federal double jeopardy standards were not applicable against the States.",
+   "q": "In Palko v. Connecticut, the petitioner argued that the Fourteenth Amendment ＿＿＿, as against the States, the Fifth Amendment requirement that no person “be subject for the same offence to be twice put in jeopardy of life or limb.” The Court disagreed, holding that federal double jeopardy standards were not applicable against the States.",
    "o": [
     "inserted",
     "incorporated",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['law-109-1-law2b'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "may be used to compensate women for particular economic disabilities they have suffered, to promote equal employment opportunity, and to advance full development of the talent and capacities of our Nation’s people.",
+   "q": "＿＿＿ may be used to compensate women for particular economic disabilities they have suffered, to promote equal employment opportunity, and to advance full development of the talent and capacities of our Nation’s people.",
    "o": [
     "Race discrimination",
     "Sex classifications",

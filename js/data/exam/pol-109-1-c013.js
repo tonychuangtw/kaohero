@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "It is futile trying to use water to extinguish a fire fueled by liquids or gases. We should use carbon dioxide to dilute the oxygen available and stop the burning.",
+   "q": "It is futile trying to use water to extinguish a fire fueled by ＿＿＿ liquids or gases. We should use carbon dioxide to dilute the oxygen available and stop the burning.",
    "o": [
     "combustible",
     "fireproof",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "of fire fighting, communication and evacuation shall be carried out at least once half a year, with each session not less than four hours.",
+   "q": "＿＿＿ of fire fighting, communication and evacuation shall be carried out at least once half a year, with each session not less than four hours.",
    "o": [
     "Drama",
     "Drill",

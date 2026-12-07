@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Friend A: Hey, bud. Long time no see! Friend B: Hi, my friend.Friend A: Not bad! I’m surviving pretty well.",
+   "q": "Friend A: Hey, bud. Long time no see! Friend B: Hi, my friend. ＿＿＿ Friend A: Not bad! I’m surviving pretty well.",
    "o": [
     "How time flies!",
     "How bad do you feel?",

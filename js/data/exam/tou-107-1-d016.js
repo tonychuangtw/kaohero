@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "MRT di Taipei adalah sistematik, selamat dan murah.",
+   "q": "＿＿＿ MRT di Taipei adalah sistematik, selamat dan murah.",
    "o": [
     "Perjalanan",
     "Pengangkatan",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "menaiki mana-mana bas atau kereta api, jangan hilangkan tiket anda.",
+   "q": "＿＿＿ menaiki mana-mana bas atau kereta api, jangan hilangkan tiket anda.",
    "o": [
     "Walaupun",
     "Jika",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "10 minit lagi kereta akan datang, ＿＿＿ jam 1:30 kereta akan jalan.",
+   "q": "＿＿＿ 10 minit lagi kereta akan datang, ＿＿＿ jam 1:30 kereta akan jalan.",
    "o": [
     "Di…dan",
     "Di…setelah",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "anda suka akan makanan Tainan?",
+   "q": "＿＿＿ anda suka akan makanan Tainan?",
    "o": [
     "Siapakah",
     "Bagaimanakah",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "mereka sampai, pemandu pelancong sudah menunggu di pintu.",
+   "q": "＿＿＿ mereka sampai, pemandu pelancong sudah menunggu di pintu.",
    "o": [
     "Semasa",
     "Sekiranya",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "membuat bising ketika melawat National Palace Museum.",
+   "q": "＿＿＿ membuat bising ketika melawat National Palace Museum.",
    "o": [
     "Tolong",
     "Jangan",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "yang akan kita gunakan untuk melancong di Taiwan adalah bas.",
+   "q": "＿＿＿ yang akan kita gunakan untuk melancong di Taiwan adalah bas.",
    "o": [
     "Kereta",
     "Kenderaan",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "daripada pelancong yang ikut merasa tidak puas akan perjalanan hari ini.",
+   "q": "＿＿＿ daripada pelancong yang ikut merasa tidak puas akan perjalanan hari ini.",
    "o": [
     "Sejumlah",
     "Sedikit",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "anggota masyarakat suka membuang sampah di merata-rata tempat.",
+   "q": "＿＿＿ anggota masyarakat suka membuang sampah di merata-rata tempat.",
    "o": [
     "Berapa",
     "Semua",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "perjalanan esok hari ke Hualien sangat jauh, pemandu mempersilakan pelancong untuk rehat lebih awal.",
+   "q": "＿＿＿ perjalanan esok hari ke Hualien sangat jauh, pemandu mempersilakan pelancong untuk rehat lebih awal.",
    "o": [
     "Lantaran",
     "Oleh",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Kenapa Du Xin tidak melanjutkan pelajaran universiti?",
+   "q": "Kenapa Du Xin tidak melanjutkan pelajaran universiti? ＿＿＿",
    "o": [
     "tidak pandai",
     "tidak suka belajar",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d016'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Kenapa Ming Xuan mengambil jurusan pelancongan?",
+   "q": "Kenapa Ming Xuan mengambil jurusan pelancongan? ＿＿＿",
    "o": [
     "cinta terhadap kampungnya",
     "cinta terhadap pelancongan",

@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['law-113-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "An actor is negligent if, without excuse, he/she violates a statute that is designed to protect against the type of accident that the actor’s conduct causes, and if the accident victim is within the class of persons the statute is designed to protect. Such rule is usually called .",
+   "q": "An actor is negligent if, without excuse, he/she violates a statute that is designed to protect against the type of accident that the actor’s conduct causes, and if the accident victim is within the class of persons the statute is designed to protect. Such rule is usually called ＿＿＿.",
    "o": [
     "negligence ab initio",
     "negligence bona fide",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['law-113-1-law2b'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "The purpose of tort law is to provide relief for the victim for harm actually done, which is expressed in money terms, shall include replacement of property destroyed and reimbursement for medical expenses. Damages for these harm are called .",
+   "q": "The purpose of tort law is to provide relief for the victim for harm actually done, which is expressed in money terms, shall include replacement of property destroyed and reimbursement for medical expenses. Damages for these harm are called ＿＿＿.",
    "o": [
     "nominal damages",
     "punitive damages",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['law-113-1-law2b'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "A(n) is an agreement made between two contracting parties to allow for the substitution of a new party for an existing one. The new party replaces the original contracting party as a party to the contract. The original party who is replaced gives up any rights it has against the other original party to the contract.",
+   "q": "A(n)＿＿＿ is an agreement made between two contracting parties to allow for the substitution of a new party for an existing one. The new party replaces the original contracting party as a party to the contract. The original party who is replaced gives up any rights it has against the other original party to the contract.",
    "o": [
     "insolvent",
     "novation",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['law-113-1-law2b'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "is an amount of money agreed upon by both parties to a contract which one will pay to the other upon breaching the agreement or if a lawsuit arises due to the breach.",
+   "q": "＿＿＿ is an amount of money agreed upon by both parties to a contract which one will pay to the other upon breaching the agreement or if a lawsuit arises due to the breach.",
    "o": [
     "Installment",
     "Liquidated damages",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['law-113-1-law2b'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "A(n) is an event, not certain to occur, which must occur, unless its non-occurrence is excused, before performance under a contract becomes due.",
+   "q": "A(n)＿＿＿ is an event, not certain to occur, which must occur, unless its non-occurrence is excused, before performance under a contract becomes due.",
    "o": [
     "condition",
     "predicament",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['law-113-1-law2b'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "The term as used in Taiwan’s Securities and Exchange Act means an explanatory written statement that an issuer provides to the general public for the purpose of offering or selling securities.",
+   "q": "The term ＿＿＿ as used in Taiwan’s Securities and Exchange Act means an explanatory written statement that an issuer provides to the general public for the purpose of offering or selling securities.",
    "o": [
     "warranty",
     "proxy statement",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['law-113-1-law2b'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "A(n) is a person entering or remaining upon land in the possession of another without a privilege to do so created by the possessor’s consent or otherwise, who is not an invitee entering or remaining on the land upon an invitation.",
+   "q": "A(n)＿＿＿ is a person entering or remaining upon land in the possession of another without a privilege to do so created by the possessor’s consent or otherwise, who is not an invitee entering or remaining on the land upon an invitation.",
    "o": [
     "business visitor",
     "social guest",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['law-113-1-law2b'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Congress and the states will be free, without any First Amendment , to criminalize speech soliciting violations of the vast range of administrative and regulatory laws that govern us today.",
+   "q": "Congress and the states will be free, without any First Amendment ＿＿＿, to criminalize speech soliciting violations of the vast range of administrative and regulatory laws that govern us today.",
    "o": [
     "surety",
     "sanction",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['law-113-1-law2b'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "According to the Constitutional Court Procedure Act, after exhaustion of all ordinary judicial remedies, any person who believes that a final court decision that finds against her or him contravenes the Constitution may lodge a petition with the Constitutional Court for a judgment declaring the decision unconstitutional. This proceeding is called a .",
+   "q": "According to the Constitutional Court Procedure Act, after exhaustion of all ordinary judicial remedies, any person who believes that a final court decision that finds against her or him contravenes the Constitution may lodge a petition with the Constitutional Court for a judgment declaring the decision unconstitutional. This proceeding is called a ＿＿＿.",
    "o": [
     "constitutional appeal",
     "constitutional determination",

@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['law-108-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Tort law can be defined as the law of .",
+   "q": "Tort law can be defined as the law of ＿＿＿.",
    "o": [
     "civil disobedience",
     "civil wrongs",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['law-108-1-law2b'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "When parties enter into a contract, they often wish to calculate the damages which would arise for one or both of the parties in the event that there is a breach of contract by the other party. Provisions in a contract stipulating the amount required to compensate an injured party in the event of a breach are referred to as clauses.",
+   "q": "When parties enter into a contract, they often wish to calculate the damages which would arise for one or both of the parties in the event that there is a breach of contract by the other party. Provisions in a contract stipulating the amount required to compensate an injured party in the event of a breach are referred to as ＿＿＿ clauses.",
    "o": [
     "restitution damages",
     "liquidated damages",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['law-108-1-law2b'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "is a type of contract where party A enters into a valid contract with party B which stipulates that party B shall render performance for the benefit of party C.",
+   "q": "＿＿＿ is a type of contract where party A enters into a valid contract with party B which stipulates that party B shall render performance for the benefit of party C.",
    "o": [
     "A delegation contract",
     "A trust agreement",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['law-108-1-law2b'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Money fixed by improper methods is unconstitutional.",
+   "q": "Money ＿＿＿ fixed by improper methods is unconstitutional.",
    "o": [
     "bail",
     "order",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['law-108-1-law2b'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Self-defense is a for criminal manslaughter offense.",
+   "q": "Self-defense is a ＿＿＿ for criminal manslaughter offense.",
    "o": [
     "justification",
     "consideration",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['law-108-1-law2b'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "The U.S. Supreme Court is to decide whether there is a constitutional limit to the practice of . That is drawing legislative and congressional district lines to benefit the party in power.",
+   "q": "The U.S. Supreme Court is to decide whether there is a constitutional limit to the practice of ＿＿＿. That is drawing legislative and congressional district lines to benefit the party in power.",
    "o": [
     "one person, one vote",
     "partisan gerrymandering",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['law-108-1-law2b'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Our opinions applying the doctrine known as \" \" hold that the Due Process Clause prohibits States from infringing fundamental liberty interests, unless the infringement is narrowly tailored to serve a compelling state interest.",
+   "q": "Our opinions applying the doctrine known as \"＿＿＿\" hold that the Due Process Clause prohibits States from infringing fundamental liberty interests, unless the infringement is narrowly tailored to serve a compelling state interest.",
    "o": [
     "procedural due process",
     "substantial process",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['law-108-1-law2b'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "When a judicial decision cannot have any practical legal effect because the issues that generated it either have been resolved or disappeared, it is said that the case has become .",
+   "q": "When a judicial decision cannot have any practical legal effect because the issues that generated it either have been resolved or disappeared, it is said that the case has become ＿＿＿.",
    "o": [
     "removable",
     "moot",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['law-108-1-law2b'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "When a judge has a financial interest in the case assigned to him (or her), is related to a party, or there is a strong possibility that the judge’s decision will be biased, any party may request such a judge to himself (or herself) from the case.",
+   "q": "When a judge has a financial interest in the case assigned to him (or her), is related to a party, or there is a strong possibility that the judge’s decision will be biased, any party may request such a judge to ＿＿＿ himself (or herself) from the case.",
    "o": [
     "excuse",
     "recuse",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['law-108-1-law2b'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "To make sure that a plaintiff with a valid cause of action will timely exercise his (or her) right, the law imposes time limits on a cause of action. If a plaintiff fails to file a complaint within the time limits, the defendant may plead such failure as a defense. Such time limits are called .",
+   "q": "To make sure that a plaintiff with a valid cause of action will timely exercise his (or her) right, the law imposes time limits on a cause of action. If a plaintiff fails to file a complaint within the time limits, the defendant may plead such failure as a defense. Such time limits are called ＿＿＿.",
    "o": [
     "Temporal conditions",
     "Statute of limitations",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['law-108-1-law2b'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "If the identity or the character of the property being sold is overtly misrepresented by one of the contracting parties, then the other party’s assent is obviously less than meaningful and any agreement that results will be regarded as .",
+   "q": "If the identity or the character of the property being sold is overtly misrepresented by one of the contracting parties, then the other party’s assent is obviously less than meaningful and any agreement that results will be regarded as ＿＿＿.",
    "o": [
     "fraud in the inducement",
     "invalid",

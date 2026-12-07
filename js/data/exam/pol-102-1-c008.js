@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "force is a troubling aspect of police misconduct, because it is not always easy to determine the precise amount of force that is required in each situation.",
+   "q": "＿＿＿ force is a troubling aspect of police misconduct, because it is not always easy to determine the precise amount of force that is required in each situation.",
    "o": [
     "Intensive",
     "Responsive",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "The National Police Agency has set up a “165 hotline” for the public to report suspicious phone calls scams and theft.",
+   "q": "The National Police Agency has set up a “165 hotline” for the public to report suspicious phone calls scams and ＿＿＿ theft.",
    "o": [
     "property",
     "identity",

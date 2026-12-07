@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "my mother, washing clothes by hand is better than using a washing machine.",
+   "q": "＿＿＿ my mother, washing clothes by hand is better than using a washing machine.",
    "o": [
     "According to",
     "Looking over",

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d013'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "prossimi decenni la popolazione di Taiwan diminuirà sensibilmente a causa del basso tasso di natalità.",
+   "q": "＿＿＿ prossimi decenni la popolazione di Taiwan diminuirà sensibilmente a causa del basso tasso di natalità.",
    "o": [
     "Tra",
     "Entro",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d013'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "sera ceniamo insieme in un ristorante cantonese.",
+   "q": "＿＿＿ sera ceniamo insieme in un ristorante cantonese.",
    "o": [
     "In",
     "Nella",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d013'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "di una mattinata in montagna è quello che ci vuole per allontanarsi dal caos della metropoli.",
+   "q": "＿＿＿ di una mattinata in montagna è quello che ci vuole per allontanarsi dal caos della metropoli.",
    "o": [
     "Un viaggio",
     "Un’escursione",

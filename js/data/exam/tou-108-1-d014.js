@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "hôm qua tôi đã thông báo với các bạn sáng nay 8 giờ tàu chạy rồi ＿＿＿ ? Tại sao giờ nàycác bạn vẫn chưa đi?",
+   "q": "＿＿＿ hôm qua tôi đã thông báo với các bạn sáng nay 8 giờ tàu chạy rồi ＿＿＿ ? Tại sao giờ nàycác bạn vẫn chưa đi?",
    "o": [
     "Chẳng phải…thì",
     "Không…gì cả",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Nếu muốn mua hàng miễn thuế, quý khách có thể ra sân bay mua ở các cửa hàng miễn thuế, hoặclên máy bay mua",
+   "q": "Nếu muốn mua hàng miễn thuế, quý khách có thể ra sân bay mua ở các cửa hàng miễn thuế, hoặclên máy bay mua ＿＿＿",
    "o": [
     "Đều đúng",
     "Cũng đúng",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "có ai nói gì với tôi_____, nên tôi hoàn toàn không biết việc ngày mai chúng ta đổi địa điểm tham quan.",
+   "q": "＿＿＿ có ai nói gì với tôi_____, nên tôi hoàn toàn không biết việc ngày mai chúng ta đổi địa điểm tham quan.",
    "o": [
     "Chẳng…à",
     "Chẳng…không",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "vốn là một bảo tàng tư nhân được quyên tặng cho chính phủ thành phố Đài Nam.",
+   "q": "＿＿＿ vốn là một bảo tàng tư nhân được quyên tặng cho chính phủ thành phố Đài Nam.",
    "o": [
     "Bảo tàng văn học Đài Loan",
     "Bảo tàng lịch sử Đài Loan",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d014'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Trước khi nổi tiếng thế giới về các hoạt động du lịch, Đài Loan đã từng là con rồng Châu Á.",
+   "q": "Trước khi nổi tiếng thế giới về các hoạt động du lịch, Đài Loan đã từng là ＿＿＿ con rồng Châu Á.",
    "o": [
     "Một trong những",
     "Một vài",

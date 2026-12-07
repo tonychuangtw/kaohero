@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "perjalanan ke Eropah, ＿＿＿ singgah di Abu Dhabi.",
+   "q": "＿＿＿ perjalanan ke Eropah, ＿＿＿ singgah di Abu Dhabi.",
    "o": [
     "Semua...kamu",
     "Kalau...kami",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "kami menetap di hotel, kami pergi ＿＿＿ .",
+   "q": "＿＿＿ kami menetap di hotel, kami pergi ＿＿＿ .",
    "o": [
     "Setelah...makan",
     "Sebelum...pulang",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "saya menetap di Taiwan, saya pernah bekerja di Malaysia.",
+   "q": "＿＿＿ saya menetap di Taiwan, saya pernah bekerja di Malaysia.",
    "o": [
     "Setelah",
     "Sebelum",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "kamu ＿＿＿ saya, kita orang Malaysia yang suka melancong ke tempat-tempat yang indah.",
+   "q": "＿＿＿ kamu ＿＿＿ saya, kita orang Malaysia yang suka melancong ke tempat-tempat yang indah.",
    "o": [
     "Bukan...tapi",
     "Walau...pun",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Kalau pelancong sudah menempah bilik tidur di hotel, adalah dinasihati supaya jangan membatalkannya.",
+   "q": "Kalau pelancong sudah menempah bilik tidur di hotel, adalah dinasihati supaya jangan membatalkannya ＿＿＿.",
    "o": [
     "dengan sedih",
     "sesuka hati",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Puan Susanti: Selamat jalan dan jumpa lagi. Encik Tan:",
+   "q": "Puan Susanti: Selamat jalan dan jumpa lagi. Encik Tan: ＿＿＿",
    "o": [
     "Tidak apa-apa, saya baik juga.",
     "Sama dengan anda, saya kesal sekali.",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Rusli:Siti: “Ya, halo saya di sini.”",
+   "q": "Rusli: ＿＿＿ Siti: “Ya, halo saya di sini.”",
    "o": [
     "“Halo! Boleh cakap dengan Siti? ”",
     "“Halo! Siapa ini?”",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Dewi ingin mengetahui cara membuat kebaya. Dia harus tanya:",
+   "q": "Dewi ingin mengetahui cara membuat kebaya. Dia harus tanya: ＿＿＿",
    "o": [
     "Adakah kebaya ini milikmu?",
     "Bagaimana cara membuat kebaya ini?",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Berikut adalah bencana alam yang seringkali berlaku di Taiwan, terutamanya pada musim panas adalah.",
+   "q": "Berikut adalah bencana alam yang seringkali berlaku di Taiwan, terutamanya pada musim panas adalah ＿＿＿.",
    "o": [
     "letupan gunung berapi",
     "ribut salji",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Setelah berlari 12 kilometer, para olahraga meminta agar jurulatih membenarkan mereka berehat kerana.",
+   "q": "Setelah berlari 12 kilometer, para olahraga meminta agar jurulatih membenarkan mereka berehat kerana ＿＿＿.",
    "o": [
     "kelesuan",
     "kesejukan",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d016'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "mempersembahkan drama tradisi Cina dengan menggunakan peralatan pentas dan teknik produksi moden.",
+   "q": "＿＿＿ mempersembahkan drama tradisi Cina dengan menggunakan peralatan pentas dan teknik produksi moden.",
    "o": [
     "Persembahan tarian singa",
     "Pertunjukkan ukiran kayu",

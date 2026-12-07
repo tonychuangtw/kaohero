@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "di pranzo l’ufficio chiude per un’ora e mezza.",
+   "q": "＿＿＿ di pranzo l’ufficio chiude per un’ora e mezza.",
    "o": [
     "Al tempo",
     "Al momento",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "il tuo consiglio e devo ammettere di essermi trovato davvero bene.",
+   "q": "＿＿＿ il tuo consiglio e devo ammettere di essermi trovato davvero bene.",
    "o": [
     "Seguo",
     "Ho seguito",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d013'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Dopo vari tentativi andati a vuoto sono finalmente riuscito a fare qualcosa decente.",
+   "q": "Dopo vari tentativi andati a vuoto sono finalmente riuscito a fare qualcosa ＿＿＿ decente.",
    "o": [
     "con",
     "per",

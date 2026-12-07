@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "werde ich eine Reise nach Deutschland machen.",
+   "q": "＿＿＿ werde ich eine Reise nach Deutschland machen.",
    "o": [
     "Einen Tag",
     "Eines Tages",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "hat jeder Mensch eine Wohnung oder ein Haus, aber Linda Meier nicht.",
+   "q": "＿＿＿ hat jeder Mensch eine Wohnung oder ein Haus, aber Linda Meier nicht.",
    "o": [
     "Manchmal",
     "Normalerweise",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "nicht zu raten ist, dem ist auch nicht zu helfen.",
+   "q": "＿＿＿ nicht zu raten ist, dem ist auch nicht zu helfen.",
    "o": [
     "Wer",
     "Wen",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "interessieren Sie sich? Ich interessiere mich für Tanzen.",
+   "q": "＿＿＿ interessieren Sie sich? Ich interessiere mich für Tanzen.",
    "o": [
     "Was",
     "Wofür",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Fische bekommen Sie nur bei „Fisch Mann“.",
+   "q": "＿＿＿ Fische bekommen Sie nur bei „Fisch Mann“.",
    "o": [
     "Die größte",
     "Größste",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "wenn meine Mutter Geburtstag hat, kocht mein Vater.",
+   "q": "＿＿＿ wenn meine Mutter Geburtstag hat, kocht mein Vater.",
    "o": [
     "Immer",
     "Nie",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Manfred den Computer hochgefahren hat, ruft er seine E-Mails ab.",
+   "q": "＿＿＿ Manfred den Computer hochgefahren hat, ruft er seine E-Mails ab.",
    "o": [
     "Während",
     "Seitdem",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "In diesem Text geht es darum,",
+   "q": "In diesem Text geht es darum, ＿＿＿",
    "o": [
     "wie die Autoren mehr Geld beim Verkauf von ihren E-Books verdienen.",
     "wie viel Geld deutsche Leser für Bücher ausgegeben haben.",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "Auf der Frankfurter Buchmesse ist die Digitalisierung von Büchern als ein Hauptthema besonders diskutiert, weil",
+   "q": "Auf der Frankfurter Buchmesse ist die Digitalisierung von Büchern als ein Hauptthema besonders diskutiert, weil ＿＿＿",
    "o": [
     "Schriftsteller in Zukunft ihre Bücher durch Crowdfunding finanzieren sollen.",
     "Deutschland den gleichen Weg wie die USA nehmen soll.",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Das Urheberrecht ist ein Gesetz,",
+   "q": "Das Urheberrecht ist ein Gesetz, ＿＿＿",
    "o": [
     "das die Personaldaten von Lesern schützen soll.",
     "das die Personaldaten der Autoren schützen soll.",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Die festlandchinesischen Touristen kaufen besonders gern Ananaskuchen, weil",
+   "q": "Die festlandchinesischen Touristen kaufen besonders gern Ananaskuchen, weil ＿＿＿",
    "o": [
     "sie gern essbare Andenken mit nach Hause nehmen.",
     "sie Ananaskuchen interessant finden.",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Mit Blick auf einen Anteil an einem so lukrativen Markt haben viele alteingesessene Bäckereien und Konditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neue Geschäfte. Das bedeutet, dass",
+   "q": "Mit Blick auf einen Anteil an einem so lukrativen Markt haben viele alteingesessene Bäckereien und Konditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neue Geschäfte. Das bedeutet, dass ＿＿＿",
    "o": [
     "man damit bekannt werden kann.",
     "man damit viel Geld verdienen kann.",

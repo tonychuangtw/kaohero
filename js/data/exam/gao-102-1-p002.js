@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Jewish teaching says that at death the body returns to God, so funerals take place within 24 hours to get the there all the quicker.",
+   "q": "Jewish teaching says that at death the body returns to God, so funerals take place within 24 hours to get the ＿＿＿ there all the quicker.",
    "o": [
     "adherent",
     "deceased",

@@ -534,7 +534,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "stimulate our appetite and make us feel hungry, the color red is the top choice for fast food logos.",
+   "q": "＿＿＿ stimulate our appetite and make us feel hungry, the color red is the top choice for fast food logos.",
    "o": [
     "Thinking to",
     "Thought to",

@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Wisata budaya dan kuliner bisa dilakukan di Bopiliao Historical Block karena",
+   "q": "Lengkapi kalimat di bawah ini! Wisata budaya dan kuliner bisa dilakukan di Bopiliao Historical Block karena ＿＿＿",
    "o": [
     "banyak toko buku di sekitarnya.",
     "banyak pasar swalayan dan toserba di sekitarnya.",

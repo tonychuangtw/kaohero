@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['law-115-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "The primary aims of tort law are to provide relief to the harm suffered and deter other potential from committing the same harm.",
+   "q": "The primary aims of tort law are to provide relief to the harm suffered and deter other potential ＿＿＿ from committing the same harm.",
    "o": [
     "victims",
     "tortfeasors",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['law-115-1-law2b'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Under Article 194 of R.O.C. Civil Code, the tort compensation being paid on account of personal death for the deceased’s parents, children and spouse may include .",
+   "q": "Under Article 194 of R.O.C. Civil Code, the tort compensation being paid on account of personal death for the deceased’s parents, children and spouse may include ＿＿＿.",
    "o": [
     "non-pecuniary loss",
     "future expected losses",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['law-115-1-law2b'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A promise which the promisor should reasonably expect to induce action or forbearance on the part of the promisee or a third person and which does induce such action or forbearance is binding if injustice can be avoided only by enforcement of the promise. The remedy granted for breach may be limited as justice requires. Such statements set forth the doctrine of promissory .",
+   "q": "A promise which the promisor should reasonably expect to induce action or forbearance on the part of the promisee or a third person and which does induce such action or forbearance is binding if injustice can be avoided only by enforcement of the promise. The remedy granted for breach may be limited as justice requires. Such statements set forth the doctrine of promissory ＿＿＿.",
    "o": [
     "liability",
     "estoppel",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['law-115-1-law2b'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A is in case a parent corporation owns 90 percent or more of a subsidiary, the Company Act allows the subsidiary to be merged into the parent without necessity of approval by the shareholders’ meeting of either corporation.",
+   "q": "A ＿＿＿ is in case a parent corporation owns 90 percent or more of a subsidiary, the Company Act allows the subsidiary to be merged into the parent without necessity of approval by the shareholders’ meeting of either corporation.",
    "o": [
     "parents merger",
     "short-form merger",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['law-115-1-law2b'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "A criminal conduct is punishable .",
+   "q": "A criminal conduct is punishable ＿＿＿.",
    "o": [
     "only if it is committed intentionally or negligently",
     "if a person has a moral obligation to act but has failed to do so",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['law-115-1-law2b'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "To have the Article III of the U.S. Constitution standing to sue in federal court, a plaintiff must show, among other things, that the plaintiff suffered concrete .",
+   "q": "To have the Article III of the U.S. Constitution standing to sue in federal court, a plaintiff must show, among other things, that the plaintiff suffered concrete ＿＿＿.",
    "o": [
     "causation",
     "liberty in fact",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['law-115-1-law2b'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Cutting off church schools from general government services is obviously not the purpose of the First Amendment’s ban on state of religion.",
+   "q": "Cutting off church schools from general government services is obviously not the purpose of the First Amendment’s ban on state ＿＿＿ of religion.",
    "o": [
     "establishment",
     "prohibition",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['law-115-1-law2b'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "In a civil case, the document filed by the plaintiff to initiate the lawsuit is called the .",
+   "q": "In a civil case, the document filed by the plaintiff to initiate the lawsuit is called the ＿＿＿.",
    "o": [
     "motion",
     "claim",

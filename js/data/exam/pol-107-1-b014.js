@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "many fire fighters working over-time frequently, how to reduce working hours becomes a big issue.",
+   "q": "＿＿＿ many fire fighters working over-time frequently, how to reduce working hours becomes a big issue.",
    "o": [
     "In view of",
     "In spite of",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "other hazardous materials, lighters and matches should be kept out of children’s reach.",
+   "q": "＿＿＿ other hazardous materials, lighters and matches should be kept out of children’s reach.",
    "o": [
     "As",
     "If",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "check your personal equipment before entering any building in the fire scene.",
+   "q": "＿＿＿ check your personal equipment before entering any building in the fire scene.",
    "o": [
     "Be reduced to",
     "Be captured to",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "the emergency medical services from fire units, the gas explosion in Kaohsiung might be much more serious.",
+   "q": "＿＿＿ the emergency medical services from fire units, the gas explosion in Kaohsiung might be much more serious.",
    "o": [
     "Now that",
     "In light of",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "should any fireman get into a fire scene all alone, because teamwork is the basic requirement in fire-fighting.",
+   "q": "＿＿＿ should any fireman get into a fire scene all alone, because teamwork is the basic requirement in fire-fighting.",
    "o": [
     "On no account",
     "On account of",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "in a room has been interpreted as thermal instability caused by the heat generation rate increasing faster with temperature than the rate of aggregated heat losses.",
+   "q": "＿＿＿ in a room has been interpreted as thermal instability caused by the heat generation rate increasing faster with temperature than the rate of aggregated heat losses.",
    "o": [
     "Boil-over",
     "Flashover",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b014'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "reduce the casualties of residential fire, houses should install residential fire alarm detectors.",
+   "q": "＿＿＿ reduce the casualties of residential fire, houses should install residential fire alarm detectors.",
    "o": [
     "In addition to",
     "Be supposed to",

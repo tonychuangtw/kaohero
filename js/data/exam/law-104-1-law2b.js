@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['law-104-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Joanna, 21-year-old, orally promises to sell Ty, 30-year-old, a book in return of Ty’s promise to pay NT$500. There is a valid contract, because there is of legally capable parties.",
+   "q": "Joanna, 21-year-old, orally promises to sell Ty, 30-year-old, a book in return of Ty’s promise to pay NT$500. There is a valid contract, because there is ＿＿＿ of legally capable parties.",
    "o": [
     "mutual assent",
     "mutual standing",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['law-104-1-law2b'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Directors who possess professional knowledge and certain qualifications and may not have any direct or indirect interest in the company are called .",
+   "q": "Directors who possess professional knowledge and certain qualifications and may not have any direct or indirect interest in the company are called ＿＿＿.",
    "o": [
     "insider directors",
     "independent directors",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['law-104-1-law2b'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "A market manipulation claim can be based on that are entered with the knowledge that sales of substantially the same size, at substantially the same time and price, have been entered by the wrongdoers for the sale of such security.",
+   "q": "A market manipulation claim can be based on ＿＿＿ that are entered with the knowledge that sales of substantially the same size, at substantially the same time and price, have been entered by the wrongdoers for the sale of such security.",
    "o": [
     "wash sales",
     "matched orders",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['law-104-1-law2b'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Miller rents an apartment from Tyler. Both parties do not specify the term of the lease. Under Article 450 of the Civil Code, Miller may the lease at any time.",
+   "q": "Miller rents an apartment from Tyler. Both parties do not specify the term of the lease. Under Article 450 of the Civil Code, Miller may ＿＿＿ the lease at any time.",
    "o": [
     "breach",
     "enter into",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['law-104-1-law2b'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Pursuant to Article 12 of the (2005) Amendment of the Constitution of the R.O.C., amendment of the Constitution shall be initiated upon the proposal of one-fourth of the total members of the Legislative Yuan, passed by at least three-fourths of the members present at a meeting attended by at least three-fourths of the total members of the Legislative Yuan, and sanctioned by electors in the free area of the Republic of China at held upon expiration of a six-month period of public announcement of the proposal, wherein the number of valid votes in favor exceeds one-half of the total number of electors; and the provisions of Article 174 of the Constitution (Main Text) shall not apply.",
+   "q": "Pursuant to Article 12 of the (2005) Amendment of the Constitution of the R.O.C., amendment of the Constitution shall be initiated upon the proposal of one-fourth of the total members of the Legislative Yuan, passed by at least three-fourths of the members present at a meeting attended by at least three-fourths of the total members of the Legislative Yuan, and sanctioned by electors in the free area of the Republic of China at ＿＿＿ held upon expiration of a six-month period of public announcement of the proposal, wherein the number of valid votes in favor exceeds one-half of the total number of electors; and the provisions of Article 174 of the Constitution (Main Text) shall not apply.",
    "o": [
     "an election",
     "a recall",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['law-104-1-law2b'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "John uploaded on his blog some information which contained images of naked women, He was then charged by the prosecutor for disseminating pornographic information to the public according to Article 235 of the R.O.C. Criminal Code. During the trial, John claimed that he was merely exercising his guaranteed by the Constitution.",
+   "q": "John uploaded on his blog some information which contained images of naked women, He was then charged by the prosecutor for disseminating pornographic information to the public according to Article 235 of the R.O.C. Criminal Code. During the trial, John claimed that he was merely exercising his ＿＿＿ guaranteed by the Constitution.",
    "o": [
     "freedom of assembly",
     "freedom of association",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['law-104-1-law2b'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Elisabeth sues William in Taiwan Taipei District Court but fails to pay court costs and expenses within the time period specified by the court. The court may the case under Article 249 of the Code of Civil Procedure.",
+   "q": "Elisabeth sues William in Taiwan Taipei District Court but fails to pay court costs and expenses within the time period specified by the court. The court may ＿＿＿ the case under Article 249 of the Code of Civil Procedure.",
    "o": [
     "dismiss",
     "overrule",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['law-104-1-law2b'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Pursuant to Article 195-1 of the Code of Civil Procedure, “Where a party’s means of attack or defense involves the of either party or a third person, the court may, on motion, order the hearing not be held in public if the court considers it appropriate to do so.”",
+   "q": "Pursuant to Article 195-1 of the Code of Civil Procedure, “Where a party’s means of attack or defense involves the ＿＿＿ of either party or a third person, the court may, on motion, order the hearing not be held in public if the court considers it appropriate to do so.”",
    "o": [
     "patent",
     "prisoner",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['law-104-1-law2b'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "According to Article 319 of the Code of Criminal Procedure, an injured party may file a in the event that he is without legal capacity, or of limited legal capacity, or is dead, it may be filed by his statutory agent, lineal relative or spouse.",
+   "q": "According to Article 319 of the Code of Criminal Procedure, an injured party may file a ＿＿＿ in the event that he is without legal capacity, or of limited legal capacity, or is dead, it may be filed by his statutory agent, lineal relative or spouse.",
    "o": [
     "public prosecution",
     "private prosecution",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['law-104-1-law2b'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "The party who appeals a decision is called .",
+   "q": "The party who appeals a decision is called ＿＿＿.",
    "o": [
     "plaintiff",
     "appellee",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['law-104-1-law2b'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "According to Article 77 of the R.O.C. Criminal Code, anyone who is sentenced to a certain number of years’ imprisonment may be considered for after he has served half of his sentence.",
+   "q": "According to Article 77 of the R.O.C. Criminal Code, anyone who is sentenced to a certain number of years’ imprisonment may be considered for ＿＿＿ after he has served half of his sentence.",
    "o": [
     "pardon",
     "parole",

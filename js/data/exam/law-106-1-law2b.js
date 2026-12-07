@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['law-106-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Mark’s father is murdered by Hamlet. Under Article 194 of R.O.C. Civil Code, Mark may request Hamlet to compensate his loss.",
+   "q": "Mark’s father is murdered by Hamlet. Under Article 194 of R.O.C. Civil Code, Mark may request Hamlet to compensate his ＿＿＿ loss.",
    "o": [
     "monetary",
     "economic",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['law-106-1-law2b'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Jonathan negligently breaks two valuable vases of Evelyn in front of her. Three years later, Evelyn asks Jonathan to compensate her for her loss for the first time. Under Article 197 of R.O.C. Civil Code, Jonathan may assert defense and refuse to pay.",
+   "q": "Jonathan negligently breaks two valuable vases of Evelyn in front of her. Three years later, Evelyn asks Jonathan to compensate her for her loss for the first time. Under Article 197 of R.O.C. Civil Code, Jonathan may assert ＿＿＿ defense and refuse to pay.",
    "o": [
     "statute of limitations",
     "statute of expiration",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['law-106-1-law2b'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Oswald contracts to decorate a store for Winifred for NT$90,000 by a specified date or in the alternative to pay Winifred NT$500 a day during any period of delay. This type of provision is called clause.",
+   "q": "Oswald contracts to decorate a store for Winifred for NT$90,000 by a specified date or in the alternative to pay Winifred NT$500 a day during any period of delay. This type of provision is called ＿＿＿ clause.",
    "o": [
     "remunerated",
     "pre-calculated damages",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['law-106-1-law2b'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "are the rights of shareholders to demand the payment of a fair price for their shares during a merger or other extraordinary corporate event. In this sense, the rights ensure that dissenters receive the benefit of their bargain by preventing corporations involved in mergers from paying less than what the company is worth.",
+   "q": "＿＿＿ are the rights of shareholders to demand the payment of a fair price for their shares during a merger or other extraordinary corporate event. In this sense, the rights ensure that dissenters receive the benefit of their bargain by preventing corporations involved in mergers from paying less than what the company is worth.",
    "o": [
     "Estimate rights",
     "Appraisal rights",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['law-106-1-law2b'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A is a pretended sale made openly in the trading place for the purpose of deceiving other traders. Such manipulative practice is employed to give false appearance and to cause prices to be registered which are not true prices.",
+   "q": "A ＿＿＿ is a pretended sale made openly in the trading place for the purpose of deceiving other traders. Such manipulative practice is employed to give false appearance and to cause prices to be registered which are not true prices.",
    "o": [
     "Tender Offer",
     "Short Sale",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['law-106-1-law2b'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Ned sets a fire to Sarah’s house one night, believing that Sarah and her family are in the house. In fact, Sarah and her family are away on vacation. The house is soon completely engulfed in flames. Ned will be convicted of :",
+   "q": "Ned sets a fire to Sarah’s house one night, believing that Sarah and her family are in the house. In fact, Sarah and her family are away on vacation. The house is soon completely engulfed in flames. Ned will be convicted of ＿＿＿:",
    "o": [
     "murder",
     "extortion",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['law-106-1-law2b'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Article 2 of the Additional Articles of the R.O.C. Constitution states, in part, that the President may by resolution of the Executive Yuan Council, issue and take all necessary measures to avert imminent danger affecting the security of the State or of the people or to cope with any serious financial crisis, notwithstanding the restrictions in Article 43 of the R.O.C. Constitution.",
+   "q": "Article 2 of the Additional Articles of the R.O.C. Constitution states, in part, that the President may by resolution of the Executive Yuan Council, issue ＿＿＿ and take all necessary measures to avert imminent danger affecting the security of the State or of the people or to cope with any serious financial crisis, notwithstanding the restrictions in Article 43 of the R.O.C. Constitution.",
    "o": [
     "discretionary order",
     "emergency order",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['law-106-1-law2b'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "According to Judicial Yuan Interpretation No. 603, fingerprints are important information of a person, who shall have self-control of such fingerprinting information, which is protected under the . Accordingly, Article 8, Paragraphs 2 and 3 of the Household Registration Act, stating to the effect that the new R.O.C. identity card will not be issued without the applicant being fingerprinted is unconstitutional.",
+   "q": "According to Judicial Yuan Interpretation No. 603, fingerprints are important information of a person, who shall have self-control of such fingerprinting information, which is protected under the ＿＿＿. Accordingly, Article 8, Paragraphs 2 and 3 of the Household Registration Act, stating to the effect that the new R.O.C. identity card will not be issued without the applicant being fingerprinted is unconstitutional.",
    "o": [
     "the right of privacy",
     "the right of possession",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['law-106-1-law2b'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "A is an officer whose duty is to keep records, issue process and the like.",
+   "q": "A ＿＿＿ is an officer whose duty is to keep records, issue process and the like.",
    "o": [
     "judge",
     "prosecutor",

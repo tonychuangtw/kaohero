@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "To make an approaching ship realize a serious problem, the officer warns it by saying, “You are running danger.”",
+   "q": "To make an approaching ship realize a serious problem, the officer warns it by saying, “You are running ＿＿＿ danger.”",
    "o": [
     "with",
     "away",

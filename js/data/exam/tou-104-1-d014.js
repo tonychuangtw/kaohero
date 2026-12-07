@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "ngày mai trời không mưa ＿＿＿ chúng ta sẽ đi tham quan nông trường Thanh Cảnh.",
+   "q": "＿＿＿ ngày mai trời không mưa ＿＿＿ chúng ta sẽ đi tham quan nông trường Thanh Cảnh.",
    "o": [
     "dù…nhưng…",
     "nếu…thì…",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "tiếp xúc, du khách càng thêm yêu mến người dân Đài Loan.",
+   "q": "＿＿＿ tiếp xúc, du khách càng thêm yêu mến người dân Đài Loan.",
    "o": [
     "càng ngày",
     "càng",

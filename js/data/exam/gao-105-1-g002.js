@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['gao-105-1-g002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "is the art of narration and expression through body movement.",
+   "q": "＿＿＿ is the art of narration and expression through body movement.",
    "o": [
     "Anatomy",
     "Pantomime",

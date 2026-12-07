@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "The maximum duration of prohibition from entering Taiwan for foreigners who overstay beyond the period of visit or residence in Taiwan has been revised from 3 years to 7 years.",
+   "q": "The maximum duration of prohibition from entering Taiwan for foreigners who overstay beyond the ＿＿＿ period of visit or residence in Taiwan has been revised from 3 years to 7 years.",
    "o": [
     "improved",
     "sensible",

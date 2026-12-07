@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "le froid de la pluie, le match continue.",
+   "q": "＿＿＿ le froid de la pluie, le match continue.",
    "o": [
     "Bien que",
     "Dès que",
@@ -850,7 +850,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "-- C’est le 22 décembre 2012.",
+   "q": "-＿＿＿- C’est le 22 décembre 2012.",
    "o": [
     "Quel temps fait-il aujourd’hui ?",
     "Comment vous appelez-vous ?",
@@ -864,7 +864,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "- Combien ça coûte ?-",
+   "q": "- Combien ça coûte ?-＿＿＿",
    "o": [
     "Par carte bancaire.",
     "Ce n’est pas cher.",
@@ -1060,7 +1060,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "La Seine est",
+   "q": "La Seine est ＿＿＿",
    "o": [
     "un fleuve.",
     "une île.",

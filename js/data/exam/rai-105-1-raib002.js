@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "by the sun and the wind, the woman has lost the red from her cheeks and lips.",
+   "q": "＿＿＿ by the sun and the wind, the woman has lost the red from her cheeks and lips.",
    "o": [
     "Weathered",
     "Blessed",

@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "motivo de la Navidad, se celebró una velada en la universidad.",
+   "q": "＿＿＿ motivo de la Navidad, se celebró una velada en la universidad.",
    "o": [
     "Con",
     "A",
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "de mis amigos son extranjeros.",
+   "q": "＿＿＿ de mis amigos son extranjeros.",
    "o": [
     "El medio",
     "Un tercero",
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "A: Te presento a July. B:",
+   "q": "A: Te presento a July. B: ＿＿＿",
    "o": [
     "Sí, soy yo.",
     "¡Muy bien, gracias!",
@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "A:B: Pues, no sé, doctor, no me encuentro bien.",
+   "q": "A: ＿＿＿ B: Pues, no sé, doctor, no me encuentro bien.",
    "o": [
     "¿Es usted amable?",
     "¿Dónde está el hospital?",

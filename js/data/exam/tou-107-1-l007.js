@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Möchten Sie ein Auto in Deutschland mieten? Dann ＿＿＿ Sie zuerst einen internationalen haben.",
+   "q": "Möchten Sie ein Auto in Deutschland mieten? Dann ＿＿＿ Sie zuerst einen internationalen ＿＿＿ haben.",
    "o": [
     "können … Ausweis",
     "brauchen … Pass",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "gehört dieser ＿＿＿ Mantel?",
+   "q": "＿＿＿ gehört dieser ＿＿＿ Mantel?",
    "o": [
     "Wer … blaue",
     "Wen … blauen",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Kleid gefällt dir besser? Das rote oder das gelbe?",
+   "q": "＿＿＿ Kleid gefällt dir besser? Das rote oder das gelbe?",
    "o": [
     "Welches",
     "Welche",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "gehört dieser Koffer?",
+   "q": "＿＿＿ gehört dieser Koffer?",
    "o": [
     "Wer",
     "Wen",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Das Schloss Neuschwanstein ist eine der bekanntesten Sehenswürdigkeiten Deutschlands. Das heißt:",
+   "q": "Das Schloss Neuschwanstein ist eine der bekanntesten Sehenswürdigkeiten Deutschlands. Das heißt: ＿＿＿",
    "o": [
     "Das Schloss Neuschwanstein ist die bekannteste Sehenswürdigkeit in Deutschland.",
     "Das Schloss Neuschwanstein ist eine deutsche Sehenswürdigkeit.",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l007'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Es ist kein Direktflug nach Deutschland, das heißt:",
+   "q": "Es ist kein Direktflug nach Deutschland, das heißt: ＿＿＿",
    "o": [
     "Es geht um einen Nonstop-Flug.",
     "Man muss eine, zwei oder mehrere Zwischenlandungen machen.",

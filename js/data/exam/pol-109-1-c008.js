@@ -612,7 +612,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "refers to the authority of the court to deal with a particular type of case.",
+   "q": "＿＿＿ refers to the authority of the court to deal with a particular type of case.",
    "o": [
     "Jurisdiction",
     "Sovereignty",

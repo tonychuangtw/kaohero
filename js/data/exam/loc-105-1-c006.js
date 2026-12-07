@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['loc-105-1-c006'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "hearing the news of her husband’s sudden death in car crash, Lucy burst into tears.",
+   "q": "＿＿＿ hearing the news of her husband’s sudden death in car crash, Lucy burst into tears.",
    "o": [
     "Before",
     "As soon as",

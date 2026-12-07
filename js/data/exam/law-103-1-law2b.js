@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['law-103-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Alvin is a truck driver employed by Tasty Drink Inc. When Alvin delivers goods to a customer, he falls asleep and hits a pedestrian, Linda. Under Article 188 of R.O.C. Civil Code, Tasty Drink Inc. is liable for Linda’s injuries.",
+   "q": "Alvin is a truck driver employed by Tasty Drink Inc. When Alvin delivers goods to a customer, he falls asleep and hits a pedestrian, Linda. Under Article 188 of R.O.C. Civil Code, Tasty Drink Inc. is ＿＿＿ liable for Linda’s injuries.",
    "o": [
     "individually",
     "jointly and severally",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['law-103-1-law2b'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Tom wants to have sex with Mary and locks her in his bedroom for two hours, hoping that Mary will agree. Finally, Tom lets Mary go for her refusal to agree. This is , because Tom has intentionally confined Mary.",
+   "q": "Tom wants to have sex with Mary and locks her in his bedroom for two hours, hoping that Mary will agree. Finally, Tom lets Mary go for her refusal to agree. This is ＿＿＿, because Tom has intentionally confined Mary.",
    "o": [
     "fraud",
     "false imprisonment",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['law-103-1-law2b'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "A contract to sell someone a slave for NTD1,000,000 could not be enforced at law because the contract was entered into .",
+   "q": "A contract to sell someone a slave for NTD1,000,000 could not be enforced at law because the contract was entered into ＿＿＿.",
    "o": [
     "against public policy",
     "out of mistake",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['law-103-1-law2b'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "According to Article 389 of R.O.C. Code of Civil Procedure, the court shall on its own initiative render an order for to a judgment which is entered based on the defendant’s admission of the plaintiff’s claim.",
+   "q": "According to Article 389 of R.O.C. Code of Civil Procedure, the court shall on its own initiative render an order for ＿＿＿ to a judgment which is entered based on the defendant’s admission of the plaintiff’s claim.",
    "o": [
     "provisional execution",
     "preliminary injunction",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['law-103-1-law2b'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "In a suit, shareholders are bestowed a right to sue directors on behalf of the corporation to enforce rights of corporation.",
+   "q": "In a ＿＿＿ suit, shareholders are bestowed a right to sue directors on behalf of the corporation to enforce rights of corporation.",
    "o": [
     "direct",
     "deprived",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['law-103-1-law2b'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "“Scalping” is a practice in which an investment advisor publicly recommends the purchase of securities without disclosing its practice of purchasing such securities before making recommendation and then selling them at a profit when the price rises after the recommendation is disseminated. Therefore, scalping is a practice attacked by the competent authority as a violation of securities law similar to a .",
+   "q": "“Scalping” is a practice in which an investment advisor publicly recommends the purchase of securities without disclosing its practice of purchasing such securities before making recommendation and then selling them at a profit when the price rises after the recommendation is disseminated. Therefore, scalping is a practice attacked by the competent authority as a violation of securities law similar to a ＿＿＿.",
    "o": [
     "bribery",
     "fraud",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['law-103-1-law2b'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "means stock which has been issued as fully paid to stockholders and subsequently reacquired by the corporation to be used by it in furtherance of its corporate purpose.",
+   "q": "＿＿＿ means stock which has been issued as fully paid to stockholders and subsequently reacquired by the corporation to be used by it in furtherance of its corporate purpose.",
    "o": [
     "Preferred stock",
     "Treasury stock",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['law-103-1-law2b'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Accessory punishment “deprivation of citizen’s rights” under R.O.C. Criminal Code DOES NOT include the deprivation of .",
+   "q": "Accessory punishment “deprivation of citizen’s rights” under R.O.C. Criminal Code DOES NOT include the deprivation of ＿＿＿.",
    "o": [
     "qualification for being a public official",
     "qualification of becoming a candidate for public office",

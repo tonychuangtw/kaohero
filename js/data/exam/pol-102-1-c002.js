@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "The national health guideline suggests that each adult should take at least 30 minutes of physical exercise of intensity, three times per week.",
+   "q": "The national health guideline suggests that each adult should take at least 30 minutes of physical exercise of ＿＿＿ intensity, three times per week.",
    "o": [
     "moderate",
     "vague",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "the author passed away twenty years ago, his stories live on.",
+   "q": "＿＿＿ the author passed away twenty years ago, his stories live on.",
    "o": [
     "Until",
     "Because",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Linda: Why don’t you quit smoking? Don’t you know it’s bad to your health? Jason: Of course I do. Believe me, I’ve tried. Linda:",
+   "q": "Linda: Why don’t you quit smoking? Don’t you know it’s bad to your health? Jason: Of course I do. Believe me, I’ve tried. Linda: ＿＿＿",
    "o": [
     "Seeing is believing.",
     "Glad to know you’ve quit it.",

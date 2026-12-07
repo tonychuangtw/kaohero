@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "is the condition of habitually using a narcotic drug having lost the power of self-control with respect to it.",
+   "q": "＿＿＿ is the condition of habitually using a narcotic drug having lost the power of self-control with respect to it.",
    "o": [
     "Addiction",
     "Psychological screening",

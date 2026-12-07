@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "söylemedim. Biraz önce hostes ＿＿＿ bize yemeğimiz ne olsun diye sordu ama o sırada uyuyordun ve seni uyandıramadım.",
+   "q": "＿＿＿ söylemedim. Biraz önce hostes ＿＿＿ bize yemeğimiz ne olsun diye sordu ama o sırada uyuyordun ve seni uyandıramadım.",
    "o": [
     "Doğru / gerçek",
     "Gerçek / gerçekte",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A: Niçin herkes emniyet kemerini bağladı? B:Aşağıdaki yanıtlardan hangisi olmaz?",
+   "q": "A: Niçin herkes emniyet kemerini bağladı? B: ＿＿＿ Aşağıdaki yanıtlardan hangisi olmaz?",
    "o": [
     "Uçak havalanmak üzeredir.",
     "Havaalanına iniyoruz. Fark etmedin mi?",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Müşteri:Manav: Üzümün fiyatı üç lira, kirazın fiyatı beş lira.",
+   "q": "Müşteri: ＿＿＿ Manav: Üzümün fiyatı üç lira, kirazın fiyatı beş lira.",
    "o": [
     "Meyvelerin fiyatı ne kadar?",
     "Kaç lira ödedin?",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Yolcu:Bilet satıcısı: Bir saat sonra kalkıyor. Buyurun, oturun. Yolcu, satıcıya ne soruyor?",
+   "q": "Yolcu: ＿＿＿ Bilet satıcısı: Bir saat sonra kalkıyor. Buyurun, oturun. Yolcu, satıcıya ne soruyor?",
    "o": [
     "Otobüs ne zaman hareket ediyor?",
     "Bilet alabilir miyim?",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": ", insanların güzel vakit geçirmesini sağlamak için yapılmıştır.",
+   "q": "＿＿＿, insanların güzel vakit geçirmesini sağlamak için yapılmıştır.",
    "o": [
     "Alışveriş merkezi",
     "Benzin istasyonu",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Uçak inişe geçince, uçuş güvenliğiniz için",
+   "q": "Uçak inişe geçince, uçuş güvenliğiniz için ＿＿＿",
    "o": [
     "kabin görevlisini çağırınız.",
     "yerlerinize oturup kemerlerinizi bağlayınız.",

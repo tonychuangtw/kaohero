@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusc016'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "do you go to a movie? Once or twice a month?",
+   "q": "＿＿＿ do you go to a movie? Once or twice a month?",
    "o": [
     "What time",
     "How long",

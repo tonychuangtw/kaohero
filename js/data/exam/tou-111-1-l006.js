@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "est le meilleur chemin pour aller à l’Opéra ?",
+   "q": "＿＿＿ est le meilleur chemin pour aller à l’Opéra ?",
    "o": [
     "Quel",
     "Quand",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "quelle station est-ce qu’on doit descendre pour aller au musée du Louvre ?",
+   "q": "＿＿＿ quelle station est-ce qu’on doit descendre pour aller au musée du Louvre ?",
    "o": [
     "De",
     "A",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "« Ils n’ont pas de problèmes d’argent ; ils peuvent partir en vacances sans compter. »=",
+   "q": "« Ils n’ont pas de problèmes d’argent ; ils peuvent partir en vacances sans compter. »=＿＿＿",
    "o": [
     "Ils sont aisés.",
     "Il sont dépensiers.",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "la gentillesse de faire notre chambre un peu plus tard.",
+   "q": "＿＿＿ la gentillesse de faire notre chambre un peu plus tard.",
    "o": [
     "Avons",
     "Ayons",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Le médecin : Alors, Monsieur, M. Giraud : Eh bien, depuis un certain temps, j’ai du mal à dormir, et je n’ai presque plus d’appétit. Je me sens déprimé.",
+   "q": "Le médecin : Alors, Monsieur, ＿＿＿ M. Giraud : Eh bien, depuis un certain temps, j’ai du mal à dormir, et je n’ai presque plus d’appétit. Je me sens déprimé.",
    "o": [
     "qu’est-ce qui ne va pas ?",
     "qu’est-ce que c’est ?",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "A:B : Si, vous avez un bus direct, le 21.",
+   "q": "A: ＿＿＿ B : Si, vous avez un bus direct, le 21.",
    "o": [
     "Est-ce qu’il y a un bus ?",
     "Il n’y a pas de bus direct ?",

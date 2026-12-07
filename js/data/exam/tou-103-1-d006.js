@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "l’oiseau fait son nid.",
+   "q": "＿＿＿ l’oiseau fait son nid.",
    "o": [
     "Peu à peu",
     "Petit à petit",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "prolongement de la ligne de métro, je n’ai plus besoin de prendre le bus.",
+   "q": "＿＿＿ prolongement de la ligne de métro, je n’ai plus besoin de prendre le bus.",
    "o": [
     "Grâce au",
     "A force du",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "le typhon, les employés doivent aller au travail.",
+   "q": "＿＿＿ le typhon, les employés doivent aller au travail.",
    "o": [
     "Même si",
     "Tant que",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Le festival d’Avignon est un festival annuel de théâtre fondé en 1947 par Jean Vilar. Il a lieu chaque année .",
+   "q": "Le festival d’Avignon est un festival annuel de théâtre fondé en 1947 par Jean Vilar. Il a lieu chaque année ＿＿＿.",
    "o": [
     "en mars",
     "en mai",

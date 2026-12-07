@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c015'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "supply information to the police about a crime in exchange for reward.",
+   "q": "＿＿＿ supply information to the police about a crime in exchange for reward.",
    "o": [
     "Informers",
     "Informants",

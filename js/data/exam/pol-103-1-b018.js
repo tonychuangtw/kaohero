@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b018'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "System can deliver the basic information of the ship to the inter-receiving station. By using the imformation, the maritime transport center can control the ship traffic and safeguard the safety of navigation.",
+   "q": "＿＿＿ System can deliver the basic information of the ship to the inter-receiving station. By using the imformation, the maritime transport center can control the ship traffic and safeguard the safety of navigation.",
    "o": [
     "Automatic Operating",
     "Automatic Peering",

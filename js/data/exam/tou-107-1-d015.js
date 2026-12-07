@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "nama makanan Taiwan yang paling kamu suka?",
+   "q": "＿＿＿ nama makanan Taiwan yang paling kamu suka?",
    "o": [
     "Mana",
     "Siapa",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "saja yang mau ikut pergi ke pantai?",
+   "q": "＿＿＿ saja yang mau ikut pergi ke pantai?",
    "o": [
     "Mana",
     "Berapa",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "jumlah orang yang ikut dalam tur ini?",
+   "q": "＿＿＿ jumlah orang yang ikut dalam tur ini?",
    "o": [
     "Apa",
     "Berapa",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "makan makanan halal, tamu muslim juga bisa makan makanan vegetarian.",
+   "q": "＿＿＿ makan makanan halal, tamu muslim juga bisa makan makanan vegetarian.",
    "o": [
     "Maupun",
     "Karena",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Bu Karim: \"Apakah adik tahu rumah Bu Sinta?\"Kemal: \"Saya tahu, Bu. Mari saya antar!\"Bu Karim:",
+   "q": "Bu Karim: \"Apakah adik tahu rumah Bu Sinta?\"Kemal: \"Saya tahu, Bu. Mari saya antar!\"Bu Karim: ＿＿＿",
    "o": [
     "\"Dimana rumahnya, Bu Karim?\"",
     "\"Terima kasih Bu!\"",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "adalah senjata tradisional dari Indonesia yang diyakini mengandung kekuatan magis atau supranatural.",
+   "q": "＿＿＿ adalah senjata tradisional dari Indonesia yang diyakini mengandung kekuatan magis atau supranatural.",
    "o": [
     "Keris",
     "Pisau",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Waduk Shimen di Taoyuan juga menjadi tempat wisata kuliner, anda bisa menikmati masakan yang khas di sana.",
+   "q": "Waduk Shimen di Taoyuan juga menjadi tempat wisata kuliner, anda bisa menikmati masakan ＿＿＿ yang khas di sana.",
    "o": [
     "ikan aneka ragam",
     "pertunjukkan",

@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Khi gọi điện thoại đến khách sạn để đặt phòng, bạn hỏi nhân viên khách sạn phòng có đầy đủ tiệnnghi không? Điều này có nghĩa là",
+   "q": "Khi gọi điện thoại đến khách sạn để đặt phòng, bạn hỏi nhân viên khách sạn phòng có đầy đủ tiệnnghi không? Điều này có nghĩa là ＿＿＿",
    "o": [
     "Bạn muốn biết có thể dẫn bạn bè lên phòng chơi không?",
     "Bạn muốn biết trong phòng có thể nấu ăn không?",
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Tôi hoàn toàn không biết việc này vì ＿＿＿ có hướng dẫn viên du lịch nào thông báo với tôi",
+   "q": "Tôi hoàn toàn không biết việc này vì ＿＿＿ có hướng dẫn viên du lịch nào thông báo với tôi ＿＿＿",
    "o": [
     "chẳng...à.",
     "chẳng...ai.",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Hiện nay trình trạng người xuất khẩu vào Đài Loan sau khi hết hợp đồng thường bỏ trốn sang nơi khác làm ăn mà không trở về nước theo hợp đồng lao động. Chính phủ Đài Loan đã làm gì để ngăn chặn tình trạng này",
+   "q": "Hiện nay trình trạng người xuất khẩu vào Đài Loan sau khi hết hợp đồng thường bỏ trốn sang nơi khác làm ăn mà không trở về nước theo hợp đồng lao động. Chính phủ Đài Loan đã làm gì để ngăn chặn tình trạng này ＿＿＿",
    "o": [
     "Xử phạt theo luật.",
     "Cho ở lại tiếp.",
@@ -905,7 +905,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "sự phát triển mạnh mẽ của các ngành nghề nông – lâm – ngư nghiệp chủ yếu dựa vào tài nguyên thiên nhiên phong phú ＿＿＿ , Đài Loan ＿＿＿ phát triển nhanh chóng ＿＿＿ cả cácngành thương mại, kỹ thuật, điện tử hiện đại.",
+   "q": "＿＿＿ sự phát triển mạnh mẽ của các ngành nghề nông – lâm – ngư nghiệp chủ yếu dựa vào tài nguyên thiên nhiên phong phú ＿＿＿ , Đài Loan ＿＿＿ phát triển nhanh chóng ＿＿＿ cả cácngành thương mại, kỹ thuật, điện tử hiện đại.",
    "o": [
     "Ngoài...ra...còn...về",
     "Ngoài...ra...về...còn",

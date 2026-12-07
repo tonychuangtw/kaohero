@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "lapangan terbang itu sedang menyampaikan taklimat kepada pelancong tentang penundaan penerbangan.",
+   "q": "＿＿＿ lapangan terbang itu sedang menyampaikan taklimat kepada pelancong tentang penundaan penerbangan.",
    "o": [
     "Jurubahasa",
     "Jurucakap",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "penonton akan dihiburkan dengan ＿＿＿ persembahan daripada penyanyi dan penari.",
+   "q": "＿＿＿ penonton akan dihiburkan dengan ＿＿＿ persembahan daripada penyanyi dan penari.",
    "o": [
     "Para...beberapa",
     "Ramai...sedikit",

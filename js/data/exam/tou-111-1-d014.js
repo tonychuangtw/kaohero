@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "theo hai bên những con đường khá hẹp nhưng thoáng gió của khu phố cổ An Bình (Anping) là những căn nhà gạch đỏ có cả trăm năm tuổi và trải qua năm tháng lịch sử vẫn còn giữ được đến ngày nay.",
+   "q": "＿＿＿ theo hai bên những con đường khá hẹp nhưng thoáng gió của khu phố cổ An Bình (Anping) là những căn nhà gạch đỏ có cả trăm năm tuổi và trải qua năm tháng lịch sử vẫn còn giữ được đến ngày nay.",
    "o": [
     "Dựa",
     "Nương",

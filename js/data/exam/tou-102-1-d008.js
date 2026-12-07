@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Qué dices cuando alguien habla muy rápido?-",
+   "q": "- ¿Qué dices cuando alguien habla muy rápido?-＿＿＿",
    "o": [
     "¿Puedes hablar más despacio, por favor?",
     "Más alto, por favor.",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "- No pienso volver a ese restaurante.-- Porque la comida está malísima.",
+   "q": "- No pienso volver a ese restaurante.-＿＿＿- Porque la comida está malísima.",
    "o": [
     "¿Y eso?",
     "¿Eso?",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "una cerveza bien fría, por favor.",
+   "q": "＿＿＿ una cerveza bien fría, por favor.",
    "o": [
     "Me traiga",
     "A mí traes",

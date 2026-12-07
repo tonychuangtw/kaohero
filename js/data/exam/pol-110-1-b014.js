@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b014'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "fireproof walls around your entire home is a great way to slow the spread of fires and protect your family.",
+   "q": "＿＿＿ fireproof walls around your entire home is a great way to slow the spread of fires and protect your family.",
    "o": [
     "Appealing",
     "Overflowing",

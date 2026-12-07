@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l008'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "que voy a casa de mi abuela, me dan galletas con chocolate.",
+   "q": "＿＿＿ que voy a casa de mi abuela, me dan galletas con chocolate.",
    "o": [
     "Para",
     "Siempre",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l008'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "A: Pues sí, Juan Antonio y yo nos casamos. B:",
+   "q": "A: Pues sí, Juan Antonio y yo nos casamos. B: ＿＿＿",
    "o": [
     "¡Enhorabuena!",
     "¡Qué rollo!",
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l008'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "venga el martes o el miércoles.",
+   "q": "＿＿＿ venga el martes o el miércoles.",
    "o": [
     "Ciertamente",
     "Si",

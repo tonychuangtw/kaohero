@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb017'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": ", Hinojosa has assisted the customs in many other countries with their capacity building. She mentions that it has to do with tasks related to traditional trade.",
+   "q": "＿＿＿, Hinojosa has assisted the customs in many other countries with their capacity building. She mentions that it has to do with tasks related to traditional trade.",
    "o": [
     "Otherwise",
     "Instead",

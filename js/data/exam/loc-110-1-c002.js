@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['loc-110-1-c002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "flights are generally cheaper and shorter than most international flights.",
+   "q": "＿＿＿ flights are generally cheaper and shorter than most international flights.",
    "o": [
     "Domestic",
     "Electric",

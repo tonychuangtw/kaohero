@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "tidak disangka bahawa Chong Ming pandai memasak makanan tradisional Hakka.",
+   "q": "＿＿＿ tidak disangka bahawa Chong Ming pandai memasak makanan tradisional Hakka.",
    "o": [
     "Terlalu",
     "Paling",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "kita akan dapat berjumpa lagi pada masa akan datang.",
+   "q": "＿＿＿ kita akan dapat berjumpa lagi pada masa akan datang.",
    "o": [
     "Harap",
     "Sila",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Barisan menunggu di lapangan terbang adalah panjang disebabkan oleh pemeriksaan keselamatan yang.",
+   "q": "Barisan menunggu di lapangan terbang adalah panjang disebabkan oleh pemeriksaan keselamatan yang ＿＿＿.",
    "o": [
     "ringkas",
     "kompleks",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Pasar malam Shilin di Taipei menjadi sunyi apabila malam semakin larut. Erti berlawanan bagi sunyi adalah.",
+   "q": "Pasar malam Shilin di Taipei menjadi sunyi apabila malam semakin larut. Erti berlawanan bagi sunyi adalah ＿＿＿.",
    "o": [
     "aman",
     "riuh",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Setelah menggunakan katil yang lembut ini, adik dapat tidur nyenyak setiap malam. Erti bagi nyenyak adalah.",
+   "q": "Setelah menggunakan katil yang lembut ini, adik dapat tidur nyenyak setiap malam. Erti bagi nyenyak adalah ＿＿＿.",
    "o": [
     "lena",
     "leka",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Puan Nisah: Selamat petang, encik. Apa khabar? Encik Tan:",
+   "q": "Puan Nisah: Selamat petang, encik. Apa khabar? Encik Tan: ＿＿＿",
    "o": [
     "Selamat petang. Khabar baik.",
     "Jangan tanya.",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "majlis pertunangan abang kamu?",
+   "q": "＿＿＿ majlis pertunangan abang kamu?",
    "o": [
     "Berapakah",
     "Bilakah",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "saya ada peluang lagi, saya ＿＿＿ akan mengunjungi Taiwan lagi.",
+   "q": "＿＿＿ saya ada peluang lagi, saya ＿＿＿ akan mengunjungi Taiwan lagi.",
    "o": [
     "Jika…tidak",
     "Mungkin…jangan",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": ", saya telah berkunjung ke sebuah pameran seni tulisan yang dianjurkan oleh sekolah.",
+   "q": "＿＿＿, saya telah berkunjung ke sebuah pameran seni tulisan yang dianjurkan oleh sekolah.",
    "o": [
     "Jangan-jangan",
     "Baru-baru ini",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Menteri Kesihatan menasihatkan semua pihak supaya memanfaatkan kemudahan ujian darah sekurang-kurangnya.",
+   "q": "Menteri Kesihatan menasihatkan semua pihak supaya memanfaatkan kemudahan ujian darah sekurang-kurangnya ＿＿＿.",
    "o": [
     "sebulan sekali",
     "setahun sekali",

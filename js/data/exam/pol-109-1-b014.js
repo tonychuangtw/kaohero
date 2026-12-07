@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "is a chemical reaction that occurs when heat, oxygen, and a fuel are combined, producing fire.",
+   "q": "＿＿＿ is a chemical reaction that occurs when heat, oxygen, and a fuel are combined, producing fire.",
    "o": [
     "Hydration",
     "Thermal burn",

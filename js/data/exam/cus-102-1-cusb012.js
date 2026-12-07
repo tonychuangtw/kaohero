@@ -474,7 +474,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusb012'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Cindy: Susan, would you like some more rice noodles? Susan:Cindy: Here you are.Susan: Thanks a lot. It’s very kind of you.",
+   "q": "Cindy: Susan, would you like some more rice noodles? Susan: ＿＿＿ Cindy: Here you are.Susan: Thanks a lot. It’s very kind of you.",
    "o": [
     "No, thanks. They look very delicious.",
     "Thank you. I’m stuffed.",
@@ -487,7 +487,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusb012'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Mary: What do you usually do on your day off, John? John: Well, I always get up very early, around 5 o’clock. And I lift weights for an hour. Mary:John: No, and then I usually jog for about two hours.",
+   "q": "Mary: What do you usually do on your day off, John? John: Well, I always get up very early, around 5 o’clock. And I lift weights for an hour. Mary: ＿＿＿ John: No, and then I usually jog for about two hours.",
    "o": [
     "I don’t believe you!",
     "You’re kidding!",

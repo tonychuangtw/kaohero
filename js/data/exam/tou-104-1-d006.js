@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "on fasse, le patron n’est jamais satisfait.",
+   "q": "＿＿＿ on fasse, le patron n’est jamais satisfait.",
    "o": [
     "Où qu’",
     "Bien qu’",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "est coupé.",
+   "q": "＿＿＿ est coupé.",
    "o": [
     "L'électricité",
     "Le courant",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "vient-il ?",
+   "q": "＿＿＿ vient-il ?",
    "o": [
     "Où",
     "Quelle ville",
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "Saint-Germain-des-Prés se caractérise par",
+   "q": "Saint-Germain-des-Prés se caractérise par ＿＿＿",
    "o": [
     "ses célèbres restaurants.",
     "ses célèbres cafés.",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Le Quartier latin se caractérise par",
+   "q": "Le Quartier latin se caractérise par ＿＿＿",
    "o": [
     "son université et ses écoles.",
     "ses boutiques de mode.",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Ils sont mythiques parce qu’ils ont une longue tradition",
+   "q": "Ils sont mythiques parce qu’ils ont une longue tradition ＿＿＿",
    "o": [
     "artisanale.",
     "culinaire.",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "L’Université Paris-Sorbonne se trouve",
+   "q": "L’Université Paris-Sorbonne se trouve ＿＿＿",
    "o": [
     "à la rive droite.",
     "à l’extérieur de Paris.",

@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['chu-109-1-e015'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "在某金融市場上，1 年期債券年利率為 2%，2 年期債券年利率為 3%，2 年期債券的流動性溢酬（liquidity premium）為 1%。依據預期理論（expectations theory），1 年後的 1 年期債券利率為 ；另依據流動性溢酬理論（liquidity premium theory），1 年後的 1 年期債券利率為 。空格處依序填入：",
+   "q": "在某金融市場上，1 年期債券年利率為 2%，2 年期債券年利率為 3%，2 年期債券的流動性溢酬（liquidity premium）為 1%。依據預期理論（expectations theory），1 年後的 1 年期債券利率為＿＿＿；另依據流動性溢酬理論（liquidity premium theory），1 年後的 1 年期債券利率為＿＿＿。空格處依序填入：",
    "o": [
     "2%, 2%",
     "2%, 4%",

@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "In an emergency, a victim could use their own or other people’s items, such as a big bag, to important body parts from being stabbed by an attacker.",
+   "q": "In an emergency, a victim could use their own or other people’s items, such as a big bag, to ＿＿＿ important body parts from being stabbed by an attacker.",
    "o": [
     "activate",
     "shield",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b014'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "from the aircraft, including fuel tanks and metal fragments, caused a fire to break out at the crash site.",
+   "q": "＿＿＿ from the aircraft, including fuel tanks and metal fragments, caused a fire to break out at the crash site.",
    "o": [
     "Debris",
     "Obstacles",

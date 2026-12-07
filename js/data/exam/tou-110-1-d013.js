@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Quando entri in questa zona devi ricordarti di toglierti alcune cose, tipo la cintura, e di depositarle in un apposito contenitore per farle passare al controllo. Spesso ti verrà richiesto di togliere anche le scarpe.La zona in questione si trova:",
+   "q": "Quando entri in questa zona devi ricordarti di toglierti alcune cose, tipo la cintura, e di depositarle in un apposito contenitore per farle passare al controllo. Spesso ti verrà richiesto di togliere anche le scarpe.La zona in questione si trova: ＿＿＿",
    "o": [
     "nell’area dell’aeroporto preposta ai controlli di sicurezza.",
     "all’ingresso di un negozio di calzature e cinture di pelle.",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Nel 2021 c’è un fittissimo programma di eventi per celebrare il poeta Dante Alighieri perché",
+   "q": "Nel 2021 c’è un fittissimo programma di eventi per celebrare il poeta Dante Alighieri perché ＿＿＿",
    "o": [
     "il Sommo Poeta ha finito di scrivere la Divina Commedia settecento anni fa.",
     "la Divina Commedia inizia il 25 marzo 2021.",
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "Ravenna è una città importante nel contesto dantesco",
+   "q": "Ravenna è una città importante nel contesto dantesco ＿＿＿",
    "o": [
     "perché l’università di Bologna vi organizza un grande convegno internazionale sulla vita di Dante.",
     "perché Dante ci è andato per scrivere il Paradiso.",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "L’autore del brano scrive “la sua Firenze” perché",
+   "q": "L’autore del brano scrive “la sua Firenze” perché ＿＿＿",
    "o": [
     "Dante è cresciuto a Firenze.",
     "Dante è stato esiliato da Firenze ancora ragazzo.",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "A Firenze",
+   "q": "A Firenze ＿＿＿",
    "o": [
     "non ci saranno eventi digitali.",
     "ci saranno solo eventi virtuali.",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d013'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Il progetto “L’Italia di Dante” ti permetterà di",
+   "q": "Il progetto “L’Italia di Dante” ti permetterà di ＿＿＿",
    "o": [
     "visitare tutti i luoghi più importanti dove Dante ha vissuto.",
     "sperimentare digitalmente i luoghi più significativi del poema e della vita di Dante.",

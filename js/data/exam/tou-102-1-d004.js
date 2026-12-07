@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "all the recent criticism of free trade and free markets, it’s important to remember that in the last 25 years more people worldwide moved from poverty to the middle class than at any other time in history.",
+   "q": "＿＿＿ all the recent criticism of free trade and free markets, it’s important to remember that in the last 25 years more people worldwide moved from poverty to the middle class than at any other time in history.",
    "o": [
     "In spite of",
     "For the sake of",
@@ -1057,7 +1057,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Having secured political and economic stability and overcome severe flooding, Thailand’s ability to bounce back is to investors.",
+   "q": "Having secured political and economic stability and overcome severe flooding, Thailand’s ability to bounce back is ＿＿＿ to investors.",
    "o": [
     "annoying",
     "enduring",
@@ -1071,7 +1071,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d004'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "that much of the world is still mired in an economic slowdown, but some of the brightest examples of significant and lasting opportunity are right under our nose.",
+   "q": "＿＿＿ that much of the world is still mired in an economic slowdown, but some of the brightest examples of significant and lasting opportunity are right under our nose.",
    "o": [
     "All around the world",
     "There is no denying",

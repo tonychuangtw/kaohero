@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l006'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Montrez-nous votre nouveau portable! →",
+   "q": "Montrez-nous votre nouveau portable! →＿＿＿",
    "o": [
     "Montre-le-nous!",
     "Montrez-le-nous!",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "? – Le musée est ouvert jusqu’à 18 heures.",
+   "q": "＿＿＿? – Le musée est ouvert jusqu’à 18 heures.",
    "o": [
     "À quelle heure le musée est-il ouvert?",
     "Quelle heure le musée est-il ouvert?",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": ", c'est ＿＿＿ ! (proverbe français)",
+   "q": "＿＿＿, c'est ＿＿＿ ! (proverbe français)",
    "o": [
     "savoir/pouvoir",
     "savoir/devoir",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "tu n'arriverais pas à le revoir, dépose le paquet à sa voisine.",
+   "q": "＿＿＿ tu n'arriverais pas à le revoir, dépose le paquet à sa voisine.",
    "o": [
     "Bien que",
     "Chaque fois que",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l006'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "la police, il a pu éviter un accident.",
+   "q": "＿＿＿ la police, il a pu éviter un accident.",
    "o": [
     "En raison de",
     "À cause de",

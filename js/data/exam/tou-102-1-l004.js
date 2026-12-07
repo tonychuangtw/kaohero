@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "of the death penalty say it is an important tool for preserving law and order in the society.",
+   "q": "＿＿＿ of the death penalty say it is an important tool for preserving law and order in the society.",
    "o": [
     "Components",
     "Respondents",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "A: How often do you eat out?B:",
+   "q": "A: How often do you eat out?B: ＿＿＿",
    "o": [
     "Five times a week.",
     "For thirty minutes.",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A: Sir, you just triggered the security alarm. Are you carrying any metal item?B:",
+   "q": "A: Sir, you just triggered the security alarm. Are you carrying any metal item?B: ＿＿＿",
    "o": [
     "No, I have emptied all my coins from my pockets.",
     "No, I didn’t pull the trigger.",
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "you listen to the conclusion, you should continue to take notes as completely as possible.",
+   "q": "＿＿＿ you listen to the conclusion, you should continue to take notes as completely as possible.",
    "o": [
     "But",
     "Whether",
@@ -864,7 +864,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "The term rites of passage was introduced by the Flemish anthropologist Arnold van Gennep in 1090 to describe the that make important transitions in people’s lives.",
+   "q": "The term rites of passage was introduced by the Flemish anthropologist Arnold van Gennep in 1090 to describe the ＿＿＿ that make important transitions in people’s lives.",
    "o": [
     "cemeteries",
     "certainties",
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "on the board for more than two decades, the president knows all the details necessary to persuade the new members.",
+   "q": "＿＿＿ on the board for more than two decades, the president knows all the details necessary to persuade the new members.",
    "o": [
     "Having served",
     "Serving",
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "the use of personal pronouns such as he or she, it can be used to refer to an entire idea or concept that is comprehensive and complex.",
+   "q": "＿＿＿ the use of personal pronouns such as he or she, it can be used to refer to an entire idea or concept that is comprehensive and complex.",
    "o": [
     "In order to",
     "In reference to",

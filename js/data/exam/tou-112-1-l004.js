@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Flight attendant: You seem to have some airsickness. B:",
+   "q": "Flight attendant: You seem to have some airsickness. B: ＿＿＿",
    "o": [
     "Yes, airborne diseases are difficult to prevent.",
     "Yes, do you have medicine for that?",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Wi-Fi is available throughout the five-star hotel.",
+   "q": "＿＿＿ Wi-Fi is available throughout the five-star hotel.",
    "o": [
     "Complimentary",
     "Derogatory",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A: Shall we order a bottle of the house red? B:",
+   "q": "A: Shall we order a bottle of the house red? B: ＿＿＿",
    "o": [
     "Yes, sausage is my favorite main course.",
     "Yes, that’s my favorite side dish.",

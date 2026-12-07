@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "il existe un service de réservation à bord des trains ?",
+   "q": "＿＿＿ il existe un service de réservation à bord des trains ?",
    "o": [
     "Combien",
     "Comment",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": ", la société Vivendi organisera un séminaire à Paris.",
+   "q": "＿＿＿, la société Vivendi organisera un séminaire à Paris.",
    "o": [
     "Maintenant",
     "La semaine prochaine",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "combien de temps le théâtre est-il fermé au public ?",
+   "q": "＿＿＿ combien de temps le théâtre est-il fermé au public ?",
    "o": [
     "Depuis",
     "Dans",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "bien votre billet avec vous pour rentrer dans le musée.",
+   "q": "＿＿＿ bien votre billet avec vous pour rentrer dans le musée.",
    "o": [
     "Ayez",
     "Aie",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "je parle mal le français, je peux me faire comprendre.",
+   "q": "＿＿＿ je parle mal le français, je peux me faire comprendre.",
    "o": [
     "Parce que",
     "Même si",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "retard de paiement, vous aurez 5% de majoration sur votre facture.",
+   "q": "＿＿＿ retard de paiement, vous aurez 5% de majoration sur votre facture.",
    "o": [
     "Sans",
     "À condition de",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "la pandémie, les gens ne peuvent plus voyager librement.",
+   "q": "＿＿＿ la pandémie, les gens ne peuvent plus voyager librement.",
    "o": [
     "Grâce à",
     "À moins que",

@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "usianya tujuh puluh tahun ＿＿＿ dia masih bertenaga.",
+   "q": "＿＿＿ usianya tujuh puluh tahun ＿＿＿ dia masih bertenaga.",
    "o": [
     "Bagaimana…begitulah",
     "Baik…mahupun",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "adik termasuk air kerana tidak ditanggalkan semasa berenang.",
+   "q": "＿＿＿ adik termasuk air kerana tidak ditanggalkan semasa berenang.",
    "o": [
     "Jam dinding",
     "Jam tangan",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "merupakan suatu kesenian tradisi yang sangat unik di Taiwan.",
+   "q": "＿＿＿ merupakan suatu kesenian tradisi yang sangat unik di Taiwan.",
    "o": [
     "Pertunjukan boneka",
     "Layang-layang",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "merupakan minuman yang biasa dan mudah dibeli di seluruh Taiwan.",
+   "q": "＿＿＿ merupakan minuman yang biasa dan mudah dibeli di seluruh Taiwan.",
    "o": [
     "Teh tarik",
     "Teh susu mutiara",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Puan Lee : Terima kasih kerana sudi menolong !Encik Tan :",
+   "q": "Puan Lee : Terima kasih kerana sudi menolong !Encik Tan : ＿＿＿",
    "o": [
     "Sama-sama, beg ini tidak berat.",
     "Saya sihat, terima kasih.",

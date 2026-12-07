@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "to the theme park and a ten minutes’ stroll from it, the hotel offers you the best location for your holiday accommodation.",
+   "q": "＿＿＿ to the theme park and a ten minutes’ stroll from it, the hotel offers you the best location for your holiday accommodation.",
    "o": [
     "Adjacent",
     "Aggressive",

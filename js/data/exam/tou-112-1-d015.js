@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Pengunjung: Lukisan ini sangat bagus, saya ingin berfoto dengan lukisan ini! Pramuwisata: Maaf, Anda tidak boleh berfoto di sini! Pengunjung: Mengapa?Pramuwisata:Pengunjung: Terima kasih, saya tidak membacanya ketika masuk.",
+   "q": "Pengunjung: Lukisan ini sangat bagus, saya ingin berfoto dengan lukisan ini! Pramuwisata: Maaf, Anda tidak boleh berfoto di sini! Pengunjung: Mengapa?Pramuwisata: ＿＿＿ Pengunjung: Terima kasih, saya tidak membacanya ketika masuk.",
    "o": [
     "Karena ini bukan tempat yang bagus untuk memotret.",
     "Ini adalah peraturan tidak tertulis yang hanya berlaku untuk wisatawan asing.",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Supir: Selamat pagi.Penumpang: Pagi, saya harus ke bandara. Apa mungkin bisa sampai ke sana dalam 10 menit?",
+   "q": "Supir: Selamat pagi. ＿＿＿ Penumpang: Pagi, saya harus ke bandara. Apa mungkin bisa sampai ke sana dalam 10 menit?",
    "o": [
     "Bapak datang dari mana?",
     "Bapak sudah sarapan belum?",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A:B: Saya lihat dulu tiketnya. Nomor kursi Anda adalah 20A. Silakan lewat sini.",
+   "q": "A: ＿＿＿ B: Saya lihat dulu tiketnya. Nomor kursi Anda adalah 20A. Silakan lewat sini.",
    "o": [
     "Permisi, toilet di sebelah mana?",
     "Maaf, Anda duduk di kursi saya.",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A: Apakah saya boleh duduk di dekat jendela?B:",
+   "q": "A: Apakah saya boleh duduk di dekat jendela?B: ＿＿＿",
    "o": [
     "Saya akan memberi Anda secangkir kopi.",
     "Maaf, saat ini hanya tersisa tempat duduk di dekat lorong.",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "mengunjungi perkebunan teh, wisatawan juga dapat merasakan sendiri pembuatan, penyeduhan dan minum teh di Maokong.",
+   "q": "＿＿＿ mengunjungi perkebunan teh, wisatawan juga dapat merasakan sendiri pembuatan, penyeduhan dan minum teh di Maokong.",
    "o": [
     "Kecuali",
     "Selain",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Penumpang: Berapa jatah bagasi saya? Petugas:",
+   "q": "Penumpang: Berapa jatah bagasi saya? Petugas: ＿＿＿",
    "o": [
     "Harga bagasi Anda NT$ 2.000.",
     "Untuk kelas ekonomi Anda 20 kg.",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "A: Adakah tempat saya bisa mengambil banyak foto di Taipei?B:",
+   "q": "A: Adakah tempat saya bisa mengambil banyak foto di Taipei?B: ＿＿＿",
    "o": [
     "Saya sarankan Anda untuk ke Px-mart.",
     "Saya sarankan Anda untuk membeli baju di pasar.",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A:B: Oke, silakan pilih sepeda yang Anda senangi. Yang besar NT$ 100 per jam, yang kecil NT$ 50per jam.",
+   "q": "A: ＿＿＿ B: Oke, silakan pilih sepeda yang Anda senangi. Yang besar NT$ 100 per jam, yang kecil NT$ 50per jam.",
    "o": [
     "Permisi, saya mau beli sepeda.",
     "Permisi, saya mau sewa sepeda.",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A: Tas saya hilang, di dalamnya ada kamera!B:",
+   "q": "A: Tas saya hilang, di dalamnya ada kamera!B: ＿＿＿",
    "o": [
     "Mari kita ke rumah sakit.",
     "Mari kita ke kantor pos.",

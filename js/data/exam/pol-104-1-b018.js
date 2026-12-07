@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b018'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "The fees charged to smuggle migrants differ considerably based on the point of origin, with figures $2,000to $10,000.",
+   "q": "The fees charged to smuggle migrants differ considerably based on the point of origin, with figures ＿＿＿$2,000to $10,000.",
    "o": [
     "further up",
     "taking up",

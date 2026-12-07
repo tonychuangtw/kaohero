@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "As early as 1735, Englishman Obadiah Wild secured a flame retardant technology patent for combustible substances from flaming.",
+   "q": "As early as 1735, Englishman Obadiah Wild secured a flame retardant technology patent for ＿＿＿ combustible substances from flaming.",
    "o": [
     "preserving",
     "predicting",

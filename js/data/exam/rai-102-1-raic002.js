@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Cashier: The total is $2,500. Will this be cash or charge? Mary:Cashier: No, I’m afraid not.",
+   "q": "Cashier: The total is $2,500. Will this be cash or charge? Mary: ＿＿＿ Cashier: No, I’m afraid not.",
    "o": [
     "How will you like it?",
     "Do you take JCB Card?",

@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following responses is unsuitable? Informant: The building is on fire! Deputy desk:",
+   "q": "Which of the following responses is unsuitable? Informant: The building is on fire! Deputy desk: ＿＿＿",
    "o": [
     "Please stay calm. We will do our best to help you.",
     "Jump off the building immediately.",

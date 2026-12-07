@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d004'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "is considered not just a form of writing, but rather is viewed as the most appreciated visual form of all Chinese art.",
+   "q": "＿＿＿ is considered not just a form of writing, but rather is viewed as the most appreciated visual form of all Chinese art.",
    "o": [
     "Drama",
     "Calligraphy",

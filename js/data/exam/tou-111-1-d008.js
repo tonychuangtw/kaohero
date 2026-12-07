@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d008'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "pregunté por Paula y entonces me ＿＿＿ contó todo.",
+   "q": "＿＿＿ pregunté por Paula y entonces me ＿＿＿ contó todo.",
    "o": [
     "La / la",
     "Lo / lo",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "las piernas, ＿＿＿ hacer deporte.",
+   "q": "＿＿＿ las piernas, ＿＿＿ hacer deporte.",
    "o": [
     "Me duele / tengo que",
     "Me duelen / debo que",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d008'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Sería feliz si (yo) menos horas al día.",
+   "q": "Sería feliz si (yo)＿＿＿ menos horas al día.",
    "o": [
     "trabajo",
     "trabajaré",

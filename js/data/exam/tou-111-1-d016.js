@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "utama untuk menyediakan kuih ini ialah telur ayam, gula pasir, tepung gandum dan sedikit minyak masak.",
+   "q": "＿＿＿ utama untuk menyediakan kuih ini ialah telur ayam, gula pasir, tepung gandum dan sedikit minyak masak.",
    "o": [
     "Bahagian-bahagian",
     "Bahan-bahan",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "buku antarabangsa itu diadakan dari hari ini sampai hujung minggu ini.",
+   "q": "＿＿＿ buku antarabangsa itu diadakan dari hari ini sampai hujung minggu ini.",
    "o": [
     "Pameran",
     "Sambutan",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "kampung itu sedang mengadakan majlis sambutan Tahun Baru Cina.",
+   "q": "＿＿＿ kampung itu sedang mengadakan majlis sambutan Tahun Baru Cina.",
    "o": [
     "Penumpang",
     "Peserta",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "2.45 peratus populasi Taiwan merupakan penduduk asli.",
+   "q": "＿＿＿ 2.45 peratus populasi Taiwan merupakan penduduk asli.",
    "o": [
     "Sangat banyak",
     "Terlalu ramai",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Jika anda ingin melihat pemandangan matahari terbit, anda harus menempah rumah tumpangan.",
+   "q": "Jika anda ingin melihat pemandangan matahari terbit, anda harus menempah rumah tumpangan ＿＿＿.",
    "o": [
     "lebih awal",
     "lebih cepat",

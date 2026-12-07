@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Visitor: How often does the bus run from here to the airport? Receptionist:",
+   "q": "Visitor: How often does the bus run from here to the airport? Receptionist: ＿＿＿",
    "o": [
     "The plane leaves in an hour.",
     "Every 20 minutes.",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Visitor: I’d like some information about accommodations, please. Information center:",
+   "q": "Visitor: I’d like some information about accommodations, please. Information center: ＿＿＿",
    "o": [
     "The hotel price in this area ranges from 2,000 to 3,000 NT dollars.",
     "There are a lot of foreign visitors from Japan and Korea.",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I’d like to reserve a table for a party of five tonight at 7 o’clock, please. Receptionist:",
+   "q": "Guest: I’d like to reserve a table for a party of five tonight at 7 o’clock, please. Receptionist: ＿＿＿",
    "o": [
     "Yes, it is 120 dollars.",
     "Oh, that will be too much.",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Person A: Is the next seat taken?Person B:",
+   "q": "Person A: Is the next seat taken?Person B: ＿＿＿",
    "o": [
     "Don’t worry.",
     "You don’t want to know.",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "that a monster called ‘Nian’ attacked people and animals in the village.",
+   "q": "＿＿＿ that a monster called ‘Nian’ attacked people and animals in the village.",
    "o": [
     "It said",
     "Hearing",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "a campfire is the most classic outdoor activity for camping.",
+   "q": "＿＿＿ a campfire is the most classic outdoor activity for camping.",
    "o": [
     "Setting up",
     "Setting aside",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "for a vacation is a nightmare. I wish someone could do it for me. It took me so long to get everything needed in place.",
+   "q": "＿＿＿ for a vacation is a nightmare. I wish someone could do it for me. It took me so long to get everything needed in place.",
    "o": [
     "Looking",
     "Packing",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Why is my order taking so long? Server: I’m sorry, sir.",
+   "q": "Guest: Why is my order taking so long? Server: I’m sorry, sir. ＿＿＿",
    "o": [
     "I’ll check on it right now. It shouldn’t be too long.",
     "I have nothing to do with this delay.",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Is the tip included in the bill? Server:",
+   "q": "Guest: Is the tip included in the bill? Server: ＿＿＿",
    "o": [
     "The tip is extra, sir.",
     "Tipping is appreciated.",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A: Would you like anything to drink?B:",
+   "q": "A: Would you like anything to drink?B: ＿＿＿",
    "o": [
     "To go, please.",
     "Sure, it is free.",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A: How big is the memory card?B:",
+   "q": "A: How big is the memory card?B: ＿＿＿",
    "o": [
     "It is 128 kg.",
     "It is 36 megapixels.",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Customs officer: What is the purpose of your visit? Tourist:Customs officer: No problem.",
+   "q": "Customs officer: What is the purpose of your visit? Tourist: ＿＿＿ Customs officer: No problem.",
    "o": [
     "My uncle lives here.",
     "I've booked a hotel for my trip.",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "A: Excuse me. Could you please tell me the way to the Empire State Building?B:",
+   "q": "A: Excuse me. Could you please tell me the way to the Empire State Building?B: ＿＿＿",
    "o": [
     "It’s in the heart of the city.",
     "Bus number 24 goes there.",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "A:B: Go down this street, turn left, and you should see it on your right.",
+   "q": "A: ＿＿＿ B: Go down this street, turn left, and you should see it on your right.",
    "o": [
     "Excuse me. How do I get to the modern gallery center by bus?",
     "I’m going to the city library. Can you show me which train to take?",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A:Excuse me. Where can I find some jackets? B:A: Medium should be fine.",
+   "q": "A:Excuse me. Where can I find some jackets? B: ＿＿＿ A: Medium should be fine.",
    "o": [
     "Do you want to request a refund?",
     "What size do you wear?",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A: Do I need tickets for Taiwan Culinary Exhibition?B:",
+   "q": "A: Do I need tickets for Taiwan Culinary Exhibition?B: ＿＿＿",
    "o": [
     "We would be delighted to see you there.",
     "You can donate five dollars to the museum.",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "A: Where does the tour start off?B:",
+   "q": "A: Where does the tour start off?B: ＿＿＿",
    "o": [
     "It begins at 1:30.",
     "We'll join the group at 2 o'clock.",

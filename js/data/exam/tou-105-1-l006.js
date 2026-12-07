@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "En général avec quoi fait-on du calvados? Des",
+   "q": "En général avec quoi fait-on du calvados? Des ＿＿＿",
    "o": [
     "cerises",
     "poires",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "il arrive, n’ayez pas peur.",
+   "q": "＿＿＿ il arrive, n’ayez pas peur.",
    "o": [
     "Quel qu’",
     "Quoiqu’",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Des viennoiseries, qu’est-ce que c’est? Des",
+   "q": "Des viennoiseries, qu’est-ce que c’est? Des ＿＿＿",
    "o": [
     "bonbons à la menthe",
     "croissants, des pains au chocolat, etc",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "le train a du retard, on rembourse votre billet.",
+   "q": "＿＿＿ le train a du retard, on rembourse votre billet.",
    "o": [
     "comme",
     "à cause de",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "La définition du mot “polyvalent” : ayant plusieurs",
+   "q": "La définition du mot “polyvalent” : ayant plusieurs ＿＿＿",
    "o": [
     "altitudes",
     "appétits",

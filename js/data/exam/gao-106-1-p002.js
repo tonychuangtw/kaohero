@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Dickens was the first important English novelist to write from the child’s point of view and to take the child’s .",
+   "q": "Dickens was the first important English novelist to write from the child’s point of view and to take the child’s ＿＿＿.",
    "o": [
     "walk",
     "play",

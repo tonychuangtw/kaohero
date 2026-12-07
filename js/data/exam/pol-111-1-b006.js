@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "reporting of any suspicious activity to the Police Department can help us prevent further crimes, apprehend the suspects and provide accurate data for federally mandated statistical reporting.",
+   "q": "＿＿＿ reporting of any suspicious activity to the Police Department can help us prevent further crimes, apprehend the suspects and provide accurate data for federally mandated statistical reporting.",
    "o": [
     "Hesitating",
     "Violent",

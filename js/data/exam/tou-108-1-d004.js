@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "is the office that represents your country to a foreign government.",
+   "q": "＿＿＿ is the office that represents your country to a foreign government.",
    "o": [
     "Immigration",
     "Embassy",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "of strangers at the airport and do not leave your personal items unattended.",
+   "q": "＿＿＿ of strangers at the airport and do not leave your personal items unattended.",
    "o": [
     "Affirm",
     "Confirm",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "is a venue to where travelers can relax. Accordingly, they emphasize recreational amenities such as saunas, swimming pools, etc.",
+   "q": "＿＿＿ is a venue to where travelers can relax. Accordingly, they emphasize recreational amenities such as saunas, swimming pools, etc.",
    "o": [
     "A B&B",
     "A youth hostel",

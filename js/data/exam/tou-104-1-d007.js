@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "viele Menschen die Ausstellung besuchten, wurden nur wenige Bilder verkauft.",
+   "q": "＿＿＿ viele Menschen die Ausstellung besuchten, wurden nur wenige Bilder verkauft.",
    "o": [
     "Trotzdem",
     "Deshalb",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "die Dialoge nicht gefallen, der kann sich neue ausdenken.",
+   "q": "＿＿＿ die Dialoge nicht gefallen, der kann sich neue ausdenken.",
    "o": [
     "Wen",
     "Wer",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Sie einer E-Mail geantwortet haben, habe ich drei wichtige Anrufe erledigt.",
+   "q": "＿＿＿ Sie einer E-Mail geantwortet haben, habe ich drei wichtige Anrufe erledigt.",
    "o": [
     "Damit",
     "Während",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "wir Flügel wie Vögel, könnten wir fliegen.",
+   "q": "＿＿＿ wir Flügel wie Vögel, könnten wir fliegen.",
    "o": [
     "Hätte",
     "Wären",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "bekannter man wird, ＿＿＿ größer wird auch der Druck.",
+   "q": "＿＿＿ bekannter man wird, ＿＿＿ größer wird auch der Druck.",
    "o": [
     "Entweder ... oder ...",
     "Weder ... noch ...",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Andreas im Krankenhaus zu besuchen, ist mein Bruder mit seiner Freundin ins Kino gegangen.",
+   "q": "＿＿＿ Andreas im Krankenhaus zu besuchen, ist mein Bruder mit seiner Freundin ins Kino gegangen.",
    "o": [
     "Anstatt",
     "Um",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "mir bitte eine neue Gabel! Meine ist auf den Boden gefallen.",
+   "q": "＿＿＿ mir bitte eine neue Gabel! Meine ist auf den Boden gefallen.",
    "o": [
     "Geb",
     "Geben",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "ist Frau Wu nach Deutschland geflogen, um dort Chemie weiter zu studieren.",
+   "q": "＿＿＿ ist Frau Wu nach Deutschland geflogen, um dort Chemie weiter zu studieren.",
    "o": [
     "In 2006",
     "Im 2006",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "wir jetzt noch machen können, ist zu warten, bis die Polizei kommt.",
+   "q": "＿＿＿ wir jetzt noch machen können, ist zu warten, bis die Polizei kommt.",
    "o": [
     "Worauf",
     "Was",

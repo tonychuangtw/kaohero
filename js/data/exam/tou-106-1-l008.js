@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "las seis cuando le llevaron al quirófano.",
+   "q": "＿＿＿ las seis cuando le llevaron al quirófano.",
    "o": [
     "Son",
     "Fueron",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "corramos, no llegaremos a tiempo a la estación.",
+   "q": "＿＿＿ corramos, no llegaremos a tiempo a la estación.",
    "o": [
     "Por mucho que",
     "Por que",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "su opinión, la enferma ya no tiene salvación, puesto que ha tardado demasiado en llegar al hospital.",
+   "q": "＿＿＿ su opinión, la enferma ya no tiene salvación, puesto que ha tardado demasiado en llegar al hospital.",
    "o": [
     "Por",
     "Según",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "cansado de tanta ignorancia.",
+   "q": "＿＿＿ cansado de tanta ignorancia.",
    "o": [
     "Estoy",
     "Soy",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "empleado sabe quién ha ganado más dinero extra este semestre.",
+   "q": "＿＿＿ empleado sabe quién ha ganado más dinero extra este semestre.",
    "o": [
     "Nadie",
     "Ninguno",

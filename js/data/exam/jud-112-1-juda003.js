@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda003'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "is a heavy steel device (of variable design) so shaped as to grip the sea bed to hold a vessel or offshore installation in a desired position.",
+   "q": "＿＿＿ is a heavy steel device (of variable design) so shaped as to grip the sea bed to hold a vessel or offshore installation in a desired position.",
    "o": [
     "Tanker",
     "Yatch",

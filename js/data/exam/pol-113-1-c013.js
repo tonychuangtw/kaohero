@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "protocols must be followed when decontaminating an area affected by a chemical spill.",
+   "q": "＿＿＿ protocols must be followed when decontaminating an area affected by a chemical spill.",
    "o": [
     "General",
     "Lenient",

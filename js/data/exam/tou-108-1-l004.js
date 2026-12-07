@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Tom: What’s the signature dish of your restaurant? Attendant:",
+   "q": "Tom: What’s the signature dish of your restaurant? Attendant: ＿＿＿",
    "o": [
     "You don’t need to sign.",
     "We charge 2% commission on traveler’s checks.",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Mary: Could you please provide me with some information about accommodation? Travel Agent:",
+   "q": "Mary: Could you please provide me with some information about accommodation? Travel Agent: ＿＿＿",
    "o": [
     "How would you like your money?",
     "You can take any bus from number 118 to 120 toward Morden station.",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Mary:Hotel clerk: A wireless internet connection is available throughout the hotel.",
+   "q": "Mary: ＿＿＿ Hotel clerk: A wireless internet connection is available throughout the hotel.",
    "o": [
     "Excuse me, how do I dial room to room?",
     "Is Wi-Fi available at the hotel?",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "products refer to foods such as butter and cheese that are made from milk.",
+   "q": "＿＿＿ products refer to foods such as butter and cheese that are made from milk.",
    "o": [
     "Artificial",
     "Dairy",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "John: Do you have any other facilities in the hotel? Hotel clerk:",
+   "q": "John: Do you have any other facilities in the hotel? Hotel clerk: ＿＿＿",
    "o": [
     "Breakfast is served every morning from 07:00 to 10:00 a.m.",
     "We provide free shuttle services.",

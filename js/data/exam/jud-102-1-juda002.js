@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "After the Civil War began, Lincoln’s efforts to the slavery issue proved futile.",
+   "q": "After the Civil War began, Lincoln’s efforts to ＿＿＿ the slavery issue proved futile.",
    "o": [
     "confuse",
     "compose",

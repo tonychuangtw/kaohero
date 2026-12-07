@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c006'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "of accusing his neighbor of dishonesty, the man apologized sincerely.",
+   "q": "＿＿＿ of accusing his neighbor of dishonesty, the man apologized sincerely.",
    "o": [
     "Sure",
     "Guilty",

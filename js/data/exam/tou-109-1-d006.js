@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "vous permet de monter dans l’avion.",
+   "q": "＿＿＿ vous permet de monter dans l’avion.",
    "o": [
     "La carte Navigo",
     "La carte d’embarquement",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "-je vous aider, Madame ?",
+   "q": "＿＿＿-je vous aider, Madame ?",
    "o": [
     "Peux",
     "Puis",

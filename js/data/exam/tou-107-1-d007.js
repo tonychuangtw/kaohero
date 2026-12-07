@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "der Einfuhr zollpflichtiger Waren ist eine Zollerklärung erforderlich.",
+   "q": "＿＿＿ der Einfuhr zollpflichtiger Waren ist eine Zollerklärung erforderlich.",
    "o": [
     "Von",
     "Bei",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan gehören noch einige kleinere Inseln.",
+   "q": "＿＿＿ Taiwan gehören noch einige kleinere Inseln.",
    "o": [
     "In",
     "Nach",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "portugiesische Seefahrer vor 400 Jahren die Küste Taiwans erreichten, nannten sie die Insel Formosa.",
+   "q": "＿＿＿ portugiesische Seefahrer vor 400 Jahren die Küste Taiwans erreichten, nannten sie die Insel Formosa.",
    "o": [
     "Wenn",
     "Als",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Urlaub und Sprachkurs miteinander kombinieren möchte, kann auch eine organisierte Sprachreise buchen.",
+   "q": "＿＿＿ Urlaub und Sprachkurs miteinander kombinieren möchte, kann auch eine organisierte Sprachreise buchen.",
    "o": [
     "Wo",
     "Wer",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "deutscher Sicht ist Taiwan an fünfter Stelle der wichtigsten Handelspartner in Asien.",
+   "q": "＿＿＿ deutscher Sicht ist Taiwan an fünfter Stelle der wichtigsten Handelspartner in Asien.",
    "o": [
     "Von",
     "In",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Mittagessens stellt der Reiseleiter einige taiwanische Spezialitäten vor.",
+   "q": "＿＿＿ Mittagessens stellt der Reiseleiter einige taiwanische Spezialitäten vor.",
    "o": [
     "Während dem",
     "Während das",

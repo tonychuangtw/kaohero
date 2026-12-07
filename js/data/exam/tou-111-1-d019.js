@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "A: Otelinizde boş odanız var mı?B:Hangisi olumsuz bir cevaptır?",
+   "q": "A: Otelinizde boş odanız var mı?B: ＿＿＿ Hangisi olumsuz bir cevaptır?",
    "o": [
     "Evet efendim.",
     "Maalesef efendim.",

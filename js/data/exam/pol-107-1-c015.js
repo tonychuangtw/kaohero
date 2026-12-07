@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "manipulation of a vessel is defined as operation which disregards the safety or rights of others or endangers the person or property of others.",
+   "q": "＿＿＿ manipulation of a vessel is defined as operation which disregards the safety or rights of others or endangers the person or property of others.",
    "o": [
     "Careful",
     "Reckless",

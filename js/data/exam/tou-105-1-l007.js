@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "der Ferien werde ich in der Firma meines Onkels arbeiten.",
+   "q": "＿＿＿ der Ferien werde ich in der Firma meines Onkels arbeiten.",
    "o": [
     "Während",
     "Bei",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Ich muss noch schnell ＿＿＿ Bank, ich habe kein Geld mehr. Und dann muss ich meine Schwester Bahnhof abholen. Gehst du mit ＿＿＿ Bahnhof?",
+   "q": "Ich muss noch schnell ＿＿＿ Bank, ich habe kein Geld mehr. Und dann muss ich meine Schwester ＿＿＿ Bahnhof abholen. Gehst du mit ＿＿＿ Bahnhof?",
    "o": [
     "zum, vom, zur",
     "zur, vom, zum",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Welche Antwort passt nicht?A: Vielen Dank! ＿＿＿ B:",
+   "q": "Welche Antwort passt nicht?A: Vielen Dank! ＿＿＿ B: ＿＿＿",
    "o": [
     "Keine Ursache.",
     "Gern geschehen.",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Findet ihr es langweilig,",
+   "q": "Findet ihr es langweilig, ＿＿＿",
    "o": [
     "mit euer Eltern zu essen?",
     "endlich eine Traumfrau finden?",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "geht es in dem Film?",
+   "q": "＿＿＿ geht es in dem Film?",
    "o": [
     "Womit",
     "Wonach",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "„Nesterhocker-Tendenzen“ heißt, dass Kinder",
+   "q": "„Nesterhocker-Tendenzen“ heißt, dass Kinder ＿＿＿",
    "o": [
     "sich gerne vor Vogelnester setzen.",
     "immer später aus dem Elternhaus ausziehen.",
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "Männer leben heute durchschnittlich",
+   "q": "Männer leben heute durchschnittlich ＿＿＿",
    "o": [
     "drei Jahre länger zu Hause als früher.",
     "viel länger bei ihren Eltern als Frauen.",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Männer leben länger in der „Eltern-Pension“ als Frauen, weil",
+   "q": "Männer leben länger in der „Eltern-Pension“ als Frauen, weil ＿＿＿",
    "o": [
     "sie schlechter eine passende Wohnung finden.",
     "sie mehr Freiheit haben als ihre Schwestern.",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Frauen ziehen früher von zu Hause aus als Männer, weil",
+   "q": "Frauen ziehen früher von zu Hause aus als Männer, weil ＿＿＿",
    "o": [
     "die Eltern ihre Töchter stärker kontrollieren.",
     "Frauen nicht so weit zur Arbeit fahren wollen.",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Man zieht auch später aus der „Eltern-Pension“ aus, weil",
+   "q": "Man zieht auch später aus der „Eltern-Pension“ aus, weil ＿＿＿",
    "o": [
     "die eigene Wohnung oft zu teuer ist.",
     "die Eltern dagegen sind.",

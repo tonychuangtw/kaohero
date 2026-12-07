@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['law-105-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Vivian agrees to buy and Kenny agrees to sell a laptop at the price of NT20,000. However, Kenny sells and delivers the laptop to Chris the next day. Vivian may refuse to pay the price because Kenny fails to the contract.",
+   "q": "Vivian agrees to buy and Kenny agrees to sell a laptop at the price of NT20,000. However, Kenny sells and delivers the laptop to Chris the next day. Vivian may refuse to pay the price because Kenny fails to ＿＿＿ the contract.",
    "o": [
     "revoke",
     "make",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['law-105-1-law2b'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "is a formal revision or addition proposed or made to a statute or Constitution.",
+   "q": "＿＿＿ is a formal revision or addition proposed or made to a statute or Constitution.",
    "o": [
     "Article",
     "Decision",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['law-105-1-law2b'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Berry sues Jerry. However, the complaint has been sent to a wrong address by a negligent postman. Jerry does not appear in court and the judge enters a judgment in favor of Berry. Jerry may appeal because of insufficient .",
+   "q": "Berry sues Jerry. However, the complaint has been sent to a wrong address by a negligent postman. Jerry does not appear in court and the judge enters a judgment in favor of Berry. Jerry may appeal because of insufficient ＿＿＿.",
    "o": [
     "service of process",
     "service of delivery",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['law-105-1-law2b'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "defines the conduct that society wishes to deter and to punish.",
+   "q": "＿＿＿ defines the conduct that society wishes to deter and to punish.",
    "o": [
     "Civil Code",
     "Code of Civil Procedure",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['law-105-1-law2b'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "According to Article 538 of the Code of Civil Procedure, where necessary for the purpose of preventing material harm, a party may apply for to maintain a temporary status quo with regard to the legal relation in dispute.",
+   "q": "According to Article 538 of the Code of Civil Procedure, where necessary for the purpose of preventing material harm, a party may apply for ＿＿＿ to maintain a temporary status quo with regard to the legal relation in dispute.",
    "o": [
     "an injunction",
     "a decree",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['law-105-1-law2b'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Abby walks into a restaurant and orders a tuna sandwich and a cup of soda. Edgar, the waiter, writes down the order. At this moment, Abby a contract with the restaurant.",
+   "q": "Abby walks into a restaurant and orders a tuna sandwich and a cup of soda. Edgar, the waiter, writes down the order. At this moment, Abby ＿＿＿ a contract with the restaurant.",
    "o": [
     "takes into",
     "makes up",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['law-105-1-law2b'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Vincent has a 10-minute quarrel with Dan before he goes to work. On Vincent’s way to work, a drunk driver hits him. Vincent sues Dan for his injuries and claims that Dan negligently delays his schedule. Dan may argue that there is no between Vincent’s injuries and Dan’s acts.",
+   "q": "Vincent has a 10-minute quarrel with Dan before he goes to work. On Vincent’s way to work, a drunk driver hits him. Vincent sues Dan for his injuries and claims that Dan negligently delays his schedule. Dan may argue that there is no ＿＿＿ between Vincent’s injuries and Dan’s acts.",
    "o": [
     "causation",
     "casualty",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['law-105-1-law2b'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Under the firm commitment agreement with the issuer, may subscribe to securities before placing them for sale or may reserve certain portion of the securities specified in the agreement for subscription for his own account.",
+   "q": "Under the firm commitment agreement with the issuer, ＿＿＿ may subscribe to securities before placing them for sale or may reserve certain portion of the securities specified in the agreement for subscription for his own account.",
    "o": [
     "Broker",
     "Underwriter",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['law-105-1-law2b'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "A group of people elected by the owners of a business entity, who have decision-making authority, voting authority, and specific responsibilities which in each case is separate and distinct from the authority and responsibilities of owners and managers of the business entity is called the .",
+   "q": "A group of people elected by the owners of a business entity, who have decision-making authority, voting authority, and specific responsibilities which in each case is separate and distinct from the authority and responsibilities of owners and managers of the business entity is called the ＿＿＿.",
    "o": [
     "Board of Shareholders",
     "Board of Directors",

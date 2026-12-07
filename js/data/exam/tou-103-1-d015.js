@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: Hari ini hari Minggu. Besok hari apa ?B:",
+   "q": "A: Hari ini hari Minggu. Besok hari apa ?B: ＿＿＿",
    "o": [
     "Besok hari Senin.",
     "Besok hari Sabtu.",

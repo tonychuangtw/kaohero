@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "n’est parfait.",
+   "q": "＿＿＿ n’est parfait.",
    "o": [
     "Personne",
     "Une personne",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "de Normandie a eu lieu le 6 juin 1944.",
+   "q": "＿＿＿ de Normandie a eu lieu le 6 juin 1944.",
    "o": [
     "Le débarrassement",
     "Le débarquement",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "quelques jours déjà, nous avons reçu la visite du maire qui nous a félicité pour notre travail associatif.",
+   "q": "＿＿＿ quelques jours déjà, nous avons reçu la visite du maire qui nous a félicité pour notre travail associatif.",
    "o": [
     "Depuis",
     "En",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "j’étais épuisée, j’ai essayé toutes les vitamines possibles.",
+   "q": "＿＿＿ j’étais épuisée, j’ai essayé toutes les vitamines possibles.",
    "o": [
     "Grâce à",
     "Comme",

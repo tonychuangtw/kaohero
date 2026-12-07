@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['law-114-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Under Article 185 of R.O.C. Civil Code, liability is where the whole or a distinct part of the damage suffered by the victim is attributable to two or more persons.",
+   "q": "Under Article 185 of R.O.C. Civil Code, liability is ＿＿＿ where the whole or a distinct part of the damage suffered by the victim is attributable to two or more persons.",
    "o": [
     "joint and several",
     "discrete",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['law-114-1-law2b'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Oliver liked to play music extremely loud and it always woke up Mr. and Mrs. Smith at midnight. Oliver was liable to Mr. and Mrs. Smith for .",
+   "q": "Oliver liked to play music extremely loud and it always woke up Mr. and Mrs. Smith at midnight. Oliver was liable to Mr. and Mrs. Smith for ＿＿＿.",
    "o": [
     "trespass",
     "nuisance",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['law-114-1-law2b'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "is liability regardless of fault. The plaintiff does not have to prove either that the defendant was at fault or that the defendant was not at fault.",
+   "q": "＿＿＿ is liability regardless of fault. The plaintiff does not have to prove either that the defendant was at fault or that the defendant was not at fault.",
    "o": [
     "Negligent liability",
     "Intentional liability",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['law-114-1-law2b'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Adam agreed to sell and Rosa agreed to buy Adam’s house located in Europe. Unfortunately, Adam did not know that his house has burnt down two days ago. Under Article 246 of R.O.C. Civil Code, the contract is .",
+   "q": "Adam agreed to sell and Rosa agreed to buy Adam’s house located in Europe. Unfortunately, Adam did not know that his house has burnt down two days ago. Under Article 246 of R.O.C. Civil Code, the contract is ＿＿＿.",
    "o": [
     "void",
     "reversible",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['law-114-1-law2b'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "When a corporate issuer wishes to raise money and to offer the securities only to professional investors, such as insurance companies or pension funds, etc., outside of a public offering, we call this offering as .",
+   "q": "When a corporate issuer wishes to raise money and to offer the securities only to professional investors, such as insurance companies or pension funds, etc., outside of a public offering, we call this offering as ＿＿＿.",
    "o": [
     "gun-jumping",
     "private placement",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['law-114-1-law2b'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "The emergency decree issued by the President shall be presented to the Legislative Yuan for within 10 days of issuance.",
+   "q": "The emergency decree issued by the President shall be presented to the Legislative Yuan for ＿＿＿ within 10 days of issuance.",
    "o": [
     "ratification",
     "response",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['law-114-1-law2b'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "In a civil case, any method of resolving disputes without litigation is called , including arbitration and mediation.",
+   "q": "In a civil case, any method of resolving disputes without litigation is called ＿＿＿, including arbitration and mediation.",
    "o": [
     "non-litigation adjudication",
     "advanced dispute replacement",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['law-114-1-law2b'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "A(An) is an agreement between two parties: a principal and an attorney, which gives the attorney rights to act in the principal’s position. For example, a lawyer needs to have her client sign such the agreement before representing the client to speak in court.",
+   "q": "A(An)＿＿＿ is an agreement between two parties: a principal and an attorney, which gives the attorney rights to act in the principal’s position. For example, a lawyer needs to have her client sign such the agreement before representing the client to speak in court.",
    "o": [
     "agency agreement",
     "power of attorney",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['law-114-1-law2b'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "The level of essentially dictates the lens through which the court will analyze the governmental action. Its highest level means that the court will not defer to the government for its purpose or method at all.",
+   "q": "The level of ＿＿＿ essentially dictates the lens through which the court will analyze the governmental action. Its highest level means that the court will not defer to the government for its purpose or method at all.",
    "o": [
     "security",
     "protection",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['law-114-1-law2b'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "In the process of electing directors at a shareholders’ meeting, is a voting system in which each voter may cast more than one vote for the same candidate, the number of which exercisable in respect of one share shall be the same as the number of directors to be elected, and the total number of votes per share may be consolidated for election of one candidate.",
+   "q": "In the process of electing directors at a shareholders’ meeting, ＿＿＿ is a voting system in which each voter may cast more than one vote for the same candidate, the number of which exercisable in respect of one share shall be the same as the number of directors to be elected, and the total number of votes per share may be consolidated for election of one candidate.",
    "o": [
     "cumulative voting",
     "straight voting",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['law-114-1-law2b'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "A basic rule of contracts holds that whether an offer has been made depends on the reasonableness of the alleged ’s belief that the advertisement or solicitation was intended as an offer.",
+   "q": "A basic rule of contracts holds that whether an offer has been made depends on the ＿＿＿ reasonableness of the alleged ＿＿＿’s belief that the advertisement or solicitation was intended as an offer.",
    "o": [
     "objective, offeror",
     "subjective, offeror",

@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Il Parco Nazionale Gran Paradiso è la meta perfetta per chi vuole fare una vacanza con la natura.",
+   "q": "Il Parco Nazionale Gran Paradiso è la meta perfetta per chi vuole fare una vacanza ＿＿＿ con la natura.",
    "o": [
     "vicino",
     "a due passi",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Cameriere, scusi! Vorrei ordinare un dolce, ma non so quale scegliere. Lei cosa mi?",
+   "q": "Cameriere, scusi! Vorrei ordinare un dolce, ma non so quale scegliere. Lei cosa mi ＿＿＿?",
    "o": [
     "avvisa",
     "gestisce",

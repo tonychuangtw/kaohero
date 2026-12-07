@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "A: Wie ist der Verkehr in Taipeh? B: Taipeh verfügt über ein schnelles und sauberes U-Bahnsystem, MRT.",
+   "q": "A: Wie ist der Verkehr in Taipeh? B: Taipeh verfügt über ein schnelles und sauberes U-Bahnsystem, ＿＿＿ MRT.",
    "o": [
     "genannt",
     "nennt",

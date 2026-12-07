@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "The police officer must have hard evidence at hand to believe that the arrestee has a crime.",
+   "q": "The police officer must have hard evidence at hand to believe that the arrestee has ＿＿＿ a crime.",
    "o": [
     "conducted",
     "committed",

@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A:B: Baik, saya akan membayar denda. Berapa yang harus dibayarkan per kilogram? Kalimat yang tepat untuk jawaban pertanyaan di atas adalah:",
+   "q": "A: ＿＿＿ B: Baik, saya akan membayar denda. Berapa yang harus dibayarkan per kilogram? Kalimat yang tepat untuk jawaban pertanyaan di atas adalah:",
    "o": [
     "Maaf, berat bawaan Anda melebihi batas bobot yang diperbolehkan.",
     "Taruh tas koper Anda di ban berjalan.",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan selalu dikemas dengan trip menjelajahi kebun buah dan bunga, wisata petik buah, sajian hidangan organik hingga menginap di tengah kebun.",
+   "q": "＿＿＿ Taiwan selalu dikemas dengan trip menjelajahi kebun buah dan bunga, wisata petik buah, sajian hidangan organik hingga menginap di tengah kebun.",
    "o": [
     "Agrowisata",
     "Wisata bahari",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "di Taipei sangat praktis dan nyaman. Selain MRT Taipei yang memiliki 5 jalur utama dan2 jalur tambahan, juga terdapat bus kota, bus pariwisata dan bus bertingkat yang melewati beberapa lokasi penting di Taipei seperti universitas, museum nasional dan beberapa objek wisata alam.",
+   "q": "＿＿＿ di Taipei sangat praktis dan nyaman. Selain MRT Taipei yang memiliki 5 jalur utama dan2 jalur tambahan, juga terdapat bus kota, bus pariwisata dan bus bertingkat yang melewati beberapa lokasi penting di Taipei seperti universitas, museum nasional dan beberapa objek wisata alam.",
    "o": [
     "Akomodasi",
     "Transportasi",

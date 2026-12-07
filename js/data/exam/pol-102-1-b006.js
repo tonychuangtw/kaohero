@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Chinese tourists are not allowed to visit Taiwan proper when they visit outlying island on single-day travel, the police said.",
+   "q": "Chinese tourists are not allowed to visit Taiwan proper when they visit outlying island on single-day travel ＿＿＿, the police said.",
    "o": [
     "agencies",
     "initiatives",

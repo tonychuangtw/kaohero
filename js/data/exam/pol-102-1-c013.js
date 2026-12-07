@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c013'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "can travel several miles from their source, striking with little or no warning at avalanche speeds, growing in size as they pick up trees and boulders, and be caused by land mismanagement, particularly in mountain, and canyon regions.",
+   "q": "＿＿＿ can travel several miles from their source, striking with little or no warning at avalanche speeds, growing in size as they pick up trees and boulders, and be caused by land mismanagement, particularly in mountain, and canyon regions.",
    "o": [
     "Drought",
     "Flood",

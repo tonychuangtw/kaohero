@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "and you will overcome these difficulties.",
+   "q": "＿＿＿ and you will overcome these difficulties.",
    "o": [
     "Persecute",
     "Predominate",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "allowing people to buy single shoes, once a season the single shoes bank gives unwanted single shoes to members for free.",
+   "q": "＿＿＿ allowing people to buy single shoes, once a season the single shoes bank gives unwanted single shoes to members for free.",
    "o": [
     "Before",
     "On the contrary",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "A: Excuse me, sir. We are going to leave early tomorrow morning for our flight schedule. Shall we have an early breakfast arrangement for my group? B:",
+   "q": "A: Excuse me, sir. We are going to leave early tomorrow morning for our flight schedule. Shall we have an early breakfast arrangement for my group? B: ＿＿＿",
    "o": [
     "Sure. The breakfast is not available in the morning.",
     "What time do you want to have breakfast?",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A: I see your company has invested in some new machinery. B:",
+   "q": "A: I see your company has invested in some new machinery. B: ＿＿＿",
    "o": [
     "Yes, they are cutting down on new machines.",
     "Yes, and it’s already up and running.",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A: How many countries are you going to visit when you go on vacation to Asia? B:",
+   "q": "A: How many countries are you going to visit when you go on vacation to Asia? B: ＿＿＿",
    "o": [
     "Korea is the country I love best.",
     "Unfortunately I don’t have much time left.",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A: My husband and I are leaving for Paris. We are taking a second honey moon. B:",
+   "q": "A: My husband and I are leaving for Paris. We are taking a second honey moon. B: ＿＿＿",
    "o": [
     "Oh, nice! Business or pleasure?",
     "How romantic. Paris is a beautiful city.",

@@ -556,7 +556,7 @@ window.APP_EXAM_PAPERS['jud-103-1-judc002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Waiter: Sir, are you ready to order now? John:Waiter: I will come back later.",
+   "q": "Waiter: Sir, are you ready to order now? John: ＿＿＿ Waiter: I will come back later.",
    "o": [
     "I’m always ready for food.",
     "Not yet.",
@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-103-1-judc002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Mary: Would you mind opening the window? John:Mary: Thank you.",
+   "q": "Mary: Would you mind opening the window? John: ＿＿＿ Mary: Thank you.",
    "o": [
     "Yes, I don’t mind.",
     "No, not at all.",

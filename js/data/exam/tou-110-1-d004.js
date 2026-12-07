@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "the pandemic situation, getting out of the city and social distancing up in the hills has never been a better idea in Taiwan.",
+   "q": "＿＿＿ the pandemic situation, getting out of the city and social distancing up in the hills has never been a better idea in Taiwan.",
    "o": [
     "Giving",
     "Given",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Flight attendant: Do you want a can, Sir? Passenger:",
+   "q": "Flight attendant: Do you want a can, Sir? Passenger: ＿＿＿",
    "o": [
     "Where is seat 30E?",
     "One extra blanket, please.",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "can his car accelerate?",
+   "q": "＿＿＿ can his car accelerate?",
    "o": [
     "How far",
     "How long",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: What is the baggage allowance? Officer:",
+   "q": "Passenger: What is the baggage allowance? Officer: ＿＿＿",
    "o": [
     "It is 20 kg for the economy class.",
     "It is NTD 1,000.",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "In response to the current virus pandemic, the Tourism Bureau is providing financial aid to city and county governments to encourage hotels to participate in the “Epidemic Prevention Hotels” program.",
+   "q": "In response to the current virus pandemic, the Tourism Bureau is providing financial aid to city and county governments to encourage hotels to participate in the “Epidemic Prevention ＿＿＿ Hotels” program.",
    "o": [
     "Customs",
     "Emigration",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "is a tea-based drink with chewy tapioca balls.",
+   "q": "＿＿＿ is a tea-based drink with chewy tapioca balls.",
    "o": [
     "Bubble tea",
     "Herbal tea",

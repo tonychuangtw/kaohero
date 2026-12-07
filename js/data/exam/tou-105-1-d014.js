@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "tham quan bảo tàng Cố Cung chúng ta sẽ đi dạo chợ đêm Sĩ Lâm.",
+   "q": "＿＿＿ tham quan bảo tàng Cố Cung chúng ta sẽ đi dạo chợ đêm Sĩ Lâm.",
    "o": [
     "Sau",
     "Sau khi",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Theo quan niệm “Tam nhân đồng hành tất tổn nhất nhân.”, cho nên người Việt hay kiêng chụp ảnh người.",
+   "q": "Theo quan niệm “Tam nhân đồng hành tất tổn nhất nhân.”, cho nên người Việt hay kiêng chụp ảnh ＿＿＿ người.",
    "o": [
     "ba",
     "bốn",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d014'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "ngược gió ＿＿＿ cánh diều bay lên.",
+   "q": "＿＿＿ ngược gió ＿＿＿ cánh diều bay lên.",
    "o": [
     "Hễ/thì",
     "Nhờ/mà",

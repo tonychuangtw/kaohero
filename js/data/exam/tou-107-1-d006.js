@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "est de plus en plus préoccupante. Alors, quand je sors, je porte toujours un masque pour me protéger.",
+   "q": "＿＿＿ est de plus en plus préoccupante. Alors, quand je sors, je porte toujours un masque pour me protéger.",
    "o": [
     "L’alcoolisme",
     "La hausse des impôts",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "vent, sa perruque a été décoiffée et cela l’a énormément embarrassée.",
+   "q": "＿＿＿ vent, sa perruque a été décoiffée et cela l’a énormément embarrassée.",
    "o": [
     "À cause du",
     "Grâce au",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "quelle couleur est ce sac à dos ?",
+   "q": "＿＿＿ quelle couleur est ce sac à dos ?",
    "o": [
     "De",
     "Par",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "est la deuxième plus grande tour du monde.",
+   "q": "＿＿＿ est la deuxième plus grande tour du monde.",
    "o": [
     "Le Mémorial de Tchang Kaï-chek",
     "Alishan",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "! Il est neuf heures, tu vas être en retard.",
+   "q": "＿＿＿! Il est neuf heures, tu vas être en retard.",
    "o": [
     "Assieds-toi",
     "Dépêche-toi",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "les mains avant les repas est important.",
+   "q": "＿＿＿ les mains avant les repas est important.",
    "o": [
     "Laver",
     "Se laver",

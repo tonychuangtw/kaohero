@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "these employees can get their pay raised, they will still go on strikes.",
+   "q": "＿＿＿ these employees can get their pay raised, they will still go on strikes.",
    "o": [
     "Whereas",
     "As if",

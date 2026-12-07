@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['loc-113-1-a002'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "To graduate, every student needs to take this course because it is .",
+   "q": "To graduate, every student needs to take this course because it is ＿＿＿.",
    "o": [
     "compulsory",
     "complimentary",

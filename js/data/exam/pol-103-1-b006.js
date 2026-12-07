@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "The person who took Neil’s daughter and demanded that he pay $8,000,000 for her safe return was caught and of kidnapping.",
+   "q": "The person who took Neil’s daughter and demanded that he pay $8,000,000 for her safe return was caught and ＿＿＿ of kidnapping.",
    "o": [
     "guaranteed",
     "convicted",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "occurs when an office-holder or other governmental employee acts in an official capacity for personal gain.",
+   "q": "＿＿＿ occurs when an office-holder or other governmental employee acts in an official capacity for personal gain.",
    "o": [
     "Government corruption",
     "Labor trafficking",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "An investigation relies on the collection of evidence; both direct and circumstantial, along with the interview and of individuals involved in the case. These individuals may be victims, witnesses, or suspects in the incident under investigation.",
+   "q": "An investigation relies on the collection of evidence; both direct and circumstantial, along with the interview and ＿＿＿ of individuals involved in the case. These individuals may be victims, witnesses, or suspects in the incident under investigation.",
    "o": [
     "investment",
     "interference",

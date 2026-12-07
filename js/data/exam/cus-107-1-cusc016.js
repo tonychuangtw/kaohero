@@ -110,7 +110,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusc016'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "buy concert tickets, we waited in line for two hours.",
+   "q": "＿＿＿ buy concert tickets, we waited in line for two hours.",
    "o": [
     "In order to",
     "In addition to",
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusc016'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Vicky: Why is Jack laughing so loud? Oliver: Oh, nothing.",
+   "q": "Vicky: Why is Jack laughing so loud? ＿＿＿ Oliver: Oh, nothing.",
    "o": [
     "Is it so sad?",
     "Who cares?",

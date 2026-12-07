@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['law-107-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "In recent decades, in the U.S., cases involving many people injured by the same conduct, known as , have become more important than before.",
+   "q": "In recent decades, in the U.S., cases involving many people injured by the same conduct, known as ＿＿＿, have become more important than before.",
    "o": [
     "mass torts",
     "mass asset",
@@ -818,7 +818,7 @@ window.APP_EXAM_PAPERS['law-107-1-law2b'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Pursuant to Article 188 of R.O.C. Civil Code, Paragraph one, an employer shall be jointly and severally liable for any injury which the employee has wrongfully caused to the rights of another in the performance of his duties. In other words, an employer is liable for the negligent acts by his employees.",
+   "q": "Pursuant to Article 188 of R.O.C. Civil Code, Paragraph one, an employer shall be jointly and severally liable for any injury which the employee has wrongfully caused to the rights of another in the performance of his duties. In other words, an employer is ＿＿＿ liable for the negligent acts by his employees.",
    "o": [
     "variously",
     "venomously",
@@ -832,7 +832,7 @@ window.APP_EXAM_PAPERS['law-107-1-law2b'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Under R.O.C. Civil Code, if an offeree responds to an offer by making a –in effect, proposes terms other than those contained in the original offer—the law treats that response as the legal equivalent of a rejection.",
+   "q": "Under R.O.C. Civil Code, if an offeree responds to an offer by making a ＿＿＿–in effect, proposes terms other than those contained in the original offer—the law treats that response as the legal equivalent of a rejection.",
    "o": [
     "rejection",
     "acceptance",
@@ -860,7 +860,7 @@ window.APP_EXAM_PAPERS['law-107-1-law2b'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Generally, a contract operates to confer rights and impose duties only on the parties to the contract and no other parties. This contractual relationship is summed up in the term .",
+   "q": "Generally, a contract operates to confer rights and impose duties only on the parties to the contract and no other parties. This contractual relationship is summed up in the term ＿＿＿.",
    "o": [
     "novation",
     "privity of contract",
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['law-107-1-law2b'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "The right to have the assistance of counsel for his or her defense is mainly based upon the theory of .",
+   "q": "The right to have the assistance of counsel for his or her defense is mainly based upon the theory of ＿＿＿.",
    "o": [
     "equality of arms",
     "freedom of speech",
@@ -916,7 +916,7 @@ window.APP_EXAM_PAPERS['law-107-1-law2b'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "The warning of the must be accompanied by the explanation that anything said can and will be used against the individual in court. This warning is needed in order to make him aware not only of the privilege, but also of the consequences of forgoing it.",
+   "q": "The warning of the ＿＿＿ must be accompanied by the explanation that anything said can and will be used against the individual in court. This warning is needed in order to make him aware not only of the privilege, but also of the consequences of forgoing it.",
    "o": [
     "right to have counsel present",
     "right to object",
@@ -930,7 +930,7 @@ window.APP_EXAM_PAPERS['law-107-1-law2b'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "State statutes designed to regulate materials must be carefully limited. A state offense must be limited to works which, taken as a whole, appeal to the prurient interest in sex, which portray sexual conduct in a patently offensive way, and which, taken as a whole, do not have serious literary, artistic, political, or scientific value.",
+   "q": "State statutes designed to regulate ＿＿＿ materials must be carefully limited. A state offense must be limited to works which, taken as a whole, appeal to the prurient interest in sex, which portray sexual conduct in a patently offensive way, and which, taken as a whole, do not have serious literary, artistic, political, or scientific value.",
    "o": [
     "heretical",
     "obscene",
@@ -944,7 +944,7 @@ window.APP_EXAM_PAPERS['law-107-1-law2b'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "The Supreme Court has repeatedly confirmed that denying a generally available benefit solely on account of religious identity imposes a penalty on the that can be justified only by a state interest of the highest order.",
+   "q": "The Supreme Court has repeatedly confirmed that denying a generally available benefit solely on account of religious identity imposes a penalty on the ＿＿＿ that can be justified only by a state interest of the highest order.",
    "o": [
     "free exercise of religion",
     "freedom of expression",
@@ -958,7 +958,7 @@ window.APP_EXAM_PAPERS['law-107-1-law2b'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "When I worked in the Department of Justice in the Office of the , it was my job to argue cases for the United States before the Supreme Court.",
+   "q": "When I worked in the Department of Justice in the Office of the ＿＿＿, it was my job to argue cases for the United States before the Supreme Court.",
    "o": [
     "Attorney General",
     "Inspector General",
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['law-107-1-law2b'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "To ensure all parties involved in civil proceedings are fairly and timely informed, a set of rules is created to determine how to properly deliver and exchange court papers and documents to and among the parties. Such rules are rules of .",
+   "q": "To ensure all parties involved in civil proceedings are fairly and timely informed, a set of rules is created to determine how to properly deliver and exchange court papers and documents to and among the parties. Such rules are rules of ＿＿＿.",
    "o": [
     "circulation",
     "communication",

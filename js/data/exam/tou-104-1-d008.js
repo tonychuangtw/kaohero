@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "A: Nos vamos de excursión a Barcelona. B:",
+   "q": "A: Nos vamos de excursión a Barcelona. B: ＿＿＿",
    "o": [
     "¡Que te divertes!",
     "¡Que os divirtáis!",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "con la espalda recta y apoya bien los pies en el suelo. Si mantienes esa postura y haces algo de ejercicio, verás como mejoras.",
+   "q": "＿＿＿ con la espalda recta y apoya bien los pies en el suelo. Si mantienes esa postura y haces algo de ejercicio, verás como mejoras.",
    "o": [
     "Siéntese",
     "Sientas",

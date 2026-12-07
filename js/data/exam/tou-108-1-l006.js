@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "A : Il paraît que des pickpockets agissent dans la station ?B:",
+   "q": "A : Il paraît que des pickpockets agissent dans la station ?B: ＿＿＿",
    "o": [
     "Il faut aider des gens dans les lieux publics.",
     "Ils agissent pour ton bien.",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "A : S’il vous plaît, passez-moi Monsieur Bernard. B:",
+   "q": "A : S’il vous plaît, passez-moi Monsieur Bernard. B: ＿＿＿",
    "o": [
     "N’ayez pas peur, s’il vous plaît.",
     "Ne partez pas, s’il vous plaît.",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "A : Ça fait longtemps que je ne vous ai pas vu. Quel plaisir de vous rencontrer ici !B:",
+   "q": "A : Ça fait longtemps que je ne vous ai pas vu. Quel plaisir de vous rencontrer ici !B: ＿＿＿",
    "o": [
     "Moi aussi. Que je suis heureux de vous voir après une si longue absence !",
     "Oui, le monde est petit.",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "A : Permettez-moi de vous présenter Monsieur Dupont, journaliste de Figaro. B:",
+   "q": "A : Permettez-moi de vous présenter Monsieur Dupont, journaliste de Figaro. B: ＿＿＿",
    "o": [
     "Je le connais à peine.",
     "Enchanté. Ravi de faire votre connaissance.",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "A : Julie, tu es Parisienne. Tu es pour ou contre le Vélib’ (vélos en libre-service à Paris) ?B:",
+   "q": "A : Julie, tu es Parisienne. Tu es pour ou contre le Vélib’ (vélos en libre-service à Paris) ?B: ＿＿＿",
    "o": [
     "Pour, parce que c’est la pagaille partout.",
     "Pour, parce que j’aime être servie à Paris.",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "A : Bonjour, Madame. Qu’est-ce que vous voulez prendre pour le déjeuner ? Duporc ou du bœuf ?B:",
+   "q": "A : Bonjour, Madame. Qu’est-ce que vous voulez prendre pour le déjeuner ? Duporc ou du bœuf ?B: ＿＿＿",
    "o": [
     "Je veux une valise en porc.",
     "Il est fort comme un bœuf.",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "est une boisson devenue synonyme de fête ou de célébration.",
+   "q": "＿＿＿ est une boisson devenue synonyme de fête ou de célébration.",
    "o": [
     "Le cognac",
     "Le porto",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "tu as besoin, c’est un bon lit pour soulager ton dos.",
+   "q": "＿＿＿ tu as besoin, c’est un bon lit pour soulager ton dos.",
    "o": [
     "Ce dont",
     "Ce que",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "La distance de politesse que l’on s’impose plus ou moins consciemment lorsque l’on discute avec une personne de façon cordiale :",
+   "q": "La distance de politesse que l’on s’impose plus ou moins consciemment lorsque l’on discute avec une personne de façon cordiale : ＿＿＿",
    "o": [
     "on peut la toucher souvent.",
     "on peut se coller à elle.",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A : Bonjour Monsieur, un homme m’a injurié et frappé du poing quand j’ai essayé d’ouvrir la porte d’un restarant, qu’est-ce que je dois faire ?B:",
+   "q": "A : Bonjour Monsieur, un homme m’a injurié et frappé du poing quand j’ai essayé d’ouvrir la porte d’un restarant, qu’est-ce que je dois faire ?B: ＿＿＿",
    "o": [
     "Payez une amende.",
     "Demandez un renseignement.",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "La SNCF expose ici",
+   "q": "La SNCF expose ici ＿＿＿",
    "o": [
     "les raisons des problèmes.",
     "la vitesse des trains.",

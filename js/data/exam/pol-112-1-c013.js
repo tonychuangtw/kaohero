@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "is the process of creating an opening in a roof to allow heat and smoke to escape from a burning building.",
+   "q": "＿＿＿ is the process of creating an opening in a roof to allow heat and smoke to escape from a burning building.",
    "o": [
     "Ventilation",
     "Investigation",

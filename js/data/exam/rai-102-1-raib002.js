@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raib002'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "in English is a key to effective communication in the global market.",
+   "q": "＿＿＿ in English is a key to effective communication in the global market.",
    "o": [
     "Pride",
     "Fluency",

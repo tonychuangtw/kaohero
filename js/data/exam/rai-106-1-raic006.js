@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raic006'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "reading cannot be overemphasized if you want to improve your English.",
+   "q": "＿＿＿ reading cannot be overemphasized if you want to improve your English.",
    "o": [
     "Dependent",
     "Extensive",
@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raic006'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "the project gives us an opportunity to design the best possible framework, it is also a hugely complex undertaking.",
+   "q": "＿＿＿ the project gives us an opportunity to design the best possible framework, it is also a hugely complex undertaking.",
    "o": [
     "Because",
     "As if",

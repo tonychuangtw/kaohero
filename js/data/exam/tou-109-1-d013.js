@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "che sul vetro smerigliato era inciso “Trattoria del poeta” siamo entrati.",
+   "q": "＿＿＿ che sul vetro smerigliato era inciso “Trattoria del poeta” siamo entrati.",
    "o": [
     "Avendo visto",
     "Pur avendo visto",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Nella valigia, prima di partire, ho portato una forchetta ed un cucchiaio con pieghevole, perché purtroppo non sono capace di usare i bastoncini.",
+   "q": "Nella valigia, prima di partire, ho portato una forchetta ed un cucchiaio con ＿＿＿ pieghevole, perché purtroppo non sono capace di usare i bastoncini.",
    "o": [
     "il manico",
     "il maniaco",
@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "l’occasione speciale di soggiornare nel nostro hotel per il periodo del capodanno cinese. Riceverete uno speciale buono per una cena tradizionale in uno dei migliori ristoranti di Taipei.",
+   "q": "＿＿＿ l’occasione speciale di soggiornare nel nostro hotel per il periodo del capodanno cinese. Riceverete uno speciale buono per una cena tradizionale in uno dei migliori ristoranti di Taipei.",
    "o": [
     "Avete",
     "Cogliete",
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "In base al brano, nel film il tifone",
+   "q": "In base al brano, nel film il tifone ＿＿＿",
    "o": [
     "è già andato via.",
     "è su Taipei.",
@@ -1033,7 +1033,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "In base al brano, alla fine Kuo",
+   "q": "In base al brano, alla fine Kuo ＿＿＿",
    "o": [
     "non farà più il ristoratore.",
     "lascerà la moglie.",
@@ -1048,7 +1048,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "Il film è ambientato",
+   "q": "Il film è ambientato ＿＿＿",
    "o": [
     "nella città di Taipei e vicino a Taipei.",
     "solamente nel ristorante di Kuo.",
@@ -1078,7 +1078,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Scegli la risposta giusta. A touch of zen inizialmente",
+   "q": "Scegli la risposta giusta. A touch of zen inizialmente ＿＿＿",
    "o": [
     "non era stato apprezzato dal pubblico orientale.",
     "aveva avuto successo solo in Cina.",
@@ -1093,7 +1093,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "A touch of zen fu iniziato",
+   "q": "A touch of zen fu iniziato ＿＿＿",
    "o": [
     "nel 2015.",
     "nel 1975.",
@@ -1108,7 +1108,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Scegli l’affermazione giusta. L’espressione wuxia pian",
+   "q": "Scegli l’affermazione giusta. L’espressione wuxia pian ＿＿＿",
    "o": [
     "non è conosciuta in occidente nemmeno dagli appassionati di cinema.",
     "non ha una traduzione precisa in italiano.",
@@ -1123,7 +1123,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Scegli l’affermazione giusta. Ku",
+   "q": "Scegli l’affermazione giusta. Ku ＿＿＿",
    "o": [
     "è un uomo forte che protegge una donna debole.",
     "vuole vendicare il padre.",

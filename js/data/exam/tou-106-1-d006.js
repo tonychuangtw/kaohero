@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d006'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "il y avait une grève des transports en commun, j’ai pris mon vélo pour aller au bureau.",
+   "q": "＿＿＿ il y avait une grève des transports en commun, j’ai pris mon vélo pour aller au bureau.",
    "o": [
     "Car",
     "Comment",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d006'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Elle me fait les gros yeux. Cela signifie :",
+   "q": "Elle me fait les gros yeux. Cela signifie : ＿＿＿",
    "o": [
     "Elle m’invite.",
     "Elle me manque.",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d006'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "est-ce que vous parlez ? - Nous parlons des vacances de Noël.",
+   "q": "＿＿＿ est-ce que vous parlez ? - Nous parlons des vacances de Noël.",
    "o": [
     "De qui",
     "Qu’",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "! Qu’est-ce qui ne va pas ?",
+   "q": "＿＿＿! Qu’est-ce qui ne va pas ?",
    "o": [
     "Tu as l’air triste",
     "Tu as l’air content",

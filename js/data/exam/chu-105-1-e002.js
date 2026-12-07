@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The weather forecast says it is going to clear soon.",
+   "q": "The weather forecast says it is going to clear ＿＿＿ soon.",
    "o": [
     "up",
     "out",

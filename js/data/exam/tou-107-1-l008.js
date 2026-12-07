@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "sus datos personales en esta ficha, por favor, señora.",
+   "q": "＿＿＿ sus datos personales en esta ficha, por favor, señora.",
    "o": [
     "Pon",
     "Ponga",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "jueves vamos a visitar el Valle de los Caídos, que está en la Comunidad de Madrid.",
+   "q": "＿＿＿ jueves vamos a visitar el Valle de los Caídos, que está en la Comunidad de Madrid.",
    "o": [
     "En",
     "Esta",

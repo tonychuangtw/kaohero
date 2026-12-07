@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "the previous email message. It was sent to you by mistake.",
+   "q": "＿＿＿ the previous email message. It was sent to you by mistake.",
    "o": [
     "Ignore",
     "Admire",
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Police: Please put your carry-on bag on the conveyor belt. Mr. Jackson: Do I also need to put my personal electronic devices into the bin? Police: Yes, please do.",
+   "q": "Police: Please put your carry-on bag on the conveyor belt. Mr. Jackson: Do I also need to put my personal electronic devices into the bin? Police: Yes, please do. ＿＿＿",
    "o": [
     "Put your luggage on the scale. And give me your passport and ticket.",
     "What is the purpose of your visit? Do you have anything to declare?",
@@ -738,7 +738,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "has been a rampant crime occurring transnationally. Many young women in distress from East Europe have been taken abroad to more affluent countries in West Europe and forced into prostitution.",
+   "q": "＿＿＿ has been a rampant crime occurring transnationally. Many young women in distress from East Europe have been taken abroad to more affluent countries in West Europe and forced into prostitution.",
    "o": [
     "Human trafficking",
     "Smuggling",
@@ -850,7 +850,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Mr. Thompson:I feel I have been overcharged when I purchased an online game. What can I do to get my money back?Police:",
+   "q": "Mr. Thompson:I feel I have been overcharged when I purchased an online game. What can I do to get my money back?Police: ＿＿＿",
    "o": [
     "You should think before you post any message online. Everything you do through the Internet is irretrievable.",
     "I will contact our Netsafe unit to help deal with this case about the Internet scam. Tell me exactly what happened.",

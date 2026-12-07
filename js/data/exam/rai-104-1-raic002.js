@@ -504,7 +504,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "the fire, call 119 immediately.",
+   "q": "＿＿＿ the fire, call 119 immediately.",
    "o": [
     "In place of",
     "In need of",

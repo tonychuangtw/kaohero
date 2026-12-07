@@ -586,7 +586,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "David: I’m planning to go camping next weekend with my friends. Would you like to come with us? Doris:David: Are you sure you don’t want to go? It should be a lot of fun.",
+   "q": "David: I’m planning to go camping next weekend with my friends. Would you like to come with us? Doris: ＿＿＿ David: Are you sure you don’t want to go? It should be a lot of fun.",
    "o": [
     "Oh, I’d like to, but I already have other plans.",
     "Where will you go?",
@@ -600,7 +600,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Waiter: Are you ready to order? Tommy: Yes. Can I have the steak, please? Waiter:Tommy: Medium.",
+   "q": "Waiter: Are you ready to order? Tommy: Yes. Can I have the steak, please? Waiter: ＿＿＿ Tommy: Medium.",
    "o": [
     "How would you like it cooked?",
     "Which part would you like?",

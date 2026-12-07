@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b029'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "can result from a diet that is rich in fat and sugar.",
+   "q": "＿＿＿ can result from a diet that is rich in fat and sugar.",
    "o": [
     "Prestige",
     "Obesity",

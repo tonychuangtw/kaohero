@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Podemos encender la luz? Es que no se ve casi nada. ＿＿＿ B:",
+   "q": "A: ¿Podemos encender la luz? Es que no se ve casi nada. ＿＿＿ B: ＿＿＿",
    "o": [
     "Sí, sí, tírala.",
     "Sí, claro, súbela.",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "la carta de invitación, no os dejarán entrar en el teatro.",
+   "q": "＿＿＿ la carta de invitación, no os dejarán entrar en el teatro.",
    "o": [
     "A",
     "En",

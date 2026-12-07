@@ -45,7 +45,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb017'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "you rather go to the movie with us or stay at home tonight?",
+   "q": "＿＿＿ you rather go to the movie with us or stay at home tonight?",
    "o": [
     "Could",
     "Would",

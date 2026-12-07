@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "On ne voit jamais Gérard : il est toujours en train de lire et d’étudier. C’est un de bibliothèque.",
+   "q": "On ne voit jamais Gérard : il est toujours en train de lire et d’étudier. C’est un ＿＿＿ de bibliothèque.",
    "o": [
     "chat",
     "chien",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "est le premier plat d’un repas.",
+   "q": "＿＿＿ est le premier plat d’un repas.",
    "o": [
     "L’apéritif",
     "Le dessert",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "le chanteur était malade, il a dû annuler son concert.",
+   "q": "＿＿＿ le chanteur était malade, il a dû annuler son concert.",
    "o": [
     "Ainsi",
     "Alors que",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "L’histoire de Jeanne d’Arc s’insère dans un long conflit appelé la Guerre de Cent Ans. son nom, cette guerre entre la France et l’Angleterre dure 138 ans (1337-1475).",
+   "q": "L’histoire de Jeanne d’Arc s’insère dans un long conflit appelé la Guerre de Cent Ans. ＿＿＿ son nom, cette guerre entre la France et l’Angleterre dure 138 ans (1337-1475).",
    "o": [
     "A cause de",
     "Faute de",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "la politique centralisatrice de la France et de l’enseignement laïc, cette langue n’a pas pu se développer : à certaines périodes de l’histoire, il était même interdit de parler breton !",
+   "q": "＿＿＿ la politique centralisatrice de la France et de l’enseignement laïc, cette langue n’a pas pu se développer : à certaines périodes de l’histoire, il était même interdit de parler breton !",
    "o": [
     "A cause de",
     "Grâce à",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "est l’image des Français dans votre pays ?",
+   "q": "＿＿＿ est l’image des Français dans votre pays ?",
    "o": [
     "Quel",
     "Quelle",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "« Partir, c’est mourir un peu. » =",
+   "q": "« Partir, c’est mourir un peu. » =＿＿＿",
    "o": [
     "Voyager est dangereux.",
     "Voyager est indispensable.",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A : Avez-vous l’heure, s’il vous plaît ?B:",
+   "q": "A : Avez-vous l’heure, s’il vous plaît ?B: ＿＿＿",
    "o": [
     "Désolé, je ne suis pas libre.",
     "Il est dix heures.",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "A : Y a-t-il des serviettes propres dans la salle de bains ?B:",
+   "q": "A : Y a-t-il des serviettes propres dans la salle de bains ?B: ＿＿＿",
    "o": [
     "Non, il n’y a pas.",
     "Non, il n’y a en pas.",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A : Avez-vous encore de l’argent liquide sur vous ?B:",
+   "q": "A : Avez-vous encore de l’argent liquide sur vous ?B: ＿＿＿",
    "o": [
     "Oui, j’ai encore un peu.",
     "Oui, j’en ai encore un peu.",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "votre masque dans l’autocar.",
+   "q": "＿＿＿ votre masque dans l’autocar.",
    "o": [
     "Merci de n’enlever pas",
     "Merci de ne pas enlever",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "« Malgré les restrictions, les Français ont toujours fêté le réveillon » signifie « ».",
+   "q": "« Malgré les restrictions, les Français ont toujours fêté le réveillon » signifie «＿＿＿».",
    "o": [
     "sans aucune restriction, les Français ont toujours fêté le réveillon",
     "sans aucune contrainte imposée, les Français ont toujours fêté le réveillon",

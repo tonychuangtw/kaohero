@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "I visit my parents, I spend many hours with them talking about the old times.",
+   "q": "＿＿＿ I visit my parents, I spend many hours with them talking about the old times.",
    "o": [
     "Whoever",
     "Whatever",
@@ -292,7 +292,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "that Grandma was hospitalized, I would have visited her last night with my brothers.",
+   "q": "＿＿＿ that Grandma was hospitalized, I would have visited her last night with my brothers.",
    "o": [
     "Had I known",
     "I have known",

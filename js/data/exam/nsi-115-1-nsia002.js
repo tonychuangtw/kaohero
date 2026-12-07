@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['nsi-115-1-nsia002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, the reference to “pig butchering” scams suggests that such scams",
+   "q": "According to the passage, the reference to “pig butchering” scams suggests that such scams ＿＿＿",
    "o": [
     "depend on rapid financial transactions.",
     "involve long-term emotional manipulation.",

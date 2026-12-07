@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "are usually good at speeches to stir up the emotions of crowds to achieve selfish ends.",
+   "q": "＿＿＿ are usually good at speeches to stir up the emotions of crowds to achieve selfish ends.",
    "o": [
     "Detectives",
     "Monoglots",

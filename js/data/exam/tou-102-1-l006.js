@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "est un des Châteaux de la Loire. Il est connu par son jardin potager. L'ensemble des jardins comprend un labyrinthe planté de charmilles.",
+   "q": "＿＿＿ est un des Châteaux de la Loire. Il est connu par son jardin potager. L'ensemble des jardins comprend un labyrinthe planté de charmilles.",
    "o": [
     "Le château d’Amboise",
     "Le château de Cheverny",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "vous êtes venu?",
+   "q": "＿＿＿ vous êtes venu?",
    "o": [
     "A quelle ville",
     "De quel marque",
@@ -805,7 +805,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "votre chapeau avant de sortir. Il fait si froid dehors.",
+   "q": "＿＿＿ votre chapeau avant de sortir. Il fait si froid dehors.",
    "o": [
     "Otez",
     "Partez",
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "ce que vous voulez, moi, ça m’est égal.",
+   "q": "＿＿＿ ce que vous voulez, moi, ça m’est égal.",
    "o": [
     "Choisissiez",
     "Choisirez",

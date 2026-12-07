@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Passager : S’il vous plaît mademoiselle, Hôtesse : Il se trouve à l’avant de l’avion.",
+   "q": "Passager : S’il vous plaît mademoiselle, ＿＿＿ Hôtesse : Il se trouve à l’avant de l’avion.",
    "o": [
     "je ne trouve pas mon siège.",
     "pourriez-vous me donner une boisson non alcoolisée ?",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "A : Hôtel IBIS, bonjour. B : Bonjour mademoiselle. A : Vous pouvez me donner les dates qui vous intéressent, s’il vous plaît ?B : Oui, bien sûr. Du 15 au 17 juillet.",
+   "q": "A : Hôtel IBIS, bonjour. B : Bonjour mademoiselle. ＿＿＿ A : Vous pouvez me donner les dates qui vous intéressent, s’il vous plaît ?B : Oui, bien sûr. Du 15 au 17 juillet.",
    "o": [
     "Que puis-je faire pour vous ?",
     "Je voudrais réserver une chambres pour 2 nuits.",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Passant A : Excusez-moi Monsieur. Passant B : Allez tout droit, puis tournez à droite au premier feu rouge.",
+   "q": "Passant A : Excusez-moi Monsieur. ＿＿＿ Passant B : Allez tout droit, puis tournez à droite au premier feu rouge.",
    "o": [
     "C’est pour demander un renseignement.",
     "Vous avez l’heure ?",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A:B : Je chausse du 40.",
+   "q": "A: ＿＿＿ B : Je chausse du 40.",
    "o": [
     "Quelle est votre pointure ?",
     "Combien mesurez-vous ?",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A : Intervoyages, bonjour. B : Pourrais-je parler à Catherine Legrand, s’il vous plaît ?A : Catherine est occupée,",
+   "q": "A : Intervoyages, bonjour. B : Pourrais-je parler à Catherine Legrand, s’il vous plaît ?A : Catherine est occupée, ＿＿＿",
    "o": [
     "je vous la passe.",
     "ne quittez pas.",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "du repas, elle a servi le dessert : un superbe gâteau à la crème.",
+   "q": "＿＿＿ du repas, elle a servi le dessert : un superbe gâteau à la crème.",
    "o": [
     "Au début",
     "Au milieu",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Sébastien : Laissez-moi porter vos affaires, nous allons prendre un taxi qui va nous conduire à votre hôtel. Mlle Suzuki : Merci. Tenez. Sébastien :Mlle Suzuki : Non, c’est tout ce que j’ai.",
+   "q": "Sébastien : Laissez-moi porter vos affaires, nous allons prendre un taxi qui va nous conduire à votre hôtel. Mlle Suzuki : Merci. Tenez. Sébastien : ＿＿＿ Mlle Suzuki : Non, c’est tout ce que j’ai.",
    "o": [
     "Vous avez faim ?",
     "Vous pouvez vous inscrire ?",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l006'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "– Est-ce que vous faites souvent des achats sur Internet avec votre carte bancaire ?– Pardon ?–",
+   "q": "– Est-ce que vous faites souvent des achats sur Internet avec votre carte bancaire ?– Pardon ?–＿＿＿",
    "o": [
     "Je vous demande si vous faites souvent des achats sur Internet avec votre carte bancaire.",
     "Je voudrais savoir si vous faites souvent des achats sur Internet avec ma carte bancaire.",

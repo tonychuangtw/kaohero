@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "patienter un instant, s’il vous plaît, la porte sera ouverte.",
+   "q": "＿＿＿ patienter un instant, s’il vous plaît, la porte sera ouverte.",
    "o": [
     "Vouloir",
     "Voulez",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "vins comme le Beaujolais nouveau ne se conservent pas longtemps.",
+   "q": "＿＿＿ vins comme le Beaujolais nouveau ne se conservent pas longtemps.",
    "o": [
     "Différents",
     "Certains",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Une agence en ligne est",
+   "q": "Une agence en ligne est ＿＿＿",
    "o": [
     "une entreprise qui ne vend ses produits que sur Internet.",
     "une agence qui utilise le téléphone en permanence.",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "L’œnotourisme est une forme de tourisme d’agrément qui repose sur la découverte des",
+   "q": "L’œnotourisme est une forme de tourisme d’agrément qui repose sur la découverte des ＿＿＿",
    "o": [
     "héritages culturels.",
     "paysages naturels.",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Un client qui ne consomme aucun produit d’origine animale (ni viande, ni lait, ni œufs, ni miel, etc.) est",
+   "q": "Un client qui ne consomme aucun produit d’origine animale (ni viande, ni lait, ni œufs, ni miel, etc.) est ＿＿＿",
    "o": [
     "végétarien.",
     "ovo-végétarien.",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A : J’ai perdu le match, c’est terrible !B:",
+   "q": "A : J’ai perdu le match, c’est terrible !B: ＿＿＿",
    "o": [
     "Mon pauvre, c’est dommage.",
     "Allez, du courage ! Continue !",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Les immigrés s’intègrent mieux dans la mesure où ils parlent la langue du pays d’accueil. Autrement dit,",
+   "q": "Les immigrés s’intègrent mieux dans la mesure où ils parlent la langue du pays d’accueil. Autrement dit, ＿＿＿",
    "o": [
     "s’ils parlent bien la langue, ils s’intègrent mieux.",
     "même s’ils parlent bien la langue, ils ne s’intègrent pas mieux.",
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "D’après ce texte, la plupart des Taïwanais",
+   "q": "D’après ce texte, la plupart des Taïwanais ＿＿＿",
    "o": [
     "s’amusent à poursuivre les gadgets éléctroniques.",
     "préfèrent ne pas faire l’acquisition de biens matériels.",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "D’après l’auteur de cet article, à Taïwan, la réussite sociale se manifeste",
+   "q": "D’après l’auteur de cet article, à Taïwan, la réussite sociale se manifeste ＿＿＿",
    "o": [
     "à travers l’acquisition de biens matériels.",
     "à travers le partage de la vie sociale.",

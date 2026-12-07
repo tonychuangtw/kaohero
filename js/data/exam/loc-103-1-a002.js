@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['loc-103-1-a002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "the brave general who sacrificed his life in the war, the city built a statue of him and placed it in front of the City Hall.",
+   "q": "＿＿＿ the brave general who sacrificed his life in the war, the city built a statue of him and placed it in front of the City Hall.",
    "o": [
     "By means of",
     "At the cost of",

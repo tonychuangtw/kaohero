@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "denotes the weight of the volume of water that the ship supplants.",
+   "q": "＿＿＿ denotes the weight of the volume of water that the ship supplants.",
    "o": [
     "Deadweight",
     "Lightweight",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "is a list of duties assigned to each member of all crew in case of emergency onboard vessels.",
+   "q": "＿＿＿ is a list of duties assigned to each member of all crew in case of emergency onboard vessels.",
    "o": [
     "Check list",
     "Crew list",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The vertical distance between the center of gravity (G) and metacenter (M) of a ship is crucial for the transverse of the vessel.",
+   "q": "The vertical distance between the center of gravity (G) and metacenter (M) of a ship is crucial for the transverse ＿＿＿ of the vessel.",
    "o": [
     "speed",
     "stability",

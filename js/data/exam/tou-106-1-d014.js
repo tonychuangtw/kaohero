@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Nếu bạn muốn mua vé tàu cao tốc hay tàu thường, ngoài các ga tàu thì bạn còn có thể mua ở các hoặc mua qua mạng.",
+   "q": "Nếu bạn muốn mua vé tàu cao tốc hay tàu thường, ngoài các ga tàu thì bạn còn có thể mua ở các ＿＿＿ hoặc mua qua mạng.",
    "o": [
     "ngân hàng",
     "trạm đổ xăng",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": ", nơi này chỉ là một thành phố nhỏ và chưa có nhiều trung tâm mua sắm nhộn nhịp như bây giờ.",
+   "q": "＿＿＿, nơi này chỉ là một thành phố nhỏ và chưa có nhiều trung tâm mua sắm nhộn nhịp như bây giờ.",
    "o": [
     "Hiện nay",
     "Trước khi",

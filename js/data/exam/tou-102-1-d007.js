@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Frau Schmidt! Schmeckt ＿＿＿ der Schinkensalat von diesem Restaurant? ＿＿＿ -- Ja, der schmeckt ganz gut.",
+   "q": "Frau Schmidt! Schmeckt ＿＿＿ der Schinkensalat von diesem Restaurant? ＿＿＿ -- Ja, der schmeckt ＿＿＿ ganz gut.",
    "o": [
     "dir…mir",
     "Ihnen… mir",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Flugticket ist das? -- Das ist das Flugticket von meiner Frau.",
+   "q": "＿＿＿ Flugticket ist das? -- Das ist das Flugticket von meiner Frau.",
    "o": [
     "Welche",
     "Was",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "sollen wir die Bücher schenken? ＿＿＿ -- Frau Hofmann.",
+   "q": "＿＿＿ sollen wir die Bücher schenken? ＿＿＿ -- Frau Hofmann.",
    "o": [
     "Was",
     "Wem",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Ich habe vor einem Monat geheiratet. Mein Mann ist nicht immer ordentlich. ＿＿＿ gewöhnt manaber nach einer Weile.",
+   "q": "Ich habe vor einem Monat geheiratet. Mein Mann ist nicht immer ordentlich. ＿＿＿ gewöhnt man ＿＿＿ aber nach einer Weile.",
    "o": [
     "Darüber…sich",
     "Daran…ihn",
@@ -701,7 +701,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "des Sees liegt eine Insel.",
+   "q": "＿＿＿ des Sees liegt eine Insel.",
    "o": [
     "Bei",
     "Entlang",
@@ -757,7 +757,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "des Flusses liegt ein ausgedehnter Wald.",
+   "q": "＿＿＿ des Flusses liegt ein ausgedehnter Wald.",
    "o": [
     "Entlang",
     "Gegenüber",
@@ -771,7 +771,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Auto können Sie diesen Ort nicht erreichen.",
+   "q": "＿＿＿ Auto können Sie diesen Ort nicht erreichen.",
    "o": [
     "Mit",
     "Ohne",
@@ -785,7 +785,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "dem Zureden seiner Mutter schaffte er doch noch das Abitur.",
+   "q": "＿＿＿ dem Zureden seiner Mutter schaffte er doch noch das Abitur.",
    "o": [
     "Ohne",
     "Mit",
@@ -799,7 +799,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "der Brücke ＿＿＿ sind es noch zwei Kilometer bis zum nächsten Dorf.",
+   "q": "＿＿＿ der Brücke ＿＿＿ sind es noch zwei Kilometer bis zum nächsten Dorf.",
    "o": [
     "Von … ab",
     "Vom… aus",
@@ -841,7 +841,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "der Landung des Flugzeugs ist mir ganz schlecht geworden.",
+   "q": "＿＿＿ der Landung des Flugzeugs ist mir ganz schlecht geworden.",
    "o": [
     "Bei",
     "In",
@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "freust du dich besonders?",
+   "q": "＿＿＿ freust du dich besonders?",
    "o": [
     "Woran",
     "Worauf",
@@ -883,7 +883,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Sie mir bitte das Salz geben?",
+   "q": "＿＿＿ Sie mir bitte das Salz geben?",
    "o": [
     "Sollen",
     "Müssen",

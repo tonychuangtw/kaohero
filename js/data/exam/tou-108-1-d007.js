@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "kamen die Holländer in Taiwan an.",
+   "q": "＿＿＿ kamen die Holländer in Taiwan an.",
    "o": [
     "1624",
     "In 1624",

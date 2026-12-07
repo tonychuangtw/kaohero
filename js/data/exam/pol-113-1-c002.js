@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c002'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "investors are cautious about the way they invest their money and they try to minimize the risks.",
+   "q": "＿＿＿ investors are cautious about the way they invest their money and they try to minimize the risks.",
    "o": [
     "Courteous",
     "Conservative",

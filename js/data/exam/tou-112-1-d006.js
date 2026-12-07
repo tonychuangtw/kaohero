@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "février 2020, il a l’habitude de porter un masque quand il sort.",
+   "q": "＿＿＿ février 2020, il a l’habitude de porter un masque quand il sort.",
    "o": [
     "Dans",
     "Il y a",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "est la matière la plus importante pour toi ?",
+   "q": "＿＿＿ est la matière la plus importante pour toi ?",
    "o": [
     "Qu’",
     "Quelle",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "culturel(le) comprend les monuments religieux, les monuments civils, les sites archéologiques, les châteaux, les musées, les quartiers anciens, etc.",
+   "q": "＿＿＿ culturel(le) comprend les monuments religieux, les monuments civils, les sites archéologiques, les châteaux, les musées, les quartiers anciens, etc.",
    "o": [
     "Le patrimoine",
     "La reconstitution",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "La cliente: Qu’est-ce que vous avez comme boissons? Le serveur:",
+   "q": "La cliente: Qu’est-ce que vous avez comme boissons? Le serveur: ＿＿＿",
    "o": [
     "Coca, limonade, jus d’orange...",
     "Vanille, fraise, chocolat...",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "A: Bonjour, madame, je voudrais quelque chose pour le rhume, s’il vous plaît. B:",
+   "q": "A: Bonjour, madame, je voudrais quelque chose pour le rhume, s’il vous plaît. B: ＿＿＿",
    "o": [
     "Où avez-vous mal ?",
     "Vous avez mangé quelque chose ?",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d006'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "A: Où est mon portefeuille ? Je ne le trouve plus !B:",
+   "q": "A: Où est mon portefeuille ? Je ne le trouve plus !B: ＿＿＿",
    "o": [
     "Il n’est pas dans ta poche ?",
     "Qu’est-ce que je dois faire maintenant ?",

@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "is the exploration of food as the purpose and destination.",
+   "q": "＿＿＿ is the exploration of food as the purpose and destination.",
    "o": [
     "Agritourism",
     "Culinary tourism",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "tourism is an umbrella term which refers to a specific tourism product tailored to the needs of a particular audience.",
+   "q": "＿＿＿ tourism is an umbrella term which refers to a specific tourism product tailored to the needs of a particular audience.",
    "o": [
     "Mass",
     "Religious",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "People from Australia, where the air is usually dry, have a tough time getting used to the weather in Taiwan.",
+   "q": "People from Australia, where the air is usually dry, have a tough time getting used to the ＿＿＿ weather in Taiwan.",
    "o": [
     "humid",
     "arid",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "No one knows how to operate this airport e-Gate Enrollment system because the instruction is rather.",
+   "q": "No one knows how to operate this airport e-Gate Enrollment system because the instruction is rather ＿＿＿.",
    "o": [
     "complicated",
     "aboriginal",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "A: Is it OK if we sit by the window?B:",
+   "q": "A: Is it OK if we sit by the window?B: ＿＿＿",
    "o": [
     "Sure, I’ll help you move over there.",
     "I’ll give you a cup of water.",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "A: I’m thirsty. Can I have a glass of water? B:",
+   "q": "A: I’m thirsty. Can I have a glass of water? B: ＿＿＿",
    "o": [
     "Yes, we’ll be closed at 10:00 p.m.",
     "Yes, I’ll give it to you right away.",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "a map with you in case you get lost.",
+   "q": "＿＿＿ a map with you in case you get lost.",
    "o": [
     "Enter",
     "Take",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "A: Can I pick up the car at the airport? B:",
+   "q": "A: Can I pick up the car at the airport? B: ＿＿＿",
    "o": [
     "Yes. Make sure you go as fast as you can.",
     "No, but we can arrange for transportation to our lot.",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "one do you like, orange, apple or banana?",
+   "q": "＿＿＿ one do you like, orange, apple or banana?",
    "o": [
     "Where",
     "How",

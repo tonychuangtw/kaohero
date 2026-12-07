@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "nella splendida isola di Taiwan ben cinque volte.",
+   "q": "＿＿＿ nella splendida isola di Taiwan ben cinque volte.",
    "o": [
     "Sono stato",
     "Ho stato",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "in italiano midnight snack?",
+   "q": "＿＿＿ in italiano midnight snack?",
    "o": [
     "Come si parla",
     "Come si dice",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "- Maria, ciao! Noi siamo in Nuova Zelanda. Il tempo è meraviglioso. E da voi?-",
+   "q": "- Maria, ciao! Noi siamo in Nuova Zelanda. Il tempo è meraviglioso. E da voi?-＿＿＿",
    "o": [
     "Oggi ho una riunione.",
     "Ho letto che domani forse piove.",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "pure e prenda un po’ di tè.",
+   "q": "＿＿＿ pure e prenda un po’ di tè.",
    "o": [
     "Si accomodi",
     "Accomodatevi",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "questa strada ti troverai in una piccola piazza, da lì prendi il vicolo sulla sinistra e sei arrivato.",
+   "q": "＿＿＿ questa strada ti troverai in una piccola piazza, da lì prendi il vicolo sulla sinistra e sei arrivato.",
    "o": [
     "Andando",
     "Seguendo",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Il senso delle prime frasi è che secondo i Cinesi",
+   "q": "Il senso delle prime frasi è che secondo i Cinesi ＿＿＿",
    "o": [
     "dopo essere morti, le esigenze cambiano.",
     "dopo essere morti, le esigenze non cambiano.",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "In base al brano, il Mese degli Spettri è una festa religiosa",
+   "q": "In base al brano, il Mese degli Spettri è una festa religiosa ＿＿＿",
    "o": [
     "accettata anche dalle due maggiori religioni dell’area.",
     "accettata solamente dalla superstizione popolare.",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "In base al brano, esistono",
+   "q": "In base al brano, esistono ＿＿＿",
    "o": [
     "tre tipologie di spettri: gli antenati, gli spettri affamati e quelli morti per cause non naturali.",
     "quattro tipologie di spettri: gli antenati, gli spettri affamati, gli spettri di persone morte per cause non naturali e gli spettri degli annegati.",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "In base al brano, il quindicesimo giorno del settimo mese",
+   "q": "In base al brano, il quindicesimo giorno del settimo mese ＿＿＿",
    "o": [
     "le anime dei defunti hanno una licenza.",
     "le porte degli inferi si chiudono.",
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "In base al brano, gli Olandesi avevano deciso di stabilirsi a Taiwan per",
+   "q": "In base al brano, gli Olandesi avevano deciso di stabilirsi a Taiwan per ＿＿＿",
    "o": [
     "commerciare con gli aborigeni taiwanesi.",
     "commerciare con i Filippini.",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Alla fine della campagna militare del 1683, Taiwan fu amministrata",
+   "q": "Alla fine della campagna militare del 1683, Taiwan fu amministrata ＿＿＿",
    "o": [
     "direttamente dal governo centrale.",
     "dal Fujian.",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d013'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "La flotta di Shi Lang",
+   "q": "La flotta di Shi Lang ＿＿＿",
    "o": [
     "venne costituita in pochi mesi.",
     "attaccò subito Taiwan.",

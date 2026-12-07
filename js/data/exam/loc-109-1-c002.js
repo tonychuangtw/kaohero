@@ -512,7 +512,7 @@ window.APP_EXAM_PAPERS['loc-109-1-c002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Curious tourists up their children to take a closer look at the parade.",
+   "q": "Curious tourists ＿＿＿ up their children to take a closer look at the parade.",
    "o": [
     "encouraged",
     "charged",

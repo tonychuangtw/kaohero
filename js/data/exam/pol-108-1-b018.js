@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "means the unloading of fishery product on board a fishing vessel to another fishing vessel, or transfer of consignments from one to another.",
+   "q": "＿＿＿ means the unloading of fishery product on board a fishing vessel to another fishing vessel, or transfer of consignments from one to another.",
    "o": [
     "Transshipment",
     "Transition",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "is distinct from mitigation because it focuses on enhancing the capacity to respond to an incident or potential incidents.",
+   "q": "＿＿＿ is distinct from mitigation because it focuses on enhancing the capacity to respond to an incident or potential incidents.",
    "o": [
     "Recovery",
     "Emigration",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "means robbery, kidnapping, murdering, or any other criminal violence committed at sea.",
+   "q": "＿＿＿ means robbery, kidnapping, murdering, or any other criminal violence committed at sea.",
    "o": [
     "Transshipment",
     "Piracy",

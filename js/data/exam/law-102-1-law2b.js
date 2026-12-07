@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['law-102-1-law2b'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Pursuant to Article 184 of R.O.C. Civil Code, “A person who, , has wrongfully damaged the rights of another is bound to compensate him for any injury arising therefrom.”",
+   "q": "Pursuant to Article 184 of R.O.C. Civil Code, “A person who, ＿＿＿, has wrongfully damaged the rights of another is bound to compensate him for any injury arising therefrom.”",
    "o": [
     "directly or indirectly",
     "legally or morally",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['law-102-1-law2b'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Based on the evidence presented at trial, the judge(or jury) finds that the defendant breached a variety of duties to the plaintiff. The judge(or jury) also concludes that these breaches were the cause of the portion of the plaintiff’s damages.",
+   "q": "Based on the evidence presented at trial, the judge(or jury) finds that the defendant breached a variety of duties to the plaintiff. The judge(or jury) also concludes that these breaches were the ＿＿＿ cause of the portion of the plaintiff’s damages.",
    "o": [
     "proximate",
     "near",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['law-102-1-law2b'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Kanawa, a noted opera singer, is induced by Justin’s fraudulent misrepresentation to contract to sing the leading role in a new production designed for Kanawa at Justin’s opera house in August. Kanawa soon discovers the misrepresentation. According to R.O.C. Civil Code, the contract between Kanawa and Justin is .",
+   "q": "Kanawa, a noted opera singer, is induced by Justin’s fraudulent misrepresentation to contract to sing the leading role in a new production designed for Kanawa at Justin’s opera house in August. Kanawa soon discovers the misrepresentation. According to R.O.C. Civil Code, the contract between Kanawa and Justin is ＿＿＿.",
    "o": [
     "valid",
     "invalid",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['law-102-1-law2b'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Brian travels from Taipei to San Francisco. There is a statement on his electronic ticket which provides: “The Airline’s liability to the passenger for any cause or combination of causes shall be, in the total amount, no more than the fees paid under this contract or NT$50,000, whichever is greater.” This kind of clause is commonly referred to as a .",
+   "q": "Brian travels from Taipei to San Francisco. There is a statement on his electronic ticket which provides: “The Airline’s liability to the passenger for any cause or combination of causes shall be, in the total amount, no more than the fees paid under this contract or NT$50,000, whichever is greater.” This kind of clause is commonly referred to as a ＿＿＿.",
    "o": [
     "warranty clause",
     "limitation clause",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['law-102-1-law2b'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "The combination of two or more companies, where the original companies cease to exist, a new company arises instead, and where existing stockholders of the original companies retain a shared interest in the new company, is called a .",
+   "q": "The combination of two or more companies, where the original companies cease to exist, a new company arises instead, and where existing stockholders of the original companies retain a shared interest in the new company, is called a ＿＿＿.",
    "o": [
     "merger",
     "acquisition",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['law-102-1-law2b'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Where a company that publicly issues shares or corporate bonds suspends its business or there is an expectation that such company will suspend its business due to financial difficulty, but there remains a possibility for such company may be re-constructed or rehabilitated, such company or any of the interested parties may apply to the court for .",
+   "q": "Where a company that publicly issues shares or corporate bonds suspends its business or there is an expectation that such company will suspend its business due to financial difficulty, but there remains a possibility for such company may be re-constructed or rehabilitated, such company or any of the interested parties may apply to the court for ＿＿＿.",
    "o": [
     "liquidation",
     "consolidation",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['law-102-1-law2b'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Big Corporation owns 95% of Little Corporation’s shares. Little Corporation may be merged into Big Corporation without the approval of the shareholders of either corporation. This type of merger is called .",
+   "q": "Big Corporation owns 95% of Little Corporation’s shares. Little Corporation may be merged into Big Corporation without the approval of the shareholders of either corporation. This type of merger is called ＿＿＿.",
    "o": [
     "short-form merger",
     "whale/minnow merger",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['law-102-1-law2b'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "“During 1990, the New York Stock Exchange (NYSE) traded 39.7 billion shares, while the National Association of Securities Dealers Automated Quotations (NASDAQ) traded 33.4 billion shares. NASDAQ’s phenomenal growth was not envisioned by its founders, who intended it primarily as a quotation system to provide information with respect to securities not considered sufficiently seasoned to list on a securities exchange.” The word “seasoned” can be BEST replaced by the word .",
+   "q": "“During 1990, the New York Stock Exchange (NYSE) traded 39.7 billion shares, while the National Association of Securities Dealers Automated Quotations (NASDAQ) traded 33.4 billion shares. NASDAQ’s phenomenal growth was not envisioned by its founders, who intended it primarily as a quotation system to provide information with respect to securities not considered sufficiently seasoned to list on a securities exchange.” The word “seasoned” can be BEST replaced by the word ＿＿＿.",
    "o": [
     "flavored",
     "experienced",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['law-102-1-law2b'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Pursuant to Article 116 of R.O.C. Code of Civil Procedure, “Parties may submit to the court by telefax or by any other technological devices, and pleadings so submitted shall take full effect as if they were submitted in the original copy.”",
+   "q": "Pursuant to Article 116 of R.O.C. Code of Civil Procedure, “Parties may submit ＿＿＿ to the court by telefax or by any other technological devices, and pleadings so submitted shall take full effect as if they were submitted in the original copy.”",
    "o": [
     "application form",
     "pleadings",

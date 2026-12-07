@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusc016'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "on your own ideas and the information you got, please give an explanation on this issue.",
+   "q": "＿＿＿ on your own ideas and the information you got, please give an explanation on this issue.",
    "o": [
     "Base",
     "Based",

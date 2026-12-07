@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "As a step to push for a smoke-free country by 2025, the duty-free limit for bringing cigarettes into New Zealandto 50 since November 2014.",
+   "q": "As a step to push for a smoke-free country by 2025, the duty-free limit for bringing cigarettes into New Zealand ＿＿＿ to 50 since November 2014.",
    "o": [
     "reduces",
     "being reduced",
@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "The prison guards were instructed to isolate the prisoners who were causing problems by keeping them in confinement.",
+   "q": "The prison guards were instructed to isolate the prisoners who were causing problems by keeping them in ＿＿＿ confinement.",
    "o": [
     "transmitted",
     "solitary",
@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "We were pleased to hear that you’re interested in our products, but there are one or two points that need further before we can move on to the next phase.",
+   "q": "We were pleased to hear that you’re interested in our products, but there are one or two points that need further ＿＿＿ before we can move on to the next phase.",
    "o": [
     "installation",
     "clarification",
@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Statistics shows that more than 70 percent of Taiwanese passport holders are now using e-passports equipped with that make forgery difficult.",
+   "q": "Statistics shows that more than 70 percent of Taiwanese passport holders are now using e-passports equipped with ＿＿＿ that make forgery difficult.",
    "o": [
     "guarantees",
     "procedures",

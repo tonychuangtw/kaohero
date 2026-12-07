@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d007'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "gehört das Haus?",
+   "q": "＿＿＿ gehört das Haus?",
    "o": [
     "Wen",
     "Wer",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d007'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "geht es gut, danke.",
+   "q": "＿＿＿ geht es gut, danke.",
    "o": [
     "Unsere Kinder",
     "Unser Kinder",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d007'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "sie kommt, weiss ich nicht.",
+   "q": "＿＿＿ sie kommt, weiss ich nicht.",
    "o": [
     "Wenn",
     "Ob",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Arbeiter werden Roboter am Fließband stehen.",
+   "q": "＿＿＿ Arbeiter werden Roboter am Fließband stehen.",
    "o": [
     "Mit",
     "Statt",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d007'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "der Hitze fühle ich mich hier wohl.",
+   "q": "＿＿＿ der Hitze fühle ich mich hier wohl.",
    "o": [
     "Von",
     "Obwohl",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d007'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Tony Bela heiratete, war er nur 21 Jahre alt.",
+   "q": "＿＿＿ Tony Bela heiratete, war er nur 21 Jahre alt.",
    "o": [
     "Nachdem",
     "Wenn",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d007'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Lehrer kommt aus Deutschland.",
+   "q": "＿＿＿ Lehrer kommt aus Deutschland.",
    "o": [
     "Meine",
     "Meiner",

@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "While many countries require police officers to have a university degree, most forces in the US just need the of a high-school diploma.",
+   "q": "While many countries require police officers to have a university degree, most forces in the US just need the ＿＿＿ of a high-school diploma.",
    "o": [
     "prevalence",
     "extension",

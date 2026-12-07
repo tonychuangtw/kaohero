@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "vous avez comme boissons?",
+   "q": "＿＿＿ vous avez comme boissons?",
    "o": [
     "Quelles",
     "Est-ce que",

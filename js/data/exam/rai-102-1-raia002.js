@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Screening does not reduce cancer-related mortality. In fact, it may increase mortality by increasing the number of medical procedures carried out.",
+   "q": "Screening does not reduce cancer-related mortality. In fact, it may increase mortality by increasing the number of ＿＿＿ medical procedures carried out.",
    "o": [
     "interventional",
     "invasive",

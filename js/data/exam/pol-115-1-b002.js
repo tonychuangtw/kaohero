@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "The preservation of the natural ecology requires collective action to combat pollution and promote practices.",
+   "q": "The preservation of the natural ecology requires collective action to combat pollution and promote ＿＿＿ practices.",
    "o": [
     "superficial",
     "sustainable",

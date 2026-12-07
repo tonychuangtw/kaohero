@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Conduct and attitude appropriate and respectable for an athlete, especially grace in losing, can best be termed .",
+   "q": "Conduct and attitude appropriate and respectable for an athlete, especially grace in losing, can best be termed ＿＿＿.",
    "o": [
     "philosophy",
     "religion",
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "you have been to the lecture, can you tell me what the speaker said?",
+   "q": "＿＿＿ you have been to the lecture, can you tell me what the speaker said?",
    "o": [
     "Just now",
     "Now that",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Sie die Kassette ＿＿＿ und spielen Sie Dialog.",
+   "q": "＿＿＿ Sie die Kassette ＿＿＿ und spielen Sie Dialog.",
    "o": [
     "Hören .... x",
     "Sehen ....an",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "des Sees liegt eine Insel.",
+   "q": "＿＿＿ des Sees liegt eine Insel.",
    "o": [
     "Bei",
     "Entlang",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "des Flusses liegt ein ausgedehnter Wald.",
+   "q": "＿＿＿ des Flusses liegt ein ausgedehnter Wald.",
    "o": [
     "Entlang",
     "Gegenüber",
@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "dem Zureden seiner Mutter schaffte er doch noch das Abitur.",
+   "q": "＿＿＿ dem Zureden seiner Mutter schaffte er doch noch das Abitur.",
    "o": [
     "Ohne",
     "Mit",
@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "der Brücke ＿＿＿ sind es noch zwei Kilometer bis zum nächsten Dorf.",
+   "q": "＿＿＿ der Brücke ＿＿＿ sind es noch zwei Kilometer bis zum nächsten Dorf.",
    "o": [
     "Von … ab",
     "Vom… aus",
@@ -284,7 +284,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Auto können Sie diesen Ort nicht erreichen.",
+   "q": "＿＿＿ Auto können Sie diesen Ort nicht erreichen.",
    "o": [
     "Mit",
     "Ohne",
@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "der Landung des Flugzeugs ist mir ganz schlecht geworden.",
+   "q": "＿＿＿ der Landung des Flugzeugs ist mir ganz schlecht geworden.",
    "o": [
     "Bei",
     "In",
@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Sie mir bitte das Salz geben?",
+   "q": "＿＿＿ Sie mir bitte das Salz geben?",
    "o": [
     "Sollen",
     "Müssen",
@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "gehören die Bücher?",
+   "q": "＿＿＿ gehören die Bücher?",
    "o": [
     "Wen",
     "Wer",
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "geht es gut, danke.",
+   "q": "＿＿＿ geht es gut, danke.",
    "o": [
     "Meine Kinder",
     "Meinem Kinder",
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "er kommt, wissen wir nicht.",
+   "q": "＿＿＿ er kommt, wissen wir nicht.",
    "o": [
     "Wenn",
     "Ob",
@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "A: Warum bist du gestern nicht da? B:",
+   "q": "A: Warum bist du gestern nicht da? B: ＿＿＿",
    "o": [
     "Weil ich keine Zeit hatte.",
     "Weil ich keine Zeit habe.",

@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c002'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "There is no shortage of challenging destinations for drivers in China, but Tibet is widely regarded as the one.",
+   "q": "There is no shortage of challenging destinations for drivers in China, but Tibet is widely regarded as the ＿＿＿ one.",
    "o": [
     "equivalent",
     "fragile",

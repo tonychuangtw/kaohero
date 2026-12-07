@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c013'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "detectors are more popular nowadays and almost have replaced traditional fixed devices in fire detection and alarm systems.",
+   "q": "＿＿＿ detectors are more popular nowadays and almost have replaced traditional fixed devices in fire detection and alarm systems.",
    "o": [
     "Addressable",
     "Beam",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c013'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "are important systems relevant to detecting the presence of products of combustion, notifying response teams, and providing information to building occupants.",
+   "q": "＿＿＿ are important systems relevant to detecting the presence of products of combustion, notifying response teams, and providing information to building occupants.",
    "o": [
     "Fire detection and alarm systems",
     "Fire suppression systems",

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "die Reiseleiterin gestern über die Geschichte der Burg erzählte, plauderte Frau Wang immer mit Frau Chang.",
+   "q": "＿＿＿ die Reiseleiterin gestern über die Geschichte der Burg erzählte, plauderte Frau Wang immer mit Frau Chang.",
    "o": [
     "Während",
     "Woher",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "der Corona- Pandemie sind leider viele Restaurants und Hotels in Deutschland geschlossen.",
+   "q": "＿＿＿ der Corona- Pandemie sind leider viele Restaurants und Hotels in Deutschland geschlossen.",
    "o": [
     "Trotz",
     "Wegen",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Im Herbst ist es in Deutschland schon ganz kühl. Vergessen Sie bitte nicht,",
+   "q": "Im Herbst ist es in Deutschland schon ganz kühl. Vergessen Sie bitte nicht, ＿＿＿",
    "o": [
     "warme Kleidung zu einpacken.",
     "dass warme Kleidung einpacken.",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Herbst fliegen wir nach Spanien.",
+   "q": "＿＿＿ Herbst fliegen wir nach Spanien.",
    "o": [
     "Dieser",
     "Diesem",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "fährt der Zug nach München ab?",
+   "q": "＿＿＿ fährt der Zug nach München ab?",
    "o": [
     "Mit welchem Gleis",
     "Von welchem Gleis aus",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "sind den Deutschen am wichtigsten beim Lebensmittelkauf.",
+   "q": "＿＿＿ sind den Deutschen am wichtigsten beim Lebensmittelkauf.",
    "o": [
     "Antiquitäten",
     "Sonderangebote",
@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Lea konnte die Reise nicht mitmachen, denn",
+   "q": "Lea konnte die Reise nicht mitmachen, denn ＿＿＿",
    "o": [
     "Lea hatte keine Zeit.",
     "Eine Zugfahrt war ihr anstrengend.",

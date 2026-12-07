@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "cara mengupas kelapa?",
+   "q": "＿＿＿ cara mengupas kelapa?",
    "o": [
     "Bagaimana",
     "Kapan",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "A: Kamu berasal dari mana? B:",
+   "q": "A: Kamu berasal dari mana? B: ＿＿＿",
    "o": [
     "Saya mau pergi ke Kota Taichung.",
     "Saya dari Indonesia.",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "A: Anda bisa berbahasa Indonesia? ＿＿＿ B:",
+   "q": "A: Anda bisa berbahasa Indonesia? ＿＿＿ B: ＿＿＿",
    "o": [
     "Ya, boleh. Silakan.",
     "Tidak boleh.",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Taiwan High Speed Rail (THSR) bisa mencapai 300 km per jam.",
+   "q": "＿＿＿ Taiwan High Speed Rail (THSR) bisa mencapai 300 km per jam.",
    "o": [
     "Kebersihan",
     "Kemajuan",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Bagi turis di Taipei, sangat mudah untuk berkunjung ke Tamsui karena bisa dijangkau dengan naik saja, cepat dan murah.",
+   "q": "Bagi turis di Taipei, sangat mudah untuk berkunjung ke Tamsui karena bisa dijangkau dengan naik ＿＿＿ saja, cepat dan murah.",
    "o": [
     "kuda",
     "sepeda",

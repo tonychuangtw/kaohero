@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "as the two government leaders could not reach an agreement, the possibilities for peace are still remote.",
+   "q": "＿＿＿ as the two government leaders could not reach an agreement, the possibilities for peace are still remote.",
    "o": [
     "As long",
     "As much",

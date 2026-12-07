@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "the driving habits of the two groups of drivers, the researcher hopes to find out ways to enhance road safety.",
+   "q": "＿＿＿ the driving habits of the two groups of drivers, the researcher hopes to find out ways to enhance road safety.",
    "o": [
     "Comparing with",
     "In comparison",
