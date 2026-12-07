@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['jud-106-1-judb003'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 本文是公司內部通知：羅特女士對「our company」貢獻良多，將被她所有的「coworkers」（同事）懷念，符合職場情境。\n❌ (B) 「family」是家人，公司通知不會說她會被全體家人懷念。\n❌ (C) 「neighbors」是鄰居，與公司情境無關。\n❌ (D) 「students」是學生，與公司情境無關。\n📚 出處：英文克漏字—上下文語意（職場用語）",
-   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her 46 . She has been with the company for fifteen years, 47 up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the 48 for the gift, and she will be coming round with a large brown envelope if you want to make a 49 . The 50 you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
+   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her （46） . She has been with the company for fifteen years, （47） up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the （48） for the gift, and she will be coming round with a large brown envelope if you want to make a （49） . The （50） you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
   },
   {
    "n": 47,
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['jud-106-1-judb003'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「move up from A to B」意為「從 A 晉升到 B」。句意：她在公司15年，從業務助理一路「升到」業務經理，用分詞構句「moving up」。\n❌ (A) 「fly up」是「飛上去」，不用來表示職位晉升。\n❌ (B) 「cover up」是「掩蓋」，語意不合。\n❌ (D) 「round up」是「聚集、四捨五入」，語意不合。\n📚 出處：英文克漏字—動詞片語（move up 晉升）",
-   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her 46 . She has been with the company for fifteen years, 47 up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the 48 for the gift, and she will be coming round with a large brown envelope if you want to make a 49 . The 50 you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
+   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her （46） . She has been with the company for fifteen years, （47） up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the （48） for the gift, and she will be coming round with a large brown envelope if you want to make a （49） . The （50） you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
   },
   {
    "n": 48,
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['jud-106-1-judb003'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「collection」意為「募集、收集款項」。句意：我請瑪莉負責籌辦送禮的「募款」，她會拿著大的牛皮紙信封來收錢，與後文呼應。\n❌ (A) 「business」是「生意、事務」，「organize the business for the gift」語意不通。\n❌ (B) 「cooperation」是「合作」，後文描述的是拿信封收錢，不是合作。\n❌ (C) 「distribution」是「分發」，與收錢的方向相反。\n📚 出處：英文克漏字—上下文語意（名詞辨析）",
-   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her 46 . She has been with the company for fifteen years, 47 up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the 48 for the gift, and she will be coming round with a large brown envelope if you want to make a 49 . The 50 you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
+   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her （46） . She has been with the company for fifteen years, （47） up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the （48） for the gift, and she will be coming round with a large brown envelope if you want to make a （49） . The （50） you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
   },
   {
    "n": 49,
@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['jud-106-1-judb003'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「make a contribution」意為「出一份錢、捐獻」。句意：如果你想「出一份心意」，瑪莉會拿信封過來收，符合募款情境。\n❌ (A) 「make a mission」不是慣用搭配，「mission」是「任務」。\n❌ (B) 「make a sacrifice」是「做出犧牲」，對送禮湊錢而言語意太重、不合。\n❌ (D) 「make a condition」意為「提出條件」，語意不合。\n📚 出處：英文克漏字—慣用搭配（make a contribution）",
-   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her 46 . She has been with the company for fifteen years, 47 up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the 48 for the gift, and she will be coming round with a large brown envelope if you want to make a 49 . The 50 you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
+   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her （46） . She has been with the company for fifteen years, （47） up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the （48） for the gift, and she will be coming round with a large brown envelope if you want to make a （49） . The （50） you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
   },
   {
    "n": 50,
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['jud-106-1-judb003'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「amount」意為「金額、數量」。句意：你給的「金額」完全由你決定，承接前文的捐錢。\n❌ (B) 「effect」是「效果、影響」，語意不合。\n❌ (C) 「reason」是「理由」，語意不合。\n❌ (D) 「period」是「期間」，語意不合。\n📚 出處：英文克漏字—上下文語意（名詞辨析）",
-   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her 46 . She has been with the company for fifteen years, 47 up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the 48 for the gift, and she will be coming round with a large brown envelope if you want to make a 49 . The 50 you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
+   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her （46） . She has been with the company for fifteen years, （47） up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the （48） for the gift, and she will be coming round with a large brown envelope if you want to make a （49） . The （50） you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
   }
  ]
 };

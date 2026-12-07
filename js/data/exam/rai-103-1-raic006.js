@@ -515,7 +515,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "stick to",
     "walk across"
    ],
-   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 38 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 40 to describe something?",
+   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that （36） the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there （37） a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find （38） in any dictionary. Actually, lots of real words （39） made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word （40） to describe something?",
    "a": 2,
    "exp": "✅ (C) 「stick to」意為「黏在……上」。可樂、爆米花與糖果黏在電影院地板上，正是下文想替它取名的現象。\n❌ (A) 「cover A with B」表示「用B覆蓋A」，此處填入後缺少被覆蓋的受詞，語意也顛倒。\n❌ (B) 「sit down」是「坐下」，無法描述這些食物與地板的關係。\n❌ (D) 「walk across」是「走過」，食物不會自行走過地板。\n📚 出處：英文動詞片語與語境判讀"
   },
@@ -530,7 +530,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "were",
     "will be"
    ],
-   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 38 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 40 to describe something?",
+   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that （36） the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there （37） a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find （38） in any dictionary. Actually, lots of real words （39） made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word （40） to describe something?",
    "a": 2,
    "exp": "✅ (C) 作者想像「要是有這樣一個字就好了」。「Wouldn’t it be useful if there were…」用「were」表達與當下情況有距離的假設。\n❌ (A) 「be」是原形，此處的條件子句需要有時態的動詞。\n❌ (B) 「is」用於陳述現況，與前句說目前沒有名稱及主句的假設語氣不合。\n❌ (D) 「will be」表示將來會有，無法表達本句對當下情況的想像。\n📚 出處：英文假設語氣與現在非事實條件句"
   },
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "some",
     "them"
    ],
-   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 38 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 40 to describe something?",
+   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that （36） the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there （37） a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find （38） in any dictionary. Actually, lots of real words （39） made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word （40） to describe something?",
    "a": 0,
    "exp": "✅ (A) 「find」的受詞是前句提到的那一個自創詞，應用單數代名詞「it」回指，意思是「你在字典裡找不到這個字」。\n❌ (B) 「those」意為「那些」，指複數事物。\n❌ (C) 「some」表示不確定的數量，無法明確回指剛命名的那個詞。\n❌ (D) 「them」是複數受格，與單數先行詞「a made-up word」不一致。\n📚 出處：英文代名詞的單複數一致與篇章指涉"
   },
@@ -560,7 +560,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "pick up",
     "start as"
    ],
-   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 38 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 40 to describe something?",
+   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that （36） the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there （37） a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find （38） in any dictionary. Actually, lots of real words （39） made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word （40） to describe something?",
    "a": 3,
    "exp": "✅ (D) 「start as」表示「起初是」。許多如今通行的詞起初也是自創詞，這句承接上文對新造詞的介紹。\n❌ (A) 「compare to」表示比較或比擬，無法說明這些詞最初的身分。\n❌ (B) 「mistake A for B」表示把A誤認為B，此處並未談到誤認。\n❌ (C) 「pick up」可表示撿起或學會，用在這裡會變成詞語本身去學習或撿起別的詞。\n📚 出處：英文動詞片語「start as」與上下文銜接"
   },
@@ -575,7 +575,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "could use",
     "is used"
    ],
-   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 38 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 40 to describe something?",
+   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that （36） the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there （37） a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find （38） in any dictionary. Actually, lots of real words （39） made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word （40） to describe something?",
    "a": 3,
    "exp": "✅ (D) 造字短文末句問「為什麼某個字被用來描述某事」。單數主詞「a certain word」承受使用這個動作，現在簡單式的被動語態是「is used」。\n❌ (A) 「be used」缺少有時態的動詞，不能單獨作此子句的謂語。\n❌ (B) 「use」是主動語態原形，也未配合第三人稱單數主詞。\n❌ (C) 「could use」意為「可以使用」，會讓詞語變成執行動作的一方。\n📚 出處：英文間接問句與現在簡單式被動語態"
   },

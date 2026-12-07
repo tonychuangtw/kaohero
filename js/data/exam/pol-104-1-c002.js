@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
     "changes into"
    ],
    "a": 0,
-   "psg": "lifestyle, experts say, chances are you may live up to a decade longer. So what’s the formula for success? In recent years researchers have fanned out across the globe to find the secrets to long life. （26） in part by the US National Institute on Aging, scientists have focused on several regions where people live significantly longer. In Sardinia, Italy, one team of demographers found a hot spot of （27） in mountain villages where men reach age 100 at an amazing rate. On the islands of Okinawa, Japan, another team examined a group that is among the longest lived on earth."
+   "psg": "A long healthy life is no accident. It begins with good genes, but it also （25） good habits. If you adopt the right lifestyle, experts say, chances are you may live up to a decade longer. So what’s the formula for success? In recent years researchers have fanned out across the globe to find the secrets to long life. （26） in part by the US National Institute on Aging, scientists have focused on several regions where people live significantly longer. In Sardinia, Italy, one team of demographers found a hot spot of （27） in mountain villages where men reach age 100 at an amazing rate. On the islands of Okinawa, Japan, another team examined a group that is among the longest lived on earth."
   },
   {
    "n": 26,
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
     "Functioned"
    ],
    "a": 2,
-   "psg": "lifestyle, experts say, chances are you may live up to a decade longer. So what’s the formula for success? In recent years researchers have fanned out across the globe to find the secrets to long life. （26） in part by the US National Institute on Aging, scientists have focused on several regions where people live significantly longer. In Sardinia, Italy, one team of demographers found a hot spot of （27） in mountain villages where men reach age 100 at an amazing rate. On the islands of Okinawa, Japan, another team examined a group that is among the longest lived on earth.",
+   "psg": "A long healthy life is no accident. It begins with good genes, but it also （25） good habits. If you adopt the right lifestyle, experts say, chances are you may live up to a decade longer. So what’s the formula for success? In recent years researchers have fanned out across the globe to find the secrets to long life. （26） in part by the US National Institute on Aging, scientists have focused on several regions where people live significantly longer. In Sardinia, Italy, one team of demographers found a hot spot of （27） in mountain villages where men reach age 100 at an amazing rate. On the islands of Okinawa, Japan, another team examined a group that is among the longest lived on earth.",
    "exp": "✅ (C) Funded 為過去分詞構句，「Funded in part by the US National Institute on Aging」表示「部分經費由美國國家老化研究院資助」，主詞 scientists 是被資助的一方，用被動語意合理。\n❌ (A) Founded 意為「創立」，科學家不是被研究院「創立」的，語意不通。\n❌ (B) Fond 是形容詞，常用 be fond of「喜愛」，後面不能接 in part by，句構與文意都不合。\n❌ (D) Functioned 意為「運作、起作用」，是不及物動詞，不能用被動的 functioned by，也不合文意。\n📚 出處：英文分詞構句（過去分詞表被動）與易混淆字辨析（fund／found／fond）。"
   },
   {
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
     "longevity"
    ],
    "a": 3,
-   "psg": "lifestyle, experts say, chances are you may live up to a decade longer. So what’s the formula for success? In recent years researchers have fanned out across the globe to find the secrets to long life. （26） in part by the US National Institute on Aging, scientists have focused on several regions where people live significantly longer. In Sardinia, Italy, one team of demographers found a hot spot of （27） in mountain villages where men reach age 100 at an amazing rate. On the islands of Okinawa, Japan, another team examined a group that is among the longest lived on earth.",
+   "psg": "A long healthy life is no accident. It begins with good genes, but it also （25） good habits. If you adopt the right lifestyle, experts say, chances are you may live up to a decade longer. So what’s the formula for success? In recent years researchers have fanned out across the globe to find the secrets to long life. （26） in part by the US National Institute on Aging, scientists have focused on several regions where people live significantly longer. In Sardinia, Italy, one team of demographers found a hot spot of （27） in mountain villages where men reach age 100 at an amazing rate. On the islands of Okinawa, Japan, another team examined a group that is among the longest lived on earth.",
    "exp": "✅ (D) longevity 意為「長壽」，a hot spot of longevity 指「長壽熱點」，與後文「男性活到 100 歲的比例驚人」及全文探討長壽祕訣相呼應。\n❌ (A) longitude 意為「經度」，屬地理名詞，與人瑞比例無關。\n❌ (B) altitude 意為「海拔高度」，雖提到山區村落，但「高度的熱點」不合句意。\n❌ (C) attitude 意為「態度」，與活到百歲的現象無關。\n📚 出處：英文易混淆字彙辨析（longevity／longitude／altitude／attitude）。"
   },
   {

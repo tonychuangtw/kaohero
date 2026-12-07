@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusa013'] = {
     "event",
     "interaction"
    ],
-   "psg": "Every summer, in the city of Pamplona, Spain, there is a very special festival. It is called the Running of the Bulls. This very dangerous 8 takes place every morning between the 7th and 14th of July for eight days. At 8 a.m., someone fires a rocket. When people hear it, they open the doors of the corral in which the bulls are kept. The bulls run through the streets toward the bull ring, the 9 where bullfights take place. When the bulls start running, hundreds of people run in the streets in front of them. Many of them are 10 , and some are tourists. In the last 80 years, at least 14 people have died.",
+   "psg": "Every summer, in the city of Pamplona, Spain, there is a very special festival. It is called the Running of the Bulls. This very dangerous （8） takes place every morning between the 7th and 14th of July for eight days. At 8 a.m., someone fires a rocket. When people hear it, they open the doors of the corral in which the bulls are kept. The bulls run through the streets toward the bull ring, the （9） where bullfights take place. When the bulls start running, hundreds of people run in the streets in front of them. Many of them are （10） , and some are tourists. In the last 80 years, at least 14 people have died.",
    "a": 2
   },
   {
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusa013'] = {
     "den",
     "pit"
    ],
-   "psg": "Every summer, in the city of Pamplona, Spain, there is a very special festival. It is called the Running of the Bulls. This very dangerous 8 takes place every morning between the 7th and 14th of July for eight days. At 8 a.m., someone fires a rocket. When people hear it, they open the doors of the corral in which the bulls are kept. The bulls run through the streets toward the bull ring, the 9 where bullfights take place. When the bulls start running, hundreds of people run in the streets in front of them. Many of them are 10 , and some are tourists. In the last 80 years, at least 14 people have died.",
+   "psg": "Every summer, in the city of Pamplona, Spain, there is a very special festival. It is called the Running of the Bulls. This very dangerous （8） takes place every morning between the 7th and 14th of July for eight days. At 8 a.m., someone fires a rocket. When people hear it, they open the doors of the corral in which the bulls are kept. The bulls run through the streets toward the bull ring, the （9） where bullfights take place. When the bulls start running, hundreds of people run in the streets in front of them. Many of them are （10） , and some are tourists. In the last 80 years, at least 14 people have died.",
    "a": 1
   },
   {
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusa013'] = {
     "farmers",
     "chefs"
    ],
-   "psg": "Every summer, in the city of Pamplona, Spain, there is a very special festival. It is called the Running of the Bulls. This very dangerous 8 takes place every morning between the 7th and 14th of July for eight days. At 8 a.m., someone fires a rocket. When people hear it, they open the doors of the corral in which the bulls are kept. The bulls run through the streets toward the bull ring, the 9 where bullfights take place. When the bulls start running, hundreds of people run in the streets in front of them. Many of them are 10 , and some are tourists. In the last 80 years, at least 14 people have died.",
+   "psg": "Every summer, in the city of Pamplona, Spain, there is a very special festival. It is called the Running of the Bulls. This very dangerous （8） takes place every morning between the 7th and 14th of July for eight days. At 8 a.m., someone fires a rocket. When people hear it, they open the doors of the corral in which the bulls are kept. The bulls run through the streets toward the bull ring, the （9） where bullfights take place. When the bulls start running, hundreds of people run in the streets in front of them. Many of them are （10） , and some are tourists. In the last 80 years, at least 14 people have died.",
    "a": 0
   },
   {
