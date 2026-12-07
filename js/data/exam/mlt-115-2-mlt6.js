@@ -981,7 +981,8 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt6'] = {
     "Piedraia hortae",
     "Hortaea werneckii"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 髮內型（endothrix）是皮癬菌侵入毛髮後，在髮軸內部形成大量關節孢子的表現，見於 Trichophyton 屬。T. tonsurans、T. violaceum 較典型，T. rubrum 雖以感染皮膚、指甲為主，仍可侵犯毛髮，是四個選項中唯一能造成此表現的菌種。\n❌ (B) Epidermophyton floccosum 只侵犯皮膚與指甲，不感染毛髮，因此不會有髮內型表現。\n❌ (C) Piedraia hortae 引起黑色毛髮結節病（black piedra），特徵是髮幹外附著堅硬的黑色結節，內含子囊與子囊孢子，並非髮軸內充滿關節孢子。\n❌ (D) Hortaea werneckii 引起黑癬（tinea nigra），侵犯手掌、足底的角質層，形成褐黑色斑塊，不感染毛髮。\n📚 出處：臨床微生物學「表淺性與皮膚性黴菌感染」章節：皮癬菌之毛髮侵犯型態（endothrix／ectothrix）"
   },
   {
    "n": 70,

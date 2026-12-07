@@ -138,7 +138,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt6'] = {
     "C. jeikeium",
     "C. urealyticum"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) C. ulcerans 不具嗜脂性，在一般血液培養基上即可良好生長，不需額外添加脂質。它可產生尿素酶，部分菌株帶有白喉毒素基因，屬人畜共通病原。\n❌ (B) C. diphtheriae 的 intermedius 生物型是白喉棒狀桿菌中具嗜脂性者，在一般培養基上菌落細小，添加脂質可促進生長。\n❌ (C) C. jeikeium 為典型的嗜脂性菌種，添加 Tween 80 等脂質後生長明顯改善，且常具多重抗藥性，多見於免疫低下病人。\n❌ (D) C. urealyticum 也是嗜脂性菌種，生長緩慢，具強尿素酶活性，與鹼性尿及結痂性膀胱炎有關。\n📚 出處：臨床微生物學「棒狀桿菌屬（Corynebacterium）」章節：嗜脂性與非嗜脂性菌種之分類"
   },
   {
    "n": 10,

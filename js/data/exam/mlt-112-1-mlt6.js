@@ -194,7 +194,8 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt6'] = {
     "對 0.04 units bacitracin 紙錠通常不會形成抑制環",
     "Pyrrolidonlyl arylamidase 反應呈紅色"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 葡萄球菌對 0.04 units 的 bacitracin 紙錠具抗性，通常不形成抑制環；微球菌（Micrococcus）則敏感、會出現抑制環，因此可用來區別兩者。\n❌ (A) lysostaphin 會切斷葡萄球菌細胞壁肽聚醣的五甘胺酸橋，使菌體溶解，所以葡萄球菌通常敏感、會形成抑制環。\n❌ (B) 葡萄球菌對 100 μg furazolidone 敏感，會形成抑制環；具抗性而不形成抑制環的是微球菌。\n❌ (D) PYR 試驗呈紅色為陽性，但葡萄球菌屬的結果因菌種而異，例如 S. aureus 為陰性，S. lugdunensis、S. haemolyticus 等多為陽性，不能當作全屬的共同特徵。\n📚 出處：臨床微生物學「葡萄球菌與微球菌」章節：Staphylococcus 與 Micrococcus 之鑑別試驗"
   },
   {
    "n": 14,

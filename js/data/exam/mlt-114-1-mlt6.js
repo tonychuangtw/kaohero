@@ -306,7 +306,8 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
     "nitrate reduction",
     "生長在綿羊血培養基（SBA）"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Brucella 與 Acinetobacter 都是革蘭氏陰性、不具運動性的球桿菌，容易混淆。Brucella 通常可還原硝酸鹽，Acinetobacter 則通常為陰性，因此硝酸鹽還原試驗最能區別兩者。另外 Brucella 的氧化酶多為陽性，Acinetobacter 為陰性，也可輔助鑑別。\n❌ (A) 兩者都不具運動性，運動性試驗結果相同，沒有鑑別力。\n❌ (B) Brucella 的尿素酶多為陽性，但 Acinetobacter 的結果隨菌株而異，部分菌株也可呈陽性，區別力不如硝酸鹽還原。\n❌ (D) 兩者都能生長在綿羊血培養基上，只是 Brucella 生長較慢、菌落較小，能否生長並不能區分。\n📚 出處：臨床微生物學「Brucella 屬」章節：布氏桿菌與相似革蘭氏陰性球桿菌之鑑別"
   },
   {
    "n": 22,

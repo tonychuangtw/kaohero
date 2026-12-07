@@ -926,7 +926,8 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "Helix pomnatia",
     "Viciagraminea"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Dolichos biflorus（雙花扁豆）種子的萃取液能與 N-乙醯半乳糖胺結合，經適當稀釋後只凝集 A₁ 紅血球而不凝集 A₂ 紅血球，因此作為 anti-A₁ lectin，用來區分 A₁ 與 A₂ 亞型。\n❌ (A) Ulex europaeus（荊豆）的 lectin 辨識 L-岩藻糖，具有 anti-H 活性，與 O 型及 A₂ 紅血球反應最強。\n❌ (C) Helix pomatia 是蝸牛而非植物，其凝集素具有 anti-A 活性，無法專一辨識 A₁。\n❌ (D) Vicia graminea 的 lectin 具有 anti-N 活性，用於 MNS 血型系統的 N 抗原檢測。\n📚 出處：血庫學「ABO 血型系統」章節：凝集素（lectin）之專一性與 A 亞型鑑別"
   },
   {
    "n": 66,

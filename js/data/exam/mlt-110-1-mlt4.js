@@ -545,7 +545,8 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt4'] = {
     "Anti-SS-B (La)／Sjögren’s syndrome"
    ],
    "a": 0,
-   "fig": "img/q/110020_308_66_38.webp"
+   "fig": "img/q/110020_308_66_38.webp",
+   "exp": "✅ (A) 圖中箭頭所指的細胞核內散布許多細小螢光顆粒，屬斑點型（speckled）。Anti-dsDNA 的抗原是均勻分布於染色質的雙股 DNA，典型呈現均質型（homogeneous）或周邊型（peripheral），因此與此圖最不相符。\n❌ (B) Anti-Scl-70 的抗原為 DNA 拓撲異構酶 I，與硬皮症相關，螢光可呈現細緻的斑點樣顆粒，仍可能出現類似圖形。\n❌ (C) Anti-centromere 與 CREST 症候群相關，螢光為核內多個分離的小亮點（discrete speckled），同屬顆粒狀表現，可能性高於 anti-dsDNA。\n❌ (D) Anti-SS-B（La）辨識可萃取性核抗原，與修格蘭氏症候群相關，典型即為斑點型。\n📚 出處：臨床血清免疫學「自體免疫疾病」章節：抗核抗體間接免疫螢光圖形與對應自體抗體"
   },
   {
    "n": 39,
