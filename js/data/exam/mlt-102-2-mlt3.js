@@ -600,7 +600,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt3'] = {
     "HDL→LDL→VLDL→chylomicron",
     "LDL→HDL→VLDL→chylomicron"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 鹼性環境下脂蛋白帶負電，由陰極端的原點往陽極移動。chylomicron 幾乎留在原點，LDL 位於 β 區，VLDL 位於 pre-β 區，HDL 位於 α 區且跑最快，故順序為 chylomicron→LDL→VLDL→HDL。\n❌ (A) VLDL 屬 pre-β 脂蛋白，泳動比 LDL 快，不會排在最靠近陰極處；留在原點的是 chylomicron。\n❌ (C) HDL 為 α 脂蛋白，移動最快、最靠近陽極；chylomicron 則在原點，此選項把兩端位置顛倒。\n❌ (D) HDL 應在最靠近陽極處，chylomicron 應在最靠近陰極的原點，此選項兩者位置皆錯。\n📚 出處：臨床生化學－脂質與脂蛋白，脂蛋白電泳分類（原點、β、pre-β、α 區帶）"
   },
   {
    "n": 43,

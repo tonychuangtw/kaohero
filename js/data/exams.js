@@ -8284,7 +8284,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（六）",
   "label": "115 年第一次　醫學（六）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 100
  },
  {
@@ -21612,7 +21612,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血液學與血庫學",
   "label": "104 年第二次　臨床血液學與血庫學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -21738,7 +21738,7 @@ window.APP_EXAMS = [
   "subjName": "醫學分子檢驗學與臨床鏡檢學",
   "label": "103 年第一次　醫學分子檢驗學與臨床鏡檢學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -21766,7 +21766,7 @@ window.APP_EXAMS = [
   "subjName": "臨床生理學與病理學",
   "label": "103 年第二次　臨床生理學與病理學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -21962,7 +21962,7 @@ window.APP_EXAMS = [
   "subjName": "生物化學與臨床生化學",
   "label": "102 年第二次　生物化學與臨床生化學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -22004,7 +22004,7 @@ window.APP_EXAMS = [
   "subjName": "微生物學與臨床微生物學",
   "label": "102 年第二次　微生物學與臨床微生物學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -52972,7 +52972,7 @@ window.APP_EXAMS = [
   "subjName": "會計學大意",
   "label": "105 年　初等考試　會計學大意",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -74014,7 +74014,7 @@ window.APP_EXAMS = [
   "subjName": "稅務相關法規概要",
   "label": "105 年　記帳士　稅務相關法規概要",
   "n": 50,
-  "exp": 42,
+  "exp": 43,
   "mins": 60
  },
  {
@@ -74462,7 +74462,7 @@ window.APP_EXAMS = [
   "subjName": "消防法規概要",
   "label": "111 年　消防設備士　消防法規概要",
   "n": 40,
-  "exp": 34,
+  "exp": 35,
   "mins": 120
  },
  {

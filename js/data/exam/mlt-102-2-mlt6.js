@@ -586,7 +586,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
     "Burkholderia pseudomallei",
     "Stenotrophomonas maltophilia"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Burkholderia pseudomallei 的外膜脂多醣經修飾而負電荷減少，帶正電的 polymyxin 難以結合，因此對 polymyxin B 與 colistin 具先天抗藥性，這也是 Burkholderia 屬的重要鑑別特徵。\n❌ (A) Pseudomonas aeruginosa 通常對 polymyxin 具感受性，colistin 可用於治療多重抗藥性菌株。\n❌ (B) Pseudomonas fluorescens 與綠膿桿菌同屬螢光假單胞菌群，大多對 polymyxin 具感受性。\n❌ (D) Stenotrophomonas maltophilia 的先天抗藥以 carbapenem 類為代表，對 polymyxin 則多數菌株具感受性，不像 Burkholderia 屬為先天抗藥。\n📚 出處：臨床微生物學－非發酵性革蘭氏陰性桿菌，Burkholderia 與 Pseudomonas 之 polymyxin 感受性鑑別"
   },
   {
    "n": 42,

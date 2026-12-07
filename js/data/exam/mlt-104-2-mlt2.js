@@ -1025,7 +1025,8 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
     "r’r’",
     "r”r”"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) R¹R¹ 的基因型為 DCe/DCe，紅血球表現 D、C、e，缺乏 E 與 c 抗原，接觸 E＋、c＋血液後可同時產生 anti-E 與 anti-c；且 R¹R¹ 是國人最常見的 Rh 表現型，因此最可能。\n❌ (B) R²R² 為 DcE/DcE，本身帶有 c 與 E 抗原，不會產生同種 anti-E 與 anti-c，缺的是 C 與 e。\n❌ (C) r’r’ 為 dCe/dCe，雖然也缺 E 與 c，但屬 D 陰性且在國人中極為罕見，不是最可能的血型。\n❌ (D) r”r” 為 dcE/dcE，本身帶有 c 與 E 抗原，不會產生這兩種同種抗體。\n📚 出處：血庫學－Rh 血型系統，Fisher-Race 與 Wiener 命名對照及 Rh 同種抗體之產生"
   },
   {
    "n": 73,
