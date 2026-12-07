@@ -1066,7 +1066,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
     "後牙"
    ],
    "a": 2,
-   "fig": "img/q/115090_304_0305_74.webp"
+   "fig": "img/q/115090_304_0305_74.webp",
+   "exp": "✅ (C) 圖為下顎邊緣運動多面體，A 為最大咬頭嵌合位，A 到 G 是下顎前伸時下門齒沿上門齒舌側滑行至切端相對的路徑，由前牙引導。越過 G 後前牙已脫離引導，繼續前伸到最前方的 H，路徑不再由前牙決定。\n❌ (A) 下顎前伸時髁頭須沿關節結節向前下方滑動，顎關節的形態與韌帶限制會影響路徑與終點。\n❌ (B) 下顎前伸由外翼肌等咀嚼肌收縮帶動，肌肉作用會影響此段移動。\n❌ (D) 前牙脫離引導後，下顎繼續前伸時轉由後牙接觸決定上方邊界，故受後牙影響。\n📚 出處：Okeson《Management of Temporomandibular Disorders and Occlusion》－Mechanics of Mandibular Movement 章（上方接觸邊緣運動）。"
   },
   {
    "n": 76,

@@ -8326,7 +8326,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（三）",
   "label": "115 年第二次　醫學（三）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 100
  },
  {
@@ -10454,7 +10454,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（五）",
   "label": "115 年第二次　牙醫學（五）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -10468,7 +10468,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（六）",
   "label": "115 年第二次　牙醫學（六）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -36970,7 +36970,7 @@ window.APP_EXAMS = [
   "subjName": "國文",
   "label": "103 年　高考三級　國文",
   "n": 10,
-  "exp": 8,
+  "exp": 10,
   "mins": 30
  },
  {
@@ -37026,7 +37026,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學",
   "label": "103 年　高考三級　經濟學",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -37096,7 +37096,7 @@ window.APP_EXAMS = [
   "subjName": "會計學",
   "label": "103 年　高考三級　會計學",
   "n": 25,
-  "exp": 23,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -37110,7 +37110,7 @@ window.APP_EXAMS = [
   "subjName": "中級會計學",
   "label": "103 年　高考三級　中級會計學",
   "n": 20,
-  "exp": 16,
+  "exp": 19,
   "mins": 60
  },
  {
@@ -37124,7 +37124,7 @@ window.APP_EXAMS = [
   "subjName": "政府會計（會計組）",
   "label": "103 年　高考三級　政府會計（會計組）",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -37138,7 +37138,7 @@ window.APP_EXAMS = [
   "subjName": "成本與管理會計",
   "label": "103 年　高考三級　成本與管理會計",
   "n": 25,
-  "exp": 21,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -37194,7 +37194,7 @@ window.APP_EXAMS = [
   "subjName": "行政法（法制組）",
   "label": "103 年　高考三級　行政法（法制組）",
   "n": 25,
-  "exp": 21,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -37292,7 +37292,7 @@ window.APP_EXAMS = [
   "subjName": "行政法概要",
   "label": "103 年　普通考試　行政法概要",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -37376,7 +37376,7 @@ window.APP_EXAMS = [
   "subjName": "民法概要",
   "label": "103 年　普通考試　民法概要",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -37432,7 +37432,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學概要",
   "label": "103 年　普通考試　經濟學概要",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -37446,7 +37446,7 @@ window.APP_EXAMS = [
   "subjName": "政府會計概要",
   "label": "103 年　普通考試　政府會計概要",
   "n": 20,
-  "exp": 17,
+  "exp": 19,
   "mins": 60
  },
  {
@@ -37530,7 +37530,7 @@ window.APP_EXAMS = [
   "subjName": "有機化學概要",
   "label": "103 年　普通考試　有機化學概要",
   "n": 25,
-  "exp": 20,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -37670,7 +37670,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學",
   "label": "102 年　高考三級　經濟學",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -38174,7 +38174,7 @@ window.APP_EXAMS = [
   "subjName": "有機化學概要",
   "label": "102 年　普通考試　有機化學概要",
   "n": 25,
-  "exp": 20,
+  "exp": 25,
   "mins": 75
  },
  {
