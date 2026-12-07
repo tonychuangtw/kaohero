@@ -882,7 +882,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
     "Urografin®",
     "Triosil®",
     "Lipidolol®",
-    "Salagen ®"
+    "Salagen®"
    ],
    "a": 2,
    "exp": "✅ (C) Lipiodol 是碘化罌粟籽油，屬「脂溶性」顯影劑，是傳統唾液腺攝影常用的對比劑。\n❌ (A) Urografin 是水溶性顯影劑。\n❌ (B) Triosil 同樣是水溶性。\n❌ (D) Salagen 是刺激唾液分泌的藥物（pilocarpine），不是顯影劑。\n📚 出處：White and Pharoah, Oral Radiology，唾液腺攝影章節"

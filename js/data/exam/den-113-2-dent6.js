@@ -883,8 +883,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent6'] = {
    "o": [
     "alpha-level",
     "beta-level",
-    "gamma-levelp",
-    "-value"
+    "gamma-level",
+    "p-value"
    ],
    "a": 3,
    "exp": "✅ (D) 這個定義描述的正是 p 值：在虛無假說為真的前提下，得到「與觀察結果一樣極端或更極端」之資料的機率總和；p 值愈小，表示觀察到的結果在虛無假說下愈不可能出現。\n❌ (A) alpha 是研究者事先設定的顯著水準（拒絕門檻），是決策標準而非由資料算出的機率。\n❌ (B) beta 是型二錯誤的機率，1 減去它即為檢定力。\n❌ (C) 統計檢定中並沒有「gamma-level」這個名詞。\n📚 出處：Gordis, Epidemiology, 6th ed.（Hypothesis testing and p-values）。"

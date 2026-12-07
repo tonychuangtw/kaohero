@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph4'] = {
     "Bokey® EM",
     "Glidiab®",
     "Phyllocontin®",
-    "®Takepron OD"
+    "Takepron® OD"
    ],
    "a": 2,
    "exp": "✅ (C) Phyllocontin® 是 aminophylline 的持續釋放錠，磨粉會破壞緩釋結構，不可經鼻胃管投與。\n❌ (A) Bokey® EM 為腸溶微粒膠囊，可打開將微粒（不磨碎）以水灌注。\n❌ (B) Glidiab®（gliclazide）為一般錠劑，可磨粉給予。\n❌ (D) Takepron® OD 為口崩錠，可分散於水中經管路投與。\n📚 出處：藥品磨粉與鼻胃管給藥參考；各藥仿單"

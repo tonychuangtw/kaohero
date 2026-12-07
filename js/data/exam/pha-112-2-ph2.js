@@ -879,8 +879,8 @@ window.APP_EXAM_PAPERS['pha-112-2-ph2'] = {
    "type": "single",
    "q": "下列生藥基原植物與主要作用之配對，何者正確？",
    "o": [
-    "Papaver somniferum－鎮痛－",
-    "Rauvolfia serpentina 縮瞳",
+    "Papaver somniferum－鎮痛",
+    "Rauvolfia serpentina－縮瞳",
     "Pausinystalia yohimbe－降壓",
     "Strychnos castelnaei－降血糖"
    ],

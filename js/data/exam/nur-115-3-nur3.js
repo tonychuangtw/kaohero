@@ -188,10 +188,10 @@ window.APP_EXAM_PAPERS['nur-115-3-nur3'] = {
    "type": "single",
    "q": "下列何類藥物不宜作為王先生控制血壓的藥物？",
    "o": [
-    "amlodipine（Norvasc®）®",
-    "furosemide（Lasix ）",
-    "prazosin（Minipress®）®",
-    "propranolol（Inderal ）"
+    "amlodipine（Norvasc®）",
+    "furosemide（Lasix®）",
+    "prazosin（Minipress®）",
+    "propranolol（Inderal®）"
    ],
    "a": 3,
    "exp": "✅ (D) Propranolol為非選擇性β阻斷劑，阻斷β₂受體可能引起支氣管收縮，不宜用於有氣喘病史者。\n❌ (A) Amlodipine為鈣離子通道阻斷劑，藉血管擴張降壓，無上述β₂阻斷作用。\n❌ (B) Furosemide為環利尿劑，氣喘本身不是其禁忌。\n❌ (C) Prazosin為α₁阻斷劑，可降低周邊阻力，並非藉阻斷支氣管β₂受體作用。\n📚 出處：降血壓藥理學—非選擇性β阻斷劑與氣喘禁忌。"
@@ -205,7 +205,7 @@ window.APP_EXAM_PAPERS['nur-115-3-nur3'] = {
     "為促進血液循環，可以多按摩下肢",
     "為促進血液回流，可抬高患肢",
     "為避免下肢壓力增加，不宜穿彈性襪",
-    "為促進下肢活動，坐姿可雙腳交叉®"
+    "為促進下肢活動，坐姿可雙腳交叉"
    ],
    "a": 1,
    "exp": "✅ (B) 抬高患肢有助靜脈回流，可減輕下肢腫脹與不適。\n❌ (A) 不宜按摩疑有血栓的肢體，應避免可能使血栓移動的操作。\n❌ (C) 彈性襪並非一律禁用，可依循環狀況及醫囑評估，用於控制症狀。\n❌ (D) 翹腳或交叉雙腿可能壓迫靜脈、妨礙回流，應避免長時間維持。\n📚 出處：深部靜脈血栓護理—患肢抬高、避免按摩及靜脈回流維護。"
@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['nur-115-3-nur3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是 doxorubicin（Adriamycin ）最適切的給藥途徑？",
+   "q": "下列何者是 doxorubicin（Adriamycin®）最適切的給藥途徑？",
    "o": [
     "口服",
     "Ommaya",

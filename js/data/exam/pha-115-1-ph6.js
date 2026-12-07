@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph6'] = {
    "type": "single",
    "q": "下列何者得申請電視廣告？",
    "o": [
-    "流感疫苗®",
+    "流感疫苗",
     "威而鋼錠劑（Viagra® tablet）",
     "日拋型拋棄式隱形眼鏡",
     "抗生素製劑"

@@ -726,8 +726,8 @@ window.APP_EXAM_PAPERS['pha-113-2-ph2'] = {
    "q": "下列何者可作為insect antifeedant？",
    "o": [
     "glycyrrhetic acid",
-    "diosgeninβ",
-    "-sitosterol",
+    "diosgenin",
+    "β-sitosterol",
     "azadirachtin"
    ],
    "a": 3,
@@ -980,8 +980,8 @@ window.APP_EXAM_PAPERS['pha-113-2-ph2'] = {
    "type": "single",
    "q": "下列溫裏藥之成分中，何者不具揮發性？",
    "o": [
-    "anetholel",
-    "-asarinin",
+    "anethole",
+    "l-asarinin",
     "β-caryophyllene",
     "zingiberene"
    ],
@@ -1023,8 +1023,8 @@ window.APP_EXAM_PAPERS['pha-113-2-ph2'] = {
    "q": "下列何者為細柱五加根皮所含之phenylpropanoid glycosides成分？",
    "o": [
     "eleutheroside A",
-    "syringinβ",
-    "-eudesmol",
+    "syringin",
+    "β-eudesmol",
     "atractylon"
    ],
    "a": 1,

@@ -1284,8 +1284,8 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "o": [
     "glycogen",
     "choline",
-    "sphingolipid N",
-    "-acetylglutamate"
+    "sphingolipid",
+    "N-acetylglutamate"
    ],
    "a": 2,
    "exp": "✅ (C) 神經鞘脂：高雪氏症是葡萄糖腦苷脂酶缺乏，使葡萄糖腦苷脂（一種神經鞘脂）堆積於巨噬細胞，造成肝脾腫大、貧血與骨病變。\n❌ (A) 肝醣：肝醣堆積屬肝醣儲積症（如龐貝氏症）。\n❌ (B) 膽鹼：膽鹼代謝異常不屬溶小體儲積症。\n❌ (D) N-乙醯麩胺酸：是尿素循環中胺甲醯磷酸合成酶的活化劑，其缺乏造成高血氨而非儲積。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，神經鞘脂代謝異常表；Harrison《Principles of Internal Medicine》第 21 版。"

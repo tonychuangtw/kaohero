@@ -242,7 +242,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e029'] = {
     "vi 與 vo 的週期相同",
     "vo 的最小值為 1 V",
     "vo 的最大值為 2 V",
-    "vo 的平均值> 0 VC1+vi vo1V－"
+    "vo 的平均值> 0 V"
    ],
    "a": 2,
    "fig": "img/q/108010_515_0702_16.webp",

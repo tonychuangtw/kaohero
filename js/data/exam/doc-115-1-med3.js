@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "type": "single",
    "q": "有關特殊狀況下的急救，下列敘述何者正確？",
    "o": [
-    "電傷害（electric injury）時，同電量直流電比交流電容易產生心室顫動（ventricular fibrillation） o",
+    "電傷害（electric injury）時，同電量直流電比交流電容易產生心室顫動（ventricular fibrillation）",
     "體溫低於 32°C 的病人，其心電圖常可出現典型的 Osborn J waves",
     "治療高血鉀的藥物中，可以將鉀離子轉進細胞內的藥物，包括葡萄糖酸鈣、胰島素加葡萄糖及碳酸氫鈉等",
     "病人溺水後意識清楚沒有症狀應在醫院觀察 12 小時以上，以免發生病情惡化"

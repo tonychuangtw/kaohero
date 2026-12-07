@@ -679,10 +679,10 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
    "type": "single",
    "q": "下列那一組細菌與毒素的配對錯誤？",
    "o": [
-    "Clostridium perfringens－enterotoxin－",
-    "Clostridium difficile epsilon toxin",
-    "Clostridium botulinum－botulism toxin－",
-    "Clostridium tetani neurotoxin"
+    "Clostridium perfringens－enterotoxin",
+    "Clostridium difficile－epsilon toxin",
+    "Clostridium botulinum－botulism toxin",
+    "Clostridium tetani－neurotoxin"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：Clostridium difficile 的主要毒素為 toxin A（enterotoxin）與 toxin B（cytotoxin），並不產生 epsilon toxin；epsilon toxin 是 Clostridium perfringens type B、D 的毒素，故此配對錯誤。\n❌ (A) Clostridium perfringens 可產生 enterotoxin，引起食物中毒型腹瀉，配對正確。\n❌ (C) Clostridium botulinum 產生 botulinum toxin（肉毒桿菌毒素），造成肉毒中毒，配對正確。\n❌ (D) Clostridium tetani 產生 neurotoxin（tetanospasmin），造成破傷風，配對正確。\n📚 出處：臨床微生物學「梭狀芽胞桿菌」章節；Jawetz, Melnick & Adelberg's Medical Microbiology, Clostridium 各論。"

@@ -229,12 +229,12 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是四級銨鹽（quaternary ammonium salt）？＋ ＿＿＿ ＋ ＿＿＿ ＋ ＿＿＿ ＋",
+   "q": "下列何者是四級銨鹽（quaternary ammonium salt）？",
    "o": [
-    "(CH3CH2)4N Cl－",
-    "(CH3CH2)3NH Cl－",
-    "(CH3CH2)2NH2 Cl－",
-    "CH3CH2NH3 Cl－"
+    "(CH₃CH₂)₄N⁺Cl⁻",
+    "(CH₃CH₂)₃NH⁺Cl⁻",
+    "(CH₃CH₂)₂NH₂⁺Cl⁻",
+    "CH₃CH₂NH₃⁺Cl⁻"
    ],
    "a": 0,
    "exp": "✅ (A) 四級銨鹽的氮上接有四個烷基而帶正電，且無氫原子。\n❌ (B) 該離子氮上尚有一個氫，屬三級銨鹽。\n❌ (C) 氮上有兩個氫，屬二級銨鹽。\n❌ (D) 氮上有三個氫，屬一級銨鹽。\n📚 出處：有機化學－胺與銨鹽的分類。"

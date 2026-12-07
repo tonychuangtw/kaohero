@@ -418,7 +418,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot5'] = {
     "動態四指（dynamic quadripod）握法",
     "側邊四指（lateral quadripod）握法",
     "側邊三指（lateral tripod）握法",
-    "靜態三指（static tripod）握法®"
+    "靜態三指（static tripod）握法"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：靜態三指握法（static tripod）拇指、食指、中指呈靜態夾持，缺乏指間動態活動，屬未成熟或效率較差的握筆型態，故本項不屬於成熟型態。\n❌ (A) 動態四指握法為成熟握筆型態之一。\n❌ (B) 側邊四指握法為成熟握筆型態之一。\n❌ (C) 側邊三指握法為典型且成熟的握筆型態。\n📚 出處：小兒職能治療學／書寫發展與握筆姿勢分類"

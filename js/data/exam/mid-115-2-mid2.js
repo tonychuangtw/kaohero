@@ -234,7 +234,7 @@ window.APP_EXAM_PAPERS['mid-115-2-mid2'] = {
     "應採預留氣泡法並 90 度垂直注入肌肉",
     "應選擇號碼數小，管徑細且短的針頭",
     "注射部位選擇腹臀肌優於背臀肌",
-    "注射處以 75％酒精由內向外環形消毒 1 吋®"
+    "注射處以 75％酒精由內向外環形消毒 1 吋"
    ],
    "a": 2,
    "exp": "✅ (C) 腹臀肌注射區遠離坐骨神經及主要血管。病人明顯消瘦，選定部位後仍須評估肌肉厚度及適合的針長。\n❌ (A) 肌肉注射通常採90度進針，體型消瘦本身並非採預留氣泡法的依據。\n❌ (B) 針號越小，管徑越粗。針長則須足以到達肌層。\n❌ (D) 由內向外的方向正確，但依題採用的護理技術標準，消毒直徑應約3吋。\n📚 出處：肌肉注射技術（腹臀肌定位、針具選擇與皮膚準備）"
@@ -243,12 +243,12 @@ window.APP_EXAM_PAPERS['mid-115-2-mid2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "藥物醫囑為 Cefamezine （500 mg/vial）1000mg IV Q8H、magnesium oxide（250 mg/tab）2# P.O. QID、®Mosapride （FC Tab 5 mg）1# P.O. TIDAC、bisacodyl（10 mg/p.r. sup）1 supp. QD、warfarin（5mg/tab）1# P.O. QOD（單數日），現在時間為 1 月 2 日 9AM 病人用餐後，病人應口服的藥物種類及數量分別為多少？",
+   "q": "藥物醫囑為 Cefamezine®（500 mg/vial）1000mg IV Q8H、magnesium oxide（250 mg/tab）2# P.O. QID、Mosapride®（FC Tab 5 mg）1# P.O. TIDAC、bisacodyl（10 mg/p.r. sup）1 supp. QD、warfarin（5mg/tab）1# P.O. QOD（單數日），現在時間為 1 月 2 日 9AM 病人用餐後，病人應口服的藥物種類及數量分別為多少？",
    "o": [
     "3 種、4 顆",
     "2 種、3 顆",
     "4 種、5 顆",
-    "1 種、2 顆® ®"
+    "1 種、2 顆"
    ],
    "a": 3,
    "exp": "✅ (D) 1月2日上午餐後，此時應口服氧化鎂，每次2顆，共1種、2顆。QID表示每日四次，2#才是每次顆數。\n❌ (A) 三種口服藥中，mosapride須餐前服，warfarin限單數日，不能全部計入。\n❌ (B) 若把mosapride算成餐後藥，會多算1種、1顆。\n❌ (C) 醫囑中僅三種為口服藥。Cefamezine為靜脈注射，bisacodyl為直腸塞劑。\n📚 出處：給藥護理（醫囑縮寫、給藥途徑與給藥時間）"
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['mid-115-2-mid2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "醫囑：Cefamezine 1.5 gm 靜脈注射，而 Cefamezine 每瓶的劑量為 500 mg，助產師應準備多少瓶的®Cefamezine ？",
+   "q": "醫囑：Cefamezine® 1.5 gm 靜脈注射，而 Cefamezine® 每瓶的劑量為 500 mg，助產師應準備多少瓶的 Cefamezine®？",
    "o": [
     "0.03",
     "0.3",

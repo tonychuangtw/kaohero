@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
     "肌肉質量及全身水分減少，導致 digoxin 的血中濃度增加",
     "serum albumin 減少，導致血中 free phenytoin 濃度增加",
     "肝臟血流減少，肝臟代謝能力下降，導致 gentamicin 的血中濃度增加",
-    "腎臟血流減少，GFR 下降，導致 vancomycin 的血中濃度增加®"
+    "腎臟血流減少，GFR 下降，導致 vancomycin 的血中濃度增加"
    ],
    "a": 2,
    "exp": "✅ (C) 敘述錯誤。gentamicin 屬胺基醣苷類，在體內幾乎不被代謝，完全以原型由腎絲球過濾排除；它的血中濃度上升是因為腎功能下降，與肝血流或肝代謝無關。\n❌ (A) 敘述正確。digoxin 大量結合於骨骼肌，肌肉量與體液減少會使分布體積縮小、血中濃度上升。\n❌ (B) 敘述正確。白蛋白減少使 phenytoin 的結合位變少，游離型比例上升。\n❌ (D) 敘述正確。腎絲球過濾率下降使 vancomycin 的清除減慢，濃度上升。\n📚 出處：老年人生理變化對各類藥物藥動的影響，老年藥物治療學。"
@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
     "valsartan",
     "trichlormethiazide",
     "benidipine",
-    "lisinopril®"
+    "lisinopril"
    ],
    "a": 2,
    "exp": "✅ (C) 最不適當。benidipine 與病人已在服用的 amlodipine 同屬二氫吡啶類鈣離子管道阻斷劑，作用機轉完全相同；再加一種只會放大水腫與頭痛等副作用，卻不會帶來額外的降壓效益。\n❌ (A) valsartan 屬 ARB，與鈣離子管道阻斷劑併用是實證良好的組合，還能減輕其造成的腳踝水腫。\n❌ (B) trichlormethiazide 屬 thiazide 類利尿劑，機轉互補。\n❌ (D) lisinopril 屬 ACE 抑制劑，與鈣離子管道阻斷劑併用同樣是指引建議的搭配。\n📚 出處：抗高血壓藥物的合理併用組合，臨床藥物治療學。"
@@ -962,7 +962,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
     "CYP3A4/5 inhibition",
     "CYP2D6 inhibition",
     "CYP2C19 inhibition",
-    "altered gastric pH®"
+    "altered gastric pH"
    ],
    "a": 0,
    "exp": "✅ (A) 複方中的 ritonavir 是強效的 CYP3A4/5 抑制劑，加進來的目的本就是抑制 nirmatrelvir 的代謝以維持有效濃度；副作用是它同時抑制所有經 CYP3A 代謝的併用藥物，造成大量交互作用。\n❌ (B) ritonavir 對 CYP2D6 雖有部分影響，但不是主要機轉。\n❌ (C) 它對 CYP2C19 反而偏向誘導，並非主要的交互作用來源。\n❌ (D) 這個複方不改變胃酸酸鹼值。\n📚 出處：Nirmatrelvir/ritonavir 的交互作用機轉，臨床藥物治療學。"

@@ -103,12 +103,12 @@ window.APP_EXAM_PAPERS['rt-114-2-rt4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "在肺臟內zone 3肺泡的肺動脈壓（P a）、肺靜脈壓（P v）及肺泡壓（P A）之大小關係為何？",
+   "q": "在肺臟內zone 3肺泡的肺動脈壓（Pa）、肺靜脈壓（Pv）及肺泡壓（PA）之大小關係為何？",
    "o": [
-    "P A＞P v＞P a",
-    "P A＞P a＞P v",
-    "P a＞P A＞P v",
-    "P a＞P v＞P A"
+    "PA＞Pv＞Pa",
+    "PA＞Pa＞Pv",
+    "Pa＞PA＞Pv",
+    "Pa＞Pv＞PA"
    ],
    "a": 3,
    "exp": "✅ (D) West 第 3 區的肺動脈壓＞肺靜脈壓＞肺泡壓。血管兩端壓力都高於肺泡壓，血流可持續通過。\n❌ (A) 此排列使肺靜脈壓高於肺動脈壓，與正常肺循環血流方向不符。\n❌ (B) 肺泡壓＞肺動脈壓＞肺靜脈壓是第 1 區。\n❌ (C) 肺動脈壓＞肺泡壓＞肺靜脈壓是第 2 區。\n📚 出處：West 肺血流分區模型"
@@ -117,12 +117,12 @@ window.APP_EXAM_PAPERS['rt-114-2-rt4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是經呼吸系統壓（transrespiratory pressure [P TR]）？（P awo - Mouth or airway pressure，P bs - Body surface pressure，P alv - Alveolar pressure，P pl - Pleural pressure）",
+   "q": "下列何者是經呼吸系統壓（transrespiratory pressure [PTR]）？（Pawo - Mouth or airway pressure，Pbs - Body surface pressure，Palv - Alveolar pressure，Ppl - Pleural pressure）",
    "o": [
-    "P awo–P bs",
-    "P awo–P alv",
-    "P awo–P pl",
-    "P bs–P pl"
+    "Pawo–Pbs",
+    "Pawo–Palv",
+    "Pawo–Ppl",
+    "Pbs–Ppl"
    ],
    "a": 0,
    "exp": "✅ (A) 整個呼吸系統的兩端是氣道開口與體表，因此經呼吸系統壓＝Pawo－Pbs。\n❌ (B) Pawo－Palv 是氣道開口至肺泡的壓差，稱為經氣道壓。\n❌ (C) 以肋膜壓為終點，未包含胸壁至體表這一段。\n❌ (D) 胸壁的內外壓差為 Ppl－Pbs，選項將相減方向顛倒。\n📚 出處：呼吸力學的壓差定義與壓力測量位置"

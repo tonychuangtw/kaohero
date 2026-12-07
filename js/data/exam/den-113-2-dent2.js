@@ -50,9 +50,9 @@ window.APP_EXAM_PAPERS['den-113-2-dent2'] = {
    "type": "single",
    "q": "關於疾病病源的敘述，下列何者正確？",
    "o": [
-    "最常引起丹毒（erysipelas）的病原菌為金黃色葡萄球菌 （staphylococcus aureus）",
-    "膿疱病（impetigo）最常為細梭菌屬（ fusobacterium）的感染actinomyces）的感染",
-    "貓抓病（cat-scratch disease）最常為放線菌（",
+    "最常引起丹毒（erysipelas）的病原菌為金黃色葡萄球菌（staphylococcus aureus）",
+    "膿疱病（impetigo）最常為細梭菌屬（fusobacterium）的感染",
+    "貓抓病（cat-scratch disease）最常為放線菌（actinomyces）的感染",
     "口角炎（angular cheilitis）最常為白色念珠菌（candida albicans）的感染"
    ],
    "a": 3,
