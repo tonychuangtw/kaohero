@@ -256,7 +256,16 @@ Gulim 字型缺的 76 個常用字（列、不、率、量、度…）字形編�
 - `tools/tabfix.py out.json [pid…]` → `node tools/set-tab.js out.json [--figs <目錄>] --write`：題幹裡被壓成一行的表格照原卷分列
 - `tools/pdfdiff.py out.json [pid…]`：題庫與原卷逐題比字，`bank` 是題庫多出、`pdf` 是原卷多出（全站約 1 分鐘；教檢大段差異多是非選題）
 
+- `tools/textfix.js --write <pid>`、`breakfix.py`、`ghostfix.py`、`wrapfix.py`、`blankfix.py`、`underfix.py`、`circfix.py`：排版、換行、多出的填空線、折行、漏掉的填空、底線、圈號。用法在各檔檔頭
+- `tools/set-img2t.js 清單 [--write]`：照圖手抄選項／題幹的寫入工具，圖片題改回文字都用它
+- `tools/inline-img.py out.json [pid…]`：找夾在文字行裡的小圖（罕用字、PO₂、√2 常做成圖，轉檔後變空格或「（）」）；看過的圖記在 `inline-img-map.json`
+- `tools/thai-extract.py`＋`thai-fix.js`：泰文卷補聲調、去多餘空格（檔頭有說明）
+
 檢查抓不到、要知道的：
+- **補回掉的字或圖後要看舊詳解**：當初沒看到那個字寫的詳解可能整段錯，錯就刪 `q.exp` 重寫
+- **放回詳解佇列前先看跳過理由**：只放因缺圖、毀損跳過的，官方答案有爭議的不放
+- **待上架卷的圖線上 404 是正常的**，上架時才傳 R2
+- **圖右邊被切掉**：原卷的圖本身超出紙張，要用 pymupdf `extract_image` 直接抽圖
 - **題組缺文章但 psg-miss 沒報**：102 年國文卷的題號（含「第X題至第Y題」）是造字 U+E0C6～E0CF，工具認不出來，要看原卷
 - **從 PDF 補文章後先跑 `python3 tools/clean_compat.py --write`**，不然測試會擋相容區漢字
 - **沒過測試的題庫改動不要留在工作區**：worker 每卷都跑全站測試，別卷壞掉會讓它連敗 3 次收工（12/07）。改完測過立刻提交，新圖跟著一起推
