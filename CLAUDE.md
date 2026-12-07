@@ -243,6 +243,7 @@ Gulim 字型缺的 76 個常用字（列、不、率、量、度…）字形編�
 **整站比對原卷的工具**（新收考試 gen 之後依序跑，都用 `~/.venvs/pdf/bin/python`）：
 - `tools/supfix.py`：上下標還原（m2 → m²）。`tools/psg-miss.py out.json [pid…]`：題組缺文章
 - `tools/fig2text.py out.json [pid…]` → `node tools/set-fig2text.js out.json --write`：整題是圖、其實是純文字的題還原成文字
+- `tools/tabfix.py out.json [pid…]` → `node tools/set-tab.js out.json [--figs <目錄>] --write`：題幹裡被壓成一行的表格照原卷分列
 - `tools/pdfdiff.py out.json [pid…]`：題庫與原卷逐題比字，`bank` 是題庫多出、`pdf` 是原卷多出（全站約 1 分鐘；教檢大段差異多是非選題）
 
 檢查抓不到、要知道的：
