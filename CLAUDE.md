@@ -251,6 +251,7 @@ MingLiU 圈號 33627＝①…33636＝⑩；韓文 Batang 的字碼＝字形編�
 Gulim 字型缺的 76 個常用字（列、不、率、量、度…）字形編號對照在 `tools/gulim-gid.json`；認法是「下 何者」這種中間少一字。
 
 **整站比對原卷的工具**（新收考試 gen 之後依序跑，都用 `~/.venvs/pdf/bin/python`）：
+- `tools/supmiss.py out.json`：列出原卷有上標、題庫沒有的題（Qᴰ、血型 Jkᵃ、e^(−t) 這類 supfix 放不回去的），逐題對原卷用 set-img2t 改
 - `tools/supfix.py`：上下標還原（m2 → m²）。`tools/psg-miss.py out.json [pid…]`：題組缺文章
 - `tools/fig2text.py out.json [pid…]` → `node tools/set-fig2text.js out.json --write`：整題是圖、其實是純文字的題還原成文字
 - `tools/tabfix.py out.json [pid…]` → `node tools/set-tab.js out.json [--figs <目錄>] --write`：題幹裡被壓成一行的表格照原卷分列
@@ -459,7 +460,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 - **以後**：
   1. 自己寫的腳本：`launch` 之後整段包 `try { … } finally { await browser.close() }`；自己 spawn 的 Chrome 加
      `process.on('exit', () => chrome.kill())`，`SIGINT`／`SIGTERM`／`uncaughtException` 也先 `chrome.kill()` 再 `process.exit`。
-  2. `test/smoke.mjs` 下次動到時補上第 1 點的 exit hook。
+  2. `test/smoke.mjs` 已照第 1 點加好 exit hook，別拿掉。
   3. 每次跑完測試順手查一次上面那行 `pgrep`。有本線留下的（`readlink /proc/<pid>/cwd` 在 kaoguhero 或本線 scratchpad）
      就 `kill <pid>`，子程序會跟著結束。
 
