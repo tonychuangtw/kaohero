@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['slp-112-2-slp1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下 咽 縮 肌 （ inferior pharyngeal constrictor muscle ） 是 由 那 兩 個 肌 肉 共 同 組 成 的 ？ ① 環 咽 肌（cricopharyngeal muscle） ②耳咽管咽肌（salpingopharyngeal muscle） ③甲咽肌（thyropharyngeal muscle） ④莖突咽肌（stylopharyngeal muscle）",
+   "q": "下咽縮肌（inferior pharyngeal constrictor muscle）是由那兩個肌肉共同組成的？①環咽肌（cricopharyngeal muscle） ②耳咽管咽肌（salpingopharyngeal muscle） ③甲咽肌（thyropharyngeal muscle） ④莖突咽肌（stylopharyngeal muscle）",
    "o": [
     "①②",
     "②③",
@@ -682,7 +682,7 @@ window.APP_EXAM_PAPERS['slp-112-2-slp1'] = {
    "o": [
     "主要有兩個學派理論，包括結構估計理論（structure estimation theories）和脈絡調整理論（contextual tuning theories）",
     "聽者對不同說話者所產生的語音會依照說話者的口道和聲帶音源特性差異，作校正程序以取得說者欲傳達的語音類別訊息",
-    "脈 絡 調 整 理 論 認 為 多 變 的 語 音 信 號 中 聲 學 變 項 和 語 音 知 覺 間 具 不 變 性 （ acoustic-phonetic invariance），聽者在聆聽多位或單一說話者時的辨識正確率相似",
+    "脈絡調整理論認為多變的語音信號中聲學變項和語音知覺間具不變性（acoustic-phonetic invariance），聽者在聆聽多位或單一說話者時的辨識正確率相似",
     "結構估計理論認為聽者單由語音刺激中的聲學特性即可達成說話者的正規化，屬於內在、靜態性理論"
    ],
    "a": 2,

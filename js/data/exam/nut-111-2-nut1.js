@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "關於糖質新生起始步驟：丙酮酸（pyruvate）轉變為草醯醋酸（OAA）反應（pyruvate + CO₂ + ATP→ OAA + ADP + Pi）， 下 列 敘 述 何 者 正 確？ ① 此 反 應 由 磷 酸 烯 醇 丙 酮 酸 羧 基 激 酶（phosphoenolpyruvate carboxykinase）所催化 ② 催化此反應之酵素受高濃度乙醯-輔酶 A（acetyl CoA）活化 ③ 吡哆醛磷酸（PLP）為此催化反應所必需 ④ 此反應由丙酮酸羧化酶（pyruvate carboxylase）所催化",
+   "q": "關於糖質新生起始步驟：丙酮酸（pyruvate）轉變為草醯醋酸（OAA）反應（pyruvate + CO₂ + ATP→ OAA + ADP + Pi），下列敘述何者正確？①此反應由磷酸烯醇丙酮酸羧基激酶（phosphoenolpyruvate carboxykinase）所催化 ②催化此反應之酵素受高濃度乙醯-輔酶 A（acetyl CoA）活化 ③吡哆醛磷酸（PLP）為此催化反應所必需 ④此反應由丙酮酸羧化酶（pyruvate carboxylase）所催化",
    "o": [
     "①③",
     "①②",

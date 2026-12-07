@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tea-105-1-t2007'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "依 照 皮 亞 傑 (J. Piaget) 對 知 識 的 分 類 觀 點 ， 下 列 何 者 為 「 邏 輯 - 數 學 性 知 識 」(logic-mathematical knowledge)？",
+   "q": "依照皮亞傑 (J. Piaget) 對知識的分類觀點，下列何者為「邏輯 - 數學性知識」(logic-mathematical knowledge)？",
    "o": [
     "棒球是硬的",
     "星期日不用上學",

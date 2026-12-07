@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下 列 何 種 計 算 機 架 構 主 要 以 「 零 位 址 指 令 （ Zero-address Instruction ） 」 來 進 行 「 資 料 定 址 （ Data Addressing）」？",
+   "q": "下列何種計算機架構主要以「零位址指令（Zero-address Instruction）」來進行「資料定址（Data Addressing）」？",
    "o": [
     "暫存器對暫存器（Register-to-register）",
     "記憶體對記憶體（Memory-to-memory）",

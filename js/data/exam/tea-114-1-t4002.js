@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tea-114-1-t4002'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "小 恩 得 到 校 內 英 文 演 講 冠 軍 。 下 列 老 師 的 回 應 何 者 較 符 合 金 納 (H. Ginott)的鑑 賞 式 稱 讚 (appreciative praise)？",
+   "q": "小恩得到校內英文演講冠軍。下列老師的回應何者較符合金納 (H. Ginott)的鑑賞式稱讚 (appreciative praise)？",
    "o": [
     "「你表現比上屆冠軍還棒，老師很滿意。」",
     "「你真是厲害，果然是同學們的好榜樣。」",

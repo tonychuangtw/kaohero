@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['gao-114-1-g024'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "全球生物多樣性框架設定 2030 年至少要求 30%的陸域及海域受到有效保護，但至 2024 年 8 月的統 計 ， 海 洋 保 護 區 及 海 洋 其 他 有 效 以 區 域 為 基 礎 的 保 育 措 施 （ Other Effective Area-Based Conservation Measures, OECM）覆蓋面積僅占全球面積的多少百分比？",
+   "q": "全球生物多樣性框架設定 2030 年至少要求 30%的陸域及海域受到有效保護，但至 2024 年 8 月的統計，海洋保護區及海洋其他有效以區域為基礎的保育措施（Other Effective Area-Based Conservation Measures, OECM）覆蓋面積僅占全球面積的多少百分比？",
    "o": [
     "4%",
     "8%",

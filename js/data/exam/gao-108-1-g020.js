@@ -148,7 +148,7 @@ window.APP_EXAM_PAPERS['gao-108-1-g020'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "令 y = a cos(3x) + b sin(3x) + c cos(4 x) 為 微 分 方 程 式 y′′ + 9 y = 14 cos(4 x) 之 解 ， 其 中 y (0) = 0 ，y′(0) = 3 ，求 a+b+c 值？",
+   "q": "令 y = a cos(3x) + b sin(3x) + c cos(4 x) 為微分方程式 y′′ + 9 y = 14 cos(4 x) 之解，其中 y (0) = 0，y′(0) = 3，求 a+b+c 值？",
    "o": [
     "1",
     "3",

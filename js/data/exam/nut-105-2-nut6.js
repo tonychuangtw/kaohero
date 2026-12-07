@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "民 國 97 年 間 發 生 中 國 大 陸 三 鹿 集 團 奶 粉 非 法 添 加 三 聚 氰 胺 事 件 後 ， 國 際 食 品 標 準 委 員 會（Codex Alimentarius Commission）規定一般食品的三聚氰胺含量限制為何？",
+   "q": "民國 97 年間發生中國大陸三鹿集團奶粉非法添加三聚氰胺事件後，國際食品標準委員會（Codex Alimentarius Commission）規定一般食品的三聚氰胺含量限制為何？",
    "o": [
     "不得檢出",
     "0.5 ppm",

@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['nut-109-1-nut2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下 列 有 關 維 生 素 缺 乏 與 疾 病 的 組 合 ， 何 者 正 確 ？ ①thiamin ， Wernicke-Korsakoff syndrome②thiamin ，beriberi ③riboflavin，beriberi ④riboflavin ，angular stomatitis ⑤niacin ，pellagra⑥ niacin，carpal tunnel syndrome",
+   "q": "下列有關維生素缺乏與疾病的組合，何者正確？①thiamin，Wernicke-Korsakoff syndrome②thiamin，beriberi ③riboflavin，beriberi ④riboflavin，angular stomatitis ⑤niacin，pellagra⑥ niacin，carpal tunnel syndrome",
    "o": [
     "①④⑤⑥",
     "②③④⑤",

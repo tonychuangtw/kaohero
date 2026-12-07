@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "有 一 個 中 風 病 人 ， 視 力 及 聽 力 均 正 常 ， 在 波 士 頓 失 語 症 診 斷 測 驗 （ Boston Diagnostic Aphasia Examination, BDAE）上的表現如下：圖物唸名測驗（confrontation naming）分測驗得滿分，在語詞理解（word comprehension）得零分。請問他最可能的診斷是什麼？",
+   "q": "有一個中風病人，視力及聽力均正常，在波士頓失語症診斷測驗（Boston Diagnostic Aphasia Examination, BDAE）上的表現如下：圖物唸名測驗（confrontation naming）分測驗得滿分，在語詞理解（word comprehension）得零分。請問他最可能的診斷是什麼？",
    "o": [
     "失智症（dementia）",
     "渥尼克失語症（Wernicke's aphasia）",

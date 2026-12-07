@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['chu-113-1-e025'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下 列 那 一 項 圖 書 資 訊 界 制 訂 的 知 識 本 體 源 自 於 書 目 紀 錄 功 能 需 求 （ Functional Requirements for Bibliographic Records, FRBR），主要是用來表徵（represent）連續性資源（continuing resources）的書目資訊？",
+   "q": "下列那一項圖書資訊界制訂的知識本體源自於書目紀錄功能需求（Functional Requirements for Bibliographic Records, FRBR），主要是用來表徵（represent）連續性資源（continuing resources）的書目資訊？",
    "o": [
     "BIBFRAME",
     "FRAD",

@@ -311,7 +311,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e029'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "一 維 持 工 作 於 飽 和 模 式 （ Saturation Mode ） 的 MOSFET ， 若 其 汲 極 電 流 ID 增 為 4 倍 ， 則 其 轉 導（Transconductance）參數 gm 的值會如何變化？",
+   "q": "一維持工作於飽和模式（Saturation Mode）的 MOSFET，若其汲極電流 ID 增為 4 倍，則其轉導（Transconductance）參數 gm 的值會如何變化？",
    "o": [
     "增為 4 倍",
     "增為 2 倍",

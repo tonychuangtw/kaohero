@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['opt-108-1-opt4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "有 關 斜 向 軸 （ axes oblique ） 處 方 所 導 致 的 垂 直 不 平 衡 （ vertical imbalance ）， 患 者 的 眼 鏡 OD ：+1.00DS/+4.00DC×060；OS：+0.25DS/+1.00DC×120；子片降距（seg drop）：3 mm；閱讀高度在子片頂端下方 5 mm，此處方導致的垂直稜鏡總量和方向為下列何者？",
+   "q": "有關斜向軸（axes oblique）處方所導致的垂直不平衡（vertical imbalance），患者的眼鏡 OD：+1.00DS/+4.00DC×060；OS：+0.25DS/+1.00DC×120；子片降距（seg drop）：3 mm；閱讀高度在子片頂端下方 5 mm，此處方導致的垂直稜鏡總量和方向為下列何者？",
    "o": [
     "2.0△基底朝上",
     "2.0△基底朝下",

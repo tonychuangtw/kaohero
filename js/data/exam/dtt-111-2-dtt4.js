@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['dtt-111-2-dtt4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下 列 有 關四 環 擴張 裝 置（ quad-helix appliance）的 敘 述，下 列 何者 正確 ？ ① 適用 於 牙弓 狹 窄病例② 常 用 於下 顎 牙弓 擴 張 ③ 可 撐開 腭 正中 骨 縫（ midpalatal suture）",
+   "q": "下列有關四環擴張裝置（quad-helix appliance）的敘述，下列何者正確？①適用於牙弓狹窄病例②常用於下顎牙弓擴張 ③可撐開腭正中骨縫（midpalatal suture）",
    "o": [
     "僅①②",
     "僅①③",

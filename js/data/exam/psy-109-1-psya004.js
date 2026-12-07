@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psya004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下 列 何 者 不 屬 於 一 般 性 格 和 社 會 心 理 觀 點 解 釋 犯 罪 行 為 （ General Personality and Social Psychological Perspective on Criminal Conduct, GPSPP）所認為的三類直接導致犯罪的因子（causal factors）？",
+   "q": "下列何者不屬於一般性格和社會心理觀點解釋犯罪行為（General Personality and Social Psychological Perspective on Criminal Conduct, GPSPP）所認為的三類直接導致犯罪的因子（causal factors）？",
    "o": [
     "犯罪當下之立即情境（immediate situation），如：高風險情境",
     "早年生命經驗的問題（early childhood experiences），如：家暴",

@@ -282,7 +282,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psya002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下 列 何 者 不 屬 於 早 期 發 病 之 阿 茲 海 默 氏 病 （ Alzheimer’s disease ） 造 成 的 神 經 認 知 疾 患（neurocognitive disorder）可能發生的基因突變（mutation）？",
+   "q": "下列何者不屬於早期發病之阿茲海默氏病（Alzheimer’s disease）造成的神經認知疾患（neurocognitive disorder）可能發生的基因突變（mutation）？",
    "o": [
     "The granulin gene（GRN）",
     "Amyloid precursor protein（APP）",

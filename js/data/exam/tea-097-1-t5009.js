@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['tea-097-1-t5009'] = {
    "type": "single",
    "q": "在評量小玉「四則運算的應用問題」時，教師視小玉的回答狀況，提供簡單回饋、題意說明、關鍵要素提示和直接教學這四種層次的提示，如此的作法符合下列哪一種敘述？",
    "o": [
-    "係 根 據 學 生 學 習 的 課 程 內 容 ， 評 量 學 生 的 學 習 結 果 ， 是 一 種 課 程 本 位 評 量(curriculum-based assessment)",
+    "係根據學生學習的課程內容，評量學生的學習結果，是一種課程本位評量(curriculum-based assessment)",
     "係要求學生在真實情境中完成一項作業，是一種實作評量(performance-basedassessment)",
     "係符合近側發展區(zone of proximal development)與鷹架(scaffolding)的理念，是一種動態評量(dynamic assessment)",
     "係採取評量學生的功能性表現，是一種功能性評量(functional assessment)"

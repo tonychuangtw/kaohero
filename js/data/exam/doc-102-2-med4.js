@@ -474,7 +474,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下 列 那 些 先 天 性 代 謝 疾 病 ， 病 人 身 體 及 尿 液 容 易 有 特 殊 的 味 道 產 生 ？ ① isovaleric acidemia ②galactosemia ③maple syrup urine disease ④methylmalonic acidemia",
+   "q": "下列那些先天性代謝疾病，病人身體及尿液容易有特殊的味道產生？① isovaleric acidemia ②galactosemia ③maple syrup urine disease ④methylmalonic acidemia",
    "o": [
     "①②",
     "①③",
@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "一位 40 歲女性，突發頭痛、暈眩至急診，腦部磁振造影顯示有右側延腦外側梗塞（right lateral medullary infarction），病人會有下列那些症狀表現？ ① 右側肢體的痛感下降 ② 右側臉的痛感下 降 ③ 右側肢體失調（dysmetria） ④ 右側肢體無力",
+   "q": "一位 40 歲女性，突發頭痛、暈眩至急診，腦部磁振造影顯示有右側延腦外側梗塞（right lateral medullary infarction），病人會有下列那些症狀表現？ ① 右側肢體的痛感下降 ② 右側臉的痛感下降 ③右側肢體失調（dysmetria） ④ 右側肢體無力",
    "o": [
     "①③",
     "②④",

@@ -128,7 +128,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb003'] = {
     "堅定（firm）",
     "可行性（feasibility）",
     "反饋（feedback）",
-    "彈性（flexibility）1 07 年 公 務 人 員 特 種 考 試 關 務 人 員 、"
+    "彈性（flexibility）"
    ],
    "a": 3
   },

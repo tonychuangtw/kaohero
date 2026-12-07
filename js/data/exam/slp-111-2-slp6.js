@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "患有創傷性腦傷的陳先生正處於認知復原的中期（Rancho 認知功能四和五級），DeRuyter 和 Kennedy（ 1991 ） 建 議 下 列 何 項 溝 通 目 的 之 語 彙 對 陳 先 生 比 較 重 要 ？ ① 表 達 需 求 （ communication of needs/wants） ②訊息傳遞（information transferring） ③社會親密（social closeness） ④社交禮儀（social etiquette）",
+   "q": "患有創傷性腦傷的陳先生正處於認知復原的中期（Rancho 認知功能四和五級），DeRuyter 和 Kennedy（1991）建議下列何項溝通目的之語彙對陳先生比較重要？①表達需求（communication of needs/wants） ②訊息傳遞（information transferring） ③社會親密（social closeness） ④社交禮儀（social etiquette）",
    "o": [
     "①②",
     "③④",

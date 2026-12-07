@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud1'] = {
    "q": "校準骨導震盪器（bone vibrators）時，下列敘述何者錯誤？",
    "o": [
     "校準骨導震盪器，一般係使用人工乳突（artificial mastoid）",
-    "使 用 人 工 乳 突 來 執 行 骨 導 震 盪 器 校 準 時 ， 很 難 百 分 之 百 擬 真 人 類 頭 部 的 機 械 阻 抗 （ mechanical impedance）",
+    "使用人工乳突來執行骨導震盪器校準時，很難百分之百擬真人類頭部的機械阻抗（mechanical impedance）",
     "骨導震盪器的可容許失真（allowable distortion）標準，比耳機（earphone）要嚴格許多",
     "聽力師直接經由骨導震盪器來聆聽聽檢儀的音量輸出，也是校準步驟很重要的一環"
    ],

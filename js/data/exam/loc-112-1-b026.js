@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "考 慮 下 列 可 能 的 化 學 反 應 ， 那 一 個 組 合 可 以 得 到 最 高 產 率 的 (R)-2- 乙 氧 基 丁 烷[ (R )-2-ethoxybutane] ？",
+   "q": "考慮下列可能的化學反應，那一個組合可以得到最高產率的 (R)-2- 乙氧基丁烷[ (R )-2-ethoxybutane]？",
    "o": [
     "(S)-2-丁醇鈉 + 碘乙烷",
     "乙醇鈉 + (S)-2-碘丁烷(sodium(S)-2-butoxide + iodoethane) (sodium ethoxide + (S)-2-iodobutane)",

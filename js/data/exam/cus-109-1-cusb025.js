@@ -394,7 +394,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusb025'] = {
     "它是指記憶體位址的命名，或對程式設計師而言，它是用名稱來取代位址",
     "它可用於儲存各式各樣資料，所以資料的型別不需事先定義",
     "所有程式語言都要求，它要先被宣告（declaration）然後才能被使用",
-    "所 有 程 式 語 言 都 要 求 ， 它 被 宣 告 （ declaration ） 時 也 要 被 初 始 化（initialization）"
+    "所有程式語言都要求，它被宣告（declaration）時也要被初始化（initialization）"
    ],
    "a": 0
   },

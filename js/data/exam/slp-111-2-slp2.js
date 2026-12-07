@@ -123,7 +123,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
     "跨皮質混合型失語症（transcortical mixed aphasia）的個案的 Wernicke’s area、Broca’s area 以及弓狀束沒有出現損傷，但是腦部其他區域的連結出現問題，因此又稱為孤立症候群（isolation syndrome）",
     "常見的病灶發生在環繞外側裂周邊皮質的分水嶺地區（watershed region surrounding the perisylvian cortex）",
     "跨皮質型失語症的個案覆誦能力沒有顯著異常",
-    "跨 皮 質 感 覺 型 失 語 症 （ transcortical sensory aphasia ） 又 稱 前 側 孤 立 症 候 群 （ anterior isolation syndrome）；而跨皮質運動型失語症（transcortical motor aphasia）又稱後側孤立症候群（posterior isolation syndrome）"
+    "跨皮質感覺型失語症（transcortical sensory aphasia）又稱前側孤立症候群（anterior isolation syndrome）；而跨皮質運動型失語症（transcortical motor aphasia）又稱後側孤立症候群（posterior isolation syndrome）"
    ],
    "a": 3,
    "exp": "✅ (D) 前後名稱顛倒了。跨皮質運動型屬前側孤立，突出困難是啟動言語。跨皮質感覺型屬後側孤立，突出困難是理解語意。\n❌ (A) 混合型的典型解釋是外側裂周圍語言網路相對保留，但與其他聯合皮質的連結中斷。\n❌ (B) 環繞外側裂語言區的分水嶺梗塞，確實可能造成跨皮質型失語症。\n❌ (C) 與自發表達或理解相比，複誦相對保留是各跨皮質型的共同線索。\n📚 出處：跨皮質型失語症與語言區孤立症候群"
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列那種腦傷閱讀障礙患者，無法由全字直接閱讀，只能利用形音轉換規則（grapheme-phoneme conversion rule）有邊讀邊，以致常將不規則字規則化，例如把 eye 由 唸 成 /i/ 、「 猜 」 唸 成「情」？",
+   "q": "下列那種腦傷閱讀障礙患者，無法由全字直接閱讀，只能利用形音轉換規則（grapheme-phoneme conversion rule）有邊讀邊，以致常將不規則字規則化，例如把 eye 由唸成 /i/、「猜」唸成「情」？",
    "o": [
     "音韻型失讀症（phonological dyslexia）",
     "表層失讀症（surface dyslexia）",
@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列那些失語症測驗可以得到明確的嚴重度分數，因此常被用來量化追蹤病人的恢復狀 況 ？ ①MDTTA（Minnesota Test for Differential Diagnosis of Aphasia） ②BDAE（Boston Diagnostic Aphasia Examination） ③WAB（Western Aphasia Battery） ④PICA（Porch Index of Communicative Ability）",
+   "q": "下列那些失語症測驗可以得到明確的嚴重度分數，因此常被用來量化追蹤病人的恢復狀況？①MDTTA（Minnesota Test for Differential Diagnosis of Aphasia） ②BDAE（Boston Diagnostic Aphasia Examination） ③WAB（Western Aphasia Battery） ④PICA（Porch Index of Communicative Ability）",
    "o": [
     "①②③",
     "②③④",

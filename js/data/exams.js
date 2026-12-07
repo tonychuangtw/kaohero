@@ -34730,7 +34730,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "107 年　高考三級　工程數學",
   "n": 20,
-  "exp": 17,
+  "exp": 16,
   "mins": 60
  },
  {

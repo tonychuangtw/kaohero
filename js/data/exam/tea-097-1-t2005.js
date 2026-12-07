@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tea-097-1-t2005'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "如 果 幼 兒 被 診 斷 為 注 意 力 缺 陷 過 動 症 (Attention Deficit Hyperactivity Disorder,ADHD)，下列哪一種輔導方法是不正確的？",
+   "q": "如果幼兒被診斷為注意力缺陷過動症 (Attention Deficit Hyperactivity Disorder,ADHD)，下列哪一種輔導方法是不正確的？",
    "o": [
     "矯正過動行為的時候，大聲遏止，嚴厲要求可以有效制止",
     "如果過動行為顯示與某些食物有關，可嘗試採取飲食治療法",

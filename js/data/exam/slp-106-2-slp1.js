@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下 列 要 發 出 ① 有 聲 擦 音 ② 母 音 ③ 有 聲 塞 音 ， 所 需 要 的 跨 聲 門 壓 差 （ transglottal pressure differential），其大小排序何者正確？",
+   "q": "下列要發出①有聲擦音 ②母音 ③有聲塞音，所需要的跨聲門壓差（transglottal pressure differential），其大小排序何者正確？",
    "o": [
     "①>③>②",
     "②>③>①",
@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "發 /tʰ/於 音 節 起 始 位 置 時，請 問 下 列 頻 譜 特 徵（ spectral features）的 可 能 出 現 順 序 為 何 者 ？①靜默空白期（silence gap） ②爆破音（burst） ③摩擦段（frication） ④送氣段（aspiration）",
+   "q": "發 /tʰ/於音節起始位置時，請問下列頻譜特徵（spectral features）的可能出現順序為何者？①靜默空白期（silence gap） ②爆破音（burst） ③摩擦段（frication） ④送氣段（aspiration）",
    "o": [
     "①②③④",
     "①③②④",
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下 列 有 關 /p/、/t/和 /k/的 敘 述，正 確 的 有 那 些 ？ ① 發 音 方 式（ manner of articulation）相 同 ②發 音 部 位（ place of articulation）不 相 同 ③嗓音起始時間（voice onset time）是/k/最長 ④對照華語，/p/、/t/和/k/依序是ㄆ、ㄊ和ㄎ",
+   "q": "下列有關 /p/、/t/和 /k/的敘述，正確的有那些？①發音方式（manner of articulation）相同 ②發音部位（place of articulation）不相同 ③嗓音起始時間（voice onset time）是/k/最長 ④對照華語，/p/、/t/和/k/依序是ㄆ、ㄊ和ㄎ",
    "o": [
     "僅①④",
     "僅①②③",

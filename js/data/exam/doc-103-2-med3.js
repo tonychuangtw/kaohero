@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['doc-103-2-med3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "65 歲 女 性 病 患 因 大 量 腹 水 住 院 ， 其 腹 水 檢 查 結 果 如 下 ： 顏 色 ： 乳 白 色 ； albumin 3.0 g/dL； RBC：50000/µL，WBC：2000/µL lymphocyte predominant，另外其血液中 albumin 為 3.5 g/dL。下列 何者是最可能的診斷？",
+   "q": "65 歲女性病患因大量腹水住院，其腹水檢查結果如下：顏色：乳白色；albumin 3.0 g/dL；RBC：50000/µL，WBC：2000/µL lymphocyte predominant，另外其血液中 albumin 為 3.5 g/dL。下列何者是最可能的診斷？",
    "o": [
     "cirrhosis",
     "neoplasm",

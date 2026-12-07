@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b013'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "「 刑 事 生 物 識 別 術 （ forensic biometrics ） 」 之 標 記 （ marker ） 可 區 分 為 兩 類 別 ： 生 理 性（physiological）與行為性（behavioral）。下列那些是屬於生理性識別（physiological biometrics）之標記（marker）？①指紋（fingerprints） ②手（hand） ③虹膜（iris） ④視網膜（retina）⑤聲音（voice） ＿＿＿ ⑥臉部特徵掃描（facial scans）",
+   "q": "「刑事生物識別術（forensic biometrics）」之標記（marker）可區分為兩類別：生理性（physiological）與行為性（behavioral）。下列那些是屬於生理性識別（physiological biometrics）之標記（marker）？①指紋（fingerprints） ②手（hand） ③虹膜（iris） ④視網膜（retina）⑤聲音（voice）＿＿＿ ⑥臉部特徵掃描（facial scans）",
    "o": [
     "①③④",
     "①②③④",

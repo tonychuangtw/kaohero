@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "42 歲肥胖並有抽菸的女性，腹部已有橫式剖腹產疤痕，乳房是 E 罩杯。現罹患右側乳癌，要求改良 式乳房全切除手術（modified radical mastectomy）後立即進行乳房重建手術。下列有幾項選擇：①帶 莖橫式腹直肌肌皮瓣（pedicled transverse rectus abdominis myocutaneous（TRAM）flaps） ②游離肌 肉 保 留 腹 直 肌 肌 皮 瓣 （ free muscle sparing TRAM flaps ） ③ 闊 背 肌 肌 皮 瓣 （ latissimus dorsi myocutaneous flaps） ④游離深下腹動脈穿通支皮瓣（free deep inferior epigastric artery perforator （DIEP）flaps）；下列敘述何者錯誤？",
+   "q": "42 歲肥胖並有抽菸的女性，腹部已有橫式剖腹產疤痕，乳房是 E 罩杯。現罹患右側乳癌，要求改良式乳房全切除手術（modified radical mastectomy）後立即進行乳房重建手術。下列有幾項選擇：①帶莖橫式腹直肌肌皮瓣（pedicled transverse rectus abdominis myocutaneous（TRAM）flaps） ②游離肌肉保留腹直肌肌皮瓣（free muscle sparing TRAM flaps） ③闊背肌肌皮瓣（latissimus dorsi myocutaneous flaps） ④游離深下腹動脈穿通支皮瓣（free deep inferior epigastric artery perforator（DIEP）flaps）；下列敘述何者錯誤？",
    "o": [
     "帶莖橫式腹直肌肌皮瓣（pedicled TRAM flaps）是不錯的選擇，但有脂肪壞死和部分皮瓣壞死的風險",
     "曾經接受剖腹產的患者，仍可選擇游離肌肉保留腹直肌肌皮瓣（free muscle sparing TRAM flaps） 和游離深下腹動脈穿通支皮瓣（free DIEP flaps）做乳房重建，但要特別注意血液循環",
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "所 謂 的 Norwood 術 式 包 括 主 動 脈 弓 的 重 建 ， 使 體 循 環 血 流 出 口 無 阻 塞 ， 同 時 利 用 改 良 性 的 Blalock-Taussig 分流術來控制肺動脈血流，這個術式最適用於下列何種疾病？",
+   "q": "所謂的 Norwood 術式包括主動脈弓的重建，使體循環血流出口無阻塞，同時利用改良性的 Blalock-Taussig 分流術來控制肺動脈血流，這個術式最適用於下列何種疾病？",
    "o": [
     "主動脈弓中斷合併心室中隔缺損",
     "主動脈窄縮症合併心室中隔缺損",

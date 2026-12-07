@@ -911,7 +911,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "一 位 45 歲 婦 女，因 腎 臟 大 型 鹿 角 結 石（ staghorn stone）（ 成 分 為 磷 酸 銨 鎂 ）併 發 急 性 腎 盂 腎 炎 （pyelonephritis）住院。該婦女若不接受治療，其死亡率如何？",
+   "q": "一位 45 歲婦女，因腎臟大型鹿角結石（staghorn stone）（成分為磷酸銨鎂）併發急性腎盂腎炎（pyelonephritis）住院。該婦女若不接受治療，其死亡率如何？",
    "o": [
     "低於 10%",
     "10%至 30%",

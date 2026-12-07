@@ -448,7 +448,7 @@ window.APP_EXAM_PAPERS['psy-109-2-psyb002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "關 於 多 元 文 化 諮 商 中 文 化 變 遷 （ cultural transition ） 的 觀 點 ， 下 列 敘 述 何 者 錯 誤 ？ ① 同 化（assimilation）整合了新舊兩個文化中的各種元素 ②分離（separation/ segregation）是指對新文化無法附著或有歸屬，而處於分離遊走的狀態 ③邊緣化（marginalization）是指個案堅持依附著本來的文化，而導致處於文化邊緣位置",
+   "q": "關於多元文化諮商中文化變遷（cultural transition）的觀點，下列敘述何者錯誤？①同化（assimilation）整合了新舊兩個文化中的各種元素 ②分離（separation/ segregation）是指對新文化無法附著或有歸屬，而處於分離遊走的狀態 ③邊緣化（marginalization）是指個案堅持依附著本來的文化，而導致處於文化邊緣位置",
    "o": [
     "僅①②",
     "僅①③",

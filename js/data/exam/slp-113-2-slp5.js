@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp5'] = {
    "type": "single",
    "q": "自我監控（self-monitoring）可促進構音／音韻治療的類化（generalization），下列敘述何者正確？",
    "o": [
-    "協 助 個 案 建 立 自 我 監 控 （ self-monitoring ） 的 技 巧 ， 前 期 通 常 要 避 免 外 部 的 監 控 （ external discrimination/monitoring）",
+    "協助個案建立自我監控（self-monitoring）的技巧，前期通常要避免外部的監控（external discrimination/monitoring）",
     "自我監控（self-monitoring）技巧的使用不受個案的生理及社會心理能力限制",
     "讓個案將自己的語音錄起來並加以評判是一種內在監控（internal monitoring）的技巧",
     "在治療室內及外均能使用自我監控（self-monitoring）技巧的個案，較能促進類化"

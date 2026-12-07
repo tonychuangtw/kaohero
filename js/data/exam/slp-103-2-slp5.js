@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "華 語 個 案 在 對 話 時 ， 隨 著 語 速 增 加 ， 下 列 何 者 語 音 情 境 的 調 整 可 能 出 現 （ Context-Dependent Modification）：",
+   "q": "華語個案在對話時，隨著語速增加，下列何者語音情境的調整可能出現（Context-Dependent Modification）：",
    "o": [
     "有聲子音無聲化",
     "側音無聲化",

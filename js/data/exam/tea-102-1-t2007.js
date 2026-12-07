@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tea-102-1-t2007'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下 列 敘 述 何 者 較 符 合 瑞 吉 歐 課 程 (Reggio-Emilia approach) 對 於 幼 兒 學 習 紀 錄(documentation)的觀點？",
+   "q": "下列敘述何者較符合瑞吉歐課程 (Reggio-Emilia approach) 對於幼兒學習紀錄(documentation)的觀點？",
    "o": [
     "大量蒐集幼兒學習作品，主要是為了顯示其檔案內容的豐富性",
     "以幼兒作品、學習歷程之敘說、觀察與省思等作為課程規劃的依據",

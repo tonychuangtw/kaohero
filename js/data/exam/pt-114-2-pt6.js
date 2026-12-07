@@ -946,7 +946,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "小 運 是 一 位 在 2歲 被 確 診 為 脊 髓 性 肌 萎 縮 症 （ Spinal Muscular Atrophy） 的 3歲 男 童 ， 你 預 期 他 會被分類至以下那一型，此型的兒童時期發病的臨床問題最輕微？",
+   "q": "小運是一位在 2歲被確診為脊髓性肌萎縮症（Spinal Muscular Atrophy）的 3歲男童，你預期他會被分類至以下那一型，此型的兒童時期發病的臨床問題最輕微？",
    "o": [
     "I",
     "II",

@@ -347,7 +347,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "對於無法配合行為聽力檢查的嬰幼兒，以電生理檢查的反應閾值 dB nHL 來預估聽閾值，下列那些選配 公 式 可直 接 套 入 dB nHL 的 結 果 計 算 出目 標值 ？ ① NAL-NL1 ② NAL-NL2 ③ DSL[i/o]④DSLm[i/o]",
+   "q": "對於無法配合行為聽力檢查的嬰幼兒，以電生理檢查的反應閾值 dB nHL 來預估聽閾值，下列那些選配公式可直接套入 dB nHL 的結果計算出目標值？ ① NAL-NL1 ② NAL-NL2 ③ DSL[i/o]④DSLm[i/o]",
    "o": [
     "①③",
     "②③",

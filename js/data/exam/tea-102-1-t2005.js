@@ -220,7 +220,7 @@ window.APP_EXAM_PAPERS['tea-102-1-t2005'] = {
     "了解幼兒受同儕喜歡程度的方法，稱為社交計量法(sociometric techniques)",
     "被忽略的幼兒(neglected children)，不被大多數同儕喜歡，只被少數同儕喜歡",
     "具爭議性的幼兒(controversial children)，受許多同儕喜歡，也有許多同儕不喜歡",
-    "被 拒 絕 的 幼 兒 (rejected children) 有 具 攻 擊 型 (rejected-aggressive) 與 畏 縮 型(rejected-withdrawn)兩類"
+    "被拒絕的幼兒 (rejected children) 有具攻擊型 (rejected-aggressive) 與畏縮型(rejected-withdrawn)兩類"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤者。被忽略的幼兒是很少被提名喜歡、也很少被提名不喜歡，屬「沒有存在感」而非被少數人喜歡。\n❌ (A) 社交計量法確為測量同儕接納度的方法。\n❌ (C) 具爭議性的幼兒同時獲得許多正向與負向提名。\n❌ (D) 被拒絕的幼兒確可分為攻擊型與畏縮型。\n📚 出處：同儕地位的分類"

@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下 列 何種 胺 基 酸 不 會 參 與人體 內嘌呤 核苷 酸（purine nucleotides ） 的 生合成作 用 （ de novo synthesis）？",
+   "q": "下列何種胺基酸不會參與人體內嘌呤核苷酸（purine nucleotides）的生合成作用（de novo synthesis）？",
    "o": [
     "天門冬胺酸（aspartate）",
     "半胱胺酸（cysteine）",

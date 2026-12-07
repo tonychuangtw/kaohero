@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp4'] = {
    "q": "下列有關鼻音共鳴障礙的評估，何者錯誤？",
    "o": [
     "評估鼻音過重（hypernasality）時，可使用鏡片在鼻孔下，要求病患唸含鼻音的句子",
-    "運 用 可刺 激 性測 驗 （stimulability testing） 發出 口 內 共鳴 語 音， 可 檢測 是 否 有顎 咽 功能 異 常（velopharyngeal dysfunction）",
+    "運用可刺激性測驗（stimulability testing）發出口內共鳴語音，可檢測是否有顎咽功能異常（velopharyngeal dysfunction）",
     "使用構音測驗評估（articulation testing），例如顎咽功能異常個案發塞音、擦音時，會出現鼻氣流",
     "使用鼻氣流儀（Nasometer）測量個案說話時口－鼻聲學能量的相對值"
    ],
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下 列 何 者是 由 病患 自 行填 寫 之 嗓音 障 礙相 關 問卷 ？ ① voice-related quality of life（V-RQOL）② consensus auditory-perceptual evaluation of voice（ CAPE-V） ③ voice handicap index（ VHI）④ voice outcome survey（ VOS）",
+   "q": "下列何者是由病患自行填寫之嗓音障礙相關問卷？ ① voice-related quality of life（V-RQOL）② consensus auditory-perceptual evaluation of voice（CAPE-V） ③ voice handicap index（VHI）④ voice outcome survey（VOS）",
    "o": [
     "①②④",
     "①③④",

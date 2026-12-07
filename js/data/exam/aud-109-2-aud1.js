@@ -93,7 +93,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud1'] = {
    "o": [
     "耳膜最凹陷（maxium concavity）的位置稱為 umbo",
     "耳膜與中耳三小聽骨黏附在一起的為鎚骨柄（manubrium of the malleus）",
-    "耳 膜 在 中 耳 腔 的 內 層 屬 於 黏 膜 層 （ mucous membrane ）， 在 外 耳 道 的 外 層 屬 於 皮 膚 上 皮 層（epithelium），在內外層中間含有纖維層（fibrous layer）",
+    "耳膜在中耳腔的內層屬於黏膜層（mucous membrane），在外耳道的外層屬於皮膚上皮層（epithelium），在內外層中間含有纖維層（fibrous layer）",
     "耳膜大部分結構為緊張部（pars tensa），一小部分為鬆弛部（pars flaccida），而兩部分都含有一樣的組織結構"
    ],
    "a": 3,

@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['jud-109-1-judb010'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "犯 罪 被 害 理 論 中 ， 有 關 生 活 方 式 暴 露 理 論 模 式 （ A Lifestyle/Exposure Model of Personal Victimization）之敘述，下列何者錯誤？",
+   "q": "犯罪被害理論中，有關生活方式暴露理論模式（A Lifestyle/Exposure Model of Personal Victimization）之敘述，下列何者錯誤？",
    "o": [
     "該理論係由辛德廉（M. J. Hindelang）等人於1978年所創",
     "個體被害可能性與其暴露在公共場所時間成正比",

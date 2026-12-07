@@ -105,8 +105,8 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt1'] = {
    "type": "single",
    "q": "顳顎關節的關節韌帶指的是下列那三條？",
    "o": [
-    "下 顎 韌 帶 （ mandibular ligament ） ， 蝶 骨 下 顎 韌 帶 （ sphenomandibular ligament ） 和 鼓 下 顎 韌 帶（tympanomandibular ligament）",
-    "鼓 下 顎 韌 帶 （ tympanomandibular ligament ） ， 盤 鎚 韌 帶 （ discomalleolar ligament ） 和 顳 顎 韌 帶（temporomandibular ligament）",
+    "下顎韌帶（mandibular ligament），蝶骨下顎韌帶（sphenomandibular ligament）和鼓下顎韌帶（tympanomandibular ligament）",
+    "鼓下顎韌帶（tympanomandibular ligament），盤鎚韌帶（discomalleolar ligament）和顳顎韌帶（temporomandibular ligament）",
     "莖突下顎韌帶（stylomandibular ligament），顳顎韌帶（temporomandibular ligament）和蝶骨下顎韌帶（sphenomandibular ligament）",
     "盤鎚韌帶（discomalleolar ligament），上顎韌帶（maxillary ligament）和蝶骨下顎韌帶（sphenomandibular ligament）"
    ],

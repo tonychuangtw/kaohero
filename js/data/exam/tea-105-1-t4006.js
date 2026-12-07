@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tea-105-1-t4006'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "我 國 學 生 參 與 國 際 學 生 成 就 評 量 方 案 (the Programme for International Student Assessment)，可從中得知學生在科學、數學和閱讀等方面素養的表現成果。這屬於下列何種類型的課程評鑑？",
+   "q": "我國學生參與國際學生成就評量方案 (the Programme for International Student Assessment)，可從中得知學生在科學、數學和閱讀等方面素養的表現成果。這屬於下列何種類型的課程評鑑？",
    "o": [
     "總結性",
     "形成性",

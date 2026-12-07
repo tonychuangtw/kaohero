@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut1'] = {
    "type": "single",
    "q": "關於人體腎素-血管收縮素（renin-angiotensin）系統的敘述，下列何者正確？",
    "o": [
-    "腎 素 （ renin ） 作 用 於 alpha- 腎 上 腺 素 受 器 （ alpha-adrenergic receptor ） 將 血 管 收 縮 素 原（angiotensinogen）水解為血管收縮素 I（angiotensin I）",
+    "腎素（renin）作用於 alpha- 腎上腺素受器（alpha-adrenergic receptor）將血管收縮素原（angiotensinogen）水解為血管收縮素 I（angiotensin I）",
     "血管收縮素 I（angiotensin I）可透過血管收縮素轉換酶（angiotensin-converting enzyme）形成血管收縮素 II（angiotensin II）",
     "血管收縮素 II（angiotensin II）可透過 cyclic AMP 訊號傳遞路徑調節血壓",
     "血管收縮素 II（angiotensin II）可繼續轉變成調節血壓活性更強之血管收縮素 III（angiotensin III）"

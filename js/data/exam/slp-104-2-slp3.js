@@ -660,7 +660,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "語 言 治 療 師 在 評 估 嬰 兒 的 發 聲 （ vocalization） 後 ， 得 到 以 下 資 訊 ： 嬰 兒 可 發 出 重 複 性 喃 語（reduplicated babbling），可發出一些子音像是/p, d, b/，出現多種變化的音調，但尚未出現非重複性喃語（non-reduplicated babbling），請問依據其表現，此嬰兒之發展年齡大約為幾個月大？",
+   "q": "語言治療師在評估嬰兒的發聲（vocalization）後，得到以下資訊：嬰兒可發出重複性喃語（reduplicated babbling），可發出一些子音像是/p, d, b/，出現多種變化的音調，但尚未出現非重複性喃語（non-reduplicated babbling），請問依據其表現，此嬰兒之發展年齡大約為幾個月大？",
    "o": [
     "5 個月",
     "8 個月",

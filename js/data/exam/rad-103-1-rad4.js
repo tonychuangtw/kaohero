@@ -1125,8 +1125,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
    "type": "single",
    "q": "頭頸部CT檢查通常要注射含碘對比劑，否則頸部太多圓形構造難以區分，對照左、右圖，箭號1所指的是：",
    "o": [
-    "頸 靜 脈 （ jugular vein ）",
-    "淋 巴 結 （ lymph node ）",
+    "頸靜脈（ jugular vein ）",
+    "淋巴結（ lymph node ）",
     "頸動脈（carotid artery）",
     "神經（nerve）"
    ],

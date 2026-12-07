@@ -1248,7 +1248,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Aparte de ser profesor de derecho en la Universidad, Marcelo Rebelo de Sousa también era un ＿＿＿ antes de sercandidato a la presidencia.",
+   "q": "Aparte de ser profesor de derecho en la Universidad, Marcelo Rebelo de Sousa también era un ＿＿＿ antes de ser candidato a la presidencia.",
    "o": [
     "",
     "",

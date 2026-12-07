@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['psy-109-2-psya002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "臨 床 心 理 師 使 用 世 界 衛 生 組 織 失 能 評 估 量 表 第 二 版 （ World Health Organization Disability，來評估某學生在「學校領域」的活動情況，平均Assessment Schedule, Version 2.0, WHODAS2.0）得分為4.1分，這個得分代表的意義是下列何者？",
+   "q": "臨床心理師使用世界衛生組織失能評估量表第二版（World Health Organization Disability Assessment Schedule, Version 2.0, WHODAS2.0），來評估某學生在「學校領域」的活動情況，平均得分為4.1分，這個得分代表的意義是下列何者？",
    "o": [
     "該學生在與學校活動有關的功能沒有失能",
     "該學生在與學校活動有關的功能輕度失能",

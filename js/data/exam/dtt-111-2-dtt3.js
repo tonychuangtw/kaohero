@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['dtt-111-2-dtt3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "關於全口活動義齒補償曲線的敘述，下列何者正確？①為模仿自然牙齒之史比氏曲線（Spee’s curve）② 為 模 仿 自 然 牙 齒 之 威 爾 生 氏 曲 線 （ Wilson’s curve） ③ 為 將 人 工 牙 排 成 平 衡 咬 合 而 做④與克里斯坦森現象（Christensen’s phenomenon）之產生有關",
+   "q": "關於全口活動義齒補償曲線的敘述，下列何者正確？①為模仿自然牙齒之史比氏曲線（Spee’s curve）②為模仿自然牙齒之威爾生氏曲線（Wilson’s curve） ③為將人工牙排成平衡咬合而做④與克里斯坦森現象（Christensen’s phenomenon）之產生有關",
    "o": [
     "①③",
     "②④",

@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "中樞聽覺處理異常學童的介入，美國教育聽力學學會建議分為三種類型：直接治療（direct therapy）、環 境 調 整 （ environmental modifications ） 以 及 因 應 和 問 題 解 決 策 略 （ coping and problem-solving strategies）。下列那一項活動不屬於直接治療？",
+   "q": "中樞聽覺處理異常學童的介入，美國教育聽力學學會建議分為三種類型：直接治療（direct therapy）、環境調整（environmental modifications）以及因應和問題解決策略（coping and problem-solving strategies）。下列那一項活動不屬於直接治療？",
    "o": [
     "讓學童尋找教室中發出的某一聲音來自那個方向",
     "指導學童做筆記時利用畫圖表達口語訊息中的重要概念",

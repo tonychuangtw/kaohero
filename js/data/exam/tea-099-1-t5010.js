@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tea-099-1-t5010'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "有 關 資 優 學 生 區 分 性 課 程 (Differentiated Curriculum) 的 設 計 原 則 ， 下 列 哪 一 項較 不 適 切？",
+   "q": "有關資優學生區分性課程 (Differentiated Curriculum) 的設計原則，下列哪一項較不適切？",
    "o": [
     "著重開放式的活動",
     "著重教師引導的學習",

@@ -242,7 +242,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下 列 何 者 可 作 為 喉 部 氣 流 速 率 的 間 接 指 數 ？ ① harmonics-to-noise ratio（ HNR） ② maximum phonation time（MPT） ③jitter ④s/z ratio ⑤shimmer",
+   "q": "下列何者可作為喉部氣流速率的間接指數？① harmonics-to-noise ratio（HNR） ② maximum phonation time（MPT） ③jitter ④s/z ratio ⑤shimmer",
    "o": [
     "①④",
     "③⑤",

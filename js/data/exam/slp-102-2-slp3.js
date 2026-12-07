@@ -744,7 +744,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "「圖片交換溝通系統」（picture exchange communication system, PECS）的訓練階段，由初階至高階的排列順序，應為下列何者？ ①回答問題（answer question） ②發表意見（comment） ③擴展溝通自發性（expanding spontaneity） ④ 圖 物 交 換 （ physical exchange ） ⑤ 圖 片 區 辨 （ picture discrimination） ⑥ 語句建構（sentence structure）",
+   "q": "「圖片交換溝通系統」（picture exchange communication system, PECS）的訓練階段，由初階至高階的排列順序，應為下列何者？ ①回答問題（answer question） ②發表意見（comment） ③擴展溝通自發性（expanding spontaneity） ④圖物交換（physical exchange） ⑤圖片區辨（picture discrimination） ⑥語句建構（sentence structure）",
    "o": [
     "④③⑤⑥①②",
     "⑤⑥①③④②",

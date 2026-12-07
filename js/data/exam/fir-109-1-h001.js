@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['fir-109-1-h001'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "若 一 物 體 的 溫 度 為 327℃， 輻 射 率 （ Emissivity） 為 0.1， 已 知 史 蒂 芬 –波 茲 曼 常 數 為5.67×10⁻⁸ W/m²k⁴，則其輻射強度（Emissive Power）約為多少？",
+   "q": "若一物體的溫度為 327℃，輻射率（Emissivity）為 0.1，已知史蒂芬 –波茲曼常數為5.67×10⁻⁸ W/m²k⁴，則其輻射強度（Emissive Power）約為多少？",
    "o": [
     "0.7 kW/m²",
     "1.6 kW/m²",

@@ -121,7 +121,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "圖 中 電 路 ， 假 設 VIN = 0 ， VG = VDD ， VD D = 5 V ， C = 100 f F 。 當 VO = VDD ， I D = 850 μA 。 當VO = VDD / 2 ， I D = 150 μA 。則此電路的 VO 從 VDD 降至 VDD / 2 所需要的時間約為：",
+   "q": "圖中電路，假設 VIN = 0，VG = VDD，VD D = 5 V，C = 100 f F。當 VO = VDD，I D = 850 μA。當VO = VDD / 2，I D = 150 μA。則此電路的 VO 從 VDD 降至 VDD / 2 所需要的時間約為：",
    "o": [
     "1 ns VG",
     "0.5 ns",

@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tea-102-1-t5009'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "小 紅 是 視 覺 障 礙 學 生 ， 每 當 她 沿 著 牆 邊 使 用 導 盲 杖 進 行 二 點 式 手 杖 法 (Thetwo-point-touch cane techniques)時，常會走過頭而未注意到牆壁的轉角處。小紅改用下列哪一種手杖法較能有效確認牆壁的轉角處？",
+   "q": "小紅是視覺障礙學生，每當她沿著牆邊使用導盲杖進行二點式手杖法 (Thetwo-point-touch cane techniques)時，常會走過頭而未注意到牆壁的轉角處。小紅改用下列哪一種手杖法較能有效確認牆壁的轉角處？",
    "o": [
     "斜置技能(The diagonal cane techniques)",
     "持續接觸法(Constant-contact cane techniques)",

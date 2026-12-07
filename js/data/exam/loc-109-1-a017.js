@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a017'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下 列 那 一 個 是 適 合 的 積 分 因 子 （ integrating factor ） ， 乘 上 它 以 後 ， 將 使 微 分 方 程 式 (x+y)dx+xln(x)dy=0變成正合（exact）？",
+   "q": "下列那一個是適合的積分因子（integrating factor），乘上它以後，將使微分方程式 (x+y)dx+xln(x)dy=0變成正合（exact）？",
    "o": [
     "",
     "",

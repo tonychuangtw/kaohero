@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya005'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下 列 何 者 不 屬 於 品 行 疾 患 在 DSM-5 所 論 述 的 有 利 社 會 情 緒 不 足 （ limited prosocial emotions）？",
+   "q": "下列何者不屬於品行疾患在 DSM-5 所論述的有利社會情緒不足（limited prosocial emotions）？",
    "o": [
     "缺乏罪惡感",
     "缺乏同理心",

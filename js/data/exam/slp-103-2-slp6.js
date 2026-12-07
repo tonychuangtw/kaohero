@@ -885,7 +885,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "制 約 遊 戲 式 聽 力 檢 查 法 （ conditioned play audiometry, CPA ） 及 視 覺 回 饋 聽 力 檢 查 法 （ visual reinforcement audiometry），兩者比較，何者適用心理年齡較小孩童？",
+   "q": "制約遊戲式聽力檢查法（conditioned play audiometry, CPA）及視覺回饋聽力檢查法（visual reinforcement audiometry），兩者比較，何者適用心理年齡較小孩童？",
    "o": [
     "制約遊戲式聽力檢查法（conditioned play audiometry, CPA）",
     "視覺回饋聽力檢查法（visual reinforcement audiometry, VRA）",

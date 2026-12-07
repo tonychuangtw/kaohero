@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "何 種 類 型 的 吶 吃 患 者 可 能 會 出 現 echolalia？ ① ataxic dysarthria ② hypokinetic dysarthria③ hyperkinetic dysarthria ④ flaccid dysarthria",
+   "q": "何種類型的吶吃患者可能會出現 echolalia？ ① ataxic dysarthria ② hypokinetic dysarthria③ hyperkinetic dysarthria ④ flaccid dysarthria",
    "o": [
     "①②",
     "②③",
@@ -616,7 +616,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "失語症的治療可分成「歷程處理取向（process-oriented approach）」以及「功能性取向（functional approach） 」 ， 下 列 何 者 屬 於 「 功 能 性 取 向 」 的 治 療 方 式 ？ ① confrontation naming drills② conversational coaching ③ Promoting Aphasics’ Communicative Effectiveness（ PACE）④ semantic feature analysis treatment ⑤ situation-specific training ⑥ supported conversation intervention",
+   "q": "失語症的治療可分成「歷程處理取向（process-oriented approach）」以及「功能性取向（functional approach）」，下列何者屬於「功能性取向」的治療方式？① confrontation naming drills② conversational coaching ③ Promoting Aphasics’ Communicative Effectiveness（PACE）④ semantic feature analysis treatment ⑤ situation-specific training ⑥ supported conversation intervention",
    "o": [
     "①③⑤⑥",
     "②③④⑤",

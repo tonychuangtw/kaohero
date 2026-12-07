@@ -955,7 +955,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp5'] = {
    "q": "下列有關次發性行為（secondary behaviors）的敘述，何者錯誤？",
    "o": [
     "最常見的次發性行為是四肢怪異的動作及引人分心的聲音，例如喘氣聲",
-    "許 多 正 式 評 量 工 具 皆 將 其 列 為 口 吃 嚴 重 度 的 評 量 向 度 之 一 ， 例 如 Stuttering Severity Instrument-Fourth Edition（SSI-4; Riley, 2009）",
+    "許多正式評量工具皆將其列為口吃嚴重度的評量向度之一，例如 Stuttering Severity Instrument-Fourth Edition（SSI-4; Riley, 2009）",
     "是區別兒童正常不流暢與初期口吃時的診斷性指標",
     "次發性行為是個案用以逃離或逃避（escape or avoidance）口吃的行為"
    ],

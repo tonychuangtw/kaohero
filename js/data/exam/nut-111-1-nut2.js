@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "三 酸 甘 油 酯 不 是 下 列 那 些 細 胞 的 主 要 能 量 來 源 ？ ① liver cells ② heart cells ③ neurons④red blood cells",
+   "q": "三酸甘油酯不是下列那些細胞的主要能量來源？① liver cells ② heart cells ③ neurons④red blood cells",
    "o": [
     "①②",
     "③④",

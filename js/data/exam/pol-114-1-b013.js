@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b013'] = {
    "q": "鑑識人員從一位疑似車禍肇事逃逸之駕駛身上採獲數枚可疑玻璃碎片，欲對這些很少量之玻璃碎片進行非破壞性元素分析，請問下列何種鑑別方法最為適當？",
    "o": [
     "原子吸收光譜法（AAS；Atomic absorption spectroscopy）",
-    "導 感 耦 合 電 漿 原 子 發 射 光 譜 法 （ ICP-AES ； Inductively coupled plasma atomic emission spectroscopy）",
+    "導感耦合電漿原子發射光譜法（ICP-AES；Inductively coupled plasma atomic emission spectroscopy）",
     "氣相層析質譜法（GC-MS；Gas chromatography mass spectrometry）",
     "掃描電子顯微鏡/X 光能譜法（SEM/EDX；Scanning electron microscopy/energy dispersive X-ray spectrometry）"
    ],

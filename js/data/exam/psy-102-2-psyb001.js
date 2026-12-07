@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['psy-102-2-psyb001'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "華 人 社 會 心 理 學 家 黃 光 國 提 出 對 儒 家 社 會 中 的 文 化 敏 感 之 心 理 諮 商 與 治 療 （ culturally sensitive psychotherapies）中，最需要注意儒釋道文化影響下的什麼概念？",
+   "q": "華人社會心理學家黃光國提出對儒家社會中的文化敏感之心理諮商與治療（culturally sensitive psychotherapies）中，最需要注意儒釋道文化影響下的什麼概念？",
    "o": [
     "集體主義",
     "超個人主義",

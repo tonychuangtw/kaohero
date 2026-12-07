@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "根 據 2010 年 WHO 報 告 指 出 ， 心 血 管 、 糖 尿 病 、 癌 症 及 慢 性 呼 吸 道 疾 病 等 四 項 非 傳 染 病（non-communicable disease, NCDs），造成的死亡人數占全球死亡人數已達多少百分率？",
+   "q": "根據 2010 年 WHO 報告指出，心血管、糖尿病、癌症及慢性呼吸道疾病等四項非傳染病（non-communicable disease, NCDs），造成的死亡人數占全球死亡人數已達多少百分率？",
    "o": [
     "25",
     "42",

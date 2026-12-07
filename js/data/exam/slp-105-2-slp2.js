@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "運 動 失 調 型 吶 吃 主 要 的 言 語 異 常 出 現 在 下 列 那 些 言 語 次 系 統 ？ ① articulation ② phonation③prosody ④respiration ⑤resonance",
+   "q": "運動失調型吶吃主要的言語異常出現在下列那些言語次系統？① articulation ② phonation③prosody ④respiration ⑤resonance",
    "o": [
     "①④",
     "②⑤",
