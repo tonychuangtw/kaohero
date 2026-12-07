@@ -138,7 +138,8 @@ window.APP_EXAM_PAPERS['den-112-2-dent6'] = {
     "僅②③",
     "①②③"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) ANB 角是以 Nasion 為頂點、分別連到 A 點與 B 點的夾角，幾何上任何一點移動都會改變角度。①Nasion 越往前，ANB 越小，往後則越大；②Nasion 上下移動會改變它到 A、B 兩點的距離與方向；③A、B 垂直距離改變，兩條連線的張角也跟著改變。三者都有影響，因此 ANB 不能單獨代表上下顎的前後關係，常需搭配 Wits 評估。\n❌ (A) 漏掉③：前後差距不變時，A、B 垂直距離（如下臉高）增減，仍會改變 NA 與 NB 的夾角。\n❌ (B) 漏掉②：Nasion 垂直位置改變，等於頂點到 A、B 的距離改變，夾角也會不同。\n❌ (C) 漏掉①：Nasion 前後位置是影響 ANB 最常被提到的因素，前顱底長度不同即可造成誤判。\n📚 出處：Proffit, Contemporary Orthodontics, Ch. Orthodontic Diagnosis: The Problem-Oriented Approach（Cephalometric Analysis：Steiner Analysis 之 ANB 角限制與 Wits Appraisal）"
   },
   {
    "n": 10,

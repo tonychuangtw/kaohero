@@ -379,7 +379,8 @@ window.APP_EXAM_PAPERS['den-114-2-dent1'] = {
     "左上第二乳臼齒"
    ],
    "a": 3,
-   "fig": "img/q/114090_303_0301_26.webp"
+   "fig": "img/q/114090_303_0301_26.webp",
+   "exp": "✅ (D) 圖為混合齒列前期的顱骨左側面（臉朝左，所見為左側）。①的牙根分叉張開，根間上方有發育中的恆小臼齒，前方還有一顆較小的第一乳臼齒，後方則是牙根尚未完成的第一恆大臼齒，故①為左上第二乳臼齒。\n❌ (A) 左上第一恆大臼齒是①後方那顆，其牙根仍在發育、根尖未閉合，下方也沒有繼生恆齒。\n❌ (B) 側別與牙位皆錯：臉朝左時看到的是左側頰面，且①是乳臼齒而非恆大臼齒。\n❌ (C) 側別錯誤；且第一乳臼齒是①前方較小的那顆，緊鄰乳犬齒。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion, Ch. The Primary (Deciduous) Teeth（Maxillary Second Molar 與乳齒列排列）"
   },
   {
    "n": 27,

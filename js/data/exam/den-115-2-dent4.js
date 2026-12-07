@@ -954,7 +954,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent4'] = {
     "2 是 lingual foramen，5 是 submandibular fossa"
    ],
    "a": 3,
-   "fig": "img/q/115090_304_0304_67.webp"
+   "fig": "img/q/115090_304_0304_67.webp",
+   "exp": "✅ (D) 2 位於下顎正中附近切面的舌側，是一條由舌側皮質骨進入骨內的細小通道，為舌側孔（lingual foramen）；5 位於大臼齒區切面舌側的凹陷處，為容納頜下腺的頜下腺窩（submandibular fossa）。兩者皆正確。\n❌ (A) 2 是 lingual foramen 沒錯，但 1 是正中切面舌側的骨性突起，為頦棘（genial tubercle）；下頜舌骨嵴（mylohyoid ridge）位於後牙區舌側，不在正中。\n❌ (B) 4 是下顎管（mandibular canal）沒錯，但 3 位於小臼齒區頰側的開口，是頦孔（mental foramen）；下顎孔（mandibular foramen）在下顎枝內側面。\n❌ (C) 3 是 mental foramen 沒錯，但 1 是頦棘；內斜嵴（internal oblique ridge）位於大臼齒後方至下顎枝一帶的內側，不在前牙正中區。\n📚 出處：White and Pharoah's Oral Radiology: Principles and Interpretation, Ch. Radiographic Anatomy（Mandible：Genial Tubercles、Lingual Foramen、Mental Foramen、Submandibular Gland Fossa）"
   },
   {
    "n": 68,
@@ -1043,7 +1044,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent4'] = {
     "3"
    ],
    "a": 0,
-   "fig": "img/q/115090_304_0304_73.webp"
+   "fig": "img/q/115090_304_0304_73.webp",
+   "exp": "✅ (A) 判讀關鍵是逐顆計數。下顎前牙根尖下方橫躺的那顆牙看似多生牙，但下顎左側牙列在側門齒之後直接接第一小臼齒，缺少犬齒，因此這顆是阻生並移行到正中聯合區的左下犬齒（transmigration），屬於正常齒數。上下顎四個角落未萌出的牙則是第三大臼齒。故多生牙為 0 顆。\n❌ (B) 若答 1 顆，是把橫躺於下顎正中的阻生犬齒誤當成多生牙，忽略了牙列中左下犬齒缺席。\n❌ (C) 片中沒有兩顆超出正常齒數的牙；阻生的第三大臼齒是正常恆齒，不能算多生牙。\n❌ (D) 片中也沒有三顆額外牙齒；位置異常或未萌出不等於數目增加，須以齒式核對後才能判定。\n📚 出處：White and Pharoah's Oral Radiology: Principles and Interpretation, Ch. Dental Anomalies（Supernumerary Teeth 與 Transposition／Transmigration 之鑑別）"
   },
   {
    "n": 74,

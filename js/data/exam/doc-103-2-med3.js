@@ -223,7 +223,8 @@ window.APP_EXAM_PAPERS['doc-103-2-med3'] = {
     "僅①③④",
     "僅②③⑤"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 洗手 5 時機為：接觸病人前、執行清潔／無菌操作前、暴觸病人體液風險後、接觸病人後、接觸病人周遭環境後。①身體檢查前屬「接觸病人前」；②體表檢查後屬「接觸病人後」；④戴無菌手套做侵入性檢查前屬「無菌操作前」；⑤只碰床欄也屬「接觸病人周遭環境後」，都要執行手部衛生。\n❌ (A) 誤納③：「預期接觸血液或體液『才』須洗手」把時機限縮了，即使沒有體液暴露，接觸病人前後與接觸環境後仍須洗手。\n❌ (C) 誤納③，並漏掉②接觸病人後與⑤接觸病人周遭環境後。\n❌ (D) 誤納③，並漏掉①接觸病人前與④無菌操作前，這兩項正是保護病人免於感染的時機。\n📚 出處：WHO Guidelines on Hand Hygiene in Health Care（My 5 Moments for Hand Hygiene）；衛生福利部疾病管制署手部衛生工作手冊（洗手 5 時機）"
   },
   {
    "n": 16,
@@ -449,7 +450,8 @@ window.APP_EXAM_PAPERS['doc-103-2-med3'] = {
     "①③④",
     "②③④"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 標準第一線三合一療法是「一種氫離子幫浦抑制劑＋兩種抗生素」，即④ proton pump inhibitor＋③ clarithromycin＋① amoxicillin。PPI 提高胃內 pH 值，可增加抗生素的穩定性與殺菌效果。對青黴素過敏者才以 metronidazole 取代 amoxicillin。\n❌ (A) amoxicillin＋bismuth＋PPI 只有一種抗生素，缺少 clarithromycin，不是標準三合一；鉍劑主要用於四合一療法（PPI＋bismuth＋tetracycline＋metronidazole）。\n❌ (B) 三種都是抗生素，缺少抑制胃酸的 PPI，殺菌效果不佳。\n❌ (D) bismuth＋clarithromycin＋PPI 同樣只有一種抗生素，缺少 amoxicillin，不符標準組合。\n📚 出處：Harrison's Principles of Internal Medicine, Ch. Peptic Ulcer Disease and Related Disorders（Therapy of H. pylori：Triple Therapy）"
   },
   {
    "n": 32,
@@ -1124,7 +1126,8 @@ window.APP_EXAM_PAPERS['doc-103-2-med3'] = {
     "僅③④",
     "僅①④"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 家屬要求隱瞞病情時，不是直接照辦，也不是不顧家屬直接說破，而是完整走完流程：①先評估病人的特性、想知道多少；②同理並支持家屬，了解其擔憂、化解阻力；③以誠實但委婉的方式告知病人；④告知後持續情緒支持與追蹤。四項都需要，才能兼顧病人自主與家庭支持。\n❌ (B) 漏掉②：家屬是病人重要的支持來源，未先溝通就告知，容易引發衝突，也使病人之後得不到良好支持。\n❌ (C) 漏掉①與②：沒有評估病人意願與準備，也未處理家屬情緒，告知容易造成傷害。\n❌ (D) 漏掉②與③：不與家屬溝通、也不向病人誠實告知，病人便無法自主選擇末期醫療照顧。\n📚 出處：SPIKES 病情告知六步驟（Setting、Perception、Invitation、Knowledge、Emotions、Summary）；安寧緩和醫療條例第 8 條（病情告知）"
   },
   {
    "n": 80,

@@ -431,7 +431,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
     "的延展性（ductility）高於"
    ],
    "a": 2,
-   "fig": "img/q/113020_303_22_29.webp"
+   "fig": "img/q/113020_303_22_29.webp",
+   "exp": "✅ (C) 選項為「②的回彈力高於③」。回彈力是材料在彈性範圍內吸收的能量，等於應力－應變曲線直線段下方的三角形面積，約為（屈伏應力）²／（2×彈性係數）。②與③斜率相近，但②的屈伏點高得多，直線段下面積明顯較大，故回彈力較高。\n❌ (A) 選項為「①比②有更高的屈伏強度」。圖中②由直線轉為彎曲的應力比①高，故②的屈伏強度較高。\n❌ (B) 選項為「①和②的彈性係數皆高於③和④」。彈性係數是直線段的斜率，四條曲線斜率大致相同，並無高低之分；①②只是強度較高。\n❌ (D) 選項為「①的延展性高於③」。延展性看斷裂前的塑性應變量，①與③的曲線都延伸到相近的應變值，①並沒有較高。\n📚 出處：Phillips' Science of Dental Materials, Ch. Mechanical Properties of Dental Materials（Stress-Strain Curve：Elastic Modulus、Yield Strength、Resilience、Ductility）"
   },
   {
    "n": 30,

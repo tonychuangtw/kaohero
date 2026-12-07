@@ -223,7 +223,8 @@ window.APP_EXAM_PAPERS['den-115-1-dent3'] = {
     "炎性外吸收（external inflammatory resorption）"
    ],
    "a": 2,
-   "fig": "img/q/115020_304_0203_15.webp"
+   "fig": "img/q/115020_304_0203_15.webp",
+   "exp": "✅ (C) X 光片中 tooth 11 牙根大部分已消失，根管充填物周圍直接由骨小樑取代，看不到牙周韌帶間隙，也沒有透射性病灶；臨床上該牙牙齦緣與切緣位置高於鄰牙，呈低位咬合。這是嚴重外傷後牙周韌帶壞死、牙根與骨沾黏並逐漸被骨取代的取代性吸收。\n❌ (A) 正常牙根應有完整輪廓與連續的牙周韌帶間隙，本例牙根輪廓已消失，不可能是正常。\n❌ (B) 表面吸收只是牙骨質表淺、自限性的小缺損，會由新生牙骨質修復，牙周韌帶間隙仍在，不會造成整段牙根消失。\n❌ (D) 炎性外吸收的特徵是牙根碗狀缺損，且鄰近骨質有透射性破壞，常與感染的根管有關；本例吸收處填入的是正常骨小樑，且無症狀。\n📚 出處：Cohen's Pathways of the Pulp, Ch. The Role of Endodontics After Dental Traumatic Injuries（Ankylosis and Replacement Resorption）；Cohen's Pathways of the Pulp, Ch. Root Resorption"
   },
   {
    "n": 16,
@@ -573,7 +574,8 @@ window.APP_EXAM_PAPERS['den-115-1-dent3'] = {
     "④為 gingival wall"
    ],
    "a": 3,
-   "fig": "img/q/115020_304_0203_40.webp"
+   "fig": "img/q/115020_304_0203_40.webp",
+   "exp": "✅ (D) 圖為後牙二級窩洞的鄰接面箱形（proximal box）。④位於箱形最靠牙頸部的一面，與牙長軸大致垂直，即齒齦壁（gingival wall，又稱 gingival floor）。\n❌ (A) ①指向咬合面階梯的底部，與牙長軸垂直且覆於牙髓上方，應為髓壁（pulpal wall）；二級窩洞咬合面是開放的，沒有 occlusal wall。\n❌ (B) ②位於箱形靠舌側的側壁，應為舌側壁（lingual wall）；軸壁是與牙長軸平行、靠近牙髓的那一面。\n❌ (C) ③是箱形內與牙長軸平行、朝向牙髓的內壁，應為軸壁（axial wall）；髓壁則與牙長軸垂直。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry, Ch. Fundamentals of Tooth Preparation（Tooth Preparation Walls：Axial、Pulpal、Gingival Wall）"
   },
   {
    "n": 41,

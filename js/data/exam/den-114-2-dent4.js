@@ -1057,7 +1057,8 @@ window.APP_EXAM_PAPERS['den-114-2-dent4'] = {
     "顴骨骨折"
    ],
    "a": 1,
-   "fig": "img/q/114090_304_0304_73.webp"
+   "fig": "img/q/114090_304_0304_73.webp",
+   "exp": "✅ (B) 上題影像為瓦特氏投影（Waters projection），病人抬高下巴，使岩骨嵴投射到上顎竇下方。此角度下，下顎髁頭與顱底、乳突等構造重疊，難以看清，因此最不適合評估髁頭骨折；評估髁頭與髁頸應選反湯氏投影或電腦斷層。\n❌ (A) 適合：瓦特氏投影是觀察上顎竇的傳統首選平片，可見黏膜增厚、混濁或液氣平面。\n❌ (C) 適合：眼眶邊緣與眼眶底可清楚顯示，有助於發現眼眶骨折。\n❌ (D) 適合：可看到顴骨體、顴額縫與眶下緣，是評估顴骨複合體骨折常用的投影。\n📚 出處：White and Pharoah's Oral Radiology: Principles and Interpretation, Ch. Cephalometric and Skull Imaging（Waters Projection 與 Reverse-Towne Projection 適應症）"
   },
   {
    "n": 75,

@@ -351,7 +351,8 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
     "西格蒙氐命名法（Zsigmondy system）"
    ],
    "a": 2,
-   "fig": "img/q/115020_303_0201_24.webp"
+   "fig": "img/q/115020_303_0201_24.webp",
+   "exp": "✅ (C) FDI 46 是右下第一大臼齒，有五個咬頭（含遠心咬頭），牙冠近遠心徑約 11.0 mm，是所有恆齒中最寬者。\n❌ (A) 通用命名法 3 是右上第一大臼齒，近遠心徑約 10.0 mm；上顎大臼齒的特徵是頰舌徑大於近遠心徑。\n❌ (B) 圖中符號為「7┘」，代表右上第二大臼齒，近遠心徑約 9.0 mm，比上顎第一大臼齒更窄。\n❌ (D) 圖中符號為「7┐」，代表右下第二大臼齒，通常只有四個咬頭，近遠心徑約 10.5 mm，略小於下顎第一大臼齒。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion, Ch. The Permanent Mandibular Molars（Mandibular First Molar 牙冠尺寸）；同書 Ch. Introduction to Dental Anatomy（Tooth Numbering Systems）"
   },
   {
    "n": 25,

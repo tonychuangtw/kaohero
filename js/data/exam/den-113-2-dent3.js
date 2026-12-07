@@ -522,7 +522,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent3'] = {
     "④：Beak"
    ],
    "a": 3,
-   "fig": "img/q/113090_304_33_36.webp"
+   "fig": "img/q/113090_304_33_36.webp",
+   "exp": "✅ (D) 錯誤：④指向夾臂外側突出的平板，應稱為翼（wing）。翼可先撐住橡皮布，讓夾子與橡皮障一起裝上牙齒，並有助於撥開橡皮布與軟組織。beak（喙）是鉗類器械前端的名稱，不是此處構造。\n❌ (A) 正確：①是連接兩側夾臂的弓（bow），具彈性，提供夾持力量，安裝時通常朝向遠心。\n❌ (B) 正確：②是夾臂內緣的尖角，稱為尖點（points 或 prongs），應以四點接觸牙齒頸部以求穩定。\n❌ (C) 正確：③是環抱牙頸部的內側弧形部分，稱為顎部（jaws），尖點即位於其兩端。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry, Ch. Preliminary Considerations for Operative Dentistry（Rubber Dam Isolation：Retainer 之 Bow、Jaws、Prongs、Wings）"
   },
   {
    "n": 37,

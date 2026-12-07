@@ -1122,7 +1122,8 @@ window.APP_EXAM_PAPERS['den-114-1-dent5'] = {
     "髁頭的後側"
    ],
    "a": 1,
-   "fig": "img/q/114020_304_0205_79.webp"
+   "fig": "img/q/114020_304_0205_79.webp",
+   "exp": "✅ (B) 髁頭長軸並非正左右向，而是內側端偏後、外側端偏前。環口攝影的 X 光束又由後內側、略由下往上射入，使靠舌側的內側端投影較高、較偏後，外側端投影則較低、較偏前。紅點位於髁頭影像的前下部，因此最可能是髁頭的外側（外極）。\n❌ (A) 髁頭內側端離底片較遠，受向上的射線角度影響，會投影在髁頭影像較上、較後的位置，不是紅點處。\n❌ (C) 紅點在影像上雖偏前，但環口片不是真正的側面像，髁頭斜向受射線投影，影像的前方多由外側端構成，不能直接等同解剖上的前側。\n❌ (D) 紅點位於髁頭影像靠冠狀突切迹的一側，並非靠外耳道的後緣，所以不是後側。\n📚 出處：White and Pharoah's Oral Radiology: Principles and Interpretation, Ch. Panoramic Imaging（Interpreting the Panoramic Image：Mandibular Condyle 之投影）"
   },
   {
    "n": 80,

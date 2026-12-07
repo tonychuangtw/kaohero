@@ -685,7 +685,8 @@ window.APP_EXAM_PAPERS['den-112-1-dent5'] = {
     "非工作側咬合干擾"
    ],
    "a": 1,
-   "fig": "img/q/112020_304_55_48.webp"
+   "fig": "img/q/112020_304_55_48.webp",
+   "exp": "✅ (B) 圖中下顎往病人右側移動，放大處也是右側後牙，所以是工作側。箭頭所指為靠舌側的上下顎舌側咬頭斜面相碰；正常一級咬合側方運動時，應由犬齒或頰側咬頭導引，這種後牙舌側咬頭的接觸會妨礙順暢滑動，屬工作側咬合干擾。\n❌ (A) 工作側導引應出現在犬齒，或群體功能時的上顎頰側咬頭內斜面與下顎頰側咬頭之間，並非圖中的舌側咬頭接觸。\n❌ (C) 放大處與下顎移動方向同側，不是非工作側；而且正常自然牙列的非工作側應該分離，不負責導引。\n❌ (D) 非工作側干擾發生在移動方向的對側，典型為上顎舌側咬頭與下顎頰側咬頭的內斜面相碰，位置與側別都不符。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics, Ch. Fundamentals of Occlusion（Occlusal Interferences：Working 與 Nonworking Interference）"
   },
   {
    "n": 49,

@@ -687,7 +687,8 @@ window.APP_EXAM_PAPERS['den-112-1-dent2'] = {
     "④"
    ],
    "a": 2,
-   "fig": "img/q/112020_303_22_48.webp"
+   "fig": "img/q/112020_303_22_48.webp",
+   "exp": "✅ (C) 內聚破裂是指裂痕發生在同一種材料內部。③的裂面上下兩側都是陶瓷，表示斷在陶瓷內，金屬與陶瓷的界面仍完整，代表界面結合強度高於陶瓷本身強度，是較理想的破裂形式。\n❌ (A) ①的陶瓷與金屬直接分開，裂面兩側是不同材料，屬於界面的黏著（adhesive）破裂，常見於金屬表面未形成足夠氧化層時。\n❌ (B) ②裂在陶瓷與金屬氧化物之間，氧化層留在金屬上，仍是兩種材料界面分離的黏著破裂。\n❌ (D) ④裂在金屬與金屬氧化物之間，氧化層隨陶瓷脫落，也是黏著破裂，表示氧化層與金屬附著不良。\n📚 出處：Craig's Restorative Dental Materials, Ch. Restorative Materials—Ceramics／Metal-Ceramic Systems（陶瓷－金屬結合之 Adhesive 與 Cohesive Failure）"
   },
   {
    "n": 49,

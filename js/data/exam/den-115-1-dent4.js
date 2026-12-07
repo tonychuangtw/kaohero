@@ -858,7 +858,8 @@ window.APP_EXAM_PAPERS['den-115-1-dent4'] = {
     "a：上顎竇（maxillary antrum）底部，b：顴突（zygomatic process）"
    ],
    "a": 0,
-   "fig": "img/q/115020_304_0204_60.webp"
+   "fig": "img/q/115020_304_0204_60.webp",
+   "exp": "✅ (A) a 指向上顎後牙區上方呈 U 形的緻密放射線不透性影像，為上顎骨顴突（zygomatic process）；b 指向缺牙嵴上方一條向下彎曲的細白線，其上方是含氣的透射區，為上顎竇底部的皮質骨邊界。\n❌ (B) a 正確，但 b 不是齒槽嵴尖：齒槽嵴尖是骨頭與口腔軟組織交界的最下緣，位於 b 所指細白線的更下方。\n❌ (C) a 的 U 形線條厚而緻密、位置較高，是顴突，不是竇底；b 才是竇底的細皮質線，而非齒槽嵴尖。\n❌ (D) 兩者剛好顛倒：厚而白的 U 形影像是顴突，細而連續的弧形白線是上顎竇底。\n📚 出處：White and Pharoah's Oral Radiology: Principles and Interpretation, Ch. Radiographic Anatomy（Maxilla：Maxillary Sinus 與 Zygomatic Process）"
   },
   {
    "n": 61,
@@ -914,7 +915,8 @@ window.APP_EXAM_PAPERS['den-115-1-dent4'] = {
     "37 度"
    ],
    "a": 3,
-   "fig": "img/q/115020_304_0204_64.webp"
+   "fig": "img/q/115020_304_0204_64.webp",
+   "exp": "✅ (D) 影像中岩骨嵴被投射到上顎竇下方，使上顎竇、眼眶與額竇清楚可見，是瓦特氏投影（Waters projection，枕頦位）。拍攝時病人抬高下巴，使眥耳線與底片約成 37 度。圖中一側上顎竇還可見液氣平面，正是此投影的典型用途。\n❌ (A) 眥耳線與底片平行是頦頂位（submentovertex projection），由顱底方向看，可見顴骨弓、顱底與下顎全貌，與本圖不同。\n❌ (B) 負 30 度是反湯氏投影（reverse Towne projection），且多採張口，用來觀察髁頭與髁頸。\n❌ (C) 10 度是後前位頭顱投影（posteroanterior cephalometric projection），岩骨會與眼眶下部重疊，上顎竇不會像本圖這樣清楚。\n📚 出處：White and Pharoah's Oral Radiology: Principles and Interpretation, Ch. Cephalometric and Skull Imaging（Waters、Reverse-Towne、Submentovertex Projection）"
   },
   {
    "n": 65,
@@ -1018,7 +1020,8 @@ window.APP_EXAM_PAPERS['den-115-1-dent4'] = {
     "4"
    ],
    "a": 2,
-   "fig": "img/q/115020_304_0204_71.webp"
+   "fig": "img/q/115020_304_0204_71.webp",
+   "exp": "✅ (C) 低磷酸酯酶症（hypophosphatasia）因鹼性磷酸酶不足，牙骨質形成不良，牙齒附著薄弱。典型表現為乳前牙過早脫落，並可見髓腔與根管擴大、牙本質與釉質偏薄。圖 3 的前牙髓腔寬大、牙根短小且齒槽骨支持很少，並有牙齒早失脫出的情形，最符合。\n❌ (A) 圖 1 的牙齒髓腔幾乎閉塞消失、牙根短小，較像牙本質發育異常類疾病，與低磷酸酯酶症的髓腔擴大相反。\n❌ (B) 圖 2 的牙根長度與髓腔大致正常，牙齒仍穩固位於齒槽骨中，沒有髓腔擴大或早失牙的表現。\n❌ (D) 圖 4 主要是牙冠釉質影像粗糙缺損並有補綴物，牙根與髓腔形態大致保留，較像釉質缺陷，而非牙骨質形成不良。\n📚 出處：White and Pharoah's Oral Radiology: Principles and Interpretation, Ch. Systemic Diseases（Hypophosphatasia：乳牙早失、髓腔擴大）"
   },
   {
    "n": 72,

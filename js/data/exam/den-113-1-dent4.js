@@ -1054,7 +1054,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent4'] = {
     "顴骨骨折"
    ],
    "a": 1,
-   "fig": "img/q/113020_304_44_72.webp"
+   "fig": "img/q/113020_304_44_72.webp",
+   "exp": "✅ (B) 上題影像為反湯氏投影（reverse Towne projection），眥耳線與底片約成負 30 度，通常請病人張口，使髁頭離開關節窩。此角度能避開顱底與乳突的重疊，看清髁頭與髁頸，最適合評估髁頭骨折，尤其是斷片向內側移位的情況。\n❌ (A) 慢性鼻竇炎應選瓦特氏投影或電腦斷層；反湯氏投影中上顎竇與其他顱骨構造重疊，不易判讀。\n❌ (C) 眼眶骨骨折適合用瓦特氏投影或電腦斷層，可顯示眼眶邊緣與眼眶底。\n❌ (D) 顴骨骨折適合用瓦特氏投影，顴骨弓則可用頦頂位投影，並非反湯氏投影的主要用途。\n📚 出處：White and Pharoah's Oral Radiology: Principles and Interpretation, Ch. Cephalometric and Skull Imaging（Reverse-Towne Projection：Condylar Neck Fracture）"
   },
   {
    "n": 74,

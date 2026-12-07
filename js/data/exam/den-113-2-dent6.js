@@ -943,7 +943,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent6'] = {
     "10"
    ],
    "a": 0,
-   "fig": "img/q/113090_304_66_66.webp"
+   "fig": "img/q/113090_304_66_66.webp",
+   "exp": "✅ (A) 原卷題幹問的是唾液中轉糖鏈球菌（Mutans streptococci）多少 CFU/mL 以下評為 0 分（低風險）。此評估表以 10,000（10⁴）CFU/mL 為低風險的上限，菌數越高，蛀牙風險評分越高。\n❌ (B) 1,000 CFU/mL 雖也落在低風險範圍內，但不是該表的分界值；以此為界會把菌數仍低的人誤列為較高風險。\n❌ (C) 100 CFU/mL 遠低於分界值，一般有牙者的唾液菌數很少低到這個程度，不具臨床區分意義。\n❌ (D) 10 CFU/mL 幾乎等於測不到，已低於一般唾液培養檢測可實際判讀的範圍，不可能作為低風險的標準。\n📚 出處：University of Toronto, Caries Risk and Preventive Needs Assessment（唾液 Mutans streptococci 菌數評分）；口腔預防醫學「蛀牙風險評估」"
   },
   {
    "n": 67,

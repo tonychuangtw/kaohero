@@ -337,7 +337,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent1'] = {
     "28 與"
    ],
    "a": 2,
-   "fig": "img/q/113020_303_11_23.webp"
+   "fig": "img/q/113020_303_11_23.webp",
+   "exp": "✅ (C) 通用命名法由右上第三大臼齒 1 編到左上 16，再由左下第三大臼齒 17 編到右下 32。20 是左下第二小臼齒（17＝第三大臼齒，18、19＝第二、第一大臼齒，20＝第二小臼齒）。圖中帕瑪氏符號「┌5」也是左下第二小臼齒，兩者相同。\n❌ (A) 7 是右上側門齒，帕瑪氏應為「2┘」；圖中「3┘」是右上犬齒，通用編號為 6。\n❌ (B) 14 是左上第一大臼齒，帕瑪氏應為「└6」；圖中「└5」是左上第二小臼齒，通用編號為 13。\n❌ (D) 28 是右下第一小臼齒，帕瑪氏應為「4┐」；圖中「6┐」是右下第一大臼齒，通用編號為 30。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion, Ch. Introduction to Dental Anatomy（Tooth Numbering Systems：Universal 與 Palmer Notation）"
   },
   {
    "n": 24,

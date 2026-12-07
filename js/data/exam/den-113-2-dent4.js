@@ -943,7 +943,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent4'] = {
     "乳突氣房（mastoid air cells/mastoid process）"
    ],
    "a": 3,
-   "fig": "img/q/113090_304_44_66.webp"
+   "fig": "img/q/113090_304_44_66.webp",
+   "exp": "✅ (D) 箭頭指向橫切面影像最後外側、外耳道後方的骨塊，內部為許多細小骨隔分開的蜂窩狀含氣腔，是顳骨乳突內的乳突氣房。\n❌ (A) 篩竇位於鼻腔上部兩側、兩眼眶之間，在圖中是鼻中隔兩旁的小氣室群，位置在前方正中附近。\n❌ (B) 蝶竇位於顱底正中、鼻腔後方，在圖中是中央較大的含氣腔，並非後外側的蜂窩狀構造。\n❌ (C) 上顎竇位於鼻腔兩側，在圖中是左右對稱、單一且較大的含氣腔，內部沒有密集的骨隔。\n📚 出處：White and Pharoah's Oral Radiology: Principles and Interpretation, Ch. Cone Beam Computed Tomography: Anatomy（Temporal Bone：Mastoid Air Cells 與副鼻竇）"
   },
   {
    "n": 67,

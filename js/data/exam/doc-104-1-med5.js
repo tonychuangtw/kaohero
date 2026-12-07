@@ -254,7 +254,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med5'] = {
     "僅①②③"
    ],
    "a": 0,
-   "fig": "img/q/104030_102_0105_17.webp"
+   "fig": "img/q/104030_102_0105_17.webp",
+   "exp": "✅ (A) 圖中為頭頸部與耳部鮮紅、邊界清楚的草莓樣斑塊，符合嬰兒血管瘤（infantile hemangioma）。①約 80% 為單一病灶、20% 為多發；②出生後數週至數月進入快速增生期；③之後緩慢消退，約 50% 在 5 歲時完成消退；④全身性類固醇可抑制增生期病灶變大（現今第一線藥物已改為口服 propranolol）。①②③④皆正確。\n❌ (B) 含⑤而錯：血管瘤是內皮細胞增生的血管腫瘤，會增生再消退；血管畸形（vascular malformation）則是血管結構發育異常，隨身體等比例長大且不會自行消退。另外也漏了①。\n❌ (C) 同樣誤納⑤，並漏掉②增生期與③消退期這兩個血管瘤的典型病程。\n❌ (D) 漏掉④：全身性類固醇是傳統上用於增生期血管瘤的有效藥物，可使病灶停止生長或縮小。\n📚 出處：Schwartz's Principles of Surgery, Ch. Plastic and Reconstructive Surgery（Vascular Anomalies：Hemangioma 與 Vascular Malformation 之鑑別）"
   },
   {
    "n": 18,
@@ -352,7 +353,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med5'] = {
     "②④",
     "僅④"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 突發前胸痛延伸至背部、高血壓、脈壓大且有心舒期雜音（主動脈瓣閉鎖不全）、縱膈腔變寬，符合侵犯升主動脈的 A 型主動脈剝離。檢查後血壓驟降、心跳加快、頸靜脈怒張，表示剝離破入心包膜造成心包填塞。應①立即做床邊心臟超音波確認積液，並③緊急手術修補升主動脈。\n❌ (A) 多了②：propranolol 與 sodium nitroprusside 適用於血壓仍高、血行動力穩定時的降壓減速。此時已是心包填塞，再抑制心跳與擴張血管會使心輸出量崩潰。\n❌ (C) ②在低血壓與填塞時屬禁忌；④藥物觀察只適合無併發症的 B 型剝離，會延誤 A 型剝離的救命手術。\n❌ (D) 只送加護病房觀察並不適當：A 型剝離合併填塞死亡率極高，必須緊急手術。\n📚 出處：Schwartz's Principles of Surgery, Ch. Thoracic Aneurysms and Aortic Dissection（Acute Ascending Aortic Dissection 與 Cardiac Tamponade）"
   },
   {
    "n": 25,
@@ -365,7 +367,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med5'] = {
     "②④",
     "僅④"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 左下肢腫痛兩天後突發呼吸急促、心搏過速、低血氧與休克，高度懷疑深部靜脈栓塞併發大量肺栓塞。①臨床高度懷疑時應立即靜脈注射肝素，避免血栓繼續擴大；③安排胸部電腦斷層（肺動脈攝影）確立診斷與栓塞範圍。\n❌ (A) 多了②：warfarin 起效需數天，且初期先降低蛋白 C，會有短暫的促凝狀態，不能作為急性期的立即治療，須先以肝素抗凝再重疊使用。\n❌ (C) ②如上述不適當；④也錯，病人血壓 78/56 mmHg 已屬高危險肺栓塞，可能需要手術取栓、導管治療或體外循環支持，應及早會診心臟外科。\n❌ (D) ④敘述錯誤，血行動力不穩定的肺栓塞正是需要會診心臟外科的情況。\n📚 出處：Schwartz's Principles of Surgery, Ch. Venous and Lymphatic Disease（Venous Thromboembolism：Pulmonary Embolism 之診斷與抗凝治療）"
   },
   {
    "n": 26,

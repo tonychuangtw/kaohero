@@ -41,7 +41,8 @@ window.APP_EXAM_PAPERS['den-115-1-dent2'] = {
     "嘉德耐氏症候群（Gardner syndrome）"
    ],
    "a": 2,
-   "fig": "img/q/115020_303_0202_2.webp"
+   "fig": "img/q/115020_303_0202_2.webp",
+   "exp": "✅ (C) X 光片中兩顆小臼齒牙根中下段膨大呈球棒狀，外圍仍有完整的牙周韌帶間隙與齒槽硬板，為牙骨質增生（hypercementosis）。唐氏症常見的牙齒異常是缺牙、小牙、牛齒症與牙周病，並非牙骨質增生的已知原因，故為本題答案。\n❌ (A) 是原因：異常咬合外傷的刺激可促使牙根沉積過多牙骨質，屬局部因素。\n❌ (B) 是原因：無對咬牙持續萌出時，牙骨質會代償性沉積以維持附著，也是常見的局部因素。\n❌ (D) 是原因：嘉德耐氏症候群為與牙骨質增生相關的全身性疾病之一，其他還有柏哲德氏病、肢端肥大症等。\n📚 出處：Neville, Oral and Maxillofacial Pathology, Ch. Abnormalities of Teeth（Hypercementosis：Factors Associated with Hypercementosis）"
   },
   {
    "n": 3,
@@ -340,7 +341,8 @@ window.APP_EXAM_PAPERS['den-115-1-dent2'] = {
     "骨化纖維瘤（ossifying fibroma）"
    ],
    "a": 3,
-   "fig": "img/q/115020_303_0202_23.webp"
+   "fig": "img/q/115020_303_0202_23.webp",
+   "exp": "✅ (D) 影像為缺牙區下顎骨內單房、圓形、邊界清楚且有硬化白邊的均勻透射性病灶，內部沒有鈣化物。骨化纖維瘤會在纖維組織中形成骨或牙骨質樣鈣化物，典型呈透射與不透射混合的影像，因此最不可能。\n❌ (A) 很可能：殘餘囊腫是拔牙後遺留的發炎性囊腫，典型就是缺牙區內圓形、邊界清楚並有皮質白邊的單房透射影。\n❌ (B) 有可能：單囊性造釉細胞瘤常呈邊界清楚的單房透射影，外觀與囊腫難以區分，須靠組織切片診斷。\n❌ (C) 有可能：齒源性角化囊腫好發於下顎後部，小病灶常為邊緣平滑、有皮質邊界的單房透射影。\n📚 出處：Neville, Oral and Maxillofacial Pathology, Ch. Odontogenic Cysts and Tumors（Residual Cyst、Odontogenic Keratocyst、Unicystic Ameloblastoma）；同書 Ch. Bone Pathology（Ossifying Fibroma）"
   },
   {
    "n": 24,

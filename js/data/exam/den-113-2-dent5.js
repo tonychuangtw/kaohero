@@ -363,7 +363,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent5'] = {
     "僅②④⑤"
    ],
    "a": 3,
-   "fig": "img/q/113090_304_55_25.webp"
+   "fig": "img/q/113090_304_55_25.webp",
+   "exp": "✅ (D) 間接固位體用來抵抗義齒基底以支點線為軸、離開組織的旋轉，凡義齒有一端沒有牙齒支持就需要。②為跨越中線的長距離前牙缺損（Kennedy Class IV）；④右側後方無遠端支台齒（Class II）；⑤兩側後方皆為游離端（Class I）。三者都會繞支點線旋轉，必須設計間接固位體。\n❌ (A) 誤納①與③：兩者最後方的缺牙區前後都有支台齒，屬 Kennedy Class III，為全牙支持，旋轉傾向小，不一定需要間接固位體。\n❌ (B) 誤納①③，又漏掉②的長跨距前牙缺損與⑤的雙側游離端，後者正是最需要間接固位體的情況。\n❌ (C) 誤納③，並漏掉④；單側游離端（Class II）同樣會繞支點線旋轉而需要間接固位體。\n📚 出處：McCracken's Removable Partial Prosthodontics, Ch. Indirect Retainers；同書 Ch. Classification of Partially Edentulous Arches（Kennedy Classification）"
   },
   {
    "n": 26,

@@ -1059,7 +1059,8 @@ window.APP_EXAM_PAPERS['den-112-2-dent4'] = {
     "顴骨弓（zygomatic arch）"
    ],
    "a": 0,
-   "fig": "img/q/112100_304_44_73.webp"
+   "fig": "img/q/112100_304_44_73.webp",
+   "exp": "✅ (A) 上題影像為頦頂位投影（submentovertex projection），X 光由下巴下方射向頭頂，眥耳線與底片平行。額竇位於前額，在此方向會與下顎前部、上顎前牙及顏面骨重疊，因此最不易看到；觀察額竇宜用瓦特氏或後前位投影。\n❌ (B) 可見：此投影由下往上看顱底，卵圓孔位於蝶骨大翼，可在顱底兩側顯示。\n❌ (C) 可見：蝶竇位於顱底正中，是頦頂位投影的主要觀察目標之一。\n❌ (D) 可見：顴骨弓在此角度向兩側突出，降低曝光量即可清楚顯示，常用於評估顴骨弓骨折。\n📚 出處：White and Pharoah's Oral Radiology: Principles and Interpretation, Ch. Cephalometric and Skull Imaging（Submentovertex Projection）"
   },
   {
    "n": 75,

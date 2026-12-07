@@ -296,7 +296,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent2'] = {
     "②標示的白色區域為牙骨質（cementum）"
    ],
    "a": 2,
-   "fig": "img/q/113090_303_22_20.webp"
+   "fig": "img/q/113090_303_22_20.webp",
+   "exp": "✅ (C) ①為大片均質的粉紅色基質，內有細小平行的管狀紋理，是脫鈣後仍保留膠原蛋白基質的牙本質，也是複合性牙瘤的主要成分。\n❌ (A) 成熟牙釉質約 96% 為礦物質，脫鈣後會溶失，不會留下大片粉紅色組織；圖中殘留的紫色物質才是未成熟的釉質基質。\n❌ (B) ②的空白區原本由成熟牙釉質占據，是脫鈣時礦物質被酸溶去所留下的空隙，並非本來就沒有組織。\n❌ (D) 牙骨質有機質比例較高，脫鈣後仍會染成粉紅色，不會呈空白；在牙瘤中通常只是薄薄一層。\n📚 出處：Neville, Oral and Maxillofacial Pathology, Ch. Odontogenic Cysts and Tumors（Odontoma：Complex Odontoma 之組織病理特徵）"
   },
   {
    "n": 21,
