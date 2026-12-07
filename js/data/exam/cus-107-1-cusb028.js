@@ -45,7 +45,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb028'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個分子沒有光學活性（optically inactive）？CO2HCO2H ＿＿＿ OHHO H ＿＿＿ H3 C ＿＿＿ CH3A. H2N H ＿＿＿ B. H OH ＿＿＿ C. ＿＿＿ D. ＿＿＿ C C CH ＿＿＿ HCH3 ＿＿＿ OHCO2H",
+   "q": "下列那一個分子沒有光學活性（optically inactive）？",
    "o": [
     "",
     "",
@@ -60,7 +60,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb028'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "選擇以下化合物的取代基 X 和 Y（按順序列出），使其成為 Z 型異構體。Cl YX CN",
+   "q": "選擇以下化合物的取代基 X 和 Y（按順序列出），使其成為 Z 型異構體。",
    "o": [
     "",
     "",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb028'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列分子與順丁烯二酸酐（maleic anhydride）進行狄-阿反應（Diels-Alder reaction），何者反應速率最快？EtO2CA. ＿＿＿ B. ＿＿＿ C. ＿＿＿ D.EtO2C",
+   "q": "下列分子與順丁烯二酸酐（maleic anhydride）進行狄-阿反應（Diels-Alder reaction），何者反應速率最快？",
    "o": [
     "",
     "",
@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb028'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者具芳族性（Aromaticity）？A. NH2 B. C. D.O",
+   "q": "下列何者具芳族性（Aromaticity）？",
    "o": [
     "",
     "",
@@ -163,7 +163,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb028'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列條件，何者可以完成下述反應：OOCH3 ＿＿＿ ？ ＿＿＿ NBS: ＿＿＿ N BrO",
+   "q": "下列條件，何者可以完成下述反應：",
    "o": [
     "",
     "",
@@ -193,7 +193,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb028'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個化合物與碘在氫氧化鈉的水溶液中反應時會產生黃色沉澱？O O OA. O B. C. D.H",
+   "q": "下列那一個化合物與碘在氫氧化鈉的水溶液中反應時會產生黃色沉澱？",
    "o": [
     "",
     "",
@@ -208,7 +208,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb028'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，主要產物結構為：1. BH3, THFOH2. H+？",
+   "q": "下列反應，主要產物結構為：",
    "o": [
     "",
     "",
@@ -264,7 +264,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb028'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？1. KCNCHO2. H2SO4(aq), 加熱OH OH",
+   "q": "下列反應的主要產物為何？",
    "o": [
     "",
     "",
@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb028'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列那一反應方法可合成苯甲酸？MnO2 NaCN; H3O+",
+   "q": "下列那一反應方法可合成苯甲酸？",
    "o": [
     "",
     "",
@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb028'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列反應中，主要產物分子為：OOCH3CH3NH2H3C ＿＿＿ ?OO ＿＿＿ ON CH3",
+   "q": "下列反應中，主要產物分子為：",
    "o": [
     "",
     "",
@@ -322,7 +322,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb028'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？(CH3CO)2O, BF3H3C ？SO O",
+   "q": "下列反應的主要產物為何？",
    "o": [
     "",
     "",
@@ -337,7 +337,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb028'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？O ＿＿＿ -OH+ H3C ＿＿＿ S Cl ＿＿＿ ？N ＿＿＿ CH3OO ＿＿＿ (TsCl)A. ＿＿＿ B.N CH2Cl ＿＿＿ N CH3TsC. ＿＿＿ D.N CH2Ts ＿＿＿ Ts N ＿＿＿ CH 3",
+   "q": "下列反應的主要產物為何？",
    "o": [
     "",
     "",
