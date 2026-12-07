@@ -949,7 +949,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
     "增加bias flow會降低P̄aw",
     "增加amplitude會增加P̄aw"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 此敘述錯誤。3100A 的平均氣道壓（P̄aw）由 bias flow 與吐氣端控制閥的阻力共同形成；控制閥設定不變時，增加 bias flow 會使迴路壓力上升，P̄aw 應增加而非降低。\n❌ (A) 敘述正確。control valve 位於迴路的吐氣端，藉由改變氣體流出的阻力來調節 P̄aw。\n❌ (B) 敘述正確。平均壓力限制設定的是 limit valve 的作用壓力，P̄aw 達到設定上限時，由該閥釋放壓力。\n❌ (D) 敘述正確。P̄aw 並非完全獨立的設定，調高振幅（power／ΔP）會牽動 P̄aw 上升，因此調整振幅後須重新確認 P̄aw。\n📚 出處：高頻振盪通氣（HFOV）：SensorMedics 3100A 迴路構造與 P̄aw 調控"
   },
   {
    "n": 68,
