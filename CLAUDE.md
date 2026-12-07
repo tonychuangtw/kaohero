@@ -77,6 +77,10 @@ Tony 2026-09-06 15:40「依序開始全部寫解析」、「除非有什麼解�
 - `bash tools/exp-engine.sh restart --par 5`：unit 帶 `EXP_PAR=5`，exp-worker.sh 當母程式開 5 條子 worker，不帶 `--par` 沿用目前條數，`--par 1` 回一條
 - 不會兩條寫同一卷：子 worker 用 `~/.cache/exp-claims/<pid>/` 認領（mkdir 原子；認領者死了可接手）。寫入題庫之後的整段（exp-skips、set-exp、build-index、test、build-pages、PROGRESS、commit、push、排入上架）拿 `~/.cache/kaohero-exp-commit.lock` 排隊
 - log 每行前面 `[N]` 是第幾條；TG 只有第 1 條每 15 分報總剩餘，全部收工由母程式報一次總數
+- **零星題合併寫（2026-12-07）**：只剩 5 題以下的卷，一次認領多卷湊約 35 題（`EXP_MIX_Q`）叫一次模型，log 顯示 `mix`。`tools/exp-mix.js dump` 合成假卷、`back` 換回真的卷號題號；
+  沒寫成的卷記進 `nomix`，同一次執行改回單卷寫。排序在 `tools/exp-next.js`：七天內上架 → 零星卷 → 大卷。exp-next 每卷都重讀，改排序要跟 worker 一起換上
+- 新收考試抄進站後先跑 `node tools/exp-reuse.js --out p.json && node tools/set-exp.js p.json --write`：別卷已有同題（題幹、選項、正解、文章全同）的詳解直接套用
+- 測試副本的 origin 要改成本機 bare repo，否則 worker 會 pull 到正式 repo 的新 commit 而衝突（症狀：第二輪就「已無待寫卷」）
 - 測試不要動正式 repo：`EXP_ROOT=<複製的 repo> EXP_STATE=<狀態目錄> EXP_TGSEND=<假送訊> EXP_ENGINE=claude EXP_CLAUDE_BIN=<假模型>`。複製的 repo 要自己設 `git config user.name/email`（brain 沒有全域 git 身分，否則 commit 靜默失敗、檔案停在已暫存）
 
 ## exp-worker 停下來時怎麼判（踩過的坑，2026-09-17）
@@ -249,6 +253,8 @@ Gulim 字型缺的 76 個常用字（列、不、率、量、度…）字形編�
 - `tools/pdfdiff.py out.json [pid…]`：題庫與原卷逐題比字，`bank` 是題庫多出、`pdf` 是原卷多出（全站約 1 分鐘；教檢大段差異多是非選題）
 
 檢查抓不到、要知道的：
+- **題組缺文章但 psg-miss 沒報**：102 年國文卷的題號（含「第X題至第Y題」）是造字 U+E0C6～E0CF，工具認不出來，要看原卷
+- **從 PDF 補文章後先跑 `python3 tools/clean_compat.py --write`**，不然測試會擋相容區漢字
 - **沒過測試的題庫改動不要留在工作區**：worker 每卷都跑全站測試，別卷壞掉會讓它連敗 3 次收工（12/07）。改完測過立刻提交，新圖跟著一起推
 - **改 `exp-worker.sh` 後要重啟**（`tools/exp-engine.sh restart`）：bash 邊跑邊讀檔，直接改執行中的檔會出怪事，先寫成新檔再 `mv` 蓋過去
 - **教檢冒號後的引文**會黏到前一題 D 選項尾巴；選項尾多出「2 1」「3 4」是下一行分數的分子分母

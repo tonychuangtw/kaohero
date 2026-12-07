@@ -1,10 +1,10 @@
 STATUS: in-progress
-OBJECTIVE: 依 Tony 12/06 22:17 TG 1791「繼續開發下去，我沒說停之前不要停」續寫詳解、修題庫轉檔毛病、補收考試。詳解批次由本線當班的引擎寫（12/07 TG 4774），現在是 Claude 訂閱 1 條。
-NEXT_ACTION: ① worker 自己跑，喚醒時看 ~/.claude/exp-worker.log 最後一行時間與 exp-worker.failed；② 關務／身障特考補收（~/exam-pdfs/cus，已轉 649 卷 24,090 題、圖 193 張裁完，還沒進站）：先用 tools/cloze.py 的 bymark 對照修選項尾巴黏字，再刪重複卷、補「下圖」的圖、進待上架區；③ 「12/07 題庫修補」未完清單。
+OBJECTIVE: 依 Tony 12/06 22:17 TG 1791「繼續開發下去，我沒說停之前不要停」續寫詳解、修題庫轉檔毛病、補收考試。詳解批次由本線當班的引擎寫（12/07 TG 4774），現在是 Claude 訂閱 3 條（12/07 08:59 Tony TG 1853）。
+NEXT_ACTION: ① worker 自己跑，喚醒時看 ~/.claude/exp-worker.log 最後一行時間與 exp-worker.failed；② 關務／身障／稅務 631 卷已進待上架區（c7b4a09f0），worker 接著寫；上架節奏等 Tony 選（plans daily-update 待確認），沒回就每天 1 組；③ 靜態頁全量重產一次（node tools/build-pages.js --write）；④ 「12/07 題庫修補」未完清單。
 VALIDATION: node tools/exp-next.js 剩 0 卷；node test/lint.js 沒有輸出；node test/test.js 全過。
-BLOCKERS: 無。批次引擎跟線當班走，不另外設；要換由 Tony /engine。Claude 撞額度時 worker 會自己等。1 條約吃週額度每小時 1.7～2%（12/03 實測），不要自己加條數。
+BLOCKERS: 無。批次引擎跟線當班走，不另外設；要換由 Tony /engine。Claude 撞額度時 worker 會自己等。3 條估每小時吃週額度 5～6%，條數由 Tony 決定。
 PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus
-UPDATED: 2026-12-07 08:45（台北）
+UPDATED: 2026-12-07 09:30（台北）
 
 ## 2026-12-07 題庫修補（ff33272b9、72b0a2938 與之後的 commit）
 
@@ -15,6 +15,10 @@ UPDATED: 2026-12-07 08:45（台北）
 - 題幹表格分列 848 題、沒圖的補圖 366 題（tabfix／set-tab）；截斷選項、缺文章、掛錯圖 17 題放回詳解佇列；靜態頁 08:16 全量重產。
 - 下一步：`tools/pdfdiff.py` 的 pdf 端（原卷有、題庫沒有的字）逐卷看，先看 jud-111-1-judc005／judb010／judc002、doc-103-1-med4、tou-104-1-d001／d017、rai-107-1-raia007、rai-106-1-raia002、pol-106-1-b006。
 - 未完清單（都要對原卷，不急）：
+  - [ ] 「乙、刑事訴訟法部分」這類分節標題黏在選項尾，約 8～9 卷，切掉並加進 lint
+  - [ ] 補了文章的 5 組題詳解要複查：gao-102-1-g001 #9～10、loc-102-1-a001 #9～10、pol-102-1-b001 #7～10、pol-102-1-c001 #8～10
+  - [ ] 掉下來的上下標、分式：gao-112-1-g020 #20、loc-102-1-c029 #19、loc-110-1-b024 #14、pha-105-1-ph2 #36、rad-103-1-rad5 #45、loc-107-1-b023 #15、rai-102-1-raib004 #7、gao-107-1-g005 #5、rai-108-1-raib006 #12、rai-103-1-raib006 #9、rai-102／104／106-1-raia009 #4／#13／#9、gao-108-1-g020 #9、jud-104-1-juda004 #42、phs-113-1-phs002 #17
+  - [ ] 圖片題其實是純文字：rai-104-1-raic019 #25、rai-107-1-raia009 #19、loc-103-1-c029、loc-103-1-c028、rai-112-1-raia006 #3／4／12、pol-103-1-c007 #25／37、jud-111-1-judb010 #16／17、slp-103-2-slp2 #32／58／66、tou-105-1-d015、tou-105-1-l008
   - [x] 可能仍缺文章：psg-miss 全站掃過，剩 pol-108-1-b018 #54、loc-104-1-b002 #39 沒補
   - [ ] 圖被裁切要重裁：rai-110-1-raic016 #39、rad-113-2-rad4 #80、gao-103-1-p024 #20、den-103-1-dent4 #65、tcm-103-1-cmb2 #75
   - [x] 選項被截斷：psy-113-1-psyb003 #18、psy-115-1-psya002 #37、psy-115-1-psyb003 #19／#23、rad-102-2-rad4 #46、loc-110-1-c028 #13、loc-107-1-a002 #35
