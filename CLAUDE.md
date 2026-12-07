@@ -251,6 +251,7 @@ MingLiU 圈號 33627＝①…33636＝⑩；韓文 Batang 的字碼＝字形編�
 Gulim 字型缺的 76 個常用字（列、不、率、量、度…）字形編號對照在 `tools/gulim-gid.json`；認法是「下 何者」這種中間少一字。
 
 **整站比對原卷的工具**（新收考試 gen 之後依序跑，都用 `~/.venvs/pdf/bin/python`）：
+- `python3 tools/corr-check.py [pid…]`：更正答案檔對題庫，列出漏標送分（void）或多答案（alt）的題；12/07 抓到 36 題，備註寫「除未作答者不給分外，其餘均給分」也是送分
 - `tools/supmiss.py out.json`：列出原卷有上標、題庫沒有的題（Qᴰ、血型 Jkᵃ、e^(−t) 這類 supfix 放不回去的），逐題對原卷用 set-img2t 改
 - `tools/supfix.py`：上下標還原（m2 → m²）。`tools/psg-miss.py out.json [pid…]`：題組缺文章
 - `tools/fig2text.py out.json [pid…]` → `node tools/set-fig2text.js out.json --write`：整題是圖、其實是純文字的題還原成文字
