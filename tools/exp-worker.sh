@@ -81,7 +81,7 @@ DRYDIR="$HOME/.cache/exp-dry"
 if [ "$DRY" = 1 ]; then mkdir -p "$DRYDIR"; rm -f "$DRYDIR"/*; LOG="$DRYDIR/worker.log"; FAILED="$DRYDIR/failed"; fi
 STOP="$HOME/.claude/exp-worker.stop"
 LOCK="$HOME/.claude/exp-worker${INST:+.$INST}.lock"
-CLAIMS="$HOME/.cache/exp-claims"; MYCLAIM=""
+CLAIMS="$HOME/.cache/exp-claims"; MYCLAIMS=()
 CLOCK="$HOME/.cache/kaohero-exp-commit.lock"
 SUMDIR="$HOME/.cache/exp-par"
 if [ -n "${EXP_STATE:-}" ]; then   # 測試：狀態檔全放這個目錄，不碰正式 worker 的
@@ -92,7 +92,7 @@ TGSEND="${EXP_TGSEND:-$HOME/TelegramClaude/claude-shared/machines/claudebot500/t
 PAUSED="$HOME/.claude/channels/telegram-kaohero/paused-until"
 LSTATE="$HOME/.claude/session-limit.state"
 T="${XDG_RUNTIME_DIR:-/tmp}/exp-worker.$$"; mkdir -p "$T"
-cleanup() { rm -rf "$T"; rm -f "$LOCK"; [ -n "$MYCLAIM" ] && rm -rf "$MYCLAIM"; [ "$REMOTE" = 1 ] && ssh "${SSHOPT[@]}" "$AGY_HOST" "rm -rf $AGY_T" >/dev/null 2>&1; return 0; }
+cleanup() { rm -rf "$T"; rm -f "$LOCK"; [ "${#MYCLAIMS[@]}" -gt 0 ] && rm -rf "${MYCLAIMS[@]}"; [ "$REMOTE" = 1 ] && ssh "${SSHOPT[@]}" "$AGY_HOST" "rm -rf $AGY_T" >/dev/null 2>&1; return 0; }
 trap cleanup EXIT
 export PATH="$HOME/bin:$HOME/.npm-global/bin:/usr/local/bin:/usr/bin:/bin"
 export DISABLE_AUTOUPDATER=1
@@ -137,7 +137,7 @@ cd "$ROOT" || exit 1
 
 # 母程式：開 N 條子 worker、等全部收工、報一次總數（子 worker 帶 EXP_INST，不會再進這段）
 if [ -z "$INST" ] && [ "$PAR" -gt 1 ] && [ -z "$ONE_PID" ] && [ "$DRY" = 0 ] && [ "$ONCE" = 0 ]; then
-  mkdir -p "$SUMDIR" "$CLAIMS"; rm -f "$SUMDIR"/*.sum
+  mkdir -p "$SUMDIR" "$CLAIMS"; rm -f "$SUMDIR"/*.sum "$SUMDIR/nomix"
   for d in "$CLAIMS"/*/; do [ -d "$d" ] || continue; o=$(cat "$d/owner" 2>/dev/null); kill -0 "${o:-0}" 2>/dev/null || rm -rf "$d"; done
   kids=()
   for i in $(seq 1 "$PAR"); do
@@ -230,6 +230,19 @@ ${left}（範圍 ${MATCH}）"
   last_report=$(date +%s)
 }
 
+# 零星卷（待寫 < 6 題）合併：一次認領多卷、湊到約 MIX_Q 題一起寫（tools/exp-mix.js）。每次呼叫有固定成本，
+# 一卷 1～2 題各叫一次很浪費（2026-12-07：608 卷只有 1,007 題）。合併時沒寫成的卷記在 $SUMDIR/nomix，之後單卷寫
+MIX_Q="${EXP_MIX_Q:-35}"; NOMIX="$SUMDIR/nomix"; mkdir -p "$SUMDIR"
+claim() {   # $1=pid；認領成功回 0
+  local c="$CLAIMS/$1" o
+  if ! mkdir "$c" 2>/dev/null; then
+    o=$(cat "$c/owner" 2>/dev/null); kill -0 "${o:-0}" 2>/dev/null && return 1
+    rm -rf "$c"; mkdir "$c" 2>/dev/null || return 1            # 認領者死了：接手
+  fi
+  echo $$ > "$c/owner"; MYCLAIMS+=("$c")
+}
+can_mix() { [ "$1" -lt 6 ] && [[ "$ENGINE" = claude || "$ENGINE" = codex || "$ENGINE" = agy ]] && ! grep -qxF "$2" "$NOMIX" 2>/dev/null; }
+
 while :; do
   [ -f "$STOP" ] && { log "stop 記號，收工"; break; }
   pick_engine && wait_quota
@@ -239,23 +252,22 @@ while :; do
     [ "${n1:-0}" -gt 0 ] 2>/dev/null || { log "$ONE_PID 沒有待寫題"; break; }
     line="$ONE_PID $n1 $(node -e "global.window={};require('./js/data/exam/$ONE_PID.js');console.log(window.APP_EXAM_PAPERS['$ONE_PID'].title)")"
   else
-    if [ -n "$INST" ]; then
-      [ -n "$MYCLAIM" ] && rm -rf "$MYCLAIM"; MYCLAIM=""; line=""
-      while read -r cand; do
-        [ -n "$cand" ] || continue; c="$CLAIMS/${cand%% *}"
-        if ! mkdir "$c" 2>/dev/null; then
-          o=$(cat "$c/owner" 2>/dev/null); kill -0 "${o:-0}" 2>/dev/null && continue
-          rm -rf "$c"; mkdir "$c" 2>/dev/null || continue      # 認領者死了：接手
-        fi
-        echo $$ > "$c/owner"; MYCLAIM="$c"; line="$cand"; break
-      done < <(node tools/exp-next.js --match "$MATCH" --limit $((PAR*3+10)) 2>/dev/null)
-    else
-      line=$(node tools/exp-next.js --match "$MATCH" --limit 1 2>/dev/null | head -1)
-    fi
+    [ "${#MYCLAIMS[@]}" -gt 0 ] && rm -rf "${MYCLAIMS[@]}"; MYCLAIMS=(); line=""; PIDS=(); mixn=0
+    mkdir -p "$CLAIMS"; node tools/exp-next.js --match "$MATCH" > "$T/next.txt" 2>/dev/null
+    while read -r cp cn ct; do
+      [ -n "$cp" ] || continue
+      if [ -n "$line" ]; then can_mix "$cn" "$cp" && [ $((mixn+cn)) -le "$MIX_Q" ] || continue; fi
+      claim "$cp" || continue
+      PIDS+=("$cp"); mixn=$((mixn+cn)); [ -n "$line" ] || line="$cp $cn $ct"
+      can_mix "$cn" "$cp" && [ "$mixn" -lt "$MIX_Q" ] || break
+    done < "$T/next.txt"
   fi
   [ -n "$line" ] || { log "範圍 $MATCH 已無待寫卷"; report_progress "詳解批次完成（範圍 ${MATCH} 已無待寫卷）"; break; }
   pid=${line%% *}; rest=${line#* }; n_todo=${rest%% *}; title=${rest#* }
-  year=$(printf '%s' "$pid" | cut -d- -f2)
+  [ -n "$ONE_PID" ] && PIDS=("$pid")
+  MIX=0; first="$pid"
+  [ "${#PIDS[@]}" -gt 1 ] && { MIX=1; pid=mix; n_todo=$mixn; title="${#PIDS[@]} 卷的零星題"; }
+  year=$(printf '%s' "$first" | cut -d- -f2)
   # 年份換了 → 回報上一個年份（§17：每完成一個自然段落回報一次）
   if [ -n "$last_year" ] && [ "$year" != "$last_year" ]; then
     report_progress "${last_year} 年做完：${year_papers} 卷、${year_q} 題已寫、${year_skip} 題跳過；接著做 ${year} 年"
@@ -265,10 +277,11 @@ while :; do
   rm -f "$T"/patch.json "$T"/skip.json "$T"/out.json; : > "$T/err.txt"
   # agy／codex 是在 runner 上讀題庫的圖檔，clone 要先跟上（題庫本體沒圖就不影響，純保險）
   [[ "$ENGINE" = agy || "$ENGINE" = codex ]] && ssh "${SSHOPT[@]}" "$AGY_HOST" "git -C $AGY_ROOT pull -q --rebase" >/dev/null 2>&1
-  EXP_FIG_ROOT="$P_ROOT" node tools/exp-dump.js "$pid" > "$T/q.txt" 2>/dev/null
+  if [ "$MIX" = 1 ]; then EXP_FIG_ROOT="$P_ROOT" node tools/exp-mix.js dump "$T/map.json" "${PIDS[@]}" > "$T/q.txt" 2>/dev/null
+  else EXP_FIG_ROOT="$P_ROOT" node tools/exp-dump.js "$pid" > "$T/q.txt" 2>/dev/null; fi
   sed -e "s|__ROOT__|$P_ROOT|g" -e "s|__PID__|$pid|g" -e "s|__T__|$P_T|g" tools/exp-prompt.md | sed -e "/__QUESTIONS__/{r $T/q.txt" -e 'd}' > "$T/prompt.md"
   # 回合上限：沒圖 1（一則回覆寫兩個檔）、有圖 2（先一次 Read 全部圖）；同一卷連續第二次不設限
-  MAXT=1; grep -q '圖檔：' "$T/q.txt" && MAXT=2; [ "$pid" = "$prev_pid" ] && MAXT=""; prev_pid="$pid"
+  MAXT=1; grep -q '圖檔：' "$T/q.txt" && MAXT=2; [ "$first" = "$prev_pid" ] && MAXT=""; prev_pid="$first"
   t0=$(date +%s)
   run_model "$T/prompt.md" "$T/out.json"
   rc=$?; secs=$(( $(date +%s) - t0 ))
@@ -310,12 +323,16 @@ PY
   if [ ! -s "$T/patch.json" ] && [ ! -s "$T/skip.json" ]; then
     log "$pid 失敗：模型沒寫 patch/skip（rc=$rc $usage ${secs}s）$(tail -c 200 "$T/err.txt" | tr '\n' ' ')"
     fails=$((fails+1)); consec_fail=$((consec_fail+1))
-    printf '%s\n' "$pid" >> "$FAILED"
+    if [ "$MIX" = 1 ]; then printf '%s\n' "${PIDS[@]}" >> "$NOMIX"; else printf '%s\n' "$pid" >> "$FAILED"; fi
     [ "$consec_fail" -ge 3 ] && { report "⚠️ $(now) 詳解 worker 連續 3 卷失敗（最後 $pid），先停。查 ~/.claude/exp-worker.log"; break; }
     [ "$ONCE" = 1 ] && break; continue
   fi
   [ -s "$T/patch.json" ] || echo '[]' > "$T/patch.json"
   [ -s "$T/skip.json" ] || echo '[]' > "$T/skip.json"
+  if [ "$MIX" = 1 ]; then   # 換回真的 pid；格式不過或漏寫的卷之後單卷寫
+    node tools/exp-mix.js back "$T/map.json" "$T" > "$T/left.txt" 2> "$T/chk.txt"
+    if grep -q . "$T/left.txt"; then grep . "$T/left.txt" >> "$NOMIX"; log "mix 有 $(grep -c . "$T/left.txt") 卷沒寫成，改單卷：$(head -2 "$T/chk.txt" | tr '\n' ' ')"; fi
+  fi
   # 驗格式（set-exp 逐題擋）。有錯就把錯誤送回給模型修一次；再錯就這卷記失敗
   if ! node tools/set-exp.js "$T/patch.json" > "$T/chk.txt" 2>&1; then
     log "$pid 格式退回，重試一次：$(grep -c '' "$T/chk.txt") 行"
@@ -337,26 +354,28 @@ PY
     break
   fi
   exec 9>"$CLOCK"; flock -x 9          # 以下改共用的檔與 git，多條同時寫時排隊（單條時拿鎖也無妨）
-  n_skip=$(node tools/exp-skip-add.js "$pid" "$T/skip.json" 2>/dev/null || echo 0)
+  if [ "$MIX" = 1 ]; then n_skip=$(node tools/exp-skip-bulk.js "$T/skip.json" 2>/dev/null || echo 0)
+  else n_skip=$(node tools/exp-skip-add.js "$pid" "$T/skip.json" 2>/dev/null || echo 0); fi
   if [ "$n_written" -gt 0 ]; then
     node tools/set-exp.js "$T/patch.json" --write > /dev/null 2>&1
     node tools/build-index.js --write > /dev/null 2>&1
     if ! node test/test.js > "$T/test.txt" 2>&1; then
       log "$pid 失敗：test.js 不過，還原 $(tail -2 "$T/test.txt" | tr '\n' ' ')"
-      git checkout -- js/data/exam/"$pid".js js/data/exams.js 2>/dev/null
+      for p in "${PIDS[@]}"; do git checkout -- "js/data/exam/$p.js"; done 2>/dev/null; git checkout -- js/data/exams.js 2>/dev/null
       flock -u 9
-      fails=$((fails+1)); consec_fail=$((consec_fail+1)); printf '%s\n' "$pid" >> "$FAILED"
+      fails=$((fails+1)); consec_fail=$((consec_fail+1))
+      if [ "$MIX" = 1 ]; then printf '%s\n' "${PIDS[@]}" >> "$NOMIX"; else printf '%s\n' "$pid" >> "$FAILED"; fi
       [ "$consec_fail" -ge 3 ] && { report "⚠️ $(now) 詳解 worker 連續 3 卷 test 不過（最後 $pid），先停"; break; }
       [ "$ONCE" = 1 ] && break; continue
     fi
-    node tools/build-pages.js --only "$pid" --write > /dev/null 2>&1
+    for p in "${PIDS[@]}"; do node tools/build-pages.js --only "$p" --write > /dev/null 2>&1; done
   fi
   # 進度區塊寫進 PROGRESS.md（喚醒腳本與接手的人只看這個檔；§17）
   # 同一個理由的題號併成一行（deepseek 引擎一卷可能跳 70 幾題圖片題，逐題列會把 commit 訊息洗爆）
   skipreasons=$(python3 -c "
 import json,sys,collections
 g=collections.OrderedDict()
-for s in json.load(open(sys.argv[1])): g.setdefault(s['reason'],[]).append(str(s['n']))
+for s in json.load(open(sys.argv[1])): g.setdefault(s['reason'],[]).append((s['pid']+' ' if '$MIX'=='1' else '')+str(s['n']))
 print('；'.join('#'+','.join(ns[:20])+('…' if len(ns)>20 else '')+' '+r for r,ns in list(g.items())[:8]))" "$T/skip.json" 2>/dev/null)
   python3 - "$ROOT/PROGRESS.md" "$pid" "$title" "$n_written" "$n_skip" "$(now)" "$MATCH" "$ENGINE_NAME" <<'PY'
 import sys,re
@@ -371,7 +390,8 @@ open(f,'w',encoding='utf-8').write(txt)
 PY
   # 只 add 存在的路徑：待上架區的卷沒有 exam/<pid> 靜態頁，路徑不存在 git add 會整個失敗、什麼都沒暫存，
   # commit 就靜默失敗（2026-11-05 不動產經紀人／記帳士 97 卷全部沒 commit，靠 04:00 存檔才收進 git）
-  addp=(); for x in js/data/exam/"$pid".js js/data/exams.js exam/"$pid" sitemap.xml tools/exp-skips.json PROGRESS.md; do [ -e "$x" ] && addp+=("$x"); done
+  addp=(); for x in "${PIDS[@]/%/.js}" ; do addp+=("js/data/exam/$x"); done
+  for x in js/data/exams.js "${PIDS[@]/#/exam/}" sitemap.xml tools/exp-skips.json PROGRESS.md; do [ -e "$x" ] && addp+=("$x"); done
   git add "${addp[@]}" 2>/dev/null
   git commit -q -m "[kaohero/${ENGINE}] 詳解：${title} ${n_written} 題$( [ "$n_skip" -gt 0 ] && printf '（跳過 %s 題：%s）' "$n_skip" "$skipreasons")
 

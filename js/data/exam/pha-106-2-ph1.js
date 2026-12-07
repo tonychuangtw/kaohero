@@ -518,7 +518,8 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
     "Vitamin D",
     "Vitamin E"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 維生素 B6 是芳香族胺基酸去羧酶的輔酶，會加速 levodopa 在周邊轉為多巴胺，減少進入中樞的量。\n❌ (B) 維生素 B12 與其代謝無關。\n❌ (C) 維生素 D 不影響 levodopa。\n❌ (D) 維生素 E 亦無此作用。\n📚 出處：Katzung, Antiparkinsonism Agents"
   },
   {
    "n": 37,

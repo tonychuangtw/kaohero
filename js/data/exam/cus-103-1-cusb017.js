@@ -52,7 +52,8 @@ window.APP_EXAM_PAPERS['cus-103-1-cusb017'] = {
     "intentional",
     "vulnerable"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 「versatile」形容人「多才多藝」。後句列舉泰勒絲能唱歌、寫歌，又會演奏多種樂器，正是前句評語的依據。\n❌ (A) 「indigenous」意為「原住民的、原生的」，說明出身或來源。\n❌ (C) 「intentional」意為「有意的」，通常用來說明行為是否出於故意。\n❌ (D) 「vulnerable」意為「易受傷害的」，列舉音樂才能無法支持這種描述。\n📚 出處：英文人物特質形容詞「versatile」與列舉線索"
   },
   {
    "n": 4,
@@ -104,7 +105,8 @@ window.APP_EXAM_PAPERS['cus-103-1-cusb017'] = {
     "adequately",
     "apparently"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) apparently 意為「顯然地」，副詞修飾後方子句，根據前文半數聽眾都已睡著的現象，合理推斷出「這場演講顯然非常無聊」。\n❌ (A) appropriately 意為「適當地」，無法用來由現象合理推論演講無聊之因果關係。\n❌ (B) accidentally 意為「意外地、偶然地」，聽眾睡著與演講無聊並非純屬意外。\n❌ (C) adequately 意為「充分地、足夠地」，多修飾程度或能力，不合此處推論語境。\n📚 出處：副詞邏輯連接與情境推論（apparently 顯然）。"
   },
   {
    "n": 8,

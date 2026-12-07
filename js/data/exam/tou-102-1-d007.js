@@ -1002,7 +1002,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
     "was",
     "es"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 先行詞是不定代名詞（alles, etwas, nichts, vieles, manches）時，關係代名詞一律用 was：manches, was mir neu war（有些對我而言是新的東西）。\n❌ (A) das 只接具體的中性名詞先行詞，不接 manches 這類不定代名詞。\n❌ (B) etwas 本身是不定代名詞，不能引導關係子句。\n❌ (D) es 是人稱代名詞，也沒有引導子句的功能。\n📚 出處：關係代名詞 was（接不定代名詞、名詞化中性形容詞之後）"
   },
   {
    "n": 71,

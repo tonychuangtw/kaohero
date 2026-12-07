@@ -16614,7 +16614,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（一）",
   "label": "106 年第二次　藥學（一）",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -29592,7 +29592,7 @@ window.APP_EXAMS = [
   "subjName": "財政學（會計組）",
   "label": "115 年　高考三級　財政學（會計組）",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -29606,7 +29606,7 @@ window.APP_EXAMS = [
   "subjName": "民法（司法行政組）",
   "label": "115 年　高考三級　民法（司法行政組）",
   "n": 25,
-  "exp": 19,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -30894,7 +30894,7 @@ window.APP_EXAMS = [
   "subjName": "民法（法制組）",
   "label": "113 年　高考三級　民法（法制組）",
   "n": 25,
-  "exp": 21,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -37012,7 +37012,7 @@ window.APP_EXAMS = [
   "subjName": "行政法（一般行政組）",
   "label": "103 年　高考三級　行政法（一般行政組）",
   "n": 25,
-  "exp": 22,
+  "exp": 23,
   "mins": 75
  },
  {
@@ -60770,7 +60770,7 @@ window.APP_EXAMS = [
   "subjName": "國文",
   "label": "105 年　四等考試　國文",
   "n": 10,
-  "exp": 9,
+  "exp": 10,
   "mins": 30
  },
  {
@@ -70024,7 +70024,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（德語）",
   "label": "102 年　導遊人員　外國語（德語）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 80
  },
  {

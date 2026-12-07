@@ -313,7 +313,8 @@ window.APP_EXAM_PAPERS['cus-105-1-cusb017'] = {
     "genetic",
     "greasy"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) genuine 是形容詞「真正的、非人造的」，genuine leather 即「真皮」，與句尾的 not artificial（非人造）形成對比且完全吻合句意。\n❌ (A) genius 是名詞「天才」或形容詞「有天才的」，不能用來形容皮革材料。\n❌ (C) genetic 是形容詞「基因的、遺傳學的」，與皮件材質無關。\n❌ (D) greasy 是形容詞「油膩的、油污的」，不能用來表達「真皮」的意思。\n📚 出處：英文字彙；常見形容詞辨析 genuine vs. artificial。"
   },
   {
    "n": 23,
