@@ -167,6 +167,15 @@
     return n;
   }
 
+  // 「承上題」要先看的前幾題（js/prev.js）
+  function prevOf(it) {
+    var p = (window.APP_EXAM_PAPERS || {})[it.pid];
+    return p && window.KHPrev ? window.KHPrev(p.qs, it.q) : [];
+  }
+  function prevText(x) {
+    return x.n + '. ' + x.q + (x.needfig ? '' : '\n' + x.o.map(function (o, k) { return '(' + LAB[k] + ') ' + o; }).join('　'));
+  }
+
   function printItem(it, i) {
     var q = it.q;
     var box = el('article', 'px-item');
@@ -183,6 +192,13 @@
       pg.appendChild(el('p', null, q.psg));
       box.appendChild(pg);
     }
+    prevOf(it).forEach(function (x) {
+      var pv = el('div', 'px-psg');
+      pv.appendChild(el('b', null, T('前面的題目')));
+      pv.appendChild(el('p', null, prevText(x)));
+      if (x.fig && opt.withFig) { var f = el('img', 'px-fig'); f.src = window.khImg(x.fig); f.alt = T('原始試卷的題目圖'); pv.appendChild(f); }
+      box.appendChild(pv);
+    });
     box.appendChild(el('p', 'px-q', q.q));
 
     if (q.fig && opt.withFig) {
@@ -275,6 +291,10 @@
     var q = it.q, h = [];
     h.push('<div class=kh-src>' + esc(it.label + '　' + T('原卷第 ') + q.n + T(' 題')) + '</div>');
     if (q.psg) h.push('<div class=kh-psg>' + esc(q.psg) + '</div>');
+    prevOf(it).forEach(function (x) {
+      h.push('<div class=kh-psg>' + esc(prevText(x)).replace(/\n/g, '<br>') +
+        (x.fig ? '<br><img src="' + esc(abs(window.khImg(x.fig))) + '">' : '') + '</div>');
+    });
     h.push('<div class=kh-q>' + esc(q.q) + '</div>');
     if (q.fig) h.push('<div class=kh-fig><img src="' + esc(abs(window.khImg(q.fig))) + '"></div>');
     var li = (q.o || []).map(function (t, k) {

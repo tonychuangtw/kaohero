@@ -7,6 +7,7 @@
 const fs = require('fs'), path = require('path'), { spawnSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '..'), FIG = process.env.EXP_FIG_ROOT || ROOT, L = 'ABCD';
 const { isForeignProse } = require('./exp-lang.js');
+const KHPrev = require('../js/prev.js'), prevLines = require('./prev-lines.js');
 const [cmd, mapf, ...rest] = process.argv.slice(2);
 const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const show = (tag, q, out) => { out.push(`${tag} ${q.q}`); q.o.forEach((o, i) => out.push(`  ${L[i]}) ${o}`)); out.push(`  ANS=${L[q.a]}`); };
@@ -23,6 +24,7 @@ if (cmd === 'dump') {
       map.push({ pid, n: q.n });
       body.push('', `（出自：${p.title}）`);
       if (q.psg && q.psg !== last) { body.push('【文章】' + q.psg); last = q.psg; }
+      for (const x of KHPrev(p.qs, q)) body.push(...prevLines(x, FIG));
       show('#' + map.length, q, body);
       if (q.fig) body.push(`  圖檔：${path.join(FIG, q.fig)}`);
     }

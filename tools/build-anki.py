@@ -90,13 +90,21 @@ def front_q(q, imgbase):
     h = []
     if q.get('psg'):
         h.append('<div class="psg">' + esc(q['psg']) + '</div>')
+    for x in q.get('prev') or []:   # 「承上題」要先看的前幾題（js/prev.js）
+        o = '' if x.get('needfig') else '<br>' + '　'.join(f'({"ABCD"[k]}) {esc(t)}' for k, t in enumerate(x['o'][:4]))
+        h.append('<div class="psg">' + f"{x['n']}. " + esc(x['q']) + o + fig_html(x, imgbase) + '</div>')
     h.append('<div>' + esc(q['q']) + '</div>')
+    h.append(fig_html(q, imgbase))
+    return ''.join(h)
+
+
+def fig_html(q, imgbase):
     if q.get('fig') and imgbase:
         f = q['fig'].lstrip('/')
         # 題目圖 2026-10-04 起放 R2（img.kaohero.com），站上已不再有 img/q/（js/config.js 的 IMG_BASE）
         url = IMG_Q + f[len('img/q/'):] if f.startswith('img/q/') else imgbase.rstrip('/') + '/' + f
-        h.append('<div class="fig"><img src="' + esc(url) + '"></div>')
-    return ''.join(h)
+        return '<div class="fig"><img src="' + esc(url) + '"></div>'
+    return ''
 
 
 def ans_of(q):

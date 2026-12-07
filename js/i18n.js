@@ -93,6 +93,7 @@
     '科目': 'Subjects',
     ' 科　': ' subjects · ',
     '短文': 'PASSAGE',
+    '前面的題目': 'EARLIER QUESTION(S) THIS ONE REFERS TO',
     '我的練習狀況': 'Your progress',
     '看完整統計 →': 'Full statistics →',
     '怎麼用這個站': 'How this site works',

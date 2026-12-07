@@ -11,6 +11,7 @@
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const { isForeignProse } = require('./exp-lang.js');
+const KHPrev = require('../js/prev.js'), prevLines = require('./prev-lines.js');
 // 圖檔要印哪一台的絕對路徑：模型跑在 runner（EXP_ENGINE=agy）時要印 runner 的 clone 路徑，
 // 不然它 Read 不到圖，會憑選項字母硬掰（2026-09-16 實測過）。
 const FIG_ROOT = process.env.EXP_FIG_ROOT || ROOT;
@@ -67,10 +68,14 @@ if (ex) {
   out.push(`  ANS=${L[ex.a]}`, '--- exp ---', ex.exp, '--- end ---');
 }
 out.push('', '=== 待寫題目 ===');
+const shown = new Set();   // 印過的題不重複附
 let last = null;
 for (const q of todo) {
   if (q.psg && q.psg !== last) { out.push('', '【文章】' + q.psg); last = q.psg; }
-  out.push('', `#${q.n} ${q.q}`);
+  out.push('');
+  for (const x of KHPrev(p.qs, q)) if (!shown.has(x.n)) { shown.add(x.n); out.push(...prevLines(x, FIG_ROOT)); }
+  shown.add(q.n);
+  out.push(`#${q.n} ${q.q}`);
   q.o.forEach((o, i) => out.push(`  ${L[i]}) ${o}`));
   out.push(`  ANS=${L[q.a]}`);
   if (q.fig) out.push(`  圖檔：${path.join(FIG_ROOT, q.fig)}`);

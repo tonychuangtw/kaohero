@@ -127,6 +127,17 @@ EXAMS.forEach(e => {
   p.qs.forEach(q => { if (q.fig) ok(fs.existsSync(path.join(ROOT, q.fig)), q.fig + ' 圖檔存在'); });
 });
 
+// 「承上題」「依序回答下列三題」單獨抽出來時要附前面的題目（js/prev.js）
+{
+  const KHPrev = require('../js/prev.js');
+  const prevOf = (...t) => KHPrev(t.map((q, i) => ({ n: i + 1, q })), { n: t.length, q: t[t.length - 1] }).map(x => x.n).join();
+  [[['甲？', '承上題，乙？'], '1'], [['甲？', '承上題，乙？', '承上題，丙？'], '1,2'], [['甲？', '乙？', '承第 1 題，丙？'], '1'], [['甲？', '乙？', '承上兩題，丙？'], '1,2'],
+    [['某病人發燒。請依序回答下列三題。甲？', '2.乙？', '丙？'], '1'], [['某病人發燒。請依序回答下列2題。甲？', '乙？', '丙？'], ''],
+    [['請依據下圖回答下列 1〜2 題：甲？', '乙？'], '1'],
+    [['甲？', '某甲坦承上週竊盜，乙？'], ''], [['甲？', '血壓呈上升趨勢，乙？'], ''], [['甲？', '繼承上一代家業，乙？'], ''], [['甲？', '以上題辭何者正確？'], '']
+  ].forEach(([t, want]) => ok(prevOf(...t) === want, `前題判斷：${t[t.length - 1]} 應附 [${want}]，實得 [${prevOf(...t)}]`));
+}
+
 let voidN = 0, altN = 0;
 EXAMS.forEach(e => { const p = window.APP_EXAM_PAPERS[e.id]; if (p) p.qs.forEach(q => { if (q.void) voidN++; if (q.alt) altN++; }); });
 console.log(`  分類 ${CATS.length}、卷數 ${EXAMS.length}、題數 ${EXAMS.reduce((a, b) => a + b.n, 0)}、` +

@@ -935,6 +935,20 @@
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } }
   function curMeta() { return quiz.mode === 'paper' ? { pid: quiz.pid, title: quiz.title } : quiz.meta[quiz.i]; }
 
+  // 「承上題」這類題單獨抽出來看不懂，把前面那幾題的題目附在上面（js/prev.js）
+  function prevBox(q, pid, open) {
+    var p = PAPERS[pid], l = p && window.KHPrev ? window.KHPrev(p.qs, q) : [];
+    if (!l.length) return null;
+    var d = el('details', 'psg prevq'); d.open = open;
+    d.appendChild(el('summary', null, T('前面的題目')));
+    l.forEach(function (x) {
+      d.appendChild(el('p', null, x.n + '. ' + x.q));
+      if (x.fig) { var im = el('img', 'qfig'); im.src = window.khImg(x.fig); im.loading = 'lazy'; im.alt = qLabel(x.n) + T(' 題的原始題目圖（含選項）'); d.appendChild(im); }
+      if (!x.needfig) d.appendChild(el('p', 'prevo', x.o.map(function (o, k) { return LAB[k] + '. ' + o; }).join('\n')));
+    });
+    return d;
+  }
+
   function viewQuiz(main) {
     if (!quiz) { location.hash = '#/'; return; }
     var q = quiz.qs[quiz.i];
@@ -957,13 +971,15 @@
       pb.appendChild(el('p', null, q.psg));
       c.appendChild(pb);
     }
+    var pv = prevBox(q, m.pid, quiz.mode !== 'paper');
+    if (pv) c.appendChild(pv);
     c.appendChild(el('div', 'stem', q.q));
 
     if (q.fig) {
       var im = el('img', 'qfig'); im.src = window.khImg(q.fig); im.loading = 'lazy';
       im.alt = qLabel(q.n) + T(' 題的原始題目圖（含選項）');
       c.appendChild(im);
-      c.appendChild(el('p', 'lead', T('這一題的選項含有圖形，上方為原始試卷的圖，請依圖作答。')));
+      if (q.needfig) c.appendChild(el('p', 'lead', T('這一題的選項含有圖形，上方為原始試卷的圖，請依圖作答。')));
     } else if (q.needfig) {
       c.appendChild(el('div', 'warnbox', T('⚠ 這一題的選項在原始試卷上是圖片，本站尚未補上圖檔，暫時無法作答。')));
       c.appendChild(btn(T('跳過這一題'), 'w', function () { vt(function () { quiz.i++; render(); }); }));
@@ -1745,6 +1761,8 @@
       pb.appendChild(el('b', null, T('短文'))); pb.appendChild(el('p', null, q.psg));
       c.appendChild(pb);
     }
+    var pv = prevBox(q, m.pid, true);
+    if (pv) c.appendChild(pv);
     c.appendChild(el('div', 'stem', q.q));
     if (q.fig) {
       var im = el('img', 'qfig'); im.src = window.khImg(q.fig); im.loading = 'lazy';

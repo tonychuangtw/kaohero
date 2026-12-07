@@ -1,7 +1,7 @@
 /* 瀏覽器 smoke test：用 CDP 驅動 chrome-headless-shell 把站點實際走一遍。
    找不到 shell 就跳過（exit 0）。用法：node test/smoke.mjs */
 import { spawn } from 'node:child_process';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -16,8 +16,11 @@ const IDX = (() => {
   const ex = globalThis.window.APP_EXAMS;
   return { n: ex.length, q: ex.reduce((a, b) => a + b.n, 0) };
 })();
-const SHELL = process.env.CHROME_SHELL ||
-  process.env.HOME + '/.cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell';
+// Playwright 升級會換資料夾編號，所以用找的（2026-12-07：寫死 1234，升級後整支測試靜靜跳過）
+const PW = process.env.HOME + '/.cache/ms-playwright';
+const SHELL = process.env.CHROME_SHELL || (existsSync(PW) ? readdirSync(PW).sort().reverse() : [])
+  .flatMap(d => ['chrome-headless-shell-linux64/chrome-headless-shell', 'chrome-linux64/chrome', 'chrome-linux/chrome'].map(f => `${PW}/${d}/${f}`))
+  .find(f => existsSync(f)) || PW + '/（沒有 Chromium）';
 if (!existsSync(SHELL)) {
   console.log('⚠️  跳過瀏覽器 smoke test：找不到 ' + SHELL);
   process.exit(process.env.SMOKE_REQUIRED ? 1 : 0);
@@ -28,6 +31,9 @@ const PORT = 8931 + (process.pid % 300);
 const srv = spawn('python3', ['-m', 'http.server', String(PORT), '-b', '127.0.0.1'], { cwd: ROOT, stdio: 'ignore' });
 const chrome = spawn(SHELL, ['--headless', '--disable-gpu', '--no-sandbox',
   '--remote-debugging-port=0', '--remote-allow-origins=*', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+// 中途丟例外或被砍掉也要把 Chrome 帶走，不然會留孤兒程序
+process.on('exit', () => { chrome.kill(); srv.kill(); });
+for (const s of ['SIGINT', 'SIGTERM']) process.on(s, () => process.exit(1));
 let wsUrl = '';
 chrome.stderr.on('data', d => { const m = String(d).match(/ws:\/\/[^\s]+/); if (m && !wsUrl) wsUrl = m[0]; });
 for (let i = 0; i < 100 && !wsUrl; i++) await sleep(100);
@@ -833,6 +839,41 @@ await send('Emulation.clearDeviceMetricsOverride', {}, sessionId);
             main.querySelectorAll('.rk-bar.me').length].join('|');
   })()`);
   ok(rk === 'true|true|10|1', `排名區塊畫得出來，分布 10 格、自己那格標色（實得 ${rk}）`);
+}
+
+// --- 承上題：單獨抽出來時要附前面的題目（js/prev.js，2026-12-07）---
+{
+  await ev(`(()=>{const k='kaohero.v1',s=JSON.parse(localStorage.getItem(k)||'{}');
+    s.wrong=[{pid:'den-107-1-dent4',n:56,s:0,box:1,due:0}];localStorage.setItem(k,JSON.stringify(s))})()`);
+  await go('#/wrong'); await reload();
+  await ev(`[...document.querySelectorAll('#main button,#main .btn')].find(b=>/複習|練|Review/.test(b.textContent)).click()`);
+  for (let i = 0; i < 30 && !(await ev(`!!document.querySelector('.prevq')`)); i++) await sleep(100);
+  ok(await ev(`(()=>{const d=document.querySelector('.prevq');return !!d&&d.open&&d.textContent.includes('15歲女學生')&&!!d.querySelector('img')})()`),
+    '錯題複習的「承上題」有附前一題的題目與圖');
+  // 頁首不能折行、不能溢出（2026-12-07：寬 951 時導覽被擠成「首／頁」）
+  for (const [lang, fs] of [['zh', 'm'], ['en', 'm'], ['zh', 'xl']]) {
+    await ev(`(()=>{const k='kaohero.prefs',s=JSON.parse(localStorage.getItem(k)||'{}');s.lang='${lang}';s.fs='${fs}';localStorage.setItem(k,JSON.stringify(s))})()`);
+    await go('#/exams'); await reload();
+    for (const w of [382, 594, 820, 951, 1080, 1200]) {
+      await send('Emulation.setDeviceMetricsOverride', { width: w, height: 700, deviceScaleFactor: 1, mobile: false }, sessionId);
+      await sleep(300);
+      const r = await ev(`(()=>{const b=document.querySelector('.hd-in');return [b.offsetHeight,b.scrollWidth-b.clientWidth,document.documentElement.lang,getComputedStyle(document.getElementById('nav')).display].join()})()`);
+      ok(+r.split(',')[0] <= 70 && +r.split(',')[1] <= 0, `頁首 ${lang} 字級 ${fs} 寬 ${w} 沒折行也沒溢出（高,溢出,語言,導覽＝${r}）`);
+    }
+  }
+  await ev(`(()=>{const k='kaohero.prefs',s=JSON.parse(localStorage.getItem(k)||'{}');s.lang='zh';s.fs='m';localStorage.setItem(k,JSON.stringify(s))})()`);
+  await go('#/wrong'); await reload();
+  await ev(`[...document.querySelectorAll('#main button,#main .btn')].find(b=>/複習|練|Review/.test(b.textContent)).click()`);
+  await sleep(1200);
+  for (const [w, h] of [[382, 800], [594, 368], [951, 620]]) {
+    await send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: true }, sessionId);
+    await sleep(400);
+    ok(await ev('document.documentElement.scrollWidth <= document.documentElement.clientWidth'), `前題框在寬 ${w} 沒有橫向溢出`);
+    if (process.env.SHOT) {
+      const r = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true }, sessionId);
+      writeFileSync(`${process.env.SHOT}/prev-${w}.png`, Buffer.from(r.result.data, 'base64'));
+    }
+  }
 }
 
 ok(logs.length === 0, 'console 沒有錯誤' + (logs.length ? '：' + logs.slice(0, 2).join(' | ') : ''));

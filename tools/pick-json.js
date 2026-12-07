@@ -12,6 +12,7 @@
  */
 const fs = require('fs');
 const path = require('path');
+const KHPrev = require('../js/prev.js');
 
 const ROOT = path.join(__dirname, '..');
 global.window = {};
@@ -57,7 +58,8 @@ for (const pid of pids) {
   const p = window.APP_EXAM_PAPERS[pid];
   if (!p) { miss++; continue; }
   const ns = want.get(pid);
-  const qs = p.qs.filter((q) => ns.has(q.n)).sort((a, b) => a.n - b.n);
+  const qs = p.qs.filter((q) => ns.has(q.n)).sort((a, b) => a.n - b.n)
+    .map((q) => { const prev = KHPrev(p.qs, q); return prev.length ? Object.assign({}, q, { prev }) : q; });
   if (!qs.length) { miss++; continue; }
   const meta = BY_ID.get(pid);
   papers.push({ meta: Object.assign({}, meta, { subjName: (SUBJ[meta.subj] || {}).name || meta.subj }), qs });

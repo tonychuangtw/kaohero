@@ -44,18 +44,21 @@ img{max-width:100%}
 .logo:hover{text-decoration:none}
 .logo .mk{width:38px;height:38px;flex:0 0 38px;display:block}
 .hd nav{margin-left:auto;display:none;gap:4px}
-.hd nav a{padding:7px 12px;border-radius:9px;color:var(--ink2);font-size:calc(15px * var(--fs,1));font-weight:600}
+.hd .logo{white-space:nowrap}
+.hd nav a{white-space:nowrap;padding:7px 10px;border-radius:9px;color:var(--ink2);font-size:calc(15px * var(--fs,1));font-weight:600}
 .hd nav a:hover{background:var(--line2);text-decoration:none}
 .hd nav a.on{color:var(--brand);background:var(--brand-l)}
 .burger{margin-left:auto;width:40px;height:40px;border:1px solid var(--line);background:var(--card);
   border-radius:10px;display:grid;place-items:center;cursor:pointer;color:var(--ink);font-size:calc(18px * var(--fs,1))}
-@media(min-width:820px){ .hd nav{display:flex} .burger{display:none} }
+/* 導覽放得下才攤開：英文與大字級一律收進 ☰，否則會折行或衝出畫面 */
+@media(min-width:1080px){ :root:not([lang="en"]):not([data-fs="l"]):not([data-fs="xl"]) .hd nav{display:flex} :root:not([lang="en"]):not([data-fs="l"]):not([data-fs="xl"]) .burger{display:none} }
 /* 手機把右側控制項推到最右邊（2026-09-11 Tony 回報「最上面標題那邊好像偏左了」）。
    桌機是靠 .hd nav{margin-left:auto} 撐開空白，但手機的 nav 是 display:none，
    auto 邊界對隱藏元素不生效，登入／設定／選單就全部跟著 logo 擠在左邊、右半邊空一大片。
    先前想用 .sync-ui / .gear 的 margin-left:auto 補救，都被 .hd nav + .sync-ui 這類
    更高權重的規則壓成 6px 而無效——改由 logo 自己把剩餘空間吃掉，與是否登入無關。 */
-@media(max-width:819px){ .hd .logo{margin-right:auto} }
+.hd .logo{margin-right:auto}
+@media(min-width:1080px){ :root:not([lang="en"]):not([data-fs="l"]):not([data-fs="xl"]) .hd .logo{margin-right:0} }
 .drawer{display:none;border-top:1px solid var(--line);background:var(--card)}
 .drawer.open{display:block}
 .drawer a{display:block;padding:12px 18px;border-bottom:1px solid var(--line2);
@@ -364,7 +367,7 @@ img{max-width:100%}
 .hd nav + .gear{margin-left:6px}
 .hd nav{margin-left:auto}
 .burger + .gear,.gear + .burger{margin-left:6px}
-@media(max-width:819px){ .gear + .burger{margin-left:0} }
+.gear + .burger{margin-left:0}
 
 .prefs{display:none;border-top:1px solid var(--line);background:var(--card)}
 .prefs.open{display:block}
@@ -392,6 +395,9 @@ h3.grp{margin:18px 0 8px;font-size:calc(14.5px * var(--fs,1));font-weight:800;co
   padding:12px 14px;margin:0 0 12px}
 .psg b{display:block;font-size:calc(12.5px * var(--fs,1));letter-spacing:1.4px;color:var(--dim);margin-bottom:4px}
 .psg p{margin:0;font-size:calc(14.8px * var(--fs,1));line-height:1.85;white-space:pre-wrap}
+.prevq summary{cursor:pointer;font-weight:700;font-size:calc(12.5px * var(--fs,1));letter-spacing:1.4px;color:var(--dim)}
+.prevq p{margin-top:6px}
+.prevq .prevo{color:var(--dim);line-height:1.6}
 
 /* ---- 登入與跨裝置同步（js/sync.js）----
    2026-09-08 Tony 定案先做登入同步：換正式網域時 localStorage 會整包歸零，
@@ -399,7 +405,7 @@ h3.grp{margin:18px 0 8px;font-size:calc(14.5px * var(--fs,1));font-weight:800;co
    版面以手機優先：觸控目標一律 ≥40px，之後要包成 App 也不用重做。 */
 .sync-ui{display:flex;align-items:center;gap:8px;flex:0 0 auto}
 .hd nav + .sync-ui{margin-left:6px}
-@media(max-width:819px){ .gear{margin-left:6px} }
+.gear{margin-left:6px}
 
 .sync-login-wrap{position:relative;display:inline-flex}
 .sync-login{min-height:40px;padding:0 14px;border:1px solid var(--line);background:var(--card);
