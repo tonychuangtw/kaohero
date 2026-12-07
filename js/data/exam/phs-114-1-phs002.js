@@ -81,7 +81,7 @@ window.APP_EXAM_PAPERS['phs-114-1-phs002'] = {
    "o": [
     "cm²",
     "cm",
-    "cm0.5",
+    "cm^0.5",
     "沒有單位"
    ],
    "a": 3,

@@ -316,10 +316,10 @@ window.APP_EXAM_PAPERS['rai-110-1-raic019'] = {
    "type": "single",
    "q": "假設導線之橫距閉合差為 WE，縱距閉合差為 WN，導線總長度為 L，則導線閉合比數的計算公式為：",
    "o": [
-    "(WE + WN ) / L",
-    "(W + W ) / LEN",
-    "L / (WE + WN )",
-    "L/ (W + W )EN"
+    "(W_E+W_N)/L",
+    "√(W_E²+W_N²)/L",
+    "L/(W_E+W_N)",
+    "L/√(W_E²+W_N²)"
    ],
    "a": 1,
    "fig": "img/q/110070_905_2302_22.webp",

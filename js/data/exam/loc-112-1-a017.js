@@ -126,10 +126,10 @@ window.APP_EXAM_PAPERS['loc-112-1-a017'] = {
    "type": "single",
    "q": "下列子集合何者為 R³ 的子空間（subspace）？",
    "o": [
-    "{( a, b, a + 2b) | a, b ∈ R}",
-    "{(0, a, a 2 ) | a ∈ R}",
-    "{( a + 1, a, 0) | a ∈ R}",
-    "{( a, b,1) | a, b ∈ R}"
+    "{(a, b, a+2b) ∣ a, b ∈ R}",
+    "{(0, a, a²) ∣ a ∈ R}",
+    "{(a+1, a, 0) ∣ a ∈ R}",
+    "{(a, b, 1) ∣ a, b ∈ R}"
    ],
    "a": 0,
    "exp": "✅ (A) {(a, b, a＋2b)} 對加法與純量乘法封閉且含零向量（a＝b＝0），是 R³ 的子空間。\n❌ (B) 第三分量 a² 非線性，(0,1,1) 的 2 倍為 (0,2,2)，但集合中 a＝2 對應的是 (0,2,4)。\n❌ (C) 取 a＝0 得 (1,0,0)，不含零向量。\n❌ (D) 第三分量恆為 1，不含零向量。\n📚 出處：線性代數；子空間的判定。"
@@ -138,12 +138,12 @@ window.APP_EXAM_PAPERS['loc-112-1-a017'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "定義 i = −1 ，複變數 z = x + iy 與其共軛複數 z = x − iy 。下列何者在整個複數平面皆為可解析（analytic）？",
+   "q": "定義 i=√(−1)，複變數 z=x+iy 與其共軛複數 z̄=x−iy。下列何者在整個複數平面皆為可解析（analytic）？",
    "o": [
-    "f ( z) = z",
-    "f ( z ) = e y (cos x + i sin x)",
-    "f ( z ) = x 2 + y 2 + 2ixy",
-    "f ( z ) = e x (cos y + i sin y)"
+    "f(z)=z̄",
+    "f(z)=e^y (cos x+i sin x)",
+    "f(z)=x²+y²+2ixy",
+    "f(z)=e^x (cos y+i sin y)"
    ],
    "a": 3,
    "exp": "✅ (D) e^x(cos y＋i sin y)＝e^z，其 u＝e^x cos y、v＝e^x sin y 在全平面滿足柯西–黎曼方程且偏導連續，處處可解析。\n❌ (A) 共軛函數 z̄ 的 u_x＝1、v_y＝－1，柯西–黎曼方程處處不成立。\n❌ (B) u_x＝－e^y sin x 與 v_y＝e^y sin x 只在 sin x＝0 處相等，非處處可解析。\n❌ (C) u_y＝2y 與 －v_x＝－2y 只在 y＝0 處相等。\n📚 出處：複變函數；柯西–黎曼方程與可解析性。"

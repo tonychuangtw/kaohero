@@ -337,7 +337,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b026'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "1,3,5-三甲基苯（1,2,3-trimethylbenzene）的去耦合碳 13 核磁共振（13C-NMR）圖譜中有幾個訊號峰？",
+   "q": "1,3,5-三甲基苯（1,2,3-trimethylbenzene）的去耦合碳 13 核磁共振（¹³C-NMR）圖譜中有幾個訊號峰？",
    "o": [
     "3",
     "4",

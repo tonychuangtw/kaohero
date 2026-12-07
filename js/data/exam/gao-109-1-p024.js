@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個反應式的平衡有利於向左（K<1）？\nO ＿＿＿ O+ ＿＿＿ NH3 ＿＿＿ + ＿＿＿ NH4I. ＿＿＿ CH3 ＿＿＿ OH ＿＿＿ CH3 ＿＿＿ OII. ＿＿＿ CH3CH2OH ＿＿＿ + ＿＿＿ CH3NH2 ＿＿＿ CH3CH2O ＿＿＿ + CH3NH3III. ＿＿＿ H C C H ＿＿＿ + ＿＿＿ NH2 ＿＿＿ H C C ＿＿＿ + ＿＿＿ NH3O ＿＿＿ OIV. ＿＿＿ + H C C ＿＿＿ + H C C HCH3 ＿＿＿ OH ＿＿＿ CH3 ＿＿＿ O",
+   "q": "下列那一個反應式的平衡有利於向左（K<1）？\nI. CH₃COOH + NH₃ ⇌ CH₃COO⁻ + NH₄⁺\nII. CH₃CH₂OH + CH₃NH₂ ⇌ CH₃CH₂O⁻ + CH₃NH₃⁺\nIII. H−C≡C−H + NH₂⁻ ⇌ H−C≡C⁻ + NH₃\nIV. CH₃COOH + H−C≡C⁻ ⇌ CH₃COO⁻ + H−C≡C−H",
    "o": [
     "I",
     "II",

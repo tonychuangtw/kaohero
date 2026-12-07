@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e017'] = {
     "枝葉圖（stem and leaf plot）僅適用數值在百位之內的資料",
     "對質的資料（qualitative data）亦可用直方圖（histogram）來呈現",
     "長條圖（bar chart）中長條的高度僅能代表次數（frequency）不能代表相對次數（relative frequency）",
-    "對於數量的資料（quantitative data）所摘要的累積次數（cumulative frequency）可用次數曲線圖（ogive plot）呈現∑ ∑n nXi =1 i i =1( X i − X )2"
+    "對於數量的資料（quantitative data）所摘要的累積次數（cumulative frequency）可用次數曲線圖（ogive plot）呈現"
    ],
    "a": 3,
    "exp": "✅ (D) 肩形圖（ogive）即以累積次數或累積相對次數對組上界作圖，適用於數量資料。\n❌ (A) 枝葉圖可將高位數作為枝，不限於百位以內。\n❌ (B) 直方圖用於數量資料；質的資料應用長條圖或圓餅圖。\n❌ (C) 長條圖的高度可表示次數，也可表示相對次數或百分比。\n📚 出處：統計學（統計圖表的適用時機）",
@@ -516,12 +516,12 @@ window.APP_EXAM_PAPERS['chu-107-1-e017'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "X , X ,..., X ， n > 1，為彼此獨立且具有相同分配的隨機變數， X =1 2 n ，及 S =，n n −1則下列敘述何者錯誤？",
+   "q": "X₁, X₂, …, Xₙ，n>1，為彼此獨立且具有相同分配的隨機變數，X̄=∑Xᵢ/n，及 S²=∑(Xᵢ−X̄)²/(n−1)（∑ 為 i 由 1 到 n），則下列敘述何者錯誤？",
    "o": [
-    "若 X₁, X₂ ,..., Xn 的分配為正態分配 N ( μ ,σ² )，則 X 為 μ 的不偏估計量（unbiased estimator）",
-    "若 X₁, X₂ ,..., Xn 的分配為平均值 λ 的 Poisson 分配，則 X² − X 是 λ² 的不偏估計量（unbiased estimator）",
-    "若 X₁ , X₂ ,..., Xn 的分配為二項式分配（binomial distribution） B (m, p )，其中 m 是試驗次數， p 是成功機率，則 X 是 mp 的不偏估計量（unbiased estimator）",
-    "若 X₁, X₂ ,..., xn 的分配為二項式分配（binomial distribution） B(1, p)，即做一次試驗而成功機率為 p的二項式分配，則 S² 是此二項式分配變異數的不偏估計量（unbiased estimator）"
+    "若 X₁, X₂, …, Xₙ 的分配為正態分配 N(μ, σ²)，則 X̄ 為 μ 的不偏估計量（unbiased estimator）",
+    "若 X₁, X₂, …, Xₙ 的分配為平均值 λ 的 Poisson 分配，則 X̄²−X̄ 是 λ² 的不偏估計量（unbiased estimator）",
+    "若 X₁, X₂, …, Xₙ 的分配為二項式分配（binomial distribution）B(m, p)，其中 m 是試驗次數，p 是成功機率，則 X̄ 是 mp 的不偏估計量（unbiased estimator）",
+    "若 X₁, X₂, …, Xₙ 的分配為二項式分配（binomial distribution）B(1, p)，即做一次試驗而成功機率為 p 的二項式分配，則 S² 是此二項式分配變異數的不偏估計量（unbiased estimator）"
    ],
    "a": 1,
    "exp": "✅ (B) Poisson 分配下 E(X̄²)＝Var(X̄)＋λ²＝λ/n＋λ²，故 λ² 的不偏估計量應為 X̄²－X̄/n；直接以 X̄²－X̄ 估計並非不偏，該敘述錯誤。\n❌ (A) 樣本平均數恆為母體平均數的不偏估計量。\n❌ (C) B(m,p) 的期望值為 mp，X̄ 為其不偏估計量。\n❌ (D) 樣本變異數 S² 恆為母體變異數的不偏估計量，B(1,p) 亦然。\n📚 出處：統計學（不偏估計量的定義與驗證）",

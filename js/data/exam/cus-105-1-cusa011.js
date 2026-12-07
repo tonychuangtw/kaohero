@@ -113,7 +113,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusa011'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "令矩陣 A 為一 66×18 之矩陣且其秩（rank）為 13，若有 m 個線性獨立（linearly independent）向量滿足 Ax=0，另若有 n 個線性獨立（linearly independent）向量滿足 A^Ty=0，其中右上標 T 表示轉置（transpose），則 m+n 最大值為何？",
+   "q": "令矩陣 A 為一 66×18 之矩陣且其秩（rank）為 13，若有 m 個線性獨立（linearly independent）向量滿足 Ax=0，另若有 n 個線性獨立（linearly independent）向量滿足 Aᵀy=0，其中右上標 T 表示轉置（transpose），則 m+n 最大值為何？",
    "o": [
     "13",
     "26",

@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "有一放大器電路的轉移函數（Transfer function）F(s) = VO(s)/VI(s)，其中 s = jω = j2πf： F ( s ) = ，s1+6π ×102在製作|F(s)|的波德曲線圖（Bode plot）時，欲估計在頻率 f = 3 kHz 時的線段斜率，下列何者正確？",
+   "q": "有一放大器電路的轉移函數（Transfer function）F(s)=V_O(s)/V_I(s)，其中 s=jω=j2πf：F(s)=10s/[1+s/(6π×10²)]，在製作 ∣F(s)∣ 的波德曲線圖（Bode plot）時，欲估計在頻率 f=3 kHz 時的線段斜率，下列何者正確？",
    "o": [
     "大於+10 dB/decade",
     "落在-10 dB/decade 至+10 dB/decade 之間",

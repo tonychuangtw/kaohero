@@ -205,10 +205,10 @@ window.APP_EXAM_PAPERS['rai-111-1-raic019'] = {
    "type": "single",
    "q": "有一閉合水準測量從 A 點出發經 BCD 三點後閉合回 A 點，測量結果 ΔH AB = +0.875 m，ΔH BC = −1.264 m，ΔH CD = −1.735 m ， ΔH DA = +2.151 m ，若 AB 距離為 2.4 km，BC 距離為 1.9 km，CD 距離為 2.5 km，DA距離為 2.2 km，請問此水準測量的精度為：",
    "o": [
-    "3mm k",
-    "9mm k",
-    "13mm k",
-    "27 mm k"
+    "3 mm√k",
+    "9 mm√k",
+    "13 mm√k",
+    "27 mm√k"
    ],
    "a": 1,
    "fig": "img/q/111070_905_2202_14.webp",

@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "酵素動力學最常用的公式是： ，關於Km與Vmax的單位說明，下列何者正確？",
+   "q": "酵素動力學最常用的公式是：v = V_max[S] / (K_m + [S])，關於Km與Vmax的單位說明，下列何者正確？",
    "o": [
     "Km與Vmax都是係數，故沒有單位",
     "K_m 與 V_max 都是反應速率常數，單位都是sec⁻¹",

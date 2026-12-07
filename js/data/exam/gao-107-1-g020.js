@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['gao-107-1-g020'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "將 e5+2i 化簡為 a+bi 形式的敘述（a,b 為常數），則化簡後結果為：",
+   "q": "將 e^(5+2i) 化簡為 a+bi 形式的敘述（a,b 為常數），則化簡後結果為：",
    "o": [
     "e^(5t)(cos(2t)+i sin(2t))",
     "e^(5t)(cos(2t)−i sin(2t))",

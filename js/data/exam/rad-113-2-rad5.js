@@ -385,10 +385,10 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "type": "single",
    "q": "下圖TMR與PDD的關係，下列敘述何者正確？",
    "o": [
-    "TMR(d,r ) = PDD(d,r,f) / 100 × [(f + d)/(f + d 2 d max) ]",
-    "S STMR(d,rd) = PDD(d,r,f) / 100 × [(f + d)/(f + dmax) ]2 × [ p(rd0) / p(rd)]S",
-    "TMR(d,rd) = PDD(d,r,f) / 100 × [ p(rd0) / Sp(rd)]",
-    "TMR(d,r ) = PDD(d,r,f) / 100 × [(f + d d2 Smax)/(f + d) ] × [ p(rd0) / Sp(rd)]"
+    "TMR(d,r_d) = PDD(d,r,f) / 100 × [(f + d)/(f + d_max)]²",
+    "TMR(d,r_d) = PDD(d,r,f) / 100 × [(f + d)/(f + d_max)]² × [S_p(r_d0) / S_p(r_d)]",
+    "TMR(d,r_d) = PDD(d,r,f) / 100 × [S_p(r_d0) / S_p(r_d)]",
+    "TMR(d,r_d) = PDD(d,r,f) / 100 × [(f + d_max)/(f + d)]² × [S_p(r_d0) / S_p(r_d)]"
    ],
    "a": 1,
    "fig": "img/q/113090_309_55_27.webp",

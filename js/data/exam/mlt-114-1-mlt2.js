@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "type": "single",
    "q": "下列何種抗體是臨床上有意義的溫型抗體，且此抗體不會與經無花果蛋白酶（ficin）處理過的紅血球反應？",
    "o": [
-    "Anti-Da",
+    "Anti-D",
     "Anti-Fyᵃ",
     "Anti-M",
     "Anti-Jkᵃ"
