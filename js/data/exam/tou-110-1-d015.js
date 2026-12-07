@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Baju putih yang dipakai sudah menguning karena sudah terlalu lama disimpan. Menguning dalam kalimat ini berarti ＿＿＿ .",
+   "q": "Baju putih yang dipakai sudah 【menguning】 karena sudah terlalu lama disimpan. Menguning dalam kalimat ini berarti ＿＿＿ .",
    "o": [
     "berwarna kuning",
     "menjadi kuning",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Tidak ada yang abadi di dunia ini. Kata yang sinonim dengan abadi adalah ＿＿＿ .",
+   "q": "Tidak ada yang 【abadi】 di dunia ini. Kata yang sinonim dengan abadi adalah ＿＿＿ .",
    "o": [
     "hilang",
     "kekal",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Efek pendinginan radiasi pada dini hari akan membuat suhu di wilayah selatan mungkin bisa mencatat rekor suhu terendah sejak memasuki musim dingin. Kata yang identik dengan dini hari adalah ＿＿＿ .",
+   "q": "Efek pendinginan radiasi pada 【dini hari】 akan membuat suhu di wilayah selatan mungkin bisa mencatat rekor suhu terendah sejak memasuki musim dingin. Kata yang identik dengan dini hari adalah ＿＿＿ .",
    "o": [
     "siang bolong",
     "pagi buta",
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
     "seperti"
    ],
    "a": 1,
-   "psg": "Wisata Medis Taiwan Taiwan dinobatkan sebagai salah satu tempat wisata medis dunia 76 majalah wisata Amerika. Pulau Formosa ini menawarkan peralatan medis mutakhir 77 dokter-dokter terlatih. Selain prosedur umum yang terjangkau, banyak rumah sakit Taiwan yang menyediakan berbagai layanan yang telah disesuaikan, termasuk cangkok bypass arteri korner, penggantian pinggul, dan bedah kecantikan. Mereka yang merencanakan perjalanan medis 78 dapat melakukan pengaturan wisata alam dan sumber air panas di seluruh wilayah Taiwan. Kegiatan ini tentu baik bagi para wisatawan yang membutuhkan relaksasi dan pemulihan setelah perawatan medis. Peminat wisata medis dan operasi plastik 79 Taiwan cukup banyak, diantaranya wisatawan dari Tiongkok, Jepang, Korea, dan Australia. Soal bahasa pun tak perlu khawatir akan menjadi kendala 80 dokter-dokter di Taiwan banyak yang bisa berbahasa Inggris.",
+   "psg": "Wisata Medis Taiwan Taiwan dinobatkan sebagai salah satu tempat wisata medis dunia （76） majalah wisata Amerika. Pulau Formosa ini menawarkan peralatan medis mutakhir （77） dokter-dokter terlatih. Selain prosedur umum yang terjangkau, banyak rumah sakit Taiwan yang menyediakan berbagai layanan yang telah disesuaikan, termasuk cangkok bypass arteri korner, penggantian pinggul, dan bedah kecantikan. Mereka yang merencanakan perjalanan medis （78） dapat melakukan pengaturan wisata alam dan sumber air panas di seluruh wilayah Taiwan. Kegiatan ini tentu baik bagi para wisatawan yang membutuhkan relaksasi dan pemulihan setelah perawatan medis. Peminat wisata medis dan operasi plastik （79） Taiwan cukup banyak, diantaranya wisatawan dari Tiongkok, Jepang, Korea, dan Australia. Soal bahasa pun tak perlu khawatir akan menjadi kendala （80） dokter-dokter di Taiwan banyak yang bisa berbahasa Inggris.",
    "exp": "✅ (B) 「dinobatkan」為被動式（di- 動詞，意為「被封為」），被動句中引出動作執行者要用介系詞「oleh」（被、由），即「被美國旅遊雜誌評選為」。\n❌ (A) 「kepada」意為「給、向」，用於指出接受對象，不能引出被動句的施事者。\n❌ (C) 「untuk」意為「為了、給」，表示目的或用途，不符被動語意。\n❌ (D) 「seperti」意為「像、如同」，表示比喻或舉例，語意不通。\n📚 出處：印尼語文法－被動句（Kalimat Pasif di-）與介系詞 oleh"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
     "untuk"
    ],
    "a": 0,
-   "psg": "Wisata Medis Taiwan Taiwan dinobatkan sebagai salah satu tempat wisata medis dunia 76 majalah wisata Amerika. Pulau Formosa ini menawarkan peralatan medis mutakhir 77 dokter-dokter terlatih. Selain prosedur umum yang terjangkau, banyak rumah sakit Taiwan yang menyediakan berbagai layanan yang telah disesuaikan, termasuk cangkok bypass arteri korner, penggantian pinggul, dan bedah kecantikan. Mereka yang merencanakan perjalanan medis 78 dapat melakukan pengaturan wisata alam dan sumber air panas di seluruh wilayah Taiwan. Kegiatan ini tentu baik bagi para wisatawan yang membutuhkan relaksasi dan pemulihan setelah perawatan medis. Peminat wisata medis dan operasi plastik 79 Taiwan cukup banyak, diantaranya wisatawan dari Tiongkok, Jepang, Korea, dan Australia. Soal bahasa pun tak perlu khawatir akan menjadi kendala 80 dokter-dokter di Taiwan banyak yang bisa berbahasa Inggris.",
+   "psg": "Wisata Medis Taiwan Taiwan dinobatkan sebagai salah satu tempat wisata medis dunia （76） majalah wisata Amerika. Pulau Formosa ini menawarkan peralatan medis mutakhir （77） dokter-dokter terlatih. Selain prosedur umum yang terjangkau, banyak rumah sakit Taiwan yang menyediakan berbagai layanan yang telah disesuaikan, termasuk cangkok bypass arteri korner, penggantian pinggul, dan bedah kecantikan. Mereka yang merencanakan perjalanan medis （78） dapat melakukan pengaturan wisata alam dan sumber air panas di seluruh wilayah Taiwan. Kegiatan ini tentu baik bagi para wisatawan yang membutuhkan relaksasi dan pemulihan setelah perawatan medis. Peminat wisata medis dan operasi plastik （79） Taiwan cukup banyak, diantaranya wisatawan dari Tiongkok, Jepang, Korea, dan Australia. Soal bahasa pun tak perlu khawatir akan menjadi kendala （80） dokter-dokter di Taiwan banyak yang bisa berbahasa Inggris.",
    "exp": "✅ (A) 句意為「提供最先進的醫療設備『與』受過訓練的醫師」，「dengan」可表「與、和、連同」，將兩項提供內容連接起來，語意通順。\n❌ (B) 「atau」意為「或」，表示二選一，但台灣是同時提供設備與醫師，用「或」不合語意。\n❌ (C) 「sebab」意為「因為」，表示原因，前後兩項並無因果關係。\n❌ (D) 「untuk」意為「為了、給」，「提供設備給受訓醫師」偏離原文「同時具備兩項優勢」的意思。\n📚 出處：印尼語文法－介系詞與連接詞（dengan、atau、sebab、untuk）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
     "karena"
    ],
    "a": 2,
-   "psg": "Wisata Medis Taiwan Taiwan dinobatkan sebagai salah satu tempat wisata medis dunia 76 majalah wisata Amerika. Pulau Formosa ini menawarkan peralatan medis mutakhir 77 dokter-dokter terlatih. Selain prosedur umum yang terjangkau, banyak rumah sakit Taiwan yang menyediakan berbagai layanan yang telah disesuaikan, termasuk cangkok bypass arteri korner, penggantian pinggul, dan bedah kecantikan. Mereka yang merencanakan perjalanan medis 78 dapat melakukan pengaturan wisata alam dan sumber air panas di seluruh wilayah Taiwan. Kegiatan ini tentu baik bagi para wisatawan yang membutuhkan relaksasi dan pemulihan setelah perawatan medis. Peminat wisata medis dan operasi plastik 79 Taiwan cukup banyak, diantaranya wisatawan dari Tiongkok, Jepang, Korea, dan Australia. Soal bahasa pun tak perlu khawatir akan menjadi kendala 80 dokter-dokter di Taiwan banyak yang bisa berbahasa Inggris.",
+   "psg": "Wisata Medis Taiwan Taiwan dinobatkan sebagai salah satu tempat wisata medis dunia （76） majalah wisata Amerika. Pulau Formosa ini menawarkan peralatan medis mutakhir （77） dokter-dokter terlatih. Selain prosedur umum yang terjangkau, banyak rumah sakit Taiwan yang menyediakan berbagai layanan yang telah disesuaikan, termasuk cangkok bypass arteri korner, penggantian pinggul, dan bedah kecantikan. Mereka yang merencanakan perjalanan medis （78） dapat melakukan pengaturan wisata alam dan sumber air panas di seluruh wilayah Taiwan. Kegiatan ini tentu baik bagi para wisatawan yang membutuhkan relaksasi dan pemulihan setelah perawatan medis. Peminat wisata medis dan operasi plastik （79） Taiwan cukup banyak, diantaranya wisatawan dari Tiongkok, Jepang, Korea, dan Australia. Soal bahasa pun tak perlu khawatir akan menjadi kendala （80） dokter-dokter di Taiwan banyak yang bisa berbahasa Inggris.",
    "exp": "✅ (C) 句意為「規劃醫療之旅的人『也』可以安排自然景觀與溫泉之旅」，「juga」（也）放在「dapat」前，表示除了醫療之外還能附加觀光，語意通順。\n❌ (A) 「dengan」意為「與、用」，接在「perjalanan medis」後再接「dapat」會使句子缺少受詞，不通。\n❌ (B) 「atau」意為「或」，用來連接同類詞，無法連接名詞與後面的動詞「dapat」。\n❌ (D) 「karena」意為「因為」，「規劃醫療之旅的人因為可以安排…」前後缺主句，語意不完整。\n📚 出處：印尼語文法－副詞 juga 的用法與克漏字"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
     "atau"
    ],
    "a": 0,
-   "psg": "Wisata Medis Taiwan Taiwan dinobatkan sebagai salah satu tempat wisata medis dunia 76 majalah wisata Amerika. Pulau Formosa ini menawarkan peralatan medis mutakhir 77 dokter-dokter terlatih. Selain prosedur umum yang terjangkau, banyak rumah sakit Taiwan yang menyediakan berbagai layanan yang telah disesuaikan, termasuk cangkok bypass arteri korner, penggantian pinggul, dan bedah kecantikan. Mereka yang merencanakan perjalanan medis 78 dapat melakukan pengaturan wisata alam dan sumber air panas di seluruh wilayah Taiwan. Kegiatan ini tentu baik bagi para wisatawan yang membutuhkan relaksasi dan pemulihan setelah perawatan medis. Peminat wisata medis dan operasi plastik 79 Taiwan cukup banyak, diantaranya wisatawan dari Tiongkok, Jepang, Korea, dan Australia. Soal bahasa pun tak perlu khawatir akan menjadi kendala 80 dokter-dokter di Taiwan banyak yang bisa berbahasa Inggris.",
+   "psg": "Wisata Medis Taiwan Taiwan dinobatkan sebagai salah satu tempat wisata medis dunia （76） majalah wisata Amerika. Pulau Formosa ini menawarkan peralatan medis mutakhir （77） dokter-dokter terlatih. Selain prosedur umum yang terjangkau, banyak rumah sakit Taiwan yang menyediakan berbagai layanan yang telah disesuaikan, termasuk cangkok bypass arteri korner, penggantian pinggul, dan bedah kecantikan. Mereka yang merencanakan perjalanan medis （78） dapat melakukan pengaturan wisata alam dan sumber air panas di seluruh wilayah Taiwan. Kegiatan ini tentu baik bagi para wisatawan yang membutuhkan relaksasi dan pemulihan setelah perawatan medis. Peminat wisata medis dan operasi plastik （79） Taiwan cukup banyak, diantaranya wisatawan dari Tiongkok, Jepang, Korea, dan Australia. Soal bahasa pun tak perlu khawatir akan menjadi kendala （80） dokter-dokter di Taiwan banyak yang bisa berbahasa Inggris.",
    "exp": "✅ (A) 「di Taiwan」意為「在台灣」，「di」為表示地點的介系詞，句意為「在台灣接受醫療觀光與整形手術的人相當多」。\n❌ (B) 「untuk Taiwan」意為「為了台灣」，表示目的，與句意（在台灣接受手術）不符。\n❌ (C) 「meskipun」意為「雖然」，是讓步連接詞，後面須接子句，不能直接接地名。\n❌ (D) 「atau」意為「或」，用在此處無法連接「operasi plastik」與「Taiwan」形成合理語意。\n📚 出處：印尼語文法－地點介系詞 di"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
     "karena"
    ],
    "a": 3,
-   "psg": "Wisata Medis Taiwan Taiwan dinobatkan sebagai salah satu tempat wisata medis dunia 76 majalah wisata Amerika. Pulau Formosa ini menawarkan peralatan medis mutakhir 77 dokter-dokter terlatih. Selain prosedur umum yang terjangkau, banyak rumah sakit Taiwan yang menyediakan berbagai layanan yang telah disesuaikan, termasuk cangkok bypass arteri korner, penggantian pinggul, dan bedah kecantikan. Mereka yang merencanakan perjalanan medis 78 dapat melakukan pengaturan wisata alam dan sumber air panas di seluruh wilayah Taiwan. Kegiatan ini tentu baik bagi para wisatawan yang membutuhkan relaksasi dan pemulihan setelah perawatan medis. Peminat wisata medis dan operasi plastik 79 Taiwan cukup banyak, diantaranya wisatawan dari Tiongkok, Jepang, Korea, dan Australia. Soal bahasa pun tak perlu khawatir akan menjadi kendala 80 dokter-dokter di Taiwan banyak yang bisa berbahasa Inggris.",
+   "psg": "Wisata Medis Taiwan Taiwan dinobatkan sebagai salah satu tempat wisata medis dunia （76） majalah wisata Amerika. Pulau Formosa ini menawarkan peralatan medis mutakhir （77） dokter-dokter terlatih. Selain prosedur umum yang terjangkau, banyak rumah sakit Taiwan yang menyediakan berbagai layanan yang telah disesuaikan, termasuk cangkok bypass arteri korner, penggantian pinggul, dan bedah kecantikan. Mereka yang merencanakan perjalanan medis （78） dapat melakukan pengaturan wisata alam dan sumber air panas di seluruh wilayah Taiwan. Kegiatan ini tentu baik bagi para wisatawan yang membutuhkan relaksasi dan pemulihan setelah perawatan medis. Peminat wisata medis dan operasi plastik （79） Taiwan cukup banyak, diantaranya wisatawan dari Tiongkok, Jepang, Korea, dan Australia. Soal bahasa pun tak perlu khawatir akan menjadi kendala （80） dokter-dokter di Taiwan banyak yang bisa berbahasa Inggris.",
    "exp": "✅ (D) 前句「語言不必擔心會成為障礙」，後句「台灣很多醫師會說英語」是原因，用「karena」（因為）連接因果關係，語意通順。\n❌ (A) 「dengan」意為「與、用」，無法表達前後子句的因果關係。\n❌ (B) 「juga」意為「也」，是副詞而非連接詞，不能連接兩個子句並說明理由。\n❌ (C) 「atau」意為「或」，表選擇，與「不必擔心語言，因為醫師會英語」的因果邏輯不符。\n📚 出處：印尼語文法－連接詞（Konjungsi）karena 表原因"
   }
  ]

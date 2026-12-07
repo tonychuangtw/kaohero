@@ -798,7 +798,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 此處引導因著名畫家展出所導致的結果，「sehingga」（以致於、因而）最符合文意。\n❌ (A) 「tetapi」（但是）表示轉折，前後並無相反對立關係。\n❌ (C) 「meskipun」（雖然）表示讓步，與上下文邏輯不合。\n❌ (D) 「sebab」（因為）前文已有 Karena，不可重複使用原因連接詞。\n📚 出處：印尼語複句連接詞：因果複句",
-   "psg": "Museum seni sedang mengadakan pameran lukisan panorama alam. Karena pameran ini merupakan karya pelukis ternama, ___56___ menarik banyak pengunjung yang mengunjungi museum ___57___ pihak museum harus memberlakukan pembatasan pengunjung. ___58___ jumlah karya lukisan yang dipamerkan tidak banyak, tetapi karya lukisan tersebut sangat hidup, pengunjung ___59___ berada dalam lukisan, dan dapat merasakan hembusan angin yang bertiup. Dalam pameran kali ini, pengunjung dapat menikmati lukisan ___60___ belajar melukis dengan bimbingan pelukis profesional yang diundang oleh pihak museum."
+   "psg": "Museum seni sedang mengadakan pameran lukisan panorama alam. Karena pameran ini merupakan karya pelukis ternama, ___（56）___ menarik banyak pengunjung yang mengunjungi museum ___（57）___ pihak museum harus memberlakukan pembatasan pengunjung. ___（58）___ jumlah karya lukisan yang dipamerkan tidak banyak, tetapi karya lukisan tersebut sangat hidup, pengunjung ___（59）___ berada dalam lukisan, dan dapat merasakan hembusan angin yang bertiup. Dalam pameran kali ini, pengunjung dapat menikmati lukisan ___（60）___ belajar melukis dengan bimbingan pelukis profesional yang diundang oleh pihak museum."
   },
   {
    "n": 57,
@@ -813,7 +813,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「sampai-sampai」表示程度深達「甚至於、以致於」的結果，描述參觀人數過多以致館方必須實施人流管制。\n❌ (B) 「kalau-kalau」表示「萬一、唯恐、以防」，不符既成事實的描述。\n❌ (C) 「seolah-olah」意為「彷彿、好像」，非引導因果程度的連接詞。\n❌ (D) 「oleh sebab」意為「因為」，後句是管制結果而非管制原因。\n📚 出處：印尼語程度與結果副詞用法",
-   "psg": "Museum seni sedang mengadakan pameran lukisan panorama alam. Karena pameran ini merupakan karya pelukis ternama, ___56___ menarik banyak pengunjung yang mengunjungi museum ___57___ pihak museum harus memberlakukan pembatasan pengunjung. ___58___ jumlah karya lukisan yang dipamerkan tidak banyak, tetapi karya lukisan tersebut sangat hidup, pengunjung ___59___ berada dalam lukisan, dan dapat merasakan hembusan angin yang bertiup. Dalam pameran kali ini, pengunjung dapat menikmati lukisan ___60___ belajar melukis dengan bimbingan pelukis profesional yang diundang oleh pihak museum."
+   "psg": "Museum seni sedang mengadakan pameran lukisan panorama alam. Karena pameran ini merupakan karya pelukis ternama, ___（56）___ menarik banyak pengunjung yang mengunjungi museum ___（57）___ pihak museum harus memberlakukan pembatasan pengunjung. ___（58）___ jumlah karya lukisan yang dipamerkan tidak banyak, tetapi karya lukisan tersebut sangat hidup, pengunjung ___（59）___ berada dalam lukisan, dan dapat merasakan hembusan angin yang bertiup. Dalam pameran kali ini, pengunjung dapat menikmati lukisan ___（60）___ belajar melukis dengan bimbingan pelukis profesional yang diundang oleh pihak museum."
   },
   {
    "n": 58,
@@ -828,7 +828,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 後句有轉折連詞「tetapi（但是）」，前句應搭配讓步連詞「Walaupun」（雖然），構成「雖然……但是……」句型。\n❌ (A) 「Dengan demikian」（因此）表示結論因果，不能與 tetapi 搭配。\n❌ (B) 「Dengan」（以、用、透過）為介系詞，無法引導讓步子句。\n❌ (C) 「Maka」（所以、那麼）表示承接或推論，無法與 tetapi 連用。\n📚 出處：印尼語讓步轉折複句句型",
-   "psg": "Museum seni sedang mengadakan pameran lukisan panorama alam. Karena pameran ini merupakan karya pelukis ternama, ___56___ menarik banyak pengunjung yang mengunjungi museum ___57___ pihak museum harus memberlakukan pembatasan pengunjung. ___58___ jumlah karya lukisan yang dipamerkan tidak banyak, tetapi karya lukisan tersebut sangat hidup, pengunjung ___59___ berada dalam lukisan, dan dapat merasakan hembusan angin yang bertiup. Dalam pameran kali ini, pengunjung dapat menikmati lukisan ___60___ belajar melukis dengan bimbingan pelukis profesional yang diundang oleh pihak museum."
+   "psg": "Museum seni sedang mengadakan pameran lukisan panorama alam. Karena pameran ini merupakan karya pelukis ternama, ___（56）___ menarik banyak pengunjung yang mengunjungi museum ___（57）___ pihak museum harus memberlakukan pembatasan pengunjung. ___（58）___ jumlah karya lukisan yang dipamerkan tidak banyak, tetapi karya lukisan tersebut sangat hidup, pengunjung ___（59）___ berada dalam lukisan, dan dapat merasakan hembusan angin yang bertiup. Dalam pameran kali ini, pengunjung dapat menikmati lukisan ___（60）___ belajar melukis dengan bimbingan pelukis profesional yang diundang oleh pihak museum."
   },
   {
    "n": 59,
@@ -843,7 +843,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「seolah-olah」意為「彷彿、宛如」，生動描述畫作栩栩如生，使參觀者彷彿身臨畫境。\n❌ (A) 「sekalipun」意為「即使、縱然」，無法修飾身臨其境之感。\n❌ (B) 「karena」意為「因為」，此處非表示原因。\n❌ (D) 「demikian」意為「如此、這樣」，詞性與句意皆不吻合。\n📚 出處：印尼語修辭與情態副詞",
-   "psg": "Museum seni sedang mengadakan pameran lukisan panorama alam. Karena pameran ini merupakan karya pelukis ternama, ___56___ menarik banyak pengunjung yang mengunjungi museum ___57___ pihak museum harus memberlakukan pembatasan pengunjung. ___58___ jumlah karya lukisan yang dipamerkan tidak banyak, tetapi karya lukisan tersebut sangat hidup, pengunjung ___59___ berada dalam lukisan, dan dapat merasakan hembusan angin yang bertiup. Dalam pameran kali ini, pengunjung dapat menikmati lukisan ___60___ belajar melukis dengan bimbingan pelukis profesional yang diundang oleh pihak museum."
+   "psg": "Museum seni sedang mengadakan pameran lukisan panorama alam. Karena pameran ini merupakan karya pelukis ternama, ___（56）___ menarik banyak pengunjung yang mengunjungi museum ___（57）___ pihak museum harus memberlakukan pembatasan pengunjung. ___（58）___ jumlah karya lukisan yang dipamerkan tidak banyak, tetapi karya lukisan tersebut sangat hidup, pengunjung ___（59）___ berada dalam lukisan, dan dapat merasakan hembusan angin yang bertiup. Dalam pameran kali ini, pengunjung dapat menikmati lukisan ___（60）___ belajar melukis dengan bimbingan pelukis profesional yang diundang oleh pihak museum."
   },
   {
    "n": 60,
@@ -858,7 +858,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「sambil」意為「一邊……一邊……／同時」，表示參觀者在欣賞畫作的同時也能學習作畫。\n❌ (A) 「maka」意為「所以、那麼」，表示承接或結果，不符並行活動之意。\n❌ (B) 「kalau」意為「如果、假如」，表示條件假定。\n❌ (C) 「dengan」意為「以、用、伴隨」，連接兩個並列動詞時語法不自然。\n📚 出處：印尼語並行動作連詞用法",
-   "psg": "Museum seni sedang mengadakan pameran lukisan panorama alam. Karena pameran ini merupakan karya pelukis ternama, ___56___ menarik banyak pengunjung yang mengunjungi museum ___57___ pihak museum harus memberlakukan pembatasan pengunjung. ___58___ jumlah karya lukisan yang dipamerkan tidak banyak, tetapi karya lukisan tersebut sangat hidup, pengunjung ___59___ berada dalam lukisan, dan dapat merasakan hembusan angin yang bertiup. Dalam pameran kali ini, pengunjung dapat menikmati lukisan ___60___ belajar melukis dengan bimbingan pelukis profesional yang diundang oleh pihak museum."
+   "psg": "Museum seni sedang mengadakan pameran lukisan panorama alam. Karena pameran ini merupakan karya pelukis ternama, ___（56）___ menarik banyak pengunjung yang mengunjungi museum ___（57）___ pihak museum harus memberlakukan pembatasan pengunjung. ___（58）___ jumlah karya lukisan yang dipamerkan tidak banyak, tetapi karya lukisan tersebut sangat hidup, pengunjung ___（59）___ berada dalam lukisan, dan dapat merasakan hembusan angin yang bertiup. Dalam pameran kali ini, pengunjung dapat menikmati lukisan ___（60）___ belajar melukis dengan bimbingan pelukis profesional yang diundang oleh pihak museum."
   },
   {
    "n": 61,
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 前句提到古納旺非常熱切期待，因此引出結論「Oleh karena itu（因此／所以）」，他想把行程規劃得盡善盡美。\n❌ (A) 「Namun」（然而）為轉折連詞，前後文並無對立衝突。\n❌ (C) 「Akan tetapi」（但是）亦為轉折連詞，邏輯不合。\n❌ (D) 「Walaupun」（雖然）為讓步連詞，無法獨立作句首副詞引導結果句。\n📚 出處：印尼語因果承接連詞用法",
-   "psg": "Gunawan merencanakan perjalanan wisata keliling Eropa tahun depan. Kali ini pertama kali dia melakukan perjalanan dengan sahabatnya, Gunawan sangat antusias. ___61___ , dia ingin merencanakan perjalanannya dengan sebaik-baiknya. ___62___ perjalanan ini menyenangkan, dia telah menyusun daftar kegiatan selama berwisata. ___63___ daftar kegiatan, tempat penginapan pun telah direservasi secara daring. Gunawan juga telah mempelajari ___64___ bepergian dengan kereta api dari satu negara ke negara lain di Eropa. Semua keperluan yang berhubungan dengan perjalanan wisata telah disusun dengan baik, sehingga ___65___ temannya merasa sangat terharu dan sangat berterima kasih kepadanya."
+   "psg": "Gunawan merencanakan perjalanan wisata keliling Eropa tahun depan. Kali ini pertama kali dia melakukan perjalanan dengan sahabatnya, Gunawan sangat antusias. ___（61）___ , dia ingin merencanakan perjalanannya dengan sebaik-baiknya. ___（62）___ perjalanan ini menyenangkan, dia telah menyusun daftar kegiatan selama berwisata. ___（63）___ daftar kegiatan, tempat penginapan pun telah direservasi secara daring. Gunawan juga telah mempelajari ___（64）___ bepergian dengan kereta api dari satu negara ke negara lain di Eropa. Semua keperluan yang berhubungan dengan perjalanan wisata telah disusun dengan baik, sehingga ___（65）___ temannya merasa sangat terharu dan sangat berterima kasih kepadanya."
   },
   {
    "n": 62,
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「Supaya」意為「為了、以便」，表達他擬定活動清單的目的在於使旅程愉快順利。\n❌ (A) 「Sebab」意為「因為」，本句說明行動之「目的」而非「肇因」。\n❌ (B) 「Kalaupun」意為「即使、就算」，屬於假設讓步語氣。\n❌ (C) 「Namun」意為「然而」，前後句意無轉折。\n📚 出處：印尼語目的連詞用法",
-   "psg": "Gunawan merencanakan perjalanan wisata keliling Eropa tahun depan. Kali ini pertama kali dia melakukan perjalanan dengan sahabatnya, Gunawan sangat antusias. ___61___ , dia ingin merencanakan perjalanannya dengan sebaik-baiknya. ___62___ perjalanan ini menyenangkan, dia telah menyusun daftar kegiatan selama berwisata. ___63___ daftar kegiatan, tempat penginapan pun telah direservasi secara daring. Gunawan juga telah mempelajari ___64___ bepergian dengan kereta api dari satu negara ke negara lain di Eropa. Semua keperluan yang berhubungan dengan perjalanan wisata telah disusun dengan baik, sehingga ___65___ temannya merasa sangat terharu dan sangat berterima kasih kepadanya."
+   "psg": "Gunawan merencanakan perjalanan wisata keliling Eropa tahun depan. Kali ini pertama kali dia melakukan perjalanan dengan sahabatnya, Gunawan sangat antusias. ___（61）___ , dia ingin merencanakan perjalanannya dengan sebaik-baiknya. ___（62）___ perjalanan ini menyenangkan, dia telah menyusun daftar kegiatan selama berwisata. ___（63）___ daftar kegiatan, tempat penginapan pun telah direservasi secara daring. Gunawan juga telah mempelajari ___（64）___ bepergian dengan kereta api dari satu negara ke negara lain di Eropa. Semua keperluan yang berhubungan dengan perjalanan wisata telah disusun dengan baik, sehingga ___（65）___ temannya merasa sangat terharu dan sangat berterima kasih kepadanya."
   },
   {
    "n": 63,
@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 後方直接接著名詞片語「daftar kegiatan」，應使用介系連詞「Selain」（除了……之外），表示除了活動清單之外，住宿也已線上預訂。\n❌ (B) 「Selain itu」意為「此外」，後方通常加逗號獨立使用，不直接緊接著名詞片語。\n❌ (C) 「Walaupun」（雖然）在此無法直接修飾名詞片語構成對立讓步。\n❌ (D) 「Demikian」（如此）不能作為列舉事物的介系引導詞。\n📚 出處：印尼語介系詞與列舉用法",
-   "psg": "Gunawan merencanakan perjalanan wisata keliling Eropa tahun depan. Kali ini pertama kali dia melakukan perjalanan dengan sahabatnya, Gunawan sangat antusias. ___61___ , dia ingin merencanakan perjalanannya dengan sebaik-baiknya. ___62___ perjalanan ini menyenangkan, dia telah menyusun daftar kegiatan selama berwisata. ___63___ daftar kegiatan, tempat penginapan pun telah direservasi secara daring. Gunawan juga telah mempelajari ___64___ bepergian dengan kereta api dari satu negara ke negara lain di Eropa. Semua keperluan yang berhubungan dengan perjalanan wisata telah disusun dengan baik, sehingga ___65___ temannya merasa sangat terharu dan sangat berterima kasih kepadanya."
+   "psg": "Gunawan merencanakan perjalanan wisata keliling Eropa tahun depan. Kali ini pertama kali dia melakukan perjalanan dengan sahabatnya, Gunawan sangat antusias. ___（61）___ , dia ingin merencanakan perjalanannya dengan sebaik-baiknya. ___（62）___ perjalanan ini menyenangkan, dia telah menyusun daftar kegiatan selama berwisata. ___（63）___ daftar kegiatan, tempat penginapan pun telah direservasi secara daring. Gunawan juga telah mempelajari ___（64）___ bepergian dengan kereta api dari satu negara ke negara lain di Eropa. Semua keperluan yang berhubungan dengan perjalanan wisata telah disusun dengan baik, sehingga ___（65）___ temannya merasa sangat terharu dan sangat berterima kasih kepadanya."
   },
   {
    "n": 64,
@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「bagaimana cara」意為「如何、怎樣的方法」，表示古納旺研究了「如何搭乘火車」跨國旅行的方法。\n❌ (A) 「bagaimana kalau」意為「要是……如何、不如……」，屬於提議句型。\n❌ (B) 「bagaimana dengan」意為「那……又如何」，用於詢問某人某事的狀況。\n❌ (D) 「bagaimana jika」意為「假使……該如何」，表示條件假設。\n📚 出處：印尼語疑問片語與名詞子句用法",
-   "psg": "Gunawan merencanakan perjalanan wisata keliling Eropa tahun depan. Kali ini pertama kali dia melakukan perjalanan dengan sahabatnya, Gunawan sangat antusias. ___61___ , dia ingin merencanakan perjalanannya dengan sebaik-baiknya. ___62___ perjalanan ini menyenangkan, dia telah menyusun daftar kegiatan selama berwisata. ___63___ daftar kegiatan, tempat penginapan pun telah direservasi secara daring. Gunawan juga telah mempelajari ___64___ bepergian dengan kereta api dari satu negara ke negara lain di Eropa. Semua keperluan yang berhubungan dengan perjalanan wisata telah disusun dengan baik, sehingga ___65___ temannya merasa sangat terharu dan sangat berterima kasih kepadanya."
+   "psg": "Gunawan merencanakan perjalanan wisata keliling Eropa tahun depan. Kali ini pertama kali dia melakukan perjalanan dengan sahabatnya, Gunawan sangat antusias. ___（61）___ , dia ingin merencanakan perjalanannya dengan sebaik-baiknya. ___（62）___ perjalanan ini menyenangkan, dia telah menyusun daftar kegiatan selama berwisata. ___（63）___ daftar kegiatan, tempat penginapan pun telah direservasi secara daring. Gunawan juga telah mempelajari ___（64）___ bepergian dengan kereta api dari satu negara ke negara lain di Eropa. Semua keperluan yang berhubungan dengan perjalanan wisata telah disusun dengan baik, sehingga ___（65）___ temannya merasa sangat terharu dan sangat berterima kasih kepadanya."
   },
   {
    "n": 65,
@@ -933,7 +933,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 接在 sehingga 之後引導受詞，使用使役動詞「membuat」（使得、讓），構成「使得他的朋友非常感動」之文意。\n❌ (A) 「karena」表示原因，與前面表示結果的 sehingga 語法衝突。\n❌ (C) 「maka」與 sehingga 語意重複且在此無法作為支配「temannya merasa...」的及物動詞。\n❌ (D) 「kalau」表示如果，文意不通。\n📚 出處：印尼語使役動詞用法",
-   "psg": "Gunawan merencanakan perjalanan wisata keliling Eropa tahun depan. Kali ini pertama kali dia melakukan perjalanan dengan sahabatnya, Gunawan sangat antusias. ___61___ , dia ingin merencanakan perjalanannya dengan sebaik-baiknya. ___62___ perjalanan ini menyenangkan, dia telah menyusun daftar kegiatan selama berwisata. ___63___ daftar kegiatan, tempat penginapan pun telah direservasi secara daring. Gunawan juga telah mempelajari ___64___ bepergian dengan kereta api dari satu negara ke negara lain di Eropa. Semua keperluan yang berhubungan dengan perjalanan wisata telah disusun dengan baik, sehingga ___65___ temannya merasa sangat terharu dan sangat berterima kasih kepadanya."
+   "psg": "Gunawan merencanakan perjalanan wisata keliling Eropa tahun depan. Kali ini pertama kali dia melakukan perjalanan dengan sahabatnya, Gunawan sangat antusias. ___（61）___ , dia ingin merencanakan perjalanannya dengan sebaik-baiknya. ___（62）___ perjalanan ini menyenangkan, dia telah menyusun daftar kegiatan selama berwisata. ___（63）___ daftar kegiatan, tempat penginapan pun telah direservasi secara daring. Gunawan juga telah mempelajari ___（64）___ bepergian dengan kereta api dari satu negara ke negara lain di Eropa. Semua keperluan yang berhubungan dengan perjalanan wisata telah disusun dengan baik, sehingga ___（65）___ temannya merasa sangat terharu dan sangat berterima kasih kepadanya."
   },
   {
    "n": 66,

@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Tamu anda membatalkan jadwal kedatangannya, tapi belum memberitahukan jadwal barunya. Arti memberitahukan adalah______.",
+   "q": "Tamu anda membatalkan jadwal kedatangannya, tapi belum 【memberitahukan】 jadwal barunya. Arti memberitahukan adalah______.",
    "o": [
     "memberi kabar",
     "mencabut",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Barang yang sudah dibeli tidak boleh dikembalikan, tapi boleh tukar tambah. Arti tukar tambah adalah______.",
+   "q": "Barang yang sudah dibeli tidak boleh dikembalikan, tapi boleh 【tukar tambah】. Arti tukar tambah adalah______.",
    "o": [
     "membeli barang orang lain",
     "bertukar barang dengan memberi tambahan uang",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Pemandu wisata hendaknya jangan datang telat dari waktu yang dijanjikan. Arti telat adalah______.",
+   "q": "Pemandu wisata hendaknya jangan datang 【telat】 dari waktu yang dijanjikan. Arti telat adalah______.",
    "o": [
     "terlambat",
     "dini",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Besok saya akan memandu rombongan wisata dari Indonesia, jangan sampai bangun kesiangan. Arti kesiangan adalah______.",
+   "q": "Besok saya akan memandu rombongan wisata dari Indonesia, jangan sampai bangun 【kesiangan】. Arti kesiangan adalah______.",
    "o": [
     "terlalu pagi",
     "tidur",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Anda sebagai pemandu wisata tidak akan menolak turis perorangan. Arti turis perorangan adalah_____.",
+   "q": "Anda sebagai pemandu wisata tidak akan menolak 【turis perorangan】. Arti turis perorangan adalah_____.",
    "o": [
     "turis yang melancong sendiri tanpa ikut rombongan",
     "turis orang lain",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Tidak hanya sebagai pemandu wisata, semua profesi harus pandai membawa diri. Arti membawadiri adalah______.",
+   "q": "Tidak hanya sebagai pemandu wisata, semua profesi harus pandai 【membawa diri】. Arti membawadiri adalah______.",
    "o": [
     "membawakan koper tamu",
     "menempatkan diri sebagaimana mestinya",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Sudah dua tahun saya tidak melancong ke luar negeri. Arti melancong adalah______.",
+   "q": "Sudah dua tahun saya tidak 【melancong】 ke luar negeri. Arti melancong adalah______.",
    "o": [
     "bepergian untuk bersenang-senang",
     "pelancong",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Sebelum melakukan perjalanan ke luar negeri hendaknya mengecek masa berlaku paspor. Arti mengecek adalah______.",
+   "q": "Sebelum melakukan perjalanan ke luar negeri hendaknya 【mengecek】 masa berlaku paspor. Arti mengecek adalah______.",
    "o": [
     "memeriksa",
     "membuat cek mundur",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Sebenarnya banyak pekerjaan alternatif selain pemandu wisata di masa pandemi COVID-19. Arti alternatif adalah______.",
+   "q": "Sebenarnya banyak pekerjaan 【alternatif】 selain pemandu wisata di masa pandemi COVID-19. Arti alternatif adalah______.",
    "o": [
     "menjadi pemandu",
     "tetap",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Tamu anda kalau berbelanja suka tawar-menawar dengan setiap penjual. Arti tawar-menawar adalah______.",
+   "q": "Tamu anda kalau berbelanja suka 【tawar-menawar】 dengan setiap penjual. Arti tawar-menawar adalah______.",
    "o": [
     "saling meminta pengurangan harga",
     "minta air tawar",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Untuk mengakrabkan diri dengan tamu, anda sering menggunakan bahasa gaul. Arti bahasa gaul adalah______.",
+   "q": "Untuk mengakrabkan diri dengan tamu, anda sering menggunakan 【bahasa gaul】. Arti bahasa gaul adalah______.",
    "o": [
     "bahasa nonformal yang digunakan oleh komunitas tertentu untuk pergaulan",
     "bahasa baku",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Imbauan untuk sering mencuci tangan dalam kurun waktu 2 tahun terakhir adalah demi sanitasi. Arti sanitasi adalah______.",
+   "q": "Imbauan untuk sering mencuci tangan dalam kurun waktu 2 tahun terakhir adalah demi 【sanitasi】. Arti sanitasi adalah______.",
    "o": [
     "keuntungan",
     "kebaikan",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Masa pandemi COVID-19 adalah masa ujian bagi kehidupan para pemandu wisata. Arti masa ujianadalah______.",
+   "q": "Masa pandemi COVID-19 adalah 【masa ujian】 bagi kehidupan para pemandu wisata. Arti masa ujianadalah______.",
    "o": [
     "masa jaya",
     "masa percobaan",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Teman-teman pemandu wisata banyak yang berganti profesi. Arti berganti profesi adalah______.",
+   "q": "Teman-teman pemandu wisata banyak yang 【berganti profesi】. Arti berganti profesi adalah______.",
    "o": [
     "menganggur",
     "mencari pekerjaan",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Anda adalah seorang pemandu wisata yang mahir multi bahasa. Arti multi bahasa adalah______.",
+   "q": "Anda adalah seorang pemandu wisata yang mahir 【multi bahasa】. Arti multi bahasa adalah______.",
    "o": [
     "Bahasa Mandarin",
     "Bahasa Indonesia",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Pukul setengah lima sore. sama dengan:",
+   "q": "【Pukul setengah lima sore】. sama dengan:",
    "o": [
     "Pukul empat lewat tiga puluh menit sore.",
     "Pukul empat lewat setengah menit sore.",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Standar voltase Taiwan dan Indonesia berbeda. Sinonim untuk kata voltase adalah:",
+   "q": "Standar 【voltase】 Taiwan dan Indonesia berbeda. Sinonim untuk kata 【voltase】 adalah:",
    "o": [
     "meter listrik",
     "tegangan listrik",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Malam Minggu ini saya akan pergi ke Ancol bersama keluarga saya. Arti dari malam Minggu dari kalimat tersebut adalah:",
+   "q": "【Malam Minggu】 ini saya akan pergi ke Ancol bersama keluarga saya. Arti dari malam Minggu dari kalimat tersebut adalah:",
    "o": [
     "Hari Minggu malam",
     "Hari ini",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Tempe adalah makanan yang merakyat di Indonesia, sedangkan Mi kuah sapi adalah makanan merakyat di Taiwan. Arti kata merakyat pada kalimat tersebut adalah:",
+   "q": "Tempe adalah makanan yang 【merakyat】 di Indonesia, sedangkan Mi kuah sapi adalah makanan 【merakyat】 di Taiwan. Arti kata merakyat pada kalimat tersebut adalah:",
    "o": [
     "Makanan paling mahal.",
     "Makanan paling murah.",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Saya menerima permohonan maaf kamu. Lawan kata dari menerima adalah:",
+   "q": "Saya 【menerima】 permohonan maaf kamu. Lawan kata dari 【menerima】 adalah:",
    "o": [
     "tidak suka",
     "memohon",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Daun-daun pada pohon mulai menguning di musim gugur. Arti kata menguning pada kalimat tersebut adalah:",
+   "q": "Daun-daun pada pohon mulai 【menguning】 di musim gugur. Arti kata menguning pada kalimat tersebut adalah:",
    "o": [
     "Berwarna kuning",
     "Menjadi kuning",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Tidak ada yang abadi di dunia ini. Kata antonim dari kata abadi adalah_____.",
+   "q": "Tidak ada yang 【abadi】 di dunia ini. Kata antonim dari kata abadi adalah_____.",
    "o": [
     "kekal",
     "tidak kekal",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Pakar kesehatan mengatakan bahwa dampak virus COVID-19 ini dapat menurunkan fungsi paru-paru. Maksud dari kata pakar adalah_____.",
+   "q": "【Pakar】 kesehatan mengatakan bahwa dampak virus COVID-19 ini dapat menurunkan fungsi paru-paru. Maksud dari kata pakar adalah_____.",
    "o": [
     "orang yang baik",
     "orang yang ahli",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Anak kembar ini benar-benar bagai pinang di belah dua. Arti peribahasa “Bagai pinang di belah dua”adalah_____.",
+   "q": "Anak kembar ini benar-benar 【bagai pinang di belah dua】. Arti peribahasa “Bagai pinang di belah dua”adalah_____.",
    "o": [
     "anak kembar ini benar-benar serupa",
     "anak kembar ini tidak mirip sama sekali",
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "sehingga"
    ],
    "a": 0,
-   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung 76 ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali 77 ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan 78 memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi 79 Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, 80 berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
+   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
    "exp": "✅ (A) 「didukung dengan …」意為「由／以……支持」，dengan 引出支持的方式或事物：「觀光重新開放也以劃定峇里島綠色區域作為支持」，語意通順。\n❌ (B) 「sambil」意為「一邊……一邊」，表同時進行的兩個動作，不能接在被動動詞 didukung 之後。\n❌ (C) 「karena」（因為）表原因，「被支持因為劃定綠區」語意不通。\n❌ (D) 「sehingga」（以致於）表結果，與前後文的因果方向不符。\n📚 出處：印尼語語法（介系詞 dengan 的用法：didukung dengan）"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "oleh"
    ],
    "a": 1,
-   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung 76 ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali 77 ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan 78 memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi 79 Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, 80 berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
+   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
    "exp": "✅ (B) 「yang」為關係代名詞，引導修飾 tiga wilayah 的子句：「已有三個地區『被』定為無新冠綠區」，yang ditetapkan 即「被指定的」。\n❌ (A) 「karena」（因為）是原因連接詞，無法連接名詞與修飾它的被動子句。\n❌ (C) 「sehingga」（以致於）表結果，句中沒有因果關係。\n❌ (D) 「oleh」（由）引出被動句的施事者，須接在動詞之後（ditetapkan oleh…），不能放在動詞前。\n📚 出處：印尼語語法（關係代名詞 yang 引導修飾子句）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "sehingga"
    ],
    "a": 2,
-   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung 76 ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali 77 ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan 78 memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi 79 Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, 80 berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
+   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
    "exp": "✅ (C) 「diharapkan dapat memberikan …」意為「期望能夠提供……」，dapat 為助動詞「能夠」，接在 diharapkan 後修飾動詞 memberikan，語意通順。\n❌ (A) 「karena」（因為）表原因，「期望因為提供安全感」語意不通。\n❌ (B) 「oleh karena itu」（因此）是句首承接上句的連接語，不能插在 diharapkan 與動詞之間。\n❌ (D) 「sehingga」（以致於）表結果，此處不是在敘述結果。\n📚 出處：印尼語語法（助動詞 dapat 的用法：diharapkan dapat + 動詞）"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "atau"
    ],
    "a": 1,
-   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung 76 ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali 77 ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan 78 memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi 79 Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, 80 berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
+   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
    "exp": "✅ (B) 「berkoordinasi dengan …」為固定搭配，意為「與……協調」，後接協調對象（各部會與機關），故選 dengan。\n❌ (A) 「oleh」（由）用於被動句引出施事者，berkoordinasi 是主動不及物動詞，不搭配 oleh。\n❌ (C) 「yang」是關係代名詞，不能直接接名詞作為協調對象。\n❌ (D) 「atau」（或）是選擇連接詞，用來並列同類詞語，不能接在動詞後引出對象。\n📚 出處：印尼語語法（動詞與介系詞的固定搭配：berkoordinasi dengan）"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "meskipun"
    ],
    "a": 1,
-   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung 76 ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali 77 ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan 78 memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi 79 Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, 80 berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
+   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
    "exp": "✅ (B) 此處列舉 TCA 外籍旅客的條件：已接種疫苗、出發前與入境時 PCR 陰性，「serta」（以及）連接最後一項「僅在綠區旅遊」，表並列，語意正確。\n❌ (A) 「oleh」（由）用於被動句引出施事者，無法連接並列的條件。\n❌ (C) 「sehingga」（以致於）表結果，在綠區旅遊並非前述條件的結果。\n❌ (D) 「meskipun」（雖然）表讓步，前後條件並無轉折關係。\n📚 出處：印尼語語法（並列連接詞 serta 的用法）"
   }
  ]

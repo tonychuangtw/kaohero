@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "require",
     "rebel"
    ],
-   "psg": "can be 47 140 characters long. You can post an upcoming event, organize group conversations or just tell the world 48 you are at the moment. Twitter has become very 49 . Since its birth in 2006 ever one hundred million people around the world 50 it regularly.",
+   "psg": "can be （47） 140 characters long. You can post an upcoming event, organize group conversations or just tell the world （48） you are at the moment. Twitter has become very （49） . Since its birth in 2006 ever one hundred million people around the world （50） it regularly.",
    "a": 0,
    "exp": "✅ (A) 考選部原文首句介紹使用者可以傳送與接收短訊息。「receive」意為「接收」，與「send」並列，構成收發訊息的兩個動作。\n❌ (B) 「reject」是「拒絕」，與介紹平台收發功能的文意不合。\n❌ (C) 「require」是「要求、需要」，無法表達收到別人傳來的訊息。\n❌ (D) 「rebel」是「反抗」，通常接介系詞「against」，不能直接接受詞表示接收訊息。\n📚 出處：英文並列動詞與語境選字、[考選部原卷第46至50題短文](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=904&code=103070&q=1&s=0206&t=Q)"
   },
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "up close",
     "up front"
    ],
-   "psg": "can be 47 140 characters long. You can post an upcoming event, organize group conversations or just tell the world 48 you are at the moment. Twitter has become very 49 . Since its birth in 2006 ever one hundred million people around the world 50 it regularly.",
+   "psg": "can be （47） 140 characters long. You can post an upcoming event, organize group conversations or just tell the world （48） you are at the moment. Twitter has become very （49） . Since its birth in 2006 ever one hundred million people around the world （50） it regularly.",
    "a": 0,
    "exp": "✅ (A) 「up to」放在數字前表示「最多、達到上限」。依短文所述，當時每則推文最多可有140個字元。\n❌ (B) 「up against」表示面臨困難或緊靠某物，不能引出長度上限。\n❌ (C) 「up close」意為「近距離地」，用來描述觀察距離。\n❌ (D) 「up front」可表示事先、預先付款或在前方，沒有「最多」的意思。\n📚 出處：英文數量上限片語「up to」"
   },
@@ -695,7 +695,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "which",
     "when"
    ],
-   "psg": "can be 47 140 characters long. You can post an upcoming event, organize group conversations or just tell the world 48 you are at the moment. Twitter has become very 49 . Since its birth in 2006 ever one hundred million people around the world 50 it regularly.",
+   "psg": "can be （47） 140 characters long. You can post an upcoming event, organize group conversations or just tell the world （48） you are at the moment. Twitter has become very （49） . Since its birth in 2006 ever one hundred million people around the world （50） it regularly.",
    "a": 0,
    "exp": "✅ (A) 「where you are at the moment」意為「你此刻在哪裡」。用「where」引導間接問句，後面保留「主詞＋動詞」的語序。\n❌ (B) 「what you are」問的是身分或性質，無法表達所在位置。\n❌ (C) 「which」用於從一組選項中選擇，前文沒有提供可供選擇的事物。\n❌ (D) 「when」詢問時間，而「at the moment」已交代是此刻。\n📚 出處：英文間接問句與疑問副詞「where」"
   },
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "population",
     "popular"
    ],
-   "psg": "can be 47 140 characters long. You can post an upcoming event, organize group conversations or just tell the world 48 you are at the moment. Twitter has become very 49 . Since its birth in 2006 ever one hundred million people around the world 50 it regularly.",
+   "psg": "can be （47） 140 characters long. You can post an upcoming event, organize group conversations or just tell the world （48） you are at the moment. Twitter has become very （49） . Since its birth in 2006 ever one hundred million people around the world （50） it regularly.",
    "a": 3,
    "exp": "✅ (D) 「become」是連綴動詞，後面可接形容詞說明主詞變成什麼樣子。「very popular」意為「非常受歡迎」，也呼應下句提到的眾多使用者。\n❌ (A) 「popularity」是名詞「受歡迎的程度」，不能直接用「very」修飾。\n❌ (B) 「popularly」是副詞，此處需要形容詞描述平臺的狀態。\n❌ (C) 「population」是名詞「人口」，詞性與語意都不合。\n📚 出處：英文連綴動詞「become」與形容詞主詞補語"
   },
@@ -725,7 +725,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "have been using",
     "had used"
    ],
-   "psg": "can be 47 140 characters long. You can post an upcoming event, organize group conversations or just tell the world 48 you are at the moment. Twitter has become very 49 . Since its birth in 2006 ever one hundred million people around the world 50 it regularly.",
+   "psg": "can be （47） 140 characters long. You can post an upcoming event, organize group conversations or just tell the world （48） you are at the moment. Twitter has become very （49） . Since its birth in 2006 ever one hundred million people around the world （50） it regularly.",
    "a": 2,
    "exp": "✅ (C) 「since」指出從2006年開始，「regularly」表示反覆使用。現在完成進行式「have been using」可表達從過去持續到文中當時的使用情形。\n❌ (A) 「use」只陳述一般習慣，無法完整表達從指定起點延續至今的時間關係。\n❌ (B) 「used」是過去簡單式，沒有呈現持續到現在的意思。\n❌ (D) 「had used」須有另一個過去時間作為參照點，文中沒有這個時間點。\n📚 出處：英文現在完成進行式與「since」時間起點"
   }

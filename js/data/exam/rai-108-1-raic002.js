@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「carriage」指列車的車廂。乘客登上捷運後，以為在車廂裡看見泳池，與下文改造六節車廂相呼應。\n❌ (A) 「transit」指運輸或運送過程，不能具體指乘客所在的車廂。\n❌ (B) 「camp」指營地，與登上列車的場景不合。\n❌ (D) 「chamber」多指房間或內室，並非文中列車車廂的用語。\n📚 出處：英語克漏字・交通工具詞彙與上下文指涉",
-   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside 41 . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports 42 --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired 43 commuters to dive in. \"We hope to bring sports 44 to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun 45 to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
+   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside （41） . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports （42） --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired （43） commuters to dive in. \"We hope to bring sports （44） to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun （45） to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
   },
   {
    "n": 42,
@@ -600,7 +600,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「sports venues」指運動場地。破折號後列出的跑道、足球場、棒球場與泳池，都是場地的例子。\n❌ (B) 「tools」是工具，無法統稱球場與泳池。\n❌ (C) 圖中「comission」應為「commission」，常指委員會或佣金，與場地無關。\n❌ (D) 「diplomacy」指外交，與後文列舉的運動設施不合。\n📚 出處：英語克漏字・用列舉內容判斷上位詞",
-   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside 41 . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports 42 --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired 43 commuters to dive in. \"We hope to bring sports 44 to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun 45 to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
+   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside （41） . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports （42） --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired （43） commuters to dive in. \"We hope to bring sports （44） to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun （45） to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
   },
   {
    "n": 43,
@@ -615,7 +615,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 「commuters」是可數複數名詞。「a few commuters」表示有幾位通勤者受到立體圖像吸引，呼應展出引起反應的語氣。\n❌ (A) 「few」也可接可數複數，但強調人少到幾乎沒有。\n❌ (C) 「little」修飾不可數名詞，表示幾乎沒有。\n❌ (D) 「a little」表示有一點，也用於不可數名詞。\n📚 出處：英語文法・可數與不可數名詞的數量詞",
-   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside 41 . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports 42 --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired 43 commuters to dive in. \"We hope to bring sports 44 to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun 45 to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
+   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside （41） . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports （42） --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired （43） commuters to dive in. \"We hope to bring sports （44） to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun （45） to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
   },
   {
    "n": 44,
@@ -630,7 +630,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「bring sports closer to their daily life」意為「讓運動更貼近日常生活」，呼應把捷運車廂變成運動場景的做法。\n❌ (A) 「open」指開放的，放在此處無法表達拉近距離。\n❌ (B) 「opposed to」意為「反對、與……對立」，與推廣目的相反。\n❌ (C) 「wider」意為「更寬的」，不適用於此處表示接近的句型。\n📚 出處：英語句型・「bring A closer to B」的用法",
-   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside 41 . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports 42 --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired 43 commuters to dive in. \"We hope to bring sports 44 to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun 45 to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
+   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside （41） . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports （42） --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired （43） commuters to dive in. \"We hope to bring sports （44） to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun （45） to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
   },
   {
    "n": 45,
@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「campaign」指為特定目標策劃的宣傳活動。改造車廂是為了提升大眾對運動的關注並鼓勵參與賽事。\n❌ (B) 「exercise」可指運動或練習，文中重點是向公眾宣傳。\n❌ (C) 「market」是市場，題目未描述買賣場所或消費族群。\n❌ (D) 「practice」通常指練習或慣行做法，無法點出這次宣傳活動的目的。\n📚 出處：英語克漏字・依活動目的辨別名詞",
-   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside 41 . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports 42 --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired 43 commuters to dive in. \"We hope to bring sports 44 to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun 45 to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
+   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside （41） . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports （42） --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired （43） commuters to dive in. \"We hope to bring sports （44） to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun （45） to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
   },
   {
    "n": 46,
@@ -658,7 +658,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
     "In a kids' school.",
     "In a concert hall."
    ],
-   "psg": "Summer Camp Schedule LAZY MONDAY Watch a movie, play in the yard, play with blocks, color, or read. Just do something easy and relax. TAKE A TRIP TUESDAY Visit a museum. Take a trip to the zoo. Walk to the park. Just go. WHAT’S COOKING WEDNESDAY Cook something together. Let’s have fun in the kitchen. TRY A CRAFT THURSDAY Try a new fun craft idea. Make play-dough. Finger paint. The options are endless. FUN FRIDAY Do something fun!",
+   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go. WHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
    "a": 2,
    "exp": "✅ (C) 行程包括玩積木、手指畫和戶外參訪，對象顯然是兒童。四個地點中，兒童就讀的學校最可能張貼這份夏令營行程。\n❌ (A) 麵包店主要販售烘焙食品，行程也只有週三安排烹飪。\n❌ (B) 博物館是週二可能造訪的地點之一。\n❌ (D) 音樂廳主要舉辦演出，行程未列音樂會。\n📚 出處：英語閱讀・從活動內容推論公告對象與地點"
   },
@@ -673,7 +673,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
     "How to design kids' schedule.",
     "How to teach your kids."
    ],
-   "psg": "Summer Camp Schedule LAZY MONDAY Watch a movie, play in the yard, play with blocks, color, or read. Just do something easy and relax. TAKE A TRIP TUESDAY Visit a museum. Take a trip to the zoo. Walk to the park. Just go. WHAT’S COOKING WEDNESDAY Cook something together. Let’s have fun in the kitchen. TRY A CRAFT THURSDAY Try a new fun craft idea. Make play-dough. Finger paint. The options are endless. FUN FRIDAY Do something fun!",
+   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go. WHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
    "a": 0,
    "exp": "✅ (A) 標題「Summer Camp Schedule」點出這是夏令營行程表，內文按星期列出營隊可以做的活動。\n❌ (B) 表中列的是遊戲、參訪與手作，沒有學校科目進度。\n❌ (C) 公告直接提供排好的行程，未教讀者如何設計時間表。\n❌ (D) 內容面向營隊活動，未指導家長如何教養孩子。\n📚 出處：英語閱讀・由標題與分項內容判斷主旨"
   },
@@ -688,7 +688,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
     "Thursday.",
     "Friday."
    ],
-   "psg": "Summer Camp Schedule LAZY MONDAY Watch a movie, play in the yard, play with blocks, color, or read. Just do something easy and relax. TAKE A TRIP TUESDAY Visit a museum. Take a trip to the zoo. Walk to the park. Just go. WHAT’S COOKING WEDNESDAY Cook something together. Let’s have fun in the kitchen. TRY A CRAFT THURSDAY Try a new fun craft idea. Make play-dough. Finger paint. The options are endless. FUN FRIDAY Do something fun!",
+   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go. WHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
    "a": 1,
    "exp": "✅ (B) 週三寫著「Cook something together」，下一句又提到廚房，正好對應題目所問的「一起準備食物」。\n❌ (A) 週一安排看電影、閱讀等輕鬆活動。\n❌ (C) 週四安排做黏土和手指畫，屬於手作活動。\n❌ (D) 週五只說做些有趣的事，未指定烹飪。\n📚 出處：英語閱讀・從行程表查找活動與日期"
   },
@@ -703,7 +703,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
     "Wednesday.",
     "Thursday."
    ],
-   "psg": "Summer Camp Schedule LAZY MONDAY Watch a movie, play in the yard, play with blocks, color, or read. Just do something easy and relax. TAKE A TRIP TUESDAY Visit a museum. Take a trip to the zoo. Walk to the park. Just go. WHAT’S COOKING WEDNESDAY Cook something together. Let’s have fun in the kitchen. TRY A CRAFT THURSDAY Try a new fun craft idea. Make play-dough. Finger paint. The options are endless. FUN FRIDAY Do something fun!",
+   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go. WHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
    "a": 0,
    "exp": "✅ (A) 週一的選項明列「read」，讀故事書正符合當天輕鬆休息的主題。\n❌ (B) 週二安排外出，可前往博物館、動物園或公園。\n❌ (C) 週三的主題是一起下廚做食物。\n❌ (D) 週四的主題是嘗試手工藝，例如做黏土或用手指畫畫。\n📚 出處：英語閱讀・辨認行程表中明示的活動"
   },
@@ -718,7 +718,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
     "Child language development is emphasized in this program.",
     "Children visit somewhere outside the camp every week."
    ],
-   "psg": "Summer Camp Schedule LAZY MONDAY Watch a movie, play in the yard, play with blocks, color, or read. Just do something easy and relax. TAKE A TRIP TUESDAY Visit a museum. Take a trip to the zoo. Walk to the park. Just go. WHAT’S COOKING WEDNESDAY Cook something together. Let’s have fun in the kitchen. TRY A CRAFT THURSDAY Try a new fun craft idea. Make play-dough. Finger paint. The options are endless. FUN FRIDAY Do something fun!",
+   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go. WHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
    "a": 3,
    "exp": "✅ (D) 每週行程把週二訂為出遊日，可去博物館、動物園或公園，因此每週都有營外活動。\n❌ (A) 行程沒有列出數學或自然科學課程。\n❌ (B) 多日訂有主題，孩子並非每天都可任意選擇所有活動。\n❌ (C) 閱讀只是週一的選項之一，無法據此說整個營隊以語言發展為重點。\n📚 出處：英語閱讀・根據每週行程驗證敘述"
   }

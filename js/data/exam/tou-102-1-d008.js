@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "No me lo cuentes otra vez, Isabel me lo contó ayer con pelos y señales.",
+   "q": "No me lo cuentes otra vez, Isabel me lo contó ayer 【con pelos y señales】.",
    "o": [
     "muy rápidamente",
     "muy detalladamente",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Este niño es un pesado, no para de dar la lata.",
+   "q": "Este niño es un pesado, no para de 【dar la lata】.",
    "o": [
     "regalar latas",
     "enlatar",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Celia es recatada, en cambio su hermana no tiene pelos en la lengua.",
+   "q": "Celia es recatada, en cambio su hermana 【no tiene pelos en la lengua】.",
    "o": [
     "habla poco",
     "dice lo que piensa",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Aunque no pega ni golpe, se las arregla para vivir de gorra.",
+   "q": "Aunque no pega ni golpe, se las arregla para vivir 【de gorra】.",
    "o": [
     "pidiendo limosna",
     "trabajando",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Aunque nadie le invite, siempre se presenta por la cara.",
+   "q": "Aunque nadie le invite, siempre se presenta 【por la cara】.",
    "o": [
     "porque es guapo",
     "porque no tiene vergüenza",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Qué tal la conferencia?- Un rollo.",
+   "q": "- ¿Qué tal la conferencia?- 【Un rollo】.",
    "o": [
     "Larga",
     "Aburrida",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "- Te voy a echar mucho de menos.- ¡Anda!, tonta, si enseguida estoy aquí.",
+   "q": "- Te voy a 【echar mucho de menos】.- ¡Anda!, tonta, si enseguida estoy aquí.",
    "o": [
     "acercarme a ti",
     "estar pensando siempre en ti",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "- Pedrito, baja la basura.- No me da la gana. ¿Por qué siempre tengo que ir yo?",
+   "q": "- Pedrito, baja la basura.- 【No me da la gana】. ¿Por qué siempre tengo que ir yo?",
    "o": [
     "No quiero",
     "No me agrada",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Fuiste a ver la última película de Almodóvar?- No, porque Marcos y Cristina me dieron un plantón.",
+   "q": "- ¿Fuiste a ver la última película de Almodóvar?- No, porque Marcos y Cristina 【me dieron un plantón】.",
    "o": [
     "no vinieron",
     "llegaron tarde",

@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "According to the article, which of the following does not explain why Taiwan is disadvantageous for the development of large-scale, internationally competitive hot spring resort centers?",
+   "q": "According to the article, which of the following 【does not】 explain why Taiwan is disadvantageous for the development of large-scale, internationally competitive hot spring resort centers?",
    "o": [
     "Most of the hot springs are in high mountain areas",
     "Because of its late start, the scale of the industry is small",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d004'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "According to the history of spa medical development, which of the following was not the purpose of hot springs?",
+   "q": "According to the history of spa medical development, which of the following was 【not】 the purpose of hot springs?",
    "o": [
     "beauty",
     "relaxation",

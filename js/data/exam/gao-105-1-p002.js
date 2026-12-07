@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p002'] = {
     "persuasive"
    ],
    "a": 0,
-   "psg": "The loss of a child through “sudden infant death syndrome,” also known as SIDS or crib death—the sudden and 37 death of an apparently healthy, sleeping infant—is an especially 38 experience. Parents often develop feelings of guilt and 39 , thinking that they somehow caused the child’s death. To 40 such feelings, organizations have been established to help parents accept the fact that they did not cause the death.",
+   "psg": "The loss of a child through “sudden infant death syndrome,” also known as SIDS or crib death—the sudden and （37） death of an apparently healthy, sleeping infant—is an especially （38） experience. Parents often develop feelings of guilt and （39） , thinking that they somehow caused the child’s death. To （40） such feelings, organizations have been established to help parents accept the fact that they did not cause the death.",
    "exp": "✅ (A) 「unexplainable」意為「無法解釋的」。嬰兒猝死症的特徵就是看似健康的嬰兒在睡眠中突然死亡、找不到原因，與「sudden and ___ death」語意吻合。\n❌ (B) 「obvious」意為「明顯的」，死因明顯與猝死症「原因不明」的本質相反。\n❌ (C) 「reasonable」意為「合理的」，用來形容一個健康嬰兒的突然死亡不合語境。\n❌ (D) 「persuasive」意為「有說服力的」，通常形容論點或說法，不能修飾死亡。\n📚 出處：英文克漏字－形容詞語意辨析（unexplainable／obvious）"
   },
   {
@@ -546,7 +546,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p002'] = {
     "artificial"
    ],
    "a": 2,
-   "psg": "The loss of a child through “sudden infant death syndrome,” also known as SIDS or crib death—the sudden and 37 death of an apparently healthy, sleeping infant—is an especially 38 experience. Parents often develop feelings of guilt and 39 , thinking that they somehow caused the child’s death. To 40 such feelings, organizations have been established to help parents accept the fact that they did not cause the death.",
+   "psg": "The loss of a child through “sudden infant death syndrome,” also known as SIDS or crib death—the sudden and （37） death of an apparently healthy, sleeping infant—is an especially （38） experience. Parents often develop feelings of guilt and （39） , thinking that they somehow caused the child’s death. To （40） such feelings, organizations have been established to help parents accept the fact that they did not cause the death.",
    "exp": "✅ (C) 「traumatic」意為「造成心理創傷的」。失去孩子對父母而言是極度痛苦的經驗，下句又提到父母產生罪惡感，故「an especially traumatic experience」最通順。\n❌ (A) 「inevitable」意為「不可避免的」，嬰兒猝死並非必然發生，語意不合。\n❌ (B) 「suspicious」意為「可疑的」，文意在描述父母的痛苦感受，而非事件可疑。\n❌ (D) 「artificial」意為「人為的、人造的」，與失去孩子的經驗無關。\n📚 出處：英文克漏字－形容詞語意辨析（traumatic experience）"
   },
   {
@@ -561,7 +561,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p002'] = {
     "appreciation"
    ],
    "a": 1,
-   "psg": "The loss of a child through “sudden infant death syndrome,” also known as SIDS or crib death—the sudden and 37 death of an apparently healthy, sleeping infant—is an especially 38 experience. Parents often develop feelings of guilt and 39 , thinking that they somehow caused the child’s death. To 40 such feelings, organizations have been established to help parents accept the fact that they did not cause the death.",
+   "psg": "The loss of a child through “sudden infant death syndrome,” also known as SIDS or crib death—the sudden and （37） death of an apparently healthy, sleeping infant—is an especially （38） experience. Parents often develop feelings of guilt and （39） , thinking that they somehow caused the child’s death. To （40） such feelings, organizations have been established to help parents accept the fact that they did not cause the death.",
    "exp": "✅ (B) 「depression」意為「憂鬱、沮喪」。與前面的「guilt（罪惡感）」並列，都是父母在喪子後產生的負面情緒，語意一致。\n❌ (A) 「observation」意為「觀察」，不是一種情緒感受，無法與 guilt 並列。\n❌ (C) 「compassion」意為「同情、憐憫」，是對他人的正面情感，不符父母自責的情境。\n❌ (D) 「appreciation」意為「感激、欣賞」，屬正面情緒，與 guilt 語意相反。\n📚 出處：英文克漏字－名詞語意辨析（feelings of guilt and depression）"
   },
   {
@@ -576,7 +576,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p002'] = {
     "substantiate"
    ],
    "a": 0,
-   "psg": "The loss of a child through “sudden infant death syndrome,” also known as SIDS or crib death—the sudden and 37 death of an apparently healthy, sleeping infant—is an especially 38 experience. Parents often develop feelings of guilt and 39 , thinking that they somehow caused the child’s death. To 40 such feelings, organizations have been established to help parents accept the fact that they did not cause the death.",
+   "psg": "The loss of a child through “sudden infant death syndrome,” also known as SIDS or crib death—the sudden and （37） death of an apparently healthy, sleeping infant—is an especially （38） experience. Parents often develop feelings of guilt and （39） , thinking that they somehow caused the child’s death. To （40） such feelings, organizations have been established to help parents accept the fact that they did not cause the death.",
    "exp": "✅ (A) 「alleviate」意為「減輕、緩和」。後文說成立組織幫助父母接受「不是他們造成死亡」的事實，目的就是減輕罪惡感與憂鬱，「alleviate such feelings」最合理。\n❌ (B) 「accelerate」意為「加速」，加速負面情緒與組織的助人目的相反。\n❌ (C) 「elaborate」意為「詳細說明、精心製作」，不能用來處理情緒。\n❌ (D) 「substantiate」意為「證實」，證實父母的罪惡感與後文「幫助他們接受並非其過錯」矛盾。\n📚 出處：英文克漏字－動詞語意辨析（alleviate feelings）"
   },
   {
@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 作者將樂透比擬為一成不變的宗教儀式，用介系詞 like 表「像」。\n❌ (A) engaged in 語意為「從事」，主詞為樂透不通。\n❌ (B) used by 表被誰使用，語意不合。\n❌ (C) for 表目的，無法表比擬。\n📚 出處：介系詞 like 表比擬",
-   "psg": "I like any game of chance, but I most enjoy taking part in a lottery. The lottery is 41 an unchanging religious ceremony, and it is perhaps this ritual quality of the lottery 42 people enjoy. Unlike other games of chance, a lottery does not require a great deal of paraphernalia. The only equipment 43 is a bowl filled with slips of paper. I enjoy the excitement of watching the official pick the winning number. The moment before the drawing is very serious. The judge gravely approaches the bowl and looks at the crowd soberly. The crowd is quiet 44 the low murmur of excitement. Suddenly the winner is selected. After the lottery is over, everyone but the winner throws away his or her piece of paper, and the 45 slips are soon blown away by the wind. People begin to disengage themselves from the crowd and the lottery is over."
+   "psg": "I like any game of chance, but I most enjoy taking part in a lottery. The lottery is （41） an unchanging religious ceremony, and it is perhaps this ritual quality of the lottery （42） people enjoy. Unlike other games of chance, a lottery does not require a great deal of paraphernalia. The only equipment （43） is a bowl filled with slips of paper. I enjoy the excitement of watching the official pick the winning number. The moment before the drawing is very serious. The judge gravely approaches the bowl and looks at the crowd soberly. The crowd is quiet （44） the low murmur of excitement. Suddenly the winner is selected. After the lottery is over, everyone but the winner throws away his or her piece of paper, and the （45） slips are soon blown away by the wind. People begin to disengage themselves from the crowd and the lottery is over."
   },
   {
    "n": 42,
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 本句為分裂句 it is…that，強調 this ritual quality，關係詞用 that。\n❌ (A) so 為連接詞或副詞，不能引導此結構。\n❌ (C) how 會使語意變成方式，與句構不合。\n❌ (D) what 已含先行詞，與前面的名詞片語重複。\n📚 出處：分裂句（強調句）it is…that",
-   "psg": "I like any game of chance, but I most enjoy taking part in a lottery. The lottery is 41 an unchanging religious ceremony, and it is perhaps this ritual quality of the lottery 42 people enjoy. Unlike other games of chance, a lottery does not require a great deal of paraphernalia. The only equipment 43 is a bowl filled with slips of paper. I enjoy the excitement of watching the official pick the winning number. The moment before the drawing is very serious. The judge gravely approaches the bowl and looks at the crowd soberly. The crowd is quiet 44 the low murmur of excitement. Suddenly the winner is selected. After the lottery is over, everyone but the winner throws away his or her piece of paper, and the 45 slips are soon blown away by the wind. People begin to disengage themselves from the crowd and the lottery is over."
+   "psg": "I like any game of chance, but I most enjoy taking part in a lottery. The lottery is （41） an unchanging religious ceremony, and it is perhaps this ritual quality of the lottery （42） people enjoy. Unlike other games of chance, a lottery does not require a great deal of paraphernalia. The only equipment （43） is a bowl filled with slips of paper. I enjoy the excitement of watching the official pick the winning number. The moment before the drawing is very serious. The judge gravely approaches the bowl and looks at the crowd soberly. The crowd is quiet （44） the low murmur of excitement. Suddenly the winner is selected. After the lottery is over, everyone but the winner throws away his or her piece of paper, and the （45） slips are soon blown away by the wind. People begin to disengage themselves from the crowd and the lottery is over."
   },
   {
    "n": 43,
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「唯一所需的器材」，以過去分詞 needed 後位修飾 equipment，表被動。\n❌ (A) requiring 為主動分詞，語意顛倒。\n❌ (B) intended 語意為「預定的」，與句意不合。\n❌ (D) forming 為主動分詞，語意不合。\n📚 出處：分詞的後位修飾",
-   "psg": "I like any game of chance, but I most enjoy taking part in a lottery. The lottery is 41 an unchanging religious ceremony, and it is perhaps this ritual quality of the lottery 42 people enjoy. Unlike other games of chance, a lottery does not require a great deal of paraphernalia. The only equipment 43 is a bowl filled with slips of paper. I enjoy the excitement of watching the official pick the winning number. The moment before the drawing is very serious. The judge gravely approaches the bowl and looks at the crowd soberly. The crowd is quiet 44 the low murmur of excitement. Suddenly the winner is selected. After the lottery is over, everyone but the winner throws away his or her piece of paper, and the 45 slips are soon blown away by the wind. People begin to disengage themselves from the crowd and the lottery is over."
+   "psg": "I like any game of chance, but I most enjoy taking part in a lottery. The lottery is （41） an unchanging religious ceremony, and it is perhaps this ritual quality of the lottery （42） people enjoy. Unlike other games of chance, a lottery does not require a great deal of paraphernalia. The only equipment （43） is a bowl filled with slips of paper. I enjoy the excitement of watching the official pick the winning number. The moment before the drawing is very serious. The judge gravely approaches the bowl and looks at the crowd soberly. The crowd is quiet （44） the low murmur of excitement. Suddenly the winner is selected. After the lottery is over, everyone but the winner throws away his or her piece of paper, and the （45） slips are soon blown away by the wind. People begin to disengage themselves from the crowd and the lottery is over."
   },
   {
    "n": 44,
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 群眾安靜「只除了」低低的興奮騷動，用 except for 表唯一的例外。\n❌ (A) dealing with 表處理，語意不合。\n❌ (B) anxious about 為形容詞片語，句法不合。\n❌ (C) in search of 表尋找，語意不合。\n📚 出處：介系詞片語 except for",
-   "psg": "I like any game of chance, but I most enjoy taking part in a lottery. The lottery is 41 an unchanging religious ceremony, and it is perhaps this ritual quality of the lottery 42 people enjoy. Unlike other games of chance, a lottery does not require a great deal of paraphernalia. The only equipment 43 is a bowl filled with slips of paper. I enjoy the excitement of watching the official pick the winning number. The moment before the drawing is very serious. The judge gravely approaches the bowl and looks at the crowd soberly. The crowd is quiet 44 the low murmur of excitement. Suddenly the winner is selected. After the lottery is over, everyone but the winner throws away his or her piece of paper, and the 45 slips are soon blown away by the wind. People begin to disengage themselves from the crowd and the lottery is over."
+   "psg": "I like any game of chance, but I most enjoy taking part in a lottery. The lottery is （41） an unchanging religious ceremony, and it is perhaps this ritual quality of the lottery （42） people enjoy. Unlike other games of chance, a lottery does not require a great deal of paraphernalia. The only equipment （43） is a bowl filled with slips of paper. I enjoy the excitement of watching the official pick the winning number. The moment before the drawing is very serious. The judge gravely approaches the bowl and looks at the crowd soberly. The crowd is quiet （44） the low murmur of excitement. Suddenly the winner is selected. After the lottery is over, everyone but the winner throws away his or her piece of paper, and the （45） slips are soon blown away by the wind. People begin to disengage themselves from the crowd and the lottery is over."
   },
   {
    "n": 45,
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p002'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 除中獎者外眾人都丟掉紙條，故「被丟棄的」紙條隨風飄散，用 discarded。\n❌ (B) reflecting 為主動分詞，語意不合。\n❌ (C) transparent 指透明的，語意不合。\n❌ (D) useful 與被丟棄的語意相反。\n📚 出處：過去分詞作形容詞",
-   "psg": "I like any game of chance, but I most enjoy taking part in a lottery. The lottery is 41 an unchanging religious ceremony, and it is perhaps this ritual quality of the lottery 42 people enjoy. Unlike other games of chance, a lottery does not require a great deal of paraphernalia. The only equipment 43 is a bowl filled with slips of paper. I enjoy the excitement of watching the official pick the winning number. The moment before the drawing is very serious. The judge gravely approaches the bowl and looks at the crowd soberly. The crowd is quiet 44 the low murmur of excitement. Suddenly the winner is selected. After the lottery is over, everyone but the winner throws away his or her piece of paper, and the 45 slips are soon blown away by the wind. People begin to disengage themselves from the crowd and the lottery is over."
+   "psg": "I like any game of chance, but I most enjoy taking part in a lottery. The lottery is （41） an unchanging religious ceremony, and it is perhaps this ritual quality of the lottery （42） people enjoy. Unlike other games of chance, a lottery does not require a great deal of paraphernalia. The only equipment （43） is a bowl filled with slips of paper. I enjoy the excitement of watching the official pick the winning number. The moment before the drawing is very serious. The judge gravely approaches the bowl and looks at the crowd soberly. The crowd is quiet （44） the low murmur of excitement. Suddenly the winner is selected. After the lottery is over, everyone but the winner throws away his or her piece of paper, and the （45） slips are soon blown away by the wind. People begin to disengage themselves from the crowd and the lottery is over."
   },
   {
    "n": 46,
@@ -718,7 +718,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p002'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "What does it in the second paragraph refer to?",
+   "q": "What does 【it】 in the second paragraph refer to?",
    "o": [
     "occasion",
     "action",

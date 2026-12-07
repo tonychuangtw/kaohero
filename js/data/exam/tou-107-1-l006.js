@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Nous y avons passé deux semaines.",
+   "q": "Nous 【y】 avons passé deux semaines.",
    "o": [
     "les vacances",
     "du travail",

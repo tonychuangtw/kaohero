@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "佐藤さんは外国人に日本語を教えています。",
+   "q": "佐藤さんは【外国人】に日本語を教えています。",
    "o": [
     "かいこくじん",
     "がいこくじん",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "小銭をお札にかえる機械がありますか。",
+   "q": "【小銭】をお札にかえる機械がありますか。",
    "o": [
     "こせん",
     "こぜに",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "空港では旅券を提示しなければなりません。",
+   "q": "空港では【旅券】を提示しなければなりません。",
    "o": [
     "荷物",
     "搭乗券",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "面接の結果は書面にてお知らせいたします。",
+   "q": "面接の結果は書面【にて】お知らせいたします。",
    "o": [
     "において",
     "について",
@@ -361,7 +361,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "ぜかんしんごくしょう",
     "ぜかんしんごくしょ"
    ],
-   "psg": "入国する際は、まず 25 税関申告書に記入する必要があります。内容には氏名、26 生年月日などの個人情報の他、台湾の住所も含まれます。また、持ち込む金額の総額は台湾元 100,000（約 1 万米ドル）を超えては いけません。水産物や動植物、及びその製品が検疫に合格しない場合は 27 ので、必ず詳細 28 誠実に 申告してください。 29 、法律に触れる可能性があります。下線部の読みとして正しいものはどれか。",
+   "psg": "入国する際は、まず 【25 税関申告書】に記入する必要があります。内容には氏名、【26 生年月日】などの個人情報の他、台湾の住所も含まれます。また、持ち込む金額の総額は台湾元 100,000（約 1 万米ドル）を超えては いけません。水産物や動植物、及びその製品が検疫に合格しない場合は （27） ので、必ず詳細 （28） 誠実に 申告してください。 （29） 、法律に触れる可能性があります。下線部の読みとして正しいものはどれか。",
    "a": 1,
    "fig": "img/q/114040_142_0205_25.webp"
   },
@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "せいねんがっぴ",
     "しょうねんげつび"
    ],
-   "psg": "入国する際は、まず 25 税関申告書に記入する必要があります。内容には氏名、26 生年月日などの個人情報の他、台湾の住所も含まれます。また、持ち込む金額の総額は台湾元 100,000（約 1 万米ドル）を超えては いけません。水産物や動植物、及びその製品が検疫に合格しない場合は 27 ので、必ず詳細 28 誠実に 申告してください。 29 、法律に触れる可能性があります。下線部の読みとして正しいものはどれか。",
+   "psg": "入国する際は、まず 【25 税関申告書】に記入する必要があります。内容には氏名、【26 生年月日】などの個人情報の他、台湾の住所も含まれます。また、持ち込む金額の総額は台湾元 100,000（約 1 万米ドル）を超えては いけません。水産物や動植物、及びその製品が検疫に合格しない場合は （27） ので、必ず詳細 （28） 誠実に 申告してください。 （29） 、法律に触れる可能性があります。下線部の読みとして正しいものはどれか。",
    "a": 2,
    "fig": "img/q/114040_142_0205_26.webp"
   },
@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "寄付してもらいます",
     "お捨てになります"
    ],
-   "psg": "入国する際は、まず 25 税関申告書に記入する必要があります。内容には氏名、26 生年月日などの個人情報の他、台湾の住所も含まれます。また、持ち込む金額の総額は台湾元 100,000（約 1 万米ドル）を超えては いけません。水産物や動植物、及びその製品が検疫に合格しない場合は 27 ので、必ず詳細 28 誠実に 申告してください。 29 、法律に触れる可能性があります。下線部の読みとして正しいものはどれか。",
+   "psg": "入国する際は、まず 【25 税関申告書】に記入する必要があります。内容には氏名、【26 生年月日】などの個人情報の他、台湾の住所も含まれます。また、持ち込む金額の総額は台湾元 100,000（約 1 万米ドル）を超えては いけません。水産物や動植物、及びその製品が検疫に合格しない場合は （27） ので、必ず詳細 （28） 誠実に 申告してください。 （29） 、法律に触れる可能性があります。下線部の読みとして正しいものはどれか。",
    "a": 0,
    "fig": "img/q/114040_142_0205_27.webp"
   },
@@ -406,7 +406,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "あるいは",
     "かつ"
    ],
-   "psg": "入国する際は、まず 25 税関申告書に記入する必要があります。内容には氏名、26 生年月日などの個人情報の他、台湾の住所も含まれます。また、持ち込む金額の総額は台湾元 100,000（約 1 万米ドル）を超えては いけません。水産物や動植物、及びその製品が検疫に合格しない場合は 27 ので、必ず詳細 28 誠実に 申告してください。 29 、法律に触れる可能性があります。下線部の読みとして正しいものはどれか。",
+   "psg": "入国する際は、まず 【25 税関申告書】に記入する必要があります。内容には氏名、【26 生年月日】などの個人情報の他、台湾の住所も含まれます。また、持ち込む金額の総額は台湾元 100,000（約 1 万米ドル）を超えては いけません。水産物や動植物、及びその製品が検疫に合格しない場合は （27） ので、必ず詳細 （28） 誠実に 申告してください。 （29） 、法律に触れる可能性があります。下線部の読みとして正しいものはどれか。",
    "a": 3,
    "fig": "img/q/114040_142_0205_28.webp"
   },
@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "すると",
     "それで"
    ],
-   "psg": "入国する際は、まず 25 税関申告書に記入する必要があります。内容には氏名、26 生年月日などの個人情報の他、台湾の住所も含まれます。また、持ち込む金額の総額は台湾元 100,000（約 1 万米ドル）を超えては いけません。水産物や動植物、及びその製品が検疫に合格しない場合は 27 ので、必ず詳細 28 誠実に 申告してください。 29 、法律に触れる可能性があります。下線部の読みとして正しいものはどれか。",
+   "psg": "入国する際は、まず 【25 税関申告書】に記入する必要があります。内容には氏名、【26 生年月日】などの個人情報の他、台湾の住所も含まれます。また、持ち込む金額の総額は台湾元 100,000（約 1 万米ドル）を超えては いけません。水産物や動植物、及びその製品が検疫に合格しない場合は （27） ので、必ず詳細 （28） 誠実に 申告してください。 （29） 、法律に触れる可能性があります。下線部の読みとして正しいものはどれか。",
    "a": 1,
    "fig": "img/q/114040_142_0205_29.webp"
   },
@@ -436,7 +436,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "それにもかかわらず",
     "その中で"
    ],
-   "psg": "台湾の著名な半導体企業は、近年、ヨーロッパ、アメリカ、日本などに工場を設立している。 30 、熊本にある工場は昨年から量産を開始した。同社の進出は地元経済の活性化に 31 ているが、不動産価格や 賃金の上昇といった現象も生じている。また、元々静かな地方都市が交通整備などに 32 、地元の交通に も大きな影響を与えている。今後、同社は引き続き地元での発展を目指すとのことで、上述の関連問題の解決は急務である。下線部に入れる表現として適切なものはどれか。",
+   "psg": "台湾の著名な半導体企業は、近年、ヨーロッパ、アメリカ、日本などに工場を設立している。 （30） 、熊本にある工場は昨年から量産を開始した。同社の進出は地元経済の活性化に （31） ているが、不動産価格や 賃金の上昇といった現象も生じている。また、元々静かな地方都市が交通整備などに （32） 、地元の交通に も大きな影響を与えている。今後、同社は引き続き地元での発展を目指すとのことで、上述の関連問題の解決は急務である。下線部に入れる表現として適切なものはどれか。",
    "a": 3,
    "fig": "img/q/114040_142_0205_30.webp"
   },
@@ -451,7 +451,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "付与し",
     "もたらし"
    ],
-   "psg": "台湾の著名な半導体企業は、近年、ヨーロッパ、アメリカ、日本などに工場を設立している。 30 、熊本にある工場は昨年から量産を開始した。同社の進出は地元経済の活性化に 31 ているが、不動産価格や 賃金の上昇といった現象も生じている。また、元々静かな地方都市が交通整備などに 32 、地元の交通に も大きな影響を与えている。今後、同社は引き続き地元での発展を目指すとのことで、上述の関連問題の解決は急務である。下線部に入れる表現として適切なものはどれか。",
+   "psg": "台湾の著名な半導体企業は、近年、ヨーロッパ、アメリカ、日本などに工場を設立している。 （30） 、熊本にある工場は昨年から量産を開始した。同社の進出は地元経済の活性化に （31） ているが、不動産価格や 賃金の上昇といった現象も生じている。また、元々静かな地方都市が交通整備などに （32） 、地元の交通に も大きな影響を与えている。今後、同社は引き続き地元での発展を目指すとのことで、上述の関連問題の解決は急務である。下線部に入れる表現として適切なものはどれか。",
    "a": 0,
    "fig": "img/q/114040_142_0205_31.webp"
   },
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "基づいて",
     "伴い"
    ],
-   "psg": "台湾の著名な半導体企業は、近年、ヨーロッパ、アメリカ、日本などに工場を設立している。 30 、熊本にある工場は昨年から量産を開始した。同社の進出は地元経済の活性化に 31 ているが、不動産価格や 賃金の上昇といった現象も生じている。また、元々静かな地方都市が交通整備などに 32 、地元の交通に も大きな影響を与えている。今後、同社は引き続き地元での発展を目指すとのことで、上述の関連問題の解決は急務である。下線部に入れる表現として適切なものはどれか。",
+   "psg": "台湾の著名な半導体企業は、近年、ヨーロッパ、アメリカ、日本などに工場を設立している。 （30） 、熊本にある工場は昨年から量産を開始した。同社の進出は地元経済の活性化に （31） ているが、不動産価格や 賃金の上昇といった現象も生じている。また、元々静かな地方都市が交通整備などに （32） 、地元の交通に も大きな影響を与えている。今後、同社は引き続き地元での発展を目指すとのことで、上述の関連問題の解決は急務である。下線部に入れる表現として適切なものはどれか。",
    "a": 1,
    "fig": "img/q/114040_142_0205_32.webp"
   },
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "わっこう",
     "きりあい"
    ],
-   "psg": "調査データによると、昨年出版社の倒産や解散件数は 62 件となり、3 年連続で 50 件を超えました。出版社 675 社のうち、247 社が赤字となり、業績悪化の 33 割合は過去最大を記録しました。コロナ禍での 34 巣籠もりで電子書籍などの需要は増えましたが、書店での本の販売部数の減少を 35 補うには至らなかったと いうことです。このような状況の中で、出版業界がどのように変革を進めるかが今後の課題となっています。下線部の読みとして正しいものはどれか。",
+   "psg": "調査データによると、昨年出版社の倒産や解散件数は 62 件となり、3 年連続で 50 件を超えました。出版社 675 社のうち、247 社が赤字となり、業績悪化の 【33 割合】は過去最大を記録しました。コロナ禍での 【34 巣籠もり】で電子書籍などの需要は増えましたが、書店での本の販売部数の減少を 【35 補う】には至らなかったと いうことです。このような状況の中で、出版業界がどのように変革を進めるかが今後の課題となっています。下線部の読みとして正しいものはどれか。",
    "a": 0,
    "fig": "img/q/114040_142_0205_33.webp"
   },
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "すろもり",
     "すごもり"
    ],
-   "psg": "調査データによると、昨年出版社の倒産や解散件数は 62 件となり、3 年連続で 50 件を超えました。出版社 675 社のうち、247 社が赤字となり、業績悪化の 33 割合は過去最大を記録しました。コロナ禍での 34 巣籠もりで電子書籍などの需要は増えましたが、書店での本の販売部数の減少を 35 補うには至らなかったと いうことです。このような状況の中で、出版業界がどのように変革を進めるかが今後の課題となっています。下線部の読みとして正しいものはどれか。",
+   "psg": "調査データによると、昨年出版社の倒産や解散件数は 62 件となり、3 年連続で 50 件を超えました。出版社 675 社のうち、247 社が赤字となり、業績悪化の 【33 割合】は過去最大を記録しました。コロナ禍での 【34 巣籠もり】で電子書籍などの需要は増えましたが、書店での本の販売部数の減少を 【35 補う】には至らなかったと いうことです。このような状況の中で、出版業界がどのように変革を進めるかが今後の課題となっています。下線部の読みとして正しいものはどれか。",
    "a": 3,
    "fig": "img/q/114040_142_0205_34.webp"
   },
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "ふそなう",
     "やしなう"
    ],
-   "psg": "調査データによると、昨年出版社の倒産や解散件数は 62 件となり、3 年連続で 50 件を超えました。出版社 675 社のうち、247 社が赤字となり、業績悪化の 33 割合は過去最大を記録しました。コロナ禍での 34 巣籠もりで電子書籍などの需要は増えましたが、書店での本の販売部数の減少を 35 補うには至らなかったと いうことです。このような状況の中で、出版業界がどのように変革を進めるかが今後の課題となっています。下線部の読みとして正しいものはどれか。",
+   "psg": "調査データによると、昨年出版社の倒産や解散件数は 62 件となり、3 年連続で 50 件を超えました。出版社 675 社のうち、247 社が赤字となり、業績悪化の 【33 割合】は過去最大を記録しました。コロナ禍での 【34 巣籠もり】で電子書籍などの需要は増えましたが、書店での本の販売部数の減少を 【35 補う】には至らなかったと いうことです。このような状況の中で、出版業界がどのように変革を進めるかが今後の課題となっています。下線部の読みとして正しいものはどれか。",
    "a": 1,
    "fig": "img/q/114040_142_0205_35.webp"
   },
@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "has damaged",
     "has been damaged"
    ],
-   "psg": "Kanazawa Castle is an important historical landmark in Kanazawa, Japan. It was originally built in 1580 by the powerful Maeda clan, who ruled the Kaga Domain during the Edo period. Over the centuries, it 46 by fires and natural disasters, leading to several reconstructions. The box-shaped Ishikawa-mon Gate is one of the few original structures that have 47 from the past. Today, parts of the castle have been restored to reflect its original design, offering visitors a quick 48 into Japan’s feudal past. One of the most striking features of Kanazawa Castle is its white lead-coated tile roofs, which give the structure a unique, elegant appearance. Inside the castle grounds, visitors can explore beautiful gardens, wooden bridges, and stone walls, which showcase traditional Japanese 49 . Located near Kenrokuen Garden, one of Japan’s most famous gardens, Kanazawa Castle is a popular 50 attraction. It offers a peaceful atmosphere and a chance to experience Japan’s samurai history. Whether in spring when cherry blossoms bloom or in winter covered with snow, the castle remains a breathtaking sight.",
+   "psg": "Kanazawa Castle is an important historical landmark in Kanazawa, Japan. It was originally built in 1580 by the powerful Maeda clan, who ruled the Kaga Domain during the Edo period. Over the centuries, it （46） by fires and natural disasters, leading to several reconstructions. The box-shaped Ishikawa-mon Gate is one of the few original structures that have （47） from the past. Today, parts of the castle have been restored to reflect its original design, offering visitors a quick （48） into Japan’s feudal past. One of the most striking features of Kanazawa Castle is its white lead-coated tile roofs, which give the structure a unique, elegant appearance. Inside the castle grounds, visitors can explore beautiful gardens, wooden bridges, and stone walls, which showcase traditional Japanese （49） . Located near Kenrokuen Garden, one of Japan’s most famous gardens, Kanazawa Castle is a popular （50） attraction. It offers a peaceful atmosphere and a chance to experience Japan’s samurai history. Whether in spring when cherry blossoms bloom or in winter covered with snow, the castle remains a breathtaking sight.",
    "a": 3
   },
   {
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "succeeded",
     "preceded"
    ],
-   "psg": "Kanazawa Castle is an important historical landmark in Kanazawa, Japan. It was originally built in 1580 by the powerful Maeda clan, who ruled the Kaga Domain during the Edo period. Over the centuries, it 46 by fires and natural disasters, leading to several reconstructions. The box-shaped Ishikawa-mon Gate is one of the few original structures that have 47 from the past. Today, parts of the castle have been restored to reflect its original design, offering visitors a quick 48 into Japan’s feudal past. One of the most striking features of Kanazawa Castle is its white lead-coated tile roofs, which give the structure a unique, elegant appearance. Inside the castle grounds, visitors can explore beautiful gardens, wooden bridges, and stone walls, which showcase traditional Japanese 49 . Located near Kenrokuen Garden, one of Japan’s most famous gardens, Kanazawa Castle is a popular 50 attraction. It offers a peaceful atmosphere and a chance to experience Japan’s samurai history. Whether in spring when cherry blossoms bloom or in winter covered with snow, the castle remains a breathtaking sight.",
+   "psg": "Kanazawa Castle is an important historical landmark in Kanazawa, Japan. It was originally built in 1580 by the powerful Maeda clan, who ruled the Kaga Domain during the Edo period. Over the centuries, it （46） by fires and natural disasters, leading to several reconstructions. The box-shaped Ishikawa-mon Gate is one of the few original structures that have （47） from the past. Today, parts of the castle have been restored to reflect its original design, offering visitors a quick （48） into Japan’s feudal past. One of the most striking features of Kanazawa Castle is its white lead-coated tile roofs, which give the structure a unique, elegant appearance. Inside the castle grounds, visitors can explore beautiful gardens, wooden bridges, and stone walls, which showcase traditional Japanese （49） . Located near Kenrokuen Garden, one of Japan’s most famous gardens, Kanazawa Castle is a popular （50） attraction. It offers a peaceful atmosphere and a chance to experience Japan’s samurai history. Whether in spring when cherry blossoms bloom or in winter covered with snow, the castle remains a breathtaking sight.",
    "a": 0,
    "fig": "img/q/114040_142_0205_47.webp"
   },
@@ -695,7 +695,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "glimpse",
     "gaze"
    ],
-   "psg": "Kanazawa Castle is an important historical landmark in Kanazawa, Japan. It was originally built in 1580 by the powerful Maeda clan, who ruled the Kaga Domain during the Edo period. Over the centuries, it 46 by fires and natural disasters, leading to several reconstructions. The box-shaped Ishikawa-mon Gate is one of the few original structures that have 47 from the past. Today, parts of the castle have been restored to reflect its original design, offering visitors a quick 48 into Japan’s feudal past. One of the most striking features of Kanazawa Castle is its white lead-coated tile roofs, which give the structure a unique, elegant appearance. Inside the castle grounds, visitors can explore beautiful gardens, wooden bridges, and stone walls, which showcase traditional Japanese 49 . Located near Kenrokuen Garden, one of Japan’s most famous gardens, Kanazawa Castle is a popular 50 attraction. It offers a peaceful atmosphere and a chance to experience Japan’s samurai history. Whether in spring when cherry blossoms bloom or in winter covered with snow, the castle remains a breathtaking sight.",
+   "psg": "Kanazawa Castle is an important historical landmark in Kanazawa, Japan. It was originally built in 1580 by the powerful Maeda clan, who ruled the Kaga Domain during the Edo period. Over the centuries, it （46） by fires and natural disasters, leading to several reconstructions. The box-shaped Ishikawa-mon Gate is one of the few original structures that have （47） from the past. Today, parts of the castle have been restored to reflect its original design, offering visitors a quick （48） into Japan’s feudal past. One of the most striking features of Kanazawa Castle is its white lead-coated tile roofs, which give the structure a unique, elegant appearance. Inside the castle grounds, visitors can explore beautiful gardens, wooden bridges, and stone walls, which showcase traditional Japanese （49） . Located near Kenrokuen Garden, one of Japan’s most famous gardens, Kanazawa Castle is a popular （50） attraction. It offers a peaceful atmosphere and a chance to experience Japan’s samurai history. Whether in spring when cherry blossoms bloom or in winter covered with snow, the castle remains a breathtaking sight.",
    "a": 2
   },
   {
@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "fellowship",
     "hardship"
    ],
-   "psg": "Kanazawa Castle is an important historical landmark in Kanazawa, Japan. It was originally built in 1580 by the powerful Maeda clan, who ruled the Kaga Domain during the Edo period. Over the centuries, it 46 by fires and natural disasters, leading to several reconstructions. The box-shaped Ishikawa-mon Gate is one of the few original structures that have 47 from the past. Today, parts of the castle have been restored to reflect its original design, offering visitors a quick 48 into Japan’s feudal past. One of the most striking features of Kanazawa Castle is its white lead-coated tile roofs, which give the structure a unique, elegant appearance. Inside the castle grounds, visitors can explore beautiful gardens, wooden bridges, and stone walls, which showcase traditional Japanese 49 . Located near Kenrokuen Garden, one of Japan’s most famous gardens, Kanazawa Castle is a popular 50 attraction. It offers a peaceful atmosphere and a chance to experience Japan’s samurai history. Whether in spring when cherry blossoms bloom or in winter covered with snow, the castle remains a breathtaking sight.",
+   "psg": "Kanazawa Castle is an important historical landmark in Kanazawa, Japan. It was originally built in 1580 by the powerful Maeda clan, who ruled the Kaga Domain during the Edo period. Over the centuries, it （46） by fires and natural disasters, leading to several reconstructions. The box-shaped Ishikawa-mon Gate is one of the few original structures that have （47） from the past. Today, parts of the castle have been restored to reflect its original design, offering visitors a quick （48） into Japan’s feudal past. One of the most striking features of Kanazawa Castle is its white lead-coated tile roofs, which give the structure a unique, elegant appearance. Inside the castle grounds, visitors can explore beautiful gardens, wooden bridges, and stone walls, which showcase traditional Japanese （49） . Located near Kenrokuen Garden, one of Japan’s most famous gardens, Kanazawa Castle is a popular （50） attraction. It offers a peaceful atmosphere and a chance to experience Japan’s samurai history. Whether in spring when cherry blossoms bloom or in winter covered with snow, the castle remains a breathtaking sight.",
    "a": 1
   },
   {
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb030'] = {
     "tourist",
     "touring"
    ],
-   "psg": "Kanazawa Castle is an important historical landmark in Kanazawa, Japan. It was originally built in 1580 by the powerful Maeda clan, who ruled the Kaga Domain during the Edo period. Over the centuries, it 46 by fires and natural disasters, leading to several reconstructions. The box-shaped Ishikawa-mon Gate is one of the few original structures that have 47 from the past. Today, parts of the castle have been restored to reflect its original design, offering visitors a quick 48 into Japan’s feudal past. One of the most striking features of Kanazawa Castle is its white lead-coated tile roofs, which give the structure a unique, elegant appearance. Inside the castle grounds, visitors can explore beautiful gardens, wooden bridges, and stone walls, which showcase traditional Japanese 49 . Located near Kenrokuen Garden, one of Japan’s most famous gardens, Kanazawa Castle is a popular 50 attraction. It offers a peaceful atmosphere and a chance to experience Japan’s samurai history. Whether in spring when cherry blossoms bloom or in winter covered with snow, the castle remains a breathtaking sight.",
+   "psg": "Kanazawa Castle is an important historical landmark in Kanazawa, Japan. It was originally built in 1580 by the powerful Maeda clan, who ruled the Kaga Domain during the Edo period. Over the centuries, it （46） by fires and natural disasters, leading to several reconstructions. The box-shaped Ishikawa-mon Gate is one of the few original structures that have （47） from the past. Today, parts of the castle have been restored to reflect its original design, offering visitors a quick （48） into Japan’s feudal past. One of the most striking features of Kanazawa Castle is its white lead-coated tile roofs, which give the structure a unique, elegant appearance. Inside the castle grounds, visitors can explore beautiful gardens, wooden bridges, and stone walls, which showcase traditional Japanese （49） . Located near Kenrokuen Garden, one of Japan’s most famous gardens, Kanazawa Castle is a popular （50） attraction. It offers a peaceful atmosphere and a chance to experience Japan’s samurai history. Whether in spring when cherry blossoms bloom or in winter covered with snow, the castle remains a breathtaking sight.",
    "a": 2
   }
  ]

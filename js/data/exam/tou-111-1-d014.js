@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Sát hai bên đường ray xe lửa ở Thập Phần là một dãy cửa hiệu lồng đèn, đồ lưu niệm san sát khá thúvị, nhưng cũng khiến du khách hơi bị “thót tim”(★). Tuy vậy chủ các cửa hàng luôn nhắc nhở dukhách mỗi khi tàu đến, có cả chuông và đèn báo hiệu nữa nên cũng không quá nguy hiểm.",
+   "q": "Sát hai bên đường ray xe lửa ở Thập Phần là một dãy cửa hiệu lồng đèn, đồ lưu niệm san sát khá thúvị, nhưng cũng khiến du khách hơi bị 【“thót tim”】(★). Tuy vậy chủ các cửa hàng luôn nhắc nhở dukhách mỗi khi tàu đến, có cả chuông và đèn báo hiệu nữa nên cũng không quá nguy hiểm.",
    "o": [
     "(★) Có ý muốn nói là: “trái tim tan vỡ”.",
     "(★) Có ý muốn nói là: “không thở được”.",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Dịch bệnh không chỉ làm cho ngành du lịch lữ hành và hàng không điêu đứng, làm gián đoạn chuỗi cung ứng; nhưng có một điều quan trọng hơn nữa là, nó đang làm thay đổi hành vi cũng như cơ cấu nhu cầu và định hình một nền kinh tế hậu COVID-19 rất khác so với trước đây.",
+   "q": "Dịch bệnh không chỉ làm cho ngành du lịch lữ hành và hàng không 【điêu đứng】, làm gián đoạn chuỗi cung ứng; nhưng có một điều quan trọng hơn nữa là, nó đang làm thay đổi hành vi cũng như cơ cấu nhu cầu và định hình một nền kinh tế hậu COVID-19 rất khác so với trước đây.",
    "o": [
     "Trong câu này “điêu đứng” có thể thay thế bằng từ đồng nghĩa: lao đao.",
     "Trong câu này “điêu đứng” có thể thay thế bằng từ đồng nghĩa: té ngã.",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Chỉ 3 ngày sau khi Tổ chức Y tế Thế giới (WHO) xác định biến thể mới được đặt tên là Omicron làbiến thể đáng quan ngại (★), các nước trên thế giới đều nâng cao cảnh giác hơn trước diễn biến mớicủa dịch bệnh.",
+   "q": "Chỉ 3 ngày sau khi Tổ chức Y tế Thế giới (WHO) xác định biến thể mới được đặt tên là Omicron làbiến thể đáng 【quan ngại】 (★), các nước trên thế giới đều nâng cao cảnh giác hơn trước diễn biến mớicủa dịch bệnh.",
    "o": [
     "(★) Có nghĩa là: quan tâm và ngại ngùng.",
     "(★) Có nghĩa là: quan sát và lo sợ.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Làn sóng COVID-19 lần thứ ba và thứ tư trong năm 2021 đã khiến ngành du lịch trên khắp thế giới tiếptục chịu ảnh hưởng nặng nề, nhiều doanh nghiệp phá sản, số còn lại thì hoạt động cầm chừng (★).",
+   "q": "Làn sóng COVID-19 lần thứ ba và thứ tư trong năm 2021 đã khiến ngành du lịch trên khắp thế giới tiếptục chịu ảnh hưởng nặng nề, nhiều doanh nghiệp phá sản, số còn lại thì hoạt động 【cầm chừng】 (★).",
    "o": [
     "(★) Đồng nghĩa với: mục đích để chờ đợi.",
     "(★) Đồng nghĩa với: cầm không chặt.",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Sắp tới ngành Du lịch Việt Nam sẽ đặc biệt trú trọng (1) đẩy mạnh chuyển đổi số du lịch, phát chiển(2) hệ sinh thái du lịch thông minh, tăng sự tiện ích cho khách du lịch, tăng cường việc phát triển vàquản bá (3) du lịch trên các phương tiện truyền thông (4) mới trên các nền tảng công nghệ số.",
+   "q": "Sắp tới ngành Du lịch Việt Nam sẽ đặc biệt 【trú trọng】 (1) đẩy mạnh chuyển đổi số du lịch, 【phát chiển】(2) hệ sinh thái du lịch thông minh, tăng sự tiện ích cho khách du lịch, tăng cường việc phát triển và【quản bá】 (3) du lịch trên các phương tiện 【truyền thông】 (4) mới trên các nền tảng công nghệ số.",
    "o": [
     "(1) và (3) đều đúng.",
     "(2) và (4) đều đúng.",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Nhưng với những ai đam mê uống trà, tuy có những sự khó khăn như vậy nhưng trà Cao Sơn chínhcống sẽ không khiến bất cứ ai phải thất vọng. Từ chính cống ở đây có nghĩa là:",
+   "q": "Nhưng với những ai đam mê uống trà, tuy có những sự khó khăn như vậy nhưng trà Cao Sơn 【chínhcống】 sẽ không khiến bất cứ ai phải thất vọng. Từ 【chính cống】 ở đây có nghĩa là:",
    "o": [
     "đích thực và đúng nguồn gốc",
     "chính tông và khác biệt",

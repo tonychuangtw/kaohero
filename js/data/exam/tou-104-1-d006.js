@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "La qualité de son travail laisse à désirer.",
+   "q": "La qualité de son travail 【laisse à désirer】.",
    "o": [
     "est excellente",
     "est incroyable",

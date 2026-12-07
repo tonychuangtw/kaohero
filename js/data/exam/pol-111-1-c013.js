@@ -588,7 +588,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 空格所在句為 it would be a sound ＿＿ never to use sea water unless absolutely forced to do so，需要一個可被 sound（健全的、可靠的）修飾、且能承載「原則」意涵的名詞。axiom 指公理、不證自明的準則，a sound axiom 即「一條可靠的準則」。\n❌ (A) echo 是回聲，無法構成行動準則。\n❌ (C) detection 是偵測，與 never to use sea water 的規範語意不合。\n❌ (D) navigation 雖與船舶有關，但指航行導航，不能表達「原則」。\n📚 出處：字彙：axiom（公理、準則）；a sound axiom。",
-   "psg": "Except in very rare cases, for instance whilst the ship is en voyage, it would be, in case of fire, a sound 41 never to use sea water unless absolutely forced to do so. There are many circumstances in which sea water has a secondary effect. In the 42 spaces, for example, there would be an irreversible damage done to the steelwork and copper fitments. Sea water is very slow drying and leaves a residue which has a 43 action. Since metal is microscopically porous, it will be understood that mere wiping down will not completely remove the effect. In addition, acids have a definite 44 to any form of water. The accepted rule is: never add water to acid. The action of water in contact with the acid is to 45 heat. If sea water is used, there will be a production of even more choking fume."
+   "psg": "Except in very rare cases, for instance whilst the ship is en voyage, it would be, in case of fire, a sound （41） never to use sea water unless absolutely forced to do so. There are many circumstances in which sea water has a secondary effect. In the （42） spaces, for example, there would be an irreversible damage done to the steelwork and copper fitments. Sea water is very slow drying and leaves a residue which has a （43） action. Since metal is microscopically porous, it will be understood that mere wiping down will not completely remove the effect. In addition, acids have a definite （44） to any form of water. The accepted rule is: never add water to acid. The action of water in contact with the acid is to （45） heat. If sea water is used, there will be a production of even more choking fume."
   },
   {
    "n": 42,
@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 空格後說明此處會對 steelwork and copper fitments（鋼構件與銅製配件）造成不可逆的損害，船上大量使用鋼構與銅製管件、配件的正是機艙，故 machinery spaces（機艙）最合。\n❌ (A) cargo spaces 是貨艙，受損的會是貨物而非銅製配件。\n❌ (B) cooling 無法與 spaces 構成船舶艙區的固定名稱。\n❌ (D) passenger spaces 是客艙，主要為裝潢與座臥設施。\n📚 出處：船舶英文：machinery space（機艙）。",
-   "psg": "Except in very rare cases, for instance whilst the ship is en voyage, it would be, in case of fire, a sound 41 never to use sea water unless absolutely forced to do so. There are many circumstances in which sea water has a secondary effect. In the 42 spaces, for example, there would be an irreversible damage done to the steelwork and copper fitments. Sea water is very slow drying and leaves a residue which has a 43 action. Since metal is microscopically porous, it will be understood that mere wiping down will not completely remove the effect. In addition, acids have a definite 44 to any form of water. The accepted rule is: never add water to acid. The action of water in contact with the acid is to 45 heat. If sea water is used, there will be a production of even more choking fume."
+   "psg": "Except in very rare cases, for instance whilst the ship is en voyage, it would be, in case of fire, a sound （41） never to use sea water unless absolutely forced to do so. There are many circumstances in which sea water has a secondary effect. In the （42） spaces, for example, there would be an irreversible damage done to the steelwork and copper fitments. Sea water is very slow drying and leaves a residue which has a （43） action. Since metal is microscopically porous, it will be understood that mere wiping down will not completely remove the effect. In addition, acids have a definite （44） to any form of water. The accepted rule is: never add water to acid. The action of water in contact with the acid is to （45） heat. If sea water is used, there will be a production of even more choking fume."
   },
   {
    "n": 43,
@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 前句說海水乾得很慢並留下殘留物，後句說金屬有微孔、僅擦拭無法完全去除其影響，可知此殘留物（鹽分）會持續侵蝕金屬，故為 corrosive action（腐蝕作用）。\n❌ (A) conducive 指有助益的，與造成損害的語境相反。\n❌ (C) inflammable 指易燃，海水殘留的鹽分並不助燃。\n❌ (D) seductive 指誘人的，用於人或事物的吸引力。\n📚 出處：字彙：corrosive（腐蝕性的）。",
-   "psg": "Except in very rare cases, for instance whilst the ship is en voyage, it would be, in case of fire, a sound 41 never to use sea water unless absolutely forced to do so. There are many circumstances in which sea water has a secondary effect. In the 42 spaces, for example, there would be an irreversible damage done to the steelwork and copper fitments. Sea water is very slow drying and leaves a residue which has a 43 action. Since metal is microscopically porous, it will be understood that mere wiping down will not completely remove the effect. In addition, acids have a definite 44 to any form of water. The accepted rule is: never add water to acid. The action of water in contact with the acid is to 45 heat. If sea water is used, there will be a production of even more choking fume."
+   "psg": "Except in very rare cases, for instance whilst the ship is en voyage, it would be, in case of fire, a sound （41） never to use sea water unless absolutely forced to do so. There are many circumstances in which sea water has a secondary effect. In the （42） spaces, for example, there would be an irreversible damage done to the steelwork and copper fitments. Sea water is very slow drying and leaves a residue which has a （43） action. Since metal is microscopically porous, it will be understood that mere wiping down will not completely remove the effect. In addition, acids have a definite （44） to any form of water. The accepted rule is: never add water to acid. The action of water in contact with the acid is to （45） heat. If sea water is used, there will be a production of even more choking fume."
   },
   {
    "n": 44,
@@ -633,7 +633,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 空格後緊接 The accepted rule is: never add water to acid，可知酸「遇水會產生明確的反應」而放熱噴濺，才需要這條禁令，故 have a definite reaction to water 最合。\n❌ (A) insulation 指絕緣，與化學反應無關。\n❌ (C) resistance 指抵抗力，若酸能抵抗水就不必有此禁令，與後文矛盾。\n❌ (D) subjection 指征服、隸屬，語意不通。\n📚 出處：字彙：have a reaction to（對⋯產生反應）；酸稀釋安全守則。",
-   "psg": "Except in very rare cases, for instance whilst the ship is en voyage, it would be, in case of fire, a sound 41 never to use sea water unless absolutely forced to do so. There are many circumstances in which sea water has a secondary effect. In the 42 spaces, for example, there would be an irreversible damage done to the steelwork and copper fitments. Sea water is very slow drying and leaves a residue which has a 43 action. Since metal is microscopically porous, it will be understood that mere wiping down will not completely remove the effect. In addition, acids have a definite 44 to any form of water. The accepted rule is: never add water to acid. The action of water in contact with the acid is to 45 heat. If sea water is used, there will be a production of even more choking fume."
+   "psg": "Except in very rare cases, for instance whilst the ship is en voyage, it would be, in case of fire, a sound （41） never to use sea water unless absolutely forced to do so. There are many circumstances in which sea water has a secondary effect. In the （42） spaces, for example, there would be an irreversible damage done to the steelwork and copper fitments. Sea water is very slow drying and leaves a residue which has a （43） action. Since metal is microscopically porous, it will be understood that mere wiping down will not completely remove the effect. In addition, acids have a definite （44） to any form of water. The accepted rule is: never add water to acid. The action of water in contact with the acid is to （45） heat. If sea water is used, there will be a production of even more choking fume."
   },
   {
    "n": 45,
@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 稀釋濃酸屬強烈放熱反應，故 the action of water in contact with the acid is to generate heat（產生熱），也正好呼應後句「若用海水還會產生更多嗆人煙霧」。\n❌ (A) renounce 指放棄、聲明斷絕關係，不能與 heat 搭配。\n❌ (B) confuse 指使困惑，用於人。\n❌ (C) deter 指嚇阻、抑制，若是抑制熱就不會產生更多濃煙，與後文矛盾。\n📚 出處：字彙：generate heat（產生熱）；酸遇水放熱。",
-   "psg": "Except in very rare cases, for instance whilst the ship is en voyage, it would be, in case of fire, a sound 41 never to use sea water unless absolutely forced to do so. There are many circumstances in which sea water has a secondary effect. In the 42 spaces, for example, there would be an irreversible damage done to the steelwork and copper fitments. Sea water is very slow drying and leaves a residue which has a 43 action. Since metal is microscopically porous, it will be understood that mere wiping down will not completely remove the effect. In addition, acids have a definite 44 to any form of water. The accepted rule is: never add water to acid. The action of water in contact with the acid is to 45 heat. If sea water is used, there will be a production of even more choking fume."
+   "psg": "Except in very rare cases, for instance whilst the ship is en voyage, it would be, in case of fire, a sound （41） never to use sea water unless absolutely forced to do so. There are many circumstances in which sea water has a secondary effect. In the （42） spaces, for example, there would be an irreversible damage done to the steelwork and copper fitments. Sea water is very slow drying and leaves a residue which has a （43） action. Since metal is microscopically porous, it will be understood that mere wiping down will not completely remove the effect. In addition, acids have a definite （44） to any form of water. The accepted rule is: never add water to acid. The action of water in contact with the acid is to （45） heat. If sea water is used, there will be a production of even more choking fume."
   },
   {
    "n": 46,
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    ],
    "a": 0,
    "exp": "✅ (A) civil liability 是固定法律用語，意為「民事責任」。句意為火災造成的損失或傷害在特定情形下會產生民事賠償責任，與後文 claims against occupiers or owners（對使用人或所有人求償）一致。\n❌ (B) disclosure 指資訊揭露。\n❌ (C) takeover 指企業收購。\n❌ (D) enclosure 指圍蔽空間，雖是消防用語但與 civil 搭配不成義。\n📚 出處：法律英文：civil liability（民事責任）。",
-   "psg": "Civil 46 for loss or injury as a result of fire can arise in certain circumstances. The increasing awareness of the potential for 47 is likely to ensure that claims against occupiers or owners of property involved in fire will continue to arise. In a particularly important case, a firefighter successfully sued a householder for his injuries, 48 while fighting a fire. The fire started due to the 49 of the householder while undertaking work in the premises. Likewise, if a fire starts or spreads due to the presence of dangerous 50 , rather than by accident, prosecution will ensue."
+   "psg": "Civil （46） for loss or injury as a result of fire can arise in certain circumstances. The increasing awareness of the potential for （47） is likely to ensure that claims against occupiers or owners of property involved in fire will continue to arise. In a particularly important case, a firefighter successfully sued a householder for his injuries, （48） while fighting a fire. The fire started due to the （49） of the householder while undertaking work in the premises. Likewise, if a fire starts or spreads due to the presence of dangerous （50） , rather than by accident, prosecution will ensue."
   },
   {
    "n": 47,
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 空格後說「因此對使用人或所有人的求償將持續出現」，可知前面講的是人們對「訴訟」可能性的認知日益提高，故選 litigation（訴訟）。\n❌ (A) combustion 是燃燒，屬火災現象本身而非求償的原因。\n❌ (B) ignition 是起火、點燃，同屬現象描述。\n❌ (D) procrastination 是拖延，與求償增加無因果關係。\n📚 出處：法律英文：litigation（訴訟）。",
-   "psg": "Civil 46 for loss or injury as a result of fire can arise in certain circumstances. The increasing awareness of the potential for 47 is likely to ensure that claims against occupiers or owners of property involved in fire will continue to arise. In a particularly important case, a firefighter successfully sued a householder for his injuries, 48 while fighting a fire. The fire started due to the 49 of the householder while undertaking work in the premises. Likewise, if a fire starts or spreads due to the presence of dangerous 50 , rather than by accident, prosecution will ensue."
+   "psg": "Civil （46） for loss or injury as a result of fire can arise in certain circumstances. The increasing awareness of the potential for （47） is likely to ensure that claims against occupiers or owners of property involved in fire will continue to arise. In a particularly important case, a firefighter successfully sued a householder for his injuries, （48） while fighting a fire. The fire started due to the （49） of the householder while undertaking work in the premises. Likewise, if a fire starts or spreads due to the presence of dangerous （50） , rather than by accident, prosecution will ensue."
   },
   {
    "n": 48,
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    ],
    "a": 2,
    "exp": "✅ (C) incur 指「招致、蒙受（損失、傷害、費用）」，injuries incurred while fighting a fire 即「救火時所受的傷」，符合消防員向屋主求償的情境。\n❌ (A) found 指找到，injuries found 語意為傷勢被發現，與求償脈絡不合。\n❌ (B) healed 指痊癒，若傷已癒合則求償理由不存在，與上下文矛盾。\n❌ (D) revealed 指揭露，用於秘密或事實。\n📚 出處：字彙與搭配：incur injuries/losses（蒙受傷害、損失）。",
-   "psg": "Civil 46 for loss or injury as a result of fire can arise in certain circumstances. The increasing awareness of the potential for 47 is likely to ensure that claims against occupiers or owners of property involved in fire will continue to arise. In a particularly important case, a firefighter successfully sued a householder for his injuries, 48 while fighting a fire. The fire started due to the 49 of the householder while undertaking work in the premises. Likewise, if a fire starts or spreads due to the presence of dangerous 50 , rather than by accident, prosecution will ensue."
+   "psg": "Civil （46） for loss or injury as a result of fire can arise in certain circumstances. The increasing awareness of the potential for （47） is likely to ensure that claims against occupiers or owners of property involved in fire will continue to arise. In a particularly important case, a firefighter successfully sued a householder for his injuries, （48） while fighting a fire. The fire started due to the （49） of the householder while undertaking work in the premises. Likewise, if a fire starts or spreads due to the presence of dangerous （50） , rather than by accident, prosecution will ensue."
   },
   {
    "n": 49,
@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 屋主要對消防員的傷害負賠償責任，前提是火災可歸責於他；negligence（過失）正是侵權責任的核心要件，due to the negligence of the householder 即「因屋主的過失而起火」。\n❌ (A) insight 指洞察力，無法導出責任。\n❌ (B) perfection 指完美，語意相反。\n❌ (C) suggestion 指建議，與起火原因無關。\n📚 出處：法律英文：negligence（過失）。",
-   "psg": "Civil 46 for loss or injury as a result of fire can arise in certain circumstances. The increasing awareness of the potential for 47 is likely to ensure that claims against occupiers or owners of property involved in fire will continue to arise. In a particularly important case, a firefighter successfully sued a householder for his injuries, 48 while fighting a fire. The fire started due to the 49 of the householder while undertaking work in the premises. Likewise, if a fire starts or spreads due to the presence of dangerous 50 , rather than by accident, prosecution will ensue."
+   "psg": "Civil （46） for loss or injury as a result of fire can arise in certain circumstances. The increasing awareness of the potential for （47） is likely to ensure that claims against occupiers or owners of property involved in fire will continue to arise. In a particularly important case, a firefighter successfully sued a householder for his injuries, （48） while fighting a fire. The fire started due to the （49） of the householder while undertaking work in the premises. Likewise, if a fire starts or spreads due to the presence of dangerous （50） , rather than by accident, prosecution will ensue."
   },
   {
    "n": 50,
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c013'] = {
    ],
    "a": 1,
    "exp": "✅ (B) dangerous substances 是固定用語，指危險物品（易燃、易爆、有毒物質）。句意為火災若是因存放危險物品而起或擴大，而非單純意外，將面臨刑事追訴。\n❌ (A) effects 指影響或（複數）個人物品，與 dangerous 搭配無法表達危險物質。\n❌ (C) thoughts 指想法，語意不通。\n❌ (D) guards 指警衛，人員不會被描述為 the presence of dangerous guards 而導致火災。\n📚 出處：法律與消防英文：dangerous substances（危險物品）。",
-   "psg": "Civil 46 for loss or injury as a result of fire can arise in certain circumstances. The increasing awareness of the potential for 47 is likely to ensure that claims against occupiers or owners of property involved in fire will continue to arise. In a particularly important case, a firefighter successfully sued a householder for his injuries, 48 while fighting a fire. The fire started due to the 49 of the householder while undertaking work in the premises. Likewise, if a fire starts or spreads due to the presence of dangerous 50 , rather than by accident, prosecution will ensue."
+   "psg": "Civil （46） for loss or injury as a result of fire can arise in certain circumstances. The increasing awareness of the potential for （47） is likely to ensure that claims against occupiers or owners of property involved in fire will continue to arise. In a particularly important case, a firefighter successfully sued a householder for his injuries, （48） while fighting a fire. The fire started due to the （49） of the householder while undertaking work in the premises. Likewise, if a fire starts or spreads due to the presence of dangerous （50） , rather than by accident, prosecution will ensue."
   }
  ]
 };

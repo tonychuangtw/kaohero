@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Reka bentuk baju musim sejuk itu sangat laris di pasaran.（同義詞）",
+   "q": "Reka bentuk baju musim sejuk itu sangat 【laris】 di pasaran.（同義詞）",
    "o": [
     "laku",
     "rugi",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Bella menempah tiket kapal terbang untuk pulang ke tanah airnya.（同義詞）",
+   "q": "Bella 【menempah】 tiket kapal terbang untuk pulang ke tanah airnya.（同義詞）",
    "o": [
     "membeli",
     "memohon",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Perbelanjaan secara hemat akan menjamin masa depan kita.（同義詞）",
+   "q": "Perbelanjaan secara 【hemat】 akan menjamin masa depan kita.（同義詞）",
    "o": [
     "boros",
     "sedikit",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Tilam di dalam hotel itu sungguh empuk.（同義詞）",
+   "q": "Tilam di dalam hotel itu sungguh 【empuk】.（同義詞）",
    "o": [
     "kasar",
     "kenyal",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Bunga mawar yang dihadiahkan oleh teman lelaki kakak itu begitu harum baunya.（同義詞）",
+   "q": "Bunga mawar yang dihadiahkan oleh teman lelaki kakak itu begitu 【harum】 baunya.（同義詞）",
    "o": [
     "kacak",
     "wangi",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Amy ialah anak kandung kepada pasangan Encik Johan dan Puan Kasturi.（反義詞）",
+   "q": "Amy ialah 【anak kandung】 kepada pasangan Encik Johan dan Puan Kasturi.（反義詞）",
    "o": [
     "anak bongsu",
     "anak sulung",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Pemandangan di atas Bukit Alishan amat menarik terutama pada waktu terbit matahari.（反義詞）",
+   "q": "Pemandangan di atas Bukit Alishan amat menarik terutama pada waktu 【terbit】 matahari.（反義詞）",
    "o": [
     "tiba",
     "terbenam",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Orang tua itu selalu mengutip ting kosong atau botol kosong untuk dijual.（反義詞）",
+   "q": "Orang tua itu selalu 【mengutip】 ting kosong atau botol kosong untuk dijual.（反義詞）",
    "o": [
     "membuang",
     "memungut",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Suasana di Pantai Kending sungguh panas.（反義詞）",
+   "q": "Suasana di Pantai Kending sungguh 【panas】.（反義詞）",
    "o": [
     "lembap",
     "hangat",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Kasut yang baru dibeli oleh Samsudin itu agak longgar dan tidak selesa apabila dipakai.（反義詞）",
+   "q": "Kasut yang baru dibeli oleh Samsudin itu agak 【longgar】 dan tidak selesa apabila dipakai.（反義詞）",
    "o": [
     "kecil",
     "ketat",

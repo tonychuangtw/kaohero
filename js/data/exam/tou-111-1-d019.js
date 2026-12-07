@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "“Ben Anadolu’nun bir küçük kasabasında doğdum. Kardeşlerimle hep tarlalarda, bağlarda koşuşup oyun oynuyorduk. Çocukluk günlerimiz su gibi akıyordu.” Yukarıdaki “su gibi akmak” deyiminin anlamı ne olabilir?",
+   "q": "“Ben Anadolu’nun bir küçük kasabasında doğdum. Kardeşlerimle hep tarlalarda, bağlarda koşuşup oyun oynuyorduk. Çocukluk günlerimiz 【su gibi ak】ıyordu.” Yukarıdaki “su gibi akmak” deyiminin anlamı ne olabilir?",
    "o": [
     "Her gün boş gezmek.",
     "Sürekli yağmur yağmaktan sel oluşmak.",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Hangisinde gereklilik anlamı yoktur?",
+   "q": "Hangisinde gereklilik anlamı 【yoktur】?",
    "o": [
     "Derste bağırarak konuşmamalıyız.",
     "Terliyken soğuk su içmemeliyiz.",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "“ ＿＿＿ Samsun’a gideceğim.” Boşluğa hangisi gelemez?",
+   "q": "“ ＿＿＿ Samsun’a gideceğim.” Boşluğa hangisi 【gelemez】?",
    "o": [
     "Yarın",
     "Öğleden sonra",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "A: Neyle gideceksiniz? B: ＿＿＿ .Diyalog hangisiyle tamamlanamaz?",
+   "q": "A: Neyle gideceksiniz? B: ＿＿＿ .Diyalog hangisiyle 【tamamlanamaz】?",
    "o": [
     "Dayımla gideceğim",
     "Taksiyle gideceğim",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Aşağıdaki ifadelerden hangisi doğum gününde söylenmez?",
+   "q": "Aşağıdaki ifadelerden hangisi doğum gününde 【söylenmez】?",
    "o": [
     "Nice yıllara...",
     "Doğum günün kutlu olsun!",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "A: Çorbalardan ne alırsınız? B: ＿＿＿ . Diyalog hangisiyle tamamlanamaz?",
+   "q": "A: Çorbalardan ne alırsınız? B: ＿＿＿ . Diyalog hangisiyle 【tamamlanamaz】?",
    "o": [
     "Köfte",
     "Tarhana",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Hangi cümlede “ile” yerine “ve” yazılamaz?",
+   "q": "Hangi cümlede “ile” yerine “ve” 【yazılamaz】?",
    "o": [
     "Marketten ekmek ile süt aldım.",
     "Ahmet ile Mahmut okula gitti.",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "“Akıllı kredi kartı toplu ulaşım araçlarında bilet yerine geçer.” Bu cümlede altı çizili kelimenin yerine aşağıdakilerden hangisi getirilebilir?",
+   "q": "“Akıllı kredi kartı toplu 【ulaşım】 araçlarında bilet yerine geçer.” Bu cümlede altı çizili kelimenin yerine aşağıdakilerden hangisi getirilebilir?",
    "o": [
     "iletişim",
     "haberleşme",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "“Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını müjdeledi.” cümlesindeki müjdelemek sözcüğü ne anlama gelir?",
+   "q": "“Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını 【müjdele】di.” cümlesindeki müjdelemek sözcüğü ne anlama gelir?",
    "o": [
     "Sevindirici bir haber vermek",
     "İma etmek",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Metne göre aşağıdaki bilgilerden hangisi doğru değildir?",
+   "q": "Metne göre aşağıdaki bilgilerden hangisi doğru 【değildir】?",
    "o": [
     "Yediklerimize dikkat etmeliyiz.",
     "Hastalık gelmeden önce alınacak önlemler, hastalıktan sonra yapılan tedaviden daha iyi değildir.",
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "“Metne göre hangisi kanserden ölümlerin artış nedeni olamaz. ”",
+   "q": "“Metne göre hangisi kanserden ölümlerin artış nedeni 【olamaz】. ”",
    "o": [
     "Düzensiz beslenme.",
     "Sağlıksız beslenme.",

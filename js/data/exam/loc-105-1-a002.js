@@ -521,7 +521,7 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「in exchange is granted a competition-free run」為被動語態，需用過去分詞 granted（被授予）。\n❌ (A) granting 為主動，與 is 搭配語意不合。\n❌ (B) proven 意為「被證實」，語意不通。\n❌ (D) proving 同樣語意不合。\n📚 出處：被動語態與 grant 的用法。",
-   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is 36 a competition-free run at the market, lasting up to 20 years. This gives pioneers time to 37 the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a 38 return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by 39 competition. 40 have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
+   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is （36） a competition-free run at the market, lasting up to 20 years. This gives pioneers time to （37） the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a （38） return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by （39） competition. （40） have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
   },
   {
    "n": 37,
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) recoup the costs 指「收回（研發）成本」，最合文意。\n❌ (A) reform 為改革，不與 costs 搭配。\n❌ (B) render 為提供、致使，語意不合。\n❌ (D) release 為釋出，與收回成本相反。\n📚 出處：動詞搭配 recoup the costs。",
-   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is 36 a competition-free run at the market, lasting up to 20 years. This gives pioneers time to 37 the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a 38 return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by 39 competition. 40 have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
+   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is （36） a competition-free run at the market, lasting up to 20 years. This gives pioneers time to （37） the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a （38） return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by （39） competition. （40） have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
   },
   {
    "n": 38,
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) a decent return 指「可觀的報酬」，才使藥廠有持續創新的誘因。\n❌ (A) recent 為時間上的「近期」，修飾 return 不合邏輯。\n❌ (B) slim 為微薄，與「有誘因創新」矛盾。\n❌ (D) trivial 為微不足道，同樣矛盾。\n📚 出處：形容詞語意辨析。",
-   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is 36 a competition-free run at the market, lasting up to 20 years. This gives pioneers time to 37 the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a 38 return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by 39 competition. 40 have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
+   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is （36） a competition-free run at the market, lasting up to 20 years. This gives pioneers time to （37） the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a （38） return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by （39） competition. （40） have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
   },
   {
    "n": 39,
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
    ],
    "a": 0,
    "exp": "✅ (A) cut-throat competition 為固定搭配，指專利到期後的「割喉式競爭」。\n❌ (B) cutaway 指剖面圖或剪接。\n❌ (C) cut-out 指切割圖樣或斷路器。\n❌ (D) cutback 指削減。\n📚 出處：固定搭配 cut-throat competition。",
-   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is 36 a competition-free run at the market, lasting up to 20 years. This gives pioneers time to 37 the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a 38 return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by 39 competition. 40 have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
+   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is （36） a competition-free run at the market, lasting up to 20 years. This gives pioneers time to （37） the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a （38） return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by （39） competition. （40） have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
   },
   {
    "n": 40,
@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) Incumbents 指原已在位的既有廠商，正是面臨學名藥競爭而須防禦的一方。\n❌ (A) Incomings 非指企業。\n❌ (B) Outgoings 指支出。\n❌ (D) Departments 指部門，與文意不合。\n📚 出處：incumbent 的名詞用法。",
-   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is 36 a competition-free run at the market, lasting up to 20 years. This gives pioneers time to 37 the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a 38 return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by 39 competition. 40 have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
+   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is （36） a competition-free run at the market, lasting up to 20 years. This gives pioneers time to （37） the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a （38） return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by （39） competition. （40） have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
   },
   {
    "n": 41,
@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 與奧地利的 20% 相比，0.6% 是「相對地」低，用 comparatively。\n❌ (A) completely 修飾 low 語意過絕對。\n❌ (B) continually 表持續，與比較語境不合。\n❌ (D) conveniently 語意不通。\n📚 出處：副詞語意辨析。",
-   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is 41 low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is 42 organic cultivation. Food safety issues are 43 Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in 44 . Besides, supermarkets are 45 organic produce. The future seems promising."
+   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is （41） low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is （42） organic cultivation. Food safety issues are （43） Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in （44） . Besides, supermarkets are （45） organic produce. The future seems promising."
   },
   {
    "n": 42,
@@ -611,7 +611,7 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
    ],
    "a": 0,
    "exp": "✅ (A) be devoted to 指（土地）「投入於」有機耕作。\n❌ (B) adopt 的主詞應為人或機構，且此處為被動搭配不合。\n❌ (C) akin to 意為「類似於」。\n❌ (D) according to 意為「根據」。\n📚 出處：片語 be devoted to。",
-   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is 41 low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is 42 organic cultivation. Food safety issues are 43 Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in 44 . Besides, supermarkets are 45 organic produce. The future seems promising."
+   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is （41） low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is （42） organic cultivation. Food safety issues are （43） Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in （44） . Besides, supermarkets are （45） organic produce. The future seems promising."
   },
   {
    "n": 43,
@@ -626,7 +626,7 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 食安問題「加速」了臺灣邁向無化學農業的進程，用 accelerating。\n❌ (A) acting 語意不完整。\n❌ (B) attracting 為吸引，與 march 不搭配。\n❌ (C) amending 為修正，語意不合。\n📚 出處：動詞語意辨析。",
-   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is 41 low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is 42 organic cultivation. Food safety issues are 43 Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in 44 . Besides, supermarkets are 45 organic produce. The future seems promising."
+   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is （41） low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is （42） organic cultivation. Food safety issues are （43） Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in （44） . Besides, supermarkets are （45） organic produce. The future seems promising."
   },
   {
    "n": 44,
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) gain in popularity 為固定用法，指農夫市集日漸受歡迎。\n❌ (A) parity 指同等、平價。\n❌ (C) personality 指個性。\n❌ (D) purity 指純度。\n📚 出處：片語 gain in popularity。",
-   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is 41 low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is 42 organic cultivation. Food safety issues are 43 Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in 44 . Besides, supermarkets are 45 organic produce. The future seems promising."
+   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is （41） low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is （42） organic cultivation. Food safety issues are （43） Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in （44） . Besides, supermarkets are （45） organic produce. The future seems promising."
   },
   {
    "n": 45,
@@ -656,7 +656,7 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) stock 作動詞指「進貨、陳列販售」，超市開始販售有機農產品。\n❌ (A) peeling 為削皮。\n❌ (B) paying 語意不完整。\n❌ (C) cleaning 為清洗。\n📚 出處：動詞 stock 的用法。",
-   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is 41 low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is 42 organic cultivation. Food safety issues are 43 Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in 44 . Besides, supermarkets are 45 organic produce. The future seems promising."
+   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is （41） low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is （42） organic cultivation. Food safety issues are （43） Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in （44） . Besides, supermarkets are （45） organic produce. The future seems promising."
   },
   {
    "n": 46,

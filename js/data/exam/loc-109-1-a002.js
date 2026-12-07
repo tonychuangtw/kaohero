@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a002'] = {
     "various afflictions"
    ],
    "a": 3,
-   "psg": "Between 1700 and 1750, the population of Bath tripled from three to nine thousand and was comprised of diverse types. Doctors settled in Bath to administer to the patients who came seeking relief from 42 such as gout, fever, palsy, rashes, and rheumatism. Professional gamblers stopped at Bath on their annual itinerary through London and the continental spas. The 43 for visitors were September/October and March/April, although the entertainments were continuous all year. The aristocracy came from London to take the waters and escape the bustle of the big city. Parsons, country squires, tradesmen, and their wives came to mingle with the nobility. Indeed the seasonal retreat of the middle class to Bath may mark the first time in English history when the concept of 44 for large numbers of working people became a reality.",
+   "psg": "Between 1700 and 1750, the population of Bath tripled from three to nine thousand and was comprised of diverse types. Doctors settled in Bath to administer to the patients who came seeking relief from （42） such as gout, fever, palsy, rashes, and rheumatism. Professional gamblers stopped at Bath on their annual itinerary through London and the continental spas. The （43） for visitors were September/October and March/April, although the entertainments were continuous all year. The aristocracy came from London to take the waters and escape the bustle of the big city. Parsons, country squires, tradesmen, and their wives came to mingle with the nobility. Indeed the seasonal retreat of the middle class to Bath may mark the first time in English history when the concept of （44） for large numbers of working people became a reality.",
    "exp": "✅ (D) 「afflictions」指病痛、疾苦。空格後以 such as 列舉痛風、發燒、麻痺、皮疹、風濕，都是病症，「various afflictions（各種病痛）」最能概括，也呼應前文醫生為病人治療。\n❌ (A) 「wounds」是外傷、傷口，痛風、發燒、風濕都不是傷口。\n❌ (B) 「fatal mistakes」意為致命錯誤，與列舉的病症無關，語意不通。\n❌ (C) 「hopeful cases」指有希望的病例，不能接 seeking relief from（尋求從…中解脫），也無法概括所列疾病。\n📚 出處：英文克漏字－上下文語意與詞彙辨析（such as 舉例對應上位詞）"
   },
   {
@@ -616,7 +616,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a002'] = {
     "peak seasons"
    ],
    "a": 3,
-   "psg": "Between 1700 and 1750, the population of Bath tripled from three to nine thousand and was comprised of diverse types. Doctors settled in Bath to administer to the patients who came seeking relief from 42 such as gout, fever, palsy, rashes, and rheumatism. Professional gamblers stopped at Bath on their annual itinerary through London and the continental spas. The 43 for visitors were September/October and March/April, although the entertainments were continuous all year. The aristocracy came from London to take the waters and escape the bustle of the big city. Parsons, country squires, tradesmen, and their wives came to mingle with the nobility. Indeed the seasonal retreat of the middle class to Bath may mark the first time in English history when the concept of 44 for large numbers of working people became a reality.",
+   "psg": "Between 1700 and 1750, the population of Bath tripled from three to nine thousand and was comprised of diverse types. Doctors settled in Bath to administer to the patients who came seeking relief from （42） such as gout, fever, palsy, rashes, and rheumatism. Professional gamblers stopped at Bath on their annual itinerary through London and the continental spas. The （43） for visitors were September/October and March/April, although the entertainments were continuous all year. The aristocracy came from London to take the waters and escape the bustle of the big city. Parsons, country squires, tradesmen, and their wives came to mingle with the nobility. Indeed the seasonal retreat of the middle class to Bath may mark the first time in English history when the concept of （44） for large numbers of working people became a reality.",
    "exp": "✅ (D) 「peak seasons」指「旺季」。空格後接 September/October 與 March/April 等月份，又以 although 轉折說明娛樂活動其實全年不斷，可知前面講的是遊客最多的季節。\n❌ (A) 「rush hours」指一天之中的交通尖峰時段，以小時計，不能用來指月份。\n❌ (B) 「career periods」指職涯階段，與遊客造訪時間無關。\n❌ (C) 「incubation periods」指疾病潛伏期或孵化期，雖然文中提到病人，但此處談的是遊客到訪的時節。\n📚 出處：英文克漏字—名詞片語辨義與上下文線索（peak season 旺季）"
   },
   {
@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a002'] = {
     "wedding celebration"
    ],
    "a": 1,
-   "psg": "Between 1700 and 1750, the population of Bath tripled from three to nine thousand and was comprised of diverse types. Doctors settled in Bath to administer to the patients who came seeking relief from 42 such as gout, fever, palsy, rashes, and rheumatism. Professional gamblers stopped at Bath on their annual itinerary through London and the continental spas. The 43 for visitors were September/October and March/April, although the entertainments were continuous all year. The aristocracy came from London to take the waters and escape the bustle of the big city. Parsons, country squires, tradesmen, and their wives came to mingle with the nobility. Indeed the seasonal retreat of the middle class to Bath may mark the first time in English history when the concept of 44 for large numbers of working people became a reality.",
+   "psg": "Between 1700 and 1750, the population of Bath tripled from three to nine thousand and was comprised of diverse types. Doctors settled in Bath to administer to the patients who came seeking relief from （42） such as gout, fever, palsy, rashes, and rheumatism. Professional gamblers stopped at Bath on their annual itinerary through London and the continental spas. The （43） for visitors were September/October and March/April, although the entertainments were continuous all year. The aristocracy came from London to take the waters and escape the bustle of the big city. Parsons, country squires, tradesmen, and their wives came to mingle with the nobility. Indeed the seasonal retreat of the middle class to Bath may mark the first time in English history when the concept of （44） for large numbers of working people became a reality.",
    "exp": "✅ (B) 前文說中產階級每年季節性前往巴斯度假，「for large numbers of working people」指大批勞動者首次有了「annual vacation（年度休假）」的概念，與 seasonal retreat 每年一次的意思吻合。\n❌ (A) 「summer vacation」暑假；但文中旺季是九、十月與三、四月，並非夏季。\n❌ (C) 「anniversary」週年紀念日，與工作者休假的概念無關。\n❌ (D) 「wedding celebration」婚禮慶祝，與到巴斯療養、社交的季節性出遊無關。\n📚 出處：英文克漏字－上下文語意與詞彙辨析（seasonal retreat 對應 annual vacation）"
   },
   {
@@ -647,7 +647,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 前文說地圖必須扭曲現實才能在平面上呈現立體世界，後文又說公園等符號並非依同一比例繪製，故此處指地圖是「按比例縮製的」模型（scale model）。\n❌ (A) portable 指可攜帶的，與比例的討論無關。\n❌ (B) predestined 指命中註定的，語意不合。\n❌ (C) satiric 指諷刺的，語意不合。\n📚 出處：搭配詞 scale model",
-   "psg": "It’s essential to lie with maps. A map must distort reality in order to portray a complex, three-dimensional world on a flat sheet of paper. In other words, a map is a 45 model, but the symbols it uses for parks and other places are not drawn to the same scale. A map cannot show everything, or it will hide critical information in a fog of 46 . The map, therefore, must offer a selective view of reality. There’s no escape from the cartographic 47 : to present a useful and truthful picture, an accurate map must tell white lies."
+   "psg": "It’s essential to lie with maps. A map must distort reality in order to portray a complex, three-dimensional world on a flat sheet of paper. In other words, a map is a （45） model, but the symbols it uses for parks and other places are not drawn to the same scale. A map cannot show everything, or it will hide critical information in a fog of （46） . The map, therefore, must offer a selective view of reality. There’s no escape from the cartographic （47） : to present a useful and truthful picture, an accurate map must tell white lies."
   },
   {
    "n": 46,
@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 地圖若什麼都畫，關鍵資訊就會被淹沒在「細節」的迷霧裡，a fog of detail 為慣用表達。\n❌ (A) article 指文章或物品，語意不合。\n❌ (C) ingredient 指材料成分，語意不合。\n❌ (D) item 指項目，不與 a fog of 搭配。\n📚 出處：名詞語意與慣用搭配",
-   "psg": "It’s essential to lie with maps. A map must distort reality in order to portray a complex, three-dimensional world on a flat sheet of paper. In other words, a map is a 45 model, but the symbols it uses for parks and other places are not drawn to the same scale. A map cannot show everything, or it will hide critical information in a fog of 46 . The map, therefore, must offer a selective view of reality. There’s no escape from the cartographic 47 : to present a useful and truthful picture, an accurate map must tell white lies."
+   "psg": "It’s essential to lie with maps. A map must distort reality in order to portray a complex, three-dimensional world on a flat sheet of paper. In other words, a map is a （45） model, but the symbols it uses for parks and other places are not drawn to the same scale. A map cannot show everything, or it will hide critical information in a fog of （46） . The map, therefore, must offer a selective view of reality. There’s no escape from the cartographic （47） : to present a useful and truthful picture, an accurate map must tell white lies."
   },
   {
    "n": 47,
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「要呈現有用而真實的圖像，準確的地圖反而必須說善意的謊言」，前後自相矛盾卻又成立，正是 paradox（弔詭）。\n❌ (A) crux 指關鍵、癥結，未點出矛盾性。\n❌ (B) enigma 指難解的謎，側重無法理解。\n❌ (C) mystery 指神祕、謎團，同樣不指矛盾。\n📚 出處：名詞 paradox 的語意",
-   "psg": "It’s essential to lie with maps. A map must distort reality in order to portray a complex, three-dimensional world on a flat sheet of paper. In other words, a map is a 45 model, but the symbols it uses for parks and other places are not drawn to the same scale. A map cannot show everything, or it will hide critical information in a fog of 46 . The map, therefore, must offer a selective view of reality. There’s no escape from the cartographic 47 : to present a useful and truthful picture, an accurate map must tell white lies."
+   "psg": "It’s essential to lie with maps. A map must distort reality in order to portray a complex, three-dimensional world on a flat sheet of paper. In other words, a map is a （45） model, but the symbols it uses for parks and other places are not drawn to the same scale. A map cannot show everything, or it will hide critical information in a fog of （46） . The map, therefore, must offer a selective view of reality. There’s no escape from the cartographic （47） : to present a useful and truthful picture, an accurate map must tell white lies."
   },
   {
    "n": 48,

@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Era un señor mayor, moreno, delgado y de aspecto vulgar.",
+   "q": "Era un señor mayor, moreno, delgado y de aspecto 【vulgar】.",
    "o": [
     "agraciado",
     "atractivo",

@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 「see if」表示「看看是否……」。作者先問窗外的街道寬不寬，再請讀者讀完其他例子，看看自己的答案是否相同。\n❌ (A) 「walk」指走路，無法表達核對答案。\n❌ (C) 「dive」指潛水，與閱讀後作比較的動作無關。\n❌ (D) 「seem」意為似乎，此處需要能引導讀者確認答案的動詞。\n📚 出處：英語克漏字－「see if」引導間接問句",
-   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then 39 if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is 40 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It 41 in 1727. 42 a car nor a bike can go down it. Two people can’t walk 43 at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
+   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then （39） if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is （40） 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It （41） in 1727. （42） a car nor a bike can go down it. Two people can’t walk （43） at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
   },
   {
    "n": 40,
@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 「It is called」意為「它的名稱是……」，後面接街名。街道是被命名的對象，因此用被動語態。\n❌ (A) 「painted」表示被漆上顏色，文中正在介紹街名。\n❌ (C) 「seen」表示被看見，後接街名無法表達命名關係。\n❌ (D) 「lied」是說謊的過去式或過去分詞，與街道名稱無關。\n📚 出處：英語被動語態－「be called＋名稱」",
-   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then 39 if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is 40 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It 41 in 1727. 42 a car nor a bike can go down it. Two people can’t walk 43 at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
+   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then （39） if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is （40） 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It （41） in 1727. （42） a car nor a bike can go down it. Two people can’t walk （43） at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
   },
   {
    "n": 41,
@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「in 1727」標出過去的年份，主詞是由人建造的街道，因此用過去式被動語態「was built」，意為「建於1727年」。\n❌ (A) 「came」意為來到，無法交代街道的建造年份。\n❌ (B) 「was ruined」意為遭到毀壞，文中沒有街道受毀的線索。\n❌ (D) 「flew」意為飛行，無法描述街道的歷史。\n📚 出處：英語過去式被動語態－「was／were＋過去分詞」",
-   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then 39 if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is 40 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It 41 in 1727. 42 a car nor a bike can go down it. Two people can’t walk 43 at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
+   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then （39） if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is （40） 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It （41） in 1727. （42） a car nor a bike can go down it. Two people can’t walk （43） at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
   },
   {
    "n": 42,
@@ -600,7 +600,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「neither A nor B」表示「A和B都不」。街道很窄，汽車和自行車都無法通過，正好呼應後面的「nor」。\n❌ (A) 「both」與「and」搭配，表示兩者皆是。\n❌ (B) 「not only」通常接「but also」，表示「不但……而且……」。\n❌ (C) 「either」與「or」搭配，表示兩者之中任一。\n📚 出處：英語相關連接詞－「neither…nor…」",
-   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then 39 if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is 40 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It 41 in 1727. 42 a car nor a bike can go down it. Two people can’t walk 43 at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
+   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then （39） if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is （40） 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It （41） in 1727. （42） a car nor a bike can go down it. Two people can’t walk （43） at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
   },
   {
    "n": 43,
@@ -615,7 +615,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「walk abreast」意為並肩行走。下句說有些人通過時還得側身，可見街道窄到容不下兩人並排。\n❌ (B) 「abroad」意為在國外或到國外，與並排所需的寬度無關。\n❌ (C) 「against」意為對抗或靠著，此處也缺少它所需的受詞。\n❌ (D) 「afterwards」意為後來，不能說明兩人的相對位置。\n📚 出處：英語方位副詞－「abreast」與並排行進",
-   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then 39 if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is 40 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It 41 in 1727. 42 a car nor a bike can go down it. Two people can’t walk 43 at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
+   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then （39） if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is （40） 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It （41） in 1727. （42） a car nor a bike can go down it. Two people can’t walk （43） at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
   },
   {
    "n": 44,

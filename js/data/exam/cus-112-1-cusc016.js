@@ -351,7 +351,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "stronger",
     "sharper"
    ],
-   "psg": "To survive, animals need to find food. Some predators have developed special vision in order to look for prey. Processing eyesight that can be four to five times 26 than ours, eagles can spot a rabbit from several miles away. Owls, 27 hunt at night, have huge eyes for capturing plenty of light and detecting tasty treats in the dark. Like owls, cats see well at night. Their pupils become large circles to let more 28 in. However, they can’t detect colors. Bees and butterflies, on the other hand, have a range of color vision that extends into ultraviolet – 29 that humans can’t see. For a long time, humans didn’t know how other animals see. Recent studies have shed light on a marvelous world of vision diversity. Understanding the way animals 30 the world can tell us a lot about their survival strategies.",
+   "psg": "To survive, animals need to find food. Some predators have developed special vision in order to look for prey. Processing eyesight that can be four to five times （26） than ours, eagles can spot a rabbit from several miles away. Owls, （27） hunt at night, have huge eyes for capturing plenty of light and detecting tasty treats in the dark. Like owls, cats see well at night. Their pupils become large circles to let more （28） in. However, they can’t detect colors. Bees and butterflies, on the other hand, have a range of color vision that extends into ultraviolet – （29） that humans can’t see. For a long time, humans didn’t know how other animals see. Recent studies have shed light on a marvelous world of vision diversity. Understanding the way animals （30） the world can tell us a lot about their survival strategies.",
    "a": 3
   },
   {
@@ -365,7 +365,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "those",
     "which"
    ],
-   "psg": "To survive, animals need to find food. Some predators have developed special vision in order to look for prey. Processing eyesight that can be four to five times 26 than ours, eagles can spot a rabbit from several miles away. Owls, 27 hunt at night, have huge eyes for capturing plenty of light and detecting tasty treats in the dark. Like owls, cats see well at night. Their pupils become large circles to let more 28 in. However, they can’t detect colors. Bees and butterflies, on the other hand, have a range of color vision that extends into ultraviolet – 29 that humans can’t see. For a long time, humans didn’t know how other animals see. Recent studies have shed light on a marvelous world of vision diversity. Understanding the way animals 30 the world can tell us a lot about their survival strategies.",
+   "psg": "To survive, animals need to find food. Some predators have developed special vision in order to look for prey. Processing eyesight that can be four to five times （26） than ours, eagles can spot a rabbit from several miles away. Owls, （27） hunt at night, have huge eyes for capturing plenty of light and detecting tasty treats in the dark. Like owls, cats see well at night. Their pupils become large circles to let more （28） in. However, they can’t detect colors. Bees and butterflies, on the other hand, have a range of color vision that extends into ultraviolet – （29） that humans can’t see. For a long time, humans didn’t know how other animals see. Recent studies have shed light on a marvelous world of vision diversity. Understanding the way animals （30） the world can tell us a lot about their survival strategies.",
    "a": 3
   },
   {
@@ -379,7 +379,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "fire",
     "light"
    ],
-   "psg": "To survive, animals need to find food. Some predators have developed special vision in order to look for prey. Processing eyesight that can be four to five times 26 than ours, eagles can spot a rabbit from several miles away. Owls, 27 hunt at night, have huge eyes for capturing plenty of light and detecting tasty treats in the dark. Like owls, cats see well at night. Their pupils become large circles to let more 28 in. However, they can’t detect colors. Bees and butterflies, on the other hand, have a range of color vision that extends into ultraviolet – 29 that humans can’t see. For a long time, humans didn’t know how other animals see. Recent studies have shed light on a marvelous world of vision diversity. Understanding the way animals 30 the world can tell us a lot about their survival strategies.",
+   "psg": "To survive, animals need to find food. Some predators have developed special vision in order to look for prey. Processing eyesight that can be four to five times （26） than ours, eagles can spot a rabbit from several miles away. Owls, （27） hunt at night, have huge eyes for capturing plenty of light and detecting tasty treats in the dark. Like owls, cats see well at night. Their pupils become large circles to let more （28） in. However, they can’t detect colors. Bees and butterflies, on the other hand, have a range of color vision that extends into ultraviolet – （29） that humans can’t see. For a long time, humans didn’t know how other animals see. Recent studies have shed light on a marvelous world of vision diversity. Understanding the way animals （30） the world can tell us a lot about their survival strategies.",
    "a": 3
   },
   {
@@ -393,7 +393,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "something",
     "everything"
    ],
-   "psg": "To survive, animals need to find food. Some predators have developed special vision in order to look for prey. Processing eyesight that can be four to five times 26 than ours, eagles can spot a rabbit from several miles away. Owls, 27 hunt at night, have huge eyes for capturing plenty of light and detecting tasty treats in the dark. Like owls, cats see well at night. Their pupils become large circles to let more 28 in. However, they can’t detect colors. Bees and butterflies, on the other hand, have a range of color vision that extends into ultraviolet – 29 that humans can’t see. For a long time, humans didn’t know how other animals see. Recent studies have shed light on a marvelous world of vision diversity. Understanding the way animals 30 the world can tell us a lot about their survival strategies.",
+   "psg": "To survive, animals need to find food. Some predators have developed special vision in order to look for prey. Processing eyesight that can be four to five times （26） than ours, eagles can spot a rabbit from several miles away. Owls, （27） hunt at night, have huge eyes for capturing plenty of light and detecting tasty treats in the dark. Like owls, cats see well at night. Their pupils become large circles to let more （28） in. However, they can’t detect colors. Bees and butterflies, on the other hand, have a range of color vision that extends into ultraviolet – （29） that humans can’t see. For a long time, humans didn’t know how other animals see. Recent studies have shed light on a marvelous world of vision diversity. Understanding the way animals （30） the world can tell us a lot about their survival strategies.",
    "a": 2
   },
   {
@@ -407,7 +407,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "flee",
     "consider"
    ],
-   "psg": "To survive, animals need to find food. Some predators have developed special vision in order to look for prey. Processing eyesight that can be four to five times 26 than ours, eagles can spot a rabbit from several miles away. Owls, 27 hunt at night, have huge eyes for capturing plenty of light and detecting tasty treats in the dark. Like owls, cats see well at night. Their pupils become large circles to let more 28 in. However, they can’t detect colors. Bees and butterflies, on the other hand, have a range of color vision that extends into ultraviolet – 29 that humans can’t see. For a long time, humans didn’t know how other animals see. Recent studies have shed light on a marvelous world of vision diversity. Understanding the way animals 30 the world can tell us a lot about their survival strategies.",
+   "psg": "To survive, animals need to find food. Some predators have developed special vision in order to look for prey. Processing eyesight that can be four to five times （26） than ours, eagles can spot a rabbit from several miles away. Owls, （27） hunt at night, have huge eyes for capturing plenty of light and detecting tasty treats in the dark. Like owls, cats see well at night. Their pupils become large circles to let more （28） in. However, they can’t detect colors. Bees and butterflies, on the other hand, have a range of color vision that extends into ultraviolet – （29） that humans can’t see. For a long time, humans didn’t know how other animals see. Recent studies have shed light on a marvelous world of vision diversity. Understanding the way animals （30） the world can tell us a lot about their survival strategies.",
    "a": 0
   },
   {
@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "chance",
     "caution"
    ],
-   "psg": "A vampire is an undead creature that rises from its grave to feed on the blood of the living. The vampire is of uncertain origin and can be found in the chronicles of numerous cultures around the world. In Europe, vampires are dangerous adversaries, and should therefore be treated with the utmost 31 . Their inhuman strength and speed, combined with their rather uncultured refusal todie from most injuries, make them potentially difficult to 32 . In addition, their ability to spread their contagion when they kill means that careless hunters could themselves become vampires—and therefore a danger to their fellows. Though some vampires are 33 than savage beasts, others are extremely intelligent. Not only can they match wits with their prey, and fight or hunt with great cunning, but some can even masquerade 34 human beings and live seemingly innocent lives with the societies they victimize. Those vampires who do not thus dwell in villages or cities can be found in a variety of places when not out feeding—ranging from the 35 in which they were buried to lavish castles in the case of aristocratic vampires.",
+   "psg": "A vampire is an undead creature that rises from its grave to feed on the blood of the living. The vampire is of uncertain origin and can be found in the chronicles of numerous cultures around the world. In Europe, vampires are dangerous adversaries, and should therefore be treated with the utmost （31） . Their inhuman strength and speed, combined with their rather uncultured refusal todie from most injuries, make them potentially difficult to （32） . In addition, their ability to spread their contagion when they kill means that careless hunters could themselves become vampires—and therefore a danger to their fellows. Though some vampires are （33） than savage beasts, others are extremely intelligent. Not only can they match wits with their prey, and fight or hunt with great cunning, but some can even masquerade （34） human beings and live seemingly innocent lives with the societies they victimize. Those vampires who do not thus dwell in villages or cities can be found in a variety of places when not out feeding—ranging from the （35） in which they were buried to lavish castles in the case of aristocratic vampires.",
    "a": 3
   },
   {
@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "tender",
     "terminate"
    ],
-   "psg": "A vampire is an undead creature that rises from its grave to feed on the blood of the living. The vampire is of uncertain origin and can be found in the chronicles of numerous cultures around the world. In Europe, vampires are dangerous adversaries, and should therefore be treated with the utmost 31 . Their inhuman strength and speed, combined with their rather uncultured refusal todie from most injuries, make them potentially difficult to 32 . In addition, their ability to spread their contagion when they kill means that careless hunters could themselves become vampires—and therefore a danger to their fellows. Though some vampires are 33 than savage beasts, others are extremely intelligent. Not only can they match wits with their prey, and fight or hunt with great cunning, but some can even masquerade 34 human beings and live seemingly innocent lives with the societies they victimize. Those vampires who do not thus dwell in villages or cities can be found in a variety of places when not out feeding—ranging from the 35 in which they were buried to lavish castles in the case of aristocratic vampires.",
+   "psg": "A vampire is an undead creature that rises from its grave to feed on the blood of the living. The vampire is of uncertain origin and can be found in the chronicles of numerous cultures around the world. In Europe, vampires are dangerous adversaries, and should therefore be treated with the utmost （31） . Their inhuman strength and speed, combined with their rather uncultured refusal todie from most injuries, make them potentially difficult to （32） . In addition, their ability to spread their contagion when they kill means that careless hunters could themselves become vampires—and therefore a danger to their fellows. Though some vampires are （33） than savage beasts, others are extremely intelligent. Not only can they match wits with their prey, and fight or hunt with great cunning, but some can even masquerade （34） human beings and live seemingly innocent lives with the societies they victimize. Those vampires who do not thus dwell in villages or cities can be found in a variety of places when not out feeding—ranging from the （35） in which they were buried to lavish castles in the case of aristocratic vampires.",
    "a": 3
   },
   {
@@ -449,7 +449,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "little more",
     "very much"
    ],
-   "psg": "A vampire is an undead creature that rises from its grave to feed on the blood of the living. The vampire is of uncertain origin and can be found in the chronicles of numerous cultures around the world. In Europe, vampires are dangerous adversaries, and should therefore be treated with the utmost 31 . Their inhuman strength and speed, combined with their rather uncultured refusal todie from most injuries, make them potentially difficult to 32 . In addition, their ability to spread their contagion when they kill means that careless hunters could themselves become vampires—and therefore a danger to their fellows. Though some vampires are 33 than savage beasts, others are extremely intelligent. Not only can they match wits with their prey, and fight or hunt with great cunning, but some can even masquerade 34 human beings and live seemingly innocent lives with the societies they victimize. Those vampires who do not thus dwell in villages or cities can be found in a variety of places when not out feeding—ranging from the 35 in which they were buried to lavish castles in the case of aristocratic vampires.",
+   "psg": "A vampire is an undead creature that rises from its grave to feed on the blood of the living. The vampire is of uncertain origin and can be found in the chronicles of numerous cultures around the world. In Europe, vampires are dangerous adversaries, and should therefore be treated with the utmost （31） . Their inhuman strength and speed, combined with their rather uncultured refusal todie from most injuries, make them potentially difficult to （32） . In addition, their ability to spread their contagion when they kill means that careless hunters could themselves become vampires—and therefore a danger to their fellows. Though some vampires are （33） than savage beasts, others are extremely intelligent. Not only can they match wits with their prey, and fight or hunt with great cunning, but some can even masquerade （34） human beings and live seemingly innocent lives with the societies they victimize. Those vampires who do not thus dwell in villages or cities can be found in a variety of places when not out feeding—ranging from the （35） in which they were buried to lavish castles in the case of aristocratic vampires.",
    "a": 2
   },
   {
@@ -463,7 +463,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "what",
     "which"
    ],
-   "psg": "A vampire is an undead creature that rises from its grave to feed on the blood of the living. The vampire is of uncertain origin and can be found in the chronicles of numerous cultures around the world. In Europe, vampires are dangerous adversaries, and should therefore be treated with the utmost 31 . Their inhuman strength and speed, combined with their rather uncultured refusal todie from most injuries, make them potentially difficult to 32 . In addition, their ability to spread their contagion when they kill means that careless hunters could themselves become vampires—and therefore a danger to their fellows. Though some vampires are 33 than savage beasts, others are extremely intelligent. Not only can they match wits with their prey, and fight or hunt with great cunning, but some can even masquerade 34 human beings and live seemingly innocent lives with the societies they victimize. Those vampires who do not thus dwell in villages or cities can be found in a variety of places when not out feeding—ranging from the 35 in which they were buried to lavish castles in the case of aristocratic vampires.",
+   "psg": "A vampire is an undead creature that rises from its grave to feed on the blood of the living. The vampire is of uncertain origin and can be found in the chronicles of numerous cultures around the world. In Europe, vampires are dangerous adversaries, and should therefore be treated with the utmost （31） . Their inhuman strength and speed, combined with their rather uncultured refusal todie from most injuries, make them potentially difficult to （32） . In addition, their ability to spread their contagion when they kill means that careless hunters could themselves become vampires—and therefore a danger to their fellows. Though some vampires are （33） than savage beasts, others are extremely intelligent. Not only can they match wits with their prey, and fight or hunt with great cunning, but some can even masquerade （34） human beings and live seemingly innocent lives with the societies they victimize. Those vampires who do not thus dwell in villages or cities can be found in a variety of places when not out feeding—ranging from the （35） in which they were buried to lavish castles in the case of aristocratic vampires.",
    "a": 0
   },
   {
@@ -477,7 +477,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "grains",
     "graves"
    ],
-   "psg": "A vampire is an undead creature that rises from its grave to feed on the blood of the living. The vampire is of uncertain origin and can be found in the chronicles of numerous cultures around the world. In Europe, vampires are dangerous adversaries, and should therefore be treated with the utmost 31 . Their inhuman strength and speed, combined with their rather uncultured refusal todie from most injuries, make them potentially difficult to 32 . In addition, their ability to spread their contagion when they kill means that careless hunters could themselves become vampires—and therefore a danger to their fellows. Though some vampires are 33 than savage beasts, others are extremely intelligent. Not only can they match wits with their prey, and fight or hunt with great cunning, but some can even masquerade 34 human beings and live seemingly innocent lives with the societies they victimize. Those vampires who do not thus dwell in villages or cities can be found in a variety of places when not out feeding—ranging from the 35 in which they were buried to lavish castles in the case of aristocratic vampires.",
+   "psg": "A vampire is an undead creature that rises from its grave to feed on the blood of the living. The vampire is of uncertain origin and can be found in the chronicles of numerous cultures around the world. In Europe, vampires are dangerous adversaries, and should therefore be treated with the utmost （31） . Their inhuman strength and speed, combined with their rather uncultured refusal todie from most injuries, make them potentially difficult to （32） . In addition, their ability to spread their contagion when they kill means that careless hunters could themselves become vampires—and therefore a danger to their fellows. Though some vampires are （33） than savage beasts, others are extremely intelligent. Not only can they match wits with their prey, and fight or hunt with great cunning, but some can even masquerade （34） human beings and live seemingly innocent lives with the societies they victimize. Those vampires who do not thus dwell in villages or cities can be found in a variety of places when not out feeding—ranging from the （35） in which they were buried to lavish castles in the case of aristocratic vampires.",
    "a": 3
   },
   {
@@ -491,7 +491,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "distance",
     "decrease"
    ],
-   "psg": "Mark is a young man with synesthesia. It is not a 36 (although it sounds like one), and it does not really have any serious effects on his day-to-day life. However, it is a strange condition. Synesthesia happens when two or more of a person’s senses get 37 . For example, Mark “tastes” words. His sense of taste 38 when he hears or reads certain words, even if he is not eating anything. For him, the word “box” tastes of eggs.\nHis sister is synesthetic, too, and she sees words 39 color. Hence, when she sees the word “Tuesday” or just thinks of the word “Tuesday,” she gets the feeling of “brown.” Actually, the kind of synesthesia, where the days of the week are colored, is the most common type. Some scholars suggest that synesthesia is 40 to the way our brains develop language and that there is a link between sounds and shapes.",
+   "psg": "Mark is a young man with synesthesia. It is not a （36） (although it sounds like one), and it does not really have any serious effects on his day-to-day life. However, it is a strange condition. Synesthesia happens when two or more of a person’s senses get （37） . For example, Mark “tastes” words. His sense of taste （38） when he hears or reads certain words, even if he is not eating anything. For him, the word “box” tastes of eggs.\nHis sister is synesthetic, too, and she sees words （39） color. Hence, when she sees the word “Tuesday” or just thinks of the word “Tuesday,” she gets the feeling of “brown.” Actually, the kind of synesthesia, where the days of the week are colored, is the most common type. Some scholars suggest that synesthesia is （40） to the way our brains develop language and that there is a link between sounds and shapes.",
    "a": 1
   },
   {
@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "haunted",
     "hardened"
    ],
-   "psg": "Mark is a young man with synesthesia. It is not a 36 (although it sounds like one), and it does not really have any serious effects on his day-to-day life. However, it is a strange condition. Synesthesia happens when two or more of a person’s senses get 37 . For example, Mark “tastes” words. His sense of taste 38 when he hears or reads certain words, even if he is not eating anything. For him, the word “box” tastes of eggs.\nHis sister is synesthetic, too, and she sees words 39 color. Hence, when she sees the word “Tuesday” or just thinks of the word “Tuesday,” she gets the feeling of “brown.” Actually, the kind of synesthesia, where the days of the week are colored, is the most common type. Some scholars suggest that synesthesia is 40 to the way our brains develop language and that there is a link between sounds and shapes.",
+   "psg": "Mark is a young man with synesthesia. It is not a （36） (although it sounds like one), and it does not really have any serious effects on his day-to-day life. However, it is a strange condition. Synesthesia happens when two or more of a person’s senses get （37） . For example, Mark “tastes” words. His sense of taste （38） when he hears or reads certain words, even if he is not eating anything. For him, the word “box” tastes of eggs.\nHis sister is synesthetic, too, and she sees words （39） color. Hence, when she sees the word “Tuesday” or just thinks of the word “Tuesday,” she gets the feeling of “brown.” Actually, the kind of synesthesia, where the days of the week are colored, is the most common type. Some scholars suggest that synesthesia is （40） to the way our brains develop language and that there is a link between sounds and shapes.",
    "a": 0
   },
   {
@@ -519,7 +519,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "stops",
     "fits"
    ],
-   "psg": "Mark is a young man with synesthesia. It is not a 36 (although it sounds like one), and it does not really have any serious effects on his day-to-day life. However, it is a strange condition. Synesthesia happens when two or more of a person’s senses get 37 . For example, Mark “tastes” words. His sense of taste 38 when he hears or reads certain words, even if he is not eating anything. For him, the word “box” tastes of eggs.\nHis sister is synesthetic, too, and she sees words 39 color. Hence, when she sees the word “Tuesday” or just thinks of the word “Tuesday,” she gets the feeling of “brown.” Actually, the kind of synesthesia, where the days of the week are colored, is the most common type. Some scholars suggest that synesthesia is 40 to the way our brains develop language and that there is a link between sounds and shapes.",
+   "psg": "Mark is a young man with synesthesia. It is not a （36） (although it sounds like one), and it does not really have any serious effects on his day-to-day life. However, it is a strange condition. Synesthesia happens when two or more of a person’s senses get （37） . For example, Mark “tastes” words. His sense of taste （38） when he hears or reads certain words, even if he is not eating anything. For him, the word “box” tastes of eggs.\nHis sister is synesthetic, too, and she sees words （39） color. Hence, when she sees the word “Tuesday” or just thinks of the word “Tuesday,” she gets the feeling of “brown.” Actually, the kind of synesthesia, where the days of the week are colored, is the most common type. Some scholars suggest that synesthesia is （40） to the way our brains develop language and that there is a link between sounds and shapes.",
    "a": 0
   },
   {
@@ -533,7 +533,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "on",
     "for"
    ],
-   "psg": "Mark is a young man with synesthesia. It is not a 36 (although it sounds like one), and it does not really have any serious effects on his day-to-day life. However, it is a strange condition. Synesthesia happens when two or more of a person’s senses get 37 . For example, Mark “tastes” words. His sense of taste 38 when he hears or reads certain words, even if he is not eating anything. For him, the word “box” tastes of eggs.\nHis sister is synesthetic, too, and she sees words 39 color. Hence, when she sees the word “Tuesday” or just thinks of the word “Tuesday,” she gets the feeling of “brown.” Actually, the kind of synesthesia, where the days of the week are colored, is the most common type. Some scholars suggest that synesthesia is 40 to the way our brains develop language and that there is a link between sounds and shapes.",
+   "psg": "Mark is a young man with synesthesia. It is not a （36） (although it sounds like one), and it does not really have any serious effects on his day-to-day life. However, it is a strange condition. Synesthesia happens when two or more of a person’s senses get （37） . For example, Mark “tastes” words. His sense of taste （38） when he hears or reads certain words, even if he is not eating anything. For him, the word “box” tastes of eggs.\nHis sister is synesthetic, too, and she sees words （39） color. Hence, when she sees the word “Tuesday” or just thinks of the word “Tuesday,” she gets the feeling of “brown.” Actually, the kind of synesthesia, where the days of the week are colored, is the most common type. Some scholars suggest that synesthesia is （40） to the way our brains develop language and that there is a link between sounds and shapes.",
    "a": 1
   },
   {
@@ -547,7 +547,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "connected",
     "concealed"
    ],
-   "psg": "Mark is a young man with synesthesia. It is not a 36 (although it sounds like one), and it does not really have any serious effects on his day-to-day life. However, it is a strange condition. Synesthesia happens when two or more of a person’s senses get 37 . For example, Mark “tastes” words. His sense of taste 38 when he hears or reads certain words, even if he is not eating anything. For him, the word “box” tastes of eggs.\nHis sister is synesthetic, too, and she sees words 39 color. Hence, when she sees the word “Tuesday” or just thinks of the word “Tuesday,” she gets the feeling of “brown.” Actually, the kind of synesthesia, where the days of the week are colored, is the most common type. Some scholars suggest that synesthesia is 40 to the way our brains develop language and that there is a link between sounds and shapes.",
+   "psg": "Mark is a young man with synesthesia. It is not a （36） (although it sounds like one), and it does not really have any serious effects on his day-to-day life. However, it is a strange condition. Synesthesia happens when two or more of a person’s senses get （37） . For example, Mark “tastes” words. His sense of taste （38） when he hears or reads certain words, even if he is not eating anything. For him, the word “box” tastes of eggs.\nHis sister is synesthetic, too, and she sees words （39） color. Hence, when she sees the word “Tuesday” or just thinks of the word “Tuesday,” she gets the feeling of “brown.” Actually, the kind of synesthesia, where the days of the week are colored, is the most common type. Some scholars suggest that synesthesia is （40） to the way our brains develop language and that there is a link between sounds and shapes.",
    "a": 2
   },
   {
@@ -561,7 +561,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "such as",
     "except for"
    ],
-   "psg": "A fossil is the remains of an animal or plant that lived long ago. Most fossils are created from the hard parts of an animal’s body, 41 bones, shells, or teeth. Some are 42 , like dinosaur footprints. Some are so tiny that you need a microscope to 43 them. Most fossils are found in rocks 44 from the mud or sand that collects at the bottom of oceans, rivers, and lakes. Fossils provide scientists with 45 to ancient animals.",
+   "psg": "A fossil is the remains of an animal or plant that lived long ago. Most fossils are created from the hard parts of an animal’s body, （41） bones, shells, or teeth. Some are （42） , like dinosaur footprints. Some are so tiny that you need a microscope to （43） them. Most fossils are found in rocks （44） from the mud or sand that collects at the bottom of oceans, rivers, and lakes. Fossils provide scientists with （45） to ancient animals.",
    "a": 2
   },
   {
@@ -575,7 +575,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "movable",
     "brilliant"
    ],
-   "psg": "A fossil is the remains of an animal or plant that lived long ago. Most fossils are created from the hard parts of an animal’s body, 41 bones, shells, or teeth. Some are 42 , like dinosaur footprints. Some are so tiny that you need a microscope to 43 them. Most fossils are found in rocks 44 from the mud or sand that collects at the bottom of oceans, rivers, and lakes. Fossils provide scientists with 45 to ancient animals.",
+   "psg": "A fossil is the remains of an animal or plant that lived long ago. Most fossils are created from the hard parts of an animal’s body, （41） bones, shells, or teeth. Some are （42） , like dinosaur footprints. Some are so tiny that you need a microscope to （43） them. Most fossils are found in rocks （44） from the mud or sand that collects at the bottom of oceans, rivers, and lakes. Fossils provide scientists with （45） to ancient animals.",
    "a": 0
   },
   {
@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "affect",
     "observe"
    ],
-   "psg": "A fossil is the remains of an animal or plant that lived long ago. Most fossils are created from the hard parts of an animal’s body, 41 bones, shells, or teeth. Some are 42 , like dinosaur footprints. Some are so tiny that you need a microscope to 43 them. Most fossils are found in rocks 44 from the mud or sand that collects at the bottom of oceans, rivers, and lakes. Fossils provide scientists with 45 to ancient animals.",
+   "psg": "A fossil is the remains of an animal or plant that lived long ago. Most fossils are created from the hard parts of an animal’s body, （41） bones, shells, or teeth. Some are （42） , like dinosaur footprints. Some are so tiny that you need a microscope to （43） them. Most fossils are found in rocks （44） from the mud or sand that collects at the bottom of oceans, rivers, and lakes. Fossils provide scientists with （45） to ancient animals.",
    "a": 3
   },
   {
@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "forced",
     "dropped"
    ],
-   "psg": "A fossil is the remains of an animal or plant that lived long ago. Most fossils are created from the hard parts of an animal’s body, 41 bones, shells, or teeth. Some are 42 , like dinosaur footprints. Some are so tiny that you need a microscope to 43 them. Most fossils are found in rocks 44 from the mud or sand that collects at the bottom of oceans, rivers, and lakes. Fossils provide scientists with 45 to ancient animals.",
+   "psg": "A fossil is the remains of an animal or plant that lived long ago. Most fossils are created from the hard parts of an animal’s body, （41） bones, shells, or teeth. Some are （42） , like dinosaur footprints. Some are so tiny that you need a microscope to （43） them. Most fossils are found in rocks （44） from the mud or sand that collects at the bottom of oceans, rivers, and lakes. Fossils provide scientists with （45） to ancient animals.",
    "a": 1
   },
   {
@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "ropes",
     "modems"
    ],
-   "psg": "A fossil is the remains of an animal or plant that lived long ago. Most fossils are created from the hard parts of an animal’s body, 41 bones, shells, or teeth. Some are 42 , like dinosaur footprints. Some are so tiny that you need a microscope to 43 them. Most fossils are found in rocks 44 from the mud or sand that collects at the bottom of oceans, rivers, and lakes. Fossils provide scientists with 45 to ancient animals.",
+   "psg": "A fossil is the remains of an animal or plant that lived long ago. Most fossils are created from the hard parts of an animal’s body, （41） bones, shells, or teeth. Some are （42） , like dinosaur footprints. Some are so tiny that you need a microscope to （43） them. Most fossils are found in rocks （44） from the mud or sand that collects at the bottom of oceans, rivers, and lakes. Fossils provide scientists with （45） to ancient animals.",
    "a": 1
   },
   {
@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "hardly",
     "suddenly"
    ],
-   "psg": "A vegetarian is a person who does not eat meat, poultry, and fish. Vegetarians eat 46 fruit, vegetables, grains, seeds, and nuts. Many vegetarians eat eggs and/or dairy products but avoid hidden animal products 47 beef and chicken stocks, lard, and gelatin.\nPeople are vegetarians for many reasons, including 48 for personal health and the environment or spiritual reasons. People may become vegetarians for one reason, and then later on 49 some of the other reasons as well. According to the American Diabetes Association, vegetarians are at a lower risk for developing heart disease, diabetes, high blood pressure and breast cancers. This is 50 a healthy vegetarian diet is typically low in fat and high in fiber. Though being a vegetarian can be a healthy lifestyle, be sure you fully understand why you are choosing vegetarianism.",
+   "psg": "A vegetarian is a person who does not eat meat, poultry, and fish. Vegetarians eat （46） fruit, vegetables, grains, seeds, and nuts. Many vegetarians eat eggs and/or dairy products but avoid hidden animal products （47） beef and chicken stocks, lard, and gelatin.\nPeople are vegetarians for many reasons, including （48） for personal health and the environment or spiritual reasons. People may become vegetarians for one reason, and then later on （49） some of the other reasons as well. According to the American Diabetes Association, vegetarians are at a lower risk for developing heart disease, diabetes, high blood pressure and breast cancers. This is （50） a healthy vegetarian diet is typically low in fat and high in fiber. Though being a vegetarian can be a healthy lifestyle, be sure you fully understand why you are choosing vegetarianism.",
    "a": 1
   },
   {
@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "as much as",
     "such as"
    ],
-   "psg": "A vegetarian is a person who does not eat meat, poultry, and fish. Vegetarians eat 46 fruit, vegetables, grains, seeds, and nuts. Many vegetarians eat eggs and/or dairy products but avoid hidden animal products 47 beef and chicken stocks, lard, and gelatin.\nPeople are vegetarians for many reasons, including 48 for personal health and the environment or spiritual reasons. People may become vegetarians for one reason, and then later on 49 some of the other reasons as well. According to the American Diabetes Association, vegetarians are at a lower risk for developing heart disease, diabetes, high blood pressure and breast cancers. This is 50 a healthy vegetarian diet is typically low in fat and high in fiber. Though being a vegetarian can be a healthy lifestyle, be sure you fully understand why you are choosing vegetarianism.",
+   "psg": "A vegetarian is a person who does not eat meat, poultry, and fish. Vegetarians eat （46） fruit, vegetables, grains, seeds, and nuts. Many vegetarians eat eggs and/or dairy products but avoid hidden animal products （47） beef and chicken stocks, lard, and gelatin.\nPeople are vegetarians for many reasons, including （48） for personal health and the environment or spiritual reasons. People may become vegetarians for one reason, and then later on （49） some of the other reasons as well. According to the American Diabetes Association, vegetarians are at a lower risk for developing heart disease, diabetes, high blood pressure and breast cancers. This is （50） a healthy vegetarian diet is typically low in fat and high in fiber. Though being a vegetarian can be a healthy lifestyle, be sure you fully understand why you are choosing vegetarianism.",
    "a": 3
   },
   {
@@ -659,7 +659,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "concern",
     "command"
    ],
-   "psg": "A vegetarian is a person who does not eat meat, poultry, and fish. Vegetarians eat 46 fruit, vegetables, grains, seeds, and nuts. Many vegetarians eat eggs and/or dairy products but avoid hidden animal products 47 beef and chicken stocks, lard, and gelatin.\nPeople are vegetarians for many reasons, including 48 for personal health and the environment or spiritual reasons. People may become vegetarians for one reason, and then later on 49 some of the other reasons as well. According to the American Diabetes Association, vegetarians are at a lower risk for developing heart disease, diabetes, high blood pressure and breast cancers. This is 50 a healthy vegetarian diet is typically low in fat and high in fiber. Though being a vegetarian can be a healthy lifestyle, be sure you fully understand why you are choosing vegetarianism.",
+   "psg": "A vegetarian is a person who does not eat meat, poultry, and fish. Vegetarians eat （46） fruit, vegetables, grains, seeds, and nuts. Many vegetarians eat eggs and/or dairy products but avoid hidden animal products （47） beef and chicken stocks, lard, and gelatin.\nPeople are vegetarians for many reasons, including （48） for personal health and the environment or spiritual reasons. People may become vegetarians for one reason, and then later on （49） some of the other reasons as well. According to the American Diabetes Association, vegetarians are at a lower risk for developing heart disease, diabetes, high blood pressure and breast cancers. This is （50） a healthy vegetarian diet is typically low in fat and high in fiber. Though being a vegetarian can be a healthy lifestyle, be sure you fully understand why you are choosing vegetarianism.",
    "a": 2
   },
   {
@@ -673,7 +673,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "adjust",
     "accuse"
    ],
-   "psg": "A vegetarian is a person who does not eat meat, poultry, and fish. Vegetarians eat 46 fruit, vegetables, grains, seeds, and nuts. Many vegetarians eat eggs and/or dairy products but avoid hidden animal products 47 beef and chicken stocks, lard, and gelatin.\nPeople are vegetarians for many reasons, including 48 for personal health and the environment or spiritual reasons. People may become vegetarians for one reason, and then later on 49 some of the other reasons as well. According to the American Diabetes Association, vegetarians are at a lower risk for developing heart disease, diabetes, high blood pressure and breast cancers. This is 50 a healthy vegetarian diet is typically low in fat and high in fiber. Though being a vegetarian can be a healthy lifestyle, be sure you fully understand why you are choosing vegetarianism.",
+   "psg": "A vegetarian is a person who does not eat meat, poultry, and fish. Vegetarians eat （46） fruit, vegetables, grains, seeds, and nuts. Many vegetarians eat eggs and/or dairy products but avoid hidden animal products （47） beef and chicken stocks, lard, and gelatin.\nPeople are vegetarians for many reasons, including （48） for personal health and the environment or spiritual reasons. People may become vegetarians for one reason, and then later on （49） some of the other reasons as well. According to the American Diabetes Association, vegetarians are at a lower risk for developing heart disease, diabetes, high blood pressure and breast cancers. This is （50） a healthy vegetarian diet is typically low in fat and high in fiber. Though being a vegetarian can be a healthy lifestyle, be sure you fully understand why you are choosing vegetarianism.",
    "a": 0
   },
   {
@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
     "because",
     "although"
    ],
-   "psg": "A vegetarian is a person who does not eat meat, poultry, and fish. Vegetarians eat 46 fruit, vegetables, grains, seeds, and nuts. Many vegetarians eat eggs and/or dairy products but avoid hidden animal products 47 beef and chicken stocks, lard, and gelatin.\nPeople are vegetarians for many reasons, including 48 for personal health and the environment or spiritual reasons. People may become vegetarians for one reason, and then later on 49 some of the other reasons as well. According to the American Diabetes Association, vegetarians are at a lower risk for developing heart disease, diabetes, high blood pressure and breast cancers. This is 50 a healthy vegetarian diet is typically low in fat and high in fiber. Though being a vegetarian can be a healthy lifestyle, be sure you fully understand why you are choosing vegetarianism.",
+   "psg": "A vegetarian is a person who does not eat meat, poultry, and fish. Vegetarians eat （46） fruit, vegetables, grains, seeds, and nuts. Many vegetarians eat eggs and/or dairy products but avoid hidden animal products （47） beef and chicken stocks, lard, and gelatin.\nPeople are vegetarians for many reasons, including （48） for personal health and the environment or spiritual reasons. People may become vegetarians for one reason, and then later on （49） some of the other reasons as well. According to the American Diabetes Association, vegetarians are at a lower risk for developing heart disease, diabetes, high blood pressure and breast cancers. This is （50） a healthy vegetarian diet is typically low in fat and high in fiber. Though being a vegetarian can be a healthy lifestyle, be sure you fully understand why you are choosing vegetarianism.",
    "a": 2
   }
  ]

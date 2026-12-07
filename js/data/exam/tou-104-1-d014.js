@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方Trung tâm thương mại Dream Mall thu hút khách du lịch bởi đó là những tòa nhà khá rất cao và được bốtrí theo xu hướng “càng lên cao càng rẻ”.",
+   "q": "在以下句子尋找錯誤的地方Trung tâm thương mại Dream Mall thu hút khách du lịch 【bởi đó là】 những tòa nhà 【khá rất cao】 và 【được bốtrí】 theo xu hướng “【càng lên cao】 càng rẻ”.",
    "o": [
     "bởi đó là",
     "khá rất cao",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方Nhà hát Red Houselà một di tích lịch sử ở Đài Bắc, Đài Loan, được xây dựng vào năm 1908 dưới thời cai trị của Nhật Bản và được bị thiết kế bởi chính nhà kiến trúc của Nhật Bản Kondo Juro.",
+   "q": "在以下句子尋找錯誤的地方Nhà hát Red Houselà một 【di tích lịch sử】 ở Đài Bắc, Đài Loan, được xây dựng vào năm 1908 dưới 【thời cai trị】 của Nhật Bản và 【được bị thiết kế】 bởi chính 【nhà kiến trúc】 của Nhật Bản Kondo Juro.",
    "o": [
     "di tích lịch sử",
     "thời cai trị",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方Nếu bạn là một nhiếp ảnh gia, chắc chắn thì những bức ảnh chụp ở Tamsui sẽ làm bạn hài lòng vì Tamsui không chỉ nổi tiếng với vẻ đẹp thiên nhiên mà còn bởi rất nhiều bảo tàng, cửa hàng và những khu chợ sầm uất.",
+   "q": "在以下句子尋找錯誤的地方Nếu bạn là một nhiếp ảnh gia, 【chắc chắn thì】 những bức ảnh chụp ở Tamsui 【sẽ làm】 bạn hài lòng vì Tamsui 【không chỉ】 nổi tiếng với vẻ đẹp thiên nhiên 【mà còn bởi】 rất nhiều bảo tàng, cửa hàng và những khu chợ sầm uất.",
    "o": [
     "chắc chắn thì",
     "sẽ làm",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方Ở Đài Loan, phần lớn các chợ đêm ngoài trời rất được yêu thích, đặc biệt tại đây có nhiều món ăn đườngphố rất ngon mà còn người địa phương gọi là “xiao-chi”, nghĩa là “đồ ăn nhẹ”.",
+   "q": "在以下句子尋找錯誤的地方Ở Đài Loan, 【phần lớn】 các chợ đêm ngoài trời 【rất được】 yêu thích, đặc biệt tại đây có nhiều món ăn đườngphố rất ngon 【mà còn】 người địa phương gọi là “xiao-chi”, 【nghĩa là】 “đồ ăn nhẹ”.",
    "o": [
     "phần lớn",
     "rất được",

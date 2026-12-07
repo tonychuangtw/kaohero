@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Dersimiz (13:50) başlar, (17:20) biter; toplam ＿＿＿ saat sürer.",
+   "q": "Dersimiz 【(13:50)】 başlar, 【(17:20)】 biter; toplam ＿＿＿ saat sürer.",
    "o": [
     "biri on geçe / beşe yirmi kala / dört buçuk",
     "ikiye on kala / dörde yirmi geçe / üç buçuk",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Hangi cümlenin anlamı bozuktur?",
+   "q": "Hangi cümlenin anlamı 【bozuktur】?",
    "o": [
     "Hakan geceleyin televizyon izlemeden yatmaz.",
     "Taichung’a taşındı taşınalı toplatılarımıza katılmıyor.",

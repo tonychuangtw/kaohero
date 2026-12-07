@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Mathieu vient vous voir une semaine. Ça veut dire _____ une semaine.",
+   "q": "Mathieu vient vous voir 【une semaine】. Ça veut dire _____ une semaine.",
    "o": [
     "après",
     "avant",
@@ -944,7 +944,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "« Vous allez le chercher à la gare du Nord. » Ici, « chercher » signifie :",
+   "q": "« Vous allez le 【chercher】 à la gare du Nord. » Ici, « chercher » signifie :",
    "o": [
     "découvrir.",
     "voir.",
@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "« Cette formule est très intéressante. » Ici, « intéressante » veut dire _____.",
+   "q": "« Cette formule est très 【intéressante】. » Ici, « intéressante » veut dire _____.",
    "o": [
     "amusante",
     "riche",

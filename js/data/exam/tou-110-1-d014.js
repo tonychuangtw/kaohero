@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Đài Loan hiện có rất nhiều điểm cung cấp Wifi miễn phí khắp đất nước cho cả người dân địa phươngvà khách du lịch quốc tế. Từ gần nghĩa với từ “cung cấp” ở trong câu là ＿＿＿ .",
+   "q": "Đài Loan hiện có rất nhiều điểm 【cung cấp】 Wifi miễn phí khắp đất nước cho cả người dân địa phươngvà khách du lịch quốc tế. Từ gần nghĩa với từ “cung cấp” ở trong câu là ＿＿＿ .",
    "o": [
     "phát",
     "cúng",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Nếu đi Đài Bắc bằng xe khách, chúng ta sẽ mất khoảng hai tiếng rưỡi. Từ gần nghĩa với từ “ mất” ởtrong câu là ＿＿＿ .",
+   "q": "Nếu đi Đài Bắc bằng xe khách, chúng ta sẽ 【mất】 khoảng hai tiếng rưỡi. Từ gần nghĩa với từ “ mất” ởtrong câu là ＿＿＿ .",
    "o": [
     "chết",
     "tốn",
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Nếu du khách có mang theo những món hàng đặc biệt (1) cần khai báo, nên thành thật khai báo trongtờ khai để nhân viên hai quan (2) kiểm tra. Nếu du khách quên khai báo khi bị phát hiện (3) bạn sẽđối mặt với những mức phạt khá nặng, thâm chí (4) là bị từ chối nhập cảnh.",
+   "q": "Nếu du khách có mang theo những món hàng 【đặc biệt】 (1) cần khai báo, nên thành thật khai báo trongtờ khai để nhân viên 【hai quan】 (2) kiểm tra. Nếu du khách quên khai báo khi bị 【phát hiện】 (3) bạn sẽđối mặt với những mức phạt khá nặng, 【thâm chí】 (4) là bị từ chối nhập cảnh.",
    "o": [
     "(1) và (3) sai",
     "(2) và (4) sai",

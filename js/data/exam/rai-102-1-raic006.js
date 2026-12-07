@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「Throughout her life」意為「在她的一生中」，後面說她很少出門，是概括她一生的習慣。\n❌ (A) 「Under」可指在某物下方或受某種條件支配，不能表示貫穿一生。\n❌ (B) 「Around」可表示周圍或大約，無法表達整段期間。\n❌ (D) 「Until」表示「直到」，後面需要時間終點，而「her life」指整段人生。\n📚 出處：英文文法「時間介系詞 throughout 與 until」",
-   "psg": "Emily Dickinson was born in Amherst, Massachusetts, in 1830. 46 her life, she seldom left her house. The people with whom she did come in 47 , however, had a great impact on her thoughts and poetry. She was particularly stirred by Charles Wadsworth, whom she met 48 a trip to Philadelphia. He left for the West Coast shortly after a visit to her home in 1860, 49 some people believe that she started to write sad poems in the years that followed. 50 it is certain that he was an important figure in her life, it is not certain that she fell in love with him. For she only called him “my closest earthly friend.”"
+   "psg": "Emily Dickinson was born in Amherst, Massachusetts, in 1830. （46） her life, she seldom left her house. The people with whom she did come in （47） , however, had a great impact on her thoughts and poetry. She was particularly stirred by Charles Wadsworth, whom she met （48） a trip to Philadelphia. He left for the West Coast shortly after a visit to her home in 1860, （49） some people believe that she started to write sad poems in the years that followed. （50） it is certain that he was an important figure in her life, it is not certain that she fell in love with him. For she only called him “my closest earthly friend.”"
   },
   {
    "n": 47,
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 「come in contact with」意為「與……接觸」。原句把「with」移到關係代名詞「whom」前，指她實際接觸過的人影響了她的詩作。\n❌ (A) 「in charge of」表示「負責」，與人際接觸的意思不同。\n❌ (C) 「in action」表示「在行動中」，無法與此處的「with」構成所需片語。\n❌ (D) 「fever」指發燒或狂熱，無法表達與人接觸。\n📚 出處：英文片語與關係子句「come in contact with、with whom」",
-   "psg": "Emily Dickinson was born in Amherst, Massachusetts, in 1830. 46 her life, she seldom left her house. The people with whom she did come in 47 , however, had a great impact on her thoughts and poetry. She was particularly stirred by Charles Wadsworth, whom she met 48 a trip to Philadelphia. He left for the West Coast shortly after a visit to her home in 1860, 49 some people believe that she started to write sad poems in the years that followed. 50 it is certain that he was an important figure in her life, it is not certain that she fell in love with him. For she only called him “my closest earthly friend.”"
+   "psg": "Emily Dickinson was born in Amherst, Massachusetts, in 1830. （46） her life, she seldom left her house. The people with whom she did come in （47） , however, had a great impact on her thoughts and poetry. She was particularly stirred by Charles Wadsworth, whom she met （48） a trip to Philadelphia. He left for the West Coast shortly after a visit to her home in 1860, （49） some people believe that she started to write sad poems in the years that followed. （50） it is certain that he was an important figure in her life, it is not certain that she fell in love with him. For she only called him “my closest earthly friend.”"
   },
   {
    "n": 48,
@@ -695,7 +695,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「on a trip to Philadelphia」表示「在前往費城的旅途中」，交代她是在什麼場合遇見這個人。\n❌ (A) 「with」可引出同行的人，此處後接的是一趟旅行。\n❌ (B) 「as」可表示身分或角色，但旅行是相遇的場合。\n❌ (C) 「between」表示在兩者之間，句中只提到一趟旅行。\n📚 出處：英文介系詞搭配「on a trip to＋地點」",
-   "psg": "Emily Dickinson was born in Amherst, Massachusetts, in 1830. 46 her life, she seldom left her house. The people with whom she did come in 47 , however, had a great impact on her thoughts and poetry. She was particularly stirred by Charles Wadsworth, whom she met 48 a trip to Philadelphia. He left for the West Coast shortly after a visit to her home in 1860, 49 some people believe that she started to write sad poems in the years that followed. 50 it is certain that he was an important figure in her life, it is not certain that she fell in love with him. For she only called him “my closest earthly friend.”"
+   "psg": "Emily Dickinson was born in Amherst, Massachusetts, in 1830. （46） her life, she seldom left her house. The people with whom she did come in （47） , however, had a great impact on her thoughts and poetry. She was particularly stirred by Charles Wadsworth, whom she met （48） a trip to Philadelphia. He left for the West Coast shortly after a visit to her home in 1860, （49） some people believe that she started to write sad poems in the years that followed. （50） it is certain that he was an important figure in her life, it is not certain that she fell in love with him. For she only called him “my closest earthly friend.”"
   },
   {
    "n": 49,
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「and」連接兩個完整子句，先敘述他離開前往西岸，再補充有人認為她在往後幾年開始寫哀傷的詩。\n❌ (B) 「because」會把後人的看法當作他當時離開的原因，文意不通。\n❌ (C) 「since」若解作「因為」，同樣顛倒關係；解作「自從」也不合此處時間順序。\n❌ (D) 「which」無法直接銜接後面主詞、動詞及受詞都完整的子句。\n📚 出處：英文文法「對等連接詞與完整子句」",
-   "psg": "Emily Dickinson was born in Amherst, Massachusetts, in 1830. 46 her life, she seldom left her house. The people with whom she did come in 47 , however, had a great impact on her thoughts and poetry. She was particularly stirred by Charles Wadsworth, whom she met 48 a trip to Philadelphia. He left for the West Coast shortly after a visit to her home in 1860, 49 some people believe that she started to write sad poems in the years that followed. 50 it is certain that he was an important figure in her life, it is not certain that she fell in love with him. For she only called him “my closest earthly friend.”"
+   "psg": "Emily Dickinson was born in Amherst, Massachusetts, in 1830. （46） her life, she seldom left her house. The people with whom she did come in （47） , however, had a great impact on her thoughts and poetry. She was particularly stirred by Charles Wadsworth, whom she met （48） a trip to Philadelphia. He left for the West Coast shortly after a visit to her home in 1860, （49） some people believe that she started to write sad poems in the years that followed. （50） it is certain that he was an important figure in her life, it is not certain that she fell in love with him. For she only called him “my closest earthly friend.”"
   },
   {
    "n": 50,
@@ -725,7 +725,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「While」在此表示「雖然」。雖然可以確定他在她生命中很重要，卻無法確定她愛上了他，前後兩項判斷形成對照。\n❌ (A) 「But」須放在它所連接的第二個對等子句前，放在本句開頭無法連接逗號兩側。\n❌ (B) 「Therefore」表示「因此」，後句並非前句推出的結果。\n❌ (C) 「Besides」表示「此外」，只能補充資訊，無法引出此處的讓步子句。\n📚 出處：英文文法「while 引導讓步副詞子句」",
-   "psg": "Emily Dickinson was born in Amherst, Massachusetts, in 1830. 46 her life, she seldom left her house. The people with whom she did come in 47 , however, had a great impact on her thoughts and poetry. She was particularly stirred by Charles Wadsworth, whom she met 48 a trip to Philadelphia. He left for the West Coast shortly after a visit to her home in 1860, 49 some people believe that she started to write sad poems in the years that followed. 50 it is certain that he was an important figure in her life, it is not certain that she fell in love with him. For she only called him “my closest earthly friend.”"
+   "psg": "Emily Dickinson was born in Amherst, Massachusetts, in 1830. （46） her life, she seldom left her house. The people with whom she did come in （47） , however, had a great impact on her thoughts and poetry. She was particularly stirred by Charles Wadsworth, whom she met （48） a trip to Philadelphia. He left for the West Coast shortly after a visit to her home in 1860, （49） some people believe that she started to write sad poems in the years that followed. （50） it is certain that he was an important figure in her life, it is not certain that she fell in love with him. For she only called him “my closest earthly friend.”"
   }
  ]
 };

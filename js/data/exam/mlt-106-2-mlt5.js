@@ -1001,7 +1001,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "某一基因片段的序列為5'-GCATCGTTCGTTAGGCCCGGAAC-3'。在腫瘤組織中畫底線處的核苷酸A常突變為T。醫事檢驗師X先生以上述的序列為模板，利用DHPLC中primer extension的原理建立檢測該種突變的方法，在primer extension的反應中含有下列何種核苷酸可以使正常與突變基因primer extension產物的長度差異最大？",
+   "q": "某一基因片段的序列為5'-GCATCGTTCGTT【A】GGCCCGGAAC-3'。在腫瘤組織中畫底線處的核苷酸A常突變為T。醫事檢驗師X先生以上述的序列為模板，利用DHPLC中primer extension的原理建立檢測該種突變的方法，在primer extension的反應中含有下列何種核苷酸可以使正常與突變基因primer extension產物的長度差異最大？",
    "o": [
     "ddATP",
     "ddCTP",

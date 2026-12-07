@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 「ideal season」指理想的季節。下文說這段時間風雨已歇、濕度較低，正好解釋為何適合造訪孟買。\n❌ (A) 「horrible」是糟糕的，與下文列出的有利條件相反。\n❌ (C) 「stormy」指多暴風雨，但文中說風雨已經停歇。\n❌ (D) 「worst」指最差的，無法呼應作者推薦這段期間的理由。\n📚 出處：孟買旅遊克漏字「由後文天候線索判斷形容詞」",
-   "psg": "The 41 season to visit the city of Mumbai is the months in the middle of September and April. Around this time the rains and typhoons have stopped unleashing their power and the humidity levels are at their 42 minimal. Actually guests can visit at whatever time of the year. 43 summer months have a tendency to be too humid and hot, 44 a tour not extremely charming. But if you are arranging a business trip and will stay indoors and in a cooled solace, then the 45 doesn’t make a difference."
+   "psg": "The （41） season to visit the city of Mumbai is the months in the middle of September and April. Around this time the rains and typhoons have stopped unleashing their power and the humidity levels are at their （42） minimal. Actually guests can visit at whatever time of the year. （43） summer months have a tendency to be too humid and hot, （44） a tour not extremely charming. But if you are arranging a business trip and will stay indoors and in a cooled solace, then the （45） doesn’t make a difference."
   },
   {
    "n": 42,
@@ -604,7 +604,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 空格後仍有形容詞「minimal」，選「most」可構成題中的「at their most minimal」，表示濕度最低。日常更常說「at their lowest」。\n❌ (A) 「highest」意為最高，與「minimal」的低限語意相反。\n❌ (B) 「lowest」可單獨接在「at their」後，填入原句卻會多出「minimal」。\n❌ (D) 「best」表示最好，不能在此修飾「minimal」表達濕度高低。\n📚 出處：英語文法「at one's most＋形容詞」與最高級用法",
-   "psg": "The 41 season to visit the city of Mumbai is the months in the middle of September and April. Around this time the rains and typhoons have stopped unleashing their power and the humidity levels are at their 42 minimal. Actually guests can visit at whatever time of the year. 43 summer months have a tendency to be too humid and hot, 44 a tour not extremely charming. But if you are arranging a business trip and will stay indoors and in a cooled solace, then the 45 doesn’t make a difference."
+   "psg": "The （41） season to visit the city of Mumbai is the months in the middle of September and April. Around this time the rains and typhoons have stopped unleashing their power and the humidity levels are at their （42） minimal. Actually guests can visit at whatever time of the year. （43） summer months have a tendency to be too humid and hot, （44） a tour not extremely charming. But if you are arranging a business trip and will stay indoors and in a cooled solace, then the （45） doesn’t make a difference."
   },
   {
    "n": 43,
@@ -619,7 +619,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic002'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 前句說全年都能造訪，後句卻提醒夏季過於濕熱。這層轉折用「However」表示，意為「不過」。\n❌ (B) 「Moreover」意為此外，用來補充同方向的論點。\n❌ (C) 「Once」意為一旦，引導時間或條件子句，無法表達這裡的轉折。\n❌ (D) 「Therefore」表示因此，但夏季濕熱並非全年可造訪造成的結果。\n📚 出處：英語篇章連貫「轉折、遞進與因果連接副詞」",
-   "psg": "The 41 season to visit the city of Mumbai is the months in the middle of September and April. Around this time the rains and typhoons have stopped unleashing their power and the humidity levels are at their 42 minimal. Actually guests can visit at whatever time of the year. 43 summer months have a tendency to be too humid and hot, 44 a tour not extremely charming. But if you are arranging a business trip and will stay indoors and in a cooled solace, then the 45 doesn’t make a difference."
+   "psg": "The （41） season to visit the city of Mumbai is the months in the middle of September and April. Around this time the rains and typhoons have stopped unleashing their power and the humidity levels are at their （42） minimal. Actually guests can visit at whatever time of the year. （43） summer months have a tendency to be too humid and hot, （44） a tour not extremely charming. But if you are arranging a business trip and will stay indoors and in a cooled solace, then the （45） doesn’t make a difference."
   },
   {
    "n": 44,
@@ -634,7 +634,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 逗號後用「making」引出前述天候造成的結果，意為夏季濕熱使旅程不太吸引人。\n❌ (A) 「makes」是限定動詞，缺少連接詞，且與複數主詞「summer months」不一致。\n❌ (B) 「to make」在此容易讀成目的，但濕熱並沒有使旅程乏味的目的。\n❌ (C) 「has made」是單數現在完成式，不能只靠逗號接在完整主句後。\n📚 出處：英語文法「現在分詞片語表示結果」",
-   "psg": "The 41 season to visit the city of Mumbai is the months in the middle of September and April. Around this time the rains and typhoons have stopped unleashing their power and the humidity levels are at their 42 minimal. Actually guests can visit at whatever time of the year. 43 summer months have a tendency to be too humid and hot, 44 a tour not extremely charming. But if you are arranging a business trip and will stay indoors and in a cooled solace, then the 45 doesn’t make a difference."
+   "psg": "The （41） season to visit the city of Mumbai is the months in the middle of September and April. Around this time the rains and typhoons have stopped unleashing their power and the humidity levels are at their （42） minimal. Actually guests can visit at whatever time of the year. （43） summer months have a tendency to be too humid and hot, （44） a tour not extremely charming. But if you are arranging a business trip and will stay indoors and in a cooled solace, then the （45） doesn’t make a difference."
   },
   {
    "n": 45,
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic002'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「climate」是氣候。前文談孟買夏季濕熱，末句說出差者若待在涼爽室內，外面的氣候對行程影響就較小。\n❌ (B) 「economy」是經濟，待在冷氣房不能解釋經濟有何影響。\n❌ (C) 「society」是社會，前文未討論社會環境。\n❌ (D) 「tourism」是觀光或觀光業，無法指稱前文反覆提到的冷熱與濕度。\n📚 出處：孟買旅遊克漏字「辨識貫穿段落的氣候詞彙」",
-   "psg": "The 41 season to visit the city of Mumbai is the months in the middle of September and April. Around this time the rains and typhoons have stopped unleashing their power and the humidity levels are at their 42 minimal. Actually guests can visit at whatever time of the year. 43 summer months have a tendency to be too humid and hot, 44 a tour not extremely charming. But if you are arranging a business trip and will stay indoors and in a cooled solace, then the 45 doesn’t make a difference."
+   "psg": "The （41） season to visit the city of Mumbai is the months in the middle of September and April. Around this time the rains and typhoons have stopped unleashing their power and the humidity levels are at their （42） minimal. Actually guests can visit at whatever time of the year. （43） summer months have a tendency to be too humid and hot, （44） a tour not extremely charming. But if you are arranging a business trip and will stay indoors and in a cooled solace, then the （45） doesn’t make a difference."
   },
   {
    "n": 46,

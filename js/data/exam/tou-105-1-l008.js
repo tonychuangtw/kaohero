@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Este camarero tiene muy mala leche, yo siempre le pido al otro, que es más amable.",
+   "q": "Este camarero 【tiene muy mala leche】, yo siempre le pido al otro, que es más amable.",
    "o": [
     "",
     "",

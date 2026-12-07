@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Rumah usang itu milik siapa? Perkataan berlawan bagi usang ialah ___.",
+   "q": "Rumah 【usang】 itu milik siapa? Perkataan berlawan bagi 【usang】 ialah ___.",
    "o": [
     "baharu",
     "cantik",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Hujan lebat turun ketika perlawanan itu berlangsung. Perkataan berlawan bagi lebat ialah ___.",
+   "q": "Hujan 【lebat】 turun ketika perlawanan itu berlangsung. Perkataan berlawan bagi 【lebat】 ialah ___.",
    "o": [
     "sedikit",
     "renyai",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Jangan bawa apa-apa yang anda tidak perlukan dalam perjalanan dan memasukkannya ke dalam bagasi. Fikirkan ia sebagai ruang lebihan untuk apa sahaja yang anda mungkin ingin beli sepanjang perjalanan.Perkataan yang sama makna dengan Fikirkan ialah:",
+   "q": "Jangan bawa apa-apa yang anda tidak perlukan dalam perjalanan dan memasukkannya ke dalam bagasi. 【Fikirkan】 ia sebagai ruang lebihan untuk apa sahaja yang anda mungkin ingin beli sepanjang perjalanan.Perkataan yang sama makna dengan 【Fikirkan】 ialah:",
    "o": [
     "Bincangkan",
     "Merenungkan",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d016'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Pernyataan di bawah adalah benar tentang cerita di atas, kecuali:",
+   "q": "Pernyataan di bawah adalah 【benar】 tentang cerita di atas, kecuali:",
    "o": [
     "Ibu penulis berasal dari Sarawak.",
     "Penulis berasal dari negara Singapura.",

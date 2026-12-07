@@ -602,7 +602,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c013'] = {
    ],
    "a": 2,
    "exp": "✅ (C) prevalent 意為「普遍的、最盛行的」，濕式自動撒水系統因管路常時充水隨時待命，是台灣及全球建築物最普遍設置的撒水系統類型。\n❌ (A) odd 意為「奇怪的、古怪的」，與濕式系統作為最標準、普遍的滅火設施語意相反。\n❌ (B) exceptional 意為「例外的、罕見出色的」，不能用來描述最普及大宗之常態配置。\n❌ (D) rare 意為「稀有的、罕見的」，與文章描述該系統最常見的意旨完全相左。\n📚 出處：專業英文與消防安全設備—自動撒水系統概論（prevalent）。",
-   "psg": "There are four basic types of automatic sprinkler systems in Taiwan, such as automatic wet pipe sprinkler system, automatic dry pipe sprinkler system, deluge system, and pre-action system. The automatic wet pipe sprinkler system is the most 42 type because it is permanently charged with water, meaning that it is always ready for a fire. When the liquid-filled bulb of the sprinkler reaches its predetermined temperature, it activates and water flows out of the orifice toward the 43 , causing the water to finely spray on the burning combustibles. A sprinkler’s 44 is determined in plunge tests with a uniform gas flow of constant temperature and velocity and can be used to predict the sprinkler’s activation time in a fire environment."
+   "psg": "There are four basic types of automatic sprinkler systems in Taiwan, such as automatic wet pipe sprinkler system, automatic dry pipe sprinkler system, deluge system, and pre-action system. The automatic wet pipe sprinkler system is the most （42） type because it is permanently charged with water, meaning that it is always ready for a fire. When the liquid-filled bulb of the sprinkler reaches its predetermined temperature, it activates and water flows out of the orifice toward the （43） , causing the water to finely spray on the burning combustibles. A sprinkler’s （44） is determined in plunge tests with a uniform gas flow of constant temperature and velocity and can be used to predict the sprinkler’s activation time in a fire environment."
   },
   {
    "n": 43,
@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c013'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 撒水頭動作時，水流自噴口噴出並衝擊迴水板（deflector），藉由迴水板阻擋將水流粉碎均勻分散成細水霧噴灑於可燃物上，故選 deflector。\n❌ (A) Nozzle 意為噴嘴或瞄子，此處水流係由放水口（orifice）噴向撒水頭前端的迴水板。\n❌ (B) sprinkler standpipe 意為撒水立管，水流是由立管供水流向噴頭，非自放水口流向立管。\n❌ (C) check valve 意為逆止閥，用於管路防止水流回流，非撒水頭前端分散水滴之構造。\n📚 出處：消防設備工程—自動撒水頭各部構造（Deflector 迴水板）。",
-   "psg": "There are four basic types of automatic sprinkler systems in Taiwan, such as automatic wet pipe sprinkler system, automatic dry pipe sprinkler system, deluge system, and pre-action system. The automatic wet pipe sprinkler system is the most 42 type because it is permanently charged with water, meaning that it is always ready for a fire. When the liquid-filled bulb of the sprinkler reaches its predetermined temperature, it activates and water flows out of the orifice toward the 43 , causing the water to finely spray on the burning combustibles. A sprinkler’s 44 is determined in plunge tests with a uniform gas flow of constant temperature and velocity and can be used to predict the sprinkler’s activation time in a fire environment."
+   "psg": "There are four basic types of automatic sprinkler systems in Taiwan, such as automatic wet pipe sprinkler system, automatic dry pipe sprinkler system, deluge system, and pre-action system. The automatic wet pipe sprinkler system is the most （42） type because it is permanently charged with water, meaning that it is always ready for a fire. When the liquid-filled bulb of the sprinkler reaches its predetermined temperature, it activates and water flows out of the orifice toward the （43） , causing the water to finely spray on the burning combustibles. A sprinkler’s （44） is determined in plunge tests with a uniform gas flow of constant temperature and velocity and can be used to predict the sprinkler’s activation time in a fire environment."
   },
   {
    "n": 44,
@@ -632,7 +632,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c013'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 反應時間指數（Response Time Index, RTI）係在恆溫恆速風洞中進行投入試驗（plunge test）測定，為評估撒水頭感熱動作時間之核心指標。\n❌ (B) discharge pressure 指出水放水壓力，為水力學測量值，非由氣流投入試驗測定動作時間。\n❌ (C) flow rate 指出水流量，與噴頭口徑及水壓相關，並非評估感熱反應速率之指數。\n❌ (D) K-factor 為撒水頭放水係數（Q = K × √P），用於水力計算放水量，非熱反應速度指標。\n📚 出處：火災學與自動撒水設備—反應時間指數（RTI）。",
-   "psg": "There are four basic types of automatic sprinkler systems in Taiwan, such as automatic wet pipe sprinkler system, automatic dry pipe sprinkler system, deluge system, and pre-action system. The automatic wet pipe sprinkler system is the most 42 type because it is permanently charged with water, meaning that it is always ready for a fire. When the liquid-filled bulb of the sprinkler reaches its predetermined temperature, it activates and water flows out of the orifice toward the 43 , causing the water to finely spray on the burning combustibles. A sprinkler’s 44 is determined in plunge tests with a uniform gas flow of constant temperature and velocity and can be used to predict the sprinkler’s activation time in a fire environment."
+   "psg": "There are four basic types of automatic sprinkler systems in Taiwan, such as automatic wet pipe sprinkler system, automatic dry pipe sprinkler system, deluge system, and pre-action system. The automatic wet pipe sprinkler system is the most （42） type because it is permanently charged with water, meaning that it is always ready for a fire. When the liquid-filled bulb of the sprinkler reaches its predetermined temperature, it activates and water flows out of the orifice toward the （43） , causing the water to finely spray on the burning combustibles. A sprinkler’s （44） is determined in plunge tests with a uniform gas flow of constant temperature and velocity and can be used to predict the sprinkler’s activation time in a fire environment."
   },
   {
    "n": 45,
@@ -647,7 +647,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c013'] = {
    ],
    "a": 3,
    "exp": "✅ (D) safety tips 為英語固定慣用語，意為「安全小要訣、安全建議」，文章接續列舉多項入住飯店之防火注意事項，符合語境。\n❌ (A) proverbs 意為「民間諺語、格言」，與後文具體務實的飯店防火安全檢查要訣不符。\n❌ (B) hints 意為「模糊的提示、暗號」，消防安全指導原則直接明瞭，非暗中提示。\n❌ (C) secrets 意為「秘密」，防火安全避難常識為公開推廣之常識，並非秘密。\n📚 出處：生活與專業英文—常用名詞搭配（fire safety tips）。",
-   "psg": "When you travel and stay in a hotel, it is important to become familiar with your surroundings. The following fire safety 45 are useful to assist you in preparing for traveling. First, when making your 46 , ask if the hotel or motel has smoke alarms and an automatic fire sprinkler system. Second, when traveling, take a flashlight with you. Third, read the 47 carefully. If one is not posted in your room, request one from the front desk. Finally, locate the two exits nearest your room."
+   "psg": "When you travel and stay in a hotel, it is important to become familiar with your surroundings. The following fire safety （45） are useful to assist you in preparing for traveling. First, when making your （46） , ask if the hotel or motel has smoke alarms and an automatic fire sprinkler system. Second, when traveling, take a flashlight with you. Third, read the （47） carefully. If one is not posted in your room, request one from the front desk. Finally, locate the two exits nearest your room."
   },
   {
    "n": 46,
@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c013'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 英文預訂旅館房間之標準慣用語為「make reservations」（訂房），於訂房時順帶確認旅館是否設置火警探測器與撒水系統，完全契合文意。\n❌ (A) order 用於商品訂貨或餐廳點餐，預約飯店住宿不用 make order。\n❌ (C) demands 意為「強烈要求」，非預約訂房之正常用語。\n❌ (D) consideration 意為「考慮、深思」，無法與 make 搭配表示向飯店訂房之動作。\n📚 出處：英語慣用語—預約訂房（make reservations）。",
-   "psg": "When you travel and stay in a hotel, it is important to become familiar with your surroundings. The following fire safety 45 are useful to assist you in preparing for traveling. First, when making your 46 , ask if the hotel or motel has smoke alarms and an automatic fire sprinkler system. Second, when traveling, take a flashlight with you. Third, read the 47 carefully. If one is not posted in your room, request one from the front desk. Finally, locate the two exits nearest your room."
+   "psg": "When you travel and stay in a hotel, it is important to become familiar with your surroundings. The following fire safety （45） are useful to assist you in preparing for traveling. First, when making your （46） , ask if the hotel or motel has smoke alarms and an automatic fire sprinkler system. Second, when traveling, take a flashlight with you. Third, read the （47） carefully. If one is not posted in your room, request one from the front desk. Finally, locate the two exits nearest your room."
   },
   {
    "n": 47,
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c013'] = {
    ],
    "a": 2,
    "exp": "✅ (C) evacuation plan 意為「避難逃生計畫（路線圖）」，飯店客房通常張貼逃生避難圖，且後文緊接著提醒尋找離房間最近的兩個逃生出口，前後呼應。\n❌ (A) telephone directory 指電話號碼簿，無法提供火警時尋找逃生出口之指引。\n❌ (B) introduction to all facilities 指全館設施介紹手冊，非客房門後必備之避難路線指示圖。\n❌ (D) guidelines to use elevators 指電梯搭乘指引，火災時嚴禁搭乘電梯，不可作為避難引導。\n📚 出處：旅宿消防安全—客房避難逃生路線圖（Evacuation Plan）。",
-   "psg": "When you travel and stay in a hotel, it is important to become familiar with your surroundings. The following fire safety 45 are useful to assist you in preparing for traveling. First, when making your 46 , ask if the hotel or motel has smoke alarms and an automatic fire sprinkler system. Second, when traveling, take a flashlight with you. Third, read the 47 carefully. If one is not posted in your room, request one from the front desk. Finally, locate the two exits nearest your room."
+   "psg": "When you travel and stay in a hotel, it is important to become familiar with your surroundings. The following fire safety （45） are useful to assist you in preparing for traveling. First, when making your （46） , ask if the hotel or motel has smoke alarms and an automatic fire sprinkler system. Second, when traveling, take a flashlight with you. Third, read the （47） carefully. If one is not posted in your room, request one from the front desk. Finally, locate the two exits nearest your room."
   },
   {
    "n": 48,
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c013'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 火災在科學與消防上之定義即為「失去控制的火（an uncontrolled fire）」，火警警報旨在偵測到失控火勢時立即警示人員逃生，符合定義。\n❌ (A) an expected fire 意為「預期中的火」，火災通常是突發失控之危害，非預期火勢。\n❌ (B) a wanted fire 意為「被需要的火」（如爐火、取暖火源），消防安全警報非針對受控之正常用火。\n❌ (D) a hated fire 意為「令人厭惡的火」，為情緒化形容詞，非消防工程之客觀科學術語。\n📚 出處：火災學—火災之科學定義（Uncontrolled Fire）。",
-   "psg": "Fire safety refers to precautions that are taken to prevent or reduce the likelihood of a fire that may result in death, injury, or property damage, alert those in a structure to the presence of 48 in the event one occurs, better enable those threatened by a fire to survive in and evacuate from affected areas, or to reduce the damage caused by a fire. Fire safety measures include those that are planned during the construction of a building or implemented in structures that are already standing, and those that 49 occupants of the building. 50 fire safety are referred to as fire hazards. A fire hazard may include a situation that increases the likelihood a fire may start or may impede escape in the event a fire occurs."
+   "psg": "Fire safety refers to precautions that are taken to prevent or reduce the likelihood of a fire that may result in death, injury, or property damage, alert those in a structure to the presence of （48） in the event one occurs, better enable those threatened by a fire to survive in and evacuate from affected areas, or to reduce the damage caused by a fire. Fire safety measures include those that are planned during the construction of a building or implemented in structures that are already standing, and those that （49） occupants of the building. （50） fire safety are referred to as fire hazards. A fire hazard may include a situation that increases the likelihood a fire may start or may impede escape in the event a fire occurs."
   },
   {
    "n": 49,
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c013'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 關係代名詞 that 代替先行詞 those（防火安全措施 measures），措施是「被教導傳授給」建築物內部人員，文法上須使用被動語態 are taught to。\n❌ (B) teach 為原形主動動詞，安全措施本身不會主動教導人，語態不合。\n❌ (C) taught 缺少 be 動詞，無法在 that 子句中獨立充當被動語態的完整動詞片語。\n❌ (D) are teaching to 為現在進行式主動語態，主詞為無生命之措施，無法主動進行教學動作。\n📚 出處：英文法—關係子句與被動語態（be taught to）。",
-   "psg": "Fire safety refers to precautions that are taken to prevent or reduce the likelihood of a fire that may result in death, injury, or property damage, alert those in a structure to the presence of 48 in the event one occurs, better enable those threatened by a fire to survive in and evacuate from affected areas, or to reduce the damage caused by a fire. Fire safety measures include those that are planned during the construction of a building or implemented in structures that are already standing, and those that 49 occupants of the building. 50 fire safety are referred to as fire hazards. A fire hazard may include a situation that increases the likelihood a fire may start or may impede escape in the event a fire occurs."
+   "psg": "Fire safety refers to precautions that are taken to prevent or reduce the likelihood of a fire that may result in death, injury, or property damage, alert those in a structure to the presence of （48） in the event one occurs, better enable those threatened by a fire to survive in and evacuate from affected areas, or to reduce the damage caused by a fire. Fire safety measures include those that are planned during the construction of a building or implemented in structures that are already standing, and those that （49） occupants of the building. （50） fire safety are referred to as fire hazards. A fire hazard may include a situation that increases the likelihood a fire may start or may impede escape in the event a fire occurs."
   },
   {
    "n": 50,
@@ -722,7 +722,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c013'] = {
    ],
    "a": 0,
    "exp": "✅ (A) Threats to 意為「對……構成的威脅」，全句意為「對消防安全構成威脅之事物（Threats to fire safety）被稱為火災危害因子（fire hazards）」，符合定義。\n❌ (B) Likelihood of 意為「……的可能性」，代入後語意無法與火災危害因子之定義相符。\n❌ (C) Progress of 意為「……的進展」，與造成火災危險之危害因子語意無涉。\n❌ (D) Enhancement 意為「增強、提升」，增加消防安全是安全措施，絕非危害因子。\n📚 出處：消防安全學辭彙—火災危害（Fire Hazards / Threats to Fire Safety）。",
-   "psg": "Fire safety refers to precautions that are taken to prevent or reduce the likelihood of a fire that may result in death, injury, or property damage, alert those in a structure to the presence of 48 in the event one occurs, better enable those threatened by a fire to survive in and evacuate from affected areas, or to reduce the damage caused by a fire. Fire safety measures include those that are planned during the construction of a building or implemented in structures that are already standing, and those that 49 occupants of the building. 50 fire safety are referred to as fire hazards. A fire hazard may include a situation that increases the likelihood a fire may start or may impede escape in the event a fire occurs."
+   "psg": "Fire safety refers to precautions that are taken to prevent or reduce the likelihood of a fire that may result in death, injury, or property damage, alert those in a structure to the presence of （48） in the event one occurs, better enable those threatened by a fire to survive in and evacuate from affected areas, or to reduce the damage caused by a fire. Fire safety measures include those that are planned during the construction of a building or implemented in structures that are already standing, and those that （49） occupants of the building. （50） fire safety are referred to as fire hazards. A fire hazard may include a situation that increases the likelihood a fire may start or may impede escape in the event a fire occurs."
   }
  ]
 };

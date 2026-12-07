@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['law-108-1-law2b'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following is not one of the types of tort law in common law?",
+   "q": "Which of the following is 【not】 one of the types of tort law in common law?",
    "o": [
     "negligence",
     "intentional torts",

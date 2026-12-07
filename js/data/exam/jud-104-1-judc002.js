@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['jud-104-1-judc002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 「be balanced on」意為「平衡地放在…上」；句意：島民說世界被平放在一隻豬的背上，符合神話描述。\n❌ (A) 「engaged」是忙於、訂婚，「be engaged on the back of a pig」語意不通。\n❌ (C) 「massaged」是被按摩，世界不會「被按摩在豬背上」。\n❌ (D) 「shadowed」是被遮蔽、被跟蹤，不合文意。\n📚 出處：英文克漏字－字彙（be balanced on 平衡置於…之上）",
-   "psg": "On the Indonesian island of Sulawesi there is a myth about earthquakes. The islanders say that the world is 46 on the back of a pig. When the pig’s back becomes 47 , it rubs against a giant palm tree. The world then rolls and shakes, as it 48 in an earthquake. The pig grunts 49 happiness as it scratches its back. These grunts are the loud rumbles that can be heard 50 there is an earthquake."
+   "psg": "On the Indonesian island of Sulawesi there is a myth about earthquakes. The islanders say that the world is （46） on the back of a pig. When the pig’s back becomes （47） , it rubs against a giant palm tree. The world then rolls and shakes, as it （48） in an earthquake. The pig grunts （49） happiness as it scratches its back. These grunts are the loud rumbles that can be heard （50） there is an earthquake."
   },
   {
    "n": 47,
@@ -672,7 +672,7 @@ window.APP_EXAM_PAPERS['jud-104-1-judc002'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「itchy」意為「發癢的」；後文說豬會去樹上「摩擦」並抓背，表示背部發癢才會這樣做。\n❌ (B) 「sore」是痠痛的，痠痛時不會去磨蹭樹，且與後文「抓背時開心地哼叫」不符。\n❌ (C) 「tender」是觸痛、敏感的，碰到會痛，與去摩擦樹幹的行為矛盾。\n❌ (D) 「hurt」是受傷的，與後文抓背而感到快樂的情境不符。\n📚 出處：英文克漏字－上下文推論（itchy 癢的；rub against 磨蹭）",
-   "psg": "On the Indonesian island of Sulawesi there is a myth about earthquakes. The islanders say that the world is 46 on the back of a pig. When the pig’s back becomes 47 , it rubs against a giant palm tree. The world then rolls and shakes, as it 48 in an earthquake. The pig grunts 49 happiness as it scratches its back. These grunts are the loud rumbles that can be heard 50 there is an earthquake."
+   "psg": "On the Indonesian island of Sulawesi there is a myth about earthquakes. The islanders say that the world is （46） on the back of a pig. When the pig’s back becomes （47） , it rubs against a giant palm tree. The world then rolls and shakes, as it （48） in an earthquake. The pig grunts （49） happiness as it scratches its back. These grunts are the loud rumbles that can be heard （50） there is an earthquake."
   },
   {
    "n": 48,
@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['jud-104-1-judc002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「does」為代動詞，代替前面的一般動詞 rolls and shakes，避免重複；句意：世界翻滾搖晃，就像地震時那樣。\n❌ (A) 「is」是 be 動詞，不能代替一般動詞 rolls and shakes。\n❌ (B) 「has」用於代替完成式或 have 動詞，前句不是完成式。\n❌ (C) 「can」是情態助動詞，前句未使用 can，不能用來代替。\n📚 出處：英文文法－代動詞（do／does／did 代替前述一般動詞）",
-   "psg": "On the Indonesian island of Sulawesi there is a myth about earthquakes. The islanders say that the world is 46 on the back of a pig. When the pig’s back becomes 47 , it rubs against a giant palm tree. The world then rolls and shakes, as it 48 in an earthquake. The pig grunts 49 happiness as it scratches its back. These grunts are the loud rumbles that can be heard 50 there is an earthquake."
+   "psg": "On the Indonesian island of Sulawesi there is a myth about earthquakes. The islanders say that the world is （46） on the back of a pig. When the pig’s back becomes （47） , it rubs against a giant palm tree. The world then rolls and shakes, as it （48） in an earthquake. The pig grunts （49） happiness as it scratches its back. These grunts are the loud rumbles that can be heard （50） there is an earthquake."
   },
   {
    "n": 49,
@@ -702,7 +702,7 @@ window.APP_EXAM_PAPERS['jud-104-1-judc002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「with happiness」表示伴隨的情緒，意為「開心地」；句意：豬抓背時開心地發出哼聲。\n❌ (A) 「in happiness」表示處於幸福的狀態，不用來修飾發出聲音的情緒原因。\n❌ (B) 「at」表示對某事的反應（如 at the news），不接 happiness 表伴隨情緒。\n❌ (D) 「down」表方向，「grunt down happiness」語意不通。\n📚 出處：英文文法－介係詞（with＋情緒名詞表伴隨狀態）",
-   "psg": "On the Indonesian island of Sulawesi there is a myth about earthquakes. The islanders say that the world is 46 on the back of a pig. When the pig’s back becomes 47 , it rubs against a giant palm tree. The world then rolls and shakes, as it 48 in an earthquake. The pig grunts 49 happiness as it scratches its back. These grunts are the loud rumbles that can be heard 50 there is an earthquake."
+   "psg": "On the Indonesian island of Sulawesi there is a myth about earthquakes. The islanders say that the world is （46） on the back of a pig. When the pig’s back becomes （47） , it rubs against a giant palm tree. The world then rolls and shakes, as it （48） in an earthquake. The pig grunts （49） happiness as it scratches its back. These grunts are the loud rumbles that can be heard （50） there is an earthquake."
   },
   {
    "n": 50,
@@ -717,7 +717,7 @@ window.APP_EXAM_PAPERS['jud-104-1-judc002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 「when」引導時間副詞子句，意為「當…時」；句意：這些哼聲就是發生地震時可以聽到的巨大隆隆聲。\n❌ (A) 「what」引導名詞子句，不能放在完整句子後當副詞子句。\n❌ (C) 「which」為關係代名詞，須在子句中當主詞或受詞，但 there is an earthquake 已是完整子句。\n❌ (D) 「whether」意為「是否」，引導名詞子句，語意不合。\n📚 出處：英文文法－連接詞（when 引導時間副詞子句）",
-   "psg": "On the Indonesian island of Sulawesi there is a myth about earthquakes. The islanders say that the world is 46 on the back of a pig. When the pig’s back becomes 47 , it rubs against a giant palm tree. The world then rolls and shakes, as it 48 in an earthquake. The pig grunts 49 happiness as it scratches its back. These grunts are the loud rumbles that can be heard 50 there is an earthquake."
+   "psg": "On the Indonesian island of Sulawesi there is a myth about earthquakes. The islanders say that the world is （46） on the back of a pig. When the pig’s back becomes （47） , it rubs against a giant palm tree. The world then rolls and shakes, as it （48） in an earthquake. The pig grunts （49） happiness as it scratches its back. These grunts are the loud rumbles that can be heard （50） there is an earthquake."
   }
  ]
 };

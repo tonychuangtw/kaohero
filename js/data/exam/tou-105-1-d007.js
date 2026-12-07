@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Welche Aussage ist nicht richtig?",
+   "q": "Welche Aussage ist 【nicht】 richtig?",
    "o": [
     "Seit einigen Jahren sind neue Lesegeräte in Deutschland zu kaufen.",
     "Neue Lesegeräte haben das Leseverhalten der Deutschen verändert.",

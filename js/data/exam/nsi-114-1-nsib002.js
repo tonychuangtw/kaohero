@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib002'] = {
     "much"
    ],
    "a": 0,
-   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is 41 quick to doubt herself. She takes life seriously: when 42 laugh, she only smiles. She can’t remember ever really having 43 . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being 44 for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different 45 me.”",
+   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is （41） quick to doubt herself. She takes life seriously: when （42） laugh, she only smiles. She can’t remember ever really having （43） . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being （44） for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different （45） me.”",
    "exp": "✅ (A) 前句說珊蒂容易受傷，本句補充她「也」很容易懷疑自己。「also」放在「is」之後，表示這兩項特質並存。\n❌ (B) 「never」表示「從不」，會把容易自我懷疑這項特質否定掉。\n❌ (C) 「rarely」表示「很少」，與上下文強調她敏感、缺乏自信的描述不合。\n❌ (D) 「much」可修飾比較級，如「much quicker」，此處不能直接修飾「quick」。\n📚 出處：英文文法「附加副詞 also 的語意與位置」"
   },
   {
@@ -602,7 +602,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib002'] = {
     "the other"
    ],
    "a": 1,
-   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is 41 quick to doubt herself. She takes life seriously: when 42 laugh, she only smiles. She can’t remember ever really having 43 . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being 44 for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different 45 me.”",
+   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is （41） quick to doubt herself. She takes life seriously: when （42） laugh, she only smiles. She can’t remember ever really having （43） . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being （44） for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different （45） me.”",
    "exp": "✅ (B) 「others」可獨立作複數主詞，泛指「其他人」。「when others laugh, she only smiles」用別人的大笑對照珊蒂的微笑。\n❌ (A) 「another」單獨作主詞指另一個人，動詞應用「laughs」。\n❌ (C) 「ones」用來代替前面提過的複數可數名詞，此處沒有相應的先行詞。\n❌ (D) 「the other」單獨使用通常指兩者中的另一個，文中沒有指定這樣的一對人物。\n📚 出處：英文文法「不定代名詞 another、the other 與 others」"
   },
   {
@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib002'] = {
     "figure"
    ],
    "a": 1,
-   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is 41 quick to doubt herself. She takes life seriously: when 42 laugh, she only smiles. She can’t remember ever really having 43 . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being 44 for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different 45 me.”",
+   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is （41） quick to doubt herself. She takes life seriously: when （42） laugh, she only smiles. She can’t remember ever really having （43） . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being （44） for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different （45） me.”",
    "exp": "✅ (B) 「have fun」意為「玩得開心」。珊蒂想不起自己曾真正開心過，呼應下句所說的「對她而言，生活就是要忍受的事」。\n❌ (A) 「face」指臉或面子，無法表達享受生活的感受。\n❌ (C) 「failure」指失敗，文中談的是她缺少快樂，沒有提到成敗。\n❌ (D) 「figure」若指身材或人物，是可數名詞，單數通常需要冠詞，語意也不合。\n📚 出處：英文詞彙「固定搭配 have fun」"
   },
   {
@@ -632,7 +632,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib002'] = {
     "granted"
    ],
    "a": 2,
-   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is 41 quick to doubt herself. She takes life seriously: when 42 laugh, she only smiles. She can’t remember ever really having 43 . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being 44 for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different 45 me.”",
+   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is （41） quick to doubt herself. She takes life seriously: when （42） laugh, she only smiles. She can’t remember ever really having （43） . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being （44） for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different （45） me.”",
    "exp": "✅ (C) 「be treated for＋疾病」表示因某種疾病接受治療。「was being treated for depression」指報導中的人當時正在接受憂鬱症治療。\n❌ (A) 「entertained」意為受到款待或逗樂，沒有接受治療的意思。\n❌ (B) 「developed」指被開發或培養，與病人接受治療的語境不合。\n❌ (D) 「granted」意為獲准或獲授予，句中沒有說此人獲准做什麼或得到什麼。\n📚 出處：英文文法「過去進行式的被動語態與 be treated for 的用法」"
   },
   {
@@ -647,7 +647,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib002'] = {
     "like"
    ],
    "a": 2,
-   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is 41 quick to doubt herself. She takes life seriously: when 42 laugh, she only smiles. She can’t remember ever really having 43 . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being 44 for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different 45 me.”",
+   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is （41） quick to doubt herself. She takes life seriously: when （42） laugh, she only smiles. She can’t remember ever really having （43） . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being （44） for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different （45） me.”",
    "exp": "✅ (C) 「different from＋比較對象」表示「與……不同」。加上前面的否定，整句是說其他憂鬱症患者看起來和珊蒂沒有多大差別。\n❌ (A) 「as」可用於「the same as」，表示相同，此處不能接在「different」後引出比較對象。\n❌ (B) 「except」表示「除了」，用來排除某人或某物。\n❌ (D) 「like」可表示「像」，如「seem like me」，但不能在此接於「different」之後。\n📚 出處：英文文法「形容詞與介系詞搭配 different from」"
   },
   {
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 開頭說書中有好幾篇文章，先介紹其中一篇，再用「Another passage」引出另外一篇，接續說明它的主題。\n❌ (A) 「One」可用來首次引出一篇，此處接在已介紹的一篇之後，缺少「另外」的語意。\n❌ (B) 「Each」指每一篇，會變成所有文章都討論同一主題。\n❌ (D) 「The other」指特定的另一篇，本文未將文章限定為兩篇。\n📚 出處：英語限定詞「one」與「another」的篇章銜接",
-   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. 46 passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself 47 many forms. 48 language is not the same as spoken language. Some communication systems 49 the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, 50 Deborah Tannen, there seem to be important differences between the languages of men and women."
+   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. （46） passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself （47） many forms. （48） language is not the same as spoken language. Some communication systems （49） the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, （50） Deborah Tannen, there seem to be important differences between the languages of men and women."
   },
   {
    "n": 47,
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 「take many forms」意為呈現多種形式。主詞「human language」是單數，因此用「takes」，並銜接下文的書面語與口語。\n❌ (A) 「speaks」意為說話，不能搭配「many forms」表示呈現多種形式。\n❌ (C) 「causes」表示造成，與此處描述語言本身的形式不合。\n❌ (D) 「finishes」意為完成或結束，無法表達語言形式多樣。\n📚 出處：英語動詞搭配「take many forms」",
-   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. 46 passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself 47 many forms. 48 language is not the same as spoken language. Some communication systems 49 the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, 50 Deborah Tannen, there seem to be important differences between the languages of men and women."
+   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. （46） passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself （47） many forms. （48） language is not the same as spoken language. Some communication systems （49） the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, （50） Deborah Tannen, there seem to be important differences between the languages of men and women."
   },
   {
    "n": 48,
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「written language」是書面語，與後面的「spoken language」（口語）分別透過文字、聲音表達，正好說明語言有不同形式。\n❌ (A) 「second language」是第二語言，也可以用口語表達。\n❌ (B) 「native language」是母語，說明習得背景，沒有指出表達方式。\n❌ (C) 「foreign language」是外語，同樣有書面與口語形式。\n📚 出處：英語詞義對照「written language」與「spoken language」",
-   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. 46 passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself 47 many forms. 48 language is not the same as spoken language. Some communication systems 49 the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, 50 Deborah Tannen, there seem to be important differences between the languages of men and women."
+   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. （46） passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself （47） many forms. （48） language is not the same as spoken language. Some communication systems （49） the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, （50） Deborah Tannen, there seem to be important differences between the languages of men and women."
   },
   {
    "n": 49,
@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 「such as」意為例如。前面是「溝通系統」這個類別，後面的摩斯電碼與美國手語是兩個實例。\n❌ (A) 「at first」意為起初，用於交代時間順序。\n❌ (C) 「in contrast」意為相較之下，用於指出差異，此處只在列舉例子。\n❌ (D) 「by definition」意為依定義而言，後面的兩個例子並非溝通系統的定義。\n📚 出處：英語舉例片語「such as」",
-   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. 46 passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself 47 many forms. 48 language is not the same as spoken language. Some communication systems 49 the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, 50 Deborah Tannen, there seem to be important differences between the languages of men and women."
+   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. （46） passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself （47） many forms. （48） language is not the same as spoken language. Some communication systems （49） the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, （50） Deborah Tannen, there seem to be important differences between the languages of men and women."
   },
   {
    "n": 50,
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「according to」接人名表示「根據某人的說法」。作者藉此交代，關於男女用語差異的觀點來自黛博拉・坦嫩。\n❌ (A) 「owing to」意為由於，會將研究者誤當成造成語言差異的原因。\n❌ (B) 「opposite to」表示位置相對或性質相反，不能用來引述觀點。\n❌ (C) 「belonging to」意為屬於，表達歸屬關係，不能標示說法來源。\n📚 出處：英語引述觀點的介系詞片語「according to」",
-   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. 46 passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself 47 many forms. 48 language is not the same as spoken language. Some communication systems 49 the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, 50 Deborah Tannen, there seem to be important differences between the languages of men and women."
+   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. （46） passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself （47） many forms. （48） language is not the same as spoken language. Some communication systems （49） the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, （50） Deborah Tannen, there seem to be important differences between the languages of men and women."
   }
  ]
 };

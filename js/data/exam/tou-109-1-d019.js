@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Aşağıdakilerden hangisinde çoğul eki yanlış yazılmıştır?",
+   "q": "Aşağıdakilerden hangisinde çoğul eki 【yanlış】 yazılmıştır?",
    "o": [
     "Kalemler",
     "Silgiler",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Aşağıdaki saatlerden hangisinin yazımı yanlıştır?",
+   "q": "Aşağıdaki saatlerden hangisinin yazımı 【yanlıştır】?",
    "o": [
     "02.20 = Saat, ikiye yirmi var.",
     "03.55 = Saat, dörde beş var.",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Yaz tatili için teyzemin evine gittim. Teyzemin çocukları ile top oynadık. Altı çizili kelimelerin yerine hangisi gelebilir?",
+   "q": "Yaz tatili için teyzemin evine gittim. 【Teyzemin çocukları】 ile top oynadık. Altı çizili kelimelerin yerine hangisi gelebilir?",
    "o": [
     "Arkadaşlarım",
     "Kuzenlerim",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Aşağıdaki kelimelerden hangisi yanlış yazılmıştır?",
+   "q": "Aşağıdaki kelimelerden hangisi 【yanlış】 yazılmıştır?",
    "o": [
     "dişçi",
     "futbolcu",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Aşağıdakilerden hangisi haftanın günlerinden değildir?",
+   "q": "Aşağıdakilerden hangisi haftanın günlerinden 【değildir】?",
    "o": [
     "Pazartesi",
     "Cuma",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Aşağıdakilerden hangisi çileğin faydalarından biri değildir?",
+   "q": "Aşağıdakilerden hangisi çileğin faydalarından biri 【değildir】?",
    "o": [
     "Kanı temizler.",
     "Yaprakları ve kökleri kanser tedavisinde kullanılır.",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Aşağıdakilerden hangisi Türkiye’de yetiştirilen çilek çeşitlerinden değildir?",
+   "q": "Aşağıdakilerden hangisi Türkiye’de yetiştirilen çilek çeşitlerinden 【değildir?】",
    "o": [
     "Ada çileği",
     "Yabani çilek",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Aşağıdakilerden hangisi çilek seçerken dikkat etmemiz gereken özelliklerden biri değildir?",
+   "q": "Aşağıdakilerden hangisi çilek seçerken dikkat etmemiz gereken özelliklerden biri 【değildir】?",
    "o": [
     "Parlak olması.",
     "Saplarının canlı olması.",

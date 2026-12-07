@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
     "signs"
    ],
    "a": 1,
-   "psg": "Fires in dwellings are a serious public policy problem. Approximately 80 percent of all fire 44 worldwide are the result of fires that originate in a 45 occupancy. Since homes are historically the place where occupants are most vulnerable and have offered the least amount of fire 46 to their occupants, this should come as no surprise. Moreover, research has revealed that changes in materials used for furnishing, building materials and components, and construction methods have resulted in the potential for an increased level of hazard from a/an 47 dwelling fire.",
+   "psg": "Fires in dwellings are a serious public policy problem. Approximately 80 percent of all fire （44） worldwide are the result of fires that originate in a （45） occupancy. Since homes are historically the place where occupants are most vulnerable and have offered the least amount of fire （46） to their occupants, this should come as no surprise. Moreover, research has revealed that changes in materials used for furnishing, building materials and components, and construction methods have resulted in the potential for an increased level of hazard from a/an （47） dwelling fire.",
    "exp": "✅ (B) 「fatalities」意為「死亡人數」。「fire fatalities」指火災死亡人數，全句為「全球約 80% 的火災死亡人數，是由起火於住宅的火災造成」，與下文「住宅是居住者最脆弱之處」語意相符。\n❌ (A) 「ways」意為「方法、途徑」，「fire ways」不成詞，無法說明「80% 是住宅火災造成」的統計對象。\n❌ (C) 「weights」意為「重量」，「火災重量」與統計比例、公共政策問題的語意無關。\n❌ (D) 「signs」意為「跡象、標誌」，「火災跡象的 80% 由住宅火災造成」語意不通。\n📚 出處：克漏字—名詞語意判斷，消防常用詞彙「fire fatalities（火災死亡人數）」。"
   },
   {
@@ -644,7 +644,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
     "potential"
    ],
    "a": 0,
-   "psg": "Fires in dwellings are a serious public policy problem. Approximately 80 percent of all fire 44 worldwide are the result of fires that originate in a 45 occupancy. Since homes are historically the place where occupants are most vulnerable and have offered the least amount of fire 46 to their occupants, this should come as no surprise. Moreover, research has revealed that changes in materials used for furnishing, building materials and components, and construction methods have resulted in the potential for an increased level of hazard from a/an 47 dwelling fire.",
+   "psg": "Fires in dwellings are a serious public policy problem. Approximately 80 percent of all fire （44） worldwide are the result of fires that originate in a （45） occupancy. Since homes are historically the place where occupants are most vulnerable and have offered the least amount of fire （46） to their occupants, this should come as no surprise. Moreover, research has revealed that changes in materials used for furnishing, building materials and components, and construction methods have resulted in the potential for an increased level of hazard from a/an （47） dwelling fire.",
    "exp": "✅ (A) 「residential」意為「住宅的」，「residential occupancy」為消防法規用語「住宅類場所」，呼應首句「dwellings（住宅）」與下句「homes（家）」，前後文一致。\n❌ (B) 「commercial」意為「商業的」，商業場所與本段討論的住宅火災主題不符。\n❌ (C) 「presidential」意為「總統的」，與火災發生的場所類型無關，屬形近字干擾。\n❌ (D) 「potential」意為「潛在的」，「潛在的場所」語意空泛，無法對應文中的住宅主題。\n📚 出處：克漏字—形容詞語意與上下文呼應，消防用語「residential occupancy（住宅類場所）」。"
   },
   {
@@ -659,7 +659,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
     "protection"
    ],
    "a": 3,
-   "psg": "Fires in dwellings are a serious public policy problem. Approximately 80 percent of all fire 44 worldwide are the result of fires that originate in a 45 occupancy. Since homes are historically the place where occupants are most vulnerable and have offered the least amount of fire 46 to their occupants, this should come as no surprise. Moreover, research has revealed that changes in materials used for furnishing, building materials and components, and construction methods have resulted in the potential for an increased level of hazard from a/an 47 dwelling fire.",
+   "psg": "Fires in dwellings are a serious public policy problem. Approximately 80 percent of all fire （44） worldwide are the result of fires that originate in a （45） occupancy. Since homes are historically the place where occupants are most vulnerable and have offered the least amount of fire （46） to their occupants, this should come as no surprise. Moreover, research has revealed that changes in materials used for furnishing, building materials and components, and construction methods have resulted in the potential for an increased level of hazard from a/an （47） dwelling fire.",
    "exp": "✅ (D) 「protection」意為「保護、防護」，「fire protection」即「火災防護」。句意為「住宅向來是居住者最脆弱、且提供最少防火保護的地方」，與「most vulnerable」相呼應。\n❌ (A) 「infidelity」意為「不忠、背叛」，「火災不忠」語意不通。\n❌ (B) 「reliance」意為「依賴」，「提供火災依賴給居住者」不合邏輯，且 offer 的受詞應為可提供之物。\n❌ (C) 「encouragement」意為「鼓勵」，「提供火災鼓勵」與住宅防火的語意無關。\n📚 出處：克漏字—名詞語意判斷，消防常用詞彙「fire protection（火災防護）」。"
   },
   {
@@ -674,7 +674,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
     "extinguished"
    ],
    "a": 1,
-   "psg": "Fires in dwellings are a serious public policy problem. Approximately 80 percent of all fire 44 worldwide are the result of fires that originate in a 45 occupancy. Since homes are historically the place where occupants are most vulnerable and have offered the least amount of fire 46 to their occupants, this should come as no surprise. Moreover, research has revealed that changes in materials used for furnishing, building materials and components, and construction methods have resulted in the potential for an increased level of hazard from a/an 47 dwelling fire.",
+   "psg": "Fires in dwellings are a serious public policy problem. Approximately 80 percent of all fire （44） worldwide are the result of fires that originate in a （45） occupancy. Since homes are historically the place where occupants are most vulnerable and have offered the least amount of fire （46） to their occupants, this should come as no surprise. Moreover, research has revealed that changes in materials used for furnishing, building materials and components, and construction methods have resulted in the potential for an increased level of hazard from a/an （47） dwelling fire.",
    "exp": "✅ (B) 「accidental」意為「意外的」，「accidental dwelling fire」指「意外發生的住宅火災」，相對於縱火，為消防統計常見分類；句意為家具、建材改變使意外住宅火災的危害提高。\n❌ (A) 「incidental」意為「附帶的、次要的」，修飾火災語意不當。\n❌ (C) 「coincidental」意為「巧合的」，「巧合的住宅火災」不合消防用語與文意。\n❌ (D) 「extinguished」意為「已撲滅的」，已撲滅的火災不會產生增加的危害，與句意矛盾。\n📚 出處：克漏字—形容詞語意辨析（形近字 incidental／accidental／coincidental），消防用語「accidental fire（意外火災）」。"
   },
   {
@@ -690,7 +690,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
    ],
    "a": 1,
    "exp": "✅ (B) evacuate 意為「疏散、撤離」，句意指鐵道係供列車於發生緊急狀況需要「疏散列車（evacuate a train）」時，乘客之避難逃生途徑。\n❌ (A) infuse 意為注入、灌注，與疏散乘客離開列車之語意不合。\n❌ (C) appeal 意為呼籲、吸引，無法與列車搭配作為逃生動作。\n❌ (D) operate 意為操作、運轉，避難逃生途徑係於緊急撤離時使用而非日常運轉列車。\n📚 出處：專業英文（軌道大眾運輸逃生與 NFPA 130 標準）。",
-   "psg": "The trainway typically serves as the means of egress for passengers in the event it becomes necessary to 48 a train. In an enclosed train/tunnel, the means of egress includes enclosed 49 and cross passageways that serve as points of safety. The maximum 50 between exits and cross passageways permitted by NFPA 130 is 762 m and 244 m, respectively."
+   "psg": "The trainway typically serves as the means of egress for passengers in the event it becomes necessary to （48） a train. In an enclosed train/tunnel, the means of egress includes enclosed （49） and cross passageways that serve as points of safety. The maximum （50） between exits and cross passageways permitted by NFPA 130 is 762 m and 244 m, respectively."
   },
   {
    "n": 49,
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
    ],
    "a": 1,
    "exp": "✅ (B) exits 意為「出口」，文中所指「enclosed exits（封閉式安全出口）」與聯絡橫坑（cross passageways）同為隧道內之安全避難設施，且與後文 exits 一詞呼應。\n❌ (A) corners 意為角落，非軌道隧道之避難逃生出口設施。\n❌ (C) compartments 意為車廂或隔間，逃生路徑係通往車廂外之出口而非封閉車廂。\n❌ (D) envelopes 意為信封或外殼，與人員避難逃生設施無關。\n📚 出處：專業英文（NFPA 130 軌道車輛及固定路權捷運系統安全標準）。",
-   "psg": "The trainway typically serves as the means of egress for passengers in the event it becomes necessary to 48 a train. In an enclosed train/tunnel, the means of egress includes enclosed 49 and cross passageways that serve as points of safety. The maximum 50 between exits and cross passageways permitted by NFPA 130 is 762 m and 244 m, respectively."
+   "psg": "The trainway typically serves as the means of egress for passengers in the event it becomes necessary to （48） a train. In an enclosed train/tunnel, the means of egress includes enclosed （49） and cross passageways that serve as points of safety. The maximum （50） between exits and cross passageways permitted by NFPA 130 is 762 m and 244 m, respectively."
   },
   {
    "n": 50,
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
    ],
    "a": 3,
    "exp": "✅ (D) distance 意為「距離」，句中 762 m 與 244 m 皆為長度／距離單位，指 NFPA 130 規定出口與橫向聯絡道間所允許的最大「間距／距離」。\n❌ (A) height 意為高度，文中數據單位 762 公尺與 244 公尺指水平逃生間距而非垂直高度。\n❌ (B) pressure 意為壓力，單位通常為 Pa 或 bar，與公尺（m）不合。\n❌ (C) temperature 意為溫度，單位通常為攝氏或華氏度，與公尺長度無涉。\n📚 出處：專業英文（NFPA 130 避難逃生出口距離規範）。",
-   "psg": "The trainway typically serves as the means of egress for passengers in the event it becomes necessary to 48 a train. In an enclosed train/tunnel, the means of egress includes enclosed 49 and cross passageways that serve as points of safety. The maximum 50 between exits and cross passageways permitted by NFPA 130 is 762 m and 244 m, respectively."
+   "psg": "The trainway typically serves as the means of egress for passengers in the event it becomes necessary to （48） a train. In an enclosed train/tunnel, the means of egress includes enclosed （49） and cross passageways that serve as points of safety. The maximum （50） between exits and cross passageways permitted by NFPA 130 is 762 m and 244 m, respectively."
   }
  ]
 };

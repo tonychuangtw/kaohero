@@ -574,7 +574,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    ],
    "a": 1,
    "exp": "✅ (B) contraband 意為「走私品、違禁品」，下文敘述登船查獲大量槍枝零件、步槍及子彈，均屬走私違禁物品，故獲報船上有走私品最符合文意。\n❌ (A) contamination 意為「污染、污染源」，後文查獲的是軍火槍砲而非化學或環境污染物。\n❌ (C) promotion 意為「促銷、升遷」，與海巡攔檢船隻之查緝情境完全無關。\n❌ (D) radiation 意為「輻射」，與查獲步槍子彈之傳統軍火走私情節不合。\n📚 出處：海巡執法與查緝走私專業英文（contraband 走私違禁品）。",
-   "psg": "Last month, a vessel was stopped by the R.O.C. Coast Guard over the Taiwan Strait due to the reliable information that there was 40 on it. After boarding and a thorough 41 , a large number of gun spare parts, rifles and bullets were found accordingly."
+   "psg": "Last month, a vessel was stopped by the R.O.C. Coast Guard over the Taiwan Strait due to the reliable information that there was （40） on it. After boarding and a thorough （41） , a large number of gun spare parts, rifles and bullets were found accordingly."
   },
   {
    "n": 41,
@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    ],
    "a": 2,
    "exp": "✅ (C) inspection 意為「檢查、查驗」，boarding and inspection 為海巡執行「登船檢查／臨檢」之法定專業術語，完全吻合登船徹底檢查並查獲槍彈之執法過程。\n❌ (A) expectation 意為「期待、預期」，無法作為登船搜查檢驗之具體執法作為。\n❌ (B) injection 意為「注射」，與海巡臨檢搜查船隻之行動無涉。\n❌ (D) solution 意為「解決方案、溶液」，不能與 boarding 並列表示臨檢翻查行動。\n📚 出處：海巡登船執法專業英文（boarding and inspection 登船檢查）。",
-   "psg": "Last month, a vessel was stopped by the R.O.C. Coast Guard over the Taiwan Strait due to the reliable information that there was 40 on it. After boarding and a thorough 41 , a large number of gun spare parts, rifles and bullets were found accordingly."
+   "psg": "Last month, a vessel was stopped by the R.O.C. Coast Guard over the Taiwan Strait due to the reliable information that there was （40） on it. After boarding and a thorough （41） , a large number of gun spare parts, rifles and bullets were found accordingly."
   },
   {
    "n": 42,
@@ -604,7 +604,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    ],
    "a": 3,
    "exp": "✅ (D) releasing 意為「排放、外洩、釋出」，現在分詞片語作伴隨狀語，描述貨輪船體斷裂後向海中外洩大量重油（releasing large amounts of heavy oil into the sea），語意通順精確。\n❌ (A) appearing 意為「出現」，為不及物動詞，無法直接接大量重油作為受詞。\n❌ (B) preserving 意為「保存、維護」，貨輪斷裂溢油不可能在保護油料。\n❌ (C) preventing 意為「防止、預防」，船難造成重油外洩而非防止外洩。\n📚 出處：海洋污染防治專業英文（oil release 漏油／溢油）。",
-   "psg": "The Coast Guard patrol ship received a report from fishermen that a cargo ship off north coast had broken apart during the early morning on Friday, 42 large amounts of heavy oil into the sea. Oil sorbents and 43 need to be placed to help control the spread of the spill. The ship not only contains tons of heavy oil, but also 44 materials, which are highly dangerous substances. Experts are worried that a lot of seafood will be 45 as a consequence."
+   "psg": "The Coast Guard patrol ship received a report from fishermen that a cargo ship off north coast had broken apart during the early morning on Friday, （42） large amounts of heavy oil into the sea. Oil sorbents and （43） need to be placed to help control the spread of the spill. The ship not only contains tons of heavy oil, but also （44） materials, which are highly dangerous substances. Experts are worried that a lot of seafood will be （45） as a consequence."
   },
   {
    "n": 43,
@@ -619,7 +619,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    ],
    "a": 0,
    "exp": "✅ (A) booms 在海事油污染應變中專指「攔油索（oil booms）」，與吸油棉（oil sorbents）並列部署以圍堵並控制油污擴散（control the spread of the spill），為標準專業名詞。\n❌ (B) booths 意為「攤位、崗亭」，無法用於海上圍堵外溢油污。\n❌ (C) boots 意為「靴子」，非海面圍阻油污之專用應變器材。\n❌ (D) brooms 意為「掃帚」，非海上攔截浮油之專業防污設施。\n📚 出處：海洋油污染緊急應變專業名詞（oil booms 攔油索）。",
-   "psg": "The Coast Guard patrol ship received a report from fishermen that a cargo ship off north coast had broken apart during the early morning on Friday, 42 large amounts of heavy oil into the sea. Oil sorbents and 43 need to be placed to help control the spread of the spill. The ship not only contains tons of heavy oil, but also 44 materials, which are highly dangerous substances. Experts are worried that a lot of seafood will be 45 as a consequence."
+   "psg": "The Coast Guard patrol ship received a report from fishermen that a cargo ship off north coast had broken apart during the early morning on Friday, （42） large amounts of heavy oil into the sea. Oil sorbents and （43） need to be placed to help control the spread of the spill. The ship not only contains tons of heavy oil, but also （44） materials, which are highly dangerous substances. Experts are worried that a lot of seafood will be （45） as a consequence."
   },
   {
    "n": 44,
@@ -634,7 +634,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    ],
    "a": 3,
    "exp": "✅ (D) toxic 意為「有毒的」，後方同位語子句「which are highly dangerous substances（為高度危險之物質）」明確指稱 toxic materials（有毒物質），符合前後文意。\n❌ (A) tacit 意為「默示的、心照不宣的」，無法用以修飾危險化學物質。\n❌ (B) tangible 意為「有形的、實體的」，無法說明何以是極度危險之化學物質。\n❌ (C) topical 意為「時事的、局部的」，不符合描述危險有毒貨品之語境。\n📚 出處：危險化學品專業英文（toxic materials 有毒物質）。",
-   "psg": "The Coast Guard patrol ship received a report from fishermen that a cargo ship off north coast had broken apart during the early morning on Friday, 42 large amounts of heavy oil into the sea. Oil sorbents and 43 need to be placed to help control the spread of the spill. The ship not only contains tons of heavy oil, but also 44 materials, which are highly dangerous substances. Experts are worried that a lot of seafood will be 45 as a consequence."
+   "psg": "The Coast Guard patrol ship received a report from fishermen that a cargo ship off north coast had broken apart during the early morning on Friday, （42） large amounts of heavy oil into the sea. Oil sorbents and （43） need to be placed to help control the spread of the spill. The ship not only contains tons of heavy oil, but also （44） materials, which are highly dangerous substances. Experts are worried that a lot of seafood will be （45） as a consequence."
   },
   {
    "n": 45,
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    ],
    "a": 1,
    "exp": "✅ (B) contaminated 意為「被污染」，前文提及大量重油與有毒物質流入海洋，專家擔憂海鮮產品（seafood）因此受到污染毒害，前後因果邏輯一致。\n❌ (A) concentrated 意為「集中的、濃縮的」，無法表達海鮮受到漏油毒物危害之結果。\n❌ (C) detected 意為「被偵測到」，專家所擔憂的實質危害在於海鮮受污染，非僅是被發現。\n❌ (D) expanded 意為「擴大、膨脹」，海鮮不會因海域漏油而膨脹。\n📚 出處：環境保護與海產安全英文（contaminate 污染）。",
-   "psg": "The Coast Guard patrol ship received a report from fishermen that a cargo ship off north coast had broken apart during the early morning on Friday, 42 large amounts of heavy oil into the sea. Oil sorbents and 43 need to be placed to help control the spread of the spill. The ship not only contains tons of heavy oil, but also 44 materials, which are highly dangerous substances. Experts are worried that a lot of seafood will be 45 as a consequence."
+   "psg": "The Coast Guard patrol ship received a report from fishermen that a cargo ship off north coast had broken apart during the early morning on Friday, （42） large amounts of heavy oil into the sea. Oil sorbents and （43） need to be placed to help control the spread of the spill. The ship not only contains tons of heavy oil, but also （44） materials, which are highly dangerous substances. Experts are worried that a lot of seafood will be （45） as a consequence."
   },
   {
    "n": 46,
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    ],
    "a": 3,
    "exp": "✅ (D) seized 意為「查扣、扣押」，海巡隊在新竹漁港突擊搜查漁船並依法查扣走私凍鵝（seized a shipment of frozen goose），為警務執法標準用語。\n❌ (A) allocated 意為「分配、撥給」，海巡查緝私貨並非在進行貨物分配。\n❌ (B) neglected 意為「忽視、疏忽」，海巡查獲走私私貨不可能為忽視。\n❌ (C) permitted 意為「准許、許可」，走私未檢疫禽肉為違法行為，海巡不可能予以放行許可。\n📚 出處：海巡查緝執法英文（seize 查扣／扣押）。",
-   "psg": "Taiwan Coast Guard raided a local fishing boat at a harbor in Hsinchu and 46 a shipment of frozen goose. The shipment was 47 at a market value of NT$180,000 as the price of goose has soared to around NT$1,350 each in Taiwan since an outbreak of bird flu earlier in the year that 48 massive culling on poultry farms. The three crewmen on the fishing boat and the Taiwanese captain, surnamed Chen, have been turned 49 to the Hsinchu District Prosecutors Office on charges related to violations of the Statute for Prevention and Control of Infectious Animal Disease. The shipment of frozen goose originated from an area that was infected by a strain of 50 flu, which means that it would have put Taiwan at risk. The shipment of goose has been confiscated by Customs and will be destroyed later."
+   "psg": "Taiwan Coast Guard raided a local fishing boat at a harbor in Hsinchu and （46） a shipment of frozen goose. The shipment was （47） at a market value of NT$180,000 as the price of goose has soared to around NT$1,350 each in Taiwan since an outbreak of bird flu earlier in the year that （48） massive culling on poultry farms. The three crewmen on the fishing boat and the Taiwanese captain, surnamed Chen, have been turned （49） to the Hsinchu District Prosecutors Office on charges related to violations of the Statute for Prevention and Control of Infectious Animal Disease. The shipment of frozen goose originated from an area that was infected by a strain of （50） flu, which means that it would have put Taiwan at risk. The shipment of goose has been confiscated by Customs and will be destroyed later."
   },
   {
    "n": 47,
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    ],
    "a": 1,
    "exp": "✅ (B) estimated 意為「估計、估算」，estimated at a market value of NT$180,000 表「估算市價約十八萬元新台幣」，為官方查獲走私品評估市值之標準句型。\n❌ (A) depreciated 意為「貶值、折舊」，填入無法說明走私貨品之當前估算市價。\n❌ (C) mediated 意為「調解、斡旋」，無法用於估算走私物品之金錢價值。\n❌ (D) stuck 意為「卡住、受困」，不能與金額搭配表達市值估計。\n📚 出處：查緝新聞英文用法（estimated at 估計價值為）。",
-   "psg": "Taiwan Coast Guard raided a local fishing boat at a harbor in Hsinchu and 46 a shipment of frozen goose. The shipment was 47 at a market value of NT$180,000 as the price of goose has soared to around NT$1,350 each in Taiwan since an outbreak of bird flu earlier in the year that 48 massive culling on poultry farms. The three crewmen on the fishing boat and the Taiwanese captain, surnamed Chen, have been turned 49 to the Hsinchu District Prosecutors Office on charges related to violations of the Statute for Prevention and Control of Infectious Animal Disease. The shipment of frozen goose originated from an area that was infected by a strain of 50 flu, which means that it would have put Taiwan at risk. The shipment of goose has been confiscated by Customs and will be destroyed later."
+   "psg": "Taiwan Coast Guard raided a local fishing boat at a harbor in Hsinchu and （46） a shipment of frozen goose. The shipment was （47） at a market value of NT$180,000 as the price of goose has soared to around NT$1,350 each in Taiwan since an outbreak of bird flu earlier in the year that （48） massive culling on poultry farms. The three crewmen on the fishing boat and the Taiwanese captain, surnamed Chen, have been turned （49） to the Hsinchu District Prosecutors Office on charges related to violations of the Statute for Prevention and Control of Infectious Animal Disease. The shipment of frozen goose originated from an area that was infected by a strain of （50） flu, which means that it would have put Taiwan at risk. The shipment of goose has been confiscated by Customs and will be destroyed later."
   },
   {
    "n": 48,
@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    ],
    "a": 3,
    "exp": "✅ (D) resulted in 意為「導致、造成」，主詞為禽流感疫情（outbreak of bird flu），後接名詞短語 massive culling（大規模撲殺），表示疫情爆發直接導致大量撲殺之結果，文意通順。\n❌ (A) consisted of 意為「由……組成」，疫情本身並非由撲殺所構成，因果邏輯不通。\n❌ (B) depended on 意為「依賴、取決於」，疫情並非取決於撲殺行動，語意顛倒。\n❌ (C) led to 雖同具導致之意，惟在此處官方公布答案為 (D)；resulted in 側重於事件發生所衍生的直接客觀後果，最符合公布之正解設定。\n📚 出處：英文動詞片語辨析（result in 導致）。",
-   "psg": "Taiwan Coast Guard raided a local fishing boat at a harbor in Hsinchu and 46 a shipment of frozen goose. The shipment was 47 at a market value of NT$180,000 as the price of goose has soared to around NT$1,350 each in Taiwan since an outbreak of bird flu earlier in the year that 48 massive culling on poultry farms. The three crewmen on the fishing boat and the Taiwanese captain, surnamed Chen, have been turned 49 to the Hsinchu District Prosecutors Office on charges related to violations of the Statute for Prevention and Control of Infectious Animal Disease. The shipment of frozen goose originated from an area that was infected by a strain of 50 flu, which means that it would have put Taiwan at risk. The shipment of goose has been confiscated by Customs and will be destroyed later."
+   "psg": "Taiwan Coast Guard raided a local fishing boat at a harbor in Hsinchu and （46） a shipment of frozen goose. The shipment was （47） at a market value of NT$180,000 as the price of goose has soared to around NT$1,350 each in Taiwan since an outbreak of bird flu earlier in the year that （48） massive culling on poultry farms. The three crewmen on the fishing boat and the Taiwanese captain, surnamed Chen, have been turned （49） to the Hsinchu District Prosecutors Office on charges related to violations of the Statute for Prevention and Control of Infectious Animal Disease. The shipment of frozen goose originated from an area that was infected by a strain of （50） flu, which means that it would have put Taiwan at risk. The shipment of goose has been confiscated by Customs and will be destroyed later."
   },
   {
    "n": 49,
@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    ],
    "a": 3,
    "exp": "✅ (D) over 與 turned 搭配構成 turn over to，意為「移交、移送」，turn... over to the District Prosecutors Office 表依法將嫌犯與船長移送地檢署偵辦，為司法警察標準用語。\n❌ (A) off 與 turned 構成 turn off 表關閉或轉向，無法用於將嫌犯移送司法機關。\n❌ (B) on 與 turned 構成 turn on 表打開或攻擊，無法搭配 to 表示移交管轄。\n❌ (C) out 與 turned 構成 turn out 表結果是或驅逐，不符移送地檢署偵辦之意。\n📚 出處：司法警察偵查移送英文（turn over to 移送／交由）。",
-   "psg": "Taiwan Coast Guard raided a local fishing boat at a harbor in Hsinchu and 46 a shipment of frozen goose. The shipment was 47 at a market value of NT$180,000 as the price of goose has soared to around NT$1,350 each in Taiwan since an outbreak of bird flu earlier in the year that 48 massive culling on poultry farms. The three crewmen on the fishing boat and the Taiwanese captain, surnamed Chen, have been turned 49 to the Hsinchu District Prosecutors Office on charges related to violations of the Statute for Prevention and Control of Infectious Animal Disease. The shipment of frozen goose originated from an area that was infected by a strain of 50 flu, which means that it would have put Taiwan at risk. The shipment of goose has been confiscated by Customs and will be destroyed later."
+   "psg": "Taiwan Coast Guard raided a local fishing boat at a harbor in Hsinchu and （46） a shipment of frozen goose. The shipment was （47） at a market value of NT$180,000 as the price of goose has soared to around NT$1,350 each in Taiwan since an outbreak of bird flu earlier in the year that （48） massive culling on poultry farms. The three crewmen on the fishing boat and the Taiwanese captain, surnamed Chen, have been turned （49） to the Hsinchu District Prosecutors Office on charges related to violations of the Statute for Prevention and Control of Infectious Animal Disease. The shipment of frozen goose originated from an area that was infected by a strain of （50） flu, which means that it would have put Taiwan at risk. The shipment of goose has been confiscated by Customs and will be destroyed later."
   },
   {
    "n": 50,
@@ -724,7 +724,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
    ],
    "a": 0,
    "exp": "✅ (A) avian 意為「鳥類的、禽類的」，avian flu 即「禽流感」，前文已提及該批走私凍肉為肉鵝（goose）且肇因於 bird flu，故感染禽流感病毒株符合全篇文意。\n❌ (B) harmless 意為「無害的」，若為無害流感則後文不會稱「使台灣陷入風險（put Taiwan at risk）」。\n❌ (C) non-existent 意為「不存在的」，不符合產地受病毒感染之文意。\n❌ (D) swine 意為「豬的」，swine flu 為豬流感，本篇查獲為家禽肉鵝（goose），應為禽流感。\n📚 出處：動植物防疫檢疫專業英文（avian flu 禽流感）。",
-   "psg": "Taiwan Coast Guard raided a local fishing boat at a harbor in Hsinchu and 46 a shipment of frozen goose. The shipment was 47 at a market value of NT$180,000 as the price of goose has soared to around NT$1,350 each in Taiwan since an outbreak of bird flu earlier in the year that 48 massive culling on poultry farms. The three crewmen on the fishing boat and the Taiwanese captain, surnamed Chen, have been turned 49 to the Hsinchu District Prosecutors Office on charges related to violations of the Statute for Prevention and Control of Infectious Animal Disease. The shipment of frozen goose originated from an area that was infected by a strain of 50 flu, which means that it would have put Taiwan at risk. The shipment of goose has been confiscated by Customs and will be destroyed later."
+   "psg": "Taiwan Coast Guard raided a local fishing boat at a harbor in Hsinchu and （46） a shipment of frozen goose. The shipment was （47） at a market value of NT$180,000 as the price of goose has soared to around NT$1,350 each in Taiwan since an outbreak of bird flu earlier in the year that （48） massive culling on poultry farms. The three crewmen on the fishing boat and the Taiwanese captain, surnamed Chen, have been turned （49） to the Hsinchu District Prosecutors Office on charges related to violations of the Statute for Prevention and Control of Infectious Animal Disease. The shipment of frozen goose originated from an area that was infected by a strain of （50） flu, which means that it would have put Taiwan at risk. The shipment of goose has been confiscated by Customs and will be destroyed later."
   }
  ]
 };

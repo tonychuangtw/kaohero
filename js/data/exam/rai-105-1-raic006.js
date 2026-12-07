@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic006'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「only a few kinds of foods」意為「只有少數幾種食物」。下句舉早期菜單僅有五項為例，與現今品項繁多相呼應。\n❌ (A) 「still」表示仍然，強調情況持續，沒有凸顯種類少。\n❌ (B) 「never」表示從未，與餐廳確實販售這些品項不合。\n❌ (C) 「seldom」表示很少發生，描述頻率；此處比較的是種類多寡。\n📚 出處：英語限定副詞「only」與數量片語",
-   "psg": "Fast-food restaurants are a familiar sight in almost every city and town in the United States. The first fast-food restaurants sold 39 a few kinds of foods. For example, when the first McDonald’s 40 in 1948, its menu had only five items: hamburgers, cheeseburgers, French fries, shakes, and sodas. Today, most fast-food restaurants 41 a wide variety of items. Hamburgers, pizza, sandwiches, pancakes, eggs and more are 42 for a quick meal. Many fast-food restaurants are part of large nationwide chains. This is 43 you will find restaurants that look the same and serve the same food all over the country."
+   "psg": "Fast-food restaurants are a familiar sight in almost every city and town in the United States. The first fast-food restaurants sold （39） a few kinds of foods. For example, when the first McDonald’s （40） in 1948, its menu had only five items: hamburgers, cheeseburgers, French fries, shakes, and sodas. Today, most fast-food restaurants （41） a wide variety of items. Hamburgers, pizza, sandwiches, pancakes, eggs and more are （42） for a quick meal. Many fast-food restaurants are part of large nationwide chains. This is （43） you will find restaurants that look the same and serve the same food all over the country."
   },
   {
    "n": 40,
@@ -572,7 +572,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic006'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 「opened」在此指餐廳開業，可直接以餐廳為主詞。後面的「in 1948」給出過去時間，因此用過去式。\n❌ (A) 「seen」是「see」的過去分詞，不能單獨作此句的限定動詞。\n❌ (C) 「ran」可指某人經營餐廳，此處要表達餐廳在該年開業。\n❌ (D) 「stood」可描述建築物坐落某處，無法表達開始營業。\n📚 出處：英語一般過去式與不及物動詞「open」",
-   "psg": "Fast-food restaurants are a familiar sight in almost every city and town in the United States. The first fast-food restaurants sold 39 a few kinds of foods. For example, when the first McDonald’s 40 in 1948, its menu had only five items: hamburgers, cheeseburgers, French fries, shakes, and sodas. Today, most fast-food restaurants 41 a wide variety of items. Hamburgers, pizza, sandwiches, pancakes, eggs and more are 42 for a quick meal. Many fast-food restaurants are part of large nationwide chains. This is 43 you will find restaurants that look the same and serve the same food all over the country."
+   "psg": "Fast-food restaurants are a familiar sight in almost every city and town in the United States. The first fast-food restaurants sold （39） a few kinds of foods. For example, when the first McDonald’s （40） in 1948, its menu had only five items: hamburgers, cheeseburgers, French fries, shakes, and sodas. Today, most fast-food restaurants （41） a wide variety of items. Hamburgers, pizza, sandwiches, pancakes, eggs and more are （42） for a quick meal. Many fast-food restaurants are part of large nationwide chains. This is （43） you will find restaurants that look the same and serve the same food all over the country."
   },
   {
    "n": 41,
@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic006'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「sell a wide variety of items」意為販售多種品項。上文列出早期菜單，下文列舉今日的餐點，都在說餐廳賣什麼。\n❌ (A) 「buy」是購買，說的是餐廳採購，與介紹菜單的文意不同。\n❌ (B) 「count」是清點，文中沒有盤點品項的動作。\n❌ (D) 「take」可用於「take orders」（接受點餐），此處的受詞是商品品項。\n📚 出處：英語商業動詞「buy」與「sell」",
-   "psg": "Fast-food restaurants are a familiar sight in almost every city and town in the United States. The first fast-food restaurants sold 39 a few kinds of foods. For example, when the first McDonald’s 40 in 1948, its menu had only five items: hamburgers, cheeseburgers, French fries, shakes, and sodas. Today, most fast-food restaurants 41 a wide variety of items. Hamburgers, pizza, sandwiches, pancakes, eggs and more are 42 for a quick meal. Many fast-food restaurants are part of large nationwide chains. This is 43 you will find restaurants that look the same and serve the same food all over the country."
+   "psg": "Fast-food restaurants are a familiar sight in almost every city and town in the United States. The first fast-food restaurants sold （39） a few kinds of foods. For example, when the first McDonald’s （40） in 1948, its menu had only five items: hamburgers, cheeseburgers, French fries, shakes, and sodas. Today, most fast-food restaurants （41） a wide variety of items. Hamburgers, pizza, sandwiches, pancakes, eggs and more are （42） for a quick meal. Many fast-food restaurants are part of large nationwide chains. This is （43） you will find restaurants that look the same and serve the same food all over the country."
   },
   {
    "n": 42,
@@ -602,7 +602,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic006'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「are available」表示這些餐點都買得到。前句提到菜單種類多，接著列舉可供顧客快速用餐的選擇。\n❌ (A) 「negative」意為負面的，未說明餐廳能供應哪些食物。\n❌ (B) 「useful」意為有用的，強調用途，無法承接菜單供應情形。\n❌ (C) 「local」意為當地的，文中沒有討論餐點或食材的產地。\n📚 出處：英語形容詞「available」表示可取得或有供應",
-   "psg": "Fast-food restaurants are a familiar sight in almost every city and town in the United States. The first fast-food restaurants sold 39 a few kinds of foods. For example, when the first McDonald’s 40 in 1948, its menu had only five items: hamburgers, cheeseburgers, French fries, shakes, and sodas. Today, most fast-food restaurants 41 a wide variety of items. Hamburgers, pizza, sandwiches, pancakes, eggs and more are 42 for a quick meal. Many fast-food restaurants are part of large nationwide chains. This is 43 you will find restaurants that look the same and serve the same food all over the country."
+   "psg": "Fast-food restaurants are a familiar sight in almost every city and town in the United States. The first fast-food restaurants sold （39） a few kinds of foods. For example, when the first McDonald’s （40） in 1948, its menu had only five items: hamburgers, cheeseburgers, French fries, shakes, and sodas. Today, most fast-food restaurants （41） a wide variety of items. Hamburgers, pizza, sandwiches, pancakes, eggs and more are （42） for a quick meal. Many fast-food restaurants are part of large nationwide chains. This is （43） you will find restaurants that look the same and serve the same food all over the country."
   },
   {
    "n": 43,
@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic006'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 前句說許多速食店屬於全國連鎖體系，後句說各地店面和餐點相似。「This is why」意為「這就是為什麼」，引出前述原因造成的結果。\n❌ (A) 「when」引出時間，前句沒有提供時間線索。\n❌ (B) 「what」表示所指的事物，但後面的「find」已有受詞「restaurants」。\n❌ (D) 「where」引出地點，前句要解釋的是各地店家為何相似。\n📚 出處：英語因果句型「This is why …」",
-   "psg": "Fast-food restaurants are a familiar sight in almost every city and town in the United States. The first fast-food restaurants sold 39 a few kinds of foods. For example, when the first McDonald’s 40 in 1948, its menu had only five items: hamburgers, cheeseburgers, French fries, shakes, and sodas. Today, most fast-food restaurants 41 a wide variety of items. Hamburgers, pizza, sandwiches, pancakes, eggs and more are 42 for a quick meal. Many fast-food restaurants are part of large nationwide chains. This is 43 you will find restaurants that look the same and serve the same food all over the country."
+   "psg": "Fast-food restaurants are a familiar sight in almost every city and town in the United States. The first fast-food restaurants sold （39） a few kinds of foods. For example, when the first McDonald’s （40） in 1948, its menu had only five items: hamburgers, cheeseburgers, French fries, shakes, and sodas. Today, most fast-food restaurants （41） a wide variety of items. Hamburgers, pizza, sandwiches, pancakes, eggs and more are （42） for a quick meal. Many fast-food restaurants are part of large nationwide chains. This is （43） you will find restaurants that look the same and serve the same food all over the country."
   },
   {
    "n": 44,

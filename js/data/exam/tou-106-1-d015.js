@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "Makna kata edukasi dalam bacaan di atas adalah ＿＿＿ .",
+   "q": "Makna kata 【edukasi】 dalam bacaan di atas adalah ＿＿＿ .",
    "o": [
     "pendidikan",
     "permainan",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Pernyataan yang TIDAK sesuai dengan isi bacaan di atas adalah ＿＿＿ .",
+   "q": "Pernyataan yang 【TIDAK】 sesuai dengan isi bacaan di atas adalah ＿＿＿ .",
    "o": [
     "Di arena Jendela Alam, udaranya sejuk dan pemandangan alamnya indah",
     "Di arena Jendela Alam, anak-anak akan terlibat dalam kegiatan pertanian",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Binatang yang mana TIDAK dapat dilihat di arena Jendela Alam?",
+   "q": "Binatang yang mana 【TIDAK】 dapat dilihat di arena Jendela Alam?",
    "o": [
     "bebek",
     "kelinci",

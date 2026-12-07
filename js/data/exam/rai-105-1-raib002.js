@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 「during」接特定時期，表示「在……期間」。達文西是在米蘭及佛羅倫斯居留期間進行飛行實驗。\n❌ (A) 「up」單獨使用不能引出事件發生的時期。\n❌ (C) 「for」表示持續多久時常接一段時長，此處要指出實驗發生在哪兩段居留期間。\n❌ (D) 「due to」表示由於，文中沒有說居留是實驗的原因。\n📚 出處：英語文法「時間介系詞與特定期間」",
-   "psg": "Leonardo da Vinci spent many unfruitful years, 39 his first stay in Milan and his second period in Florence, experimenting with a flying machine. The attempt to support and move the human body in the air 40 because, in the absence of an internal combustion engine, Leonardo could not create mechanisms of propulsion capable of providing the necessary upward lift. Nevertheless, based on this understanding of air currents pressure, and resistance, he 41 designs for machines that anticipated the modern glider, parachute, and helicopter. Related to these studies were notes concerning the cosmos, later developed by Galileo."
+   "psg": "Leonardo da Vinci spent many unfruitful years, （39） his first stay in Milan and his second period in Florence, experimenting with a flying machine. The attempt to support and move the human body in the air （40） because, in the absence of an internal combustion engine, Leonardo could not create mechanisms of propulsion capable of providing the necessary upward lift. Nevertheless, based on this understanding of air currents pressure, and resistance, he （41） designs for machines that anticipated the modern glider, parachute, and helicopter. Related to these studies were notes concerning the cosmos, later developed by Galileo."
   },
   {
    "n": 40,
@@ -572,7 +572,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 主詞是「The attempt」，指飛行嘗試。後文明說當時無法產生足夠升力，因此用「failed」表示嘗試失敗。\n❌ (A) 「remained」指仍然或留下，沒有交代嘗試失敗的結果。\n❌ (B) 「paid off」表示努力奏效，與後文相反。\n❌ (C) 「fell」指掉落，主詞是抽象的「嘗試」，文中也沒有描寫機器墜落。\n📚 出處：英語克漏字「主詞辨識與因果線索」",
-   "psg": "Leonardo da Vinci spent many unfruitful years, 39 his first stay in Milan and his second period in Florence, experimenting with a flying machine. The attempt to support and move the human body in the air 40 because, in the absence of an internal combustion engine, Leonardo could not create mechanisms of propulsion capable of providing the necessary upward lift. Nevertheless, based on this understanding of air currents pressure, and resistance, he 41 designs for machines that anticipated the modern glider, parachute, and helicopter. Related to these studies were notes concerning the cosmos, later developed by Galileo."
+   "psg": "Leonardo da Vinci spent many unfruitful years, （39） his first stay in Milan and his second period in Florence, experimenting with a flying machine. The attempt to support and move the human body in the air （40） because, in the absence of an internal combustion engine, Leonardo could not create mechanisms of propulsion capable of providing the necessary upward lift. Nevertheless, based on this understanding of air currents pressure, and resistance, he （41） designs for machines that anticipated the modern glider, parachute, and helicopter. Related to these studies were notes concerning the cosmos, later developed by Galileo."
   },
   {
    "n": 41,
@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib002'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「came up with designs」指構想出設計。前面的轉折詞「Nevertheless」提示，飛行實驗雖失敗，達文西仍提出了新設計。\n❌ (B) 「bumped into」指偶遇或撞上，無法表達構思設計。\n❌ (C) 「burst into」指闖入或突然開始某種動作，與設計圖不搭配。\n❌ (D) 「plugged in」指插上插頭或接通設備，與提出設計無關。\n📚 出處：英語片語「提出構想」與轉折語意",
-   "psg": "Leonardo da Vinci spent many unfruitful years, 39 his first stay in Milan and his second period in Florence, experimenting with a flying machine. The attempt to support and move the human body in the air 40 because, in the absence of an internal combustion engine, Leonardo could not create mechanisms of propulsion capable of providing the necessary upward lift. Nevertheless, based on this understanding of air currents pressure, and resistance, he 41 designs for machines that anticipated the modern glider, parachute, and helicopter. Related to these studies were notes concerning the cosmos, later developed by Galileo."
+   "psg": "Leonardo da Vinci spent many unfruitful years, （39） his first stay in Milan and his second period in Florence, experimenting with a flying machine. The attempt to support and move the human body in the air （40） because, in the absence of an internal combustion engine, Leonardo could not create mechanisms of propulsion capable of providing the necessary upward lift. Nevertheless, based on this understanding of air currents pressure, and resistance, he （41） designs for machines that anticipated the modern glider, parachute, and helicopter. Related to these studies were notes concerning the cosmos, later developed by Galileo."
   },
   {
    "n": 42,
@@ -602,7 +602,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 「each colored differently」表示各種動物各有不同體色。後文舉出鮮綠的幼鬣蜥與綠白相間的蟒蛇，呼應這句總述。\n❌ (A) 「similarly」表示相似，與後文列舉的體色差異不合。\n❌ (C) 「quickly」描述速度，本文未比較變色快慢。\n❌ (D) 「negatively」表示負面地，無法描述各物種體色有何差異。\n📚 出處：英語克漏字「方式副詞與段落例證」",
-   "psg": "There are thousands of species of animals in the Amazon rainforest, each colored 42 . Most rainforest animals use their colors for 43 . Some animals use color to protect themselves from their predators. An example is the green iguana. Young iguanas are bright green and hide among the bright green lower leaves of the trees where they live. As they get older, their colors become duller. Older iguanas live higher in trees, where the colors all around are 44 . Other animals are predators which use color to hide from their prey. The boa constrictor snake is a good 45 . The emerald boa is green and white, so it can easily hide in the leaves. A boa hides in a tree and waits for a bird to fly by. When one does, the boa grabs the bird from the air and then squeezes it to death before eating it."
+   "psg": "There are thousands of species of animals in the Amazon rainforest, each colored （42） . Most rainforest animals use their colors for （43） . Some animals use color to protect themselves from their predators. An example is the green iguana. Young iguanas are bright green and hide among the bright green lower leaves of the trees where they live. As they get older, their colors become duller. Older iguanas live higher in trees, where the colors all around are （44） . Other animals are predators which use color to hide from their prey. The boa constrictor snake is a good （45） . The emerald boa is green and white, so it can easily hide in the leaves. A boa hides in a tree and waits for a bird to fly by. When one does, the boa grabs the bird from the air and then squeezes it to death before eating it."
   },
   {
    "n": 43,
@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「survival」指生存。鬣蜥靠體色躲避天敵，蟒蛇靠體色接近獵物，兩個例子都在說明體色有助於生存。\n❌ (A) 「mating」指交配，文中沒有用體色吸引配偶的例子。\n❌ (B) 「hunting」指獵食，只能解釋蟒蛇的例子，無法涵蓋鬣蜥自保。\n❌ (D) 「reproduction」指繁殖，兩個例子都沒有涉及生育後代。\n📚 出處：英語閱讀「以共同上位概念概括例證」",
-   "psg": "There are thousands of species of animals in the Amazon rainforest, each colored 42 . Most rainforest animals use their colors for 43 . Some animals use color to protect themselves from their predators. An example is the green iguana. Young iguanas are bright green and hide among the bright green lower leaves of the trees where they live. As they get older, their colors become duller. Older iguanas live higher in trees, where the colors all around are 44 . Other animals are predators which use color to hide from their prey. The boa constrictor snake is a good 45 . The emerald boa is green and white, so it can easily hide in the leaves. A boa hides in a tree and waits for a bird to fly by. When one does, the boa grabs the bird from the air and then squeezes it to death before eating it."
+   "psg": "There are thousands of species of animals in the Amazon rainforest, each colored （42） . Most rainforest animals use their colors for （43） . Some animals use color to protect themselves from their predators. An example is the green iguana. Young iguanas are bright green and hide among the bright green lower leaves of the trees where they live. As they get older, their colors become duller. Older iguanas live higher in trees, where the colors all around are （44） . Other animals are predators which use color to hide from their prey. The boa constrictor snake is a good （45） . The emerald boa is green and white, so it can easily hide in the leaves. A boa hides in a tree and waits for a bird to fly by. When one does, the boa grabs the bird from the air and then squeezes it to death before eating it."
   },
   {
    "n": 44,
@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib002'] = {
     "even duller"
    ],
    "a": 0,
-   "psg": "There are thousands of species of animals in the Amazon rainforest, each colored 42 . Most rainforest animals use their colors for 43 . Some animals use color to protect themselves from their predators. An example is the green iguana. Young iguanas are bright green and hide among the bright green lower leaves of the trees where they live. As they get older, their colors become duller. Older iguanas live higher in trees, where the colors all around are 44 . Other animals are predators which use color to hide from their prey. The boa constrictor snake is a good 45 . The emerald boa is green and white, so it can easily hide in the leaves. A boa hides in a tree and waits for a bird to fly by. When one does, the boa grabs the bird from the air and then squeezes it to death before eating it."
+   "psg": "There are thousands of species of animals in the Amazon rainforest, each colored （42） . Most rainforest animals use their colors for （43） . Some animals use color to protect themselves from their predators. An example is the green iguana. Young iguanas are bright green and hide among the bright green lower leaves of the trees where they live. As they get older, their colors become duller. Older iguanas live higher in trees, where the colors all around are （44） . Other animals are predators which use color to hide from their prey. The boa constrictor snake is a good （45） . The emerald boa is green and white, so it can easily hide in the leaves. A boa hides in a tree and waits for a bird to fly by. When one does, the boa grabs the bird from the air and then squeezes it to death before eating it."
   },
   {
    "n": 45,
@@ -646,7 +646,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 前句指出有些掠食者利用體色隱蔽，後句以蟒蛇說明，因此「a good example」表示「一個很好的例子」。\n❌ (A) 「prey」指獵物，在這段敘述中是鳥，蟒蛇則是掠食者。\n❌ (C) 「character」可指角色或性格，不能表達此處的舉例關係。\n❌ (D) 「species」指物種，但作者沒有評斷物種好壞，而是在舉例說明體色的用途。\n📚 出處：英語閱讀「概括句與舉例句的銜接」",
-   "psg": "There are thousands of species of animals in the Amazon rainforest, each colored 42 . Most rainforest animals use their colors for 43 . Some animals use color to protect themselves from their predators. An example is the green iguana. Young iguanas are bright green and hide among the bright green lower leaves of the trees where they live. As they get older, their colors become duller. Older iguanas live higher in trees, where the colors all around are 44 . Other animals are predators which use color to hide from their prey. The boa constrictor snake is a good 45 . The emerald boa is green and white, so it can easily hide in the leaves. A boa hides in a tree and waits for a bird to fly by. When one does, the boa grabs the bird from the air and then squeezes it to death before eating it."
+   "psg": "There are thousands of species of animals in the Amazon rainforest, each colored （42） . Most rainforest animals use their colors for （43） . Some animals use color to protect themselves from their predators. An example is the green iguana. Young iguanas are bright green and hide among the bright green lower leaves of the trees where they live. As they get older, their colors become duller. Older iguanas live higher in trees, where the colors all around are （44） . Other animals are predators which use color to hide from their prey. The boa constrictor snake is a good （45） . The emerald boa is green and white, so it can easily hide in the leaves. A boa hides in a tree and waits for a bird to fly by. When one does, the boa grabs the bird from the air and then squeezes it to death before eating it."
   },
   {
    "n": 46,

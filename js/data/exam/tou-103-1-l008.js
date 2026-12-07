@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A: Y, ¿viste a Antonio? B:Sí, pasó a nuestro lado pero se hizo el sueco.",
+   "q": "A: Y, ¿viste a Antonio? B:Sí, pasó a nuestro lado pero 【se hizo el sueco】.",
    "o": [
     "No nos vio.",
     "Hizo como que no nos conocía, no nos saludó.",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Los padres de Juan me caen muy bien.",
+   "q": "Los padres de Juan 【me caen muy bien】.",
    "o": [
     "Están muy débiles.",
     "Son jóvenes todavía.",

@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Ramai pendatang asing menempah tiket bas untuk pulang ke kampung masing-masing. (同義詞)",
+   "q": "Ramai pendatang asing 【menempah】 tiket bas untuk pulang ke kampung masing-masing. (同義詞)",
    "o": [
     "mengambil",
     "memesan",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Pemuda itu minta tolong di tepi jalan kerana keretanya rosak. (同義詞)",
+   "q": "Pemuda itu minta 【tolong】 di tepi jalan kerana keretanya rosak. (同義詞)",
    "o": [
     "galakan",
     "panduan",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Ahmad bangkit dari tempat duduknya lalu turun dari keretapi itu. (同義詞)",
+   "q": "Ahmad 【bangkit】 dari tempat duduknya lalu turun dari keretapi itu. (同義詞)",
    "o": [
     "sedar",
     "terjaga",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Buah yang masak itu sudah luruh. (同義詞)",
+   "q": "Buah yang masak itu sudah 【luruh】. (同義詞)",
    "o": [
     "kering",
     "gugur",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Ayah tidak bercadang untuk membeli rumah di kawasan yang sesak itu. (反義詞)",
+   "q": "Ayah tidak bercadang untuk membeli rumah di kawasan yang 【sesak】 itu. (反義詞)",
    "o": [
     "lapang",
     "padat",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Keluaran beras negara ini hanya cukup untuk keperluan domestik sahaja. (反義詞)",
+   "q": "Keluaran beras negara ini hanya cukup untuk keperluan 【domestik】 sahaja. (反義詞)",
    "o": [
     "antarabangsa",
     "kampung",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Jangan mudah percaya dengan apa yang diperkatakan oleh seseorang yang tidak dikenali. (反義詞)",
+   "q": "Jangan mudah 【percaya】 dengan apa yang diperkatakan oleh seseorang yang tidak dikenali. (反義詞)",
    "o": [
     "alpa",
     "lalai",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Suasana di kawasan sana agak sunyi apabila malam menjelang. (反義詞)",
+   "q": "Suasana di kawasan sana agak 【sunyi】 apabila malam menjelang. (反義詞)",
    "o": [
     "meriah",
     "bising",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Pilih ayat-ayat yang menggunakan perkataan bergaris dengan betul. (多義詞)I. Harga kacang naik dengan tiba-tiba. II. Pak Mat naik angin melihat tanamannya dimusnahkan oleh tikus. III. Pokok jambu yang saya tanam makin naik. IV. Tiba-tiba, belon itu naik ke udara.",
+   "q": "Pilih ayat-ayat yang menggunakan perkataan bergaris dengan betul. (多義詞)I. Harga kacang 【naik】 dengan tiba-tiba. II. Pak Mat 【naik】 angin melihat tanamannya dimusnahkan oleh tikus. III. Pokok jambu yang saya tanam makin 【naik】. IV. Tiba-tiba, belon itu 【naik】 ke udara.",
    "o": [
     "I, II, III",
     "I, II, IV",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Pemandangan di Tamsui amat menarik terutama pada waktu terbenam matahari. (反義詞)",
+   "q": "Pemandangan di Tamsui amat menarik terutama pada waktu 【terbenam】 matahari. (反義詞)",
    "o": [
     "muncul",
     "turun",

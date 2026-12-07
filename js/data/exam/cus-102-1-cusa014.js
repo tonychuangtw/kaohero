@@ -507,7 +507,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusa014'] = {
     "visionless",
     "visual"
    ],
-   "psg": "At the start of the Dark Ages, there were no galaxies, no stars, and no planets. Even if there had been, we would not be able to spot them. That is because hydrogen-gas clouds are nearly opaque to 38 light. No ordinary 39 will ever be able to see what happened afterward. 40 somehow the matter that started as a sea of individual atoms managed to transform itself into something more. So back in the early 1990s, Avi Loeb at Harvard University began lobbying theorists to make a major push to 41 through computer simulations how the first stars formed. The plan was to 42 the young universe digitally, plug in equations for the relevant physics, and see what must have happened.",
+   "psg": "At the start of the Dark Ages, there were no galaxies, no stars, and no planets. Even if there had been, we would not be able to spot them. That is because hydrogen-gas clouds are nearly opaque to （38） light. No ordinary （39） will ever be able to see what happened afterward. （40） somehow the matter that started as a sea of individual atoms managed to transform itself into something more. So back in the early 1990s, Avi Loeb at Harvard University began lobbying theorists to make a major push to （41） through computer simulations how the first stars formed. The plan was to （42） the young universe digitally, plug in equations for the relevant physics, and see what must have happened.",
    "a": 0
   },
   {
@@ -521,7 +521,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusa014'] = {
     "stereoscope",
     "telescope"
    ],
-   "psg": "At the start of the Dark Ages, there were no galaxies, no stars, and no planets. Even if there had been, we would not be able to spot them. That is because hydrogen-gas clouds are nearly opaque to 38 light. No ordinary 39 will ever be able to see what happened afterward. 40 somehow the matter that started as a sea of individual atoms managed to transform itself into something more. So back in the early 1990s, Avi Loeb at Harvard University began lobbying theorists to make a major push to 41 through computer simulations how the first stars formed. The plan was to 42 the young universe digitally, plug in equations for the relevant physics, and see what must have happened.",
+   "psg": "At the start of the Dark Ages, there were no galaxies, no stars, and no planets. Even if there had been, we would not be able to spot them. That is because hydrogen-gas clouds are nearly opaque to （38） light. No ordinary （39） will ever be able to see what happened afterward. （40） somehow the matter that started as a sea of individual atoms managed to transform itself into something more. So back in the early 1990s, Avi Loeb at Harvard University began lobbying theorists to make a major push to （41） through computer simulations how the first stars formed. The plan was to （42） the young universe digitally, plug in equations for the relevant physics, and see what must have happened.",
    "a": 3
   },
   {
@@ -535,7 +535,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusa014'] = {
     "Again",
     "Perhaps"
    ],
-   "psg": "At the start of the Dark Ages, there were no galaxies, no stars, and no planets. Even if there had been, we would not be able to spot them. That is because hydrogen-gas clouds are nearly opaque to 38 light. No ordinary 39 will ever be able to see what happened afterward. 40 somehow the matter that started as a sea of individual atoms managed to transform itself into something more. So back in the early 1990s, Avi Loeb at Harvard University began lobbying theorists to make a major push to 41 through computer simulations how the first stars formed. The plan was to 42 the young universe digitally, plug in equations for the relevant physics, and see what must have happened.",
+   "psg": "At the start of the Dark Ages, there were no galaxies, no stars, and no planets. Even if there had been, we would not be able to spot them. That is because hydrogen-gas clouds are nearly opaque to （38） light. No ordinary （39） will ever be able to see what happened afterward. （40） somehow the matter that started as a sea of individual atoms managed to transform itself into something more. So back in the early 1990s, Avi Loeb at Harvard University began lobbying theorists to make a major push to （41） through computer simulations how the first stars formed. The plan was to （42） the young universe digitally, plug in equations for the relevant physics, and see what must have happened.",
    "a": 0
   },
   {
@@ -549,7 +549,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusa014'] = {
     "reduce",
     "seduce"
    ],
-   "psg": "At the start of the Dark Ages, there were no galaxies, no stars, and no planets. Even if there had been, we would not be able to spot them. That is because hydrogen-gas clouds are nearly opaque to 38 light. No ordinary 39 will ever be able to see what happened afterward. 40 somehow the matter that started as a sea of individual atoms managed to transform itself into something more. So back in the early 1990s, Avi Loeb at Harvard University began lobbying theorists to make a major push to 41 through computer simulations how the first stars formed. The plan was to 42 the young universe digitally, plug in equations for the relevant physics, and see what must have happened.",
+   "psg": "At the start of the Dark Ages, there were no galaxies, no stars, and no planets. Even if there had been, we would not be able to spot them. That is because hydrogen-gas clouds are nearly opaque to （38） light. No ordinary （39） will ever be able to see what happened afterward. （40） somehow the matter that started as a sea of individual atoms managed to transform itself into something more. So back in the early 1990s, Avi Loeb at Harvard University began lobbying theorists to make a major push to （41） through computer simulations how the first stars formed. The plan was to （42） the young universe digitally, plug in equations for the relevant physics, and see what must have happened.",
    "a": 1
   },
   {
@@ -563,7 +563,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusa014'] = {
     "re-cover",
     "re-create"
    ],
-   "psg": "At the start of the Dark Ages, there were no galaxies, no stars, and no planets. Even if there had been, we would not be able to spot them. That is because hydrogen-gas clouds are nearly opaque to 38 light. No ordinary 39 will ever be able to see what happened afterward. 40 somehow the matter that started as a sea of individual atoms managed to transform itself into something more. So back in the early 1990s, Avi Loeb at Harvard University began lobbying theorists to make a major push to 41 through computer simulations how the first stars formed. The plan was to 42 the young universe digitally, plug in equations for the relevant physics, and see what must have happened.",
+   "psg": "At the start of the Dark Ages, there were no galaxies, no stars, and no planets. Even if there had been, we would not be able to spot them. That is because hydrogen-gas clouds are nearly opaque to （38） light. No ordinary （39） will ever be able to see what happened afterward. （40） somehow the matter that started as a sea of individual atoms managed to transform itself into something more. So back in the early 1990s, Avi Loeb at Harvard University began lobbying theorists to make a major push to （41） through computer simulations how the first stars formed. The plan was to （42） the young universe digitally, plug in equations for the relevant physics, and see what must have happened.",
    "a": 3
   },
   {
@@ -630,7 +630,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusa014'] = {
     "In particular, cross-cultural psychology examines the linkages between cultural norms and behavior."
    ],
    "a": 2,
-   "psg": "Conditions in which people live vary from place to place. That is, we all live and grow up in different environments. 47 These kinds of differences—and of course, similarities—are studied by cross-cultural psychology. 48 It also explores the ways in which particular human activities are influenced by different, sometimes dissimilar, social and cultural forces.\n49 It also establishes psychological universals, that is, phenomena common for people in several, many, or perhaps all cultures. In general, human personality traits are relatively enduring patterns of thinking, feeling, and acting. 50 For example, it was found that the same composition of personality is common in people in various countries such as Germany, Portugal, Israel, China, Korea, and Japan. These universal traits include neuroticism, extroversion, openness to experience, agreeableness, and conscientiousness."
+   "psg": "Conditions in which people live vary from place to place. That is, we all live and grow up in different environments. （47） These kinds of differences—and of course, similarities—are studied by cross-cultural psychology. （48） It also explores the ways in which particular human activities are influenced by different, sometimes dissimilar, social and cultural forces.\n（49） It also establishes psychological universals, that is, phenomena common for people in several, many, or perhaps all cultures. In general, human personality traits are relatively enduring patterns of thinking, feeling, and acting. （50） For example, it was found that the same composition of personality is common in people in various countries such as Germany, Portugal, Israel, China, Korea, and Japan. These universal traits include neuroticism, extroversion, openness to experience, agreeableness, and conscientiousness."
   },
   {
    "n": 48,
@@ -644,7 +644,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusa014'] = {
     "In particular, cross-cultural psychology examines the linkages between cultural norms and behavior."
    ],
    "a": 3,
-   "psg": "Conditions in which people live vary from place to place. That is, we all live and grow up in different environments. 47 These kinds of differences—and of course, similarities—are studied by cross-cultural psychology. 48 It also explores the ways in which particular human activities are influenced by different, sometimes dissimilar, social and cultural forces.\n49 It also establishes psychological universals, that is, phenomena common for people in several, many, or perhaps all cultures. In general, human personality traits are relatively enduring patterns of thinking, feeling, and acting. 50 For example, it was found that the same composition of personality is common in people in various countries such as Germany, Portugal, Israel, China, Korea, and Japan. These universal traits include neuroticism, extroversion, openness to experience, agreeableness, and conscientiousness."
+   "psg": "Conditions in which people live vary from place to place. That is, we all live and grow up in different environments. （47） These kinds of differences—and of course, similarities—are studied by cross-cultural psychology. （48） It also explores the ways in which particular human activities are influenced by different, sometimes dissimilar, social and cultural forces.\n（49） It also establishes psychological universals, that is, phenomena common for people in several, many, or perhaps all cultures. In general, human personality traits are relatively enduring patterns of thinking, feeling, and acting. （50） For example, it was found that the same composition of personality is common in people in various countries such as Germany, Portugal, Israel, China, Korea, and Japan. These universal traits include neuroticism, extroversion, openness to experience, agreeableness, and conscientiousness."
   },
   {
    "n": 49,
@@ -658,7 +658,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusa014'] = {
     "Human actions and mental sets may also fluctuate from group to group."
    ],
    "a": 1,
-   "psg": "Conditions in which people live vary from place to place. That is, we all live and grow up in different environments. 47 These kinds of differences—and of course, similarities—are studied by cross-cultural psychology. 48 It also explores the ways in which particular human activities are influenced by different, sometimes dissimilar, social and cultural forces.\n49 It also establishes psychological universals, that is, phenomena common for people in several, many, or perhaps all cultures. In general, human personality traits are relatively enduring patterns of thinking, feeling, and acting. 50 For example, it was found that the same composition of personality is common in people in various countries such as Germany, Portugal, Israel, China, Korea, and Japan. These universal traits include neuroticism, extroversion, openness to experience, agreeableness, and conscientiousness."
+   "psg": "Conditions in which people live vary from place to place. That is, we all live and grow up in different environments. （47） These kinds of differences—and of course, similarities—are studied by cross-cultural psychology. （48） It also explores the ways in which particular human activities are influenced by different, sometimes dissimilar, social and cultural forces.\n（49） It also establishes psychological universals, that is, phenomena common for people in several, many, or perhaps all cultures. In general, human personality traits are relatively enduring patterns of thinking, feeling, and acting. （50） For example, it was found that the same composition of personality is common in people in various countries such as Germany, Portugal, Israel, China, Korea, and Japan. These universal traits include neuroticism, extroversion, openness to experience, agreeableness, and conscientiousness."
   },
   {
    "n": 50,
@@ -672,7 +672,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusa014'] = {
     "In particular, cross-cultural psychology examines the linkages between cultural norms and behavior."
    ],
    "a": 0,
-   "psg": "Conditions in which people live vary from place to place. That is, we all live and grow up in different environments. 47 These kinds of differences—and of course, similarities—are studied by cross-cultural psychology. 48 It also explores the ways in which particular human activities are influenced by different, sometimes dissimilar, social and cultural forces.\n49 It also establishes psychological universals, that is, phenomena common for people in several, many, or perhaps all cultures. In general, human personality traits are relatively enduring patterns of thinking, feeling, and acting. 50 For example, it was found that the same composition of personality is common in people in various countries such as Germany, Portugal, Israel, China, Korea, and Japan. These universal traits include neuroticism, extroversion, openness to experience, agreeableness, and conscientiousness."
+   "psg": "Conditions in which people live vary from place to place. That is, we all live and grow up in different environments. （47） These kinds of differences—and of course, similarities—are studied by cross-cultural psychology. （48） It also explores the ways in which particular human activities are influenced by different, sometimes dissimilar, social and cultural forces.\n（49） It also establishes psychological universals, that is, phenomena common for people in several, many, or perhaps all cultures. In general, human personality traits are relatively enduring patterns of thinking, feeling, and acting. （50） For example, it was found that the same composition of personality is common in people in various countries such as Germany, Portugal, Israel, China, Korea, and Japan. These universal traits include neuroticism, extroversion, openness to experience, agreeableness, and conscientiousness."
   }
  ]
 };

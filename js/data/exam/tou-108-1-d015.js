@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Setelah tamat kuliah, Tina ingin menjadi seorang pramuwisata, memperkenalkan keindahan Taiwan pada orang-orang yang datang. Makna pramuwisata adalah:",
+   "q": "Setelah tamat kuliah, Tina ingin menjadi seorang 【pramuwisata】, memperkenalkan keindahan Taiwan pada orang-orang yang datang. Makna 【pramuwisata】 adalah:",
    "o": [
     "Karyawan perusahaan dagang yang bertugas melayani konsumen.",
     "Petugas pariwisata yang berkewajiban memberi petunjuk dan informasi yang diperlukan wisatawan.",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Hendra akan menerima permohonan maaf Dermawan. Lawan kata dari menerima pada kalimat tersebut adalah:",
+   "q": "Hendra akan 【menerima】 permohonan maaf Dermawan. Lawan kata dari 【menerima】 pada kalimat tersebut adalah:",
    "o": [
     "mengambil",
     "meminta",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Indonesia dan Taiwan menggunakan standar voltase yang berbeda. Kata voltase dapat diganti dengan kata:",
+   "q": "Indonesia dan Taiwan menggunakan standar 【voltase】 yang berbeda. Kata 【voltase】 dapat diganti dengan kata:",
    "o": [
     "tawaran listrik",
     "tegangan listrik",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Salah satu unsur pendukung industri pariwisata adalah hotel. Pengertian dari hotel adalah:",
+   "q": "Salah satu unsur pendukung industri pariwisata adalah 【hotel】. Pengertian dari 【hotel】 adalah:",
    "o": [
     "Industri yang menyediakan makanan dan minuman saja.",
     "Industri yang menyediakan peralatan dan kebutuhan olah raga.",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Para turis akan menikmati indahnya lautan bintang di Wuling Farm pada malam Kamis.",
+   "q": "Para turis akan menikmati indahnya lautan bintang di Wuling Farm pada 【malam Kamis】.",
    "o": [
     "Malam hari pada hari Kamis.",
     "Rabu malam.",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Pesawat akan terbang pada pukul setengah tujuh.",
+   "q": "Pesawat akan terbang pada pukul 【setengah tujuh】.",
    "o": [
     "06:30",
     "06:45",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Banyak orang tidak menyadari bahwa menjaga kebersihan tubuh dapat mengurangi resiko terkena penyakit berbahaya. Sebagian besar penyakit yang diderita manusia, sebenarnya dapat dicegah dengan menjaga kebersihan diri secara menyeluruh, secara teratur dan berkesinambungan. Makna kata berkesinambungan adalah:",
+   "q": "Banyak orang tidak menyadari bahwa menjaga kebersihan tubuh dapat mengurangi resiko terkena penyakit berbahaya. Sebagian besar penyakit yang diderita manusia, sebenarnya dapat dicegah dengan menjaga kebersihan diri secara menyeluruh, secara teratur dan 【berkesinambungan】. Makna kata 【berkesinambungan】 adalah:",
    "o": [
     "Bertahap",
     "Bertolak belakang",
@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Pak Tani bekerja begitu keras. Ia nampak bermandikan keringat dibawah terik matahari. Makna kata bermandikan pada kalimat di atas adalah:",
+   "q": "Pak Tani bekerja begitu keras. Ia nampak 【bermandikan】 keringat dibawah terik matahari. Makna kata bermandikan pada kalimat di atas adalah:",
    "o": [
     "Menyiramkan tubuhnya dengan.",
     "Mengeluarkan banyak.",

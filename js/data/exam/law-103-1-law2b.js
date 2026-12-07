@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['law-103-1-law2b'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Before interrogating, an accused shall be informed of a few items under R.O.C. Code of Criminal Procedure. Which of the following is NOT included in such information-giving process?",
+   "q": "Before interrogating, an accused shall be informed of a few items under R.O.C. Code of Criminal Procedure. Which of the following 【is NOT included】 in such information-giving process?",
    "o": [
     "That the accused is suspected of committing certain offense(s), and all of the offense(s) so charged shall be informed",
     "That the accused may remain silent and does not have to make a statement against his/her own will",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['law-103-1-law2b'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Accessory punishment “deprivation of citizen’s rights” under R.O.C. Criminal Code DOES NOT include the deprivation of ＿＿＿.",
+   "q": "Accessory punishment “deprivation of citizen’s rights” under R.O.C. Criminal Code 【DOES NOT include】 the deprivation of ＿＿＿.",
    "o": [
     "qualification for being a public official",
     "qualification of becoming a candidate for public office",

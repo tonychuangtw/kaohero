@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Aşağıda hangi ifade hastalığa yakalanana kullanılmaz?",
+   "q": "Aşağıda hangi ifade hastalığa yakalanana 【kullanılmaz】?",
    "o": [
     "Geçmiş olsun.",
     "İyileşirsiniz.",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Hangisini kaptan yönetmez?",
+   "q": "Hangisini kaptan 【yönetmez】?",
    "o": [
     "yük gemisini",
     "futbol takımını",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Önceden vize alması gerekmeyen pasaport sahipleri, yabancı bir ülkeye vardıkları zaman giriş işlemlerini sınır kapısında yaptırabilirler. Bu cümledeki ‘sınır kapısı’ nerede bulunmaz?",
+   "q": "Önceden vize alması gerekmeyen pasaport sahipleri, yabancı bir ülkeye vardıkları zaman giriş işlemlerini sınır kapısında yaptırabilirler. Bu cümledeki ‘sınır kapısı’ nerede 【bulunmaz】?",
    "o": [
     "Uluslararası limanda.",
     "Emniyet kapısında.",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Çok meşgul birinin karşısında ne söylenmez?",
+   "q": "Çok meşgul birinin karşısında ne 【söylenmez】?",
    "o": [
     "Tüm çaban boşa.",
     "Kolay gelsin.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: Bakar mısınız? Kolu biraz kısa kaldı. B: Öyle mi? Bir bakayım. Aslında takımın kolu gömlek kolundan azıcık kısa olması resmî ve uygundur. Merak etmeyin.Bu konuşma nerede olmaz?",
+   "q": "A: Bakar mısınız? Kolu biraz kısa kaldı. B: Öyle mi? Bir bakayım. Aslında takımın kolu gömlek kolundan azıcık kısa olması resmî ve uygundur. Merak etmeyin.Bu konuşma nerede 【olmaz】?",
    "o": [
     "terzi dükkânında",
     "konfeksiyoncuda",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A: Niçin herkes emniyet kemerini bağladı? B: ＿＿＿ Aşağıdaki yanıtlardan hangisi olmaz?",
+   "q": "A: Niçin herkes emniyet kemerini bağladı? B: ＿＿＿ Aşağıdaki yanıtlardan hangisi 【olmaz】?",
    "o": [
     "Uçak havalanmak üzeredir.",
     "Havaalanına iniyoruz. Fark etmedin mi?",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Bugün çok mutluyum çünkü babam doğum günümde bana telefon aldı. Telefonun rengi kırmızı, ekranı büyük ve kamerası çok iyi. Metinde telefonla ilgili hangi sorunun cevabı yoktur?",
+   "q": "Bugün çok mutluyum çünkü babam doğum günümde bana telefon aldı. Telefonun rengi kırmızı, ekranı büyük ve kamerası çok iyi. Metinde telefonla ilgili hangi sorunun cevabı 【yoktur】?",
    "o": [
     "Ekranı nasıl?",
     "Kim aldı?",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Altın Portakal Film Festivali’nin dokuzuncusu Antalya’da yapıldı. Festivalde 40 film yarıştı. Portakal Çiçeği filmi birinci oldu. Metinde festivalle ilgili hangi sorunun cevabı yoktur?",
+   "q": "Altın Portakal Film Festivali’nin dokuzuncusu Antalya’da yapıldı. Festivalde 40 film yarıştı. Portakal Çiçeği filmi birinci oldu. Metinde festivalle ilgili hangi sorunun cevabı 【yoktur】?",
    "o": [
     "Festival nerede yapıldı?",
     "Festival kaçıncı kez yapıldı?",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "① Şehir merkezine yakın. ② Doğalgazlı. ③ 3 oda 1 salon, 5. katta. ④ Aylık kira 650 TL.Ev ilanı ile ilgili hangi bilgi yoktur?",
+   "q": "① Şehir merkezine yakın. ② Doğalgazlı. ③ 3 oda 1 salon, 5. katta. ④ Aylık kira 650 TL.Ev ilanı ile ilgili hangi bilgi 【yoktur】?",
    "o": [
     "Katı",
     "Oda sayısı",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Dikkat dikkat! TK 7146 sefer sayılı Adana uçağı yolcuları 110 numaralı kapıya gidiniz. Bu çağrı Adana uçağı yolcuları için yapılan son çağrıdır. Metinde hangi bilgi yoktur?",
+   "q": "Dikkat dikkat! TK 7146 sefer sayılı Adana uçağı yolcuları 110 numaralı kapıya gidiniz. Bu çağrı Adana uçağı yolcuları için yapılan son çağrıdır. Metinde hangi bilgi 【yoktur】?",
    "o": [
     "Uçağın sefer sayısı",
     "Yolculuğun süresi",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Temmuz ayının gelmesini dört gözle bekliyorum, çünkü o zaman Türkiye’ye gideceğim. Altı çizilideyim hangi duyguyu ifade eder?",
+   "q": "Temmuz ayının gelmesini 【dört gözle bekliyorum】, çünkü o zaman Türkiye’ye gideceğim. Altı çizilideyim hangi duyguyu ifade eder?",
    "o": [
     "öfke",
     "endişe",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Lezzetli ve sağlıklı yemeklerimiz... Temiz, geniş ve rahat odalarımız... Güler yüzlü ve başarılı ekibimiz... ile 7/24 hizmetinizdeyiz. Metinde otel ile ilgili hangi özellik yoktur?",
+   "q": "Lezzetli ve sağlıklı yemeklerimiz... Temiz, geniş ve rahat odalarımız... Güler yüzlü ve başarılı ekibimiz... ile 7/24 hizmetinizdeyiz. Metinde otel ile ilgili hangi özellik 【yoktur】?",
    "o": [
     "Havuzu vardır.",
     "Odalar temizdir.",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Bayram sabahı babam, elinde bir paket ile geldi. Paketi yavaşça açtım. İçinden parlak ve pemberenkli bir ayakkabı çıktı. Ayakkabının üzerinde bir kurdele vardı.Metinde ayakkabı ile ilgili hangi sorunun cevabı yoktur?",
+   "q": "Bayram sabahı babam, elinde bir paket ile geldi. Paketi yavaşça açtım. İçinden parlak ve pemberenkli bir ayakkabı çıktı. Ayakkabının üzerinde bir kurdele vardı.Metinde ayakkabı ile ilgili hangi sorunun cevabı 【yoktur】?",
    "o": [
     "Fiyatı nedir?",
     "Rengi nedir?",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Cemil, marketten yoğurt aldı. Yoğurdu su ile karıştırdı. Tuz ekledi ve ayran yaptı.Ayranda ne yoktur?",
+   "q": "Cemil, marketten yoğurt aldı. Yoğurdu su ile karıştırdı. Tuz ekledi ve ayran yaptı.Ayranda ne 【yoktur】?",
    "o": [
     "Şeker",
     "Su",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Metne göre tümcedeki boş yere aşağıdakilerden hangisi gelemez? “Eğer ＿＿＿ televizyon bağımlısı olabilirsiniz.”",
+   "q": "Metne göre tümcedeki boş yere aşağıdakilerden hangisi 【gelemez】? “Eğer ＿＿＿ televizyon bağımlısı olabilirsiniz.”",
    "o": [
     "yalnızca kafa dağıtmak için televizyon izliyorsanız",
     "televizyon programlarını kaçırmamak için planlarınızı erteliyorsanız",
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "Yola çıkmak"
    ],
    "a": 3,
-   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, yollara düşmüştü bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu aklım almadı. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un tadını çıkaracaktım. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara tanık oldum. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir sohbete daldık. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
+   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
    "exp": "✅ (D) 慣用語「yollara düşmek」意為「上路、出發」，文中指早上七點半大家早已起床出門，等同「yola çıkmak」。\n❌ (A) 「在路上遇到意外」字面上像「跌在路上」，但並非此慣用語的意思。\n❌ (B) 「去上班」範圍太窄，文中人們是去工作、開會或各種地方，慣用語本身只表示出發。\n❌ (C) 「拜訪某處」強調到訪目的地，與「出發上路」不同。\n📚 出處：土耳其語慣用語（deyimler）：yollara düşmek"
   },
   {
@@ -1097,14 +1097,14 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "düşünmek"
    ],
    "a": 2,
-   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, yollara düşmüştü bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu aklım almadı. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un tadını çıkaracaktım. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara tanık oldum. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir sohbete daldık. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
+   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
    "exp": "✅ (C) 「aklı almamak」意為「無法理解、難以置信」，文中作者看到清晨人潮擁擠、人人匆忙，一時無法相信，可換成「inanamamak（無法相信）」。\n❌ (A) 「aklı gitmek」意為「嚇壞、失魂、神智不清」，意思不同。\n❌ (B) 「görmezden gelmek」意為「視而不見、假裝沒看到」，不符。\n❌ (D) 「düşünmek」意為「思考」，與「難以置信」相反方向。\n📚 出處：土耳其語慣用語（deyimler）：aklı almamak"
   },
   {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Metinde geçen “tadını çıkarmak” deyimi yerine aşağıdakilerden hangisi kullanılamaz?",
+   "q": "Metinde geçen “tadını çıkarmak” deyimi yerine aşağıdakilerden hangisi 【kullanılamaz】?",
    "o": [
     "keyif almak",
     "keyifsizce hareket etmek",
@@ -1112,14 +1112,14 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "keyfini sürmek"
    ],
    "a": 1,
-   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, yollara düşmüştü bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu aklım almadı. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un tadını çıkaracaktım. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara tanık oldum. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir sohbete daldık. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
+   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
    "exp": "✅ (B) 「tadını çıkarmak」意為「盡情享受」，「keyifsizce hareket etmek（悶悶不樂地行動）」意思相反，不能替換。\n❌ (A) 「keyif almak」意為「感到愉悅、享受」，可替換。\n❌ (C) 「keyfine varmak」意為「充分體會其樂趣」，可替換。\n❌ (D) 「keyfini sürmek」意為「盡情享受、享樂」，可替換。\n📚 出處：土耳其語慣用語（deyimler）：tadını çıkarmak"
   },
   {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Metinde geçen “sohbete dalmak” ifadesi yerine aşağıdakilerden hangisi kullanılamaz?",
+   "q": "Metinde geçen “sohbete dalmak” ifadesi yerine aşağıdakilerden hangisi 【kullanılamaz】?",
    "o": [
     "zamanın ilerlemesini fark etmeden konuşmak",
     "uzun uzun sohbet etmek",
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "ayaküstü sohbet etmek"
    ],
    "a": 3,
-   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, yollara düşmüştü bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu aklım almadı. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un tadını çıkaracaktım. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara tanık oldum. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir sohbete daldık. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
+   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
    "exp": "✅ (D) 「sohbete dalmak」意為「聊得入迷、深談忘了時間」，而「ayaküstü sohbet etmek」是「站著匆匆聊幾句」，強調短暫，意思相反，不能替換。\n❌ (A) 「不知不覺時間流逝地談話」正是聊得入迷的意思，可替換。\n❌ (B) 「長時間地聊天」符合深入暢談之意，可替換。\n❌ (C) 「聊上好幾個小時」同樣表示聊得投入，可替換。\n📚 出處：土耳其語慣用語（deyimler）：sohbete dalmak；ayaküstü"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "umursamak"
    ],
    "a": 1,
-   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, yollara düşmüştü bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu aklım almadı. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un tadını çıkaracaktım. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara tanık oldum. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir sohbete daldık. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
+   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
    "exp": "✅ (B) 「tanık olmak」意為「親眼目睹、見證」，與「şahit olmak」同義（tanık 與 şahit 皆指證人、目擊者）。\n❌ (A) 「görmezden gelmek」意為「視而不見」，與目睹相反。\n❌ (C) 「benimsemek」意為「接受、認同、採納」，意思不同。\n❌ (D) 「umursamak」意為「在乎、關心」，意思不同。\n📚 出處：土耳其語同義詞（eş anlamlı kelimeler）：tanık olmak／şahit olmak"
   }
  ]

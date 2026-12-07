@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Buah itu belum matang, tentu rasanya masam dan kesat. Erti berlawanan kata matang adalah ＿＿＿ .",
+   "q": "Buah itu belum 【matang】, tentu rasanya masam dan kesat. Erti berlawanan kata 【matang】 adalah ＿＿＿ .",
    "o": [
     "meleset",
     "mentah",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Makanan yang Cik Yati jual di pasar malam itu sungguh laris. Erti laris adalah ＿＿＿ .",
+   "q": "Makanan yang Cik Yati jual di pasar malam itu sungguh 【laris】. Erti 【laris】 adalah ＿＿＿ .",
    "o": [
     "habis",
     "laku",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Pegawai yang angkuh itu telah diberi amaran oleh ketua pejabatnya supaya lebih bersopan ketika berurusan dengan orang ramai. Erti kata angkuh adalah ＿＿＿ .",
+   "q": "Pegawai yang 【angkuh】 itu telah diberi amaran oleh ketua pejabatnya supaya lebih bersopan ketika berurusan dengan orang ramai. Erti kata 【angkuh】 adalah ＿＿＿ .",
    "o": [
     "jahat",
     "bengis",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Perkataan berlumba-lumba dalam petikan di atas bermaksud ＿＿＿ .",
+   "q": "Perkataan 【berlumba-lumba】 dalam petikan di atas bermaksud ＿＿＿ .",
    "o": [
     "berlawan",
     "bersaing",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    ],
    "a": 1,
    "exp": "✅ (B) berlumba-lumba 由 lumba（競賽）重疊而成，意為「互相競爭、爭先」，同義詞是 bersaing。\n❌ (A) berlawan 是「對抗、敵對」，帶對立意味，非良性競爭。\n❌ (C) beriringan 是「並排同行」，強調一起前進而非比高下。\n❌ (D) berkejar-kejaran 是「你追我跑」，指實際的追逐動作。\n📚 出處：馬來語重疊動詞 berlumba-lumba = bersaing",
-   "psg": "Haikal, John dan Leong bersahabat baik semenjak kecil lagi. Mereka hidup sekampung dan bersekolah di sekolah yang sama. Ketiga-tiganya murid Tahun Enam. Mereka sentiasa berlumba-lumba dalam pelajaran. Masing-masing ingin menduduki tempat teratas dalam kelas. Di dalam kelas mereka, John muncul pelajar terbaik bagi mata pelajaran Bahasa Melayu, manakala Leong mendapat markah tertinggi bagi Bahasa Inggeris. Haikal pula mendapat 100 peratus dalam Matematik. Guru kelas mereka sungguh bangga dengan pencapaian ketiga-tiga muridnya yang juga menjadi anak emas sekolah mereka itu. Walaupun mereka saling berlumba dalam pelajaran, mereka tidak bermusuhan antara satu sama lain. Malah, mereka saling membantu dalam menghadapi apa juga keadaan. Mereka belajar bersama-sama, bermain bersama-sama dan jika timbul masalah, mereka akan cuba menyelesaikannya secara muafakat. Di kampung, mereka terkenal sebagai budak-budak yang ringan tulang. Orang kampong juga sangat suka kepada mereka kerana mereka juga ringan mulut. Mereka rajin menolong ibu bapa dan juga sentiasa bersedia membantu orang kampung. Apabila berselisih dengan orang lain, mereka tidak pernah masam muka, sebaliknya menegur orang itu dengan ramah."
+   "psg": "Haikal, John dan Leong bersahabat baik semenjak kecil lagi. Mereka hidup sekampung dan bersekolah di sekolah yang sama. Ketiga-tiganya murid Tahun Enam. Mereka sentiasa berlumba-lumba dalam pelajaran. Masing-masing ingin menduduki tempat teratas dalam kelas. Di dalam kelas mereka, John muncul pelajar terbaik bagi mata pelajaran Bahasa Melayu, manakala Leong mendapat markah tertinggi bagi Bahasa Inggeris. Haikal pula mendapat 100 peratus dalam Matematik. Guru kelas mereka sungguh bangga dengan pencapaian ketiga-tiga muridnya yang juga menjadi 【anak emas】 sekolah mereka itu. Walaupun mereka saling berlumba dalam pelajaran, mereka tidak bermusuhan antara satu sama lain. Malah, mereka saling membantu dalam menghadapi apa juga keadaan. Mereka belajar bersama-sama, bermain bersama-sama dan jika timbul masalah, mereka akan cuba menyelesaikannya secara muafakat. Di kampung, mereka terkenal sebagai budak-budak yang 【ringan tulang】. Orang kampong juga sangat suka kepada mereka kerana mereka juga 【ringan mulut】. Mereka rajin menolong ibu bapa dan juga sentiasa bersedia membantu orang kampung. Apabila berselisih dengan orang lain, mereka tidak pernah 【masam muka】, sebaliknya menegur orang itu dengan ramah."
   },
   {
    "n": 72,
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
     "Mereka saling berlumba-lumba dalam pelajaran."
    ],
    "a": 2,
-   "psg": "Haikal, John dan Leong bersahabat baik semenjak kecil lagi. Mereka hidup sekampung dan bersekolah di sekolah yang sama. Ketiga-tiganya murid Tahun Enam. Mereka sentiasa berlumba-lumba dalam pelajaran. Masing-masing ingin menduduki tempat teratas dalam kelas. Di dalam kelas mereka, John muncul pelajar terbaik bagi mata pelajaran Bahasa Melayu, manakala Leong mendapat markah tertinggi bagi Bahasa Inggeris. Haikal pula mendapat 100 peratus dalam Matematik. Guru kelas mereka sungguh bangga dengan pencapaian ketiga-tiga muridnya yang juga menjadi anak emas sekolah mereka itu. Walaupun mereka saling berlumba dalam pelajaran, mereka tidak bermusuhan antara satu sama lain. Malah, mereka saling membantu dalam menghadapi apa juga keadaan. Mereka belajar bersama-sama, bermain bersama-sama dan jika timbul masalah, mereka akan cuba menyelesaikannya secara muafakat. Di kampung, mereka terkenal sebagai budak-budak yang ringan tulang. Orang kampong juga sangat suka kepada mereka kerana mereka juga ringan mulut. Mereka rajin menolong ibu bapa dan juga sentiasa bersedia membantu orang kampung. Apabila berselisih dengan orang lain, mereka tidak pernah masam muka, sebaliknya menegur orang itu dengan ramah.",
+   "psg": "Haikal, John dan Leong bersahabat baik semenjak kecil lagi. Mereka hidup sekampung dan bersekolah di sekolah yang sama. Ketiga-tiganya murid Tahun Enam. Mereka sentiasa berlumba-lumba dalam pelajaran. Masing-masing ingin menduduki tempat teratas dalam kelas. Di dalam kelas mereka, John muncul pelajar terbaik bagi mata pelajaran Bahasa Melayu, manakala Leong mendapat markah tertinggi bagi Bahasa Inggeris. Haikal pula mendapat 100 peratus dalam Matematik. Guru kelas mereka sungguh bangga dengan pencapaian ketiga-tiga muridnya yang juga menjadi 【anak emas】 sekolah mereka itu. Walaupun mereka saling berlumba dalam pelajaran, mereka tidak bermusuhan antara satu sama lain. Malah, mereka saling membantu dalam menghadapi apa juga keadaan. Mereka belajar bersama-sama, bermain bersama-sama dan jika timbul masalah, mereka akan cuba menyelesaikannya secara muafakat. Di kampung, mereka terkenal sebagai budak-budak yang 【ringan tulang】. Orang kampong juga sangat suka kepada mereka kerana mereka juga 【ringan mulut】. Mereka rajin menolong ibu bapa dan juga sentiasa bersedia membantu orang kampung. Apabila berselisih dengan orang lain, mereka tidak pernah 【masam muka】, sebaliknya menegur orang itu dengan ramah.",
    "exp": "✅ (C) 題目問哪一項「錯誤」（salah）。文章說 Leong「mendapat markah tertinggi bagi Bahasa Inggeris」，意思是英語拿到全班「最高分」，並沒有說是「滿分」（markah penuh），所以這句敘述錯誤。\n❌ (A) 文章寫 Haikal「mendapat 100 peratus dalam Matematik」，數學拿 100%，即「markah penuh（滿分）」，敘述正確。\n❌ (B) 文章說 John「muncul pelajar terbaik bagi mata pelajaran Bahasa Melayu」，馬來語是全班成績最好的，等於最高分，敘述正確。\n❌ (D) 文章說「Mereka sentiasa berlumba-lumba dalam pelajaran」，三人在課業上一直互相競爭，敘述正確。\n📚 出處：馬來語閱讀測驗－細節判讀（markah tertinggi「最高分」與 markah penuh「滿分」之別）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
     "Menyelesaikan masalah"
    ],
    "a": 2,
-   "psg": "Haikal, John dan Leong bersahabat baik semenjak kecil lagi. Mereka hidup sekampung dan bersekolah di sekolah yang sama. Ketiga-tiganya murid Tahun Enam. Mereka sentiasa berlumba-lumba dalam pelajaran. Masing-masing ingin menduduki tempat teratas dalam kelas. Di dalam kelas mereka, John muncul pelajar terbaik bagi mata pelajaran Bahasa Melayu, manakala Leong mendapat markah tertinggi bagi Bahasa Inggeris. Haikal pula mendapat 100 peratus dalam Matematik. Guru kelas mereka sungguh bangga dengan pencapaian ketiga-tiga muridnya yang juga menjadi anak emas sekolah mereka itu. Walaupun mereka saling berlumba dalam pelajaran, mereka tidak bermusuhan antara satu sama lain. Malah, mereka saling membantu dalam menghadapi apa juga keadaan. Mereka belajar bersama-sama, bermain bersama-sama dan jika timbul masalah, mereka akan cuba menyelesaikannya secara muafakat. Di kampung, mereka terkenal sebagai budak-budak yang ringan tulang. Orang kampong juga sangat suka kepada mereka kerana mereka juga ringan mulut. Mereka rajin menolong ibu bapa dan juga sentiasa bersedia membantu orang kampung. Apabila berselisih dengan orang lain, mereka tidak pernah masam muka, sebaliknya menegur orang itu dengan ramah.",
+   "psg": "Haikal, John dan Leong bersahabat baik semenjak kecil lagi. Mereka hidup sekampung dan bersekolah di sekolah yang sama. Ketiga-tiganya murid Tahun Enam. Mereka sentiasa berlumba-lumba dalam pelajaran. Masing-masing ingin menduduki tempat teratas dalam kelas. Di dalam kelas mereka, John muncul pelajar terbaik bagi mata pelajaran Bahasa Melayu, manakala Leong mendapat markah tertinggi bagi Bahasa Inggeris. Haikal pula mendapat 100 peratus dalam Matematik. Guru kelas mereka sungguh bangga dengan pencapaian ketiga-tiga muridnya yang juga menjadi 【anak emas】 sekolah mereka itu. Walaupun mereka saling berlumba dalam pelajaran, mereka tidak bermusuhan antara satu sama lain. Malah, mereka saling membantu dalam menghadapi apa juga keadaan. Mereka belajar bersama-sama, bermain bersama-sama dan jika timbul masalah, mereka akan cuba menyelesaikannya secara muafakat. Di kampung, mereka terkenal sebagai budak-budak yang 【ringan tulang】. Orang kampong juga sangat suka kepada mereka kerana mereka juga 【ringan mulut】. Mereka rajin menolong ibu bapa dan juga sentiasa bersedia membantu orang kampung. Apabila berselisih dengan orang lain, mereka tidak pernah 【masam muka】, sebaliknya menegur orang itu dengan ramah.",
    "exp": "✅ (C) 題目問三位好友「一起做」的事中哪一項例外（kecuali）。文章說他們「rajin menolong ibu bapa」，是各自勤於幫忙自己的父母，並未用 bersama-sama（一起）描述，所以幫忙父母不是三人一起做的事。\n❌ (A) 文章明說「bermain bersama-sama」，三人一起玩耍。\n❌ (B) 文章明說「Mereka belajar bersama-sama」，三人一起讀書。\n❌ (D) 文章說遇到問題時「akan cuba menyelesaikannya secara muafakat」，以共同商量的方式一起解決問題。\n📚 出處：馬來語閱讀測驗－細節判讀（bersama-sama「一起」、secara muafakat「共同協商」與 kecuali 例外題型）"
   },
   {
@@ -1053,13 +1053,13 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    ],
    "a": 3,
    "exp": "✅ (D) masam muka 意為「板著臉、面露不悅」，是四個成語中唯一帶負面色彩者，故為例外。\n❌ (A) anak emas 指「備受寵愛、受器重的人」，屬正面。\n❌ (B) ringan tulang 指「勤快肯做事」，屬正面。\n❌ (C) ringan mulut 指「有禮愛招呼、不吝開口」，屬正面。\n📚 出處：馬來語成語（simpulan bahasa）褒貶辨析",
-   "psg": "Haikal, John dan Leong bersahabat baik semenjak kecil lagi. Mereka hidup sekampung dan bersekolah di sekolah yang sama. Ketiga-tiganya murid Tahun Enam. Mereka sentiasa berlumba-lumba dalam pelajaran. Masing-masing ingin menduduki tempat teratas dalam kelas. Di dalam kelas mereka, John muncul pelajar terbaik bagi mata pelajaran Bahasa Melayu, manakala Leong mendapat markah tertinggi bagi Bahasa Inggeris. Haikal pula mendapat 100 peratus dalam Matematik. Guru kelas mereka sungguh bangga dengan pencapaian ketiga-tiga muridnya yang juga menjadi anak emas sekolah mereka itu. Walaupun mereka saling berlumba dalam pelajaran, mereka tidak bermusuhan antara satu sama lain. Malah, mereka saling membantu dalam menghadapi apa juga keadaan. Mereka belajar bersama-sama, bermain bersama-sama dan jika timbul masalah, mereka akan cuba menyelesaikannya secara muafakat. Di kampung, mereka terkenal sebagai budak-budak yang ringan tulang. Orang kampong juga sangat suka kepada mereka kerana mereka juga ringan mulut. Mereka rajin menolong ibu bapa dan juga sentiasa bersedia membantu orang kampung. Apabila berselisih dengan orang lain, mereka tidak pernah masam muka, sebaliknya menegur orang itu dengan ramah."
+   "psg": "Haikal, John dan Leong bersahabat baik semenjak kecil lagi. Mereka hidup sekampung dan bersekolah di sekolah yang sama. Ketiga-tiganya murid Tahun Enam. Mereka sentiasa berlumba-lumba dalam pelajaran. Masing-masing ingin menduduki tempat teratas dalam kelas. Di dalam kelas mereka, John muncul pelajar terbaik bagi mata pelajaran Bahasa Melayu, manakala Leong mendapat markah tertinggi bagi Bahasa Inggeris. Haikal pula mendapat 100 peratus dalam Matematik. Guru kelas mereka sungguh bangga dengan pencapaian ketiga-tiga muridnya yang juga menjadi 【anak emas】 sekolah mereka itu. Walaupun mereka saling berlumba dalam pelajaran, mereka tidak bermusuhan antara satu sama lain. Malah, mereka saling membantu dalam menghadapi apa juga keadaan. Mereka belajar bersama-sama, bermain bersama-sama dan jika timbul masalah, mereka akan cuba menyelesaikannya secara muafakat. Di kampung, mereka terkenal sebagai budak-budak yang 【ringan tulang】. Orang kampong juga sangat suka kepada mereka kerana mereka juga 【ringan mulut】. Mereka rajin menolong ibu bapa dan juga sentiasa bersedia membantu orang kampung. Apabila berselisih dengan orang lain, mereka tidak pernah 【masam muka】, sebaliknya menegur orang itu dengan ramah."
   },
   {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Perkataan ringan tulang dalam petikan di atas bermaksud ＿＿＿ .",
+   "q": "Perkataan 【ringan tulang】 dalam petikan di atas bermaksud ＿＿＿ .",
    "o": [
     "rajin bekerja",
     "suka menolong",
@@ -1068,13 +1068,13 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    ],
    "a": 0,
    "exp": "✅ (A) ringan tulang 字面是「骨頭輕」，引申為做事勤快、不怕勞動，即 rajin bekerja。\n❌ (B) suka menolong 是「樂於助人」，偏重助人動機，非本成語的核心意義。\n❌ (C) suka menegur（愛招呼、愛提醒）對應的是 ringan mulut。\n❌ (D) rajin berkelahi 是「愛打架」，屬負面，與本成語的褒義相反。\n📚 出處：馬來語成語 ringan tulang",
-   "psg": "Haikal, John dan Leong bersahabat baik semenjak kecil lagi. Mereka hidup sekampung dan bersekolah di sekolah yang sama. Ketiga-tiganya murid Tahun Enam. Mereka sentiasa berlumba-lumba dalam pelajaran. Masing-masing ingin menduduki tempat teratas dalam kelas. Di dalam kelas mereka, John muncul pelajar terbaik bagi mata pelajaran Bahasa Melayu, manakala Leong mendapat markah tertinggi bagi Bahasa Inggeris. Haikal pula mendapat 100 peratus dalam Matematik. Guru kelas mereka sungguh bangga dengan pencapaian ketiga-tiga muridnya yang juga menjadi anak emas sekolah mereka itu. Walaupun mereka saling berlumba dalam pelajaran, mereka tidak bermusuhan antara satu sama lain. Malah, mereka saling membantu dalam menghadapi apa juga keadaan. Mereka belajar bersama-sama, bermain bersama-sama dan jika timbul masalah, mereka akan cuba menyelesaikannya secara muafakat. Di kampung, mereka terkenal sebagai budak-budak yang ringan tulang. Orang kampong juga sangat suka kepada mereka kerana mereka juga ringan mulut. Mereka rajin menolong ibu bapa dan juga sentiasa bersedia membantu orang kampung. Apabila berselisih dengan orang lain, mereka tidak pernah masam muka, sebaliknya menegur orang itu dengan ramah."
+   "psg": "Haikal, John dan Leong bersahabat baik semenjak kecil lagi. Mereka hidup sekampung dan bersekolah di sekolah yang sama. Ketiga-tiganya murid Tahun Enam. Mereka sentiasa berlumba-lumba dalam pelajaran. Masing-masing ingin menduduki tempat teratas dalam kelas. Di dalam kelas mereka, John muncul pelajar terbaik bagi mata pelajaran Bahasa Melayu, manakala Leong mendapat markah tertinggi bagi Bahasa Inggeris. Haikal pula mendapat 100 peratus dalam Matematik. Guru kelas mereka sungguh bangga dengan pencapaian ketiga-tiga muridnya yang juga menjadi 【anak emas】 sekolah mereka itu. Walaupun mereka saling berlumba dalam pelajaran, mereka tidak bermusuhan antara satu sama lain. Malah, mereka saling membantu dalam menghadapi apa juga keadaan. Mereka belajar bersama-sama, bermain bersama-sama dan jika timbul masalah, mereka akan cuba menyelesaikannya secara muafakat. Di kampung, mereka terkenal sebagai budak-budak yang 【ringan tulang】. Orang kampong juga sangat suka kepada mereka kerana mereka juga 【ringan mulut】. Mereka rajin menolong ibu bapa dan juga sentiasa bersedia membantu orang kampung. Apabila berselisih dengan orang lain, mereka tidak pernah 【masam muka】, sebaliknya menegur orang itu dengan ramah."
   },
   {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Industri pelancongan merupakan salah satu aktiviti ekonomi yang semakin berkembang pesat di negara kita. Erti bagi pesat adalah ＿＿＿ .",
+   "q": "Industri pelancongan merupakan salah satu aktiviti ekonomi yang semakin berkembang 【pesat】 di negara kita. Erti bagi 【pesat】 adalah ＿＿＿ .",
    "o": [
     "tinggi",
     "panjang",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d016'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Dengan ini diharapkan sektor pelancongan dapat dimajukan dan hanya meninggalkan kesan positif kepada masyarakat tempatan. Erti bagi diharapkan adalah ＿＿＿ .",
+   "q": "Dengan ini 【diharapkan】 sektor pelancongan dapat dimajukan dan hanya meninggalkan kesan positif kepada masyarakat tempatan. Erti bagi 【diharapkan】 adalah ＿＿＿ .",
    "o": [
     "berjenis-jenis",
     "semoga",

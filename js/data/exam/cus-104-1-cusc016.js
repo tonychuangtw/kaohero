@@ -377,7 +377,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "starting",
     "growing"
    ],
-   "psg": "For more than a decade the people who run professional baseball in the US have argued that the game was 28 to be an athletic competition and becoming a financial one. The gap between rich and poor in baseball was far greater 29 in any other professional sport, and widening rapidly. At the opening of the 2002 season, the richest team, the New York Yankees, had a payroll of $126 million 30 the two poorest teams, the Oakland A’s and the Tampa Bay Devil Rays, had 31 of less than a third of that, about $40 million.",
+   "psg": "For more than a decade the people who run professional baseball in the US have argued that the game was （28） to be an athletic competition and becoming a financial one. The gap between rich and poor in baseball was far greater （29） in any other professional sport, and widening rapidly. At the opening of the 2002 season, the richest team, the New York Yankees, had a payroll of $126 million （30） the two poorest teams, the Oakland A’s and the Tampa Bay Devil Rays, had （31） of less than a third of that, about $40 million.",
    "a": 1
   },
   {
@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "than",
     "well"
    ],
-   "psg": "For more than a decade the people who run professional baseball in the US have argued that the game was 28 to be an athletic competition and becoming a financial one. The gap between rich and poor in baseball was far greater 29 in any other professional sport, and widening rapidly. At the opening of the 2002 season, the richest team, the New York Yankees, had a payroll of $126 million 30 the two poorest teams, the Oakland A’s and the Tampa Bay Devil Rays, had 31 of less than a third of that, about $40 million.",
+   "psg": "For more than a decade the people who run professional baseball in the US have argued that the game was （28） to be an athletic competition and becoming a financial one. The gap between rich and poor in baseball was far greater （29） in any other professional sport, and widening rapidly. At the opening of the 2002 season, the richest team, the New York Yankees, had a payroll of $126 million （30） the two poorest teams, the Oakland A’s and the Tampa Bay Devil Rays, had （31） of less than a third of that, about $40 million.",
    "a": 2
   },
   {
@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "therefore",
     "which"
    ],
-   "psg": "For more than a decade the people who run professional baseball in the US have argued that the game was 28 to be an athletic competition and becoming a financial one. The gap between rich and poor in baseball was far greater 29 in any other professional sport, and widening rapidly. At the opening of the 2002 season, the richest team, the New York Yankees, had a payroll of $126 million 30 the two poorest teams, the Oakland A’s and the Tampa Bay Devil Rays, had 31 of less than a third of that, about $40 million.",
+   "psg": "For more than a decade the people who run professional baseball in the US have argued that the game was （28） to be an athletic competition and becoming a financial one. The gap between rich and poor in baseball was far greater （29） in any other professional sport, and widening rapidly. At the opening of the 2002 season, the richest team, the New York Yankees, had a payroll of $126 million （30） the two poorest teams, the Oakland A’s and the Tampa Bay Devil Rays, had （31） of less than a third of that, about $40 million.",
    "a": 0
   },
   {
@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "earnings",
     "payrolls"
    ],
-   "psg": "For more than a decade the people who run professional baseball in the US have argued that the game was 28 to be an athletic competition and becoming a financial one. The gap between rich and poor in baseball was far greater 29 in any other professional sport, and widening rapidly. At the opening of the 2002 season, the richest team, the New York Yankees, had a payroll of $126 million 30 the two poorest teams, the Oakland A’s and the Tampa Bay Devil Rays, had 31 of less than a third of that, about $40 million.",
+   "psg": "For more than a decade the people who run professional baseball in the US have argued that the game was （28） to be an athletic competition and becoming a financial one. The gap between rich and poor in baseball was far greater （29） in any other professional sport, and widening rapidly. At the opening of the 2002 season, the richest team, the New York Yankees, had a payroll of $126 million （30） the two poorest teams, the Oakland A’s and the Tampa Bay Devil Rays, had （31） of less than a third of that, about $40 million.",
    "a": 3
   },
   {
@@ -489,7 +489,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "allowing",
     "allowed"
    ],
-   "psg": "About 28 percent of airports around the world are using biometric technology as part of their airport security, which\n36 airports to streamline the screening process using machines that can verify identities by scanning faces, irises, or fingerprints. Advocates say the technology could make boarding passes 37 .\nWhile advocates of the technology say that automating some of these processes would free up security personnel to 38 monitoring travelers for suspicious behavior, other experts like Barnett worry that screeners will become too dependent on the technology and it will only serve to 39 their senses.\nEuropean airports have been much quicker to embrace the biometric technology than American airports. However, the U.S. Department of Homeland Security does 40 use the technology for checking employees into some areas and for travelers enrolled in its PreCheck program.",
+   "psg": "About 28 percent of airports around the world are using biometric technology as part of their airport security, which\n（36） airports to streamline the screening process using machines that can verify identities by scanning faces, irises, or fingerprints. Advocates say the technology could make boarding passes （37） .\nWhile advocates of the technology say that automating some of these processes would free up security personnel to （38） monitoring travelers for suspicious behavior, other experts like Barnett worry that screeners will become too dependent on the technology and it will only serve to （39） their senses.\nEuropean airports have been much quicker to embrace the biometric technology than American airports. However, the U.S. Department of Homeland Security does （40） use the technology for checking employees into some areas and for travelers enrolled in its PreCheck program.",
    "a": 1
   },
   {
@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "obsolete",
     "dissipated"
    ],
-   "psg": "About 28 percent of airports around the world are using biometric technology as part of their airport security, which\n36 airports to streamline the screening process using machines that can verify identities by scanning faces, irises, or fingerprints. Advocates say the technology could make boarding passes 37 .\nWhile advocates of the technology say that automating some of these processes would free up security personnel to 38 monitoring travelers for suspicious behavior, other experts like Barnett worry that screeners will become too dependent on the technology and it will only serve to 39 their senses.\nEuropean airports have been much quicker to embrace the biometric technology than American airports. However, the U.S. Department of Homeland Security does 40 use the technology for checking employees into some areas and for travelers enrolled in its PreCheck program.",
+   "psg": "About 28 percent of airports around the world are using biometric technology as part of their airport security, which\n（36） airports to streamline the screening process using machines that can verify identities by scanning faces, irises, or fingerprints. Advocates say the technology could make boarding passes （37） .\nWhile advocates of the technology say that automating some of these processes would free up security personnel to （38） monitoring travelers for suspicious behavior, other experts like Barnett worry that screeners will become too dependent on the technology and it will only serve to （39） their senses.\nEuropean airports have been much quicker to embrace the biometric technology than American airports. However, the U.S. Department of Homeland Security does （40） use the technology for checking employees into some areas and for travelers enrolled in its PreCheck program.",
    "a": 2
   },
   {
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "watch out for",
     "focus on"
    ],
-   "psg": "About 28 percent of airports around the world are using biometric technology as part of their airport security, which\n36 airports to streamline the screening process using machines that can verify identities by scanning faces, irises, or fingerprints. Advocates say the technology could make boarding passes 37 .\nWhile advocates of the technology say that automating some of these processes would free up security personnel to 38 monitoring travelers for suspicious behavior, other experts like Barnett worry that screeners will become too dependent on the technology and it will only serve to 39 their senses.\nEuropean airports have been much quicker to embrace the biometric technology than American airports. However, the U.S. Department of Homeland Security does 40 use the technology for checking employees into some areas and for travelers enrolled in its PreCheck program.",
+   "psg": "About 28 percent of airports around the world are using biometric technology as part of their airport security, which\n（36） airports to streamline the screening process using machines that can verify identities by scanning faces, irises, or fingerprints. Advocates say the technology could make boarding passes （37） .\nWhile advocates of the technology say that automating some of these processes would free up security personnel to （38） monitoring travelers for suspicious behavior, other experts like Barnett worry that screeners will become too dependent on the technology and it will only serve to （39） their senses.\nEuropean airports have been much quicker to embrace the biometric technology than American airports. However, the U.S. Department of Homeland Security does （40） use the technology for checking employees into some areas and for travelers enrolled in its PreCheck program.",
    "a": 3
   },
   {
@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "withdraw",
     "back down"
    ],
-   "psg": "About 28 percent of airports around the world are using biometric technology as part of their airport security, which\n36 airports to streamline the screening process using machines that can verify identities by scanning faces, irises, or fingerprints. Advocates say the technology could make boarding passes 37 .\nWhile advocates of the technology say that automating some of these processes would free up security personnel to 38 monitoring travelers for suspicious behavior, other experts like Barnett worry that screeners will become too dependent on the technology and it will only serve to 39 their senses.\nEuropean airports have been much quicker to embrace the biometric technology than American airports. However, the U.S. Department of Homeland Security does 40 use the technology for checking employees into some areas and for travelers enrolled in its PreCheck program.",
+   "psg": "About 28 percent of airports around the world are using biometric technology as part of their airport security, which\n（36） airports to streamline the screening process using machines that can verify identities by scanning faces, irises, or fingerprints. Advocates say the technology could make boarding passes （37） .\nWhile advocates of the technology say that automating some of these processes would free up security personnel to （38） monitoring travelers for suspicious behavior, other experts like Barnett worry that screeners will become too dependent on the technology and it will only serve to （39） their senses.\nEuropean airports have been much quicker to embrace the biometric technology than American airports. However, the U.S. Department of Homeland Security does （40） use the technology for checking employees into some areas and for travelers enrolled in its PreCheck program.",
    "a": 0
   },
   {
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "previously",
     "spontaneously"
    ],
-   "psg": "About 28 percent of airports around the world are using biometric technology as part of their airport security, which\n36 airports to streamline the screening process using machines that can verify identities by scanning faces, irises, or fingerprints. Advocates say the technology could make boarding passes 37 .\nWhile advocates of the technology say that automating some of these processes would free up security personnel to 38 monitoring travelers for suspicious behavior, other experts like Barnett worry that screeners will become too dependent on the technology and it will only serve to 39 their senses.\nEuropean airports have been much quicker to embrace the biometric technology than American airports. However, the U.S. Department of Homeland Security does 40 use the technology for checking employees into some areas and for travelers enrolled in its PreCheck program.",
+   "psg": "About 28 percent of airports around the world are using biometric technology as part of their airport security, which\n（36） airports to streamline the screening process using machines that can verify identities by scanning faces, irises, or fingerprints. Advocates say the technology could make boarding passes （37） .\nWhile advocates of the technology say that automating some of these processes would free up security personnel to （38） monitoring travelers for suspicious behavior, other experts like Barnett worry that screeners will become too dependent on the technology and it will only serve to （39） their senses.\nEuropean airports have been much quicker to embrace the biometric technology than American airports. However, the U.S. Department of Homeland Security does （40） use the technology for checking employees into some areas and for travelers enrolled in its PreCheck program.",
    "a": 1
   },
   {
@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "expressions",
     "temperaments"
    ],
-   "psg": "Elephant ivory has been exported from Africa and Asia for hundred of years. Throughout the colonization of Africa, ivory was removed to be used for piano keys, billiard balls and other 46 of exotic wealth.\nWorld wars and the subsequent economic depressions caused a pause in this luxury commodity, but increased prosperity in the early 1970s saw a 47 . Japan, relieved from its exchange restrictions imposed after World War II, started to buy up raw ivory for the production of hankos—the name seals. 48 this period, most name seals had been made from wood with an ivory tip, carved with the signature. But increased prosperity 49 the formerly unseen solid ivory hankos in mass production. By the 1970s, Japan 50 about 40% of the global trade; another 40% by Europe and North America, often worked in Hong Kong, which was the largest trade hub, with most of the rest remaining in Africa.",
+   "psg": "Elephant ivory has been exported from Africa and Asia for hundred of years. Throughout the colonization of Africa, ivory was removed to be used for piano keys, billiard balls and other （46） of exotic wealth.\nWorld wars and the subsequent economic depressions caused a pause in this luxury commodity, but increased prosperity in the early 1970s saw a （47） . Japan, relieved from its exchange restrictions imposed after World War II, started to buy up raw ivory for the production of hankos—the name seals. （48） this period, most name seals had been made from wood with an ivory tip, carved with the signature. But increased prosperity （49） the formerly unseen solid ivory hankos in mass production. By the 1970s, Japan （50） about 40% of the global trade; another 40% by Europe and North America, often worked in Hong Kong, which was the largest trade hub, with most of the rest remaining in Africa.",
    "a": 2
   },
   {
@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "coincidence",
     "suspension"
    ],
-   "psg": "Elephant ivory has been exported from Africa and Asia for hundred of years. Throughout the colonization of Africa, ivory was removed to be used for piano keys, billiard balls and other 46 of exotic wealth.\nWorld wars and the subsequent economic depressions caused a pause in this luxury commodity, but increased prosperity in the early 1970s saw a 47 . Japan, relieved from its exchange restrictions imposed after World War II, started to buy up raw ivory for the production of hankos—the name seals. 48 this period, most name seals had been made from wood with an ivory tip, carved with the signature. But increased prosperity 49 the formerly unseen solid ivory hankos in mass production. By the 1970s, Japan 50 about 40% of the global trade; another 40% by Europe and North America, often worked in Hong Kong, which was the largest trade hub, with most of the rest remaining in Africa.",
+   "psg": "Elephant ivory has been exported from Africa and Asia for hundred of years. Throughout the colonization of Africa, ivory was removed to be used for piano keys, billiard balls and other （46） of exotic wealth.\nWorld wars and the subsequent economic depressions caused a pause in this luxury commodity, but increased prosperity in the early 1970s saw a （47） . Japan, relieved from its exchange restrictions imposed after World War II, started to buy up raw ivory for the production of hankos—the name seals. （48） this period, most name seals had been made from wood with an ivory tip, carved with the signature. But increased prosperity （49） the formerly unseen solid ivory hankos in mass production. By the 1970s, Japan （50） about 40% of the global trade; another 40% by Europe and North America, often worked in Hong Kong, which was the largest trade hub, with most of the rest remaining in Africa.",
    "a": 0
   },
   {
@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "All over",
     "Prior to"
    ],
-   "psg": "Elephant ivory has been exported from Africa and Asia for hundred of years. Throughout the colonization of Africa, ivory was removed to be used for piano keys, billiard balls and other 46 of exotic wealth.\nWorld wars and the subsequent economic depressions caused a pause in this luxury commodity, but increased prosperity in the early 1970s saw a 47 . Japan, relieved from its exchange restrictions imposed after World War II, started to buy up raw ivory for the production of hankos—the name seals. 48 this period, most name seals had been made from wood with an ivory tip, carved with the signature. But increased prosperity 49 the formerly unseen solid ivory hankos in mass production. By the 1970s, Japan 50 about 40% of the global trade; another 40% by Europe and North America, often worked in Hong Kong, which was the largest trade hub, with most of the rest remaining in Africa.",
+   "psg": "Elephant ivory has been exported from Africa and Asia for hundred of years. Throughout the colonization of Africa, ivory was removed to be used for piano keys, billiard balls and other （46） of exotic wealth.\nWorld wars and the subsequent economic depressions caused a pause in this luxury commodity, but increased prosperity in the early 1970s saw a （47） . Japan, relieved from its exchange restrictions imposed after World War II, started to buy up raw ivory for the production of hankos—the name seals. （48） this period, most name seals had been made from wood with an ivory tip, carved with the signature. But increased prosperity （49） the formerly unseen solid ivory hankos in mass production. By the 1970s, Japan （50） about 40% of the global trade; another 40% by Europe and North America, often worked in Hong Kong, which was the largest trade hub, with most of the rest remaining in Africa.",
    "a": 3
   },
   {
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "had seen",
     "to have seen"
    ],
-   "psg": "Elephant ivory has been exported from Africa and Asia for hundred of years. Throughout the colonization of Africa, ivory was removed to be used for piano keys, billiard balls and other 46 of exotic wealth.\nWorld wars and the subsequent economic depressions caused a pause in this luxury commodity, but increased prosperity in the early 1970s saw a 47 . Japan, relieved from its exchange restrictions imposed after World War II, started to buy up raw ivory for the production of hankos—the name seals. 48 this period, most name seals had been made from wood with an ivory tip, carved with the signature. But increased prosperity 49 the formerly unseen solid ivory hankos in mass production. By the 1970s, Japan 50 about 40% of the global trade; another 40% by Europe and North America, often worked in Hong Kong, which was the largest trade hub, with most of the rest remaining in Africa.",
+   "psg": "Elephant ivory has been exported from Africa and Asia for hundred of years. Throughout the colonization of Africa, ivory was removed to be used for piano keys, billiard balls and other （46） of exotic wealth.\nWorld wars and the subsequent economic depressions caused a pause in this luxury commodity, but increased prosperity in the early 1970s saw a （47） . Japan, relieved from its exchange restrictions imposed after World War II, started to buy up raw ivory for the production of hankos—the name seals. （48） this period, most name seals had been made from wood with an ivory tip, carved with the signature. But increased prosperity （49） the formerly unseen solid ivory hankos in mass production. By the 1970s, Japan （50） about 40% of the global trade; another 40% by Europe and North America, often worked in Hong Kong, which was the largest trade hub, with most of the rest remaining in Africa.",
    "a": 0
   },
   {
@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusc016'] = {
     "transferred",
     "consumed"
    ],
-   "psg": "Elephant ivory has been exported from Africa and Asia for hundred of years. Throughout the colonization of Africa, ivory was removed to be used for piano keys, billiard balls and other 46 of exotic wealth.\nWorld wars and the subsequent economic depressions caused a pause in this luxury commodity, but increased prosperity in the early 1970s saw a 47 . Japan, relieved from its exchange restrictions imposed after World War II, started to buy up raw ivory for the production of hankos—the name seals. 48 this period, most name seals had been made from wood with an ivory tip, carved with the signature. But increased prosperity 49 the formerly unseen solid ivory hankos in mass production. By the 1970s, Japan 50 about 40% of the global trade; another 40% by Europe and North America, often worked in Hong Kong, which was the largest trade hub, with most of the rest remaining in Africa.",
+   "psg": "Elephant ivory has been exported from Africa and Asia for hundred of years. Throughout the colonization of Africa, ivory was removed to be used for piano keys, billiard balls and other （46） of exotic wealth.\nWorld wars and the subsequent economic depressions caused a pause in this luxury commodity, but increased prosperity in the early 1970s saw a （47） . Japan, relieved from its exchange restrictions imposed after World War II, started to buy up raw ivory for the production of hankos—the name seals. （48） this period, most name seals had been made from wood with an ivory tip, carved with the signature. But increased prosperity （49） the formerly unseen solid ivory hankos in mass production. By the 1970s, Japan （50） about 40% of the global trade; another 40% by Europe and North America, often worked in Hong Kong, which was the largest trade hub, with most of the rest remaining in Africa.",
    "a": 3
   }
  ]

@@ -238,7 +238,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "why",
     "when"
    ],
-   "psg": "I am sitting in a restaurant－there's music. You know 17 they have music in restaurants? Because it changes the 18 of everything. If you select the right kind of music, everything tastes good. Surely people 19 in restaurants know this.",
+   "psg": "I am sitting in a restaurant－there's music. You know （17） they have music in restaurants? Because it changes the （18） of everything. If you select the right kind of music, everything tastes good. Surely people （19） in restaurants know this.",
    "a": 2
   },
   {
@@ -252,7 +252,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "air",
     "color"
    ],
-   "psg": "I am sitting in a restaurant－there's music. You know 17 they have music in restaurants? Because it changes the 18 of everything. If you select the right kind of music, everything tastes good. Surely people 19 in restaurants know this.",
+   "psg": "I am sitting in a restaurant－there's music. You know （17） they have music in restaurants? Because it changes the （18） of everything. If you select the right kind of music, everything tastes good. Surely people （19） in restaurants know this.",
    "a": 0
   },
   {
@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "who run",
     "who work"
    ],
-   "psg": "I am sitting in a restaurant－there's music. You know 17 they have music in restaurants? Because it changes the 18 of everything. If you select the right kind of music, everything tastes good. Surely people 19 in restaurants know this.",
+   "psg": "I am sitting in a restaurant－there's music. You know （17） they have music in restaurants? Because it changes the （18） of everything. If you select the right kind of music, everything tastes good. Surely people （19） in restaurants know this.",
    "a": 3
   },
   {
@@ -280,7 +280,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "For example",
     "In so doing"
    ],
-   "psg": "“Doctor,” said the woman, “every night my son dreams he's a chicken, and then he starts acting like one. 20 , he flaps his arms like wings, puts his head down to the ground, and starts eating bugs. 21 , his head goes back and forth when he walks. 22 , he even comes into my room and wakes me up at dawn.” “This is very serious,” said the doctor. “You should bring him to me at once. 23 , he might develop other strange behaviors, 24 building a nest.” “OK, Doctor,” said the woman. “But I'm going to miss the eggs.”",
+   "psg": "“Doctor,” said the woman, “every night my son dreams he's a chicken, and then he starts acting like one. （20） , he flaps his arms like wings, puts his head down to the ground, and starts eating bugs. （21） , his head goes back and forth when he walks. （22） , he even comes into my room and wakes me up at dawn.” “This is very serious,” said the doctor. “You should bring him to me at once. （23） , he might develop other strange behaviors, （24） building a nest.” “OK, Doctor,” said the woman. “But I'm going to miss the eggs.”",
    "a": 2
   },
   {
@@ -294,7 +294,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "Furthermore",
     "However"
    ],
-   "psg": "“Doctor,” said the woman, “every night my son dreams he's a chicken, and then he starts acting like one. 20 , he flaps his arms like wings, puts his head down to the ground, and starts eating bugs. 21 , his head goes back and forth when he walks. 22 , he even comes into my room and wakes me up at dawn.” “This is very serious,” said the doctor. “You should bring him to me at once. 23 , he might develop other strange behaviors, 24 building a nest.” “OK, Doctor,” said the woman. “But I'm going to miss the eggs.”",
+   "psg": "“Doctor,” said the woman, “every night my son dreams he's a chicken, and then he starts acting like one. （20） , he flaps his arms like wings, puts his head down to the ground, and starts eating bugs. （21） , his head goes back and forth when he walks. （22） , he even comes into my room and wakes me up at dawn.” “This is very serious,” said the doctor. “You should bring him to me at once. （23） , he might develop other strange behaviors, （24） building a nest.” “OK, Doctor,” said the woman. “But I'm going to miss the eggs.”",
    "a": 2
   },
   {
@@ -308,7 +308,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "Therefore",
     "In addition"
    ],
-   "psg": "“Doctor,” said the woman, “every night my son dreams he's a chicken, and then he starts acting like one. 20 , he flaps his arms like wings, puts his head down to the ground, and starts eating bugs. 21 , his head goes back and forth when he walks. 22 , he even comes into my room and wakes me up at dawn.” “This is very serious,” said the doctor. “You should bring him to me at once. 23 , he might develop other strange behaviors, 24 building a nest.” “OK, Doctor,” said the woman. “But I'm going to miss the eggs.”",
+   "psg": "“Doctor,” said the woman, “every night my son dreams he's a chicken, and then he starts acting like one. （20） , he flaps his arms like wings, puts his head down to the ground, and starts eating bugs. （21） , his head goes back and forth when he walks. （22） , he even comes into my room and wakes me up at dawn.” “This is very serious,” said the doctor. “You should bring him to me at once. （23） , he might develop other strange behaviors, （24） building a nest.” “OK, Doctor,” said the woman. “But I'm going to miss the eggs.”",
    "a": 3
   },
   {
@@ -322,7 +322,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "Lest",
     "Otherwise"
    ],
-   "psg": "“Doctor,” said the woman, “every night my son dreams he's a chicken, and then he starts acting like one. 20 , he flaps his arms like wings, puts his head down to the ground, and starts eating bugs. 21 , his head goes back and forth when he walks. 22 , he even comes into my room and wakes me up at dawn.” “This is very serious,” said the doctor. “You should bring him to me at once. 23 , he might develop other strange behaviors, 24 building a nest.” “OK, Doctor,” said the woman. “But I'm going to miss the eggs.”",
+   "psg": "“Doctor,” said the woman, “every night my son dreams he's a chicken, and then he starts acting like one. （20） , he flaps his arms like wings, puts his head down to the ground, and starts eating bugs. （21） , his head goes back and forth when he walks. （22） , he even comes into my room and wakes me up at dawn.” “This is very serious,” said the doctor. “You should bring him to me at once. （23） , he might develop other strange behaviors, （24） building a nest.” “OK, Doctor,” said the woman. “But I'm going to miss the eggs.”",
    "a": 3
   },
   {
@@ -336,7 +336,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "so as",
     "less than"
    ],
-   "psg": "“Doctor,” said the woman, “every night my son dreams he's a chicken, and then he starts acting like one. 20 , he flaps his arms like wings, puts his head down to the ground, and starts eating bugs. 21 , his head goes back and forth when he walks. 22 , he even comes into my room and wakes me up at dawn.” “This is very serious,” said the doctor. “You should bring him to me at once. 23 , he might develop other strange behaviors, 24 building a nest.” “OK, Doctor,” said the woman. “But I'm going to miss the eggs.”",
+   "psg": "“Doctor,” said the woman, “every night my son dreams he's a chicken, and then he starts acting like one. （20） , he flaps his arms like wings, puts his head down to the ground, and starts eating bugs. （21） , his head goes back and forth when he walks. （22） , he even comes into my room and wakes me up at dawn.” “This is very serious,” said the doctor. “You should bring him to me at once. （23） , he might develop other strange behaviors, （24） building a nest.” “OK, Doctor,” said the woman. “But I'm going to miss the eggs.”",
    "a": 1
   },
   {
@@ -571,7 +571,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "whose",
     "which"
    ],
-   "psg": "On New Year's Eve firecrackers send out the old year and welcome the new one. On New Year's Day children and adults 42 are not married get red envelopes with money in them. This is 43 of good luck and wealth in the new year.\nFood plays an important part in Chinese New Year celebrations. Special dishes are eaten on certain day. Many kinds of food have special meanings. Uncut noodles, 44 , might give you a longer life. People who eat a lot of raw fish are said to be more successful in life.\nThe last event of the 15-day celebration is the Lantern Festival. Some people hang glowing lanterns in temples. Others carry lanterns in a moonlight parade. In many places long colourful dragons 45 silk, paper and bamboo are carried on the streets by dancers.",
+   "psg": "On New Year's Eve firecrackers send out the old year and welcome the new one. On New Year's Day children and adults （42） are not married get red envelopes with money in them. This is （43） of good luck and wealth in the new year.\nFood plays an important part in Chinese New Year celebrations. Special dishes are eaten on certain day. Many kinds of food have special meanings. Uncut noodles, （44） , might give you a longer life. People who eat a lot of raw fish are said to be more successful in life.\nThe last event of the 15-day celebration is the Lantern Festival. Some people hang glowing lanterns in temples. Others carry lanterns in a moonlight parade. In many places long colourful dragons （45） silk, paper and bamboo are carried on the streets by dancers.",
    "a": 1
   },
   {
@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "suit",
     "supply"
    ],
-   "psg": "On New Year's Eve firecrackers send out the old year and welcome the new one. On New Year's Day children and adults 42 are not married get red envelopes with money in them. This is 43 of good luck and wealth in the new year.\nFood plays an important part in Chinese New Year celebrations. Special dishes are eaten on certain day. Many kinds of food have special meanings. Uncut noodles, 44 , might give you a longer life. People who eat a lot of raw fish are said to be more successful in life.\nThe last event of the 15-day celebration is the Lantern Festival. Some people hang glowing lanterns in temples. Others carry lanterns in a moonlight parade. In many places long colourful dragons 45 silk, paper and bamboo are carried on the streets by dancers.",
+   "psg": "On New Year's Eve firecrackers send out the old year and welcome the new one. On New Year's Day children and adults （42） are not married get red envelopes with money in them. This is （43） of good luck and wealth in the new year.\nFood plays an important part in Chinese New Year celebrations. Special dishes are eaten on certain day. Many kinds of food have special meanings. Uncut noodles, （44） , might give you a longer life. People who eat a lot of raw fish are said to be more successful in life.\nThe last event of the 15-day celebration is the Lantern Festival. Some people hang glowing lanterns in temples. Others carry lanterns in a moonlight parade. In many places long colourful dragons （45） silk, paper and bamboo are carried on the streets by dancers.",
    "a": 1
   },
   {
@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "for example",
     "not to mention"
    ],
-   "psg": "On New Year's Eve firecrackers send out the old year and welcome the new one. On New Year's Day children and adults 42 are not married get red envelopes with money in them. This is 43 of good luck and wealth in the new year.\nFood plays an important part in Chinese New Year celebrations. Special dishes are eaten on certain day. Many kinds of food have special meanings. Uncut noodles, 44 , might give you a longer life. People who eat a lot of raw fish are said to be more successful in life.\nThe last event of the 15-day celebration is the Lantern Festival. Some people hang glowing lanterns in temples. Others carry lanterns in a moonlight parade. In many places long colourful dragons 45 silk, paper and bamboo are carried on the streets by dancers.",
+   "psg": "On New Year's Eve firecrackers send out the old year and welcome the new one. On New Year's Day children and adults （42） are not married get red envelopes with money in them. This is （43） of good luck and wealth in the new year.\nFood plays an important part in Chinese New Year celebrations. Special dishes are eaten on certain day. Many kinds of food have special meanings. Uncut noodles, （44） , might give you a longer life. People who eat a lot of raw fish are said to be more successful in life.\nThe last event of the 15-day celebration is the Lantern Festival. Some people hang glowing lanterns in temples. Others carry lanterns in a moonlight parade. In many places long colourful dragons （45） silk, paper and bamboo are carried on the streets by dancers.",
    "a": 2
   },
   {
@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "making out of",
     "making out with"
    ],
-   "psg": "On New Year's Eve firecrackers send out the old year and welcome the new one. On New Year's Day children and adults 42 are not married get red envelopes with money in them. This is 43 of good luck and wealth in the new year.\nFood plays an important part in Chinese New Year celebrations. Special dishes are eaten on certain day. Many kinds of food have special meanings. Uncut noodles, 44 , might give you a longer life. People who eat a lot of raw fish are said to be more successful in life.\nThe last event of the 15-day celebration is the Lantern Festival. Some people hang glowing lanterns in temples. Others carry lanterns in a moonlight parade. In many places long colourful dragons 45 silk, paper and bamboo are carried on the streets by dancers.",
+   "psg": "On New Year's Eve firecrackers send out the old year and welcome the new one. On New Year's Day children and adults （42） are not married get red envelopes with money in them. This is （43） of good luck and wealth in the new year.\nFood plays an important part in Chinese New Year celebrations. Special dishes are eaten on certain day. Many kinds of food have special meanings. Uncut noodles, （44） , might give you a longer life. People who eat a lot of raw fish are said to be more successful in life.\nThe last event of the 15-day celebration is the Lantern Festival. Some people hang glowing lanterns in temples. Others carry lanterns in a moonlight parade. In many places long colourful dragons （45） silk, paper and bamboo are carried on the streets by dancers.",
    "a": 0
   },
   {
@@ -627,7 +627,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "can be",
     "could have been"
    ],
-   "psg": "A portrait is a picture of a person. Portraits 46 taken with a camera, drawn, or painted. Perhaps 47 famous portrait in the world is the Mona Lisa. It was painted by the Italian 48 Leonardo da Vinci about five hundred years ago. Look at the face of Mona Lisa. She seems to be smiling and yet nobody is absolutely sure that she is. Therefore, for hundreds of years, people have been fascinated by the 49 on her face. Is she happy? Is she looking at you or at something 50 ? What do you think she might be thinking?",
+   "psg": "A portrait is a picture of a person. Portraits （46） taken with a camera, drawn, or painted. Perhaps （47） famous portrait in the world is the Mona Lisa. It was painted by the Italian （48） Leonardo da Vinci about five hundred years ago. Look at the face of Mona Lisa. She seems to be smiling and yet nobody is absolutely sure that she is. Therefore, for hundreds of years, people have been fascinated by the （49） on her face. Is she happy? Is she looking at you or at something （50） ? What do you think she might be thinking?",
    "a": 2
   },
   {
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "more",
     "the most"
    ],
-   "psg": "A portrait is a picture of a person. Portraits 46 taken with a camera, drawn, or painted. Perhaps 47 famous portrait in the world is the Mona Lisa. It was painted by the Italian 48 Leonardo da Vinci about five hundred years ago. Look at the face of Mona Lisa. She seems to be smiling and yet nobody is absolutely sure that she is. Therefore, for hundreds of years, people have been fascinated by the 49 on her face. Is she happy? Is she looking at you or at something 50 ? What do you think she might be thinking?",
+   "psg": "A portrait is a picture of a person. Portraits （46） taken with a camera, drawn, or painted. Perhaps （47） famous portrait in the world is the Mona Lisa. It was painted by the Italian （48） Leonardo da Vinci about five hundred years ago. Look at the face of Mona Lisa. She seems to be smiling and yet nobody is absolutely sure that she is. Therefore, for hundreds of years, people have been fascinated by the （49） on her face. Is she happy? Is she looking at you or at something （50） ? What do you think she might be thinking?",
    "a": 3
   },
   {
@@ -655,7 +655,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "musician",
     "magician"
    ],
-   "psg": "A portrait is a picture of a person. Portraits 46 taken with a camera, drawn, or painted. Perhaps 47 famous portrait in the world is the Mona Lisa. It was painted by the Italian 48 Leonardo da Vinci about five hundred years ago. Look at the face of Mona Lisa. She seems to be smiling and yet nobody is absolutely sure that she is. Therefore, for hundreds of years, people have been fascinated by the 49 on her face. Is she happy? Is she looking at you or at something 50 ? What do you think she might be thinking?",
+   "psg": "A portrait is a picture of a person. Portraits （46） taken with a camera, drawn, or painted. Perhaps （47） famous portrait in the world is the Mona Lisa. It was painted by the Italian （48） Leonardo da Vinci about five hundred years ago. Look at the face of Mona Lisa. She seems to be smiling and yet nobody is absolutely sure that she is. Therefore, for hundreds of years, people have been fascinated by the （49） on her face. Is she happy? Is she looking at you or at something （50） ? What do you think she might be thinking?",
    "a": 0
   },
   {
@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "intelligence",
     "expression"
    ],
-   "psg": "A portrait is a picture of a person. Portraits 46 taken with a camera, drawn, or painted. Perhaps 47 famous portrait in the world is the Mona Lisa. It was painted by the Italian 48 Leonardo da Vinci about five hundred years ago. Look at the face of Mona Lisa. She seems to be smiling and yet nobody is absolutely sure that she is. Therefore, for hundreds of years, people have been fascinated by the 49 on her face. Is she happy? Is she looking at you or at something 50 ? What do you think she might be thinking?",
+   "psg": "A portrait is a picture of a person. Portraits （46） taken with a camera, drawn, or painted. Perhaps （47） famous portrait in the world is the Mona Lisa. It was painted by the Italian （48） Leonardo da Vinci about five hundred years ago. Look at the face of Mona Lisa. She seems to be smiling and yet nobody is absolutely sure that she is. Therefore, for hundreds of years, people have been fascinated by the （49） on her face. Is she happy? Is she looking at you or at something （50） ? What do you think she might be thinking?",
    "a": 3
   },
   {
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
     "up",
     "about"
    ],
-   "psg": "A portrait is a picture of a person. Portraits 46 taken with a camera, drawn, or painted. Perhaps 47 famous portrait in the world is the Mona Lisa. It was painted by the Italian 48 Leonardo da Vinci about five hundred years ago. Look at the face of Mona Lisa. She seems to be smiling and yet nobody is absolutely sure that she is. Therefore, for hundreds of years, people have been fascinated by the 49 on her face. Is she happy? Is she looking at you or at something 50 ? What do you think she might be thinking?",
+   "psg": "A portrait is a picture of a person. Portraits （46） taken with a camera, drawn, or painted. Perhaps （47） famous portrait in the world is the Mona Lisa. It was painted by the Italian （48） Leonardo da Vinci about five hundred years ago. Look at the face of Mona Lisa. She seems to be smiling and yet nobody is absolutely sure that she is. Therefore, for hundreds of years, people have been fascinated by the （49） on her face. Is she happy? Is she looking at you or at something （50） ? What do you think she might be thinking?",
    "a": 1
   }
  ]

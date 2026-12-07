@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Pesawat akan mendarat pada pukul setengah sembilan malam.",
+   "q": "Pesawat akan mendarat pada pukul 【setengah sembilan malam】.",
    "o": [
     "08:30",
     "10:30",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Kapal feri berangkat pada pukul setengah sembilan pagi.",
+   "q": "Kapal feri berangkat pada pukul 【setengah sembilan pagi.】",
    "o": [
     "9:30 pagi",
     "8:30 pagi",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Bukan dia, tetapi saya yang akan berwisata ke Kota Kaohsiung.",
+   "q": "Bukan dia, 【tetapi】 saya yang akan berwisata ke Kota Kaohsiung.",
    "o": [
     "namun",
     "hanya",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Wayang Potehi Taiwan merupakan suatu tunjuk seni yang mementaskan tentang kisah dewa-dewa Taoisme, sehingga sering dapat ditonton di depan kuil-kuil.",
+   "q": "Wayang Potehi Taiwan merupakan suatu 【tunjuk】 seni yang mementaskan tentang kisah dewa-dewa Taoisme, sehingga sering dapat ditonton di depan kuil-kuil.",
    "o": [
     "menunjukkan",
     "pertunjukan",

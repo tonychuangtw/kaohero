@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
     "waktu"
    ],
    "a": 3,
-   "psg": "Selama libur hari raya, kami sekeluarga pasti akan pulang ke kampung halaman. Karena jauh, maka kami harus menghabiskan banyak 34 di jalan. Oleh karena itu 35 berangkat kami selalu merencanakan kegiatan untuk perjalanan pulang, 36 kami akan melakukan hal –hal sesuai dengan perencanaan. Berbeda dengan tahun 37 , liburan kali ini kami berencana dalam perjalanan ke kampung, kami akan mampir ke beberapa tempat wisata yang ada di Jawa Barat, 38 baru melanjutkan perjalanan. Kami sekeluarga sangat antusias, dan berharap liburan segera tiba.",
+   "psg": "Selama libur hari raya, kami sekeluarga pasti akan pulang ke kampung halaman. Karena jauh, maka kami harus menghabiskan banyak （34） di jalan. Oleh karena itu （35） berangkat kami selalu merencanakan kegiatan untuk perjalanan pulang, （36） kami akan melakukan hal –hal sesuai dengan perencanaan. Berbeda dengan tahun （37） , liburan kali ini kami berencana dalam perjalanan ke kampung, kami akan mampir ke beberapa tempat wisata yang ada di Jawa Barat, （38） baru melanjutkan perjalanan. Kami sekeluarga sangat antusias, dan berharap liburan segera tiba.",
    "exp": "✅ (D) 「menghabiskan banyak waktu」意為「花費很多時間」，前句說因為路途遙遠，所以在路上要耗掉很多「時間」，waktu 是不可數的「時間」概念，可直接接在 banyak 後面。\n❌ (A) 「selama」是介系詞「在……期間」，後面要接時間名詞，不能單獨當受詞放在 banyak 之後。\n❌ (B) 「beberapa」意為「幾個、若干」，是數量詞，與前面的 banyak 重複，句子不通。\n❌ (C) 「jam」是「小時、鐘點」，雖與時間有關，但「banyak jam」不是自然說法，表達「花很多時間」要用 waktu。\n📚 出處：印尼語語法—克漏字時間詞；常用句型 menghabiskan waktu（花費時間）"
   },
   {
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
     "setelah"
    ],
    "a": 2,
-   "psg": "Selama libur hari raya, kami sekeluarga pasti akan pulang ke kampung halaman. Karena jauh, maka kami harus menghabiskan banyak 34 di jalan. Oleh karena itu 35 berangkat kami selalu merencanakan kegiatan untuk perjalanan pulang, 36 kami akan melakukan hal –hal sesuai dengan perencanaan. Berbeda dengan tahun 37 , liburan kali ini kami berencana dalam perjalanan ke kampung, kami akan mampir ke beberapa tempat wisata yang ada di Jawa Barat, 38 baru melanjutkan perjalanan. Kami sekeluarga sangat antusias, dan berharap liburan segera tiba.",
+   "psg": "Selama libur hari raya, kami sekeluarga pasti akan pulang ke kampung halaman. Karena jauh, maka kami harus menghabiskan banyak （34） di jalan. Oleh karena itu （35） berangkat kami selalu merencanakan kegiatan untuk perjalanan pulang, （36） kami akan melakukan hal –hal sesuai dengan perencanaan. Berbeda dengan tahun （37） , liburan kali ini kami berencana dalam perjalanan ke kampung, kami akan mampir ke beberapa tempat wisata yang ada di Jawa Barat, （38） baru melanjutkan perjalanan. Kami sekeluarga sangat antusias, dan berharap liburan segera tiba.",
    "exp": "✅ (C) 「sebelum berangkat」意為「出發之前」，句意是「因此在出發前我們總會先規劃回鄉路上的活動」，先規劃再出發，時間順序合理。\n❌ (A) 「kemudian」是「然後、接著」，屬連接副詞，不能直接修飾 berangkat 表示「出發前」。\n❌ (B) 「sekarang」是「現在」，「現在出發」與「總是事先規劃」的語意矛盾。\n❌ (D) 「setelah berangkat」是「出發之後」，出發後才規劃行程不符「事先計畫」的文意。\n📚 出處：印尼語語法—時間連接詞 sebelum／setelah／kemudian 的用法"
   },
   {
@@ -543,7 +543,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
     "sekarang"
    ],
    "a": 0,
-   "psg": "Selama libur hari raya, kami sekeluarga pasti akan pulang ke kampung halaman. Karena jauh, maka kami harus menghabiskan banyak 34 di jalan. Oleh karena itu 35 berangkat kami selalu merencanakan kegiatan untuk perjalanan pulang, 36 kami akan melakukan hal –hal sesuai dengan perencanaan. Berbeda dengan tahun 37 , liburan kali ini kami berencana dalam perjalanan ke kampung, kami akan mampir ke beberapa tempat wisata yang ada di Jawa Barat, 38 baru melanjutkan perjalanan. Kami sekeluarga sangat antusias, dan berharap liburan segera tiba.",
+   "psg": "Selama libur hari raya, kami sekeluarga pasti akan pulang ke kampung halaman. Karena jauh, maka kami harus menghabiskan banyak （34） di jalan. Oleh karena itu （35） berangkat kami selalu merencanakan kegiatan untuk perjalanan pulang, （36） kami akan melakukan hal –hal sesuai dengan perencanaan. Berbeda dengan tahun （37） , liburan kali ini kami berencana dalam perjalanan ke kampung, kami akan mampir ke beberapa tempat wisata yang ada di Jawa Barat, （38） baru melanjutkan perjalanan. Kami sekeluarga sangat antusias, dan berharap liburan segera tiba.",
    "exp": "✅ (A) 「kemudian」意為「然後、接著」，用來連接先後兩個動作：先規劃活動，「接著」再依照規劃去做事，符合敘述順序。\n❌ (B) 「sebelum」是「在……之前」，後面要接名詞或子句表示時間點，放在此處變成「在我們按計畫做事之前」，語意顛倒。\n❌ (C) 「setelah」是「在……之後」，需搭配完整時間子句，此處句構不完整且與逗號後的連接關係不合。\n❌ (D) 「sekarang」是「現在」，與「總是（selalu）」描述的慣例動作時態不符。\n📚 出處：印尼語語法—時間連接詞 kemudian（然後）表示動作先後"
   },
   {
@@ -558,7 +558,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
     "yang lalu"
    ],
    "a": 3,
-   "psg": "Selama libur hari raya, kami sekeluarga pasti akan pulang ke kampung halaman. Karena jauh, maka kami harus menghabiskan banyak 34 di jalan. Oleh karena itu 35 berangkat kami selalu merencanakan kegiatan untuk perjalanan pulang, 36 kami akan melakukan hal –hal sesuai dengan perencanaan. Berbeda dengan tahun 37 , liburan kali ini kami berencana dalam perjalanan ke kampung, kami akan mampir ke beberapa tempat wisata yang ada di Jawa Barat, 38 baru melanjutkan perjalanan. Kami sekeluarga sangat antusias, dan berharap liburan segera tiba.",
+   "psg": "Selama libur hari raya, kami sekeluarga pasti akan pulang ke kampung halaman. Karena jauh, maka kami harus menghabiskan banyak （34） di jalan. Oleh karena itu （35） berangkat kami selalu merencanakan kegiatan untuk perjalanan pulang, （36） kami akan melakukan hal –hal sesuai dengan perencanaan. Berbeda dengan tahun （37） , liburan kali ini kami berencana dalam perjalanan ke kampung, kami akan mampir ke beberapa tempat wisata yang ada di Jawa Barat, （38） baru melanjutkan perjalanan. Kami sekeluarga sangat antusias, dan berharap liburan segera tiba.",
    "exp": "✅ (D) 「tahun yang lalu」意為「去年、過去那一年」，「Berbeda dengan tahun yang lalu」即「與去年不同」，對比下文「這次假期我們打算順道去西爪哇景點」。\n❌ (A) 「tahun sekarang」不是慣用說法，「今年」應說 tahun ini，且與「這次」不構成對比。\n❌ (B) 「tahun kemudian」意指「之後的年份」，與描述過去經驗的對比語境不合。\n❌ (C) 「tahun sebelum」語法不完整，sebelum 後面需接名詞或子句，「前一年」應說 tahun sebelumnya。\n📚 出處：印尼語語法—時間表達 yang lalu（過去的）、tahun ini／tahun depan"
   },
   {
@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
     "sebelum"
    ],
    "a": 1,
-   "psg": "Selama libur hari raya, kami sekeluarga pasti akan pulang ke kampung halaman. Karena jauh, maka kami harus menghabiskan banyak 34 di jalan. Oleh karena itu 35 berangkat kami selalu merencanakan kegiatan untuk perjalanan pulang, 36 kami akan melakukan hal –hal sesuai dengan perencanaan. Berbeda dengan tahun 37 , liburan kali ini kami berencana dalam perjalanan ke kampung, kami akan mampir ke beberapa tempat wisata yang ada di Jawa Barat, 38 baru melanjutkan perjalanan. Kami sekeluarga sangat antusias, dan berharap liburan segera tiba.",
+   "psg": "Selama libur hari raya, kami sekeluarga pasti akan pulang ke kampung halaman. Karena jauh, maka kami harus menghabiskan banyak （34） di jalan. Oleh karena itu （35） berangkat kami selalu merencanakan kegiatan untuk perjalanan pulang, （36） kami akan melakukan hal –hal sesuai dengan perencanaan. Berbeda dengan tahun （37） , liburan kali ini kami berencana dalam perjalanan ke kampung, kami akan mampir ke beberapa tempat wisata yang ada di Jawa Barat, （38） baru melanjutkan perjalanan. Kami sekeluarga sangat antusias, dan berharap liburan segera tiba.",
    "exp": "✅ (B) 「setelah itu」意為「在那之後」，句意是「先順道去西爪哇幾個景點，之後才繼續上路」，itu 指前面的觀光行程，且與後面的 baru（才）呼應。\n❌ (A) 「setelah」單用是連接詞「在……之後」，後面必須接名詞或子句，此處缺少受詞。\n❌ (C) 「yang lalu」是「過去的」，用來修飾時間名詞，無法連接兩個先後動作。\n❌ (D) 「sebelum」是「在……之前」，與「先去景點再繼續旅程」的先後順序相反。\n📚 出處：印尼語語法—連接詞 setelah itu（之後）與 baru（才）的搭配"
   },
   {
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Rombongan wisata yang dipandu saya besok akan ke Kaohsiung dengan berkereta api. Arti kalimat ini ＿＿＿ adalah :",
+   "q": "Rombongan wisata yang dipandu saya besok akan ke Kaohsiung dengan 【berkereta api】. Arti kalimat ini ＿＿＿ adalah :",
    "o": [
     "Rombongan yang saya pandu akan naik pesawat terbang ke Kaohsiung besok.",
     "Rombongan yang saya pandu ke Kaohsiung besok menggunakan alat transpor kereta api.",
@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Apa arti kata berwisata ?",
+   "q": "Apa arti kata 【berwisata】 ?",
    "o": [
     "berwiraswasta",
     "berolah raga",
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Apa arti kata-kata ini, memandu rombongan dari luar negeri ?",
+   "q": "Apa arti kata-kata ini, 【memandu rombongan dari luar negeri】 ?",
    "o": [
     "Menjadi pramuwisata rombongan yang datang dari luar negeri.",
     "Mengajar rombongan luar negeri.",
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Kata duty free shop artinya ?",
+   "q": "Kata 【duty free shop】 artinya ?",
    "o": [
     "",
     "",
@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Tidak sulit mendapatkan depot-depot yang menjual masakan Indonesia di dekat terminal KA Taipei.",
+   "q": "Tidak sulit mendapatkan 【depot-depot】 yang menjual masakan Indonesia di dekat terminal KA Taipei.",
    "o": [
     "hotel-hotel",
     "taman",
@@ -754,7 +754,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Ia bersin-bersin di pagi hari, karena semalam lupa berselimut waktu tidur.",
+   "q": "Ia bersin-bersin di pagi hari, karena semalam lupa 【berselimut】 waktu tidur.",
    "o": [
     "",
     "",
@@ -818,7 +818,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Wisata belanja juga sangat diminati oleh turis lokal maupun asing, terutama di pasar malam yang menjual ＿＿＿ barang murah.",
+   "q": "【Wisata belanja】 juga sangat diminati oleh turis lokal maupun asing, terutama di pasar malam yang menjual ＿＿＿ barang murah.",
    "o": [
     "berwisata sambil membeli barang-barang",
     "berwisata dengan keluarga",
@@ -832,7 +832,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Wisata kuliner telah menjadi trend masa kini.",
+   "q": "【Wisata kuliner】 telah menjadi trend masa kini.",
    "o": [
     "",
     "",
@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Pesawat terbang yang delay artinya_____.",
+   "q": "Pesawat terbang yang 【delay】 artinya_____.",
    "o": [
     "",
     "",

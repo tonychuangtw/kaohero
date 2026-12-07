@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "在動機式晤談（motivational interviewing）中，RULE代表了晤談的四個重點的英文縮寫，分別是Resist the“righting reflex”， Understand your patient's motivations，Listen to your patient及下列何項？",
+   "q": "在動機式晤談（motivational interviewing）中，RULE代表了晤談的四個重點的英文縮寫，分別是【R】esist the“righting reflex”， 【U】nderstand your patient's motivations，【L】isten to your patient及下列何項？",
    "o": [
     "Engage your patient",
     "Empower your patient",

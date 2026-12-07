@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Pasar malam Shilin di Taipei menjadi sunyi apabila malam semakin larut. Erti berlawanan bagi sunyi adalah ＿＿＿.",
+   "q": "Pasar malam Shilin di Taipei menjadi 【sunyi】 apabila malam semakin larut. Erti berlawanan bagi 【sunyi】 adalah ＿＿＿.",
    "o": [
     "aman",
     "riuh",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Pakcik Maniam sering makan di restoran bandar lama itu kerana masakannya sedap belaka. Erti berlawanan bagi sering adalah ＿＿＿ .",
+   "q": "Pakcik Maniam 【sering】 makan di restoran bandar lama itu kerana masakannya sedap belaka. Erti berlawanan bagi 【sering】 adalah ＿＿＿ .",
    "o": [
     "jarang",
     "sentiasa",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Maheran seorang yang disukai ramai kerana dia pandai berjenaka. Erti bagi berjenaka adalah ＿＿＿ .",
+   "q": "Maheran seorang yang disukai ramai kerana dia pandai 【berjenaka】. Erti bagi 【berjenaka】 adalah ＿＿＿ .",
    "o": [
     "berbual",
     "bertengkar",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Setelah menggunakan katil yang lembut ini, adik dapat tidur nyenyak setiap malam. Erti bagi nyenyak adalah ＿＿＿.",
+   "q": "Setelah menggunakan katil yang lembut ini, adik dapat tidur 【nyenyak】 setiap malam. Erti bagi 【nyenyak】 adalah ＿＿＿.",
    "o": [
     "lena",
     "leka",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "10 Oktober setiap tahun merupakan saat penting bagi rakyat Taiwan. Erti bagi saat adalah ＿＿＿ .",
+   "q": "10 Oktober setiap tahun merupakan 【saat】 penting bagi rakyat Taiwan. Erti bagi 【saat】 adalah ＿＿＿ .",
    "o": [
     "waktu",
     "masa",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Pilih ayat-ayat yang menggunakan perkataan bergaris dengan betul. I Saya tinggal dengan nenek sejak kecil lagi. II Buah itu sedap sekali, tapi tinggal satu saja. III Adik suka tinggal di atas kerusi merah itu. IV Ayah suka tinggal baju semasa tidur.",
+   "q": "Pilih ayat-ayat yang menggunakan perkataan bergaris dengan betul. I Saya 【tinggal】 dengan nenek sejak kecil lagi. II Buah itu sedap sekali, tapi 【tinggal】 satu saja. III Adik suka 【tinggal】 di atas kerusi merah itu. IV Ayah suka 【tinggal】 baju semasa tidur.",
    "o": [
     "I , II dan III",
     "IV sahaja",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Pilih ayat-ayat yang menggunakan perkataan bergaris dengan betul. I Kalau panas, buka tingkap sajalah! II Gadis itu sanggup buka baju di depan orang ramai. III Jangan buka mata kamu. IV Saya suka membaca buka.",
+   "q": "Pilih ayat-ayat yang menggunakan perkataan bergaris dengan betul. I Kalau panas, 【buka】 tingkap sajalah! II Gadis itu sanggup 【buka】 baju di depan orang ramai. III Jangan 【buka】 mata kamu. IV Saya suka membaca 【buka】.",
    "o": [
     "Semuanya betul.",
     "I sahaja",

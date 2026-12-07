@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Semua penumpang dilarang meninggalkan tempat duduk pada saat pesawat tinggal landas.",
+   "q": "Semua penumpang 【dilarang】 meninggalkan tempat duduk pada saat pesawat tinggal landas.",
    "o": [
     "diminta",
     "dipanggil",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Di musim panas banyak orang berwisata ke luar negeri.",
+   "q": "Di musim panas banyak orang 【berwisata】 ke luar negeri.",
    "o": [
     "bekerja",
     "melancong",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Anak tunggalnya telah lulus ujian sebagai pramugari di tahun lalu.",
+   "q": "【Anak tunggalnya】 telah lulus ujian sebagai pramugari di tahun lalu.",
    "o": [
     "anak-anaknya",
     "anaknya yang paling kecil",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Dia batal ke Singapura pagi ini, karena lupa paspornya sudah mati.",
+   "q": "Dia batal ke Singapura pagi ini, karena lupa paspornya sudah 【mati】.",
    "o": [
     "tidak berlaku lagi",
     "tidak ditemukan",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Kami sedang mencari restoran masakan Taiwan.",
+   "q": "Kami sedang mencari 【restoran】 masakan Taiwan.",
    "o": [
     "supermarket",
     "pasar",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Pemandu wisata saya pandai sekali bisa dwibahasa.",
+   "q": "Pemandu wisata saya pandai sekali bisa 【dwi】bahasa.",
    "o": [
     "berbahasa Inggris",
     "mengajar",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Saya ingin menjadi seorang pemandu wisata yang baik.",
+   "q": "Saya ingin menjadi seorang 【pemandu wisata】 yang baik.",
    "o": [
     "pramugara",
     "pramuwisata",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Saya sedang menunggu kedatangan rombongan tamu dari Indonesia.",
+   "q": "Saya sedang 【menunggu】 kedatangan rombongan tamu dari Indonesia.",
    "o": [
     "mencari",
     "menanti",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Apa arti awalan ber- dalam kalimat ini : Ada sebagian warga Taipei suka bersepeda ke tempat kerja.",
+   "q": "Apa arti awalan 【ber-】 dalam kalimat ini : Ada sebagian warga Taipei suka 【ber】sepeda ke tempat kerja.",
    "o": [
     "naik",
     "mempunyai",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Besok pagi jam 8 anda sekalian diharapkan berkumpul di lobi hotel.",
+   "q": "Besok pagi 【jam 8】 anda sekalian diharapkan berkumpul di lobi hotel.",
    "o": [
     "pukul 8",
     "8 orang",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Saya mau cari satu pemandu wisata yang bisa bahasa Indonesia. ＿＿＿ Imbuhan yang tepat untuk kata “bahasa” di atas adalah:",
+   "q": "Saya mau cari satu pemandu wisata yang bisa 【bahasa】 Indonesia. ＿＿＿ Imbuhan yang tepat untuk kata “bahasa” di atas adalah:",
    "o": [
     "membahasakan",
     "berbahasa",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Tolong tuang saya satu gelas air putih. ＿＿＿ Imbuhan yang tepat untuk kata “tuang” di atas adalah:",
+   "q": "Tolong 【tuang】 saya satu gelas air putih. ＿＿＿ Imbuhan yang tepat untuk kata “tuang” di atas adalah:",
    "o": [
     "tertuang",
     "menuang",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Apakah ada makanan pencuci mulut? ＿＿＿ Maksud dari kata “pencuci mulut” di atas adalah:",
+   "q": "Apakah ada makanan 【pencuci mulut】? ＿＿＿ Maksud dari kata “pencuci mulut” di atas adalah:",
    "o": [
     "kumur-kumur",
     "sikat gigi",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Saya traktir kamu makan bebek panggang. ＿＿＿ Maksud dari kata “traktir” di atas adalah:",
+   "q": "Saya 【traktir】 kamu makan bebek panggang. ＿＿＿ Maksud dari kata “traktir” di atas adalah:",
    "o": [
     "memberi",
     "menerima",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Jangan minta potong harga lagi, dua baju saya hitung kamu seribu lima ratus NTD. ＿＿＿ Maksud dari kata “potong harga” di atas adalah:",
+   "q": "Jangan minta 【potong harga】 lagi, dua baju saya hitung kamu seribu lima ratus NTD. ＿＿＿ Maksud dari kata “potong harga” di atas adalah:",
    "o": [
     "lebih sedikit",
     "lebih mahal",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 依前文描述 Yangmingshan 國家公園是知名景點，「terkenal」（著名）最符合作者推薦之意。\n❌ (B) 「tidak disukai」（不受喜愛）與推薦景點的語意相反。\n❌ (C) 「biasa」（普通、平凡）無法凸顯其名氣。\n❌ (D) 「ditakuti」（令人畏懼）與風景名勝語境不合。\n📚 出處：印尼語閱讀理解（形容詞 terkenal 著名）",
-   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat 71 . Para turis asing manca negara selalu menyisipkan 72 kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai 73 tersendiri, ada yang banyak menjual 74 dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti 75 yang tidak akan dilewatkan para wisatawan."
+   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat （71） . Para turis asing manca negara selalu menyisipkan （72） kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai （73） tersendiri, ada yang banyak menjual （74） dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti （75） yang tidak akan dilewatkan para wisatawan."
   },
   {
    "n": 72,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 依上下文談論行程安排的時間，「acara」（活動、節目、行程）最契合語意。\n❌ (A) 「uang」（錢）與文意無關。\n❌ (B) 「kertas」（紙）不合語境。\n❌ (C) 「surat」（信件）亦不符。\n📚 出處：印尼語閱讀理解（acara 活動/節目）",
-   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat 71 . Para turis asing manca negara selalu menyisipkan 72 kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai 73 tersendiri, ada yang banyak menjual 74 dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti 75 yang tidak akan dilewatkan para wisatawan."
+   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat （71） . Para turis asing manca negara selalu menyisipkan （72） kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai （73） tersendiri, ada yang banyak menjual （74） dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti （75） yang tidak akan dilewatkan para wisatawan."
   },
   {
    "n": 73,
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 前文提及陽明山設計具中國文化風格、有其特色，「keunikan」（獨特性）最能表達其特色之意。\n❌ (A) 「kebesaran」（偉大、龐大）非強調特色。\n❌ (C) 「kesalahan」（錯誤）語意相反。\n❌ (D) 「kemauan」（意願）與文意無關。\n📚 出處：印尼語抽象名詞（ke-...-an 構詞，keunikan 獨特性）",
-   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat 71 . Para turis asing manca negara selalu menyisipkan 72 kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai 73 tersendiri, ada yang banyak menjual 74 dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti 75 yang tidak akan dilewatkan para wisatawan."
+   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat （71） . Para turis asing manca negara selalu menyisipkan （72） kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai （73） tersendiri, ada yang banyak menjual （74） dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti （75） yang tidak akan dilewatkan para wisatawan."
   },
   {
    "n": 74,
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 依文章談觀光旅遊情境，最可能與旅客行為相關的是「pakaian」（衣物），如提醒穿著。\n❌ (B) 「uang palsu」（假鈔）與風景介紹主題不符。\n❌ (C) 「tiket pesawat」（機票）非文中所述。\n❌ (D) 「barang yang rusak」（損壞物品）與旅遊介紹無關。\n📚 出處：印尼語閱讀理解（pakaian 服裝）",
-   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat 71 . Para turis asing manca negara selalu menyisipkan 72 kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai 73 tersendiri, ada yang banyak menjual 74 dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti 75 yang tidak akan dilewatkan para wisatawan."
+   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat （71） . Para turis asing manca negara selalu menyisipkan （72） kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai （73） tersendiri, ada yang banyak menjual （74） dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti （75） yang tidak akan dilewatkan para wisatawan."
   },
   {
    "n": 75,
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 依文章介紹台灣小吃，蚵仔煎（oa jien，dadar telur isi tiram）與珍珠奶茶（zhen zhu nai cha／es susu mutiara）為代表，故選 C。\n❌ (A) 「gelang emas」（金手鐲）為飾品非小吃。\n❌ (B) 「sepatu plastik」（塑膠鞋）為用品。\n❌ (D) 「reparasi payung」（修傘）為服務，皆非小吃。\n📚 出處：台灣小吃（蚵仔煎、珍珠奶茶）",
-   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat 71 . Para turis asing manca negara selalu menyisipkan 72 kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai 73 tersendiri, ada yang banyak menjual 74 dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti 75 yang tidak akan dilewatkan para wisatawan."
+   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat （71） . Para turis asing manca negara selalu menyisipkan （72） kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai （73） tersendiri, ada yang banyak menjual （74） dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti （75） yang tidak akan dilewatkan para wisatawan."
   },
   {
    "n": 76,

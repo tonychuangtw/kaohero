@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c002'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "「立法院得經全體立法委員①二分之一以上連署，對行政院院長提出不信任案。不信任案提出②七十二小時後，應於四十八小時內以③不記名投票表決之。如經④全體立法委員二分之一以上贊成，行政院院長應於十日內提出辭職，並得同時呈請總統解散立法院」以上關於不信任案敘述之底線部分，何者正確？",
+   "q": "「立法院得經全體立法委員【①二分之一以上連署】，對行政院院長提出不信任案。不信任案提出【②七十二小時後，應於四十八小時】內以【③不記名投票表決】之。如經【④全體立法委員二分之一以上贊成】，行政院院長應於十日內提出辭職，並得同時呈請總統解散立法院」以上關於不信任案敘述之底線部分，何者正確？",
    "o": [
     "①②",
     "①③",
@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c002'] = {
     "However"
    ],
    "a": 1,
-   "psg": "Music is such an important part of most people’s lives, and the advent of the Internet and iTunes has really changed the way we interact with our music. 41 we are in the car, at the gym, or relaxing after a hard day of work, music can work magic. Today, it is not 42 to have thousands of songs on your music playlist. 43 , many people have so much music that it is literally out of control! Today’s digital players offer a wealth of ways to 44 and organize music, but if you are not careful, it can quickly become a nightmare. Ask yourself: How many duplicate songs do you have in your collection? How many songs are listed as “track unknown”? If this describes you, then you may be interested in a great new plug-in service called TuneUp that is coming to the 45 of millions of music lovers.",
+   "psg": "Music is such an important part of most people’s lives, and the advent of the Internet and iTunes has really changed the way we interact with our music. （41） we are in the car, at the gym, or relaxing after a hard day of work, music can work magic. Today, it is not （42） to have thousands of songs on your music playlist. （43） , many people have so much music that it is literally out of control! Today’s digital players offer a wealth of ways to （44） and organize music, but if you are not careful, it can quickly become a nightmare. Ask yourself: How many duplicate songs do you have in your collection? How many songs are listed as “track unknown”? If this describes you, then you may be interested in a great new plug-in service called TuneUp that is coming to the （45） of millions of music lovers.",
    "exp": "✅ (B) 「Whether A, B, or C, 主句」表示「無論是 A、B 還是 C」，後文正好列出 in the car、at the gym、relaxing 三種情境，用 or 連接，意思是「不論在車上、健身房或下班放鬆，音樂都很神奇」。\n❌ (A) Though「雖然」表讓步，無法搭配 or 列舉多種情況，語意也不通。\n❌ (C) Since「因為／自從」表原因或時間，與後面並列的 or 選項結構不合。\n❌ (D) However 是副詞「然而」，不能引導子句，且前後沒有轉折關係。\n📚 出處：英文文法；連接詞 whether…or…（讓步副詞子句）"
   },
   {
@@ -602,7 +602,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c002'] = {
     "uncommon"
    ],
    "a": 3,
-   "psg": "Music is such an important part of most people’s lives, and the advent of the Internet and iTunes has really changed the way we interact with our music. 41 we are in the car, at the gym, or relaxing after a hard day of work, music can work magic. Today, it is not 42 to have thousands of songs on your music playlist. 43 , many people have so much music that it is literally out of control! Today’s digital players offer a wealth of ways to 44 and organize music, but if you are not careful, it can quickly become a nightmare. Ask yourself: How many duplicate songs do you have in your collection? How many songs are listed as “track unknown”? If this describes you, then you may be interested in a great new plug-in service called TuneUp that is coming to the 45 of millions of music lovers.",
+   "psg": "Music is such an important part of most people’s lives, and the advent of the Internet and iTunes has really changed the way we interact with our music. （41） we are in the car, at the gym, or relaxing after a hard day of work, music can work magic. Today, it is not （42） to have thousands of songs on your music playlist. （43） , many people have so much music that it is literally out of control! Today’s digital players offer a wealth of ways to （44） and organize music, but if you are not careful, it can quickly become a nightmare. Ask yourself: How many duplicate songs do you have in your collection? How many songs are listed as “track unknown”? If this describes you, then you may be interested in a great new plug-in service called TuneUp that is coming to the （45） of millions of music lovers.",
    "exp": "✅ (D) 「it is not uncommon to…」是雙重否定，意思是「…並不罕見」，即播放清單有上千首歌很常見，與下一句「很多人音樂多到失控」呼應。\n❌ (A) not usual「不尋常」，與上下文強調「很普遍」的語意相反。\n❌ (B) not legal「不合法」，文章談的是歌曲數量，與合法性無關。\n❌ (C) not likely「不太可能」，與後文說很多人歌曲多到失控矛盾。\n📚 出處：英文字彙；雙重否定 not uncommon（克漏字語意判斷）"
   },
   {
@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c002'] = {
     "In conclusion"
    ],
    "a": 2,
-   "psg": "Music is such an important part of most people’s lives, and the advent of the Internet and iTunes has really changed the way we interact with our music. 41 we are in the car, at the gym, or relaxing after a hard day of work, music can work magic. Today, it is not 42 to have thousands of songs on your music playlist. 43 , many people have so much music that it is literally out of control! Today’s digital players offer a wealth of ways to 44 and organize music, but if you are not careful, it can quickly become a nightmare. Ask yourself: How many duplicate songs do you have in your collection? How many songs are listed as “track unknown”? If this describes you, then you may be interested in a great new plug-in service called TuneUp that is coming to the 45 of millions of music lovers.",
+   "psg": "Music is such an important part of most people’s lives, and the advent of the Internet and iTunes has really changed the way we interact with our music. （41） we are in the car, at the gym, or relaxing after a hard day of work, music can work magic. Today, it is not （42） to have thousands of songs on your music playlist. （43） , many people have so much music that it is literally out of control! Today’s digital players offer a wealth of ways to （44） and organize music, but if you are not careful, it can quickly become a nightmare. Ask yourself: How many duplicate songs do you have in your collection? How many songs are listed as “track unknown”? If this describes you, then you may be interested in a great new plug-in service called TuneUp that is coming to the （45） of millions of music lovers.",
    "exp": "✅ (C) In fact「事實上」用來進一步加強前句：前句說擁有上千首歌不稀奇，本句更進一步說很多人音樂多到失控，屬遞進補充。\n❌ (A) However「然而」表轉折，但前後語意同向，並無對比。\n❌ (B) Although「雖然」是連接詞，須引導子句，不能單獨加逗號置於句首。\n❌ (D) In conclusion「總之」用於文末總結，此處只是段落中間的補充。\n📚 出處：英文文法；連接副詞（in fact 表遞進）"
   },
   {
@@ -632,7 +632,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c002'] = {
     "assume"
    ],
    "a": 0,
-   "psg": "Music is such an important part of most people’s lives, and the advent of the Internet and iTunes has really changed the way we interact with our music. 41 we are in the car, at the gym, or relaxing after a hard day of work, music can work magic. Today, it is not 42 to have thousands of songs on your music playlist. 43 , many people have so much music that it is literally out of control! Today’s digital players offer a wealth of ways to 44 and organize music, but if you are not careful, it can quickly become a nightmare. Ask yourself: How many duplicate songs do you have in your collection? How many songs are listed as “track unknown”? If this describes you, then you may be interested in a great new plug-in service called TuneUp that is coming to the 45 of millions of music lovers.",
+   "psg": "Music is such an important part of most people’s lives, and the advent of the Internet and iTunes has really changed the way we interact with our music. （41） we are in the car, at the gym, or relaxing after a hard day of work, music can work magic. Today, it is not （42） to have thousands of songs on your music playlist. （43） , many people have so much music that it is literally out of control! Today’s digital players offer a wealth of ways to （44） and organize music, but if you are not careful, it can quickly become a nightmare. Ask yourself: How many duplicate songs do you have in your collection? How many songs are listed as “track unknown”? If this describes you, then you may be interested in a great new plug-in service called TuneUp that is coming to the （45） of millions of music lovers.",
    "exp": "✅ (A) store「儲存」與 organize「整理」並列，說明數位播放器提供許多儲存和整理音樂的方式，符合上下文談音樂收藏管理。\n❌ (B) earn「賺取」，音樂不是用播放器「賺」來的，語意不合。\n❌ (C) coach「指導、訓練」，受詞須為人，不能用於音樂。\n❌ (D) assume「假定、承擔」，與整理音樂無關。\n📚 出處：英文字彙；動詞語意搭配（store and organize）"
   },
   {
@@ -647,7 +647,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c002'] = {
     "profit"
    ],
    "a": 2,
-   "psg": "Music is such an important part of most people’s lives, and the advent of the Internet and iTunes has really changed the way we interact with our music. 41 we are in the car, at the gym, or relaxing after a hard day of work, music can work magic. Today, it is not 42 to have thousands of songs on your music playlist. 43 , many people have so much music that it is literally out of control! Today’s digital players offer a wealth of ways to 44 and organize music, but if you are not careful, it can quickly become a nightmare. Ask yourself: How many duplicate songs do you have in your collection? How many songs are listed as “track unknown”? If this describes you, then you may be interested in a great new plug-in service called TuneUp that is coming to the 45 of millions of music lovers.",
+   "psg": "Music is such an important part of most people’s lives, and the advent of the Internet and iTunes has really changed the way we interact with our music. （41） we are in the car, at the gym, or relaxing after a hard day of work, music can work magic. Today, it is not （42） to have thousands of songs on your music playlist. （43） , many people have so much music that it is literally out of control! Today’s digital players offer a wealth of ways to （44） and organize music, but if you are not careful, it can quickly become a nightmare. Ask yourself: How many duplicate songs do you have in your collection? How many songs are listed as “track unknown”? If this describes you, then you may be interested in a great new plug-in service called TuneUp that is coming to the （45） of millions of music lovers.",
    "exp": "✅ (C) 「come to the rescue of 某人」是固定片語，意為「前來解救某人」：前文說音樂收藏亂成一團像惡夢，TuneUp 這個外掛服務正好來解救數百萬樂迷。\n❌ (A) come to the invention of 不是慣用說法，語意不通。\n❌ (B) come to the celebration of「來參加…的慶祝」，與解決收藏混亂的情境無關。\n❌ (D) come to the profit of 不是慣用片語，且「獲利」不符上下文。\n📚 出處：英文片語；come to the rescue of（克漏字語意判斷）"
   },
   {
@@ -684,7 +684,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c002'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "What does the pronoun them refer to?",
+   "q": "What does the pronoun 【them】 refer to?",
    "o": [
     "Chances.",
     "Employers.",
@@ -699,7 +699,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c002'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "What would a proactive person most likely do?",
+   "q": "What would 【a proactive】 person most likely do?",
    "o": [
     "Panic when danger approaches.",
     "Escape from work pressure.",

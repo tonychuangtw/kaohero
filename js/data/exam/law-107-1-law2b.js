@@ -846,7 +846,7 @@ window.APP_EXAM_PAPERS['law-107-1-law2b'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "In a contract of sale, which of the following warranty might not be honored by the seller?",
+   "q": "In a contract of sale, which of the following warranty might 【not】 be honored by the seller?",
    "o": [
     "Express warranty by the seller",
     "Implied warranty of the superior quality of the goods",

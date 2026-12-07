@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方：Khi mua hàng bạn nên trả giá bằng cách bấm máy tính, có sẵn tại các quầy, tuy nhiên người bán thường chỉ bớt từ 10% – 20%, họ vui vẻ thì ra không có sự khó chịu khi bạn không chọn mua hàng.",
+   "q": "在以下句子尋找錯誤的地方：【Khi】 mua hàng bạn nên trả giá 【bằng cách】 bấm máy tính, có sẵn tại các quầy, 【tuy nhiên】 người bán thường chỉ bớt từ 10% – 20%, họ vui vẻ 【thì ra】 không có sự khó chịu khi bạn không chọn mua hàng.",
    "o": [
     "khi",
     "bằng cách",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方：Ở Đài Loan, wifi có ở tất cả ga MRT, ngay cả 7-eleven cũng có cả nhưng cài mật khẩu, bạn phải có sim card Đài Loan mới đăng nhập sử dụng được.",
+   "q": "在以下句子尋找錯誤的地方：Ở Đài Loan, wifi có ở 【tất cả】 ga MRT, 【ngay cả】 7-eleven cũng 【có cả】 nhưng cài mật khẩu, bạn 【phải có】 sim card Đài Loan mới đăng nhập sử dụng được.",
    "o": [
     "tất cả",
     "ngay cả",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方：Để tự mình khám phá nét đẹp thiên nhiên hoàn mỹ tại công viên quốc gia Taroko và nhiều điểm du lịch đặcsắc khác của Đài Loan, bạn hãy sớm lên kế hoạch du lịch và đặt ngay một vé máy bay đi Đài Loan nhé –chiếc vé sẽ đưa bạn đến với những điều lý thú ở xứ Đài mà có thể từ trước đến nay bạn chưa từng kinhnghiệm bao giờ.",
+   "q": "在以下句子尋找錯誤的地方：Để tự mình 【khám phá】 nét đẹp thiên nhiên hoàn mỹ tại công viên quốc gia Taroko và nhiều điểm du lịch đặcsắc khác của Đài Loan, bạn hãy sớm 【lên kế hoạch】 du lịch và 【đặt ngay】 một vé máy bay đi Đài Loan nhé –chiếc vé sẽ đưa bạn đến với những điều lý thú ở xứ Đài mà có thể từ trước đến nay bạn chưa từng 【kinhnghiệm】 bao giờ.",
    "o": [
     "khám phá",
     "lên kế hoạch",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方：Đài Nam là thành phố lâu đời nhất của Đài Loan, nếp sống thanh bình, giản dị của người dân nơi đây thích hợp cho những đoàn khách nghỉ dưỡng và những người đam mê khám phá văn hoá truyền thống cổ trang của Đài Loan.",
+   "q": "在以下句子尋找錯誤的地方：Đài Nam là 【thành phố lâu đời】 nhất của Đài Loan, 【nếp sống thanh bình, giản dị】 của người dân nơi đây thích hợp cho những đoàn khách nghỉ dưỡng và những người 【đam mê khám phá văn hoá truyền thống cổ trang】 của Đài Loan.",
    "o": [
     "thành phố lâu đời",
     "nếp sống thanh bình, giản dị",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d014'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "在以下句子尋找錯誤的地方：Alishan từ lâu đã là một trong những điểm tham quan tạo khá nhiều ấn tượng khó quên với du khách cơ hội đến tham quan, với phong cảnh núi non hùng vĩ và khí hậu dịu mát trong lành, Alishan thực sự là một nơi nghỉ dưỡng lý tưởng dành cho những ai muốn tìm về với thiên nhiên, tạm xa lánh nhịp sống hối hả thường nhật.",
+   "q": "在以下句子尋找錯誤的地方：Alishan từ lâu đã là 【một trong những】 điểm tham quan tạo khá nhiều ấn tượng khó quên với du khách 【cơ hội】 đến tham quan, với phong cảnh núi non hùng vĩ và khí hậu dịu mát trong lành, Alishan 【thực sự là】 một nơi nghỉ dưỡng lý tưởng 【dành cho】 những ai muốn tìm về với thiên nhiên, tạm xa lánh nhịp sống hối hả thường nhật.",
    "o": [
     "một trong những",
     "cơ hội",

@@ -756,7 +756,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    ],
    "a": 1,
    "exp": "✅ (B) obstruct 意為「妨礙、阻礙」，「obstruct justice」為標準法律專有名詞，意指「妨害司法公正」，切合湮滅證據之罪名。\n❌ (A) extort 意為「勒索、敲詐」，指以威脅手段強索財物，與銷毀刑案證據之行為無關。\n❌ (C) obtrude 意為「打擾、強加於人」，非法律上表示妨害司法之固定用語。\n❌ (D) invade 意為「侵略、侵犯」，指以武力入侵或侵犯隱私，不能與 justice 連用構成犯罪罪名。\n📚 出處：警察專業英文（妨害司法公正 obstruct justice）。",
-   "psg": "Azamat Tazhayakov and Dias Kadyrbayev, who both came to the US from Kazakhstan, were charged with conspiring to 53 justice by concealing and destroying evidence. Robel Philipos, who graduated from a Cambridge, Massachusettes, high school with Tsarnaev, was charged with lying to investigators about the visit to Tsarnaev’s room. According to FBI 54 , just hours after surveillance camera photos of the Boston Marathon suspects were flashed around the world on April 18, Tsarnaev’s friends 55 he was one of the bombers and removed the backpack along with a laptop from Tsarnaev’s room at the university of Massachusetts at Dartmouth. At a court appearance, the Kazakh students did not request 56 and will be held for another hearing on May 14."
+   "psg": "Azamat Tazhayakov and Dias Kadyrbayev, who both came to the US from Kazakhstan, were charged with conspiring to （53） justice by concealing and destroying evidence. Robel Philipos, who graduated from a Cambridge, Massachusettes, high school with Tsarnaev, was charged with lying to investigators about the visit to Tsarnaev’s room. According to FBI （54） , just hours after surveillance camera photos of the Boston Marathon suspects were flashed around the world on April 18, Tsarnaev’s friends （55） he was one of the bombers and removed the backpack along with a laptop from Tsarnaev’s room at the university of Massachusetts at Dartmouth. At a court appearance, the Kazakh students did not request （56） and will be held for another hearing on May 14."
   },
   {
    "n": 54,
@@ -771,7 +771,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    ],
    "a": 2,
    "exp": "✅ (C) account 在此指「調查敘述、報告陳述」，「According to FBI account」意指「根據聯邦調查局（FBI）之調查陳述與說法」。\n❌ (A) exposure 指「暴露、曝光」，填入句中指 FBI 本身遭到曝光，與引述執法機關調查說明之文意不符。\n❌ (B) submission 指「提交、屈服、意見呈遞」，不能搭配 According to 用來表示執法情報的陳述說明。\n❌ (D) probation 指刑罰執行之「緩刑、保護管束」，與文章引述 FBI 調查報告之語境完全無涉。\n📚 出處：警察專業英文（調查說明與官方報告 account）。",
-   "psg": "Azamat Tazhayakov and Dias Kadyrbayev, who both came to the US from Kazakhstan, were charged with conspiring to 53 justice by concealing and destroying evidence. Robel Philipos, who graduated from a Cambridge, Massachusettes, high school with Tsarnaev, was charged with lying to investigators about the visit to Tsarnaev’s room. According to FBI 54 , just hours after surveillance camera photos of the Boston Marathon suspects were flashed around the world on April 18, Tsarnaev’s friends 55 he was one of the bombers and removed the backpack along with a laptop from Tsarnaev’s room at the university of Massachusetts at Dartmouth. At a court appearance, the Kazakh students did not request 56 and will be held for another hearing on May 14."
+   "psg": "Azamat Tazhayakov and Dias Kadyrbayev, who both came to the US from Kazakhstan, were charged with conspiring to （53） justice by concealing and destroying evidence. Robel Philipos, who graduated from a Cambridge, Massachusettes, high school with Tsarnaev, was charged with lying to investigators about the visit to Tsarnaev’s room. According to FBI （54） , just hours after surveillance camera photos of the Boston Marathon suspects were flashed around the world on April 18, Tsarnaev’s friends （55） he was one of the bombers and removed the backpack along with a laptop from Tsarnaev’s room at the university of Massachusetts at Dartmouth. At a court appearance, the Kazakh students did not request （56） and will be held for another hearing on May 14."
   },
   {
    "n": 55,
@@ -786,7 +786,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    ],
    "a": 3,
    "exp": "✅ (D) suspected 意為「懷疑、猜想」，指查納耶夫的朋友在看到波士頓馬拉松爆炸案監視照片後，懷疑他就是炸彈客之一並取走其物品。\n❌ (A) inspected 意為「檢查、視察」，受詞通常為特定場所或器具，無法直接接 that 子句表達主觀猜想。\n❌ (B) respected 意為「尊敬、尊重」，將涉嫌重大爆炸案之友人視為炸彈客與尊重語意完全無關。\n❌ (C) prospected 意為「勘探、探勘（礦藏）」，與指認或懷疑涉案身分之情境不合。\n📚 出處：警察專業英文（涉嫌與主觀認定 suspect）。",
-   "psg": "Azamat Tazhayakov and Dias Kadyrbayev, who both came to the US from Kazakhstan, were charged with conspiring to 53 justice by concealing and destroying evidence. Robel Philipos, who graduated from a Cambridge, Massachusettes, high school with Tsarnaev, was charged with lying to investigators about the visit to Tsarnaev’s room. According to FBI 54 , just hours after surveillance camera photos of the Boston Marathon suspects were flashed around the world on April 18, Tsarnaev’s friends 55 he was one of the bombers and removed the backpack along with a laptop from Tsarnaev’s room at the university of Massachusetts at Dartmouth. At a court appearance, the Kazakh students did not request 56 and will be held for another hearing on May 14."
+   "psg": "Azamat Tazhayakov and Dias Kadyrbayev, who both came to the US from Kazakhstan, were charged with conspiring to （53） justice by concealing and destroying evidence. Robel Philipos, who graduated from a Cambridge, Massachusettes, high school with Tsarnaev, was charged with lying to investigators about the visit to Tsarnaev’s room. According to FBI （54） , just hours after surveillance camera photos of the Boston Marathon suspects were flashed around the world on April 18, Tsarnaev’s friends （55） he was one of the bombers and removed the backpack along with a laptop from Tsarnaev’s room at the university of Massachusetts at Dartmouth. At a court appearance, the Kazakh students did not request （56） and will be held for another hearing on May 14."
   },
   {
    "n": 56,
@@ -801,7 +801,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    ],
    "a": 0,
    "exp": "✅ (A) bail 指「保釋、保釋金」，「request bail」指被告於出庭時向法官「申請保釋」，兩名哈薩克學生未聲請保釋而繼續遭到羈押。\n❌ (B) escort 指警力「戒護、護送」，非被告在法庭上得主動向法院聲請之具保釋放權利。\n❌ (C) detention 指「拘留、羈押」，被告於法庭上爭取者為暫時釋放，不可能主動聲請繼續受拘留羈押。\n❌ (D) exhumation 指法醫學上的「掘屍、發掘屍體驗屍」，與刑事出庭保釋審查毫無關聯。\n📚 出處：警察專業英文（刑事訴訟與保釋申請 request bail）。",
-   "psg": "Azamat Tazhayakov and Dias Kadyrbayev, who both came to the US from Kazakhstan, were charged with conspiring to 53 justice by concealing and destroying evidence. Robel Philipos, who graduated from a Cambridge, Massachusettes, high school with Tsarnaev, was charged with lying to investigators about the visit to Tsarnaev’s room. According to FBI 54 , just hours after surveillance camera photos of the Boston Marathon suspects were flashed around the world on April 18, Tsarnaev’s friends 55 he was one of the bombers and removed the backpack along with a laptop from Tsarnaev’s room at the university of Massachusetts at Dartmouth. At a court appearance, the Kazakh students did not request 56 and will be held for another hearing on May 14."
+   "psg": "Azamat Tazhayakov and Dias Kadyrbayev, who both came to the US from Kazakhstan, were charged with conspiring to （53） justice by concealing and destroying evidence. Robel Philipos, who graduated from a Cambridge, Massachusettes, high school with Tsarnaev, was charged with lying to investigators about the visit to Tsarnaev’s room. According to FBI （54） , just hours after surveillance camera photos of the Boston Marathon suspects were flashed around the world on April 18, Tsarnaev’s friends （55） he was one of the bombers and removed the backpack along with a laptop from Tsarnaev’s room at the university of Massachusetts at Dartmouth. At a court appearance, the Kazakh students did not request （56） and will be held for another hearing on May 14."
   },
   {
    "n": 57,
@@ -822,7 +822,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b006'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Based on the article, what would NOT happen if an emergent call reaches a policeman of the NYPD who is using the dashboard?",
+   "q": "Based on the article, what would 【NOT】 happen if an emergent call reaches a policeman of the NYPD who is using the dashboard?",
    "o": [
     "An interactive map of the neighborhood would show on computer screen.",
     "An alert would pop on computer screen.",

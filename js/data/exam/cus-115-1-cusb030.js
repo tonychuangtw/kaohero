@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "日本が世界に誇れる技術と言えば、古くから大切に伝承されてきた伝統工芸が挙げられます。現在日本には、創業百年以上の老舗企業が 10 万社以上あるとも言われています。",
+   "q": "日本が世界に誇れる技術と言えば、古くから大切に伝承されてきた【伝統工芸】が挙げられます。現在日本には、創業百年以上の【老舗】企業が 10 万社以上あるとも言われています。",
    "o": [
     "でんとうこうげい、しにせ",
     "でんどうこうげい、ろうぽ",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "今回の選挙で、自民党・連立与党は議席数を大きく伸ばしたことから、政権基盤は大きく強化され、政策遂行力は一段と高まります。",
+   "q": "今回の選挙で、自民党・連立【与党】は議席数を大きく伸ばしたことから、政権基盤は大きく強化され、政策遂行力は一段と高まります。",
    "o": [
     "やとう",
     "よとう",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "円安が進むと、日本の輸出産業の国際競争力が高まり、企業業績の改善期待から株高になる傾向があるといえます。",
+   "q": "円安が進むと、日本の輸出産業の国際競争力が高まり、企業業績の改善期待から【株高】になる傾向があるといえます。",
    "o": [
     "かぶたか",
     "かぶだか",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "工業は、快適な生活を実現すると同時に、環境を破壊する危険性を含んでいる。",
+   "q": "工業は、【快適】な生活を実現すると同時に、環境を【破壊】する危険性を含んでいる。",
    "o": [
     "かいてき、はっかい",
     "かいらく、はっかい",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "日本の内閣府が発表した「経済の中長期的な展望」では、実質成長率が１％を安定的に上回る成長、名目成長率は中長期的に３％程度の成長とのことです。",
+   "q": "日本の内閣府が発表した「経済の中長期的な展望」では、実質成長率が１％を安定的に【上回る】成長、名目成長率は中長期的に３％程度の成長とのことです。",
    "o": [
     "じょうかいる",
     "うえまわる",
@@ -390,7 +390,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "現代絵画では、彼の右に出る者はいない。",
+   "q": "現代絵画では、【彼の右に出る者はいない】。",
    "o": [
     "彼以上の厳しい人はいない",
     "彼以上の劣っている人はいない",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
     "すすみ、すすんで",
     "つかさどり、つかさどって"
    ],
-   "psg": "ここでは、睡眠の役割について考えてみましょう。睡眠の役割で第一に肉体的な疲労回復をあげる人はかなり多いはずです。でも体の休養のためだけなら、静 かに横たわっていさえすればかなり効果があります。 それではもっと大事な睡眠の役割とは何なのでしょう？ 脳には積極的に休まなければならない部分（眠る脳=大脳皮質）と眠らない脳（脳幹・前脳基底部）があります。眠らない脳（脳幹）は、呼吸、心拍など生命活動を 31 、眠る脳（大脳皮質）は、知能・感情・意識 といった人間の活動の重要な部分を 31 います。このため大脳皮質を休ませて活性化させなければ、人間は人間としての活動ができなくなります。つまり睡眠は大脳皮質にとってとても 32 なのです。下線部の言葉に一番適当な答えを選びなさい。",
+   "psg": "ここでは、睡眠の役割について考えてみましょう。睡眠の役割で第一に肉体的な疲労回復をあげる人はかなり多いはずです。でも体の休養のためだけなら、静 かに横たわっていさえすればかなり効果があります。 それではもっと大事な睡眠の役割とは何なのでしょう？ 脳には積極的に休まなければならない部分（眠る脳=大脳皮質）と眠らない脳（脳幹・前脳基底部）があります。眠らない脳（脳幹）は、呼吸、心拍など生命活動を （31） 、眠る脳（大脳皮質）は、知能・感情・意識 といった人間の活動の重要な部分を （31） います。このため大脳皮質を休ませて活性化させなければ、人間は人間としての活動ができなくなります。つまり睡眠は大脳皮質にとってとても （32） なのです。下線部の言葉に一番適当な答えを選びなさい。",
    "a": 3
   },
   {
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
     "窮屈",
     "効果"
    ],
-   "psg": "ここでは、睡眠の役割について考えてみましょう。睡眠の役割で第一に肉体的な疲労回復をあげる人はかなり多いはずです。でも体の休養のためだけなら、静 かに横たわっていさえすればかなり効果があります。 それではもっと大事な睡眠の役割とは何なのでしょう？ 脳には積極的に休まなければならない部分（眠る脳=大脳皮質）と眠らない脳（脳幹・前脳基底部）があります。眠らない脳（脳幹）は、呼吸、心拍など生命活動を 31 、眠る脳（大脳皮質）は、知能・感情・意識 といった人間の活動の重要な部分を 31 います。このため大脳皮質を休ませて活性化させなければ、人間は人間としての活動ができなくなります。つまり睡眠は大脳皮質にとってとても 32 なのです。下線部の言葉に一番適当な答えを選びなさい。",
+   "psg": "ここでは、睡眠の役割について考えてみましょう。睡眠の役割で第一に肉体的な疲労回復をあげる人はかなり多いはずです。でも体の休養のためだけなら、静 かに横たわっていさえすればかなり効果があります。 それではもっと大事な睡眠の役割とは何なのでしょう？ 脳には積極的に休まなければならない部分（眠る脳=大脳皮質）と眠らない脳（脳幹・前脳基底部）があります。眠らない脳（脳幹）は、呼吸、心拍など生命活動を （31） 、眠る脳（大脳皮質）は、知能・感情・意識 といった人間の活動の重要な部分を （31） います。このため大脳皮質を休ませて活性化させなければ、人間は人間としての活動ができなくなります。つまり睡眠は大脳皮質にとってとても （32） なのです。下線部の言葉に一番適当な答えを選びなさい。",
    "a": 1
   },
   {
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
     "知力を維持すること",
     "情意を認知すること"
    ],
-   "psg": "ここでは、睡眠の役割について考えてみましょう。睡眠の役割で第一に肉体的な疲労回復をあげる人はかなり多いはずです。でも体の休養のためだけなら、静 かに横たわっていさえすればかなり効果があります。 それではもっと大事な睡眠の役割とは何なのでしょう？ 脳には積極的に休まなければならない部分（眠る脳=大脳皮質）と眠らない脳（脳幹・前脳基底部）があります。眠らない脳（脳幹）は、呼吸、心拍など生命活動を 31 、眠る脳（大脳皮質）は、知能・感情・意識 といった人間の活動の重要な部分を 31 います。このため大脳皮質を休ませて活性化させなければ、人間は人間としての活動ができなくなります。つまり睡眠は大脳皮質にとってとても 32 なのです。下線部の言葉に一番適当な答えを選びなさい。",
+   "psg": "ここでは、睡眠の役割について考えてみましょう。睡眠の役割で第一に肉体的な疲労回復をあげる人はかなり多いはずです。でも体の休養のためだけなら、静 かに横たわっていさえすればかなり効果があります。 それではもっと大事な睡眠の役割とは何なのでしょう？ 脳には積極的に休まなければならない部分（眠る脳=大脳皮質）と眠らない脳（脳幹・前脳基底部）があります。眠らない脳（脳幹）は、呼吸、心拍など生命活動を （31） 、眠る脳（大脳皮質）は、知能・感情・意識 といった人間の活動の重要な部分を （31） います。このため大脳皮質を休ませて活性化させなければ、人間は人間としての活動ができなくなります。つまり睡眠は大脳皮質にとってとても （32） なのです。下線部の言葉に一番適当な答えを選びなさい。",
    "a": 0
   },
   {
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
     "increase",
     "limit"
    ],
-   "psg": "In recent years, inflation has emerged as a major challenge for people everywhere. When the general cost of living starts to 42 rapidly, families often struggle to manage their household finances. The most immediate effect is seen at the supermarket, 43 the prices of essential items like eggs, meat, and vegetables can change almost weekly. This forces many individuals to 44 their spending habits, often cutting back on entertainment or travel to ensure they can afford their basic requirements.\nOn a larger scale, inflation affects how businesses operate. When the price of raw materials goes up, companies often pass these costs onto consumers. If the situation continues for too long, it can 45 the overall economic growth of a country. Some experts suggest that the best way to survive such periods is to improve financial literacy. By learning how to invest wisely and track every expense, individuals can better protect themselves against the 46 value of their money. Ultimately, overcoming the effects of inflation requires both careful personal planning and effective government policies.",
+   "psg": "In recent years, inflation has emerged as a major challenge for people everywhere. When the general cost of living starts to （42） rapidly, families often struggle to manage their household finances. The most immediate effect is seen at the supermarket, （43） the prices of essential items like eggs, meat, and vegetables can change almost weekly. This forces many individuals to （44） their spending habits, often cutting back on entertainment or travel to ensure they can afford their basic requirements.\nOn a larger scale, inflation affects how businesses operate. When the price of raw materials goes up, companies often pass these costs onto consumers. If the situation continues for too long, it can （45） the overall economic growth of a country. Some experts suggest that the best way to survive such periods is to improve financial literacy. By learning how to invest wisely and track every expense, individuals can better protect themselves against the （46） value of their money. Ultimately, overcoming the effects of inflation requires both careful personal planning and effective government policies.",
    "a": 2
   },
   {
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
     "which",
     "where"
    ],
-   "psg": "In recent years, inflation has emerged as a major challenge for people everywhere. When the general cost of living starts to 42 rapidly, families often struggle to manage their household finances. The most immediate effect is seen at the supermarket, 43 the prices of essential items like eggs, meat, and vegetables can change almost weekly. This forces many individuals to 44 their spending habits, often cutting back on entertainment or travel to ensure they can afford their basic requirements.\nOn a larger scale, inflation affects how businesses operate. When the price of raw materials goes up, companies often pass these costs onto consumers. If the situation continues for too long, it can 45 the overall economic growth of a country. Some experts suggest that the best way to survive such periods is to improve financial literacy. By learning how to invest wisely and track every expense, individuals can better protect themselves against the 46 value of their money. Ultimately, overcoming the effects of inflation requires both careful personal planning and effective government policies.",
+   "psg": "In recent years, inflation has emerged as a major challenge for people everywhere. When the general cost of living starts to （42） rapidly, families often struggle to manage their household finances. The most immediate effect is seen at the supermarket, （43） the prices of essential items like eggs, meat, and vegetables can change almost weekly. This forces many individuals to （44） their spending habits, often cutting back on entertainment or travel to ensure they can afford their basic requirements.\nOn a larger scale, inflation affects how businesses operate. When the price of raw materials goes up, companies often pass these costs onto consumers. If the situation continues for too long, it can （45） the overall economic growth of a country. Some experts suggest that the best way to survive such periods is to improve financial literacy. By learning how to invest wisely and track every expense, individuals can better protect themselves against the （46） value of their money. Ultimately, overcoming the effects of inflation requires both careful personal planning and effective government policies.",
    "a": 3,
    "fig": "img/q/115040_142_0205_43.webp"
   },
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
     "divide",
     "adjust"
    ],
-   "psg": "In recent years, inflation has emerged as a major challenge for people everywhere. When the general cost of living starts to 42 rapidly, families often struggle to manage their household finances. The most immediate effect is seen at the supermarket, 43 the prices of essential items like eggs, meat, and vegetables can change almost weekly. This forces many individuals to 44 their spending habits, often cutting back on entertainment or travel to ensure they can afford their basic requirements.\nOn a larger scale, inflation affects how businesses operate. When the price of raw materials goes up, companies often pass these costs onto consumers. If the situation continues for too long, it can 45 the overall economic growth of a country. Some experts suggest that the best way to survive such periods is to improve financial literacy. By learning how to invest wisely and track every expense, individuals can better protect themselves against the 46 value of their money. Ultimately, overcoming the effects of inflation requires both careful personal planning and effective government policies.",
+   "psg": "In recent years, inflation has emerged as a major challenge for people everywhere. When the general cost of living starts to （42） rapidly, families often struggle to manage their household finances. The most immediate effect is seen at the supermarket, （43） the prices of essential items like eggs, meat, and vegetables can change almost weekly. This forces many individuals to （44） their spending habits, often cutting back on entertainment or travel to ensure they can afford their basic requirements.\nOn a larger scale, inflation affects how businesses operate. When the price of raw materials goes up, companies often pass these costs onto consumers. If the situation continues for too long, it can （45） the overall economic growth of a country. Some experts suggest that the best way to survive such periods is to improve financial literacy. By learning how to invest wisely and track every expense, individuals can better protect themselves against the （46） value of their money. Ultimately, overcoming the effects of inflation requires both careful personal planning and effective government policies.",
    "a": 3
   },
   {
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
     "improve",
     "provide"
    ],
-   "psg": "In recent years, inflation has emerged as a major challenge for people everywhere. When the general cost of living starts to 42 rapidly, families often struggle to manage their household finances. The most immediate effect is seen at the supermarket, 43 the prices of essential items like eggs, meat, and vegetables can change almost weekly. This forces many individuals to 44 their spending habits, often cutting back on entertainment or travel to ensure they can afford their basic requirements.\nOn a larger scale, inflation affects how businesses operate. When the price of raw materials goes up, companies often pass these costs onto consumers. If the situation continues for too long, it can 45 the overall economic growth of a country. Some experts suggest that the best way to survive such periods is to improve financial literacy. By learning how to invest wisely and track every expense, individuals can better protect themselves against the 46 value of their money. Ultimately, overcoming the effects of inflation requires both careful personal planning and effective government policies.",
+   "psg": "In recent years, inflation has emerged as a major challenge for people everywhere. When the general cost of living starts to （42） rapidly, families often struggle to manage their household finances. The most immediate effect is seen at the supermarket, （43） the prices of essential items like eggs, meat, and vegetables can change almost weekly. This forces many individuals to （44） their spending habits, often cutting back on entertainment or travel to ensure they can afford their basic requirements.\nOn a larger scale, inflation affects how businesses operate. When the price of raw materials goes up, companies often pass these costs onto consumers. If the situation continues for too long, it can （45） the overall economic growth of a country. Some experts suggest that the best way to survive such periods is to improve financial literacy. By learning how to invest wisely and track every expense, individuals can better protect themselves against the （46） value of their money. Ultimately, overcoming the effects of inflation requires both careful personal planning and effective government policies.",
    "a": 1
   },
   {
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb030'] = {
     "financial",
     "shrinking"
    ],
-   "psg": "In recent years, inflation has emerged as a major challenge for people everywhere. When the general cost of living starts to 42 rapidly, families often struggle to manage their household finances. The most immediate effect is seen at the supermarket, 43 the prices of essential items like eggs, meat, and vegetables can change almost weekly. This forces many individuals to 44 their spending habits, often cutting back on entertainment or travel to ensure they can afford their basic requirements.\nOn a larger scale, inflation affects how businesses operate. When the price of raw materials goes up, companies often pass these costs onto consumers. If the situation continues for too long, it can 45 the overall economic growth of a country. Some experts suggest that the best way to survive such periods is to improve financial literacy. By learning how to invest wisely and track every expense, individuals can better protect themselves against the 46 value of their money. Ultimately, overcoming the effects of inflation requires both careful personal planning and effective government policies.",
+   "psg": "In recent years, inflation has emerged as a major challenge for people everywhere. When the general cost of living starts to （42） rapidly, families often struggle to manage their household finances. The most immediate effect is seen at the supermarket, （43） the prices of essential items like eggs, meat, and vegetables can change almost weekly. This forces many individuals to （44） their spending habits, often cutting back on entertainment or travel to ensure they can afford their basic requirements.\nOn a larger scale, inflation affects how businesses operate. When the price of raw materials goes up, companies often pass these costs onto consumers. If the situation continues for too long, it can （45） the overall economic growth of a country. Some experts suggest that the best way to survive such periods is to improve financial literacy. By learning how to invest wisely and track every expense, individuals can better protect themselves against the （46） value of their money. Ultimately, overcoming the effects of inflation requires both careful personal planning and effective government policies.",
    "a": 3
   },
   {

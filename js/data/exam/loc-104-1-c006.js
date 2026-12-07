@@ -591,7 +591,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c006'] = {
     "bean"
    ],
    "a": 0,
-   "psg": "Hot pot is an easy way to make a meal during the winter. It’s a favorite meal in Asia. You can choose the food to cook in it and also the 41 of soup you want. You will cook all the food in the soup in the pot. When the soup 42 , you can begin cooking the food. Let the food cook 43 about 10 minutes. When the food is done, use your chopsticks or a spoon to put the food in a bowl. When you eat your food, you can add 44 kinds of sauces. After you eat all the food in the hot pot, don’t forget the soup! It will taste very good after you cook your vegetables and meat in it. A hot pot meal is a good time for friends and family to 45 to eat and talk, so don’t eat quickly!",
+   "psg": "Hot pot is an easy way to make a meal during the winter. It’s a favorite meal in Asia. You can choose the food to cook in it and also the （41） of soup you want. You will cook all the food in the soup in the pot. When the soup （42） , you can begin cooking the food. Let the food cook （43） about 10 minutes. When the food is done, use your chopsticks or a spoon to put the food in a bowl. When you eat your food, you can add （44） kinds of sauces. After you eat all the food in the hot pot, don’t forget the soup! It will taste very good after you cook your vegetables and meat in it. A hot pot meal is a good time for friends and family to （45） to eat and talk, so don’t eat quickly!",
    "exp": "✅ (A) 「the kind of soup」指「湯的種類」，句意為可以選擇要放的食材，也可以選想要的湯底種類，符合火鍋可選湯頭的情境。\n❌ (B) 「race」是種族、賽跑，「the race of soup」語意不通。\n❌ (C) 「meat」是肉，「the meat of soup you want」不合文意，且湯不是用肉來分類。\n❌ (D) 「bean」是豆子，「the bean of soup」語意不通。\n📚 出處：英文克漏字；名詞片語「the kind of + 名詞」（……的種類）"
   },
   {
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c006'] = {
     "boils"
    ],
    "a": 3,
-   "psg": "Hot pot is an easy way to make a meal during the winter. It’s a favorite meal in Asia. You can choose the food to cook in it and also the 41 of soup you want. You will cook all the food in the soup in the pot. When the soup 42 , you can begin cooking the food. Let the food cook 43 about 10 minutes. When the food is done, use your chopsticks or a spoon to put the food in a bowl. When you eat your food, you can add 44 kinds of sauces. After you eat all the food in the hot pot, don’t forget the soup! It will taste very good after you cook your vegetables and meat in it. A hot pot meal is a good time for friends and family to 45 to eat and talk, so don’t eat quickly!",
+   "psg": "Hot pot is an easy way to make a meal during the winter. It’s a favorite meal in Asia. You can choose the food to cook in it and also the （41） of soup you want. You will cook all the food in the soup in the pot. When the soup （42） , you can begin cooking the food. Let the food cook （43） about 10 minutes. When the food is done, use your chopsticks or a spoon to put the food in a bowl. When you eat your food, you can add （44） kinds of sauces. After you eat all the food in the hot pot, don’t forget the soup! It will taste very good after you cook your vegetables and meat in it. A hot pot meal is a good time for friends and family to （45） to eat and talk, so don’t eat quickly!",
    "exp": "✅ (D) 「boil」是沸騰，句意為「湯滾了，就可以開始煮食物」，符合煮火鍋的步驟。\n❌ (A) 「studies」是學習、研究，湯不會讀書，語意不通。\n❌ (B) 「sleeps」是睡覺，用在湯上語意不通。\n❌ (C) 「breathes」是呼吸，用在湯上語意不通。\n📚 出處：英文克漏字；字彙辨析（boil 沸騰）與時間副詞子句 when 用現在式代替未來"
   },
   {
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c006'] = {
     "under"
    ],
    "a": 2,
-   "psg": "Hot pot is an easy way to make a meal during the winter. It’s a favorite meal in Asia. You can choose the food to cook in it and also the 41 of soup you want. You will cook all the food in the soup in the pot. When the soup 42 , you can begin cooking the food. Let the food cook 43 about 10 minutes. When the food is done, use your chopsticks or a spoon to put the food in a bowl. When you eat your food, you can add 44 kinds of sauces. After you eat all the food in the hot pot, don’t forget the soup! It will taste very good after you cook your vegetables and meat in it. A hot pot meal is a good time for friends and family to 45 to eat and talk, so don’t eat quickly!",
+   "psg": "Hot pot is an easy way to make a meal during the winter. It’s a favorite meal in Asia. You can choose the food to cook in it and also the （41） of soup you want. You will cook all the food in the soup in the pot. When the soup （42） , you can begin cooking the food. Let the food cook （43） about 10 minutes. When the food is done, use your chopsticks or a spoon to put the food in a bowl. When you eat your food, you can add （44） kinds of sauces. After you eat all the food in the hot pot, don’t forget the soup! It will taste very good after you cook your vegetables and meat in it. A hot pot meal is a good time for friends and family to （45） to eat and talk, so don’t eat quickly!",
    "exp": "✅ (C) 表示「持續一段時間」用介系詞「for」，「cook for about 10 minutes」即「煮大約 10 分鐘」。\n❌ (A) 「in 10 minutes」表示「10 分鐘後」，與「讓食物煮一段時間」的持續語意不合，且 in 不搭 about 這種持續描述。\n❌ (B) 「on」用於特定日期，如「on Monday」，不能接一段時間長度。\n❌ (D) 「under」表示在……下方或少於，「cook under about 10 minutes」不合語法。\n📚 出處：英文文法；時間介系詞 for（表示持續時間）與 in／on 的用法"
   },
   {
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c006'] = {
     "determined"
    ],
    "a": 1,
-   "psg": "Hot pot is an easy way to make a meal during the winter. It’s a favorite meal in Asia. You can choose the food to cook in it and also the 41 of soup you want. You will cook all the food in the soup in the pot. When the soup 42 , you can begin cooking the food. Let the food cook 43 about 10 minutes. When the food is done, use your chopsticks or a spoon to put the food in a bowl. When you eat your food, you can add 44 kinds of sauces. After you eat all the food in the hot pot, don’t forget the soup! It will taste very good after you cook your vegetables and meat in it. A hot pot meal is a good time for friends and family to 45 to eat and talk, so don’t eat quickly!",
+   "psg": "Hot pot is an easy way to make a meal during the winter. It’s a favorite meal in Asia. You can choose the food to cook in it and also the （41） of soup you want. You will cook all the food in the soup in the pot. When the soup （42） , you can begin cooking the food. Let the food cook （43） about 10 minutes. When the food is done, use your chopsticks or a spoon to put the food in a bowl. When you eat your food, you can add （44） kinds of sauces. After you eat all the food in the hot pot, don’t forget the soup! It will taste very good after you cook your vegetables and meat in it. A hot pot meal is a good time for friends and family to （45） to eat and talk, so don’t eat quickly!",
    "exp": "✅ (B) 「different kinds of sauces」指「各種不同的醬料」，句意為吃的時候可加不同種類的沾醬，最合理。\n❌ (A) 「double」是兩倍的，「double kinds of sauces」語意不通。\n❌ (C) 「direct」是直接的，不能用來修飾醬料種類。\n❌ (D) 「determined」是下定決心的，用來形容人，修飾醬料不合理。\n📚 出處：英文克漏字；形容詞字彙辨析（different kinds of 各種不同的）"
   },
   {
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c006'] = {
     "put together"
    ],
    "a": 0,
-   "psg": "Hot pot is an easy way to make a meal during the winter. It’s a favorite meal in Asia. You can choose the food to cook in it and also the 41 of soup you want. You will cook all the food in the soup in the pot. When the soup 42 , you can begin cooking the food. Let the food cook 43 about 10 minutes. When the food is done, use your chopsticks or a spoon to put the food in a bowl. When you eat your food, you can add 44 kinds of sauces. After you eat all the food in the hot pot, don’t forget the soup! It will taste very good after you cook your vegetables and meat in it. A hot pot meal is a good time for friends and family to 45 to eat and talk, so don’t eat quickly!",
+   "psg": "Hot pot is an easy way to make a meal during the winter. It’s a favorite meal in Asia. You can choose the food to cook in it and also the （41） of soup you want. You will cook all the food in the soup in the pot. When the soup （42） , you can begin cooking the food. Let the food cook （43） about 10 minutes. When the food is done, use your chopsticks or a spoon to put the food in a bowl. When you eat your food, you can add （44） kinds of sauces. After you eat all the food in the hot pot, don’t forget the soup! It will taste very good after you cook your vegetables and meat in it. A hot pot meal is a good time for friends and family to （45） to eat and talk, so don’t eat quickly!",
    "exp": "✅ (A) 「get together」是聚在一起，句意為「火鍋是親友聚在一起吃飯聊天的好時光」，與後文「so don't eat quickly」相呼應。\n❌ (B) 「turn over」是翻轉、移交，和「吃飯聊天」不搭。\n❌ (C) 「come across」是偶然遇見，與親友刻意相聚吃飯的語意不合。\n❌ (D) 「put together」是組合、拼湊，需接受詞，不能用來表示人們相聚。\n📚 出處：英文克漏字；片語動詞辨析（get together 相聚）"
   },
   {

@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Ivre, il s’en est pris à toutes les filles qu’il croisait.",
+   "q": "Ivre, il 【s’en est pris à】 toutes les filles qu’il croisait.",
    "o": [
     "s’est intéressé",
     "s’est attaqué",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "C’est une argumentation qui me paraît impeccable.",
+   "q": "C’est une argumentation qui me paraît 【impeccable】.",
    "o": [
     "mauvaise",
     "médiocre",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l006'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "L’examen prénuptial se pratique dans bon nombre de pays.",
+   "q": "【L’examen prénuptial】 se pratique dans bon nombre de pays.",
    "o": [
     "Il s’agit de la visite médicale à laquelle les futures mamans doivent se soumettre.",
     "Il s’agit de la visite médicale à laquelle les futurs époux doivent se soumettre.",

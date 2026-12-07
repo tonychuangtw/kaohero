@@ -588,7 +588,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic002'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 前句說實境節目沒有演員，後句接著指出節目拍的是真實人物。「Instead」表示改由另一種對象取代前面提到的演員。\n❌ (B) 「Because」引導原因子句，不能在此單獨接逗號使用。\n❌ (C) 「However」表示「然而」，但拍攝真人與沒有演員的說法並無衝突。\n❌ (D) 「Consequently」表示「因此」，後句是在說明拍攝對象，並未推論結果。\n📚 出處：英語篇章連接副詞與替代關係",
-   "psg": "There is an increasing number of reality shows on television. What is a reality show? In these TV programs, there are no actors. 41 , the shows are about real people. In some 42 , the people are trying to win a competition. In 43 shows, the people are trying to change their lives by fixing up their houses or 44 their style of clothing. Many of the reality shows are just people living their daily lives as students or as a family. Some people 45 these programs, especially the ones that show too much about personal lives. However, many other TV viewers love reality show because the characters in them are real people."
+   "psg": "There is an increasing number of reality shows on television. What is a reality show? In these TV programs, there are no actors. （41） , the shows are about real people. In some （42） , the people are trying to win a competition. In （43） shows, the people are trying to change their lives by fixing up their houses or （44） their style of clothing. Many of the reality shows are just people living their daily lives as students or as a family. Some people （45） these programs, especially the ones that show too much about personal lives. However, many other TV viewers love reality show because the characters in them are real people."
   },
   {
    "n": 42,
@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic002'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「in some cases」是「在某些情況下」的慣用語。作者先說有些實境節目以競賽為主，再介紹其他類型。\n❌ (B) 「games」指遊戲或比賽，會把敘述範圍縮成遊戲，無法自然帶出節目類型的分類。\n❌ (C) 「events」指事件或活動，前文沒有特定活動可承接。\n❌ (D) 「actions」指行動，放入後無法表達「在某些情況下」。\n📚 出處：英語慣用語「in some cases」與上下文分類",
-   "psg": "There is an increasing number of reality shows on television. What is a reality show? In these TV programs, there are no actors. 41 , the shows are about real people. In some 42 , the people are trying to win a competition. In 43 shows, the people are trying to change their lives by fixing up their houses or 44 their style of clothing. Many of the reality shows are just people living their daily lives as students or as a family. Some people 45 these programs, especially the ones that show too much about personal lives. However, many other TV viewers love reality show because the characters in them are real people."
+   "psg": "There is an increasing number of reality shows on television. What is a reality show? In these TV programs, there are no actors. （41） , the shows are about real people. In some （42） , the people are trying to win a competition. In （43） shows, the people are trying to change their lives by fixing up their houses or （44） their style of clothing. Many of the reality shows are just people living their daily lives as students or as a family. Some people （45） these programs, especially the ones that show too much about personal lives. However, many other TV viewers love reality show because the characters in them are real people."
   },
   {
    "n": 43,
@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 前句介紹競賽型節目，本句轉談改造生活的節目。「other shows」指「其他節目」，與前文的「some」相呼應。\n❌ (A) 「most shows」意為「大多數節目」，原文只在列舉類型，並未比較多寡。\n❌ (C) 「every」後面須接單數可數名詞，不能直接接「shows」。\n❌ (D) 「another」表示「另一個」，此處若使用，後面應接單數「show」。\n📚 出處：英語限定詞「some、other、every、another」與名詞單複數",
-   "psg": "There is an increasing number of reality shows on television. What is a reality show? In these TV programs, there are no actors. 41 , the shows are about real people. In some 42 , the people are trying to win a competition. In 43 shows, the people are trying to change their lives by fixing up their houses or 44 their style of clothing. Many of the reality shows are just people living their daily lives as students or as a family. Some people 45 these programs, especially the ones that show too much about personal lives. However, many other TV viewers love reality show because the characters in them are real people."
+   "psg": "There is an increasing number of reality shows on television. What is a reality show? In these TV programs, there are no actors. （41） , the shows are about real people. In some （42） , the people are trying to win a competition. In （43） shows, the people are trying to change their lives by fixing up their houses or （44） their style of clothing. Many of the reality shows are just people living their daily lives as students or as a family. Some people （45） these programs, especially the ones that show too much about personal lives. However, many other TV viewers love reality show because the characters in them are real people."
   },
   {
    "n": 44,
@@ -633,7 +633,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 介系詞「by」引出改變生活的兩種方式。「fixing up their houses」與「changing their style of clothing」由「or」連接，共用「by」，兩者都用動名詞。\n❌ (A) 「change」是原形，與前面的「fixing」不平行。\n❌ (B) 「changed」是過去式或過去分詞，不能在此作「by」的受詞。\n❌ (D) 「to change」是不定詞，不符合此處「by」後的並列結構。\n📚 出處：英語「by＋動名詞」與對等連接詞的平行結構",
-   "psg": "There is an increasing number of reality shows on television. What is a reality show? In these TV programs, there are no actors. 41 , the shows are about real people. In some 42 , the people are trying to win a competition. In 43 shows, the people are trying to change their lives by fixing up their houses or 44 their style of clothing. Many of the reality shows are just people living their daily lives as students or as a family. Some people 45 these programs, especially the ones that show too much about personal lives. However, many other TV viewers love reality show because the characters in them are real people."
+   "psg": "There is an increasing number of reality shows on television. What is a reality show? In these TV programs, there are no actors. （41） , the shows are about real people. In some （42） , the people are trying to win a competition. In （43） shows, the people are trying to change their lives by fixing up their houses or （44） their style of clothing. Many of the reality shows are just people living their daily lives as students or as a family. Some people （45） these programs, especially the ones that show too much about personal lives. However, many other TV viewers love reality show because the characters in them are real people."
   },
   {
    "n": 45,
@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic002'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 後句用「However」轉折，說許多其他觀眾喜愛實境節目。可知前句在談不喜歡這類節目的人，尤其是嫌節目揭露太多私生活的人，故選「dislike」。\n❌ (A) 「play」可指播放節目，但無法與後句的喜愛態度形成對比。\n❌ (B) 「enjoy」也表示喜歡，與轉折所需的相反態度不合。\n❌ (C) 「thank」表示感謝，文中沒有向節目致謝的意思。\n📚 出處：英語克漏字的轉折線索與態度動詞",
-   "psg": "There is an increasing number of reality shows on television. What is a reality show? In these TV programs, there are no actors. 41 , the shows are about real people. In some 42 , the people are trying to win a competition. In 43 shows, the people are trying to change their lives by fixing up their houses or 44 their style of clothing. Many of the reality shows are just people living their daily lives as students or as a family. Some people 45 these programs, especially the ones that show too much about personal lives. However, many other TV viewers love reality show because the characters in them are real people."
+   "psg": "There is an increasing number of reality shows on television. What is a reality show? In these TV programs, there are no actors. （41） , the shows are about real people. In some （42） , the people are trying to win a competition. In （43） shows, the people are trying to change their lives by fixing up their houses or （44） their style of clothing. Many of the reality shows are just people living their daily lives as students or as a family. Some people （45） these programs, especially the ones that show too much about personal lives. However, many other TV viewers love reality show because the characters in them are real people."
   },
   {
    "n": 46,

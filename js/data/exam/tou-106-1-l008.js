@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Los colirios sirven para corregir algunos trastornos de los ojos.",
+   "q": "Los colirios sirven para corregir algunos trastornos 【de los ojos】.",
    "o": [
     "ojerosos",
     "ojales",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "¡Qué movida tuve con Luis!",
+   "q": "¡Qué 【movida】 tuve con Luis!",
    "o": [
     "enfado, discusión",
     "tiempo maravilloso",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Con la huelga todo el mundo ha usado su coche y había un atasco monumental.",
+   "q": "Con la huelga todo el mundo ha usado su coche y había un atasco 【monumental】.",
    "o": [
     "de edificio",
     "de historia",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "María siempre ha llevado una vida de color de rosa.",
+   "q": "María siempre ha llevado una 【vida de color de rosa】.",
    "o": [
     "vida sin esperanza",
     "vida monótona",
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l008'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Según el texto, la vivienda no resulta especialmente cara en ＿＿＿ .",
+   "q": "Según el texto, 【la vivienda】 no resulta especialmente cara en ＿＿＿ .",
    "o": [
     "Dublín",
     "las capitales escandinavas",

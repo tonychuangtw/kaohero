@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Công viên địa (1) chất Yeliu (Dã Liễu), nơi sở hữu những tảng đảng (2) với rất nhiều hình thù kỳlạ, những hóa thạch đã (3) có từ rất lâu đợi (4).",
+   "q": "Công viên 【địa】 (1) chất Yeliu (Dã Liễu), nơi sở hữu những tảng 【đảng】 (2) với rất nhiều hình thù kỳlạ, những hóa thạch 【đã】 (3) có từ rất lâu 【đợi】 (4).",
    "o": [
     "(2) và (4) sai",
     "(1) và (4) sai",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Có rất (1) nhiều phương tiện công cộng ở Đài Loan rất tiện ít (2) và đa dạng, nhưng đặt (3) biệtphổ biến là tàu điện ngầm, tiếp đến là hệ thống xe buýt hay tàu cao tốc (4).",
+   "q": "Có 【rất】 (1) nhiều phương tiện công cộng ở Đài Loan rất tiện 【ít】 (2) và đa dạng, nhưng 【đặt】 (3) biệtphổ biến là tàu điện ngầm, tiếp đến là hệ thống xe buýt hay tàu cao 【tốc】 (4).",
    "o": [
     "(2) và (4) sai",
     "(1) và (3) sai",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d014'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Hầu hết các khách (1) sạn ở Đài Loan đều có trang bị các thiết bị cần thiết, nhưng bạn cũng nênchuẩn bị sẵn kem đáng (2) răng, bàn chải đánh răng, dao cạo râu, lượt (3), và các vật dụng cá nhâncần thiết khác (4).",
+   "q": "Hầu hết các 【khách】 (1) sạn ở Đài Loan đều có trang bị các thiết bị cần thiết, nhưng bạn cũng nênchuẩn bị sẵn kem 【đáng】 (2) răng, bàn chải đánh răng, dao cạo râu, 【lượt】 (3), và các vật dụng cá nhâncần thiết 【khác】 (4).",
    "o": [
     "(1) và (2) sai",
     "(2) và (3) sai",

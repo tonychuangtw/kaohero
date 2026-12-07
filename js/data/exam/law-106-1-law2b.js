@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['law-106-1-law2b'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "With regard to interrogating an accused, which of the following is incorrect under R.O.C. Code of Criminal Procedure?",
+   "q": "With regard to interrogating an accused, which of the following is 【incorrect】 under R.O.C. Code of Criminal Procedure?",
    "o": [
     "The accused shall be given an opportunity to explain as to the offense of which he/she is suspected.",
     "The accused shall be interrogated in an earnest manner; any improper means involving violence, threat, inducement, fraud, exhausting interrogation or other improper means shall not be used.",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['law-106-1-law2b'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "With respect to evidence in criminal procedure, which of the following is not correct under R.O.C. Code of Criminal Procedure?",
+   "q": "With respect to evidence in criminal procedure, which of the following 【is not correct】 under R.O.C. Code of Criminal Procedure?",
    "o": [
     "Where confession of an accused shall not be used as the sole basis leading to the conviction of offense(s), necessary evidence other than the confession shall nonetheless be investigated to see if the confession is consistent with facts found.",
     "Where a witness fails to sign an affidavit committing him/her to tell the truth as required by law, his/her testimony so made shall still be admitted as evidence.",
