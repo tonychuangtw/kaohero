@@ -804,7 +804,8 @@ window.APP_EXAM_PAPERS['pha-113-1-ph1'] = {
     "4"
    ],
    "a": 2,
-   "fig": "img/q/113020_305_11_56.webp"
+   "fig": "img/q/113020_305_11_56.webp",
+   "exp": "✅ (C) 圖中為 butyrophenone 類抗精神病藥的骨架：對位氟苯基酮以碳鏈連接 4-羥基-4-(對氯苯基)哌啶的氮。n＝3 時，羰基與鹼性氮之間隔三個碳（丙基鏈），即為 haloperidol。此類藥物的構效關係以三碳鏈活性最高，鏈長改變或加上分支都會降低對多巴胺 D₂ 受體的拮抗活性。\n❌ (A) n＝1 時羰基與氮之間只隔一個碳，鏈過短，芳香酮與鹼性氮的距離不符 D₂ 受體結合所需，抗精神病活性大幅下降。\n❌ (B) n＝2 為 propiophenone 型，比 butyrophenone 少一個碳，鏈長仍不足，活性低於三碳鏈的 haloperidol。\n❌ (D) n＝4 為 valerophenone 型，鏈長超過最適的三碳，芳香酮與鹼性氮距離過遠，活性反而降低。\n📚 出處：藥物化學「抗精神病藥」章；butyrophenone 類（haloperidol）之構效關係。"
   },
   {
    "n": 57,
