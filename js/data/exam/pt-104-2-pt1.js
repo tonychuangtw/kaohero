@@ -1123,7 +1123,8 @@ window.APP_EXAM_PAPERS['pt-104-2-pt1'] = {
     "潛變（creep）與受力放鬆（load relaxation）現象是黏彈性質（viscoelasticity）的主要特徵",
     "應變速度（strain rate）加快，應力應變圖中彈性區的曲線斜率將更陡峭"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 此敘述錯誤。潛變是在「固定負荷」持續作用下，形變隨時間逐漸增加；本題是把肌腱拉到固定長度再回復，控制的是形變量，反覆拉到同一長度時觀察到的是所需張力逐漸下降，屬受力放鬆而非潛變。\n❌ (A) 敘述正確：拉張曲線與回復曲線不重合，兩者間的面積代表以熱等形式散失的能量，即遲滯現象。\n❌ (C) 敘述正確：潛變（定負荷、形變增加）與受力放鬆（定形變、張力下降）都與時間有關，是黏彈性的主要特徵。\n❌ (D) 敘述正確：黏彈性組織對速度敏感，應變速度愈快，組織表現愈硬，彈性區斜率愈陡。\n📚 出處：Nordin & Frankel《Basic Biomechanics of the Musculoskeletal System》肌腱與韌帶生物力學章，黏彈性行為（creep、load relaxation、hysteresis）"
   },
   {
    "n": 80,

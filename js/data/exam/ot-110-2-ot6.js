@@ -843,7 +843,8 @@ window.APP_EXAM_PAPERS['ot-110-2-ot6'] = {
     "跨典範式的次序（cross-paradigmatic order）指可以重整多個後設系統，創造出新的領域，應付先前無法解釋現象的能力",
     "後設系統性的次序（metasystematic order）指可以整合新領域知識，並跨領域應用的能力"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 系統性次序是形式後期的第一階，個體能把多個變項與關係組織成一個系統，界定其中各部分並描述彼此間的關係。四階依序為：系統性、後設系統性、典範式、跨典範式。\n❌ (B) 能比較、對照並整合不同系統，是後設系統性次序（metasystematic order）的能力，不是典範式次序。\n❌ (C) 重整多個後設系統、創造出新的領域（典範）以解釋先前無法解釋的現象，是典範式次序（paradigmatic order）的能力。\n❌ (D) 整合不同領域的典範並跨領域應用，是跨典範式次序（cross-paradigmatic order）的能力；後設系統性次序只到系統之間的比較與整合。\n📚 出處：Commons & Richards 形式後期理論（postformal stages），階層複雜度模式的四個次序"
   },
   {
    "n": 60,

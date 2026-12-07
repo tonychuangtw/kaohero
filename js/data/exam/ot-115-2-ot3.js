@@ -1121,7 +1121,8 @@ window.APP_EXAM_PAPERS['ot-115-2-ot3'] = {
     "AK amputation",
     "BK amputation"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) AE 是 above elbow（肘上截肢）。肱骨位於肩與肘之間，從肱骨一半以下截斷，截斷處仍在肘關節以上，肘關節已喪失，屬肘上截肢，也稱經肱骨截肢（transhumeral amputation）。\n❌ (B) BE 是 below elbow（肘下截肢），截斷處在前臂的橈骨與尺骨，肘關節仍保留。\n❌ (C) AK 是 above knee（膝上截肢），截斷處在股骨，屬下肢截肢。\n❌ (D) BK 是 below knee（膝下截肢），截斷處在脛骨與腓骨，也屬下肢截肢。\n📚 出處：生理障礙職能治療學，上肢截肢與義肢：截肢部位分類（transhumeral、transradial）"
   },
   {
    "n": 80,

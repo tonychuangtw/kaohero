@@ -940,7 +940,8 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "執行頸椎屈曲活動",
     "執行頭部側彎跟旋轉活動到對側"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 頸半棘肌起自上位胸椎橫突，向上內側止於 C2～C5 棘突，走向為「橫突到棘突」，與多裂肌、迴旋肌同屬橫棘肌群（transversospinal group）。\n❌ (A) 它位於頸椎後方的深層背肌，不在前方；頸椎前方的是頸長肌、頭長肌等。\n❌ (C) 肌肉位於屈伸軸後方，雙側收縮產生頸椎伸直，而非屈曲。\n❌ (D) 它止於頸椎棘突，並未附著於頭顱，不直接帶動頭部；單側收縮時可使頸椎轉向對側，但側彎是向同側，不是對側。\n📚 出處：Neumann《Kinesiology of the Musculoskeletal System》中軸骨骼：肌肉與關節交互作用章，橫棘肌群（semispinalis、multifidi、rotators）"
   },
   {
    "n": 67,
