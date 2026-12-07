@@ -613,7 +613,8 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
     "①②③"
    ],
    "a": 2,
-   "fig": "img/q/104020_306_11_43.webp"
+   "fig": "img/q/104020_306_11_43.webp",
+   "exp": "✅ (C) ②③正確。吸入氣的 CO₂ 分壓很低，肺泡內的 CO₂ 主要來自混合靜脈血。通氣／灌流比下降時，每單位血流分得的通氣量減少，肺泡 CO₂ 分壓因而上升。\n❌ (A) ①錯。CO₂ 生成量不變時，肺泡通氣減少會使 CO₂ 滯留，分壓上升。此選項也漏了③。\n❌ (B) ③正確，但①把分壓變化的方向說反，也漏了正確的②。\n❌ (D) ②③成立，但①錯，因此不能全選。\n📚 出處：《West’s Respiratory Physiology》〈Ventilation–Perfusion Relationships〉。"
   },
   {
    "n": 44,
@@ -627,7 +628,8 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
     "Pa＞Pv＞"
    ],
    "a": 3,
-   "fig": "img/q/104020_306_11_44.webp"
+   "fig": "img/q/104020_306_11_44.webp",
+   "exp": "✅ (D) 第三區位於肺底，重力使局部血管內的靜水壓升高。肺動脈壓與肺靜脈壓都高於肺泡壓（PA），血液由動脈端流向靜脈端，故 Pa＞Pv＞PA。\n❌ (A) PA＞Pa＞Pv 是第一區的排列，肺泡壓高到足以壓閉肺泡微血管。\n❌ (B) 此排列把肺泡壓列為最高，也把靜脈壓列在動脈壓之上，與第三區的血流壓差不符。\n❌ (C) Pa＞PA＞Pv 是第二區的排列，肺泡壓介於動脈壓與靜脈壓之間。\n📚 出處：《West’s Respiratory Physiology》〈Blood Flow and Metabolism〉，West 肺血流分區。"
   },
   {
    "n": 45,
