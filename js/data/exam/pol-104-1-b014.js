@@ -726,7 +726,8 @@ window.APP_EXAM_PAPERS['pol-104-1-b014'] = {
     "regarding",
     "assembling"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「ensuring」意為「確保」。句意是消防分隊須評估內外部通行路線是否合適及其狀況，「確保」隨時都能安全進出。逗號後用現在分詞構句，表示前述評估所要達到的結果，語意通順。\n❌ (B) 「concluding」意為「下結論、結束」，受詞「safe access, and egress」（安全進出）不是可以下結論或結束的對象，語意不合。\n❌ (C) 「regarding」意為「關於、視為」，填入後變成「關於安全進出」，無法表達評估路線所要達成的目的。\n❌ (D) 「assembling」意為「集合、組裝」，受詞通常是人員或零件，不能與「safe access」（安全通行）搭配。\n📚 出處：消防專業英文－字彙辨析與分詞構句（ensure 的用法、access and egress 進出動線）。"
   },
   {
    "n": 52,
