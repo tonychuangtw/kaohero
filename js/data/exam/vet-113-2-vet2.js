@@ -207,7 +207,8 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
     "famciclovir"
    ],
    "a": 2,
-   "fig": "img/q/113090_314_22_14.webp"
+   "fig": "img/q/113090_314_22_14.webp",
+   "exp": "✅ (C) Oseltamivir 的活性代謝物抑制流感病毒的神經胺酸酶，使新生病毒難以從感染細胞釋出。犬小病毒本身沒有此酶，oseltamivir 曾用於輔助治療犬小病毒腸炎，臨床療效仍未確立。\n❌ (A) Idoxuridine 是胸苷類似物，會干擾疱疹病毒的 DNA 合成。\n❌ (B) Zidovudine 抑制反轉錄酶，使反轉錄病毒合成的 DNA 鏈停止延長。\n❌ (D) Famciclovir 是 penciclovir 的前驅藥，經活化後抑制疱疹病毒的 DNA 聚合酶。\n📚 出處：流感病毒神經胺酸酶抑制劑與犬小病毒腸炎的輔助治療。[Savigny 與 Macintire 臨床試驗](https://doi.org/10.1111/j.1476-4431.2009.00404.x)、[犬小病毒腸炎抗病毒輔助治療研究](https://doi.org/10.4142/jvs.23139)"
   },
   {
    "n": 15,
@@ -291,7 +292,8 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
     "醫源性內毒素中毒症P P"
    ],
    "a": 0,
-   "fig": "img/q/113090_314_22_20.webp"
+   "fig": "img/q/113090_314_22_20.webp",
+   "exp": "✅ (A) Florfenicol 缺少氯黴素結構中的對位硝基，因此較不會引起氯黴素在人類可造成的特異性、不可逆再生不良性貧血。\n❌ (B) 牛使用 florfenicol 後可出現暫時性食慾下降，嚴重時可見厭食。\n❌ (C) 腹瀉是牛使用 florfenicol 後已有紀錄的腸胃道不良反應。\n❌ (D) 馬若因抗菌藥擾亂腸道菌相而發生嚴重結腸炎，細菌內毒素可經受損黏膜進入血液，造成繼發性內毒素血症。\n📚 出處：醯胺醇類抗菌藥的血液與腸胃道不良反應。[Florfenicol 藥物專論〈Side/Adverse Effects〉](https://cdn.ymaws.com/www.aavpt.org/resource/resmgr/imported/florfenicol.pdf)、[墨爾本大學〈成馬急性結腸炎〉](https://science.unimelb.edu.au/avpg/equine-guidelines/gastrointestinal/acute-colitis)"
   },
   {
    "n": 21,
@@ -305,7 +307,8 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
     "tiamulin"
    ],
    "a": 1,
-   "fig": "img/q/113090_314_22_21.webp"
+   "fig": "img/q/113090_314_22_21.webp",
+   "exp": "✅ (B) 反覆使用 rifampin 會增加腸上皮細胞的 P-醣蛋白。此轉運蛋白將 digoxin 等受質送回腸腔，使進入血液的藥量減少，降低口服生體可用率。\n❌ (A) Lincomycin 屬林可醯胺類，作用於細菌 50S 核糖體，並非典型的 P-醣蛋白誘發劑。\n❌ (C) Tylosin 屬巨環內酯類，主要抑制細菌蛋白質合成，沒有題述的典型誘發作用。\n❌ (D) Tiamulin 的典型交互作用是抑制部分藥物的肝臟代謝，與誘發腸道 P-醣蛋白的機轉不同。\n📚 出處：腸道 P-醣蛋白誘發與口服藥物的生體可用率。[Rifampicin 對腸道 P-醣蛋白誘發作用的藥動學研究](https://doi.org/10.1002/psp4.12807)"
   },
   {
    "n": 22,
