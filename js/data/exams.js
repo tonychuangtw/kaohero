@@ -22214,7 +22214,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "114 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22242,7 +22242,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "114 年第一次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 76,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22298,7 +22298,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "114 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -22438,7 +22438,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "113 年第二次　物理治療基礎學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -22480,7 +22480,7 @@ window.APP_EXAMS = [
   "subjName": "神經疾病物理治療學",
   "label": "113 年第二次　神經疾病物理治療學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22522,7 +22522,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "112 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -22578,7 +22578,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "112 年第一次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -22634,7 +22634,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "112 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -22676,7 +22676,7 @@ window.APP_EXAMS = [
   "subjName": "心肺疾病與小兒疾病物理治療學",
   "label": "112 年第二次　心肺疾病與小兒疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -22802,7 +22802,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "111 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -22858,7 +22858,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "110 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -22900,7 +22900,7 @@ window.APP_EXAMS = [
   "subjName": "神經疾病物理治療學",
   "label": "110 年第一次　神經疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -22914,7 +22914,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "110 年第一次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22970,7 +22970,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "110 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -22998,7 +22998,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "110 年第二次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -23026,7 +23026,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "109 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -23054,7 +23054,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "109 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -23110,7 +23110,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "109 年第二次　物理治療基礎學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -23138,7 +23138,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "109 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -23152,7 +23152,7 @@ window.APP_EXAMS = [
   "subjName": "神經疾病物理治療學",
   "label": "109 年第二次　神經疾病物理治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -23194,7 +23194,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "108 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -23222,7 +23222,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "108 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {

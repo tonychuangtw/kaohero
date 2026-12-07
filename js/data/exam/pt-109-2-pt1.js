@@ -911,7 +911,8 @@ window.APP_EXAM_PAPERS['pt-109-2-pt1'] = {
     "右側頸半棘肌（semispinalis cervicis）",
     "右側頭／頸夾肌（splenius capitis & cervicis）"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 頸半棘肌屬橫突棘肌群，由下方橫突斜向上內側止於上方棘突，單側收縮會把棘突拉向同側，使椎體轉向對側。因此頭頸部向左旋轉時，右側頸半棘肌產生向心收縮。\n❌ (A) 胸鎖乳突肌單側收縮使臉轉向對側，向左旋轉時收縮的是右側。\n❌ (B) 多裂肌同屬橫突棘肌群，使脊椎轉向對側，向左旋轉時收縮的是右側。\n❌ (D) 頭／頸夾肌使頭頸轉向同側，向左旋轉時收縮的是左側。\n📚 出處：Neumann《Kinesiology of the Musculoskeletal System》中軸骨骼肌肉章（頭頸部旋轉肌群）"
   },
   {
    "n": 65,
