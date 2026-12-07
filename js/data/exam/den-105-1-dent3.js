@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "gingivalis, T. forsythia等牙周致病菌造成口臭，是因為會產生？P.",
+   "q": "P. gingivalis, T. forsythia等牙周致病菌造成口臭，是因為會產生？",
    "o": [
     "Ammonia",
     "Volatile sulfide compounds",

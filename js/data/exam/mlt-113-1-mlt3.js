@@ -706,11 +706,11 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "密封之 blood gas 血液檢體，若放在室溫下過久會發生下列何種變化？p p",
+   "q": "密封之 blood gas 血液檢體，若放在室溫下過久會發生下列何種變化？",
    "o": [
-    "O2上升， CO2下降，pH下降",
-    "pO2上升，pCO2上升，pH上升p p",
-    "O2下降， CO2下降，pH上升",
+    "pO₂上升，pCO₂下降，pH下降",
+    "pO₂上升，pCO₂上升，pH上升",
+    "pO₂下降，pCO₂下降，pH上升",
     "pO₂下降，pCO₂上升，pH下降"
    ],
    "a": 3,

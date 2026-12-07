@@ -739,7 +739,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "某藥物在體內之藥物動力學遵循二室分室模式，已知該藥的排除速率常數（elimination rate constant）k=0.4 h-1，該藥的中央室分布體積（V ）是5 L，而擬似分布體積（V ）是40 L，則該藥的清除率是多少L/h？p D",
+   "q": "某藥物在體內之藥物動力學遵循二室分室模式，已知該藥的排除速率常數（elimination rate constant）k=0.4 h⁻¹，該藥的中央室分布體積（Vp）是5 L，而擬似分布體積（V_D）是40 L，則該藥的清除率是多少L/h？",
    "o": [
     "2",
     "4",

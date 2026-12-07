@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusb019'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "根據視訊壓縮標準 H.263，圖示裡的方格代表一個巨集區塊（Macroblock），中間方格的移動向量 MV（motion vector）是根據由鄰近三個巨集區塊的移動向量進行預測編碼。下列那一個移動向量是上述的三個之一？MV1 MV2 MV3MV4 MV MV5MV6 MV7 MV8",
+   "q": "根據視訊壓縮標準 H.263，圖示裡的方格代表一個巨集區塊（Macroblock），中間方格的移動向量 MV（motion vector）是根據由鄰近三個巨集區塊的移動向量進行預測編碼。下列那一個移動向量是上述的三個之一？",
    "o": [
     "MV1",
     "MV3",

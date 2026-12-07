@@ -187,12 +187,12 @@ window.APP_EXAM_PAPERS['pha-115-2-ph4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何種吸入劑，最不會產生鵝口瘡？®",
+   "q": "下列何種吸入劑，最不會產生鵝口瘡？",
    "o": [
-    "Pulmicort Flexhaler （budesonide）®",
-    "Symbicort Turbuhaler （budesonide＋formoterol）®",
-    "Atrovent HFA （ipratropium bromide HFA）inhalation aerosol®",
-    "QVAR RediHaler （beclomethasone dipropionate HFA）"
+    "Pulmicort Flexhaler®（budesonide）",
+    "Symbicort Turbuhaler®（budesonide＋formoterol）",
+    "Atrovent HFA®（ipratropium bromide HFA）inhalation aerosol",
+    "QVAR RediHaler®（beclomethasone dipropionate HFA）"
    ],
    "a": 2,
    "exp": "✅ (C) Atrovent 的成分 ipratropium 是抗膽鹼藥而非皮質類固醇，不會抑制口咽部的局部免疫，因此最不會引起念珠菌感染造成的鵝口瘡。\n❌ (A) Pulmicort 的成分 budesonide 是吸入型類固醇，沉積在口咽會增加念珠菌感染風險。\n❌ (B) Symbicort 含 budesonide，同樣有此風險。\n❌ (D) QVAR 的成分 beclomethasone 也是吸入型類固醇，用後須漱口以降低鵝口瘡發生率。\n📚 出處：吸入型類固醇的局部副作用與衛教（用後漱口、使用吸藥輔助艙），臨床藥物治療學。"

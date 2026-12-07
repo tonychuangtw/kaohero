@@ -325,7 +325,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列那一因素對袋瓣式甦醒器（bag-valve resuscitators）的潮氣容積（V ）影響最小？T",
+   "q": "下列那一因素對袋瓣式甦醒器（bag-valve resuscitators）的潮氣容積（V_T）影響最小？",
    "o": [
     "甦醒器的廠牌",
     "操作者的技巧",

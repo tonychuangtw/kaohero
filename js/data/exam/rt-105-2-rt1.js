@@ -878,7 +878,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "36歲雙側肺炎病人PaO₂ = 40 mm Hg，插管使用FiO₂ = 1.0後，動脈血PaO₂ = 145 mm Hg、PaCO₂ = 42 mm Hg、pH =7.39、SaO₂ = 100%、Hb = 13 g/dL、P O₂ = 34 mm Hg、S O₂ = 0.63，經計算CćO₂ = 19.43 mL/dL、CaO₂ = 17.86mL/dL、C O₂ = 11.08 mL/dL，下列何者為分流估計值？［CćO₂：end-capillary oxygen content］",
+   "q": "36歲雙側肺炎病人PaO₂ = 40 mm Hg，插管使用FiO₂ = 1.0後，動脈血PaO₂ = 145 mm Hg、PaCO₂ = 42 mm Hg、pH =7.39、SaO₂ = 100%、Hb = 13 g/dL、Pv̄O₂ = 34 mm Hg、Sv̄O₂ = 0.63，經計算CćO₂ = 19.43 mL/dL、CaO₂ = 17.86mL/dL、Cv̄O₂ = 11.08 mL/dL，下列何者為分流估計值？［CćO₂：end-capillary oxygen content］",
    "o": [
     "5 %",
     "10 %",

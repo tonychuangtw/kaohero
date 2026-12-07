@@ -763,9 +763,9 @@ window.APP_EXAM_PAPERS['pha-112-2-ph2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列生藥基原植物及其活性成分之配對，何者錯誤？－",
+   "q": "下列生藥基原植物及其活性成分之配對，何者錯誤？",
    "o": [
-    "Melilotus officinalis dicumarol",
+    "Melilotus officinalis－dicumarol",
     "Silybum marianum－silybin",
     "Podophyllum peltatum－etoposide",
     "Echinacea angustifolia－chicoric acid"

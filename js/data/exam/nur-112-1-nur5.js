@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['nur-112-1-nur5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有關情緒穩定劑 Valproic Acid（Depakine ）的敘述，下列何者正確？®",
+   "q": "有關情緒穩定劑 Valproic Acid（Depakine®）的敘述，下列何者正確？",
    "o": [
     "主要用於預防鬱症的治療",
     "常見皮膚紅疹的過敏反應，但少有體重增加的副作用",

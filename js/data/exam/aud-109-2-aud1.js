@@ -480,11 +480,11 @@ window.APP_EXAM_PAPERS['aud-109-2-aud1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "聲音單位以音強（intensity）或音壓（pressure）來表示 0 dB IL（intensity level）或 0 dB SPL（sound，下列數值何者錯誤？pressure level）",
+   "q": "聲音單位以音強（intensity）或音壓（pressure）來表示 0 dB IL（intensity level）或 0 dB SPL（sound pressure level），下列數值何者錯誤？",
    "o": [
-    "10-16（watt/cm2）",
-    "10-12（watt/m2）",
-    "0.002（dynes/cm2）",
+    "10⁻¹⁶（watt/cm²）",
+    "10⁻¹²（watt/m²）",
+    "0.002（dynes/cm²）",
     "20 μPa（micropascal）"
    ],
    "a": 2,

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['nur-113-3-nur5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "有關鋰鹽 Lithium（Lidin ）的敘述，下列何者最正確？®",
+   "q": "有關鋰鹽 Lithium（Lidin®）的敘述，下列何者最正確？",
    "o": [
     "主要是促進躁症病人腦部兒茶酚胺（catecholamine）的分泌及活化",
     "口服用藥只需服用大約 2 天，療效通常就非常明顯與穩定",

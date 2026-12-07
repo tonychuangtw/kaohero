@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['nur-112-3-nur5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "病人主要服用的精神科藥物為 clozapine（Clozaril ），下列敘述何者正確？®",
+   "q": "病人主要服用的精神科藥物為 clozapine（Clozaril®），下列敘述何者正確？",
    "o": [
     "此藥最常見嚴重致命副作用是史蒂文強森症候群（Steven-Johnson syndrome）",
     "用藥後，病人血糖會下降",

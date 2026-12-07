@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e021'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "根據以下市場供需圖，S 表示市場供給，D 表示市場需求。若政府訂定價格下限 0B，則因此所引起的絕對損失（dead-weight loss）可用那一塊面積表示？價格SAI JBC NKE MFD0 Q 數量",
+   "q": "根據以下市場供需圖，S 表示市場供給，D 表示市場需求。若政府訂定價格下限 0B，則因此所引起的絕對損失（dead-weight loss）可用那一塊面積表示？",
    "o": [
     "三角形 ABI",
     "三角形 EMF",

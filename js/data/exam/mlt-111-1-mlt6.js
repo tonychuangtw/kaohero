@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "關於Mycobacterium spp.之敘述，下列何者正確？、",
+   "q": "關於Mycobacterium spp.之敘述，下列何者正確？",
    "o": [
     "M. tuberculosis complex包含M. bovis M. microti 等",
     "M. tuberculosis感染，可引起Hansen disease",

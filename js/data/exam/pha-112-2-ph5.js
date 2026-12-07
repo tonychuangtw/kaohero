@@ -876,9 +876,9 @@ window.APP_EXAM_PAPERS['pha-112-2-ph5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "有關lipid-lowering drugs的機轉和對於血脂的主要影響，下列配對何者最適合？－",
+   "q": "有關lipid-lowering drugs的機轉和對於血脂的主要影響，下列配對何者最適合？",
    "o": [
-    "alirocumab PCSK9 inhibitor，降低TG",
+    "alirocumab－PCSK9 inhibitor，降低TG",
     "rosuvastatin－HMG-CoA reductase inhibitor，降低LDL-C",
     "ezetimibe－NPC1L1 inhibitor，提高HDL-C",
     "lomitapide－microsomal TG transfer protein (MTP) inhibitor，降低TG"

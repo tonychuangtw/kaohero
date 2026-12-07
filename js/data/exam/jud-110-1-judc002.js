@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['jud-110-1-judc002'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "內閣制的國會無任一政黨取得過半席位時，由二個以上政黨所聯合組成的政府，稱為「聯合內閣」 （Coalition。關於聯合內閣（Coalition cabinet）制度之敘述，下列何者錯誤？cabinet）",
+   "q": "內閣制的國會無任一政黨取得過半席位時，由二個以上政黨所聯合組成的政府，稱為「聯合內閣」（Coalition cabinet）。關於聯合內閣（Coalition cabinet）制度之敘述，下列何者錯誤？",
    "o": [
     "內閣較不穩定，並有倒閣的危機",
     "不同政黨間政策責任劃分不明",

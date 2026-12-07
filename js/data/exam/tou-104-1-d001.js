@@ -996,7 +996,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d001'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "搭乘計程車時，下圖位置尊卑順序，何者正確？司機 AB C DABCD BCDA CDBA DBCA",
+   "q": "搭乘計程車時，下圖位置尊卑順序，何者正確？",
    "o": [
     "",
     "",

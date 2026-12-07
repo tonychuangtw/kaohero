@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['nur-114-3-nur3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "有關肺栓塞病人使用 Warfarin（Coumadin ）治療期間之護理指導，下列敘述何者最不適當？®",
+   "q": "有關肺栓塞病人使用 Warfarin（Coumadin®）治療期間之護理指導，下列敘述何者最不適當？",
    "o": [
     "需監測凝血酶原時間（PT）",
     "避免食用富含維生素 K 的食物",

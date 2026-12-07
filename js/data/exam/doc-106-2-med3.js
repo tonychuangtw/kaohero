@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位病人血液氣體分析顯示pH 7.51，P CO 49 mmHg，HCO - 38 mmol/L，下列何者正確？ a 2 3",
+   "q": "一位病人血液氣體分析顯示pH 7.51，PaCO₂ 49 mmHg，HCO₃⁻ 38 mmol/L，下列何者正確？",
    "o": [
     "代謝性酸中毒（酸血症）",
     "代謝性鹼中毒",

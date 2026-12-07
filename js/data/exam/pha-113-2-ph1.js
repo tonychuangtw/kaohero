@@ -679,9 +679,9 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "局部麻醉劑具有下列何種性質，可使其作用變快，毒性變低？K",
+   "q": "局部麻醉劑具有下列何種性質，可使其作用變快，毒性變低？",
    "o": [
-    "高脂溶性，高p a值",
+    "高脂溶性，高pKa值",
     "低脂溶性，低pKa值",
     "高脂溶性，低pKa值",
     "低脂溶性，高pKa值"
@@ -693,9 +693,9 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列有關morphine的敘述，何者錯誤？N N",
+   "q": "下列有關morphine的敘述，何者錯誤？",
    "o": [
-    "-methyl以 -phenethyl取代，會增加鎮痛活性",
+    "N-methyl以N-phenethyl取代，會增加鎮痛活性",
     "14β導入OH基後，極性增加而不易穿過BBB，導致鎮痛活性降低",
     "成癮性（addiction）與其在mu受體的作用相關",
     "便秘的副作用不產生耐受性，長期使用需特別注意"

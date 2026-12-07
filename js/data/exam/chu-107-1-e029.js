@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e029'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一個 OP AMP 的輸出的上下限為 ± 10 V，迴轉率（slew rate）為 1 V/μs，單增益頻寬 ft = 1 MHz。若輸出電壓為如圖所示之三角波（triangle wave），所能操作的最大頻率最接近下列何值？電壓, V5V時間 tT-5 V",
+   "q": "一個 OP AMP 的輸出的上下限為 ± 10 V，迴轉率（slew rate）為 1 V/μs，單增益頻寬 ft = 1 MHz。若輸出電壓為如圖所示之三角波（triangle wave），所能操作的最大頻率最接近下列何值？",
    "o": [
     "5 kHz",
     "50 kHz",

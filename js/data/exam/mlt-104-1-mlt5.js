@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "meningitidis引起腦膜炎，檢查腦脊髓液的結果，最有可能發現下列何者數量增多？N.",
+   "q": "N. meningitidis引起腦膜炎，檢查腦脊髓液的結果，最有可能發現下列何者數量增多？",
    "o": [
     "嗜中性白血球",
     "漿細胞",

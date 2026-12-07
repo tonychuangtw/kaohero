@@ -103,9 +103,9 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是電化學電池的電位差計算公式？E",
+   "q": "下列何者是電化學電池的電位差計算公式？",
    "o": [
-    "cell = E₀ – log[(Ecathode + Eanode)/2]",
+    "Ecell = E₀ – log[(Ecathode + Eanode)/2]",
     "Ecell = E₀ + log[(Ecathode + Eanode)/Eanode]",
     "Ecell = Eanode – Ecathode",
     "Ecell = Ecathode – Eanode"
@@ -1091,9 +1091,9 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是中藥當歸的主要成分？n",
+   "q": "下列何者不是中藥當歸的主要成分？",
    "o": [
-    "-butyl benzoate",
+    "n-butyl benzoate",
     "ligustilide",
     "ferulic acid",
     "butylidene phthalide"

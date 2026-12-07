@@ -257,12 +257,12 @@ window.APP_EXAM_PAPERS['pha-114-2-ph5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺疾病病人若其症狀少，但屬較高風險時，下列何種治療最適當？®",
+   "q": "慢性阻塞性肺疾病病人若其症狀少，但屬較高風險時，下列何種治療最適當？",
    "o": [
-    "Berotec MDI（fenoterol）® ®",
-    "Seebri Breezhaler （glycopyrronium bromide）® ®",
-    "Seretide Evohaler （salmeterol xinafoate, fluticasone propionate）® ®",
-    "Striverdi Respimat （olodaterol）"
+    "Berotec® MDI（fenoterol）",
+    "Seebri® Breezhaler®（glycopyrronium bromide）",
+    "Seretide® Evohaler®（salmeterol xinafoate, fluticasone propionate）",
+    "Striverdi® Respimat®（olodaterol）"
    ],
    "a": 1,
    "exp": "✅ (B) 「症狀少但風險高」的病人，治療重點在預防急性惡化而非緩解症狀；長效抗膽鹼藥（glycopyrronium）在此有最好的實證，是這一組的建議起始用藥。\n❌ (A) fenoterol 是短效 β2 致效劑，只能作為需要時使用。\n❌ (C) 吸入型類固醇加長效 β2 致效劑的複方不是慢性阻塞性肺病的首選起始治療，且增加肺炎風險。\n❌ (D) olodaterol 是單方長效 β2 致效劑，預防惡化的效果不及長效抗膽鹼藥。\n📚 出處：慢性阻塞性肺病依症狀與風險分組的起始用藥，臨床藥物治療學。"

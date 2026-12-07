@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['tcm-102-1-cmc3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "附圖為肩部核磁共振的冠狀斜向（coronal oblique）某一切面影像，其中以白色星狀標示的結構為何？肱骨",
+   "q": "附圖為肩部核磁共振的冠狀斜向（coronal oblique）某一切面影像，其中以白色星狀標示的結構為何？",
    "o": [
     "三角肌（deltoid）",
     "棘上肌（supraspinatus）",

@@ -890,9 +890,9 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌較不常引發細菌性腦膜炎？Streptococcus agalactiae）",
+   "q": "下列何種細菌較不常引發細菌性腦膜炎？",
    "o": [
-    "B型鏈球菌（",
+    "B型鏈球菌（Streptococcus agalactiae）",
     "肺炎鏈球菌（Streptococcus pneumoniae）",
     "腦膜炎雙球菌（Neisseria meningitidis）",
     "嗜麥芽窄食單胞菌（Stenotrophomonas maltophilia）"

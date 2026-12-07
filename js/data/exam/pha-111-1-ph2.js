@@ -583,9 +583,9 @@ window.APP_EXAM_PAPERS['pha-111-1-ph2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列生藥與主成分分類之配對，何者錯誤？－",
+   "q": "下列生藥與主成分分類之配對，何者錯誤？",
    "o": [
-    "Claviceps purpurea ergot alkaloid",
+    "Claviceps purpurea－ergot alkaloid",
     "Eucalyptus globulus－sesquiterpene",
     "Strophanthus sarmentosus－cardiac glycoside",
     "Papaver somniferum－benzylisoquinoline alkaloid"

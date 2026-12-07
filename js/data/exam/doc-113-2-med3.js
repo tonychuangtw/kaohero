@@ -920,9 +920,9 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "引起社區型肺炎的菌種，常與特殊的旅遊史或接觸史有關，下列配對何者錯誤？ Pseudomonas aeruginosa",
+   "q": "引起社區型肺炎的菌種，常與特殊的旅遊史或接觸史有關，下列配對何者錯誤？",
    "o": [
-    "structural lung disease —",
+    "structural lung disease — Pseudomonas aeruginosa",
     "在發病前二週內住過旅館或郵輪 — Acinetobacter spp.",
     "近期接觸過鳥 — Chlamydia psittaci",
     "近期接觸過羊 — Coxiella burnetii"

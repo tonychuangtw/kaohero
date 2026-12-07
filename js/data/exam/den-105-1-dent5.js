@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "C 纖維外，以下神經纖維中，何者與傷害受器（nociceptor）有關？除",
+   "q": "除 C 纖維外，以下神經纖維中，何者與傷害受器（nociceptor）有關？",
    "o": [
     "Aα",
     "Aβ",

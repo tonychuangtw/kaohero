@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['nur-113-3-nur3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "有關化學藥品 vincristine（Oncovin ）輸注之藥物準備過程，下列何者不適當？®",
+   "q": "有關化學藥品 vincristine（Oncovin®）輸注之藥物準備過程，下列何者不適當？",
    "o": [
     "穿戴護目鏡、手套、口罩、防水長隔離衣",
     "核對化學藥品上之藥物標籤",

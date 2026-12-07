@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Chlorpromazine與D ，D ，α 及5-HT 等4種受體結合的能力，若依由強至弱排序，其正確順序為何？1 2 1 2A",
+   "q": "Chlorpromazine與D₁，D₂，α₁及5-HT2A等4種受體結合的能力，若依由強至弱排序，其正確順序為何？",
    "o": [
     "D₂ > D₁ > α₁ > 5-HT2A",
     "α₁ = 5-HT2A > D₂ > D₁",

@@ -231,9 +231,9 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "1960年代，科學家發現的費城染色體（Philadelphia chromosome）是指下列那兩種基因的融合（fusion）？與",
+   "q": "1960年代，科學家發現的費城染色體（Philadelphia chromosome）是指下列那兩種基因的融合（fusion）？",
    "o": [
-    "AML1 ETO",
+    "AML1與ETO",
     "BCR與ABL1",
     "PML與RARα",
     "NUP98與HOXA9"

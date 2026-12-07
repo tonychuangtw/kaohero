@@ -1042,9 +1042,9 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "在競爭性抑制劑（competitive inhibitor）的存在下，下列何項是可預期的Michaelis-Menten酵素動力學 變化？ V K",
+   "q": "在競爭性抑制劑（competitive inhibitor）的存在下，下列何項是可預期的Michaelis-Menten酵素動力學變化？",
    "o": [
-    "max下降， M下降",
+    "Vmax下降，KM下降",
     "Vmax不變，KM下降",
     "Vmax下降，KM上升",
     "Vmax不變，KM上升"

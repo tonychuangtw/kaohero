@@ -547,12 +547,12 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列核醫造影藥物，何者最適合用於觀察腎臟型態（morphology）？99m",
+   "q": "下列核醫造影藥物，何者最適合用於觀察腎臟型態（morphology）？",
    "o": [
-    "Tc-DTPA99m",
-    "Tc-DMSA",
-    "99mTc-MAG3",
-    "99mTc-MAA"
+    "⁹⁹ᵐTc-DTPA",
+    "⁹⁹ᵐTc-DMSA",
+    "⁹⁹ᵐTc-MAG3",
+    "⁹⁹ᵐTc-MAA"
    ],
    "a": 1,
    "exp": "✅ (B) ⁹⁹ᵐTc-DMSA 可在腎皮質近端小管細胞滯留，延遲影像能清楚描繪腎外形、皮質缺損及瘢痕。\n❌ (A) DTPA 經腎絲球過濾，主要用於動態腎圖及過濾率評估。\n❌ (C) MAG3 經腎小管分泌，適合觀察引流與相對腎功能。\n❌ (D) MAA 顆粒主要停在肺微血管，用於肺灌流造影。\n📚 出處：DMSA 靜態腎皮質造影與腎臟形態評估"

@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "設 f ( x) = ⎨ ，求其傅立葉轉換（Fourier transform）中 fˆ (ω ) = ∫−∞ f ( x)e dx 為何？⎩0, 其他 2π1 sin 2ω sin 2ω",
+   "q": "設 f ( x) = ⎨ ，求其傅立葉轉換（Fourier transform）中 fˆ (ω ) = ∫−∞ f ( x)e dx 為何？",
    "o": [
     "",
     "",

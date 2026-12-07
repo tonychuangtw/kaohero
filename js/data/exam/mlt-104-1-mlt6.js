@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Actinobacillus 屬中，從人分離到最主要的細菌為下列何者？在",
+   "q": "在 Actinobacillus 屬中，從人分離到最主要的細菌為下列何者？",
    "o": [
     "A. actinomycetemcomitans",
     "A. hominis",

@@ -922,9 +922,9 @@ window.APP_EXAM_PAPERS['pha-113-2-ph2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "有關中藥成分spinosin之敘述，下列何者錯誤？O",
+   "q": "有關中藥成分spinosin之敘述，下列何者錯誤？",
    "o": [
-    "為 -glycosides",
+    "為O-glycosides",
     "具鎮靜作用",
     "具flavone架構",
     "存在於Jujubae Fructus"
