@@ -56,7 +56,8 @@ window.APP_EXAM_PAPERS['den-103-1-dent2'] = {
     "牛型齒（taurodontism）"
    ],
    "a": 1,
-   "fig": "img/q/103020_301_22_3.webp"
+   "fig": "img/q/103020_301_22_3.webp",
+   "exp": "✅ (B) 側門齒牙冠內有一條襯著高密度牙釉質的凹陷，由舌側小窩向根方延伸，末端呈水滴狀，看似牙齒中包著另一顆小牙，即齒中齒（dens invaginatus）。上顎側門齒是最好發的牙位，易早期感染牙髓。\n❌ (A) 齒上齒（dens evaginatus）是牙釉質向外突起的結節，多在小臼齒咬合面；本圖是向內凹陷。\n❌ (C) 爪形咬頭是由前牙舌側隆突向切端伸出的額外咬頭，X 光多呈重疊於牙冠上的 V 形不透過影像，不會有伸入牙根方向的內襯牙釉質腔。\n❌ (D) 牛型齒是多根牙牙髓腔縱向加長、根分叉下移，見於大臼齒，不符合單根的側門齒。\n📚 出處：Neville, Oral and Maxillofacial Pathology，牙齒異常章節（dens invaginatus）"
   },
   {
    "n": 4,

@@ -351,7 +351,8 @@ window.APP_EXAM_PAPERS['den-104-2-dent6'] = {
     "S x ④"
    ],
    "a": 1,
-   "fig": "img/q/104090_304_66_24.webp"
+   "fig": "img/q/104090_304_66_24.webp",
+   "exp": "✅ (B) 彈性材料三性質的關係為：強度（strength）＝剛性（stiffness）× 範圍（range）。曲線直線段的斜率 S 即剛性；範圍是變形到降伏點（0.1% 永久變形，圖中 b 點）為止的撓曲量，即②，故強度＝S × ②。\n❌ (A) ①是加力超過降伏點至 c 點後，卸力時沿平行虛線可回彈的距離，即回彈量（springback），不是公式中的 range。\n❌ (C) ③是降伏點 b 到斷裂點 d 之間的變形量，屬塑性變形區，反映可成形性（formability），已不適用 S 的線性關係。\n❌ (D) ④是到斷裂為止的整段變形量，包含塑性變形；此區曲線已偏離直線，乘上 S 會高估強度。\n📚 出處：Proffit, Contemporary Orthodontics，矯正力控制的機械原理章節（strength＝stiffness × range）"
   },
   {
    "n": 25,

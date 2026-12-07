@@ -238,7 +238,8 @@ window.APP_EXAM_PAPERS['den-106-1-dent6'] = {
     "1與3夾角的補角"
    ],
    "a": 0,
-   "fig": "img/q/106020_304_66_16.webp"
+   "fig": "img/q/106020_304_66_16.webp",
+   "exp": "✅ (A) IMPA（incisor mandibular plane angle）是下顎門齒長軸與下顎平面的夾角。圖中線 1 為下顎門齒長軸、線 2 為下顎平面，故為 1 與 2 所成的角度，Tweed 的理想值約 90°。\n❌ (B) 線 2（下顎平面）與線 3（Frankfort 平面）的夾角是 FMA，理想值約 25°。\n❌ (C) 線 1（下顎門齒長軸）與線 3（Frankfort 平面）的夾角是 FMIA，理想值約 65°。\n❌ (D) 1 與 3 夾角的補角仍是門齒對 Frankfort 平面的關係，與下顎平面無關，不是 IMPA。三角形三內角 FMA＋FMIA＋IMPA＝180°。\n📚 出處：Proffit, Contemporary Orthodontics，測顱分析章節（Tweed triangle：FMA、FMIA、IMPA）"
   },
   {
    "n": 17,

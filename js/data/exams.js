@@ -11868,7 +11868,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "106 年第一次　牙醫學（四）",
   "n": 80,
-  "exp": 76,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -11896,7 +11896,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（六）",
   "label": "106 年第一次　牙醫學（六）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -12036,7 +12036,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "105 年第一次　牙醫學（四）",
   "n": 80,
-  "exp": 77,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -12120,7 +12120,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "105 年第二次　牙醫學（四）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -12148,7 +12148,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（六）",
   "label": "105 年第二次　牙醫學（六）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -12204,7 +12204,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "104 年第一次　牙醫學（四）",
   "n": 80,
-  "exp": 76,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -12246,7 +12246,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（一）",
   "label": "104 年第二次　牙醫學（一）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -12260,7 +12260,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（二）",
   "label": "104 年第二次　牙醫學（二）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -12274,7 +12274,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（三）",
   "label": "104 年第二次　牙醫學（三）",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -12288,7 +12288,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "104 年第二次　牙醫學（四）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -12316,7 +12316,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（六）",
   "label": "104 年第二次　牙醫學（六）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -12330,7 +12330,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（一）",
   "label": "103 年第一次　牙醫學（一）",
   "n": 80,
-  "exp": 76,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -12344,7 +12344,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（二）",
   "label": "103 年第一次　牙醫學（二）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -12358,7 +12358,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（三）",
   "label": "103 年第一次　牙醫學（三）",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -12372,7 +12372,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "103 年第一次　牙醫學（四）",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -12400,7 +12400,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（六）",
   "label": "103 年第一次　牙醫學（六）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -12456,7 +12456,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "103 年第二次　牙醫學（四）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -12484,7 +12484,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（六）",
   "label": "103 年第二次　牙醫學（六）",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -12568,7 +12568,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（六）",
   "label": "102 年第一次　牙醫學（六）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -12610,7 +12610,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（三）",
   "label": "102 年第二次　牙醫學（三）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -12624,7 +12624,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "102 年第二次　牙醫學（四）",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -12638,7 +12638,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（五）",
   "label": "102 年第二次　牙醫學（五）",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {

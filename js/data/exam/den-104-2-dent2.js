@@ -365,7 +365,8 @@ window.APP_EXAM_PAPERS['den-104-2-dent2'] = {
     "Globulomaxillary cyst"
    ],
    "a": 3,
-   "fig": "img/q/104090_303_22_25.webp"
+   "fig": "img/q/104090_303_22_25.webp",
+   "exp": "✅ (D) 球狀上顎囊腫（globulomaxillary cyst）依定義位於上顎側門齒與犬齒牙根之間。本片為下顎犬齒與小臼齒區，牙冠在上、牙根朝下，病灶在兩牙根之間，部位就不符，因此最不可能。\n❌ (A) 造釉細胞瘤好發於下顎，早期或小型病灶可呈單房性、邊界清楚的透過影像，出現在牙根之間仍須列入鑑別。\n❌ (B) 側方牙周囊腫最典型的位置就是下顎犬齒至小臼齒區的牙根側面，呈邊界清楚的透過影像，與本片十分吻合。\n❌ (C) 齒源性角化囊腫可發生於下顎任何部位，有時位於牙根側面，影像可與側方牙周囊腫相同，須靠切片區分。\n📚 出處：Neville, Oral and Maxillofacial Pathology，發育性囊腫章節（globulomaxillary cyst）與齒源性囊腫章節（lateral periodontal cyst）"
   },
   {
    "n": 26,
