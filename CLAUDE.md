@@ -3,13 +3,16 @@
 這是 `claude-telegram@kaohero` 線的 workdir（bot 由 Tony 於 2026-09-09 開設）。
 2026-09-09 從 chinese 線分出：chinese 專心 K12Review／LanExamMock／補習複習，本線專責考英雄。
 
-## 撰寫引擎最高優先規則（2026-11-10 08:37 Tony）
+## 撰寫引擎：線誰當班就誰寫（2026-12-07 Tony TG 4774，shared.md §13）
 
-**2026-12-07 現況（主頻道 TG 4769 Tony 選 B）**：exp-worker 停用 codex，改 Claude 訂閱 1 條（`tools/exp-engine.sh claude --par 1`）。codex 週額度 12/11 重置後也不要自己切回，等 Tony 說。
+Tony：「之後哪個當班那條線就都當班的寫…要換另一個AI寫. 就直接把當班的也切過去」。詳解、申論參考、勘誤都一樣，批次沒有自己的引擎設定。
 
-**2026-12-02 更新（TG 1545 Tony「讓claude寫」）**：選擇題 exp-worker 可切 claude（`tools/exp-engine.sh claude`，本機 claude -p、只走訂閱 `CLAUDE_CREDIT=off`，不用 API 贈額）；codex 照舊可用。agy／deepseek／openai 仍擋。司法特考 223 卷起改由 Claude 寫。
-
-本線以後一律由 Codex 撰寫，包含詳解、申論參考與勘誤；使用既有 Codex 訂閱登入，不用 API 贈額、不自動換 Claude／Gemini／DeepSeek。選擇題 exp-worker 固定 codex，brain 負責選題、驗證、提交部署，runner 的 tools/exp-codex.py 逐卷呼叫 Codex，回傳 JSON 再驗證題號完整性。下方較早的 Claude 預設與週五切回規則已被本條取代。舊 exp-batch／note-batch／essay-ref-batch 已停用，其他撰寫由 Codex 線本體處理。
+- exp-worker 每卷開始前讀 `line-engine.sh kaohero --check` 的「現在由：」，線切了就跟著換並在頻道講一句，不用重啟；查不到就等，不猜
+- 要換 AI 寫：Tony 在本線 `/engine claude|codex|gemini`。⛔ 不替批次另外指定引擎；`EXP_ENGINE` 只在 `--dry` 試跑或測試（`EXP_STATE`）有效
+- 一律用訂閱，不用 API 贈額（claude 帶 `CLAUDE_CREDIT=off`）
+- `tools/exp-engine.sh` 只剩 `status` 與 `restart [--par N]`（條數）
+- codex 當班時 runner 的 `tools/exp-codex.py` 逐卷呼叫，回傳 JSON 驗過題號再寫入；gemini 當班＝runner 的 agy 預設模型
+- exp-batch／note-batch／essay-ref-batch 三支停用中，這些由線本體寫；要重開先改成讀當班引擎（下方申論段的 `REF_ENGINE` 分工是 2026-10 的舊做法）
 
 ## 站台
 
@@ -35,7 +38,7 @@
 
 ## 逐題詳解（目前主線工作）
 
-**上架即接續詳解（2026-11-10 Tony 定案）**：新題庫一旦獲准上架，就直接啟動既有 exp-worker 補寫詳解、驗證並更新站台，不必再問是否要寫。新考期是否收錄仍先詢問；同意收錄即包含後續詳解。沿用 Codex 訂閱，不改走 API 贈額；無法可靠解答的題照原規則記錄跳過。
+**上架即接續詳解（2026-11-10 Tony 定案）**：新題庫一旦獲准上架，就直接啟動既有 exp-worker 補寫詳解、驗證並更新站台，不必再問是否要寫。新考期是否收錄仍先詢問；同意收錄即包含後續詳解。由本線當班的引擎寫，用訂閱、不走 API 贈額；無法可靠解答的題照原規則記錄跳過。
 
 Tony 2026-09-06 15:40「依序開始全部寫解析」、「除非有什麼解決不了一定要問的問題，不然都做到完為止」。
 
@@ -71,7 +74,7 @@ Tony 2026-09-06 15:40「依序開始全部寫解析」、「除非有什麼解�
 
 ## exp-worker 多條同時寫（2026-12-03 Tony TG 1618）
 
-- `bash tools/exp-engine.sh codex --par 5`（claude 同理）：unit 帶 `EXP_PAR=5`，exp-worker.sh 當母程式開 5 條子 worker，不帶 `--par` 沿用目前條數，`--par 1` 回一條
+- `bash tools/exp-engine.sh restart --par 5`：unit 帶 `EXP_PAR=5`，exp-worker.sh 當母程式開 5 條子 worker，不帶 `--par` 沿用目前條數，`--par 1` 回一條
 - 不會兩條寫同一卷：子 worker 用 `~/.cache/exp-claims/<pid>/` 認領（mkdir 原子；認領者死了可接手）。寫入題庫之後的整段（exp-skips、set-exp、build-index、test、build-pages、PROGRESS、commit、push、排入上架）拿 `~/.cache/kaohero-exp-commit.lock` 排隊
 - log 每行前面 `[N]` 是第幾條；TG 只有第 1 條每 15 分報總剩餘，全部收工由母程式報一次總數
 - 測試不要動正式 repo：`EXP_ROOT=<複製的 repo> EXP_STATE=<狀態目錄> EXP_TGSEND=<假送訊> EXP_ENGINE=claude EXP_CLAUDE_BIN=<假模型>`。複製的 repo 要自己設 `git config user.name/email`（brain 沒有全域 git 身分，否則 commit 靜默失敗、檔案停在已暫存）
@@ -85,9 +88,7 @@ worker 從不「掛掉」，`systemctl --user is-active exp-worker` 永遠是 ac
 - 認法：`Resets in` 後面是**幾十～一百多小時**（不是 1h 內）＝ agy 的 **Gemini 週限**被用光，不是暫時塞車。
   同一行如果是 `Resets in 1h24m` 那種，就真的只是小時級限流，等它自己過。
 - 查證：`bash ~/TelegramClaude/claude-shared/tools/agy-usage.sh`（會直接印「Gemini 週限：已用 100%（台北 MM/DD HH:MM 重置）」）。
-- 處理：**不要提早 `exp-engine.sh claude`**，除非 Claude 週限也剛重置。Claude 週限的窗口是台北每週五 04:00，
-  `exp-engine-restore.timer` 就是排在 04:10 接手；提早切只是把舊窗口最後那點額度燒掉，可能兩邊一起撞牆。
-  用 `systemctl --user list-timers exp-engine-restore` 確認 timer 還在，然後讓它空轉等即可（重試本身幾乎不花錢）。
+- 處理：只有 gemini 當班才會遇到。不要自己替批次換引擎；在頻道告訴 Tony 額度何時重置，由 Tony 決定要不要 `/engine` 切線。
 - 實例：2026-09-17 20:38 最後一卷 tou-110-1-d006，之後每 30 分重試一次同樣的錯，Gemini 週限 09/23 10:26 才重置。
 
 **症狀 B：`~/.claude/exp-worker.failed` 裡有卷** → 那是真的失敗（工具或題庫問題），要查原因、修完再 `systemctl --user start exp-worker`。
@@ -106,18 +107,18 @@ codex／agy 在 runner 讀圖，新卷的圖剛 push、runner 的 clone 還沒 p
 
 **症狀 F：多條模式其中一條提早「收工：… 失敗 3」，log 是同一卷連 3 次「timed out after 2400 seconds」**（2026-12-03 第 1 條卡 vet-114-2-vet5 兩小時後收工，Tony 以為停了）：
 codex 讀圖的 80 題卷要 37～40 分，舊逾時 2400 秒太緊；`tools/exp-codex.py` 已改 3600。同卷後來被別條寫完就不用補。
-**codex 週限**：log 一整排「codex failed rc=1」、每次只花 4～5 秒＝額度用完，runner 上 `codex exec "reply ok" </dev/null` 會印 `try again at <UTC 時間>`；照規則停著等，不自動換 Claude。
+**codex 週限**：log 一整排「codex failed rc=1」、每次只花 4～5 秒＝額度用完，runner 上 `codex exec "reply ok" </dev/null` 會印 `try again at <UTC 時間>`；線被切回 Claude 時 worker 會跟著換，沒切就等重置。
 
 **每卷啟動瘦身（2026-11-06 主線查帳）**：claude 引擎帶 `--setting-sources "" --exclude-dynamic-system-prompt-sections --max-turns 1`（有圖 2），
 不載 shared.md／本檔／MEMORY.md（每卷省約 43k token 快取寫入），寫完兩個檔就停。40 題卷 US$0.77–0.95 → US$0.41，格式與品質不變；細節與實測在 `tools/exp-worker.sh` 檔頭。
 ⚠ 所以**寫詳解要守的規則一律寫進 `tools/exp-prompt.md`**，寫在這份 CLAUDE.md 模型看不到。rc=1／`error_max_turns` 是正常的，看 patch.json 有沒有寫。
 ⚠ 排批次估費用用 `claude-credit.sh --spent`（主線改成含帳本外用量）的數字，別用 PROGRESS 舊估計（11/06 以為剩 US$112，實際約 US$74）。
 
-引擎有 agy／claude／deepseek／openai 四種（`tools/exp-engine.sh`，deepseek 2026-09-18、openai 2026-11-06 接上），沒有 codex。
+worker 會用的引擎是 claude／codex／agy（gemini 當班），跟本線當班走；deepseek／openai 的程式還在，只能 `--dry` 試跑。
 
 **claude 引擎只走訂閱、不走 API 贈額（2026-11-08 Tony TG 3834：「kaohero 的 worker 不是定時排程類型的，以後不用走 API 贈額」）**：
 `exp-worker.sh` 呼叫 claude-credit.sh 時帶 `CLAUDE_CREDIT=off`（只走訂閱，帳本照記 route=sub），不碰 Claude 贈額、也不自動改走 OpenAI；
-wait_quota 守門照舊。同日上午做過的「Claude 贈額 → OpenAI 贈額 → 訂閱」自動三段已撤回（git 7398f2865 可查）。agy／deepseek／openai 照舊 Tony 說了才切。
+wait_quota 守門照舊。同日上午做過的「Claude 贈額 → OpenAI 贈額 → 訂閱」自動三段已撤回（git 7398f2865 可查）。
 **人工開跑的三支批次也一樣**（11/08 Tony TG 3836／3837，shared.md §11「人工啟動的大批次一律訂閱」）：`note-batch.sh`、`exp-batch.sh`、`essay-ref-batch.sh` 檔頭 `export CLAUDE_CREDIT=off`。
 單卷試跑：`tools/exp-worker.sh --pid <卷> --redo 1 --dry`（不寫題庫、不 commit、不送 TG，結果在 `~/.cache/exp-dry/`）。
 
@@ -125,7 +126,6 @@ wait_quota 守門照舊。同日上午做過的「Claude 贈額 → OpenAI 贈�
 
 **⛔ 除非 Tony 當次指定，不然不要用 DeepSeek（2026-09-19 11:40 Tony 定案：「除非我有指定，不然不要再用 DeepSeek」）**
 起因：09/18 抽查發現它引的法條條號常常是掰的（詳見下段），09/19 又發現該修的 558 題一直沒修。
-預設引擎＝claude（`tools/exp-engine.sh claude`）；agy／gemini flash 在 Claude 週限吃緊時仍可用。
 已經由 DeepSeek 寫好的詳解暫時保留（內容抽查品質良好，問題只在條號），引條號的已全部清掉重寫。
 
 **⛔ 法規題不要用 DeepSeek（2026-09-18 Tony 抽查後定案：「deepseek 不懂台灣法條，以後不適合做這塊」）**
@@ -250,7 +250,7 @@ Gulim 字型缺的 76 個常用字（列、不、率、量、度…）字形編�
 
 檢查抓不到、要知道的：
 - **沒過測試的題庫改動不要留在工作區**：worker 每卷都跑全站測試，別卷壞掉會讓它連敗 3 次收工（12/07）。改完測過立刻提交，新圖跟著一起推
-- **改 `exp-worker.sh` 後要重啟**（`tools/exp-engine.sh codex --par N`）：bash 邊跑邊讀檔，改到執行中的檔會出怪事
+- **改 `exp-worker.sh` 後要重啟**（`tools/exp-engine.sh restart`）：bash 邊跑邊讀檔，直接改執行中的檔會出怪事，先寫成新檔再 `mv` 蓋過去
 - **教檢冒號後的引文**會黏到前一題 D 選項尾巴；選項尾多出「2 1」「3 4」是下一行分數的分子分母
 - **選項第一個字不見**：103～107 年部分卷的 (A)～(D) 是小圖，蓋住第一個字，要看原卷補
 - **pymupdf、Pillow 在 `~/.venvs/pdf`**，系統 python 沒有。重建：`python3 -m venv ~/.venvs/pdf && ~/.venvs/pdf/bin/pip install pymupdf pillow numpy`

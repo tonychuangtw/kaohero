@@ -1,9 +1,0 @@
-# 一次性：台北週五 04:10（Claude 週限重置後 10 分鐘）舊排程相容入口，維持 Codex。
-# 2026-09-16 Tony：「星期五週額度回來後要改回來」。跑完會自己停用 timer 並發 TG 通知。
-[Unit]
-Description=kaohero 詳解 worker 舊恢復入口（固定 Codex）
-
-[Service]
-Type=oneshot
-ExecStart=/usr/bin/bash %h/TelegramClaude/kaoguhero/tools/exp-engine.sh codex
-ExecStartPost=/usr/bin/systemctl --user disable --now exp-engine-restore.timer

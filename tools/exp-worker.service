@@ -1,13 +1,12 @@
 # 詳解批次 worker（kaohero）。安裝：cp tools/exp-worker.service ~/.config/systemd/user/ && systemctl --user daemon-reload
 # 啟動：systemctl --user start exp-worker   停：touch ~/.claude/exp-worker.stop（做完手上這卷）或 systemctl --user stop exp-worker
-# 換範圍：直接改這裡的 Environment 再 cp 到 ~/.config/systemd/user/（exp-engine.sh 會用這份覆蓋）
+# 換範圍：直接改這裡的 Environment 再 cp 到 ~/.config/systemd/user/（exp-engine.sh restart 會用這份覆蓋）。引擎不在這裡設，跟本線當班走
 [Unit]
-Description=kaohero exp worker (one fresh claude -p session per exam paper)
+Description=kaohero exp worker (one fresh AI session per exam paper, engine follows the line)
 After=network-online.target
 
 [Service]
 Type=simple
 Environment=EXP_MATCH=.
-Environment=EXP_ENGINE=codex
 ExecStart=/usr/bin/bash %h/TelegramClaude/kaoguhero/tools/exp-worker.sh
 Restart=no

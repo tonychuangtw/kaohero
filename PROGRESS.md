@@ -1,10 +1,10 @@
 STATUS: in-progress
-OBJECTIVE: 依 Tony 12/06 22:17 TG 1791「繼續開發下去，我沒說停之前不要停」續寫詳解、修題庫轉檔毛病、補收考試。12/07 Tony 主頻道 TG 4769：exp-worker 停用 codex，改 Claude 訂閱；08:36 已切，1 條（剩 905 卷 11,611 題）。
+OBJECTIVE: 依 Tony 12/06 22:17 TG 1791「繼續開發下去，我沒說停之前不要停」續寫詳解、修題庫轉檔毛病、補收考試。詳解批次由本線當班的引擎寫（12/07 TG 4774），現在是 Claude 訂閱 1 條。
 NEXT_ACTION: ① worker 自己跑，喚醒時看 ~/.claude/exp-worker.log 最後一行時間與 exp-worker.failed；② 關務／身障特考補收（~/exam-pdfs/cus，已轉 649 卷 24,090 題、圖 193 張裁完，還沒進站）：先用 tools/cloze.py 的 bymark 對照修選項尾巴黏字，再刪重複卷、補「下圖」的圖、進待上架區；③ 「12/07 題庫修補」未完清單。
 VALIDATION: node tools/exp-next.js 剩 0 卷；node test/lint.js 沒有輸出；node test/test.js 全過。
-BLOCKERS: 無。⛔ 12/11 codex 重置後不要自己切回 codex，等 Tony 說。Claude 撞額度時 worker 會自己等。1 條約吃週額度每小時 1.7～2%（12/03 實測），不要自己加條數。
+BLOCKERS: 無。批次引擎跟線當班走，不另外設；要換由 Tony /engine。Claude 撞額度時 worker 會自己等。1 條約吃週額度每小時 1.7～2%（12/03 實測），不要自己加條數。
 PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus
-UPDATED: 2026-12-07 08:40（台北）
+UPDATED: 2026-12-07 08:45（台北）
 
 ## 2026-12-07 題庫修補（ff33272b9、72b0a2938 與之後的 commit）
 

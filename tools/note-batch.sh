@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# 2026-11-10 Tony：本線固定 Codex。舊 Claude/agy 批次停用，避免誤用額度。
-echo "本線固定 Codex；選擇題請用 exp-worker，其他撰寫由 Codex 線本體處理。" >&2
+# 停用中（2026-11-10 起）。要重開先改成讀當班引擎（2026-12-07 Tony TG 4774：線誰當班批次就誰寫）。
+echo "這支停用中：選擇題用 exp-worker，其他由線本體寫。" >&2
 exit 2
 # note-batch.sh — 分批寫「勘誤提醒」（q.note）：官方答案與現行法衝突、或修法後答案不唯一的題。
 #

@@ -21,21 +21,22 @@
 #   試寫 soc-102-1-s002／s001（40 題卷）：US$0.41／0.41，同兩卷舊設定 US$0.92／0.91，格式 36/36、39/39 一次過，品質與舊卷相當。
 #   剩下的錢幾乎都是輸出（約 13–15k token 含思考 2–5k ≈ US$0.3），再省就要動品質或改直接打 API。
 #
-# 引擎（2026-09-16 Tony 定案，Claude 週限撞 83%）：
-#   EXP_ENGINE=claude（預設）→ 本機 claude -p，只走訂閱（claude-credit.sh 帶 CLAUDE_CREDIT=off，帳本照記 route=sub）
+# 引擎＝本線當班的引擎（2026-12-07 Tony TG 4774「哪個當班那條線就都當班的寫…要換另一個AI寫. 就直接把當班的也切過去」）：
+#   每卷開始前讀 line-engine.sh kaohero --check 的「現在由：」，換了就跟著換並在頻道講一句；gemini 當班＝下面的 agy。
+#   沒有獨立的引擎設定。EXP_ENGINE 只在試跑（--dry）或測試（EXP_STATE）時有效，正式跑帶了也不理。
+#   claude → 本機 claude -p，只走訂閱（claude-credit.sh 帶 CLAUDE_CREDIT=off，帳本照記 route=sub）
 #     2026-11-08 Tony TG 3834：「kaohero 的 worker 不是定時排程類型的，以後不用走 API 贈額」——不碰 Claude 贈額、不自動改走 OpenAI。
 #     （11/08 上午試過的「Claude 贈額 → OpenAI 贈額 → 訂閱」自動三段已撤回，見 git 7398f2865。）
 #     試跑：tools/exp-worker.sh --pid <卷> --redo 1,2 --dry（不寫題庫、不 commit、不通知；結果在 ~/.cache/exp-dry/）
-#   EXP_ENGINE=agy           → ssh 到 runner 跑 agy（Antigravity CLI，Google AI Pro 訂閱，$0 API、不吃 Claude 額度）
-#   EXP_ENGINE=deepseek      → tools/exp-deepseek.js（ssh 到 runner 打 DeepSeek API，預付按量、極便宜）
-#   EXP_ENGINE=openai        → tools/exp-openai.js（經 openai-credit.py 吃 OpenAI API 贈額；EXP_OA_MODEL 預設 gpt-6-astra＋flex）
+#   agy（gemini 當班）→ ssh 到 runner 跑 agy（Antigravity CLI，Google AI Pro 訂閱，$0 API、不吃 Claude 額度）
+#   deepseek（只能試跑）→ tools/exp-deepseek.js（ssh 到 runner 打 DeepSeek API，預付按量、極便宜）
+#   openai（只能試跑）→ tools/exp-openai.js（經 openai-credit.py 吃 OpenAI API 贈額；EXP_OA_MODEL 預設 gpt-6-astra＋flex）
 #                              贈額暫停（rc=10）就整個 worker 停下通知，不重試；要接續由人切回 claude
 #     2026-09-18 Tony 定案接成第三個引擎。一卷 80 題 29 秒、費用量不出來（餘額兩位數沒動）；
 #     缺點是讀不了圖 —— 有 fig 的題會被標成 DEFER-FIG 延後，最後用 claude 補：
 #       node tools/exp-skip-drop.js --reason-match '^DEFER' --match '^tou-' --write
 #   實測同一卷 pol-102-1-b002：flash 190s／pro 233s／agy 內的 opus-4-6 282s，三家格式都一次過、
 #   跳過判斷一致；但 opus 一卷就吃掉 agy 內 Claude 週限 5%（一週只夠 20 卷），gemini 兩卷半週限沒動 → 用 gemini。
-#   ⛔ 台北週五 04:00 Claude 週限重置後要改回 claude（Tony 指定），見 tools/exp-engine.sh。
 #
 # 用法：tools/exp-worker.sh [--match <pid 正規式>] [--limit N] [--once]
 #   預設 EXP_MATCH（環境變數）或 '^chu-10[2-5]-'；--once 只做一卷（測試用）。
@@ -44,7 +45,7 @@
 #   ~/.claude/channels/telegram-kaohero/paused-until  session-limit 留的記號，時間未到就等
 #   ~/.claude/session-limit.state          mode=pause|hit 時等 5 分鐘再看
 # 多條同時寫（2026-12-03 Tony TG 1616／1618「切到 codex 開多線跑」）：
-#   EXP_PAR=N（unit 的 Environment，或 tools/exp-engine.sh <引擎> --par N）→ 這支當母程式，開 N 條子 worker（EXP_INST=1..N）。
+#   EXP_PAR=N（unit 的 Environment，或 tools/exp-engine.sh restart --par N）→ 這支當母程式，開 N 條子 worker（EXP_INST=1..N）。
 #   每條子 worker 自己挑卷、自己叫模型；挑卷用 ~/.cache/exp-claims/<pid>/ 認領（mkdir 原子操作，認領者死了別人可接手），
 #   不會兩條寫同一卷。寫入題庫之後那段（exp-skips、set-exp --write、build-index、test、build-pages、PROGRESS、commit、push、
 #   排入上架）共用同一個 index，一律拿 ~/.cache/kaohero-exp-commit.lock 排隊做，不然 test 會讀到別條寫一半的檔、commit 互相收走。
@@ -53,16 +54,15 @@
 # 紀錄：~/.claude/exp-worker.log（每卷一行：pid、題數、跳過、tokens、費用、秒數、結果）
 # 回報：每做完一個年份、或距上次回報滿 15 分鐘，用 tg-send.sh kaohero 發一則（shared.md §17 批次回報規則）
 set -u
-# Tony 2026-11-10：本線撰寫固定 Codex；2026-12-02 TG 1545「讓claude寫」再開放 claude（訂閱）。其他引擎仍擋。
-case "${EXP_ENGINE:-codex}" in codex|claude) ;; *) echo "本線只用 Codex 或 Claude（訂閱），請用 exp-engine.sh codex|claude" >&2; exit 2 ;; esac
 ROOT="${EXP_ROOT:-$HOME/TelegramClaude/kaoguhero}"   # EXP_ROOT／EXP_TGSEND／EXP_STATE 只給測試用（複製的 repo、不送 TG）
 CLAUDE="${EXP_CLAUDE_BIN:-$HOME/TelegramClaude/claude-shared/tools/claude-credit.sh}"   # 帶 CLAUDE_CREDIT=off＝只走訂閱、帳本照記；內部仍走 ~/bin/claude shim，不搶 kaohero 線的 bot
 export CLAUDE_CREDIT_TAG=kaohero-exp-worker
 MODEL="${EXP_MODEL:-claude-opus-5-5}"
-ENGINE="${EXP_ENGINE:-codex}"          # claude | agy | deepseek | openai
+ENGINE=""; REMOTE=0                    # 由 pick_engine 填：claude | codex | agy（試跑另有 deepseek | openai）
+LINE_ENGINE="${EXP_LINE_ENGINE:-$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/line-engine.sh}"
 AGY_HOST="${EXP_AGY_HOST:-tonychuangtw@192.168.1.173}"
 AGY_ROOT="${EXP_AGY_ROOT:-/home/tonychuangtw/TelegramClaude/kaoguhero}"
-AGY_MODEL="${EXP_AGY_MODEL:-gemini-3.8-flash-high}"
+AGY_MODEL="${EXP_AGY_MODEL:-}"          # 空＝runner 上 agy 的預設模型（shared.md §13：不寫死別顆）
 SSHOPT=(-o ConnectTimeout=10 -o ServerAliveInterval=60 -o BatchMode=yes)
 AGY_T="/tmp/exp-agy.$$"                 # runner 上的暫存目錄（prompt 進、兩個 json 出）；帶 PID：
                                         # 前一輪被砍掉的 agy 還在跑時，兩邊共用同一個路徑會互相蓋掉 patch.json
@@ -92,7 +92,7 @@ TGSEND="${EXP_TGSEND:-$HOME/TelegramClaude/claude-shared/machines/claudebot500/t
 PAUSED="$HOME/.claude/channels/telegram-kaohero/paused-until"
 LSTATE="$HOME/.claude/session-limit.state"
 T="${XDG_RUNTIME_DIR:-/tmp}/exp-worker.$$"; mkdir -p "$T"
-cleanup() { rm -rf "$T"; rm -f "$LOCK"; [ -n "$MYCLAIM" ] && rm -rf "$MYCLAIM"; [[ "${ENGINE:-codex}" = agy || "${ENGINE:-codex}" = codex ]] && ssh "${SSHOPT[@]}" "$AGY_HOST" "rm -rf $AGY_T" >/dev/null 2>&1; return 0; }
+cleanup() { rm -rf "$T"; rm -f "$LOCK"; [ -n "$MYCLAIM" ] && rm -rf "$MYCLAIM"; [ "$REMOTE" = 1 ] && ssh "${SSHOPT[@]}" "$AGY_HOST" "rm -rf $AGY_T" >/dev/null 2>&1; return 0; }
 trap cleanup EXIT
 export PATH="$HOME/bin:$HOME/.npm-global/bin:/usr/local/bin:/usr/bin:/bin"
 export DISABLE_AUTOUPDATER=1
@@ -101,6 +101,33 @@ unset TELEGRAM_STATE_DIR
 now() { TZ=Asia/Taipei date '+%m/%d %H:%M'; }
 log() { printf '%s %s\n' "$(now)" "${INST:+[$INST] }$1" >> "$LOG"; }
 report() { if [ "$DRY" = 1 ]; then printf '[dry 不送 TG] %s\n' "$1" >&2; else printf '%s\n' "$1" | "$TGSEND" kaohero >/dev/null 2>&1 || true; fi; }
+
+duty_engine() {   # 印出本線當班的引擎；查不到就什麼都不印
+  if [ -n "${EXP_ENGINE:-}" ] && { [ "$DRY" = 1 ] || [ -n "${EXP_STATE:-}" ]; }; then echo "$EXP_ENGINE"; return; fi
+  case "$(timeout 90 bash "$LINE_ENGINE" kaohero --check 2>/dev/null </dev/null | grep -oP '現在由：\K[a-z]+' | head -1)" in
+    claude) echo claude ;; codex) echo codex ;; gemini) echo agy ;; esac
+}
+pick_engine() {   # 更新 ENGINE 與跟著它走的路徑；查不到就等，不猜
+  local e said=0
+  while e=$(duty_engine); [ -z "$e" ]; do
+    [ "$said" = 0 ] && { log "查不到當班引擎（line-engine.sh --check），每分鐘重查"; said=1; }
+    [ -f "$STOP" ] && return 1
+    sleep 60
+  done
+  [ "$e" = "$ENGINE" ] && return 0
+  if [ -n "$ENGINE" ]; then
+    log "線的當班引擎 $ENGINE → $e，批次跟著換"
+    [ "${INST:-1}" = 1 ] && report "🔧 $(now) 本線當班換成 $e，詳解批次也改由 $e 寫（原本 $ENGINE）"
+  fi
+  ENGINE="$e"; P_ROOT="$ROOT"; P_T="$T"
+  case "$ENGINE" in   # prompt 裡的路徑要填模型看得到的那一台：claude 跑本機，codex／agy 跑 runner
+    codex) P_ROOT="$AGY_ROOT"; P_T="$AGY_T"; REMOTE=1; ENGINE_NAME="codex/${EXP_CODEX_MODEL:-default}（訂閱）" ;;
+    agy) P_ROOT="$AGY_ROOT"; P_T="$AGY_T"; REMOTE=1; ENGINE_NAME="agy/${AGY_MODEL:-default}" ;;
+    deepseek) ENGINE_NAME="deepseek/${EXP_DS_MODEL:-deepseek-flash}" ;;
+    openai) ENGINE_NAME="openai/${EXP_OA_MODEL:-gpt-6-astra}" ;;
+    *) ENGINE_NAME="claude/$MODEL（訂閱）" ;;
+  esac
+}
 
 # 一次只准一個 worker：兩個一起跑會同時改題庫、push 互撞
 if [ -f "$LOCK" ] && kill -0 "$(cat "$LOCK" 2>/dev/null)" 2>/dev/null; then echo "已有 worker 在跑（pid $(cat "$LOCK")）"; exit 1; fi
@@ -118,12 +145,12 @@ if [ -z "$INST" ] && [ "$PAR" -gt 1 ] && [ -z "$ONE_PID" ] && [ "$DRY" = 0 ] && 
     sleep 20      # 錯開啟動，免得第一輪同時 ssh、同時搶鎖
   done
   trap 'kill "${kids[@]}" 2>/dev/null; cleanup' TERM INT
-  log "開 $PAR 條同時寫（引擎 $ENGINE，範圍 $MATCH）"
+  log "開 $PAR 條同時寫（引擎跟當班走，範圍 $MATCH）"
   wait
   read -r tp tq ts tf < <(cat "$SUMDIR"/*.sum 2>/dev/null | awk '{a+=$1;b+=$2;c+=$3;d+=$4}END{print a+0,b+0,c+0,d+0}')
   left=$(node tools/exp-next.js --match "$MATCH" 2>&1 >/dev/null | tail -1)
   log "全部收工（$PAR 條）：${tp} 卷、${tq} 題、跳 ${ts}、失敗 ${tf}"
-  report "📝 $(now) 詳解批次收工（$PAR 條同時寫，引擎 $ENGINE）
+  report "📝 $(now) 詳解批次收工（$PAR 條同時寫）
 本輪累計：${tp} 卷、${tq} 題已寫、${ts} 題跳過、${tf} 卷失敗
 ${left}（範圍 ${MATCH}）"
   exit 0
@@ -134,26 +161,20 @@ wait_quota() {   # 額度守門：session-limit 暫停中或 paused-until 未到
   # codex：主線 codex-limit-alert.sh 到 98% 會寫暫停檔並把 runner 上跑到一半的 codex 停掉（2026-12-04 TG 4701：
   # 線都存檔停了，這支 5 條平行沒看暫停檔，7 分鐘把最後 2% 燒完）。暫停中就等，重置或 Tony 解除後自己接著寫。
   local held=0
-  while codex_hold; do
-    [ "$held" = 0 ] && { log "wait codex 週額度暫停（$("${EXP_CODEX_HOLD_OK:-$HOME/TelegramClaude/claude-shared/tools/codex-hold-ok.sh}" 2>/dev/null)）"; held=1; }
-    [ -f "$STOP" ] && return 0
-    sleep 300
-  done
-  [ "$ENGINE" = claude ] || return 0            # 這兩個記號是本機 Claude 訂閱的額度，agy／deepseek／openai 不受影響
   while :; do
-    local until_ts; until_ts=$(cat "$PAUSED" 2>/dev/null || echo 0)
-    if [ "${until_ts:-0}" -gt "$(date +%s)" ] 2>/dev/null; then log "wait paused-until $(TZ=Asia/Taipei date -d "@$until_ts" '+%H:%M')"; sleep 300; continue; fi
-    if grep -qE '^mode=(pause|hit)' "$LSTATE" 2>/dev/null; then log "wait session-limit"; sleep 300; continue; fi
-    break
+    [ -f "$STOP" ] && return 0
+    if codex_hold; then
+      [ "$held" = 0 ] && { log "wait codex 週額度暫停（$("${EXP_CODEX_HOLD_OK:-$HOME/TelegramClaude/claude-shared/tools/codex-hold-ok.sh}" 2>/dev/null)）"; held=1; }
+    elif [ "$ENGINE" = claude ]; then            # 這兩個記號是本機 Claude 訂閱的額度，別的引擎不受影響
+      local until_ts; until_ts=$(cat "$PAUSED" 2>/dev/null || echo 0)
+      if [ "${until_ts:-0}" -gt "$(date +%s)" ] 2>/dev/null; then log "wait paused-until $(TZ=Asia/Taipei date -d "@$until_ts" '+%H:%M')"
+      elif grep -qE '^mode=(pause|hit)' "$LSTATE" 2>/dev/null; then log "wait session-limit"
+      else return 0; fi
+    else return 0; fi
+    sleep 300; pick_engine                       # 等的時候線可能被切走，跟著換
   done
 }
 
-# prompt 裡的路徑要填模型看得到的那一台：claude 跑本機，agy 跑 runner
-if [ "$ENGINE" = codex ]; then P_ROOT="$AGY_ROOT"; P_T="$AGY_T"; ENGINE_NAME="codex/${EXP_CODEX_MODEL:-default}（訂閱）"
-elif [ "$ENGINE" = agy ]; then P_ROOT="$AGY_ROOT"; P_T="$AGY_T"; ENGINE_NAME="agy/$AGY_MODEL"
-elif [ "$ENGINE" = deepseek ]; then P_ROOT="$ROOT"; P_T="$T"; ENGINE_NAME="deepseek/${EXP_DS_MODEL:-deepseek-flash}"
-elif [ "$ENGINE" = openai ]; then P_ROOT="$ROOT"; P_T="$T"; ENGINE_NAME="openai/${EXP_OA_MODEL:-gpt-6-astra}"
-else P_ROOT="$ROOT"; P_T="$T"; ENGINE_NAME="claude/$MODEL（訂閱）"; fi
 
 run_model() {   # $1=prompt 檔（本機）  $2=out.json 落點（本機）；patch/skip 一律回到 $T
   local pf="$1" of="$2" rc=0
@@ -181,7 +202,7 @@ run_model() {   # $1=prompt 檔（本機）  $2=out.json 落點（本機）；pa
     scp -q "${SSHOPT[@]}" "$pf" "$AGY_HOST:$AGY_T/prompt.md" >/dev/null 2>&1 || { echo "scp prompt 失敗" >> "$T/err.txt"; return 1; }
     # -p 不吃 stdin，prompt 要當參數傳；--print-timeout 預設只有 5 分鐘，50 題卷不夠
     timeout 2700 ssh "${SSHOPT[@]}" "$AGY_HOST" \
-      "cd $AGY_ROOT && timeout 2400 \$HOME/.local/bin/agy --model $AGY_MODEL --dangerously-skip-permissions \
+      "cd $AGY_ROOT && timeout 2400 \$HOME/.local/bin/agy ${AGY_MODEL:+--model $AGY_MODEL} --dangerously-skip-permissions \
        --disable-slash-commands --print-timeout 40m --output-format json -p \"\$(cat $AGY_T/prompt.md)\" \
        > $AGY_T/out.json 2> $AGY_T/err.txt" >/dev/null 2>>"$T/err.txt"
     rc=$?
@@ -211,7 +232,8 @@ ${left}（範圍 ${MATCH}）"
 
 while :; do
   [ -f "$STOP" ] && { log "stop 記號，收工"; break; }
-  wait_quota
+  pick_engine && wait_quota
+  [ -f "$STOP" ] && continue
   if [ -n "$ONE_PID" ]; then
     n1=$(node tools/exp-dump.js "$ONE_PID" --list | python3 -c 'import json,sys;print(len(json.load(sys.stdin)))')
     [ "${n1:-0}" -gt 0 ] 2>/dev/null || { log "$ONE_PID 沒有待寫題"; break; }
@@ -252,7 +274,7 @@ while :; do
   rc=$?; secs=$(( $(date +%s) - t0 ))
   if [ "$ENGINE" = openai ] && [ "$rc" -eq 10 ]; then
     log "$pid OpenAI 贈額暫停（rc=10），worker 停下：$(tail -c 200 "$T/err.txt" | tr '\n' ' ')"
-    report "⏸ $(now) 詳解 worker（openai）停下：OpenAI 贈額暫停（到上限、用完或金鑰被拒），$pid 沒寫。要接續：bash tools/exp-engine.sh claude"
+    report "⏸ $(now) 詳解 worker（openai）停下：OpenAI 贈額暫停（到上限、用完或金鑰被拒），$pid 沒寫。"
     break
   fi
   usage=$(python3 - "$T/out.json" <<'PY' 2>/dev/null
