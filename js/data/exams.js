@@ -14752,7 +14752,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（四）",
   "label": "103 年第一次　中醫臨床醫學（四）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 90
  },
  {
@@ -14906,7 +14906,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（三）",
   "label": "102 年第一次　中醫臨床醫學（三）",
   "n": 80,
-  "exp": 77,
+  "exp": 80,
   "mins": 90
  },
  {
@@ -70598,7 +70598,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作研究方法",
   "label": "114 年第二次　社會工作研究方法",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -70738,7 +70738,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作直接服務",
   "label": "113 年第二次　社會工作直接服務",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -71102,7 +71102,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作研究方法",
   "label": "111 年第二次　社會工作研究方法",
   "n": 40,
-  "exp": 35,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -71536,7 +71536,7 @@ window.APP_EXAMS = [
   "subjName": "國文",
   "label": "108 年第一次　國文",
   "n": 20,
-  "exp": 18,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -71802,7 +71802,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作研究方法",
   "label": "107 年第二次　社會工作研究方法",
   "n": 40,
-  "exp": 33,
+  "exp": 37,
   "mins": 120
  },
  {
@@ -72082,7 +72082,7 @@ window.APP_EXAMS = [
   "subjName": "人類行為與社會環境",
   "label": "105 年第一次　人類行為與社會環境",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -72124,7 +72124,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作",
   "label": "105 年第二次　社會工作",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -72138,7 +72138,7 @@ window.APP_EXAMS = [
   "subjName": "社會政策與社會立法",
   "label": "105 年第二次　社會政策與社會立法",
   "n": 40,
-  "exp": 37,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -72166,7 +72166,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作直接服務",
   "label": "105 年第二次　社會工作直接服務",
   "n": 40,
-  "exp": 37,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -72194,7 +72194,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作研究方法",
   "label": "105 年第二次　社會工作研究方法",
   "n": 40,
-  "exp": 37,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -72306,7 +72306,7 @@ window.APP_EXAMS = [
   "subjName": "國文",
   "label": "104 年第一次　國文",
   "n": 20,
-  "exp": 18,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -72320,7 +72320,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作",
   "label": "104 年第二次　社會工作",
   "n": 40,
-  "exp": 37,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -72572,7 +72572,7 @@ window.APP_EXAMS = [
   "subjName": "人類行為與社會環境",
   "label": "103 年第二次　人類行為與社會環境",
   "n": 40,
-  "exp": 36,
+  "exp": 37,
   "mins": 120
  },
  {
@@ -72600,7 +72600,7 @@ window.APP_EXAMS = [
   "subjName": "國文",
   "label": "103 年第二次　國文",
   "n": 20,
-  "exp": 15,
+  "exp": 20,
   "mins": 60
  },
  {

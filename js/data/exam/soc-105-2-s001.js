@@ -364,7 +364,8 @@ window.APP_EXAM_PAPERS['soc-105-2-s001'] = {
     "①③④",
     "②③④"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Morales 與 Sheafor 提出的社會工作三個使命（3C's）是照顧（caring）、治療（curing）與改變社會（changing the society），即①②④：照顧有需要的人、協助處理個人與家庭的問題，並推動社會制度的改革。\n❌ (A) 誤納③慈善，漏列④治療；慈善是社會工作的歷史起源之一，不是其專業使命。\n❌ (C) 誤納③慈善，漏列②改變社會，忽略了社會工作促進社會變遷的面向。\n❌ (D) 誤納③慈善，漏列①照顧；照顧弱勢者、增進其福祉是社會工作的基本使命。\n📚 出處：Morales & Sheafor《Social Work: A Profession of Many Faces》社會工作專業的使命－照顧、治療與改變社會（3C's）"
   },
   {
    "n": 26,
