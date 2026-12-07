@@ -296,13 +296,11 @@ window.APP_EXAM_PAPERS['psy-105-2-psya001'] = {
    "type": "single",
    "q": "提出短期記憶（short-term memory）的容量為 7±2 個單位的心理學家是：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "F. Craik",
+    "G. Miller",
+    "R. Atkinson",
+    "A. Baddeley"
    ],
-   "needfig": true,
-   "fig": "img/q/105090_104_0301_22.webp",
    "a": 1
   },
   {
@@ -374,15 +372,13 @@ window.APP_EXAM_PAPERS['psy-105-2-psya001'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "關於制約（conditioning）的敘述，下列何者錯誤？熟悉的訊號會更容易和新的非制約刺激（unconditioned stimulus）產生連結conditioned reinforcer）classical conditioning）的原理（classical conditioning）最有效的時間安排模式是延遲制約（delay conditioning）類型",
+   "q": "關於制約（conditioning）的敘述，下列何者錯誤？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "先前已經很熟悉的訊號會更容易和新的非制約刺激（unconditioned stimulus）產生連結",
+    "金錢對人類來說是制約酬賞物（conditioned reinforcer）",
+    "汽車經銷商聘請美女代言新款跑車，是利用古典制約（classical conditioning）的原理",
+    "古典制約（classical conditioning）最有效的時間安排模式是延遲制約（delay conditioning）類型"
    ],
-   "needfig": true,
-   "fig": "img/q/105090_104_0301_28.webp",
    "a": 0
   },
   {
@@ -391,13 +387,11 @@ window.APP_EXAM_PAPERS['psy-105-2-psya001'] = {
    "type": "single",
    "q": "那位心理學家與早期心智能力測驗發展有關？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Sigmund Freud",
+    "William James",
+    "Francis Galton",
+    "Wilhelm Wundt"
    ],
-   "needfig": true,
-   "fig": "img/q/105090_104_0301_29.webp",
    "a": 2
   },
   {
@@ -484,15 +478,13 @@ window.APP_EXAM_PAPERS['psy-105-2-psya001'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "關於概念原型（prototype）的描述，下列何者正確？（prototype）等於概念的核心（core）prototype）等於概念的跨界（universal）屬性prototype）經常用在明確（well-defined）概念的分類prototype）經常用在模糊（fuzzy）概念的分類",
+   "q": "關於概念原型（prototype）的描述，下列何者正確？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "原型（prototype）等於概念的核心（core）",
+    "原型（prototype）等於概念的跨界（universal）屬性",
+    "原型（prototype）經常用在明確（well-defined）概念的分類",
+    "原型（prototype）經常用在模糊（fuzzy）概念的分類"
    ],
-   "needfig": true,
-   "fig": "img/q/105090_104_0301_36.webp",
    "a": 3
   },
   {
