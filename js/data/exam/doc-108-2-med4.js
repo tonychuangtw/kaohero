@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "有關兒童過敏性紫斑症引起的腎臟發炎（Henoch-Schӧnlein purpura nephritis），下列敘述何者正確？",
+   "q": "有關兒童過敏性紫斑症引起的腎臟發炎（Henoch-Schönlein purpura nephritis），下列敘述何者正確？",
    "o": [
     "於發病時，都會同時合併上呼吸道感染（Upper respiratory tract infection）的症狀",
     "血尿（Hematuria）或蛋白尿（proteinuria）等腎臟方面的表現，都會與皮膚的表現（palpable purpura）同時出現",

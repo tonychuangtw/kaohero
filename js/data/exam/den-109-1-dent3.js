@@ -886,7 +886,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
    "q": "Cyclic or permanent neutropenia, leukocyte adhesion deficiency（LAD）、Papillon-Lefèvre syndrome（PLS）、Down syndrome、Chediak-Steinbrinck-Higashi syndrome等具有下列何種共同特性？",
    "o": [
     "PMNs的數目及功能異常",
-    "具hyperinflammatory monocyte phenotype, MФ+",
+    "具hyperinflammatory monocyte phenotype, MΦ+",
     "cathepsin C 基因突變",
     "低磷酸酶"
    ],

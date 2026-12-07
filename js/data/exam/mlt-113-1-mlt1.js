@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "與子宮頸癌最相關之人類乳突病毒（HPV）為： ①HPV6 ②HPV11 ③HPV16 ④HPV18",
+   "q": "與子宮頸癌最相關之人類乳突病毒（HPV）為： ①HPV6 ②HPV11 ③HPV16 ④HPV18",
    "o": [
     "①②",
     "①③",

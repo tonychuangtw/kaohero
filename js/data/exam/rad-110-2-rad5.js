@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為原致癌基因（proto-oncogene）活化為致癌基因（oncogene）的機制？①反轉錄病毒的整合（retroviral integration） ②點突變（point mutation） ③基因放大（gene amplification） ④染色體重新排列（chromosome rearrangement）",
+   "q": "下列何者為原致癌基因（proto-oncogene）活化為致癌基因（oncogene）的機制？①反轉錄病毒的整合（retroviral integration） ②點突變（point mutation） ③基因放大（gene amplification） ④染色體重新排列（chromosome rearrangement）",
    "o": [
     "①②③④",
     "僅②③④",
@@ -648,11 +648,11 @@ window.APP_EXAM_PAPERS['rad-110-2-rad5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "關於近接治療射源¹⁹²Ir的敘述，下列何者正確？①目前最常使用的高劑量率射源 ②較低比活度與較高的光子能量為其缺點 ③半衰期短，約3～4個月需要更換射源",
+   "q": "關於近接治療射源¹⁹²Ir的敘述，下列何者正確？①目前最常使用的高劑量率射源 ②較低比活度與較高的光子能量為其缺點 ③半衰期短，約3～4個月需要更換射源",
    "o": [
     "①②③",
     "僅②③",
-    "僅①③",
+    "僅①③",
     "僅①②"
    ],
    "a": 2,

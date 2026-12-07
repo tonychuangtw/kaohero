@@ -7,7 +7,11 @@ RE = re.compile('[⺀-⿟豈-﫿｢｣]')
 EXTRA = {'⻑': '長', '⺠': '民', '⻄': '西'}      # NFKC 不會轉的；半形引號 ｢｣ NFKC 會轉成「」
 
 
+CTRL = re.compile('[\u0081\u008d\u008e\u008f]')   # 圈號前後看不見的控制字元
+
+
 def fix(t):
+    t = CTRL.sub('', t)
     return RE.sub(lambda m: EXTRA.get(m.group(0)) or unicodedata.normalize('NFKC', m.group(0)), t)
 
 
@@ -17,7 +21,7 @@ if __name__ == '__main__':
     n = k = 0
     for f in files:
         t = open(f, encoding='utf8').read()
-        m = len(RE.findall(t))
+        m = len(RE.findall(t)) + len(CTRL.findall(t))
         if not m:
             continue
         n += 1

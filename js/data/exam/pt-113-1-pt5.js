@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "針對前橈骨小頭皺襞（anterior radiocapitellar plica）之夾擠測試（plica impingement test），包括下列那些動作組合？①肘屈曲 ②肘伸直 ③前臂旋後 ④前臂旋前 ⑤肘外翻 ⑥肘內翻",
+   "q": "針對前橈骨小頭皺襞（anterior radiocapitellar plica）之夾擠測試（plica impingement test），包括下列那些動作組合？①肘屈曲 ②肘伸直 ③前臂旋後 ④前臂旋前 ⑤肘外翻 ⑥肘內翻",
    "o": [
     "①③⑤",
     "②④⑥",

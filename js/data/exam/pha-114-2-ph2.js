@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "固相萃取法的一般操作程序包括conditioning、eluting、sample loading 及 washing 等，下列何者為最後的操作步驟？",
+   "q": "固相萃取法的一般操作程序包括conditioning、eluting、sample loading 及 washing 等，下列何者為最後的操作步驟？",
    "o": [
     "conditioning",
     "eluting",

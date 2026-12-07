@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph5'] = {
    "type": "single",
    "q": "有關下列4種neurokinin 1（NK1）receptor antagonists特性之敘述，下列何者正確？①aprepitant ②fosaprepitant ③netupitant ④rolapitant",
    "o": [
-    "與NK1受器的結合力排序：③＞②＞④＞①",
+    "與NK1受器的結合力排序：③＞②＞④＞①",
     "排除半衰期：④＞③＞②＝①",
     "預防化療引起的嘔吐之給藥頻率：①單次給藥，②單次給藥，③單次給藥，④每日一次",
     "抑制肝臟酵素CYP3A4的能力：①＞②＝③＝④"

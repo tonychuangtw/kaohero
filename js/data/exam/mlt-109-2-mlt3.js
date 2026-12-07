@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "華氏巨球蛋白血症（Waldenstrӧm's macroglobulinemia）病人的血清中，何種免疫球蛋白會上升？",
+   "q": "華氏巨球蛋白血症（Waldenström's macroglobulinemia）病人的血清中，何種免疫球蛋白會上升？",
    "o": [
     "IgA",
     "IgG",

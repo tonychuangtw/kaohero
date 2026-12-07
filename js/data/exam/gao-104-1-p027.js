@@ -159,15 +159,14 @@ window.APP_EXAM_PAPERS['gao-104-1-p027'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "有一布林表示式（Boolean Expression） Y = A BC + ABC + A B C + AB C ，其最簡式子為何？",
+   "q": "有一布林表示式（Boolean Expression）Y=ĀBC̄+ABC̄+ĀB̄C+AB̄C，其最簡式子為何？",
    "o": [
-    "Y = B + C",
-    "Y = A + BC",
-    "Y = A C + AB",
-    "Y = BC + B C"
+    "Y=B+C",
+    "Y=A+B̄C",
+    "Y=ĀC̄+AB",
+    "Y=BC̄+B̄C"
    ],
-   "a": 3,
-   "exp": "✅ (D) 前兩項可合併為 BC，後兩項可合併為 B 反與 C 反的乘積，最簡式即兩者之和。\n❌ (A) B 加 C 涵蓋的最小項過多。\n❌ (B) 化簡後 A 已被消去。\n❌ (C) 該式與原表示式的真值表不符。\n📚 出處：數位邏輯－布林代數化簡。"
+   "a": 3
   },
   {
    "n": 12,

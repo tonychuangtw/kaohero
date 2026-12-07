@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt3'] = {
    "type": "single",
    "q": "有關常用的加熱型濕化器機型與其加熱元件的配對，下列何者正確？",
    "o": [
-    "Anamed and HummaxП－加熱元件浸入於潮濕皿直接使蒸餾水加熱蒸發",
+    "Anamed and Hummax Ⅱ－加熱元件浸入於潮濕皿直接使蒸餾水加熱蒸發",
     "Fisher & Paykel MR850－潮濕皿下方之金屬盤加熱後使蓄水腔內蒸餾水蒸發",
     "Cascade humidifier－加熱元件環繞蓄水腔使潮濕皿內蒸餾水加熱蒸發",
     "Hudson RCI ConchaTherm Ⅳ－吸氣端中使用加熱線加熱飽和的燈芯或中空纖維"

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "放大乳房攝影（magnification mammography）可以選擇不同焦斑（focal spot）大小與放大倍率，下列那種組合會使得系統MTF（modulation transfer function）於0.1時，其空間頻率值（lp/mm）最大？①小焦斑 ②大焦斑 ③低放大倍率 ④高放大倍率",
+   "q": "放大乳房攝影（magnification mammography）可以選擇不同焦斑（focal spot）大小與放大倍率，下列那種組合會使得系統MTF（modulation transfer function）於0.1時，其空間頻率值（lp/mm）最大？①小焦斑 ②大焦斑 ③低放大倍率 ④高放大倍率",
    "o": [
     "①③",
     "①④",

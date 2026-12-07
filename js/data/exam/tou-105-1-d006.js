@@ -862,7 +862,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
    "q": "J’ai crié ＿＿＿ les voisins m’ont entendu.",
    "o": [
     "comme",
-    "dans l’hypothѐse où",
+    "dans l’hypothèse où",
     "à tel point que",
     "puisque"
    ],

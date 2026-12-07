@@ -954,7 +954,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent1'] = {
    "type": "single",
    "q": "關於酶（enzyme）催化反應的敘述，下列何者錯誤？",
    "o": [
-    "酶可以降低活化能（ΔG），提高反應速率",
+    "酶可以降低活化能（ΔG‡），提高反應速率",
     "過渡態（transition state）位於反應坐標圖（reaction coordinate diagram）的頂點",
     "酶的催化會影響反應速率但不會改變反應的平衡",
     "受質（substrate）與酶的結合比過渡態（transition state）更緊密"

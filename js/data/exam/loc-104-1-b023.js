@@ -136,8 +136,8 @@ window.APP_EXAM_PAPERS['loc-104-1-b023'] = {
    "o": [
     "F(A, B, C, D)=ABC+ABD",
     "F(A, B, C, D)=ABC+ABD+AB",
-    "F(A, B, C, D)=AB(C+D)+ABC+ABD ＿＿＿ ഥ",
-    "F(A, B, C, D)=ABD+ABCD"
+    "F(A, B, C, D)=AB(C+D)+ABC+ABD",
+    "F(A, B, C, D)=ABD+ABCD̄"
    ],
    "a": 1,
    "exp": "✅ (B) ABC＋ABD＋AB 中的 AB 會吸收前兩項（AB＋ABC＋ABD＝AB），結果為 AB，與 F＝AB(C＋D) 不相等。\n❌ (A) 展開 AB(C＋D) 恰為 ABC＋ABD，兩者相等。\n❌ (C) 在 F 上再聯集其本身的兩個乘積項，結果仍為 F。\n❌ (D) 該式經化簡後仍等於原函數。\n📚 出處：布林代數化簡（吸收律）"

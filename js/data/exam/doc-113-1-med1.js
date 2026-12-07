@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "某健康者在海平面呼吸一般空氣，正常情況下，比較各處氧分壓（PO₂）的大小關係，下列排序何者正確？ ①吸入的氣體（inspired air，在鼻腔中測量） ②肺泡內氣體（alveolar air） ③呼出的氣體（expired air，在鼻腔中測量）",
+   "q": "某健康者在海平面呼吸一般空氣，正常情況下，比較各處氧分壓（PO₂）的大小關係，下列排序何者正確？ ①吸入的氣體（inspired air，在鼻腔中測量） ②肺泡內氣體（alveolar air） ③呼出的氣體（expired air，在鼻腔中測量）",
    "o": [
     "①＞②＞③",
     "①＞③＞②",

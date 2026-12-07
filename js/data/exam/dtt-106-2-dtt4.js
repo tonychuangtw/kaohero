@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt4'] = {
    "type": "single",
    "q": "關於矯正裝置之敘述，下列何者最正確？",
    "o": [
-    "法蘭克（Frӓnkel）矯正裝置屬於器械性矯正裝置",
+    "法蘭克（Fränkel）矯正裝置屬於器械性矯正裝置",
     "上顎擴張裝置（maxillary expansion）屬於機能性矯正裝置",
     "頭部牽引裝置（head gear）屬於機能性矯正裝置",
     "頦帽（chin cap）屬於顎外矯正裝置"

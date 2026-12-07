@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 文中驢子遇到飢餓的狼，發抖是因預感即將遭遇不測（被狼吃掉），故選「因為牠預感到接下來會發生什麼」。\n❌ (A) 文中驢子後來才提到腳上有刺，起初的顫抖並非因踩到刺。\n❌ (B) 文中未提及天氣寒冷。\n❌ (C) 發抖的是驢子，文中未說牠餓，狼才是飢餓的。\n📚 出處：閱讀測驗文本《Der Esel und der Wolf》內容理解",
-   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
+   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. „Habe Mitleid mit mir!“, sagte der zitternde Esel. „Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ „Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
   },
   {
    "n": 72,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 驢子告訴狼腳上有刺，是要「訴諸、喚起」狼的同情心（an sein Mitleid appellieren），以求脫身。\n❌ (A) zu seinem Mitleid sprechen 不是正確搭配，語意也不通。\n❌ (B) appellieren 為不及物動詞，須接 an + 第四格，von seinem Mitleid appellieren 介系詞錯誤。\n❌ (C) Mitleid aufregen 不是正確搭配，無法表達「喚起同情」。\n📚 出處：德語語法：appellieren an + Akk.（訴諸於……）",
-   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
+   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. „Habe Mitleid mit mir!“, sagte der zitternde Esel. „Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ „Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
   },
   {
    "n": 73,
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 狼表面遵守承諾替驢子拔刺，實際上卻趁機把驢子吃掉，故「就字面上是守了諾，實際上卻沒有」。\n❌ (A) 驢子最後被吃掉，並非安然無恙地繼續生活。\n❌ (B) 狼拔刺是為了吃牠，並非因守諾而使牠免於痛苦，敘述顛倒。\n❌ (D) 「眼中釘」的理解雖有趣，但並非原文情節所表達的守諾問題。\n📚 出處：閱讀測驗文本《Der Esel und der Wolf》寓意理解",
-   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
+   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. „Habe Mitleid mit mir!“, sagte der zitternde Esel. „Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ „Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
   },
   {
    "n": 74,
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 狼本來就因飢餓而欲吃驢子，驢子腳上是否有刺與狼的食慾無關，故若無刺狼仍會吃掉牠。\n❌ (A) 文中並無「無刺的驢子不好吃」之說。\n❌ (C) 狼不會為了問這種問題而放過獵物。\n❌ (D) 狼是掠食者，不會因此產生同情心。\n📚 出處：閱讀測驗文本《Der Esel und der Wolf》寓意延伸推論",
-   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
+   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. „Habe Mitleid mit mir!“, sagte der zitternde Esel. „Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ „Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
   },
   {
    "n": 75,
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 寓言寓意在於驢子不該向天敵狼祈求同情，而應更加提防，說明對掠食者懷抱惻隱之望是天真之舉。\n❌ (A) 驢子是草食動物並非掠食者，且無論如何都難敵狼。\n❌ (B) 狼是否為掠食者與其是否飢餓無關。\n❌ (D) 狼不會因驢子腳無刺就迴避牠。\n📚 出處：閱讀測驗文本《Der Esel und der Wolf》寓意理解",
-   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
+   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. „Habe Mitleid mit mir!“, sagte der zitternde Esel. „Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ „Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
   },
   {
    "n": 76,

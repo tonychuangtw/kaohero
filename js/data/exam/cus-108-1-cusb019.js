@@ -138,10 +138,10 @@ window.APP_EXAM_PAPERS['cus-108-1-cusb019'] = {
    "type": "single",
    "q": "有關計算機處理器基於指令流與資料流分類之敘述，下列何者錯誤？",
    "o": [
-    "SISD（Single Instruction stream, Single Data stream）處理器，指的是具備單一指令流與單一資料流的單",
-    "SIMD（Single Instruction stream, Multiple Data streams）處理器，具備單一指令流與多資料流，為市面",
-    "MISD（Multiple Instruction streams, Single Data stream）處理器，具備多指令流與單一資料流，是市面",
-    "MIMD（Multiple Instruction streams, Multiple Data streams）處理器，指的是具備多指令流與多資料流的"
+    "SISD（Single Instruction stream, Single Data stream）處理器，指的是具備單一指令流與單一資料流的單一處理器架構",
+    "SIMD（Single Instruction stream, Multiple Data streams）處理器，具備單一指令流與多資料流，為市面上常見用於加速陣列資料處理的架構",
+    "MISD（Multiple Instruction streams, Single Data stream）處理器，具備多指令流與單一資料流，是市面上常見的多處理器架構",
+    "MIMD（Multiple Instruction streams, Multiple Data streams）處理器，指的是具備多指令流與多資料流的多處理器架構"
    ],
    "a": 2
   },

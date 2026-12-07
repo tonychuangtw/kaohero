@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "診斷子宮平滑肌肉瘤（leiomyosarcoma）最主要之特徵包括：①腫瘤壞死（tumor necrosis） ②腫瘤出血（tumor hemorrhage） ③有絲分裂活躍性（mitotic activity） ④細胞異型（cytologic atypia）",
+   "q": "診斷子宮平滑肌肉瘤（leiomyosarcoma）最主要之特徵包括：①腫瘤壞死（tumor necrosis） ②腫瘤出血（tumor hemorrhage） ③有絲分裂活躍性（mitotic activity） ④細胞異型（cytologic atypia）",
    "o": [
     "①②③",
     "①②④",
