@@ -700,7 +700,8 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt5'] = {
     "Class B是一種metalloenzyme",
     "Class A、B、C、D酵素無法用等電點（pI）分析來區別"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 此敘述錯誤。不同的β-lactamase胺基酸組成不同，等電點（pI）也不同，可用等電聚焦電泳（isoelectric focusing）分離並搭配nitrocefin呈色，協助區別酵素種類，並非無法分析。\n❌ (A) 敘述正確。Class A（如TEM、SHV、CTX-M、KPC）以活性位置的serine攻擊β-lactam環。\n❌ (B) 敘述正確。Class C（AmpC）與Class D（OXA型）同屬serine β-lactamase，活性位置皆為serine。\n❌ (C) 敘述正確。Class B為金屬酵素（metallo-β-lactamase），活性位置需要鋅離子，可被EDTA抑制，例如NDM、VIM、IMP。\n📚 出處：醫學分子檢驗學－抗藥性基因檢測，β-lactamase的Ambler分類與等電聚焦電泳分析"
   },
   {
    "n": 50,
@@ -770,7 +771,8 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt5'] = {
     "基因數正常"
    ],
    "a": 0,
-   "fig": "img/q/107100_308_33_54.webp"
+   "fig": "img/q/107100_308_33_54.webp",
+   "exp": "✅ (A) 紅色代表腫瘤DNA、綠色代表正常DNA，縱軸為紅／綠比值。區段a的點明顯高於1.0，並超過上方界線，表示腫瘤在此區段的DNA拷貝數多於正常組織，即基因倍增。\n❌ (B) 基因缺失時腫瘤DNA較少，紅／綠比值應低於1.0，訊號點會落在基準線下方。\n❌ (C) 平衡性轉位只改變基因位置，不改變拷貝數，紅／綠比值仍約為1.0，array CGH無法偵測。\n❌ (D) 基因數正常時，腫瘤與正常DNA的量相等，紅／綠比值應落在1.0附近，與區段a明顯升高不符。\n📚 出處：醫學分子檢驗學－分子細胞遺傳學，array CGH的原理與拷貝數變化判讀"
   },
   {
    "n": 55,

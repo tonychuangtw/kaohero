@@ -112,7 +112,8 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    ],
    "a": 1,
    "fig": "img/q/105100_308_44_7.webp",
-   "needfig": true
+   "needfig": true,
+   "exp": "✅ (B) 圖B的細菌集中在試管底部。Bacteroides spp.為絕對厭氧菌，缺乏足夠能力處理氧的毒性產物，只能在氧氣最少的管底生長。\n❌ (A) 圖A的細菌集中在液面，為絕對需氧菌的生長情形，須有充足氧氣，例如Pseudomonas aeruginosa。\n❌ (C) 圖C的細菌分布全管、液面較密，為兼性厭氧菌的生長情形，有氧時長得較好，無氧也能生長，例如Escherichia coli。\n❌ (D) 圖D的細菌集中在液面稍下方，為微需氧菌的生長情形，需要低濃度氧氣，例如Campylobacter。\n📚 出處：微生物學－細菌的生長與氧氣需求，液體培養基中厭氧菌、需氧菌與兼性厭氧菌的分布"
   },
   {
    "n": 8,
