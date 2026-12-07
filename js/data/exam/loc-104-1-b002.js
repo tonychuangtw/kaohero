@@ -560,7 +560,8 @@ window.APP_EXAM_PAPERS['loc-104-1-b002'] = {
     "to be the number one"
    ],
    "a": 0,
-   "psg": "Marie had been up on to make some changes in her life for a long time, and she’d been （38） an ambition to be the boss. She finally found a job where she could 【run after herself】（39） and do things her way. In her new job, a lot of changes needed to be made, but Marie had 【a knack】（40） for reorganizing. She thought it would be necessary to keep an open mind over other employees’ complaints. This would take time and that she’d probably be working into the wee hours of morning for many weeks."
+   "psg": "Marie had been up on to make some changes in her life for a long time, and she’d been （38） an ambition to be the boss. She finally found a job where she could 【run after herself】（39） and do things her way. In her new job, a lot of changes needed to be made, but Marie had 【a knack】（40） for reorganizing. She thought it would be necessary to keep an open mind over other employees’ complaints. This would take time and that she’d probably be working into the wee hours of morning for many weeks.",
+   "exp": "✅ (A) 「run after」有「追趕、追求」之意。前文說 Marie 想改變人生，並懷抱當老闆的志向（ambition），後文又說可以「do things her way」（照自己的方式做事），所以此處指追求自己的理想，以「to pursue her dream」（追求夢想）代換最合適。\n❌ (B) 「push herself away」是把自己推開、遠離，與積極追求志向的語意相反。\n❌ (C) 「run as fast as she could」是盡全力快跑，只取「run」的字面意思；文中談的是工作與志向，不是跑步。\n❌ (D) 「be the number one」是成為第一名，強調名次與勝過他人，沒有「run after」的追求之意，文中也未提到與人競爭。\n📚 出處：英文片語「run after（追趕、追求）」與閱讀測驗「由上下文推斷詞義」"
   },
   {
    "n": 40,

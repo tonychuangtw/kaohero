@@ -9026,7 +9026,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（五）",
   "label": "111 年第二次　醫學（五）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 100
  },
  {
@@ -46532,7 +46532,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "104 年　四等　法學知識與英文",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
