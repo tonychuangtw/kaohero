@@ -337,7 +337,8 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt1'] = {
     "HCO₃⁻"
    ],
    "a": 1,
-   "fig": "img/q/104090_308_11_23.webp"
+   "fig": "img/q/104090_308_11_23.webp",
+   "exp": "✅ (B) PCO₂ 可由血液氣體分析儀的CO₂電極（Severinghaus電極）直接測得，不必查圖解表換算；它反而是用來推算其他項目的原始數據。\n❌ (A) 鹼過剩（B.E.）是由pH、PCO₂ 配合血紅素濃度，經圖解表或公式推算出來的，無法以電極直接測定。\n❌ (C) total CO₂ 是HCO₃⁻ 與溶解CO₂ 的總和（HCO₃⁻＋0.03×PCO₂），在氣體分析中屬計算值。\n❌ (D) HCO₃⁻ 由pH與PCO₂ 代入Henderson-Hasselbalch方程式或查圖解表求得。\n📚 出處：臨床生理學－動脈血液氣體分析，直接測定值（pH、PCO₂、PO₂）與圖解表推算值（HCO₃⁻、total CO₂、BE）"
   },
   {
    "n": 24,

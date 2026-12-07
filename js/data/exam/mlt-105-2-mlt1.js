@@ -154,7 +154,8 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt1'] = {
     "HCO₃⁻"
    ],
    "a": 3,
-   "fig": "img/q/105100_308_11_10.webp"
+   "fig": "img/q/105100_308_11_10.webp",
+   "exp": "✅ (D) 血液氣體分析儀只有 pH、PCO₂、PO₂ 三種電極，HCO₃⁻ 沒有直接測定，而是把測得的 pH 與 PCO₂ 代入 Henderson-Hasselbalch 方程式 pH＝6.1＋log〔HCO₃⁻／(0.03×PCO₂)〕計算而得。\n❌ (A) PO₂ 由 Clark 電極直接測定，氧在陰極被還原產生的電流與氧分壓成正比。\n❌ (B) PCO₂ 由 Severinghaus 電極直接測定，CO₂ 透過薄膜後改變內部碳酸氫鹽溶液的 pH，再換算為分壓。\n❌ (C) pH 值由玻璃電極直接測定，依膜兩側氫離子濃度差產生的電位差求得。\n📚 出處：臨床生理學－動脈血液氣體分析，直接測定項目（pH、PCO₂、PO₂）與計算項目（HCO₃⁻、BE、total CO₂）"
   },
   {
    "n": 11,
