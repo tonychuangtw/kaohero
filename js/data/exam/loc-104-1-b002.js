@@ -545,14 +545,14 @@ window.APP_EXAM_PAPERS['loc-104-1-b002'] = {
     "nursing"
    ],
    "a": 3,
-   "psg": "Marie had been up on to make some changes in her life for a long time, and she’d been (38) an ambition to be the boss. She finally found a job where she could 【run after herself (39)】 and do things her way. In her new job, a lot of changes needed to be made,but Marie had 【a knack (40)】 for reorganizing. She thought it would be necessary to keep an open mind over other employees’ complaints. This would take time and that she’d probably be working into the wee hours of morning for many weeks.",
+   "psg": "Marie had been up on to make some changes in her life for a long time, and she’d been （38） an ambition to be the boss. She finally found a job where she could 【run after herself】（39） and do things her way. In her new job, a lot of changes needed to be made, but Marie had 【a knack】（40） for reorganizing. She thought it would be necessary to keep an open mind over other employees’ complaints. This would take time and that she’d probably be working into the wee hours of morning for many weeks.",
    "exp": "✅ (D) 「nurse an ambition」是固定搭配，意思是「懷抱、心中一直存有某個抱負」；句意為她一直懷抱著當老闆的野心。\n❌ (A) 「heat」是加熱，不能和 ambition 搭配表示懷抱志向。\n❌ (B) 「make an ambition」不是英文慣用說法，抱負不是「製造」出來的。\n❌ (C) 「run」可接 business、company 表示經營，但不接 ambition。\n📚 出處：英文字彙與慣用搭配（collocation）：nurse an ambition／hope／grudge"
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "依短文選出第 39 格最適合的答案",
+   "q": "短文中的「run after herself」（39），可用下列何者代換？",
    "o": [
     "to pursue her dream",
     "to push herself away",
@@ -560,13 +560,13 @@ window.APP_EXAM_PAPERS['loc-104-1-b002'] = {
     "to be the number one"
    ],
    "a": 0,
-   "psg": "Marie had been up on to make some changes in her life for a long time, and she’d been (38) an ambition to be the boss. She finally found a job where she could 【run after herself (39)】 and do things her way. In her new job, a lot of changes needed to be made,but Marie had 【a knack (40)】 for reorganizing. She thought it would be necessary to keep an open mind over other employees’ complaints. This would take time and that she’d probably be working into the wee hours of morning for many weeks."
+   "psg": "Marie had been up on to make some changes in her life for a long time, and she’d been （38） an ambition to be the boss. She finally found a job where she could 【run after herself】（39） and do things her way. In her new job, a lot of changes needed to be made, but Marie had 【a knack】（40） for reorganizing. She thought it would be necessary to keep an open mind over other employees’ complaints. This would take time and that she’d probably be working into the wee hours of morning for many weeks."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "依短文選出第 40 格最適合的答案",
+   "q": "短文中的「a knack」（40），可用下列何者代換？",
    "o": [
     "a hunch",
     "a way",
@@ -574,7 +574,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b002'] = {
     "a need"
    ],
    "a": 1,
-   "psg": "Marie had been up on to make some changes in her life for a long time, and she’d been (38) an ambition to be the boss. She finally found a job where she could 【run after herself (39)】 and do things her way. In her new job, a lot of changes needed to be made,but Marie had 【a knack (40)】 for reorganizing. She thought it would be necessary to keep an open mind over other employees’ complaints. This would take time and that she’d probably be working into the wee hours of morning for many weeks.",
+   "psg": "Marie had been up on to make some changes in her life for a long time, and she’d been （38） an ambition to be the boss. She finally found a job where she could 【run after herself】（39） and do things her way. In her new job, a lot of changes needed to be made, but Marie had 【a knack】（40） for reorganizing. She thought it would be necessary to keep an open mind over other employees’ complaints. This would take time and that she’d probably be working into the wee hours of morning for many weeks.",
    "exp": "✅ (B) 「have a knack for」意思是「對某事有天分、很有一套」，與「have a way with／for」（擅長、很會處理）意思最接近；句意為 Marie 很擅長重新整頓組織。\n❌ (A) 「a hunch」是預感、直覺，與「天分、本事」不同。\n❌ (C) 「a prize」是獎品，語意不符。\n❌ (D) 「a need」是需要，與「擅長」意思相反方向。\n📚 出處：英文字彙與片語：have a knack for = be good at／have a way with"
   },
   {

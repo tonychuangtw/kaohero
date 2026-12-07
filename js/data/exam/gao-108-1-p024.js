@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "CH2CH2CH3 ?A. B.C. D.Br2, 照光",
+   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
    "o": [
     "",
     "",

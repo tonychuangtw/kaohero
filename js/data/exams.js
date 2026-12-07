@@ -9026,7 +9026,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（五）",
   "label": "111 年第二次　醫學（五）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100
  },
  {
