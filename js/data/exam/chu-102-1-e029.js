@@ -445,9 +445,9 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "type": "single",
    "q": "圖中振盪器之振盪頻率約為何？",
    "o": [
-    "10 × 10¹⁰ rad/sec",
+    "√10 × 10¹⁰ rad/sec",
     "10¹⁰ rad/sec",
-    "10 × 10⁹ rad/sec",
+    "√10 × 10⁹ rad/sec",
     "10⁹ rad/sec"
    ],
    "a": 0,

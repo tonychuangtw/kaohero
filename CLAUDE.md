@@ -261,6 +261,7 @@ Gulim 字型缺的 76 個常用字（列、不、率、量、度…）字形編�
 - `tools/textfix.js --write <pid>`、`breakfix.py`、`ghostfix.py`、`wrapfix.py`、`blankfix.py`、`underfix.py`、`circfix.py`：排版、換行、多出的填空線、折行、漏掉的填空、底線、圈號。用法在各檔檔頭
 - `tools/set-img2t.js 清單 [--write]`：照圖手抄選項／題幹的寫入工具，圖片題改回文字都用它
 - `tools/inline-img.py out.json [pid…]`：找夾在文字行裡的小圖（罕用字、PO₂、√2 常做成圖，轉檔後變空格或「（）」）；看過的圖記在 `inline-img-map.json`
+- `tools/rootmiss.py out.txt`（約 1 分）：根號是線條畫的、文字層沒有 √，題庫變成「15 3 牛頓」「U = I」；列出 √ 比原卷少的題，裁原卷對過再改（化學結構與電路圖會誤列）
 - `tools/chemfix.js [pid…] [--write]`：化學式與離子補上下標（PaCO2 → PaCO₂）
 - `tools/opt-trunc.js`（選項續行被丟）、`img2t-check.js`（手抄清單順序有沒有寫反）、`exam-sheet.py`（整卷拼成一張圖）：用法在檔頭
 - `tools/optcut.py out.json [pid…]` → `node tools/set-optcut.js out.json --write`：(A)～(D) 是小圖的卷，長選項被切成兩半、短的黏在一起，照小圖位置重切（新收考試開 worker 前跑）

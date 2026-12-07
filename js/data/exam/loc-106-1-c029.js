@@ -415,8 +415,8 @@ window.APP_EXAM_PAPERS['loc-106-1-c029'] = {
    "q": "如圖為 MOS 電晶體操作於飽和模式（Saturation mode）之 π 型小訊號等效電路，其中參數轉導 gm 與汲極電流 ID 的關係約為：",
    "o": [
     "gm 正比於 1/ID",
-    "gm 正比於 1/ I D",
-    "gm 正比於 I D",
+    "gm 正比於 1/√ID",
+    "gm 正比於 √ID",
     "gm 正比於 ID"
    ],
    "a": 2,
