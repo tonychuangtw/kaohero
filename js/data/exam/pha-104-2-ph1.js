@@ -1031,7 +1031,8 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
     "藉由viral thymidine kinase可轉變成5'-monophosphate",
     "可治療AIDS"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)。zidovudine 帶的是疊氮基（azido，–N₃），不是 diazo，所以 (B) 錯。但 (C) 也錯：把它磷酸化成單磷酸的是宿主細胞的 thymidine kinase，HIV 本身沒有這種酵素。\n(B) 和 (C) 都是錯誤敘述；別和靠病毒 thymidine kinase 活化的 acyclovir 混淆。"
   },
   {
    "n": 73,

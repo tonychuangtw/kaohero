@@ -804,7 +804,8 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
     "erythropoietin－gonadotropin-releasing hormone",
     "abatacept－tumor necrosis factor"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)。紅血球生成素不是促性腺激素釋放激素，所以 (C) 配對錯誤。但 (D) 也不對：abatacept 是 CTLA-4 與免疫球蛋白 Fc 的融合蛋白，作用在抑制 T 細胞共同刺激，不是腫瘤壞死因子類藥物。\n(C) 和 (D) 都是錯誤配對；請記 abatacept 作用於 CD80/CD86。"
   },
   {
    "n": 57,

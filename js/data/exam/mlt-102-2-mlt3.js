@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt3'] = {
     "monomethyl arsine（MMA）",
     "dimethyl arsine（DMA）"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)。毒理學教科書一般認為，三價無機砷的毒性比五價砷強，因為三價砷容易與蛋白質的硫氫基結合；常見的五價甲基化代謝物 MMA、DMA 毒性較低。\n依一般教科書應選 (A) As³⁺；請記「三價砷毒性大於五價砷」。"
   },
   {
    "n": 71,
