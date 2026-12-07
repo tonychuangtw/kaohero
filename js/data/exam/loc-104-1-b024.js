@@ -266,7 +266,8 @@ window.APP_EXAM_PAPERS['loc-104-1-b024'] = {
    ],
    "a": 1,
    "fig": "img/q/104180_438_2215_18.webp",
-   "needfig": true
+   "needfig": true,
+   "exp": "✅ (B) fun2 的定義語法完整：有回傳型別 double、參數 float i，並回傳 3 * i；運算結果為 float，會自動轉型為 double 回傳，完全合法。\n❌ (A) 函數標頭 double fun1(int r) 後面多了分號，變成只是原型宣告，後面的大括號區塊便沒有所屬函數，造成語法錯誤。\n❌ (C) 參數已經叫 x，函數本體最外層又宣告 int x，屬同一範圍重複宣告，編譯錯誤。\n❌ (D) 回傳型別為 void 卻寫 return s;，void 函數不可回傳值；且 C 的標準輸出函數應為 printf，不是 print。\n📚 出處：C 程式設計「函數」—函數定義、參數範圍與回傳型別。"
   },
   {
    "n": 19,
@@ -294,7 +295,8 @@ window.APP_EXAM_PAPERS['loc-104-1-b024'] = {
     "Lunar\nIris"
    ],
    "a": 2,
-   "fig": "img/q/104180_438_2215_20.webp"
+   "fig": "img/q/104180_438_2215_20.webp",
+   "exp": "✅ (C) 建構子透過 setHiName 把名稱存入 hiName，故 hello1 為 Lunar、hello2 為 Iris。cout 先印出「Say1: Lunar」，接著字串中的 \\n 使輸出換行，再印出「Say2: Iris」，共兩行。\n❌ (A) 忽略了「\\nSay2: 」開頭的換行字元 \\n，兩段不會印在同一行。\n❌ (B) 漏印「Say1: 」、「Say2: 」這兩段字串，也沒有換行。\n❌ (D) 雖有換行，但漏掉程式明確輸出的「Say1: 」與「Say2: 」前綴。\n📚 出處：C++ 程式設計「類別與物件」—建構子、成員函數與 cout 跳脫字元 \\n。"
   },
   {
    "n": 21,

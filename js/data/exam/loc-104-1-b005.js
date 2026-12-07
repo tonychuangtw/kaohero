@@ -278,7 +278,8 @@ window.APP_EXAM_PAPERS['loc-104-1-b005'] = {
     "O：organization，指組織的型態",
     "C：control，指控制權掌握在何人手中"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 此敘述錯誤。TROPICS 中的 O 是 objectives（目標），指變革的目標是否明確、可否量化，並非 organization（組織型態）。\n❌ (A) 敘述正確：T 為 time scale，評估變革所涉時間的長短。\n❌ (B) 敘述正確：R 為 resources，評估變革所需資源的來源與是否明確。\n❌ (D) 敘述正確：C 為 control，評估變革的控制權掌握在何人手中。其餘字母 P 為 perceptions（認知）、I 為 interest（利害關係）、S 為 source（變革來源）。\n📚 出處：行政學「組織變革」—Paton 與 McCalman 的 TROPICS 測試法。"
   },
   {
    "n": 20,

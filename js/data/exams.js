@@ -45664,7 +45664,7 @@ window.APP_EXAMS = [
   "subjName": "公共管理概要",
   "label": "105 年　四等　公共管理概要",
   "n": 25,
-  "exp": 23,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -45790,7 +45790,7 @@ window.APP_EXAMS = [
   "subjName": "稅務法規概要",
   "label": "105 年　四等　稅務法規概要",
   "n": 25,
-  "exp": 22,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -45860,7 +45860,7 @@ window.APP_EXAMS = [
   "subjName": "成本與管理會計概要",
   "label": "105 年　四等　成本與管理會計概要",
   "n": 20,
-  "exp": 17,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -45930,7 +45930,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（電子工程組）",
   "label": "105 年　四等　計算機概要（電子工程組）",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -46140,7 +46140,7 @@ window.APP_EXAMS = [
   "subjName": "教育學大意",
   "label": "105 年　五等　教育學大意",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -46210,7 +46210,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學大意",
   "label": "105 年　五等　經濟學大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -46322,7 +46322,7 @@ window.APP_EXAMS = [
   "subjName": "行政學",
   "label": "104 年　三等　行政學",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -46462,7 +46462,7 @@ window.APP_EXAMS = [
   "subjName": "成本與管理會計",
   "label": "104 年　三等　成本與管理會計",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -46560,7 +46560,7 @@ window.APP_EXAMS = [
   "subjName": "公共管理概要",
   "label": "104 年　四等　公共管理概要",
   "n": 25,
-  "exp": 22,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -46574,7 +46574,7 @@ window.APP_EXAMS = [
   "subjName": "行政學概要",
   "label": "104 年　四等　行政學概要",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -46728,7 +46728,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學概要",
   "label": "104 年　四等　經濟學概要",
   "n": 50,
-  "exp": 48,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -46784,7 +46784,7 @@ window.APP_EXAMS = [
   "subjName": "衛生行政學概要",
   "label": "104 年　四等　衛生行政學概要",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -46812,7 +46812,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（電子工程組）",
   "label": "104 年　四等　計算機概要（電子工程組）",
   "n": 40,
-  "exp": 37,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -46826,7 +46826,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（資訊處理組）",
   "label": "104 年　四等　計算機概要（資訊處理組）",
   "n": 40,
-  "exp": 38,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -47008,7 +47008,7 @@ window.APP_EXAMS = [
   "subjName": "教育學大意",
   "label": "104 年　五等　教育學大意",
   "n": 50,
-  "exp": 48,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -47120,7 +47120,7 @@ window.APP_EXAMS = [
   "subjName": "中文圖書分類編目大意",
   "label": "104 年　五等　中文圖書分類編目大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -47148,7 +47148,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "104 年　五等　基本電學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -47162,7 +47162,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "104 年　五等　電子學大意",
   "n": 40,
-  "exp": 35,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -48030,7 +48030,7 @@ window.APP_EXAMS = [
   "subjName": "圖書館學大意",
   "label": "103 年　五等　圖書館學大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
