@@ -652,7 +652,8 @@ window.APP_EXAM_PAPERS['vet-104-2-vet4'] = {
     "心室性心搏過速（ventricular tachycardia，VT）"
    ],
    "a": 2,
-   "fig": "img/q/104090_314_44_46.webp"
+   "fig": "img/q/104090_314_44_46.webp",
+   "exp": "✅ (C) 導程 II 每個 QRS 波群前均可見 P 波。導程 I、II 的 QRS 波群皆增寬，S 波向下且在導程 II 特別深，符合右束支阻滯造成的右心室去極化延遲。\n❌ (A) 心室期外收縮會提早出現寬大的 QRS 波群，通常沒有對應的先行 P 波。\n❌ (B) 心房提早收縮的線索是提前出現的異位 P 波，圖中未見這種早搏。\n❌ (D) 心室性心搏過速由連續快速的心室異位搏動構成，圖中各搏的 P 波與 QRS 波群維持固定的一對一關係。\n📚 出處：[《BSAVA Manual of Canine and Feline Cardiorespiratory Medicine》第 16 章〈Arrhythmias〉，右束支阻滯](https://cuvas.edu.pk/cuvas_libraries/ebooks/BSAVA%20Manual%20of%20Canine%20and%20Feline%20Cardiorespiratory%20Medicine%202nd%20Edition_045831.pdf#page=147)"
   },
   {
    "n": 47,
