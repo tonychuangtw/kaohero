@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "圖中振盪器 L₁ = μH， L₂ = μH， C = nF。其振盪頻率約為：",
+   "q": "圖中振盪器 L₁ = 10/π μH，L₂ = 30/π μH，C = 100/π nF。其振盪頻率約為：",
    "o": [
     "1 MHz",
     "500 kHz",

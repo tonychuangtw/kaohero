@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs003'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "為了要估計達到群體免疫力（herd immunity）所需的疫苗接種率，可參考以下公式：p >1−R0P：疫苗接種率R0：基礎再生數（basic reproductive number）\n下列何者正確？",
+   "q": "為了要估計達到群體免疫力（herd immunity）所需的疫苗接種率，可參考以下公式：\np > 1−1/R₀\nP：疫苗接種率\nR₀：基礎再生數（basic reproductive number）\n下列何者正確？",
    "o": [
     "基礎再生數越高，要達到群體免疫力所需的疫苗接種率越低",
     "如果未接種疫苗的群體也恰好是感染風險高的群體，則上述公式不一定成立",

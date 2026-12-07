@@ -81,10 +81,10 @@ window.APP_EXAM_PAPERS['chu-105-1-e029'] = {
    "type": "single",
    "q": "雙極性接面電晶體（BJT）的轉導值（Transconductance）gm 定義為：",
    "o": [
-    "∂iC∂vCE vCE= VCE",
-    "∂iC∂vBE i IC= C",
-    "∂iC∂vCB i IC= C",
-    "∂iB∂vBE i IC= C"
+    "∂i_C/∂v_CE（在 v_CE=V_CE 處）",
+    "∂i_C/∂v_BE（在 i_C=I_C 處）",
+    "∂i_C/∂v_CB（在 i_C=I_C 處）",
+    "∂i_B/∂v_BE（在 i_C=I_C 處）"
    ],
    "a": 1,
    "exp": "✅ (B) 轉導定義為在固定工作點（iC = IC）下，集極電流對基-射極電壓的變化率 ∂iC/∂vBE；把 iC = IS·e^(vBE/VT) 微分即得 gm = IC/VT。\n❌ (A) ∂iC/∂vCE 是輸出電導 1/ro，描述的是 Early 效應，不是轉導。\n❌ (C) 控制集極電流的是 vBE 而不是 vCB，此式沒有對應的小訊號參數。\n❌ (D) ∂iB/∂vBE 是輸入電導 1/rπ，等於 gm/β，屬輸入端參數。\n📚 出處：電子學．BJT 小訊號模型／gm = IC/VT",

@@ -93,7 +93,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列兩種反應分別為 SN1 與 SN2 親核性取代反應，若溶劑的極性減小，對反應的速率有何影響？H₂O(CH₃)₃CBr (CH₃)₃COHSN1\nNaOHCH₃CH₂CH₂Br CH₃CH₂CH₂OHH₂O, SN2",
+   "q": "下列兩種反應分別為 SN1 與 SN2 親核性取代反應，若溶劑的極性減小，對反應的速率有何影響？\n(CH₃)₃CBr →（H₂O；SN1）→ (CH₃)₃COH\nCH₃CH₂CH₂Br →（NaOH；H₂O，SN2）→ CH₃CH₂CH₂OH",
    "o": [
     "SN1 反應變快；SN2 反應變慢",
     "SN1 反應變慢；SN2 反應變快",

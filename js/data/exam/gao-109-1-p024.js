@@ -208,13 +208,14 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "type": "single",
    "q": "下列反應的例子當中，最終產物X的結構？",
    "o": [
-    "OH",
-    "OHO",
-    "O O",
-    "OO"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 3,
-   "fig": "img/q/109090_457_1807_14.webp"
+   "fig": "img/q/109090_457_1807_14.webp",
+   "needfig": true
   },
   {
    "n": 15,

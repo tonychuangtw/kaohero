@@ -10,6 +10,7 @@ const { fixPaper } = require('../tools/textfix.js');
 const { fixQ } = require('../tools/chemfix.js');
 const hedge = require('../tools/exp-hedge.js');
 const RULES = [
+  ['等號後缺分數', q => !q.needfig && /[=＝] ?[，。；]|[=＝] ?(為何|為多少|時[，：])|[當為] ?[=＝＞] ?時/.test(q.q), '分數在轉檔時掉了，對原卷補成 a/b（tools/fracmiss.py 可整站掃）'],
   ['指數沒寫成次方', q => /(?<![A-Za-z])e[-−][\d.]+[a-z]?t\b/.test(q.q + '\n' + q.o.join('\n')), '「5e-2000t」→ 寫成 5e^(-2000t)'],
   ['科學記號沒上標', (q, id) => !/^opt-/.test(id) && /[×x] ?10[3-9](?!\d|[,.]\d)/.test(q.q + '\n' + q.o.join('\n')), '「1.6×109」→ 對原卷改成 1.6×10⁹（驗光的軸度 ×105 不算）'],
   ['選項只剩「僅」', q => q.o.some(o => o.trim() === '僅'), '圈號掉了 → 看原卷補「僅①②」，舊詳解可能寫錯要一起看'],

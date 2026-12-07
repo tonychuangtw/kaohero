@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為達靈頓（Darlington）電路，若電晶體 Q₁ 與 Q₂ 之特性同為 VBE1 = VBE2 = 0.7 V，β₁ = β₂ = 50，IE2 又 VCC = 10 V，R₁ = 100 kΩ，R₂ = 3 kΩ 則電流增益值 AI = 為何？",
+   "q": "如圖所示為達靈頓（Darlington）電路，若電晶體 Q₁ 與 Q₂ 之特性同為 VBE1 = VBE2 = 0.7 V，β₁ = β₂ = 50，又 VCC = 10 V，R₁ = 100 kΩ，R₂ = 3 kΩ 則電流增益值 AI = IE2/IB1 為何？",
    "o": [
     "50",
     "51",
