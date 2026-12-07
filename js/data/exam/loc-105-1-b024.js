@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b024'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "布林（Boolean）函數 F = x ⋅ y ，可以直接使用下列那一個邏輯閘來計算？",
+   "q": "布林（Boolean）函數 F=x̄⋅ȳ，可以直接使用下列那一個邏輯閘來計算？",
    "o": [
     "OR",
     "AND",

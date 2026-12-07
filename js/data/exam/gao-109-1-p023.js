@@ -63,13 +63,12 @@ window.APP_EXAM_PAPERS['gao-109-1-p023'] = {
    "type": "single",
    "q": "若以「+」布林運算（Boolean operations）的運算子OR，且以「*」表示運算子AND，則下列布林運算的敘述何者錯誤？",
    "o": [
-    "( A + B) * ( A + B ) = A",
-    "( A * B) + ( A * B ) + ( A * B) = A + B",
-    "( A + B) * ( A + C ) = ( A * C ) + ( A * B)",
-    "( A * B) + ( A * C ) + ( B * C ) = ( A * C ) + ( A * B)"
+    "(A+B)*(A+B̄)=A",
+    "(Ā*B)+(A*B̄)+(A*B)=A+B",
+    "(A+B)*(Ā+C)=(A*C)+(Ā*B)",
+    "(A*B)+(Ā*C)+(B*C)=(A*C)+(Ā*B)"
    ],
-   "a": 3,
-   "exp": "✅ (D) 共識定理（consensus theorem）的結果為 AB＋A'C＋BC ＝ AB＋A'C，等號右側的兩項與左側前兩項須互為補數形式，本式的對應關係不成立。\n❌ (A) 分配後 A＋BB' ＝ A，恆等成立。\n❌ (B) 三個最小項合併後即 A＋B，成立。\n❌ (C) (A＋B)(A'＋C) ＝ A'B＋AC，成立。\n📚 出處：數位邏輯－布林代數與共識定理。"
+   "a": 3
   },
   {
    "n": 5,

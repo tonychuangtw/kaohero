@@ -806,10 +806,10 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "type": "single",
    "q": "肺炎鏈球菌（Streptococcus pneumoniae）採用培養液稀釋法測定抗生素藥敏試驗時，接種菌數（CFU/mL）為何？",
    "o": [
-    "5×103",
-    "5×105",
-    "5×107",
-    "5×109"
+    "5×10³",
+    "5×10⁵",
+    "5×10⁷",
+    "5×10⁹"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：依 CLSI 規範，肺炎鏈球菌（S. pneumoniae）以培養液稀釋法測定藥敏時，接種菌數為 5×10⁵ CFU/mL，可確保標準化之判讀結果。\n❌ (A) 5×10³ CFU/mL 菌量過低，可能造成偽敏感或結果不穩定。\n❌ (C) 5×10⁷ CFU/mL 菌量過高，易造成偽抗藥。\n❌ (D) 5×10⁹ CFU/mL 菌量過高，非標準接種濃度。\n📚 出處：CLSI M07 規範「肺炎鏈球菌 broth dilution 接種菌量」；CLSI M07-A11, Methods for Dilution Antimicrobial Susceptibility Tests for Bacteria That Grow Aerobically。"

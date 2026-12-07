@@ -935,7 +935,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "依多倫多大學研發的Caries Risk and Preventive Needs Assessment，下，屬於評分（rating）為0（low risk）？",
+   "q": "依多倫多大學研發的Caries Risk and Preventive Needs Assessment，Mutans streptococci 多少 CFU/mL 以下，屬於評分（rating）為0（low risk）？",
    "o": [
     "10,000",
     "1,000",

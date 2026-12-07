@@ -377,8 +377,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
     "return",
     "revert"
    ],
-   "a": 2,
-   "exp": "✅ (C) 執行 return 會結束目前函式，將控制交還呼叫端；需要回傳值時，可在 return 後寫上運算式。\n❌ (A) react 不是 C++ 關鍵字，沒有結束函式的語意。\n❌ (B) reply 可作為自訂名稱，不能作為函式返回陳述式。\n❌ (D) react 以外的英文近義詞也不能替代語法，本選項的 return 位置須以原題為準。\n📚 出處：C++ 語言「函式控制流程與 return 陳述式」"
+   "a": 2
   },
   {
    "n": 27,

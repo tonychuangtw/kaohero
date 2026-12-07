@@ -163,12 +163,12 @@ window.APP_EXAM_PAPERS['cus-107-1-cusa016'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "假設 A、B 兩人的效用函數分別為 U A = I A 與 U B = I B ， I A = 200 元， I B = 100 元。在下列何種福利函數之下，政府由 A 移轉 50 元給 B 會降低社會福利？",
+   "q": "假設 A、B 兩人的效用函數分別為 U_A=I_A 與 U_B=I_B，I_A=200 元，I_B=100 元。在下列何種福利函數之下，政府由 A 移轉 50 元給 B 會降低社會福利？",
    "o": [
-    "W = max(U A , 2U B )",
-    "W = min(U A , U B )",
-    "W = U A ×U B",
-    "W = U A + U B"
+    "W=max(U_A, 2U_B)",
+    "W=min(U_A, U_B)",
+    "W=√(U_A×U_B)",
+    "W=U_A+(1/2)U_B"
    ],
    "a": 3,
    "fig": "img/q/107050_408_1101_12.webp"
