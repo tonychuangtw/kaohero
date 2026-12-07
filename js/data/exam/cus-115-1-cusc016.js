@@ -264,7 +264,8 @@ window.APP_EXAM_PAPERS['cus-115-1-cusc016'] = {
     "loud",
     "complete"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)。empty seat 是空位的常見說法。但 open seat 在美式英語也可以指沒有人坐的位子，所以 (A) 放進句子也通。\n準備考試請優先記 empty seat，另外認得 open seat 也有空位的意思。"
   },
   {
    "n": 19,

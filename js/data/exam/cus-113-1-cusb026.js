@@ -392,7 +392,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb026'] = {
     "earliest deadline first",
     "round robin"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)。(D) round robin 在時間配額用完時，也要把 CPU 從執行中的工作收回來，同樣需要優先干預的能力，所以 (C)、(D) 都成立。\n準備考試請記：round robin 是可搶先的排程，first come first served 不可搶先。"
   },
   {
    "n": 28,
