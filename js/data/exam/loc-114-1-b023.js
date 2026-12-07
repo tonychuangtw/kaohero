@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b023'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "根據以下三個表格，以及以下的 SQL，給出查詢結果：SELECT SSNFROM Works_On w, Employee eWHERE w.SSN = e.SSN AND e.Salary>=25000AND PNO IN (SELECT SSNFROM Works_On wo, Office fWHERE wo.PNO = f.PNO AND f.Name = 'Research & Development')Employee ＿＿＿ OfficeSSN ＿＿＿ Name ＿＿＿ Salary ＿＿＿ PNO ＿＿＿ Name155 ＿＿＿ Chen ＿＿＿ 29500 ＿＿＿ 1 ＿＿＿ Accounting193 ＿＿＿ Liu ＿＿＿ 21000 ＿＿＿ 2 ＿＿＿ Human Resource221 ＿＿＿ John ＿＿＿ 31000 ＿＿＿ 3 ＿＿＿ Research and Development229 ＿＿＿ Nancy ＿＿＿ 30000247 ＿＿＿ Sean ＿＿＿ 25000Works OnSSN ＿＿＿ PNO155 ＿＿＿ 1193 ＿＿＿ 1221 ＿＿＿ 2229 ＿＿＿ 3247 ＿＿＿ 3",
+   "q": "根據以下三個表格，以及以下的 SQL，給出查詢結果：\nSELECT SSN\nFROM Works_On w, Employee e\nWHERE w.SSN = e.SSN AND e.Salary>=25000\n  AND PNO IN (SELECT SSN\n    FROM Works_On wo, Office f\n    WHERE wo.PNO = f.PNO AND f.Name = 'Research & Development')\n\nEmployee\nSSN｜Name｜Salary\n155｜Chen｜29500\n193｜Liu｜21000\n221｜John｜31000\n229｜Nancy｜30000\n247｜Sean｜25000\n\nOffice\nPNO｜Name\n1｜Accounting\n2｜Human Resource\n3｜Research and Development\n\nWorks On\nSSN｜PNO\n155｜1\n193｜1\n221｜2\n229｜3\n247｜3",
    "o": [
     "229 247",
     "229 221",
@@ -167,7 +167,8 @@ window.APP_EXAM_PAPERS['loc-114-1-b023'] = {
     "空集合"
    ],
    "a": 3,
-   "exp": "✅ (D) 子查詢比對的部門名稱為 Research & Development，與資料表中的 Research and Development 不符，子查詢結果為空，外層條件無從成立。\n❌ (A) 子查詢已無結果可供比對。\n❌ (B) 同樣不會產生任何列。\n❌ (C) 亦不會產生任何列。\n📚 出處：資料庫－巢狀查詢。"
+   "exp": "✅ (D) 子查詢比對的部門名稱為 Research & Development，與資料表中的 Research and Development 不符，子查詢結果為空，外層條件無從成立。\n❌ (A) 子查詢已無結果可供比對。\n❌ (B) 同樣不會產生任何列。\n❌ (C) 亦不會產生任何列。\n📚 出處：資料庫－巢狀查詢。",
+   "fig": "img/q/114190_443_2014_11.webp"
   },
   {
    "n": 12,

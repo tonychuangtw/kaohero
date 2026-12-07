@@ -682,7 +682,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "若病人呼吸器設定無改變，根據下列呼吸道壓力變化情況，病人的狀況可能為何？Time Plateau pressure（cm H₂O） Peak pressure（cm H₂O）09:30 20 2810:30 18 3011:00 21 45",
+   "q": "若病人呼吸器設定無改變，根據下列呼吸道壓力變化情況，病人的狀況可能為何？\nTime｜Plateau pressure（cm H₂O）｜Peak pressure（cm H₂O）\n09:30｜20｜28\n10:30｜18｜30\n11:00｜21｜45",
    "o": [
     "Static compliance變好",
     "呼吸道阻力變小",

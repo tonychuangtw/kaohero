@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['phs-111-1-phs002'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "分析 40 位 12～17 歲青少年的年齡（Age）與身高（公分）的關聯性分析，得到下表，下列敘述何者正確？Variable Estimate Lower bound of 95% CI Upper bound of 95% CIIntercept 96.82 70.09 123.56Age 4.44 2.54 6.34R² = 0.37",
+   "q": "分析 40 位 12～17 歲青少年的年齡（Age）與身高（公分）的關聯性分析，得到下表，下列敘述何者正確？\nVariable｜Estimate｜Lower bound of 95% CI｜Upper bound of 95% CI\nIntercept｜96.82｜70.09｜123.56\nAge｜4.44｜2.54｜6.34\nR² = 0.37",
    "o": [
     "皮爾森相關係數（Pearson correlation coefficient）是 0.37，迴歸係數（regression coefficient）是 4.44",
     "皮爾森相關係數是 0.61，迴歸係數是 4.44",

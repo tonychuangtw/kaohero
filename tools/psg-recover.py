@@ -23,7 +23,7 @@ import parse as P
 import parse_gao as G
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANG = {'chu', 'gao', 'loc', 'pol', 'tou', 'rai', 'imm', 'nsi', 'vtr', 'jud', 'rea', 'acc', 'soc', 'fir'}   # 有題組文章的類科；醫事類的跳過理由多半是「承上題」，不是文章
+LANG = {'chu', 'gao', 'loc', 'pol', 'tou', 'rai', 'imm', 'nsi', 'vtr', 'jud', 'cus', 'rea', 'acc', 'soc', 'fir'}   # 有題組文章的類科；醫事類的跳過理由多半是「承上題」，不是文章
 INTRO = re.compile(r'^(?:請?依下文|閱讀下文)?[，,]?\s*(?:回答)?\s*第[^題]{0,6}題\s*(?:至|到)\s*第[^題]{0,6}題(?:[，,][^。]{0,20}?者|的\S{0,4}文章)?[：:，,]?\s*')
 # 引導語（整段吃掉）；_N 到 M 題的範圍另外由 rng 讀
 LEAD = re.compile(r'(?:請?依(?:據)?(?:下[文列圖表]|上文)|請?閱讀下[文列]|請?回答(?:下列)?|閱讀測驗)?[^第\d。]{0,12}第?\s*\d+\s*題?\s*(?:至|到|~|～|-|－|–|—|─)\s*第?\s*\d+\s*題(?:為題組)?[：:，,。]?')

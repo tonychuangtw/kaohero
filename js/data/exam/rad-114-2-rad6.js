@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
    "o": [
     "⁹⁹ᵐTc-sestamibi",
     "¹²³I-NaI",
-    "²⁰¹T1-TlCl",
+    "²⁰¹Tl-TlCl",
     "⁹⁹ᵐTc-pertechnetate"
    ],
    "a": 0,

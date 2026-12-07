@@ -39,6 +39,7 @@ SOURCES = [
     ('nsi', 'pol', 'civil', 'nsi'),
     ('vtr', 'pol', 'civil', 'vtr'),
     ('jud', 'jud', 'civil', 'jud'),
+    ('cus', 'cus', 'civil', 'cus'),
     ('rea', 'rea', 'civil', 'rea'),
     ('acc', 'rea', 'civil', 'acc'),
     ('soc', 'sw', 'civil', 'sw'),

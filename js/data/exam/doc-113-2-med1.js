@@ -1069,12 +1069,12 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "將Michaelis-Menten equation轉型作成的雙倒數圖（double reciprocal plot），稱為Lineweaver-Burk V K V V plot，其方程式：1/ 0= m/( max[S])+1/ max，由此雙倒數圖要如何求得 m？ K",
+   "q": "將Michaelis-Menten equation轉型作成的雙倒數圖（double reciprocal plot），稱為Lineweaver-Burk plot，其方程式：1/V₀＝Kₘ/(Vmax[S])＋1/Vmax，由此雙倒數圖要如何求得Kₘ？",
    "o": [
-    "X軸的截距為其 m K",
-    "X軸截距的倒數為其 m K K",
-    "X軸截距的倒數乘以-1為其 m",
-    "Y軸截距的倒數乘以-1為其Km"
+    "X軸的截距為其Kₘ",
+    "X軸截距的倒數為其Kₘ",
+    "X軸截距的倒數乘以-1為其Kₘ",
+    "Y軸截距的倒數乘以-1為其Kₘ"
    ],
    "a": 2,
    "exp": "✅ (C) X 軸截距的倒數乘以 −1：在雙倒數圖上令 1/V₀ ＝ 0，可解得 1/[S] ＝ −1/Km，也就是 X 軸截距等於 −1/Km；取倒數再乘以 −1 即得 Km。\n❌ (A) X 軸截距即為 Km：截距是負值且為倒數形式，不能直接當作 Km。\n❌ (B) X 軸截距的倒數：得到的是 −Km，符號相反。\n❌ (D) Y 軸截距的倒數乘以 −1：Y 軸截距是 1/Vmax，其倒數為 Vmax，與 Km 無關。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，酵素動力學章。"

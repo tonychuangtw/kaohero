@@ -275,9 +275,9 @@ window.APP_EXAM_PAPERS['loc-107-1-b023'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下圖的關節點（articulation points）為何？1 2 64 5",
+   "q": "下圖的關節點（articulation points）為何？",
    "o": [
-    "2 、3",
+    "2、3",
     "2、3、6",
     "6",
     "0、1、4、5"

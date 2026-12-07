@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "小明到電腦商場購買電腦，他看到以下的電腦規格：λ Intel Core i9-7900X 8 Core 3.3 GHzλ 13 MB L3 cacheλ 32 GB DDR4 2800MHzλ NVIDIA GeForce GT 8 GB GDDR5λ 1 TB SATA3 HDDλ 500 GB SATA3 SSD請問下列敘述何者錯誤？",
+   "q": "小明到電腦商場購買電腦，他看到以下的電腦規格：\n• Intel Core i9-7900X 8 Core 3.3 GHz\n• 13 MB L3 cache\n• 32 GB DDR4 2800MHz\n• NVIDIA GeForce GT 8 GB GDDR5\n• 1 TB SATA3 HDD\n• 500 GB SATA3 SSD\n請問下列敘述何者錯誤？",
    "o": [
     "這台電腦有大約 40 G 的揮發性（volatile）記憶體",
     "這台電腦中，存取速度最快的記憶體是 L3 cache",

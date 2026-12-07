@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph3'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "已知ciprofloxacin之藥動參數如下：口服生體可用 尿液排除比 血漿蛋白結合 清除率 擬似分布體 半衰期藥品率（%） 率（%） 率（%） （mL/min） 積（L） （hr）ciprofloxacin 40 420±8460±12 65±12 130±28 4.1±0.9根據上述參數，請選出錯誤之敘述？",
+   "q": "已知ciprofloxacin之藥動參數如下：\n藥品｜口服生體可用率（%）｜尿液排除比率（%）｜血漿蛋白結合率（%）｜清除率（mL/min）｜擬似分布體積（L）｜半衰期（hr）\nciprofloxacin｜60±12｜65±12｜40｜420±84｜130±28｜4.1±0.9\n根據上述參數，請選出錯誤之敘述？",
    "o": [
     "Ciprofloxacin口服吸收良好，百分之九十五的人吸收在36%～84%間",
     "本藥廣為分佈在全身體液與各組織",
@@ -1122,7 +1122,8 @@ window.APP_EXAM_PAPERS['pha-102-1-ph3'] = {
     "在病人肌酸酐（creatinine）清除率小於50 mL/min時，ciprofloxacin無需考慮調整劑量"
    ],
    "a": 3,
-   "exp": "✅ (D) 本題選錯誤者。肌酸酐清除率低於 50 mL/min 時，ciprofloxacin 必須延長間隔或減量。\n❌ (A) 生體可用率 60±12%，平均值±2 標準差即 36～84%，敘述正確。\n❌ (B) 分布體積遠大於體液總量，代表廣泛分布於組織。\n❌ (C) 尿中以原形排除的比率高，主要排除器官為腎。\n📚 出處：Applied Therapeutics—Fluoroquinolones"
+   "exp": "✅ (D) 本題選錯誤者。肌酸酐清除率低於 50 mL/min 時，ciprofloxacin 必須延長間隔或減量。\n❌ (A) 生體可用率 60±12%，平均值±2 標準差即 36～84%，敘述正確。\n❌ (B) 分布體積遠大於體液總量，代表廣泛分布於組織。\n❌ (C) 尿中以原形排除的比率高，主要排除器官為腎。\n📚 出處：Applied Therapeutics—Fluoroquinolones",
+   "fig": "img/q/102020_310_44_79.webp"
   },
   {
    "n": 80,

@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raia008'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "根據簡單凱因斯理論(The Simple Keynessian Theory)，若經濟體系的實際支出（actual expenditure）超過預擬支出（planned expenditure），則經濟體系將會產生何種變化？103年 公 務 人 員 特 種 考 試 警 察 人 員 考 試",
+   "q": "根據簡單凱因斯理論(The Simple Keynessian Theory)，若經濟體系的實際支出（actual expenditure）超過預擬支出（planned expenditure），則經濟體系將會產生何種變化？",
    "o": [
     "",
     "",
