@@ -571,8 +571,8 @@ window.APP_EXAM_PAPERS['aud-108-2-aud5'] = {
    "q": "有關頸前庭誘發肌電位檢查（cervical vestibular evoked myogenic potential, cVEMP）的敘述，下列何者正確？",
    "o": [
     "產生的肌電位主要來自於橢圓囊（utricle）的刺激",
-    "肌電位的反應只能以聲音刺激來誘發，比眼前庭誘發肌電位（ocular vestibular evoked myogenic potential, oVEMP）",
-    "反應波的潛時（latency）的反應波潛時來得長",
+    "肌電位的反應只能以聲音刺激來誘發",
+    "反應波的潛時（latency），比眼前庭誘發肌電位（ocular vestibular evoked myogenic potential, oVEMP）的反應波潛時來得長",
     "反應波的主要神經迴路依賴前庭眼反射（vestibulo-ocular reflex）"
    ],
    "a": 2

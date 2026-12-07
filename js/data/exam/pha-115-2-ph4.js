@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "泡製每 mL 含 100 mg MgSO4．7H2O 之硫酸鎂溶液 20 mL，此溶液含有多少 mEq 的鎂離子？〔MgSO4 分子量為120，MgSO4．7H2O 分子量為 246〕",
+   "q": "泡製每 mL 含 100 mg MgSO₄．7H2O 之硫酸鎂溶液 20 mL，此溶液含有多少 mEq 的鎂離子？〔MgSO₄ 分子量為120，MgSO₄．7H2O 分子量為 246〕",
    "o": [
     "32.52",
     "16.26",

@@ -424,7 +424,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt1'] = {
     "正常"
    ],
    "a": 1,
-   "fig": "img/q/113090_308_11_29.webp"
+   "fig": "img/q/113090_308_11_29b.webp"
   },
   {
    "n": 30,

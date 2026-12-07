@@ -652,8 +652,8 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt3'] = {
    "type": "single",
    "q": "變性血紅素（methemoglobin）主要攜帶了下列何物？",
    "o": [
-    "Mg2+",
-    "Fe3+",
+    "Mg²⁺",
+    "Fe³⁺",
     "sulfur",
     "cyanide"
    ],

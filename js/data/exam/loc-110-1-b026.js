@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "要完成下列的化學轉換需使用那一個反應序列？1) BH3, THF ＿＿＿ PCC1) Hg(OAc)2, H2O ＿＿＿ PCCA. ＿＿＿ B.2) H2O2, NaOH ＿＿＿ CH2Cl22) NaBH4 ＿＿＿ CH2Cl2OsO4 (catalyst) K2Cr2O7, H2SO4 ＿＿＿ 1) BH3, THF ＿＿＿ HIO4C. ＿＿＿ D.NMO ＿＿＿ H2O ＿＿＿ 2) H2O2, NaOH",
+   "q": "要完成下列的化學轉換需使用那一個反應序列？1) BH3, THF ＿＿＿ PCC1) Hg(OAc)2, H₂O ＿＿＿ PCCA. ＿＿＿ B.2) H₂O₂, NaOH ＿＿＿ CH2Cl22) NaBH₄ ＿＿＿ CH2Cl2OsO4 (catalyst) K2Cr2O7, H₂SO₄ ＿＿＿ 1) BH3, THF ＿＿＿ HIO4C. ＿＿＿ D.NMO ＿＿＿ H₂O ＿＿＿ 2) H₂O₂, NaOH",
    "o": [
     "",
     "",
@@ -269,7 +269,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列反應式中最終主要產物的結構為何者？OO 11.. excess CH3MgBr?",
+   "q": "下列反應式中最終主要產物的結構為何者？OO 11.. excess CH₃MgBr?",
    "o": [
     "",
     "",
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "何者為甲苯（toluene）與過錳酸鉀（KMnO4）反應後的主要產物？",
+   "q": "何者為甲苯（toluene）與過錳酸鉀（KMnO₄）反應後的主要產物？",
    "o": [
     "",
     "",
@@ -379,7 +379,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列反應式中主要產物的結構為何者？O ＿＿＿ O ＿＿＿ O i. NH3, H2O?",
+   "q": "下列反應式中主要產物的結構為何者？O ＿＿＿ O ＿＿＿ O i. NH₃, H₂O?",
    "o": [
     "",
     "",

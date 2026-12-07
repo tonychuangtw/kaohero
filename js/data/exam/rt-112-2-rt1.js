@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "當病人的P50為40 mm Hg，與下列那些狀況有關？①PaCO2上升 ②pH＝7.25 ③BT＝35℃ ④HbCO＝14% ⑤2,3-DPG升高",
+   "q": "當病人的P50為40 mm Hg，與下列那些狀況有關？①PaCO₂上升 ②pH＝7.25 ③BT＝35℃ ④HbCO＝14% ⑤2,3-DPG升高",
    "o": [
     "①②⑤",
     "①②③",

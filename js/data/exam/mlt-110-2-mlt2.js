@@ -824,7 +824,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
    "type": "single",
    "q": "下列那項檢驗結果最無法合理解釋發紺（cyanosis）病人的情況？",
    "o": [
-    "含Fe3+的血色素量上升",
+    "含Fe³⁺的血色素量上升",
     "變性血色素（methemoglobin）含量上升",
     "Methemoglobin reductase含量上升",
     "Hb M含量上升"

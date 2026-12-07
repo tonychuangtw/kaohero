@@ -275,10 +275,10 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
    "type": "single",
    "q": "有關 AARC 臨床操作指引中，嬰幼兒使用經鼻持續性氣道正壓（nasal CPAP）治療的敘述，下列何者錯誤？",
    "o": [
-    "CPAP 起始設定由 5～7 cm H2O 開始",
-    "CPAP 若需調整，每次 1～2 cm H2O",
-    "當 FiO2 降至 0.3～0.4，且氧合功能充足，就可以開始脫離",
-    "當 PaCO2 為 65 mm Hg 就可以開始脫離"
+    "CPAP 起始設定由 5～7 cm H₂O 開始",
+    "CPAP 若需調整，每次 1～2 cm H₂O",
+    "當 FiO₂ 降至 0.3～0.4，且氧合功能充足，就可以開始脫離",
+    "當 PaCO₂ 為 65 mm Hg 就可以開始脫離"
    ],
    "a": 3
   },
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "小兒病人在氧合指數（O2 index）達到下列何者時，應考慮使用高頻通氣？",
+   "q": "小兒病人在氧合指數（O₂ index）達到下列何者時，應考慮使用高頻通氣？",
    "o": [
     "10",
     "20",
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "呼吸器使用病人接受 end-inspiratory hold maneuver 後，呈現下列圖形。若呼吸器的潮氣容積為 450 mL，PEEP 為 5 cm H2O，則呼吸系統靜態順應性（static compliance）為多少 mL/cm H2O？",
+   "q": "呼吸器使用病人接受 end-inspiratory hold maneuver 後，呈現下列圖形。若呼吸器的潮氣容積為 450 mL，PEEP 為 5 cm H₂O，則呼吸系統靜態順應性（static compliance）為多少 mL/cm H₂O？",
    "o": [
     "90",
     "45",
@@ -597,7 +597,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
    "type": "single",
    "q": "下列何者為評估新生兒使用吸入一氧化氮治療的最佳指標？",
    "o": [
-    "PaO2/FiO2",
+    "PaO₂/FiO₂",
     "oxygenation index",
     "Qs/Qt",
     "mean airway pressure"
@@ -611,10 +611,10 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
    "type": "single",
    "q": "體重 60 公斤的 44 歲男病人，因氣喘發作導致動脈血中二氧化碳分壓升高而意識喪失，給予氣管插管並使用呼吸器，下列敘述何者正確？",
    "o": [
-    "使用容積控制型通氣模式，潮氣容積為 800 mL，呼吸速率為 20 次／分鐘，吐氣末正壓為 0 cm H2O",
+    "使用容積控制型通氣模式，潮氣容積為 800 mL，呼吸速率為 20 次／分鐘，吐氣末正壓為 0 cm H₂O",
     "使用容積控制型通氣模式，發現吐氣末流量一直無法歸零，可能發生自發性吐氣末正壓",
-    "使用壓力支持型通氣模式，初始壓力為 5 cm H2O，吐氣末正壓為 3 cm H2O",
-    "使用持續性氣道正壓通氣模式，吐氣末正壓為 0 cm H2O"
+    "使用壓力支持型通氣模式，初始壓力為 5 cm H₂O，吐氣末正壓為 3 cm H₂O",
+    "使用持續性氣道正壓通氣模式，吐氣末正壓為 0 cm H₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 氣喘使氣道阻力升高。下一次吸氣開始時仍有吐氣流量，表示肺尚未排空，可能因氣體滯留形成 auto-PEEP。\n❌ (A) 大潮氣容積合併每分鐘 20 次，會增加每分鐘須排出的氣量並縮短吐氣時間。\n❌ (C) 單純壓力支持依賴病人觸發，難以保障意識喪失者的通氣。\n❌ (D) CPAP 設為零既無持續正壓，也無強制送氣，無法矯正嚴重低通氣。\n📚 出處：重症氣喘的動態肺過度充氣與機械通氣"
@@ -667,7 +667,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "昏迷病人被送至急診，吸空氣下動脈血液氣體分析值為：PaO2＝45 mm Hg，PaCO2＝85 mm Hg，pH＝7.21，此時病人需要下列何種治療？",
+   "q": "昏迷病人被送至急診，吸空氣下動脈血液氣體分析值為：PaO₂＝45 mm Hg，PaCO₂＝85 mm Hg，pH＝7.21，此時病人需要下列何種治療？",
    "o": [
     "高流量氧氣鼻管",
     "非侵襲性正壓呼吸器",
@@ -697,9 +697,9 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
    "type": "single",
    "q": "當病人出現下列何種情況時，應考慮因通氣衰竭（ventilatory failure）而啟動機械通氣？",
    "o": [
-    "PaCO2＞50 mm Hg 合併 pH＜7.25",
-    "SpO2＞95％",
-    "PaO2＞80 mm Hg",
+    "PaCO₂＞50 mm Hg 合併 pH＜7.25",
+    "SpO₂＞95％",
+    "PaO₂＞80 mm Hg",
     "FEV1/FVC＞70％"
    ],
    "a": 0,
@@ -796,7 +796,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
    "q": "65 歲病人因 A 型流感造成 ARDS，插管後進入加護病房治療，下列呼吸器的調整策略何者不恰當？",
    "o": [
     "使用較低的潮氣容積（4～8 mL/kg PBW）",
-    "維持吸氣高原壓（Pplat）小於 30 cm H2O",
+    "維持吸氣高原壓（Pplat）小於 30 cm H₂O",
     "使用肺泡再擴張術，對所有 ARDS 病人皆有效",
     "對於重度 ARDS 病人，可進行每天至少 12～16 小時俯臥式通氣（prone ventilation）"
    ],
@@ -837,7 +837,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
    "type": "single",
    "q": "關於自主呼吸試驗（spontaneous breathing trial, SBT），下列敘述何者錯誤？",
    "o": [
-    "SBT 可以採用下列任一方法進行：low level CPAP（5 cm H2O）、low level of PSV（5～8 cm H2O）或 T-piece",
+    "SBT 可以採用下列任一方法進行：low level CPAP（5 cm H₂O）、low level of PSV（5～8 cm H₂O）或 T-piece",
     "研究顯示：當病人能夠耐受 30～120 分鐘的 SBT 時，有 77％～85％病人可以成功脫離呼吸器並進行拔管",
     "研究顯示：各種 SBT 的方法中，T-piece 比 low level of PSV 更能縮短呼吸器使用時間和 ICU 住院時間",
     "不必要地延長失敗的 SBT，會導致肌肉疲勞、血液動力學不穩及氣體交換惡化"
@@ -1052,9 +1052,9 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
    "q": "有關早產兒之高頻振盪通氣（high-frequency oscillatory ventilation）初始設定，下列何者正確？",
    "o": [
     "吸氣時間：25％",
-    "平均氣道壓：傳統呼吸器模式的平均氣道壓加 2～4 cm H2O",
+    "平均氣道壓：傳統呼吸器模式的平均氣道壓加 2～4 cm H₂O",
     "呼吸次數：500 次／分鐘",
-    "吐氣末正壓：0 cm H2O"
+    "吐氣末正壓：0 cm H₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 由傳統通氣改用 HFOV 且需要肺泡復張時，初始平均氣道壓常較原值高約 2～4 cmH₂O，再依肺容積、氧合及循環反應調整。\n❌ (A) 常用振盪器的起始吸氣占比約為 33％，實際值依機型而定。\n❌ (C) 500 次／分約為 8.3 Hz，早產兒常用的初始頻率較高，約 10～15 Hz。\n❌ (D) HFOV 以持續擴張壓為基線，主要設定平均氣道壓，並非將 PEEP 設零。\n📚 出處：[新生兒加護病房呼吸支持指引，高頻振盪通氣初始設定](https://ashfordstpeters.net/Guidelines_Neonatal/Respiratory%20Support%20on%20NICU%20Jul%202022.pdf)"
@@ -1122,8 +1122,8 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
    "o": [
     "調高吸氣正壓（IPAP）會增加潮氣容積",
     "調高吐氣正壓（EPAP）會減少功能肺餘量（FRC）",
-    "調高吐氣正壓（EPAP）會增加 PaO2",
-    "調高吸氣正壓（IPAP）會減少 PaCO2"
+    "調高吐氣正壓（EPAP）會增加 PaO₂",
+    "調高吸氣正壓（IPAP）會減少 PaCO₂"
    ],
    "a": 1,
    "exp": "✅ (B) EPAP 可防止肺泡在吐氣末塌陷，適度提高通常會增加吐氣末肺容積與功能肺餘量，選項把方向寫反。\n❌ (A) EPAP 不變時，提高 IPAP 會增加壓力支持差，通常使潮氣容積增加。\n❌ (C) 可復張的肺區重新開放後，分流減少，PaO₂ 可上升。\n❌ (D) EPAP 不變時，提高 IPAP 若能增加有效肺泡通氣，PaCO₂ 便可下降。\n📚 出處：雙相正壓的壓力支持差、肺泡通氣與氧合"
@@ -1135,8 +1135,8 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
    "q": "杜興氏肌肉萎縮症（Duchenne muscular dystrophy）病人使用非侵襲性呼吸器的時機，下列何者錯誤？",
    "o": [
     "FVC＜50％預測值",
-    "MIP（maximum inspiratory pressure）＜60 cm H2O",
-    "夜間血氧飽和度下降或 PCO2 上升",
+    "MIP（maximum inspiratory pressure）＜60 cm H₂O",
+    "夜間血氧飽和度下降或 PCO₂ 上升",
     "痰液多不易咳出"
    ],
    "a": 3,

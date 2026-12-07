@@ -247,7 +247,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med5'] = {
    "q": "20 歲女性，右側臉頰患有先天性微血管畸形（capillary malformation），俗稱葡萄酒色斑（port wine stain），治療上選擇下列何種雷射最為適合？",
    "o": [
     "銣雅鉻雷射（Nd:YAG laser）",
-    "二氧化碳雷射（CO2 laser）",
+    "二氧化碳雷射（CO₂ laser）",
     "脈衝式染料雷射（pulsed-dye laser）",
     "紅寶石雷射（ruby laser）"
    ],

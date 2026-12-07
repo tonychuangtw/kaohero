@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt3'] = {
    "q": "以 uricase 法測定尿酸，下列敘述何者最不適當？",
    "o": [
     "uricase 法比 phosphotungstic acid 化學法特異性低",
-    "會產生 CO2 分子與 allantoin",
+    "會產生 CO₂ 分子與 allantoin",
     "peroxidase 為偶合酵素來進行呈色反應",
     "guanine 會干擾反應造成正誤差"
    ],
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt3'] = {
    "q": "有關合成膽固醇之速率決定步驟（rate-limiting step），需要何種酵素與輔酶參與？",
    "o": [
     "acetoacetyl-CoA synthetase 與 pyridoxal-5-phosphate",
-    "HMG-CoA synthase 與 FADH2",
+    "HMG-CoA synthase 與 FADH₂",
     "HMG-CoA reductase 與 NADPH",
     "HMG-CoA lyase 與 thiamine pyrophosphate"
    ],
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt3'] = {
    "q": "下列血漿電解質中，何者影響滲透壓最大？",
    "o": [
     "氯離子（Cl⁻）",
-    "重碳酸根離子（HCO3⁻）",
+    "重碳酸根離子（HCO₃⁻）",
     "鉀離子（K⁺）",
     "鈣離子（Ca²⁺）"
    ],

@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Just before World War I, a new agent, methyl bromide, was introduced in Europe for fire suppression purposes. This agent was extremely effective and outperformed CO2 on both flammable liquids and, because of its poor conductivity, ＿＿＿ fires.",
+   "q": "Just before World War I, a new agent, methyl bromide, was introduced in Europe for fire suppression purposes. This agent was extremely effective and outperformed CO₂ on both flammable liquids and, because of its poor conductivity, ＿＿＿ fires.",
    "o": [
     "pool",
     "water reactive",

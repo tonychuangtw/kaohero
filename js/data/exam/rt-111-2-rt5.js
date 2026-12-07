@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "急診室病人表現嚴重呼吸淺快、費力合併低血壓和意識混亂。胸部Ｘ光檢查顯示雙側肺浸潤，動脈血氣體分析結果：PaO2/FiO2 比率為 140，但沒有充血性心臟衰竭。這名病人最可能是什麼情況？",
+   "q": "急診室病人表現嚴重呼吸淺快、費力合併低血壓和意識混亂。胸部Ｘ光檢查顯示雙側肺浸潤，動脈血氣體分析結果：PaO₂/FiO₂ 比率為 140，但沒有充血性心臟衰竭。這名病人最可能是什麼情況？",
    "o": [
     "氣喘",
     "急性呼吸窘迫症候群",
@@ -148,7 +148,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "o": [
     "可常規作為急性呼吸窘迫症候群初期使用",
     "病人的動脈氧分壓與呼吸器的平均氣道壓力成正相關",
-    "病人使用高頻振盪通氣時若動脈 CO2 上升，應調高振盪頻率（frequency）以利 CO2 排出",
+    "病人使用高頻振盪通氣時若動脈 CO₂ 上升，應調高振盪頻率（frequency）以利 CO₂ 排出",
     "成年病人使用高頻振盪通氣時，起初使用的平均氣道壓力應調整為原本呼吸器的最高吸氣壓力"
    ],
    "a": 1,
@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "意識清楚病人因持續呼吸短促至急診室，室內空氣之動脈血氣體分析 ABG 如下：pH＝7.2，PaCO2＝60 mm Hg，PaO2＝55 mm Hg，HCO3⁻＝23 mEq/L，下列敘述何者正確？",
+   "q": "意識清楚病人因持續呼吸短促至急診室，室內空氣之動脈血氣體分析 ABG 如下：pH＝7.2，PaCO₂＝60 mm Hg，PaO₂＝55 mm Hg，HCO₃⁻＝23 mEq/L，下列敘述何者正確？",
    "o": [
     "病人處於 respiratory alkalosis 狀態",
     "病人處於 metabolic acidosis 狀態",
@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "呼吸器模式：容積控制模式，FiO2：0.5，VT：600 mL，peak inspiratory pressure︰35 cm H2O，f：15 bpm，PEEP：10 cm H2O，plateau pressure：30 cm H2O，inspiratory flow rate：60 LPM，此病人的 static compliance（mL/cm H2O）為何？",
+   "q": "呼吸器模式：容積控制模式，FiO₂：0.5，VT：600 mL，peak inspiratory pressure︰35 cm H₂O，f：15 bpm，PEEP：10 cm H₂O，plateau pressure：30 cm H₂O，inspiratory flow rate：60 LPM，此病人的 static compliance（mL/cm H₂O）為何？",
    "o": [
     "10",
     "20",
@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "78 歲男性體重 50 公斤，因急性呼吸窘迫症候群接受侵襲性呼吸器治療，呼吸器設定如下：FiO2：70%，PaO2；60 mm Hg，吐氣末正壓（PEEP）：12 cm H2O，肺順應性（compliance）：35 mL/cm H2O，此病人的急性呼吸窘迫症候群等級為何？",
+   "q": "78 歲男性體重 50 公斤，因急性呼吸窘迫症候群接受侵襲性呼吸器治療，呼吸器設定如下：FiO₂：70%，PaO₂；60 mm Hg，吐氣末正壓（PEEP）：12 cm H₂O，肺順應性（compliance）：35 mL/cm H₂O，此病人的急性呼吸窘迫症候群等級為何？",
    "o": [
     "急性肺損傷 acute lung injury（ALI）",
     "輕度急性呼吸窘迫症候群",
@@ -283,11 +283,11 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "70 歲急性肺水腫病人接受侵襲性呼吸器治療，血壓 130/70 mm Hg，呼吸器設定為 pressure control ventilation，FiO2：0.8，PEEP：5 cm H2O，inspiratory pressure：30 cm H2O，動脈血氣體分析 pH：7.36，PaO2：55 mm Hg，PaCO2：38 mm Hg，HCO3⁻：22 mEq/L，下列敘述何者正確？",
+   "q": "70 歲急性肺水腫病人接受侵襲性呼吸器治療，血壓 130/70 mm Hg，呼吸器設定為 pressure control ventilation，FiO₂：0.8，PEEP：5 cm H₂O，inspiratory pressure：30 cm H₂O，動脈血氣體分析 pH：7.36，PaO₂：55 mm Hg，PaCO₂：38 mm Hg，HCO₃⁻：22 mEq/L，下列敘述何者正確？",
    "o": [
-    "應嘗試調升 PEEP，以改善低血氧症並降低 FiO2",
+    "應嘗試調升 PEEP，以改善低血氧症並降低 FiO₂",
     "應增加 inspiratory pressure 來改善低血氧",
-    "優先增加 FiO2 以改善組織缺氧",
+    "優先增加 FiO₂ 以改善組織缺氧",
     "應增加呼吸器設定呼吸速率來改善每分鐘通氣量"
    ],
    "a": 0,
@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "type": "single",
    "q": "COPD 病人，胸部 X 光沒有 ARDS 的表現，因二氧化碳累積需使用呼吸器，醫師考慮先使用非侵襲性正壓呼吸器（BiPAP），下列何種狀況不是使用 BiPAP 應注意的風險？",
    "o": [
-    "動脈血氣體分析中，FiO2：room air、pH：7.38、PaO2：58 mm Hg、PaCO2：70 mm Hg",
+    "動脈血氣體分析中，FiO₂：room air、pH：7.38、PaO₂：58 mm Hg、PaCO₂：70 mm Hg",
     "因有肺炎，痰液量多且濃",
     "意識不清，時好時壞",
     "因肺炎、菌血症而有低血壓（SBP＜90 mm Hg），正接受點滴及白蛋白輸注"
@@ -368,8 +368,8 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "q": "使用侵襲性呼吸器的慢性阻塞性肺病（COPD）病人，吐氣末正壓（PEEP）的設定，下列何者正確？",
    "o": [
     "調整 PEEP 時，皆需設定為機器代償自發性吐氣末正壓（auto-PEEP）",
-    "發生壓力性氣胸尚未放置胸管時，PEEP 必須設為 0 cm H2O",
-    "PEEP 應設在 3 cm H2O 以下",
+    "發生壓力性氣胸尚未放置胸管時，PEEP 必須設為 0 cm H₂O",
+    "PEEP 應設在 3 cm H₂O 以下",
     "PEEP 的調整，可以不需考量高腦壓或是低血壓的問題"
    ],
    "a": 1
@@ -438,8 +438,8 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "o": [
     "要先了解病人病史，包括吸菸史及是否有 COPD 等",
     "潮氣容積先設在 6～8 mL/kg 即可",
-    "吐氣末正壓（PEEP）可以設定在 5 cm H2O，並視病況調整",
-    "FiO2 應設在 60%以上"
+    "吐氣末正壓（PEEP）可以設定在 5 cm H₂O，並視病況調整",
+    "FiO₂ 應設在 60%以上"
    ],
    "a": 3,
    "exp": "✅ (D) 冠狀動脈繞道術後的 FiO₂ 應依血氧飽和度及動脈血氣調整。手術本身並未規定所有病人均須維持在 60% 以上。\n❌ (A) 吸菸及 COPD 病史有助於預估氣流阻塞、分泌物與吐氣時間需求。\n❌ (B) 以預測體重設定潮氣容積 6～8 mL/kg，是常用的肺保護性起始範圍。\n❌ (C) 可由 PEEP 5 cmH₂O 起始，再依肺擴張、氧合及循環反應調整。\n📚 出處：心臟手術後的肺保護性機械通氣初始設定。"
@@ -492,8 +492,8 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "type": "single",
    "q": "車禍病人肝臟撕裂傷須緊急手術，術中 Hb 6.5 g/dL，有關生理變化的敘述，下列何者最正確？",
    "o": [
-    "PaO2 不會變低",
-    "SaO2 不會變低",
+    "PaO₂ 不會變低",
+    "SaO₂ 不會變低",
     "氧氣輸送量不變",
     "血氧含量變少"
    ],
@@ -504,7 +504,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "68 歲女性有左心衰竭、慢性腎衰竭及冠心症，因呼吸困難住進加護病房，CXR 顯示兩側肺水腫，血壓 180/98mm Hg，下肢冰冷，CVP=20 cm H2O，心臟超音波顯示收縮功能欠佳，下列何者處置較為合適？",
+   "q": "68 歲女性有左心衰竭、慢性腎衰竭及冠心症，因呼吸困難住進加護病房，CXR 顯示兩側肺水腫，血壓 180/98mm Hg，下肢冰冷，CVP=20 cm H₂O，心臟超音波顯示收縮功能欠佳，下列何者處置較為合適？",
    "o": [
     "靜脈注射 dobutamine",
     "靜脈注射 nitroglycerin",
@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "敗血症或敗血性休克病人，根據 SOFA score（sequential organ failure assessment score）評估其死亡率，SOFA score 評估項目包括下列何者？ ①Glasgow Coma Scale ②serum blood urea nitrogen（BUN） ③INR ④PaO2/FiO2 ⑤serum bilirubin ⑥mean arterial pressure",
+   "q": "敗血症或敗血性休克病人，根據 SOFA score（sequential organ failure assessment score）評估其死亡率，SOFA score 評估項目包括下列何者？ ①Glasgow Coma Scale ②serum blood urea nitrogen（BUN） ③INR ④PaO₂/FiO₂ ⑤serum bilirubin ⑥mean arterial pressure",
    "o": [
     "①②③④",
     "②③④⑥",
@@ -633,7 +633,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
     "中心靜脈壓維持 8～12 mm Hg",
     "尿量維持大於 0.5 mL/kg/hr",
     "平均動脈壓≦65 mm Hg",
-    "靜脈血氧飽和度（SvO2）≧65%或中央靜脈血氧飽和度（ScvO2）≧70%"
+    "靜脈血氧飽和度（SvO₂）≧65%或中央靜脈血氧飽和度（ScvO2）≧70%"
    ],
    "a": 2,
    "exp": "✅ (C) 四項指標中，治療後 MAP 仍偏低最需注意持續灌流不足。尤其是持續低於 65 mmHg；剛好 65 是常用初始目標，仍應合併尿量、意識等判讀。\n❌ (A) CVP 8～12 mmHg 是傳統復甦參考範圍，單一數值不能判定預後差。\n❌ (B) 尿量大於 0.5 mL/kg/hr 通常提示腎灌流尚可。\n❌ (D) 題列靜脈血氧值達到傳統參考目標，單憑此值不能判為預後較差。\n📚 出處：敗血症復甦後的灌流指標與平均動脈壓目標。"
@@ -731,8 +731,8 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "o": [
     "及早建立暢通的呼吸道及換氣並不重要",
     "執行新生兒呼吸道抽吸時，抽吸動作可能造成氣管痙攣（laryngospasm）或心跳變慢（bradycardia）",
-    "新生兒的血氧監測應該接在左下肢以獲得 pre-ductal SpO2",
-    "新生兒剛出生後第一分鐘的 pre-ductal SpO2 目標應該要馬上達到 100%"
+    "新生兒的血氧監測應該接在左下肢以獲得 pre-ductal SpO₂",
+    "新生兒剛出生後第一分鐘的 pre-ductal SpO₂ 目標應該要馬上達到 100%"
    ],
    "a": 1,
    "exp": "✅ (B) 抽吸刺激咽喉可引起喉痙攣，也可能透過迷走神經反射使心跳變慢，因此應依呼吸道是否阻塞決定是否抽吸。\n❌ (A) 新生兒復甦的首要工作包括維持呼吸道通暢，並在需要時建立有效通氣。\n❌ (C) 導管前 SpO₂ 應在右手或右腕測量，下肢測得的是導管後數值。\n❌ (D) 出生後血氧會在數分鐘內逐漸升高，第一分鐘無須立刻達到 100%。\n📚 出處：[AHA／AAP 新生兒復甦指引，呼吸道清理與氧合監測](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation)"
@@ -852,8 +852,8 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "type": "single",
    "q": "使用葉克膜（ECMO）病人考慮啟動脫離的時機，下列何者最不恰當？",
    "o": [
-    "VV-ECMO 對肺臟衰竭的支持：氧氣需求已下降，FiO2 降到 40%，動脈血氧可維持 PaO2＞90 mm Hg",
-    "VV-ECMO 對肺臟衰竭的支持：肺臟順應性（compliance）已改善，動脈血氧可維持 PaCO2＜50 mm Hg",
+    "VV-ECMO 對肺臟衰竭的支持：氧氣需求已下降，FiO₂ 降到 40%，動脈血氧可維持 PaO₂＞90 mm Hg",
+    "VV-ECMO 對肺臟衰竭的支持：肺臟順應性（compliance）已改善，動脈血氧可維持 PaCO₂＜50 mm Hg",
     "VA-ECMO 對心臟衰竭的支持：低劑量強心劑支持下，混合靜脈血氧飽和度 40%",
     "VA-ECMO 對心臟衰竭的支持：低劑量強心劑支持下，心臟超音波顯示左心室的射出分率已改善至 50%"
    ],
@@ -896,7 +896,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
     "更低的潮氣容積需要更頻繁的抽痰以避免氣道阻塞",
     "需要使用更強的鎮靜劑與肌肉鬆弛劑，以避免病人的自主呼吸",
     "bias flow 的調整會影響平均氣道壓力",
-    "主要藉由調整 amplitude 與 frequency 以調控 PaCO2"
+    "主要藉由調整 amplitude 與 frequency 以調控 PaCO₂"
    ],
    "a": 0,
    "exp": "✅ (A) 小振盪容積不能作為增加抽痰頻率的理由。應依分泌物及阻塞徵象抽吸，因為斷開管路可使平均氣道壓驟降、肺泡再度塌陷。\n❌ (B) 成人使用傳統 HFOV 時，自主呼吸可能與機器不協調，部分病人需要較深鎮靜或肌肉鬆弛。\n❌ (C) 在呼氣端阻力等設定相同時，改變持續偏流可影響平均氣道壓。\n❌ (D) 振幅及頻率會改變振盪容積與 CO₂ 清除效率，是調控 PaCO₂ 的主要參數。\n📚 出處：高頻振盪通氣的偏流、二氧化碳控制及抽痰照護。"
@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "o": [
     "進行 TGI 時所使用的內管一般是置放在氣管隆凸（carina）上約 1 公分處",
     "TGI 可用於急性呼吸窘迫症候群（ARDS）病人以改善二氧化碳排除",
-    "TGI 可藉由降低無效腔（dead space）以達改善 CO2 排除的效果",
+    "TGI 可藉由降低無效腔（dead space）以達改善 CO₂ 排除的效果",
     "由於二氧化碳排除改善，TGI 可降低使用呼吸器病人的功能肺餘量（functional residual capacity, FRC）"
    ],
    "a": 3,
@@ -980,7 +980,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
     "潮氣容積",
     "高原期壓力（plateau pressure）",
     "每分鐘換氣量",
-    "動脈血二氧化碳分壓（PaCO2）"
+    "動脈血二氧化碳分壓（PaCO₂）"
    ],
    "a": 1,
    "exp": "✅ (B) 高原壓是在吸氣末暫停氣流時測得，主要反映肺與胸壁的彈性負荷，用於評估呼吸力學及肺保護。\n❌ (A) 潮氣容積是每次呼吸進出的氣量，直接參與通氣量計算。\n❌ (C) 每分鐘換氣量＝潮氣容積×呼吸頻率，是監測總通氣量的基本參數。\n❌ (D) 在 CO₂ 生成量相近時，PaCO₂ 上升提示有效肺泡通氣量下降。\n📚 出處：機械通氣監測的容積、肺泡通氣與靜態氣道壓力。"
@@ -1018,12 +1018,12 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "有關血氧運輸及消耗的敘述，下列何者錯誤？（VO2＝oxygen uptake；DO2＝oxygen delivery；O2ER＝oxygen extraction ratio；SaO2/SvO2＝oxyhemoglobin saturation in arterial/mixed venous blood）",
+   "q": "有關血氧運輸及消耗的敘述，下列何者錯誤？（VO₂＝oxygen uptake；DO₂＝oxygen delivery；O2ER＝oxygen extraction ratio；SaO₂/SvO₂＝oxyhemoglobin saturation in arterial/mixed venous blood）",
    "o": [
-    "VO2＝DO2×O2ER＝DO2×（SaO2-SvO2）",
-    "VO2 正常為 25%DO2，O2ER 正常為 0.25",
-    "當 DO2 下降時，一開始 O2ER 會增加 VO2 不變，當 O2ER 無法再增加時，會造成 VO2 下降導致組織缺氧",
-    "SaO2-SvO2 增加超過 30%代表 DO2 上升"
+    "VO₂＝DO₂×O2ER＝DO₂×（SaO₂-SvO2）",
+    "VO₂ 正常為 25%DO₂，O2ER 正常為 0.25",
+    "當 DO₂ 下降時，一開始 O2ER 會增加 VO₂ 不變，當 O2ER 無法再增加時，會造成 VO₂ 下降導致組織缺氧",
+    "SaO₂-SvO2 增加超過 30%代表 DO₂ 上升"
    ],
    "a": 3
   },

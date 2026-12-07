@@ -235,7 +235,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet4'] = {
    "o": [
     "K⁺",
     "Ca²⁺",
-    "HCO³⁻",
+    "HCO₃⁻",
     "Cl⁻"
    ],
    "a": 1,
@@ -698,7 +698,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet4'] = {
    "q": "病犬為 8 歲齡，體重 50 公斤，雄性未絕育高山犬，中毒後常出現神經系統與消化道系統的症狀，出現嗜中性球增多、中度貧血、與紅血球出現嗜鹼性斑點等特異性病徵以及血中鉛濃度增加，診斷為鉛中毒，下列那一項是治療藥物？",
    "o": [
     "EDTA",
-    "MgSO4",
+    "MgSO₄",
     "dimethyl sulfoxide（DMSO）",
     "methyl blue"
    ],

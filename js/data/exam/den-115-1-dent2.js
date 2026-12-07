@@ -632,9 +632,9 @@ window.APP_EXAM_PAPERS['den-115-1-dent2'] = {
    "q": "磷酸結合包埋材的成分中，下列何者為高溫處理時熱膨脹之主要來源？",
    "o": [
     "Zn3(PO4)2",
-    "CaSO4．2H2O",
+    "CaSO₄．2H2O",
     "NH4MgPO4．6H2O",
-    "SiO2"
+    "SiO₂"
    ],
    "a": 3,
    "exp": "✅ (D) 磷酸結合包埋材靠的是石英或方矽石（SiO2）在加熱時的晶相轉變（α→β）產生大幅熱膨脹，用來補償合金鑄造的收縮。\n❌ (A) 磷酸鋅是黏合劑成分，不是包埋材的膨脹來源。\n❌ (B) 二水硫酸鈣是石膏結合包埋材的黏結相，高溫會分解，不能用於高熔點合金。\n❌ (C) 磷酸銨鎂是磷酸鹽黏結反應的產物，提供的是常溫強度而非熱膨脹。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Phosphate-bonded investments）。"

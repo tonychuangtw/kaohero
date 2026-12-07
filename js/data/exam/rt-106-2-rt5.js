@@ -135,8 +135,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "q": "急性肺損傷（acute lung injury）之敘述，下列何者正確？",
    "o": [
     "較 ARDS 嚴重",
-    "PaO /FiO 低於 300 mm Hg2 2",
-    "PaO /FiO 低於 200 mm Hg2 2",
+    "PaO₂/FiO₂ 低於 300 mm Hg",
+    "PaO₂/FiO₂ 低於 200 mm Hg",
     "胸腔X光顯示單側肺浸潤（pulmonary infiltrates）"
    ],
    "a": 1,
@@ -163,10 +163,10 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "type": "single",
    "q": "慢性阻塞性肺病急性惡化，使用氧氣之原則是：",
    "o": [
-    "維持PaO 越高越好",
-    "維持PaO 在90 mm Hg以上",
-    "維持SaO 在90%以上",
-    "PaO 不重要，避免CO retension才是重點2 2"
+    "維持PaO₂越高越好",
+    "維持PaO₂在90 mm Hg以上",
+    "維持SaO₂在90%以上",
+    "PaO₂不重要，避免CO₂ retension才是重點"
    ],
    "a": 2,
    "fig": "img/q/106100_313_55_11.webp",
@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "20歲氣喘女生，因呼吸急促至急診就醫，pH:7.47、PaCO :33 mm Hg、PaO :72 mm Hg、HCO -:232 2 3mEq/L、RR:28、HR:115/min、PEFR:200 L/min，oxygen therapy，你如何建議？",
+   "q": "20歲氣喘女生，因呼吸急促至急診就醫，pH:7.47、PaCO₂:33 mm Hg、PaO₂:72 mm Hg、HCO₃⁻:23 mEq/L、RR:28、HR:115/min、PEFR:200 L/min，oxygen therapy，你如何建議？",
    "o": [
     "Simple mask 10 L/min",
     "Non-rebreathing mask 15 L/min",
@@ -232,9 +232,9 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "80 歲 COPD 男病人因 hypercapnic respiratory failure 被插管，呼吸器設定如下：AC mode,V :800 mL，Trate:12，FiO2 :0.3，PEEP: 0 cm H2O，24小時後病人清醒，且能自行呼吸，ABG如下：pH:7.48，PaCO2:41 mm Hg，PaO2:60 mm Hg，HCO3-:30 mEq/L，此時如何建議調整呼吸器？",
+   "q": "80 歲 COPD 男病人因 hypercapnic respiratory failure 被插管，呼吸器設定如下：AC mode，V_T:800 mL，rate:12，FiO₂:0.3，PEEP: 0 cm H₂O，24小時後病人清醒，且能自行呼吸，ABG如下：pH:7.48，PaCO₂:41 mm Hg，PaO₂:60 mm Hg，HCO₃⁻:30 mEq/L，此時如何建議調整呼吸器？",
    "o": [
-    "減少 FiO",
+    "減少 FiO₂",
     "減少 Tidal volume",
     "改變成 PCV mode",
     "改變成 SIMV mode"
@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "吳先生是個40年的老煙槍，因急性不穩定心絞痛入院使用硝化甘油注射，然而兩小時後的氧氣飽和度從 96%下降到 89%，經使用 4L/min 的 O2 cannula 仍無法改善，下列何種生理機轉最可能解釋這個現象？",
+   "q": "吳先生是個40年的老煙槍，因急性不穩定心絞痛入院使用硝化甘油注射，然而兩小時後的氧氣飽和度從 96%下降到 89%，經使用 4L/min 的 O₂ cannula 仍無法改善，下列何種生理機轉最可能解釋這個現象？",
    "o": [
     "肺部的缺氧性血管收縮功能（hypoxic pulmonary vasoconstriction）被阻擾",
     "產生過多的變性血紅素（methemoglobinemia）",
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "面臨休克病患，如果以CVP壓力來做快速輸液（fluid challenge），當CVP壓力為10 cm H O時，施行快速輸液可在10分鐘之內輸注多少液體，然後再測量一次CVP？",
+   "q": "面臨休克病患，如果以CVP壓力來做快速輸液（fluid challenge），當CVP壓力為10 cm H₂O時，施行快速輸液可在10分鐘之內輸注多少液體，然後再測量一次CVP？",
    "o": [
     "300 mL",
     "200 mL",
@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "q": "下列有關燒燙傷病人呼吸照護運作的敘述，何者最不適當？",
    "o": [
     "使用呼吸器的病人可以 low tidal volume 並維持 pH >7.25 的方法，以避免 barotrauma",
-    "氧氣的濃度可以調整到維持 PaO2 > 60 mm Hg 即可，以避免氧氣的肺部毒性",
+    "氧氣的濃度可以調整到維持 PaO₂ > 60 mm Hg 即可，以避免氧氣的肺部毒性",
     "為預防吸入性肺傷害所導致的上皮剝落，並與分泌物形成沾黏塊而堵塞呼吸道，可以使用 acetylcysteine進行霧氣治療（nebulization）",
     "為避免因呼吸道燒傷而狹窄，氣管內管不可以太早拔除，至少要放兩個星期為宜"
    ],
@@ -593,10 +593,10 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "type": "single",
    "q": "有關腦外傷病人的呼吸照護，下列敘述何者正確？",
    "o": [
-    "增加動脈氧氣壓力（PaO）就是代表腦灌注壓的增加",
+    "增加動脈氧氣壓力（PaO₂）就是代表腦灌注壓的增加",
     "吐氣末陽壓（PEEP）會增加腦壓進而降低腦灌注壓，所以 PEEP 的使用對腦外傷的病人是禁忌",
     "降低血中二氧化碳的濃度會產生鹼血症，進而傷害腦的復原",
-    "如果腦壓降不下來，可以使用 hyperventilation 的策略，將 PaCO2 維持在 30～35 mm Hg 之間，可以協助降低腦壓"
+    "如果腦壓降不下來，可以使用 hyperventilation 的策略，將 PaCO₂ 維持在 30～35 mm Hg 之間，可以協助降低腦壓"
    ],
    "a": 3,
    "exp": "✅ (D) 顱內壓危急且其他措施未能及時奏效時，可短暫讓 PaCO₂ 降至約 30～35 mmHg，使腦血管收縮、顱內血容量減少，爭取處理病因的時間。\n❌ (A) 腦灌注壓約為平均動脈壓減顱內壓，PaO₂ 上升不表示灌注壓上升。\n❌ (B) PEEP 可在監測血壓、氧合與顱內壓下使用。\n❌ (C) 過度換氣的主要風險是腦血管收縮導致缺血，不能僅以鹼血症判斷。\n📚 出處：嚴重腦外傷的腦灌注壓與短暫過度換氣救援"
@@ -660,7 +660,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "成人使用3100B高頻率振盪通氣（high frequency oscillation ventilation），ABG（arterial blood gas）顯示PaO2 40 mm Hg，下列檢測何者錯誤？",
+   "q": "成人使用3100B高頻率振盪通氣（high frequency oscillation ventilation），ABG（arterial blood gas）顯示PaO₂ 40 mm Hg，下列檢測何者錯誤？",
    "o": [
     "recruitment maneuvers",
     "調高平均氣道壓力",
@@ -691,9 +691,9 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "q": "依據ARDS Clinical Network Mechanical Ventilation Protocol 之建議，下列敘述何者正確？",
    "o": [
     "利用身高計算出 predicted body weight 作為潮氣容積設定依據",
-    "避免 plateau pressure 超過35 cm H O",
+    "避免 plateau pressure 超過35 cm H₂O",
     "酸鹼值（pH）的目標為 7.35～7.45",
-    "氧合作用（oxygenation）的目標為 PaO 80～100 mm Hg 或 SpO 90 %～100 %2 2"
+    "氧合作用（oxygenation）的目標為 PaO₂ 80～100 mm Hg 或 SpO₂ 90 %～100 %"
    ],
    "a": 0,
    "exp": "✅ (A) ARDSNet 依身高及性別計算預測體重，再據以設定潮氣容積，因肺大小與身高較相關，不會隨肥胖或水腫同比例增加。\n❌ (B) 一般高原壓目標為 ≤30 cmH₂O，35 cmH₂O 過高。\n❌ (C) 協定的 pH 目標為 7.30～7.45，容許輕度酸血症。\n❌ (D) 氧合目標為 PaO₂ 55～80 mmHg 或 SpO₂ 88%～95%。\n📚 出處：[NIH ARDSNet 呼吸器協定，預測體重與通氣、氧合目標](https://medschool.cuanschutz.edu/docs/librariesprovider74/trauma-and-acute-care-surgery-pdfs/trauma-protocols/acute-respiratory-distress-syndrome.pdf)"
@@ -706,8 +706,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "o": [
     "Tidal volume > 5 mL/kg，vital capacity > 10 mL/kg",
     "Rapid shallow breathing index（RSBI）> 105",
-    "P0.1 > 6 cm H2O",
-    "Maximal inspiratory force（MIF）>－40 cm H O"
+    "P0.1 > 6 cm H₂O",
+    "Maximal inspiratory force（MIF）>－40 cm H₂O"
    ],
    "a": 0,
    "exp": "✅ (A) 自主潮氣容積 >5 mL/kg、肺活量 >10 mL/kg，是傳統上支持通氣儲備足夠的指標。實際脫離仍須評估自主呼吸試驗與臨床狀態。\n❌ (B) RSBI＝呼吸頻率÷潮氣容積（L），大於 105 代表呼吸偏淺快。\n❌ (C) P0.1 的幅度大於 6 cmH₂O 提示呼吸驅動偏高，可能有過重負荷。\n❌ (D) MIF 越負代表吸氣肌力越強，寫成 >−40 會把很弱的 −5 cmH₂O 也納入。\n📚 出處：呼吸器脫離的自主通氣量、淺快呼吸指數與吸氣肌力"
@@ -730,12 +730,12 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "關於 P（A-a）O2 = PAO2- PaO2 之敘述，下列何者錯誤？",
+   "q": "關於 P（A-a）O₂ = PAO₂- PaO₂ 之敘述，下列何者錯誤？",
    "o": [
     "為氣體交換之指標",
     "於room air下，一位20歲年輕人其正常值為 5～15 mm Hg",
-    "當吸入 80% 氧氣時，其數值不會受到影響2 代表肺泡氧氣分壓",
-    "PAO"
+    "當吸入 80% 氧氣時，其數值不會受到影響",
+    "PAO₂ 代表肺泡氧氣分壓"
    ],
    "a": 2,
    "fig": "img/q/106100_313_55_52.webp",
@@ -745,7 +745,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "監測潮氣末二氧化碳（end tidal CO）有時可反映動脈血二氧化碳（PaCO）。平穩呼吸時，動脈血CO2 2 2（mm Hg）減end tidal CO2（mm Hg）正常值常為：",
+   "q": "監測潮氣末二氧化碳（end tidal CO₂）有時可反映動脈血二氧化碳（PaCO₂）。平穩呼吸時，動脈血CO₂（mm Hg）減end tidal CO₂（mm Hg）正常值常為：",
    "o": [
     "-5 至 -8 mm Hg",
     "-2至 -5 mm Hg",
@@ -860,7 +860,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "o": [
     "肺泡覆張術（lung recruitment maneuver）",
     "適當的吐氣末陽壓（PEEP）",
-    "保持氣道高原壓（plateau pressure）小於 30 cm H O",
+    "保持氣道高原壓（plateau pressure）小於 30 cm H₂O",
     "潮氣容積設定為 12 mL/Kg"
    ],
    "a": 3,
@@ -898,11 +898,11 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "12歲大，10公斤重的兒童，因細支氣管炎惡化發生呼吸衰竭。插入氣管內管後，以呼吸器輔助呼吸，SIMV-PRVC-PS mode下，rate 20 bpm，潮氣容積80 mL，PEEP 5 cm H2O，I-time 1.0秒，FiO2 0.6。他的SaO2從96%降至90%。此時他的心搏速率為130次/min，血壓100/60 mm Hg，脈搏強度、尿量與肢端灌流都正常。最好的增加氧合方法為：",
+   "q": "12歲大，10公斤重的兒童，因細支氣管炎惡化發生呼吸衰竭。插入氣管內管後，以呼吸器輔助呼吸，SIMV-PRVC-PS mode下，rate 20 bpm，潮氣容積80 mL，PEEP 5 cm H₂O，I-time 1.0秒，FiO₂ 0.6。他的SaO₂從96%降至90%。此時他的心搏速率為130次/min，血壓100/60 mm Hg，脈搏強度、尿量與肢端灌流都正常。最好的增加氧合方法為：",
    "o": [
     "增加潮氣容積到120 mL",
     "減少I-time到0.8秒",
-    "增加PEEP到8 cm H O",
+    "增加PEEP到8 cm H₂O",
     "給予dopamine 5mcg/kg/min"
    ],
    "a": 2,
@@ -1080,7 +1080,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "依衛生福利部中央健康保險署最新公告八大非癌末期疾病之安寧療護列入健保給付。下列那些條件是末期慢性阻塞性肺病（COPD）病人可接受安寧療護健保給付之條件？①休息時就會喘，且病況持續惡化 ②FEV1< 50% of predicted ③即使使用氧氣，然而 PaO2 持續低於（≦）55 mm Hg ④六個月內體重增加 10% 以上 ⑤肺心症或肺病造成之右心衰竭",
+   "q": "依衛生福利部中央健康保險署最新公告八大非癌末期疾病之安寧療護列入健保給付。下列那些條件是末期慢性阻塞性肺病（COPD）病人可接受安寧療護健保給付之條件？①休息時就會喘，且病況持續惡化 ②FEV1< 50% of predicted ③即使使用氧氣，然而 PaO₂ 持續低於（≦）55 mm Hg ④六個月內體重增加 10% 以上 ⑤肺心症或肺病造成之右心衰竭",
    "o": [
     "僅①②③",
     "僅①③④",
@@ -1122,7 +1122,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，造成運動肺功能的變化，下列敘述何者正確？①因為運動增加生理的死腔（physiological dead space），導致運動後O2 saturation下降 ②運動後Tidal volume loop向左移動，因為增加吸氣容量（inspiratory capacity） ③如果病人呼吸速率更快，運動後Tidal volume loop會更向左移動 ④使用吸入性抗乙醯膽鹼有效時，可減少運動後Tidal volume loop向左移動",
+   "q": "承上題，造成運動肺功能的變化，下列敘述何者正確？①因為運動增加生理的死腔（physiological dead space），導致運動後O₂ saturation下降 ②運動後Tidal volume loop向左移動，因為增加吸氣容量（inspiratory capacity） ③如果病人呼吸速率更快，運動後Tidal volume loop會更向左移動 ④使用吸入性抗乙醯膽鹼有效時，可減少運動後Tidal volume loop向左移動",
    "o": [
     "僅②③",
     "僅①③",

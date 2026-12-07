@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['vet-115-2-vet3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "血中 H2CO3 值（mEq/L）等於 PaCO2 乘以多少？",
+   "q": "血中 H₂CO₃ 值（mEq/L）等於 PaCO₂ 乘以多少？",
    "o": [
     "0.003",
     "0.03",
@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['vet-115-2-vet3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "酸鹼不平衡之實驗室檢查結果為 pH＞7.51，PaCO2 正常或稍升，血漿 HCO3⁻上升時，分類上屬於下列何種酸鹼不平衡？",
+   "q": "酸鹼不平衡之實驗室檢查結果為 pH＞7.51，PaCO₂ 正常或稍升，血漿 HCO₃⁻上升時，分類上屬於下列何種酸鹼不平衡？",
    "o": [
     "代謝性酸中毒",
     "代謝性鹼中毒",
@@ -1112,10 +1112,10 @@ window.APP_EXAM_PAPERS['vet-115-2-vet3'] = {
    "type": "single",
    "q": "承上題，此時病畜體內的酸鹼不平衡於部分代償後之實驗室檢查結果最可能為：",
    "o": [
-    "PaCO2 輕微降低、HCO3⁻ 輕微降低、HCO3⁻/H2CO3 比值輕微降低",
-    "PaCO2 顯著降低、HCO3⁻正常、HCO3⁻/H2CO3 比值正常",
-    "PaCO2 正常、HCO3⁻輕微上升、HCO3⁻/H2CO3 比值輕微上升",
-    "PaCO2 顯著上升、HCO3⁻顯著上升、HCO3⁻/H2CO3 比值顯著上升"
+    "PaCO₂ 輕微降低、HCO₃⁻ 輕微降低、HCO₃⁻/H₂CO₃ 比值輕微降低",
+    "PaCO₂ 顯著降低、HCO₃⁻正常、HCO₃⁻/H₂CO₃ 比值正常",
+    "PaCO₂ 正常、HCO₃⁻輕微上升、HCO₃⁻/H₂CO₃ 比值輕微上升",
+    "PaCO₂ 顯著上升、HCO₃⁻顯著上升、HCO₃⁻/H₂CO₃ 比值顯著上升"
    ],
    "a": 0,
    "fig": "img/q/115090_314_1003_79.webp",

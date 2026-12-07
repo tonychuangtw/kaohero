@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "關於二氧化碳氣腹（CO2 pneumoperitoneum），下列敘述何者正確？",
+   "q": "關於二氧化碳氣腹（CO₂ pneumoperitoneum），下列敘述何者正確？",
    "o": [
     "二氧化碳不易被腹膜吸收進入循環",
     "若術中產生呼吸性酸中毒（respiratory acidosis），於肺功能正常的病人可藉由調整呼吸器之呼吸速率（ventilatory rate）或肺活量（vital capacity）來改善酸中毒之情況",

@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "一位病人的動脈血氣體分析結果：pH 7.30，PaCO2 32 mmHg，HCO3⁻ 16 mEq/L，血 Na⁺ 136 mmol/L，血 Cl⁻ 100 mmol/L；尿 Na⁺ 60 mmol/L，尿 K⁺ 40 mmol/L，尿 Cl⁻ 115 mmol/L，這是何種酸鹼平衡異常？",
+   "q": "一位病人的動脈血氣體分析結果：pH 7.30，PaCO₂ 32 mmHg，HCO₃⁻ 16 mEq/L，血 Na⁺ 136 mmol/L，血 Cl⁻ 100 mmol/L；尿 Na⁺ 60 mmol/L，尿 K⁺ 40 mmol/L，尿 Cl⁻ 115 mmol/L，這是何種酸鹼平衡異常？",
    "o": [
     "高陰離子隙代謝性酸中毒",
     "正常陰離子隙代謝性酸中毒",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "25 歲男性病人，無自覺不適症狀，血壓 160/100 mmHg、抽血檢驗發現血中 creatinine 0.9 mg/dL、K⁺ 2.5 mEq/L、Na⁺ 141 mEq/L，動脈血氣體分析（ABG）結果：pH 7.45、PaO2 101 mmHg、PaCO2 41 mmHg、HCO3⁻ 26 mEq/L。此病人最有可能的診斷為：",
+   "q": "25 歲男性病人，無自覺不適症狀，血壓 160/100 mmHg、抽血檢驗發現血中 creatinine 0.9 mg/dL、K⁺ 2.5 mEq/L、Na⁺ 141 mEq/L，動脈血氣體分析（ABG）結果：pH 7.45、PaO₂ 101 mmHg、PaCO₂ 41 mmHg、HCO₃⁻ 26 mEq/L。此病人最有可能的診斷為：",
    "o": [
     "牛奶–鹼症候群（milk-alkali syndrome）",
     "Gitelman's 症候群",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "一名低血鉀，高血壓病人，其靜脈血氣體分析結果：pH 7.45，HCO3⁻ 31 mEq/L，PvCO2 47 mmHg，尿鉀 30 mmol/L，在鑑別診斷過程中，下列何種 plasma renin activity 及 plasma aldosterone concentration 組合最不可能出現？",
+   "q": "一名低血鉀，高血壓病人，其靜脈血氣體分析結果：pH 7.45，HCO₃⁻ 31 mEq/L，PvCO₂ 47 mmHg，尿鉀 30 mmol/L，在鑑別診斷過程中，下列何種 plasma renin activity 及 plasma aldosterone concentration 組合最不可能出現？",
    "o": [
     "plasma renin activity 上升，plasma aldosterone concentration 上升",
     "plasma renin activity 上升，plasma aldosterone concentration 下降",
@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "q": "一位 54 歲男性無過去病史，參加完馬拉松賽後隔天出現尿量減少（350 mL/day）合併肌肉痠痛，身體診察發現皮膚膨脹程度偏低（dry skin turgor）。實驗室檢查發現血清肌酸激酶（creatine kinase）58,000 U/L，尿素氮 50 mg/dL，肌酸酐 2.1 mg/dL。腎臟超音波檢查：腎臟大小無異常，也無水腎（hydronephrosis）。有關此病患之腎功能異常，下列敘述何者錯誤？",
    "o": [
     "若此病患之尿鈉排出分率（fractional excretion of sodium, FeNa）小於 1%，則可確定脫水為造成腎衰竭之主因",
-    "此病患治療方式除積極補充靜脈輸液外，可考慮給與碳酸氫鈉（NaHCO3）溶液來鹼化尿液",
+    "此病患治療方式除積極補充靜脈輸液外，可考慮給與碳酸氫鈉（NaHCO₃）溶液來鹼化尿液",
     "若併發肺水腫、高血鉀、代謝性酸中毒，且藥物治療無效，則可考慮透析治療",
     "應檢測血鉀、血鈉、血磷，並評估用藥史"
    ],

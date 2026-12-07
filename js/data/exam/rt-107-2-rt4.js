@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "使用陽壓呼吸器病人的 PIP = 40 cm H2O，Pplateau = 35 cm H2O，PEEP = 5 cm H2O，使用方形波 flow rate= 60 L/min，則氣道阻力（Raw）是多少cm H2O/L/sec？",
+   "q": "使用陽壓呼吸器病人的 PIP = 40 cm H₂O，Pplateau = 35 cm H₂O，PEEP = 5 cm H₂O，使用方形波 flow rate= 60 L/min，則氣道阻力（Raw）是多少cm H₂O/L/sec？",
    "o": [
     "0.5",
     "1",
@@ -926,12 +926,12 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "29 週的新生兒體重 950 克被診斷為 RDS，使用陽壓呼吸器其平均氣道壓（P̄aw）16 cm H2O，當更換為HFOV時應如何設定？",
+   "q": "29 週的新生兒體重 950 克被診斷為 RDS，使用陽壓呼吸器其平均氣道壓（P̄aw）16 cm H₂O，當更換為HFOV時應如何設定？",
    "o": [
-    "P̄aw 18 cm H2O；frequency 15 HZ",
-    "P̄aw 18 cm H2O；frequency 10 HZ",
-    "P̄aw 16 cm H2O；frequency 15 HZ",
-    "P̄aw 16 cm H2O；frequency 10 HZ"
+    "P̄aw 18 cm H₂O；frequency 15 HZ",
+    "P̄aw 18 cm H₂O；frequency 10 HZ",
+    "P̄aw 16 cm H₂O；frequency 15 HZ",
+    "P̄aw 16 cm H₂O；frequency 10 HZ"
    ],
    "a": 1,
    "fig": "img/q/107100_313_44_66.webp"

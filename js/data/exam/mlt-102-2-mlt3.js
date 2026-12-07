@@ -22,8 +22,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt3'] = {
    "q": "生成尿酸（uric acid）的反應會消耗下列何種氣體分子？",
    "o": [
     "CO₂",
-    "O2",
-    "NH3",
+    "O₂",
+    "NH₃",
     "NO"
    ],
    "a": 1,

@@ -112,7 +112,7 @@ window.APP_EXAM_PAPERS['aud-105-2-aud3'] = {
     "橫軸：Hz、縱軸：dB HL"
    ],
    "a": 2,
-   "fig": "img/q/105090_110_0903_7.webp"
+   "fig": "img/q/105090_110_0903_6.webp"
   },
   {
    "n": 8,

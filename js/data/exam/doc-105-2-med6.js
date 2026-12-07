@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "潮氣末二氧化碳分壓（End-tidal CO₂, PETCO2）測量儀可以偵測病患吐氣末端氣體中二氧化碳分壓來進行呼吸監測。下列何者最不可能是手術麻醉期間突發性潮氣末二氧化碳分壓銳減的病因？",
+   "q": "潮氣末二氧化碳分壓（End-tidal CO₂, PETCO₂）測量儀可以偵測病患吐氣末端氣體中二氧化碳分壓來進行呼吸監測。下列何者最不可能是手術麻醉期間突發性潮氣末二氧化碳分壓銳減的病因？",
    "o": [
     "呼吸管脫落（circuit disconnection）",
     "過度換氣（hyperventilation）",

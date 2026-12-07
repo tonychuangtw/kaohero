@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "血液氣體分析PCO₂為80 mmHg，HCO₃⁻為24 mmol/L時，血液之pH約為下列何者？（公式：pH＝pKa＋log【bicarbonate／pCO2 × 0.03】）",
+   "q": "血液氣體分析PCO₂為80 mmHg，HCO₃⁻為24 mmol/L時，血液之pH約為下列何者？（公式：pH＝pKa＋log【bicarbonate／pCO₂ × 0.03】）",
    "o": [
     "6.1",
     "6.8",

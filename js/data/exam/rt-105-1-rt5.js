@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "當新生兒高頻率振盪通氣（high frequency oscillation）FiO2 < 0.7 其動脈血液分析 PaO2100 mm Hg，PaCO2 25 mm Hg，應如何調整 HFOV？",
+   "q": "當新生兒高頻率振盪通氣（high frequency oscillation）FiO₂ < 0.7 其動脈血液分析 PaO2100 mm Hg，PaCO₂ 25 mm Hg，應如何調整 HFOV？",
    "o": [
     "增加吸氣時間，降低氧氣濃度",
     "增加流速，增加吸氣時間",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "成人使用 3100B 高頻率振盪通氣（high frequency oscillation ventilation），ABG（arterial blood gas）中，PaCO2 突然上升到 90 mm Hg，應立即處置，下列敘述何者錯誤？",
+   "q": "成人使用 3100B 高頻率振盪通氣（high frequency oscillation ventilation），ABG（arterial blood gas）中，PaCO₂ 突然上升到 90 mm Hg，應立即處置，下列敘述何者錯誤？",
    "o": [
     "先以甦醒球bagging",
     "用suction tube檢測氣管內管的通暢性",

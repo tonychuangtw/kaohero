@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "嚴重呼吸窘迫症候群（RDS）的早產兒當尖峰氣道壓超過多少 cm H2O 時，建議使用高頻率振盪（high frequency oscillation）通氣？",
+   "q": "嚴重呼吸窘迫症候群（RDS）的早產兒當尖峰氣道壓超過多少 cm H₂O 時，建議使用高頻率振盪（high frequency oscillation）通氣？",
    "o": [
     "15",
     "20",
@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "嚴重胎便吸入症候群（MAS）的嬰兒當尖峰吸氣壓超過多少 cm H2O 時，建議使用高頻率振盪通氣（high frequency oscillatory ventilation）？",
+   "q": "嚴重胎便吸入症候群（MAS）的嬰兒當尖峰吸氣壓超過多少 cm H₂O 時，建議使用高頻率振盪通氣（high frequency oscillatory ventilation）？",
    "o": [
     "35",
     "30",

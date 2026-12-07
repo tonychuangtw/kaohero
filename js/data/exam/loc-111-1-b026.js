@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b026'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個化合物與乙醯氯/氯化鋁（CH3COCl/AlCl3）進行反應最慢？",
+   "q": "下列那一個化合物與乙醯氯/氯化鋁（CH3COCl/AlCl₃）進行反應最慢？",
    "o": [
     "",
     "",

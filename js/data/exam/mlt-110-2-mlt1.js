@@ -320,7 +320,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt1'] = {
    "o": [
     "PCO₂ 28 mmHg",
     "PCO₂ 58 mmHg",
-    "HCO - 17 mmol/L",
+    "HCO₃⁻ 17 mmol/L",
     "PO₂ 40 mmHg"
    ],
    "a": 0,

@@ -127,7 +127,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，主要產物結構為：H2SO4, HNO3？",
+   "q": "下列反應，主要產物結構為：H₂SO₄, HNO₃？",
    "o": [
     "",
     "",

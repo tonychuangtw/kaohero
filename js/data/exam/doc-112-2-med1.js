@@ -789,12 +789,12 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與二氧化碳（CO2）在血液運送的機制最無關？",
+   "q": "下列何者與二氧化碳（CO₂）在血液運送的機制最無關？",
    "o": [
-    "CO2 溶解於血漿（plasma）中",
-    "CO2 經碳酸酐酶（carbonic anhydrase）轉化成 H2CO3",
-    "紅血球醣解作用產物 2,3-biphosphoglycerate（2,3-BPG）減少，可增加 CO2 與 Fe²⁺結合",
-    "紅血球之血紅素（hemoglobin）可結合 CO2"
+    "CO₂ 溶解於血漿（plasma）中",
+    "CO₂ 經碳酸酐酶（carbonic anhydrase）轉化成 H₂CO₃",
+    "紅血球醣解作用產物 2,3-biphosphoglycerate（2,3-BPG）減少，可增加 CO₂ 與 Fe²⁺結合",
+    "紅血球之血紅素（hemoglobin）可結合 CO₂"
    ],
    "a": 2,
    "exp": "✅ (C) 2,3-二磷酸甘油酸減少可增加二氧化碳與二價鐵結合（最無關）：二氧化碳結合的是血紅素球蛋白鏈的「胺基端」形成氨基甲醯血紅素，從來不與血基質的鐵離子結合（鐵是氧與一氧化碳的結合位）；2,3-二磷酸甘油酸調節的是氧親和力。\n❌ (A) 溶解於血漿中：正確，約佔運輸量的百分之七。\n❌ (B) 經碳酸酐酶轉化成碳酸：正確，這是最主要的途徑（約七成，最終以碳酸氫根形式運送）。\n❌ (D) 血紅素可結合二氧化碳：正確，約佔兩成三。\n📚 出處：West《Respiratory Physiology: The Essentials》第 11 版，氣體運輸章。"

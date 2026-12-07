@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "40 歲男性有 10 年心悸病史未妥善就醫，近一星期症狀加重，呼吸困難。到院時，BMI=41 kg/m²， BP 126/72 mmHg，HR 141/min，RR 28/min，Temp 36.90 ℃，SpO2 97％，無貧血，甲狀腺觸診未有異常，未有第三心音及心雜音，肝脾不大，無腹水，雙下肢微腫。相關檢查如附圖。抽血報告如下：NT Pro-BNP 2470 pg/mL， Troponin T 0.019 ng/mL，D-dimer 20 mg/L FEU，ALT 196 U/L。下列何項診斷最符合目前狀況？",
+   "q": "40 歲男性有 10 年心悸病史未妥善就醫，近一星期症狀加重，呼吸困難。到院時，BMI=41 kg/m²， BP 126/72 mmHg，HR 141/min，RR 28/min，Temp 36.90 ℃，SpO₂ 97％，無貧血，甲狀腺觸診未有異常，未有第三心音及心雜音，肝脾不大，無腹水，雙下肢微腫。相關檢查如附圖。抽血報告如下：NT Pro-BNP 2470 pg/mL， Troponin T 0.019 ng/mL，D-dimer 20 mg/L FEU，ALT 196 U/L。下列何項診斷最符合目前狀況？",
    "o": [
     "急性心肌炎",
     "高血壓心臟病",

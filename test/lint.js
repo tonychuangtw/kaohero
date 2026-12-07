@@ -7,7 +7,11 @@ const ns = s => (s || '').replace(/\s+/g, '');
 // 外語卷會拿「Sometimes／Some times」當選項，空格不能忽略
 const key = (s, id) => /^tou-|^\w+-\d+-1-[a-z]+00[26]#/.test(id) ? s.trim() : ns(s);
 const { fixPaper } = require('../tools/textfix.js');
+const { fixQ } = require('../tools/chemfix.js');
 const RULES = [
+  ['化學式沒下標', q => !!fixQ(q), 'CO2、PaO2、Ca2+ 這類沒有上下標 → node tools/chemfix.js --write <pid>'],
+  ['下標跑掉', q => /(PaCO|PaO|FiO|SpO|SaO|HCO)(?![A-Za-z0-9₀-₉²³])|cm ?H O/.test([q.q, ...q.o, q.psg || ''].join('\n')),
+    'PaO₂、HCO₃⁻、cm H₂O 的數字不見了，多半跑到行尾或下一行開頭 → 看原卷，用 tools/set-img2t.js 改'],
   ['排版沒清', (q, id) => fixPaper(id.split('#')[0], [{ n: q.n, q: q.q, o: q.o.slice(), psg: q.psg }]).length > 0,
     '核種沒上標、括號內多空格、韓文圈字母拆開或折行留空格 → node tools/textfix.js --write <pid>'],
   ['相容字', q => /[⺀-⿟豈-﫿｢｣]/.test(q.q + q.o.join('') + (q.psg || '') + (q.exp || '')),

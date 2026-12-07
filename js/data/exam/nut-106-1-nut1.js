@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut1'] = {
    "o": [
     "pH 值上升",
     "溫度降低",
-    "PCO2 降低",
+    "PCO₂ 降低",
     "2,3-DPG 濃度增加"
    ],
    "a": 3,

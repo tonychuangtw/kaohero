@@ -89,10 +89,10 @@ window.APP_EXAM_PAPERS['vet-110-2-vet3'] = {
    "type": "single",
    "q": "同時檢測腦脊髓液與血液中電解質，下列何種電解質在腦脊髓液中較低？",
    "o": [
-    "Na+",
-    "Cl-",
-    "K+",
-    "Mg2+"
+    "Na⁺",
+    "Cl⁻",
+    "K⁺",
+    "Mg²⁺"
    ],
    "a": 2,
    "exp": "✅ (C) 脈絡叢與腦脊髓液屏障調節鉀離子，使正常腦脊髓液的鉀濃度維持在比血漿低的範圍。\n❌ (A) 腦脊髓液與血漿的鈉濃度通常相近。\n❌ (B) 腦脊髓液的氯濃度通常高於血漿。\n❌ (D) 腦脊髓液的鎂濃度通常也高於血漿。\n📚 出處：[Braund’s Clinical Neurology in Small Animals－Cerebrospinal Fluid](https://www.ivis.org/library/braunds-clinical-neurology-small-animals-localization-diagnosis-and-treatment/cerebrospinal)"

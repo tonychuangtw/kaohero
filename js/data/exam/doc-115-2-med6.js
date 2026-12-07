@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "type": "single",
    "q": "關於一氧化碳（carbon monoxide, CO）中毒，下列敘述何者最不適當？",
    "o": [
-    "因一氧化碳較易與血紅素結合，因此氧合血紅素（oxyhemoglobin）變少，會造成脈搏血氧飽和度（SpO2）數值偏低",
+    "因一氧化碳較易與血紅素結合，因此氧合血紅素（oxyhemoglobin）變少，會造成脈搏血氧飽和度（SpO₂）數值偏低",
     "中毒的定義為血中一氧化碳血紅素（carboxyhemoglobin）濃度＞15％",
     "臨床症狀可能出現頭痛、噁心、無力、意識混亂、休克等",
     "先給與 100％之氧氣面罩治療，高壓氧可加速降低體內一氧化碳血紅素（carboxyhemoglobin）"
@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "q": "麻醉中呼吸監測與判讀，下列敘述何者最不適當？",
    "o": [
     "pulse oximetry 為呼吸監測中重要的工具",
-    "end-tidal carbon dioxide 和動脈血液 CO2 分壓（PaCO2）數值不一定相同",
+    "end-tidal carbon dioxide 和動脈血液 CO₂ 分壓（PaCO₂）數值不一定相同",
     "影像檢查如超音波，可幫助床邊呼吸監測，早期診斷 pneumothorax、consolidation 和 pleural effusion 等，在手術室與加護病房運用更加廣泛",
     "胸部 X 光為肺水腫（pulmonary edema）早期診斷的最佳工具，肺水（lung water）增加 5％，就可以顯現變化並判讀"
    ],

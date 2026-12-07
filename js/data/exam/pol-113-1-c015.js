@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "CO2 ＿＿＿ can be used on electrical fires. Using a wrong type for a different kind of fire can be life-threatening.",
+   "q": "CO₂ ＿＿＿ can be used on electrical fires. Using a wrong type for a different kind of fire can be life-threatening.",
    "o": [
     "accomplishers",
     "extinction",

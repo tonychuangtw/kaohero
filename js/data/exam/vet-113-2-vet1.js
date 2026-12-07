@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet1'] = {
     "均為蛋白質成分",
     "只有細胞膜蛋白為有效之抗原",
     "蛋白質、醣蛋白、醣脂類或碳水化合物都可能為腫瘤抗原",
-    "主要用來進行標靶治療時的腫瘤抗原，與腫瘤診斷無關Clostridium perfringens"
+    "主要用來進行標靶治療時的腫瘤抗原，與腫瘤診斷無關"
    ],
    "a": 2
   },
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "關於成牛桿菌性血紅素尿（bacillary hemoglobinuria），何者正確？①病原為type D ②與食入梭狀桿菌孢子在肝組織存活有關 ③與感染肝吸蟲誘發肝組織壞死有關 ④常造成髓漿腎（pulpy kidney）",
+   "q": "關於成牛桿菌性血紅素尿（bacillary hemoglobinuria），何者正確？①病原為Clostridium perfringens type D ②與食入梭狀桿菌孢子在肝組織存活有關 ③與感染肝吸蟲誘發肝組織壞死有關 ④常造成髓漿腎（pulpy kidney）",
    "o": [
     "僅①②",
     "僅②③",

@@ -68,8 +68,8 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "o": [
     "HBr",
     "CH3OH/H",
-    "BH3 H2O2/HO",
-    "Hg(OAc)2 NaBH4"
+    "BH3 H₂O₂/HO",
+    "Hg(OAc)2 NaBH₄"
    ],
    "a": 2,
    "exp": "✅ (C) 硼氫化－氧化為協同的順式加成，硼接在立體障礙較小的碳上，羥基最終落在取代基較少的碳，屬反馬氏取向。\n❌ (A) 溴化氫在無過氧化物時為馬氏加成。\n❌ (B) 酸催化的醇加成同樣依馬氏法則。\n❌ (D) 汞化－去汞化為馬氏加成且不重排。\n📚 出處：有機化學－烯類的加成取向。"
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "q": "下列那一個反應無法如預期得到醇類（alcohols）的產物？",
    "o": [
     "OH(2) H₃O⁺",
-    "O (1) LiAlH4(2) H3O+ OH(1) NaBH4",
+    "O (1) LiAlH₄(2) H3O+ OH(1) NaBH₄",
     "H3CH2 C O CH2CH3 2 CH3CH2OH(2) H3O+O (1) C6H5MgBr OH",
     "H₂C CH2 (2) H₃O⁺"
    ],
@@ -170,7 +170,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個化合物與格任亞試劑（Grignard reagent 如 CH3MgBr）的反應性最高？",
+   "q": "下列那一個化合物與格任亞試劑（Grignard reagent 如 CH₃MgBr）的反應性最高？",
    "o": [
     "",
     "",

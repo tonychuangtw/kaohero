@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "以簡單的脈搏血氧測定法（simple pulse oximetry）測定血氧飽和度（SO2）時，是屬於下列那一種偵測分析方法？",
+   "q": "以簡單的脈搏血氧測定法（simple pulse oximetry）測定血氧飽和度（SO₂）時，是屬於下列那一種偵測分析方法？",
    "o": [
     "分光光度法（spectrophotometry）",
     "紙色層分析法（paper chromatography）",
@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt3'] = {
    "o": [
     "可使用未過期的檢體進行附加檢測（add-on request）",
     "檢測丙酮酸、胃泌素和腎素的檢體須冰浴運送",
-    "離心時血液檢體接觸空氣會造成 CO2 下降、O2 上升和 pH 上升",
+    "離心時血液檢體接觸空氣會造成 CO₂ 下降、O₂ 上升和 pH 上升",
     "血液檢體若無法在 2 小時內進行離心時，應放置於 4℃"
    ],
    "a": 3,
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "一分子的乙醯輔酶 A（acetyl-CoA）經檸檬酸循環（citric acid cycle）代謝後，會產生多少分子的GTP/ATP 與 FADH2？",
+   "q": "一分子的乙醯輔酶 A（acetyl-CoA）經檸檬酸循環（citric acid cycle）代謝後，會產生多少分子的GTP/ATP 與 FADH₂？",
    "o": [
     "1 與 1",
     "1 與 2",
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt3'] = {
    "q": "檢測血中丙酮酸（pyruvate）時，利用乳酸去氫酶（lactate dehydrogenase）轉換成乳酸之方法，下列有關此方法的敘述，何者最不適當？",
    "o": [
     "反應於 pH 7.5 下進行",
-    "反應所需的輔酶為 FADH2",
+    "反應所需的輔酶為 FADH₂",
     "反應以 340 nm 吸光度進行測定",
     "檢體以冰浴或低溫方式傳送，並於 15 分鐘內分離血漿"
    ],
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "某血液檢體的 pH 值為 7.1，pCO2 為 33，已知 pKa 為 6.1，CO2 的溶解度為 0.03，利用 Henderson-Hasselbalch方程式算出的[HCO3⁻]為多少？",
+   "q": "某血液檢體的 pH 值為 7.1，pCO₂ 為 33，已知 pKa 為 6.1，CO₂ 的溶解度為 0.03，利用 Henderson-Hasselbalch方程式算出的[HCO₃⁻]為多少？",
    "o": [
     "1",
     "5",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt3'] = {
    "type": "single",
    "q": "有關原發性代謝性酸中毒（primary metabolic acidosis）的敘述，下列何者最不適當？",
    "o": [
-    "致病機轉為血液內重碳酸根（bicarbonate, HCO3⁻）濃度降低所致",
+    "致病機轉為血液內重碳酸根（bicarbonate, HCO₃⁻）濃度降低所致",
     "病患會利用降低換氣作用（hypo-ventilation）的方式進行代償",
     "病患血液 pH 檢測值小於 7.35",
     "嚴重糖尿病與腎臟病患者屬於此種類型的酸鹼失調"

@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "o": [
     "sepsis是因為宿主對感染的反應失衡，引起威脅生命的器官失調",
     "SOFA score改變≧2，在一般住院病患中死亡風險為10%",
-    "以下情形若出現兩種以上即為sepsis：體溫＞38°C或＜36°C、心跳＞90/min、呼吸速率＞20/min或PaO2＜32 mm Hg，WBC＞12,000/mm³或＜4,000/mm³",
+    "以下情形若出現兩種以上即為sepsis：體溫＞38°C或＜36°C、心跳＞90/min、呼吸速率＞20/min或PaO₂＜32 mm Hg，WBC＞12,000/mm³或＜4,000/mm³",
     "任何無法解釋的器官失調，都應該考慮是否有潛在感染"
    ],
    "a": 2,
@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "q": "下列那一臨床指標在評估敗血性休克病患之預後及死亡率上，有較佳之預測效果？",
    "o": [
     "Systemic vascular resistance",
-    "PaO2/FiO2",
+    "PaO₂/FiO₂",
     "lactate",
     "C- Reactive protein（CRP）"
    ],

@@ -1394,7 +1394,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "q": "下列何者不是細胞內主要之二級訊息傳遞者（second messenger）？",
    "o": [
     "cAMP",
-    "Ca2+",
+    "Ca²⁺",
     "inositol 1,4,5-triphosphate",
     "17 β-estradiol"
    ],

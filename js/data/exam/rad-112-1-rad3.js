@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad3'] = {
    "type": "single",
    "q": "下列何者為磁振造影中主動屏蔽（active shielding）的材料或元件？",
    "o": [
-    "二氧化碳（carbon dioxide, CO2）",
+    "二氧化碳（carbon dioxide, CO₂）",
     "釓片（gadolinium）",
     "螺線管（solenoid）",
     "永久磁鐵（permanent magnets）"

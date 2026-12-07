@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['vet-114-2-vet3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列有關測量 TCO2 的敘述何者明顯錯誤？",
+   "q": "下列有關測量 TCO₂ 的敘述何者明顯錯誤？",
    "o": [
     "有大量肌肉受損時若用離子選擇電極（ion selective electrode）測量法會造成偽高值",
     "可藉由血液氣體計算得知",

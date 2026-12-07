@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent4'] = {
     "ascending ramus"
    ],
    "a": 1,
-   "fig": "img/q/111100_304_44_77.webp"
+   "fig": "img/q/111100_304_44_76.webp"
   },
   {
    "n": 78,
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent4'] = {
     "副甲狀腺機能過旺（hyperparathyroidism）"
    ],
    "a": 0,
-   "fig": "img/q/111100_304_44_78.webp"
+   "fig": "img/q/111100_304_44_76.webp"
   },
   {
    "n": 79,

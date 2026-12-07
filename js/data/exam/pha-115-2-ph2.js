@@ -35,8 +35,8 @@ window.APP_EXAM_PAPERS['pha-115-2-ph2'] = {
    "type": "single",
    "q": "根據布忍斯特－羅列（Brønsted-Lowry）酸鹼理論，下列何者不屬於酸？",
    "o": [
-    "HCO3⁻",
-    "H2O",
+    "HCO₃⁻",
+    "H₂O",
     "NH4⁺",
     "S²⁻"
    ],

@@ -269,7 +269,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物結構為：1. HBrH 2. Mg, THFH 3. CO2, H+？",
+   "q": "下列反應的主要產物結構為：1. HBrH 2. Mg, THFH 3. CO₂, H+？",
    "o": [
     "",
     "",

@@ -1004,7 +1004,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
    "q": "下列何者會造成血清中Cl⁻上升？",
    "o": [
     "Aldosterone降低",
-    "HCO - 降低",
+    "HCO₃⁻降低",
     "Prolonged vomiting（持續性嘔吐）",
     "Salt-losing renal disease"
    ],

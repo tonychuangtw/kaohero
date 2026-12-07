@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Karl Fischer reaction 係以 I2＋SO2＋H2O ⇌ 2HI＋SO3 為主反應，其中 SO2 擔任的角色為何？",
+   "q": "Karl Fischer reaction 係以 I2＋SO₂＋H₂O ⇌ 2HI＋SO3 為主反應，其中 SO₂ 擔任的角色為何？",
    "o": [
     "氧化劑",
     "還原劑",

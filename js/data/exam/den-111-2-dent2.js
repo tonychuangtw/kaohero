@@ -964,7 +964,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent2'] = {
    "type": "single",
    "q": "下列何者不參與 bleomycin 造成細胞毒性的作用機轉？",
    "o": [
-    "O2",
+    "O₂",
     "Fe²⁺",
     "Mn",
     "NADPH-CYP450 reductase"

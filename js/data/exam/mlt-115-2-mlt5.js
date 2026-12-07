@@ -768,8 +768,8 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt5'] = {
    "o": [
     "KCl",
     "Tris",
-    "MgCl2",
-    "ZnCl2"
+    "MgCl₂",
+    "ZnCl₂"
    ],
    "a": 0,
    "exp": "✅ (A) KCl 說明：PCR 緩衝液中 KCl 提供離子強度，影響引子與模板的雜交（annealing）嚴格度；鉀離子濃度調整可優化 primer 雜合條件，是影響 annealing 之重要成分。\n❌ (B) Tris 為緩衝劑，主要維持 pH，非影響雜合條件之最關鍵成分。\n❌ (C) MgCl2 影響聚合酶活性與 dNTP 結合，非最直接決定 primer 雜合條件者（本題問 hybridization 條件，選 KCl）。\n❌ (D) ZnCl2 非 PCR 標準緩衝成分，且抑制聚合酶。\n📚 出處：PCR 緩衝液組成（KCl 調整離子強度影響 annealing）；分子生物學技術"

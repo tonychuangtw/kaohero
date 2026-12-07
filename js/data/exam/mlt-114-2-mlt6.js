@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
    "q": "有關 phenylalanine deaminase test 的敘述，下列何者最不適當？",
    "o": [
     "反應終產物為 phenylpyruvic acid 與 ammonia",
-    "以 10％ FeCl3 為呈色劑",
+    "以 10％ FeCl₃ 為呈色劑",
     "紅色為陽性",
     "Proteus、Providencia 與 Morganella 呈陽性反應"
    ],
@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
    "q": "Bacteroides fragilis 培養在厭氧 BBE agar 上，出現有黑色反應時，代表該細菌具有下列何種特性？",
    "o": [
     "水解七葉苷（esculin）",
-    "產生硫化氫（H2S）",
+    "產生硫化氫（H₂S）",
     "產生氧化酶（oxidase）",
     "水解吲哚（indole）"
    ],
@@ -791,7 +791,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "依據 CLSI 規範，何種細菌採用紙錠擴散法（disk diffusion method）進行藥敏試驗時，需提供 5～7％ CO2進行培養？",
+   "q": "依據 CLSI 規範，何種細菌採用紙錠擴散法（disk diffusion method）進行藥敏試驗時，需提供 5～7％ CO₂進行培養？",
    "o": [
     "大腸桿菌（Escherichia coli）",
     "綠膿桿菌（Pseudomonas aeruginosa）",

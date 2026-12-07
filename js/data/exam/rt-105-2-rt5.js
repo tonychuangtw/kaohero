@@ -682,12 +682,12 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "成人使用 3100B 高頻率振盪通氣（high frequency oscillation ventilation），FiO2 1.0，SpO2 85% 調高平均氣道壓力之原則，下列何者正確？",
+   "q": "成人使用 3100B 高頻率振盪通氣（high frequency oscillation ventilation），FiO₂ 1.0，SpO₂ 85% 調高平均氣道壓力之原則，下列何者正確？",
    "o": [
-    "每次調高平均氣道壓力 3 cm H2O",
-    "每次調高平均氣道壓力 5 cm H2O",
-    "最高平均氣道壓力不超過 30 cm H2O",
-    "最高平均氣道壓力不超過 35 cm H2O"
+    "每次調高平均氣道壓力 3 cm H₂O",
+    "每次調高平均氣道壓力 5 cm H₂O",
+    "最高平均氣道壓力不超過 30 cm H₂O",
+    "最高平均氣道壓力不超過 35 cm H₂O"
    ],
    "a": 0,
    "exp": "✅ (A) 依 3100B 成人試驗方案，高氧濃度下血氧仍不足時，每次將平均氣道壓提高 2～3 cmH₂O，再評估氧合與循環；3 cmH₂O 符合此步幅。\n❌ (B) 5 cmH₂O 是該方案轉換模式時相對原平均氣道壓的起始增量。\n❌ (C) 30 cmH₂O 並非該試驗的平均氣道壓上限。\n❌ (D) 該方案上限為 45 cmH₂O，並非 35；上限也不是每位病人的治療目標。\n📚 出處：[3100B 操作手冊〈成人臨床試驗的氧合調整方案〉](https://media.supplychain.nhs.uk/media/documents/N0858524/Manual/30659_N0858524_Operators%20Manual.pdf#page=90)"

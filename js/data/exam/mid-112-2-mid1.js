@@ -76,9 +76,9 @@ window.APP_EXAM_PAPERS['mid-112-2-mid1'] = {
    "type": "single",
    "q": "腎小管能主動分泌下列何種物質？",
    "o": [
-    "Na+",
-    "H+",
-    "HCO -",
+    "Na⁺",
+    "H⁺",
+    "HCO₃⁻",
     "H₂CO₃"
    ],
    "a": 1,

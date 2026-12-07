@@ -1242,7 +1242,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
     "在克式循環過程中，oxaloacetate淨消耗（net consumption）為零",
     "在克式循環過程中，不涉及受質階層磷酸化（substrate-level phosphorylation）",
     "一次的克式循環會產生一個分子的二氧化碳",
-    "一次的克式循環會產生四個分子的FADH2"
+    "一次的克式循環會產生四個分子的FADH₂"
    ],
    "a": 0,
    "exp": "✅ (A) 草醯乙酸在第一步與乙醯輔酶 A 縮合成檸檬酸，循環一圈後又被重新生成，因此它是「催化性」的中間物，淨消耗為零——這也是為什麼補充回補反應（如丙酮酸羧化酶）對維持循環運轉如此重要。\n❌ (B) 琥珀醯輔酶 A 合成酶那一步就是受質階層磷酸化（產生 GTP 或 ATP）。\n❌ (C) 一圈循環產生「兩」分子二氧化碳（異檸檬酸與 α-酮戊二酸兩次脫羧）。\n❌ (D) 一圈只產生「一」分子 FADH2（琥珀酸脫氫酶那一步），另有三分子 NADH。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. The Citric Acid Cycle。"

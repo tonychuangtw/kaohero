@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad3'] = {
    "o": [
     "碘化鈉（NaI）",
     "鉛釩酸鹽（PbVO4）",
-    "三氧化二鋁（Al2O3）",
+    "三氧化二鋁（Al₂O₃）",
     "氟溴化鋇（BaFBr:Eu）"
    ],
    "a": 3,

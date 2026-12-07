@@ -49,10 +49,10 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "type": "single",
    "q": "麻醉手術中常有手術出血等各種情況，有關維護氧氣輸送（oxygen delivery）防止組織缺氧，下列敘述何者正確？",
    "o": [
-    "血氧飽和度（如以 Pulse oximetry, SpO2 監測）大於 90%，器官就不會有缺氧風險",
-    "大手術中肺動脈測得的血氧飽和度（SvO2, mixed venous oxygen saturation）可監測全身血氧供應是否足夠，術中 SvO2 降低與術後後遺症相關",
-    "發燒會導致 SvO2 升高",
-    "疼痛控制不佳會導致 SvO2 升高"
+    "血氧飽和度（如以 Pulse oximetry, SpO₂ 監測）大於 90%，器官就不會有缺氧風險",
+    "大手術中肺動脈測得的血氧飽和度（SvO₂, mixed venous oxygen saturation）可監測全身血氧供應是否足夠，術中 SvO₂ 降低與術後後遺症相關",
+    "發燒會導致 SvO₂ 升高",
+    "疼痛控制不佳會導致 SvO₂ 升高"
    ],
    "a": 1,
    "exp": "✅ (B) 混合靜脈血氧飽和度反映的是「全身氧氣供需的平衡」——當輸送不足或耗氧增加時它會下降；術中下降與術後併發症的增加相關，因此在大手術中是重要的整體性指標。\n❌ (A) 脈搏血氧只反映動脈血的氧合，不代表心輸出量或組織灌流；貧血或低心輸出時血氧飽和度可以正常但組織仍缺氧。\n❌ (C) 發燒使代謝率與耗氧增加，混合靜脈血氧飽和度會「下降」。\n❌ (D) 疼痛控制不佳造成交感興奮與耗氧增加，同樣使其「下降」。\n📚 出處：Miller's Anesthesia, 9th ed., Cardiovascular Monitoring（SvO2 的臨床意義）；Marino's The ICU Book, 4th ed.。"
@@ -78,7 +78,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "q": "下列有關靜脈麻醉劑（intravenous anesthetics）的敘述，何者錯誤？",
    "o": [
     "flumazenil 是 benzodiazepine 受體拮抗劑",
-    "benzodiazepine 抑制呼吸中樞對 CO2 的敏感性",
+    "benzodiazepine 抑制呼吸中樞對 CO₂ 的敏感性",
     "benzodiazepine 增加腦耗氧量",
     "ketamine 抑制 NMDA 通道"
    ],
@@ -644,7 +644,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "27 歲 G1P0 懷孕 38 週孕婦，因下腹部疼痛合併子宮收縮前來求診，到院時血壓 160/110 mmHg，尿蛋白 4+，血清穀草轉氨酶 AST 308 U/L，血小板數 60,000/uL，經診斷為重度子癇前症。醫師建議此位孕婦住院並給予硫酸鎂（magnesium sulfate， MgSO4）治療。對此一疾病，給予硫酸鎂處方的主要目的是：",
+   "q": "27 歲 G1P0 懷孕 38 週孕婦，因下腹部疼痛合併子宮收縮前來求診，到院時血壓 160/110 mmHg，尿蛋白 4+，血清穀草轉氨酶 AST 308 U/L，血小板數 60,000/uL，經診斷為重度子癇前症。醫師建議此位孕婦住院並給予硫酸鎂（magnesium sulfate， MgSO₄）治療。對此一疾病，給予硫酸鎂處方的主要目的是：",
    "o": [
     "預防痙攣",
     "控制高血壓",

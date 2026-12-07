@@ -986,7 +986,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "血液二氧化碳分壓（PCO2）上升後可能造成下列何種現象？",
+   "q": "血液二氧化碳分壓（PCO₂）上升後可能造成下列何種現象？",
    "o": [
     "動脈血（arterial）氫離子濃度（proton, H⁺）下降",
     "周邊化學受器（peripheral chemoreceptors）放電（firing）降低",
@@ -1115,8 +1115,8 @@ window.APP_EXAM_PAPERS['ot-115-2-ot1'] = {
    "q": "人體發生呼吸性鹼中毒（respiratory alkalosis）時，腎臟會進行下列何種代償作用（renal compensation）？",
    "o": [
     "減少分泌（secrete）氫離子",
-    "加強再吸收碳酸氫根（HCO3⁻）離子",
-    "加強產生新碳酸氫根（HCO3⁻）離子",
+    "加強再吸收碳酸氫根（HCO₃⁻）離子",
+    "加強產生新碳酸氫根（HCO₃⁻）離子",
     "加強分泌銨根（NH4⁺）離子"
    ],
    "a": 0,

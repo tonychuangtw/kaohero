@@ -157,7 +157,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusb028'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "苯(C6H6)在 HNO3/H2SO4 的條件下進行硝化反應時，以下何者為與苯 π 電子作用的主要親電子劑（electrophile）？",
+   "q": "苯(C6H6)在 HNO₃/H₂SO₄ 的條件下進行硝化反應時，以下何者為與苯 π 電子作用的主要親電子劑（electrophile）？",
    "o": [
     "",
     "",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusb028'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？AlCl3",
+   "q": "下列反應的主要產物為何？AlCl₃",
    "o": [
     "",
     "",

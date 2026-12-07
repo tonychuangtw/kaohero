@@ -361,7 +361,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph4'] = {
    "type": "single",
    "q": "Cytotoxic spillage 不慎噴濺到眼睛時，下列處置何者最適當？",
    "o": [
-    "立刻以 H2O2 清洗眼睛",
+    "立刻以 H₂O₂ 清洗眼睛",
     "立刻以紗布覆蓋眼睛",
     "立刻以 normal saline 清洗眼睛",
     "立刻以 70% ethanol 消毒眼睛"

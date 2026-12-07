@@ -996,13 +996,13 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "type": "single",
    "q": "下表血型抗體鑑定之結果最可能為何？",
    "o": [
+    "Anti-C",
     "Anti-Cʷ",
-    "Anti-Ca",
     "Anti-Luᵃ",
     "Anti-Fyᵇ"
    ],
    "a": 0,
-   "fig": "img/q/114020_308_0501_70.webp"
+   "fig": "img/q/114020_308_0501_70b.webp"
   },
   {
    "n": 71,

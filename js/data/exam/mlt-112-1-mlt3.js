@@ -204,9 +204,9 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt3'] = {
    "q": "利用 uricase-UV 方法測量尿酸的原理，下列敘述何者錯誤？",
    "o": [
     "產物有 allantoin",
-    "產物有 H2O2",
+    "產物有 H₂O₂",
     "以 293 nm 波長測吸光度的增加",
-    "需要 O2 參與"
+    "需要 O₂ 參與"
    ],
    "a": 2,
    "exp": "✅ (C) 此敘述錯誤；uricase-UV 法以 293 nm 測定尿酸本身吸光度的「下降」（尿酸被氧化分解），而非增加。\n❌ (A) uricase 將尿酸氧化生成 allantoin，敘述正確。\n❌ (B) 反應同時產生 H₂O₂，敘述正確。\n❌ (D) 反應需 O₂ 參與，敘述正確。\n📚 出處：臨床生化學「尿酸測定 uricase 法」"
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列何種離子可利用成分為 72% SiO2，22% Na2O，6% CaO 之選擇性電極玻璃膜（glass membrane）進行偵測？",
+   "q": "下列何種離子可利用成分為 72% SiO₂，22% Na2O，6% CaO 之選擇性電極玻璃膜（glass membrane）進行偵測？",
    "o": [
     "H⁺",
     "Li⁺",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "P50 的定義是血紅素氧飽和度達 50% 時的氧氣分壓 pO2，則成年人與新生兒的 P50 分別為多少？",
+   "q": "P50 的定義是血紅素氧飽和度達 50% 時的氧氣分壓 pO₂，則成年人與新生兒的 P50 分別為多少？",
    "o": [
     "成年人 18～24 mm Hg；新生兒 25～29 mm Hg",
     "成年人 25～29 mm Hg；新生兒 18～24 mm Hg",

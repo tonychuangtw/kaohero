@@ -363,7 +363,8 @@ window.APP_EXAM_PAPERS['nur-105-2-nur1'] = {
     "丙",
     "丁"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105090_106_0501_24.webp"
   },
   {
    "n": 26,

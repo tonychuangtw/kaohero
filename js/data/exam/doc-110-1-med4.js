@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "5歲女童接受化學藥物治療後，發現有輕微蛋白尿與尿糖現象，抽血檢查顯示血中鉀離子2.8 mmol/L，鈉離子 146 mmol/L，氯離子115 mmol/L。血液pH值7.2，重碳酸根離子（HCO3⁻）18 mmol/L，BE：-4.5 mmol/L，女童Serum anion gap數值為何？",
+   "q": "5歲女童接受化學藥物治療後，發現有輕微蛋白尿與尿糖現象，抽血檢查顯示血中鉀離子2.8 mmol/L，鈉離子 146 mmol/L，氯離子115 mmol/L。血液pH值7.2，重碳酸根離子（HCO₃⁻）18 mmol/L，BE：-4.5 mmol/L，女童Serum anion gap數值為何？",
    "o": [
     "13",
     "29",

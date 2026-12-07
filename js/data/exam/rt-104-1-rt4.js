@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
     "絕對適應症：PaO₂/FiO₂<100",
     "儘量使用非侵襲性呼吸器（如 BiPAP、CPAP 等）",
     "若病情一旦惡化，建議儘早氣管內管插管照護",
-    "PaO2/FiO2<200 且 PaCO2>50 mm Hg 及血流動力狀態不穩定"
+    "PaO₂/FiO₂<200 且 PaCO₂>50 mm Hg 及血流動力狀態不穩定"
    ],
    "a": 1,
    "fig": "img/q/104020_306_44_38.webp",
@@ -914,7 +914,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "病人使用高頻率振盪通氣（high frequency oscillation ventilation）時，當 FiO2 > 0.7 其動脈血液氣體分析值 PaO2 = 30 mm Hg、PaCO2 = 80 mm Hg，應如何調整？",
+   "q": "病人使用高頻率振盪通氣（high frequency oscillation ventilation）時，當 FiO₂ > 0.7 其動脈血液氣體分析值 PaO₂ = 30 mm Hg、PaCO₂ = 80 mm Hg，應如何調整？",
    "o": [
     "增加吸氣時間，增加氧氣濃度",
     "增加振幅（△P），增加氧氣濃度",
@@ -1130,7 +1130,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
     "病人有自發性吐氣末陽壓（auto-PEEP）"
    ],
    "a": 3,
-   "fig": "img/q/104020_306_44_80.webp"
+   "fig": "img/q/104020_306_44_79.webp"
   }
  ]
 };

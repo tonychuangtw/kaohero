@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "3 個月大的足月產男嬰，每天排便一次。今天因反覆嘔吐與腹脹，嘔吐物呈綠色，而至急診室求診。抽血檢驗結果 pH=7.15，PaCO2=28 mmHg，HCO3⁻=16.5 mmol/L，BE=-8.5 mmol/L，[Na⁺]=114 mEq/L，[K⁺]=5.1 mEq/L，[Cl⁻]=68 mmol/L，BUN/creatinine=52/1.5 mg/dL；最有可能的診斷為何？",
+   "q": "3 個月大的足月產男嬰，每天排便一次。今天因反覆嘔吐與腹脹，嘔吐物呈綠色，而至急診室求診。抽血檢驗結果 pH=7.15，PaCO₂=28 mmHg，HCO₃⁻=16.5 mmol/L，BE=-8.5 mmol/L，[Na⁺]=114 mEq/L，[K⁺]=5.1 mEq/L，[Cl⁻]=68 mmol/L，BUN/creatinine=52/1.5 mg/dL；最有可能的診斷為何？",
    "o": [
     "腸道旋轉不良（malrotation）併中腸扭結（midgut volvulus）",
     "肥厚性幽門狹窄（hypertrophic pyloric stenosis）",
@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "o": [
     "血鈉（sodium）及血液滲透壓（osmolality）皆低於正常值",
     "血清尿素氮（BUN）及肌酸酐（creatinine）皆低於正常值",
-    "血氧（O2）及總二氧化碳（total CO2）皆高於正常值",
+    "血氧（O₂）及總二氧化碳（total CO₂）皆高於正常值",
     "血液陰離子間隙（anion gap）高於正常值"
    ],
    "a": 3,

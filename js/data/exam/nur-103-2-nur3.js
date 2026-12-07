@@ -796,9 +796,9 @@ window.APP_EXAM_PAPERS['nur-103-2-nur3'] = {
    "type": "single",
    "q": "下列何者是評估慢性支氣管炎病人通氣有效性的最佳指標？",
    "o": [
-    "PaCO2",
-    "PaO2",
-    "SaO2",
+    "PaCO₂",
+    "PaO₂",
+    "SaO₂",
     "pH"
    ],
    "a": 0,

@@ -852,11 +852,11 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "根據ICRU 19號報告的定義，放射核種之暴露率常數（exposure rate constant）Γ ，與 specific γ-rayδconstant Γ的敘述何者正確？",
+   "q": "根據ICRU 19號報告的定義，放射核種之暴露率常數（exposure rate constant）Γ_δ，與 specific γ-ray constant Γ的敘述何者正確？",
    "o": [
-    "Γ 有考慮來自射源的x光成分的暴露率δ",
-    "同一射源之Γ 值比Γ小一些δ",
-    "Γ 值可由測量準確求得δ",
+    "Γ_δ有考慮來自射源的x光成分的暴露率",
+    "同一射源之Γ_δ值比Γ小一些",
+    "Γ_δ值可由測量準確求得",
     "Γ值可由測量準確求得"
    ],
    "a": 0

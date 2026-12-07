@@ -1130,7 +1130,8 @@ window.APP_EXAM_PAPERS['den-108-1-dent4'] = {
     "left mandible",
     "right mandible"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108030_304_44_78.webp"
   },
   {
    "n": 80,
@@ -1143,7 +1144,8 @@ window.APP_EXAM_PAPERS['den-108-1-dent4'] = {
     "根尖囊腫（radicular cyst）",
     "含齒囊腫（dentigerous cyst）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108030_304_44_78.webp"
   }
  ]
 };

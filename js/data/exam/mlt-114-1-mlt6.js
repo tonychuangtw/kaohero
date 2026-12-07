@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
    "type": "single",
    "q": "下列何種試劑主要適用於觀察皮屑、指甲或毛髮中是否有黴菌菌絲體？",
    "o": [
-    "10％ H2O2",
+    "10％ H₂O₂",
     "10％ carbolfuchsin",
     "10％ KOH",
     "10％ methylene blue"
@@ -684,7 +684,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
     "indole 產生",
     "trehalose 利用",
     "20％ bile salts 耐性",
-    "H2S 產生"
+    "H₂S 產生"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：Bacteroides ovatus 可利用 trehalose 產酸，Bacteroides uniformis 則否，故 trehalose 利用試驗為區別兩者最適合之生化試驗。\n❌ (A) indole 產生兩者皆為陽性，不具鑑別力。\n❌ (C) 20% bile salts 耐性兩者皆具，無法區別。\n❌ (D) H2S 產生兩者皆為陰性，無法區別。\n📚 出處：臨床微生物學「Bacteroides 菌種鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Gram-Negative Bacilli 章節。"
@@ -1090,7 +1090,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
    "o": [
     "Streptococcus pneumoniae／BAP／凹陷菌落",
     "Corynebacterium diphtheriae／Tinsdale agar／灰黑色菌落",
-    "Erysipelothrix rhusiopathiae／BAP／H2S 黑色菌落",
+    "Erysipelothrix rhusiopathiae／BAP／H₂S 黑色菌落",
     "Actinomyces israelii／CDC BAP／臼齒狀菌落"
    ],
    "a": 2,

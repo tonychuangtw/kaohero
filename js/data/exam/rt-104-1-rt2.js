@@ -603,8 +603,8 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "o": [
     "PtcO2（transcutaneous）",
     "PtcCO2（transcutaneous）",
-    "end-tidal O2",
-    "end-tidal CO2"
+    "end-tidal O₂",
+    "end-tidal CO₂"
    ],
    "a": 0,
    "fig": "img/q/104020_306_22_43.webp",

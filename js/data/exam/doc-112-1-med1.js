@@ -889,10 +889,10 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "type": "single",
    "q": "體動脈（systemic artery）血中氧分壓（PaO₂）顯著降低時，頸動脈體（carotid body）內球細胞（glomus cell）細胞膜（plasma membrane）會發生下列何種反應？",
    "o": [
-    "對氧氣敏感性鉀離子通道（O2-sensitive K⁺ channel）受抑制，細胞膜電位去極化（membrane depolarization）",
-    "對氧氣敏感性鉀離子通道（O2-sensitive K⁺ channel）活化，細胞膜電位去極化（membrane depolarization）",
-    "對氧氣敏感性鉀離子通道（O2-sensitive K⁺ channel）受抑制，細胞膜電位過極化（membrane hyperpolarization）",
-    "對氧氣敏感性鉀離子通道（O2-sensitive K⁺ channel）活化，細胞膜電位過極化（membrane hyperpolarization）"
+    "對氧氣敏感性鉀離子通道（O₂-sensitive K⁺ channel）受抑制，細胞膜電位去極化（membrane depolarization）",
+    "對氧氣敏感性鉀離子通道（O₂-sensitive K⁺ channel）活化，細胞膜電位去極化（membrane depolarization）",
+    "對氧氣敏感性鉀離子通道（O₂-sensitive K⁺ channel）受抑制，細胞膜電位過極化（membrane hyperpolarization）",
+    "對氧氣敏感性鉀離子通道（O₂-sensitive K⁺ channel）活化，細胞膜電位過極化（membrane hyperpolarization）"
    ],
    "a": 0,
    "exp": "✅ (A) 氧氣敏感性鉀離子通道受抑制、細胞膜去極化：低血氧使球細胞的鉀通道關閉，鉀外流減少而膜電位去極化，隨後電位依賴型鈣通道開啟、鈣內流促使神經傳導物質釋放，經舌咽神經傳到延腦而增加通氣。\n❌ (B) 鉀通道活化而去極化：鉀通道活化會使鉀外流增加而過極化，前後矛盾。\n❌ (C) 鉀通道受抑制而過極化：同樣自相矛盾。\n❌ (D) 鉀通道活化而過極化：方向正確但與低血氧的實際反應相反，且無法引發訊息傳遞。\n📚 出處：West《Respiratory Physiology: The Essentials》第 11 版，周邊化學受器章。"
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "正常受測者之血中電解質濃度為：Na⁺143，K⁺4.5，Cl⁻105，HCO3⁻25 mEq/L。若有一病人之血中電解質濃度為： Na⁺120，K⁺6.7，Cl⁻86，HCO3⁻25 mEq/L，此病人最有可能是下列何種情況所造成？",
+   "q": "正常受測者之血中電解質濃度為：Na⁺143，K⁺4.5，Cl⁻105，HCO₃⁻25 mEq/L。若有一病人之血中電解質濃度為： Na⁺120，K⁺6.7，Cl⁻86，HCO₃⁻25 mEq/L，此病人最有可能是下列何種情況所造成？",
    "o": [
     "腎上腺功能不足（adrenal insufficiency）",
     "原發性高醛固酮血症（primary hyperaldosteronism）",

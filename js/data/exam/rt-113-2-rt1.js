@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "q": "關於呼吸性酸中毒（respiratory acidosis）的動脈血氣體分析結果，下列敘述何者錯誤？",
    "o": [
     "可分為急性呼吸性酸中毒及慢性呼吸性酸中毒",
-    "[HCO -] 下降",
+    "[HCO₃⁻] 下降",
     "pH < 7.4",
     "PaCO₂ 上升"
    ],

@@ -79,7 +79,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
    "o": [
     "健康成人約0.5～1.5g",
     "主要為ferritin及hemosiderin",
-    "為Fe2+",
+    "為Fe²⁺",
     "可由ferritin含量反映出是否有缺乏"
    ],
    "a": 2,

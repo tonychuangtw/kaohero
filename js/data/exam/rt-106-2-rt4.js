@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "type": "single",
    "q": "下列何者不是評估病人肌力和通氣能力的呼吸器脫離參數？",
    "o": [
-    "淺快呼吸指數（f/V）< 105 breaths/min/LT",
+    "淺快呼吸指數（f/V_T）< 105 breaths/min/L",
     "PEmax > 20 cm H₂O",
     "MV< 10 L/min",
     "PImax< -30 cm H₂O"
@@ -410,7 +410,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "呼吸器設定：容積式通氣，V = 600 mL，吸入氣流：方形（square）60 L/min，PEEP = 5 cm H O，測得尖T 2峰吸氣壓為45 cm H2O，高原壓為35 cm H2O，則其氣道阻力為多少cm H2O/L/sec？",
+   "q": "呼吸器設定：容積式通氣，V_T = 600 mL，吸入氣流：方形（square）60 L/min，PEEP = 5 cm H₂O，測得尖峰吸氣壓為45 cm H₂O，高原壓為35 cm H₂O，則其氣道阻力為多少cm H₂O/L/sec？",
    "o": [
     "10",
     "13",
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "體重70公斤的急性呼吸窘迫症候群（ARDS）病人接受呼吸器治療，呼吸器設定為：FiO2＝0.7，呼吸次數＝20次/min，潮氣容積＝420 mL，PEEP＝8 cm H2O。其動脈血液氣體呈現：pH＝7.420；PaCO2＝35 mm Hg；PaO2＝50 mm Hg，欲改善其低血氧，則改變那個設定最恰當？",
+   "q": "體重70公斤的急性呼吸窘迫症候群（ARDS）病人接受呼吸器治療，呼吸器設定為：FiO₂＝0.7，呼吸次數＝20次/min，潮氣容積＝420 mL，PEEP＝8 cm H₂O。其動脈血液氣體呈現：pH＝7.420；PaCO₂＝35 mm Hg；PaO₂＝50 mm Hg，欲改善其低血氧，則改變那個設定最恰當？",
    "o": [
     "增加吸入氧氣濃度",
     "增加潮氣容積",
@@ -930,7 +930,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "病人使用高頻率振盪通氣（high frequency oscillatory ventilation）時，當 FiO2 > 0.7 其動脈血液氣體分析值PaO2 = 40 mm Hg、PaCO2 = 25 mm Hg，應如何調整？",
+   "q": "病人使用高頻率振盪通氣（high frequency oscillatory ventilation）時，當 FiO₂ > 0.7 其動脈血液氣體分析值PaO₂ = 40 mm Hg、PaCO₂ = 25 mm Hg，應如何調整？",
    "o": [
     "增加吸氣時間，增加氧氣濃度",
     "增加流速，增加吸氣時間",
@@ -1132,7 +1132,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
     "僅②③",
     "僅②④"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_313_44_79.webp"
   }
  ]
 };

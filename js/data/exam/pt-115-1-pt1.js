@@ -443,10 +443,10 @@ window.APP_EXAM_PAPERS['pt-115-1-pt1'] = {
    "type": "single",
    "q": "當一氧化碳擴散容積（diffusing capacity for carbon monoxide）只有預測值的 50%，下列那個參數在運動時會明顯下降？",
    "o": [
-    "動脈二氧化碳分壓（PaCO2）",
-    "肺泡氧分壓（PAO2）",
+    "動脈二氧化碳分壓（PaCO₂）",
+    "肺泡氧分壓（PAO₂）",
     "解剖性無效腔體積（anatomic dead space volume）",
-    "動脈氧分壓（PaO2）"
+    "動脈氧分壓（PaO₂）"
    ],
    "a": 3,
    "exp": "✅ (D) 一氧化碳擴散容積只有預測值 50% 表示肺泡微血管膜擴散能力嚴重受損，運動時血液流經肺泡時間縮短，來不及完成氧氣交換，動脈氧分壓（PaO2）明顯下降。\n❌ (A) PaCO2 主要受通氣調控，擴散障礙對 CO2 排除影響不大。\n❌ (B) PAO2 主要由吸入氧分壓與通氣決定，通常不會明顯下降。\n❌ (C) 解剖性無效腔為氣道容積，與擴散能力無直接關係。\n📚 出處：Powers & Howley《Exercise Physiology》肺擴散與運動時氣體交換章節"
@@ -458,9 +458,9 @@ window.APP_EXAM_PAPERS['pt-115-1-pt1'] = {
    "q": "血紅素低於正常範圍，但無肺部疾病，下列那個參數最可能下降？",
    "o": [
     "血紅素－氧飽和濃度（Hb-O2 saturation）",
-    "動脈二氧化碳分壓（PaCO2）",
-    "動脈含氧量（arterial O2 concentration）",
-    "動脈氧分壓（PaO2）"
+    "動脈二氧化碳分壓（PaCO₂）",
+    "動脈含氧量（arterial O₂ concentration）",
+    "動脈氧分壓（PaO₂）"
    ],
    "a": 2,
    "exp": "✅ (C) 血紅素低於正常但無肺病，肺部氧氣交換與 PaO2 正常，問題在於能攜帶氧的血紅素不足，故動脈含氧量（CaO2）下降。\n❌ (A) 無肺病時血紅素－氧飽和濃度通常維持正常。\n❌ (B) PaCO2 由通氣調控，貧血本身不影響。\n❌ (D) 無肺部疾病時 PaO2 通常正常，氧分壓不等於含氧量。\n📚 出處：Powers & Howley《Exercise Physiology》血液氣體運輸與貧血章節"

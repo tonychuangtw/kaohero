@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "一位成年女子，其體動脈血中氧氣濃度 200 mL/L，全身氧氣消耗速率（oxygen consumption rate）為 250 mL/min。已知她的心輸出量（cardiac output）為 5 L/min，血紅素濃度 16 g/dL，而且體動脈血中結合在血紅素上的氧氣量（O2 bound to hemoglobin）占全部血中氧氣的 98％。則她的體靜脈血中氧氣濃度最接近下列何者？",
+   "q": "一位成年女子，其體動脈血中氧氣濃度 200 mL/L，全身氧氣消耗速率（oxygen consumption rate）為 250 mL/min。已知她的心輸出量（cardiac output）為 5 L/min，血紅素濃度 16 g/dL，而且體動脈血中結合在血紅素上的氧氣量（O₂ bound to hemoglobin）占全部血中氧氣的 98％。則她的體靜脈血中氧氣濃度最接近下列何者？",
    "o": [
     "150 mL/L",
     "146 mL/L",

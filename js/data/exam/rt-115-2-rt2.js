@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "o": [
     "低流速系統所提供的氧氣濃度不會受到病患呼吸型態的影響",
     "具備儲存系統（reservoir systems）的氧氣治療系統，能提供比低流速系統更高濃度的氧氣",
-    "相較於動脈氧氣分壓（arterial PO2），血氧飽和度（arterial oxygen saturation）對氧氣輸送量（oxygen delivery）的影響較大",
+    "相較於動脈氧氣分壓（arterial PO₂），血氧飽和度（arterial oxygen saturation）對氧氣輸送量（oxygen delivery）的影響較大",
     "高流速氧氣系統，提供的氧氣濃度較穩定"
    ],
    "a": 0,
@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
     "居家用液態氧供氧系統，不使用狀態下，液態氧不會持續蒸發流失",
     "家用液態氧需要保存於壓力高於 100 psi 的環境中",
     "液態氧在一大氣壓時，約可以產生 860 倍體積的氣態氧",
-    "居家用液態氧供氧系統無法搭配節氧裝置（O2-conserving devices）"
+    "居家用液態氧供氧系統無法搭配節氧裝置（O₂-conserving devices）"
    ],
    "a": 2,
    "exp": "✅ (C) 1 L 液態氧汽化並回到室溫、1 大氣壓後，約可形成 860 L 氧氣，便於以較小體積儲存。\n❌ (A) 絕熱容器仍會吸收環境熱量，停用期間也會有氧氣蒸發流失。\n❌ (B) 家用系統以低溫絕熱方式保存液氧，無須維持超過 100 psi。\n❌ (D) 相容的攜帶式液氧設備可搭配吸氣觸發的節氧裝置。\n📚 出處：醫療氣體供應－液態氧的膨脹比與居家儲存"
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "常規使用低流量鼻導管（Nasal cannula-Low flow）最多可提供多少氧氣分率（FiO2）？",
+   "q": "常規使用低流量鼻導管（Nasal cannula-Low flow）最多可提供多少氧氣分率（FiO₂）？",
    "o": [
     "30％",
     "40％",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "type": "single",
    "q": "關於預防人工氣管對氣道造成的損傷，下列敘述何者錯誤？",
    "o": [
-    "人工氣道的氣囊（cuff）充氣壓力維持在 20～30 cm H2O",
+    "人工氣道的氣囊（cuff）充氣壓力維持在 20～30 cm H₂O",
     "鼓勵病人定時咳嗽以減少痰液和分泌物累積在氣管內壁",
     "氣道清潔和氣道抽吸採取無菌措施",
     "使用 Swivel 轉接頭（Swivel adapters）可以減少氣切管的移動而降低氣管管壁的損傷"
@@ -508,7 +508,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "一位因 COVID-19 肺炎導致呼吸衰竭的病人已經氣管插管使用呼吸器 7 天，考量病人黏膜纖毛清除痰液功能減弱的原因如下，正確者為何？①氣管內管刺激造成痰液增加 ②氣管內管氣囊（cuff）阻斷了黏液纖毛活動梯（mucociliary escalator） ③氣管內管降低咳嗽反射的吸氣期（inspiration phase），因為聲門無法關閉 ④低濃度氧氣（low FiO2）會減弱纖毛功能造成分泌物留置 ⑤不足夠的加濕（humidification）造成分泌物濃稠增厚阻塞呼吸道",
+   "q": "一位因 COVID-19 肺炎導致呼吸衰竭的病人已經氣管插管使用呼吸器 7 天，考量病人黏膜纖毛清除痰液功能減弱的原因如下，正確者為何？①氣管內管刺激造成痰液增加 ②氣管內管氣囊（cuff）阻斷了黏液纖毛活動梯（mucociliary escalator） ③氣管內管降低咳嗽反射的吸氣期（inspiration phase），因為聲門無法關閉 ④低濃度氧氣（low FiO₂）會減弱纖毛功能造成分泌物留置 ⑤不足夠的加濕（humidification）造成分泌物濃稠增厚阻塞呼吸道",
    "o": [
     "①②⑤",
     "②③④",
@@ -536,12 +536,12 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "肌萎縮性脊髓側索硬化症（amyotrophic lateral sclerosis, ALS）病人，已接受氣切，使用 35％氧氣面罩自行呼吸，呼吸速率每分鐘 32 次，心跳每分鐘 115 次，氧氣飽和度 SpO2 91％，病人二側呼吸聲聽起來有coarse rhonchi，下列何種處置最不恰當？",
+   "q": "肌萎縮性脊髓側索硬化症（amyotrophic lateral sclerosis, ALS）病人，已接受氣切，使用 35％氧氣面罩自行呼吸，呼吸速率每分鐘 32 次，心跳每分鐘 115 次，氧氣飽和度 SpO₂ 91％，病人二側呼吸聲聽起來有coarse rhonchi，下列何種處置最不恰當？",
    "o": [
     "病人可能是痰液阻塞，導致呼吸困難",
     "病人應接受胸部 X 光檢查",
     "應給予高濃度氧氣並抽痰治療，以清除氣管分泌物",
-    "抽痰時，每次都應監控潮氣末二氧化碳（end-tidal CO2, etCO2）以確保病人有足夠的換氣量"
+    "抽痰時，每次都應監控潮氣末二氧化碳（end-tidal CO₂, etCO2）以確保病人有足夠的換氣量"
    ],
    "a": 3,
    "exp": "✅ (D) 抽痰時應監測血氧、心率及病人耐受度。每次量測 ETCO₂ 並非必要，而且單一讀值無法確保通氣量足夠。\n❌ (A) ALS 會削弱咳嗽力量，雙側粗鼾音配合呼吸急促，支持大氣道分泌物滯留。\n❌ (B) 胸片可協助辨認肺不張或肺炎等呼吸惡化原因。\n❌ (C) 病人血氧偏低且有分泌物徵象，抽痰前先提高氧合，再按需要抽吸，可降低操作中缺氧風險。\n📚 出處：人工氣道抽吸－抽吸適應症、預先給氧與病人監測"
@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "一位 37 歲女性，使用高流量鼻導管（high-flow nasal cannula, HFNC），FiO2：40％、Flow：40 L/min、呼吸次數每分鐘 20 次，SpO2：90％，該病人 ROX index 為多少並且預期效果為何？",
+   "q": "一位 37 歲女性，使用高流量鼻導管（high-flow nasal cannula, HFNC），FiO₂：40％、Flow：40 L/min、呼吸次數每分鐘 20 次，SpO₂：90％，該病人 ROX index 為多少並且預期效果為何？",
    "o": [
     "ROX index 為 11.25，預期使用 HFNC 成功機率高",
     "ROX index 為 8.25，需於加護病房密切觀察",
@@ -594,10 +594,10 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "type": "single",
    "q": "有關慢性阻塞性肺病（COPD）長期使用非侵襲性正壓呼吸器（NIV）之適應症，下列敘述何者錯誤？",
    "o": [
-    "經藥物治療仍有症狀且 PaCO2≧52 mm Hg",
-    "經藥物治療仍有症狀，且有夜間通氣低下症候群（hypoventilation）合併 SpO2＜89％",
+    "經藥物治療仍有症狀且 PaCO₂≧52 mm Hg",
+    "經藥物治療仍有症狀，且有夜間通氣低下症候群（hypoventilation）合併 SpO₂＜89％",
     "因為高碳酸血症重複住院",
-    "在一般大氣壓力下 PaO2≦55 mm Hg"
+    "在一般大氣壓力下 PaO₂≦55 mm Hg"
    ],
    "a": 3,
    "exp": "✅ (D) 穩定期在室內空氣下 PaO₂ ≤55 mmHg 是長期氧療的典型門檻。單憑低氧無法判定需要長期非侵襲性通氣。\n❌ (A) 治療後仍有症狀且持續明顯高碳酸血症，支持評估長期通氣輔助。\n❌ (B) 夜間低通氣合併血氧下降，提示睡眠時換氣不足，須評估原因及夜間通氣需求。\n❌ (C) 因高碳酸血症反覆住院者，若穩定後仍有二氧化碳滯留，應評估長期 NIV。\n📚 出處：慢性阻塞性肺病－長期非侵襲性通氣與長期氧療的適應症"
@@ -633,12 +633,12 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "有關病人是否適合接受長期使用居家呼吸器之呼吸器設定條件評估（criteria），下列何者為適合下轉的氧氣設定濃度（FiO2）標準？",
+   "q": "有關病人是否適合接受長期使用居家呼吸器之呼吸器設定條件評估（criteria），下列何者為適合下轉的氧氣設定濃度（FiO₂）標準？",
    "o": [
-    "FiO2≦30％",
-    "FiO2≦35％",
-    "FiO2≦40％",
-    "FiO2≦50％"
+    "FiO₂≦30％",
+    "FiO₂≦35％",
+    "FiO₂≦40％",
+    "FiO₂≦50％"
    ],
    "a": 2,
    "exp": "✅ (C) 健保呼吸器依賴患者轉入居家照護的氧氣設定條件為 FiO₂ ≤40%，並須一併評估病況、血氣及其他通氣條件。\n❌ (A) 30% 符合氧濃度條件，但比規定上限更低。\n❌ (B) 35% 也在可接受範圍內，仍非規定上限。\n❌ (D) 若病人仍需 50% 氧氣，即超過此項下轉標準。\n📚 出處：[健保署呼吸器依賴患者整合性照護－居家照護收案條件](https://www.nhi.gov.tw/ch/dl-70620-9ac2b8c4f36b4c478cb497de7f86a19c-1.pdf#page=129)"
@@ -675,7 +675,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺病（COPD）穩定期的病人，無鬱血性心衰竭及肺動脈高壓，其休息狀態之血氧（PaO2）小於或等於多少 mm Hg 時，需長期氧氣治療（long term oxygen therapy）？",
+   "q": "慢性阻塞性肺病（COPD）穩定期的病人，無鬱血性心衰竭及肺動脈高壓，其休息狀態之血氧（PaO₂）小於或等於多少 mm Hg 時，需長期氧氣治療（long term oxygen therapy）？",
    "o": [
     "55",
     "56",
@@ -886,9 +886,9 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "type": "single",
    "q": "觀察到病人外觀出現發紺（visible cyanosis），其主因為下列何者？",
    "o": [
-    "PaO2＜60 mm Hg（arterial blood gas analysis）",
-    "PaO2＜55 mm Hg（arterial blood gas analysis）",
-    "SpO2＜89％（pulse oximetry）",
+    "PaO₂＜60 mm Hg（arterial blood gas analysis）",
+    "PaO₂＜55 mm Hg（arterial blood gas analysis）",
+    "SpO₂＜89％（pulse oximetry）",
     "Unsaturated hemoglobin＞5 g/dL"
    ],
    "a": 3,
@@ -969,7 +969,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Arterial blood gas analysis 呼吸性酸中毒無代償 HCO3⁻ 26 mEq/L，pH 7.30，PCO2 mm Hg 應為何？",
+   "q": "Arterial blood gas analysis 呼吸性酸中毒無代償 HCO₃⁻ 26 mEq/L，pH 7.30，PCO₂ mm Hg 應為何？",
    "o": [
     "25",
     "35",
@@ -983,7 +983,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "使用吐氣末二氧化碳分析儀（capnography, end-tidal CO2 monitor），下列何種情況 PETCO2 數值會降低？",
+   "q": "使用吐氣末二氧化碳分析儀（capnography, end-tidal CO₂ monitor），下列何種情況 PETCO₂ 數值會降低？",
    "o": [
     "注射碳酸氫鈉",
     "突然增加心輸出量",
@@ -1011,7 +1011,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "關於吐氣末二氧化碳分壓（PETCO2）減少的原因，下列敘述何者錯誤？",
+   "q": "關於吐氣末二氧化碳分壓（PETCO₂）減少的原因，下列敘述何者錯誤？",
    "o": [
     "有效通氣增加",
     "二氧化碳產生減少",
@@ -1025,7 +1025,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "一位病人的呼吸速率為每分鐘 12 次，潮氣容積為 600 毫升，測得的生理無效腔為 200 毫升。這種通氣模式產生的 PaCO2 為 40 mm Hg，pH 值為 7.39。幾小時後，病人的呼吸速率增加到每分鐘 24 次，但每分鐘通氣量（minute ventilation）仍與之前相同。動脈血液氣體分析顯示 PaCO2 為 72 mm Hg，pH 值為 7.20。下列何者為本病人 PaCO2 增加的原因？",
+   "q": "一位病人的呼吸速率為每分鐘 12 次，潮氣容積為 600 毫升，測得的生理無效腔為 200 毫升。這種通氣模式產生的 PaCO₂ 為 40 mm Hg，pH 值為 7.39。幾小時後，病人的呼吸速率增加到每分鐘 24 次，但每分鐘通氣量（minute ventilation）仍與之前相同。動脈血液氣體分析顯示 PaCO₂ 為 72 mm Hg，pH 值為 7.20。下列何者為本病人 PaCO₂ 增加的原因？",
    "o": [
     "肺泡無效腔（alveolar dead space）增加",
     "潮氣容積（tidal volume）減少",

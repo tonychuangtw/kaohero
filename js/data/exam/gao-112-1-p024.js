@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "o": [
     "①NaOH/DMF ②Pd/C;H2",
     "①NaCN/DMF ②Pd/C;H2",
-    "①NaBH4/DMF ②Pd/C;H2",
+    "①NaBH₄/DMF ②Pd/C;H2",
     "①NaN3/DMF ②Pd/C;H2"
    ],
    "a": 3,
@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "某酯類化合物可與CH3MgBr反應生成醇(C10H14O)，從下列提供的光譜數據中推斷出醇化合物的結構：IR (cm-1): 3200-3500 (broad), 3050, 2950, 1610; 1H NMR (δ): 1.0 (s, 6H), 2.0 (s, 3H), 2.8 (broad s, 1H), 7.3 (d, 2H), 7.6 (d, 2H)。",
+   "q": "某酯類化合物可與CH₃MgBr反應生成醇(C10H14O)，從下列提供的光譜數據中推斷出醇化合物的結構：IR (cm-1): 3200-3500 (broad), 3050, 2950, 1610; 1H NMR (δ): 1.0 (s, 6H), 2.0 (s, 3H), 2.8 (broad s, 1H), 7.3 (d, 2H), 7.6 (d, 2H)。",
    "o": [
     "",
     "",

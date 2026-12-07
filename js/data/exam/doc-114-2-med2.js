@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列細菌與氧分子（O2）相關之敘述，何者最不適當？",
+   "q": "下列細菌與氧分子（O₂）相關之敘述，何者最不適當？",
    "o": [
     "兼性厭氧菌（facultative anaerobic bacteria）雖可在無氧條件下存活，但無法在有氧環境下生長",
     "在一般的大氣環境下，微需氧菌（microaerophilic bacteria）無法正常的生長",

@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med4'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "5歲女童接受化學藥物治療一段期間後，發現有輕微蛋白尿與尿糖現象，抽血檢查顯示血中鉀離子為2.8 mmol/L，鈉離子為146 mmol/L，氯離子為115 mmol/L。血液pH值為7.2，重碳酸根離子（HCO3⁻）為18 mmol/L，BE：-4.5 mmol/L，下列何者為最可能之診斷？",
+   "q": "5歲女童接受化學藥物治療一段期間後，發現有輕微蛋白尿與尿糖現象，抽血檢查顯示血中鉀離子為2.8 mmol/L，鈉離子為146 mmol/L，氯離子為115 mmol/L。血液pH值為7.2，重碳酸根離子（HCO₃⁻）為18 mmol/L，BE：-4.5 mmol/L，下列何者為最可能之診斷？",
    "o": [
     "第四型腎小管酸血症（Renal tubular acidosis, type IV）",
     "Fanconi症候群（Fanconi syndrome）",

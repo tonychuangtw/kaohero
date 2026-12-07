@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c007'] = {
    "o": [
     "CO₂",
     "NO₂",
-    "SO2",
+    "SO₂",
     "SO3"
    ],
    "a": 2,

@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "相較於正常換氣（normal ventilation），過度換氣（hyperventilation）時可見：①肺泡內氧分壓（PO₂）顯著上升 ②肺泡內二氧化碳分壓（PCO₂）顯著下降 ③體動脈血中二氧化碳總含量（total content of CO2）顯著下降",
+   "q": "相較於正常換氣（normal ventilation），過度換氣（hyperventilation）時可見：①肺泡內氧分壓（PO₂）顯著上升 ②肺泡內二氧化碳分壓（PCO₂）顯著下降 ③體動脈血中二氧化碳總含量（total content of CO₂）顯著下降",
    "o": [
     "僅①②",
     "僅②③",

@@ -35,13 +35,12 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "type": "single",
    "q": "有關急性肺損傷（acute lung injury）和急性呼吸窘迫症候群（ARDS）之定義，下列敘述何者正確？",
    "o": [
-    "急性肺損傷：PaO₂/FiO₂ 100 mm Hg；急性呼吸窘迫症候群：PaO₂/FiO₂ 200 mm Hg",
-    "急性肺損傷：PaO₂/FiO₂ 300 mm Hg；急性呼吸窘迫症候群：PaO₂/FiO₂ 200 mm Hg",
-    "急性肺損傷：PaO /FiO 200 mm Hg；急性呼吸窘迫症候群：PaO2/FiO2 300 mm Hg2 2",
-    "急性肺損傷：PaO₂/FiO₂ 300 mm Hg；急性呼吸窘迫症候群：PaO₂/FiO₂ 300 mm Hg"
+    "急性肺損傷：PaO₂/FiO₂≤100 mm Hg；急性呼吸窘迫症候群：PaO₂/FiO₂≤200 mm Hg",
+    "急性肺損傷：PaO₂/FiO₂≤300 mm Hg；急性呼吸窘迫症候群：PaO₂/FiO₂≤200 mm Hg",
+    "急性肺損傷：PaO₂/FiO₂≤200 mm Hg；急性呼吸窘迫症候群：PaO₂/FiO₂≤300 mm Hg",
+    "急性肺損傷：PaO₂/FiO₂≤300 mm Hg；急性呼吸窘迫症候群：PaO₂/FiO₂≤300 mm Hg"
    ],
    "a": 1,
-   "fig": "img/q/103090_306_55_2.webp",
    "exp": "✅ (B) 依本題採用的 1994 年美歐共識，急性肺損傷的氧合門檻為 PaO₂/FiO₂ ≤ 300 mmHg，其中 ≤ 200 mmHg 者達到 ARDS 的氧合門檻。\n❌ (A) 將急性肺損傷的門檻設為 ≤ 100 mmHg，會漏掉比值介於 100 與 300 mmHg 之間的病人。\n❌ (C) 兩個門檻放反了。比值越低代表氧合越差，因此 ARDS 的門檻較低。\n❌ (D) 兩個不等號方向都寫反了，且 ARDS 的門檻應為 200 mmHg。\n📚 出處：[1994 年美歐共識報告〈急性肺損傷與 ARDS 的診斷標準〉](https://pubmed.ncbi.nlm.nih.gov/8199655/)"
   },
   {
@@ -683,7 +682,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "type": "single",
    "q": "有關新生兒氣漏症候群（air leak syndrome）病患使用高頻率振盪通氣（HFOV）設定的原則，下列何者錯誤？",
    "o": [
-    "平均氣道壓力（Paw）較傳統正壓呼吸器的平均氣道壓力高1～2 cm H2O",
+    "平均氣道壓力（Paw）較傳統正壓呼吸器的平均氣道壓力高1～2 cm H₂O",
     "體重 ＜ 750 gm，頻率（HZ）設定15",
     "體重 ≧ 750 gm，頻率（HZ）設定10",
     "吸氣時間 50%"

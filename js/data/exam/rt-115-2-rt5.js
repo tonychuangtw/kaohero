@@ -179,7 +179,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
     "腦部灌流壓約等於平均動脈壓減去顱內壓",
     "正常顱內壓在 10 mm Hg 以下",
     "正壓呼吸可能導致腦部灌流壓下降",
-    "PaCO2 下降時腦血管會擴張，使腦部灌流壓上升"
+    "PaCO₂ 下降時腦血管會擴張，使腦部灌流壓上升"
    ],
    "a": 3
   },
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "type": "single",
    "q": "有關新生兒胎便吸入症候群的呼吸器使用策略，下列敘述何者錯誤？",
    "o": [
-    "傳統呼吸器可能需要高的 PIP（30～35 cm H2O）",
+    "傳統呼吸器可能需要高的 PIP（30～35 cm H₂O）",
     "傳統呼吸器設定可能需要較短的 inspiratory time（0.3～0.4 秒）",
     "相較於傳統呼吸器，使用高頻呼吸器可以較低壓力及較高頻率提供呼吸支持",
     "傳統呼吸器設定可能需要慢的呼吸速率（20～25/min）"
@@ -338,7 +338,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "使用一氧化氮（NO）吸入治療時，下列何者是可能發生的副作用？①引起變性血紅素血症（methemoglobinemia） ②肺内分流（intrapulmonary shunt）增加 ③二氧化氮（NO2）引起之肺組織損傷 ④肺泡塌陷",
+   "q": "使用一氧化氮（NO）吸入治療時，下列何者是可能發生的副作用？①引起變性血紅素血症（methemoglobinemia） ②肺内分流（intrapulmonary shunt）增加 ③二氧化氮（NO₂）引起之肺組織損傷 ④肺泡塌陷",
    "o": [
     "①④",
     "②③",
@@ -492,8 +492,8 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "type": "single",
    "q": "成人使用體外循環維生系統（ECLS）後，下列敘述何者錯誤？",
    "o": [
-    "SvO2 只需維持 70～80％",
-    "使用 VV-ECMO 可改善右心室功能及增加 SvO2",
+    "SvO₂ 只需維持 70～80％",
+    "使用 VV-ECMO 可改善右心室功能及增加 SvO₂",
     "若用於急性呼吸窘迫症候群患者，則呼吸器的設定應改為高潮氣容積以快速脫離體外循環維生系統",
     "適用於心臟外科手術後心臟功能不穩定之病人"
    ],
@@ -574,12 +574,12 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "若是單純因為肺泡換氣不足（hypoventilation）而造成低血氧，測其「肺泡－動脈氧壓差」（alveolar-arterial gradient）及對提高 FiO2 之反應，最可能為下列何者？",
+   "q": "若是單純因為肺泡換氣不足（hypoventilation）而造成低血氧，測其「肺泡－動脈氧壓差」（alveolar-arterial gradient）及對提高 FiO₂ 之反應，最可能為下列何者？",
    "o": [
-    "「肺泡－動脈氧壓差」正常，FiO2 提高後動脈血氧不變",
-    "「肺泡－動脈氧壓差」正常，FiO2 提高後動脈血氧上升",
-    "「肺泡－動脈氧壓差」上升，FiO2 提高後動脈血氧不變",
-    "「肺泡－動脈氧壓差」下降，FiO2 提高後動脈血氧上升"
+    "「肺泡－動脈氧壓差」正常，FiO₂ 提高後動脈血氧不變",
+    "「肺泡－動脈氧壓差」正常，FiO₂ 提高後動脈血氧上升",
+    "「肺泡－動脈氧壓差」上升，FiO₂ 提高後動脈血氧不變",
+    "「肺泡－動脈氧壓差」下降，FiO₂ 提高後動脈血氧上升"
    ],
    "a": 1,
    "exp": "✅ (B) 單純肺泡換氣不足使 PaCO₂ 上升、肺泡氧分壓下降。若氣體交換屏障完整，動脈氧分壓隨之下降，A–a 氧壓差仍正常；提高 FiO₂ 可使動脈氧分壓上升。\n❌ (A) 氧氣仍可由肺泡進入血液，因此提高 FiO₂ 有效。\n❌ (C) 氧壓差增大且吸純氧反應差，較符合明顯分流。\n❌ (D) 肺泡氧與動脈氧一起降低，沒有使兩者差值縮小的必然機轉。\n📚 出處：肺泡氣體方程式與低血氧的 A–a 氧壓差判讀"
@@ -602,12 +602,12 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "39 歲肌肉強直症（myotonic dystrophy）男性病人，過去一年呼吸費力問題日漸嚴重。他的肺活量（vital capacity）為預測值的 40％，動脈血氣體分析發現 PaCO2 為 55 mm Hg。若欲使用非侵襲性呼吸器（non-invasive ventilator），下列設定何者最適合？",
+   "q": "39 歲肌肉強直症（myotonic dystrophy）男性病人，過去一年呼吸費力問題日漸嚴重。他的肺活量（vital capacity）為預測值的 40％，動脈血氣體分析發現 PaCO₂ 為 55 mm Hg。若欲使用非侵襲性呼吸器（non-invasive ventilator），下列設定何者最適合？",
    "o": [
-    "continuous positive airway pressure（CPAP）設定 10 cm H2O",
-    "continuous positive airway pressure（CPAP）設定 5 cm H2O",
-    "inspiratory positive airway pressure（IPAP）設定 14 cm H2O，expiratory positive airway pressure（EPAP）設定 4 cm H2O",
-    "inspiratory positive airway pressure（IPAP）設定 14 cm H2O，expiratory positive airway pressure（EPAP）設定 10 cm H2O"
+    "continuous positive airway pressure（CPAP）設定 10 cm H₂O",
+    "continuous positive airway pressure（CPAP）設定 5 cm H₂O",
+    "inspiratory positive airway pressure（IPAP）設定 14 cm H₂O，expiratory positive airway pressure（EPAP）設定 4 cm H₂O",
+    "inspiratory positive airway pressure（IPAP）設定 14 cm H₂O，expiratory positive airway pressure（EPAP）設定 10 cm H₂O"
    ],
    "a": 2,
    "exp": "✅ (C) 肺活量低且 PaCO₂ 高，顯示呼吸肌無力造成換氣不足。雙相正壓的壓力支持＝IPAP－EPAP＝14－4＝10 cmH₂O，可協助吸氣、增加潮氣容積。\n❌ (A) CPAP 10 在吸吐氣提供相同壓力，沒有額外吸氣壓差。\n❌ (B) CPAP 5 雖能維持氣道張開，仍未提供吸氣輔助。\n❌ (D) 14－10＝4 cmH₂O，壓力支持較小，改善換氣的能力較弱。\n📚 出處：神經肌肉疾病的雙相正壓通氣與壓力支持計算"
@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "若病人的動脈血氣體分析值 PaCO2 由 40 mm Hg 急性上升至 60 mm Hg，pH 的變化為何？",
+   "q": "若病人的動脈血氣體分析值 PaCO₂ 由 40 mm Hg 急性上升至 60 mm Hg，pH 的變化為何？",
    "o": [
     "上升 0.16",
     "下降 0.08",
@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "門診慢性阻塞性肺病的病人，其動脈血氣體分析結果如下：pH 7.35、PaO2 62 mm Hg、PaCO2 59 mm Hg、HCO3⁻ 29.2 mmol/L，下列敘述何者正確？",
+   "q": "門診慢性阻塞性肺病的病人，其動脈血氣體分析結果如下：pH 7.35、PaO₂ 62 mm Hg、PaCO₂ 59 mm Hg、HCO₃⁻ 29.2 mmol/L，下列敘述何者正確？",
    "o": [
     "為呼吸性酸中毒合併代謝性酸中毒，導致血中 pH 值偏酸",
     "為完全代償的呼吸性酸中毒",
@@ -769,10 +769,10 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "type": "single",
    "q": "34 歲男性病人因敗血性休克且呼吸衰竭而插管使用呼吸器，病人身高 170 公分，體重 80 公斤，預期體重為66 公斤，住院第二天患者狀況惡化，胸腔 X 光顯示兩肺出現廣泛性的浸潤變化，此時下列何項潮氣容積（tidal volume, VT）與呼吸道高原壓（plateau pressure, Pplat）的組合對此病人最適合？",
    "o": [
-    "VT：400 mL，Pplat：28 cm H2O",
-    "VT：480 mL，Pplat：34 cm H2O",
-    "VT：560 mL，Pplat：32 cm H2O",
-    "VT：640 mL，Pplat：30 cm H2O"
+    "VT：400 mL，Pplat：28 cm H₂O",
+    "VT：480 mL，Pplat：34 cm H₂O",
+    "VT：560 mL，Pplat：32 cm H₂O",
+    "VT：640 mL，Pplat：30 cm H₂O"
    ],
    "a": 0,
    "exp": "✅ (A) 肺保護通氣以預測體重計算，66×6＝396 mL，最接近 400 mL。高原壓 28 cmH₂O 也在常用上限 30 cmH₂O 以內。\n❌ (B) 480 mL 約為 7.3 mL/kg，但高原壓 34 已過高。\n❌ (C) 560 mL 約為 8.5 mL/kg，高原壓 32 也超出目標。\n❌ (D) 高原壓雖在上限，640÷66 約為 9.7 mL/kg，潮氣容積過大。\n📚 出處：ARDSNet 肺保護通氣的預測體重、潮氣容積與高原壓目標"
@@ -795,7 +795,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "74 歲糖尿病患者在過去 5 天出現發燒、發冷、神智不清等症狀。其血壓為 95/55 mm Hg，呼吸頻率為 33bpm，室內手指血氧分析（SpO2）為 90％，白血球為 9,500/mm³，胸部 X 光呈雙側肺炎浸潤，血中尿素氮 40mg/dL，尿液肺炎鏈球菌抗原呈陽性。根據 CURB-65 標準，該患者 CURB-65 指數得分及較適合的照護地點分別為何？",
+   "q": "74 歲糖尿病患者在過去 5 天出現發燒、發冷、神智不清等症狀。其血壓為 95/55 mm Hg，呼吸頻率為 33bpm，室內手指血氧分析（SpO₂）為 90％，白血球為 9,500/mm³，胸部 X 光呈雙側肺炎浸潤，血中尿素氮 40mg/dL，尿液肺炎鏈球菌抗原呈陽性。根據 CURB-65 標準，該患者 CURB-65 指數得分及較適合的照護地點分別為何？",
    "o": [
     "5 分、ICU 病房",
     "4 分、ICU 病房",
@@ -823,7 +823,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "75 歲男性因肺炎送醫，在急診室時意識清楚，體溫 39℃、心跳 120／分、呼吸速率 28／分、血壓偏低，於大量之輸液補充後，平均動脈壓 80 mm Hg，因呼吸衰竭使用呼吸器，在 FiO2 0.6 時，PaO2 為 100 mm Hg，根據上述資料，病人 SOFA score 應為幾分？",
+   "q": "75 歲男性因肺炎送醫，在急診室時意識清楚，體溫 39℃、心跳 120／分、呼吸速率 28／分、血壓偏低，於大量之輸液補充後，平均動脈壓 80 mm Hg，因呼吸衰竭使用呼吸器，在 FiO₂ 0.6 時，PaO₂ 為 100 mm Hg，根據上述資料，病人 SOFA score 應為幾分？",
    "o": [
     "2",
     "3",
@@ -854,7 +854,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "o": [
     "是腎臟對於高胸內壓引起的血流動力學變化造成的反應",
     "內分泌反應係正壓通氣時發生的抗利尿激素（ADH）、心房鈉尿因子（ANF）和腎素－血管張力素－醛固酮變化",
-    "血中酸鹼值及氣體值（pH、PaCO2 和 PaO2）異常會影響腎臟對血流動力學變化的反應",
+    "血中酸鹼值及氣體值（pH、PaCO₂ 和 PaO₂）異常會影響腎臟對血流動力學變化的反應",
     "正壓通氣通常可改善腎臟腎絲球過濾率"
    ],
    "a": 3,
@@ -897,7 +897,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
     "在懷孕 24 週左右開始製造，於懷孕 34 週時製造足夠量",
     "妊娠 30 週的孕婦有早產跡象時，給予類固醇能促進胎兒肺部成熟",
     "有些文獻建議小於 27 週的早產兒，可以及早在產房就給予表面張力素",
-    "小於 32 週的早產兒，最低的 FiO2 必須要能讓 SpO2 維持在 98～100％"
+    "小於 32 週的早產兒，最低的 FiO₂ 必須要能讓 SpO₂ 維持在 98～100％"
    ],
    "a": 3,
    "exp": "✅ (D) 極早產兒須調整 FiO₂ 以避免低氧及高氧傷害。穩定後不以 SpO₂ 98～100% 為常規目標，過多氧氣會增加早產兒視網膜病變等風險。\n❌ (A) 第二型肺泡細胞約在妊娠中期開始製造表面張力素，約 34 週時通常較為充足。\n❌ (B) 妊娠 30 週且有近期早產風險時，產前類固醇可促進胎肺成熟。\n❌ (C) 極早產兒若在產房即需插管穩定呼吸，可及早補充表面張力素。\n📚 出處：[歐洲新生兒呼吸窘迫症候群共識，產前類固醇、表面張力素與氧合目標](https://pmc.ncbi.nlm.nih.gov/articles/PMC13038240/)"
@@ -939,7 +939,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
     "維持自主呼吸，給予氧氣鼻管支持",
     "使用 NIPPV 或 NCPAP，設定較高的 PEEP 來達到呼吸支持",
     "如果需要插管，呼吸器應設定較低的 PEEP 來增進肺部血流",
-    "如果需要插管，PaCO2 儘量維持 30～35 mm Hg 以改善心臟衰竭"
+    "如果需要插管，PaCO₂ 儘量維持 30～35 mm Hg 以改善心臟衰竭"
    ],
    "a": 1,
    "exp": "✅ (B) 大型心室中隔缺損可使血液由左向右分流，造成肺血流過多與肺充血。適度提高非侵襲性呼氣末正壓可維持肺泡張開、減輕呼吸作功，並須監測循環。\n❌ (A) 單用鼻管氧氣缺少正壓支持，額外給氧還可能降低肺血管阻力、加重分流。\n❌ (C) 此病嬰已有肺血流過多，增加肺血流不利於改善充血。\n❌ (D) 刻意降低 PaCO₂ 會使肺血管擴張，可能進一步增加左向右分流。\n📚 出處：心室中隔缺損的左向右分流、肺循環過多與正壓支持"
@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "早產兒使用高頻振盪呼吸器（HFOV）後發現 PaCO2 80 mm Hg，針對壓力振幅以及呼吸頻率的調整，下列何者正確？",
+   "q": "早產兒使用高頻振盪呼吸器（HFOV）後發現 PaCO₂ 80 mm Hg，針對壓力振幅以及呼吸頻率的調整，下列何者正確？",
    "o": [
     "增加壓力振幅及減少呼吸頻率",
     "增加壓力振幅及增加呼吸頻率",
@@ -978,10 +978,10 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "type": "single",
    "q": "使用高頻振盪呼吸器（high-frequency oscillatory ventilator）時，考慮轉換回傳統呼吸器的指標，下列何者最不恰當？",
    "o": [
-    "調降 mean airway pressure（MAP）之前，FiO2 應已降至 40％以下",
-    "mean airway pressure（MAP）可降至 8～10 cm H2O",
+    "調降 mean airway pressure（MAP）之前，FiO₂ 應已降至 40％以下",
+    "mean airway pressure（MAP）可降至 8～10 cm H₂O",
     "frequency 可降至 5 Hz 以下",
-    "amplitude 可降至 25 cm H2O 以下"
+    "amplitude 可降至 25 cm H₂O 以下"
    ],
    "a": 2,
    "exp": "✅ (C) HFOV 的頻率依病人體型、肺部力學及排除二氧化碳的需要決定。由 HFOV 轉回傳統通氣，並不要求先將頻率調到 5 Hz 以下。\n❌ (A) 常見減量流程會先降低氧氣需求，再逐步下修平均氣道壓。\n❌ (B) 能在約 8～10 cmH₂O 的較低平均氣道壓維持氧合，可支持轉換評估。\n❌ (D) 在較低振幅仍可維持適當 PaCO₂，表示換氣支持需求下降；實際門檻依病人及機型調整。\n📚 出處：新生兒高頻振盪通氣的支持減量與轉回傳統通氣"
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "55 歲男性，四肢發紺，右下肺呼吸音變弱。未使用氧氣時，動脈血氣體分析結果：pH 7.45，PaO2 50 mmHg，PaCO2 35 mm Hg，HCO3⁻ 24 mEq/L，血比容（Hct）65％，此時肺泡－動脈氧壓差（A-a gradient）約為多少？",
+   "q": "55 歲男性，四肢發紺，右下肺呼吸音變弱。未使用氧氣時，動脈血氣體分析結果：pH 7.45，PaO₂ 50 mmHg，PaCO₂ 35 mm Hg，HCO₃⁻ 24 mEq/L，血比容（Hct）65％，此時肺泡－動脈氧壓差（A-a gradient）約為多少？",
    "o": [
     "56",
     "72",
@@ -1073,7 +1073,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "承上題，病人接受純氧治療 30 分鐘後，動脈血氣體分析結果：pH 7.4，PaO2 95 mm Hg，PaCO2 39 mm Hg，HCO3⁻ 24 mmol/L，此病人低血氧的原因為何？",
+   "q": "承上題，病人接受純氧治療 30 分鐘後，動脈血氣體分析結果：pH 7.4，PaO₂ 95 mm Hg，PaCO₂ 39 mm Hg，HCO₃⁻ 24 mmol/L，此病人低血氧的原因為何？",
    "o": [
     "通氣不足",
     "通氣／灌流失衡",

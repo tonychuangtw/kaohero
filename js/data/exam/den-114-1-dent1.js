@@ -978,7 +978,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent1'] = {
     "肝臟細胞有 CPSI 和 CPSII",
     "大部分的細胞都有 CPSI",
     "CPSII 在肝細胞粒線體基質，是尿素循環（urea cycle）中主要的調控酵素",
-    "兩者催化的反應都是 HCO3⁻＋NH4⁺＋2 ATP →carbamoyl phosphate＋2 ADP＋Pi"
+    "兩者催化的反應都是 HCO₃⁻＋NH4⁺＋2 ATP →carbamoyl phosphate＋2 ADP＋Pi"
    ],
    "a": 0,
    "exp": "✅ (A) 肝細胞同時具備兩者：粒線體基質內的 CPS I 供尿素循環使用，細胞質內的 CPS II 供嘧啶從頭合成使用，兩條路徑各自獨立運作。\n❌ (B) CPS I 只存在於肝與小腸的粒線體，並非大部分細胞都有。\n❌ (C) CPS II 位在細胞質、參與嘧啶合成；尿素循環的限速調控酵素是粒線體內的 CPS I。\n❌ (D) 只有 CPS I 以游離氨為氮源；CPS II 使用的是麩醯胺的醯胺氮。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.18、Ch.22（Urea cycle；pyrimidine biosynthesis）。"
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "進行 TCA 循環時，代謝能量產生的形式，下列何者正確？①GTP（或 ATP） ②NADH ③FADH2 ④NADPH",
+   "q": "進行 TCA 循環時，代謝能量產生的形式，下列何者正確？①GTP（或 ATP） ②NADH ③FADH₂ ④NADPH",
    "o": [
     "僅①②③",
     "僅①②④",
@@ -1003,10 +1003,10 @@ window.APP_EXAM_PAPERS['den-114-1-dent1'] = {
    "type": "single",
    "q": "關於電子傳遞鏈（electron-transport chain）中的電子傳遞順序，下列何者正確？",
    "o": [
-    "NADH → 複合物 I → 複合物 III → 輔酶 Q（coenzyme Q）→ 複合物 IV → O2",
-    "FADH2 → 複合物 II → 細胞色素 c（cytochrome c）→ 複合物 III → 輔酶 Q（coenzyme Q）→ 複合物IV → O2",
-    "NADH → 複合物 I → 輔酶 Q（coenzyme Q）→ 複合物 III → 細胞色素 c（cytochrome c）→ 複合物IV → O2",
-    "FADH2 → 複合物 I → 輔酶 Q（coenzyme Q）→ 複合物 III → 複合物 IV → O2"
+    "NADH → 複合物 I → 複合物 III → 輔酶 Q（coenzyme Q）→ 複合物 IV → O₂",
+    "FADH₂ → 複合物 II → 細胞色素 c（cytochrome c）→ 複合物 III → 輔酶 Q（coenzyme Q）→ 複合物IV → O₂",
+    "NADH → 複合物 I → 輔酶 Q（coenzyme Q）→ 複合物 III → 細胞色素 c（cytochrome c）→ 複合物IV → O₂",
+    "FADH₂ → 複合物 I → 輔酶 Q（coenzyme Q）→ 複合物 III → 複合物 IV → O₂"
    ],
    "a": 2,
    "exp": "✅ (C) 正確的順序是 NADH →複合物 I →輔酶 Q →複合物 III →細胞色素 c →複合物 IV →氧氣；輔酶 Q 是複合物 I／II 與複合物 III 之間的可移動載體，細胞色素 c 則在複合物 III 與 IV 之間傳遞。\n❌ (A) 把複合物 III 排在輔酶 Q 之前，載體與複合物的順序顛倒。\n❌ (B) 細胞色素 c 不可能排在複合物 III 之前，且 FADH₂ 是先把電子交給輔酶 Q。\n❌ (D) FADH₂ 的電子由複合物 II 進入，不經過複合物 I。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.19（Electron-transport chain）。"

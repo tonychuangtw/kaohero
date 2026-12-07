@@ -274,8 +274,8 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "q": "關於 acetazolamide 之藥理作用及副作用敘述，何者正確？",
    "o": [
     "抑制 proximal convoluted tubule 之 carbonic anhydrase",
-    "抑制 distal convoluted tubule 之 HCO3⁻ reabsorption",
-    "長期治療需補充 HCO3⁻，但易於腎臟形成 calcium chloride crystal",
+    "抑制 distal convoluted tubule 之 HCO₃⁻ reabsorption",
+    "長期治療需補充 HCO₃⁻，但易於腎臟形成 calcium chloride crystal",
     "能平衡呼吸性酸中毒，可用於預防高山症"
    ],
    "a": 0,

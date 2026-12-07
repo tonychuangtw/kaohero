@@ -1011,10 +1011,10 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
    "type": "single",
    "q": "Citric acid cycle 氧化 acetyl-CoA 可以產生什麼？",
    "o": [
-    "2 分子 CO2 及 1 分子 GTP",
-    "2 分子 CO2 及 2 分子 ATP",
-    "1 分子 CO2 及 2 分子 GTP",
-    "1 分子 CO2 及 1 分子 ATP"
+    "2 分子 CO₂ 及 1 分子 GTP",
+    "2 分子 CO₂ 及 2 分子 ATP",
+    "1 分子 CO₂ 及 2 分子 GTP",
+    "1 分子 CO₂ 及 1 分子 ATP"
    ],
    "a": 0,
    "exp": "✅ (A) 檸檬酸循環每氧化一分子乙醯輔酶 A，會放出 2 分子 CO2，並在琥珀醯輔酶 A 合成酶步驟以受質層次磷酸化產生 1 分子 GTP（等同 1 ATP），同時生成 3 NADH 與 1 FADH2。\n❌ (B) 循環本身只產生一個高能磷酸鍵（GTP），不是 2 ATP。\n❌ (C) CO2 是 2 分子而不是 1 分子。\n❌ (D) CO2 與高能磷酸鍵數目都不對。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.16（The citric acid cycle）。"

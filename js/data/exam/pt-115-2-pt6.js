@@ -415,8 +415,8 @@ window.APP_EXAM_PAPERS['pt-115-2-pt6'] = {
    "type": "single",
    "q": "針對冠狀動脈繞道手術病患接受適當有氧運動訓練 2～3 個月後，有關成效之敘述，下列何者最不可能發生？",
    "o": [
-    "極限運動時（maximal exercise），最大攝氧量（VO2 max）上升",
-    "極限運動時（maximal exercise），動靜脈氧差（a-v O2 diff）上升",
+    "極限運動時（maximal exercise），最大攝氧量（VO₂ max）上升",
+    "極限運動時（maximal exercise），動靜脈氧差（a-v O₂ diff）上升",
     "次大運動時（submaximal exercise），心率血壓乘積（RPP）上升",
     "次大運動時（submaximal exercise），舒張壓小範圍變化"
    ],
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt6'] = {
    "q": "針對孕婦的運動處方需要考慮的要點很多，根據 ACSM 的建議，下列敘述何者最不適當？",
    "o": [
     "設計孕婦的運動強度不常以目標心率為指標，建議採用 RPE 或說話測試（talk test）來監測運動強度",
-    "孕婦的體能訓練可採用 60％耗氧量貯存量（VO2 reserve）為訓練強度",
+    "孕婦的體能訓練可採用 60％耗氧量貯存量（VO₂ reserve）為訓練強度",
     "孕婦仍可進行重量訓練科目，可採用 40％ 1RM 的輕負荷為訓練強度，反覆次數為每肌群做 12～15 次",
     "孕婦在自然分娩後的第 2 週即可開始安排運動訓練計畫，而剖腹產者（cesarean section）需延後至第 4 週才可開始安排"
    ],

@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "陳小姐入院治療，檢驗數值如下：Na 138 mEq/L、K 2.5 mEq/L、Cl 92 mEq/L、pH 7.49、PaCO2 46 mmHg、HCO3⁻ 34 mEq/L、Urine Cl 8 mEq/L，下列治療何者最不適當？",
+   "q": "陳小姐入院治療，檢驗數值如下：Na 138 mEq/L、K 2.5 mEq/L、Cl 92 mEq/L、pH 7.49、PaCO₂ 46 mmHg、HCO₃⁻ 34 mEq/L、Urine Cl 8 mEq/L，下列治療何者最不適當？",
    "o": [
     "acetazolamide",
     "furosemide",

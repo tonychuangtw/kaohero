@@ -171,7 +171,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusb018'] = {
     "丁圖"
    ],
    "a": 2,
-   "fig": "img/q/108050_201_1003_12.webp"
+   "fig": "img/q/108050_201_1003_11.webp"
   },
   {
    "n": 13,

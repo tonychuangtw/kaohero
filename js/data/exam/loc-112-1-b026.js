@@ -304,7 +304,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？BH3 H2O2?",
+   "q": "下列反應的主要產物為何？BH3 H₂O₂?",
    "o": [
     "",
     "",

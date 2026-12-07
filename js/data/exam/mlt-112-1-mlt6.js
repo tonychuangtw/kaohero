@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt6'] = {
    "q": "胺基酸的 decarboxylation 反應是指除去胺基酸的何種構造？",
    "o": [
     "COOH",
-    "CH4",
+    "CH₄",
     "NH2",
     "H2"
    ],
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列何種培養基在偵測 H2S 時，使用的指示劑與其他三者不同？",
+   "q": "下列何種培養基在偵測 H₂S 時，使用的指示劑與其他三者不同？",
    "o": [
     "Sulfide indole motility agar",
     "Xylose lysine deoxycholate agar",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Glucose nonfermenters 中，H2S、Ornithine、nitrate reduction、DNase 皆為陽性，最有可能為下列何種細菌？",
+   "q": "Glucose nonfermenters 中，H₂S、Ornithine、nitrate reduction、DNase 皆為陽性，最有可能為下列何種細菌？",
    "o": [
     "Shewanella putrefaciens",
     "Stenotrophomonas maltophilia",
@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt6'] = {
    "o": [
     "catalase test",
     "urease test",
-    "H2S production",
+    "H₂S production",
     "25℃生長"
    ],
    "a": 1,
@@ -906,7 +906,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt6'] = {
     "catalase",
     "motility",
     "hippurate hydrolysis",
-    "H2S production in TSI agar"
+    "H₂S production in TSI agar"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：hipurate hydrolysis 試驗中 Campylobacter jejuni 為陽性，Helicobacter pylori 為陰性，為區分兩者最常用且具鑑別力的生化反應。\n❌ (A) catalase 兩者皆為陽性，無法區分。\n❌ (B) motility 兩者皆具運動性，無法區分。\n❌ (D) TSI agar 產 H2S 並非兩者主要鑑別依據，且 Campylobacter 與 Helicobacter 在 TSI 上表現無此鑑別價值。\n📚 出處：臨床微生物學課本「Campylobacter 與 Helicobacter 鑑別」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Campylobacter 章節。"

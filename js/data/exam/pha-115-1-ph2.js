@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "新鮮配製之費氏試劑（Karl Fischer reagent）200 mL，含 13 g 碘及過量 SO2，則每 1 mL 約相當於多少水？",
+   "q": "新鮮配製之費氏試劑（Karl Fischer reagent）200 mL，含 13 g 碘及過量 SO₂，則每 1 mL 約相當於多少水？",
    "o": [
     "1 mg",
     "5 mg",
@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
    "type": "single",
    "q": "下列那一個化合物的 ¹H NMR 訊號最接近苯（benzene）上氫的訊號？",
    "o": [
-    "CH4",
+    "CH₄",
     "CH2Cl2",
     "CH3COCH3",
     "CHCl3"

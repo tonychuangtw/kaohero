@@ -170,7 +170,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何者？NH2 1. HNO2, H2SO4,0℃?",
+   "q": "下列反應的主要產物為何者？NH2 1. HNO2, H₂SO₄,0℃?",
    "o": [
     "",
     "",

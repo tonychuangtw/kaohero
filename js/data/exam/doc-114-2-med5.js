@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "type": "single",
    "q": "有關腹腔鏡的充氣，下列敘述何者錯誤？",
    "o": [
-    "二氧化碳（CO2）和一氧化二氮（N2O）都可以用來做腹腔鏡的充氣之用，其中 N2O 的優點是具生理性的鈍性（physiologically inert）及快速吸收的效果",
+    "二氧化碳（CO₂）和一氧化二氮（N₂O）都可以用來做腹腔鏡的充氣之用，其中 N₂O 的優點是具生理性的鈍性（physiologically inert）及快速吸收的效果",
     "在手術過程中，一旦身體的緩衝系統（buffer）飽和，隨著二氧化碳的吸收及從緩衝系統的釋放，呼吸性酸中毒就會迅速發生",
     "氣腹（pneumoperitoneum）後應注意深層靜脈血栓（deep vein thrombosis）的預防，否則可能會增加肺栓塞的危險性",
     "腹腔鏡手術的腹內氣壓應維持在 25mmHg 左右，心輸出量（cardiac output）才可以維持穩定"
@@ -1001,12 +1001,12 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "小兒神經性膀胱的膀胱壓力至少在多少 cm H2O 以上時，比較容易造成上泌尿道病變？",
+   "q": "小兒神經性膀胱的膀胱壓力至少在多少 cm H₂O 以上時，比較容易造成上泌尿道病變？",
    "o": [
-    "40 cm H2O",
-    "30 cm H2O",
-    "20 cm H2O",
-    "10 cm H2O"
+    "40 cm H₂O",
+    "30 cm H₂O",
+    "20 cm H₂O",
+    "10 cm H₂O"
    ],
    "a": 0,
    "exp": "✅ (A) 40 cm H₂O：這是小兒神經性膀胱著名的「逼尿肌漏尿點壓」門檻——McGuire 的研究指出漏尿點壓超過 40 cm H₂O 者，發生膀胱輸尿管逆流與上泌尿道損害的比率大幅上升，故治療目標即在把壓力降到此值以下。\n❌ (B) 30 cm H₂O：低於公認門檻，臨床上以此為界會過度治療。\n❌ (C) 20 cm H₂O：屬安全範圍內的壓力。\n❌ (D) 10 cm H₂O：更是正常低壓儲尿的狀態。\n📚 出處：McGuire EJ 等 J Urol 1981；《Campbell-Walsh-Wein Urology》第 12 版小兒神經性膀胱章。"

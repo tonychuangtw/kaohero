@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "10 歲男童有癲癇病史，長期使用抗癲癇藥物控制。出現全身性強直陣攣發作送到急診，抽血檢驗發現，[Na⁺] ＝140 mEq/L， [K⁺]＝4.0 mEq/L， [Cl⁻]＝98 mEq/L，動脈血液氣體分析為 pH＝7.14，PaCO2＝46 mmHg，[HCO3⁻] ＝17 mEq/L。有關此病人的敘述，下列何者錯誤？",
+   "q": "10 歲男童有癲癇病史，長期使用抗癲癇藥物控制。出現全身性強直陣攣發作送到急診，抽血檢驗發現，[Na⁺] ＝140 mEq/L， [K⁺]＝4.0 mEq/L， [Cl⁻]＝98 mEq/L，動脈血液氣體分析為 pH＝7.14，PaCO₂＝46 mmHg，[HCO₃⁻] ＝17 mEq/L。有關此病人的敘述，下列何者錯誤？",
    "o": [
     "代謝性酸中毒（Metabolic acidosis）合併呼吸性酸中毒（respiratory acidosis）",
     "低陰離子間隙（Low anion gap）",

@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt6'] = {
    "type": "single",
    "q": "有關金黃色葡萄球菌（Staphylococcus aureus）的致病因子敘述，下列何者錯誤？",
    "o": [
-    "觸媒（catalase）會將過氧化氫（H2O2）轉化成水和氧氣",
+    "觸媒（catalase）會將過氧化氫（H₂O₂）轉化成水和氧氣",
     "蛋白質 A（protein A）會使宿主血液中的 fibrin 產生凝集並附著於菌體表面而逃避吞噬細胞的作用",
     "脫皮毒素（exfoliative toxin）會切割上皮組織的黏多醣而產生水泡",
     "腸毒素（enterotoxin）屬於超級抗原（superantigen）會引起嘔吐及腹瀉"
@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt6'] = {
    "q": "有關厭氧菌的鑑定，下列何者最不適當？",
    "o": [
     "spot indole 主要是測試 phenylalanine 分解成為 indole",
-    "厭氧菌 catalase test 通常使用 15％ H2O2",
+    "厭氧菌 catalase test 通常使用 15％ H₂O₂",
     "agar dilution method 可以適用於厭氧菌的抗生素敏感性測試",
     "Nagler 試驗是測試 lecithinase 活性"
    ],

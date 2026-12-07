@@ -774,7 +774,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent4'] = {
     "①④"
    ],
    "a": 0,
-   "fig": "img/q/102020_302_44_54.webp",
+   "fig": "img/q/102020_302_44_53.webp",
    "exp": "✅ (A) 張口困難來自咀嚼肌間隙受侵犯：① 為下顎枝外側的嚼肌間隙（masseteric space），② 為下顎枝內側的翼下顎間隙（pterygomandibular space），兩者發炎腫脹分別刺激嚼肌與內翼肌而產生牙關緊閉，故為 ①②。\n❌ (B) ③ 是下顎體內側的舌下／舌體區域，腫脹影響舌頭活動與呼吸道，不是牙關緊閉的來源。\n❌ (C) ③④ 兩處都與咀嚼肌無關；④ 的咽側間隙腫脹表現為吞嚥困難（上題）。\n❌ (D) ① 雖正確，但 ④ 為咽側間隙，造成的是吞嚥困難而非張口困難。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，咀嚼肌間隙（嚼肌間隙、翼下顎間隙）感染與牙關緊閉"
   },
   {

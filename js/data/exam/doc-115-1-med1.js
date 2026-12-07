@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "q": "粒線體呼吸鏈（或稱電子傳遞鏈）是一連串的氧化還原反應，下列有關呼吸鏈相關之氧化還原反應的敘述，何者正確？",
    "o": [
     "NADH 為最終的電子接受者",
-    "complex Ⅱ將 FAD 還原成 FADH2",
+    "complex Ⅱ將 FAD 還原成 FADH₂",
     "coenzyme Q 的還原發生在 complex Ⅲ",
     "cytochrome c 的氧化發生在 complex Ⅳ"
    ],

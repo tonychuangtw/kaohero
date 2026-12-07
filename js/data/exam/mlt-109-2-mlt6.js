@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt6'] = {
    "type": "single",
    "q": "腸炎沙門氏桿菌（Salmonella enteritidis）與弗勞地枸櫞酸桿菌（Citrobacter freundii 在選擇性培養基菌落相似，可藉由下列何種生化特性區別？",
    "o": [
-    "TSI培養基產生hydrogen sulfide（H2S）",
+    "TSI培養基產生hydrogen sulfide（H₂S）",
     "indole反應能力",
     "對Simmon’s citrate（檸檬酸）反應能力",
     "具有離氨酸脫羧酶（lysine decarboxylase）能力"

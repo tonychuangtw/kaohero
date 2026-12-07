@@ -107,7 +107,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列那一化合物與 HNO3/H2SO4 反應速率最緩慢？",
+   "q": "下列那一化合物與 HNO₃/H₂SO₄ 反應速率最緩慢？",
    "o": [
     "",
     "",
@@ -262,7 +262,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，主要產物結構為：Br 1. Mg, THF2. CO2?",
+   "q": "下列反應，主要產物結構為：Br 1. Mg, THF2. CO₂?",
    "o": [
     "",
     "",
@@ -324,7 +324,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？1.NaNO2, H2SO4?",
+   "q": "下列反應的主要產物為何？1.NaNO2, H₂SO₄?",
    "o": [
     "",
     "",

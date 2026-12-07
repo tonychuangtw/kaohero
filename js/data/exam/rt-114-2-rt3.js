@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "使用手壓式甦醒器時，氧氣流量至少設定多少 L/min，以提供病人較高的吸入氧濃度（FiO2）？",
+   "q": "使用手壓式甦醒器時，氧氣流量至少設定多少 L/min，以提供病人較高的吸入氧濃度（FiO₂）？",
    "o": [
     "3～5",
     "6～8",
@@ -846,7 +846,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt3'] = {
     "電化學式的分析儀（electrochemical analyzer）共有兩支電極",
     "化學發光法分析儀（chemiluminescence analyzer）是利用 NO 與 nitrogen 反應而產生發光反應",
     "化學發光法分析儀測量吐氣一氧化氮的準確度較高",
-    "電化學式的分析會將 Ozone 及 N2O 誤判為 NO2"
+    "電化學式的分析會將 Ozone 及 N₂O 誤判為 NO₂"
    ],
    "a": 2,
    "exp": "✅ (C) 呼出氣的一氧化氮常低至十億分之一濃度等級。化學發光法靈敏度高，可作為低濃度 NO 測量的參考方法。\n❌ (A) 常見電化學氣體感測器使用工作、參考與對電極，不能一概說只有兩支。\n❌ (B) 發光反應來自 NO 與臭氧反應生成激發態 NO₂，再釋放光子。\n❌ (D) 交叉干擾取決於感測器。即使臭氧可干擾部分 NO₂ 感測器，也不能推論 N₂O 同樣會被判作 NO₂。\n📚 出處：呼吸氣體監測／一氧化氮的化學發光法與電化學感測"
@@ -855,12 +855,12 @@ window.APP_EXAM_PAPERS['rt-114-2-rt3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "55 歲體重 48kg 的女性上腹部手術患者，呼吸器設定為 VCV-SIMV mode、潮氣容積 500 mL、呼吸次數 12bpm、FiO2 25%、PEEP 5 cm H2O。ABG's 檢驗值：pH 7.43、PaCO2 46 torr、PaO2 160 torr、HCO3⁻ 26 mEg/L、BE +1mEg/L、SaO2 98%，下列何者為最適當的處置？",
+   "q": "55 歲體重 48kg 的女性上腹部手術患者，呼吸器設定為 VCV-SIMV mode、潮氣容積 500 mL、呼吸次數 12bpm、FiO₂ 25%、PEEP 5 cm H₂O。ABG's 檢驗值：pH 7.43、PaCO₂ 46 torr、PaO₂ 160 torr、HCO₃⁻ 26 mEg/L、BE +1mEg/L、SaO₂ 98%，下列何者為最適當的處置？",
    "o": [
     "改為 VCV-AC 通氣模式",
     "維持目前的設定",
     "ABG's 分析儀需校正，並將檢體重新檢驗一次",
-    "PEEP 設定改為 0 cm H2O"
+    "PEEP 設定改為 0 cm H₂O"
    ],
    "a": 2,
    "exp": "✅ (C) 以海平面、呼吸商 0.8 估算，肺泡氧分壓約為 0.25 × (760－47)－46/0.8＝121 mm Hg，卻測得 PaO₂ 160。應核對供氧、採檢與儀器校正，再複驗。\n❌ (A) 數據矛盾不能作為改用輔助控制通氣的依據。\n❌ (B) 直接維持設定而略過複核，可能漏掉檢體或儀器問題。\n❌ (D) 把 PEEP 降至零無法解釋數據矛盾，還可能使肺泡塌陷。\n📚 出處：動脈血氣品質判讀／肺泡氣體方程式"
@@ -873,8 +873,8 @@ window.APP_EXAM_PAPERS['rt-114-2-rt3'] = {
    "o": [
     "應用 Stowe-Severinghaus 電極測量",
     "應用極譜式電極（polarographic electrode）須浸泡在電解液當中",
-    "PtcCO2 偵測值比 PaCO2 高",
-    "須做 CO2 氣體濃度 5%及 10%兩點校正"
+    "PtcCO2 偵測值比 PaCO₂ 高",
+    "須做 CO₂ 氣體濃度 5%及 10%兩點校正"
    ],
    "a": 1
   },
@@ -882,7 +882,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "末梢血管灌流不足的成年病人，但心輸出指數（cardiac index）尚大於 2.2 L/min/m² 時（中度休克），其PtcO2/PaO2 的比值約為：",
+   "q": "末梢血管灌流不足的成年病人，但心輸出指數（cardiac index）尚大於 2.2 L/min/m² 時（中度休克），其PtcO2/PaO₂ 的比值約為：",
    "o": [
     "1",
     "0.8",

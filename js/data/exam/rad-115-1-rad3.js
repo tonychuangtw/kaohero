@@ -1034,7 +1034,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為熱發光劑量計？ ①Al2O3:C ②CaF2:Mn ③Li2B4O7:Mn ④CaSO4:Mn",
+   "q": "下列何者為熱發光劑量計？ ①Al₂O₃:C ②CaF₂:Mn ③Li₂B₄O₇:Mn ④CaSO₄:Mn",
    "o": [
     "①②③",
     "①②④",

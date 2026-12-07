@@ -446,7 +446,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med5'] = {
     "FEV1小於60% predicted時，可能會增加術後pulmonary morbidity",
     "在obstructive disease時，FEV1/FVC ratio值會上升",
     "diffusion capacity for CO (DLCO) level小於40～50﹪時，會增加手術之危險性",
-    "maximal O2 consumption (VO2 max)小於11～15 mL/kg/min時，會增加手術之morbidity與mortality rate"
+    "maximal O₂ consumption (VO₂ max)小於11～15 mL/kg/min時，會增加手術之morbidity與mortality rate"
    ],
    "a": 1,
    "exp": "✅ (B) 這一句錯了：阻塞性疾病的定義就是 FEV1 下降幅度大於 FVC，因此 FEV1/FVC 比值「下降」（小於 0.7）；比值上升是限制性疾病的特徵。\n❌ (A) 這一項是對的：FEV1 低於預測值 60% 會增加術後肺部併發症。\n❌ (C) 這一項是對的：一氧化碳瀰散量低於 40～50% 是高風險指標。\n❌ (D) 這一項是對的：最大攝氧量低於 11～15 mL/kg/min 代表心肺儲備不足，併發症與死亡率上升。\n📚 出處：ACCP《Physiologic Evaluation of the Patient With Lung Cancer Being Considered for Resectional Surgery》(CHEST 2013)；ATS/ERS 肺功能判讀標準。"

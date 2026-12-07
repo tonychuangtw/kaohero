@@ -973,10 +973,10 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "type": "single",
    "q": "有關測試血鈣濃度的敘述，下列何者正確？",
    "o": [
-    "以Ion selective electrode（ISE）法可測得複合型鈣（Complexed Ca2+）",
+    "以Ion selective electrode（ISE）法可測得複合型鈣（Complexed Ca²⁺）",
     "檢體以EDTA為抗凝劑",
-    "以Ortho-cresolphthalein complexone（OCPC）法測Total Ca2+時，加入8-Hydroxyquinoline可以避免Mg2+之干擾",
-    "以Ortho-cresolphthalein complexone（OCPC）法測Total Ca2+時，檢體要先鹼化"
+    "以Ortho-cresolphthalein complexone（OCPC）法測Total Ca²⁺時，加入8-Hydroxyquinoline可以避免Mg²⁺之干擾",
+    "以Ortho-cresolphthalein complexone（OCPC）法測Total Ca²⁺時，檢體要先鹼化"
    ],
    "a": 2,
    "exp": "✅ (C) OCPC 法測 total Ca2+ 時加入 8-hydroxyquinoline 可螯合 Mg2+，避免鎂的干擾。\n❌ (A) ISE 法測的是游離鈣（ionized Ca2+），非複合型鈣。\n❌ (B) EDTA 會螯合鈣，不適合作為測鈣的抗凝劑。\n❌ (D) OCPC 法須在鹼性環境呈色，但「先鹼化檢體」非正確敘述重點，鹼化為反應條件而非檢體處理步驟。\n📚 出處：臨床生化學「鈣測定」章節，OCPC 法與干擾排除"

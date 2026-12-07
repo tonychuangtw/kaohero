@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut1'] = {
    "q": "下列何者不參與脂肪酸的合成？",
    "o": [
     "biotin",
-    "CO2",
+    "CO₂",
     "malonyl-CoA",
     "NADH"
    ],

@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "q": "新生兒使用高頻率振盪通氣（HFOV）的適應症，下列何者錯誤？",
    "o": [
     "氧合指數（oxygen index）> 30",
-    "正壓呼吸器的平均氣道壓力超過 15 cm H2O",
+    "正壓呼吸器的平均氣道壓力超過 15 cm H₂O",
     "氣漏症候群（air leak syndrome）",
     "新生兒原發性肺高壓"
    ],
@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "當新生兒使用高頻率振盪通氣（high frequency oscillation ventilation）FiO2 > 0.7 其動脈血液分析 PaO2 30 mm Hg，PaCO2 80mm Hg，應如何調整 HFOV？",
+   "q": "當新生兒使用高頻率振盪通氣（high frequency oscillation ventilation）FiO₂ > 0.7 其動脈血液分析 PaO₂ 30 mm Hg，PaCO₂ 80mm Hg，應如何調整 HFOV？",
    "o": [
     "增加吸氣時間，增加氧氣濃度",
     "增加振幅（△P），增加氧氣濃度",

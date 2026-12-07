@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "一位加護病房患者抽血得知代謝性酸中毒，其Na⁺：136 mEq/L，K⁺：5.0 mEq/L，Cl⁻：105 mEq/L，HCO3⁻：20 mEq/L，則anion gap為：",
+   "q": "一位加護病房患者抽血得知代謝性酸中毒，其Na⁺：136 mEq/L，K⁺：5.0 mEq/L，Cl⁻：105 mEq/L，HCO₃⁻：20 mEq/L，則anion gap為：",
    "o": [
     "21",
     "16",

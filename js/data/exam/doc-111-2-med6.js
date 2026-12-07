@@ -35,7 +35,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "type": "single",
    "q": "關於心血管監測在麻醉或重症病人的臨床運用，下列敘述何者錯誤？",
    "o": [
-    "在肺動脈導管（pulmonary artery catheter）監測 mixed venous hemoglobin oxygen saturation（SvO2），目的是測量心輸出量與全身血氧供應量是否足夠。正常的 SvO2 數值約 30%～50%",
+    "在肺動脈導管（pulmonary artery catheter）監測 mixed venous hemoglobin oxygen saturation（SvO₂），目的是測量心輸出量與全身血氧供應量是否足夠。正常的 SvO₂ 數值約 30%～50%",
     "經食道超音波（transesophageal echocardiography）對心臟功能、瓣膜功能、心室內血量、導管位置都有良好的監測效果，也可以使用在非開心手術的病人監測",
     "若要監測心臟前負荷（cardiac preload），動態測量（如 pulse pressure variation）較靜態測量（如 pulmonary capillary wedge pressure）更能預測血管內容積的反應性（intravascular volume responsiveness）",
     "使用 CVP（central venous pressure）和肺動脈導管監測最常見的後遺症是對數值的誤用與誤判"

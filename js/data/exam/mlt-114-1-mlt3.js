@@ -37,8 +37,8 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt3'] = {
    "o": [
     "血氮分壓（pN2）",
     "一氧化碳分壓（pCO）",
-    "二氧化碳分壓（pCO2）",
-    "血氧分壓（pO2）"
+    "二氧化碳分壓（pCO₂）",
+    "血氧分壓（pO₂）"
    ],
    "a": 3,
    "exp": "✅ (D) 血液氣體檢體若久置，白血球仍持續耗氧，使 pO2 隨時間明顯下降，故應使用含肝素之採血管並儘速送檢、儘快分析。\n❌ (A) pN2 臨床上少用，且其變化並非久置下降的主要考量。\n❌ (B) pCO 主要用於一氧化碳中毒評估，久置對其數值影響非首要。\n❌ (C) pCO2 久置通常因代謝而略上升，並非本題所指明顯降低的項目。\n📚 出處：臨床生化學「血液氣體分析」章節（檢體處理與保存）"
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "簡易型脈衝式血氧飽和濃度計（pulse oximetry）偵測血氧飽和度（oxygen saturation, SO2），使用那二個波長？",
+   "q": "簡易型脈衝式血氧飽和濃度計（pulse oximetry）偵測血氧飽和度（oxygen saturation, SO₂），使用那二個波長？",
    "o": [
     "480 nm and 540 nm",
     "557 nm and 624 nm",
@@ -1050,7 +1050,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt3'] = {
     "為目前最快速的檢測法，方便且正確",
     "全血必須以 potassium ferricyanide 進行前處理",
     "CO-Hb 在前處理後，產物有 Fe²⁺-Hb 可檢測",
-    "CO-Hb 在前處理後，產物有 CO2 可檢測"
+    "CO-Hb 在前處理後，產物有 CO₂ 可檢測"
    ],
    "a": 1,
    "exp": "✅ (B) 以 GC 檢測血中 CO 時，全血需先以 potassium ferricyanide 將 CO-Hb 氧化釋出 CO，再進行氣相層析。\n❌ (A) GC 並非最快速方法，分光光度法或血氧分析儀更快速方便。\n❌ (C) 前處理釋出的是 CO 氣體，而非 Fe2+-Hb 作為偵測物。\n❌ (D) 產物為 CO 氣體而非 CO2，測定對象是 CO。\n📚 出處：臨床生化學「毒物分析」章節；Tietz Textbook of Clinical Chemistry 一氧化碳中毒檢測章節"

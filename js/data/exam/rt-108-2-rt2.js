@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "一位剛接受完開心手術（open-heart surgery）的病患抽取動脈血檢驗，當病患的體溫為35oC時，未經溫度校正的PaO2測量為80 mm Hg，則病患實際PaO2約為多少mm Hg？",
+   "q": "一位剛接受完開心手術（open-heart surgery）的病患抽取動脈血檢驗，當病患的體溫為35oC時，未經溫度校正的PaO₂測量為80 mm Hg，則病患實際PaO₂約為多少mm Hg？",
    "o": [
     "66",
     "86",

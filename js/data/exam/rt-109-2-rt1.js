@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "40歲使用呼吸器的男性病人，測量其潮氣容積為600 mL，呼吸次數為每分鐘10下，吐氣末（end-tidal）CO₂為30 mm Hg，動脈血氣體分析為：pH = 7.35、PaCO₂ = 50 mm Hg、HCO3⁻ = 26 mmol/L、PaO₂= 80 mm Hg，該病人的肺泡通氣量（alveolar ventilation）為多少mL/min？",
+   "q": "40歲使用呼吸器的男性病人，測量其潮氣容積為600 mL，呼吸次數為每分鐘10下，吐氣末（end-tidal）CO₂為30 mm Hg，動脈血氣體分析為：pH = 7.35、PaCO₂ = 50 mm Hg、HCO₃⁻ = 26 mmol/L、PaO₂= 80 mm Hg，該病人的肺泡通氣量（alveolar ventilation）為多少mL/min？",
    "o": [
     "3130",
     "4832",
