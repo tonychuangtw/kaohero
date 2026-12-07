@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raia009'] = {
     "(1/√5)[sin(t)i+cos(t)j+2k]",
     "[1/√(1+4t²)][sin(t)i+cos(t)j+2tk]"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 對 t 微分：x′＝−sin t＋sin t＋t cos t＝t cos t，y′＝cos t−cos t＋t sin t＝t sin t，z′＝2t，故 r′(t)＝t[cos(t)i＋sin(t)j＋2k]。取 t＞0，|r′(t)|＝√(t²cos²t＋t²sin²t＋4t²)＝√5 t，單位切線向量 T＝r′/|r′|＝(1/√5)[cos(t)i＋sin(t)j＋2k]。\n❌ (B) i、j 分量的 sin 與 cos 對調，且 k 分量多留了 t；其長度為 √((1＋4t²)/5)，一般不等於 1，不是單位向量。\n❌ (C) 長度雖為 1，但 x′＝t cos t、y′＝t sin t，i 分量應為 cos t、j 分量應為 sin t，此選項正好對調，方向不對。\n❌ (D) 長度雖為 1，但 r′ 三個分量都含 t，約去後 k 分量應為常數 2 而非 2t，且 i、j 分量也對調，與切線方向不符。\n📚 出處：工程數學向量微分學：空間曲線的切線向量與單位切線向量 T＝r′(t)/|r′(t)|"
   },
   {
    "n": 2,
