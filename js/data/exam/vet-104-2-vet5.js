@@ -68,7 +68,8 @@ window.APP_EXAM_PAPERS['vet-104-2-vet5'] = {
     "毒力株具有凝集血球能力",
     "無法在MacConkey 培養基上生長"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 本菌雖不發酵乳糖，仍可在 MacConkey 培養基上生長，因此「無法生長」是錯誤敘述。\n❌ (A) 本菌是革蘭氏陰性短桿菌，具有周生鞭毛，可藉鞭毛運動。\n❌ (B) 本菌可引起豬鼻甲骨萎縮，與產毒性多殺性巴斯德桿菌混合感染時，病變可更嚴重。\n❌ (C) 毒力株可表現血球凝集素，使紅血球彼此聚集，故此敘述正確。\n📚 出處：[《Veterinary Bacteriology》博德氏桿菌屬](https://funaab.edu.ng/wp-content/uploads/2010/12/486_VPM%20401%20VETERINARY%20BACTERIOLOGY.pdf#page=91)、[VetBact：支氣管敗血性博德氏桿菌與豬萎縮性鼻炎](https://vetbact.slu.se/?artid=53)"
   },
   {
    "n": 5,
