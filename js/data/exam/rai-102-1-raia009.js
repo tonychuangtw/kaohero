@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "ln = ∑1 − z n =0an z n , z < 1 ，則 a1 = ？-1 0 1 23 z11 − 3i",
+   "q": "ln = ∑1 − z n =0an z n , z < 1 ，則 a1 = ？",
    "o": [
     "",
     "",
@@ -78,7 +78,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "設 Γ(t ) = t + it , 0 ≤ t ≤ 1, i = − 1 ，則 z dz 之值為何？Γ1 1 1 2A. B. (1 + i ) C. (1 − i ) D. − (1 − i )3 3 3 3",
+   "q": "設 Γ(t ) = t + it , 0 ≤ t ≤ 1, i = − 1 ，則 z dz 之值為何？",
    "o": [
     "",
     "",

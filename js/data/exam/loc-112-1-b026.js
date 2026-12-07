@@ -34,7 +34,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "完成下列化學合成反應需要什麼試劑？O1) HOO OH2)",
+   "q": "完成下列化學合成反應需要什麼試劑？",
    "o": [
     "1)氫氣/鈀(H₂/Pd), 2)酸 H₃O⁺",
     "1)硼氫化鈉(NaBH₄), 2)酸 H₃O⁺",
@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "具有取代基的芳香環與氯（chlorine）和氯化鋁（aluminum chloride）反應速率的正確順序排列為何？CH3O CH3 N OCH3CH3O1 2 3",
+   "q": "具有取代基的芳香環與氯（chlorine）和氯化鋁（aluminum chloride）反應速率的正確順序排列為何？",
    "o": [
     "1<2<3",
     "1<3<2",
@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種反應不會產生酮（ketone）產物？1. Sia2BH/THFA. B. 1. CH3CH2MgBr2. H2O2/OH- CC N 2. H3O+CHO OAlCl31. 2 CH3CH2LiC. D. +2. H3O+ H3 C ClOH",
+   "q": "下列那一種反應不會產生酮（ketone）產物？",
    "o": [
     "",
     "",
@@ -183,7 +183,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列腺嘌呤（adenine）那一個位置的氮（nitrogen）與核醣（ribose）連接形成核苷（nucleoside）？NH2NNN N3 H 4",
+   "q": "下列腺嘌呤（adenine）那一個位置的氮（nitrogen）與核醣（ribose）連接形成核苷（nucleoside）？",
    "o": [
     "1",
     "2",
@@ -197,7 +197,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？OsO4 NaHSO3?H 2OOCHOA. OHC B.OH OHC. D.OH",
+   "q": "下列反應的主要產物為何？OsO4 NaHSO3?",
    "o": [
     "",
     "",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個化合物的 1H-NMR 光譜只有兩組訊號，且其積分比值為 2:3？CH3 CH2CH3 CH2OCH3 H3CO OCH3",
+   "q": "下列那一個化合物的 1H-NMR 光譜只有兩組訊號，且其積分比值為 2:3？",
    "o": [
     "",
     "",
@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？ONaBH4CO2H ?OHOH OHOHCO 2HA. B. CO2H C. CHO D.",
+   "q": "下列反應的主要產物為何？ONaBH4CO2H ?",
    "o": [
     "",
     "",
@@ -333,7 +333,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？ONaOCH 3?CH3OD (excess)DO OCH3 ＿＿＿ H3CO OCH3 ＿＿＿ O ＿＿＿ OCD3",
+   "q": "下列反應的主要產物為何？ONaOCH 3?",
    "o": [
     "",
     "",

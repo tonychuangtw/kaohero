@@ -1121,7 +1121,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "有一組向量為[ 0 0 0 1 0 0 0 0 ]，若使用一 kernel為[ 1 2 3 2 8 ]進行full correlation之運算，其結果應為下列何者？A.B.C.D.",
+   "q": "有一組向量為[ 0 0 0 1 0 0 0 0 ]，若使用一 kernel為[ 1 2 3 2 8 ]進行full correlation之運算，其結果應為下列何者？",
    "o": [
     "",
     "",

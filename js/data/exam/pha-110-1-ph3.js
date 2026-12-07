@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何者代表pseudoplastic物質的流變性（rheology）？A.B.C.D.",
+   "q": "下列何者代表pseudoplastic物質的流變性（rheology）？",
    "o": [
     "",
     "",

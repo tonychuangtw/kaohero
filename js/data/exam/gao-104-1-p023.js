@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下圖電路的功能以布林函數（Boolean function）的方式描述，何者正確？ABSC（A+B+C） B.S＝A（B+C）A.S＝（A+B） C.S＝AB+ ABC D.S＝A+C",
+   "q": "下圖電路的功能以布林函數（Boolean function）的方式描述，何者正確？",
    "o": [
     "",
     "",

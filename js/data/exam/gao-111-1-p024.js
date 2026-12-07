@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物之 IUPAC 系統命名應為何者？OHCl",
+   "q": "下列化合物之 IUPAC 系統命名應為何者？",
    "o": [
     "(2R,3S)-3-chlorobutan-2-ol",
     "(2R,3R)-3-chlorobutan-2-ol",
@@ -123,7 +123,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列何者反應速率最快？CH3 ＿＿＿ CH3+ HBrA. ＿＿＿ B.H C Br + H2O ＿＿＿ CH ＿＿＿ H ＿＿＿ OHHCH3 ＿＿＿ CH3C. ＿＿＿ D. ＿＿＿ C ＿＿＿ + H2O ＿＿＿ C ＿＿＿ + HBrH3 C ＿＿＿ Br ＿＿＿ H3C ＿＿＿ OHH3C ＿＿＿ H3C",
+   "q": "下列何者反應速率最快？",
    "o": [
     "",
     "",
@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "預測下列化合物那一個氫（Ha, Hb, Hc, Hd）最酸？HcHaHdHb",
+   "q": "預測下列化合物那一個氫（Ha, Hb, Hc, Hd）最酸？",
    "o": [
     "Ha",
     "Hb",
@@ -169,7 +169,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何者？NH2 1. HNO2, H2SO4,0℃?2. C 6H5 OHA. B.NC. N D.HO",
+   "q": "下列反應的主要產物為何者？NH2 1. HNO2, H2SO4,0℃?",
    "o": [
     "",
     "",
@@ -185,7 +185,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何者？A. B.C. D.",
+   "q": "下列反應的主要產物為何者？",
    "o": [
     "",
     "",
@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列那一組試劑（反應條件），可以使下列反應有最高的產率？?OHA. 1. Hg(OCOCH3)2, H2O B. 1. BH32. NaBH4 2. H2O2, NaOHCl OHO N O1. CO3H 1.C. D.2. H2O, NaOH 2. H3O+",
+   "q": "下列那一組試劑（反應條件），可以使下列反應有最高的產率？?",
    "o": [
     "",
     "",
@@ -233,7 +233,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為克來森重排（Claisen rearrangement）反應？A.B.C.OH ＿＿＿ ONaOH ＿＿＿ CH3CH3D. ＿＿＿ OHO",
+   "q": "下列何者為克來森重排（Claisen rearrangement）反應？",
    "o": [
     "",
     "",
@@ -293,7 +293,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "(S)-6-chloro-1-methyl-1-cyclohexene 和酸（H3O+）反應之後，產生下列那一個產物？OHOHOH ＿＿＿ OHCl ＿＿＿ Cl ＿＿＿ Cl ＿＿＿ Cl OH ＿＿＿ ClA ＿＿＿ B ＿＿＿ C ＿＿＿ D ＿＿＿ E",
+   "q": "(S)-6-chloro-1-methyl-1-cyclohexene 和酸（H3O+）反應之後，產生下列那一個產物？",
    "o": [
     "A 和 C",
     "B",
@@ -336,7 +336,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下面描述的反應再加入不同的試劑後，最有可能的產物為何？A. B. C. D.",
+   "q": "下面描述的反應再加入不同的試劑後，最有可能的產物為何？",
    "o": [
     "",
     "",
@@ -352,7 +352,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "預測下列官能基轉換的反應，所需要的有機試劑為何？A. B. C. D. ℃",
+   "q": "預測下列官能基轉換的反應，所需要的有機試劑為何？",
    "o": [
     "",
     "",

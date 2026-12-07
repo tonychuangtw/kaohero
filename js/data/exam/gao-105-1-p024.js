@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列各物中何者具有最大的共振能？A. B. C. D.",
+   "q": "下列各物中何者具有最大的共振能？",
    "o": [
     "",
     "",
@@ -77,7 +77,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？H3CO ＿＿＿ + ＿＿＿ OOCH3A. ＿＿＿ CHO ＿＿＿ B. ＿＿＿ C. ＿＿＿ CHO ＿＿＿ D. ＿＿＿ CHOOCH3 ＿＿＿ CHO ＿＿＿ OCH3 ＿＿＿ OCH3",
+   "q": "下列反應的主要產物為何？",
    "o": [
     "",
     "",
@@ -93,7 +93,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物何者酸度最大？Cl Br NO2 CH3A. B. C. D.OH OH OH OH",
+   "q": "下列化合物何者酸度最大？",
    "o": [
     "",
     "",
@@ -123,7 +123,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "？OH ＿＿＿ CO2HA. ＿＿＿ B. ＿＿＿ C. ＿＿＿ D. ＿＿＿ CO2HOH",
+   "q": "如圖所示的反應，主要產物為何？（題目見圖）",
    "o": [
     "",
     "",
@@ -153,7 +153,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個反應無法如預期得到醇類（alcohols）的產物？O (1) CH3MgBr",
+   "q": "下列那一個反應無法如預期得到醇類（alcohols）的產物？",
    "o": [
     "OH(2) H₃O⁺",
     "O (1) LiAlH4(2) H3O+ OH(1) NaBH4",
@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個化合物與格任亞試劑（Grignard reagent 如 CH3MgBr）的反應性最高？O O OOA. B. C. H D. HNO2",
+   "q": "下列那一個化合物與格任亞試劑（Grignard reagent 如 CH3MgBr）的反應性最高？",
    "o": [
     "",
     "",
@@ -183,7 +183,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物中，何者最易水解？O ＿＿＿ O ＿＿＿ O ＿＿＿ O OA. ＿＿＿ B. ＿＿＿ C. ＿＿＿ D.CH3C Cl ＿＿＿ CH3 C OC2H5 ＿＿＿ CH3 CNH2 ＿＿＿ CH3C O CCH3",
+   "q": "下列化合物中，何者最易水解？",
    "o": [
     "",
     "",
@@ -213,7 +213,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "將羧酸溶於 H₂¹⁸O 中，請問下列平衡式何者為最可能的現象？O ¹⁸O",
+   "q": "將羧酸溶於 H₂¹⁸O 中，請問下列平衡式何者為最可能的現象？",
    "o": [
     "R C OH ＋H₂¹⁸ O R C ¹⁸OH ＋H₂OO ¹⁸O",
     "R C OH ＋H₂¹⁸ O R C OH ＋H₂OO O",
@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為尼古丁（Nicotine）的化學結構式？O S NCH3A. B. C. D.H H H HN N N N",
+   "q": "下列何者為尼古丁（Nicotine）的化學結構式？",
    "o": [
     "",
     "",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列化學反應的主要產物為何？OH+ 150 °CN(CH3)3A. B. C. D.",
+   "q": "下列化學反應的主要產物為何？",
    "o": [
     "",
     "",
@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "苯乙烯聚合時加入那一個化合物可產生交聯？O O OA. H2C CH2 B. C. O O D. O OH",
+   "q": "苯乙烯聚合時加入那一個化合物可產生交聯？",
    "o": [
     "",
     "",
@@ -380,7 +380,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列分子結構中有多少個掌性中心（chiral center）？OH",
+   "q": "下列分子結構中有多少個掌性中心（chiral center）？",
    "o": [
     "1",
     "2",

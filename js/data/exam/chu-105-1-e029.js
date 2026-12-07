@@ -34,7 +34,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e029'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路，一個理想反相運算放大器，若 R₁ = 20 kΩ、R₂ = 100 kΩ，當 Vi = 0.2 V 時，求流經 R₂ 電流為多少？ R2",
+   "q": "如圖所示電路，一個理想反相運算放大器，若 R₁ = 20 kΩ、R₂ = 100 kΩ，當 Vi = 0.2 V 時，求流經 R₂ 電流為多少？",
    "o": [
     "2 μA",
     "10 μA",
@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e029'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示放大器，若電晶體操作於飽和區，電流源為理想，且忽略元件之寄生電容效應，下列敘述何者錯誤？ VDD",
+   "q": "如圖所示放大器，若電晶體操作於飽和區，電流源為理想，且忽略元件之寄生電容效應，下列敘述何者錯誤？",
    "o": [
     "增加 Vbias 將提高放大器之電壓增益",
     "增加 C 值可降低放大器之低頻 3-dB 頻率ωL",
@@ -348,7 +348,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e029'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路，若 MOSFET 操作在飽和區（Saturation Region）且轉導值（gm）為 1 mA/V，輸出阻抗（ro）為 10 kΩ，其增益值 Vo / Vi 為何？ VDD",
+   "q": "如圖所示電路，若 MOSFET 操作在飽和區（Saturation Region）且轉導值（gm）為 1 mA/V，輸出阻抗（ro）為 10 kΩ，其增益值 Vo / Vi 為何？",
    "o": [
     "10 V/V",
     "5 V/V",
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e029'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路，若 MOSFET 操作在飽和區（Saturation Region）且轉導值（gm）為 1 mA/V；BJT 操作在主動區（forward active region）且轉導值（gm）為 10 mA/V，β = 40。若忽略元件之輸出阻抗（ro），試求 Vo / Vi 之值？ VDD",
+   "q": "如圖所示電路，若 MOSFET 操作在飽和區（Saturation Region）且轉導值（gm）為 1 mA/V；BJT 操作在主動區（forward active region）且轉導值（gm）為 10 mA/V，β = 40。若忽略元件之輸出阻抗（ro），試求 Vo / Vi 之值？",
    "o": [
     "-400",
     "-100",
@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e029'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示放大器（其偏壓未示），若電晶體的轉導參數為 gm，輸出電阻為 ro，則此放大器的輸出電阻 RO 約為何？ +VCC",
+   "q": "如圖所示放大器（其偏壓未示），若電晶體的轉導參數為 gm，輸出電阻為 ro，則此放大器的輸出電阻 RO 約為何？",
    "o": [
     "RC",
     "RE",

@@ -825,7 +825,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是tamoxifen經由CYP3A4/5或CYP2D6代謝而得的代謝物？A.B.C.D.",
+   "q": "下列何者不是tamoxifen經由CYP3A4/5或CYP2D6代謝而得的代謝物？",
    "o": [
     "",
     "",
@@ -926,7 +926,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與fentanyl可合併用作麻醉前給藥？A.B.C.D.",
+   "q": "下列何者與fentanyl可合併用作麻醉前給藥？",
    "o": [
     "",
     "",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是DPP-IV抑制劑？A.B.C.D.",
+   "q": "下列何者是DPP-IV抑制劑？",
    "o": [
     "",
     "",

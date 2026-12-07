@@ -922,7 +922,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "黑色箭頭所標示的頰黏膜白線（linea alba），在顯微鏡下最可能為下列何者？A.B.C.D.",
+   "q": "黑色箭頭所標示的頰黏膜白線（linea alba），在顯微鏡下最可能為下列何者？",
    "o": [
     "",
     "",

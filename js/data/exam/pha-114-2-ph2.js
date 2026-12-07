@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列選項所標示的氫核，何者的偶合常數（Ｊ）最大？A.B.C.D.",
+   "q": "下列選項所標示的氫核，何者的偶合常數（Ｊ）最大？",
    "o": [
     "",
     "",
@@ -794,7 +794,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 cinnamon oil 之主要成分？A.B.C.D.",
+   "q": "下列何者為 cinnamon oil 之主要成分？",
    "o": [
     "",
     "",

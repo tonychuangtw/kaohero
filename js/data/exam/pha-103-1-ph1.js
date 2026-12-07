@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是flurazepam的主要代謝產物？A.B.C.D.",
+   "q": "下列何者不是flurazepam的主要代謝產物？",
    "o": [
     "",
     "",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是zaleplon的主要代謝產物？A.B.C.D.",
+   "q": "下列何者是zaleplon的主要代謝產物？",
    "o": [
     "",
     "",
@@ -919,7 +919,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是 H1-抗組織胺（H1-antihistamine）？A.B.C.D.",
+   "q": "下列何者不是 H1-抗組織胺（H1-antihistamine）？",
    "o": [
     "",
     "",
@@ -949,7 +949,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "何者不是flurbiprofen的代謝物（metabolite）？A.B.C.D.",
+   "q": "何者不是flurbiprofen的代謝物（metabolite）？",
    "o": [
     "",
     "",

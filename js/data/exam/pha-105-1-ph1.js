@@ -724,7 +724,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為阿片受體的affinity labeling agent？A.B.C.D.",
+   "q": "下列何者為阿片受體的affinity labeling agent？",
    "o": [
     "",
     "",
@@ -740,7 +740,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Baclofen是GABAB receptors的致效劑（agonist），其結構為：A.B.C.D.",
+   "q": "Baclofen是GABAB receptors的致效劑（agonist），其結構為：",
    "o": [
     "",
     "",
@@ -756,7 +756,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "全身麻醉劑desflurane的結構為何？A.B.C.D.",
+   "q": "全身麻醉劑desflurane的結構為何？",
    "o": [
     "",
     "",
@@ -801,7 +801,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為triflusal的結構？A.B.C.D.",
+   "q": "下列何者為triflusal的結構？",
    "o": [
     "",
     "",
@@ -944,7 +944,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "何者不是aspirin的代謝物（metabolite）？A.B.C.D.",
+   "q": "何者不是aspirin的代謝物（metabolite）？",
    "o": [
     "",
     "",
@@ -960,7 +960,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是loratidine的代謝物（metabolite）？A.B.C.D.",
+   "q": "下列何者是loratidine的代謝物（metabolite）？",
    "o": [
     "",
     "",
@@ -976,7 +976,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可口服？A.B.C.D.",
+   "q": "下列何者可口服？",
    "o": [
     "",
     "",

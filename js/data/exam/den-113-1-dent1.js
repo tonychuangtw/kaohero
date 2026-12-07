@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "關於乳齒列的號碼制度（numbering system），下列何者為帕瑪氏命名法（Palmer notation system）？A.B.C.D.",
+   "q": "關於乳齒列的號碼制度（numbering system），下列何者為帕瑪氏命名法（Palmer notation system）？",
    "o": [
     "",
     "",

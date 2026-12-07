@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e029'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列之放大器若電晶體操作於順向主動區（forward active region），對於小訊號電壓增益Vi ，下列敘述何者錯誤？ VCC",
+   "q": "下列之放大器若電晶體操作於順向主動區（forward active region），對於小訊號電壓增益Vi ，下列敘述何者錯誤？",
    "o": [
     "增加 RE 則增益減低",
     "增加 RC 則增益提高",
@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e029'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路為一主動式高通濾波器，則其輸出入電壓之轉移函數 為：Vi (s)",
+   "q": "如圖所示電路為一主動式高通濾波器，則其輸出入電壓之轉移函數 為：",
    "o": [
     "CRs + 1CRs",
     "CRs + 11 C C Vo",

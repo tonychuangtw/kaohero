@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於cyclin-dependent kinase（CDK）抑制劑，可用於治療HR+/HER2+轉移性乳癌？A.B.C.D.",
+   "q": "下列何者屬於cyclin-dependent kinase（CDK）抑制劑，可用於治療HR+/HER2+轉移性乳癌？",
    "o": [
     "",
     "",
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗精神疾症藥物，應避免使用於高血壓病人？A.B.C.D.",
+   "q": "下列何種抗精神疾症藥物，應避免使用於高血壓病人？",
    "o": [
     "",
     "",
@@ -751,7 +751,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗癲癇藥，可與GABA轉胺酶形成共價鍵結？A.B.C.D.",
+   "q": "下列何種抗癲癇藥，可與GABA轉胺酶形成共價鍵結？",
    "o": [
     "",
     "",
@@ -767,7 +767,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者俗稱天使塵（angel dust）？A.B.C.D.",
+   "q": "下列何者俗稱天使塵（angel dust）？",
    "o": [
     "",
     "",
@@ -797,7 +797,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何者濫用藥物，其主要作用標的與monoamine transporter無關？A.B.C.D.",
+   "q": "下列何者濫用藥物，其主要作用標的與monoamine transporter無關？",
    "o": [
     "",
     "",
@@ -869,7 +869,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為clopidogrel的活性代謝物？A.B.C.D.",
+   "q": "下列何者為clopidogrel的活性代謝物？",
    "o": [
     "",
     "",
@@ -899,7 +899,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為膽酸結合劑？A.B.C.D.",
+   "q": "下列何者為膽酸結合劑？",
    "o": [
     "",
     "",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為lansoprazole（結構如下圖）的最主要代謝物？A.B.C.D.",
+   "q": "下列何者為lansoprazole（結構如下圖）的最主要代謝物？",
    "o": [
     "",
     "",

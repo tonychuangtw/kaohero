@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['loc-107-1-a017'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "令收斂區間為 0 < z < 1 ，試求複變數函數 f ( z ) = 以勞倫茲級數（Laurent series）表示時，z ( z 2 + 1)其留數（residue）應為下列何值？1 1A.0 B. C.1 D.2 6⎡3 0 ⎤",
+   "q": "令收斂區間為 0 < z < 1 ，試求複變數函數 f ( z ) = 以勞倫茲級數（Laurent series）表示時，z ( z 2 + 1)其留數（residue）應為下列何值？",
    "o": [
     "",
     "",
@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['loc-107-1-a017'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "假設 z = 3+2i，求 I m ( ) = ？z12 12 11 12A. B.− C.− D.−13 13 13 15",
+   "q": "假設 z = 3+2i，求 I m ( ) = ？",
    "o": [
     "",
     "",
@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['loc-107-1-a017'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "給定一個連續隨機變數 X，其累積分布函數（cumulative distribution function）⎧⎪ 0 if x < 0⎪⎪ x2if 0 ≤ x < 1⎪ 7⎪ 2x 1F ( x) = ⎨ − if 1 ≤ x < 3 ，則機率 P ( X ≤ 1 | X ≤ 3) 之值為何？⎪ 7 7⎪5x x 11−⎪ 7 14 14− if 3 ≤ x < 5⎪⎪ 1.0 if 5 ≤ x⎩1 1 2 1A. B. C. D.2 5 3 3",
+   "q": "給定一個連續隨機變數 X，其累積分布函數（cumulative distribution function）⎧⎪ 0 if x < 0⎪⎪ x2if 0 ≤ x < 1⎪ 7⎪ 2x 1F ( x) = ⎨ − if 1 ≤ x < 3 ，則機率 P ( X ≤ 1 | X ≤ 3) 之值為何？",
    "o": [
     "",
     "",
@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['loc-107-1-a017'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "投擲一個公正的骰子一次，規定出現點數 1，2，3，4 為成功（X=1），出現其餘點數則為失敗（X=0），求隨機變數 X 之變異數 Var(X)為何？1 2 2 4A. B. C. D.3 3 9 9",
+   "q": "投擲一個公正的骰子一次，規定出現點數 1，2，3，4 為成功（X=1），出現其餘點數則為失敗（X=0），求隨機變數 X 之變異數 Var(X)為何？",
    "o": [
     "",
     "",

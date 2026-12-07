@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個自由基（free radical）的位能最低？A. B.C. D.",
+   "q": "下列那一個自由基（free radical）的位能最低？",
    "o": [
     "",
     "",
@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物在氫核磁共振光譜（¹H-NMR）上會有幾組質子訊號呈現？OH₃ C C CH₃",
+   "q": "下列化合物在氫核磁共振光譜（¹H-NMR）上會有幾組質子訊號呈現？",
    "o": [
     "2",
     "3",
@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？O發煙HNO3（fuming）S Cl ＿＿＿ ？SOOOA. ＿＿＿ B. ＿＿＿ S NO2S OH ＿＿＿ SS ＿＿＿ OONO2 ＿＿＿ O2NO ＿＿＿ OC. ＿＿＿ S Cl ＿＿＿ D. ＿＿＿ S ClS ＿＿＿ SO ＿＿＿ O",
+   "q": "下列反應的主要產物為何？O發煙HNO3（fuming）S Cl ＿＿＿ ？",
    "o": [
     "",
     "",
@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為：1. SOCl22. AlCl3OH 3. Zn(Hg), HCl？OA. B.C. D.O",
+   "q": "下列反應的主要產物為：1. SOCl22. AlCl3OH 3. Zn(Hg), HCl？",
    "o": [
     "",
     "",
@@ -198,7 +198,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是芳香族化合物？SA. B.NHNC. D.O",
+   "q": "下列何者不是芳香族化合物？",
    "o": [
     "",
     "",
@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列反應流程最終產物 B 的結構式為何？ONH3 H3O HgO, H2SO4+ H C C Na A B- 33℃ H2O, CH3OHOH OOH OHA. B.OHCHO CHOC. D.-1",
+   "q": "下列反應流程最終產物 B 的結構式為何？",
    "o": [
     "",
     "",
@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "比較下列兩組化合物鹼性大小：HN N NH NH2(1) (2) CN CHN H2N NH2 H2N NH2A B C D",
+   "q": "比較下列兩組化合物鹼性大小：",
    "o": [
     "化合物 A 的鹼性大於化合物 B；化合物 C 的鹼性大於化合物 D",
     "化合物 A 的鹼性大於化合物 B；化合物 D 的鹼性大於化合物 C",

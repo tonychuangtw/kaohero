@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "NPM1基因的變異常出現在血液腫瘤中，其中最常見的是在第十二外顯子（exon 12）有4 bp的插入（insertion）突變。假設野生型的序列為GCTATTCAAGATCTCTG▼GCAGTGGAGGAAGTCTCTT，▼表示突變插入處。若以傳統的聚合酶連鎖反應配合桑格定序（Sanger sequencing），則最有可能有插入突變的定序圖為何？A.B.C.D.",
+   "q": "NPM1基因的變異常出現在血液腫瘤中，其中最常見的是在第十二外顯子（exon 12）有4 bp的插入（insertion）突變。假設野生型的序列為GCTATTCAAGATCTCTG▼GCAGTGGAGGAAGTCTCTT，▼表示突變插入處。若以傳統的聚合酶連鎖反應配合桑格定序（Sanger sequencing），則最有可能有插入突變的定序圖為何？",
    "o": [
     "",
     "",

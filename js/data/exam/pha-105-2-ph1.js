@@ -625,7 +625,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可增加尿酸的排泄？A.B.C.D.",
+   "q": "下列何者可增加尿酸的排泄？",
    "o": [
     "",
     "",
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "何者不是diclofenac的代謝物？A.B.C.D.",
+   "q": "何者不是diclofenac的代謝物？",
    "o": [
     "",
     "",
@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為mineralocorticoid receptor antagonist，可用於治療Conn syndrome？A.B.C.D.",
+   "q": "下列何者為mineralocorticoid receptor antagonist，可用於治療Conn syndrome？",
    "o": [
     "",
     "",

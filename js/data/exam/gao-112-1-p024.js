@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "此分子的立體結構為何者？H",
+   "q": "此分子的立體結構為何者？",
    "o": [
     "",
     "",
@@ -152,7 +152,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "請排列以下標示出氫的酸性排序：O O O O O ON H OH H H H H(A) (B) (C) (D) (E)B A C D E",
+   "q": "請排列以下標示出氫的酸性排序：",
    "o": [
     "D<B<A<C<E",
     "B<D<A<C<E",
@@ -166,7 +166,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何者？OHmCPBAO O O OH H H H",
+   "q": "下列反應的主要產物為何者？",
    "o": [
     "",
     "",
@@ -242,7 +242,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為此反應的主要產物？N (1) DIBAL-H, toluene, -78oCCN (2)(2)MeOH,MeOH,5%5%H2H2SOSO4(aq)4(aq)N NA. B.O NH2N O NC. D.OH O",
+   "q": "下列何者為此反應的主要產物？",
    "o": [
     "",
     "",
@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何者？CO2EtO ＿＿＿ O2NCHCl 3,-20oC,12hO ＿＿＿ O ＿＿＿ OCO2 Et ＿＿＿ O ＿＿＿ CO2EtA. ＿＿＿ B. ＿＿＿ CO2Et ＿＿＿ C. ＿＿＿ D.NO2 ＿＿＿ CO2 EtNO2 ＿＿＿ NO2 ＿＿＿ NO2",
+   "q": "下列反應的主要產物為何者？",
    "o": [
     "",
     "",
@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不能作為自由基的起始劑？A.PhC(O)O−OC(O)Ph B.Me3CO−OCMe3C. D.Ph−N=N−Ph",
+   "q": "下列何者不能作為自由基的起始劑？",
    "o": [
     "",
     "",
@@ -365,7 +365,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "已知一化合物其分子式為C8H12O，請依據其氫譜推斷出最有可能的結構：O O OOA. B. C. D.",
+   "q": "已知一化合物其分子式為C8H12O，請依據其氫譜推斷出最有可能的結構：",
    "o": [
     "",
     "",

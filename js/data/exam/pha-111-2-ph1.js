@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列抗癲癇藥，何者clogP值最低？A.B.C.D.",
+   "q": "下列抗癲癇藥，何者clogP值最低？",
    "o": [
     "",
     "",
@@ -764,7 +764,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗癲癇藥，主要機制為選擇性鈉離子通道阻斷？A.B.C.D.",
+   "q": "下列何種抗癲癇藥，主要機制為選擇性鈉離子通道阻斷？",
    "o": [
     "",
     "",
@@ -852,7 +852,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Angiotensin II receptor blockers （ARBs）的簡式（如下圖），何者並非ARBs中R的結構？A.B.C.D.",
+   "q": "Angiotensin II receptor blockers （ARBs）的簡式（如下圖），何者並非ARBs中R的結構？",
    "o": [
     "",
     "",
@@ -967,7 +967,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是thiazolidinedione（TZD）類的降血糖藥物？A.B.C.D.",
+   "q": "下列何者是thiazolidinedione（TZD）類的降血糖藥物？",
    "o": [
     "",
     "",
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列ibrutinib結構中箭頭指示位置，何者可與Bruton tyrosine kinase（BTK）催化中心Cys481形成共價鍵結合？A.B.C.D.",
+   "q": "下列ibrutinib結構中箭頭指示位置，何者可與Bruton tyrosine kinase（BTK）催化中心Cys481形成共價鍵結合？",
    "o": [
     "",
     "",
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列反轉錄酶抑制劑中，何者屬核苷類似物？A.B.C.D.",
+   "q": "下列反轉錄酶抑制劑中，何者屬核苷類似物？",
    "o": [
     "",
     "",

@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "在下圖的 graph 中，那些節點的集合形成一個 strong component？d",
+   "q": "在下圖的 graph 中，那些節點的集合形成一個 strong component？",
    "o": [
     "a, b, i, j, k",
     "c, d, e, f, g, h",

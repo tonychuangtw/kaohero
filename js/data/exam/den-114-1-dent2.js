@@ -90,7 +90,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列黏膜下出血的圖中，何者是瘀斑（petechiae）？A.B.C.D.",
+   "q": "下列黏膜下出血的圖中，何者是瘀斑（petechiae）？",
    "o": [
     "",
     "",

@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路為何種濾波器？CVin VoutR L",
+   "q": "如圖所示之電路為何種濾波器？",
    "o": [
     "低通",
     "帶通",
@@ -151,7 +151,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示，跨於二極體的電壓 VD 應為：10 kΩ+12 V－ +40 kΩ VD 2 kΩ",
+   "q": "如圖所示，跨於二極體的電壓 VD 應為：",
    "o": [
     "0.7 V",
     "-5 V",
@@ -166,7 +166,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，二極體為理想。其電源電壓 vs 為一交流弦波，大小為 110 Vrms，頻率為 60 Hz，R=25 Ω，則 io 之均方根值（rms）為何？io+Vs R Vo－",
+   "q": "如圖所示之電路，二極體為理想。其電源電壓 vs 為一交流弦波，大小為 110 Vrms，頻率為 60 Hz，R=25 Ω，則 io 之均方根值（rms）為何？",
    "o": [
     "2.11 A",
     "3.11 A",
@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "圖中為一由兩個 5.7 V 稽納（Zener）二極體所構成的截波電路，其順偏時的電壓為 0.7 V，請問輸入波形被截波的電壓為何？RVi Vo",
+   "q": "圖中為一由兩個 5.7 V 稽納（Zener）二極體所構成的截波電路，其順偏時的電壓為 0.7 V，請問輸入波形被截波的電壓為何？",
    "o": [
     "±1.4 V",
     "±5 V",
@@ -196,7 +196,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "圖示整流電路，輸入 vI 為弦波，若二極體 D 的導通角度變大，下列敘述何者為其可能原因？D +vI C R vO－",
+   "q": "圖示整流電路，輸入 vI 為弦波，若二極體 D 的導通角度變大，下列敘述何者為其可能原因？",
    "o": [
     "vI 的週期變大",
     "vI 的峰值電壓變大",
@@ -211,7 +211,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "如圖電路，稽納二極體的 Vz =5 V，電源 V=10 V，R=2 kΩ，則 RL 的最小值 RLmin 約為多大？VR+ IZRLVZ－",
+   "q": "如圖電路，稽納二極體的 Vz =5 V，電源 V=10 V，R=2 kΩ，則 RL 的最小值 RLmin 約為多大？",
    "o": [
     "1 kΩ",
     "2 kΩ",
@@ -226,7 +226,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "如圖電路，設二極體為理想二極體。I=1 mA，E=10 V，R=10 kΩ，則流經二極體之電流 ID 為多大？IDR+IR R E－",
+   "q": "如圖電路，設二極體為理想二極體。I=1 mA，E=10 V，R=10 kΩ，則流經二極體之電流 ID 為多大？",
    "o": [
     "0 mA",
     "0.5 mA",
@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "如圖電路為一共源放大器的簡圖，若電晶體之 gm =0.5 mA/V，VA =∞，RD =5 kΩ，則此放大器的電壓增益 |Av|為： +V DDRDvO+－ vI Ri CSI-VSS",
+   "q": "如圖電路為一共源放大器的簡圖，若電晶體之 gm =0.5 mA/V，VA =∞，RD =5 kΩ，則此放大器的電壓增益 |Av|為：",
    "o": [
     "0",
     "2 V/V",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "如圖的放大器（其偏壓電路未示），若電晶體的轉導參數為 gm，輸出電阻為 ro，則此放大器的電壓增益約為何？+VCCRCvOvIRE",
+   "q": "如圖的放大器（其偏壓電路未示），若電晶體的轉導參數為 gm，輸出電阻為 ro，則此放大器的電壓增益約為何？",
    "o": [
     "-gmRC",
     "-gm(RC//ro)",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，若 MOSFET 操作在飽和區（Saturation Region）且轉導值（gm）為 1 mA/V，輸出阻抗（ro）為 10 kΩ，試求 Vo/Vi =？VDD10 kΩVo1 kΩM1Vi+Vb －",
+   "q": "如圖所示之電路，若 MOSFET 操作在飽和區（Saturation Region）且轉導值（gm）為 1 mA/V，輸出阻抗（ro）為 10 kΩ，試求 Vo/Vi =？",
    "o": [
     "-2.5",
     "-5",
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "圖示電路，若電晶體 β=100，VBE(on) =0.7 V，電流 IC 約為若干 mA？10 V2 kΩ400 kΩIC100 kΩ1 kΩ",
+   "q": "圖示電路，若電晶體 β=100，VBE(on) =0.7 V，電流 IC 約為若干 mA？",
    "o": [
     "0.2",
     "0.4",
@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "如圖電路，設電晶體的 β=100，VBE =0.7 V，則 IC 電流約為：+10 V100 kΩ 0.5 kΩIC",
+   "q": "如圖電路，設電晶體的 β=100，VBE =0.7 V，則 IC 電流約為：",
    "o": [
     "19.6 mA",
     "9.3 mA",
@@ -389,7 +389,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "圖示放大器電路中的電阻 Re 主要功用為何？+VCCRCvoRsigRL+ vsig－ RB Re-VEE",
+   "q": "圖示放大器電路中的電阻 Re 主要功用為何？",
    "o": [
     "降低輸出阻抗",
     "提升電壓增益",
@@ -418,7 +418,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，假設 BJT 電晶體操作在順向主動區，忽略爾利（Early）效應，IC =1 mA，VT =26 mV，β=100，Cπ =100 fF，Cμ =20 fF，且 CCS =30 fF，採用米勒（Miller）趨近法，求於 BJT 輸入端之極點頻率為何？ VCC2 kΩVo200 ΩVin",
+   "q": "如圖所示之電路，假設 BJT 電晶體操作在順向主動區，忽略爾利（Early）效應，IC =1 mA，VT =26 mV，β=100，Cπ =100 fF，Cμ =20 fF，且 CCS =30 fF，採用米勒（Miller）趨近法，求於 BJT 輸入端之極點頻率為何？",
    "o": [
     "516 MHz",
     "616 MHz",
@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，若忽略元件本身之寄生電容，下列敘述何者錯誤？VCCRVo+ CcVb －Ib Vi",
+   "q": "如圖所示之電路，若忽略元件本身之寄生電容，下列敘述何者錯誤？",
    "o": [
     "該電路為高通放大器",
     "增加 Ib 有助於降低低頻-3 dB 頻率（ ωL ）",
@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "圖示差動放大器，若電晶體 Q1 與 Q2 的特性相同，Q3 與 Q4 的特性相同，且其轉導（Transconductance）gm 皆為 2 mA/V、輸出電阻 ro 皆為 20 kΩ，則差模電壓增益 Ad =vo/vid =？VDDQ3 Q4vo+ Q1 Q2vid－I-VSS",
+   "q": "圖示差動放大器，若電晶體 Q1 與 Q2 的特性相同，Q3 與 Q4 的特性相同，且其轉導（Transconductance）gm 皆為 2 mA/V、輸出電阻 ro 皆為 20 kΩ，則差模電壓增益 Ad =vo/vid =？",
    "o": [
     "-20",
     "-10",
@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "圖示放大器中所有電晶體特性完全相同且匹配，所有電晶體的|VA |=2 V，過驅電壓（Overdrive voltage）|VOV |=|VGS－Vt |=0.2 V，工作電流 ID 皆為 0.2 mA，則輸出阻抗 Ro 約為若干 kΩ？VDD VG4 Q₄ VG3 Q₃ vo VG2 Q₂ Ro vi Q₁",
+   "q": "圖示放大器中所有電晶體特性完全相同且匹配，所有電晶體的|VA |=2 V，過驅電壓（Overdrive voltage）|VOV |=|VGS－Vt |=0.2 V，工作電流 ID 皆為 0.2 mA，則輸出阻抗 Ro 約為若干 kΩ？",
    "o": [
     "50",
     "100",

@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['aud-105-2-aud3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示，ABR 的 IV 波神經起源（generator）為下列何者？74 63251",
+   "q": "如圖所示，ABR 的 IV 波神經起源（generator）為下列何者？",
    "o": [
     "3、4",
     "5",

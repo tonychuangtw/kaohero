@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['dtt-112-2-dtt4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "圖示牙鈎的名稱，下列何者正確？(bridge)(Arrow head)",
+   "q": "圖示牙鈎的名稱，下列何者正確？",
    "o": [
     "T 型牙鈎",
     "C 型牙鈎",

@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Black mustard 主要成分 sinigrin 的化學結構為：A.B.C.D.",
+   "q": "Black mustard 主要成分 sinigrin 的化學結構為：",
    "o": [
     "",
     "",

@@ -104,7 +104,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud3'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下圖為 4 組 ABR 之紀錄波，最上方為正常者之 ABR，傳導性聽損應該是下列何者？①②③",
+   "q": "下圖為 4 組 ABR 之紀錄波，最上方為正常者之 ABR，傳導性聽損應該是下列何者？",
    "o": [
     "①",
     "②",
@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下圖為耳蝸電位圖量測資料四組 SP/AP ratio，左上格①為正常組個案，Meniere disease 應該是下列那一組？① ②③ ④",
+   "q": "下圖為耳蝸電位圖量測資料四組 SP/AP ratio，左上格①為正常組個案，Meniere disease 應該是下列那一組？",
    "o": [
     "②",
     "③",
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下圖為一鼓室圖（tympanogram），縱軸為聲暢（admittance，單位 mmhos），橫軸為壓力（pressure，單位 daPa），請問圖中②所代表的是什麼？③①②",
+   "q": "下圖為一鼓室圖（tympanogram），縱軸為聲暢（admittance，單位 mmhos），橫軸為壓力（pressure，單位 daPa），請問圖中②所代表的是什麼？",
    "o": [
     "Ytm：acoustic admittance magnitude",
     "Vea：acoustic equivalent volume",

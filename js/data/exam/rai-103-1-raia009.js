@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raia009'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "若 z1 = 1 − i, z2 = −2 + 4i, z3 = 3 − 2i ，求 之虛部值為？z3(6 3 + 4) / 7 6 3/7 4/7 6 3+4",
+   "q": "若 z1 = 1 − i, z2 = −2 + 4i, z3 = 3 − 2i ，求 之虛部值為？",
    "o": [
     "",
     "",
@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raia009'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "設 a(t ) 為 y′(t ) + 2 y(t ) = 1 之解，則 tlim→∞a(t ) 等於何值？0 0.5 1",
+   "q": "設 a(t ) 為 y′(t ) + 2 y(t ) = 1 之解，則 tlim→∞a(t ) 等於何值？",
    "o": [
     "",
     "",
@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raia009'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "f ( x) = x + π∞= a0 + ∑ (an cos nx + bn sin nx)n =1− π < x < π ，則 a1 + b1 = ？0 1 2 π",
+   "q": "f ( x) = x + π∞= a0 + ∑ (an cos nx + bn sin nx)n =1− π < x < π ，則 a1 + b1 = ？",
    "o": [
     "",
     "",

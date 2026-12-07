@@ -967,7 +967,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可診斷為牙本質形成不良（dentinogenesis imperfecta）？A.B.C.D.",
+   "q": "下列何者可診斷為牙本質形成不良（dentinogenesis imperfecta）？",
    "o": [
     "",
     "",

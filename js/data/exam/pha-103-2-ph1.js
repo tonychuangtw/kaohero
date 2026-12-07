@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是flurazepam的主要代謝產物？A.B.C.D.",
+   "q": "下列何者是flurazepam的主要代謝產物？",
    "o": [
     "",
     "",
@@ -722,7 +722,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為兩性化合物？A.B.C.D.",
+   "q": "下列何者為兩性化合物？",
    "o": [
     "",
     "",
@@ -738,7 +738,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何者俗稱〝crystal〞或〝ice〞？A.B.C.D.",
+   "q": "下列何者俗稱〝crystal〞或〝ice〞？",
    "o": [
     "",
     "",
@@ -881,7 +881,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "何者是lumiracoxib的代謝物（metabolite）？A.B.C.D.",
+   "q": "何者是lumiracoxib的代謝物（metabolite）？",
    "o": [
     "",
     "",
@@ -1124,7 +1124,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Apomorphine可用來治療後期的帕金森氏症（late-stage Parkinson’s disease），其結構為何？A.B.C.D.",
+   "q": "Apomorphine可用來治療後期的帕金森氏症（late-stage Parkinson’s disease），其結構為何？",
    "o": [
     "",
     "",

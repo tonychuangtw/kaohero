@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為紫蘇葉揮發油主要成分perillaldehyde之化學結構？A.B.C.D.",
+   "q": "下列何者為紫蘇葉揮發油主要成分perillaldehyde之化學結構？",
    "o": [
     "",
     "",
@@ -753,7 +753,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為紫草主成分shikonin之化學構造？A.B.C.D.",
+   "q": "下列何者為紫草主成分shikonin之化學構造？",
    "o": [
     "",
     "",

@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "考慮下列分子中畫有底線的氫是每個分子中酸性最強的氫原子；請依弱酸至強酸順序排列下列分子中氫原子的強度：O OO OCH₂C HOH C CH₃C CH₂ CH₃ I II III",
+   "q": "考慮下列分子中畫有底線的氫是每個分子中酸性最強的氫原子；請依弱酸至強酸順序排列下列分子中氫原子的強度：",
    "o": [
     "III, II, I",
     "II, III, I",
@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "參考下列分子的模型示意圖；除了碳和氫以外的原子都已經標記。如果這個分子和碘（I2）作用後會產生下列那一種新的分子？A. B.C. D.",
+   "q": "參考下列分子的模型示意圖；除了碳和氫以外的原子都已經標記。如果這個分子和碘（I2）作用後會產生下列那一種新的分子？",
    "o": [
     "",
     "",
@@ -235,7 +235,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列五個化合物當中，總共有幾個化合物是具有光學活性（optical activity）？Cl Cl CO2HH OHHO HCl ClCO2H",
+   "q": "下列五個化合物當中，總共有幾個化合物是具有光學活性（optical activity）？",
    "o": [
     "1個",
     "2個",
@@ -249,7 +249,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的例子當中，最終產物Y的結構？Br2 NaOHX H2O YH2OOH Br OHOH",
+   "q": "下列反應的例子當中，最終產物Y的結構？",
    "o": [
     "",
     "",
@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的例子當中，主要產物X的結構？NaCH3CH2CH2C CCH3 XNH3CH3CH2CH2 CH3 CH3CH2CH2 H",
+   "q": "下列反應的例子當中，主要產物X的結構？",
    "o": [
     "",
     "",
@@ -295,7 +295,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "當下列化合物進行E2反應時，主要產物X的結構？EtONaEtOHXCl 50℃H H",
+   "q": "當下列化合物進行E2反應時，主要產物X的結構？",
    "o": [
     "",
     "",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的例子當中，主要產物X的結構？O ＿＿＿ H2SO4Et ＿＿＿ EtXMe ＿＿＿ H ＿＿＿ EtOHOH ＿＿＿ OH ＿＿＿ EtO ＿＿＿ OH ＿＿＿ HO OEtEt ＿＿＿ Et ＿＿＿ Et ＿＿＿ Et",
+   "q": "下列反應的例子當中，主要產物X的結構？",
    "o": [
     "",
     "",
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列反應在低溫（0 ℃）的條件下，主要產物X的結構？HBrX0 oCBrBr Br",
+   "q": "下列反應在低溫（0 ℃）的條件下，主要產物X的結構？",
    "o": [
     "",
     "",

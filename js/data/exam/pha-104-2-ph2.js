@@ -794,7 +794,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Terpenoids之單元體isoprene之結構為：A.B.C.D.",
+   "q": "Terpenoids之單元體isoprene之結構為：",
    "o": [
     "",
     "",

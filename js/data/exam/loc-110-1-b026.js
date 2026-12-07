@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個結構的酸性最強？O OO O",
+   "q": "下列那一個結構的酸性最強？",
    "o": [
     "",
     "",
@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的最終主要產物為何者？H3C CO2CH3 H3C CO2CH3A. B.CO2CH3 CO2CH3CH3H3C CO2CH3 CO2CH3C. D.CO2CH3 CO2CH3",
+   "q": "下列反應的最終主要產物為何者？",
    "o": [
     "",
     "",
@@ -165,7 +165,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的最終主要產物為何者？CH3 CH3 CH3 CH2A. B. C. D.OC(CH3)3",
+   "q": "下列反應的最終主要產物為何者？",
    "o": [
     "",
     "",
@@ -253,7 +253,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物何者具有芳香族特性（aromaticity）？+‧-‧A. B. C. D.",
+   "q": "下列化合物何者具有芳香族特性（aromaticity）？",
    "o": [
     "",
     "",
@@ -269,7 +269,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列反應式中最終主要產物的結構為何者？OO 11.. excess CH3MgBr?2. H3O+O OHOOHA. B.HO OC. D.HOH OH",
+   "q": "下列反應式中最終主要產物的結構為何者？OO 11.. excess CH3MgBr?",
    "o": [
     "",
     "",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "所有脂肪酸中 Ω- 6 及 Ω- 3 類脂肪酸最為常見，請問下列結構中何者屬於 Ω- 3 類脂肪酸？A.B.C.D.",
+   "q": "所有脂肪酸中 Ω- 6 及 Ω- 3 類脂肪酸最為常見，請問下列結構中何者屬於 Ω- 3 類脂肪酸？",
    "o": [
     "",
     "",
@@ -347,7 +347,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列反應式中最終主要產物的結構為何者？OOH SOCl2 Mg, Et2O H3O+AheatOOH O",
+   "q": "下列反應式中最終主要產物的結構為何者？",
    "o": [
     "",
     "",
@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列反應式中主要產物的結構為何者？OBr2, FeBr3O?OO",
+   "q": "下列反應式中主要產物的結構為何者？OBr2, FeBr3O?",
    "o": [
     "",
     "",
@@ -379,7 +379,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列反應式中主要產物的結構為何者？O ＿＿＿ O ＿＿＿ O i. NH3, H2O?ii. dilute HCl, coldO ＿＿＿ OOHOH ＿＿＿ NH2 ＿＿＿ NH2NH ＿＿＿ N",
+   "q": "下列反應式中主要產物的結構為何者？O ＿＿＿ O ＿＿＿ O i. NH3, H2O?",
    "o": [
     "",
     "",

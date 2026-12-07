@@ -963,7 +963,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "在切開及剝離牙齦時，欲保留齒間乳頭（interdental papilla）的完整，下列何種器械最不適合用於齒間的區域？A.B.C.D.",
+   "q": "在切開及剝離牙齦時，欲保留齒間乳頭（interdental papilla）的完整，下列何種器械最不適合用於齒間的區域？",
    "o": [
     "",
     "",

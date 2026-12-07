@@ -835,7 +835,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Lobeline為北美山梗菜（lobelia）之最主要生物鹼，其化學結構為何？A.B.C.D.",
+   "q": "Lobeline為北美山梗菜（lobelia）之最主要生物鹼，其化學結構為何？",
    "o": [
     "",
     "",

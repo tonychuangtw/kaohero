@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "圖示的有核細胞各為何？① ②",
+   "q": "圖示的有核細胞各為何？",
    "o": [
     "①Neutrophil，②Eosinophil",
     "①Eosinophil，②Monocyte",

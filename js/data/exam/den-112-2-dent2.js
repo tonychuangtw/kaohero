@@ -218,7 +218,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列臨床圖片中，何者不是白血病（leukemia）的口腔表徵？A.B.C.D.",
+   "q": "下列臨床圖片中，何者不是白血病（leukemia）的口腔表徵？",
    "o": [
     "",
     "",

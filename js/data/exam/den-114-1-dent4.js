@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列涎管放射攝影檢查（sialogram）影像，何者較可能是謝格連氏症候群（Sjögren's syndrome）所致？A.B.C.D.",
+   "q": "下列涎管放射攝影檢查（sialogram）影像，何者較可能是謝格連氏症候群（Sjögren's syndrome）所致？",
    "o": [
     "",
     "",

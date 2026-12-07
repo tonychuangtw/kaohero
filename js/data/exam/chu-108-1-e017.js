@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e017'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "令 X1, X2,…, Xn 為一組隨機樣本取自具有機率質量函數（probability mass function）f(x; p) = (1-p)x-1p,x = 1,2,3,…，之幾何分配。下列何者為 p 的最大概似估計量？1 1 n nA. B.1 − n C. n D.∑ ∑ ∑ ∑ (X − X )n n 2n i =1 X i Xi =1 iXi ii =1 i =1",
+   "q": "令 X1, X2,…, Xn 為一組隨機樣本取自具有機率質量函數（probability mass function）f(x; p) = (1-p)x-1p,x = 1,2,3,…，之幾何分配。下列何者為 p 的最大概似估計量？",
    "o": [
     "",
     "",

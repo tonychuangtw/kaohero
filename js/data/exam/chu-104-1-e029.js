@@ -34,7 +34,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e029'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為何種電路？VDDVoVi",
+   "q": "如圖所示為何種電路？",
    "o": [
     "CMOS 反相器",
     "NMOS 反相器",
@@ -135,7 +135,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e029'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "有一小訊號等效電路如下圖所示，已知 R1 = 100 kΩ、C2 = 30 nF、R3 = 420 kΩ。試求 Vg (s) / Vi (s) 在 f = 10 Hz的值，其中 s = jω = j2πf ：R1 C2 VgVi+ R3-",
+   "q": "有一小訊號等效電路如下圖所示，已知 R1 = 100 kΩ、C2 = 30 nF、R3 = 420 kΩ。試求 Vg (s) / Vi (s) 在 f = 10 Hz的值，其中 s = jω = j2πf ：",
    "o": [
     "接近-3 dB",
     "接近-5 dB",
@@ -222,7 +222,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e029'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，假設每個二極體的順向壓降為 0.7 V，且順向電阻為 0，則 Io 約為：1 kΩIo2.4 V 1 kΩ",
+   "q": "如圖所示之電路，假設每個二極體的順向壓降為 0.7 V，且順向電阻為 0，則 Io 約為：",
    "o": [
     "0.3 mA",
     "1.2 mA",
@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e029'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，若 BJT 電晶體操作在順向主動區，忽略爾利效應（Early Effect）與所有其他電容，假使此電路之功率消耗為 2 mW 且-3 dB 頻寬為 1 GHz，熱電壓（Thermal Voltage）Vt = 26 mV，求其最大電壓增益約為何？2.5 VR₁ Vo Vin 2 pF",
+   "q": "如圖所示之電路，若 BJT 電晶體操作在順向主動區，忽略爾利效應（Early Effect）與所有其他電容，假使此電路之功率消耗為 2 mW 且-3 dB 頻寬為 1 GHz，熱電壓（Thermal Voltage）Vt = 26 mV，求其最大電壓增益約為何？",
    "o": [
     "2.45",
     "3.45",
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e029'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之理想運算放大器電路，其 -3 dB 頻率為何？2 nF 1 kΩ- Vo5 kΩVi +",
+   "q": "如圖所示之理想運算放大器電路，其 -3 dB 頻率為何？",
    "o": [
     "65.5 kHz",
     "75.5 kHz",

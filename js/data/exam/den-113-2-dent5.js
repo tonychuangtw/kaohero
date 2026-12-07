@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列那些臨床狀況一定需要間接固位體（indirect retainer）？①②③④⑤",
+   "q": "下列那些臨床狀況一定需要間接固位體（indirect retainer）？",
    "o": [
     "①②③④⑤",
     "僅①③④",

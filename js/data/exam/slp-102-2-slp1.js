@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下圖中，標的 A 與 D 分別為何肌肉？A D",
+   "q": "下圖中，標的 A 與 D 分別為何肌肉？",
    "o": [
     "頦舌骨肌（geniohyoid muscle）與下顎舌骨肌（mylohyoid muscle）",
     "二腹肌（digastric muscle）與下顎舌骨肌（mylohyoid muscle）",

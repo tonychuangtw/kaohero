@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "乳牙右上第二大臼齒在FDI命名系統應記為下列何者？A.55B.C.AD.J",
+   "q": "乳牙右上第二大臼齒在FDI命名系統應記為下列何者？",
    "o": [
     "",
     "",

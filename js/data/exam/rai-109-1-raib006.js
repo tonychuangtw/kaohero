@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "使用 2 個 SR 正反器（flip-flop）與 3 個邏輯閘組成一時序電路（sequential circuit）如下圖所示，其中 SR正反器由 NAND 閘所組成，A、B 表示狀態位元，X 表示外部輸入位元，Y 表示輸出位元，SA 與 RA 表示第一個 SR 正反器之輸入位元，SB 與 RB 代表第二個 SR 正反器之輸入位元，CLK 表示時脈。關於各個邏輯閘與正反器之時間參數（tpd 表示傳遞延遲時間，ts 表示就緒時間（setup time），th 表示保持時間（holdtime））如下：反向器（inverter）：tpd = 0.5 ns,互斥或閘（XOR）：tpd = 2.0 ns或閘（OR）：tpd = 1.0 ns正反器：tpd = 2.0 ns, ts = 1.0 ns, th = 0.25 ns試問此時序電路之最高操作頻率為何？SA SBRA RB",
+   "q": "使用 2 個 SR 正反器（flip-flop）與 3 個邏輯閘組成一時序電路（sequential circuit）如下圖所示，其中 SR正反器由 NAND 閘所組成，A、B 表示狀態位元，X 表示外部輸入位元，Y 表示輸出位元，SA 與 RA 表示第一個 SR 正反器之輸入位元，SB 與 RB 代表第二個 SR 正反器之輸入位元，CLK 表示時脈。關於各個邏輯閘與正反器之時間參數（tpd 表示傳遞延遲時間，ts 表示就緒時間（setup time），th 表示保持時間（holdtime））如下：反向器（inverter）：tpd = 0.5 ns,互斥或閘（XOR）：tpd = 2.0 ns或閘（OR）：tpd = 1.0 ns正反器：tpd = 2.0 ns, ts = 1.0 ns, th = 0.25 ns試問此時序電路之最高操作頻率為何？",
    "o": [
     "250 MHz",
     "200 MHz",

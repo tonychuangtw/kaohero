@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p023'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下圖為一組合邏輯電路，其對應之布林函數為何？Ao YoB",
+   "q": "下圖為一組合邏輯電路，其對應之布林函數為何？",
    "o": [
     "Y = A + B'",
     "Y = A' + B",
@@ -291,7 +291,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p023'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "已知下圖（graph），並由節點 a 出發進行深度優先走訪（depth-first traversal），則下列何者是可能的節點走訪順序？ad ＿＿＿ b ＿＿＿ ec ＿＿＿ f",
+   "q": "已知下圖（graph），並由節點 a 出發進行深度優先走訪（depth-first traversal），則下列何者是可能的節點走訪順序？",
    "o": [
     "aebdcf",
     "adbcfe",

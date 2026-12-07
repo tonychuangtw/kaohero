@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列那一藥物作用時限（duration of action）最長？A.B.C.D.",
+   "q": "下列那一藥物作用時限（duration of action）最長？",
    "o": [
     "",
     "",
@@ -737,7 +737,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列阿片類藥物結構中，何者鎮痛活性最強？A.B.C.D.",
+   "q": "下列阿片類藥物結構中，何者鎮痛活性最強？",
    "o": [
     "",
     "",
@@ -768,7 +768,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是兩性化合物？A.B.C.D.",
+   "q": "下列何者不是兩性化合物？",
    "o": [
     "",
     "",
@@ -798,7 +798,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為risperidone之活性代謝物？A.B.C.D.",
+   "q": "下列何者為risperidone之活性代謝物？",
    "o": [
     "",
     "",
@@ -857,7 +857,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列ACE抑制劑中，何者最易進行glucuronidation代謝？A.B.C.D.",
+   "q": "下列ACE抑制劑中，何者最易進行glucuronidation代謝？",
    "o": [
     "",
     "",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為omeprazole（結構如下圖）的最主要代謝物？A.B.C.D.",
+   "q": "下列何者為omeprazole（結構如下圖）的最主要代謝物？",
    "o": [
     "",
     "",
@@ -1071,7 +1071,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥因不安定，須於15-25°阻光儲存？A.B.C.D.",
+   "q": "下列何種藥因不安定，須於15-25°阻光儲存？",
    "o": [
     "",
     "",
@@ -1087,7 +1087,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是經由鼻腔噴霧給藥的neuraminidase抑制劑？A.B.C.D.",
+   "q": "下列何者是經由鼻腔噴霧給藥的neuraminidase抑制劑？",
    "o": [
     "",
     "",

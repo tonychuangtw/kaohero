@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raib006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是下圖的展開樹（Spanning Tree）？A. B. C. D.",
+   "q": "下列何者是下圖的展開樹（Spanning Tree）？",
    "o": [
     "",
     "",

@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a017'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下表所示為 x 及 y 機率質量函數（probability mass function, PMF），則 X 與 Y 之共變異數COV(X,Y )=？x1=1 x1=0 x1=−1y1=1 0 1/4 1/4y2=−1 1/4 1/4 01 1A. B.− C.−1 D.14 2",
+   "q": "下表所示為 x 及 y 機率質量函數（probability mass function, PMF），則 X 與 Y 之共變異數COV(X,Y )=？",
    "o": [
     "",
     "",

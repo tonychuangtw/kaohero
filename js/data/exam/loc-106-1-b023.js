@@ -302,7 +302,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b023'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "針對下圖的 graph 以 depth-first traversal 進行探索。下列各節點（vertex）訪問順序中，何者不可能是其訪問順序？g fc a d ebh i kj",
+   "q": "針對下圖的 graph 以 depth-first traversal 進行探索。下列各節點（vertex）訪問順序中，何者不可能是其訪問順序？",
    "o": [
     "a, g, c, b, h, j, i, k, d, e, f",
     "a, g, f, e, d, b, c, h, i, j, k",

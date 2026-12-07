@@ -51,7 +51,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p027'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "以下那一種存取裝置速度最快？（Solid State Disk）（Hard Disk Drive）",
+   "q": "以下那一種存取裝置速度最快？",
    "o": [
     "",
     "",
@@ -81,7 +81,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p027'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Mac OS 作業系統使用那種內碼？-5",
+   "q": "Mac OS 作業系統使用那種內碼？",
    "o": [
     "",
     "",
@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p027'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "某乙太網路（Ethernet）卡的地址為 010001110010000000011011001011100000100011101111，試問該地址的十六進制值為何？EF",
+   "q": "某乙太網路（Ethernet）卡的地址為 010001110010000000011011001011100000100011101111，試問該地址的十六進制值為何？",
    "o": [
     "",
     "",
@@ -185,7 +185,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p027'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於嵌入式系統（Embedded System）？Windows Phone",
+   "q": "下列何者不屬於嵌入式系統（Embedded System）？",
    "o": [
     "",
     "",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p027'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列影像格式，何者為破壞性壓縮？EG",
+   "q": "下列影像格式，何者為破壞性壓縮？",
    "o": [
     "",
     "",

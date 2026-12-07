@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "癌症患者的腫瘤組織可以藉由 PCR 放大一段 microsatellite repeat locus 的DNA片段，並由 capillaryelectrophoresis 分析檢測是否具有 loss of heterozygosity（LOH）。正常組織的分析圖型如圖示：下列何種分析圖形出現時可以判斷為該腫瘤具LOH的現象？A.B.C.D.",
+   "q": "癌症患者的腫瘤組織可以藉由 PCR 放大一段 microsatellite repeat locus 的DNA片段，並由 capillaryelectrophoresis 分析檢測是否具有 loss of heterozygosity（LOH）。正常組織的分析圖型如圖示：下列何種分析圖形出現時可以判斷為該腫瘤具LOH的現象？",
    "o": [
     "",
     "",
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "DNA桑格定序法（Sanger sequencing）結果分別呈現如下列四選項，何者最可能是核苷酸插入（insertion）或刪去（deletion）突變所造成？A.B.C.D.",
+   "q": "DNA桑格定序法（Sanger sequencing）結果分別呈現如下列四選項，何者最可能是核苷酸插入（insertion）或刪去（deletion）突變所造成？",
    "o": [
     "",
     "",

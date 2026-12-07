@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad2'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "已知鉛的L與M層之電子束縛能分別為15 keV與3 keV，特性輻射K 的能量為73 keV，則K 的能量為多少α βkeV？A.B.82C.79D.76",
+   "q": "已知鉛的L與M層之電子束縛能分別為15 keV與3 keV，特性輻射K 的能量為73 keV，則K 的能量為多少α βkeV？",
    "o": [
     "",
     "",

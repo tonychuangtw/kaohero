@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "一位聽力師分別使用三種不同的連續調幅音（amplitude-modulated tone）來誘發聽性穩定狀態反應（auditory steady-state response, ASSR），這三種調幅音的波形圖如下。下列敘述何者錯誤？(a) (b) (c)AmplitudeTime",
+   "q": "一位聽力師分別使用三種不同的連續調幅音（amplitude-modulated tone）來誘發聽性穩定狀態反應（auditory steady-state response, ASSR），這三種調幅音的波形圖如下。下列敘述何者錯誤？",
    "o": [
     "(a)和(b)所誘發的 ASSR 主要頻率組成一樣",
     "(a)和(b)所測試的聽覺敏感度主要頻率一樣",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下圖為聽覺中樞系統的示意圖，聽性腦幹反應第 III 波的神經起源主要是那裡？Trapezoidbody",
+   "q": "下圖為聽覺中樞系統的示意圖，聽性腦幹反應第 III 波的神經起源主要是那裡？",
    "o": [
     "3",
     "5",

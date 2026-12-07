@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph3'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "氣化噴霧劑使用 propellant 114 作為推進劑，其化學結構式為：A.B.C.D.",
+   "q": "氣化噴霧劑使用 propellant 114 作為推進劑，其化學結構式為：",
    "o": [
     "",
     "",

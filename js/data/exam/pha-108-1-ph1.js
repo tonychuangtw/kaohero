@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是estradiol之氧化代謝物？A.B.C.D.",
+   "q": "下列何者不是estradiol之氧化代謝物？",
    "o": [
     "",
     "",
@@ -655,7 +655,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為nabumetone的活性代謝物？A.B.C.D.",
+   "q": "下列何者為nabumetone的活性代謝物？",
    "o": [
     "",
     "",
@@ -869,7 +869,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是meperidine造成癲癇發作的代謝物？A.B.C.D.",
+   "q": "下列何者是meperidine造成癲癇發作的代謝物？",
    "o": [
     "",
     "",
@@ -899,7 +899,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何者同時為κ agonist及μ antagonist？A.B.C.D.",
+   "q": "下列何者同時為κ agonist及μ antagonist？",
    "o": [
     "",
     "",

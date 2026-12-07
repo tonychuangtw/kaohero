@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是強連通圖（Strongly connected graph）？A. ＿＿＿ B.C. ＿＿＿ D.",
+   "q": "下列何者是強連通圖（Strongly connected graph）？",
    "o": [
     "",
     "",

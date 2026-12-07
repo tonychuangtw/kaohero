@@ -193,7 +193,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e030'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示，求 a、b 之間的戴維寧電壓為何？R R R/2aI 4R 2R RbR R R/2",
+   "q": "如圖所示，求 a、b 之間的戴維寧電壓為何？",
    "o": [
     "(1/7)IR",
     "(2/7)IR",

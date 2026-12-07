@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b023'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下圖是一個以 4-bit 計數器（counter）所構成的 modulo-N 計數器，其包含 4-bit 資料輸入 D 與 4-bit 資料輸出 Q，其中 D0 與 Q0 為最低位元（least significant bits）。此 modulo-N 計數器的 N 值為何？Load1 CountD0 Counter Q0D1 ＿＿＿ Q1D2 ＿＿＿ Q20 D3 ＿＿＿ Q3CLK",
+   "q": "下圖是一個以 4-bit 計數器（counter）所構成的 modulo-N 計數器，其包含 4-bit 資料輸入 D 與 4-bit 資料輸出 Q，其中 D0 與 Q0 為最低位元（least significant bits）。此 modulo-N 計數器的 N 值為何？",
    "o": [
     "4",
     "5",

@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗癲癇藥結構含oxazolidinedione環？A.B.C.D.",
+   "q": "下列何種抗癲癇藥結構含oxazolidinedione環？",
    "o": [
     "",
     "",
@@ -766,7 +766,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於鈉離子通道阻斷劑，不可用於基因變異造成之卓飛症候群（Dravet syndrome）？A.B.C.D.",
+   "q": "下列何者屬於鈉離子通道阻斷劑，不可用於基因變異造成之卓飛症候群（Dravet syndrome）？",
    "o": [
     "",
     "",
@@ -796,7 +796,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何者藥物的抗精神疾症藥效最長？A.B.C.D.",
+   "q": "下列何者藥物的抗精神疾症藥效最長？",
    "o": [
     "",
     "",
@@ -939,7 +939,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於nateglinide之氧化代謝物？A.B.C.D.",
+   "q": "下列何者不屬於nateglinide之氧化代謝物？",
    "o": [
     "",
     "",
@@ -1096,7 +1096,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "Ethionamide可形成下列何種中間體，以抑制結核分枝桿菌的脂肪酸合成？A.B.C.D.",
+   "q": "Ethionamide可形成下列何種中間體，以抑制結核分枝桿菌的脂肪酸合成？",
    "o": [
     "",
     "",

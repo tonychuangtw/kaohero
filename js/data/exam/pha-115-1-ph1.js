@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "有關抗體偶聯藥物（ADC）常採用的連接子（linker），下列何者屬於非可裂解（noncleavable）？A.B.C.D.",
+   "q": "有關抗體偶聯藥物（ADC）常採用的連接子（linker），下列何者屬於非可裂解（noncleavable）？",
    "o": [
     "",
     "",
@@ -600,7 +600,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物中，何者最不易在胃中被吸收？A.B.C.D.",
+   "q": "下列藥物中，何者最不易在胃中被吸收？",
    "o": [
     "",
     "",
@@ -658,7 +658,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "根據結構活性關係（SAR），下列藥物結構何者為 cholinergic agonist？A.B.C.D.",
+   "q": "根據結構活性關係（SAR），下列藥物結構何者為 cholinergic agonist？",
    "o": [
     "",
     "",
@@ -702,7 +702,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何者抗巴金森氏症作用最強？A.B.C.D.",
+   "q": "下列何者抗巴金森氏症作用最強？",
    "o": [
     "",
     "",
@@ -732,7 +732,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物作用在 H+/K+-ATPase 而抑制胃酸分泌？A.B.C.D.",
+   "q": "下列何種藥物作用在 H+/K+-ATPase 而抑制胃酸分泌？",
    "o": [
     "",
     "",
@@ -748,7 +748,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為治療痛風的藥物？A.B.C.D.",
+   "q": "下列何者為治療痛風的藥物？",
    "o": [
     "",
     "",
@@ -880,7 +880,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 zolpidem 之主要代謝產物？A.B.C.D.",
+   "q": "下列何者為 zolpidem 之主要代謝產物？",
    "o": [
     "",
     "",
@@ -911,7 +911,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "將 meperidine（結構如下圖）之 N 上甲基，修飾為下列何者時，可作為止瀉劑？A.B.C.D.",
+   "q": "將 meperidine（結構如下圖）之 N 上甲基，修飾為下列何者時，可作為止瀉劑？",
    "o": [
     "",
     "",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是前驅藥（prodrug）？A.B.C.D.",
+   "q": "下列何者不是前驅藥（prodrug）？",
    "o": [
     "",
     "",
@@ -1057,7 +1057,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 diclofenac 之結構？A.B.C.D.",
+   "q": "下列何者為 diclofenac 之結構？",
    "o": [
     "",
     "",
@@ -1073,7 +1073,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是 meclofenamic acid 的活性代謝物？A.B.C.D.",
+   "q": "下列何者是 meclofenamic acid 的活性代謝物？",
    "o": [
     "",
     "",

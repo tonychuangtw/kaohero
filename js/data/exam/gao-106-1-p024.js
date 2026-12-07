@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列兩個化合物的關係為何？Cl ＿＿＿ H ＿＿＿ H3C ＿＿＿ ClC ＿＿＿ CH3 ＿＿＿ C ＿＿＿ HH3C ＿＿＿ C ＿＿＿ H ＿＿＿ CH ＿＿＿ Cl ＿＿＿ H3C ＿＿＿ Cl",
+   "q": "下列兩個化合物的關係為何？",
    "o": [
     "互相為鏡像異構物",
     "互相為非鏡像異構物",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？1) Hg(OAc) 2 , H 2 O？2) NaBH 4HOA. B. OH C. D.OH O",
+   "q": "下列反應的主要產物為何？1) Hg(OAc) 2 , H 2 O？",
    "o": [
     "",
     "",
@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "1-甲基-3-乙烯基環己烯（1-methyl-3-vinylcyclohexene）與 1 當量的溴化氫（HBr）在含有過氧化合物（peroxide）的溶液中加熱，主要產物為：BrBrA. B. C. Br D.Br",
+   "q": "1-甲基-3-乙烯基環己烯（1-methyl-3-vinylcyclohexene）與 1 當量的溴化氫（HBr）在含有過氧化合物（peroxide）的溶液中加熱，主要產物為：",
    "o": [
     "",
     "",
@@ -79,7 +79,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列那一試劑組合可將鹵化烷（RX）轉化為硫醇（RSH）？B.(1) (CH3)2S；(2) H3O+－A.(1) (NH2)2CS；(2) HO－C.(1) SOCl2；(2) H2O D.(1) C6H5SCl；(2) H2O2 / HO",
+   "q": "下列那一試劑組合可將鹵化烷（RX）轉化為硫醇（RSH）？",
    "o": [
     "",
     "",
@@ -95,7 +95,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "在酸的催化下，將 1,2,4-丁三醇進行加熱反應，可得到 81－88%產率的產物，此產物為：O HOO OHA. OH B. C. D. OOH",
+   "q": "在酸的催化下，將 1,2,4-丁三醇進行加熱反應，可得到 81－88%產率的產物，此產物為：",
    "o": [
     "",
     "",
@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列那一化合物與溴水進行溴化反應時，反應速率最快？OH Cl SCH3A. B. C. D.",
+   "q": "下列那一化合物與溴水進行溴化反應時，反應速率最快？",
    "o": [
     "",
     "",
@@ -127,7 +127,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，主要產物結構為：H2SO4, HNO3？NO2A. NO2 B.NO2 NO2C. D.NO2 O2N",
+   "q": "下列反應，主要產物結構為：H2SO4, HNO3？",
    "o": [
     "",
     "",
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不具芳香性（aromaticity）？A. B. C. D.",
+   "q": "下列何者不具芳香性（aromaticity）？",
    "o": [
     "",
     "",
@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "有一化合物 C7H14O，在氫核磁共振（1H-NMR）光譜圖中只有三條單峰的吸收信號，下列何者最有可能？O O OOA. B. C. D.H",
+   "q": "有一化合物 C7H14O，在氫核磁共振（1H-NMR）光譜圖中只有三條單峰的吸收信號，下列何者最有可能？",
    "o": [
     "",
     "",
@@ -205,7 +205,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個化合物加熱最易脫去二氧化碳？OCOOHA. COOH B.C. COOH D. HOOCOH",
+   "q": "下列那一個化合物加熱最易脫去二氧化碳？",
    "o": [
     "",
     "",
@@ -236,7 +236,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，主要產物結構為：NH2 ＿＿＿ O ＿＿＿ O+ ＿＿＿ ？H3C ＿＿＿ O ＿＿＿ CH3NO2 ＿＿＿ H ＿＿＿ O ＿＿＿ CH3ONH2 ＿＿＿ N ＿＿＿ CH3NH2 ＿＿＿ N ＿＿＿ CH3H3CA.HC ＿＿＿ B. ＿＿＿ C. ＿＿＿ O ＿＿＿ D. ＿＿＿ OO ＿＿＿ NO2 ＿＿＿ NO2 ＿＿＿ NO2NO2",
+   "q": "下列反應，主要產物結構為：NH2 ＿＿＿ O ＿＿＿ O+ ＿＿＿ ？",
    "o": [
     "",
     "",
@@ -252,7 +252,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，主要產物結構為：OHH3C N C O？CH3O ＿＿＿ NHCH3 ＿＿＿ HO ＿＿＿ OCH3 ＿＿＿ HOOA. ＿＿＿ B. ＿＿＿ C. ＿＿＿ D.ON ＿＿＿ CH3 ＿＿＿ CH3CH3 ＿＿＿ CH3 H ＿＿＿ CH3 ＿＿＿ CH3",
+   "q": "下列反應，主要產物結構為：OHH3C N C O？",
    "o": [
     "",
     "",
@@ -268,7 +268,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，主要產物結構為：O OCH3OH, H+？OO OCH3A. B. HO OCH3O OC. HO OH D. HO CH3",
+   "q": "下列反應，主要產物結構為：O OCH3OH, H+？",
    "o": [
     "",
     "",
@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "毒扁豆鹼（physostigmine）為一種生物鹼使用於青光眼治療，指出結構式中鹼性最大與最小的原子：H (1)N OH₃C CO(2) N N(4)(3) CH₃ CH₃",
+   "q": "毒扁豆鹼（physostigmine）為一種生物鹼使用於青光眼治療，指出結構式中鹼性最大與最小的原子：",
    "o": [
     "(3)號原子鹼性最大；(1)號原子鹼性最小",
     "(4)號原子鹼性最大；(1)號原子鹼性最小",
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列反應中，主要產物分子為：1. Mg, THFBr O 2. H++ ？CH3OHOCH3 OH CH3A. B. C. D. OOH",
+   "q": "下列反應中，主要產物分子為：1. Mg, THFBr O 2. H++ ？",
    "o": [
     "",
     "",
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？PhCH2Br？NCH2PhCH2PhA. ＿＿＿ B. ＿＿＿ C. ＿＿＿ D. ＿＿＿ NBrN ＿＿＿ N ＿＿＿ CH2Ph ＿＿＿ N ＿＿＿ CH2Ph",
+   "q": "下列反應的主要產物為何？PhCH2Br？",
    "o": [
     "",
     "",
@@ -362,7 +362,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？NaSMe, 加熱?N ＿＿＿ ClSMeSMeA. ＿＿＿ B. ＿＿＿ C. ＿＿＿ D.N ＿＿＿ Cl ＿＿＿ N ＿＿＿ Cl ＿＿＿ MeS N ＿＿＿ Cl ＿＿＿ N ＿＿＿ SMe",
+   "q": "下列反應的主要產物為何？NaSMe, 加熱?",
    "o": [
     "",
     "",
@@ -392,7 +392,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？CH3CH3 ＿＿＿ n-BuLi；CH3I？NCH3 ＿＿＿ CH2CH3 ＿＿＿ CH3 ＿＿＿ CH3CH3 ＿＿＿ CH3 ＿＿＿ CH2CH3 ＿＿＿ CH3A. ＿＿＿ B. ＿＿＿ C. ＿＿＿ D.N ＿＿＿ CH3 ＿＿＿ N ＿＿＿ N ＿＿＿ H3C ＿＿＿ N",
+   "q": "下列反應的主要產物為何？CH3CH3 ＿＿＿ n-BuLi；CH3I？",
    "o": [
     "",
     "",

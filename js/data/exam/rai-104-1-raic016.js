@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "當一雙極接面電晶體（BJT）操作於主動模式，其轉導值（transconductance）gm 與集極電流 IC 的關係為：1 1",
+   "q": "當一雙極接面電晶體（BJT）操作於主動模式，其轉導值（transconductance）gm 與集極電流 IC 的關係為：",
    "o": [
     "",
     "",
@@ -282,7 +282,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "圖示放大器電路若電流源 I 為 1 mA、RB = 100 kΩ，RC = RL = 2 kΩ，Re = 100 Ω，電晶體電流放大率 β = 100，則電壓增益約為若干？ +VCC",
+   "q": "圖示放大器電路若電流源 I 為 1 mA、RB = 100 kΩ，RC = RL = 2 kΩ，Re = 100 Ω，電晶體電流放大率 β = 100，則電壓增益約為若干？",
    "o": [
     "-100",
     "-10",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "如圖電路對於小訊號電壓增益，下列敘述何者錯誤？VCCRB RCVoQ1Vi CRE",
+   "q": "如圖電路對於小訊號電壓增益，下列敘述何者錯誤？",
    "o": [
     "RC 過大增益可能減低",
     "若電晶體操作於主動區，增加 RE 則增益增加",
@@ -547,7 +547,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "圖中振盪器 L₁ = μH， L₂ = μH， C = nF。其振盪頻率約為：π π π",
+   "q": "圖中振盪器 L₁ = μH， L₂ = μH， C = nF。其振盪頻率約為：",
    "o": [
     "1 MHz",
     "500 kHz",

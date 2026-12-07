@@ -403,7 +403,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c029'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，若電晶體操作在飽和區（Saturation Region），下列何種調整方式使電晶體無法進入主動區（Forward Active Region）？ VCC",
+   "q": "如圖所示之電路，若電晶體操作在飽和區（Saturation Region），下列何種調整方式使電晶體無法進入主動區（Forward Active Region）？",
    "o": [
     "提高 R1",
     "提高 R2",
@@ -447,7 +447,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c029'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，若 BJT 操作在主動區（Forward Active Region），轉導值（gm）為 10 mA/V，β＝40，若忽略元件之輸出阻抗（rO），試求 Ri=？ VCC",
+   "q": "如圖所示之電路，若 BJT 操作在主動區（Forward Active Region），轉導值（gm）為 10 mA/V，β＝40，若忽略元件之輸出阻抗（rO），試求 Ri=？",
    "o": [
     "3 kΩ",
     "6 kΩ",
@@ -477,7 +477,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c029'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，假設電晶體操作在順向主動區，忽略爾利（Early）效應，IC= 1 mA，VT= 26 mV，β = 100，Cπ = 100 f F，Cμ = 20 f F，且 CCS ＝30 f F，採用米勒（Miller）趨近法，求於 BJT 輸出端之極點頻率為何？（f = 10⁻¹⁵） VCC",
+   "q": "如圖所示之電路，假設電晶體操作在順向主動區，忽略爾利（Early）效應，IC= 1 mA，VT= 26 mV，β = 100，Cπ = 100 f F，Cμ = 20 f F，且 CCS ＝30 f F，採用米勒（Miller）趨近法，求於 BJT 輸出端之極點頻率為何？（f = 10⁻¹⁵）",
    "o": [
     "1.58 GHz",
     "2.58 GHz",
@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c029'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之理想運算放大器振盪電路，電源為 VCC ＝± 15 V ，則 VO 之週期為何？0.2μF",
+   "q": "如圖所示之理想運算放大器振盪電路，電源為 VCC ＝± 15 V ，則 VO 之週期為何？",
    "o": [
     "3 ms",
     "4 ms",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c029'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "圖示雙極性接面電晶體（BJT）構成的電流源電路，當電路正常工作時，電壓 VO 可容許的最小值約為若干 V？5V",
+   "q": "圖示雙極性接面電晶體（BJT）構成的電流源電路，當電路正常工作時，電壓 VO 可容許的最小值約為若干 V？",
    "o": [
     "-5 V",
     "-4.7 V",
@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c029'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "如圖之差動放大器（Differential amplifier），電晶體 Q₁＝Q₂，工作於飽和模式（Saturation Model），其轉導（transconductance）參數 gm=2 mA/V，爾利電壓（Early Voltage）VA→∞。則此差動放大器的差動電壓增益 Ad=Vod/Vid 有多大？+VDD",
+   "q": "如圖之差動放大器（Differential amplifier），電晶體 Q₁＝Q₂，工作於飽和模式（Saturation Model），其轉導（transconductance）參數 gm=2 mA/V，爾利電壓（Early Voltage）VA→∞。則此差動放大器的差動電壓增益 Ad=Vod/Vid 有多大？",
    "o": [
     "2.5",
     "3",
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c029'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，其邏輯函數為下列何者？VDD",
+   "q": "如圖所示之電路，其邏輯函數為下列何者？",
    "o": [
     "A+ B",
     "A+B",

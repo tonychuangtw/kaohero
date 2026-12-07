@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列選項附圖所示的缺牙狀況在缺牙區支柱牙前後各製作一個環周牙鉤（circumferentialclasp），假設製作牙鉤的所有條件都一樣時，那一個設計的固位力（retention force）最佳？A.B.C.D.",
+   "q": "下列選項附圖所示的缺牙狀況在缺牙區支柱牙前後各製作一個環周牙鉤（circumferentialclasp），假設製作牙鉤的所有條件都一樣時，那一個設計的固位力（retention force）最佳？",
    "o": [
     "",
     "",
@@ -1131,7 +1131,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下圖是一個戴在下顎之咬合板的咬合面示意圖，何者是表示可能被夜間磨牙（bruxism）磨出的痕跡？A.B.C.D.",
+   "q": "下圖是一個戴在下顎之咬合板的咬合面示意圖，何者是表示可能被夜間磨牙（bruxism）磨出的痕跡？",
    "o": [
     "",
     "",

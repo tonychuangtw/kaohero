@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['nur-105-1-nur1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "若呼吸頻率為每分鐘 12 次，潮氣體積（tidal volume）500 mL，無效腔（dead space）體積 150 mL，則每分鐘的肺泡通氣量（alveolar ventilation）最接近下列何者？3200 mL 4200 mL 5200 mL 6200 mL",
+   "q": "若呼吸頻率為每分鐘 12 次，潮氣體積（tidal volume）500 mL，無效腔（dead space）體積 150 mL，則每分鐘的肺泡通氣量（alveolar ventilation）最接近下列何者？",
    "o": [
     "",
     "",

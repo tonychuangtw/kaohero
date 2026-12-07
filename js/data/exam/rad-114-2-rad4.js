@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "圖中所示，影像經由傅立葉轉換（Fourier Transform）至頻譜空間（frequency domain），並於頻譜空間上進行濾波（filtering），此濾波後之頻譜資訊經由反傅立葉轉換（Inverse FourierTransform）後，其結果為下列何者？A.B.C.D.",
+   "q": "圖中所示，影像經由傅立葉轉換（Fourier Transform）至頻譜空間（frequency domain），並於頻譜空間上進行濾波（filtering），此濾波後之頻譜資訊經由反傅立葉轉換（Inverse FourierTransform）後，其結果為下列何者？",
    "o": [
     "",
     "",

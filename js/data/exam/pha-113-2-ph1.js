@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為下圖化合物的立體構形組態？R S",
+   "q": "下列何者為下圖化合物的立體構形組態？",
    "o": [
     "1 ，2",
     "1R，2R",
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬內生性賀爾蒙代謝物，作用在GABAA受體，可治療產後憂鬱？A.B.C.D.",
+   "q": "下列何者屬內生性賀爾蒙代謝物，作用在GABAA受體，可治療產後憂鬱？",
    "o": [
     "",
     "",
@@ -750,7 +750,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗癲癇藥之主要作用標的為GABAA受體？A.B.C.D.",
+   "q": "下列何種抗癲癇藥之主要作用標的為GABAA受體？",
    "o": [
     "",
     "",
@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列利尿劑，何者作用於圖中方框部位？A.B.C.D.",
+   "q": "下列利尿劑，何者作用於圖中方框部位？",
    "o": [
     "",
     "",
@@ -1051,7 +1051,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗病毒藥是屬於神經胺酸酶（neuraminidase）抑制劑？A.B.C.D.",
+   "q": "下列何種抗病毒藥是屬於神經胺酸酶（neuraminidase）抑制劑？",
    "o": [
     "",
     "",
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於proteasome抑制劑前驅藥？A.B.C.D.",
+   "q": "下列何者屬於proteasome抑制劑前驅藥？",
    "o": [
     "",
     "",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是rifampin（結構如下圖）經由胃酸水解得到的活性代謝物？A.B.C.D.",
+   "q": "下列何者是rifampin（結構如下圖）經由胃酸水解得到的活性代謝物？",
    "o": [
     "",
     "",
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是抗流感藥baloxavir marboxil（結構如下圖）的活性代謝物？A.B.C.D.",
+   "q": "下列何者是抗流感藥baloxavir marboxil（結構如下圖）的活性代謝物？",
    "o": [
     "",
     "",

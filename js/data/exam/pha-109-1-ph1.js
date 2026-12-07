@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為sulindac的活性代謝物？A.B.C.D.",
+   "q": "下列何者為sulindac的活性代謝物？",
    "o": [
     "",
     "",
@@ -1050,7 +1050,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何者用於治療hypercholesterolemia及hypertriglyceridemia？A.B.C.D.",
+   "q": "下列何者用於治療hypercholesterolemia及hypertriglyceridemia？",
    "o": [
     "",
     "",

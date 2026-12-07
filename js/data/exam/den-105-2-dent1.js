@@ -333,7 +333,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "恆牙右下側門齒在通用（Universal Numbering System）命名系統中應記為下列何者？A.B.26C.23D.42",
+   "q": "恆牙右下側門齒在通用（Universal Numbering System）命名系統中應記為下列何者？",
    "o": [
     "",
     "",

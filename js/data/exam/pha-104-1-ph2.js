@@ -1126,7 +1126,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Meconic acid可做為罌粟科（Papaveraceae）之chemotaxonomic marker，下列何者為其化學構造式？A.B.C.D.",
+   "q": "Meconic acid可做為罌粟科（Papaveraceae）之chemotaxonomic marker，下列何者為其化學構造式？",
    "o": [
     "",
     "",

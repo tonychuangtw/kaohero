@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['vet-109-2-vet6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "利用10個豬瘟病毒確診陽性檢體及10個確診陰性檢體，依ELISA之OD讀值結果如下表。下列何者為利用OD＝0.05（A）、0.45（B）、0.85（C）、1.15（D）及1.8（E）共5個判定值（cut-off point）畫出的ROC曲線（receiver operating characteristic curve）？A.B.C.D.",
+   "q": "利用10個豬瘟病毒確診陽性檢體及10個確診陰性檢體，依ELISA之OD讀值結果如下表。下列何者為利用OD＝0.05（A）、0.45（B）、0.85（C）、1.15（D）及1.8（E）共5個判定值（cut-off point）畫出的ROC曲線（receiver operating characteristic curve）？",
    "o": [
     "",
     "",

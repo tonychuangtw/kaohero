@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Sézary Syndrome是一罕見的T細胞淋巴癌，但卻是最常見的皮膚T細胞淋巴癌，下列何種細胞最可能是Sézarycell？A.B.C.D.",
+   "q": "Sézary Syndrome是一罕見的T細胞淋巴癌，但卻是最常見的皮膚T細胞淋巴癌，下列何種細胞最可能是Sézarycell？",
    "o": [
     "",
     "",

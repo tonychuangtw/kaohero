@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p026'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下圖中共有多少個節點為關節點（Articulation Point）？a ＿＿＿ f ＿＿＿ gb ＿＿＿ d ehc ＿＿＿ i",
+   "q": "下圖中共有多少個節點為關節點（Articulation Point）？",
    "o": [
     "4",
     "5",

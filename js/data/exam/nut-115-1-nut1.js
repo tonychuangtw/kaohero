@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['nut-115-1-nut1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "根據琥珀酸（succinate）的化學結構式（如圖所示），下列何者最可能為琥珀酸去氫酶（succinate dehydrogenase）作用於琥珀酸的競爭型抑制劑（competitive inhibitor）？A.B.C.D.",
+   "q": "根據琥珀酸（succinate）的化學結構式（如圖所示），下列何者最可能為琥珀酸去氫酶（succinate dehydrogenase）作用於琥珀酸的競爭型抑制劑（competitive inhibitor）？",
    "o": [
     "",
     "",

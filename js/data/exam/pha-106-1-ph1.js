@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下圖化合物為何者的代謝物？A.B.C.D.",
+   "q": "下圖化合物為何者的代謝物？",
    "o": [
     "",
     "",
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "阿片類鎮痛藥alfentanil的結構為何？A.B.C.D.",
+   "q": "阿片類鎮痛藥alfentanil的結構為何？",
    "o": [
     "",
     "",
@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為ezetimibe的結構？A.B.C.D.",
+   "q": "下列何者為ezetimibe的結構？",
    "o": [
     "",
     "",
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是piroxicam的主要代謝物？A.B.C.D.",
+   "q": "下列何者是piroxicam的主要代謝物？",
    "o": [
     "",
     "",
@@ -923,7 +923,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物何者不會代謝成下圖化合物？A.B.C.D.",
+   "q": "下列藥物何者不會代謝成下圖化合物？",
    "o": [
     "",
     "",

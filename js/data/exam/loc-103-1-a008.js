@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['loc-103-1-a008'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "廠商之邊際生產成本為 MPC，污染之邊際社會傷害為 MSD，消費者之邊際效益為 MPB。則最適產量條件是：MPC+ MSD − MPB = 0 MPC− MSD − MPB = 0 MPC − MSD + MPB = 0 MPC+ MSD + MPB = 0",
+   "q": "廠商之邊際生產成本為 MPC，污染之邊際社會傷害為 MSD，消費者之邊際效益為 MPB。則最適產量條件是：",
    "o": [
     "",
     "",

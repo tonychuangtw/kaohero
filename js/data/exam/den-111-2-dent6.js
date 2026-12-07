@@ -863,7 +863,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent6'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "用簡化口腔衛生指數（OHI-S）所需檢查的牙齒是：A.B.C.D.",
+   "q": "用簡化口腔衛生指數（OHI-S）所需檢查的牙齒是：",
    "o": [
     "",
     "",

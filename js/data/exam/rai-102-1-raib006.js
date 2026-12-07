@@ -221,7 +221,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下圖為資源分配圖（resource-allocation graph），其中正方形代表資源，圓形代表行程。下列敘述何者與此圖所描述的事實相符？R1P1 P2R2",
+   "q": "下圖為資源分配圖（resource-allocation graph），其中正方形代表資源，圓形代表行程。下列敘述何者與此圖所描述的事實相符？",
    "o": [
     "系統中存在著死結",
     "P1 在執行的過程當中只需要 R1 這項資源",
@@ -293,7 +293,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是樹狀結構中序走訪法（inorder traversal）的結果？DC ＿＿＿ EA ＿＿＿ B ＿＿＿ F ＿＿＿ G",
+   "q": "下列何者是樹狀結構中序走訪法（inorder traversal）的結果？",
    "o": [
     "ABCDEFG",
     "ACBDFEG",

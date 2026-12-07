@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "某場效電晶體工作在飽和區，其 iD-vGS 關係如圖所示，則此電晶體為：iDvGS0 Vt",
+   "q": "某場效電晶體工作在飽和區，其 iD-vGS 關係如圖所示，則此電晶體為：",
    "o": [
     "增強型 NMOS",
     "增強型 PMOS",
@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示的 OP AMP 放大器，其輸出 vO = -0.2 V。假若此輸出電壓是由偏移電壓（offset voltage）所造成的。問偏移電壓之絕對值最接近下列何值？100 kΩ2 kΩ−+ vO",
+   "q": "如圖所示的 OP AMP 放大器，其輸出 vO = -0.2 V。假若此輸出電壓是由偏移電壓（offset voltage）所造成的。問偏移電壓之絕對值最接近下列何值？",
    "o": [
     "4 mV",
     "20 mV",
@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "如圖，CMOS 場效電晶體的輸入端 vI 接 VDD 時，其輸出端 vo 是處於下列何種狀態？VDDVDDQPvIvoQN",
+   "q": "如圖，CMOS 場效電晶體的輸入端 vI 接 VDD 時，其輸出端 vo 是處於下列何種狀態？",
    "o": [
     "上拉（pull-up）至 VDD",
     "下拉（pull-down）至地",
@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，設電晶體主動區之電流增益 β 為 40，則使此電晶體進入飽和區之最小 IB 值應為多少？+12 V600 ΩIB R",
+   "q": "如圖所示之電路，設電晶體主動區之電流增益 β 為 40，則使此電晶體進入飽和區之最小 IB 值應為多少？",
    "o": [
     "2 mA",
     "1 mA",
@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列表示法，何者是 p 通道的接面場效電晶體（JFET）？A. B. C. D.",
+   "q": "下列表示法，何者是 p 通道的接面場效電晶體（JFET）？",
    "o": [
     "",
     "",
@@ -166,7 +166,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "圖中電路的放大器為一理想運算放大器，其電壓增益為何？R RRVi RVo",
+   "q": "圖中電路的放大器為一理想運算放大器，其電壓增益為何？",
    "o": [
     "-2",
     "-3",
@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，如 Ao = ∞，電容器初始壓降 VC (0) = 0，輸入訊號為一弦波，假使輸出振幅為輸入訊號振幅的 5 倍且 RC = 0.8 μs，則輸入訊號之頻率值為何？RCVoutAoVin",
+   "q": "如圖所示之電路，如 Ao = ∞，電容器初始壓降 VC (0) = 0，輸入訊號為一弦波，假使輸出振幅為輸入訊號振幅的 5 倍且 RC = 0.8 μs，則輸入訊號之頻率值為何？",
    "o": [
     "1 MHz",
     "2 MHz",
@@ -224,7 +224,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下圖中，va (t)= 5 sin(10t)伏特，vb (t)=6 sin(10t)伏特，vc (t)=7 sin(10t)伏特，各二極體之導通電壓皆為 0.7 V，導通電阻為 0 Ω，則電阻 R 之最大電流為何？vavbvcR=1kΩ",
+   "q": "下圖中，va (t)= 5 sin(10t)伏特，vb (t)=6 sin(10t)伏特，vc (t)=7 sin(10t)伏特，各二極體之導通電壓皆為 0.7 V，導通電阻為 0 Ω，則電阻 R 之最大電流為何？",
    "o": [
     "3.3 mA",
     "4.3 mA",
@@ -239,7 +239,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下圖中之電路若二極體之導通電壓與導通電阻皆為 0，電容 C 之初始電壓為 0 V，vi 之輸入如圖所示，下列敘述何者正確？+viC 3Vvi vot-2V−",
+   "q": "下圖中之電路若二極體之導通電壓與導通電阻皆為 0，電容 C 之初始電壓為 0 V，vi 之輸入如圖所示，下列敘述何者正確？",
    "o": [
     "vo 之最高電壓為 5 V",
     "vo 之最高電壓為 3 V",
@@ -254,7 +254,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "圖中二極體 D1 之導通電壓為 0.7 V，導通電阻為 0 Ω，若輸入電壓 vi (t)=3 sin(10t)伏特，則 | i | 的最大值為何？i100Ω+D1vi vo1V−",
+   "q": "圖中二極體 D1 之導通電壓為 0.7 V，導通電阻為 0 Ω，若輸入電壓 vi (t)=3 sin(10t)伏特，則 | i | 的最大值為何？",
    "o": [
     "7 mA",
     "10 mA",
@@ -269,7 +269,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，假設二極體為理想，輸入電源為峰值 12 V 的正弦波，則其輸出電壓 vout 之波形最有可能為下列何者？6V+ +vin R vout− −vout voutA. 0V t B.0V tvout voutC. D.0V t 0V t",
+   "q": "如圖所示之電路，假設二極體為理想，輸入電源為峰值 12 V 的正弦波，則其輸出電壓 vout 之波形最有可能為下列何者？",
    "o": [
     "",
     "",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，假設二極體為理想，若跨在 C2 與 C4 串聯上之直流電壓（Vc2+Vc4）為 80 V，則電容 C3 跨壓為何？C1 C3+vi=Vmsin t D1 D2 D3 D4−C2 C4+ Vc2 − + Vc4 −",
+   "q": "如圖所示之電路，假設二極體為理想，若跨在 C2 與 C4 串聯上之直流電壓（Vc2+Vc4）為 80 V，則電容 C3 跨壓為何？",
    "o": [
     "20 V",
     "40 V",
@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "分析如圖之電路，若二極體之電流 ID 可表示為 ID =IS exp(VD /VT)，VD 為二極體之跨壓，VT ＝25 mV，C1 與 C2 之電容值為無限大，則 vo /vi =？10 V1 mA25 Ω C1 C2vovi",
+   "q": "分析如圖之電路，若二極體之電流 ID 可表示為 ID =IS exp(VD /VT)，VD 為二極體之跨壓，VT ＝25 mV，C1 與 C2 之電容值為無限大，則 vo /vi =？",
    "o": [
     "0",
     "0.5",
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "如圖電路，設二極體均為理想二極體，R =10 kΩ，R1 =R2 =5 kΩ，V1 =V2 =5 V。當 vI =3 V 時，vO 為多少？R+ +vI voR1 R2− + −−V1 V2− +",
+   "q": "如圖電路，設二極體均為理想二極體，R =10 kΩ，R1 =R2 =5 kΩ，V1 =V2 =5 V。當 vI =3 V 時，vO 為多少？",
    "o": [
     "0",
     "3 V",
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，其中電晶體之參數為 β=100，VT = 26 mV 且爾利（Early）電壓 VA =100 V，假定此電路之直流偏壓電流 IC =0.84 mA，求其小信號輸出電阻 RO 之值為何？5VRo2kΩvoR1ICvi 5kΩR2R3−5V",
+   "q": "如圖所示之電路，其中電晶體之參數為 β=100，VT = 26 mV 且爾利（Early）電壓 VA =100 V，假定此電路之直流偏壓電流 IC =0.84 mA，求其小信號輸出電阻 RO 之值為何？",
    "o": [
     "0.72 kΩ",
     "1.41 kΩ",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "圖中電晶體 M1 之 μnCox(W/L)= 0.5 mA/V²，臨界電壓 VT = 0.8 V，若忽略通道調變效應，下列敘述何者錯誤？5V4 kΩVo1M11 mA-5 V",
+   "q": "圖中電晶體 M1 之 μnCox(W/L)= 0.5 mA/V²，臨界電壓 VT = 0.8 V，若忽略通道調變效應，下列敘述何者錯誤？",
    "o": [
     "Vo1=1 V",
     "M1 操作在線性區（Linear region）",
@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "圖中電晶體 Q1 之 β=100，VBE(on) =0.7 V，試求 Vo =？5V10 kΩ 0.1 kΩVoQ110 kΩ 4 kΩ",
+   "q": "圖中電晶體 Q1 之 β=100，VBE(on) =0.7 V，試求 Vo =？",
    "o": [
     "4.95 V",
     "3.95 V",
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "電晶體的射-基極導通電壓視為定值且等於 0.7 V，如圖之電晶體放大電路中嘗試讓電晶體的輸出直流電壓 VECQ 工作在 2.5 V 時，電阻 R 約為多少？6Vβ=4990 kΩR",
+   "q": "電晶體的射-基極導通電壓視為定值且等於 0.7 V，如圖之電晶體放大電路中嘗試讓電晶體的輸出直流電壓 VECQ 工作在 2.5 V 時，電阻 R 約為多少？",
    "o": [
     "0.5 kΩ",
     "1.5 kΩ",
@@ -446,7 +446,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "圖示威爾遜電流鏡（Wilson current mirror）電路，各電晶體特性完全相同，IO 為輸出電流，RO 為輸出阻抗，相較於一般的基本電流鏡電路，有關威爾遜電流鏡電路的敘述，下列何者錯誤？IoIREF Ro",
+   "q": "圖示威爾遜電流鏡（Wilson current mirror）電路，各電晶體特性完全相同，IO 為輸出電流，RO 為輸出阻抗，相較於一般的基本電流鏡電路，有關威爾遜電流鏡電路的敘述，下列何者錯誤？",
    "o": [
     "降低 IO / IREF 之比例",
     "降低電晶體之 β 效應",
@@ -475,7 +475,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "如圖電路，電晶體工作於主動模式（active-mode），VBE = 0.7 V，β= 99，RB＝100 kΩ，I＝1 mA，VCC＝5 V，-VEE＝-5 V，則 VE 值為：+VCCRCβVERBI-VEE",
+   "q": "如圖電路，電晶體工作於主動模式（active-mode），VBE = 0.7 V，β= 99，RB＝100 kΩ，I＝1 mA，VCC＝5 V，-VEE＝-5 V，則 VE 值為：",
    "o": [
     "- 1.7 V",
     "- 0.7 V",
@@ -490,7 +490,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為一個具有偏壓電源 VR 的施密特觸發電路（OPA 視為理想），其輸入-輸出（vI-vO）轉移特性的上、下臨界輸入電壓分別為 VUT = 9 伏特、VLT = -3 伏特，則該偏壓電源 VR 約為多少？vIvOVR4 kΩ 4 kΩ",
+   "q": "如圖所示為一個具有偏壓電源 VR 的施密特觸發電路（OPA 視為理想），其輸入-輸出（vI-vO）轉移特性的上、下臨界輸入電壓分別為 VUT = 9 伏特、VLT = -3 伏特，則該偏壓電源 VR 約為多少？",
    "o": [
     "2 伏特",
     "3.5 伏特",
@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為一方波產生電路，如果此電路中所有的電阻值都變成原來的 2 倍，則輸出訊號的週期將變成原先的多少倍？RvOC R₂ R1",
+   "q": "如圖所示為一方波產生電路，如果此電路中所有的電阻值都變成原來的 2 倍，則輸出訊號的週期將變成原先的多少倍？",
    "o": [
     "1/4",
     "2",
@@ -535,7 +535,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為一振盪器。電路中 OP AMP 輸出的上下限為±10 V。vO1 可輸出三角波（triangle wave），求三角波的峰對峰值（peak to peak value）？0.1 μF 100 kΩ−100 kΩ ++ 10 kΩ vO2−vO1",
+   "q": "如圖所示為一振盪器。電路中 OP AMP 輸出的上下限為±10 V。vO1 可輸出三角波（triangle wave），求三角波的峰對峰值（peak to peak value）？",
    "o": [
     "1 V",
     "2 V",
@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "如圖為一雙極性電晶體電路。雙極性電晶體的 β=100，VBEactive = 0.7 V，Cπ = 20 pF，Cμ = 5 pF，忽略爾利效應。VT = 25 mV，求高頻 3 dB 頻率（選最接近之值）？+20 V10 kΩvo10 kΩC=∞vsig1 mA-5 V",
+   "q": "如圖為一雙極性電晶體電路。雙極性電晶體的 β=100，VBEactive = 0.7 V，Cπ = 20 pF，Cμ = 5 pF，忽略爾利效應。VT = 25 mV，求高頻 3 dB 頻率（選最接近之值）？",
    "o": [
     "7.86 kHz",
     "39.3 kHz",
@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "如圖振盪器電路中，若 R₁＝R₂＝R₃＝1 kΩ、R₄＝29 kΩ 且 C₁＝C₂＝C₃＝0.1 nF，則振盪頻率約為多少？R4C₁ C2 C₃ VoR₁ R₂ R3",
+   "q": "如圖振盪器電路中，若 R₁＝R₂＝R₃＝1 kΩ、R₄＝29 kΩ 且 C₁＝C₂＝C₃＝0.1 nF，則振盪頻率約為多少？",
    "o": [
     "450 kHz",
     "550 kHz",

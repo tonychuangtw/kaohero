@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b024'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "使用4對1多工器（multiplexer）來實現布林函數 A B C + A B C + ABC + ABC 時，則下列何者是正確的電路？A. B.C. D.",
+   "q": "使用4對1多工器（multiplexer）來實現布林函數 A B C + A B C + ABC + ABC 時，則下列何者是正確的電路？",
    "o": [
     "",
     "",

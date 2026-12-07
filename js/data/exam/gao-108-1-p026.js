@@ -219,7 +219,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p026'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列各節點排序中，何者是下圖 graph 的 topological order？c ＿＿＿ g ＿＿＿ ka ＿＿＿ e ＿＿＿ ib d ＿＿＿ f h j",
+   "q": "下列各節點排序中，何者是下圖 graph 的 topological order？",
    "o": [
     "c, a, b, d, f, e, g, i, h, k, j",
     "a, b, c, d, g, e, f, k, j, i,h",

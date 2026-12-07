@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於咬翼片（bite-wing film）所使用之接受器裝置（receptor-holding device）？A.B.C.D.",
+   "q": "下列何者不屬於咬翼片（bite-wing film）所使用之接受器裝置（receptor-holding device）？",
    "o": [
     "",
     "",

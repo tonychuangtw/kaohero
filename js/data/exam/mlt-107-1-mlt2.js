@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "如圖示，有核細胞的名稱分別為何？① ②",
+   "q": "如圖示，有核細胞的名稱分別為何？",
    "o": [
     "①eosinophil②basophil",
     "①eosinophil②neutrophil",

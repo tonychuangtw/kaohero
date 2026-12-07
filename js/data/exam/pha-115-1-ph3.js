@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "一藥品裸錠以 cellulose acetate phthalate 包衣後，於 pH 1.2 的媒液中進行溶離試驗，其結果最可能是下列何圖？A.B.C.D.",
+   "q": "一藥品裸錠以 cellulose acetate phthalate 包衣後，於 pH 1.2 的媒液中進行溶離試驗，其結果最可能是下列何圖？",
    "o": [
     "",
     "",
@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "某藥品經靜脈注射後，如圖示遵循二室開放模式並以一階次從中央室排除，其血中藥品濃度變化可表示為 Cp-αt -βt＝Ae ＋Be （t 為時間），下列敘述何者錯誤？A.B.C.D.",
+   "q": "某藥品經靜脈注射後，如圖示遵循二室開放模式並以一階次從中央室排除，其血中藥品濃度變化可表示為 Cp-αt -βt＝Ae ＋Be （t 為時間），下列敘述何者錯誤？",
    "o": [
     "",
     "",

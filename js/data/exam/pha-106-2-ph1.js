@@ -624,7 +624,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為benzodiazepine（BZ）受體致效劑？A.B.C.D.",
+   "q": "下列何者為benzodiazepine（BZ）受體致效劑？",
    "o": [
     "",
     "",
@@ -682,7 +682,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "何者不是indomethacin的代謝物？A.B.C.D.",
+   "q": "何者不是indomethacin的代謝物？",
    "o": [
     "",
     "",
@@ -882,7 +882,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是第二代的抗精神病藥物？A.B.C.D.",
+   "q": "下列何者是第二代的抗精神病藥物？",
    "o": [
     "",
     "",
@@ -926,7 +926,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是methadone的活性代謝物？A.B.C.D.",
+   "q": "下列何者不是methadone的活性代謝物？",
    "o": [
     "",
     "",
@@ -942,7 +942,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為鴉片類止瀉劑？A.B.C.D.",
+   "q": "下列何者為鴉片類止瀉劑？",
    "o": [
     "",
     "",

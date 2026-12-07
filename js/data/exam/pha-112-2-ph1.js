@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個失智症用藥，不屬於cholinesterase抑制劑？A.B.C.D.",
+   "q": "下列那一個失智症用藥，不屬於cholinesterase抑制劑？",
    "o": [
     "",
     "",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列何者抗精神疾症的活性最低？A.B.C.D.",
+   "q": "下列何者抗精神疾症的活性最低？",
    "o": [
     "",
     "",
@@ -824,7 +824,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為spironolactone的主要活性代謝產物？A.B.C.D.",
+   "q": "下列何者為spironolactone的主要活性代謝產物？",
    "o": [
     "",
     "",
@@ -967,7 +967,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為降血糖第一線用藥？A.B.C.D.",
+   "q": "下列何者為降血糖第一線用藥？",
    "o": [
     "",
     "",
@@ -1054,7 +1054,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是pyrazinamide的活性代謝物？A.B.C.D.",
+   "q": "下列何者是pyrazinamide的活性代謝物？",
    "o": [
     "",
     "",
@@ -1070,7 +1070,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是osimertinib（結構如下圖）最有效的活性代謝物？A.B.C.D.",
+   "q": "下列何者是osimertinib（結構如下圖）最有效的活性代謝物？",
    "o": [
     "",
     "",
@@ -1086,7 +1086,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是廣效型抗病毒藥， 對DNA與RNA病毒均有效？A.B.C.D.",
+   "q": "下列何者是廣效型抗病毒藥， 對DNA與RNA病毒均有效？",
    "o": [
     "",
     "",
@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "Raltegravir結構中，標示紅色的基團，何者可與鎂離子螯合而抑制integrase？A.B.C.D.",
+   "q": "Raltegravir結構中，標示紅色的基團，何者可與鎂離子螯合而抑制integrase？",
    "o": [
     "",
     "",

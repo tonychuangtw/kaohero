@@ -50,7 +50,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物經脫水反應（dehydration）後會得到幾個同分異構物產物？CH₃ CH₃CH₂CHCH₂CCH₂CH₃ CH₃ OH",
+   "q": "下列化合物經脫水反應（dehydration）後會得到幾個同分異構物產物？",
    "o": [
     "2",
     "3",
@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物中那一組氫在氫核磁共振光譜上( H-NMR)的化學位移值(δ)最小？H3C CH2OCH2CH3① 2② ③ 3 4④",
+   "q": "下列化合物中那一組氫在氫核磁共振光譜上( H-NMR)的化學位移值(δ)最小？",
    "o": [
     "①",
     "②",
@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "請選出下列化學反應的主要產物？OCH3CClO2N CH2AlCl3O2 N CH2 O2 N CH2A. B.O OO2N CH2 OC. D. O2 N CH2O",
+   "q": "請選出下列化學反應的主要產物？",
    "o": [
     "",
     "",
@@ -165,7 +165,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "請選出下列化學反應（ *C 代表 14C）的主要產物？O *CH2CH CH2 200°CCH2CH *CH2 *CH CH CH2 2A. B.OH OH*CH CHCH *CH CHCH3 3C. D.OH OH",
+   "q": "請選出下列化學反應（ *C 代表 14C）的主要產物？",
    "o": [
     "",
     "",
@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物結構為：1. HBrH 2. Mg, THFH 3. CO2, H+？CH3 OOH COOH COOHA. B. COOH C. D.",
+   "q": "下列反應的主要產物結構為：1. HBrH 2. Mg, THFH 3. CO2, H+？",
    "o": [
     "",
     "",
@@ -325,7 +325,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列反應中，主要產物分子為：Br KOHCH3 + ?NHCH3NA. B.CH3NHCH3 BrNC. H D. CH3NH",
+   "q": "下列反應中，主要產物分子為：Br KOHCH3 + ?",
    "o": [
     "",
     "",

@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物何者為檳榔（areca）的主要活性生物鹼？A.B.C.D.",
+   "q": "下列化合物何者為檳榔（areca）的主要活性生物鹼？",
    "o": [
     "",
     "",

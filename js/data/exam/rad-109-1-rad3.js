@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "PET影像掃描有以下幾種模式：blank（B）scan、emission（E）scan、transmission（T）scan、normalization（N）scan，下列何者是衰減校正因子（ACF）的公式？A.B.C.D.",
+   "q": "PET影像掃描有以下幾種模式：blank（B）scan、emission（E）scan、transmission（T）scan、normalization（N）scan，下列何者是衰減校正因子（ACF）的公式？",
    "o": [
     "",
     "",

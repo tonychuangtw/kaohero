@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "何者不是下圖的子圖（Subgraph）？A. B. C. D. 33 4 22 2 24 11 3 44 1",
+   "q": "何者不是下圖的子圖（Subgraph）？",
    "o": [
     "",
     "",

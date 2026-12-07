@@ -183,7 +183,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a017'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "請利用複數積分決定 −∞ ∫ (1+ x ) 之值為何？2 33π 3π 3π 3πA. B. C. D.2 4 6 8",
+   "q": "請利用複數積分決定 −∞ ∫ (1+ x ) 之值為何？",
    "o": [
     "",
     "",
@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a017'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列那個函數（t 為獨立變數）無拉氏轉換（Laplace transform）？t 1 sin t 1A. B. C. D.π πt t t",
+   "q": "下列那個函數（t 為獨立變數）無拉氏轉換（Laplace transform）？",
    "o": [
     "",
     "",

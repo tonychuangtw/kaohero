@@ -182,7 +182,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raia009'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "根 據 微 分 方 程 式 (sin x cos x − xy 2 )dx + y (1 − x 2 )dy = 0 及 其 初 始 條 件 y(0)=4 ， 請 問 下 列 何 者 為 y 2 之計算結果？2 − cos x 4 − sin x 8 − cos 2 x 16 − sin 2 xA. B. C. D.1− x 1− x 1− x2 1− x23s − 1",
+   "q": "根 據 微 分 方 程 式 (sin x cos x − xy 2 )dx + y (1 − x 2 )dy = 0 及 其 初 始 條 件 y(0)=4 ， 請 問 下 列 何 者 為 y 2 之計算結果？",
    "o": [
     "",
     "",
@@ -226,7 +226,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raia009'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "假設微分方程式 y\"− xy '+e 2 x y = 8 ，其中 y (0) = 1 且 y ' (0) = 2 ，若 y ( x) = ∑ a n x n 為此微分方程式之級數解，n =0求 a1 + a 2 + a3 的值為何？7 13 31 37A. B. C. D.2 2 6 6",
+   "q": "假設微分方程式 y\"− xy '+e 2 x y = 8 ，其中 y (0) = 1 且 y ' (0) = 2 ，若 y ( x) = ∑ a n x n 為此微分方程式之級數解，n =0求 a1 + a 2 + a3 的值為何？",
    "o": [
     "",
     "",

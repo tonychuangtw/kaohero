@@ -107,7 +107,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e029'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "有一矽雙極性接面電晶體（Si-BJT）電路及輸入接腳 v i1、v i2 的電壓波形如圖所示，V CC = 5 V，R1 = R2 = 1 kΩ，R3 = R4 = 100 Ω，CL = 5 μF，電晶體電流增益 βQ1 = βQ2 = 100。試研判電晶體 Q1 在時間點 0 最可能的工作模式：VCCQ2 5Vvi1 R2R4vo ~4V ~2V 0Vvi10 t1 T t2CL tQ1 R1vi2R3 vi2 ~2V 0V ~4V 5V0 t1 T t2 t",
+   "q": "有一矽雙極性接面電晶體（Si-BJT）電路及輸入接腳 v i1、v i2 的電壓波形如圖所示，V CC = 5 V，R1 = R2 = 1 kΩ，R3 = R4 = 100 Ω，CL = 5 μF，電晶體電流增益 βQ1 = βQ2 = 100。試研判電晶體 Q1 在時間點 0 最可能的工作模式：",
    "o": [
     "飽和模式（Saturation mode）",
     "線性模式（Linear mode）",
@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e029'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為韋恩電橋振盪器（Wien-Bridge oscillator），已知 R = 10 kΩ 和 C = 16 nF，試求振盪頻率fo 約為多少？ R₂",
+   "q": "如圖所示為韋恩電橋振盪器（Wien-Bridge oscillator），已知 R = 10 kΩ 和 C = 16 nF，試求振盪頻率fo 約為多少？",
    "o": [
     "1 kHz",
     "2 kHz",

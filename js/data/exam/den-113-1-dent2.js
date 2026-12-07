@@ -135,7 +135,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為神經鞘瘤（neurilemoma）之病理特徵？A.B.C.D.",
+   "q": "下列何者為神經鞘瘤（neurilemoma）之病理特徵？",
    "o": [
     "",
     "",
@@ -897,7 +897,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何類細菌是口腔牙菌斑的先驅菌（pioneer dwellers）？ Streptococci PrevotellaActinomyces PorphyromonasA.B.C.D.",
+   "q": "下列何類細菌是口腔牙菌斑的先驅菌（pioneer dwellers）？",
    "o": [
     "",
     "",

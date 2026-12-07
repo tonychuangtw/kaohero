@@ -992,7 +992,7 @@ window.APP_EXAM_PAPERS['dtt-103-2-dtt3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "牙鉤置放的位置也會影響固位力（retention force），如附圖所示的缺牙狀況在缺牙區支柱牙前後各製作一個環周牙鉤（circumferential clasp），假設同一個牙齒上牙鉤製作的所有條件（材質、長度、漸細等）都一樣時，那一個設計的固位力（retention force）會最佳？A. B.C. D.",
+   "q": "牙鉤置放的位置也會影響固位力（retention force），如附圖所示的缺牙狀況在缺牙區支柱牙前後各製作一個環周牙鉤（circumferential clasp），假設同一個牙齒上牙鉤製作的所有條件（材質、長度、漸細等）都一樣時，那一個設計的固位力（retention force）會最佳？",
    "o": [
     "",
     "",

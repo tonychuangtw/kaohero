@@ -977,7 +977,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph3'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "若V為代謝速率，C為藥物濃度，KM為藥物與代謝酵素的親合常數，Vmax為代謝最大反應速率，下列關於Michaelis-Menten equation之敘述何者錯誤？A.B.C.D.",
+   "q": "若V為代謝速率，C為藥物濃度，KM為藥物與代謝酵素的親合常數，Vmax為代謝最大反應速率，下列關於Michaelis-Menten equation之敘述何者錯誤？",
    "o": [
     "",
     "",

@@ -753,7 +753,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "洋甘菊（Chamomile）已成為常用花草茶之一，下列何者為 guaianolide 倍半萜類成分 matricin 之結構？A.B.C.D.",
+   "q": "洋甘菊（Chamomile）已成為常用花草茶之一，下列何者為 guaianolide 倍半萜類成分 matricin 之結構？",
    "o": [
     "",
     "",

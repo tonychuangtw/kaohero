@@ -712,7 +712,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "阿片類鎮痛藥tramadol，其結構為何？A.B.C.D.",
+   "q": "阿片類鎮痛藥tramadol，其結構為何？",
    "o": [
     "",
     "",
@@ -872,7 +872,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於oxicam的結構？A.B.C.D.",
+   "q": "下列何者屬於oxicam的結構？",
    "o": [
     "",
     "",
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是leflunomide的活性代謝物（active metabolite）？A.B.C.D.",
+   "q": "下列何者是leflunomide的活性代謝物（active metabolite）？",
    "o": [
     "",
     "",
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於非核苷反轉錄酶抑制劑（nonnucleoside reverse transcriptase inhibitors;NNRTIs）？A.B.C.D.",
+   "q": "下列何者屬於非核苷反轉錄酶抑制劑（nonnucleoside reverse transcriptase inhibitors;NNRTIs）？",
    "o": [
     "",
     "",

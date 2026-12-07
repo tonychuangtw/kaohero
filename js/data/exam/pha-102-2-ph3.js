@@ -832,7 +832,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph3'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列圖中，何者屬於零階次反應（zero-order reaction）？A.B.C.D.",
+   "q": "下列圖中，何者屬於零階次反應（zero-order reaction）？",
    "o": [
     "",
     "",

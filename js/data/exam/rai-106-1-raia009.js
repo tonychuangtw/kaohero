@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raia009'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "設A = ⎢ ⎥ ，試求 A 的簡化列梯形式（reduced row echelon form）：⎣ 4 − 2 1⎦⎡ 1⎤ ⎡ 1⎤ ⎡ 2⎤⎢1 0 − 2 ⎥ ⎡1 0 − 1 ⎤ ⎢1 0 − 3 ⎥ ⎢1 0 − 3 ⎥",
+   "q": "設A = ⎢ ⎥ ，試求 A 的簡化列梯形式（reduced row echelon form）：",
    "o": [
     "",
     "",
@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raia009'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "求 f (t) = t sin(at) 之拉氏轉換式：2as 2as 2a 2 s 2 2asA. B. C. D.( s + a) 2 (s + a 2 ) 4(s 2 + a 2 ) 2 (s + a 2 ) 23s 2 − s + 8",
+   "q": "求 f (t) = t sin(at) 之拉氏轉換式：",
    "o": [
     "",
     "",

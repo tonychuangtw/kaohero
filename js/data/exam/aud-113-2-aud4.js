@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['aud-113-2-aud4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "所謂的脈衝寬度（pulse width）是指下圖何位置？②④③①",
+   "q": "所謂的脈衝寬度（pulse width）是指下圖何位置？",
    "o": [
     "①",
     "②",

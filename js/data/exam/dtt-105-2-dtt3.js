@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['dtt-105-2-dtt3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "附圖為上顎缺牙的狀況，依照甘迺迪（Kennedy）活動局部義齒分類方法，下列何者正確？A BC D",
+   "q": "附圖為上顎缺牙的狀況，依照甘迺迪（Kennedy）活動局部義齒分類方法，下列何者正確？",
    "o": [
     "圖 A 是 Kennedy Class II Modification 2",
     "圖 B 是 Kennedy Class II Modification 1",

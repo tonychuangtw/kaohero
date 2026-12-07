@@ -282,7 +282,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e029'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，vin 為輸入電壓波形，假設二極體為理想，則其輸出電壓 vout 之波形最有可能為下列何者？ v invoutvinvout voutA. B.vout voutC. D.",
+   "q": "如圖所示之電路，vin 為輸入電壓波形，假設二極體為理想，則其輸出電壓 vout 之波形最有可能為下列何者？",
    "o": [
     "",
     "",
@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e029'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示二極體電路，假設二極體導通電壓 VD0=0.7 V，已知電壓 vs(t)=12 sin(120πt) V、R=2 kΩ。試問輸出電壓 vO 的波形為何？D4A. B.C. D.",
+   "q": "如圖所示二極體電路，假設二極體導通電壓 VD0=0.7 V，已知電壓 vs(t)=12 sin(120πt) V、R=2 kΩ。試問輸出電壓 vO 的波形為何？",
    "o": [
     "",
     "",

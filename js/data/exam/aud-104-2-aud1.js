@@ -1005,7 +1005,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下圖是由耳鏡所觀察到的鼓膜，請問這是那一邊耳朵的鼓膜？Pars flaccidaPosterior foldAnterior foldShort processIncus of malleusUmboManubriumof malleusAnnulusPars tensa Cone of lightTYMPANIC MEMBRANE",
+   "q": "下圖是由耳鏡所觀察到的鼓膜，請問這是那一邊耳朵的鼓膜？",
    "o": [
     "右耳",
     "左耳",

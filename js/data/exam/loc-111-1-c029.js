@@ -221,7 +221,7 @@ window.APP_EXAM_PAPERS['loc-111-1-c029'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "若輸入電壓訊號為 Vin = 12 sin(ωt)V，二極體導通電壓為 0.7 V。下列輸出 Vo 波形圖，何者正確？+VinVo－A. B.C. D.",
+   "q": "若輸入電壓訊號為 Vin = 12 sin(ωt)V，二極體導通電壓為 0.7 V。下列輸出 Vo 波形圖，何者正確？",
    "o": [
     "",
     "",

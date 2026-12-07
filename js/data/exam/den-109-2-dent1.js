@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "牙科文獻上見到國際牙科聯盟（FDI）牙齒編號33，相對於帕瑪氏命名系統（Palmer notation system）應為：A.B.C.D.",
+   "q": "牙科文獻上見到國際牙科聯盟（FDI）牙齒編號33，相對於帕瑪氏命名系統（Palmer notation system）應為：",
    "o": [
     "",
     "",

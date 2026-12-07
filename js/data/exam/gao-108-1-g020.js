@@ -207,7 +207,7 @@ window.APP_EXAM_PAPERS['gao-108-1-g020'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不可能是 y′′ + Ay′ + By = 0 （A 和 B 為常數）的解？B. x2 D. e cos(2x + 3)xA.x C. ex+1∂ 2u 22 ∂ u ∂u 22 ∂ u",
+   "q": "下列何者不可能是 y′′ + Ay′ + By = 0 （A 和 B 為常數）的解？",
    "o": [
     "",
     "",
@@ -237,7 +237,7 @@ window.APP_EXAM_PAPERS['gao-108-1-g020'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "若 f (t ) 之拉普拉斯轉換為 L{ f (t )} = F ( s)，則 L{t * e } 為何，其中符號”*”為迴旋積（convolution）？1 1 1 1A. B. C. 2 D. 2s( s − 2) s( s + 2) s ( s − 2) s ( s + 2)⎧ 0 if − 5 < x < 0 1 5 ⎛ nπ ⎞",
+   "q": "若 f (t ) 之拉普拉斯轉換為 L{ f (t )} = F ( s)，則 L{t * e } 為何，其中符號”*”為迴旋積（convolution）？",
    "o": [
     "",
     "",
@@ -253,7 +253,7 @@ window.APP_EXAM_PAPERS['gao-108-1-g020'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "有一函數 F ( x) = ⎨ ，週期為 10，則傅立葉係數 bn = ∫ F ( x) sin ⎜ x ⎟dx 之值為⎩3 if 0 < x < 5 5 − 5⎝ 5 ⎠何？(1 − cos nπ ) 3(1 − cos nπ )",
+   "q": "有一函數 F ( x) = ⎨ ，週期為 10，則傅立葉係數 bn = ∫ F ( x) sin ⎜ x ⎟dx 之值為⎩3 if 0 < x < 5 5 − 5⎝ 5 ⎠何？",
    "o": [
     "",
     "",
@@ -296,7 +296,7 @@ window.APP_EXAM_PAPERS['gao-108-1-g020'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "某連續隨機變數 X 之值域為[0,1]，密度函數為 f ( x) = 2 x ，試求期望值 E[X]為何？1 1 2A. B. C. D.13 2 3",
+   "q": "某連續隨機變數 X 之值域為[0,1]，密度函數為 f ( x) = 2 x ，試求期望值 E[X]為何？",
    "o": [
     "",
     "",

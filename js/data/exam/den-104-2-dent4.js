@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於下顎垂直型有利性骨折（vertically favorable fracture）？A.B.C.D.",
+   "q": "下列何者屬於下顎垂直型有利性骨折（vertically favorable fracture）？",
    "o": [
     "",
     "",
@@ -978,7 +978,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "如圖，下列何者有正中贅齒（mesiodens）？A.B.C.D.",
+   "q": "如圖，下列何者有正中贅齒（mesiodens）？",
    "o": [
     "",
     "",

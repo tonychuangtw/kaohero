@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['chu-112-1-e029'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示，電晶體 Q1 和 Q2 的臨界電壓（threshold voltage）分別為 Vt1 和 Vt2，若 Vt2 變大且 Vt1 保持不變。 v I = VDD 時，則 v0 將如何變化？VDDQ2Q1v0vI",
+   "q": "如圖所示，電晶體 Q1 和 Q2 的臨界電壓（threshold voltage）分別為 Vt1 和 Vt2，若 Vt2 變大且 Vt1 保持不變。 v I = VDD 時，則 v0 將如何變化？",
    "o": [
     "增大",
     "降低",
@@ -280,7 +280,7 @@ window.APP_EXAM_PAPERS['chu-112-1-e029'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "如圖為一截波電路， Vin = 30sin(ωt)V ，二極體導通時電壓為 0.7 V，下列何者為其輸出波形？RVoD+-Vin12 V12.7 V 30 VA. B.0V0V-12.7 V-30 V12.7 VC. D. 12.7 V 12.7 V0V0V-12.7 V",
+   "q": "如圖為一截波電路， Vin = 30sin(ωt)V ，二極體導通時電壓為 0.7 V，下列何者為其輸出波形？",
    "o": [
     "",
     "",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['chu-112-1-e029'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "圖示電路中場效電晶體之 Vt = 1 V 、 μ n Cox (W/L) = 100 mA/V 2 ，若電晶體在飽和區工作，則電阻 R D 的最大值為何？+3 VRD",
+   "q": "圖示電路中場效電晶體之 Vt = 1 V 、 μ n Cox (W/L) = 100 mA/V 2 ，若電晶體在飽和區工作，則電阻 R D 的最大值為何？",
    "o": [
     "6 kΩ",
     "5 kΩ",

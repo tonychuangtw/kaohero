@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "何者最能代表牙本質（Dentin）與牙釉質（Enamel）受力到破壞的應力－應變曲線？A.B.C.D.",
+   "q": "何者最能代表牙本質（Dentin）與牙釉質（Enamel）受力到破壞的應力－應變曲線？",
    "o": [
     "",
     "",

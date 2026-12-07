@@ -791,7 +791,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列那一血中濃度－時間關係圖，最可能是在口服給與腸溶錠劑後所得？A.B.C.D.",
+   "q": "下列那一血中濃度－時間關係圖，最可能是在口服給與腸溶錠劑後所得？",
    "o": [
     "",
     "",
@@ -1048,7 +1048,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "若V為代謝速率，C為藥物濃度，K 為藥物與代謝酵素的親合常數，VM max為代謝最大反應速率，關於Michaelis-Menten equation之敘述，下列何者正確？A.B.C.D.",
+   "q": "若V為代謝速率，C為藥物濃度，K 為藥物與代謝酵素的親合常數，VM max為代謝最大反應速率，關於Michaelis-Menten equation之敘述，下列何者正確？",
    "o": [
     "",
     "",

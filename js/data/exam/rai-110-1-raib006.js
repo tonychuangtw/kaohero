@@ -284,7 +284,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "圖示為一個二元表示樹（expression tree），下列何者為其前序（Preorder）輸出？+* /– A B CD E",
+   "q": "圖示為一個二元表示樹（expression tree），下列何者為其前序（Preorder）輸出？",
    "o": [
     "+/BC*-DEA",
     "+*-DEABC",

@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['nut-109-1-nut4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "團體膳食為確保食品衛生與安全，其相關管理制度有 HACCP、5S、SSOP、GHP、GMP 等，各制度相互間的關係，下列圖示何者正確？A. B.C. D.",
+   "q": "團體膳食為確保食品衛生與安全，其相關管理制度有 HACCP、5S、SSOP、GHP、GMP 等，各制度相互間的關係，下列圖示何者正確？",
    "o": [
     "",
     "",

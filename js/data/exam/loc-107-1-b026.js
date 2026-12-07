@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個分子的雙鍵不為共軛雙鍵？t-BuA. B. C. D.t-Bu",
+   "q": "下列那一個分子的雙鍵不為共軛雙鍵？",
    "o": [
     "",
     "",
@@ -93,7 +93,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "苯甲醛與 2-丙基胺在 H2 /Ni 的存在下反應可得：OHA. B. NHO HO HNC. N D.H",
+   "q": "苯甲醛與 2-丙基胺在 H2 /Ni 的存在下反應可得：",
    "o": [
     "",
     "",
@@ -138,7 +138,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者具芳族性（Aromaticity）？A. B. C. D.",
+   "q": "下列何者具芳族性（Aromaticity）？",
    "o": [
     "",
     "",
@@ -154,7 +154,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，何者為親電芳香族取代反應（electrophilic aromatic substitution）？NHAc ＿＿＿ NHAcCH3COCl, AlCl3",
+   "q": "下列反應，何者為親電芳香族取代反應（electrophilic aromatic substitution）？",
    "o": [
     "",
     "",
@@ -170,7 +170,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物，何者同時具有 1 級、2 級、3 級及 4 級碳原子的結構？CH3CH3 CH3H3 C CH3A. B. C. D.OHCH3 H3 CO H3C CH3",
+   "q": "下列化合物，何者同時具有 1 級、2 級、3 級及 4 級碳原子的結構？",
    "o": [
     "",
     "",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？1.CH3IN CH2CH3 ？2. Et3N, CH3IH3CH3CA. B. N CH2CH3N CH2CH3H3CCH3C.N CH(CH3)2 D.N CH2CH3CH3",
+   "q": "下列反應的主要產物為何？1.CH3IN CH2CH3 ？",
    "o": [
     "",
     "",
@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為：O- ++ CH2S(CH3)2 ？OH3C OH OSCH3A. B.O OΟ OC. D.HO CH3Ο",
+   "q": "下列反應的主要產物為：O- ++ CH2S(CH3)2 ？",
    "o": [
     "",
     "",

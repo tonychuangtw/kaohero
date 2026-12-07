@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "恆牙左上犬齒在Palmer命名系統中應記為下列何者？A.12B.23C.D.63",
+   "q": "恆牙左上犬齒在Palmer命名系統中應記為下列何者？",
    "o": [
     "",
     "",

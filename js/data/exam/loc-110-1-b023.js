@@ -302,7 +302,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b023'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是二元搜尋樹（Binary search tree）？A. B. C. D.8 8 3 61 5 9 1 5 29 1 5",
+   "q": "下列何者不是二元搜尋樹（Binary search tree）？",
    "o": [
     "",
     "",

@@ -699,7 +699,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為ketamine之活性代謝物？A.B.C.D.",
+   "q": "下列何者為ketamine之活性代謝物？",
    "o": [
     "",
     "",
@@ -715,7 +715,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何者通常不用於鎮靜安眠（sedation-hypnosis）？A.B.C.D.",
+   "q": "下列何者通常不用於鎮靜安眠（sedation-hypnosis）？",
    "o": [
     "",
     "",
@@ -830,7 +830,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列那個鈣離子通道阻斷劑，經靜脈輸注2～4分鐘後，即可產生降血壓活性？A.B.C.D.",
+   "q": "下列那個鈣離子通道阻斷劑，經靜脈輸注2～4分鐘後，即可產生降血壓活性？",
    "o": [
     "",
     "",
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為HMG-CoA還原酶抑制劑活性態之共通結構？A.B.C.D.",
+   "q": "下列何者為HMG-CoA還原酶抑制劑活性態之共通結構？",
    "o": [
     "",
     "",
@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為避孕藥medroxyprogesterone acetate之結構？A.B.C.D.",
+   "q": "下列何者為避孕藥medroxyprogesterone acetate之結構？",
    "o": [
     "",
     "",
@@ -1019,7 +1019,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最不可能為prochlorperazine的代謝物？A.B.C.D.",
+   "q": "下列何者最不可能為prochlorperazine的代謝物？",
    "o": [
     "",
     "",
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是acetaminophen的主要代謝物？A.B.C.D.",
+   "q": "下列何者是acetaminophen的主要代謝物？",
    "o": [
     "",
     "",

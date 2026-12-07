@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "a及b兩圖是液體與固體接觸角（contact angle）測量結果的示意比較圖，下列說明何者正確？(a) (b)",
+   "q": "a及b兩圖是液體與固體接觸角（contact angle）測量結果的示意比較圖，下列說明何者正確？",
    "o": [
     "若兩圖中液體皆為水，固體表面能（surface energy）：a大於b",
     "若兩圖中液體皆為水，固體潤濕性（wetting）：b較差",

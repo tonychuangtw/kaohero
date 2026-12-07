@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "使用 ABR 做聽力閾值評估，一次只能用一種刺激音，如果兩耳同時用相同音量的 click 刺激，記錄的 ABR 結果如下圖，下列敘述何者正確？ 〔μV/div〕",
+   "q": "使用 ABR 做聽力閾值評估，一次只能用一種刺激音，如果兩耳同時用相同音量的 click 刺激，記錄的 ABR 結果如下圖，下列敘述何者正確？",
    "o": [
     "ABR 在 30 dB nHL 有反應，表示兩耳 ABR 閾值都約 30 dB nHL",
     "ABR 在 30 dB nHL 有反應，表示至少有一耳 ABR 閾值約 30 dB nHL",
@@ -1011,7 +1011,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "2.5 歲男童出生時因黃疸（hyperbilirubinemia）換血（exchange blood），有腦性麻痺史（cerebral palsy）。因被父母懷疑聽力不良而求診。行為聽力檢查反應無法確定（inconclusive）。鼓室圖兩側 type A，但兩耳同側聽反射消失。TEOAE、click ABR 的結果如下圖。請問根據病史及檢查，該病童的臨床診斷最有可能是下列何者？-0.5μV30 ms 15 ms",
+   "q": "2.5 歲男童出生時因黃疸（hyperbilirubinemia）換血（exchange blood），有腦性麻痺史（cerebral palsy）。因被父母懷疑聽力不良而求診。行為聽力檢查反應無法確定（inconclusive）。鼓室圖兩側 type A，但兩耳同側聽反射消失。TEOAE、click ABR 的結果如下圖。請問根據病史及檢查，該病童的臨床診斷最有可能是下列何者？",
    "o": [
     "兩耳積液性中耳炎（otitis media with effusion）",
     "兩耳聽神經病變（acoustic neuropathy/dyssynchrony）",

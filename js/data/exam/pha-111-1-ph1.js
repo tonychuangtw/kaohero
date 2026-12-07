@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何者 mu 受體致效劑之中樞鎮痛活性最低？A.B.C.D.",
+   "q": "下列何者 mu 受體致效劑之中樞鎮痛活性最低？",
    "o": [
     "",
     "",
@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是 almotriptan 常見的代謝物？A.B.C.D.",
+   "q": "下列何者不是 almotriptan 常見的代謝物？",
    "o": [
     "",
     "",
@@ -939,7 +939,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 nateglinide 之主要代謝物？A.B.C.D.",
+   "q": "下列何者為 nateglinide 之主要代謝物？",
    "o": [
     "",
     "",
@@ -969,7 +969,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "腎上腺皮質素類藥物結構，通常具下列何種骨架？A.B.C.D.",
+   "q": "腎上腺皮質素類藥物結構，通常具下列何種骨架？",
    "o": [
     "",
     "",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 diclofenac 的主要代謝物？A.B.C.D.",
+   "q": "下列何者為 diclofenac 的主要代謝物？",
    "o": [
     "",
     "",
@@ -1057,7 +1057,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何者具有穩定之分子內氫鍵，可形成適當的 U 型構型，提高對 anaplastic lymphoma kinase（ALK）親和力？A.B.C.D.",
+   "q": "下列何者具有穩定之分子內氫鍵，可形成適當的 U 型構型，提高對 anaplastic lymphoma kinase（ALK）親和力？",
    "o": [
     "",
     "",
@@ -1144,7 +1144,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 ifosfamide 的結構？A.B.C.D.",
+   "q": "下列何者為 ifosfamide 的結構？",
    "o": [
     "",
     "",

@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "如圖振幅限制器（Limiter）電路，U1 為理想運算放大器，假設二極體導通電壓 VD0 = 0.7 V。已知 V = 15 V、R1 = 40 kΩ、Rf = 60 kΩ、R2 = 9 kΩ、R3 = 3 kΩ、R4 = 3 kΩ、R5 = 9 kΩ。對於輸出與輸 入電壓之間的轉移特性，下列曲線何者較正確？ +V",
+   "q": "如圖振幅限制器（Limiter）電路，U1 為理想運算放大器，假設二極體導通電壓 VD0 = 0.7 V。已知 V = 15 V、R1 = 40 kΩ、Rf = 60 kΩ、R2 = 9 kΩ、R3 = 3 kΩ、R4 = 3 kΩ、R5 = 9 kΩ。對於輸出與輸 入電壓之間的轉移特性，下列曲線何者較正確？",
    "o": [
     "R2",
     "R3",
@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "圖示電路中場效電晶體 FET 之 Vt = -1 V、μPCox(W/L) = 0.5 mA/V²，若電壓 VD 為 3 V，則電阻 RD 應為若干 kΩ？ +5V",
+   "q": "圖示電路中場效電晶體 FET 之 Vt = -1 V、μPCox(W/L) = 0.5 mA/V²，若電壓 VD 為 3 V，則電阻 RD 應為若干 kΩ？",
    "o": [
     "4",
     "6",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "圖為單端輸出差動放大器（Differential Amplifier）。其中 RE = 4.3 kΩ，RC1 = RC2 = RE/2，VCC = -VEE = 5 V，電晶體的 β 為 100，放大器的輸入共模（Common Mode）電壓為 0 V。則差動放大器的共模電壓增益（Common Mode Voltage Gain）約為：VCC",
+   "q": "圖為單端輸出差動放大器（Differential Amplifier）。其中 RE = 4.3 kΩ，RC1 = RC2 = RE/2，VCC = -VEE = 5 V，電晶體的 β 為 100，放大器的輸入共模（Common Mode）電壓為 0 V。則差動放大器的共模電壓增益（Common Mode Voltage Gain）約為：",
    "o": [
     "1.0",
     "0.5",
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，若 MOSFET 操作在飽和區（Saturation Region），下列何種方式無法提升放大器之單一增益頻寬（Unity Gain Bandwidth）？VDD",
+   "q": "如圖所示之電路，若 MOSFET 操作在飽和區（Saturation Region），下列何種方式無法提升放大器之單一增益頻寬（Unity Gain Bandwidth）？",
    "o": [
     "降低 C 值",
     "降低 R 值",
@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "圖中為一共射級架構的放大器電路，考慮其低頻響應，電容 CE 所造成的極點頻率為何？VCC",
+   "q": "圖中為一共射級架構的放大器電路，考慮其低頻響應，電容 CE 所造成的極點頻率為何？",
    "o": [
     "1/CE/rπ",
     "1/ CE/(rπ+(RB||Rsig)/(β+1))",

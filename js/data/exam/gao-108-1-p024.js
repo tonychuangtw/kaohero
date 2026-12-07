@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？H ＿＿＿ Cl ＿＿＿ CO3H?H ＿＿＿ CH2Cl2Cl ＿＿＿ HH ＿＿＿ OHA. ＿＿＿ B.OHH ＿＿＿ HH ＿＿＿ HClC. ＿＿＿ D. ＿＿＿ OH ＿＿＿ Cl ＿＿＿ H",
+   "q": "下列反應的主要產物為何？H ＿＿＿ Cl ＿＿＿ CO3H?",
    "o": [
     "",
     "",
@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列那一化合物與 HNO3/H2SO4 反應速率最緩慢？SO3H H OCH3 BrN CH3A. B. C. D.O",
+   "q": "下列那一化合物與 HNO3/H2SO4 反應速率最緩慢？",
    "o": [
     "",
     "",
@@ -122,7 +122,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列何者具有反芳香族 （anti-aromatic）性質？+A. 2- B. C. D.FeCl3, Cl2",
+   "q": "下列何者具有反芳香族 （anti-aromatic）性質？",
    "o": [
     "",
     "",
@@ -154,7 +154,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "?BrA. B. C. D.",
+   "q": "如圖所示的反應，主要產物為何？（題目見圖）",
    "o": [
     "",
     "",
@@ -170,7 +170,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物分子結構為：NHAcNO2AlCl3, CH3Cl?NHAcNHAc ＿＿＿ NHAc ＿＿＿ NHAcNO2NO2 ＿＿＿ NO2 ＿＿＿ NO2A. ＿＿＿ B. ＿＿＿ C. ＿＿＿ D.CH3 ＿＿＿ H3C ＿＿＿ H3C ＿＿＿ CH3CH3",
+   "q": "下列反應的主要產物分子結構為：NHAcNO2AlCl3, CH3Cl?",
    "o": [
     "",
     "",
@@ -228,7 +228,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，主要產物結構為：1. AlCl3O O O 2. H+, H2O+ ?OOHOHA. B.OOOC. D.O",
+   "q": "下列反應，主要產物結構為：1. AlCl3O O O 2. H+, H2O+ ?",
    "o": [
     "",
     "",
@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，主要產物結構為：Br 1. Mg, THF2. CO2?O 3. H+; H2OBr Br COOHOHA. B. C. D.O COOH O O O O",
+   "q": "下列反應，主要產物結構為：Br 1. Mg, THF2. CO2?",
    "o": [
     "",
     "",
@@ -319,7 +319,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？1.NaNO2, H2SO4?N NH2 2. CuCNA. B. C. D.",
+   "q": "下列反應的主要產物為何？1.NaNO2, H2SO4?",
    "o": [
     "",
     "",

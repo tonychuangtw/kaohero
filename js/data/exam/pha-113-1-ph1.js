@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列那些降血壓藥物可用於治療妊娠性高血壓？ hydralazine methyldopa amlodipinealiskiren propranolol losartanA.B.C.D.",
+   "q": "下列那些降血壓藥物可用於治療妊娠性高血壓？",
    "o": [
     "",
     "",
@@ -840,7 +840,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 digoxin 結構中 C-17 位的取代基？A.B.C.D.",
+   "q": "下列何者為 digoxin 結構中 C-17 位的取代基？",
    "o": [
     "",
     "",
@@ -856,7 +856,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列那個選項中的粗體部分，是 eptifibatide 活性展現的重要結構？A.B.C.D.",
+   "q": "下列那個選項中的粗體部分，是 eptifibatide 活性展現的重要結構？",
    "o": [
     "",
     "",

@@ -79,7 +79,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e029'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "有一以矽材料所製的互補式金氧半場效電晶體（Si-CMOSFET）電路及輸入電壓 vI 的波形如下所示，VDD = 5 V，假設兩個電晶體 QP、QN 的特性參數一致，即通道導通臨界電壓（threshold voltage）的絕⎛W⎞ ⎛W⎞對值均為 | Vth | = 0.5 V，相同的轉導值（transconductance）與幾何參數，亦即 μ n Cox ⎜ ⎟ = μ p C ox ⎜ ⎟ 。⎝ L ⎠n ⎝ L ⎠p試研判下列波形何者最接近輸出電壓 vO 的波形？VDDQPvI vO5VQN~4 V ~2 V 0 VvI0 t1 T t2 tA. B.vO ~0 V ~5 V ~5 V ~0 VvO0 t1 T t2 t 0 t1 T t2 tC. D.~0 V ~0 V vO ~5 V ~5 VvO0 t1 T t2 t 0 t1 T t2 t",
+   "q": "有一以矽材料所製的互補式金氧半場效電晶體（Si-CMOSFET）電路及輸入電壓 vI 的波形如下所示，VDD = 5 V，假設兩個電晶體 QP、QN 的特性參數一致，即通道導通臨界電壓（threshold voltage）的絕⎛W⎞ ⎛W⎞對值均為 | Vth | = 0.5 V，相同的轉導值（transconductance）與幾何參數，亦即 μ n Cox ⎜ ⎟ = μ p C ox ⎜ ⎟ 。⎝ L ⎠n ⎝ L ⎠p試研判下列波形何者最接近輸出電壓 vO 的波形？",
    "o": [
     "",
     "",
@@ -95,7 +95,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e029'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "有一矽雙極性接面電晶體（Si-BJT）電路及輸入接腳 VI1、VI2 的電壓波形如下所示，VCC = 5 V，R1 = R2 = 1 kΩ，R3 = R4 = 100 Ω，CL = 5 μF，電晶體電流增益 βQ1 = βQ2 = 100。試研判電晶體 Q1 的集極電流比較低的時間點：VCCVI1 Q2R4 R2VOVI2 Q1 R CLR35V~4 V ~2 V 0VVI10 t1 T t2 tVI2 ~2 V 0V ~4 V 5V0 t1 T t2 t",
+   "q": "有一矽雙極性接面電晶體（Si-BJT）電路及輸入接腳 VI1、VI2 的電壓波形如下所示，VCC = 5 V，R1 = R2 = 1 kΩ，R3 = R4 = 100 Ω，CL = 5 μF，電晶體電流增益 βQ1 = βQ2 = 100。試研判電晶體 Q1 的集極電流比較低的時間點：",
    "o": [
     "0",
     "t1",
@@ -210,7 +210,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e029'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為由齊納（Zener）二極體 D1 與 D2 所構成截波電路及其輸入信號 vi (t)，D1 與 D2 於順偏時可視為理想，而其在反偏之崩潰電壓分別為 VZ1 = 6 V 與 VZ2 = 4 V，輸出信號 vo(t)的平均值電壓應為多少？vi(t)+ R +8 D1τ 2τt vi(t) vo(t)-8 - D2 -",
+   "q": "如圖所示為由齊納（Zener）二極體 D1 與 D2 所構成截波電路及其輸入信號 vi (t)，D1 與 D2 於順偏時可視為理想，而其在反偏之崩潰電壓分別為 VZ1 = 6 V 與 VZ2 = 4 V，輸出信號 vo(t)的平均值電壓應為多少？",
    "o": [
     "-0.375 V",
     "-0.125 V",
@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e029'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為此二極體電路之轉移函數，假設二極體皆有開啟電壓 VD,on，當電路操作於區域 II 時，D₁ 與 D₂ 的狀態分別為何？D₁ Vout Vin Vout I II IIIR Vin D₂ R",
+   "q": "如圖所示為此二極體電路之轉移函數，假設二極體皆有開啟電壓 VD,on，當電路操作於區域 II 時，D₁ 與 D₂ 的狀態分別為何？",
    "o": [
     "D₁ on, D₂ off",
     "D₁ off, D₂ on",
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e029'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示二極體電路，若所有二極體為理想二極體，則電路中電流 I 為多少？7V3V 1 kΩ I-3 V +4V-5V",
+   "q": "如圖所示二極體電路，若所有二極體為理想二極體，則電路中電流 I 為多少？",
    "o": [
     "-1 mA",
     "0 mA",
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e029'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，其中電晶體之參數為 β = 120，VT = 26 mV，VBE(on) = 0.7 V 且爾利（Early）電壓VA = ∞，求此電路之小信號電壓增益值為何？50 Ωvin vout20 kΩ 10 kΩ 10 kΩ20 kΩ+30 V10 kΩ",
+   "q": "如圖所示之電路，其中電晶體之參數為 β = 120，VT = 26 mV，VBE(on) = 0.7 V 且爾利（Early）電壓VA = ∞，求此電路之小信號電壓增益值為何？",
    "o": [
     "37",
     "47",
@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e029'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路為由理想 OPA 構成的雙穩態振盪器，輸入 vI 為-5 及 1 伏特時都無法改變輸出 vO 的原始儲存值（無論是+12 或-12 V），則電路中的偏壓電源 VR 可能為下列那一電壓值？+12 VVRvOvI1 kΩ 3 kΩ-12 V",
+   "q": "如圖所示電路為由理想 OPA 構成的雙穩態振盪器，輸入 vI 為-5 及 1 伏特時都無法改變輸出 vO 的原始儲存值（無論是+12 或-12 V），則電路中的偏壓電源 VR 可能為下列那一電壓值？",
    "o": [
     "-3 V",
     "0V",
@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e029'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為一直接耦合的串級放大器，兩個電晶體的 β = 100，NPN 電晶體的 VBE,active 與 PNP 電晶體的 VEB,active 均為 0.7 V。計算偏壓電流時可忽略電晶體的基極電流，VT = 25 mV 並忽略爾利效應（Earlyeffect），求小信號增益 vo /vi？+15 V5 kΩ 4.3 kΩ10 kΩC=∞vivo5 kΩ C=∞ 4.3 kΩ 5 kΩ",
+   "q": "如圖所示為一直接耦合的串級放大器，兩個電晶體的 β = 100，NPN 電晶體的 VBE,active 與 PNP 電晶體的 VEB,active 均為 0.7 V。計算偏壓電流時可忽略電晶體的基極電流，VT = 25 mV 並忽略爾利效應（Earlyeffect），求小信號增益 vo /vi？",
    "o": [
     "-100",
     "-200",

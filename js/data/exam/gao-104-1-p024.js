@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p024'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列反應第一步所形成的中間體為何？H OHBH3-THF H2O2, NaOH, H2OCH3 CH3？HA. B. C. D.",
+   "q": "下列反應第一步所形成的中間體為何？H OHBH3-THF H2O2, NaOH, H2OCH3 CH3？",
    "o": [
     "",
     "",
@@ -92,7 +92,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p024'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列何者結構最不穩定？A. B. C. D.",
+   "q": "下列何者結構最不穩定？",
    "o": [
     "",
     "",
@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p024'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個化合物和甲氧鈉 CH3ONa 反應速率最快？Br Br Br BrNO2A. B. C. D.NO2 O2N NO2NO2",
+   "q": "下列那一個化合物和甲氧鈉 CH3ONa 反應速率最快？",
    "o": [
     "",
     "",
@@ -208,7 +208,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p024'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個化合物在酸性條件下水解會得到醛類化合物？O OA. O B. N C. D.CH3 O H O",
+   "q": "下列那一個化合物在酸性條件下水解會得到醛類化合物？",
    "o": [
     "",
     "",
@@ -224,7 +224,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p024'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "醛酮類的化合物在微酸性的水溶液中會有下列的平衡存在：O H+ HO OH+ H2 OR R' R R'下列那一個化合物的平衡最偏向右方？H O OA. B. C. D. HO Cl3C CCl3O",
+   "q": "醛酮類的化合物在微酸性的水溶液中會有下列的平衡存在：O H+ HO OH+ H2 OR R' R R'下列那一個化合物的平衡最偏向右方？",
    "o": [
     "",
     "",
@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p024'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，主要產物分子為：1. Pd/C, H2CN 2. H+3. NaBH4, CH3OH ?ONH2 CNA. B. C. D.NO NH",
+   "q": "下列反應，主要產物分子為：1. Pd/C, H2CN 2. H+3. NaBH4, CH3OH ?",
    "o": [
     "",
     "",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下圖為一個理想積分器電路，假設電容在一開始時無電荷。當一個 +0.25 V 的步級（Step）脈衝接到輸入 vI時，在 t = 1.2 s 時輸出電壓 vO = -5 V，請問電路中 RC 時間常數為何？CRvI -vO+60 ms 70 ms 80 ms 90 ms",
+   "q": "下圖為一個理想積分器電路，假設電容在一開始時無電荷。當一個 +0.25 V 的步級（Step）脈衝接到輸入 vI時，在 t = 1.2 s 時輸出電壓 vO = -5 V，請問電路中 RC 時間常數為何？",
    "o": [
     "",
     "",
@@ -35,7 +35,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "考慮下圖理想運算放大器電路，圖中 R1 = 20 kΩ，R2 = 10 kΩ，R3 = 10 kΩ，RL = 10 kΩ，假設輸入電壓 vI = 5 V，則 i3 為多少？R2R1vI - R3vO+i3RL-0.25 mA 0.25 mA 0.5 mA 1 mA",
+   "q": "考慮下圖理想運算放大器電路，圖中 R1 = 20 kΩ，R2 = 10 kΩ，R3 = 10 kΩ，RL = 10 kΩ，假設輸入電壓 vI = 5 V，則 i3 為多少？",
    "o": [
     "",
     "",
@@ -51,7 +51,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下圖理想運算放大器電路中，若輸入 vI1 = 4 + 0.125 sinωt (V)、vI2 = -4 (V)時輸出 vO = -0.5 sinωt (V)，則下列敘述何者正確？ 100 kΩR1vI1 -vI2 vOR2 +R1 = 10 kΩ，R2 = 10 kΩ R1 = 15 kΩ，R2 = 10 kΩR1 = 20 kΩ，R2 = 15 kΩ R1 = 25 kΩ，R2 = 25 kΩ",
+   "q": "下圖理想運算放大器電路中，若輸入 vI1 = 4 + 0.125 sinωt (V)、vI2 = -4 (V)時輸出 vO = -0.5 sinωt (V)，則下列敘述何者正確？",
    "o": [
     "",
     "",
@@ -151,7 +151,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路，U1 為理想運算放大器。假設二極體導通電壓 VD = 0.7 V。已知電阻 R1 = 1 kΩ、R2 = 2 kΩ、R3 = 1 kΩ、VCC = -5 V。當 vI = 3 V 時，對於輸出電壓 vO，下列敘述何者正確？R3 AVCCR2D1 BR1vI -vO+ U1 D2vO > 2.5 V 0 V < vO ≤ 2.5 V -2.5 V < vO ≤ 0 V vO ≤ -2.5 V",
+   "q": "如圖所示電路，U1 為理想運算放大器。假設二極體導通電壓 VD = 0.7 V。已知電阻 R1 = 1 kΩ、R2 = 2 kΩ、R3 = 1 kΩ、VCC = -5 V。當 vI = 3 V 時，對於輸出電壓 vO，下列敘述何者正確？",
    "o": [
     "",
     "",
@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示二極體電路，假設二極體導通電壓 VD = 0.7 V，已知電壓 vs(t) = 12 sin (120πt) V、R = 2 kΩ。試求輸出電壓 vO 絕對值的最大電壓約為多少？vsvAC D1 D2vORD3 D412 V 11.3 V 10.6 V 9.2 V",
+   "q": "如圖所示二極體電路，假設二極體導通電壓 VD = 0.7 V，已知電壓 vs(t) = 12 sin (120πt) V、R = 2 kΩ。試求輸出電壓 vO 絕對值的最大電壓約為多少？",
    "o": [
     "",
     "",
@@ -199,7 +199,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "有一放大器電路如下圖所示，放大器 U1 為理想運算放大器，其輸出電壓範圍侷限在 +10 V 與 -10 V 之間，二極體 D1、D2 順向電壓均為 0.7 V，電阻 R1、R2、R3 均為 1 kΩ，交流電源 V1 = 5 V，試問節點 C 的輸出電壓 VC 應落在下列何範圍內？R2B D2 D IO2A R1 CU1 D1IO1 2 -+ V1 3- 1 + R35.0 V ≤ VC 4.2 V ≤ VC < 5 V 3.5 V ≤ VC < 4.2 V VC < 3.5 V",
+   "q": "有一放大器電路如下圖所示，放大器 U1 為理想運算放大器，其輸出電壓範圍侷限在 +10 V 與 -10 V 之間，二極體 D1、D2 順向電壓均為 0.7 V，電阻 R1、R2、R3 均為 1 kΩ，交流電源 V1 = 5 V，試問節點 C 的輸出電壓 VC 應落在下列何範圍內？",
    "o": [
     "",
     "",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "如圖示電路，各二極體均為理想二極體，V1 = 5 V，V2 = 10 V，R = 5 kΩ，則電流 I 為多大？V1VOV2R I-5 V0 1 mA 2 mA 3 mA",
+   "q": "如圖示電路，各二極體均為理想二極體，V1 = 5 V，V2 = 10 V，R = 5 kΩ，則電流 I 為多大？",
    "o": [
     "",
     "",
@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，假設二極體導通之壓降為 0.7 V，輸入電壓 vi 為一峰值 10 V 之交流正弦波，試求輸出電壓之最大值為何？ 1 kΩ+ +vi vo- 5V -0.7 V 4.3 V 5.7 V 10.7 V",
+   "q": "如圖所示之電路，假設二極體導通之壓降為 0.7 V，輸入電壓 vi 為一峰值 10 V 之交流正弦波，試求輸出電壓之最大值為何？",
    "o": [
     "",
     "",
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "分析下圖之電路，若 MOSFET 之轉導值 gm = 1 mA/V 且操作於飽和區，忽略元件之輸出阻抗 ro，RS = 1 kΩ，RD = 10 kΩ，Ri = 1 kΩ，試求 Vo / Vi =？VDDRDVoVbRiRS Vi10/3 5 -10/3 -10",
+   "q": "分析下圖之電路，若 MOSFET 之轉導值 gm = 1 mA/V 且操作於飽和區，忽略元件之輸出阻抗 ro，RS = 1 kΩ，RD = 10 kΩ，Ri = 1 kΩ，試求 Vo / Vi =？",
    "o": [
     "",
     "",
@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，假設 MOS 電晶體操作在飽和區， μ nCox = 3 mA/V 2，λ = 0，CGS = 15 pF，CGD = 4 pF2 L且 VGS – VTH = 350 mV，求輸出端之 -3dB 頻率為何？Vin Ri CC1→∞ CC2→∞ VoRS 5 kΩ 4 kΩ-5 V +5 V7.9 MHz 17.9 MHz 27.9 MHz 37.9 MHz",
+   "q": "如圖所示之電路，假設 MOS 電晶體操作在飽和區， μ nCox = 3 mA/V 2，λ = 0，CGS = 15 pF，CGD = 4 pF2 L且 VGS – VTH = 350 mV，求輸出端之 -3dB 頻率為何？",
    "o": [
     "",
     "",
@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "圖示電路中場效電晶體之 Vt = 1 V、μnCox(W/L) = 0.125 mA/V ，若電晶體在飽和區工作，則電阻 RD 的最大值為若干 kΩ？ +5VRD0.5 1 1.5 2",
+   "q": "圖示電路中場效電晶體之 Vt = 1 V、μnCox(W/L) = 0.125 mA/V ，若電晶體在飽和區工作，則電阻 RD 的最大值為若干 kΩ？",
    "o": [
     "",
     "",
@@ -437,7 +437,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "如圖電路為一共源放大器的簡圖，若電晶體之 gm = 0.5 mA/V，VA = ∞，RD = 5 kΩ，則此放大器的輸出電阻Ro 為： +VDDRDvORo+ R- vI i CSI-VSS0 2 kΩ 5 kΩ ∞",
+   "q": "如圖電路為一共源放大器的簡圖，若電晶體之 gm = 0.5 mA/V，VA = ∞，RD = 5 kΩ，則此放大器的輸出電阻Ro 為：",
    "o": [
     "",
     "",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "若 Acm 為差動放大器的共模增益（Common-mode gain），Ad 為其差模增益（Differential-mode gain），其 CMRR（Common-mode rejection ratio）定義為：|Acm/Ad| ＿＿＿ |Ad/Acm| ＿＿＿ Acm/Ad ＿＿＿ Ad/Acm",
+   "q": "若 Acm 為差動放大器的共模增益（Common-mode gain），Ad 為其差模增益（Differential-mode gain），其 CMRR（Common-mode rejection ratio）定義為：",
    "o": [
     "",
     "",
@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為一 BJT 差動對（Differential-Pair）電路。Q1 = Q2，並設工作於主動模式（active-mode）。當VB1 = VB2 = 0 V 時，射極電壓 VE 為何？VCCRC RCQ1 Q2VB1 +-VE + VB1-I-VEE1 10V -0.7 V VCC − × R c − VEE + × R c2 2",
+   "q": "如圖所示為一 BJT 差動對（Differential-Pair）電路。Q1 = Q2，並設工作於主動模式（active-mode）。當VB1 = VB2 = 0 V 時，射極電壓 VE 為何？",
    "o": [
     "",
     "",
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之理想運算放大器振盪電路，R = 10 kΩ，C = 20 nF，當電路振盪時其振盪頻率為何？R2- C C C+ VoR R R125 Hz 225 Hz 325 Hz 425 Hz",
+   "q": "如圖所示之理想運算放大器振盪電路，R = 10 kΩ，C = 20 nF，當電路振盪時其振盪頻率為何？",
    "o": [
     "",
     "",
@@ -515,7 +515,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路，U1 為理想運算放大器。已知電阻 R1= 1 kΩ、R2 = 3 kΩ、R3 = 1 kΩ、R4 = 3 kΩ。當 vI1 = 3 V、vI2 = 2 V 時，試求輸出端 vO 的電壓約為多少？R1 R2vI1 -vI2 + U1 vOR3R43V 1V -1 V -3 V",
+   "q": "如圖所示電路，U1 為理想運算放大器。已知電阻 R1= 1 kΩ、R2 = 3 kΩ、R3 = 1 kΩ、R4 = 3 kΩ。當 vI1 = 3 V、vI2 = 2 V 時，試求輸出端 vO 的電壓約為多少？",
    "o": [
     "",
     "",
@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "試分析下列之全差動式（Fully Differential）放大器電路，若電晶體之轉導值 gm 為 1 mA/V，其電壓增益值Vo + − Vo −約為何？Vi + − Vi − VDD10 kΩ 10 kΩVo+ Vo-20 kΩVi- Vi+Ib5 V/V 10 V/V 20 V/V 30 V/V",
+   "q": "試分析下列之全差動式（Fully Differential）放大器電路，若電晶體之轉導值 gm 為 1 mA/V，其電壓增益值Vo + − Vo −約為何？",
    "o": [
     "",
     "",
@@ -576,7 +576,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "分析下列之電路，若 BJT 操作在順向主動區（forward active region）且轉導值 gm 為 10 mA/V，電晶體之 β = 50。忽略元件之輸出阻抗，試求 RO =？ VCC10 kΩQ2VoQ110 kΩViRO10 kΩ 5 kΩ 3.5 kΩ 0.5 kΩ",
+   "q": "分析下列之電路，若 BJT 操作在順向主動區（forward active region）且轉導值 gm 為 10 mA/V，電晶體之 β = 50。忽略元件之輸出阻抗，試求 RO =？",
    "o": [
     "",
     "",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "圖示電流源電路，已知 IREF = 40 μA，電晶體 Q1 特性與 Q2 完全相同：Vt = 0.5 V、μnCox(W/L) = 20 μA/V2，若電路能正常工作，則電壓 VO 之最小值應為若干伏特？VDDIOIREFVOQ1 Q2+VGS-2.5 2.0 1.5 0.5",
+   "q": "圖示電流源電路，已知 IREF = 40 μA，電晶體 Q1 特性與 Q2 完全相同：Vt = 0.5 V、μnCox(W/L) = 20 μA/V2，若電路能正常工作，則電壓 VO 之最小值應為若干伏特？",
    "o": [
     "",
     "",

@@ -807,7 +807,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為可得自rosin之abietic acid的結構？A.B.C.D.",
+   "q": "下列何者為可得自rosin之abietic acid的結構？",
    "o": [
     "",
     "",

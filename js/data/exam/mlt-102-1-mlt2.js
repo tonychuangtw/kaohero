@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "圖中顯示低倍顯微鏡下的 counting chamber，則每個 large square（A, B, C，或 D）中所涵蓋的體積是多少？A B 1 mmC D",
+   "q": "圖中顯示低倍顯微鏡下的 counting chamber，則每個 large square（A, B, C，或 D）中所涵蓋的體積是多少？",
    "o": [
     "1 mm³",
     "0.1 mm³",

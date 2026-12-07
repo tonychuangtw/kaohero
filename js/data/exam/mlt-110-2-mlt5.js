@@ -1090,7 +1090,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "某大腸癌病人的血液與腫瘤組織的 DNA 以 PCR 放大一個 microsatellite repeat locus 的片段。正常組織的分析圖型如圖示。而腫瘤組織的 PCR 產物經由 DNA sequencer 分析後，發現其有 microsatellite instability 的現象。下列何者是最有可能的分析圖型？A.B.C.D.",
+   "q": "某大腸癌病人的血液與腫瘤組織的 DNA 以 PCR 放大一個 microsatellite repeat locus 的片段。正常組織的分析圖型如圖示。而腫瘤組織的 PCR 產物經由 DNA sequencer 分析後，發現其有 microsatellite instability 的現象。下列何者是最有可能的分析圖型？",
    "o": [
     "",
     "",

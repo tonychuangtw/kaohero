@@ -612,7 +612,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是眼用抗組織胺藥？A.B.C.D.",
+   "q": "下列何者是眼用抗組織胺藥？",
    "o": [
     "",
     "",
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為propylthiouracil之結構？A.B.C.D.",
+   "q": "下列何者為propylthiouracil之結構？",
    "o": [
     "",
     "",
@@ -1084,7 +1084,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列何種prostaglandin可用於避免非固醇抗炎藥（NSAID）造成之胃潰瘍？A.B.C.D.",
+   "q": "下列何種prostaglandin可用於避免非固醇抗炎藥（NSAID）造成之胃潰瘍？",
    "o": [
     "",
     "",

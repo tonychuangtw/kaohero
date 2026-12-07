@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['nur-104-1-nur5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "請依圖示回答 A 與 B 的關係為何？A Ba b c",
+   "q": "請依圖示回答 A 與 B 的關係為何？",
    "o": [
     "同居",
     "離婚",

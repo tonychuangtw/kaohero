@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Eteplirsen 屬 antisense oligonucleotide 類藥物，其結構骨架（backbone）為：A.B.C.D.",
+   "q": "Eteplirsen 屬 antisense oligonucleotide 類藥物，其結構骨架（backbone）為：",
    "o": [
     "",
     "",
@@ -766,7 +766,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬非選擇性β受體抑制劑，且可用於降血壓？A.B.C.D.",
+   "q": "下列何者屬非選擇性β受體抑制劑，且可用於降血壓？",
    "o": [
     "",
     "",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗組織胺對 CNS 的影響最小？A.B.C.D.",
+   "q": "下列何種抗組織胺對 CNS 的影響最小？",
    "o": [
     "",
     "",
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "HIV protease 抑制劑 saquinavir（如下圖），結構中之 transition-state mimic core 為：A.B.C.D.",
+   "q": "HIV protease 抑制劑 saquinavir（如下圖），結構中之 transition-state mimic core 為：",
    "o": [
     "",
     "",

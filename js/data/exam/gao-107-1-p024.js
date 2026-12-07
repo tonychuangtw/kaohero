@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列自由基（radicals）的穩定度大小順序為：CH3I ＿＿＿ II ＿＿＿ III ＿＿＿ IV",
+   "q": "下列自由基（radicals）的穩定度大小順序為：",
    "o": [
     "I > II > III > IV",
     "II > III > I > IV",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與順丁烯二酸酐（maleic anhydride）進行反應的速率最高？O ＿＿＿ O ＿＿＿ Omaleic anhydrideCNA. ＿＿＿ B. ＿＿＿ C. ＿＿＿ D.NC",
+   "q": "下列何者與順丁烯二酸酐（maleic anhydride）進行反應的速率最高？",
    "o": [
     "",
     "",
@@ -121,7 +121,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是芳香族（aromatic）化合物？HNA. N B. C. D.H O N",
+   "q": "下列何者不是芳香族（aromatic）化合物？",
    "o": [
     "",
     "",
@@ -152,7 +152,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "請選出與 NaOCH3 進行芳香族親核取代反應速率最快之化合物：Cl Cl I INO2 NO2A. B. C. D.NO2 NO2",
+   "q": "請選出與 NaOCH3 進行芳香族親核取代反應速率最快之化合物：",
    "o": [
     "",
     "",
@@ -196,7 +196,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列反應所得之產物為何？OHCNCN CNA. CN B. OHOH NHC. D.",
+   "q": "下列反應所得之產物為何？",
    "o": [
     "",
     "",
@@ -228,7 +228,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種羧酸的衍生物與親核試劑的反應活性最高？O O O O OA. B. C. D.R O R R Cl R OR R NH2",
+   "q": "下列那一種羧酸的衍生物與親核試劑的反應活性最高？",
    "o": [
     "",
     "",
@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下圖所示之胺基酸，酸性最高的位置是在那一個位置？OHOOHO NH+ 3",
+   "q": "下圖所示之胺基酸，酸性最高的位置是在那一個位置？",
    "o": [
     "氮原子上的氫",
     "圖左方的羧酸",
@@ -274,7 +274,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "在水溶液中，下列何者鹼性最強？NA. B. C. N D.N N NH",
+   "q": "在水溶液中，下列何者鹼性最強？",
    "o": [
     "",
     "",

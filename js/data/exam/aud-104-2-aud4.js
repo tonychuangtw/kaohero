@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "如下圖，助聽器的輸入-輸出曲線中，其壓縮閾值（compression threshold）落在何處？Output（dB SPL）40 50 60 70 80 90 100 110Input（dB SPL）",
+   "q": "如下圖，助聽器的輸入-輸出曲線中，其壓縮閾值（compression threshold）落在何處？",
    "o": [
     "50 dB SPL",
     "60 dB SPL",
@@ -269,7 +269,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下圖顯示一個助聽器在全開（full on）模式下，分別輸入 90 dB SPL 與 60 dB SPL 的各頻率純音所量測到的曲線。根據 ANSI S3.22 的規範，其 OSPL90 的尖峰與 OSPL90 的高頻平均（high frequencyaverage, HFA）依序為多少？Coupler Output Level（dB SPL）120 60110 90 50Coupler Gain（dB）100 4090 3080 2070 1060 050 -10125 250 500 1,000 2,000 4,000 8,000Frequency（Hz）",
+   "q": "下圖顯示一個助聽器在全開（full on）模式下，分別輸入 90 dB SPL 與 60 dB SPL 的各頻率純音所量測到的曲線。根據 ANSI S3.22 的規範，其 OSPL90 的尖峰與 OSPL90 的高頻平均（high frequencyaverage, HFA）依序為多少？",
    "o": [
     "119 dB SPL；114 dB SPL",
     "85 dB SPL；97 dB SPL",

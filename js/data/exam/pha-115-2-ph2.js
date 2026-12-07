@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列選項中標示的氫，何者化學位移（δ）最大？A.B.C.D.",
+   "q": "下列選項中標示的氫，何者化學位移（δ）最大？",
    "o": [
     "",
     "",
@@ -924,7 +924,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是(－)-cocaine 的化學結構？A.B.C.D.",
+   "q": "下列何者是(－)-cocaine 的化學結構？",
    "o": [
     "",
     "",

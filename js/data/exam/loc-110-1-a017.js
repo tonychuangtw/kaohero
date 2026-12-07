@@ -112,7 +112,7 @@ window.APP_EXAM_PAPERS['loc-110-1-a017'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "微分方程式 y′ + cos( x) y = 1，初始值 y (π ) = A。若 y ( x ) 的級數解為 y ( x) = ∑ an ( x − π )n ，則 a3 為何？n =01 1+ AA.1 B. C.A D.6 2",
+   "q": "微分方程式 y′ + cos( x) y = 1，初始值 y (π ) = A。若 y ( x ) 的級數解為 y ( x) = ∑ an ( x − π )n ，則 a3 為何？",
    "o": [
     "",
     "",
@@ -128,7 +128,7 @@ window.APP_EXAM_PAPERS['loc-110-1-a017'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "函數 f ( x) = e −2 x ， − 1 ≤ x ≤ 1，其傅立葉級數（Fourier series）在 x = −1 時收斂於 A ，在 x = 0 時收斂於 B ，在 x = 1 時收斂於 C 。則 A + B + C 為何？−2 e 2 − e −2 e2 + e−2A. e − e +1B. +1 C. D. e 2 + e −2 + 12 2",
+   "q": "函數 f ( x) = e −2 x ， − 1 ≤ x ≤ 1，其傅立葉級數（Fourier series）在 x = −1 時收斂於 A ，在 x = 0 時收斂於 B ，在 x = 1 時收斂於 C 。則 A + B + C 為何？",
    "o": [
     "",
     "",

@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Naltrexone的結構為何？A.B.C.D.",
+   "q": "Naltrexone的結構為何？",
    "o": [
     "",
     "",
@@ -965,7 +965,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "何者是tolmetin的主要代謝物（major metabolite）？A.B.C.D.",
+   "q": "何者是tolmetin的主要代謝物（major metabolite）？",
    "o": [
     "",
     "",
@@ -1064,7 +1064,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不必經kinase活化為phosphate，即可產生抗病毒活性？A.B.C.D.",
+   "q": "下列何者不必經kinase活化為phosphate，即可產生抗病毒活性？",
    "o": [
     "",
     "",

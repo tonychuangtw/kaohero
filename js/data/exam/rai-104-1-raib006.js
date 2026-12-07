@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "∑下列電路何者為正確利用 2 對 1 多工器（2x1 MUX）實現函數 F ( A, B , C ) = m (1,2 ,4,5) 的方法？A. B. C. D.",
+   "q": "∑下列電路何者為正確利用 2 對 1 多工器（2x1 MUX）實現函數 F ( A, B , C ) = m (1,2 ,4,5) 的方法？",
    "o": [
     "",
     "",
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列各樹狀結構（tree）中，何者是根據各節點（vertices）的數值所建立的 min heap？A. B. C. D.",
+   "q": "下列各樹狀結構（tree）中，何者是根據各節點（vertices）的數值所建立的 min heap？",
    "o": [
     "",
     "",

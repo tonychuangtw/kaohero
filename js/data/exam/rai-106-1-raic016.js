@@ -237,7 +237,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，若 D 為理想二極體，其輸出波形 Vo 為何？ Vi ＋",
+   "q": "如圖所示之電路，若 D 為理想二極體，其輸出波形 Vo 為何？",
    "o": [
     "D",
     "＋R5V12 V",
@@ -267,7 +267,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，假設二極體之壓降為 0.7 V，則此電路之輸入電壓 vin -輸出電壓 vout 之特性曲線最有可能為下列何者？R1vin voutR2A. B.vout voutvin vinC. D.vout voutvin vin",
+   "q": "如圖所示之電路，假設二極體之壓降為 0.7 V，則此電路之輸入電壓 vin -輸出電壓 vout 之特性曲線最有可能為下列何者？",
    "o": [
     "",
     "",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路，U1 為理想運算放大器。假設二極體導通電壓 VD0=0.7 V。已知電阻 R1=1 kΩ、R2=2 kΩ。對於輸出與輸入電壓之間的轉移特性，下列何者正確？R2R1 D1－ vOvI ＋U1 D2A. B.vO vOvI VD0 vIC. D.vO vO-VD0 vI vI",
+   "q": "如圖所示電路，U1 為理想運算放大器。假設二極體導通電壓 VD0=0.7 V。已知電阻 R1=1 kΩ、R2=2 kΩ。對於輸出與輸入電壓之間的轉移特性，下列何者正確？",
    "o": [
     "",
     "",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，其中電晶體之參數為 β=100，VT = 26 mV 且 VBE(on) = 0.7 V，求其小信號輸入電阻Ri 之值為何？ 10 V",
+   "q": "如圖所示之電路，其中電晶體之參數為 β=100，VT = 26 mV 且 VBE(on) = 0.7 V，求其小信號輸入電阻Ri 之值為何？",
    "o": [
     "0.069 kΩ",
     "1.369 kΩ",

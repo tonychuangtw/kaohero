@@ -756,7 +756,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物何者為heroin？A.B.C.D.",
+   "q": "下列化合物何者為heroin？",
    "o": [
     "",
     "",
@@ -970,7 +970,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "何者是diflunisal的結構？A.B.C.D.",
+   "q": "何者是diflunisal的結構？",
    "o": [
     "",
     "",
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "何者是celecoxib的代謝物（metabolite）？A.B.C.D.",
+   "q": "何者是celecoxib的代謝物（metabolite）？",
    "o": [
     "",
     "",
@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "何者是mefenamic acid的代謝物（metabolite）？A.B.C.D.",
+   "q": "何者是mefenamic acid的代謝物（metabolite）？",
    "o": [
     "",
     "",

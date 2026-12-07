@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Somatostatin（結構如下圖）屬環肽，第 7～10 號胺基酸為其必要序列，其半衰期短於 3 分鐘，致應用受限。下列何種結構變化，使半衰期增長至約 100 分鐘？A.B.C.D.",
+   "q": "Somatostatin（結構如下圖）屬環肽，第 7～10 號胺基酸為其必要序列，其半衰期短於 3 分鐘，致應用受限。下列何種結構變化，使半衰期增長至約 100 分鐘？",
    "o": [
     "",
     "",
@@ -808,7 +808,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是μ-antagonist？A.B.C.D.",
+   "q": "下列何者不是μ-antagonist？",
    "o": [
     "",
     "",
@@ -852,7 +852,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 amiodarone 的主要活性代謝物？A.B.C.D.",
+   "q": "下列何者為 amiodarone 的主要活性代謝物？",
    "o": [
     "",
     "",
@@ -910,7 +910,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 irreversible aromatase inhibitor？A.B.C.D.",
+   "q": "下列何者為 irreversible aromatase inhibitor？",
    "o": [
     "",
     "",
@@ -970,7 +970,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物的口服生體可用率最佳？A.B.C.D.",
+   "q": "下列何種藥物的口服生體可用率最佳？",
    "o": [
     "",
     "",
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 Z-sulindac 之結構？A.B.C.D.",
+   "q": "下列何者為 Z-sulindac 之結構？",
    "o": [
     "",
     "",
@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "抗真菌藥 naftifine（結構如下圖），其作用機制為抑制 ergosterol 生合成路徑的那個階段？A.B.C.D.",
+   "q": "抗真菌藥 naftifine（結構如下圖），其作用機制為抑制 ergosterol 生合成路徑的那個階段？",
    "o": [
     "",
     "",

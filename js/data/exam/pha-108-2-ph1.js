@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為triazolam的結構？A.B.C.D.",
+   "q": "下列何者為triazolam的結構？",
    "o": [
     "",
     "",
@@ -765,7 +765,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為clopidogrel的主要活性代謝物？A.B.C.D.",
+   "q": "下列何者為clopidogrel的主要活性代謝物？",
    "o": [
     "",
     "",
@@ -894,7 +894,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為最適合老年人或肝功能不佳患者使用的抗焦慮藥？A.B.C.D.",
+   "q": "下列何者為最適合老年人或肝功能不佳患者使用的抗焦慮藥？",
    "o": [
     "",
     "",
@@ -924,7 +924,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列何者的主要作用標的不是dopamine transporter？A.B.C.D.",
+   "q": "下列何者的主要作用標的不是dopamine transporter？",
    "o": [
     "",
     "",
@@ -968,7 +968,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "(S)-Warfarin抗凝血的效價為(R)-warfarin的四倍以上，下列何者為(S)-warfarin？A.B.C.D.",
+   "q": "(S)-Warfarin抗凝血的效價為(R)-warfarin的四倍以上，下列何者為(S)-warfarin？",
    "o": [
     "",
     "",
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Testosterone的代謝物中，何者androgenic activity最強？A.B.C.D.",
+   "q": "Testosterone的代謝物中，何者androgenic activity最強？",
    "o": [
     "",
     "",
@@ -1072,7 +1072,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列何種prostaglandin可用作墮胎劑？A.B.C.D.",
+   "q": "下列何種prostaglandin可用作墮胎劑？",
    "o": [
     "",
     "",

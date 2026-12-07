@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列二圖中的有核細胞的名稱分別為何？① ②",
+   "q": "下列二圖中的有核細胞的名稱分別為何？",
    "o": [
     "①neutrophil ②lymphocyte",
     "①monocyte ②basophil",

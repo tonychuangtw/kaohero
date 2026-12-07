@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "製備糖衣錠時，依其步驟先後次序，下列何者正確？ waterproofing and sealing coat subcoating smoothingcoloring polishingA.B.C.D.",
+   "q": "製備糖衣錠時，依其步驟先後次序，下列何者正確？",
    "o": [
     "",
     "",

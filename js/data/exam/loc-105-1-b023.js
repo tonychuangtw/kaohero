@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b023'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下圖電路的功能以布林函數（Boolean Function）描述，何者正確？AB ＿＿＿ 0MUXSC",
+   "q": "下圖電路的功能以布林函數（Boolean Function）描述，何者正確？",
    "o": [
     "S = A B + AB C",
     "S = AB",

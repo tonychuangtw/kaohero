@@ -182,7 +182,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "圖示由理想二極體構成電路，若電阻 R 為 0.5 kΩ，則電流 I 為若干 mA？+5V8 RI10 +2V12 +1V vo0V",
+   "q": "圖示由理想二極體構成電路，若電阻 R 為 0.5 kΩ，則電流 I 為若干 mA？",
    "o": [
     "",
     "",
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "分析下圖之電路，若 BJT 操作在順向主動區（forward active region）且轉導值 gm 為 10 mA / V，β=10，RE=1 kΩ，RC=10 kΩ，忽略元件之輸出電阻 ro，試求 vo / vi 約為多少？5 VCCRC15 vovbREvi",
+   "q": "分析下圖之電路，若 BJT 操作在順向主動區（forward active region）且轉導值 gm 為 10 mA / V，β=10，RE=1 kΩ，RC=10 kΩ，忽略元件之輸出電阻 ro，試求 vo / vi 約為多少？",
    "o": [
     "",
     "",
@@ -317,7 +317,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "若下圖電路中之 BJT 電晶體操作於飽和區，下列何種調整方式可讓電晶體進入順向主動區（forward active region）？ VCC",
+   "q": "若下圖電路中之 BJT 電晶體操作於飽和區，下列何種調整方式可讓電晶體進入順向主動區（forward active region）？",
    "o": [
     "減小 VCC",
     "加大 VBRC",
@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之接面場效電晶體（JFET）放大器，已知工作點（Operating Point）閘源極電壓 VGS 為-2.6 V，汲極電流 ID 為 2.6 mA，IDSS 為 8 mA，夾止電壓（Pinch-off Voltage）VP 為-6 V，則此放大器的輸入阻抗 Zi 約為多少？ +20V470 kΩ4.7kΩ680 kΩ1 MΩ VO1.8 MΩ ViZi1kΩ CS680kΩ",
+   "q": "如圖所示之接面場效電晶體（JFET）放大器，已知工作點（Operating Point）閘源極電壓 VGS 為-2.6 V，汲極電流 ID 為 2.6 mA，IDSS 為 8 mA，夾止電壓（Pinch-off Voltage）VP 為-6 V，則此放大器的輸入阻抗 Zi 約為多少？",
    "o": [
     "",
     "",
@@ -362,7 +362,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "圖示雙極性接面電晶體（BJT）電路，電晶體 β = 100，VBE = 0.7 V，當電路處最佳工作點，則電阻RB 約為若干 kΩ？10V460 10kΩICRB3V",
+   "q": "圖示雙極性接面電晶體（BJT）電路，電晶體 β = 100，VBE = 0.7 V，當電路處最佳工作點，則電阻RB 約為若干 kΩ？",
    "o": [
     "",
     "",
@@ -392,7 +392,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "已知一 BJT 電晶體之 β = 100，gm = 0.01 A / V，求圖中電路之 Rin 值？1 kΩ10 kΩ VCC100 kΩ500 kΩ RC=10kΩVORS=10kΩVi Rin",
+   "q": "已知一 BJT 電晶體之 β = 100，gm = 0.01 A / V，求圖中電路之 Rin 值？",
    "o": [
     "",
     "",
@@ -408,7 +408,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "如圖電路所示，若電晶體參數 β = 100，Cμ = 2 pF，Cπ = 6 pF，則其高頻-3dB 頻率約為多少 kHz？20V550 10kΩvovS 10kΩ∞0.5mA",
+   "q": "如圖電路所示，若電晶體參數 β = 100，Cμ = 2 pF，Cπ = 6 pF，則其高頻-3dB 頻率約為多少 kHz？",
    "o": [
     "",
     "",
@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列為一被動式濾波器（Passive filter）。試問此電路轉移函數（Transfer function）T(s)≡VO / Vi 的數學形式為何？V sT(s) ≡ O = a 0Vi ωs 2 + 0 s + ω02QVO 1T(s) ≡ = a0Vi ωs 2 + 0 s + ω02QV sT(s) ≡ O = a 0Vi s + ω0V 1T(s) ≡ O = a 0Vi s + ω0",
+   "q": "下列為一被動式濾波器（Passive filter）。試問此電路轉移函數（Transfer function）T(s)≡VO / Vi 的數學形式為何？",
    "o": [
     "",
     "",
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "圖為單端輸出差動放大器（Differential Amplifier）。其中 RE = 4.3 kΩ，RC1 = RC2 = RE / 2，VCC = -VEE = 5 V，電晶體的 β 為 100，放大器的輸入共模（Common Mode）偏壓為 0 V。則差動放大器的共模拒斥比（Common Mode Rejection Ratio, CMRR）約為？VCCRC1 ＿＿＿ RC2VO+ ＿＿＿ Q1 ＿＿＿ Q2 ＿＿＿ —VI ＿＿＿ VIREVEE",
+   "q": "圖為單端輸出差動放大器（Differential Amplifier）。其中 RE = 4.3 kΩ，RC1 = RC2 = RE / 2，VCC = -VEE = 5 V，電晶體的 β 為 100，放大器的輸入共模（Common Mode）偏壓為 0 V。則差動放大器的共模拒斥比（Common Mode Rejection Ratio, CMRR）約為？",
    "o": [
     "",
     "",
@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "如圖振盪電路，U1 為理想運算放大器，假設二極體導通電壓 VD0 = 0.7 V。已知 V = 15 V、R1 = 10 kΩ、R f = 20.3 kΩ、R2 =3 kΩ、R3 =1 kΩ、R 4 = 1 kΩ、R5 = 3 kΩ。在放大器 U1 正端輸入設有一回授網路，其中 C S = 16 nF、R S = 5 kΩ、C P = 16 nF、R P = 5 kΩ。試求此電路輸出振盪電壓的峰對峰值（peak-to-peak value）約為多少？6V11 V＋V16 V D1 R221 V VAR3R1 RfV— VOV+U1CS RSCP RPR4VBD2R5－V",
+   "q": "如圖振盪電路，U1 為理想運算放大器，假設二極體導通電壓 VD0 = 0.7 V。已知 V = 15 V、R1 = 10 kΩ、R f = 20.3 kΩ、R2 =3 kΩ、R3 =1 kΩ、R 4 = 1 kΩ、R5 = 3 kΩ。在放大器 U1 正端輸入設有一回授網路，其中 C S = 16 nF、R S = 5 kΩ、C P = 16 nF、R P = 5 kΩ。試求此電路輸出振盪電壓的峰對峰值（peak-to-peak value）約為多少？",
    "o": [
     "",
     "",

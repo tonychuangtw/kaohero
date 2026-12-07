@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p026'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "在下圖的 graph 中以 breadth-first traversal 的方式進行探索，何者是可能的節點訪問順序？g ＿＿＿ fc ＿＿＿ a ＿＿＿ d ＿＿＿ ebh ＿＿＿ i ＿＿＿ kj",
+   "q": "在下圖的 graph 中以 breadth-first traversal 的方式進行探索，何者是可能的節點訪問順序？",
    "o": [
     "a, g, d, c, e, b, f, h, i, j, k",
     "a, b, e, f, g, h, d, c, j, i, k",
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p026'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下圖所示邏輯電路中，僅考慮 4 個時序，1 代表高電位，0 代表低電位。當 A 點為 0011 時，且 B 點為 0101 時，則 Y 點之時序為：ABY",
+   "q": "下圖所示邏輯電路中，僅考慮 4 個時序，1 代表高電位，0 代表低電位。當 A 點為 0011 時，且 B 點為 0101 時，則 Y 點之時序為：",
    "o": [
     "0011",
     "0101",

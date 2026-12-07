@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raia011'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列圖形中，請問運輸業某廠商以最大利潤定價法時，價格會訂在那一個價格？$MC ACPa aPb bPcPd cd MRD0 Q0 Q1 Q",
+   "q": "下列圖形中，請問運輸業某廠商以最大利潤定價法時，價格會訂在那一個價格？",
    "o": [
     "Pa",
     "Pb",

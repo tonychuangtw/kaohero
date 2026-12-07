@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "MRI頭部線圈（head coil）所產生的B1磁場單位向量為 ，體線圈（body coil）所產生的B1磁場單位向量為 ，主磁場B0單位向量為 ，則下列何者正確？A.B.C.D.",
+   "q": "MRI頭部線圈（head coil）所產生的B1磁場單位向量為 ，體線圈（body coil）所產生的B1磁場單位向量為 ，主磁場B0單位向量為 ，則下列何者正確？",
    "o": [
     "",
     "",

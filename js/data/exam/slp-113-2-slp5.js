@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下圖為何種語音的聲道模型？NasalOralLaryngeal",
+   "q": "下圖為何種語音的聲道模型？",
    "o": [
     "母音",
     "邊音",

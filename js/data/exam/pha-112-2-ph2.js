@@ -805,7 +805,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是Sumatra benzoin的主要成分？A.B.C.D.",
+   "q": "下列何者是Sumatra benzoin的主要成分？",
    "o": [
     "",
     "",

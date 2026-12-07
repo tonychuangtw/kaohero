@@ -751,7 +751,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列何種化合物被稱為designer heroin？A.B.C.D.",
+   "q": "下列何種化合物被稱為designer heroin？",
    "o": [
     "",
     "",
@@ -781,7 +781,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何者的中樞神經興奮作用最強？A.B.C.D.",
+   "q": "下列何者的中樞神經興奮作用最強？",
    "o": [
     "",
     "",
@@ -797,7 +797,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列抗痙攣藥（spasmolytic drugs）中，何者結構中具呋喃（furan）的官能基？A.B.C.D.",
+   "q": "下列抗痙攣藥（spasmolytic drugs）中，何者結構中具呋喃（furan）的官能基？",
    "o": [
     "",
     "",
@@ -813,7 +813,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "阿片類鎮痛藥dezocine的結構為何？A.B.C.D.",
+   "q": "阿片類鎮痛藥dezocine的結構為何？",
    "o": [
     "",
     "",
@@ -844,7 +844,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與cannabinoid受體的親和力最弱？A.B.C.D.",
+   "q": "下列何者與cannabinoid受體的親和力最弱？",
    "o": [
     "",
     "",
@@ -860,7 +860,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可治療狹心症？A.B.C.D.",
+   "q": "下列何者可治療狹心症？",
    "o": [
     "",
     "",
@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可減少尿酸（uric acid）的生成？A.B.C.D.",
+   "q": "下列何者可減少尿酸（uric acid）的生成？",
    "o": [
     "",
     "",

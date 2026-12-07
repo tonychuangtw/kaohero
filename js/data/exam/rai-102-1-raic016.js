@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電晶體係下列那一種電晶體？S",
+   "q": "如圖所示之電晶體係下列那一種電晶體？",
    "o": [
     "n 通道金氧半場效電晶體（N-MOSFET）",
     "p 通道金氧半場效電晶體（P-MOSFET）",
@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示運算放大器電路，下列敘述何者錯誤？+12V",
+   "q": "如圖所示運算放大器電路，下列敘述何者錯誤？",
    "o": [
     "參考電壓 VREF 為+6V",
     "當輸入電壓 Vi 為 5V，輸出電壓 Vo 約為-12V",
@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "圖示理想二極體電路中，試求輸入電壓 vI 的範圍，在此範圍內，輸出電壓 vO 的值將會隨輸入 vI 之變化而變化，其範圍為： D₁ D₂",
+   "q": "圖示理想二極體電路中，試求輸入電壓 vI 的範圍，在此範圍內，輸出電壓 vO 的值將會隨輸入 vI 之變化而變化，其範圍為：",
    "o": [
     "1V ≤ vI ≤ 4 V",
     "1.5 V ≤ vI ≤ 6 V",
@@ -222,7 +222,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路，齊納二極體的 VZ=5 V，電源 V=15 V，RL=1 kΩ，若齊納二極體容許的最大 IZ 電流 IZmax為 20 mA，則 R 的最小值 Rmin 應為多大？ V",
+   "q": "如圖所示電路，齊納二極體的 VZ=5 V，電源 V=15 V，RL=1 kΩ，若齊納二極體容許的最大 IZ 電流 IZmax為 20 mA，則 R 的最小值 Rmin 應為多大？",
    "o": [
     "200 Ω",
     "300 Ω",
@@ -237,7 +237,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "如圖的共集（CC）放大器（其偏壓未示）。若電晶體的轉導參數為 gm，輸出電阻為 ro，則此放大器的電壓增益約為何？ +VCC",
+   "q": "如圖的共集（CC）放大器（其偏壓未示）。若電晶體的轉導參數為 gm，輸出電阻為 ro，則此放大器的電壓增益約為何？",
    "o": [
     "gmRE",
     "gmRE/(1+gmRE)",
@@ -252,7 +252,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "分析如圖之電路，若 MOSFET 之轉導值 gm=1 mA/V 且操作於飽和區，元件之輸出阻抗 ro=10 kΩ，RD=10 kΩ，RG=10 kΩ，試求 Vo/Ii=？ VDD",
+   "q": "分析如圖之電路，若 MOSFET 之轉導值 gm=1 mA/V 且操作於飽和區，元件之輸出阻抗 ro=10 kΩ，RD=10 kΩ，RG=10 kΩ，試求 Vo/Ii=？",
    "o": [
     "-90/11",
     "-10",
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為一 BJT 差動對（Differential-Pair）電路。Q1= Q2，並設工作於主動模式（active-mode）。則呈現在兩基極端的差動輸入電阻（Differential Input Resistance）Rid 以熱電壓（Thermal Voltage）VT 表示為： ＿＿＿ VCC",
+   "q": "如圖所示為一 BJT 差動對（Differential-Pair）電路。Q1= Q2，並設工作於主動模式（active-mode）。則呈現在兩基極端的差動輸入電阻（Differential Input Resistance）Rid 以熱電壓（Thermal Voltage）VT 表示為：",
    "o": [
     "VT/I",
     "(β+1)VT/I",
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "如圖示電路，電晶體電流放大率 β =100，若 RC=5 kΩ，Re=200 Ω，I=1 mA，則差模輸入阻抗 Rid 約為多少？ VCC",
+   "q": "如圖示電路，電晶體電流放大率 β =100，若 RC=5 kΩ，Re=200 Ω，I=1 mA，則差模輸入阻抗 Rid 約為多少？",
    "o": [
     "400 Ω",
     "500 Ω",
@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示放大器，外接電容為 CC1、CC2 和 CS，MOSFET 的寄生電容為 Cgs 和 Cgd。有關此放大器電路的高頻響應，下列敘述何者正確？VDDRDVoRS CC1 CC2Q1RL+- VsigRG CSI",
+   "q": "如圖所示放大器，外接電容為 CC1、CC2 和 CS，MOSFET 的寄生電容為 Cgs 和 Cgd。有關此放大器電路的高頻響應，下列敘述何者正確？",
    "o": [
     "主要是受外接電容的影響",
     "主要是受 MOSFET 寄生電容的影響",
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "分析如圖之電路，若 MOSFET 之轉導值 gm=1 mA/V 且操作於飽和區，臨界電壓 Vth=1 V，VGS=1.2 V，求 RD=？ 5V",
+   "q": "分析如圖之電路，若 MOSFET 之轉導值 gm=1 mA/V 且操作於飽和區，臨界電壓 Vth=1 V，VGS=1.2 V，求 RD=？",
    "o": [
     "19 kΩ",
     "25 kΩ",

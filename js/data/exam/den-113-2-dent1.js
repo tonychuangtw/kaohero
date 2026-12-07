@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是乳牙齒式（dental formula for primary teeth）的正確表示方法？A.B.C.D.",
+   "q": "下列何者是乳牙齒式（dental formula for primary teeth）的正確表示方法？",
    "o": [
     "",
     "",

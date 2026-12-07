@@ -980,7 +980,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可診斷為牙本質發育不良（dentin dysplasia）？A.B.C.D.",
+   "q": "下列何者可診斷為牙本質發育不良（dentin dysplasia）？",
    "o": [
     "",
     "",
@@ -996,7 +996,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列那一唾液腺攝影圖像可以診斷為涎腺管炎（sialodochitis）？A.B.C.D.",
+   "q": "下列那一唾液腺攝影圖像可以診斷為涎腺管炎（sialodochitis）？",
    "o": [
     "",
     "",
@@ -1012,7 +1012,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何者符合地中海型貧血（thalassemia）之影像學特徵？A.B.C.D.",
+   "q": "下列何者符合地中海型貧血（thalassemia）之影像學特徵？",
    "o": [
     "",
     "",

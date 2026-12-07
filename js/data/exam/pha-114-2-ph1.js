@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列抗體偶聯藥物（ADC）的連接子（linker），何者為 glutathione-sensitive？A.B.C.D.",
+   "q": "下列抗體偶聯藥物（ADC）的連接子（linker），何者為 glutathione-sensitive？",
    "o": [
     "",
     "",
@@ -627,7 +627,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Nusinersen 結構中，含有下列何種已修飾的鹼基（modified base）？A.B.C.D.",
+   "q": "Nusinersen 結構中，含有下列何種已修飾的鹼基（modified base）？",
    "o": [
     "",
     "",
@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最不可能為 naloxone 的代謝物？A.B.C.D.",
+   "q": "下列何者最不可能為 naloxone 的代謝物？",
    "o": [
     "",
     "",
@@ -772,7 +772,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 ethosuximide 之主要代謝物？A.B.C.D.",
+   "q": "下列何者為 ethosuximide 之主要代謝物？",
    "o": [
     "",
     "",
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列 cephalosporins 的前驅藥型式，何者最不易在體內活化？A.B.C.D.",
+   "q": "下列 cephalosporins 的前驅藥型式，何者最不易在體內活化？",
    "o": [
     "",
     "",
@@ -1116,7 +1116,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何種 VEGFR 抑制劑，會導致病患皮膚與體液變黃？A.B.C.D.",
+   "q": "下列何種 VEGFR 抑制劑，會導致病患皮膚與體液變黃？",
    "o": [
     "",
     "",

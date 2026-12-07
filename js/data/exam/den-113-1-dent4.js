@@ -588,7 +588,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "給予患者顯影劑後，進行唾液腺攝影（sialography）檢查，主要可獲得三個不同階段的影像： 腺泡期（acinar phase） 管道期（ductal phase） 排空期（evacuation phase） 其依時間進行所出現影像的順序為：A.B.C.D.",
+   "q": "給予患者顯影劑後，進行唾液腺攝影（sialography）檢查，主要可獲得三個不同階段的影像： 腺泡期（acinar phase） 管道期（ductal phase） 排空期（evacuation phase） 其依時間進行所出現影像的順序為：",
    "o": [
     "",
     "",

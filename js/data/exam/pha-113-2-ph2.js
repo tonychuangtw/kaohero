@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Isotretinoin衍生自維生素A，可用於治療皮膚角質化疾病，下列何者為其結構？A.B.C.D.",
+   "q": "Isotretinoin衍生自維生素A，可用於治療皮膚角質化疾病，下列何者為其結構？",
    "o": [
     "",
     "",
@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為clove oil主要成分eugenol之結構？A.B.C.D.",
+   "q": "下列何者為clove oil主要成分eugenol之結構？",
    "o": [
     "",
     "",

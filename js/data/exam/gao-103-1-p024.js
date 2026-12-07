@@ -82,7 +82,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "苯硫酚磷酸酯（或磷酸三苯硫酯）的結構式為：OHS P O HS P O HO P O S S O P O3 3 3O",
+   "q": "苯硫酚磷酸酯（或磷酸三苯硫酯）的結構式為：",
    "o": [
     "",
     "",
@@ -114,7 +114,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物的氫核磁共振光譜中，那一組氫核的譜線分裂最多？OCH3CH2CH2CH2C O CH2 CH3a b c da b c d",
+   "q": "下列化合物的氫核磁共振光譜中，那一組氫核的譜線分裂最多？",
    "o": [
     "",
     "",
@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列水解反應之速率與對位取代基（Y）有密切關連，就取代基 Y 而言，水解速率依序應為：O OOHY C OCH3 Y C O + CH3OHNO2＞Br＞H＞CH3＞OCH3 OCH3＞CH3＞H＞Br＞NO2NO2＞OCH3＞CH3＞H＞Br NO2＞H＞Br＞OCH3＞CH3",
+   "q": "下列水解反應之速率與對位取代基（Y）有密切關連，就取代基 Y 而言，水解速率依序應為：",
    "o": [
     "",
     "",
@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "4-乙醯基苯磺酸（4-acetylbenzenesulfonic acid）的結構式為：O O ＿＿＿ O ＿＿＿ O ＿＿＿ O ＿＿＿ O ＿＿＿ OS O C CH3 ＿＿＿ CH3CH2 ＿＿＿ S OH ＿＿＿ CH3 C ＿＿＿ S OH ＿＿＿ CH3 C ＿＿＿ O S OHO ＿＿＿ O ＿＿＿ O OH ＿＿＿ O",
+   "q": "4-乙醯基苯磺酸（4-acetylbenzenesulfonic acid）的結構式為：",
    "o": [
     "",
     "",
@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是還原反應？OLiAlH4(CH3)2C NCH3 ＿＿＿ (CH3)2CHNHCH3 ＿＿＿ C ＿＿＿ H2NNH2N CH2CH3 ＿＿＿ CH3CH2NH2COO ＿＿＿ H2, Pd ＿＿＿ HH NNH2, HOCH3CH2 C H 2 ＿＿＿ CH3CH2CH3H",
+   "q": "下列何者不是還原反應？",
    "o": [
     "",
     "",
@@ -209,7 +209,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個化合物主要以水合物（hydrate）存在？CCl3CHO O O C6H5CHOCH3CCH2CH3",
+   "q": "下列那一個化合物主要以水合物（hydrate）存在？",
    "o": [
     "",
     "",
@@ -268,7 +268,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "有一化合物，C4H10O，其氫核磁共振光譜（ 1H NMR）吸收訊號： δ = 1.0（雙重峰， 6Η）， 1.5（多重峰， 1Η）， 3.8（雙重峰， 2Η）及 4.4（單峰， 1Η），其結構式為：CH3CH2CH2CH2OH (CH3)2CHCH2OH CH3CH(OH)CH2CH3 (CH3)2CHOCH3",
+   "q": "有一化合物，C4H10O，其氫核磁共振光譜（ 1H NMR）吸收訊號： δ = 1.0（雙重峰， 6Η）， 1.5（多重峰， 1Η）， 3.8（雙重峰， 2Η）及 4.4（單峰， 1Η），其結構式為：",
    "o": [
     "",
     "",
@@ -284,7 +284,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下式所示反應的主要產物為：H2SO4 (催化量)CH3 ＿＿＿ ？CH3OHOCH3 ＿＿＿ OCH3 ＿＿＿ CH3 ＿＿＿ CH3HO ＿＿＿ OCH3 ＿＿＿ HO ＿＿＿ CH3 ＿＿＿ H3CO ＿＿＿ OH ＿＿＿ H3CO ＿＿＿ OH",
+   "q": "下式所示反應的主要產物為：H2SO4 (催化量)CH3 ＿＿＿ ？",
    "o": [
     "",
     "",
@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物何者在與臭氧反應並以 CH3SCH3 處理後產生(OHC)2CH CH2 CH(CHO)2？(HC C)2CH CH2CH(C CH)2(HOH2C)2CH CH2 CH(CH2OH)2Br",
+   "q": "下列化合物何者在與臭氧反應並以 CH3SCH3 處理後產生(OHC)2CH CH2 CH(CHO)2？",
    "o": [
     "",
     "",
@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個環烯化合物在與溴反應時之主產物為 ？Br",
+   "q": "下列那一個環烯化合物在與溴反應時之主產物為 ？",
    "o": [
     "",
     "",

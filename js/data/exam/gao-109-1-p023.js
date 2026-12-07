@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p023'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是SR正反器（SR flip-flop）之激勵表（excitation table）？A. ＿＿＿ B.C. ＿＿＿ D.",
+   "q": "下列何者是SR正反器（SR flip-flop）之激勵表（excitation table）？",
    "o": [
     "",
     "",

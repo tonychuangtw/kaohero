@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "在氫核磁共振譜中，下列標示的H何者的化學位移最大？A.B.C.D.",
+   "q": "在氫核磁共振譜中，下列標示的H何者的化學位移最大？",
    "o": [
     "",
     "",
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "如在achiral D-solvent中測氫核磁共振譜，則下列標記的氫訊號何者為雙重峰（doublet）？A.B.C.D.",
+   "q": "如在achiral D-solvent中測氫核磁共振譜，則下列標記的氫訊號何者為雙重峰（doublet）？",
    "o": [
     "",
     "",

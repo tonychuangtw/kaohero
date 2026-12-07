@@ -237,7 +237,7 @@ window.APP_EXAM_PAPERS['gao-109-1-g020'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "利用拉氏轉換求 ∫ t cos(t )e −2 t dt = ？4 3 3 2A. B. C. D.25 25 23 25e−2 s",
+   "q": "利用拉氏轉換求 ∫ t cos(t )e −2 t dt = ？",
    "o": [
     "",
     "",

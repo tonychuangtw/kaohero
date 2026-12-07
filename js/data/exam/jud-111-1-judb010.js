@@ -252,7 +252,7 @@ window.APP_EXAM_PAPERS['jud-111-1-judb010'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "根據紐曼（Newman）防衛空間的研究，建築物必須要具備特定要素才能有效抑制犯罪，下列何者不是其主張的特定要素？Natural Surveillance） Milieu）Privacy） Territoriality）",
+   "q": "根據紐曼（Newman）防衛空間的研究，建築物必須要具備特定要素才能有效抑制犯罪，下列何者不是其主張的特定要素？",
    "o": [
     "",
     "",
@@ -268,7 +268,7 @@ window.APP_EXAM_PAPERS['jud-111-1-judb010'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者被尊稱為「被害者學之父」？Marvin Wolfgang） ＿＿＿ Benjamin Mendelsohn）Stephen Schafer） ＿＿＿ Von Henting）",
+   "q": "下列何者被尊稱為「被害者學之父」？",
    "o": [
     "",
     "",

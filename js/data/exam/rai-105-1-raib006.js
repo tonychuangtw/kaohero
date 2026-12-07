@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "考慮以陣列（array）實作完滿二元樹（full binary tree），例如下方右圖的陣列（array）儲存左圖的完滿二元樹資料，此二元樹有 3 個階層（level），節點上的數字為陣列的索引值，索引值由 1 開始。則下列敘述何者錯誤？A2 3 1 2 3 4 5 6 7B CA B C D E F G4 5 6 7D E F G",
+   "q": "考慮以陣列（array）實作完滿二元樹（full binary tree），例如下方右圖的陣列（array）儲存左圖的完滿二元樹資料，此二元樹有 3 個階層（level），節點上的數字為陣列的索引值，索引值由 1 開始。則下列敘述何者錯誤？",
    "o": [
     "若二元樹有 12 個階層，則陣列至少要可以儲存 4096 個節點",
     "在陣列上，若一節點的索引值為 1027，其父節點的索引值為 513",
@@ -246,7 +246,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "如下圖所示之最小堆積（min-heap），若此時進行擷取最小鍵值（extract-min），則在動作完成後，對於關鍵值為 7 之節點，其父（parent）節點之關鍵值為何？3 68 5 7",
+   "q": "如下圖所示之最小堆積（min-heap），若此時進行擷取最小鍵值（extract-min），則在動作完成後，對於關鍵值為 7 之節點，其父（parent）節點之關鍵值為何？",
    "o": [
     "3",
     "5",
@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "令圖中邊上的數字即為邊之長度。利用 Prim 演算法尋找下圖之最小生成樹（minimum spanning tree）時，若起始頂點（starting vertex）為節點 f，則第 4 條被加入最小生成樹的邊，其長度為何？ea13 17 1914 c d f11 16b 12 g",
+   "q": "令圖中邊上的數字即為邊之長度。利用 Prim 演算法尋找下圖之最小生成樹（minimum spanning tree）時，若起始頂點（starting vertex）為節點 f，則第 4 條被加入最小生成樹的邊，其長度為何？",
    "o": [
     "11",
     "13",

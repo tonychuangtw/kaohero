@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "顎骨傷口的癒合，造骨細胞（osteoblast）扮演重要角色，它可能源自？ periosteum endosteum circulatingpluripotential mesenchymal cells",
+   "q": "顎骨傷口的癒合，造骨細胞（osteoblast）扮演重要角色，它可能源自？",
    "o": [
     "",
     "",
@@ -951,7 +951,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent4'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最可能為顎骨惡性腫瘤之影像？A.B.C.D.",
+   "q": "下列何者最可能為顎骨惡性腫瘤之影像？",
    "o": [
     "",
     "",
@@ -967,7 +967,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最可能為鎖顱骨成骨不全（cleidocranial dysostosis）之影像？A.B.C.D.",
+   "q": "下列何者最可能為鎖顱骨成骨不全（cleidocranial dysostosis）之影像？",
    "o": [
     "",
     "",
