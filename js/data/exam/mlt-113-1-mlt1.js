@@ -27,7 +27,8 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt1'] = {
     "若QTc = 0.42秒則為QT過長"
    ],
    "a": 0,
-   "fig": "img/q/113020_308_11_1.webp"
+   "fig": "img/q/113020_308_11_1.webp",
+   "note": "⚠ 官方公布答案是 (A)。選項 (B) 的 QT 除以 RR 的立方根，是 Fridericia 校正公式，也是臨床使用的 QTc 算法；較常見的 Bazett 公式則是除以 RR 的平方根。因此 (B) 也有成立的空間。\n兩個公式都要認得：Bazett 用平方根，Fridericia 用立方根。"
   },
   {
    "n": 2,
