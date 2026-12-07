@@ -417,7 +417,8 @@ window.APP_EXAM_PAPERS['cus-109-1-cusc017'] = {
     "MARPOL 公約 Annex Ⅳ",
     "MARPOL 公約 Annex V"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)。SOLAS 公約第 13 章確實是會員國稽核的規定。但國際海事組織 MEPC.246(66) 決議也在 MARPOL 附則 I 到 V 加入符合性查核的規定，同樣在 2016 年 1 月 1 日生效，(C)、(D) 也找得到。\n準備考試請記：SOLAS 看第 13 章，MARPOL 各附則也有對應規定。"
   },
   {
    "n": 30,
