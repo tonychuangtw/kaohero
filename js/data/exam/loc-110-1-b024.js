@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "若布林函數 F ( A, B, C ) = AB + AC ，以正規最小項和（Canonical Sum of Minterms）表示時，其結果為：",
+   "q": "若布林函數 F(A, B, C)=AB+ĀC，以正規最小項和（Canonical Sum of Minterms）表示時，其結果為：",
    "o": [
     "Σm(0, 1, 6, 7)",
     "Σm(1, 2, 5, 6)",

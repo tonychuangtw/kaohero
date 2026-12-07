@@ -481,15 +481,14 @@ window.APP_EXAM_PAPERS['loc-105-1-b024'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "利用卡諾圖（Karnaugh Map）可將 F = x ⋅ y ⋅ z + x ⋅ y ⋅ z + x ⋅ y ⋅ z + x ⋅ y ⋅ z 簡化成下列那一個布林（Boolean）函數？",
+   "q": "利用卡諾圖（Karnaugh Map）可將 F=x̄⋅y⋅z+x⋅ȳ⋅z̄+x⋅y⋅z̄+x⋅y⋅z 簡化成下列那一個布林（Boolean）函數？",
    "o": [
-    "F = y⋅z + x⋅z",
-    "F = x⋅ y⋅z + x⋅ y + z",
-    "F = x⋅z + y⋅z + y⋅z",
-    "F = x⋅ y + x⋅ y⋅z + x⋅ y⋅z"
+    "F=y⋅z+x⋅z̄",
+    "F=x̄⋅y⋅z+x⋅y+z",
+    "F=x̄⋅z+ȳ⋅z̄+y⋅z",
+    "F=x̄⋅ȳ+x⋅y⋅z̄+x⋅y⋅z"
    ],
    "a": 0,
-   "exp": "✅ (A) 四個最小項於卡諾圖上可合併成兩個雙變數項，化簡結果僅剩兩項。\n❌ (B) 仍保留三變數的乘積項，未達最簡。\n❌ (C) 含重複的乘積項，並非最簡式。\n❌ (D) 同樣保留多個三變數項。\n📚 出處：卡諾圖化簡。",
    "fig": "img/q/105180_434_2212_34.webp"
   },
   {

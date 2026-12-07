@@ -21,10 +21,10 @@ window.APP_EXAM_PAPERS['loc-105-1-b023'] = {
    "type": "single",
    "q": "下圖電路的功能以布林函數（Boolean Function）描述，何者正確？",
    "o": [
-    "S = A B + AB C",
-    "S = AB",
-    "S = BC",
-    "S = ABC + A"
+    "S=ĀB+AB̄C",
+    "S=ĀB",
+    "S=BC",
+    "S=ABC+A"
    ],
    "a": 0,
    "fig": "img/q/105180_432_2211_1.webp",

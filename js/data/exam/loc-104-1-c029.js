@@ -569,10 +569,10 @@ window.APP_EXAM_PAPERS['loc-104-1-c029'] = {
    "type": "single",
    "q": "如圖所示之電路，其邏輯函數為下列何者？",
    "o": [
-    "A+ B",
     "A+B",
+    "NOT(A+B)",
     "A⋅B",
-    "A⋅ B"
+    "NOT(A⋅B)"
    ],
    "a": 3,
    "fig": "img/q/104180_513_2114_39.webp",

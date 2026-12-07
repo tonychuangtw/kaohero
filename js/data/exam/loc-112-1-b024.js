@@ -189,10 +189,10 @@ window.APP_EXAM_PAPERS['loc-112-1-b024'] = {
    "type": "single",
    "q": "布林函數 F(A, B, C, D)=Σm(0, 1, 2, 8, 9, 10, 11)，將 F 進行卡諾圖（Karnaugh Map）化簡後，其結果為：",
    "o": [
-    "AB + BC + BCD",
-    "AB + BC + BD",
-    "ABC + BC + BD",
-    "AB + ABC + BD"
+    "AB+BC+BCD",
+    "AB̄+B̄C̄+B̄D̄",
+    "AB̄C+B̄C̄+B̄D̄",
+    "AB̄+ĀB̄C̄+B̄D̄"
    ],
    "a": 1,
    "exp": "✅ (B) 卡諾圖上 m8～m11 合併為 AB'、m0/m1/m8/m9 合併為 B'C'、m0/m2/m8/m10 合併為 B'D'，故 F＝AB'＋B'C'＋B'D'，即本選項所列的三個二變數乘積項。\n❌ (A) 含三變數乘積項，未達最簡。\n❌ (C) 保留了三變數項，可再合併。\n❌ (D) 同樣殘留未化簡的三變數項。\n📚 出處：數位邏輯；卡諾圖化簡。",

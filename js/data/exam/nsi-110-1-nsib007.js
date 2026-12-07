@@ -328,10 +328,10 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "type": "single",
    "q": "根據以下的真值表可以輸出 Y 值，請問那一個是正確的布林代數運算式？",
    "o": [
-    "Y= A + B+ C",
-    "Y= A + BC",
-    "Y= A",
-    "Y= B"
+    "Y=A+B+C",
+    "Y=Ā+BC",
+    "Y=Ā",
+    "Y=B̄"
    ],
    "a": 3,
    "fig": "img/q/110070_952_1605_23.webp",
