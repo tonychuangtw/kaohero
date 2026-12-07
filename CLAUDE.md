@@ -5,6 +5,8 @@
 
 ## 撰寫引擎最高優先規則（2026-11-10 08:37 Tony）
 
+**2026-12-07 現況（主頻道 TG 4769 Tony 選 B）**：exp-worker 停用 codex，改 Claude 訂閱 1 條（`tools/exp-engine.sh claude --par 1`）。codex 週額度 12/11 重置後也不要自己切回，等 Tony 說。
+
 **2026-12-02 更新（TG 1545 Tony「讓claude寫」）**：選擇題 exp-worker 可切 claude（`tools/exp-engine.sh claude`，本機 claude -p、只走訂閱 `CLAUDE_CREDIT=off`，不用 API 贈額）；codex 照舊可用。agy／deepseek／openai 仍擋。司法特考 223 卷起改由 Claude 寫。
 
 本線以後一律由 Codex 撰寫，包含詳解、申論參考與勘誤；使用既有 Codex 訂閱登入，不用 API 贈額、不自動換 Claude／Gemini／DeepSeek。選擇題 exp-worker 固定 codex，brain 負責選題、驗證、提交部署，runner 的 tools/exp-codex.py 逐卷呼叫 Codex，回傳 JSON 再驗證題號完整性。下方較早的 Claude 預設與週五切回規則已被本條取代。舊 exp-batch／note-batch／essay-ref-batch 已停用，其他撰寫由 Codex 線本體處理。

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* exp-next.js — 列出還有「可寫但未寫」詳解的卷，給 exp-worker.sh 挑下一卷用。
    用法：node tools/exp-next.js [--match <pid 正規式>] [--limit N]
-   輸出：每行 "pid 待寫題數 標題"，待上架區的卷依上架順序排最前，其餘 pid 由新到舊（字串倒序：年份大的先）。
+   輸出：每行 "pid 待寫題數 標題"，七天內上架的卷最前，再來是待寫 6 題以上的，零星題最後；各段內依上架順序、其餘 pid 由新到舊（字串倒序：年份大的先）。
    排除：q.exp 已有、q.void 廢題、q.alt、以及 tools/exp-skips.json 記錄過「寫不出來」的題。
    為什麼要有 skips 檔：以前跳過的題只寫在 commit message 裡，worker 每輪都會再挑到同一卷、再問一次模型。
    記進檔案才不會無限重試（2026-09-14 每卷新 session 改制時加）。 */
@@ -34,6 +34,9 @@ try {
     .forEach((g, i) => g.pids.forEach(pid => { rank[pid] = i; }));
 } catch {}
 const rk = pid => (pid in rank ? rank[pid] : 1e9);
-rows.sort((a, b) => rk(a[0]) - rk(b[0]) || (a[0] < b[0] ? 1 : a[0] > b[0] ? -1 : 0));
+// 每卷一次呼叫有固定成本（claude 約 US$0.12～0.27），只剩幾題的卷排最後；七天內要上架的不受影響（2026-12-07）
+const SMALL = 6, SOON = 7;
+const tier = r => (rk(r[0]) < SOON ? 0 : r[1] >= SMALL ? 1 : 2);
+rows.sort((a, b) => tier(a) - tier(b) || rk(a[0]) - rk(b[0]) || (a[0] < b[0] ? 1 : a[0] > b[0] ? -1 : 0));
 (limit ? rows.slice(0, limit) : rows).forEach(r => console.log(r.join(' ')));
 console.error(`剩 ${rows.length} 卷、${rows.reduce((a, b) => a + b[1], 0)} 題`);
