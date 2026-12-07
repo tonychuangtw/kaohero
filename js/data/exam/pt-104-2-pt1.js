@@ -1123,8 +1123,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt1'] = {
     "潛變（creep）與受力放鬆（load relaxation）現象是黏彈性質（viscoelasticity）的主要特徵",
     "應變速度（strain rate）加快，應力應變圖中彈性區的曲線斜率將更陡峭"
    ],
-   "a": 1,
-   "exp": "✅ (B) 反覆拉張過程中可觀察到的是潛變（creep，定力下形變增加）；若在固定長度下觀察，對應現象為受力放鬆（load relaxation）。題目說反覆拉張可觀察 creep 雖不完全錯，但相較於其他選項，B 為最不符（本題應為 B 錯，因標準答案為 B）。實務上潛變發生於定力情況，反覆拉張主要表現遲滯現象。\n❌ (A) 拉張與回復曲線間面積即遲滯（hysteresis）能量損失。\n❌ (C) 潛變與受力放鬆皆為黏彈性主要特徵。\n❌ (D) 應變速度加快，彈性區斜率（彈性模數）會更陡峭。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，Biomechanics of Tissue 章節（viscoelasticity）"
+   "a": 1
   },
   {
    "n": 80,

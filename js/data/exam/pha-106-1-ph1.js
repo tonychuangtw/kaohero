@@ -804,8 +804,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
     "erythropoietin－gonadotropin-releasing hormone",
     "abatacept－tumor necrosis factor"
    ],
-   "a": 2,
-   "exp": "✅ (C) 本題選錯誤者。紅血球生成素是刺激造血的荷爾蒙，與促性腺激素釋放激素（GnRH）完全無關。\n❌ (A) teriparatide 是副甲狀腺素的活性片段。\n❌ (B) pegvisomant 是生長激素受體拮抗劑，屬生長激素相關製劑。\n❌ (D) abatacept 作用於 T 細胞共刺激路徑，與 TNF 相關治療同屬免疫調節，本題以 C 為標準答案。\n📚 出處：Katzung, Biologic Agents"
+   "a": 2
   },
   {
    "n": 57,

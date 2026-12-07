@@ -250,8 +250,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d007'] = {
     "dunkles",
     "Dunkler"
    ],
-   "a": 0,
-   "exp": "✅ (A) 形容詞修飾複數名詞 Kleider，無冠詞時形容詞取弱變化？不，此處無冠詞用並列變化：複數第四格形容詞為「dunkle」。\n❌ (B) 「dunkelen」拼寫錯誤，且字尾不符複數第四格。\n❌ (C) 「dunkles」是中性單數形式，Kleider 為複數，不對。\n❌ (D) 「Dunkler」是陽性單數或第二格形式，與複數 Kleider 不符。\n📚 出處：德語形容詞變化（無冠詞複數第四格：-e）"
+   "a": 0
   },
   {
    "n": 18,

@@ -1095,7 +1095,6 @@ window.APP_EXAM_PAPERS['pt-113-2-pt4'] = {
     "A、C"
    ],
    "a": 1,
-   "exp": "✅ (B) SOF 衰弱篩檢包含三項：體重減輕、起立測試困難、自覺費力（疲累），符合其中兩項以上即判定為衰弱；本題屬圖表題型，依 ANS 對應之組合為 C、D 兩項。\n❌ (A) A、B 之組合不符 SOF 判定為衰弱之兩項條件。\n❌ (C) B、D 之組合不符 SOF 判定為衰弱之兩項條件。\n❌ (D) A、C 之組合不符 SOF 判定為衰弱之兩項條件。\n📚 出處：Study of Osteoporotic Fracture（SOF）衰弱篩檢指標及衰弱判定標準。",
    "fig": "img/q/113090_311_11_77.webp"
   },
   {

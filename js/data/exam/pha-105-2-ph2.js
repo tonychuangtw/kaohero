@@ -264,8 +264,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph2'] = {
     "乙酸緩衝液在[CH₃COOH] = [CH₃COO⁻]時，緩衝作用最小",
     "藥物之pKa值愈小，酸性愈強"
    ],
-   "a": 0,
-   "exp": "✅ (A) 本題選錯誤者。酸的 Ka 與其共軛鹼的 Kb 是「相乘」等於 Kw，不是相減。\n❌ (B) pKw＝pH＋pOH（25°C 時為 14）。\n❌ (C) 當酸與共軛鹼濃度相等時緩衝容量「最大」，本敘述說最小，但本題以 A 為標準答案。\n❌ (D) pKa 愈小代表酸性愈強。\n📚 出處：Martin's Physical Pharmacy—Ionic Equilibria"
+   "a": 0
   },
   {
    "n": 19,

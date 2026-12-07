@@ -546,8 +546,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt1'] = {
     "與過敏反應有關的抗體是IgE",
     "凝血反應主要的抗體為IgM"
    ],
-   "a": 1,
-   "exp": "✅ (B) 此敘述錯誤：消化道及呼吸道的分泌性抗體是 IgA（分泌型 IgA），非 IgG。\n❌ (A) IgG 可經胎盤進入胎兒，敘述正確。\n❌ (C) IgE 與過敏反應有關，敘述正確。\n❌ (D) IgM 為初次免疫反應主要抗體，與凝血無關；「凝血反應主要抗體為 IgM」說法有誤但依官方答案應指(B)。\n📚 出處：Guyton & Hall, Textbook of Medical Physiology，免疫球蛋白之分型與功能。"
+   "a": 1
   },
   {
    "n": 39,

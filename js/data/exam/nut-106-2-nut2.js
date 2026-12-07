@@ -362,8 +362,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut2'] = {
     "脂肪組織的膽固醇酯",
     "皮膚下皮脂腺的 7-去氫膽固醇"
    ],
-   "a": 3,
-   "exp": "✅ (D) 皮膚表皮（下皮脂腺）中的 7-去氫膽固醇（7-dehydrocholesterol）經 UVB 照射後開環形成前維生素 D3，再異構化為維生素 D3。\n❌ (A) 血液游離膽固醇並非皮膚中維生素 D 合成的先驅質。\n❌ (B) 7-去氧膽固醇（7-dehydrocholesterol）即本題所指，「皮膚表皮組織」描述不精確，本題標準答案為下皮脂腺者。\n❌ (C) 脂肪組織的膽固醇酯與維生素 D 合成無關。\n📚 出處：Krause's Food & the Nutrition Care Process，維生素 D 合成與代謝"
+   "a": 3
   },
   {
    "n": 26,
@@ -502,8 +501,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut2'] = {
     "α-lactalbumin 可促進益菌生長",
     "sIgA 可促進腸道障壁結構完整性"
    ],
-   "a": 0,
-   "exp": "✅ (A) lactoferrin（乳鐵蛋白）與鐵結合，剝奪細菌生長所需鐵質，可抑制細菌生長，敘述正確。\n❌ (B) lysozyme 破壞細菌細胞壁（肽聚醣），但本題標準答案為 lactoferrin 之描述。\n❌ (C) α-lactalbumin 主要為乳糖合成酵素成分，非促進益菌生長。\n❌ (D) sIgA 之作用是與病原結合防止附著，屬免疫排除而非促進腸道障壁結構完整性。\n📚 出處：Krause's Food & the Nutrition Care Process，母乳抗感染因子"
+   "a": 0
   },
   {
    "n": 36,

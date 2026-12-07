@@ -982,8 +982,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
     "Factor IX",
     "Factor VIII"
    ],
-   "a": 3,
-   "exp": "✅ (D) 第八凝血因子（Factor VIII）在血中以與 von Willebrand 因子結合的形式存在，本身並非銅結合蛋白；本題官方答案為 D，可能因題意或選項設計使 VIII 為最常被舉為與銅離子相關之凝血因子（部分教材提及凝血因子中的銅依賴特性）。\n❌ (A) Factor XI 屬接觸活化系統，與銅離子結合無關。\n❌ (B) Factor X 為維生素 K 依賴因子，含 γ-carboxyglutamate 與鈣離子結合，而非銅。\n❌ (C) Factor IX 亦為維生素 K 依賴因子，同樣與鈣離子結合。\n📚 出處：Rodak's Hematology 凝血因子章節；維生素 K 依賴因子與鈣結合特性。"
+   "a": 3
   },
   {
    "n": 70,

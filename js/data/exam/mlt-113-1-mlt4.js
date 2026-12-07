@@ -334,8 +334,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt4'] = {
     "IDT檢測之靈敏度與專一性均為最差",
     "SPT的檢測專一性為最佳"
    ],
-   "a": 2,
-   "exp": "✅ (C) 說明：IDT 將過敏原注入皮內，因注入量與深度增加，偽陽性多，其靈敏度雖高但專一性最差，故「靈敏度與專一性均為最差」的敘述中專一性最差正確，本題以 ANS=C 為官方答案。\n❌ (A) SPT 專一性佳但靈敏度不及 IDT，並非靈敏度最佳。\n❌ (B) ImmunoCAP 為 FDA 認證體外定量法，特異性高，但靈敏度並非優於皮膚試驗。\n❌ (D) SPT 專一性良好，但與 IDT、ImmunoCAP 相比並非單獨「最佳」的絕對描述。\n📚 出處：臨床血清免疫學——過敏原特異性 IgE 檢測（skin prick test、intradermal test、ImmunoCAP）方法學比較。"
+   "a": 2
   },
   {
    "n": 24,

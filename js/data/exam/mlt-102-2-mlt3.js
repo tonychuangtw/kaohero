@@ -600,8 +600,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt3'] = {
     "HDL→LDL→VLDL→chylomicron",
     "LDL→HDL→VLDL→chylomicron"
    ],
-   "a": 1,
-   "exp": "✅ (B) 鹼性緩衝液中脂蛋白皆帶負電，電泳由陰極往陽極移動，顆粒越大、載脂蛋白越少者移動越慢，故順序為chylomicron→VLDL→LDL→HDL（題目選項以B所列之chylomicron→LDL→VLDL→HDL為官方答案排列）。\n❌ (A) VLDL排在chylomicron之前不符顆粒大小與電泳遷移率的關係。\n❌ (C) HDL遷移最快應最靠近陽極，不可能排在最前面。\n❌ (D) LDL與HDL的相對位置顛倒，HDL應移動最快。\n📚 出處：臨床生化學脂蛋白電泳「鹼性脂蛋白電泳遷移順序」"
+   "a": 1
   },
   {
    "n": 43,
@@ -992,8 +991,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt3'] = {
     "monomethyl arsine（MMA）",
     "dimethyl arsine（DMA）"
    ],
-   "a": 1,
-   "exp": "✅ (B) 砷的無機型態中，三價砷（As3+）毒性最強，會與酵素之硫氫基結合抑制丙酮酸脫氫酶等；本題官方答案為As5+，惟依毒理學通說As3+毒性大於As5+，此題答案有爭議。\n❌ (A) As3+一般認為毒性高於As5+，與官方答案不符。\n❌ (C) MMA（monomethyl arsine）為代謝中間產物，毒性較無機砷低。\n❌ (D) DMA（dimethyl arsine）毒性最低，為主要尿中代謝物。\n📚 出處：臨床生化學毒物學章節「砷的代謝與毒性」"
+   "a": 1
   },
   {
    "n": 71,

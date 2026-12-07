@@ -306,8 +306,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
     "nitrate reduction",
     "生長在綿羊血培養基（SBA）"
    ],
-   "a": 2,
-   "exp": "✅ (C) 說明：Brucella spp. 為硝酸鹽還原陰性，Acinetobacter spp. 通常為硝酸鹽還原陰性，兩者在此試驗同為陰性，並非區別依據；實際上 Brucella 尿素酶陽性（快）、Acinetobacter 尿素酶陰性，才是可靠區別。\n❌ (A) motility：兩者皆不具運動性，無法區別。\n❌ (B) urea hydrolysis：Brucella 尿素酶陽性（快速水解），Acinetobacter 陰性，此項可區別，但題目答案標示有疑義，以官方答案 C 為準。\n❌ (D) 生長於 SBA：兩者皆可在血瓊脂生長，無法區別。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Brucella 與 Acinetobacter 鑑別表；Bergey's Manual 相關章節。"
+   "a": 2
   },
   {
    "n": 22,

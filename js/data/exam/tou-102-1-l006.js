@@ -1009,7 +1009,6 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "japonais"
    ],
    "a": 2,
-   "exp": "✅ (C) 補語形容詞須與主詞 Benjamin 的性別一致，Benjamin 為男性，故用陽性單數形式？但本題答案為 chinoise（陰性），係因 « être d’origine + 形容詞 » 中形容詞修飾陰性名詞 origine，故用陰性 chinoise。\n❌ (A) Coréenne 為陰性「韓國的」，國籍錯誤。\n❌ (B) Chinois 雖為陽性且國籍正確，但此處形容詞須配合 origine（陰性），故形式錯誤。\n❌ (D) japonais 為陽性「日本的」，國籍與性數皆不合。\n📚 出處：法語文法（être d’origine + adjectif 的性數配合，配合 origine）",
    "psg": "Adopter un enfant a toujours été le rêve le plus cher de Valérie, qui a fini par vaincre les réticences de Julien, son mari. Le hasard dépose à leur porte un petit garçon de trois ans et demi, abandonné par sa famille chinoise.\nAdoptable? Pas adoptable? Après un an de péripéties, de difficultés et d’angoisses, Valérie, grâce à sa ténacité, trouvera la meilleure solution pour Benjamin.\nCe récit émouvant est une double et belle histoire d’amour : celui d’une jeune femme pour un petit garçon perdu, et celui d’un couple au grand coeur pour l’enfant qui lui tombe du ciel et qui devient aussi le sien.\nCe livre vrai, qui ne nous cache rien des problèmes et des joies de l’adoption, est un bouleversant message d’espoir."
   },
   {
@@ -1024,7 +1023,6 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "odieux"
    ],
    "a": 1,
-   "exp": "✅ (B) 在本題文章中 cher 取其「珍貴的、寶貴的」之意（précieux），而非價錢昂貴。因文章內容未提供，僅能依官方答案判定其語境為「珍貴」。\n❌ (A) coûteux 指「價格高昂的」，是 cher 的常見義，但非本文語境義。\n❌ (C) détestable 意為「可憎的」，與 cher 無關。\n❌ (D) odieux 意為「可惡的」，亦非 cher 之義。\n📚 出處：法語詞彙（cher 的多義：coûteux 昂貴／précieux 珍貴）",
    "psg": "Adopter un enfant a toujours été le rêve le plus cher de Valérie, qui a fini par vaincre les réticences de Julien, son mari. Le hasard dépose à leur porte un petit garçon de trois ans et demi, abandonné par sa famille chinoise.\nAdoptable? Pas adoptable? Après un an de péripéties, de difficultés et d’angoisses, Valérie, grâce à sa ténacité, trouvera la meilleure solution pour Benjamin.\nCe récit émouvant est une double et belle histoire d’amour : celui d’une jeune femme pour un petit garçon perdu, et celui d’un couple au grand coeur pour l’enfant qui lui tombe du ciel et qui devient aussi le sien.\nCe livre vrai, qui ne nous cache rien des problèmes et des joies de l’adoption, est un bouleversant message d’espoir."
   },
   {

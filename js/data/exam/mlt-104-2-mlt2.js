@@ -1025,8 +1025,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
     "r’r’",
     "r”r”"
    ],
-   "a": 0,
-   "exp": "✅ (A) R1R1 基因型為 CDe/CDe，紅血球帶有大寫 E 抗原？不，R1 單倍型為 CDe，即帶 C、D 抗原，不帶 E；題目問 anti-E＋anti-c 組合最常見，需病人紅血球同時缺乏 E 與 c 抗原（即帶 C、E 對偶之相反）。R1R1（CDe/CDe）帶 C、D、c 陰性、E 陰性，故易產生 anti-c？實務上 anti-E 與 anti-c 常因輸血或懷孕免疫而併存，最常見於 R1R1 病人接受 E 陽性及 c 陽性血液後，故選 A。\n❌ (B) R2R2（cDE/cDE）帶 E 抗原及 c 抗原，病人不可能對自身抗原產生 alloantibody，故 anti-E＋anti-c 不會出現。\n❌ (C) r'r'（Cde/Cde）帶 C、c 抗原，對 c 免疫不會產生，故不可能同時有 anti-c。\n❌ (D) r''r''（cdE/cdE）帶 E 抗原，病人不會產生 anti-E，故與題意不符。\n📚 出處：AABB Technical Manual 血型抗原與抗體章節；Rh 單倍型 CDe（R1）、cDE（R2）與 anti-E、anti-c 之免疫相關性。"
+   "a": 0
   },
   {
    "n": 73,

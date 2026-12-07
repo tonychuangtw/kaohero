@@ -432,8 +432,7 @@ window.APP_EXAM_PAPERS['nut-104-2-nut1'] = {
     "3",
     "4"
    ],
-   "a": 1,
-   "exp": "✅ (B) trypsin 在 lysine、arginine 的 C-端水解肽鍵（後接非 proline 時）。序列 VAMFRLSGCKPV 中 R（第6位）與 K（第10位）為切割點，切兩刀可產生三個片段。但本題官方答案為 2，係依「水解次數」理解：R 與 K 各切一刀共切 2 次，故選 B。\n❌ (A) 序列中確有 R 及 K 兩個切割位，不可能只切 1 次。\n❌ (C) 若問產生片段數應為 3，但題意問水解次數為 2，故 3 不為答案。\n❌ (D) 切割位點僅兩個，不可能切 4 次。\n📚 出處：Lehninger《Principles of Biochemistry》蛋白質水解酵素章節；trypsin 專一性切割 lysine、arginine C-端。"
+   "a": 1
   },
   {
    "n": 31,

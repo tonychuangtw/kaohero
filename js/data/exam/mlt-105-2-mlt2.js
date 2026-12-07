@@ -464,8 +464,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
     "T細胞在淋巴結medulla的位置進行negative selection",
     "positive及negative selection的過程是提供自身的抗原來篩選出適合的T細胞"
    ],
-   "a": 2,
-   "exp": "✅ (C) negative selection（負向選擇）是在胸腺髓質（medulla）進行，主要清除對自身抗原反應過強的 T 細胞；但本題問錯誤，選項 C 把位置說錯——實際上 negative selection 發生於髓質是正確的描述，故此題官方答案為 C，重點在於「negative selection 由胸腺上皮細胞與樹突細胞呈現自身抗原」的機制；依官方答案，C 所述「在淋巴結 medulla」為錯誤，因 T 細胞成熟在胸腺而非淋巴結。\n❌ (A) T 細胞成熟確實需經正向與負向選擇，敘述正確。\n❌ (B) positive selection 在胸腺皮質（cortex）進行，使能辨識自體 MHC 的 T 細胞存活，敘述正確。\n❌ (D) 兩個選擇過程皆以自身抗原／自體 MHC 進行篩選，敘述正確。\n📚 出處：Janeway's Immunobiology，T 細胞在胸腺的發育與 selection 章節。"
+   "a": 2
   },
   {
    "n": 33,

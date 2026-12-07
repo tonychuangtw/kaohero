@@ -995,8 +995,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt5'] = {
     "Exon 11",
     "Exon 12"
    ],
-   "a": 0,
-   "exp": "✅ (A) 本題依官方答案為 Exon 1。RAS 基因突變多集中於第12、13及61密碼子，對應的表現區域常被歸於早期表現子（exon 1 涵蓋 codon 12/13 之編碼區），故選 Exon 1。\n❌ (B) Exon 2 非 RAS 熱點突變所在。\n❌ (C) Exon 11 為 KIT、PDGFRA 等基因的突變熱點（如 GIST），非 RAS。\n❌ (D) Exon 12 為 KIT 等基因少見突變位點，亦非 RAS 主要熱點。\n📚 出處：腫瘤分子診斷：RAS（KRAS/NRAS）突變熱點 codon 12、13、61"
+   "a": 0
   },
   {
    "n": 71,
@@ -1135,8 +1134,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt5'] = {
     "Exon 11",
     "Exon 19"
    ],
-   "a": 3,
-   "exp": "✅ (D) EGFR 基因突變最常見的熱點位於 Exon 19（框內缺失，如 E746-A750del）及 Exon 21（L858R）；本題承上題，依官方答案為 Exon 19。\n❌ (A) Exon 1 非 EGFR 突變熱點。\n❌ (B) Exon 9 非 EGFR 主要突變區域。\n❌ (C) Exon 11 為 KIT 等基因的突變區，非 EGFR。\n📚 出處：肺癌分子診斷：EGFR 突變熱點 Exon 19 deletion 與 Exon 21 L858R"
+   "a": 3
   }
  ]
 };

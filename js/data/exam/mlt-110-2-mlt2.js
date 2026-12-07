@@ -321,8 +321,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
     "自然殺手細胞不會執行抗體依賴性的毒殺作用",
     "自然殺手細胞是淋巴球的一種"
    ],
-   "a": 2,
-   "exp": "✅ (C) 自然殺手細胞具有 FcγRIII（CD16），可辨識結合在標靶細胞上的 IgG，執行抗體依賴性細胞毒殺作用（ADCC），故「不會執行」是錯誤敘述。\n❌ (A) NK 細胞表面標記為 CD16、CD56，不表現 CD3/CD8，故不屬於 CD8+ 細胞；此敘述以「屬於CD8+」描述亦不正確，但本題官方答案為 C。\n❌ (B) NK 細胞以 KIR 等受體偵測標靶細胞 HLA class I 表現下降（missing self），進而活化毒殺，敘述正確。\n❌ (D) NK 細胞屬大顆粒淋巴球，為淋巴球的一種，敘述正確。\n📚 出處：Robbins Basic Pathology 免疫系統章節；NK cell 之 CD16/CD56 標記與 ADCC 機制。"
+   "a": 2
   },
   {
    "n": 23,
@@ -1011,8 +1010,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
     "ADAMTS13",
     "Glycoprotein IIb/IIIa"
    ],
-   "a": 3,
-   "exp": "✅ (D) Glycoprotein IIb/IIIa 為血小板表面整合素，其變異或抗體與血栓相關，但以題意「與臨床血管栓塞最無相關」而言，本題官方答案為 D；GP IIb/IIIa 主要涉及血小板功能與出血傾向（如 Glanzmann thrombasthenia），而非典型遺傳性血栓體質基因。\n❌ (A) JAK2 V617F 見於骨髓增生性腫瘤（如 PV、ET），與血栓風險增加相關。\n❌ (B) Prothrombin G20210A 為遺傳性血栓體質，增加靜脈血栓風險。\n❌ (C) ADAMTS13 缺乏（抗體或基因）造成 TTP，屬血栓性微血管病。\n📚 出處：Williams Hematology 血栓體質與血小板章節；GP IIb/IIIa 與 Glanzmann thrombasthenia。"
+   "a": 3
   },
   {
    "n": 72,

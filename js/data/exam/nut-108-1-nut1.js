@@ -320,8 +320,7 @@ window.APP_EXAM_PAPERS['nut-108-1-nut1'] = {
     "烯醇酶（enolase）",
     "丙酮酸激酶（pyruvate kinase）"
    ],
-   "a": 1,
-   "exp": "✅ (B) 醛縮酶（aldolase）催化 Fructose-1,6-bisphosphate 裂解為 DHAP 與 G3P，屬裂解酶（lyase，EC 4）類，典型 C-C 鍵裂解反應。\n❌ (A) 六碳糖激酶（hexokinase）催化 ATP 將磷酸基轉移至葡萄糖，屬轉移酶（transferase）。\n❌ (C) 烯醇酶（enolase）催化 2-phosphoglycerate 脫水形成 PEP，屬裂解酶但主要作用是脫水，本題標準答案為 aldolase。\n❌ (D) 丙酮酸激酶（pyruvate kinase）催化磷酸基由 PEP 轉移至 ADP，屬轉移酶（kinase）。\n📚 出處：Lehninger《Principles of Biochemistry》糖解作用章節；酵素分類 EC 編號。"
+   "a": 1
   },
   {
    "n": 23,

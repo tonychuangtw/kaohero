@@ -194,8 +194,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt6'] = {
     "對 0.04 units bacitracin 紙錠通常不會形成抑制環",
     "Pyrrolidonlyl arylamidase 反應呈紅色"
    ],
-   "a": 2,
-   "exp": "✅ (C) 說明：葡萄球菌屬對 0.04 units bacitracin 紙錠通常不會形成抑制環（除部分 coagulase-negative 菌種外皆具抗性），故正確。\n❌ (A) Staphylococcus 對 10 μg lysostaphin 通常會形成抑制環，非「不會」。\n❌ (B) 葡萄球菌對 100 μg furazolidone 紙錠通常會形成抑制環。\n❌ (D) Pyrrolidonyl arylamidase（PYR）反應為紅色，是對的嗎？本題問「最適當」，C 為典型考點，故 D 非最適。\n📚 出處：臨床微生物學「葡萄球菌鑑別」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Staphylococcus 章節。"
+   "a": 2
   },
   {
    "n": 14,

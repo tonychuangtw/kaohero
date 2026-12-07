@@ -796,8 +796,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
     "La télévision",
     "Le robinet"
    ],
-   "a": 1,
-   "exp": "✅ (B) 「Le courant est coupé」為固定說法，意為「電流被切斷、停電」。\n❌ (A) 「L'électricité est coupée」亦可表停電，但與「est coupé」搭配時，法語慣用「le courant」。此題依官方答案為 le courant。\n❌ (C) 「La télévision est coupée」意為「電視被切斷」，語意不自然。\n❌ (D) 「Le robinet est coupé」意為「水龍頭被切斷」，含義不通。\n📚 出處：法語慣用語 le courant est coupé（停電）"
+   "a": 1
   },
   {
    "n": 57,

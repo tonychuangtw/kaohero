@@ -138,8 +138,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt6'] = {
     "C. jeikeium",
     "C. urealyticum"
    ],
-   "a": 0,
-   "exp": "✅ (A) 說明：Corynebacterium ulcerans 不具嗜脂性，可在一般培養基生長；嗜脂性菌株須添加 Tween 80 等脂質才能生長。\n❌ (B) C. diphtheriae intermedius 為 C. diphtheriae 之生物型，非嗜脂性？實務上 C. diphtheriae 不生長於含 Tween 80 之選擇性培養基，但本題以「不需要脂質」判斷，標準答案為 A；考生須留意題意。\n❌ (C) C. jeikeium 為典型嗜脂性菌株，需脂質才能生長。\n❌ (D) C. urealyticum 亦為嗜脂性菌株。\n📚 出處：臨床微生物學「Corynebacterium 嗜脂性（lipophilic）鑑定」；Mahon & Lehman 棒狀桿菌章節。"
+   "a": 0
   },
   {
    "n": 10,

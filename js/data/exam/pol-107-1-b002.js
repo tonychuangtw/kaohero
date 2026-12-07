@@ -554,7 +554,6 @@ window.APP_EXAM_PAPERS['pol-107-1-b002'] = {
     "slips"
    ],
    "a": 1,
-   "exp": "✅ (B) falls 意為「下降、跌落」，此處指當消費者信心指數下滑（When confidence falls），民眾便會開始緊縮開支。\n❌ (A) slaps 意為「掌摑、拍打」，與信心指數無涉。\n❌ (C) fails 意為「失敗、未能達成」，不能直接用以形容信心指數或水準之數值下滑。\n❌ (D) slips 意為「滑倒、滑落」，雖然可指微幅滑落，但在形容信心顯著下跌時 falls 最為常用且為官方標準答案。\n📚 出處：英文動詞語義辨析；指數與趨勢之升降表達（fall）",
    "psg": "Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything produced in the U.S. in a year. Consumer spending is （36） into durables (large goods, such as big appliances, not purchased very often), nondurables (food, clothing and things that wear out regularly) and services (banking, day care, medical). When the government （37） its monthly consumer confidence index, it is showing the mood of consumers. When confidence （38） , people cut back on spending. Typically, most of that cutback is from durables. After all, those items tend to be more expensive, and their purchase can be postponed. Some services will be cut back－full-service restaurants （39） to fast food, for example－but people still need most of their nondurables and services, such as food and day care.\nDemand for the products or services you sell is determined by several factors that apply to all consumers. Demand is based partly on the price of substitute and （40） products. If the store across the street or the online vendor charges lower prices for the same product, you must compensate in some way, perhaps with better service."
   },
   {

@@ -657,8 +657,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c019'] = {
     "more",
     "show"
    ],
-   "a": 2,
-   "exp": "✅ (C) more 指令可將檔案內容逐頁顯示。\n❌ (A) cat 一次輸出整個檔案內容。\n❌ (B) less 雖亦可分頁並支援上下捲動，非題意所指的標準答案。\n❌ (D) UNIX 無 show 指令。\n📚 出處：UNIX 常用指令"
+   "a": 2
   },
   {
    "n": 47,

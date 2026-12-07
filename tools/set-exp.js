@@ -8,6 +8,7 @@
      ・❌ 段不是剛好三段（四個選項扣掉正解）
      ・沒有 📚 出處那一段
      ・✅ 標的字母與該題的正解不符
+     ・硬湊官方答案或寫到一半改口（規則在 exp-hedge.js）
 */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
@@ -15,6 +16,7 @@ const args = process.argv.slice(2);
 const file = args[0], WRITE = args.includes('--write');
 if (!file) { console.error('用法：node tools/set-exp.js <patch.json> [--write]'); process.exit(1); }
 const patch = JSON.parse(fs.readFileSync(file, 'utf8'));
+const hedge = require('./exp-hedge.js');
 const LAB = ['A', 'B', 'C', 'D'];
 global.window = {};
 require(path.join(ROOT, 'js/data/exams.js'));
@@ -49,6 +51,8 @@ Object.keys(byPid).forEach(pid => {
     if (!/《|：|,\s*\d|第\s*\d+\s*版|指引|Guideline|ed\./.test(e.split('📚')[1] || '')) {
       errs.push(`${pid} #${p.n}：📚 那段看不出具體出處（要寫得出書名／版次／指引名稱）`); return;
     }
+    const hg = !q.void && !q.alt && hedge(e);
+    if (hg) { errs.push(`${pid} #${p.n}：詳解寫到「${hg}」，是在硬湊官方答案或寫到一半改口 → 自己推得出正解就重寫成直接說理由；推不出來就從 patch 拿掉、改寫進 skip`); return; }
     // test/test.js 要求 ✅／❌ 後面有一個半形空格再接括號，這裡統一正規化，
     // 免得寫的時候少打空格、要等到跑 test 才發現（2026-09-04）
     q.exp = e.replace(/^✅\s*\(/gm, '✅ (').replace(/^❌\s*\(/gm, '❌ ('); done++;

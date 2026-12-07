@@ -8284,7 +8284,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（六）",
   "label": "115 年第一次　醫學（六）",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 100
  },
  {
@@ -8368,7 +8368,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（六）",
   "label": "115 年第二次　醫學（六）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100
  },
  {
@@ -8984,7 +8984,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（二）",
   "label": "111 年第二次　醫學（二）",
   "n": 100,
-  "exp": 100,
+  "exp": 99,
   "mins": 120
  },
  {
@@ -11728,7 +11728,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（六）",
   "label": "107 年第一次　牙醫學（六）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -16362,7 +16362,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（一）",
   "label": "107 年第一次　藥學（一）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -16390,7 +16390,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（三）",
   "label": "107 年第一次　藥學（三）",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -16432,7 +16432,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（六）",
   "label": "107 年第一次　藥學（六）",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -16530,7 +16530,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（一）",
   "label": "106 年第一次　藥學（一）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -16600,7 +16600,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（六）",
   "label": "106 年第一次　藥學（六）",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -16796,7 +16796,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（二）",
   "label": "105 年第二次　藥學（二）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -19134,7 +19134,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "105 年第一次　內外科護理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -19694,7 +19694,7 @@ window.APP_EXAMS = [
   "subjName": "生物化學與臨床生化學",
   "label": "115 年第一次　生物化學與臨床生化學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -19806,7 +19806,7 @@ window.APP_EXAMS = [
   "subjName": "醫學分子檢驗學與臨床鏡檢學",
   "label": "115 年第二次　醫學分子檢驗學與臨床鏡檢學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -19820,7 +19820,7 @@ window.APP_EXAMS = [
   "subjName": "微生物學與臨床微生物學",
   "label": "115 年第二次　微生物學與臨床微生物學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -19904,7 +19904,7 @@ window.APP_EXAMS = [
   "subjName": "微生物學與臨床微生物學",
   "label": "114 年第一次　微生物學與臨床微生物學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -20044,7 +20044,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血清免疫學與臨床病毒學",
   "label": "113 年第一次　臨床血清免疫學與臨床病毒學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -20142,7 +20142,7 @@ window.APP_EXAMS = [
   "subjName": "醫學分子檢驗學與臨床鏡檢學",
   "label": "113 年第二次　醫學分子檢驗學與臨床鏡檢學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -20240,7 +20240,7 @@ window.APP_EXAMS = [
   "subjName": "微生物學與臨床微生物學",
   "label": "112 年第一次　微生物學與臨床微生物學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -20548,7 +20548,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血清免疫學與臨床病毒學",
   "label": "110 年第一次　臨床血清免疫學與臨床病毒學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -20604,7 +20604,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血液學與血庫學",
   "label": "110 年第二次　臨床血液學與血庫學",
   "n": 80,
-  "exp": 79,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -20688,7 +20688,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血液學與血庫學",
   "label": "109 年第一次　臨床血液學與血庫學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -20758,7 +20758,7 @@ window.APP_EXAMS = [
   "subjName": "臨床生理學與病理學",
   "label": "109 年第二次　臨床生理學與病理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -20884,7 +20884,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血清免疫學與臨床病毒學",
   "label": "108 年第一次　臨床血清免疫學與臨床病毒學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -20954,7 +20954,7 @@ window.APP_EXAMS = [
   "subjName": "生物化學與臨床生化學",
   "label": "108 年第二次　生物化學與臨床生化學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -21080,7 +21080,7 @@ window.APP_EXAMS = [
   "subjName": "微生物學與臨床微生物學",
   "label": "107 年第一次　微生物學與臨床微生物學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -21136,7 +21136,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血清免疫學與臨床病毒學",
   "label": "107 年第二次　臨床血清免疫學與臨床病毒學",
   "n": 80,
-  "exp": 79,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -21206,7 +21206,7 @@ window.APP_EXAMS = [
   "subjName": "生物化學與臨床生化學",
   "label": "106 年第一次　生物化學與臨床生化學",
   "n": 80,
-  "exp": 79,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -21276,7 +21276,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血液學與血庫學",
   "label": "106 年第二次　臨床血液學與血庫學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -21290,7 +21290,7 @@ window.APP_EXAMS = [
   "subjName": "生物化學與臨床生化學",
   "label": "106 年第二次　生物化學與臨床生化學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -21346,7 +21346,7 @@ window.APP_EXAMS = [
   "subjName": "臨床生理學與病理學",
   "label": "105 年第一次　臨床生理學與病理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -21444,7 +21444,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血液學與血庫學",
   "label": "105 年第二次　臨床血液學與血庫學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -21612,7 +21612,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血液學與血庫學",
   "label": "104 年第二次　臨床血液學與血庫學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -21738,7 +21738,7 @@ window.APP_EXAMS = [
   "subjName": "醫學分子檢驗學與臨床鏡檢學",
   "label": "103 年第一次　醫學分子檢驗學與臨床鏡檢學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -21766,7 +21766,7 @@ window.APP_EXAMS = [
   "subjName": "臨床生理學與病理學",
   "label": "103 年第二次　臨床生理學與病理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -21962,7 +21962,7 @@ window.APP_EXAMS = [
   "subjName": "生物化學與臨床生化學",
   "label": "102 年第二次　生物化學與臨床生化學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22004,7 +22004,7 @@ window.APP_EXAMS = [
   "subjName": "微生物學與臨床微生物學",
   "label": "102 年第二次　微生物學與臨床微生物學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22018,7 +22018,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "115 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -22046,7 +22046,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "115 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22074,7 +22074,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "115 年第一次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 76,
+  "exp": 74,
   "mins": 60
  },
  {
@@ -22130,7 +22130,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "115 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22144,7 +22144,7 @@ window.APP_EXAMS = [
   "subjName": "神經疾病物理治療學",
   "label": "115 年第二次　神經疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22158,7 +22158,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "115 年第二次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22214,7 +22214,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "114 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -22242,7 +22242,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "114 年第一次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -22298,7 +22298,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "114 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22424,7 +22424,7 @@ window.APP_EXAMS = [
   "subjName": "心肺疾病與小兒疾病物理治療學",
   "label": "113 年第一次　心肺疾病與小兒疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22438,7 +22438,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "113 年第二次　物理治療基礎學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -22480,7 +22480,7 @@ window.APP_EXAMS = [
   "subjName": "神經疾病物理治療學",
   "label": "113 年第二次　神經疾病物理治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -22522,7 +22522,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "112 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22578,7 +22578,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "112 年第一次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22634,7 +22634,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "112 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22676,7 +22676,7 @@ window.APP_EXAMS = [
   "subjName": "心肺疾病與小兒疾病物理治療學",
   "label": "112 年第二次　心肺疾病與小兒疾病物理治療學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -22802,7 +22802,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "111 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22858,7 +22858,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "110 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 79,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -22900,7 +22900,7 @@ window.APP_EXAMS = [
   "subjName": "神經疾病物理治療學",
   "label": "110 年第一次　神經疾病物理治療學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -22914,7 +22914,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "110 年第一次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -22970,7 +22970,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "110 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -22998,7 +22998,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "110 年第二次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -23026,7 +23026,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "109 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -23054,7 +23054,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "109 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -23082,7 +23082,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "109 年第一次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -23110,7 +23110,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "109 年第二次　物理治療基礎學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -23138,7 +23138,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "109 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -23152,7 +23152,7 @@ window.APP_EXAMS = [
   "subjName": "神經疾病物理治療學",
   "label": "109 年第二次　神經疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -23194,7 +23194,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "108 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -23222,7 +23222,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "108 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -23362,7 +23362,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "107 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -23446,7 +23446,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "107 年第二次　物理治療基礎學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -23516,7 +23516,7 @@ window.APP_EXAMS = [
   "subjName": "心肺疾病與小兒疾病物理治療學",
   "label": "107 年第二次　心肺疾病與小兒疾病物理治療學",
   "n": 80,
-  "exp": 77,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -23726,7 +23726,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "105 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -23768,7 +23768,7 @@ window.APP_EXAMS = [
   "subjName": "心肺疾病與小兒疾病物理治療學",
   "label": "105 年第一次　心肺疾病與小兒疾病物理治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -23782,7 +23782,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "105 年第二次　物理治療基礎學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -23810,7 +23810,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "105 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -23950,7 +23950,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "104 年第二次　物理治療基礎學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -23992,7 +23992,7 @@ window.APP_EXAMS = [
   "subjName": "神經疾病物理治療學",
   "label": "104 年第二次　神經疾病物理治療學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -24034,7 +24034,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "103 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -24062,7 +24062,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "103 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -24202,7 +24202,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "102 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -24230,7 +24230,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "102 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -24370,7 +24370,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "115 年第二次　解剖學與生理學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -24398,7 +24398,7 @@ window.APP_EXAMS = [
   "subjName": "生理障礙職能治療學",
   "label": "115 年第二次　生理障礙職能治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -24426,7 +24426,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "115 年第二次　小兒職能治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -24510,7 +24510,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "114 年第二次　小兒職能治療學",
   "n": 80,
-  "exp": 77,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -24538,7 +24538,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "113 年第二次　解剖學與生理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -24566,7 +24566,7 @@ window.APP_EXAMS = [
   "subjName": "生理障礙職能治療學",
   "label": "113 年第二次　生理障礙職能治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -24846,7 +24846,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "110 年第二次　小兒職能治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -24860,7 +24860,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "110 年第二次　職能治療技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -24874,7 +24874,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "109 年第一次　解剖學與生理學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -24944,7 +24944,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "109 年第一次　職能治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -25070,7 +25070,7 @@ window.APP_EXAMS = [
   "subjName": "生理障礙職能治療學",
   "label": "108 年第一次　生理障礙職能治療學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -25098,7 +25098,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "108 年第一次　小兒職能治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -25210,7 +25210,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "107 年第一次　解剖學與生理學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -25266,7 +25266,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "107 年第一次　小兒職能治療學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -25448,7 +25448,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "106 年第一次　職能治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -25476,7 +25476,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療學概論",
   "label": "106 年第二次　職能治療學概論",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -25518,7 +25518,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "106 年第二次　小兒職能治療學",
   "n": 80,
-  "exp": 77,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -25700,7 +25700,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "105 年第二次　職能治療技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -25756,7 +25756,7 @@ window.APP_EXAMS = [
   "subjName": "心理障礙職能治療學",
   "label": "104 年第一次　心理障礙職能治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -25784,7 +25784,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "104 年第一次　職能治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -25840,7 +25840,7 @@ window.APP_EXAMS = [
   "subjName": "心理障礙職能治療學",
   "label": "104 年第二次　心理障礙職能治療學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -25854,7 +25854,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "104 年第二次　小兒職能治療學",
   "n": 80,
-  "exp": 75,
+  "exp": 73,
   "mins": 60
  },
  {
@@ -25868,7 +25868,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "104 年第二次　職能治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -25994,7 +25994,7 @@ window.APP_EXAMS = [
   "subjName": "生理障礙職能治療學",
   "label": "103 年第二次　生理障礙職能治療學",
   "n": 80,
-  "exp": 77,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -26008,7 +26008,7 @@ window.APP_EXAMS = [
   "subjName": "心理障礙職能治療學",
   "label": "103 年第二次　心理障礙職能治療學",
   "n": 80,
-  "exp": 76,
+  "exp": 75,
   "mins": 60
  },
  {
@@ -26036,7 +26036,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "103 年第二次　職能治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -26106,7 +26106,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "102 年第一次　小兒職能治療學",
   "n": 80,
-  "exp": 76,
+  "exp": 75,
   "mins": 60
  },
  {
@@ -26232,7 +26232,7 @@ window.APP_EXAMS = [
   "subjName": "營養學",
   "label": "115 年第一次　營養學",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -26246,7 +26246,7 @@ window.APP_EXAMS = [
   "subjName": "膳食療養學",
   "label": "115 年第一次　膳食療養學",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -26442,7 +26442,7 @@ window.APP_EXAMS = [
   "subjName": "公共衛生營養學",
   "label": "114 年第一次　公共衛生營養學",
   "n": 50,
-  "exp": 49,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -26568,7 +26568,7 @@ window.APP_EXAMS = [
   "subjName": "營養學",
   "label": "113 年第一次　營養學",
   "n": 50,
-  "exp": 49,
+  "exp": 47,
   "mins": 60
  },
  {
@@ -26582,7 +26582,7 @@ window.APP_EXAMS = [
   "subjName": "膳食療養學",
   "label": "113 年第一次　膳食療養學",
   "n": 40,
-  "exp": 39,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -26666,7 +26666,7 @@ window.APP_EXAMS = [
   "subjName": "膳食療養學",
   "label": "113 年第二次　膳食療養學",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -26694,7 +26694,7 @@ window.APP_EXAMS = [
   "subjName": "公共衛生營養學",
   "label": "113 年第二次　公共衛生營養學",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -26862,7 +26862,7 @@ window.APP_EXAMS = [
   "subjName": "公共衛生營養學",
   "label": "112 年第二次　公共衛生營養學",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -26988,7 +26988,7 @@ window.APP_EXAMS = [
   "subjName": "營養學",
   "label": "111 年第二次　營養學",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -27030,7 +27030,7 @@ window.APP_EXAMS = [
   "subjName": "公共衛生營養學",
   "label": "111 年第二次　公共衛生營養學",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -27254,7 +27254,7 @@ window.APP_EXAMS = [
   "subjName": "膳食療養學",
   "label": "109 年第一次　膳食療養學",
   "n": 40,
-  "exp": 40,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -27338,7 +27338,7 @@ window.APP_EXAMS = [
   "subjName": "膳食療養學",
   "label": "109 年第二次　膳食療養學",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -27394,7 +27394,7 @@ window.APP_EXAMS = [
   "subjName": "生理學與生物化學",
   "label": "108 年第一次　生理學與生物化學",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -27534,7 +27534,7 @@ window.APP_EXAMS = [
   "subjName": "公共衛生營養學",
   "label": "108 年第二次　公共衛生營養學",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -27786,7 +27786,7 @@ window.APP_EXAMS = [
   "subjName": "公共衛生營養學",
   "label": "106 年第一次　公共衛生營養學",
   "n": 40,
-  "exp": 40,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -27828,7 +27828,7 @@ window.APP_EXAMS = [
   "subjName": "營養學",
   "label": "106 年第二次　營養學",
   "n": 40,
-  "exp": 39,
+  "exp": 37,
   "mins": 120
  },
  {
@@ -28066,7 +28066,7 @@ window.APP_EXAMS = [
   "subjName": "生理學與生物化學",
   "label": "104 年第一次　生理學與生物化學",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -28150,7 +28150,7 @@ window.APP_EXAMS = [
   "subjName": "生理學與生物化學",
   "label": "104 年第二次　生理學與生物化學",
   "n": 40,
-  "exp": 39,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -28458,7 +28458,7 @@ window.APP_EXAMS = [
   "subjName": "公共衛生營養學",
   "label": "102 年第一次　公共衛生營養學",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -34408,7 +34408,7 @@ window.APP_EXAMS = [
   "subjName": "動物解剖生理學概要",
   "label": "108 年　普通考試　動物解剖生理學概要",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -47932,7 +47932,7 @@ window.APP_EXAMS = [
   "subjName": "稅務法規大意",
   "label": "103 年　五等　稅務法規大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -48884,7 +48884,7 @@ window.APP_EXAMS = [
   "subjName": "資料處理大意",
   "label": "102 年　五等　資料處理大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -52972,7 +52972,7 @@ window.APP_EXAMS = [
   "subjName": "會計學大意",
   "label": "105 年　初等考試　會計學大意",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -55142,7 +55142,7 @@ window.APP_EXAMS = [
   "subjName": "中華民國憲法與警察專業英文",
   "label": "114 年　三等考試　中華民國憲法與警察專業英文",
   "n": 60,
-  "exp": 60,
+  "exp": 59,
   "mins": 180
  },
  {
@@ -58166,7 +58166,7 @@ window.APP_EXAMS = [
   "subjName": "中華民國憲法與警察專業英文",
   "label": "109 年　三等考試　中華民國憲法與警察專業英文",
   "n": 60,
-  "exp": 60,
+  "exp": 59,
   "mins": 180
  },
  {
@@ -58320,7 +58320,7 @@ window.APP_EXAMS = [
   "subjName": "犯罪偵查",
   "label": "109 年　三等考試　犯罪偵查",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -58558,7 +58558,7 @@ window.APP_EXAMS = [
   "subjName": "中華民國憲法與水上警察專業英文",
   "label": "109 年　四等考試　中華民國憲法與水上警察專業英文",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -59314,7 +59314,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "107 年　三等考試　法學知識與英文",
   "n": 50,
-  "exp": 49,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -61372,7 +61372,7 @@ window.APP_EXAMS = [
   "subjName": "英文",
   "label": "104 年　四等考試　英文",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -66930,7 +66930,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（越南語）",
   "label": "111 年　導遊人員　外國語（越南語）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 80
  },
  {
@@ -66986,7 +66986,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（土耳其語）",
   "label": "111 年　導遊人員　外國語（土耳其語）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 80
  },
  {
@@ -67714,7 +67714,7 @@ window.APP_EXAMS = [
   "subjName": "觀光資源概要（外語組）",
   "label": "109 年　領隊人員　觀光資源概要（外語組）",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -67980,7 +67980,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（越南語）",
   "label": "108 年　導遊人員　外國語（越南語）",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 80
  },
  {
@@ -68120,7 +68120,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（西班牙語）",
   "label": "108 年　領隊人員　外國語（西班牙語）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 80
  },
  {
@@ -68540,7 +68540,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（英語）",
   "label": "106 年　導遊人員　外國語（英語）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 80
  },
  {
@@ -68722,7 +68722,7 @@ window.APP_EXAMS = [
   "subjName": "領隊實務（一）",
   "label": "106 年　領隊人員　領隊實務（一）",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -68918,7 +68918,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（日語）",
   "label": "105 年　導遊人員　外國語（日語）",
   "n": 80,
-  "exp": 72,
+  "exp": 71,
   "mins": 80
  },
  {
@@ -69086,7 +69086,7 @@ window.APP_EXAMS = [
   "subjName": "領隊實務（一）",
   "label": "105 年　領隊人員　領隊實務（一）",
   "n": 80,
-  "exp": 73,
+  "exp": 72,
   "mins": 60
  },
  {
@@ -69282,7 +69282,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（法語）",
   "label": "104 年　導遊人員　外國語（法語）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 80
  },
  {
@@ -69450,7 +69450,7 @@ window.APP_EXAMS = [
   "subjName": "領隊實務（二）（外語組）",
   "label": "104 年　領隊人員　領隊實務（二）（外語組）",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -69660,7 +69660,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（德語）",
   "label": "103 年　導遊人員　外國語（德語）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 80
  },
  {
@@ -69954,7 +69954,7 @@ window.APP_EXAMS = [
   "subjName": "導遊實務（二）（外語組）",
   "label": "102 年　導遊人員　導遊實務（二）（外語組）",
   "n": 80,
-  "exp": 80,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -70178,7 +70178,7 @@ window.APP_EXAMS = [
   "subjName": "領隊實務（二）（外語組）",
   "label": "102 年　領隊人員　領隊實務（二）（外語組）",
   "n": 80,
-  "exp": 77,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -70234,7 +70234,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（法語）",
   "label": "102 年　領隊人員　外國語（法語）",
   "n": 80,
-  "exp": 79,
+  "exp": 77,
   "mins": 80
  },
  {
@@ -70248,7 +70248,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（德語）",
   "label": "102 年　領隊人員　外國語（德語）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 80
  },
  {
@@ -70276,7 +70276,7 @@ window.APP_EXAMS = [
   "subjName": "領隊實務（二）（華語組）",
   "label": "102 年　領隊人員　領隊實務（二）（華語組）",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -70570,7 +70570,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作直接服務",
   "label": "114 年第二次　社會工作直接服務",
   "n": 40,
-  "exp": 39,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -70752,7 +70752,7 @@ window.APP_EXAMS = [
   "subjName": "人類行為與社會環境",
   "label": "113 年第二次　人類行為與社會環境",
   "n": 40,
-  "exp": 38,
+  "exp": 37,
   "mins": 120
  },
  {
@@ -71060,7 +71060,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作管理",
   "label": "111 年第二次　社會工作管理",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -71312,7 +71312,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作管理",
   "label": "109 年第一次　社會工作管理",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -71550,7 +71550,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作",
   "label": "108 年第二次　社會工作",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -72292,7 +72292,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作研究方法",
   "label": "104 年第一次　社會工作研究方法",
   "n": 40,
-  "exp": 39,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -72362,7 +72362,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作直接服務",
   "label": "104 年第二次　社會工作直接服務",
   "n": 40,
-  "exp": 39,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -73776,7 +73776,7 @@ window.APP_EXAMS = [
   "subjName": "記帳相關法規概要",
   "label": "110 年　記帳士　記帳相關法規概要",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -74014,7 +74014,7 @@ window.APP_EXAMS = [
   "subjName": "稅務相關法規概要",
   "label": "105 年　記帳士　稅務相關法規概要",
   "n": 50,
-  "exp": 43,
+  "exp": 42,
   "mins": 60
  },
  {
@@ -74462,7 +74462,7 @@ window.APP_EXAMS = [
   "subjName": "消防法規概要",
   "label": "111 年　消防設備士　消防法規概要",
   "n": 40,
-  "exp": 36,
+  "exp": 34,
   "mins": 120
  },
  {

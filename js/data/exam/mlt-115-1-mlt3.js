@@ -222,8 +222,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt3'] = {
     "尚需搭配 sarcosine oxidase 進行反應",
     "ascorbic acid 會造成負干擾"
    ],
-   "a": 3,
-   "exp": "✅ (D) 此酵素法測定肌酸酐時，ascorbic acid 會消耗 H2O2 造成負干擾，但此敘述稱「ascorbic acid 會造成負干擾」其實正確，故本題問最不適當者，答案為 D 有疑義；依官方答案 D，此選項被認為非最不適當之處。\n❌ (A) creatininase 與 creatinase 皆為水解酶，敘述正確。\n❌ (B) 反應可生成 urea，敘述正確。\n❌ (C) 需搭配 sarcosine oxidase 進行反應，敘述正確。\n📚 出處：臨床生化學腎功能章節「肌酸酐酵素法測定」"
+   "a": 3
   },
   {
    "n": 16,

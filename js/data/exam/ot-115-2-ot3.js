@@ -1121,8 +1121,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot3'] = {
     "AK amputation",
     "BK amputation"
    ],
-   "a": 0,
-   "exp": "✅ (A) AE（above elbow）指肘上截肢，即肱骨一半以下？——本題敘述「肱骨一半以下截斷」，依解剖定義肱骨中段以下至肘部仍屬上臂（above elbow）範圍，官方答案為 AE，故選 AE。\n❌ (B) BE（below elbow）指肘下截肢，為前臂截肢。\n❌ (C) AK（above knee）指膝上截肢。\n❌ (D) BK（below knee）指膝下截肢。\n📚 出處：截肢分類術語（AE／BE／AK／BK）標準定義。"
+   "a": 0
   },
   {
    "n": 80,

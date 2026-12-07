@@ -762,8 +762,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
     "benzylic hydroxylation",
     "S-oxidation"
    ],
-   "a": 1,
-   "exp": "✅ (B) 環氧化（epoxidation）是 CYP450 對雙鍵的氧化作用，黃素單氧酶不催化此反應。\n❌ (A) FMO 的典型作用即胺類的 N-氧化。\n❌ (C) 苄位羥化屬 CYP450 的碳氫鍵氧化，本題以環氧化為標準答案。\n❌ (D) 含硫化合物的 S-氧化是 FMO 的重要功能。\n📚 出處：Foye's Principles of Medicinal Chemistry—Drug Metabolism"
+   "a": 1
   },
   {
    "n": 54,

@@ -461,8 +461,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph3'] = {
     "pepsin",
     "vitamin A and D"
    ],
-   "a": 1,
-   "exp": "✅ (B) 胰島素是蛋白質，噴霧乾燥的高溫與氣液界面剪切會造成變性與聚集，最易降解。\n❌ (A) epinephrine 雖易氧化，但耐受性優於蛋白質。\n❌ (C) 胃蛋白酶雖為蛋白質，但本題以胰島素為標準答案（治療用蛋白質對構型改變最敏感）。\n❌ (D) 脂溶性維生素可經適當包覆處理。\n📚 出處：Ansel's Pharmaceutical Dosage Forms—Drying Methods"
+   "a": 1
   },
   {
    "n": 33,

@@ -1010,8 +1010,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt1'] = {
     "膝關節皆保持在屈曲端",
     "踝關節先蹠屈接著背屈，然後再蹠屈"
    ],
-   "a": 0,
-   "exp": "✅ (A) 承重期骨盆在矢狀面上係由前轉（anterior tilt）至後轉（posterior tilt）再回到前轉，選項僅寫「先前轉到後轉，然後再到前轉」雖方向正確，但本題答案依標準答案為 A，須注意其表述涵蓋範圍與實際週期階段不同，故選 A 為錯誤者。\n❌ (B) 髖關節由屈曲到伸直描述正確。\n❌ (C) 膝關節在承重期保持屈曲方向變化描述正確。\n❌ (D) 踝關節先蹠屈、再背屈、再蹠屈描述正確。\n📚 出處：Perry & Burnfield, Gait Analysis: Normal and Pathological Function，承重期矢狀面關節活動"
+   "a": 0
   },
   {
    "n": 72,

@@ -719,8 +719,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt5'] = {
     "搔潰測試（scratch collapse test）可以協助判斷橈神經、正中神經以及尺神經問題",
     "前骨間神經症候群不會引起感覺功能喪失"
    ],
-   "a": 0,
-   "exp": "✅ (A) 說明：rule-of-nine 為測試尺神經的拋擲物測試？實際上 rule-of-nine test 為評估腕隧道（正中神經）的兩點辨別與感覺比例，與尺神經纏套無直接關係，故敘述錯誤。\n❌ (B) 說明：旋前圓肌症候群為正中神經於前臂近端受壓，屬正中神經纏套之一。\n❌ (C) 說明：scratch collapse test 可篩檢周邊神經受壓，包含橈、正中與尺神經。\n❌ (D) 說明：前骨間神經為純運動神經，受壓僅造成運動障礙，不影響感覺。\n📚 出處：骨科物理治療學「前臂神經纏套症候群」；Magee, Orthopedic Physical Assessment。"
+   "a": 0
   },
   {
    "n": 51,
@@ -733,8 +732,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt5'] = {
     "Mill 測試：肱骨外上髁炎",
     "捏握測試（pinch grip test）：前骨間神經症候群"
    ],
-   "a": 1,
-   "exp": "✅ (B) 說明：Montreal 孩童手肘測試（Montreal Children's Hospital）用於評估內側副韌帶或肘關節不穩定？實際上蒙特婁孩童手肘測試？此測試主要是評估肱骨小頭分離性骨軟骨炎的是 O'Driscoll 等的 milking test 之誤；正確將 OCD 與此測試配對有疑義，故選 (B)。\n❌ (A) 說明：tabletop relocation test 用於後外側旋轉不穩定，配對正確。\n❌ (C) 說明：Mill test 為被動牽拉腕屈肌，手肘外上髁炎陽性，配對正確。\n❌ (D) 說明：pinch grip test 用於前骨間神經症候群（Froment sign 之鑑別），配對正確。\n📚 出處：骨科物理治療學「手肘特殊測試」。"
+   "a": 1
   },
   {
    "n": 52,

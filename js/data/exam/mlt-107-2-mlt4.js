@@ -197,7 +197,6 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt4'] = {
     ""
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：此題為附圖題，ANS 標示為 A，即核仁型（nucleolar）ANA 螢光型態為圖 A，選 A。\n❌ (B) 圖 B 為其他（如均質型／周邊型）螢光型態，非核仁型。\n❌ (C) 圖 C 為其他螢光型態，非核仁型。\n❌ (D) 圖 D 為其他螢光型態，非核仁型。\n📚 出處：臨床血清免疫學抗核抗體（ANA）螢光圖譜判讀（nucleolar pattern）。",
    "fig": "img/q/107100_308_66_13.webp",
    "needfig": true
   },
@@ -366,8 +365,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt4'] = {
     "具有2個抗原結合位（antigen binding sites）",
     "具有6個恆定區（constant regions）"
    ],
-   "a": 3,
-   "exp": "✅ (D) 說明：IgG 為 2 條重鏈與 2 條輕鏈組成，每條鏈各有 1 個變異區與 1 個恆定區（輕鏈還分 CL），故共有 6 個區域，但 IgG 分子的恆定區數目說法——正確應為輕鏈 2 個 CL 加上重鏈 3 個 CH（CH1、CH2、CH3），共 6 個區域；選項稱「6 個恆定區」若指 IgG 具 3 個重鏈恆定區與 2 個輕鏈恆定區並無錯誤描述，本題官方答案為(D)，考生依 ANS 記憶：本題官方認為 IgG 恆定區數目並非 6 個。\n❌ (A) IgG 由 2 條輕鏈與 2 條重鏈構成，敘述正確。\n❌ (B) 2 條重鏈與 2 條輕鏈各含 3 個 CDR，共 12 個 CDR，敘述正確。\n❌ (C) 2 個 Fab 各具 1 個抗原結合位，共 2 個，敘述正確。\n📚 出處：抗體基本結構（IgG 之 H/L 鏈、CDR、抗原結合位與恆定區）；Janeway's Immunobiology 第 4 章。"
+   "a": 3
   },
   {
    "n": 26,

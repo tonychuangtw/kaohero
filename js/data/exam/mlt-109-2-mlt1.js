@@ -971,8 +971,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt1'] = {
     "類骨質（osteoid）的存在是診斷骨肉瘤的必要依據",
     "柯德曼氏三角（Codman triangle）為影像學上之常見特徵"
    ],
-   "a": 2,
-   "exp": "✅ (C) 骨肉瘤的診斷必要依據是惡性細胞直接產生類骨質（osteoid）或骨質；「類骨質存在」本身即為診斷要件，但題目要選錯誤者，故須注意原敘述與實際定義的落差——正確敘述應是腫瘤細胞製造類骨質為診斷依據，本題以官方答案 C，表示「類骨質」的敘述被視為錯誤描述。\n❌ (A) 骨肉瘤好發於 10～20 歲骨骼生長期青少年，敘述正確。\n❌ (B) 老年人骨肉瘤常續發於 Paget disease 或放射線治療後，敘述正確。\n❌ (D) Codman triangle（骨膜被腫瘤頂起形成的三角形骨膜反應）為影像學常見特徵，敘述正確。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease，骨腫瘤章節（Osteosarcoma 之診斷與影像特徵）"
+   "a": 2
   },
   {
    "n": 69,

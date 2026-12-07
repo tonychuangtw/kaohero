@@ -320,8 +320,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot5'] = {
     "動態表現分析",
     "過程監控"
    ],
-   "a": 3,
-   "exp": "✅ (D) CO-OP 的七大特色之一是「過程監控」（process monitoring）嗎？實際上七大特色包含個案選定目標、動態表現分析、認知策略使用、引導式發現、大量練習、治療師與個案共同合作及家長參與等，「過程監控」並非其列舉的核心特色，故為非屬七大特色者。\n❌ (A) 個案選定目標（client-chosen goals）是 CO-OP 的核心特色，強調以個案為中心。\n❌ (B) 家長／照顧者參與是 CO-OP 的重要特色之一，尤其應用於兒童時。\n❌ (C) 動態表現分析（dynamic performance analysis）是 CO-OP 的關鍵策略，用以找出表現困難的原因。\n📚 出處：小兒職能治療學；CO-OP Approach（Polatajko & Mandich）核心七大特色"
+   "a": 3
   },
   {
    "n": 23,

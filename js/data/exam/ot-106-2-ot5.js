@@ -338,8 +338,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot5'] = {
     "自我指示（self-instruction）",
     "自我提問（self-questioning）"
    ],
-   "a": 0,
-   "exp": "✅ (A) 口語自我提示（verbal self-instruction）指個案在執行任務時對自己說出提示語以引導動作表現；小凱拆解「碧」字念出「王先生、白小姐、坐在一塊石頭上」，正是用自己的話語提示字形結構，屬口語自我提示。\n❌ (B) 預習（priming）是在活動前先給予相關線索或經驗，讓後續學習更順利，並非在書寫當下自言自語。\n❌ (C) 自我指示（self-instruction）雖與口語提示相近，但本題強調的是書寫歷程中以口語引導自己，標準答案為口語自我提示。\n❌ (D) 自我提問（self-questioning）是自己問自己問題以監控理解，非描述字形拆解的口訣。\n📚 出處：小兒職能治療學；認知策略介入──口語自我提示（verbal self-instruction）"
+   "a": 0
   },
   {
    "n": 24,

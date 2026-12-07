@@ -926,8 +926,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "Helix pomnatia",
     "Viciagraminea"
    ],
-   "a": 1,
-   "exp": "✅ (B) Dolichos biflorus（雙花扁豆）之 lectin 具 anti-A1 活性，常用於區分 A1 與 A2 亞型。\n❌ (A) Ulex europaeus 之 lectin 具 anti-H 活性，用於偵測 H 抗原。\n❌ (C) Helix pomatia（羅馬蝸牛）之 lectin 具 anti-A 活性，但本題標準答案為 Dolichos biflorus，為最常用之特異性 anti-A1 試劑。\n❌ (D) Vicia graminea 之 lectin 具 anti-N 活性。\n📚 出處：AABB Technical Manual 植物凝集素（lectin）章節；Dolichos biflorus=anti-A1。"
+   "a": 1
   },
   {
    "n": 66,

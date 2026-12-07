@@ -981,8 +981,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt6'] = {
     "Piedraia hortae",
     "Hortaea werneckii"
    ],
-   "a": 0,
-   "exp": "✅ (A) Trichophyton屬（如T. tonsurans、T. violaceum）可造成endothrix型髮感染，髮軸內充滿關節孢子（arthroconidia）。雖T. rubrum最常見於皮膚及指甲，本題依ANS以選項A為最接近者。\n❌ (B) Epidermophyton floccosum不感染毛髮，僅侵犯皮膚及指甲。\n❌ (C) Piedraia hortae引起black piedra，為毛幹表面硬結節，非髮軸內關節孢子。\n❌ (D) Hortaea werneckii引起tinea nigra，侵犯皮膚角質層，與毛髮無關。\n📚 出處：臨床微生物學皮癬菌（Trichophyton endothrix型）章節；醫學真菌學"
+   "a": 0
   },
   {
    "n": 70,

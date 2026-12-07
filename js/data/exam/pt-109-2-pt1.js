@@ -911,8 +911,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt1'] = {
     "右側頸半棘肌（semispinalis cervicis）",
     "右側頭／頸夾肌（splenius capitis & cervicis）"
    ],
-   "a": 2,
-   "exp": "✅ (C) 此題為有疑義題。頭頸向左旋轉到底時，負責維持該姿勢並產生往左旋轉力矩的肌肉在右側（對側）之頸部旋肌，故以右側頸半棘肌（semispinalis cervicis）最符合。\n❌ (A) 左側胸鎖乳突肌主要作用為同側側彎、對側旋轉（左側使頭轉向右），非往左轉到底的主動收縮肌。\n❌ (B) 左側多裂肌為同側旋轉肌，收縮會使頸轉向左，但屬深層穩定肌而非主要產生者，與題意「產生動作」不合。\n❌ (D) 右側 splenius 收縮使頭轉向右，與向左轉相反。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，頸部旋轉肌群（cervical rotation）"
+   "a": 2
   },
   {
    "n": 65,

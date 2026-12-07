@@ -940,8 +940,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "執行頸椎屈曲活動",
     "執行頭部側彎跟旋轉活動到對側"
    ],
-   "a": 1,
-   "exp": "✅ (B) 頸半棘肌（semispinalis cervicis）屬於橫棘肌群（transversospinalis group）之一，位於頸椎後方，故選此項。\n❌ (A) 半棘肌位於脊椎後方，非前方。\n❌ (C) 半棘肌主要執行頸椎伸展，而非屈曲。\n❌ (D) 半棘肌收縮造成頭頸向對側旋轉及同側側彎，並非單純「側彎跟旋轉到對側」的敘述有誤？實際上其功能為伸展、同側側彎、對側旋轉，故D敘述過於簡化且不完整，正確答案仍為B。\n📚 出處：Moore's Clinically Oriented Anatomy，背部深層肌肉；Kendall's Muscles: Testing and Function"
+   "a": 1
   },
   {
    "n": 67,

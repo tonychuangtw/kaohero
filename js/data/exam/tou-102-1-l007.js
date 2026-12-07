@@ -488,8 +488,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
     "Herzlicher Geburtstag",
     "Herzlichen Glückwunsch zum Geburtstag"
    ],
-   "a": 3,
-   "exp": "✅ (D) 祝賀生日固定說 Herzlichen Glückwunsch zum Geburtstag，Glückwunsch 為陽性名詞第四格，形容詞詞尾加 -en。\n❌ (A) Glückwunsch 為單數，標準祝賀語多用複數或標準格式，且形容詞詞尾 Herzlicher 不搭配。\n❌ (B) 語意可通但非最道地的固定祝賀說法，本題標準答案為 Herzlichen Glückwunsch。\n❌ (C) Herzlicher Geburtstag 不是德語祝賀生日的說法，表達錯誤。\n📚 出處：德語慣用語：Herzlichen Glückwunsch zum Geburtstag 之祝賀格式"
+   "a": 3
   },
   {
    "n": 35,

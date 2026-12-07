@@ -180,8 +180,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot6'] = {
     "Biomechanical",
     "Occupational"
    ],
-   "a": 2,
-   "exp": "✅ (C) 說明：此題要問最強調靜、動態姿勢下重心與平衡維持者；生物力學參考架構（Biomechanical）關注身體力學、動作控制與穩定度，與姿勢平衡維持概念最相關。註：官方答案為 C。\n❌ (A) Acquisitional 架構強調技巧的學習與獲得，重心在學習歷程與環境調適。\n❌ (B) SI（感覺統合）強調感覺輸入與統合處理，非重心平衡的生物力學控制。\n❌ (D) Occupational 架構以職能參與為核心，不以姿勢控制機制為主。\n📚 出處：小兒職能治療參考架構（Biomechanical approach 與姿勢控制、重心平衡之關聯）。"
+   "a": 2
   },
   {
    "n": 13,

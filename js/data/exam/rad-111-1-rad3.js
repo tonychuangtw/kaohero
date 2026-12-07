@@ -1075,8 +1075,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad3'] = {
     "300",
     "3000"
    ],
-   "a": 1,
-   "exp": "✅ (B) 依本題答案採用的時間窗定義，兩事件可相差 ±6 ns。隨機符合率＝2τS₁S₂＝2×6×10⁻⁹×50000²＝30 cps。若儀器標的是全窗寬，則不再乘 2。\n❌ (A) 3 cps 對應的單側容許時間差僅 0.6 ns。\n❌ (C) 300 cps 相當於單側時間差 60 ns，比題設大十倍。\n❌ (D) 3000 cps 相當於單側時間差 600 ns，比題設大百倍。\n📚 出處：[IAEA《Quality Assurance for PET and PET/CT Systems》隨機符合率與單事件計數率](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1393_web.pdf#page=20)"
+   "a": 1
   },
   {
    "n": 77,

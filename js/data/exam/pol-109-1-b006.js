@@ -673,8 +673,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
     "fourth"
    ],
    "a": 0,
-   "psg": "When interviewing children, interpreters can be used in many different ways, depending on the needs and the （45） capabilities of the child. The appropriate use of an interpreter requires the （46） that you are interviewing the child, not the interpreter. The interview should be conducted in a way that does not isolate the child at any time. Further, you should always address the child in the （47） person when you ask a question, like Tommy, rather than Tom Peterson. In other words, do not ask the interpreter about the child, phrase your question （48） the child can understand you. Even when asking for clarification about a response, you should always （49） the child, not the interpreter.",
-   "exp": "✅ (A) 「first」。依本卷官方答案，此處指提問時要直接對兒童說話、以親近的方式稱呼他，例句「Tommy, rather than Tom Peterson」即用名字（first name）稱呼，而不是用全名或第三人稱談論他，呼應下句「不要向口譯員問有關兒童的事」。\n❌ (B) 「second」第二人稱雖也是直接對話，但非本題官方答案，且例句重點在用名字稱呼兒童。\n❌ (C) 「third」第三人稱是「談論他」，正是本文要避免的「ask the interpreter about the child」。\n❌ (D) 「fourth」英文文法沒有第四人稱，不成立。\n📚 出處：克漏字字彙題－司法訪談兒童時透過口譯員直接稱呼兒童之原則（序數詞 first 的用法）"
+   "psg": "When interviewing children, interpreters can be used in many different ways, depending on the needs and the （45） capabilities of the child. The appropriate use of an interpreter requires the （46） that you are interviewing the child, not the interpreter. The interview should be conducted in a way that does not isolate the child at any time. Further, you should always address the child in the （47） person when you ask a question, like Tommy, rather than Tom Peterson. In other words, do not ask the interpreter about the child, phrase your question （48） the child can understand you. Even when asking for clarification about a response, you should always （49） the child, not the interpreter."
   },
   {
    "n": 48,

@@ -8,6 +8,7 @@ const ns = s => (s || '').replace(/\s+/g, '');
 const key = (s, id) => /^tou-|^\w+-\d+-1-[a-z]+00[26]#/.test(id) ? s.trim() : ns(s);
 const { fixPaper } = require('../tools/textfix.js');
 const { fixQ } = require('../tools/chemfix.js');
+const hedge = require('../tools/exp-hedge.js');
 const RULES = [
   ['角度符號變菱形', q => /◊/.test(q.q + q.o.join('')), '「◊」是轉檔壞掉的「∠」→ 對原卷換回來'],
   ['根號不見', q => /\d [23] ?(sin|cos|∠|安培|伏特)/.test(q.q + '\n' + q.o.join('\n')), '「100 2 sin」原卷是 100√2 sin → 看原卷補 √'],
@@ -62,7 +63,9 @@ const RULES = [
   ['帽子跑位', q => /[A-Za-zα-ω]\s?ˆ/.test(q.q + '\n' + q.o.join('\n')), '估計值的帽子掉到字母後面 → 改成 ŷ、β̂（組合字元 U+0302）'],
   ['選項黏附表', q => /[^、的\s（(]\s?附表(?:[一二三四]|\s?[^\s\d]{0,4}分配|$)/.test((q.o[q.o.length - 1] || '').replace(/、附表$/, '')), '卷末附表的標題黏到最後一題選項尾 → 切掉'],
   ['詳解提轉檔', q => /(轉檔(時[^的]|過程|毀損|受損|錯誤|瑕疵|造成|後的題)|以原卷為準|圈碼受損|排版(中|時)遺失)/.test(q.exp || ''),
-    '詳解寫到轉檔瑕疵 → 修好題目、清掉這題 exp 重寫']
+    '詳解寫到轉檔瑕疵 → 修好題目、清掉這題 exp 重寫'],
+  ['詳解硬湊答案', q => !q.void && !q.alt && !!hedge(q.exp),
+    '詳解寫「依官方答案」「標準答案為」或寫到一半改口 → 清掉這題 exp 讓 worker 重寫，推不出就記跳過']
 ];
 function lint(p) {
   const out = [];

@@ -586,8 +586,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph6'] = {
     "Magnesium ascorbyl phosphate",
     "Arbutin"
    ],
-   "a": 1,
-   "exp": "✅ (B) Ascorbyl Tetraisopalmitate（四己基癸醇抗壞血酸酯）屬須查驗登記的含藥化粧品美白成分。\n❌ (A) 麴酸目前已非須查驗登記的美白成分。\n❌ (C) 抗壞血酸磷酸鎂雖為美白成分，本題以 B 為標準答案。\n❌ (D) 熊果素在規定濃度下屬公告可用成分。\n📚 出處：化粧品含有醫療或毒劇藥品基準（含藥化粧品）"
+   "a": 1
   },
   {
    "n": 42,

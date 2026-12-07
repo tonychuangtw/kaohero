@@ -279,8 +279,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot3'] = {
     "遠掌掌紋（distal palmar crease）",
     "近掌掌紋（proximal palmar crease）"
    ],
-   "a": 1,
-   "exp": "✅ (B) 說明：近指掌紋（proximal digital crease）位於近端指節，其下方對應的是近端指間關節（PIP joint）？更正：II-IV 指之近指掌紋實際對應的是掌指關節（MCP joint）的遠端處而非關節本身——其下方主要是皮膚與肌腱結構，並無關節直接對應，故為本題答案。\n❌ (A) 遠指掌紋下方對應遠端指間關節（DIP joint）。\n❌ (C) 遠掌掌紋下方對應掌指關節（MCP joints）。\n❌ (D) 近掌掌紋下方對應掌骨基部與腕掌關節區。\n📚 出處：手部解剖學：手指與手掌皮紋（crease）與其下關節對應關係"
+   "a": 1
   },
   {
    "n": 20,

@@ -586,8 +586,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
     "Burkholderia pseudomallei",
     "Stenotrophomonas maltophilia"
    ],
-   "a": 2,
-   "exp": "✅ (C) 說明：Burkholderia pseudomallei（類鼻疽伯克氏菌）天生對 polymyxin B、colistin 等 polycationic 抗生素具高度抗性，臨床上可作為與其他革蘭氏陰性菌區分的線索之一。\n❌ (A) Pseudomonas aeruginosa 對 polymyxin/colistin 通常具感受性，臨床甚至用 colistin 治療多重抗藥綠膿桿菌。\n❌ (B) Pseudomonas fluorescens 對 polymyxin 亦多為感受性，非抗性代表菌。\n❌ (D) Stenotrophomonas maltophilia 對 polymyxin 亦具抗性，但本題官方答案以 B. pseudomallei 為主，其抗性最具鑑別意義。\n📚 出處：臨床微生物學「Burkholderia pseudomallei 鑑定與抗藥特性」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Pseudomonas 與相關革蘭氏陰性桿菌章節。"
+   "a": 2
   },
   {
    "n": 42,

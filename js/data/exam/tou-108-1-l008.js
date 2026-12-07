@@ -852,8 +852,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
     "El turrón",
     "El mantecado"
    ],
-   "a": 2,
-   "exp": "✅ (C) 正確。el turrón 是以杏仁與蜂蜜製成的西班牙傳統甜點，專屬於聖誕節期間食用，符合「聖誕節時吃的傳統甜點」。\n❌ (A) 錯誤。el churro（吉拿棒）全年皆可吃，常配熱巧克力當早餐或點心，不是聖誕專屬。\n❌ (B) 錯誤。el buñuelo（炸糖球）在西班牙多與萬聖節／諸聖節或四旬期連結，不是聖誕代表甜點。\n❌ (D) 錯誤。el mantecado 雖也是聖誕糕點之一，但題目問最典型的代表，標準答案為 turrón。\n📚 出處：西班牙聖誕節飲食文化（turrón、polvorón、mazapán）"
+   "a": 2
   },
   {
    "n": 61,
