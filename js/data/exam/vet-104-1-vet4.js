@@ -654,7 +654,8 @@ window.APP_EXAM_PAPERS['vet-104-1-vet4'] = {
     "竇停止（sinus arrest）"
    ],
    "a": 1,
-   "fig": "img/q/104020_307_44_46.webp"
+   "fig": "img/q/104020_307_44_46.webp",
+   "exp": "✅ (B) P 波規則出現，部分 P 波後接有 QRS 波群，較長的停頓中則可見連續兩個 P 波後都沒有 QRS 波群，符合第 2 級房室阻滯。\n❌ (A) 第 1 級只有 PR 間期延長，每個 P 波仍會傳至心室，後面都有 QRS 波群。\n❌ (C) 第 3 級為完全房室阻滯，P 波與 QRS 波群各有節律，兩者沒有固定的對應關係。\n❌ (D) 竇停止時，預期出現的竇性 P 波也會缺失；圖中停頓期間仍看得到規則的 P 波。\n📚 出處：《Small Animal Internal Medicine》第 4 版，第 4 章〈[Cardiac Arrhythmias and Antiarrhythmic Therapy](https://shop.elsevier.com/books/small-animal-internal-medicine/nelson/978-0-323-04881-1)〉。"
   },
   {
    "n": 47,
@@ -834,7 +835,8 @@ window.APP_EXAM_PAPERS['vet-104-1-vet4'] = {
     "前列腺腫瘤"
    ],
    "a": 1,
-   "fig": "img/q/104020_307_44_59.webp"
+   "fig": "img/q/104020_307_44_59.webp",
+   "exp": "✅ (B) 箭頭所示團塊位於前至中腹部，與腎臟所在區域相符。腎臟腫瘤增大可造成腹部膨大，若血液流入腎盂，便可出現血尿。\n❌ (A) 脾臟腫瘤也可使腹部膨大，但破裂時血液流入腹腔，較難解釋血尿。\n❌ (C) 直腸位於骨盆腔內，腫瘤常造成排便困難或血便，與團塊位置及症狀不符。\n❌ (D) 前列腺腫瘤可引起血尿，但前列腺位於膀胱頸後方、靠近骨盆入口，比圖中團塊更靠尾側。\n📚 出處：《MSD Veterinary Manual》〈[犬貓泌尿系統腫瘤](https://www.msdvetmanual.com/urinary-system/noninfectious-diseases-of-the-urinary-system-in-small-animals/neoplasia-of-the-urinary-system-in-dogs-and-cats)〉腎臟腫瘤節。"
   },
   {
    "n": 60,
