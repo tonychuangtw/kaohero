@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Lupus anticoagulant 相關疾病及後天性 A 型血友病（acquired hemophilia A），兩者之病因均與抗體有相關。下列比較何者錯誤？造成 acquired hemophilia A 之抗Lupus anticoagulant 相關抗體體 ①相關臨床症狀 栓塞症狀、流產 出血症狀 ②抗體之特性 自體抗體 異體抗體 ③抗體所對應之抗原 磷脂質 凝血因子 ④APTT 檢測（及加入 APTT 延長，加入 platelet lysate APTT 延長，加入 platelet lysate platelet lysate） 可以矯正 無法矯正",
+   "q": "Lupus anticoagulant 相關疾病及後天性 A 型血友病（acquired hemophilia A），兩者之病因均與抗體有相關。下列比較何者錯誤？\n比較項目｜Lupus anticoagulant 相關抗體｜造成 acquired hemophilia A 之抗體\n①相關臨床症狀｜栓塞症狀、流產｜出血症狀\n②抗體之特性｜自體抗體｜異體抗體\n③抗體所對應之抗原｜磷脂質｜凝血因子\n④APTT 檢測（及加入 platelet lysate）｜APTT 延長，加入 platelet lysate 可以矯正｜APTT 延長，加入 platelet lysate 無法矯正",
    "o": [
     "①",
     "②",

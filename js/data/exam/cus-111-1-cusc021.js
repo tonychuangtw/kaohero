@@ -521,7 +521,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusc021'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "給定下列兩個關係 Y 和 XY: X:C D A Bt 1 7 sr 2 3 z1 u執行下列語句將檢索那些值？SELECT X.A, X.B, Y.CFROM X, YWHERE X.A < Y.D",
+   "q": "給定下列兩個關係 Y 和 X\nY：\nC｜D\nt｜1\nr｜2\nX：\nA｜B\n7｜s\n3｜z\n1｜u\n執行下列語句將檢索那些值？\nSELECT X.A, X.B, Y.C\nFROM X, Y\nWHERE X.A < Y.D",
    "o": [
     "1, u, 1",
     "1, u, r",

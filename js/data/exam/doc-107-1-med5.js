@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "低血容性休克（hypovolemic shock）是下列那一個情形？ 中心靜脈壓 動脈壓 心輸出量 混合靜脈血氧飽和度\nA｜↓｜↓｜↓｜↓\nB｜↑｜↓｜↓｜↓\nC｜↑｜↓｜↓｜↑\nD｜↑｜↑｜↑｜↓\n中心靜脈壓（central venous pressure），動脈壓（arterial blood pressure），心輸出量（cardiac output），混合靜脈血氧飽和度（mixed venous oxygenation saturation）",
+   "q": "低血容性休克（hypovolemic shock）是下列那一個情形？\n選項｜中心靜脈壓｜動脈壓｜心輸出量｜混合靜脈血氧飽和度\nA｜↓｜↓｜↓｜↓\nB｜↑｜↓｜↓｜↓\nC｜↑｜↓｜↓｜↑\nD｜↑｜↑｜↑｜↓\n中心靜脈壓（central venous pressure），動脈壓（arterial blood pressure），心輸出量（cardiac output），混合靜脈血氧飽和度（mixed venous oxygenation saturation）",
    "o": [
     "A",
     "B",

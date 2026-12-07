@@ -1042,7 +1042,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "某犬疑似患有腎上腺皮質功能異常疾病， 其 ACTH 刺激試驗及低劑量 dexamethasone 抑制試驗結果如下。該犬最有可能患有下列何種腎上腺皮質功能異常疾病？（ACTH 試驗參考值 pre-ACTH：20～250 nmol/L, post-ACTH：200～450 nmol/L）ACTH 刺激試驗 低劑量 dexamethasone 抑制試驗Pre-ACTH 291 nmol/L Pre-dexamethasone 283 nmol/L cortisol cortisolPost-ACTH 1300nmol/L 4-hr post cortisol 39 nmol/L cortisol 8-hr post cortisol 155 nmol/L",
+   "q": "某犬疑似患有腎上腺皮質功能異常疾病， 其 ACTH 刺激試驗及低劑量 dexamethasone 抑制試驗結果如下。該犬最有可能患有下列何種腎上腺皮質功能異常疾病？（ACTH 試驗參考值 pre-ACTH：20～250 nmol/L, post-ACTH：200～450 nmol/L）\nACTH 刺激試驗\nPre-ACTH cortisol｜291 nmol/L\nPost-ACTH cortisol｜1300 nmol/L\n低劑量 dexamethasone 抑制試驗\nPre-dexamethasone cortisol｜283 nmol/L\n4-hr post cortisol｜39 nmol/L\n8-hr post cortisol｜155 nmol/L",
    "o": [
     "腎上腺依賴性腎上腺皮質功能亢進症（adrenal-dependent hyperadrenocorticism）",
     "腦垂腺依賴性腎上腺皮質功能亢進症（pituitary-dependent hyperadrenocorticism）",

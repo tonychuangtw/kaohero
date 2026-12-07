@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['chu-113-1-e017'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "某部門主管調查公司員工一週中請假狀況，列表如下：星期一 星期二 星期三 星期四 星期五請假人數 6 4 8 3 9在顯著水準為 5%之下，欲檢定週一至週五請假人數是否有差異。試問統計檢定量與自由度各為何？",
+   "q": "某部門主管調查公司員工一週中請假狀況，列表如下：\n星期｜一｜二｜三｜四｜五\n請假人數｜6｜4｜8｜3｜9\n在顯著水準為 5%之下，欲檢定週一至週五請假人數是否有差異。試問統計檢定量與自由度各為何？",
    "o": [
     "4.33, 4",
     "4.33, 5",
@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['chu-113-1-e017'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "根據自變數 x 與因變數 y 的七組樣本觀察值得到之部分電腦結果如下。試問檢定斜率顯著性之 F 值為何？Analysis of VariancePredictor ＿＿＿ Coefficient ＿＿＿ Standard Error ＿＿＿ SOURCE ＿＿＿ SS ＿＿＿ df ＿＿＿ MS ＿＿＿ FConstant ＿＿＿ 24.112 ＿＿＿ 8.376 ＿＿＿ Regression ＿＿＿ 197.2778 ＿＿＿ ？ ＿＿＿ ？ ＿＿＿ ？x ＿＿＿ 0.816 ＿＿＿ 0.253 ＿＿＿ Error ＿＿＿ 94.822 ＿＿＿ ？ ＿＿＿ ？",
+   "q": "根據自變數 x 與因變數 y 的七組樣本觀察值得到之部分電腦結果如下。試問檢定斜率顯著性之 F 值為何？\nPredictor｜Coefficient｜Standard Error\nConstant｜24.112｜8.376\nx｜0.816｜0.253\nAnalysis of Variance\nSOURCE｜SS｜df｜MS｜F\nRegression｜197.2778｜？｜？｜？\nError｜94.822｜？｜？｜",
    "o": [
     "2.571",
     "10.4025",

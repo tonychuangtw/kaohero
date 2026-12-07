@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['phs-111-1-phs002'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "某個研究罹患癌症的危險因子分析結果如下表所示，以 0.05 的型一誤差（type I error rate）來判定，下列敘述何者錯誤？勝算比95%信賴區間odds ratioGender male 0.94 (0.64, 1.37)female 1.00Age（years） age<40 1.0040 <= age < 60 1.52 (0.96, 2.41)60 <= age 2.21 (1.28, 3.80)",
+   "q": "某個研究罹患癌症的危險因子分析結果如下表所示，以 0.05 的型一誤差（type I error rate）來判定，下列敘述何者錯誤？\n變項｜組別｜勝算比（odds ratio）｜95%信賴區間\nGender｜male｜0.94｜(0.64, 1.37)\nGender｜female｜1.00｜－\nAge（years）｜age<40｜1.00｜－\nAge（years）｜40 <= age < 60｜1.52｜(0.96, 2.41)\nAge（years）｜60 <= age｜2.21｜(1.28, 3.80)",
    "o": [
     "男性罹患癌症的危險性較女性高",
     "40 至 60 歲的人相較於 40 歲以下罹患癌症的危險性未達統計上顯著性",
@@ -398,12 +398,12 @@ window.APP_EXAM_PAPERS['phs-111-1-phs002'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "分析年齡（age）、性別（gender）、教育程度（educ）與美國總統選舉（vote）的相關性，這些變數的數值編碼（coding）與分析結果如下。請問男性對比女性選民（Male vs. Female），投給 Trump（vote = 1 vs. 0）的勝算比為何？vote0 = ' Clinton '1 = ' Trump ' ;gender1 = ' Male '2 = ' Female ' ;educ1 = ' HS Not Completed '2 = ' Completed HS '3 = ' College <4 Years '4 = ' College 4 Year Degree '5 = ' Advanced Degree ' ;Analysis of Maximum Likelihood Estimates Standard ＿＿＿ WaldParameter ＿＿＿ DF Estimate ＿＿＿ Error Chi-Square ＿＿＿ Pr > ChiSqIntercept ＿＿＿ 1 ＿＿＿ 0.2754 ＿＿＿ 0.1959 ＿＿＿ 1.9759 ＿＿＿ 0.1598gender ＿＿＿ Female ＿＿＿ 1 ＿＿＿ -0.3559 ＿＿＿ 0.0841 ＿＿＿ 17.8915 ＿＿＿ <.0001gender ＿＿＿ Male ＿＿＿ 0 ＿＿＿ 0 ＿＿＿ - ＿＿＿ - ＿＿＿ -age ＿＿＿ 1 ＿＿＿ 0.0131 ＿＿＿ 0.00246 ＿＿＿ 28.3128 ＿＿＿ <.0001educ ＿＿＿ 1 ＿＿＿ -0.2518 ＿＿＿ 0.0387 ＿＿＿ 42.3355 ＿＿＿ <.0001",
+   "q": "分析年齡（age）、性別（gender）、教育程度（educ）與美國總統選舉（vote）的相關性，這些變數的數值編碼（coding）與分析結果如下。請問男性對比女性選民（Male vs. Female），投給 Trump（vote = 1 vs. 0）的勝算比為何？\nvote：0 = 'Clinton'，1 = 'Trump'\ngender：1 = 'Male'，2 = 'Female'\neduc：1 = 'HS Not Completed'，2 = 'Completed HS'，3 = 'College <4 Years'，4 = 'College 4 Year Degree'，5 = 'Advanced Degree'\nAnalysis of Maximum Likelihood Estimates\nParameter｜DF｜Estimate｜Standard Error｜Wald Chi-Square｜Pr > ChiSq\nIntercept｜1｜0.2754｜0.1959｜1.9759｜0.1598\ngender Female｜1｜-0.3559｜0.0841｜17.8915｜<.0001\ngender Male｜0｜0｜-｜-｜-\nage｜1｜0.0131｜0.00246｜28.3128｜<.0001\neduc｜1｜-0.2518｜0.0387｜42.3355｜<.0001",
    "o": [
     "0.3559",
     "-0.3559",
-    "e-0.3559",
-    "e0.3559"
+    "e^(-0.3559)",
+    "e^(0.3559)"
    ],
    "a": 3,
    "fig": "img/q/111110_110_0902_28.webp"

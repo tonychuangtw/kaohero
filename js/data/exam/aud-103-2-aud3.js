@@ -983,7 +983,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "45 歲男性主訴昏眩，耳鳴半年。聽力圖如下，鼓室圖兩側都是 type A。聽反射閾值（acoustic reflex threshold）與反射衰減（reflex decay）結果如下表。該患者最可能的聽力學診斷是下列何者？Acoustic Reflex Threshold AR（dB HL） Decay500 Hz 1000 Hz 2000 Hz 500 Hz Right110 115 125 PositiveContralateralLeft110 120 NR PositiveContralateralRight80 80 85 NegativeIpsilateralLeft80 80 85 NegativeIpsilateralNR, no response; AR, acoustic reflex",
+   "q": "45 歲男性主訴昏眩，耳鳴半年。聽力圖如下，鼓室圖兩側都是 type A。聽反射閾值（acoustic reflex threshold）與反射衰減（reflex decay）結果如下表。該患者最可能的聽力學診斷是下列何者？\nAcoustic Reflex Threshold（dB HL）與 AR Decay\n項目｜500 Hz｜1000 Hz｜2000 Hz｜AR Decay 500 Hz\nRight Contralateral｜110｜115｜125｜Positive\nLeft Contralateral｜110｜120｜NR｜Positive\nRight Ipsilateral｜80｜80｜85｜Negative\nLeft Ipsilateral｜80｜80｜85｜Negative\nNR, no response; AR, acoustic reflex",
    "o": [
     "兩側聽神經瘤（acoustic neuroma）",
     "腦幹中風（brainstem infarction）",

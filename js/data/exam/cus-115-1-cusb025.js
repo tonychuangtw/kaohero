@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb025'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列那個 SQL 查詢，可以正確地選出所有住在「人口超過一百萬」的城市中的員工？EmployeeId ＿＿＿ Name ＿＿＿ Age ＿＿＿ City_Id1 ＿＿＿ John ＿＿＿ 28 ＿＿＿ 12 ＿＿＿ Mary ＿＿＿ 25 ＿＿＿ 23 ＿＿＿ Peter ＿＿＿ 31 ＿＿＿ 14 ＿＿＿ William ＿＿＿ 27 ＿＿＿ 35 ＿＿＿ Anne ＿＿＿ 35 ＿＿＿ 2CityId ＿＿＿ Name ＿＿＿ Population1 ＿＿＿ Tokyo ＿＿＿ 13,350,0002 ＿＿＿ Osaka ＿＿＿ 2,665,0003 ＿＿＿ Nara ＿＿＿ 366,5914 ＿＿＿ Hiroshima ＿＿＿ 1,174,000",
+   "q": "下列那個 SQL 查詢，可以正確地選出所有住在「人口超過一百萬」的城市中的員工？\nEmployee\nId｜Name｜Age｜City_Id\n1｜John｜28｜1\n2｜Mary｜25｜2\n3｜Peter｜31｜1\n4｜William｜27｜3\n5｜Anne｜35｜2\nCity\nId｜Name｜Population\n1｜Tokyo｜13,350,000\n2｜Osaka｜2,665,000\n3｜Nara｜366,591\n4｜Hiroshima｜1,174,000",
    "o": [
     "SELECT Name FROM Employee, City WHERE City_Id = Id AND Population > 1000000;",
     "SELECT e.Name FROM Employee e, City c WHERE e.Id = c.Id AND c.Population > 1000000;",

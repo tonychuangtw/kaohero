@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e018'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Product 資料表包含下列資料：ID ＿＿＿ Name ＿＿＿ Quantity123 ＿＿＿ Spoon 33261 ＿＿＿ Fork ＿＿＿ 17378 ＿＿＿ Plate 20459 ＿＿＿ Taiwan 51你執行下列陳述式：SELECT COUNT (*) FROM Product WHERE Quantity>30此陳述式傳回的值是什麼？",
+   "q": "Product 資料表包含下列資料：\nID｜Name｜Quantity\n123｜Spoon｜33\n261｜Fork｜17\n378｜Plate｜20\n459｜Taiwan｜51\n你執行下列陳述式：\nSELECT COUNT (*) FROM Product WHERE Quantity>30\n此陳述式傳回的值是什麼？",
    "o": [
     "20",
     "84",

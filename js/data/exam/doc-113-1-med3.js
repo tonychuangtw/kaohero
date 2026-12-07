@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "4位醫學生分別使用下列量表評估病人的預後，何者最不恰當？ 學生 量表 評估對象 甲生 APACHE II Score 加護病房重症病人 乙生 BODE Index 壓傷（pressure injury）病人 International 丙生 非何杰金氏淋巴瘤（non-Hodgkin's lymphoma）病人 Prognostic Index 非ST波段上升之急性冠心症（non-ST segment elevation acute 丁生 TIMI Risk Score coronary syndrome）病人",
+   "q": "4位醫學生分別使用下列量表評估病人的預後，何者最不恰當？\n學生｜量表｜評估對象\n甲生｜APACHE II Score｜加護病房重症病人\n乙生｜BODE Index｜壓傷（pressure injury）病人\n丙生｜International Prognostic Index｜非何杰金氏淋巴瘤（non-Hodgkin's lymphoma）病人\n丁生｜TIMI Risk Score｜非ST波段上升之急性冠心症（non-ST segment elevation acute coronary syndrome）病人",
    "o": [
     "甲生",
     "乙生",

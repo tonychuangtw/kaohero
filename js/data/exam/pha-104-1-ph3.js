@@ -1120,7 +1120,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "已知phenobarbital之藥動參數如下：\n藥品｜擬似分布體積（L） 清除率（mL/min）\nphenobarbital｜50｜5\n今在一洗腎病患上，得到下列數據：引血流到血液透析儀之血流速率為350 mL/min。藥品濃度分析顯示：phenobarbital進與出透析儀之濃度分別為：30及24 mg/L。請估算phenobarbital在此血液透析儀的透析清除率（dialysance，dialysis clearance）？",
+   "q": "已知phenobarbital之藥動參數如下：\n藥品｜擬似分布體積（L）｜清除率（mL/min）\nphenobarbital｜50｜5\n今在一洗腎病患上，得到下列數據：引血流到血液透析儀之血流速率為350 mL/min。藥品濃度分析顯示：phenobarbital進與出透析儀之濃度分別為：30及24 mg/L。請估算phenobarbital在此血液透析儀的透析清除率（dialysance，dialysis clearance）？",
    "o": [
     "12 mL/min",
     "70 mL/min",
