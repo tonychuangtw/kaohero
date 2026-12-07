@@ -3244,6 +3244,51 @@
     "cus-102-2-cusc014",
     "cus-102-2-cusc015"
    ]
+  },
+  {
+   "name": "113 年心理師",
+   "pids": [
+    "psy-113-1-psya001",
+    "psy-113-1-psya002",
+    "psy-113-1-psya003",
+    "psy-113-1-psya004",
+    "psy-113-1-psya005",
+    "psy-113-1-psya006",
+    "psy-113-1-psyb001",
+    "psy-113-1-psyb002",
+    "psy-113-1-psyb003",
+    "psy-113-1-psyb004",
+    "psy-113-1-psyb005",
+    "psy-113-1-psyb006"
+   ]
+  },
+  {
+   "name": "113 年公共衛生師",
+   "pids": [
+    "phs-113-1-phs001",
+    "phs-113-1-phs002",
+    "phs-113-1-phs003",
+    "phs-113-1-phs004",
+    "phs-113-1-phs005",
+    "phs-113-1-phs006"
+   ]
+  },
+  {
+   "name": "112 年心理師",
+   "pids": [
+    "psy-112-1-psya001",
+    "psy-112-1-psya002",
+    "psy-112-1-psya003",
+    "psy-112-1-psya004",
+    "psy-112-1-psya005",
+    "psy-112-1-psya006",
+    "psy-112-1-psyb001",
+    "psy-112-1-psyb002",
+    "psy-112-1-psyb003",
+    "psy-112-1-psyb004",
+    "psy-112-1-psyb005",
+    "psy-112-1-psyb006"
+   ]
   }
  ],
  "done": [
@@ -3409,51 +3454,6 @@
   }
  ],
  "preparing": [
-  {
-   "name": "113 年心理師",
-   "pids": [
-    "psy-113-1-psya001",
-    "psy-113-1-psya002",
-    "psy-113-1-psya003",
-    "psy-113-1-psya004",
-    "psy-113-1-psya005",
-    "psy-113-1-psya006",
-    "psy-113-1-psyb001",
-    "psy-113-1-psyb002",
-    "psy-113-1-psyb003",
-    "psy-113-1-psyb004",
-    "psy-113-1-psyb005",
-    "psy-113-1-psyb006"
-   ]
-  },
-  {
-   "name": "113 年公共衛生師",
-   "pids": [
-    "phs-113-1-phs001",
-    "phs-113-1-phs002",
-    "phs-113-1-phs003",
-    "phs-113-1-phs004",
-    "phs-113-1-phs005",
-    "phs-113-1-phs006"
-   ]
-  },
-  {
-   "name": "112 年心理師",
-   "pids": [
-    "psy-112-1-psya001",
-    "psy-112-1-psya002",
-    "psy-112-1-psya003",
-    "psy-112-1-psya004",
-    "psy-112-1-psya005",
-    "psy-112-1-psya006",
-    "psy-112-1-psyb001",
-    "psy-112-1-psyb002",
-    "psy-112-1-psyb003",
-    "psy-112-1-psyb004",
-    "psy-112-1-psyb005",
-    "psy-112-1-psyb006"
-   ]
-  },
   {
    "name": "112 年公共衛生師",
    "pids": [
