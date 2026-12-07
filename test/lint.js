@@ -9,6 +9,8 @@ const key = (s, id) => /^tou-|^\w+-\d+-1-[a-z]+00[26]#/.test(id) ? s.trim() : ns
 const { fixPaper } = require('../tools/textfix.js');
 const { fixQ } = require('../tools/chemfix.js');
 const RULES = [
+  ['角度符號變菱形', q => /◊/.test(q.q + q.o.join('')), '「◊」是轉檔壞掉的「∠」→ 對原卷換回來'],
+  ['根號不見', q => /\d [23] ?(sin|cos|∠|安培|伏特)/.test(q.q + '\n' + q.o.join('\n')), '「100 2 sin」原卷是 100√2 sin → 看原卷補 √'],
   ['化學式沒下標', q => !!fixQ(q), 'CO2、PaO2、Ca2+ 這類沒有上下標 → node tools/chemfix.js --write <pid>'],
   ['下標跑掉', q => /(PaCO|PaO|FiO|SpO|SaO|HCO)(?![A-Za-z0-9₀-₉²³])|cm ?H O/.test([q.q, ...q.o, q.psg || ''].join('\n')),
     'PaO₂、HCO₃⁻、cm H₂O 的數字不見了，多半跑到行尾或下一行開頭 → 看原卷，用 tools/set-img2t.js 改'],

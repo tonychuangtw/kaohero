@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad6'] = {
    "q": "下列放射性核種的敘述何者正確？",
    "o": [
     "⁹⁰Y為純β⁻發射體（pure β⁻ emitter），⁹⁰Y的β⁻能量小於母核（parent nuclide）⁹⁰Sr的β⁻能量",
-    "¹⁷⁷Lu為β⁻和γ發射體，其最大β⁻能量Eβ-,max為497 keV",
+    "¹⁷⁷Lu為β⁻和γ發射體，其最大β⁻能量Eβ⁻,max為497 keV",
     "¹⁸⁶Re主要進行電子捕獲（electron capture），少部分進行β⁻蛻變",
     "²¹¹At的半衰期為0.3天，釋出能量5.8與7.5 MeV的α粒子，其在水中射程為6.5 mm"
    ],

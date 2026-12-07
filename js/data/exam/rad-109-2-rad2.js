@@ -1125,8 +1125,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad2'] = {
    "type": "single",
    "q": "承上題，₂₁Sc轉換至₂₀Ca應為下列何種蛻變而得？",
    "o": [
-    "β- decay",
-    "β+ decay",
+    "β⁻ decay",
+    "β⁺ decay",
     "α decay",
     "neutron decay"
    ],

@@ -1134,8 +1134,8 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "type": "single",
    "q": "逆轉錄酶抑制劑 emtricitabine 之結構（如下圖），R 為下列何種取代基？",
    "o": [
-    "CH3",
-    "C2 H5",
+    "CH₃",
+    "C₂H₅",
     "F",
     "Cl"
    ],
