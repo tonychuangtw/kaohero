@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "控制單元，算術邏輯單元",
     "輸入，控制單元，輸出單元"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 中央處理器（CPU）主要由控制單元（CU）與算術邏輯單元（ALU）組成：控制單元負責擷取、解碼指令並協調各部件，ALU 負責算術與邏輯運算，兩者再配合內部暫存器運作。\n❌ (A) 輸入、輸出單元負責電腦與外界交換資料（如鍵盤、螢幕），屬於 CPU 以外的周邊部分。\n❌ (B) 輸入、記憶、輸出單元是五大單元中 CPU 以外的三個，正好不含 CPU 的組成。\n❌ (D) 控制單元雖屬於 CPU，但輸入與輸出單元不是，且漏掉負責運算的 ALU。\n📚 出處：計算機概論「電腦硬體五大單元」（CPU＝控制單元＋算術邏輯單元）"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "約 24.5 吋",
     "約 27.1 吋"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 螢幕尺寸指對角線長度。寬＝1920×0.25＝480 mm，高＝1080×0.25＝270 mm，對角線＝√(480²＋270²)≈550.7 mm；1 吋＝25.4 mm，550.7÷25.4≈21.7 吋。\n❌ (A) 18.9 吋約為 480÷25.4，只算了螢幕寬度，沒有求對角線。\n❌ (C) 24.5 吋約為 622 mm，在此解析度下點距需約 0.28 mm，與題目的 0.25 mm 不符。\n❌ (D) 27.1 吋約為 688 mm，點距需約 0.31 mm 才會有此尺寸。\n📚 出處：計算機概論「輸出設備—液晶螢幕的解析度、點距與尺寸」（對角線長度換算）"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "載入聯結（load linked）／條件儲存（store conditional）機制",
     "程序切換（context switch）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 程序切換是作業系統儲存目前程序的狀態、載入另一程序狀態，讓 CPU 輪流執行多個程序的機制；它本身不提供互斥，無法保證多個處理器正確存取共享資料。\n❌ (A) 鎖是同步機制：處理器須先取得鎖才能進入臨界區，存取完再釋放，確保同一時間只有一方更動共享資料。\n❌ (B) 不可切分的交換把「讀出舊值並寫入新值」合為不可中斷的單一動作，是實作鎖的硬體基礎。\n❌ (C) 載入聯結／條件儲存成對使用：若載入後該位址已被他人改寫，條件儲存就會失敗並重試，藉此達成不可切分的讀改寫。\n📚 出處：Patterson & Hennessy《Computer Organization and Design》第 2 章 Instructions: Language of the Computer（Parallelism and Instructions: Synchronization）"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "Motorola 68000",
     "AMD Athlon"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) MIPS 是典型的精簡指令集（RISC）架構，指令長度固定、格式少，且只有載入與儲存指令能存取記憶體，與 ARM 同屬 RISC。\n❌ (A) Intel Core i7 採用 x86 指令集，指令長度不固定且定址模式多，屬於複雜指令集（CISC）。\n❌ (C) Motorola 68000 具有變動長度指令與豐富的定址模式，是經典的 CISC 處理器。\n❌ (D) AMD Athlon 與 Intel 處理器相容，同樣採用 x86 指令集，屬於 CISC。\n📚 出處：計算機組織「指令集架構—RISC 與 CISC 的比較」"
   },
   {
    "n": 5,
@@ -78,7 +82,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "main memory",
     "registers"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 暫存器（registers）位於 CPU 內部，可配合處理器時脈直接存取，速度最快；但成本高、數量少，容量也最小，位於記憶體階層的最頂端。\n❌ (A) CD-ROM 是光學儲存媒體，需靠馬達轉動與讀取頭定位，速度很慢，容量約數百 MB，遠大於暫存器。\n❌ (B) 硬碟屬於輔助記憶體，容量大，但存取時間為毫秒等級，遠慢於暫存器。\n❌ (C) 主記憶體的存取時間約數十奈秒，比硬碟快但比暫存器慢，容量也遠大於暫存器。\n📚 出處：計算機組織「記憶體階層（Memory Hierarchy）」（暫存器＞快取＞主記憶體＞輔助記憶體的速度排序）"
   },
   {
    "n": 6,
@@ -91,7 +96,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "資料暫存器（Data Register）與指令暫存器（Instruction Register）",
     "指令暫存器（Instruction Register）與程式計數暫存器（Program Counter）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 擷取階段中，程式計數暫存器（PC）提供下一道指令的記憶體位址，控制單元依此取回指令並放入指令暫存器（IR），接著 PC 遞增指向下一道指令，因此參與者是 PC 與 IR。\n❌ (A) 算數暫存器與資料暫存器存放運算元與運算結果，主要用在執行階段。\n❌ (B) PC 確實參與擷取，但算數暫存器是在執行運算時才使用。\n❌ (C) IR 確實參與擷取，但存放運算資料的資料暫存器不負責指出或保存指令，且此選項漏掉提供位址的 PC。\n📚 出處：Forouzan《Foundations of Computer Science》第 5 章 Computer Organization（機器週期：擷取、解碼、執行）"
   },
   {
    "n": 7,
@@ -104,7 +110,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "提升資料搬移的傳輸效率",
     "減少中央處理器（central processing unit, CPU）於資料搬移時的負載"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 此敘述錯誤，故不是 DMA 的優點。DMA 必須有 DMA 控制器代替 CPU 掌控匯流排並搬移資料，硬體成本反而增加。\n❌ (B) 是優點：搬移期間 CPU 只需在開始時設定、結束時處理中斷，其餘時間可執行其他程序。\n❌ (C) 是優點：資料由裝置與記憶體直接傳輸，不必經 CPU 暫存器逐筆轉手，大量搬移時效率較高。\n❌ (D) 是優點：PIO 需由 CPU 反覆檢查狀態並逐筆搬移，DMA 則把這些工作交給控制器，減輕 CPU 負載。\n📚 出處：Silberschatz《Operating System Concepts》I/O Systems 章（Direct Memory Access 與 Programmed I/O）"
   },
   {
    "n": 8,
@@ -117,7 +124,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "30TB",
     "40TB"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) RAID 5 把同位元資訊分散存於各顆硬碟，總共占用相當於一顆硬碟的容量，可用空間＝(n－1)×單顆容量＝(4－1)×10TB＝30TB，並可容許一顆硬碟故障。\n❌ (A) 10TB 是四顆硬碟全部互為鏡像（RAID 1）時的可用空間。\n❌ (B) 20TB 是使用兩顆硬碟容量作備援的結果，如 RAID 6 或 RAID 10。\n❌ (D) 40TB 是完全沒有備援的 RAID 0 的可用空間。\n📚 出處：Silberschatz《Operating System Concepts》Mass-Storage Structure 章（RAID Structure：RAID 5 可用容量）"
   },
   {
    "n": 9,
@@ -130,7 +138,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "強迫失誤（compulsory miss）",
     "寫入失誤（write miss）"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 直接映射中每個記憶體區塊只能放在一個固定位置，多個區塊對應同一位置時會互相擠出，造成衝突失誤。全關聯式允許區塊放在任何位置，因此可消除這類失誤。\n❌ (B) 容量失誤是快取裝不下程式所需的全部區塊造成，要靠加大快取容量改善，與映射方式無關。\n❌ (C) 強迫失誤發生在區塊第一次被存取時，任何映射方式都無法避免，可用加大區塊或預先擷取改善。\n❌ (D) 寫入失誤是依存取動作（讀或寫）區分的失誤，不是由映射限制造成的類別，並非全關聯式主要針對的對象。\n📚 出處：Patterson & Hennessy《Computer Organization and Design》第 5 章 Large and Fast: Exploiting Memory Hierarchy（3C 模型：強迫、容量、衝突失誤）"
   },
   {
    "n": 10,
@@ -143,7 +152,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "80",
     "90"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 容量單位每升一級乘以 2¹⁰：KB＝2¹⁰、MB＝2²⁰、GB＝2³⁰、TB＝2⁴⁰、PB＝2⁵⁰、EB＝2⁶⁰、ZB＝2⁷⁰，故 1 ZB＝2⁷⁰ Bytes。\n❌ (A) 2⁶⁰ Bytes 是 1 Exabyte（EB），比 ZB 小一級。\n❌ (C) 2⁸⁰ Bytes 是 1 Yottabyte（YB），比 ZB 大一級。\n❌ (D) 2⁹⁰ Bytes 比 YB 還大一級，不是 ZB。\n📚 出處：計算機概論「記憶體容量單位換算」（KB、MB、GB、TB、PB、EB、ZB、YB）"
   },
   {
    "n": 11,
@@ -156,7 +166,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "(7052)₈",
     "(2412)₈"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 562＝1×512＋0×64＋6×8＋2，故 (562)₁₀＝(1062)₈。8 補數＝7 補數＋1：7777－1062＝6715，再加 1 得 (6716)₈。驗算：1062＋6716＝(10000)₈，正確。\n❌ (A) (1062)₈ 只是轉換成 8 進制的結果，還沒有取補數。\n❌ (C) (7052)₈ 與 (1062)₈ 相加為 (10134)₈，不等於 (10000)₈，不是 8 補數。\n❌ (D) (2412)₈ 與 (1062)₈ 相加為 (3474)₈，同樣不等於 (10000)₈。\n📚 出處：Mano《Digital Design》第 1 章 Digital Systems and Binary Numbers（數制轉換與基底補數）"
   },
   {
    "n": 12,
@@ -169,7 +180,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "5",
     "6"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 漢明距離是兩個等長位元字串中對應位元不同的個數，可先做 XOR 再數 1 的個數：10011100 XOR 01110111＝11101011，共有 6 個 1，故距離為 6。\n❌ (A) 3 個不同位元不符合 XOR 結果 11101011，光是最左邊三個位元就已全部不同。\n❌ (B) 4 少算了 2 個；左四位元 1001 與 0111 有 3 個不同，右四位元 1100 與 0111 也有 3 個不同，合計為 6。\n❌ (C) 5 少算了 1 個；XOR 結果只有 2 個 0，表示 8 位元中僅 2 個相同，其餘 6 個都不同。\n📚 出處：Forouzan《Data Communications and Networking》Error Detection and Correction 章（Hamming Distance）"
   },
   {
    "n": 13,
@@ -182,7 +194,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "JIS X 0208",
     "Unicode"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Unicode（萬國碼）為世界各種文字的每個字元指定唯一的碼位，不同語言可共用同一套編碼，避免因各地編碼互不相容而產生亂碼。\n❌ (A) Big5 是以繁體中文為主的編碼，用它解讀其他語言編碼的內容時會出現亂碼。\n❌ (B) GB（如 GB 2312）是中國大陸以簡體中文為主的國家標準編碼，與 Big5 等編碼不相容。\n❌ (C) JIS X 0208 是日本的字元集標準，主要收錄日文假名與漢字，無法涵蓋各國文字。\n📚 出處：計算機概論「資料表示法—文字編碼系統」（Unicode 與各地區編碼）"
   },
   {
    "n": 14,
@@ -195,7 +208,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "指數位元部分為 10000110",
     "尾數位元部分為 10100101011100000000000"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) (A5.7)₁₆＝(10100101.0111)₂＝1.01001010111×2⁷。單倍精準數的指數採偏移值 127，故指數欄位＝7＋127＝134＝(10000110)₂。\n❌ (A) IEEE 754 單精度只有 1 個符號位元，表示整個數的正負；指數以偏移值方式表示，沒有另外的指數符號位元。\n❌ (B) 00000111 是實際指數 7 的二進位，沒有加上偏移值 127。\n❌ (D) 正規化後小數點左邊的 1 是隱藏位元，不會儲存，尾數應為 01001010111 後面補 0 至 23 位元；此選項誤把開頭的 1 也存入。\n📚 出處：Patterson & Hennessy《Computer Organization and Design》第 3 章 Arithmetic for Computers（IEEE 754 單精度浮點數表示法）"
   },
   {
    "n": 15,
@@ -208,7 +222,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "(2412)₁₀",
     "(96C)₁₆"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 先全部轉成十進位：(001010101010)₂＝682，(2345)₈＝1253，(1BD)₁₆＝445，總和＝2380。(4514)₈＝4×512＋5×64＋1×8＋4＝2380，相符。\n❌ (A) (100101101100)₂＝2048＋256＋64＋32＋8＋4＝2412，比正確結果多 32。\n❌ (C) 正確的十進位總和是 2380，不是 2412。\n❌ (D) (96C)₁₆＝9×256＋6×16＋12＝2412；正確的十六進位結果應為 (94C)₁₆。\n📚 出處：Mano《Digital Design》第 1 章 Digital Systems and Binary Numbers（二、八、十、十六進位轉換）"
   },
   {
    "n": 16,
@@ -221,7 +236,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "A＋1",
     "A（A＋B）"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 任何變數與 1 做 OR，結果恆為 1，即 A＋1＝1；當 A＝0 時結果仍為 1，所以不等於 A。\n❌ (A) 依冪等律 A．A＝A，變數與自己做 AND 仍為本身。\n❌ (B) 依冪等律 A＋A＝A，變數與自己做 OR 仍為本身。\n❌ (D) 依吸收律 A(A＋B)＝A．A＋A．B＝A＋AB＝A(1＋B)＝A，結果等於 A。\n📚 出處：Mano《Digital Design》第 2 章 Boolean Algebra and Logic Gates（布林代數基本定理：冪等律、吸收律、支配律）"
   },
   {
    "n": 17,
@@ -235,7 +251,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "16"
    ],
    "a": 2,
-   "fig": "img/q/113040_145_1411_17.webp"
+   "fig": "img/q/113040_145_1411_17.webp",
+   "exp": "✅ (C) 圖中四個 D 型正反器串接，最後一級的反相輸出 Q̅₃ 接回 D₀，是強生計數器（Johnson counter），n 級共有 2n 個狀態。Q₃Q₂Q₁Q₀ 依序為 0000→0001→0011→0111→1111→1110→1100→1000→0000，共 8 次觸發。\n❌ (A) 2 次觸發後狀態為 0011，尚未回到 0000。\n❌ (B) 4 次觸發後狀態為 1111；4 是一般環形計數器（由 Q₃ 直接接回）的狀態數，此圖接回的是反相輸出。\n❌ (D) 16 是 4 位元二進位計數器走遍全部狀態的次數，此電路從 0000 出發只會經過 8 個狀態。\n📚 出處：Mano《Digital Design》第 6 章 Registers and Counters（Johnson Counter）"
   },
   {
    "n": 18,
@@ -248,7 +265,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "XOR",
     "NOT"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) XOR 的規則是兩位元不同為 1、相同為 0。1011 與 0101 逐位比較：1、0 得 1；0、1 得 1；1、0 得 1；1、1 得 0，結果為 1110，符合題目。\n❌ (A) AND 需兩位元皆為 1 才得 1，1011 AND 0101＝0001。\n❌ (B) OR 只要有一個為 1 就得 1，1011 OR 0101＝1111，最右位元與題目不符。\n❌ (D) NOT 是單一運算元的運算，不能放在兩個運算元之間使用。\n📚 出處：計算機概論「位元邏輯運算」（AND、OR、XOR、NOT 真值表）"
   },
   {
    "n": 19,
@@ -261,7 +279,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "（p∨ 〜q）∧ （q→p）",
     "（p→q）∨ （〜q∨ p）"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) p↔q 等價於 (p→q)∧(q→p)。條件句 q→p 可改寫成 〜q∨p，所以 (p→q)∧(〜q∨p) 就是 p↔q。\n❌ (B) q∨〜p 等價於 p→q，與前半相同，整式只剩 p→q；當 p 假、q 真時為真，但 p↔q 為假。\n❌ (C) p∨〜q 等價於 q→p，與後半相同，整式只剩 q→p；當 p 真、q 假時為真，但 p↔q 為假。\n❌ (D) 兩個條件改用「∨」連接，成為 (p→q)∨(q→p)，無論 p、q 真假都成立，是恆真式。\n📚 出處：Rosen《Discrete Mathematics and Its Applications》第 1 章 The Foundations: Logic and Proofs（Propositional Equivalences：雙條件句的等價式）"
   },
   {
    "n": 20,
@@ -274,7 +293,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "UTF-8 採用變動寬度編碼，最長編碼為 32 位元",
     "UTF-8 不反向相容於 ASCII 編碼"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) UTF-8 是變動寬度編碼，依字元碼位使用 1 到 4 個位元組，最長 4 個位元組，即 32 位元。\n❌ (A) UTF-8 的「8」是指以 8 位元為基本編碼單位，並非每個字元固定 8 位元；例如常用中文字多為 3 個位元組。\n❌ (B) UTF-16 以 16 位元為單位，但基本多文種平面以外的字元要用兩個單位（代理對）共 32 位元，也是變動寬度。\n❌ (D) UTF-8 對 ASCII 的 128 個字元採用相同的單一位元組編碼，因此反向相容於 ASCII。\n📚 出處：The Unicode Standard 第 2 章 General Structure（Encoding Forms：UTF-8、UTF-16、UTF-32）"
   },
   {
    "n": 21,
@@ -287,7 +307,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "狀態暫存器（status register）",
     "控制暫存器（control register）"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) I/O 裝置控制常用的四種暫存器是資料輸入、資料輸出、狀態與控制暫存器，其中沒有「流程暫存器」，缺少的應是資料輸出暫存器（data-out register）。\n❌ (A) 資料輸入暫存器供主機讀取裝置送來的資料，屬於四種之一。\n❌ (C) 狀態暫存器供主機讀取裝置狀態，例如是否忙碌、資料是否備妥、有無錯誤，屬於四種之一。\n❌ (D) 控制暫存器由主機寫入，用來啟動命令或改變裝置的運作模式，屬於四種之一。\n📚 出處：Silberschatz《Operating System Concepts》I/O Systems 章（I/O Hardware：data-in、data-out、status、control registers）"
   },
   {
    "n": 22,
@@ -300,7 +321,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "(589)₁₀",
     "(24E)₁₆"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) (2AB)₁₆＝2×256＋10×16＋11＝683，(5C)₁₆＝5×16＋12＝92，相減得 591。(1117)₈＝512＋64＋8＋7＝591，相符。\n❌ (A) (1001001011)₂＝512＋64＋8＋2＋1＝587，不等於 591；正確的二進位為 (1001001111)₂。\n❌ (C) 正確的十進位結果是 591，不是 589。\n❌ (D) (24E)₁₆＝2×256＋4×16＋14＝590，少了 1；正確的十六進位為 (24F)₁₆。\n📚 出處：Mano《Digital Design》第 1 章 Digital Systems and Binary Numbers（十六進位減法與數制轉換）"
   },
   {
    "n": 23,
@@ -313,7 +335,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "tb[8]",
     "tb[9]"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 依序存入，碰撞就往下一格找：32→tb[2]；14→tb[4]；72 的 2 已占用→tb[3]；53 的 3、4 已占用→tb[5]；95 的 5 已占用→tb[6]；64 的 4、5、6 已占用→tb[7]；86 的 6、7 已占用→tb[8]。\n❌ (A) tb[6] 是 86 的原始雜湊位址（86 除以 10 餘 6），但已被 95 占用。\n❌ (B) tb[7] 是探測的下一格，但已被 64 占用。\n❌ (D) tb[9] 在 tb[8] 之後，線性探測遇到第一個空格 tb[8] 就會存入，不會再往後找。\n📚 出處：Horowitz & Sahni《Fundamentals of Data Structures》第 8 章 Hashing（線性探測法處理溢位）"
   },
   {
    "n": 24,
@@ -326,7 +349,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "即時系統（realtime system）",
     "分時系統（time-sharing system）"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 批次系統把一段期間內的資料或工作累積起來，再一次集中處理，過程中不需與使用者互動。每月一次集中印製並寄發所有帳單，正是批次處理的概念。\n❌ (B) 分散式系統是由多台以網路連接的電腦共同完成工作，重點在運算資源分散，而非定期集中處理。\n❌ (C) 即時系統要求在嚴格的時限內回應，如飛航控制；月底才處理的帳單沒有這種需求。\n❌ (D) 分時系統把 CPU 時間切成小段輪流分給多位使用者，強調即時互動，與集中印製帳單不同。\n📚 出處：Silberschatz《Operating System Concepts》第 1 章 Introduction（作業系統類型：批次、分時、即時、分散式系統）"
   },
   {
    "n": 25,
@@ -339,7 +363,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "friend class",
     "call by value"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 在類別中以 friend class 宣告另一個類別為夥伴後，該類別的成員函式就能存取本類別的 private 與 protected 成員。夥伴關係是單向的，也不會被繼承。\n❌ (A) template（樣板）讓函式或類別以型別為參數，用於泛型程式設計，不會改變存取權限。\n❌ (B) copy constructor（複製建構子）用同類別的既有物件來初始化新物件，與開放其他類別存取無關。\n❌ (D) call by value（傳值呼叫）是把引數的值複製給參數的傳遞方式，不涉及類別成員的存取控制。\n📚 出處：Deitel《C++ How to Program》Classes: A Deeper Look 章（friend Functions and friend Classes）"
   },
   {
    "n": 26,
@@ -352,7 +377,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "關聯運算（JOIN）",
     "聯集運算（UNION）"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 投影運算（PROJECT，π）是從關係中取出指定的欄（屬性），保留所有資料在該屬性上的值，相當於表格的垂直切割，符合題意。\n❌ (A) 選擇運算（SELECT，σ）是依條件挑出符合的列（tuple），屬水平切割，會保留所有欄位。注意它與 SQL 的 SELECT 子句不同，後者較接近投影。\n❌ (C) 關聯運算（JOIN）是依相關屬性把兩個關係的資料合併，不是從單一關係抽取屬性。\n❌ (D) 聯集運算（UNION）是把兩個結構相容的關係之資料列合併並去除重複。\n📚 出處：Elmasri & Navathe《Fundamentals of Database Systems》The Relational Algebra and Relational Calculus 章（SELECT 與 PROJECT 運算）"
   },
   {
    "n": 27,
@@ -365,7 +391,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "飢餓（starvation）",
     "分頁（paging）"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 死結是多個程序各自占有部分資源，又互相等待對方的資源而全部停滯。若作業系統對程序取得資源設下限制，例如所需資源齊備才准執行，或限制占有資源的時間，就能破壞占有並等待等條件而防止死結。\n❌ (B) 同步是協調多個程序存取共享資源的正常機制，是要達成的目標，不是要防止的狀況。\n❌ (C) 飢餓是程序長期等不到資源；對程序設置過多資源限制反而可能引發飢餓，而非防止它。\n❌ (D) 分頁是把記憶體切成固定大小區塊的管理技術，不是需要防止的異常狀況。\n📚 出處：Forouzan《Foundations of Computer Science》第 7 章 Operating Systems（Process Manager：Deadlock 與 Starvation）"
   },
   {
    "n": 28,
@@ -379,7 +406,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "12"
    ],
    "a": 2,
-   "fig": "img/q/113040_145_1411_28.webp"
+   "fig": "img/q/113040_145_1411_28.webp",
+   "exp": "✅ (C) 表中只給抵達順序而無抵達時間，視為都已在佇列中，依優先權執行 P3→P2→P1。P3 等待 0，P2 等待 12，P1 等待 12＋9＝21，平均＝(0＋12＋21)÷3＝11 毫秒。\n❌ (A) 9 毫秒是 P2 的所需執行時間，不是平均等待時間。\n❌ (B) 10 毫秒是依最短工作優先 P2→P3→P1 的結果：(0＋9＋21)÷3＝10，不符合題目給的優先權。\n❌ (D) 12 毫秒是三個程序執行時間的平均 (15＋9＋12)÷3，也是 P2 單獨的等待時間，並非平均等待時間。\n📚 出處：Silberschatz《Operating System Concepts》CPU Scheduling 章（Priority Scheduling 與平均等待時間計算）"
   },
   {
    "n": 29,
@@ -392,7 +420,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "集群分析（cluster analysis）",
     "關聯分析（association analysis）"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 類別鑑別是把目標類別的特徵與一個或多個對照類別相比，找出彼此的差異。題目已有「買二手商品」與「買全新商品」兩個類別，要找兩者差異，正屬此技術。\n❌ (A) 類別描述著重歸納某一類別資料的共同特徵，例如買二手商品的人有哪些特性，不以兩類之間的差異為重點。\n❌ (C) 集群分析是在沒有預先定義類別的情況下，依相似度把資料自動分群；本題的類別已事先知道。\n❌ (D) 關聯分析是找出項目之間常一起出現的關係，例如買麵包的人也常買牛奶。\n📚 出處：Han & Kamber《Data Mining: Concepts and Techniques》第 1 章 Introduction（Class/Concept Description：Characterization and Discrimination）"
   },
   {
    "n": 30,
@@ -405,7 +434,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "由於檔案系統是架構在磁碟上，所以為了加快檔案系統處理的時間，通常在主記憶體內會有磁碟快取記憶體，有時也會在磁碟機控制介面內加上快取記憶體，以便發揮局限性的特性",
     "由於系統管理者對檔案系統有最高的存取權限，若使用者沒有將檔案作特殊的保護，可能造成私密性曝光等問題，因此密碼學的加密及解密便派上用場"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 以加密防止未經授權者（甚至權限很高的系統管理者）看到檔案內容，保護的是資料的機密性，屬於資訊安全的核心目標。\n❌ (A) 一致性核對程式是在當機後檢查並修復檔案系統的資料結構，屬於檔案系統的可靠性與復原，不是防範未授權存取。\n❌ (B) 緊湊空間處理（磁碟重組）是把零散的區塊集中，用來解決碎裂問題並改善空間與存取效率。\n❌ (C) 磁碟快取利用局限性原理把常用資料放在較快的記憶體中，目的是提升存取效能。\n📚 出處：Silberschatz《Operating System Concepts》Security 章（Cryptography as a Security Tool：以加密保護資料機密性）"
   },
   {
    "n": 31,
@@ -418,7 +448,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "Phong shading",
     "Ray tracing"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 光線追蹤（Ray tracing）沿光線路徑計算它與場景中各物體的相交、反射、折射與陰影，會考慮物體之間的光線影響，因此屬於全局照明模型。\n❌ (A) Flat shading 對每個多邊形只算一次顏色並整面填滿，只考慮光源與該面的關係，屬於局部照明的著色法。\n❌ (B) Gouraud shading 先計算各頂點的顏色，再於多邊形內部內插，同樣不考慮其他物體反射的光。\n❌ (C) Phong shading 內插的是法向量，再逐像素計算光照，亮點較自然，但仍只處理光源直接照射的局部照明。\n📚 出處：Hearn & Baker《Computer Graphics》Illumination Models and Surface-Rendering Methods 章（多邊形著色法與 Ray-Tracing Methods）"
   },
   {
    "n": 32,
@@ -431,7 +462,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "PPI",
     "Second"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) FPS（Frames Per Second）是每秒播放的影格數，用來衡量影像播放速度；數值越高，動作看起來越流暢，例如電影常用 24 FPS。\n❌ (A) dB（分貝）是表示相對強度的對數單位，常用於音量或訊號雜訊比。\n❌ (C) PPI（Pixels Per Inch）是每英吋的像素數，用來衡量影像或螢幕的像素密度。\n❌ (D) Second（秒）是時間單位，只能表示播放長度，無法單獨表示每單位時間播放幾張影格。\n📚 出處：多媒體概論「數位視訊—影格速率（Frame Rate）」"
   },
   {
    "n": 33,
@@ -444,7 +476,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "摺積（Convolution）",
     "壓縮（Compression）"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 空間濾鏡是用一個小矩陣（遮罩或核心）在影像上逐點滑動，把鄰近像素與對應權重相乘後加總，得到新像素值，這就是摺積運算。模糊、銳化、邊緣偵測都可用不同的核心完成。\n❌ (A) 取樣是把連續影像轉成離散像素的數位化步驟，決定影像的空間解析度。\n❌ (B) 內插是由已知像素估算未知位置的值，主要用於影像縮放與旋轉。\n❌ (D) 壓縮是去除冗餘以減少資料量，目的在節省儲存空間與頻寬。\n📚 出處：Gonzalez & Woods《Digital Image Processing》第 3 章 Intensity Transformations and Spatial Filtering（空間濾波與摺積）"
   },
   {
    "n": 34,
@@ -457,7 +490,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "BGA",
     "HSV"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) BGA 不是影像或視訊的色彩空間；此縮寫一般指球柵陣列封裝（Ball Grid Array），是積體電路的封裝技術。\n❌ (A) RGB 以紅、綠、藍三原色光相加來表示顏色，是螢幕與數位影像最常用的色彩空間。\n❌ (B) YUV 把亮度（Y）與色度（U、V）分開，可利用人眼對色度較不敏感的特性減少色度資料，常用於視訊。\n❌ (D) HSV 以色相、飽和度、明度描述顏色，較接近人對色彩的直覺，常用於影像處理與選色工具。\n📚 出處：Gonzalez & Woods《Digital Image Processing》Color Image Processing 章（色彩模型 Color Models）"
   },
   {
    "n": 35,
@@ -470,7 +504,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "30",
     "40"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 未壓縮的資料率＝1000×1000 像素×24 位元×30 fps＝720×10⁶ bps＝720 Mbps。壓縮倍率＝720÷36＝20，故至少需壓縮 20 倍。\n❌ (A) 壓縮 10 倍後仍需 72 Mbps，超過 36 Mbps 的傳輸速率。\n❌ (C) 壓縮 30 倍後為 24 Mbps，雖然能傳輸，但超過所需，不是「至少」的倍率。\n❌ (D) 壓縮 40 倍後為 18 Mbps，同樣可傳輸但並非最低需求。\n📚 出處：多媒體概論「數位視訊—資料率與壓縮比計算」（解析度×色彩深度×影格速率）"
   },
   {
    "n": 36,
@@ -483,7 +518,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "高壓縮比的 SD 可用於電腦直接播放，或網際網路的應用",
     "SD 格式中的壓縮比例越大，其檔案越大"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) SD（標準畫質）解析度較低，再經高壓縮比處理後檔案更小，所需頻寬與運算量都低，適合在電腦直接播放或透過網際網路傳輸。\n❌ (A) HD（高畫質）的像素數比 SD 多，在相近的壓縮條件下，所需資料容量較大而非較小。\n❌ (B) HD 的解析度如 1280×720 或 1920×1080，高於 SD 的 720×480 等規格，畫質較佳而非較差。\n❌ (D) 壓縮比例越大，表示資料被縮減得越多，檔案越小而非越大，但畫質可能隨之下降。\n📚 出處：多媒體概論「數位視訊—SD 與 HD 格式、壓縮比與檔案大小」"
   },
   {
    "n": 37,
@@ -496,7 +532,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "（X-Xmin）/（Xmax-Xmin）",
     "（X-μ）/（Xmax-Xmin）"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) (X－Xmin)/(Xmax－Xmin) 是最小值最大值正規化：X＝Xmin 時得 0，X＝Xmax 時得 1，其餘的值依比例落在 0 與 1 之間。\n❌ (A) (X－μ)/σ 是 Z 分數標準化，結果平均數為 0、標準差為 1，會有負值，且沒有固定的上下限。\n❌ (B) (X－Xmin)/σ 的最小值雖為 0，但最大值為 (Xmax－Xmin)/σ，不保證等於 1。\n❌ (D) (X－μ)/(Xmax－Xmin) 是平均值正規化，結果以 0 為中心，小於平均數的資料會變成負值，不在 [0,1] 內。\n📚 出處：Han & Kamber《Data Mining: Concepts and Techniques》Data Preprocessing 章（Min-Max Normalization 與 Z-score Normalization）"
   },
   {
    "n": 38,
@@ -509,7 +546,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "90",
     "120"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 交錯掃描把一個影格分成奇數線與偶數線兩個圖場，每個圖場以 1/60 秒描繪，兩個圖場合成一個完整影格需 2×1/60＝1/30 秒，故每秒播放 30 個影格（NTSC 彩色訊號精確值約 29.97）。\n❌ (B) 60 是每秒的圖場數，不是影格數；若採漸進式掃描且每 1/60 秒畫完整張，才是每秒 60 格。\n❌ (C) 90 與每影格由兩個 1/60 秒圖場組成的計算不符。\n❌ (D) 120 是把 60 乘以 2，但兩個圖場才組成一個影格，應除以 2。\n📚 出處：Li & Drew《Fundamentals of Multimedia》Fundamental Concepts in Video 章（Analog Video：交錯掃描與 NTSC）"
   },
   {
    "n": 39,
@@ -522,7 +560,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "H.264",
     "H.266"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) MPEG-7 的正式名稱是多媒體內容描述介面，用標準化的描述子記錄影音內容的特徵（如顏色、形狀、動作、旋律），目的是方便多媒體資訊的搜尋與檢索，本身並不著重壓縮影音。\n❌ (A) MPEG-4 是以物件為基礎的影音編碼標準，著重低位元率傳輸與互動式多媒體應用。\n❌ (C) H.264（MPEG-4 AVC）是視訊壓縮標準，目標是在相同畫質下降低位元率，廣泛用於網路影音與藍光光碟。\n❌ (D) H.266（VVC）是 H.265 的後繼視訊壓縮標準，著重更高的壓縮效率以支援 4K、8K 等內容。\n📚 出處：Li & Drew《Fundamentals of Multimedia》MPEG Video Coding 章（MPEG-4、MPEG-7：多媒體內容描述介面）"
   },
   {
    "n": 40,
@@ -535,7 +574,8 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb019'] = {
     "1024 色",
     "1 千 6 百萬色"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) GIF 採用索引色，每個像素最多以 8 位元記錄調色盤中的顏色編號，故最多可顯示 2⁸＝256 色。它適合色彩單純的圖示，並支援透明背景與動畫。\n❌ (A) 64 色只需 6 位元（2⁶），低於 GIF 的 8 位元上限。\n❌ (C) 1024 色需要 10 位元（2¹⁰），超過 GIF 每像素 8 位元的上限。\n❌ (D) 約 1 千 6 百萬色是 24 位元全彩（2²⁴＝16,777,216），JPEG 與 PNG 等格式才支援。\n📚 出處：多媒體概論「數位影像—影像檔案格式與色彩深度」（GIF 索引色 8 位元）"
   }
  ]
 };
