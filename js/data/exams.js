@@ -11112,7 +11112,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "111 年第二次　牙醫學（四）",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -11532,7 +11532,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "108 年第一次　牙醫學（四）",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -73958,7 +73958,7 @@ window.APP_EXAMS = [
   "subjName": "會計學概要",
   "label": "106 年　記帳士　會計學概要",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
