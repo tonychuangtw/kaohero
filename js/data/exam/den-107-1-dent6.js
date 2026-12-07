@@ -226,7 +226,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent6'] = {
     "anterior nasal spine"
    ],
    "a": 1,
-   "fig": "img/q/107020_304_66_15.webp"
+   "fig": "img/q/107020_304_66_15.webp",
+   "exp": "✅ (B) 圖中 54 號點位於顱顏正中線、兩側眼眶之間偏上方，在鼻腔頂點（9 號點）之上，呈向上突起的小尖形，即篩骨的雞冠（crista galli）。它在正面測顱片上影像清楚且位於中線，常用來建立正中矢狀參考線，評估顏面不對稱。\n❌ (A) glabella（眉間）是額骨在兩眉弓之間的前突部位，為平緩的骨面，正面片上沒有這種尖形輪廓；它主要在側面測顱片的額骨前緣上辨認。\n❌ (C) tip of nasal bone（鼻骨尖端）是鼻骨的最前下端，主要在側面測顱片上定位；54 號點在鼻腔輪廓頂點的上方，位置不符。\n❌ (D) anterior nasal spine（前鼻棘）位於鼻腔底部的正中線，相當於圖中 11 號點附近，遠低於 54 號點。\n📚 出處：Proffit, Contemporary Orthodontics, Orthodontic Diagnosis 章（正面測顱分析 posteroanterior cephalometric analysis：中線標記點 crista galli、ANS）"
   },
   {
    "n": 16,
