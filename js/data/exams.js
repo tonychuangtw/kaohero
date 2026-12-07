@@ -16488,7 +16488,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（四）",
   "label": "107 年第二次　藥學（四）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -16782,7 +16782,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（一）",
   "label": "105 年第二次　藥學（一）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -20982,7 +20982,7 @@ window.APP_EXAMS = [
   "subjName": "醫學分子檢驗學與臨床鏡檢學",
   "label": "108 年第二次　醫學分子檢驗學與臨床鏡檢學",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {

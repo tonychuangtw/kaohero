@@ -975,7 +975,8 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
     "2+3"
    ],
    "a": 3,
-   "fig": "img/q/105100_305_11_68.webp"
+   "fig": "img/q/105100_305_11_68.webp",
+   "exp": "✅ (D) 臨床用methylphenidate為threo型外消旋物，由(2R,2'R)與(2S,2'S)一對鏡像異構物組成。依CIP規則判定，結構2的兩個掌性中心為S,S，結構3為R,R，兩者互為鏡像且皆為threo型。\n❌ (A) 結構1的哌啶環C2為S、α碳為R，屬erythro型；它與結構2只差α碳的組態，是非鏡像異構物，不是臨床用的外消旋組合。\n❌ (B) 結構3為R,R的threo型，結構4的哌啶環C2為R、α碳為S，屬erythro型，兩者為非鏡像異構物。\n❌ (C) 結構1與4雖互為鏡像異構物，但兩者都是erythro型，中樞興奮活性遠低於threo型，不是臨床使用的成分。\n📚 出處：藥物化學—中樞神經興奮劑methylphenidate之立體化學與構效關係（threo型外消旋物，其中R,R體為dexmethylphenidate）"
   },
   {
    "n": 69,
