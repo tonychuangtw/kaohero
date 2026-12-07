@@ -39280,7 +39280,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "112 年　三等　法學知識與英文",
   "n": 50,
-  "exp": 45,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -40358,7 +40358,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "111 年　三等　工程數學",
   "n": 20,
-  "exp": 18,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -40736,7 +40736,7 @@ window.APP_EXAMS = [
   "subjName": "有機化學概要",
   "label": "111 年　四等　有機化學概要",
   "n": 25,
-  "exp": 20,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -41058,7 +41058,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "110 年　三等　法學知識與英文",
   "n": 50,
-  "exp": 45,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -41268,7 +41268,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "110 年　三等　工程數學",
   "n": 20,
-  "exp": 15,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -41576,7 +41576,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（電子工程組）",
   "label": "110 年　四等　計算機概要（電子工程組）",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -41590,7 +41590,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（資訊處理組）",
   "label": "110 年　四等　計算機概要（資訊處理組）",
   "n": 40,
-  "exp": 37,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -41870,7 +41870,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "110 年　五等　基本電學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -41884,7 +41884,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "110 年　五等　電子學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -42458,7 +42458,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（資訊處理組）",
   "label": "109 年　四等　計算機概要（資訊處理組）",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -42738,7 +42738,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "109 年　五等　基本電學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -42752,7 +42752,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "109 年　五等　電子學大意",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {

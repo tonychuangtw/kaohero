@@ -129,7 +129,8 @@ window.APP_EXAM_PAPERS['loc-109-1-c029'] = {
     "VO@HI< 4.3 VQ2VI1 R2R4 VOCLQ1VI2 R1R35V~2V 0V~4VVI10 t1 T t2 tVI2 ~2V ~4V 5V0V0 t1 T t2 t"
    ],
    "a": 3,
-   "fig": "img/q/109190_512_2614_8.webp"
+   "fig": "img/q/109190_512_2614_8.webp",
+   "exp": "✅ (D) 輸出高準位時 VI1＝5 V、VI2＝0 V，Q₁ 截止、Q₂ 導通並作射極隨耦器，VO＝VI1−IB·R₄−VBE。矽 BJT 的 VBE 約 0.7 V，再扣掉 R₄ 上的小壓降，VO＝5−0.7−IB·R₄，略低於 4.3 V。\n❌ (A) VO＝5 V 時 Q₂ 的 VBE 為 0 V 而截止，此時只剩 R₁、R₂ 分壓，會把 VO 往 2.5 V 拉，無法維持 5 V。\n❌ (B) 4.8 V 是以 VCE(sat)≈0.2 V 推算，但 Q₂ 基極最高只有 5 V，要進入飽和基極須高於集極約 0.5 V，做不到。\n❌ (C) VO 若高於 4.3 V，Q₂ 的 VBE 便不足 0.7 V，無法充分導通來供應電阻負載所需電流。\n📚 出處：電子學—BJT 放大器與開關電路：共集極（射極隨耦器）的輸出準位"
   },
   {
    "n": 9,
