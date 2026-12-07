@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-111-1-d008'] = {
     "podría dar",
     "podría prestar"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 句意為「Ana，拜託，可以給我一片口香糖嗎？」西班牙語常用現在式疑問句「¿me das…?」向熟人提出請求；口香糖吃掉後不會歸還，所以用「dar」（給）。\n❌ (B) 「me prestas」意為你借我，用於之後會歸還的物品，例如筆或書；口香糖是消耗品，不用「prestar」。\n❌ (C) 「podría dar」缺少表示「給我」的間接受詞代名詞「me」，應說「podría darme」；而且這是敬稱 usted 的形式，與直呼 Ana、對方以「espera」回答的熟稔語氣不合。\n❌ (D) 「podría prestar」同樣缺少「me」並使用敬稱，而且「prestar」也不適用於消耗品。\n📚 出處：西班牙語文法－請求句型「¿me das…?」及「dar」與「prestar」的區別"
   },
   {
    "n": 71,

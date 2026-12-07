@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
     "upgrade",
     "coverage"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 「upgrade」意為升等，「an upgrade to the business class」就是升等到商務艙。報到櫃檯人員接著說要查看商務艙是否還有座位，前後文相符。\n❌ (A) 「dismay」意為沮喪、驚慌，是情緒名詞，不能與「to the business class」搭配。\n❌ (B) 「installment」意為分期付款的一期或連載的一集，與艙等更換無關。\n❌ (D) 「coverage」意為保險範圍或新聞報導，與詢問商務艙座位的情境不合。\n📚 出處：英文字彙－機場報到情境用語「upgrade」（艙等升級）"
   },
   {
    "n": 71,

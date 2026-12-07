@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
     "facilities",
     "chains"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 「facilities」意為設施。櫃檯人員回答有酒吧、健身房、游泳池、網球場與自助餐廳，都是飯店設施，可知客人詢問的是「hotel facilities」。\n❌ (A) 「vacancies」意為空房；若問空房，回答應是有無房間或房型，而不是列出場地。\n❌ (B) 「appointments」意為約會、預約，與回答列出的酒吧、泳池等內容無關。\n❌ (D) 「chains」意為連鎖，「hotel chain」是連鎖飯店集團；回答並未提到其他分店或品牌。\n📚 出處：英文字彙－旅館情境用語「hotel facilities」"
   },
   {
    "n": 71,

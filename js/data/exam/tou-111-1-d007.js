@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
     "gewachsen",
     "getragen"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 句意為「臺灣的微晶片在全世界享有良好聲譽」。「einen guten Ruf genießen」是固定搭配，意為享有好名聲；主詞「Microchips」為複數，動詞用「genießen」正確。\n❌ (A) 「gewichten」意為加權、評估比重，不能與「einen guten Ruf」搭配。\n❌ (C) 「gewachsen」是「wachsen」（成長）的過去分詞，不能單獨作句中的變位動詞；「wachsen」也不接第四格受詞。\n❌ (D) 「getragen」是「tragen」（穿、攜帶）的過去分詞，缺少助動詞，不能單獨作述語，語意也不合。\n📚 出處：德語詞彙－名詞與動詞固定搭配「einen guten Ruf genießen」"
   },
   {
    "n": 71,

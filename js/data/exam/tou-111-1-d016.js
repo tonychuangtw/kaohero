@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
     "dianjurkan",
     "dibungkus"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 句意為「所收取的費用為成人新臺幣 800 元，4 至 11 歲兒童 400 元」。「dikenakan」是「kenakan」的被動形，意為被收取、被課徵，「bayaran yang dikenakan」是表示收費金額的固定搭配。\n❌ (A) 「dibetulkan」意為被修正、被修理，不能用來說明票價金額。\n❌ (C) 「dianjurkan」意為被舉辦或被提倡，多用於活動，與費用搭配不當。\n❌ (D) 「dibungkus」意為被包裝、打包，多用於食物或物品，與收費無關。\n📚 出處：馬來語字彙－被動動詞「dikenakan」與「bayaran」的搭配"
   },
   {
    "n": 71,

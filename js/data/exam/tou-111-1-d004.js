@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
     "at",
     "in"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「be famous for＋名詞」意為以某事物聞名。句意為「臺灣以豐富的水果供應聞名」，水果是聞名的原因，所以用「for」。\n❌ (B) 「on」多表示在表面上、在某日或關於某主題，不與「famous」搭配表示聞名的原因。\n❌ (C) 「at」常見於「be good at」（擅長），不能用於「famous」之後表示原因。\n❌ (D) 「famous in」後面接地點，表示在某地很有名；這裡的「its rich fruit supply」是聞名的原因，不是地點。\n📚 出處：英文文法－形容詞與介系詞搭配「be famous for」"
   },
   {
    "n": 71,

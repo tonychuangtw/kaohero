@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-112-1-l008'] = {
     "dar las gracias",
     "pedir hora"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 句意為「您好，我是 Prada 太太。我打電話來是要______，因為我兒子身體不舒服」。「pedir hora」意為預約時間，常用於看診掛號；孩子不舒服而致電預約，語意最通順。\n❌ (A) 「estar resfriado」意為感冒，是一種身體狀態，不能作為打電話的目的；而且主詞是女性，形容詞也應為「resfriada」。\n❌ (B) 「tomar pastillas」意為吃藥片，不是打電話能達成的目的，與前後文不合。\n❌ (C) 「dar las gracias」意為道謝，與後面「因為我兒子不舒服」的理由無法銜接。\n📚 出處：西班牙語慣用語－「pedir hora」（預約看診）與「para＋原形動詞」表目的"
   },
   {
    "n": 71,

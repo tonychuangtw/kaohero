@@ -265,7 +265,8 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
     "de 1er à 7e"
    ],
    "a": 0,
-   "fig": "img/q/112040_503_0403_18.webp"
+   "fig": "img/q/112040_503_0403_18.webp",
+   "exp": "✅ (A) 依原卷圖檔，此選項為「du 1er au 7」，句意為「您 1 號到 7 號有空的雙人房嗎？」法語表示日期起訖用「du…au…」，日期前須有定冠詞；每月只有 1 號用序數「1er（premier）」，其餘日期用基數，所以 7 號寫成「7」。\n❌ (B) 「de 1 à 7」沒有與定冠詞「le」縮合，只像在說數字 1 到 7，不能表示具體日期；而且 1 號應寫成「1er」。\n❌ (C) 「du…au…」的結構正確，但 7 號應用基數「7」，不能用序數「7e」。\n❌ (D) 「de…à…」缺少定冠詞，而且 7 號誤用了序數「7e」，兩處都不正確。\n📚 出處：法語文法－日期表達法（「du…au…」與「le 1er」的序數用法）"
   },
   {
    "n": 19,
@@ -1006,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
     "Lisa a bien dormi.",
     "Lisa a mal dormi."
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 「passer une nuit blanche」字面是度過白色的夜晚，意為徹夜未眠。四個選項中，只有「Lisa a mal dormi」（Lisa 沒睡好）與整夜沒睡的意思最接近。\n❌ (A) 「Lisa fait son travail nocturne」意為 Lisa 上夜班；這個慣用語只表示整夜沒睡，並未說明原因是工作。\n❌ (B) 「Lisa participe aux activités toute la journée」意為 Lisa 整天參加活動，講的是白天，與夜晚沒睡無關。\n❌ (C) 「Lisa a bien dormi」意為 Lisa 睡得很好，與慣用語的意思正好相反。\n📚 出處：法語慣用語－「passer une nuit blanche」（徹夜未眠）"
   },
   {
    "n": 72,
