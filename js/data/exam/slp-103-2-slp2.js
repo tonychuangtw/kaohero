@@ -642,15 +642,13 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "失語症的治療可分成「以歷程處理為導向（process-oriented treatment」以及「以功能為導向（functional approach」，下列何者屬於以歷程處理為導向的治療方式？①Supported conversation intervention ②confrontation naming drills ③Sentence Production Program for Aphasia ④Promoting Aphasics’ Communicative Effectiveness（PACE） ⑤Semantic Feature Analysis Treatment ⑥Conversational coaching①④⑤ ②③⑤ ①④⑥ ②③④",
+   "q": "失語症的治療可分成「以歷程處理為導向（process-oriented treatment」以及「以功能為導向（functional approach」，下列何者屬於以歷程處理為導向的治療方式？①Supported conversation intervention ②confrontation naming drills ③Sentence Production Program for Aphasia ④Promoting Aphasics’ Communicative Effectiveness（PACE） ⑤Semantic Feature Analysis Treatment ⑥Conversational coaching①④⑤",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "①④⑤",
+    "②③⑤",
+    "①④⑥",
+    "②③④"
    ],
-   "needfig": true,
-   "fig": "img/q/103100_112_0802_45.webp",
    "a": 1,
    "exp": "✅ (B) ②對質命名練習詞彙提取，③失語症句子產生方案訓練句型，⑤語意特徵分析藉特徵活化目標詞。三者都直接練習語言處理歷程。\n❌ (A) ①支持性會話與④ PACE 都著重實際訊息交換。\n❌ (C) ①④⑥均以互動或會話成效為目標，屬功能導向。\n❌ (D) ②③符合，但④以聽者能否收到訊息為重點。\n📚 出處：失語症治療．語言歷程導向與功能性溝通導向"
   },
@@ -896,15 +894,13 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "以下有關「旋律語調治療法」（melodic intonation therapy, MIT）的敘述何者正確？的治療課程中共有三個級別（3 levels），每個級別又各有四到五種常用句型治療師教導個案以熟悉的旋律哼唱目標語句，以達到功能性溝通的治療目標此治療課程主要運用於複誦能力不佳的傳導型失語症、全失型失語症個案與跨皮質感覺型失語症病患之語言治療研究發現 MIT 對於布洛卡區（Broca’s area）受損、聽理解能力尚可、口語清晰度和流暢度不佳、且治療動機強烈的失語症個案最有治療成效",
+   "q": "以下有關「旋律語調治療法」（melodic intonation therapy, MIT）的敘述何者正確？的治療課程中共有",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "MIT 的治療課程中共有三個級別（3 levels），每個級別又各有四到五種常用句型",
+    "治療師教導個案以熟悉的旋律哼唱目標語句，以達到功能性溝通的治療目標",
+    "此治療課程主要運用於複誦能力不佳的傳導型失語症、全失型失語症個案與跨皮質感覺型失語症病患之語言治療",
+    "研究發現 MIT 對於布洛卡區（Broca’s area）受損、聽理解能力尚可、口語清晰度和流暢度不佳、且治療動機強烈的失語症個案最有治療成效"
    ],
-   "needfig": true,
-   "fig": "img/q/103100_112_0802_63.webp",
    "a": 3,
    "exp": "✅ (D) 旋律語調治療的典型對象是口語嚴重非流暢、聽理解相對保留且能投入練習的個案，與題述布洛卡型表現相符。\n❌ (A) 三級課程依語句難度與提示程度進階，各級並非固定四至五種句型。\n❌ (B) 治療依目標語句的重音設計簡化音高與節律，無須套用熟悉歌曲。\n❌ (C) 典型選案重視非流暢表達與相對保留的理解，不能僅依複誦困難選案。\n📚 出處：旋律語調治療．適用對象、語句吟誦與提示層級"
   },
@@ -926,15 +922,13 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "在「詞彙提取」（word retrieval）的測驗表現上，治療師發現劉先生對於名詞的提取特別有困難，而另一位個案曹先生則有提取動詞的困難。劉先生和曹先生受損的大腦區域（依序）最可能是？supramarginal gyrus; Left angular gyrus ior frontal cortex; Left occipito-parietal junction",
+   "q": "在「詞彙提取」（word retrieval）的測驗表現上，治療師發現劉先生對於名詞的提取特別有困難，而另一位個案曹先生則有提取動詞的困難。劉先生和曹先生受損的大腦區域（依序）最可能是？supramarginal",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Left supramarginal gyrus; Left angular gyrus",
+    "Left inferior temporal cortex; Left frontal operculum",
+    "Left inferior parietal cortex; Left posterior superior temporal cortex",
+    "Left anterior frontal cortex; Left occipito-parietal junction"
    ],
-   "needfig": true,
-   "fig": "img/q/103100_112_0802_65.webp",
    "a": 1,
    "exp": "✅ (B) 依經典病灶研究，物品名詞提取困難與左下顳皮質較相關，動作詞提取困難則可見於左額蓋受損，順序符合劉先生、曹先生。\n❌ (A) 左緣上迴與左角迴都在頂葉，未呈現題問的下顳與額葉配對。\n❌ (C) 此項將動詞困難配到左後上顳皮質，與題示典型配對不合。\n❌ (D) 此項把名詞配到左前額、動詞配到枕頂交界，兩者均不符。\n📚 出處：詞彙提取的神經心理學．名詞與動詞的病灶雙重分離"
   },

@@ -229,16 +229,14 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb019'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "布林函數 A + C 可由下列那一個運算式化簡而得？",
+   "q": "布林函數 A+C̄ 可由下列那一個運算式化簡而得？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "AB̄+B̄C̄+ABC",
+    "AC+B̄C̄+BC̄",
+    "AB+AC+B̄C̄",
+    "ĀC̄+AB+C̄"
    ],
    "a": 1,
-   "fig": "img/q/114040_145_1213_16.webp",
-   "needfig": true,
    "exp": "✅ (B) 題目要化簡出 A＋C'（' 表示補數）。AC＋B'C'＋BC'＝AC＋C'(B'＋B)＝AC＋C'＝(A＋C')(C＋C')＝A＋C'，符合。\n❌ (A) AB'＋B'C'＋ABC：代入 A=0、B=1、C=0，三項皆為 0，結果為 0；但 A＋C'＝1，兩者不等。\n❌ (C) AB＋AC＋B'C'：同樣代入 A=0、B=1、C=0，結果為 0，而 A＋C'＝1，不相等。\n❌ (D) A'C'＋AB＋C'＝C'＋AB（A'C' 被 C' 吸收）；代入 A=1、B=0、C=1 得 0，而 A＋C'＝1，不相等。\n📚 出處：Mano《Digital Design》第 2 章 Boolean Algebra and Logic Gates（布林函數化簡、分配律與吸收律）"
   },
   {
@@ -260,16 +258,14 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb019'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個是布林（Boolean）表示式 F = ω · x · ( z + y · z ) + x · (ω + ω · y · z ) 化簡出來的結果？",
+   "q": "下列那一個是布林（Boolean）表示式 F=ω̄·x·(z̄+ȳ·z)+x·(ω̄+ω̄·y·z) 化簡出來的結果？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "F=ω̄·x",
+    "F=x",
+    "F=ω̄·x·z",
+    "F=ω̄·x·y"
    ],
    "a": 0,
-   "fig": "img/q/114040_145_1213_18.webp",
-   "needfig": true,
    "exp": "✅ (A) 原式為 F＝ω'x(z'＋y'z)＋x(ω'＋ω'yz)（' 表示補數）。後項由吸收律 ω'＋ω'yz＝ω'，得 ω'x；前項為 ω'x 乘上某式，再被 ω'x 吸收，故 F＝ω'·x。\n❌ (B) F＝x 漏掉 ω'；當 ω=1、x=1 時，原式每一項都含 ω'，結果為 0，但此式為 1。\n❌ (C) F＝ω'xz 多了 z 的限制；當 ω=0、x=1、z=0 時原式為 1，此式卻為 0。\n❌ (D) F＝ω'xy 多了 y 的限制；當 ω=0、x=1、y=0 時原式為 1，此式卻為 0。\n📚 出處：Mano《Digital Design》第 2 章 Boolean Algebra and Logic Gates（吸收律 x＋xy＝x）"
   },
   {

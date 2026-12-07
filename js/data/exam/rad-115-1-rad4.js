@@ -401,14 +401,12 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
    "type": "single",
    "q": "進行電腦斷層檢查時，影像接受曝射劑量（image receptor exposure）與 kVp 之關係，下列何者正確？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "曝射劑量與 kVp 無關",
+    "曝射劑量正比於 kVp",
+    "曝射劑量正比於 kVp²",
+    "曝射劑量正比於 kVp³"
    ],
    "a": 2,
-   "fig": "img/q/115020_309_0603_28.webp",
-   "needfig": true,
    "exp": "✅ (C) 本題採用 X 光管輸出的平方近似：固定 mAs、濾過與距離時，空氣中量得的曝射量約正比於 kVp²。實際 CT 偵測器接收的曝射量還會受人體衰減影響。\n❌ (A) 提高 kVp 會增加 X 光輸出，也會提高射束穿透力，因此曝射量會改變。\n❌ (B) 依平方近似，kVp 增為 1.2 倍時，輸出約為 1.2²＝1.44 倍，超過線性估計的 1.2 倍。\n❌ (D) 三次方會估成 1.2³＝1.73 倍，高於平方近似值。\n📚 出處：IAEA《Diagnostic Radiology Physics》第 5 章〈[X Ray Production](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf#page=132)〉，管電壓與 X 光輸出。"
   },
   {
@@ -487,14 +485,12 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
    "type": "single",
    "q": "CT 主要是計算 X 光的線性衰減係數（linear attenuation coefficient），其單位為何？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "mm",
+    "cm",
+    "cm⁻¹",
+    "mm²"
    ],
    "a": 2,
-   "fig": "img/q/115020_309_0603_34.webp",
-   "needfig": true,
    "exp": "✅ (C) 依衰減公式 I＝I₀e⁻ᵘˣ（指數為 −μx），線性衰減係數 μ 乘上厚度 x 後必須無單位。若 x 以 cm 表示，μ 的單位就是 cm⁻¹。\n❌ (A) mm 可表示射束穿過的厚度；此時 μ 應以 mm⁻¹ 表示。\n❌ (B) cm 是長度，須取倒數才是「每公分」的衰減係數單位。\n❌ (D) mm² 是面積，與線性衰減係數所需的倒數長度不符。\n📚 出處：單能窄束 X 光的指數衰減定律與線性衰減係數。"
   },
   {
