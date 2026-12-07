@@ -1,6 +1,6 @@
 STATUS: in-progress
 OBJECTIVE: 依 Tony 12/06 22:17 TG 1791「繼續開發下去，我沒說停之前不要停」續寫詳解、修題庫轉檔毛病、補收考試。詳解批次由本線當班的引擎寫（12/07 TG 4774），現在是 Claude 訂閱 3 條（12/07 08:59 Tony TG 1853）。
-NEXT_ACTION: ① worker 自己跑，喚醒時看 ~/.claude/exp-worker.log 最後一行時間與 exp-worker.failed；② 關務／身障／稅務 631 卷已進待上架區（c7b4a09f0），worker 接著寫；上架節奏等 Tony 選（plans daily-update 待確認），沒回就每天 1 組；③ 靜態頁全量重產一次（node tools/build-pages.js --write）；④ 「12/07 題庫修補」未完清單。
+NEXT_ACTION: ① worker 自己跑，喚醒時看 ~/.claude/exp-worker.log 最後一行時間與 exp-worker.failed；② 關務／身障／稅務 631 卷已進待上架區（c7b4a09f0），worker 接著寫；上架節奏 12/07 Tony 定每天 2 組（daily-release.sh 的 PER_DAY）；③ 靜態頁全量重產一次（node tools/build-pages.js --write）；④ 「12/07 題庫修補」未完清單。
 VALIDATION: node tools/exp-next.js 剩 0 卷；node test/lint.js 沒有輸出；node test/test.js 全過。
 BLOCKERS: 無。批次引擎跟線當班走，不另外設；要換由 Tony /engine。Claude 撞額度時 worker 會自己等。3 條估每小時吃週額度 5～6%，條數由 Tony 決定。
 PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus
