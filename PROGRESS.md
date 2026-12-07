@@ -4,16 +4,19 @@ NEXT_ACTION: ① worker 自己跑，喚醒時看 ~/.claude/exp-worker.log 最後
 VALIDATION: node tools/exp-next.js 剩 0 卷；node test/lint.js 沒有輸出；node test/test.js 全過。
 BLOCKERS: 無（codex 週額度到 98% 會被 codex-limit-alert 暫停，屆時改 blocked 等重置）。
 PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py
-UPDATED: 2026-12-07 06:46（台北）
+UPDATED: 2026-12-07 08:20（台北）
 
 ## 2026-12-07 題庫修補（ff33272b9、72b0a2938 與之後的 commit）
 
 - 上一批 139 卷 12/07 03:05 寫完：7,568 題、跳 794、失敗 0。
 - 最後三輪：新掛原卷圖 3,039＋1,131＋17 題、承上題共用圖 324＋66 題、韓語導遊 105 年整卷還原、相容區漢字換回一般漢字 183,809 字（考卷 2,079 檔、申論 995 檔）。考卷、模考、申論靜態頁已全量重產。
 - 8 種轉檔毛病做成 test/lint.js，併進 test.js（只測已上架卷）；單獨跑 node test/lint.js 連待上架卷一起看，目前 0 筆。
+- 早上續修（都已上線）：上下標 1,869 卷次 9,303 題、整題是圖還原成文字 1,073 題、題組補文章 175 題、公式拆散 135 題、選項開頭掉字 59 題、教檢頁尾記號 416 處。做法與工具在 CLAUDE.md「轉檔毛病」。檢查增為 12 種。
+- 下一步：`tools/pdfdiff.py` 的 pdf 端（原卷有、題庫沒有的字）逐卷看，先看 jud-111-1-judc005／judb010／judc002、doc-103-1-med4、tou-104-1-d001／d017、rai-107-1-raia007、rai-106-1-raia002、pol-106-1-b006。
 - 未完清單（都要對原卷，不急）：
-  - [ ] 可能仍缺文章（外語）：chu-102-e006、chu-103-e002、chu-103-e006、chu-105-e006 各 #46～50；jud-102-judb002、judc002 #47～50；jud-111-judc002 #46～50；pol-102-b006 #57～60；rai-103-raic006 #41～45；tou-103-l004、tou-104-d004、tou-107-d010、tou-108-d006、tou-110-d006、tou-111-l008 #76～80；loc-102-a002 #36～39；loc-105-c006 #41～45；tou-107-d016、tou-109-d004 #71～75
-  - [ ] 可能仍缺文章（中文）：gao-103-g001、gao-105-p001 #9～10；jud-102-juda001、judb001 #6；loc-102-b001、loc-103-b001、pol-103-c001 #10；pol-102-c001 #8～9；rai-105-raib001 #9；tou-112-d009 #14
+  - [x] 可能仍缺文章：psg-miss 全站掃過，剩 pol-108-1-b018 #54、loc-104-1-b002 #39、rai-105-1-raib001 #2／#3 沒補
+  - [ ] 圖被裁切要重裁：rai-110-1-raic016 #39、rad-113-2-rad4 #80、gao-103-1-p024 #20、tcm-102-1-cmc3 #22、den-103-1-dent4 #65、tcm-103-1-cmb2 #75
+  - [ ] 選項被截斷：psy-113-1-psyb003 #18、psy-115-1-psya002 #37、psy-115-1-psyb003 #19／#23、rad-102-2-rad4 #46、loc-110-1-c028 #13、loc-107-1-a002 #35
   - [ ] 選項是圖、可改 needfig：gao-106-p024 #18、gao-108-p024 #1、gao-106-p027 #11、loc-112-a008 #4、nsi-114-nsib008 #30、rai-102-raic014 #3、rai-109-raia011 #14
   - [ ] 題幹換行處誤插「＿＿＿」，要比對 PDF 行尾；外文換行少空格
   - [ ] 舊圖片題題幹尾黏著四個選項文字（nut-103-2、slp-103-2、nur-103～105 等）

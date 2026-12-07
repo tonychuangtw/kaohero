@@ -238,7 +238,18 @@ node tools/set-psg.js /tmp/psg.json --write && node tools/exp-skip-drop.js --rea
 **字形還原**：文字層的圈號全變成同一個字、或韓文變亂字時，字形編號還在。用 pymupdf `page.get_texttrace()`，每個字元的 `c[1]` 是字形編號：
 MingLiU 圈號 33627＝①…33636＝⑩；韓文 Batang 的字碼＝字形編號＋36266。換別的字型要先拿看得懂的字對一次。
 
+Gulim 字型缺的 76 個常用字（列、不、率、量、度…）字形編號對照在 `tools/gulim-gid.json`；認法是「下 何者」這種中間少一字。
+
+**整站比對原卷的工具**（新收考試 gen 之後依序跑，都用 `~/.venvs/pdf/bin/python`）：
+- `tools/supfix.py`：上下標還原（m2 → m²）。`tools/psg-miss.py out.json [pid…]`：題組缺文章
+- `tools/fig2text.py out.json [pid…]` → `node tools/set-fig2text.js out.json --write`：整題是圖、其實是純文字的題還原成文字
+- `tools/pdfdiff.py out.json [pid…]`：題庫與原卷逐題比字，`bank` 是題庫多出、`pdf` 是原卷多出（全站約 1 分鐘；教檢大段差異多是非選題）
+
 檢查抓不到、要知道的：
+- **沒過測試的題庫改動不要留在工作區**：worker 每卷都跑全站測試，別卷壞掉會讓它連敗 3 次收工（12/07）。改完測過立刻提交，新圖跟著一起推
+- **改 `exp-worker.sh` 後要重啟**（`tools/exp-engine.sh codex --par N`）：bash 邊跑邊讀檔，改到執行中的檔會出怪事
+- **教檢冒號後的引文**會黏到前一題 D 選項尾巴；選項尾多出「2 1」「3 4」是下一行分數的分子分母
+- **選項第一個字不見**：103～107 年部分卷的 (A)～(D) 是小圖，蓋住第一個字，要看原卷補
 - **pymupdf、Pillow 在 `~/.venvs/pdf`**，系統 python 沒有。重建：`python3 -m venv ~/.venvs/pdf && ~/.venvs/pdf/bin/pip install pymupdf pillow numpy`
 - **`pdftotext` 卡住不動**：腳本讀到不存在的檔會等 stdin，呼叫時加 `timeout` 與 `</dev/null`
 - **圖掛成別卷的**：`tools/pid-pdf.json` 指到補辦場的 PDF（中醫 106 年第二次）。裁完要抽看題幹是否一致
