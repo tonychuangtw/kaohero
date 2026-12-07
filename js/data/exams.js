@@ -17930,7 +17930,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "113 年第三次　基礎醫學",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -18000,7 +18000,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "112 年第一次　基礎醫學",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -18448,7 +18448,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "110 年第二次　內外科護理學",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -18574,7 +18574,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "109 年第二次　基本護理學與護理行政",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -18700,7 +18700,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "108 年第二次　基本護理學與護理行政",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -18742,7 +18742,7 @@ window.APP_EXAMS = [
   "subjName": "精神科與社區衛生護理學",
   "label": "108 年第二次　精神科與社區衛生護理學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -18924,7 +18924,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "106 年第一次　內外科護理學",
   "n": 80,
-  "exp": 77,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -18938,7 +18938,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "106 年第一次　產兒科護理學",
   "n": 80,
-  "exp": 77,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -19050,7 +19050,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "106 年第二次（花東考區補辦）　基本護理學與護理行政",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -19176,7 +19176,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "105 年第二次　基礎醫學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -19204,7 +19204,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "105 年第二次　內外科護理學",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -19218,7 +19218,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "105 年第二次　產兒科護理學",
   "n": 80,
-  "exp": 77,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -19232,7 +19232,7 @@ window.APP_EXAMS = [
   "subjName": "精神科與社區衛生護理學",
   "label": "105 年第二次　精神科與社區衛生護理學",
   "n": 80,
-  "exp": 76,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -27744,7 +27744,7 @@ window.APP_EXAMS = [
   "subjName": "營養學",
   "label": "106 年第一次　營養學",
   "n": 40,
-  "exp": 36,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -27912,7 +27912,7 @@ window.APP_EXAMS = [
   "subjName": "營養學",
   "label": "105 年第一次　營養學",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -27996,7 +27996,7 @@ window.APP_EXAMS = [
   "subjName": "營養學",
   "label": "105 年第二次　營養學",
   "n": 40,
-  "exp": 35,
+  "exp": 37,
   "mins": 120
  },
  {
@@ -28038,7 +28038,7 @@ window.APP_EXAMS = [
   "subjName": "公共衛生營養學",
   "label": "105 年第二次　公共衛生營養學",
   "n": 40,
-  "exp": 36,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -28388,7 +28388,7 @@ window.APP_EXAMS = [
   "subjName": "食品衛生與安全",
   "label": "103 年第二次　食品衛生與安全",
   "n": 40,
-  "exp": 35,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -28500,7 +28500,7 @@ window.APP_EXAMS = [
   "subjName": "營養學",
   "label": "102 年第二次　營養學",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -28528,7 +28528,7 @@ window.APP_EXAMS = [
   "subjName": "團體膳食設計與管理",
   "label": "102 年第二次　團體膳食設計與管理",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
