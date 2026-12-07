@@ -585,7 +585,8 @@ window.APP_EXAM_PAPERS['vet-115-2-vet3'] = {
     "3-"
    ],
    "a": 1,
-   "fig": "img/q/115090_314_1003_41.webp"
+   "fig": "img/q/115090_314_1003_41.webp",
+   "exp": "✅ (B) 血氣計算以溶解的 CO₂ 濃度代表題中的 H₂CO₃ 項。37°C 時，PaCO₂ 以 mmHg 表示，換算係數約為 0.03。例如 PaCO₂ 為 40 mmHg，則 40 × 0.03＝1.2 mmol/L。\n❌ (A) 乘以 0.003 得 0.12，只有正確值的十分之一。\n❌ (C) 乘以 0.3 得 12，是正確值的 10 倍。\n❌ (D) 乘以 3 得 120，是正確值的 100 倍。\n📚 出處：康乃爾大學 eClinpath〈[酸鹼平衡的實驗室檢測：溶解 CO₂ 的換算](https://eclinpath.com/chemistry/acid-base/laboratory-detection/)〉"
   },
   {
    "n": 42,
@@ -1060,7 +1061,8 @@ window.APP_EXAM_PAPERS['vet-115-2-vet3'] = {
     "使用磺胺劑的動物尿液常見"
    ],
    "a": 2,
-   "fig": "img/q/115090_314_1003_75.webp"
+   "fig": "img/q/115090_314_1003_75.webp",
+   "exp": "✅ (C) 箭頭指向細長、形似柵欄板的一水草酸鈣結晶。乙二醇代謝產生草酸，草酸與鈣結合後可在尿中析出這類結晶。\n❌ (A) 二水草酸鈣的典型外觀是中央有交叉線的方形，形似信封。\n❌ (B) 一水草酸鈣結晶較常見於酸性至中性尿液。\n❌ (D) 磺胺劑可形成藥物結晶，常見扇形或放射狀排列，與圖中形態不同。\n📚 出處：康乃爾大學 eClinpath〈[尿沉渣結晶鑑別：一水草酸鈣與藥物結晶](https://eclinpath.com/urinalysis/crystal-quick-guide/)〉"
   },
   {
    "n": 76,
@@ -1116,7 +1118,8 @@ window.APP_EXAM_PAPERS['vet-115-2-vet3'] = {
     "PaCO2 顯著上升、HCO3⁻顯著上升、HCO3⁻/H2CO3 比值顯著上升"
    ],
    "a": 0,
-   "fig": "img/q/115090_314_1003_79.webp"
+   "fig": "img/q/115090_314_1003_79.webp",
+   "exp": "✅ (A) 上題病馬嚴重下痢，隨糞便流失 HCO₃⁻，造成代謝性酸中毒。肺泡通氣增加使 PaCO₂ 下降。因僅部分代償，HCO₃⁻／H₂CO₃ 比值仍略低於正常。\n❌ (B) 若 HCO₃⁻ 正常而 PaCO₂ 顯著下降，分母變小，比值應上升。\n❌ (C) PaCO₂ 正常而 HCO₃⁻ 上升，會使血液偏鹼，與下痢造成的鹼流失方向相反。\n❌ (D) 酸中毒的呼吸代償會增加 CO₂ 排出。PaCO₂ 上升代表 CO₂ 滯留，比值顯著上升則表示血液偏鹼。\n📚 出處：康乃爾大學 eClinpath〈[酸鹼失衡的代償：代謝性酸中毒的呼吸反應](https://eclinpath.com/chemistry/acid-base/compensation/)〉"
   },
   {
    "n": 80,
