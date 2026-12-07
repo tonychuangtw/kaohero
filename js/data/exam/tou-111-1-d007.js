@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Mario: __ beschäftigen sich die Moderatoren? Ralf: Sie arbeiten an einem Freizeit-Projekt für junge Touristen.",
+   "q": "Mario: __ beschäftigen sich die Moderatoren?\nRalf: Sie arbeiten an einem Freizeit-Projekt für junge Touristen.",
    "o": [
     "Was",
     "Mit was",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Fahrgast A: Ist der Platz hier frei?Fahrgast B: Nein, der Platz ist leider __.",
+   "q": "Fahrgast A: Ist der Platz hier frei?\nFahrgast B: Nein, der Platz ist leider __.",
    "o": [
     "besessen",
     "besitzt",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Lina: Ich habe Ihnen die Ankunftszeit schon __.Fahrer: Die SMS habe ich schon gelesen. Um 17:20 hole ich Sie und Ihre Gruppe vom Bahnhof ab.",
+   "q": "Lina: Ich habe Ihnen die Ankunftszeit schon __.\nFahrer: Die SMS habe ich schon gelesen. Um 17:20 hole ich Sie und Ihre Gruppe vom Bahnhof ab.",
    "o": [
     "gesimst",
     "gesmsen",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Sonja: Ninas Vater ist gestern gestorben. Sie muss sofort zurück nach Österreich. Tom: __! Braucht sie Hilfe?",
+   "q": "Sonja: Ninas Vater ist gestern gestorben. Sie muss sofort zurück nach Österreich.\nTom: __! Braucht sie Hilfe?",
    "o": [
     "Das ist wirklich eine schöne Bescherung",
     "Viel Erfolg",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "(Am Schalter im Bahnhof) Tourist: Ich brauche eine ___: Wann fährt der nächste Zug nach Bonn? Angestellte: Um 11 Uhr.",
+   "q": "(Am Schalter im Bahnhof)\nTourist: Ich brauche eine ___: Wann fährt der nächste Zug nach Bonn?\nAngestellte: Um 11 Uhr.",
    "o": [
     "Auskunft",
     "Bahn",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Frau Wagner: Guten Tag. Kann ich Ihnen helfen? Tourist: Guten Tag, mein Name ist Meier. ___Frau Wagner: Meier... Ja, Ihr Zimmer ist schon fertig. Bitte kommen Sie mit mir.",
+   "q": "Frau Wagner: Guten Tag. Kann ich Ihnen helfen?\nTourist: Guten Tag, mein Name ist Meier.\n___Frau Wagner: Meier... Ja, Ihr Zimmer ist schon fertig. Bitte kommen Sie mit mir.",
    "o": [
     "Wir möchten jetzt abbuchen.",
     "Wir haben Hunger.",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "(Im Hotel)Angestellte: Ich brauche Ihre Ausweise und Sie müssen bitte das Formular ausfüllen. ____Tourist: Nur Frühstück, bitte. Wir sind den ganzen Tag unterwegs.",
+   "q": "(Im Hotel)\nAngestellte: Ich brauche Ihre Ausweise und Sie müssen bitte das Formular ausfüllen. ____Tourist: Nur Frühstück, bitte. Wir sind den ganzen Tag unterwegs.",
    "o": [
     "Möchten Sie Vollpension oder Halbpension?",
     "Möchten Sie Kaffee oder Tee?",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "(Am Flughafen)Angestellte: Schönen guten Morgen, was kann ich für Sie tun? Fluggast: Guten Morgen. Mein Name ist Sherry Su. Ich habe am 31.10. eine Reservierung für die Maschine nach Taipei. Ich kann leider an dem Tag nicht fliegen und möchte gern meine Reservierung auf den 2. 11. ändern. Können Sie bitte für mich ____?",
+   "q": "(Am Flughafen)\nAngestellte: Schönen guten Morgen, was kann ich für Sie tun?\nFluggast: Guten Morgen. Mein Name ist Sherry Su. Ich habe am 31.10. eine Reservierung für die Maschine nach Taipei. Ich kann leider an dem Tag nicht fliegen und möchte gern meine Reservierung auf den 2. 11. ändern. Können Sie bitte für mich ____?",
    "o": [
     "ausbuchen",
     "einbuchen",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "(Am Abfertigungsschalter) Angestellte: Stellen Sie bitte Ihr Gepäck auf die Waage. Ich sehe, Sie haben ______. Die Freigepäckgrenze ist leider nur 25 kg. Fluggast: Kein Problem. Für die restlichen 5 kg kann ich bezahlen.",
+   "q": "(Am Abfertigungsschalter)\nAngestellte: Stellen Sie bitte Ihr Gepäck auf die Waage. Ich sehe, Sie haben ______. Die Freigepäckgrenze ist leider nur 25 kg.\nFluggast: Kein Problem. Für die restlichen 5 kg kann ich bezahlen.",
    "o": [
     "Übergepäck",
     "Übergewicht",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "(Am Zoll)Beamte: Was ist Ihr ____ in Taiwan? Fluggast: Ich mache eine Dienstreise.",
+   "q": "(Am Zoll)\nBeamte: Was ist Ihr ____ in Taiwan?\nFluggast: Ich mache eine Dienstreise.",
    "o": [
     "Aufenhaltserlaubnis",
     "Aufenhaltszweck",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "(Ankunft am Flughafen) Fluggast: Entschuldigung. Ich bin gerade mit dem Flugzeug aus Deutschland gelandet und mein Koffer ist nicht da.Angestellte: Es tut mir leid. ____ Dann suche ich Ihren Koffer sofort für Sie.",
+   "q": "(Ankunft am Flughafen)\nFluggast: Entschuldigung. Ich bin gerade mit dem Flugzeug aus Deutschland gelandet und mein Koffer ist nicht da.\nAngestellte: Es tut mir leid. ____ Dann suche ich Ihren Koffer sofort für Sie.",
    "o": [
     "Können Sie mir Ihr Handy ausleihen?",
     "Darf ich Ihnen einen neuen Koffer geben?",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "(Am Flughafen)Im Handgepäck sind keine ____ erlaubt.",
+   "q": "(Am Flughafen)\nIm Handgepäck sind keine ____ erlaubt.",
    "o": [
     "Flüssigkeiten",
     "elektronischen Geräte",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "(Im Flugzeug)Fluggast: Hier ist meine Bordkarte. ____Flugbegleiterin: Da vorne ist schon 25 D.",
+   "q": "(Im Flugzeug)\nFluggast: Hier ist meine Bordkarte.\n____Flugbegleiterin: Da vorne ist schon 25 D.",
    "o": [
     "Darf ich eine Zeitung hier nehmen?",
     "Entschuldigen Sie, sitzen Sie vielleicht auf meinem Platz?",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)Der Gast ist unzufrieden. Wie reagieren Sie? Gast: Ich habe einen Salat ohne Vinaigrette bestellt. Kellner: ____",
+   "q": "(Im Restaurant)\nDer Gast ist unzufrieden. Wie reagieren Sie?\nGast: Ich habe einen Salat ohne Vinaigrette bestellt.\nKellner: ____",
    "o": [
     "Ich bringe Ihnen sofort einen neuen Salat.",
     "Der Salat wird immer so gewürzt.",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)Gast: Haben Sie Säfte?Kellner: _____",
+   "q": "(Im Restaurant)\nGast: Haben Sie Säfte?\nKellner: _____",
    "o": [
     "Ja, wir haben Sekt und Champagner.",
     "Nein, wir haben Säfte.",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant) (Welche Antwort passt?) Gast: Was passt zum Fischeintopf? Kellner: ____",
+   "q": "(Im Restaurant) (Welche Antwort passt?)\nGast: Was passt zum Fischeintopf?\nKellner: ____",
    "o": [
     "Sicher. Möchten Sie Lieber einen roten oder einen weißen Wein? Wir haben auch einen offenen Rosé, er ist sehr fruchtig.",
     "Zum Fisch empfehle ich Ihnen einen Weißwein, einen trockenen Weißwein.",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant) (Welche Antwort passt?) Kellner: Sie sollten auch die ____ Schokoladenmousse probieren. Eine Empfehlung des Küchenchefs!Gast: Ja, das möchte ich gern probieren.",
+   "q": "(Im Restaurant) (Welche Antwort passt?)\nKellner: Sie sollten auch die ____ Schokoladenmousse probieren. Eine Empfehlung des Küchenchefs!\nGast: Ja, das möchte ich gern probieren.",
    "o": [
     "breite",
     "spitze",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "(Im Kaufhaus)A: Ich mag die Jacke sehr gern. Wie findest du sie denn? B: Die ____ dir sehr gut.",
+   "q": "(Im Kaufhaus)\nA: Ich mag die Jacke sehr gern. Wie findest du sie denn?\nB: Die ____ dir sehr gut.",
    "o": [
     "steht",
     "gefällt",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum)Angestellte: Bitte schön! Gast: Ich möchte eine Karte kaufen. Ich bin eine Studentin. Gibt es ____ für mich? Angestellte: Ja, 40 % .",
+   "q": "(Im Museum)\nAngestellte: Bitte schön!\nGast: Ich möchte eine Karte kaufen. Ich bin eine Studentin. Gibt es ____ für mich? Angestellte: Ja, 40 % .",
    "o": [
     "eine Ermäßigung",
     "einen Studentenausweis",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "(Am Bahnhof)A: Guten Tag, ich hätte gern für morgen eine Zugverbindung nach Taichung. B: Guten Tag, _____________?A: Am Vormittag gegen 10 Uhr.",
+   "q": "(Am Bahnhof)\nA: Guten Tag, ich hätte gern für morgen eine Zugverbindung nach Taichung.\nB: Guten Tag, _____________?\nA: Am Vormittag gegen 10 Uhr.",
    "o": [
     "um welche Uhrzeit",
     "wann möchten Sie fliegen",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "(Bei einer Freundin zu Hause) Julia: Oh, es ist schon fast halb 11. Ich muss heim, weil ich morgen früh noch einen Termin mit meinem Chef habe.Simona: Na klar. ____! Auf Wiedersehen.",
+   "q": "(Bei einer Freundin zu Hause)\nJulia: Oh, es ist schon fast halb 11. Ich muss heim, weil ich morgen früh noch einen Termin mit meinem Chef habe.\nSimona: Na klar. ____! Auf Wiedersehen.",
    "o": [
     "Guten Appetit",
     "Komm gut nach Hause",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "(Durchsage im Warteraum im Flughafen) Liebe Passagiere, willkommen bei der Fluggesellschaft Lufthansa. Ihr Lufthansa Flug 055 ist in wenigen Minuten zum ____ bereit.",
+   "q": "(Durchsage im Warteraum im Flughafen)\nLiebe Passagiere, willkommen bei der Fluggesellschaft Lufthansa. Ihr Lufthansa Flug 055 ist in wenigen Minuten zum ____ bereit.",
    "o": [
     "Aussteigen",
     "Umsteigen",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "(Auf dem Nachtmarkt)Kundin: Der Rock ist sehr schön, aber er ist ein bisschen zu klein. Haben Sie den ___ Größe 36?",
+   "q": "(Auf dem Nachtmarkt)\nKundin: Der Rock ist sehr schön, aber er ist ein bisschen zu klein. Haben Sie den ___ Größe 36?",
    "o": [
     "auf",
     "über",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)Gast: Bitte zahlen.Kellner: Ja, hier ist Ihre Rechnung. Gast: Ich zahle nicht für alle. Kellner: Oh, das habe ich missverstanden. ____.",
+   "q": "(Im Restaurant)\nGast: Bitte zahlen.\nKellner: Ja, hier ist Ihre Rechnung.\nGast: Ich zahle nicht für alle.\nKellner: Oh, das habe ich missverstanden. ____.",
    "o": [
     "Sie müssen auf jeden Fall für alle zahlen",
     "Ich bringe Ihnen eine neue Rechnung",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
     "darunter"
    ],
    "a": 2,
-   "psg": "Penghu – eine Pere in der Straße von Taiwan Westlich von Taiwan befindet sich ein Archipel von rund 90 kleinen Inseln, die （71） den Landkreis Penghu bilden. Der früher Pescadoren genannte Penghu-Archipel, genau in der Mitte zwischen Taiwan und Festlandchina in der Taiwan-Straße, erstreckt sich über eine Länge von 60 km und eine Breite von 22 km. Penghu ist auch unter dem Namen Pescadoren bekannt, den es aus der Zeit der portugiesischen Seefahrer um das Jahr 1583 erhalten hat. Besuchen kann man die Inselgrupp ausschließlich per Flugzeug oder Fähre. Die Hauptstadt heißt Magong und ist nach der Göttin Mazu benannt. Die einzelnen Inseln sind durch Brücken miteinander （72） , es gibt aber auch Teile von Penghu, die man nur mit dem Boot erreicht. Die bekannteste Brücke, ist die ca. 2,5 Kilometer lange Große Brücke von Penghu. Die Pescadoren sind ein besonders （73） Reiseziel, denn die Insel lädt mit ihren zahlreichen Sehenswürdigkeiten und historischen Städten, die zum Teil noch aus der Qing-Dynastie stammen, zum Erkunden ein. Besonders berühmt ist die alte Stadtmauer von Magong und das Militärdorf Duxingshi, das heute ein Museum ist. Bei einer Rundfahrt über die Inseln kann man auch die südlichen und östlichen Forts, die atemberaubende Landschaft der Basaltsteinküste und den großen Banjan-Baum im Ort Tongliang bewundern. Eine besondere Spezialität ist sonnengetrockneter Tintenfisch, der überall auf den Inseln angeboten wird.",
+   "psg": "Penghu – eine Pere in der Straße von Taiwan Westlich von Taiwan befindet sich ein Archipel von rund 90 kleinen Inseln, die （71） den Landkreis Penghu bilden. Der früher Pescadoren genannte Penghu-Archipel, genau in der Mitte zwischen Taiwan und Festlandchina in der Taiwan-Straße, erstreckt sich über eine Länge von 60 km und eine Breite von 22 km. Penghu ist auch unter dem Namen Pescadoren bekannt, den es aus der Zeit der portugiesischen Seefahrer um das Jahr 1583 erhalten hat.\nBesuchen kann man die Inselgrupp ausschließlich per Flugzeug oder Fähre. Die Hauptstadt heißt Magong und ist nach der Göttin Mazu benannt. Die einzelnen Inseln sind durch Brücken miteinander （72） , es gibt aber auch Teile von Penghu, die man nur mit dem Boot erreicht. Die bekannteste Brücke, ist die ca. 2,5 Kilometer lange Große Brücke von Penghu.\nDie Pescadoren sind ein besonders （73） Reiseziel, denn die Insel lädt mit ihren zahlreichen Sehenswürdigkeiten und historischen Städten, die zum Teil noch aus der Qing-Dynastie stammen, zum Erkunden ein. Besonders berühmt ist die alte Stadtmauer von Magong und das Militärdorf Duxingshi, das heute ein Museum ist. Bei einer Rundfahrt über die Inseln kann man auch die südlichen und östlichen Forts, die atemberaubende Landschaft der Basaltsteinküste und den großen Banjan-Baum im Ort Tongliang bewundern. Eine besondere Spezialität ist sonnengetrockneter Tintenfisch, der überall auf den Inseln angeboten wird.",
    "exp": "✅ (C) 句意為「約 90 座小島，它們『共同』組成澎湖縣」，「zusammen bilden」表示一起構成，副詞 zusammen 放在受詞 den Landkreis Penghu 前，語意與語法皆通順。\n❌ (A) 介系詞「von」後面必須接名詞（與格），此處後面接的是動詞 bilden 的受詞，介系詞不能單獨插在這裡。\n❌ (B) 介系詞「mit」同樣需要接名詞當受詞，「mit den Landkreis」格位也不對（mit 要求與格），不合語法。\n❌ (D) 「darunter」意為「其中、在其下方」，放進句中變成「其中組成澎湖縣」，語意不通。\n📚 出處：德語副詞用法：zusammen（共同、一起）與關係子句語序"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
     "versichert"
    ],
    "a": 1,
-   "psg": "Penghu – eine Pere in der Straße von Taiwan Westlich von Taiwan befindet sich ein Archipel von rund 90 kleinen Inseln, die （71） den Landkreis Penghu bilden. Der früher Pescadoren genannte Penghu-Archipel, genau in der Mitte zwischen Taiwan und Festlandchina in der Taiwan-Straße, erstreckt sich über eine Länge von 60 km und eine Breite von 22 km. Penghu ist auch unter dem Namen Pescadoren bekannt, den es aus der Zeit der portugiesischen Seefahrer um das Jahr 1583 erhalten hat. Besuchen kann man die Inselgrupp ausschließlich per Flugzeug oder Fähre. Die Hauptstadt heißt Magong und ist nach der Göttin Mazu benannt. Die einzelnen Inseln sind durch Brücken miteinander （72） , es gibt aber auch Teile von Penghu, die man nur mit dem Boot erreicht. Die bekannteste Brücke, ist die ca. 2,5 Kilometer lange Große Brücke von Penghu. Die Pescadoren sind ein besonders （73） Reiseziel, denn die Insel lädt mit ihren zahlreichen Sehenswürdigkeiten und historischen Städten, die zum Teil noch aus der Qing-Dynastie stammen, zum Erkunden ein. Besonders berühmt ist die alte Stadtmauer von Magong und das Militärdorf Duxingshi, das heute ein Museum ist. Bei einer Rundfahrt über die Inseln kann man auch die südlichen und östlichen Forts, die atemberaubende Landschaft der Basaltsteinküste und den großen Banjan-Baum im Ort Tongliang bewundern. Eine besondere Spezialität ist sonnengetrockneter Tintenfisch, der überall auf den Inseln angeboten wird.",
+   "psg": "Penghu – eine Pere in der Straße von Taiwan Westlich von Taiwan befindet sich ein Archipel von rund 90 kleinen Inseln, die （71） den Landkreis Penghu bilden. Der früher Pescadoren genannte Penghu-Archipel, genau in der Mitte zwischen Taiwan und Festlandchina in der Taiwan-Straße, erstreckt sich über eine Länge von 60 km und eine Breite von 22 km. Penghu ist auch unter dem Namen Pescadoren bekannt, den es aus der Zeit der portugiesischen Seefahrer um das Jahr 1583 erhalten hat.\nBesuchen kann man die Inselgrupp ausschließlich per Flugzeug oder Fähre. Die Hauptstadt heißt Magong und ist nach der Göttin Mazu benannt. Die einzelnen Inseln sind durch Brücken miteinander （72） , es gibt aber auch Teile von Penghu, die man nur mit dem Boot erreicht. Die bekannteste Brücke, ist die ca. 2,5 Kilometer lange Große Brücke von Penghu.\nDie Pescadoren sind ein besonders （73） Reiseziel, denn die Insel lädt mit ihren zahlreichen Sehenswürdigkeiten und historischen Städten, die zum Teil noch aus der Qing-Dynastie stammen, zum Erkunden ein. Besonders berühmt ist die alte Stadtmauer von Magong und das Militärdorf Duxingshi, das heute ein Museum ist. Bei einer Rundfahrt über die Inseln kann man auch die südlichen und östlichen Forts, die atemberaubende Landschaft der Basaltsteinküste und den großen Banjan-Baum im Ort Tongliang bewundern. Eine besondere Spezialität ist sonnengetrockneter Tintenfisch, der überall auf den Inseln angeboten wird.",
    "exp": "✅ (B) 句意為「各島之間以橋樑互相『連接』」，「miteinander verbunden sein」＝彼此相連，搭配 durch Brücken（藉由橋樑）最合理；後半句「但也有只能搭船到達的部分」形成對比。\n❌ (A) 「getrennt」意為「分開的」，用橋樑把島嶼分開不合邏輯。\n❌ (C) 「geteilt」意為「被分割、分享」，與橋樑的功能不符。\n❌ (D) 「versichert」意為「已投保、被保證」，與島嶼和橋樑無關。\n📚 出處：德語動詞過去分詞與狀態被動：verbinden（連接）／verbunden sein"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
     "unsicheres"
    ],
    "a": 0,
-   "psg": "Penghu – eine Pere in der Straße von Taiwan Westlich von Taiwan befindet sich ein Archipel von rund 90 kleinen Inseln, die （71） den Landkreis Penghu bilden. Der früher Pescadoren genannte Penghu-Archipel, genau in der Mitte zwischen Taiwan und Festlandchina in der Taiwan-Straße, erstreckt sich über eine Länge von 60 km und eine Breite von 22 km. Penghu ist auch unter dem Namen Pescadoren bekannt, den es aus der Zeit der portugiesischen Seefahrer um das Jahr 1583 erhalten hat. Besuchen kann man die Inselgrupp ausschließlich per Flugzeug oder Fähre. Die Hauptstadt heißt Magong und ist nach der Göttin Mazu benannt. Die einzelnen Inseln sind durch Brücken miteinander （72） , es gibt aber auch Teile von Penghu, die man nur mit dem Boot erreicht. Die bekannteste Brücke, ist die ca. 2,5 Kilometer lange Große Brücke von Penghu. Die Pescadoren sind ein besonders （73） Reiseziel, denn die Insel lädt mit ihren zahlreichen Sehenswürdigkeiten und historischen Städten, die zum Teil noch aus der Qing-Dynastie stammen, zum Erkunden ein. Besonders berühmt ist die alte Stadtmauer von Magong und das Militärdorf Duxingshi, das heute ein Museum ist. Bei einer Rundfahrt über die Inseln kann man auch die südlichen und östlichen Forts, die atemberaubende Landschaft der Basaltsteinküste und den großen Banjan-Baum im Ort Tongliang bewundern. Eine besondere Spezialität ist sonnengetrockneter Tintenfisch, der überall auf den Inseln angeboten wird.",
+   "psg": "Penghu – eine Pere in der Straße von Taiwan Westlich von Taiwan befindet sich ein Archipel von rund 90 kleinen Inseln, die （71） den Landkreis Penghu bilden. Der früher Pescadoren genannte Penghu-Archipel, genau in der Mitte zwischen Taiwan und Festlandchina in der Taiwan-Straße, erstreckt sich über eine Länge von 60 km und eine Breite von 22 km. Penghu ist auch unter dem Namen Pescadoren bekannt, den es aus der Zeit der portugiesischen Seefahrer um das Jahr 1583 erhalten hat.\nBesuchen kann man die Inselgrupp ausschließlich per Flugzeug oder Fähre. Die Hauptstadt heißt Magong und ist nach der Göttin Mazu benannt. Die einzelnen Inseln sind durch Brücken miteinander （72） , es gibt aber auch Teile von Penghu, die man nur mit dem Boot erreicht. Die bekannteste Brücke, ist die ca. 2,5 Kilometer lange Große Brücke von Penghu.\nDie Pescadoren sind ein besonders （73） Reiseziel, denn die Insel lädt mit ihren zahlreichen Sehenswürdigkeiten und historischen Städten, die zum Teil noch aus der Qing-Dynastie stammen, zum Erkunden ein. Besonders berühmt ist die alte Stadtmauer von Magong und das Militärdorf Duxingshi, das heute ein Museum ist. Bei einer Rundfahrt über die Inseln kann man auch die südlichen und östlichen Forts, die atemberaubende Landschaft der Basaltsteinküste und den großen Banjan-Baum im Ort Tongliang bewundern. Eine besondere Spezialität ist sonnengetrockneter Tintenfisch, der überall auf den Inseln angeboten wird.",
    "exp": "✅ (A) 後文說明澎湖有眾多景點與古城，「吸引人前來探索」，因此是「特別『受歡迎』的旅遊目的地」。ein Reiseziel 為中性名詞、不定冠詞主格，形容詞字尾為 -es，故用「beliebtes」。\n❌ (B) 「furchtbares」意為「可怕的」，與後文正面介紹的語氣矛盾。\n❌ (C) 「gefährliches」意為「危險的」，與「吸引人探索」的語意不合。\n❌ (D) 「unsicheres」意為「不安全的」，同樣與文意的正面介紹相反。\n📚 出處：德語形容詞語意與詞尾變化：不定冠詞＋中性名詞主格（-es）"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
     "Das jährliche Autorennen über die Insel"
    ],
    "a": 3,
-   "psg": "Penghu – eine Pere in der Straße von Taiwan Westlich von Taiwan befindet sich ein Archipel von rund 90 kleinen Inseln, die （71） den Landkreis Penghu bilden. Der früher Pescadoren genannte Penghu-Archipel, genau in der Mitte zwischen Taiwan und Festlandchina in der Taiwan-Straße, erstreckt sich über eine Länge von 60 km und eine Breite von 22 km. Penghu ist auch unter dem Namen Pescadoren bekannt, den es aus der Zeit der portugiesischen Seefahrer um das Jahr 1583 erhalten hat. Besuchen kann man die Inselgrupp ausschließlich per Flugzeug oder Fähre. Die Hauptstadt heißt Magong und ist nach der Göttin Mazu benannt. Die einzelnen Inseln sind durch Brücken miteinander （72） , es gibt aber auch Teile von Penghu, die man nur mit dem Boot erreicht. Die bekannteste Brücke, ist die ca. 2,5 Kilometer lange Große Brücke von Penghu. Die Pescadoren sind ein besonders （73） Reiseziel, denn die Insel lädt mit ihren zahlreichen Sehenswürdigkeiten und historischen Städten, die zum Teil noch aus der Qing-Dynastie stammen, zum Erkunden ein. Besonders berühmt ist die alte Stadtmauer von Magong und das Militärdorf Duxingshi, das heute ein Museum ist. Bei einer Rundfahrt über die Inseln kann man auch die südlichen und östlichen Forts, die atemberaubende Landschaft der Basaltsteinküste und den großen Banjan-Baum im Ort Tongliang bewundern. Eine besondere Spezialität ist sonnengetrockneter Tintenfisch, der überall auf den Inseln angeboten wird.",
+   "psg": "Penghu – eine Pere in der Straße von Taiwan Westlich von Taiwan befindet sich ein Archipel von rund 90 kleinen Inseln, die （71） den Landkreis Penghu bilden. Der früher Pescadoren genannte Penghu-Archipel, genau in der Mitte zwischen Taiwan und Festlandchina in der Taiwan-Straße, erstreckt sich über eine Länge von 60 km und eine Breite von 22 km. Penghu ist auch unter dem Namen Pescadoren bekannt, den es aus der Zeit der portugiesischen Seefahrer um das Jahr 1583 erhalten hat.\nBesuchen kann man die Inselgrupp ausschließlich per Flugzeug oder Fähre. Die Hauptstadt heißt Magong und ist nach der Göttin Mazu benannt. Die einzelnen Inseln sind durch Brücken miteinander （72） , es gibt aber auch Teile von Penghu, die man nur mit dem Boot erreicht. Die bekannteste Brücke, ist die ca. 2,5 Kilometer lange Große Brücke von Penghu.\nDie Pescadoren sind ein besonders （73） Reiseziel, denn die Insel lädt mit ihren zahlreichen Sehenswürdigkeiten und historischen Städten, die zum Teil noch aus der Qing-Dynastie stammen, zum Erkunden ein. Besonders berühmt ist die alte Stadtmauer von Magong und das Militärdorf Duxingshi, das heute ein Museum ist. Bei einer Rundfahrt über die Inseln kann man auch die südlichen und östlichen Forts, die atemberaubende Landschaft der Basaltsteinküste und den großen Banjan-Baum im Ort Tongliang bewundern. Eine besondere Spezialität ist sonnengetrockneter Tintenfisch, der überall auf den Inseln angeboten wird.",
    "exp": "✅ (D) 題目問「澎湖『不』以什麼聞名」。文中完全沒提到「每年環島賽車」，故選 D。\n❌ (A) 文末提到「曬乾的魷魚（sonnengetrockneter Tintenfisch）」是當地特產，屬於澎湖聞名之處。\n❌ (B) 文中提到南方與東方的砲台（Forts）以及眷村篤行十村（Duxingshi）等歷史景點。\n❌ (C) 文中提到玄武岩海岸令人驚嘆的景觀（atemberaubende Landschaft）。\n📚 出處：德語閱讀測驗：澎湖介紹短文細節比對（否定題 nicht）"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
     "Der große Banjan-Baum ist eine der Hauptattraktionen der Stadt Magong. Er steht dort mitten"
    ],
    "a": 1,
-   "psg": "Penghu – eine Pere in der Straße von Taiwan Westlich von Taiwan befindet sich ein Archipel von rund 90 kleinen Inseln, die （71） den Landkreis Penghu bilden. Der früher Pescadoren genannte Penghu-Archipel, genau in der Mitte zwischen Taiwan und Festlandchina in der Taiwan-Straße, erstreckt sich über eine Länge von 60 km und eine Breite von 22 km. Penghu ist auch unter dem Namen Pescadoren bekannt, den es aus der Zeit der portugiesischen Seefahrer um das Jahr 1583 erhalten hat. Besuchen kann man die Inselgrupp ausschließlich per Flugzeug oder Fähre. Die Hauptstadt heißt Magong und ist nach der Göttin Mazu benannt. Die einzelnen Inseln sind durch Brücken miteinander （72） , es gibt aber auch Teile von Penghu, die man nur mit dem Boot erreicht. Die bekannteste Brücke, ist die ca. 2,5 Kilometer lange Große Brücke von Penghu. Die Pescadoren sind ein besonders （73） Reiseziel, denn die Insel lädt mit ihren zahlreichen Sehenswürdigkeiten und historischen Städten, die zum Teil noch aus der Qing-Dynastie stammen, zum Erkunden ein. Besonders berühmt ist die alte Stadtmauer von Magong und das Militärdorf Duxingshi, das heute ein Museum ist. Bei einer Rundfahrt über die Inseln kann man auch die südlichen und östlichen Forts, die atemberaubende Landschaft der Basaltsteinküste und den großen Banjan-Baum im Ort Tongliang bewundern. Eine besondere Spezialität ist sonnengetrockneter Tintenfisch, der überall auf den Inseln angeboten wird.",
+   "psg": "Penghu – eine Pere in der Straße von Taiwan Westlich von Taiwan befindet sich ein Archipel von rund 90 kleinen Inseln, die （71） den Landkreis Penghu bilden. Der früher Pescadoren genannte Penghu-Archipel, genau in der Mitte zwischen Taiwan und Festlandchina in der Taiwan-Straße, erstreckt sich über eine Länge von 60 km und eine Breite von 22 km. Penghu ist auch unter dem Namen Pescadoren bekannt, den es aus der Zeit der portugiesischen Seefahrer um das Jahr 1583 erhalten hat.\nBesuchen kann man die Inselgrupp ausschließlich per Flugzeug oder Fähre. Die Hauptstadt heißt Magong und ist nach der Göttin Mazu benannt. Die einzelnen Inseln sind durch Brücken miteinander （72） , es gibt aber auch Teile von Penghu, die man nur mit dem Boot erreicht. Die bekannteste Brücke, ist die ca. 2,5 Kilometer lange Große Brücke von Penghu.\nDie Pescadoren sind ein besonders （73） Reiseziel, denn die Insel lädt mit ihren zahlreichen Sehenswürdigkeiten und historischen Städten, die zum Teil noch aus der Qing-Dynastie stammen, zum Erkunden ein. Besonders berühmt ist die alte Stadtmauer von Magong und das Militärdorf Duxingshi, das heute ein Museum ist. Bei einer Rundfahrt über die Inseln kann man auch die südlichen und östlichen Forts, die atemberaubende Landschaft der Basaltsteinküste und den großen Banjan-Baum im Ort Tongliang bewundern. Eine besondere Spezialität ist sonnengetrockneter Tintenfisch, der überall auf den Inseln angeboten wird.",
    "exp": "✅ (B) 文中說「各島以橋樑相連，但也有部分只能搭船抵達」，與 B「大部分島嶼以橋相連，有些島只能搭船到達」相符。\n❌ (A) 文中說只能搭「飛機或渡輪（Flugzeug oder Fähre）」前往，並非可以開車去。\n❌ (C) 文中說 Pescadoren 一名來自約 1583 年的「葡萄牙」航海者，不是荷蘭航海者。\n❌ (D) 文中說大榕樹位於「通梁（Tongliang）」，並非馬公市或篤行十村的廣場。\n📚 出處：德語閱讀測驗：澎湖介紹短文細節比對（是非判斷）"
   },
   {
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
     "das"
    ],
    "a": 2,
-   "psg": "auf dem Hauptplatz des Militärdorfes Duxingshi. Guishan Dao–Von Vulkanen und Schildkröten Guishan Dao ist eine berühmte Landmarke vor der Küste des Landkreises Yilan. Berühmt ist die Insel gleich in mehrfacher Hinsicht. Sie beheimatet （76） einzigen noch aktiven Vulkan in Taiwan und ihre Form ähnelt einer im Wasser liegenden Schildkröte. Daher trägt sie auch den Namen Schildkröteninsel. Obwohl der Vulkan noch aktiv ist, ist er seit dem Jahr 1785 nicht mehr ausgebrochen. Unter Wasser kann man jedoch beobachten, wie vulkanische Gase austreten und das Meer um die Insel herum in eine einzigartige Unterwasserlandschaft verwandeln. Früher diente die Insel dem Militär als Basis. Heute ist sie jedoch eine der berühmtesten Touristenattraktionen Taiwans. Im Jahr 2000 wurde Guishan Dao zum Naturschutzgebiet erklärt. Daher ist die Zahl der Besucher, die zur Insel fahren dürfen, stark （77） . Besucher, die zur Insel möchten, müssen sich vorher anmelden. Auf Guishan Dao gibt es heiße Salzwasser Quellen und man kann zum Teil beobachten, wie heißer Dampf aus dem Boden （78） . Die Gewässer um die Insel herum sind jedoch nicht nur wegen der wunderschönen Landschaft und dem Vulkan ein beliebtes Ziel für Besucher. Viele Touristen fahren auch dorthin, um Wale und Delphine zu beobachten. Wahl- und Delphinbeobachtungen finden jedes Jahr statt. Sie sind jedoch bei Umweltschützern umstritten, denn man nimmt an, dass die Tiere durch die Anwesenheit der Menschen gestört werden.",
+   "psg": "auf dem Hauptplatz des Militärdorfes Duxingshi. Guishan Dao–Von Vulkanen und Schildkröten Guishan Dao ist eine berühmte Landmarke vor der Küste des Landkreises Yilan. Berühmt ist die Insel gleich in mehrfacher Hinsicht. Sie beheimatet （76） einzigen noch aktiven Vulkan in Taiwan und ihre Form ähnelt einer im Wasser liegenden Schildkröte. Daher trägt sie auch den Namen Schildkröteninsel. Obwohl der Vulkan noch aktiv ist, ist er seit dem Jahr 1785 nicht mehr ausgebrochen. Unter Wasser kann man jedoch beobachten, wie vulkanische Gase austreten und das Meer um die Insel herum in eine einzigartige Unterwasserlandschaft verwandeln.\nFrüher diente die Insel dem Militär als Basis. Heute ist sie jedoch eine der berühmtesten Touristenattraktionen Taiwans. Im Jahr 2000 wurde Guishan Dao zum Naturschutzgebiet erklärt. Daher ist die Zahl der Besucher, die zur Insel fahren dürfen, stark （77） . Besucher, die zur Insel möchten, müssen sich vorher anmelden.\nAuf Guishan Dao gibt es heiße Salzwasser Quellen und man kann zum Teil beobachten, wie heißer Dampf aus dem Boden （78） . Die Gewässer um die Insel herum sind jedoch nicht nur wegen der wunderschönen Landschaft und dem Vulkan ein beliebtes Ziel für Besucher. Viele Touristen fahren auch dorthin, um Wale und Delphine zu beobachten. Wahl- und Delphinbeobachtungen finden jedes Jahr statt. Sie sind jedoch bei Umweltschützern umstritten, denn man nimmt an, dass die Tiere durch die Anwesenheit der Menschen gestört werden.",
    "exp": "✅ (C) 動詞「beheimaten」（使…棲身、擁有）需接四格受詞；Vulkan（火山）為陽性名詞，陽性四格定冠詞為「den」，故為「den einzigen noch aktiven Vulkan」。\n❌ (A) 「die」用於陰性或複數，Vulkan 是陽性，不適用。\n❌ (B) 「der」是陽性主格（或陰性三、二格），此處是受詞，需要四格。\n❌ (D) 「das」用於中性名詞，與陽性的 Vulkan 不合。\n📚 出處：德語冠詞變格：陽性名詞第四格（Akkusativ）定冠詞 den"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
     "begriffen"
    ],
    "a": 2,
-   "psg": "auf dem Hauptplatz des Militärdorfes Duxingshi. Guishan Dao–Von Vulkanen und Schildkröten Guishan Dao ist eine berühmte Landmarke vor der Küste des Landkreises Yilan. Berühmt ist die Insel gleich in mehrfacher Hinsicht. Sie beheimatet （76） einzigen noch aktiven Vulkan in Taiwan und ihre Form ähnelt einer im Wasser liegenden Schildkröte. Daher trägt sie auch den Namen Schildkröteninsel. Obwohl der Vulkan noch aktiv ist, ist er seit dem Jahr 1785 nicht mehr ausgebrochen. Unter Wasser kann man jedoch beobachten, wie vulkanische Gase austreten und das Meer um die Insel herum in eine einzigartige Unterwasserlandschaft verwandeln. Früher diente die Insel dem Militär als Basis. Heute ist sie jedoch eine der berühmtesten Touristenattraktionen Taiwans. Im Jahr 2000 wurde Guishan Dao zum Naturschutzgebiet erklärt. Daher ist die Zahl der Besucher, die zur Insel fahren dürfen, stark （77） . Besucher, die zur Insel möchten, müssen sich vorher anmelden. Auf Guishan Dao gibt es heiße Salzwasser Quellen und man kann zum Teil beobachten, wie heißer Dampf aus dem Boden （78） . Die Gewässer um die Insel herum sind jedoch nicht nur wegen der wunderschönen Landschaft und dem Vulkan ein beliebtes Ziel für Besucher. Viele Touristen fahren auch dorthin, um Wale und Delphine zu beobachten. Wahl- und Delphinbeobachtungen finden jedes Jahr statt. Sie sind jedoch bei Umweltschützern umstritten, denn man nimmt an, dass die Tiere durch die Anwesenheit der Menschen gestört werden.",
+   "psg": "auf dem Hauptplatz des Militärdorfes Duxingshi. Guishan Dao–Von Vulkanen und Schildkröten Guishan Dao ist eine berühmte Landmarke vor der Küste des Landkreises Yilan. Berühmt ist die Insel gleich in mehrfacher Hinsicht. Sie beheimatet （76） einzigen noch aktiven Vulkan in Taiwan und ihre Form ähnelt einer im Wasser liegenden Schildkröte. Daher trägt sie auch den Namen Schildkröteninsel. Obwohl der Vulkan noch aktiv ist, ist er seit dem Jahr 1785 nicht mehr ausgebrochen. Unter Wasser kann man jedoch beobachten, wie vulkanische Gase austreten und das Meer um die Insel herum in eine einzigartige Unterwasserlandschaft verwandeln.\nFrüher diente die Insel dem Militär als Basis. Heute ist sie jedoch eine der berühmtesten Touristenattraktionen Taiwans. Im Jahr 2000 wurde Guishan Dao zum Naturschutzgebiet erklärt. Daher ist die Zahl der Besucher, die zur Insel fahren dürfen, stark （77） . Besucher, die zur Insel möchten, müssen sich vorher anmelden.\nAuf Guishan Dao gibt es heiße Salzwasser Quellen und man kann zum Teil beobachten, wie heißer Dampf aus dem Boden （78） . Die Gewässer um die Insel herum sind jedoch nicht nur wegen der wunderschönen Landschaft und dem Vulkan ein beliebtes Ziel für Besucher. Viele Touristen fahren auch dorthin, um Wale und Delphine zu beobachten. Wahl- und Delphinbeobachtungen finden jedes Jahr statt. Sie sind jedoch bei Umweltschützern umstritten, denn man nimmt an, dass die Tiere durch die Anwesenheit der Menschen gestört werden.",
    "exp": "✅ (C) 前句說龜山島 2000 年被列為自然保護區，因此登島人數受到嚴格「限制」，「stark begrenzt sein」＝被大幅限制，後句「必須事先申請」也呼應。\n❌ (A) 「benetzt」意為「被沾濕」，與遊客人數無關。\n❌ (B) 「besetzt」意為「被佔用、客滿」，不符合保護區管制人數的語意。\n❌ (D) 「begriffen」是 begreifen（理解）的過去分詞，語意不通。\n📚 出處：德語字彙辨析：be- 字首動詞過去分詞（begrenzen 限制）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
     "auftritt"
    ],
    "a": 0,
-   "psg": "auf dem Hauptplatz des Militärdorfes Duxingshi. Guishan Dao–Von Vulkanen und Schildkröten Guishan Dao ist eine berühmte Landmarke vor der Küste des Landkreises Yilan. Berühmt ist die Insel gleich in mehrfacher Hinsicht. Sie beheimatet （76） einzigen noch aktiven Vulkan in Taiwan und ihre Form ähnelt einer im Wasser liegenden Schildkröte. Daher trägt sie auch den Namen Schildkröteninsel. Obwohl der Vulkan noch aktiv ist, ist er seit dem Jahr 1785 nicht mehr ausgebrochen. Unter Wasser kann man jedoch beobachten, wie vulkanische Gase austreten und das Meer um die Insel herum in eine einzigartige Unterwasserlandschaft verwandeln. Früher diente die Insel dem Militär als Basis. Heute ist sie jedoch eine der berühmtesten Touristenattraktionen Taiwans. Im Jahr 2000 wurde Guishan Dao zum Naturschutzgebiet erklärt. Daher ist die Zahl der Besucher, die zur Insel fahren dürfen, stark （77） . Besucher, die zur Insel möchten, müssen sich vorher anmelden. Auf Guishan Dao gibt es heiße Salzwasser Quellen und man kann zum Teil beobachten, wie heißer Dampf aus dem Boden （78） . Die Gewässer um die Insel herum sind jedoch nicht nur wegen der wunderschönen Landschaft und dem Vulkan ein beliebtes Ziel für Besucher. Viele Touristen fahren auch dorthin, um Wale und Delphine zu beobachten. Wahl- und Delphinbeobachtungen finden jedes Jahr statt. Sie sind jedoch bei Umweltschützern umstritten, denn man nimmt an, dass die Tiere durch die Anwesenheit der Menschen gestört werden.",
+   "psg": "auf dem Hauptplatz des Militärdorfes Duxingshi. Guishan Dao–Von Vulkanen und Schildkröten Guishan Dao ist eine berühmte Landmarke vor der Küste des Landkreises Yilan. Berühmt ist die Insel gleich in mehrfacher Hinsicht. Sie beheimatet （76） einzigen noch aktiven Vulkan in Taiwan und ihre Form ähnelt einer im Wasser liegenden Schildkröte. Daher trägt sie auch den Namen Schildkröteninsel. Obwohl der Vulkan noch aktiv ist, ist er seit dem Jahr 1785 nicht mehr ausgebrochen. Unter Wasser kann man jedoch beobachten, wie vulkanische Gase austreten und das Meer um die Insel herum in eine einzigartige Unterwasserlandschaft verwandeln.\nFrüher diente die Insel dem Militär als Basis. Heute ist sie jedoch eine der berühmtesten Touristenattraktionen Taiwans. Im Jahr 2000 wurde Guishan Dao zum Naturschutzgebiet erklärt. Daher ist die Zahl der Besucher, die zur Insel fahren dürfen, stark （77） . Besucher, die zur Insel möchten, müssen sich vorher anmelden.\nAuf Guishan Dao gibt es heiße Salzwasser Quellen und man kann zum Teil beobachten, wie heißer Dampf aus dem Boden （78） . Die Gewässer um die Insel herum sind jedoch nicht nur wegen der wunderschönen Landschaft und dem Vulkan ein beliebtes Ziel für Besucher. Viele Touristen fahren auch dorthin, um Wale und Delphine zu beobachten. Wahl- und Delphinbeobachtungen finden jedes Jahr statt. Sie sind jedoch bei Umweltschützern umstritten, denn man nimmt an, dass die Tiere durch die Anwesenheit der Menschen gestört werden.",
    "exp": "✅ (A) 句意為「可以看到熱蒸氣從地面『冒出』」，「aus dem Boden austreten」＝從地底逸出；前文也用 austreten 描述海底火山氣體冒出。從屬子句（wie…）動詞放句尾，故為「austritt」。\n❌ (B) 「eintritt」意為「進入」，方向與「從地面冒出（aus）」相反。\n❌ (C) 「betritt」意為「踏入、走進（某處）」，主詞須是人，不能用於蒸氣。\n❌ (D) 「auftritt」意為「登台、出現（問題）」，不與 aus dem Boden 搭配表示氣體冒出。\n📚 出處：德語字彙辨析：可分動詞 austreten／eintreten／auftreten 與從屬子句語序"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
     "Guishan Dao ist eine Insel vor der Küste Yilans. Den Namen hat sie, will sie einer im Wasser liegenden Schildkröte gleicht. Die Insel ist ein Naturschutzgebiet. Man darf sie nur nach vorheriger Anmeldung betreten."
    ],
    "a": 3,
-   "psg": "auf dem Hauptplatz des Militärdorfes Duxingshi. Guishan Dao–Von Vulkanen und Schildkröten Guishan Dao ist eine berühmte Landmarke vor der Küste des Landkreises Yilan. Berühmt ist die Insel gleich in mehrfacher Hinsicht. Sie beheimatet （76） einzigen noch aktiven Vulkan in Taiwan und ihre Form ähnelt einer im Wasser liegenden Schildkröte. Daher trägt sie auch den Namen Schildkröteninsel. Obwohl der Vulkan noch aktiv ist, ist er seit dem Jahr 1785 nicht mehr ausgebrochen. Unter Wasser kann man jedoch beobachten, wie vulkanische Gase austreten und das Meer um die Insel herum in eine einzigartige Unterwasserlandschaft verwandeln. Früher diente die Insel dem Militär als Basis. Heute ist sie jedoch eine der berühmtesten Touristenattraktionen Taiwans. Im Jahr 2000 wurde Guishan Dao zum Naturschutzgebiet erklärt. Daher ist die Zahl der Besucher, die zur Insel fahren dürfen, stark （77） . Besucher, die zur Insel möchten, müssen sich vorher anmelden. Auf Guishan Dao gibt es heiße Salzwasser Quellen und man kann zum Teil beobachten, wie heißer Dampf aus dem Boden （78） . Die Gewässer um die Insel herum sind jedoch nicht nur wegen der wunderschönen Landschaft und dem Vulkan ein beliebtes Ziel für Besucher. Viele Touristen fahren auch dorthin, um Wale und Delphine zu beobachten. Wahl- und Delphinbeobachtungen finden jedes Jahr statt. Sie sind jedoch bei Umweltschützern umstritten, denn man nimmt an, dass die Tiere durch die Anwesenheit der Menschen gestört werden.",
+   "psg": "auf dem Hauptplatz des Militärdorfes Duxingshi. Guishan Dao–Von Vulkanen und Schildkröten Guishan Dao ist eine berühmte Landmarke vor der Küste des Landkreises Yilan. Berühmt ist die Insel gleich in mehrfacher Hinsicht. Sie beheimatet （76） einzigen noch aktiven Vulkan in Taiwan und ihre Form ähnelt einer im Wasser liegenden Schildkröte. Daher trägt sie auch den Namen Schildkröteninsel. Obwohl der Vulkan noch aktiv ist, ist er seit dem Jahr 1785 nicht mehr ausgebrochen. Unter Wasser kann man jedoch beobachten, wie vulkanische Gase austreten und das Meer um die Insel herum in eine einzigartige Unterwasserlandschaft verwandeln.\nFrüher diente die Insel dem Militär als Basis. Heute ist sie jedoch eine der berühmtesten Touristenattraktionen Taiwans. Im Jahr 2000 wurde Guishan Dao zum Naturschutzgebiet erklärt. Daher ist die Zahl der Besucher, die zur Insel fahren dürfen, stark （77） . Besucher, die zur Insel möchten, müssen sich vorher anmelden.\nAuf Guishan Dao gibt es heiße Salzwasser Quellen und man kann zum Teil beobachten, wie heißer Dampf aus dem Boden （78） . Die Gewässer um die Insel herum sind jedoch nicht nur wegen der wunderschönen Landschaft und dem Vulkan ein beliebtes Ziel für Besucher. Viele Touristen fahren auch dorthin, um Wale und Delphine zu beobachten. Wahl- und Delphinbeobachtungen finden jedes Jahr statt. Sie sind jedoch bei Umweltschützern umstritten, denn man nimmt an, dass die Tiere durch die Anwesenheit der Menschen gestört werden.",
    "exp": "✅ (D) 文中說龜山島位於宜蘭外海、形似水中的烏龜，2000 年被列為自然保護區，訪客須事先申請才能登島，D 的敘述全部相符。\n❌ (A) 文中說軍事基地是「過去（früher）」的事，如今是熱門觀光景點，並非禁止遊客進入。\n❌ (B) 文中說 2000 年是被列為自然保護區，並未提到建造飯店。\n❌ (C) 島名來自形狀像「烏龜（Schildkröte）」，不是「鱷魚（Krokodil）」。\n📚 出處：德語閱讀測驗：龜山島介紹短文細節比對（是非判斷）"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
     "ein berühmtes Hotel"
    ],
    "a": 2,
-   "psg": "auf dem Hauptplatz des Militärdorfes Duxingshi. Guishan Dao–Von Vulkanen und Schildkröten Guishan Dao ist eine berühmte Landmarke vor der Küste des Landkreises Yilan. Berühmt ist die Insel gleich in mehrfacher Hinsicht. Sie beheimatet （76） einzigen noch aktiven Vulkan in Taiwan und ihre Form ähnelt einer im Wasser liegenden Schildkröte. Daher trägt sie auch den Namen Schildkröteninsel. Obwohl der Vulkan noch aktiv ist, ist er seit dem Jahr 1785 nicht mehr ausgebrochen. Unter Wasser kann man jedoch beobachten, wie vulkanische Gase austreten und das Meer um die Insel herum in eine einzigartige Unterwasserlandschaft verwandeln. Früher diente die Insel dem Militär als Basis. Heute ist sie jedoch eine der berühmtesten Touristenattraktionen Taiwans. Im Jahr 2000 wurde Guishan Dao zum Naturschutzgebiet erklärt. Daher ist die Zahl der Besucher, die zur Insel fahren dürfen, stark （77） . Besucher, die zur Insel möchten, müssen sich vorher anmelden. Auf Guishan Dao gibt es heiße Salzwasser Quellen und man kann zum Teil beobachten, wie heißer Dampf aus dem Boden （78） . Die Gewässer um die Insel herum sind jedoch nicht nur wegen der wunderschönen Landschaft und dem Vulkan ein beliebtes Ziel für Besucher. Viele Touristen fahren auch dorthin, um Wale und Delphine zu beobachten. Wahl- und Delphinbeobachtungen finden jedes Jahr statt. Sie sind jedoch bei Umweltschützern umstritten, denn man nimmt an, dass die Tiere durch die Anwesenheit der Menschen gestört werden.",
+   "psg": "auf dem Hauptplatz des Militärdorfes Duxingshi. Guishan Dao–Von Vulkanen und Schildkröten Guishan Dao ist eine berühmte Landmarke vor der Küste des Landkreises Yilan. Berühmt ist die Insel gleich in mehrfacher Hinsicht. Sie beheimatet （76） einzigen noch aktiven Vulkan in Taiwan und ihre Form ähnelt einer im Wasser liegenden Schildkröte. Daher trägt sie auch den Namen Schildkröteninsel. Obwohl der Vulkan noch aktiv ist, ist er seit dem Jahr 1785 nicht mehr ausgebrochen. Unter Wasser kann man jedoch beobachten, wie vulkanische Gase austreten und das Meer um die Insel herum in eine einzigartige Unterwasserlandschaft verwandeln.\nFrüher diente die Insel dem Militär als Basis. Heute ist sie jedoch eine der berühmtesten Touristenattraktionen Taiwans. Im Jahr 2000 wurde Guishan Dao zum Naturschutzgebiet erklärt. Daher ist die Zahl der Besucher, die zur Insel fahren dürfen, stark （77） . Besucher, die zur Insel möchten, müssen sich vorher anmelden.\nAuf Guishan Dao gibt es heiße Salzwasser Quellen und man kann zum Teil beobachten, wie heißer Dampf aus dem Boden （78） . Die Gewässer um die Insel herum sind jedoch nicht nur wegen der wunderschönen Landschaft und dem Vulkan ein beliebtes Ziel für Besucher. Viele Touristen fahren auch dorthin, um Wale und Delphine zu beobachten. Wahl- und Delphinbeobachtungen finden jedes Jahr statt. Sie sind jedoch bei Umweltschützern umstritten, denn man nimmt an, dass die Tiere durch die Anwesenheit der Menschen gestört werden.",
    "exp": "✅ (C) 文中提到龜山島（屬宜蘭縣）上有「熱鹹水溫泉（heiße Salzwasser Quellen）」，故選 C。\n❌ (A) 文中沒有提到動物園，只提到在海上觀賞鯨豚。\n❌ (B) 文中沒有提到高速公路。\n❌ (D) 文中沒有提到任何知名飯店。\n📚 出處：德語閱讀測驗：龜山島介紹短文細節比對（文意理解）"
   }
  ]

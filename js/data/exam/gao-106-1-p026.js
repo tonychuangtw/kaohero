@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p026'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "若 A = 3, B = 5, C = 6, D = 48, E = 2，則下列 prefix 運算式的值為何？-*+ABC/DE",
+   "q": "若 A = 3, B = 5, C = 6, D = 48, E = 2，則下列 prefix 運算式的值為何？\n-*+ABC/DE",
    "o": [
     "16",
     "24",
@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p026'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>main(){int cnt = 0;for (int i = 5; i < 20; i++){cnt++;i = i + 1;}printf(\" %d\\n\", cnt);system(\"PAUSE\");}",
+   "q": "若執行以下 C 語言撰寫之程式，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nmain()\n{\n    int cnt = 0;\n    for (int i = 5; i < 20; i++)\n    {\n    cnt++;\n    i = i + 1;\n    }\n    printf(\" %d\\n\", cnt);\n    system(\"PAUSE\");\n}",
    "o": [
     "輸出 16 並跳行",
     "輸出 15 並跳行",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p026'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式中相同副程式被呼叫二次，程式執行結果為何？#include <stdio.h>void test(){static int A = 1;float B = 2.3;A = A * 2;B = B + 1.2;printf(\"%d / %2.1f / \", A, B);}int main() {test();test();return 0;}",
+   "q": "下列 C 程式中相同副程式被呼叫二次，程式執行結果為何？\n#include <stdio.h>\nvoid test(){\n  static int A = 1;\n  float B = 2.3;\n  A = A * 2;\n  B = B + 1.2;\n  printf(\"%d / %2.1f / \", A, B);\n}\nint main() {\n  test();\n  test();\n  return 0;\n}",
    "o": [
     "2 / 3.5 / 4 / 3.5 /",
     "2 / 3.5 / 4 / 4.7 /",
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p026'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕會印出幾個'$'？int main() {int i=0,j=0;while (i<5){while (j<4){if (i!=j) cout<<'$';j++;}i++;}return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕會印出幾個'$'？\nint main() {\n     int i=0,j=0;\n     while (i<5){\n         while (j<4){\n             if (i!=j) cout<<'$';\n             j++;\n         }\n         i++;\n     }\n    return 0;\n}",
    "o": [
     "3",
     "8",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p026'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式的輸出為何？struct Score{int score1,score2,score3;}s1={98,99,100}, s2={99,100,98},*p; printf(\"%d\",s1.score1);p=&s2;printf(\"%d\",p->score3);",
+   "q": "執行下列 C 程式的輸出為何？\nstruct Score{\n  int score1,score2,score3;\n}s1={98,99,100}, s2={99,100,98},*p;\nprintf(\"%d\",s1.score1);\np=&s2;\nprintf(\"%d\",p->score3);",
    "o": [
     "98 99",
     "99 98",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p026'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式後，產生的輸出為何？#include<stdio.h>int main() {int a = 50;int b = 1;while (a!= b) {if (a%b == 0) {printf(\"%d\",b);}b++;}return 0;}",
+   "q": "執行下列 C 程式後，產生的輸出為何？\n#include<stdio.h>\nint main() {\n   int a = 50;\n   int b = 1;\n   while (a!= b) {\n      if (a%b == 0) {\n         printf(\"%d\",b);\n      }\n      b++;\n   }\n   return 0;\n}",
    "o": [
     "1 10 20 30 40 50",
     "1 5 10 15 20 25 30 35 40 45 50",
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p026'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 Java 程式後，產生的輸出為何？class Test2{int a;static int b;public static void main(String[] args){Test2 p1 = new Test2();p1.a = 1;p1.b = 2;Test2 p2 = new Test2();p2.a = 2;p2.b = 3;System.out.println(\"p1.a = \"+p1.a+\" p1.b = \"+p1.b+\" p2.a = \"+p2.a+\" p2.b = \"+p2.b);}}",
+   "q": "執行下列 Java 程式後，產生的輸出為何？\nclass Test2{\n   int a;\n   static int b;\n   public static void main(String[] args){\n      Test2 p1 = new Test2();\n      p1.a = 1;\n      p1.b = 2;\n      Test2 p2 = new Test2();\n      p2.a = 2;\n      p2.b = 3;\n      System.out.println(\"p1.a = \"+p1.a+\" p1.b = \"+p1.b+\" p2.a = \"+p2.a+\" p2.b = \"+p2.b);}\n}",
    "o": [
     "p1.a = 1 p1.b = 3 p2.a = 2 p2.b = 3",
     "p1.a = 1 p1.b = 2 p2.a = 2 p2.b = 3",
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p026'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main() {int A[4][4]={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16};int total=0;for (int i=0;i<4;i++)for (int j=0;j<4;j++)if ((i+j)%2)total+=A[i][j];cout<<total<<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main() {\n     int A[4][4]={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16};\n     int total=0;\n     for (int i=0;i<4;i++)\n         for (int j=0;j<4;j++)\n             if ((i+j)%2)\n                 total+=A[i][j];\n     cout<<total<<endl;\n     return 0;\n}",
    "o": [
     "68",
     "80",

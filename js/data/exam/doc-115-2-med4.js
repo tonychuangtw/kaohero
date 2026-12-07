@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "有關自殺個案的評估與介入（intervention），下列敘述何者最適當？ ①憂鬱症與自殺的危險（risk）有關，企圖自殺（attempted suicide）個案若經評估為罹患憂鬱症，需積極治療 ②懷疑個案可能有自殺意念，需作詳細精神狀態（mental state）評估，但不宜觸及自殺想法，以免強化個案的自殺意念 ③若自殺方式為跳樓，個案的自殺意念較強，再發生自殺行為的危險（risk）也較高 ④人格違常（personality disorder）與自殺的危險（risk）無關",
+   "q": "有關自殺個案的評估與介入（intervention），下列敘述何者最適當？\n①憂鬱症與自殺的危險（risk）有關，企圖自殺（attempted suicide）個案若經評估為罹患憂鬱症，需積極治療\n②懷疑個案可能有自殺意念，需作詳細精神狀態（mental state）評估，但不宜觸及自殺想法，以免強化個案的自殺意念\n③若自殺方式為跳樓，個案的自殺意念較強，再發生自殺行為的危險（risk）也較高\n④人格違常（personality disorder）與自殺的危險（risk）無關",
    "o": [
     "僅①③",
     "僅②④",

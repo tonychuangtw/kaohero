@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc021'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列為 C 語言的程式片段，當執行結束後，變數 num 的值應為多少？num = 10;if (num < 5) num = num+5;if (num < 10) num = num+10;if (num < 15) num = num+15;",
+   "q": "下列為 C 語言的程式片段，當執行結束後，變數 num 的值應為多少？\nnum = 10;\nif (num < 5) num = num+5;\nif (num < 10) num = num+10;\nif (num < 15) num = num+15;",
    "o": [
     "30",
     "25",

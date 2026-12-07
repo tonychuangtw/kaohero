@@ -302,7 +302,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b024'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式執行後的輸出為何？#include <stdio.h>int a=3, b=4;void fun(int a, int c){a++;b+=c;}int main(void){int a;a = 1;b = 2;fun(a, b);printf(\"%d, %d\", a, b);return 0;}",
+   "q": "下列 C 程式執行後的輸出為何？\n#include <stdio.h>\nint a=3, b=4;\nvoid fun(int a, int c)\n{\n  a++;\n  b+=c;\n}\nint main(void)\n{\n  int a;\n  a = 1;\n  b = 2;\n  fun(a, b);\n  printf(\"%d, %d\", a, b);\n  return 0;\n}",
    "o": [
     "1, 2",
     "1, 4",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b024'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 Python 程式，螢幕上輸出的數字依序為何？list = [0, 1, 2]result, num = 0, 8for item in list:try:result = num/itemprint(result)except:print(0)else:print(result)",
+   "q": "執行下列 Python 程式，螢幕上輸出的數字依序為何？\nlist = [0, 1, 2]\nresult, num = 0, 8\nfor item in list:\n   try:\n      result = num/item\n      print(result)\n   except:\n      print(0)\n   else:\n      print(result)",
    "o": [
     "0，0，8.0，4.0",
     "0，0，8.0，8.0，4.0，4.0",
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b024'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "若光的三原色 RGB 分別表示為 R＝(255, 0, 0)，G＝(0, 255, 0)，B＝(0, 0, 255)，下列何者正確？①(255, 255, 0) = 黃色 ②(0, 0, 0) = 白色 ③(128, 128, 128) = 灰色 ④(255, 255, 255) = 黑色",
+   "q": "若光的三原色 RGB 分別表示為 R＝(255, 0, 0)，G＝(0, 255, 0)，B＝(0, 0, 255)，下列何者正確？①(255, 255, 0) = 黃色\n②(0, 0, 0) = 白色\n③(128, 128, 128) = 灰色\n④(255, 255, 255) = 黑色",
    "o": [
     "僅①③",
     "僅②④",

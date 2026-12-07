@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "A : Comment ça va la taille ?B : La taille, ça va, mais je n’aime pas la forme, je trouve qu’elle ne me va pas dutout. Je vais essayer ＿＿＿ .",
+   "q": "A : Comment ça va la taille ?\nB : La taille, ça va, mais je n’aime pas la forme, je trouve qu’elle ne me va pas dutout. Je vais essayer ＿＿＿ .",
    "o": [
     "celui-ci",
     "celle-ci",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "A : Monsieur, vous désirez ?B : Bonjour, j’aurais voulu des mocassins marron, pour aller avec ce costume. A : Oui, Monsieur, je vais voir, ＿＿＿ ?B : Je chausse du 43.",
+   "q": "A : Monsieur, vous désirez ?\nB : Bonjour, j’aurais voulu des mocassins marron, pour aller avec ce costume. A : Oui, Monsieur, je vais voir, ＿＿＿ ?\nB : Je chausse du 43.",
    "o": [
     "quel est votre costume",
     "quelle est votre taille",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A : Je vous dois combien ?B : 150 euros, Madame. Vous ＿＿＿ comment ?A : Par carte. Voilà.",
+   "q": "A : Je vous dois combien ?\nB : 150 euros, Madame. Vous ＿＿＿ comment ?\nA : Par carte. Voilà.",
    "o": [
     "composez",
     "réglez",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Le réceptionniste : Quel est votre numéro de téléphone ?Le client : C’est ＿＿＿ 01 55 75 20 92.Le réceptionniste : Très bien, c’est noté Madame Pirès.",
+   "q": "Le réceptionniste : Quel est votre numéro de téléphone ?\nLe client : C’est ＿＿＿ 01 55 75 20 92.\nLe réceptionniste : Très bien, c’est noté Madame Pirès.",
    "o": [
     "en",
     "à",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Le médecin : Alors, Monsieur, ＿＿＿ M. Giraud : Eh bien, depuis un certain temps, j’ai du mal à dormir, et je n’ai presque plus d’appétit. Je me sens déprimé.",
+   "q": "Le médecin : Alors, Monsieur, ＿＿＿\nM. Giraud : Eh bien, depuis un certain temps, j’ai du mal à dormir, et je n’ai presque plus d’appétit. Je me sens déprimé.",
    "o": [
     "qu’est-ce qui ne va pas ?",
     "qu’est-ce que c’est ?",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ B : Si, vous avez un bus direct, le 21.",
+   "q": "A: ＿＿＿\nB : Si, vous avez un bus direct, le 21.",
    "o": [
     "Est-ce qu’il y a un bus ?",
     "Il n’y a pas de bus direct ?",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ est-ce que vous avez mal ?B : J’ai mal à la main.",
+   "q": "A: ＿＿＿ est-ce que vous avez mal ?\nB : J’ai mal à la main.",
    "o": [
     "où",
     "comment",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "L’employé : Vous voulez un hôtel dans le centre ?Mme Le Troadec : Oui, c’est loin du musée des Beaux-Arts ?L’employé : Non, je vais vous proposer un hôtel dans le quartier des mussée... Vous avez des chambres à l’hôtel Flaubert ?Mme Le Troadec : Flaubert ? ＿＿＿ ?L’employé : F-L-A-U-B-E-R-T. Il est situé derrière la mairie.",
+   "q": "L’employé : Vous voulez un hôtel dans le centre ?\nMme Le Troadec : Oui, c’est loin du musée des Beaux-Arts ?\nL’employé : Non, je vais vous proposer un hôtel dans le quartier des mussée... Vous avez des chambres à l’hôtel Flaubert ?\nMme Le Troadec : Flaubert ? ＿＿＿ ?\nL’employé : F-L-A-U-B-E-R-T. Il est situé derrière la mairie.",
    "o": [
     "Quelle catégorie",
     "Ça s’écrit comment",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Transformez en interrogation indirecte: Qu’est-ce qu’elle a appris ? → Je sais ＿＿＿ .",
+   "q": "Transformez en interrogation indirecte:\nQu’est-ce qu’elle a appris ? → Je sais ＿＿＿ .",
    "o": [
     "si elle a appris",
     "comment elle a appris",
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
     "Leur train."
    ],
    "a": 1,
-   "psg": "Les Français utilisent beaucoup leur voiture. Le réseau des routes et des autoroutes est très important. La SNCF (Société nationale des chemins de fer français) organise les voyages en train. On prend le TER (train express régional), le RER (réseau express de la région parisienne) ou le TGV (train à grande vitesse). Pour aller d’une ville à un village, on prend le car. Dans chaque grande ville, il y a un aéroport. Air France, des compagnies européennes ou des compagnies à bas prix proposent des vols pour Paris, les autres villes de France ou l’étranger. Dans Paris, on peut prendre le métro, le bus (RATP) ou le tramway dans certains quartiers. Dans toutes les autres villes, on utilise le bus ou le tramway (à Montpellier, à Strasbourg, à Lille, etc.). Et, bien sûr, on peut aussi prendre un taxi.",
+   "psg": "Les Français utilisent beaucoup leur voiture. Le réseau des routes et des autoroutes est très important. La SNCF (Société nationale des chemins de fer français) organise les voyages en train. On prend le TER (train express régional), le RER (réseau express de la région parisienne) ou le TGV (train à grande vitesse). Pour aller d’une ville à un village, on prend le car.\nDans chaque grande ville, il y a un aéroport. Air France, des compagnies européennes ou des compagnies à bas prix proposent des vols pour Paris, les autres villes de France ou l’étranger. Dans Paris, on peut prendre le métro, le bus (RATP) ou le tramway dans certains quartiers. Dans toutes les autres villes, on utilise le bus ou le tramway (à Montpellier, à Strasbourg, à Lille, etc.). Et, bien sûr, on peut aussi prendre un taxi.",
    "exp": "✅ (B) 文章第一句「Les Français utilisent beaucoup leur voiture」，法國人大量使用自己的汽車。\n❌ (A) 「métro」地鐵文中只提到巴黎市區可搭，不是法國人普遍大量使用的交通工具。\n❌ (C) 「bus」公車是城市內的大眾運輸選項之一，文中沒說法國人「大量使用」。\n❌ (D) 「train」火車由 SNCF 經營，文中只介紹車種，沒說是最常用的。\n📚 出處：法語閱讀測驗（交通工具詞彙：voiture、métro、bus、train）"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
     "centre"
    ],
    "a": 1,
-   "psg": "Les Français utilisent beaucoup leur voiture. Le réseau des routes et des autoroutes est très important. La SNCF (Société nationale des chemins de fer français) organise les voyages en train. On prend le TER (train express régional), le RER (réseau express de la région parisienne) ou le TGV (train à grande vitesse). Pour aller d’une ville à un village, on prend le car. Dans chaque grande ville, il y a un aéroport. Air France, des compagnies européennes ou des compagnies à bas prix proposent des vols pour Paris, les autres villes de France ou l’étranger. Dans Paris, on peut prendre le métro, le bus (RATP) ou le tramway dans certains quartiers. Dans toutes les autres villes, on utilise le bus ou le tramway (à Montpellier, à Strasbourg, à Lille, etc.). Et, bien sûr, on peut aussi prendre un taxi.",
+   "psg": "Les Français utilisent beaucoup leur voiture. Le réseau des routes et des autoroutes est très important. La SNCF (Société nationale des chemins de fer français) organise les voyages en train. On prend le TER (train express régional), le RER (réseau express de la région parisienne) ou le TGV (train à grande vitesse). Pour aller d’une ville à un village, on prend le car.\nDans chaque grande ville, il y a un aéroport. Air France, des compagnies européennes ou des compagnies à bas prix proposent des vols pour Paris, les autres villes de France ou l’étranger. Dans Paris, on peut prendre le métro, le bus (RATP) ou le tramway dans certains quartiers. Dans toutes les autres villes, on utilise le bus ou le tramway (à Montpellier, à Strasbourg, à Lille, etc.). Et, bien sûr, on peut aussi prendre un taxi.",
    "exp": "✅ (B) 文中寫「Dans chaque grande ville, il y a un aéroport」，每個大城市都有機場（aéroport，給飛機起降），且空格前的冠詞 un 是陽性，aéroport 為陽性名詞。\n❌ (A) 「gare」是火車站，給火車用，且為陰性名詞，前面應用 une。\n❌ (C) 「port」是港口，給船隻停靠，不是給飛機用的。\n❌ (D) 「centre」是中心、市中心，與飛機無關。\n📚 出處：法語閱讀測驗（交通場所詞彙：aéroport、gare、port）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
     "La SNCF."
    ],
    "a": 3,
-   "psg": "Les Français utilisent beaucoup leur voiture. Le réseau des routes et des autoroutes est très important. La SNCF (Société nationale des chemins de fer français) organise les voyages en train. On prend le TER (train express régional), le RER (réseau express de la région parisienne) ou le TGV (train à grande vitesse). Pour aller d’une ville à un village, on prend le car. Dans chaque grande ville, il y a un aéroport. Air France, des compagnies européennes ou des compagnies à bas prix proposent des vols pour Paris, les autres villes de France ou l’étranger. Dans Paris, on peut prendre le métro, le bus (RATP) ou le tramway dans certains quartiers. Dans toutes les autres villes, on utilise le bus ou le tramway (à Montpellier, à Strasbourg, à Lille, etc.). Et, bien sûr, on peut aussi prendre un taxi.",
+   "psg": "Les Français utilisent beaucoup leur voiture. Le réseau des routes et des autoroutes est très important. La SNCF (Société nationale des chemins de fer français) organise les voyages en train. On prend le TER (train express régional), le RER (réseau express de la région parisienne) ou le TGV (train à grande vitesse). Pour aller d’une ville à un village, on prend le car.\nDans chaque grande ville, il y a un aéroport. Air France, des compagnies européennes ou des compagnies à bas prix proposent des vols pour Paris, les autres villes de France ou l’étranger. Dans Paris, on peut prendre le métro, le bus (RATP) ou le tramway dans certains quartiers. Dans toutes les autres villes, on utilise le bus ou le tramway (à Montpellier, à Strasbourg, à Lille, etc.). Et, bien sûr, on peut aussi prendre un taxi.",
    "exp": "✅ (D) 文中寫「La SNCF (Société nationale des chemins de fer français) organise les voyages en train」，法國國家鐵路公司 SNCF 負責經營火車旅運。\n❌ (A) 「TER」是 train express régional（區域快車），是一種車種，不是公司。\n❌ (B) 「RATP」是巴黎大眾運輸公司，經營巴黎的地鐵和公車，不是負責火車旅運的公司（正確冠詞為 la RATP）。\n❌ (C) 「TGV」是 train à grande vitesse（高速列車），同樣是車種而非公司。\n📚 出處：法語閱讀測驗（法國交通機構縮寫：SNCF、RATP、TER、TGV）"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
     "Le bus."
    ],
    "a": 0,
-   "psg": "Les Français utilisent beaucoup leur voiture. Le réseau des routes et des autoroutes est très important. La SNCF (Société nationale des chemins de fer français) organise les voyages en train. On prend le TER (train express régional), le RER (réseau express de la région parisienne) ou le TGV (train à grande vitesse). Pour aller d’une ville à un village, on prend le car. Dans chaque grande ville, il y a un aéroport. Air France, des compagnies européennes ou des compagnies à bas prix proposent des vols pour Paris, les autres villes de France ou l’étranger. Dans Paris, on peut prendre le métro, le bus (RATP) ou le tramway dans certains quartiers. Dans toutes les autres villes, on utilise le bus ou le tramway (à Montpellier, à Strasbourg, à Lille, etc.). Et, bien sûr, on peut aussi prendre un taxi.",
+   "psg": "Les Français utilisent beaucoup leur voiture. Le réseau des routes et des autoroutes est très important. La SNCF (Société nationale des chemins de fer français) organise les voyages en train. On prend le TER (train express régional), le RER (réseau express de la région parisienne) ou le TGV (train à grande vitesse). Pour aller d’une ville à un village, on prend le car.\nDans chaque grande ville, il y a un aéroport. Air France, des compagnies européennes ou des compagnies à bas prix proposent des vols pour Paris, les autres villes de France ou l’étranger. Dans Paris, on peut prendre le métro, le bus (RATP) ou le tramway dans certains quartiers. Dans toutes les autres villes, on utilise le bus ou le tramway (à Montpellier, à Strasbourg, à Lille, etc.). Et, bien sûr, on peut aussi prendre un taxi.",
    "exp": "✅ (A) 文中寫「Dans Paris, on peut prendre le métro, le bus (RATP) ou le tramway dans certains quartiers」，巴黎市內的三種交通工具是地鐵、公車、輕軌電車，沒有提到火車（train），所以 A 是未被提及的那一個。\n❌ (B) 「Le métro」地鐵，文中明確列出。\n❌ (C) 「Le tramway」輕軌電車，文中提到在部分街區可搭。\n❌ (D) 「Le bus」公車，文中列出並註明由 RATP 經營。\n📚 出處：法語閱讀測驗（交通工具詞彙：métro、bus、tramway）"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l006'] = {
     "Le RATP."
    ],
    "a": 2,
-   "psg": "Les Français utilisent beaucoup leur voiture. Le réseau des routes et des autoroutes est très important. La SNCF (Société nationale des chemins de fer français) organise les voyages en train. On prend le TER (train express régional), le RER (réseau express de la région parisienne) ou le TGV (train à grande vitesse). Pour aller d’une ville à un village, on prend le car. Dans chaque grande ville, il y a un aéroport. Air France, des compagnies européennes ou des compagnies à bas prix proposent des vols pour Paris, les autres villes de France ou l’étranger. Dans Paris, on peut prendre le métro, le bus (RATP) ou le tramway dans certains quartiers. Dans toutes les autres villes, on utilise le bus ou le tramway (à Montpellier, à Strasbourg, à Lille, etc.). Et, bien sûr, on peut aussi prendre un taxi.",
+   "psg": "Les Français utilisent beaucoup leur voiture. Le réseau des routes et des autoroutes est très important. La SNCF (Société nationale des chemins de fer français) organise les voyages en train. On prend le TER (train express régional), le RER (réseau express de la région parisienne) ou le TGV (train à grande vitesse). Pour aller d’une ville à un village, on prend le car.\nDans chaque grande ville, il y a un aéroport. Air France, des compagnies européennes ou des compagnies à bas prix proposent des vols pour Paris, les autres villes de France ou l’étranger. Dans Paris, on peut prendre le métro, le bus (RATP) ou le tramway dans certains quartiers. Dans toutes les autres villes, on utilise le bus ou le tramway (à Montpellier, à Strasbourg, à Lille, etc.). Et, bien sûr, on peut aussi prendre un taxi.",
    "exp": "✅ (C) 文中寫「le TGV (train à grande vitesse)」，高速列車的縮寫是 TGV。\n❌ (A) 「TER」是 train express régional（區域快車）的縮寫。\n❌ (B) 「RER」是 réseau express de la région parisienne（巴黎大區快鐵）的縮寫。\n❌ (D) 「RATP」是巴黎大眾運輸公司的縮寫，不是列車種類。\n📚 出處：法語閱讀測驗（法國交通縮寫：TGV、TER、RER、RATP）"
   }
  ]

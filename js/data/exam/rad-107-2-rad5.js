@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "將下列輻射的oxygen enhancement ratio（OER）由大至小排序何者正確？①2.5 MeV α-particle ②10 MeV proton ③14 MeV neutron ④250 kV X-ray",
+   "q": "將下列輻射的oxygen enhancement ratio（OER）由大至小排序何者正確？\n①2.5 MeV α-particle ②10 MeV proton ③14 MeV neutron ④250 kV X-ray",
    "o": [
     "①②③④",
     "④③②①",
@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列那些參數會影響TAR？①SSD ②射束能量 ③照野大小 ④劑量率",
+   "q": "下列那些參數會影響TAR？①SSD\n②射束能量 ③照野大小 ④劑量率",
    "o": [
     "僅①④",
     "僅②③④",
@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "在空氣中，下列那些項目所測得的射束輸出與照野大小有關？①曝露率 ②自由空間劑量率 ③通量率",
+   "q": "在空氣中，下列那些項目所測得的射束輸出與照野大小有關？①曝露率\n②自由空間劑量率 ③通量率",
    "o": [
     "僅①③",
     "僅①②",
@@ -722,7 +722,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "X光刀具有下列那些技術條件？①可使用圓形射束 ②以MLC調控照野 ③具不同的弧形角度 ④可使用一個以上的等中心點",
+   "q": "X光刀具有下列那些技術條件？①可使用圓形射束 ②以MLC調控照野\n③具不同的弧形角度 ④可使用一個以上的等中心點",
    "o": [
     "僅②③",
     "僅②④",

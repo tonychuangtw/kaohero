@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e018'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "int func(int n) { if (n<10) return n; else return ((func(n/10) + n%10)%10); }int main(void) { int n = 1357; printf(\"%d\", func(n)); return 0; }請問上列 C 程式之輸出為何？",
+   "q": "int func(int n)\n { if (n<10) return n; else return ((func(n/10) + n%10)%10); }\nint main(void) { int n = 1357; printf(\"%d\", func(n)); return 0; }\n請問上列 C 程式之輸出為何？",
    "o": [
     "5",
     "6",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e018'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "INSERT INTO dbo.Emp(emp_id, emp_name, birth_date, salary）VALUES(1, N'John', '1970-1-1', 30000),(2, N'Peter', '1971-1-1', 46000),(3, N'Linda', '1972-1-1', 42000),(4, N'Alice', '1973-1-1', 38000);上述 SQL 語法中 N 是表示：",
+   "q": "INSERT INTO dbo.Emp(emp_id, emp_name, birth_date, salary）\nVALUES(1, N'John', '1970-1-1', 30000),\n(2, N'Peter', '1971-1-1', 46000),\n(3, N'Linda', '1972-1-1', 42000),\n(4, N'Alice', '1973-1-1', 38000);\n上述 SQL 語法中 N 是表示：",
    "o": [
     "萬用碼（unicode）",
     "Numeric",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e018'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列 C++程式之輸出為何？long trib(int n){if (n <=2) return (10-n);else return (6*(trib(n-3) + trib(n-1))-11* tirb(n-2));}void main(){int i=1, j =17,x=13;x-=(i<<3);cout<< j% x+ trib(4)<<endl;}",
+   "q": "下列 C++程式之輸出為何？\nlong trib(int n)\n{if (n <=2) return (10-n);\nelse return (6*(trib(n-3) + trib(n-1))-11* tirb(n-2));}\nvoid main()\n{int i=1, j =17,x=13;x-=(i<<3);cout<< j% x+ trib(4)<<endl;}",
    "o": [
     "22",
     "23",

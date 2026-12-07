@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Sabes que el otro día confundí a Felisa con su hermana?B: No me extraña, es que ＿＿＿ .",
+   "q": "A: ¿Sabes que el otro día confundí a Felisa con su hermana?\nB: No me extraña, es que ＿＿＿ .",
    "o": [
     "no tengo dinero",
     "no tengo luz en casa",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Vas a salir esta noche?B: No creo, es que ＿＿＿ .",
+   "q": "A: ¿Vas a salir esta noche?\nB: No creo, es que ＿＿＿ .",
    "o": [
     "estoy hecho polvo",
     "de mal en peor",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cómo va la gripe?B: ＿＿＿ Cada día peor.",
+   "q": "A: ¿Cómo va la gripe?\nB: ＿＿＿ Cada día peor.",
    "o": [
     "¿Qué síntomas tiene?",
     "Fatal, chico.",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cómo hago los espaguetis?B: ＿＿＿ Pero pon un poco de orégano.",
+   "q": "A: ¿Cómo hago los espaguetis?\nB: ＿＿＿ Pero pon un poco de orégano.",
    "o": [
     "¡Ojalá...!",
     "¡Perfecto!",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "A: Aunque sea tarde, por favor, no ＿＿＿ (ir, tú) como un loco. La carretera es muy peligrosa.B: No ＿＿＿ (preocuparse, tú); seré prudente.",
+   "q": "A: Aunque sea tarde, por favor, no ＿＿＿ (ir, tú) como un loco. La carretera es muy peligrosa.\nB: No ＿＿＿ (preocuparse, tú); seré prudente.",
    "o": [
     "vas, te preocupas",
     "vas, preocúpate",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Tiene el ticket de compra?B: ＿＿＿ .",
+   "q": "A: ¿Tiene el ticket de compra?\nB: ＿＿＿ .",
    "o": [
     "Lo siento, lo he perdido",
     "No, gracias",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "A: Nos vamos de excursión a Barcelona. B: ＿＿＿",
+   "q": "A: Nos vamos de excursión a Barcelona.\nB: ＿＿＿",
    "o": [
     "¡Que te divertes!",
     "¡Que os divirtáis!",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "A: Te he dicho que no y, cuando yo digo que no, es que no. ¡No insistas!B: ¡ ＿＿＿ ! ¡No seas aburrida!",
+   "q": "A: Te he dicho que no y, cuando yo digo que no, es que no. ¡No insistas!\nB: ¡ ＿＿＿ ! ¡No seas aburrida!",
    "o": [
     "Qué va",
     "Venga",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "¡Ojalá ＿＿＿ (aprobar, tú) todas las asignaturas y ___ (ir) el año que viene a la universidad!",
+   "q": "¡Ojalá (aprobar, tú) todas las asignaturas y ___ (ir) el año que viene a la universidad!",
    "o": [
     "aprobas, vas",
     "aprobes, vayas",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Dónde has comprado esa corbata tan moderna? B: ＿＿＿ regaló mi mujer en mi cumpleaños.",
+   "q": "A: ¿Dónde has comprado esa corbata tan moderna?\nB: ＿＿＿ regaló mi mujer en mi cumpleaños.",
    "o": [
     "Me lo",
     "Me la",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Le has traído a la abuela su regalo? B: Sí, ＿＿＿ he traído esta mañana.",
+   "q": "A: ¿Le has traído a la abuela su regalo?\nB: Sí, ＿＿＿ he traído esta mañana.",
    "o": [
     "le lo",
     "le la",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué te pasa?B: Me duelen ＿＿＿ .",
+   "q": "A: ¿Qué te pasa?\nB: Me duelen ＿＿＿ .",
    "o": [
     "la cabeza",
     "las muelas",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A:¿Cuándo es el estreno?B: ＿＿＿ .",
+   "q": "A:¿Cuándo es el estreno?\nB: ＿＿＿ .",
    "o": [
     "En el cine Capitol, me parece",
     "El jueves de la semana que viene, a las nueve",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Tienes hora?B: ＿＿＿ .",
+   "q": "A: ¿Tienes hora?\nB: ＿＿＿ .",
    "o": [
     "Es la hora",
     "Tengo prisa",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ a mi oficina, quiero hablar con usted. B: Ahora mismo.",
+   "q": "A: ＿＿＿ a mi oficina, quiero hablar con usted.\nB: Ahora mismo.",
    "o": [
     "Vienes",
     "Venga",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A: Penélope Cruz es bastante fea, ¿verdad?B: ¡ ＿＿＿ !",
+   "q": "A: Penélope Cruz es bastante fea, ¿verdad?\nB: ¡ ＿＿＿ !",
    "o": [
     "Qué bien",
     "Qué interesante",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "A:¿Qué tal te van las cosas?B: ＿＿＿ .",
+   "q": "A:¿Qué tal te van las cosas?\nB: ＿＿＿ .",
    "o": [
     "Son buenas",
     "Estoy buena",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Y ＿＿＿ se usa?B: Es muy fácil. Sólo tienes que clavarlo en el corcho, sujetar bien la botella y girarlo.",
+   "q": "A: ¿Y ＿＿＿ se usa?\nB: Es muy fácil. Sólo tienes que clavarlo en el corcho, sujetar bien la botella y girarlo.",
    "o": [
     "para qué",
     "de qué",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    ],
    "a": 2,
    "exp": "✅ (C) envergadura 在此指計畫的「規模、重要性」，故與 importancia 意義最接近。\n❌ (A) calidad 意為「品質」，雖有關但非 envergadura 的核心義。\n❌ (B) precio 意為「價格」，與此詞無關。\n❌ (D) cantidad 意為「數量」，envergadura 側重規模與重要性而非單純數量。\n📚 出處：西班牙語字彙（envergadura＝ importancia、magnitud）",
-   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad. Muchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
+   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad.\nMuchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
   },
   {
    "n": 77,
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    ],
    "a": 3,
    "exp": "✅ (D) Italia 依文本，智利為對美葡萄酒出口國之一，而第二大出口國為義大利。\n❌ (A) España 非文本所述第二大出口國。\n❌ (B) Chile 為文本主角，但非第二大。\n❌ (C) Francia 非第二大出口國。\n📚 出處：西語閱讀（智利葡萄酒出口文本）",
-   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad. Muchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
+   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad.\nMuchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
   },
   {
    "n": 78,
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    ],
    "a": 1,
    "exp": "✅ (B) tiene 「cuenta con」為固定片語，意為「擁有、具備」，故等於 tiene。\n❌ (A) dice 意為「說」，與「擁有」無關。\n❌ (C) es 意為「是」，不能表示「擁有」。\n❌ (D) va 意為「去」，語意不符。\n📚 出處：西班牙語片語（contar con＝ tener）",
-   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad. Muchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
+   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad.\nMuchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
   },
   {
    "n": 79,
@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    ],
    "a": 1,
    "exp": "✅ (B) Chile está en una región muy aislada 文本指出智利因地理位置偏遠孤立，得以避開 1800 年歐洲與世界各地的自然灾害。\n❌ (A) 文本未提及政府採取適當措施。\n❌ (C) 葡萄藤著名與否並非避災原因。\n❌ (D) 釀酒傳統悠久與避開災害無直接因果。\n📚 出處：西語閱讀（智利地理孤立與葡萄種植）",
-   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad. Muchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
+   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad.\nMuchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
   },
   {
    "n": 80,
@@ -1143,7 +1143,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
    ],
    "a": 2,
    "exp": "✅ (C) Francia 文本指出智利大部分葡萄藤源自法國。\n❌ (A) España 非文本所述主要來源。\n❌ (B) Italia 非文本所述主要來源。\n❌ (D) Estados Unidos 非文本所述來源。\n📚 出處：西語閱讀（智利葡萄藤的法國起源）",
-   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad. Muchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
+   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad.\nMuchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
   }
  ]
 };

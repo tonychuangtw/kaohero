@@ -93,7 +93,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列兩種反應分別為 SN1 與 SN2 親核性取代反應，若溶劑的極性減小，對反應的速率有何影響？H₂O(CH₃)₃CBr (CH₃)₃COHSN1NaOHCH₃CH₂CH₂Br CH₃CH₂CH₂OHH₂O, SN2",
+   "q": "下列兩種反應分別為 SN1 與 SN2 親核性取代反應，若溶劑的極性減小，對反應的速率有何影響？H₂O(CH₃)₃CBr (CH₃)₃COHSN1\nNaOHCH₃CH₂CH₂Br CH₃CH₂CH₂OHH₂O, SN2",
    "o": [
     "SN1 反應變快；SN2 反應變慢",
     "SN1 反應變慢；SN2 反應變快",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列那一些化合物屬於芳香族群？NH2NH N① ② ③",
+   "q": "下列那一些化合物屬於芳香族群？\nNH2\nN\nH N\n① ② ③",
    "o": [
     "僅①②",
     "僅①③",

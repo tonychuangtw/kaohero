@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "A: Wie war das Wetter?B: Bei uns war das Wetter _____ letzten Wochen gar nicht so gut.",
+   "q": "A: Wie war das Wetter?\nB: Bei uns war das Wetter _____ letzten Wochen gar nicht so gut.",
    "o": [
     "in den",
     "in der",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "A: Wie möchten Sie Ihr Steak? B: _____.",
+   "q": "A: Wie möchten Sie Ihr Steak?\nB: _____.",
    "o": [
     "Durchgebrannt",
     "Es geht",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "A: Was nehmen Sie als Nachspeise? B: Ich möchte _____ einer süßen Nachspeise lieber ein Eis.",
+   "q": "A: Was nehmen Sie als Nachspeise?\nB: Ich möchte _____ einer süßen Nachspeise lieber ein Eis.",
    "o": [
     "während",
     "für",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "A: Woher kommst du denn? B: Ich komme _____ Zahnarzt und jetzt muss ich noch schnell _____ Einkaufen gehen, denn mein Sohn kommt gleich aus der Schule zurück.",
+   "q": "A: Woher kommst du denn?\nB: Ich komme _____ Zahnarzt und jetzt muss ich noch schnell _____ Einkaufen gehen, denn mein Sohn kommt gleich aus der Schule zurück.",
    "o": [
     "vom … zum",
     "vom … nach",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A: Wohin denn mit der Tasse?B: _____ die Tasse auf den Tisch!",
+   "q": "A: Wohin denn mit der Tasse?\nB: _____ die Tasse auf den Tisch!",
    "o": [
     "Leg",
     "Stell",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A: Guten Tag! Ich möchte Geld wechseln. B: _____ möchten Sie denn wechseln? A: Ich möchte die US-Dollar hier in Euro wechseln.",
+   "q": "A: Guten Tag! Ich möchte Geld wechseln.\nB: _____ möchten Sie denn wechseln?\nA: Ich möchte die US-Dollar hier in Euro wechseln.",
    "o": [
     "Welche Gebühren",
     "Welcher Wechselkurs",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A: Ziehen Sie doch den Rock an! Der passt Ihnen sicher gut. B: _____ meinen Sie?",
+   "q": "A: Ziehen Sie doch den Rock an! Der passt Ihnen sicher gut.\nB: _____ meinen Sie?",
    "o": [
     "Was für einen",
     "Welchen",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A: Guten Tag. Kann ich Ihnen behilflich sein? B: Ja. Ich habe die Hose anprobiert. Leider ist sie mir zu eng. _____",
+   "q": "A: Guten Tag. Kann ich Ihnen behilflich sein?\nB: Ja. Ich habe die Hose anprobiert. Leider ist sie mir zu eng. _____",
    "o": [
     "Das nehme ich gern.",
     "Würden Sie mir die Hose eine Nummer größer bringen?",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "A: Was habt ihr am Wochenende vor?B: Wir wissen noch nicht. Was schlägst du vor?A: _____",
+   "q": "A: Was habt ihr am Wochenende vor?\nB: Wir wissen noch nicht. Was schlägst du vor?\nA: _____",
    "o": [
     "Geht doch ins Kino!",
     "Blei doch zu Hause!",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "A: _____ Mantel hast du gekauft? B: Einen roten Mantel.",
+   "q": "A: _____ Mantel hast du gekauft?\nB: Einen roten Mantel.",
    "o": [
     "Welcher",
     "Welchen",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "A: Kommt Herr Wu morgen nicht? B: _____, er kommt.",
+   "q": "A: Kommt Herr Wu morgen nicht?\nB: _____, er kommt.",
    "o": [
     "Ja",
     "Nein",
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
     "Er mag Englisch."
    ],
    "a": 0,
-   "psg": "Eine E-Mail Hallo Tina, wie geht es dir denn so? Hat das Schuljahr gut angefangen? Wie war die Fahrradtour auf dem Donau-Radweg? War das letzte Stück bis Wien aufregend? Ich bin nun in der neunten Klasse, aber alles ist wie immer: Stress mit den anderen aus der Klasse, viele Hausaufgaben und die Lehrer sind wie immer. Zurzeit ist Sport das einzige Fach, das ich so richtig gut finde. Ich habe früher mit meinen Freunden aus dem Nachbarhaus Fußball gespielt. Außerdem bin ich schon immer gerne Fahrrad gefahren. Aber das habe ich dir in den Sommerferien beim Radfahren schon alles erzählt. Weißt du, was mir gerade total Spaß macht? Laufen! Nächstes Frühjahr möchte ich hier in Berlin beim Halbmarathon, rund 21 Kilometer durch Berlin, mitlaufen. Da muss ich noch ganz schön trainieren! Manchmal läuft jetzt mein Vater mit mir. Er macht allerdings im Frühjahr nicht mit, weil er nicht so viel Zeit zum Trainieren hat. Hast du nicht Lust, an diesem großen Tag nach Berlin zu kommen? Dann könntest du beim Halbmarathon zusehen. Und natürlich würde ich dir die Stadt zeigen. Ich würde mich total freuen. Für meinen Vater und meine Mutter ist es in Ordnung, wenn du bei uns übernachtest. Meine Schwester freut sich immer über Besuch. Nur mein großer Bruder hat sich ein bisschen geärgert, denn seine Freundin hat uns noch nie besucht. Überleg’s dir mal! Bis bald, Tassilo",
+   "psg": "Eine E-Mail Hallo Tina, wie geht es dir denn so? Hat das Schuljahr gut angefangen? Wie war die Fahrradtour auf dem Donau-Radweg? War das letzte Stück bis Wien aufregend? Ich bin nun in der neunten Klasse, aber alles ist wie immer: Stress mit den anderen aus der Klasse, viele Hausaufgaben und die Lehrer sind wie immer. Zurzeit ist Sport das einzige Fach, das ich so richtig gut finde. Ich habe früher mit meinen Freunden aus dem Nachbarhaus Fußball gespielt. Außerdem bin ich schon immer gerne Fahrrad gefahren. Aber das habe ich dir in den Sommerferien beim Radfahren schon alles erzählt.\nWeißt du, was mir gerade total Spaß macht? Laufen! Nächstes Frühjahr möchte ich hier in Berlin beim Halbmarathon, rund 21 Kilometer durch Berlin, mitlaufen. Da muss ich noch ganz schön trainieren! Manchmal läuft jetzt mein Vater mit mir. Er macht allerdings im Frühjahr nicht mit, weil er nicht so viel Zeit zum Trainieren hat.\nHast du nicht Lust, an diesem großen Tag nach Berlin zu kommen? Dann könntest du beim Halbmarathon zusehen. Und natürlich würde ich dir die Stadt zeigen. Ich würde mich total freuen. Für meinen Vater und meine Mutter ist es in Ordnung, wenn du bei uns übernachtest. Meine Schwester freut sich immer über Besuch. Nur mein großer Bruder hat sich ein bisschen geärgert, denn seine Freundin hat uns noch nie besucht.\nÜberleg’s dir mal!\nBis bald, Tassilo",
    "exp": "✅ (A) 信中說「Zurzeit ist Sport das einzige Fach, das ich so richtig gut finde」（目前體育是我唯一真心喜歡的科目），所以他喜歡體育課。\n❌ (B) 他說「die Lehrer sind wie immer」（老師還是老樣子），語氣是抱怨，並沒有說老師很好。\n❌ (C) 他說和同學之間「Stress」（有壓力、摩擦），不是樂於見到同學。\n❌ (D) 信中沒有提到英文課。\n📚 出處：德語閱讀測驗：細節定位（Fach 科目、das einzige 唯一的）"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
     "Fahrradtour."
    ],
    "a": 3,
-   "psg": "Eine E-Mail Hallo Tina, wie geht es dir denn so? Hat das Schuljahr gut angefangen? Wie war die Fahrradtour auf dem Donau-Radweg? War das letzte Stück bis Wien aufregend? Ich bin nun in der neunten Klasse, aber alles ist wie immer: Stress mit den anderen aus der Klasse, viele Hausaufgaben und die Lehrer sind wie immer. Zurzeit ist Sport das einzige Fach, das ich so richtig gut finde. Ich habe früher mit meinen Freunden aus dem Nachbarhaus Fußball gespielt. Außerdem bin ich schon immer gerne Fahrrad gefahren. Aber das habe ich dir in den Sommerferien beim Radfahren schon alles erzählt. Weißt du, was mir gerade total Spaß macht? Laufen! Nächstes Frühjahr möchte ich hier in Berlin beim Halbmarathon, rund 21 Kilometer durch Berlin, mitlaufen. Da muss ich noch ganz schön trainieren! Manchmal läuft jetzt mein Vater mit mir. Er macht allerdings im Frühjahr nicht mit, weil er nicht so viel Zeit zum Trainieren hat. Hast du nicht Lust, an diesem großen Tag nach Berlin zu kommen? Dann könntest du beim Halbmarathon zusehen. Und natürlich würde ich dir die Stadt zeigen. Ich würde mich total freuen. Für meinen Vater und meine Mutter ist es in Ordnung, wenn du bei uns übernachtest. Meine Schwester freut sich immer über Besuch. Nur mein großer Bruder hat sich ein bisschen geärgert, denn seine Freundin hat uns noch nie besucht. Überleg’s dir mal! Bis bald, Tassilo",
+   "psg": "Eine E-Mail Hallo Tina, wie geht es dir denn so? Hat das Schuljahr gut angefangen? Wie war die Fahrradtour auf dem Donau-Radweg? War das letzte Stück bis Wien aufregend? Ich bin nun in der neunten Klasse, aber alles ist wie immer: Stress mit den anderen aus der Klasse, viele Hausaufgaben und die Lehrer sind wie immer. Zurzeit ist Sport das einzige Fach, das ich so richtig gut finde. Ich habe früher mit meinen Freunden aus dem Nachbarhaus Fußball gespielt. Außerdem bin ich schon immer gerne Fahrrad gefahren. Aber das habe ich dir in den Sommerferien beim Radfahren schon alles erzählt.\nWeißt du, was mir gerade total Spaß macht? Laufen! Nächstes Frühjahr möchte ich hier in Berlin beim Halbmarathon, rund 21 Kilometer durch Berlin, mitlaufen. Da muss ich noch ganz schön trainieren! Manchmal läuft jetzt mein Vater mit mir. Er macht allerdings im Frühjahr nicht mit, weil er nicht so viel Zeit zum Trainieren hat.\nHast du nicht Lust, an diesem großen Tag nach Berlin zu kommen? Dann könntest du beim Halbmarathon zusehen. Und natürlich würde ich dir die Stadt zeigen. Ich würde mich total freuen. Für meinen Vater und meine Mutter ist es in Ordnung, wenn du bei uns übernachtest. Meine Schwester freut sich immer über Besuch. Nur mein großer Bruder hat sich ein bisschen geärgert, denn seine Freundin hat uns noch nie besucht.\nÜberleg’s dir mal!\nBis bald, Tassilo",
    "exp": "✅ (D) Tassilo 問 Tina「Wie war die Fahrradtour auf dem Donau-Radweg?」，並說暑假騎車時已經跟她講過，可知 Tina 假期去騎了多瑙河自行車道。\n❌ (A) 信中沒有提到品酒之旅（Weintour）。\n❌ (B) 半程馬拉松是 Tassilo 明年春天打算參加的活動，不是 Tina 假期做的事。\n❌ (C) 踢足球是 Tassilo 以前和鄰居朋友做的事。\n📚 出處：德語閱讀測驗：細節定位（Fahrradtour 自行車之旅、Sommerferien 暑假）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
     "Lernen."
    ],
    "a": 2,
-   "psg": "Eine E-Mail Hallo Tina, wie geht es dir denn so? Hat das Schuljahr gut angefangen? Wie war die Fahrradtour auf dem Donau-Radweg? War das letzte Stück bis Wien aufregend? Ich bin nun in der neunten Klasse, aber alles ist wie immer: Stress mit den anderen aus der Klasse, viele Hausaufgaben und die Lehrer sind wie immer. Zurzeit ist Sport das einzige Fach, das ich so richtig gut finde. Ich habe früher mit meinen Freunden aus dem Nachbarhaus Fußball gespielt. Außerdem bin ich schon immer gerne Fahrrad gefahren. Aber das habe ich dir in den Sommerferien beim Radfahren schon alles erzählt. Weißt du, was mir gerade total Spaß macht? Laufen! Nächstes Frühjahr möchte ich hier in Berlin beim Halbmarathon, rund 21 Kilometer durch Berlin, mitlaufen. Da muss ich noch ganz schön trainieren! Manchmal läuft jetzt mein Vater mit mir. Er macht allerdings im Frühjahr nicht mit, weil er nicht so viel Zeit zum Trainieren hat. Hast du nicht Lust, an diesem großen Tag nach Berlin zu kommen? Dann könntest du beim Halbmarathon zusehen. Und natürlich würde ich dir die Stadt zeigen. Ich würde mich total freuen. Für meinen Vater und meine Mutter ist es in Ordnung, wenn du bei uns übernachtest. Meine Schwester freut sich immer über Besuch. Nur mein großer Bruder hat sich ein bisschen geärgert, denn seine Freundin hat uns noch nie besucht. Überleg’s dir mal! Bis bald, Tassilo",
+   "psg": "Eine E-Mail Hallo Tina, wie geht es dir denn so? Hat das Schuljahr gut angefangen? Wie war die Fahrradtour auf dem Donau-Radweg? War das letzte Stück bis Wien aufregend? Ich bin nun in der neunten Klasse, aber alles ist wie immer: Stress mit den anderen aus der Klasse, viele Hausaufgaben und die Lehrer sind wie immer. Zurzeit ist Sport das einzige Fach, das ich so richtig gut finde. Ich habe früher mit meinen Freunden aus dem Nachbarhaus Fußball gespielt. Außerdem bin ich schon immer gerne Fahrrad gefahren. Aber das habe ich dir in den Sommerferien beim Radfahren schon alles erzählt.\nWeißt du, was mir gerade total Spaß macht? Laufen! Nächstes Frühjahr möchte ich hier in Berlin beim Halbmarathon, rund 21 Kilometer durch Berlin, mitlaufen. Da muss ich noch ganz schön trainieren! Manchmal läuft jetzt mein Vater mit mir. Er macht allerdings im Frühjahr nicht mit, weil er nicht so viel Zeit zum Trainieren hat.\nHast du nicht Lust, an diesem großen Tag nach Berlin zu kommen? Dann könntest du beim Halbmarathon zusehen. Und natürlich würde ich dir die Stadt zeigen. Ich würde mich total freuen. Für meinen Vater und meine Mutter ist es in Ordnung, wenn du bei uns übernachtest. Meine Schwester freut sich immer über Besuch. Nur mein großer Bruder hat sich ein bisschen geärgert, denn seine Freundin hat uns noch nie besucht.\nÜberleg’s dir mal!\nBis bald, Tassilo",
    "exp": "✅ (C) 信中說「Weißt du, was mir gerade total Spaß macht? Laufen!」（你知道我現在最熱衷什麼嗎？跑步！），並準備參加半程馬拉松。\n❌ (A) 騎腳踏車是他「schon immer」一向喜歡的，但不是目前最熱衷的。\n❌ (B) 足球是他「früher」以前玩的。\n❌ (D) 他抱怨功課多，並不喜歡讀書。\n📚 出處：德語閱讀測驗：時間副詞判讀（gerade 目前、früher 以前）"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
     "Dass sie mit ihm trainiert."
    ],
    "a": 2,
-   "psg": "Eine E-Mail Hallo Tina, wie geht es dir denn so? Hat das Schuljahr gut angefangen? Wie war die Fahrradtour auf dem Donau-Radweg? War das letzte Stück bis Wien aufregend? Ich bin nun in der neunten Klasse, aber alles ist wie immer: Stress mit den anderen aus der Klasse, viele Hausaufgaben und die Lehrer sind wie immer. Zurzeit ist Sport das einzige Fach, das ich so richtig gut finde. Ich habe früher mit meinen Freunden aus dem Nachbarhaus Fußball gespielt. Außerdem bin ich schon immer gerne Fahrrad gefahren. Aber das habe ich dir in den Sommerferien beim Radfahren schon alles erzählt. Weißt du, was mir gerade total Spaß macht? Laufen! Nächstes Frühjahr möchte ich hier in Berlin beim Halbmarathon, rund 21 Kilometer durch Berlin, mitlaufen. Da muss ich noch ganz schön trainieren! Manchmal läuft jetzt mein Vater mit mir. Er macht allerdings im Frühjahr nicht mit, weil er nicht so viel Zeit zum Trainieren hat. Hast du nicht Lust, an diesem großen Tag nach Berlin zu kommen? Dann könntest du beim Halbmarathon zusehen. Und natürlich würde ich dir die Stadt zeigen. Ich würde mich total freuen. Für meinen Vater und meine Mutter ist es in Ordnung, wenn du bei uns übernachtest. Meine Schwester freut sich immer über Besuch. Nur mein großer Bruder hat sich ein bisschen geärgert, denn seine Freundin hat uns noch nie besucht. Überleg’s dir mal! Bis bald, Tassilo",
+   "psg": "Eine E-Mail Hallo Tina, wie geht es dir denn so? Hat das Schuljahr gut angefangen? Wie war die Fahrradtour auf dem Donau-Radweg? War das letzte Stück bis Wien aufregend? Ich bin nun in der neunten Klasse, aber alles ist wie immer: Stress mit den anderen aus der Klasse, viele Hausaufgaben und die Lehrer sind wie immer. Zurzeit ist Sport das einzige Fach, das ich so richtig gut finde. Ich habe früher mit meinen Freunden aus dem Nachbarhaus Fußball gespielt. Außerdem bin ich schon immer gerne Fahrrad gefahren. Aber das habe ich dir in den Sommerferien beim Radfahren schon alles erzählt.\nWeißt du, was mir gerade total Spaß macht? Laufen! Nächstes Frühjahr möchte ich hier in Berlin beim Halbmarathon, rund 21 Kilometer durch Berlin, mitlaufen. Da muss ich noch ganz schön trainieren! Manchmal läuft jetzt mein Vater mit mir. Er macht allerdings im Frühjahr nicht mit, weil er nicht so viel Zeit zum Trainieren hat.\nHast du nicht Lust, an diesem großen Tag nach Berlin zu kommen? Dann könntest du beim Halbmarathon zusehen. Und natürlich würde ich dir die Stadt zeigen. Ich würde mich total freuen. Für meinen Vater und meine Mutter ist es in Ordnung, wenn du bei uns übernachtest. Meine Schwester freut sich immer über Besuch. Nur mein großer Bruder hat sich ein bisschen geärgert, denn seine Freundin hat uns noch nie besucht.\nÜberleg’s dir mal!\nBis bald, Tassilo",
    "exp": "✅ (C) 信中問「Hast du nicht Lust, an diesem großen Tag nach Berlin zu kommen?」，希望 Tina 在比賽那天來柏林看他跑，並住在他家，也就是希望她來柏林拜訪他。\n❌ (A) 他是請 Tina「zusehen」（觀賽），不是一起參賽。\n❌ (B) 信中說是 Tassilo 要帶 Tina 逛柏林，方向相反。\n❌ (D) 陪他練跑的是父親，不是請 Tina 一起訓練。\n📚 出處：德語閱讀測驗：說話意圖判斷（Lust haben 有興致、zusehen 觀看）"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l007'] = {
     "Sie wissen nichts davon."
    ],
    "a": 1,
-   "psg": "Eine E-Mail Hallo Tina, wie geht es dir denn so? Hat das Schuljahr gut angefangen? Wie war die Fahrradtour auf dem Donau-Radweg? War das letzte Stück bis Wien aufregend? Ich bin nun in der neunten Klasse, aber alles ist wie immer: Stress mit den anderen aus der Klasse, viele Hausaufgaben und die Lehrer sind wie immer. Zurzeit ist Sport das einzige Fach, das ich so richtig gut finde. Ich habe früher mit meinen Freunden aus dem Nachbarhaus Fußball gespielt. Außerdem bin ich schon immer gerne Fahrrad gefahren. Aber das habe ich dir in den Sommerferien beim Radfahren schon alles erzählt. Weißt du, was mir gerade total Spaß macht? Laufen! Nächstes Frühjahr möchte ich hier in Berlin beim Halbmarathon, rund 21 Kilometer durch Berlin, mitlaufen. Da muss ich noch ganz schön trainieren! Manchmal läuft jetzt mein Vater mit mir. Er macht allerdings im Frühjahr nicht mit, weil er nicht so viel Zeit zum Trainieren hat. Hast du nicht Lust, an diesem großen Tag nach Berlin zu kommen? Dann könntest du beim Halbmarathon zusehen. Und natürlich würde ich dir die Stadt zeigen. Ich würde mich total freuen. Für meinen Vater und meine Mutter ist es in Ordnung, wenn du bei uns übernachtest. Meine Schwester freut sich immer über Besuch. Nur mein großer Bruder hat sich ein bisschen geärgert, denn seine Freundin hat uns noch nie besucht. Überleg’s dir mal! Bis bald, Tassilo",
+   "psg": "Eine E-Mail Hallo Tina, wie geht es dir denn so? Hat das Schuljahr gut angefangen? Wie war die Fahrradtour auf dem Donau-Radweg? War das letzte Stück bis Wien aufregend? Ich bin nun in der neunten Klasse, aber alles ist wie immer: Stress mit den anderen aus der Klasse, viele Hausaufgaben und die Lehrer sind wie immer. Zurzeit ist Sport das einzige Fach, das ich so richtig gut finde. Ich habe früher mit meinen Freunden aus dem Nachbarhaus Fußball gespielt. Außerdem bin ich schon immer gerne Fahrrad gefahren. Aber das habe ich dir in den Sommerferien beim Radfahren schon alles erzählt.\nWeißt du, was mir gerade total Spaß macht? Laufen! Nächstes Frühjahr möchte ich hier in Berlin beim Halbmarathon, rund 21 Kilometer durch Berlin, mitlaufen. Da muss ich noch ganz schön trainieren! Manchmal läuft jetzt mein Vater mit mir. Er macht allerdings im Frühjahr nicht mit, weil er nicht so viel Zeit zum Trainieren hat.\nHast du nicht Lust, an diesem großen Tag nach Berlin zu kommen? Dann könntest du beim Halbmarathon zusehen. Und natürlich würde ich dir die Stadt zeigen. Ich würde mich total freuen. Für meinen Vater und meine Mutter ist es in Ordnung, wenn du bei uns übernachtest. Meine Schwester freut sich immer über Besuch. Nur mein großer Bruder hat sich ein bisschen geärgert, denn seine Freundin hat uns noch nie besucht.\nÜberleg’s dir mal!\nBis bald, Tassilo",
    "exp": "✅ (B) 信中說「Für meinen Vater und meine Mutter ist es in Ordnung, wenn du bei uns übernachtest」（爸媽覺得你住我們家沒問題），即父母不反對 Tina 來柏林。\n❌ (A) 生氣的是哥哥（因為他女朋友沒來過），不是父母。\n❌ (C) 父母並未禁止，而且是 Tina 來柏林，不是 Tassilo 去找她。\n❌ (D) 父母已經表態同意，顯然知道這件事。\n📚 出處：德語閱讀測驗：細節定位（in Ordnung 沒問題、übernachten 過夜）"
   }
  ]

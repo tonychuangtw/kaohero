@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "65歲女性病患因患急性呼吸窘迫症候群（acute respiratory distress syndrome，ARDS）入加護病房。她的身高 152.4 cm，體重 66 Kg，依 2000 年 ARDSNet 研究之建議，原始呼吸器潮氣量（tidal volume）的設定，下列何者最適當？（ideal body weight=45.5 Kg）",
+   "q": "65歲女性病患因患急性呼吸窘迫症候群（acute respiratory distress syndrome，ARDS）入加護病房。她的身高 152.4 cm，體重 66 Kg，依 2000 年 ARDSNet 研究之建議，原始呼吸器潮氣量（tidal volume）的設定，下列何者最適當？\n（ideal body weight=45.5 Kg）",
    "o": [
     "396 mL",
     "528 mL",

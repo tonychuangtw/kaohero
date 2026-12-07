@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "已知下列藥品對肝細胞之穿透力（permeability）都很強，其他相關資訊如下表：A藥 B藥 C藥 D藥肝臟固有清除率（L/min） 20 0.5 1 0.1血中蛋白質結合率（%） 50 10 80 95今肝血流由1.5 L/min降為1 L/min",
+   "q": "已知下列藥品對肝細胞之穿透力（permeability）都很強，其他相關資訊如下表：\nA藥 B藥 C藥 D藥肝臟固有清除率（L/min） 20 0.5 1 0.1血中蛋白質結合率（%） 50 10 80 95今肝血流由1.5 L/min降為1 L/min",
    "o": [
     "改變肝臟血流，對A藥清除率之改變最大；對D藥清除率之改變最小",
     "改變肝臟血流，對B藥清除率之改變最大；對C藥清除率之改變最小",
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "以下為A藥、B藥與C藥的部分藥物動力學數據及給藥方式，何者可達到最高穩定血中濃度？（e-0.05=0.95；e-0.5=0.6；e-0.1=0.9；e-0.6=0.55）A藥 B藥 C藥 D藥Rate of IV infusion（mg/h） 10 20 10 20Infusion time（h） 1 1 1 1Dosing interval（h） 6 6 12 12Elimination constant（h-1） 0.1 0.1 0.05 0.05Clearance（L/h） 5 20 5 20",
+   "q": "以下為A藥、B藥與C藥的部分藥物動力學數據及給藥方式，何者可達到最高穩定血中濃度？（e-0.05=0.95；e-0.5=0.6；e-0.1=0.9；e-0.6=0.55）\n                     A藥 B藥 C藥 D藥\nRate of IV infusion（mg/h） 10 20 10 20\nInfusion time（h） 1 1 1 1\nDosing interval（h） 6 6 12 12\nElimination constant（h-1） 0.1 0.1 0.05 0.05\nClearance（L/h） 5 20 5 20",
    "o": [
     "A藥",
     "B藥",

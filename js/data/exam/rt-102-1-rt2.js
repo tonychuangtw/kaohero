@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "一般醫療用氣體來源所提供的出口壓力（outlet pressure）或工作壓力（working pressure）大多為 50 psi，除了下列何種裝置以外？①壓縮氣體鋼瓶接上調節器 ②一般攜帶式液態氧罐 ③大型攜帶式空氣壓縮機",
+   "q": "一般醫療用氣體來源所提供的出口壓力（outlet pressure）或工作壓力（working pressure）大多為 50 psi，除了下列何種裝置以外？\n①壓縮氣體鋼瓶接上調節器 ②一般攜帶式液態氧罐 ③大型攜帶式空氣壓縮機",
    "o": [
     "僅①②",
     "僅②",

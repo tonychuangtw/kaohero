@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p027'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式執行後的輸出為何？#include <stdio.h>void fun(int *a, int b){*a = *a + b;b++;}int main(void){int a, b;a = b = 1;fun(&a, b);printf(\"%d, %d\", a, b);return 0;}",
+   "q": "下列 C 程式執行後的輸出為何？\n#include <stdio.h>\nvoid fun(int *a, int b)\n{\n  *a = *a + b;\n  b++;\n}\nint main(void)\n{\n  int a, b;\n  a = b = 1;\n  fun(&a, b);\n  printf(\"%d, %d\", a, b);\n  return 0;\n}",
    "o": [
     "1, 1",
     "1, 2",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p027'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列是使用 C++語言撰寫的程式：#include <iostream>using namespace std;class Employee{public:void display(void) {}string name;};class HourlyEmployee: private Employee{public:void display(void) {}private:double hours;};int main(void){// 程式加入點return 0;}下列那一個程式片段在加入 main 函式之後，編譯時會產生錯誤？",
+   "q": "下列是使用 C++語言撰寫的程式：\n#include <iostream>\nusing namespace std;\nclass Employee\n{\npublic:\n  void display(void) {}\n  string name;\n};\nclass HourlyEmployee: private Employee\n{\npublic:\n  void display(void) {}\nprivate:\n  double hours;\n};\nint main(void)\n{\n  // 程式加入點\n  return 0;\n}\n下列那一個程式片段在加入 main 函式之後，編譯時會產生錯誤？",
    "o": [
     "Employee p1; p1.display();",
     "Employee p1; p1.name = \"\";",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p027'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Python 程式碼，則螢幕上輸出的數字依序為何？num = 2def function(num):print(num)num = 5print(num)print(num)function(num)print(num)",
+   "q": "若執行以下的 Python 程式碼，則螢幕上輸出的數字依序為何？\nnum = 2\ndef function(num):\n   print(num)\n   num = 5\n   print(num)\nprint(num)\nfunction(num)\nprint(num)",
    "o": [
     "2，2，5，2",
     "2，2，5，5",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p027'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "在 UNIX 系統中，有一程式如下所示。假設此程式執行時，其父程序識別碼（Parent Process ID）是 516，子程序識別碼（Child Process ID）是 517。下列何者為此程式執行之可能輸出結果?#include <sys/types.h>#include <stdio.h>#include <unistd.h>int i,j;main() {j=1;i=fork();if (i<0) { printf(\"Error!\\n\"); }if (i) { j++; } else { j--; }printf(\"i=%d, j=%d\\n\",i,j);}",
+   "q": "在 UNIX 系統中，有一程式如下所示。假設此程式執行時，其父程序識別碼（Parent Process ID）是 516，子程序識別碼（Child Process ID）是 517。下列何者為此程式執行之可能輸出結果?\n#include <sys/types.h>\n#include <stdio.h>\n#include <unistd.h>\nint i,j;\nmain() {\n  j=1;\n  i=fork();\n  if (i<0) { printf(\"Error!\\n\"); }\n  if (i) { j++; } else { j--; }\n  printf(\"i=%d, j=%d\\n\",i,j);\n}",
    "o": [
     "i=516, j=2 i=0, j=0",
     "i=517, j=2 i=0, j=0",

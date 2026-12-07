@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式後，產生的輸出為何？#include<stdio.h>void swap(int *a, int *b){int c;c = *a;*a = *b;*b = c;};void main( ){int x = 2, list[ ] = {1, 3, 5};swap(&x, list);swap(list, list+1);swap(&x, list+x);printf(\"%d,%d,%d\", x, list[0],list[1]);}",
+   "q": "執行下列 C 程式後，產生的輸出為何？\n#include<stdio.h>\nvoid swap(int *a, int *b)\n{\n     int c;\n     c = *a;\n     *a = *b;\n     *b = c;\n};\nvoid main( )\n{\n     int x = 2, list[ ] = {1, 3, 5};\n     swap(&x, list);\n     swap(list, list+1);\n     swap(&x, list+x);\n    printf(\"%d,%d,%d\", x, list[0],list[1]);\n}",
    "o": [
     "1,2,3",
     "1,3,2",
@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式指令後的結果，何者錯誤？unsigned short i=21, j=56, k1, k2, k3, k4;k1 = ~i;k2 = i & j;k3 = i ^ j;k4 = i | j;",
+   "q": "執行下列 C 程式指令後的結果，何者錯誤？\nunsigned short i=21, j=56, k1, k2, k3, k4;\nk1 = ~i;\nk2 = i & j;\nk3 = i ^ j;\nk4 = i | j;",
    "o": [
     "k1=65512",
     "k2=16",
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列為一個 C++語言的副程式，用來交換輸入的變數值：void swap(int &x,int *y){int a;a = x;x = *y;*y = a;}若於主程式內宣告兩個變數 int m=3, n=2; 則主程式中應如何呼叫 swap 副程式才能正確在主程式執行完後m=2, n=3？",
+   "q": "下列為一個 C++語言的副程式，用來交換輸入的變數值：\nvoid swap(int &x,int *y){\n   int a;\n   a = x;\n   x = *y;\n   *y = a;\n}\n若於主程式內宣告兩個變數 int m=3, n=2; 則主程式中應如何呼叫 swap 副程式才能正確在主程式執行完後m=2, n=3？",
    "o": [
     "swap(m,n)",
     "swap(&m,n)",
@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b023'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，輸出的數字為何？int main( ) {int A[3][3]={1,2,3,4,5,6,7,8,9};int sum=0;for(int i=0;i<3;i++)for(int j=0;j<=i;j++)sum+=A[i][j];cout<<sum<<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，輸出的數字為何？\nint main( ) {\n     int A[3][3]={1,2,3,4,5,6,7,8,9};\n     int sum=0;\n     for(int i=0;i<3;i++)\n         for(int j=0;j<=i;j++)\n             sum+=A[i][j];\n     cout<<sum<<endl;\n     return 0;\n}",
    "o": [
     "34",
     "36",

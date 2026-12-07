@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "-Tengo ________ dinero, te invito a un helado.-Vale.",
+   "q": "-Tengo ________ dinero, te invito a un helado.\n-Vale.",
    "o": [
     "un poco de",
     "poco",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Cliente: Por favor, ¿nos trae la cuenta?Camarero: Sí, ________.",
+   "q": "Cliente: Por favor, ¿nos trae la cuenta?\nCamarero: Sí, ________.",
    "o": [
     "en el segundo derecha",
     "está en la tercera planta",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "-¿________ gafas te gustan más?-Aquellas.",
+   "q": "-¿________ gafas te gustan más?\n-Aquellas.",
    "o": [
     "Qué de",
     "Qué tal",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Camarero: ¿Qué quieren tomar de postre?Clienta: Para mí, ________.",
+   "q": "Camarero: ¿Qué quieren tomar de postre?\nClienta: Para mí, ________.",
    "o": [
     "un gazpacho",
     "una chuleta de cordero",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Recepcionista: Parador Victoria, ¿dígame? Cliente: Buenas tardes. ________",
+   "q": "Recepcionista: Parador Victoria, ¿dígame?\nCliente: Buenas tardes. ________",
    "o": [
     "¿Podría decirme si tiene habitaciones libres?",
     "¿Qué desea, doble o individual?",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Pablo: ¿Está Julia?Madre de Julia: Sí, ________",
+   "q": "Pablo: ¿Está Julia?\nMadre de Julia: Sí, ________",
    "o": [
     "¿de acuerdo?",
     "¿qué vamos a hacer?",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Cliente: Quería hacer una reserva para mañana a las 6 de la tarde, somos tres. Camarero: Muy bien. ________",
+   "q": "Cliente: Quería hacer una reserva para mañana a las 6 de la tarde, somos tres.\nCamarero: Muy bien. ________",
    "o": [
     "¿Para cuántas personas?",
     "¿A nombre de quién?",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "-Hola, buenos días. ¿Qué desea?-________-Sí, los tengo muy buenos.",
+   "q": "-Hola, buenos días. ¿Qué desea?\n-________\n-Sí, los tengo muy buenos.",
    "o": [
     "¿Algo más?",
     "¿Tiene pimientos?",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "-¿________ qué frecuencia viajas a tu país?-Voy una vez ________ año más o menos.",
+   "q": "-¿________ qué frecuencia viajas a tu país?\n-Voy una vez ________ año más o menos.",
    "o": [
     "En / de",
     "De / en",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "-¿Sabes lo que ha pasado?-No, ________.",
+   "q": "-¿Sabes lo que ha pasado?\n-No, ________.",
    "o": [
     "pídemelo",
     "cuéntamelo",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "-Mamá, ¿puedo llevarme el cubo y la pala a la playa?-Sí, ________, y el bañador, ________",
+   "q": "-Mamá, ¿puedo llevarme el cubo y la pala a la playa?\n-Sí, ________, y el bañador, ________",
    "o": [
     "cógelos / póntelo",
     "coge los / ponte lo",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "-¿Vas a acostarte ya? Si es muy temprano...-Es que me he levantado a las seis, he tenido dos exámenes y cuatro horas de clase. ¡ Estoy hechopolvo!",
+   "q": "-¿Vas a acostarte ya? Si es muy temprano...\n-Es que me he levantado a las seis, he tenido dos exámenes y cuatro horas de clase. ¡ Estoy hechopolvo!",
    "o": [
     "Estoy agotado.",
     "Estoy furioso.",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "-Y ¿qué le pasa a Ramón?-No sé, ayer se acostó preocupado y no ha pegado ojo en toda la noche.",
+   "q": "-Y ¿qué le pasa a Ramón?\n-No sé, ayer se acostó preocupado y no ha pegado ojo en toda la noche.",
    "o": [
     "Necesita gafas.",
     "Tiene que ir al oculista.",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "-¿Has dormido bien? ¡Son las diez y media!-Pues sí, ¡hoy he dormido como un tronco!",
+   "q": "-¿Has dormido bien? ¡Son las diez y media!\n-Pues sí, ¡hoy he dormido como un tronco!",
    "o": [
     "He soñado que paseaba por el bosque.",
     "He dormido profundamente.",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 文中明寫 En Asturias es típica la fabada, un guiso a base de alubias（阿斯圖里亞斯的代表菜是以白豆為底的燉菜 fabada）。\n❌ (B) 安達魯西亞文中對應的是 gazpacho（番茄冷湯）。\n❌ (C) 瓦倫西亞對應的是 paella（燉飯）。\n❌ (D) 文章談的是北部、卡斯提亞、安達魯西亞與瓦倫西亞，並未把 fabada 歸給馬德里。\n📚 出處：閱讀測驗本文（西班牙飲食習慣 Hábitos alimenticios）",
-   "psg": "Hábitos alimenticios. La cocina española es una de las más variadas del mundo; los platos más típicos son: En el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa. En Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate. Por último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
+   "psg": "Hábitos alimenticios.\nLa cocina española es una de las más variadas del mundo; los platos más típicos son:\nEn el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa.\nEn Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate.\nPor último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
   },
   {
    "n": 72,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 文中定義 el gazpacho, una sopa fría de tomate, pimiento, pepino, etc.，即以番茄、青椒、小黃瓜等製成的冷湯，適合炎熱季節。\n❌ (A) 文中把 gazpacho 歸於安達魯西亞，不是馬德里。\n❌ (B) 以白豆為底的燉菜是 fabada。\n❌ (C) 文中強調它是 fría（冷的），不是熱湯。\n📚 出處：閱讀測驗本文（西班牙飲食習慣：gazpacho）",
-   "psg": "Hábitos alimenticios. La cocina española es una de las más variadas del mundo; los platos más típicos son: En el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa. En Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate. Por último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
+   "psg": "Hábitos alimenticios.\nLa cocina española es una de las más variadas del mundo; los platos más típicos son:\nEn el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa.\nEn Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate.\nPor último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
   },
   {
    "n": 73,
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 文中說 En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde，即用青檸汁醃漬的魚或海鮮。\n❌ (A) 墨西哥的代表菜文中列的是 enchiladas、burritos 與 guacamole。\n❌ (C) 米飯加各種食材的熱菜是西班牙的 paella。\n❌ (D) 文中未把 cebiche 描述為肉類燉菜，它是生醃海鮮。\n📚 出處：閱讀測驗本文（西語美洲飲食：cebiche）",
-   "psg": "Hábitos alimenticios. La cocina española es una de las más variadas del mundo; los platos más típicos son: En el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa. En Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate. Por último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
+   "psg": "Hábitos alimenticios.\nLa cocina española es una de las más variadas del mundo; los platos más típicos son:\nEn el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa.\nEn Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate.\nPor último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
   },
   {
    "n": 74,
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 文中談墨西哥時寫 las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos，把 burritos 與玉米粉餅皮包肉和辣椒的作法並列，故選此項。\n❌ (A) 瓦倫西亞的代表菜是 paella，不是 burritos。\n❌ (C) 文中沒有把 burritos 說成燉肉。\n❌ (D) 蔬菜冷湯指的是安達魯西亞的 gazpacho。\n📚 出處：閱讀測驗本文（墨西哥飲食：burritos）",
-   "psg": "Hábitos alimenticios. La cocina española es una de las más variadas del mundo; los platos más típicos son: En el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa. En Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate. Por último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
+   "psg": "Hábitos alimenticios.\nLa cocina española es una de las más variadas del mundo; los platos más típicos son:\nEn el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa.\nEn Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate.\nPor último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
   },
   {
    "n": 75,
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 文末提到墨西哥的 el guacamole, una salsa de aguacate，即酪梨製成的醬料。\n❌ (B) 蔬菜冷湯是安達魯西亞的 gazpacho。\n❌ (C) 以蔬菜、雞肉、胡椒與續隨子做的雞湯類菜餚是古巴、哥倫比亞的 ajiaco。\n❌ (D) 米飯類菜餚是西班牙的 paella。\n📚 出處：閱讀測驗本文（墨西哥飲食：guacamole）",
-   "psg": "Hábitos alimenticios. La cocina española es una de las más variadas del mundo; los platos más típicos son: En el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa. En Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate. Por último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
+   "psg": "Hábitos alimenticios.\nLa cocina española es una de las más variadas del mundo; los platos más típicos son:\nEn el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa.\nEn Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate.\nPor último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
   },
   {
    "n": 76,

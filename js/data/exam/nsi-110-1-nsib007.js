@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "請問以下之程式中，f（1542, 66）的值為何？int f(int m, int n){if (n == 0) return m;else if (m >= n)return f(m-n, n); else return f(n-m, m);}",
+   "q": "請問以下之程式中，f（1542, 66）的值為何？\nint f(int m, int n){\n    if (n == 0) return m;\n    else if (m >= n)return f(m-n, n);\n    else return f(n-m, m);\n}",
    "o": [
     "2",
     "4",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "請問以下的程式片段，最後的 C 值是多少？A = 1; B = 2; C = 3;do{B = A + B;A = A + 2;C = A + B + C;} while(A <=10);",
+   "q": "請問以下的程式片段，最後的 C 值是多少？\nA = 1; B = 2; C = 3;\ndo\n{\nB = A + B;\nA = A + 2;\nC = A + B + C;\n} while(A <=10);",
    "o": [
     "20",
     "38",
@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "小蘇要透過 email 系統傳送信件給相關朋友，他寄信的方式與對象如下：To（收件者）：小瑛Cc（副本）：小鍾; 小華Bcc（密件副本）：小明; 小國請問下列敘述何者正確？",
+   "q": "小蘇要透過 email 系統傳送信件給相關朋友，他寄信的方式與對象如下：\nTo（收件者）：小瑛\nCc（副本）：小鍾; 小華\nBcc（密件副本）：小明; 小國\n請問下列敘述何者正確？",
    "o": [
     "小國不知道這封信件有寄給小鍾",
     "小鍾不知道這封信件有寄給小華",
@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "給定下列一個 C 程式片段，請問此程式執行後輸出為何？int x = 5; //全域變數void main(){int x = 3;m();printf(\"%d\", x);}void m(){x = 8;n();}void n(){Printf(\"%d\", x);}",
+   "q": "給定下列一個 C 程式片段，請問此程式執行後輸出為何？\nint x = 5; //全域變數\nvoid main()\n{\n    int x = 3;\n    m();\n    printf(\"%d\", x);\n}\nvoid m()\n{\n    x = 8;\n    n();\n}\nvoid n()\n{\n    Printf(\"%d\", x);\n}",
    "o": [
     "83",
     "38",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "給定一個資料關聯 R 以及其屬性間的相依性（dependences）如下：R（patient, consultant, hospital, address, date, time）patient, consultant → hospital, address, date, time hospital → address請問其最高符合下列那一種正規化形式？",
+   "q": "給定一個資料關聯 R 以及其屬性間的相依性（dependences）如下：\nR（patient, consultant, hospital, address, date, time）\npatient, consultant → hospital, address, date, time hospital → address\n請問其最高符合下列那一種正規化形式？",
    "o": [
     "第一正規化（1NF）",
     "第二正規化（2NF）",

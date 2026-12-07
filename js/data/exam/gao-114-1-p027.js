@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p027'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Java 程式碼，則螢幕上的輸出為下列何者？public class Operator{public static void main(String[] args){int a = 6;System.out.println(6^2);}}",
+   "q": "若執行以下的 Java 程式碼，則螢幕上的輸出為下列何者？\npublic class Operator{\n   public static void main(String[] args){\n     int a = 6;\n     System.out.println(6^2);\n   }\n}",
    "o": [
     "1",
     "4",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p027'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Python 程式碼，則螢幕上的輸出為下列何者？data = [x*y for x in range(4) for y in range(3) if x>y and y%2==0]print(data)",
+   "q": "若執行以下的 Python 程式碼，則螢幕上的輸出為下列何者？\ndata = [x*y for x in range(4) for y in range(3) if x>y and y%2==0]print(data)",
    "o": [
     "[6, 8]",
     "[0, 0, 0, 6]",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p027'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列 Pseudo code:a=1; b=1; c=0;f(a,b,i) { if(i==0) return (a); else { c=a+b; i=i-1;f(c,a,i);}}如果參數 i 的值一開始為 5，執行後 function f()結果為何？",
+   "q": "下列 Pseudo code:\na=1; b=1; c=0;\nf(a,b,i) { if(i==0) return (a);\n        else { c=a+b; i=i-1;\n              f(c,a,i);\n            }\n       }\n如果參數 i 的值一開始為 5，執行後 function f()結果為何？",
    "o": [
     "13",
     "32",

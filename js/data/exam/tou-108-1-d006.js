@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "A : Pourrais-je avoir un rendez-vous avec M. Dupont ?B : M. Dupont est en rendez-vous. Vous ＿＿＿ laisser votre carte...",
+   "q": "A : Pourrais-je avoir un rendez-vous avec M. Dupont ?\nB : M. Dupont est en rendez-vous. Vous ＿＿＿ laisser votre carte...",
    "o": [
     "devrez",
     "devez",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "A : Ça coûte ＿＿＿ , l’entrée du salon ?B : Ça coûte 15 euros pour les adultes et c’est gratuit pour les enfants de moins de 12 ans.",
+   "q": "A : Ça coûte ＿＿＿ , l’entrée du salon ?\nB : Ça coûte 15 euros pour les adultes et c’est gratuit pour les enfants de moins de 12 ans.",
    "o": [
     "combien",
     "quand",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A : Avez-vous des nouvelles de Léo ?B : Non, ＿＿＿ .",
+   "q": "A : Avez-vous des nouvelles de Léo ?\nB : Non, ＿＿＿ .",
    "o": [
     "aucun",
     "aucune",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "A : Je suis désolé, je n’ai pas d’argent liquide. B: ＿＿＿ , vous pouvez faire un chèque.",
+   "q": "A : Je suis désolé, je n’ai pas d’argent liquide.\nB: ＿＿＿ , vous pouvez faire un chèque.",
    "o": [
     "Ça n’a pas d’importance",
     "Ça ne sert à rien",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A : J’ai perdu le match, c’est terrible !B: ＿＿＿",
+   "q": "A : J’ai perdu le match, c’est terrible !\nB: ＿＿＿",
    "o": [
     "Mon pauvre, c’est dommage.",
     "Allez, du courage ! Continue !",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "A : Gaspard et moi, nous allons nous marier !B : C’est vrai ? ＿＿＿ .",
+   "q": "A : Gaspard et moi, nous allons nous marier !\nB : C’est vrai ? ＿＿＿ .",
    "o": [
     "Tous mes compliments",
     "Tous mes voeux de bonheur",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A : Où est-ce que je peux trouver un rasoir électrique ?B: ＿＿＿ , Monsieur.",
+   "q": "A : Où est-ce que je peux trouver un rasoir électrique ?\nB: ＿＿＿ , Monsieur.",
    "o": [
     "Au rayon parfumerie",
     "Au rayon vêtements",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "A : Qu’est-ce que tu vas faire ?B : Moi, je m’inscris à la fac de ＿＿＿ . Vous savez que j’ai toujours voulu devenir avocat.",
+   "q": "A : Qu’est-ce que tu vas faire ?\nB : Moi, je m’inscris à la fac de ＿＿＿ . Vous savez que j’ai toujours voulu devenir avocat.",
    "o": [
     "commerce",
     "médecine",

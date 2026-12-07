@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib008'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "假設有兩個堆疊（stack）S1 與 S2，一開始它們的內容都是空的（empty）。執行下列的演算法後，請問 S2 的內容為何？（由左至右的順序代表堆疊由底部到上面的順序）Push (S1, 6)Push (S1, 2)Push (S1, 4)Push (S2, 8)Push (S2, 9)x = Pop (S1)While (not empty(S1)) Push (S2, Pop(S1))Push (S2, x)",
+   "q": "假設有兩個堆疊（stack）S1 與 S2，一開始它們的內容都是空的（empty）。執行下列的演算法後，請問 S2 的內容為何？（由左至右的順序代表堆疊由底部到上面的順序）\nPush (S1, 6)\nPush (S1, 2)\nPush (S1, 4)\nPush (S2, 8)\nPush (S2, 9)\nx = Pop (S1)\nWhile (not empty(S1))\nPush (S2, Pop(S1))\nPush (S2, x)",
    "o": [
     "8, 9, 4, 2, 6",
     "8, 9, 2, 6, 4",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib008'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列程式是 C 語言的函式（function），請問呼叫 C(5,4)的結果為何？呼叫 C(5,4)後，此 C 函式總共被呼叫幾次才計算出結果？int C (int n, int k){if((k==0) || (n==k) return 1;else return (C(n-1, k)+C(n-1, k-1));}",
+   "q": "下列程式是 C 語言的函式（function），請問呼叫 C(5,4)的結果為何？呼叫 C(5,4)後，此 C 函式總共被呼叫幾次才計算出結果？\nint C (int n, int k)\n{\n  if((k==0) || (n==k) return 1;\n  else return (C(n-1, k)+C(n-1, k-1));\n}",
    "o": [
     "5, 8 次",
     "4, 7 次",
@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib008'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "請問下列的程式執行結束後，陣列 grade 的內容為何？int grade[4] = {80, 70, 60, 50};int main (void){int i, j, temp;for (i = 2; i >= 0; i--)for (j = 0; j <= i; j++){if (grade[j] > grade[j+1]);{ temp = grade[j];grade[j] = grade[j+1];grade[j+1] = temp; }}return 0;}",
+   "q": "請問下列的程式執行結束後，陣列 grade 的內容為何？\nint grade[4] = {80, 70, 60, 50};\nint main (void)\n{\n  int i, j, temp;\n  for (i = 2; i >= 0; i--)\n  for (j = 0; j <= i; j++)\n  {\n    if (grade[j] > grade[j+1]);\n    { temp = grade[j];\n       grade[j] = grade[j+1];\n       grade[j+1] = temp; }\n  }\n  return 0;\n}",
    "o": [
     "grade[4] = {50, 60, 70, 80}",
     "grade[4] = {80, 70, 60, 50}",
@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "針對下列的 Python 函式，已知 f(3)=17, f(4)=15, f(5)=17，請問下列 while 的條件判斷式何者正確？Def f(x):while ( ):x +=2return x*2+3",
+   "q": "針對下列的 Python 函式，已知 f(3)=17, f(4)=15, f(5)=17，請問下列 while 的條件判斷式何者正確？\nDef f(x):\nwhile ( ):\n    x +=2\nreturn x*2+3",
    "o": [
     "x*2<10",
     "x%2 != 0",

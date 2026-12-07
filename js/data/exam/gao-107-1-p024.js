@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "比較下列親核物（nucleophiles）在 SN2 反應中的活性大小：CH3O ＿＿＿ ; CH3S ＿＿＿ ; F",
+   "q": "比較下列親核物（nucleophiles）在 SN2 反應中的活性大小：\nCH3O ＿＿＿ ; CH3S ＿＿＿ ; F",
    "o": [
     "CH3O ＿＿＿ > CH3S > F",
     "CH3S ＿＿＿ > F ＿＿＿ > CH3O",
@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "如果聚合物的支鏈在聚合物骨幹隨機發生的任何一方，此聚合物稱為：X YY XX YX YX YY XX Y",
+   "q": "如果聚合物的支鏈在聚合物骨幹隨機發生的任何一方，此聚合物稱為：\nX YY XX YX YX YY XX Y",
    "o": [
     "不規則的（atactic）",
     "間規的（syndiotactic）",

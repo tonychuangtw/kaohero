@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e018'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列遞迴函數，當執行 FR(51)後，回傳值為何？int FR(int N){if(N <= 1)return 1;else return N * FR(N/3);}",
+   "q": "下列遞迴函數，當執行 FR(51)後，回傳值為何？\nint FR(int N){\n   if(N <= 1)return 1;\n   else return N * FR(N/3);\n}",
    "o": [
     "3375",
     "4000",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e018'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列程式片段的時間複雜度為何？for(i=n; i>0; i/=2)x++;",
+   "q": "下列程式片段的時間複雜度為何？\nfor(i=n; i>0; i/=2)x++;",
    "o": [
     "O(NlogN)",
     "O(N)",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e018'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "對於下列 C 程式片段執行 Cfun(3)的輸出內容，下列敘述何者錯誤？void Cfun(int n){while(n !=1){n =(n%2)? 3*n+1 : n/2 ;printf(\"%d \", n);}}",
+   "q": "對於下列 C 程式片段執行 Cfun(3)的輸出內容，下列敘述何者錯誤？\nvoid Cfun(int n)\n{\n   while(n !=1){\n      n =(n%2)? 3*n+1 : n/2 ;\n      printf(\"%d \", n);\n   }\n }",
    "o": [
     "輸出內容中有整數 5",
     "輸出內容中有整數 8",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e018'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式片段後，下列敘述何者正確？for(i = j = k = 0; i < 5; i++, j++){k++ ;if(j%2 ==0)continue ;k++;if(i%3 ==0)break ;}printf(“i = %d, j = %d, k = %d”, i, j, k);",
+   "q": "執行下列 C 程式片段後，下列敘述何者正確？\nfor(i = j = k = 0; i < 5; i++, j++){\n   k++ ;\n   if(j%2 ==0)continue ;\n   k++;\n   if(i%3 ==0)break ;\n}\nprintf(“i = %d, j = %d, k = %d”, i, j, k);",
    "o": [
     "印出 i = 3, j = 3, k = 6",
     "印出 i = 3, j = 6, k = 10",

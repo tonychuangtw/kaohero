@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "張先生55歲、體重70 kg、身高175 cm，因心房顫動（atrial fibrillation）住院接受digoxin治療，目前的serum creatinine為1.2 mg/dL。依序回答下列3題。1.張先生的creatinine clearance 為多少mL/min？",
+   "q": "張先生55歲、體重70 kg、身高175 cm，因心房顫動（atrial fibrillation）住院接受digoxin治療，目前的serum creatinine為1.2 mg/dL。依序回答下列3題。\n1.張先生的creatinine clearance 為多少mL/min？",
    "o": [
     "25.0",
     "44.6",

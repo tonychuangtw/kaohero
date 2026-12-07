@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "王小姐自小罹患腎絲球疾病（glomerular disease），一直門診追蹤控制，在大學期間發生食慾下降、疲倦乏力、嗜睡、眼皮四周及下肢水腫，體重增加，轉入院檢查後發現尿中蛋白3＋～4＋、血液albumin 1.8g/dL（低白蛋白血症）， cholesterol 580 mg/dL、Na 125 mEq/L（低血鈉），被診斷為nephrotic syndrome。請依序回答下列三題：王小姐的飲食建議為何？",
+   "q": "王小姐自小罹患腎絲球疾病（glomerular disease），一直門診追蹤控制，在大學期間發生食慾下降、疲倦乏力、嗜睡、眼皮四周及下肢水腫，體重增加，轉入院檢查後發現尿中蛋白3＋～4＋、血液albumin 1.8g/dL（低白蛋白血症）， cholesterol 580 mg/dL、Na 125 mEq/L（低血鈉），被診斷為nephrotic syndrome。請依序回答下列三題：\n王小姐的飲食建議為何？",
    "o": [
     "蛋白質每公斤體重1.5公克、低膽固醇、高鈉飲食",
     "蛋白質每公斤體重1.5公克、低膽固醇、低鈉飲食",

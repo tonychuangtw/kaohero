@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b024'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "依據以下的 Python 程式碼，下列程式碼敘述何者可以取得數字 2.71？d={1:{'1':'3', '2':3.14}, 2:{'1':'2', '2':2.71}, 3:{'1':'1', '2':1.44}}",
+   "q": "依據以下的 Python 程式碼，下列程式碼敘述何者可以取得數字 2.71？\nd={1:{'1':'3', '2':3.14}, 2:{'1':'2', '2':2.71}, 3:{'1':'1', '2':1.44}}",
    "o": [
     "d[1][1]",
     "d[1]['2']",
@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b024'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Python 程式碼，則螢幕上的輸出為以下何者？i=2def func_a(a):func_b(a)i=a+1def func_b(b):i=b+1func_c(i)def func_c(c):i=c+1func_a(i)print(i)",
+   "q": "若執行以下的 Python 程式碼，則螢幕上的輸出為以下何者？\ni=2\ndef func_a(a):\n   func_b(a)\n   i=a+1\ndef func_b(b):\n   i=b+1\n   func_c(i)\ndef func_c(c):\n   i=c+1\nfunc_a(i)\nprint(i)",
    "o": [
     "2",
     "3",

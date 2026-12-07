@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "自 n 筆資料中依據指定之鍵值（key value）尋找資料稱為資料搜尋（searching）或簡稱搜尋；若尋獲該指定鍵值之資料，則稱為資料搜尋成功；若未尋獲該指定鍵值之資料，則稱為資料搜尋失敗。下列為資料搜尋相關之敘述：①使用二分搜尋（binary search）法搜尋資料必須將資料依據鍵值排序（sort），並以鏈結串列（linked list）儲存 ②使用二分搜尋法搜尋資料結果成功之時間複雜度（time complexity）為 O(log₂n) ③使用二分搜尋法搜尋資料結果失敗之時間複雜度為 O(n) ④將資料儲存為二元樹（binary tree）結構進行資料搜尋結果成功之時間複雜度為 O(log₂n) ⑤將資料儲存為二元樹結構進行資料搜尋結果失敗之時間複雜度為 O(n)請由下列選項中選出最適合者：",
+   "q": "自 n 筆資料中依據指定之鍵值（key value）尋找資料稱為資料搜尋（searching）或簡稱搜尋；若尋獲該指定鍵值之資料，則稱為資料搜尋成功；若未尋獲該指定鍵值之資料，則稱為資料搜尋失敗。下列為資料搜尋相關之敘述：\n①使用二分搜尋（binary search）法搜尋資料必須將資料依據鍵值排序（sort），並以鏈結串列（linked list）儲存\n②使用二分搜尋法搜尋資料結果成功之時間複雜度（time complexity）為 O(log₂n) ③使用二分搜尋法搜尋資料結果失敗之時間複雜度為 O(n)\n④將資料儲存為二元樹（binary tree）結構進行資料搜尋結果成功之時間複雜度為 O(log₂n) ⑤將資料儲存為二元樹結構進行資料搜尋結果失敗之時間複雜度為 O(n)\n請由下列選項中選出最適合者：",
    "o": [
     "②⑤正確；①④錯誤",
     "①②正確；③⑤錯誤",
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言的宣告，屬於何種型態？enum days {Mon, Tue, Wed, Thu, Fri, Sat, Sun};",
+   "q": "下列 C 語言的宣告，屬於何種型態？\nenum days {Mon, Tue, Wed, Thu, Fri, Sat, Sun};",
    "o": [
     "列舉型態（enumerated type）",
     "陣列型態（array type）",
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列為關於快速排序法（quick sort）的敘述，何者正確？①在最差情況下（worst case）的時間複雜度為 O(n²) ②在最差情況下（worst case）的時間複雜度為 O(n log n) ③在最佳情況下（best case）的時間複雜度為 O(n log n) ④基準值（pivot）的選擇與時間複雜度無關 ⑤使用分而治之（divide and conquer）法則",
+   "q": "下列為關於快速排序法（quick sort）的敘述，何者正確？\n①在最差情況下（worst case）的時間複雜度為 O(n²) ②在最差情況下（worst case）的時間複雜度為 O(n log n)\n③在最佳情況下（best case）的時間複雜度為 O(n log n)\n④基準值（pivot）的選擇與時間複雜度無關\n⑤使用分而治之（divide and conquer）法則",
    "o": [
     "①③④",
     "①③⑤",
@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下述遞迴函式的功能為何？int f(int n){return (n<=0) ? 0 : (n*n+f(n-1));}",
+   "q": "下述遞迴函式的功能為何？\nint f(int n){\n  return (n<=0) ? 0 : (n*n+f(n-1));\n}",
    "o": [
     "若 n > 0，則 f(n) = 1 + 4 + 9 + 16 + …. + n*n；否則 f(n) = 0",
     "若 n > 0，則 f(n) = 0 + 2 + 4 + 6 + …. + 2*n；否則 f(n) = 0",
@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C 語言撰寫的程式，執行後產生的輸出為何？#include <stdio.h>main(){ int m1 =49, m2=5;do { m1 /= m2++; } while(m1);printf(“%d\\n”, m2);}",
+   "q": "下列以 C 語言撰寫的程式，執行後產生的輸出為何？\n#include <stdio.h>\nmain()\n{ int m1 =49, m2=5;\n   do { m1 /= m2++; } while(m1);\n   printf(“%d\\n”, m2);\n}",
    "o": [
     "7",
     "8",

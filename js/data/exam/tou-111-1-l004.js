@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Could you please help me put my carry-on bag into the overhead ＿＿＿ .Flight attendant: Yes, no problem.",
+   "q": "Guest: Could you please help me put my carry-on bag into the overhead ＿＿＿ .\nFlight attendant: Yes, no problem.",
    "o": [
     "obstacle",
     "cabin",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Would the white wine go well with my meal? Waiter: Yes, the wine should ＿＿＿ it nicely.",
+   "q": "Guest: Would the white wine go well with my meal?\nWaiter: Yes, the wine should ＿＿＿ it nicely.",
    "o": [
     "compile",
     "compete",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I’d like to shop at the night market if they accept ＿＿＿ payment such as Line Pay, Apple Pay, or Google Pay.Tour guide: Some vendors even accept Taiwan Pay or JKO Pay. Let’s give it a try.",
+   "q": "Guest: I’d like to shop at the night market if they accept ＿＿＿ payment such as Line Pay, Apple Pay, or Google Pay.\nTour guide: Some vendors even accept Taiwan Pay or JKO Pay. Let’s give it a try.",
    "o": [
     "device",
     "engine",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Could I pay with traveler’s checks? Clerk: Sorry, Sir. Traveler’s checks are no longer accepted. They can’t be easily cashed, even at the banks that ＿＿＿ them.",
+   "q": "Guest: Could I pay with traveler’s checks?\nClerk: Sorry, Sir. Traveler’s checks are no longer accepted. They can’t be easily cashed, even at the banks that ＿＿＿ them.",
    "o": [
     "pursued",
     "issued",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Foreign guest: How could I use this ＿＿＿ phone to make a collect call?Tour leader: Please dial 108.",
+   "q": "Foreign guest: How could I use this ＿＿＿ phone to make a collect call?\nTour leader: Please dial 108.",
    "o": [
     "redundant",
     "dramatic",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: I’d like to report a theft case. Police: Could you ＿＿＿ the situation? I’ll create a record for your case. You may need to stop by the police station.",
+   "q": "Tourist: I’d like to report a theft case.\nPolice: Could you ＿＿＿ the situation? I’ll create a record for your case. You may need to stop by the police station.",
    "o": [
     "decide",
     "describe",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Sir, a car accident just happened across the street. Police: Do they need an ambulance? Tourist: No, Sir. But I think they need help. Police: OK, I’ll ＿＿＿ a police squad, and it will be there within five minutes.",
+   "q": "Tourist: Sir, a car accident just happened across the street.\nPolice: Do they need an ambulance?\nTourist: No, Sir. But I think they need help.\nPolice: OK, I’ll ＿＿＿ a police squad, and it will be there within five minutes.",
    "o": [
     "dispatch",
     "dismiss",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Door man: Good day, Ma’am. You like watermelon, don’t you? Guest: Yes, I do. It tastes great and is inexpensive. This melon only ＿＿＿ me $200 dollars.",
+   "q": "Door man: Good day, Ma’am. You like watermelon, don’t you?\nGuest: Yes, I do. It tastes great and is inexpensive. This melon only ＿＿＿ me $200 dollars.",
    "o": [
     "spends",
     "borrows",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: I think my visa is no longer valid. Border agent: Yes, you are right. Please ＿＿＿ to the immigration service counter.",
+   "q": "Traveler: I think my visa is no longer valid.\nBorder agent: Yes, you are right. Please ＿＿＿ to the immigration service counter.",
    "o": [
     "plead",
     "preach",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Customer: Could you give me a 30% discount for this shirt? Vendor: No. It is already a real ＿＿＿ . That’s the best we can offer.",
+   "q": "Customer: Could you give me a 30% discount for this shirt?\nVendor: No. It is already a real ＿＿＿ . That’s the best we can offer.",
    "o": [
     "bargain",
     "parade",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I ＿＿＿ if I could have a straw for the juice. Flight attendant: Sorry, Sir. Due to environmental concern, we do not provide straws to our customers.",
+   "q": "Guest: I ＿＿＿ if I could have a straw for the juice.\nFlight attendant: Sorry, Sir. Due to environmental concern, we do not provide straws to our customers.",
    "o": [
     "wander",
     "wonder",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Guest: How much ＿＿＿ do we need to wait in line before the take-off ?Flight attendant: It depends on how many planes are ahead of us.",
+   "q": "Guest: How much ＿＿＿ do we need to wait in line before the take-off ?\nFlight attendant: It depends on how many planes are ahead of us.",
    "o": [
     "greater",
     "slower",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Do you charge handling fee for foreign exchange?Cashier: Yes, we do. We charge NT$100 dollars per ＿＿＿ .",
+   "q": "Guest: Do you charge handling fee for foreign exchange?\nCashier: Yes, we do. We charge NT$100 dollars per ＿＿＿ .",
    "o": [
     "sample",
     "court",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Customs officer: Do you have anything to ＿＿＿ ?Traveler: Yes, I have NT$100,000 dollars in cash with me.",
+   "q": "Customs officer: Do you have anything to ＿＿＿ ?\nTraveler: Yes, I have NT$100,000 dollars in cash with me.",
    "o": [
     "detect",
     "depart",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Excuse me. Where is the nearest drugstore? Tour leader: Turn right when you leave the hotel. Keep walking for 5 minutes. The drugstore is three ＿＿＿ away from the hotel.",
+   "q": "Guest: Excuse me. Where is the nearest drugstore?\nTour leader: Turn right when you leave the hotel. Keep walking for 5 minutes. The drugstore is three ＿＿＿ away from the hotel.",
    "o": [
     "bricks",
     "blocks",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Foreign guest: Where could I find a(n) ＿＿＿ phone? My cellphone doesn’t work here. Tour leader: You can probably find one at a gas station or a convenience store.",
+   "q": "Foreign guest: Where could I find a(n) ＿＿＿ phone? My cellphone doesn’t work here.\nTour leader: You can probably find one at a gas station or a convenience store.",
    "o": [
     "direct",
     "milky",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Receptionist: How may I direct your call? Guest: Please ＿＿＿ my call to an international operator. Receptionist: I’ll put you through. One moment, please.",
+   "q": "Receptionist: How may I direct your call?\nGuest: Please ＿＿＿ my call to an international operator.\nReceptionist: I’ll put you through. One moment, please.",
    "o": [
     "transfer",
     "transcend",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Doctor: How long have you had these ＿＿＿ ?Patient: I was alright till this morning.",
+   "q": "Doctor: How long have you had these ＿＿＿ ?\nPatient: I was alright till this morning.",
    "o": [
     "systems",
     "syntheses",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Customer: I would like to ＿＿＿ my flight from Taipei to Los Angeles. Airline agent: May I have your name and ticket number, please?",
+   "q": "Customer: I would like to ＿＿＿ my flight from Taipei to Los Angeles.\nAirline agent: May I have your name and ticket number, please?",
    "o": [
     "target",
     "confirm",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Flight attendant: I am sorry. Your bag is too large to take on board. Since we have a full flight today, we have to be strict about ＿＿＿ .Passenger: But I never had any problem with this bag before. Flight attendant: I am afraid we have to check in your suitcase at the boarding gate.",
+   "q": "Flight attendant: I am sorry. Your bag is too large to take on board. Since we have a full flight today, we have to be strict about ＿＿＿ .\nPassenger: But I never had any problem with this bag before.\nFlight attendant: I am afraid we have to check in your suitcase at the boarding gate.",
    "o": [
     "expansion",
     "charge",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Flight attendant: Your flight has been cancelled due to a hurricane in Florida. Passenger: Will the airline company arrange ＿＿＿ for us?",
+   "q": "Flight attendant: Your flight has been cancelled due to a hurricane in Florida.\nPassenger: Will the airline company arrange ＿＿＿ for us?",
    "o": [
     "application",
     "accommodation",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: Could you show me how to operate the in-flight ＿＿＿ ?Flight attendant: You can start by touching the screen. It covers music, movies, news, information, video games, TV shows, and radio programs. You can also switch languages on the screen.",
+   "q": "Passenger: Could you show me how to operate the in-flight ＿＿＿ ?\nFlight attendant: You can start by touching the screen. It covers music, movies, news, information, video games, TV shows, and radio programs. You can also switch languages on the screen.",
    "o": [
     "safety",
     "newspaper",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: Excuse me, sir. Flight attendant: How may I help you? Passenger: I feel like vomiting. Flight attendant: Here is a ＿＿＿ bag. Now, please cover your mouth and nose with it. Then, you could breathe slowly through your mouth till you feel much better.",
+   "q": "Passenger: Excuse me, sir.\nFlight attendant: How may I help you?\nPassenger: I feel like vomiting.\nFlight attendant: Here is a ＿＿＿ bag. Now, please cover your mouth and nose with it. Then, you could breathe slowly through your mouth till you feel much better.",
    "o": [
     "hand",
     "post",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: Excuse me. I would like to report a missing suitcase. I just arrived on flight 714 from Tokyo.Airline representative: Please fill out this form. We’ll ＿＿＿ you for up to $100 so that you could buy the things you need. We will try our best to locate your suitcase as quickly as possible.",
+   "q": "Passenger: Excuse me. I would like to report a missing suitcase. I just arrived on flight 714 from Tokyo.\nAirline representative: Please fill out this form. We’ll ＿＿＿ you for up to $100 so that you could buy the things you need. We will try our best to locate your suitcase as quickly as possible.",
    "o": [
     "relay",
     "review",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Receptionist: The Sheraton Hotel. How can I help you? Tourist: I would like to reserve a room for this weekend. Is there any suite ＿＿＿ ?",
+   "q": "Receptionist: The Sheraton Hotel. How can I help you?\nTourist: I would like to reserve a room for this weekend. Is there any suite ＿＿＿ ?",
    "o": [
     "alone",
     "available",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: How much is this coat? Clerk: It’s 200 dollars.Tourist: One hundred and fifty. This is my final ＿＿＿ .",
+   "q": "Tourist: How much is this coat?\nClerk: It’s 200 dollars.\nTourist: One hundred and fifty. This is my final ＿＿＿ .",
    "o": [
     "index",
     "offer",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Hello, I would like to schedule an appointment to see a doctor. I have a high fever and feel terrible now.Hospital staff: Please directly come to our ＿＿＿ room now.",
+   "q": "Tourist: Hello, I would like to schedule an appointment to see a doctor. I have a high fever and feel terrible now.\nHospital staff: Please directly come to our ＿＿＿ room now.",
    "o": [
     "veterinary",
     "fatal",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "John: Some customers mentioned that the meals are good but they are a bit expensive. Mary: We could provide them with some more ＿＿＿ side dishes such as salad. Most customers feel like getting something free.",
+   "q": "John: Some customers mentioned that the meals are good but they are a bit expensive.\nMary: We could provide them with some more ＿＿＿ side dishes such as salad. Most customers feel like getting something free.",
    "o": [
     "empty",
     "covert",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Receptionist: Good afternoon. Welcome to the Sheraton hotel. How can I help you? Tourist: Good afternoon. I have a ＿＿＿ for two nights and here is my confirmation number.",
+   "q": "Receptionist: Good afternoon. Welcome to the Sheraton hotel. How can I help you?\nTourist: Good afternoon. I have a ＿＿＿ for two nights and here is my confirmation number.",
    "o": [
     "conversation",
     "preservation",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: Is there any chance for a(n) ＿＿＿ to the business class? Check-in clerk: Let me check if there are any business class seats available.",
+   "q": "Passenger: Is there any chance for a(n) ＿＿＿ to the business class?\nCheck-in clerk: Let me check if there are any business class seats available.",
    "o": [
     "dismay",
     "installment",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
     "machine-made food"
    ],
    "a": 1,
-   "psg": "It’s noon. You’re starving, and you need some food now—right now. Back in the old days, if you ordered some delivery, that food might come from a driver or bicycle delivery person. But this is the age of the drone. Therefore, your takeaway might not come with a knock at the door, but with a drone hovering outside your window. Drone delivery hasn’t advanced to the point that it will fly up to your 14th floor office window, but in Shanghai’s Jinshan Industrial Park, drone delivery has already started. There, online retail giant Alibaba directs the service through its Ele.me food delivery brand. Drones fly along 17 specific routes. Customers can order from any one of 100 restaurants operating in the park. After the order is received and made, a member of the restaurant staff places the meal in the drone. It then flies to a delivery point nearest the customer. It is then picked up by an Alibaba employee and carried the rest of the way. All of this takes just 20 minutes. Ele.me says the drone delivery method greatly reduces operating costs. If it’s faster and cheaper, what’s not to love about flying food?",
+   "psg": "It’s noon. You’re starving, and you need some food now—right now. Back in the old days, if you ordered some delivery, that food might come from a driver or bicycle delivery person. But this is the age of the drone. Therefore, your takeaway might not come with a knock at the door, but with a drone hovering outside your window.\nDrone delivery hasn’t advanced to the point that it will fly up to your 14th floor office window, but in Shanghai’s Jinshan Industrial Park, drone delivery has already started. There, online retail giant Alibaba directs the service through its Ele.me food delivery brand. Drones fly along 17 specific routes. Customers can order from any one of 100 restaurants operating in the park. After the order is received and made, a member of the restaurant staff places the meal in the drone. It then flies to a delivery point nearest the customer. It is then picked up by an Alibaba employee and carried the rest of the way.\nAll of this takes just 20 minutes. Ele.me says the drone delivery method greatly reduces operating costs. If it’s faster and cheaper, what’s not to love about flying food?",
    "exp": "✅ (B) 全文描述阿里巴巴旗下餓了麼在上海金山工業園區用無人機（drone）外送餐點的流程與優點，主旨是「送餐的新方式」。\n❌ (A) fried food 意為「油炸食物」，文中完全沒有談到食物種類。\n❌ (C) 文中的地點是工業園區（industrial park），不是遊樂園（amusement park），也沒有介紹新販售的食物。\n❌ (D) machine-made food 意為「機器製造的食物」，文中餐點仍由餐廳製作，機器只負責運送。\n📚 出處：英語閱讀測驗－主旨題（main idea）"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
     "unmanned plane"
    ],
    "a": 3,
-   "psg": "It’s noon. You’re starving, and you need some food now—right now. Back in the old days, if you ordered some delivery, that food might come from a driver or bicycle delivery person. But this is the age of the drone. Therefore, your takeaway might not come with a knock at the door, but with a drone hovering outside your window. Drone delivery hasn’t advanced to the point that it will fly up to your 14th floor office window, but in Shanghai’s Jinshan Industrial Park, drone delivery has already started. There, online retail giant Alibaba directs the service through its Ele.me food delivery brand. Drones fly along 17 specific routes. Customers can order from any one of 100 restaurants operating in the park. After the order is received and made, a member of the restaurant staff places the meal in the drone. It then flies to a delivery point nearest the customer. It is then picked up by an Alibaba employee and carried the rest of the way. All of this takes just 20 minutes. Ele.me says the drone delivery method greatly reduces operating costs. If it’s faster and cheaper, what’s not to love about flying food?",
+   "psg": "It’s noon. You’re starving, and you need some food now—right now. Back in the old days, if you ordered some delivery, that food might come from a driver or bicycle delivery person. But this is the age of the drone. Therefore, your takeaway might not come with a knock at the door, but with a drone hovering outside your window.\nDrone delivery hasn’t advanced to the point that it will fly up to your 14th floor office window, but in Shanghai’s Jinshan Industrial Park, drone delivery has already started. There, online retail giant Alibaba directs the service through its Ele.me food delivery brand. Drones fly along 17 specific routes. Customers can order from any one of 100 restaurants operating in the park. After the order is received and made, a member of the restaurant staff places the meal in the drone. It then flies to a delivery point nearest the customer. It is then picked up by an Alibaba employee and carried the rest of the way.\nAll of this takes just 20 minutes. Ele.me says the drone delivery method greatly reduces operating costs. If it’s faster and cheaper, what’s not to love about flying food?",
    "exp": "✅ (D) drone 指「無人機」，即 unmanned plane（無人駕駛的飛行器）；文中說它會在窗外盤旋、沿固定航線飛行送餐，符合此義。\n❌ (A) dolphin cruise 意為「賞海豚遊船」，與飛行送餐無關。\n❌ (B) camera eye 意為「攝影鏡頭」，只是無人機可能搭載的設備，不是 drone 本身的定義。\n❌ (C) monitor system 意為「監控系統」，文中無人機的用途是運送餐點，不是監控。\n📚 出處：英語閱讀測驗－字義題；科技詞彙 drone（無人機）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
     "waiting"
    ],
    "a": 0,
-   "psg": "It’s noon. You’re starving, and you need some food now—right now. Back in the old days, if you ordered some delivery, that food might come from a driver or bicycle delivery person. But this is the age of the drone. Therefore, your takeaway might not come with a knock at the door, but with a drone hovering outside your window. Drone delivery hasn’t advanced to the point that it will fly up to your 14th floor office window, but in Shanghai’s Jinshan Industrial Park, drone delivery has already started. There, online retail giant Alibaba directs the service through its Ele.me food delivery brand. Drones fly along 17 specific routes. Customers can order from any one of 100 restaurants operating in the park. After the order is received and made, a member of the restaurant staff places the meal in the drone. It then flies to a delivery point nearest the customer. It is then picked up by an Alibaba employee and carried the rest of the way. All of this takes just 20 minutes. Ele.me says the drone delivery method greatly reduces operating costs. If it’s faster and cheaper, what’s not to love about flying food?",
+   "psg": "It’s noon. You’re starving, and you need some food now—right now. Back in the old days, if you ordered some delivery, that food might come from a driver or bicycle delivery person. But this is the age of the drone. Therefore, your takeaway might not come with a knock at the door, but with a drone hovering outside your window.\nDrone delivery hasn’t advanced to the point that it will fly up to your 14th floor office window, but in Shanghai’s Jinshan Industrial Park, drone delivery has already started. There, online retail giant Alibaba directs the service through its Ele.me food delivery brand. Drones fly along 17 specific routes. Customers can order from any one of 100 restaurants operating in the park. After the order is received and made, a member of the restaurant staff places the meal in the drone. It then flies to a delivery point nearest the customer. It is then picked up by an Alibaba employee and carried the rest of the way.\nAll of this takes just 20 minutes. Ele.me says the drone delivery method greatly reduces operating costs. If it’s faster and cheaper, what’s not to love about flying food?",
    "exp": "✅ (A) hover 意為「（在空中）盤旋、懸停」，文中 a drone hovering outside your window 指無人機在窗外空中盤旋，與 circling（盤旋、繞圈飛）最接近。\n❌ (B) hugging 意為「擁抱」，與飛行狀態無關。\n❌ (C) hoping 意為「希望」，字形與 hovering 相近但意思完全不同。\n❌ (D) waiting 意為「等待」，雖然懸停有停留之意，但未表達「在空中飛著」的動作，不如 circling 貼切。\n📚 出處：英語閱讀測驗－字義題（hover 盤旋）"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
     "Drone delivery doesn’t need a human to complete the delivery job."
    ],
    "a": 1,
-   "psg": "It’s noon. You’re starving, and you need some food now—right now. Back in the old days, if you ordered some delivery, that food might come from a driver or bicycle delivery person. But this is the age of the drone. Therefore, your takeaway might not come with a knock at the door, but with a drone hovering outside your window. Drone delivery hasn’t advanced to the point that it will fly up to your 14th floor office window, but in Shanghai’s Jinshan Industrial Park, drone delivery has already started. There, online retail giant Alibaba directs the service through its Ele.me food delivery brand. Drones fly along 17 specific routes. Customers can order from any one of 100 restaurants operating in the park. After the order is received and made, a member of the restaurant staff places the meal in the drone. It then flies to a delivery point nearest the customer. It is then picked up by an Alibaba employee and carried the rest of the way. All of this takes just 20 minutes. Ele.me says the drone delivery method greatly reduces operating costs. If it’s faster and cheaper, what’s not to love about flying food?",
+   "psg": "It’s noon. You’re starving, and you need some food now—right now. Back in the old days, if you ordered some delivery, that food might come from a driver or bicycle delivery person. But this is the age of the drone. Therefore, your takeaway might not come with a knock at the door, but with a drone hovering outside your window.\nDrone delivery hasn’t advanced to the point that it will fly up to your 14th floor office window, but in Shanghai’s Jinshan Industrial Park, drone delivery has already started. There, online retail giant Alibaba directs the service through its Ele.me food delivery brand. Drones fly along 17 specific routes. Customers can order from any one of 100 restaurants operating in the park. After the order is received and made, a member of the restaurant staff places the meal in the drone. It then flies to a delivery point nearest the customer. It is then picked up by an Alibaba employee and carried the rest of the way.\nAll of this takes just 20 minutes. Ele.me says the drone delivery method greatly reduces operating costs. If it’s faster and cheaper, what’s not to love about flying food?",
    "exp": "✅ (B) 文中說 Drones fly along 17 specific routes（無人機沿 17 條特定航線飛行），即只飛固定路線，敘述正確。\n❌ (A) 文中明說無人機外送「尚未進步到」能飛到 14 樓辦公室窗口，與選項相反。\n❌ (C) 餐點由園區內 100 家餐廳製作，餓了麼只負責外送平台與運送，並非自己烹煮全部食物。\n❌ (D) 無人機飛到最近的投遞點後，仍要由阿里巴巴員工取餐並送完剩下的路程，需要人力完成。\n📚 出處：英語閱讀測驗－細節題（true/false）"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
     "more innovative delivery method"
    ],
    "a": 2,
-   "psg": "It’s noon. You’re starving, and you need some food now—right now. Back in the old days, if you ordered some delivery, that food might come from a driver or bicycle delivery person. But this is the age of the drone. Therefore, your takeaway might not come with a knock at the door, but with a drone hovering outside your window. Drone delivery hasn’t advanced to the point that it will fly up to your 14th floor office window, but in Shanghai’s Jinshan Industrial Park, drone delivery has already started. There, online retail giant Alibaba directs the service through its Ele.me food delivery brand. Drones fly along 17 specific routes. Customers can order from any one of 100 restaurants operating in the park. After the order is received and made, a member of the restaurant staff places the meal in the drone. It then flies to a delivery point nearest the customer. It is then picked up by an Alibaba employee and carried the rest of the way. All of this takes just 20 minutes. Ele.me says the drone delivery method greatly reduces operating costs. If it’s faster and cheaper, what’s not to love about flying food?",
+   "psg": "It’s noon. You’re starving, and you need some food now—right now. Back in the old days, if you ordered some delivery, that food might come from a driver or bicycle delivery person. But this is the age of the drone. Therefore, your takeaway might not come with a knock at the door, but with a drone hovering outside your window.\nDrone delivery hasn’t advanced to the point that it will fly up to your 14th floor office window, but in Shanghai’s Jinshan Industrial Park, drone delivery has already started. There, online retail giant Alibaba directs the service through its Ele.me food delivery brand. Drones fly along 17 specific routes. Customers can order from any one of 100 restaurants operating in the park. After the order is received and made, a member of the restaurant staff places the meal in the drone. It then flies to a delivery point nearest the customer. It is then picked up by an Alibaba employee and carried the rest of the way.\nAll of this takes just 20 minutes. Ele.me says the drone delivery method greatly reduces operating costs. If it’s faster and cheaper, what’s not to love about flying food?",
    "exp": "✅ (C) 題目問「何者不是」使用動機。文中完全沒有提到包裝（packaging）比較好，所以 better packaging 不是誘因。\n❌ (A) 文中說無人機外送大幅降低營運成本（greatly reduces operating costs），並以 cheaper 作結，屬於誘因。\n❌ (B) 全程只需 20 分鐘、文末也說 faster，速度快是誘因。\n❌ (D) 用無人機從空中送餐本身就是創新的配送方式，文章以「飛行的食物」為賣點，屬於誘因。\n📚 出處：英語閱讀測驗－細節題（否定型 not）"
   },
   {
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
     "Increasing Contactless Payment during the Pandemic"
    ],
    "a": 1,
-   "psg": "The best title: ＿＿＿ Safety & hygiene tourism trends Whether it is airlines, cruises, hotels, restaurants or bars, since the outbreak of COVID-19, safety and hygiene standards have been absolutely 【paramount】. With this in mind, there are a number of tourism trends that are related to this, such as increased cleaning, socially distanced seating, providing hand gel and enforcing masks in some settings. This is also now a vital part of tourism marketing, with companies needing to make clear what their hygiene and safety policies are and what measures they are taking to keep customers safe. The threat of COVID-19 has meant people are more reluctant to travel and visit tourism hot spots, so they will need to be persuaded that it is safe. Shift from international to local The various travel restrictions and the reluctance of many people to travel abroad has meant many in the tourism industry are having to focus on local customers, rather than international ones. This does not mean giving up on international travelers entirely, but it is likely to require a change in your core marketing strategies. With hotels, it could be best to highlight the kinds of facilities that may appeal to the local market, such as your restaurant, your gym facilities, your Wi-Fi and even the fact that your hotel rooms are ideal for remote work. Airlines and tourism management companies may also need to shift gears to domestic tourists. It is worth remembering that local customers are less likely to cancel too, as they will only have to pay attention to local restrictions and are not as likely to have to 【quarantine】 after their visit. Virtual reality tourism trends Virtual reality is another of the major tourism trends disrupting the industry and capitalizing on the technology can give you an edge over rivals who have not yet adopted it. Through online VR tours, customers can experience hotel interiors, restaurant interiors, outdoor tourist attractions and more, all from their home. Importantly, they are able to do this at the decision-making phase of the customer journey. This can then be the difference between customers completing a booking or backing out, and VR is especially useful within the context of COVID-19, where customers may have second thoughts and may need extra encouragement to press ahead with their plans.",
+   "psg": "The best title: ＿＿＿\nSafety & hygiene tourism trends Whether it is airlines, cruises, hotels, restaurants or bars, since the outbreak of COVID-19, safety and hygiene standards have been absolutely 【paramount】. With this in mind, there are a number of tourism trends that are related to this, such as increased cleaning, socially distanced seating, providing hand gel and enforcing masks in some settings.\nThis is also now a vital part of tourism marketing, with companies needing to make clear what their hygiene and safety policies are and what measures they are taking to keep customers safe. The threat of COVID-19 has meant people are more reluctant to travel and visit tourism hot spots, so they will need to be persuaded that it is safe. Shift from international to local The various travel restrictions and the reluctance of many people to travel abroad has meant many in the tourism industry are having to focus on local customers, rather than international ones. This does not mean giving up on international travelers entirely, but it is likely to require a change in your core marketing strategies.\nWith hotels, it could be best to highlight the kinds of facilities that may appeal to the local market, such as your restaurant, your gym facilities, your Wi-Fi and even the fact that your hotel rooms are ideal for remote work. Airlines and tourism management companies may also need to shift gears to domestic tourists.\nIt is worth remembering that local customers are less likely to cancel too, as they will only have to pay attention to local restrictions and are not as likely to have to 【quarantine】 after their visit. Virtual reality tourism trends Virtual reality is another of the major tourism trends disrupting the industry and capitalizing on the technology can give you an edge over rivals who have not yet adopted it. Through online VR tours, customers can experience hotel interiors, restaurant interiors, outdoor tourist attractions and more, all from their home.\nImportantly, they are able to do this at the decision-making phase of the customer journey. This can then be the difference between customers completing a booking or backing out, and VR is especially useful within the context of COVID-19, where customers may have second thoughts and may need extra encouragement to press ahead with their plans.",
    "exp": "✅ (B) 全文分段介紹疫情下觀光業的數個趨勢：安全衛生、由國際轉向在地、虛擬實境，標題應涵蓋全部，即「觀光業的最新趨勢」。\n❌ (A) 安全衛生與在地市場只是其中兩個段落，以「在地觀光業的安全準則」為題範圍太窄。\n❌ (C) 虛擬實境只是最後一個趨勢，不能代表全文。\n❌ (D) 文中沒有討論無接觸付款，屬於文章以外的內容。\n📚 出處：英語閱讀測驗－標題題（best title）"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
     "evaluated"
    ],
    "a": 0,
-   "psg": "The best title: ＿＿＿ Safety & hygiene tourism trends Whether it is airlines, cruises, hotels, restaurants or bars, since the outbreak of COVID-19, safety and hygiene standards have been absolutely 【paramount】. With this in mind, there are a number of tourism trends that are related to this, such as increased cleaning, socially distanced seating, providing hand gel and enforcing masks in some settings. This is also now a vital part of tourism marketing, with companies needing to make clear what their hygiene and safety policies are and what measures they are taking to keep customers safe. The threat of COVID-19 has meant people are more reluctant to travel and visit tourism hot spots, so they will need to be persuaded that it is safe. Shift from international to local The various travel restrictions and the reluctance of many people to travel abroad has meant many in the tourism industry are having to focus on local customers, rather than international ones. This does not mean giving up on international travelers entirely, but it is likely to require a change in your core marketing strategies. With hotels, it could be best to highlight the kinds of facilities that may appeal to the local market, such as your restaurant, your gym facilities, your Wi-Fi and even the fact that your hotel rooms are ideal for remote work. Airlines and tourism management companies may also need to shift gears to domestic tourists. It is worth remembering that local customers are less likely to cancel too, as they will only have to pay attention to local restrictions and are not as likely to have to 【quarantine】 after their visit. Virtual reality tourism trends Virtual reality is another of the major tourism trends disrupting the industry and capitalizing on the technology can give you an edge over rivals who have not yet adopted it. Through online VR tours, customers can experience hotel interiors, restaurant interiors, outdoor tourist attractions and more, all from their home. Importantly, they are able to do this at the decision-making phase of the customer journey. This can then be the difference between customers completing a booking or backing out, and VR is especially useful within the context of COVID-19, where customers may have second thoughts and may need extra encouragement to press ahead with their plans.",
+   "psg": "The best title: ＿＿＿\nSafety & hygiene tourism trends Whether it is airlines, cruises, hotels, restaurants or bars, since the outbreak of COVID-19, safety and hygiene standards have been absolutely 【paramount】. With this in mind, there are a number of tourism trends that are related to this, such as increased cleaning, socially distanced seating, providing hand gel and enforcing masks in some settings.\nThis is also now a vital part of tourism marketing, with companies needing to make clear what their hygiene and safety policies are and what measures they are taking to keep customers safe. The threat of COVID-19 has meant people are more reluctant to travel and visit tourism hot spots, so they will need to be persuaded that it is safe. Shift from international to local The various travel restrictions and the reluctance of many people to travel abroad has meant many in the tourism industry are having to focus on local customers, rather than international ones. This does not mean giving up on international travelers entirely, but it is likely to require a change in your core marketing strategies.\nWith hotels, it could be best to highlight the kinds of facilities that may appeal to the local market, such as your restaurant, your gym facilities, your Wi-Fi and even the fact that your hotel rooms are ideal for remote work. Airlines and tourism management companies may also need to shift gears to domestic tourists.\nIt is worth remembering that local customers are less likely to cancel too, as they will only have to pay attention to local restrictions and are not as likely to have to 【quarantine】 after their visit. Virtual reality tourism trends Virtual reality is another of the major tourism trends disrupting the industry and capitalizing on the technology can give you an edge over rivals who have not yet adopted it. Through online VR tours, customers can experience hotel interiors, restaurant interiors, outdoor tourist attractions and more, all from their home.\nImportantly, they are able to do this at the decision-making phase of the customer journey. This can then be the difference between customers completing a booking or backing out, and VR is especially useful within the context of COVID-19, where customers may have second thoughts and may need extra encouragement to press ahead with their plans.",
    "exp": "✅ (A) paramount 意為「最重要的、至高無上的」，文中指疫情爆發後安全與衛生標準變得極為重要，與 crucial（關鍵的、極重要的）同義。\n❌ (B) mentioned 意為「被提及的」，無法表達重要程度。\n❌ (C) total 意為「全部的、總計的」，與重要性無關。\n❌ (D) evaluated 意為「被評估的」，與「最重要」的語意不同。\n📚 出處：英語閱讀測驗－字義題（paramount 最重要的）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
     "property"
    ],
    "a": 2,
-   "psg": "The best title: ＿＿＿ Safety & hygiene tourism trends Whether it is airlines, cruises, hotels, restaurants or bars, since the outbreak of COVID-19, safety and hygiene standards have been absolutely 【paramount】. With this in mind, there are a number of tourism trends that are related to this, such as increased cleaning, socially distanced seating, providing hand gel and enforcing masks in some settings. This is also now a vital part of tourism marketing, with companies needing to make clear what their hygiene and safety policies are and what measures they are taking to keep customers safe. The threat of COVID-19 has meant people are more reluctant to travel and visit tourism hot spots, so they will need to be persuaded that it is safe. Shift from international to local The various travel restrictions and the reluctance of many people to travel abroad has meant many in the tourism industry are having to focus on local customers, rather than international ones. This does not mean giving up on international travelers entirely, but it is likely to require a change in your core marketing strategies. With hotels, it could be best to highlight the kinds of facilities that may appeal to the local market, such as your restaurant, your gym facilities, your Wi-Fi and even the fact that your hotel rooms are ideal for remote work. Airlines and tourism management companies may also need to shift gears to domestic tourists. It is worth remembering that local customers are less likely to cancel too, as they will only have to pay attention to local restrictions and are not as likely to have to 【quarantine】 after their visit. Virtual reality tourism trends Virtual reality is another of the major tourism trends disrupting the industry and capitalizing on the technology can give you an edge over rivals who have not yet adopted it. Through online VR tours, customers can experience hotel interiors, restaurant interiors, outdoor tourist attractions and more, all from their home. Importantly, they are able to do this at the decision-making phase of the customer journey. This can then be the difference between customers completing a booking or backing out, and VR is especially useful within the context of COVID-19, where customers may have second thoughts and may need extra encouragement to press ahead with their plans.",
+   "psg": "The best title: ＿＿＿\nSafety & hygiene tourism trends Whether it is airlines, cruises, hotels, restaurants or bars, since the outbreak of COVID-19, safety and hygiene standards have been absolutely 【paramount】. With this in mind, there are a number of tourism trends that are related to this, such as increased cleaning, socially distanced seating, providing hand gel and enforcing masks in some settings.\nThis is also now a vital part of tourism marketing, with companies needing to make clear what their hygiene and safety policies are and what measures they are taking to keep customers safe. The threat of COVID-19 has meant people are more reluctant to travel and visit tourism hot spots, so they will need to be persuaded that it is safe. Shift from international to local The various travel restrictions and the reluctance of many people to travel abroad has meant many in the tourism industry are having to focus on local customers, rather than international ones. This does not mean giving up on international travelers entirely, but it is likely to require a change in your core marketing strategies.\nWith hotels, it could be best to highlight the kinds of facilities that may appeal to the local market, such as your restaurant, your gym facilities, your Wi-Fi and even the fact that your hotel rooms are ideal for remote work. Airlines and tourism management companies may also need to shift gears to domestic tourists.\nIt is worth remembering that local customers are less likely to cancel too, as they will only have to pay attention to local restrictions and are not as likely to have to 【quarantine】 after their visit. Virtual reality tourism trends Virtual reality is another of the major tourism trends disrupting the industry and capitalizing on the technology can give you an edge over rivals who have not yet adopted it. Through online VR tours, customers can experience hotel interiors, restaurant interiors, outdoor tourist attractions and more, all from their home.\nImportantly, they are able to do this at the decision-making phase of the customer journey. This can then be the difference between customers completing a booking or backing out, and VR is especially useful within the context of COVID-19, where customers may have second thoughts and may need extra encouragement to press ahead with their plans.",
    "exp": "✅ (C) quarantine 意為「隔離檢疫」，文中指在地旅客較不需要在旅遊後被隔離，與 separation（分開、隔離）意思最接近。\n❌ (A) promise 意為「承諾」，與檢疫無關。\n❌ (B) qualification 意為「資格、條件」，字首同為 qua- 容易混淆，但意思不同。\n❌ (D) property 意為「財產、房地產」，與隔離無關。\n📚 出處：英語閱讀測驗－字義題；防疫詞彙 quarantine（隔離檢疫）"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
     "Virtual reality benefits enemies."
    ],
    "a": 2,
-   "psg": "The best title: ＿＿＿ Safety & hygiene tourism trends Whether it is airlines, cruises, hotels, restaurants or bars, since the outbreak of COVID-19, safety and hygiene standards have been absolutely 【paramount】. With this in mind, there are a number of tourism trends that are related to this, such as increased cleaning, socially distanced seating, providing hand gel and enforcing masks in some settings. This is also now a vital part of tourism marketing, with companies needing to make clear what their hygiene and safety policies are and what measures they are taking to keep customers safe. The threat of COVID-19 has meant people are more reluctant to travel and visit tourism hot spots, so they will need to be persuaded that it is safe. Shift from international to local The various travel restrictions and the reluctance of many people to travel abroad has meant many in the tourism industry are having to focus on local customers, rather than international ones. This does not mean giving up on international travelers entirely, but it is likely to require a change in your core marketing strategies. With hotels, it could be best to highlight the kinds of facilities that may appeal to the local market, such as your restaurant, your gym facilities, your Wi-Fi and even the fact that your hotel rooms are ideal for remote work. Airlines and tourism management companies may also need to shift gears to domestic tourists. It is worth remembering that local customers are less likely to cancel too, as they will only have to pay attention to local restrictions and are not as likely to have to 【quarantine】 after their visit. Virtual reality tourism trends Virtual reality is another of the major tourism trends disrupting the industry and capitalizing on the technology can give you an edge over rivals who have not yet adopted it. Through online VR tours, customers can experience hotel interiors, restaurant interiors, outdoor tourist attractions and more, all from their home. Importantly, they are able to do this at the decision-making phase of the customer journey. This can then be the difference between customers completing a booking or backing out, and VR is especially useful within the context of COVID-19, where customers may have second thoughts and may need extra encouragement to press ahead with their plans.",
+   "psg": "The best title: ＿＿＿\nSafety & hygiene tourism trends Whether it is airlines, cruises, hotels, restaurants or bars, since the outbreak of COVID-19, safety and hygiene standards have been absolutely 【paramount】. With this in mind, there are a number of tourism trends that are related to this, such as increased cleaning, socially distanced seating, providing hand gel and enforcing masks in some settings.\nThis is also now a vital part of tourism marketing, with companies needing to make clear what their hygiene and safety policies are and what measures they are taking to keep customers safe. The threat of COVID-19 has meant people are more reluctant to travel and visit tourism hot spots, so they will need to be persuaded that it is safe. Shift from international to local The various travel restrictions and the reluctance of many people to travel abroad has meant many in the tourism industry are having to focus on local customers, rather than international ones. This does not mean giving up on international travelers entirely, but it is likely to require a change in your core marketing strategies.\nWith hotels, it could be best to highlight the kinds of facilities that may appeal to the local market, such as your restaurant, your gym facilities, your Wi-Fi and even the fact that your hotel rooms are ideal for remote work. Airlines and tourism management companies may also need to shift gears to domestic tourists.\nIt is worth remembering that local customers are less likely to cancel too, as they will only have to pay attention to local restrictions and are not as likely to have to 【quarantine】 after their visit. Virtual reality tourism trends Virtual reality is another of the major tourism trends disrupting the industry and capitalizing on the technology can give you an edge over rivals who have not yet adopted it. Through online VR tours, customers can experience hotel interiors, restaurant interiors, outdoor tourist attractions and more, all from their home.\nImportantly, they are able to do this at the decision-making phase of the customer journey. This can then be the difference between customers completing a booking or backing out, and VR is especially useful within the context of COVID-19, where customers may have second thoughts and may need extra encouragement to press ahead with their plans.",
    "exp": "✅ (C) give you an edge over rivals 意為「讓你比對手占優勢」，整句指採用虛擬實境能勝過尚未採用的競爭者，也就是提高競爭力的好方法。\n❌ (A) push…to the corner 意為「逼入絕境」，與「占優勢」語意相反。\n❌ (B) 「讓觀光業認清現實」是把 reality 字面硬套，原句講的是競爭優勢。\n❌ (D) rivals 指競爭對手，原句是勝過對手，不是讓對手（enemies）得利。\n📚 出處：英語閱讀測驗－句意推論題（片語 have an edge over）"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
     "Closing Business to Avoid Financial Loss"
    ],
    "a": 0,
-   "psg": "The best title: ＿＿＿ Safety & hygiene tourism trends Whether it is airlines, cruises, hotels, restaurants or bars, since the outbreak of COVID-19, safety and hygiene standards have been absolutely 【paramount】. With this in mind, there are a number of tourism trends that are related to this, such as increased cleaning, socially distanced seating, providing hand gel and enforcing masks in some settings. This is also now a vital part of tourism marketing, with companies needing to make clear what their hygiene and safety policies are and what measures they are taking to keep customers safe. The threat of COVID-19 has meant people are more reluctant to travel and visit tourism hot spots, so they will need to be persuaded that it is safe. Shift from international to local The various travel restrictions and the reluctance of many people to travel abroad has meant many in the tourism industry are having to focus on local customers, rather than international ones. This does not mean giving up on international travelers entirely, but it is likely to require a change in your core marketing strategies. With hotels, it could be best to highlight the kinds of facilities that may appeal to the local market, such as your restaurant, your gym facilities, your Wi-Fi and even the fact that your hotel rooms are ideal for remote work. Airlines and tourism management companies may also need to shift gears to domestic tourists. It is worth remembering that local customers are less likely to cancel too, as they will only have to pay attention to local restrictions and are not as likely to have to 【quarantine】 after their visit. Virtual reality tourism trends Virtual reality is another of the major tourism trends disrupting the industry and capitalizing on the technology can give you an edge over rivals who have not yet adopted it. Through online VR tours, customers can experience hotel interiors, restaurant interiors, outdoor tourist attractions and more, all from their home. Importantly, they are able to do this at the decision-making phase of the customer journey. This can then be the difference between customers completing a booking or backing out, and VR is especially useful within the context of COVID-19, where customers may have second thoughts and may need extra encouragement to press ahead with their plans.",
+   "psg": "The best title: ＿＿＿\nSafety & hygiene tourism trends Whether it is airlines, cruises, hotels, restaurants or bars, since the outbreak of COVID-19, safety and hygiene standards have been absolutely 【paramount】. With this in mind, there are a number of tourism trends that are related to this, such as increased cleaning, socially distanced seating, providing hand gel and enforcing masks in some settings.\nThis is also now a vital part of tourism marketing, with companies needing to make clear what their hygiene and safety policies are and what measures they are taking to keep customers safe. The threat of COVID-19 has meant people are more reluctant to travel and visit tourism hot spots, so they will need to be persuaded that it is safe. Shift from international to local The various travel restrictions and the reluctance of many people to travel abroad has meant many in the tourism industry are having to focus on local customers, rather than international ones. This does not mean giving up on international travelers entirely, but it is likely to require a change in your core marketing strategies.\nWith hotels, it could be best to highlight the kinds of facilities that may appeal to the local market, such as your restaurant, your gym facilities, your Wi-Fi and even the fact that your hotel rooms are ideal for remote work. Airlines and tourism management companies may also need to shift gears to domestic tourists.\nIt is worth remembering that local customers are less likely to cancel too, as they will only have to pay attention to local restrictions and are not as likely to have to 【quarantine】 after their visit. Virtual reality tourism trends Virtual reality is another of the major tourism trends disrupting the industry and capitalizing on the technology can give you an edge over rivals who have not yet adopted it. Through online VR tours, customers can experience hotel interiors, restaurant interiors, outdoor tourist attractions and more, all from their home.\nImportantly, they are able to do this at the decision-making phase of the customer journey. This can then be the difference between customers completing a booking or backing out, and VR is especially useful within the context of COVID-19, where customers may have second thoughts and may need extra encouragement to press ahead with their plans.",
    "exp": "✅ (A) 文章各段都是一種觀光業「趨勢」（安全衛生、轉向在地、虛擬實境），「無接觸付款的成長」同樣是疫情下的新趨勢，最適合作為新增段落。\n❌ (B) 「了解各種防疫政策」是一般建議，不是產業趨勢，格式與其他段落不同。\n❌ (C) 確保顧客安全的措施已涵蓋在第一段安全衛生趨勢中，再列一段會重複。\n❌ (D) 「歇業以避免虧損」是消極作法，不是趨勢，與文章鼓勵業者調整行銷策略的方向不符。\n📚 出處：英語閱讀測驗－文章結構推論題"
   }
  ]

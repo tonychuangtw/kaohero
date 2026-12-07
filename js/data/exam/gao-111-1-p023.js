@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式時int len=0, num=0;float sum=0;while (ch=getchar()!='\\n'){if (ch!=' ')len++;else{sum+=len;len=0;num++;}}printf(\"%.1f\", sum/num);若輸入以下一段文字後再輸入換行鍵It was deja vu all over again.則輸出為？",
+   "q": "執行下列 C 程式時\nint len=0, num=0;\nfloat sum=0;\nwhile (ch=getchar()!='\\n')\n{\n  if (ch!=' ')\n   len++;\n  else\n   {\n    sum+=len;\n    len=0;\n    num++;\n   }\n}\nprintf(\"%.1f\", sum/num);\n若輸入以下一段文字後再輸入換行鍵\nIt was deja vu all over again.\n則輸出為？",
    "o": [
     "1.2",
     "2.3",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {int i=0, sum=0;do{if((i%5==0) && (i%9==0))sum+=i;i=i+1;}while(i < 100);cout<< sum <<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main( ) {\n     int i=0, sum=0;\n     do{\n         if((i%5==0) && (i%9==0))\n             sum+=i;\n         i=i+1;\n    }while(i < 100);\n     cout<< sum <<endl;\n     return 0;\n}",
    "o": [
     "135",
     "180",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "執行以下 C 程式碼片段，會得到下列那個效果？int head=2;int *tail;tail = &head;(*tail)++;",
+   "q": "執行以下 C 程式碼片段，會得到下列那個效果？\nint head=2;\nint *tail;\ntail = &head;\n(*tail)++;",
    "o": [
     "只有將變數 head 的值變大",
     "只有將變數 tail 的值變大",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言的程式後，產生的輸出為何？#include <stdio.h>#include<iostream>int main() {int x=100, c=4;if (c <5) {if (c < 3) x++;}else x--;printf(\"%d\", x);}",
+   "q": "執行下列 C 語言的程式後，產生的輸出為何？\n  #include <stdio.h>\n#include<iostream>\nint main() {\n     int x=100, c=4;\n     if (c <5) {if (c < 3) x++;}\n     else x--;\n     printf(\"%d\", x);\n}",
    "o": [
     "4",
     "99",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "考慮以下的資料結構定義及變數宣告：typedef struct Node {char pile[6];struct Node* left;struct Node* right;} node;node n1, n2, *n3, *n4;下列何者設定句會造成編輯錯誤？",
+   "q": "考慮以下的資料結構定義及變數宣告：\ntypedef struct Node {\n  char pile[6];\n  struct Node* left;\n  struct Node* right;\n} node;\nnode n1, n2, *n3, *n4;\n下列何者設定句會造成編輯錯誤？",
    "o": [
     "strcpy(n1.pile, n2.pile);",
     "n1.left = (*n3).right; n1.right = n4;",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "處理 C 語言中的 char（字元）型態資料的指令，下列何者錯誤？char c;",
+   "q": "處理 C 語言中的 char（字元）型態資料的指令，下列何者錯誤？\nchar c;",
    "o": [
     "c='A';",
     "c=2*c-1;",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "執行下列的 Python 程式，產生的輸出為何？def gg (x):if (x == 0):return 0else:return x + gg(x-1)print(gg(4))",
+   "q": "執行下列的 Python 程式，產生的輸出為何？\ndef gg (x):\n      if (x == 0):\n            return 0\n      else:\n            return x + gg(x-1)\nprint(gg(4))",
    "o": [
     "0",
     "4",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式後，產生的輸出為何？#include<stdio.h>void swap (int x, int y) {int z;z = x;x = y;y = z;printf(“%d-%d;”, x, y);}void main() {int a = 3, b = 4;swap(a, b);printf(“%d-%d;”, a, b);}",
+   "q": "執行下列 C 程式後，產生的輸出為何？\n#include<stdio.h>\nvoid swap (int x, int y) {\n     int z;\n     z = x;\n     x = y;\n     y = z;\n     printf(“%d-%d;”, x, y);\n}\nvoid main() {\n     int a = 3, b = 4;\n     swap(a, b);\n     printf(“%d-%d;”, a, b);\n}",
    "o": [
     "3-4;4-3;",
     "3-4;3-4;",

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "A : Je cherche le Jardin du Luxembourg. B : C’est ＿＿＿ là !",
+   "q": "A : Je cherche le Jardin du Luxembourg.\nB : C’est ＿＿＿ là !",
    "o": [
     "à",
     "de",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A : Avez-vous l’heure, s’il vous plaît ?B: ＿＿＿",
+   "q": "A : Avez-vous l’heure, s’il vous plaît ?\nB: ＿＿＿",
    "o": [
     "Désolé, je ne suis pas libre.",
     "Il est dix heures.",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A : Il y a un bureau de poste près d’ici ?B : Oui, vous ＿＿＿ la rue de la République.",
+   "q": "A : Il y a un bureau de poste près d’ici ?\nB : Oui, vous ＿＿＿ la rue de la République.",
    "o": [
     "allez",
     "faites",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Choisissez la réponse inexacte :A Taïwan, il y a dans les bus toujours des sièges réservés aux ＿＿＿ .",
+   "q": "Choisissez la réponse inexacte :\nA Taïwan, il y a dans les bus toujours des sièges réservés aux ＿＿＿ .",
    "o": [
     "personnes âgées",
     "personnes bien portantes",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A : Pour aller au musée du Louvre, je peux prendre la ligne 12 ?B : Oui, mais il faut faire ＿＿＿ à Concorde.",
+   "q": "A : Pour aller au musée du Louvre, je peux prendre la ligne 12 ?\nB : Oui, mais il faut faire ＿＿＿ à Concorde.",
    "o": [
     "la correspondance",
     "l’escale",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "A : Y a-t-il des serviettes propres dans la salle de bains ?B: ＿＿＿",
+   "q": "A : Y a-t-il des serviettes propres dans la salle de bains ?\nB: ＿＿＿",
    "o": [
     "Non, il n’y a pas.",
     "Non, il n’y a en pas.",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A : Avez-vous encore de l’argent liquide sur vous ?B: ＿＿＿",
+   "q": "A : Avez-vous encore de l’argent liquide sur vous ?\nB: ＿＿＿",
    "o": [
     "Oui, j’ai encore un peu.",
     "Oui, j’en ai encore un peu.",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A : Vous _____ bien Taïwan ?B : Oui, j’y suis allé plusieurs fois.",
+   "q": "A : Vous _____ bien Taïwan ?\nB : Oui, j’y suis allé plusieurs fois.",
    "o": [
     "connaissez",
     "comprenez",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Voici les tarifs pour une heure de location :Voilier 50 euros ; Planche à voile 20 euros ; Matériel de plongée 20 euros. Choisissez la réponse inexacte :",
+   "q": "Voici les tarifs pour une heure de location :\nVoilier 50 euros ; Planche à voile 20 euros ; Matériel de plongée 20 euros. Choisissez la réponse inexacte :",
    "o": [
     "Le voilier est moins cher que la planche à voile.",
     "Le voilier coûte plus cher que la planche à voile.",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
     "sont derrière Lyon"
    ],
    "a": 1,
-   "psg": "Lyon Lyon est une ville du sud-est de la France. Pour la trouver sur une carte, on peut suivre le Rhône et la Saône : Lyon se situe à l’endroit où ces deux cours d’eau se rencontrent. Se promener dans Lyon, c’est comme faire un voyage dans le temps… Le voyage commence en 43 avant Jésus-Christ : c’est l’année de la fondation de Lyon par un Romain, Lucius Munatius Plancus. Oh, pardon ! Pas de Lyon, mais de Lugdunum, puisqu’à l’époque, c’est son nom. Aujourd’hui, les ruines des théâtres, des thermes ou encore des aqueducs sont les derniers témoignages de l’importance de la ville à cette époque. La partie de la ville qu’on appelle aujourd’hui le Vieux-Lyon devient un centre religieux renommé. L’industrie de la soie, puis l’imprimerie rendent la ville riche. Aujourd’hui, une ambiance médiévale est encore présente dans les vieux quartiers, toujours très vivants et classés au patrimoine mondial de l’UNESCO. C’est aussi dans le Vieux- Lyon que se trouvent les fameux restaurants lyonnais (les bouchons), les passages entre les immeubles qui servent de raccourcis d’une rue à l’autre (les traboules), les immeubles des canuts (les anciens ouvriers de la soie), sans oublier les musées (comme celui de Guignol) et les maisons aux murs peints.",
+   "psg": "Lyon Lyon est une ville du sud-est de la France. Pour la trouver sur une carte, on peut suivre le Rhône et la Saône : Lyon se situe à l’endroit où ces deux cours d’eau se rencontrent. Se promener dans Lyon, c’est comme faire un voyage dans le temps… Le voyage commence en 43 avant Jésus-Christ : c’est l’année de la fondation de Lyon par un Romain, Lucius Munatius Plancus. Oh, pardon ! Pas de Lyon, mais de Lugdunum, puisqu’à l’époque, c’est son nom. Aujourd’hui, les ruines des théâtres, des thermes ou encore des aqueducs sont les derniers témoignages de l’importance de la ville à cette époque.\nLa partie de la ville qu’on appelle aujourd’hui le Vieux-Lyon devient un centre religieux renommé. L’industrie de la soie, puis l’imprimerie rendent la ville riche. Aujourd’hui, une ambiance médiévale est encore présente dans les vieux quartiers, toujours très vivants et classés au patrimoine mondial de l’UNESCO. C’est aussi dans le Vieux- Lyon que se trouvent les fameux restaurants lyonnais (les bouchons), les passages entre les immeubles qui servent de raccourcis d’une rue à l’autre (les traboules), les immeubles des canuts (les anciens ouvriers de la soie), sans oublier les musées (comme celui de Guignol) et les maisons aux murs peints.",
    "exp": "✅ (B) 文章說「Lyon se situe à l’endroit où ces deux cours d’eau se rencontrent」，即里昂位於隆河與索恩河兩條河「交會」之處，「se rencontrent à Lyon」（在里昂匯流）正確。\n❌ (A) 「se séparent」是「分開、分流」，與文中「se rencontrent」（相遇、匯合）意思相反。\n❌ (C) 「ne coulent pas à Lyon」（不流經里昂）與文意矛盾，兩河正是在里昂交會。\n❌ (D) 「sont derrière Lyon」（在里昂後面）文中未提及，且兩河就在市區匯流。\n📚 出處：法語閱讀測驗－里昂地理位置（代動詞 se rencontrer／se séparer 字義）"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
     "l’année dernière"
    ],
    "a": 0,
-   "psg": "Lyon Lyon est une ville du sud-est de la France. Pour la trouver sur une carte, on peut suivre le Rhône et la Saône : Lyon se situe à l’endroit où ces deux cours d’eau se rencontrent. Se promener dans Lyon, c’est comme faire un voyage dans le temps… Le voyage commence en 43 avant Jésus-Christ : c’est l’année de la fondation de Lyon par un Romain, Lucius Munatius Plancus. Oh, pardon ! Pas de Lyon, mais de Lugdunum, puisqu’à l’époque, c’est son nom. Aujourd’hui, les ruines des théâtres, des thermes ou encore des aqueducs sont les derniers témoignages de l’importance de la ville à cette époque. La partie de la ville qu’on appelle aujourd’hui le Vieux-Lyon devient un centre religieux renommé. L’industrie de la soie, puis l’imprimerie rendent la ville riche. Aujourd’hui, une ambiance médiévale est encore présente dans les vieux quartiers, toujours très vivants et classés au patrimoine mondial de l’UNESCO. C’est aussi dans le Vieux- Lyon que se trouvent les fameux restaurants lyonnais (les bouchons), les passages entre les immeubles qui servent de raccourcis d’une rue à l’autre (les traboules), les immeubles des canuts (les anciens ouvriers de la soie), sans oublier les musées (comme celui de Guignol) et les maisons aux murs peints.",
+   "psg": "Lyon Lyon est une ville du sud-est de la France. Pour la trouver sur une carte, on peut suivre le Rhône et la Saône : Lyon se situe à l’endroit où ces deux cours d’eau se rencontrent. Se promener dans Lyon, c’est comme faire un voyage dans le temps… Le voyage commence en 43 avant Jésus-Christ : c’est l’année de la fondation de Lyon par un Romain, Lucius Munatius Plancus. Oh, pardon ! Pas de Lyon, mais de Lugdunum, puisqu’à l’époque, c’est son nom. Aujourd’hui, les ruines des théâtres, des thermes ou encore des aqueducs sont les derniers témoignages de l’importance de la ville à cette époque.\nLa partie de la ville qu’on appelle aujourd’hui le Vieux-Lyon devient un centre religieux renommé. L’industrie de la soie, puis l’imprimerie rendent la ville riche. Aujourd’hui, une ambiance médiévale est encore présente dans les vieux quartiers, toujours très vivants et classés au patrimoine mondial de l’UNESCO. C’est aussi dans le Vieux- Lyon que se trouvent les fameux restaurants lyonnais (les bouchons), les passages entre les immeubles qui servent de raccourcis d’une rue à l’autre (les traboules), les immeubles des canuts (les anciens ouvriers de la soie), sans oublier les musées (comme celui de Guignol) et les maisons aux murs peints.",
    "exp": "✅ (A) 文中指出里昂於「43 avant Jésus-Christ」（西元前 43 年）由羅馬人 Lucius Munatius Plancus 建立，因此是「à l’époque romaine」（羅馬時代）建城。\n❌ (B) 「en 1500」（1500 年）與文中的西元前 43 年不符。\n❌ (C) 「en 1900」（1900 年）與文中的建城年代不符。\n❌ (D) 「l’année dernière」意為「去年」，完全不符文意。\n📚 出處：法語閱讀測驗－里昂建城歷史（avant Jésus-Christ 紀年用法）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
     "fleuve de la ville"
    ],
    "a": 1,
-   "psg": "Lyon Lyon est une ville du sud-est de la France. Pour la trouver sur une carte, on peut suivre le Rhône et la Saône : Lyon se situe à l’endroit où ces deux cours d’eau se rencontrent. Se promener dans Lyon, c’est comme faire un voyage dans le temps… Le voyage commence en 43 avant Jésus-Christ : c’est l’année de la fondation de Lyon par un Romain, Lucius Munatius Plancus. Oh, pardon ! Pas de Lyon, mais de Lugdunum, puisqu’à l’époque, c’est son nom. Aujourd’hui, les ruines des théâtres, des thermes ou encore des aqueducs sont les derniers témoignages de l’importance de la ville à cette époque. La partie de la ville qu’on appelle aujourd’hui le Vieux-Lyon devient un centre religieux renommé. L’industrie de la soie, puis l’imprimerie rendent la ville riche. Aujourd’hui, une ambiance médiévale est encore présente dans les vieux quartiers, toujours très vivants et classés au patrimoine mondial de l’UNESCO. C’est aussi dans le Vieux- Lyon que se trouvent les fameux restaurants lyonnais (les bouchons), les passages entre les immeubles qui servent de raccourcis d’une rue à l’autre (les traboules), les immeubles des canuts (les anciens ouvriers de la soie), sans oublier les musées (comme celui de Guignol) et les maisons aux murs peints.",
+   "psg": "Lyon Lyon est une ville du sud-est de la France. Pour la trouver sur une carte, on peut suivre le Rhône et la Saône : Lyon se situe à l’endroit où ces deux cours d’eau se rencontrent. Se promener dans Lyon, c’est comme faire un voyage dans le temps… Le voyage commence en 43 avant Jésus-Christ : c’est l’année de la fondation de Lyon par un Romain, Lucius Munatius Plancus. Oh, pardon ! Pas de Lyon, mais de Lugdunum, puisqu’à l’époque, c’est son nom. Aujourd’hui, les ruines des théâtres, des thermes ou encore des aqueducs sont les derniers témoignages de l’importance de la ville à cette époque.\nLa partie de la ville qu’on appelle aujourd’hui le Vieux-Lyon devient un centre religieux renommé. L’industrie de la soie, puis l’imprimerie rendent la ville riche. Aujourd’hui, une ambiance médiévale est encore présente dans les vieux quartiers, toujours très vivants et classés au patrimoine mondial de l’UNESCO. C’est aussi dans le Vieux- Lyon que se trouvent les fameux restaurants lyonnais (les bouchons), les passages entre les immeubles qui servent de raccourcis d’une rue à l’autre (les traboules), les immeubles des canuts (les anciens ouvriers de la soie), sans oublier les musées (comme celui de Guignol) et les maisons aux murs peints.",
    "exp": "✅ (B) 文中說建城時「Pas de Lyon, mais de Lugdunum, puisqu’à l’époque, c’est son nom」，即當時這座城市叫 Lugdunum，故為「nom romain de la ville」（城市的羅馬名稱）。\n❌ (A) 「maire de la ville」意為「市長」，Lugdunum 是城名不是人名；建城者是 Plancus。\n❌ (C) 「meilleur footballeur」意為「最佳足球員」，文中未提及。\n❌ (D) 「fleuve de la ville」意為「城市的河流」，文中河流是 le Rhône 與 la Saône。\n📚 出處：法語閱讀測驗－里昂古名 Lugdunum"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
     "un passage entre deux immeubles"
    ],
    "a": 3,
-   "psg": "Lyon Lyon est une ville du sud-est de la France. Pour la trouver sur une carte, on peut suivre le Rhône et la Saône : Lyon se situe à l’endroit où ces deux cours d’eau se rencontrent. Se promener dans Lyon, c’est comme faire un voyage dans le temps… Le voyage commence en 43 avant Jésus-Christ : c’est l’année de la fondation de Lyon par un Romain, Lucius Munatius Plancus. Oh, pardon ! Pas de Lyon, mais de Lugdunum, puisqu’à l’époque, c’est son nom. Aujourd’hui, les ruines des théâtres, des thermes ou encore des aqueducs sont les derniers témoignages de l’importance de la ville à cette époque. La partie de la ville qu’on appelle aujourd’hui le Vieux-Lyon devient un centre religieux renommé. L’industrie de la soie, puis l’imprimerie rendent la ville riche. Aujourd’hui, une ambiance médiévale est encore présente dans les vieux quartiers, toujours très vivants et classés au patrimoine mondial de l’UNESCO. C’est aussi dans le Vieux- Lyon que se trouvent les fameux restaurants lyonnais (les bouchons), les passages entre les immeubles qui servent de raccourcis d’une rue à l’autre (les traboules), les immeubles des canuts (les anciens ouvriers de la soie), sans oublier les musées (comme celui de Guignol) et les maisons aux murs peints.",
+   "psg": "Lyon Lyon est une ville du sud-est de la France. Pour la trouver sur une carte, on peut suivre le Rhône et la Saône : Lyon se situe à l’endroit où ces deux cours d’eau se rencontrent. Se promener dans Lyon, c’est comme faire un voyage dans le temps… Le voyage commence en 43 avant Jésus-Christ : c’est l’année de la fondation de Lyon par un Romain, Lucius Munatius Plancus. Oh, pardon ! Pas de Lyon, mais de Lugdunum, puisqu’à l’époque, c’est son nom. Aujourd’hui, les ruines des théâtres, des thermes ou encore des aqueducs sont les derniers témoignages de l’importance de la ville à cette époque.\nLa partie de la ville qu’on appelle aujourd’hui le Vieux-Lyon devient un centre religieux renommé. L’industrie de la soie, puis l’imprimerie rendent la ville riche. Aujourd’hui, une ambiance médiévale est encore présente dans les vieux quartiers, toujours très vivants et classés au patrimoine mondial de l’UNESCO. C’est aussi dans le Vieux- Lyon que se trouvent les fameux restaurants lyonnais (les bouchons), les passages entre les immeubles qui servent de raccourcis d’une rue à l’autre (les traboules), les immeubles des canuts (les anciens ouvriers de la soie), sans oublier les musées (comme celui de Guignol) et les maisons aux murs peints.",
    "exp": "✅ (D) 文中解釋「les passages entre les immeubles qui servent de raccourcis d’une rue à l’autre (les traboules)」，traboule 是穿越建築物之間、作為街道捷徑的通道。\n❌ (A) 「un fleuve」（河流）是指隆河、索恩河，不是 traboule。\n❌ (B) 「un musée」（博物館）文中舉的是木偶 Guignol 博物館，不是 traboule。\n❌ (C) 「une ouvrière de la soie」（絲綢女工）對應的是 canuts（昔日絲綢工人），不是 traboule。\n📚 出處：法語閱讀測驗－里昂文化特色詞彙（traboules、bouchons、canuts）"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
     "régional de l’UNESCO"
    ],
    "a": 2,
-   "psg": "Lyon Lyon est une ville du sud-est de la France. Pour la trouver sur une carte, on peut suivre le Rhône et la Saône : Lyon se situe à l’endroit où ces deux cours d’eau se rencontrent. Se promener dans Lyon, c’est comme faire un voyage dans le temps… Le voyage commence en 43 avant Jésus-Christ : c’est l’année de la fondation de Lyon par un Romain, Lucius Munatius Plancus. Oh, pardon ! Pas de Lyon, mais de Lugdunum, puisqu’à l’époque, c’est son nom. Aujourd’hui, les ruines des théâtres, des thermes ou encore des aqueducs sont les derniers témoignages de l’importance de la ville à cette époque. La partie de la ville qu’on appelle aujourd’hui le Vieux-Lyon devient un centre religieux renommé. L’industrie de la soie, puis l’imprimerie rendent la ville riche. Aujourd’hui, une ambiance médiévale est encore présente dans les vieux quartiers, toujours très vivants et classés au patrimoine mondial de l’UNESCO. C’est aussi dans le Vieux- Lyon que se trouvent les fameux restaurants lyonnais (les bouchons), les passages entre les immeubles qui servent de raccourcis d’une rue à l’autre (les traboules), les immeubles des canuts (les anciens ouvriers de la soie), sans oublier les musées (comme celui de Guignol) et les maisons aux murs peints.",
+   "psg": "Lyon Lyon est une ville du sud-est de la France. Pour la trouver sur une carte, on peut suivre le Rhône et la Saône : Lyon se situe à l’endroit où ces deux cours d’eau se rencontrent. Se promener dans Lyon, c’est comme faire un voyage dans le temps… Le voyage commence en 43 avant Jésus-Christ : c’est l’année de la fondation de Lyon par un Romain, Lucius Munatius Plancus. Oh, pardon ! Pas de Lyon, mais de Lugdunum, puisqu’à l’époque, c’est son nom. Aujourd’hui, les ruines des théâtres, des thermes ou encore des aqueducs sont les derniers témoignages de l’importance de la ville à cette époque.\nLa partie de la ville qu’on appelle aujourd’hui le Vieux-Lyon devient un centre religieux renommé. L’industrie de la soie, puis l’imprimerie rendent la ville riche. Aujourd’hui, une ambiance médiévale est encore présente dans les vieux quartiers, toujours très vivants et classés au patrimoine mondial de l’UNESCO. C’est aussi dans le Vieux- Lyon que se trouvent les fameux restaurants lyonnais (les bouchons), les passages entre les immeubles qui servent de raccourcis d’une rue à l’autre (les traboules), les immeubles des canuts (les anciens ouvriers de la soie), sans oublier les musées (comme celui de Guignol) et les maisons aux murs peints.",
    "exp": "✅ (C) 文中說老里昂的舊街區「classés au patrimoine mondial de l’UNESCO」，即列入聯合國教科文組織「世界遺產」。\n❌ (A) 「communal」意為「市鎮級的」，UNESCO 不做市鎮級登錄。\n❌ (B) 「départemental」意為「省級的」，屬法國行政層級，與 UNESCO 無關。\n❌ (D) 「régional」意為「大區級的」，UNESCO 登錄的是世界遺產而非地區遺產。\n📚 出處：法語閱讀測驗－老里昂世界遺產（patrimoine mondial de l’UNESCO）"
   },
   {

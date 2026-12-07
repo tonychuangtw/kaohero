@@ -295,7 +295,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb026'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "若執行下列的 Python 程式碼，螢幕上的輸出結果依序為何？def func1():print(func2() + 1)print(\"1\")return 5def func2():print(\"2\")return (func3() + 2)def func3():print(\"3\")return 4def func4():print(func1())func4()",
+   "q": "若執行下列的 Python 程式碼，螢幕上的輸出結果依序為何？\ndef func1():\n   print(func2() + 1)\n   print(\"1\")\n   return 5\ndef func2():\n   print(\"2\")\n   return (func3() + 2)\ndef func3():\n   print(\"3\")\n   return 4\ndef func4():\n   print(func1())\nfunc4()",
    "o": [
     "23715",
     "35417",

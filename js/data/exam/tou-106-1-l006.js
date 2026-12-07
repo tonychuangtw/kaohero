@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "- Tu viens en vacances au ski avec nous cet hiver ?- Je ne sais pas si j’ai ＿＿＿ d’argent pour vous acccompagner. Je te donne ma réponse demain.",
+   "q": "- Tu viens en vacances au ski avec nous cet hiver ?\n- Je ne sais pas si j’ai ＿＿＿ d’argent pour vous acccompagner. Je te donne ma réponse demain.",
    "o": [
     "assez",
     "peu",
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "- Tu as des nouvelles de Pauline ?- Non, aucune depuis son départ. J’ai ＿＿＿ qu’il soit parti sans laisser d’adresse.",
+   "q": "- Tu as des nouvelles de Pauline ?\n- Non, aucune depuis son départ. J’ai ＿＿＿ qu’il soit parti sans laisser d’adresse.",
    "o": [
     "besoin",
     "envie",
@@ -746,7 +746,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "- Sophie a skié pendant les vacances. Elle est blessée en faisant du ski.- C’est grave ?",
+   "q": "- Sophie a skié pendant les vacances. Elle est blessée en faisant du ski.\n- C’est grave ?",
    "o": [
     "Elle a nagé.",
     "Elle est allée à la campagne.",
@@ -760,7 +760,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "- Tu connais un bon restaurant de poissons ?- ＿＿＿ qui est sur la place est excellent. C’est le plus connu de la ville.",
+   "q": "- Tu connais un bon restaurant de poissons ?\n- ＿＿＿ qui est sur la place est excellent. C’est le plus connu de la ville.",
    "o": [
     "Celle",
     "Celui",
@@ -830,7 +830,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "- Bonjour. Gendarmerie nationale. Vos papiers, s’il vous plaît.- Je les ai ＿＿＿ à la maison, monsieur l’agent.",
+   "q": "- Bonjour. Gendarmerie nationale. Vos papiers, s’il vous plaît.\n- Je les ai ＿＿＿ à la maison, monsieur l’agent.",
    "o": [
     "oublié",
     "oubliée",
@@ -914,7 +914,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "- Vous ne voulez pas aller au cinéma ?- Non, ça ne me ＿＿＿ rien.",
+   "q": "- Vous ne voulez pas aller au cinéma ?\n- Non, ça ne me ＿＿＿ rien.",
    "o": [
     "dit",
     "coûte",
@@ -928,7 +928,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "- Tu connais le prix de cet ordinateur ?- Oui, il coûte les yeux de la tête.« Coûter les yeux de la tête » signifie : ＿＿＿ .",
+   "q": "- Tu connais le prix de cet ordinateur ?\n- Oui, il coûte les yeux de la tête.\n« Coûter les yeux de la tête » signifie : ＿＿＿ .",
    "o": [
     "coûter assez cher",
     "coûter pas trop cher",
@@ -942,7 +942,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "- Docteur, ce médicament est bon pour ma gorge.- Tout à fait, ＿＿＿ ne le prenez pas en dehors des repas.",
+   "q": "- Docteur, ce médicament est bon pour ma gorge.\n- Tout à fait, ＿＿＿ ne le prenez pas en dehors des repas.",
    "o": [
     "par dessus",
     "par contre",
@@ -970,7 +970,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "- Qu’il ＿＿＿ beau ou mauvais, il adore courir.- Oui, c’est un amateur.",
+   "q": "- Qu’il ＿＿＿ beau ou mauvais, il adore courir.\n- Oui, c’est un amateur.",
    "o": [
     "fait",
     "fasse",
@@ -1012,7 +1012,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "- Tu parles l’italien ?- Oui, un peu, mais mon mari parle ＿＿＿ cette langue que moi.",
+   "q": "- Tu parles l’italien ?\n- Oui, un peu, mais mon mari parle ＿＿＿ cette langue que moi.",
    "o": [
     "meilleur",
     "mieux",
@@ -1093,7 +1093,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
     "mode de transport"
    ],
    "a": 1,
-   "psg": "Louer plutôt qu’acheter ! Les Français se tournent de plus en plus vers la location d’objets ou de services. Les spécialistes appellent cela l’économie de la fonctionnalité. Est-ce la fin de la propriété ? Un français sur deux souhaite consommer plus de produits par abonnement, selon une enquête IFOP. [...] 87% des Français considèrent que la consommation par abonnement est adaptée à la consommation de films, de livres et de produits culturels et de musique. Et les objets du quotidien connaissent la même évolution. Pourquoi acheter une voiture quand on habite dans une grande ville, où il existe beaucoup de transports en commun mais peu de parkings ? Pour 69% des Français, la location automobile a de l’avenir. L’idée séduit surtout les jeunes, les personnes aisées et ceux qui habitent en ville. Pour eux, la location a un sens écologique : à quoi sert de posséder un outil dont on se sert une fois par an si on peut le partager en louant ? Pour les couples aux revenus plus modestes, la location est davantage une question de nécessité. Elle permet d’éviter de demander un crédit à la consommation. [...] Des sites internet se spécialisent. Certains s’adressent aux jeunes parents qui doivent s’équiper d’un matériel à usage limité dans le temps comme la poussette ou le siège auto pour bébé. Ces sites sont utiles aussi pour ceux qui ne veulent pas avoir à transporter tout ce matériel volumineux sur la route des vacances et qui préfèrent pouvoir le louer pour juste une semaine ou deux. Un nouveau modèle économique est en marche !",
+   "psg": "Louer plutôt qu’acheter !\nLes Français se tournent de plus en plus vers la location d’objets ou de services. Les spécialistes appellent cela l’économie de la fonctionnalité.\nEst-ce la fin de la propriété ? Un français sur deux souhaite consommer plus de produits par abonnement, selon une enquête IFOP. [...] 87% des Français considèrent que la consommation par abonnement est adaptée à la consommation de films, de livres et de produits culturels et de musique.\nEt les objets du quotidien connaissent la même évolution. Pourquoi acheter une voiture quand on habite dans une grande ville, où il existe beaucoup de transports en commun mais peu de parkings ?\nPour 69% des Français, la location automobile a de l’avenir. L’idée séduit surtout les jeunes, les personnes aisées et ceux qui habitent en ville. Pour eux, la location a un sens écologique : à quoi sert de posséder un outil dont on se sert une fois par an si on peut le partager en louant ?\nPour les couples aux revenus plus modestes, la location est davantage une question de nécessité. Elle permet d’éviter de demander un crédit à la consommation. [...] Des sites internet se spécialisent. Certains s’adressent aux jeunes parents qui doivent s’équiper d’un matériel à usage limité dans le temps comme la poussette ou le siège auto pour bébé. Ces sites sont utiles aussi pour ceux qui ne veulent pas avoir à transporter tout ce matériel volumineux sur la route des vacances et qui préfèrent pouvoir le louer pour juste une semaine ou deux.\nUn nouveau modèle économique est en marche !",
    "exp": "✅ (B) 全文談法國人愈來愈傾向「租用而非購買」，即訂閱與租賃的「功能經濟」，文中直接用「consommer plus de produits par abonnement」「la consommation par abonnement」，主題是一種新的消費形式（forme de consommation）。\n❌ (A) façon de faire ses achats 是「購物方式」，但本文重點正是不買（louer plutôt qu’acheter），不是新的購買方法。\n❌ (C) manière d’être propriétaire 是「擁有財產的方式」，文中反而質疑「Est-ce la fin de la propriété ?」，主題是不擁有。\n❌ (D) mode de transport 是「交通方式」，汽車租賃只是文中的一個例子，不是全文主旨。\n📚 出處：法語閱讀測驗（主旨判斷：économie de la fonctionnalité 功能經濟）"
   },
   {
@@ -1108,7 +1108,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
     "ne souhaitent pas emprunter de l’argent"
    ],
    "a": 3,
-   "psg": "Louer plutôt qu’acheter ! Les Français se tournent de plus en plus vers la location d’objets ou de services. Les spécialistes appellent cela l’économie de la fonctionnalité. Est-ce la fin de la propriété ? Un français sur deux souhaite consommer plus de produits par abonnement, selon une enquête IFOP. [...] 87% des Français considèrent que la consommation par abonnement est adaptée à la consommation de films, de livres et de produits culturels et de musique. Et les objets du quotidien connaissent la même évolution. Pourquoi acheter une voiture quand on habite dans une grande ville, où il existe beaucoup de transports en commun mais peu de parkings ? Pour 69% des Français, la location automobile a de l’avenir. L’idée séduit surtout les jeunes, les personnes aisées et ceux qui habitent en ville. Pour eux, la location a un sens écologique : à quoi sert de posséder un outil dont on se sert une fois par an si on peut le partager en louant ? Pour les couples aux revenus plus modestes, la location est davantage une question de nécessité. Elle permet d’éviter de demander un crédit à la consommation. [...] Des sites internet se spécialisent. Certains s’adressent aux jeunes parents qui doivent s’équiper d’un matériel à usage limité dans le temps comme la poussette ou le siège auto pour bébé. Ces sites sont utiles aussi pour ceux qui ne veulent pas avoir à transporter tout ce matériel volumineux sur la route des vacances et qui préfèrent pouvoir le louer pour juste une semaine ou deux. Un nouveau modèle économique est en marche !",
+   "psg": "Louer plutôt qu’acheter !\nLes Français se tournent de plus en plus vers la location d’objets ou de services. Les spécialistes appellent cela l’économie de la fonctionnalité.\nEst-ce la fin de la propriété ? Un français sur deux souhaite consommer plus de produits par abonnement, selon une enquête IFOP. [...] 87% des Français considèrent que la consommation par abonnement est adaptée à la consommation de films, de livres et de produits culturels et de musique.\nEt les objets du quotidien connaissent la même évolution. Pourquoi acheter une voiture quand on habite dans une grande ville, où il existe beaucoup de transports en commun mais peu de parkings ?\nPour 69% des Français, la location automobile a de l’avenir. L’idée séduit surtout les jeunes, les personnes aisées et ceux qui habitent en ville. Pour eux, la location a un sens écologique : à quoi sert de posséder un outil dont on se sert une fois par an si on peut le partager en louant ?\nPour les couples aux revenus plus modestes, la location est davantage une question de nécessité. Elle permet d’éviter de demander un crédit à la consommation. [...] Des sites internet se spécialisent. Certains s’adressent aux jeunes parents qui doivent s’équiper d’un matériel à usage limité dans le temps comme la poussette ou le siège auto pour bébé. Ces sites sont utiles aussi pour ceux qui ne veulent pas avoir à transporter tout ce matériel volumineux sur la route des vacances et qui préfèrent pouvoir le louer pour juste une semaine ou deux.\nUn nouveau modèle économique est en marche !",
    "exp": "✅ (D) 文中說收入較低的伴侶租東西是出於必要：「Elle permet d’éviter de demander un crédit à la consommation」，即租用可以避免申請消費貸款，也就是不想借錢（ne souhaitent pas emprunter de l’argent）。\n❌ (A)「喜歡經常更換物品」，文中未提到此動機。\n❌ (B)「受網路消費之苦」，文中沒有此說法，網站反而是提供租賃服務的管道。\n❌ (C)「喜歡分享消費品的理念」，文中這是年輕人、富裕者與都市居民的環保理由，不是收入較低者的原因。\n📚 出處：法語閱讀測驗（細節理解：crédit à la consommation 消費貸款、emprunter 借錢）"
   },
   {
@@ -1123,7 +1123,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
     "une table"
    ],
    "a": 3,
-   "psg": "Louer plutôt qu’acheter ! Les Français se tournent de plus en plus vers la location d’objets ou de services. Les spécialistes appellent cela l’économie de la fonctionnalité. Est-ce la fin de la propriété ? Un français sur deux souhaite consommer plus de produits par abonnement, selon une enquête IFOP. [...] 87% des Français considèrent que la consommation par abonnement est adaptée à la consommation de films, de livres et de produits culturels et de musique. Et les objets du quotidien connaissent la même évolution. Pourquoi acheter une voiture quand on habite dans une grande ville, où il existe beaucoup de transports en commun mais peu de parkings ? Pour 69% des Français, la location automobile a de l’avenir. L’idée séduit surtout les jeunes, les personnes aisées et ceux qui habitent en ville. Pour eux, la location a un sens écologique : à quoi sert de posséder un outil dont on se sert une fois par an si on peut le partager en louant ? Pour les couples aux revenus plus modestes, la location est davantage une question de nécessité. Elle permet d’éviter de demander un crédit à la consommation. [...] Des sites internet se spécialisent. Certains s’adressent aux jeunes parents qui doivent s’équiper d’un matériel à usage limité dans le temps comme la poussette ou le siège auto pour bébé. Ces sites sont utiles aussi pour ceux qui ne veulent pas avoir à transporter tout ce matériel volumineux sur la route des vacances et qui préfèrent pouvoir le louer pour juste une semaine ou deux. Un nouveau modèle économique est en marche !",
+   "psg": "Louer plutôt qu’acheter !\nLes Français se tournent de plus en plus vers la location d’objets ou de services. Les spécialistes appellent cela l’économie de la fonctionnalité.\nEst-ce la fin de la propriété ? Un français sur deux souhaite consommer plus de produits par abonnement, selon une enquête IFOP. [...] 87% des Français considèrent que la consommation par abonnement est adaptée à la consommation de films, de livres et de produits culturels et de musique.\nEt les objets du quotidien connaissent la même évolution. Pourquoi acheter une voiture quand on habite dans une grande ville, où il existe beaucoup de transports en commun mais peu de parkings ?\nPour 69% des Français, la location automobile a de l’avenir. L’idée séduit surtout les jeunes, les personnes aisées et ceux qui habitent en ville. Pour eux, la location a un sens écologique : à quoi sert de posséder un outil dont on se sert une fois par an si on peut le partager en louant ?\nPour les couples aux revenus plus modestes, la location est davantage une question de nécessité. Elle permet d’éviter de demander un crédit à la consommation. [...] Des sites internet se spécialisent. Certains s’adressent aux jeunes parents qui doivent s’équiper d’un matériel à usage limité dans le temps comme la poussette ou le siège auto pour bébé. Ces sites sont utiles aussi pour ceux qui ne veulent pas avoir à transporter tout ce matériel volumineux sur la route des vacances et qui préfèrent pouvoir le louer pour juste une semaine ou deux.\nUn nouveau modèle économique est en marche !",
    "exp": "✅ (D) 文中提到的租用對象有影片、書籍、音樂等文化產品，汽車，以及推車、嬰兒汽車座椅等育兒用品，完全沒有提到桌子（une table），因此法國人「並未開始租用」的是桌子。\n❌ (A) 文中說 69% 的法國人認為汽車租賃有前景，屬於租用對象。\n❌ (B) 文中提到專門網站出租嬰兒推車、汽車座椅等育兒器材給年輕父母。\n❌ (C) 87% 的法國人認為訂閱制適合電影、書籍與音樂等文化產品。\n📚 出處：法語閱讀測驗（細節理解：se mettre à + 原形動詞「開始做」）"
   },
   {
@@ -1138,7 +1138,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
     "a un intérêt pour les gens qui habitent à la campagne."
    ],
    "a": 2,
-   "psg": "Louer plutôt qu’acheter ! Les Français se tournent de plus en plus vers la location d’objets ou de services. Les spécialistes appellent cela l’économie de la fonctionnalité. Est-ce la fin de la propriété ? Un français sur deux souhaite consommer plus de produits par abonnement, selon une enquête IFOP. [...] 87% des Français considèrent que la consommation par abonnement est adaptée à la consommation de films, de livres et de produits culturels et de musique. Et les objets du quotidien connaissent la même évolution. Pourquoi acheter une voiture quand on habite dans une grande ville, où il existe beaucoup de transports en commun mais peu de parkings ? Pour 69% des Français, la location automobile a de l’avenir. L’idée séduit surtout les jeunes, les personnes aisées et ceux qui habitent en ville. Pour eux, la location a un sens écologique : à quoi sert de posséder un outil dont on se sert une fois par an si on peut le partager en louant ? Pour les couples aux revenus plus modestes, la location est davantage une question de nécessité. Elle permet d’éviter de demander un crédit à la consommation. [...] Des sites internet se spécialisent. Certains s’adressent aux jeunes parents qui doivent s’équiper d’un matériel à usage limité dans le temps comme la poussette ou le siège auto pour bébé. Ces sites sont utiles aussi pour ceux qui ne veulent pas avoir à transporter tout ce matériel volumineux sur la route des vacances et qui préfèrent pouvoir le louer pour juste une semaine ou deux. Un nouveau modèle économique est en marche !",
+   "psg": "Louer plutôt qu’acheter !\nLes Français se tournent de plus en plus vers la location d’objets ou de services. Les spécialistes appellent cela l’économie de la fonctionnalité.\nEst-ce la fin de la propriété ? Un français sur deux souhaite consommer plus de produits par abonnement, selon une enquête IFOP. [...] 87% des Français considèrent que la consommation par abonnement est adaptée à la consommation de films, de livres et de produits culturels et de musique.\nEt les objets du quotidien connaissent la même évolution. Pourquoi acheter une voiture quand on habite dans une grande ville, où il existe beaucoup de transports en commun mais peu de parkings ?\nPour 69% des Français, la location automobile a de l’avenir. L’idée séduit surtout les jeunes, les personnes aisées et ceux qui habitent en ville. Pour eux, la location a un sens écologique : à quoi sert de posséder un outil dont on se sert une fois par an si on peut le partager en louant ?\nPour les couples aux revenus plus modestes, la location est davantage une question de nécessité. Elle permet d’éviter de demander un crédit à la consommation. [...] Des sites internet se spécialisent. Certains s’adressent aux jeunes parents qui doivent s’équiper d’un matériel à usage limité dans le temps comme la poussette ou le siège auto pour bébé. Ces sites sont utiles aussi pour ceux qui ne veulent pas avoir à transporter tout ce matériel volumineux sur la route des vacances et qui préfèrent pouvoir le louer pour juste une semaine ou deux.\nUn nouveau modèle économique est en marche !",
    "exp": "✅ (C) 文中寫「Pour 69% des Français, la location automobile a de l’avenir」，多數法國人看好汽車租賃，可見這種新模式有利於租車。\n❌ (A) 文中說租用對年輕人等族群具有環保意義（un sens écologique），並非危害環境。\n❌ (B) 文中是說網站出租育兒器材給年輕父母，讓他們不必購買，與「鼓勵購買」相反；且此句文法也應為 encourage les jeunes parents à acheter。\n❌ (D) 文中說此概念特別吸引住在城市（en ville）的人，因為大城市大眾運輸多、停車位少，並非住在鄉下的人。\n📚 出處：法語閱讀測驗（細節理解：la location automobile a de l’avenir 汽車租賃有前景）"
   }
  ]

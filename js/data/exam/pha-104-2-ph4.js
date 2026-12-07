@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "醫師開立化療處方：Paclitaxel 260 mg in 0.9% NaCl 500 mL IV infusion over 180 minutes，依序回答下列三題。調製前藥師無須確認下列何項資訊？",
+   "q": "醫師開立化療處方：Paclitaxel 260 mg in 0.9% NaCl 500 mL IV infusion over 180 minutes，依序回答下列三題。\n調製前藥師無須確認下列何項資訊？",
    "o": [
     "醫師是否開立預防噁心嘔吐的藥品",
     "醫師是否開立口服ranitidine 150 mg於6小時前給藥",

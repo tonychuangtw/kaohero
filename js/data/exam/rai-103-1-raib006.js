@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "將下列五個整數依下列步驟排序的演算法為何？原始資料序 66 25 12 22 11第一次比序並交換位置後 11 25 12 22 66第二次比序並交換位置後 11 12 25 22 66第三次比序並交換位置後 11 12 22 25 66第四次比序並交換位置後 11 12 22 25 66",
+   "q": "將下列五個整數依下列步驟排序的演算法為何？\n原始資料序 66 25 12 22 11\n第一次比序並交換位置後 11 25 12 22 66\n第二次比序並交換位置後 11 12 25 22 66\n第三次比序並交換位置後 11 12 22 25 66\n第四次比序並交換位置後 11 12 22 25 66",
    "o": [
     "氣泡排序法（bubble sort）",
     "選擇排序法（selection sort）",
@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式碼執行後輸出為何？int i=1,j=3,*p,*q;p=&i;q=&j;(*p)++;*q=*p;printf(“%d”,j);",
+   "q": "下列 C 語言程式碼執行後輸出為何？\nint i=1,j=3,*p,*q;\np=&i;\nq=&j;\n(*p)++;\n*q=*p;\nprintf(“%d”,j);",
    "o": [
     "1",
     "2",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "在下列的 C 程式片段中，定義了一個結構和一個副程式：struct node {int data;struct node *next;};……void unknown(struct node *x, int value) {struct node *y = malloc(sizeof(struct node)); y ->data = value;y ->next = x;x = y;}假設指標 p 指向一個以 struct node 建立起來的鏈結串列（linked list），且 node 內的 data 值依序為 1、2、3。則若執行完 unknown(p, 4)後，指標 p 指向的鏈結串列其 node 內的 data 值依序為何？",
+   "q": "在下列的 C 程式片段中，定義了一個結構和一個副程式：\n struct node {\n      int data;\n      struct node *next;\n };\n ……\n void unknown(struct node *x, int value) {\n      struct node *y = malloc(sizeof(struct node));\n      y ->data = value;\n      y ->next = x;\n      x = y;\n }\n假設指標 p 指向一個以 struct node 建立起來的鏈結串列（linked list），且 node 內的 data 值依序為 1、2、3。則若執行完 unknown(p, 4)後，指標 p 指向的鏈結串列其 node 內的 data 值依序為何？",
    "o": [
     "1、2、3、4",
     "1、2、3",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C++語言撰寫的程式執行後的輸出為何？#include <iostream>using namespace std;class P{public:P() { cout << ‘P’; }};class Q{public:Q(P p) { p_=p; }private:P p_;};int main(){P p;Q q(p);return 0;}",
+   "q": "下列以 C++語言撰寫的程式執行後的輸出為何？\n#include <iostream>\nusing namespace std;\nclass P\n{\npublic:\n   P() { cout << ‘P’; }\n};\nclass Q\n{\npublic:\n   Q(P p) { p_=p; }\nprivate:\n   P p_;\n};\nint main()\n{\n    P p;\n    Q q(p);\n    return 0;\n}",
    "o": [
     "P",
     "PP",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C 語言撰寫之程式，執行後會輸出什麼結果？#include <stdio. h>#include <iostream>main(){int x=5;int s=0;while( x>0 );{x--;s=s+x;}printf(“%d”, s);system(“PAUSE”);}",
+   "q": "下列以 C 語言撰寫之程式，執行後會輸出什麼結果？\n#include <stdio. h>\n#include <iostream>\nmain()\n{\n   int x=5;\n    int s=0;\n    while( x>0 );\n   {\n     x--;\n     s=s+x;\n   }\n   printf(“%d”, s);\n   system(“PAUSE”);\n}",
    "o": [
     "20",
     "15",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式後，產生的輸出為何？#include<stdio.h>int main(){int x=20;int y=15;if (x > 10){y=y+x;}else if(y > 10){y+=1;}else if(y > 30){x+=10;}else {x=y;}printf(“%d,%d”,x,y);}",
+   "q": "執行下列 C 程式後，產生的輸出為何？\n#include<stdio.h>\nint main()\n{\n   int x=20;\n   int y=15;\n   if (x > 10){\n     y=y+x;\n   }\n   else if(y > 10){\n     y+=1;\n   }\n   else if(y > 30){\n     x+=10;\n   }\n   else {\n     x=y;\n   }\n   printf(“%d,%d”,x,y);\n}",
    "o": [
     "30, 36",
     "15, 15",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列的 Java 語言程式執行後輸出為何？import java.lang.*;class test{public static void main (String[] argv){int x=0;try{int a=15-60/4;x++;}catch (ArithmeticException e){x++;}catch (Exception e){x++;}finally{x++;}System.out.println(x);}}",
+   "q": "下列的 Java 語言程式執行後輸出為何？\nimport java.lang.*;\nclass test\n{\npublic static void main (String[] argv)\n{\n   int x=0;\n   try\n   {\n    int a=15-60/4;\n    x++;\n   }\n   catch (ArithmeticException e)\n   {\n    x++;\n   }\n   catch (Exception e)\n   {\n    x++;\n   }\n   finally\n   {\n    x++;\n   }\n   System.out.println(x);\n}\n}",
    "o": [
     "1",
     "2",

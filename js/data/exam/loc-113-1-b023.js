@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 函式為實作何種排序法？void sort(long list[], long n){long c, d, t;for (c = 0 ; c < ( n - 1 ); c++){for (d = 0 ; d < n - c - 1; d++){if (list[d] > list[d+1]){t = list[d];list[d] = list[d+1];list[d+1] = t;}}}}",
+   "q": "下列 C 函式為實作何種排序法？\nvoid sort(long list[], long n)\n{\n  long c, d, t;\n  for (c = 0 ; c < ( n - 1 ); c++)\n  {\n   for (d = 0 ; d < n - c - 1; d++)\n   {\n     if (list[d] > list[d+1])\n     {\n      t = list[d];\n      list[d] = list[d+1];\n      list[d+1] = t;\n     }\n   }\n  }\n}",
    "o": [
     "合併排序（Merge sort）",
     "快速排序（Quick sort）",
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "以 C 語言撰寫的程式片段如下，執行的結果為何？int a=8;a=a>>2;printf(\"a=%d\\n\", a);",
+   "q": "以 C 語言撰寫的程式片段如下，執行的結果為何？\nint a=8;\na=a>>2;\nprintf(\"a=%d\\n\", a);",
    "o": [
     "a=8",
     "a=6",
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 指令的輸出為何？short s = 32768/2;printf(\"%hd %hd\", s<<1, s<<2);",
+   "q": "下列 C 指令的輸出為何？\nshort s = 32768/2;\nprintf(\"%hd %hd\", s<<1, s<<2);",
    "o": [
     "-32768 0",
     "32768 65536",
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "考慮下列 C 語言程式的宣告union allType {char character;int integer;float real;double doubleNum;};如果 sizeof(char) 是 1, sizeof(int) 是 4, sizeof(float) 是 4, sizeof(double) 是 8, sizeof(allType) 是多少？",
+   "q": "考慮下列 C 語言程式的宣告\nunion allType {\n    char character;\n    int integer;\n    float real;\n    double doubleNum;\n    };\n如果 sizeof(char) 是 1, sizeof(int) 是 4, sizeof(float) 是 4, sizeof(double) 是 8, sizeof(allType) 是多少？",
    "o": [
     "8",
     "16",
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++ 程式碼後，螢幕印出的數字為何？int f(int x){if(x%2==0) return 2*x;return x+1;}int main( ) {cout<< f(f(f(2)+f(3))) <<endl; return 0;}",
+   "q": "執行下列 C++ 程式碼後，螢幕印出的數字為何？\nint f(int x){\n     if(x%2==0) return 2*x;\n     return x+1;\n}\nint main( ) {\n     cout<< f(f(f(2)+f(3))) <<endl;\n     return 0;\n}",
    "o": [
     "21",
     "24",
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++ 程式碼後，螢幕印出的數字為何？int f(int m){static int n=0;n++;return (m+n);}int main( ) {cout << f(f(f(3))) << endl; return 0;}",
+   "q": "執行下列 C++ 程式碼後，螢幕印出的數字為何？\nint f(int m){\n    static int n=0;\n     n++;\n    return (m+n);\n}\nint main( ) {\n     cout << f(f(f(3))) << endl;\n     return 0;\n}",
    "o": [
     "7",
     "8",
@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "C 函數 bar()的執行，產生下列何輸出結果？void bar(void) {int i, j;for ( i = 0 ; i < 5 ; i++ ) {for ( j = 0 ; j < i+1 ; j ++) printf(\"*\");printf(\" \");}}",
+   "q": "C 函數 bar()的執行，產生下列何輸出結果？\nvoid bar(void) {\n int i, j;\n for ( i = 0 ; i < 5 ; i++ ) {\n  for ( j = 0 ; j < i+1 ; j ++) printf(\"*\");\n  printf(\" \");\n }\n}",
    "o": [
     "***** ***** ***** ***** *****",
     "***** **** *** ** *",
@@ -444,7 +444,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "給定以下類別定義：class A{public:f() { cout << \"$$$\"; }A() { cout << \":::\" ; }A(int a) { cout << \"***\" ; }private:};若在 main()中執行以下指令，則將產生的輸出為何？A *p=new A;A v(1);v.f();p->f();",
+   "q": "給定以下類別定義：\nclass A\n{\n  public:\n      f() { cout << \"$$$\"; }\n      A() { cout << \":::\" ; }\n      A(int a) { cout << \"***\" ; }\n  private:\n};\n若在 main()中執行以下指令，則將產生的輸出為何？\n  A *p=new A;\n  A v(1);\n  v.f();\n  p->f();",
    "o": [
     "$$$$$$",
     ":::***$$$$$$",
@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++ 程式碼後，螢幕印出的數字為何？int main( ) {int A[3][4]={2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24};int *p1=A[1];int *p2;p2=p1+4;cout<< *p2 <<endl;return 0;}",
+   "q": "執行下列 C++ 程式碼後，螢幕印出的數字為何？\nint main( ) {\n     int A[3][4]={2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24};\n     int *p1=A[1];\n     int *p2;\n     p2=p1+4;\n     cout<< *p2 <<endl;\n     return 0;\n}",
    "o": [
     "14",
     "16",

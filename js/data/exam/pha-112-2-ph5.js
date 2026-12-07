@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "歐女士70歲，罹患乳癌第三B期。治療過程如下：docetaxel+ cisplatin（DC）× 4 cycles後，進行乳房切除手術，之後接受doxorubicin + cyclophosphamide followed by docetaxel and trastuzumab（AC→TH）；estrogen receptor (+)。依序回答下列三題。歐女士所接受的DC藥品組合屬於下列何種治療？其目的為何？",
+   "q": "歐女士70歲，罹患乳癌第三B期。治療過程如下：docetaxel+ cisplatin（DC）× 4 cycles後，進行乳房切除手術，之後接受doxorubicin + cyclophosphamide followed by docetaxel and trastuzumab（AC→TH）；estrogen receptor (+)。依序回答下列三題。\n歐女士所接受的DC藥品組合屬於下列何種治療？其目的為何？",
    "o": [
     "neoadjuvant，目的只為縮小腫瘤",
     "neoadjuvant，目的同時為縮小腫瘤及清除micrometastases",

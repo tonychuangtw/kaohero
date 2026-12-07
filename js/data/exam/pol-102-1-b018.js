@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Coast guard: Where is your current position? Answer: ＿＿＿",
+   "q": "Coast guard: Where is your current position?\nAnswer: ＿＿＿",
    "o": [
     "Longitude 121 36 E Latitude 25 17 N",
     "Latitude 121 36 E Longitude 25 17 N",

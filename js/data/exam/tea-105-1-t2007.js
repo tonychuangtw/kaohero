@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tea-105-1-t2007'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "小雅：「我要小咪當小 baby，她都不肯！」媽媽：「那你為什麼不當小 baby？你應該和小咪做好朋友。」依據伯恩(E. Berne)的溝通分析理論(transactional analysis)，上述小雅和母親的對話屬於下列哪一種 PAC 的溝通類別？",
+   "q": "小雅：「我要小咪當小 baby，她都不肯！」\n媽媽：「那你為什麼不當小 baby？你應該和小咪做好朋友。」\n依據伯恩(E. Berne)的溝通分析理論(transactional analysis)，上述小雅和母親的對話屬於下列哪一種 PAC 的溝通類別？",
    "o": [
     "曖昧溝通(ulterior transaction)",
     "交叉溝通(crossed transaction)",

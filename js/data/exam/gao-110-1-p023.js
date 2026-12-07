@@ -34,7 +34,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列程式將新增幾個 process（不含原 process）？main (){fork ();fork ();}",
+   "q": "下列程式將新增幾個 process（不含原 process）？\nmain ()\n{\n    fork ();\n    fork ();\n}",
    "o": [
     "2",
     "3",
@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "A 和 B 皆是有 100 個元素的一維陣列，且每個元素中的數字皆以 32 位元（Bits）存放。在執行下列迴圈運算後，需要多少記憶體空間才能將陣列 A 完整存放？for（i=0~99）A[i]=A[i]+B[i]",
+   "q": "A 和 B 皆是有 100 個元素的一維陣列，且每個元素中的數字皆以 32 位元（Bits）存放。在執行下列迴圈運算後，需要多少記憶體空間才能將陣列 A 完整存放？\nfor（i=0~99）\nA[i]=A[i]+B[i]",
    "o": [
     "400 個位元組（Bytes）",
     "800 個位元組（Bytes）",
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "執行以下的 C 程式，結果為下列何者？#include <stdio.h>int main() {int data[]= {10, 20, 30, 40};int *ptr = data;printf(\"%d:%d-\", data[0], *ptr); ptr++;printf(\"%d:%d\", data[0], *ptr);}",
+   "q": "執行以下的 C 程式，結果為下列何者？\n#include <stdio.h>\nint main() {\n    int data[]= {10, 20, 30, 40};\n    int *ptr = data;\n    printf(\"%d:%d-\", data[0], *ptr);\n    ptr++;\n    printf(\"%d:%d\", data[0], *ptr);\n}",
    "o": [
     "10:10-10:10",
     "10:10-10:11",
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，會輸出幾個'$'？int main() {int i=0, j=0;do{j=0;do{if(i != j) cout<<'$';j++;}while(j < 5);i++;}while(i < 5);return 0;}",
+   "q": "執行下列 C++程式碼後，會輸出幾個'$'？\nint main() {\n    int i=0, j=0;\n    do{\n        j=0;\n        do{\n           if(i != j) cout<<'$';\n           j++;\n        }while(j < 5);\n        i++;\n    }while(i < 5);\n    return 0;\n}",
    "o": [
     "15",
     "20",
@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列 C++的部分程式碼，會產生何種問題？int *p1=new int;int *p2=new int;*p2 = 40;p1 = p2;delete p2;",
+   "q": "下列 C++的部分程式碼，會產生何種問題？\nint *p1=new int;\nint *p2=new int;\n*p2 = 40;\np1 = p2;\ndelete p2;",
    "o": [
     "程式語法的錯誤",
     "資料型態不相容的錯誤",
@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行以下的 C 程式，並輸入“aabbccd”，程式的輸出為何？#include <stdio.h>int main() {char token;int n=0;for (token=getchar(); token!='d'; token=getchar()){if (token=='a' || token == 'b') continue;n++;}printf(\"%d\", n);}",
+   "q": "執行以下的 C 程式，並輸入“aabbccd”，程式的輸出為何？\n#include <stdio.h>\nint main() {\n    char token;\n    int n=0;\n    for (token=getchar(); token!='d'; token=getchar()){if (token=='a' || token == 'b')\n                  continue;\n           n++;\n    }\n    printf(\"%d\", n);\n}",
    "o": [
     "2",
     "4",
@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式，執行的結果？#include <stdio.h>int main(void) {int i = 7;if (i < 10) i = 2;else if(i < 5) i = 6;else i++;printf(\"%d\", i);return 0; }",
+   "q": "下列 C 程式，執行的結果？\n#include <stdio.h>\nint main(void) {\n  int i = 7;\n  if (i < 10) i = 2;\n  else if(i < 5) i = 6;\n  else i++;\n  printf(\"%d\", i);\n  return 0;\n}",
    "o": [
     "8",
     "6",
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 指令會輸出什麼？unsigned short i = 2, j = 1, k = 0;printf(\"%hd\", ~i&j^k);",
+   "q": "執行下列 C 指令會輸出什麼？\nunsigned short i = 2, j = 1, k = 0;\nprintf(\"%hd\", ~i&j^k);",
    "o": [
     "0",
     "1",
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列所定義之 C 語言的字串變數 s,char s[] = \"Computer\", *p; for (p = s; *p; p++)--*p;puts(s);經過上述處理後將輸出何者？",
+   "q": "下列所定義之 C 語言的字串變數 s,\nchar s[] = \"Computer\", *p;\nfor (p = s; *p; p++)\n  --*p;\nputs(s);\n經過上述處理後將輸出何者？",
    "o": [
     "Computer",
     "retupmoc",
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式語言的指令執行完之後，會產生什麼輸出？int i=1,j=1;while (i<100){i*=j++;}printf(\"i=%d, j=%d\", i,j);",
+   "q": "下列 C 程式語言的指令執行完之後，會產生什麼輸出？\nint i=1,j=1;\nwhile (i<100)\n{\n       i*=j++;\n }\nprintf(\"i=%d, j=%d\", i,j);",
    "o": [
     "i=120, j=5",
     "i=120, j=6",
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下 C++程式碼片段，則變數「sentence2」的值，為下列那個字串？#include <iostream>using namespace std;int main(){string sentence1 = \"I love Taiwan\" ;string sentence2 = sentence1.substr(4, 5);/* 以下省略 */}",
+   "q": "若執行以下 C++程式碼片段，則變數「sentence2」的值，為下列那個字串？\n#include <iostream>\nusing namespace std;\nint main(){\n          string sentence1 = \"I love Taiwan\" ;\n          string sentence2 = sentence1.substr(4, 5);\n         /* 以下省略 */\n}",
    "o": [
     "“ov”",
     "“ve”",

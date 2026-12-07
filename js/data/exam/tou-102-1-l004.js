@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "A: How often do you eat out?B: ＿＿＿",
+   "q": "A: How often do you eat out?\nB: ＿＿＿",
    "o": [
     "Five times a week.",
     "For thirty minutes.",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A: Sir, you just triggered the security alarm. Are you carrying any metal item?B: ＿＿＿",
+   "q": "A: Sir, you just triggered the security alarm. Are you carrying any metal item?\nB: ＿＿＿",
    "o": [
     "No, I have emptied all my coins from my pockets.",
     "No, I didn’t pull the trigger.",
@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I have made a reservation for a suite overnight. Clerk: Yes, we have your reservation right here. Would you please fill out this ＿＿＿ form and show me your ID?",
+   "q": "Guest: I have made a reservation for a suite overnight.\nClerk: Yes, we have your reservation right here. Would you please fill out this ＿＿＿ form and show me your ID?",
    "o": [
     "reimbursement",
     "registration",
@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Client: Are there any direct flights to Paris? Clerk: No, you would have to ＿＿＿ in Amsterdam.",
+   "q": "Client: Are there any direct flights to Paris?\nClerk: No, you would have to ＿＿＿ in Amsterdam.",
    "o": [
     "transfer",
     "transport",
@@ -962,7 +962,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Client: Could you give us a table ＿＿＿ ?Waiter: Certainly. Follow me, please.",
+   "q": "Client: Could you give us a table ＿＿＿ ?\nWaiter: Certainly. Follow me, please.",
    "o": [
     "with the window",
     "to the window",
@@ -1096,7 +1096,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
     "A comparison between Mount Rushmore and the Statue of Liberty."
    ],
    "a": 0,
-   "psg": "Mount Rushmore is perhaps one of North America’s most distinguished and famous landmarks, right after the Statue of Liberty. It features the busts of four U.S. Presidents, Washington, Jefferson, Lincoln and Roosevelt. This place has an interesting story. First, a New York lawyer named Charles E. Rushmore visited the Black Hills in 1885. He asked a local the name of the granite mountain before them. Since the peak had no name, the man replied humorously, “Mount Rushmore.” The name has never been changed since! In 1923 state historian Doane Robinson suggested carving some giant statues in South Dakota’s Black Hills. However, the formations chosen, known as the Needles, were too fragile, and the sculptor, Mr. Gutzon Borglum, decided to use the granite mountain instead. Born in a family of Danish Mormons in Idaho in 1867, Borglum studied art in Paris and enjoyed moderate fame as a sculptor after remodeling the torch for the Statue of Liberty. Borglum chose the presidents “in commemoration of the foundation, preservation and continental expansion of the United States.” President Calvin Coolidge dedicated the memorial in 1927. At this very moment, near this mountain, there is another colossal monument 【in progress】: the Crazy Horse Memorial, to honor this courageous Indian leader. In this way, history is preserved, as big as the heritage is, to be shared with everyone in an attractive way.",
+   "psg": "Mount Rushmore is perhaps one of North America’s most distinguished and famous landmarks, right after the Statue of Liberty. It features the busts of four U.S. Presidents, Washington, Jefferson, Lincoln and Roosevelt.\nThis place has an interesting story. First, a New York lawyer named Charles E. Rushmore visited the Black Hills in 1885. He asked a local the name of the granite mountain before them. Since the peak had no name, the man replied humorously, “Mount Rushmore.” The name has never been changed since! In 1923 state historian Doane Robinson suggested carving some giant statues in South Dakota’s Black Hills. However, the formations chosen, known as the Needles, were too fragile, and the sculptor, Mr. Gutzon Borglum, decided to use the granite mountain instead. Born in a family of Danish Mormons in Idaho in 1867, Borglum studied art in Paris and enjoyed moderate fame as a sculptor after remodeling the torch for the Statue of Liberty. Borglum chose the presidents “in commemoration of the foundation, preservation and continental expansion of the United States.” President Calvin Coolidge dedicated the memorial in 1927. At this very moment, near this mountain, there is another colossal monument 【in progress】: the Crazy Horse Memorial, to honor this courageous Indian leader. In this way, history is preserved, as big as the heritage is, to be shared with everyone in an attractive way.",
    "exp": "✅ (A) 第二段從 1885 年 Rushmore 律師命名山峰、1923 年 Robinson 提議雕刻、Borglum 改用花崗岩山，到 1927 年 Coolidge 總統主持落成，主要在講拉什莫爾山的歷史由來。\n❌ (B) 文中雖提到花崗岩與 Needles 太脆弱，但只是歷史敘述的細節，並非介紹地理特徵。\n❌ (C) 附近景點 Crazy Horse Memorial 出現在最後一段，不是第二段。\n❌ (D) 自由女神像只在開頭用來比較知名度，第二段並未比較兩者。\n📚 出處：英語閱讀測驗、段落主旨題"
   },
   {
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
     "It gives more fun to the tourists."
    ],
    "a": 2,
-   "psg": "Mount Rushmore is perhaps one of North America’s most distinguished and famous landmarks, right after the Statue of Liberty. It features the busts of four U.S. Presidents, Washington, Jefferson, Lincoln and Roosevelt. This place has an interesting story. First, a New York lawyer named Charles E. Rushmore visited the Black Hills in 1885. He asked a local the name of the granite mountain before them. Since the peak had no name, the man replied humorously, “Mount Rushmore.” The name has never been changed since! In 1923 state historian Doane Robinson suggested carving some giant statues in South Dakota’s Black Hills. However, the formations chosen, known as the Needles, were too fragile, and the sculptor, Mr. Gutzon Borglum, decided to use the granite mountain instead. Born in a family of Danish Mormons in Idaho in 1867, Borglum studied art in Paris and enjoyed moderate fame as a sculptor after remodeling the torch for the Statue of Liberty. Borglum chose the presidents “in commemoration of the foundation, preservation and continental expansion of the United States.” President Calvin Coolidge dedicated the memorial in 1927. At this very moment, near this mountain, there is another colossal monument 【in progress】: the Crazy Horse Memorial, to honor this courageous Indian leader. In this way, history is preserved, as big as the heritage is, to be shared with everyone in an attractive way.",
+   "psg": "Mount Rushmore is perhaps one of North America’s most distinguished and famous landmarks, right after the Statue of Liberty. It features the busts of four U.S. Presidents, Washington, Jefferson, Lincoln and Roosevelt.\nThis place has an interesting story. First, a New York lawyer named Charles E. Rushmore visited the Black Hills in 1885. He asked a local the name of the granite mountain before them. Since the peak had no name, the man replied humorously, “Mount Rushmore.” The name has never been changed since! In 1923 state historian Doane Robinson suggested carving some giant statues in South Dakota’s Black Hills. However, the formations chosen, known as the Needles, were too fragile, and the sculptor, Mr. Gutzon Borglum, decided to use the granite mountain instead. Born in a family of Danish Mormons in Idaho in 1867, Borglum studied art in Paris and enjoyed moderate fame as a sculptor after remodeling the torch for the Statue of Liberty. Borglum chose the presidents “in commemoration of the foundation, preservation and continental expansion of the United States.” President Calvin Coolidge dedicated the memorial in 1927. At this very moment, near this mountain, there is another colossal monument 【in progress】: the Crazy Horse Memorial, to honor this courageous Indian leader. In this way, history is preserved, as big as the heritage is, to be shared with everyone in an attractive way.",
    "exp": "✅ (C) in progress 意為「進行中」，another colossal monument in progress 指另一座巨型紀念碑「正在興建中」，即仍在施工。\n❌ (A) in progress 只表示進度狀態，文中並未比較優劣。\n❌ (B) 文中沒有提到要改成印地安名稱，Crazy Horse 本身就是印地安領袖之名。\n❌ (D) 文中沒有說它給遊客更多樂趣，與 in progress 的意思無關。\n📚 出處：英語閱讀測驗、片語字義推論（in progress）"
   },
   {
@@ -1126,7 +1126,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
     "was a sculptor from France"
    ],
    "a": 2,
-   "psg": "Mount Rushmore is perhaps one of North America’s most distinguished and famous landmarks, right after the Statue of Liberty. It features the busts of four U.S. Presidents, Washington, Jefferson, Lincoln and Roosevelt. This place has an interesting story. First, a New York lawyer named Charles E. Rushmore visited the Black Hills in 1885. He asked a local the name of the granite mountain before them. Since the peak had no name, the man replied humorously, “Mount Rushmore.” The name has never been changed since! In 1923 state historian Doane Robinson suggested carving some giant statues in South Dakota’s Black Hills. However, the formations chosen, known as the Needles, were too fragile, and the sculptor, Mr. Gutzon Borglum, decided to use the granite mountain instead. Born in a family of Danish Mormons in Idaho in 1867, Borglum studied art in Paris and enjoyed moderate fame as a sculptor after remodeling the torch for the Statue of Liberty. Borglum chose the presidents “in commemoration of the foundation, preservation and continental expansion of the United States.” President Calvin Coolidge dedicated the memorial in 1927. At this very moment, near this mountain, there is another colossal monument 【in progress】: the Crazy Horse Memorial, to honor this courageous Indian leader. In this way, history is preserved, as big as the heritage is, to be shared with everyone in an attractive way.",
+   "psg": "Mount Rushmore is perhaps one of North America’s most distinguished and famous landmarks, right after the Statue of Liberty. It features the busts of four U.S. Presidents, Washington, Jefferson, Lincoln and Roosevelt.\nThis place has an interesting story. First, a New York lawyer named Charles E. Rushmore visited the Black Hills in 1885. He asked a local the name of the granite mountain before them. Since the peak had no name, the man replied humorously, “Mount Rushmore.” The name has never been changed since! In 1923 state historian Doane Robinson suggested carving some giant statues in South Dakota’s Black Hills. However, the formations chosen, known as the Needles, were too fragile, and the sculptor, Mr. Gutzon Borglum, decided to use the granite mountain instead. Born in a family of Danish Mormons in Idaho in 1867, Borglum studied art in Paris and enjoyed moderate fame as a sculptor after remodeling the torch for the Statue of Liberty. Borglum chose the presidents “in commemoration of the foundation, preservation and continental expansion of the United States.” President Calvin Coolidge dedicated the memorial in 1927. At this very moment, near this mountain, there is another colossal monument 【in progress】: the Crazy Horse Memorial, to honor this courageous Indian leader. In this way, history is preserved, as big as the heritage is, to be shared with everyone in an attractive way.",
    "exp": "✅ (C) 文中說 Borglum chose the presidents「以紀念美國的建國、維繫與領土擴張」，可知雕刻對象是他選的。\n❌ (A) 文中說他重塑自由女神火炬後已小有名氣（enjoyed moderate fame），並非默默無名。\n❌ (B) 提議在黑山雕刻巨像的是州史學家 Doane Robinson，不是 Borglum。\n❌ (D) 他生於愛達荷州的丹麥裔摩門教家庭，只是曾在巴黎學藝術，並非法國人。\n📚 出處：英語閱讀測驗、細節理解題"
   },
   {
@@ -1141,7 +1141,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l004'] = {
     "Washington"
    ],
    "a": 1,
-   "psg": "Mount Rushmore is perhaps one of North America’s most distinguished and famous landmarks, right after the Statue of Liberty. It features the busts of four U.S. Presidents, Washington, Jefferson, Lincoln and Roosevelt. This place has an interesting story. First, a New York lawyer named Charles E. Rushmore visited the Black Hills in 1885. He asked a local the name of the granite mountain before them. Since the peak had no name, the man replied humorously, “Mount Rushmore.” The name has never been changed since! In 1923 state historian Doane Robinson suggested carving some giant statues in South Dakota’s Black Hills. However, the formations chosen, known as the Needles, were too fragile, and the sculptor, Mr. Gutzon Borglum, decided to use the granite mountain instead. Born in a family of Danish Mormons in Idaho in 1867, Borglum studied art in Paris and enjoyed moderate fame as a sculptor after remodeling the torch for the Statue of Liberty. Borglum chose the presidents “in commemoration of the foundation, preservation and continental expansion of the United States.” President Calvin Coolidge dedicated the memorial in 1927. At this very moment, near this mountain, there is another colossal monument 【in progress】: the Crazy Horse Memorial, to honor this courageous Indian leader. In this way, history is preserved, as big as the heritage is, to be shared with everyone in an attractive way.",
+   "psg": "Mount Rushmore is perhaps one of North America’s most distinguished and famous landmarks, right after the Statue of Liberty. It features the busts of four U.S. Presidents, Washington, Jefferson, Lincoln and Roosevelt.\nThis place has an interesting story. First, a New York lawyer named Charles E. Rushmore visited the Black Hills in 1885. He asked a local the name of the granite mountain before them. Since the peak had no name, the man replied humorously, “Mount Rushmore.” The name has never been changed since! In 1923 state historian Doane Robinson suggested carving some giant statues in South Dakota’s Black Hills. However, the formations chosen, known as the Needles, were too fragile, and the sculptor, Mr. Gutzon Borglum, decided to use the granite mountain instead. Born in a family of Danish Mormons in Idaho in 1867, Borglum studied art in Paris and enjoyed moderate fame as a sculptor after remodeling the torch for the Statue of Liberty. Borglum chose the presidents “in commemoration of the foundation, preservation and continental expansion of the United States.” President Calvin Coolidge dedicated the memorial in 1927. At this very moment, near this mountain, there is another colossal monument 【in progress】: the Crazy Horse Memorial, to honor this courageous Indian leader. In this way, history is preserved, as big as the heritage is, to be shared with everyone in an attractive way.",
    "exp": "✅ (B) 文中列出的四位總統是 Washington、Jefferson、Lincoln、Roosevelt；Coolidge 是 1927 年主持紀念碑落成的總統，不在雕像之中。\n❌ (A) Jefferson 是四位雕像總統之一。\n❌ (C) Roosevelt 是四位雕像總統之一。\n❌ (D) Washington 是四位雕像總統之一。\n📚 出處：英語閱讀測驗、細節理解題（NOT 題型）"
   }
  ]

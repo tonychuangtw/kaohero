@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p027'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "使用C程式語言宣告一個聯合（union）資料型態如下：union unit{char c;int value;};若char型態與int型態的變數分別需要占用1個和4個位元組的空間，上述的union資料型態需要的空間是多少個位元組？",
+   "q": "使用C程式語言宣告一個聯合（union）資料型態如下：\nunion unit\n{\n  char c;\n  int value;\n};\n若char型態與int型態的變數分別需要占用1個和4個位元組的空間，上述的union資料型態需要的空間是多少個位元組？",
    "o": [
     "1",
     "4",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p027'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的Python程式碼，則螢幕上輸出的數字依序為何？for a in range(3, 9):for b in range(2, a):if a % b == 0:print(b)",
+   "q": "若執行以下的Python程式碼，則螢幕上輸出的數字依序為何？\nfor a in range(3, 9):\nfor b in range(2, a):\nif a % b == 0:\nprint(b)",
    "o": [
     "2，2，3",
     "2，2，3，2，4",

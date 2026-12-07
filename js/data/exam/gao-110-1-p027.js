@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p027'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列 C++程式執行後的輸出為何？#include <stdio.h>int main(void){int *p1, *p2;p1 = new int;p2 = new int;*p1 = 1;*p2 = 2;p1 = p2;*p1 = *p1 + 1;printf(\"%d, %d\", *p1, *p2);return 0;}",
+   "q": "下列 C++程式執行後的輸出為何？\n#include <stdio.h>\nint main(void)\n{\n  int *p1, *p2;\n  p1 = new int;\n  p2 = new int;\n  *p1 = 1;\n  *p2 = 2;\n  p1 = p2;\n  *p1 = *p1 + 1;\n  printf(\"%d, %d\", *p1, *p2);\n  return 0;\n}",
    "o": [
     "1, 2",
     "2, 2",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p027'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "某電腦系統支援虛擬記憶體（Virtual Memory）管理（以下文字中的數字均以十進制表示）：1 個分頁（Page）大小為 50 個位元組（Byte），亦即分頁 0 的位址範圍是 0-49，分頁 1 位址範圍是 50-99，以此類推。若追蹤一程序的執行，其存取記憶體的位址順序如下：0100, 0542, 0131, 0921, 0151, 0289, 0599, 0274, 0169, 0999, 0949, 0900, 0250。分配給該程序的實體記憶體固定為 3 個框（Frame），且分別採取先進先出（First In First Out, FIFO）以及近來最沒有使用（Least Recently Used, LRU）兩個演算法來進行分頁置換（Page Replacement），則這二個演算法所產生之分頁錯誤（page fault）次數總和為何？",
+   "q": "某電腦系統支援虛擬記憶體（Virtual Memory）管理（以下文字中的數字均以十進制表示）：1 個分頁（Page）大小為 50 個位元組（Byte），亦即分頁 0 的位址範圍是 0-49，分頁 1 位址範圍是 50-99，以此類推。若追蹤一程序的執行，其存取記憶體的位址順序如下：\n0100, 0542, 0131, 0921, 0151, 0289, 0599, 0274, 0169, 0999, 0949, 0900, 0250。分配給該程序的實體記憶體固定為 3 個框（Frame），且分別採取先進先出（First In First Out, FIFO）以及近來最沒有使用（Least Recently Used, LRU）兩個演算法來進行分頁置換（Page Replacement），則這二個演算法所產生之分頁錯誤（page fault）次數總和為何？",
    "o": [
     "15",
     "16",

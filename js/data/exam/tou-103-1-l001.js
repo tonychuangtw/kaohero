@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l001'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "T*CT-TPESTANDARD D/D D/I I/D I/IONLINE .20 1.30 1.30 1.00OFFLINE .30 1.40 1.40 1.10根據上面顯示的機場最短轉機時間，旅客搭乘 CI 從 NRT 到 TPE，接著轉搭 SQ 到目的地 SIN，則在TPE 的最短轉機時間為：",
+   "q": "T*CT-TPE\nSTANDARD D/D D/I I/D I/I\nONLINE .20 1.30 1.30 1.00\nOFFLINE .30 1.40 1.40 1.10\n根據上面顯示的機場最短轉機時間，旅客搭乘 CI 從 NRT 到 TPE，接著轉搭 SQ 到目的地 SIN，則在TPE 的最短轉機時間為：",
    "o": [
     "1 小時整",
     "1 小時 10 分鐘",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l001'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "機票號碼（Ticket Number）的意義，下列敘述何項錯誤？297 4 4 03802195 2① ② ③ ④ ⑤",
+   "q": "機票號碼（Ticket Number）的意義，下列敘述何項錯誤？\n297 4 4 03802195 2\n① ② ③ ④ ⑤",
    "o": [
     "①297-航空公司代號",
     "②4-來源",

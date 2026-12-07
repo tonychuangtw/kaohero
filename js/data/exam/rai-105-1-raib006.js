@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "資料表 T 有屬性 A 和 B，下列 SQL 語法中，Select T.AFrom TWhere T.B > 0Select 可對應關聯式代數（relational algebra）的 a 運算，Where 對應關聯式代數的 b 運算。下列選項何者正確？",
+   "q": "資料表 T 有屬性 A 和 B，下列 SQL 語法中，\n    Select T.A\n    From T\n    Where T.B > 0\nSelect 可對應關聯式代數（relational algebra）的 a 運算，Where 對應關聯式代數的 b 運算。下列選項何者正確？",
    "o": [
     "a = s, b = p",
     "a = p, b = s",
@@ -304,7 +304,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "已知 data 是一個長度為 n 的整數陣列（integer array）。下列程式採用的是何種排序演算法（sorting algorithm）？int i, j, pos, temp;for(i=0;i<n-l;i++){pos=i;for(j=i+1;j<n;j++){if(data[j]<data[pos]){pos = j;}}if(pos !=i){temp = data[i];data[i] = data[pos];data[pos] = temp;}}",
+   "q": "已知 data 是一個長度為 n 的整數陣列（integer array）。下列程式採用的是何種排序演算法（sorting algorithm）？\nint i, j, pos, temp;\nfor(i=0;i<n-l;i++){\n  pos=i;\n  for(j=i+1;j<n;j++){\n   if(data[j]<data[pos]){\n    pos = j;\n   }\n  }\n  if(pos !=i){\n   temp = data[i];\n   data[i] = data[pos];\n   data[pos] = temp;\n  }\n}",
    "o": [
     "氣泡排序法（bubble sort）",
     "合併排序法（merge sort）",
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>int *FM(int *p, int n){int i, *m;m = p;for (i=0; i < n; i++)if (*(p + i)< *m)m = p + i;return m;}main(){int a[5], *m, i;for (i=0; i<5; i++){scanf(\"%d\", &a[i]);}m = FM(a, 5);printf(\"%d, %d\\n\", i, *m); system(\"PAUSE\");}",
+   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nint *FM(int *p, int n)\n{\n    int i, *m;\n    m = p;\n    for (i=0; i < n; i++)\n        if (*(p + i)< *m)\n            m = p + i;\n        return m;\n}\nmain()\n{\n    int a[5], *m, i;\n    for (i=0; i<5; i++)\n    {\n        scanf(\"%d\", &a[i]);\n    }\n    m = FM(a, 5);\n    printf(\"%d, %d\\n\", i, *m);\n    system(\"PAUSE\");\n}",
    "o": [
     "執行後若輸入 63 21 34 47 52 則輸出 5, 63 並跳行",
     "執行後若輸入 63 21 34 47 52 則輸出 5, 21 並跳行",
@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式片段執行完畢時，迴圈中的 X = X + Y 指令會被執行幾次？X=0;Y = 10 ;While (Y>0) {X = X+Y ;Y = Y+1 ;}",
+   "q": "下列 C 程式片段執行完畢時，迴圈中的 X = X + Y 指令會被執行幾次？X=0;\nY = 10 ;\nWhile (Y>0) {\n    X = X+Y ;\n    Y = Y+1 ;\n}",
    "o": [
     "9 次",
     "10 次",
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>main(){int i=4, a, b, c, d;a=i++;b=++i;c=i--;d=--i;printf(\"%d, %d, %d, %d\", a, b, c, d); system(\"PAUSE\");}",
+   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nmain()\n{\n    int i=4, a, b, c, d;\n    a=i++;\n    b=++i;\n    c=i--;\n    d=--i;\n    printf(\"%d, %d, %d, %d\", a, b, c, d);\n    system(\"PAUSE\");\n}",
    "o": [
     "執行後輸出 5, 6, 5, 4",
     "執行後輸出 4, 6, 6, 4",
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "已知 C 程式如下，下列敘述何者正確？#include <stdio.h>#include <iostream>main(){int a=2; int c=0;while (a<15){a=a+2;c=c+1;}printf(\"%d\", c);system(\"PAUSE\");}",
+   "q": "已知 C 程式如下，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nmain()\n{\n    int a=2; int c=0;\n    while (a<15)\n       {a=a+2;\n       c=c+1;}\n    printf(\"%d\", c);\nsystem(\"PAUSE\");\n}",
    "o": [
     "執行後輸出 6",
     "執行後輸出 7",
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 Java 程式後，產生的輸出為何？class A {public int method1(int a, int b) { return a+b; }}class B extends A {public int method1(int a, int b) { return a-b; }}public class Test {public static void main(String args[]) {A a = new A();B b = new B();System.out.println(a.method1(2,3)/b.method1(0, 1));}}",
+   "q": "執行下列 Java 程式後，產生的輸出為何？\nclass A {\n  public int method1(int a, int b) { return a+b; }\n}\nclass B extends A {\n  public int method1(int a, int b) { return a-b; }\n}\npublic class Test {\n  public static void main(String args[]) {\n    A a = new A();\n    B b = new B();\n    System.out.println(a.method1(2,3)/b.method1(0, 1));\n  }\n}",
    "o": [
     "5",
     "2",

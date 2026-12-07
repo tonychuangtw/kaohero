@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ kamu berwisata ke Taiwan? B: Saya berwisata ke Taiwan di tahun 2018 lalu. Kata yang tepat untuk melengkapi kalimat tanya A adalah:",
+   "q": "A: ＿＿＿ kamu berwisata ke Taiwan?\nB: Saya berwisata ke Taiwan di tahun 2018 lalu.\nKata yang tepat untuk melengkapi kalimat tanya A adalah:",
    "o": [
     "Dengan siapa",
     "Mengapa",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ yang berwisata ke Taiwan? B: Saya dan keluarga saya berwisata ke Taiwan. Kata yang tepat untuk melengkapi kalimat tanya A adalah:",
+   "q": "A: ＿＿＿ yang berwisata ke Taiwan?\nB: Saya dan keluarga saya berwisata ke Taiwan.\nKata yang tepat untuk melengkapi kalimat tanya A adalah:",
    "o": [
     "Siapa",
     "Mengapa",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ kamu memilih berwisata ke Taiwan? B: Karena teman saya bercerita kalau Taiwan memiliki banyak tempat wisata yang menakjubkan. Kata yang tepat untuk melengkapi kalimat tanya A adalah:",
+   "q": "A: ＿＿＿ kamu memilih berwisata ke Taiwan?\nB: Karena teman saya bercerita kalau Taiwan memiliki banyak tempat wisata yang menakjubkan. Kata yang tepat untuk melengkapi kalimat tanya A adalah:",
    "o": [
     "Siapa",
     "Mengapa",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Hendra akan 【menerima】 permohonan maaf Dermawan. Lawan kata dari 【menerima】 pada kalimat tersebut adalah:",
+   "q": "Hendra akan 【menerima】 permohonan maaf Dermawan.\nLawan kata dari 【menerima】 pada kalimat tersebut adalah:",
    "o": [
     "mengambil",
     "meminta",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Pembeli : Berapa harga tas ini? Penjual : Yang ini NTD1.000,-Pembeli : Wah, mahal sekali. Boleh kurang harganya? Penjual : Sudah harga pas, kualitasnya terjamin, Bu! Pembeli : Oh begitu, saya ambil yang ini saja. Penjual : Baik, Bu. Silahkan membayar di kasir. Terima kasih, Bu. Isi teks negosiasi tersebut adalah:",
+   "q": "Pembeli : Berapa harga tas ini?\nPenjual : Yang ini NTD1.000,-\nPembeli : Wah, mahal sekali. Boleh kurang harganya?\nPenjual : Sudah harga pas, kualitasnya terjamin, Bu!\nPembeli : Oh begitu, saya ambil yang ini saja.\nPenjual : Baik, Bu. Silahkan membayar di kasir. Terima kasih, Bu.\nIsi teks negosiasi tersebut adalah:",
    "o": [
     "Penjual dan pembeli bertemu dan berakhir tanpa kesepakatan.",
     "Pembeli dan penjual bertemu serta hanya tawar menawar saja.",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ kamu berwisata di Taiwan? B: Saya menghabiskan waktu seminggu berwisata di Taiwan .Kata yang tepat untuk melengkapi kalimat tanya A adalah:",
+   "q": "A: ＿＿＿ kamu berwisata di Taiwan?\nB: Saya menghabiskan waktu seminggu berwisata di Taiwan .\nKata yang tepat untuk melengkapi kalimat tanya A adalah:",
    "o": [
     "Dengan siapa",
     "Mengapa",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Steak ayam dan teh susu mutiara merupakan kombinasi makanan kecil yang paling klasik di Taiwan. Sambil minum, onde hitam (mutiara) yang ditambahkan ke dalam teh susu akan mendatangkan pengalaman baru pada lidah kita saat kita ＿＿＿ mutiara yang kenyal ini!",
+   "q": "Lengkapi kalimat di bawah ini!\nSteak ayam dan teh susu mutiara merupakan kombinasi makanan kecil yang paling klasik di Taiwan. Sambil minum, onde hitam (mutiara) yang ditambahkan ke dalam teh susu akan mendatangkan pengalaman baru pada lidah kita saat kita ＿＿＿ mutiara yang kenyal ini!",
    "o": [
     "mengeluarkan",
     "menyanyikan",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Ximending adalah pusat bergaul bagi kawula muda Taiwan. ＿＿＿ berburu kuliner dan oleh-oleh, Anda bisa melihat berbagai macam atraksi khas Taiwan.",
+   "q": "Lengkapi kalimat di bawah ini!\nXimending adalah pusat bergaul bagi kawula muda Taiwan. ＿＿＿ berburu kuliner dan oleh-oleh, Anda bisa melihat berbagai macam atraksi khas Taiwan.",
    "o": [
     "Karena",
     "Tetapi",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Kuliner khas Taiwan yang sangat berbeda dengan Indonesia mudah ditemukan di pasar malam. Anda bisa mencoba ＿＿＿ yang terkenal memiliki aroma tak sedap, tetapi justru menjadi santapan favorit.",
+   "q": "Lengkapi kalimat di bawah ini!\nKuliner khas Taiwan yang sangat berbeda dengan Indonesia mudah ditemukan di pasar malam. Anda bisa mencoba ＿＿＿ yang terkenal memiliki aroma tak sedap, tetapi justru menjadi santapan favorit.",
    "o": [
     "ayam goreng",
     "jengkol balado",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Taman Nasional Taroko mempunyai nuansa alam yang sangat indah dan wajib dikunjungi. Tiket masuk ke Taman Nasional Taroko ＿＿＿ alias tanpa dipungut biaya.",
+   "q": "Lengkapi kalimat di bawah ini!\nTaman Nasional Taroko mempunyai nuansa alam yang sangat indah dan wajib dikunjungi. Tiket masuk ke Taman Nasional Taroko ＿＿＿ alias tanpa dipungut biaya.",
    "o": [
     "gratis",
     "mahal",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Pemandu Wisata: Bapak kelihatan capai hari ini. Ada apa? Pak Yono: Kepalaku pusing dan badanku sedikit panas. Pemandu Wisata: Mungkin Bapak kena ＿＿＿ . Sebaiknya saya menemani Bapak ke ＿＿＿ danminta disuntik.",
+   "q": "Pemandu Wisata: Bapak kelihatan capai hari ini. Ada apa?\nPak Yono: Kepalaku pusing dan badanku sedikit panas.\nPemandu Wisata: Mungkin Bapak kena ＿＿＿ . Sebaiknya saya menemani Bapak ke ＿＿＿ danminta disuntik.",
    "o": [
     "flu, dokter",
     "fungsi, doktor",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Wisata budaya dan kuliner bisa dilakukan di Bopiliao Historical Block karena ＿＿＿",
+   "q": "Lengkapi kalimat di bawah ini!\nWisata budaya dan kuliner bisa dilakukan di Bopiliao Historical Block karena ＿＿＿",
    "o": [
     "banyak toko buku di sekitarnya.",
     "banyak pasar swalayan dan toserba di sekitarnya.",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Menyaksikan kota Taipei dari Elephant Hill adalah sesuatu hal yang menyenangkan. ＿＿＿ tanggamenuju ke bukit dan daerah pegunungan sudah rapi, tetapi butuh tenaga ekstra bagi turis yang jarang berolahraga. Jangan lupa untuk ＿＿＿ air minum yang cukup.",
+   "q": "Lengkapi kalimat di bawah ini!\nMenyaksikan kota Taipei dari Elephant Hill adalah sesuatu hal yang menyenangkan. ＿＿＿ tanggamenuju ke bukit dan daerah pegunungan sudah rapi, tetapi butuh tenaga ekstra bagi turis yang jarang berolahraga. Jangan lupa untuk ＿＿＿ air minum yang cukup.",
    "o": [
     "Meski, menyiapkan",
     "Selain, meminum",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Dalam kehidupan sehari-hari, masyarakat Indonesia lebih mengenal istilah guide ＿＿＿ pemanduwisata maupun pramuwisata.",
+   "q": "Lengkapi kalimat di bawah ini!\nDalam kehidupan sehari-hari, masyarakat Indonesia lebih mengenal istilah guide ＿＿＿ pemanduwisata maupun pramuwisata.",
    "o": [
     "untuk",
     "maka",
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Pramuwisata yang baik seharusnya memahami ＿＿＿ wisatawan dan berupaya meyakinkan wisatawan agar mematuhi hukum, peraturan, adat kebiasaan yang berlaku dan ikut melestarikan objek wisata.",
+   "q": "Lengkapi kalimat di bawah ini!\nPramuwisata yang baik seharusnya memahami ＿＿＿ wisatawan dan berupaya meyakinkan wisatawan agar mematuhi hukum, peraturan, adat kebiasaan yang berlaku dan ikut melestarikan objek wisata.",
    "o": [
     "wasiat",
     "persembunyian",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Pramuwisata seharusnya menghindari timbulnya pembicaraan yang mengundang ＿＿＿ mengenaiagama, ras dan politik negara asal wisatawan.",
+   "q": "Lengkapi kalimat di bawah ini!\nPramuwisata seharusnya menghindari timbulnya pembicaraan yang mengundang ＿＿＿ mengenaiagama, ras dan politik negara asal wisatawan.",
    "o": [
     "perdebatan",
     "sosialisasi",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Taiwan kini makin gencar promosikan wisata muslim. ＿＿＿ tidak sulit menemukan makanan halal, ＿＿＿ terdapat tempat beribadah di berbagai spot wisata.",
+   "q": "Lengkapi kalimat di bawah ini!\nTaiwan kini makin gencar promosikan wisata muslim. ＿＿＿ tidak sulit menemukan makanan halal, ＿＿＿ terdapat tempat beribadah di berbagai spot wisata.",
    "o": [
     "Di dalam, tidak",
     "Sedangkan, karena",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Rina adalah anak yang rajin .... Doni adalah anak yang pemalas. Kata konjungsi yang tepat untuk kalimat di atas adalah:",
+   "q": "Rina adalah anak yang rajin .... Doni adalah anak yang pemalas.\nKata konjungsi yang tepat untuk kalimat di atas adalah:",
    "o": [
     "atau",
     "sedangkan",
@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Salah satu ＿＿＿ terpopuler bagi para wisatawan yang berlibur ke Taiwan adalah nastar yang bagian luarnya renyah, isinya lembut dan berbau harum nenas.",
+   "q": "Lengkapi kalimat di bawah ini!\nSalah satu ＿＿＿ terpopuler bagi para wisatawan yang berlibur ke Taiwan adalah nastar yang bagian luarnya renyah, isinya lembut dan berbau harum nenas.",
    "o": [
     "buah nenas",
     "buah tangan",
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Ketika tidak menemukan makanan halal bagi turis muslim, makanan ＿＿＿ bisa menjadi pilihan alternatif yang baik.",
+   "q": "Lengkapi kalimat di bawah ini!\nKetika tidak menemukan makanan halal bagi turis muslim, makanan ＿＿＿ bisa menjadi pilihan alternatif yang baik.",
    "o": [
     "vitamin",
     "ringan",
@@ -819,7 +819,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Untuk menikmati sunset dan seafood di Fisherman's wharf, Anda perlu membeli tiket kapal feri di ＿＿＿ dermaga Tamsui.",
+   "q": "Lengkapi kalimat di bawah ini!\nUntuk menikmati sunset dan seafood di Fisherman's wharf, Anda perlu membeli tiket kapal feri di ＿＿＿ dermaga Tamsui.",
    "o": [
     "loket",
     "Fort San Domingo",
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Turis mancanegara akan tiba di ＿＿＿ internasional Taoyuan pada pukul delapan malam.",
+   "q": "Lengkapi kalimat di bawah ini!\nTuris mancanegara akan tiba di ＿＿＿ internasional Taoyuan pada pukul delapan malam.",
    "o": [
     "loket",
     "bandara",
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Tina suka membaca buku. Tina menjadi berpengetahuan luas. Penggabungan dua kalimat di atas yang tepat adalah:",
+   "q": "Tina suka membaca buku.\nTina menjadi berpengetahuan luas.\nPenggabungan dua kalimat di atas yang tepat adalah:",
    "o": [
     "Tina suka membaca buku sehingga ia menjadi berpengetahuan luas.",
     "Tina suka membaca buku meskipun ia menjadi berpengetahuan luas.",
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Kawasan wisata Gunung Alishan termasuk dalam denah “Wisata Ramah Muslim”. Beberapa restoran di sana mendapat sertifikasi ＿＿＿ dari Asosiasi Muslim Taiwan yang berpusat di Masjid Besar Taipei.",
+   "q": "Lengkapi kalimat di bawah ini!\nKawasan wisata Gunung Alishan termasuk dalam denah “Wisata Ramah Muslim”. Beberapa restoran di sana mendapat sertifikasi ＿＿＿ dari Asosiasi Muslim Taiwan yang berpusat di Masjid Besar Taipei.",
    "o": [
     "ujian",
     "pujian",
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Standar kesehatan yang tinggi, harga barang yang masuk akal, transportasi yang praktis dan pusat perbelanjaan yang menarik membuat Taiwan menjadi sebuah objek yang pantas untuk ＿＿＿ .",
+   "q": "Lengkapi kalimat di bawah ini!\nStandar kesehatan yang tinggi, harga barang yang masuk akal, transportasi yang praktis dan pusat perbelanjaan yang menarik membuat Taiwan menjadi sebuah objek yang pantas untuk ＿＿＿ .",
    "o": [
     "wisata subak",
     "wisata salju",
@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Penggemar fotografi bisa ＿＿＿ gawai fotografi terkini maupun edisi kolektor pada Camera Street yang mempunyai nama resmi Bo-ai Road yang tidak jauh dari Ximending.",
+   "q": "Lengkapi kalimat di bawah ini!\nPenggemar fotografi bisa ＿＿＿ gawai fotografi terkini maupun edisi kolektor pada Camera Street yang mempunyai nama resmi Bo-ai Road yang tidak jauh dari Ximending.",
    "o": [
     "menemukan",
     "ditemukan",
@@ -917,7 +917,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Gunung Alishan merupakan salah satu objek wisata yang bagus untuk melihat matahari terbit dan ＿＿＿ awan di Taiwan.",
+   "q": "Lengkapi kalimat di bawah ini!\nGunung Alishan merupakan salah satu objek wisata yang bagus untuk melihat matahari terbit dan ＿＿＿ awan di Taiwan.",
    "o": [
     "lampu",
     "minyak",
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Informasi yang dibutuhkan oleh pramuwisata haruslah digali dari sumber-sumber yang benar-benar relevan dan dapat dipercaya ＿＿＿ informasi yang didapat benar-benar berkualitas dan memberikan manfaat ＿＿＿ diharapkan.",
+   "q": "Lengkapi kalimat di bawah ini!\nInformasi yang dibutuhkan oleh pramuwisata haruslah digali dari sumber-sumber yang benar-benar relevan dan dapat dipercaya ＿＿＿ informasi yang didapat benar-benar berkualitas dan memberikan manfaat ＿＿＿ diharapkan.",
    "o": [
     "karena, seperti",
     "sehingga, sebagaimana",
@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Salah satu jenis jajanan pasar malam khas Taiwan adalah omelet tiram yang ＿＿＿ dari telur,selada, tepung ubi dan tiram segar.",
+   "q": "Lengkapi kalimat di bawah ini!\nSalah satu jenis jajanan pasar malam khas Taiwan adalah omelet tiram yang ＿＿＿ dari telur,selada, tepung ubi dan tiram segar.",
    "o": [
     "dibuat",
     "dikukus",
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! Wisatawan mempercayakan aktivitasnya kepada pramuwisata. Karena itu, pramuwisata harus ＿＿＿ .",
+   "q": "Lengkapi kalimat di bawah ini!\nWisatawan mempercayakan aktivitasnya kepada pramuwisata. Karena itu, pramuwisata harus ＿＿＿ .",
    "o": [
     "memanfaatkan ketidaktahuan wisatawan untuk mengail keuntungan",
     "menaikkan harga barang yang dibeli wisatawan",
@@ -1009,7 +1009,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
     "selama"
    ],
    "a": 3,
-   "psg": "Wisatawan Asia Tenggara Tertinggi Kedua Kementerian Transportasi dan Komunikasi (MOTC) menggelar konferensi pers untuk mengumumkan pencapaian kementerian selama tahun 2018. Pada sektor pariwisata, (71) empat tahun berturut-turut jumlah wisatawan mancanegara yang mengunjungi Taiwan berhasil melampaui angka 10 juta per tahun. Dari jumlah tersebut, 25% (72) Tiongkok Daratan, diikuti oleh wisatawan Asia Tenggara di posisi kedua sebesar 23%. (73) jumlahnya yang besar, wisatawan Asia Tenggara juga memiliki daya beli yang tinggi. Selama periode bulan Januari-September 2018, tingkat konsumsi wisatawan Asia Tenggara berhasil menduduki urutan kedua (74) nilai transaksi mencapai US $2,7 miliar. Namun, jumlah ini masih (75) mengungguli wisatawan asal Tiongkok Daratan yang berada di peringkat pertama, dengan total transaksi mencapai US $3,02 miliar.",
+   "psg": "Wisatawan Asia Tenggara Tertinggi Kedua Kementerian Transportasi dan Komunikasi (MOTC) menggelar konferensi pers untuk mengumumkan pencapaian kementerian selama tahun 2018. Pada sektor pariwisata, (71) empat tahun berturut-turut jumlah wisatawan mancanegara yang mengunjungi Taiwan berhasil melampaui angka 10 juta per tahun. Dari jumlah tersebut, 25% (72) Tiongkok Daratan, diikuti oleh wisatawan Asia Tenggara di posisi kedua sebesar 23%.\n(73) jumlahnya yang besar, wisatawan Asia Tenggara juga memiliki daya beli yang tinggi. Selama periode bulan Januari-September 2018, tingkat konsumsi wisatawan Asia Tenggara berhasil menduduki urutan kedua (74) nilai transaksi mencapai US $2,7 miliar. Namun, jumlah ini masih (75) mengungguli wisatawan asal Tiongkok Daratan yang berada di peringkat pertama, dengan total transaksi mencapai US $3,02 miliar.",
    "exp": "✅ (D) selama 意為「在…期間；連續…之久」，「selama empat tahun berturut-turut」即「連續四年」，說明來臺旅客已連續四年突破一千萬人次。\n❌ (A) seandainya 意為「假如」，是假設連接詞，後面要接假設情境，不能接時間長度。\n❌ (B) seolah-olah 意為「好像、彷彿」，表示比擬，與統計事實的敘述不合。\n❌ (C) seakan 同 seolah-olah，意為「彷彿」，同樣不能表示期間。\n📚 出處：印尼語介系詞 selama（表期間）與連接詞辨析"
   },
   {
@@ -1024,7 +1024,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
     "mengarah ke"
    ],
    "a": 1,
-   "psg": "Wisatawan Asia Tenggara Tertinggi Kedua Kementerian Transportasi dan Komunikasi (MOTC) menggelar konferensi pers untuk mengumumkan pencapaian kementerian selama tahun 2018. Pada sektor pariwisata, (71) empat tahun berturut-turut jumlah wisatawan mancanegara yang mengunjungi Taiwan berhasil melampaui angka 10 juta per tahun. Dari jumlah tersebut, 25% (72) Tiongkok Daratan, diikuti oleh wisatawan Asia Tenggara di posisi kedua sebesar 23%. (73) jumlahnya yang besar, wisatawan Asia Tenggara juga memiliki daya beli yang tinggi. Selama periode bulan Januari-September 2018, tingkat konsumsi wisatawan Asia Tenggara berhasil menduduki urutan kedua (74) nilai transaksi mencapai US $2,7 miliar. Namun, jumlah ini masih (75) mengungguli wisatawan asal Tiongkok Daratan yang berada di peringkat pertama, dengan total transaksi mencapai US $3,02 miliar.",
+   "psg": "Wisatawan Asia Tenggara Tertinggi Kedua Kementerian Transportasi dan Komunikasi (MOTC) menggelar konferensi pers untuk mengumumkan pencapaian kementerian selama tahun 2018. Pada sektor pariwisata, (71) empat tahun berturut-turut jumlah wisatawan mancanegara yang mengunjungi Taiwan berhasil melampaui angka 10 juta per tahun. Dari jumlah tersebut, 25% (72) Tiongkok Daratan, diikuti oleh wisatawan Asia Tenggara di posisi kedua sebesar 23%.\n(73) jumlahnya yang besar, wisatawan Asia Tenggara juga memiliki daya beli yang tinggi. Selama periode bulan Januari-September 2018, tingkat konsumsi wisatawan Asia Tenggara berhasil menduduki urutan kedua (74) nilai transaksi mencapai US $2,7 miliar. Namun, jumlah ini masih (75) mengungguli wisatawan asal Tiongkok Daratan yang berada di peringkat pertama, dengan total transaksi mencapai US $3,02 miliar.",
    "exp": "✅ (B) berasal dari 意為「來自、源自」，「25% berasal dari Tiongkok Daratan」即「其中 25% 來自中國大陸」，說明旅客的來源地。\n❌ (A) berwisata ke 意為「到…旅遊」，接的是目的地；本文旅客的目的地是臺灣，不是中國大陸。\n❌ (C) menuju ke 意為「前往」，表示移動方向，不表示來源。\n❌ (D) mengarah ke 意為「朝向、指向」，多用於方向或趨勢，不能說明旅客來自哪裡。\n📚 出處：印尼語動詞片語 berasal dari（表來源）用法"
   },
   {
@@ -1039,7 +1039,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
     "supaya"
    ],
    "a": 2,
-   "psg": "Wisatawan Asia Tenggara Tertinggi Kedua Kementerian Transportasi dan Komunikasi (MOTC) menggelar konferensi pers untuk mengumumkan pencapaian kementerian selama tahun 2018. Pada sektor pariwisata, (71) empat tahun berturut-turut jumlah wisatawan mancanegara yang mengunjungi Taiwan berhasil melampaui angka 10 juta per tahun. Dari jumlah tersebut, 25% (72) Tiongkok Daratan, diikuti oleh wisatawan Asia Tenggara di posisi kedua sebesar 23%. (73) jumlahnya yang besar, wisatawan Asia Tenggara juga memiliki daya beli yang tinggi. Selama periode bulan Januari-September 2018, tingkat konsumsi wisatawan Asia Tenggara berhasil menduduki urutan kedua (74) nilai transaksi mencapai US $2,7 miliar. Namun, jumlah ini masih (75) mengungguli wisatawan asal Tiongkok Daratan yang berada di peringkat pertama, dengan total transaksi mencapai US $3,02 miliar.",
+   "psg": "Wisatawan Asia Tenggara Tertinggi Kedua Kementerian Transportasi dan Komunikasi (MOTC) menggelar konferensi pers untuk mengumumkan pencapaian kementerian selama tahun 2018. Pada sektor pariwisata, (71) empat tahun berturut-turut jumlah wisatawan mancanegara yang mengunjungi Taiwan berhasil melampaui angka 10 juta per tahun. Dari jumlah tersebut, 25% (72) Tiongkok Daratan, diikuti oleh wisatawan Asia Tenggara di posisi kedua sebesar 23%.\n(73) jumlahnya yang besar, wisatawan Asia Tenggara juga memiliki daya beli yang tinggi. Selama periode bulan Januari-September 2018, tingkat konsumsi wisatawan Asia Tenggara berhasil menduduki urutan kedua (74) nilai transaksi mencapai US $2,7 miliar. Namun, jumlah ini masih (75) mengungguli wisatawan asal Tiongkok Daratan yang berada di peringkat pertama, dengan total transaksi mencapai US $3,02 miliar.",
    "exp": "✅ (C) Selain 意為「除了…之外（還）」，「Selain jumlahnya yang besar, … juga memiliki daya beli yang tinggi」即「除了人數多，東南亞旅客的購買力也很高」，與後句的 juga（也）呼應。\n❌ (A) sampai 意為「直到、甚至」，表時間終點或程度，語意不通。\n❌ (B) sehingga 意為「因此、以致」，連接結果子句，不能放在名詞片語前當句首。\n❌ (D) supaya 意為「為了、以便」，表目的，與前後文無目的關係。\n📚 出處：印尼語連接詞 selain…juga（除了…也）句型"
   },
   {
@@ -1054,7 +1054,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
     "seperti"
    ],
    "a": 1,
-   "psg": "Wisatawan Asia Tenggara Tertinggi Kedua Kementerian Transportasi dan Komunikasi (MOTC) menggelar konferensi pers untuk mengumumkan pencapaian kementerian selama tahun 2018. Pada sektor pariwisata, (71) empat tahun berturut-turut jumlah wisatawan mancanegara yang mengunjungi Taiwan berhasil melampaui angka 10 juta per tahun. Dari jumlah tersebut, 25% (72) Tiongkok Daratan, diikuti oleh wisatawan Asia Tenggara di posisi kedua sebesar 23%. (73) jumlahnya yang besar, wisatawan Asia Tenggara juga memiliki daya beli yang tinggi. Selama periode bulan Januari-September 2018, tingkat konsumsi wisatawan Asia Tenggara berhasil menduduki urutan kedua (74) nilai transaksi mencapai US $2,7 miliar. Namun, jumlah ini masih (75) mengungguli wisatawan asal Tiongkok Daratan yang berada di peringkat pertama, dengan total transaksi mencapai US $3,02 miliar.",
+   "psg": "Wisatawan Asia Tenggara Tertinggi Kedua Kementerian Transportasi dan Komunikasi (MOTC) menggelar konferensi pers untuk mengumumkan pencapaian kementerian selama tahun 2018. Pada sektor pariwisata, (71) empat tahun berturut-turut jumlah wisatawan mancanegara yang mengunjungi Taiwan berhasil melampaui angka 10 juta per tahun. Dari jumlah tersebut, 25% (72) Tiongkok Daratan, diikuti oleh wisatawan Asia Tenggara di posisi kedua sebesar 23%.\n(73) jumlahnya yang besar, wisatawan Asia Tenggara juga memiliki daya beli yang tinggi. Selama periode bulan Januari-September 2018, tingkat konsumsi wisatawan Asia Tenggara berhasil menduduki urutan kedua (74) nilai transaksi mencapai US $2,7 miliar. Namun, jumlah ini masih (75) mengungguli wisatawan asal Tiongkok Daratan yang berada di peringkat pertama, dengan total transaksi mencapai US $3,02 miliar.",
    "exp": "✅ (B) dengan 意為「以、帶有」，「menduduki urutan kedua dengan nilai transaksi mencapai US$2,7 miliar」即「以 27 億美元的交易額位居第二」，說明排名所依據的數值。\n❌ (A) telah 意為「已經」，是時態副詞，要接動詞，不能接名詞片語 nilai transaksi。\n❌ (C) bagai 意為「如同」，表比喻，語意不合。\n❌ (D) seperti 意為「像、例如」，表比較或舉例，不能引出排名的依據數值。\n📚 出處：印尼語介系詞 dengan 用法"
   },
   {
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
     "setelah dapat"
    ],
    "a": 1,
-   "psg": "Wisatawan Asia Tenggara Tertinggi Kedua Kementerian Transportasi dan Komunikasi (MOTC) menggelar konferensi pers untuk mengumumkan pencapaian kementerian selama tahun 2018. Pada sektor pariwisata, (71) empat tahun berturut-turut jumlah wisatawan mancanegara yang mengunjungi Taiwan berhasil melampaui angka 10 juta per tahun. Dari jumlah tersebut, 25% (72) Tiongkok Daratan, diikuti oleh wisatawan Asia Tenggara di posisi kedua sebesar 23%. (73) jumlahnya yang besar, wisatawan Asia Tenggara juga memiliki daya beli yang tinggi. Selama periode bulan Januari-September 2018, tingkat konsumsi wisatawan Asia Tenggara berhasil menduduki urutan kedua (74) nilai transaksi mencapai US $2,7 miliar. Namun, jumlah ini masih (75) mengungguli wisatawan asal Tiongkok Daratan yang berada di peringkat pertama, dengan total transaksi mencapai US $3,02 miliar.",
+   "psg": "Wisatawan Asia Tenggara Tertinggi Kedua Kementerian Transportasi dan Komunikasi (MOTC) menggelar konferensi pers untuk mengumumkan pencapaian kementerian selama tahun 2018. Pada sektor pariwisata, (71) empat tahun berturut-turut jumlah wisatawan mancanegara yang mengunjungi Taiwan berhasil melampaui angka 10 juta per tahun. Dari jumlah tersebut, 25% (72) Tiongkok Daratan, diikuti oleh wisatawan Asia Tenggara di posisi kedua sebesar 23%.\n(73) jumlahnya yang besar, wisatawan Asia Tenggara juga memiliki daya beli yang tinggi. Selama periode bulan Januari-September 2018, tingkat konsumsi wisatawan Asia Tenggara berhasil menduduki urutan kedua (74) nilai transaksi mencapai US $2,7 miliar. Namun, jumlah ini masih (75) mengungguli wisatawan asal Tiongkok Daratan yang berada di peringkat pertama, dengan total transaksi mencapai US $3,02 miliar.",
    "exp": "✅ (B) belum dapat 意為「還不能」，與前面的 masih（仍然）搭配成「masih belum dapat mengungguli」＝「仍未能超越」；東南亞旅客 27 億美元低於中國大陸的 30.2 億美元，句首 Namun（然而）也表轉折。\n❌ (A) telah dapat 意為「已經能夠」，與數字（27 億 < 30.2 億）相反。\n❌ (C) akan dapat 意為「將能夠」，是預測未來，與實際統計及 Namun 的轉折語氣不符。\n❌ (D) setelah dapat 意為「在能夠之後」，是時間子句，放在此處文法不通。\n📚 出處：印尼語否定副詞 belum 與 masih belum 句型"
   },
   {
@@ -1084,7 +1084,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
     "Yang meningkat 30% adalah wisatawan manca negara."
    ],
    "a": 1,
-   "psg": "Lima Destinasi Wisata Ramah Muslim di Taiwan Angka wisatawan muslim yang berlibur ke Taiwan terus meningkat. Pada 2017, turis dari Asia Tenggara yang berkunjung ke Taiwan meningkat 30 persen dari tahun sebelumnya. Angka terbanyak berasal dari warga negara mayoritas muslim, seperti Malaysia dan Indonesia. Meningkatnya antusias wisatawan muslim ini mendorong pemerintah Taiwan terus mengembangkan destinasi wisata ramah muslim. Meskipun populasi muslim di Taiwan kurang dari 2 persen, kini destinasi wisata ramah muslim makin mudah ditemui. Lima destinasi di antaranya adalah Gaia Hotel di pegunungan Beitou, Chiang Kai-shek Memorial Hall, Muslim Beef Noodles Restaurant, National Palace Museum Taipei, dan Taipei Cultural Mosque.",
+   "psg": "Lima Destinasi Wisata Ramah Muslim di Taiwan Angka wisatawan muslim yang berlibur ke Taiwan terus meningkat. Pada 2017, turis dari Asia Tenggara yang berkunjung ke Taiwan meningkat 30 persen dari tahun sebelumnya. Angka terbanyak berasal dari warga negara mayoritas muslim, seperti Malaysia dan Indonesia.\nMeningkatnya antusias wisatawan muslim ini mendorong pemerintah Taiwan terus mengembangkan destinasi wisata ramah muslim. Meskipun populasi muslim di Taiwan kurang dari 2 persen, kini destinasi wisata ramah muslim makin mudah ditemui. Lima destinasi di antaranya adalah Gaia Hotel di pegunungan Beitou, Chiang Kai-shek Memorial Hall, Muslim Beef Noodles Restaurant, National Palace Museum Taipei, dan Taipei Cultural Mosque.",
    "exp": "✅ (B) 文章說「Pada 2017, turis dari Asia Tenggara … meningkat 30 persen」，成長 30% 的是來自東南亞的旅客。\n❌ (A) 文章只說人數最多的來自馬來西亞、印尼等穆斯林國家，沒說印尼旅客成長 30%。\n❌ (C) 同理，30% 不是專指馬來西亞旅客。\n❌ (D) manca negara 指所有外國旅客，範圍比文中的東南亞旅客大，不符原文。\n📚 出處：印尼語閱讀測驗（文章細節理解）"
   },
   {
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
     "Berkurangnya wisatawan dari negara mayoritas muslim yang datang ke Taiwan."
    ],
    "a": 2,
-   "psg": "Lima Destinasi Wisata Ramah Muslim di Taiwan Angka wisatawan muslim yang berlibur ke Taiwan terus meningkat. Pada 2017, turis dari Asia Tenggara yang berkunjung ke Taiwan meningkat 30 persen dari tahun sebelumnya. Angka terbanyak berasal dari warga negara mayoritas muslim, seperti Malaysia dan Indonesia. Meningkatnya antusias wisatawan muslim ini mendorong pemerintah Taiwan terus mengembangkan destinasi wisata ramah muslim. Meskipun populasi muslim di Taiwan kurang dari 2 persen, kini destinasi wisata ramah muslim makin mudah ditemui. Lima destinasi di antaranya adalah Gaia Hotel di pegunungan Beitou, Chiang Kai-shek Memorial Hall, Muslim Beef Noodles Restaurant, National Palace Museum Taipei, dan Taipei Cultural Mosque.",
+   "psg": "Lima Destinasi Wisata Ramah Muslim di Taiwan Angka wisatawan muslim yang berlibur ke Taiwan terus meningkat. Pada 2017, turis dari Asia Tenggara yang berkunjung ke Taiwan meningkat 30 persen dari tahun sebelumnya. Angka terbanyak berasal dari warga negara mayoritas muslim, seperti Malaysia dan Indonesia.\nMeningkatnya antusias wisatawan muslim ini mendorong pemerintah Taiwan terus mengembangkan destinasi wisata ramah muslim. Meskipun populasi muslim di Taiwan kurang dari 2 persen, kini destinasi wisata ramah muslim makin mudah ditemui. Lima destinasi di antaranya adalah Gaia Hotel di pegunungan Beitou, Chiang Kai-shek Memorial Hall, Muslim Beef Noodles Restaurant, National Palace Museum Taipei, dan Taipei Cultural Mosque.",
    "exp": "✅ (C) 原文「Meningkatnya antusias wisatawan muslim ini mendorong pemerintah Taiwan terus mengembangkan destinasi wisata ramah muslim」，推動政府發展穆斯林友善景點的是穆斯林旅客持續增加。\n❌ (A) 臺灣穆斯林人口不到 2% 是背景事實，以 Meskipun（雖然）帶出，不是推動原因。\n❌ (B) 文章說東南亞旅客成長 30%，不是沒有增加。\n❌ (D) 文章說來自穆斯林國家的旅客增加，不是減少。\n📚 出處：印尼語閱讀測驗（因果關係理解）"
   },
   {
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
     "Antusias wisatawan muslim untuk berkunjung ke Taiwan mengalami peningkatan."
    ],
    "a": 3,
-   "psg": "Lima Destinasi Wisata Ramah Muslim di Taiwan Angka wisatawan muslim yang berlibur ke Taiwan terus meningkat. Pada 2017, turis dari Asia Tenggara yang berkunjung ke Taiwan meningkat 30 persen dari tahun sebelumnya. Angka terbanyak berasal dari warga negara mayoritas muslim, seperti Malaysia dan Indonesia. Meningkatnya antusias wisatawan muslim ini mendorong pemerintah Taiwan terus mengembangkan destinasi wisata ramah muslim. Meskipun populasi muslim di Taiwan kurang dari 2 persen, kini destinasi wisata ramah muslim makin mudah ditemui. Lima destinasi di antaranya adalah Gaia Hotel di pegunungan Beitou, Chiang Kai-shek Memorial Hall, Muslim Beef Noodles Restaurant, National Palace Museum Taipei, dan Taipei Cultural Mosque.",
+   "psg": "Lima Destinasi Wisata Ramah Muslim di Taiwan Angka wisatawan muslim yang berlibur ke Taiwan terus meningkat. Pada 2017, turis dari Asia Tenggara yang berkunjung ke Taiwan meningkat 30 persen dari tahun sebelumnya. Angka terbanyak berasal dari warga negara mayoritas muslim, seperti Malaysia dan Indonesia.\nMeningkatnya antusias wisatawan muslim ini mendorong pemerintah Taiwan terus mengembangkan destinasi wisata ramah muslim. Meskipun populasi muslim di Taiwan kurang dari 2 persen, kini destinasi wisata ramah muslim makin mudah ditemui. Lima destinasi di antaranya adalah Gaia Hotel di pegunungan Beitou, Chiang Kai-shek Memorial Hall, Muslim Beef Noodles Restaurant, National Palace Museum Taipei, dan Taipei Cultural Mosque.",
    "exp": "✅ (D) 原文提到「Meningkatnya antusias wisatawan muslim」，穆斯林旅客來臺的熱度上升，與選項「mengalami peningkatan（呈現增加）」相符。\n❌ (A) 文章說穆斯林旅客人數持續增加（terus meningkat），不是去年比今年多。\n❌ (B) 文章列出五個穆斯林友善景點，並說這類景點越來越容易找到。\n❌ (C) National Palace Museum Taipei（故宮博物院）正列在五個景點之中。\n📚 出處：印尼語閱讀測驗（文意判斷）"
   },
   {
@@ -1129,7 +1129,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
     "Taiwan adalah negara muslim karena populasi muslimnya kurang dari 2%."
    ],
    "a": 0,
-   "psg": "Lima Destinasi Wisata Ramah Muslim di Taiwan Angka wisatawan muslim yang berlibur ke Taiwan terus meningkat. Pada 2017, turis dari Asia Tenggara yang berkunjung ke Taiwan meningkat 30 persen dari tahun sebelumnya. Angka terbanyak berasal dari warga negara mayoritas muslim, seperti Malaysia dan Indonesia. Meningkatnya antusias wisatawan muslim ini mendorong pemerintah Taiwan terus mengembangkan destinasi wisata ramah muslim. Meskipun populasi muslim di Taiwan kurang dari 2 persen, kini destinasi wisata ramah muslim makin mudah ditemui. Lima destinasi di antaranya adalah Gaia Hotel di pegunungan Beitou, Chiang Kai-shek Memorial Hall, Muslim Beef Noodles Restaurant, National Palace Museum Taipei, dan Taipei Cultural Mosque.",
+   "psg": "Lima Destinasi Wisata Ramah Muslim di Taiwan Angka wisatawan muslim yang berlibur ke Taiwan terus meningkat. Pada 2017, turis dari Asia Tenggara yang berkunjung ke Taiwan meningkat 30 persen dari tahun sebelumnya. Angka terbanyak berasal dari warga negara mayoritas muslim, seperti Malaysia dan Indonesia.\nMeningkatnya antusias wisatawan muslim ini mendorong pemerintah Taiwan terus mengembangkan destinasi wisata ramah muslim. Meskipun populasi muslim di Taiwan kurang dari 2 persen, kini destinasi wisata ramah muslim makin mudah ditemui. Lima destinasi di antaranya adalah Gaia Hotel di pegunungan Beitou, Chiang Kai-shek Memorial Hall, Muslim Beef Noodles Restaurant, National Palace Museum Taipei, dan Taipei Cultural Mosque.",
    "exp": "✅ (A) 原文「Angka terbanyak berasal dari warga negara mayoritas muslim, seperti Malaysia dan Indonesia」，馬來西亞與印尼是來臺穆斯林旅客最多的來源國。\n❌ (B) 標題是「Lima Destinasi Wisata Ramah Muslim di Taiwan」，少了「Ramah Muslim（穆斯林友善）」。\n❌ (C) 文章只給成長率 30%，沒寫 2017 年穆斯林旅客的確切人數。\n❌ (D) 穆斯林人口不到 2%，正說明臺灣不是穆斯林國家，因果顛倒。\n📚 出處：印尼語閱讀測驗（文章細節理解）"
   },
   {
@@ -1144,7 +1144,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
     "Destinasi ramah muslim Taiwan terus berkembang."
    ],
    "a": 1,
-   "psg": "Lima Destinasi Wisata Ramah Muslim di Taiwan Angka wisatawan muslim yang berlibur ke Taiwan terus meningkat. Pada 2017, turis dari Asia Tenggara yang berkunjung ke Taiwan meningkat 30 persen dari tahun sebelumnya. Angka terbanyak berasal dari warga negara mayoritas muslim, seperti Malaysia dan Indonesia. Meningkatnya antusias wisatawan muslim ini mendorong pemerintah Taiwan terus mengembangkan destinasi wisata ramah muslim. Meskipun populasi muslim di Taiwan kurang dari 2 persen, kini destinasi wisata ramah muslim makin mudah ditemui. Lima destinasi di antaranya adalah Gaia Hotel di pegunungan Beitou, Chiang Kai-shek Memorial Hall, Muslim Beef Noodles Restaurant, National Palace Museum Taipei, dan Taipei Cultural Mosque.",
+   "psg": "Lima Destinasi Wisata Ramah Muslim di Taiwan Angka wisatawan muslim yang berlibur ke Taiwan terus meningkat. Pada 2017, turis dari Asia Tenggara yang berkunjung ke Taiwan meningkat 30 persen dari tahun sebelumnya. Angka terbanyak berasal dari warga negara mayoritas muslim, seperti Malaysia dan Indonesia.\nMeningkatnya antusias wisatawan muslim ini mendorong pemerintah Taiwan terus mengembangkan destinasi wisata ramah muslim. Meskipun populasi muslim di Taiwan kurang dari 2 persen, kini destinasi wisata ramah muslim makin mudah ditemui. Lima destinasi di antaranya adalah Gaia Hotel di pegunungan Beitou, Chiang Kai-shek Memorial Hall, Muslim Beef Noodles Restaurant, National Palace Museum Taipei, dan Taipei Cultural Mosque.",
    "exp": "✅ (B) 本題問「不符合」文章的敘述。文章只說馬來西亞、印尼等是穆斯林占多數的國家，並未說東南亞所有國家都是穆斯林國家，實際上泰國、菲律賓、越南等也不是，故此選項不符。\n❌ (A) 文中把馬來西亞、印尼列為東南亞旅客的來源國，屬東南亞國家，與文章相符。\n❌ (C) 原文寫「Gaia Hotel di pegunungan Beitou」，位於北投山區，相符。\n❌ (D) 文章說政府持續發展穆斯林友善景點，相符。\n📚 出處：印尼語閱讀測驗（判斷不符文意之敘述）"
   }
  ]

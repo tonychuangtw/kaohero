@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following responses is unsuitable? Informant: The building is on fire! Deputy desk: ＿＿＿",
+   "q": "Which of the following responses is unsuitable?\nInformant: The building is on fire!\nDeputy desk: ＿＿＿",
    "o": [
     "Please stay calm. We will do our best to help you.",
     "Jump off the building immediately.",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Fireman: What ＿＿＿ does he have? Passerby: He has the breathing difficulty.",
+   "q": "Fireman: What ＿＿＿ does he have?\nPasserby: He has the breathing difficulty.",
    "o": [
     "syllabus",
     "symptoms",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Civilian: Mrs. Lee has labor pains in the abdomen. It seems that she is going to ＿＿＿ a baby.Fire department: Ask her to relax and breathe through her mouth. Tell her not to push. Reassure Mrs. Lee. Tell her you have dispatched aid.",
+   "q": "Civilian: Mrs. Lee has labor pains in the abdomen. It seems that she is going to ＿＿＿ a baby.\nFire department: Ask her to relax and breathe through her mouth. Tell her not to push. Reassure Mrs. Lee. Tell her you have dispatched aid.",
    "o": [
     "discharge",
     "release",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Civilian: Someone is about to commit suicide by jumping off a building! Fire department: We will dispatch ＿＿＿ to you right now.",
+   "q": "Civilian: Someone is about to commit suicide by jumping off a building!\nFire department: We will dispatch ＿＿＿ to you right now.",
    "o": [
     "propellers",
     "paramedics",

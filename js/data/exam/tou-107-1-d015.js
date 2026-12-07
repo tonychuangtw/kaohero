@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ kita berangkat?B: Kira-kira setengah jam lagi.",
+   "q": "A: ＿＿＿ kita berangkat?\nB: Kira-kira setengah jam lagi.",
    "o": [
     "Apa",
     "Mana",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "①Gunung ＿＿＿ ②Kuil ③Pasar malam ④Museum ⑤Pantai. Manakah yang merupakan tempat wisata alam?",
+   "q": "①Gunung ＿＿＿ ②Kuil ③Pasar malam ④Museum ⑤Pantai.\nManakah yang merupakan tempat wisata alam?",
    "o": [
     "①dan②",
     "①dan⑤",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Aku tinggal di desa.Pertanyaan yang sesuai dengan jawaban di atas adalah?",
+   "q": "Aku tinggal di desa.\nPertanyaan yang sesuai dengan jawaban di atas adalah?",
    "o": [
     "Di mana kamu tinggal ?",
     "Kapan kamu tinggal di desa?",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Bu Karim: \"Apakah adik tahu rumah Bu Sinta?\"Kemal: \"Saya tahu, Bu. Mari saya antar!\"Bu Karim: ＿＿＿",
+   "q": "Bu Karim: \"Apakah adik tahu rumah Bu Sinta?\"\nKemal: \"Saya tahu, Bu. Mari saya antar!\"\nBu Karim: ＿＿＿",
    "o": [
     "\"Dimana rumahnya, Bu Karim?\"",
     "\"Terima kasih Bu!\"",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "\"Saya puas berbelanja di koperasi karena barangnya bagus dan harganya murah.\" Kalimat di atas menyatakan.",
+   "q": "\"Saya puas berbelanja di koperasi karena barangnya bagus dan harganya murah.\"\nKalimat di atas menyatakan.",
    "o": [
     "harapan",
     "kepuasan",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Tujuh puluh lima rupiah lima puluh sen. Jika ditulis dalam bentuk angka, penulisannya yang benar adalah ＿＿＿ .",
+   "q": "Tujuh puluh lima rupiah lima puluh sen.\nJika ditulis dalam bentuk angka, penulisannya yang benar adalah ＿＿＿ .",
    "o": [
     "Rp 75,50",
     "Rp 755,0",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini!Saat melakukan kunjungan ke pura yang ada di Pulau Bali, maka ＿＿＿ .",
+   "q": "Lengkapi kalimat di bawah ini!\nSaat melakukan kunjungan ke pura yang ada di Pulau Bali, maka ＿＿＿ .",
    "o": [
     "Pengunjung harus mengenakan pakaian yang sopan",
     "Pengunjung bebas mengenakan pakaian apa saja",

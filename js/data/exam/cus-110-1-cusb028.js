@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusb028'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列那些屬於鏈鎖成長型的聚合物（chain-growth polymers）？I.耐綸（nylon），II.高密度聚乙烯（HDPE），III.特夫綸（Teflon），IV.聚酯（PET）",
+   "q": "下列那些屬於鏈鎖成長型的聚合物（chain-growth polymers）？\nI.耐綸（nylon），II.高密度聚乙烯（HDPE），III.特夫綸（Teflon），IV.聚酯（PET）",
    "o": [
     "I, II",
     "II, III",

@@ -76,7 +76,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e018'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "假設 x 以及 y 為兩個二進位之四位元 2 補數格式之整數，其值分別為：x = 0010 以及 y = 1100x-y 的十進位數值為何？",
+   "q": "假設 x 以及 y 為兩個二進位之四位元 2 補數格式之整數，其值分別為：\nx = 0010 以及 y = 1100x-y 的十進位數值為何？",
    "o": [
     "2",
     "-2",
@@ -119,7 +119,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e018'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "如果我們要使用 HTML 的語法在網頁上顯示下列的文字：I like HTML請問那一個語法是正確的？",
+   "q": "如果我們要使用 HTML 的語法在網頁上顯示下列的文字：\nI like HTML\n請問那一個語法是正確的？",
    "o": [
     "<b></i>I like HTML<i></b>",
     "<i></b>I like HTML<i></b>",
@@ -147,7 +147,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e018'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "依據一般常見的通用程式語言，下列的算術運算式所計算出來的值為何？3 * 4 % 6 + 4 *5",
+   "q": "依據一般常見的通用程式語言，下列的算術運算式所計算出來的值為何？\n3 * 4 % 6 + 4 *5",
    "o": [
     "20",
     "22",
@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e018'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "依據下列 C 語言的程式片段，那一行程式碼可能永遠不會被執行到？while (a < 10)a = a + 5;if (a < 12)a = a + 2;if (a <= 11)a = 5;",
+   "q": "依據下列 C 語言的程式片段，那一行程式碼可能永遠不會被執行到？\nwhile (a < 10)\n      a = a + 5;\nif (a < 12)\n      a = a + 2;\nif (a <= 11)\n      a = 5;",
    "o": [
     "a = a + 5;",
     "a = a + 2;",
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e018'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列的 R()為一個 C 語言的遞迴函式片段，若 R(3, 7)執行後，其回傳值為何？int R (int a, int x){if (x == 0)return 1;elsereturn (a * R(a, x – 1));}",
+   "q": "下列的 R()為一個 C 語言的遞迴函式片段，若 R(3, 7)執行後，其回傳值為何？\nint R (int a, int x){\n     if (x == 0)\n         return 1;\n     else\n         return (a * R(a, x – 1));\n}",
    "o": [
     "128",
     "2187",
@@ -246,7 +246,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e018'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "假設有一個資料關聯表（relation）Books，其關聯表綱要（schema）定義如下：Books（ISBN, Title, CopyrightYear, Author, Publisher, PublisherURL, AuthorEmail）請問那一個資料屬性（attribute）可以做為該關聯的主鍵（primary key）？",
+   "q": "假設有一個資料關聯表（relation）Books，其關聯表綱要（schema）定義如下：\nBooks（ISBN, Title, CopyrightYear, Author, Publisher, PublisherURL, AuthorEmail）\n請問那一個資料屬性（attribute）可以做為該關聯的主鍵（primary key）？",
    "o": [
     "ISBN",
     "Title",
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e018'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "根據下列按字母順序（alphabetical order）排列的字元數列，若使用二元搜尋法進行搜尋，至少需要幾次的資料比對才可以找到字元 L（包含 L 本身）？L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z",
+   "q": "根據下列按字母順序（alphabetical order）排列的字元數列，若使用二元搜尋法進行搜尋，至少需要幾次的資料比對才可以找到字元 L（包含 L 本身）？\nL, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z",
    "o": [
     "1",
     "2",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e018'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "給定下列一個 C 語言程式片段，其中 s 被宣告為全域變數（global variable），此程式執行後的輸出結果為何？int s = 1; //全域變數void add (int a){int s = 6;for( ; a>=0; a=a-1){printf(\"%d,\", s);s++;printf(\"%d,\", s);}}int main(){printf(\"%d,\", s);add(s);printf(\"%d,\", s);s = 9;printf(\"%d\", s);return 0;}",
+   "q": "給定下列一個 C 語言程式片段，其中 s 被宣告為全域變數（global variable），此程式執行後的輸出結果為何？\nint s = 1; //全域變數\nvoid add (int a){\n     int s = 6;\n     for( ; a>=0; a=a-1){\n         printf(\"%d,\", s);\n        s++;\n         printf(\"%d,\", s);\n     }\n}\nint main(){\n     printf(\"%d,\", s);\n     add(s);\n     printf(\"%d,\", s);\n     s = 9;\n     printf(\"%d\", s);\n     return 0;\n}",
    "o": [
     "1,6,7,7,8,8,9",
     "1,6,7,7,8,1,9",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e018'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "若輸入整數依序為 0, 1, 2, 3, 4, 5, 6, 7, 8, 9，下列 C 語言程式片段的 x[] 陣列的元素值依順序為何？int x[10] = {0};for (int i=0; i<10; i++){scanf(\"%d\", &x[(i+2)%10]);}",
+   "q": "若輸入整數依序為 0, 1, 2, 3, 4, 5, 6, 7, 8, 9，下列 C 語言程式片段的 x[] 陣列的元素值依順序為何？\nint x[10] = {0};\n for (int i=0; i<10; i++){\n    scanf(\"%d\", &x[(i+2)%10]);\n}",
    "o": [
     "0, 1, 2, 3, 4, 5, 6, 7, 8, 9",
     "2, 0, 2, 0, 2, 0, 2, 0, 2, 0",
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e018'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "求下列 C 語言遞迴函數值 ds(5)=? int ds(int n){if(n<=2)return 1;else return (ds(n-3)+ds(n-2)+ds(n-1)+2);}",
+   "q": "求下列 C 語言遞迴函數值 ds(5)=?\nint ds(int n){if(n<=2)return 1;\nelse\n    return (ds(n-3)+ds(n-2)+ds(n-1)+2);}",
    "o": [
     "5",
     "8",

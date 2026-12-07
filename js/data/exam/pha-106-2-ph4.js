@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "化療處方內容為「Trastuzumab 8 mg/kg give 480 mg in 0.9% NaCl 250 mL IV infusion over 90 minutes」，依序回答下列三題。若只有Herceptin®（trastuzumab）440 mg/vial，有關備藥與處理剩藥之敘述，下列何者正確？",
+   "q": "化療處方內容為「Trastuzumab 8 mg/kg give 480 mg in 0.9% NaCl 250 mL IV infusion over 90 minutes」，依序回答下列三題。\n若只有Herceptin®（trastuzumab）440 mg/vial，有關備藥與處理剩藥之敘述，下列何者正確？",
    "o": [
     "備Herceptin® 2 vials，各加normal saline 20 mL/vial 1 vial回溶（reconstitute），剩下的400 mg寫上：放冰箱冷藏28天",
     "備Herceptin® 2 vials，各以原盒所附的注射用水20 mL/amp回溶，剩下的400 mg寫上：放冰箱冷藏24小時",

@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "當主程式呼叫下列函數時，則結束後 sum 的值為：void main(){int sum=0;for(int i=1;i<3;i++) {sum=sum+1 ;}}",
+   "q": "當主程式呼叫下列函數時，則結束後 sum 的值為：\nvoid main()\n{\n     int sum=0;\n     for(int i=1;i<3;i++) {\n        sum=sum+1 ;\n     }\n}",
    "o": [
     "3",
     "2",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib008'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "當主程式呼叫下列函數時，傳入的參數 n=1，則執行後的回傳值為：int function(int n){int ans=10;if(n<0)ans=ans++;else if(n==0)ans=ans;elseans=ans*ans;return ans;}",
+   "q": "當主程式呼叫下列函數時，傳入的參數 n=1，則執行後的回傳值為：\nint function(int n)\n{\n    int ans=10;\n    if(n<0)\n        ans=ans++;\n    else if(n==0)\n        ans=ans;\n    else\n        ans=ans*ans;\n    return ans;\n}",
    "o": [
     "1",
     "2",
@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "執行下列程式碼後，arr[2][7]等於多少？int main() {int arr[5][10];for(int i = 0; i <5; i++){for(int j = 0; j < 10; j++)arr[i][j] = (i+1) * (j+2);}}",
+   "q": "執行下列程式碼後，arr[2][7]等於多少？\nint main() {\n    int arr[5][10];\n    for(int i = 0; i <5; i++)\n        {\n        for(int j = 0; j < 10; j++)\n             arr[i][j] = (i+1) * (j+2);\n        }\n}",
    "o": [
     "16",
     "18",

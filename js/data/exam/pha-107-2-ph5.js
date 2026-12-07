@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "高女士72歲，由護理之家入院，入院前兩天出現發燒、食慾不佳、噁心、嘔吐、與腰部兩側疼痛。過去兩週因排尿困難開始使用導尿管。入院體溫39℃，WBC 18,000 / mm³，bands 10%，尿液分析：＞20bacteria /HPF（high power field）、＞15 leukocytes/HPF，creatinine clearance 30 mL/min。依序回答下列三題。下列選項何者不是判斷此病人尿道感染的signs與symptoms？",
+   "q": "高女士72歲，由護理之家入院，入院前兩天出現發燒、食慾不佳、噁心、嘔吐、與腰部兩側疼痛。過去兩週因排尿困難開始使用導尿管。入院體溫39℃，WBC 18,000 / mm³，bands 10%，尿液分析：＞20bacteria /HPF（high power field）、＞15 leukocytes/HPF，creatinine clearance 30 mL/min。依序回答下列三題。\n下列選項何者不是判斷此病人尿道感染的signs與symptoms？",
    "o": [
     "發燒",
     "使用導尿管",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "李小姐為腹膜透析病人，無藥品過敏史。今有發燒現象，透析液中白血球上升至330 /mm³，neutrophils62%。依序回答下列三題。李小姐發燒最可能的原因為何？",
+   "q": "李小姐為腹膜透析病人，無藥品過敏史。今有發燒現象，透析液中白血球上升至330 /mm³，neutrophils62%。依序回答下列三題。\n李小姐發燒最可能的原因為何？",
    "o": [
     "透析液過敏",
     "產生自體免疫抗體",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "林伯伯66歲，有慢性阻塞性肺疾（COPD），退休後罹患焦慮症。依序回答下列三題。下列何者是最適當的選擇？",
+   "q": "林伯伯66歲，有慢性阻塞性肺疾（COPD），退休後罹患焦慮症。依序回答下列三題。\n下列何者是最適當的選擇？",
    "o": [
     "alprazolam",
     "buspirone",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "張先生58歲，身高170公分，體重68公斤，有高血壓、糖尿病、慢性腎功能不全及痛風病史，長期用藥控制；抽菸達40年。3天前張先生因急性肺炎住院，住院期間血壓138/68 mmHg，空腹12小時後測得T-CHO250 mg/dL、TG 175 mg/dL、HDL-C 65 mg/dL，glucose ac、TSH、ALT、AST均正常，BUN 16 mg/dL、SCr 1.6 mg/dL。依序回答下列三題。張先生LDL-C為多少mg/dL？",
+   "q": "張先生58歲，身高170公分，體重68公斤，有高血壓、糖尿病、慢性腎功能不全及痛風病史，長期用藥控制；抽菸達40年。3天前張先生因急性肺炎住院，住院期間血壓138/68 mmHg，空腹12小時後測得T-CHO250 mg/dL、TG 175 mg/dL、HDL-C 65 mg/dL，glucose ac、TSH、ALT、AST均正常，BUN 16 mg/dL、SCr 1.6 mg/dL。依序回答下列三題。\n張先生LDL-C為多少mg/dL？",
    "o": [
     "140",
     "150",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "王先生37歲，右腳大拇趾疼痛疑似急性痛風發作。依序回答下列三題。下列何者可用於痛風確診（definitive diagnosis）？",
+   "q": "王先生37歲，右腳大拇趾疼痛疑似急性痛風發作。依序回答下列三題。\n下列何者可用於痛風確診（definitive diagnosis）？",
    "o": [
     "關節液中有尿酸結晶",
     "白血球上升",

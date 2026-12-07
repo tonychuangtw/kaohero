@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raia009'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "令 S 為 (1, 0, i) 與 (1, 2, 1) 在三維複數空間所生成之子空間，則下列何者在 S 之正交補集（orthogonal complement）S⊥ 中？",
+   "q": "令 S 為 (1, 0, i) 與 (1, 2, 1) 在三維複數空間所生成之子空間，則下列何者在 S 之正交補集（orthogonal complement）S⊥\n中？",
    "o": [
     "(1, 0, − i )",
     "( 2, 1 + i, − 2i )",

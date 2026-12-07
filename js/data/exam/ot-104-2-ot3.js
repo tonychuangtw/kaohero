@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "某君手指斷指再接後，目前該手指之主動關節活動（active range of motion, AROM）範圍為MP：10～55度，PIP：30～80度，DIP：10～50度。該手指之 Total Active Motion（TAM）約為正常手指TAM的多少比例？",
+   "q": "某君手指斷指再接後，目前該手指之主動關節活動（active range of motion, AROM）範圍為MP：10～55度，PIP：30～80度，DIP：10～50度。該手指之 Total Active Motion（TAM）\n約為正常手指TAM的多少比例？",
    "o": [
     "10～20%",
     "30～40%",

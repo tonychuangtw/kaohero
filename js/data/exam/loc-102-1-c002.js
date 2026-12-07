@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Bill: Could you tell me where the taxi stand is?The Clerk: ＿＿＿ .",
+   "q": "Bill: Could you tell me where the taxi stand is?\nThe Clerk: ＿＿＿ .",
    "o": [
     "Just follow that sign",
     "Just follow that schedule",
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Ann: The new manager is going to ＿＿＿ and move into the office next Monday. Bill: I heard about it already.",
+   "q": "Ann: The new manager is going to ＿＿＿ and move into the office next Monday.\nBill: I heard about it already.",
    "o": [
     "take in",
     "take care",

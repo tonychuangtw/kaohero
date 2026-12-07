@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib007'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列為 Java 撰寫的程式碼，int count = 0;do {if (count*2 > (count+10)/2) {break;}count++;} while (count >0);請問下列答案何者正確？",
+   "q": "下列為 Java 撰寫的程式碼，\nint count = 0;\ndo {\n  if (count*2 > (count+10)/2) {\n    break;\n  }\n  count++;\n} while (count >0);\n請問下列答案何者正確？",
    "o": [
     "do while 將成為無窮迴圈",
     "do while 將執行 5 次以上，就會因觸發 break 退出",
@@ -424,7 +424,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib007'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "印刷店老闆說：「A 格式的圖片能支援印刷色彩，最不會讓顏色失真，但是放大了會看到邊緣不平滑；B格式即使進行旋轉邊緣也很平滑，而且檔案格式還比較小。」請問以上內容的 A、B 格式應該對應那一個選項的描述？",
+   "q": "印刷店老闆說：「A 格式的圖片能支援印刷色彩，最不會讓顏色失真，但是放大了會看到邊緣不平滑；B格式即使進行旋轉邊緣也很平滑，而且檔案格式還比較小。」\n請問以上內容的 A、B 格式應該對應那一個選項的描述？",
    "o": [
     "A 格式是 BMP，B 格式是 PNG",
     "A 格式是 GIF，B 格式是 RAW",

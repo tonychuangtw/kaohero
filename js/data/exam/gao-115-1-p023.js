@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p023'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式碼，輸出為何？#include<stdio.h>int main(){int p =0, q =20;while (p < 3) {int q=0;p++;q++;}printf(“%d”, q);}",
+   "q": "執行下列 C 語言程式碼，輸出為何？\n#include<stdio.h>\nint main(){\n      int p =0, q =20;\n       while (p < 3) {\n             int q=0;\n             p++;\n             q++;\n       }\n       printf(“%d”, q);\n}",
    "o": [
     "2",
     "3",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p023'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Python 二維陣列 s 如下，其中 s[1][3]是那個數字？s=[[50, 60, 80, 90, 100],[89, 84, 73, 85, 69],[66, 91, 55, 81, 75]]",
+   "q": "Python 二維陣列 s 如下，其中 s[1][3]是那個數字？\ns=[[50, 60, 80, 90, 100],[89, 84, 73, 85, 69],[66, 91, 55, 81, 75]]",
    "o": [
     "80",
     "90",
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為本 Python 程式之輸出？tw_one = \"Taiwan No. One.\"print(tw_one[2:6])",
+   "q": "下列何者為本 Python 程式之輸出？\ntw_one = \"Taiwan No. One.\"\nprint(tw_one[2:6])",
    "o": [
     ". On",
     "an No. One",
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "給定下列以 C 語言實作的函數 A，下列敘述何者錯誤？int A(int m, int n){if (m < n)return 0;elsereturn A(m-n, n)+1;}",
+   "q": "給定下列以 C 語言實作的函數 A，下列敘述何者錯誤？\nint A(int m, int n)\n{\n        if (m < n)\n             return 0;\n        else\n             return A(m-n, n)+1;\n}",
    "o": [
     "A(4, 2)=A(2, 2)+1",
     "A(2, 8)=A(2, 7)",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "考慮執行以下的程式碼片段：i=1;s=0;do {i++;s+=i;} while(s<=k);下列何者正確？",
+   "q": "考慮執行以下的程式碼片段：\n   i=1;\n   s=0;\n  do {\n     i++;\n     s+=i;\n  } while(s<=k);\n下列何者正確？",
    "o": [
     "當 k=15 時，執行迴圈後變數 s 為 16",
     "當 k=20 時，執行迴圈後變數 s 為 20",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "撰寫以下 Python 程式最後得到的輸出結果為 720，MASK 部分的程式碼應為何？def factorial(n):if n == 1:return 1else:return (n * factorial(n - 1))print(MASK)",
+   "q": "撰寫以下 Python 程式最後得到的輸出結果為 720，MASK 部分的程式碼應為何？\ndef factorial(n):\n   if n == 1:\n      return 1\n   else:\n      return (n * factorial(n - 1))\nprint(MASK)",
    "o": [
     "factorial(5)",
     "factorial(6)",
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "考慮以下的 C 語言程式：int f(int x, int *y) {*y=x+1;return x+2;}如果主程式為：int main(){int x=3;x=x*f(x,&x);printf(\"%d\",x);return 0;}則執行結果為何？",
+   "q": "考慮以下的 C 語言程式：\nint f(int x, int *y) {\n   *y=x+1;\n   return x+2;\n}\n如果主程式為：\nint main()\n{\n   int x=3;\n   x=x*f(x,&x);\n   printf(\"%d\",x);\n   return 0;\n}\n則執行結果為何？",
    "o": [
     "15",
     "18",
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "C++程式片段如下：class Student {private:int score;public:void setScore(int n) {if(n>=90)score=100;else if(n>=60 && n<90)score=n+5;elsescore=n+3;}int getScore () {return score;}void showScore() {cout << getScore() << endl;}};若執行以下敘述會得到什麼結果？Student stu;stu.setScore(80);stu.showScore();",
+   "q": "C++程式片段如下：\nclass Student {\n  private:\n   int score;\n  public:\n   void setScore(int n) {\n     if(n>=90)\n       score=100;\n     else if(n>=60 && n<90)\n       score=n+5;\n     else\n       score=n+3;\n   }\n   int getScore () {\n     return score;\n   }\n   void showScore() {\n     cout << getScore() << endl;\n   }\n};\n若執行以下敘述會得到什麼結果？\n  Student stu;\n  stu.setScore(80);\n  stu.showScore();",
    "o": [
     "80",
     "83",

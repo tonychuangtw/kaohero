@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p026'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "使用雜湊（Hashing）法時，以 f 表示雜湊函式（Hash function），以 ht 表示雜湊表（Hash table），且 ht分為 ht[0]、ht[1]、…、ht[b-1]等共計 b 個桶（Bucket），每桶可存入 s 筆資料。若 T 為所有可能資料鍵（Key）值之總數，n 為實際存入 ht 之資料筆數，定義 ht 之負載密度（Loading density）α = n /（s × b），ht 之鍵值密度（Key density）ρ = n/T，則：①0＜α＜1，0＜ρ＜1 且 ρ＜α ②若 α＝ρ，則不會發生碰撞（Collision）但可能發生滿溢（Overflow） ③若 α＜ρ，則不會發生滿溢但可能發生碰撞 ④若 s＞b 且 α＜ρ，則不會發生滿溢亦不會發生碰撞 ⑤理想之雜湊函式 f 設計應滿足 α ≈ 1 且 ρ ≈ 0請由下列選項中選出最適合者：",
+   "q": "使用雜湊（Hashing）法時，以 f 表示雜湊函式（Hash function），以 ht 表示雜湊表（Hash table），且 ht分為 ht[0]、ht[1]、…、ht[b-1]等共計 b 個桶（Bucket），每桶可存入 s 筆資料。若 T 為所有可能資料鍵（Key）值之總數，n 為實際存入 ht 之資料筆數，定義 ht 之負載密度（Loading density）α = n /（s × b），ht 之鍵值密度（Key density）ρ = n/T，則：\n①0＜α＜1，0＜ρ＜1 且 ρ＜α\n②若 α＝ρ，則不會發生碰撞（Collision）但可能發生滿溢（Overflow）\n③若 α＜ρ，則不會發生滿溢但可能發生碰撞\n④若 s＞b 且 α＜ρ，則不會發生滿溢亦不會發生碰撞\n⑤理想之雜湊函式 f 設計應滿足 α ≈ 1 且 ρ ≈ 0\n請由下列選項中選出最適合者：",
    "o": [
     "①④正確；②③錯誤",
     "④⑤正確；①②錯誤",
@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p026'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列的 Java 程式執行後輸出為何？import java.lang.*;class test{public static void main (String[] argv){int x=0, y=0;String a=new String(\"test\"); String b=new String(\"test\"); if (a==b) x++;if (a.compareTo(b)==0) y++;System.out.println(x+\" \"+y);}}",
+   "q": "下列的 Java 程式執行後輸出為何？\nimport java.lang.*;\nclass test\n{\n public static void main (String[] argv)\n {\n   int x=0, y=0;\n   String a=new String(\"test\");\n   String b=new String(\"test\");\n   if (a==b) x++;\n   if (a.compareTo(b)==0) y++;\n   System.out.println(x+\" \"+y);\n }\n}",
    "o": [
     "00",
     "01",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p026'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "執行以下 C 指令將產生的輸出為何？printf(\"%d\",0x12);",
+   "q": "執行以下 C 指令將產生的輸出為何？\nprintf(\"%d\",0x12);",
    "o": [
     "12",
     "012",
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p026'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕會印出幾個'Y'？int main( ) {for(int i=1;i<=6;i++){if(i%2==0) continue;for(int j=1;j<=10;j++){if(j%5==0) break;cout<<'Y';}}return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕會印出幾個'Y'？\nint main( ) {\n    for(int i=1;i<=6;i++){\n        if(i%2==0) continue;\n        for(int j=1;j<=10;j++){\n            if(j%5==0) break;\n            cout<<'Y';\n        }\n    }\n    return 0;\n}",
    "o": [
     "12",
     "24",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p026'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列關於結構處理之指令，何者語法正確？struct {int data;}a,b;struct {int data;}c;",
+   "q": "下列關於結構處理之指令，何者語法正確？\nstruct {\nint data;\n}a,b;\nstruct {\nint data;\n}c;",
    "o": [
     "if (a==b) {... }",
     "a=c;",
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p026'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "函數 A 是以 C 語言實作：int A(int m, int n){if (m<2)return n+1;elsereturn A(m-2,n/3);}請問 A(5,729)所回傳的值應為下列何者？",
+   "q": "函數 A 是以 C 語言實作：\nint A(int m, int n)\n{\n      if (m<2)\n           return n+1;\n      else\n           return A(m-2,n/3);\n}\n請問 A(5,729)所回傳的值應為下列何者？",
    "o": [
     "81",
     "82",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['gao-107-1-p026'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？#define f(z) z*z*zint main( ) {cout << f(1+2) << endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\n#define f(z) z*z*z\nint main( ) {\n    cout << f(1+2) << endl;\n    return 0;\n}",
    "o": [
     "7",
     "9",

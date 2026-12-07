@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "陳先生罹患下肢深層靜脈血栓（DVT），上午 8 點依標準 heparin dosing nomogram 給與 heparin，上午 9 點凝血監測指標為基礎值之 4 倍，依序回答下列三題。下列建議何者最適當？",
+   "q": "陳先生罹患下肢深層靜脈血栓（DVT），上午 8 點依標準 heparin dosing nomogram 給與 heparin，上午 9 點凝血監測指標為基礎值之 4 倍，依序回答下列三題。\n下列建議何者最適當？",
    "o": [
     "loading dose 過高，應使用 protamine sulfate 作為拮抗",
     "loading dose 剛打完，監測指標上升至 4 倍，未達目標值",
@@ -1028,7 +1028,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "王小姐 31 歲，剛生完小孩；近日常頭暈虛弱，其 Hgb 7.6 g/dL、Hct 25%、MCV 75 μm³、MCH 20 pg、serum iron 40 μg/dL、serum ferritin 9 μg/mL，依序回答下列三題。王小姐她可能有下列何種類型貧血？",
+   "q": "王小姐 31 歲，剛生完小孩；近日常頭暈虛弱，其 Hgb 7.6 g/dL、Hct 25%、MCV 75 μm³、MCH 20 pg、serum iron 40 μg/dL、serum ferritin 9 μg/mL，依序回答下列三題。\n王小姐她可能有下列何種類型貧血？",
    "o": [
     "macrocytic and hypochromic anemia",
     "microcytic and hyperchromic anemia",

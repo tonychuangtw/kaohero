@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "L’Italia è montuosa per più di due terzi. Le Alpi, _____ vetta più alta è il Monte Bianco, sono una meta ＿＿＿ turistica molto nota.",
+   "q": "L’Italia è montuosa per più di due terzi. Le Alpi, _____ vetta più alta è il Monte Bianco, sono una meta turistica molto nota.",
    "o": [
     "in cui",
     "la cui",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Con l’eccezione degli oltre 433.524 _____ censiti nel 2002, la popolazione di Taiwan è composta quasi ＿＿＿ interamente da cinesi di etnia Han.",
+   "q": "Con l’eccezione degli oltre 433.524 _____ censiti nel 2002, la popolazione di Taiwan è composta quasi interamente da cinesi di etnia Han.",
    "o": [
     "indigeni",
     "indiani",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "L’arte _____ contemporanea di Taiwan è sorta negli anni Quaranta nel paese di Yingge, nella zona sud di ＿＿＿ New Taipei City.",
+   "q": "L’arte _____ contemporanea di Taiwan è sorta negli anni Quaranta nel paese di Yingge, nella zona sud di New Taipei City.",
    "o": [
     "marziale",
     "ceramica",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Milano, 2 marzo 2011 ＿＿＿ Confermo la prenotazione telefonica di una camera singola con bagno presso il vostro albergo dal 10 al 12 ＿＿＿ marzo. Distinti saluti. Giorgio Celli",
+   "q": "Milano, 2 marzo 2011\nConfermo la prenotazione telefonica di una camera singola con bagno presso il vostro albergo dal 10 al 12 ＿＿＿ marzo. Distinti saluti. Giorgio Celli",
    "o": [
     "Disdici una prenotazione di una camera per una persona.",
     "L’hotel conferma la tua prenotazione dal 10 al 12 marzo.",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Il surf è praticato sulla costa orientale di Taiwan non solo in estate ma anche d’inverno, stagione in cui la ＿＿＿ temperatura può ancora _____ i 30-32 gradi, con un’umidità al 90% .",
+   "q": "Il surf è praticato sulla costa orientale di Taiwan non solo in estate ma anche d’inverno, stagione in cui la temperatura può ancora _____ i 30-32 gradi, con un’umidità al 90% .",
    "o": [
     "arrivare",
     "raggiungere",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "A Venezia ci sono alberghi _____ categoria: dagli ostelli a basso prezzo per i giovani, agli hotel a 5 stelle ＿＿＿ da 10.000 euro a notte.",
+   "q": "A Venezia ci sono alberghi _____ categoria: dagli ostelli a basso prezzo per i giovani, agli hotel a 5 stelle da 10.000 euro a notte.",
    "o": [
     "di tutte",
     "di ogni",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Professore, mi _____ un favore, mi consigli del materiale informativo per i genitori del mio amico che ＿＿＿ vogliono passare una settimana in Italia.",
+   "q": "Professore, mi _____ un favore, mi consigli del materiale informativo per i genitori del mio amico che vogliono passare una settimana in Italia.",
    "o": [
     "faccia",
     "fa’",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Con l’umidità del clima di Taiwan _____ facilmente, per cui è sconsigliabile visitare l’isola nei mesi estivi ＿＿＿ per chi soffre di particolari condizioni mediche.",
+   "q": "Con l’umidità del clima di Taiwan _____ facilmente, per cui è sconsigliabile visitare l’isola nei mesi estivi per chi soffre di particolari condizioni mediche.",
    "o": [
     "ci si stanca",
     "ce si stanca",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Anna: Quante città hai visitato? ＿＿＿ Mario: _____.",
+   "q": "Anna: Quante città hai visitato?\nMario: _____.",
    "o": [
     "Ne ho visitato tanti",
     "Ne ho visitate tante",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Lin Hwai-Min, oltre ad essere _____ e la forza creativa dietro la rinomata compagnia di danza Cloud Gate, ＿＿＿ è anche un importante autore di racconti.",
+   "q": "Lin Hwai-Min, oltre ad essere _____ e la forza creativa dietro la rinomata compagnia di danza Cloud Gate, è anche un importante autore di racconti.",
    "o": [
     "il fondamento",
     "la fondazione",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Per chi vuole seguire le collezioni _____, si inizia a partire dal 3° piano, dove si trovano i bronzi della ＿＿＿ dinastia Zhou, gli artefatti dell’età neolitica e i tesori della dinastia Qin e Han.",
+   "q": "Per chi vuole seguire le collezioni _____, si inizia a partire dal 3° piano, dove si trovano i bronzi della dinastia Zhou, gli artefatti dell’età neolitica e i tesori della dinastia Qin e Han.",
    "o": [
     "cronologico",
     "cronometro",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "La forte crisi demografica a Taiwan comincia ad _____ su diversi aspetti della vita, anche sulle università, ＿＿＿ che attualmente stanno cercando, in tutti i modi possibili, di attirare studenti.",
+   "q": "La forte crisi demografica a Taiwan comincia ad _____ su diversi aspetti della vita, anche sulle università, che attualmente stanno cercando, in tutti i modi possibili, di attirare studenti.",
    "o": [
     "effettuare",
     "avere affetto",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "L’Isola Verde, che era conosciuta come Isola Samasana nel XIX secolo, è un’isola vulcanica _____ costa ＿＿＿ orientale di Taiwan, nota in passato a causa delle prigioni e colonie penali.",
+   "q": "L’Isola Verde, che era conosciuta come Isola Samasana nel XIX secolo, è un’isola vulcanica _____ costa orientale di Taiwan, nota in passato a causa delle prigioni e colonie penali.",
    "o": [
     "fra",
     "dista da",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "All’aeroporto o in città ci sono le agenzie di noleggio; _____ patente italiana basta avere la patente ＿＿＿ internazionale.",
+   "q": "All’aeroporto o in città ci sono le agenzie di noleggio; _____ patente italiana basta avere la patente internazionale.",
    "o": [
     "anche con",
     "oltre",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Il nome della cittadina di Sanxia, _____ si trova uno dei templi più noti di Taiwan, si riferisce all’incontro ＿＿＿ di tre fiumi.",
+   "q": "Il nome della cittadina di Sanxia, _____ si trova uno dei templi più noti di Taiwan, si riferisce all’incontro di tre fiumi.",
    "o": [
     "da cui",
     "nel cui",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Nelle fabbriche di salsa di soia nera della provincia di Yunlin si possono vedere tutti e quattro i processi ＿＿＿ principali della _____, cioè la bollitura dei semi, la crescita della muffa, la fermentazione e l’estrazione.",
+   "q": "Nelle fabbriche di salsa di soia nera della provincia di Yunlin si possono vedere tutti e quattro i processi principali della _____, cioè la bollitura dei semi, la crescita della muffa, la fermentazione e l’estrazione.",
    "o": [
     "provvedimento",
     "produzione",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Secondo le teorie del feng shui, nei _____ naturali della vita ci sono polarità differenti che influenzano ogni ＿＿＿ cosa; ad esempio c’è l’energia del sole, che dona vitalità, aiutando gli organi interni a rilassarsi.",
+   "q": "Secondo le teorie del feng shui, nei _____ naturali della vita ci sono polarità differenti che influenzano ogni cosa; ad esempio c’è l’energia del sole, che dona vitalità, aiutando gli organi interni a rilassarsi.",
    "o": [
     "circhi",
     "ciclico",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Il colle del Campidoglio, con le importanti funzioni religiose e politiche che ospitava, _____ un ruolo di ＿＿＿ notevole rilevanza nella vita dell’antica Roma.",
+   "q": "Il colle del Campidoglio, con le importanti funzioni religiose e politiche che ospitava, _____ un ruolo di notevole rilevanza nella vita dell’antica Roma.",
    "o": [
     "portava",
     "reggeva",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Il governo di Taiwan si è dimesso dopo che il partito del Primo Ministro ha subìto la sua _____ sconfitta ＿＿＿ alle elezioni locali del 29 novembre 2014.",
+   "q": "Il governo di Taiwan si è dimesso dopo che il partito del Primo Ministro ha subìto la sua _____ sconfitta alle elezioni locali del 29 novembre 2014.",
    "o": [
     "peggiore",
     "peggio",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Matsu, dea del mare nella mitologia cinese, è ampiamente venerata nelle regioni _____ sudorientali della ＿＿＿ Cina ed è anche un’importante divinità a Taiwan.",
+   "q": "Matsu, dea del mare nella mitologia cinese, è ampiamente venerata nelle regioni _____ sudorientali della Cina ed è anche un’importante divinità a Taiwan.",
    "o": [
     "costiere",
     "costale",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Gli apparecchi elettronici devono restare spenti durante le fasi di decollo, rullaggio e atterraggio e finché ＿＿＿ _____ spento il segnale di cinture allacciate.",
+   "q": "Gli apparecchi elettronici devono restare spenti durante le fasi di decollo, rullaggio e atterraggio e finché _____ spento il segnale di cinture allacciate.",
    "o": [
     "venga",
     "non viene",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "La Commedia dell’arte _____ nel Seicento dall’arte degli attori che improvvisavano le scene di una ＿＿＿ commedia, seguendo una trama prestabilita.",
+   "q": "La Commedia dell’arte _____ nel Seicento dall’arte degli attori che improvvisavano le scene di una commedia, seguendo una trama prestabilita.",
    "o": [
     "nascesse",
     "naque",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Nell’ultimo decennio, mentre lo stipendio del lavoratore medio non è stato _____ con l’inflazione, i più ＿＿＿ ricchi hanno visto un notevole aumento di capitale.",
+   "q": "Nell’ultimo decennio, mentre lo stipendio del lavoratore medio non è stato _____ con l’inflazione, i più ricchi hanno visto un notevole aumento di capitale.",
    "o": [
     "passo a passo",
     "al passo",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Nel 2014 il parlamento di Taiwan è stato occupato in segno di protesta da _____ di attivisti, contrari a un ＿＿＿ accordo commerciale con la Cina che il governo si appresta a far entrare in vigore.",
+   "q": "Nel 2014 il parlamento di Taiwan è stato occupato in segno di protesta da _____ di attivisti, contrari a un accordo commerciale con la Cina che il governo si appresta a far entrare in vigore.",
    "o": [
     "centesimi",
     "centi",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Per chi ha la passione delle escursioni a piedi su sentieri di montagna, Taiwan offre _____ poco frequentate ＿＿＿ e di grande bellezza naturale.",
+   "q": "Per chi ha la passione delle escursioni a piedi su sentieri di montagna, Taiwan offre _____ poco frequentate e di grande bellezza naturale.",
    "o": [
     "mete",
     "meta",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Sempre più italiani fanno _____ nelle regioni dell’Italia meridionale, come la Puglia e la Calabria, ＿＿＿ approfittando del fatto che in queste zone le spiagge sono meno affollate e i prezzi degli alberghi sono ＿＿＿ più ragionevoli.",
+   "q": "Sempre più italiani fanno _____ nelle regioni dell’Italia meridionale, come la Puglia e la Calabria, approfittando del fatto che in queste zone le spiagge sono meno affollate e i prezzi degli alberghi sono più ragionevoli.",
    "o": [
     "villaggio",
     "vile",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Un piatto taiwanese che inorridisce i turisti al sol sentire l’odore è il tofu puzzolente, però il gusto non è poi ＿＿＿ cosìcattivo quanto _____ aspettare.",
+   "q": "Un piatto taiwanese che inorridisce i turisti al sol sentire l’odore è il tofu puzzolente, però il gusto non è poi cosìcattivo quanto _____ aspettare.",
    "o": [
     "si potesse aspettare",
     "si poteva aspettare",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "I metodi di cottura taiwanesi includono piatti cucinati in padella, che piacciono a chi interessa una dieta più ＿＿＿ sana, in quanto mantengono meglio le _____ nutrizionali dei cibi.",
+   "q": "I metodi di cottura taiwanesi includono piatti cucinati in padella, che piacciono a chi interessa una dieta più sana, in quanto mantengono meglio le _____ nutrizionali dei cibi.",
    "o": [
     "proprietà",
     "propietà",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "A Taiwan è _____ molto diffuso il “monopiede per selfie”, un braccio telescopico sul quale viene piazzato il ＿＿＿ cellulare, in modo da allontanarlo maggiormente da sé, cosìda comprendere più persone nell’inquadratura.",
+   "q": "A Taiwan è _____ molto diffuso il “monopiede per selfie”, un braccio telescopico sul quale viene piazzato il cellulare, in modo da allontanarlo maggiormente da sé, cosìda comprendere più persone nell’inquadratura.",
    "o": [
     "semmai",
     "giammai",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 台北被稱為「美食之都」是因為其餐飲種類極為豐富多元，gola 在此引申為「美食、口腹之慾」，故選 C。\n❌ (A) 「la gente è golosa」指人貪吃，並非城市得名的原因。\n❌ (B) 台北地名並非源自意指「喉嚨」的 gola。\n❌ (D) 並非只有貪吃的人才能住台北，語意荒謬。\n📚 出處：台灣文化閱讀：台北「美食之都」稱號（città della gola）",
-   "psg": "Taipei è un’ottima città per i giovani, sia per una semplice visita turistica, sia per un soggiorno più lungo. È un vero paradiso per chiunque abbia la passione per il buon cibo. Infatti una popolare rivista, che ha deciso di assegnare un vizio capitale alle più famose città asiatiche, non a caso ha indicato per Taipei il peccato della gola! A parte i ristoranti che offrono i piatti tipici che provengono da tutte le regioni cinesi (si ricorda infatti che l’esercito che accompagnò Chang Kai Shek quando fuggì a Taiwan proveniva da ogni angolo della Cina) è molto di moda la cucina giapponese. Siccome Taiwan è stata per cinquant’anni una provincia del Giappone, responsabile inoltre di aver costruito scuole e ospedali, c’è poco dell’antagonismo che invece anima la Cina Popolare nei confronti del Sol Levante, soprattutto in questi ultimi anni. Anzi, i giovani ritengono che lo stile, il cibo e i vestiti giapponesi siano di tendenza; se si frequenta il quartiere universitario durante il weekend, si possono vedere migliaia di studenti impegnati in cosplay, con parrucche e vestiti tratti da anime. Oltre a ciò, c’è una grande influenza occidentale dovuta dalla notevole presenza fino agli anni ‘70 dei soldati americani e adesso di una comunità di stranieri, tra cui tanti giovani insegnanti di inglese. Infatti per chi è di madrelingua inglese è facile trovare lavoro, mentre per le altre minoranze linguistiche, anche se ci sono minori possibilità, un impiego non è così difficile da trovare. Un’altra forte attrattiva per i giovani è sicuramente la vita notturna, che scatena Taipei quasi ogni notte, tra eventi, famosi dj e prezzi contenuti."
+   "psg": "Taipei è un’ottima città per i giovani, sia per una semplice visita turistica, sia per un soggiorno più lungo. È un vero paradiso per chiunque abbia la passione per il buon cibo. Infatti una popolare rivista, che ha deciso di assegnare un vizio capitale alle più famose città asiatiche, non a caso ha indicato per Taipei il peccato della gola! A parte i ristoranti che offrono i piatti tipici che provengono da tutte le regioni cinesi (si ricorda infatti che l’esercito che accompagnò Chang Kai Shek quando fuggì a Taiwan proveniva da ogni angolo della Cina) è molto di moda la cucina giapponese.\nSiccome Taiwan è stata per cinquant’anni una provincia del Giappone, responsabile inoltre di aver costruito scuole e ospedali, c’è poco dell’antagonismo che invece anima la Cina Popolare nei confronti del Sol Levante, soprattutto in questi ultimi anni. Anzi, i giovani ritengono che lo stile, il cibo e i vestiti giapponesi siano di tendenza; se si frequenta il quartiere universitario durante il weekend, si possono vedere migliaia di studenti impegnati in cosplay, con parrucche e vestiti tratti da anime.\nOltre a ciò, c’è una grande influenza occidentale dovuta dalla notevole presenza fino agli anni ‘70 dei soldati americani e adesso di una comunità di stranieri, tra cui tanti giovani insegnanti di inglese. Infatti per chi è di madrelingua inglese è facile trovare lavoro, mentre per le altre minoranze linguistiche, anche se ci sono minori possibilità, un impiego non è così difficile da trovare.\nUn’altra forte attrattiva per i giovani è sicuramente la vita notturna, che scatena Taipei quasi ogni notte, tra eventi, famosi dj e prezzi contenuti."
   },
   {
    "n": 72,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 日本曾統治台灣五十年（1895–1945），故選「hanno governato Taiwan per cinquant’anni」。\n❌ (A) 「si sono alleati」指結盟，日本並非與台灣結盟，而是殖民統治。\n❌ (C) 日本統治影響全台，並非只「popolato Taipei（使台北有人居住）」。\n❌ (D) 台北並非由日本人所建造。\n📚 出處：台灣歷史：日本統治台灣五十年（1895–1945）",
-   "psg": "Taipei è un’ottima città per i giovani, sia per una semplice visita turistica, sia per un soggiorno più lungo. È un vero paradiso per chiunque abbia la passione per il buon cibo. Infatti una popolare rivista, che ha deciso di assegnare un vizio capitale alle più famose città asiatiche, non a caso ha indicato per Taipei il peccato della gola! A parte i ristoranti che offrono i piatti tipici che provengono da tutte le regioni cinesi (si ricorda infatti che l’esercito che accompagnò Chang Kai Shek quando fuggì a Taiwan proveniva da ogni angolo della Cina) è molto di moda la cucina giapponese. Siccome Taiwan è stata per cinquant’anni una provincia del Giappone, responsabile inoltre di aver costruito scuole e ospedali, c’è poco dell’antagonismo che invece anima la Cina Popolare nei confronti del Sol Levante, soprattutto in questi ultimi anni. Anzi, i giovani ritengono che lo stile, il cibo e i vestiti giapponesi siano di tendenza; se si frequenta il quartiere universitario durante il weekend, si possono vedere migliaia di studenti impegnati in cosplay, con parrucche e vestiti tratti da anime. Oltre a ciò, c’è una grande influenza occidentale dovuta dalla notevole presenza fino agli anni ‘70 dei soldati americani e adesso di una comunità di stranieri, tra cui tanti giovani insegnanti di inglese. Infatti per chi è di madrelingua inglese è facile trovare lavoro, mentre per le altre minoranze linguistiche, anche se ci sono minori possibilità, un impiego non è così difficile da trovare. Un’altra forte attrattiva per i giovani è sicuramente la vita notturna, che scatena Taipei quasi ogni notte, tra eventi, famosi dj e prezzi contenuti."
+   "psg": "Taipei è un’ottima città per i giovani, sia per una semplice visita turistica, sia per un soggiorno più lungo. È un vero paradiso per chiunque abbia la passione per il buon cibo. Infatti una popolare rivista, che ha deciso di assegnare un vizio capitale alle più famose città asiatiche, non a caso ha indicato per Taipei il peccato della gola! A parte i ristoranti che offrono i piatti tipici che provengono da tutte le regioni cinesi (si ricorda infatti che l’esercito che accompagnò Chang Kai Shek quando fuggì a Taiwan proveniva da ogni angolo della Cina) è molto di moda la cucina giapponese.\nSiccome Taiwan è stata per cinquant’anni una provincia del Giappone, responsabile inoltre di aver costruito scuole e ospedali, c’è poco dell’antagonismo che invece anima la Cina Popolare nei confronti del Sol Levante, soprattutto in questi ultimi anni. Anzi, i giovani ritengono che lo stile, il cibo e i vestiti giapponesi siano di tendenza; se si frequenta il quartiere universitario durante il weekend, si possono vedere migliaia di studenti impegnati in cosplay, con parrucche e vestiti tratti da anime.\nOltre a ciò, c’è una grande influenza occidentale dovuta dalla notevole presenza fino agli anni ‘70 dei soldati americani e adesso di una comunità di stranieri, tra cui tanti giovani insegnanti di inglese. Infatti per chi è di madrelingua inglese è facile trovare lavoro, mentre per le altre minoranze linguistiche, anche se ci sono minori possibilità, un impiego non è così difficile da trovare.\nUn’altra forte attrattiva per i giovani è sicuramente la vita notturna, che scatena Taipei quasi ogni notte, tra eventi, famosi dj e prezzi contenuti."
   },
   {
    "n": 73,
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 蔣介石軍隊於 1949 年撤退來台，帶來中國各省的料理，故選「ha portato la cucina di tutte le parti della Cina」。\n❌ (B) 並非在台灣各地開設「民族餐廳」是其主要影響。\n❌ (C) 建造學校與醫院並非本段敘述重點。\n❌ (D) 蔣介石軍隊是逃來（fuggito da）中國、來到台灣，而非逃離台灣。\n📚 出處：台灣歷史與飲食文化：1949 年外省移民帶來各省菜系",
-   "psg": "Taipei è un’ottima città per i giovani, sia per una semplice visita turistica, sia per un soggiorno più lungo. È un vero paradiso per chiunque abbia la passione per il buon cibo. Infatti una popolare rivista, che ha deciso di assegnare un vizio capitale alle più famose città asiatiche, non a caso ha indicato per Taipei il peccato della gola! A parte i ristoranti che offrono i piatti tipici che provengono da tutte le regioni cinesi (si ricorda infatti che l’esercito che accompagnò Chang Kai Shek quando fuggì a Taiwan proveniva da ogni angolo della Cina) è molto di moda la cucina giapponese. Siccome Taiwan è stata per cinquant’anni una provincia del Giappone, responsabile inoltre di aver costruito scuole e ospedali, c’è poco dell’antagonismo che invece anima la Cina Popolare nei confronti del Sol Levante, soprattutto in questi ultimi anni. Anzi, i giovani ritengono che lo stile, il cibo e i vestiti giapponesi siano di tendenza; se si frequenta il quartiere universitario durante il weekend, si possono vedere migliaia di studenti impegnati in cosplay, con parrucche e vestiti tratti da anime. Oltre a ciò, c’è una grande influenza occidentale dovuta dalla notevole presenza fino agli anni ‘70 dei soldati americani e adesso di una comunità di stranieri, tra cui tanti giovani insegnanti di inglese. Infatti per chi è di madrelingua inglese è facile trovare lavoro, mentre per le altre minoranze linguistiche, anche se ci sono minori possibilità, un impiego non è così difficile da trovare. Un’altra forte attrattiva per i giovani è sicuramente la vita notturna, che scatena Taipei quasi ogni notte, tra eventi, famosi dj e prezzi contenuti."
+   "psg": "Taipei è un’ottima città per i giovani, sia per una semplice visita turistica, sia per un soggiorno più lungo. È un vero paradiso per chiunque abbia la passione per il buon cibo. Infatti una popolare rivista, che ha deciso di assegnare un vizio capitale alle più famose città asiatiche, non a caso ha indicato per Taipei il peccato della gola! A parte i ristoranti che offrono i piatti tipici che provengono da tutte le regioni cinesi (si ricorda infatti che l’esercito che accompagnò Chang Kai Shek quando fuggì a Taiwan proveniva da ogni angolo della Cina) è molto di moda la cucina giapponese.\nSiccome Taiwan è stata per cinquant’anni una provincia del Giappone, responsabile inoltre di aver costruito scuole e ospedali, c’è poco dell’antagonismo che invece anima la Cina Popolare nei confronti del Sol Levante, soprattutto in questi ultimi anni. Anzi, i giovani ritengono che lo stile, il cibo e i vestiti giapponesi siano di tendenza; se si frequenta il quartiere universitario durante il weekend, si possono vedere migliaia di studenti impegnati in cosplay, con parrucche e vestiti tratti da anime.\nOltre a ciò, c’è una grande influenza occidentale dovuta dalla notevole presenza fino agli anni ‘70 dei soldati americani e adesso di una comunità di stranieri, tra cui tanti giovani insegnanti di inglese. Infatti per chi è di madrelingua inglese è facile trovare lavoro, mentre per le altre minoranze linguistiche, anche se ci sono minori possibilità, un impiego non è così difficile da trovare.\nUn’altra forte attrattiva per i giovani è sicuramente la vita notturna, che scatena Taipei quasi ogni notte, tra eventi, famosi dj e prezzi contenuti."
   },
   {
    "n": 74,
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 台北大學商圈一帶有許多年輕人玩角色扮演（cosplay），故選 D。\n❌ (A) 該區並非以聚集許多日本人聞名。\n❌ (B) 文中重點是年輕人 cosplay，非日本餐廳林立。\n❌ (C) 「ci si traveste da giapponesi」指打扮成日本人，與文意不符。\n📚 出處：台灣文化閱讀：台北大學商圈的 cosplay 文化",
-   "psg": "Taipei è un’ottima città per i giovani, sia per una semplice visita turistica, sia per un soggiorno più lungo. È un vero paradiso per chiunque abbia la passione per il buon cibo. Infatti una popolare rivista, che ha deciso di assegnare un vizio capitale alle più famose città asiatiche, non a caso ha indicato per Taipei il peccato della gola! A parte i ristoranti che offrono i piatti tipici che provengono da tutte le regioni cinesi (si ricorda infatti che l’esercito che accompagnò Chang Kai Shek quando fuggì a Taiwan proveniva da ogni angolo della Cina) è molto di moda la cucina giapponese. Siccome Taiwan è stata per cinquant’anni una provincia del Giappone, responsabile inoltre di aver costruito scuole e ospedali, c’è poco dell’antagonismo che invece anima la Cina Popolare nei confronti del Sol Levante, soprattutto in questi ultimi anni. Anzi, i giovani ritengono che lo stile, il cibo e i vestiti giapponesi siano di tendenza; se si frequenta il quartiere universitario durante il weekend, si possono vedere migliaia di studenti impegnati in cosplay, con parrucche e vestiti tratti da anime. Oltre a ciò, c’è una grande influenza occidentale dovuta dalla notevole presenza fino agli anni ‘70 dei soldati americani e adesso di una comunità di stranieri, tra cui tanti giovani insegnanti di inglese. Infatti per chi è di madrelingua inglese è facile trovare lavoro, mentre per le altre minoranze linguistiche, anche se ci sono minori possibilità, un impiego non è così difficile da trovare. Un’altra forte attrattiva per i giovani è sicuramente la vita notturna, che scatena Taipei quasi ogni notte, tra eventi, famosi dj e prezzi contenuti."
+   "psg": "Taipei è un’ottima città per i giovani, sia per una semplice visita turistica, sia per un soggiorno più lungo. È un vero paradiso per chiunque abbia la passione per il buon cibo. Infatti una popolare rivista, che ha deciso di assegnare un vizio capitale alle più famose città asiatiche, non a caso ha indicato per Taipei il peccato della gola! A parte i ristoranti che offrono i piatti tipici che provengono da tutte le regioni cinesi (si ricorda infatti che l’esercito che accompagnò Chang Kai Shek quando fuggì a Taiwan proveniva da ogni angolo della Cina) è molto di moda la cucina giapponese.\nSiccome Taiwan è stata per cinquant’anni una provincia del Giappone, responsabile inoltre di aver costruito scuole e ospedali, c’è poco dell’antagonismo che invece anima la Cina Popolare nei confronti del Sol Levante, soprattutto in questi ultimi anni. Anzi, i giovani ritengono che lo stile, il cibo e i vestiti giapponesi siano di tendenza; se si frequenta il quartiere universitario durante il weekend, si possono vedere migliaia di studenti impegnati in cosplay, con parrucche e vestiti tratti da anime.\nOltre a ciò, c’è una grande influenza occidentale dovuta dalla notevole presenza fino agli anni ‘70 dei soldati americani e adesso di una comunità di stranieri, tra cui tanti giovani insegnanti di inglese. Infatti per chi è di madrelingua inglese è facile trovare lavoro, mentre per le altre minoranze linguistiche, anche se ci sono minori possibilità, un impiego non è così difficile da trovare.\nUn’altra forte attrattiva per i giovani è sicuramente la vita notturna, che scatena Taipei quasi ogni notte, tra eventi, famosi dj e prezzi contenuti."
   },
   {
    "n": 75,
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "needfig": true,
    "fig": "img/q/104040_410_0415_75.webp",
    "a": 2,
-   "psg": "Taipei è un’ottima città per i giovani, sia per una semplice visita turistica, sia per un soggiorno più lungo. È un vero paradiso per chiunque abbia la passione per il buon cibo. Infatti una popolare rivista, che ha deciso di assegnare un vizio capitale alle più famose città asiatiche, non a caso ha indicato per Taipei il peccato della gola! A parte i ristoranti che offrono i piatti tipici che provengono da tutte le regioni cinesi (si ricorda infatti che l’esercito che accompagnò Chang Kai Shek quando fuggì a Taiwan proveniva da ogni angolo della Cina) è molto di moda la cucina giapponese. Siccome Taiwan è stata per cinquant’anni una provincia del Giappone, responsabile inoltre di aver costruito scuole e ospedali, c’è poco dell’antagonismo che invece anima la Cina Popolare nei confronti del Sol Levante, soprattutto in questi ultimi anni. Anzi, i giovani ritengono che lo stile, il cibo e i vestiti giapponesi siano di tendenza; se si frequenta il quartiere universitario durante il weekend, si possono vedere migliaia di studenti impegnati in cosplay, con parrucche e vestiti tratti da anime. Oltre a ciò, c’è una grande influenza occidentale dovuta dalla notevole presenza fino agli anni ‘70 dei soldati americani e adesso di una comunità di stranieri, tra cui tanti giovani insegnanti di inglese. Infatti per chi è di madrelingua inglese è facile trovare lavoro, mentre per le altre minoranze linguistiche, anche se ci sono minori possibilità, un impiego non è così difficile da trovare. Un’altra forte attrattiva per i giovani è sicuramente la vita notturna, che scatena Taipei quasi ogni notte, tra eventi, famosi dj e prezzi contenuti.",
+   "psg": "Taipei è un’ottima città per i giovani, sia per una semplice visita turistica, sia per un soggiorno più lungo. È un vero paradiso per chiunque abbia la passione per il buon cibo. Infatti una popolare rivista, che ha deciso di assegnare un vizio capitale alle più famose città asiatiche, non a caso ha indicato per Taipei il peccato della gola! A parte i ristoranti che offrono i piatti tipici che provengono da tutte le regioni cinesi (si ricorda infatti che l’esercito che accompagnò Chang Kai Shek quando fuggì a Taiwan proveniva da ogni angolo della Cina) è molto di moda la cucina giapponese.\nSiccome Taiwan è stata per cinquant’anni una provincia del Giappone, responsabile inoltre di aver costruito scuole e ospedali, c’è poco dell’antagonismo che invece anima la Cina Popolare nei confronti del Sol Levante, soprattutto in questi ultimi anni. Anzi, i giovani ritengono che lo stile, il cibo e i vestiti giapponesi siano di tendenza; se si frequenta il quartiere universitario durante il weekend, si possono vedere migliaia di studenti impegnati in cosplay, con parrucche e vestiti tratti da anime.\nOltre a ciò, c’è una grande influenza occidentale dovuta dalla notevole presenza fino agli anni ‘70 dei soldati americani e adesso di una comunità di stranieri, tra cui tanti giovani insegnanti di inglese. Infatti per chi è di madrelingua inglese è facile trovare lavoro, mentre per le altre minoranze linguistiche, anche se ci sono minori possibilità, un impiego non è così difficile da trovare.\nUn’altra forte attrattiva per i giovani è sicuramente la vita notturna, che scatena Taipei quasi ogni notte, tra eventi, famosi dj e prezzi contenuti.",
    "exp": "✅ (C) 題意「說英語的人……」。文中說「per chi è di madrelingua inglese è facile trovare lavoro, mentre per le altre minoranze linguistiche… ci sono minori possibilità」：母語為英語者容易找到工作，其他語言少數族群機會較少，所以英語母語者比其他語言族群「sono avvantaggiati」（占優勢）。\n❌ (A) 「fanno facilmente amicizia con i taiwanesi」（容易和臺灣人交朋友）：文中沒有提到交友，只談找工作。\n❌ (B) 「difficilmente trovano un impiego」（很難找到工作）：與原文「è facile trovare lavoro」（容易找到工作）正好相反。\n❌ (D) 「lavorano tutti come insegnanti di inglese」（全都當英語老師）：原文只說外國人社群中「tanti giovani insegnanti di inglese」（有許多年輕英語老師），「tanti」是「很多」不是「全部」，選項說法過度推論。\n📚 出處：義大利語閱讀測驗：文章主旨與細節理解（mentre 表對比、tanti 與 tutti 的範圍差異）"
   },
   {

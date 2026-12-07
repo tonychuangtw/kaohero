@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusc016'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "John: I failed in my final exam.May: ＿＿＿ .John: I think so, too.",
+   "q": "John: I failed in my final exam.\nMay: ＿＿＿ .\nJohn: I think so, too.",
    "o": [
     "Congratulations! You had a wonderful holiday",
     "I studied very hard",
@@ -240,7 +240,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusc016'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Jane: The weather is so fine. Let’s have a walk in the park.Lisa: ＿＿＿ .Jane: I agree. Nobody wants to get a tan.",
+   "q": "Jane: The weather is so fine. Let’s have a walk in the park.\nLisa: ＿＿＿ .\nJane: I agree. Nobody wants to get a tan.",
    "o": [
     "We’d better put on some sunscreen lotion",
     "We’d prepare for the rainy day",
@@ -253,7 +253,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusc016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Joyce: I heard you had a car accident last week. Maria: Yes, but ＿＿＿ . Somebody came out of a side road without looking.",
+   "q": "Joyce: I heard you had a car accident last week.\nMaria: Yes, but ＿＿＿ . Somebody came out of a side road without looking.",
    "o": [
     "it wasn’t my fault",
     "it wasn’t my idea",
@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusc016'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: I have just been with the company for only one week. Boss: I know you are new here. But you must try your best to ＿＿＿ so that people will work with you.",
+   "q": "Clerk: I have just been with the company for only one week.\nBoss: I know you are new here. But you must try your best to ＿＿＿ so that people will work with you.",
    "o": [
     "mix up",
     "blend in",
@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusc016'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "A: Hello, is this Star Department store? B: No, I am afraid you have the wrong number. A: Is this nine-two-one, double three-two-one? B: No. This is six-two-one, double three-two-one. A: ＿＿＿＿",
+   "q": "A: Hello, is this Star Department store?\nB: No, I am afraid you have the wrong number.\nA: Is this nine-two-one, double three-two-one?\nB: No. This is six-two-one, double three-two-one.\nA: ＿＿＿＿",
    "o": [
     "This is great.",
     "May I speak to the manager?",

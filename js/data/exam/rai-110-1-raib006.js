@@ -102,7 +102,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言的程式，輸出結果為何？void foo(int n1, int n2) {int temp;temp = n1;n1 = n2;n2 = temp;}int main(void) {int x = 1, y = 2, z = 3;foo(x, y);foo(y, z);printf(“%d, %d, %d”, x, y, z);}",
+   "q": "執行下列 C 語言的程式，輸出結果為何？\nvoid foo(int n1, int n2) {\n  int temp;\n  temp = n1;\n  n1 = n2;\n  n2 = temp;\n}\n  int main(void) {\n  int x = 1, y = 2, z = 3;\n  foo(x, y);\n  foo(y, z);\n  printf(“%d, %d, %d”, x, y, z);\n  }",
    "o": [
     "2，3，1",
     "1，2，3",
@@ -242,7 +242,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "根據以下的 C++宣告，下列何者不是\"ListB\"類別的私有成員（private member）？class ListA {int first;public: void add(int);};class ListB: private ListA{int second;public: void put(int);};",
+   "q": "根據以下的 C++宣告，下列何者不是\"ListB\"類別的私有成員（private member）？\nclass ListA {\n   int first;\n   public:\nvoid add(int);\n};\nclass ListB: private ListA{\n   int second;\n   public:\nvoid put(int);\n};",
    "o": [
     "first",
     "add",
@@ -437,7 +437,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "如下所示之 C 程式，其輸出為？#include<stdio.h>int cc = 0, xx = 0, yy = 0;int f1(int nn){static int cc = 0;int xx = nn;cc++;}int f2(int nn){static int cc = 0;int yy = nn;xx = nn;cc++;}int main(void){f1(1);f2(2);printf(\"cc = %d, xx = %d, yy = %d\\n\", cc, xx, yy); return 0;}",
+   "q": "如下所示之 C 程式，其輸出為？\n#include<stdio.h>\nint cc = 0, xx = 0, yy = 0;\nint f1(int nn)\n{\n      static int cc = 0;\n      int xx = nn;\n      cc++;\n}\nint f2(int nn)\n{\n      static int cc = 0;\n      int yy = nn;\n      xx = nn;\n      cc++;\n}\nint main(void)\n{\n      f1(1);\n      f2(2);\n      printf(\"cc = %d, xx = %d, yy = %d\\n\", cc, xx, yy);\n      return 0;\n}",
    "o": [
     "cc = 0, xx = 2, yy = 0",
     "cc = 2, xx = 0, yy = 0",
@@ -451,7 +451,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式執行後，產生的輸出為何？#include <stdio.h>void unknown (){static int x = 10;x = x+10;printf(“%d;”, x);}int main () {unknown();unknown();}",
+   "q": "下列 C 語言程式執行後，產生的輸出為何？\n#include <stdio.h>\nvoid unknown (){\nstatic int x = 10;\n     x = x+10;\n     printf(“%d;”, x);\n}\nint main () {\n  unknown();\n  unknown();\n}",
    "o": [
     "10;10;",
     "10;20;",

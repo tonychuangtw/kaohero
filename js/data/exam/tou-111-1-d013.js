@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "A: Hai bisogno di aiuto?B: No, ＿＿＿ cavo da solo.",
+   "q": "A: Hai bisogno di aiuto?\nB: No, ＿＿＿ cavo da solo.",
    "o": [
     "me la",
     "me ne",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "A: Cerco un pullover da uomo. B: Che ＿＿＿ Le serve?",
+   "q": "A: Cerco un pullover da uomo.\nB: Che ＿＿＿ Le serve?",
    "o": [
     "taglia",
     "grandezza",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A: Se a mio marito non piace questa camicia, posso cambiarla?B: Certo, ma deve conservare ＿＿＿ .",
+   "q": "A: Se a mio marito non piace questa camicia, posso cambiarla?\nB: Certo, ma deve conservare ＿＿＿ .",
    "o": [
     "il conto",
     "lo scontrino",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A: Scusi, nel prezzo della stanza è compresa la colazione? B: Sì, la colazione è compresa. Sono compresi anche pranzo e cena.",
+   "q": "A: Scusi, nel prezzo della stanza è compresa la colazione?\nB: Sì, la colazione è compresa. Sono compresi anche pranzo e cena.",
    "o": [
     "L’albergo è a mezza pensione.",
     "Nel prezzo della stanza non sono inclusi i pasti.",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A: Dottore, ho un forte mal di testa e qualche linea di febbre. Cosa mi consiglia di fare?B: ＿＿＿ questa compressa due volte al giorno dopo i pasti.",
+   "q": "A: Dottore, ho un forte mal di testa e qualche linea di febbre. Cosa mi consiglia di fare?\nB: ＿＿＿ questa compressa due volte al giorno dopo i pasti.",
    "o": [
     "Prendi",
     "Prenda",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A: Buongiorno, dovrei partire per Parigi, ma ho dimenticato di stampare i biglietti. B: Non c’è problema. Può darmi il numero di ＿＿＿ ?A: Certo, KH5TU8.",
+   "q": "A: Buongiorno, dovrei partire per Parigi, ma ho dimenticato di stampare i biglietti. B: Non c’è problema. Può darmi il numero di ＿＿＿ ?\nA: Certo, KH5TU8.",
    "o": [
     "riserva",
     "prenotazione",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A: Buongiorno, vorrei acquistare un biglietto del regionale da Cremona a Venezia Santa Lucia.B: Mi dispiace, ma non ci sono treni diretti da Cremona. Bisogna ＿＿＿ a Brescia oa Mantova.",
+   "q": "A: Buongiorno, vorrei acquistare un biglietto del regionale da Cremona a Venezia Santa Lucia.\nB: Mi dispiace, ma non ci sono treni diretti da Cremona. Bisogna ＿＿＿ a Brescia oa Mantova.",
    "o": [
     "diventare",
     "cambiare",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "A: Buongiorno, vorrei prenotare una camera per me e mio marito. B: Certo, controllo subito se c’è ＿＿＿ .",
+   "q": "A: Buongiorno, vorrei prenotare una camera per me e mio marito.\nB: Certo, controllo subito se c’è ＿＿＿ .",
    "o": [
     "posizione",
     "collocazione",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "A: Per il pagamento come funziona? B: Può pagare in ＿＿＿ quando arriva in albergo, oppure pagare in anticipo con carta di credito.",
+   "q": "A: Per il pagamento come funziona?\nB: Può pagare in ＿＿＿ quando arriva in albergo, oppure pagare in anticipo con carta di credito.",
    "o": [
     "cassa",
     "soldi",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "“Sei in vacanza nella capitale, passeggi nel centro storico ed ecco che ti trovi davanti al capolavoro di Nicola Salvi: la Fontana di Trevi. Ora, come resistere alla tentazione di imitare il gesto di migliaia di turisti speranzosi? Persino un romano getterebbe una moneta nella fontana, anche fosse solo per sfizio!” Secondo il testo:",
+   "q": "“Sei in vacanza nella capitale, passeggi nel centro storico ed ecco che ti trovi davanti al capolavoro di Nicola Salvi: la Fontana di Trevi. Ora, come resistere alla tentazione di imitare il gesto di migliaia di turisti speranzosi? Persino un romano getterebbe una moneta nella fontana, anche fosse solo per sfizio!”\nSecondo il testo:",
    "o": [
     "Non molti turisti gettano una moneta nella Fontana di Trevi.",
     "I romani non gettano mai monete nella Fontana di Trevi.",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A: Buonasera signori, volete un menù?B: No, grazie. Io vorrei solo un secondo. Cosa avete oggi?A: Abbiamo pollo alla cacciatora e ＿＿＿ .",
+   "q": "A: Buonasera signori, volete un menù?\nB: No, grazie. Io vorrei solo un secondo. Cosa avete oggi?\nA: Abbiamo pollo alla cacciatora e ＿＿＿ .",
    "o": [
     "tagliatelle ai porcini",
     "patate al forno",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "A: Non trovo più il mio passaporto, sa a chi posso rivolgermi?B: Dovrebbe andare dalla polizia a fare una denuncia di ＿＿＿ .",
+   "q": "A: Non trovo più il mio passaporto, sa a chi posso rivolgermi?\nB: Dovrebbe andare dalla polizia a fare una denuncia di ＿＿＿ .",
    "o": [
     "perdita",
     "scomparsa",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "A: Sei mai stato in Puglia?B: Sì, ci sono andata ＿＿＿ .",
+   "q": "A: Sei mai stato in Puglia?\nB: Sì, ci sono andata ＿＿＿ .",
    "o": [
     "un paio di volte",
     "un due volte",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "A: Non mi sento bene. Mi gira la testa e mi sento svenire. B: Forse è meglio se ti portiamo ＿＿＿ .",
+   "q": "A: Non mi sento bene. Mi gira la testa e mi sento svenire.\nB: Forse è meglio se ti portiamo ＿＿＿ .",
    "o": [
     "alla camera d’emergenza",
     "al pronto soccorso",
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
     "Le opere d’arte non sono propietà di nessuno, ma di tutta la umanità."
    ],
    "a": 0,
-   "psg": "La bellezza è disseminata in tutto l’universo. Noi troviamo delle meraviglie anche nelle forme più elementari di vita. L’uomo ha tentato in tutti i tempi di ispirarsi alla bellezza della natura e della vita, di frasfonderne la perfezione nelle opera delle sue mani. Nacque così l’arte, nelle sue svariate manifestazioni. Musicisti e cantanti, pittori e scultori, architetti e ceramisti, poeti e scrittori, danzatori e attori abbelliscono e arricchiscono la vita. L’arte è, come ogni forma di cultura, senza frontiere. E naturalmente lo afferma p. Gian Carlo Michelini, dal 1964 a Taiwan, dove ha fondato un gruppo giovanile di danza per promuovere l’arte aborigena: “Eravamo pronti a sviluppare un’educazione alla danza che prendesse i migliori elementi culturali, soprattutto quelli appartenenti alle minoranze taiwanesi e aborigene, promuovendoli per un più ampio riconoscimento internazionale della ricchezza di questa bellissima isola”. Nel 1973, il Gruppo di Danza Lanyang è arrivato a Roma, per una performance in Vaticano. Poi ha fatto sette volte il giro del mondo attraverso l’America Latina e gli Stati Uniti, l’Europa e diversi Paesi asiatici. È importante notare, ci racconta il sacerdote: “Attraverso l’arte si possono comunicare i valori umani più importanti. Penso a tutta la tradizione artistica, secolare e religiosa, occidentale e orientale. Fortunatamente non si vive solo di ragionamento e di logica, la bellezza dell’espressione artistica spesso comunica molto di più di un difficile discorso”.",
+   "psg": "La bellezza è disseminata in tutto l’universo. Noi troviamo delle meraviglie anche nelle forme più elementari di vita. L’uomo ha tentato in tutti i tempi di ispirarsi alla bellezza della natura e della vita, di frasfonderne la perfezione nelle opera delle sue mani. Nacque così l’arte, nelle sue svariate manifestazioni.\nMusicisti e cantanti, pittori e scultori, architetti e ceramisti, poeti e scrittori, danzatori e attori abbelliscono e arricchiscono la vita.\nL’arte è, come ogni forma di cultura, senza frontiere. E naturalmente lo afferma p. Gian Carlo Michelini, dal 1964 a Taiwan, dove ha fondato un gruppo giovanile di danza per promuovere l’arte aborigena: “Eravamo pronti a sviluppare un’educazione alla danza che prendesse i migliori elementi culturali, soprattutto quelli appartenenti alle minoranze taiwanesi e aborigene, promuovendoli per un più ampio riconoscimento internazionale della ricchezza di questa bellissima isola”.\nNel 1973, il Gruppo di Danza Lanyang è arrivato a Roma, per una performance in Vaticano. Poi ha fatto sette volte il giro del mondo attraverso l’America Latina e gli Stati Uniti, l’Europa e diversi Paesi asiatici.\nÈ importante notare, ci racconta il sacerdote: “Attraverso l’arte si possono comunicare i valori umani più importanti. Penso a tutta la tradizione artistica, secolare e religiosa, occidentale e orientale. Fortunatamente non si vive solo di ragionamento e di logica, la bellezza dell’espressione artistica spesso comunica molto di più di un difficile discorso”.",
    "exp": "✅ (A) 文中說藝術如同各種文化形式「senza frontiere」（無國界），並以蘭陽舞團巡演世界為例，說明藝術能跨越語言與文化的隔閡傳達美，故選 A。\n❌ (B) 「無國界」是比喻藝術的普世性，與藝術品免關稅、進出口不必繳稅無關。\n❌ (C) 文中沒有說所有藝術活動都能毫無問題地世界巡演，這是過度引申。\n❌ (D) 藝術品歸屬全人類、不屬任何人是所有權概念，並非本文「無國界」的意思。\n📚 出處：義大利語閱讀測驗：「l'arte senza frontiere」的文意理解"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
     "La fusione della cultura italiana e quella taiwanese."
    ],
    "a": 1,
-   "psg": "La bellezza è disseminata in tutto l’universo. Noi troviamo delle meraviglie anche nelle forme più elementari di vita. L’uomo ha tentato in tutti i tempi di ispirarsi alla bellezza della natura e della vita, di frasfonderne la perfezione nelle opera delle sue mani. Nacque così l’arte, nelle sue svariate manifestazioni. Musicisti e cantanti, pittori e scultori, architetti e ceramisti, poeti e scrittori, danzatori e attori abbelliscono e arricchiscono la vita. L’arte è, come ogni forma di cultura, senza frontiere. E naturalmente lo afferma p. Gian Carlo Michelini, dal 1964 a Taiwan, dove ha fondato un gruppo giovanile di danza per promuovere l’arte aborigena: “Eravamo pronti a sviluppare un’educazione alla danza che prendesse i migliori elementi culturali, soprattutto quelli appartenenti alle minoranze taiwanesi e aborigene, promuovendoli per un più ampio riconoscimento internazionale della ricchezza di questa bellissima isola”. Nel 1973, il Gruppo di Danza Lanyang è arrivato a Roma, per una performance in Vaticano. Poi ha fatto sette volte il giro del mondo attraverso l’America Latina e gli Stati Uniti, l’Europa e diversi Paesi asiatici. È importante notare, ci racconta il sacerdote: “Attraverso l’arte si possono comunicare i valori umani più importanti. Penso a tutta la tradizione artistica, secolare e religiosa, occidentale e orientale. Fortunatamente non si vive solo di ragionamento e di logica, la bellezza dell’espressione artistica spesso comunica molto di più di un difficile discorso”.",
+   "psg": "La bellezza è disseminata in tutto l’universo. Noi troviamo delle meraviglie anche nelle forme più elementari di vita. L’uomo ha tentato in tutti i tempi di ispirarsi alla bellezza della natura e della vita, di frasfonderne la perfezione nelle opera delle sue mani. Nacque così l’arte, nelle sue svariate manifestazioni.\nMusicisti e cantanti, pittori e scultori, architetti e ceramisti, poeti e scrittori, danzatori e attori abbelliscono e arricchiscono la vita.\nL’arte è, come ogni forma di cultura, senza frontiere. E naturalmente lo afferma p. Gian Carlo Michelini, dal 1964 a Taiwan, dove ha fondato un gruppo giovanile di danza per promuovere l’arte aborigena: “Eravamo pronti a sviluppare un’educazione alla danza che prendesse i migliori elementi culturali, soprattutto quelli appartenenti alle minoranze taiwanesi e aborigene, promuovendoli per un più ampio riconoscimento internazionale della ricchezza di questa bellissima isola”.\nNel 1973, il Gruppo di Danza Lanyang è arrivato a Roma, per una performance in Vaticano. Poi ha fatto sette volte il giro del mondo attraverso l’America Latina e gli Stati Uniti, l’Europa e diversi Paesi asiatici.\nÈ importante notare, ci racconta il sacerdote: “Attraverso l’arte si possono comunicare i valori umani più importanti. Penso a tutta la tradizione artistica, secolare e religiosa, occidentale e orientale. Fortunatamente non si vive solo di ragionamento e di logica, la bellezza dell’espressione artistica spesso comunica molto di più di un difficile discorso”.",
    "exp": "✅ (B) 文中引述神父的話：舞蹈教育要吸取最好的文化元素，「soprattutto quelli appartenenti alle minoranze taiwanesi e aborigene」，尤其是臺灣少數族群與原住民的文化，且舞團旨在推廣原住民藝術。\n❌ (A) 文中沒有提到古典舞（danza classica）是舞團的靈感來源。\n❌ (C) 舞團取材自臺灣在地文化，而非西方文化。\n❌ (D) 文中沒有提到將義大利與臺灣文化融合。\n📚 出處：義大利語閱讀測驗：蘭陽舞團的創團理念（elementi culturali aborigeni）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
     "Creano la bellezza rendendo il mondo più bello e la vita più ricca."
    ],
    "a": 3,
-   "psg": "La bellezza è disseminata in tutto l’universo. Noi troviamo delle meraviglie anche nelle forme più elementari di vita. L’uomo ha tentato in tutti i tempi di ispirarsi alla bellezza della natura e della vita, di frasfonderne la perfezione nelle opera delle sue mani. Nacque così l’arte, nelle sue svariate manifestazioni. Musicisti e cantanti, pittori e scultori, architetti e ceramisti, poeti e scrittori, danzatori e attori abbelliscono e arricchiscono la vita. L’arte è, come ogni forma di cultura, senza frontiere. E naturalmente lo afferma p. Gian Carlo Michelini, dal 1964 a Taiwan, dove ha fondato un gruppo giovanile di danza per promuovere l’arte aborigena: “Eravamo pronti a sviluppare un’educazione alla danza che prendesse i migliori elementi culturali, soprattutto quelli appartenenti alle minoranze taiwanesi e aborigene, promuovendoli per un più ampio riconoscimento internazionale della ricchezza di questa bellissima isola”. Nel 1973, il Gruppo di Danza Lanyang è arrivato a Roma, per una performance in Vaticano. Poi ha fatto sette volte il giro del mondo attraverso l’America Latina e gli Stati Uniti, l’Europa e diversi Paesi asiatici. È importante notare, ci racconta il sacerdote: “Attraverso l’arte si possono comunicare i valori umani più importanti. Penso a tutta la tradizione artistica, secolare e religiosa, occidentale e orientale. Fortunatamente non si vive solo di ragionamento e di logica, la bellezza dell’espressione artistica spesso comunica molto di più di un difficile discorso”.",
+   "psg": "La bellezza è disseminata in tutto l’universo. Noi troviamo delle meraviglie anche nelle forme più elementari di vita. L’uomo ha tentato in tutti i tempi di ispirarsi alla bellezza della natura e della vita, di frasfonderne la perfezione nelle opera delle sue mani. Nacque così l’arte, nelle sue svariate manifestazioni.\nMusicisti e cantanti, pittori e scultori, architetti e ceramisti, poeti e scrittori, danzatori e attori abbelliscono e arricchiscono la vita.\nL’arte è, come ogni forma di cultura, senza frontiere. E naturalmente lo afferma p. Gian Carlo Michelini, dal 1964 a Taiwan, dove ha fondato un gruppo giovanile di danza per promuovere l’arte aborigena: “Eravamo pronti a sviluppare un’educazione alla danza che prendesse i migliori elementi culturali, soprattutto quelli appartenenti alle minoranze taiwanesi e aborigene, promuovendoli per un più ampio riconoscimento internazionale della ricchezza di questa bellissima isola”.\nNel 1973, il Gruppo di Danza Lanyang è arrivato a Roma, per una performance in Vaticano. Poi ha fatto sette volte il giro del mondo attraverso l’America Latina e gli Stati Uniti, l’Europa e diversi Paesi asiatici.\nÈ importante notare, ci racconta il sacerdote: “Attraverso l’arte si possono comunicare i valori umani più importanti. Penso a tutta la tradizione artistica, secolare e religiosa, occidentale e orientale. Fortunatamente non si vive solo di ragionamento e di logica, la bellezza dell’espressione artistica spesso comunica molto di più di un difficile discorso”.",
    "exp": "✅ (D) 文中說音樂家、歌手、畫家、雕塑家等人「abbelliscono e arricchiscono la vita」，美化並豐富人生，即創造美、讓世界更美好、生活更豐富。\n❌ (A) 文中沒有說藝術家製作物品是為了謀生。\n❌ (B) 文中沒有提到藝術作品成為以商業為目的的智慧財產。\n❌ (C) 把藝術帶到世界各國展演是後文蘭陽舞團的例子，不是本段對所有藝術家所做之事的描述。\n📚 出處：義大利語閱讀測驗：abbellire、arricchire 的文意（藝術家的角色）"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
     "Il gruppo di danza Lanyang gode di una storia centenaria."
    ],
    "a": 2,
-   "psg": "La bellezza è disseminata in tutto l’universo. Noi troviamo delle meraviglie anche nelle forme più elementari di vita. L’uomo ha tentato in tutti i tempi di ispirarsi alla bellezza della natura e della vita, di frasfonderne la perfezione nelle opera delle sue mani. Nacque così l’arte, nelle sue svariate manifestazioni. Musicisti e cantanti, pittori e scultori, architetti e ceramisti, poeti e scrittori, danzatori e attori abbelliscono e arricchiscono la vita. L’arte è, come ogni forma di cultura, senza frontiere. E naturalmente lo afferma p. Gian Carlo Michelini, dal 1964 a Taiwan, dove ha fondato un gruppo giovanile di danza per promuovere l’arte aborigena: “Eravamo pronti a sviluppare un’educazione alla danza che prendesse i migliori elementi culturali, soprattutto quelli appartenenti alle minoranze taiwanesi e aborigene, promuovendoli per un più ampio riconoscimento internazionale della ricchezza di questa bellissima isola”. Nel 1973, il Gruppo di Danza Lanyang è arrivato a Roma, per una performance in Vaticano. Poi ha fatto sette volte il giro del mondo attraverso l’America Latina e gli Stati Uniti, l’Europa e diversi Paesi asiatici. È importante notare, ci racconta il sacerdote: “Attraverso l’arte si possono comunicare i valori umani più importanti. Penso a tutta la tradizione artistica, secolare e religiosa, occidentale e orientale. Fortunatamente non si vive solo di ragionamento e di logica, la bellezza dell’espressione artistica spesso comunica molto di più di un difficile discorso”.",
+   "psg": "La bellezza è disseminata in tutto l’universo. Noi troviamo delle meraviglie anche nelle forme più elementari di vita. L’uomo ha tentato in tutti i tempi di ispirarsi alla bellezza della natura e della vita, di frasfonderne la perfezione nelle opera delle sue mani. Nacque così l’arte, nelle sue svariate manifestazioni.\nMusicisti e cantanti, pittori e scultori, architetti e ceramisti, poeti e scrittori, danzatori e attori abbelliscono e arricchiscono la vita.\nL’arte è, come ogni forma di cultura, senza frontiere. E naturalmente lo afferma p. Gian Carlo Michelini, dal 1964 a Taiwan, dove ha fondato un gruppo giovanile di danza per promuovere l’arte aborigena: “Eravamo pronti a sviluppare un’educazione alla danza che prendesse i migliori elementi culturali, soprattutto quelli appartenenti alle minoranze taiwanesi e aborigene, promuovendoli per un più ampio riconoscimento internazionale della ricchezza di questa bellissima isola”.\nNel 1973, il Gruppo di Danza Lanyang è arrivato a Roma, per una performance in Vaticano. Poi ha fatto sette volte il giro del mondo attraverso l’America Latina e gli Stati Uniti, l’Europa e diversi Paesi asiatici.\nÈ importante notare, ci racconta il sacerdote: “Attraverso l’arte si possono comunicare i valori umani più importanti. Penso a tutta la tradizione artistica, secolare e religiosa, occidentale e orientale. Fortunatamente non si vive solo di ragionamento e di logica, la bellezza dell’espressione artistica spesso comunica molto di più di un difficile discorso”.",
    "exp": "✅ (C) 神父創立舞團是為了推廣原住民藝術，讓臺灣文化的豐富性獲得國際認可，舞團也七度環遊世界演出，故「幫助在世界推廣臺灣原住民藝術」正確。\n❌ (A) 舞團是神父在臺灣創立的，1973 年才到羅馬梵蒂岡演出，並非在義大利成立。\n❌ (B) 文中說舞團巡演路線包含美國（gli Stati Uniti），故「從未在美國演出」錯誤。\n❌ (D) 神父 1964 年才來臺，舞團不可能有百年歷史（storia centenaria）。\n📚 出處：義大利語閱讀測驗：蘭陽舞團的歷史與國際巡演"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d013'] = {
     "L’arte può trasmettere valori importanti ed esprimere la bellezza."
    ],
    "a": 3,
-   "psg": "La bellezza è disseminata in tutto l’universo. Noi troviamo delle meraviglie anche nelle forme più elementari di vita. L’uomo ha tentato in tutti i tempi di ispirarsi alla bellezza della natura e della vita, di frasfonderne la perfezione nelle opera delle sue mani. Nacque così l’arte, nelle sue svariate manifestazioni. Musicisti e cantanti, pittori e scultori, architetti e ceramisti, poeti e scrittori, danzatori e attori abbelliscono e arricchiscono la vita. L’arte è, come ogni forma di cultura, senza frontiere. E naturalmente lo afferma p. Gian Carlo Michelini, dal 1964 a Taiwan, dove ha fondato un gruppo giovanile di danza per promuovere l’arte aborigena: “Eravamo pronti a sviluppare un’educazione alla danza che prendesse i migliori elementi culturali, soprattutto quelli appartenenti alle minoranze taiwanesi e aborigene, promuovendoli per un più ampio riconoscimento internazionale della ricchezza di questa bellissima isola”. Nel 1973, il Gruppo di Danza Lanyang è arrivato a Roma, per una performance in Vaticano. Poi ha fatto sette volte il giro del mondo attraverso l’America Latina e gli Stati Uniti, l’Europa e diversi Paesi asiatici. È importante notare, ci racconta il sacerdote: “Attraverso l’arte si possono comunicare i valori umani più importanti. Penso a tutta la tradizione artistica, secolare e religiosa, occidentale e orientale. Fortunatamente non si vive solo di ragionamento e di logica, la bellezza dell’espressione artistica spesso comunica molto di più di un difficile discorso”.",
+   "psg": "La bellezza è disseminata in tutto l’universo. Noi troviamo delle meraviglie anche nelle forme più elementari di vita. L’uomo ha tentato in tutti i tempi di ispirarsi alla bellezza della natura e della vita, di frasfonderne la perfezione nelle opera delle sue mani. Nacque così l’arte, nelle sue svariate manifestazioni.\nMusicisti e cantanti, pittori e scultori, architetti e ceramisti, poeti e scrittori, danzatori e attori abbelliscono e arricchiscono la vita.\nL’arte è, come ogni forma di cultura, senza frontiere. E naturalmente lo afferma p. Gian Carlo Michelini, dal 1964 a Taiwan, dove ha fondato un gruppo giovanile di danza per promuovere l’arte aborigena: “Eravamo pronti a sviluppare un’educazione alla danza che prendesse i migliori elementi culturali, soprattutto quelli appartenenti alle minoranze taiwanesi e aborigene, promuovendoli per un più ampio riconoscimento internazionale della ricchezza di questa bellissima isola”.\nNel 1973, il Gruppo di Danza Lanyang è arrivato a Roma, per una performance in Vaticano. Poi ha fatto sette volte il giro del mondo attraverso l’America Latina e gli Stati Uniti, l’Europa e diversi Paesi asiatici.\nÈ importante notare, ci racconta il sacerdote: “Attraverso l’arte si possono comunicare i valori umani più importanti. Penso a tutta la tradizione artistica, secolare e religiosa, occidentale e orientale. Fortunatamente non si vive solo di ragionamento e di logica, la bellezza dell’espressione artistica spesso comunica molto di più di un difficile discorso”.",
    "exp": "✅ (D) 神父說「Attraverso l'arte si possono comunicare i valori umani più importanti」，透過藝術能傳達最重要的人類價值，且藝術表現的美常比艱澀的言論傳達更多。\n❌ (A) 神父強調藝術無國界，並推廣臺灣藝術走向國際，不認為藝術只屬於原產國。\n❌ (B) 神父說「non si vive solo di ragionamento e di logica」，人不是只靠推理與邏輯過活，與此選項相反。\n❌ (C) 神父認為藝術之美比艱澀的言論更能溝通，並未主張口語言談是最好的溝通方式。\n📚 出處：義大利語閱讀測驗：藝術傳達價值與美（comunicare i valori umani）"
   }
  ]

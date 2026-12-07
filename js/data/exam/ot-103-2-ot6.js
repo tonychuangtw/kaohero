@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是有記憶障礙患者的典型臨床表徵？①很快就忘記（rapid forgetting） ②短期記憶能力（capacity）變差 ③技巧習得能力障礙（defected skill acquisition） ④保有技巧習得能力不受影響（preserved skill acquisition）",
+   "q": "下列何者是有記憶障礙患者的典型臨床表徵？①很快就忘記（rapid forgetting）\n②短期記憶能力（capacity）變差 ③技巧習得能力障礙（defected skill acquisition）\n④保有技巧習得能力不受影響（preserved skill acquisition）",
    "o": [
     "①③",
     "①④",

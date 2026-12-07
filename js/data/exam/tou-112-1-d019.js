@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Mehmet Bey ile Melek Hanım üniversitede aynı sınıftaydı ve şimdi de tesadüfen aynı firmaya girdi. Demek ikisi hem sınıf arkadaşı hem de ＿＿＿ arkadaşı oldu. Aşağıdakilerden hangisi doğrudur?",
+   "q": "Mehmet Bey ile Melek Hanım üniversitede aynı sınıftaydı ve şimdi de tesadüfen aynı firmaya girdi. Demek ikisi hem sınıf arkadaşı hem de ＿＿＿ arkadaşı oldu.\nAşağıdakilerden hangisi doğrudur?",
    "o": [
     "masa",
     "mesai",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: Güaydın! Sultan Ahmet Camii buradan yakın mı? Nasıl gidilir?B: Günaydın efendim. Yakın sayılır ama otobüs veya metroyla iki kere ＿＿＿ yapılmalı.",
+   "q": "A: Güaydın! Sultan Ahmet Camii buradan yakın mı? Nasıl gidilir?\nB: Günaydın efendim. Yakın sayılır ama otobüs veya metroyla iki kere ＿＿＿ yapılmalı.",
    "o": [
     "aktarma",
     "geçirme",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: Bakar mısınız? Kolu biraz kısa kaldı. B: Öyle mi? Bir bakayım. Aslında takımın kolu gömlek kolundan azıcık kısa olması resmî ve uygundur. Merak etmeyin.Bu konuşma nerede 【olmaz】?",
+   "q": "A: Bakar mısınız? Kolu biraz kısa kaldı.\nB: Öyle mi? Bir bakayım. Aslında takımın kolu gömlek kolundan azıcık kısa olması resmî ve uygundur. Merak etmeyin.\nBu konuşma nerede 【olmaz】?",
    "o": [
     "terzi dükkânında",
     "konfeksiyoncuda",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A: Hediye paketiniz hazır, buyurun. B: Sağ ＿＿＿ . Size zahmet oldu.",
+   "q": "A: Hediye paketiniz hazır, buyurun.\nB: Sağ ＿＿＿ . Size zahmet oldu.",
    "o": [
     "olur",
     "olursun",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A: Niçin herkes emniyet kemerini bağladı? B: ＿＿＿ Aşağıdaki yanıtlardan hangisi 【olmaz】?",
+   "q": "A: Niçin herkes emniyet kemerini bağladı?\nB: ＿＿＿\nAşağıdaki yanıtlardan hangisi 【olmaz】?",
    "o": [
     "Uçak havalanmak üzeredir.",
     "Havaalanına iniyoruz. Fark etmedin mi?",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Şoför: Alışveriş merkezine geldik efendim. Yolcu: Teşekkür ederim, ＿＿＿ ne kadar?Şoför: ＿＿＿ yirmi lira efendim. Yolcu: Buyurun, işte elli lira. Şoför: Bu da para ＿＿＿ . İyi günler, iyi gezmeler dilerim.",
+   "q": "Şoför: Alışveriş merkezine geldik efendim.\nYolcu: Teşekkür ederim, ＿＿＿ ne kadar?\nŞoför: ＿＿＿ yirmi lira efendim.\nYolcu: Buyurun, işte elli lira.\nŞoför: Bu da para ＿＿＿ . İyi günler, iyi gezmeler dilerim.",
    "o": [
     "para / Saate göre / fazlası",
     "ücretim / Genel olarak / üstelik",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A: Yarım saat bekledik. Mehmet hâlâ görünmedi ＿＿＿ unuttu mu?B: O hâlde yola çıkalım. Bu sefer de ona bir ders olsun!",
+   "q": "A: Yarım saat bekledik. Mehmet hâlâ görünmedi ＿＿＿ unuttu mu?\nB: O hâlde yola çıkalım. Bu sefer de ona bir ders olsun!",
    "o": [
     "yoksa",
     "kesinlikle",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Anne: Bu kazak çok şık, tam teyzene göre. Yalnız bedenine uyar mı? Kız: ＿＿＿ . Hemen al ve ona hediye et. Aşağıdaki yanıtlardan hangisi diyalogdaki anlama olumsuz gelir?",
+   "q": "Anne: Bu kazak çok şık, tam teyzene göre. Yalnız bedenine uyar mı?\nKız: ＿＿＿ . Hemen al ve ona hediye et.\nAşağıdaki yanıtlardan hangisi diyalogdaki anlama olumsuz gelir?",
    "o": [
     "Süphesiz",
     "Süphem yok",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Ali: Babanızın Cumhurbaşkanlığı Sefoni Orkestrasında çalıştığını biliyorum. Ama dünkü ＿＿＿ onugörmedik?Ayşe: Babam orada genel işler müdürlüğünde görevli ve hiç ＿＿＿ çıkmaz.",
+   "q": "Ali: Babanızın Cumhurbaşkanlığı Sefoni Orkestrasında çalıştığını biliyorum. Ama dünkü ＿＿＿ onugörmedik?\nAyşe: Babam orada genel işler müdürlüğünde görevli ve hiç ＿＿＿ çıkmaz.",
    "o": [
     "toplatıda / gösteriye",
     "konserde / sahneye",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Hüseyin: Anne, çok acıktım! Anne: Tamam oğlum! ＿＿＿ yaptım.",
+   "q": "Hüseyin: Anne, çok acıktım!\nAnne: Tamam oğlum! ＿＿＿ yaptım.",
    "o": [
     "Su",
     "Yemek",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Melek: Nasılsın Neşe?Neşe: ＿＿＿ , iyiyim. Sen nasılsın? Melek : Sağ ol. Ben de iyiyim.",
+   "q": "Melek: Nasılsın Neşe?\nNeşe: ＿＿＿ , iyiyim. Sen nasılsın? Melek : Sağ ol. Ben de iyiyim.",
    "o": [
     "Özür dilerim",
     "Güle güle",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "① Yiyecek ve içecek getirmeyiniz! ② Yüksek sesle konuşmayınız! ③ Çimlere basmayınız!④ Yaşlı, hamile ve engellilere yer veriniz! Bu kurallara nerede uyulur?",
+   "q": "① Yiyecek ve içecek getirmeyiniz! ② Yüksek sesle konuşmayınız! ③ Çimlere basmayınız!④ Yaşlı, hamile ve engellilere yer veriniz!\nBu kurallara nerede uyulur?",
    "o": [
     "hastane - spor salonu - otobüs - hastane",
     "sinema - park - kütüphane - hastane",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Fatma: ＿＿＿ ? Ayşe: Saat on iki.Fatma: ＿＿＿ . Ayşe: Rica ederim.",
+   "q": "Fatma: ＿＿＿ ? Ayşe: Saat on iki.\nFatma: ＿＿＿ . Ayşe: Rica ederim.",
    "o": [
     "Saat kaç - Teşekkür ederim",
     "Nereye gidiyorsun - Hoşça kal",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Bugün çok mutluyum çünkü babam doğum günümde bana telefon aldı. Telefonun rengi kırmızı, ekranı büyük ve kamerası çok iyi. Metinde telefonla ilgili hangi sorunun cevabı 【yoktur】?",
+   "q": "Bugün çok mutluyum çünkü babam doğum günümde bana telefon aldı. Telefonun rengi kırmızı, ekranı büyük ve kamerası çok iyi.\nMetinde telefonla ilgili hangi sorunun cevabı 【yoktur】?",
    "o": [
     "Ekranı nasıl?",
     "Kim aldı?",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Altın Portakal Film Festivali’nin dokuzuncusu Antalya’da yapıldı. Festivalde 40 film yarıştı. Portakal Çiçeği filmi birinci oldu. Metinde festivalle ilgili hangi sorunun cevabı 【yoktur】?",
+   "q": "Altın Portakal Film Festivali’nin dokuzuncusu Antalya’da yapıldı. Festivalde 40 film yarıştı. Portakal Çiçeği filmi birinci oldu.\nMetinde festivalle ilgili hangi sorunun cevabı 【yoktur】?",
    "o": [
     "Festival nerede yapıldı?",
     "Festival kaçıncı kez yapıldı?",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Müşteri: ＿＿＿ Manav: Üzümün fiyatı üç lira, kirazın fiyatı beş lira.",
+   "q": "Müşteri: ＿＿＿\nManav: Üzümün fiyatı üç lira, kirazın fiyatı beş lira.",
    "o": [
     "Meyvelerin fiyatı ne kadar?",
     "Kaç lira ödedin?",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Dikkat dikkat! TK 7146 sefer sayılı Adana uçağı yolcuları 110 numaralı kapıya gidiniz. Bu çağrı Adana uçağı yolcuları için yapılan son çağrıdır. Metinde hangi bilgi 【yoktur】?",
+   "q": "Dikkat dikkat! TK 7146 sefer sayılı Adana uçağı yolcuları 110 numaralı kapıya gidiniz. Bu çağrı Adana uçağı yolcuları için yapılan son çağrıdır.\nMetinde hangi bilgi 【yoktur】?",
    "o": [
     "Uçağın sefer sayısı",
     "Yolculuğun süresi",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Yolcu: ＿＿＿ Bilet satıcısı: Bir saat sonra kalkıyor. Buyurun, oturun. Yolcu, satıcıya ne soruyor?",
+   "q": "Yolcu: ＿＿＿\nBilet satıcısı: Bir saat sonra kalkıyor. Buyurun, oturun. Yolcu, satıcıya ne soruyor?",
    "o": [
     "Otobüs ne zaman hareket ediyor?",
     "Bilet alabilir miyim?",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Lezzetli ve sağlıklı yemeklerimiz... Temiz, geniş ve rahat odalarımız... Güler yüzlü ve başarılı ekibimiz... ile 7/24 hizmetinizdeyiz. Metinde otel ile ilgili hangi özellik 【yoktur】?",
+   "q": "Lezzetli ve sağlıklı yemeklerimiz... Temiz, geniş ve rahat odalarımız... Güler yüzlü ve başarılı ekibimiz... ile 7/24 hizmetinizdeyiz.\nMetinde otel ile ilgili hangi özellik 【yoktur】?",
    "o": [
     "Havuzu vardır.",
     "Odalar temizdir.",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "① İstanbul, Türkiye’nin en kalabalık şehridir. ② Avrupa ve Asya kıtası üzerinde yer almaktadır.③ Şehirde pek çok tarihî eser ve doğal güzellik bulunmaktadır. ④ İstanbul dünyanın en güzel şehridir diyebilirim. ⑤ Pek çok turist İstanbul’u ziyaret etmektedir. Metinde geçen cümlelerden hangisi kişisel görüş bildirmektedir?",
+   "q": "① İstanbul, Türkiye’nin en kalabalık şehridir. ② Avrupa ve Asya kıtası üzerinde yer almaktadır.③ Şehirde pek çok tarihî eser ve doğal güzellik bulunmaktadır. ④ İstanbul dünyanın en güzel şehridir diyebilirim. ⑤ Pek çok turist İstanbul’u ziyaret etmektedir.\nMetinde geçen cümlelerden hangisi kişisel görüş bildirmektedir?",
    "o": [
     "②",
     "③",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Yeni yaşının sana neşe, huzur ve mutluluk getirmesini dilerim. Nice güzel yaşlara….Bu mesajla ne kutlanmıştır?",
+   "q": "Yeni yaşının sana neşe, huzur ve mutluluk getirmesini dilerim. Nice güzel yaşlara….\nBu mesajla ne kutlanmıştır?",
    "o": [
     "bayram",
     "doğum günü",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Bayram sabahı babam, elinde bir paket ile geldi. Paketi yavaşça açtım. İçinden parlak ve pemberenkli bir ayakkabı çıktı. Ayakkabının üzerinde bir kurdele vardı.Metinde ayakkabı ile ilgili hangi sorunun cevabı 【yoktur】?",
+   "q": "Bayram sabahı babam, elinde bir paket ile geldi. Paketi yavaşça açtım. İçinden parlak ve pemberenkli bir ayakkabı çıktı. Ayakkabının üzerinde bir kurdele vardı.\nMetinde ayakkabı ile ilgili hangi sorunun cevabı 【yoktur】?",
    "o": [
     "Fiyatı nedir?",
     "Rengi nedir?",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Üç gün sonra okullar tatil olacak. Murat Ankara’ya gidecek. Dayısını ve amcasını ziyaret edecek. O, akrabalarını göreceği için çok heyecanlı. Murat niçin heyecanlı?",
+   "q": "Üç gün sonra okullar tatil olacak. Murat Ankara’ya gidecek. Dayısını ve amcasını ziyaret edecek. O, akrabalarını göreceği için çok heyecanlı.\nMurat niçin heyecanlı?",
    "o": [
     "Ankara’ya gideceğinden",
     "Okullar tatil olacağından",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Aysel 1990 yılında, Haziran’ın ikisinde doğdu. Buna göre Aysel’in doğum tarihi nedir?",
+   "q": "Aysel 1990 yılında, Haziran’ın ikisinde doğdu.\nBuna göre Aysel’in doğum tarihi nedir?",
    "o": [
     "06.02.1990",
     "02.06.1990",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Türk bilim insanı Aziz Sancar, 8 Eylül 1946’da Mardin’de dünyaya geldi. Bu metinde geçen “dünyaya gelmek” ifadesi yerine aşağıdakilerden hangisi kullanılabilir?",
+   "q": "Türk bilim insanı Aziz Sancar, 8 Eylül 1946’da Mardin’de dünyaya geldi.\nBu metinde geçen “dünyaya gelmek” ifadesi yerine aşağıdakilerden hangisi kullanılabilir?",
    "o": [
     "doğdu",
     "yaşadı",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Cemil, marketten yoğurt aldı. Yoğurdu su ile karıştırdı. Tuz ekledi ve ayran yaptı.Ayranda ne 【yoktur】?",
+   "q": "Cemil, marketten yoğurt aldı. Yoğurdu su ile karıştırdı. Tuz ekledi ve ayran yaptı.\nAyranda ne 【yoktur】?",
    "o": [
     "Şeker",
     "Su",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "eve gelince ilk yaptığınız şey televizyonu açmaksa"
    ],
    "a": 0,
-   "psg": "Televizyon, bilgisayar, akıllı telefon gibi yeni teknolojiler ve iletişim araçları insanlara büyük kolaylık sağladığından onlara ayak uydurmak bir çağdaşlık göstergesi kabul edilir. Ayrıca bu iletişim araçlarından televizyon, eğitim ve propaganda alanlarında da en güçlü yayın organları arasında yer almaktadır. Çoğunlukla televizyon boş geçen saatlerin verdiği kaygıdan, iş bıkkınlığından, can sıkıntısından uzaklaşmak, sadece oyalanmak için seyredilir. Kumandayı elimize aldığımızda televizyonu yönettiğimizi sanırız. Oysa kumandaya hâkim olan çok az insan vardır, kumandayı elimize alır almaz televizyon bizi yönetmeye başlar. Eve gelir gelmez ilk işiniz televizyonu açmak oluyorsa, televizyon seyrederken araya giren birilerine sinirleniyorsanız, yemeğinizi yerken televizyon seyrediyorsanız, televizyon programını kaçırmamak için arkadaşlarınızla buluşmayı veya ailecek yapılacak işleri erteliyorsanız, pek çok programın kanalını ve başlama saatini ezbere biliyorsanız televizyon bağımlısı olabileceğinizi düşünmeye başlayabilirsiniz. Son yıllarda bilim insanlarının televizyon bağımlılığına olan ilgisi artmış durumda. Alkol, uyuşturucu gibi madde bağımlılıkları için geçerli olan kriterleri incelediğimizde televizyon düşkünü pek çok insana uyduğunu ve televizyon bağımlılığının artık gerçek bir kavram olduğunu anlayabiliriz. Bazı araştırmacılara göre televizyon bağımlılığı ile madde bağımlılığı arasındaki en önemli benzerlik, televizyon bağımlısı insanların televizyon seyretmeyi azalttıkları ya da bıraktıklarında madde kesilince ortaya çıkan belirtileri (yoksunluk) yaşamaları. Kişiler de televizyon izlemeyi bıraktıklarında kendilerini daha az rahatlamış hissedeceklerinden televizyonu kapatmıyorlar ve sürekli daha fazla seyretmek istiyorlar. Televizyon bağımlılığı aile içi ilişkileri azaltmakta, ebeveynler çocuklarıyla oynamaktansa televizyonun karşısına geçmeyi tercih etmekte, anne-babasıyla iyi diyalog kuramayan çocuk hırçınlaşmakta, televizyonda gördüğü anne-baba karakterleriyle kendininkileri karşılaştırmaktadır. İnsanlar arasındaki sohbetin, konuşarak anlaşmanın, okumanın yerini gittikçe artan zamanlarda televizyon seyretmek almaktadır. Sayılan tüm zararlarına rağmen TV, bilgilenme, haber alma, eğitim, öğretim ve eğlenme hakkının kullanılmasında en önemli araçlardan birisidir. Asıl sorun, çok fazla ve uzun süreli ve bilinçsiz seyretmekle birlikte geliyor. Bu yüzden televizyonu yaşantımızdan çıkarmak yerine, kumandanın bizi yönettiği değil, bizim kumandaya hâkim olduğumuz bir televizyon izleme alışkanlığının geliştirilmesi uygundur.",
+   "psg": "Televizyon, bilgisayar, akıllı telefon gibi yeni teknolojiler ve iletişim araçları insanlara büyük kolaylık sağladığından onlara ayak uydurmak bir çağdaşlık göstergesi kabul edilir. Ayrıca bu iletişim araçlarından televizyon, eğitim ve propaganda alanlarında da en güçlü yayın organları arasında yer almaktadır. Çoğunlukla televizyon boş geçen saatlerin verdiği kaygıdan, iş bıkkınlığından, can sıkıntısından uzaklaşmak, sadece oyalanmak için seyredilir. Kumandayı elimize aldığımızda televizyonu yönettiğimizi sanırız. Oysa kumandaya hâkim olan çok az insan vardır, kumandayı elimize alır almaz televizyon bizi yönetmeye başlar.\nEve gelir gelmez ilk işiniz televizyonu açmak oluyorsa, televizyon seyrederken araya giren birilerine sinirleniyorsanız, yemeğinizi yerken televizyon seyrediyorsanız, televizyon programını kaçırmamak için arkadaşlarınızla buluşmayı veya ailecek yapılacak işleri erteliyorsanız, pek çok programın kanalını ve başlama saatini ezbere biliyorsanız televizyon bağımlısı olabileceğinizi düşünmeye başlayabilirsiniz. Son yıllarda bilim insanlarının televizyon bağımlılığına olan ilgisi artmış durumda. Alkol, uyuşturucu gibi madde bağımlılıkları için geçerli olan kriterleri incelediğimizde televizyon düşkünü pek çok insana uyduğunu ve televizyon bağımlılığının artık gerçek bir kavram olduğunu anlayabiliriz. Bazı araştırmacılara göre televizyon bağımlılığı ile madde bağımlılığı arasındaki en önemli benzerlik, televizyon bağımlısı insanların televizyon seyretmeyi azalttıkları ya da bıraktıklarında madde kesilince ortaya çıkan belirtileri (yoksunluk) yaşamaları. Kişiler de televizyon izlemeyi bıraktıklarında kendilerini daha az rahatlamış hissedeceklerinden televizyonu kapatmıyorlar ve sürekli daha fazla seyretmek istiyorlar.\nTelevizyon bağımlılığı aile içi ilişkileri azaltmakta, ebeveynler çocuklarıyla oynamaktansa televizyonun karşısına geçmeyi tercih etmekte, anne-babasıyla iyi diyalog kuramayan çocuk hırçınlaşmakta, televizyonda gördüğü anne-baba karakterleriyle kendininkileri karşılaştırmaktadır. İnsanlar arasındaki sohbetin, konuşarak anlaşmanın, okumanın yerini gittikçe artan zamanlarda televizyon seyretmek almaktadır.\nSayılan tüm zararlarına rağmen TV, bilgilenme, haber alma, eğitim, öğretim ve eğlenme hakkının kullanılmasında en önemli araçlardan birisidir. Asıl sorun, çok fazla ve uzun süreli ve bilinçsiz seyretmekle birlikte geliyor. Bu yüzden televizyonu yaşantımızdan çıkarmak yerine, kumandanın bizi yönettiği değil, bizim kumandaya hâkim olduğumuz bir televizyon izleme alışkanlığının geliştirilmesi uygundur.",
    "exp": "✅ (A) 文中說人們看電視多半是為了排遣無聊、「sadece oyalanmak（只是打發時間）」，這是一般收看動機，並未列為成癮徵兆；「yalnızca kafa dağıtmak için（只為放鬆散心）」因此不能填入。\n❌ (B) 文中明列「為了不錯過節目而延後與朋友見面或家庭活動」是電視成癮的徵兆之一，可填入。\n❌ (C) 文中明列「熟記許多節目的頻道與開播時間」是成癮徵兆，可填入。\n❌ (D) 文中第一個徵兆就是「一回到家第一件事就是打開電視」，可填入。\n📚 出處：土耳其語閱讀測驗－文意理解（televizyon bağımlılığı 的徵兆列舉）"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "Televizyon izlemenin hareketsizliğe neden olduğuna"
    ],
    "a": 2,
-   "psg": "Televizyon, bilgisayar, akıllı telefon gibi yeni teknolojiler ve iletişim araçları insanlara büyük kolaylık sağladığından onlara ayak uydurmak bir çağdaşlık göstergesi kabul edilir. Ayrıca bu iletişim araçlarından televizyon, eğitim ve propaganda alanlarında da en güçlü yayın organları arasında yer almaktadır. Çoğunlukla televizyon boş geçen saatlerin verdiği kaygıdan, iş bıkkınlığından, can sıkıntısından uzaklaşmak, sadece oyalanmak için seyredilir. Kumandayı elimize aldığımızda televizyonu yönettiğimizi sanırız. Oysa kumandaya hâkim olan çok az insan vardır, kumandayı elimize alır almaz televizyon bizi yönetmeye başlar. Eve gelir gelmez ilk işiniz televizyonu açmak oluyorsa, televizyon seyrederken araya giren birilerine sinirleniyorsanız, yemeğinizi yerken televizyon seyrediyorsanız, televizyon programını kaçırmamak için arkadaşlarınızla buluşmayı veya ailecek yapılacak işleri erteliyorsanız, pek çok programın kanalını ve başlama saatini ezbere biliyorsanız televizyon bağımlısı olabileceğinizi düşünmeye başlayabilirsiniz. Son yıllarda bilim insanlarının televizyon bağımlılığına olan ilgisi artmış durumda. Alkol, uyuşturucu gibi madde bağımlılıkları için geçerli olan kriterleri incelediğimizde televizyon düşkünü pek çok insana uyduğunu ve televizyon bağımlılığının artık gerçek bir kavram olduğunu anlayabiliriz. Bazı araştırmacılara göre televizyon bağımlılığı ile madde bağımlılığı arasındaki en önemli benzerlik, televizyon bağımlısı insanların televizyon seyretmeyi azalttıkları ya da bıraktıklarında madde kesilince ortaya çıkan belirtileri (yoksunluk) yaşamaları. Kişiler de televizyon izlemeyi bıraktıklarında kendilerini daha az rahatlamış hissedeceklerinden televizyonu kapatmıyorlar ve sürekli daha fazla seyretmek istiyorlar. Televizyon bağımlılığı aile içi ilişkileri azaltmakta, ebeveynler çocuklarıyla oynamaktansa televizyonun karşısına geçmeyi tercih etmekte, anne-babasıyla iyi diyalog kuramayan çocuk hırçınlaşmakta, televizyonda gördüğü anne-baba karakterleriyle kendininkileri karşılaştırmaktadır. İnsanlar arasındaki sohbetin, konuşarak anlaşmanın, okumanın yerini gittikçe artan zamanlarda televizyon seyretmek almaktadır. Sayılan tüm zararlarına rağmen TV, bilgilenme, haber alma, eğitim, öğretim ve eğlenme hakkının kullanılmasında en önemli araçlardan birisidir. Asıl sorun, çok fazla ve uzun süreli ve bilinçsiz seyretmekle birlikte geliyor. Bu yüzden televizyonu yaşantımızdan çıkarmak yerine, kumandanın bizi yönettiği değil, bizim kumandaya hâkim olduğumuz bir televizyon izleme alışkanlığının geliştirilmesi uygundur.",
+   "psg": "Televizyon, bilgisayar, akıllı telefon gibi yeni teknolojiler ve iletişim araçları insanlara büyük kolaylık sağladığından onlara ayak uydurmak bir çağdaşlık göstergesi kabul edilir. Ayrıca bu iletişim araçlarından televizyon, eğitim ve propaganda alanlarında da en güçlü yayın organları arasında yer almaktadır. Çoğunlukla televizyon boş geçen saatlerin verdiği kaygıdan, iş bıkkınlığından, can sıkıntısından uzaklaşmak, sadece oyalanmak için seyredilir. Kumandayı elimize aldığımızda televizyonu yönettiğimizi sanırız. Oysa kumandaya hâkim olan çok az insan vardır, kumandayı elimize alır almaz televizyon bizi yönetmeye başlar.\nEve gelir gelmez ilk işiniz televizyonu açmak oluyorsa, televizyon seyrederken araya giren birilerine sinirleniyorsanız, yemeğinizi yerken televizyon seyrediyorsanız, televizyon programını kaçırmamak için arkadaşlarınızla buluşmayı veya ailecek yapılacak işleri erteliyorsanız, pek çok programın kanalını ve başlama saatini ezbere biliyorsanız televizyon bağımlısı olabileceğinizi düşünmeye başlayabilirsiniz. Son yıllarda bilim insanlarının televizyon bağımlılığına olan ilgisi artmış durumda. Alkol, uyuşturucu gibi madde bağımlılıkları için geçerli olan kriterleri incelediğimizde televizyon düşkünü pek çok insana uyduğunu ve televizyon bağımlılığının artık gerçek bir kavram olduğunu anlayabiliriz. Bazı araştırmacılara göre televizyon bağımlılığı ile madde bağımlılığı arasındaki en önemli benzerlik, televizyon bağımlısı insanların televizyon seyretmeyi azalttıkları ya da bıraktıklarında madde kesilince ortaya çıkan belirtileri (yoksunluk) yaşamaları. Kişiler de televizyon izlemeyi bıraktıklarında kendilerini daha az rahatlamış hissedeceklerinden televizyonu kapatmıyorlar ve sürekli daha fazla seyretmek istiyorlar.\nTelevizyon bağımlılığı aile içi ilişkileri azaltmakta, ebeveynler çocuklarıyla oynamaktansa televizyonun karşısına geçmeyi tercih etmekte, anne-babasıyla iyi diyalog kuramayan çocuk hırçınlaşmakta, televizyonda gördüğü anne-baba karakterleriyle kendininkileri karşılaştırmaktadır. İnsanlar arasındaki sohbetin, konuşarak anlaşmanın, okumanın yerini gittikçe artan zamanlarda televizyon seyretmek almaktadır.\nSayılan tüm zararlarına rağmen TV, bilgilenme, haber alma, eğitim, öğretim ve eğlenme hakkının kullanılmasında en önemli araçlardan birisidir. Asıl sorun, çok fazla ve uzun süreli ve bilinçsiz seyretmekle birlikte geliyor. Bu yüzden televizyonu yaşantımızdan çıkarmak yerine, kumandanın bizi yönettiği değil, bizim kumandaya hâkim olduğumuz bir televizyon izleme alışkanlığının geliştirilmesi uygundur.",
    "exp": "✅ (C) 文中說電視成癮減少家庭內互動，父母寧可看電視也不陪孩子玩，人與人之間的聊天、溝通、閱讀逐漸被看電視取代，即「電視對人際溝通有負面影響」。\n❌ (A) 文中未提到電視妨礙孩子讀書（ders çalışma）。\n❌ (B) 文中未提到電視廣告（reklam）對孩子的負面影響。\n❌ (D) 文中未提到看電視造成缺乏運動、久坐不動（hareketsizlik）。\n📚 出處：土耳其語閱讀測驗－細節理解（televizyonun aile içi ilişkilere etkisi）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "Televizyon bağımlılığı özellikle yoksunluk belirtileri açısından madde bağımlılığı ile benzerlik gösterir."
    ],
    "a": 2,
-   "psg": "Televizyon, bilgisayar, akıllı telefon gibi yeni teknolojiler ve iletişim araçları insanlara büyük kolaylık sağladığından onlara ayak uydurmak bir çağdaşlık göstergesi kabul edilir. Ayrıca bu iletişim araçlarından televizyon, eğitim ve propaganda alanlarında da en güçlü yayın organları arasında yer almaktadır. Çoğunlukla televizyon boş geçen saatlerin verdiği kaygıdan, iş bıkkınlığından, can sıkıntısından uzaklaşmak, sadece oyalanmak için seyredilir. Kumandayı elimize aldığımızda televizyonu yönettiğimizi sanırız. Oysa kumandaya hâkim olan çok az insan vardır, kumandayı elimize alır almaz televizyon bizi yönetmeye başlar. Eve gelir gelmez ilk işiniz televizyonu açmak oluyorsa, televizyon seyrederken araya giren birilerine sinirleniyorsanız, yemeğinizi yerken televizyon seyrediyorsanız, televizyon programını kaçırmamak için arkadaşlarınızla buluşmayı veya ailecek yapılacak işleri erteliyorsanız, pek çok programın kanalını ve başlama saatini ezbere biliyorsanız televizyon bağımlısı olabileceğinizi düşünmeye başlayabilirsiniz. Son yıllarda bilim insanlarının televizyon bağımlılığına olan ilgisi artmış durumda. Alkol, uyuşturucu gibi madde bağımlılıkları için geçerli olan kriterleri incelediğimizde televizyon düşkünü pek çok insana uyduğunu ve televizyon bağımlılığının artık gerçek bir kavram olduğunu anlayabiliriz. Bazı araştırmacılara göre televizyon bağımlılığı ile madde bağımlılığı arasındaki en önemli benzerlik, televizyon bağımlısı insanların televizyon seyretmeyi azalttıkları ya da bıraktıklarında madde kesilince ortaya çıkan belirtileri (yoksunluk) yaşamaları. Kişiler de televizyon izlemeyi bıraktıklarında kendilerini daha az rahatlamış hissedeceklerinden televizyonu kapatmıyorlar ve sürekli daha fazla seyretmek istiyorlar. Televizyon bağımlılığı aile içi ilişkileri azaltmakta, ebeveynler çocuklarıyla oynamaktansa televizyonun karşısına geçmeyi tercih etmekte, anne-babasıyla iyi diyalog kuramayan çocuk hırçınlaşmakta, televizyonda gördüğü anne-baba karakterleriyle kendininkileri karşılaştırmaktadır. İnsanlar arasındaki sohbetin, konuşarak anlaşmanın, okumanın yerini gittikçe artan zamanlarda televizyon seyretmek almaktadır. Sayılan tüm zararlarına rağmen TV, bilgilenme, haber alma, eğitim, öğretim ve eğlenme hakkının kullanılmasında en önemli araçlardan birisidir. Asıl sorun, çok fazla ve uzun süreli ve bilinçsiz seyretmekle birlikte geliyor. Bu yüzden televizyonu yaşantımızdan çıkarmak yerine, kumandanın bizi yönettiği değil, bizim kumandaya hâkim olduğumuz bir televizyon izleme alışkanlığının geliştirilmesi uygundur.",
+   "psg": "Televizyon, bilgisayar, akıllı telefon gibi yeni teknolojiler ve iletişim araçları insanlara büyük kolaylık sağladığından onlara ayak uydurmak bir çağdaşlık göstergesi kabul edilir. Ayrıca bu iletişim araçlarından televizyon, eğitim ve propaganda alanlarında da en güçlü yayın organları arasında yer almaktadır. Çoğunlukla televizyon boş geçen saatlerin verdiği kaygıdan, iş bıkkınlığından, can sıkıntısından uzaklaşmak, sadece oyalanmak için seyredilir. Kumandayı elimize aldığımızda televizyonu yönettiğimizi sanırız. Oysa kumandaya hâkim olan çok az insan vardır, kumandayı elimize alır almaz televizyon bizi yönetmeye başlar.\nEve gelir gelmez ilk işiniz televizyonu açmak oluyorsa, televizyon seyrederken araya giren birilerine sinirleniyorsanız, yemeğinizi yerken televizyon seyrediyorsanız, televizyon programını kaçırmamak için arkadaşlarınızla buluşmayı veya ailecek yapılacak işleri erteliyorsanız, pek çok programın kanalını ve başlama saatini ezbere biliyorsanız televizyon bağımlısı olabileceğinizi düşünmeye başlayabilirsiniz. Son yıllarda bilim insanlarının televizyon bağımlılığına olan ilgisi artmış durumda. Alkol, uyuşturucu gibi madde bağımlılıkları için geçerli olan kriterleri incelediğimizde televizyon düşkünü pek çok insana uyduğunu ve televizyon bağımlılığının artık gerçek bir kavram olduğunu anlayabiliriz. Bazı araştırmacılara göre televizyon bağımlılığı ile madde bağımlılığı arasındaki en önemli benzerlik, televizyon bağımlısı insanların televizyon seyretmeyi azalttıkları ya da bıraktıklarında madde kesilince ortaya çıkan belirtileri (yoksunluk) yaşamaları. Kişiler de televizyon izlemeyi bıraktıklarında kendilerini daha az rahatlamış hissedeceklerinden televizyonu kapatmıyorlar ve sürekli daha fazla seyretmek istiyorlar.\nTelevizyon bağımlılığı aile içi ilişkileri azaltmakta, ebeveynler çocuklarıyla oynamaktansa televizyonun karşısına geçmeyi tercih etmekte, anne-babasıyla iyi diyalog kuramayan çocuk hırçınlaşmakta, televizyonda gördüğü anne-baba karakterleriyle kendininkileri karşılaştırmaktadır. İnsanlar arasındaki sohbetin, konuşarak anlaşmanın, okumanın yerini gittikçe artan zamanlarda televizyon seyretmek almaktadır.\nSayılan tüm zararlarına rağmen TV, bilgilenme, haber alma, eğitim, öğretim ve eğlenme hakkının kullanılmasında en önemli araçlardan birisidir. Asıl sorun, çok fazla ve uzun süreli ve bilinçsiz seyretmekle birlikte geliyor. Bu yüzden televizyonu yaşantımızdan çıkarmak yerine, kumandanın bizi yönettiği değil, bizim kumandaya hâkim olduğumuz bir televizyon izleme alışkanlığının geliştirilmesi uygundur.",
    "exp": "✅ (C) 文末明言「與其把電視從生活中移除，不如培養由我們掌控遙控器的收看習慣」，因此「電視是必須完全從生活中移除的工具」與原文相反，不能這樣說。\n❌ (A) 文章開頭說跟上新科技被視為「çağdaşlık göstergesi（現代化的指標）」，與選項意思相符。\n❌ (B) 文中說電視多半是為了排遣空閒、打發時間而看，屬休閒活動，相符。\n❌ (D) 文中指出電視成癮與藥物成癮最重要的相似處是停止時出現戒斷症狀（yoksunluk），相符。\n📚 出處：土耳其語閱讀測驗－文意判斷（作者結論：kumandaya hâkim olmak）"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "Televizyon bağımlılığı, bilim insanlarının pek ilgilenmediği bir konudur."
    ],
    "a": 3,
-   "psg": "Televizyon, bilgisayar, akıllı telefon gibi yeni teknolojiler ve iletişim araçları insanlara büyük kolaylık sağladığından onlara ayak uydurmak bir çağdaşlık göstergesi kabul edilir. Ayrıca bu iletişim araçlarından televizyon, eğitim ve propaganda alanlarında da en güçlü yayın organları arasında yer almaktadır. Çoğunlukla televizyon boş geçen saatlerin verdiği kaygıdan, iş bıkkınlığından, can sıkıntısından uzaklaşmak, sadece oyalanmak için seyredilir. Kumandayı elimize aldığımızda televizyonu yönettiğimizi sanırız. Oysa kumandaya hâkim olan çok az insan vardır, kumandayı elimize alır almaz televizyon bizi yönetmeye başlar. Eve gelir gelmez ilk işiniz televizyonu açmak oluyorsa, televizyon seyrederken araya giren birilerine sinirleniyorsanız, yemeğinizi yerken televizyon seyrediyorsanız, televizyon programını kaçırmamak için arkadaşlarınızla buluşmayı veya ailecek yapılacak işleri erteliyorsanız, pek çok programın kanalını ve başlama saatini ezbere biliyorsanız televizyon bağımlısı olabileceğinizi düşünmeye başlayabilirsiniz. Son yıllarda bilim insanlarının televizyon bağımlılığına olan ilgisi artmış durumda. Alkol, uyuşturucu gibi madde bağımlılıkları için geçerli olan kriterleri incelediğimizde televizyon düşkünü pek çok insana uyduğunu ve televizyon bağımlılığının artık gerçek bir kavram olduğunu anlayabiliriz. Bazı araştırmacılara göre televizyon bağımlılığı ile madde bağımlılığı arasındaki en önemli benzerlik, televizyon bağımlısı insanların televizyon seyretmeyi azalttıkları ya da bıraktıklarında madde kesilince ortaya çıkan belirtileri (yoksunluk) yaşamaları. Kişiler de televizyon izlemeyi bıraktıklarında kendilerini daha az rahatlamış hissedeceklerinden televizyonu kapatmıyorlar ve sürekli daha fazla seyretmek istiyorlar. Televizyon bağımlılığı aile içi ilişkileri azaltmakta, ebeveynler çocuklarıyla oynamaktansa televizyonun karşısına geçmeyi tercih etmekte, anne-babasıyla iyi diyalog kuramayan çocuk hırçınlaşmakta, televizyonda gördüğü anne-baba karakterleriyle kendininkileri karşılaştırmaktadır. İnsanlar arasındaki sohbetin, konuşarak anlaşmanın, okumanın yerini gittikçe artan zamanlarda televizyon seyretmek almaktadır. Sayılan tüm zararlarına rağmen TV, bilgilenme, haber alma, eğitim, öğretim ve eğlenme hakkının kullanılmasında en önemli araçlardan birisidir. Asıl sorun, çok fazla ve uzun süreli ve bilinçsiz seyretmekle birlikte geliyor. Bu yüzden televizyonu yaşantımızdan çıkarmak yerine, kumandanın bizi yönettiği değil, bizim kumandaya hâkim olduğumuz bir televizyon izleme alışkanlığının geliştirilmesi uygundur.",
+   "psg": "Televizyon, bilgisayar, akıllı telefon gibi yeni teknolojiler ve iletişim araçları insanlara büyük kolaylık sağladığından onlara ayak uydurmak bir çağdaşlık göstergesi kabul edilir. Ayrıca bu iletişim araçlarından televizyon, eğitim ve propaganda alanlarında da en güçlü yayın organları arasında yer almaktadır. Çoğunlukla televizyon boş geçen saatlerin verdiği kaygıdan, iş bıkkınlığından, can sıkıntısından uzaklaşmak, sadece oyalanmak için seyredilir. Kumandayı elimize aldığımızda televizyonu yönettiğimizi sanırız. Oysa kumandaya hâkim olan çok az insan vardır, kumandayı elimize alır almaz televizyon bizi yönetmeye başlar.\nEve gelir gelmez ilk işiniz televizyonu açmak oluyorsa, televizyon seyrederken araya giren birilerine sinirleniyorsanız, yemeğinizi yerken televizyon seyrediyorsanız, televizyon programını kaçırmamak için arkadaşlarınızla buluşmayı veya ailecek yapılacak işleri erteliyorsanız, pek çok programın kanalını ve başlama saatini ezbere biliyorsanız televizyon bağımlısı olabileceğinizi düşünmeye başlayabilirsiniz. Son yıllarda bilim insanlarının televizyon bağımlılığına olan ilgisi artmış durumda. Alkol, uyuşturucu gibi madde bağımlılıkları için geçerli olan kriterleri incelediğimizde televizyon düşkünü pek çok insana uyduğunu ve televizyon bağımlılığının artık gerçek bir kavram olduğunu anlayabiliriz. Bazı araştırmacılara göre televizyon bağımlılığı ile madde bağımlılığı arasındaki en önemli benzerlik, televizyon bağımlısı insanların televizyon seyretmeyi azalttıkları ya da bıraktıklarında madde kesilince ortaya çıkan belirtileri (yoksunluk) yaşamaları. Kişiler de televizyon izlemeyi bıraktıklarında kendilerini daha az rahatlamış hissedeceklerinden televizyonu kapatmıyorlar ve sürekli daha fazla seyretmek istiyorlar.\nTelevizyon bağımlılığı aile içi ilişkileri azaltmakta, ebeveynler çocuklarıyla oynamaktansa televizyonun karşısına geçmeyi tercih etmekte, anne-babasıyla iyi diyalog kuramayan çocuk hırçınlaşmakta, televizyonda gördüğü anne-baba karakterleriyle kendininkileri karşılaştırmaktadır. İnsanlar arasındaki sohbetin, konuşarak anlaşmanın, okumanın yerini gittikçe artan zamanlarda televizyon seyretmek almaktadır.\nSayılan tüm zararlarına rağmen TV, bilgilenme, haber alma, eğitim, öğretim ve eğlenme hakkının kullanılmasında en önemli araçlardan birisidir. Asıl sorun, çok fazla ve uzun süreli ve bilinçsiz seyretmekle birlikte geliyor. Bu yüzden televizyonu yaşantımızdan çıkarmak yerine, kumandanın bizi yönettiği değil, bizim kumandaya hâkim olduğumuz bir televizyon izleme alışkanlığının geliştirilmesi uygundur.",
    "exp": "✅ (D) 文中說「近年來科學家對電視成癮的關注增加了（ilgisi artmış durumda）」，選項說科學家不太關心此議題，與原文相反。\n❌ (A) 文中說父母寧可坐在電視前也不陪孩子玩，相符。\n❌ (B) 文中說「儘管有種種壞處，電視仍是取得資訊、新聞、教育與娛樂最重要的工具之一」，相符。\n❌ (C) 文中說「能掌控遙控器的人很少」，相符。\n📚 出處：土耳其語閱讀測驗－文意判斷（bilim insanlarının ilgisi）"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "Propaganda yapmak amacıyla"
    ],
    "a": 0,
-   "psg": "Televizyon, bilgisayar, akıllı telefon gibi yeni teknolojiler ve iletişim araçları insanlara büyük kolaylık sağladığından onlara ayak uydurmak bir çağdaşlık göstergesi kabul edilir. Ayrıca bu iletişim araçlarından televizyon, eğitim ve propaganda alanlarında da en güçlü yayın organları arasında yer almaktadır. Çoğunlukla televizyon boş geçen saatlerin verdiği kaygıdan, iş bıkkınlığından, can sıkıntısından uzaklaşmak, sadece oyalanmak için seyredilir. Kumandayı elimize aldığımızda televizyonu yönettiğimizi sanırız. Oysa kumandaya hâkim olan çok az insan vardır, kumandayı elimize alır almaz televizyon bizi yönetmeye başlar. Eve gelir gelmez ilk işiniz televizyonu açmak oluyorsa, televizyon seyrederken araya giren birilerine sinirleniyorsanız, yemeğinizi yerken televizyon seyrediyorsanız, televizyon programını kaçırmamak için arkadaşlarınızla buluşmayı veya ailecek yapılacak işleri erteliyorsanız, pek çok programın kanalını ve başlama saatini ezbere biliyorsanız televizyon bağımlısı olabileceğinizi düşünmeye başlayabilirsiniz. Son yıllarda bilim insanlarının televizyon bağımlılığına olan ilgisi artmış durumda. Alkol, uyuşturucu gibi madde bağımlılıkları için geçerli olan kriterleri incelediğimizde televizyon düşkünü pek çok insana uyduğunu ve televizyon bağımlılığının artık gerçek bir kavram olduğunu anlayabiliriz. Bazı araştırmacılara göre televizyon bağımlılığı ile madde bağımlılığı arasındaki en önemli benzerlik, televizyon bağımlısı insanların televizyon seyretmeyi azalttıkları ya da bıraktıklarında madde kesilince ortaya çıkan belirtileri (yoksunluk) yaşamaları. Kişiler de televizyon izlemeyi bıraktıklarında kendilerini daha az rahatlamış hissedeceklerinden televizyonu kapatmıyorlar ve sürekli daha fazla seyretmek istiyorlar. Televizyon bağımlılığı aile içi ilişkileri azaltmakta, ebeveynler çocuklarıyla oynamaktansa televizyonun karşısına geçmeyi tercih etmekte, anne-babasıyla iyi diyalog kuramayan çocuk hırçınlaşmakta, televizyonda gördüğü anne-baba karakterleriyle kendininkileri karşılaştırmaktadır. İnsanlar arasındaki sohbetin, konuşarak anlaşmanın, okumanın yerini gittikçe artan zamanlarda televizyon seyretmek almaktadır. Sayılan tüm zararlarına rağmen TV, bilgilenme, haber alma, eğitim, öğretim ve eğlenme hakkının kullanılmasında en önemli araçlardan birisidir. Asıl sorun, çok fazla ve uzun süreli ve bilinçsiz seyretmekle birlikte geliyor. Bu yüzden televizyonu yaşantımızdan çıkarmak yerine, kumandanın bizi yönettiği değil, bizim kumandaya hâkim olduğumuz bir televizyon izleme alışkanlığının geliştirilmesi uygundur.",
+   "psg": "Televizyon, bilgisayar, akıllı telefon gibi yeni teknolojiler ve iletişim araçları insanlara büyük kolaylık sağladığından onlara ayak uydurmak bir çağdaşlık göstergesi kabul edilir. Ayrıca bu iletişim araçlarından televizyon, eğitim ve propaganda alanlarında da en güçlü yayın organları arasında yer almaktadır. Çoğunlukla televizyon boş geçen saatlerin verdiği kaygıdan, iş bıkkınlığından, can sıkıntısından uzaklaşmak, sadece oyalanmak için seyredilir. Kumandayı elimize aldığımızda televizyonu yönettiğimizi sanırız. Oysa kumandaya hâkim olan çok az insan vardır, kumandayı elimize alır almaz televizyon bizi yönetmeye başlar.\nEve gelir gelmez ilk işiniz televizyonu açmak oluyorsa, televizyon seyrederken araya giren birilerine sinirleniyorsanız, yemeğinizi yerken televizyon seyrediyorsanız, televizyon programını kaçırmamak için arkadaşlarınızla buluşmayı veya ailecek yapılacak işleri erteliyorsanız, pek çok programın kanalını ve başlama saatini ezbere biliyorsanız televizyon bağımlısı olabileceğinizi düşünmeye başlayabilirsiniz. Son yıllarda bilim insanlarının televizyon bağımlılığına olan ilgisi artmış durumda. Alkol, uyuşturucu gibi madde bağımlılıkları için geçerli olan kriterleri incelediğimizde televizyon düşkünü pek çok insana uyduğunu ve televizyon bağımlılığının artık gerçek bir kavram olduğunu anlayabiliriz. Bazı araştırmacılara göre televizyon bağımlılığı ile madde bağımlılığı arasındaki en önemli benzerlik, televizyon bağımlısı insanların televizyon seyretmeyi azalttıkları ya da bıraktıklarında madde kesilince ortaya çıkan belirtileri (yoksunluk) yaşamaları. Kişiler de televizyon izlemeyi bıraktıklarında kendilerini daha az rahatlamış hissedeceklerinden televizyonu kapatmıyorlar ve sürekli daha fazla seyretmek istiyorlar.\nTelevizyon bağımlılığı aile içi ilişkileri azaltmakta, ebeveynler çocuklarıyla oynamaktansa televizyonun karşısına geçmeyi tercih etmekte, anne-babasıyla iyi diyalog kuramayan çocuk hırçınlaşmakta, televizyonda gördüğü anne-baba karakterleriyle kendininkileri karşılaştırmaktadır. İnsanlar arasındaki sohbetin, konuşarak anlaşmanın, okumanın yerini gittikçe artan zamanlarda televizyon seyretmek almaktadır.\nSayılan tüm zararlarına rağmen TV, bilgilenme, haber alma, eğitim, öğretim ve eğlenme hakkının kullanılmasında en önemli araçlardan birisidir. Asıl sorun, çok fazla ve uzun süreli ve bilinçsiz seyretmekle birlikte geliyor. Bu yüzden televizyonu yaşantımızdan çıkarmak yerine, kumandanın bizi yönettiği değil, bizim kumandaya hâkim olduğumuz bir televizyon izleme alışkanlığının geliştirilmesi uygundur.",
    "exp": "✅ (A) 文中肯定電視是行使「bilgilenme, haber alma（獲取資訊、得知新聞）」、教育與娛樂權利的重要工具，問題只在過量與無意識收看，故應為獲取資訊與新聞而看。\n❌ (B) 文中說電視成癮反而減少家庭互動，並未說看電視能改善家庭關係。\n❌ (C) 文中只拿藥物成癮來比較電視成癮，未說電視可治療藥物成癮。\n❌ (D) 文中僅提到電視是強大的宣傳媒體，並非建議觀眾為了做宣傳而看電視。\n📚 出處：土耳其語閱讀測驗－主旨理解（televizyonun olumlu işlevleri）"
   },
   {
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "Yola çıkmak"
    ],
    "a": 3,
-   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
+   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım.\nHesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
    "exp": "✅ (D) 慣用語「yollara düşmek」意為「上路、出發」，文中指早上七點半大家早已起床出門，等同「yola çıkmak」。\n❌ (A) 「在路上遇到意外」字面上像「跌在路上」，但並非此慣用語的意思。\n❌ (B) 「去上班」範圍太窄，文中人們是去工作、開會或各種地方，慣用語本身只表示出發。\n❌ (C) 「拜訪某處」強調到訪目的地，與「出發上路」不同。\n📚 出處：土耳其語慣用語（deyimler）：yollara düşmek"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "düşünmek"
    ],
    "a": 2,
-   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
+   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım.\nHesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
    "exp": "✅ (C) 「aklı almamak」意為「無法理解、難以置信」，文中作者看到清晨人潮擁擠、人人匆忙，一時無法相信，可換成「inanamamak（無法相信）」。\n❌ (A) 「aklı gitmek」意為「嚇壞、失魂、神智不清」，意思不同。\n❌ (B) 「görmezden gelmek」意為「視而不見、假裝沒看到」，不符。\n❌ (D) 「düşünmek」意為「思考」，與「難以置信」相反方向。\n📚 出處：土耳其語慣用語（deyimler）：aklı almamak"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "keyfini sürmek"
    ],
    "a": 1,
-   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
+   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım.\nHesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
    "exp": "✅ (B) 「tadını çıkarmak」意為「盡情享受」，「keyifsizce hareket etmek（悶悶不樂地行動）」意思相反，不能替換。\n❌ (A) 「keyif almak」意為「感到愉悅、享受」，可替換。\n❌ (C) 「keyfine varmak」意為「充分體會其樂趣」，可替換。\n❌ (D) 「keyfini sürmek」意為「盡情享受、享樂」，可替換。\n📚 出處：土耳其語慣用語（deyimler）：tadını çıkarmak"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "ayaküstü sohbet etmek"
    ],
    "a": 3,
-   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
+   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım.\nHesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
    "exp": "✅ (D) 「sohbete dalmak」意為「聊得入迷、深談忘了時間」，而「ayaküstü sohbet etmek」是「站著匆匆聊幾句」，強調短暫，意思相反，不能替換。\n❌ (A) 「不知不覺時間流逝地談話」正是聊得入迷的意思，可替換。\n❌ (B) 「長時間地聊天」符合深入暢談之意，可替換。\n❌ (C) 「聊上好幾個小時」同樣表示聊得投入，可替換。\n📚 出處：土耳其語慣用語（deyimler）：sohbete dalmak；ayaküstü"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d019'] = {
     "umursamak"
    ],
    "a": 1,
-   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım. Hesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
+   "psg": "Sabah ezan sesiyle uyandım. Bu saatte kalkıp ne yapacağım diye düşündüm bir an. Sonra hemen hatırladım İstanbul’dayım! Yapacak öyle çok şey var ki… Hızlıca bir kahvaltı yapıp çıktım. Saat yedi buçuktu ama herkes uyanmış, 【yollara düşmüştü】 bile. Etraf öylesine kalabalık ve herkes o kadar aceleciydi ki bir süre bu durumu 【aklım almadı】. Yoluma devam ettim ne olursa olsun ben tatildeydim ve bugün kendimi ödüllendirecek, İstanbul’un 【tadını çıkaracaktım】. Yürüye yürüye Boğaz’a indim. Hava mis gibi deniz kokuyordu oradan Bebek’e doğru yürüyüşüme devam ettim. İşe, toplantıya veya herhangi bir yere yetişmeye çalışan insanlara 【tanık oldum】. Biraz dinlenip bol köpüklü bir kahve içmek üzere bir yere oturdum. Gazetemi açıp gündemdeki gelişmeleri okumaya başladım.\nHesabı ödeyip masadan kalktım Bebek Parkı’nda biraz yürüdüm. Hava ışıl ışıldı. Boğaz’ın suyu ayna gibi parlıyordu. Vapura binip güzel bir Boğaz turu yaptım. Boğaz turu sonrasında Ortaköy’de ayaküstü bir kumpir yedim. Nasıl oluyor da bu kadar basit ama aynı zamanda bu kadar leziz bir yemek olur diye düşünmeden edemedim. Sonrasında bir taksiye binip İstiklal Caddesi’ne yöneldim. Taksi şoförüyle yol boyunca keyifli ve derin bir 【sohbete daldık】. İstiklal Caddesi hep çocukluğumu hatırlatırdı bana yine öyle oldu. Çocukluğumda yer etmiş pek çok şey artık değişmişti. Farklı duygular eşliğinde yürümeye devam ettim. Düşünüyorum da günlük koşuşturmacaların içinde İstanbul’un güzelliği unutulmamalı, beklentilerden uzak, telaşsız bu İstanbul günü bana hiç olmadığı kadar iyi geldi.",
    "exp": "✅ (B) 「tanık olmak」意為「親眼目睹、見證」，與「şahit olmak」同義（tanık 與 şahit 皆指證人、目擊者）。\n❌ (A) 「görmezden gelmek」意為「視而不見」，與目睹相反。\n❌ (C) 「benimsemek」意為「接受、認同、採納」，意思不同。\n❌ (D) 「umursamak」意為「在乎、關心」，意思不同。\n📚 出處：土耳其語同義詞（eş anlamlı kelimeler）：tanık olmak／şahit olmak"
   }
  ]

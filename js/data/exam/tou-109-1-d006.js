@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "- Etes-vous ＿＿＿ à quelque chose ?- Aux fruits de mer.",
+   "q": "- Etes-vous ＿＿＿ à quelque chose ?\n- Aux fruits de mer.",
    "o": [
     "aléatoire",
     "allergique",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "- Quel ＿＿＿ fait-il aujourd’hui ?- Il pleut.",
+   "q": "- Quel ＿＿＿ fait-il aujourd’hui ?\n- Il pleut.",
    "o": [
     "temps",
     "saison",
@@ -1085,7 +1085,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 本題選修飾 restaurant 的形容詞。保羅·包庫斯把家族小旅店改造成享譽全球的名店，並在 1965 年拿下最高評等，故應是「prestigieux」（享有盛譽的）。\n❌ (B) 「ordinaire」平凡無奇，與後文摘下三顆星矛盾。\n❌ (C) 「médiocre」是平庸低劣，語意與名廚成就相反。\n❌ (D) 「insignifiant」是微不足道的，同樣與世界知名的敘述衝突。\n📚 出處：克漏字 Portrait de grands chefs français（Paul Bocuse）",
-   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un （76） restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 （77） . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse （78） à la cuisine traditionnelle qu’à la “nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur （79） de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : （80） . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un （76） restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 （77） . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse （78） à la cuisine traditionnelle qu’à la “nouvelle cuisine”.\nJoël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur （79） de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : （80） . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   },
   {
    "n": 77,
@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 米其林評鑑以「étoiles」（星星）為單位，三星是最高榮譽；包庫斯 1965 年獲三星後從未被降等，填 étoiles 正確。\n❌ (A) 「chapeaux」（帽子）是 Gault et Millau 早期的評鑑符號，不是本文所指的 classification。\n❌ (C) 「cuillères」湯匙並非法國餐廳的評等單位。\n❌ (D) 「fourchettes」叉子雖曾用於米其林的舒適度標示，但代表評等等級、可獲三個的仍是星星。\n📚 出處：克漏字 Portrait de grands chefs français（米其林星級）",
-   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un （76） restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 （77） . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse （78） à la cuisine traditionnelle qu’à la “nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur （79） de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : （80） . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un （76） restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 （77） . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse （78） à la cuisine traditionnelle qu’à la “nouvelle cuisine”.\nJoël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur （79） de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : （80） . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   },
   {
    "n": 78,
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「autant … que …」表示同等程度，s'intéresse autant à la cuisine traditionnelle qu'à la nouvelle cuisine＝對傳統料理與新式料理同樣感興趣，句中已有 qu' 呼應，結構完整。\n❌ (A) 「dès」是自……起，無法與後面的 que 構成比較句。\n❌ (B) 「contrairement」須用 contrairement à，且語意變成對比而非並重。\n❌ (D) 「grâce」須用 grâce à 表示多虧、由於，也不能與 que 連用。\n📚 出處：法語同等比較句型（autant … que …）",
-   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un （76） restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 （77） . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse （78） à la cuisine traditionnelle qu’à la “nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur （79） de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : （80） . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un （76） restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 （77） . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse （78） à la cuisine traditionnelle qu’à la “nouvelle cuisine”.\nJoël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur （79） de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : （80） . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   },
   {
    "n": 79,
@@ -1130,7 +1130,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 法國著名的職人榮銜是「Meilleur Ouvrier de France」（法國最佳工藝師，簡稱 MOF），侯布雄正是先取得此頭銜才開設餐廳。\n❌ (A) 「œnologue」是葡萄酒釀造學專家，屬酒類領域。\n❌ (B) 「sommelier」是侍酒師，負責推薦與侍酒，非廚藝競賽頭銜。\n❌ (D) 「commis」是廚房學徒、助手，是職級不是榮譽稱號。\n📚 出處：克漏字 Portrait de grands chefs français（Meilleur Ouvrier de France）",
-   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un （76） restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 （77） . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse （78） à la cuisine traditionnelle qu’à la “nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur （79） de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : （80） . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un （76） restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 （77） . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse （78） à la cuisine traditionnelle qu’à la “nouvelle cuisine”.\nJoël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur （79） de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : （80） . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   },
   {
    "n": 80,
@@ -1145,7 +1145,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 空格後說客人用餐時可以看著廚師現場備餐，這正是侯布雄從日本吧檯料理帶回的概念，並以此命名開設「L'Atelier de Joël Robuchon」，atelier（工作坊）為正解。\n❌ (A) 「l'usine」是工廠，大量生產的概念與精緻現做相反。\n❌ (C) 「la garniture」是配菜，不是用餐形式。\n❌ (D) 「le commi」（commis）是廚房助手，指人員而非他帶回的概念。\n📚 出處：克漏字 Portrait de grands chefs français（L'Atelier de Joël Robuchon）",
-   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un （76） restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 （77） . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse （78） à la cuisine traditionnelle qu’à la “nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur （79） de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : （80） . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un （76） restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 （77） . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse （78） à la cuisine traditionnelle qu’à la “nouvelle cuisine”.\nJoël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur （79） de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : （80） . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   }
  ]
 };

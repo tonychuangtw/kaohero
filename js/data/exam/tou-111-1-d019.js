@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "“A: ____? B: İstanbul’da bir özel hastanede beyin cerrahiyim.” Aşağıdaki hangisi yukarıdaki yanıtın sorusu olamaz?",
+   "q": "“A: ____? B: İstanbul’da bir özel hastanede beyin cerrahiyim.”\nAşağıdaki hangisi yukarıdaki yanıtın sorusu olamaz?",
    "o": [
     "Kiminle görüşmek istemiştiniz",
     "Ne iş yapıyorsunuz",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "A: Babama 4. evre lenf kanseri teşhisi kondu. Bir süre tedavi gördü. Fakat hiçbir tedavi fayda vermedi. Geçen hafta aramızdan ayıldı. B: ____",
+   "q": "A: Babama 4. evre lenf kanseri teşhisi kondu. Bir süre tedavi gördü. Fakat hiçbir tedavi fayda vermedi. Geçen hafta aramızdan ayıldı.\nB: ____",
    "o": [
     "Kafana takma.",
     "Başınız sağ olsun.",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "A: Merhaba, Başkent Oteli. ____B: Merhaba, önümüzdeki ayın 15’i için boş odanız var mı? Rezervasyon yaptırmak istiyorum.",
+   "q": "A: Merhaba, Başkent Oteli.\n____B: Merhaba, önümüzdeki ayın 15’i için boş odanız var mı? Rezervasyon yaptırmak istiyorum.",
    "o": [
     "Nasıl bir şey arıyorsunuz?",
     "Ne arzu edersiniz?",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "A: Buralarda ____ var mı? Yanımda hiç Türk lirası yok. Sadece Amerikan doları var. B: Var. Çok yakın. 300 metre ileride.",
+   "q": "A: Buralarda ____ var mı? Yanımda hiç Türk lirası yok. Sadece Amerikan doları var.\nB: Var. Çok yakın. 300 metre ileride.",
    "o": [
     "büfe",
     "yazıhane",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "“Hızlı tren bileti istasyonlardaki gişelerden trenin hareket saatinden 5 dakika ____ çıkış istasyonunu seçip bilet satın alabilirsiniz. Çağrı merkezi veya internet üzerinden ise trenin hareket saatinden 15 dakika ＿＿＿ bilet satın alınabilmektedir.” Yukarıdaki her iki boşluk için hangi söz uygundur?",
+   "q": "“Hızlı tren bileti istasyonlardaki gişelerden trenin hareket saatinden 5 dakika ____ çıkış istasyonunu seçip bilet satın alabilirsiniz. Çağrı merkezi veya internet üzerinden ise trenin hareket saatinden 15 dakika bilet satın alınabilmektedir.”\nYukarıdaki her iki boşluk için hangi söz uygundur?",
    "o": [
     "sonra",
     "kadar",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "A: Bunu alıyorum. Hediye paketi yapar mısınız? B: Elbette, efendim. ____A: Kredi kartıyla.",
+   "q": "A: Bunu alıyorum. Hediye paketi yapar mısınız?\nB: Elbette, efendim.\n____A: Kredi kartıyla.",
    "o": [
     "Paketi neyle yapacaksınız?",
     "Ödemeyi nasıl yapacaksınız?",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A: Şu çantayı beğendim ama fiyatını çok yüksek buldum. B: Ama Türkiye’den ayrılırken ____ yapacağınız ____ işleminden sonra fiyat oldukça hesaplı sayılır.",
+   "q": "A: Şu çantayı beğendim ama fiyatını çok yüksek buldum.\nB: Ama Türkiye’den ayrılırken ____ yapacağınız ____ işleminden sonra fiyat oldukça hesaplı sayılır.",
    "o": [
     "büyükelçilikte / imza",
     "gümrükte / vergi iadesi",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Garson: Kahveniz nasıl ____, efendim?Müşteri: Orta şekerli ____.",
+   "q": "Garson: Kahveniz nasıl ____, efendim?\nMüşteri: Orta şekerli ____.",
    "o": [
     "gelsin / gelsin",
     "yapsın / yapsın",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Ahmet: Alo, Cengiz Bey’le ____ görüşüyorum? Cengiz: Evet, benim. Buyurun.",
+   "q": "Ahmet: Alo, Cengiz Bey’le ____ görüşüyorum?\nCengiz: Evet, benim. Buyurun.",
    "o": [
     "mi",
     "nasıl",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Yolcu: Affedersiniz, ____ var mı? Hostes: Neyiniz var? Rahatsız mısınız? Yolcu: Önemli bir şey yok. Dişim çok ağrıyor da.",
+   "q": "Yolcu: Affedersiniz, ____ var mı?\nHostes: Neyiniz var? Rahatsız mısınız?\nYolcu: Önemli bir şey yok. Dişim çok ağrıyor da.",
    "o": [
     "tansiyon ilacı",
     "ağrı kesici",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: Biz tatildeyken evimize hırsız girmiş. B: Olamaz! Peki, maddi zararınız var mı? A: Eşimin mücevherleri, oğlumun tableti, benim de bisikletim gitmiş. B: Peki, karakola gidip ____ bulundunuz mu?",
+   "q": "A: Biz tatildeyken evimize hırsız girmiş.\nB: Olamaz! Peki, maddi zararınız var mı?\nA: Eşimin mücevherleri, oğlumun tableti, benim de bisikletim gitmiş.\nB: Peki, karakola gidip ____ bulundunuz mu?",
    "o": [
     "ricada",
     "şikâyette",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Ziyaretçi: Affedersiniz, size bir şey sormak istiyorum. Görevli: Buyurun.Ziyaretçi: Müzenin içinde fotoğraf çekebilir miyim? Görevli: Evet, yalnız flaş ____. Tarihî eserlere zarar vermeyelim.",
+   "q": "Ziyaretçi: Affedersiniz, size bir şey sormak istiyorum.\nGörevli: Buyurun.\nZiyaretçi: Müzenin içinde fotoğraf çekebilir miyim?\nGörevli: Evet, yalnız flaş ____. Tarihî eserlere zarar vermeyelim.",
    "o": [
     "kapalı",
     "açık",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "“Yolda ufak bir trafik kazası geçirdim. Toplantıya zamanında yetişemeyeceğim. ____. Şimdi hastaneye gidiyorum. Muayene olacağım. Ondan sonra geleceğim.” Yukarıdaki boşluk için hangi söz uygundur?",
+   "q": "“Yolda ufak bir trafik kazası geçirdim. Toplantıya zamanında yetişemeyeceğim. ____. Şimdi hastaneye gidiyorum. Muayene olacağım. Ondan sonra geleceğim.”\nYukarıdaki boşluk için hangi söz uygundur?",
    "o": [
     "Allaha ısmarladık",
     "Maşallah",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A: Biz gidiyoruz. Sen gelmiyor musun? B: ____?A: Şu yeni açılan kafede oturup çay kahve içeceğiz. B: Tabii, ben de geliyorum. 5 dakikaya kadar hazırım.",
+   "q": "A: Biz gidiyoruz. Sen gelmiyor musun?\nB: ____?\nA: Şu yeni açılan kafede oturup çay kahve içeceğiz.\nB: Tabii, ben de geliyorum. 5 dakikaya kadar hazırım.",
    "o": [
     "Nerede",
     "Nereye",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "“Şu raporu yarına yetiştirmek için sabahtan beri içtiğim kahvenin haddi hesabı yok. Artık kahve almayayım. Kalp çarpıntısı yapar.” Yukarıdaki parçaya göre aşağıda hangisi doğrudur?",
+   "q": "“Şu raporu yarına yetiştirmek için sabahtan beri içtiğim kahvenin haddi hesabı yok. Artık kahve almayayım. Kalp çarpıntısı yapar.”\nYukarıdaki parçaya göre aşağıda hangisi doğrudur?",
    "o": [
     "Kahveyi çok sever. Kahve içip duruyor.",
     "Kahvehane işletiyor. İçtiği her fincan kahveyi hesaplıyor.",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "“A: Bana bu konağın yerini tarif edebilir misiniz? B: Tabii. Aradığınız konak buraya çok yakın. Yirmi dakika, bilemediniz yarım saat içinde yaya gidebilirsiniz.”Yukarıdaki diyaloğa göre hangisi doğrudur?",
+   "q": "“A: Bana bu konağın yerini tarif edebilir misiniz?\nB: Tabii. Aradığınız konak buraya çok yakın. Yirmi dakika, bilemediniz yarım saat içinde yaya gidebilirsiniz.”\nYukarıdaki diyaloğa göre hangisi doğrudur?",
    "o": [
     "Konak çok yakın. Ancak onu ne zaman bulabileceğiniz belli değil.",
     "Konak yakın sayılır. Yürüyerek ancak 20-30 dakika.",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "A: Biz tanışıyor muyuz? B: ____. Demek unuttunuz beni. A: Yok yani.B: Neyse. Benim yahu, manav Muzaffer.",
+   "q": "A: Biz tanışıyor muyuz?\nB: ____. Demek unuttunuz beni.\nA: Yok yani.\nB: Neyse. Benim yahu, manav Muzaffer.",
    "o": [
     "Aşk olsun",
     "Helal olsun",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A: İnternetten bilet ayırttın mı? Elini çabuk tut. ____ bize yer kalmaz. B: Tamam canım. Beş dakikaya kadar bu işi hallederim.",
+   "q": "A: İnternetten bilet ayırttın mı? Elini çabuk tut. ____ bize yer kalmaz.\nB: Tamam canım. Beş dakikaya kadar bu işi hallederim.",
    "o": [
     "Kesin",
     "Yoksa",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A: Pardon. ____B: Evet???A: Bu kısa anketi doldurabilir misiniz?",
+   "q": "A: Pardon.\n____B: Evet???\nA: Bu kısa anketi doldurabilir misiniz?",
    "o": [
     "Baksanıza!",
     "Bakarsanız.",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "“Murat çok çalışkan ve iyi bir adamdı. ____ bir türlü başarılı olamıyor.”Yukarıdaki boşluk için hangisi uygun değildir?",
+   "q": "“Murat çok çalışkan ve iyi bir adamdı. ____ bir türlü başarılı olamıyor.”\nYukarıdaki boşluk için hangisi uygun değildir?",
    "o": [
     "Ama",
     "Yalnız",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "“Türkiye 1960’larda kendi otomobilini yapma girişiminde bulundu. 129 günde üretilen ve “Devrim” olarak adlandırılan bu otomobil seri üretime geçmedi.” Yukarıdaki parçaya göre hangisi doğrudur?",
+   "q": "“Türkiye 1960’larda kendi otomobilini yapma girişiminde bulundu. 129 günde üretilen ve “Devrim” olarak adlandırılan bu otomobil seri üretime geçmedi.”\nYukarıdaki parçaya göre hangisi doğrudur?",
    "o": [
     "Devrim arabası üretildikten sonra 129 günde yok sattı.",
     "Yerli otomobilin prototipi üretildi, fakat işin arkası getirilemedi.",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "“Ben Anadolu’nun bir küçük kasabasında doğdum. Kardeşlerimle hep tarlalarda, bağlarda koşuşup oyun oynuyorduk. Çocukluk günlerimiz 【su gibi ak】ıyordu.” Yukarıdaki “su gibi akmak” deyiminin anlamı ne olabilir?",
+   "q": "“Ben Anadolu’nun bir küçük kasabasında doğdum. Kardeşlerimle hep tarlalarda, bağlarda koşuşup oyun oynuyorduk. Çocukluk günlerimiz 【su gibi ak】ıyordu.”\nYukarıdaki “su gibi akmak” deyiminin anlamı ne olabilir?",
    "o": [
     "Her gün boş gezmek.",
     "Sürekli yağmur yağmaktan sel oluşmak.",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A: Türk Hava Yolları mobil uygulaması üzerinden biletimi aldım. İstanbul’da aktarma yağacağım. İstanbul’a sabah vardığımda 16 saatlik boş zamanım olacak. Bana uygun bir tur tavsiye edebilir misiniz?B: Size acentemizin ____ tur seçeneklerimizi göstereyim. Zamanınızı en iyi şekilde değerlendirebilirsiniz. Üstelik fiyatlar çok uygun.",
+   "q": "A: Türk Hava Yolları mobil uygulaması üzerinden biletimi aldım. İstanbul’da aktarma yağacağım. İstanbul’a sabah vardığımda 16 saatlik boş zamanım olacak. Bana uygun bir tur tavsiye edebilir misiniz?\nB: Size acentemizin ____ tur seçeneklerimizi göstereyim. Zamanınızı en iyi şekilde değerlendirebilirsiniz. Üstelik fiyatlar çok uygun.",
    "o": [
     "tek gidişli",
     "gidiş-dönüş",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "1. Şeftalinin ＿＿＿ ne kadar?2. Kiraz kalsın, çünkü kiraz çok ＿＿＿ .",
+   "q": "1. Şeftalinin ＿＿＿ ne kadar?\n2. Kiraz kalsın, çünkü kiraz çok ＿＿＿ .",
    "o": [
     "pahalı / parası",
     "fiyatı / taze",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "A: Neyle gideceksiniz? B: ＿＿＿ .Diyalog hangisiyle 【tamamlanamaz】?",
+   "q": "A: Neyle gideceksiniz? B: ＿＿＿ .\nDiyalog hangisiyle 【tamamlanamaz】?",
    "o": [
     "Dayımla gideceğim",
     "Taksiyle gideceğim",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ ?B: Tatile kız kardeşimle gideceğim.",
+   "q": "A: ＿＿＿ ?\nB: Tatile kız kardeşimle gideceğim.",
    "o": [
     "Tatile neyle gideceksin",
     "Tatile kimle gideceksin",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "A: Çorbalardan ne alırsınız? B: ＿＿＿ . Diyalog hangisiyle 【tamamlanamaz】?",
+   "q": "A: Çorbalardan ne alırsınız?\nB: ＿＿＿ .\nDiyalog hangisiyle 【tamamlanamaz】?",
    "o": [
     "Köfte",
     "Tarhana",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "A: Otelinizde boş odanız var mı?B: ＿＿＿ Hangisi olumsuz bir cevaptır?",
+   "q": "A: Otelinizde boş odanız var mı?\nB: ＿＿＿\nHangisi olumsuz bir cevaptır?",
    "o": [
     "Evet efendim.",
     "Maalesef efendim.",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "“Akıllı kredi kartı toplu 【ulaşım】 araçlarında bilet yerine geçer.” Bu cümlede altı çizili kelimenin yerine aşağıdakilerden hangisi getirilebilir?",
+   "q": "“Akıllı kredi kartı toplu 【ulaşım】 araçlarında bilet yerine geçer.”\nBu cümlede altı çizili kelimenin yerine aşağıdakilerden hangisi getirilebilir?",
    "o": [
     "iletişim",
     "haberleşme",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
     "Onuruna dokunmak"
    ],
    "a": 2,
-   "psg": "Asya ile Avrupa arasında bir köprü konumunda olan Türkiye, bölgesel ve kıtalar arası ticarette de dünyanın ilgisini çekiyor. Bir yandan dev ulaşım projeleriyle ekonomide büyük bir atılım yapan Türkiye, diğer yandan da yeni istihdam alanları oluşturarak birçok kişiyi iş sahibi yapıyor. Türkiye’nin sanayi, ticaret ve turizm bölgelerini birbirine ve dünyaya bağlayacak dev projelerin bir kısmı tamamlanarak faaliyete geçerken, bir kısmında ise çalışmalar sürüyor. 2022’de açılması planlanan 1915 Çanakkale Köprüsü’nün temeli 18 Mart 2018’de atıldı. Köprü tamamlandığında “dünyanın en uzun aralıklı köprüsü” olacak. Gelibolu’ya bağlı Sütlüce ile Lapseki ilçesindeki Şekerkaya mevkii arasına yapılacak Çanakkale 1915 Köprüsü’nün temel atma töreni, Cumhurbaşkanı Recep Tayyip Erdoğan ve Başbakan Binali Yıldırım’ın katılımıyla gerçekleştirildi. Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını müjdeledi. İki yakanın birbirine, kenar açıklıklarıyla kendisinin toplam uzaklığı 3 bin 860 metre ve viyadükleriyle 5 kilometre üzerinde olacak köprünün iki ayak arasındaki açıklığı ise, Türkiye Cumhuriyeti’nin 100. kuruluş yıldönümü olan 2023’ü taçlandırmak için 2 bin 23 metre olarak belirlendi.",
+   "psg": "Asya ile Avrupa arasında bir köprü konumunda olan Türkiye, bölgesel ve kıtalar arası ticarette de dünyanın ilgisini çekiyor. Bir yandan dev ulaşım projeleriyle ekonomide büyük bir atılım yapan Türkiye, diğer yandan da yeni istihdam alanları oluşturarak birçok kişiyi iş sahibi yapıyor. Türkiye’nin sanayi, ticaret ve turizm bölgelerini birbirine ve dünyaya bağlayacak dev projelerin bir kısmı tamamlanarak faaliyete geçerken, bir kısmında ise çalışmalar sürüyor.\n2022’de açılması planlanan 1915 Çanakkale Köprüsü’nün temeli 18 Mart 2018’de atıldı. Köprü tamamlandığında “dünyanın en uzun aralıklı köprüsü” olacak. Gelibolu’ya bağlı Sütlüce ile Lapseki ilçesindeki Şekerkaya mevkii arasına yapılacak Çanakkale 1915 Köprüsü’nün temel atma töreni, Cumhurbaşkanı Recep Tayyip Erdoğan ve Başbakan Binali Yıldırım’ın katılımıyla gerçekleştirildi. Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını müjdeledi.\nİki yakanın birbirine, kenar açıklıklarıyla kendisinin toplam uzaklığı 3 bin 860 metre ve viyadükleriyle 5 kilometre üzerinde olacak köprünün iki ayak arasındaki açıklığı ise, Türkiye Cumhuriyeti’nin 100. kuruluş yıldönümü olan 2023’ü taçlandırmak için 2 bin 23 metre olarak belirlendi.",
    "exp": "✅ (C) 「taçlandırmak」字面是「戴上王冠」，引申為「使增光、錦上添花、為…加冕」，與「Şereflendirmek」（使榮耀、增添光彩）同義；文中指橋跨 2023 公尺，為共和國建國 100 週年（2023 年）增光。\n❌ (A) 「Şapka takmak」意為「戴帽子」，只是字面上的戴東西，沒有「增添榮耀」的引申義。\n❌ (B) 「Şapka çıkarmak」意為「脫帽（致敬）」，表示向某人致意，與「加冕、增光」不同。\n❌ (D) 「Onuruna dokunmak」意為「傷及自尊、冒犯」，語意與「增光」正好相反。\n📚 出處：土耳其語閱讀測驗－詞彙引申義（taçlandırmak／şereflendirmek）"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
     "Anımsatmak"
    ],
    "a": 0,
-   "psg": "Asya ile Avrupa arasında bir köprü konumunda olan Türkiye, bölgesel ve kıtalar arası ticarette de dünyanın ilgisini çekiyor. Bir yandan dev ulaşım projeleriyle ekonomide büyük bir atılım yapan Türkiye, diğer yandan da yeni istihdam alanları oluşturarak birçok kişiyi iş sahibi yapıyor. Türkiye’nin sanayi, ticaret ve turizm bölgelerini birbirine ve dünyaya bağlayacak dev projelerin bir kısmı tamamlanarak faaliyete geçerken, bir kısmında ise çalışmalar sürüyor. 2022’de açılması planlanan 1915 Çanakkale Köprüsü’nün temeli 18 Mart 2018’de atıldı. Köprü tamamlandığında “dünyanın en uzun aralıklı köprüsü” olacak. Gelibolu’ya bağlı Sütlüce ile Lapseki ilçesindeki Şekerkaya mevkii arasına yapılacak Çanakkale 1915 Köprüsü’nün temel atma töreni, Cumhurbaşkanı Recep Tayyip Erdoğan ve Başbakan Binali Yıldırım’ın katılımıyla gerçekleştirildi. Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını müjdeledi. İki yakanın birbirine, kenar açıklıklarıyla kendisinin toplam uzaklığı 3 bin 860 metre ve viyadükleriyle 5 kilometre üzerinde olacak köprünün iki ayak arasındaki açıklığı ise, Türkiye Cumhuriyeti’nin 100. kuruluş yıldönümü olan 2023’ü taçlandırmak için 2 bin 23 metre olarak belirlendi.",
+   "psg": "Asya ile Avrupa arasında bir köprü konumunda olan Türkiye, bölgesel ve kıtalar arası ticarette de dünyanın ilgisini çekiyor. Bir yandan dev ulaşım projeleriyle ekonomide büyük bir atılım yapan Türkiye, diğer yandan da yeni istihdam alanları oluşturarak birçok kişiyi iş sahibi yapıyor. Türkiye’nin sanayi, ticaret ve turizm bölgelerini birbirine ve dünyaya bağlayacak dev projelerin bir kısmı tamamlanarak faaliyete geçerken, bir kısmında ise çalışmalar sürüyor.\n2022’de açılması planlanan 1915 Çanakkale Köprüsü’nün temeli 18 Mart 2018’de atıldı. Köprü tamamlandığında “dünyanın en uzun aralıklı köprüsü” olacak. Gelibolu’ya bağlı Sütlüce ile Lapseki ilçesindeki Şekerkaya mevkii arasına yapılacak Çanakkale 1915 Köprüsü’nün temel atma töreni, Cumhurbaşkanı Recep Tayyip Erdoğan ve Başbakan Binali Yıldırım’ın katılımıyla gerçekleştirildi. Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını müjdeledi.\nİki yakanın birbirine, kenar açıklıklarıyla kendisinin toplam uzaklığı 3 bin 860 metre ve viyadükleriyle 5 kilometre üzerinde olacak köprünün iki ayak arasındaki açıklığı ise, Türkiye Cumhuriyeti’nin 100. kuruluş yıldönümü olan 2023’ü taçlandırmak için 2 bin 23 metre olarak belirlendi.",
    "exp": "✅ (A) 「müjdelemek」源自「müjde」（好消息、喜訊），意為「宣布好消息、報喜」，即「Sevindirici bir haber vermek」（給予令人高興的消息）；文中指總統宣布大橋將提前 18 個月完工。\n❌ (B) 「İma etmek」意為「暗示、影射」，是不明說的表達，與公開報喜不同。\n❌ (C) 「Uyarmak」意為「警告、提醒注意」，帶有告誡意味，不是報喜。\n❌ (D) 「Anımsatmak」意為「使想起、提醒」，與宣布喜訊無關。\n📚 出處：土耳其語閱讀測驗－詞彙辨義（müjde／müjdelemek）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
     "1915 Çanakkale Köprüsü’yle ilgili çalışmalar devam ediyor."
    ],
    "a": 1,
-   "psg": "Asya ile Avrupa arasında bir köprü konumunda olan Türkiye, bölgesel ve kıtalar arası ticarette de dünyanın ilgisini çekiyor. Bir yandan dev ulaşım projeleriyle ekonomide büyük bir atılım yapan Türkiye, diğer yandan da yeni istihdam alanları oluşturarak birçok kişiyi iş sahibi yapıyor. Türkiye’nin sanayi, ticaret ve turizm bölgelerini birbirine ve dünyaya bağlayacak dev projelerin bir kısmı tamamlanarak faaliyete geçerken, bir kısmında ise çalışmalar sürüyor. 2022’de açılması planlanan 1915 Çanakkale Köprüsü’nün temeli 18 Mart 2018’de atıldı. Köprü tamamlandığında “dünyanın en uzun aralıklı köprüsü” olacak. Gelibolu’ya bağlı Sütlüce ile Lapseki ilçesindeki Şekerkaya mevkii arasına yapılacak Çanakkale 1915 Köprüsü’nün temel atma töreni, Cumhurbaşkanı Recep Tayyip Erdoğan ve Başbakan Binali Yıldırım’ın katılımıyla gerçekleştirildi. Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını müjdeledi. İki yakanın birbirine, kenar açıklıklarıyla kendisinin toplam uzaklığı 3 bin 860 metre ve viyadükleriyle 5 kilometre üzerinde olacak köprünün iki ayak arasındaki açıklığı ise, Türkiye Cumhuriyeti’nin 100. kuruluş yıldönümü olan 2023’ü taçlandırmak için 2 bin 23 metre olarak belirlendi.",
+   "psg": "Asya ile Avrupa arasında bir köprü konumunda olan Türkiye, bölgesel ve kıtalar arası ticarette de dünyanın ilgisini çekiyor. Bir yandan dev ulaşım projeleriyle ekonomide büyük bir atılım yapan Türkiye, diğer yandan da yeni istihdam alanları oluşturarak birçok kişiyi iş sahibi yapıyor. Türkiye’nin sanayi, ticaret ve turizm bölgelerini birbirine ve dünyaya bağlayacak dev projelerin bir kısmı tamamlanarak faaliyete geçerken, bir kısmında ise çalışmalar sürüyor.\n2022’de açılması planlanan 1915 Çanakkale Köprüsü’nün temeli 18 Mart 2018’de atıldı. Köprü tamamlandığında “dünyanın en uzun aralıklı köprüsü” olacak. Gelibolu’ya bağlı Sütlüce ile Lapseki ilçesindeki Şekerkaya mevkii arasına yapılacak Çanakkale 1915 Köprüsü’nün temel atma töreni, Cumhurbaşkanı Recep Tayyip Erdoğan ve Başbakan Binali Yıldırım’ın katılımıyla gerçekleştirildi. Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını müjdeledi.\nİki yakanın birbirine, kenar açıklıklarıyla kendisinin toplam uzaklığı 3 bin 860 metre ve viyadükleriyle 5 kilometre üzerinde olacak köprünün iki ayak arasındaki açıklığı ise, Türkiye Cumhuriyeti’nin 100. kuruluş yıldönümü olan 2023’ü taçlandırmak için 2 bin 23 metre olarak belirlendi.",
    "exp": "✅ (B) 本題問「何者錯誤」。文中說土耳其「bölgesel ve kıtalar arası ticarette de dünyanın ilgisini çekiyor」（在區域與洲際貿易上吸引全世界的關注），B 卻說「既不能在區域也不能在洲際貿易上引起他國注意」，與原文相反，故錯誤。\n❌ (A) 文首「Asya ile Avrupa arasında bir köprü konumunda」，即土耳其位居連接亞歐的橋樑位置，敘述正確。\n❌ (C) 文中「bir kısmı tamamlanarak faaliyete geçerken, bir kısmında ise çalışmalar sürüyor」，即部分大型工程尚未完成，敘述正確。\n❌ (D) 大橋 2018 年才奠基、預計 2022 年啟用，表示工程仍在進行中，敘述正確。\n📚 出處：土耳其語閱讀測驗－文意理解（1915 恰納卡萊大橋）"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
     "1915 Çanakkale Köprüsü’nün iki ayak arasındaki açıklığı 2023 metredir."
    ],
    "a": 3,
-   "psg": "Asya ile Avrupa arasında bir köprü konumunda olan Türkiye, bölgesel ve kıtalar arası ticarette de dünyanın ilgisini çekiyor. Bir yandan dev ulaşım projeleriyle ekonomide büyük bir atılım yapan Türkiye, diğer yandan da yeni istihdam alanları oluşturarak birçok kişiyi iş sahibi yapıyor. Türkiye’nin sanayi, ticaret ve turizm bölgelerini birbirine ve dünyaya bağlayacak dev projelerin bir kısmı tamamlanarak faaliyete geçerken, bir kısmında ise çalışmalar sürüyor. 2022’de açılması planlanan 1915 Çanakkale Köprüsü’nün temeli 18 Mart 2018’de atıldı. Köprü tamamlandığında “dünyanın en uzun aralıklı köprüsü” olacak. Gelibolu’ya bağlı Sütlüce ile Lapseki ilçesindeki Şekerkaya mevkii arasına yapılacak Çanakkale 1915 Köprüsü’nün temel atma töreni, Cumhurbaşkanı Recep Tayyip Erdoğan ve Başbakan Binali Yıldırım’ın katılımıyla gerçekleştirildi. Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını müjdeledi. İki yakanın birbirine, kenar açıklıklarıyla kendisinin toplam uzaklığı 3 bin 860 metre ve viyadükleriyle 5 kilometre üzerinde olacak köprünün iki ayak arasındaki açıklığı ise, Türkiye Cumhuriyeti’nin 100. kuruluş yıldönümü olan 2023’ü taçlandırmak için 2 bin 23 metre olarak belirlendi.",
+   "psg": "Asya ile Avrupa arasında bir köprü konumunda olan Türkiye, bölgesel ve kıtalar arası ticarette de dünyanın ilgisini çekiyor. Bir yandan dev ulaşım projeleriyle ekonomide büyük bir atılım yapan Türkiye, diğer yandan da yeni istihdam alanları oluşturarak birçok kişiyi iş sahibi yapıyor. Türkiye’nin sanayi, ticaret ve turizm bölgelerini birbirine ve dünyaya bağlayacak dev projelerin bir kısmı tamamlanarak faaliyete geçerken, bir kısmında ise çalışmalar sürüyor.\n2022’de açılması planlanan 1915 Çanakkale Köprüsü’nün temeli 18 Mart 2018’de atıldı. Köprü tamamlandığında “dünyanın en uzun aralıklı köprüsü” olacak. Gelibolu’ya bağlı Sütlüce ile Lapseki ilçesindeki Şekerkaya mevkii arasına yapılacak Çanakkale 1915 Köprüsü’nün temel atma töreni, Cumhurbaşkanı Recep Tayyip Erdoğan ve Başbakan Binali Yıldırım’ın katılımıyla gerçekleştirildi. Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını müjdeledi.\nİki yakanın birbirine, kenar açıklıklarıyla kendisinin toplam uzaklığı 3 bin 860 metre ve viyadükleriyle 5 kilometre üzerinde olacak köprünün iki ayak arasındaki açıklığı ise, Türkiye Cumhuriyeti’nin 100. kuruluş yıldönümü olan 2023’ü taçlandırmak için 2 bin 23 metre olarak belirlendi.",
    "exp": "✅ (D) 文末明言兩座主塔間跨距「2 bin 23 metre」，即 2023 公尺，用以紀念 2023 年建國百年，敘述正確。\n❌ (A) 文中出席奠基典禮的是總統艾爾段（Cumhurbaşkanı）與總理耶爾德勒姆（Başbakan），未提到外交部長（Dışişleri Bakanı）。\n❌ (B) 共和國建國 100 週年是 2023 年，不是 2022 年；2022 年是預定通車年。\n❌ (C) 大橋是 2018 年 3 月 18 日奠基，「1915」是紀念恰納卡萊戰役之年，並非 1915 年決定興建。\n📚 出處：土耳其語閱讀測驗－文意理解（1915 恰納卡萊大橋）"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
     "1915 Çanakkale Köprüsü gibi kocaman ulaşım projeleri mutlaka Türkiye’nin sanayi, ticaret, turizm güçlerini baltalayacaktır."
    ],
    "a": 0,
-   "psg": "Asya ile Avrupa arasında bir köprü konumunda olan Türkiye, bölgesel ve kıtalar arası ticarette de dünyanın ilgisini çekiyor. Bir yandan dev ulaşım projeleriyle ekonomide büyük bir atılım yapan Türkiye, diğer yandan da yeni istihdam alanları oluşturarak birçok kişiyi iş sahibi yapıyor. Türkiye’nin sanayi, ticaret ve turizm bölgelerini birbirine ve dünyaya bağlayacak dev projelerin bir kısmı tamamlanarak faaliyete geçerken, bir kısmında ise çalışmalar sürüyor. 2022’de açılması planlanan 1915 Çanakkale Köprüsü’nün temeli 18 Mart 2018’de atıldı. Köprü tamamlandığında “dünyanın en uzun aralıklı köprüsü” olacak. Gelibolu’ya bağlı Sütlüce ile Lapseki ilçesindeki Şekerkaya mevkii arasına yapılacak Çanakkale 1915 Köprüsü’nün temel atma töreni, Cumhurbaşkanı Recep Tayyip Erdoğan ve Başbakan Binali Yıldırım’ın katılımıyla gerçekleştirildi. Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını müjdeledi. İki yakanın birbirine, kenar açıklıklarıyla kendisinin toplam uzaklığı 3 bin 860 metre ve viyadükleriyle 5 kilometre üzerinde olacak köprünün iki ayak arasındaki açıklığı ise, Türkiye Cumhuriyeti’nin 100. kuruluş yıldönümü olan 2023’ü taçlandırmak için 2 bin 23 metre olarak belirlendi.",
+   "psg": "Asya ile Avrupa arasında bir köprü konumunda olan Türkiye, bölgesel ve kıtalar arası ticarette de dünyanın ilgisini çekiyor. Bir yandan dev ulaşım projeleriyle ekonomide büyük bir atılım yapan Türkiye, diğer yandan da yeni istihdam alanları oluşturarak birçok kişiyi iş sahibi yapıyor. Türkiye’nin sanayi, ticaret ve turizm bölgelerini birbirine ve dünyaya bağlayacak dev projelerin bir kısmı tamamlanarak faaliyete geçerken, bir kısmında ise çalışmalar sürüyor.\n2022’de açılması planlanan 1915 Çanakkale Köprüsü’nün temeli 18 Mart 2018’de atıldı. Köprü tamamlandığında “dünyanın en uzun aralıklı köprüsü” olacak. Gelibolu’ya bağlı Sütlüce ile Lapseki ilçesindeki Şekerkaya mevkii arasına yapılacak Çanakkale 1915 Köprüsü’nün temel atma töreni, Cumhurbaşkanı Recep Tayyip Erdoğan ve Başbakan Binali Yıldırım’ın katılımıyla gerçekleştirildi. Cumhurbaşkanı Erdoğan, Çanakkale Köprüsü’nün 18 ay erken bitirilerek 18 Mart 2022’de açılacağını müjdeledi.\nİki yakanın birbirine, kenar açıklıklarıyla kendisinin toplam uzaklığı 3 bin 860 metre ve viyadükleriyle 5 kilometre üzerinde olacak köprünün iki ayak arasındaki açıklığı ise, Türkiye Cumhuriyeti’nin 100. kuruluş yıldönümü olan 2023’ü taçlandırmak için 2 bin 23 metre olarak belirlendi.",
    "exp": "✅ (A) 文中說大橋建在蓋利博盧（Gelibolu）所屬的 Sütlüce 與 Lapseki 區的 Şekerkaya 之間，即一端在 Sütlüce、另一端在 Lapseki，敘述正確。\n❌ (B) 原文說是「dünyanın en uzun aralıklı köprüsü」（世界跨距最長的橋），而非「世界最長的橋」。\n❌ (C) 原文是「18 ay erken」（提前 18 個月）完工，不是「延遲 18 個月」。\n❌ (D) 「baltalamak」意為「破壞、阻撓」；文中說這些大型交通工程將串連工商與觀光區、帶動經濟與就業，與「必定破壞」相反。\n📚 出處：土耳其語閱讀測驗－文意理解（1915 恰納卡萊大橋）"
   },
   {
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
     "Doktorlar, perhiz yapmayı tavsiye etmektedir."
    ],
    "a": 1,
-   "psg": "Canlılar yaşamlarının devamlılığını sürdürebilmek için birçok etken ile mücadele etmek zorundadır. Bu etkenler arasında beslenme, barınma ve sağlık gibi temel ihtiyaçların giderilmesi ilk önceliktir. Özellikle de sağlık…Çevremizde gördüğümüz tüm canlılar yani bitkiler, hayvanlar ve biz insanlar için olmazsa olmaz yaşam standartları bulunmaktadır. Bu standartların oluşumu sırasında meydana gelebilecek en küçük bir sorun dahi sağlıklı bir yaşam sürdürülmesini engelleyebilir. Her şeyden önce sağlıklı ve mutlu olmak için yediklerimize dikkat etmeliyiz. Bundan başka psikolojik ve çevre faktörlerini de unutmamalıyız. Bu faktörlere ait bilgiler bize koruyucu ilaçların önemini daha iyi anlatıyor. Hastalık gelmeden önce onu önlemek için yapılan işler, hastalıktan sonra yapılan tedaviden daha iyidir. Doktorlar “perhiz” yapmayı tavsiye etmektedirler. Bugün“ şişmanlık” batı dünyasında en çok korkulan hastalıktır. Kuzey Amerika’da elli sekiz milyon insan bu hastalığa yakalanmıştır. Şeker hastalığı, kalp hastalıkları ve kanser gibi hastalıklar şişmanlıkla ilgilidir. Stres, tansiyon, uykusuzluk gibi etkenler de sağlıksız beslenmeden kaynaklanır. Son yıllarda, araştırmalar spor yapmanın sağlığa iyi geldiğini doğrulamaktadır. Devamlı yapılan fizikî aktiviteler, sağlık için çok faydalı olmaktadır. Günlük hayatta insanların en çok karşılaştığı problemlerden biri de strestir. Bir yakınının ölmesi, evlilik, iş değişikliği, boşanma gibi durumlar insanı strese sokabilir. Stresin bilincinde olmak bu hastalıkları önleyebilir. Çevre de sağlığımız için çok önemlidir, insan ömrü uzamasına rağmen kanserden ölümler artmıştır. Bunun başlıca sebebi kimyasal maddelerin kullanımının artmasıdır. Örneğin; sigara akciğer kanserine, endüstrideki kimyasal maddeler de kronik hastalıklara yol açar.",
+   "psg": "Canlılar yaşamlarının devamlılığını sürdürebilmek için birçok etken ile mücadele etmek zorundadır. Bu etkenler arasında beslenme, barınma ve sağlık gibi temel ihtiyaçların giderilmesi ilk önceliktir. Özellikle de sağlık…Çevremizde gördüğümüz tüm canlılar yani bitkiler, hayvanlar ve biz insanlar için olmazsa olmaz yaşam standartları bulunmaktadır. Bu standartların oluşumu sırasında meydana gelebilecek en küçük bir sorun dahi sağlıklı bir yaşam sürdürülmesini engelleyebilir. Her şeyden önce sağlıklı ve mutlu olmak için yediklerimize dikkat etmeliyiz. Bundan başka psikolojik ve çevre faktörlerini de unutmamalıyız. Bu faktörlere ait bilgiler bize koruyucu ilaçların önemini daha iyi anlatıyor. Hastalık gelmeden önce onu önlemek için yapılan işler, hastalıktan sonra yapılan tedaviden daha iyidir. Doktorlar “perhiz” yapmayı tavsiye etmektedirler. Bugün“ şişmanlık” batı dünyasında en çok korkulan hastalıktır. Kuzey Amerika’da elli sekiz milyon insan bu hastalığa yakalanmıştır. Şeker hastalığı, kalp hastalıkları ve kanser gibi hastalıklar şişmanlıkla ilgilidir. Stres, tansiyon, uykusuzluk gibi etkenler de sağlıksız beslenmeden kaynaklanır.\nSon yıllarda, araştırmalar spor yapmanın sağlığa iyi geldiğini doğrulamaktadır. Devamlı yapılan fizikî aktiviteler, sağlık için çok faydalı olmaktadır. Günlük hayatta insanların en çok karşılaştığı problemlerden biri de strestir. Bir yakınının ölmesi, evlilik, iş değişikliği, boşanma gibi durumlar insanı strese sokabilir. Stresin bilincinde olmak bu hastalıkları önleyebilir.\nÇevre de sağlığımız için çok önemlidir, insan ömrü uzamasına rağmen kanserden ölümler artmıştır. Bunun başlıca sebebi kimyasal maddelerin kullanımının artmasıdır. Örneğin; sigara akciğer kanserine, endüstrideki kimyasal maddeler de kronik hastalıklara yol açar.",
    "exp": "✅ (B) 本題問「何者不正確」。原文「Hastalık gelmeden önce onu önlemek için yapılan işler, hastalıktan sonra yapılan tedaviden daha iyidir」，即預防勝於治療；B 說「預防不比治療好」，與原文相反。\n❌ (A) 原文「Her şeyden önce sağlıklı ve mutlu olmak için yediklerimize dikkat etmeliyiz」，即應注意飲食，正確。\n❌ (C) 原文提到「psikolojik ve çevre faktörlerini de unutmamalıyız」，心理與環境因素也影響健康，正確。\n❌ (D) 原文「Doktorlar “perhiz” yapmayı tavsiye etmektedirler」，醫生建議節制飲食，正確。\n📚 出處：土耳其語閱讀測驗－文意理解（健康與飲食）"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
     "Endüstride kullanılan kimyasal maddeler."
    ],
    "a": 2,
-   "psg": "Canlılar yaşamlarının devamlılığını sürdürebilmek için birçok etken ile mücadele etmek zorundadır. Bu etkenler arasında beslenme, barınma ve sağlık gibi temel ihtiyaçların giderilmesi ilk önceliktir. Özellikle de sağlık…Çevremizde gördüğümüz tüm canlılar yani bitkiler, hayvanlar ve biz insanlar için olmazsa olmaz yaşam standartları bulunmaktadır. Bu standartların oluşumu sırasında meydana gelebilecek en küçük bir sorun dahi sağlıklı bir yaşam sürdürülmesini engelleyebilir. Her şeyden önce sağlıklı ve mutlu olmak için yediklerimize dikkat etmeliyiz. Bundan başka psikolojik ve çevre faktörlerini de unutmamalıyız. Bu faktörlere ait bilgiler bize koruyucu ilaçların önemini daha iyi anlatıyor. Hastalık gelmeden önce onu önlemek için yapılan işler, hastalıktan sonra yapılan tedaviden daha iyidir. Doktorlar “perhiz” yapmayı tavsiye etmektedirler. Bugün“ şişmanlık” batı dünyasında en çok korkulan hastalıktır. Kuzey Amerika’da elli sekiz milyon insan bu hastalığa yakalanmıştır. Şeker hastalığı, kalp hastalıkları ve kanser gibi hastalıklar şişmanlıkla ilgilidir. Stres, tansiyon, uykusuzluk gibi etkenler de sağlıksız beslenmeden kaynaklanır. Son yıllarda, araştırmalar spor yapmanın sağlığa iyi geldiğini doğrulamaktadır. Devamlı yapılan fizikî aktiviteler, sağlık için çok faydalı olmaktadır. Günlük hayatta insanların en çok karşılaştığı problemlerden biri de strestir. Bir yakınının ölmesi, evlilik, iş değişikliği, boşanma gibi durumlar insanı strese sokabilir. Stresin bilincinde olmak bu hastalıkları önleyebilir. Çevre de sağlığımız için çok önemlidir, insan ömrü uzamasına rağmen kanserden ölümler artmıştır. Bunun başlıca sebebi kimyasal maddelerin kullanımının artmasıdır. Örneğin; sigara akciğer kanserine, endüstrideki kimyasal maddeler de kronik hastalıklara yol açar.",
+   "psg": "Canlılar yaşamlarının devamlılığını sürdürebilmek için birçok etken ile mücadele etmek zorundadır. Bu etkenler arasında beslenme, barınma ve sağlık gibi temel ihtiyaçların giderilmesi ilk önceliktir. Özellikle de sağlık…Çevremizde gördüğümüz tüm canlılar yani bitkiler, hayvanlar ve biz insanlar için olmazsa olmaz yaşam standartları bulunmaktadır. Bu standartların oluşumu sırasında meydana gelebilecek en küçük bir sorun dahi sağlıklı bir yaşam sürdürülmesini engelleyebilir. Her şeyden önce sağlıklı ve mutlu olmak için yediklerimize dikkat etmeliyiz. Bundan başka psikolojik ve çevre faktörlerini de unutmamalıyız. Bu faktörlere ait bilgiler bize koruyucu ilaçların önemini daha iyi anlatıyor. Hastalık gelmeden önce onu önlemek için yapılan işler, hastalıktan sonra yapılan tedaviden daha iyidir. Doktorlar “perhiz” yapmayı tavsiye etmektedirler. Bugün“ şişmanlık” batı dünyasında en çok korkulan hastalıktır. Kuzey Amerika’da elli sekiz milyon insan bu hastalığa yakalanmıştır. Şeker hastalığı, kalp hastalıkları ve kanser gibi hastalıklar şişmanlıkla ilgilidir. Stres, tansiyon, uykusuzluk gibi etkenler de sağlıksız beslenmeden kaynaklanır.\nSon yıllarda, araştırmalar spor yapmanın sağlığa iyi geldiğini doğrulamaktadır. Devamlı yapılan fizikî aktiviteler, sağlık için çok faydalı olmaktadır. Günlük hayatta insanların en çok karşılaştığı problemlerden biri de strestir. Bir yakınının ölmesi, evlilik, iş değişikliği, boşanma gibi durumlar insanı strese sokabilir. Stresin bilincinde olmak bu hastalıkları önleyebilir.\nÇevre de sağlığımız için çok önemlidir, insan ömrü uzamasına rağmen kanserden ölümler artmıştır. Bunun başlıca sebebi kimyasal maddelerin kullanımının artmasıdır. Örneğin; sigara akciğer kanserine, endüstrideki kimyasal maddeler de kronik hastalıklara yol açar.",
    "exp": "✅ (C) 本題問「何者不可能是癌症死亡增加的原因」。文中說「spor yapmanın sağlığa iyi geldiğini」（運動有益健康），運動是促進健康的因素，不會導致癌症死亡增加。\n❌ (A) 不規律飲食屬不健康飲食，文中指肥胖與不良飲食相關，而肥胖與癌症有關，可列為原因。\n❌ (B) 不健康飲食導致肥胖，文中明言癌症與肥胖有關，可列為原因。\n❌ (D) 文中明言癌症死亡增加的主因是化學物質使用增加，工業化學物質會引發慢性病，屬原因之一。\n📚 出處：土耳其語閱讀測驗－文意理解（健康與飲食）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
     "Kalp hastalıkları"
    ],
    "a": 0,
-   "psg": "Canlılar yaşamlarının devamlılığını sürdürebilmek için birçok etken ile mücadele etmek zorundadır. Bu etkenler arasında beslenme, barınma ve sağlık gibi temel ihtiyaçların giderilmesi ilk önceliktir. Özellikle de sağlık…Çevremizde gördüğümüz tüm canlılar yani bitkiler, hayvanlar ve biz insanlar için olmazsa olmaz yaşam standartları bulunmaktadır. Bu standartların oluşumu sırasında meydana gelebilecek en küçük bir sorun dahi sağlıklı bir yaşam sürdürülmesini engelleyebilir. Her şeyden önce sağlıklı ve mutlu olmak için yediklerimize dikkat etmeliyiz. Bundan başka psikolojik ve çevre faktörlerini de unutmamalıyız. Bu faktörlere ait bilgiler bize koruyucu ilaçların önemini daha iyi anlatıyor. Hastalık gelmeden önce onu önlemek için yapılan işler, hastalıktan sonra yapılan tedaviden daha iyidir. Doktorlar “perhiz” yapmayı tavsiye etmektedirler. Bugün“ şişmanlık” batı dünyasında en çok korkulan hastalıktır. Kuzey Amerika’da elli sekiz milyon insan bu hastalığa yakalanmıştır. Şeker hastalığı, kalp hastalıkları ve kanser gibi hastalıklar şişmanlıkla ilgilidir. Stres, tansiyon, uykusuzluk gibi etkenler de sağlıksız beslenmeden kaynaklanır. Son yıllarda, araştırmalar spor yapmanın sağlığa iyi geldiğini doğrulamaktadır. Devamlı yapılan fizikî aktiviteler, sağlık için çok faydalı olmaktadır. Günlük hayatta insanların en çok karşılaştığı problemlerden biri de strestir. Bir yakınının ölmesi, evlilik, iş değişikliği, boşanma gibi durumlar insanı strese sokabilir. Stresin bilincinde olmak bu hastalıkları önleyebilir. Çevre de sağlığımız için çok önemlidir, insan ömrü uzamasına rağmen kanserden ölümler artmıştır. Bunun başlıca sebebi kimyasal maddelerin kullanımının artmasıdır. Örneğin; sigara akciğer kanserine, endüstrideki kimyasal maddeler de kronik hastalıklara yol açar.",
+   "psg": "Canlılar yaşamlarının devamlılığını sürdürebilmek için birçok etken ile mücadele etmek zorundadır. Bu etkenler arasında beslenme, barınma ve sağlık gibi temel ihtiyaçların giderilmesi ilk önceliktir. Özellikle de sağlık…Çevremizde gördüğümüz tüm canlılar yani bitkiler, hayvanlar ve biz insanlar için olmazsa olmaz yaşam standartları bulunmaktadır. Bu standartların oluşumu sırasında meydana gelebilecek en küçük bir sorun dahi sağlıklı bir yaşam sürdürülmesini engelleyebilir. Her şeyden önce sağlıklı ve mutlu olmak için yediklerimize dikkat etmeliyiz. Bundan başka psikolojik ve çevre faktörlerini de unutmamalıyız. Bu faktörlere ait bilgiler bize koruyucu ilaçların önemini daha iyi anlatıyor. Hastalık gelmeden önce onu önlemek için yapılan işler, hastalıktan sonra yapılan tedaviden daha iyidir. Doktorlar “perhiz” yapmayı tavsiye etmektedirler. Bugün“ şişmanlık” batı dünyasında en çok korkulan hastalıktır. Kuzey Amerika’da elli sekiz milyon insan bu hastalığa yakalanmıştır. Şeker hastalığı, kalp hastalıkları ve kanser gibi hastalıklar şişmanlıkla ilgilidir. Stres, tansiyon, uykusuzluk gibi etkenler de sağlıksız beslenmeden kaynaklanır.\nSon yıllarda, araştırmalar spor yapmanın sağlığa iyi geldiğini doğrulamaktadır. Devamlı yapılan fizikî aktiviteler, sağlık için çok faydalı olmaktadır. Günlük hayatta insanların en çok karşılaştığı problemlerden biri de strestir. Bir yakınının ölmesi, evlilik, iş değişikliği, boşanma gibi durumlar insanı strese sokabilir. Stresin bilincinde olmak bu hastalıkları önleyebilir.\nÇevre de sağlığımız için çok önemlidir, insan ömrü uzamasına rağmen kanserden ölümler artmıştır. Bunun başlıca sebebi kimyasal maddelerin kullanımının artmasıdır. Örneğin; sigara akciğer kanserine, endüstrideki kimyasal maddeler de kronik hastalıklara yol açar.",
    "exp": "✅ (A) 原文「Bugün “şişmanlık” batı dünyasında en çok korkulan hastalıktır」，即肥胖是當今西方世界最令人畏懼的疾病。\n❌ (B) 「Kanser」（癌症）在文中是與肥胖相關的疾病之一，並非被稱為最可怕的疾病。\n❌ (C) 「Şeker hastalığı」（糖尿病）是文中列舉與肥胖有關的疾病，不是答案。\n❌ (D) 「Kalp hastalıkları」（心臟病）同樣只是與肥胖相關的疾病之一。\n📚 出處：土耳其語閱讀測驗－文意理解（健康與飲食）"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
     "Akciğer kanseri ve kronik hastalıklar."
    ],
    "a": 2,
-   "psg": "Canlılar yaşamlarının devamlılığını sürdürebilmek için birçok etken ile mücadele etmek zorundadır. Bu etkenler arasında beslenme, barınma ve sağlık gibi temel ihtiyaçların giderilmesi ilk önceliktir. Özellikle de sağlık…Çevremizde gördüğümüz tüm canlılar yani bitkiler, hayvanlar ve biz insanlar için olmazsa olmaz yaşam standartları bulunmaktadır. Bu standartların oluşumu sırasında meydana gelebilecek en küçük bir sorun dahi sağlıklı bir yaşam sürdürülmesini engelleyebilir. Her şeyden önce sağlıklı ve mutlu olmak için yediklerimize dikkat etmeliyiz. Bundan başka psikolojik ve çevre faktörlerini de unutmamalıyız. Bu faktörlere ait bilgiler bize koruyucu ilaçların önemini daha iyi anlatıyor. Hastalık gelmeden önce onu önlemek için yapılan işler, hastalıktan sonra yapılan tedaviden daha iyidir. Doktorlar “perhiz” yapmayı tavsiye etmektedirler. Bugün“ şişmanlık” batı dünyasında en çok korkulan hastalıktır. Kuzey Amerika’da elli sekiz milyon insan bu hastalığa yakalanmıştır. Şeker hastalığı, kalp hastalıkları ve kanser gibi hastalıklar şişmanlıkla ilgilidir. Stres, tansiyon, uykusuzluk gibi etkenler de sağlıksız beslenmeden kaynaklanır. Son yıllarda, araştırmalar spor yapmanın sağlığa iyi geldiğini doğrulamaktadır. Devamlı yapılan fizikî aktiviteler, sağlık için çok faydalı olmaktadır. Günlük hayatta insanların en çok karşılaştığı problemlerden biri de strestir. Bir yakınının ölmesi, evlilik, iş değişikliği, boşanma gibi durumlar insanı strese sokabilir. Stresin bilincinde olmak bu hastalıkları önleyebilir. Çevre de sağlığımız için çok önemlidir, insan ömrü uzamasına rağmen kanserden ölümler artmıştır. Bunun başlıca sebebi kimyasal maddelerin kullanımının artmasıdır. Örneğin; sigara akciğer kanserine, endüstrideki kimyasal maddeler de kronik hastalıklara yol açar.",
+   "psg": "Canlılar yaşamlarının devamlılığını sürdürebilmek için birçok etken ile mücadele etmek zorundadır. Bu etkenler arasında beslenme, barınma ve sağlık gibi temel ihtiyaçların giderilmesi ilk önceliktir. Özellikle de sağlık…Çevremizde gördüğümüz tüm canlılar yani bitkiler, hayvanlar ve biz insanlar için olmazsa olmaz yaşam standartları bulunmaktadır. Bu standartların oluşumu sırasında meydana gelebilecek en küçük bir sorun dahi sağlıklı bir yaşam sürdürülmesini engelleyebilir. Her şeyden önce sağlıklı ve mutlu olmak için yediklerimize dikkat etmeliyiz. Bundan başka psikolojik ve çevre faktörlerini de unutmamalıyız. Bu faktörlere ait bilgiler bize koruyucu ilaçların önemini daha iyi anlatıyor. Hastalık gelmeden önce onu önlemek için yapılan işler, hastalıktan sonra yapılan tedaviden daha iyidir. Doktorlar “perhiz” yapmayı tavsiye etmektedirler. Bugün“ şişmanlık” batı dünyasında en çok korkulan hastalıktır. Kuzey Amerika’da elli sekiz milyon insan bu hastalığa yakalanmıştır. Şeker hastalığı, kalp hastalıkları ve kanser gibi hastalıklar şişmanlıkla ilgilidir. Stres, tansiyon, uykusuzluk gibi etkenler de sağlıksız beslenmeden kaynaklanır.\nSon yıllarda, araştırmalar spor yapmanın sağlığa iyi geldiğini doğrulamaktadır. Devamlı yapılan fizikî aktiviteler, sağlık için çok faydalı olmaktadır. Günlük hayatta insanların en çok karşılaştığı problemlerden biri de strestir. Bir yakınının ölmesi, evlilik, iş değişikliği, boşanma gibi durumlar insanı strese sokabilir. Stresin bilincinde olmak bu hastalıkları önleyebilir.\nÇevre de sağlığımız için çok önemlidir, insan ömrü uzamasına rağmen kanserden ölümler artmıştır. Bunun başlıca sebebi kimyasal maddelerin kullanımının artmasıdır. Örneğin; sigara akciğer kanserine, endüstrideki kimyasal maddeler de kronik hastalıklara yol açar.",
    "exp": "✅ (C) 原文「Şeker hastalığı, kalp hastalıkları ve kanser gibi hastalıklar şişmanlıkla ilgilidir」，即糖尿病、心臟病與癌症等與肥胖有關。\n❌ (A) 文中把壓力列為生活中常見問題，與親人過世、離婚等事件有關，並非肥胖所致。\n❌ (B) 文中說壓力、血壓、失眠源自「sağlıksız beslenme」（不健康飲食），不是說由肥胖引起。\n❌ (D) 文中說肺癌由「sigara」（香菸）引起、慢性病由工業化學物質引起，與肥胖無關。\n📚 出處：土耳其語閱讀測驗－文意理解（健康與飲食）"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d019'] = {
     "Perhiz yapmayı"
    ],
    "a": 3,
-   "psg": "Canlılar yaşamlarının devamlılığını sürdürebilmek için birçok etken ile mücadele etmek zorundadır. Bu etkenler arasında beslenme, barınma ve sağlık gibi temel ihtiyaçların giderilmesi ilk önceliktir. Özellikle de sağlık…Çevremizde gördüğümüz tüm canlılar yani bitkiler, hayvanlar ve biz insanlar için olmazsa olmaz yaşam standartları bulunmaktadır. Bu standartların oluşumu sırasında meydana gelebilecek en küçük bir sorun dahi sağlıklı bir yaşam sürdürülmesini engelleyebilir. Her şeyden önce sağlıklı ve mutlu olmak için yediklerimize dikkat etmeliyiz. Bundan başka psikolojik ve çevre faktörlerini de unutmamalıyız. Bu faktörlere ait bilgiler bize koruyucu ilaçların önemini daha iyi anlatıyor. Hastalık gelmeden önce onu önlemek için yapılan işler, hastalıktan sonra yapılan tedaviden daha iyidir. Doktorlar “perhiz” yapmayı tavsiye etmektedirler. Bugün“ şişmanlık” batı dünyasında en çok korkulan hastalıktır. Kuzey Amerika’da elli sekiz milyon insan bu hastalığa yakalanmıştır. Şeker hastalığı, kalp hastalıkları ve kanser gibi hastalıklar şişmanlıkla ilgilidir. Stres, tansiyon, uykusuzluk gibi etkenler de sağlıksız beslenmeden kaynaklanır. Son yıllarda, araştırmalar spor yapmanın sağlığa iyi geldiğini doğrulamaktadır. Devamlı yapılan fizikî aktiviteler, sağlık için çok faydalı olmaktadır. Günlük hayatta insanların en çok karşılaştığı problemlerden biri de strestir. Bir yakınının ölmesi, evlilik, iş değişikliği, boşanma gibi durumlar insanı strese sokabilir. Stresin bilincinde olmak bu hastalıkları önleyebilir. Çevre de sağlığımız için çok önemlidir, insan ömrü uzamasına rağmen kanserden ölümler artmıştır. Bunun başlıca sebebi kimyasal maddelerin kullanımının artmasıdır. Örneğin; sigara akciğer kanserine, endüstrideki kimyasal maddeler de kronik hastalıklara yol açar.",
+   "psg": "Canlılar yaşamlarının devamlılığını sürdürebilmek için birçok etken ile mücadele etmek zorundadır. Bu etkenler arasında beslenme, barınma ve sağlık gibi temel ihtiyaçların giderilmesi ilk önceliktir. Özellikle de sağlık…Çevremizde gördüğümüz tüm canlılar yani bitkiler, hayvanlar ve biz insanlar için olmazsa olmaz yaşam standartları bulunmaktadır. Bu standartların oluşumu sırasında meydana gelebilecek en küçük bir sorun dahi sağlıklı bir yaşam sürdürülmesini engelleyebilir. Her şeyden önce sağlıklı ve mutlu olmak için yediklerimize dikkat etmeliyiz. Bundan başka psikolojik ve çevre faktörlerini de unutmamalıyız. Bu faktörlere ait bilgiler bize koruyucu ilaçların önemini daha iyi anlatıyor. Hastalık gelmeden önce onu önlemek için yapılan işler, hastalıktan sonra yapılan tedaviden daha iyidir. Doktorlar “perhiz” yapmayı tavsiye etmektedirler. Bugün“ şişmanlık” batı dünyasında en çok korkulan hastalıktır. Kuzey Amerika’da elli sekiz milyon insan bu hastalığa yakalanmıştır. Şeker hastalığı, kalp hastalıkları ve kanser gibi hastalıklar şişmanlıkla ilgilidir. Stres, tansiyon, uykusuzluk gibi etkenler de sağlıksız beslenmeden kaynaklanır.\nSon yıllarda, araştırmalar spor yapmanın sağlığa iyi geldiğini doğrulamaktadır. Devamlı yapılan fizikî aktiviteler, sağlık için çok faydalı olmaktadır. Günlük hayatta insanların en çok karşılaştığı problemlerden biri de strestir. Bir yakınının ölmesi, evlilik, iş değişikliği, boşanma gibi durumlar insanı strese sokabilir. Stresin bilincinde olmak bu hastalıkları önleyebilir.\nÇevre de sağlığımız için çok önemlidir, insan ömrü uzamasına rağmen kanserden ölümler artmıştır. Bunun başlıca sebebi kimyasal maddelerin kullanımının artmasıdır. Örneğin; sigara akciğer kanserine, endüstrideki kimyasal maddeler de kronik hastalıklara yol açar.",
    "exp": "✅ (D) 原文「Doktorlar “perhiz” yapmayı tavsiye etmektedirler」，醫生建議「perhiz yapmak」（節制飲食、忌口）。\n❌ (A) 文中強調預防性藥物（koruyucu ilaçlar）的重要，並未建議「不要使用」。\n❌ (B) 文中指出壓力、血壓等問題源於不健康飲食，醫生不會建議不健康的飲食。\n❌ (C) 文中說化學物質使用增加是癌症死亡增加的主因，醫生不會建議使用化學物質。\n📚 出處：土耳其語閱讀測驗－文意理解（健康與飲食）"
   }
  ]

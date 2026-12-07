@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusc016'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Jessie: When did you come to Taipei?Rachel: ＿＿＿ . This is my first time in Taipei. Jessie: Do you want me to show you around now?",
+   "q": "Jessie: When did you come to Taipei?\nRachel: ＿＿＿ . This is my first time in Taipei.\nJessie: Do you want me to show you around now?",
    "o": [
     "I’d been here for three days",
     "I arrived here three days ago",
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusc016'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Mr. Lee: How long has Linda lived in Taipei? Miss Wang: She has lived there ＿＿＿ six years already.",
+   "q": "Mr. Lee: How long has Linda lived in Taipei?\nMiss Wang: She has lived there ＿＿＿ six years already.",
    "o": [
     "before",
     "for",
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusc016'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A: Excuse me. Can I get a ticket for the 8:30 flight to Taipei? B: Oh, the flight is sold out.A: ＿＿＿ I’ve got to get to my brother’s wedding. When is the next flight?",
+   "q": "A: Excuse me. Can I get a ticket for the 8:30 flight to Taipei?\nB: Oh, the flight is sold out.\nA: ＿＿＿ I’ve got to get to my brother’s wedding. When is the next flight?",
    "o": [
     "I don’t believe it!",
     "Let’s see.",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusc016'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Mary: It’s raining hard. Jane: Mmm!Mary: Could you please lend me your umbrella? Jane: No problem! But remember to ＿＿＿ .",
+   "q": "Mary: It’s raining hard.\nJane: Mmm!\nMary: Could you please lend me your umbrella?\nJane: No problem! But remember to ＿＿＿ .",
    "o": [
     "bring it back",
     "move it back",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusc016'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "John: How about catching a movie? There’s a new one playing at Warner Village. Mary: Oh, yeah? ＿＿＿ ?John: It’s The Chronicles of Narnia. It’s supposed to be pretty good. Mary: Great! Let’s go.",
+   "q": "John: How about catching a movie? There’s a new one playing at Warner Village.\nMary: Oh, yeah? ＿＿＿ ?\nJohn: It’s The Chronicles of Narnia. It’s supposed to be pretty good.\nMary: Great! Let’s go.",
    "o": [
     "What’s it",
     "When is it",
@@ -409,7 +409,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusc016'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Alex: When’s a good time to visit Hualien?Terry: ＿＿＿ .",
+   "q": "Alex: When’s a good time to visit Hualien?\nTerry: ＿＿＿ .",
    "o": [
     "I had a good time in Hualien",
     "You have to take a train",
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusc016'] = {
     "By email",
     "By telephone"
    ],
-   "psg": "To: HRManager@company.com\nCc:\nFrom: “Stella Simpson” <stellasimpson@hotmail.com>\nSubject: Job Application Dear Human Resources Manager, I’m writing to show my interest in the Sales Adviser position you advertised on JobMarket.com. I hold a college degree in tourism. Therefore, I have both the knowledge and the skills required for this position. Having been working in a five-star hotel for five years, I am experienced in working with people in the tourism industry. My responsibilities include helping customers check in and out of the hotel, answering questions on the phone, and dealing with customers’ requests and complaints. Although my duty does not include selling products to customers, I have been fully aware of their needs and know how to help them solve problems. Having served in this industry for several years, I am a person who is friendly, helpful, patient, and can certainly work under stress. If given the chance, I am available for interview at any time and place. I can be reached either through mail or phone. Thank you for your attention and I look forward to hearing from you soon. Yours sincerely, Stella Simpson Stella Simpson 168 Main Street Sydney NSW 1000 Australia\nCell: 843-495-1378\nEmail: stellasimpson@hotmail.com",
+   "psg": "To: HRManager@company.com\nCc:\nFrom: “Stella Simpson” <stellasimpson@hotmail.com>\nSubject: Job Application Dear Human Resources Manager, I’m writing to show my interest in the Sales Adviser position you advertised on JobMarket.com. I hold a college degree in tourism. Therefore, I have both the knowledge and the skills required for this position. Having been working in a five-star hotel for five years, I am experienced in working with people in the tourism industry. My responsibilities include helping customers check in and out of the hotel, answering questions on the phone, and dealing with customers’ requests and complaints.\nAlthough my duty does not include selling products to customers, I have been fully aware of their needs and know how to help them solve problems. Having served in this industry for several years, I am a person who is friendly, helpful, patient, and can certainly work under stress.\nIf given the chance, I am available for interview at any time and place. I can be reached either through mail or phone. Thank you for your attention and I look forward to hearing from you soon.\nYours sincerely, Stella Simpson Stella Simpson 168 Main Street Sydney NSW 1000 Australia\nCell: 843-495-1378\nEmail: stellasimpson@hotmail.com",
    "a": 2
   },
   {
@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusc016'] = {
     "health care",
     "education"
    ],
-   "psg": "To: HRManager@company.com\nCc:\nFrom: “Stella Simpson” <stellasimpson@hotmail.com>\nSubject: Job Application Dear Human Resources Manager, I’m writing to show my interest in the Sales Adviser position you advertised on JobMarket.com. I hold a college degree in tourism. Therefore, I have both the knowledge and the skills required for this position. Having been working in a five-star hotel for five years, I am experienced in working with people in the tourism industry. My responsibilities include helping customers check in and out of the hotel, answering questions on the phone, and dealing with customers’ requests and complaints. Although my duty does not include selling products to customers, I have been fully aware of their needs and know how to help them solve problems. Having served in this industry for several years, I am a person who is friendly, helpful, patient, and can certainly work under stress. If given the chance, I am available for interview at any time and place. I can be reached either through mail or phone. Thank you for your attention and I look forward to hearing from you soon. Yours sincerely, Stella Simpson Stella Simpson 168 Main Street Sydney NSW 1000 Australia\nCell: 843-495-1378\nEmail: stellasimpson@hotmail.com",
+   "psg": "To: HRManager@company.com\nCc:\nFrom: “Stella Simpson” <stellasimpson@hotmail.com>\nSubject: Job Application Dear Human Resources Manager, I’m writing to show my interest in the Sales Adviser position you advertised on JobMarket.com. I hold a college degree in tourism. Therefore, I have both the knowledge and the skills required for this position. Having been working in a five-star hotel for five years, I am experienced in working with people in the tourism industry. My responsibilities include helping customers check in and out of the hotel, answering questions on the phone, and dealing with customers’ requests and complaints.\nAlthough my duty does not include selling products to customers, I have been fully aware of their needs and know how to help them solve problems. Having served in this industry for several years, I am a person who is friendly, helpful, patient, and can certainly work under stress.\nIf given the chance, I am available for interview at any time and place. I can be reached either through mail or phone. Thank you for your attention and I look forward to hearing from you soon.\nYours sincerely, Stella Simpson Stella Simpson 168 Main Street Sydney NSW 1000 Australia\nCell: 843-495-1378\nEmail: stellasimpson@hotmail.com",
    "a": 1
   },
   {
@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusc016'] = {
     "A manager",
     "A waitress"
    ],
-   "psg": "To: HRManager@company.com\nCc:\nFrom: “Stella Simpson” <stellasimpson@hotmail.com>\nSubject: Job Application Dear Human Resources Manager, I’m writing to show my interest in the Sales Adviser position you advertised on JobMarket.com. I hold a college degree in tourism. Therefore, I have both the knowledge and the skills required for this position. Having been working in a five-star hotel for five years, I am experienced in working with people in the tourism industry. My responsibilities include helping customers check in and out of the hotel, answering questions on the phone, and dealing with customers’ requests and complaints. Although my duty does not include selling products to customers, I have been fully aware of their needs and know how to help them solve problems. Having served in this industry for several years, I am a person who is friendly, helpful, patient, and can certainly work under stress. If given the chance, I am available for interview at any time and place. I can be reached either through mail or phone. Thank you for your attention and I look forward to hearing from you soon. Yours sincerely, Stella Simpson Stella Simpson 168 Main Street Sydney NSW 1000 Australia\nCell: 843-495-1378\nEmail: stellasimpson@hotmail.com",
+   "psg": "To: HRManager@company.com\nCc:\nFrom: “Stella Simpson” <stellasimpson@hotmail.com>\nSubject: Job Application Dear Human Resources Manager, I’m writing to show my interest in the Sales Adviser position you advertised on JobMarket.com. I hold a college degree in tourism. Therefore, I have both the knowledge and the skills required for this position. Having been working in a five-star hotel for five years, I am experienced in working with people in the tourism industry. My responsibilities include helping customers check in and out of the hotel, answering questions on the phone, and dealing with customers’ requests and complaints.\nAlthough my duty does not include selling products to customers, I have been fully aware of their needs and know how to help them solve problems. Having served in this industry for several years, I am a person who is friendly, helpful, patient, and can certainly work under stress.\nIf given the chance, I am available for interview at any time and place. I can be reached either through mail or phone. Thank you for your attention and I look forward to hearing from you soon.\nYours sincerely, Stella Simpson Stella Simpson 168 Main Street Sydney NSW 1000 Australia\nCell: 843-495-1378\nEmail: stellasimpson@hotmail.com",
    "a": 0
   },
   {
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusc016'] = {
     "computer skills",
     "people skills"
    ],
-   "psg": "To: HRManager@company.com\nCc:\nFrom: “Stella Simpson” <stellasimpson@hotmail.com>\nSubject: Job Application Dear Human Resources Manager, I’m writing to show my interest in the Sales Adviser position you advertised on JobMarket.com. I hold a college degree in tourism. Therefore, I have both the knowledge and the skills required for this position. Having been working in a five-star hotel for five years, I am experienced in working with people in the tourism industry. My responsibilities include helping customers check in and out of the hotel, answering questions on the phone, and dealing with customers’ requests and complaints. Although my duty does not include selling products to customers, I have been fully aware of their needs and know how to help them solve problems. Having served in this industry for several years, I am a person who is friendly, helpful, patient, and can certainly work under stress. If given the chance, I am available for interview at any time and place. I can be reached either through mail or phone. Thank you for your attention and I look forward to hearing from you soon. Yours sincerely, Stella Simpson Stella Simpson 168 Main Street Sydney NSW 1000 Australia\nCell: 843-495-1378\nEmail: stellasimpson@hotmail.com",
+   "psg": "To: HRManager@company.com\nCc:\nFrom: “Stella Simpson” <stellasimpson@hotmail.com>\nSubject: Job Application Dear Human Resources Manager, I’m writing to show my interest in the Sales Adviser position you advertised on JobMarket.com. I hold a college degree in tourism. Therefore, I have both the knowledge and the skills required for this position. Having been working in a five-star hotel for five years, I am experienced in working with people in the tourism industry. My responsibilities include helping customers check in and out of the hotel, answering questions on the phone, and dealing with customers’ requests and complaints.\nAlthough my duty does not include selling products to customers, I have been fully aware of their needs and know how to help them solve problems. Having served in this industry for several years, I am a person who is friendly, helpful, patient, and can certainly work under stress.\nIf given the chance, I am available for interview at any time and place. I can be reached either through mail or phone. Thank you for your attention and I look forward to hearing from you soon.\nYours sincerely, Stella Simpson Stella Simpson 168 Main Street Sydney NSW 1000 Australia\nCell: 843-495-1378\nEmail: stellasimpson@hotmail.com",
    "a": 3
   },
   {
@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusc016'] = {
     "She is peaceful, generous but dependent.",
     "She is honest, smart but plain."
    ],
-   "psg": "To: HRManager@company.com\nCc:\nFrom: “Stella Simpson” <stellasimpson@hotmail.com>\nSubject: Job Application Dear Human Resources Manager, I’m writing to show my interest in the Sales Adviser position you advertised on JobMarket.com. I hold a college degree in tourism. Therefore, I have both the knowledge and the skills required for this position. Having been working in a five-star hotel for five years, I am experienced in working with people in the tourism industry. My responsibilities include helping customers check in and out of the hotel, answering questions on the phone, and dealing with customers’ requests and complaints. Although my duty does not include selling products to customers, I have been fully aware of their needs and know how to help them solve problems. Having served in this industry for several years, I am a person who is friendly, helpful, patient, and can certainly work under stress. If given the chance, I am available for interview at any time and place. I can be reached either through mail or phone. Thank you for your attention and I look forward to hearing from you soon. Yours sincerely, Stella Simpson Stella Simpson 168 Main Street Sydney NSW 1000 Australia\nCell: 843-495-1378\nEmail: stellasimpson@hotmail.com",
+   "psg": "To: HRManager@company.com\nCc:\nFrom: “Stella Simpson” <stellasimpson@hotmail.com>\nSubject: Job Application Dear Human Resources Manager, I’m writing to show my interest in the Sales Adviser position you advertised on JobMarket.com. I hold a college degree in tourism. Therefore, I have both the knowledge and the skills required for this position. Having been working in a five-star hotel for five years, I am experienced in working with people in the tourism industry. My responsibilities include helping customers check in and out of the hotel, answering questions on the phone, and dealing with customers’ requests and complaints.\nAlthough my duty does not include selling products to customers, I have been fully aware of their needs and know how to help them solve problems. Having served in this industry for several years, I am a person who is friendly, helpful, patient, and can certainly work under stress.\nIf given the chance, I am available for interview at any time and place. I can be reached either through mail or phone. Thank you for your attention and I look forward to hearing from you soon.\nYours sincerely, Stella Simpson Stella Simpson 168 Main Street Sydney NSW 1000 Australia\nCell: 843-495-1378\nEmail: stellasimpson@hotmail.com",
    "a": 0
   },
   {

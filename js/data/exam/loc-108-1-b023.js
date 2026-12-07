@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式的結果為何？#include<stdio.h>int unknown(int temp[], int size, int key){int i = 0;while( (temp[i] != key) && (i < size)) i++;return(i);}void main(){int list[]={1,3,5,7,9,11,13,15};int output =unknown(list, 8, 3);printf(\"%d\", output);}",
+   "q": "執行下列 C 語言程式的結果為何？\n#include<stdio.h>\nint unknown(int temp[], int size, int key)\n{\n     int i = 0;\n     while( (temp[i] != key) && (i < size))\n         i++;\n     return(i);\n}\nvoid main(){\n     int list[]={1,3,5,7,9,11,13,15};\n     int output =unknown(list, 8, 3);\n     printf(\"%d\", output);\n}",
    "o": [
     "輸出整數 1",
     "輸出整數 3",
@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "給定一個空的佇列 Q，試問執行完以下程式碼後，佇列 Q 中內容為何？Q.enqueue(5)Q.enqueue(10)Q.dequeue()Q.enqueue(3)Q.dequeue()",
+   "q": "給定一個空的佇列 Q，試問執行完以下程式碼後，佇列 Q 中內容為何？\nQ.enqueue(5)\nQ.enqueue(10)\nQ.dequeue()\nQ.enqueue(3)\nQ.dequeue()",
    "o": [
     "3",
     "5",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "以下的 C++程式中，使用了下列何種技術？#include <iostream>using namespace std;int fun(int x){return x;}int fun(char x){return 0;}int main(){cout<<fun('a');}",
+   "q": "以下的 C++程式中，使用了下列何種技術？\n#include <iostream>\nusing namespace std;\nint fun(int x)\n{\n return x;\n}\nint fun(char x)\n{\n return 0;\n}\nint main()\n{\n cout<<fun('a');\n}",
    "o": [
     "inheritance",
     "encapsulation",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "假如在 C 程式中有一個名稱為 A 的整數陣列，其中A[1]=20A[2]=30A[3]=40A[4]=50A[5]=60而其中假設已知道 A[1]是放置於記憶體位置 33221100。而程式又宣告 int *ptr=A, 則下列敘述何者正確？",
+   "q": "假如在 C 程式中有一個名稱為 A 的整數陣列，其中\nA[1]=20\nA[2]=30\nA[3]=40\nA[4]=50\nA[5]=60\n而其中假設已知道 A[1]是放置於記憶體位置 33221100。而程式又宣告 int *ptr=A, 則下列敘述何者正確？",
    "o": [
     "*(A+4) 為 20",
     "*(ptr+2) 為 30",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕會印出幾個'$'？int main( ) {for(int i=0;i<10;i=i+2){for(int j=0;j<i;j=j+3)cout<<'$';}return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕會印出幾個'$'？\nint main( ) {\n     for(int i=0;i<10;i=i+2){\n         for(int j=0;j<i;j=j+3)\n             cout<<'$';\n     }\n     return 0;\n}",
    "o": [
     "8",
     "9",
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式時struct {char d[10];}a,b,c;scanf(\"%s\",a.d);scanf(\"%s\",b.d);strcat(strcpy(c.d,b.d),a.d); printf(\"%s\",c.d);若分別輸入\"abc\"，\"def\"，則輸出為何？",
+   "q": "執行下列 C 程式時\nstruct {\nchar d[10];\n}a,b,c;\nscanf(\"%s\",a.d);\nscanf(\"%s\",b.d);\nstrcat(strcpy(c.d,b.d),a.d);\nprintf(\"%s\",c.d);\n若分別輸入\"abc\"，\"def\"，則輸出為何？",
    "o": [
     "cbafed",
     "fedabc",
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {int A[4][3]={2,4,6,8,10,12,14,16,18,20,22,24};int *p1=A[3];int *p2;p2=p1-6;cout<< *p2 <<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main( ) {\n     int A[4][3]={2,4,6,8,10,12,14,16,18,20,22,24};\n     int *p1=A[3];\n     int *p2;\n     p2=p1-6;\n     cout<< *p2 <<endl;\n     return 0;\n}",
    "o": [
     "6",
     "8",

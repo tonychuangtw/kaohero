@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "#include <stdio.h>void main(void){int a[6]={5,10,-30,24,-1,8},sum=0,i,n=5;for (i=0;i<n;i++){if(a[i]<=0)continue;sum+=a[i];}printf(\"%d\",sum);}上述 C 程式執行後將會輸出：",
+   "q": "#include <stdio.h>\nvoid main(void)\n{\nint a[6]={5,10,-30,24,-1,8},sum=0,i,n=5;\nfor (i=0;i<n;i++){\n  if(a[i]<=0)\n  continue;\nsum+=a[i];\n}\nprintf(\"%d\",sum);\n}\n上述 C 程式執行後將會輸出：",
    "o": [
     "-15",
     "15",
@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "以下 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>int search(int *pt, int n, int key){int *p;for(p=pt; p < pt + n; p++)if(*p == key)return p – pt;return 0;}int main(){int i, key;int a[] = {6, 14, 7, 9, 23, 10, 5, 2, 11, 8};printf(\"%d\\n\", &a[0]);scanf(\"%d\", &key);i = search(a, sizeof(a)/ sizeof(a[0]), key); printf(\"%d, %d\\n\", key, i); system(\"PAUSE\");}",
+   "q": "以下 C 語言撰寫之程式，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nint search(int *pt, int n, int key)\n{\n    int *p;\n    for(p=pt; p < pt + n; p++)\n        if(*p == key)\n            return p – pt;\n    return 0;\n}\nint main()\n{\n    int i, key;\n    int a[] = {6, 14, 7, 9, 23, 10, 5, 2, 11, 8};printf(\"%d\\n\", &a[0]);\n    scanf(\"%d\", &key);\n    i = search(a, sizeof(a)/ sizeof(a[0]), key); printf(\"%d, %d\\n\", key, i); system(\"PAUSE\");\n}",
    "o": [
     "自定函數（user-defined）search()有錯誤，無法執行",
     "若輸入數值 23，則主程式第二個輸出為 23, 4 並跳行",
@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C++語言撰寫的程式執行後的輸出為何？#include <iostream>using namespace std;class T1{public:T1(){ val_ = 0; }void SetVal(int v){ val_ = v; }int GetVal(){ return val_; }private:int val_;};int main(){T1 t1, t2;t1.SetVal(10) ;cout<<t1.GetVal()<< ' ' <<t2.GetVal() ;return 0 ;}",
+   "q": "下列以 C++語言撰寫的程式執行後的輸出為何？\n#include <iostream>\nusing namespace std;\nclass T1\n{\npublic:\n    T1(){ val_ = 0; }\n    void SetVal(int v){ val_ = v; }\n    int GetVal(){ return val_; }\nprivate:\n   int val_;\n};\nint main()\n{\n  T1 t1, t2;\n  t1.SetVal(10) ;\n  cout<<t1.GetVal()<< ' ' <<t2.GetVal() ;\n  return 0 ;\n }",
    "o": [
     "0 0",
     "10 0",
@@ -377,7 +377,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "以下 C 程式片段執行完畢後，會印出幾個星號？for (i = 1 ; i < 3 ; i = i + 1)for (j = 1 ; j < 3 ; j = j + 1 )printf(\"*\") ;",
+   "q": "以下 C 程式片段執行完畢後，會印出幾個星號？\nfor (i = 1 ; i < 3 ; i = i + 1)\n   for (j = 1 ; j < 3 ; j = j + 1 )\n      printf(\"*\") ;",
    "o": [
     "4 個",
     "6 個",
@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>int xyz( ){auto int a=0;static int b=2;a++;b++;printf(\"%d, %d\", a, b);}int main( ){int i;for(i=0; i<3; i++)xyz( );system(\"PAUSE\");}",
+   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nint xyz( )\n{\n    auto int a=0;\n    static int b=2;\n    a++;\n    b++;\n    printf(\"%d, %d\", a, b);\n}\nint main( )\n{\n    int i;\n    for(i=0; i<3; i++)\n        xyz( );\n    system(\"PAUSE\");\n}",
    "o": [
     "第一次呼叫 xyz()，輸出 1, 2",
     "第二次呼叫 xyz()，輸出 1, 3",
@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式碼執行後結果為何？int i=0,j=3,*p,*q;p=&i;q=&j;q=p;*p=1;*q=2;",
+   "q": "下列 C 語言程式碼執行後結果為何？\nint i=0,j=3,*p,*q;\np=&i;\nq=&j;\nq=p;\n*p=1;\n*q=2;",
    "o": [
     "i=0",
     "i=1",
@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>int main(){int a, b;scanf(\"%d %d \",a, b);printf(\"%d,%d\\n\", a, b);system(\"PAUSE\");}",
+   "q": "若執行以下 C 語言撰寫之程式，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nint main()\n{\n   int a, b;\n   scanf(\"%d %d \",a, b);\n   printf(\"%d,%d\\n\", a, b);\n   system(\"PAUSE\");\n}",
    "o": [
     "若輸入兩個整數 3 5，則輸出為 3 5 並跳行",
     "若輸入兩個整數 3 5，則輸出為 3, 5 並跳行",

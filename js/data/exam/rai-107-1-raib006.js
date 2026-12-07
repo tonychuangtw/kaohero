@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 函式為實作何種搜尋法？long search(long a[], long n, long find) {long c;for (c = 0 ;c < n ; c++ ) {if (a[c] == find)return c;}return -1;}",
+   "q": "下列 C 函式為實作何種搜尋法？\nlong search(long a[], long n, long find) {\n  long c;\n  for (c = 0 ;c < n ; c++ ) {\n     if (a[c] == find)\n       return c;\n  }\n  return -1;\n}",
    "o": [
     "線性搜尋法（Linear Search）",
     "二分搜尋法（Binary Search）",
@@ -304,7 +304,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {int A[4][4]={1,2,3,4,1,2,3,4,1,2,3,4,1,2,3,4};int total=0;for(int i=0;i<4;i++)for(int j=0;j<4;j++){if((i+j)>3) continue;total+=A[i][j];}cout<<total<<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main( ) {\n     int A[4][4]={1,2,3,4,1,2,3,4,1,2,3,4,1,2,3,4};\n     int total=0;\n     for(int i=0;i<4;i++)\n         for(int j=0;j<4;j++){\n             if((i+j)>3) continue;\n             total+=A[i][j];\n         }\n     cout<<total<<endl;\n    return 0;\n}",
    "o": [
     "10",
     "20",
@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列的 Java 程式執行後輸出為何？import java.lang.*;import java.util.*;class test{public static void main (String[] argv){List<String> list=new ArrayList<String>();list.add(\"This is a book\"); list.add(\"That is a pencil\"); list.add(\"There are some students\"); list.add(\"These students are hard-working\"); Collections.sort(list);System.out.println(list.get(list.size()-1));}}",
+   "q": "下列的 Java 程式執行後輸出為何？\nimport java.lang.*;\nimport java.util.*;\nclass test\n{\n public static void main (String[] argv)\n {\n   List<String> list=new ArrayList<String>();\n   list.add(\"This is a book\");\n   list.add(\"That is a pencil\");\n   list.add(\"There are some students\");\n   list.add(\"These students are hard-working\");\n   Collections.sort(list);\n   System.out.println(list.get(list.size()-1));\n }\n}",
    "o": [
     "This is a book",
     "That is a pencil",
@@ -347,7 +347,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "執行以下 C 指令，則產生的輸出為何？printf(\"%d\",070);",
+   "q": "執行以下 C 指令，則產生的輸出為何？\nprintf(\"%d\",070);",
    "o": [
     "70",
     "07",
@@ -361,7 +361,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "以下函數 A 是以 C 語言實作：int A(int a, int b){int i=a,j;while(i > 0){j = i;do {b+=j;j--;} while (j >= 0);i--;}return b;}若在主程式中呼叫 A(4,10)，回傳值應該為多少？",
+   "q": "以下函數 A 是以 C 語言實作：\nint A(int a, int b)\n{\n     int i=a,j;\n     while(i > 0)\n     {\n          j = i;\n         do {\n              b+=j;\n              j--;\n         } while (j >= 0);\n         i--;\n     }\n     return b;\n}\n若在主程式中呼叫 A(4,10)，回傳值應該為多少？",
    "o": [
     "10",
     "20",
@@ -403,7 +403,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {int A[3][3]={1,2,3,4,5,6,7,8,9};int sum=0;for(int i=0;i<3;i++)for(int j=i;j<3;j++)sum+=A[i][j];cout<<sum<<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main( ) {\n     int A[3][3]={1,2,3,4,5,6,7,8,9};\n     int sum=0;\n     for(int i=0;i<3;i++)\n         for(int j=i;j<3;j++)\n             sum+=A[i][j];\n     cout<<sum<<endl;\n    return 0;\n}",
    "o": [
     "18",
     "26",

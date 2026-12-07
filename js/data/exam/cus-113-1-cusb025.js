@@ -282,7 +282,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb025'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "若針對一串數字 2, 6, 4, 1, 3, 5 進行排序，且排序過程的 5 個回合如下：第一回合：1, 2, 6, 4, 3, 5第二回合：1, 2, 3, 6, 4, 5第三回合：1, 2, 3, 4, 6, 5第四回合：1, 2, 3, 4, 5, 6第五回合：1, 2, 3, 4, 5, 6上述排序採用的是何種演算法？",
+   "q": "若針對一串數字 2, 6, 4, 1, 3, 5 進行排序，且排序過程的 5 個回合如下：第一回合：1, 2, 6, 4, 3, 5\n第二回合：1, 2, 3, 6, 4, 5\n第三回合：1, 2, 3, 4, 6, 5\n第四回合：1, 2, 3, 4, 5, 6\n第五回合：1, 2, 3, 4, 5, 6\n上述排序採用的是何種演算法？",
    "o": [
     "合併排序演算法（Merge sort algorithm）",
     "泡沫排序演算法（Bubble sort algorithm）",
@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb025'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 Python 程式，並輸入“love”字串，輸出結果為何？item = input()Yes = 0No = 0sentence = ['I', 'love', 'Computer', 'love', 'Piano']for i in sentence:if (i == item):Yes = Yes+1else:No = No+1print(Yes, \":\", No)",
+   "q": "執行下列 Python 程式，並輸入“love”字串，輸出結果為何？item = input()\nYes = 0\nNo = 0\nsentence = ['I', 'love', 'Computer', 'love', 'Piano']\nfor i in sentence:\n    if (i == item):\n        Yes = Yes+1\n     else:\n        No = No+1\nprint(Yes, \":\", No)",
    "o": [
     "1:3",
     "2:3",
@@ -404,7 +404,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb025'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 Python 程式後，程式的輸出包含下列何者？def bigger(x):return 2*xlist = [1, 3, 5]for i in list:print(i, \":\", i*bigger(i))",
+   "q": "執行下列 Python 程式後，程式的輸出包含下列何者？\ndef bigger(x):\n    return 2*x\nlist = [1, 3, 5]\nfor i in list:\n    print(i, \":\", i*bigger(i))",
    "o": [
     "1:2",
     "3:6",

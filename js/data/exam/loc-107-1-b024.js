@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b024'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列程式執行後的輸出序列為何？X=5while (X < 7) :print (X)X=X+1print (X)while (X > 2):print (X)X=X-2",
+   "q": "下列程式執行後的輸出序列為何？\nX=5\nwhile (X < 7) :\n   print (X)\n   X=X+1\nprint (X)\nwhile (X > 2):\n   print (X)\n   X=X-2",
    "o": [
     "5667753",
     "56753",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "A : Il paraît que des pickpockets agissent dans la station ?B: ＿＿＿",
+   "q": "A : Il paraît que des pickpockets agissent dans la station ?\nB: ＿＿＿",
    "o": [
     "Il faut aider des gens dans les lieux publics.",
     "Ils agissent pour ton bien.",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "A : S’il vous plaît, passez-moi Monsieur Bernard. B: ＿＿＿",
+   "q": "A : S’il vous plaît, passez-moi Monsieur Bernard.\nB: ＿＿＿",
    "o": [
     "N’ayez pas peur, s’il vous plaît.",
     "Ne partez pas, s’il vous plaît.",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "A : Permettez-moi de vous présenter Monsieur Dupont, journaliste de Figaro. B: ＿＿＿",
+   "q": "A : Permettez-moi de vous présenter Monsieur Dupont, journaliste de Figaro.\nB: ＿＿＿",
    "o": [
     "Je le connais à peine.",
     "Enchanté. Ravi de faire votre connaissance.",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "A : Julie, tu es Parisienne. Tu es pour ou contre le Vélib’ (vélos en libre-service à Paris) ?B: ＿＿＿",
+   "q": "A : Julie, tu es Parisienne. Tu es pour ou contre le Vélib’ (vélos en libre-service à Paris) ?\nB: ＿＿＿",
    "o": [
     "Pour, parce que c’est la pagaille partout.",
     "Pour, parce que j’aime être servie à Paris.",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "A : Bonjour, Madame. Qu’est-ce que vous voulez prendre pour le déjeuner ? Duporc ou du bœuf ?B: ＿＿＿",
+   "q": "A : Bonjour, Madame. Qu’est-ce que vous voulez prendre pour le déjeuner ? Duporc ou du bœuf ?\nB: ＿＿＿",
    "o": [
     "Je veux une valise en porc.",
     "Il est fort comme un bœuf.",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A : Bonjour Monsieur, un homme m’a injurié et frappé du poing quand j’ai essayé d’ouvrir la porte d’un restarant, qu’est-ce que je dois faire ?B: ＿＿＿",
+   "q": "A : Bonjour Monsieur, un homme m’a injurié et frappé du poing quand j’ai essayé d’ouvrir la porte d’un restarant, qu’est-ce que je dois faire ?\nB: ＿＿＿",
    "o": [
     "Payez une amende.",
     "Demandez un renseignement.",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "A : J’ai mal à la gorge et j’ai eu des quintes de toux violentes dans la nuit. B : Vous avez une inflammation à la gorge. Déboutonnez le vêtement, je vais vous ＿＿＿ .",
+   "q": "A : J’ai mal à la gorge et j’ai eu des quintes de toux violentes dans la nuit.\nB : Vous avez une inflammation à la gorge. Déboutonnez le vêtement, je vais vous ＿＿＿ .",
    "o": [
     "occuper",
     "auditionner",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A : Prenons le car place de l’Étoile pour aller à l’aéroport. B : Ah ? Le car ? On ne prend pas plutôt le RER ?A : Non, je préfère y aller ＿＿＿ car.",
+   "q": "A : Prenons le car place de l’Étoile pour aller à l’aéroport.\nB : Ah ? Le car ? On ne prend pas plutôt le RER ?\nA : Non, je préfère y aller ＿＿＿ car.",
    "o": [
     "à",
     "avec",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A : Ça ne m’intéresse pas. B : D’accord, je sais seulement maintenant que tu ne ＿＿＿ pas, mais on est venus pour ça !",
+   "q": "A : Ça ne m’intéresse pas.\nB : D’accord, je sais seulement maintenant que tu ne ＿＿＿ pas, mais on est venus pour ça !",
    "o": [
     "t’en intéresses",
     "t’y intéresses",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "A : Oh, il pleut !B : ＿＿＿ c’est comme ça, on ira pique-niquer un autre jour, quand il fera plus beau.",
+   "q": "A : Oh, il pleut !\nB : ＿＿＿ c’est comme ça, on ira pique-niquer un autre jour, quand il fera plus beau.",
    "o": [
     "Puisque",
     "Parce que",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "A : Oh non ! Je me suis fait voler mon porte-feuille !B : Ne paniquez pas, allez d’abord ＿＿＿ pour porter plainte.",
+   "q": "A : Oh non ! Je me suis fait voler mon porte-feuille !\nB : Ne paniquez pas, allez d’abord ＿＿＿ pour porter plainte.",
    "o": [
     "à la banque",
     "au commissariat",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "« A : Vous avez une pièce d’identité, s’il vous plaît ?B : Oui, voilà ＿＿＿ .»Choisissez la mauvaise réponse :",
+   "q": "« A : Vous avez une pièce d’identité, s’il vous plaît ?\nB : Oui, voilà ＿＿＿ .»\nChoisissez la mauvaise réponse :",
    "o": [
     "ma carte d’identité",
     "mon passeport",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "« A : On achète les billets d’entrée ?B : Mais non ! Regarde, c’est marqué ici : c’est gratuit le premier dimanche de chaque mois.A : Super ! Alors on y va ! »Cette conversation a lieu probablement où ?",
+   "q": "« A : On achète les billets d’entrée ?\nB : Mais non ! Regarde, c’est marqué ici : c’est gratuit le premier dimanche de chaque mois.\nA : Super ! Alors on y va ! »\nCette conversation a lieu probablement où ?",
    "o": [
     "Devant la billetterie du Musée d’Orsay.",
     "Devant l’entrée principale de la Sorbonne.",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A : Tu vas mieux maintenant ?B : Ah, ＿＿＿ !",
+   "q": "A : Tu vas mieux maintenant ?\nB : Ah, ＿＿＿ !",
    "o": [
     "de bien en bien",
     "de mieux en mieux",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "A : Cette mission est vraiment difficile. B : Allez, ＿＿＿ ! Ne t’inquiète pas, je suis sûr que tu vas y arriver.",
+   "q": "A : Cette mission est vraiment difficile.\nB : Allez, ＿＿＿ ! Ne t’inquiète pas, je suis sûr que tu vas y arriver.",
    "o": [
     "bon courage",
     "tant pis",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ ?B : Je voudrais bien une glace à la vanille.",
+   "q": "A: ＿＿＿ ?\nB : Je voudrais bien une glace à la vanille.",
    "o": [
     "Qu’est-ce que vous prenez comme plat",
     "Quelle est votre boisson",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ ?B : Il est 17h30.",
+   "q": "A: ＿＿＿ ?\nB : Il est 17h30.",
    "o": [
     "Comment allez-vous",
     "Tu as l’heure, s’il te plaît",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ ?B : Il fait bien froid.",
+   "q": "A: ＿＿＿ ?\nB : Il fait bien froid.",
    "o": [
     "Tu as faim",
     "Ça fait combien",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "« A : Regarde ! J’ai gagné au loto !B : ______ ! »Choisissez la réponse incorrecte :",
+   "q": "« A : Regarde ! J’ai gagné au loto !\nB : ______ ! »\nChoisissez la réponse incorrecte :",
    "o": [
     "Ah bon",
     "Quelle chance",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "A : Pardon Madame, vous auriez un plat sans oeuf ? Je suis allergique. B : Oui, Monsieur, nous vous proposons ＿＿＿ , il n’y a pas d’oeuf dedans.",
+   "q": "A : Pardon Madame, vous auriez un plat sans oeuf ? Je suis allergique.\nB : Oui, Monsieur, nous vous proposons ＿＿＿ , il n’y a pas d’oeuf dedans.",
    "o": [
     "un blanc de poulet aux oignons",
     "un croque-madame",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
     "un règlement"
    ],
    "a": 2,
-   "psg": "Chers clients, Depuis plusieurs semaines, la qualité de notre offre de transport n’est pas à la hauteur de vos attentes. La SNCF vous présente ses excuses pour les difficultés que vous rencontrez. Nous avons été confrontés à une accumulation d’événements qui ont dégradé la circulation et la régularité des trains. Outre les mouvements sociaux nationaux et locaux, nous avons subi d’autres éléments perturbateurs (chutes d’arbres sur les rails lors de la tempête). Nous mettons tout en œuvre pour que la régularité du trafic des trains Corail Intercités de votre ligne s’améliore. Nous vous remercions de la confiance que vous voudrez bien nous accorder.",
+   "psg": "Chers clients, Depuis plusieurs semaines, la qualité de notre offre de transport n’est pas à la hauteur de vos attentes. La SNCF vous présente ses excuses pour les difficultés que vous rencontrez. Nous avons été confrontés à une accumulation d’événements qui ont dégradé la circulation et la régularité des trains. Outre les mouvements sociaux nationaux et locaux, nous avons subi d’autres éléments perturbateurs (chutes d’arbres sur les rails lors de la tempête).\nNous mettons tout en œuvre pour que la régularité du trafic des trains Corail Intercités de votre ligne s’améliore. Nous vous remercions de la confiance que vous voudrez bien nous accorder.",
    "exp": "✅ (C) 開頭「Chers clients」稱呼乘客，接著明言「La SNCF vous présente ses excuses」（法國國鐵向您致歉），並說明原因與改善承諾，是典型的道歉信（lettre d’excuses）。\n❌ (A) mode d’emploi 是「使用說明書」，內容應為操作步驟，本文沒有。\n❌ (B) fait divers 是報紙上的「社會新聞、雜聞」，以第三人稱報導事件，不會以「親愛的顧客」開頭向讀者道歉。\n❌ (D) règlement 是「規章、條例」，應列出規定條款，本文並無任何規定。\n📚 出處：法語閱讀測驗（文體辨識：lettre d’excuses）"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
     "aux membres d’un comité local"
    ],
    "a": 1,
-   "psg": "Chers clients, Depuis plusieurs semaines, la qualité de notre offre de transport n’est pas à la hauteur de vos attentes. La SNCF vous présente ses excuses pour les difficultés que vous rencontrez. Nous avons été confrontés à une accumulation d’événements qui ont dégradé la circulation et la régularité des trains. Outre les mouvements sociaux nationaux et locaux, nous avons subi d’autres éléments perturbateurs (chutes d’arbres sur les rails lors de la tempête). Nous mettons tout en œuvre pour que la régularité du trafic des trains Corail Intercités de votre ligne s’améliore. Nous vous remercions de la confiance que vous voudrez bien nous accorder.",
+   "psg": "Chers clients, Depuis plusieurs semaines, la qualité de notre offre de transport n’est pas à la hauteur de vos attentes. La SNCF vous présente ses excuses pour les difficultés que vous rencontrez. Nous avons été confrontés à une accumulation d’événements qui ont dégradé la circulation et la régularité des trains. Outre les mouvements sociaux nationaux et locaux, nous avons subi d’autres éléments perturbateurs (chutes d’arbres sur les rails lors de la tempête).\nNous mettons tout en œuvre pour que la régularité du trafic des trains Corail Intercités de votre ligne s’améliore. Nous vous remercions de la confiance que vous voudrez bien nous accorder.",
    "exp": "✅ (B) 文中說要改善「les trains Corail Intercités de votre ligne」（您這條路線的 Corail Intercités 列車），可知收信人是某條特定路線的乘客；se justifier auprès de / à qqn 為「向某人解釋、辯白」。\n❌ (A) 信開頭稱「Chers clients」（親愛的顧客），對象是乘客而非公司員工。\n❌ (C) 文中特別提到「votre ligne」，並非寫給全國所有乘客。\n❌ (D) comité local（地方委員會）在文中完全沒有出現。\n📚 出處：法語閱讀測驗（細節理解：收信對象 votre ligne）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
     "les solutions des problèmes."
    ],
    "a": 0,
-   "psg": "Chers clients, Depuis plusieurs semaines, la qualité de notre offre de transport n’est pas à la hauteur de vos attentes. La SNCF vous présente ses excuses pour les difficultés que vous rencontrez. Nous avons été confrontés à une accumulation d’événements qui ont dégradé la circulation et la régularité des trains. Outre les mouvements sociaux nationaux et locaux, nous avons subi d’autres éléments perturbateurs (chutes d’arbres sur les rails lors de la tempête). Nous mettons tout en œuvre pour que la régularité du trafic des trains Corail Intercités de votre ligne s’améliore. Nous vous remercions de la confiance que vous voudrez bien nous accorder.",
+   "psg": "Chers clients, Depuis plusieurs semaines, la qualité de notre offre de transport n’est pas à la hauteur de vos attentes. La SNCF vous présente ses excuses pour les difficultés que vous rencontrez. Nous avons été confrontés à une accumulation d’événements qui ont dégradé la circulation et la régularité des trains. Outre les mouvements sociaux nationaux et locaux, nous avons subi d’autres éléments perturbateurs (chutes d’arbres sur les rails lors de la tempête).\nNous mettons tout en œuvre pour que la régularité du trafic des trains Corail Intercités de votre ligne s’améliore. Nous vous remercions de la confiance que vous voudrez bien nous accorder.",
    "exp": "✅ (A) 本文主體在說明列車誤點的原因：「une accumulation d’événements」（一連串事件），包括全國與地方的罷工（mouvements sociaux）及暴風雨時樹木倒在鐵軌上，故是在陳述問題的原因（les raisons）。\n❌ (B) 文中沒有提到列車速度（vitesse）。\n❌ (C) 文中提到準點率（régularité）下降是「問題本身」，信件要說明的是造成它的原因，而非介紹準點情形。\n❌ (D) 只籠統說「Nous mettons tout en œuvre」（全力以赴），沒有提出具體解決方案。\n📚 出處：法語閱讀測驗（主旨理解：exposer les raisons）"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
     "Les chutes d’arbres sur les rails."
    ],
    "a": 2,
-   "psg": "Chers clients, Depuis plusieurs semaines, la qualité de notre offre de transport n’est pas à la hauteur de vos attentes. La SNCF vous présente ses excuses pour les difficultés que vous rencontrez. Nous avons été confrontés à une accumulation d’événements qui ont dégradé la circulation et la régularité des trains. Outre les mouvements sociaux nationaux et locaux, nous avons subi d’autres éléments perturbateurs (chutes d’arbres sur les rails lors de la tempête). Nous mettons tout en œuvre pour que la régularité du trafic des trains Corail Intercités de votre ligne s’améliore. Nous vous remercions de la confiance que vous voudrez bien nous accorder.",
+   "psg": "Chers clients, Depuis plusieurs semaines, la qualité de notre offre de transport n’est pas à la hauteur de vos attentes. La SNCF vous présente ses excuses pour les difficultés que vous rencontrez. Nous avons été confrontés à une accumulation d’événements qui ont dégradé la circulation et la régularité des trains. Outre les mouvements sociaux nationaux et locaux, nous avons subi d’autres éléments perturbateurs (chutes d’arbres sur les rails lors de la tempête).\nNous mettons tout en œuvre pour que la régularité du trafic des trains Corail Intercités de votre ligne s’améliore. Nous vous remercions de la confiance que vous voudrez bien nous accorder.",
    "exp": "✅ (C) 「Le manque de conscience des cheminots」（鐵路員工缺乏責任心）文中完全未提及，是本題答案；題目問「哪一項干擾因素沒有被提到」。\n❌ (A) 文中有「les mouvements sociaux nationaux」（全國性罷工／社會運動）。\n❌ (B) 文中有「et locaux」，即地方性的罷工。\n❌ (D) 文中有「chutes d’arbres sur les rails lors de la tempête」（暴風雨時樹木倒在鐵軌上）。\n📚 出處：法語閱讀測驗（細節比對：éléments perturbateurs）"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
     "l’exactitude des trains"
    ],
    "a": 3,
-   "psg": "Chers clients, Depuis plusieurs semaines, la qualité de notre offre de transport n’est pas à la hauteur de vos attentes. La SNCF vous présente ses excuses pour les difficultés que vous rencontrez. Nous avons été confrontés à une accumulation d’événements qui ont dégradé la circulation et la régularité des trains. Outre les mouvements sociaux nationaux et locaux, nous avons subi d’autres éléments perturbateurs (chutes d’arbres sur les rails lors de la tempête). Nous mettons tout en œuvre pour que la régularité du trafic des trains Corail Intercités de votre ligne s’améliore. Nous vous remercions de la confiance que vous voudrez bien nous accorder.",
+   "psg": "Chers clients, Depuis plusieurs semaines, la qualité de notre offre de transport n’est pas à la hauteur de vos attentes. La SNCF vous présente ses excuses pour les difficultés que vous rencontrez. Nous avons été confrontés à une accumulation d’événements qui ont dégradé la circulation et la régularité des trains. Outre les mouvements sociaux nationaux et locaux, nous avons subi d’autres éléments perturbateurs (chutes d’arbres sur les rails lors de la tempête).\nNous mettons tout en œuvre pour que la régularité du trafic des trains Corail Intercités de votre ligne s’améliore. Nous vous remercions de la confiance que vous voudrez bien nous accorder.",
    "exp": "✅ (D) 文中承諾「Nous mettons tout en œuvre pour que la régularité du trafic des trains … s’améliore」，會盡全力改善列車運行的正常與準點。「régularité」在此對應「l’exactitude des trains」（列車準時）。\n❌ (A) 「車內的舒適度」，文中沒有提到座位、設備等舒適性問題。\n❌ (B) 「列車的緩慢」，公司承諾改善的是班次的規律與準點，不是行車速度。\n❌ (C) 「交通中斷」，罷工與樹木倒落鐵軌是造成運行不穩的原因，不是公司承諾的內容。\n📚 出處：法語閱讀測驗：同義替換題（régularité 與 exactitude）；法國國鐵 SNCF 致歉公告"
   },
   {
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
     "une recette proposée par un restaurant corse"
    ],
    "a": 0,
-   "psg": "Croisières avec escale en Corse\nProche et pourtant si dépaysante, la Corse fait partie des plus belles îles du monde, à juste titre ! Véritable montagne dans la mer, elle offre à ses visiteurs de sublimes panoramas, mêlant mer et montagne, plage et nature sauvage... L’Île de Beauté est un véritable joyau de la Méditerranée ! Découvrez nos offres de croisières en Corse, et embarquez à bord d’un somptueux navire. Vous découvrirez les côtes sauvages de la Corse de la plus belle des manières qui soit : depuis la mer. Chaque escale sera l’occasion de visites enrichissantes et de belles découvertes gastronomiques. Bastia la spectaculaire avec ses maisons accrochées au flanc de la montagne, Ajaccio, ville natale de Bonaparte, son vieux port, et ses nombreuses plages aux eaux turquoises… Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreuses spécialités culinaires de la Corse : le Brocciu et les fromages de brebis et chèvre, les coppa, lonzu, Figatelli, et saucissons corses au goût si particulier, sans oublier les Canistrelli et le miel corse, produit dans l’île depuis l’antiquité. Tout est réuni sur l’île de Beauté pour rendre votre croisière en Corse inoubliable!",
+   "psg": "Croisières avec escale en Corse\nProche et pourtant si dépaysante, la Corse fait partie des plus belles îles du monde, à juste titre ! Véritable montagne dans la mer, elle offre à ses visiteurs de sublimes panoramas, mêlant mer et montagne, plage et nature sauvage... L’Île de Beauté est un véritable joyau de la Méditerranée ! Découvrez nos offres de croisières en Corse, et embarquez à bord d’un somptueux navire. Vous découvrirez les côtes sauvages de la Corse de la plus belle des manières qui soit : depuis la mer. Chaque escale sera l’occasion de visites enrichissantes et de belles découvertes gastronomiques. Bastia la spectaculaire avec ses maisons accrochées au flanc de la montagne, Ajaccio, ville natale de Bonaparte, son vieux port, et ses nombreuses plages aux eaux turquoises… Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreuses spécialités culinaires de la Corse : le Brocciu et les fromages de brebis et chèvre, les coppa, lonzu, Figatelli, et saucissons corses au goût si particulier, sans oublier les Canistrelli et le miel corse, produit dans l’île depuis l’antiquité.\nTout est réuni sur l’île de Beauté pour rendre votre croisière en Corse inoubliable!",
    "exp": "✅ (A) 文中用「Découvrez nos offres de croisières en Corse, et embarquez…」（來看看我們的科西嘉郵輪行程）等命令式招攬語氣，介紹景點與美食，屬旅行社的廣告（publicité）。\n❌ (B) propagande 是政府的「政治宣傳」，本文是商業行程推銷，與政府無關。\n❌ (C) 文中只提到阿雅克肖是拿破崙（Bonaparte）的出生地，並非拿破崙家族寫的信。\n❌ (D) recette 是「食譜」，文中雖列出科西嘉特產，但沒有任何烹調步驟。\n📚 出處：法語閱讀測驗（文體辨識：publicité touristique）"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
     "Véritable montagne dans la mer."
    ],
    "a": 2,
-   "psg": "Croisières avec escale en Corse\nProche et pourtant si dépaysante, la Corse fait partie des plus belles îles du monde, à juste titre ! Véritable montagne dans la mer, elle offre à ses visiteurs de sublimes panoramas, mêlant mer et montagne, plage et nature sauvage... L’Île de Beauté est un véritable joyau de la Méditerranée ! Découvrez nos offres de croisières en Corse, et embarquez à bord d’un somptueux navire. Vous découvrirez les côtes sauvages de la Corse de la plus belle des manières qui soit : depuis la mer. Chaque escale sera l’occasion de visites enrichissantes et de belles découvertes gastronomiques. Bastia la spectaculaire avec ses maisons accrochées au flanc de la montagne, Ajaccio, ville natale de Bonaparte, son vieux port, et ses nombreuses plages aux eaux turquoises… Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreuses spécialités culinaires de la Corse : le Brocciu et les fromages de brebis et chèvre, les coppa, lonzu, Figatelli, et saucissons corses au goût si particulier, sans oublier les Canistrelli et le miel corse, produit dans l’île depuis l’antiquité. Tout est réuni sur l’île de Beauté pour rendre votre croisière en Corse inoubliable!",
+   "psg": "Croisières avec escale en Corse\nProche et pourtant si dépaysante, la Corse fait partie des plus belles îles du monde, à juste titre ! Véritable montagne dans la mer, elle offre à ses visiteurs de sublimes panoramas, mêlant mer et montagne, plage et nature sauvage... L’Île de Beauté est un véritable joyau de la Méditerranée ! Découvrez nos offres de croisières en Corse, et embarquez à bord d’un somptueux navire. Vous découvrirez les côtes sauvages de la Corse de la plus belle des manières qui soit : depuis la mer. Chaque escale sera l’occasion de visites enrichissantes et de belles découvertes gastronomiques. Bastia la spectaculaire avec ses maisons accrochées au flanc de la montagne, Ajaccio, ville natale de Bonaparte, son vieux port, et ses nombreuses plages aux eaux turquoises… Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreuses spécialités culinaires de la Corse : le Brocciu et les fromages de brebis et chèvre, les coppa, lonzu, Figatelli, et saucissons corses au goût si particulier, sans oublier les Canistrelli et le miel corse, produit dans l’île depuis l’antiquité.\nTout est réuni sur l’île de Beauté pour rendre votre croisière en Corse inoubliable!",
    "exp": "✅ (C) 「Un somptueux navire」（一艘豪華的船）指的是遊客搭乘的郵輪，不是指科西嘉島。\n❌ (A) 「L’Île de Beauté」（美麗之島）是科西嘉的別稱，文中直接用來指稱它。\n❌ (B) 「Un véritable joyau de la Méditerranée」（地中海真正的明珠）是文中對科西嘉的讚美。\n❌ (D) 「Véritable montagne dans la mer」（海中的一座山）形容科西嘉多山的地貌。\n📚 出處：法語閱讀測驗（指涉理解：科西嘉別稱 l’Île de Beauté）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
     "promenades à bord d’un somptueux navire"
    ],
    "a": 1,
-   "psg": "Croisières avec escale en Corse\nProche et pourtant si dépaysante, la Corse fait partie des plus belles îles du monde, à juste titre ! Véritable montagne dans la mer, elle offre à ses visiteurs de sublimes panoramas, mêlant mer et montagne, plage et nature sauvage... L’Île de Beauté est un véritable joyau de la Méditerranée ! Découvrez nos offres de croisières en Corse, et embarquez à bord d’un somptueux navire. Vous découvrirez les côtes sauvages de la Corse de la plus belle des manières qui soit : depuis la mer. Chaque escale sera l’occasion de visites enrichissantes et de belles découvertes gastronomiques. Bastia la spectaculaire avec ses maisons accrochées au flanc de la montagne, Ajaccio, ville natale de Bonaparte, son vieux port, et ses nombreuses plages aux eaux turquoises… Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreuses spécialités culinaires de la Corse : le Brocciu et les fromages de brebis et chèvre, les coppa, lonzu, Figatelli, et saucissons corses au goût si particulier, sans oublier les Canistrelli et le miel corse, produit dans l’île depuis l’antiquité. Tout est réuni sur l’île de Beauté pour rendre votre croisière en Corse inoubliable!",
+   "psg": "Croisières avec escale en Corse\nProche et pourtant si dépaysante, la Corse fait partie des plus belles îles du monde, à juste titre ! Véritable montagne dans la mer, elle offre à ses visiteurs de sublimes panoramas, mêlant mer et montagne, plage et nature sauvage... L’Île de Beauté est un véritable joyau de la Méditerranée ! Découvrez nos offres de croisières en Corse, et embarquez à bord d’un somptueux navire. Vous découvrirez les côtes sauvages de la Corse de la plus belle des manières qui soit : depuis la mer. Chaque escale sera l’occasion de visites enrichissantes et de belles découvertes gastronomiques. Bastia la spectaculaire avec ses maisons accrochées au flanc de la montagne, Ajaccio, ville natale de Bonaparte, son vieux port, et ses nombreuses plages aux eaux turquoises… Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreuses spécialités culinaires de la Corse : le Brocciu et les fromages de brebis et chèvre, les coppa, lonzu, Figatelli, et saucissons corses au goût si particulier, sans oublier les Canistrelli et le miel corse, produit dans l’île depuis l’antiquité.\nTout est réuni sur l’île de Beauté pour rendre votre croisière en Corse inoubliable!",
    "exp": "✅ (B) 原文「Chaque escale sera l’occasion de visites enrichissantes et de belles découvertes gastronomiques」，每次停靠都是參觀與品嚐美食的機會。\n❌ (A) 從海上欣賞海岸是整趟航程的體驗（« depuis la mer »），不是停靠港口（escale）時做的事。\n❌ (C) 「在地中海捕撈珠寶」是曲解 joyau（明珠）的比喻，文中沒有此事。\n❌ (D) 在船上散步屬航行中的活動，與上岸停靠無關，文中也未提及。\n📚 出處：法語閱讀測驗（細節理解：escale 停靠港）"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
     "Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreuses spécialités culinaires de la Corse."
    ],
    "a": 2,
-   "psg": "Croisières avec escale en Corse\nProche et pourtant si dépaysante, la Corse fait partie des plus belles îles du monde, à juste titre ! Véritable montagne dans la mer, elle offre à ses visiteurs de sublimes panoramas, mêlant mer et montagne, plage et nature sauvage... L’Île de Beauté est un véritable joyau de la Méditerranée ! Découvrez nos offres de croisières en Corse, et embarquez à bord d’un somptueux navire. Vous découvrirez les côtes sauvages de la Corse de la plus belle des manières qui soit : depuis la mer. Chaque escale sera l’occasion de visites enrichissantes et de belles découvertes gastronomiques. Bastia la spectaculaire avec ses maisons accrochées au flanc de la montagne, Ajaccio, ville natale de Bonaparte, son vieux port, et ses nombreuses plages aux eaux turquoises… Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreuses spécialités culinaires de la Corse : le Brocciu et les fromages de brebis et chèvre, les coppa, lonzu, Figatelli, et saucissons corses au goût si particulier, sans oublier les Canistrelli et le miel corse, produit dans l’île depuis l’antiquité. Tout est réuni sur l’île de Beauté pour rendre votre croisière en Corse inoubliable!",
+   "psg": "Croisières avec escale en Corse\nProche et pourtant si dépaysante, la Corse fait partie des plus belles îles du monde, à juste titre ! Véritable montagne dans la mer, elle offre à ses visiteurs de sublimes panoramas, mêlant mer et montagne, plage et nature sauvage... L’Île de Beauté est un véritable joyau de la Méditerranée ! Découvrez nos offres de croisières en Corse, et embarquez à bord d’un somptueux navire. Vous découvrirez les côtes sauvages de la Corse de la plus belle des manières qui soit : depuis la mer. Chaque escale sera l’occasion de visites enrichissantes et de belles découvertes gastronomiques. Bastia la spectaculaire avec ses maisons accrochées au flanc de la montagne, Ajaccio, ville natale de Bonaparte, son vieux port, et ses nombreuses plages aux eaux turquoises… Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreuses spécialités culinaires de la Corse : le Brocciu et les fromages de brebis et chèvre, les coppa, lonzu, Figatelli, et saucissons corses au goût si particulier, sans oublier les Canistrelli et le miel corse, produit dans l’île depuis l’antiquité.\nTout est réuni sur l’île de Beauté pour rendre votre croisière en Corse inoubliable!",
    "exp": "✅ (C) 文中只說科西嘉「Proche et pourtant si dépaysante」（雖然很近卻充滿異國風情），強調的是與法國本土不同；說它「景觀與文化和法國本土非常相似」與原意相反，作者並未使用此論點。\n❌ (A) 原文有「la Corse fait partie des plus belles îles du monde」。\n❌ (B) 原文有「sublimes panoramas, mêlant mer et montagne, plage et nature sauvage」。\n❌ (D) 原文有「Une croisière en Corse ravira les gourmands…」。\n📚 出處：法語閱讀測驗（細節比對：dépaysant 異國風情）"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
     "La confiture corse"
    ],
    "a": 3,
-   "psg": "Croisières avec escale en Corse\nProche et pourtant si dépaysante, la Corse fait partie des plus belles îles du monde, à juste titre ! Véritable montagne dans la mer, elle offre à ses visiteurs de sublimes panoramas, mêlant mer et montagne, plage et nature sauvage... L’Île de Beauté est un véritable joyau de la Méditerranée ! Découvrez nos offres de croisières en Corse, et embarquez à bord d’un somptueux navire. Vous découvrirez les côtes sauvages de la Corse de la plus belle des manières qui soit : depuis la mer. Chaque escale sera l’occasion de visites enrichissantes et de belles découvertes gastronomiques. Bastia la spectaculaire avec ses maisons accrochées au flanc de la montagne, Ajaccio, ville natale de Bonaparte, son vieux port, et ses nombreuses plages aux eaux turquoises… Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreuses spécialités culinaires de la Corse : le Brocciu et les fromages de brebis et chèvre, les coppa, lonzu, Figatelli, et saucissons corses au goût si particulier, sans oublier les Canistrelli et le miel corse, produit dans l’île depuis l’antiquité. Tout est réuni sur l’île de Beauté pour rendre votre croisière en Corse inoubliable!",
+   "psg": "Croisières avec escale en Corse\nProche et pourtant si dépaysante, la Corse fait partie des plus belles îles du monde, à juste titre ! Véritable montagne dans la mer, elle offre à ses visiteurs de sublimes panoramas, mêlant mer et montagne, plage et nature sauvage... L’Île de Beauté est un véritable joyau de la Méditerranée ! Découvrez nos offres de croisières en Corse, et embarquez à bord d’un somptueux navire. Vous découvrirez les côtes sauvages de la Corse de la plus belle des manières qui soit : depuis la mer. Chaque escale sera l’occasion de visites enrichissantes et de belles découvertes gastronomiques. Bastia la spectaculaire avec ses maisons accrochées au flanc de la montagne, Ajaccio, ville natale de Bonaparte, son vieux port, et ses nombreuses plages aux eaux turquoises… Une croisière en Corse ravira les gourmands qui pourront goûter aux nombreuses spécialités culinaires de la Corse : le Brocciu et les fromages de brebis et chèvre, les coppa, lonzu, Figatelli, et saucissons corses au goût si particulier, sans oublier les Canistrelli et le miel corse, produit dans l’île depuis l’antiquité.\nTout est réuni sur l’île de Beauté pour rendre votre croisière en Corse inoubliable!",
    "exp": "✅ (D) 文中列舉的特產有 Brocciu、綿羊與山羊乳酪、coppa、lonzu、Figatelli、香腸、Canistrelli 餅乾和蜂蜜（le miel corse），並未提到果醬（confiture），故為本題答案。\n❌ (A) 原文有「les fromages de brebis et chèvre」（綿羊與山羊乳酪）。\n❌ (B) 原文有「saucissons corses au goût si particulier」（風味獨特的科西嘉香腸）。\n❌ (C) 原文有「sans oublier les Canistrelli」（還有 Canistrelli 餅乾）。\n📚 出處：法語閱讀測驗（細節比對：科西嘉特產 spécialités culinaires）"
   }
  ]

@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "王太太平時服用Mercilon®（ethinylestradiol and desogestrel）避孕，上個月因感冒引發急性中耳炎。依序回答下列三題。下列何者為治療其急性中耳炎之首選？",
+   "q": "王太太平時服用Mercilon®（ethinylestradiol and desogestrel）避孕，上個月因感冒引發急性中耳炎。依序回答下列三題。\n下列何者為治療其急性中耳炎之首選？",
    "o": [
     "ibuprofen",
     "amoxicillin",

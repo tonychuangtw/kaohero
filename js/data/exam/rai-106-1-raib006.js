@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式會輸出那個整數？#include<stdio.h>#include<stdlib.h>void main(){int list[]={11,55,77,9,2,13};int Y=list[0];for (int n =1; n< 6; n++){ if (list[n] > Y)Y= list[n];}printf(\"%d\",Y );}",
+   "q": "下列 C 程式會輸出那個整數？\n#include<stdio.h>\n#include<stdlib.h>\nvoid main(){\n  int list[]={11,55,77,9,2,13};\n  int Y=list[0];\n  for (int n =1; n< 6; n++)\n  { if (list[n] > Y)\n       Y= list[n];\n  }\n  printf(\"%d\",Y );\n}",
    "o": [
     "2",
     "11",
@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "請研判此 C 語言程式碼在執行後所顯示的結果為何者？#include<stdio.h>#define A(x) B(x)+1int B(int n){return n+2;}int main() {int c=3;printf(\"Output=%d\\n\",A(c)); return 0;}",
+   "q": "請研判此 C 語言程式碼在執行後所顯示的結果為何者？\n#include<stdio.h>\n#define A(x) B(x)+1\nint B(int n){\n   return n+2;\n}\nint main() {\n   int c=3;\n   printf(\"Output=%d\\n\",A(c));\n   return 0;\n}",
    "o": [
     "Output=3",
     "Output=4",
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式的輸出為何？void swap(int a,int b,int *c,int *d){int temp=a;a=b;b=temp;temp=*c;*c=*d;*d=temp;}int main(){int i=1,j=2,m=3,n=4;swap(i,j,&m,&n);printf(\"%d %d %d %d\",i,j,m,n); return 0;}",
+   "q": "執行下列 C 程式的輸出為何？\nvoid swap(int a,int b,int *c,int *d)\n{\n  int temp=a;\n  a=b;\n  b=temp;\n  temp=*c;\n  *c=*d;\n  *d=temp;\n}\nint main()\n{\n  int i=1,j=2,m=3,n=4;\n  swap(i,j,&m,&n);\n  printf(\"%d %d %d %d\",i,j,m,n);\n  return 0;\n}",
    "o": [
     "2143",
     "1243",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {int m=0;for(int i=0;i<5;i++){for(int j=0;j<5;j++){m=m+i+j;}}cout<< m <<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main( ) {\n    int m=0;\n    for(int i=0;i<5;i++){\n        for(int j=0;j<5;j++){\n             m=m+i+j;\n        }\n    }\n    cout<< m <<endl;\n    return 0;\n}",
    "o": [
     "60",
     "75",
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {int A[3][4]={1,2,3,4,5,6,7,8,9,10,11,12};int (*pp)[4]=A;int *p;p=*(pp+1)+2;cout<< *p <<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main( ) {\n    int A[3][4]={1,2,3,4,5,6,7,8,9,10,11,12};\n    int (*pp)[4]=A;\n    int *p;\n    p=*(pp+1)+2;\n    cout<< *p <<endl;\n    return 0;\n}",
    "o": [
     "4",
     "5",

@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p026'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C 語言撰寫的程式執行後產生的輸出為何？#include<stdio.h>void swap(int lhs, int rhs) {int tmp;tmp = lhs;lhs = rhs;rhs = tmp;}int main() {int a = 10, b = 20;swap(a, b);printf(\"%d %d\", a, b);return 0;}",
+   "q": "下列以 C 語言撰寫的程式執行後產生的輸出為何？\n#include<stdio.h>\nvoid swap(int lhs, int rhs) {\n    int tmp;\n    tmp = lhs;\n    lhs = rhs;\n    rhs = tmp;\n}\nint main() {\n    int a = 10, b = 20;\n    swap(a, b);\n    printf(\"%d %d\", a, b);\n    return 0;\n}",
    "o": [
     "20 10",
     "10 20",
@@ -334,7 +334,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p026'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式執行後的結果為何？char s1[10]=\"abc\",s2[10]=\"abc\",s3[10]=\"def\";if (s1==s2)printf(\"string1 and string2 are the same\\n\");elseprintf(\"string1 and string2 are different\\n\");if (s1==s3)printf(\"string1 and string3 are the same\");elseprintf(\"string1 and string3 are different\");",
+   "q": "下列 C 程式執行後的結果為何？\nchar s1[10]=\"abc\",s2[10]=\"abc\",s3[10]=\"def\";\nif (s1==s2)\n  printf(\"string1 and string2 are the same\\n\");\nelse\n  printf(\"string1 and string2 are different\\n\");\nif (s1==s3)\n  printf(\"string1 and string3 are the same\");\nelse\n  printf(\"string1 and string3 are different\");",
    "o": [
     "string1 and string2 are the same string1 and string3 are the same",
     "string1 and string2 are the same string1 and string3 are different",
@@ -362,7 +362,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p026'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "假設在 C 程式中設定變數 x=5、 y=6 和 z=2，請問下列五個 if 條件式為真（true）的一共有幾項？if (y == 4) { }if (y>=8 && z>1) { }if (x == z+2 || y>z) { }if (z = 2) { }if (z) { }",
+   "q": "假設在 C 程式中設定變數 x=5、 y=6 和 z=2，請問下列五個 if 條件式為真（true）的一共有幾項？if (y == 4) { }\nif (y>=8 && z>1) { }\nif (x == z+2 || y>z) { }\nif (z = 2) { }\nif (z) { }",
    "o": [
     "2",
     "3",
@@ -404,7 +404,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p026'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式後，產生的輸出為何？#include <stdio.h>int main( void ){int a[10]={0},i; a[0]=0;for( i=0; i<10; i++){a[i+1]=a[i]+i*3;if(a[i]<10)continue;printf(\"%d \",a[i]);}return 0;}",
+   "q": "執行下列 C 程式後，產生的輸出為何？\n#include <stdio.h>\nint main( void ){\n   int a[10]={0},i; a[0]=0;\n   for( i=0; i<10; i++){\n      a[i+1]=a[i]+i*3;\n      if(a[i]<10)\n         continue;\n      printf(\"%d \",a[i]);\n   }\n   return 0;\n}",
    "o": [
     "0 0 3 9 18 30 45 63 84 108",
     "18 30 45 63 84 108",
@@ -446,7 +446,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p026'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C 語言撰寫的程式執行後的結果為何？#include<stdio.h>int a = 1, b = 2, c = 3;void swap(int *a, int *b){int temp;temp = *a; *a = *b; *b = temp;}int main(){swap(&a, &b); swap(&b, &c); printf(\"a = %d, b = %d, c = %d\\n\", a, b, c);}",
+   "q": "下列以 C 語言撰寫的程式執行後的結果為何？\n#include<stdio.h>\nint a = 1, b = 2, c = 3;\nvoid swap(int *a, int *b)\n{\n     int temp;\n     temp = *a; *a = *b; *b = temp;\n}\nint main()\n{\n     swap(&a, &b); swap(&b, &c); printf(\"a = %d, b = %d, c = %d\\n\", a, b, c);\n}",
    "o": [
     "a = 1, b = 2, c = 3",
     "a = 2, b = 3, c = 1",
@@ -460,7 +460,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p026'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {int A[10][5];int *p1=&A[7][4];int *p2=&A[5][0];cout<< p1-p2 <<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main( ) {\n     int A[10][5];\n     int *p1=&A[7][4];\n     int *p2=&A[5][0];\n     cout<< p1-p2 <<endl;\n     return 0;\n}",
    "o": [
     "8",
     "10",

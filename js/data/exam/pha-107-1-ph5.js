@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "吳女士56歲，身高165 cm，體重80 kg。4個月前診斷有糖尿病及高血壓。目前使用lisinopril、metformin和conjugated estrogen/ medroxyprogesterone，血壓控制在140～150/90～100 mmHg，HbA1c值6.4%，依序回答下列三題。有關吳女士的治療，下列敘述何者錯誤？",
+   "q": "吳女士56歲，身高165 cm，體重80 kg。4個月前診斷有糖尿病及高血壓。目前使用lisinopril、metformin和conjugated estrogen/ medroxyprogesterone，血壓控制在140～150/90～100 mmHg，HbA1c值6.4%，依序回答下列三題。\n有關吳女士的治療，下列敘述何者錯誤？",
    "o": [
     "應該積極減重",
     "應該停用conjugated estrogen/medroxyprogesterone",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "李女士因慢性腎臟病開始血液透析，她的用藥有：metoprolol、furosemide、calcium carbonate、erythropoietin、ferrous fumarate。三個月以來的血壓值為150～190/85～105 mmHg，此次透析前的血液檢驗：Na 140 mEq/L；K 5.1 mEq/L；Cl 101 mEq/L；phosphate 5.2 mg/dL；Ca 8.6 mg/dL；Hgb 9.0 g/dL；albumin 3 g/dL：且cholesterol與triglyceride偏高。依序回答下列三題。下列處置何者適當？①將metoprolol改為enalapril ②將furosemide改為spironolactone ③加上statin類降血脂藥品 ④輸血",
+   "q": "李女士因慢性腎臟病開始血液透析，她的用藥有：metoprolol、furosemide、calcium carbonate、erythropoietin、ferrous fumarate。三個月以來的血壓值為150～190/85～105 mmHg，此次透析前的血液檢驗：Na 140 mEq/L；K 5.1 mEq/L；Cl 101 mEq/L；phosphate 5.2 mg/dL；Ca 8.6 mg/dL；Hgb 9.0 g/dL；albumin 3 g/dL：且cholesterol與triglyceride偏高。依序回答下列三題。\n下列處置何者適當？①將metoprolol改為enalapril ②將furosemide改為spironolactone ③加上statin類降血脂藥品 ④輸血",
    "o": [
     "①④",
     "①③",
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "宋女士因躁鬱症長期使用鋰鹽，控制良好。近日因頭痛而使用ibuprofen，昨晚出現步態不穩、語意不清、手部顫抖現象而緊急送醫，過程中並未喪失意識。依序回答下列三題。如果推測是鋰鹽中毒，則其藥品血中濃度值最可能為何？",
+   "q": "宋女士因躁鬱症長期使用鋰鹽，控制良好。近日因頭痛而使用ibuprofen，昨晚出現步態不穩、語意不清、手部顫抖現象而緊急送醫，過程中並未喪失意識。依序回答下列三題。\n如果推測是鋰鹽中毒，則其藥品血中濃度值最可能為何？",
    "o": [
     "2 mEq/L",
     "2 µmol/L",

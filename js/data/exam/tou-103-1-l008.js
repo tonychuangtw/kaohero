@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Vas a ir al cine este fin de semana?B: ___________",
+   "q": "A: ¿Vas a ir al cine este fin de semana?\nB: ___________",
    "o": [
     "¡Cuánto tiempo no nos vemos!",
     "He estado una vez.",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "A:¿Por qué sudas?B:_______________",
+   "q": "A:¿Por qué sudas?\nB:_______________",
    "o": [
     "Estoy leyendo un periódico.",
     "He visto la tele.",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "A:Puedo encender la luz?B:_______________",
+   "q": "A:Puedo encender la luz?\nB:_______________",
    "o": [
     "Sí, claro. Súbelo.",
     "Sí, sí. Enciéndela.",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A:Perdona por llegar tarde, pero es que he salido del trabajo a las siete...B :_______________",
+   "q": "A:Perdona por llegar tarde, pero es que he salido del trabajo a las siete...\nB :_______________",
    "o": [
     "¡Bah! No te preocupes.",
     "Lo siento mucho.",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A:Perdone, ¿cuánto cuesta esa blusa?B:_______________",
+   "q": "A:Perdone, ¿cuánto cuesta esa blusa?\nB:_______________",
    "o": [
     "Es de algodón.",
     "Está de moda.",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A:¿Y qué tal el fin de semana?B:___________________",
+   "q": "A:¿Y qué tal el fin de semana?\nB:___________________",
    "o": [
     "¡Vaya! ¡No me digas!",
     "Prefiero ir al cine.",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A:Te voy a contar lo que me pasó ayer, te vas a partir de risa…B:____________________",
+   "q": "A:Te voy a contar lo que me pasó ayer, te vas a partir de risa…\nB:____________________",
    "o": [
     "Espérate que me tengo que poner el cinturón de seguridad.",
     "Cuenta, cuenta, ¡qué divertido!",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A:Alicia está colada por Gonzalo, es evidente. B:________________",
+   "q": "A:Alicia está colada por Gonzalo, es evidente.\nB:________________",
    "o": [
     "Sí, a él también le gusta ella.",
     "¿Y no se aburre?",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Vas a acostarte ya? Si es muy temprano...B: Es que me he levantdo a las seis, he tenido dos exámenes y cuatro horas de clase, ¡estoy hecho de ________!",
+   "q": "A: ¿Vas a acostarte ya? Si es muy temprano...\nB: Es que me he levantdo a las seis, he tenido dos exámenes y cuatro horas de clase, ¡estoy hecho de ________!",
    "o": [
     "tarta",
     "miedo",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A: Y, ¿viste a Antonio? B:Sí, pasó a nuestro lado pero 【se hizo el sueco】.",
+   "q": "A: Y, ¿viste a Antonio?\nB:Sí, pasó a nuestro lado pero 【se hizo el sueco】.",
    "o": [
     "No nos vio.",
     "Hizo como que no nos conocía, no nos saludó.",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "A:¿Has dormido bien? ¡Son las diez y media!B:Pues sí, ¡hoy he dormido como __________!",
+   "q": "A:¿Has dormido bien? ¡Son las diez y media!\nB:Pues sí, ¡hoy he dormido como __________!",
    "o": [
     "un tronco",
     "una pez",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 正確。文章開頭提到亡靈節的慶祝活動在部分地區持續到十一月中（mediados de noviembre），亡靈節（11 月 1、2 日）落在十一月，故選 noviembre。\n❌ (A) 錯誤。「mayo（五月）」與文章中十月、十一月的時程不符。\n❌ (B) 錯誤。「septiembre（九月）」並非亡靈節所在月份。\n❌ (D) 錯誤。「julio（七月）」與文中所述時間完全不符。\n📚 出處：閱讀測驗本文 El Día de los Muertos 時間敘述",
-   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos. Las ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
+   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos.\nLas ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
   },
   {
    "n": 72,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 正確。文章明言「También es costumbre dejar un vaso de agua en el altar... los espíritus tienen sed」，即為解亡靈長途跋涉之渴而放一杯水。\n❌ (A) 錯誤。「el pan de muertos」是亡靈麵包，為供品之一，但非為解渴而放。\n❌ (B) 錯誤。「calaveras de azúcar」是糖骷髏裝飾，與解渴無關。\n❌ (C) 錯誤。「muchas flores」用於裝飾與鋪路，並非解渴之用。\n📚 出處：閱讀測驗本文 El Día de los Muertos 供品敘述",
-   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos. Las ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
+   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos.\nLas ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
   },
   {
    "n": 73,
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 正確。文章首句指出「Los preparativos para el Día de los Muertos empiezan a fines de octubre」，即準備工作始於十月底。\n❌ (A) 錯誤。「a comienzos del año（年初）」與文中所述不符。\n❌ (C) 錯誤。「a mediados de noviembre」是部分地區慶祝活動的結束時間，非準備開始時間。\n❌ (D) 錯誤。「en diciembre（十二月）」文中未提及。\n📚 出處：閱讀測驗本文 El Día de los Muertos 首句",
-   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos. Las ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
+   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos.\nLas ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
   },
   {
    "n": 74,
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 正確。文章最後提到「Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda」，萬壽菊花瓣用來鋪成引導亡靈的路徑。\n❌ (A) 錯誤。花朵雖也裝飾供桌，但題問 cempasúchil 的「功能」，文中特別強調的是引路。\n❌ (C) 錯誤。「para hacer el pan de muertos」並非事實，花不能用來做麵包。\n❌ (D) 錯誤。「para comer con el pan de muertos」與文章內容不符。\n📚 出處：閱讀測驗本文 El Día de los Muertos 花徑敘述",
-   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos. Las ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
+   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos.\nLas ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
   },
   {
    "n": 75,
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 正確。文章指出「En las casas y en edificios públicos se construyen ofrendas que recuerdan a los amigos o familiares fallecidos」，即為追念已故親友。\n❌ (A) 錯誤。「los héroes nacionales（民族英雄）」文中未提。\n❌ (C) 錯誤。「los mártires（烈士）」文中未提。\n❌ (D) 錯誤。「los presidentes（總統）」文中未提。\n📚 出處：閱讀測驗本文 El Día de los Muertos 供桌敘述",
-   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos. Las ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
+   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos.\nLas ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
   },
   {
    "n": 76,

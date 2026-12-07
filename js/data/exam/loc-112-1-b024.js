@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b024'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "將下列兩個 java 程式檔案（Ob1.java, Test.java）編譯後，執行 java Test，輸出為何？Ob1.java 檔案內容如下：public class Ob1{private int x = 3, y = 3;public Ob1(int num){y = 13;}public Ob1(){x = 7;}public void foo(){System.out.print(x+2*y);}}Test.java 檔案內容如下：public class Test{public static void main(String[] args){Ob1 m = new Ob1();m.foo();}}",
+   "q": "將下列兩個 java 程式檔案（Ob1.java, Test.java）編譯後，執行 java Test，輸出為何？\nOb1.java 檔案內容如下：\npublic class Ob1\n{\n private int x = 3, y = 3;\n public Ob1(int num)\n {\n  y = 13;\n }\n public Ob1()\n {\n  x = 7;\n }\n public void foo()\n {\n  System.out.print(x+2*y);\n }\n}\nTest.java 檔案內容如下：\npublic class Test\n{\n public static void main(String[] args)\n {\n     Ob1 m = new Ob1();\n     m.foo();\n }\n}",
    "o": [
     "9",
     "13",

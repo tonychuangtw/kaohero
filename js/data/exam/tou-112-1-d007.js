@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "(Im Hotelzimmer)Tourist: Hier ist Zimmer 815. Ich möchte morgen um 8 Uhr das Frühstück ＿＿＿ Zimmerbestellen.Rezeption: Was möchten Sie haben? Tourist: Ich möchte gern 2 Brötchen, ein gekochtes Ei und Kaffee.",
+   "q": "(Im Hotelzimmer)\nTourist: Hier ist Zimmer 815. Ich möchte morgen um 8 Uhr das Frühstück ＿＿＿ Zimmerbestellen.\nRezeption: Was möchten Sie haben?\nTourist: Ich möchte gern 2 Brötchen, ein gekochtes Ei und Kaffee.",
    "o": [
     "durch das",
     "ans",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "(Am Schalter im Flughafen) Tourist: Ist mein Sitzplatz am ____________ oder am Fenster? Angestellte: Ihr Sitzplatz ist am Fenster.",
+   "q": "(Am Schalter im Flughafen)\nTourist: Ist mein Sitzplatz am ____________ oder am Fenster?\nAngestellte: Ihr Sitzplatz ist am Fenster.",
    "o": [
     "Toilette",
     "Gang",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "(Im Flugzeug)Flugbegleiterin: Was möchten Sie zum Trinken? Tourist: Was für ____________ haben Sie? Flugbegleiterin: Wir haben Kaffee, Tee, Saft, Cola, Bier und Wein. Tourist: Ich hätte gern ein Bier.",
+   "q": "(Im Flugzeug)\nFlugbegleiterin: Was möchten Sie zum Trinken?\nTourist: Was für ____________ haben Sie?\nFlugbegleiterin: Wir haben Kaffee, Tee, Saft, Cola, Bier und Wein.\nTourist: Ich hätte gern ein Bier.",
    "o": [
     "Alkohol",
     "Desserts",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "(Im Flugzeug)Tourist: Entschuldigung! Mir ist schlecht. Haben Sie Medikamente ____________ Luftkrankheit? Flugbegleiterin: Ja. Einen Moment, bitte.",
+   "q": "(Im Flugzeug)\nTourist: Entschuldigung! Mir ist schlecht. Haben Sie Medikamente ____________ Luftkrankheit? Flugbegleiterin: Ja. Einen Moment, bitte.",
    "o": [
     "für",
     "über",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Passkontrolle: Was ist der ____________ Ihrer Reise? Tourist: Urlaubsreise.",
+   "q": "Passkontrolle: Was ist der ____________ Ihrer Reise?\nTourist: Urlaubsreise.",
    "o": [
     "Ziel",
     "Aufenthalt",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Passkontrolle: ____________ bleiben Sie hier? Tourist: 10 Tage.",
+   "q": "Passkontrolle: ____________ bleiben Sie hier?\nTourist: 10 Tage.",
    "o": [
     "Wie lange",
     "Wie viel",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Passkontrolle: Wo werden Sie ____________?Tourist: Im Hotel Metropol.",
+   "q": "Passkontrolle: Wo werden Sie ____________?\nTourist: Im Hotel Metropol.",
    "o": [
     "umsteigen",
     "anstehen",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Ich möchte ein Hotelzimmer für heute Abend buchen. Könnten Sie mir ein nicht zu teures Hotel empfehlen?Touristeninformation: Wie viel möchten Sie ____________?Tourist: Ungefähr 80 Euro für eine Nacht.",
+   "q": "Tourist: Ich möchte ein Hotelzimmer für heute Abend buchen. Könnten Sie mir ein nicht zu teures Hotel empfehlen?\nTouristeninformation: Wie viel möchten Sie ____________?\nTourist: Ungefähr 80 Euro für eine Nacht.",
    "o": [
     "bekommen",
     "wechseln",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Könnten Sie mir ein Hotel mit schönem ____________ empfehlen? Touristeninformation: Ja, kein Problem. Das Hotel Hilton liegt am See. Dort kann man den See sehr gut betrachten.",
+   "q": "Tourist: Könnten Sie mir ein Hotel mit schönem ____________ empfehlen?\nTouristeninformation: Ja, kein Problem. Das Hotel Hilton liegt am See. Dort kann man den See sehr gut betrachten.",
    "o": [
     "Aussicht",
     "Einsicht",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "(An der Hotelrezeption) Tourist: Mein Name ist Julia Chang. Ich habe ein Einzelzimmer reserviert. Rezeption: Ja, wir haben Ihre Reservierung. Könnten Sie bitte dieses Anmeldeformular ________?",
+   "q": "(An der Hotelrezeption)\nTourist: Mein Name ist Julia Chang. Ich habe ein Einzelzimmer reserviert.\nRezeption: Ja, wir haben Ihre Reservierung. Könnten Sie bitte dieses Anmeldeformular ________?",
    "o": [
     "ausfüllen",
     "aufschreiben",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "(An der Hotelrezeption) Tourist: Ich möchte _________. Zimmer 820, Müller. Die Rechnung, bitte! Rezeption: Hier ist Ihre Rechnung. Es macht insgesamt 350 Euro.",
+   "q": "(An der Hotelrezeption)\nTourist: Ich möchte _________. Zimmer 820, Müller. Die Rechnung, bitte!\nRezeption: Hier ist Ihre Rechnung. Es macht insgesamt 350 Euro.",
    "o": [
     "einchecken",
     "eintragen",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "(An der Hotelrezeption) Tourist: Ich glaube, in meiner Rechnung stimmt etwas nicht. Ich habe nichts aus der Minibar genommen.Rezeption: Lassen Sie mich das ____________! Ich bitte um Entschuldigung. Es war ein Fehler.",
+   "q": "(An der Hotelrezeption)\nTourist: Ich glaube, in meiner Rechnung stimmt etwas nicht. Ich habe nichts aus der Minibar genommen.\nRezeption: Lassen Sie mich das ____________! Ich bitte um Entschuldigung. Es war ein Fehler.",
    "o": [
     "reparieren",
     "nachprüfen",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "(Am Telefon)Tourist: Ich möchte für heute Abend um 19 Uhr einen Tisch reservieren. Restaurant: ____________ wie viele Personen, bitte? Tourist: Wir sind 4 Personen.",
+   "q": "(Am Telefon)\nTourist: Ich möchte für heute Abend um 19 Uhr einen Tisch reservieren.\nRestaurant: ____________ wie viele Personen, bitte?\nTourist: Wir sind 4 Personen.",
    "o": [
     "Zu",
     "Um",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)Tourist: Könnten Sie mir einen guten Wein empfehlen? Bedienung: Ich empfehle Ihnen einen Weißwein ____________ den Meeresfrüchten.",
+   "q": "(Im Restaurant)\nTourist: Könnten Sie mir einen guten Wein empfehlen?\nBedienung: Ich empfehle Ihnen einen Weißwein ____________ den Meeresfrüchten.",
    "o": [
     "mit",
     "für",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)Bedienung: Hat es Ihnen geschmeckt? Tourist: Ja, es hat mir sehr gut geschmeckt. Aber es ist mir zu viel, ich kann nicht alles essen. Kann ich das ____________?Bedienung: Ja, selbstverständlich. Einen Moment, bitte.",
+   "q": "(Im Restaurant)\nBedienung: Hat es Ihnen geschmeckt?\nTourist: Ja, es hat mir sehr gut geschmeckt. Aber es ist mir zu viel, ich kann nicht alles essen. Kann ich das ____________?\nBedienung: Ja, selbstverständlich. Einen Moment, bitte.",
    "o": [
     "abräumen",
     "mitnehmen",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)Tourist: Ich bezahle mit Kreditkarte, ____________ inbegriffen. Bedienung: Vielen Dank!",
+   "q": "(Im Restaurant)\nTourist: Ich bezahle mit Kreditkarte, ____________ inbegriffen.\nBedienung: Vielen Dank!",
    "o": [
     "die Rechnung",
     "die Anzahlung",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "(Im Taxi)Taxifahrer: ____________ möchten Sie? Tourist: Bringen Sie mich bitte zu dieser Adresse.",
+   "q": "(Im Taxi)\nTaxifahrer: ____________ möchten Sie?\nTourist: Bringen Sie mich bitte zu dieser Adresse.",
    "o": [
     "Wo",
     "Woher",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Gibt es eine City-Tour hier in der Nähe? Touristeninformation: Ja, Sie können sich bei mir ____________. Ich gebe Ihnen schon mal den Prospekt.",
+   "q": "Tourist: Gibt es eine City-Tour hier in der Nähe?\nTouristeninformation: Ja, Sie können sich bei mir ____________. Ich gebe Ihnen schon mal den Prospekt.",
    "o": [
     "anmelden",
     "unterhalten",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum)Tourist: Ich hätte gern 2 ____________ für Erwachsene, bitte. Angestellte: 12 Euro. Hier sind Ihre Karten.",
+   "q": "(Im Museum)\nTourist: Ich hätte gern 2 ____________ für Erwachsene, bitte.\nAngestellte: 12 Euro. Hier sind Ihre Karten.",
    "o": [
     "Fahrkarten",
     "Visitenkarten",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum)Angestellte: Die Ausstellung befindet sich im Raum 3. Hier ____________ man nicht fotografieren.Tourist: Ja, ich sehe das Verbotsschild.",
+   "q": "(Im Museum)\nAngestellte: Die Ausstellung befindet sich im Raum 3. Hier ____________ man nicht fotografieren.\nTourist: Ja, ich sehe das Verbotsschild.",
    "o": [
     "muss",
     "darf",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museumshop)Tourist: Haben Sie die Postkarten von diesem Maler? Ich interessiere mich sehr ____________seine Kunstwerke.Angestellte: Das ist schön, denn wir haben eine große Auswahl von seinen Postkarten.",
+   "q": "(Im Museumshop)\nTourist: Haben Sie die Postkarten von diesem Maler? Ich interessiere mich sehr ____________seine Kunstwerke.\nAngestellte: Das ist schön, denn wir haben eine große Auswahl von seinen Postkarten.",
    "o": [
     "an",
     "um",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum)Tourist: Gibt es ____________ für Studenten? Angestellte: Ja, wir haben günstige Studentenkarten. Haben Sie Ihren Studentenausweis dabei?",
+   "q": "(Im Museum)\nTourist: Gibt es ____________ für Studenten?\nAngestellte: Ja, wir haben günstige Studentenkarten. Haben Sie Ihren Studentenausweis dabei?",
    "o": [
     "Buchungen",
     "Bestellungen",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Haben Sie einen kostenlosen ____________?Touristeninformation: Ja, hier bitte. Tourist: Ich möchte zum Palastmuseum. Könnten Sie mir auf dieser Karte den Weg zeigen? Touristeninformation: Ja, selbstverständlich.",
+   "q": "Tourist: Haben Sie einen kostenlosen ____________?\nTouristeninformation: Ja, hier bitte.\nTourist: Ich möchte zum Palastmuseum. Könnten Sie mir auf dieser Karte den Weg zeigen? Touristeninformation: Ja, selbstverständlich.",
    "o": [
     "Plan",
     "Zeitplan",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Entschuldigung. Ich suche eine Bank. Gibt es eine Bank in der Nähe? Passant: ____________ der Schillerstraße ist eine Bank. Gehen Sie diese Straße geradeaus weiter, dann sehen Sie die Bank.",
+   "q": "Tourist: Entschuldigung. Ich suche eine Bank. Gibt es eine Bank in der Nähe?\nPassant: ____________ der Schillerstraße ist eine Bank. Gehen Sie diese Straße geradeaus weiter, dann sehen Sie die Bank.",
    "o": [
     "In",
     "Aus",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum)Tourist: ____________ beginnt die Führung? Angestellte: In zwanzig Minuten.",
+   "q": "(Im Museum)\nTourist: ____________ beginnt die Führung?\nAngestellte: In zwanzig Minuten.",
    "o": [
     "Wo",
     "Wie lange",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "(Im Modegeschäft)Julia: ____________ welchem Material ist das Kleid? Verkäuferin: Das ist ein Seidenkleid.",
+   "q": "(Im Modegeschäft)\nJulia: ____________ welchem Material ist das Kleid?\nVerkäuferin: Das ist ein Seidenkleid.",
    "o": [
     "In",
     "Für",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "(Im Modegeschäft)Julia: Das Kleid gefällt mir sehr gut. Aber es ist mir zu teuer. Lassen Sie mir etwas Zeit zum____________.Verkäuferin: Kein Problem.",
+   "q": "(Im Modegeschäft)\nJulia: Das Kleid gefällt mir sehr gut. Aber es ist mir zu teuer. Lassen Sie mir etwas Zeit zum____________.\nVerkäuferin: Kein Problem.",
    "o": [
     "Überlegen",
     "Umdenken",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "(Im Modegeschäft)Julia: Ich nehme die Jacke, die Bluse, das T-Shirt und das Kleid. Wo kann ich das alles bezahlen? Verkäuferin: Kommen Sie bitte mit zur ____________.",
+   "q": "(Im Modegeschäft)\nJulia: Ich nehme die Jacke, die Bluse, das T-Shirt und das Kleid. Wo kann ich das alles bezahlen? Verkäuferin: Kommen Sie bitte mit zur ____________.",
    "o": [
     "Kasse",
     "Umkleidekabine",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "(Im Kaufhaus)Julia: Was ____________ das alles zusammen? Verkäuferin: 330 Euro.",
+   "q": "(Im Kaufhaus)\nJulia: Was ____________ das alles zusammen?\nVerkäuferin: 330 Euro.",
    "o": [
     "hat",
     "kostet",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "(Im Kaufhaus)Julia: Geben Sie einen ____________?Verkäuferin: Ja, im Moment haben wir den Winterschlussverkauf.",
+   "q": "(Im Kaufhaus)\nJulia: Geben Sie einen ____________?\nVerkäuferin: Ja, im Moment haben wir den Winterschlussverkauf.",
    "o": [
     "Quittung",
     "Kassenbon",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "(Im Kaufhaus)Verkäuferin: Sollte die Tischdecke ein Geschenk sein?Julia: Ja, bitte als Geschenk ____________.",
+   "q": "(Im Kaufhaus)\nVerkäuferin: Sollte die Tischdecke ein Geschenk sein?\nJulia: Ja, bitte als Geschenk ____________.",
    "o": [
     "geben",
     "auspacken",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "(Im Kaufhaus)Tourist: Kann ich die Kamera mit dem „Tax Free“ kaufen? Verkäufer: Ja. Hier ist das Formular für die ____________. Haben Sie Ihren Pass dabei?",
+   "q": "(Im Kaufhaus)\nTourist: Kann ich die Kamera mit dem „Tax Free“ kaufen?\nVerkäufer: Ja. Hier ist das Formular für die ____________. Haben Sie Ihren Pass dabei?",
    "o": [
     "Steuererklärung",
     "Gebrauchsanweisung",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "(An der Hotelrezeption) Tourist: Kann ich mit diesem Telefon ins Ausland anrufen? Rezeption: Ja, bitte schön. Tourist: Ich möchte nach Taiwan anrufen. Wie ist die internationale ____________ von Taiwan? Rezeption: 886.",
+   "q": "(An der Hotelrezeption)\nTourist: Kann ich mit diesem Telefon ins Ausland anrufen?\nRezeption: Ja, bitte schön.\nTourist: Ich möchte nach Taiwan anrufen. Wie ist die internationale ____________ von Taiwan? Rezeption: 886.",
    "o": [
     "Auswahl",
     "Vorwahl",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "(Im Hotel)Tourist: In meinem Zimmer wurde eingebrochen! Bitte benachrichtigen Sie _______________!",
+   "q": "(Im Hotel)\nTourist: In meinem Zimmer wurde eingebrochen! Bitte benachrichtigen Sie _______________!",
    "o": [
     "die Feuerwehr",
     "den Notarzt",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "(Auf dem Polizeirevier) Tourist: Meine Tasche wurde gestohlen! Ich möchte den Diebstahl _______________!Polizist: Sind Wertsachen in der Tasche? Tourist: Mein Geldbeutel und mein Pass.",
+   "q": "(Auf dem Polizeirevier)\nTourist: Meine Tasche wurde gestohlen! Ich möchte den Diebstahl _______________!Polizist: Sind Wertsachen in der Tasche?\nTourist: Mein Geldbeutel und mein Pass.",
    "o": [
     "verhindern",
     "begehen",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "(Im Hotel)Tourist: Ich habe Kopfschmerzen und brauche Medikamente. Gibt es in der Nähe eine_______________?",
+   "q": "(Im Hotel)\nTourist: Ich habe Kopfschmerzen und brauche Medikamente. Gibt es in der Nähe eine_______________?",
    "o": [
     "Krankenhaus",
     "Notarzt",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "(Am Bahnhof)Tourist: Ich habe meinen Zug _______________. Wann kommt der nächste Zug nach Tainan?",
+   "q": "(Am Bahnhof)\nTourist: Ich habe meinen Zug _______________. Wann kommt der nächste Zug nach Tainan?",
    "o": [
     "vergessen",
     "verpasst",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "(Im Bus)Tourist: Ich bin im falschen Bus! Lassen Sie mich bitte an der nächsten Haltestelle ___________!",
+   "q": "(Im Bus)\nTourist: Ich bin im falschen Bus! Lassen Sie mich bitte an der nächsten Haltestelle ___________!",
    "o": [
     "einsteigen",
     "aussteigen",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
     "Der Besitzer der Unterkunft war nicht sehr hilfsbereit."
    ],
    "a": 1,
-   "psg": "Besuch im Taroko Nationalpark Der Taroko Nationalpark gehört, wie der Sonne-Mond-See, zu den Highlights von Taiwans Natur [… .] Der Taroko Nationalpark besteht hauptsächlich aus einer metertiefen Schlucht mit einem türkisfarbenen Fluss in der Mitte und beeindruckenden Felsformationen am Rand. […] Der Taroko Nationalpark ist der zweite Stopp nach Taipeh in Taiwan auf unserer dreiwöchigen Rundreise durch Taiwan. Wenn du dir den Taroko Nationalpark ansehen möchtest, solltest du in Hualien übernachten. Der Ort ist nur etwa 20 Minuten vom Eingang des Nationalparks entfernt und bietet einige sehr schöne Unterkünfte. Außerdem ist es von dort nicht weit zum Meer [… .] Unsere Unterkunft ist hell und sauber […] und der Besitzer ist super, super nett! Er kann zwar nicht so gut Englisch (wie übrigens die meisten Taiwanesen), aber er ist unglaublich bemüht, uns viele Tipps zu geben. […] Hey und übrigens: Er hat eine Bohnen- Kaffeemaschine, die jeder Gast unbegrenzt benutzen kann für traumhaft guten Kaffee! Eine Seltenheit in Asien. Um im Taroko Nationalpark herumzufahren, gibt es verschiedene Möglichkeiten. [Der Taroko Shuttle- Bus] fährt jede Stunde von Hualien bis zum Park und hält innerhalb des Parks an allen bekannteren Wanderwegen. Die Tickets kaufst du in Hualien am Bus Terminal (orangenes Gebäude rechts vom Bahnhof). Du kannst entweder ein 1-Tages-Pass kaufen 250,00 TWD (ca. 7,38 Euro) oder einen 2-Tages- Pass 400,00 TWD (ca. 11,81 Euro). Mit beiden Pässen kannst du so oft ein- und aussteigen, wie du möchtest. Alternativ kannst du den Bus auch mit der EasyCard zahlen […]. Damit kostet die Fahrt zum Park 120,00 TWD (ca. 3,54 Euro).",
+   "psg": "Besuch im Taroko Nationalpark Der Taroko Nationalpark gehört, wie der Sonne-Mond-See, zu den Highlights von Taiwans Natur [… .] Der Taroko Nationalpark besteht hauptsächlich aus einer metertiefen Schlucht mit einem türkisfarbenen Fluss in der Mitte und beeindruckenden Felsformationen am Rand. […] Der Taroko Nationalpark ist der zweite Stopp nach Taipeh in Taiwan auf unserer dreiwöchigen Rundreise durch Taiwan.\nWenn du dir den Taroko Nationalpark ansehen möchtest, solltest du in Hualien übernachten. Der Ort ist nur etwa 20 Minuten vom Eingang des Nationalparks entfernt und bietet einige sehr schöne Unterkünfte. Außerdem ist es von dort nicht weit zum Meer [… .] Unsere Unterkunft ist hell und sauber […] und der Besitzer ist super, super nett! Er kann zwar nicht so gut Englisch (wie übrigens die meisten Taiwanesen), aber er ist unglaublich bemüht, uns viele Tipps zu geben. […] Hey und übrigens: Er hat eine Bohnen- Kaffeemaschine, die jeder Gast unbegrenzt benutzen kann für traumhaft guten Kaffee! Eine Seltenheit in Asien.\nUm im Taroko Nationalpark herumzufahren, gibt es verschiedene Möglichkeiten. [Der Taroko Shuttle- Bus] fährt jede Stunde von Hualien bis zum Park und hält innerhalb des Parks an allen bekannteren Wanderwegen. Die Tickets kaufst du in Hualien am Bus Terminal (orangenes Gebäude rechts vom Bahnhof). Du kannst entweder ein 1-Tages-Pass kaufen 250,00 TWD (ca. 7,38 Euro) oder einen 2-Tages- Pass 400,00 TWD (ca. 11,81 Euro). Mit beiden Pässen kannst du so oft ein- und aussteigen, wie du möchtest. Alternativ kannst du den Bus auch mit der EasyCard zahlen […]. Damit kostet die Fahrt zum Park 120,00 TWD (ca. 3,54 Euro).",
    "exp": "✅ (B) 文中說太魯閣主要是一道深谷，中間有「türkisfarbenen Fluss」（碧綠色河流），兩旁有「beeindruckenden Felsformationen」（令人印象深刻的岩層），可見作者覺得峽谷很壯觀。\n❌ (A) 文中只說太魯閣「wie der Sonne-Mond-See」（和日月潭一樣）是台灣自然景觀的亮點，並沒有說日月潭位在太魯閣峽谷裡。\n❌ (C) 文中說花蓮有「einige sehr schöne Unterkünfte」（幾家很棒的住宿），作者的住處也「hell und sauber」（明亮乾淨），與「沒有整潔的住宿」相反。\n❌ (D) 文中說民宿主人「unglaublich bemüht, uns viele Tipps zu geben」（非常熱心地提供許多建議），並不是不肯幫忙。\n📚 出處：德語閱讀測驗：細節理解（太魯閣國家公園遊記）"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
     "mehr als 60 TWD teurer als"
    ],
    "a": 3,
-   "psg": "Besuch im Taroko Nationalpark Der Taroko Nationalpark gehört, wie der Sonne-Mond-See, zu den Highlights von Taiwans Natur [… .] Der Taroko Nationalpark besteht hauptsächlich aus einer metertiefen Schlucht mit einem türkisfarbenen Fluss in der Mitte und beeindruckenden Felsformationen am Rand. […] Der Taroko Nationalpark ist der zweite Stopp nach Taipeh in Taiwan auf unserer dreiwöchigen Rundreise durch Taiwan. Wenn du dir den Taroko Nationalpark ansehen möchtest, solltest du in Hualien übernachten. Der Ort ist nur etwa 20 Minuten vom Eingang des Nationalparks entfernt und bietet einige sehr schöne Unterkünfte. Außerdem ist es von dort nicht weit zum Meer [… .] Unsere Unterkunft ist hell und sauber […] und der Besitzer ist super, super nett! Er kann zwar nicht so gut Englisch (wie übrigens die meisten Taiwanesen), aber er ist unglaublich bemüht, uns viele Tipps zu geben. […] Hey und übrigens: Er hat eine Bohnen- Kaffeemaschine, die jeder Gast unbegrenzt benutzen kann für traumhaft guten Kaffee! Eine Seltenheit in Asien. Um im Taroko Nationalpark herumzufahren, gibt es verschiedene Möglichkeiten. [Der Taroko Shuttle- Bus] fährt jede Stunde von Hualien bis zum Park und hält innerhalb des Parks an allen bekannteren Wanderwegen. Die Tickets kaufst du in Hualien am Bus Terminal (orangenes Gebäude rechts vom Bahnhof). Du kannst entweder ein 1-Tages-Pass kaufen 250,00 TWD (ca. 7,38 Euro) oder einen 2-Tages- Pass 400,00 TWD (ca. 11,81 Euro). Mit beiden Pässen kannst du so oft ein- und aussteigen, wie du möchtest. Alternativ kannst du den Bus auch mit der EasyCard zahlen […]. Damit kostet die Fahrt zum Park 120,00 TWD (ca. 3,54 Euro).",
+   "psg": "Besuch im Taroko Nationalpark Der Taroko Nationalpark gehört, wie der Sonne-Mond-See, zu den Highlights von Taiwans Natur [… .] Der Taroko Nationalpark besteht hauptsächlich aus einer metertiefen Schlucht mit einem türkisfarbenen Fluss in der Mitte und beeindruckenden Felsformationen am Rand. […] Der Taroko Nationalpark ist der zweite Stopp nach Taipeh in Taiwan auf unserer dreiwöchigen Rundreise durch Taiwan.\nWenn du dir den Taroko Nationalpark ansehen möchtest, solltest du in Hualien übernachten. Der Ort ist nur etwa 20 Minuten vom Eingang des Nationalparks entfernt und bietet einige sehr schöne Unterkünfte. Außerdem ist es von dort nicht weit zum Meer [… .] Unsere Unterkunft ist hell und sauber […] und der Besitzer ist super, super nett! Er kann zwar nicht so gut Englisch (wie übrigens die meisten Taiwanesen), aber er ist unglaublich bemüht, uns viele Tipps zu geben. […] Hey und übrigens: Er hat eine Bohnen- Kaffeemaschine, die jeder Gast unbegrenzt benutzen kann für traumhaft guten Kaffee! Eine Seltenheit in Asien.\nUm im Taroko Nationalpark herumzufahren, gibt es verschiedene Möglichkeiten. [Der Taroko Shuttle- Bus] fährt jede Stunde von Hualien bis zum Park und hält innerhalb des Parks an allen bekannteren Wanderwegen. Die Tickets kaufst du in Hualien am Bus Terminal (orangenes Gebäude rechts vom Bahnhof). Du kannst entweder ein 1-Tages-Pass kaufen 250,00 TWD (ca. 7,38 Euro) oder einen 2-Tages- Pass 400,00 TWD (ca. 11,81 Euro). Mit beiden Pässen kannst du so oft ein- und aussteigen, wie du möchtest. Alternativ kannst du den Bus auch mit der EasyCard zahlen […]. Damit kostet die Fahrt zum Park 120,00 TWD (ca. 3,54 Euro).",
    "exp": "✅ (D) 用 EasyCard 搭到園區一趟 120 TWD，四趟 120×4＝480 TWD；兩日券 400 TWD。480－400＝80 TWD，所以用 EasyCard 比兩日券「mehr als 60 TWD teurer」（貴了超過 60 TWD）。\n❌ (A) 「genauso teuer wie」（一樣貴）不對，兩者相差 80 TWD。\n❌ (B) 「60 TWD teurer als」（貴 60 TWD）不對，實際差額是 80 TWD。\n❌ (C) 「billiger als」（比較便宜）方向相反，EasyCard 四趟反而較貴。\n📚 出處：德語閱讀測驗：數字資訊與比較級（teurer als／billiger als）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
     "Bevor sie nach Hualien fuhr, war die Autorin in Taipeh."
    ],
    "a": 2,
-   "psg": "Besuch im Taroko Nationalpark Der Taroko Nationalpark gehört, wie der Sonne-Mond-See, zu den Highlights von Taiwans Natur [… .] Der Taroko Nationalpark besteht hauptsächlich aus einer metertiefen Schlucht mit einem türkisfarbenen Fluss in der Mitte und beeindruckenden Felsformationen am Rand. […] Der Taroko Nationalpark ist der zweite Stopp nach Taipeh in Taiwan auf unserer dreiwöchigen Rundreise durch Taiwan. Wenn du dir den Taroko Nationalpark ansehen möchtest, solltest du in Hualien übernachten. Der Ort ist nur etwa 20 Minuten vom Eingang des Nationalparks entfernt und bietet einige sehr schöne Unterkünfte. Außerdem ist es von dort nicht weit zum Meer [… .] Unsere Unterkunft ist hell und sauber […] und der Besitzer ist super, super nett! Er kann zwar nicht so gut Englisch (wie übrigens die meisten Taiwanesen), aber er ist unglaublich bemüht, uns viele Tipps zu geben. […] Hey und übrigens: Er hat eine Bohnen- Kaffeemaschine, die jeder Gast unbegrenzt benutzen kann für traumhaft guten Kaffee! Eine Seltenheit in Asien. Um im Taroko Nationalpark herumzufahren, gibt es verschiedene Möglichkeiten. [Der Taroko Shuttle- Bus] fährt jede Stunde von Hualien bis zum Park und hält innerhalb des Parks an allen bekannteren Wanderwegen. Die Tickets kaufst du in Hualien am Bus Terminal (orangenes Gebäude rechts vom Bahnhof). Du kannst entweder ein 1-Tages-Pass kaufen 250,00 TWD (ca. 7,38 Euro) oder einen 2-Tages- Pass 400,00 TWD (ca. 11,81 Euro). Mit beiden Pässen kannst du so oft ein- und aussteigen, wie du möchtest. Alternativ kannst du den Bus auch mit der EasyCard zahlen […]. Damit kostet die Fahrt zum Park 120,00 TWD (ca. 3,54 Euro).",
+   "psg": "Besuch im Taroko Nationalpark Der Taroko Nationalpark gehört, wie der Sonne-Mond-See, zu den Highlights von Taiwans Natur [… .] Der Taroko Nationalpark besteht hauptsächlich aus einer metertiefen Schlucht mit einem türkisfarbenen Fluss in der Mitte und beeindruckenden Felsformationen am Rand. […] Der Taroko Nationalpark ist der zweite Stopp nach Taipeh in Taiwan auf unserer dreiwöchigen Rundreise durch Taiwan.\nWenn du dir den Taroko Nationalpark ansehen möchtest, solltest du in Hualien übernachten. Der Ort ist nur etwa 20 Minuten vom Eingang des Nationalparks entfernt und bietet einige sehr schöne Unterkünfte. Außerdem ist es von dort nicht weit zum Meer [… .] Unsere Unterkunft ist hell und sauber […] und der Besitzer ist super, super nett! Er kann zwar nicht so gut Englisch (wie übrigens die meisten Taiwanesen), aber er ist unglaublich bemüht, uns viele Tipps zu geben. […] Hey und übrigens: Er hat eine Bohnen- Kaffeemaschine, die jeder Gast unbegrenzt benutzen kann für traumhaft guten Kaffee! Eine Seltenheit in Asien.\nUm im Taroko Nationalpark herumzufahren, gibt es verschiedene Möglichkeiten. [Der Taroko Shuttle- Bus] fährt jede Stunde von Hualien bis zum Park und hält innerhalb des Parks an allen bekannteren Wanderwegen. Die Tickets kaufst du in Hualien am Bus Terminal (orangenes Gebäude rechts vom Bahnhof). Du kannst entweder ein 1-Tages-Pass kaufen 250,00 TWD (ca. 7,38 Euro) oder einen 2-Tages- Pass 400,00 TWD (ca. 11,81 Euro). Mit beiden Pässen kannst du so oft ein- und aussteigen, wie du möchtest. Alternativ kannst du den Bus auch mit der EasyCard zahlen […]. Damit kostet die Fahrt zum Park 120,00 TWD (ca. 3,54 Euro).",
    "exp": "✅ (C) 題目問「哪一項不正確」。文中說民宿主人英語不太好，並補充「wie übrigens die meisten Taiwanesen」（順帶一提，大多數台灣人也一樣），所以「大多數台灣人英語流利」與原文不符。\n❌ (A) 文中提到「unserer dreiwöchigen Rundreise durch Taiwan」（三週的台灣環島旅行），敘述正確。\n❌ (B) 文中說從花蓮「nicht weit zum Meer」（離海不遠），花蓮靠海，敘述正確。\n❌ (D) 文中說太魯閣是「der zweite Stopp nach Taipeh」（繼台北之後的第二站），作者先去過台北，敘述正確。\n📚 出處：德語閱讀測驗：細節理解與否定題（stimmt nicht）"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
     "sind orange."
    ],
    "a": 1,
-   "psg": "Besuch im Taroko Nationalpark Der Taroko Nationalpark gehört, wie der Sonne-Mond-See, zu den Highlights von Taiwans Natur [… .] Der Taroko Nationalpark besteht hauptsächlich aus einer metertiefen Schlucht mit einem türkisfarbenen Fluss in der Mitte und beeindruckenden Felsformationen am Rand. […] Der Taroko Nationalpark ist der zweite Stopp nach Taipeh in Taiwan auf unserer dreiwöchigen Rundreise durch Taiwan. Wenn du dir den Taroko Nationalpark ansehen möchtest, solltest du in Hualien übernachten. Der Ort ist nur etwa 20 Minuten vom Eingang des Nationalparks entfernt und bietet einige sehr schöne Unterkünfte. Außerdem ist es von dort nicht weit zum Meer [… .] Unsere Unterkunft ist hell und sauber […] und der Besitzer ist super, super nett! Er kann zwar nicht so gut Englisch (wie übrigens die meisten Taiwanesen), aber er ist unglaublich bemüht, uns viele Tipps zu geben. […] Hey und übrigens: Er hat eine Bohnen- Kaffeemaschine, die jeder Gast unbegrenzt benutzen kann für traumhaft guten Kaffee! Eine Seltenheit in Asien. Um im Taroko Nationalpark herumzufahren, gibt es verschiedene Möglichkeiten. [Der Taroko Shuttle- Bus] fährt jede Stunde von Hualien bis zum Park und hält innerhalb des Parks an allen bekannteren Wanderwegen. Die Tickets kaufst du in Hualien am Bus Terminal (orangenes Gebäude rechts vom Bahnhof). Du kannst entweder ein 1-Tages-Pass kaufen 250,00 TWD (ca. 7,38 Euro) oder einen 2-Tages- Pass 400,00 TWD (ca. 11,81 Euro). Mit beiden Pässen kannst du so oft ein- und aussteigen, wie du möchtest. Alternativ kannst du den Bus auch mit der EasyCard zahlen […]. Damit kostet die Fahrt zum Park 120,00 TWD (ca. 3,54 Euro).",
+   "psg": "Besuch im Taroko Nationalpark Der Taroko Nationalpark gehört, wie der Sonne-Mond-See, zu den Highlights von Taiwans Natur [… .] Der Taroko Nationalpark besteht hauptsächlich aus einer metertiefen Schlucht mit einem türkisfarbenen Fluss in der Mitte und beeindruckenden Felsformationen am Rand. […] Der Taroko Nationalpark ist der zweite Stopp nach Taipeh in Taiwan auf unserer dreiwöchigen Rundreise durch Taiwan.\nWenn du dir den Taroko Nationalpark ansehen möchtest, solltest du in Hualien übernachten. Der Ort ist nur etwa 20 Minuten vom Eingang des Nationalparks entfernt und bietet einige sehr schöne Unterkünfte. Außerdem ist es von dort nicht weit zum Meer [… .] Unsere Unterkunft ist hell und sauber […] und der Besitzer ist super, super nett! Er kann zwar nicht so gut Englisch (wie übrigens die meisten Taiwanesen), aber er ist unglaublich bemüht, uns viele Tipps zu geben. […] Hey und übrigens: Er hat eine Bohnen- Kaffeemaschine, die jeder Gast unbegrenzt benutzen kann für traumhaft guten Kaffee! Eine Seltenheit in Asien.\nUm im Taroko Nationalpark herumzufahren, gibt es verschiedene Möglichkeiten. [Der Taroko Shuttle- Bus] fährt jede Stunde von Hualien bis zum Park und hält innerhalb des Parks an allen bekannteren Wanderwegen. Die Tickets kaufst du in Hualien am Bus Terminal (orangenes Gebäude rechts vom Bahnhof). Du kannst entweder ein 1-Tages-Pass kaufen 250,00 TWD (ca. 7,38 Euro) oder einen 2-Tages- Pass 400,00 TWD (ca. 11,81 Euro). Mit beiden Pässen kannst du so oft ein- und aussteigen, wie du möchtest. Alternativ kannst du den Bus auch mit der EasyCard zahlen […]. Damit kostet die Fahrt zum Park 120,00 TWD (ca. 3,54 Euro).",
    "exp": "✅ (B) 文中說持一日券或兩日券都能「so oft ein- und aussteigen, wie du möchtest」（想上下車幾次都可以），所以兩日券就是兩天內無限次搭乘。\n❌ (A) 文中說車票在花蓮「am Bus Terminal」（公車總站）購買，沒有說只能線上買。\n❌ (C) 兩日券每張約 11.81 歐元，兩人約 23.62 歐元，超過 20 歐元。\n❌ (D) 文中「orangenes Gebäude」（橘色建築）指的是售票的公車總站，不是車票本身是橘色。\n📚 出處：德語閱讀測驗：細節理解（交通票券資訊）"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
     "Im Taroko-Nationalpark gibt es nur Felsformationen und kein Wasser."
    ],
    "a": 1,
-   "psg": "Besuch im Taroko Nationalpark Der Taroko Nationalpark gehört, wie der Sonne-Mond-See, zu den Highlights von Taiwans Natur [… .] Der Taroko Nationalpark besteht hauptsächlich aus einer metertiefen Schlucht mit einem türkisfarbenen Fluss in der Mitte und beeindruckenden Felsformationen am Rand. […] Der Taroko Nationalpark ist der zweite Stopp nach Taipeh in Taiwan auf unserer dreiwöchigen Rundreise durch Taiwan. Wenn du dir den Taroko Nationalpark ansehen möchtest, solltest du in Hualien übernachten. Der Ort ist nur etwa 20 Minuten vom Eingang des Nationalparks entfernt und bietet einige sehr schöne Unterkünfte. Außerdem ist es von dort nicht weit zum Meer [… .] Unsere Unterkunft ist hell und sauber […] und der Besitzer ist super, super nett! Er kann zwar nicht so gut Englisch (wie übrigens die meisten Taiwanesen), aber er ist unglaublich bemüht, uns viele Tipps zu geben. […] Hey und übrigens: Er hat eine Bohnen- Kaffeemaschine, die jeder Gast unbegrenzt benutzen kann für traumhaft guten Kaffee! Eine Seltenheit in Asien. Um im Taroko Nationalpark herumzufahren, gibt es verschiedene Möglichkeiten. [Der Taroko Shuttle- Bus] fährt jede Stunde von Hualien bis zum Park und hält innerhalb des Parks an allen bekannteren Wanderwegen. Die Tickets kaufst du in Hualien am Bus Terminal (orangenes Gebäude rechts vom Bahnhof). Du kannst entweder ein 1-Tages-Pass kaufen 250,00 TWD (ca. 7,38 Euro) oder einen 2-Tages- Pass 400,00 TWD (ca. 11,81 Euro). Mit beiden Pässen kannst du so oft ein- und aussteigen, wie du möchtest. Alternativ kannst du den Bus auch mit der EasyCard zahlen […]. Damit kostet die Fahrt zum Park 120,00 TWD (ca. 3,54 Euro).",
+   "psg": "Besuch im Taroko Nationalpark Der Taroko Nationalpark gehört, wie der Sonne-Mond-See, zu den Highlights von Taiwans Natur [… .] Der Taroko Nationalpark besteht hauptsächlich aus einer metertiefen Schlucht mit einem türkisfarbenen Fluss in der Mitte und beeindruckenden Felsformationen am Rand. […] Der Taroko Nationalpark ist der zweite Stopp nach Taipeh in Taiwan auf unserer dreiwöchigen Rundreise durch Taiwan.\nWenn du dir den Taroko Nationalpark ansehen möchtest, solltest du in Hualien übernachten. Der Ort ist nur etwa 20 Minuten vom Eingang des Nationalparks entfernt und bietet einige sehr schöne Unterkünfte. Außerdem ist es von dort nicht weit zum Meer [… .] Unsere Unterkunft ist hell und sauber […] und der Besitzer ist super, super nett! Er kann zwar nicht so gut Englisch (wie übrigens die meisten Taiwanesen), aber er ist unglaublich bemüht, uns viele Tipps zu geben. […] Hey und übrigens: Er hat eine Bohnen- Kaffeemaschine, die jeder Gast unbegrenzt benutzen kann für traumhaft guten Kaffee! Eine Seltenheit in Asien.\nUm im Taroko Nationalpark herumzufahren, gibt es verschiedene Möglichkeiten. [Der Taroko Shuttle- Bus] fährt jede Stunde von Hualien bis zum Park und hält innerhalb des Parks an allen bekannteren Wanderwegen. Die Tickets kaufst du in Hualien am Bus Terminal (orangenes Gebäude rechts vom Bahnhof). Du kannst entweder ein 1-Tages-Pass kaufen 250,00 TWD (ca. 7,38 Euro) oder einen 2-Tages- Pass 400,00 TWD (ca. 11,81 Euro). Mit beiden Pässen kannst du so oft ein- und aussteigen, wie du möchtest. Alternativ kannst du den Bus auch mit der EasyCard zahlen […]. Damit kostet die Fahrt zum Park 120,00 TWD (ca. 3,54 Euro).",
    "exp": "✅ (B) 文中說太魯閣接駁車「fährt jede Stunde von Hualien bis zum Park」（每小時一班從花蓮開往園區），「stündlich」就是「每小時」的意思。\n❌ (A) 文中說可無限使用的咖啡豆咖啡機是「Eine Seltenheit in Asien」（在亞洲很少見），與「很普遍」相反。\n❌ (C) 文中說花蓮離園區入口只有約 20 分鐘，「一小時」是發車間隔，不是車程。\n❌ (D) 文中說峽谷中間有一條「türkisfarbenen Fluss」（碧綠色河流），並非沒有水。\n📚 出處：德語閱讀測驗：細節理解（jede Stunde＝stündlich 的同義轉換）"
   },
   {
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
     "Fassung"
    ],
    "a": 1,
-   "psg": "Monat der Geister Der Geistermonat ist sehr bedeutend in Taiwan, weil die Menschen sehr viel Wert auf die （76） ihrer Vorfahren legen und auch der Geistermonat ist ein Beispiel dafür, wie tief die Ahnenverehrung im Brauchtum der Taiwaner*innen verankert ist. Der Geistermonat fällt auf den siebten Monat des chinesischen Mondkalenders, d.h. zwischen August und September nach dem gregorianischen Kalender. Im Unterschied zum Ahnengedenkfest, bei dem die lebenden （77） ihren verstorbenen Vorfahren huldigen, besuchen während des Geistermonats die Verstorbenen die Lebenden. Am ersten Tag des Monats wird die Tür der Unterwelt geöffnet, und die Geister können einen Monat lang in der Welt der Lebenden bleiben und es sich gut gehen lassen. Der Geistermonat und das Geisterfest sind ein sehr wichtiger Teil von Taiwans traditionellen Bräuchen. Anhänger des Buddhismus und des Taoismus glauben, dass der Tod nicht das Ende ist, sondern dass man nach dem Tod auf andere Art im Jenseits weiterlebt. Die Geister und unsere Vorfahren können während des Geistermonats die irdische Welt besuchen. Am 15. Tag des Geistermonats finden große Opferfeste, auf Chinesisch als „Zhongyuan Pudu“bekannt, in den Tempeln des ganzen Landes statt. Man bereitet viele （78） vor, wie zum Beispiel Früchte und die „drei Tiere“. Darunter versteht man Schweinefleischstücke mit Haut, ein ganzes Huhn und einen ganzen Fisch. Man verbrennt auch Papiergeld für die Geister, damit diese im Jenseits ein gutes Leben mit ausreichenden Mitteln führen können. Darüber hinaus setzt man Lampions in der Form von Häusern auf das Wasser und verbrennt sie. Das Ziel des Geisterfests ist es, die Geister zu bewirten und zu befriedigen, so dass sie niemanden belästigen oder sogar jemanden ins Reich der Toten holen.",
+   "psg": "Monat der Geister Der Geistermonat ist sehr bedeutend in Taiwan, weil die Menschen sehr viel Wert auf die （76） ihrer Vorfahren legen und auch der Geistermonat ist ein Beispiel dafür, wie tief die Ahnenverehrung im Brauchtum der Taiwaner*innen verankert ist. Der Geistermonat fällt auf den siebten Monat des chinesischen Mondkalenders, d.h. zwischen August und September nach dem gregorianischen Kalender. Im Unterschied zum Ahnengedenkfest, bei dem die lebenden （77） ihren verstorbenen Vorfahren huldigen, besuchen während des Geistermonats die Verstorbenen die Lebenden. Am ersten Tag des Monats wird die Tür der Unterwelt geöffnet, und die Geister können einen Monat lang in der Welt der Lebenden bleiben und es sich gut gehen lassen. Der Geistermonat und das Geisterfest sind ein sehr wichtiger Teil von Taiwans traditionellen Bräuchen. Anhänger des Buddhismus und des Taoismus glauben, dass der Tod nicht das Ende ist, sondern dass man nach dem Tod auf andere Art im Jenseits weiterlebt. Die Geister und unsere Vorfahren können während des Geistermonats die irdische Welt besuchen.\nAm 15. Tag des Geistermonats finden große Opferfeste, auf Chinesisch als „Zhongyuan Pudu“bekannt, in den Tempeln des ganzen Landes statt. Man bereitet viele （78） vor, wie zum Beispiel Früchte und die „drei Tiere“. Darunter versteht man Schweinefleischstücke mit Haut, ein ganzes Huhn und einen ganzen Fisch. Man verbrennt auch Papiergeld für die Geister, damit diese im Jenseits ein gutes Leben mit ausreichenden Mitteln führen können. Darüber hinaus setzt man Lampions in der Form von Häusern auf das Wasser und verbrennt sie. Das Ziel des Geisterfests ist es, die Geister zu bewirten und zu befriedigen, so dass sie niemanden belästigen oder sogar jemanden ins Reich der Toten holen.",
    "exp": "✅ (B) 「Wert auf die Ehrung ihrer Vorfahren legen」意為「重視對祖先的尊崇」，與後文「Ahnenverehrung」（祭祖、敬祖）呼應。「Ehrung」是「尊敬、表彰」。\n❌ (A) 「Meinung」是「意見、看法」，「重視祖先的意見」與下文祭祖的脈絡不合。\n❌ (C) 「Ahnung」是「預感、概念」，與 Ahnen（祖先）字形相近但意思無關，是干擾選項。\n❌ (D) 「Fassung」是「鎮定」或「版本、框架」，放在這裡語意不通。\n📚 出處：德語克漏字：名詞詞彙辨析（Ehrung／Ahnung／Fassung）"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
     "Pilger"
    ],
    "a": 2,
-   "psg": "Monat der Geister Der Geistermonat ist sehr bedeutend in Taiwan, weil die Menschen sehr viel Wert auf die （76） ihrer Vorfahren legen und auch der Geistermonat ist ein Beispiel dafür, wie tief die Ahnenverehrung im Brauchtum der Taiwaner*innen verankert ist. Der Geistermonat fällt auf den siebten Monat des chinesischen Mondkalenders, d.h. zwischen August und September nach dem gregorianischen Kalender. Im Unterschied zum Ahnengedenkfest, bei dem die lebenden （77） ihren verstorbenen Vorfahren huldigen, besuchen während des Geistermonats die Verstorbenen die Lebenden. Am ersten Tag des Monats wird die Tür der Unterwelt geöffnet, und die Geister können einen Monat lang in der Welt der Lebenden bleiben und es sich gut gehen lassen. Der Geistermonat und das Geisterfest sind ein sehr wichtiger Teil von Taiwans traditionellen Bräuchen. Anhänger des Buddhismus und des Taoismus glauben, dass der Tod nicht das Ende ist, sondern dass man nach dem Tod auf andere Art im Jenseits weiterlebt. Die Geister und unsere Vorfahren können während des Geistermonats die irdische Welt besuchen. Am 15. Tag des Geistermonats finden große Opferfeste, auf Chinesisch als „Zhongyuan Pudu“bekannt, in den Tempeln des ganzen Landes statt. Man bereitet viele （78） vor, wie zum Beispiel Früchte und die „drei Tiere“. Darunter versteht man Schweinefleischstücke mit Haut, ein ganzes Huhn und einen ganzen Fisch. Man verbrennt auch Papiergeld für die Geister, damit diese im Jenseits ein gutes Leben mit ausreichenden Mitteln führen können. Darüber hinaus setzt man Lampions in der Form von Häusern auf das Wasser und verbrennt sie. Das Ziel des Geisterfests ist es, die Geister zu bewirten und zu befriedigen, so dass sie niemanden belästigen oder sogar jemanden ins Reich der Toten holen.",
+   "psg": "Monat der Geister Der Geistermonat ist sehr bedeutend in Taiwan, weil die Menschen sehr viel Wert auf die （76） ihrer Vorfahren legen und auch der Geistermonat ist ein Beispiel dafür, wie tief die Ahnenverehrung im Brauchtum der Taiwaner*innen verankert ist. Der Geistermonat fällt auf den siebten Monat des chinesischen Mondkalenders, d.h. zwischen August und September nach dem gregorianischen Kalender. Im Unterschied zum Ahnengedenkfest, bei dem die lebenden （77） ihren verstorbenen Vorfahren huldigen, besuchen während des Geistermonats die Verstorbenen die Lebenden. Am ersten Tag des Monats wird die Tür der Unterwelt geöffnet, und die Geister können einen Monat lang in der Welt der Lebenden bleiben und es sich gut gehen lassen. Der Geistermonat und das Geisterfest sind ein sehr wichtiger Teil von Taiwans traditionellen Bräuchen. Anhänger des Buddhismus und des Taoismus glauben, dass der Tod nicht das Ende ist, sondern dass man nach dem Tod auf andere Art im Jenseits weiterlebt. Die Geister und unsere Vorfahren können während des Geistermonats die irdische Welt besuchen.\nAm 15. Tag des Geistermonats finden große Opferfeste, auf Chinesisch als „Zhongyuan Pudu“bekannt, in den Tempeln des ganzen Landes statt. Man bereitet viele （78） vor, wie zum Beispiel Früchte und die „drei Tiere“. Darunter versteht man Schweinefleischstücke mit Haut, ein ganzes Huhn und einen ganzen Fisch. Man verbrennt auch Papiergeld für die Geister, damit diese im Jenseits ein gutes Leben mit ausreichenden Mitteln führen können. Darüber hinaus setzt man Lampions in der Form von Häusern auf das Wasser und verbrennt sie. Das Ziel des Geisterfests ist es, die Geister zu bewirten und zu befriedigen, so dass sie niemanden belästigen oder sogar jemanden ins Reich der Toten holen.",
    "exp": "✅ (C) 句意是在祭祖節日裡「die lebenden Nachkommen」（在世的子孫）向已故祖先致敬，「Nachkommen」（後代、子孫）正好與「Vorfahren」（祖先）相對。\n❌ (A) 「Siedler」是「移民、拓墾者」，與祭拜祖先的關係不符。\n❌ (B) 「Einheimischen」是「當地人、本地居民」，沒有表達與祖先的血緣關係。\n❌ (D) 「Pilger」是「朝聖者」，指前往聖地的人，不是祭祖的子孫。\n📚 出處：德語克漏字：名詞詞彙辨析（Nachkommen 與 Vorfahren 的對應）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
     "Opfergaben"
    ],
    "a": 3,
-   "psg": "Monat der Geister Der Geistermonat ist sehr bedeutend in Taiwan, weil die Menschen sehr viel Wert auf die （76） ihrer Vorfahren legen und auch der Geistermonat ist ein Beispiel dafür, wie tief die Ahnenverehrung im Brauchtum der Taiwaner*innen verankert ist. Der Geistermonat fällt auf den siebten Monat des chinesischen Mondkalenders, d.h. zwischen August und September nach dem gregorianischen Kalender. Im Unterschied zum Ahnengedenkfest, bei dem die lebenden （77） ihren verstorbenen Vorfahren huldigen, besuchen während des Geistermonats die Verstorbenen die Lebenden. Am ersten Tag des Monats wird die Tür der Unterwelt geöffnet, und die Geister können einen Monat lang in der Welt der Lebenden bleiben und es sich gut gehen lassen. Der Geistermonat und das Geisterfest sind ein sehr wichtiger Teil von Taiwans traditionellen Bräuchen. Anhänger des Buddhismus und des Taoismus glauben, dass der Tod nicht das Ende ist, sondern dass man nach dem Tod auf andere Art im Jenseits weiterlebt. Die Geister und unsere Vorfahren können während des Geistermonats die irdische Welt besuchen. Am 15. Tag des Geistermonats finden große Opferfeste, auf Chinesisch als „Zhongyuan Pudu“bekannt, in den Tempeln des ganzen Landes statt. Man bereitet viele （78） vor, wie zum Beispiel Früchte und die „drei Tiere“. Darunter versteht man Schweinefleischstücke mit Haut, ein ganzes Huhn und einen ganzen Fisch. Man verbrennt auch Papiergeld für die Geister, damit diese im Jenseits ein gutes Leben mit ausreichenden Mitteln führen können. Darüber hinaus setzt man Lampions in der Form von Häusern auf das Wasser und verbrennt sie. Das Ziel des Geisterfests ist es, die Geister zu bewirten und zu befriedigen, so dass sie niemanden belästigen oder sogar jemanden ins Reich der Toten holen.",
+   "psg": "Monat der Geister Der Geistermonat ist sehr bedeutend in Taiwan, weil die Menschen sehr viel Wert auf die （76） ihrer Vorfahren legen und auch der Geistermonat ist ein Beispiel dafür, wie tief die Ahnenverehrung im Brauchtum der Taiwaner*innen verankert ist. Der Geistermonat fällt auf den siebten Monat des chinesischen Mondkalenders, d.h. zwischen August und September nach dem gregorianischen Kalender. Im Unterschied zum Ahnengedenkfest, bei dem die lebenden （77） ihren verstorbenen Vorfahren huldigen, besuchen während des Geistermonats die Verstorbenen die Lebenden. Am ersten Tag des Monats wird die Tür der Unterwelt geöffnet, und die Geister können einen Monat lang in der Welt der Lebenden bleiben und es sich gut gehen lassen. Der Geistermonat und das Geisterfest sind ein sehr wichtiger Teil von Taiwans traditionellen Bräuchen. Anhänger des Buddhismus und des Taoismus glauben, dass der Tod nicht das Ende ist, sondern dass man nach dem Tod auf andere Art im Jenseits weiterlebt. Die Geister und unsere Vorfahren können während des Geistermonats die irdische Welt besuchen.\nAm 15. Tag des Geistermonats finden große Opferfeste, auf Chinesisch als „Zhongyuan Pudu“bekannt, in den Tempeln des ganzen Landes statt. Man bereitet viele （78） vor, wie zum Beispiel Früchte und die „drei Tiere“. Darunter versteht man Schweinefleischstücke mit Haut, ein ganzes Huhn und einen ganzen Fisch. Man verbrennt auch Papiergeld für die Geister, damit diese im Jenseits ein gutes Leben mit ausreichenden Mitteln führen können. Darüber hinaus setzt man Lampions in der Form von Häusern auf das Wasser und verbrennt sie. Das Ziel des Geisterfests ist es, die Geister zu bewirten und zu befriedigen, so dass sie niemanden belästigen oder sogar jemanden ins Reich der Toten holen.",
    "exp": "✅ (D) 中元普渡要準備水果和「三牲」等供品，「Opfergaben」就是「祭品、供品」，與前文「Opferfeste」（祭祀活動）一致。\n❌ (A) 「Mitbringsel」是「伴手禮、小禮物」，不是祭祀用的供品。\n❌ (B) 「Zutaten」是「烹飪用的食材、配料」，文中水果與三牲是用來祭拜，不是做菜的材料。\n❌ (C) 「Erbe」是「遺產、傳承」，與準備的水果、肉品不合。\n📚 出處：德語克漏字：名詞詞彙辨析（宗教祭祀用語 Opfergaben）"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
     "im September"
    ],
    "a": 1,
-   "psg": "Monat der Geister Der Geistermonat ist sehr bedeutend in Taiwan, weil die Menschen sehr viel Wert auf die （76） ihrer Vorfahren legen und auch der Geistermonat ist ein Beispiel dafür, wie tief die Ahnenverehrung im Brauchtum der Taiwaner*innen verankert ist. Der Geistermonat fällt auf den siebten Monat des chinesischen Mondkalenders, d.h. zwischen August und September nach dem gregorianischen Kalender. Im Unterschied zum Ahnengedenkfest, bei dem die lebenden （77） ihren verstorbenen Vorfahren huldigen, besuchen während des Geistermonats die Verstorbenen die Lebenden. Am ersten Tag des Monats wird die Tür der Unterwelt geöffnet, und die Geister können einen Monat lang in der Welt der Lebenden bleiben und es sich gut gehen lassen. Der Geistermonat und das Geisterfest sind ein sehr wichtiger Teil von Taiwans traditionellen Bräuchen. Anhänger des Buddhismus und des Taoismus glauben, dass der Tod nicht das Ende ist, sondern dass man nach dem Tod auf andere Art im Jenseits weiterlebt. Die Geister und unsere Vorfahren können während des Geistermonats die irdische Welt besuchen. Am 15. Tag des Geistermonats finden große Opferfeste, auf Chinesisch als „Zhongyuan Pudu“bekannt, in den Tempeln des ganzen Landes statt. Man bereitet viele （78） vor, wie zum Beispiel Früchte und die „drei Tiere“. Darunter versteht man Schweinefleischstücke mit Haut, ein ganzes Huhn und einen ganzen Fisch. Man verbrennt auch Papiergeld für die Geister, damit diese im Jenseits ein gutes Leben mit ausreichenden Mitteln führen können. Darüber hinaus setzt man Lampions in der Form von Häusern auf das Wasser und verbrennt sie. Das Ziel des Geisterfests ist es, die Geister zu bewirten und zu befriedigen, so dass sie niemanden belästigen oder sogar jemanden ins Reich der Toten holen.",
+   "psg": "Monat der Geister Der Geistermonat ist sehr bedeutend in Taiwan, weil die Menschen sehr viel Wert auf die （76） ihrer Vorfahren legen und auch der Geistermonat ist ein Beispiel dafür, wie tief die Ahnenverehrung im Brauchtum der Taiwaner*innen verankert ist. Der Geistermonat fällt auf den siebten Monat des chinesischen Mondkalenders, d.h. zwischen August und September nach dem gregorianischen Kalender. Im Unterschied zum Ahnengedenkfest, bei dem die lebenden （77） ihren verstorbenen Vorfahren huldigen, besuchen während des Geistermonats die Verstorbenen die Lebenden. Am ersten Tag des Monats wird die Tür der Unterwelt geöffnet, und die Geister können einen Monat lang in der Welt der Lebenden bleiben und es sich gut gehen lassen. Der Geistermonat und das Geisterfest sind ein sehr wichtiger Teil von Taiwans traditionellen Bräuchen. Anhänger des Buddhismus und des Taoismus glauben, dass der Tod nicht das Ende ist, sondern dass man nach dem Tod auf andere Art im Jenseits weiterlebt. Die Geister und unsere Vorfahren können während des Geistermonats die irdische Welt besuchen.\nAm 15. Tag des Geistermonats finden große Opferfeste, auf Chinesisch als „Zhongyuan Pudu“bekannt, in den Tempeln des ganzen Landes statt. Man bereitet viele （78） vor, wie zum Beispiel Früchte und die „drei Tiere“. Darunter versteht man Schweinefleischstücke mit Haut, ein ganzes Huhn und einen ganzen Fisch. Man verbrennt auch Papiergeld für die Geister, damit diese im Jenseits ein gutes Leben mit ausreichenden Mitteln führen können. Darüber hinaus setzt man Lampions in der Form von Häusern auf das Wasser und verbrennt sie. Das Ziel des Geisterfests ist es, die Geister zu bewirten und zu befriedigen, so dass sie niemanden belästigen oder sogar jemanden ins Reich der Toten holen.",
    "exp": "✅ (B) 文中說鬼月「fällt auf den siebten Monat des chinesischen Mondkalenders」（在農曆七月），依農曆計就是「im Juli」（七月）。\n❌ (A) 「im Juni」是六月，不是鬼月。\n❌ (C) 「im August」是國曆（陽曆）對應的月份之一，但題目問的是「nach dem chinesischen Lunarkalender」（依農曆）。\n❌ (D) 「im September」同樣是國曆對應月份，不符合題目指定的農曆。\n📚 出處：德語閱讀測驗：細節理解（農曆與國曆月份對應）"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d007'] = {
     "Man feiert das Geisterfest, damit die Geister zufrieden sind und den Lebenden kein Unglück bringen."
    ],
    "a": 2,
-   "psg": "Monat der Geister Der Geistermonat ist sehr bedeutend in Taiwan, weil die Menschen sehr viel Wert auf die （76） ihrer Vorfahren legen und auch der Geistermonat ist ein Beispiel dafür, wie tief die Ahnenverehrung im Brauchtum der Taiwaner*innen verankert ist. Der Geistermonat fällt auf den siebten Monat des chinesischen Mondkalenders, d.h. zwischen August und September nach dem gregorianischen Kalender. Im Unterschied zum Ahnengedenkfest, bei dem die lebenden （77） ihren verstorbenen Vorfahren huldigen, besuchen während des Geistermonats die Verstorbenen die Lebenden. Am ersten Tag des Monats wird die Tür der Unterwelt geöffnet, und die Geister können einen Monat lang in der Welt der Lebenden bleiben und es sich gut gehen lassen. Der Geistermonat und das Geisterfest sind ein sehr wichtiger Teil von Taiwans traditionellen Bräuchen. Anhänger des Buddhismus und des Taoismus glauben, dass der Tod nicht das Ende ist, sondern dass man nach dem Tod auf andere Art im Jenseits weiterlebt. Die Geister und unsere Vorfahren können während des Geistermonats die irdische Welt besuchen. Am 15. Tag des Geistermonats finden große Opferfeste, auf Chinesisch als „Zhongyuan Pudu“bekannt, in den Tempeln des ganzen Landes statt. Man bereitet viele （78） vor, wie zum Beispiel Früchte und die „drei Tiere“. Darunter versteht man Schweinefleischstücke mit Haut, ein ganzes Huhn und einen ganzen Fisch. Man verbrennt auch Papiergeld für die Geister, damit diese im Jenseits ein gutes Leben mit ausreichenden Mitteln führen können. Darüber hinaus setzt man Lampions in der Form von Häusern auf das Wasser und verbrennt sie. Das Ziel des Geisterfests ist es, die Geister zu bewirten und zu befriedigen, so dass sie niemanden belästigen oder sogar jemanden ins Reich der Toten holen.",
+   "psg": "Monat der Geister Der Geistermonat ist sehr bedeutend in Taiwan, weil die Menschen sehr viel Wert auf die （76） ihrer Vorfahren legen und auch der Geistermonat ist ein Beispiel dafür, wie tief die Ahnenverehrung im Brauchtum der Taiwaner*innen verankert ist. Der Geistermonat fällt auf den siebten Monat des chinesischen Mondkalenders, d.h. zwischen August und September nach dem gregorianischen Kalender. Im Unterschied zum Ahnengedenkfest, bei dem die lebenden （77） ihren verstorbenen Vorfahren huldigen, besuchen während des Geistermonats die Verstorbenen die Lebenden. Am ersten Tag des Monats wird die Tür der Unterwelt geöffnet, und die Geister können einen Monat lang in der Welt der Lebenden bleiben und es sich gut gehen lassen. Der Geistermonat und das Geisterfest sind ein sehr wichtiger Teil von Taiwans traditionellen Bräuchen. Anhänger des Buddhismus und des Taoismus glauben, dass der Tod nicht das Ende ist, sondern dass man nach dem Tod auf andere Art im Jenseits weiterlebt. Die Geister und unsere Vorfahren können während des Geistermonats die irdische Welt besuchen.\nAm 15. Tag des Geistermonats finden große Opferfeste, auf Chinesisch als „Zhongyuan Pudu“bekannt, in den Tempeln des ganzen Landes statt. Man bereitet viele （78） vor, wie zum Beispiel Früchte und die „drei Tiere“. Darunter versteht man Schweinefleischstücke mit Haut, ein ganzes Huhn und einen ganzen Fisch. Man verbrennt auch Papiergeld für die Geister, damit diese im Jenseits ein gutes Leben mit ausreichenden Mitteln führen können. Darüber hinaus setzt man Lampions in der Form von Häusern auf das Wasser und verbrennt sie. Das Ziel des Geisterfests ist es, die Geister zu bewirten und zu befriedigen, so dass sie niemanden belästigen oder sogar jemanden ins Reich der Toten holen.",
    "exp": "✅ (C) 題目問「哪一項錯誤」。文中只說佛教與道教信徒相信死後在另一個世界繼續生活，並說鬼月是台灣整體傳統習俗的重要部分，沒有說「ausschließlich」（只有）佛道教徒才過中元節，所以此句錯誤。\n❌ (A) 文中說鬼月是台灣人祖先崇拜深植習俗的例子，和清明節（Ahnengedenkfest）一樣都與敬祖有關，敘述正確。\n❌ (B) 文中說農曆十五日在寺廟舉行普渡，供品有水果與三牲（豬肉、全雞、全魚），敘述正確。\n❌ (D) 文中說中元節的目的是款待並安撫鬼魂，讓它們不騷擾活人，敘述正確。\n📚 出處：德語閱讀測驗：否定題（ausschließlich 等絕對用語的判讀）"
   }
  ]

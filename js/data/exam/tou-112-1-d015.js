@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Perjalanan dari Taipei ke Kaohsiung dengan Kereta Api Cepat memakan waktu kira-kira 1,5 jam –2 jam.Apa arti kata “memakan” pada kalimat di atas?",
+   "q": "Perjalanan dari Taipei ke Kaohsiung dengan Kereta Api Cepat memakan waktu kira-kira 1,5 jam –2 jam.\nApa arti kata “memakan” pada kalimat di atas?",
    "o": [
     "menghabiskan",
     "memiliki",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Pak Karyo membanting tulang untuk menghidupi keluarganya. Apa arti kata “membanting tulang” pada kalimat di atas?",
+   "q": "Pak Karyo membanting tulang untuk menghidupi keluarganya.\nApa arti kata “membanting tulang” pada kalimat di atas?",
    "o": [
     "bekerja keras",
     "suka memukul",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Objek wisata ini sedang naik daun. Apa arti kata “naik daun” pada kalimat di atas?",
+   "q": "Objek wisata ini sedang naik daun.\nApa arti kata “naik daun” pada kalimat di atas?",
    "o": [
     "terkenal",
     "terindah",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Ali: Harga suvenir di toko itu sangat mahal! Mia: Meskipun harganya tinggi, tetapi kualitas barang sangat bagus dan unik. Manakah peribahasa yang cocok untuk ungkapan Mia?",
+   "q": "Ali: Harga suvenir di toko itu sangat mahal!\nMia: Meskipun harganya tinggi, tetapi kualitas barang sangat bagus dan unik.\nManakah peribahasa yang cocok untuk ungkapan Mia?",
    "o": [
     "Sedikit demi sedikit lama-lama jadi bukit",
     "Ada harga ada rupa",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Pengunjung: Lukisan ini sangat bagus, saya ingin berfoto dengan lukisan ini! Pramuwisata: Maaf, Anda tidak boleh berfoto di sini! Pengunjung: Mengapa?Pramuwisata: ＿＿＿ Pengunjung: Terima kasih, saya tidak membacanya ketika masuk.",
+   "q": "Pengunjung: Lukisan ini sangat bagus, saya ingin berfoto dengan lukisan ini!\nPramuwisata: Maaf, Anda tidak boleh berfoto di sini!\nPengunjung: Mengapa?\nPramuwisata: ＿＿＿\nPengunjung: Terima kasih, saya tidak membacanya ketika masuk.",
    "o": [
     "Karena ini bukan tempat yang bagus untuk memotret.",
     "Ini adalah peraturan tidak tertulis yang hanya berlaku untuk wisatawan asing.",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Pengunjung: Permisi, saya ingin tahu apakah baju ini cocok untuk saya apa tidak, di mana ada kamar pas?Pramuniaga: Di belakang kasir. Apa arti “kamar pas” pada kalimat di atas?",
+   "q": "Pengunjung: Permisi, saya ingin tahu apakah baju ini cocok untuk saya apa tidak, di mana ada kamar pas?\nPramuniaga: Di belakang kasir.\nApa arti “kamar pas” pada kalimat di atas?",
    "o": [
     "Lokasi penitipan barang.",
     "Tempat untuk membayar barang belanjaan.",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Supir: Selamat pagi. ＿＿＿ Penumpang: Pagi, saya harus ke bandara. Apa mungkin bisa sampai ke sana dalam 10 menit?",
+   "q": "Supir: Selamat pagi. ＿＿＿\nPenumpang: Pagi, saya harus ke bandara. Apa mungkin bisa sampai ke sana dalam 10 menit?",
    "o": [
     "Bapak datang dari mana?",
     "Bapak sudah sarapan belum?",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ B: Saya lihat dulu tiketnya. Nomor kursi Anda adalah 20A. Silakan lewat sini.",
+   "q": "A: ＿＿＿\nB: Saya lihat dulu tiketnya. Nomor kursi Anda adalah 20A. Silakan lewat sini.",
    "o": [
     "Permisi, toilet di sebelah mana?",
     "Maaf, Anda duduk di kursi saya.",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A: Apakah saya boleh duduk di dekat jendela?B: ＿＿＿",
+   "q": "A: Apakah saya boleh duduk di dekat jendela?\nB: ＿＿＿",
    "o": [
     "Saya akan memberi Anda secangkir kopi.",
     "Maaf, saat ini hanya tersisa tempat duduk di dekat lorong.",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ halte bus dari sini? B: Sekitar 100 meter jalan kaki dari sini.",
+   "q": "A: ＿＿＿ halte bus dari sini?\nB: Sekitar 100 meter jalan kaki dari sini.",
    "o": [
     "Berapa jauh",
     "Berapa lama",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Penumpang: Berapa jatah bagasi saya? Petugas: ＿＿＿",
+   "q": "Penumpang: Berapa jatah bagasi saya?\nPetugas: ＿＿＿",
    "o": [
     "Harga bagasi Anda NT$ 2.000.",
     "Untuk kelas ekonomi Anda 20 kg.",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Ani: Bagaimana cuaca hari ini? Budi: Hari ini agak mendung, jangan lupa bawa ＿＿＿ saat keluar.",
+   "q": "Ani: Bagaimana cuaca hari ini?\nBudi: Hari ini agak mendung, jangan lupa bawa ＿＿＿ saat keluar.",
    "o": [
     "payung",
     "baju",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "A: Adakah tempat saya bisa mengambil banyak foto di Taipei?B: ＿＿＿",
+   "q": "A: Adakah tempat saya bisa mengambil banyak foto di Taipei?\nB: ＿＿＿",
    "o": [
     "Saya sarankan Anda untuk ke Px-mart.",
     "Saya sarankan Anda untuk membeli baju di pasar.",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ B: Oke, silakan pilih sepeda yang Anda senangi. Yang besar NT$ 100 per jam, yang kecil NT$ 50per jam.",
+   "q": "A: ＿＿＿\nB: Oke, silakan pilih sepeda yang Anda senangi. Yang besar NT$ 100 per jam, yang kecil NT$ 50per jam.",
    "o": [
     "Permisi, saya mau beli sepeda.",
     "Permisi, saya mau sewa sepeda.",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A: Tas saya hilang, di dalamnya ada kamera!B: ＿＿＿",
+   "q": "A: Tas saya hilang, di dalamnya ada kamera!\nB: ＿＿＿",
    "o": [
     "Mari kita ke rumah sakit.",
     "Mari kita ke kantor pos.",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d015'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Penumpang: Saya agak terburu-buru. Bisakah Anda mengemudi sedikit lebih cepat? Supir: Maaf, saya sudah sangat cepat dan mendekati ＿＿＿ .",
+   "q": "Penumpang: Saya agak terburu-buru. Bisakah Anda mengemudi sedikit lebih cepat?\nSupir: Maaf, saya sudah sangat cepat dan mendekati ＿＿＿ .",
    "o": [
     "jalan tol",
     "batas kecepatan",

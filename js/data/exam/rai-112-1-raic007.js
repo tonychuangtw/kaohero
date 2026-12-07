@@ -132,7 +132,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raic007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "ERP 系統中通常會以物料需求規劃（MRP），決定相依需求（Dependent Requirement）所需要的量與時間，而 MRP 的推算過程中需要提供物料清單（BOM）資訊以協助 MRP 工作的執行，BOM 亦可以用產品結構樹方式表達。假設 K 公司的某一完成品 F1 需要由兩個相同的零組件 B1 與一個零組件 B2 組裝完成，F1 在 Low-level Code 000 位置，B1 在 Low-level Code 001 位置，B2 亦在 Low-level Code 001 位置，如顧客 A 前天下一張訂單購買 K 公司 F1 產品 28 個，已知目前 F1、B1、B2 的庫存量皆為 0 個，則完成此訂單需要幾個 B2 零組件？",
+   "q": "ERP 系統中通常會以物料需求規劃（MRP），決定相依需求（Dependent Requirement）所需要的量與時間，而 MRP 的推算過程中需要提供物料清單（BOM）資訊以協助 MRP 工作的執行，BOM 亦可以用產品結構樹方式表達。\n假設 K 公司的某一完成品 F1 需要由兩個相同的零組件 B1 與一個零組件 B2 組裝完成，F1 在 Low-level Code 000 位置，B1 在 Low-level Code 001 位置，B2 亦在 Low-level Code 001 位置，如顧客 A 前天下一張訂單購買 K 公司 F1 產品 28 個，已知目前 F1、B1、B2 的庫存量皆為 0 個，則完成此訂單需要幾個 B2 零組件？",
    "o": [
     "28",
     "14",

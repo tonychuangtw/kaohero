@@ -35,7 +35,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi ka limat di bawah ini! ＿＿＿ __________ berangkat ke luar negeri, Anda harus mempersiapkan paspor.",
+   "q": "Lengkapi ka limat di bawah ini! __________\nberangkat ke luar negeri, Anda harus mempersiapkan paspor.",
    "o": [
     "Setelah",
     "Sebelum",
@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! ＿＿＿ Berapa __________ perjalanan dari Taipei ke Hualien?",
+   "q": "Lengkapi kalimat di bawah ini!\nBerapa __________ perjalanan dari Taipei ke Hualien?",
    "o": [
     "kali",
     "lama",
@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! ＿＿＿ __________ tour ini akan berangkat?",
+   "q": "Lengkapi kalimat di bawah ini! __________\ntour ini akan berangkat?",
    "o": [
     "Mana",
     "Kenapa",
@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! ＿＿＿ A: Di mana ada tempat penukaran uang? ＿＿＿ B: Dari sini, lurus sampai lampu merah, kemudian __________ ke kanan.",
+   "q": "Lengkapi kalimat di bawah ini!\nA: Di mana ada tempat penukaran uang?\nB: Dari sini, lurus sampai lampu merah, kemudian __________ ke kanan.",
    "o": [
     "lihat",
     "cepat",
@@ -119,7 +119,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! ＿＿＿ Indonesia adalah negara yang mempunyai __________ tawar- menawar harga, terutama saat berbelanja di ＿＿＿ pasar tradisional.",
+   "q": "Lengkapi kalimat di bawah ini!\nIndonesia adalah negara yang mempunyai __________ tawar- menawar harga, terutama saat berbelanja di pasar tradisional.",
    "o": [
     "kemauan",
     "kelihatan",
@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! ＿＿＿ Beberapa negara di dunia memperbolehkan turis mengemudi mobil sendiri saat sedang berwisata. Sekalipun ＿＿＿ tidak memerlukan SIM setempat, tetapi Anda harus memiliki __________ .",
+   "q": "Lengkapi kalimat di bawah ini!\nBeberapa negara di dunia memperbolehkan turis mengemudi mobil sendiri saat sedang berwisata. Sekalipun tidak memerlukan SIM setempat, tetapi Anda harus memiliki __________ .",
    "o": [
     "SIM internasional",
     "SIM nasional",
@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Pesawat dari Taiwan dengan nomor penerbangan CAL 761 akan segera mendarat di terminal 2. ＿＿＿ Apa makna dari kalimat di atas?",
+   "q": "Pesawat dari Taiwan dengan nomor penerbangan CAL 761 akan segera mendarat di terminal 2.\nApa makna dari kalimat di atas?",
    "o": [
     "Pesawat dari Taiwan kemungkinan akan terlambat.",
     "Pesawat dari Taiwan sebentar lagi akan tiba.",
@@ -207,7 +207,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Setiap pasar malam di Taipei berciri khas tersendiri, ada yang jual banyak_____enak, ada pula yang jual ＿＿＿ barang-barang murah.",
+   "q": "Setiap pasar malam di Taipei berciri khas tersendiri, ada yang jual banyak_____enak, ada pula yang jual barang-barang murah.",
    "o": [
     "mainan",
     "baju",
@@ -251,7 +251,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! ＿＿＿ Profesionalisme seorang pemandu wisata sangat penting, __________ memiliki sifat baik juga sangat ＿＿＿ penting, __________ seorang pemandu wisata harus memenuhi kedua persyaratan tersebut.",
+   "q": "Lengkapi kalimat di bawah ini!\nProfesionalisme seorang pemandu wisata sangat penting, __________ memiliki sifat baik juga sangat penting, __________ seorang pemandu wisata harus memenuhi kedua persyaratan tersebut.",
    "o": [
     "tetapi, maka",
     "akan, tetapi",
@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! ＿＿＿ __________ Pulau Penghu terletak di luar Pulau Taiwan, __________ kita harus naik kapal atau pesawat ＿＿＿ untuk mencapai pulau tersebut.",
+   "q": "Lengkapi kalimat di bawah ini! __________\nPulau Penghu terletak di luar Pulau Taiwan, __________ kita harus naik kapal atau pesawat untuk mencapai pulau tersebut.",
    "o": [
     "tetapi, maka",
     "kalau, maka",
@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! ＿＿＿ Kami sekeluarga suka berwisata ke pantai, __________ mereka lebih suka ke museum.",
+   "q": "Lengkapi kalimat di bawah ini!\nKami sekeluarga suka berwisata ke pantai, __________ mereka lebih suka ke museum.",
    "o": [
     "karena",
     "sedangkan",
@@ -293,7 +293,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! ＿＿＿ __________Hualien __________ Taitung adalah kota yang sangat indah, __________ saya ingin ＿＿＿ mengunjungi kedua kota tersebut.",
+   "q": "Lengkapi kalimat di bawah ini!\n __________Hualien __________ Taitung adalah kota yang sangat indah, __________ saya ingin mengunjungi kedua kota tersebut.",
    "o": [
     "baik, maupun, maka",
     "maupun, baik, maka",
@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! ＿＿＿ Alisan __________ terletak di wilayah selatan Taiwan, __________ terletak di wilayah tengah Taiwan.",
+   "q": "Lengkapi kalimat di bawah ini!\nAlisan __________ terletak di wilayah selatan Taiwan, __________ terletak di wilayah tengah Taiwan.",
    "o": [
     "tetapi, melainkan",
     "bukan, maka",
@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! ＿＿＿ Karena ada angin topan, maka pelabuhan udara ditutup, __________ semua penerbangan dihentikan, ＿＿＿ __________ perjalanan kami terpaksa ditunda.",
+   "q": "Lengkapi kalimat di bawah ini!\nKarena ada angin topan, maka pelabuhan udara ditutup, __________ semua penerbangan dihentikan, __________ perjalanan kami terpaksa ditunda.",
    "o": [
     "akan, sehingga",
     "kalau, sehingga",
@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Selain Indonesia, Taiwan juga terletak di Asia. ＿＿＿ Apa makna kalimat di atas?",
+   "q": "Selain Indonesia, Taiwan juga terletak di Asia.\nApa makna kalimat di atas?",
    "o": [
     "Indonesia terletak di Asia, tetapi Taiwan bukan.",
     "Taiwan terletak di Asia, tetapi Indonesia bukan.",
@@ -862,7 +862,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Menjadi pemandu wisata rombongan itu gampang-gampang susah, susahnya adalah kalau ada tamu ＿＿＿ yang___ di tengah malam karena harus mencarikan dokter.",
+   "q": "Menjadi pemandu wisata rombongan itu gampang-gampang susah, susahnya adalah kalau ada tamu yang___ di tengah malam karena harus mencarikan dokter.",
    "o": [
     "pulang malam",
     "belum tiba",
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Sikap dasar yang dibutuhkan sebagai seorang pemandu ideal, setidaknya anda _____dan tidak bersifat ＿＿＿ pendiam.",
+   "q": "Sikap dasar yang dibutuhkan sebagai seorang pemandu ideal, setidaknya anda _____dan tidak bersifat pendiam.",
    "o": [
     "takut keramaian",
     "tidak disiplin",

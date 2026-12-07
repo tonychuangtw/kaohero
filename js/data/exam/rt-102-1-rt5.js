@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列判讀何者正確？test Actual Predicted %predicted FVC 3.9L 4.8L 81%FEV₁ 3.1L 4.1L 76%FEV₁／FVC 79% 70%",
+   "q": "下列判讀何者正確？\ntest Actual Predicted %predicted FVC 3.9L 4.8L 81%FEV₁ 3.1L 4.1L 76%FEV₁／FVC 79% 70%",
    "o": [
     "Mild diffusion defect",
     "在正常範圍之內",

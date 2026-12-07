@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "在核子醫學左心室功能檢查中，下列公式是在計算何種功能？［舒張末期計數（end-diastolic count）– 收縮末期計數（end-systolic count）］×100%／舒張末期計數（end-diastolic count）",
+   "q": "在核子醫學左心室功能檢查中，下列公式是在計算何種功能？\n［舒張末期計數（end-diastolic count）– 收縮末期計數（end-systolic count）］×100%／舒張末期計數（end-diastolic count）",
    "o": [
     "射出分率（ejection fraction）",
     "心輸出量（cardiac output）",

@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p027'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Java 程式碼，則螢幕上的輸出依序為下列何者？public class Operator{public static void main(String[] args){int c = 2;System.out.println(c++);System.out.println(++c);}}",
+   "q": "若執行以下的 Java 程式碼，則螢幕上的輸出依序為下列何者？\npublic class Operator{\n   public static void main(String[] args){\n     int c = 2;\n     System.out.println(c++);\n     System.out.println(++c);\n   }\n}",
    "o": [
     "2，3",
     "2，4",
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p027'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Python 程式碼print(10-8%3**2*4)則螢幕上的輸出為：",
+   "q": "若執行以下的 Python 程式碼print(10-8%3**2*4)\n則螢幕上的輸出為：",
    "o": [
     "-246",
     "-22",

@@ -88,7 +88,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusc017'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "閱讀下列無線電信文後，選出錯誤的選項：- Mayday Relay Mayday Relay Mayday Relay- This is- Sacona Sacona Sacona C/S ELPQ7- Following Received From Bow Sky C/S LBC4On 2182KHz Time 1240UTC- Mayday",
+   "q": "閱讀下列無線電信文後，選出錯誤的選項：\n- Mayday Relay Mayday Relay Mayday Relay\n- This is\n- Sacona Sacona Sacona C/S ELPQ7\n- Following Received From Bow Sky C/S LBC4\nOn 2182KHz Time 1240UTC\n- Mayday",
    "o": [
     "這是一段「遇險中繼」訊文",
     "遇難船名是 Sacona",
@@ -102,7 +102,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusc017'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "閱讀下列無線電信文後，選出錯誤的選項：Lunar: My ETA at Keelung port north break water entrance is 0900 hours local time. Where and when can I take the pilot on board? Over. Pilot station: Pilot will go on board upon arrival, what is your draft and freeboard? Over. Lunar: Roger, pilot on arrival. My draft is 8.5 meters and freeboard is 12 meters. Over. Pilot station: Roger, please rig the accommodation ladder in combination with the pilot ladder on the port side two meters above the water. Over. Lunar: Roger, rig the accommodation ladder in combination with the pilot ladder on the port side two meters above the water. Over.Pilot station: Change to VHF channel 12 for the pilot transfer, Out.",
+   "q": "閱讀下列無線電信文後，選出錯誤的選項：\nLunar: My ETA at Keelung port north break water entrance is 0900 hours local time. Where and when can I take the pilot on board? Over.\nPilot station: Pilot will go on board upon arrival, what is your draft and freeboard? Over.\nLunar: Roger, pilot on arrival. My draft is 8.5 meters and freeboard is 12 meters. Over.\nPilot station: Roger, please rig the accommodation ladder in combination with the pilot ladder on the port side two meters above the water. Over.\nLunar: Roger, rig the accommodation ladder in combination with the pilot ladder on the port side two meters above the water. Over.\nPilot station: Change to VHF channel 12 for the pilot transfer, Out.",
    "o": [
     "船舶預計到達基隆港北防坡堤口的時間為 0900 當地時間",
     "船舶到港時乾舷為 8.5 公尺",
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusc017'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "閱讀下列無線電信文後，選出錯誤的選項：Spica: Pan Pan, Pan Pan, Pan Pan. All stations, all stations, all stations. This is M/V Spica, Spica, Spica. Call sign Bravo Lima Delta Papa. I have lost a person overboard in position Latitude 26 degrees 30 minutes North, Longitude125 degrees 25 minutes East. Please keep sharp look out in the vicinity. Over. Coast Guard: Spica, Spica, Spica. This is Taiwan Coast Guard. Have you let go a buoy and marks? Over. Spica: Taiwan Coast Guard. This is Spica. I have let go a buoy to mark the approximate POB position. I will maneuver the POB procedures and make a Single turn to rescue my crew. Over. Coast Guard: Spica. This is Taiwan Coast Guard. Keep on searching. The SAR helicopter is expected to arrive the POB position within one hour. Over.",
+   "q": "閱讀下列無線電信文後，選出錯誤的選項：\nSpica: Pan Pan, Pan Pan, Pan Pan. All stations, all stations, all stations. This is M/V Spica, Spica, Spica. Call sign Bravo Lima Delta Papa. I have lost a person overboard in position Latitude 26 degrees 30 minutes North, Longitude125 degrees 25 minutes East. Please keep sharp look out in the vicinity. Over.\nCoast Guard: Spica, Spica, Spica. This is Taiwan Coast Guard. Have you let go a buoy and marks? Over. Spica: Taiwan Coast Guard. This is Spica. I have let go a buoy to mark the approximate POB position. I will maneuver the POB procedures and make a Single turn to rescue my crew. Over.\nCoast Guard: Spica. This is Taiwan Coast Guard. Keep on searching. The SAR helicopter is expected to arrive the POB position within one hour. Over.",
    "o": [
     "船舶名稱為 Spica，發生人員落水",
     "海巡署詢問是否已釋放救生圈標記落水人員位置",

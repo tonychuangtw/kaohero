@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e018'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列 Java 程式執行結果，請問 S 的數值為何？int S=0; M=7;for(int i=M; i>=0; i-=2)S=S+i;",
+   "q": "下列 Java 程式執行結果，請問 S 的數值為何？\nint S=0; M=7;\nfor(int i=M; i>=0; i-=2)\n   S=S+i;",
    "o": [
     "16",
     "17",

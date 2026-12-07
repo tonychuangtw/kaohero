@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列為有關圖形（Graph）結構與樹狀（Tree）結構相關性之敘述：①圖形（Graph）結構與樹狀（Tree）結構之相同點之一是二者之組成皆包含節點（Node）之集合與邊線（Edge）之集合 ② 若 D₁ 是一樹狀（Tree）結構則 D₁ 必為圖形（Graph）結構；若 D₂ 是一圖形（Graph）結構則 D₂ 不必然為樹狀（Tree）結構 ③若 G 是圖形（Graph）結構且其各節點之內向度數（In-degree）di 皆滿足 di ≤ 1，則 G 必為樹狀（Tree）結構 ④若 G 是由 n 節點（Node）所組成之連結圖形（Connected graph）結構，則 G 必為樹狀（Tree）結構 ⑤若 G 是由 n 節點（Node）所組成之圖形（Graph）結構且 G 亦為一樹狀（Tree）結構，則組成 G之邊線（Edge）數為(n-1)",
+   "q": "下列為有關圖形（Graph）結構與樹狀（Tree）結構相關性之敘述：\n①圖形（Graph）結構與樹狀（Tree）結構之相同點之一是二者之組成皆包含節點（Node）之集合與邊線（Edge）之集合 ② 若 D₁ 是一樹狀（Tree）結構則 D₁ 必為圖形（Graph）結構；若 D₂ 是一圖形（Graph）結構則 D₂ 不必然為樹狀（Tree）結構\n③若 G 是圖形（Graph）結構且其各節點之內向度數（In-degree）di 皆滿足 di ≤ 1，則 G 必為樹狀（Tree）結構\n④若 G 是由 n 節點（Node）所組成之連結圖形（Connected graph）結構，則 G 必為樹狀（Tree）結構 ⑤若 G 是由 n 節點（Node）所組成之圖形（Graph）結構且 G 亦為一樹狀（Tree）結構，則組成 G之邊線（Edge）數為(n-1)",
    "o": [
     "①②正確；③⑤錯誤",
     "②⑤正確；③④錯誤",
@@ -347,7 +347,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "樹狀（Tree）結構由儲存資料之節點（Node）與連接節點之樹枝（Branch）組成。下列為有關樹狀（Tree）結構之敘述：①樹根（Root）節點是所有其他節點之父節點（Parent node） ②樹根（Root）節點必為內部節點（Internal node） ③樹葉節點（Leaf node）是沒有子樹（Subtree）之節點 ④樹葉節點（Leaf node）必有父節點（Parent node） ⑤將樹狀（Tree）結構之任意一外部節點（External node）移除後，原有之樹狀（Tree）結構成為森林（Forest）結構",
+   "q": "樹狀（Tree）結構由儲存資料之節點（Node）與連接節點之樹枝（Branch）組成。下列為有關樹狀（Tree）結構之敘述：\n①樹根（Root）節點是所有其他節點之父節點（Parent node）\n②樹根（Root）節點必為內部節點（Internal node）\n③樹葉節點（Leaf node）是沒有子樹（Subtree）之節點\n④樹葉節點（Leaf node）必有父節點（Parent node）\n⑤將樹狀（Tree）結構之任意一外部節點（External node）移除後，原有之樹狀（Tree）結構成為森林（Forest）結構",
    "o": [
     "①③正確；④⑤錯誤",
     "②③正確；①④錯誤",
@@ -446,7 +446,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式後，產生的輸出為何？#include <stdio.h>int f (int a, int b) {if (a<=0) return b+1;else if (b<=0) return f(a-1, 1);else return f( a-1, f(a, b-1) );}main() {printf(“%d\\n”, f(2, 1));}",
+   "q": "執行下列 C 語言程式後，產生的輸出為何？\n#include <stdio.h>\nint f (int a, int b) {\n    if (a<=0) return b+1;\n    else if (b<=0) return f(a-1, 1);\n    else return f( a-1, f(a, b-1) );\n}\nmain() {\n    printf(“%d\\n”, f(2, 1));\n}",
    "o": [
     "1",
     "3",
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C 程式語言撰寫之程式執行後產生之輸出為何？#define PLUS(a, b) a-b#define MINUS(a, b) a+b#include <stdio.h>main(){ int ml=5, m2=3;ml = PLUS(m1+m2, m1-m2)*MINUS(m2-m1, m2+m1);printf(“%d\\n”, ml);}",
+   "q": "下列以 C 程式語言撰寫之程式執行後產生之輸出為何？\n#define PLUS(a, b) a-b\n#define MINUS(a, b) a+b\n#include <stdio.h>\nmain()\n{ int ml=5, m2=3;\n   ml = PLUS(m1+m2, m1-m2)*MINUS(m2-m1, m2+m1);\n   printf(“%d\\n”, ml);\n}",
    "o": [
     "-3",
     "1",
@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C++程式語言撰寫之程式執行後的輸出為何？#include <iostream>using namespace std;class P{public:P() { cout << 'B'; }~P() {cout << 'D'; }};int main(){P p;cout << '1';if (true){cout << '2';P p2;}cout << '3';return 0;}",
+   "q": "下列以 C++程式語言撰寫之程式執行後的輸出為何？\n#include <iostream>\nusing namespace std;\nclass P\n{\npublic:\n   P() { cout << 'B'; }\n   ~P() {cout << 'D'; }\n};\nint main()\n{\n   P p;\n   cout << '1';\n   if (true)\n   {\n       cout << '2';\n       P p2;\n   }\n   cout << '3';\n   return 0;\n}",
    "o": [
     "BB123DD",
     "B12BD3D",

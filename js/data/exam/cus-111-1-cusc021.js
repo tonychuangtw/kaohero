@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusc021'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "根據下列的 C 程式碼片段，請問 sum++大約會執行幾次（N 為大於 1 的整數）？for（int k = 1; k < N; k = k*2）sum++;",
+   "q": "根據下列的 C 程式碼片段，請問 sum++大約會執行幾次（N 為大於 1 的整數）？for（int k = 1; k < N; k = k*2）\nsum++;",
    "o": [
     "N次",
     "2N 次",

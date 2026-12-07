@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Ein deutsches Sprichwort lautet: „Wer zuletzt lacht, lacht am besten.“Das bedeutet:",
+   "q": "Ein deutsches Sprichwort lautet: „Wer zuletzt lacht, lacht am besten.“\nDas bedeutet:",
    "o": [
     "Wer als die letzte Person lacht, wird ausgelacht.",
     "Wer als die letzte Person lacht, ist der wirkliche und endgültige Sieger.",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "An der Hotelrezeption ...A: Ich muss gleich zum Bahnhof fahren. Können Sie ein Taxi für mich ＿＿＿ ?B: Ja, gerne. Ein Moment bitte!",
+   "q": "An der Hotelrezeption ...\nA: Ich muss gleich zum Bahnhof fahren. Können Sie ein Taxi für mich ＿＿＿ ?\nB: Ja, gerne. Ein Moment bitte!",
    "o": [
     "kaufen",
     "erholen",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Am Bahnhof ...A: Von wo fährt der Zug ab? ＿＿＿ B: ＿＿＿ .",
+   "q": "Am Bahnhof ...\nA: Von wo fährt der Zug ab? ＿＿＿ B: ＿＿＿ .",
    "o": [
     "Am Ausgang",
     "Nach München",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Im Sportgeschäft ...A: Guten Tag! Kann ich Ihnen ＿＿＿ sein? ＿＿＿ B: Ja, ich suche nach einer Jogginghose.",
+   "q": "Im Sportgeschäft ...\nA: Guten Tag! Kann ich Ihnen ＿＿＿ sein? ＿＿＿ B: Ja, ich suche nach einer Jogginghose.",
    "o": [
     "helfen",
     "behilflich",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A: Ich bezahle mit der Kreditkarte. B: Ja, gern. Sie müssen auf dem Formular hier noch ＿＿＿ .",
+   "q": "A: Ich bezahle mit der Kreditkarte.\nB: Ja, gern. Sie müssen auf dem Formular hier noch ＿＿＿ .",
    "o": [
     "malen",
     "bezeichnen",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "A: Herr Meier ist leider nicht im Haus. B: Können Sie ihm ＿＿＿ , dass ich ihn morgen besuchen werde?",
+   "q": "A: Herr Meier ist leider nicht im Haus.\nB: Können Sie ihm ＿＿＿ , dass ich ihn morgen besuchen werde?",
    "o": [
     "ausrichten",
     "anrichten",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Dieser Tourist weiß gar nicht, wie die taiwanische Musik richtig interpretiert werden soll. Wir wundern uns sehr darüber, dass er überhaupt keine ＿＿＿ davon hat.",
+   "q": "Dieser Tourist weiß gar nicht, wie die taiwanische Musik richtig interpretiert werden soll.\nWir wundern uns sehr darüber, dass er überhaupt keine ＿＿＿ davon hat.",
    "o": [
     "Sinn",
     "Beschreibung",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
     "Seit den 1990er Jahren und wegen der schönen Aussicht über den Ozean."
    ],
    "a": 1,
-   "psg": "Eine große Sehenswürdigkeit in Nordtaiwan – Jiufen Jiufen ist eine alte Goldgräberstadt, berühmt für seine malerischen Aussichten über die Umgebung und den pazifischen Ozean. Viele historische Gebäude sind gut erhalten, deshalb kommen viele Besucher, um die vergangene Zeit zu erleben. Zu Zeiten der Qing-Dynastie lebten nur neun Familien an diesem Ort. Damals bestellte man bei Lieferungen immer „neun Portionen“. Daraus wurde der Name des Ortes, der bis heute bleibt. Wer nach Jiufen kommt, muss unbedingt Tee in einem Teehaus trinken. Eines der bekanntesten ist das Jiufen Teahouse in einem alten japanischen Haus. Wer es betritt, fühlt sich in die alte Zeit zurückversetzt. Der Ort war lange eine Minenstadt, in der Gold und Kohle abgebaut wurden. Heute sind noch einige Tunnel zu sehen. Ebenfalls sehenswert ist das Jiufen Gold Mine Museum. Beliebt ist auch die Wanderung hinauf auf den Jilong-Berg. Der Weg zum Gipfel dauert ca. 40-45 Minuten. Wer oben ankommt, wird mit einer Aussicht auf die Küste und Gebirgsketten belohnt. Filme verhelfen Jiufen zu neuer Bekanntheit. Insbesondere mit dem Film „Die Stadt der Traurigkeit“ erwachte Jiufeng wieder und entwickelte sich in den 1990er Jahren zum beliebten Touristenziel. Der Film gewann als erster taiwanischer Film den Goldenen Löwen in Venedig.",
+   "psg": "Eine große Sehenswürdigkeit in Nordtaiwan – Jiufen Jiufen ist eine alte Goldgräberstadt, berühmt für seine malerischen Aussichten über die Umgebung und den pazifischen Ozean. Viele historische Gebäude sind gut erhalten, deshalb kommen viele Besucher, um die vergangene Zeit zu erleben.\nZu Zeiten der Qing-Dynastie lebten nur neun Familien an diesem Ort. Damals bestellte man bei Lieferungen immer „neun Portionen“. Daraus wurde der Name des Ortes, der bis heute bleibt.\nWer nach Jiufen kommt, muss unbedingt Tee in einem Teehaus trinken. Eines der bekanntesten ist das Jiufen Teahouse in einem alten japanischen Haus. Wer es betritt, fühlt sich in die alte Zeit zurückversetzt.\nDer Ort war lange eine Minenstadt, in der Gold und Kohle abgebaut wurden. Heute sind noch einige Tunnel zu sehen. Ebenfalls sehenswert ist das Jiufen Gold Mine Museum.\nBeliebt ist auch die Wanderung hinauf auf den Jilong-Berg. Der Weg zum Gipfel dauert ca. 40-45 Minuten. Wer oben ankommt, wird mit einer Aussicht auf die Küste und Gebirgsketten belohnt. Filme verhelfen Jiufen zu neuer Bekanntheit. Insbesondere mit dem Film „Die Stadt der Traurigkeit“ erwachte Jiufeng wieder und entwickelte sich in den 1990er Jahren zum beliebten Touristenziel. Der Film gewann als erster taiwanischer Film den Goldenen Löwen in Venedig.",
    "exp": "✅ (B) 文末說「Filme verhelfen Jiufen zu neuer Bekanntheit」，尤其電影「Die Stadt der Traurigkeit」（悲情城市）讓九份「erwachte wieder」（重新甦醒），在 1990 年代成為熱門觀光地，所以復興的原因是描繪九份故事的電影。\n❌ (A) 文章只說九份過去是開採金礦與煤礦的礦城，沒有提到 1990 年代發現新金礦。\n❌ (C) 黃金博物館（Gold Mine Museum）只被列為值得參觀的景點，文章沒說九份是因它開幕而復興。\n❌ (D) 海景是九份出名的原因之一，但文章明確把 1990 年代重新受到關注歸功於電影，不是景觀。\n📚 出處：德語閱讀測驗：九份觀光介紹（電影帶動九份復興）"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
     "Weil früher das abgebaute Gold in 9 Portionen eingeteilt wurde."
    ],
    "a": 0,
-   "psg": "Eine große Sehenswürdigkeit in Nordtaiwan – Jiufen Jiufen ist eine alte Goldgräberstadt, berühmt für seine malerischen Aussichten über die Umgebung und den pazifischen Ozean. Viele historische Gebäude sind gut erhalten, deshalb kommen viele Besucher, um die vergangene Zeit zu erleben. Zu Zeiten der Qing-Dynastie lebten nur neun Familien an diesem Ort. Damals bestellte man bei Lieferungen immer „neun Portionen“. Daraus wurde der Name des Ortes, der bis heute bleibt. Wer nach Jiufen kommt, muss unbedingt Tee in einem Teehaus trinken. Eines der bekanntesten ist das Jiufen Teahouse in einem alten japanischen Haus. Wer es betritt, fühlt sich in die alte Zeit zurückversetzt. Der Ort war lange eine Minenstadt, in der Gold und Kohle abgebaut wurden. Heute sind noch einige Tunnel zu sehen. Ebenfalls sehenswert ist das Jiufen Gold Mine Museum. Beliebt ist auch die Wanderung hinauf auf den Jilong-Berg. Der Weg zum Gipfel dauert ca. 40-45 Minuten. Wer oben ankommt, wird mit einer Aussicht auf die Küste und Gebirgsketten belohnt. Filme verhelfen Jiufen zu neuer Bekanntheit. Insbesondere mit dem Film „Die Stadt der Traurigkeit“ erwachte Jiufeng wieder und entwickelte sich in den 1990er Jahren zum beliebten Touristenziel. Der Film gewann als erster taiwanischer Film den Goldenen Löwen in Venedig.",
+   "psg": "Eine große Sehenswürdigkeit in Nordtaiwan – Jiufen Jiufen ist eine alte Goldgräberstadt, berühmt für seine malerischen Aussichten über die Umgebung und den pazifischen Ozean. Viele historische Gebäude sind gut erhalten, deshalb kommen viele Besucher, um die vergangene Zeit zu erleben.\nZu Zeiten der Qing-Dynastie lebten nur neun Familien an diesem Ort. Damals bestellte man bei Lieferungen immer „neun Portionen“. Daraus wurde der Name des Ortes, der bis heute bleibt.\nWer nach Jiufen kommt, muss unbedingt Tee in einem Teehaus trinken. Eines der bekanntesten ist das Jiufen Teahouse in einem alten japanischen Haus. Wer es betritt, fühlt sich in die alte Zeit zurückversetzt.\nDer Ort war lange eine Minenstadt, in der Gold und Kohle abgebaut wurden. Heute sind noch einige Tunnel zu sehen. Ebenfalls sehenswert ist das Jiufen Gold Mine Museum.\nBeliebt ist auch die Wanderung hinauf auf den Jilong-Berg. Der Weg zum Gipfel dauert ca. 40-45 Minuten. Wer oben ankommt, wird mit einer Aussicht auf die Küste und Gebirgsketten belohnt. Filme verhelfen Jiufen zu neuer Bekanntheit. Insbesondere mit dem Film „Die Stadt der Traurigkeit“ erwachte Jiufeng wieder und entwickelte sich in den 1990er Jahren zum beliebten Touristenziel. Der Film gewann als erster taiwanischer Film den Goldenen Löwen in Venedig.",
    "exp": "✅ (A) 文章說清朝時這裡只住了九戶人家（nur neun Familien），送貨時總是訂「neun Portionen」（九份），地名由此而來並沿用至今，與選項完全相符。\n❌ (B) 文章沒有說這九戶人家來自日本；提到日本的只有九份茶坊位於一棟日式老屋。\n❌ (C) 「Teefelder」是茶園，文章只建議到茶館喝茶，從未提到茶園，更與地名由來無關。\n❌ (D) 地名中的「九份」指的是貨品分成九份，對應九戶人家，不是把開採出的黃金分成九份。\n📚 出處：德語閱讀測驗：九份觀光介紹（地名由來）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
     "Weil das gesund ist."
    ],
    "a": 1,
-   "psg": "Eine große Sehenswürdigkeit in Nordtaiwan – Jiufen Jiufen ist eine alte Goldgräberstadt, berühmt für seine malerischen Aussichten über die Umgebung und den pazifischen Ozean. Viele historische Gebäude sind gut erhalten, deshalb kommen viele Besucher, um die vergangene Zeit zu erleben. Zu Zeiten der Qing-Dynastie lebten nur neun Familien an diesem Ort. Damals bestellte man bei Lieferungen immer „neun Portionen“. Daraus wurde der Name des Ortes, der bis heute bleibt. Wer nach Jiufen kommt, muss unbedingt Tee in einem Teehaus trinken. Eines der bekanntesten ist das Jiufen Teahouse in einem alten japanischen Haus. Wer es betritt, fühlt sich in die alte Zeit zurückversetzt. Der Ort war lange eine Minenstadt, in der Gold und Kohle abgebaut wurden. Heute sind noch einige Tunnel zu sehen. Ebenfalls sehenswert ist das Jiufen Gold Mine Museum. Beliebt ist auch die Wanderung hinauf auf den Jilong-Berg. Der Weg zum Gipfel dauert ca. 40-45 Minuten. Wer oben ankommt, wird mit einer Aussicht auf die Küste und Gebirgsketten belohnt. Filme verhelfen Jiufen zu neuer Bekanntheit. Insbesondere mit dem Film „Die Stadt der Traurigkeit“ erwachte Jiufeng wieder und entwickelte sich in den 1990er Jahren zum beliebten Touristenziel. Der Film gewann als erster taiwanischer Film den Goldenen Löwen in Venedig.",
+   "psg": "Eine große Sehenswürdigkeit in Nordtaiwan – Jiufen Jiufen ist eine alte Goldgräberstadt, berühmt für seine malerischen Aussichten über die Umgebung und den pazifischen Ozean. Viele historische Gebäude sind gut erhalten, deshalb kommen viele Besucher, um die vergangene Zeit zu erleben.\nZu Zeiten der Qing-Dynastie lebten nur neun Familien an diesem Ort. Damals bestellte man bei Lieferungen immer „neun Portionen“. Daraus wurde der Name des Ortes, der bis heute bleibt.\nWer nach Jiufen kommt, muss unbedingt Tee in einem Teehaus trinken. Eines der bekanntesten ist das Jiufen Teahouse in einem alten japanischen Haus. Wer es betritt, fühlt sich in die alte Zeit zurückversetzt.\nDer Ort war lange eine Minenstadt, in der Gold und Kohle abgebaut wurden. Heute sind noch einige Tunnel zu sehen. Ebenfalls sehenswert ist das Jiufen Gold Mine Museum.\nBeliebt ist auch die Wanderung hinauf auf den Jilong-Berg. Der Weg zum Gipfel dauert ca. 40-45 Minuten. Wer oben ankommt, wird mit einer Aussicht auf die Küste und Gebirgsketten belohnt. Filme verhelfen Jiufen zu neuer Bekanntheit. Insbesondere mit dem Film „Die Stadt der Traurigkeit“ erwachte Jiufeng wieder und entwickelte sich in den 1990er Jahren zum beliebten Touristenziel. Der Film gewann als erster taiwanischer Film den Goldenen Löwen in Venedig.",
    "exp": "✅ (B) 文章說登上基隆山頂約需 40～45 分鐘，「Wer oben ankommt, wird mit einer Aussicht auf die Küste und Gebirgsketten belohnt」，抵達山頂可看到海岸與山脈的景色，所以值得一爬是因為能欣賞美景。\n❌ (A) 文章沒有說登山步道上可以買茶；喝茶是在九份的茶館。\n❌ (C) 在茶館喝茶是九份老街的必做之事，文章沒說基隆山上可以喝茶。\n❌ (D) 爬山有益健康是常識，但文章並未以此作為登基隆山的理由，題目問的是依文章內容。\n📚 出處：德語閱讀測驗：九份觀光介紹（基隆山步道與景觀）"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
     "Einkäufe machen."
    ],
    "a": 1,
-   "psg": "Eine große Sehenswürdigkeit in Nordtaiwan – Jiufen Jiufen ist eine alte Goldgräberstadt, berühmt für seine malerischen Aussichten über die Umgebung und den pazifischen Ozean. Viele historische Gebäude sind gut erhalten, deshalb kommen viele Besucher, um die vergangene Zeit zu erleben. Zu Zeiten der Qing-Dynastie lebten nur neun Familien an diesem Ort. Damals bestellte man bei Lieferungen immer „neun Portionen“. Daraus wurde der Name des Ortes, der bis heute bleibt. Wer nach Jiufen kommt, muss unbedingt Tee in einem Teehaus trinken. Eines der bekanntesten ist das Jiufen Teahouse in einem alten japanischen Haus. Wer es betritt, fühlt sich in die alte Zeit zurückversetzt. Der Ort war lange eine Minenstadt, in der Gold und Kohle abgebaut wurden. Heute sind noch einige Tunnel zu sehen. Ebenfalls sehenswert ist das Jiufen Gold Mine Museum. Beliebt ist auch die Wanderung hinauf auf den Jilong-Berg. Der Weg zum Gipfel dauert ca. 40-45 Minuten. Wer oben ankommt, wird mit einer Aussicht auf die Küste und Gebirgsketten belohnt. Filme verhelfen Jiufen zu neuer Bekanntheit. Insbesondere mit dem Film „Die Stadt der Traurigkeit“ erwachte Jiufeng wieder und entwickelte sich in den 1990er Jahren zum beliebten Touristenziel. Der Film gewann als erster taiwanischer Film den Goldenen Löwen in Venedig.",
+   "psg": "Eine große Sehenswürdigkeit in Nordtaiwan – Jiufen Jiufen ist eine alte Goldgräberstadt, berühmt für seine malerischen Aussichten über die Umgebung und den pazifischen Ozean. Viele historische Gebäude sind gut erhalten, deshalb kommen viele Besucher, um die vergangene Zeit zu erleben.\nZu Zeiten der Qing-Dynastie lebten nur neun Familien an diesem Ort. Damals bestellte man bei Lieferungen immer „neun Portionen“. Daraus wurde der Name des Ortes, der bis heute bleibt.\nWer nach Jiufen kommt, muss unbedingt Tee in einem Teehaus trinken. Eines der bekanntesten ist das Jiufen Teahouse in einem alten japanischen Haus. Wer es betritt, fühlt sich in die alte Zeit zurückversetzt.\nDer Ort war lange eine Minenstadt, in der Gold und Kohle abgebaut wurden. Heute sind noch einige Tunnel zu sehen. Ebenfalls sehenswert ist das Jiufen Gold Mine Museum.\nBeliebt ist auch die Wanderung hinauf auf den Jilong-Berg. Der Weg zum Gipfel dauert ca. 40-45 Minuten. Wer oben ankommt, wird mit einer Aussicht auf die Küste und Gebirgsketten belohnt. Filme verhelfen Jiufen zu neuer Bekanntheit. Insbesondere mit dem Film „Die Stadt der Traurigkeit“ erwachte Jiufeng wieder und entwickelte sich in den 1990er Jahren zum beliebten Touristenziel. Der Film gewann als erster taiwanischer Film den Goldenen Löwen in Venedig.",
    "exp": "✅ (B) 文章原句「Wer nach Jiufen kommt, muss unbedingt Tee in einem Teehaus trinken」，到九份一定要在茶館喝茶，與選項一致；題目的「unbedingt」（務必）正是對應這句。\n❌ (A) 「Geisterhaus」是鬼屋，文章完全沒有提到。\n❌ (C) 文章提到可從基隆山頂眺望海岸，但沒說「一定要」拍攝海岸。\n❌ (D) 購物（Einkäufe machen）在文章中未被提及，更不是必做之事。\n📚 出處：德語閱讀測驗：九份觀光介紹（九份茶坊）"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
     "Der Abbau des Goldes."
    ],
    "a": 3,
-   "psg": "Eine große Sehenswürdigkeit in Nordtaiwan – Jiufen Jiufen ist eine alte Goldgräberstadt, berühmt für seine malerischen Aussichten über die Umgebung und den pazifischen Ozean. Viele historische Gebäude sind gut erhalten, deshalb kommen viele Besucher, um die vergangene Zeit zu erleben. Zu Zeiten der Qing-Dynastie lebten nur neun Familien an diesem Ort. Damals bestellte man bei Lieferungen immer „neun Portionen“. Daraus wurde der Name des Ortes, der bis heute bleibt. Wer nach Jiufen kommt, muss unbedingt Tee in einem Teehaus trinken. Eines der bekanntesten ist das Jiufen Teahouse in einem alten japanischen Haus. Wer es betritt, fühlt sich in die alte Zeit zurückversetzt. Der Ort war lange eine Minenstadt, in der Gold und Kohle abgebaut wurden. Heute sind noch einige Tunnel zu sehen. Ebenfalls sehenswert ist das Jiufen Gold Mine Museum. Beliebt ist auch die Wanderung hinauf auf den Jilong-Berg. Der Weg zum Gipfel dauert ca. 40-45 Minuten. Wer oben ankommt, wird mit einer Aussicht auf die Küste und Gebirgsketten belohnt. Filme verhelfen Jiufen zu neuer Bekanntheit. Insbesondere mit dem Film „Die Stadt der Traurigkeit“ erwachte Jiufeng wieder und entwickelte sich in den 1990er Jahren zum beliebten Touristenziel. Der Film gewann als erster taiwanischer Film den Goldenen Löwen in Venedig.",
+   "psg": "Eine große Sehenswürdigkeit in Nordtaiwan – Jiufen Jiufen ist eine alte Goldgräberstadt, berühmt für seine malerischen Aussichten über die Umgebung und den pazifischen Ozean. Viele historische Gebäude sind gut erhalten, deshalb kommen viele Besucher, um die vergangene Zeit zu erleben.\nZu Zeiten der Qing-Dynastie lebten nur neun Familien an diesem Ort. Damals bestellte man bei Lieferungen immer „neun Portionen“. Daraus wurde der Name des Ortes, der bis heute bleibt.\nWer nach Jiufen kommt, muss unbedingt Tee in einem Teehaus trinken. Eines der bekanntesten ist das Jiufen Teahouse in einem alten japanischen Haus. Wer es betritt, fühlt sich in die alte Zeit zurückversetzt.\nDer Ort war lange eine Minenstadt, in der Gold und Kohle abgebaut wurden. Heute sind noch einige Tunnel zu sehen. Ebenfalls sehenswert ist das Jiufen Gold Mine Museum.\nBeliebt ist auch die Wanderung hinauf auf den Jilong-Berg. Der Weg zum Gipfel dauert ca. 40-45 Minuten. Wer oben ankommt, wird mit einer Aussicht auf die Küste und Gebirgsketten belohnt. Filme verhelfen Jiufen zu neuer Bekanntheit. Insbesondere mit dem Film „Die Stadt der Traurigkeit“ erwachte Jiufeng wieder und entwickelte sich in den 1990er Jahren zum beliebten Touristenziel. Der Film gewann als erster taiwanischer Film den Goldenen Löwen in Venedig.",
    "exp": "✅ (D) 文章用過去式說九份「war lange eine Minenstadt, in der Gold und Kohle abgebaut wurden」，表示開採金礦是過去的事，現在已不再採金，所以「nicht mehr erhalten」（已不存在）的是採金活動。\n❌ (A) 地名「九份」文章說「der bis heute bleibt」，一直保留到今天。\n❌ (B) 文章說許多歷史建築保存良好（gut erhalten），九份茶坊就位於一棟日式老屋中。\n❌ (C) 文章說「Heute sind noch einige Tunnel zu sehen」，至今仍看得到部分礦坑隧道。\n📚 出處：德語閱讀測驗：九份觀光介紹（礦城歷史與現存遺跡）"
   },
   {
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
     "dazu"
    ],
    "a": 0,
-   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können. Auch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) .",
+   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können.\nAuch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) .",
    "exp": "✅ (A) verzichten 固定搭配介系詞 auf（放棄、不做某事），代指前文的「到山區旅行」時用代副詞 darauf。全句：七、八月因豪雨，應避免前往山區，因為土石崩落可能使道路無法通行。\n❌ (B) daran 由 an 構成，搭配 denken an（想到）、teilnehmen an（參加）等動詞，不與 verzichten 連用。\n❌ (C) dafür 由 für 構成，搭配 sich interessieren für（對……感興趣）等動詞，不符。\n❌ (D) dazu 由 zu 構成，搭配 einladen zu（邀請）、gehören zu（屬於）等動詞，不符。\n📚 出處：德語語法：動詞與固定介系詞搭配（verzichten auf＋第四格）及代副詞（Pronominaladverbien）"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
     "in Erwägung"
    ],
    "a": 3,
-   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können. Auch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) .",
+   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können.\nAuch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) .",
    "exp": "✅ (D) 「etwas in Erwägung ziehen」是固定的動名詞搭配，意為「考慮某事」，被動式為「in Erwägung gezogen werden」。文意：只有在臺灣有家庭可以一起過節時，才應考慮在農曆新年期間來訪。\n❌ (A) in Kauf 搭配 nehmen，「in Kauf nehmen」意為忍受、接受不利的後果，不與 ziehen 連用。\n❌ (B) in Gang 搭配 setzen 或 bringen，意為啟動、使運轉，動詞與語意都不合。\n❌ (C) in Betrieb 搭配 nehmen 或 setzen，意為啟用機器或設施，不能用於旅行計畫。\n📚 出處：德語語法：功能動詞結構（Funktionsverbgefüge）in Erwägung ziehen"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
     "ausgeschieden"
    ],
    "a": 1,
-   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können. Auch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) .",
+   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können.\nAuch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) .",
    "exp": "✅ (B) ausgebucht 意為「被訂滿的」，用於旅館、班機與火車。文意：農曆新年是臺灣人的旅遊與休假高峰，旅館、飛機與火車多半在幾週前就已客滿。\n❌ (A) ausgeglichen 意為「平衡的、沉穩的」，用於收支或個性，不能形容旅館與車票的狀況。\n❌ (C) aussortiert 意為「被挑出淘汰的」，用於整理物品，語意不通。\n❌ (D) ausgeschieden 意為「退出、被淘汰」，用於比賽或離職，與訂位無關。\n📚 出處：德語詞彙：前綴 aus- 的動詞過去分詞與旅遊訂位用語（ausgebucht）"
   },
   {
@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 農曆春節期間台灣正值冬季，天氣雖偏涼但並非特別惡劣，「天氣太差」不是不建議外國旅客此時來訪的理由，故本題選它。\n❌ (A) 春節返鄉與出遊人潮使景點、交通處處爆滿，確實是不建議前來的理由。\n❌ (B) 許多商家、小吃店春節期間休息數日，旅客生活不便，理由成立。\n❌ (D) 旅館在春節旺季一房難求且價格高漲，也是實際存在的困擾。\n📚 出處：台灣觀光常識：農曆春節期間的交通、商家與住宿狀況",
-   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können. Auch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) ."
+   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können.\nAuch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) ."
   },
   {
    "n": 80,
@@ -1143,7 +1143,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 七、八月是台灣的颱風與梅雨後的強降雨季節，山區豪雨容易引發土石流與坍方，因此不建議此時入山。\n❌ (A) 高山氣溫其實比平地低，「太熱」不是入山的主要風險。\n❌ (C) 入山證（生態保護區、管制區）全年皆可依規定申請，並非夏季不予核發。\n❌ (D) 地震在台灣沒有明顯的季節性，不會集中在七、八月。\n📚 出處：台灣氣候與登山安全：颱風季（7–9 月）豪雨與土石流風險",
-   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können. Auch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) ."
+   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können.\nAuch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) ."
   }
  ]
 };

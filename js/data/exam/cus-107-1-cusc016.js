@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusc016'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Mimi: I want strawberry ice-cream, Dad. Father: Well, it’s ＿＿＿ . You can order it later, but you must eat something else first. Mimi: ...OK! Then I’ll have beef noodles.",
+   "q": "Mimi: I want strawberry ice-cream, Dad.\nFather: Well, it’s ＿＿＿ . You can order it later, but you must eat something else first.\nMimi: ...OK! Then I’ll have beef noodles.",
    "o": [
     "dessert",
     "dinner",
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusc016'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Vicky: Why is Jack laughing so loud? ＿＿＿ Oliver: Oh, nothing.",
+   "q": "Vicky: Why is Jack laughing so loud? ＿＿＿\nOliver: Oh, nothing.",
    "o": [
     "Is it so sad?",
     "Who cares?",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusc016'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Penny: You look really unhappy. What’s wrong? Tom: ＿＿＿ .Penny: You should go and see a doctor.",
+   "q": "Penny: You look really unhappy. What’s wrong?\nTom: ＿＿＿ .\nPenny: You should go and see a doctor.",
    "o": [
     "I have a cold",
     "I finished my homework",

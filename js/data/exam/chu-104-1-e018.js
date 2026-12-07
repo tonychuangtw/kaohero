@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e018'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列程式執行後，S 值為何？S=0:C=2Do While C<=5For I = 1 To CS=S+1Next IC=C+2LoopPrint S",
+   "q": "下列程式執行後，S 值為何？\nS=0:C=2\nDo While C<=5\n  For I = 1 To C\n    S=S+1\n  Next I\n  C=C+2\nLoop\nPrint S",
    "o": [
     "2",
     "6",

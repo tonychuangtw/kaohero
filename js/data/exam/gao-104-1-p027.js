@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p027'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "請將下列兩個 8 位元有號 2 的補數相減，求其結果，答案為 10 進位表示式。10001010-11111110",
+   "q": "請將下列兩個 8 位元有號 2 的補數相減，求其結果，答案為 10 進位表示式。\n10001010-11111110",
    "o": [
     "126",
     "-116",
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p027'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列是 C 語言之函數 fun1，當此函數被呼叫時，傳入參數 number 為 5 時，請問此函數回傳多少？unsigned long long int fun1(unsigned int number){if (number <= 1) return 1;else return (number * fun1(number - 1));}",
+   "q": "下列是 C 語言之函數 fun1，當此函數被呼叫時，傳入參數 number 為 5 時，請問此函數回傳多少？unsigned long long int fun1(unsigned int number)\n{\n    if (number <= 1) return 1;\n    else return (number * fun1(number - 1));\n}",
    "o": [
     "1",
     "24",
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p027'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列是 C 語言之函數 fun2，當此函數被呼叫時，傳入參數 num1 和 num2 分別為 5 和 55，請問此函數執行完畢後，num1 和 num2 分別為多少？void fun2 (int *num1, int *num2){int num3 = *num1;*num1 = *num2;*num2 = num3;}",
+   "q": "下列是 C 語言之函數 fun2，當此函數被呼叫時，傳入參數 num1 和 num2 分別為 5 和 55，請問此函數執行完畢後，num1 和 num2 分別為多少？\nvoid fun2 (int *num1, int *num2)\n{\n   int num3 = *num1;\n   *num1 = *num2;\n   *num2 = num3;\n}",
    "o": [
     "55 和 5",
     "5 和 55",
@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p027'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "當主程式呼叫下列函數，並設定引數 n=5 時，該函數傳回的值為：int f(int n){int ans;if (n == 0 || n == 1)ans = 1;elseans = f(n-1)+f(n-2);return ans;}",
+   "q": "當主程式呼叫下列函數，並設定引數 n=5 時，該函數傳回的值為：\nint f(int n)\n   {\n       int ans;\n       if (n == 0 || n == 1)\n           ans = 1;\n       else\n           ans = f(n-1)+f(n-2);\n       return ans;\n   }",
    "o": [
     "2",
     "5",

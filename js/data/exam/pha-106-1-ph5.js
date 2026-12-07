@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "陳小姐20歲，因第一型糖尿病接受insulin injection治療，包括insulin aspart 5 units SC tid ac與insulin glargine 14 units SC hs。最近血糖控制良好，惟常有夜間盜汗，作噩夢，睡醒後嚴重頭痛問題，以下是她最近血糖監測結果，其後續治療的建議為何？7 AM 140～240 mg/dLNoon 120～150 mg/dL5 PM 90～130 mg/dL11 PM 90～120 mg/dL3 AM 60～90 mg/dL",
+   "q": "陳小姐20歲，因第一型糖尿病接受insulin injection治療，包括insulin aspart 5 units SC tid ac與insulin glargine 14 units SC hs。最近血糖控制良好，惟常有夜間盜汗，作噩夢，睡醒後嚴重頭痛問題，以下是她最近血糖監測結果，其後續治療的建議為何？\n7 AM 140～240 mg/dLNoon 120～150 mg/dL5 PM 90～130 mg/dL11 PM 90～120 mg/dL3 AM 60～90 mg/dL",
    "o": [
     "提高早餐前insulin aspart劑量",
     "提高三餐前insulin aspart劑量",
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "詹先生35歲，經胃鏡檢查發現有胃潰瘍，採樣檢查幽門螺旋桿菌（H. pylori），並處方proton pump inhibitor（PPI）。病人因喉嚨痛、鼻塞及流鼻水等症狀已服用兩週感冒藥，依序回答下列三題。下列何者不可能是詹先生之PPI處方？",
+   "q": "詹先生35歲，經胃鏡檢查發現有胃潰瘍，採樣檢查幽門螺旋桿菌（H. pylori），並處方proton pump inhibitor（PPI）。病人因喉嚨痛、鼻塞及流鼻水等症狀已服用兩週感冒藥，依序回答下列三題。\n下列何者不可能是詹先生之PPI處方？",
    "o": [
     "aripiprazole 15 mg qd",
     "rabeprazole 20 mg qd",
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "郭先生罹患急性骨髓性白血病（acute myeloid leukemia）M4。分類為低風險（good-risk），已經接受7+3（cytarabine+daunorubicin）達到控制，之後以高劑量cytarabine治療一次後，預備進行異體幹細胞移植。依序回答下列三題。郭先生所接受高劑量cytarabine的目的為何？",
+   "q": "郭先生罹患急性骨髓性白血病（acute myeloid leukemia）M4。分類為低風險（good-risk），已經接受7+3（cytarabine+daunorubicin）達到控制，之後以高劑量cytarabine治療一次後，預備進行異體幹細胞移植。依序回答下列三題。\n郭先生所接受高劑量cytarabine的目的為何？",
    "o": [
     "consolidation therapy",
     "induction therapy",

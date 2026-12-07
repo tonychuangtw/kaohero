@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Being creative involves making the best use of your senses: for example, it means looking at the same ＿＿＿ object from many different ________.",
+   "q": "Being creative involves making the best use of your senses: for example, it means looking at the same object from many different ________.",
    "o": [
     "invocations",
     "perspectives",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Human began ________ food about 10,000 years ago; otherwise, they would not have developed a stable ＿＿＿ food source.",
+   "q": "Human began ________ food about 10,000 years ago; otherwise, they would not have developed a stable food source.",
    "o": [
     "acquiring",
     "delivering",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Although each language in the world may have a very ________ set of words and grammar, all of them ＿＿＿ have similar parts of speech.",
+   "q": "Although each language in the world may have a very ________ set of words and grammar, all of them have similar parts of speech.",
    "o": [
     "mutual",
     "rational",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Since the last half of the twentieth century, our way of life has been ________ by gadgets of all types: ＿＿＿ television sets and DVDs, cell phones and computers, just to name a few.",
+   "q": "Since the last half of the twentieth century, our way of life has been ________ by gadgets of all types: television sets and DVDs, cell phones and computers, just to name a few.",
    "o": [
     "substantiated",
     "compromised",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Should the Prime Minister receive another vote of no confidence, sh e would be forced to ________ ＿＿＿ her government.",
+   "q": "Should the Prime Minister receive another vote of no confidence, sh e would be forced to ________ her government.",
    "o": [
     "approve",
     "condemn",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "When we have leftover cooked stew or other food with meat, it is suggested that the food should be ＿＿＿ ________ to room temperature, and then put in the refrigerator.",
+   "q": "When we have leftover cooked stew or other food with meat, it is suggested that the food should be ________ to room temperature, and then put in the refrigerator.",
    "o": [
     "heated",
     "cooled",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Recently more and more men are ________ new roles and entering new careers that previously were nearly ＿＿＿ all female. For example, we are now seeing more male nurses.",
+   "q": "Recently more and more men are ________ new roles and entering new careers that previously were nearly all female. For example, we are now seeing more male nurses.",
    "o": [
     "taking on",
     "laying off",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Studies have shown that many people are very concerned about the amount of sex and violence ________ ＿＿＿ in television shows.",
+   "q": "Studies have shown that many people are very concerned about the amount of sex and violence ________ in television shows.",
    "o": [
     "polluted",
     "depicted",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "We thought our experimental design was flawless, but it turns ________ that we failed to control an ＿＿＿ important variable.",
+   "q": "We thought our experimental design was flawless, but it turns ________ that we failed to control an important variable.",
    "o": [
     "in",
     "on",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "She and I argue a lot, but if we could just sit down and talk things over, I think we could ________ ＿＿＿ our differences.",
+   "q": "She and I argue a lot, but if we could just sit down and talk things over, I think we could ________ our differences.",
    "o": [
     "put over",
     "hang up",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "We have ________ all of our travel funds for the year; any trips from now on will have to be paid for out of ＿＿＿ our own pockets.",
+   "q": "We have ________ all of our travel funds for the year; any trips from now on will have to be paid for out of our own pockets.",
    "o": [
     "used up",
     "asked for",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Professionals who seek career experience outside of their home countries may feel the need to ________ ＿＿＿ with a new challenge.",
+   "q": "Professionals who seek career experience outside of their home countries may feel the need to ________ with a new challenge.",
    "o": [
     "swing back and forth",
     "recharge their batteries",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "When you are interviewed, you had better not volunteer any additional information because that could ＿＿＿ ________ you.",
+   "q": "When you are interviewed, you had better not volunteer any additional information because that could ________ you.",
    "o": [
     "perform for",
     "cut down on",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Human beings often like to be part of a group, so it comes as no surprise that they would do something ＿＿＿ to ________.",
+   "q": "Human beings often like to be part of a group, so it comes as no surprise that they would do something to ________.",
    "o": [
     "get an early start",
     "look for peer identity",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "This girl was very happy to ________ publicity that came with her relationship with the most celebrated ＿＿＿ soccer player in the world.",
+   "q": "This girl was very happy to ________ publicity that came with her relationship with the most celebrated soccer player in the world.",
    "o": [
     "fall short of",
     "stay out with",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "What the lawyer advised the couple was to ________ with a trained and licensed marriage counselor before ＿＿＿ the two even contemplated getting a divorce.",
+   "q": "What the lawyer advised the couple was to ________ with a trained and licensed marriage counselor before the two even contemplated getting a divorce.",
    "o": [
     "confer",
     "mingle",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "He is not good at talking to strangers. When he tries to make polite conversation, it often ________ ＿＿＿ uncomfortable silence.",
+   "q": "He is not good at talking to strangers. When he tries to make polite conversation, it often ________ uncomfortable silence.",
    "o": [
     "fills out",
     "takes up",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Doing the housework is one of those things that you can do frequently with ________ effort, or infrequently ＿＿＿ with a whole lot of work.",
+   "q": "Doing the housework is one of those things that you can do frequently with ________ effort, or infrequently with a whole lot of work.",
    "o": [
     "cautious",
     "adequate",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Many people believe that wealth is like health: ________ its utter absence can breed misery, having it does ＿＿＿ not guarantee happiness.",
+   "q": "Many people believe that wealth is like health: ________ its utter absence can breed misery, having it does not guarantee happiness.",
    "o": [
     "When",
     "Before",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Many people agree that America is not only a country of wealth and riches, but also a country of ＿＿＿ homelessness and ________.",
+   "q": "Many people agree that America is not only a country of wealth and riches, but also a country of homelessness and ________.",
    "o": [
     "relief",
     "venture",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "These two articles both discuss material goods; ________, they take different views about the value of ＿＿＿ possessions.",
+   "q": "These two articles both discuss material goods; ________, they take different views about the value of possessions.",
    "o": [
     "however",
     "therefore",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Tourism ________ refers to the amount paid for the acquisition of consumption goods and services for and ＿＿＿ during tourism trips.",
+   "q": "Tourism ________ refers to the amount paid for the acquisition of consumption goods and services for and during tourism trips.",
    "o": [
     "deficit",
     "expenditure",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Climate tourism has become a new ________ in the booming ecotourism due to the global warming in ＿＿＿ recent years.",
+   "q": "Climate tourism has become a new ________ in the booming ecotourism due to the global warming in recent years.",
    "o": [
     "closure",
     "compartment",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "The policy of Taiwan tourism is to reach the goals of development of international tourism, _______of ＿＿＿ domestic travel quality, and increased foreign-exchange revenues.",
+   "q": "The policy of Taiwan tourism is to reach the goals of development of international tourism, _______of domestic travel quality, and increased foreign-exchange revenues.",
    "o": [
     "abatement",
     "debasement",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "The ________ statement of Tourism Malaysia is “marketing Malaysia as a destination of excellence to ＿＿＿ make tourism industry a major contributor to the socio-economic development of the nation.”",
+   "q": "The ________ statement of Tourism Malaysia is “marketing Malaysia as a destination of excellence to make tourism industry a major contributor to the socio-economic development of the nation.”",
    "o": [
     "admission",
     "commission",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "After the 311 disaster in Japan in 2011, many Japanese began to advocate for the ________ of the use of ＿＿＿ nuclear power.",
+   "q": "After the 311 disaster in Japan in 2011, many Japanese began to advocate for the ________ of the use of nuclear power.",
    "o": [
     "authorization",
     "banning",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "The mission of The Walt Disney Company is to be one of the world’s ________ producers and providers of ＿＿＿ entertainment and information.",
+   "q": "The mission of The Walt Disney Company is to be one of the world’s ________ producers and providers of entertainment and information.",
    "o": [
     "deteriorating",
     "leading",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 全文先說明住宿業為觀光核心，再將飯店分為連鎖與獨立兩類並分別介紹，主題為「住宿市場的結構」，最適合作為標題。\n❌ (B) 只涵蓋連鎖飯店，未包含獨立飯店，範圍過窄。\n❌ (C) 文中未強調兩者之間的競爭對抗，重點在分類與特徵。\n❌ (D) 消費者觀點僅為部分內容，非全文主旨。\n📚 出處：觀光餐旅英文——Accommodation market 閱讀理解（主旨題）",
-   "psg": "Accommodation is known as the heart of tourism, and hotels are the hub of accommodation. The hotel industry is both complex and highly competitive. Hotels can be categorized into either chains or independent ones. The former refers to major chains such as Sheraton, Hilton, and Accor. The major chains use different brands as a strategy to gain access to different segments of the accommodation market. Accor, for example, is an European leader and worldwide group which owns various brands from the very high-end Sofitel and Pullman to mid-market Mercure to the budget and economy Etap and Formule 1. Consumers who are attracted to such brands know exactly what they want and get: hotels within a given brand cost more or less the same and look and feel very similar no matter where they are located. Whether you are a hardened business executive or timorous first-timer, they can be expected and comforting. Independent hotels are privately owned and managed as a small/family business. They feature a sense of uniqueness, in contrast to the sometimes “identikit air” of the chain hotels. Independents can also offer the client a more personal experience and their staff turnover is generally lower."
+   "psg": "Accommodation is known as the heart of tourism, and hotels are the hub of accommodation. The hotel industry is both complex and highly competitive. Hotels can be categorized into either chains or independent ones. The former refers to major chains such as Sheraton, Hilton, and Accor. The major chains use different brands as a strategy to gain access to different segments of the accommodation market. Accor, for example, is an European leader and worldwide group which owns various brands from the very high-end Sofitel and Pullman to mid-market Mercure to the budget and economy Etap and Formule 1.\nConsumers who are attracted to such brands know exactly what they want and get: hotels within a given brand cost more or less the same and look and feel very similar no matter where they are located. Whether you are a hardened business executive or timorous first-timer, they can be expected and comforting.\nIndependent hotels are privately owned and managed as a small/family business. They feature a sense of uniqueness, in contrast to the sometimes “identikit air” of the chain hotels. Independents can also offer the client a more personal experience and their staff turnover is generally lower."
   },
   {
    "n": 77,
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 文中指出連鎖集團如 Accor 旗下涵蓋高階 Sofitel、中階 Mercure 到平價 Etap 等品牌，顯示連鎖飯店並非只鎖定高階客層，故本敘述不正確。\n❌ (A) 文中說同品牌飯店無論位於何處，外觀與感受都非常相似，敘述正確。\n❌ (B) 文中列舉 Sheraton、Hilton、Accor 為知名連鎖品牌，敘述正確。\n❌ (C) 文中說獨立飯店員工流動率一般較低，故連鎖飯店流動率較高，敘述正確。\n📚 出處：觀光餐旅英文——Chain vs. independent hotels 閱讀理解（細節題）",
-   "psg": "Accommodation is known as the heart of tourism, and hotels are the hub of accommodation. The hotel industry is both complex and highly competitive. Hotels can be categorized into either chains or independent ones. The former refers to major chains such as Sheraton, Hilton, and Accor. The major chains use different brands as a strategy to gain access to different segments of the accommodation market. Accor, for example, is an European leader and worldwide group which owns various brands from the very high-end Sofitel and Pullman to mid-market Mercure to the budget and economy Etap and Formule 1. Consumers who are attracted to such brands know exactly what they want and get: hotels within a given brand cost more or less the same and look and feel very similar no matter where they are located. Whether you are a hardened business executive or timorous first-timer, they can be expected and comforting. Independent hotels are privately owned and managed as a small/family business. They feature a sense of uniqueness, in contrast to the sometimes “identikit air” of the chain hotels. Independents can also offer the client a more personal experience and their staff turnover is generally lower."
+   "psg": "Accommodation is known as the heart of tourism, and hotels are the hub of accommodation. The hotel industry is both complex and highly competitive. Hotels can be categorized into either chains or independent ones. The former refers to major chains such as Sheraton, Hilton, and Accor. The major chains use different brands as a strategy to gain access to different segments of the accommodation market. Accor, for example, is an European leader and worldwide group which owns various brands from the very high-end Sofitel and Pullman to mid-market Mercure to the budget and economy Etap and Formule 1.\nConsumers who are attracted to such brands know exactly what they want and get: hotels within a given brand cost more or less the same and look and feel very similar no matter where they are located. Whether you are a hardened business executive or timorous first-timer, they can be expected and comforting.\nIndependent hotels are privately owned and managed as a small/family business. They feature a sense of uniqueness, in contrast to the sometimes “identikit air” of the chain hotels. Independents can also offer the client a more personal experience and their staff turnover is generally lower."
   },
   {
    "n": 78,
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    ],
    "a": 2,
    "exp": "✅ (C) identikit 指「規格化、千篇一律的形象」，文中說獨立飯店具獨特性，對比連鎖飯店的 identikit air，即「感覺都一樣」的氣息，故選 feeling of being the same。\n❌ (A) 獨特性的感覺是獨立飯店的特徵，與連鎖飯店的 identikit air 相反。\n❌ (B) 歸屬感並非文中所述。\n❌ (D) 容忍感與文意無關。\n📚 出處：觀光餐旅英文——identikit air（千篇一律）詞義推測題",
-   "psg": "Accommodation is known as the heart of tourism, and hotels are the hub of accommodation. The hotel industry is both complex and highly competitive. Hotels can be categorized into either chains or independent ones. The former refers to major chains such as Sheraton, Hilton, and Accor. The major chains use different brands as a strategy to gain access to different segments of the accommodation market. Accor, for example, is an European leader and worldwide group which owns various brands from the very high-end Sofitel and Pullman to mid-market Mercure to the budget and economy Etap and Formule 1. Consumers who are attracted to such brands know exactly what they want and get: hotels within a given brand cost more or less the same and look and feel very similar no matter where they are located. Whether you are a hardened business executive or timorous first-timer, they can be expected and comforting. Independent hotels are privately owned and managed as a small/family business. They feature a sense of uniqueness, in contrast to the sometimes “identikit air” of the chain hotels. Independents can also offer the client a more personal experience and their staff turnover is generally lower."
+   "psg": "Accommodation is known as the heart of tourism, and hotels are the hub of accommodation. The hotel industry is both complex and highly competitive. Hotels can be categorized into either chains or independent ones. The former refers to major chains such as Sheraton, Hilton, and Accor. The major chains use different brands as a strategy to gain access to different segments of the accommodation market. Accor, for example, is an European leader and worldwide group which owns various brands from the very high-end Sofitel and Pullman to mid-market Mercure to the budget and economy Etap and Formule 1.\nConsumers who are attracted to such brands know exactly what they want and get: hotels within a given brand cost more or less the same and look and feel very similar no matter where they are located. Whether you are a hardened business executive or timorous first-timer, they can be expected and comforting.\nIndependent hotels are privately owned and managed as a small/family business. They feature a sense of uniqueness, in contrast to the sometimes “identikit air” of the chain hotels. Independents can also offer the client a more personal experience and their staff turnover is generally lower."
   },
   {
    "n": 79,
@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 文中說 major chains use different brands as a strategy to gain access to different segments of the accommodation market，即許多連鎖飯店針對不同市場區隔，敘述正確。\n❌ (A) Accor 雖有高階品牌，但同時擁有中階與平價品牌，說其為「高階品牌集團」不精確。\n❌ (C) 文中說獨立飯店能提供更個人化體驗且員工流動率低，並未說留不住回客。\n❌ (D) Mercure 屬中階市場，Etap 與 Formule 1 為平價品牌，故 Mercure 並非更經濟。\n📚 出處：觀光餐旅英文——Accommodation market 閱讀理解（細節判斷）",
-   "psg": "Accommodation is known as the heart of tourism, and hotels are the hub of accommodation. The hotel industry is both complex and highly competitive. Hotels can be categorized into either chains or independent ones. The former refers to major chains such as Sheraton, Hilton, and Accor. The major chains use different brands as a strategy to gain access to different segments of the accommodation market. Accor, for example, is an European leader and worldwide group which owns various brands from the very high-end Sofitel and Pullman to mid-market Mercure to the budget and economy Etap and Formule 1. Consumers who are attracted to such brands know exactly what they want and get: hotels within a given brand cost more or less the same and look and feel very similar no matter where they are located. Whether you are a hardened business executive or timorous first-timer, they can be expected and comforting. Independent hotels are privately owned and managed as a small/family business. They feature a sense of uniqueness, in contrast to the sometimes “identikit air” of the chain hotels. Independents can also offer the client a more personal experience and their staff turnover is generally lower."
+   "psg": "Accommodation is known as the heart of tourism, and hotels are the hub of accommodation. The hotel industry is both complex and highly competitive. Hotels can be categorized into either chains or independent ones. The former refers to major chains such as Sheraton, Hilton, and Accor. The major chains use different brands as a strategy to gain access to different segments of the accommodation market. Accor, for example, is an European leader and worldwide group which owns various brands from the very high-end Sofitel and Pullman to mid-market Mercure to the budget and economy Etap and Formule 1.\nConsumers who are attracted to such brands know exactly what they want and get: hotels within a given brand cost more or less the same and look and feel very similar no matter where they are located. Whether you are a hardened business executive or timorous first-timer, they can be expected and comforting.\nIndependent hotels are privately owned and managed as a small/family business. They feature a sense of uniqueness, in contrast to the sometimes “identikit air” of the chain hotels. Independents can also offer the client a more personal experience and their staff turnover is generally lower."
   },
   {
    "n": 80,
@@ -1143,7 +1143,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l004'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 全文未提及獨立飯店彼此結盟或組成 consortium（聯合組織），此推論在文中缺乏依據，故選 C。\n❌ (A) 文中開頭即說飯店業高度競爭，可推得。\n❌ (B) 文中指出連鎖集團以不同品牌鎖定不同市場區隔，可推得兼顧高消費與低預算客層。\n❌ (D) 文中提到 Sofitel 與 Pullman 屬高階品牌，可推得企業主管或名人可能入住。\n📚 出處：觀光餐旅英文——閱讀理解（推論題）",
-   "psg": "Accommodation is known as the heart of tourism, and hotels are the hub of accommodation. The hotel industry is both complex and highly competitive. Hotels can be categorized into either chains or independent ones. The former refers to major chains such as Sheraton, Hilton, and Accor. The major chains use different brands as a strategy to gain access to different segments of the accommodation market. Accor, for example, is an European leader and worldwide group which owns various brands from the very high-end Sofitel and Pullman to mid-market Mercure to the budget and economy Etap and Formule 1. Consumers who are attracted to such brands know exactly what they want and get: hotels within a given brand cost more or less the same and look and feel very similar no matter where they are located. Whether you are a hardened business executive or timorous first-timer, they can be expected and comforting. Independent hotels are privately owned and managed as a small/family business. They feature a sense of uniqueness, in contrast to the sometimes “identikit air” of the chain hotels. Independents can also offer the client a more personal experience and their staff turnover is generally lower."
+   "psg": "Accommodation is known as the heart of tourism, and hotels are the hub of accommodation. The hotel industry is both complex and highly competitive. Hotels can be categorized into either chains or independent ones. The former refers to major chains such as Sheraton, Hilton, and Accor. The major chains use different brands as a strategy to gain access to different segments of the accommodation market. Accor, for example, is an European leader and worldwide group which owns various brands from the very high-end Sofitel and Pullman to mid-market Mercure to the budget and economy Etap and Formule 1.\nConsumers who are attracted to such brands know exactly what they want and get: hotels within a given brand cost more or less the same and look and feel very similar no matter where they are located. Whether you are a hardened business executive or timorous first-timer, they can be expected and comforting.\nIndependent hotels are privately owned and managed as a small/family business. They feature a sense of uniqueness, in contrast to the sometimes “identikit air” of the chain hotels. Independents can also offer the client a more personal experience and their staff turnover is generally lower."
   }
  ]
 };

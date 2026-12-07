@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "王先生58歲，肝臟移植7天後，服用tacrolimus 4 mg bid、prednisolone 20 mg qd、trimethoprim-sulfamethoxazole 80 mg/400 mg qd、valganciclovir 450 mg qd。依序回答下列3題。Tacrolimus血中濃度之理想目標值為：",
+   "q": "王先生58歲，肝臟移植7天後，服用tacrolimus 4 mg bid、prednisolone 20 mg qd、trimethoprim-sulfamethoxazole 80 mg/400 mg qd、valganciclovir 450 mg qd。依序回答下列3題。\nTacrolimus血中濃度之理想目標值為：",
    "o": [
     "5～15 mg/dL",
     "5～15 µg/L",

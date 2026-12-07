@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "依序回答以下三題。下列何者最不可能降低體內 vitamin D 含量？",
+   "q": "依序回答以下三題。\n下列何者最不可能降低體內 vitamin D 含量？",
    "o": [
     "cholestyramine",
     "isoniazid",

@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['chu-112-1-e018'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列 Java 程式執行後的輸出為何？public class Test{public static void main (String[] args){int a= 0;int b= 0;for (int c = 0; c < 4; c++){if (( ++a > 2 )){a++;}}System.out.println (a);}}",
+   "q": "下列 Java 程式執行後的輸出為何？\npublic class Test\n{\n     public static void main (String[] args)\n     {\n          int a= 0;\n          int b= 0;\n          for (int c = 0; c < 4; c++)\n          {\n             if (( ++a > 2 ))\n             {\n               a++;\n             }\n         }\n         System.out.println (a);\n     }\n}",
    "o": [
     "4",
     "5",

@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p027'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Python 程式碼，螢幕上的輸出結果依序為何？var1 = 4var2 = 7while var1<8:while var2>var1:print（var1+var2）var2=var2-1var1=var1+1",
+   "q": "若執行以下的 Python 程式碼，螢幕上的輸出結果依序為何？\nvar1 = 4\nvar2 = 7\nwhile var1<8:\n   while var2>var1:\n       print（var1+var2）\n       var2=var2-1\n    var1=var1+1",
    "o": [
     "11 11",
     "11 10 9",
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p027'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Python 程式碼，螢幕上的輸出結果依序為何？var1 = 4var2 = 30var3 = 60var4 = var1 == 4 and var2 > 30 or var3 > 50var5 = var1 != 2 and not var2 > 26 and var3 >= 80print（var4, var5）",
+   "q": "若執行以下的 Python 程式碼，螢幕上的輸出結果依序為何？\nvar1 = 4\nvar2 = 30\nvar3 = 60\nvar4 = var1 == 4 and var2 > 30 or var3 > 50\nvar5 = var1 != 2 and not var2 > 26 and var3 >= 80\nprint（var4, var5）",
    "o": [
     "True True",
     "True False",

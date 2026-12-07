@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "吳先生目前服用 oxycodone 10 mg/day，依序回答下列三題。Oxycodone 10 mg/day 相當於多少 mg/day 之 IV morphine？〔oral morphine 30 mg＝IV morphine 10 mg；oxycodone oral morphine milligram equivalent（MME）＝1.5〕",
+   "q": "吳先生目前服用 oxycodone 10 mg/day，依序回答下列三題。\nOxycodone 10 mg/day 相當於多少 mg/day 之 IV morphine？〔oral morphine 30 mg＝IV morphine 10 mg；oxycodone oral morphine milligram equivalent（MME）＝1.5〕",
    "o": [
     "5 mg",
     "15 mg",

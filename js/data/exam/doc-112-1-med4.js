@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "有關人格障礙症個案的防衛機轉（defensive mechanism），下列敘述何者最適當？ ①從想像的朋友獲得心理慰藉，是幻想（fantasy） ②和親密伴侶激烈爭吵後，突然忘記自己是誰，是解離（dissociation） ③每次醫師問到過往經驗，個案都不帶感情地詳細描述每一次被父母不良對待的經過和細節，是情感抽離（isolation of affect） ④在醫療過程不想付出努力，指責醫師不專業導致治療成效有限，是投射（projection）",
+   "q": "有關人格障礙症個案的防衛機轉（defensive mechanism），下列敘述何者最適當？\n①從想像的朋友獲得心理慰藉，是幻想（fantasy）\n②和親密伴侶激烈爭吵後，突然忘記自己是誰，是解離（dissociation）\n③每次醫師問到過往經驗，個案都不帶感情地詳細描述每一次被父母不良對待的經過和細節，是情感抽離（isolation of affect）\n④在醫療過程不想付出努力，指責醫師不專業導致治療成效有限，是投射（projection）",
    "o": [
     "僅①③",
     "僅①②④",

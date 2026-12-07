@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e018'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "有下列的磁軌在佇列當中等待存取，而目前「讀寫頭」位置在第 58 磁軌，若採用 SSTF，則讀寫頭需要移動磁軌的總數為何？佇列 = 75,118,167,33,139,12,120,70",
+   "q": "有下列的磁軌在佇列當中等待存取，而目前「讀寫頭」位置在第 58 磁軌，若採用 SSTF，則讀寫頭需要移動磁軌的總數為何？\n佇列 = 75,118,167,33,139,12,120,70",
    "o": [
     "383",
     "235",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e018'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "假設一個無號整數（unsigned short int）占用 2 個位元組，執行下列 C 語言程式後，會出現什麼結果？#include<stdio.h>int main(){unsigned short int n=64;printf(\"%x\\n\", ~n);}",
+   "q": "假設一個無號整數（unsigned short int）占用 2 個位元組，執行下列 C 語言程式後，會出現什麼結果？\n#include<stdio.h>\nint main()\n{\n   unsigned short int n=64;\n   printf(\"%x\\n\", ~n);\n}",
    "o": [
     "ffff",
     "0000",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e018'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列為 JAVA 語法的迴圈，請問執行後 sum 之值為何？sum=0; k=7;for(int number=k; number<=15; number +=2)sum += number;",
+   "q": "下列為 JAVA 語法的迴圈，請問執行後 sum 之值為何？\nsum=0; k=7;\nfor(int number=k; number<=15; number +=2)\n  sum += number;",
    "o": [
     "40",
     "55",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e018'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有兩個資料表，license 儲存所有證照的基本資料，student 則是儲存所有學生們已經考上的證照資料，license的主鍵為 license_id，也是 student 的外來鍵，建立資料表的 SQL 指令如下：CREATE TABLE license (license_id INT PRIMARY KEY, license_category VARCHAR(20) NOT NULL,licensing_units VARCHAR(50) NOT NULL, license_name VARCHAR(100) NOT NULL, series VARCHAR(50)NOT NULL, count INT NOT NULL );CREATE TABLE student (student_id VARCHAR(10) DEFAULT NULL,name VARCHAR(10) NOT NULL, year INT NOT NULL, semester INT NOT NULL,date DATE NOT NULL, license_id INT,CONSTRAINT ______________________ )請問在填空位置內，正確的設定外來鍵的語法為何？",
+   "q": "有兩個資料表，license 儲存所有證照的基本資料，student 則是儲存所有學生們已經考上的證照資料，license的主鍵為 license_id，也是 student 的外來鍵，建立資料表的 SQL 指令如下：\nCREATE TABLE license (license_id INT PRIMARY KEY, license_category VARCHAR(20) NOT NULL,licensing_units VARCHAR(50) NOT NULL, license_name VARCHAR(100) NOT NULL, series VARCHAR(50)NOT NULL, count INT NOT NULL );\nCREATE TABLE student (student_id VARCHAR(10) DEFAULT NULL,name VARCHAR(10) NOT NULL, year INT NOT NULL, semester INT NOT NULL,date DATE NOT NULL, license_id INT,\nCONSTRAINT ______________________ )\n請問在填空位置內，正確的設定外來鍵的語法為何？",
    "o": [
     "FK1 FOREIGN KEY (license_id) REFERENCES license (license_id)",
     "FOREIGN KEY (license_id) REFERENCES license_id",
@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e018'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列 SELECT 結合 UNION 指令的語法，何者錯誤？SELECT Name, Address, City FROM Table1 WHERE City='臺北' ORDER BY City UNIONSELECT Name, Address, City FROM Table2 WHERE City='新北市' ORDER BY City",
+   "q": "下列 SELECT 結合 UNION 指令的語法，何者錯誤？\nSELECT Name, Address, City FROM Table1 WHERE City='臺北' ORDER BY City\nUNION\nSELECT Name, Address, City FROM Table2 WHERE City='新北市' ORDER BY City",
    "o": [
     "第一個 SELECT 中，不必 ORDER BY 子句",
     "每個 SELECT 中，不允許有 WHERE 子句",
@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "若要使用 CSS 語法設定下列的邊界距離，其正確的語法為何？上邊界為 10 pixels下邊界為 5 pixels左邊界為 20 pixels右邊界為 1 pixel",
+   "q": "若要使用 CSS 語法設定下列的邊界距離，其正確的語法為何？\n上邊界為 10 pixels\n下邊界為 5 pixels\n左邊界為 20 pixels\n右邊界為 1 pixel",
    "o": [
     "border-width:10px 20px 5px 1px",
     "border-width:5px 20px 10px 1px",

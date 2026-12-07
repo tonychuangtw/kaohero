@@ -320,7 +320,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "已知程式如下，下列敘述何者正確？#include<stdio.h>#include<iostream>main(){char n1[10], n2[10];gets(n1);gets(n2);if (n1 == n2)printf(\"YES\");elseprintf(\"NO\\n\");system(\"PAUSE\");}",
+   "q": "已知程式如下，下列敘述何者正確？\n#include<stdio.h>\n#include<iostream>\nmain()\n{\n    char n1[10], n2[10];\n    gets(n1);\n    gets(n2);\n    if (n1 == n2)\n        printf(\"YES\");\n    else\n        printf(\"NO\\n\");\n    system(\"PAUSE\");\n}",
    "o": [
     "若輸入兩個字串\"Alice\"與\"Alice\"，則輸出 YES",
     "若輸入兩個字串\"Alice\"與\"Alice\"，則輸出 NO 並跳行",
@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式使用的是何種排序法？#include <stdio.h>int main (void) {in a[10]={2,3,4,1,-1,0,10,8,9,10};in i,j;int iMin;for (j = 0; j < 10-1; j++) {iMin = j;for (i = j+1; i<10; i++) {if (a[i] < a[iMin]) {iMin = i;}}if (iMin !=j) {int tmp = a[j]; a[j] = a[iMin]; a[iMin]= tmp;}}return 0;}",
+   "q": "下列 C 語言程式使用的是何種排序法？\n#include <stdio.h>\nint main (void) {\n   in a[10]={2,3,4,1,-1,0,10,8,9,10};\n   in i,j;\n   int iMin;\n   for (j = 0; j < 10-1; j++) {\n     iMin = j;\n      for (i = j+1; i<10; i++) {\n       if (a[i] < a[iMin]) {\n          iMin = i;\n        }\n       }\n       if (iMin !=j) {\n         int tmp = a[j]; a[j] = a[iMin]; a[iMin]= tmp;\n       }\n     }\n     return 0;\n}",
    "o": [
     "氣泡排序（bubble sort）",
     "選擇排序（selection sort）",
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C 語言撰寫的程式執行後產生的輸出為何？void increment( int i){i++;}int main(){ int i;for(i = 0; i < 10; increment(i)) {}printf(\"i=%d\\n\", i);return 0;}",
+   "q": "下列以 C 語言撰寫的程式執行後產生的輸出為何？\nvoid increment( int i)\n{\n   i++;\n}\nint main()\n{ int i;\n   for(i = 0; i < 10; increment(i)) {}\n   printf(\"i=%d\\n\", i);\n   return 0;\n}",
    "o": [
     "輸出為：i=9",
     "輸出為：i=10",
@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列 Java 程式執行結果輸出為何？import java.lang.*;import java.util.*;class test{public static void main (String[] argv){List<Integer> list=new ArrayList<Integer>();list.add(Integer.valueOf(2));list.add(Integer.valueOf(4));list.add(Integer.valueOf(6));list.add(Integer.valueOf(8));Collections.reverse(list); System.out.println(list.get(0));}}",
+   "q": "下列 Java 程式執行結果輸出為何？\nimport java.lang.*;\nimport java.util.*;\nclass test\n{\npublic static void main (String[] argv)\n{\n  List<Integer> list=new ArrayList<Integer>();\n  list.add(Integer.valueOf(2));\n  list.add(Integer.valueOf(4));\n  list.add(Integer.valueOf(6));\n  list.add(Integer.valueOf(8));\n  Collections.reverse(list);\n  System.out.println(list.get(0));\n}\n}",
    "o": [
     "2",
     "4",
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>main(){int a, b, c;scanf(\"%d\",\"%d\", &a, &b); c=max(a, b);printf(\"%d\\n\", c);system(\"PAUSE\");}",
+   "q": "有關以下 C 語言撰寫之程式，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nmain()\n{\n    int a, b, c;\n    scanf(\"%d\",\"%d\", &a, &b);\n    c=max(a, b);\n    printf(\"%d\\n\", c);\n    system(\"PAUSE\");\n}",
    "o": [
     "若輸入兩個整數 36,19，則輸出為 36 並跳行",
     "若輸入兩個整數 36,19，則輸出為 19 並跳行",
@@ -559,7 +559,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "int i=-1,j=-2,k=3;if(i>0 && ++j>0)k=j;elsek=-j;上述程式碼執行後 k 值為何？",
+   "q": "int i=-1,j=-2,k=3;\nif(i>0 && ++j>0)\n k=j;\nelse\n  k=-j;\n上述程式碼執行後 k 值為何？",
    "o": [
     "k=0",
     "k=1",
@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列 Java 語言程式碼執行後輸出為何？import java.lang.*;class test{public static void main (String[] argv){int num[]={12,8,4,16};int step[]={5,20,15,10};int i, j, temp;for(i=1;i<step.length;i++){j=step[i]%num.length;if (j==0) j++;temp=num[j-1];num[j-1]=num[j];num[j]=temp;}System.out.println(num[3]);}}",
+   "q": "下列 Java 語言程式碼執行後輸出為何？\nimport java.lang.*;\nclass test\n{\npublic static void main (String[] argv)\n{\n  int num[]={12,8,4,16};\n  int step[]={5,20,15,10};\n  int i, j, temp;\n  for(i=1;i<step.length;i++)\n  {\n   j=step[i]%num.length;\n   if (j==0) j++;\n    temp=num[j-1];\n    num[j-1]=num[j];\n    num[j]=temp;\n   }\n   System.out.println(num[3]);\n }\n }",
    "o": [
     "4",
     "8",

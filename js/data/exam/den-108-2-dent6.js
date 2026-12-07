@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列相同直徑的矯正圓線，其彈性（springiness）由大而小的排序為何？SS：不銹鋼矯正線TMA：β-鈦矯正線NiTi：鎳鈦合金矯正線",
+   "q": "下列相同直徑的矯正圓線，其彈性（springiness）由大而小的排序為何？\nSS：不銹鋼矯正線TMA：β-鈦矯正線NiTi：鎳鈦合金矯正線",
    "o": [
     "SS＞TMA＞NiTi",
     "NiTi＞SS＞TMA",

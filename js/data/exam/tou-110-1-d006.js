@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "– Voulez-vous encore des frites ? – Non merci, ＿＿＿ .Choisissez la réponse incorrecte :",
+   "q": "– Voulez-vous encore des frites ? – Non merci, ＿＿＿ .\nChoisissez la réponse incorrecte :",
    "o": [
     "je n’en veux plus",
     "je n’ai plus faim",

@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "依下列藥品仿單所提供的資訊，此藥品最可能屬於下列何種控釋劑型？Dexilant® 60 mg capsule：主成分為dexlansoprazole，在中性及鹼性環境下比在酸性環境更為穩定。 此口服膠囊含2種不同顆粒的混合物，分別具有不同的pH-dependent溶解特性。另外此劑型內含之非活性成分包括：hydroxypropyl cellulose、hydroxypropyl methylcellulose等。",
+   "q": "依下列藥品仿單所提供的資訊，此藥品最可能屬於下列何種控釋劑型？\nDexilant® 60 mg capsule：主成分為dexlansoprazole，在中性及鹼性環境下比在酸性環境更為穩定。 此口服膠囊含2種不同顆粒的混合物，分別具有不同的pH-dependent溶解特性。另外此劑型內含之非活性成分包括：hydroxypropyl cellulose、hydroxypropyl methylcellulose等。",
    "o": [
     "coated beads、enteric-coated capsules",
     "ion-exchange resin system、extended release capsules",

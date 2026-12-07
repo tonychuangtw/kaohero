@@ -465,7 +465,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusc021'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "在 SQL 中有指令：select * from dataTable1 ＿＿＿ minus select ＿＿＿ * from dataTable2對於此指令的描述，下列何者正確？",
+   "q": "在 SQL 中有指令：\nselect * from dataTable1 ＿＿＿ minus select ＿＿＿ * from dataTable2對於此指令的描述，下列何者正確？",
    "o": [
     "此指令為 Data Manipulation Language（DML）",
     "此指令會進行數字減法或者正負號轉換運算",

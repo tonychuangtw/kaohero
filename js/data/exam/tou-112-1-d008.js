@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "-¿____ es la capital de Argentina?-Buenos Aires.",
+   "q": "-¿____ es la capital de Argentina?\n-Buenos Aires.",
    "o": [
     "Qué",
     "Quién",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "-Su pasaporte y el código de reserva, por favor.- Aquí tiene.-¿Ventana o pasillo?- Ventana, gracias.-Es el asiento 52D y la puerta de embarque es la 68.¿Dónde están ellos?",
+   "q": "-Su pasaporte y el código de reserva, por favor.\n- Aquí tiene.\n-¿Ventana o pasillo?\n- Ventana, gracias.\n-Es el asiento 52D y la puerta de embarque es la 68.\n¿Dónde están ellos?",
    "o": [
     "Alquiler de coches.",
     "Control de seguridad.",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "-Mis abuelos han ganado cinco mil euros en el casino.- _____________",
+   "q": "-Mis abuelos han ganado cinco mil euros en el casino.\n- _____________",
    "o": [
     "¡Qué lástima!",
     "¡Qué lata!",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "-¿Qué te pasa? Tienes la cara cansada.-Últimamente estoy ________ muy mal.-Y no sabes por qué.-No tengo ni idea.",
+   "q": "-¿Qué te pasa? Tienes la cara cansada.\n-Últimamente estoy ________ muy mal.\n-Y no sabes por qué.\n-No tengo ni idea.",
    "o": [
     "durmido",
     "dormiendo",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "-¿Has visto mi llave?-No, no ____ he visto.",
+   "q": "-¿Has visto mi llave?\n-No, no ____ he visto.",
    "o": [
     "lo",
     "le",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "-El precio del alquiler es carísimo.-Lo siento mucho pero es que ahora no tenemos ________ coche más económico.",
+   "q": "-El precio del alquiler es carísimo.\n-Lo siento mucho pero es que ahora no tenemos ________ coche más económico.",
    "o": [
     "alguno",
     "alguna",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "-¿______ es José María?-Es azafato.",
+   "q": "-¿______ es José María?\n-Es azafato.",
    "o": [
     "Cómo",
     "Qué",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "-¿Qué tiene de postre?- ____________.",
+   "q": "-¿Qué tiene de postre?\n- ____________.",
    "o": [
     "Pescado",
     "Carne",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "-Buenas tardes, señor. ¿Tiene una reserva?-No, pero quisiera una mesa _____ cuatro personas.",
+   "q": "-Buenas tardes, señor. ¿Tiene una reserva?\n-No, pero quisiera una mesa _____ cuatro personas.",
    "o": [
     "en",
     "por",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "-Dos billetes para Lima, por favor.-¿De ida y vuelta?-Sí. ¿Necesito reservar asiento?-No hace falta.-¿Aceptan tarjetas de crédito?- Desde luego.",
+   "q": "-Dos billetes para Lima, por favor.\n-¿De ida y vuelta?\n-Sí. ¿Necesito reservar asiento?\n-No hace falta.\n-¿Aceptan tarjetas de crédito?\n- Desde luego.",
    "o": [
     "Aceptan el pago en moneda.",
     "Tiene que reservar asiento.",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "-¿Este autobús pasa cerca de la Plaza Mayor?- Sí.-Avíseme cuando lleguemos, muy amable.-No hay de qué.",
+   "q": "-¿Este autobús pasa cerca de la Plaza Mayor?\n- Sí.\n-Avíseme cuando lleguemos, muy amable.\n-No hay de qué.",
    "o": [
     "El chófer no está de acuerdo.",
     "Ya están en la Plaza Mayor.",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "-¿A qué hora sale el tren para Salamanca?-A las tres y media.-¿De qué andén sale?-Del cinco.",
+   "q": "-¿A qué hora sale el tren para Salamanca?\n-A las tres y media.\n-¿De qué andén sale?\n-Del cinco.",
    "o": [
     "A las cinco sale el tren.",
     "Dura una hora y media el viaje.",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "-¿Tiene habitaciones libres?-¿Para cuántas noches?-Tres.-Sí, hay una doble.-¿Aceptan animales de compañía?-Por supuesto, no se preocupe.",
+   "q": "-¿Tiene habitaciones libres?\n-¿Para cuántas noches?\n-Tres.\n-Sí, hay una doble.\n-¿Aceptan animales de compañía?\n-Por supuesto, no se preocupe.",
    "o": [
     "El hotel admide mascotas.",
     "No tiene habitación libre.",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "-Oye, ¿el Museo del Oro está cerca?-En autobús, ______ diez minutos.",
+   "q": "-Oye, ¿el Museo del Oro está cerca?\n-En autobús, ______ diez minutos.",
    "o": [
     "desde",
     "a",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "-Perdón, ¿_______ tú dónde está el Palacio Real?-Sí, está al final de esta avenida.",
+   "q": "-Perdón, ¿_______ tú dónde está el Palacio Real?\n-Sí, está al final de esta avenida.",
    "o": [
     "conoces",
     "sabes",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "-¿En qué puedo servirle?-Quiero comprar un anillo.-¿Lo desea de plata o de oro?-Ese de oro me atrae mucho.¿Dónde están ellos?",
+   "q": "-¿En qué puedo servirle?\n-Quiero comprar un anillo.\n-¿Lo desea de plata o de oro?\n-Ese de oro me atrae mucho.\n¿Dónde están ellos?",
    "o": [
     "En una joyería.",
     "En una charcutería.",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "-¿Cuál es el problema?-No me encuentro bien, las encías se pusieron rojas, se hincharon y sentí un dolor en la quijada.-Déjeme que le examine. Voy a sacarle una rediografía.-¿Es grave? ¿Hay que arrancarme la muela?¿Con quién habla el paciente?",
+   "q": "-¿Cuál es el problema?\n-No me encuentro bien, las encías se pusieron rojas, se hincharon y sentí un dolor en la quijada.-Déjeme que le examine. Voy a sacarle una rediografía.\n-¿Es grave? ¿Hay que arrancarme la muela?\n¿Con quién habla el paciente?",
    "o": [
     "Con un farmacéutico.",
     "Con un dentista.",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "-¿Cuánto es un pasaje de ida de primera clase?-Novecientos setenta pesos. Si es coche-cama cuesta cien pesos adicional.-Está bien, deme uno, quiero acostarme, me hace falta descansar porque estoy agotado.",
+   "q": "-¿Cuánto es un pasaje de ida de primera clase?\n-Novecientos setenta pesos. Si es coche-cama cuesta cien pesos adicional.\n-Está bien, deme uno, quiero acostarme, me hace falta descansar porque estoy agotado.",
    "o": [
     "El pasajero no tiene suficiente dinero.",
     "Pagará mil setenta pesos.",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "-¿A cuánto está el cambio hoy? Cambiaría dos mil dólares.-Está a cuarenta el dólar.¿Cuánta cantidad será en total después de cambiar la divisa?",
+   "q": "-¿A cuánto está el cambio hoy? Cambiaría dos mil dólares.\n-Está a cuarenta el dólar.\n¿Cuánta cantidad será en total después de cambiar la divisa?",
    "o": [
     "Veinte mil.",
     "Mil novecientos sesenta.",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Fuimos asaltadas por dos personas al salir de la discoteca. Nos quitaron las carteras y los móviles. Nos quedamos allí como congeladas.¿De qué hablan?",
+   "q": "Fuimos asaltadas por dos personas al salir de la discoteca. Nos quitaron las carteras y los móviles. Nos quedamos allí como congeladas.\n¿De qué hablan?",
    "o": [
     "Fueron atacadas por los ladrones.",
     "Del placer en una discoteca.",
@@ -1009,7 +1009,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    ],
    "a": 1,
    "exp": "✅ (B) costalero 意為聖週遊行中的「抬轎者/轎伕」，指以肩膀與後頸扛負沉重聖像座台（paso）巡行街道的成員。\n❌ (A) nazareno 指身穿長袍、頭戴尖頂錐帽（capirote）伴隨隊伍遊行的懺悔信眾。\n❌ (C) saeta 指遊行隊伍經過時，民眾由建築陽台上演唱的哀傷虔誠無伴奏佛朗明哥聖歌。\n❌ (D) Banda de tambor 指伴隨遊行節奏演奏的鼓隊樂團。\n📚 出處：西班牙傳統文化（安達魯西亞聖週遊行各部角色）",
-   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso. Todos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
+   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso.\nTodos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
   },
   {
    "n": 72,
@@ -1024,7 +1024,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    ],
    "a": 2,
    "exp": "✅ (C) paso 指聖週遊行隊伍中所扛抬、雕刻精美的「聖轎/聖像雕塑座台」，通常生動刻劃耶穌受難或聖母哀慟之場景。\n❌ (A) saeta 是聖週遊行中演唱的無伴奏佛朗明哥宗教歌曲。\n❌ (B) nazareno 是穿著長罩袍參與遊行行列的信徒。\n❌ (D) pestiño 是西班牙南部聖週期間常食用的傳統油炸蜂蜜甜點。\n📚 出處：西班牙文化與宗教藝術（聖週 paso 之定義）",
-   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso. Todos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
+   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso.\nTodos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
   },
   {
    "n": 73,
@@ -1039,7 +1039,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    ],
    "a": 2,
    "exp": "✅ (C) dulces 意為「甜點、甜食」，torrijas 是西班牙聖週最具代表性的節慶甜點，以麵包浸泡牛奶或紅酒後裹蛋汁油炸，再撒上肉桂粉與糖。\n❌ (A) juguetes 意為玩具。\n❌ (B) estatuas 意為雕像。\n❌ (D) flores 意為花卉。\n📚 出處：西班牙節慶飲食文化（聖週傳統甜點 Torrijas）",
-   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso. Todos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
+   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso.\nTodos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
   },
   {
    "n": 74,
@@ -1054,7 +1054,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    ],
    "a": 3,
    "exp": "✅ (D) Primavera 意為「春季」，西班牙聖週落於每年三月下旬至四月中旬之間（春分後首個月圓後的第一個星期日），屬於春天。\n❌ (A) Invierno 意為冬季。\n❌ (B) Verano 意為夏季。\n❌ (C) Estío 意為仲夏、盛暑。\n📚 出處：西班牙文化與節慶曆法（聖週舉行時節）",
-   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso. Todos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
+   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso.\nTodos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
   },
   {
    "n": 75,
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
    ],
    "a": 1,
    "exp": "✅ (B) religiosos 意為「宗教人士、虔誠信眾」，cofradías 指天主教信友依教會法規組成的宗教善會/兄弟會，專責管理堂區聖像與籌辦遊行。\n❌ (A) músicos 意為音樂家、樂手，非兄弟會的組成本質。\n❌ (C) turistas 意為觀光客。\n❌ (D) pasajeros 意為乘客或旅客。\n📚 出處：西班牙宗教文化（天主教兄弟會 Cofradía 之定義）",
-   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso. Todos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
+   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso.\nTodos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
   },
   {
    "n": 76,

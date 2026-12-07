@@ -115,7 +115,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya001'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "根據發展心理學有關階段性與連續性的爭議，下列針對各理論中主張階段性或連續性的分組，何者最適當？甲：Jean Piaget的認知發展論乙：Lev Vygotsky的社會文化論丙：訊息處理論（information processing theory）丁：Sigmund Freud的精神分析論戊：動力系統論（dynamic system theory）",
+   "q": "根據發展心理學有關階段性與連續性的爭議，下列針對各理論中主張階段性或連續性的分組，何者最適當？\n甲：Jean Piaget的認知發展論\n乙：Lev Vygotsky的社會文化論\n丙：訊息處理論（information processing theory）丁：Sigmund Freud的精神分析論\n戊：動力系統論（dynamic system theory）",
    "o": [
     "（甲丙丁）vs.（乙戊）",
     "（甲丁）vs.（乙丙戊）",

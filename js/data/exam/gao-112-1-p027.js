@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p027'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的Python程式碼，螢幕上的輸出結果依序為何？var1 = 10var2 = 5var3 = 7var4 = 12var5 = var1 >= var2 and var3 != var4var6 = var1 == var2 or var3 < var4print（var5, var6）",
+   "q": "若執行以下的Python程式碼，螢幕上的輸出結果依序為何？\nvar1 = 10\nvar2 = 5\nvar3 = 7\nvar4 = 12\nvar5 = var1 >= var2 and var3 != var4\nvar6 = var1 == var2 or var3 < var4\nprint（var5, var6）",
    "o": [
     "True True",
     "True False",

@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列①至④項中那些物質運輸方向是由高濃度到低濃度？ ①鈣離子經由幫浦（Ca²⁺ ATPase）回收至肌漿網（sarcoplasmic reticulum） ②鈉離子經由鈉-葡萄糖共同轉運蛋白（sodium-glucose cotransporter）進入小腸表皮細胞內 ③近端腎小管氫離子經由鈉-氫逆向運輸（Na⁺-H⁺ countertransport）分泌至管腔 ④鉀離子經由滲漏性鉀離子通道（leak K⁺ channels）流出細胞",
+   "q": "下列①至④項中那些物質運輸方向是由高濃度到低濃度？\n①鈣離子經由幫浦（Ca²⁺ ATPase）回收至肌漿網（sarcoplasmic reticulum）\n②鈉離子經由鈉-葡萄糖共同轉運蛋白（sodium-glucose cotransporter）進入小腸表皮細胞內 ③近端腎小管氫離子經由鈉-氫逆向運輸（Na⁺-H⁺ countertransport）分泌至管腔 ④鉀離子經由滲漏性鉀離子通道（leak K⁺ channels）流出細胞",
    "o": [
     "①③",
     "②③",

@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "根據 Darley、Aronson 及 Brown（DAB）之研究，下列有關不同類型吶吃造成的神經肌肉缺失（neuromuscular deficits）之配對，何者正確？①弛緩型吶吃（flaccid dysarthria）：運動範圍（range of movement）減少 ②痙攣型吶吃（spastic dysarthria）：個別運動之方向不正確（inaccurate in individual movement direction） ③運動失調型吶吃（ataxic dysarthria）：肌肉張力（muscle tone）減低 ④運動不足型吶吃（hypokinetic dysarthria）：進行重複性動作的速度變快（increased rate in repetitive movements） ⑤運動不足型吶吃（hypokinetic dysarthria）：運動範圍增加 ⑥痙攣型吶吃（spastic dysarthria）：肌肉張力（muscle tone）增加",
+   "q": "根據 Darley、Aronson 及 Brown（DAB）之研究，下列有關不同類型吶吃造成的神經肌肉缺失（neuromuscular deficits）之配對，何者正確？\n①弛緩型吶吃（flaccid dysarthria）：運動範圍（range of movement）減少\n②痙攣型吶吃（spastic dysarthria）：個別運動之方向不正確（inaccurate in individual movement direction） ③運動失調型吶吃（ataxic dysarthria）：肌肉張力（muscle tone）減低\n④運動不足型吶吃（hypokinetic dysarthria）：進行重複性動作的速度變快（increased rate in repetitive movements）\n⑤運動不足型吶吃（hypokinetic dysarthria）：運動範圍增加\n⑥痙攣型吶吃（spastic dysarthria）：肌肉張力（muscle tone）增加",
    "o": [
     "①③④⑥",
     "②④⑤⑥",
@@ -868,7 +868,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列是語言治療師與一名失語症患者的對話內容，請問該名患者最有可能是下列何種失語症？語言治療師：「請告訴我你端午節做了什麼事情？」患者：「端午節…端午節…放假…我…我…粽子…太太…包ㄗㄨˋ子…不是…ㄗㄨˋ…ㄗㄨˋ…粽子…中午…孫子…蛋…地上…破了…」語言治療師：「那粽子裡面有包些什麼料呢？」患者：「很多…豬肉…香ㄉㄨ…香ㄉㄨ…香菇…蝦米…花…花…花生…很多」",
+   "q": "下列是語言治療師與一名失語症患者的對話內容，請問該名患者最有可能是下列何種失語症？語言治療師：「請告訴我你端午節做了什麼事情？」\n患者：「端午節…端午節…放假…我…我…粽子…太太…包ㄗㄨˋ子…不是…ㄗㄨˋ…ㄗㄨˋ…粽子…中午…孫子…蛋…地上…破了…」\n語言治療師：「那粽子裡面有包些什麼料呢？」\n患者：「很多…豬肉…香ㄉㄨ…香ㄉㄨ…香菇…蝦米…花…花…花生…很多」",
    "o": [
     "傳導型失語症（conduction aphasia）",
     "布洛卡失語症（Broca’s aphasia）",

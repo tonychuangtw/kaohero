@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b024'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "若執行下列的 Python 程式碼，螢幕上的輸出結果依序為何？name1 = \"Alice\"name2 = \"Bob\"if name1 == \"\" or \"user\": print(\"True\")else:print(\"False\")if name2 == \"Bob\" and \"Alice\": print(\"True\")else:print(\"False\")",
+   "q": "若執行下列的 Python 程式碼，螢幕上的輸出結果依序為何？\nname1 = \"Alice\"\nname2 = \"Bob\"\nif name1 == \"\" or \"user\":\n   print(\"True\")\nelse:\n   print(\"False\")\nif name2 == \"Bob\" and \"Alice\":\n   print(\"True\")\nelse:\n   print(\"False\")",
    "o": [
     "True True",
     "True False",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b024'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "UNIX 作業系統中的 ls -l 指令查看檔案目錄資料之部分結果如下：lr-xr-x--x 1 abc abcdefg ......其最左邊的‘l’符號意義為何？",
+   "q": "UNIX 作業系統中的 ls -l 指令查看檔案目錄資料之部分結果如下：\nlr-xr-x--x 1 abc abcdefg ......\n其最左邊的‘l’符號意義為何？",
    "o": [
     "符號連結檔（Symbolic-linking File）",
     "硬式連結檔（Hard linking File）",

@@ -253,7 +253,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "John: Excuse me, I want two ＿＿＿ for tomorrow’s concert. Clerk: There are 2 kinds-- NT$500 and NT$800. Which kind do you want?",
+   "q": "John: Excuse me, I want two ＿＿＿ for tomorrow’s concert.\nClerk: There are 2 kinds-- NT$500 and NT$800. Which kind do you want?",
    "o": [
     "books",
     "bills",

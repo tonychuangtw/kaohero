@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Siska: Selamat siang!Ayu: Selamat siang!Siska: Saya minggu depan pulang ke Jakarta. Ayu: Berapa _____ penerbangan dari Taiwan ke Jakarta? Siska: Jika penerbangan langsung sekitar 5 jam.",
+   "q": "Siska: Selamat siang!\nAyu: Selamat siang!\nSiska: Saya minggu depan pulang ke Jakarta.\nAyu: Berapa _____ penerbangan dari Taiwan ke Jakarta?\nSiska: Jika penerbangan langsung sekitar 5 jam.",
    "o": [
     "kecil",
     "lama",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Andi: Dimanakah tempat duduk saya? Randi: Tempat duduk kamu di _____ jendela.",
+   "q": "Andi: Dimanakah tempat duduk saya?\nRandi: Tempat duduk kamu di _____ jendela.",
    "o": [
     "sekitar",
     "dalam",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Saya dari Kaohsiung.Pertanyaan yang sesuai dengan jawaban di atas adalah:",
+   "q": "Saya dari Kaohsiung.\nPertanyaan yang sesuai dengan jawaban di atas adalah:",
    "o": [
     "Kamu pergi kemana?",
     "Kamu dari mana?",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Penerbangan Eva Air dengan nomor penerbangan BR999, dari Taipei menuju ke Jakarta akan terlambat dua jam.Maksud kalimat di atas adalah:",
+   "q": "Penerbangan Eva Air dengan nomor penerbangan BR999, dari Taipei menuju ke Jakarta akan terlambat dua jam.\nMaksud kalimat di atas adalah:",
    "o": [
     "Pesawat Eva Air tidak akan terbang tepat waktu.",
     "Pesawat Eva Air akan terbang tepat waktu.",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Sani suka membaca.Sani memiliki pengetahuan luas. Kata sambung yang tepat untuk kedua kalimat di atas adalah:",
+   "q": "Sani suka membaca.\nSani memiliki pengetahuan luas.\nKata sambung yang tepat untuk kedua kalimat di atas adalah:",
    "o": [
     "Karena",
     "Sehingga",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Saya 【menerima】 permohonan maaf kamu. Lawan kata dari 【menerima】 adalah:",
+   "q": "Saya 【menerima】 permohonan maaf kamu.\nLawan kata dari 【menerima】 adalah:",
    "o": [
     "tidak suka",
     "memohon",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "A: Berapa _____ perjalanan dari Taipei ke Hualien? B: Sekitar dua jam dengan kereta api cepat Puyuma.",
+   "q": "A: Berapa _____ perjalanan dari Taipei ke Hualien?\nB: Sekitar dua jam dengan kereta api cepat Puyuma.",
    "o": [
     "jauh",
     "tinggi",
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "sehingga"
    ],
    "a": 0,
-   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
+   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021.\nMenparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu.\nNantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
    "exp": "✅ (A) 「didukung dengan …」意為「由／以……支持」，dengan 引出支持的方式或事物：「觀光重新開放也以劃定峇里島綠色區域作為支持」，語意通順。\n❌ (B) 「sambil」意為「一邊……一邊」，表同時進行的兩個動作，不能接在被動動詞 didukung 之後。\n❌ (C) 「karena」（因為）表原因，「被支持因為劃定綠區」語意不通。\n❌ (D) 「sehingga」（以致於）表結果，與前後文的因果方向不符。\n📚 出處：印尼語語法（介系詞 dengan 的用法：didukung dengan）"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "oleh"
    ],
    "a": 1,
-   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
+   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021.\nMenparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu.\nNantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
    "exp": "✅ (B) 「yang」為關係代名詞，引導修飾 tiga wilayah 的子句：「已有三個地區『被』定為無新冠綠區」，yang ditetapkan 即「被指定的」。\n❌ (A) 「karena」（因為）是原因連接詞，無法連接名詞與修飾它的被動子句。\n❌ (C) 「sehingga」（以致於）表結果，句中沒有因果關係。\n❌ (D) 「oleh」（由）引出被動句的施事者，須接在動詞之後（ditetapkan oleh…），不能放在動詞前。\n📚 出處：印尼語語法（關係代名詞 yang 引導修飾子句）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "sehingga"
    ],
    "a": 2,
-   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
+   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021.\nMenparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu.\nNantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
    "exp": "✅ (C) 「diharapkan dapat memberikan …」意為「期望能夠提供……」，dapat 為助動詞「能夠」，接在 diharapkan 後修飾動詞 memberikan，語意通順。\n❌ (A) 「karena」（因為）表原因，「期望因為提供安全感」語意不通。\n❌ (B) 「oleh karena itu」（因此）是句首承接上句的連接語，不能插在 diharapkan 與動詞之間。\n❌ (D) 「sehingga」（以致於）表結果，此處不是在敘述結果。\n📚 出處：印尼語語法（助動詞 dapat 的用法：diharapkan dapat + 動詞）"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "atau"
    ],
    "a": 1,
-   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
+   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021.\nMenparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu.\nNantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
    "exp": "✅ (B) 「berkoordinasi dengan …」為固定搭配，意為「與……協調」，後接協調對象（各部會與機關），故選 dengan。\n❌ (A) 「oleh」（由）用於被動句引出施事者，berkoordinasi 是主動不及物動詞，不搭配 oleh。\n❌ (C) 「yang」是關係代名詞，不能直接接名詞作為協調對象。\n❌ (D) 「atau」（或）是選擇連接詞，用來並列同類詞語，不能接在動詞後引出對象。\n📚 出處：印尼語語法（動詞與介系詞的固定搭配：berkoordinasi dengan）"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "meskipun"
    ],
    "a": 1,
-   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021. Menparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu. Nantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
+   "psg": "Lokasi Zona Hijau di Bali Dibukanya kembali pintu pariwisata juga didukung （76） ditetapkan lokasi zona hijau di Bali. Sudah ada tiga wilayah di Bali （77） ditetapkan sebagai Zona Hijau Bebas COVID-19, yaitu Ubud (Kabupaten Gianyar), Nusa Dua (Kabupaten Badung), dan juga Sanur (Kota Denpasar). Penetapan zona hijau ini diharapkan （78） memberikan rasa aman dan nyaman wisatawan yang berkunjung. Selain itu Menparekraf Sandiaga Uno juga akan membuka pariwisata Bali melalui kebijakan Travel Corridor Arrangement (TCA). Saat ini TCA telah memasuki tahap finalisasi uji coba penerimaan wisatawan mancanegara pada Juli 2021.\nMenparekraf Sandiaga Uno terus berkoordinasi （79） Kementerian dan lembaga terkait terutama Kementerian Luar Negeri, Kementerian Hukum dan HAM, Kementerian Kesehatan, Satgas COVID-19, dan Pemerintah Provinsi Bali agar TCA dapat berjalan tepat waktu.\nNantinya syarat wisatawan mancanegara yang diperbolehkan mengikuti TCA antara lain: sudah divaksin, lolos tes PCR sebelum berangkat dan kedatangan, （80） berwisata di zona hijau (Sanur, Ubud, dan Nusa Dua).",
    "exp": "✅ (B) 此處列舉 TCA 外籍旅客的條件：已接種疫苗、出發前與入境時 PCR 陰性，「serta」（以及）連接最後一項「僅在綠區旅遊」，表並列，語意正確。\n❌ (A) 「oleh」（由）用於被動句引出施事者，無法連接並列的條件。\n❌ (C) 「sehingga」（以致於）表結果，在綠區旅遊並非前述條件的結果。\n❌ (D) 「meskipun」（雖然）表讓步，前後條件並無轉折關係。\n📚 出處：印尼語語法（並列連接詞 serta 的用法）"
   }
  ]

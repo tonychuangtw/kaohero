@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "(Am Schalter im Flughafen) Tourist: Entschuldigen Sie, kann ich jetzt schon für den Flug nach Taipei ＿＿＿ ?Angestellte: Ja, bitte Ihr Ticket und Ihren Pass.",
+   "q": "(Am Schalter im Flughafen) Tourist: Entschuldigen Sie, kann ich jetzt schon für den Flug nach Taipei ＿＿＿ ?\nAngestellte: Ja, bitte Ihr Ticket und Ihren Pass.",
    "o": [
     "buchen",
     "stornieren",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Zollkontrolle: Ihren Pass und Ihre Zollerklärung, bitte! Haben Sie etwas zu verzollen? Tourist: Nein. Ich habe nichts zu verzollen. Das ist alles für meinen persönlichen ＿＿＿ .",
+   "q": "Zollkontrolle: Ihren Pass und Ihre Zollerklärung, bitte! Haben Sie etwas zu verzollen?\nTourist: Nein. Ich habe nichts zu verzollen. Das ist alles für meinen persönlichen ＿＿＿ .",
    "o": [
     "Bedarf",
     "Geschmack",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Ich kann mein Gepäck nicht finden. Gepäckausgabe: Wir stellen eine ＿＿＿ aus. Kommen Sie bitte ins Büro.",
+   "q": "Tourist: Ich kann mein Gepäck nicht finden.\nGepäckausgabe: Wir stellen eine ＿＿＿ aus. Kommen Sie bitte ins Büro.",
    "o": [
     "Kofferkuli",
     "Einreiseformular",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "(Am Schalter der Autovermietung) Tourist: Guten Tag. Ich habe einen Wagen reserviert. Mein Name ist Jack Chen.Autovermietung: Ja, richtig. Haben Sie ＿＿＿ ?Tourist: Ja, hier bitte.",
+   "q": "(Am Schalter der Autovermietung) Tourist: Guten Tag. Ich habe einen Wagen reserviert. Mein Name ist Jack Chen.\nAutovermietung: Ja, richtig. Haben Sie ＿＿＿ ?\nTourist: Ja, hier bitte.",
    "o": [
     "eine Steuererklärung",
     "einen Stadtplan",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "(An der Hotelrezeption) Tourist: Mein Name ist Müller. Ich habe ein Doppelzimmer mit Bad reserviert.Rezeption: Ja, wir haben Ihre Reservierung. Könnte ich bitte ＿＿＿ sehen?Tourist: Hier bitte.",
+   "q": "(An der Hotelrezeption) Tourist: Mein Name ist Müller. Ich habe ein Doppelzimmer mit Bad reserviert.\nRezeption: Ja, wir haben Ihre Reservierung. Könnte ich bitte ＿＿＿ sehen?\nTourist: Hier bitte.",
    "o": [
     "Ihren Koffer",
     "Ihre Rechnung",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Ich möchte auschecken. Zimmer 420, Müller. Rezeption: Hier ist Ihre ＿＿＿ .Tourist: Kann ich mit Kreditkarte bezahlen? Rezeption: Ja, selbstverständlich.",
+   "q": "Tourist: Ich möchte auschecken. Zimmer 420, Müller.\nRezeption: Hier ist Ihre ＿＿＿ .\nTourist: Kann ich mit Kreditkarte bezahlen?\nRezeption: Ja, selbstverständlich.",
    "o": [
     "Mehrwertsteuer",
     "Rechnung",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "(Im Schnellrestaurant) Tourist: Ich möchte gern einen Hamburger, Pommes frites und eine Limonade.Bedienung: Möchten Sie hier essen? Tourist: Nein, ＿＿＿ , bitte!",
+   "q": "(Im Schnellrestaurant) Tourist: Ich möchte gern einen Hamburger, Pommes frites und eine Limonade.\nBedienung: Möchten Sie hier essen?\nTourist: Nein, ＿＿＿ , bitte!",
    "o": [
     "zum Annehmen",
     "zum Abnehmen",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: ＿＿＿ komme ich zum Hauptbahnhof ?Peter: Sie können mit der S-Bahn oder mit dem Bus dorthin fahren.",
+   "q": "Tourist: ＿＿＿ komme ich zum Hauptbahnhof ?\nPeter: Sie können mit der S-Bahn oder mit dem Bus dorthin fahren.",
    "o": [
     "Was",
     "Wie",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Ist der Hauptbahnhof weit von hier? Peter: Nein, es ＿＿＿ ca. 10 Minuten mit dem Bus.",
+   "q": "Tourist: Ist der Hauptbahnhof weit von hier?\nPeter: Nein, es ＿＿＿ ca. 10 Minuten mit dem Bus.",
    "o": [
     "dauert",
     "ist",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Ich möchte mit dem Bus fahren. Wo ist die ＿＿＿ Bushaltestelle? Peter: Dort, vor dem Kaufhaus.",
+   "q": "Tourist: Ich möchte mit dem Bus fahren. Wo ist die ＿＿＿ Bushaltestelle?\nPeter: Dort, vor dem Kaufhaus.",
    "o": [
     "nähste",
     "nahste",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Ich möchte das Palastmuseum besuchen. Ist es heute ＿＿＿ ?Peter: Nein, leider nicht. Heute ist Montag. Montag ist Ruhetag.",
+   "q": "Tourist: Ich möchte das Palastmuseum besuchen. Ist es heute ＿＿＿ ?\nPeter: Nein, leider nicht. Heute ist Montag. Montag ist Ruhetag.",
    "o": [
     "angemacht",
     "ausgemacht",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: Ich möchte das Palastmuseum besuchen. Wie viel kostet ＿＿＿ ?Peter: Es kostet 350 NTD pro Person.",
+   "q": "Tourist: Ich möchte das Palastmuseum besuchen. Wie viel kostet ＿＿＿ ?\nPeter: Es kostet 350 NTD pro Person.",
    "o": [
     "das Auftreten",
     "die Eintragung",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Julia: ＿＿＿ Klaus: Es ist acht Uhr.",
+   "q": "Julia: ＿＿＿\nKlaus: Es ist acht Uhr.",
    "o": [
     "Wie früh ist es?",
     "Wie spät ist es?",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Julia: ＿＿＿ Klaus: Heute ist Mittwoch.",
+   "q": "Julia: ＿＿＿\nKlaus: Heute ist Mittwoch.",
    "o": [
     "Welcher Tag ist heute?",
     "Welches Datum ist heute?",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Julia: Wann hast du Geburtstag? Klaus: ＿＿＿",
+   "q": "Julia: Wann hast du Geburtstag?\nKlaus: ＿＿＿",
    "o": [
     "Der erste April.",
     "Im ersten April.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Tanja: Morgen fahre ich in Urlaub. Jonas: ＿＿＿",
+   "q": "Tanja: Morgen fahre ich in Urlaub.\nJonas: ＿＿＿",
    "o": [
     "Hals- und Beinbruch!",
     "Mein herzliches Beileid!",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Tanja: ＿＿＿ Jonas: Ich höre gern Musik. Und ich gehe gern ins Kino.",
+   "q": "Tanja: ＿＿＿\nJonas: Ich höre gern Musik. Und ich gehe gern ins Kino.",
    "o": [
     "Was sind deine Hobbys?",
     "Hast du heute etwas vor?",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Tanja: ＿＿＿ Jonas: Sie ist 25.",
+   "q": "Tanja: ＿＿＿\nJonas: Sie ist 25.",
    "o": [
     "Wie alt bist du?",
     "Wie alt ist deine Schwester?",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Tanja: ＿＿＿ in Taiwan?Jonas: 2 Wochen.",
+   "q": "Tanja: ＿＿＿ in Taiwan?\nJonas: 2 Wochen.",
    "o": [
     "Machst du Urlaub",
     "Seit wann wohnst du",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Peter: ＿＿＿ Herr Müller: Ich bin Journalist.",
+   "q": "Peter: ＿＿＿\nHerr Müller: Ich bin Journalist.",
    "o": [
     "Wie heißen Sie?",
     "Wo arbeiten Sie?",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Peter: ＿＿＿ Herr Müller: Ich spreche Englisch und Deutsch.",
+   "q": "Peter: ＿＿＿\nHerr Müller: Ich spreche Englisch und Deutsch.",
    "o": [
     "Was sind Ihre Lieblingssprachen?",
     "Welche Sprachen sprechen Sie?",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Julia: ＿＿＿ findest du das Hotel? Klaus: Ich finde es groß und elegant.",
+   "q": "Julia: ＿＿＿ findest du das Hotel?\nKlaus: Ich finde es groß und elegant.",
    "o": [
     "Was",
     "Wo",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Julia: Warum hat dein Vater das Auto nicht gekauft? Klaus: Es ist ＿＿＿ zu teuer.",
+   "q": "Julia: Warum hat dein Vater das Auto nicht gekauft?\nKlaus: Es ist ＿＿＿ zu teuer.",
    "o": [
     "ihr",
     "sich",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum) Tourist: ＿＿＿ ich hier fotografieren? Angestellte: Nein, es ist hier verboten.",
+   "q": "(Im Museum) Tourist: ＿＿＿ ich hier fotografieren?\nAngestellte: Nein, es ist hier verboten.",
    "o": [
     "Darf",
     "Möchte",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "(Im Museum) Tourist: ＿＿＿ Angestellte: Um 14 Uhr.",
+   "q": "(Im Museum) Tourist: ＿＿＿\nAngestellte: Um 14 Uhr.",
    "o": [
     "Wie lange dauert die Führung?",
     "Gibt es eine Führung auf Englisch?",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "(Bei der Touristeninformation) Tourist: Ich möchte an einer Besichtigungstour ＿＿＿ . Können Siemir eine beliebte Tour empfehlen? Angestellte: Ja, gerne. Wir haben eine schöne Tagestour.",
+   "q": "(Bei der Touristeninformation) Tourist: Ich möchte an einer Besichtigungstour ＿＿＿ . Können Siemir eine beliebte Tour empfehlen?\nAngestellte: Ja, gerne. Wir haben eine schöne Tagestour.",
    "o": [
     "nehmen",
     "teilnehmen",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "(Im Schuhgeschäft) Verkäufer: Kann ich Ihnen helfen? Tourist: Ja, ich suche braune Stiefel. Kann ich sie ＿＿＿ ?Verkäufer: Natürlich, bitte sehr! Tourist: Die sind mir etwas zu groß.",
+   "q": "(Im Schuhgeschäft) Verkäufer: Kann ich Ihnen helfen?\nTourist: Ja, ich suche braune Stiefel. Kann ich sie ＿＿＿ ?\nVerkäufer: Natürlich, bitte sehr!\nTourist: Die sind mir etwas zu groß.",
    "o": [
     "mitnehmen",
     "kaufen",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "(Im Kleidergeschäft) Verkäufer: Guten Tag. Was darf es sein? Tourist: Ich möchte mich nur ＿＿＿ . Danke.",
+   "q": "(Im Kleidergeschäft) Verkäufer: Guten Tag. Was darf es sein?\nTourist: Ich möchte mich nur ＿＿＿ . Danke.",
    "o": [
     "herumgehen",
     "umschauen",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "(Im Kleidergeschäft) Verkäufer: Kann ich Ihnen helfen? Tourist: Ja. Mir gefällt die Jacke im Schaufenster. Können Sie mir die Jacke ＿＿＿ zeigen? Vielen Dank.",
+   "q": "(Im Kleidergeschäft) Verkäufer: Kann ich Ihnen helfen?\nTourist: Ja. Mir gefällt die Jacke im Schaufenster. Können Sie mir die Jacke ＿＿＿ zeigen? Vielen Dank.",
    "o": [
     "in meiner Größe",
     "in meiner Figur",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "(Im Kaufhaus) Tourist: Kann ich es ＿＿＿ kaufen?Verkäufer: Ja. Bitte füllen Sie dieses Formular aus, dann bekommen Sie „Tax Free“.",
+   "q": "(Im Kaufhaus) Tourist: Kann ich es ＿＿＿ kaufen?\nVerkäufer: Ja. Bitte füllen Sie dieses Formular aus, dann bekommen Sie „Tax Free“.",
    "o": [
     "pfändungsfrei",
     "störungsfrei",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "(Bei der Polizei) Tourist: Meine Brieftasche wurde gestohlen. Stellen Sie mir bitte eine Bescheinigung über ＿＿＿ aus.Polizist: Verstehe. Füllen Sie bitte dieses Formular aus.",
+   "q": "(Bei der Polizei) Tourist: Meine Brieftasche wurde gestohlen. Stellen Sie mir bitte eine Bescheinigung über ＿＿＿ aus.\nPolizist: Verstehe. Füllen Sie bitte dieses Formular aus.",
    "o": [
     "die Untersuchung",
     "den Verkehrsunfall",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Auch morgen bleibt es im Süden Taiwans noch trocken. Meist klar und warm bleibt es im Süden, wo morgen oft die Sonne scheint. Im Norden sorgt tiefe Luft dagegen für teilweilse ergiebige Regenfälle, teils Sonne, teils Wolken mit Schauern. Ab Samstag wird es deutlich kühler, auf den Bergen windiges Wetter mit Schauern. Welche Aussage ist richtig?",
+   "q": "Auch morgen bleibt es im Süden Taiwans noch trocken. Meist klar und warm bleibt es im Süden, wo morgen oft die Sonne scheint. Im Norden sorgt tiefe Luft dagegen für teilweilse ergiebige Regenfälle, teils Sonne, teils Wolken mit Schauern. Ab Samstag wird es deutlich kühler, auf den Bergen windiges Wetter mit Schauern.\nWelche Aussage ist richtig?",
    "o": [
     "Das Wetter im Süden Taiwans ist schlecht.",
     "Das Wetter im Süden Taiwans ist wechselhaft.",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Was sagt die Mitarbeiterin / der Mitarbeiter beim Check-in? A: ＿＿＿ B: Nein, danke. Den möchte ich lieber als Handgepäck mit ins Flugzeug nehmen.",
+   "q": "Was sagt die Mitarbeiterin / der Mitarbeiter beim Check-in?\nA: ＿＿＿\nB: Nein, danke. Den möchte ich lieber als Handgepäck mit ins Flugzeug nehmen.",
    "o": [
     "Haben Sie in Ihrem Handgepäck Flaschen oder Tuben, die mehr als 100 Milliliter fassen?",
     "Haben Sie Ihren Koffer selbst gepackt?",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "(Frau Meyer ist gerade im Hotel angekommen.) Rezeptionistin: Guten Tag. Frau Meyer: Guten Tag. Mein Name ist Meyer, Sabine Meyer aus Berlin. Rezeptionistin: Herzlich willkommen, Frau Meyer. ＿＿＿ Frau Meyer: Danke, gut.",
+   "q": "(Frau Meyer ist gerade im Hotel angekommen.)\nRezeptionistin: Guten Tag.\nFrau Meyer: Guten Tag. Mein Name ist Meyer, Sabine Meyer aus Berlin.\nRezeptionistin: Herzlich willkommen, Frau Meyer. ＿＿＿\nFrau Meyer: Danke, gut.",
    "o": [
     "Haben Sie ein Zimmer reserviert?",
     "Sie kommen zum Kongress, richtig?",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Lesen Sie das Gespräch zwischen der Rezeptionistin A und dem Gast B. Welche Aussage ist höflicher?A: Es tut mir leid, hier dürfen Sie nicht rauchen. B: Oh, Entschuldigung!A: Kein Problem. ＿＿＿ B: Ja, natürlich.A: Vielen Dank.",
+   "q": "Lesen Sie das Gespräch zwischen der Rezeptionistin A und dem Gast B. Welche Aussage ist höflicher?\nA: Es tut mir leid, hier dürfen Sie nicht rauchen.\nB: Oh, Entschuldigung!\nA: Kein Problem. ＿＿＿\nB: Ja, natürlich.\nA: Vielen Dank.",
    "o": [
     "Kannst du bitte damit aufhören?",
     "Würdest du bitte nicht rauchen?",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Lesen Sie das Telefongespräch. Wonach soll die Rezeptionistin fragen? Anruferin: Sabine Meyer, guten Tag. Können wir für 20 Uhr einen Tisch reservieren? Rezeptionistin: Guten Tag, ＿＿＿",
+   "q": "Lesen Sie das Telefongespräch. Wonach soll die Rezeptionistin fragen?\nAnruferin: Sabine Meyer, guten Tag. Können wir für 20 Uhr einen Tisch reservieren? Rezeptionistin: Guten Tag, ＿＿＿",
    "o": [
     "Für wie viele Personen?",
     "Was kann ich für Sie tun?",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)A: Haben Sie schon bestellt? B: Nein, ich weiß nicht, was ich essen soll. A: ＿＿＿ mit dem Steak? Das schmeckt sehr lecker. B: Au ja! Das klingt gut! Dazu möchte ich gerne noch ein Glas Wein trinken.",
+   "q": "(Im Restaurant)\nA: Haben Sie schon bestellt?\nB: Nein, ich weiß nicht, was ich essen soll.\nA: ＿＿＿ mit dem Steak? Das schmeckt sehr lecker.\nB: Au ja! Das klingt gut! Dazu möchte ich gerne noch ein Glas Wein trinken.",
    "o": [
     "Was ist",
     "Es ist",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "(Im Restaurant)A: Möchten Sie schon bestellen? B: Ja, ich nehme ein Steak mit Bauernsalat. A: ＿＿＿ B: Halb durchgebraten. Und den Salat bitte vor dem Steak.",
+   "q": "(Im Restaurant)\nA: Möchten Sie schon bestellen?\nB: Ja, ich nehme ein Steak mit Bauernsalat.\nA: ＿＿＿\nB: Halb durchgebraten. Und den Salat bitte vor dem Steak.",
    "o": [
     "Wie hätten Sie es gern?",
     "Wie bitte?",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Das Programm ist nass geworden und man kann nur noch die Uhrzeiten erkennen: 9:00 Abfahrt vom Hotel–10:00–12:00–13:00–16:00–18:00 Rückfahrt Nun hören Sie die Ansage im Hotel:„Unser Ausflug geht heute nach Tainan. Und das ist unser Programm: Zuerst machen wir dort eine Stadtführung. Danach gibt es Mittagessen im Restaurant. Dann machen wir nach dem Mittagessen einen Stadtbummel. Anschließend gehen wir ins Museum. Um 18 Uhr fahren wir dann wieder zurück zum Hotel.” Um wie viel Uhr kann Frau Meyer verschiedene Mitbringsel suchen und einkaufen? Um ＿＿＿ .",
+   "q": "Das Programm ist nass geworden und man kann nur noch die Uhrzeiten erkennen: 9:00 Abfahrt vom Hotel–10:00–12:00–13:00–16:00–18:00 Rückfahrt\nNun hören Sie die Ansage im Hotel:„Unser Ausflug geht heute nach Tainan. Und das ist unser Programm: Zuerst machen wir dort eine Stadtführung. Danach gibt es Mittagessen im Restaurant. Dann machen wir nach dem Mittagessen einen Stadtbummel. Anschließend gehen wir ins Museum. Um 18 Uhr fahren wir dann wieder zurück zum Hotel.”\nUm wie viel Uhr kann Frau Meyer verschiedene Mitbringsel suchen und einkaufen? Um ＿＿＿ .",
    "o": [
     "10:00",
     "12:00",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Frau Meyer möchte abreisen. Lesen Sie das Gespräch und ergänzen Sie die Lücke. A: Ich hoffe, dass es Ihnen bei uns gut gefallen hat. B: Ja, auf jeden Fall. Ich habe mich sehr wohlgefühlt. A: Das freut uns. Dann wünsche ich Ihnen ＿＿＿ . Auf Wiedersehen. B: Auf Wiedersehen.",
+   "q": "Frau Meyer möchte abreisen. Lesen Sie das Gespräch und ergänzen Sie die Lücke.\nA: Ich hoffe, dass es Ihnen bei uns gut gefallen hat.\nB: Ja, auf jeden Fall. Ich habe mich sehr wohlgefühlt.\nA: Das freut uns. Dann wünsche ich Ihnen ＿＿＿ . Auf Wiedersehen.\nB: Auf Wiedersehen.",
    "o": [
     "eine gute Heimreise",
     "einen schönen Aufenthalt bei uns",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Frau Müller arbeitet im Hotel und kann gut mit den Gästen umgehen. Was sagt sie besser in folgender Situation?Gast: Guten Tag, mein Portemonnaie ist weg. Ich habe es im Hotel-Restaurant vergessen. Frau Müller: ＿＿＿ ! Ich rufe gleich mal im Restaurant an. Gast: Vielen Dank.",
+   "q": "Frau Müller arbeitet im Hotel und kann gut mit den Gästen umgehen. Was sagt sie besser in folgender Situation?\nGast: Guten Tag, mein Portemonnaie ist weg. Ich habe es im Hotel-Restaurant vergessen.\nFrau Müller: ＿＿＿ ! Ich rufe gleich mal im Restaurant an.\nGast: Vielen Dank.",
    "o": [
     "Wie bitte",
     "Machen Sie sich keine Sorgen",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
     "größte"
    ],
    "a": 2,
-   "psg": "Tainan Tainan, die ehemalige Hauptstadt Taiwans, liegt in den südwestlichen Küstenebenen der Insel und genießt das ganze Jahr über ein warmes Klima. Tainan ist die Geburtsstadt Taiwans und die （71） Stadt der Insel. Im Jahr 1661 vertrieb der Ming-Anhänger Cheng Cheng-kung die Niederländer aus Taiwan und richtete seine Verwaltung in Tainan ein. Zu dieser Zeit kamen scharenweise chinesische Einwanderer vom Festland nach Taiwan und halfen der jungen Stadt zu wachsen. Tainan blieb bis zum Ende des neunzehnten Jahrhunderts das politische, wirtschaftliche und kulturelle （72） Taiwans. Infolgedessen ist Tainan die Heimat vieler berühmter historischer Stätten. Tainan ist auch die Stadt mit der längsten Geschichte und den frühesten kulturellen （73） Taiwans. Zusätzlich zu seinen historischen und kulturellen Attraktionen bietet Tainan eine atemberaubende Naturlandschaft und bekannte Landwirtschafts- und Fischereiprodukte und Küche. Im Frühling findet in der Taiwan Orchid Plantation des Landkreises Houbi die Taiwan International Orchid Show statt, die die Orchideen des frühen Frühlings in ihrer ganzen Schönheit und ihrem Charme präsentiert. Jedes Jahr am 15. Tag des ersten Mondmonats lockt das spektakuläre Yanshui Beehive Rockets Festival Scharen von Besuchern aus ganz Taiwan und der Welt nach Tainan. Und für einen lehrreichen Familienspaß im Sommer können Besucher zwischen Glühwürmchenbeobachtung in Meiling, Lotusbeobachtung in Baihe und Aktivitäten im Qigu Mangrove Tourist Park wählen. Wenn es im Herbst kühler wird, können die Besucher nach Dongshan fahren, um den duftenden, vor Ort angebauten Arabica-Kaffee zu probieren. Und im Winter kann man sich in den Schlammquellen von Guanziling entspannen.",
+   "psg": "Tainan Tainan, die ehemalige Hauptstadt Taiwans, liegt in den südwestlichen Küstenebenen der Insel und genießt das ganze Jahr über ein warmes Klima. Tainan ist die Geburtsstadt Taiwans und die （71） Stadt der Insel. Im Jahr 1661 vertrieb der Ming-Anhänger Cheng Cheng-kung die Niederländer aus Taiwan und richtete seine Verwaltung in Tainan ein. Zu dieser Zeit kamen scharenweise chinesische Einwanderer vom Festland nach Taiwan und halfen der jungen Stadt zu wachsen. Tainan blieb bis zum Ende des neunzehnten Jahrhunderts das politische, wirtschaftliche und kulturelle （72） Taiwans. Infolgedessen ist Tainan die Heimat vieler berühmter historischer Stätten. Tainan ist auch die Stadt mit der längsten Geschichte und den frühesten kulturellen （73） Taiwans.\nZusätzlich zu seinen historischen und kulturellen Attraktionen bietet Tainan eine atemberaubende Naturlandschaft und bekannte Landwirtschafts- und Fischereiprodukte und Küche. Im Frühling findet in der Taiwan Orchid Plantation des Landkreises Houbi die Taiwan International Orchid Show statt, die die Orchideen des frühen Frühlings in ihrer ganzen Schönheit und ihrem Charme präsentiert. Jedes Jahr am 15. Tag des ersten Mondmonats lockt das spektakuläre Yanshui Beehive Rockets Festival Scharen von Besuchern aus ganz Taiwan und der Welt nach Tainan. Und für einen lehrreichen Familienspaß im Sommer können Besucher zwischen Glühwürmchenbeobachtung in Meiling, Lotusbeobachtung in Baihe und Aktivitäten im Qigu Mangrove Tourist Park wählen. Wenn es im Herbst kühler wird, können die Besucher nach Dongshan fahren, um den duftenden, vor Ort angebauten Arabica-Kaffee zu probieren. Und im Winter kann man sich in den Schlammquellen von Guanziling entspannen.",
    "exp": "✅ (C) 「älteste」意為「最古老的」。前句說台南是「台灣的誕生之城（Geburtsstadt）」，後文又說它是歷史最悠久的城市，故填「die älteste Stadt der Insel」（全島最古老的城市）最合文意。\n❌ (A) 「schönste」意為「最美的」，屬主觀評價，與前句「誕生之城」及後文強調歷史的脈絡無關。\n❌ (B) 「längste」意為「最長的」，用來形容城市不合語意；文中的「längste」是修飾「Geschichte（歷史）」。\n❌ (D) 「größte」意為「最大的」，台南並非台灣最大的城市，且文意重點在歷史而非規模。\n📚 出處：德語閱讀測驗：形容詞最高級（Superlativ）與上下文語意判斷"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
     "Vordergrund"
    ],
    "a": 0,
-   "psg": "Tainan Tainan, die ehemalige Hauptstadt Taiwans, liegt in den südwestlichen Küstenebenen der Insel und genießt das ganze Jahr über ein warmes Klima. Tainan ist die Geburtsstadt Taiwans und die （71） Stadt der Insel. Im Jahr 1661 vertrieb der Ming-Anhänger Cheng Cheng-kung die Niederländer aus Taiwan und richtete seine Verwaltung in Tainan ein. Zu dieser Zeit kamen scharenweise chinesische Einwanderer vom Festland nach Taiwan und halfen der jungen Stadt zu wachsen. Tainan blieb bis zum Ende des neunzehnten Jahrhunderts das politische, wirtschaftliche und kulturelle （72） Taiwans. Infolgedessen ist Tainan die Heimat vieler berühmter historischer Stätten. Tainan ist auch die Stadt mit der längsten Geschichte und den frühesten kulturellen （73） Taiwans. Zusätzlich zu seinen historischen und kulturellen Attraktionen bietet Tainan eine atemberaubende Naturlandschaft und bekannte Landwirtschafts- und Fischereiprodukte und Küche. Im Frühling findet in der Taiwan Orchid Plantation des Landkreises Houbi die Taiwan International Orchid Show statt, die die Orchideen des frühen Frühlings in ihrer ganzen Schönheit und ihrem Charme präsentiert. Jedes Jahr am 15. Tag des ersten Mondmonats lockt das spektakuläre Yanshui Beehive Rockets Festival Scharen von Besuchern aus ganz Taiwan und der Welt nach Tainan. Und für einen lehrreichen Familienspaß im Sommer können Besucher zwischen Glühwürmchenbeobachtung in Meiling, Lotusbeobachtung in Baihe und Aktivitäten im Qigu Mangrove Tourist Park wählen. Wenn es im Herbst kühler wird, können die Besucher nach Dongshan fahren, um den duftenden, vor Ort angebauten Arabica-Kaffee zu probieren. Und im Winter kann man sich in den Schlammquellen von Guanziling entspannen.",
+   "psg": "Tainan Tainan, die ehemalige Hauptstadt Taiwans, liegt in den südwestlichen Küstenebenen der Insel und genießt das ganze Jahr über ein warmes Klima. Tainan ist die Geburtsstadt Taiwans und die （71） Stadt der Insel. Im Jahr 1661 vertrieb der Ming-Anhänger Cheng Cheng-kung die Niederländer aus Taiwan und richtete seine Verwaltung in Tainan ein. Zu dieser Zeit kamen scharenweise chinesische Einwanderer vom Festland nach Taiwan und halfen der jungen Stadt zu wachsen. Tainan blieb bis zum Ende des neunzehnten Jahrhunderts das politische, wirtschaftliche und kulturelle （72） Taiwans. Infolgedessen ist Tainan die Heimat vieler berühmter historischer Stätten. Tainan ist auch die Stadt mit der längsten Geschichte und den frühesten kulturellen （73） Taiwans.\nZusätzlich zu seinen historischen und kulturellen Attraktionen bietet Tainan eine atemberaubende Naturlandschaft und bekannte Landwirtschafts- und Fischereiprodukte und Küche. Im Frühling findet in der Taiwan Orchid Plantation des Landkreises Houbi die Taiwan International Orchid Show statt, die die Orchideen des frühen Frühlings in ihrer ganzen Schönheit und ihrem Charme präsentiert. Jedes Jahr am 15. Tag des ersten Mondmonats lockt das spektakuläre Yanshui Beehive Rockets Festival Scharen von Besuchern aus ganz Taiwan und der Welt nach Tainan. Und für einen lehrreichen Familienspaß im Sommer können Besucher zwischen Glühwürmchenbeobachtung in Meiling, Lotusbeobachtung in Baihe und Aktivitäten im Qigu Mangrove Tourist Park wählen. Wenn es im Herbst kühler wird, können die Besucher nach Dongshan fahren, um den duftenden, vor Ort angebauten Arabica-Kaffee zu probieren. Und im Winter kann man sich in den Schlammquellen von Guanziling entspannen.",
    "exp": "✅ (A) 「Zentrum」（中心）為中性名詞，可接前面的中性冠詞「das」與形容詞「das politische, wirtschaftliche und kulturelle Zentrum」，意為「政治、經濟與文化中心」，文法與語意皆符合。\n❌ (B) 「Mitte」（中間）為陰性名詞（die Mitte），與「das」不合，且多指空間上的正中間，不指功能上的中心。\n❌ (C) 「Mittelpunkt」（中心點）為陽性名詞（der Mittelpunkt），與前面的中性冠詞「das」不一致。\n❌ (D) 「Vordergrund」（前景）為陽性名詞，意思是畫面或事物的前方，與「政治經濟文化中心」語意不符。\n📚 出處：德語閱讀測驗：名詞詞性與冠詞一致（das Zentrum）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
     "Wurzeln"
    ],
    "a": 3,
-   "psg": "Tainan Tainan, die ehemalige Hauptstadt Taiwans, liegt in den südwestlichen Küstenebenen der Insel und genießt das ganze Jahr über ein warmes Klima. Tainan ist die Geburtsstadt Taiwans und die （71） Stadt der Insel. Im Jahr 1661 vertrieb der Ming-Anhänger Cheng Cheng-kung die Niederländer aus Taiwan und richtete seine Verwaltung in Tainan ein. Zu dieser Zeit kamen scharenweise chinesische Einwanderer vom Festland nach Taiwan und halfen der jungen Stadt zu wachsen. Tainan blieb bis zum Ende des neunzehnten Jahrhunderts das politische, wirtschaftliche und kulturelle （72） Taiwans. Infolgedessen ist Tainan die Heimat vieler berühmter historischer Stätten. Tainan ist auch die Stadt mit der längsten Geschichte und den frühesten kulturellen （73） Taiwans. Zusätzlich zu seinen historischen und kulturellen Attraktionen bietet Tainan eine atemberaubende Naturlandschaft und bekannte Landwirtschafts- und Fischereiprodukte und Küche. Im Frühling findet in der Taiwan Orchid Plantation des Landkreises Houbi die Taiwan International Orchid Show statt, die die Orchideen des frühen Frühlings in ihrer ganzen Schönheit und ihrem Charme präsentiert. Jedes Jahr am 15. Tag des ersten Mondmonats lockt das spektakuläre Yanshui Beehive Rockets Festival Scharen von Besuchern aus ganz Taiwan und der Welt nach Tainan. Und für einen lehrreichen Familienspaß im Sommer können Besucher zwischen Glühwürmchenbeobachtung in Meiling, Lotusbeobachtung in Baihe und Aktivitäten im Qigu Mangrove Tourist Park wählen. Wenn es im Herbst kühler wird, können die Besucher nach Dongshan fahren, um den duftenden, vor Ort angebauten Arabica-Kaffee zu probieren. Und im Winter kann man sich in den Schlammquellen von Guanziling entspannen.",
+   "psg": "Tainan Tainan, die ehemalige Hauptstadt Taiwans, liegt in den südwestlichen Küstenebenen der Insel und genießt das ganze Jahr über ein warmes Klima. Tainan ist die Geburtsstadt Taiwans und die （71） Stadt der Insel. Im Jahr 1661 vertrieb der Ming-Anhänger Cheng Cheng-kung die Niederländer aus Taiwan und richtete seine Verwaltung in Tainan ein. Zu dieser Zeit kamen scharenweise chinesische Einwanderer vom Festland nach Taiwan und halfen der jungen Stadt zu wachsen. Tainan blieb bis zum Ende des neunzehnten Jahrhunderts das politische, wirtschaftliche und kulturelle （72） Taiwans. Infolgedessen ist Tainan die Heimat vieler berühmter historischer Stätten. Tainan ist auch die Stadt mit der längsten Geschichte und den frühesten kulturellen （73） Taiwans.\nZusätzlich zu seinen historischen und kulturellen Attraktionen bietet Tainan eine atemberaubende Naturlandschaft und bekannte Landwirtschafts- und Fischereiprodukte und Küche. Im Frühling findet in der Taiwan Orchid Plantation des Landkreises Houbi die Taiwan International Orchid Show statt, die die Orchideen des frühen Frühlings in ihrer ganzen Schönheit und ihrem Charme präsentiert. Jedes Jahr am 15. Tag des ersten Mondmonats lockt das spektakuläre Yanshui Beehive Rockets Festival Scharen von Besuchern aus ganz Taiwan und der Welt nach Tainan. Und für einen lehrreichen Familienspaß im Sommer können Besucher zwischen Glühwürmchenbeobachtung in Meiling, Lotusbeobachtung in Baihe und Aktivitäten im Qigu Mangrove Tourist Park wählen. Wenn es im Herbst kühler wird, können die Besucher nach Dongshan fahren, um den duftenden, vor Ort angebauten Arabica-Kaffee zu probieren. Und im Winter kann man sich in den Schlammquellen von Guanziling entspannen.",
    "exp": "✅ (D) 「Wurzeln」（根源，複數）。前面「den frühesten kulturellen」是複數第三格的形容詞弱變化，需接複數名詞；「die kulturellen Wurzeln」意為「文化根源」，全句指台南是台灣歷史最長、文化根源最早的城市。\n❌ (A) 「Grund」（理由、基礎、土地）為單數陽性名詞，單數第三格應為「dem」而非「den」，且「最早的文化理由」語意不通。\n❌ (B) 「Basis」（基礎）為單數陰性名詞，與複數冠詞「den」及形容詞字尾不合。\n❌ (C) 「Boden」（地面、土壤）為單數陽性名詞，同樣與冠詞不合，且不用來表示文化起源。\n📚 出處：德語閱讀測驗：介系詞 mit 支配第三格、複數形容詞弱變化（kulturelle Wurzeln）"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
     "In Houbi"
    ],
    "a": 1,
-   "psg": "Tainan Tainan, die ehemalige Hauptstadt Taiwans, liegt in den südwestlichen Küstenebenen der Insel und genießt das ganze Jahr über ein warmes Klima. Tainan ist die Geburtsstadt Taiwans und die （71） Stadt der Insel. Im Jahr 1661 vertrieb der Ming-Anhänger Cheng Cheng-kung die Niederländer aus Taiwan und richtete seine Verwaltung in Tainan ein. Zu dieser Zeit kamen scharenweise chinesische Einwanderer vom Festland nach Taiwan und halfen der jungen Stadt zu wachsen. Tainan blieb bis zum Ende des neunzehnten Jahrhunderts das politische, wirtschaftliche und kulturelle （72） Taiwans. Infolgedessen ist Tainan die Heimat vieler berühmter historischer Stätten. Tainan ist auch die Stadt mit der längsten Geschichte und den frühesten kulturellen （73） Taiwans. Zusätzlich zu seinen historischen und kulturellen Attraktionen bietet Tainan eine atemberaubende Naturlandschaft und bekannte Landwirtschafts- und Fischereiprodukte und Küche. Im Frühling findet in der Taiwan Orchid Plantation des Landkreises Houbi die Taiwan International Orchid Show statt, die die Orchideen des frühen Frühlings in ihrer ganzen Schönheit und ihrem Charme präsentiert. Jedes Jahr am 15. Tag des ersten Mondmonats lockt das spektakuläre Yanshui Beehive Rockets Festival Scharen von Besuchern aus ganz Taiwan und der Welt nach Tainan. Und für einen lehrreichen Familienspaß im Sommer können Besucher zwischen Glühwürmchenbeobachtung in Meiling, Lotusbeobachtung in Baihe und Aktivitäten im Qigu Mangrove Tourist Park wählen. Wenn es im Herbst kühler wird, können die Besucher nach Dongshan fahren, um den duftenden, vor Ort angebauten Arabica-Kaffee zu probieren. Und im Winter kann man sich in den Schlammquellen von Guanziling entspannen.",
+   "psg": "Tainan Tainan, die ehemalige Hauptstadt Taiwans, liegt in den südwestlichen Küstenebenen der Insel und genießt das ganze Jahr über ein warmes Klima. Tainan ist die Geburtsstadt Taiwans und die （71） Stadt der Insel. Im Jahr 1661 vertrieb der Ming-Anhänger Cheng Cheng-kung die Niederländer aus Taiwan und richtete seine Verwaltung in Tainan ein. Zu dieser Zeit kamen scharenweise chinesische Einwanderer vom Festland nach Taiwan und halfen der jungen Stadt zu wachsen. Tainan blieb bis zum Ende des neunzehnten Jahrhunderts das politische, wirtschaftliche und kulturelle （72） Taiwans. Infolgedessen ist Tainan die Heimat vieler berühmter historischer Stätten. Tainan ist auch die Stadt mit der längsten Geschichte und den frühesten kulturellen （73） Taiwans.\nZusätzlich zu seinen historischen und kulturellen Attraktionen bietet Tainan eine atemberaubende Naturlandschaft und bekannte Landwirtschafts- und Fischereiprodukte und Küche. Im Frühling findet in der Taiwan Orchid Plantation des Landkreises Houbi die Taiwan International Orchid Show statt, die die Orchideen des frühen Frühlings in ihrer ganzen Schönheit und ihrem Charme präsentiert. Jedes Jahr am 15. Tag des ersten Mondmonats lockt das spektakuläre Yanshui Beehive Rockets Festival Scharen von Besuchern aus ganz Taiwan und der Welt nach Tainan. Und für einen lehrreichen Familienspaß im Sommer können Besucher zwischen Glühwürmchenbeobachtung in Meiling, Lotusbeobachtung in Baihe und Aktivitäten im Qigu Mangrove Tourist Park wählen. Wenn es im Herbst kühler wird, können die Besucher nach Dongshan fahren, um den duftenden, vor Ort angebauten Arabica-Kaffee zu probieren. Und im Winter kann man sich in den Schlammquellen von Guanziling entspannen.",
    "exp": "✅ (B) 文中說夏天可以在「Baihe」（白河）賞蓮花（Lotusbeobachtung in Baihe），所以喜愛蓮花的 Müller 女士應去白河。\n❌ (A) 「Meiling」（梅嶺）在文中是夏天賞螢火蟲（Glühwürmchenbeobachtung）的地點。\n❌ (C) 「Dongshan」（東山）在文中是秋天品嚐當地種植的阿拉比卡咖啡的地方。\n❌ (D) 「Houbi」（後壁）在文中是春天舉辦台灣國際蘭展、觀賞蘭花（Orchideen）的地點。\n📚 出處：德語閱讀測驗：台南觀光景點與季節活動（Tainan）"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
     "Im Winter kann man die Schlammquellen von Guanziling genießen."
    ],
    "a": 1,
-   "psg": "Tainan Tainan, die ehemalige Hauptstadt Taiwans, liegt in den südwestlichen Küstenebenen der Insel und genießt das ganze Jahr über ein warmes Klima. Tainan ist die Geburtsstadt Taiwans und die （71） Stadt der Insel. Im Jahr 1661 vertrieb der Ming-Anhänger Cheng Cheng-kung die Niederländer aus Taiwan und richtete seine Verwaltung in Tainan ein. Zu dieser Zeit kamen scharenweise chinesische Einwanderer vom Festland nach Taiwan und halfen der jungen Stadt zu wachsen. Tainan blieb bis zum Ende des neunzehnten Jahrhunderts das politische, wirtschaftliche und kulturelle （72） Taiwans. Infolgedessen ist Tainan die Heimat vieler berühmter historischer Stätten. Tainan ist auch die Stadt mit der längsten Geschichte und den frühesten kulturellen （73） Taiwans. Zusätzlich zu seinen historischen und kulturellen Attraktionen bietet Tainan eine atemberaubende Naturlandschaft und bekannte Landwirtschafts- und Fischereiprodukte und Küche. Im Frühling findet in der Taiwan Orchid Plantation des Landkreises Houbi die Taiwan International Orchid Show statt, die die Orchideen des frühen Frühlings in ihrer ganzen Schönheit und ihrem Charme präsentiert. Jedes Jahr am 15. Tag des ersten Mondmonats lockt das spektakuläre Yanshui Beehive Rockets Festival Scharen von Besuchern aus ganz Taiwan und der Welt nach Tainan. Und für einen lehrreichen Familienspaß im Sommer können Besucher zwischen Glühwürmchenbeobachtung in Meiling, Lotusbeobachtung in Baihe und Aktivitäten im Qigu Mangrove Tourist Park wählen. Wenn es im Herbst kühler wird, können die Besucher nach Dongshan fahren, um den duftenden, vor Ort angebauten Arabica-Kaffee zu probieren. Und im Winter kann man sich in den Schlammquellen von Guanziling entspannen.",
+   "psg": "Tainan Tainan, die ehemalige Hauptstadt Taiwans, liegt in den südwestlichen Küstenebenen der Insel und genießt das ganze Jahr über ein warmes Klima. Tainan ist die Geburtsstadt Taiwans und die （71） Stadt der Insel. Im Jahr 1661 vertrieb der Ming-Anhänger Cheng Cheng-kung die Niederländer aus Taiwan und richtete seine Verwaltung in Tainan ein. Zu dieser Zeit kamen scharenweise chinesische Einwanderer vom Festland nach Taiwan und halfen der jungen Stadt zu wachsen. Tainan blieb bis zum Ende des neunzehnten Jahrhunderts das politische, wirtschaftliche und kulturelle （72） Taiwans. Infolgedessen ist Tainan die Heimat vieler berühmter historischer Stätten. Tainan ist auch die Stadt mit der längsten Geschichte und den frühesten kulturellen （73） Taiwans.\nZusätzlich zu seinen historischen und kulturellen Attraktionen bietet Tainan eine atemberaubende Naturlandschaft und bekannte Landwirtschafts- und Fischereiprodukte und Küche. Im Frühling findet in der Taiwan Orchid Plantation des Landkreises Houbi die Taiwan International Orchid Show statt, die die Orchideen des frühen Frühlings in ihrer ganzen Schönheit und ihrem Charme präsentiert. Jedes Jahr am 15. Tag des ersten Mondmonats lockt das spektakuläre Yanshui Beehive Rockets Festival Scharen von Besuchern aus ganz Taiwan und der Welt nach Tainan. Und für einen lehrreichen Familienspaß im Sommer können Besucher zwischen Glühwürmchenbeobachtung in Meiling, Lotusbeobachtung in Baihe und Aktivitäten im Qigu Mangrove Tourist Park wählen. Wenn es im Herbst kühler wird, können die Besucher nach Dongshan fahren, um den duftenden, vor Ort angebauten Arabica-Kaffee zu probieren. Und im Winter kann man sich in den Schlammquellen von Guanziling entspannen.",
    "exp": "✅ (B) 此敘述錯誤。文中說鹽水蜂炮在「農曆正月十五日」（am 15. Tag des ersten Mondmonats，元宵節）舉行，並非「7 月 15 日」（am 15. Juli）。\n❌ (A) 正確。文中提到春天在後壁的台灣蘭花生物科技園區舉辦台灣國際蘭展，可觀賞蘭花。\n❌ (C) 正確。文中提到夏天全家可以到梅嶺賞螢火蟲。\n❌ (D) 正確。文中提到冬天可以在關子嶺泥漿溫泉（Schlammquellen）放鬆。\n📚 出處：德語閱讀測驗：台南觀光景點與節慶（鹽水蜂炮、元宵節）"
   },
   {
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
     "in dem"
    ],
    "a": 3,
-   "psg": "Beliebte Mitbringsel aus Taiwan Ananaskuchen sind in Taiwan sehr beliebt und haben eine knusprige Kruste aus Blätterteig, （76） die Frucht mit dem intensiven und süßen Geschmack eingehüllt ist. Ananaskuchen werden in Lebensmittel- Geschäften auf der ganzen Insel verkauft. Die Mehrzahl dieser feinen Küchlein wird in der Regel von der Li Hu Bäckerei in der Stadt Keelung hergestellt. Der in Taiwan häufige Hochnebel, die （77） Temperaturen, das schwüle Klima und das hügelige Terrain bieten perfekte Bedingungen für den Teeanbau. Und tatsächlich, die hervorragenden Teesorten aus Taiwan werden in der ganzen Welt geschätzt. Viele verschiedene Teesorten werden in Taiwan angebaut, und sie alle sind bekannt für ihr volles Aroma und den reinen, frischen Geschmack. Es gibt vier Hauptsorten: den Wenshan Pouchong, den Dongding Oolong, den Pekoe Oolong und den Tie Kuanyin. Tee können Sie in Taiwan überall kaufen: direkt im Anbaugebiet des Tees, in Teegeschäften, in Kaufhäusern und im Supermarkt. In Taiwan erntet man das ganze Jahr hindurch Mangos, Pflaumen, Ananas und noch viele andere Arten von frischen Früchten. Nach dem Säubern mit Salz und dem Fermentieren in Zucker werden die Früchte in einer besonderen Gewürzmischung von salzigem, süßem und saurem Geschmack zu mehr als hundert Arten von kandierten Früchten （78） . Die kandierten Früchte bester Qualität kommen aus dem Gebiet um Yilan an der Nord-Ost-Küste.",
+   "psg": "Beliebte Mitbringsel aus Taiwan Ananaskuchen sind in Taiwan sehr beliebt und haben eine knusprige Kruste aus Blätterteig, （76） die Frucht mit dem intensiven und süßen Geschmack eingehüllt ist. Ananaskuchen werden in Lebensmittel- Geschäften auf der ganzen Insel verkauft. Die Mehrzahl dieser feinen Küchlein wird in der Regel von der Li Hu Bäckerei in der Stadt Keelung hergestellt.\nDer in Taiwan häufige Hochnebel, die （77） Temperaturen, das schwüle Klima und das hügelige Terrain bieten perfekte Bedingungen für den Teeanbau. Und tatsächlich, die hervorragenden Teesorten aus Taiwan werden in der ganzen Welt geschätzt. Viele verschiedene Teesorten werden in Taiwan angebaut, und sie alle sind bekannt für ihr volles Aroma und den reinen, frischen Geschmack. Es gibt vier Hauptsorten: den Wenshan Pouchong, den Dongding Oolong, den Pekoe Oolong und den Tie Kuanyin. Tee können Sie in Taiwan überall kaufen: direkt im Anbaugebiet des Tees, in Teegeschäften, in Kaufhäusern und im Supermarkt.\nIn Taiwan erntet man das ganze Jahr hindurch Mangos, Pflaumen, Ananas und noch viele andere Arten von frischen Früchten. Nach dem Säubern mit Salz und dem Fermentieren in Zucker werden die Früchte in einer besonderen Gewürzmischung von salzigem, süßem und saurem Geschmack zu mehr als hundert Arten von kandierten Früchten （78） . Die kandierten Früchte bester Qualität kommen aus dem Gebiet um Yilan an der Nord-Ost-Küste.",
    "exp": "✅ (D) 「in dem」。此處為關係子句，關係代名詞指前面的陽性名詞「Blätterteig」（千層酥皮）；「eingehüllt sein」（被包在…裡）表示靜止的狀態（wo?），介系詞 in 要接第三格，陽性第三格關係代名詞為「dem」，意為「酥皮裡包著鳳梨果餡」。\n❌ (A) 「in den」是陽性第四格（或複數第三格），表示移動方向，與狀態被動的靜態語意不合。\n❌ (B) 「in die」是陰性或複數第四格，與先行詞陽性的「Blätterteig」不一致。\n❌ (C) 「in der」是陰性第三格，先行詞「der Blätterteig」是陽性，詞性不合。\n📚 出處：德語文法：關係代名詞與雙向介系詞 in（第三格／第四格）"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
     "hohe"
    ],
    "a": 2,
-   "psg": "Beliebte Mitbringsel aus Taiwan Ananaskuchen sind in Taiwan sehr beliebt und haben eine knusprige Kruste aus Blätterteig, （76） die Frucht mit dem intensiven und süßen Geschmack eingehüllt ist. Ananaskuchen werden in Lebensmittel- Geschäften auf der ganzen Insel verkauft. Die Mehrzahl dieser feinen Küchlein wird in der Regel von der Li Hu Bäckerei in der Stadt Keelung hergestellt. Der in Taiwan häufige Hochnebel, die （77） Temperaturen, das schwüle Klima und das hügelige Terrain bieten perfekte Bedingungen für den Teeanbau. Und tatsächlich, die hervorragenden Teesorten aus Taiwan werden in der ganzen Welt geschätzt. Viele verschiedene Teesorten werden in Taiwan angebaut, und sie alle sind bekannt für ihr volles Aroma und den reinen, frischen Geschmack. Es gibt vier Hauptsorten: den Wenshan Pouchong, den Dongding Oolong, den Pekoe Oolong und den Tie Kuanyin. Tee können Sie in Taiwan überall kaufen: direkt im Anbaugebiet des Tees, in Teegeschäften, in Kaufhäusern und im Supermarkt. In Taiwan erntet man das ganze Jahr hindurch Mangos, Pflaumen, Ananas und noch viele andere Arten von frischen Früchten. Nach dem Säubern mit Salz und dem Fermentieren in Zucker werden die Früchte in einer besonderen Gewürzmischung von salzigem, süßem und saurem Geschmack zu mehr als hundert Arten von kandierten Früchten （78） . Die kandierten Früchte bester Qualität kommen aus dem Gebiet um Yilan an der Nord-Ost-Küste.",
+   "psg": "Beliebte Mitbringsel aus Taiwan Ananaskuchen sind in Taiwan sehr beliebt und haben eine knusprige Kruste aus Blätterteig, （76） die Frucht mit dem intensiven und süßen Geschmack eingehüllt ist. Ananaskuchen werden in Lebensmittel- Geschäften auf der ganzen Insel verkauft. Die Mehrzahl dieser feinen Küchlein wird in der Regel von der Li Hu Bäckerei in der Stadt Keelung hergestellt.\nDer in Taiwan häufige Hochnebel, die （77） Temperaturen, das schwüle Klima und das hügelige Terrain bieten perfekte Bedingungen für den Teeanbau. Und tatsächlich, die hervorragenden Teesorten aus Taiwan werden in der ganzen Welt geschätzt. Viele verschiedene Teesorten werden in Taiwan angebaut, und sie alle sind bekannt für ihr volles Aroma und den reinen, frischen Geschmack. Es gibt vier Hauptsorten: den Wenshan Pouchong, den Dongding Oolong, den Pekoe Oolong und den Tie Kuanyin. Tee können Sie in Taiwan überall kaufen: direkt im Anbaugebiet des Tees, in Teegeschäften, in Kaufhäusern und im Supermarkt.\nIn Taiwan erntet man das ganze Jahr hindurch Mangos, Pflaumen, Ananas und noch viele andere Arten von frischen Früchten. Nach dem Säubern mit Salz und dem Fermentieren in Zucker werden die Früchte in einer besonderen Gewürzmischung von salzigem, süßem und saurem Geschmack zu mehr als hundert Arten von kandierten Früchten （78） . Die kandierten Früchte bester Qualität kommen aus dem Gebiet um Yilan an der Nord-Ost-Küste.",
    "exp": "✅ (C) 「hohen」。形容詞「hoch」作定語時去掉 c 變成「hoh-」；前有定冠詞複數「die」（die Temperaturen），形容詞弱變化複數字尾為「-en」，故為「die hohen Temperaturen」（高溫）。\n❌ (A) 「hoche」未去掉 c，且 hoch 作名詞修飾語時必須寫成 hoh-。\n❌ (B) 「hochen」同樣未去掉 c，拼法錯誤。\n❌ (D) 「hohe」字尾 -e 用於單數主格／受格的弱變化或無冠詞複數，前面有定冠詞複數「die」時應用「-en」。\n📚 出處：德語文法：形容詞詞尾變化（弱變化）與 hoch → hoh- 的特殊變化"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
     "verwendet"
    ],
    "a": 1,
-   "psg": "Beliebte Mitbringsel aus Taiwan Ananaskuchen sind in Taiwan sehr beliebt und haben eine knusprige Kruste aus Blätterteig, （76） die Frucht mit dem intensiven und süßen Geschmack eingehüllt ist. Ananaskuchen werden in Lebensmittel- Geschäften auf der ganzen Insel verkauft. Die Mehrzahl dieser feinen Küchlein wird in der Regel von der Li Hu Bäckerei in der Stadt Keelung hergestellt. Der in Taiwan häufige Hochnebel, die （77） Temperaturen, das schwüle Klima und das hügelige Terrain bieten perfekte Bedingungen für den Teeanbau. Und tatsächlich, die hervorragenden Teesorten aus Taiwan werden in der ganzen Welt geschätzt. Viele verschiedene Teesorten werden in Taiwan angebaut, und sie alle sind bekannt für ihr volles Aroma und den reinen, frischen Geschmack. Es gibt vier Hauptsorten: den Wenshan Pouchong, den Dongding Oolong, den Pekoe Oolong und den Tie Kuanyin. Tee können Sie in Taiwan überall kaufen: direkt im Anbaugebiet des Tees, in Teegeschäften, in Kaufhäusern und im Supermarkt. In Taiwan erntet man das ganze Jahr hindurch Mangos, Pflaumen, Ananas und noch viele andere Arten von frischen Früchten. Nach dem Säubern mit Salz und dem Fermentieren in Zucker werden die Früchte in einer besonderen Gewürzmischung von salzigem, süßem und saurem Geschmack zu mehr als hundert Arten von kandierten Früchten （78） . Die kandierten Früchte bester Qualität kommen aus dem Gebiet um Yilan an der Nord-Ost-Küste.",
+   "psg": "Beliebte Mitbringsel aus Taiwan Ananaskuchen sind in Taiwan sehr beliebt und haben eine knusprige Kruste aus Blätterteig, （76） die Frucht mit dem intensiven und süßen Geschmack eingehüllt ist. Ananaskuchen werden in Lebensmittel- Geschäften auf der ganzen Insel verkauft. Die Mehrzahl dieser feinen Küchlein wird in der Regel von der Li Hu Bäckerei in der Stadt Keelung hergestellt.\nDer in Taiwan häufige Hochnebel, die （77） Temperaturen, das schwüle Klima und das hügelige Terrain bieten perfekte Bedingungen für den Teeanbau. Und tatsächlich, die hervorragenden Teesorten aus Taiwan werden in der ganzen Welt geschätzt. Viele verschiedene Teesorten werden in Taiwan angebaut, und sie alle sind bekannt für ihr volles Aroma und den reinen, frischen Geschmack. Es gibt vier Hauptsorten: den Wenshan Pouchong, den Dongding Oolong, den Pekoe Oolong und den Tie Kuanyin. Tee können Sie in Taiwan überall kaufen: direkt im Anbaugebiet des Tees, in Teegeschäften, in Kaufhäusern und im Supermarkt.\nIn Taiwan erntet man das ganze Jahr hindurch Mangos, Pflaumen, Ananas und noch viele andere Arten von frischen Früchten. Nach dem Säubern mit Salz und dem Fermentieren in Zucker werden die Früchte in einer besonderen Gewürzmischung von salzigem, süßem und saurem Geschmack zu mehr als hundert Arten von kandierten Früchten （78） . Die kandierten Früchte bester Qualität kommen aus dem Gebiet um Yilan an der Nord-Ost-Küste.",
    "exp": "✅ (B) 「verarbeitet」（加工製成）。「zu etwas verarbeiten」意為「把…加工成…」，全句指水果經鹽洗、糖漬後以特殊調味加工成一百多種蜜餞，「werden … verarbeitet」為被動式。\n❌ (A) 「verbraucht」意為「消耗、用掉」，與「zu … verarbeiten」的加工語意不合。\n❌ (C) 「verkauft」意為「出售」，賣成一百多種蜜餞語意不通，且不與 zu 搭配表示轉變結果。\n❌ (D) 「verwendet」意為「使用」，指拿來用，不表示把原料製成成品。\n📚 出處：德語閱讀測驗：動詞搭配 zu etwas verarbeiten 與被動語態"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
     "Kandierte Früchte"
    ],
    "a": 1,
-   "psg": "Beliebte Mitbringsel aus Taiwan Ananaskuchen sind in Taiwan sehr beliebt und haben eine knusprige Kruste aus Blätterteig, （76） die Frucht mit dem intensiven und süßen Geschmack eingehüllt ist. Ananaskuchen werden in Lebensmittel- Geschäften auf der ganzen Insel verkauft. Die Mehrzahl dieser feinen Küchlein wird in der Regel von der Li Hu Bäckerei in der Stadt Keelung hergestellt. Der in Taiwan häufige Hochnebel, die （77） Temperaturen, das schwüle Klima und das hügelige Terrain bieten perfekte Bedingungen für den Teeanbau. Und tatsächlich, die hervorragenden Teesorten aus Taiwan werden in der ganzen Welt geschätzt. Viele verschiedene Teesorten werden in Taiwan angebaut, und sie alle sind bekannt für ihr volles Aroma und den reinen, frischen Geschmack. Es gibt vier Hauptsorten: den Wenshan Pouchong, den Dongding Oolong, den Pekoe Oolong und den Tie Kuanyin. Tee können Sie in Taiwan überall kaufen: direkt im Anbaugebiet des Tees, in Teegeschäften, in Kaufhäusern und im Supermarkt. In Taiwan erntet man das ganze Jahr hindurch Mangos, Pflaumen, Ananas und noch viele andere Arten von frischen Früchten. Nach dem Säubern mit Salz und dem Fermentieren in Zucker werden die Früchte in einer besonderen Gewürzmischung von salzigem, süßem und saurem Geschmack zu mehr als hundert Arten von kandierten Früchten （78） . Die kandierten Früchte bester Qualität kommen aus dem Gebiet um Yilan an der Nord-Ost-Küste."
+   "psg": "Beliebte Mitbringsel aus Taiwan Ananaskuchen sind in Taiwan sehr beliebt und haben eine knusprige Kruste aus Blätterteig, （76） die Frucht mit dem intensiven und süßen Geschmack eingehüllt ist. Ananaskuchen werden in Lebensmittel- Geschäften auf der ganzen Insel verkauft. Die Mehrzahl dieser feinen Küchlein wird in der Regel von der Li Hu Bäckerei in der Stadt Keelung hergestellt.\nDer in Taiwan häufige Hochnebel, die （77） Temperaturen, das schwüle Klima und das hügelige Terrain bieten perfekte Bedingungen für den Teeanbau. Und tatsächlich, die hervorragenden Teesorten aus Taiwan werden in der ganzen Welt geschätzt. Viele verschiedene Teesorten werden in Taiwan angebaut, und sie alle sind bekannt für ihr volles Aroma und den reinen, frischen Geschmack. Es gibt vier Hauptsorten: den Wenshan Pouchong, den Dongding Oolong, den Pekoe Oolong und den Tie Kuanyin. Tee können Sie in Taiwan überall kaufen: direkt im Anbaugebiet des Tees, in Teegeschäften, in Kaufhäusern und im Supermarkt.\nIn Taiwan erntet man das ganze Jahr hindurch Mangos, Pflaumen, Ananas und noch viele andere Arten von frischen Früchten. Nach dem Säubern mit Salz und dem Fermentieren in Zucker werden die Früchte in einer besonderen Gewürzmischung von salzigem, süßem und saurem Geschmack zu mehr als hundert Arten von kandierten Früchten （78） . Die kandierten Früchte bester Qualität kommen aus dem Gebiet um Yilan an der Nord-Ost-Küste."
   },
   {
    "n": 80,
@@ -1141,7 +1141,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
     "Die meistverkauften Ananaskuchen werden von der Li Hu Bäckerei in Keelung produziert."
    ],
    "a": 0,
-   "psg": "Beliebte Mitbringsel aus Taiwan Ananaskuchen sind in Taiwan sehr beliebt und haben eine knusprige Kruste aus Blätterteig, （76） die Frucht mit dem intensiven und süßen Geschmack eingehüllt ist. Ananaskuchen werden in Lebensmittel- Geschäften auf der ganzen Insel verkauft. Die Mehrzahl dieser feinen Küchlein wird in der Regel von der Li Hu Bäckerei in der Stadt Keelung hergestellt. Der in Taiwan häufige Hochnebel, die （77） Temperaturen, das schwüle Klima und das hügelige Terrain bieten perfekte Bedingungen für den Teeanbau. Und tatsächlich, die hervorragenden Teesorten aus Taiwan werden in der ganzen Welt geschätzt. Viele verschiedene Teesorten werden in Taiwan angebaut, und sie alle sind bekannt für ihr volles Aroma und den reinen, frischen Geschmack. Es gibt vier Hauptsorten: den Wenshan Pouchong, den Dongding Oolong, den Pekoe Oolong und den Tie Kuanyin. Tee können Sie in Taiwan überall kaufen: direkt im Anbaugebiet des Tees, in Teegeschäften, in Kaufhäusern und im Supermarkt. In Taiwan erntet man das ganze Jahr hindurch Mangos, Pflaumen, Ananas und noch viele andere Arten von frischen Früchten. Nach dem Säubern mit Salz und dem Fermentieren in Zucker werden die Früchte in einer besonderen Gewürzmischung von salzigem, süßem und saurem Geschmack zu mehr als hundert Arten von kandierten Früchten （78） . Die kandierten Früchte bester Qualität kommen aus dem Gebiet um Yilan an der Nord-Ost-Küste.",
+   "psg": "Beliebte Mitbringsel aus Taiwan Ananaskuchen sind in Taiwan sehr beliebt und haben eine knusprige Kruste aus Blätterteig, （76） die Frucht mit dem intensiven und süßen Geschmack eingehüllt ist. Ananaskuchen werden in Lebensmittel- Geschäften auf der ganzen Insel verkauft. Die Mehrzahl dieser feinen Küchlein wird in der Regel von der Li Hu Bäckerei in der Stadt Keelung hergestellt.\nDer in Taiwan häufige Hochnebel, die （77） Temperaturen, das schwüle Klima und das hügelige Terrain bieten perfekte Bedingungen für den Teeanbau. Und tatsächlich, die hervorragenden Teesorten aus Taiwan werden in der ganzen Welt geschätzt. Viele verschiedene Teesorten werden in Taiwan angebaut, und sie alle sind bekannt für ihr volles Aroma und den reinen, frischen Geschmack. Es gibt vier Hauptsorten: den Wenshan Pouchong, den Dongding Oolong, den Pekoe Oolong und den Tie Kuanyin. Tee können Sie in Taiwan überall kaufen: direkt im Anbaugebiet des Tees, in Teegeschäften, in Kaufhäusern und im Supermarkt.\nIn Taiwan erntet man das ganze Jahr hindurch Mangos, Pflaumen, Ananas und noch viele andere Arten von frischen Früchten. Nach dem Säubern mit Salz und dem Fermentieren in Zucker werden die Früchte in einer besonderen Gewürzmischung von salzigem, süßem und saurem Geschmack zu mehr als hundert Arten von kandierten Früchten （78） . Die kandierten Früchte bester Qualität kommen aus dem Gebiet um Yilan an der Nord-Ost-Küste.",
    "exp": "✅ (A) 此敘述錯誤。文中說台灣常見的高山雲霧、高溫、濕熱氣候與丘陵地形「bieten perfekte Bedingungen für den Teeanbau」（提供種茶的完美條件），並非「條件不利（ungünstige Bedingungen）」。\n❌ (B) 正確。文中提到在台灣到處都買得到茶，四大主要茶種為文山包種、凍頂烏龍、白毫烏龍與鐵觀音。\n❌ (C) 正確。文中提到水果被加工成一百多種蜜餞，最優質的來自東北海岸的宜蘭一帶。\n❌ (D) 正確。文中提到這些鳳梨酥大多由基隆的李鵠餅店製作。\n📚 出處：德語閱讀測驗：台灣伴手禮（鳳梨酥、茶葉、蜜餞）"
   }
  ]

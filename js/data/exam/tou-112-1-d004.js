@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "A: Does your restaurant supply a continental breakfast? B: ____",
+   "q": "A: Does your restaurant supply a continental breakfast?\nB: ____",
    "o": [
     "We serve it from 6:00 a.m. to 10:00 a.m.",
     "Yes, it is.",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A: How does Mexican cuisine taste?B: ＿＿＿",
+   "q": "A: How does Mexican cuisine taste?\nB: ＿＿＿",
    "o": [
     "Taco and burrito.",
     "It has a spicy and heavy flavor.",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A: Can I use my EasyCard to rent YouBikes? B: ＿＿＿",
+   "q": "A: Can I use my EasyCard to rent YouBikes?\nB: ＿＿＿",
    "o": [
     "Yes, it can be purchased at any convenience store.",
     "It costs 5 dollars for the first 30 minutes.",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A: I’m Emily Smith in 316. I’m checking out. B: ＿＿＿",
+   "q": "A: I’m Emily Smith in 316. I’m checking out.\nB: ＿＿＿",
    "o": [
     "Very good. The invoice is included.",
     "I’ll be right over, Ms. Smith.",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "A: I love this breeze. B: ＿＿＿",
+   "q": "A: I love this breeze.\nB: ＿＿＿",
    "o": [
     "Is there a tornado coming?",
     "I didn’t know that.",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A: You’ve traveled to Europe before. B: ＿＿＿",
+   "q": "A: You’ve traveled to Europe before.\nB: ＿＿＿",
    "o": [
     "Maybe. Where would you like to visit?",
     "Yes, that’s true. Do you want to go on a trip?",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A: Have you had any issues renewing your visa?B: ＿＿＿",
+   "q": "A: Have you had any issues renewing your visa?\nB: ＿＿＿",
    "o": [
     "Good idea, I’m ready.",
     "No, nothing worked out for me.",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "A: Good afternoon. May I help you? B: We have been waiting in the ＿＿＿ for one and a half hours, but some of our group members still can’t find their luggage.",
+   "q": "A: Good afternoon. May I help you?\nB: We have been waiting in the ＿＿＿ for one and a half hours, but some of our group members still can’t find their luggage.",
    "o": [
     "departure lounge",
     "boarding gate",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: I’d like to make a long distance call to New York. Hotel Clerk: Yes. ＿＿＿ Tourist: Yes, I would.",
+   "q": "Tourist: I’d like to make a long distance call to New York.\nHotel Clerk: Yes. ＿＿＿\nTourist: Yes, I would.",
    "o": [
     "Would you mind holding for a moment?",
     "Can you put me through to Peter Scott?",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Tourist : Could you tell me the international country code for France, please? Hotel Clerk: ＿＿＿",
+   "q": "Tourist : Could you tell me the international country code for France, please?\nHotel Clerk: ＿＿＿",
    "o": [
     "33 is the country calling code assigned to France.",
     "There is no one by Tom Dunkley registered at this hotel.",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Information Desk Clerk: Are you lost? How may I help you? Tourist: ＿＿＿",
+   "q": "Information Desk Clerk: Are you lost? How may I help you?\nTourist: ＿＿＿",
    "o": [
     "I’d like to order take-out here.",
     "A one-way ticket to Chicago, please.",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: ＿＿＿ John: Two dollars one way, three dollars round trip.",
+   "q": "Passenger: ＿＿＿\nJohn: Two dollars one way, three dollars round trip.",
    "o": [
     "How often do the buses run?",
     "What’s the bus fare to The Metropolitan Museum of Art?",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Patient: ＿＿＿ Pharmacist: The directions are in the medicine bag. Read them carefully before you use it.",
+   "q": "Patient: ＿＿＿\nPharmacist: The directions are in the medicine bag. Read them carefully before you use it.",
    "o": [
     "How much is the medicine?",
     "How long have you been to the clinic?",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Doctor: What are the ＿＿＿ ?Tiffany: Well, I have an upset stomach. I also have a cold and fever.",
+   "q": "Doctor: What are the ＿＿＿ ?\nTiffany: Well, I have an upset stomach. I also have a cold and fever.",
    "o": [
     "signs",
     "symptoms",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Doctor: Hello, Janet. What seems to be the problem? Janet: I ＿＿＿ well since I joined a tour group last Monday.",
+   "q": "Doctor: Hello, Janet. What seems to be the problem?\nJanet: I ＿＿＿ well since I joined a tour group last Monday.",
    "o": [
     "didn’t feel",
     "hadn’t been feeling",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Waiter: ＿＿＿ Guest: Medium-well, please.",
+   "q": "Waiter: ＿＿＿\nGuest: Medium-well, please.",
    "o": [
     "May I show you the dessert menu?",
     "Would you like more?",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Attendant: Oh, I’m afraid your bag has exceeded the maximum baggage ＿＿＿ , so you’ll have to pay the excess fare.Mr. Brown: Oh, right.",
+   "q": "Attendant: Oh, I’m afraid your bag has exceeded the maximum baggage ＿＿＿ , so you’ll have to pay the excess fare.\nMr. Brown: Oh, right.",
    "o": [
     "allowance",
     "receipt",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Customs: ＿＿＿ Vincent: I’m visiting some friends and relatives.",
+   "q": "Customs: ＿＿＿\nVincent: I’m visiting some friends and relatives.",
    "o": [
     "How long do you plan to stay?",
     "Where will you be staying?",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Hotel clerk: How may I help you? Guest: Yes. Could you tell me about your hotel ＿＿＿ ?Hotel clerk: We have a bar, a gym, a swimming pool, tennis courts and a buffet restaurant. Guest: Great. Thanks for the information.",
+   "q": "Hotel clerk: How may I help you?\nGuest: Yes. Could you tell me about your hotel ＿＿＿ ?\nHotel clerk: We have a bar, a gym, a swimming pool, tennis courts and a buffet restaurant. Guest: Great. Thanks for the information.",
    "o": [
     "vacancies",
     "appointments",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
     "The climate crisis has been worsening these past few years."
    ],
    "a": 1,
-   "psg": "In the past few years, most major airlines have announced their plans to use commercial electric airplanes. Travelers can soon travel to different places via an electric aircraft. Take United Airlines for example. They will offer fossil fuel-free domestic flights by 2026. In addition, Sweden and Denmark also declared their plans to use fossil fuel-free electric-powered airplanes by 2030. Electric air travel (i.e. traveling with an electric-powered aircraft) is going mainstream. There are various methods to supply electricity; however, the most common way is to use batteries. The climate crisis has been worsening these past few years. One of the major contributors to this environmental problem is air transportation. The aviation sector has released huge amounts of carbon dioxide (CO2) into the atmosphere every year. Unfortunately, airplanes are predicted to triple their CO2 emissions by 2050 if left unchecked now. Most major airlines have thus signed up to meet the targeted net-zero carbon emissions by 2050. Governments from many different countries are establishing policies to help protect the environment. Austria and France have enacted bans on short-haul domestic flights. In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation. As presented, the use of small electric airplanes is the first step towards greener air travel. The development of larger electric planes may take several years. Still, you can expect to hear that electric air travel will be going mainstream in the coming years.",
+   "psg": "In the past few years, most major airlines have announced their plans to use commercial electric airplanes. Travelers can soon travel to different places via an electric aircraft. Take United Airlines for example. They will offer fossil fuel-free domestic flights by 2026. In addition, Sweden and Denmark also declared their plans to use fossil fuel-free electric-powered airplanes by 2030. Electric air travel (i.e. traveling with an electric-powered aircraft) is going mainstream. There are various methods to supply electricity; however, the most common way is to use batteries.\nThe climate crisis has been worsening these past few years. One of the major contributors to this environmental problem is air transportation. The aviation sector has released huge amounts of carbon dioxide (CO2) into the atmosphere every year. Unfortunately, airplanes are predicted to triple their CO2 emissions by 2050 if left unchecked now.\nMost major airlines have thus signed up to meet the targeted net-zero carbon emissions by 2050. Governments from many different countries are establishing policies to help protect the environment. Austria and France have enacted bans on short-haul domestic flights. In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation.\nAs presented, the use of small electric airplanes is the first step towards greener air travel. The development of larger electric planes may take several years. Still, you can expect to hear that electric air travel will be going mainstream in the coming years.",
    "exp": "✅ (B) 全文從各大航空公司宣布採用電動飛機談起，說明氣候危機與航空碳排是推動因素，最後總結「electric air travel will be going mainstream」，因此主旨是「搭乘電動飛機旅行正成為主流」。\n❌ (A) 文中並未討論「科學進步但旅行觀念不變」，反而強調航空業因環保而轉型，與主旨相反。\n❌ (C) 文章正是提出以電動飛機減少碳排的解決方案，說它「沒有提出不同的解決辦法」與內容不符。\n❌ (D) 氣候危機惡化只是文中說明背景原因的一個細節，並非全文主旨。\n📚 出處：英文閱讀測驗：主旨判斷（Main Idea）——電動飛機與綠色航空旅行"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
     "To use wind energy."
    ],
    "a": 0,
-   "psg": "In the past few years, most major airlines have announced their plans to use commercial electric airplanes. Travelers can soon travel to different places via an electric aircraft. Take United Airlines for example. They will offer fossil fuel-free domestic flights by 2026. In addition, Sweden and Denmark also declared their plans to use fossil fuel-free electric-powered airplanes by 2030. Electric air travel (i.e. traveling with an electric-powered aircraft) is going mainstream. There are various methods to supply electricity; however, the most common way is to use batteries. The climate crisis has been worsening these past few years. One of the major contributors to this environmental problem is air transportation. The aviation sector has released huge amounts of carbon dioxide (CO2) into the atmosphere every year. Unfortunately, airplanes are predicted to triple their CO2 emissions by 2050 if left unchecked now. Most major airlines have thus signed up to meet the targeted net-zero carbon emissions by 2050. Governments from many different countries are establishing policies to help protect the environment. Austria and France have enacted bans on short-haul domestic flights. In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation. As presented, the use of small electric airplanes is the first step towards greener air travel. The development of larger electric planes may take several years. Still, you can expect to hear that electric air travel will be going mainstream in the coming years.",
+   "psg": "In the past few years, most major airlines have announced their plans to use commercial electric airplanes. Travelers can soon travel to different places via an electric aircraft. Take United Airlines for example. They will offer fossil fuel-free domestic flights by 2026. In addition, Sweden and Denmark also declared their plans to use fossil fuel-free electric-powered airplanes by 2030. Electric air travel (i.e. traveling with an electric-powered aircraft) is going mainstream. There are various methods to supply electricity; however, the most common way is to use batteries.\nThe climate crisis has been worsening these past few years. One of the major contributors to this environmental problem is air transportation. The aviation sector has released huge amounts of carbon dioxide (CO2) into the atmosphere every year. Unfortunately, airplanes are predicted to triple their CO2 emissions by 2050 if left unchecked now.\nMost major airlines have thus signed up to meet the targeted net-zero carbon emissions by 2050. Governments from many different countries are establishing policies to help protect the environment. Austria and France have enacted bans on short-haul domestic flights. In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation.\nAs presented, the use of small electric airplanes is the first step towards greener air travel. The development of larger electric planes may take several years. Still, you can expect to hear that electric air travel will be going mainstream in the coming years.",
    "exp": "✅ (A) 文中明言「There are various methods to supply electricity; however, the most common way is to use batteries.」，最常見的供電方式是使用電池。\n❌ (B) 海洋溫差能（ocean thermal energy）在文中完全沒有提到。\n❌ (C) 太陽能（solar energy）文中未提及，不是文章所說最常見的方式。\n❌ (D) 風能（wind energy）文中未提及。\n📚 出處：英文閱讀測驗：細節題（Detail）——電動飛機的供電方式"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
     "The aviation sector has released huge amounts of oxygen into the atmosphere every year."
    ],
    "a": 2,
-   "psg": "In the past few years, most major airlines have announced their plans to use commercial electric airplanes. Travelers can soon travel to different places via an electric aircraft. Take United Airlines for example. They will offer fossil fuel-free domestic flights by 2026. In addition, Sweden and Denmark also declared their plans to use fossil fuel-free electric-powered airplanes by 2030. Electric air travel (i.e. traveling with an electric-powered aircraft) is going mainstream. There are various methods to supply electricity; however, the most common way is to use batteries. The climate crisis has been worsening these past few years. One of the major contributors to this environmental problem is air transportation. The aviation sector has released huge amounts of carbon dioxide (CO2) into the atmosphere every year. Unfortunately, airplanes are predicted to triple their CO2 emissions by 2050 if left unchecked now. Most major airlines have thus signed up to meet the targeted net-zero carbon emissions by 2050. Governments from many different countries are establishing policies to help protect the environment. Austria and France have enacted bans on short-haul domestic flights. In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation. As presented, the use of small electric airplanes is the first step towards greener air travel. The development of larger electric planes may take several years. Still, you can expect to hear that electric air travel will be going mainstream in the coming years.",
+   "psg": "In the past few years, most major airlines have announced their plans to use commercial electric airplanes. Travelers can soon travel to different places via an electric aircraft. Take United Airlines for example. They will offer fossil fuel-free domestic flights by 2026. In addition, Sweden and Denmark also declared their plans to use fossil fuel-free electric-powered airplanes by 2030. Electric air travel (i.e. traveling with an electric-powered aircraft) is going mainstream. There are various methods to supply electricity; however, the most common way is to use batteries.\nThe climate crisis has been worsening these past few years. One of the major contributors to this environmental problem is air transportation. The aviation sector has released huge amounts of carbon dioxide (CO2) into the atmosphere every year. Unfortunately, airplanes are predicted to triple their CO2 emissions by 2050 if left unchecked now.\nMost major airlines have thus signed up to meet the targeted net-zero carbon emissions by 2050. Governments from many different countries are establishing policies to help protect the environment. Austria and France have enacted bans on short-haul domestic flights. In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation.\nAs presented, the use of small electric airplanes is the first step towards greener air travel. The development of larger electric planes may take several years. Still, you can expect to hear that electric air travel will be going mainstream in the coming years.",
    "exp": "✅ (C) 文中說「One of the major contributors to this environmental problem is air transportation.」，航空運輸是造成環境問題惡化的主要因素之一，敘述正確。\n❌ (A) 聯合航空（United Airlines）承諾的是在 2026 年前提供無化石燃料的國內航班，不是 2030 年，年份被調換。\n❌ (B) 瑞典與丹麥宣布的目標年是 2030 年，不是 2026 年，同樣是年份對調的陷阱。\n❌ (D) 航空業每年排放大量的是二氧化碳（carbon dioxide, CO2），不是氧氣（oxygen）。\n📚 出處：英文閱讀測驗：細節判斷題（True / False）——航空業碳排與電動飛機時程"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
     "In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation."
    ],
    "a": 3,
-   "psg": "In the past few years, most major airlines have announced their plans to use commercial electric airplanes. Travelers can soon travel to different places via an electric aircraft. Take United Airlines for example. They will offer fossil fuel-free domestic flights by 2026. In addition, Sweden and Denmark also declared their plans to use fossil fuel-free electric-powered airplanes by 2030. Electric air travel (i.e. traveling with an electric-powered aircraft) is going mainstream. There are various methods to supply electricity; however, the most common way is to use batteries. The climate crisis has been worsening these past few years. One of the major contributors to this environmental problem is air transportation. The aviation sector has released huge amounts of carbon dioxide (CO2) into the atmosphere every year. Unfortunately, airplanes are predicted to triple their CO2 emissions by 2050 if left unchecked now. Most major airlines have thus signed up to meet the targeted net-zero carbon emissions by 2050. Governments from many different countries are establishing policies to help protect the environment. Austria and France have enacted bans on short-haul domestic flights. In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation. As presented, the use of small electric airplanes is the first step towards greener air travel. The development of larger electric planes may take several years. Still, you can expect to hear that electric air travel will be going mainstream in the coming years.",
+   "psg": "In the past few years, most major airlines have announced their plans to use commercial electric airplanes. Travelers can soon travel to different places via an electric aircraft. Take United Airlines for example. They will offer fossil fuel-free domestic flights by 2026. In addition, Sweden and Denmark also declared their plans to use fossil fuel-free electric-powered airplanes by 2030. Electric air travel (i.e. traveling with an electric-powered aircraft) is going mainstream. There are various methods to supply electricity; however, the most common way is to use batteries.\nThe climate crisis has been worsening these past few years. One of the major contributors to this environmental problem is air transportation. The aviation sector has released huge amounts of carbon dioxide (CO2) into the atmosphere every year. Unfortunately, airplanes are predicted to triple their CO2 emissions by 2050 if left unchecked now.\nMost major airlines have thus signed up to meet the targeted net-zero carbon emissions by 2050. Governments from many different countries are establishing policies to help protect the environment. Austria and France have enacted bans on short-haul domestic flights. In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation.\nAs presented, the use of small electric airplanes is the first step towards greener air travel. The development of larger electric planes may take several years. Still, you can expect to hear that electric air travel will be going mainstream in the coming years.",
    "exp": "✅ (D) 文中寫道「In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation.」，與選項內容一致。\n❌ (A) 奧地利與法國做的是「禁止短程國內航班」，文中說 2030 年要用電動飛機的是瑞典與丹麥，主詞被張冠李戴。\n❌ (B) 頒布短程國內航班禁令的是奧地利與法國，不是瑞典與丹麥。\n❌ (C) 文中說若不加控管，飛機碳排到 2050 年將變成三倍（triple），不是兩倍（double）。\n📚 出處：英文閱讀測驗：細節判斷題（True / False）——各國環保與減碳政策"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
     "It is faster."
    ],
    "a": 1,
-   "psg": "In the past few years, most major airlines have announced their plans to use commercial electric airplanes. Travelers can soon travel to different places via an electric aircraft. Take United Airlines for example. They will offer fossil fuel-free domestic flights by 2026. In addition, Sweden and Denmark also declared their plans to use fossil fuel-free electric-powered airplanes by 2030. Electric air travel (i.e. traveling with an electric-powered aircraft) is going mainstream. There are various methods to supply electricity; however, the most common way is to use batteries. The climate crisis has been worsening these past few years. One of the major contributors to this environmental problem is air transportation. The aviation sector has released huge amounts of carbon dioxide (CO2) into the atmosphere every year. Unfortunately, airplanes are predicted to triple their CO2 emissions by 2050 if left unchecked now. Most major airlines have thus signed up to meet the targeted net-zero carbon emissions by 2050. Governments from many different countries are establishing policies to help protect the environment. Austria and France have enacted bans on short-haul domestic flights. In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation. As presented, the use of small electric airplanes is the first step towards greener air travel. The development of larger electric planes may take several years. Still, you can expect to hear that electric air travel will be going mainstream in the coming years.",
+   "psg": "In the past few years, most major airlines have announced their plans to use commercial electric airplanes. Travelers can soon travel to different places via an electric aircraft. Take United Airlines for example. They will offer fossil fuel-free domestic flights by 2026. In addition, Sweden and Denmark also declared their plans to use fossil fuel-free electric-powered airplanes by 2030. Electric air travel (i.e. traveling with an electric-powered aircraft) is going mainstream. There are various methods to supply electricity; however, the most common way is to use batteries.\nThe climate crisis has been worsening these past few years. One of the major contributors to this environmental problem is air transportation. The aviation sector has released huge amounts of carbon dioxide (CO2) into the atmosphere every year. Unfortunately, airplanes are predicted to triple their CO2 emissions by 2050 if left unchecked now.\nMost major airlines have thus signed up to meet the targeted net-zero carbon emissions by 2050. Governments from many different countries are establishing policies to help protect the environment. Austria and France have enacted bans on short-haul domestic flights. In the United States of America, the government is also pushing to reduce CO2 emissions through clean-energy transportation.\nAs presented, the use of small electric airplanes is the first step towards greener air travel. The development of larger electric planes may take several years. Still, you can expect to hear that electric air travel will be going mainstream in the coming years.",
    "exp": "✅ (B) 文中結尾說「the use of small electric airplanes is the first step towards greener air travel」，電動飛機的優點在於邁向更環保的航空旅行。\n❌ (A) 文中未提及電動飛機票價或營運成本比較便宜。\n❌ (C) 全文主張電動航空正是為了減少 CO2 排放，說它「無助於減碳」與文意相反。\n❌ (D) 文中未提及電動飛機速度較快。\n📚 出處：英文閱讀測驗：推論與細節題——電動航空旅行的優點"
   },
   {
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
     "To observe some endangered creatures."
    ],
    "a": 0,
-   "psg": "I was filled with excitement and awe as our vehicle 【jolted】 down the muddy paths of the wildlife reserve. Incredible creatures roamed the savannah, and the sceneries itself were some of the most stunning I’ve ever seen. Safari traveling is a thrilling and one-of-a-kind opportunity to take in the splendor and variety of the natural world. In order to see and photograph wild creatures in their natural environment, safari vacationers often visit an African wildlife reserve or national park. In my experience, seeing iconic and endangered animals like lions, elephants, and gorillas in their natural habitats is expected to be a staple of a safari vacation. My favorite part of the trip was getting to see a group of wild canine animals in their natural habitat. I’d never had such a good look at these endangered creatures before. Aside from getting an up-close glimpse at the animals, tourists can receive insight into their habits and routines from knowledgeable guides on several safari programs that include guided drives within the park. Safaris sometimes involve more than just visits to zoos and sanctuaries to see animals; they often provide opportunities for hiking, birdwatching, and cultural immersion. Memories created on the safari journey will last a lifetime since it was truly once in a lifetime opportunity. I think a trip to Africa for a safari would be amazing if you have the chance to go. You won’t soon forget this incredible journey.",
+   "psg": "I was filled with excitement and awe as our vehicle 【jolted】 down the muddy paths of the wildlife reserve. Incredible creatures roamed the savannah, and the sceneries itself were some of the most stunning I’ve ever seen.\nSafari traveling is a thrilling and one-of-a-kind opportunity to take in the splendor and variety of the natural world. In order to see and photograph wild creatures in their natural environment, safari vacationers often visit an African wildlife reserve or national park.\nIn my experience, seeing iconic and endangered animals like lions, elephants, and gorillas in their natural habitats is expected to be a staple of a safari vacation. My favorite part of the trip was getting to see a group of wild canine animals in their natural habitat. I’d never had such a good look at these endangered creatures before.\nAside from getting an up-close glimpse at the animals, tourists can receive insight into their habits and routines from knowledgeable guides on several safari programs that include guided drives within the park. Safaris sometimes involve more than just visits to zoos and sanctuaries to see animals; they often provide opportunities for hiking, birdwatching, and cultural immersion.\nMemories created on the safari journey will last a lifetime since it was truly once in a lifetime opportunity. I think a trip to Africa for a safari would be amazing if you have the chance to go. You won’t soon forget this incredible journey.",
    "exp": "✅ (A) 作者描述的是車輛在泥路上顛簸、看見野生動物的刺激與興奮（thrilling），從未以「寧靜的假期」（serene vacation）作為推薦理由，故此項不是原因。\n❌ (B) 文中說 safari 是「take in the splendor and variety of the natural world」的機會，即體驗自然界的多樣性，是推薦理由之一。\n❌ (C) 文中提到遊客前往保護區「to see and photograph wild creatures in their natural environment」，是推薦理由之一。\n❌ (D) 文中提到能在自然棲地看見獅子、大象、大猩猩等瀕危動物（endangered animals），是推薦理由之一。\n📚 出處：英文閱讀測驗：細節題（NOT 題型）——非洲獵遊（Safari）旅行"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
     "Shrank."
    ],
    "a": 2,
-   "psg": "I was filled with excitement and awe as our vehicle 【jolted】 down the muddy paths of the wildlife reserve. Incredible creatures roamed the savannah, and the sceneries itself were some of the most stunning I’ve ever seen. Safari traveling is a thrilling and one-of-a-kind opportunity to take in the splendor and variety of the natural world. In order to see and photograph wild creatures in their natural environment, safari vacationers often visit an African wildlife reserve or national park. In my experience, seeing iconic and endangered animals like lions, elephants, and gorillas in their natural habitats is expected to be a staple of a safari vacation. My favorite part of the trip was getting to see a group of wild canine animals in their natural habitat. I’d never had such a good look at these endangered creatures before. Aside from getting an up-close glimpse at the animals, tourists can receive insight into their habits and routines from knowledgeable guides on several safari programs that include guided drives within the park. Safaris sometimes involve more than just visits to zoos and sanctuaries to see animals; they often provide opportunities for hiking, birdwatching, and cultural immersion. Memories created on the safari journey will last a lifetime since it was truly once in a lifetime opportunity. I think a trip to Africa for a safari would be amazing if you have the chance to go. You won’t soon forget this incredible journey.",
+   "psg": "I was filled with excitement and awe as our vehicle 【jolted】 down the muddy paths of the wildlife reserve. Incredible creatures roamed the savannah, and the sceneries itself were some of the most stunning I’ve ever seen.\nSafari traveling is a thrilling and one-of-a-kind opportunity to take in the splendor and variety of the natural world. In order to see and photograph wild creatures in their natural environment, safari vacationers often visit an African wildlife reserve or national park.\nIn my experience, seeing iconic and endangered animals like lions, elephants, and gorillas in their natural habitats is expected to be a staple of a safari vacation. My favorite part of the trip was getting to see a group of wild canine animals in their natural habitat. I’d never had such a good look at these endangered creatures before.\nAside from getting an up-close glimpse at the animals, tourists can receive insight into their habits and routines from knowledgeable guides on several safari programs that include guided drives within the park. Safaris sometimes involve more than just visits to zoos and sanctuaries to see animals; they often provide opportunities for hiking, birdwatching, and cultural immersion.\nMemories created on the safari journey will last a lifetime since it was truly once in a lifetime opportunity. I think a trip to Africa for a safari would be amazing if you have the chance to go. You won’t soon forget this incredible journey.",
    "exp": "✅ (C) jolt 意為「顛簸、劇烈搖晃」，「our vehicle jolted down the muddy paths」指車子在泥濘小路上一路顛簸前進，與 shook（搖晃）意思最接近。\n❌ (A) shattered 意為「粉碎、破碎」，車子在路上行駛不會「碎掉」，不合語意。\n❌ (B) shot 意為「射擊」或「疾馳而過」，沒有顛簸搖晃的含意。\n❌ (D) shrank 意為「縮小、退縮」，與車輛在泥路行進的情境無關。\n📚 出處：英文閱讀測驗：字彙推測（Vocabulary in Context）——jolt 的字義"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
     "He could get close to some of the most famous and endangered animals in the world, like lions and gorillas."
    ],
    "a": 1,
-   "psg": "I was filled with excitement and awe as our vehicle 【jolted】 down the muddy paths of the wildlife reserve. Incredible creatures roamed the savannah, and the sceneries itself were some of the most stunning I’ve ever seen. Safari traveling is a thrilling and one-of-a-kind opportunity to take in the splendor and variety of the natural world. In order to see and photograph wild creatures in their natural environment, safari vacationers often visit an African wildlife reserve or national park. In my experience, seeing iconic and endangered animals like lions, elephants, and gorillas in their natural habitats is expected to be a staple of a safari vacation. My favorite part of the trip was getting to see a group of wild canine animals in their natural habitat. I’d never had such a good look at these endangered creatures before. Aside from getting an up-close glimpse at the animals, tourists can receive insight into their habits and routines from knowledgeable guides on several safari programs that include guided drives within the park. Safaris sometimes involve more than just visits to zoos and sanctuaries to see animals; they often provide opportunities for hiking, birdwatching, and cultural immersion. Memories created on the safari journey will last a lifetime since it was truly once in a lifetime opportunity. I think a trip to Africa for a safari would be amazing if you have the chance to go. You won’t soon forget this incredible journey.",
+   "psg": "I was filled with excitement and awe as our vehicle 【jolted】 down the muddy paths of the wildlife reserve. Incredible creatures roamed the savannah, and the sceneries itself were some of the most stunning I’ve ever seen.\nSafari traveling is a thrilling and one-of-a-kind opportunity to take in the splendor and variety of the natural world. In order to see and photograph wild creatures in their natural environment, safari vacationers often visit an African wildlife reserve or national park.\nIn my experience, seeing iconic and endangered animals like lions, elephants, and gorillas in their natural habitats is expected to be a staple of a safari vacation. My favorite part of the trip was getting to see a group of wild canine animals in their natural habitat. I’d never had such a good look at these endangered creatures before.\nAside from getting an up-close glimpse at the animals, tourists can receive insight into their habits and routines from knowledgeable guides on several safari programs that include guided drives within the park. Safaris sometimes involve more than just visits to zoos and sanctuaries to see animals; they often provide opportunities for hiking, birdwatching, and cultural immersion.\nMemories created on the safari journey will last a lifetime since it was truly once in a lifetime opportunity. I think a trip to Africa for a safari would be amazing if you have the chance to go. You won’t soon forget this incredible journey.",
    "exp": "✅ (B) 文中說「My favorite part of the trip was getting to see a group of wild canine animals in their natural habitat.」，canine 指犬科動物，a group of wild canine animals 即「一群野狗（a pack of wild dogs）」，這是作者最喜歡的部分。\n❌ (A) 壯麗風景是作者對整趟旅程的描述，並未說是最精彩的部分。\n❌ (C) 體驗大自然的美與多樣性是 safari 旅行的一般特色，不是作者特別指出的亮點。\n❌ (D) 看見獅子、大猩猩等是作者說 safari「預期會有的基本行程」（a staple），並非他最喜歡的部分。\n📚 出處：英文閱讀測驗：細節題（Detail）——作者旅程的亮點"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
     "They can get knowledge about the splendor of nature."
    ],
    "a": 0,
-   "psg": "I was filled with excitement and awe as our vehicle 【jolted】 down the muddy paths of the wildlife reserve. Incredible creatures roamed the savannah, and the sceneries itself were some of the most stunning I’ve ever seen. Safari traveling is a thrilling and one-of-a-kind opportunity to take in the splendor and variety of the natural world. In order to see and photograph wild creatures in their natural environment, safari vacationers often visit an African wildlife reserve or national park. In my experience, seeing iconic and endangered animals like lions, elephants, and gorillas in their natural habitats is expected to be a staple of a safari vacation. My favorite part of the trip was getting to see a group of wild canine animals in their natural habitat. I’d never had such a good look at these endangered creatures before. Aside from getting an up-close glimpse at the animals, tourists can receive insight into their habits and routines from knowledgeable guides on several safari programs that include guided drives within the park. Safaris sometimes involve more than just visits to zoos and sanctuaries to see animals; they often provide opportunities for hiking, birdwatching, and cultural immersion. Memories created on the safari journey will last a lifetime since it was truly once in a lifetime opportunity. I think a trip to Africa for a safari would be amazing if you have the chance to go. You won’t soon forget this incredible journey.",
+   "psg": "I was filled with excitement and awe as our vehicle 【jolted】 down the muddy paths of the wildlife reserve. Incredible creatures roamed the savannah, and the sceneries itself were some of the most stunning I’ve ever seen.\nSafari traveling is a thrilling and one-of-a-kind opportunity to take in the splendor and variety of the natural world. In order to see and photograph wild creatures in their natural environment, safari vacationers often visit an African wildlife reserve or national park.\nIn my experience, seeing iconic and endangered animals like lions, elephants, and gorillas in their natural habitats is expected to be a staple of a safari vacation. My favorite part of the trip was getting to see a group of wild canine animals in their natural habitat. I’d never had such a good look at these endangered creatures before.\nAside from getting an up-close glimpse at the animals, tourists can receive insight into their habits and routines from knowledgeable guides on several safari programs that include guided drives within the park. Safaris sometimes involve more than just visits to zoos and sanctuaries to see animals; they often provide opportunities for hiking, birdwatching, and cultural immersion.\nMemories created on the safari journey will last a lifetime since it was truly once in a lifetime opportunity. I think a trip to Africa for a safari would be amazing if you have the chance to go. You won’t soon forget this incredible journey.",
    "exp": "✅ (A) 文中說遊客可「receive insight into their habits and routines from knowledgeable guides」，即從嚮導身上了解動物的習性與作息，與「behavior and habits」一致。\n❌ (B) 文中提到瀕危動物是遊客能親眼看到的對象，並未說嚮導專門講解瀕危物種。\n❌ (C) 文中沒有提到嚮導介紹多處非洲野生動物保護區。\n❌ (D) 「自然的壯麗」是 safari 旅程本身帶來的體驗，不是文中所說嚮導傳授的知識。\n📚 出處：英文閱讀測驗：細節題（Detail）——獵遊嚮導的導覽內容"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d004'] = {
     "Cultural encounters."
    ],
    "a": 2,
-   "psg": "I was filled with excitement and awe as our vehicle 【jolted】 down the muddy paths of the wildlife reserve. Incredible creatures roamed the savannah, and the sceneries itself were some of the most stunning I’ve ever seen. Safari traveling is a thrilling and one-of-a-kind opportunity to take in the splendor and variety of the natural world. In order to see and photograph wild creatures in their natural environment, safari vacationers often visit an African wildlife reserve or national park. In my experience, seeing iconic and endangered animals like lions, elephants, and gorillas in their natural habitats is expected to be a staple of a safari vacation. My favorite part of the trip was getting to see a group of wild canine animals in their natural habitat. I’d never had such a good look at these endangered creatures before. Aside from getting an up-close glimpse at the animals, tourists can receive insight into their habits and routines from knowledgeable guides on several safari programs that include guided drives within the park. Safaris sometimes involve more than just visits to zoos and sanctuaries to see animals; they often provide opportunities for hiking, birdwatching, and cultural immersion. Memories created on the safari journey will last a lifetime since it was truly once in a lifetime opportunity. I think a trip to Africa for a safari would be amazing if you have the chance to go. You won’t soon forget this incredible journey.",
+   "psg": "I was filled with excitement and awe as our vehicle 【jolted】 down the muddy paths of the wildlife reserve. Incredible creatures roamed the savannah, and the sceneries itself were some of the most stunning I’ve ever seen.\nSafari traveling is a thrilling and one-of-a-kind opportunity to take in the splendor and variety of the natural world. In order to see and photograph wild creatures in their natural environment, safari vacationers often visit an African wildlife reserve or national park.\nIn my experience, seeing iconic and endangered animals like lions, elephants, and gorillas in their natural habitats is expected to be a staple of a safari vacation. My favorite part of the trip was getting to see a group of wild canine animals in their natural habitat. I’d never had such a good look at these endangered creatures before.\nAside from getting an up-close glimpse at the animals, tourists can receive insight into their habits and routines from knowledgeable guides on several safari programs that include guided drives within the park. Safaris sometimes involve more than just visits to zoos and sanctuaries to see animals; they often provide opportunities for hiking, birdwatching, and cultural immersion.\nMemories created on the safari journey will last a lifetime since it was truly once in a lifetime opportunity. I think a trip to Africa for a safari would be amazing if you have the chance to go. You won’t soon forget this incredible journey.",
    "exp": "✅ (C) 文中列出 safari 除了看動物之外的活動是「hiking, birdwatching, and cultural immersion」，完全沒有提到動物繁殖（animal breeding），故為答案。\n❌ (A) hiking（健行）文中明確列出，屬於 safari 行程內容。\n❌ (B) observing birds 即 birdwatching（賞鳥），文中有列出。\n❌ (D) cultural encounters 對應文中的 cultural immersion（文化體驗），有列出。\n📚 出處：英文閱讀測驗：細節題（NOT 題型）——獵遊旅行的其他活動"
   }
  ]

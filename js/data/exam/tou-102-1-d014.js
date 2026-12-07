@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "___________Đài Bắc thì thời tiết ở Đài Nam nóng hơn. Phải, thời tiết ở Đài Nam rất nóng.",
+   "q": "___________Đài Bắc thì thời tiết ở Đài Nam nóng hơn.\nPhải, thời tiết ở Đài Nam rất nóng.",
    "o": [
     "Ở",
     "Thực ra",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Người đàn ông ________đang nói chuyện với cô giáo là ba của tôi.Ồ, ba của bạn cao thật !",
+   "q": "Người đàn ông ________đang nói chuyện với cô giáo là ba của tôi.\nỒ, ba của bạn cao thật !",
    "o": [
     "có",
     "mà",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Anh muốn uống cà phê Việt Nam không ?____________ là muốn.",
+   "q": "Anh muốn uống cà phê Việt Nam không ?____________\nlà muốn.",
    "o": [
     "Đột nhiên",
     "Tôi",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Hôm nay mẹ có __________phim cổ trang không ?Không, hôm nay mẹ có việc bận.",
+   "q": "Hôm nay mẹ có __________phim cổ trang không ?\nKhông, hôm nay mẹ có việc bận.",
    "o": [
     "đọc",
     "xem",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Ông ấy _________nói bao nhiêu thứ tiếng ?Ông ấy biết 5 thứ tiếng.",
+   "q": "Ông ấy _________nói bao nhiêu thứ tiếng ?\nÔng ấy biết 5 thứ tiếng.",
    "o": [
     "thích",
     "được",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Nghe nói anh ấy _________đi Việt Nam du lịch rồi. Phải, anh ấy sẽ đi Việt Nam du lịch với gia đình.",
+   "q": "Nghe nói anh ấy _________đi Việt Nam du lịch rồi.\nPhải, anh ấy sẽ đi Việt Nam du lịch với gia đình.",
    "o": [
     "sắp",
     "sẽ",

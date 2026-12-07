@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Wisatawan: Permisi, harga baju ini berapa?Pelayan toko: Harganya empat ratus NT.Wisatawan: Wah, terlalu mahal. Bisa kurang sedikit?Pelayan toko: Bisa. Kalau begitu, saya kasih ＿＿＿ NT.",
+   "q": "Wisatawan: Permisi, harga baju ini berapa?\nPelayan toko: Harganya empat ratus NT.\nWisatawan: Wah, terlalu mahal. Bisa kurang sedikit?\nPelayan toko: Bisa. Kalau begitu, saya kasih ＿＿＿ NT.",
    "o": [
     "sembilan ratus",
     "tujuh ratus",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Pelayan restoran: Ibu mau makan apa? Muryanti: Minta satu ＿＿＿ nasi goreng, lima tusuk sate ayam dan satu botol Coca Cola.",
+   "q": "Pelayan restoran: Ibu mau makan apa?\nMuryanti: Minta satu ＿＿＿ nasi goreng, lima tusuk sate ayam dan satu botol Coca Cola.",
    "o": [
     "potong",
     "porsi",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 文章第一句即說 Jendela Alam「berada di Lembang, Bandung」，位於萬隆的楞邦（Lembang）。\n❌ (A) Bekasi 在西爪哇靠近雅加達，文中未提及。\n❌ (C) Medan 在蘇門答臘北部，與文意不符。\n❌ (D) Jakarta Barat（西雅加達）同樣不是文中地點。\n📚 出處：短文〈Edukasi Jendela Alam〉第一段",
-   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam. Selain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
+   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam.\nSelain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
   },
   {
    "n": 72,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    ],
    "a": 0,
    "exp": "✅ (A) edukasi 是外來語，等同印尼語 pendidikan（教育）。文中說 Jendela Alam「juga sebagai sarana edukasi（也是教育設施）」，正是教育之意。\n❌ (B) permainan 是「遊戲」，文中的遊憩用 hiburan／rekreasi 表示。\n❌ (C) pertanian 是「農業」，只是教育內容之一，不是 edukasi 的字義。\n❌ (D) persaingan 是「競爭」，文中完全沒有這層意思。\n📚 出處：短文〈Edukasi Jendela Alam〉第二段；外來語 edukasi＝pendidikan",
-   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam. Selain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
+   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam.\nSelain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
   },
   {
    "n": 73,
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 本題問「不符合」文意者。文章強調的是自然風光、農牧體驗等貼近大自然的活動，完全沒有提到現代化或電子化的娛樂設施，故 C 與文意不符。\n❌ (A) 文中明說「sentuhan alam yang indah dan udara yang sejuk」，空氣涼爽、風景優美，符合文意。\n❌ (B) 文中列出 bercocok tanam、pembibitan、perkebunan、peternakan 等農業活動，符合文意。\n❌ (D) 文末提到孩子可以 menunggang kuda poni（騎小馬），符合文意。\n📚 出處：短文〈Edukasi Jendela Alam〉第二段",
-   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam. Selain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
+   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam.\nSelain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
   },
   {
    "n": 74,
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 文中原句為「ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan」，明確歸類為農業（pertanian）活動。\n❌ (A) keuangan 是「金融、財務」，與耕作育苗無關。\n❌ (B) kemanusiaan 是「人道（事務）」，不是這類生產活動。\n❌ (C) pengobatan 是「醫療」，文中未提及。\n📚 出處：短文〈Edukasi Jendela Alam〉第二段",
-   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam. Selain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
+   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam.\nSelain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
   },
   {
    "n": 75,
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 文中列舉的動物是 kuda poni（小馬）、kelinci（兔子）、ayam（雞）、bebek（鴨），並未出現 buaya（鱷魚），故選 D。\n❌ (A) bebek（鴨）文中明白寫到孩子可以餵食。\n❌ (B) kelinci（兔子）也在可餵食的動物之列。\n❌ (C) kuda poni（小馬）可供騎乘，文中有提到。\n📚 出處：短文〈Edukasi Jendela Alam〉第二段末句",
-   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam. Selain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
+   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam.\nSelain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
   },
   {
    "n": 76,

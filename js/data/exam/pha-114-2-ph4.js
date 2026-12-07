@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "依以下處方調劑，共須給與多少prednisolone（5 mg）tablets？Prednisolone 20 mg QD for 10 days and then reduce by 5 mg every 3 days until at 0 mg.",
+   "q": "依以下處方調劑，共須給與多少prednisolone（5 mg）tablets？\nPrednisolone 20 mg QD for 10 days and then reduce by 5 mg every 3 days until at 0 mg.",
    "o": [
     "55",
     "58",

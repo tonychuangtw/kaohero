@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p027'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Python 程式碼，螢幕上的輸出結果依序為何？number = 5def func1():number=2def func2(number):print(number)number=3print(number)number=7func1()func2(number)print(number)",
+   "q": "若執行以下的 Python 程式碼，螢幕上的輸出結果依序為何？\nnumber = 5\ndef func1():\n   number=2\ndef func2(number):\n   print(number)\n   number=3\n   print(number)\n   number=7\nfunc1()\nfunc2(number)\nprint(number)",
    "o": [
     "235",
     "237",
@@ -302,7 +302,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p027'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "根據下列 BNF（Backus-Naur Form）表示法，下列何者合乎此文法？<sentence> ::= <term>W<term> ::= X<term>Y | W",
+   "q": "根據下列 BNF（Backus-Naur Form）表示法，下列何者合乎此文法？\n<sentence> ::= <term>W\n<term> ::= X<term>Y | W",
    "o": [
     "WWW",
     "XYWW",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者易產生自發性吐氣末陽壓？①呼吸次數過多 ②吐氣時間過長 ③氣道阻力增加 ④潮氣容積增加",
+   "q": "下列何者易產生自發性吐氣末陽壓？\n①呼吸次數過多 ②吐氣時間過長 ③氣道阻力增加 ④潮氣容積增加",
    "o": [
     "僅③",
     "僅①③",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "呼吸器病人使用人工鼻時，所增加的無效腔，會產生下列何種影響？①PaCO₂上升 ②呼吸功增加 ③PaO₂ 上升 ④影響呼吸器的脫離",
+   "q": "呼吸器病人使用人工鼻時，所增加的無效腔，會產生下列何種影響？\n①PaCO₂上升 ②呼吸功增加 ③PaO₂ 上升 ④影響呼吸器的脫離",
    "o": [
     "僅①③",
     "僅①②",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列那些通氣模式，其吸氣過程中肋膜內壓均為正壓？①自發性呼吸 ②負壓通氣 ③陽壓通氣 ④高頻震盪通氣",
+   "q": "下列那些通氣模式，其吸氣過程中肋膜內壓均為正壓？\n①自發性呼吸 ②負壓通氣 ③陽壓通氣 ④高頻震盪通氣",
    "o": [
     "僅①②",
     "僅③④",
@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何種通氣模式完全符合自發性呼吸（spontaneous breathing）之定義？①Bird 8400的VAPS ②Servo 300 的VS ③Dräger Evita的AutoFlow ④NPB 7200的PS",
+   "q": "下列何種通氣模式完全符合自發性呼吸（spontaneous breathing）之定義？\n①Bird 8400的VAPS ②Servo 300 的VS ③Dräger Evita的AutoFlow ④NPB 7200的PS",
    "o": [
     "僅①④",
     "僅②④",
@@ -157,7 +157,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是造成呼吸器反應時間（response time）延長因素？①啟動敏感性太高 ②呼吸器管路順應性太高 ③呼吸器管路無效腔太大 ④PEEP設定太高",
+   "q": "下列何者不是造成呼吸器反應時間（response time）延長因素？\n①啟動敏感性太高 ②呼吸器管路順應性太高 ③呼吸器管路無效腔太大 ④PEEP設定太高",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -170,7 +170,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "使用壓力支持型通氣時，適當調整初始氣流（initial flow）可減少呼吸功，增加患者與呼吸器同步性，此功能有那些名稱？①rise time ②flow acceleration percent ③inspiratory rise time percent ④slope adjustment",
+   "q": "使用壓力支持型通氣時，適當調整初始氣流（initial flow）可減少呼吸功，增加患者與呼吸器同步性，此功能有那些名稱？\n①rise time ②flow acceleration percent ③inspiratory rise time percent ④slope adjustment",
    "o": [
     "僅①③",
     "僅②④",
@@ -184,7 +184,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於呼吸器的氣流控制閥（flow control valve）？①proportional solenoid valves ②mushroom balloon valves ③stepper motors with valves ④digital valves with on/off configurations",
+   "q": "下列何者屬於呼吸器的氣流控制閥（flow control valve）？\n①proportional solenoid valves ②mushroom balloon valves ③stepper motors with valves ④digital valves with on/off configurations",
    "o": [
     "①②③④",
     "僅②③④",
@@ -352,7 +352,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 Hamilton Raphael 呼吸器的敘述，何者正確？①Raphael Color 有 5.7 英吋的彩色螢幕 ②可使用於 5～200 公斤體重的成人與小孩 ③必須有高壓氣體來驅動 ④不需有電力來驅動",
+   "q": "下列有關 Hamilton Raphael 呼吸器的敘述，何者正確？\n①Raphael Color 有 5.7 英吋的彩色螢幕 ②可使用於 5～200 公斤體重的成人與小孩 ③必須有高壓氣體來驅動 ④不需有電力來驅動",
    "o": [
     "僅①③",
     "僅②③",
@@ -366,7 +366,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 Maquet Servoi 〝SUCTION SUPPORT〞的敘述，何者正確？①按此鍵後，操作者必須選擇給予的氧氣濃度，並維持此濃度 120 秒 ②病人脫離呼吸器後，呼吸器會停止送氣，同時 apnea、minute volume、frequency 的警示功能也停止運作 ③病人抽痰後接回呼吸器，呼吸器會給予的先前選擇的氧氣濃度 60 秒後，再恢復病人原先使用的氧氣濃度 ④病人使用密閉式抽痰系統時也可以使用此功能",
+   "q": "下列有關 Maquet Servoi 〝SUCTION SUPPORT〞的敘述，何者正確？\n①按此鍵後，操作者必須選擇給予的氧氣濃度，並維持此濃度 120 秒 ②病人脫離呼吸器後，呼吸器會停止送氣，同時 apnea、minute volume、frequency 的警示功能也停止運作 ③病人抽痰後接回呼吸器，呼吸器會給予的先前選擇的氧氣濃度 60 秒後，再恢復病人原先使用的氧氣濃度 ④病人使用密閉式抽痰系統時也可以使用此功能",
    "o": [
     "僅①②",
     "僅②③",
@@ -379,7 +379,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列有關壓力支持型通氣（pressure support ventilation）的適應條件，何者正確？①作為呼吸器的脫離方式 ②作為病人長期呼吸支持之用 ③用來降低氣管內管阻力所造成的呼吸功 ④可配合同步間歇強制型通氣（SIMV）時使用",
+   "q": "下列有關壓力支持型通氣（pressure support ventilation）的適應條件，何者正確？\n①作為呼吸器的脫離方式 ②作為病人長期呼吸支持之用 ③用來降低氣管內管阻力所造成的呼吸功 ④可配合同步間歇強制型通氣（SIMV）時使用",
    "o": [
     "僅①③",
     "僅①②④",
@@ -448,7 +448,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "病人正在嘗試脫離呼吸器時，當有下列那些徵兆發生，顯示脫離失敗，而需重新接回呼吸器或增加呼吸器輔助的程度？①脈搏數> 120 或< 60 bpm ②吸氣時胸鎖乳突肌（sternocleidomastoid muscles）用力收縮 ③吐氣時腹肌用力 ④呼吸型態不規則",
+   "q": "病人正在嘗試脫離呼吸器時，當有下列那些徵兆發生，顯示脫離失敗，而需重新接回呼吸器或增加呼吸器輔助的程度？\n①脈搏數> 120 或< 60 bpm ②吸氣時胸鎖乳突肌（sternocleidomastoid muscles）用力收縮 ③吐氣時腹肌用力 ④呼吸型態不規則",
    "o": [
     "僅①④",
     "僅①②③",
@@ -658,7 +658,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "當呼吸器管路積水時，容易發生的問題與警報有那些？①自動啟動 ②高壓警報 ③低壓警報",
+   "q": "當呼吸器管路積水時，容易發生的問題與警報有那些？\n①自動啟動 ②高壓警報 ③低壓警報",
    "o": [
     "僅②",
     "僅①②",
@@ -854,7 +854,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "長期過度通氣造成的呼吸性鹼中毒，會產生那些生理影響？①血色素解離曲線向左移 ②血色素解離曲線向右移 ③血鉀過高 ④血鉀過低",
+   "q": "長期過度通氣造成的呼吸性鹼中毒，會產生那些生理影響？\n①血色素解離曲線向左移 ②血色素解離曲線向右移 ③血鉀過高 ④血鉀過低",
    "o": [
     "僅①③",
     "僅①④",

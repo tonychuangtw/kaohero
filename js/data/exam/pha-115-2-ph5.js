@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "76 歲女性，罹患第三期乳癌，已經 neoadjuvant chemotherapy 與手術切除乳房；7 天前開始化學治療：docetaxel 100 mg/m²（doxorubicin and cyclophosphamide followed by docetaxel）。因 febrile neutropenia 入院，經驗性給與 ceftazidime＋gentamicin，同時給與 lenograstim 100 μg SC QD。依序回答下列三題。此時的 lenograstim 目的為何？",
+   "q": "76 歲女性，罹患第三期乳癌，已經 neoadjuvant chemotherapy 與手術切除乳房；7 天前開始化學治療：docetaxel 100 mg/m²（doxorubicin and cyclophosphamide followed by docetaxel）。因 febrile neutropenia 入院，經驗性給與 ceftazidime＋gentamicin，同時給與 lenograstim 100 μg SC QD。依序回答下列三題。\n此時的 lenograstim 目的為何？",
    "o": [
     "primary prophylaxis",
     "secondary prophylaxis",

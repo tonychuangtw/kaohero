@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式片段執行後，變數 S 的值為何？int S=0;for（int i=0;i<5;i++）S=S+i*i;",
+   "q": "下列 C 語言程式片段執行後，變數 S 的值為何？\nint S=0;\nfor（int i=0;i<5;i++）\n  S=S+i*i;",
    "o": [
     "28",
     "30",
@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式片段印出的數值為何？for(i = 2; i < 100; i++) {flag = 1;for(j = 2; j <= i/2; j++){if(i % j == 0){flag = 0;break;}}if(flag == 1) {printf(\"%d\\n\", i);}}",
+   "q": "下列 C 語言程式片段印出的數值為何？\nfor(i = 2; i < 100; i++) {\n         flag = 1;\n         for(j = 2; j <= i/2; j++){\n              if(i % j == 0){\n                  flag = 0;\n                  break;\n             }\n         }\n         if(flag == 1) {\n             printf(\"%d\\n\", i);\n         }\n    }",
    "o": [
     "2 至 99 中所有的奇數",
     "2 至 99 中所有的偶數",
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列程式是 C 語言的函式（function），呼叫 ff(10)會得到多少？int ff(int n){if(n<=4)return n;else return ff(n-3)+ff(n-2);}",
+   "q": "下列程式是 C 語言的函式（function），呼叫 ff(10)會得到多少？\nint ff(int n)\n{\n    if(n<=4)return n;\n    else return ff(n-3)+ff(n-2);\n}",
    "o": [
     "65",
     "47",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "假設兩個堆疊（stack）S1 與 S2，一開始它們的內容都是空的（empty）。那麼執行下列的演算法後，S1 的內容為何？（由左至右的順序代表堆疊的底部到上面）push(S1, 5)push(S1, 3)push(S1, 2)push(S2, 6)push(S2, 7)pop(S1)while(not empty(S2)) push(S1, pop(S2))",
+   "q": "假設兩個堆疊（stack）S1 與 S2，一開始它們的內容都是空的（empty）。那麼執行下列的演算法後，S1 的內容為何？（由左至右的順序代表堆疊的底部到上面）\npush(S1, 5)\npush(S1, 3)\npush(S1, 2)\npush(S2, 6)\npush(S2, 7)\npop(S1)\nwhile(not empty(S2)) push(S1, pop(S2))",
    "o": [
     "5 3 2 7 6",
     "3 2 7 6",
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列是 scheme 的 function：(define(cube X) (*(*X X) X))(define(double X) (* 2 X))(define(five X) (* 5 X ))(define(poly X) (+(-(double(cube X))(five X))1))那麼執行(poly 2)的結果是多少？",
+   "q": "下列是 scheme 的 function：\n(define(cube X) (*(*X X) X))\n(define(double X) (* 2 X))\n(define(five X) (* 5 X ))\n(define(poly X) (+(-(double(cube X))(five X))1))\n那麼執行(poly 2)的結果是多少？",
    "o": [
     "7",
     "12",
@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列是 C 語言的函式 mm，請問呼叫 mm(mm(20, 30), 21)會回傳多少？int mm(int x, int y){ /*assume x>=1 && y>=1 */int i, max=x*y;for(i = x; i <=max; i++)if(i%x==0 && i%y==0)return i;}",
+   "q": "下列是 C 語言的函式 mm，請問呼叫 mm(mm(20, 30), 21)會回傳多少？\nint mm(int x, int y)\n{ /*assume x>=1 && y>=1 */\n   int i, max=x*y;\n   for(i = x; i <=max; i++)\n      if(i%x==0 && i%y==0)\n         return i;\n}",
    "o": [
     "1",
     "20",

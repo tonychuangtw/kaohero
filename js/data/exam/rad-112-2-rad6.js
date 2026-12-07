@@ -934,7 +934,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "美國核醫學會Stabin and Siegel（2003）建議計算放射核種藥物在人體內之吸收劑量計算公式如下，其中Ns可以藉由下列何者定量核醫影像作為估算？DT= ΣNs×DF（T←S）DT 代表標的器官或區域所受輻射之吸收劑量（dose to target region）NS 代表聚集該核種藥物之區域輻射源所發生之核衰變量（nuclear transition）DF（T←S）代表聚集該核種藥物之區域輻射源照射至標的器官或區域之劑量因子（dose factor）",
+   "q": "美國核醫學會Stabin and Siegel（2003）建議計算放射核種藥物在人體內之吸收劑量計算公式如下，其中Ns可以藉由下列何者定量核醫影像作為估算？\nDT= ΣNs×DF（T←S）\nDT 代表標的器官或區域所受輻射之吸收劑量（dose to target region）\nNS 代表聚集該核種藥物之區域輻射源所發生之核衰變量（nuclear transition）\nDF（T←S）代表聚集該核種藥物之區域輻射源照射至標的器官或區域之劑量因子（dose factor）",
    "o": [
     "圈選特定區域計算標的背景比例",
     "圈選特定區域，計算其時間–活度曲線下面積（area under the curve）",

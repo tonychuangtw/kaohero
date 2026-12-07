@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "根據以下 C 程式，下列敘述何者正確？void AddTogether(int x, int y){printf(\"Sum：%d\\n\", x+y);}int main(){int a=100, b=100;AddTogether(a, b);return 0;}",
+   "q": "根據以下 C 程式，下列敘述何者正確？\nvoid AddTogether(int x, int y){\n   printf(\"Sum：%d\\n\", x+y);\n}\nint main(){\n   int a=100, b=100;\n   AddTogether(a, b);\n   return 0;\n}",
    "o": [
     "第一行 void AddTogether(int x, int y)內，x 和 y 是實際參數（actual parameters）",
     "第五行 int a=5, b=10;為全域變數",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為本 Python 程式之輸出？my_string = \"taiwan number One\"print(my_string[0].upper()+ my_string[1:])",
+   "q": "下列何者為本 Python 程式之輸出？\nmy_string = \"taiwan number One\"\nprint(my_string[0].upper()+ my_string[1:])",
    "o": [
     "taiwan number One",
     "Taiwan number one",
@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列程式碼的執行成果為多少？def f(x, y):return x+y, x-y, x+2*ydata=f(123, 456)print(data[1])",
+   "q": "下列程式碼的執行成果為多少？\ndef f(x, y):\n  return x+y, x-y, x+2*y\ndata=f(123, 456)\nprint(data[1])",
    "o": [
     "579",
     "-333",
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "執行以下程式碼，當 i=2，執行 while 迴圈完成後的排序結果為？s=[3,2,1,5,0,4,6,9,8,7]def Sort(data):for i in range(1, len(data)):key=data[i]j=i-1while j >=0 and key<data[j]:data[j+1]=data[j]j -=1data[j+1]=keyreturn dataprint(Sort(s))",
+   "q": "執行以下程式碼，當 i=2，執行 while 迴圈完成後的排序結果為？\ns=[3,2,1,5,0,4,6,9,8,7]\ndef Sort(data):\n   for i in range(1, len(data)):\n      key=data[i]\n      j=i-1\n      while j >=0 and key<data[j]:\n         data[j+1]=data[j]\n         j -=1\n      data[j+1]=key\n   return data\nprint(Sort(s))",
    "o": [
     "[3,2,1,5,0,4,6,9,8,7]",
     "[2,3,1,5,0,4,6,9,7,8]",
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式執行結果，變數 i 和 num 的值為何？int i=3, num=7;do {num -= i--;} while(i !=1);",
+   "q": "下列 C 程式執行結果，變數 i 和 num 的值為何？\nint i=3, num=7;\ndo {\n num -= i--;\n} while(i !=1);",
    "o": [
     "i=0，num=0",
     "i=1，num=0",
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "C 語言的函數如下，則 g(10, 10)的回傳值為何？int g(int s, int n){if(n<=1)return s;return g(s+n, n-1);}",
+   "q": "C 語言的函數如下，則 g(10, 10)的回傳值為何？\nint g(int s, int n)\n{\n   if(n<=1)\n     return s;\n   return g(s+n, n-1);\n}",
    "o": [
     "54",
     "55",

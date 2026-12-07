@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['chu-109-1-e018'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "以 fibonacci(5)呼叫下列 Java 函式。要取得 fibonacci(5)的答案，fibonacci()函式總共會被呼叫幾次？public int fibonacci(int n){if(n<2){return n;}else {return fibonacci(n-1)+fibonacci(n-2);}}",
+   "q": "以 fibonacci(5)呼叫下列 Java 函式。要取得 fibonacci(5)的答案，fibonacci()函式總共會被呼叫幾次？\npublic int fibonacci(int n){\n     if(n<2){\n      return n;\n     }else {\n       return fibonacci(n-1)+fibonacci(n-2);\n     }\n}",
    "o": [
     "6次",
     "11 次",

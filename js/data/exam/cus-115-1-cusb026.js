@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb026'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "有關何種排序方法會產生下列過程？Sorted | UnsortedAfter Pass 1: ＿＿＿ 1 | 63489After Pass 2: ＿＿＿ 13 | 6489After Pass 3: ＿＿＿ 134 | 689After Pass 4: ＿＿＿ 1346 | 89After Pass 5: 1 3 4 6 8 9 |",
+   "q": "有關何種排序方法會產生下列過程？\nSorted | Unsorted\nAfter Pass 1: ＿＿＿ 1 | 63489\nAfter Pass 2: ＿＿＿ 13 | 6489\nAfter Pass 3: ＿＿＿ 134 | 689\nAfter Pass 4: ＿＿＿ 1346 | 89\nAfter Pass 5: 1 3 4 6 8 9 |",
    "o": [
     "insertion sort",
     "merge sort",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb026'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "複雜度（complexity）等級函數用來大致估算演算法效率。當輸入資料大小為 n，某演算法的複雜度為 f(n)，當 n 足夠大，f(n)的上限都一定不超過或等於 g(n)的某常數倍，我們可以說 f(n)複雜度為 Ο(g)等級。下列何者邏輯上正確定義 Ο()？（ 為\"存在一個或一個以上\"， 為\"對每一個都要求成立\"）",
+   "q": "複雜度（complexity）等級函數用來大致估算演算法效率。當輸入資料大小為 n，某演算法的複雜度為 f(n)，當 n 足夠大，f(n)的上限都一定不超過或等於 g(n)的某常數倍，我們可以說 f(n)複雜度為 Ο(g)等級。下列何者邏輯上正確定義 Ο()？\n（ 為\"存在一個或一個以上\"， 為\"對每一個都要求成立\"）",
    "o": [
     "{f | c₁,c₂,k, x>k :|c₁g(x)|≦|f(x)|≦|c₂g(x)}",
     "{f | c,k x>k :|f(x)|≦|cg(x)}",
@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb026'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Python 程式碼，則螢幕上的輸出為下列何者？output=0for item in range(10):if output>=30:breakelif item%3==0:output=output+1continueelse:output=output*2output=output+1print(output)",
+   "q": "若執行以下的 Python 程式碼，則螢幕上的輸出為下列何者？output=0\nfor item in range(10):\n  if output>=30:\n    break\n   elif item%3==0:\n    output=output+1\n     continue\n   else:\n    output=output*2\n  output=output+1\nprint(output)",
    "o": [
     "31",
     "35",
@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb026'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Python 程式碼，則螢幕上的輸出為：a=2b=6c=4d=8print(a>b or not c<=d, a!=d and b>c)",
+   "q": "若執行以下的 Python 程式碼，則螢幕上的輸出為：\na=2\nb=6\nc=4\nd=8\nprint(a>b or not c<=d, a!=d and b>c)",
    "o": [
     "False False",
     "False True",

@@ -1107,7 +1107,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "王先生32歲，有15年type 1 DM病史，因嚴重噁心、嘔吐被家人送到急診，檢驗數據顯示：blood glucose 700 mg/dL；Na 148 mEq/L；K 5.2 mEq/L；Cl 106 mEq/L；P 0.8 mg/dL；ketones present in blood and urine。動脈血液氣體（ABG）數據：pH 7.1；Pco₂ 20 mmHg；Po₂ 120mmHg。請依序回答下列三題。王先生此次到急診最可能的問題為何？",
+   "q": "王先生32歲，有15年type 1 DM病史，因嚴重噁心、嘔吐被家人送到急診，檢驗數據顯示：blood glucose 700 mg/dL；Na 148 mEq/L；K 5.2 mEq/L；Cl 106 mEq/L；P 0.8 mg/dL；ketones present in blood and urine。動脈血液氣體（ABG）數據：pH 7.1；Pco₂ 20 mmHg；Po₂ 120mmHg。請依序回答下列三題。\n王先生此次到急診最可能的問題為何？",
    "o": [
     "Diabetic ketoacidosis",
     "Diabetic non-ketoacidosis",

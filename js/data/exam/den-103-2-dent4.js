@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列四個英文字母，各代表的意義為：A：airway B：breathing C：circulation D：definite treatment P：position，有一病患前來看診，疑似局部麻醉藥物過量而產生休克，除了呼叫別人援助外，你緊急處理之步驟為何？",
+   "q": "下列四個英文字母，各代表的意義為：A：airway B：breathing C：circulation D：\ndefinite treatment P：position，有一病患前來看診，疑似局部麻醉藥物過量而產生休克，除了呼叫別人援助外，你緊急處理之步驟為何？",
    "o": [
     "P→A→B→C→D",
     "D→B→C→A→P",

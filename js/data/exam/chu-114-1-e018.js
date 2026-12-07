@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['chu-114-1-e018'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列 C++程式執行後，i 與 x 的值分別為多少？int i=1, x=0;while (i<50){x=x+i;i=++i+2;}",
+   "q": "下列 C++程式執行後，i 與 x 的值分別為多少？\nint i=1, x=0;\nwhile (i<50){\n    x=x+i;\n   i=++i+2;\n}",
    "o": [
     "49; 400",
     "49; 425",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['chu-114-1-e018'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列遞迴函數，輸入 x=5 時，回傳值是多少？int f(int x){if(x == 1) return 1;else if (x%2==0) return f(x/2);else return f(x-1)+f(x+1);}",
+   "q": "下列遞迴函數，輸入 x=5 時，回傳值是多少？\nint f(int x)\n{\n    if(x == 1) return 1;\n    else if (x%2==0) return f(x/2);\n    else return f(x-1)+f(x+1);\n}",
    "o": [
     "1",
     "2",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['chu-114-1-e018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "在 Linux 作業系統的終端機（Terminal）中，執行下列指令序列的最終結果將輸出什麼數字？$ mkdir -p exam/problem$ cd exam$ cd problem$ touch problem{1..3}.txt$ ls | wc -l",
+   "q": "在 Linux 作業系統的終端機（Terminal）中，執行下列指令序列的最終結果將輸出什麼數字？\n$ mkdir -p exam/problem\n$ cd exam\n$ cd problem\n$ touch problem{1..3}.txt\n$ ls | wc -l",
    "o": [
     "0",
     "1",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['chu-114-1-e018'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "假設籃球選手所屬球隊和球賽得分的二個資料表分別為：選手(識別碼, 姓名, 球隊)與球賽(識別碼, 場次，得分)，下列 SQL 查詢要找出那些球隊有從未上場過的球員：SELECT DISTINCT 球隊FROM 選手 PWHERE ________ (SELECT *FROM 球賽 GWHERE G.識別碼 = P.識別碼);請問空格處要填入那個運算子？",
+   "q": "假設籃球選手所屬球隊和球賽得分的二個資料表分別為：選手(識別碼, 姓名, 球隊)與球賽(識別碼, 場次，得分)，下列 SQL 查詢要找出那些球隊有從未上場過的球員：\nSELECT DISTINCT 球隊\nFROM 選手 P\nWHERE ________ (\n    SELECT *\n    FROM 球賽 G\n    WHERE G.識別碼 = P.識別碼\n);\n請問空格處要填入那個運算子？",
    "o": [
     "EXISTS",
     "NOT EXISTS",

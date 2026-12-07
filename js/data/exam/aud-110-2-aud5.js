@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "小傑正做出拿鏟子挖沙倒進桶子裡的動作。媽媽：「小傑拿紅色的鏟子，挖了一大坨的沙子；哦，小傑把沙子倒進桶子了。」在以上的親子互動過程中，媽媽使用了那一種促進性語言技巧（facilitative language technique）？",
+   "q": "小傑正做出拿鏟子挖沙倒進桶子裡的動作。\n媽媽：「小傑拿紅色的鏟子，挖了一大坨的沙子；哦，小傑把沙子倒進桶子了。」\n在以上的親子互動過程中，媽媽使用了那一種促進性語言技巧（facilitative language technique）？",
    "o": [
     "評論（comment）",
     "自我說話（self-talk）",

@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: Peter, du warst gestern bei dem Vortrag von Herrn Weber. Wie war es? B: Na ja, ich fand es nichtssagend. Wie fand Peter den Vortrag?",
+   "q": "A: Peter, du warst gestern bei dem Vortrag von Herrn Weber. Wie war es?\nB: Na ja, ich fand es nichtssagend.\nWie fand Peter den Vortrag?",
    "o": [
     "Er ist sprachlos.",
     "Er möchte nicht sagen.",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A: Hast du deinem Vater schon zum Geburtstag gratuliert? B: ...Welche Antwort passt nicht?",
+   "q": "A: Hast du deinem Vater schon zum Geburtstag gratuliert?\nB: ...\nWelche Antwort passt nicht?",
    "o": [
     "Na klar. Ich habe ihn gerade angerufen.",
     "Am Samstagmittag findet eine Geburtstagsparty bei ihm statt.",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A: Morgen, Frau Roth. Na, Sie sehen ganz erholt aus. B: ...Welche Antwort passt nicht?",
+   "q": "A: Morgen, Frau Roth. Na, Sie sehen ganz erholt aus.\nB: ...\nWelche Antwort passt nicht?",
    "o": [
     "Oh ja, meine Familie und ich sind gerade vom Urlaub zurückgekommen.",
     "Danke. Sie sind auch sehr erfrischt und munter.",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A: ...B: Einen Augenblick bitte. Ich komme gleich. Welche Frage passt nicht?",
+   "q": "A: ...\nB: Einen Augenblick bitte. Ich komme gleich.\nWelche Frage passt nicht?",
    "o": [
     "Könnten Sie mir bitte etwas Eissig bringen?",
     "Die Rechnung, bitte!",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A: ...B: Moment ... , richtig, ein Einzelzimmer mit Dusche für zwei Nächte. Welche Aussage passt nicht?",
+   "q": "A: ...\nB: Moment ... , richtig, ein Einzelzimmer mit Dusche für zwei Nächte.\nWelche Aussage passt nicht?",
    "o": [
     "Guten Tag, mein Name ist Hartmann. Ich habe reserviert.",
     "Hallo, ich würde mich gern anmelden.",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A: ...B: Ich kann mich noch nicht entscheiden. Welche Frage passt nicht?",
+   "q": "A: ...\nB: Ich kann mich noch nicht entscheiden.\nWelche Frage passt nicht?",
    "o": [
     "Dürfte ich Sie etwas fragen?",
     "Sie wünschen?",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "A: ...B: Könnten Sie ihr bitte ausrichten, sie möchte mich zurückrufen?Welcher Satz passt nicht?",
+   "q": "A: ...\nB: Könnten Sie ihr bitte ausrichten, sie möchte mich zurückrufen?\nWelcher Satz passt nicht?",
    "o": [
     "Es tut mir leid, der Anschluss von Frau Neumann ist besetzt.",
     "Kann ich Frau Neumann etwas ausrichten?",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A: Guten Tag, Herr Wulff!B: ...Welche Grußform ist richtig?",
+   "q": "A: Guten Tag, Herr Wulff!\nB: ...\nWelche Grußform ist richtig?",
    "o": [
     "Grüß Gott!",
     "Tschüss.",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
     "während"
    ],
    "a": 0,
-   "psg": "Mein Traumjob Ich wollte (71) Kind immer fliegen. Das war mein größter Traum. Deshalb war es für mich besonders schön, (72) ich mit meinen Eltern zum Flughafen fahren konnte. Ich konnte die Flugzeuge die ganze Zeit beim Starten und Landen beobachten. Ich wollte gern wissen, aus welchem Land die Flugzeuge gekommen sind und wie weit die Piloten wohl schon geflogen sind. Ich hoffte, ich hätte in (73) sitzen können. Aber ich wollte nicht als Passagier oder als Flugbegleiter drin sein, sondern als Pilot! Als ich später zur Schule ging, war es mir sofort klar. Ich mochte keine Sprachen, auch für Literatur interessierte ich mich gar nicht. Aber ich wollte (74) Geografie und Technik lernen. Das alles sollte richtig für meinen Traumjob sein. Nach der Schule habe ich eine Fachhochschule besucht und mache jetzt eine Ausbildung im Fliegen. Das ist sehr teuer, aber zum Glück unterstützen mich immer meine Eltern. Jetzt muss ich noch Fremdsprachen lernen. Als Pilot muss ich nicht nur fließend Englisch sprechen, sondern auch eine zweite Fremdsprache. Wenn ich das früher (75) , hätte ich mir auch Mühe gegeben. Aber es ist immer noch nicht zu spät. Mein Traumjob ist nicht so weit entfernt!",
+   "psg": "Mein Traumjob Ich wollte (71) Kind immer fliegen. Das war mein größter Traum. Deshalb war es für mich besonders schön, (72) ich mit meinen Eltern zum Flughafen fahren konnte. Ich konnte die Flugzeuge die ganze Zeit beim Starten und Landen beobachten. Ich wollte gern wissen, aus welchem Land die Flugzeuge gekommen sind und wie weit die Piloten wohl schon geflogen sind. Ich hoffte, ich hätte in (73) sitzen können. Aber ich wollte nicht als Passagier oder als Flugbegleiter drin sein, sondern als Pilot!\nAls ich später zur Schule ging, war es mir sofort klar. Ich mochte keine Sprachen, auch für Literatur interessierte ich mich gar nicht. Aber ich wollte (74) Geografie und Technik lernen. Das alles sollte richtig für meinen Traumjob sein. Nach der Schule habe ich eine Fachhochschule besucht und mache jetzt eine Ausbildung im Fliegen. Das ist sehr teuer, aber zum Glück unterstützen mich immer meine Eltern. Jetzt muss ich noch Fremdsprachen lernen. Als Pilot muss ich nicht nur fließend Englisch sprechen, sondern auch eine zweite Fremdsprache. Wenn ich das früher (75) , hätte ich mir auch Mühe gegeben. Aber es ist immer noch nicht zu spät. Mein Traumjob ist nicht so weit entfernt!",
    "exp": "✅ (A) 「als Kind」意為「小時候、當我還是孩子時」，als 在此表示身分或人生階段，全句「Ich wollte als Kind immer fliegen」＝我小時候一直想飛。\n❌ (B) wie 表示比較「像……一樣」，「wie Kind」語意變成「像個孩子般」，且缺冠詞，不符文意。\n❌ (C) in 是介系詞，後面須接名詞的與格並帶冠詞（in der Kindheit），「in Kind」不合文法。\n❌ (D) während 作介系詞須接第二格名詞並帶冠詞（während der Kindheit），作連接詞則須接子句，「während Kind」皆不成立。\n📚 出處：德語語法：als 表身分／時期（als Kind 小時候）"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
     "wie"
    ],
    "a": 2,
-   "psg": "Mein Traumjob Ich wollte (71) Kind immer fliegen. Das war mein größter Traum. Deshalb war es für mich besonders schön, (72) ich mit meinen Eltern zum Flughafen fahren konnte. Ich konnte die Flugzeuge die ganze Zeit beim Starten und Landen beobachten. Ich wollte gern wissen, aus welchem Land die Flugzeuge gekommen sind und wie weit die Piloten wohl schon geflogen sind. Ich hoffte, ich hätte in (73) sitzen können. Aber ich wollte nicht als Passagier oder als Flugbegleiter drin sein, sondern als Pilot! Als ich später zur Schule ging, war es mir sofort klar. Ich mochte keine Sprachen, auch für Literatur interessierte ich mich gar nicht. Aber ich wollte (74) Geografie und Technik lernen. Das alles sollte richtig für meinen Traumjob sein. Nach der Schule habe ich eine Fachhochschule besucht und mache jetzt eine Ausbildung im Fliegen. Das ist sehr teuer, aber zum Glück unterstützen mich immer meine Eltern. Jetzt muss ich noch Fremdsprachen lernen. Als Pilot muss ich nicht nur fließend Englisch sprechen, sondern auch eine zweite Fremdsprache. Wenn ich das früher (75) , hätte ich mir auch Mühe gegeben. Aber es ist immer noch nicht zu spät. Mein Traumjob ist nicht so weit entfernt!",
+   "psg": "Mein Traumjob Ich wollte (71) Kind immer fliegen. Das war mein größter Traum. Deshalb war es für mich besonders schön, (72) ich mit meinen Eltern zum Flughafen fahren konnte. Ich konnte die Flugzeuge die ganze Zeit beim Starten und Landen beobachten. Ich wollte gern wissen, aus welchem Land die Flugzeuge gekommen sind und wie weit die Piloten wohl schon geflogen sind. Ich hoffte, ich hätte in (73) sitzen können. Aber ich wollte nicht als Passagier oder als Flugbegleiter drin sein, sondern als Pilot!\nAls ich später zur Schule ging, war es mir sofort klar. Ich mochte keine Sprachen, auch für Literatur interessierte ich mich gar nicht. Aber ich wollte (74) Geografie und Technik lernen. Das alles sollte richtig für meinen Traumjob sein. Nach der Schule habe ich eine Fachhochschule besucht und mache jetzt eine Ausbildung im Fliegen. Das ist sehr teuer, aber zum Glück unterstützen mich immer meine Eltern. Jetzt muss ich noch Fremdsprachen lernen. Als Pilot muss ich nicht nur fließend Englisch sprechen, sondern auch eine zweite Fremdsprache. Wenn ich das früher (75) , hätte ich mir auch Mühe gegeben. Aber es ist immer noch nicht zu spät. Mein Traumjob ist nicht so weit entfernt!",
    "exp": "✅ (C) 前文說「Deshalb war es für mich besonders schön」，後面描述的是小時候「每次」跟父母去機場的經驗，屬過去反覆發生的事，過去式中表「每當……時」要用 wenn。\n❌ (A) als 用於過去「只發生一次」的事件（如 Als ich 10 Jahre alt war），不能表示反覆發生的情況。\n❌ (B) während 意為「在……期間、而」，強調兩件事同時進行或對比，放在此處語意不通。\n❌ (D) wie 表比較或方式「如同、如何」，不能引導時間子句。\n📚 出處：德語語法：時間連接詞 als 與 wenn 的區別（單次 vs. 反覆）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
     "einem"
    ],
    "a": 3,
-   "psg": "Mein Traumjob Ich wollte (71) Kind immer fliegen. Das war mein größter Traum. Deshalb war es für mich besonders schön, (72) ich mit meinen Eltern zum Flughafen fahren konnte. Ich konnte die Flugzeuge die ganze Zeit beim Starten und Landen beobachten. Ich wollte gern wissen, aus welchem Land die Flugzeuge gekommen sind und wie weit die Piloten wohl schon geflogen sind. Ich hoffte, ich hätte in (73) sitzen können. Aber ich wollte nicht als Passagier oder als Flugbegleiter drin sein, sondern als Pilot! Als ich später zur Schule ging, war es mir sofort klar. Ich mochte keine Sprachen, auch für Literatur interessierte ich mich gar nicht. Aber ich wollte (74) Geografie und Technik lernen. Das alles sollte richtig für meinen Traumjob sein. Nach der Schule habe ich eine Fachhochschule besucht und mache jetzt eine Ausbildung im Fliegen. Das ist sehr teuer, aber zum Glück unterstützen mich immer meine Eltern. Jetzt muss ich noch Fremdsprachen lernen. Als Pilot muss ich nicht nur fließend Englisch sprechen, sondern auch eine zweite Fremdsprache. Wenn ich das früher (75) , hätte ich mir auch Mühe gegeben. Aber es ist immer noch nicht zu spät. Mein Traumjob ist nicht so weit entfernt!",
+   "psg": "Mein Traumjob Ich wollte (71) Kind immer fliegen. Das war mein größter Traum. Deshalb war es für mich besonders schön, (72) ich mit meinen Eltern zum Flughafen fahren konnte. Ich konnte die Flugzeuge die ganze Zeit beim Starten und Landen beobachten. Ich wollte gern wissen, aus welchem Land die Flugzeuge gekommen sind und wie weit die Piloten wohl schon geflogen sind. Ich hoffte, ich hätte in (73) sitzen können. Aber ich wollte nicht als Passagier oder als Flugbegleiter drin sein, sondern als Pilot!\nAls ich später zur Schule ging, war es mir sofort klar. Ich mochte keine Sprachen, auch für Literatur interessierte ich mich gar nicht. Aber ich wollte (74) Geografie und Technik lernen. Das alles sollte richtig für meinen Traumjob sein. Nach der Schule habe ich eine Fachhochschule besucht und mache jetzt eine Ausbildung im Fliegen. Das ist sehr teuer, aber zum Glück unterstützen mich immer meine Eltern. Jetzt muss ich noch Fremdsprachen lernen. Als Pilot muss ich nicht nur fließend Englisch sprechen, sondern auch eine zweite Fremdsprache. Wenn ich das früher (75) , hätte ich mir auch Mühe gegeben. Aber es ist immer noch nicht zu spät. Mein Traumjob ist nicht so weit entfernt!",
    "exp": "✅ (D) 「in einem (Flugzeug) sitzen」：sitzen 表靜止的位置，in 要接第三格（與格）；Flugzeug 為中性名詞，不定冠詞與格為 einem，後面名詞省略，指「坐在其中一架飛機裡」。\n❌ (A) ein 是中性主格或受格形式，in 表位置時不能接受格（接受格表方向，要搭配 sich setzen 等動詞）。\n❌ (B) eins 是代名詞化的中性主格／受格（如 Ich nehme eins），格位一樣不符。\n❌ (C) eines 是第二格（屬格），介系詞 in 不支配第二格。\n📚 出處：德語語法：雙向介系詞（Wechselpräpositionen）in + 與格表位置"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
     "durch Zufall"
    ],
    "a": 0,
-   "psg": "Mein Traumjob Ich wollte (71) Kind immer fliegen. Das war mein größter Traum. Deshalb war es für mich besonders schön, (72) ich mit meinen Eltern zum Flughafen fahren konnte. Ich konnte die Flugzeuge die ganze Zeit beim Starten und Landen beobachten. Ich wollte gern wissen, aus welchem Land die Flugzeuge gekommen sind und wie weit die Piloten wohl schon geflogen sind. Ich hoffte, ich hätte in (73) sitzen können. Aber ich wollte nicht als Passagier oder als Flugbegleiter drin sein, sondern als Pilot! Als ich später zur Schule ging, war es mir sofort klar. Ich mochte keine Sprachen, auch für Literatur interessierte ich mich gar nicht. Aber ich wollte (74) Geografie und Technik lernen. Das alles sollte richtig für meinen Traumjob sein. Nach der Schule habe ich eine Fachhochschule besucht und mache jetzt eine Ausbildung im Fliegen. Das ist sehr teuer, aber zum Glück unterstützen mich immer meine Eltern. Jetzt muss ich noch Fremdsprachen lernen. Als Pilot muss ich nicht nur fließend Englisch sprechen, sondern auch eine zweite Fremdsprache. Wenn ich das früher (75) , hätte ich mir auch Mühe gegeben. Aber es ist immer noch nicht zu spät. Mein Traumjob ist nicht so weit entfernt!",
+   "psg": "Mein Traumjob Ich wollte (71) Kind immer fliegen. Das war mein größter Traum. Deshalb war es für mich besonders schön, (72) ich mit meinen Eltern zum Flughafen fahren konnte. Ich konnte die Flugzeuge die ganze Zeit beim Starten und Landen beobachten. Ich wollte gern wissen, aus welchem Land die Flugzeuge gekommen sind und wie weit die Piloten wohl schon geflogen sind. Ich hoffte, ich hätte in (73) sitzen können. Aber ich wollte nicht als Passagier oder als Flugbegleiter drin sein, sondern als Pilot!\nAls ich später zur Schule ging, war es mir sofort klar. Ich mochte keine Sprachen, auch für Literatur interessierte ich mich gar nicht. Aber ich wollte (74) Geografie und Technik lernen. Das alles sollte richtig für meinen Traumjob sein. Nach der Schule habe ich eine Fachhochschule besucht und mache jetzt eine Ausbildung im Fliegen. Das ist sehr teuer, aber zum Glück unterstützen mich immer meine Eltern. Jetzt muss ich noch Fremdsprachen lernen. Als Pilot muss ich nicht nur fließend Englisch sprechen, sondern auch eine zweite Fremdsprache. Wenn ich das früher (75) , hätte ich mir auch Mühe gegeben. Aber es ist immer noch nicht zu spät. Mein Traumjob ist nicht so weit entfernt!",
    "exp": "✅ (A) jedenfalls 意為「無論如何、反正」，前句說自己不喜歡語言、對文學也沒興趣，接著「但無論如何我想學地理和技術」，語意連貫，表示確定的意願。\n❌ (B) auf keinen Fall 意為「絕不」，與後文「這些都要對我的夢想工作有用」矛盾，會變成「絕不想學地理和技術」。\n❌ (C) im schlimmsten Fall 意為「在最糟的情況下」，用於假設最壞結果，與表達學習意願的句子不搭。\n❌ (D) durch Zufall 意為「偶然地」，學地理和技術是作者有意為夢想做的準備，不是偶然。\n📚 出處：德語副詞：jedenfalls／auf keinen Fall 等語氣副詞片語"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
     "gewusst gehabt"
    ],
    "a": 0,
-   "psg": "Mein Traumjob Ich wollte (71) Kind immer fliegen. Das war mein größter Traum. Deshalb war es für mich besonders schön, (72) ich mit meinen Eltern zum Flughafen fahren konnte. Ich konnte die Flugzeuge die ganze Zeit beim Starten und Landen beobachten. Ich wollte gern wissen, aus welchem Land die Flugzeuge gekommen sind und wie weit die Piloten wohl schon geflogen sind. Ich hoffte, ich hätte in (73) sitzen können. Aber ich wollte nicht als Passagier oder als Flugbegleiter drin sein, sondern als Pilot! Als ich später zur Schule ging, war es mir sofort klar. Ich mochte keine Sprachen, auch für Literatur interessierte ich mich gar nicht. Aber ich wollte (74) Geografie und Technik lernen. Das alles sollte richtig für meinen Traumjob sein. Nach der Schule habe ich eine Fachhochschule besucht und mache jetzt eine Ausbildung im Fliegen. Das ist sehr teuer, aber zum Glück unterstützen mich immer meine Eltern. Jetzt muss ich noch Fremdsprachen lernen. Als Pilot muss ich nicht nur fließend Englisch sprechen, sondern auch eine zweite Fremdsprache. Wenn ich das früher (75) , hätte ich mir auch Mühe gegeben. Aber es ist immer noch nicht zu spät. Mein Traumjob ist nicht so weit entfernt!",
+   "psg": "Mein Traumjob Ich wollte (71) Kind immer fliegen. Das war mein größter Traum. Deshalb war es für mich besonders schön, (72) ich mit meinen Eltern zum Flughafen fahren konnte. Ich konnte die Flugzeuge die ganze Zeit beim Starten und Landen beobachten. Ich wollte gern wissen, aus welchem Land die Flugzeuge gekommen sind und wie weit die Piloten wohl schon geflogen sind. Ich hoffte, ich hätte in (73) sitzen können. Aber ich wollte nicht als Passagier oder als Flugbegleiter drin sein, sondern als Pilot!\nAls ich später zur Schule ging, war es mir sofort klar. Ich mochte keine Sprachen, auch für Literatur interessierte ich mich gar nicht. Aber ich wollte (74) Geografie und Technik lernen. Das alles sollte richtig für meinen Traumjob sein. Nach der Schule habe ich eine Fachhochschule besucht und mache jetzt eine Ausbildung im Fliegen. Das ist sehr teuer, aber zum Glück unterstützen mich immer meine Eltern. Jetzt muss ich noch Fremdsprachen lernen. Als Pilot muss ich nicht nur fließend Englisch sprechen, sondern auch eine zweite Fremdsprache. Wenn ich das früher (75) , hätte ich mir auch Mühe gegeben. Aber es ist immer noch nicht zu spät. Mein Traumjob ist nicht so weit entfernt!",
    "exp": "✅ (A) 主句「hätte ich mir auch Mühe gegeben」是過去的非真實假設（虛擬二式過去式），條件句也要用「hätte／wäre + 過去分詞」：Wenn ich das früher gewusst hätte＝如果我早點知道的話（但當時不知道）。\n❌ (B) gewusst hatte 是直說法過去完成式，敘述真實發生的事，不能表達與事實相反的假設。\n❌ (C) gewusst habe 是現在完成式或虛擬一式（間接引語用），不是非真實條件句的形式。\n❌ (D) gewusst gehabt 缺少助動詞變位，是不完整的形式，不合文法。\n📚 出處：德語語法：虛擬二式過去式（Konjunktiv II der Vergangenheit）非真實條件句"
   },
   {

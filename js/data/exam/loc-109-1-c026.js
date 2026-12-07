@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['loc-109-1-c026'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "在 Google 搜尋引擎輸入下列四種檢索指令，檢索出的總筆數數量排序何者正確？①\"數位圖書館 site:wikipedia.org\" ②\"數位圖書館 -數位 site:wikipedia.org\" ③\"數位 site:wikipedia.org\" ④\"圖書館 site:wikipedia.org\"",
+   "q": "在 Google 搜尋引擎輸入下列四種檢索指令，檢索出的總筆數數量排序何者正確？\n①\"數位圖書館 site:wikipedia.org\" ②\"數位圖書館 -數位 site:wikipedia.org\" ③\"數位 site:wikipedia.org\" ④\"圖書館 site:wikipedia.org\"",
    "o": [
     "①>②>③>④",
     "②>③>④>①",

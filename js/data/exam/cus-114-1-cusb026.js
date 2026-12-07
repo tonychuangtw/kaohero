@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb026'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "若執行下列 Python 程式碼，螢幕上的輸出結果依序為何？number = 24var = 1while var < number:if number % var == 0:print（var, end=' '）var = var + 1else:var = var + 2var = var + 1",
+   "q": "若執行下列 Python 程式碼，螢幕上的輸出結果依序為何？\nnumber = 24\nvar = 1\nwhile var < number:\n   if number % var == 0:\n      print（var, end=' '）\n      var = var + 1\n   else:\n      var = var + 2\n   var = var + 1",
    "o": [
     "134",
     "136",
@@ -292,7 +292,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb026'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "若某一語法採用 BNF（Backus-Naur Form）定義如下：<NT1> ::= 1 <NT2> | 0 <NT3><NT2> ::= <D1> | <NT2> <D1><NT3> ::= <D2> | <NT3> <D2><D1> ::= 0 | 2 | 4 | 6 | 8<D2> ::= 1 | 3 | 5 | 7 | 9則下列字串何者不符合此語法？",
+   "q": "若某一語法採用 BNF（Backus-Naur Form）定義如下：\n<NT1> ::= 1 <NT2> | 0 <NT3>\n<NT2> ::= <D1> | <NT2> <D1>\n<NT3> ::= <D2> | <NT3> <D2>\n<D1> ::= 0 | 2 | 4 | 6 | 8\n<D2> ::= 1 | 3 | 5 | 7 | 9\n則下列字串何者不符合此語法？",
    "o": [
     "122222",
     "0135",

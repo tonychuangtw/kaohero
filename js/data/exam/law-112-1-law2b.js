@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['law-112-1-law2b'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Read the following clause from an agreement. What kind of agreement is it? “Employee agrees that he will not (i) disclose to any person, either directly or indirectly, any Confidential Information, unless and solely to the extent that such Confidential Information is required to be disclosed by law or pursuant to a final judicial order or decree, (ii) use for his own account or use, cause, facilitate or allow any third party to use Confidential Information in any way, or (iii) remove any Confidential Information or any copy, summary or compilation of any kind of any Confidential Information from the premises of the Company or the premises of any Company’s customers.”",
+   "q": "Read the following clause from an agreement. What kind of agreement is it?\n“Employee agrees that he will not (i) disclose to any person, either directly or indirectly, any Confidential Information, unless and solely to the extent that such Confidential Information is required to be disclosed by law or pursuant to a final judicial order or decree, (ii) use for his own account or use, cause, facilitate or allow any third party to use Confidential Information in any way, or (iii) remove any Confidential Information or any copy, summary or compilation of any kind of any Confidential Information from the premises of the Company or the premises of any Company’s customers.”",
    "o": [
     "An employment agreement",
     "An informed consent agreement",

@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Setiap penumpang jika pesawat sedang terbang diharapkan selalu mengenakan _______ ketika sedang ＿＿＿ duduk.",
+   "q": "Setiap penumpang jika pesawat sedang terbang diharapkan selalu mengenakan _______ ketika sedang duduk.",
    "o": [
     "mantel",
     "sabuk pengaman",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Melakukan tur secara berombongan ada _______ karena segala sesuatu sudah diatur dengan baik, tetapi ＿＿＿ tidak bisa bebas.",
+   "q": "Melakukan tur secara berombongan ada _______ karena segala sesuatu sudah diatur dengan baik, tetapi tidak bisa bebas.",
    "o": [
     "kesalahannya",
     "diskonnya",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Bagi tamu Indonesia yang tidak terbiasa menggunakan sumpit, maka sebaiknya anda menyediakan ＿＿＿ _______ untuknya.",
+   "q": "Bagi tamu Indonesia yang tidak terbiasa menggunakan sumpit, maka sebaiknya anda menyediakan _______ untuknya.",
    "o": [
     "sedotan",
     "sendok dan garpu",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Berwisata ke daerah pegunungan dan berjalan-jalan di dalam hutan, anda akan menyarankan tamu ＿＿＿ memakai _______.",
+   "q": "Berwisata ke daerah pegunungan dan berjalan-jalan di dalam hutan, anda akan menyarankan tamu memakai _______.",
    "o": [
     "sepatu santai yang cocok untuk berjalan kaki",
     "sepatu berhak tinggi",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Bagi tamu yang pernafasannya peka terhadap udara kotor, hendaknya anda memberikan _______ ＿＿＿ kepadanya.",
+   "q": "Bagi tamu yang pernafasannya peka terhadap udara kotor, hendaknya anda memberikan _______ kepadanya.",
    "o": [
     "kantung plastik",
     "sapu tangan",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Mudah sekali mencicipi buah-buahan Taiwan yang enak dan khas, karena sering dijual dalam kemasan ＿＿＿ yang _______.",
+   "q": "Mudah sekali mencicipi buah-buahan Taiwan yang enak dan khas, karena sering dijual dalam kemasan yang _______.",
    "o": [
     "berkapasitas besar",
     "harus diorder dulu",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Di taman nasional Taiwan para pengunjung dipandu dengan memperkenalkan alam yang dilestarikan, maka ＿＿＿ anda boleh _______.",
+   "q": "Di taman nasional Taiwan para pengunjung dipandu dengan memperkenalkan alam yang dilestarikan, maka anda boleh _______.",
    "o": [
     "memetik bunga-bunga sebagai hadiah untuk tamu",
     "mengambil tanaman untuk dibawa pulang",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah kalimat di bawah ini! ＿＿＿ Tidak _______ toko yang buka sebelum pukul 11:00.",
+   "q": "Lengkapilah kalimat di bawah ini!\nTidak _______ toko yang buka sebelum pukul 11:00.",
    "o": [
     "punya",
     "ada",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah kalimat di bawah ini! ＿＿＿ Jumlah anak tangga Aula Memorial Chiang Kai-Shek sama seperti usia Presiden Chiang Kai-Shek ＿＿＿ saat__________________, yaitu 89 buah anak tangga.",
+   "q": "Lengkapilah kalimat di bawah ini!\nJumlah anak tangga Aula Memorial Chiang Kai-Shek sama seperti usia Presiden Chiang Kai-Shek saat__________________, yaitu 89 buah anak tangga.",
    "o": [
     "lahir",
     "hidup",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah kalimat di bawah ini! ＿＿＿ Sebenarnya ada banyak sekali tempat _______ air panas di Taipei, namun area yang paling terkenalnya ＿＿＿ adalah di Beitou.",
+   "q": "Lengkapilah kalimat di bawah ini!\nSebenarnya ada banyak sekali tempat _______ air panas di Taipei, namun area yang paling terkenalnya adalah di Beitou.",
    "o": [
     "permandian",
     "memandikan",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah kalimat di bawah ini! ＿＿＿ Kalau _______ tahu, jangan malu bertanya.",
+   "q": "Lengkapilah kalimat di bawah ini!\nKalau _______ tahu, jangan malu bertanya.",
    "o": [
     "jadi",
     "sudah",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah kalimat di bawah ini! ＿＿＿ A：_______ lama kalau naik bis dari Taipei ke Taichung? ＿＿＿ B : Kira-kira 2 jam.",
+   "q": "Lengkapilah kalimat di bawah ini!\nA：_______ lama kalau naik bis dari Taipei ke Taichung?\nB : Kira-kira 2 jam.",
    "o": [
     "Mengapa",
     "Apa",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A:Berapa harga jeruk per-jin? (1 jin sama dengan 600 gram) ＿＿＿ B: Harga jeruk per-jin 50 NTD. ＿＿＿ Jika saya beli 12 jin, maka berapa harganya?",
+   "q": "A:Berapa harga jeruk per-jin? (1 jin sama dengan 600 gram) ＿＿＿\nB: Harga jeruk per-jin 50 NTD.\nJika saya beli 12 jin, maka berapa harganya?",
    "o": [
     "6 NTD",
     "60 NTD",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! ＿＿＿ Bisa tolong _______ saya foto.",
+   "q": "Lengkapi kalimat di bawah ini!\nBisa tolong _______ saya foto.",
    "o": [
     "bantu",
     "pergi",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah kalimat di bawah ini! ＿＿＿ Kunjungan ke Taipei 101 tak boleh _______ selama berwisata ke Taiwan.",
+   "q": "Lengkapilah kalimat di bawah ini!\nKunjungan ke Taipei 101 tak boleh _______ selama berwisata ke Taiwan.",
    "o": [
     "dijalankan",
     "dilewatkan",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah dialog di bawah ini! ＿＿＿ A: Cuaca sudah berubah! Sudah mau hujan. ＿＿＿ B: _________________________________",
+   "q": "Lengkapilah dialog di bawah ini!\nA: Cuaca sudah berubah! Sudah mau hujan.\nB: _________________________________",
    "o": [
     "Iya! Keluar harus bawa payung.",
     "Iya! Keluar harus bawa permen.",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Bacalah dengan seksama percakapan di bawah ini! ＿＿＿ Joni ＿＿＿ : Bagaimana dengan cuaca Taiwan pada musim dingin? ＿＿＿ Rahmat : Kalau ada aliran dingin pada musim dingin, suhu bisa turun sampai sepuluhan derajat. ＿＿＿ Joni ＿＿＿ : _________________________________________ ＿＿＿ Kalimat yang tepat untuk melengkapi percakapan diatas adalah:",
+   "q": "Bacalah dengan seksama percakapan di bawah ini!\nJoni : Bagaimana dengan cuaca Taiwan pada musim dingin?\nRahmat : Kalau ada aliran dingin pada musim dingin, suhu bisa turun sampai sepuluhan derajat. Joni : _________________________________________\nKalimat yang tepat untuk melengkapi percakapan diatas adalah:",
    "o": [
     "Jadi saya tidak perlu pakai celana panjang dan baju tebal.",
     "Saya akan pakai sandal jepit karena akan kepanasan.",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Bacalah dengan seksama percakapan di bawah ini! ＿＿＿ Adit ＿＿＿ : Dua hari ini saya tidak enak badan. ＿＿＿ Dokter : Bagian mana yang tidak enak? ＿＿＿ Adit ＿＿＿ : Kepala saya sakit, batuk dan tidak ada selera. ＿＿＿ Dokter : Saya ukur dulu suhu anda. ____________________________ ＿＿＿ Adit ＿＿＿ : Baik dok. Terima kasih. ＿＿＿ Kalimat yang tepat untuk melengkapi percakapan diatas adalah:",
+   "q": "Bacalah dengan seksama percakapan di bawah ini!\nAdit : Dua hari ini saya tidak enak badan.\nDokter : Bagian mana yang tidak enak?\nAdit : Kepala saya sakit, batuk dan tidak ada selera.\nDokter : Saya ukur dulu suhu anda. ____________________________\nAdit : Baik dok. Terima kasih.\nKalimat yang tepat untuk melengkapi percakapan diatas adalah:",
    "o": [
     "Jangan suntik dan jangan minum obat.",
     "Nanti disuntik, minum obat, banyak istirahat, sebentar lagi juga sembuh.",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Bacalah dengan seksama percakapan di bawah ini! ＿＿＿ Suster : Tolong gulung lengan baju anda, saya mau suntik. ＿＿＿ Joni ＿＿＿ : _________________________________________ ＿＿＿ Kalimat yang tepat untuk melengkapi percakapan diatas adalah:",
+   "q": "Bacalah dengan seksama percakapan di bawah ini!\nSuster : Tolong gulung lengan baju anda, saya mau suntik.\nJoni : _________________________________________\nKalimat yang tepat untuk melengkapi percakapan diatas adalah:",
    "o": [
     "Saya tidak suka bolu gulung.",
     "Terima kasih. Saya harus pergi segera.",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Saya sedang demam, ada tiga puluh sembilan derajat. ＿＿＿ Pertanyaan yang cocok untuk kalimat di atas adalah:",
+   "q": "Saya sedang demam, ada tiga puluh sembilan derajat.\nPertanyaan yang cocok untuk kalimat di atas adalah:",
    "o": [
     "Apakah anda lapar?",
     "Apakah anda sakit?",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Makanan yang enak menjadi suatu daya tarik untuk berwisata di Taiwan, dengan anggaran minim anda bisa ＿＿＿ mengajak tamu anda ke _______ mencari aneka ragam makanan kecil yang khas Taiwan.",
+   "q": "Makanan yang enak menjadi suatu daya tarik untuk berwisata di Taiwan, dengan anggaran minim anda bisa mengajak tamu anda ke _______ mencari aneka ragam makanan kecil yang khas Taiwan.",
    "o": [
     "hotel internasional",
     "pasar malam",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah kalimat berikut! ＿＿＿ Gejala sakit perut dan mencret sejak _______ berlangsung?",
+   "q": "Lengkapilah kalimat berikut!\nGejala sakit perut dan mencret sejak _______ berlangsung?",
    "o": [
     "besok",
     "apa",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Saya mau cari satu pemandu wisata yang bisa 【bahasa】 Indonesia. ＿＿＿ Imbuhan yang tepat untuk kata “bahasa” di atas adalah:",
+   "q": "Saya mau cari satu pemandu wisata yang bisa 【bahasa】 Indonesia.\nImbuhan yang tepat untuk kata “bahasa” di atas adalah:",
    "o": [
     "membahasakan",
     "berbahasa",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Tolong 【tuang】 saya satu gelas air putih. ＿＿＿ Imbuhan yang tepat untuk kata “tuang” di atas adalah:",
+   "q": "Tolong 【tuang】 saya satu gelas air putih.\nImbuhan yang tepat untuk kata “tuang” di atas adalah:",
    "o": [
     "tertuang",
     "menuang",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapi kalimat di bawah ini! ＿＿＿ Saya mau sepuluh _______ uang seribu, sisanya ganti lima ribu.",
+   "q": "Lengkapi kalimat di bawah ini!\nSaya mau sepuluh _______ uang seribu, sisanya ganti lima ribu.",
    "o": [
     "koin",
     "lembar",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah dialog berikut ini! ＿＿＿ A: Maaf, bolehkah tukar tempat duduk dengan anda? ＿＿＿ B: _______________________________________________",
+   "q": "Lengkapilah dialog berikut ini!\nA: Maaf, bolehkah tukar tempat duduk dengan anda?\nB: _______________________________________________",
    "o": [
     "Saya terhalang tidak dapat melihat pertunjukkan.",
     "Boleh, di manakah tempat duduk anda?",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah dialog berikut ini! ＿＿＿ A: Jam berapa pertunjukkan dimulai? ＿＿＿ B: _______________________________________________",
+   "q": "Lengkapilah dialog berikut ini!\nA: Jam berapa pertunjukkan dimulai?\nB: _______________________________________________",
    "o": [
     "Silahkan ke loket untuk beli tiket.",
     "Silahkan antri di depan pintu.",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah dialog berikut ini! ＿＿＿ A: pertunjukkan ini memakan waktu berapa lama? ＿＿＿ B: _______________________________________________",
+   "q": "Lengkapilah dialog berikut ini!\nA: pertunjukkan ini memakan waktu berapa lama?\nB: _______________________________________________",
    "o": [
     "Antrian ini akan memakan banyak waktu.",
     "Kira-kira dua jam lamanya.",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah dialog berikut ini! ＿＿＿ A: Numpang tanya ada tempat kosong di restoran? ＿＿＿ B: _______________________________________________",
+   "q": "Lengkapilah dialog berikut ini!\nA: Numpang tanya ada tempat kosong di restoran?\nB: _______________________________________________",
    "o": [
     "Maaf, sekarang restoran penuh, anda harus menunggu kira-kira 15 menit.",
     "Tolong sisakan empat tempat duduk.",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah dialog berikut ini! ＿＿＿ A: Numpang tanya di mana bisa tukar uang? ＿＿＿ B: _______________________________________________",
+   "q": "Lengkapilah dialog berikut ini!\nA: Numpang tanya di mana bisa tukar uang?\nB: _______________________________________________",
    "o": [
     "Jangan tukar uang karena uang anda tidak berlaku di sini.",
     "Anda boleh tukar uang di bank.",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah dialog berikut ini! ＿＿＿ A: Di sini ada jual perangko kenang-kenangan? ＿＿＿ B: _______________________________________________",
+   "q": "Lengkapilah dialog berikut ini!\nA: Di sini ada jual perangko kenang-kenangan?\nB: _______________________________________________",
    "o": [
     "Sangat menarik sekali perangko itu.",
     "Saya suka perangko.",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Saya 【traktir】 kamu makan bebek panggang. ＿＿＿ Maksud dari kata “traktir” di atas adalah:",
+   "q": "Saya 【traktir】 kamu makan bebek panggang.\nMaksud dari kata “traktir” di atas adalah:",
    "o": [
     "memberi",
     "menerima",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Jangan minta 【potong harga】 lagi, dua baju saya hitung kamu seribu lima ratus NTD. ＿＿＿ Maksud dari kata “potong harga” di atas adalah:",
+   "q": "Jangan minta 【potong harga】 lagi, dua baju saya hitung kamu seribu lima ratus NTD.\nMaksud dari kata “potong harga” di atas adalah:",
    "o": [
     "lebih sedikit",
     "lebih mahal",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Ada satu makanan kecil khas Taiwan yang disukai dan juga ditakuti oleh tamu asing karena baunya yang ＿＿＿ khas yakni _______.",
+   "q": "Ada satu makanan kecil khas Taiwan yang disukai dan juga ditakuti oleh tamu asing karena baunya yang khas yakni _______.",
    "o": [
     "tahu bau goreng",
     "kacang goreng",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Lengkapilah kalimat di bawah ini! ＿＿＿ Itu _______ Amir. Itu Rahmat.",
+   "q": "Lengkapilah kalimat di bawah ini!\nItu _______ Amir. Itu Rahmat.",
    "o": [
     "bukan",
     "tidak",

@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "A: Ibu punya anak ?B: ＿＿＿ .",
+   "q": "A: Ibu punya anak ?\nB: ＿＿＿ .",
    "o": [
     "Pemandangan Taiwan indah sekali",
     "Semua orang sudah tidur",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: Hari ini hari Minggu. Besok hari apa ?B: ＿＿＿",
+   "q": "A: Hari ini hari Minggu. Besok hari apa ?\nB: ＿＿＿",
    "o": [
     "Besok hari Senin.",
     "Besok hari Sabtu.",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "A: Berapa harga parfum ini ? ada diskon ?B: ＿＿＿ .",
+   "q": "A: Berapa harga parfum ini ? ada diskon ?\nB: ＿＿＿ .",
    "o": [
     "Harga parfum ini 75 US, itu sudah ada potongan harga 25%.",
     "Pemandangan di luar bus sangat indah.",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A: Berapa nomor tempat duduk anda ? punya saya nomor 43. B: Nomor saya 42, Oh, ternyata ＿＿＿ .",
+   "q": "A: Berapa nomor tempat duduk anda ? punya saya nomor 43.\nB: Nomor saya 42, Oh, ternyata ＿＿＿ .",
    "o": [
     "tempat dudukmu begitu jauh dari tempat duduk saya",
     "kamu tidak punya tempat duduk",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Bu Emilia: Apakah perutmu masih sakit ?Pak Yanto: tidak, Bu ! Sudah ＿＿＿ .",
+   "q": "Bu Emilia: Apakah perutmu masih sakit ?\nPak Yanto: tidak, Bu ! Sudah ＿＿＿ .",
    "o": [
     "makan",
     "kenyang",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d015'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Bu Emi : Pak, masih berapa lama kita sampai ke tujuan ?Pak Supir : Sudah hampir ＿＿＿ , kira-kira masih 5 menit lagi Bu.",
+   "q": "Bu Emi : Pak, masih berapa lama kita sampai ke tujuan ?\nPak Supir : Sudah hampir ＿＿＿ , kira-kira masih 5 menit lagi Bu.",
    "o": [
     "masak",
     "sampai",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "A: Tengo frío.B: ＿＿＿ .",
+   "q": "A: Tengo frío.\nB: ＿＿＿ .",
    "o": [
     "Ponte algo",
     "Come un helado",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cómo se dice 2054 en español?B: Pues, ＿＿＿ .",
+   "q": "A: ¿Cómo se dice 2054 en español?\nB: Pues, ＿＿＿ .",
    "o": [
     "dos miles cincuenta y cuatro",
     "dos mil cero cincuenta y cuatro",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué tiempo hace?B: No sé. Parece que ＿＿＿ .",
+   "q": "A: ¿Qué tiempo hace?\nB: No sé. Parece que ＿＿＿ .",
    "o": [
     "son las cinco de la tarde",
     "no tiene tiempo",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cuánto cuesta todo?B: Mire, ＿＿＿ .",
+   "q": "A: ¿Cuánto cuesta todo?\nB: Mire, ＿＿＿ .",
    "o": [
     "3 días",
     "3 kilos",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Dónde puedo hacer un cambio de billetes?B: Pues, puedes ir ＿＿＿ .",
+   "q": "A: ¿Dónde puedo hacer un cambio de billetes?\nB: Pues, puedes ir ＿＿＿ .",
    "o": [
     "a la universidad",
     "a la piscina",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: No me encuentro bien. Creo que tengo fiebre. B: Pues, tienes que ir ＿＿＿ .",
+   "q": "A: No me encuentro bien. Creo que tengo fiebre.\nB: Pues, tienes que ir ＿＿＿ .",
    "o": [
     "al banco",
     "al hospital",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Usted va a pagar en efectivo?B: Sí, ＿＿＿ .",
+   "q": "A: ¿Usted va a pagar en efectivo?\nB: Sí, ＿＿＿ .",
    "o": [
     "tengo tarjeta",
     "tengo cheque",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A: De postre, ¿qué quiere usted? B: ＿＿＿ , por favor.",
+   "q": "A: De postre, ¿qué quiere usted?\nB: ＿＿＿ , por favor.",
    "o": [
     "Filete de pollo",
     "Pescado a la plancha",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A: Necesitamos tener alojamiento en Sevilla. B: De acuerdo. Ahora llamo ＿＿＿ .",
+   "q": "A: Necesitamos tener alojamiento en Sevilla.\nB: De acuerdo. Ahora llamo ＿＿＿ .",
    "o": [
     "a los grandes almacenes",
     "al hotel",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A: Los pasajeros tendrán derecho a solicitar la devolución del importe del billete si el avión tiene un retraso de 5 horas.B: ¿Me van a dar ＿＿＿ ?",
+   "q": "A: Los pasajeros tendrán derecho a solicitar la devolución del importe del billete si el avión tiene un retraso de 5 horas.\nB: ¿Me van a dar ＿＿＿ ?",
    "o": [
     "el coste del billete",
     "el tique del billete",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué desea tomar?B: Pues, ＿＿＿ , por favor.",
+   "q": "A: ¿Qué desea tomar?\nB: Pues, ＿＿＿ , por favor.",
    "o": [
     "una cerveza",
     "un libro",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "A: Les llevo de tapas esta noche. B: ¡Qué bien! Quiero ＿＿＿ .",
+   "q": "A: Les llevo de tapas esta noche.\nB: ¡Qué bien! Quiero ＿＿＿ .",
    "o": [
     "un libro de ficción",
     "una película de aventuras",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A: El vuelo va a aterrizar en 10 minutos. B: ¡Qué bien! Ya ＿＿＿ dentro de poco.",
+   "q": "A: El vuelo va a aterrizar en 10 minutos.\nB: ¡Qué bien! Ya ＿＿＿ dentro de poco.",
    "o": [
     "vamos a llegar",
     "vamos a despegar",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A: En esta tienda no se acepta tarjeta de crédito. B: Entonces, tengo que ＿＿＿ .",
+   "q": "A: En esta tienda no se acepta tarjeta de crédito.\nB: Entonces, tengo que ＿＿＿ .",
    "o": [
     "coger las cosas sin pagar",
     "pagarlo en efectivo",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Hay que dar propina al camarero?B: Sí, dale ＿＿＿ si quieres.",
+   "q": "A: ¿Hay que dar propina al camarero?\nB: Sí, dale ＿＿＿ si quieres.",
    "o": [
     "2 horas",
     "2 euros",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "A: Que ＿＿＿ un buen día.B: Gracias.",
+   "q": "A: Que ＿＿＿ un buen día.\nB: Gracias.",
    "o": [
     "tiene",
     "tenga",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A: Ana prefiere visitar las ciudades grandes de Colombia. B: ＿＿＿ .",
+   "q": "A: Ana prefiere visitar las ciudades grandes de Colombia.\nB: ＿＿＿ .",
    "o": [
     "Yo también",
     "Yo tampoco",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "A: Oiga, ¿está el director de la sección de habitaciones? B: Sí, ¿ ＿＿＿ ?A: Soy el guía Fernando Wang.",
+   "q": "A: Oiga, ¿está el director de la sección de habitaciones?\nB: Sí, ¿ ＿＿＿ ?\nA: Soy el guía Fernando Wang.",
    "o": [
     "de quién",
     "de parte de quién",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Me dejas pasar?B: ＿＿＿ .",
+   "q": "A: ¿Me dejas pasar?\nB: ＿＿＿ .",
    "o": [
     "De nada",
     "Sin falta",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Dónde está la Estación de Atocha?B: ＿＿＿ .",
+   "q": "A: ¿Dónde está la Estación de Atocha?\nB: ＿＿＿ .",
    "o": [
     "En unos dos kilómetros",
     "Entre ti y mí",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A: Hola, soy María Jiménez.B: ¡ ＿＿＿ !",
+   "q": "A: Hola, soy María Jiménez.\nB: ¡ ＿＿＿ !",
    "o": [
     "No hay de qué",
     "Mucho gusto",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Tienes hora?B: ＿＿＿ .",
+   "q": "A: ¿Tienes hora?\nB: ＿＿＿ .",
    "o": [
     "Sí, tengo dos",
     "No, es muy complicado",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cuándo tenemos que volver al hotel?B: Cuando ＿＿＿ .",
+   "q": "A: ¿Cuándo tenemos que volver al hotel?\nB: Cuando ＿＿＿ .",
    "o": [
     "quieréis",
     "queréis",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Dónde está el cuadro de Velázquez? B: No sé... ＿＿＿ en aquella sala, creo yo.",
+   "q": "A: ¿Dónde está el cuadro de Velázquez?\nB: No sé... ＿＿＿ en aquella sala, creo yo.",
    "o": [
     "Será",
     "Es",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
     "En ninguna de ellas"
    ],
    "a": 0,
-   "psg": "DOS FIESTAS ESPAÑOLAS Vamos a hablar de dos fiestas populares de España. La primera de ellas, es Las Fallas. Es una de las fiestas españolas más importantes de España. Se celebra en Valencia del 12 al 19 de marzo. Las fallas son esculturas satíricas muy grandes de papel y cartón con muchos colores que representan a gente famosa. Se hacen durante todo el año y se ponen en las calles y plazas la noche del 15 de marzo. El día principal es el 19 y por la noche se queman todas, excepto una figura o ninot que se lleva a un museo con los ninots ganadores de otros años. Esta noche se llama en Valencia la nit de fo (noche de fuego). ¡Cuidado! Las calles están llenas de gente. Otra de las fiestas más importantes de España es el Carnaval de Tenerife que se celebra en febrero en Santa Cruz de Tenerife. Es una fiesta muy alegre y el día más importante es el que se elige la reina del Carnaval. Las participantes llevan vestidos espectaculares que pesan muchos kilos. Ten cuidado, las calles están llenas y puedes perderte.",
+   "psg": "DOS FIESTAS ESPAÑOLAS Vamos a hablar de dos fiestas populares de España. La primera de ellas, es Las Fallas. Es una de las fiestas españolas más importantes de España. Se celebra en Valencia del 12 al 19 de marzo. Las fallas son esculturas satíricas muy grandes de papel y cartón con muchos colores que representan a gente famosa. Se hacen durante todo el año y se ponen en las calles y plazas la noche del 15 de marzo. El día principal es el 19 y por la noche se queman todas, excepto una figura o ninot que se lleva a un museo con los ninots ganadores de otros años. Esta noche se llama en Valencia la nit de fo (noche de fuego). ¡Cuidado! Las calles están llenas de gente.\nOtra de las fiestas más importantes de España es el Carnaval de Tenerife que se celebra en febrero en Santa Cruz de Tenerife. Es una fiesta muy alegre y el día más importante es el que se elige la reina del Carnaval. Las participantes llevan vestidos espectaculares que pesan muchos kilos. Ten cuidado, las calles están llenas y puedes perderte.",
    "exp": "✅ (A) 正確。題目問哪個節慶的人會穿特別的服裝。文中講到特內里費嘉年華時說「Las participantes llevan vestidos espectaculares que pesan muchos kilos」（參賽者穿著重達好幾公斤的華麗服裝），所以答案是特內里費嘉年華。\n❌ (B) 錯誤。文章介紹法雅節只講用紙和紙板做的大型諷刺人偶（fallas、ninots），沒有提到民眾穿特別服裝。\n❌ (C) 錯誤。只有嘉年華提到特殊服裝，法雅節沒有，所以不是兩者都有。\n❌ (D) 錯誤。嘉年華明確提到華麗服裝，不能說兩者都沒有。\n📚 出處：西語閱讀測驗、文章〈Dos fiestas españolas〉特內里費嘉年華段落（llevar vestidos 穿著服裝）"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
     "El 19 de marzo"
    ],
    "a": 3,
-   "psg": "DOS FIESTAS ESPAÑOLAS Vamos a hablar de dos fiestas populares de España. La primera de ellas, es Las Fallas. Es una de las fiestas españolas más importantes de España. Se celebra en Valencia del 12 al 19 de marzo. Las fallas son esculturas satíricas muy grandes de papel y cartón con muchos colores que representan a gente famosa. Se hacen durante todo el año y se ponen en las calles y plazas la noche del 15 de marzo. El día principal es el 19 y por la noche se queman todas, excepto una figura o ninot que se lleva a un museo con los ninots ganadores de otros años. Esta noche se llama en Valencia la nit de fo (noche de fuego). ¡Cuidado! Las calles están llenas de gente. Otra de las fiestas más importantes de España es el Carnaval de Tenerife que se celebra en febrero en Santa Cruz de Tenerife. Es una fiesta muy alegre y el día más importante es el que se elige la reina del Carnaval. Las participantes llevan vestidos espectaculares que pesan muchos kilos. Ten cuidado, las calles están llenas y puedes perderte.",
+   "psg": "DOS FIESTAS ESPAÑOLAS Vamos a hablar de dos fiestas populares de España. La primera de ellas, es Las Fallas. Es una de las fiestas españolas más importantes de España. Se celebra en Valencia del 12 al 19 de marzo. Las fallas son esculturas satíricas muy grandes de papel y cartón con muchos colores que representan a gente famosa. Se hacen durante todo el año y se ponen en las calles y plazas la noche del 15 de marzo. El día principal es el 19 y por la noche se queman todas, excepto una figura o ninot que se lleva a un museo con los ninots ganadores de otros años. Esta noche se llama en Valencia la nit de fo (noche de fuego). ¡Cuidado! Las calles están llenas de gente.\nOtra de las fiestas más importantes de España es el Carnaval de Tenerife que se celebra en febrero en Santa Cruz de Tenerife. Es una fiesta muy alegre y el día más importante es el que se elige la reina del Carnaval. Las participantes llevan vestidos espectaculares que pesan muchos kilos. Ten cuidado, las calles están llenas y puedes perderte.",
    "exp": "✅ (D) 正確。文中寫「El día principal es el 19」（最主要的一天是 19 日），當晚會把人偶全部燒掉，稱為「火之夜」。\n❌ (A) 錯誤。文章明確指出有最主要的一天，不是「沒有最重要的日子」。\n❌ (B) 錯誤。3 月 12 日是法雅節開始的日期（del 12 al 19 de marzo），不是最主要的一天。\n❌ (C) 錯誤。3 月 15 日晚上是把人偶擺上街道廣場的日子（se ponen en las calles la noche del 15），不是主日。\n📚 出處：西語閱讀測驗、文章〈Dos fiestas españolas〉法雅節段落（día principal 主要日子）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
     "En ninguna de ellas"
    ],
    "a": 2,
-   "psg": "DOS FIESTAS ESPAÑOLAS Vamos a hablar de dos fiestas populares de España. La primera de ellas, es Las Fallas. Es una de las fiestas españolas más importantes de España. Se celebra en Valencia del 12 al 19 de marzo. Las fallas son esculturas satíricas muy grandes de papel y cartón con muchos colores que representan a gente famosa. Se hacen durante todo el año y se ponen en las calles y plazas la noche del 15 de marzo. El día principal es el 19 y por la noche se queman todas, excepto una figura o ninot que se lleva a un museo con los ninots ganadores de otros años. Esta noche se llama en Valencia la nit de fo (noche de fuego). ¡Cuidado! Las calles están llenas de gente. Otra de las fiestas más importantes de España es el Carnaval de Tenerife que se celebra en febrero en Santa Cruz de Tenerife. Es una fiesta muy alegre y el día más importante es el que se elige la reina del Carnaval. Las participantes llevan vestidos espectaculares que pesan muchos kilos. Ten cuidado, las calles están llenas y puedes perderte.",
+   "psg": "DOS FIESTAS ESPAÑOLAS Vamos a hablar de dos fiestas populares de España. La primera de ellas, es Las Fallas. Es una de las fiestas españolas más importantes de España. Se celebra en Valencia del 12 al 19 de marzo. Las fallas son esculturas satíricas muy grandes de papel y cartón con muchos colores que representan a gente famosa. Se hacen durante todo el año y se ponen en las calles y plazas la noche del 15 de marzo. El día principal es el 19 y por la noche se queman todas, excepto una figura o ninot que se lleva a un museo con los ninots ganadores de otros años. Esta noche se llama en Valencia la nit de fo (noche de fuego). ¡Cuidado! Las calles están llenas de gente.\nOtra de las fiestas más importantes de España es el Carnaval de Tenerife que se celebra en febrero en Santa Cruz de Tenerife. Es una fiesta muy alegre y el día más importante es el que se elige la reina del Carnaval. Las participantes llevan vestidos espectaculares que pesan muchos kilos. Ten cuidado, las calles están llenas y puedes perderte.",
    "exp": "✅ (C) 正確。兩段都提醒街上人很多：法雅節段落說「Las calles están llenas de gente」（街上擠滿人），嘉年華段落也說「las calles están llenas y puedes perderte」（街上擠滿人，你可能會走失），所以兩個節慶都有。\n❌ (A) 錯誤。只選嘉年華漏掉了法雅節，法雅節也明講街上人潮擁擠。\n❌ (B) 錯誤。只選法雅節漏掉了嘉年華，嘉年華段落同樣提醒人多會走失。\n❌ (D) 錯誤。兩段都有提到人潮，不能說兩者皆無。\n📚 出處：西語閱讀測驗、文章〈Dos fiestas españolas〉兩段的「¡Cuidado!／Ten cuidado」人潮提醒（estar lleno de 擠滿）"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
     "Al final de Las Fallas, se queman casi todas las esculturas"
    ],
    "a": 2,
-   "psg": "DOS FIESTAS ESPAÑOLAS Vamos a hablar de dos fiestas populares de España. La primera de ellas, es Las Fallas. Es una de las fiestas españolas más importantes de España. Se celebra en Valencia del 12 al 19 de marzo. Las fallas son esculturas satíricas muy grandes de papel y cartón con muchos colores que representan a gente famosa. Se hacen durante todo el año y se ponen en las calles y plazas la noche del 15 de marzo. El día principal es el 19 y por la noche se queman todas, excepto una figura o ninot que se lleva a un museo con los ninots ganadores de otros años. Esta noche se llama en Valencia la nit de fo (noche de fuego). ¡Cuidado! Las calles están llenas de gente. Otra de las fiestas más importantes de España es el Carnaval de Tenerife que se celebra en febrero en Santa Cruz de Tenerife. Es una fiesta muy alegre y el día más importante es el que se elige la reina del Carnaval. Las participantes llevan vestidos espectaculares que pesan muchos kilos. Ten cuidado, las calles están llenas y puedes perderte.",
+   "psg": "DOS FIESTAS ESPAÑOLAS Vamos a hablar de dos fiestas populares de España. La primera de ellas, es Las Fallas. Es una de las fiestas españolas más importantes de España. Se celebra en Valencia del 12 al 19 de marzo. Las fallas son esculturas satíricas muy grandes de papel y cartón con muchos colores que representan a gente famosa. Se hacen durante todo el año y se ponen en las calles y plazas la noche del 15 de marzo. El día principal es el 19 y por la noche se queman todas, excepto una figura o ninot que se lleva a un museo con los ninots ganadores de otros años. Esta noche se llama en Valencia la nit de fo (noche de fuego). ¡Cuidado! Las calles están llenas de gente.\nOtra de las fiestas más importantes de España es el Carnaval de Tenerife que se celebra en febrero en Santa Cruz de Tenerife. Es una fiesta muy alegre y el día más importante es el que se elige la reina del Carnaval. Las participantes llevan vestidos espectaculares que pesan muchos kilos. Ten cuidado, las calles están llenas y puedes perderte.",
    "exp": "✅ (C) 此敘述錯誤，故為正解。文中說嘉年華最重要的一天是選出「la reina del Carnaval」（嘉年華女王），重要人物是女王（reina）而非國王（rey），也沒有提到國王。\n❌ (A) 敘述正確。文中說特內里費嘉年華「se celebra en febrero」（在二月舉行），名稱就是嘉年華。\n❌ (B) 敘述正確。文中說法雅人偶是「esculturas … de papel y cartón」（紙和紙板做的雕塑）。\n❌ (D) 敘述正確。19 日晚上「se queman todas, excepto una figura」（全部燒掉，只留一個），所以是「幾乎全部」被燒掉。\n📚 出處：西語閱讀測驗、文章〈Dos fiestas españolas〉細節判讀（rey／reina 國王與女王之別）"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l008'] = {
     "Las esculturas de Las Fallas representan personajes clásicos de España"
    ],
    "a": 0,
-   "psg": "DOS FIESTAS ESPAÑOLAS Vamos a hablar de dos fiestas populares de España. La primera de ellas, es Las Fallas. Es una de las fiestas españolas más importantes de España. Se celebra en Valencia del 12 al 19 de marzo. Las fallas son esculturas satíricas muy grandes de papel y cartón con muchos colores que representan a gente famosa. Se hacen durante todo el año y se ponen en las calles y plazas la noche del 15 de marzo. El día principal es el 19 y por la noche se queman todas, excepto una figura o ninot que se lleva a un museo con los ninots ganadores de otros años. Esta noche se llama en Valencia la nit de fo (noche de fuego). ¡Cuidado! Las calles están llenas de gente. Otra de las fiestas más importantes de España es el Carnaval de Tenerife que se celebra en febrero en Santa Cruz de Tenerife. Es una fiesta muy alegre y el día más importante es el que se elige la reina del Carnaval. Las participantes llevan vestidos espectaculares que pesan muchos kilos. Ten cuidado, las calles están llenas y puedes perderte.",
+   "psg": "DOS FIESTAS ESPAÑOLAS Vamos a hablar de dos fiestas populares de España. La primera de ellas, es Las Fallas. Es una de las fiestas españolas más importantes de España. Se celebra en Valencia del 12 al 19 de marzo. Las fallas son esculturas satíricas muy grandes de papel y cartón con muchos colores que representan a gente famosa. Se hacen durante todo el año y se ponen en las calles y plazas la noche del 15 de marzo. El día principal es el 19 y por la noche se queman todas, excepto una figura o ninot que se lleva a un museo con los ninots ganadores de otros años. Esta noche se llama en Valencia la nit de fo (noche de fuego). ¡Cuidado! Las calles están llenas de gente.\nOtra de las fiestas más importantes de España es el Carnaval de Tenerife que se celebra en febrero en Santa Cruz de Tenerife. Es una fiesta muy alegre y el día más importante es el que se elige la reina del Carnaval. Las participantes llevan vestidos espectaculares que pesan muchos kilos. Ten cuidado, las calles están llenas y puedes perderte.",
    "exp": "✅ (A) 正確。文中說留下的那一個人偶「se lleva a un museo con los ninots ganadores de otros años」（送進博物館，和往年的得獎人偶放在一起），所以得獎的 ninots 會保存在博物館。\n❌ (B) 錯誤。文中說嘉年華的服裝「pesan muchos kilos」（重達好幾公斤），不是很輕。\n❌ (C) 錯誤。ninot 是法雅節的人偶（figura），不是法雅節的女王；「女王」是特內里費嘉年華選出的。\n❌ (D) 錯誤。文中說法雅人偶是諷刺雕塑，代表的是「gente famosa」（名人），不是西班牙的古典人物。\n📚 出處：西語閱讀測驗、文章〈Dos fiestas españolas〉法雅節 ninots 與嘉年華服裝細節"
   },
   {

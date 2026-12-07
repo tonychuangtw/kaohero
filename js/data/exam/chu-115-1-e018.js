@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e018'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "給定以下字元出現的頻率：A: 0.5 B: 0.25 C: 0.15 D: 0.10使用霍夫曼演算法（Huffman's Algorithm）生成編碼，在樹狀結構中，若規定左分支編碼為 0，右分支編碼為 1，請問字元 B 的二進位編碼為何？",
+   "q": "給定以下字元出現的頻率：\nA: 0.5 B: 0.25 C: 0.15 D: 0.10\n使用霍夫曼演算法（Huffman's Algorithm）生成編碼，在樹狀結構中，若規定左分支編碼為 0，右分支編碼為 1，請問字元 B 的二進位編碼為何？",
    "o": [
     "0",
     "10",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e018'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "給定下列 C 函數，請問「fun(1337, 2483)」的執行結果為何？int fun(int a, int b) {if (b == 0) return a;return fun(b, a % b);}",
+   "q": "給定下列 C 函數，請問「fun(1337, 2483)」的執行結果為何？\nint fun(int a, int b) {\n if (b == 0) return a;\n return fun(b, a % b);\n}",
    "o": [
     "7",
     "13",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e018'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "某作業系統採用「最短剩餘時間優先（SRTF，屬於可搶占式（preemptive）之 SJF）」的 CPU 排程演算法，假設有三個行程的到達時間點以及執行所需時間資訊如下：P1：到達 0，CPU 執行=8P2：到達 1，CPU 執行=4P3：到達 2，CPU 執行=2請問 P2 的等待時間（Waiting Time）為何？",
+   "q": "某作業系統採用「最短剩餘時間優先（SRTF，屬於可搶占式（preemptive）之 SJF）」的 CPU 排程演算法，假設有三個行程的到達時間點以及執行所需時間資訊如下：\nP1：到達 0，CPU 執行=8\nP2：到達 1，CPU 執行=4\nP3：到達 2，CPU 執行=2\n請問 P2 的等待時間（Waiting Time）為何？",
    "o": [
     "0",
     "1",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e018'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式語言片段，其輸出結果為何？void processArray(int *arr, int size) {for(int i = 0; i < size; i++) {arr[i] *= 2;}}int main() {int arr[] = {1, 2, 3, 4, 5};processArray(arr + 2, 3);printf(\"%d %d\", arr[1], arr[3]);}",
+   "q": "下列 C 程式語言片段，其輸出結果為何？\nvoid processArray(int *arr, int size) {\n    for(int i = 0; i < size; i++) {\n        arr[i] *= 2;\n    }\n}\nint main() {\n    int arr[] = {1, 2, 3, 4, 5};\n    processArray(arr + 2, 3);\n    printf(\"%d %d\", arr[1], arr[3]);\n}",
    "o": [
     "24",
     "28",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "假設有一個員工資料表 Emp，其中包含一個屬性 ename（員工姓名）。執行以下 SQL 語法後，其查詢結果符合下列那一個條件？SELECT ename FROM Emp WHERE ename LIKE 'S%';",
+   "q": "假設有一個員工資料表 Emp，其中包含一個屬性 ename（員工姓名）。執行以下 SQL 語法後，其查詢結果符合下列那一個條件？\nSELECT ename FROM Emp WHERE ename LIKE 'S%';",
    "o": [
     "名字第二個字母是 S 的員工",
     "名字包含 S 的員工",

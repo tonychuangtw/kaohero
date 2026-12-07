@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Arzt : “Was kann ich für Sie tun?” Patient: ________________",
+   "q": "Arzt : “Was kann ich für Sie tun?”\nPatient: ________________",
    "o": [
     "Es tut mir leid.",
     "Ich habe Kopfschmerzen.",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Im KrankenhausArzt: Zu Hause sollten Sie ein Schmerztagebuch führen. Da schreiben Sie regelmäßig ______ auf.",
+   "q": "Im Krankenhaus\nArzt: Zu Hause sollten Sie ein Schmerztagebuch führen. Da schreiben Sie regelmäßig ______ auf.",
    "o": [
     "Beginn und Länge des Tunwehs",
     "Zutritt und Dauer des Tunwehs",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: Restaurant König, guten Tag. B: Guten Tag. Ich möchte einen Tisch _______ reservieren.",
+   "q": "A: Restaurant König, guten Tag.\nB: Guten Tag. Ich möchte einen Tisch _______ reservieren.",
    "o": [
     "für den Namen Lee",
     "zu 15 Personen",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: Wie oft fährt der Bus nach München ?B: ______",
+   "q": "A: Wie oft fährt der Bus nach München ?\nB: ______",
    "o": [
     "Zu 20 Minuten.",
     "An 20 Minuten.",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Gast: Ein Wasser, bitte!Kellner: Hätten Sie gern das Wasser mit oder ohne _______?",
+   "q": "Gast: Ein Wasser, bitte!\nKellner: Hätten Sie gern das Wasser mit oder ohne _______?",
    "o": [
     "Brennerei",
     "Kohlen",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "„Sie war zweieinhalb Jahre im Ausland.“Welcher der folgenden Sätze sagt sinngemäß das Gleiche?",
+   "q": "„Sie war zweieinhalb Jahre im Ausland.“\nWelcher der folgenden Sätze sagt sinngemäß das Gleiche?",
    "o": [
     "Sie war dreißig Monate im Ausland.",
     "Sie war zweimal ein halbes Jahr im Ausland.",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Kunde: Ich möchte Tabletten kaufen. Da ist die Verpackung. Apotheker: Für diese Tabletten brauchen Sie ein ______. Sie sind verschreibungspflichtig.",
+   "q": "Kunde: Ich möchte Tabletten kaufen. Da ist die Verpackung.\nApotheker: Für diese Tabletten brauchen Sie ein ______. Sie sind verschreibungspflichtig.",
    "o": [
     "Rezept",
     "Abholschein",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Gast: Meinem Freund ist extrem schlecht. Er hat sich schon mehrmals ______ und hat starke Bauchschmerzen.Rezeptionist: Was hat er gegessen?",
+   "q": "Gast: Meinem Freund ist extrem schlecht. Er hat sich schon mehrmals ______ und hat starke Bauchschmerzen.\nRezeptionist: Was hat er gegessen?",
    "o": [
     "ausgeben",
     "übergeben",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Notrufzentrale: Sie sprechen mit dem Notruf, Müller am Apparat. Reiseführer: Mein Freund ist zusammengebrochen. Er ist ______.",
+   "q": "Notrufzentrale: Sie sprechen mit dem Notruf, Müller am Apparat.\nReiseführer: Mein Freund ist zusammengebrochen. Er ist ______.",
    "o": [
     "regsam",
     "munter",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Reiseleiter: Gibt es in Dresden eine________ mit dem Bus? B: Ja.",
+   "q": "Reiseleiter: Gibt es in Dresden eine________ mit dem Bus?\nB: Ja.",
    "o": [
     "Durchgang",
     "Stadtrundfahrt",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "F: Und? Wie gefällt Ihnen die Wohnung? G: Es geht so. Sie ist _________ groß, _________ sie hat keinen Balkon.",
+   "q": "F: Und? Wie gefällt Ihnen die Wohnung?\nG: Es geht so. Sie ist _________ groß, _________ sie hat keinen Balkon.",
    "o": [
     "so ... dass",
     "nicht nur ... sondern auch",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Fahrgast: Entschuldigung. Vor 5 Minunten bin ich ausgestiegen, aber ich habe mein Handy im Zug vergessen. Wie kann ich es finden? Angestellte: Das _________ ist im zweiten Stock.",
+   "q": "Fahrgast: Entschuldigung. Vor 5 Minunten bin ich ausgestiegen, aber ich habe mein Handy im Zug vergessen. Wie kann ich es finden?\nAngestellte: Das _________ ist im zweiten Stock.",
    "o": [
     "Verlustbüro",
     "Fundbüro",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A: Stefan macht zwei Wochen Urlaub in Deutschland. B: „Was?! Das kann er sich doch gar nicht leisten!“Welcher der folgenden Sätze sagt sinngemäß das Gleiche?",
+   "q": "A: Stefan macht zwei Wochen Urlaub in Deutschland.\nB: „Was?! Das kann er sich doch gar nicht leisten!“Welcher der folgenden Sätze sagt sinngemäß das Gleiche?",
    "o": [
     "Dazu ist er viel zu dumm!",
     "Dazu fehlt ihm doch das Geld!",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "„Ich werde oft von Menschen angesprochen.“Welcher der folgenden Sätze sagt sinngemäß das Gleiche?",
+   "q": "„Ich werde oft von Menschen angesprochen.“\nWelcher der folgenden Sätze sagt sinngemäß das Gleiche?",
    "o": [
     "Es gibt Menschen, mit denen ich oft reden möchte.",
     "Es passiert häufig, dass Menschen mit mir reden wollen.",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "„Kann die Lederjacke Regen vertragen?“Was passt zusammen?",
+   "q": "„Kann die Lederjacke Regen vertragen?“\nWas passt zusammen?",
    "o": [
     "165 Euro, glaube ich. Ach nein, 125.",
     "Ja. Sie bekommt keine Flecken davon.",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Am Abfertigungsschalter fragt das Bodenpersonal:„Möchten Sie Ihr Gepäck ______ oder als Handgepäck mit an Bord ______?“",
+   "q": "Am Abfertigungsschalter fragt das Bodenpersonal:\n„Möchten Sie Ihr Gepäck ______ oder als Handgepäck mit an Bord ______?“",
    "o": [
     "zugeben ... bringen",
     "befestigen ... aushändigen",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Im Hotel.Rezeptionist: Was kann ich für Sie tun? Gast: Wir möchten ein anderes Zimmer, denn das Zimmer ______ Zigaretten.",
+   "q": "Im Hotel.\nRezeptionist: Was kann ich für Sie tun?\nGast: Wir möchten ein anderes Zimmer, denn das Zimmer ______ Zigaretten.",
    "o": [
     "raucht zu",
     "smokt für",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "R: Warum kommen Sie so spät? F: ______ eines Unfalls hat es einen langen Stau gegeben.",
+   "q": "R: Warum kommen Sie so spät?\nF: ______ eines Unfalls hat es einen langen Stau gegeben.",
    "o": [
     "Deshalb",
     "Darum",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Mann: Wussten Sie, ______ Sie hier nicht parken dürfen? Frau: Entschuldigung! Das wusste ich nicht. Ich fahre gleich weg.",
+   "q": "Mann: Wussten Sie, ______ Sie hier nicht parken dürfen?\nFrau: Entschuldigung! Das wusste ich nicht. Ich fahre gleich weg.",
    "o": [
     "dass",
     "damit",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "„Legen Sie doch bitte ab.“Welcher der folgenden Sätze sagt sinngemäß das Gleiche?",
+   "q": "„Legen Sie doch bitte ab.“\nWelcher der folgenden Sätze sagt sinngemäß das Gleiche?",
    "o": [
     "Hier können Sie Ihren Stuhl hinlegen.",
     "Hier können Sie Ihre Jacke aufhängen.",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Bemerkungen zu einem Theaterbesuch. Welcher Satz passt nicht zu den drei anderen?",
+   "q": "Bemerkungen zu einem Theaterbesuch.\nWelcher Satz passt nicht zu den drei anderen?",
    "o": [
     "Davon verstehe ich nichts.",
     "Dafür habe ich kein Verständnis.",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Gast: Entschuldigung, gibt es hier ______? Ich möchte ins Internet gehen. Rezeptionist: Ja. Das Passwort steht auf dieser Karte.",
+   "q": "Gast: Entschuldigung, gibt es hier ______? Ich möchte ins Internet gehen.\nRezeptionist: Ja. Das Passwort steht auf dieser Karte.",
    "o": [
     "WAIFEI",
     "WAILAN",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Reiseführer: Gestern Abend hat es geregnet und nachts wurde es dann sehr kalt. Busfahrer: Ja, das stimmt. Jetzt ist es total ______ auf den Straßen.",
+   "q": "Reiseführer: Gestern Abend hat es geregnet und nachts wurde es dann sehr kalt.\nBusfahrer: Ja, das stimmt. Jetzt ist es total ______ auf den Straßen.",
    "o": [
     "glatt",
     "eisnig",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Kunde: Darf ich das Kleid anprobieren? Verkäufer: Ja, da hinten sind die ______.",
+   "q": "Kunde: Darf ich das Kleid anprobieren?\nVerkäufer: Ja, da hinten sind die ______.",
    "o": [
     "Umziehenzimmer",
     "Umkleidekabinen",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Verkäufer: Diese Hose ist schön! Kunde: Aber sie sieht ein bisschen kurz aus. Ich möchte sie ______ nehmen.",
+   "q": "Verkäufer: Diese Hose ist schön!\nKunde: Aber sie sieht ein bisschen kurz aus. Ich möchte sie ______ nehmen.",
    "o": [
     "in anderer Nummer",
     "eine größere Zahl",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "Am FlughafenAngestellte: Es tut mir leid. Ihr Flug wurde ______, denn seit gestern streiken die Piloten.",
+   "q": "Am Flughafen\nAngestellte: Es tut mir leid. Ihr Flug wurde ______, denn seit gestern streiken die Piloten.",
    "o": [
     "verlöscht",
     "gestrichen",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Kunde: 500 Gramm Käse bitte!Verkäufer: Möchten Sie den Käse ______ oder soll ich ihn ______ schneiden?",
+   "q": "Kunde: 500 Gramm Käse bitte!\nVerkäufer: Möchten Sie den Käse ______ oder soll ich ihn ______ schneiden?",
    "o": [
     "auf Portion ... in Blatt",
     "am Stück ... in Scheiben",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "„Das kann fatale Folgen haben.“Welcher der folgenden Sätze sagt sinngemäß das Gleiche?",
+   "q": "„Das kann fatale Folgen haben.“\nWelcher der folgenden Sätze sagt sinngemäß das Gleiche?",
    "o": [
     "Da kann etwas Schlimmes passieren.",
     "Da kommt man zu einem guten Ergebnis.",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "K: Entschuldigung, wann beginnt die nächste ______ durchs Museum? M: Um 11 Uhr.",
+   "q": "K: Entschuldigung, wann beginnt die nächste ______ durchs Museum?\nM: Um 11 Uhr.",
    "o": [
     "Führung",
     "Rundfahrt",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "R: Herr Doktor, ist bei ihm alles in Ordnung?Arzt: Nichts Schlimmes. Er hat gestern zu viel Wein getrunken und jetzt hat er bloß einen ______.",
+   "q": "R: Herr Doktor, ist bei ihm alles in Ordnung?\nArzt: Nichts Schlimmes. Er hat gestern zu viel Wein getrunken und jetzt hat er bloß einen ______.",
    "o": [
     "Kater",
     "Eule",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Kunde: Haben Sie Bier ohne Alkohol? Ober: Ja, wir haben ______ Bier. Hier ist die Getränkekarte.",
+   "q": "Kunde: Haben Sie Bier ohne Alkohol?\nOber: Ja, wir haben ______ Bier. Hier ist die Getränkekarte.",
    "o": [
     "alkoholweges",
     "alkoholohnes",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Kunde: Wo ist das Restaurant König? Verkäufer: Das Restaurant König ist im elften Stock. Da ist ______.",
+   "q": "Kunde: Wo ist das Restaurant König?\nVerkäufer: Das Restaurant König ist im elften Stock. Da ist ______.",
    "o": [
     "die Stromtreppe",
     "der Hochzug",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Kundin: Könnte ich diesen Rock ______? Ich habe ihn gestern bei Ihnen gekauft. Verkäufer: Haben Sie die Quittung dabei?",
+   "q": "Kundin: Könnte ich diesen Rock ______? Ich habe ihn gestern bei Ihnen gekauft.\nVerkäufer: Haben Sie die Quittung dabei?",
    "o": [
     "zurücknehmen",
     "umtauschen",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
     "um die Produktion von CO2"
    ],
    "a": 1,
-   "psg": "Sind 130 Kilometer pro Stunde genug? Anders als in den meisten Industrieländern gibt es in Deutschland bisher kein allgemeines Tempolimit auf Autobahnen. Die neue Regierung könnte das ändern, doch die öffentliche Meinung darüber ist gespalten. Befürworter eines Tempolimits sagen, dass es der Umwelt hilft, wenn man langsamer fährt. Laut Umweltbundesamt werden allein im deutschen Straßenverkehr jedes Jahr mehr als 150 Millionen Tonnen CO2 produziert. Zwei Millionen davon könnte man durch ein Tempolimit von 130 einsparen. Ein weiteres Argument: mehr Sicherheit im Straßenverkehr – bei Autounfällen würden weniger Menschen verletzt oder getötet. Nach Einschätzung des ADAC, der gegen eine generelle Geschwindigkeitsbegrenzung auf Autobahnen ist, kommt es in Ländern mit Tempolimit nicht zu weniger Unfällen. Außerdem ereigneten sich 2020 weniger tödliche Unfälle auf deutschen Autobahnen als auf Landstraßen. Viele Gegner des Tempolimits ärgert das schon: Sie wollen sich nicht vorschreiben lassen, wie schnell sie fahren dürfen. Auf etwa 30 Prozent des Autobahnnetzes gibt es bereits ein Tempolimit.",
+   "psg": "Sind 130 Kilometer pro Stunde genug?\nAnders als in den meisten Industrieländern gibt es in Deutschland bisher kein allgemeines Tempolimit auf Autobahnen. Die neue Regierung könnte das ändern, doch die öffentliche Meinung darüber ist gespalten.\nBefürworter eines Tempolimits sagen, dass es der Umwelt hilft, wenn man langsamer fährt. Laut Umweltbundesamt werden allein im deutschen Straßenverkehr jedes Jahr mehr als 150 Millionen Tonnen CO2 produziert. Zwei Millionen davon könnte man durch ein Tempolimit von 130 einsparen. Ein weiteres Argument: mehr Sicherheit im Straßenverkehr – bei Autounfällen würden weniger Menschen verletzt oder getötet.\nNach Einschätzung des ADAC, der gegen eine generelle Geschwindigkeitsbegrenzung auf Autobahnen ist, kommt es in Ländern mit Tempolimit nicht zu weniger Unfällen. Außerdem ereigneten sich 2020 weniger tödliche Unfälle auf deutschen Autobahnen als auf Landstraßen. Viele Gegner des Tempolimits ärgert das schon: Sie wollen sich nicht vorschreiben lassen, wie schnell sie fahren dürfen. Auf etwa 30 Prozent des Autobahnnetzes gibt es bereits ein Tempolimit.",
    "exp": "✅ (B) 全文先說明德國高速公路目前沒有全面速限、輿論分歧，接著分別列出支持者（環保、減少傷亡）與反對者（ADAC 認為事故不會減少、不願被規定車速）的論點，主旨是正反雙方的論據。\n❌ (A) 文中只說新政府「könnte」（可能）改變現狀，並未說政府「必須」很快通過全面速限。\n❌ (C) 交通死亡事故只是論點之一（安全性），並非全文主題，文章也沒有討論如何預防事故。\n❌ (D) CO2 排放僅是支持者的環保論據，用來支撐速限主張，不是全文主旨。\n📚 出處：德語閱讀測驗：主旨題（Hauptthema）——高速公路速限（Tempolimit）正反論點"
   },
   {
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
     "für ein allgemeines Tempolimit zugunsten des ADAC"
    ],
    "a": 2,
-   "psg": "Sind 130 Kilometer pro Stunde genug? Anders als in den meisten Industrieländern gibt es in Deutschland bisher kein allgemeines Tempolimit auf Autobahnen. Die neue Regierung könnte das ändern, doch die öffentliche Meinung darüber ist gespalten. Befürworter eines Tempolimits sagen, dass es der Umwelt hilft, wenn man langsamer fährt. Laut Umweltbundesamt werden allein im deutschen Straßenverkehr jedes Jahr mehr als 150 Millionen Tonnen CO2 produziert. Zwei Millionen davon könnte man durch ein Tempolimit von 130 einsparen. Ein weiteres Argument: mehr Sicherheit im Straßenverkehr – bei Autounfällen würden weniger Menschen verletzt oder getötet. Nach Einschätzung des ADAC, der gegen eine generelle Geschwindigkeitsbegrenzung auf Autobahnen ist, kommt es in Ländern mit Tempolimit nicht zu weniger Unfällen. Außerdem ereigneten sich 2020 weniger tödliche Unfälle auf deutschen Autobahnen als auf Landstraßen. Viele Gegner des Tempolimits ärgert das schon: Sie wollen sich nicht vorschreiben lassen, wie schnell sie fahren dürfen. Auf etwa 30 Prozent des Autobahnnetzes gibt es bereits ein Tempolimit.",
+   "psg": "Sind 130 Kilometer pro Stunde genug?\nAnders als in den meisten Industrieländern gibt es in Deutschland bisher kein allgemeines Tempolimit auf Autobahnen. Die neue Regierung könnte das ändern, doch die öffentliche Meinung darüber ist gespalten.\nBefürworter eines Tempolimits sagen, dass es der Umwelt hilft, wenn man langsamer fährt. Laut Umweltbundesamt werden allein im deutschen Straßenverkehr jedes Jahr mehr als 150 Millionen Tonnen CO2 produziert. Zwei Millionen davon könnte man durch ein Tempolimit von 130 einsparen. Ein weiteres Argument: mehr Sicherheit im Straßenverkehr – bei Autounfällen würden weniger Menschen verletzt oder getötet.\nNach Einschätzung des ADAC, der gegen eine generelle Geschwindigkeitsbegrenzung auf Autobahnen ist, kommt es in Ländern mit Tempolimit nicht zu weniger Unfällen. Außerdem ereigneten sich 2020 weniger tödliche Unfälle auf deutschen Autobahnen als auf Landstraßen. Viele Gegner des Tempolimits ärgert das schon: Sie wollen sich nicht vorschreiben lassen, wie schnell sie fahren dürfen. Auf etwa 30 Prozent des Autobahnnetzes gibt es bereits ein Tempolimit.",
    "exp": "✅ (C) 文中寫「die öffentliche Meinung darüber ist gespalten」（公眾意見分歧），也就是有人支持、有人反對全面速限。\n❌ (A) 文章沒有說大多數人反對，只提到「viele Gegner」（許多反對者）不願被規定車速，並非「壓倒性多數」。\n❌ (B) 同理，文中沒有說大多數人支持，只說意見分歧。\n❌ (D) ADAC（德國汽車俱樂部）本身反對全面速限，「為了 ADAC 而支持速限」與文意矛盾。\n📚 出處：德語閱讀測驗：細節題——gespalten（分歧）的語意理解"
   },
   {
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
     "seit 2020 einen ADAC wegen des Tempolimits"
    ],
    "a": 0,
-   "psg": "Sind 130 Kilometer pro Stunde genug? Anders als in den meisten Industrieländern gibt es in Deutschland bisher kein allgemeines Tempolimit auf Autobahnen. Die neue Regierung könnte das ändern, doch die öffentliche Meinung darüber ist gespalten. Befürworter eines Tempolimits sagen, dass es der Umwelt hilft, wenn man langsamer fährt. Laut Umweltbundesamt werden allein im deutschen Straßenverkehr jedes Jahr mehr als 150 Millionen Tonnen CO2 produziert. Zwei Millionen davon könnte man durch ein Tempolimit von 130 einsparen. Ein weiteres Argument: mehr Sicherheit im Straßenverkehr – bei Autounfällen würden weniger Menschen verletzt oder getötet. Nach Einschätzung des ADAC, der gegen eine generelle Geschwindigkeitsbegrenzung auf Autobahnen ist, kommt es in Ländern mit Tempolimit nicht zu weniger Unfällen. Außerdem ereigneten sich 2020 weniger tödliche Unfälle auf deutschen Autobahnen als auf Landstraßen. Viele Gegner des Tempolimits ärgert das schon: Sie wollen sich nicht vorschreiben lassen, wie schnell sie fahren dürfen. Auf etwa 30 Prozent des Autobahnnetzes gibt es bereits ein Tempolimit.",
+   "psg": "Sind 130 Kilometer pro Stunde genug?\nAnders als in den meisten Industrieländern gibt es in Deutschland bisher kein allgemeines Tempolimit auf Autobahnen. Die neue Regierung könnte das ändern, doch die öffentliche Meinung darüber ist gespalten.\nBefürworter eines Tempolimits sagen, dass es der Umwelt hilft, wenn man langsamer fährt. Laut Umweltbundesamt werden allein im deutschen Straßenverkehr jedes Jahr mehr als 150 Millionen Tonnen CO2 produziert. Zwei Millionen davon könnte man durch ein Tempolimit von 130 einsparen. Ein weiteres Argument: mehr Sicherheit im Straßenverkehr – bei Autounfällen würden weniger Menschen verletzt oder getötet.\nNach Einschätzung des ADAC, der gegen eine generelle Geschwindigkeitsbegrenzung auf Autobahnen ist, kommt es in Ländern mit Tempolimit nicht zu weniger Unfällen. Außerdem ereigneten sich 2020 weniger tödliche Unfälle auf deutschen Autobahnen als auf Landstraßen. Viele Gegner des Tempolimits ärgert das schon: Sie wollen sich nicht vorschreiben lassen, wie schnell sie fahren dürfen. Auf etwa 30 Prozent des Autobahnnetzes gibt es bereits ein Tempolimit.",
    "exp": "✅ (A) 文末寫「Auf etwa 30 Prozent des Autobahnnetzes gibt es bereits ein Tempolimit」，約三成路段已有速限，但沒有全面速限，即「部分路段有、不是處處都有」。\n❌ (B) 有約 30% 路段已設速限，說「完全沒有速限」不正確；文中說的是沒有「allgemeines」（全面的）速限。\n❌ (C) 2020 年只是用來比較高速公路與鄉道死亡事故數的年份，德國至今沒有全面 130 公里速限。\n❌ (D) ADAC 是既有的汽車俱樂部，不是 2020 年因速限而成立，選項內容與文意無關。\n📚 出處：德語閱讀測驗：細節題——allgemeines Tempolimit 與部分路段速限之區別"
   },
   {
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
     "ADAC"
    ],
    "a": 1,
-   "psg": "Sind 130 Kilometer pro Stunde genug? Anders als in den meisten Industrieländern gibt es in Deutschland bisher kein allgemeines Tempolimit auf Autobahnen. Die neue Regierung könnte das ändern, doch die öffentliche Meinung darüber ist gespalten. Befürworter eines Tempolimits sagen, dass es der Umwelt hilft, wenn man langsamer fährt. Laut Umweltbundesamt werden allein im deutschen Straßenverkehr jedes Jahr mehr als 150 Millionen Tonnen CO2 produziert. Zwei Millionen davon könnte man durch ein Tempolimit von 130 einsparen. Ein weiteres Argument: mehr Sicherheit im Straßenverkehr – bei Autounfällen würden weniger Menschen verletzt oder getötet. Nach Einschätzung des ADAC, der gegen eine generelle Geschwindigkeitsbegrenzung auf Autobahnen ist, kommt es in Ländern mit Tempolimit nicht zu weniger Unfällen. Außerdem ereigneten sich 2020 weniger tödliche Unfälle auf deutschen Autobahnen als auf Landstraßen. Viele Gegner des Tempolimits ärgert das schon: Sie wollen sich nicht vorschreiben lassen, wie schnell sie fahren dürfen. Auf etwa 30 Prozent des Autobahnnetzes gibt es bereits ein Tempolimit.",
+   "psg": "Sind 130 Kilometer pro Stunde genug?\nAnders als in den meisten Industrieländern gibt es in Deutschland bisher kein allgemeines Tempolimit auf Autobahnen. Die neue Regierung könnte das ändern, doch die öffentliche Meinung darüber ist gespalten.\nBefürworter eines Tempolimits sagen, dass es der Umwelt hilft, wenn man langsamer fährt. Laut Umweltbundesamt werden allein im deutschen Straßenverkehr jedes Jahr mehr als 150 Millionen Tonnen CO2 produziert. Zwei Millionen davon könnte man durch ein Tempolimit von 130 einsparen. Ein weiteres Argument: mehr Sicherheit im Straßenverkehr – bei Autounfällen würden weniger Menschen verletzt oder getötet.\nNach Einschätzung des ADAC, der gegen eine generelle Geschwindigkeitsbegrenzung auf Autobahnen ist, kommt es in Ländern mit Tempolimit nicht zu weniger Unfällen. Außerdem ereigneten sich 2020 weniger tödliche Unfälle auf deutschen Autobahnen als auf Landstraßen. Viele Gegner des Tempolimits ärgert das schon: Sie wollen sich nicht vorschreiben lassen, wie schnell sie fahren dürfen. Auf etwa 30 Prozent des Autobahnnetzes gibt es bereits ein Tempolimit.",
    "exp": "✅ (B) 「nach Einschätzung von + 人」是固定用法，意為「依某人的評估／看法」，文中也有「Nach Einschätzung des ADAC」同樣結構；句意為「依支持者的看法，速限也能降低 CO2 排放」。\n❌ (A) Tempolimit（速限）放進去成為「依支持者的速限」，語意不通。\n❌ (C) Gegner（反對者）與後面的 von Befürwortern（支持者）矛盾，且 nach Gegner 結構不成立。\n❌ (D) ADAC 是組織名稱，「nach ADAC von Befürwortern」文法與語意皆不通。\n📚 出處：德語語法：介系詞片語 nach Einschätzung（依……評估）與 nach + 第三格表示依據"
   },
   {
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
     "Laut Statistik"
    ],
    "a": 3,
-   "psg": "Sind 130 Kilometer pro Stunde genug? Anders als in den meisten Industrieländern gibt es in Deutschland bisher kein allgemeines Tempolimit auf Autobahnen. Die neue Regierung könnte das ändern, doch die öffentliche Meinung darüber ist gespalten. Befürworter eines Tempolimits sagen, dass es der Umwelt hilft, wenn man langsamer fährt. Laut Umweltbundesamt werden allein im deutschen Straßenverkehr jedes Jahr mehr als 150 Millionen Tonnen CO2 produziert. Zwei Millionen davon könnte man durch ein Tempolimit von 130 einsparen. Ein weiteres Argument: mehr Sicherheit im Straßenverkehr – bei Autounfällen würden weniger Menschen verletzt oder getötet. Nach Einschätzung des ADAC, der gegen eine generelle Geschwindigkeitsbegrenzung auf Autobahnen ist, kommt es in Ländern mit Tempolimit nicht zu weniger Unfällen. Außerdem ereigneten sich 2020 weniger tödliche Unfälle auf deutschen Autobahnen als auf Landstraßen. Viele Gegner des Tempolimits ärgert das schon: Sie wollen sich nicht vorschreiben lassen, wie schnell sie fahren dürfen. Auf etwa 30 Prozent des Autobahnnetzes gibt es bereits ein Tempolimit.",
+   "psg": "Sind 130 Kilometer pro Stunde genug?\nAnders als in den meisten Industrieländern gibt es in Deutschland bisher kein allgemeines Tempolimit auf Autobahnen. Die neue Regierung könnte das ändern, doch die öffentliche Meinung darüber ist gespalten.\nBefürworter eines Tempolimits sagen, dass es der Umwelt hilft, wenn man langsamer fährt. Laut Umweltbundesamt werden allein im deutschen Straßenverkehr jedes Jahr mehr als 150 Millionen Tonnen CO2 produziert. Zwei Millionen davon könnte man durch ein Tempolimit von 130 einsparen. Ein weiteres Argument: mehr Sicherheit im Straßenverkehr – bei Autounfällen würden weniger Menschen verletzt oder getötet.\nNach Einschätzung des ADAC, der gegen eine generelle Geschwindigkeitsbegrenzung auf Autobahnen ist, kommt es in Ländern mit Tempolimit nicht zu weniger Unfällen. Außerdem ereigneten sich 2020 weniger tödliche Unfälle auf deutschen Autobahnen als auf Landstraßen. Viele Gegner des Tempolimits ärgert das schon: Sie wollen sich nicht vorschreiben lassen, wie schnell sie fahren dürfen. Auf etwa 30 Prozent des Autobahnnetzes gibt es bereits ein Tempolimit.",
    "exp": "✅ (D) 「laut + 名詞」意為「根據……」，常接資料來源，如 Statistik（統計）；句意為「根據統計，每年仍有許多人死於交通事故」。\n❌ (A) Straßenverkehr（道路交通）不是資訊來源，「根據道路交通」語意不通。\n❌ (B) wegen 表示原因「因為」，「因為統計所以有人死亡」邏輯錯誤。\n❌ (C) wegen Straßenverkehr「因為道路交通」語意勉強，且句子要表達的是資訊出處，不是原因；德文也通常說 im Straßenverkehr。\n📚 出處：德語語法：介系詞 laut（根據）與 wegen（因為）之用法區別"
   },
   {
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
     "Vegan ihm eine Frage gestellt hat"
    ],
    "a": 2,
-   "psg": "Burger mit Tofu Christian Kuper liebt Tiere. Er will nicht, dass eines für ihn sterben muss. Deshalb lebt er vegan. „Es war für mich zuerst eine ethische Frage“, erklärt er. „Dann habe ich gemerkt, dass ich mich mit veganem Essen physisch viel besser fühle. Auch extrem viel Arbeit habe ich locker weggesteckt.“ Immer mehr Menschen in Deutschland leben so wie Kuper: Es gibt mehr als eine Million Veganer. Circa acht Millionen Menschen ernähren sich vegetarisch. „Für mich war die Zeit da, eine vegane Fast-Food-Kette in Deutschland zu starten“, sagt der 37-Jährige. Zusammen mit seinem Freund Tobias Rohde hat er deshalb Vincent Vegan gegründet. Zuerst waren Kuper und Rohde in Food Trucks unterwegs. Letztes Jahr im September war dann die Premiere für den ersten Laden im zweiten Stock der Europa Passage im Zentrum von Hamburg. „Vom ersten Tag an haben wir viele Kunden gehabt“, erzählt Kuper. Nur circa zehn Prozent davon sind Veganer. Die anderen 90 Prozent wollen einfach gutes Fast Food essen. Dieses Restaurant bietet auch Pommes, Currywurst und Kebab an, natürlich immer in der veganen Variante. Kuper und Rohde wollen auch in andere Städte expandieren, nach Berlin zum Beispiel. Vielleicht gibt es auch bald im Ausland ihre veganen Burger.",
+   "psg": "Burger mit Tofu Christian Kuper liebt Tiere. Er will nicht, dass eines für ihn sterben muss. Deshalb lebt er vegan. „Es war für mich zuerst eine ethische Frage“, erklärt er. „Dann habe ich gemerkt, dass ich mich mit veganem Essen physisch viel besser fühle. Auch extrem viel Arbeit habe ich locker weggesteckt.“ Immer mehr Menschen in Deutschland leben so wie Kuper: Es gibt mehr als eine Million Veganer. Circa acht Millionen Menschen ernähren sich vegetarisch. „Für mich war die Zeit da, eine vegane Fast-Food-Kette in Deutschland zu starten“, sagt der 37-Jährige. Zusammen mit seinem Freund Tobias Rohde hat er deshalb Vincent Vegan gegründet.\nZuerst waren Kuper und Rohde in Food Trucks unterwegs. Letztes Jahr im September war dann die Premiere für den ersten Laden im zweiten Stock der Europa Passage im Zentrum von Hamburg. „Vom ersten Tag an haben wir viele Kunden gehabt“, erzählt Kuper. Nur circa zehn Prozent davon sind Veganer. Die anderen 90 Prozent wollen einfach gutes Fast Food essen. Dieses Restaurant bietet auch Pommes, Currywurst und Kebab an, natürlich immer in der veganen Variante. Kuper und Rohde wollen auch in andere Städte expandieren, nach Berlin zum Beispiel. Vielleicht gibt es auch bald im Ausland ihre veganen Burger.",
    "exp": "✅ (C) 文中寫「Christian Kuper liebt Tiere. Er will nicht, dass eines für ihn sterben muss」，他不希望有動物為他而死，與選項「不希望動物為他被殺」同義（umbringen＝殺死）。\n❌ (A) 文中沒有提到醫生禁止他吃肉；他是先出於倫理考量，後來才發現身體感覺更好。\n❌ (B) 文中沒有說他覺得肉不好吃，口味不是他吃全素的原因。\n❌ (D) 文中說「Es war für mich zuerst eine ethische Frage」是指對他而言這是倫理問題，不是 Vegan 對他提問，選項曲解原文。\n📚 出處：德語閱讀測驗：因果細節題——weil 子句與全素（vegan）動機"
   },
   {
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
     "gibt es knapp eine Million Vegetarier"
    ],
    "a": 1,
-   "psg": "Burger mit Tofu Christian Kuper liebt Tiere. Er will nicht, dass eines für ihn sterben muss. Deshalb lebt er vegan. „Es war für mich zuerst eine ethische Frage“, erklärt er. „Dann habe ich gemerkt, dass ich mich mit veganem Essen physisch viel besser fühle. Auch extrem viel Arbeit habe ich locker weggesteckt.“ Immer mehr Menschen in Deutschland leben so wie Kuper: Es gibt mehr als eine Million Veganer. Circa acht Millionen Menschen ernähren sich vegetarisch. „Für mich war die Zeit da, eine vegane Fast-Food-Kette in Deutschland zu starten“, sagt der 37-Jährige. Zusammen mit seinem Freund Tobias Rohde hat er deshalb Vincent Vegan gegründet. Zuerst waren Kuper und Rohde in Food Trucks unterwegs. Letztes Jahr im September war dann die Premiere für den ersten Laden im zweiten Stock der Europa Passage im Zentrum von Hamburg. „Vom ersten Tag an haben wir viele Kunden gehabt“, erzählt Kuper. Nur circa zehn Prozent davon sind Veganer. Die anderen 90 Prozent wollen einfach gutes Fast Food essen. Dieses Restaurant bietet auch Pommes, Currywurst und Kebab an, natürlich immer in der veganen Variante. Kuper und Rohde wollen auch in andere Städte expandieren, nach Berlin zum Beispiel. Vielleicht gibt es auch bald im Ausland ihre veganen Burger.",
+   "psg": "Burger mit Tofu Christian Kuper liebt Tiere. Er will nicht, dass eines für ihn sterben muss. Deshalb lebt er vegan. „Es war für mich zuerst eine ethische Frage“, erklärt er. „Dann habe ich gemerkt, dass ich mich mit veganem Essen physisch viel besser fühle. Auch extrem viel Arbeit habe ich locker weggesteckt.“ Immer mehr Menschen in Deutschland leben so wie Kuper: Es gibt mehr als eine Million Veganer. Circa acht Millionen Menschen ernähren sich vegetarisch. „Für mich war die Zeit da, eine vegane Fast-Food-Kette in Deutschland zu starten“, sagt der 37-Jährige. Zusammen mit seinem Freund Tobias Rohde hat er deshalb Vincent Vegan gegründet.\nZuerst waren Kuper und Rohde in Food Trucks unterwegs. Letztes Jahr im September war dann die Premiere für den ersten Laden im zweiten Stock der Europa Passage im Zentrum von Hamburg. „Vom ersten Tag an haben wir viele Kunden gehabt“, erzählt Kuper. Nur circa zehn Prozent davon sind Veganer. Die anderen 90 Prozent wollen einfach gutes Fast Food essen. Dieses Restaurant bietet auch Pommes, Currywurst und Kebab an, natürlich immer in der veganen Variante. Kuper und Rohde wollen auch in andere Städte expandieren, nach Berlin zum Beispiel. Vielleicht gibt es auch bald im Ausland ihre veganen Burger.",
    "exp": "✅ (B) 文中寫「Circa acht Millionen Menschen ernähren sich vegetarisch」，約八百萬人吃素（蛋奶素），即約有八百萬素食者。\n❌ (A) 原文是「mehr als eine Million Veganer」（超過一百萬全素者），knapp 意為「將近、不到」，與「超過」相反。\n❌ (C) 90% 是指 Vincent Vegan 的顧客中非全素者的比例，不是德國人口中素食者的比例。\n❌ (D) 素食者約八百萬，不是將近一百萬；一百萬是全素者的數字，且原文是「超過」。\n📚 出處：德語閱讀測驗：數字細節題——Veganer（全素者）與 Vegetarier（素食者）、knapp 與 mehr als 之區別"
   },
   {
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
     "ist in Hamburg"
    ],
    "a": 3,
-   "psg": "Burger mit Tofu Christian Kuper liebt Tiere. Er will nicht, dass eines für ihn sterben muss. Deshalb lebt er vegan. „Es war für mich zuerst eine ethische Frage“, erklärt er. „Dann habe ich gemerkt, dass ich mich mit veganem Essen physisch viel besser fühle. Auch extrem viel Arbeit habe ich locker weggesteckt.“ Immer mehr Menschen in Deutschland leben so wie Kuper: Es gibt mehr als eine Million Veganer. Circa acht Millionen Menschen ernähren sich vegetarisch. „Für mich war die Zeit da, eine vegane Fast-Food-Kette in Deutschland zu starten“, sagt der 37-Jährige. Zusammen mit seinem Freund Tobias Rohde hat er deshalb Vincent Vegan gegründet. Zuerst waren Kuper und Rohde in Food Trucks unterwegs. Letztes Jahr im September war dann die Premiere für den ersten Laden im zweiten Stock der Europa Passage im Zentrum von Hamburg. „Vom ersten Tag an haben wir viele Kunden gehabt“, erzählt Kuper. Nur circa zehn Prozent davon sind Veganer. Die anderen 90 Prozent wollen einfach gutes Fast Food essen. Dieses Restaurant bietet auch Pommes, Currywurst und Kebab an, natürlich immer in der veganen Variante. Kuper und Rohde wollen auch in andere Städte expandieren, nach Berlin zum Beispiel. Vielleicht gibt es auch bald im Ausland ihre veganen Burger.",
+   "psg": "Burger mit Tofu Christian Kuper liebt Tiere. Er will nicht, dass eines für ihn sterben muss. Deshalb lebt er vegan. „Es war für mich zuerst eine ethische Frage“, erklärt er. „Dann habe ich gemerkt, dass ich mich mit veganem Essen physisch viel besser fühle. Auch extrem viel Arbeit habe ich locker weggesteckt.“ Immer mehr Menschen in Deutschland leben so wie Kuper: Es gibt mehr als eine Million Veganer. Circa acht Millionen Menschen ernähren sich vegetarisch. „Für mich war die Zeit da, eine vegane Fast-Food-Kette in Deutschland zu starten“, sagt der 37-Jährige. Zusammen mit seinem Freund Tobias Rohde hat er deshalb Vincent Vegan gegründet.\nZuerst waren Kuper und Rohde in Food Trucks unterwegs. Letztes Jahr im September war dann die Premiere für den ersten Laden im zweiten Stock der Europa Passage im Zentrum von Hamburg. „Vom ersten Tag an haben wir viele Kunden gehabt“, erzählt Kuper. Nur circa zehn Prozent davon sind Veganer. Die anderen 90 Prozent wollen einfach gutes Fast Food essen. Dieses Restaurant bietet auch Pommes, Currywurst und Kebab an, natürlich immer in der veganen Variante. Kuper und Rohde wollen auch in andere Städte expandieren, nach Berlin zum Beispiel. Vielleicht gibt es auch bald im Ausland ihre veganen Burger.",
    "exp": "✅ (D) 文中寫第一家店位於「im zweiten Stock der Europa Passage im Zentrum von Hamburg」，在漢堡市中心。\n❌ (A) 開店前兩人是以餐車（Food Trucks）營業，「店裡有餐車在外面跑」曲解原文。\n❌ (B) Premiere 在文中指「首次開幕」，不是地點名稱。\n❌ (C) 國外展店只是未來可能（Vielleicht … im Ausland），第一家店在德國漢堡。\n📚 出處：德語閱讀測驗：地點細節題——Premiere（首次亮相）的語意"
   },
   {
@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
     "gibt es keine Kartoffelgerichte"
    ],
    "a": 2,
-   "psg": "Burger mit Tofu Christian Kuper liebt Tiere. Er will nicht, dass eines für ihn sterben muss. Deshalb lebt er vegan. „Es war für mich zuerst eine ethische Frage“, erklärt er. „Dann habe ich gemerkt, dass ich mich mit veganem Essen physisch viel besser fühle. Auch extrem viel Arbeit habe ich locker weggesteckt.“ Immer mehr Menschen in Deutschland leben so wie Kuper: Es gibt mehr als eine Million Veganer. Circa acht Millionen Menschen ernähren sich vegetarisch. „Für mich war die Zeit da, eine vegane Fast-Food-Kette in Deutschland zu starten“, sagt der 37-Jährige. Zusammen mit seinem Freund Tobias Rohde hat er deshalb Vincent Vegan gegründet. Zuerst waren Kuper und Rohde in Food Trucks unterwegs. Letztes Jahr im September war dann die Premiere für den ersten Laden im zweiten Stock der Europa Passage im Zentrum von Hamburg. „Vom ersten Tag an haben wir viele Kunden gehabt“, erzählt Kuper. Nur circa zehn Prozent davon sind Veganer. Die anderen 90 Prozent wollen einfach gutes Fast Food essen. Dieses Restaurant bietet auch Pommes, Currywurst und Kebab an, natürlich immer in der veganen Variante. Kuper und Rohde wollen auch in andere Städte expandieren, nach Berlin zum Beispiel. Vielleicht gibt es auch bald im Ausland ihre veganen Burger.",
+   "psg": "Burger mit Tofu Christian Kuper liebt Tiere. Er will nicht, dass eines für ihn sterben muss. Deshalb lebt er vegan. „Es war für mich zuerst eine ethische Frage“, erklärt er. „Dann habe ich gemerkt, dass ich mich mit veganem Essen physisch viel besser fühle. Auch extrem viel Arbeit habe ich locker weggesteckt.“ Immer mehr Menschen in Deutschland leben so wie Kuper: Es gibt mehr als eine Million Veganer. Circa acht Millionen Menschen ernähren sich vegetarisch. „Für mich war die Zeit da, eine vegane Fast-Food-Kette in Deutschland zu starten“, sagt der 37-Jährige. Zusammen mit seinem Freund Tobias Rohde hat er deshalb Vincent Vegan gegründet.\nZuerst waren Kuper und Rohde in Food Trucks unterwegs. Letztes Jahr im September war dann die Premiere für den ersten Laden im zweiten Stock der Europa Passage im Zentrum von Hamburg. „Vom ersten Tag an haben wir viele Kunden gehabt“, erzählt Kuper. Nur circa zehn Prozent davon sind Veganer. Die anderen 90 Prozent wollen einfach gutes Fast Food essen. Dieses Restaurant bietet auch Pommes, Currywurst und Kebab an, natürlich immer in der veganen Variante. Kuper und Rohde wollen auch in andere Städte expandieren, nach Berlin zum Beispiel. Vielleicht gibt es auch bald im Ausland ihre veganen Burger.",
    "exp": "✅ (C) 文中寫店裡也供應「Pommes, Currywurst und Kebab … natürlich immer in der veganen Variante」，所以有全素版的咖哩香腸。\n❌ (A) 除了漢堡還有薯條、咖哩香腸、烤肉捲餅，不是只有漢堡。\n❌ (B) 所有餐點都是全素版本，沒有含肉的料理。\n❌ (D) Pommes（薯條）就是馬鈴薯料理，說沒有馬鈴薯料理錯誤。\n📚 出處：德語閱讀測驗：細節題——vegane Variante（全素版本）與菜單內容"
   },
   {
@@ -1143,7 +1143,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
     "sind überwiegend Veganer"
    ],
    "a": 2,
-   "psg": "Burger mit Tofu Christian Kuper liebt Tiere. Er will nicht, dass eines für ihn sterben muss. Deshalb lebt er vegan. „Es war für mich zuerst eine ethische Frage“, erklärt er. „Dann habe ich gemerkt, dass ich mich mit veganem Essen physisch viel besser fühle. Auch extrem viel Arbeit habe ich locker weggesteckt.“ Immer mehr Menschen in Deutschland leben so wie Kuper: Es gibt mehr als eine Million Veganer. Circa acht Millionen Menschen ernähren sich vegetarisch. „Für mich war die Zeit da, eine vegane Fast-Food-Kette in Deutschland zu starten“, sagt der 37-Jährige. Zusammen mit seinem Freund Tobias Rohde hat er deshalb Vincent Vegan gegründet. Zuerst waren Kuper und Rohde in Food Trucks unterwegs. Letztes Jahr im September war dann die Premiere für den ersten Laden im zweiten Stock der Europa Passage im Zentrum von Hamburg. „Vom ersten Tag an haben wir viele Kunden gehabt“, erzählt Kuper. Nur circa zehn Prozent davon sind Veganer. Die anderen 90 Prozent wollen einfach gutes Fast Food essen. Dieses Restaurant bietet auch Pommes, Currywurst und Kebab an, natürlich immer in der veganen Variante. Kuper und Rohde wollen auch in andere Städte expandieren, nach Berlin zum Beispiel. Vielleicht gibt es auch bald im Ausland ihre veganen Burger.",
+   "psg": "Burger mit Tofu Christian Kuper liebt Tiere. Er will nicht, dass eines für ihn sterben muss. Deshalb lebt er vegan. „Es war für mich zuerst eine ethische Frage“, erklärt er. „Dann habe ich gemerkt, dass ich mich mit veganem Essen physisch viel besser fühle. Auch extrem viel Arbeit habe ich locker weggesteckt.“ Immer mehr Menschen in Deutschland leben so wie Kuper: Es gibt mehr als eine Million Veganer. Circa acht Millionen Menschen ernähren sich vegetarisch. „Für mich war die Zeit da, eine vegane Fast-Food-Kette in Deutschland zu starten“, sagt der 37-Jährige. Zusammen mit seinem Freund Tobias Rohde hat er deshalb Vincent Vegan gegründet.\nZuerst waren Kuper und Rohde in Food Trucks unterwegs. Letztes Jahr im September war dann die Premiere für den ersten Laden im zweiten Stock der Europa Passage im Zentrum von Hamburg. „Vom ersten Tag an haben wir viele Kunden gehabt“, erzählt Kuper. Nur circa zehn Prozent davon sind Veganer. Die anderen 90 Prozent wollen einfach gutes Fast Food essen. Dieses Restaurant bietet auch Pommes, Currywurst und Kebab an, natürlich immer in der veganen Variante. Kuper und Rohde wollen auch in andere Städte expandieren, nach Berlin zum Beispiel. Vielleicht gibt es auch bald im Ausland ihre veganen Burger.",
    "exp": "✅ (C) 文中寫顧客只有約 10% 是全素者，其餘 90% 只是想吃好吃的速食，所以顧客主要是平常也吃肉的人。\n❌ (A) 只有約一成是全素者，不是全部。\n❌ (B) 文中說另外 90% 只想吃好的速食，並未限定為素食者，「只有全素者與素食者」不符。\n❌ (D) überwiegend 意為「大部分」，全素者只占約 10%，不是多數。\n📚 出處：德語閱讀測驗：推論題——比例資訊與 überwiegend（大多數）之語意"
   }
  ]

@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p026'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "以下排序演算法（sorting algorithm）中，何者會產生下述的過程？未排序的狀態：5, 3, 1, 7, 2第一次交換後：3, 5, 1, 7, 2第二次交換後：3, 1, 5, 7, 2第三次交換後：3, 1, 5, 2, 7第四次交換後：1, 3, 5, 2, 7第五次交換後：1, 3, 2, 5, 7第六次交換後：1, 2, 3, 5, 7",
+   "q": "以下排序演算法（sorting algorithm）中，何者會產生下述的過程？\n未排序的狀態：5, 3, 1, 7, 2\n第一次交換後：3, 5, 1, 7, 2\n第二次交換後：3, 1, 5, 7, 2\n第三次交換後：3, 1, 5, 2, 7\n第四次交換後：1, 3, 5, 2, 7\n第五次交換後：1, 3, 2, 5, 7\n第六次交換後：1, 2, 3, 5, 7",
    "o": [
     "氣泡排序法（bubble sort）",
     "合倂排序法（merge sort）",
@@ -304,7 +304,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p026'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "已知 C 程式如下，下列敘述何者正確？#include <stdio.h>#include <iostream>main(){int i, j;int a[2][3]={{11, 12, 13}, {21, 22, 23}};for(i=0; i<=1; i++){for(j=0; j<=2; j++){printf(''%d '', a[i][j]);}}system(''PAUSE'');}",
+   "q": "已知 C 程式如下，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nmain()\n{\n  int i, j;\n  int a[2][3]={{11, 12, 13}, {21, 22, 23}};\n  for(i=0; i<=1; i++)\n  {\n    for(j=0; j<=2; j++)\n    {\n         printf(''%d '', a[i][j]);\n    }\n  }\n  system(''PAUSE'');\n}",
    "o": [
     "執行後輸出 11 12 13 21 22 23",
     "執行後輸出 11 21 12 22 13 23",
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p026'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "int y,m,d;scanf(''%d%d'',&y,&m);switch (m){case 1: case 3: case 5: case 7: case 8: case 10: case 12:d=31;break;case 4: case 6: case 9: case 11:d=30;break;case 2:if (y%400==0 || (y%4==0 && y%100!=0))d=29;elsed=28;break;}上述 C 程式碼中，若輸入 100 與 2，則：",
+   "q": "int y,m,d;\n scanf(''%d%d'',&y,&m);\n switch (m)\n {\n   case 1: case 3: case 5: case 7: case 8: case 10: case 12:\n      d=31;\n      break;\n   case 4: case 6: case 9: case 11:\n      d=30;\n      break;\n   case 2:\n      if (y%400==0 || (y%4==0 && y%100!=0))\n       d=29;\n      else\n       d=28;\n      break;\n }\n上述 C 程式碼中，若輸入 100 與 2，則：",
    "o": [
     "d=28",
     "d=29",
@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p026'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列的 Java 語言程式執行後輸出為何？import java.lang.*;import java.util.EnumSet; enum Tshirt{S(''S'', 10, 3),M(''M'', 20, 2),XXL(''XXL'', 30, 1),XL(''XL'', 40, 1),L(''L'', 50, 1);private String size;private int price;private int num;Tshirt(String size, int price, int num){this.size=size;this.price=price;this.num=num;}public int getPrice(){ return price; }public int getNum(){ return num; }}class test{public static void main (String[] argv){int total=0;for(Tshirt t : EnumSet.range(Tshirt.M, Tshirt.L)) total+=t.getNum()*t.getPrice();System.out.println(total);}}",
+   "q": "下列的 Java 語言程式執行後輸出為何？\nimport java.lang.*;\nimport java.util.EnumSet;\nenum Tshirt\n{\n    S(''S'', 10, 3),\n    M(''M'', 20, 2),\n    XXL(''XXL'', 30, 1),\n    XL(''XL'', 40, 1),\n    L(''L'', 50, 1);\n    private String size;\n    private int price;\n    private int num;\n    Tshirt(String size, int price, int num)\n    {\n           this.size=size;\n           this.price=price;\n           this.num=num;\n    }\n    public int getPrice(){ return price; }\n    public int getNum(){ return num; }\n}\nclass test\n{\n    public static void main (String[] argv)\n    {\n           int total=0;\n           for(Tshirt t : EnumSet.range(Tshirt.M, Tshirt.L)) total+=t.getNum()*t.getPrice();\n           System.out.println(total);\n    }\n}",
    "o": [
     "190",
     "160",
@@ -403,7 +403,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p026'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列的 C++語言程式執行後輸出為何？#include <iostream>using namespace std;void fun1(int x, int y){int temp;temp=x;x=y;y=temp;}void fun2(int &x, int &y){int temp;temp=x;x=y;y=temp;}int main(){int a=2, b=4;int c=2, d=4;fun1(a, b);fun2(c, d);cout<<a<<'' ''<<b<<'' ''<<c<<'' ''<<d;}",
+   "q": "下列的 C++語言程式執行後輸出為何？\n#include <iostream>\nusing namespace std;\nvoid fun1(int x, int y)\n{\n    int temp;\n    temp=x;\n    x=y;\n    y=temp;\n}\nvoid fun2(int &x, int &y)\n{\n    int temp;\n    temp=x;\n    x=y;\n    y=temp;\n}\nint main()\n{\n    int a=2, b=4;\n    int c=2, d=4;\n    fun1(a, b);\n    fun2(c, d);\n    cout<<a<<'' ''<<b<<'' ''<<c<<'' ''<<d;\n}",
    "o": [
     "2 4 2 4",
     "2 4 4 2",

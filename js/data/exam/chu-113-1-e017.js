@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['chu-113-1-e017'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "設隨機變數 X 與 Y 為獨立變數，則下列何者為正確？（令 E(X)、E(Y) 分別為 X 與 Y 的期望值，VAR(X)、VAR(Y) 分別為 X 與 Y 的變異數）",
+   "q": "設隨機變數 X 與 Y 為獨立變數，則下列何者為正確？\n（令 E(X)、E(Y) 分別為 X 與 Y 的期望值，VAR(X)、VAR(Y) 分別為 X 與 Y 的變異數）",
    "o": [
     "E(Y/X) = E(X)/E(Y)",
     "E(X|Y) = E(Y|X)",

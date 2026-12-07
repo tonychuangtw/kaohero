@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb019'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "假設有以下程式片段，在副程式呼叫中，若以位址傳遞（Call by Address）的方法來傳遞參數，請問 print(C)指令執行結果 C 值為多少？sub(W, X, Y, Z)；beginX=W+W；Z=Y-W；end；…A=6； B=7； C=8；call sub(A, A, A+B, C)；print(C)；",
+   "q": "假設有以下程式片段，在副程式呼叫中，若以位址傳遞（Call by Address）的方法來傳遞參數，請問 print(C)指令執行結果 C 值為多少？\nsub(W, X, Y, Z)；\nbegin\n  X=W+W；\n  Z=Y-W；\nend；\n…\nA=6； B=7； C=8；\ncall sub(A, A, A+B, C)；\nprint(C)；",
    "o": [
     "7",
     "1",

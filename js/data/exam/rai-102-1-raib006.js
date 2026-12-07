@@ -336,7 +336,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式執行後，m3 之值為何？C 程式語言之程式片段int ml=11, m2, m3=1;for ( m2=m3; m1 >=m2; ml--){m1 = m1 – m2;m3 = m1 + m3;m1 = m1 - 1;}",
+   "q": "下列 C 程式執行後，m3 之值為何？\n          C 程式語言之程式片段\nint ml=11, m2, m3=1;\nfor ( m2=m3; m1 >=m2; ml--){\n   m1 = m1 – m2;\n   m3 = m1 + m3;\n   m1 = m1 - 1;\n}",
    "o": [
     "21",
     "22",
@@ -377,7 +377,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "有關下列 C 語言程式片段的敘述，何者正確？int x =1;float y = 2.5;x = x + y;",
+   "q": "有關下列 C 語言程式片段的敘述，何者正確？\nint x =1;\nfloat y = 2.5;\nx = x + y;",
    "o": [
     "該程式片段完全符合 C 語言的資料型態規定，無需編譯程式（compiler）進行資料型態強制轉換（coercion）",
     "編譯程式必須對該程式片段進行 1 次資料型態強制轉換後，以完成編譯",
@@ -390,7 +390,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關執行下列 C 語言程式片段後的敘述，何者正確？int A[3] = {0, 0, 0};int x = 1;A[x++] = --x;",
+   "q": "有關執行下列 C 語言程式片段後的敘述，何者正確？\nint A[3] = {0, 0, 0};\nint x = 1;\nA[x++] = --x;",
    "o": [
     "執行後，A[0] = 0",
     "執行後，A[1] = 0",
@@ -406,7 +406,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "有關下列 C 語言程式的敘述，何者正確？#include <stdio.h>main() {int S = 0, i;for( i = 1; i < 10; i++) S +=i; printf(“%d\\n”, S);}",
+   "q": "有關下列 C 語言程式的敘述，何者正確？\n#include <stdio.h>\nmain() {\n    int S = 0, i;\n    for( i = 1; i < 10; i++) S +=i;\n    printf(“%d\\n”, S);\n}",
    "o": [
     "for 迴圈未使用大括號({})，因此不算是結構化程式",
     "for 迴圈執行結束時，變數 i 的值為 10",
@@ -434,7 +434,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C 程式語言撰寫之程式執行後產生之輸出為何？#include <stdio.h>void swap(int *lhs, int *rhs){int *tmp;tmp = lhs;lhs = rhs;rhs = tmp;}int main() {int a = 10, b = 20;swap(&a, &b);printf(“%d %d”, a, b);return 0;}",
+   "q": "下列以 C 程式語言撰寫之程式執行後產生之輸出為何？\n#include <stdio.h>\nvoid swap(int *lhs, int *rhs){\n   int *tmp;\n   tmp = lhs;\n   lhs = rhs;\n   rhs = tmp;\n}\nint main() {\n   int a = 10, b = 20;\n   swap(&a, &b);\n   printf(“%d %d”, a, b);\n   return 0;\n}",
    "o": [
     "10 20",
     "20 10",

@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c019'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列程式片段執行完後，變數 result 的值為何？int a = 10, result =20; while (--a > 5) {result--;}",
+   "q": "下列程式片段執行完後，變數 result 的值為何？\nint a = 10, result =20; while (--a > 5) {result--;}",
    "o": [
     "14",
     "15",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c019'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "根據下列的程式碼，請問輸出結果為何？#include <iostream>using namespace std;int MyFunction(int n){if (n==1) {return (2);} else {return (n+MyFunction(n-1));}}int main(){printf(\"Ans=%d\", MyFunction(5) );return 0;}",
+   "q": "根據下列的程式碼，請問輸出結果為何？\n#include <iostream>\nusing namespace std;\nint MyFunction(int n)\n{\n   if (n==1) {\n     return (2);\n   } else {\n     return (n+MyFunction(n-1));\n   }\n}\nint main()\n{\n  printf(\"Ans=%d\", MyFunction(5) );\n  return 0;\n}",
    "o": [
     "Ans=13",
     "Ans=14",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c019'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "根據下列的程式碼，請問輸出結果為何？#include <iostream>using namespace std;int main(){int A[2][2]={{1,2},{3,4}};int B[2][2]={{5,6},{7,8}};printf(\"Ans=%d\", A[1][1]+B[1][1]);return 0;}",
+   "q": "根據下列的程式碼，請問輸出結果為何？\n#include <iostream>\nusing namespace std;\nint main()\n{\n     int A[2][2]={{1,2},{3,4}};\n     int B[2][2]={{5,6},{7,8}};\n  printf(\"Ans=%d\", A[1][1]+B[1][1]);\n  return 0;\n}",
    "o": [
     "Ans=8",
     "Ans=12",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c019'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "根據下列的程式碼，請問輸出結果為何？#include <iostream>using namespace std;int main(){int a=2;int b=20;int x=1;while (x<5) {if (x<=3) {a=a+x;} else {b=b-x;}x=x+1;}printf(\"Ans=%d\", a+b);return 0;}",
+   "q": "根據下列的程式碼，請問輸出結果為何？\n#include <iostream>\nusing namespace std;\nint main()\n{\n   int a=2;\n   int b=20;\n   int x=1;\n   while (x<5) {\n     if (x<=3) {\n          a=a+x;\n     } else {\n         b=b-x;\n     }\n     x=x+1;\n   }\n   printf(\"Ans=%d\", a+b);\n   return 0;\n}",
    "o": [
     "Ans=20",
     "Ans=22",

@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 文中驢子遇到飢餓的狼，發抖是因預感即將遭遇不測（被狼吃掉），故選「因為牠預感到接下來會發生什麼」。\n❌ (A) 文中驢子後來才提到腳上有刺，起初的顫抖並非因踩到刺。\n❌ (B) 文中未提及天氣寒冷。\n❌ (C) 發抖的是驢子，文中未說牠餓，狼才是飢餓的。\n📚 出處：閱讀測驗文本《Der Esel und der Wolf》內容理解",
-   "psg": "Leseverstehen（閱讀測驗） Der Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
+   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
   },
   {
    "n": 72,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 驢子告訴狼腳上有刺，是要「訴諸、喚起」狼的同情心（an sein Mitleid appellieren），以求脫身。\n❌ (A) zu seinem Mitleid sprechen 不是正確搭配，語意也不通。\n❌ (B) appellieren 為不及物動詞，須接 an + 第四格，von seinem Mitleid appellieren 介系詞錯誤。\n❌ (C) Mitleid aufregen 不是正確搭配，無法表達「喚起同情」。\n📚 出處：德語語法：appellieren an + Akk.（訴諸於……）",
-   "psg": "Leseverstehen（閱讀測驗） Der Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
+   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
   },
   {
    "n": 73,
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 狼表面遵守承諾替驢子拔刺，實際上卻趁機把驢子吃掉，故「就字面上是守了諾，實際上卻沒有」。\n❌ (A) 驢子最後被吃掉，並非安然無恙地繼續生活。\n❌ (B) 狼拔刺是為了吃牠，並非因守諾而使牠免於痛苦，敘述顛倒。\n❌ (D) 「眼中釘」的理解雖有趣，但並非原文情節所表達的守諾問題。\n📚 出處：閱讀測驗文本《Der Esel und der Wolf》寓意理解",
-   "psg": "Leseverstehen（閱讀測驗） Der Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
+   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
   },
   {
    "n": 74,
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 狼本來就因飢餓而欲吃驢子，驢子腳上是否有刺與狼的食慾無關，故若無刺狼仍會吃掉牠。\n❌ (A) 文中並無「無刺的驢子不好吃」之說。\n❌ (C) 狼不會為了問這種問題而放過獵物。\n❌ (D) 狼是掠食者，不會因此產生同情心。\n📚 出處：閱讀測驗文本《Der Esel und der Wolf》寓意延伸推論",
-   "psg": "Leseverstehen（閱讀測驗） Der Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
+   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
   },
   {
    "n": 75,
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 寓言寓意在於驢子不該向天敵狼祈求同情，而應更加提防，說明對掠食者懷抱惻隱之望是天真之舉。\n❌ (A) 驢子是草食動物並非掠食者，且無論如何都難敵狼。\n❌ (B) 狼是否為掠食者與其是否飢餓無關。\n❌ (D) 狼不會因驢子腳無刺就迴避牠。\n📚 出處：閱讀測驗文本《Der Esel und der Wolf》寓意理解",
-   "psg": "Leseverstehen（閱讀測驗） Der Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
+   "psg": "Leseverstehen（閱讀測驗）\nDer Esel und der Wolf Ein Esel begegnete einem hungrigen Wolf. Habe Mitleid mit mir!“, sagte der zitternde Esel. Ich bin ein armes, krankes Tier. Ich habe mir einen Dorn in den Fuß getreten.“ Du tust mir wirklich leid“, sagte der Wolf, „ich will dir gern helfen und dich von deinen Schmerzen befreien.“ Als der Wolf das gesagt hatte, zerriss er den Esel und fraß ihn."
   },
   {
    "n": 76,
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 文本主題為氣候變遷、溫室效應等，屬生態環境問題，故選「這是有關生態問題的短文」。\n❌ (A) 氣候變遷並非好事，也不會因此不需空調。\n❌ (B) 溫室氣體對人類並非有益，也與油氣價格無關。\n❌ (D) 全球暖化源於人類活動過多（如開車多、畜牧多），而非「太少」，敘述相反。\n📚 出處：閱讀測驗文本《Der Klimawandel》主旨理解",
-   "psg": "Der klimawandel Der momentane Klimawandel ist die Erwärmung unserer Erde. Fachleute sagen dazu auch globale Erderwärmung. Sie wird ausgelöst durch die sogenannten Treibhausgase. Das sind unter anderem die Abgase der Fahrzeuge auf unseren Straßen und der Fabriken, die schädliches Kohlendioxid (CO2) ausstoßen, aber auch Gase wie das Methan (甲烷) . Hauptverursacher sind hier vor allem Rinder und Kühe, die dieses Treibhausgas ständig und in großen Mengen produzieren. Durch den Klimawandel verändert sich auch unsere Umwelt. Aufgrund der Erwärmung kommt es dazu, dass die Erdpole schmelzen, was wiederum zu einem Anstieg des Meeresspiegels führt. Dadurch werden tiefer liegende Gebiete überschwemmt und die Menschen und Tiere, die dort leben, müssen ihre Heimat verlassen."
+   "psg": "Der klimawandel Der momentane Klimawandel ist die Erwärmung unserer Erde. Fachleute sagen dazu auch globale Erderwärmung. Sie wird ausgelöst durch die sogenannten Treibhausgase. Das sind unter anderem die Abgase der Fahrzeuge auf unseren Straßen und der Fabriken, die schädliches Kohlendioxid (CO2) ausstoßen, aber auch Gase wie das Methan (甲烷) . Hauptverursacher sind hier vor allem Rinder und Kühe, die dieses Treibhausgas ständig und in großen Mengen produzieren.\nDurch den Klimawandel verändert sich auch unsere Umwelt. Aufgrund der Erwärmung kommt es dazu, dass die Erdpole schmelzen, was wiederum zu einem Anstieg des Meeresspiegels führt. Dadurch werden tiefer liegende Gebiete überschwemmt und die Menschen und Tiere, die dort leben, müssen ihre Heimat verlassen."
   },
   {
    "n": 77,
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 文中將暖化歸因於人類一味信奉科技進步、過度開發，導致溫室效應加劇，使地球兩極融化。\n❌ (A) 觀光客到極地旅遊並非文中所述原因。\n❌ (B) 此處 Poles 指地球兩極，非波蘭，選項理解錯誤。\n❌ (D) 冷戰結束與極地融化無關。\n📚 出處：閱讀測驗文本《Der Klimawandel》因果理解",
-   "psg": "Der klimawandel Der momentane Klimawandel ist die Erwärmung unserer Erde. Fachleute sagen dazu auch globale Erderwärmung. Sie wird ausgelöst durch die sogenannten Treibhausgase. Das sind unter anderem die Abgase der Fahrzeuge auf unseren Straßen und der Fabriken, die schädliches Kohlendioxid (CO2) ausstoßen, aber auch Gase wie das Methan (甲烷) . Hauptverursacher sind hier vor allem Rinder und Kühe, die dieses Treibhausgas ständig und in großen Mengen produzieren. Durch den Klimawandel verändert sich auch unsere Umwelt. Aufgrund der Erwärmung kommt es dazu, dass die Erdpole schmelzen, was wiederum zu einem Anstieg des Meeresspiegels führt. Dadurch werden tiefer liegende Gebiete überschwemmt und die Menschen und Tiere, die dort leben, müssen ihre Heimat verlassen."
+   "psg": "Der klimawandel Der momentane Klimawandel ist die Erwärmung unserer Erde. Fachleute sagen dazu auch globale Erderwärmung. Sie wird ausgelöst durch die sogenannten Treibhausgase. Das sind unter anderem die Abgase der Fahrzeuge auf unseren Straßen und der Fabriken, die schädliches Kohlendioxid (CO2) ausstoßen, aber auch Gase wie das Methan (甲烷) . Hauptverursacher sind hier vor allem Rinder und Kühe, die dieses Treibhausgas ständig und in großen Mengen produzieren.\nDurch den Klimawandel verändert sich auch unsere Umwelt. Aufgrund der Erwärmung kommt es dazu, dass die Erdpole schmelzen, was wiederum zu einem Anstieg des Meeresspiegels führt. Dadurch werden tiefer liegende Gebiete überschwemmt und die Menschen und Tiere, die dort leben, müssen ihre Heimat verlassen."
   },
   {
    "n": 78,
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 此句稱「全球暖化能達成經濟全球化」，兩者並無因果關係，屬錯誤敘述，故為本題應選者。\n❌ (A) 少吃牛肉能減少溫室氣體排放，屬正確環保觀念。\n❌ (C) 車輛與工廠廢氣造成溫室效應，說法正確。\n❌ (D) 過量二氧化碳有害空氣，說法正確。\n📚 出處：閱讀測驗文本《Der Klimawandel》觀念判斷",
-   "psg": "Der klimawandel Der momentane Klimawandel ist die Erwärmung unserer Erde. Fachleute sagen dazu auch globale Erderwärmung. Sie wird ausgelöst durch die sogenannten Treibhausgase. Das sind unter anderem die Abgase der Fahrzeuge auf unseren Straßen und der Fabriken, die schädliches Kohlendioxid (CO2) ausstoßen, aber auch Gase wie das Methan (甲烷) . Hauptverursacher sind hier vor allem Rinder und Kühe, die dieses Treibhausgas ständig und in großen Mengen produzieren. Durch den Klimawandel verändert sich auch unsere Umwelt. Aufgrund der Erwärmung kommt es dazu, dass die Erdpole schmelzen, was wiederum zu einem Anstieg des Meeresspiegels führt. Dadurch werden tiefer liegende Gebiete überschwemmt und die Menschen und Tiere, die dort leben, müssen ihre Heimat verlassen."
+   "psg": "Der klimawandel Der momentane Klimawandel ist die Erwärmung unserer Erde. Fachleute sagen dazu auch globale Erderwärmung. Sie wird ausgelöst durch die sogenannten Treibhausgase. Das sind unter anderem die Abgase der Fahrzeuge auf unseren Straßen und der Fabriken, die schädliches Kohlendioxid (CO2) ausstoßen, aber auch Gase wie das Methan (甲烷) . Hauptverursacher sind hier vor allem Rinder und Kühe, die dieses Treibhausgas ständig und in großen Mengen produzieren.\nDurch den Klimawandel verändert sich auch unsere Umwelt. Aufgrund der Erwärmung kommt es dazu, dass die Erdpole schmelzen, was wiederum zu einem Anstieg des Meeresspiegels führt. Dadurch werden tiefer liegende Gebiete überschwemmt und die Menschen und Tiere, die dort leben, müssen ihre Heimat verlassen."
   },
   {
    "n": 79,
@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 原句 auslösen 意為「引發、造成」，entstehen durch 意為「由……而產生」，語意最接近。\n❌ (A) bestehen aus 意為「由……組成」，與「引起」不同。\n❌ (C) aufpassen auf 意為「注意、看管」，語意完全不符。\n❌ (D) bestehen auf 意為「堅持」，語意不符。\n📚 出處：德語語法：動詞 auslösen 與 entstehen durch 之同義轉換",
-   "psg": "Der klimawandel Der momentane Klimawandel ist die Erwärmung unserer Erde. Fachleute sagen dazu auch globale Erderwärmung. Sie wird ausgelöst durch die sogenannten Treibhausgase. Das sind unter anderem die Abgase der Fahrzeuge auf unseren Straßen und der Fabriken, die schädliches Kohlendioxid (CO2) ausstoßen, aber auch Gase wie das Methan (甲烷) . Hauptverursacher sind hier vor allem Rinder und Kühe, die dieses Treibhausgas ständig und in großen Mengen produzieren. Durch den Klimawandel verändert sich auch unsere Umwelt. Aufgrund der Erwärmung kommt es dazu, dass die Erdpole schmelzen, was wiederum zu einem Anstieg des Meeresspiegels führt. Dadurch werden tiefer liegende Gebiete überschwemmt und die Menschen und Tiere, die dort leben, müssen ihre Heimat verlassen."
+   "psg": "Der klimawandel Der momentane Klimawandel ist die Erwärmung unserer Erde. Fachleute sagen dazu auch globale Erderwärmung. Sie wird ausgelöst durch die sogenannten Treibhausgase. Das sind unter anderem die Abgase der Fahrzeuge auf unseren Straßen und der Fabriken, die schädliches Kohlendioxid (CO2) ausstoßen, aber auch Gase wie das Methan (甲烷) . Hauptverursacher sind hier vor allem Rinder und Kühe, die dieses Treibhausgas ständig und in großen Mengen produzieren.\nDurch den Klimawandel verändert sich auch unsere Umwelt. Aufgrund der Erwärmung kommt es dazu, dass die Erdpole schmelzen, was wiederum zu einem Anstieg des Meeresspiegels führt. Dadurch werden tiefer liegende Gebiete überschwemmt und die Menschen und Tiere, die dort leben, müssen ihre Heimat verlassen."
   },
   {
    "n": 80,
@@ -1143,7 +1143,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 邏輯因果正確：極地冰融 → 海平面上升 → 低窪地區被淹沒，為文中所述現象。\n❌ (B) 因果顛倒，應是極地融冰導致海平面上升，非海平面上升導致融冰。\n❌ (C) 海平面不會「斷裂」，用詞錯誤。\n❌ (D) 主語顛倒，極地不會上升，敘述不通。\n📚 出處：閱讀測驗文本《Der Klimawandel》因果關係理解",
-   "psg": "Der klimawandel Der momentane Klimawandel ist die Erwärmung unserer Erde. Fachleute sagen dazu auch globale Erderwärmung. Sie wird ausgelöst durch die sogenannten Treibhausgase. Das sind unter anderem die Abgase der Fahrzeuge auf unseren Straßen und der Fabriken, die schädliches Kohlendioxid (CO2) ausstoßen, aber auch Gase wie das Methan (甲烷) . Hauptverursacher sind hier vor allem Rinder und Kühe, die dieses Treibhausgas ständig und in großen Mengen produzieren. Durch den Klimawandel verändert sich auch unsere Umwelt. Aufgrund der Erwärmung kommt es dazu, dass die Erdpole schmelzen, was wiederum zu einem Anstieg des Meeresspiegels führt. Dadurch werden tiefer liegende Gebiete überschwemmt und die Menschen und Tiere, die dort leben, müssen ihre Heimat verlassen."
+   "psg": "Der klimawandel Der momentane Klimawandel ist die Erwärmung unserer Erde. Fachleute sagen dazu auch globale Erderwärmung. Sie wird ausgelöst durch die sogenannten Treibhausgase. Das sind unter anderem die Abgase der Fahrzeuge auf unseren Straßen und der Fabriken, die schädliches Kohlendioxid (CO2) ausstoßen, aber auch Gase wie das Methan (甲烷) . Hauptverursacher sind hier vor allem Rinder und Kühe, die dieses Treibhausgas ständig und in großen Mengen produzieren.\nDurch den Klimawandel verändert sich auch unsere Umwelt. Aufgrund der Erwärmung kommt es dazu, dass die Erdpole schmelzen, was wiederum zu einem Anstieg des Meeresspiegels führt. Dadurch werden tiefer liegende Gebiete überschwemmt und die Menschen und Tiere, die dort leben, müssen ihre Heimat verlassen."
   }
  ]
 };

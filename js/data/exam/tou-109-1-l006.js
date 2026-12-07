@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Une agente : Voici votre billet d’avion. Prenez la porte E11. _____ commence à16h45. Bon voyage !Un passager : Merci, Madame, bonne fin de journée, au revoir !",
+   "q": "Une agente : Voici votre billet d’avion. Prenez la porte E11. _____ commence à16h45. Bon voyage !\nUn passager : Merci, Madame, bonne fin de journée, au revoir !",
    "o": [
     "Le départ",
     "Le débarquement",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Une hôtesse de l’air : Voulez-vous _____, Madame ?Marie : Oui, un verre d’eau et un sandwich, s’il vous plaît.",
+   "q": "Une hôtesse de l’air : Voulez-vous _____, Madame ?\nMarie : Oui, un verre d’eau et un sandwich, s’il vous plaît.",
    "o": [
     "des journaux",
     "un stylo",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Jean : Madame, vous auriez de l’aspirine ? _____.Une hôtesse de l’air : Oui, Monsieur.",
+   "q": "Jean : Madame, vous auriez de l’aspirine ? _____.\nUne hôtesse de l’air : Oui, Monsieur.",
    "o": [
     "J’ai soif",
     "J’ai mal à la tête.",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Un passager : Vous savez à _____ heure on arrive à Paris ?Une hôtesse de l’air : Oui, à 05h30, Monsieur.",
+   "q": "Un passager : Vous savez à _____ heure on arrive à Paris ?\nUne hôtesse de l’air : Oui, à 05h30, Monsieur.",
    "o": [
     "quelle",
     "quand",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "A : Pour un envoi rapide, combien ＿＿＿ ça va mettre ?B : Quatre à six jours.",
+   "q": "A : Pour un envoi rapide, combien ＿＿＿ ça va mettre ?\nB : Quatre à six jours.",
    "o": [
     "de l’argent",
     "d’argent",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Un douanier : Où logerez-vous en France ?Un voyageur : _____.",
+   "q": "Un douanier : Où logerez-vous en France ?\nUn voyageur : _____.",
    "o": [
     "A Londres",
     "Dans un restaurant",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "A : _____ je peux aller en Belgique, à Bruxelles ?B : Vous avez un train à 13h00 pour Paris. Vous avez une correspondance avec le train de Bruxelles.",
+   "q": "A : _____ je peux aller en Belgique, à Bruxelles ?\nB : Vous avez un train à 13h00 pour Paris. Vous avez une correspondance avec le train de Bruxelles.",
    "o": [
     "Est-ce que",
     "Où",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Un douanier : Avez-vous quelque chose à _____ ?Un voyageur : Oui, du vin et des cigarettes.",
+   "q": "Un douanier : Avez-vous quelque chose à _____ ?\nUn voyageur : Oui, du vin et des cigarettes.",
    "o": [
     "dire",
     "boire",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "La vendeuse : Monsieur, vous désirez … ?Le client : J’aimerais _____ un gâteau d’anniversaire, s’il vous plaît.",
+   "q": "La vendeuse : Monsieur, vous désirez … ?\nLe client : J’aimerais _____ un gâteau d’anniversaire, s’il vous plaît.",
    "o": [
     "chercher",
     "regarder",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "A : _____ ?B : Non, nous sommes venus en train.",
+   "q": "A : _____ ?\nB : Non, nous sommes venus en train.",
    "o": [
     "Vous êtes arrivés comment ?",
     "Vous êtes venus en France ?",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Un client : Bonjour, Madame. Je voudrais faire cadeau à mon amie. Une vendeuse de bijouterie : Oui, Monsieur, _____, à peu près ?",
+   "q": "Un client : Bonjour, Madame. Je voudrais faire cadeau à mon amie.\nUne vendeuse de bijouterie : Oui, Monsieur, _____, à peu près ?",
    "o": [
     "c’est hors de prix",
     "vous voulez mettre combien",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A : Allô, Jean Dubois _____. Je voudrais parler à M. Robert. B : Ah, je suis désolée. M. Robert est occupé.",
+   "q": "A : Allô, Jean Dubois _____. Je voudrais parler à M. Robert.\nB : Ah, je suis désolée. M. Robert est occupé.",
    "o": [
     "à l’appareil",
     "c’est moi",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A : Est-ce qu’il y a une _____ près d’ici ?B : Oui, il y en a une à la gare.",
+   "q": "A : Est-ce qu’il y a une _____ près d’ici ?\nB : Oui, il y en a une à la gare.",
    "o": [
     "téléphone public",
     "place téléphonique",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "A la préfecture de police :Bonjour, Madame. Il me faudrait un nouveau passeport urgemment, parce que _____.",
+   "q": "A la préfecture de police :\nBonjour, Madame. Il me faudrait un nouveau passeport urgemment, parce que _____.",
    "o": [
     "je dois partir pour le Japon dans 3 jours",
     "je suis étranger",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A la sortie du magasin, _____ sonne. L’agent de sécurité : Monsieur, s’il vous plaît, est-ce que vous pouvez ouvrir votre sac ?",
+   "q": "A la sortie du magasin, _____ sonne.\nL’agent de sécurité : Monsieur, s’il vous plaît, est-ce que vous pouvez ouvrir votre sac ?",
    "o": [
     "la montre",
     "le bip",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A : Vous prenez _____ de salades ?B : Deux, s’il vous plaît.",
+   "q": "A : Vous prenez _____ de salades ?\nB : Deux, s’il vous plaît.",
    "o": [
     "combien",
     "comment",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A : Pardon, Madame, pour aller au Bon Marché s’il vous plaît ?B : D’abord vous _____ à gauche. Ensuite, vous marchez tout droit.",
+   "q": "A : Pardon, Madame, pour aller au Bon Marché s’il vous plaît ?\nB : D’abord vous _____ à gauche. Ensuite, vous marchez tout droit.",
    "o": [
     "traversez",
     "tournez",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A : D’ici, je _____ aller aux Galeries Lafayette à pied ?B : Oui, vous prenez la deuxième à gauche et après c’est tout droit.",
+   "q": "A : D’ici, je _____ aller aux Galeries Lafayette à pied ?\nB : Oui, vous prenez la deuxième à gauche et après c’est tout droit.",
    "o": [
     "sais",
     "aime",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A : Bonjour, Messieurs Dames, contrôle de billet. B : Le billet, où est-ce que je l’ai mis ? Oh, le voilà, tenez. A : Merci. Mais Monsieur, vous n’avez pas _____ le billet avant de monter dans le train.",
+   "q": "A : Bonjour, Messieurs Dames, contrôle de billet.\nB : Le billet, où est-ce que je l’ai mis ? Oh, le voilà, tenez.\nA : Merci. Mais Monsieur, vous n’avez pas _____ le billet avant de monter dans le train.",
    "o": [
     "composté",
     "composé",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A : J’ai acheté ce pull il y a deux jours, mais il est vraiment trop petit. Est-ce que jepeux le changer ?B : Oui, Madame, vous avez votre _____ ?",
+   "q": "A : J’ai acheté ce pull il y a deux jours, mais il est vraiment trop petit. Est-ce que jepeux le changer ?\nB : Oui, Madame, vous avez votre _____ ?",
    "o": [
     "billet",
     "pièce d’identité",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "A : J’ai besoin d’un manteau. B : Vous faites quelle _____ ?",
+   "q": "A : J’ai besoin d’un manteau.\nB : Vous faites quelle _____ ?",
    "o": [
     "taille",
     "mesure",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A : Quel numéro demandez-vous ? Désolé, il n’y a personne de ce nom ici. B : Excusez-moi. Je me suis ＿＿＿ de numéro.",
+   "q": "A : Quel numéro demandez-vous ? Désolé, il n’y a personne de ce nom ici.\nB : Excusez-moi. Je me suis ＿＿＿ de numéro.",
    "o": [
     "trempé",
     "trompé",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A : Qu’est-ce que c’est le poulet du chef ?B : C’est un poulet _____ au vin blanc, servi avec des champignons et une sauce à la crème.",
+   "q": "A : Qu’est-ce que c’est le poulet du chef ?\nB : C’est un poulet _____ au vin blanc, servi avec des champignons et une sauce à la crème.",
    "o": [
     "acheté",
     "composé",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Au commissariat :A : Alors, Madame, décrivez-moi votre agresseur. B : C’était un homme d’un certain âge, _____ l’allure bizarre.",
+   "q": "Au commissariat :\nA : Alors, Madame, décrivez-moi votre agresseur.\nB : C’était un homme d’un certain âge, _____ l’allure bizarre.",
    "o": [
     "en",
     "à",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A : Qu’est-ce _____ ne va pas ?B : Elle a de la fièvre.",
+   "q": "A : Qu’est-ce _____ ne va pas ?\nB : Elle a de la fièvre.",
    "o": [
     "qui",
     "que",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "A : Vous avez une ＿＿＿ ?B : La voilà.A : Bien, je vais vous donner des comprimés.",
+   "q": "A : Vous avez une ＿＿＿ ?\nB : La voilà.\nA : Bien, je vais vous donner des comprimés.",
    "o": [
     "permis",
     "recette",
@@ -938,7 +938,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    ],
    "a": 3,
    "exp": "✅ (D) pendant + 一段時間表示「持續多久」，「來看你一星期」即停留期間為一週，說 pendant une semaine。\n❌ (A) après une semaine 指「一星期之後」，講的是時間點而非停留長度。\n❌ (B) avant une semaine 指「一星期之前」，同樣是時間點。\n❌ (C) dans une semaine 指「一星期後（才會來）」，說的是行動發生的時間，不是停留多久。\n📚 出處：法語時間介系詞（pendant 持續期間 vs. dans 多久之後）",
-   "psg": "Le train Votre ami Mathieu vient vous voir une semaine. Vous allez le chercher à la gare du Nord. Ecoutez l’annonce : « Le train direct 1 235, en provenance de Lille et à destination de Paris, aura dix minutes de retard. Il est annoncé quai 17. Je répète : Le train direct 1 235, en provenance de Lille, à destination de Paris, est annoncé dix minutes après l’heure prévue et stationnera quai 17. »"
+   "psg": "Le train Votre ami Mathieu vient vous voir une semaine. Vous allez le chercher à la gare du Nord. Ecoutez l’annonce :\n« Le train direct 1 235, en provenance de Lille et à destination de Paris, aura dix minutes de retard. Il est annoncé quai 17. Je répète : Le train direct 1 235, en provenance de Lille, à destination de Paris, est annoncé dix minutes après l’heure prévue et stationnera quai 17. »"
   },
   {
    "n": 67,
@@ -953,7 +953,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    ],
    "a": 3,
    "exp": "✅ (D) aller chercher quelqu’un à la gare 意為「去車站接某人」，此處 chercher 等於去把人接回來，語意最接近 prendre。\n❌ (A) découvrir 指發現、發掘新事物，與接人無關。\n❌ (B) voir 只是見面、看見，沒有前往接送的意思。\n❌ (C) rechercher 指搜尋、查訪下落，用於找失物或找失蹤的人。\n📚 出處：法語動詞語意（aller chercher qqn 去接某人）",
-   "psg": "Le train Votre ami Mathieu vient vous voir une semaine. Vous allez le chercher à la gare du Nord. Ecoutez l’annonce : « Le train direct 1 235, en provenance de Lille et à destination de Paris, aura dix minutes de retard. Il est annoncé quai 17. Je répète : Le train direct 1 235, en provenance de Lille, à destination de Paris, est annoncé dix minutes après l’heure prévue et stationnera quai 17. »"
+   "psg": "Le train Votre ami Mathieu vient vous voir une semaine. Vous allez le chercher à la gare du Nord. Ecoutez l’annonce :\n« Le train direct 1 235, en provenance de Lille et à destination de Paris, aura dix minutes de retard. Il est annoncé quai 17. Je répète : Le train direct 1 235, en provenance de Lille, à destination de Paris, est annoncé dix minutes après l’heure prévue et stationnera quai 17. »"
   },
   {
    "n": 68,
@@ -967,7 +967,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
     "A la gare du Nord."
    ],
    "a": 0,
-   "psg": "Le train Votre ami Mathieu vient vous voir une semaine. Vous allez le chercher à la gare du Nord. Ecoutez l’annonce : « Le train direct 1 235, en provenance de Lille et à destination de Paris, aura dix minutes de retard. Il est annoncé quai 17. Je répète : Le train direct 1 235, en provenance de Lille, à destination de Paris, est annoncé dix minutes après l’heure prévue et stationnera quai 17. »",
+   "psg": "Le train Votre ami Mathieu vient vous voir une semaine. Vous allez le chercher à la gare du Nord. Ecoutez l’annonce :\n« Le train direct 1 235, en provenance de Lille et à destination de Paris, aura dix minutes de retard. Il est annoncé quai 17. Je répète : Le train direct 1 235, en provenance de Lille, à destination de Paris, est annoncé dix minutes après l’heure prévue et stationnera quai 17. »",
    "exp": "✅ (A) 廣播說列車「en provenance de Lille」，en provenance de 意為「來自、從…出發」，所以 Mathieu 是在里爾（Lille）上車的。\n❌ (B) 文中完全沒有提到里昂（Lyon），是干擾地名。\n❌ (C) 巴黎是「à destination de Paris」（目的地），是他要抵達的地方，不是上車地點。\n❌ (D) 巴黎北站（la gare du Nord）是你去接他的車站，也就是抵達站，不是出發站。\n📚 出處：法語觀光實務字彙（車站廣播用語：en provenance de 來自／à destination de 開往）"
   },
   {
@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
     "17"
    ],
    "a": 3,
-   "psg": "Le train Votre ami Mathieu vient vous voir une semaine. Vous allez le chercher à la gare du Nord. Ecoutez l’annonce : « Le train direct 1 235, en provenance de Lille et à destination de Paris, aura dix minutes de retard. Il est annoncé quai 17. Je répète : Le train direct 1 235, en provenance de Lille, à destination de Paris, est annoncé dix minutes après l’heure prévue et stationnera quai 17. »",
+   "psg": "Le train Votre ami Mathieu vient vous voir une semaine. Vous allez le chercher à la gare du Nord. Ecoutez l’annonce :\n« Le train direct 1 235, en provenance de Lille et à destination de Paris, aura dix minutes de retard. Il est annoncé quai 17. Je répète : Le train direct 1 235, en provenance de Lille, à destination de Paris, est annoncé dix minutes après l’heure prévue et stationnera quai 17. »",
    "exp": "✅ (D) 廣播兩次提到「Il est annoncé quai 17」「stationnera quai 17」，quai 是「月台」，列車停靠 17 號月台，應去那裡接人。\n❌ (A) 1 235 是列車車次（le train direct 1 235），不是月台號碼。\n❌ (B) 10 是「dix minutes de retard」中誤點的分鐘數，與月台無關。\n❌ (C) 35 只是車次 1 235 的尾數，文中沒有 35 號月台。\n📚 出處：法語觀光實務字彙（車站廣播用語：quai 月台、numéro du train 車次）"
   },
   {
@@ -997,7 +997,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
     "changé"
    ],
    "a": 2,
-   "psg": "Le train Votre ami Mathieu vient vous voir une semaine. Vous allez le chercher à la gare du Nord. Ecoutez l’annonce : « Le train direct 1 235, en provenance de Lille et à destination de Paris, aura dix minutes de retard. Il est annoncé quai 17. Je répète : Le train direct 1 235, en provenance de Lille, à destination de Paris, est annoncé dix minutes après l’heure prévue et stationnera quai 17. »",
+   "psg": "Le train Votre ami Mathieu vient vous voir une semaine. Vous allez le chercher à la gare du Nord. Ecoutez l’annonce :\n« Le train direct 1 235, en provenance de Lille et à destination de Paris, aura dix minutes de retard. Il est annoncé quai 17. Je répète : Le train direct 1 235, en provenance de Lille, à destination de Paris, est annoncé dix minutes après l’heure prévue et stationnera quai 17. »",
    "exp": "✅ (C) 廣播說「aura dix minutes de retard」及「dix minutes après l’heure prévue」，即比預定時間晚十分鐘，列車「en retard」（誤點）。\n❌ (A) à l’heure 指「準時」，與晚十分鐘的內容相反。\n❌ (B) en avance 指「提早」，廣播說的是延後到達。\n❌ (D) changé 指「變更」，廣播並未提到更改班次或月台，只是延誤。\n📚 出處：法語觀光實務字彙（時刻表述：à l’heure 準時／en avance 提早／en retard 誤點）"
   },
   {
@@ -1012,7 +1012,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
     "dans une agence de voyage"
    ],
    "a": 3,
-   "psg": "Réserver un voyage A : Bonjour, Mademoiselle. Je voudrais faire un voyage pendant les vacances de Noël. Qu’est-ce que vous me proposez ? B : Avez-vous une idée de votre destination ? A : Non, mais je voudrais aller au soleil. Peut-être au Maroc ou en Tunisie. B : Préférez-vous faire un circuit ou voulez-vous rester dans un hôtel ? A : Je préfère passer une semaine dans un hôtel, au bord de la mer. Je voudrais faire du sport. J’adore le tennis. B : Je vois ! Nous proposons des forfaits d’une semaine à Noël dans un hôtel trois étoiles, au bord de la mer en Tunisie. Il y a la possibilité de jouer au tennis. Cette formule est très intéressante. Pour 480 euros, vous avez les billets d’avion, six nuits d’hôtel, tous les repas et les activités sportives. A : Ça m’intéresse. Je vais en parler à ma femme. Merci, Mademoiselle.",
+   "psg": "Réserver un voyage\nA : Bonjour, Mademoiselle. Je voudrais faire un voyage pendant les vacances de Noël. Qu’est-ce que vous me proposez ?\nB : Avez-vous une idée de votre destination ?\nA : Non, mais je voudrais aller au soleil. Peut-être au Maroc ou en Tunisie.\nB : Préférez-vous faire un circuit ou voulez-vous rester dans un hôtel ?\nA : Je préfère passer une semaine dans un hôtel, au bord de la mer. Je voudrais faire du sport. J’adore le tennis. B : Je vois ! Nous proposons des forfaits d’une semaine à Noël dans un hôtel trois étoiles, au bord de la mer en Tunisie. Il y a la possibilité de jouer au tennis. Cette formule est très intéressante. Pour 480 euros, vous avez les billets d’avion, six nuits d’hôtel, tous les repas et les activités sportives.\nA : Ça m’intéresse. Je vais en parler à ma femme. Merci, Mademoiselle.",
    "exp": "✅ (D) 對話中旅客說想在聖誕假期旅行、請對方推薦，店員介紹含機票、飯店、餐食的套裝行程（forfaits）與價格，這是旅行社（agence de voyage）的典型情境。\n❌ (A) 火車站（la gare）是買車票、搭車的地方，不會推銷整套度假行程。\n❌ (B) 機場（l’aéroport）辦理報到登機，不販售含飯店的套裝行程。\n❌ (C) 遊客中心（l’office de tourisme）提供當地旅遊資訊，不代訂出國機票與飯店套裝。\n📚 出處：法語觀光實務字彙（旅遊服務場所：agence de voyage 旅行社、office de tourisme 遊客中心）"
   },
   {
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
     "en hiver"
    ],
    "a": 3,
-   "psg": "Réserver un voyage A : Bonjour, Mademoiselle. Je voudrais faire un voyage pendant les vacances de Noël. Qu’est-ce que vous me proposez ? B : Avez-vous une idée de votre destination ? A : Non, mais je voudrais aller au soleil. Peut-être au Maroc ou en Tunisie. B : Préférez-vous faire un circuit ou voulez-vous rester dans un hôtel ? A : Je préfère passer une semaine dans un hôtel, au bord de la mer. Je voudrais faire du sport. J’adore le tennis. B : Je vois ! Nous proposons des forfaits d’une semaine à Noël dans un hôtel trois étoiles, au bord de la mer en Tunisie. Il y a la possibilité de jouer au tennis. Cette formule est très intéressante. Pour 480 euros, vous avez les billets d’avion, six nuits d’hôtel, tous les repas et les activités sportives. A : Ça m’intéresse. Je vais en parler à ma femme. Merci, Mademoiselle.",
+   "psg": "Réserver un voyage\nA : Bonjour, Mademoiselle. Je voudrais faire un voyage pendant les vacances de Noël. Qu’est-ce que vous me proposez ?\nB : Avez-vous une idée de votre destination ?\nA : Non, mais je voudrais aller au soleil. Peut-être au Maroc ou en Tunisie.\nB : Préférez-vous faire un circuit ou voulez-vous rester dans un hôtel ?\nA : Je préfère passer une semaine dans un hôtel, au bord de la mer. Je voudrais faire du sport. J’adore le tennis. B : Je vois ! Nous proposons des forfaits d’une semaine à Noël dans un hôtel trois étoiles, au bord de la mer en Tunisie. Il y a la possibilité de jouer au tennis. Cette formule est très intéressante. Pour 480 euros, vous avez les billets d’avion, six nuits d’hôtel, tous les repas et les activités sportives.\nA : Ça m’intéresse. Je vais en parler à ma femme. Merci, Mademoiselle.",
    "exp": "✅ (D) 旅客說「pendant les vacances de Noël」，聖誕節在 12 月，屬於冬天（en hiver）。\n❌ (A) au printemps 是「春天」，與聖誕假期不符。\n❌ (B) en été 是「夏天」，雖然他想去有陽光的地方，但出發時間是聖誕節。\n❌ (C) en automne 是「秋天」，聖誕節已是冬季。\n📚 出處：法語基礎字彙（四季與介系詞：au printemps、en été、en automne、en hiver）"
   },
   {
@@ -1042,7 +1042,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
     "des activités culturelles"
    ],
    "a": 0,
-   "psg": "Réserver un voyage A : Bonjour, Mademoiselle. Je voudrais faire un voyage pendant les vacances de Noël. Qu’est-ce que vous me proposez ? B : Avez-vous une idée de votre destination ? A : Non, mais je voudrais aller au soleil. Peut-être au Maroc ou en Tunisie. B : Préférez-vous faire un circuit ou voulez-vous rester dans un hôtel ? A : Je préfère passer une semaine dans un hôtel, au bord de la mer. Je voudrais faire du sport. J’adore le tennis. B : Je vois ! Nous proposons des forfaits d’une semaine à Noël dans un hôtel trois étoiles, au bord de la mer en Tunisie. Il y a la possibilité de jouer au tennis. Cette formule est très intéressante. Pour 480 euros, vous avez les billets d’avion, six nuits d’hôtel, tous les repas et les activités sportives. A : Ça m’intéresse. Je vais en parler à ma femme. Merci, Mademoiselle.",
+   "psg": "Réserver un voyage\nA : Bonjour, Mademoiselle. Je voudrais faire un voyage pendant les vacances de Noël. Qu’est-ce que vous me proposez ?\nB : Avez-vous une idée de votre destination ?\nA : Non, mais je voudrais aller au soleil. Peut-être au Maroc ou en Tunisie.\nB : Préférez-vous faire un circuit ou voulez-vous rester dans un hôtel ?\nA : Je préfère passer une semaine dans un hôtel, au bord de la mer. Je voudrais faire du sport. J’adore le tennis. B : Je vois ! Nous proposons des forfaits d’une semaine à Noël dans un hôtel trois étoiles, au bord de la mer en Tunisie. Il y a la possibilité de jouer au tennis. Cette formule est très intéressante. Pour 480 euros, vous avez les billets d’avion, six nuits d’hôtel, tous les repas et les activités sportives.\nA : Ça m’intéresse. Je vais en parler à ma femme. Merci, Mademoiselle.",
    "exp": "✅ (A) 店員問要跑行程還是住飯店，旅客回答「Je préfère passer une semaine dans un hôtel, au bord de la mer」，明確偏好在海邊飯店住一週。\n❌ (B) un circuit 指「巡迴行程」，正是旅客沒有選擇的另一個選項。\n❌ (C) 旅客沒有提到參觀景點（des visites），他想的是住飯店、做運動。\n❌ (D) 旅客想做的是運動（tennis），不是文化活動（activités culturelles）。\n📚 出處：法語觀光實務字彙（行程類型：circuit 巡迴行程／séjour 定點住宿）"
   },
   {
@@ -1058,7 +1058,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 在商業與價格語境中 intéressant 指「划算、優惠的」，說這個方案很 intéressante 即條件很划算，同義詞為 avantageuse。\n❌ (A) amusante 指有趣好玩，形容娛樂性，不是方案的優惠性。\n❌ (B) riche 指豐富、富有，不用來形容價格條件划算。\n❌ (D) remarquable 指出色、引人注目，稱讚的是品質而非划算。\n📚 出處：法語詞義辨析（un prix / une offre intéressant(e) = avantageux）",
-   "psg": "Réserver un voyage A : Bonjour, Mademoiselle. Je voudrais faire un voyage pendant les vacances de Noël. Qu’est-ce que vous me proposez ? B : Avez-vous une idée de votre destination ? A : Non, mais je voudrais aller au soleil. Peut-être au Maroc ou en Tunisie. B : Préférez-vous faire un circuit ou voulez-vous rester dans un hôtel ? A : Je préfère passer une semaine dans un hôtel, au bord de la mer. Je voudrais faire du sport. J’adore le tennis. B : Je vois ! Nous proposons des forfaits d’une semaine à Noël dans un hôtel trois étoiles, au bord de la mer en Tunisie. Il y a la possibilité de jouer au tennis. Cette formule est très intéressante. Pour 480 euros, vous avez les billets d’avion, six nuits d’hôtel, tous les repas et les activités sportives. A : Ça m’intéresse. Je vais en parler à ma femme. Merci, Mademoiselle."
+   "psg": "Réserver un voyage\nA : Bonjour, Mademoiselle. Je voudrais faire un voyage pendant les vacances de Noël. Qu’est-ce que vous me proposez ?\nB : Avez-vous une idée de votre destination ?\nA : Non, mais je voudrais aller au soleil. Peut-être au Maroc ou en Tunisie.\nB : Préférez-vous faire un circuit ou voulez-vous rester dans un hôtel ?\nA : Je préfère passer une semaine dans un hôtel, au bord de la mer. Je voudrais faire du sport. J’adore le tennis. B : Je vois ! Nous proposons des forfaits d’une semaine à Noël dans un hôtel trois étoiles, au bord de la mer en Tunisie. Il y a la possibilité de jouer au tennis. Cette formule est très intéressante. Pour 480 euros, vous avez les billets d’avion, six nuits d’hôtel, tous les repas et les activités sportives.\nA : Ça m’intéresse. Je vais en parler à ma femme. Merci, Mademoiselle."
   },
   {
    "n": 75,
@@ -1072,7 +1072,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
     "la pension complète"
    ],
    "a": 1,
-   "psg": "Réserver un voyage A : Bonjour, Mademoiselle. Je voudrais faire un voyage pendant les vacances de Noël. Qu’est-ce que vous me proposez ? B : Avez-vous une idée de votre destination ? A : Non, mais je voudrais aller au soleil. Peut-être au Maroc ou en Tunisie. B : Préférez-vous faire un circuit ou voulez-vous rester dans un hôtel ? A : Je préfère passer une semaine dans un hôtel, au bord de la mer. Je voudrais faire du sport. J’adore le tennis. B : Je vois ! Nous proposons des forfaits d’une semaine à Noël dans un hôtel trois étoiles, au bord de la mer en Tunisie. Il y a la possibilité de jouer au tennis. Cette formule est très intéressante. Pour 480 euros, vous avez les billets d’avion, six nuits d’hôtel, tous les repas et les activités sportives. A : Ça m’intéresse. Je vais en parler à ma femme. Merci, Mademoiselle.",
+   "psg": "Réserver un voyage\nA : Bonjour, Mademoiselle. Je voudrais faire un voyage pendant les vacances de Noël. Qu’est-ce que vous me proposez ?\nB : Avez-vous une idée de votre destination ?\nA : Non, mais je voudrais aller au soleil. Peut-être au Maroc ou en Tunisie.\nB : Préférez-vous faire un circuit ou voulez-vous rester dans un hôtel ?\nA : Je préfère passer une semaine dans un hôtel, au bord de la mer. Je voudrais faire du sport. J’adore le tennis. B : Je vois ! Nous proposons des forfaits d’une semaine à Noël dans un hôtel trois étoiles, au bord de la mer en Tunisie. Il y a la possibilité de jouer au tennis. Cette formule est très intéressante. Pour 480 euros, vous avez les billets d’avion, six nuits d’hôtel, tous les repas et les activités sportives.\nA : Ça m’intéresse. Je vais en parler à ma femme. Merci, Mademoiselle.",
    "exp": "✅ (B) 套裝內容是「les billets d’avion, six nuits d’hôtel, tous les repas et les activités sportives」，沒有提到 remise en forme（養生、SPA 健身療程），所以這項不包含在內。\n❌ (A) le vol（航班）對應「les billets d’avion」，有包含。\n❌ (C) l’hébergement（住宿）對應「six nuits d’hôtel」，有包含。\n❌ (D) la pension complète（全膳，含三餐）對應「tous les repas」，有包含。\n📚 出處：法語觀光實務字彙（套裝行程：forfait、hébergement、pension complète／demi-pension）"
   },
   {

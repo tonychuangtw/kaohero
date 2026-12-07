@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "謝先生40歲，因為感染住院，SCr 1.0 mg/dL，處方vancomycin 1,000 mg IV infusion over 60 minutes q12h。依序回答下列三題。Vancomycin最適當的谷濃度為多少mg/L？",
+   "q": "謝先生40歲，因為感染住院，SCr 1.0 mg/dL，處方vancomycin 1,000 mg IV infusion over 60 minutes q12h。依序回答下列三題。\nVancomycin最適當的谷濃度為多少mg/L？",
    "o": [
     "10～20",
     "5～9",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "- J’ai encore faim! Est-ce que je peux reprendre des pâtes?- Oui, bien sûr! Reprends- ＿＿＿ .",
+   "q": "- J’ai encore faim! Est-ce que je peux reprendre des pâtes?\n- Oui, bien sûr! Reprends- ＿＿＿ .",
    "o": [
     "en",
     "y",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "- C’est le chat de nos voisines?- Oui, il est à ＿＿＿ .",
+   "q": "- C’est le chat de nos voisines?\n- Oui, il est à ＿＿＿ .",
    "o": [
     "elles",
     "nous",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Complétez le dialogue suivant (Question 15-21) en choisissant la réponse appropriée.< Dans un magasin de vêtements >Vendeur : Bonjour, je peux vous aider?Vous : ＿＿＿ .",
+   "q": "Complétez le dialogue suivant (Question 15-21) en choisissant la réponse appropriée.< Dans un magasin de vêtements >\nVendeur : Bonjour, je peux vous aider?\nVous : ＿＿＿ .",
    "o": [
     "Oui, je voudrais me rendre à Paris",
     "Oui, je voudrais réserver une chambre double",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Vendeur : Quelle est sa taille?Vous : ＿＿＿ .",
+   "q": "Vendeur : Quelle est sa taille?\nVous : ＿＿＿ .",
    "o": [
     "Il est né en 1976",
     "Il mesure 1,80 m",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Vendeur : Je vous propose de prendre une taille M.Vous : ＿＿＿ .",
+   "q": "Vendeur : Je vous propose de prendre une taille M.\nVous : ＿＿＿ .",
    "o": [
     "D’accord. Je vous fais confiance",
     "Non, je n’aime pas cette couleurs",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Vendeur : Quelle couleur préférez-vous?Vous : ＿＿＿ .",
+   "q": "Vendeur : Quelle couleur préférez-vous?\nVous : ＿＿＿ .",
    "o": [
     "Je voudrais quelque chose de bleu",
     "Je veux deux places pour adulte",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Vendeur : Et au niveau du prix, quel est votre budget?Vous : ＿＿＿ .",
+   "q": "Vendeur : Et au niveau du prix, quel est votre budget?\nVous : ＿＿＿ .",
    "o": [
     "Environ 2 kilos",
     "Environ 30 euros",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Vendeur : Alors, je peux vous proposer ce modèle en M qui existe en bleu. Vous : ＿＿＿ ?",
+   "q": "Vendeur : Alors, je peux vous proposer ce modèle en M qui existe en bleu.\nVous : ＿＿＿ ?",
    "o": [
     "Quelle est la taille",
     "Il est de quelle couleur",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "- Tu as entendu la nouvelle ce matin?- Oui bien sûr! ＿＿＿ je l’ai apprise, j’ai téléphoné à mon frère pour savoir comment il allait.",
+   "q": "- Tu as entendu la nouvelle ce matin?\n- Oui bien sûr! ＿＿＿ je l’ai apprise, j’ai téléphoné à mon frère pour savoir comment il allait.",
    "o": [
     "À condition que",
     "Aussitôt que",
@@ -951,7 +951,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
     "est proposé dans toute la Suisse"
    ],
    "a": 1,
-   "psg": "SNCF : Un robot humanoïde pour renseigner les voyageurs en Pays de la Loire Il mesure 1,20 m, a une mine sympathique, emploie volontiers le tutoiement, mais n’est pas humain. Depuis mercredi, un robot humanoïde nommé Pepper renseigne les voyageurs en gare de Nort-sur-Erde, près de Nantes. Présentez-vous face à lui et il vous aidera à choisir votre trajet de TER ou de car, vous donnera les horaires, vous indiquera la direction des toilettes ou du centre-ville. Le tout en répondant à votre voix dans un français très correct et un vocabulaire plutôt familier : 《Ok》, 《Nickel》, 《Pas de souci》, 《Merci pour ce moment sympa》. Quand il ne comprend pas la question ou ignore la réponse, il s’excuse : 《Pardon, je suis un peu tête en l’air》ou 《Même les robots peuvent se tromper》. Les informations sont doublées par écrit sur une tablette et un agent est à ses côtés en cas de difficulté. L’objectif n’est pas de remplacer les agents. Pepper n’est pas un vendeur et ne sait pas répondre à toutes les questions. (20 minutes.fr)",
+   "psg": "SNCF : Un robot humanoïde pour renseigner les voyageurs en Pays de la Loire Il mesure 1,20 m, a une mine sympathique, emploie volontiers le tutoiement, mais n’est pas humain. Depuis mercredi, un robot humanoïde nommé Pepper renseigne les voyageurs en gare de Nort-sur-Erde, près de Nantes.\nPrésentez-vous face à lui et il vous aidera à choisir votre trajet de TER ou de car, vous donnera les horaires, vous indiquera la direction des toilettes ou du centre-ville. Le tout en répondant à votre voix dans un français très correct et un vocabulaire plutôt familier : 《Ok》, 《Nickel》, 《Pas de souci》, 《Merci pour ce moment sympa》. Quand il ne comprend pas la question ou ignore la réponse, il s’excuse : 《Pardon, je suis un peu tête en l’air》ou 《Même les robots peuvent se tromper》.\nLes informations sont doublées par écrit sur une tablette et un agent est à ses côtés en cas de difficulté. L’objectif n’est pas de remplacer les agents. Pepper n’est pas un vendeur et ne sait pas répondre à toutes les questions. (20 minutes.fr)",
    "exp": "✅ (B) 文中說 Pepper「depuis mercredi」在南特附近的「gare de Nort-sur-Erdre」這一個車站服務，所以這個計畫只在單一車站推出。\n❌ (A) 文章只提到一個車站，沒有說全法國都有，「dans toute la France」誇大了範圍。\n❌ (C) 機器人已經在車站實際為旅客提供資訊，並不是「尚未試行」（pas encore expérimenté）。\n❌ (D) 地點在法國羅亞爾河地區（Pays de la Loire），與瑞士（Suisse）無關。\n📚 出處：法語閱讀測驗（主旨與細節理解：計畫實施範圍）"
   },
   {
@@ -966,7 +966,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
     "C’est un homme"
    ],
    "a": 2,
-   "psg": "SNCF : Un robot humanoïde pour renseigner les voyageurs en Pays de la Loire Il mesure 1,20 m, a une mine sympathique, emploie volontiers le tutoiement, mais n’est pas humain. Depuis mercredi, un robot humanoïde nommé Pepper renseigne les voyageurs en gare de Nort-sur-Erde, près de Nantes. Présentez-vous face à lui et il vous aidera à choisir votre trajet de TER ou de car, vous donnera les horaires, vous indiquera la direction des toilettes ou du centre-ville. Le tout en répondant à votre voix dans un français très correct et un vocabulaire plutôt familier : 《Ok》, 《Nickel》, 《Pas de souci》, 《Merci pour ce moment sympa》. Quand il ne comprend pas la question ou ignore la réponse, il s’excuse : 《Pardon, je suis un peu tête en l’air》ou 《Même les robots peuvent se tromper》. Les informations sont doublées par écrit sur une tablette et un agent est à ses côtés en cas de difficulté. L’objectif n’est pas de remplacer les agents. Pepper n’est pas un vendeur et ne sait pas répondre à toutes les questions. (20 minutes.fr)",
+   "psg": "SNCF : Un robot humanoïde pour renseigner les voyageurs en Pays de la Loire Il mesure 1,20 m, a une mine sympathique, emploie volontiers le tutoiement, mais n’est pas humain. Depuis mercredi, un robot humanoïde nommé Pepper renseigne les voyageurs en gare de Nort-sur-Erde, près de Nantes.\nPrésentez-vous face à lui et il vous aidera à choisir votre trajet de TER ou de car, vous donnera les horaires, vous indiquera la direction des toilettes ou du centre-ville. Le tout en répondant à votre voix dans un français très correct et un vocabulaire plutôt familier : 《Ok》, 《Nickel》, 《Pas de souci》, 《Merci pour ce moment sympa》. Quand il ne comprend pas la question ou ignore la réponse, il s’excuse : 《Pardon, je suis un peu tête en l’air》ou 《Même les robots peuvent se tromper》.\nLes informations sont doublées par écrit sur une tablette et un agent est à ses côtés en cas de difficulté. L’objectif n’est pas de remplacer les agents. Pepper n’est pas un vendeur et ne sait pas répondre à toutes les questions. (20 minutes.fr)",
    "exp": "✅ (C) 文中直接寫「un robot humanoïde nommé Pepper」，Pepper 是一台人形機器人（robot）。\n❌ (A) 它雖然配有平板（tablette）顯示文字，但文章定義它為機器人，不是電腦（ordinateur）。\n❌ (B) 文章開頭就說它「n’est pas humain」（不是人類）。\n❌ (D) homme 指男人／人類，同樣與「n’est pas humain」矛盾。\n📚 出處：法語閱讀測驗（細節理解：人物身分辨識）"
   },
   {
@@ -981,7 +981,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
     "Travailler comme un vendeur"
    ],
    "a": 1,
-   "psg": "SNCF : Un robot humanoïde pour renseigner les voyageurs en Pays de la Loire Il mesure 1,20 m, a une mine sympathique, emploie volontiers le tutoiement, mais n’est pas humain. Depuis mercredi, un robot humanoïde nommé Pepper renseigne les voyageurs en gare de Nort-sur-Erde, près de Nantes. Présentez-vous face à lui et il vous aidera à choisir votre trajet de TER ou de car, vous donnera les horaires, vous indiquera la direction des toilettes ou du centre-ville. Le tout en répondant à votre voix dans un français très correct et un vocabulaire plutôt familier : 《Ok》, 《Nickel》, 《Pas de souci》, 《Merci pour ce moment sympa》. Quand il ne comprend pas la question ou ignore la réponse, il s’excuse : 《Pardon, je suis un peu tête en l’air》ou 《Même les robots peuvent se tromper》. Les informations sont doublées par écrit sur une tablette et un agent est à ses côtés en cas de difficulté. L’objectif n’est pas de remplacer les agents. Pepper n’est pas un vendeur et ne sait pas répondre à toutes les questions. (20 minutes.fr)",
+   "psg": "SNCF : Un robot humanoïde pour renseigner les voyageurs en Pays de la Loire Il mesure 1,20 m, a une mine sympathique, emploie volontiers le tutoiement, mais n’est pas humain. Depuis mercredi, un robot humanoïde nommé Pepper renseigne les voyageurs en gare de Nort-sur-Erde, près de Nantes.\nPrésentez-vous face à lui et il vous aidera à choisir votre trajet de TER ou de car, vous donnera les horaires, vous indiquera la direction des toilettes ou du centre-ville. Le tout en répondant à votre voix dans un français très correct et un vocabulaire plutôt familier : 《Ok》, 《Nickel》, 《Pas de souci》, 《Merci pour ce moment sympa》. Quand il ne comprend pas la question ou ignore la réponse, il s’excuse : 《Pardon, je suis un peu tête en l’air》ou 《Même les robots peuvent se tromper》.\nLes informations sont doublées par écrit sur une tablette et un agent est à ses côtés en cas de difficulté. L’objectif n’est pas de remplacer les agents. Pepper n’est pas un vendeur et ne sait pas répondre à toutes les questions. (20 minutes.fr)",
    "exp": "✅ (B) 標題就說 Pepper 用來「renseigner les voyageurs」（提供旅客資訊）：幫忙挑選 TER 或客運路線、告知時刻表、指引廁所與市中心方向。\n❌ (A) 文中沒有提到查票（contrôler les billets）的功能。\n❌ (C) 它只幫忙選路線、報時刻，沒有說能訂位（réserver des places）。\n❌ (D) 文末明說「Pepper n’est pas un vendeur」，它不是售票員。\n📚 出處：法語閱讀測驗（細節理解：功能與用途）"
   },
   {
@@ -1024,7 +1024,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
     "affaire"
    ],
    "a": 1,
-   "psg": "À: vero.nike@yahoo.fr Objet : dîner de classe Chère Véronique, En feuilletant le yearbook du Lycée, j’ai trouvé ton nom. J’aimerais bien reprendre contact avec toi car cette année, nous fêterons - déjà!! – les 10 ans de notre bac. À cette occasion, j’organise avec Jean et Pauline un dîner de classe le samedi 20 juin pour nous revoir et nous raconter nos vies. Essaie de te libérer ce soir-là, car plus nous serons nombreux, plus ce sera amusant. Je ne sais pas si tu es mariée ou si tu as un copain, mais nous demandons aux anciens élèves de venir sans leur partenaire. Réponds-moi s’il te plaît avant le 30 mai. Début juin, je t’enverrai des indications plus précises sur la soirée. Je compte sur toi! Très amicalement, Delphine, de Terminale ES.",
+   "psg": "À: vero.nike@yahoo.fr\nObjet : dîner de classe Chère Véronique, En feuilletant le yearbook du Lycée, j’ai trouvé ton nom. J’aimerais bien reprendre contact avec toi car cette année, nous fêterons - déjà!! – les 10 ans de notre bac.\nÀ cette occasion, j’organise avec Jean et Pauline un dîner de classe le samedi 20 juin pour nous revoir et nous raconter nos vies.\nEssaie de te libérer ce soir-là, car plus nous serons nombreux, plus ce sera amusant.\nJe ne sais pas si tu es mariée ou si tu as un copain, mais nous demandons aux anciens élèves de venir sans leur partenaire.\nRéponds-moi s’il te plaît avant le 30 mai. Début juin, je t’enverrai des indications plus précises sur la soirée.\nJe compte sur toi!\nTrès amicalement, Delphine, de Terminale ES.",
    "exp": "✅ (B) 信件以「Chère Véronique」開頭、「Très amicalement」結尾，使用 tu 稱呼，內容是老同學邀約聚餐，屬於朋友間的私人信件（amical）。\n❌ (A) scolaire 指學校公務性質，雖然提到高中同學，但信不是學校發出的通知。\n❌ (C) administratif 指行政公文，本信語氣親切隨性，不是公文。\n❌ (D) affaire 指商務往來，信中沒有任何生意內容。\n📚 出處：法語閱讀測驗（文體與語氣判斷：書信類型）"
   },
   {
@@ -1039,7 +1039,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
     "Une relation d’affaire de Véronique"
    ],
    "a": 0,
-   "psg": "À: vero.nike@yahoo.fr Objet : dîner de classe Chère Véronique, En feuilletant le yearbook du Lycée, j’ai trouvé ton nom. J’aimerais bien reprendre contact avec toi car cette année, nous fêterons - déjà!! – les 10 ans de notre bac. À cette occasion, j’organise avec Jean et Pauline un dîner de classe le samedi 20 juin pour nous revoir et nous raconter nos vies. Essaie de te libérer ce soir-là, car plus nous serons nombreux, plus ce sera amusant. Je ne sais pas si tu es mariée ou si tu as un copain, mais nous demandons aux anciens élèves de venir sans leur partenaire. Réponds-moi s’il te plaît avant le 30 mai. Début juin, je t’enverrai des indications plus précises sur la soirée. Je compte sur toi! Très amicalement, Delphine, de Terminale ES.",
+   "psg": "À: vero.nike@yahoo.fr\nObjet : dîner de classe Chère Véronique, En feuilletant le yearbook du Lycée, j’ai trouvé ton nom. J’aimerais bien reprendre contact avec toi car cette année, nous fêterons - déjà!! – les 10 ans de notre bac.\nÀ cette occasion, j’organise avec Jean et Pauline un dîner de classe le samedi 20 juin pour nous revoir et nous raconter nos vies.\nEssaie de te libérer ce soir-là, car plus nous serons nombreux, plus ce sera amusant.\nJe ne sais pas si tu es mariée ou si tu as un copain, mais nous demandons aux anciens élèves de venir sans leur partenaire.\nRéponds-moi s’il te plaît avant le 30 mai. Début juin, je t’enverrai des indications plus précises sur la soirée.\nJe compte sur toi!\nTrès amicalement, Delphine, de Terminale ES.",
    "exp": "✅ (A) Delphine 從高中紀念冊（yearbook du Lycée）找到 Véronique 的名字，並說要慶祝「notre bac」十週年，署名「de Terminale ES」，可知兩人是高中同班同學。\n❌ (B) 文中談的是 Lycée（高中）與 bac（高中會考），不是大學（université）。\n❌ (C) 她和 Véronique 一起慶祝「我們的」bac，是同學不是老師。\n❌ (D) 信件內容是同學聚會，與商務關係（relation d’affaire）無關。\n📚 出處：法語閱讀測驗（細節理解：人物關係）"
   },
   {
@@ -1054,7 +1054,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
     "Une fête de la famille"
    ],
    "a": 1,
-   "psg": "À: vero.nike@yahoo.fr Objet : dîner de classe Chère Véronique, En feuilletant le yearbook du Lycée, j’ai trouvé ton nom. J’aimerais bien reprendre contact avec toi car cette année, nous fêterons - déjà!! – les 10 ans de notre bac. À cette occasion, j’organise avec Jean et Pauline un dîner de classe le samedi 20 juin pour nous revoir et nous raconter nos vies. Essaie de te libérer ce soir-là, car plus nous serons nombreux, plus ce sera amusant. Je ne sais pas si tu es mariée ou si tu as un copain, mais nous demandons aux anciens élèves de venir sans leur partenaire. Réponds-moi s’il te plaît avant le 30 mai. Début juin, je t’enverrai des indications plus précises sur la soirée. Je compte sur toi! Très amicalement, Delphine, de Terminale ES.",
+   "psg": "À: vero.nike@yahoo.fr\nObjet : dîner de classe Chère Véronique, En feuilletant le yearbook du Lycée, j’ai trouvé ton nom. J’aimerais bien reprendre contact avec toi car cette année, nous fêterons - déjà!! – les 10 ans de notre bac.\nÀ cette occasion, j’organise avec Jean et Pauline un dîner de classe le samedi 20 juin pour nous revoir et nous raconter nos vies.\nEssaie de te libérer ce soir-là, car plus nous serons nombreux, plus ce sera amusant.\nJe ne sais pas si tu es mariée ou si tu as un copain, mais nous demandons aux anciens élèves de venir sans leur partenaire.\nRéponds-moi s’il te plaît avant le 30 mai. Début juin, je t’enverrai des indications plus précises sur la soirée.\nJe compte sur toi!\nTrès amicalement, Delphine, de Terminale ES.",
    "exp": "✅ (B) Delphine 籌辦「un dîner de classe」，邀請高中 Terminale ES 的老同學聚會，彼此敘舊（nous revoir et nous raconter nos vies）。\n❌ (A) Jean 和 Pauline 是共同籌辦人，聚會對象是全班同學，不只他們兩人。\n❌ (C) 日期雖是 6 月 20 日星期六，但文中沒說去餐廳，且只描述時間沒點出聚會的本質是同學會。\n❌ (D) 信中特別要求不帶伴侶，並不是家庭聚會（fête de la famille）。\n📚 出處：法語閱讀測驗（主旨理解：邀約內容）"
   },
   {
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
     "Pour fêter le nouvel An"
    ],
    "a": 2,
-   "psg": "À: vero.nike@yahoo.fr Objet : dîner de classe Chère Véronique, En feuilletant le yearbook du Lycée, j’ai trouvé ton nom. J’aimerais bien reprendre contact avec toi car cette année, nous fêterons - déjà!! – les 10 ans de notre bac. À cette occasion, j’organise avec Jean et Pauline un dîner de classe le samedi 20 juin pour nous revoir et nous raconter nos vies. Essaie de te libérer ce soir-là, car plus nous serons nombreux, plus ce sera amusant. Je ne sais pas si tu es mariée ou si tu as un copain, mais nous demandons aux anciens élèves de venir sans leur partenaire. Réponds-moi s’il te plaît avant le 30 mai. Début juin, je t’enverrai des indications plus précises sur la soirée. Je compte sur toi! Très amicalement, Delphine, de Terminale ES.",
+   "psg": "À: vero.nike@yahoo.fr\nObjet : dîner de classe Chère Véronique, En feuilletant le yearbook du Lycée, j’ai trouvé ton nom. J’aimerais bien reprendre contact avec toi car cette année, nous fêterons - déjà!! – les 10 ans de notre bac.\nÀ cette occasion, j’organise avec Jean et Pauline un dîner de classe le samedi 20 juin pour nous revoir et nous raconter nos vies.\nEssaie de te libérer ce soir-là, car plus nous serons nombreux, plus ce sera amusant.\nJe ne sais pas si tu es mariée ou si tu as un copain, mais nous demandons aux anciens élèves de venir sans leur partenaire.\nRéponds-moi s’il te plaît avant le 30 mai. Début juin, je t’enverrai des indications plus précises sur la soirée.\nJe compte sur toi!\nTrès amicalement, Delphine, de Terminale ES.",
    "exp": "✅ (C) 信中說「nous fêterons - déjà!! – les 10 ans de notre bac」，聚會是為了慶祝高中會考十週年。\n❌ (A) Delphine 還說不知道對方是否已婚，並不是慶祝婚禮（mariage）。\n❌ (B) 慶祝的是會考十週年，不是剛從高中畢業。\n❌ (D) 聚會在 6 月 20 日，與新年（nouvel An）無關。\n📚 出處：法語閱讀測驗（細節理解：事件緣由）"
   },
   {
@@ -1084,7 +1084,7 @@ window.APP_EXAM_PAPERS['tou-107-1-l006'] = {
     "Les anciens de Terminale ES et leur famille"
    ],
    "a": 0,
-   "psg": "À: vero.nike@yahoo.fr Objet : dîner de classe Chère Véronique, En feuilletant le yearbook du Lycée, j’ai trouvé ton nom. J’aimerais bien reprendre contact avec toi car cette année, nous fêterons - déjà!! – les 10 ans de notre bac. À cette occasion, j’organise avec Jean et Pauline un dîner de classe le samedi 20 juin pour nous revoir et nous raconter nos vies. Essaie de te libérer ce soir-là, car plus nous serons nombreux, plus ce sera amusant. Je ne sais pas si tu es mariée ou si tu as un copain, mais nous demandons aux anciens élèves de venir sans leur partenaire. Réponds-moi s’il te plaît avant le 30 mai. Début juin, je t’enverrai des indications plus précises sur la soirée. Je compte sur toi! Très amicalement, Delphine, de Terminale ES.",
+   "psg": "À: vero.nike@yahoo.fr\nObjet : dîner de classe Chère Véronique, En feuilletant le yearbook du Lycée, j’ai trouvé ton nom. J’aimerais bien reprendre contact avec toi car cette année, nous fêterons - déjà!! – les 10 ans de notre bac.\nÀ cette occasion, j’organise avec Jean et Pauline un dîner de classe le samedi 20 juin pour nous revoir et nous raconter nos vies.\nEssaie de te libérer ce soir-là, car plus nous serons nombreux, plus ce sera amusant.\nJe ne sais pas si tu es mariée ou si tu as un copain, mais nous demandons aux anciens élèves de venir sans leur partenaire.\nRéponds-moi s’il te plaît avant le 30 mai. Début juin, je t’enverrai des indications plus précises sur la soirée.\nJe compte sur toi!\nTrès amicalement, Delphine, de Terminale ES.",
    "exp": "✅ (A) 信中說「nous demandons aux anciens élèves de venir sans leur partenaire」，只邀請 Terminale ES 的老同學本人參加。\n❌ (B) 明確要求不帶伴侶（sans leur partenaire）。\n❌ (C) 聚會對象是同學本人，不是同學的家人。\n❌ (D) 同樣沒有邀請家人，只有老同學本人。\n📚 出處：法語閱讀測驗（細節理解：參加資格）"
   },
   {

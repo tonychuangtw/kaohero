@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e018'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "ceil(float number)為 PHP 程式語言的函數，下列程式中 M、X 均為整數，其中 M 代表某一月份，X 代表某一常數。若要計算返回值為四季，試問 X 值應為何？<?php$nextint=ceil(M/X);echo $nextint;?>",
+   "q": "ceil(float number)為 PHP 程式語言的函數，下列程式中 M、X 均為整數，其中 M 代表某一月份，X 代表某一常數。若要計算返回值為四季，試問 X 值應為何？\n<?php\n$nextint=ceil(M/X);\necho $nextint;\n?>",
    "o": [
     "3",
     "4",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e018'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列程式的輸出結果為何？A=15W= A Mod 6Select Case WCase 0Print “John”;Case 1Print “Mary”;Case 2Print “Peter”;Case ElsePrint “David”;End Select",
+   "q": "下列程式的輸出結果為何？\nA=15\nW= A Mod 6\nSelect Case W\n  Case 0\n    Print “John”;\n  Case 1\n    Print “Mary”;\n  Case 2\n    Print “Peter”;\n  Case Else\n    Print “David”;\nEnd Select",
    "o": [
     "John",
     "Mary",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e018'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列程式的輸出結果為何？X=100Call M(X)IF X=100 ThenPrint “A”;ElsePrint “B”;End IFSub M(B)B=B+1End Sub",
+   "q": "下列程式的輸出結果為何？\nX=100\nCall M(X)\nIF X=100 Then\n  Print “A”;\nElse\n  Print “B”;\nEnd IF\nSub M(B)\n  B=B+1\nEnd Sub",
    "o": [
     "A",
     "B",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e018'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列程式的 Print SUM(5)結果為何？Function SUM(N)IF N <= 1 ThenSUM=0ElseSUM = SUM (N-1)+NEnd IFEnd Function",
+   "q": "下列程式的 Print SUM(5)結果為何？\nFunction SUM(N)\n  IF N <= 1 Then\n     SUM=0\n  Else\n     SUM = SUM (N-1)+N\n  End IF\nEnd Function",
    "o": [
     "12",
     "13",
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e018'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列 Visual Basic 程式執行後，會印出什麼結果？Dim A(3,3),B,C As Integer For C=1 To 3For B=1 To 3A(B,C)= A(B-1,C-1)+(B+C)*2Next BNext CPrint A(3,3)",
+   "q": "下列 Visual Basic 程式執行後，會印出什麼結果？\nDim A(3,3),B,C As Integer\nFor C=1 To 3\nFor B=1 To 3\nA(B,C)= A(B-1,C-1)+(B+C)*2\nNext B\nNext C\nPrint A(3,3)",
    "o": [
     "16",
     "24",
@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e018'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列 Visual Basic 程式執行後，會印出什麼結果？Dim A(5),B As IntegerA(1)=0A(2)=1For B=3 To 5A(B)=B+A(B-1)+A(B-2)Next BPrint A(5)",
+   "q": "下列 Visual Basic 程式執行後，會印出什麼結果？\nDim A(5),B As Integer\nA(1)=0\nA(2)=1\nFor B=3 To 5\nA(B)=B+A(B-1)+A(B-2)\nNext B\nPrint A(5)",
    "o": [
     "18",
     "20",
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e018'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "在下列 SQL 語言中，何者為查詢條件？SELECT NAME,NO,MATHFROM STUDENTWHERE MATH >90",
+   "q": "在下列 SQL 語言中，何者為查詢條件？\nSELECT NAME,NO,MATH\nFROM STUDENT\nWHERE MATH >90",
    "o": [
     "MATH >90",
     "STUDENT",

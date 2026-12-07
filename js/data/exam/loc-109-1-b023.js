@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式碼，若輸入值為2，則：int i=3,j,power;scanf(\"%d\",&power);switch (power){case 1:j=i;break;case 2:j=i*i;case 3:j=i*i*i;break;default:j=0;}",
+   "q": "執行下列 C 程式碼，若輸入值為2，則：\nint i=3,j,power;\nscanf(\"%d\",&power);\nswitch (power)\n{\n case 1:\n  j=i;\n   break;\n case 2:\n  j=i*i;\n case 3:\n  j=i*i*i;\n   break;\n default:\n  j=0;\n}",
    "o": [
     "j=0",
     "j=3",
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "C 語言程式中，陣列 A 宣告如下：int A[20][200];程式中並有一行敘述如下：*(A+420)=1000;此敘述所執行的運算與下列何者相同？",
+   "q": "C 語言程式中，陣列 A 宣告如下：\nint A[20][200];\n程式中並有一行敘述如下：\n*(A+420)=1000;\n此敘述所執行的運算與下列何者相同？",
    "o": [
     "A[4][20]=1000;",
     "A[2][20]=1000;",
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {int i=0,sum=0;while(i<100){if((i%5==0) && (i%7==0))sum+=i;i=i+1;}cout<< sum <<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main( ) {\n     int i=0,sum=0;\n     while(i<100){\n         if((i%5==0) && (i%7==0))\n             sum+=i;\n         i=i+1;\n    }\n     cout<< sum <<endl;\n     return 0;\n}",
    "o": [
     "70",
     "105",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式後，輸出為何？#include <stdio.h>int main() {int a = 0;switch (a) {case 0:a += 10;case 1:a += 20;default:a -= 5;}printf(“%d\\n”, a);return 0;}",
+   "q": "執行下列 C 語言程式後，輸出為何？\n#include <stdio.h>\nint main() {\n     int a = 0;\n     switch (a) {\n       case 0:\n         a += 10;\n       case 1:\n         a += 20;\n       default:\n         a -= 5;\n    }\n    printf(“%d\\n”, a);\n    return 0;\n}",
    "o": [
     "10",
     "20",
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列 Java 程式的執行結果為何？class A {public void op(int a, int b, int c) {System.out.println(\"三個數字不相等\");}public void op(double a, int b, int c) {System.out.println(\"三個數字相等\");}public static void main(String[] args) {A demo = new A();demo.op(3.0, 3, 4);demo.op(3, 3, 3);}}",
+   "q": "下列 Java 程式的執行結果為何？\nclass A {\n      public void op(int a, int b, int c) {\n           System.out.println(\"三個數字不相等\");\n      }\n      public void op(double a, int b, int c) {\n           System.out.println(\"三個數字相等\");\n      }\n      public static void main(String[] args) {\n         A demo = new A();\n         demo.op(3.0, 3, 4);\n         demo.op(3, 3, 3);\n      }\n}",
    "o": [
     "三個數字不相等 三個數字不相等",
     "三個數字相等 三個數字相等",
@@ -457,7 +457,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b023'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，輸出的數字為何？int main( ) {int B[]={2,4,6,8,10,12,14,16,18,20};int *p1=&B[8];int *p2;p2=p1-4;cout<< *p2 <<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，輸出的數字為何？\nint main( ) {\n     int B[]={2,4,6,8,10,12,14,16,18,20};\n     int *p1=&B[8];\n     int *p2;\n     p2=p1-4;\n     cout<< *p2 <<endl;\n     return 0;\n}",
    "o": [
     "6",
     "8",

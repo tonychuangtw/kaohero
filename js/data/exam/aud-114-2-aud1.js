@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['aud-114-2-aud1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "外側上橄欖核（lateral superior olive, LSO）及內側上橄欖核（medial superior olive, MSO）均屬於聽覺系統上傳路徑（afferent pathways）的一部分，下列關於外側及內側上橄欖核之敘述何者正確？① LSO接受雙側前腹側耳蝸神經核（anterior ventral cochlear nucleus, AVCN）的訊息輸入 ② LSO接受雙側後腹側耳蝸神經核（posterior ventral cochlear nucleus, PVCN）的訊息輸入 ③ MSO接受雙側前腹側耳蝸神經核（anterior ventral cochlear nucleus, AVCN）的訊息輸入 ④ MSO接受雙側後腹側耳蝸神經核（posterior ventral cochlear nucleus, PVCN）的訊息輸入",
+   "q": "外側上橄欖核（lateral superior olive, LSO）及內側上橄欖核（medial superior olive, MSO）均屬於聽覺系統上傳路徑（afferent pathways）的一部分，下列關於外側及內側上橄欖核之敘述何者正確？\n① LSO接受雙側前腹側耳蝸神經核（anterior ventral cochlear nucleus, AVCN）的訊息輸入 ② LSO接受雙側後腹側耳蝸神經核（posterior ventral cochlear nucleus, PVCN）的訊息輸入 ③ MSO接受雙側前腹側耳蝸神經核（anterior ventral cochlear nucleus, AVCN）的訊息輸入 ④ MSO接受雙側後腹側耳蝸神經核（posterior ventral cochlear nucleus, PVCN）的訊息輸入",
    "o": [
     "①②④",
     "①③",

@@ -947,7 +947,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "吳小姐46歲，罹患乳癌第二期，手術切除局部乳房，術後第一次化學治療（C/T）後第7天回診。病人體溫38.6℃、WBC 900 cells/mm³、segs 20%、bands 10%、lymphocyte 15%；吳小姐並沒有任何低血壓及其他感染症狀。依序回答下列三題。病人現在的絕對嗜中性球數（absolute neutrophil count）為多少？",
+   "q": "吳小姐46歲，罹患乳癌第二期，手術切除局部乳房，術後第一次化學治療（C/T）後第7天回診。病人體溫38.6℃、WBC 900 cells/mm³、segs 20%、bands 10%、lymphocyte 15%；吳小姐並沒有任何低血壓及其他感染症狀。依序回答下列三題。\n病人現在的絕對嗜中性球數（absolute neutrophil count）為多少？",
    "o": [
     "180 cells/mm³",
     "90 cells/mm³",
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "國一的王同學，曾有運動時發作氣喘之病史，最近3年沒有發作，想參加桌球社，每次練習1小時。依序回答下列三題。最合適之預防性措施為何？",
+   "q": "國一的王同學，曾有運動時發作氣喘之病史，最近3年沒有發作，想參加桌球社，每次練習1小時。依序回答下列三題。\n最合適之預防性措施為何？",
    "o": [
     "不建議參加桌球社",
     "運動前使用inhaled albuterol 2 puffs",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "王先生患有高血壓、糖尿病及高血脂，半年前發生急性心肌梗塞，醫師處方glimepiride 4 mg qd, metoprolol100 mg qd, ramipril 5 mg qd以及lovastatin 40 mg qd，一個月後王先生開始有肌肉疼痛，最近常感覺疲倦，食慾不振，依序回答下列三題。王先生應立刻到醫院做那些檢查？①胸部X光檢查 ②心電圖 ③肝功能 ④腎功能 ⑤血中creatine kinase",
+   "q": "王先生患有高血壓、糖尿病及高血脂，半年前發生急性心肌梗塞，醫師處方glimepiride 4 mg qd, metoprolol100 mg qd, ramipril 5 mg qd以及lovastatin 40 mg qd，一個月後王先生開始有肌肉疼痛，最近常感覺疲倦，食慾不振，依序回答下列三題。\n王先生應立刻到醫院做那些檢查？①胸部X光檢查 ②心電圖 ③肝功能 ④腎功能 ⑤血中creatine kinase",
    "o": [
     "①②③",
     "②③④",
@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "病人接受CHOP的處方治療，如下：CHOP RegimenPre-medicationDexamethasone 10 mg IV infusion 5 min, 15 min before C/T Metoclopramide 10 mg IV over 15 min, 30 min before C/T, then 10 mg IV q6h × 1 day Granisetron 2 mg PO, 60 min before C/T ChemotherapyCyclophosphamide 750 mg/m² IV slowly push 3-5 min on day 1; then Doxorubicin 40 mg/m² IV slowly push 3-5 min on day 1; then Vincristine 1.4 mg/m² IV slowly push on day 1 (max. 2 mg ); then Prednisolone 40 mg/m²/day PO bid × 5 days Allopurinol 100 mg PO tid x 5 days started on day before chemotherapy Cumulative dose of doxorubicin after this chemotherapy: 64 mg/m² 依序回答下列三題。CHOP處方中何者血管外滲（extravasation）會造成嚴重傷害？",
+   "q": "病人接受CHOP的處方治療，如下：\nCHOP Regimen\nPre-medication\n Dexamethasone 10 mg IV infusion 5 min, 15 min before C/T\n Metoclopramide 10 mg IV over 15 min, 30 min before C/T, then 10 mg IV q6h × 1 day Granisetron 2 mg PO, 60 min before C/T\nChemotherapy\n    Cyclophosphamide 750 mg/m² IV slowly push 3-5 min on day 1; then Doxorubicin 40 mg/m² IV slowly push 3-5 min on day 1; then Vincristine 1.4 mg/m² IV slowly push on day 1 (max. 2 mg ); then Prednisolone 40 mg/m²/day PO bid × 5 days\nAllopurinol 100 mg PO tid x 5 days started on day before chemotherapy Cumulative dose of doxorubicin after this chemotherapy: 64 mg/m² 依序回答下列三題。\nCHOP處方中何者血管外滲（extravasation）會造成嚴重傷害？",
    "o": [
     "cyclophosphamide",
     "dexamethasone",

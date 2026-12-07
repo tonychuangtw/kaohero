@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於缺氧細胞輻射增敏劑（hypoxic cell radiosensitizer）？①misonidazole ②nimorazole ③cystaphos（WR-638） ④amifostine（WR-2721）",
+   "q": "下列何者屬於缺氧細胞輻射增敏劑（hypoxic cell radiosensitizer）？\n①misonidazole ②nimorazole ③cystaphos（WR-638） ④amifostine（WR-2721）",
    "o": [
     "僅①②",
     "僅②③",

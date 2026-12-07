@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Reservation: Hello, Hotel Four Corners. How may I help you? John: Hello, I would like to ＿＿＿ a room for three days.",
+   "q": "Reservation: Hello, Hotel Four Corners. How may I help you?\nJohn: Hello, I would like to ＿＿＿ a room for three days.",
    "o": [
     "place",
     "order",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Visitor: How often does the bus run from here to the airport? Receptionist: ＿＿＿",
+   "q": "Visitor: How often does the bus run from here to the airport?\nReceptionist: ＿＿＿",
    "o": [
     "The plane leaves in an hour.",
     "Every 20 minutes.",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Visitor: I’d like some information about accommodations, please. Information center: ＿＿＿",
+   "q": "Visitor: I’d like some information about accommodations, please.\nInformation center: ＿＿＿",
    "o": [
     "The hotel price in this area ranges from 2,000 to 3,000 NT dollars.",
     "There are a lot of foreign visitors from Japan and Korea.",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I’d like to reserve a table for a party of five tonight at 7 o’clock, please. Receptionist: ＿＿＿",
+   "q": "Guest: I’d like to reserve a table for a party of five tonight at 7 o’clock, please.\nReceptionist: ＿＿＿",
    "o": [
     "Yes, it is 120 dollars.",
     "Oh, that will be too much.",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Person A: Is the next seat taken?Person B: ＿＿＿",
+   "q": "Person A: Is the next seat taken?\nPerson B: ＿＿＿",
    "o": [
     "Don’t worry.",
     "You don’t want to know.",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Why is my order taking so long? Server: I’m sorry, sir. ＿＿＿",
+   "q": "Guest: Why is my order taking so long?\nServer: I’m sorry, sir. ＿＿＿",
    "o": [
     "I’ll check on it right now. It shouldn’t be too long.",
     "I have nothing to do with this delay.",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Guest: Is the tip included in the bill? Server: ＿＿＿",
+   "q": "Guest: Is the tip included in the bill?\nServer: ＿＿＿",
    "o": [
     "The tip is extra, sir.",
     "Tipping is appreciated.",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A: Excuse me. I ordered a Big Mac, not a chicken sandwich. B: ＿＿＿ I’ll get your order fixed right now.",
+   "q": "A: Excuse me. I ordered a Big Mac, not a chicken sandwich.\nB: ＿＿＿ I’ll get your order fixed right now.",
    "o": [
     "What did you say?",
     "Did you say that?",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A: Would you like anything to drink?B: ＿＿＿",
+   "q": "A: Would you like anything to drink?\nB: ＿＿＿",
    "o": [
     "To go, please.",
     "Sure, it is free.",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A: How big is the memory card?B: ＿＿＿",
+   "q": "A: How big is the memory card?\nB: ＿＿＿",
    "o": [
     "It is 128 kg.",
     "It is 36 megapixels.",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A: I’m kind of in a hurry. Could you please drive a little faster?B: Sorry, I’m already going very fast, close to the ＿＿＿ .",
+   "q": "A: I’m kind of in a hurry. Could you please drive a little faster?\nB: Sorry, I’m already going very fast, close to the ＿＿＿ .",
    "o": [
     "curb side",
     "tunnel end",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Customs officer: What is the purpose of your visit? Tourist: ＿＿＿ Customs officer: No problem.",
+   "q": "Customs officer: What is the purpose of your visit?\nTourist: ＿＿＿\nCustoms officer: No problem.",
    "o": [
     "My uncle lives here.",
     "I've booked a hotel for my trip.",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "A: Excuse me. Could you please tell me the way to the Empire State Building?B: ＿＿＿",
+   "q": "A: Excuse me. Could you please tell me the way to the Empire State Building?\nB: ＿＿＿",
    "o": [
     "It’s in the heart of the city.",
     "Bus number 24 goes there.",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ B: Go down this street, turn left, and you should see it on your right.",
+   "q": "A: ＿＿＿\nB: Go down this street, turn left, and you should see it on your right.",
    "o": [
     "Excuse me. How do I get to the modern gallery center by bus?",
     "I’m going to the city library. Can you show me which train to take?",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A:Excuse me. Where can I find some jackets? B: ＿＿＿ A: Medium should be fine.",
+   "q": "A:Excuse me. Where can I find some jackets?\nB: ＿＿＿\nA: Medium should be fine.",
    "o": [
     "Do you want to request a refund?",
     "What size do you wear?",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A: Do I need tickets for Taiwan Culinary Exhibition?B: ＿＿＿",
+   "q": "A: Do I need tickets for Taiwan Culinary Exhibition?\nB: ＿＿＿",
    "o": [
     "We would be delighted to see you there.",
     "You can donate five dollars to the museum.",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "A: Where does the tour start off?B: ＿＿＿",
+   "q": "A: Where does the tour start off?\nB: ＿＿＿",
    "o": [
     "It begins at 1:30.",
     "We'll join the group at 2 o'clock.",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A: My suitcase didn't appear on the ＿＿＿ .B: Do you have your claim ticket? I need to get your tag number.",
+   "q": "A: My suitcase didn't appear on the ＿＿＿ .\nB: Do you have your claim ticket? I need to get your tag number.",
    "o": [
     "circle",
     "carousel",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "A: Do you need anything else? B: No, that will be ＿＿＿ . Thanks.",
+   "q": "A: Do you need anything else?\nB: No, that will be ＿＿＿ . Thanks.",
    "o": [
     "nice",
     "all",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "A: I lost my passport!B: Did you notice anyone ＿＿＿ ?",
+   "q": "A: I lost my passport!\nB: Did you notice anyone ＿＿＿ ?",
    "o": [
     "hesitant",
     "reluctant",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Customs officer: How long will you be staying?Tourist: ＿＿＿ .",
+   "q": "Customs officer: How long will you be staying?\nTourist: ＿＿＿ .",
    "o": [
     "A week",
     "New York",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
     "Shakespeare"
    ],
    "a": 2,
-   "psg": "For some museums in the world, love is in the air all year round. The Palazzo Filomela in Venice is better known as the Museum of Love. This museum was once the private home of a famous 16th-century singer. On the walls, you can see paintings of legendary lovers, such as the god Cupid and his lover, Psyche. For many, love and chocolate go hand in hand, so a visit to the Chocolate Museum in Cologne, Germany, makes sense. There, visitors can learn about the history of chocolate and watch chocolate bars being made. The museum also gives out wafers that were dipped in chocolate from a three-meter-high chocolate fountain. What is more, the Diamond Museum Amsterdam in Holland is the place to go when your’re ready to take your love to the next level. At this museum, you can learn about diamonds, including how to tell a real one from a fake one. You may also get some ideas about which diamond to buy when you’re getting engaged. Shakespeare once wrote, “Love looks not with the eyes, but with the mind.” Thanks to these special museums, we can all open our minds to, and fill our hearts with, love.",
+   "psg": "For some museums in the world, love is in the air all year round.\nThe Palazzo Filomela in Venice is better known as the Museum of Love. This museum was once the private home of a famous 16th-century singer. On the walls, you can see paintings of legendary lovers, such as the god Cupid and his lover, Psyche.\nFor many, love and chocolate go hand in hand, so a visit to the Chocolate Museum in Cologne, Germany, makes sense. There, visitors can learn about the history of chocolate and watch chocolate bars being made. The museum also gives out wafers that were dipped in chocolate from a three-meter-high chocolate fountain.\nWhat is more, the Diamond Museum Amsterdam in Holland is the place to go when your’re ready to take your love to the next level. At this museum, you can learn about diamonds, including how to tell a real one from a fake one. You may also get some ideas about which diamond to buy when you’re getting engaged.\nShakespeare once wrote, “Love looks not with the eyes, but with the mind.” Thanks to these special museums, we can all open our minds to, and fill our hearts with, love.",
    "exp": "✅ (C) 文中提到威尼斯的 Palazzo Filomela（愛情博物館）「was once the private home of a famous 16th-century singer」，曾是 16 世紀知名歌手的私人宅邸，故答 Venice。\n❌ (A) Amsterdam（阿姆斯特丹）是鑽石博物館所在地，文中未提到它曾是歌手住所。\n❌ (B) Cologne（科隆）是巧克力博物館所在地，介紹的是巧克力歷史與製作，與歌手無關。\n❌ (D) Shakespeare（莎士比亞）是文末被引用名言的劇作家，是人名而非地點，也不是歌手。\n📚 出處：英文閱讀測驗：細節題（定位關鍵字 16th-century singer）"
   },
   {
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 該句字面為「愛不是用眼睛看，而是用心靈看」，意即不以外貌論人，而看重內在，故選「愛看的不是外表而是一個人的內在」。\n❌ (A) 「愛是盲目而不理性的」只取了 not with the eyes 的前半，忽略後半 but with the mind 所強調的以心判斷。\n❌ (B) 「愛既不是你所見也不是你所想」與原句後半 but with the mind 直接牴觸。\n❌ (D) 「一見鍾情不可靠」屬額外延伸，原句並未論及初見面的情感。\n📚 出處：莎士比亞《仲夏夜之夢》名句 Love looks not with the eyes, but with the mind.",
-   "psg": "For some museums in the world, love is in the air all year round. The Palazzo Filomela in Venice is better known as the Museum of Love. This museum was once the private home of a famous 16th-century singer. On the walls, you can see paintings of legendary lovers, such as the god Cupid and his lover, Psyche. For many, love and chocolate go hand in hand, so a visit to the Chocolate Museum in Cologne, Germany, makes sense. There, visitors can learn about the history of chocolate and watch chocolate bars being made. The museum also gives out wafers that were dipped in chocolate from a three-meter-high chocolate fountain. What is more, the Diamond Museum Amsterdam in Holland is the place to go when your’re ready to take your love to the next level. At this museum, you can learn about diamonds, including how to tell a real one from a fake one. You may also get some ideas about which diamond to buy when you’re getting engaged. Shakespeare once wrote, “Love looks not with the eyes, but with the mind.” Thanks to these special museums, we can all open our minds to, and fill our hearts with, love."
+   "psg": "For some museums in the world, love is in the air all year round.\nThe Palazzo Filomela in Venice is better known as the Museum of Love. This museum was once the private home of a famous 16th-century singer. On the walls, you can see paintings of legendary lovers, such as the god Cupid and his lover, Psyche.\nFor many, love and chocolate go hand in hand, so a visit to the Chocolate Museum in Cologne, Germany, makes sense. There, visitors can learn about the history of chocolate and watch chocolate bars being made. The museum also gives out wafers that were dipped in chocolate from a three-meter-high chocolate fountain.\nWhat is more, the Diamond Museum Amsterdam in Holland is the place to go when your’re ready to take your love to the next level. At this museum, you can learn about diamonds, including how to tell a real one from a fake one. You may also get some ideas about which diamond to buy when you’re getting engaged.\nShakespeare once wrote, “Love looks not with the eyes, but with the mind.” Thanks to these special museums, we can all open our minds to, and fill our hearts with, love."
   },
   {
    "n": 73,
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
     "Diamond Museum Amsterdam"
    ],
    "a": 3,
-   "psg": "For some museums in the world, love is in the air all year round. The Palazzo Filomela in Venice is better known as the Museum of Love. This museum was once the private home of a famous 16th-century singer. On the walls, you can see paintings of legendary lovers, such as the god Cupid and his lover, Psyche. For many, love and chocolate go hand in hand, so a visit to the Chocolate Museum in Cologne, Germany, makes sense. There, visitors can learn about the history of chocolate and watch chocolate bars being made. The museum also gives out wafers that were dipped in chocolate from a three-meter-high chocolate fountain. What is more, the Diamond Museum Amsterdam in Holland is the place to go when your’re ready to take your love to the next level. At this museum, you can learn about diamonds, including how to tell a real one from a fake one. You may also get some ideas about which diamond to buy when you’re getting engaged. Shakespeare once wrote, “Love looks not with the eyes, but with the mind.” Thanks to these special museums, we can all open our minds to, and fill our hearts with, love.",
+   "psg": "For some museums in the world, love is in the air all year round.\nThe Palazzo Filomela in Venice is better known as the Museum of Love. This museum was once the private home of a famous 16th-century singer. On the walls, you can see paintings of legendary lovers, such as the god Cupid and his lover, Psyche.\nFor many, love and chocolate go hand in hand, so a visit to the Chocolate Museum in Cologne, Germany, makes sense. There, visitors can learn about the history of chocolate and watch chocolate bars being made. The museum also gives out wafers that were dipped in chocolate from a three-meter-high chocolate fountain.\nWhat is more, the Diamond Museum Amsterdam in Holland is the place to go when your’re ready to take your love to the next level. At this museum, you can learn about diamonds, including how to tell a real one from a fake one. You may also get some ideas about which diamond to buy when you’re getting engaged.\nShakespeare once wrote, “Love looks not with the eyes, but with the mind.” Thanks to these special museums, we can all open our minds to, and fill our hearts with, love.",
    "exp": "✅ (D) 文中說鑽石博物館是「when you're ready to take your love to the next level」該去的地方，還能得到「which diamond to buy when you're getting engaged」的點子；準備求婚（ask someone to marry you）正對應訂婚買鑽戒。\n❌ (A) Palazzo Filomela 是威尼斯的愛情博物館，主要展示傳說戀人的畫作，與求婚選鑽戒無關。\n❌ (B) Chocolate Museum 是讓人了解巧克力歷史、看巧克力製作的地方，文中未連結到求婚。\n❌ (C) Museum of Relationship 文中根本沒有提到，屬於無中生有的選項。\n📚 出處：英文閱讀測驗：細節推論題（get engaged ＝ 訂婚、求婚）"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
     "Because many people believe that love and chocolate are closely connected."
    ],
    "a": 3,
-   "psg": "For some museums in the world, love is in the air all year round. The Palazzo Filomela in Venice is better known as the Museum of Love. This museum was once the private home of a famous 16th-century singer. On the walls, you can see paintings of legendary lovers, such as the god Cupid and his lover, Psyche. For many, love and chocolate go hand in hand, so a visit to the Chocolate Museum in Cologne, Germany, makes sense. There, visitors can learn about the history of chocolate and watch chocolate bars being made. The museum also gives out wafers that were dipped in chocolate from a three-meter-high chocolate fountain. What is more, the Diamond Museum Amsterdam in Holland is the place to go when your’re ready to take your love to the next level. At this museum, you can learn about diamonds, including how to tell a real one from a fake one. You may also get some ideas about which diamond to buy when you’re getting engaged. Shakespeare once wrote, “Love looks not with the eyes, but with the mind.” Thanks to these special museums, we can all open our minds to, and fill our hearts with, love.",
+   "psg": "For some museums in the world, love is in the air all year round.\nThe Palazzo Filomela in Venice is better known as the Museum of Love. This museum was once the private home of a famous 16th-century singer. On the walls, you can see paintings of legendary lovers, such as the god Cupid and his lover, Psyche.\nFor many, love and chocolate go hand in hand, so a visit to the Chocolate Museum in Cologne, Germany, makes sense. There, visitors can learn about the history of chocolate and watch chocolate bars being made. The museum also gives out wafers that were dipped in chocolate from a three-meter-high chocolate fountain.\nWhat is more, the Diamond Museum Amsterdam in Holland is the place to go when your’re ready to take your love to the next level. At this museum, you can learn about diamonds, including how to tell a real one from a fake one. You may also get some ideas about which diamond to buy when you’re getting engaged.\nShakespeare once wrote, “Love looks not with the eyes, but with the mind.” Thanks to these special museums, we can all open our minds to, and fill our hearts with, love.",
    "exp": "✅ (D) 文中寫「For many, love and chocolate go hand in hand, so a visit to the Chocolate Museum … makes sense」，go hand in hand 意為「密切相關」，作者是因為許多人認為愛情與巧克力緊密相連，才把巧克力博物館放進「愛情主題」的文章裡。\n❌ (A) 了解巧克力歷史只是該館的參觀內容，不是作者介紹它的理由。\n❌ (B) 文中沒有說手工巧克力是表達愛意的最佳方式，屬過度推論。\n❌ (C) 三公尺高的巧克力噴泉只是館內細節，並非作者寫入本文的原因。\n📚 出處：英文閱讀測驗：作者目的題（片語 go hand in hand）"
   },
   {
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
    ],
    "a": 0,
    "exp": "✅ (A) Love is in the air 是英語慣用語，指「處處洋溢著愛的氣氛」，即愛無所不在。\n❌ (B) 「愛像空氣一樣」只停留在字面比喻，未表達慣用語「四處瀰漫」的意思。\n❌ (C) 「愛是看不見的」著眼於空氣無形，但此語強調氛圍濃厚而非不可見。\n❌ (D) 「愛很不可靠」與慣用語的正面語氣完全相反。\n📚 出處：英語慣用語：Love is in the air（處處充滿愛的氣氛）",
-   "psg": "For some museums in the world, love is in the air all year round. The Palazzo Filomela in Venice is better known as the Museum of Love. This museum was once the private home of a famous 16th-century singer. On the walls, you can see paintings of legendary lovers, such as the god Cupid and his lover, Psyche. For many, love and chocolate go hand in hand, so a visit to the Chocolate Museum in Cologne, Germany, makes sense. There, visitors can learn about the history of chocolate and watch chocolate bars being made. The museum also gives out wafers that were dipped in chocolate from a three-meter-high chocolate fountain. What is more, the Diamond Museum Amsterdam in Holland is the place to go when your’re ready to take your love to the next level. At this museum, you can learn about diamonds, including how to tell a real one from a fake one. You may also get some ideas about which diamond to buy when you’re getting engaged. Shakespeare once wrote, “Love looks not with the eyes, but with the mind.” Thanks to these special museums, we can all open our minds to, and fill our hearts with, love."
+   "psg": "For some museums in the world, love is in the air all year round.\nThe Palazzo Filomela in Venice is better known as the Museum of Love. This museum was once the private home of a famous 16th-century singer. On the walls, you can see paintings of legendary lovers, such as the god Cupid and his lover, Psyche.\nFor many, love and chocolate go hand in hand, so a visit to the Chocolate Museum in Cologne, Germany, makes sense. There, visitors can learn about the history of chocolate and watch chocolate bars being made. The museum also gives out wafers that were dipped in chocolate from a three-meter-high chocolate fountain.\nWhat is more, the Diamond Museum Amsterdam in Holland is the place to go when your’re ready to take your love to the next level. At this museum, you can learn about diamonds, including how to tell a real one from a fake one. You may also get some ideas about which diamond to buy when you’re getting engaged.\nShakespeare once wrote, “Love looks not with the eyes, but with the mind.” Thanks to these special museums, we can all open our minds to, and fill our hearts with, love."
   },
   {
    "n": 76,

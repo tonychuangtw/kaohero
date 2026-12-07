@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會影響平均氣道壓（mean airway pressure）？①尖峰吸氣壓（peak inspiratory pressure） ②吸氣時間（inspiratory time） ③呼吸次數（respiratory rate） ④吐氣末陽壓（end-expiratory pressure）",
+   "q": "下列何者會影響平均氣道壓（mean airway pressure）？\n①尖峰吸氣壓（peak inspiratory pressure） ②吸氣時間（inspiratory time） ③呼吸次數（respiratory rate） ④吐氣末陽壓（end-expiratory pressure）",
    "o": [
     "僅①",
     "僅①②",
@@ -219,7 +219,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "病人使用呼吸器，並有自發性呼吸時，下列何者組成經呼吸系統壓（transrespiratory pressure）？①呼吸器產生的壓力 ②病人吸氣肌肉產生的壓力 ③病人吐氣肌肉產生的壓力",
+   "q": "病人使用呼吸器，並有自發性呼吸時，下列何者組成經呼吸系統壓（transrespiratory pressure）？\n①呼吸器產生的壓力 ②病人吸氣肌肉產生的壓力 ③病人吐氣肌肉產生的壓力",
    "o": [
     "僅①",
     "僅②③",
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列那些特殊功能可在 Cardinal AVEA 呼吸器使用？①氦氧混合氣體治療 ②食道壓監測 ③一氧化氮（nitric oxide）治療 ④獨立肺通氣（independent lung ventilation）",
+   "q": "下列那些特殊功能可在 Cardinal AVEA 呼吸器使用？\n①氦氧混合氣體治療 ②食道壓監測 ③一氧化氮（nitric oxide）治療 ④獨立肺通氣（independent lung ventilation）",
    "o": [
     "僅①②",
     "僅③④",
@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺疾病人使用的呼吸器，其流量感應裝置在吐氣端，當設定由 pressure trigger改成 flow trigger後出現 auto-triggering，其可能原因為何？①管路積水 ②潮濕器溫度過高 ③吐氣端集水瓶未旋緊 ④發生自發性吐氣末陽壓",
+   "q": "慢性阻塞性肺疾病人使用的呼吸器，其流量感應裝置在吐氣端，當設定由 pressure trigger改成 flow trigger後出現 auto-triggering，其可能原因為何？\n①管路積水 ②潮濕器溫度過高 ③吐氣端集水瓶未旋緊 ④發生自發性吐氣末陽壓",
    "o": [
     "僅①③",
     "僅③④",
@@ -625,7 +625,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可減少氣體壓縮在呼吸器管路的容積？①使用低容積的管路 ②使用內部氣路容積少的呼吸器 ③使用低容積的潮濕器 ④使用高順應性的管路",
+   "q": "下列何者可減少氣體壓縮在呼吸器管路的容積？\n①使用低容積的管路 ②使用內部氣路容積少的呼吸器 ③使用低容積的潮濕器 ④使用高順應性的管路",
    "o": [
     "僅①③④",
     "僅①②④",

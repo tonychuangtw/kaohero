@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "周先生罹患大腸癌第四期，其腫瘤為KRAS mutant，且缺乏UGT1A1。依序回答下列三題。下列何項化學治療組合最適合周先生？（註）FOLFOX：5-FU+leucovorin+oxaliplatin；FOLFIRI：5-FU+leucovorin+irinotecan",
+   "q": "周先生罹患大腸癌第四期，其腫瘤為KRAS mutant，且缺乏UGT1A1。依序回答下列三題。下列何項化學治療組合最適合周先生？\n（註）FOLFOX：5-FU+leucovorin+oxaliplatin；FOLFIRI：5-FU+leucovorin+irinotecan",
    "o": [
     "FOLFOX+ bevacizumab",
     "FOLFOX+ cetuximab",

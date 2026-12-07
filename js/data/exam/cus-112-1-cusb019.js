@@ -292,7 +292,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusb019'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列 Python 程式的輸出為何？answer =[]for value in range(3,20):if (value % 3 == 0) or (value % 5 == 0):answer.append(value)print(answer)",
+   "q": "下列 Python 程式的輸出為何？\nanswer =[]\nfor value in range(3,20):\n           if (value % 3 == 0) or (value % 5 == 0):\n                       answer.append(value)\nprint(answer)",
    "o": [
     "[3, 5, 6, 9, 10, 12, 15, 18]",
     "[3, 5, 6, 9, 10, 12, 18, 20]",
@@ -305,7 +305,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusb019'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Python 程式碼，則螢幕上的輸出結果為何？var1 = 10var2 = 6/2*3var3 = 16**1/2print (var1－var2+var3)",
+   "q": "若執行以下的 Python 程式碼，則螢幕上的輸出結果為何？\nvar1 = 10\nvar2 = 6/2*3\nvar3 = 16**1/2\nprint (var1－var2+var3)",
    "o": [
     "5",
     "9",

@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列參數何者符合病人脫離呼吸器之條件？①淺快呼吸指數（f / VT）< 105 breaths/min/L ②VD/ VT < 0.6 ③P0.1 < -6 cm H₂O ④CROP指數 > 13 mL/ breaths/min（compliance, respiratory rate, oxygenation, inspiratory pressure, CROP）",
+   "q": "下列參數何者符合病人脫離呼吸器之條件？\n①淺快呼吸指數（f / VT）< 105 breaths/min/L ②VD/ VT < 0.6 ③P0.1 < -6 cm H₂O ④CROP指數 > 13 mL/ breaths/min（compliance, respiratory rate, oxygenation, inspiratory pressure, CROP）",
    "o": [
     "僅①②③",
     "僅①③④",
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "在機械通氣警報中，下列何者不屬於第一級警報？①吐氣閥故障 ②供應氣體過多 ③管路漏氣 ④氧氣混合器（blender）故障",
+   "q": "在機械通氣警報中，下列何者不屬於第一級警報？\n①吐氣閥故障 ②供應氣體過多 ③管路漏氣 ④氧氣混合器（blender）故障",
    "o": [
     "僅②③",
     "僅③④",
@@ -228,7 +228,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "使用NPB7200的壓力支持型通氣（PSV）模式時，需要設定那些參數？①氣體流速 ②呼吸次數 ③壓力大小 ④吸氣時間 ⑤潮氣容積",
+   "q": "使用NPB7200的壓力支持型通氣（PSV）模式時，需要設定那些參數？\n①氣體流速 ②呼吸次數 ③壓力大小 ④吸氣時間 ⑤潮氣容積",
    "o": [
     "①②③④⑤",
     "僅②③④",
@@ -242,7 +242,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "使用 Servo 900 的壓力支持型通氣（PSV）模式時，需設定那些參數？①氣體流速 ②呼吸次數 ③支持壓力 ④吸氣吐氣比 ⑤潮氣容積",
+   "q": "使用 Servo 900 的壓力支持型通氣（PSV）模式時，需設定那些參數？\n①氣體流速 ②呼吸次數 ③支持壓力 ④吸氣吐氣比 ⑤潮氣容積",
    "o": [
     "①②③④⑤",
     "僅②③",
@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會影響脈衝式血氧飽和監測術（pulse oximetry）的準確性？①低血容症（hypovolemia） ②變性血紅蛋白血症（Methemoglobinemia） ③貧血（anemia） ④高血膽色素（hyperbilirubinemia） ⑤低血氧（Hypoxemia）",
+   "q": "下列何者會影響脈衝式血氧飽和監測術（pulse oximetry）的準確性？\n①低血容症（hypovolemia） ②變性血紅蛋白血症（Methemoglobinemia） ③貧血（anemia） ④高血膽色素（hyperbilirubinemia） ⑤低血氧（Hypoxemia）",
    "o": [
     "僅①②⑤",
     "僅①③④",
@@ -520,7 +520,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列那些參數顯示病人需要呼吸器輔助？①最大吸氣壓（Pimax）為 -16 cm H₂O ②呼吸空氣時，PaO₂ 為 62 mm Hg ③72 公斤體重的男人肺活量為 2.3 升 ④PaCO₂ 為 80 mm Hg 且 pH 值為 7.18",
+   "q": "下列那些參數顯示病人需要呼吸器輔助？\n①最大吸氣壓（Pimax）為 -16 cm H₂O ②呼吸空氣時，PaO₂ 為 62 mm Hg ③72 公斤體重的男人肺活量為 2.3 升 ④PaCO₂ 為 80 mm Hg 且 pH 值為 7.18",
    "o": [
     "僅①④",
     "僅②③",
@@ -534,7 +534,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 Dräger Evita 4 呼吸器 AutoFlow 的敘述，何者正確？①具有雙重控制（dual control）的呼吸器模式 ②可在容積目標（volume-targeted）的通氣模式下使用 ③提供壓力限制（pressure-limited）呼吸，並以容積目標來限制最大的潮氣容積 ④吸氣流速波形為漸減型",
+   "q": "下列有關 Dräger Evita 4 呼吸器 AutoFlow 的敘述，何者正確？\n①具有雙重控制（dual control）的呼吸器模式 ②可在容積目標（volume-targeted）的通氣模式下使用 ③提供壓力限制（pressure-limited）呼吸，並以容積目標來限制最大的潮氣容積 ④吸氣流速波形為漸減型",
    "o": [
     "僅①②",
     "僅①②④",
@@ -791,7 +791,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "使用機械通氣治療易造成呼吸道內等溫飽和線（isothermic saturation boundary）下移，其原因為何？①使用人工氣道 ②吸入加熱氣體 ③潮氣容積變大 ④每分鐘通氣量增加",
+   "q": "使用機械通氣治療易造成呼吸道內等溫飽和線（isothermic saturation boundary）下移，其原因為何？\n①使用人工氣道 ②吸入加熱氣體 ③潮氣容積變大 ④每分鐘通氣量增加",
    "o": [
     "僅①②③",
     "僅①③④",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "長期使用陽壓呼吸器時，易造成腸胃道出血及潰瘍，其主要機轉包括：①胃酸分泌過多 ②血液灌流增加 ③血液灌流減少",
+   "q": "長期使用陽壓呼吸器時，易造成腸胃道出血及潰瘍，其主要機轉包括：\n①胃酸分泌過多 ②血液灌流增加 ③血液灌流減少",
    "o": [
     "僅①",
     "僅①②",

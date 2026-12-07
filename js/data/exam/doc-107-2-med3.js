@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "45歲女性病患來門診時，主訴疲倦（malaise），鞏膜泛黃（icteric sclera），急診檢驗資料顯示血清 albumin level：3.6 g/dL（reference value＞3.5），total bilirubin level：5.6 mg/dL（reference value＜ 1.0），direct bilirubin level：2.4 mg/dL（reference value＜0.3），ALT level 1240 U/L（reference value＜ 40），AST level 1380 U/L（reference value＜40），ALP level 89 U/L（reference value＜100），PT INR 1.6（reference value 0.9～1.1），請依前述情況回答下列3題。以下何項訊息對病情診斷沒有幫助？",
+   "q": "45歲女性病患來門診時，主訴疲倦（malaise），鞏膜泛黃（icteric sclera），急診檢驗資料顯示血清 albumin level：3.6 g/dL（reference value＞3.5），total bilirubin level：5.6 mg/dL（reference value＜ 1.0），direct bilirubin level：2.4 mg/dL（reference value＜0.3），ALT level 1240 U/L（reference value＜ 40），AST level 1380 U/L（reference value＜40），ALP level 89 U/L（reference value＜100），PT INR 1.6（reference value 0.9～1.1），請依前述情況回答下列3題。\n以下何項訊息對病情診斷沒有幫助？",
    "o": [
     "藥物史（drug history）",
     "抽菸史（smoking history）",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "A: No seas impaciente, ya te lo ＿＿＿ .B: Haz lo que quieras, ya no me interesa.",
+   "q": "A: No seas impaciente, ya te lo ＿＿＿ .\nB: Haz lo que quieras, ya no me interesa.",
    "o": [
     "contarías",
     "contaré",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "A: Esta mujer duerme siempre muchísimo, es increíble. B: Déjala, que está muy cansada. Trabaja ＿＿＿ tarde.",
+   "q": "A: Esta mujer duerme siempre muchísimo, es increíble.\nB: Déjala, que está muy cansada. Trabaja ＿＿＿ tarde.",
    "o": [
     "desde",
     "a",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué le dijiste a la profesora? B: Le dije que estaba empezando a ＿＿＿ las películas en español.",
+   "q": "A: ¿Qué le dijiste a la profesora?\nB: Le dije que estaba empezando a ＿＿＿ las películas en español.",
    "o": [
     "comprendiendo",
     "comprende",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: Siempre que la miro se pone colorada. B: Eso es que te quiere.",
+   "q": "A: Siempre que la miro se pone colorada.\nB: Eso es que te quiere.",
    "o": [
     "se pone nervioso.",
     "mira para otro lado.",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Por qué no me dijiste esas cosas antes? B: ＿＿＿ dije a mucha gente, pero a ti no podía, eras muy pequeño.",
+   "q": "A: ¿Por qué no me dijiste esas cosas antes?\nB: ＿＿＿ dije a mucha gente, pero a ti no podía, eras muy pequeño.",
    "o": [
     "Se la",
     "Se las",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A: Estoy preocupado por ____ de Carlos. B: Te entiendo, hombre, pero no hay que preocuparse.",
+   "q": "A: Estoy preocupado por ____ de Carlos.\nB: Te entiendo, hombre, pero no hay que preocuparse.",
    "o": [
     "los",
     "lo",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A: Siempre llegas tarde a todas partes. Sergio. B: Perdona, pero se me descargó el móvil, ＿＿＿ te pudiera avisar.",
+   "q": "A: Siempre llegas tarde a todas partes. Sergio.\nB: Perdona, pero se me descargó el móvil, ＿＿＿ te pudiera avisar.",
    "o": [
     "así que",
     "de ahí que no",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A: Señora Domínguez, ¿te ha enterado de que los vecinos del primero se han mudado de casa? B: No ＿＿＿ nada, se llevaban muy mal con todo el mundo.",
+   "q": "A: Señora Domínguez, ¿te ha enterado de que los vecinos del primero se han mudado de casa?\nB: No ＿＿＿ nada, se llevaban muy mal con todo el mundo.",
    "o": [
     "me pasa",
     "me pasó",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Te apetece ＿＿＿ baile con ＿＿＿ hombre guapo, preciosa? B: Pues mira: en primer lugar, tengo ＿＿＿ novio, y solo bailo con él, y en segundo lugar, no me gustannada ＿＿＿ personas tan presuntuosas como tú.",
+   "q": "A: ¿Te apetece ＿＿＿ baile con ＿＿＿ hombre guapo, preciosa?\nB: Pues mira: en primer lugar, tengo ＿＿＿ novio, y solo bailo con él, y en segundo lugar, no me gustannada ＿＿＿ personas tan presuntuosas como tú.",
    "o": [
     "un, un, -, las",
     "un, un, el, las",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ que me dijiste no me gustó nada. B: Bueno, pues podías haberte comprado ＿＿＿ otro.A: Es que era demasiado caro. B: Bueno, ya sabes que todo ＿＿＿ que tienen allí es caro.",
+   "q": "A: ＿＿＿ que me dijiste no me gustó nada.\nB: Bueno, pues podías haberte comprado ＿＿＿ otro.\nA: Es que era demasiado caro.\nB: Bueno, ya sabes que todo ＿＿＿ que tienen allí es caro.",
    "o": [
     "Lo, lo, -",
     "El, el, lo",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A: Llegaron ＿＿＿ la una, inspector, y estuvieron en mi casa ＿＿＿ la una y media, más o menos. ＿＿＿ lasdos se habían ido, eso seguro. B: ¿Y no puede recordar más exactamente la hora de su llegada?",
+   "q": "A: Llegaron ＿＿＿ la una, inspector, y estuvieron en mi casa ＿＿＿ la una y media, más o menos. ＿＿＿ lasdos se habían ido, eso seguro.\nB: ¿Y no puede recordar más exactamente la hora de su llegada?",
    "o": [
     "a, hasta, En",
     "hasta, por, Hacia",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Sabes? No me parece que Claudia me ＿＿＿ como me merezco. B: ¿Y qué más quieres que haga la pobre? ¡Hijo mío! ¡Parece que ＿＿＿ el rey del mundo!",
+   "q": "A: ¿Sabes? No me parece que Claudia me ＿＿＿ como me merezco.\nB: ¿Y qué más quieres que haga la pobre? ¡Hijo mío! ¡Parece que ＿＿＿ el rey del mundo!",
    "o": [
     "está tratando, fueras",
     "está tratando, eres",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A: ¡Huy! ¡Perdón! No me había dado cuenta de que ＿＿＿ cambiándose de ropa, Sra. González. B: Yo tampoco sabía que usted ＿＿＿ llegar a ser tan indiscreto, Sr. García. En fin, ya que ＿＿＿ aquí,pase.",
+   "q": "A: ¡Huy! ¡Perdón! No me había dado cuenta de que ＿＿＿ cambiándose de ropa, Sra. González.\nB: Yo tampoco sabía que usted ＿＿＿ llegar a ser tan indiscreto, Sr. García. En fin, ya que ＿＿＿ aquí,pase.",
    "o": [
     "está, haya podido, está",
     "estaba, podría, está",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A: A mí me gusta el profesor de Literatura, ¿a ti no?B: No está mal, pero yo creo que desde que consiguió la cátedra, ＿＿＿ .",
+   "q": "A: A mí me gusta el profesor de Literatura, ¿a ti no?\nB: No está mal, pero yo creo que desde que consiguió la cátedra, ＿＿＿ .",
    "o": [
     "ha puesto las cartas boca arriba",
     "se ha dormido en los laureles",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Por qué te enfadaste tanto?B: Porque mi novio no quiso llevarnos. Nos dijo que ＿＿＿ en un taxi.",
+   "q": "A: ¿Por qué te enfadaste tanto?\nB: Porque mi novio no quiso llevarnos. Nos dijo que ＿＿＿ en un taxi.",
    "o": [
     "íbamos",
     "vayamos",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "A: Creo que viene Ander a la fiesta. B: Pues como ＿＿＿ , voy a ponerme a dar saltos de alegría.",
+   "q": "A: Creo que viene Ander a la fiesta.\nB: Pues como ＿＿＿ , voy a ponerme a dar saltos de alegría.",
    "o": [
     "viene",
     "vendrá",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "A: Me parece que nos ＿＿＿ bebida.B: ¿Tú crees? Si hay mucha, y seremos solo unos quince.",
+   "q": "A: Me parece que nos ＿＿＿ bebida.\nB: ¿Tú crees? Si hay mucha, y seremos solo unos quince.",
    "o": [
     "vaya a faltar",
     "falte",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A: Pedro es un poco antipático, ¿no?B: No, ＿＿＿ es muy tímido.",
+   "q": "A: Pedro es un poco antipático, ¿no?\nB: No, ＿＿＿ es muy tímido.",
    "o": [
     "como",
     "porque",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "A: Coge ＿＿＿ quieras, yo no los necesito. B: ¡Ah!, pues gracias. La verdad es que me vienen muy bien.",
+   "q": "A: Coge ＿＿＿ quieras, yo no los necesito.\nB: ¡Ah!, pues gracias. La verdad es que me vienen muy bien.",
    "o": [
     "el que",
     "los que",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Lo vas a hacer? ¿Estás seguro? B: Sí, sí, ＿＿＿ surjan problemas.",
+   "q": "A: ¿Lo vas a hacer? ¿Estás seguro?\nB: Sí, sí, ＿＿＿ surjan problemas.",
    "o": [
     "a no ser que",
     "como",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "A: Necesito unas vacaciones. Estoy agotado.B: Si ＿＿＿ unos días a la playa, regresarías como nuevo.",
+   "q": "A: Necesito unas vacaciones. Estoy agotado.\nB: Si ＿＿＿ unos días a la playa, regresarías como nuevo.",
    "o": [
     "iríamos",
     "vayamos",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ vas a la biblioteca, ¿puedes llevar estos libros?B: ¡Qué morro!",
+   "q": "A: ＿＿＿ vas a la biblioteca, ¿puedes llevar estos libros?\nB: ¡Qué morro!",
    "o": [
     "Cuando",
     "Porque",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "A: No sé si comentarle lo de mi ascenso. B: Yo que tú, ＿＿＿ pasar unos días.",
+   "q": "A: No sé si comentarle lo de mi ascenso.\nB: Yo que tú, ＿＿＿ pasar unos días.",
    "o": [
     "dejaré",
     "dejara",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Por qué has llegado tan tarde a la reunión con el jefe? B: Lo siento, es que he venido ＿＿＿ la autopista y había atasco.",
+   "q": "A: ¿Por qué has llegado tan tarde a la reunión con el jefe?\nB: Lo siento, es que he venido ＿＿＿ la autopista y había atasco.",
    "o": [
     "en",
     "por",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Tienes el libro?B: Sí, lo compré justo antes de que ＿＿＿ la tienda.",
+   "q": "A: ¿Tienes el libro?\nB: Sí, lo compré justo antes de que ＿＿＿ la tienda.",
    "o": [
     "había cerrado",
     "haya cerrado",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Por qué llora el niño? B: Es que ＿＿＿ han roto los patines, y ha cogido una rabieta.",
+   "q": "A: ¿Por qué llora el niño?\nB: Es que ＿＿＿ han roto los patines, y ha cogido una rabieta.",
    "o": [
     "se lo",
     "se los",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Vais a quedaros a trabajar?B: Sí, ＿＿＿ paguen las horas extra.",
+   "q": "A: ¿Vais a quedaros a trabajar?\nB: Sí, ＿＿＿ paguen las horas extra.",
    "o": [
     "por si",
     "como",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "A: Estoy ＿＿＿ comprar la vajilla, me gusta mucho. B: ¿Y por qué no te decides? Está muy bien de precio.",
+   "q": "A: Estoy ＿＿＿ comprar la vajilla, me gusta mucho.\nB: ¿Y por qué no te decides? Está muy bien de precio.",
    "o": [
     "para",
     "a",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "A: Oye, he notado que últimamente no ＿＿＿ hablar mucho conmigo. ¿Pasa algo? B: No es que no ＿＿＿ hablar contigo, es que ＿＿＿ poco animado últimamente.",
+   "q": "A: Oye, he notado que últimamente no ＿＿＿ hablar mucho conmigo. ¿Pasa algo?\nB: No es que no ＿＿＿ hablar contigo, es que ＿＿＿ poco animado últimamente.",
    "o": [
     "quieres, quiero, esté",
     "quieres, quiera, estoy",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
     "Las costumbres españolas se mantienen igual que hace 50 años."
    ],
    "a": 0,
-   "psg": "Los españoles parecen decididos a destrozar ciertos tópicos sobre sus hábitos culturales, decía ayer la ministra de cultura, Carmen Calvo, junto a Tedy Bautista, presidente del consejo de dirección de la Sociedad General de Autores y Editores (SGAE), que presentó la Encuesta sobre hábitos y prácticas culturales en España. Ha sido un estudio amplio e intenso para mostrar esta gran fotografía cultural. Una investigación por muestreo de carácter no periodístico impulsada por la SGAE y Cultura en la que se han realizado 12.180 entrevistas a las personas de 15 años en adelante residentes en viviendas familiares del territorio nacional, a excepción de Ceuta y Melilla. Calvo destacó que escuchar música es la actividad favorita de los españoles y la variedad es la característica. Se oye de todo y la música clásica experimenta un crecimiento. La mitad de los encuestados declara comprar al menos un disco al año. El cine es la otra actividad estrella. Los españoles van más al cine que los europeos y en cuanto a las puntuaciones hay más sorpresas: los ciudadanos prefieren el cine español al europeo, aunque el estadounidense sigue siendo el rey de las preferencias. Aunque casi la tercera parte de los encuestados muestra interés por el teatro, solo va habitualmente un poco más de la cuarta parte y menos del diez por ciento acude a danza, ópera o zarzuela. La lectura ha dado grandes alegrías, ya que más del cincuenta por ciento de los encuestados dice leer alguna vez, aunque habitualmente no se llegue a la mitad del libro. Aun así, la reina del entretenimiento sigue siendo la televisión: casi un cien por cien de los encuestados asegura utilizarla un tiempo medio de 165 minutos diarios y en los contenidos destacan los informativos, el cine, los documentales y las series de ficción. Las nuevas tecnologías, Internet y el ordenador, principalmente, van robando tiempo libre a la televisión, pese a que todavía no son de consumo mayoritario. Bautista destacó la importancia del estudio y espera que se repita periódicamente la experiencia. Adaptado de El País, 1-04-2005",
+   "psg": "Los españoles parecen decididos a destrozar ciertos tópicos sobre sus hábitos culturales, decía ayer la ministra de cultura, Carmen Calvo, junto a Tedy Bautista, presidente del consejo de dirección de la Sociedad General de Autores y Editores (SGAE), que presentó la Encuesta sobre hábitos y prácticas culturales en España.\nHa sido un estudio amplio e intenso para mostrar esta gran fotografía cultural. Una investigación por muestreo de carácter no periodístico impulsada por la SGAE y Cultura en la que se han realizado 12.180 entrevistas a las personas de 15 años en adelante residentes en viviendas familiares del territorio nacional, a excepción de Ceuta y Melilla.\nCalvo destacó que escuchar música es la actividad favorita de los españoles y la variedad es la característica. Se oye de todo y la música clásica experimenta un crecimiento. La mitad de los encuestados declara comprar al menos un disco al año.\nEl cine es la otra actividad estrella. Los españoles van más al cine que los europeos y en cuanto a las puntuaciones hay más sorpresas: los ciudadanos prefieren el cine español al europeo, aunque el estadounidense sigue siendo el rey de las preferencias.\nAunque casi la tercera parte de los encuestados muestra interés por el teatro, solo va habitualmente un poco más de la cuarta parte y menos del diez por ciento acude a danza, ópera o zarzuela.\nLa lectura ha dado grandes alegrías, ya que más del cincuenta por ciento de los encuestados dice leer alguna vez, aunque habitualmente no se llegue a la mitad del libro.\nAun así, la reina del entretenimiento sigue siendo la televisión: casi un cien por cien de los encuestados asegura utilizarla un tiempo medio de 165 minutos diarios y en los contenidos destacan los informativos, el cine, los documentales y las series de ficción.\nLas nuevas tecnologías, Internet y el ordenador, principalmente, van robando tiempo libre a la televisión, pese a que todavía no son de consumo mayoritario. Bautista destacó la importancia del estudio y espera que se repita periódicamente la experiencia.\nAdaptado de El País, 1-04-2005",
    "exp": "✅ (A) 文章開頭引文化部長說「西班牙人似乎決心打破（destrozar）對其文化習慣的某些刻板印象（tópicos）」，接著列出聽音樂、看電影、閱讀、上網等休閒習慣的新變化，表示休閒習慣已有改變。\n❌ (B) 文中說這份調查正是要呈現西班牙的「文化全貌」，並非沒有反映西班牙人的習慣。\n❌ (C) 文中的「gran fotografía cultural」是比喻調查呈現了整體「文化樣貌」，不是受訪者的照片。\n❌ (D) 文章強調刻板印象被打破、習慣有新變化，與「和 50 年前一樣」相反；文中也沒有提到 50 年前。\n📚 出處：西班牙語閱讀測驗（主旨理解：tópicos、fotografía cultural 的比喻用法）"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
     "Escuchar música."
    ],
    "a": 2,
-   "psg": "Los españoles parecen decididos a destrozar ciertos tópicos sobre sus hábitos culturales, decía ayer la ministra de cultura, Carmen Calvo, junto a Tedy Bautista, presidente del consejo de dirección de la Sociedad General de Autores y Editores (SGAE), que presentó la Encuesta sobre hábitos y prácticas culturales en España. Ha sido un estudio amplio e intenso para mostrar esta gran fotografía cultural. Una investigación por muestreo de carácter no periodístico impulsada por la SGAE y Cultura en la que se han realizado 12.180 entrevistas a las personas de 15 años en adelante residentes en viviendas familiares del territorio nacional, a excepción de Ceuta y Melilla. Calvo destacó que escuchar música es la actividad favorita de los españoles y la variedad es la característica. Se oye de todo y la música clásica experimenta un crecimiento. La mitad de los encuestados declara comprar al menos un disco al año. El cine es la otra actividad estrella. Los españoles van más al cine que los europeos y en cuanto a las puntuaciones hay más sorpresas: los ciudadanos prefieren el cine español al europeo, aunque el estadounidense sigue siendo el rey de las preferencias. Aunque casi la tercera parte de los encuestados muestra interés por el teatro, solo va habitualmente un poco más de la cuarta parte y menos del diez por ciento acude a danza, ópera o zarzuela. La lectura ha dado grandes alegrías, ya que más del cincuenta por ciento de los encuestados dice leer alguna vez, aunque habitualmente no se llegue a la mitad del libro. Aun así, la reina del entretenimiento sigue siendo la televisión: casi un cien por cien de los encuestados asegura utilizarla un tiempo medio de 165 minutos diarios y en los contenidos destacan los informativos, el cine, los documentales y las series de ficción. Las nuevas tecnologías, Internet y el ordenador, principalmente, van robando tiempo libre a la televisión, pese a que todavía no son de consumo mayoritario. Bautista destacó la importancia del estudio y espera que se repita periódicamente la experiencia. Adaptado de El País, 1-04-2005"
+   "psg": "Los españoles parecen decididos a destrozar ciertos tópicos sobre sus hábitos culturales, decía ayer la ministra de cultura, Carmen Calvo, junto a Tedy Bautista, presidente del consejo de dirección de la Sociedad General de Autores y Editores (SGAE), que presentó la Encuesta sobre hábitos y prácticas culturales en España.\nHa sido un estudio amplio e intenso para mostrar esta gran fotografía cultural. Una investigación por muestreo de carácter no periodístico impulsada por la SGAE y Cultura en la que se han realizado 12.180 entrevistas a las personas de 15 años en adelante residentes en viviendas familiares del territorio nacional, a excepción de Ceuta y Melilla.\nCalvo destacó que escuchar música es la actividad favorita de los españoles y la variedad es la característica. Se oye de todo y la música clásica experimenta un crecimiento. La mitad de los encuestados declara comprar al menos un disco al año.\nEl cine es la otra actividad estrella. Los españoles van más al cine que los europeos y en cuanto a las puntuaciones hay más sorpresas: los ciudadanos prefieren el cine español al europeo, aunque el estadounidense sigue siendo el rey de las preferencias.\nAunque casi la tercera parte de los encuestados muestra interés por el teatro, solo va habitualmente un poco más de la cuarta parte y menos del diez por ciento acude a danza, ópera o zarzuela.\nLa lectura ha dado grandes alegrías, ya que más del cincuenta por ciento de los encuestados dice leer alguna vez, aunque habitualmente no se llegue a la mitad del libro.\nAun así, la reina del entretenimiento sigue siendo la televisión: casi un cien por cien de los encuestados asegura utilizarla un tiempo medio de 165 minutos diarios y en los contenidos destacan los informativos, el cine, los documentales y las series de ficción.\nLas nuevas tecnologías, Internet y el ordenador, principalmente, van robando tiempo libre a la televisión, pese a que todavía no son de consumo mayoritario. Bautista destacó la importancia del estudio y espera que se repita periódicamente la experiencia.\nAdaptado de El País, 1-04-2005"
   },
   {
    "n": 73,
@@ -1036,7 +1036,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
     "Los españoles ven menos películas españolas que europeas."
    ],
    "a": 1,
-   "psg": "Los españoles parecen decididos a destrozar ciertos tópicos sobre sus hábitos culturales, decía ayer la ministra de cultura, Carmen Calvo, junto a Tedy Bautista, presidente del consejo de dirección de la Sociedad General de Autores y Editores (SGAE), que presentó la Encuesta sobre hábitos y prácticas culturales en España. Ha sido un estudio amplio e intenso para mostrar esta gran fotografía cultural. Una investigación por muestreo de carácter no periodístico impulsada por la SGAE y Cultura en la que se han realizado 12.180 entrevistas a las personas de 15 años en adelante residentes en viviendas familiares del territorio nacional, a excepción de Ceuta y Melilla. Calvo destacó que escuchar música es la actividad favorita de los españoles y la variedad es la característica. Se oye de todo y la música clásica experimenta un crecimiento. La mitad de los encuestados declara comprar al menos un disco al año. El cine es la otra actividad estrella. Los españoles van más al cine que los europeos y en cuanto a las puntuaciones hay más sorpresas: los ciudadanos prefieren el cine español al europeo, aunque el estadounidense sigue siendo el rey de las preferencias. Aunque casi la tercera parte de los encuestados muestra interés por el teatro, solo va habitualmente un poco más de la cuarta parte y menos del diez por ciento acude a danza, ópera o zarzuela. La lectura ha dado grandes alegrías, ya que más del cincuenta por ciento de los encuestados dice leer alguna vez, aunque habitualmente no se llegue a la mitad del libro. Aun así, la reina del entretenimiento sigue siendo la televisión: casi un cien por cien de los encuestados asegura utilizarla un tiempo medio de 165 minutos diarios y en los contenidos destacan los informativos, el cine, los documentales y las series de ficción. Las nuevas tecnologías, Internet y el ordenador, principalmente, van robando tiempo libre a la televisión, pese a que todavía no son de consumo mayoritario. Bautista destacó la importancia del estudio y espera que se repita periódicamente la experiencia. Adaptado de El País, 1-04-2005",
+   "psg": "Los españoles parecen decididos a destrozar ciertos tópicos sobre sus hábitos culturales, decía ayer la ministra de cultura, Carmen Calvo, junto a Tedy Bautista, presidente del consejo de dirección de la Sociedad General de Autores y Editores (SGAE), que presentó la Encuesta sobre hábitos y prácticas culturales en España.\nHa sido un estudio amplio e intenso para mostrar esta gran fotografía cultural. Una investigación por muestreo de carácter no periodístico impulsada por la SGAE y Cultura en la que se han realizado 12.180 entrevistas a las personas de 15 años en adelante residentes en viviendas familiares del territorio nacional, a excepción de Ceuta y Melilla.\nCalvo destacó que escuchar música es la actividad favorita de los españoles y la variedad es la característica. Se oye de todo y la música clásica experimenta un crecimiento. La mitad de los encuestados declara comprar al menos un disco al año.\nEl cine es la otra actividad estrella. Los españoles van más al cine que los europeos y en cuanto a las puntuaciones hay más sorpresas: los ciudadanos prefieren el cine español al europeo, aunque el estadounidense sigue siendo el rey de las preferencias.\nAunque casi la tercera parte de los encuestados muestra interés por el teatro, solo va habitualmente un poco más de la cuarta parte y menos del diez por ciento acude a danza, ópera o zarzuela.\nLa lectura ha dado grandes alegrías, ya que más del cincuenta por ciento de los encuestados dice leer alguna vez, aunque habitualmente no se llegue a la mitad del libro.\nAun así, la reina del entretenimiento sigue siendo la televisión: casi un cien por cien de los encuestados asegura utilizarla un tiempo medio de 165 minutos diarios y en los contenidos destacan los informativos, el cine, los documentales y las series de ficción.\nLas nuevas tecnologías, Internet y el ordenador, principalmente, van robando tiempo libre a la televisión, pese a que todavía no son de consumo mayoritario. Bautista destacó la importancia del estudio y espera que se repita periódicamente la experiencia.\nAdaptado de El País, 1-04-2005",
    "exp": "✅ (B) 文中說「el estadounidense sigue siendo el rey de las preferencias」，即美國電影仍是最受偏好、看最多的電影。\n❌ (A) 文中只說西班牙人「偏好西班牙片勝過歐洲片」，但最主要看的仍是美國片，不是西班牙片。\n❌ (C) 文章沒有提到對歐洲電影的興趣正在下降。\n❌ (D) 與文意相反：西班牙人偏好西班牙片勝過歐洲片（prefieren el cine español al europeo）。\n📚 出處：西班牙語閱讀測驗（細節理解：preferir A a B 的比較句型）"
   },
   {
@@ -1051,7 +1051,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
     "Los españoles escuchan todo tipo de música clásica."
    ],
    "a": 0,
-   "psg": "Los españoles parecen decididos a destrozar ciertos tópicos sobre sus hábitos culturales, decía ayer la ministra de cultura, Carmen Calvo, junto a Tedy Bautista, presidente del consejo de dirección de la Sociedad General de Autores y Editores (SGAE), que presentó la Encuesta sobre hábitos y prácticas culturales en España. Ha sido un estudio amplio e intenso para mostrar esta gran fotografía cultural. Una investigación por muestreo de carácter no periodístico impulsada por la SGAE y Cultura en la que se han realizado 12.180 entrevistas a las personas de 15 años en adelante residentes en viviendas familiares del territorio nacional, a excepción de Ceuta y Melilla. Calvo destacó que escuchar música es la actividad favorita de los españoles y la variedad es la característica. Se oye de todo y la música clásica experimenta un crecimiento. La mitad de los encuestados declara comprar al menos un disco al año. El cine es la otra actividad estrella. Los españoles van más al cine que los europeos y en cuanto a las puntuaciones hay más sorpresas: los ciudadanos prefieren el cine español al europeo, aunque el estadounidense sigue siendo el rey de las preferencias. Aunque casi la tercera parte de los encuestados muestra interés por el teatro, solo va habitualmente un poco más de la cuarta parte y menos del diez por ciento acude a danza, ópera o zarzuela. La lectura ha dado grandes alegrías, ya que más del cincuenta por ciento de los encuestados dice leer alguna vez, aunque habitualmente no se llegue a la mitad del libro. Aun así, la reina del entretenimiento sigue siendo la televisión: casi un cien por cien de los encuestados asegura utilizarla un tiempo medio de 165 minutos diarios y en los contenidos destacan los informativos, el cine, los documentales y las series de ficción. Las nuevas tecnologías, Internet y el ordenador, principalmente, van robando tiempo libre a la televisión, pese a que todavía no son de consumo mayoritario. Bautista destacó la importancia del estudio y espera que se repita periódicamente la experiencia. Adaptado de El País, 1-04-2005"
+   "psg": "Los españoles parecen decididos a destrozar ciertos tópicos sobre sus hábitos culturales, decía ayer la ministra de cultura, Carmen Calvo, junto a Tedy Bautista, presidente del consejo de dirección de la Sociedad General de Autores y Editores (SGAE), que presentó la Encuesta sobre hábitos y prácticas culturales en España.\nHa sido un estudio amplio e intenso para mostrar esta gran fotografía cultural. Una investigación por muestreo de carácter no periodístico impulsada por la SGAE y Cultura en la que se han realizado 12.180 entrevistas a las personas de 15 años en adelante residentes en viviendas familiares del territorio nacional, a excepción de Ceuta y Melilla.\nCalvo destacó que escuchar música es la actividad favorita de los españoles y la variedad es la característica. Se oye de todo y la música clásica experimenta un crecimiento. La mitad de los encuestados declara comprar al menos un disco al año.\nEl cine es la otra actividad estrella. Los españoles van más al cine que los europeos y en cuanto a las puntuaciones hay más sorpresas: los ciudadanos prefieren el cine español al europeo, aunque el estadounidense sigue siendo el rey de las preferencias.\nAunque casi la tercera parte de los encuestados muestra interés por el teatro, solo va habitualmente un poco más de la cuarta parte y menos del diez por ciento acude a danza, ópera o zarzuela.\nLa lectura ha dado grandes alegrías, ya que más del cincuenta por ciento de los encuestados dice leer alguna vez, aunque habitualmente no se llegue a la mitad del libro.\nAun así, la reina del entretenimiento sigue siendo la televisión: casi un cien por cien de los encuestados asegura utilizarla un tiempo medio de 165 minutos diarios y en los contenidos destacan los informativos, el cine, los documentales y las series de ficción.\nLas nuevas tecnologías, Internet y el ordenador, principalmente, van robando tiempo libre a la televisión, pese a que todavía no son de consumo mayoritario. Bautista destacó la importancia del estudio y espera que se repita periódicamente la experiencia.\nAdaptado de El País, 1-04-2005"
   },
   {
    "n": 75,
@@ -1065,7 +1065,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
     "Menos del cincuenta por ciento de los encuestados dice leer alguna vez."
    ],
    "a": 2,
-   "psg": "Los españoles parecen decididos a destrozar ciertos tópicos sobre sus hábitos culturales, decía ayer la ministra de cultura, Carmen Calvo, junto a Tedy Bautista, presidente del consejo de dirección de la Sociedad General de Autores y Editores (SGAE), que presentó la Encuesta sobre hábitos y prácticas culturales en España. Ha sido un estudio amplio e intenso para mostrar esta gran fotografía cultural. Una investigación por muestreo de carácter no periodístico impulsada por la SGAE y Cultura en la que se han realizado 12.180 entrevistas a las personas de 15 años en adelante residentes en viviendas familiares del territorio nacional, a excepción de Ceuta y Melilla. Calvo destacó que escuchar música es la actividad favorita de los españoles y la variedad es la característica. Se oye de todo y la música clásica experimenta un crecimiento. La mitad de los encuestados declara comprar al menos un disco al año. El cine es la otra actividad estrella. Los españoles van más al cine que los europeos y en cuanto a las puntuaciones hay más sorpresas: los ciudadanos prefieren el cine español al europeo, aunque el estadounidense sigue siendo el rey de las preferencias. Aunque casi la tercera parte de los encuestados muestra interés por el teatro, solo va habitualmente un poco más de la cuarta parte y menos del diez por ciento acude a danza, ópera o zarzuela. La lectura ha dado grandes alegrías, ya que más del cincuenta por ciento de los encuestados dice leer alguna vez, aunque habitualmente no se llegue a la mitad del libro. Aun así, la reina del entretenimiento sigue siendo la televisión: casi un cien por cien de los encuestados asegura utilizarla un tiempo medio de 165 minutos diarios y en los contenidos destacan los informativos, el cine, los documentales y las series de ficción. Las nuevas tecnologías, Internet y el ordenador, principalmente, van robando tiempo libre a la televisión, pese a que todavía no son de consumo mayoritario. Bautista destacó la importancia del estudio y espera que se repita periódicamente la experiencia. Adaptado de El País, 1-04-2005",
+   "psg": "Los españoles parecen decididos a destrozar ciertos tópicos sobre sus hábitos culturales, decía ayer la ministra de cultura, Carmen Calvo, junto a Tedy Bautista, presidente del consejo de dirección de la Sociedad General de Autores y Editores (SGAE), que presentó la Encuesta sobre hábitos y prácticas culturales en España.\nHa sido un estudio amplio e intenso para mostrar esta gran fotografía cultural. Una investigación por muestreo de carácter no periodístico impulsada por la SGAE y Cultura en la que se han realizado 12.180 entrevistas a las personas de 15 años en adelante residentes en viviendas familiares del territorio nacional, a excepción de Ceuta y Melilla.\nCalvo destacó que escuchar música es la actividad favorita de los españoles y la variedad es la característica. Se oye de todo y la música clásica experimenta un crecimiento. La mitad de los encuestados declara comprar al menos un disco al año.\nEl cine es la otra actividad estrella. Los españoles van más al cine que los europeos y en cuanto a las puntuaciones hay más sorpresas: los ciudadanos prefieren el cine español al europeo, aunque el estadounidense sigue siendo el rey de las preferencias.\nAunque casi la tercera parte de los encuestados muestra interés por el teatro, solo va habitualmente un poco más de la cuarta parte y menos del diez por ciento acude a danza, ópera o zarzuela.\nLa lectura ha dado grandes alegrías, ya que más del cincuenta por ciento de los encuestados dice leer alguna vez, aunque habitualmente no se llegue a la mitad del libro.\nAun así, la reina del entretenimiento sigue siendo la televisión: casi un cien por cien de los encuestados asegura utilizarla un tiempo medio de 165 minutos diarios y en los contenidos destacan los informativos, el cine, los documentales y las series de ficción.\nLas nuevas tecnologías, Internet y el ordenador, principalmente, van robando tiempo libre a la televisión, pese a que todavía no son de consumo mayoritario. Bautista destacó la importancia del estudio y espera que se repita periódicamente la experiencia.\nAdaptado de El País, 1-04-2005",
    "exp": "✅ (C) 文中原句「aunque habitualmente no se llegue a la mitad del libro」，意即通常讀不到一本書的一半。\n❌ (A) 與原文相反：通常讀不到一半，談不上把開始讀的書讀完。\n❌ (B) 文章沒有提到每年讀「一兩本書」（un par de libros）的數字。\n❌ (D) 原文是「más del cincuenta por ciento」超過 50% 的受訪者說偶爾會閱讀，不是少於 50%。\n📚 出處：西班牙語閱讀測驗（細節理解：más de／menos de 比較與 llegar a la mitad）"
   },
   {
@@ -1080,7 +1080,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
     "cuatro de cada diez jóvenes está desempleado o lleva más de un año buscando trabajo."
    ],
    "a": 0,
-   "psg": "Según el sindicato Comisiones Obreras (CC. OO.), uno de cada cuatro jóvenes españoles está en paro, una proporción nueve puntos superior a la registrada en la Unión Europea (UE), donde cuatro de cada diez jóvenes está desempleado o lleva más de un año buscando trabajo. Según el sindicato, prácticamente la mitad del total de parados son jóvenes (entre 16 y 29 años). Estos, junto con las mujeres, son el colectivo con mayor incidencia en el desempleo. La organización sindical explicó que el desequilibrio entre sexos es notable cuando se comparan las cifras de España con las de la UE. Así, mientras que la tasa de paro de las jóvenes europeas (17%) supera en dos puntos a la de los hombres, las jóvenes españolas sufren una tasa de paro (32%) casi trece puntos por encima de la de los hombres. La temporalidad «excesiva» es otro de los grandes problemas entre los jóvenes españoles. CC. OO. afirma que uno de cada tres asalariados españoles tiene un empleo temporal (la mitad son menores de 30 años). Por todo ello, el sindicato reclamó al Gobierno más políticas de empleo para combatir el paro juvenil y mejorar las condiciones de trabajo de este colectivo, contribuyendo así a reducir las diferencias existentes entre España y la UE. Adaptado de www.finanzas.com",
+   "psg": "Según el sindicato Comisiones Obreras (CC. OO.), uno de cada cuatro jóvenes españoles está en paro, una proporción nueve puntos superior a la registrada en la Unión Europea (UE), donde cuatro de cada diez jóvenes está desempleado o lleva más de un año buscando trabajo.\nSegún el sindicato, prácticamente la mitad del total de parados son jóvenes (entre 16 y 29 años). Estos, junto con las mujeres, son el colectivo con mayor incidencia en el desempleo. La organización sindical explicó que el desequilibrio entre sexos es notable cuando se comparan las cifras de España con las de la UE. Así, mientras que la tasa de paro de las jóvenes europeas (17%) supera en dos puntos a la de los hombres, las jóvenes españolas sufren una tasa de paro (32%) casi trece puntos por encima de la de los hombres.\nLa temporalidad «excesiva» es otro de los grandes problemas entre los jóvenes españoles. CC. OO. afirma que uno de cada tres asalariados españoles tiene un empleo temporal (la mitad son menores de 30 años). Por todo ello, el sindicato reclamó al Gobierno más políticas de empleo para combatir el paro juvenil y mejorar las condiciones de trabajo de este colectivo, contribuyendo así a reducir las diferencias existentes entre España y la UE. Adaptado de www.finanzas.com",
    "exp": "✅ (A) 文中說「uno de cada cuatro jóvenes españoles está en paro」，每四個西班牙年輕人就有一個失業，即 25%。\n❌ (B) 17% 是歐洲年輕女性的失業率，不是西班牙年輕人整體。\n❌ (C) 32% 是西班牙年輕女性的失業率，不是西班牙年輕人整體。\n❌ (D)「每十人有四人失業或找工作超過一年」是文中描述歐盟的情況，不是西班牙。\n📚 出處：西班牙語閱讀測驗（數字理解：uno de cada cuatro、estar en paro 失業）"
   },
   {
@@ -1095,7 +1095,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
     "Está causado por la temporalidad."
    ],
    "a": 1,
-   "psg": "Según el sindicato Comisiones Obreras (CC. OO.), uno de cada cuatro jóvenes españoles está en paro, una proporción nueve puntos superior a la registrada en la Unión Europea (UE), donde cuatro de cada diez jóvenes está desempleado o lleva más de un año buscando trabajo. Según el sindicato, prácticamente la mitad del total de parados son jóvenes (entre 16 y 29 años). Estos, junto con las mujeres, son el colectivo con mayor incidencia en el desempleo. La organización sindical explicó que el desequilibrio entre sexos es notable cuando se comparan las cifras de España con las de la UE. Así, mientras que la tasa de paro de las jóvenes europeas (17%) supera en dos puntos a la de los hombres, las jóvenes españolas sufren una tasa de paro (32%) casi trece puntos por encima de la de los hombres. La temporalidad «excesiva» es otro de los grandes problemas entre los jóvenes españoles. CC. OO. afirma que uno de cada tres asalariados españoles tiene un empleo temporal (la mitad son menores de 30 años). Por todo ello, el sindicato reclamó al Gobierno más políticas de empleo para combatir el paro juvenil y mejorar las condiciones de trabajo de este colectivo, contribuyendo así a reducir las diferencias existentes entre España y la UE. Adaptado de www.finanzas.com",
+   "psg": "Según el sindicato Comisiones Obreras (CC. OO.), uno de cada cuatro jóvenes españoles está en paro, una proporción nueve puntos superior a la registrada en la Unión Europea (UE), donde cuatro de cada diez jóvenes está desempleado o lleva más de un año buscando trabajo.\nSegún el sindicato, prácticamente la mitad del total de parados son jóvenes (entre 16 y 29 años). Estos, junto con las mujeres, son el colectivo con mayor incidencia en el desempleo. La organización sindical explicó que el desequilibrio entre sexos es notable cuando se comparan las cifras de España con las de la UE. Así, mientras que la tasa de paro de las jóvenes europeas (17%) supera en dos puntos a la de los hombres, las jóvenes españolas sufren una tasa de paro (32%) casi trece puntos por encima de la de los hombres.\nLa temporalidad «excesiva» es otro de los grandes problemas entre los jóvenes españoles. CC. OO. afirma que uno de cada tres asalariados españoles tiene un empleo temporal (la mitad son menores de 30 años). Por todo ello, el sindicato reclamó al Gobierno más políticas de empleo para combatir el paro juvenil y mejorar las condiciones de trabajo de este colectivo, contribuyendo así a reducir las diferencias existentes entre España y la UE. Adaptado de www.finanzas.com",
    "exp": "✅ (B) 文中說西班牙年輕人失業比例「比歐盟高出九個百分點」（nueve puntos superior a la registrada en la UE），並呼籲政府縮小與歐盟的差距，表示問題比歐洲其他地方嚴重。\n❌ (A) 文中明說西班牙與歐盟有差距，並非相同。\n❌ (C) 與原文相反，西班牙的失業率較高。\n❌ (D) 文中把「臨時工作過多」列為年輕人的「另一個」大問題（otro de los grandes problemas），並沒有說失業是由它造成的。\n📚 出處：西班牙語閱讀測驗（比較理解：superior a、diferencias entre España y la UE）"
   },
   {
@@ -1110,7 +1110,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
     "Los hombres."
    ],
    "a": 2,
-   "psg": "Según el sindicato Comisiones Obreras (CC. OO.), uno de cada cuatro jóvenes españoles está en paro, una proporción nueve puntos superior a la registrada en la Unión Europea (UE), donde cuatro de cada diez jóvenes está desempleado o lleva más de un año buscando trabajo. Según el sindicato, prácticamente la mitad del total de parados son jóvenes (entre 16 y 29 años). Estos, junto con las mujeres, son el colectivo con mayor incidencia en el desempleo. La organización sindical explicó que el desequilibrio entre sexos es notable cuando se comparan las cifras de España con las de la UE. Así, mientras que la tasa de paro de las jóvenes europeas (17%) supera en dos puntos a la de los hombres, las jóvenes españolas sufren una tasa de paro (32%) casi trece puntos por encima de la de los hombres. La temporalidad «excesiva» es otro de los grandes problemas entre los jóvenes españoles. CC. OO. afirma que uno de cada tres asalariados españoles tiene un empleo temporal (la mitad son menores de 30 años). Por todo ello, el sindicato reclamó al Gobierno más políticas de empleo para combatir el paro juvenil y mejorar las condiciones de trabajo de este colectivo, contribuyendo así a reducir las diferencias existentes entre España y la UE. Adaptado de www.finanzas.com",
+   "psg": "Según el sindicato Comisiones Obreras (CC. OO.), uno de cada cuatro jóvenes españoles está en paro, una proporción nueve puntos superior a la registrada en la Unión Europea (UE), donde cuatro de cada diez jóvenes está desempleado o lleva más de un año buscando trabajo.\nSegún el sindicato, prácticamente la mitad del total de parados son jóvenes (entre 16 y 29 años). Estos, junto con las mujeres, son el colectivo con mayor incidencia en el desempleo. La organización sindical explicó que el desequilibrio entre sexos es notable cuando se comparan las cifras de España con las de la UE. Así, mientras que la tasa de paro de las jóvenes europeas (17%) supera en dos puntos a la de los hombres, las jóvenes españolas sufren una tasa de paro (32%) casi trece puntos por encima de la de los hombres.\nLa temporalidad «excesiva» es otro de los grandes problemas entre los jóvenes españoles. CC. OO. afirma que uno de cada tres asalariados españoles tiene un empleo temporal (la mitad son menores de 30 años). Por todo ello, el sindicato reclamó al Gobierno más políticas de empleo para combatir el paro juvenil y mejorar las condiciones de trabajo de este colectivo, contribuyendo así a reducir las diferencias existentes entre España y la UE. Adaptado de www.finanzas.com",
    "exp": "✅ (C) 文中說「Estos, junto con las mujeres, son el colectivo con mayor incidencia en el desempleo」，年輕人和女性是受失業影響最大的族群。\n❌ (A) 文中雖提到西班牙年輕女性失業率高達 32%，但總結受害最深的族群時講的是「年輕人與女性」兩者，不限於 30 歲以下女性。\n❌ (B) 只說年輕人，漏掉了文中並列的女性。\n❌ (D) 文中顯示男性失業率比女性低，並非處境最差。\n📚 出處：西班牙語閱讀測驗（細節理解：junto con「連同」、mayor incidencia）"
   },
   {
@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
     "Es responsabilidad de CC. OO. solucionar el problema del paro."
    ],
    "a": 1,
-   "psg": "Según el sindicato Comisiones Obreras (CC. OO.), uno de cada cuatro jóvenes españoles está en paro, una proporción nueve puntos superior a la registrada en la Unión Europea (UE), donde cuatro de cada diez jóvenes está desempleado o lleva más de un año buscando trabajo. Según el sindicato, prácticamente la mitad del total de parados son jóvenes (entre 16 y 29 años). Estos, junto con las mujeres, son el colectivo con mayor incidencia en el desempleo. La organización sindical explicó que el desequilibrio entre sexos es notable cuando se comparan las cifras de España con las de la UE. Así, mientras que la tasa de paro de las jóvenes europeas (17%) supera en dos puntos a la de los hombres, las jóvenes españolas sufren una tasa de paro (32%) casi trece puntos por encima de la de los hombres. La temporalidad «excesiva» es otro de los grandes problemas entre los jóvenes españoles. CC. OO. afirma que uno de cada tres asalariados españoles tiene un empleo temporal (la mitad son menores de 30 años). Por todo ello, el sindicato reclamó al Gobierno más políticas de empleo para combatir el paro juvenil y mejorar las condiciones de trabajo de este colectivo, contribuyendo así a reducir las diferencias existentes entre España y la UE. Adaptado de www.finanzas.com",
+   "psg": "Según el sindicato Comisiones Obreras (CC. OO.), uno de cada cuatro jóvenes españoles está en paro, una proporción nueve puntos superior a la registrada en la Unión Europea (UE), donde cuatro de cada diez jóvenes está desempleado o lleva más de un año buscando trabajo.\nSegún el sindicato, prácticamente la mitad del total de parados son jóvenes (entre 16 y 29 años). Estos, junto con las mujeres, son el colectivo con mayor incidencia en el desempleo. La organización sindical explicó que el desequilibrio entre sexos es notable cuando se comparan las cifras de España con las de la UE. Así, mientras que la tasa de paro de las jóvenes europeas (17%) supera en dos puntos a la de los hombres, las jóvenes españolas sufren una tasa de paro (32%) casi trece puntos por encima de la de los hombres.\nLa temporalidad «excesiva» es otro de los grandes problemas entre los jóvenes españoles. CC. OO. afirma que uno de cada tres asalariados españoles tiene un empleo temporal (la mitad son menores de 30 años). Por todo ello, el sindicato reclamó al Gobierno más políticas de empleo para combatir el paro juvenil y mejorar las condiciones de trabajo de este colectivo, contribuyendo así a reducir las diferencias existentes entre España y la UE. Adaptado de www.finanzas.com",
    "exp": "✅ (B) 文末說工會「reclamó al Gobierno más políticas de empleo para combatir el paro juvenil」，要求政府推出更多就業政策對抗青年失業。\n❌ (A) 文中沒有說問題會隨時間自然解決，反而要求政府採取行動。\n❌ (C) 工會要求的對象是西班牙政府，歐盟只是比較的基準。\n❌ (D) CC. OO. 是提出要求的一方，並沒有說解決失業是工會自己的責任。\n📚 出處：西班牙語閱讀測驗（細節理解：reclamar a alguien「向某人要求」）"
   },
   {
@@ -1140,7 +1140,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
     "es otro de los grandes problemas entre los jóvenes españoles."
    ],
    "a": 3,
-   "psg": "Según el sindicato Comisiones Obreras (CC. OO.), uno de cada cuatro jóvenes españoles está en paro, una proporción nueve puntos superior a la registrada en la Unión Europea (UE), donde cuatro de cada diez jóvenes está desempleado o lleva más de un año buscando trabajo. Según el sindicato, prácticamente la mitad del total de parados son jóvenes (entre 16 y 29 años). Estos, junto con las mujeres, son el colectivo con mayor incidencia en el desempleo. La organización sindical explicó que el desequilibrio entre sexos es notable cuando se comparan las cifras de España con las de la UE. Así, mientras que la tasa de paro de las jóvenes europeas (17%) supera en dos puntos a la de los hombres, las jóvenes españolas sufren una tasa de paro (32%) casi trece puntos por encima de la de los hombres. La temporalidad «excesiva» es otro de los grandes problemas entre los jóvenes españoles. CC. OO. afirma que uno de cada tres asalariados españoles tiene un empleo temporal (la mitad son menores de 30 años). Por todo ello, el sindicato reclamó al Gobierno más políticas de empleo para combatir el paro juvenil y mejorar las condiciones de trabajo de este colectivo, contribuyendo así a reducir las diferencias existentes entre España y la UE. Adaptado de www.finanzas.com",
+   "psg": "Según el sindicato Comisiones Obreras (CC. OO.), uno de cada cuatro jóvenes españoles está en paro, una proporción nueve puntos superior a la registrada en la Unión Europea (UE), donde cuatro de cada diez jóvenes está desempleado o lleva más de un año buscando trabajo.\nSegún el sindicato, prácticamente la mitad del total de parados son jóvenes (entre 16 y 29 años). Estos, junto con las mujeres, son el colectivo con mayor incidencia en el desempleo. La organización sindical explicó que el desequilibrio entre sexos es notable cuando se comparan las cifras de España con las de la UE. Así, mientras que la tasa de paro de las jóvenes europeas (17%) supera en dos puntos a la de los hombres, las jóvenes españolas sufren una tasa de paro (32%) casi trece puntos por encima de la de los hombres.\nLa temporalidad «excesiva» es otro de los grandes problemas entre los jóvenes españoles. CC. OO. afirma que uno de cada tres asalariados españoles tiene un empleo temporal (la mitad son menores de 30 años). Por todo ello, el sindicato reclamó al Gobierno más políticas de empleo para combatir el paro juvenil y mejorar las condiciones de trabajo de este colectivo, contribuyendo así a reducir las diferencias existentes entre España y la UE. Adaptado de www.finanzas.com",
    "exp": "✅ (D) 原文「La temporalidad «excesiva» es otro de los grandes problemas entre los jóvenes españoles」，臨時工作過多是西班牙年輕人的另一大問題。\n❌ (A) 文中沒有說臨時工作有助於降低失業，而是把它當成問題。\n❌ (B)「每三個受僱者就有一個是臨時工」是用來說明問題的嚴重，不是說這是好事。\n❌ (C) 文中把臨時工作列為需要改善的工作條件問題，沒有說它能帶來滿意的生活。\n📚 出處：西班牙語閱讀測驗（細節理解：temporalidad 臨時性就業）"
   }
  ]

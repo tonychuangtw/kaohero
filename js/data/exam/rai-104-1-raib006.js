@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列 C++程式的執行結果輸出為何？#include <vector>#include <algorithm>#include <iostream>using namespace std;int main(){vector<int>v(4);vector<int>::iterator it; v[0]=6;v[1]=8;v[2]=4;v[3]=2;sort(v.begin()+1,v.end());cout<<v[0];}",
+   "q": "下列 C++程式的執行結果輸出為何？\n#include <vector>\n#include <algorithm>\n#include <iostream>\nusing namespace std;\nint main()\n{\nvector<int>v(4);\nvector<int>::iterator it;\nv[0]=6;v[1]=8;v[2]=4;v[3]=2;\nsort(v.begin()+1,v.end());\ncout<<v[0];\n}",
    "o": [
     "2",
     "4",
@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C++語言撰寫的程式編譯及執行後的輸出為何？#include <iostream>#include <cstdlib>using namespace std;class P {public:P() { cout <<'P'; }};int main() {P *p = (P*)malloc(sizeof(P)); free(p);return 0;}",
+   "q": "下列以 C++語言撰寫的程式編譯及執行後的輸出為何？\n#include <iostream>\n#include <cstdlib>\nusing namespace std;\nclass P {\npublic:\n    P() { cout <<'P'; }\n};\nint main() {\n    P *p = (P*)malloc(sizeof(P));\n    free(p);\n    return 0;\n}",
    "o": [
     "Ｐ",
     "空白無輸出",
@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式後產生的輸出為何？#include <stdio.h>main() {int a = 0, b = 0;if( ((a=1)<b)&& ((b=2)<a) ) {a += 10; b += 10;}printf(“%d, %d\\n”, a, b);}",
+   "q": "執行下列 C 語言程式後產生的輸出為何？\n#include <stdio.h>\nmain() {\n    int a = 0, b = 0;\n    if( ((a=1)<b)&& ((b=2)<a) ) {\n        a += 10; b += 10;\n    }\n   printf(“%d, %d\\n”, a, b);\n}",
    "o": [
     "11,12",
     "11,10",
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式後，產生的輸出為何？#include<stdio.h>int x;void unknown(int y) {x = 3; y = 5;}void main() {int z;x = 7; z = 9;unknown(11);printf(“%d”, x);}",
+   "q": "執行下列 C 程式後，產生的輸出為何？\n#include<stdio.h>\nint x;\nvoid unknown(int y) {\n    x = 3; y = 5;\n}\nvoid main() {\n    int z;\n    x = 7; z = 9;\n    unknown(11);\n    printf(“%d”, x);\n}",
    "o": [
     "3",
     "5",
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列的 Java 語言程式執行後輸出為何？import java.lang.*;class A{public static int value=0;public A(){ value++; }public void fun(){ value++; };}class B extends A{public B(){ super(); value--;}public void fun(){ value--; };}class test{public static void main (String[] argv){B b=new B(); fun(b);System.out.println(b.value);}public static void fun(A x){x.fun();}{",
+   "q": "下列的 Java 語言程式執行後輸出為何？\nimport java.lang.*;\nclass A\n{\npublic static int value=0;\npublic A(){ value++; }\npublic void fun(){ value++; };\n}\nclass B extends A\n{\npublic B(){ super(); value--;}\npublic void fun(){ value--; };\n}\nclass test\n{\npublic static void main (String[] argv)\n{\n  B b=new B(); fun(b);\n  System.out.println(b.value);\n}\npublic static void fun(A x)\n{\n  x.fun();\n }\n{",
    "o": [
     "0",
     "1",

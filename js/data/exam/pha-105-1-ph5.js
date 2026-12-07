@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph5'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "李先生75歲，因意識改變、發燒、頭痛、頸部僵硬而入院，脊椎穿刺的腦壓為200 mm CSF，腦脊髓液中的生化值為：glucose 20 mg/dL、protein 250 mg/dL、WBC 1,200cells/µL with 90% neutrophil、RBC 5 cells/µL；血糖100 mg/dL；肝腎功能正常。革蘭氏抹片與培養結果尚未報告。依序回答下列三題。下列何者是最可能的致病菌？",
+   "q": "李先生75歲，因意識改變、發燒、頭痛、頸部僵硬而入院，脊椎穿刺的腦壓為200 mm CSF，腦脊髓液中的生化值為：glucose 20 mg/dL、protein 250 mg/dL、WBC 1,200cells/µL with 90% neutrophil、RBC 5 cells/µL；血糖100 mg/dL；肝腎功能正常。革蘭氏抹片與培養結果尚未報告。依序回答下列三題。\n下列何者是最可能的致病菌？",
    "o": [
     "Cryptococcus neoformans",
     "Herpes simplex",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "許先生這幾天白天越來越嗜睡，食慾不佳，且多尿，因神智不清送急診就醫；血中total calcium 10 mg/dL（正常值＜10.5 mg/dL）。依序回答下列三題。要判讀其血鈣濃度，還需要下列那項檢驗值？",
+   "q": "許先生這幾天白天越來越嗜睡，食慾不佳，且多尿，因神智不清送急診就醫；血中total calcium 10 mg/dL（正常值＜10.5 mg/dL）。依序回答下列三題。\n要判讀其血鈣濃度，還需要下列那項檢驗值？",
    "o": [
     "urine albumin",
     "serum albumin",
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "張先生80歲，有糖尿病病史，一個月前因急性心肌梗塞住院，血脂檢驗數值：T-CHO 280 mg/dL、TG 95 mg/dL、HDL-C 55 mg/dL。依序回答下列三題。計算張先生LDL-C為多少mg/dL？",
+   "q": "張先生80歲，有糖尿病病史，一個月前因急性心肌梗塞住院，血脂檢驗數值：T-CHO 280 mg/dL、TG 95 mg/dL、HDL-C 55 mg/dL。依序回答下列三題。\n計算張先生LDL-C為多少mg/dL？",
    "o": [
     "185",
     "225",

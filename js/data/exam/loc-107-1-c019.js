@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['loc-107-1-c019'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "雙連結串列（doubly linked list）資料結構宣告如下。若需要刪除節點 curNode，且該節點為串列中間的某一個節點，非第一個或最後一個節點，下列何者是刪除該節點的程式碼？#include<stdio.h>#include<stdlib.h>struct Node {int data;struct Node* next;struct Node* prev;};struct Node* head; // global variable - pointer to head node//Creates a new Node and returns pointer to it. struct Node* GetNewNode(int x){struct Node* newNode=(struct Node*)malloc(sizeof(struct Node)); newNode->data = x;newNode->prev = NULL;newNode->next = NULL;return newNode;}",
+   "q": "雙連結串列（doubly linked list）資料結構宣告如下。若需要刪除節點 curNode，且該節點為串列中間的某一個節點，非第一個或最後一個節點，下列何者是刪除該節點的程式碼？\n#include<stdio.h>\n#include<stdlib.h>\nstruct Node {\n   int data;\n   struct Node* next;\n   struct Node* prev;\n};\nstruct Node* head; // global variable - pointer to head node\n//Creates a new Node and returns pointer to it.\nstruct Node* GetNewNode(int x){\n   struct Node* newNode\n    =(struct Node*)malloc(sizeof(struct Node));\n   newNode->data = x;\n   newNode->prev = NULL;\n   newNode->next = NULL;\n   return newNode;\n}",
    "o": [
     "curNode->prev->next = curNode->next;",
     "curNode->prev->prev = curNode->prev; curNode->next->prev = curNode->prev; ＿＿＿ curNode->next->next = curNode->next;",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['loc-107-1-c019'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "本題所列之 java 程式片段的執行，將印出下列何者？int numA = 10; int numB = 888; int numC = 6666;if (numA > numB)if (numB > numC)System.out.println (numB); else System.out.println (numA); System.out.println (numC);",
+   "q": "本題所列之 java 程式片段的執行，將印出下列何者？\nint numA = 10; int numB = 888; int numC = 6666;\nif (numA > numB)\n  if (numB > numC)\n    System.out.println (numB);\nelse System.out.println (numA);\nSystem.out.println (numC);",
    "o": [
     "10",
     "6666",

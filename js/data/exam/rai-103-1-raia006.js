@@ -284,7 +284,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raia006'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何種績效衡量指標，已將投資規模納入考量？ 甲：剩餘利益（residual income） 乙：銷貨報酬率（return on sales）",
+   "q": "下列何種績效衡量指標，已將投資規模納入考量？\n甲：剩餘利益（residual income）\n乙：銷貨報酬率（return on sales）",
    "o": [
     "僅甲納入考量",
     "僅乙納入考量",

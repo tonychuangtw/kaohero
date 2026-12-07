@@ -45,7 +45,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusa016'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何種理論模型，是在討論公共支出成長的原因？①華格納法則（Wagner's rule） ②雷姆斯法則（Ramsey's rule） ③林達爾模型（Lindahl's model） ④不平衡成長模型（Unbalanced growth model）",
+   "q": "下列何種理論模型，是在討論公共支出成長的原因？\n①華格納法則（Wagner's rule）\n②雷姆斯法則（Ramsey's rule）\n③林達爾模型（Lindahl's model）\n④不平衡成長模型（Unbalanced growth model）",
    "o": [
     "①②",
     "②③",

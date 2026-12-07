@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言函式 sort 採用的是何種排序方法？int A[100];n = 100;void sort () {int i, j, t;for( i=1; i<n; i++) {for(j=0; j<n-i; j++) {if(A[j]>A[j+1]) {t = A[j];A[j] = A[j+1];A[j+1] = t;}}}}",
+   "q": "下列 C 語言函式 sort 採用的是何種排序方法？\nint A[100];\nn = 100;\nvoid sort () {\n    int i, j, t;\n    for( i=1; i<n; i++) {\n        for(j=0; j<n-i; j++) {\n           if(A[j]>A[j+1]) {\n              t = A[j];\n             A[j] = A[j+1];\n              A[j+1] = t;\n           }\n        }\n    }\n}",
    "o": [
     "選擇排序法（selection sort）",
     "氣泡排序法（bubble sort）",
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "若在 C 程式中出現下列宣告：int a[10],*p=a;則下列何者編譯時會出現型態不符之訊息？",
+   "q": "若在 C 程式中出現下列宣告：\nint a[10],*p=a;\n則下列何者編譯時會出現型態不符之訊息？",
    "o": [
     "printf(\"%d\",p==a[0]);",
     "printf(\"%d\",p==&a[0]);",
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "一般來說，在 C 語言中型態 unsigned short 變數值的範圍為 0 至 65535。試問下列 C 程式片段，產生的輸出為何？unsigned short a = 65534;printf(\"%d \", a);a = a + 1;printf(\"%d \", a);a = a + 2;printf(\"%d\", a);",
+   "q": "一般來說，在 C 語言中型態 unsigned short 變數值的範圍為 0 至 65535。試問下列 C 程式片段，產生的輸出為何？\nunsigned short a = 65534;\nprintf(\"%d \", a);\na = a + 1;\nprintf(\"%d \", a);\na = a + 2;\nprintf(\"%d\", a);",
    "o": [
     "65534 65535 1",
     "65534 65534 65534",
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {int A[4] [3]={1,2,3,4,5,6,7,8,9,10,11,12};int(*pp)[3]=&A[3];int *p;p=*(pp-2)+2;cout<< *p <<endl;retum 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main( ) {\n    int A[4] [3]={1,2,3,4,5,6,7,8,9,10,11,12};\n    int(*pp)[3]=&A[3];\n    int *p;\n    p=*(pp-2)+2;\n    cout<< *p <<endl;\n    retum 0;\n}",
    "o": [
     "4",
     "5",

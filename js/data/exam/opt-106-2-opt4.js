@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['opt-106-2-opt4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "若使用測度儀（lensometer）檢測子片多焦點鏡片（segmented multifocal lenses），其讀數如下：-1.00DS/-1.00DC × 180 遠用區（distance portion）+0.50DS/-1.00DC × 180 中距區（intermediate portion）+1.50DS/-1.00 DC × 180 近用區（near portion）則此鏡片近距離加入度（near ADD）是多少？",
+   "q": "若使用測度儀（lensometer）檢測子片多焦點鏡片（segmented multifocal lenses），其讀數如下：-1.00DS/-1.00DC × 180 遠用區（distance portion）\n+0.50DS/-1.00DC × 180 中距區（intermediate portion）\n+1.50DS/-1.00 DC × 180 近用區（near portion）\n則此鏡片近距離加入度（near ADD）是多少？",
    "o": [
     "+l.50 D",
     "+2.00 D",

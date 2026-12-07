@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['gao-111-1-g008'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列那些財貨具有消費的非排他性？①公共財（public goods） ②私有財（private goods） ③共有資源（common resources）",
+   "q": "下列那些財貨具有消費的非排他性？\n①公共財（public goods）\n②私有財（private goods）\n③共有資源（common resources）",
    "o": [
     "①②③",
     "僅①③",

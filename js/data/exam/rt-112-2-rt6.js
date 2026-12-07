@@ -479,7 +479,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "氣喘病人急性發作時，動脈血氣體分析的變化，那一組病人最危急？病人組別 PaO₂ PaCO₂ pH① Decreased Increased Decreased② Decreased Normal Normal③ Decreased Decreased Increased④ Normal Decreased Increased",
+   "q": "氣喘病人急性發作時，動脈血氣體分析的變化，那一組病人最危急？\n病人組別 PaO₂ PaCO₂ pH① Decreased Increased Decreased② Decreased Normal Normal③ Decreased Decreased Increased④ Normal Decreased Increased",
    "o": [
     "①",
     "②",

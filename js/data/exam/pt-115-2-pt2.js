@@ -711,7 +711,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "某物理治療診所具有以下財務指標：①流動比率（current ratio）＝流動資產（current assets）／流動負債（current liabilities）＝2.1： ②應收帳款天數（days receivable）＝應收帳款（accounts receivable）／每日病人收入（patient revenue per day）＝45 天 ③營業利益率（operating margin）＝〔營業總收入（total revenues）－營業總支出（total expenses）〕／營業總收入＝–2％根據上述指標，下列敘述何者正確？",
+   "q": "某物理治療診所具有以下財務指標：\n①流動比率（current ratio）＝流動資產（current assets）／流動負債（current liabilities）＝2.1： ②應收帳款天數（days receivable）＝應收帳款（accounts receivable）／每日病人收入（patient revenue per day）＝45 天\n③營業利益率（operating margin）＝〔營業總收入（total revenues）－營業總支出（total expenses）〕／營業總收入＝–2％根據上述指標，下列敘述何者正確？",
    "o": [
     "該診所短期償債能力不足，但營運效率良好",
     "該診所具備足夠流動性，但績效表現不佳",

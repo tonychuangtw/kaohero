@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為那一類有機化合物？CHO NaBH₃(CN)NH₂ + ?",
+   "q": "下列反應的主要產物為那一類有機化合物？\nCHO NaBH₃(CN)NH₂ + ?",
    "o": [
     "酮類",
     "醯胺類",

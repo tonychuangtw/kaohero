@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb025'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "某處理器為具有 5 個 stages 的管線式處理器，各管線階級（pipeline stage）分 別 為 instruction fetch (IF), instruction decode (ID), execution (EX), memory (MEM), write back (WB)。各 stage 所需的運算時間分別如下：IF: 2.5 nsID: 1.0 nsEX: 1.5 nsMEM: 4 nsWB: 3.0 ns則該處理器可執行的最快時脈頻率為何？",
+   "q": "某處理器為具有 5 個 stages 的管線式處理器，各管線階級（pipeline stage）分 別 為 instruction fetch (IF), instruction decode (ID), execution (EX), memory (MEM), write back (WB)。各 stage 所需的運算時間分別如下：IF: 2.5 ns\nID: 1.0 ns\nEX: 1.5 ns\nMEM: 4 ns\nWB: 3.0 ns\n則該處理器可執行的最快時脈頻率為何？",
    "o": [
     "1 GHz",
     "0.5 GHz",
@@ -282,7 +282,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb025'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "將下列六個整數依下列步驟由小到大排序的演算法為何？原始資料 9 8 6 10 9 3第一次比序並交換位置後 8 6 9 9 3 10第二次比序並交換位置後 6 8 9 3 9 10第三次比序並交換位置後 6 8 3 9 9 10第四次比序並交換位置後 6 3 8 9 9 10第五次比序並交換位置後 3 6 8 9 9 10",
+   "q": "將下列六個整數依下列步驟由小到大排序的演算法為何？\n原始資料 9 8 6 10 9 3\n第一次比序並交換位置後 8 6 9 9 3 10\n第二次比序並交換位置後 6 8 9 3 9 10\n第三次比序並交換位置後 6 8 3 9 9 10\n第四次比序並交換位置後 6 3 8 9 9 10\n第五次比序並交換位置後 3 6 8 9 9 10",
    "o": [
     "合併排序（merge sort）",
     "快速排序（quick sort）",

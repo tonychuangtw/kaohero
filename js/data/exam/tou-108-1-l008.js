@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿A qué se dedica tu prima?B: Mi prima trabaja en un hospital, es ＿＿＿ .",
+   "q": "A: ¿A qué se dedica tu prima?\nB: Mi prima trabaja en un hospital, es ＿＿＿ .",
    "o": [
     "dependiente",
     "comerciante",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cuántos días de vacaciones tiene su mujer?B: ＿＿＿",
+   "q": "A: ¿Cuántos días de vacaciones tiene su mujer?\nB: ＿＿＿",
    "o": [
     "A las tres.",
     "Por la mañana.",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "A: Mira esta foto, es de mi madre. B: ＿＿＿",
+   "q": "A: Mira esta foto, es de mi madre.\nB: ＿＿＿",
    "o": [
     "¡Qué guapa es!",
     "¡Qué va!",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "A: A mí me encanta el chocolate. B: ＿＿＿",
+   "q": "A: A mí me encanta el chocolate.\nB: ＿＿＿",
    "o": [
     "A mí también.",
     "A mí tampoco.",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Tiene otra habitación libre?B: ＿＿＿",
+   "q": "A: ¿Tiene otra habitación libre?\nB: ＿＿＿",
    "o": [
     "Sí, quiero otro plato.",
     "Sí, me gustan casi todos.",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "A: Voy a preparar café, ¿quieres uno?B: ＿＿＿",
+   "q": "A: Voy a preparar café, ¿quieres uno?\nB: ＿＿＿",
    "o": [
     "No, no tengo tiempo para preparar.",
     "Lo siento, hoy estoy ocupado.",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Cuál es tu dirección de correo electrónico? B: ＿＿＿",
+   "q": "A: ¿Cuál es tu dirección de correo electrónico?\nB: ＿＿＿",
    "o": [
     "Voy a Barcelona.",
     "cprado@teleline.es",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué tiempo hace en Sevilla en verano?B: ＿＿＿",
+   "q": "A: ¿Qué tiempo hace en Sevilla en verano?\nB: ＿＿＿",
    "o": [
     "Hay Feria.",
     "Hace mucho calor y llueve muy poco.",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué vas a hacer este verano? B: Voy a ir a Estambul.A: ¿Otra vez? Por lo menos esta es ＿＿＿ visita que haces a esa ciudad.",
+   "q": "A: ¿Qué vas a hacer este verano?\nB: Voy a ir a Estambul.\nA: ¿Otra vez? Por lo menos esta es ＿＿＿ visita que haces a esa ciudad.",
    "o": [
     "tercera",
     "la tres veces",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A: Me duelen los dientes. B: Yo que tú ＿＿＿ al dentista.",
+   "q": "A: Me duelen los dientes.\nB: Yo que tú ＿＿＿ al dentista.",
    "o": [
     "vaya",
     "iré",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Te acuerdas ＿＿＿ mí, soy Susana? B: Claro que sí, me alegro de verte.",
+   "q": "A: ¿Te acuerdas ＿＿＿ mí, soy Susana?\nB: Claro que sí, me alegro de verte.",
    "o": [
     "a",
     "de",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿ ＿＿＿ viajas normalmente? B: En tren.",
+   "q": "A: ¿ ＿＿＿ viajas normalmente?\nB: En tren.",
    "o": [
     "Cómo",
     "Qué",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué te pones en los pies si tienes frío?B: ＿＿＿ .",
+   "q": "A: ¿Qué te pones en los pies si tienes frío?\nB: ＿＿＿ .",
    "o": [
     "Guantes",
     "Manoplas",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿ ＿＿＿ esta mañana?B: He ido a la playa.",
+   "q": "A: ¿ ＿＿＿ esta mañana?\nB: He ido a la playa.",
    "o": [
     "Cuál has vivido",
     "Qué has hecho",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A: He decidido apuntarme a inglés en una academia. B: Me parece muy bien que ＿＿＿ con clases de inglés.",
+   "q": "A: He decidido apuntarme a inglés en una academia.\nB: Me parece muy bien que ＿＿＿ con clases de inglés.",
    "o": [
     "vuelves",
     "volvieras",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "(En la frutería)A: ¿Qué ＿＿＿ ?B: Un kilo de manzana, por favor.",
+   "q": "(En la frutería)\nA: ¿Qué ＿＿＿ ?\nB: Un kilo de manzana, por favor.",
    "o": [
     "le pongo",
     "va a estar",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Hay algo ＿＿＿ dinero en el cajón? B: No, no hay nada.",
+   "q": "A: ¿Hay algo ＿＿＿ dinero en el cajón?\nB: No, no hay nada.",
    "o": [
     "por",
     "en",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿A cuánto ＿＿＿ las peras?B: A dos euros.",
+   "q": "A: ¿A cuánto ＿＿＿ las peras?\nB: A dos euros.",
    "o": [
     "cuesta",
     "está",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A: Ayer le cogí el coche a mi padre y le di un golpe en la puerta. B: Ojalá puedas arreglarlo antes de que tu padre lo ＿＿＿ .",
+   "q": "A: Ayer le cogí el coche a mi padre y le di un golpe en la puerta.\nB: Ojalá puedas arreglarlo antes de que tu padre lo ＿＿＿ .",
    "o": [
     "mira",
     "vea",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Han tomado ustedes los medicamentos? B: Sí, ya _________ hemos tomado.",
+   "q": "A: ¿Han tomado ustedes los medicamentos?\nB: Sí, ya _________ hemos tomado.",
    "o": [
     "les",
     "le",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "A: No me gusta ＿＿＿ la ópera.B: A mí ＿＿＿ .",
+   "q": "A: No me gusta ＿＿＿ la ópera.\nB: A mí ＿＿＿ .",
    "o": [
     "poco / también",
     "nada / tampoco",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Tienes ＿＿＿ amigo español?B: No, no tengo ＿＿＿ .",
+   "q": "A: ¿Tienes ＿＿＿ amigo español?\nB: No, no tengo ＿＿＿ .",
    "o": [
     "alguna / ninguna",
     "algún / ninguno",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
     "se celebra en primavera"
    ],
    "a": 3,
-   "psg": "Más fiestas españolas España es uno de los países con más folklore y fiestas populares de toda Europa. Algunas de ellas siguen unidas al calendario religioso, como La Semana Santa, que recuerda la muerte de Jesucristo. Se celebra en primavera. Las principales celebraciones de Semana Santa son las de Castilla y las de Andalucía. Entre los días 7 y 14 de julio se celebra la fiesta mundialmente conocida como los Sanfermines. En estos días, Pamplona recibe a más de un millón y medio de turistas, la mayoría de ellos neozelandeses, australianos, ingleses y franceses, que vienen a correr delante de los toros y a vivir intensamente esta semana. Es tan popular que en Estados Unidos y en algunos países de Europa se retransmite en directo por televisión. Unida tradicionalmente al final del invierno tenemos Las Fallas de Valencia. El fuego, elemento mágico y fundamental de esta fiesta, quema todo lo viejo para dejar entrar a la primavera. Hoy en día se queman enormes esculturas de madera que representan la vida diaria y política del país y del mundo. En Sevilla, una de las ciudades más bellas de Andalucía, se celebra la conocida Feria de Abril. Una semana de cante y baile, de caballos y toros. Como en muchos otros lugares del mundo, en España también se celebran Los Carnavales. En cada lugar los celebran de una forma diferente. Por ello sería interesante poder visitarlos todos. Si no se puede, recomendamos los de Tenerife y los de Cádiz, que son famosos dentro y fuera de España. Son muy diferentes, pero los dos tienen mucho éxito. Y una fiesta muy especial es la conocida como La Tamborrada. Se celebra en San Sebastián. Es un concierto de tambores tocados por niños y adultos durante 24 horas.",
+   "psg": "Más fiestas españolas España es uno de los países con más folklore y fiestas populares de toda Europa. Algunas de ellas siguen unidas al calendario religioso, como La Semana Santa, que recuerda la muerte de Jesucristo. Se celebra en primavera. Las principales celebraciones de Semana Santa son las de Castilla y las de Andalucía.\nEntre los días 7 y 14 de julio se celebra la fiesta mundialmente conocida como los Sanfermines. En estos días, Pamplona recibe a más de un millón y medio de turistas, la mayoría de ellos neozelandeses, australianos, ingleses y franceses, que vienen a correr delante de los toros y a vivir intensamente esta semana. Es tan popular que en Estados Unidos y en algunos países de Europa se retransmite en directo por televisión.\nUnida tradicionalmente al final del invierno tenemos Las Fallas de Valencia. El fuego, elemento mágico y fundamental de esta fiesta, quema todo lo viejo para dejar entrar a la primavera. Hoy en día se queman enormes esculturas de madera que representan la vida diaria y política del país y del mundo. En Sevilla, una de las ciudades más bellas de Andalucía, se celebra la conocida Feria de Abril. Una semana de cante y baile, de caballos y toros.\nComo en muchos otros lugares del mundo, en España también se celebran Los Carnavales. En cada lugar los celebran de una forma diferente. Por ello sería interesante poder visitarlos todos. Si no se puede, recomendamos los de Tenerife y los de Cádiz, que son famosos dentro y fuera de España. Son muy diferentes, pero los dos tienen mucho éxito.\nY una fiesta muy especial es la conocida como La Tamborrada. Se celebra en San Sebastián. Es un concierto de tambores tocados por niños y adultos durante 24 horas.",
    "exp": "✅ (D) 正確。文中寫「La Semana Santa… Se celebra en primavera」，聖週在春天舉行，紀念耶穌受難。\n❌ (A) 錯誤。de invierno 是「冬天的」，文中明說是春天，不是冬天。\n❌ (B) 錯誤。conmemora a la Virgen María 是「紀念聖母瑪利亞」，文中說聖週紀念的是耶穌之死（la muerte de Jesucristo）。\n❌ (C) 錯誤。ya no es una fiesta religiosa 意為「已不再是宗教節日」，文中說它仍與宗教曆（calendario religioso）相連。\n📚 出處：西班牙語閱讀測驗／西班牙節慶（Semana Santa 聖週）"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
     "tiene muchos espectáculos de teatro"
    ],
    "a": 0,
-   "psg": "Más fiestas españolas España es uno de los países con más folklore y fiestas populares de toda Europa. Algunas de ellas siguen unidas al calendario religioso, como La Semana Santa, que recuerda la muerte de Jesucristo. Se celebra en primavera. Las principales celebraciones de Semana Santa son las de Castilla y las de Andalucía. Entre los días 7 y 14 de julio se celebra la fiesta mundialmente conocida como los Sanfermines. En estos días, Pamplona recibe a más de un millón y medio de turistas, la mayoría de ellos neozelandeses, australianos, ingleses y franceses, que vienen a correr delante de los toros y a vivir intensamente esta semana. Es tan popular que en Estados Unidos y en algunos países de Europa se retransmite en directo por televisión. Unida tradicionalmente al final del invierno tenemos Las Fallas de Valencia. El fuego, elemento mágico y fundamental de esta fiesta, quema todo lo viejo para dejar entrar a la primavera. Hoy en día se queman enormes esculturas de madera que representan la vida diaria y política del país y del mundo. En Sevilla, una de las ciudades más bellas de Andalucía, se celebra la conocida Feria de Abril. Una semana de cante y baile, de caballos y toros. Como en muchos otros lugares del mundo, en España también se celebran Los Carnavales. En cada lugar los celebran de una forma diferente. Por ello sería interesante poder visitarlos todos. Si no se puede, recomendamos los de Tenerife y los de Cádiz, que son famosos dentro y fuera de España. Son muy diferentes, pero los dos tienen mucho éxito. Y una fiesta muy especial es la conocida como La Tamborrada. Se celebra en San Sebastián. Es un concierto de tambores tocados por niños y adultos durante 24 horas.",
+   "psg": "Más fiestas españolas España es uno de los países con más folklore y fiestas populares de toda Europa. Algunas de ellas siguen unidas al calendario religioso, como La Semana Santa, que recuerda la muerte de Jesucristo. Se celebra en primavera. Las principales celebraciones de Semana Santa son las de Castilla y las de Andalucía.\nEntre los días 7 y 14 de julio se celebra la fiesta mundialmente conocida como los Sanfermines. En estos días, Pamplona recibe a más de un millón y medio de turistas, la mayoría de ellos neozelandeses, australianos, ingleses y franceses, que vienen a correr delante de los toros y a vivir intensamente esta semana. Es tan popular que en Estados Unidos y en algunos países de Europa se retransmite en directo por televisión.\nUnida tradicionalmente al final del invierno tenemos Las Fallas de Valencia. El fuego, elemento mágico y fundamental de esta fiesta, quema todo lo viejo para dejar entrar a la primavera. Hoy en día se queman enormes esculturas de madera que representan la vida diaria y política del país y del mundo. En Sevilla, una de las ciudades más bellas de Andalucía, se celebra la conocida Feria de Abril. Una semana de cante y baile, de caballos y toros.\nComo en muchos otros lugares del mundo, en España también se celebran Los Carnavales. En cada lugar los celebran de una forma diferente. Por ello sería interesante poder visitarlos todos. Si no se puede, recomendamos los de Tenerife y los de Cádiz, que son famosos dentro y fuera de España. Son muy diferentes, pero los dos tienen mucho éxito.\nY una fiesta muy especial es la conocida como La Tamborrada. Se celebra en San Sebastián. Es un concierto de tambores tocados por niños y adultos durante 24 horas.",
    "exp": "✅ (A) 正確。四月節在塞維亞（Sevilla）舉行，文中說塞維亞是安達魯西亞（Andalucía）最美的城市之一，安達魯西亞位於西班牙南部，故是「在西班牙南部舉行的節慶」。\n❌ (B) 錯誤。文中描述四月節是一週的歌唱、舞蹈、馬匹與鬥牛（cante y baile, caballos y toros），並未說是宗教節日。\n❌ (C) 錯誤。vender más libros 是「賣更多書」，與四月節無關。\n❌ (D) 錯誤。espectáculos de teatro 是「戲劇表演」，文中提到的是歌舞、馬與鬥牛，沒有提到戲劇。\n📚 出處：西班牙語閱讀測驗／西班牙節慶（Feria de Abril 塞維亞四月節）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
     "tienen como protagonista la paella"
    ],
    "a": 2,
-   "psg": "Más fiestas españolas España es uno de los países con más folklore y fiestas populares de toda Europa. Algunas de ellas siguen unidas al calendario religioso, como La Semana Santa, que recuerda la muerte de Jesucristo. Se celebra en primavera. Las principales celebraciones de Semana Santa son las de Castilla y las de Andalucía. Entre los días 7 y 14 de julio se celebra la fiesta mundialmente conocida como los Sanfermines. En estos días, Pamplona recibe a más de un millón y medio de turistas, la mayoría de ellos neozelandeses, australianos, ingleses y franceses, que vienen a correr delante de los toros y a vivir intensamente esta semana. Es tan popular que en Estados Unidos y en algunos países de Europa se retransmite en directo por televisión. Unida tradicionalmente al final del invierno tenemos Las Fallas de Valencia. El fuego, elemento mágico y fundamental de esta fiesta, quema todo lo viejo para dejar entrar a la primavera. Hoy en día se queman enormes esculturas de madera que representan la vida diaria y política del país y del mundo. En Sevilla, una de las ciudades más bellas de Andalucía, se celebra la conocida Feria de Abril. Una semana de cante y baile, de caballos y toros. Como en muchos otros lugares del mundo, en España también se celebran Los Carnavales. En cada lugar los celebran de una forma diferente. Por ello sería interesante poder visitarlos todos. Si no se puede, recomendamos los de Tenerife y los de Cádiz, que son famosos dentro y fuera de España. Son muy diferentes, pero los dos tienen mucho éxito. Y una fiesta muy especial es la conocida como La Tamborrada. Se celebra en San Sebastián. Es un concierto de tambores tocados por niños y adultos durante 24 horas.",
+   "psg": "Más fiestas españolas España es uno de los países con más folklore y fiestas populares de toda Europa. Algunas de ellas siguen unidas al calendario religioso, como La Semana Santa, que recuerda la muerte de Jesucristo. Se celebra en primavera. Las principales celebraciones de Semana Santa son las de Castilla y las de Andalucía.\nEntre los días 7 y 14 de julio se celebra la fiesta mundialmente conocida como los Sanfermines. En estos días, Pamplona recibe a más de un millón y medio de turistas, la mayoría de ellos neozelandeses, australianos, ingleses y franceses, que vienen a correr delante de los toros y a vivir intensamente esta semana. Es tan popular que en Estados Unidos y en algunos países de Europa se retransmite en directo por televisión.\nUnida tradicionalmente al final del invierno tenemos Las Fallas de Valencia. El fuego, elemento mágico y fundamental de esta fiesta, quema todo lo viejo para dejar entrar a la primavera. Hoy en día se queman enormes esculturas de madera que representan la vida diaria y política del país y del mundo. En Sevilla, una de las ciudades más bellas de Andalucía, se celebra la conocida Feria de Abril. Una semana de cante y baile, de caballos y toros.\nComo en muchos otros lugares del mundo, en España también se celebran Los Carnavales. En cada lugar los celebran de una forma diferente. Por ello sería interesante poder visitarlos todos. Si no se puede, recomendamos los de Tenerife y los de Cádiz, que son famosos dentro y fuera de España. Son muy diferentes, pero los dos tienen mucho éxito.\nY una fiesta muy especial es la conocida como La Tamborrada. Se celebra en San Sebastián. Es un concierto de tambores tocados por niños y adultos durante 24 horas.",
    "exp": "✅ (C) 正確。文中說法雅節焚燒巨大木雕，這些雕像「representan la vida diaria y política del país y del mundo」（呈現國家與世界的日常生活與政治），帶有社會與政治批判意味。\n❌ (A) 錯誤。los Reyes Magos 是「東方三賢士」（1 月 6 日主顯節），與法雅節無關。\n❌ (B) 錯誤。文中說法雅節傳統上與「冬天結束」（final del invierno）相連，是迎接春天，不是春末。\n❌ (D) 錯誤。paella 是瓦倫西亞海鮮飯，雖是當地名菜，但文中說法雅節的核心元素是火（el fuego）。\n📚 出處：西班牙語閱讀測驗／西班牙節慶（Las Fallas 瓦倫西亞法雅節）"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
     "tratan del cambio de estaciones"
    ],
    "a": 1,
-   "psg": "Más fiestas españolas España es uno de los países con más folklore y fiestas populares de toda Europa. Algunas de ellas siguen unidas al calendario religioso, como La Semana Santa, que recuerda la muerte de Jesucristo. Se celebra en primavera. Las principales celebraciones de Semana Santa son las de Castilla y las de Andalucía. Entre los días 7 y 14 de julio se celebra la fiesta mundialmente conocida como los Sanfermines. En estos días, Pamplona recibe a más de un millón y medio de turistas, la mayoría de ellos neozelandeses, australianos, ingleses y franceses, que vienen a correr delante de los toros y a vivir intensamente esta semana. Es tan popular que en Estados Unidos y en algunos países de Europa se retransmite en directo por televisión. Unida tradicionalmente al final del invierno tenemos Las Fallas de Valencia. El fuego, elemento mágico y fundamental de esta fiesta, quema todo lo viejo para dejar entrar a la primavera. Hoy en día se queman enormes esculturas de madera que representan la vida diaria y política del país y del mundo. En Sevilla, una de las ciudades más bellas de Andalucía, se celebra la conocida Feria de Abril. Una semana de cante y baile, de caballos y toros. Como en muchos otros lugares del mundo, en España también se celebran Los Carnavales. En cada lugar los celebran de una forma diferente. Por ello sería interesante poder visitarlos todos. Si no se puede, recomendamos los de Tenerife y los de Cádiz, que son famosos dentro y fuera de España. Son muy diferentes, pero los dos tienen mucho éxito. Y una fiesta muy especial es la conocida como La Tamborrada. Se celebra en San Sebastián. Es un concierto de tambores tocados por niños y adultos durante 24 horas.",
+   "psg": "Más fiestas españolas España es uno de los países con más folklore y fiestas populares de toda Europa. Algunas de ellas siguen unidas al calendario religioso, como La Semana Santa, que recuerda la muerte de Jesucristo. Se celebra en primavera. Las principales celebraciones de Semana Santa son las de Castilla y las de Andalucía.\nEntre los días 7 y 14 de julio se celebra la fiesta mundialmente conocida como los Sanfermines. En estos días, Pamplona recibe a más de un millón y medio de turistas, la mayoría de ellos neozelandeses, australianos, ingleses y franceses, que vienen a correr delante de los toros y a vivir intensamente esta semana. Es tan popular que en Estados Unidos y en algunos países de Europa se retransmite en directo por televisión.\nUnida tradicionalmente al final del invierno tenemos Las Fallas de Valencia. El fuego, elemento mágico y fundamental de esta fiesta, quema todo lo viejo para dejar entrar a la primavera. Hoy en día se queman enormes esculturas de madera que representan la vida diaria y política del país y del mundo. En Sevilla, una de las ciudades más bellas de Andalucía, se celebra la conocida Feria de Abril. Una semana de cante y baile, de caballos y toros.\nComo en muchos otros lugares del mundo, en España también se celebran Los Carnavales. En cada lugar los celebran de una forma diferente. Por ello sería interesante poder visitarlos todos. Si no se puede, recomendamos los de Tenerife y los de Cádiz, que son famosos dentro y fuera de España. Son muy diferentes, pero los dos tienen mucho éxito.\nY una fiesta muy especial es la conocida como La Tamborrada. Se celebra en San Sebastián. Es un concierto de tambores tocados por niños y adultos durante 24 horas.",
    "exp": "✅ (B) 正確。文中推薦特內里費（Tenerife）與加的斯（Cádiz）的嘉年華，並說「Son muy diferentes, pero los dos tienen mucho éxito」（兩者很不同，但都很成功）。\n❌ (A) 錯誤。文中說「Como en muchos otros lugares del mundo」，嘉年華在世界許多地方都有，不只西班牙。\n❌ (C) 錯誤。作者同時推薦了特內里費與加的斯兩地，不是只推薦特內里費（los únicos 意為「唯一的」）。\n❌ (D) 錯誤。cambio de estaciones 是「季節更替」，文中把這個意涵連到法雅節（燒舊迎春），沒有說嘉年華在講季節更替。\n📚 出處：西班牙語閱讀測驗／西班牙節慶（Carnavales 嘉年華）"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
     "está dedicada a los muertos Hola, Bill:"
    ],
    "a": 1,
-   "psg": "Más fiestas españolas España es uno de los países con más folklore y fiestas populares de toda Europa. Algunas de ellas siguen unidas al calendario religioso, como La Semana Santa, que recuerda la muerte de Jesucristo. Se celebra en primavera. Las principales celebraciones de Semana Santa son las de Castilla y las de Andalucía. Entre los días 7 y 14 de julio se celebra la fiesta mundialmente conocida como los Sanfermines. En estos días, Pamplona recibe a más de un millón y medio de turistas, la mayoría de ellos neozelandeses, australianos, ingleses y franceses, que vienen a correr delante de los toros y a vivir intensamente esta semana. Es tan popular que en Estados Unidos y en algunos países de Europa se retransmite en directo por televisión. Unida tradicionalmente al final del invierno tenemos Las Fallas de Valencia. El fuego, elemento mágico y fundamental de esta fiesta, quema todo lo viejo para dejar entrar a la primavera. Hoy en día se queman enormes esculturas de madera que representan la vida diaria y política del país y del mundo. En Sevilla, una de las ciudades más bellas de Andalucía, se celebra la conocida Feria de Abril. Una semana de cante y baile, de caballos y toros. Como en muchos otros lugares del mundo, en España también se celebran Los Carnavales. En cada lugar los celebran de una forma diferente. Por ello sería interesante poder visitarlos todos. Si no se puede, recomendamos los de Tenerife y los de Cádiz, que son famosos dentro y fuera de España. Son muy diferentes, pero los dos tienen mucho éxito. Y una fiesta muy especial es la conocida como La Tamborrada. Se celebra en San Sebastián. Es un concierto de tambores tocados por niños y adultos durante 24 horas.",
+   "psg": "Más fiestas españolas España es uno de los países con más folklore y fiestas populares de toda Europa. Algunas de ellas siguen unidas al calendario religioso, como La Semana Santa, que recuerda la muerte de Jesucristo. Se celebra en primavera. Las principales celebraciones de Semana Santa son las de Castilla y las de Andalucía.\nEntre los días 7 y 14 de julio se celebra la fiesta mundialmente conocida como los Sanfermines. En estos días, Pamplona recibe a más de un millón y medio de turistas, la mayoría de ellos neozelandeses, australianos, ingleses y franceses, que vienen a correr delante de los toros y a vivir intensamente esta semana. Es tan popular que en Estados Unidos y en algunos países de Europa se retransmite en directo por televisión.\nUnida tradicionalmente al final del invierno tenemos Las Fallas de Valencia. El fuego, elemento mágico y fundamental de esta fiesta, quema todo lo viejo para dejar entrar a la primavera. Hoy en día se queman enormes esculturas de madera que representan la vida diaria y política del país y del mundo. En Sevilla, una de las ciudades más bellas de Andalucía, se celebra la conocida Feria de Abril. Una semana de cante y baile, de caballos y toros.\nComo en muchos otros lugares del mundo, en España también se celebran Los Carnavales. En cada lugar los celebran de una forma diferente. Por ello sería interesante poder visitarlos todos. Si no se puede, recomendamos los de Tenerife y los de Cádiz, que son famosos dentro y fuera de España. Son muy diferentes, pero los dos tienen mucho éxito.\nY una fiesta muy especial es la conocida como La Tamborrada. Se celebra en San Sebastián. Es un concierto de tambores tocados por niños y adultos durante 24 horas.",
    "exp": "✅ (B) 正確。文中說擊鼓節是「un concierto de tambores tocados por niños y adultos durante 24 horas」，由大人小孩連續打鼓 24 小時，正是「一整天」（un día completo）。\n❌ (A) 錯誤。文中說擊鼓節在聖塞巴斯提安（San Sebastián）舉行，該城位於西班牙北部巴斯克地區，不是中部多個村莊。\n❌ (C) 錯誤。文中沒有提到被聯合國教科文組織列為人類遺產（Patrimonio de la Humanidad）。\n❌ (D) 錯誤。dedicada a los muertos 是「獻給亡者」，文中沒有這種說法。\n📚 出處：西班牙語閱讀測驗／西班牙節慶（La Tamborrada 聖塞巴斯提安擊鼓節）"
   },
   {
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
     "su curso en California"
    ],
    "a": 2,
-   "psg": "Hola, Bill: He empezado mi curso de inglés, ¡por fin! Somos cinco alumnos en total y el profesor Mark, que es de California. Hay dos chicas, Susana y Patricia. Susana tiene 18 años y es dependienta de una tienda de ropa. Patricia tiene 25 años, es enfermera y trabaja en un hospital. Los chicos son Jordi, que tiene 38 años y es policía, Pepe, que es abogado y yo, arquitecto de 31 años, que no habla mucho inglés y necesito mejorar mi nivel. Somos un grupo de estudiantes divertidos. Mi próxima carta te la escribo en inglés. Un abrazo Ramón",
+   "psg": "Hola, Bill:\nHe empezado mi curso de inglés, ¡por fin! Somos cinco alumnos en total y el profesor Mark, que es de California. Hay dos chicas, Susana y Patricia. Susana tiene 18 años y es dependienta de una tienda de ropa. Patricia tiene 25 años, es enfermera y trabaja en un hospital. Los chicos son Jordi, que tiene 38 años y es policía, Pepe, que es abogado y yo, arquitecto de 31 años, que no habla mucho inglés y necesito mejorar mi nivel. Somos un grupo de estudiantes divertidos.\nMi próxima carta te la escribo en inglés.\nUn abrazo Ramón",
    "exp": "✅ (C) 正確。Ramón 在信中介紹英文課的同學：Susana、Patricia、Jordi、Pepe 的年齡與職業，主題是「他的英文課同學」（sus compañeros de inglés）。\n❌ (A) 錯誤。sus vacaciones 是「他的假期」，信中沒有提到度假。\n❌ (B) 錯誤。sus amigos 是「他的朋友」，信中介紹的是剛認識的同班同學，不是一般朋友。\n❌ (D) 錯誤。來自加州（California）的是老師 Mark，課程本身並不在加州上。\n📚 出處：西班牙語閱讀測驗／書信主旨判讀（compañeros de clase 同學）"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
     "seis alumnos en total"
    ],
    "a": 2,
-   "psg": "Hola, Bill: He empezado mi curso de inglés, ¡por fin! Somos cinco alumnos en total y el profesor Mark, que es de California. Hay dos chicas, Susana y Patricia. Susana tiene 18 años y es dependienta de una tienda de ropa. Patricia tiene 25 años, es enfermera y trabaja en un hospital. Los chicos son Jordi, que tiene 38 años y es policía, Pepe, que es abogado y yo, arquitecto de 31 años, que no habla mucho inglés y necesito mejorar mi nivel. Somos un grupo de estudiantes divertidos. Mi próxima carta te la escribo en inglés. Un abrazo Ramón",
+   "psg": "Hola, Bill:\nHe empezado mi curso de inglés, ¡por fin! Somos cinco alumnos en total y el profesor Mark, que es de California. Hay dos chicas, Susana y Patricia. Susana tiene 18 años y es dependienta de una tienda de ropa. Patricia tiene 25 años, es enfermera y trabaja en un hospital. Los chicos son Jordi, que tiene 38 años y es policía, Pepe, que es abogado y yo, arquitecto de 31 años, que no habla mucho inglés y necesito mejorar mi nivel. Somos un grupo de estudiantes divertidos.\nMi próxima carta te la escribo en inglés.\nUn abrazo Ramón",
    "exp": "✅ (C) 正確。班上共五個學生（cinco alumnos），扣掉 Ramón 自己，同學是兩位女生（Susana、Patricia）與兩位男生（Jordi、Pepe），即 dos chicos y dos chicas。\n❌ (A) 錯誤。女生只有兩位，不是三位（tres chicas）。\n❌ (B) 錯誤。三女三男共六人，與文中「五個學生」不符。\n❌ (D) 錯誤。seis alumnos 是「六個學生」，文中說的是 cinco（五個）。\n📚 出處：西班牙語閱讀測驗／數字與人稱（cinco alumnos、chicos y chicas）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
     "trabaja con Jordi"
    ],
    "a": 0,
-   "psg": "Hola, Bill: He empezado mi curso de inglés, ¡por fin! Somos cinco alumnos en total y el profesor Mark, que es de California. Hay dos chicas, Susana y Patricia. Susana tiene 18 años y es dependienta de una tienda de ropa. Patricia tiene 25 años, es enfermera y trabaja en un hospital. Los chicos son Jordi, que tiene 38 años y es policía, Pepe, que es abogado y yo, arquitecto de 31 años, que no habla mucho inglés y necesito mejorar mi nivel. Somos un grupo de estudiantes divertidos. Mi próxima carta te la escribo en inglés. Un abrazo Ramón",
+   "psg": "Hola, Bill:\nHe empezado mi curso de inglés, ¡por fin! Somos cinco alumnos en total y el profesor Mark, que es de California. Hay dos chicas, Susana y Patricia. Susana tiene 18 años y es dependienta de una tienda de ropa. Patricia tiene 25 años, es enfermera y trabaja en un hospital. Los chicos son Jordi, que tiene 38 años y es policía, Pepe, que es abogado y yo, arquitecto de 31 años, que no habla mucho inglés y necesito mejorar mi nivel. Somos un grupo de estudiantes divertidos.\nMi próxima carta te la escribo en inglés.\nUn abrazo Ramón",
    "exp": "✅ (A) 正確。文中說 Susana「es dependienta de una tienda de ropa」，dependienta 是「店員」，她在一家服飾店工作。\n❌ (B) 錯誤。Susana 是 18 歲；25 歲的是護士 Patricia。\n❌ (C) 錯誤。信中沒有提到 Susana 來自馬德里（Madrid）。\n❌ (D) 錯誤。Jordi 是警察（policía），信中沒說 Susana 跟他一起工作，兩人只是同學。\n📚 出處：西班牙語閱讀測驗／職業詞彙（dependienta 店員）"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
     "se llama Mark"
    ],
    "a": 3,
-   "psg": "Hola, Bill: He empezado mi curso de inglés, ¡por fin! Somos cinco alumnos en total y el profesor Mark, que es de California. Hay dos chicas, Susana y Patricia. Susana tiene 18 años y es dependienta de una tienda de ropa. Patricia tiene 25 años, es enfermera y trabaja en un hospital. Los chicos son Jordi, que tiene 38 años y es policía, Pepe, que es abogado y yo, arquitecto de 31 años, que no habla mucho inglés y necesito mejorar mi nivel. Somos un grupo de estudiantes divertidos. Mi próxima carta te la escribo en inglés. Un abrazo Ramón",
+   "psg": "Hola, Bill:\nHe empezado mi curso de inglés, ¡por fin! Somos cinco alumnos en total y el profesor Mark, que es de California. Hay dos chicas, Susana y Patricia. Susana tiene 18 años y es dependienta de una tienda de ropa. Patricia tiene 25 años, es enfermera y trabaja en un hospital. Los chicos son Jordi, que tiene 38 años y es policía, Pepe, que es abogado y yo, arquitecto de 31 años, que no habla mucho inglés y necesito mejorar mi nivel. Somos un grupo de estudiantes divertidos.\nMi próxima carta te la escribo en inglés.\nUn abrazo Ramón",
    "exp": "✅ (D) 正確。文中寫「el profesor Mark」，老師名叫 Mark，即 se llama Mark（他叫 Mark）。\n❌ (A) 錯誤。文中說老師「es de California」（來自加州），是出身地，沒有說他現在住在加州。\n❌ (B) 錯誤。是律師（abogado）的是同學 Pepe，不是老師。\n❌ (C) 錯誤。信中沒有提到老師會說義大利語（italiano），他教的是英文。\n📚 出處：西班牙語閱讀測驗／ser de 與 vivir en 的區別、llamarse 用法"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
     "comprender el inglés"
    ],
    "a": 2,
-   "psg": "Hola, Bill: He empezado mi curso de inglés, ¡por fin! Somos cinco alumnos en total y el profesor Mark, que es de California. Hay dos chicas, Susana y Patricia. Susana tiene 18 años y es dependienta de una tienda de ropa. Patricia tiene 25 años, es enfermera y trabaja en un hospital. Los chicos son Jordi, que tiene 38 años y es policía, Pepe, que es abogado y yo, arquitecto de 31 años, que no habla mucho inglés y necesito mejorar mi nivel. Somos un grupo de estudiantes divertidos. Mi próxima carta te la escribo en inglés. Un abrazo Ramón",
+   "psg": "Hola, Bill:\nHe empezado mi curso de inglés, ¡por fin! Somos cinco alumnos en total y el profesor Mark, que es de California. Hay dos chicas, Susana y Patricia. Susana tiene 18 años y es dependienta de una tienda de ropa. Patricia tiene 25 años, es enfermera y trabaja en un hospital. Los chicos son Jordi, que tiene 38 años y es policía, Pepe, que es abogado y yo, arquitecto de 31 años, que no habla mucho inglés y necesito mejorar mi nivel. Somos un grupo de estudiantes divertidos.\nMi próxima carta te la escribo en inglés.\nUn abrazo Ramón",
    "exp": "✅ (C) 正確。Ramón 自述「no habla mucho inglés y necesito mejorar mi nivel」（英文說得不多，需要提升程度），即需要 mejorar su inglés（改進英文）。\n❌ (A) 錯誤。hablar en inglés 只是「用英文說話」，原文強調的是提升整體程度，不只是開口說。\n❌ (B) 錯誤。信末說下一封信要用英文寫，是他的打算，不是他認為需要的事。\n❌ (D) 錯誤。comprender el inglés 是「聽懂英文」，文中沒有提到理解方面的問題。\n📚 出處：西班牙語閱讀測驗／necesitar ＋原形動詞（mejorar 改進）"
   }
  ]

@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['loc-105-1-c025'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "依據《中國編目規則》，書目紀錄中出現下列著錄方式，其解釋何者正確？湯姆歷險記 = The adventures of Tom Sawyer",
+   "q": "依據《中國編目規則》，書目紀錄中出現下列著錄方式，其解釋何者正確？\n湯姆歷險記 = The adventures of Tom Sawyer",
    "o": [
     "湯姆歷險記是 The adventures of Tom Sawyer 的並列題名",
     "湯姆歷險記是 The adventures of Tom Sawyer 的副題名",

@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d006'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "- Tu connais les personnes près de l’entrée ?- Oui, ce sont ＿＿＿ , Anaïs et Timothée.",
+   "q": "- Tu connais les personnes près de l’entrée ?\n- Oui, ce sont ＿＿＿ , Anaïs et Timothée.",
    "o": [
     "mon ami",
     "mon amie",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d006'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "- Ma fille doit être arrivée au Canada mais je suis inquitète, elle ne m’a pas encore appelée.- ＿＿＿ , elle a certainement plein de choses à faire.",
+   "q": "- Ma fille doit être arrivée au Canada mais je suis inquitète, elle ne m’a pas encore appelée.\n- ＿＿＿ , elle a certainement plein de choses à faire.",
    "o": [
     "Quelle horreur",
     "Tu as raison",

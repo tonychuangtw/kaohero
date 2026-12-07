@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb019'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "假設一布林代數（Boolean Algebra）的邏輯函數定義為 F = (X'+Y)·(Y')，當輸入 X=1 與 Y=0 時，輸出 F 的值，下列何者正確？（X'與 Y'表示 NOT 運算，‘+’表示 OR 運算，‘·’表示 AND 運算）",
+   "q": "假設一布林代數（Boolean Algebra）的邏輯函數定義為 F = (X'+Y)·(Y')，當輸入 X=1 與 Y=0 時，輸出 F 的值，下列何者正確？\n（X'與 Y'表示 NOT 運算，‘+’表示 OR 運算，‘·’表示 AND 運算）",
    "o": [
     "0",
     "1",
@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb019'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Python 程式碼，則下列何者為螢幕上輸出的結果？sum=0counter=1while counter<=10:if counter%3==0:sum=sum+counterelse:counter=counter+1continuesum=sum+1counter=counter+1print(sum)",
+   "q": "若執行以下的 Python 程式碼，則下列何者為螢幕上輸出的結果？\nsum=0\ncounter=1\nwhile counter<=10:\n   if counter%3==0:\n     sum=sum+counter\n   else:\n     counter=counter+1\n     continue\n     sum=sum+1\n   counter=counter+1\nprint(sum)",
    "o": [
     "0",
     "18",

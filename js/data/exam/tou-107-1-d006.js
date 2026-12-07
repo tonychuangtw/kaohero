@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "- Pardon, monsieur, je cherche le rayon des saucisses.- Alors, ＿＿＿ , c’est au fond à droite.",
+   "q": "- Pardon, monsieur, je cherche le rayon des saucisses.\n- Alors, ＿＿＿ , c’est au fond à droite.",
    "o": [
     "la boulangerie",
     "la charcuterie",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "- S’il vous plaît, vous n’avez pas vu mes livres ?- ＿＿＿ . Ils sont sur la table.",
+   "q": "- S’il vous plaît, vous n’avez pas vu mes livres ?\n- ＿＿＿ . Ils sont sur la table.",
    "o": [
     "Oui",
     "Non",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "- Pardon, Monsieur, où est-ce que je peux louer une voiture, s’il vous plaît ?- Alors, pour ＿＿＿ d’une voiture, renseignez-vous au guichet, c’est près de la sortie.",
+   "q": "- Pardon, Monsieur, où est-ce que je peux louer une voiture, s’il vous plaît ?\n- Alors, pour ＿＿＿ d’une voiture, renseignez-vous au guichet, c’est près de la sortie.",
    "o": [
     "la localisation",
     "la location",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "- Où est-ce qu’on se voit ?- À la station Gongguan. Ce n’est pas loin, c’est ＿＿＿ deux stations de chez vous.",
+   "q": "- Où est-ce qu’on se voit ?\n- À la station Gongguan. Ce n’est pas loin, c’est ＿＿＿ deux stations de chez vous.",
    "o": [
     "à",
     "au",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "- Chéri, j’ai envie d’aller découvrir les sources chaudes près de Taipei.- Oui, allons à ＿＿＿ , il paraît que c’est très bien.",
+   "q": "- Chéri, j’ai envie d’aller découvrir les sources chaudes près de Taipei.\n- Oui, allons à ＿＿＿ , il paraît que c’est très bien.",
    "o": [
     "Alishan",
     "Gorges de Taroko",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "- Ah... la terre tremble ! Au secours !- ＿＿＿ , abritons-nous sous cette table, elle a l’air solide.",
+   "q": "- Ah... la terre tremble ! Au secours !\n- ＿＿＿ , abritons-nous sous cette table, elle a l’air solide.",
    "o": [
     "Pas de calme",
     "Pas de courage",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "- Je peux boire l’eau du robinet ?- Oui, si tu veux, elle est ＿＿＿ .",
+   "q": "- Je peux boire l’eau du robinet ?\n- Oui, si tu veux, elle est ＿＿＿ .",
    "o": [
     "portable",
     "potable",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "- Où sont les filles ?- Elles jouent avec ＿＿＿ de mes voisins.",
+   "q": "- Où sont les filles ?\n- Elles jouent avec ＿＿＿ de mes voisins.",
    "o": [
     "celui",
     "celle",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "- ＿＿＿ vous plaît le plus dans ce parc d’attraction ? La grande roue ?- Non, je préfère la montagne russe.",
+   "q": "- ＿＿＿ vous plaît le plus dans ce parc d’attraction ? La grande roue ?\n- Non, je préfère la montagne russe.",
    "o": [
     "S’il",
     "Quand êtes",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d006'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "- Chéri, pourrais-tu rapporter deux bouteilles pour ce soir ? On a des invités.- Pas de problème, je vais ＿＿＿ .",
+   "q": "- Chéri, pourrais-tu rapporter deux bouteilles pour ce soir ? On a des invités.\n- Pas de problème, je vais ＿＿＿ .",
    "o": [
     "en réfléchir",
     "les parler",

@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "A: I’m so fed up! I lost my cell phone yesterday!B: ____",
+   "q": "A: I’m so fed up! I lost my cell phone yesterday!\nB: ____",
    "o": [
     "Cheer up. It’s not the end of the world.",
     "Well done. Better late than never.",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: Are there any window seats available?Airport worker:____",
+   "q": "Passenger: Are there any window seats available?\nAirport worker:____",
    "o": [
     "I’m afraid there aren’t. The flight’s full.",
     "Yes, of course. It’s just over there, next to the newsagent’s.",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: ____Airport worker: Yes. The cabin doors have been locked.",
+   "q": "Passenger:\n____Airport worker: Yes. The cabin doors have been locked.",
    "o": [
     "Is there any chance of an upgrade to First Class?",
     "Is it too late to board?",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "A: Do you know____ tomorrow? B: I am afraid that it will have heavy showers.",
+   "q": "A: Do you know____ tomorrow?\nB: I am afraid that it will have heavy showers.",
    "o": [
     "what will the weather like",
     "what the weather will be like",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A: Which job might require some catering or ____ experience? B: Banquet server.",
+   "q": "A: Which job might require some catering or ____ experience?\nB: Banquet server.",
    "o": [
     "culinary",
     "secretarial",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Tourist:____Receptionist: It’s free.",
+   "q": "Tourist:____\nReceptionist: It’s free.",
    "o": [
     "Do you have an English version?",
     "What can I do for you, sir?",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: May I take pictures here? Receptionist:____",
+   "q": "Tourist: May I take pictures here?\nReceptionist:____",
    "o": [
     "Uh-huh, that’s interesting.",
     "Oh, sorry! That’s not allowed.",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Tourist: I’d like to buy a ____ to take back for my girlfriend. What do you recommend?Shop assistant: Would you like to take a look at these earrings?",
+   "q": "Tourist: I’d like to buy a ____ to take back for my girlfriend. What do you recommend?\nShop assistant: Would you like to take a look at these earrings?",
    "o": [
     "sculpture",
     "signature",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-106-1-l004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "If you need some cash, the new credit card will allow you to ＿＿＿ _____ up to $300 a day from a cash dispenser.",
+   "q": "If you need some cash, the new credit card will allow you to _____ up to $300 a day from a cash dispenser.",
    "o": [
     "withdraw",
     "deposit",

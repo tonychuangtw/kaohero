@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "請根據以下數據，計算腎絲球的淨過濾壓為多少mmHg？鮑氏囊內的靜水壓（hydrostatic pressure）：20 mmHg鮑氏囊內的膠體滲透壓（oncotic pressure）：30 mmHg微血管內靜水壓：60 mmHg",
+   "q": "請根據以下數據，計算腎絲球的淨過濾壓為多少mmHg？\n鮑氏囊內的靜水壓（hydrostatic pressure）：20 mmHg鮑氏囊內的膠體滲透壓（oncotic pressure）：30 mmHg微血管內靜水壓：60 mmHg",
    "o": [
     "-10",
     "10",

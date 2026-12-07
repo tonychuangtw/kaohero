@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "耳蝸神經核（cochlear nuclei）屬於聽覺系統上傳路徑的一部分，其組成包括下列何者？① 背耳蝸神經核（dorsal cochlear nucleus） ② 內側耳蝸神經核（medial cochlear nucleus） ③ 前腹耳蝸神經核（anteroventral cochlear nucleus） ④ 後腹耳蝸神經核（posteroventral cochlear nucleus） ⑤ 外側上橄欖核（lateral superior olive, LSO）",
+   "q": "耳蝸神經核（cochlear nuclei）屬於聽覺系統上傳路徑的一部分，其組成包括下列何者？\n① 背耳蝸神經核（dorsal cochlear nucleus）\n② 內側耳蝸神經核（medial cochlear nucleus）\n③ 前腹耳蝸神經核（anteroventral cochlear nucleus）\n④ 後腹耳蝸神經核（posteroventral cochlear nucleus）\n⑤ 外側上橄欖核（lateral superior olive, LSO）",
    "o": [
     "①③④",
     "③④⑤",

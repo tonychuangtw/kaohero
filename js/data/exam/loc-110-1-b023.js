@@ -333,7 +333,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "關於 C 指令中的&、|、以及^等運算式，下列那一個不會改變 x 的值？int x = 100;",
+   "q": "關於 C 指令中的&、|、以及^等運算式，下列那一個不會改變 x 的值？\nint x = 100;",
    "o": [
     "x&0",
     "x|1",
@@ -347,7 +347,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列的 C++程式中，未使用下列何種技術？#include <iostream>using namespace std;class A{private:int x;public:int y;int get(void) {return x;}};class B : A{public:int get(void) {return y+2;}};int main(){}",
+   "q": "下列的 C++程式中，未使用下列何種技術？\n#include <iostream>\nusing namespace std;\nclass A\n{\nprivate:\n  int x;\npublic:\n  int y;\n  int get(void) {return x;}\n};\nclass B : A\n{\npublic:\n  int get(void) {return y+2;}\n};\nint main()\n{\n}",
    "o": [
     "inheritance",
     "encapsulation",
@@ -361,7 +361,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式迴圈執行完畢後，變數 count 的值為何？#include<stdio.h>int i;int count=1;int main(){for (i=1; i <= 10; i++){if(i%5 == 0) break;count *= (i+1);printf(\"%d\\n\", count);}printf(\"%d\", count);return 0;}",
+   "q": "下列 C 程式迴圈執行完畢後，變數 count 的值為何？\n#include<stdio.h>\nint i;\nint count=1;\nint main(){\n   for (i=1; i <= 10; i++){\n      if(i%5 == 0) break;\n      count *= (i+1);\n      printf(\"%d\\n\", count);\n   }\n   printf(\"%d\", count);\n   return 0;\n}",
    "o": [
     "120",
     "39916800",
@@ -375,7 +375,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列 C/C++語言程式碼片段，執行後應顯示為何？int a=2;switch(a){ case 1: printf(\"1#\");case 2: printf(\"2#\");case 3: printf(\"3#\");default: printf(\"0#\");}",
+   "q": "下列 C/C++語言程式碼片段，執行後應顯示為何？\nint a=2;\nswitch(a)\n{ case 1: printf(\"1#\");\ncase 2: printf(\"2#\");\ncase 3: printf(\"3#\");\ndefault: printf(\"0#\");\n    }",
    "o": [
     "2#",
     "2#3#",
@@ -403,7 +403,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "考慮下列的 C 語言函數宣告，然後呼叫 f(4)，函數的回傳值為何？int f (int x){if (x <=1) return 1;else return (x * f(x-1));}",
+   "q": "考慮下列的 C 語言函數宣告，然後呼叫 f(4)，函數的回傳值為何？\nint f (int x){\n   if (x <=1) return 1;\n   else return (x * f(x-1));\n}",
    "o": [
     "1",
     "4",
@@ -417,7 +417,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言之遞迴函式，若呼叫執行 f(4)，將會輸出？void f(int n){if (n != 0){f(n/2);putchar('0'+n%2);}}",
+   "q": "下列 C 語言之遞迴函式，若呼叫執行 f(4)，將會輸出？\nvoid f(int n)\n{\n    if (n != 0)\n    {\n        f(n/2);\n        putchar('0'+n%2);\n    }\n}",
    "o": [
     "1000",
     "100",
@@ -431,7 +431,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 Python 程式後，產生的輸出為何？def unknown(input, p1, p2):input[p1], input[p2] = input[p2], input[p1]return inputinput = [10, 20, 30]print(unknown(input, 0, 1))",
+   "q": "執行下列 Python 程式後，產生的輸出為何？\ndef unknown(input, p1, p2):\n       input[p1], input[p2] = input[p2], input[p1]\n       return input\ninput = [10, 20, 30]\nprint(unknown(input, 0, 1))",
    "o": [
     "10 20",
     "20 30",
@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "執行以下 C++程式，螢幕上的輸出為何？#include <iostream>using namespace std;class A {public: float FA (int input) {return input/3;}};class B: public A {public: float FB (int input) {return input/4;}};int main(){B object1;cout << object1.FB(12) << \"#\" << object1.FA(12);}",
+   "q": "執行以下 C++程式，螢幕上的輸出為何？\n#include <iostream>\nusing namespace std;\nclass A {\n   public: float FA (int input) {return input/3;}\n};\nclass B:\npublic A {\n   public: float FB (int input) {return input/4;}\n};\nint main(){\n   B object1;\n   cout << object1.FB(12) << \"#\" << object1.FA(12);\n}",
    "o": [
     "4#3",
     "3#4",
@@ -459,7 +459,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b023'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "C++程式語言，類別 class FUN 含有一個資料成員 int me 和公用方法int getMe( ) {int me = 5;this->me = 10;return me;}如果 f 是 class FUN 的物件變數，則 f.getMe()的回傳值為何？",
+   "q": "C++程式語言，類別 class FUN 含有一個資料成員 int me 和公用方法\nint getMe( ) {\n  int me = 5;\n  this->me = 10;\n  return me;\n}\n如果 f 是 class FUN 的物件變數，則 f.getMe()的回傳值為何？",
    "o": [
     "0",
     "1",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Downloading should ___ about two to four minutes. The time needed will depend on the speed of your ＿＿＿ internet connection.",
+   "q": "Downloading should ___ about two to four minutes. The time needed will depend on the speed of your internet connection.",
    "o": [
     "cost",
     "spend",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "The beautiful statue my mother ordered did not arrive ___. When she opened the package, there were just ＿＿＿ pieces of broken glass.",
+   "q": "The beautiful statue my mother ordered did not arrive ___. When she opened the package, there were just pieces of broken glass.",
    "o": [
     "analytical",
     "intact",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Your afternoon tea experience includes a glass of good wine and a selection of culinary delights ＿＿＿ designed to ___ your beverage choice, and of course, live music for your entertainment.",
+   "q": "Your afternoon tea experience includes a glass of good wine and a selection of culinary delights designed to ___ your beverage choice, and of course, live music for your entertainment.",
    "o": [
     "complement",
     "nurture",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Deck chairs operate on a first-come, first-served basis and cannot be reserved. Please take your ___ with ＿＿＿ you when leaving a deck chair for a period of time, or they may be removed.",
+   "q": "Deck chairs operate on a first-come, first-served basis and cannot be reserved. Please take your ___ with you when leaving a deck chair for a period of time, or they may be removed.",
    "o": [
     "architecture",
     "belongings",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "The client requested that the contract be rewritten because several important clauses had been ___ from ＿＿＿ the original.",
+   "q": "The client requested that the contract be rewritten because several important clauses had been ___ from the original.",
    "o": [
     "admitted",
     "omitted",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "The building manager has informed us that the west entrance elevators will be out of ___ for the remainder ＿＿＿ of the week.",
+   "q": "The building manager has informed us that the west entrance elevators will be out of ___ for the remainder of the week.",
    "o": [
     "courtesy",
     "nowhere",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "In an effort to reduce the number of plastic tooth brushes customers throw away, many hotels have stopped ＿＿＿ providing ___ brushes.",
+   "q": "In an effort to reduce the number of plastic tooth brushes customers throw away, many hotels have stopped providing ___ brushes.",
    "o": [
     "disposable",
     "ecological",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Federica is interested in genealogy or family history. In fact, she has___ her ancestors all the way back to ＿＿＿ the late seventeenth century.",
+   "q": "Federica is interested in genealogy or family history. In fact, she has___ her ancestors all the way back to the late seventeenth century.",
    "o": [
     "alleged",
     "cluttered",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "The final examination will be a(n) ___ one that will cover everything we have studied since the beginning ＿＿＿ of the semester.",
+   "q": "The final examination will be a(n) ___ one that will cover everything we have studied since the beginning of the semester.",
    "o": [
     "comprehensive",
     "exclusive",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Terry went into the used-book store just to ___ through the old books, but he found a rare edition of a ＿＿＿ Hemingway novel that was worth over $1,000.",
+   "q": "Terry went into the used-book store just to ___ through the old books, but he found a rare edition of a Hemingway novel that was worth over $1,000.",
    "o": [
     "browse",
     "haunt",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "There was a rumor that there had been a minor accident at the nuclear power plant, but a spokesman for the ＿＿＿ plant issued a ___.",
+   "q": "There was a rumor that there had been a minor accident at the nuclear power plant, but a spokesman for the plant issued a ___.",
    "o": [
     "denial",
     "intersection",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "The actress was wearing sunglasses and a head scarf to ___ her identity, but she was recognized by her ＿＿＿ fans anyway.",
+   "q": "The actress was wearing sunglasses and a head scarf to ___ her identity, but she was recognized by her fans anyway.",
    "o": [
     "conceal",
     "conceive",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "In medicine, an acute condition is one that is only a temporary problem, such as a sprained ankle. However, ＿＿＿ a ___ one recurs over and over. Migraine headaches are an example of this kind of condition.",
+   "q": "In medicine, an acute condition is one that is only a temporary problem, such as a sprained ankle. However, a ___ one recurs over and over. Migraine headaches are an example of this kind of condition.",
    "o": [
     "chronic",
     "intoxicated",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Professor Lee thought that the small college town would be a ___ place to live, but in fact, he found it ＿＿＿ quite cosmopolitan.",
+   "q": "Professor Lee thought that the small college town would be a ___ place to live, but in fact, he found it quite cosmopolitan.",
    "o": [
     "demolished",
     "disrupted",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Some publishing companies do not accept ___ manuscripts. If an author sends them materials that are not ＿＿＿ invited, they will be immediately rejected.",
+   "q": "Some publishing companies do not accept ___ manuscripts. If an author sends them materials that are not invited, they will be immediately rejected.",
    "o": [
     "annoying",
     "chastised",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Teamwork plays a vital ___ in fulfilling any mission, particularly at a time when an economic recession is ＿＿＿ looming on the horizon.",
+   "q": "Teamwork plays a vital ___ in fulfilling any mission, particularly at a time when an economic recession is looming on the horizon.",
    "o": [
     "role",
     "task",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A: I hope the weather will clear up tomorrow for our picnic. ＿＿＿ B: Let us keep our fingers ___.",
+   "q": "A: I hope the weather will clear up tomorrow for our picnic.\nB: Let us keep our fingers ___.",
    "o": [
     "cleaned",
     "crossed",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A: Do you like cooking? ＿＿＿ B: No, I’m not ___ it.",
+   "q": "A: Do you like cooking?\nB: No, I’m not ___ it.",
    "o": [
     "in",
     "into",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A: What do you think about the plan to build more factories? ＿＿＿ B: Environmentally, I’m afraid it is like opening Pandora’s ___.",
+   "q": "A: What do you think about the plan to build more factories?\nB: Environmentally, I’m afraid it is like opening Pandora’s ___.",
    "o": [
     "box",
     "case",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A: It seems that everyone is jumping on the Godzilla ___. ＿＿＿ B: Yeah, even my grandmother bought a Godzilla model.",
+   "q": "A: It seems that everyone is jumping on the Godzilla ___.\nB: Yeah, even my grandmother bought a Godzilla model.",
    "o": [
     "bandwagon",
     "cart",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "A: Why are you so busy today? ＿＿＿ B: The boss dropped this big assignment on me out of the ___.",
+   "q": "A: Why are you so busy today?\nB: The boss dropped this big assignment on me out of the ___.",
    "o": [
     "black",
     "blue",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "A: Our toys are all over the place. ＿＿＿ B: They sure are. We had better clean them up or mom will go ___ when she gets home.",
+   "q": "A: Our toys are all over the place.\nB: They sure are. We had better clean them up or mom will go ___ when she gets home.",
    "o": [
     "apples",
     "bananas",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "A: I failed that test--my life is ruined! ＿＿＿ B: Don’t get ___ away. It was only one test.",
+   "q": "A: I failed that test--my life is ruined!\nB: Don’t get ___ away. It was only one test.",
    "o": [
     "carried",
     "done",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A: Are you interested in politics? ＿＿＿ B: No, it is not my cup of ___.",
+   "q": "A: Are you interested in politics?\nB: No, it is not my cup of ___.",
    "o": [
     "coca",
     "coffee",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A: It seems I have lost all the work I did on the computer this afternoon. ＿＿＿ B: Oh, no! I am afraid you will have to start from ___ again.",
+   "q": "A: It seems I have lost all the work I did on the computer this afternoon.\nB: Oh, no! I am afraid you will have to start from ___ again.",
    "o": [
     "scratch",
     "shift",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "In Australia, about 10% of all divorced people remarry after they ___ with their first spouses. This figure is ＿＿＿ about half of what it was in 1970.",
+   "q": "In Australia, about 10% of all divorced people remarry after they ___ with their first spouses. This figure is about half of what it was in 1970.",
    "o": [
     "pull over",
     "put in",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "A: Bob argues with Bill about almost everything. ＿＿＿ B: They just do not see ___ to ___.",
+   "q": "A: Bob argues with Bill about almost everything.\nB: They just do not see ___ to ___.",
    "o": [
     "ear, ear",
     "eye, eye",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "George made a terrible social ___. He asked the hostess at the party when her baby was due, and she said, ＿＿＿ in an icy voice, “I am NOT pregnant!”",
+   "q": "George made a terrible social ___. He asked the hostess at the party when her baby was due, and she said, in an icy voice, “I am NOT pregnant!”",
    "o": [
     "dainty",
     "gaffe",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "I always thought Dr. Wang was ___. He seldom talked to anyone and seemed cold and distant. But now, I ＿＿＿ realize that he was just painfully shy!",
+   "q": "I always thought Dr. Wang was ___. He seldom talked to anyone and seemed cold and distant. But now, I realize that he was just painfully shy!",
    "o": [
     "alert",
     "aloof",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "A: I am not familiar with this new computer. ＿＿＿ B: It is not that difficult. I am sure you will get the ___ of it soon.",
+   "q": "A: I am not familiar with this new computer.\nB: It is not that difficult. I am sure you will get the ___ of it soon.",
    "o": [
     "hand",
     "hang",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Naples is rich in historical, artistic and cultural traditions; in addition, it is famous for its ___ because the ＿＿＿ city is by tradition the home of pizza.",
+   "q": "Naples is rich in historical, artistic and cultural traditions; in addition, it is famous for its ___ because the city is by tradition the home of pizza.",
    "o": [
     "astronomy",
     "autonomy",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "People everywhere are becoming concerned about the high energy prices. Rising energy costs are forcing ＿＿＿ many offices to ___ energy-saving measures.",
+   "q": "People everywhere are becoming concerned about the high energy prices. Rising energy costs are forcing many offices to ___ energy-saving measures.",
    "o": [
     "complement",
     "compliment",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 由題組上下文可知本文為住宿訂房指南，介紹旅客如何選擇旅館、線上訂房與換匯，故資訊的對象是「尋找住宿的旅客」。\n❌ (A) Diners looking for restaurants 指找餐廳的用餐者，本文主題為住宿而非餐飲。\n❌ (B) Hotel managers looking for guests 指旅館經理找客人，方向相反，本文是給旅客看的。\n❌ (C) Online booking operators 指線上訂房業者，本文對象是使用者（旅客）而非業者。\n📚 出處：旅遊英文閱讀「住宿與訂房」（Accommodations and Booking）主旨題。",
-   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in 【abundance】 near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately 【inundated】 with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide. Good inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
+   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in 【abundance】 near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately 【inundated】 with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide.\nGood inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
   },
   {
    "n": 72,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    ],
    "a": 0,
    "exp": "✅ (A) abundance 意為「大量、豐富、充裕」，與 great quantity（大量）意思最接近。\n❌ (B) middle-class neighborhood 意為「中產階級社區」，與「豐富」無關。\n❌ (C) safe areas 意為「安全區域」，非 abundance 之義。\n❌ (D) walking distance 意為「步行可達的距離」，與字義不符。\n📚 出處：字彙 abundance（豐富、大量）之同義字替換題。",
-   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in 【abundance】 near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately 【inundated】 with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide. Good inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
+   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in 【abundance】 near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately 【inundated】 with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide.\nGood inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
   },
   {
    "n": 73,
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 本文建議抵達當地後再自行尋找旅館，才能深入體驗當地文化，故「抵達後再找旅館」是貼近體驗當地文化的好方法。\n❌ (B) Go traveling at the right season 指在對的季節旅行，文中未提季節與體驗文化的關聯。\n❌ (C) Stay away from business districts 指遠離商業區，文中並未如此建議。\n❌ (D) Make on-line booking 指線上訂房，屬便利與價格考量，非貼近當地文化的方式。\n📚 出處：旅遊英文閱讀「體驗當地文化」細節題。",
-   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in 【abundance】 near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately 【inundated】 with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide. Good inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
+   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in 【abundance】 near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately 【inundated】 with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide.\nGood inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
   },
   {
    "n": 74,
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 文中指出線上訂房通常可獲得較低的房價，故旅客能得到的是更便宜的房價。\n❌ (A) Free soap and towels 指免費肥皂毛巾，文中未提及。\n❌ (C) A taste of the local culture 指體驗當地文化，文中認為這須靠抵達後自行尋找住宿等方式，非線上訂房所能得到。\n❌ (D) An offer for a free bus ride 指免費巴士搭乘，文中未提及。\n📚 出處：旅遊英文閱讀「線上訂房的優點」細節題。",
-   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in 【abundance】 near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately 【inundated】 with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide. Good inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
+   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in 【abundance】 near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately 【inundated】 with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide.\nGood inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
   },
   {
    "n": 75,
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 本題考單字同義替換。「inundate」原意為「淹沒、氾濫」，引申為「使應接不暇、被大量事物壓得喘不過氣」；「overwhelm」同樣兼有「淹沒」與「使不堪負荷」兩義，兩字在「被大量湧入的事物淹沒」這個語意上可互換，例如「be inundated with requests＝be overwhelmed with requests」（被如潮水般的要求淹沒）。四個選項中只有 overwhelmed 具備「淹沒／不堪負荷」的核心語意。\n❌ (A) achieved 意為「達成、實現」，指努力後獲得成果（achieve a goal），是正面的完成義，與「被淹沒」的被動承受感完全不同。\n❌ (B) established 意為「建立、設立、確立」（establish a company／an agency），強調從無到有地創設或使某事被確認，與 inundate 的大量湧入義無關。\n❌ (D) satisfied 意為「感到滿意的、被滿足的」，描述心理上的滿足狀態；被大量事物 inundated 通常是負擔而非滿足，語意方向相反。\n📚 出處：英語字彙同義辨析：inundate（flood／overwhelm）與 achieve、establish、satisfy 之語意區別",
-   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in 【abundance】 near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately 【inundated】 with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide. Good inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
+   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in 【abundance】 near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately 【inundated】 with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide.\nGood inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
   },
   {
    "n": 76,
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    ],
    "a": 2,
    "exp": "✅ (C) globe-trotter 意為「環遊世界者、足跡遍及各地的人」，seasoned 意為「經驗豐富的」，故 seasoned globe-trotters 指「經驗豐富的旅行者」。\n❌ (A) First-time international tourists 指首次出國的旅客，與「經驗豐富」相反。\n❌ (B) Retired members of a basketball team 指退休籃球員，與字義無關。\n❌ (D) International gourmets 指國際美食家，非 globe-trotter 之義。\n📚 出處：字彙 globe-trotter（環遊世界者）、seasoned（經驗老到的）。",
-   "psg": "Many travelers prefer to buy foreign currency in their own countries before they leave, both for convenience and as a hedge against possible market fluctuations, but there are other options. Arriving in a foreign country can be a confusing experience, even for 【seasoned globe-trotters】. By buying your currency beforehand, you can become acquainted with the value and appearance of the notes and coins, as well as avoid any exchange commissions applied by foreign banks for the conversion of foreign currency. It is more convenient to have some local currency with you immediately upon arrival in a foreign country for the inevitable initial expenses, such as taxis, meals, and tips, as your arrival might not coincide with normal banking hours. As soon as you arrive, you can be ready to go without wasting time lining up to exchange your money at the airport. Many modern travelers use automated teller machines (ATMs) to obtain local cash when traveling abroad. ATMs are easy to use. The machines are familiar, and you can use the same card to access your account as you use at home. One drawback is the hefty fees charged by both the local bank and your home bank. The fees for foreign exchange transactions are generally higher than they are for domestic transactions. When you arrive at the airport, you don’t want to worry about finding the nearest ATM machine and then trying to understand the money it dispenses. So, while judicious use of ATMs is a good idea when traveling abroad, ATMs don’t preclude the need to arrive in a foreign country with cash in hand."
+   "psg": "Many travelers prefer to buy foreign currency in their own countries before they leave, both for convenience and as a hedge against possible market fluctuations, but there are other options.\nArriving in a foreign country can be a confusing experience, even for 【seasoned globe-trotters】. By buying your currency beforehand, you can become acquainted with the value and appearance of the notes and coins, as well as avoid any exchange commissions applied by foreign banks for the conversion of foreign currency. It is more convenient to have some local currency with you immediately upon arrival in a foreign country for the inevitable initial expenses, such as taxis, meals, and tips, as your arrival might not coincide with normal banking hours. As soon as you arrive, you can be ready to go without wasting time lining up to exchange your money at the airport. Many modern travelers use automated teller machines (ATMs) to obtain local cash when traveling abroad. ATMs are easy to use. The machines are familiar, and you can use the same card to access your account as you use at home. One drawback is the hefty fees charged by both the local bank and your home bank. The fees for foreign exchange transactions are generally higher than they are for domestic transactions. When you arrive at the airport, you don’t want to worry about finding the nearest ATM machine and then trying to understand the money it dispenses. So, while judicious use of ATMs is a good idea when traveling abroad, ATMs don’t preclude the need to arrive in a foreign country with cash in hand."
   },
   {
    "n": 77,
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 文中建議出發前先換好外幣，這樣抵達目的地時就不必排隊換錢，故選 Wait in line for money change。\n❌ (A) Pay for initial expense 指支付初期花費，事先換錢正是為了支付這些費用，並非「不必做」。\n❌ (C) Go through customs 指過海關，與換錢無關，且無法避免。\n❌ (D) Bring the money with them 指隨身帶錢，事先換錢正是要帶錢，非「不必做」。\n📚 出處：旅遊英文閱讀「出發前換匯的好處」細節題。",
-   "psg": "Many travelers prefer to buy foreign currency in their own countries before they leave, both for convenience and as a hedge against possible market fluctuations, but there are other options. Arriving in a foreign country can be a confusing experience, even for 【seasoned globe-trotters】. By buying your currency beforehand, you can become acquainted with the value and appearance of the notes and coins, as well as avoid any exchange commissions applied by foreign banks for the conversion of foreign currency. It is more convenient to have some local currency with you immediately upon arrival in a foreign country for the inevitable initial expenses, such as taxis, meals, and tips, as your arrival might not coincide with normal banking hours. As soon as you arrive, you can be ready to go without wasting time lining up to exchange your money at the airport. Many modern travelers use automated teller machines (ATMs) to obtain local cash when traveling abroad. ATMs are easy to use. The machines are familiar, and you can use the same card to access your account as you use at home. One drawback is the hefty fees charged by both the local bank and your home bank. The fees for foreign exchange transactions are generally higher than they are for domestic transactions. When you arrive at the airport, you don’t want to worry about finding the nearest ATM machine and then trying to understand the money it dispenses. So, while judicious use of ATMs is a good idea when traveling abroad, ATMs don’t preclude the need to arrive in a foreign country with cash in hand."
+   "psg": "Many travelers prefer to buy foreign currency in their own countries before they leave, both for convenience and as a hedge against possible market fluctuations, but there are other options.\nArriving in a foreign country can be a confusing experience, even for 【seasoned globe-trotters】. By buying your currency beforehand, you can become acquainted with the value and appearance of the notes and coins, as well as avoid any exchange commissions applied by foreign banks for the conversion of foreign currency. It is more convenient to have some local currency with you immediately upon arrival in a foreign country for the inevitable initial expenses, such as taxis, meals, and tips, as your arrival might not coincide with normal banking hours. As soon as you arrive, you can be ready to go without wasting time lining up to exchange your money at the airport. Many modern travelers use automated teller machines (ATMs) to obtain local cash when traveling abroad. ATMs are easy to use. The machines are familiar, and you can use the same card to access your account as you use at home. One drawback is the hefty fees charged by both the local bank and your home bank. The fees for foreign exchange transactions are generally higher than they are for domestic transactions. When you arrive at the airport, you don’t want to worry about finding the nearest ATM machine and then trying to understand the money it dispenses. So, while judicious use of ATMs is a good idea when traveling abroad, ATMs don’t preclude the need to arrive in a foreign country with cash in hand."
   },
   {
    "n": 78,
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 文中指出抵達外國時手邊有當地貨幣，最重要的好處是可應付計程車、餐飲、小費等初期花費，故選 D。\n❌ (A) 文中未說事先購買一定享有較佳匯率，此敘述過於武斷。\n❌ (B) 當地人只認現金形式的本國貨幣，文中並無此說法。\n❌ (C) 有現金可避免信用卡或 ATM 卡遺失的擔憂，文中未如此主張。\n📚 出處：旅遊英文閱讀「攜帶當地貨幣的優點」細節題。",
-   "psg": "Many travelers prefer to buy foreign currency in their own countries before they leave, both for convenience and as a hedge against possible market fluctuations, but there are other options. Arriving in a foreign country can be a confusing experience, even for 【seasoned globe-trotters】. By buying your currency beforehand, you can become acquainted with the value and appearance of the notes and coins, as well as avoid any exchange commissions applied by foreign banks for the conversion of foreign currency. It is more convenient to have some local currency with you immediately upon arrival in a foreign country for the inevitable initial expenses, such as taxis, meals, and tips, as your arrival might not coincide with normal banking hours. As soon as you arrive, you can be ready to go without wasting time lining up to exchange your money at the airport. Many modern travelers use automated teller machines (ATMs) to obtain local cash when traveling abroad. ATMs are easy to use. The machines are familiar, and you can use the same card to access your account as you use at home. One drawback is the hefty fees charged by both the local bank and your home bank. The fees for foreign exchange transactions are generally higher than they are for domestic transactions. When you arrive at the airport, you don’t want to worry about finding the nearest ATM machine and then trying to understand the money it dispenses. So, while judicious use of ATMs is a good idea when traveling abroad, ATMs don’t preclude the need to arrive in a foreign country with cash in hand."
+   "psg": "Many travelers prefer to buy foreign currency in their own countries before they leave, both for convenience and as a hedge against possible market fluctuations, but there are other options.\nArriving in a foreign country can be a confusing experience, even for 【seasoned globe-trotters】. By buying your currency beforehand, you can become acquainted with the value and appearance of the notes and coins, as well as avoid any exchange commissions applied by foreign banks for the conversion of foreign currency. It is more convenient to have some local currency with you immediately upon arrival in a foreign country for the inevitable initial expenses, such as taxis, meals, and tips, as your arrival might not coincide with normal banking hours. As soon as you arrive, you can be ready to go without wasting time lining up to exchange your money at the airport. Many modern travelers use automated teller machines (ATMs) to obtain local cash when traveling abroad. ATMs are easy to use. The machines are familiar, and you can use the same card to access your account as you use at home. One drawback is the hefty fees charged by both the local bank and your home bank. The fees for foreign exchange transactions are generally higher than they are for domestic transactions. When you arrive at the airport, you don’t want to worry about finding the nearest ATM machine and then trying to understand the money it dispenses. So, while judicious use of ATMs is a good idea when traveling abroad, ATMs don’t preclude the need to arrive in a foreign country with cash in hand."
   },
   {
    "n": 79,
@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 文中作者建議在離開本國前就先購買外幣，作為最理想的換匯方式，故選 A。\n❌ (B) 抵達目的地後再買外幣，正是作者認為會導致排隊換錢的不便做法。\n❌ (C) 用 ATM 卡到處提款，文中指出可能不被外國銀行接受且手續費高。\n❌ (D) 用信用卡雖方便，但文中並未將它列為作者最偏好的換匯方式。\n📚 出處：旅遊英文閱讀「換匯方式的比較」作者觀點題。",
-   "psg": "Many travelers prefer to buy foreign currency in their own countries before they leave, both for convenience and as a hedge against possible market fluctuations, but there are other options. Arriving in a foreign country can be a confusing experience, even for 【seasoned globe-trotters】. By buying your currency beforehand, you can become acquainted with the value and appearance of the notes and coins, as well as avoid any exchange commissions applied by foreign banks for the conversion of foreign currency. It is more convenient to have some local currency with you immediately upon arrival in a foreign country for the inevitable initial expenses, such as taxis, meals, and tips, as your arrival might not coincide with normal banking hours. As soon as you arrive, you can be ready to go without wasting time lining up to exchange your money at the airport. Many modern travelers use automated teller machines (ATMs) to obtain local cash when traveling abroad. ATMs are easy to use. The machines are familiar, and you can use the same card to access your account as you use at home. One drawback is the hefty fees charged by both the local bank and your home bank. The fees for foreign exchange transactions are generally higher than they are for domestic transactions. When you arrive at the airport, you don’t want to worry about finding the nearest ATM machine and then trying to understand the money it dispenses. So, while judicious use of ATMs is a good idea when traveling abroad, ATMs don’t preclude the need to arrive in a foreign country with cash in hand."
+   "psg": "Many travelers prefer to buy foreign currency in their own countries before they leave, both for convenience and as a hedge against possible market fluctuations, but there are other options.\nArriving in a foreign country can be a confusing experience, even for 【seasoned globe-trotters】. By buying your currency beforehand, you can become acquainted with the value and appearance of the notes and coins, as well as avoid any exchange commissions applied by foreign banks for the conversion of foreign currency. It is more convenient to have some local currency with you immediately upon arrival in a foreign country for the inevitable initial expenses, such as taxis, meals, and tips, as your arrival might not coincide with normal banking hours. As soon as you arrive, you can be ready to go without wasting time lining up to exchange your money at the airport. Many modern travelers use automated teller machines (ATMs) to obtain local cash when traveling abroad. ATMs are easy to use. The machines are familiar, and you can use the same card to access your account as you use at home. One drawback is the hefty fees charged by both the local bank and your home bank. The fees for foreign exchange transactions are generally higher than they are for domestic transactions. When you arrive at the airport, you don’t want to worry about finding the nearest ATM machine and then trying to understand the money it dispenses. So, while judicious use of ATMs is a good idea when traveling abroad, ATMs don’t preclude the need to arrive in a foreign country with cash in hand."
   },
   {
    "n": 80,
@@ -1143,7 +1143,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 文中指出在國外使用 ATM 的主要缺點是國際交易通常要收取高額手續費，故選 B。\n❌ (A) 並非所有 ATM 接受外國銀行卡片，文中雖提及可用性問題，但主要缺點強調的是高額費用。\n❌ (C) ATM 現金不足，文中未提及。\n❌ (D) ATM 不提供小鈔或硬幣，文中亦未提及。\n📚 出處：旅遊英文閱讀「國外使用 ATM 的缺點」細節題。",
-   "psg": "Many travelers prefer to buy foreign currency in their own countries before they leave, both for convenience and as a hedge against possible market fluctuations, but there are other options. Arriving in a foreign country can be a confusing experience, even for 【seasoned globe-trotters】. By buying your currency beforehand, you can become acquainted with the value and appearance of the notes and coins, as well as avoid any exchange commissions applied by foreign banks for the conversion of foreign currency. It is more convenient to have some local currency with you immediately upon arrival in a foreign country for the inevitable initial expenses, such as taxis, meals, and tips, as your arrival might not coincide with normal banking hours. As soon as you arrive, you can be ready to go without wasting time lining up to exchange your money at the airport. Many modern travelers use automated teller machines (ATMs) to obtain local cash when traveling abroad. ATMs are easy to use. The machines are familiar, and you can use the same card to access your account as you use at home. One drawback is the hefty fees charged by both the local bank and your home bank. The fees for foreign exchange transactions are generally higher than they are for domestic transactions. When you arrive at the airport, you don’t want to worry about finding the nearest ATM machine and then trying to understand the money it dispenses. So, while judicious use of ATMs is a good idea when traveling abroad, ATMs don’t preclude the need to arrive in a foreign country with cash in hand."
+   "psg": "Many travelers prefer to buy foreign currency in their own countries before they leave, both for convenience and as a hedge against possible market fluctuations, but there are other options.\nArriving in a foreign country can be a confusing experience, even for 【seasoned globe-trotters】. By buying your currency beforehand, you can become acquainted with the value and appearance of the notes and coins, as well as avoid any exchange commissions applied by foreign banks for the conversion of foreign currency. It is more convenient to have some local currency with you immediately upon arrival in a foreign country for the inevitable initial expenses, such as taxis, meals, and tips, as your arrival might not coincide with normal banking hours. As soon as you arrive, you can be ready to go without wasting time lining up to exchange your money at the airport. Many modern travelers use automated teller machines (ATMs) to obtain local cash when traveling abroad. ATMs are easy to use. The machines are familiar, and you can use the same card to access your account as you use at home. One drawback is the hefty fees charged by both the local bank and your home bank. The fees for foreign exchange transactions are generally higher than they are for domestic transactions. When you arrive at the airport, you don’t want to worry about finding the nearest ATM machine and then trying to understand the money it dispenses. So, while judicious use of ATMs is a good idea when traveling abroad, ATMs don’t preclude the need to arrive in a foreign country with cash in hand."
   }
  ]
 };

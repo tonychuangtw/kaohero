@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型（volume-controlled）通氣模式時，降低吸氣流速（flow rate）而其他的設定不變，會產生下列那些現象？①平均氣道壓變小 ②尖峰吸氣壓變小 ③呼吸次數增加 ④吸氣時間延長 ⑤潮氣容積增加",
+   "q": "病人使用容積控制型（volume-controlled）通氣模式時，降低吸氣流速（flow rate）而其他的設定不變，會產生下列那些現象？\n①平均氣道壓變小 ②尖峰吸氣壓變小 ③呼吸次數增加 ④吸氣時間延長 ⑤潮氣容積增加",
    "o": [
     "僅①④",
     "僅②④",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "呼吸功會受下列那些因素的影響？①呼吸驅力 ②呼吸器靈敏度 ③吸氣尖峰流速 ④自發性吐氣末陽壓",
+   "q": "呼吸功會受下列那些因素的影響？\n①呼吸驅力 ②呼吸器靈敏度 ③吸氣尖峰流速 ④自發性吐氣末陽壓",
    "o": [
     "僅④",
     "僅①②",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型通氣時，如吸氣流速設定從40 調高為60 L/min，而其他的設定不變，會有下列那些現象產生？①plateau pressure變大 ②peak inspiratory pressure變大 ③transairway pressure變大 ④transpulmonary pressure變大 ⑤transrespiratory pressure變大 ⑥transthoracic pressure變大",
+   "q": "病人使用容積控制型通氣時，如吸氣流速設定從40 調高為60 L/min，而其他的設定不變，會有下列那些現象產生？\n①plateau pressure變大 ②peak inspiratory pressure變大 ③transairway pressure變大 ④transpulmonary pressure變大 ⑤transrespiratory pressure變大 ⑥transthoracic pressure變大",
    "o": [
     "僅③⑤⑥",
     "僅②③⑤",
@@ -424,7 +424,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列有關插管使用呼吸器病人給予〝深呼吸〞（SIGH）之敘述，何者正確？①當設定的潮氣容積大於 5 mL/kg 理想體重就不需使用 ②抽痰前需使用 ③拔除氣管內管前需使用 ④接受支氣管鏡檢查前後需使用",
+   "q": "下列有關插管使用呼吸器病人給予〝深呼吸〞（SIGH）之敘述，何者正確？\n①當設定的潮氣容積大於 5 mL/kg 理想體重就不需使用 ②抽痰前需使用 ③拔除氣管內管前需使用 ④接受支氣管鏡檢查前後需使用",
    "o": [
     "僅②③",
     "僅①②③",
@@ -745,7 +745,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "有關陽壓呼吸器的調整，下列何者可以增加平均氣道壓？①增加吐氣末陽壓（PEEP） ②吸吐氣時間比例（I/E ratio）上升 ③吐氣時間增加 ④吸氣時間增加",
+   "q": "有關陽壓呼吸器的調整，下列何者可以增加平均氣道壓？\n①增加吐氣末陽壓（PEEP） ②吸吐氣時間比例（I/E ratio）上升 ③吐氣時間增加 ④吸氣時間增加",
    "o": [
     "僅④",
     "僅①④",
@@ -759,7 +759,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為吐氣末陽壓過高所造成的問題？①靜脈回流減少 ②肺血管阻力增加 ③呼吸功增加 ④無效腔增加",
+   "q": "下列何者為吐氣末陽壓過高所造成的問題？\n①靜脈回流減少 ②肺血管阻力增加 ③呼吸功增加 ④無效腔增加",
    "o": [
     "僅②④",
     "僅①②④",

@@ -658,7 +658,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
     "In a kids' school.",
     "In a concert hall."
    ],
-   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go. WHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
+   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go.\nWHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
    "a": 2,
    "exp": "✅ (C) 行程包括玩積木、手指畫和戶外參訪，對象顯然是兒童。四個地點中，兒童就讀的學校最可能張貼這份夏令營行程。\n❌ (A) 麵包店主要販售烘焙食品，行程也只有週三安排烹飪。\n❌ (B) 博物館是週二可能造訪的地點之一。\n❌ (D) 音樂廳主要舉辦演出，行程未列音樂會。\n📚 出處：英語閱讀・從活動內容推論公告對象與地點"
   },
@@ -673,7 +673,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
     "How to design kids' schedule.",
     "How to teach your kids."
    ],
-   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go. WHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
+   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go.\nWHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
    "a": 0,
    "exp": "✅ (A) 標題「Summer Camp Schedule」點出這是夏令營行程表，內文按星期列出營隊可以做的活動。\n❌ (B) 表中列的是遊戲、參訪與手作，沒有學校科目進度。\n❌ (C) 公告直接提供排好的行程，未教讀者如何設計時間表。\n❌ (D) 內容面向營隊活動，未指導家長如何教養孩子。\n📚 出處：英語閱讀・由標題與分項內容判斷主旨"
   },
@@ -688,7 +688,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
     "Thursday.",
     "Friday."
    ],
-   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go. WHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
+   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go.\nWHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
    "a": 1,
    "exp": "✅ (B) 週三寫著「Cook something together」，下一句又提到廚房，正好對應題目所問的「一起準備食物」。\n❌ (A) 週一安排看電影、閱讀等輕鬆活動。\n❌ (C) 週四安排做黏土和手指畫，屬於手作活動。\n❌ (D) 週五只說做些有趣的事，未指定烹飪。\n📚 出處：英語閱讀・從行程表查找活動與日期"
   },
@@ -703,7 +703,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
     "Wednesday.",
     "Thursday."
    ],
-   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go. WHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
+   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go.\nWHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
    "a": 0,
    "exp": "✅ (A) 週一的選項明列「read」，讀故事書正符合當天輕鬆休息的主題。\n❌ (B) 週二安排外出，可前往博物館、動物園或公園。\n❌ (C) 週三的主題是一起下廚做食物。\n❌ (D) 週四的主題是嘗試手工藝，例如做黏土或用手指畫畫。\n📚 出處：英語閱讀・辨認行程表中明示的活動"
   },
@@ -718,7 +718,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
     "Child language development is emphasized in this program.",
     "Children visit somewhere outside the camp every week."
    ],
-   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go. WHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
+   "psg": "【Summer Camp Schedule LAZY MONDAY】 Watch a movie, play in the yard, play with blocks, color, or read. Jus【t do something easy and rel】ax. 【TAKE A TRIP TUESDAY】 Visit a museum. Take a trip to the zoo. Walk to the park. 【Just go.\nWHAT’S COOKING WEDNESDAY】 Cook someth【ing together. Let’s have fun in】 the kitchen. 【TRY A CRAFT THURSDAY】 Try a new fun craft idea. Make play-dough. Finger paint. The 【options are end】less. 【FUN FRIDAY】 Do something fun!",
    "a": 3,
    "exp": "✅ (D) 每週行程把週二訂為出遊日，可去博物館、動物園或公園，因此每週都有營外活動。\n❌ (A) 行程沒有列出數學或自然科學課程。\n❌ (B) 多日訂有主題，孩子並非每天都可任意選擇所有活動。\n❌ (C) 閱讀只是週一的選項之一，無法據此說整個營隊以語言發展為重點。\n📚 出處：英語閱讀・根據每週行程驗證敘述"
   }

@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式執行後的輸出為何？#include<stdio.h>int main(void){int i,j,n=0;for(i=0; i<=100; ++i)for(j=0; j<=i; ++j)n++;printf(\"%d\",n);return 0;}",
+   "q": "下列 C 程式執行後的輸出為何？\n#include<stdio.h>\nint main(void)\n{\nint i,j,n=0;\nfor(i=0; i<=100; ++i)\n     for(j=0; j<=i; ++j)\nn++;\nprintf(\"%d\",n);\nreturn 0;\n}",
    "o": [
     "5050",
     "5151",

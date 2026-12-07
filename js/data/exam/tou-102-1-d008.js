@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Cómo es tu amigo Santiago?- ＿＿＿ alto, guapo, moreno y ＿＿＿ barba.",
+   "q": "- ¿Cómo es tu amigo Santiago?\n- ＿＿＿ alto, guapo, moreno y ＿＿＿ barba.",
    "o": [
     "Está / tiene",
     "Soy / tengo",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "-¿ ＿＿＿ páginas tiene el libro de español?- Creo que ciento cincuenta.",
+   "q": "-¿ ＿＿＿ páginas tiene el libro de español?\n- Creo que ciento cincuenta.",
    "o": [
     "Qué",
     "Cuántas",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "- ¿A qué hora te acuestas normalmente?- ＿＿＿ .",
+   "q": "- ¿A qué hora te acuestas normalmente?\n- ＿＿＿ .",
    "o": [
     "Me acuesto doce de la noche",
     "Son las once y media",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Qué dices cuando alguien habla muy rápido?-＿＿＿",
+   "q": "- ¿Qué dices cuando alguien habla muy rápido?\n-＿＿＿",
    "o": [
     "¿Puedes hablar más despacio, por favor?",
     "Más alto, por favor.",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Has comido alguna vez paella?- No, ＿＿＿ no la he probado.",
+   "q": "- ¿Has comido alguna vez paella?\n- No, ＿＿＿ no la he probado.",
    "o": [
     "todavía",
     "ya",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "- No me gusta nada la ópera.- ＿＿＿ .",
+   "q": "- No me gusta nada la ópera.\n- ＿＿＿ .",
    "o": [
     "A mí tampoco",
     "A mí también",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Tienes un bolígrafo?- Sí, mira, hay ＿＿＿ la mesa.",
+   "q": "- ¿Tienes un bolígrafo?\n- Sí, mira, hay ＿＿＿ la mesa.",
    "o": [
     "un encima",
     "algún sobre",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "- Buenos días, ¿podría hablar con la señora Marta Garrido?- Un momento, ¿ ＿＿＿ ?",
+   "q": "- Buenos días, ¿podría hablar con la señora Marta Garrido?\n- Un momento, ¿ ＿＿＿ ?",
    "o": [
     "de parte de quién",
     "de quién eres",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "- No me encuentro muy bien, me duele todo.- Pues, yo en tu lugar, me ＿＿＿ a la cama.",
+   "q": "- No me encuentro muy bien, me duele todo.\n- Pues, yo en tu lugar, me ＿＿＿ a la cama.",
    "o": [
     "voy",
     "irás",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "- No pienso volver a ese restaurante.-＿＿＿- Porque la comida está malísima.",
+   "q": "- No pienso volver a ese restaurante.\n-＿＿＿\n- Porque la comida está malísima.",
    "o": [
     "¿Y eso?",
     "¿Eso?",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Hay ＿＿＿ en la oficina?- No, no hay ＿＿＿ .",
+   "q": "- ¿Hay ＿＿＿ en la oficina?\n- No, no hay ＿＿＿ .",
    "o": [
     "alguno / nadie",
     "alguien / ninguno",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "- Por mí que se ＿＿＿ los zapatos que quiera, es su dinero.- Pues sí, ＿＿＿ .",
+   "q": "- Por mí que se ＿＿＿ los zapatos que quiera, es su dinero.\n- Pues sí, ＿＿＿ .",
    "o": [
     "compra / allá tú",
     "compre / allá él",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "- ¿De dónde es el café?- Es ＿＿＿ .",
+   "q": "- ¿De dónde es el café?\n- Es ＿＿＿ .",
    "o": [
     "Colombia",
     "colombiano",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "- Este es el señor Alonso, el nuevo director.- ＿＿＿ .",
+   "q": "- Este es el señor Alonso, el nuevo director.\n- ＿＿＿ .",
    "o": [
     "Muy bien",
     "Mucho gusto",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "- ¿A qué día ＿＿＿ ?- A 10 de enero.",
+   "q": "- ¿A qué día ＿＿＿ ?\n- A 10 de enero.",
    "o": [
     "es",
     "estamos",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Qué hora es?- ＿＿＿ .",
+   "q": "- ¿Qué hora es?\n- ＿＿＿ .",
    "o": [
     "Es la una",
     "Es la dos",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "-¿ ＿＿＿ listo ya?- Sí, claro.",
+   "q": "-¿ ＿＿＿ listo ya?\n- Sí, claro.",
    "o": [
     "Eres",
     "Estás",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Qué te pasa? ＿＿＿ blanco.- Sí, no me encuentro bien.",
+   "q": "- ¿Qué te pasa? ＿＿＿ blanco.\n- Sí, no me encuentro bien.",
    "o": [
     "Estás",
     "Eres",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Dónde ＿＿＿ enterrado Goya?- En la ermita de San Antonio de la Florida.",
+   "q": "- ¿Dónde ＿＿＿ enterrado Goya?\n- En la ermita de San Antonio de la Florida.",
    "o": [
     "es",
     "está",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "- Por favor, no ＿＿＿ las cosas ahí.- Entonces, ¿dónde las pongo?",
+   "q": "- Por favor, no ＿＿＿ las cosas ahí.\n- Entonces, ¿dónde las pongo?",
    "o": [
     "dejas",
     "dejar",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "- Todavía no he fregado los platos.- Déjalo, ya ＿＿＿ yo.",
+   "q": "- Todavía no he fregado los platos.\n- Déjalo, ya ＿＿＿ yo.",
    "o": [
     "friegue",
     "friego",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Lo has invitado a la fiesta?- Sí, pero a lo mejor no ＿＿＿ .",
+   "q": "- ¿Lo has invitado a la fiesta?\n- Sí, pero a lo mejor no ＿＿＿ .",
    "o": [
     "venga",
     "viene",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Qué te ha dicho el médico?- Que no es ＿＿＿ .",
+   "q": "- ¿Qué te ha dicho el médico?\n- Que no es ＿＿＿ .",
    "o": [
     "ninguno",
     "nada",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Quién te ha dicho adiós?- Es ＿＿＿ de los amigos de mi hermana.",
+   "q": "- ¿Quién te ha dicho adiós?\n- Es ＿＿＿ de los amigos de mi hermana.",
    "o": [
     "un",
     "uno",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "- No sé si comentarle lo de mi ascenso.- En tu lugar, ＿＿＿ pasar unos días.",
+   "q": "- No sé si comentarle lo de mi ascenso.\n- En tu lugar, ＿＿＿ pasar unos días.",
    "o": [
     "dejaré",
     "dejara",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "- ¡Ojalá le ＿＿＿ la beca a Juan! Tiene muchas ganas de ir a estudiar a otro país.- A ver si tiene suerte.",
+   "q": "- ¡Ojalá le ＿＿＿ la beca a Juan! Tiene muchas ganas de ir a estudiar a otro país.\n- A ver si tiene suerte.",
    "o": [
     "dan",
     "darán",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "- No me parece que esa ＿＿＿ la mejor solución para el futuro de la empresa.- Ya, pero no tenemos otra alternativa.",
+   "q": "- No me parece que esa ＿＿＿ la mejor solución para el futuro de la empresa.\n- Ya, pero no tenemos otra alternativa.",
    "o": [
     "será",
     "sea",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "- En cuanto ＿＿＿ , dímelo.- De acuerdo. No te preocupes.",
+   "q": "- En cuanto ＿＿＿ , dímelo.\n- De acuerdo. No te preocupes.",
    "o": [
     "viene",
     "venga",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "- ¿De qué color es el amor?- ＿＿＿ mí, es blanco. La inocencia.",
+   "q": "- ¿De qué color es el amor?\n- ＿＿＿ mí, es blanco. La inocencia.",
    "o": [
     "En",
     "De",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "- No te preocupes ＿＿＿ él. Todo va a salir bien.- Eso espero.",
+   "q": "- No te preocupes ＿＿＿ él. Todo va a salir bien.\n- Eso espero.",
    "o": [
     "de",
     "a",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Qué hacemos con estos cartones?- Vamos a bajarlos a la basura ＿＿＿ tú y yo.",
+   "q": "- ¿Qué hacemos con estos cartones?\n- Vamos a bajarlos a la basura ＿＿＿ tú y yo.",
    "o": [
     "por",
     "para",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "- ¿Fuiste a ver la última película de Almodóvar?- No, porque Marcos y Cristina 【me dieron un plantón】.",
+   "q": "- ¿Fuiste a ver la última película de Almodóvar?\n- No, porque Marcos y Cristina 【me dieron un plantón】.",
    "o": [
     "no vinieron",
     "llegaron tarde",
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
     "Los mayas."
    ],
    "a": 1,
-   "psg": "El chocolate tiene una antigua historia: los aztecas comienzan consumiéndolo en forma de papilla o como bebida aromatizada con miel o canela. Hasta Europa llega a través de los españoles, que rápidamente se dan cuenta de su gran valor. Al principio no se comercializa muy bien, pero le añaden azúcar y es cuando Europa se vuelve loca por el chocolate. Con la llegada de la Revolución Industrial, se ponen en marcha máquinas capaces de procesarlo rápidamente. Las tabletas, tal y como son ahora, no llegan al mercado hasta 1876.",
+   "psg": "El chocolate tiene una antigua historia: los aztecas comienzan consumiéndolo en forma de papilla o como bebida aromatizada con miel o canela.\nHasta Europa llega a través de los españoles, que rápidamente se dan cuenta de su gran valor. Al principio no se comercializa muy bien, pero le añaden azúcar y es cuando Europa se vuelve loca por el chocolate.\nCon la llegada de la Revolución Industrial, se ponen en marcha máquinas capaces de procesarlo rápidamente. Las tabletas, tal y como son ahora, no llegan al mercado hasta 1876.",
    "exp": "✅ (B) 文章開頭說「los aztecas comienzan consumiéndolo en forma de papilla o como bebida」，意思是阿茲特克人最早開始食用巧克力，做成糊狀或加蜂蜜、肉桂調味的飲料。\n❌ (A) 西班牙人是後來把巧克力帶到歐洲的人（llega a través de los españoles），不是最早食用者。\n❌ (C) 歐洲人要到加了糖之後才為巧克力瘋狂，時間更晚。\n❌ (D) 文中沒有提到馬雅人（los mayas），不能依據本文選擇。\n📚 出處：西班牙語閱讀測驗：巧克力的歷史（細節理解，comenzar + 現在分詞「開始做某事」）"
   },
   {
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
     "A través de la Revolución Industrial."
    ],
    "a": 1,
-   "psg": "El chocolate tiene una antigua historia: los aztecas comienzan consumiéndolo en forma de papilla o como bebida aromatizada con miel o canela. Hasta Europa llega a través de los españoles, que rápidamente se dan cuenta de su gran valor. Al principio no se comercializa muy bien, pero le añaden azúcar y es cuando Europa se vuelve loca por el chocolate. Con la llegada de la Revolución Industrial, se ponen en marcha máquinas capaces de procesarlo rápidamente. Las tabletas, tal y como son ahora, no llegan al mercado hasta 1876.",
+   "psg": "El chocolate tiene una antigua historia: los aztecas comienzan consumiéndolo en forma de papilla o como bebida aromatizada con miel o canela.\nHasta Europa llega a través de los españoles, que rápidamente se dan cuenta de su gran valor. Al principio no se comercializa muy bien, pero le añaden azúcar y es cuando Europa se vuelve loca por el chocolate.\nCon la llegada de la Revolución Industrial, se ponen en marcha máquinas capaces de procesarlo rápidamente. Las tabletas, tal y como son ahora, no llegan al mercado hasta 1876.",
    "exp": "✅ (B) 文中說「Hasta Europa llega a través de los españoles」，即巧克力是「經由西班牙人」傳到歐洲；「a través de」意為「透過、經由」。\n❌ (A) 阿茲特克人是最早食用者，文中沒說是他們把巧克力帶到歐洲。\n❌ (C) 「由歐洲人帶到歐洲」語意空泛，文中明確指的是西班牙人。\n❌ (D) 工業革命是讓巧克力能快速加工的時期，與傳入歐洲的途徑無關。\n📚 出處：西班牙語閱讀測驗：巧克力的歷史（細節理解，a través de「經由」）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
     "Después de que los españoles toman mucho."
    ],
    "a": 2,
-   "psg": "El chocolate tiene una antigua historia: los aztecas comienzan consumiéndolo en forma de papilla o como bebida aromatizada con miel o canela. Hasta Europa llega a través de los españoles, que rápidamente se dan cuenta de su gran valor. Al principio no se comercializa muy bien, pero le añaden azúcar y es cuando Europa se vuelve loca por el chocolate. Con la llegada de la Revolución Industrial, se ponen en marcha máquinas capaces de procesarlo rápidamente. Las tabletas, tal y como son ahora, no llegan al mercado hasta 1876.",
+   "psg": "El chocolate tiene una antigua historia: los aztecas comienzan consumiéndolo en forma de papilla o como bebida aromatizada con miel o canela.\nHasta Europa llega a través de los españoles, que rápidamente se dan cuenta de su gran valor. Al principio no se comercializa muy bien, pero le añaden azúcar y es cuando Europa se vuelve loca por el chocolate.\nCon la llegada de la Revolución Industrial, se ponen en marcha máquinas capaces de procesarlo rápidamente. Las tabletas, tal y como son ahora, no llegan al mercado hasta 1876.",
    "exp": "✅ (C) 文中說「le añaden azúcar y es cuando Europa se vuelve loca por el chocolate」，即加了糖之後歐洲才為巧克力瘋狂；「volverse loco por」意為「對…著迷」。\n❌ (A) 「不太好賣」（no se comercializa muy bien）是一開始的情況，正好相反。\n❌ (B) 文中完全沒提到廣告（anuncios）。\n❌ (D) 文中沒說是因為西班牙人大量食用才受歡迎，關鍵是加糖。\n📚 出處：西班牙語閱讀測驗：巧克力的歷史（細節理解，volverse loco por「為…瘋狂」）"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
     "Cuando existen las variedades de chocolate."
    ],
    "a": 0,
-   "psg": "El chocolate tiene una antigua historia: los aztecas comienzan consumiéndolo en forma de papilla o como bebida aromatizada con miel o canela. Hasta Europa llega a través de los españoles, que rápidamente se dan cuenta de su gran valor. Al principio no se comercializa muy bien, pero le añaden azúcar y es cuando Europa se vuelve loca por el chocolate. Con la llegada de la Revolución Industrial, se ponen en marcha máquinas capaces de procesarlo rápidamente. Las tabletas, tal y como son ahora, no llegan al mercado hasta 1876.",
+   "psg": "El chocolate tiene una antigua historia: los aztecas comienzan consumiéndolo en forma de papilla o como bebida aromatizada con miel o canela.\nHasta Europa llega a través de los españoles, que rápidamente se dan cuenta de su gran valor. Al principio no se comercializa muy bien, pero le añaden azúcar y es cuando Europa se vuelve loca por el chocolate.\nCon la llegada de la Revolución Industrial, se ponen en marcha máquinas capaces de procesarlo rápidamente. Las tabletas, tal y como son ahora, no llegan al mercado hasta 1876.",
    "exp": "✅ (A) 文中說「Con la llegada de la Revolución Industrial, se ponen en marcha máquinas capaces de procesarlo rápidamente」，即工業革命來臨後，啟用了能快速加工巧克力的機器。\n❌ (B) 文中沒有提到快速運輸（transporte rápido）。\n❌ (C) 多媒體通訊（comunicación multimedia）與本文無關。\n❌ (D) 文中沒有談到巧克力的種類（variedades）。\n📚 出處：西班牙語閱讀測驗：巧克力的歷史（細節理解，poner en marcha「啟動、開始運作」）"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
     "En la actualidad."
    ],
    "a": 2,
-   "psg": "El chocolate tiene una antigua historia: los aztecas comienzan consumiéndolo en forma de papilla o como bebida aromatizada con miel o canela. Hasta Europa llega a través de los españoles, que rápidamente se dan cuenta de su gran valor. Al principio no se comercializa muy bien, pero le añaden azúcar y es cuando Europa se vuelve loca por el chocolate. Con la llegada de la Revolución Industrial, se ponen en marcha máquinas capaces de procesarlo rápidamente. Las tabletas, tal y como son ahora, no llegan al mercado hasta 1876.",
+   "psg": "El chocolate tiene una antigua historia: los aztecas comienzan consumiéndolo en forma de papilla o como bebida aromatizada con miel o canela.\nHasta Europa llega a través de los españoles, que rápidamente se dan cuenta de su gran valor. Al principio no se comercializa muy bien, pero le añaden azúcar y es cuando Europa se vuelve loca por el chocolate.\nCon la llegada de la Revolución Industrial, se ponen en marcha máquinas capaces de procesarlo rápidamente. Las tabletas, tal y como son ahora, no llegan al mercado hasta 1876.",
    "exp": "✅ (C) 文末說「Las tabletas…no llegan al mercado hasta 1876」，「no…hasta」意為「直到…才」，所以片狀巧克力是從 1876 年起（a partir de 1876）才上市。\n❌ (A) 工業革命先帶來加工機器，片狀巧克力是之後的 1876 年才出現，不是在工業革命之前。\n❌ (B) 「no…hasta 1876」表示 1876 年以前沒有上市，與「1876 年以前」相反。\n❌ (D) 文中說「tal y como son ahora」是指形狀和現在一樣，但開始時間是 1876 年，不是現在才開始。\n📚 出處：西班牙語閱讀測驗：巧克力的歷史（no…hasta「直到…才」句型）"
   },
   {
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
     "Por la inteligencia de sus poblaciones y la complejidad de sus culturas."
    ],
    "a": 1,
-   "psg": "Si el mundo americano se caracteriza por la gran diversidad de sus gentes y la complejidad de sus culturas, todo ello aumenta espectacularmente en la región caribeña, donde las poblaciones de origen africano, amerindio y europeo se entremezclan. Uno de los aspectos que más llama la atención en el mundo caribeño es la calidad y variedad de sus ritmos musicales. Cada isla ha desarrollado su propio estilo, según sus orígenes étnicos. Por ejemplo, en Trinidad y Tobago nació el calipso, ritmo que se consigue con redobles sobre pequeños barriles de petróleo. En la República Dominicana tiene su origen el merengue, ritmo marcado por la tambora, a la que posteriormente se añadieron maracas, cencerros y otros instrumentos que dan lugar a una música sensual.",
+   "psg": "Si el mundo americano se caracteriza por la gran diversidad de sus gentes y la complejidad de sus culturas, todo ello aumenta espectacularmente en la región caribeña, donde las poblaciones de origen africano, amerindio y europeo se entremezclan.\nUno de los aspectos que más llama la atención en el mundo caribeño es la calidad y variedad de sus ritmos musicales. Cada isla ha desarrollado su propio estilo, según sus orígenes étnicos. Por ejemplo, en Trinidad y Tobago nació el calipso, ritmo que se consigue con redobles sobre pequeños barriles de petróleo. En la República Dominicana tiene su origen el merengue, ritmo marcado por la tambora, a la que posteriormente se añadieron maracas, cencerros y otros instrumentos que dan lugar a una música sensual.",
    "exp": "✅ (B) 文章第一句「el mundo americano se caracteriza por la gran diversidad de sus gentes y la complejidad de sus culturas」，即美洲世界的特色是人種多元、文化複雜。\n❌ (A) 「簡單」（simplicidad）與原文的「多元、複雜」相反。\n❌ (C) 文中沒有提到人民的親切（amabilidad）。\n❌ (D) 文中沒有提到人民的聰明（inteligencia）。\n📚 出處：西班牙語閱讀測驗：加勒比海的人種與音樂（細節理解，caracterizarse por「以…為特色」）"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
     "Se entremezclan las poblaciones de origen africano, amerindio y europeo."
    ],
    "a": 3,
-   "psg": "Si el mundo americano se caracteriza por la gran diversidad de sus gentes y la complejidad de sus culturas, todo ello aumenta espectacularmente en la región caribeña, donde las poblaciones de origen africano, amerindio y europeo se entremezclan. Uno de los aspectos que más llama la atención en el mundo caribeño es la calidad y variedad de sus ritmos musicales. Cada isla ha desarrollado su propio estilo, según sus orígenes étnicos. Por ejemplo, en Trinidad y Tobago nació el calipso, ritmo que se consigue con redobles sobre pequeños barriles de petróleo. En la República Dominicana tiene su origen el merengue, ritmo marcado por la tambora, a la que posteriormente se añadieron maracas, cencerros y otros instrumentos que dan lugar a una música sensual.",
+   "psg": "Si el mundo americano se caracteriza por la gran diversidad de sus gentes y la complejidad de sus culturas, todo ello aumenta espectacularmente en la región caribeña, donde las poblaciones de origen africano, amerindio y europeo se entremezclan.\nUno de los aspectos que más llama la atención en el mundo caribeño es la calidad y variedad de sus ritmos musicales. Cada isla ha desarrollado su propio estilo, según sus orígenes étnicos. Por ejemplo, en Trinidad y Tobago nació el calipso, ritmo que se consigue con redobles sobre pequeños barriles de petróleo. En la República Dominicana tiene su origen el merengue, ritmo marcado por la tambora, a la que posteriormente se añadieron maracas, cencerros y otros instrumentos que dan lugar a una música sensual.",
    "exp": "✅ (D) 文中說加勒比海地區「las poblaciones de origen africano, amerindio y europeo se entremezclan」，即非洲、美洲原住民與歐洲血統的人口彼此交融；「entremezclarse」意為「相互混合」。\n❌ (A) 文中沒提到亞洲人，也漏了非洲與美洲原住民。\n❌ (B) 只講非洲與歐洲，漏了美洲原住民（amerindio）。\n❌ (C) 只講美洲，與文中三種來源混合不符。\n📚 出處：西班牙語閱讀測驗：加勒比海的人種與音樂（細節理解，de origen「源自…」）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
     "En la etnia."
    ],
    "a": 1,
-   "psg": "Si el mundo americano se caracteriza por la gran diversidad de sus gentes y la complejidad de sus culturas, todo ello aumenta espectacularmente en la región caribeña, donde las poblaciones de origen africano, amerindio y europeo se entremezclan. Uno de los aspectos que más llama la atención en el mundo caribeño es la calidad y variedad de sus ritmos musicales. Cada isla ha desarrollado su propio estilo, según sus orígenes étnicos. Por ejemplo, en Trinidad y Tobago nació el calipso, ritmo que se consigue con redobles sobre pequeños barriles de petróleo. En la República Dominicana tiene su origen el merengue, ritmo marcado por la tambora, a la que posteriormente se añadieron maracas, cencerros y otros instrumentos que dan lugar a una música sensual.",
+   "psg": "Si el mundo americano se caracteriza por la gran diversidad de sus gentes y la complejidad de sus culturas, todo ello aumenta espectacularmente en la región caribeña, donde las poblaciones de origen africano, amerindio y europeo se entremezclan.\nUno de los aspectos que más llama la atención en el mundo caribeño es la calidad y variedad de sus ritmos musicales. Cada isla ha desarrollado su propio estilo, según sus orígenes étnicos. Por ejemplo, en Trinidad y Tobago nació el calipso, ritmo que se consigue con redobles sobre pequeños barriles de petróleo. En la República Dominicana tiene su origen el merengue, ritmo marcado por la tambora, a la que posteriormente se añadieron maracas, cencerros y otros instrumentos que dan lugar a una música sensual.",
    "exp": "✅ (B) 文中說「en Trinidad y Tobago nació el calipso」，即卡利普索（calypso）音樂誕生於千里達及托巴哥，以敲擊小油桶發出連續鼓聲著稱。\n❌ (A) 「每座島」是指各島發展出自己的風格，不是卡利普索的發源地。\n❌ (C) 多明尼加共和國是梅倫格（merengue）的發源地。\n❌ (D) 「族群」（etnia）不是地點，文中說的是各島依族群起源發展風格。\n📚 出處：西班牙語閱讀測驗：加勒比海的人種與音樂（細節理解，nacer「誕生」）"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
     "En cada isla."
    ],
    "a": 2,
-   "psg": "Si el mundo americano se caracteriza por la gran diversidad de sus gentes y la complejidad de sus culturas, todo ello aumenta espectacularmente en la región caribeña, donde las poblaciones de origen africano, amerindio y europeo se entremezclan. Uno de los aspectos que más llama la atención en el mundo caribeño es la calidad y variedad de sus ritmos musicales. Cada isla ha desarrollado su propio estilo, según sus orígenes étnicos. Por ejemplo, en Trinidad y Tobago nació el calipso, ritmo que se consigue con redobles sobre pequeños barriles de petróleo. En la República Dominicana tiene su origen el merengue, ritmo marcado por la tambora, a la que posteriormente se añadieron maracas, cencerros y otros instrumentos que dan lugar a una música sensual.",
+   "psg": "Si el mundo americano se caracteriza por la gran diversidad de sus gentes y la complejidad de sus culturas, todo ello aumenta espectacularmente en la región caribeña, donde las poblaciones de origen africano, amerindio y europeo se entremezclan.\nUno de los aspectos que más llama la atención en el mundo caribeño es la calidad y variedad de sus ritmos musicales. Cada isla ha desarrollado su propio estilo, según sus orígenes étnicos. Por ejemplo, en Trinidad y Tobago nació el calipso, ritmo que se consigue con redobles sobre pequeños barriles de petróleo. En la República Dominicana tiene su origen el merengue, ritmo marcado por la tambora, a la que posteriormente se añadieron maracas, cencerros y otros instrumentos que dan lugar a una música sensual.",
    "exp": "✅ (C) 文中說「En la República Dominicana tiene su origen el merengue」，即梅倫格起源於多明尼加共和國；「tener su origen en」意為「起源於」。\n❌ (A) 千里達及托巴哥是卡利普索的發源地。\n❌ (B) 文中沒有提到海地（Haití）。\n❌ (D) 「每座島」各有自己的風格，不是梅倫格的特定起源地。\n📚 出處：西班牙語閱讀測驗：加勒比海的人種與音樂（細節理解，tener su origen en「起源於」）"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d008'] = {
     "No se mezcla con otros instrumentos."
    ],
    "a": 2,
-   "psg": "Si el mundo americano se caracteriza por la gran diversidad de sus gentes y la complejidad de sus culturas, todo ello aumenta espectacularmente en la región caribeña, donde las poblaciones de origen africano, amerindio y europeo se entremezclan. Uno de los aspectos que más llama la atención en el mundo caribeño es la calidad y variedad de sus ritmos musicales. Cada isla ha desarrollado su propio estilo, según sus orígenes étnicos. Por ejemplo, en Trinidad y Tobago nació el calipso, ritmo que se consigue con redobles sobre pequeños barriles de petróleo. En la República Dominicana tiene su origen el merengue, ritmo marcado por la tambora, a la que posteriormente se añadieron maracas, cencerros y otros instrumentos que dan lugar a una música sensual.",
+   "psg": "Si el mundo americano se caracteriza por la gran diversidad de sus gentes y la complejidad de sus culturas, todo ello aumenta espectacularmente en la región caribeña, donde las poblaciones de origen africano, amerindio y europeo se entremezclan.\nUno de los aspectos que más llama la atención en el mundo caribeño es la calidad y variedad de sus ritmos musicales. Cada isla ha desarrollado su propio estilo, según sus orígenes étnicos. Por ejemplo, en Trinidad y Tobago nació el calipso, ritmo que se consigue con redobles sobre pequeños barriles de petróleo. En la República Dominicana tiene su origen el merengue, ritmo marcado por la tambora, a la que posteriormente se añadieron maracas, cencerros y otros instrumentos que dan lugar a una música sensual.",
    "exp": "✅ (C) 文中說梅倫格是「ritmo marcado por la tambora」，即以 tambora（雙面鼓）打出節奏的音樂。\n❌ (A) 文中形容它是「música sensual」（感性奔放的音樂），沒有說它傳達平靜的訊息。\n❌ (B) 文中沒有提到小提琴（violín）。\n❌ (D) 文中說後來加入了沙鈴（maracas）、牛鈴（cencerros）等樂器，與「不混入其他樂器」相反。\n📚 出處：西班牙語閱讀測驗：加勒比海的人種與音樂（細節理解，marcado por「由…標出節奏」）"
   }
  ]

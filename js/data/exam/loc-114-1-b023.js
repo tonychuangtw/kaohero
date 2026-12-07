@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b023'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列 Python 程式碼的執行成果為：y=[1,2,3,4]y.pop(1)print(y)",
+   "q": "下列 Python 程式碼的執行成果為：\ny=[1,2,3,4]y.pop(1)\nprint(y)",
    "o": [
     "[2,3,4]",
     "[1,3,4]",
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "給定下列變數宣告：int a[10], value = 100, *p;則下列指令何者語法錯誤？",
+   "q": "給定下列變數宣告：\nint a[10], value = 100, *p;\n則下列指令何者語法錯誤？",
    "o": [
     "p = &value;",
     "p = a;",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "考慮以下 C 語言程式片段，執行後 data[]的內容，下列何者正確？int data[]={10,20,30,40,50},n=5,i; for(i=0;i<n/2;i++){data[n-i-1]+=data[i];data[i]=data[n-i-1]-data[i];data[n-i-1]-=data[i];}",
+   "q": "考慮以下 C 語言程式片段，執行後 data[]的內容，下列何者正確？\nint data[]={10,20,30,40,50},n=5,i;\nfor(i=0;i<n/2;i++){\n  data[n-i-1]+=data[i];\n  data[i]=data[n-i-1]-data[i];\n  data[n-i-1]-=data[i];\n}",
    "o": [
     "10,20,30,40,50",
     "50,40,30,20,10",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "根據下列 C 語言程式，那個執行結果正確？int f(int x){if(x>10)return x+2;else if(x<8)return x+3;elsereturn x+1;}",
+   "q": "根據下列 C 語言程式，那個執行結果正確？\nint f(int x){\n  if(x>10)\n    return x+2;\n  else if(x<8)\n    return x+3;\n  else\n    return x+1;\n}",
    "o": [
     "f(7),f(10)的傳回值分別是 10,12",
     "f(8),f(9)的傳回值分別是 9,10",
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "假設 a、b 皆為正整數，則以下函數的回傳值，應為下列何者？int A(int a, int b){int c = 0;int i, j;for(i = a; i >= 0; i--)for (j = b; j > 0; j--)c++;return c;}",
+   "q": "假設 a、b 皆為正整數，則以下函數的回傳值，應為下列何者？\nint A(int a, int b)\n{\n    int c = 0;\n    int i, j;\n    for(i = a; i >= 0; i--)\n         for (j = b; j > 0; j--)\n            c++;\n    return c;\n}",
    "o": [
     "a*b",
     "a!*b!",
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['loc-114-1-b023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "呼叫下列 C 語言的函數 sum()，會回傳值為何？int sum(int ans, int n){if(n==1)return ans;return sum(ans+(n-1)*n,n-1);}",
+   "q": "呼叫下列 C 語言的函數 sum()，會回傳值為何？\nint sum(int ans, int n)\n{\n   if(n==1)\n      return ans;\n   return sum(ans+(n-1)*n,n-1);\n}",
    "o": [
     "當呼叫 sum(0,5)時，回傳值為 38",
     "當呼叫 sum(0,6)時，回傳值為 69",

@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "有關肝膽胰外科解剖學，下列何者正確？ ①左肝（left liver）和右肝（right liver）的功能性分界為中肝靜脈（middle hepatic vein） ②肝左葉（left lobe）和右葉（right lobe）的分界為康德黎線（Cantlie’s line） ③Calot 三角的邊包括膽囊管（cystic duct）、肝腹側表面（ventral surface of liver）、總膽管（common bile duct） ④肝十二指腸韌帶（hepatoduodenal ligament）包括門靜脈（portal vein）、固有肝動脈（proper hepatic artery）、總膽管（common bile duct） ⑤左側肝（left lateral segment）及左中肝（left medial segment）的分界為鐮韌帶（falciform ligament）",
+   "q": "有關肝膽胰外科解剖學，下列何者正確？\n①左肝（left liver）和右肝（right liver）的功能性分界為中肝靜脈（middle hepatic vein） ②肝左葉（left lobe）和右葉（right lobe）的分界為康德黎線（Cantlie’s line） ③Calot 三角的邊包括膽囊管（cystic duct）、肝腹側表面（ventral surface of liver）、總膽管（common bile duct） ④肝十二指腸韌帶（hepatoduodenal ligament）包括門靜脈（portal vein）、固有肝動脈（proper hepatic artery）、總膽管（common bile duct） ⑤左側肝（left lateral segment）及左中肝（left medial segment）的分界為鐮韌帶（falciform ligament）",
    "o": [
     "②③④⑤",
     "①③④⑤",

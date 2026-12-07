@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "- Mi scusi, purtroppo non ho potuto scegliere il menù sull’App prima di partire, è possibile avere un pranzo vegetariano?- Penso di sì, faremo il possibile per ＿＿＿ al meglio delle nostre capacità.",
+   "q": "- Mi scusi, purtroppo non ho potuto scegliere il menù sull’App prima di partire, è possibile avere un pranzo vegetariano?\n- Penso di sì, faremo il possibile per ＿＿＿ al meglio delle nostre capacità.",
    "o": [
     "accontentarLa",
     "renderLa",
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "- Buongiorno, sto ＿＿＿ il desk della China Airlines per il check-in, potrebbe indicarmiil suo numero?- Solo un minuto, mi faccia controllare …. Ecco, li può trovare dal numero 294 al301.",
+   "q": "- Buongiorno, sto ＿＿＿ il desk della China Airlines per il check-in, potrebbe indicarmiil suo numero?\n- Solo un minuto, mi faccia controllare …. Ecco, li può trovare dal numero 294 al301.",
    "o": [
     "cercando",
     "trovando",
@@ -793,7 +793,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "- Benvenuto a Taiwan, posso ＿＿＿ il suo passaporto?- Certamente, ecco il passaporto e il mio Certificato di Residenza a Taipei.",
+   "q": "- Benvenuto a Taiwan, posso ＿＿＿ il suo passaporto?\n- Certamente, ecco il passaporto e il mio Certificato di Residenza a Taipei.",
    "o": [
     "vedere",
     "osservare",
@@ -821,7 +821,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "- Può aiutarmi con il collegamento WiFi di bordo? Non riesco a connettermi.- Certamente, un minuto e sono subito da Lei, probabilmente ha solo commesso un errore nelle ＿＿＿ del suo smartphone.",
+   "q": "- Può aiutarmi con il collegamento WiFi di bordo? Non riesco a connettermi.\n- Certamente, un minuto e sono subito da Lei, probabilmente ha solo commesso un errore nelle ＿＿＿ del suo smartphone.",
    "o": [
     "rappresentazioni",
     "impostazioni",
@@ -961,7 +961,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "- Salve, vorrei ordinare una pizza, ne avete una con un gusto un po’ piccante?- Certamente, questa è quella che fa per Lei. La preferisce media o grande?- Una media, grazie.- E la mangia subito o la vuole da ＿＿＿ ?",
+   "q": "- Salve, vorrei ordinare una pizza, ne avete una con un gusto un po’ piccante?\n- Certamente, questa è quella che fa per Lei. La preferisce media o grande?\n- Una media, grazie.\n- E la mangia subito o la vuole da ＿＿＿ ?",
    "o": [
     "dopo",
     "riportare",
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d013'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "- Scusi, mi potrebbe indicare come posso ＿＿＿ Taipei?- Certamente, può scegliere il taxi, l’autobus o il nuovo servizio di metropolitana che La porterà direttamente alla stazione centrale di Taipei.",
+   "q": "- Scusi, mi potrebbe indicare come posso ＿＿＿ Taipei?\n- Certamente, può scegliere il taxi, l’autobus o il nuovo servizio di metropolitana che La porterà direttamente alla stazione centrale di Taipei.",
    "o": [
     "andare",
     "partire",

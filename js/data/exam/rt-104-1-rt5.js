@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述為急性呼吸窘迫症候群（acute respiratory distress syndrome）相關之肺部發炎的病理生理機轉：①循環中之嗜中性白血球（neutrophils）活化 ②嗜中性白血球（neutrophils）釋放出蛋白質酵素酶，破壞肺微血管之內皮細胞 ③嗜中性白血球（neutrophils）黏著於肺微血管之內皮細胞 ④肺間質組織浸潤其發生之順序為何？",
+   "q": "下列敘述為急性呼吸窘迫症候群（acute respiratory distress syndrome）相關之肺部發炎的病理生理機轉：\n①循環中之嗜中性白血球（neutrophils）活化\n②嗜中性白血球（neutrophils）釋放出蛋白質酵素酶，破壞肺微血管之內皮細胞\n③嗜中性白血球（neutrophils）黏著於肺微血管之內皮細胞\n④肺間質組織浸潤其發生之順序為何？",
    "o": [
     "①②③④",
     "①③②④",

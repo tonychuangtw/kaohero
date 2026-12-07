@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e002'] = {
     "A flight ticket.",
     "A concert ticket."
    ],
-   "psg": "Look at the following information and answer the questions. Reservation Completed! Your reservation is completed. Please click to pay online. You must complete payment by 12/18, or the reservation will be cancelled automatically. Reservation Details Reservation Number 06213156 Identification A123454321 Mobile 0919123456 E-mail georgebrown@gmail.com Trip Date Train No. From To Departure Arrival Fare Seat Outbound 12/30 621 Taipei Taichung 09:46 10:46 TWD 700 Car 9-16A Class: Standard Car Passenger: Adult 1 Total Amount TWD 700",
+   "psg": "Look at the following information and answer the questions.\nReservation Completed!\nYour reservation is completed. Please click to pay online. You must complete payment by 12/18, or the reservation will be cancelled automatically.\nReservation Details Reservation Number 06213156 Identification A123454321 Mobile 0919123456 E-mail georgebrown@gmail.com Trip Date Train No. From To Departure Arrival Fare Seat Outbound 12/30 621 Taipei Taichung 09:46 10:46 TWD 700 Car 9-16A Class: Standard Car Passenger: Adult 1 Total Amount TWD 700",
    "a": 1,
    "exp": "✅ (B) 訂位資訊中列有車次、起訖站與車廂座位，顯示訂的是火車票。\n❌ (A) 資訊中的車次與車廂配置不屬於客運巴士。\n❌ (C) 未出現航班或機場資訊。\n❌ (D) 未出現演出或場館資訊。\n📚 出處：英文閱讀——訂票資訊判讀"
   },
@@ -672,7 +672,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e002'] = {
     "The reservation number.",
     "The date to use the ticket."
    ],
-   "psg": "Look at the following information and answer the questions. Reservation Completed! Your reservation is completed. Please click to pay online. You must complete payment by 12/18, or the reservation will be cancelled automatically. Reservation Details Reservation Number 06213156 Identification A123454321 Mobile 0919123456 E-mail georgebrown@gmail.com Trip Date Train No. From To Departure Arrival Fare Seat Outbound 12/30 621 Taipei Taichung 09:46 10:46 TWD 700 Car 9-16A Class: Standard Car Passenger: Adult 1 Total Amount TWD 700",
+   "psg": "Look at the following information and answer the questions.\nReservation Completed!\nYour reservation is completed. Please click to pay online. You must complete payment by 12/18, or the reservation will be cancelled automatically.\nReservation Details Reservation Number 06213156 Identification A123454321 Mobile 0919123456 E-mail georgebrown@gmail.com Trip Date Train No. From To Departure Arrival Fare Seat Outbound 12/30 621 Taipei Taichung 09:46 10:46 TWD 700 Car 9-16A Class: Standard Car Passenger: Adult 1 Total Amount TWD 700",
    "a": 1,
    "exp": "✅ (B) 資訊中僅列出票價與總金額，並未顯示任何特別折扣。\n❌ (A) 座位編號有明確列出。\n❌ (C) 訂位代號有明確列出。\n❌ (D) 乘車日期有明確列出。\n📚 出處：英文閱讀——細節查找"
   },
@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e002'] = {
     "Identification number.",
     "Driver’s licence number."
    ],
-   "psg": "Look at the following information and answer the questions. Reservation Completed! Your reservation is completed. Please click to pay online. You must complete payment by 12/18, or the reservation will be cancelled automatically. Reservation Details Reservation Number 06213156 Identification A123454321 Mobile 0919123456 E-mail georgebrown@gmail.com Trip Date Train No. From To Departure Arrival Fare Seat Outbound 12/30 621 Taipei Taichung 09:46 10:46 TWD 700 Car 9-16A Class: Standard Car Passenger: Adult 1 Total Amount TWD 700",
+   "psg": "Look at the following information and answer the questions.\nReservation Completed!\nYour reservation is completed. Please click to pay online. You must complete payment by 12/18, or the reservation will be cancelled automatically.\nReservation Details Reservation Number 06213156 Identification A123454321 Mobile 0919123456 E-mail georgebrown@gmail.com Trip Date Train No. From To Departure Arrival Fare Seat Outbound 12/30 621 Taipei Taichung 09:46 10:46 TWD 700 Car 9-16A Class: Standard Car Passenger: Adult 1 Total Amount TWD 700",
    "a": 3,
    "exp": "✅ (D) 訂位資料包含身分證號、手機與電子郵件，並未要求提供駕照號碼。\n❌ (A) 手機號碼是訂位所需資料。\n❌ (B) 電子郵件是訂位所需資料。\n❌ (C) 身分證號是訂位所需資料。\n📚 出處：英文閱讀——細節查找"
   },
@@ -702,7 +702,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e002'] = {
     "December 29.",
     "December 30."
    ],
-   "psg": "Look at the following information and answer the questions. Reservation Completed! Your reservation is completed. Please click to pay online. You must complete payment by 12/18, or the reservation will be cancelled automatically. Reservation Details Reservation Number 06213156 Identification A123454321 Mobile 0919123456 E-mail georgebrown@gmail.com Trip Date Train No. From To Departure Arrival Fare Seat Outbound 12/30 621 Taipei Taichung 09:46 10:46 TWD 700 Car 9-16A Class: Standard Car Passenger: Adult 1 Total Amount TWD 700",
+   "psg": "Look at the following information and answer the questions.\nReservation Completed!\nYour reservation is completed. Please click to pay online. You must complete payment by 12/18, or the reservation will be cancelled automatically.\nReservation Details Reservation Number 06213156 Identification A123454321 Mobile 0919123456 E-mail georgebrown@gmail.com Trip Date Train No. From To Departure Arrival Fare Seat Outbound 12/30 621 Taipei Taichung 09:46 10:46 TWD 700 Car 9-16A Class: Standard Car Passenger: Adult 1 Total Amount TWD 700",
    "a": 1,
    "exp": "✅ (B) 說明中載明須於十二月十八日前完成付款，否則訂位自動取消。\n❌ (A) 十二月十七日並非所載期限。\n❌ (C) 十二月二十九日與付款期限無關。\n❌ (D) 十二月三十日是乘車日期而非付款期限。\n📚 出處：英文閱讀——細節查找"
   },
@@ -717,7 +717,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e002'] = {
     "The reserved seat is a business class seat.",
     "The arrival time in Taichung is scheduled at 10:46."
    ],
-   "psg": "Look at the following information and answer the questions. Reservation Completed! Your reservation is completed. Please click to pay online. You must complete payment by 12/18, or the reservation will be cancelled automatically. Reservation Details Reservation Number 06213156 Identification A123454321 Mobile 0919123456 E-mail georgebrown@gmail.com Trip Date Train No. From To Departure Arrival Fare Seat Outbound 12/30 621 Taipei Taichung 09:46 10:46 TWD 700 Car 9-16A Class: Standard Car Passenger: Adult 1 Total Amount TWD 700",
+   "psg": "Look at the following information and answer the questions.\nReservation Completed!\nYour reservation is completed. Please click to pay online. You must complete payment by 12/18, or the reservation will be cancelled automatically.\nReservation Details Reservation Number 06213156 Identification A123454321 Mobile 0919123456 E-mail georgebrown@gmail.com Trip Date Train No. From To Departure Arrival Fare Seat Outbound 12/30 621 Taipei Taichung 09:46 10:46 TWD 700 Car 9-16A Class: Standard Car Passenger: Adult 1 Total Amount TWD 700",
    "a": 3,
    "exp": "✅ (D) 資訊顯示抵達臺中的時間為十時四十六分。\n❌ (A) 乘客欄僅列成人一名。\n❌ (B) 由九時四十六分至十時四十六分，行車時間恰為一小時。\n❌ (C) 車廂等級為標準車廂，非商務車廂。\n📚 出處：英文閱讀——細節查找與推論"
   }

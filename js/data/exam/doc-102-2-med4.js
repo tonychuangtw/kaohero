@@ -432,7 +432,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何種先天性心臟病兒出生後，若開放性動脈導管閉鎖，就可能有致命的危險？ ①肺動脈閉鎖合併心室中隔缺損（pulmonary atresia with ventricular septal defect） ②主動脈弓截斷（interrupted aortic arch） ③左心發育不全症（hypoplastic left heart syndrome） ④心室中隔缺損（ventricular septal defect）",
+   "q": "下列何種先天性心臟病兒出生後，若開放性動脈導管閉鎖，就可能有致命的危險？\n①肺動脈閉鎖合併心室中隔缺損（pulmonary atresia with ventricular septal defect）\n②主動脈弓截斷（interrupted aortic arch）\n③左心發育不全症（hypoplastic left heart syndrome）\n④心室中隔缺損（ventricular septal defect）",
    "o": [
     "①②③",
     "②③④",

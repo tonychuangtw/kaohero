@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p016'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "某國 2018 年國民所得帳統計資料如下（單位十億元）：總投資（Gross Investment）：180、國民所得（National Income）：1,000、淨出口（Net Exports）：20、個人所得（Personal Income）：850、民間消費（Private Consumption）：700、儲蓄（Saving）：50、政府支出（Government Expenditure）：200、國內生產淨值（Net Domestic Product）：1,050。該國 2018 年的國內生產毛額（GDP）為何？",
+   "q": "某國 2018 年國民所得帳統計資料如下（單位十億元）：\n總投資（Gross Investment）：180、國民所得（National Income）：1,000、淨出口（Net Exports）：20、個人所得（Personal Income）：850、民間消費（Private Consumption）：700、儲蓄（Saving）：50、政府支出（Government Expenditure）：200、國內生產淨值（Net Domestic Product）：1,050。\n該國 2018 年的國內生產毛額（GDP）為何？",
    "o": [
     "1,000",
     "950",

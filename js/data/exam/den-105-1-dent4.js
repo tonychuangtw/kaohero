@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "患者因右側顎下區（submaxillary region）腫大，尤其在飯後特別腫脹，理學檢查發現右顎下區摸到一軟性壓痛腫塊，口腔內檢查發現口底唾液腺開口有紅腫，開口處有一黃白色硬塊。（請依此回答下列3題）1.下列X光影像何者較能診斷出問題？①skull film（P-A view） ②panoramic film ③occlusal film ④sialogram",
+   "q": "患者因右側顎下區（submaxillary region）腫大，尤其在飯後特別腫脹，理學檢查發現右顎下區摸到一軟性壓痛腫塊，口腔內檢查發現口底唾液腺開口有紅腫，開口處有一黃白色硬塊。（請依此回答下列3題）\n1.下列X光影像何者較能診斷出問題？①skull film（P-A view） ②panoramic film ③occlusal film ④sialogram",
    "o": [
     "①②③",
     "②③④",

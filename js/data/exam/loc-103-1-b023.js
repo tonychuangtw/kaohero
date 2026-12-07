@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "#include <stdio.h> int main(void) { int a[10]={0},i; printf(\"%p\", &(a[0])) ; printf(\"%p\", a) ; return 0; } 上述 C 程式，若執行「printf(\"%p\", &(a[0]));」輸出的結果為 0028FEF4，則繼續執行「printf(\"%p\", a);」將會輸出：",
+   "q": "#include <stdio.h>\nint main(void)\n{\nint a[10]={0},i;\nprintf(\"%p\", &(a[0])) ;\nprintf(\"%p\", a) ;\nreturn 0;\n}\n上述 C 程式，若執行「printf(\"%p\", &(a[0]));」輸出的結果為 0028FEF4，則繼續執行「printf(\"%p\", a);」將會輸出：",
    "o": [
     "0",
     "10",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行以下 C 語言撰寫之程式，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nmain()\n{\nint i=18, s=0;\ndo{s=s+i;}while(i<18);\nprintf(\"%d\",s);\nsystem(\"PAUSE\");\n}",
+   "q": "執行以下 C 語言撰寫之程式，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nmain()\n{\nint i=18, s=0;\ndo\n{\n    s=s+i;\n}while(i<18);\nprintf(\"%d\",s);\nsystem(\"PAUSE\");\n}",
    "o": [
     "輸出 0",
     "輸出 18",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列 HTML 語法指的是那種功能？ <a href=\"./main.php\">連結</a>",
+   "q": "下列 HTML 語法指的是那種功能？\n<a href=\"./main.php\">連結</a>",
    "o": [
     "在背景中執行 main.php 程式",
     "編譯 main.php 程式碼",

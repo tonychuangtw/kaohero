@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "若 y =1900，則下列 C 語言敘述句將產生何種結果？k=(y%400==0)? 1:(y%4==0)&&(y%100!=0)? 2:3;",
+   "q": "若 y =1900，則下列 C 語言敘述句將產生何種結果？\nk=(y%400==0)? 1:(y%4==0)&&(y%100!=0)? 2:3;",
    "o": [
     "k=0",
     "k=1",
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C 語言撰寫的程式中，①、②、③各行何者為函式之宣告（declaration）、定義（definition）或呼叫（call）？#include<stdio.h>int isOdd(int a); ＿＿＿ //①int main(){isOdd(2); ＿＿＿ //②return 0;}int isOdd(int a){ return a%2 == 1; } //③",
+   "q": "下列以 C 語言撰寫的程式中，①、②、③各行何者為函式之宣告（declaration）、定義（definition）或呼叫（call）？\n#include<stdio.h>\nint isOdd(int a); ＿＿＿ //①\nint main()\n{\n   isOdd(2); ＿＿＿ //②\n   return 0;\n}\nint isOdd(int a){ return a%2 == 1; } //③",
    "o": [
     "①為定義 ②為宣告 ③為呼叫",
     "①為宣告 ②為定義 ③為呼叫",
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int f(int& m, int& n){int tmp;tmp=m; m=n; n=tmp;}int main( ){int a=1, b=2, c=3, d=4, e=5, g=6;f(a,b); f(c,d); f(e,g);f(a,c); f(a,g);cout<<a<<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint f(int& m, int& n){\n   int tmp;\n   tmp=m; m=n; n=tmp;\n}\nint main( ){\n     int a=1, b=2, c=3, d=4, e=5, g=6;\n     f(a,b); f(c,d); f(e,g);\n     f(a,c); f(a,g);\n     cout<<a<<endl;\n     return 0;\n}",
    "o": [
     "2",
     "3",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "針對下列結構變數處理，何者語法正確？struct {char d[10];}a,b,c;",
+   "q": "針對下列結構變數處理，何者語法正確？\nstruct {\n  char d[10];\n}a,b,c;",
    "o": [
     "a=b;",
     "a.d=b.d;",
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式後，產生的輸出為何？#include<stdio.h>int main(){int i;for(i= 0; i < 3; i++){switch(i){case 0: break;case 1: printf(\"1 \"); break; case 2: printf(\"2 \");case 3: printf(\"3 \");}printf(\"4\");}return 0;}",
+   "q": "執行下列 C 程式後，產生的輸出為何？\n#include<stdio.h>\nint main(){\n   int i;\n   for(i= 0; i < 3; i++){\n      switch(i){\n         case 0: break;\n         case 1: printf(\"1 \"); break;\n         case 2: printf(\"2 \");\n         case 3: printf(\"3 \");\n      }\n      printf(\"4\");\n   }\n   return 0;\n}",
    "o": [
     "1234",
     "41 42 43 4",
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ){int A[3][4]={1,2,3,4,5,6,7,8,9,10,11,12};int(*pp)[4]=(int(*)[4])A[1];int *p;p=*(pp+1)+1;cout<< *p <<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main( ){\n     int A[3][4]={1,2,3,4,5,6,7,8,9,10,11,12};\n     int(*pp)[4]=(int(*)[4])A[1];\n     int *p;\n     p=*(pp+1)+1;\n     cout<< *p <<endl;\n     return 0;\n}",
    "o": [
     "6",
     "8",

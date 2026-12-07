@@ -334,7 +334,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列輸出何者正確？int p = 1, *q = &p;p = ++*q;*q = ++p;Printf(\"%d %d\", p, *q++);",
+   "q": "下列輸出何者正確？\nint p = 1, *q = &p;\np = ++*q;\n*q = ++p;\nPrintf(\"%d %d\", p, *q++);",
    "o": [
     "2 1",
     "2 2",
@@ -348,7 +348,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "假設已經宣告變數\"x\"和變數\"next\"為整數型態，然後執行下列的 C 程式。若輸入的內容為\"2 1 0\"，則程式的執行結果為何？for(int x = 3; x !=0; x = next){scanf(\"%d\", &next);printf(\"%d:\", x);}",
+   "q": "假設已經宣告變數\"x\"和變數\"next\"為整數型態，然後執行下列的 C 程式。若輸入的內容為\"2 1 0\"，則程式的執行結果為何？\nfor(int x = 3; x !=0; x = next){\n     scanf(\"%d\", &next);\n     printf(\"%d:\", x);\n}",
    "o": [
     "2:",
     "3:",
@@ -362,7 +362,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "執行以下 C 程式，則螢幕輸出為何？#include <stdio.h>int main(){char degree='u';int salary=40000;switch (degree){case 'g': if (salary > 100000)printf(\"Excellent\");elseprintf(\"Good\");break;default: if (salary > 50000)printf(\"Satisfactory\");elseprintf(\"Normal\");}}",
+   "q": "執行以下 C 程式，則螢幕輸出為何？\n#include <stdio.h>\nint main(){\n     char degree='u';\n     int salary=40000;\n     switch (degree){\n         case 'g': if (salary > 100000)\n                        printf(\"Excellent\");\n                   else\n                        printf(\"Good\");\n                   break;\n         default: if (salary > 50000)\n                        printf(\"Satisfactory\");\n                   else\n                        printf(\"Normal\");\n     }\n}",
    "o": [
     "Excellent",
     "Good",
@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 Java 程式後，產生的輸出為何？public class BoolTest{public static void main(String [] args){int result = 0;Boolean b1 = new Boolean(\"True\"); Boolean b2 = new Boolean(\"TRUE\"); Boolean b3 = new Boolean(\"False\"); if(b1 == b2)result = 1;if(b1.equals(b2))result += 1;if(b2 != b3)result += 1;if(!b2.equals(b3))result += 1;System.out.println(result);}}",
+   "q": "執行下列 Java 程式後，產生的輸出為何？\npublic class BoolTest{\n   public static void main(String [] args){\n    int result = 0;\n     Boolean b1 = new Boolean(\"True\");\n     Boolean b2 = new Boolean(\"TRUE\");\n     Boolean b3 = new Boolean(\"False\");\n     if(b1 == b2)\n       result = 1;\n     if(b1.equals(b2))\n       result += 1;\n     if(b2 != b3)\n       result += 1;\n     if(!b2.equals(b3))\n       result += 1;\n     System.out.println(result);\n   }\n}",
    "o": [
     "0",
     "1",
@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "C 指令定義一個名稱為 EGA_colors 的列舉型態，下列何者正確？enum EGA_colors {BLACK, LT_GRAY = 7, ＿＿＿ DK_GRAY, WHITE = 15};",
+   "q": "C 指令定義一個名稱為 EGA_colors 的列舉型態，下列何者正確？\nenum EGA_colors {BLACK, LT_GRAY = 7, ＿＿＿ DK_GRAY, WHITE = 15};",
    "o": [
     "printf(\"%d\", BLACK); 會輸出 1",
     "printf(\"%d\", BLACK); 會輸出 6",
@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "考慮下列的 C 語言程式：#include <stdio.h>int main(void){int a;printf(\"%d\", a=strcmp(\"XYZ\", \"abc\")); return 0; }下列何者是這個程式的輸出結果？",
+   "q": "考慮下列的 C 語言程式：\n#include <stdio.h>\nint main(void){\n  int a;\n printf(\"%d\", a=strcmp(\"XYZ\", \"abc\"));\n  return 0; }\n下列何者是這個程式的輸出結果？",
    "o": [
     "編譯錯誤",
     "-1",
@@ -447,7 +447,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int f(int* m, int n){int tmp;tmp=*m; *m=n; n=tmp;}int main( ){int a=1, b=2, c=3, d=4, e=5, g=6;f(&a,b); f(&c,d); f(&e,g); f(&a,c); f(&a,d);cout<<a<<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint f(int* m, int n){\n   int tmp;\n   tmp=*m; *m=n; n=tmp;\n}\nint main( ){\n     int a=1, b=2, c=3, d=4, e=5, g=6;\n     f(&a,b); f(&c,d); f(&e,g);\n     f(&a,c); f(&a,d);\n     cout<<a<<endl;\n     return 0;\n}",
    "o": [
     "3",
     "4",

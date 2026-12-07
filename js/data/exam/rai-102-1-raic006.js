@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Waiter: Are you ready to order? Leo: Ahh…not yet.Waiter: OK. ＿＿＿ . Just call me when you are ready.",
+   "q": "Waiter: Are you ready to order?\nLeo: Ahh…not yet.\nWaiter: OK. ＿＿＿ . Just call me when you are ready.",
    "o": [
     "See you later",
     "Wait a minute",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Mike: May I speak with Lee? Lucy: I’m sorry. But he’s not in. ＿＿＿ Mike: This is Mike. I’ll call him later.",
+   "q": "Mike: May I speak with Lee?\nLucy: I’m sorry. But he’s not in. ＿＿＿\nMike: This is Mike. I’ll call him later.",
    "o": [
     "Do you have notes?",
     "Is he there?",
@@ -590,7 +590,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 英文書信通常在結尾敬語後署名。本信在「Sincerely」下方簽的是「Andrea Rodriguez」，所以她是寫信的人。\n❌ (A) 「Heidi Larson」出現在信首及稱呼中，是收信的獸醫。\n❌ (C) 「Rusty Silhacek」是作者的鄰居，也是診所的會計。\n❌ (D) 「Flagstaff」出現在診所地址中，是城市名，信末沒有這個署名。\n📚 出處：英文閱讀「從稱呼與署名辨認收信人和寄信人」",
-   "psg": "Dr. Heidi Larson Larson Veterinary Clinic 9179 Highbury Ave. Flagstaff, AZ 86001-3862 Dear Dr. Larson: Your accountant, Rusty Silhacek, is my neighbor. He mentioned that your office stays very busy, so I wondered if you could use some extra help. I would like to apply for a position as a part-time veterinary assistant. As far as animal care goes, I’m experienced in feeding, bathing, exercising, and cleaning up after small and large animals. I truly love animals and have always given them special attention and care. I would be available to help after school and on weekends. I would be happy to come in for an interview at your convenience. You can contact me any weekday after 3:00 p.m. at 523-4418. Thank you for considering my application. Sincerely, Andrea Rodriguez"
+   "psg": "Dr. Heidi Larson Larson Veterinary Clinic 9179 Highbury Ave.\nFlagstaff, AZ 86001-3862 Dear Dr. Larson:\nYour accountant, Rusty Silhacek, is my neighbor. He mentioned that your office stays very busy, so I wondered if you could use some extra help. I would like to apply for a position as a part-time veterinary assistant.\nAs far as animal care goes, I’m experienced in feeding, bathing, exercising, and cleaning up after small and large animals. I truly love animals and have always given them special attention and care. I would be available to help after school and on weekends.\nI would be happy to come in for an interview at your convenience. You can contact me any weekday after 3:00 p.m. at 523-4418. Thank you for considering my application.\nSincerely, Andrea Rodriguez"
   },
   {
    "n": 42,
@@ -605,7 +605,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 作者說「apply for a position as a part-time veterinary assistant」，表明她想應徵兼職獸醫助理。後文列出工作經驗並表示願意面試。\n❌ (A) 作者沒有描述病情或請求診療。\n❌ (B) 作者列舉照顧動物的經驗，是為了說明自己適任，沒有提供醫療建議。\n❌ (C) 鄰居是消息來源，信實際上寫給診所的獸醫。\n📚 出處：英文閱讀「從求職信的應徵職位辨認寫作目的」",
-   "psg": "Dr. Heidi Larson Larson Veterinary Clinic 9179 Highbury Ave. Flagstaff, AZ 86001-3862 Dear Dr. Larson: Your accountant, Rusty Silhacek, is my neighbor. He mentioned that your office stays very busy, so I wondered if you could use some extra help. I would like to apply for a position as a part-time veterinary assistant. As far as animal care goes, I’m experienced in feeding, bathing, exercising, and cleaning up after small and large animals. I truly love animals and have always given them special attention and care. I would be available to help after school and on weekends. I would be happy to come in for an interview at your convenience. You can contact me any weekday after 3:00 p.m. at 523-4418. Thank you for considering my application. Sincerely, Andrea Rodriguez"
+   "psg": "Dr. Heidi Larson Larson Veterinary Clinic 9179 Highbury Ave.\nFlagstaff, AZ 86001-3862 Dear Dr. Larson:\nYour accountant, Rusty Silhacek, is my neighbor. He mentioned that your office stays very busy, so I wondered if you could use some extra help. I would like to apply for a position as a part-time veterinary assistant.\nAs far as animal care goes, I’m experienced in feeding, bathing, exercising, and cleaning up after small and large animals. I truly love animals and have always given them special attention and care. I would be available to help after school and on weekends.\nI would be happy to come in for an interview at your convenience. You can contact me any weekday after 3:00 p.m. at 523-4418. Thank you for considering my application.\nSincerely, Andrea Rodriguez"
   },
   {
    "n": 43,
@@ -620,7 +620,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「animals」是動物。作者向獸醫診所應徵時，特別說明自己照料大小動物的經驗，可知獸醫照護的對象是動物。\n❌ (A) 「accountants」是會計人員，文中的會計只是提供診所的消息。\n❌ (B) 「assistants」是助理，是協助獸醫工作的角色。\n❌ (D) 「women」指女性，與文中描述的動物照護工作不符。\n📚 出處：英文閱讀「從動物照護語境判斷職業詞義」",
-   "psg": "Dr. Heidi Larson Larson Veterinary Clinic 9179 Highbury Ave. Flagstaff, AZ 86001-3862 Dear Dr. Larson: Your accountant, Rusty Silhacek, is my neighbor. He mentioned that your office stays very busy, so I wondered if you could use some extra help. I would like to apply for a position as a part-time veterinary assistant. As far as animal care goes, I’m experienced in feeding, bathing, exercising, and cleaning up after small and large animals. I truly love animals and have always given them special attention and care. I would be available to help after school and on weekends. I would be happy to come in for an interview at your convenience. You can contact me any weekday after 3:00 p.m. at 523-4418. Thank you for considering my application. Sincerely, Andrea Rodriguez"
+   "psg": "Dr. Heidi Larson Larson Veterinary Clinic 9179 Highbury Ave.\nFlagstaff, AZ 86001-3862 Dear Dr. Larson:\nYour accountant, Rusty Silhacek, is my neighbor. He mentioned that your office stays very busy, so I wondered if you could use some extra help. I would like to apply for a position as a part-time veterinary assistant.\nAs far as animal care goes, I’m experienced in feeding, bathing, exercising, and cleaning up after small and large animals. I truly love animals and have always given them special attention and care. I would be available to help after school and on weekends.\nI would be happy to come in for an interview at your convenience. You can contact me any weekday after 3:00 p.m. at 523-4418. Thank you for considering my application.\nSincerely, Andrea Rodriguez"
   },
   {
    "n": 44,
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 作者說「I’m experienced in feeding, bathing, exercising」，列出餵食、洗澡及帶動物運動等經驗，支持她擅長照顧動物。\n❌ (A) 信中稱為醫師的是收信人，作者應徵的是助理。\n❌ (B) 會計是作者的鄰居，作者沒有說自己從事會計工作。\n❌ (C) 作者表示願意配合對方方便的時間面試，與「無法面試」相反。\n📚 出處：英文閱讀「依求職信細節辨識作者經驗」",
-   "psg": "Dr. Heidi Larson Larson Veterinary Clinic 9179 Highbury Ave. Flagstaff, AZ 86001-3862 Dear Dr. Larson: Your accountant, Rusty Silhacek, is my neighbor. He mentioned that your office stays very busy, so I wondered if you could use some extra help. I would like to apply for a position as a part-time veterinary assistant. As far as animal care goes, I’m experienced in feeding, bathing, exercising, and cleaning up after small and large animals. I truly love animals and have always given them special attention and care. I would be available to help after school and on weekends. I would be happy to come in for an interview at your convenience. You can contact me any weekday after 3:00 p.m. at 523-4418. Thank you for considering my application. Sincerely, Andrea Rodriguez"
+   "psg": "Dr. Heidi Larson Larson Veterinary Clinic 9179 Highbury Ave.\nFlagstaff, AZ 86001-3862 Dear Dr. Larson:\nYour accountant, Rusty Silhacek, is my neighbor. He mentioned that your office stays very busy, so I wondered if you could use some extra help. I would like to apply for a position as a part-time veterinary assistant.\nAs far as animal care goes, I’m experienced in feeding, bathing, exercising, and cleaning up after small and large animals. I truly love animals and have always given them special attention and care. I would be available to help after school and on weekends.\nI would be happy to come in for an interview at your convenience. You can contact me any weekday after 3:00 p.m. at 523-4418. Thank you for considering my application.\nSincerely, Andrea Rodriguez"
   },
   {
    "n": 45,
@@ -650,7 +650,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic006'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「any weekday after 3:00 p.m.」表示週一至週五下午三點以後。週一下午四點同時符合星期與時間兩項條件。\n❌ (B) 週四是平日，但上午八點早於指定時段。\n❌ (C) 週日下午五點雖在三點以後，星期日卻屬週末。\n❌ (D) 週三是平日，但下午兩點比可聯絡時間早。\n📚 出處：英文閱讀「辨識星期與時間的雙重條件」",
-   "psg": "Dr. Heidi Larson Larson Veterinary Clinic 9179 Highbury Ave. Flagstaff, AZ 86001-3862 Dear Dr. Larson: Your accountant, Rusty Silhacek, is my neighbor. He mentioned that your office stays very busy, so I wondered if you could use some extra help. I would like to apply for a position as a part-time veterinary assistant. As far as animal care goes, I’m experienced in feeding, bathing, exercising, and cleaning up after small and large animals. I truly love animals and have always given them special attention and care. I would be available to help after school and on weekends. I would be happy to come in for an interview at your convenience. You can contact me any weekday after 3:00 p.m. at 523-4418. Thank you for considering my application. Sincerely, Andrea Rodriguez"
+   "psg": "Dr. Heidi Larson Larson Veterinary Clinic 9179 Highbury Ave.\nFlagstaff, AZ 86001-3862 Dear Dr. Larson:\nYour accountant, Rusty Silhacek, is my neighbor. He mentioned that your office stays very busy, so I wondered if you could use some extra help. I would like to apply for a position as a part-time veterinary assistant.\nAs far as animal care goes, I’m experienced in feeding, bathing, exercising, and cleaning up after small and large animals. I truly love animals and have always given them special attention and care. I would be available to help after school and on weekends.\nI would be happy to come in for an interview at your convenience. You can contact me any weekday after 3:00 p.m. at 523-4418. Thank you for considering my application.\nSincerely, Andrea Rodriguez"
   },
   {
    "n": 46,

@@ -512,7 +512,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusc016'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Kevin: Whose jacket is this? Is it yours? Alice: No. It isn't mine. I think it's Mom's. Kevin: Gee, I don't think so. ＿＿＿ Alice: I'll ask her.",
+   "q": "Kevin: Whose jacket is this? Is it yours?\nAlice: No. It isn't mine. I think it's Mom's.\nKevin: Gee, I don't think so. ＿＿＿\nAlice: I'll ask her.",
    "o": [
     "She is larger.",
     "Hers is smaller.",

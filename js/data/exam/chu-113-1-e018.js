@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['chu-113-1-e018'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言敘述片段執行結果為何？int q=30,a,b,c,d;a= (q>30 && q<40);b= (q>= 30 || q<80);c= (q>90 || q<=20);d =!q;printf(\"%d%d%d%d\",a,b,c,d); return 0;",
+   "q": "下列 C 語言敘述片段執行結果為何？\nint q=30,a,b,c,d;\na= (q>30 && q<40);\nb= (q>= 30 || q<80);\nc= (q>90 || q<=20);\nd =!q;\nprintf(\"%d%d%d%d\",a,b,c,d);\n    return 0;",
    "o": [
     "0101",
     "0100",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['chu-113-1-e018'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "現有一 C 語言函數 Fun 如下所示，如輸入陣列 a[]= {8,6,4,1,3,5}及 n=6，執行後 a[]陣列為下列何者？Fun(int a[],int n){int i, j,t;for(i = n-1; i > 0; i--)for(j = 0; j < i; j++)if (a[j] < a[j+1]){t = a[j]; a[j] = a[j+1]; a[j+1] = t;}}",
+   "q": "現有一 C 語言函數 Fun 如下所示，如輸入陣列 a[]= {8,6,4,1,3,5}及 n=6，執行後 a[]陣列為下列何者？\nFun(int a[],int n){\nint i, j,t;\nfor(i = n-1; i > 0; i--)\n for(j = 0; j < i; j++)\n  if (a[j] < a[j+1]){\n    t = a[j]; a[j] = a[j+1]; a[j+1] = t;\n}}",
    "o": [
     "{1,3,4,5,6,8}",
     "{8,6,5,4,3,1}",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['chu-113-1-e018'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言敘述片段執行結果為何？struct iptr{int *p1;int *p2;};int main (int argc, char *argv[]){struct iptr newptr;int a=1,b;newptr.p1=&a;newptr.p2=&b;*newptr.p2=2;printf(\"%d,%d,%d,%d\",a,b,*newptr.p1,*newptr.p2);return 0; }",
+   "q": "下列 C 語言敘述片段執行結果為何？\nstruct iptr\n{\n     int *p1;\n     int *p2;\n};\nint main (int argc, char *argv[]){\nstruct iptr newptr;\nint a=1,b;\nnewptr.p1=&a;\nnewptr.p2=&b;\n*newptr.p2=2;\nprintf(\"%d,%d,%d,%d\",a,b,*newptr.p1,*newptr.p2);\nreturn 0; }",
    "o": [
     "1,2,0,0",
     "1,0,0,2",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['chu-113-1-e018'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "現有一個雇員（Employee）的資料表具有雇員帳號（Employee_ID）、雇員姓名（Employee_Name）及績效奬金（Performance_Bonus）等欄位，現資料表中有 500 筆雇員的記錄，其中有 100 筆記錄的績效奬金為空值（null），其餘均為 10000 的數值，如現有一個 SQL 敘述如下，請問執行的回傳值為？SELECT COUNT (*),COUNT (Performance_Bonus) FROM Employee",
+   "q": "現有一個雇員（Employee）的資料表具有雇員帳號（Employee_ID）、雇員姓名（Employee_Name）及績效奬金（Performance_Bonus）等欄位，現資料表中有 500 筆雇員的記錄，其中有 100 筆記錄的績效奬金為空值（null），其餘均為 10000 的數值，如現有一個 SQL 敘述如下，請問執行的回傳值為？\nSELECT COUNT (*),COUNT (Performance_Bonus) FROM Employee",
    "o": [
     "500 及 500",
     "400 及 100",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['chu-113-1-e018'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "以 C 語言撰寫的程式碼共三層 for 迴圈，留意變數 i, j, k 控制每層迴圈的執行次數，請問整個程式碼執行完一遍，最內層的 cout 指令將會執行幾次？for (i = 1; i <= n; i++)for (j = 1; j <= i; j++)for (k = 1; k <= 20; k++)cout << “~~ Good Luck ~~” << endl;",
+   "q": "以 C 語言撰寫的程式碼共三層 for 迴圈，留意變數 i, j, k 控制每層迴圈的執行次數，請問整個程式碼執行完一遍，最內層的 cout 指令將會執行幾次？\nfor (i = 1; i <= n; i++)\n  for (j = 1; j <= i; j++)\n     for (k = 1; k <= 20; k++)\n       cout << “~~ Good Luck ~~” << endl;",
    "o": [
     "n*10",
     "(n+1)*n*5",

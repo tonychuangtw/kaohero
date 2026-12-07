@@ -755,7 +755,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "65 歲男性病人預安排心臟手術，術前凝血功能檢驗結果如下（括弧內為參考值），則最可能的解釋為何？PT：12.3 秒（10.5～14.0 秒）APTT：50.0 秒（22.0～34.0 秒）Thrombin time：22 秒（13～15 秒）Reptilase time：14 秒（13～15 秒）",
+   "q": "65 歲男性病人預安排心臟手術，術前凝血功能檢驗結果如下（括弧內為參考值），則最可能的解釋為何？PT：12.3 秒（10.5～14.0 秒）\nAPTT：50.0 秒（22.0～34.0 秒）\nThrombin time：22 秒（13～15 秒）\nReptilase time：14 秒（13～15 秒）",
    "o": [
     "病人體內有 acquired factor VIII inhibitor",
     "病人使用傳統之肝素（unfractionated heparin）",
@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "一對夫妻生有一兒一女，其血型測試結果如下：父：Anti-A: 4+；Anti-B: 4+；A cells: 0；B cells: 0。母：Anti-A: 0；Anti-B: 4+；A cells: 4+；Bcells: 0。其女兒的血型較不可能是下列何者？",
+   "q": "一對夫妻生有一兒一女，其血型測試結果如下：\n父：Anti-A: 4+；Anti-B: 4+；A cells: 0；B cells: 0。母：Anti-A: 0；Anti-B: 4+；A cells: 4+；Bcells: 0。\n其女兒的血型較不可能是下列何者？",
    "o": [
     "A",
     "B",

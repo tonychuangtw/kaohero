@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式的執行結果為何？#include<stdio.h>int b = 100;int A(int c){int a = 10;return a + b + c;}int main(){int a = 30, b = 60;printf(\"output = %d\\n\", A(20));return 0;}",
+   "q": "下列 C 語言程式的執行結果為何？\n#include<stdio.h>\nint b = 100;\nint A(int c)\n{\n    int a = 10;\n    return a + b + c;\n}\nint main()\n{\n    int a = 30, b = 60;\n    printf(\"output = %d\\n\", A(20));\n   return 0;\n}",
    "o": [
     "output = 90",
     "output = 110",
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 遞迴函式若傳入整數 10，則輸出為何？void fn(int n){if(n==0)return;else{fn(n/2);printf(\"%d\", n%2);}}",
+   "q": "執行下列 C 遞迴函式若傳入整數 10，則輸出為何？\nvoid fn(int n)\n{\n if(n==0)\n  return;\n else\n {\n  fn(n/2);\n  printf(\"%d\", n%2);\n }\n}",
    "o": [
     "10",
     "101",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "考慮下列 C 語言結構變數（Structure variable）的宣告：struct member {int id;char name[20];int age;char gender;};struct member bill;下列何者設定句錯誤？",
+   "q": "考慮下列 C 語言結構變數（Structure variable）的宣告：\nstruct member {\n  int id;\n  char name[20];\n  int age;\n  char gender;\n};\nstruct member bill;\n下列何者設定句錯誤？",
    "o": [
     "bill.id = -999;",
     "bill.name= 'A';",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int f(int m, int n){return (m>n)?(m-n):(m+n);}int main() {cout << f(f(3, 4), f(6, 5)) << endl; return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint f(int m, int n){\nreturn (m>n)?(m-n):(m+n);\n}\nint main() {\n     cout << f(f(3, 4), f(6, 5)) << endl;\n     return 0;\n}",
    "o": [
     "3",
     "6",
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "呼叫下列 C 函式，若傳入兩字串 \"abcd\" 與 \"babc\"，將會在螢幕上輸出那兩個字母？int f(char *s, char *t){char *p1,*p2;for (p1 = s; *p1; p1++){for (p2 = t; *p2; p2++)if (*p1 == *p2) break;if (*p2 == '\\0') break;}printf(\"%c %c\", *p1, *s); return p1－s;}",
+   "q": "呼叫下列 C 函式，若傳入兩字串 \"abcd\" 與 \"babc\"，將會在螢幕上輸出那兩個字母？\nint f(char *s, char *t)\n{\n char *p1,*p2;\n for (p1 = s; *p1; p1++)\n {\n   for (p2 = t; *p2; p2++)\n     if (*p1 == *p2) break;\n   if (*p2 == '\\0') break;\n }\n printf(\"%c %c\", *p1, *s);\n return p1－s;\n}",
    "o": [
     "'a' 與 'b'",
     "'b' 與 'c'",
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言中的字串變數char str[] = \"abc\";下列那個指令的執行結果，與其他指令不同？",
+   "q": "下列 C 語言中的字串變數char str[] = \"abc\";\n下列那個指令的執行結果，與其他指令不同？",
    "o": [
     "*str = 0; puts(str);",
     "str[0] = '\\0'; puts(str);",
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式，輸出結果為何？#include <stdio.h>int i = 2, j = 1;void sub(int *m, int *n) {*m = i + *n;*n = j + *m;printf(\"(%d, %d)\", *m, *n); printf(\"(%d, %d)\", i++, j++);}int main(void) {sub(&i, &j);printf(\"(%d, %d)\", i, j); return 0;}",
+   "q": "執行下列 C 程式，輸出結果為何？\n#include <stdio.h>\nint i = 2, j = 1;\nvoid sub(int *m, int *n) {\n  *m = i + *n;\n  *n = j + *m;\n  printf(\"(%d, %d)\", *m, *n);\n  printf(\"(%d, %d)\", i++, j++);\n}\nint main(void) {\n  sub(&i, &j);\n  printf(\"(%d, %d)\", i, j);\n  return 0;\n}",
    "o": [
     "(2, 4) (2, 4) (3, 5)",
     "(3, 4) (3, 4) (4, 5)",
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "有一簡短 C 程式如下：#include <stdio.h>int main() {int A[] = {1, 2, 3, 4, 5, 6, 7};int i, sum = 0;for(i = 1; i < 5; i++) sum = sum + A[i];printf(\"%d, %d\", sum, A[i]);return 0;}其執行結果為何？",
+   "q": "有一簡短 C 程式如下：\n#include <stdio.h>\nint main() {\n  int A[] = {1, 2, 3, 4, 5, 6, 7};\n  int i, sum = 0;\n  for(i = 1; i < 5; i++) sum = sum + A[i];\n  printf(\"%d, %d\", sum, A[i]);\n  return 0;\n}\n其執行結果為何？",
    "o": [
     "14, 6",
     "14, 7",

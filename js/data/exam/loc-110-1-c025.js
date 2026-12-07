@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['loc-110-1-c025'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "《中文主題詞表》依條目結構敘述，下列何者錯誤？出版品預行編目 023.4（023.4）Cataloging in Publication不用 CIP在版編目預行編目",
+   "q": "《中文主題詞表》依條目結構敘述，下列何者錯誤？\n出版品預行編目 023.4（023.4）\nCataloging in Publication\n不用 CIP\n在版編目\n預行編目",
    "o": [
     "出版品預行編目是正式主題詞",
     "Cataloging in Publication 是同義詞",

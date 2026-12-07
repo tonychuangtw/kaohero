@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "A: Allô! Eric, tu es où ?B: Je suis au comptoir de la compagnie aérienne. Je pars pour la Belgique. ＿＿＿ vérifiemon billet.",
+   "q": "A: Allô! Eric, tu es où ?\nB: Je suis au comptoir de la compagnie aérienne. Je pars pour la Belgique. ＿＿＿ vérifiemon billet.",
    "o": [
     "Le comptable",
     "Le passager",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Serveur: ＿＿＿ vous prenez comme boisson? Client: Je voudrais un café au lait, s’il vous plaît.",
+   "q": "Serveur: ＿＿＿ vous prenez comme boisson?\nClient: Je voudrais un café au lait, s’il vous plaît.",
    "o": [
     "Qu’est-ce qui",
     "Qu’est-ce que",
@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A: Tu as demandé une brochure sur l’Andalousie à l’agent de l’acceuil de l’office du tourisme ?B: Oui, je ＿＿＿ ai demandé une hier après mon travail.",
+   "q": "A: Tu as demandé une brochure sur l’Andalousie à l’agent de l’acceuil de l’office du tourisme ?\nB: Oui, je ＿＿＿ ai demandé une hier après mon travail.",
    "o": [
     "lui l’",
     "la lui",
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Voyageuse: Pouvez-vous m’indiquer ＿＿＿ aller à la gare? Agent de l’accueil: C’est facile, prenez la première rue à gauche et continuez tout droit.",
+   "q": "Voyageuse: Pouvez-vous m’indiquer ＿＿＿ aller à la gare?\nAgent de l’accueil: C’est facile, prenez la première rue à gauche et continuez tout droit.",
    "o": [
     "où",
     "quand",
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A: Où est mon portefeuille? Je ne le trouve plus. B: Tu dois aller au commissariat pour ＿＿＿ le vol.",
+   "q": "A: Où est mon portefeuille? Je ne le trouve plus.\nB: Tu dois aller au commissariat pour ＿＿＿ le vol.",
    "o": [
     "discuter",
     "faire",
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Cliente: Est-ce que je peux essayer cette jupe, s’il vous plaît? La vendeuse: Oui, madame, ＿＿＿ d’essayage sont au fond.",
+   "q": "Cliente: Est-ce que je peux essayer cette jupe, s’il vous plaît?\nLa vendeuse: Oui, madame, ＿＿＿ d’essayage sont au fond.",
    "o": [
     "les chambres",
     "les toilettes",
@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Client: Où est-ce que je peux trouver un rasoir électrique ?Vendeuse: ＿＿＿ , monsieur. C’est au deuxième étage, à gauche en sortant de l’escalator.",
+   "q": "Client: Où est-ce que je peux trouver un rasoir électrique ?\nVendeuse: ＿＿＿ , monsieur. C’est au deuxième étage, à gauche en sortant de l’escalator.",
    "o": [
     "Au rayon parfumerie",
     "Au rayon vêtements",
@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Client: Monsieur, je viens ＿＿＿ l’avion pour Amsterdam! Est-ce que vous pouvez me mettre sur un autre vol? Vendeur: Oui, mais vos billets ne sont pas remboursables.",
+   "q": "Client: Monsieur, je viens ＿＿＿ l’avion pour Amsterdam! Est-ce que vous pouvez me mettre sur un autre vol?\nVendeur: Oui, mais vos billets ne sont pas remboursables.",
    "o": [
     "de prendre",
     "de faire",
@@ -776,7 +776,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ un rhume en attendant le bus dans le froid. B: Va chercher de l’aspirine à la pharmacie.",
+   "q": "A: ＿＿＿ un rhume en attendant le bus dans le froid.\nB: Va chercher de l’aspirine à la pharmacie.",
    "o": [
     "Tu as eu",
     "Tu as été",
@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Patient: Docteur, j’ai mal à la tête et à la gorge. Docteur: ＿＿＿ ?Patient: Oui, 39.2℃.",
+   "q": "Patient: Docteur, j’ai mal à la tête et à la gorge.\nDocteur: ＿＿＿ ?\nPatient: Oui, 39.2℃.",
    "o": [
     "Vous toussez",
     "Vous avez de la fièvre",
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "L’hôtesse: Bonjour, puis-je avoir votre passeport et votre billet d’avion, s’il vousplaît?Le voyageur: Oui, bien sûr. ＿＿＿ voilà.",
+   "q": "L’hôtesse: Bonjour, puis-je avoir votre passeport et votre billet d’avion, s’il vousplaît?\nLe voyageur: Oui, bien sûr. ＿＿＿ voilà.",
    "o": [
     "Nous",
     "Vous",
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
     "la saison"
    ],
    "a": 3,
-   "psg": "C’est souvent autour d’un repas qu’on invite des amis : un repas chaud, parfois un buffet froid. Selon l’âge, le milieu social, la région, on reçoit ses invités de manière un peu différente, mais il y des habitudes, assez générales, qui étonnent parfois les étrangers. Même lorsqu’il s’agit d’une invitation simple, chez soi, on prépare un vrai repas cuisiné. Il semblerait anormal d’offrir pour dîner, à ses amis, des pizzas achetées au coin de la rue. Pour les plus jeunes, inviter des amis (faire la fête) veut aussi dire écouter de la musique et danser. Il est habituel de ne pas arriver juste à l’heure dite, pour laisser aux hôtes le temps de finir les préparatifs. Avec les premiers arrivés, on prend l’apéritif. Il est considéré comme normal d’arriver un quart d’heure ou une demi-heure après l’heure indiquée, mais on n’arrive pas à un dîner avec une heure de retard! Et on ne s’en va pas dès que le repas est terminé, puisque l’essentiel est d’être ensemble pour bavarder. Depuis quelques décennies, les rapports entre les gens sont devenus moins formels. En général, pour se dire bonjour, quand ils sont amis ou parents, les hommes et les femmes s’embrassent, les femmes entre elles s’embrassent aussi et les hommes entre eux se serrent la main. On embrasse également les enfants. Les invités n’arrivent pas «les mains vides». Les cadeaux apportés varient selon l’âge, le milieu social, selon qu’on est en ville ou à la campagne : fromage et vin pour compléter le repas chez les plus jeunes, vin, gâteau, bouquet de fleurs pour les repas entre adultes, livre ou disque dans certains milieux et parfois petits cadeaux pour les enfants (qui partageront rarement le repas des adultes).",
+   "psg": "C’est souvent autour d’un repas qu’on invite des amis : un repas chaud, parfois un buffet froid. Selon l’âge, le milieu social, la région, on reçoit ses invités de manière un peu différente, mais il y des habitudes, assez générales, qui étonnent parfois les étrangers. Même lorsqu’il s’agit d’une invitation simple, chez soi, on prépare un vrai repas cuisiné. Il semblerait anormal d’offrir pour dîner, à ses amis, des pizzas achetées au coin de la rue. Pour les plus jeunes, inviter des amis (faire la fête) veut aussi dire écouter de la musique et danser.\nIl est habituel de ne pas arriver juste à l’heure dite, pour laisser aux hôtes le temps de finir les préparatifs. Avec les premiers arrivés, on prend l’apéritif. Il est considéré comme normal d’arriver un quart d’heure ou une demi-heure après l’heure indiquée, mais on n’arrive pas à un dîner avec une heure de retard! Et on ne s’en va pas dès que le repas est terminé, puisque l’essentiel est d’être ensemble pour bavarder.\nDepuis quelques décennies, les rapports entre les gens sont devenus moins formels. En général, pour se dire bonjour, quand ils sont amis ou parents, les hommes et les femmes s’embrassent, les femmes entre elles s’embrassent aussi et les hommes entre eux se serrent la main. On embrasse également les enfants.\nLes invités n’arrivent pas «les mains vides». Les cadeaux apportés varient selon l’âge, le milieu social, selon qu’on est en ville ou à la campagne : fromage et vin pour compléter le repas chez les plus jeunes, vin, gâteau, bouquet de fleurs pour les repas entre adultes, livre ou disque dans certains milieux et parfois petits cadeaux pour les enfants (qui partageront rarement le repas des adultes).",
    "exp": "✅ (D) 文中說「Selon l'âge, le milieu social, la région, on reçoit ses invités de manière un peu différente」，招待客人的方式因年齡、社會階層、地區而不同，完全沒有提到季節（la saison），所以季節不是影響因素。\n❌ (A) 文中明列「l'âge」（年齡）是造成招待方式不同的因素之一。\n❌ (B) 文中明列「le milieu social」（社會階層）是因素之一。\n❌ (C) 文中明列「la région」（地區）是因素之一。\n📚 出處：法語閱讀測驗（法國人的待客習慣：On reçoit ses invités selon l'âge, le milieu social, la région）"
   },
   {
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
     "un adulte et un enfant"
    ],
    "a": 0,
-   "psg": "C’est souvent autour d’un repas qu’on invite des amis : un repas chaud, parfois un buffet froid. Selon l’âge, le milieu social, la région, on reçoit ses invités de manière un peu différente, mais il y des habitudes, assez générales, qui étonnent parfois les étrangers. Même lorsqu’il s’agit d’une invitation simple, chez soi, on prépare un vrai repas cuisiné. Il semblerait anormal d’offrir pour dîner, à ses amis, des pizzas achetées au coin de la rue. Pour les plus jeunes, inviter des amis (faire la fête) veut aussi dire écouter de la musique et danser. Il est habituel de ne pas arriver juste à l’heure dite, pour laisser aux hôtes le temps de finir les préparatifs. Avec les premiers arrivés, on prend l’apéritif. Il est considéré comme normal d’arriver un quart d’heure ou une demi-heure après l’heure indiquée, mais on n’arrive pas à un dîner avec une heure de retard! Et on ne s’en va pas dès que le repas est terminé, puisque l’essentiel est d’être ensemble pour bavarder. Depuis quelques décennies, les rapports entre les gens sont devenus moins formels. En général, pour se dire bonjour, quand ils sont amis ou parents, les hommes et les femmes s’embrassent, les femmes entre elles s’embrassent aussi et les hommes entre eux se serrent la main. On embrasse également les enfants. Les invités n’arrivent pas «les mains vides». Les cadeaux apportés varient selon l’âge, le milieu social, selon qu’on est en ville ou à la campagne : fromage et vin pour compléter le repas chez les plus jeunes, vin, gâteau, bouquet de fleurs pour les repas entre adultes, livre ou disque dans certains milieux et parfois petits cadeaux pour les enfants (qui partageront rarement le repas des adultes).",
+   "psg": "C’est souvent autour d’un repas qu’on invite des amis : un repas chaud, parfois un buffet froid. Selon l’âge, le milieu social, la région, on reçoit ses invités de manière un peu différente, mais il y des habitudes, assez générales, qui étonnent parfois les étrangers. Même lorsqu’il s’agit d’une invitation simple, chez soi, on prépare un vrai repas cuisiné. Il semblerait anormal d’offrir pour dîner, à ses amis, des pizzas achetées au coin de la rue. Pour les plus jeunes, inviter des amis (faire la fête) veut aussi dire écouter de la musique et danser.\nIl est habituel de ne pas arriver juste à l’heure dite, pour laisser aux hôtes le temps de finir les préparatifs. Avec les premiers arrivés, on prend l’apéritif. Il est considéré comme normal d’arriver un quart d’heure ou une demi-heure après l’heure indiquée, mais on n’arrive pas à un dîner avec une heure de retard! Et on ne s’en va pas dès que le repas est terminé, puisque l’essentiel est d’être ensemble pour bavarder.\nDepuis quelques décennies, les rapports entre les gens sont devenus moins formels. En général, pour se dire bonjour, quand ils sont amis ou parents, les hommes et les femmes s’embrassent, les femmes entre elles s’embrassent aussi et les hommes entre eux se serrent la main. On embrasse également les enfants.\nLes invités n’arrivent pas «les mains vides». Les cadeaux apportés varient selon l’âge, le milieu social, selon qu’on est en ville ou à la campagne : fromage et vin pour compléter le repas chez les plus jeunes, vin, gâteau, bouquet de fleurs pour les repas entre adultes, livre ou disque dans certains milieux et parfois petits cadeaux pour les enfants (qui partageront rarement le repas des adultes).",
    "exp": "✅ (A) 文中說朋友或親戚之間，男女互相親吻、女性之間也親吻，但「les hommes entre eux se serrent la main」（男性之間是握手），所以見面貼臉頰（la bise）不會發生在兩個男人之間。\n❌ (B) 文中說「les femmes entre elles s'embrassent aussi」，兩位女性之間會行貼面禮。\n❌ (C) 文中說「les hommes et les femmes s'embrassent」，男女之間會行貼面禮。\n❌ (D) 文中說「On embrasse également les enfants」，大人也會親吻小孩。\n📚 出處：法語閱讀測驗（法國見面禮儀：la bise 與 se serrer la main）"
   },
   {
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
     "Une bouteille de vin"
    ],
    "a": 2,
-   "psg": "C’est souvent autour d’un repas qu’on invite des amis : un repas chaud, parfois un buffet froid. Selon l’âge, le milieu social, la région, on reçoit ses invités de manière un peu différente, mais il y des habitudes, assez générales, qui étonnent parfois les étrangers. Même lorsqu’il s’agit d’une invitation simple, chez soi, on prépare un vrai repas cuisiné. Il semblerait anormal d’offrir pour dîner, à ses amis, des pizzas achetées au coin de la rue. Pour les plus jeunes, inviter des amis (faire la fête) veut aussi dire écouter de la musique et danser. Il est habituel de ne pas arriver juste à l’heure dite, pour laisser aux hôtes le temps de finir les préparatifs. Avec les premiers arrivés, on prend l’apéritif. Il est considéré comme normal d’arriver un quart d’heure ou une demi-heure après l’heure indiquée, mais on n’arrive pas à un dîner avec une heure de retard! Et on ne s’en va pas dès que le repas est terminé, puisque l’essentiel est d’être ensemble pour bavarder. Depuis quelques décennies, les rapports entre les gens sont devenus moins formels. En général, pour se dire bonjour, quand ils sont amis ou parents, les hommes et les femmes s’embrassent, les femmes entre elles s’embrassent aussi et les hommes entre eux se serrent la main. On embrasse également les enfants. Les invités n’arrivent pas «les mains vides». Les cadeaux apportés varient selon l’âge, le milieu social, selon qu’on est en ville ou à la campagne : fromage et vin pour compléter le repas chez les plus jeunes, vin, gâteau, bouquet de fleurs pour les repas entre adultes, livre ou disque dans certains milieux et parfois petits cadeaux pour les enfants (qui partageront rarement le repas des adultes).",
+   "psg": "C’est souvent autour d’un repas qu’on invite des amis : un repas chaud, parfois un buffet froid. Selon l’âge, le milieu social, la région, on reçoit ses invités de manière un peu différente, mais il y des habitudes, assez générales, qui étonnent parfois les étrangers. Même lorsqu’il s’agit d’une invitation simple, chez soi, on prépare un vrai repas cuisiné. Il semblerait anormal d’offrir pour dîner, à ses amis, des pizzas achetées au coin de la rue. Pour les plus jeunes, inviter des amis (faire la fête) veut aussi dire écouter de la musique et danser.\nIl est habituel de ne pas arriver juste à l’heure dite, pour laisser aux hôtes le temps de finir les préparatifs. Avec les premiers arrivés, on prend l’apéritif. Il est considéré comme normal d’arriver un quart d’heure ou une demi-heure après l’heure indiquée, mais on n’arrive pas à un dîner avec une heure de retard! Et on ne s’en va pas dès que le repas est terminé, puisque l’essentiel est d’être ensemble pour bavarder.\nDepuis quelques décennies, les rapports entre les gens sont devenus moins formels. En général, pour se dire bonjour, quand ils sont amis ou parents, les hommes et les femmes s’embrassent, les femmes entre elles s’embrassent aussi et les hommes entre eux se serrent la main. On embrasse également les enfants.\nLes invités n’arrivent pas «les mains vides». Les cadeaux apportés varient selon l’âge, le milieu social, selon qu’on est en ville ou à la campagne : fromage et vin pour compléter le repas chez les plus jeunes, vin, gâteau, bouquet de fleurs pour les repas entre adultes, livre ou disque dans certains milieux et parfois petits cadeaux pour les enfants (qui partageront rarement le repas des adultes).",
    "exp": "✅ (C) 文中列舉受邀晚餐時常帶的禮物：起司、葡萄酒、蛋糕、花束、書或唱片、給小孩的小禮物，並未提到「un panier de fruits」（一籃水果），因此依本文它不是合宜的伴手禮。\n❌ (A) 文中提到某些圈子會帶「livre ou disque」（書或唱片），書是合宜的禮物。\n❌ (B) 文中提到成人聚餐會帶「bouquet de fleurs」（花束）。\n❌ (D) 文中提到「vin」（葡萄酒）無論年輕人或成人聚餐都常帶。\n📚 出處：法語閱讀測驗（法國作客禮儀：ne pas arriver les mains vides 的伴手禮種類）"
   },
   {
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
     "Normalement on peut acheter des pizzas au coin pour régaler ses invités."
    ],
    "a": 2,
-   "psg": "C’est souvent autour d’un repas qu’on invite des amis : un repas chaud, parfois un buffet froid. Selon l’âge, le milieu social, la région, on reçoit ses invités de manière un peu différente, mais il y des habitudes, assez générales, qui étonnent parfois les étrangers. Même lorsqu’il s’agit d’une invitation simple, chez soi, on prépare un vrai repas cuisiné. Il semblerait anormal d’offrir pour dîner, à ses amis, des pizzas achetées au coin de la rue. Pour les plus jeunes, inviter des amis (faire la fête) veut aussi dire écouter de la musique et danser. Il est habituel de ne pas arriver juste à l’heure dite, pour laisser aux hôtes le temps de finir les préparatifs. Avec les premiers arrivés, on prend l’apéritif. Il est considéré comme normal d’arriver un quart d’heure ou une demi-heure après l’heure indiquée, mais on n’arrive pas à un dîner avec une heure de retard! Et on ne s’en va pas dès que le repas est terminé, puisque l’essentiel est d’être ensemble pour bavarder. Depuis quelques décennies, les rapports entre les gens sont devenus moins formels. En général, pour se dire bonjour, quand ils sont amis ou parents, les hommes et les femmes s’embrassent, les femmes entre elles s’embrassent aussi et les hommes entre eux se serrent la main. On embrasse également les enfants. Les invités n’arrivent pas «les mains vides». Les cadeaux apportés varient selon l’âge, le milieu social, selon qu’on est en ville ou à la campagne : fromage et vin pour compléter le repas chez les plus jeunes, vin, gâteau, bouquet de fleurs pour les repas entre adultes, livre ou disque dans certains milieux et parfois petits cadeaux pour les enfants (qui partageront rarement le repas des adultes).",
+   "psg": "C’est souvent autour d’un repas qu’on invite des amis : un repas chaud, parfois un buffet froid. Selon l’âge, le milieu social, la région, on reçoit ses invités de manière un peu différente, mais il y des habitudes, assez générales, qui étonnent parfois les étrangers. Même lorsqu’il s’agit d’une invitation simple, chez soi, on prépare un vrai repas cuisiné. Il semblerait anormal d’offrir pour dîner, à ses amis, des pizzas achetées au coin de la rue. Pour les plus jeunes, inviter des amis (faire la fête) veut aussi dire écouter de la musique et danser.\nIl est habituel de ne pas arriver juste à l’heure dite, pour laisser aux hôtes le temps de finir les préparatifs. Avec les premiers arrivés, on prend l’apéritif. Il est considéré comme normal d’arriver un quart d’heure ou une demi-heure après l’heure indiquée, mais on n’arrive pas à un dîner avec une heure de retard! Et on ne s’en va pas dès que le repas est terminé, puisque l’essentiel est d’être ensemble pour bavarder.\nDepuis quelques décennies, les rapports entre les gens sont devenus moins formels. En général, pour se dire bonjour, quand ils sont amis ou parents, les hommes et les femmes s’embrassent, les femmes entre elles s’embrassent aussi et les hommes entre eux se serrent la main. On embrasse également les enfants.\nLes invités n’arrivent pas «les mains vides». Les cadeaux apportés varient selon l’âge, le milieu social, selon qu’on est en ville ou à la campagne : fromage et vin pour compléter le repas chez les plus jeunes, vin, gâteau, bouquet de fleurs pour les repas entre adultes, livre ou disque dans certains milieux et parfois petits cadeaux pour les enfants (qui partageront rarement le repas des adultes).",
    "exp": "✅ (C) 文中說「Pour les plus jeunes, inviter des amis (faire la fête) veut aussi dire écouter de la musique et danser」，年輕人請朋友來玩也意味著一起聽音樂、跳舞，與選項相符。\n❌ (A) 文末括號說小孩「partageront rarement le repas des adultes」，很少與大人同桌用餐，與「souvent」相反。\n❌ (B) 文中說「on ne s'en va pas dès que le repas est terminé」，飯後不會馬上離開，因為重點是相聚聊天。\n❌ (D) 文中說拿街角買的披薩招待朋友會被認為「anormal」（不正常），應準備真正下廚的餐點。\n📚 出處：法語閱讀測驗（法國人的待客習慣：細節理解題）"
   },
   {
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
     "la restauration"
    ],
    "a": 1,
-   "psg": "Le Paris des grands magasins Paris est un musée à ciel ouvert façonné par deux mille ans d’histoire : les toits en zinc, les célèbres avenues du baron Haussmann, le Grand Palais ou encore la Tour Eiffel sont apparus au XIXe siècle, une époque où on avait toutes les audaces. C’est cette architecture qui fait l’âme de Paris. Lumière, espace, architecture spectaculaire, les Galeries Lafayette sont le dernier des grands magasins à avoir gardé son décor d’origine. Chaque jour s’y pressent 50,000 visiteurs. À la Belle Époque, les créateurs des grands magasins savaient impressionner leurs clients et les faisaient rêver, pour mieux les faire consommer. Lumineux, luxueux, avant-gardistes, les grands magasins ont failli disparaître.",
+   "psg": "Le Paris des grands magasins Paris est un musée à ciel ouvert façonné par deux mille ans d’histoire : les toits en zinc, les célèbres avenues du baron Haussmann, le Grand Palais ou encore la Tour Eiffel sont apparus au XIXe siècle, une époque où on avait toutes les audaces. C’est cette architecture qui fait l’âme de Paris. Lumière, espace, architecture spectaculaire, les Galeries Lafayette sont le dernier des grands magasins à avoir gardé son décor d’origine. Chaque jour s’y pressent 50,000 visiteurs.\nÀ la Belle Époque, les créateurs des grands magasins savaient impressionner leurs clients et les faisaient rêver, pour mieux les faire consommer. Lumineux, luxueux, avant-gardistes, les grands magasins ont failli disparaître.",
    "exp": "✅ (B) 標題為「Le Paris des grands magasins」，內文以拉法葉百貨（les Galeries Lafayette）為例，談巴黎百貨公司的建築、人潮與經營手法，主題是巴黎的百貨公司。\n❌ (A) 文中雖提到艾菲爾鐵塔、大皇宮等建築，但只作為十九世紀巴黎建築的背景，並非主題。\n❌ (C) 全文未談到時尚（la mode）。\n❌ (D) 全文未談到餐飲（la restauration）。\n📚 出處：法語閱讀測驗（主旨題：Le Paris des grands magasins）"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
     "10,000"
    ],
    "a": 2,
-   "psg": "Le Paris des grands magasins Paris est un musée à ciel ouvert façonné par deux mille ans d’histoire : les toits en zinc, les célèbres avenues du baron Haussmann, le Grand Palais ou encore la Tour Eiffel sont apparus au XIXe siècle, une époque où on avait toutes les audaces. C’est cette architecture qui fait l’âme de Paris. Lumière, espace, architecture spectaculaire, les Galeries Lafayette sont le dernier des grands magasins à avoir gardé son décor d’origine. Chaque jour s’y pressent 50,000 visiteurs. À la Belle Époque, les créateurs des grands magasins savaient impressionner leurs clients et les faisaient rêver, pour mieux les faire consommer. Lumineux, luxueux, avant-gardistes, les grands magasins ont failli disparaître.",
+   "psg": "Le Paris des grands magasins Paris est un musée à ciel ouvert façonné par deux mille ans d’histoire : les toits en zinc, les célèbres avenues du baron Haussmann, le Grand Palais ou encore la Tour Eiffel sont apparus au XIXe siècle, une époque où on avait toutes les audaces. C’est cette architecture qui fait l’âme de Paris. Lumière, espace, architecture spectaculaire, les Galeries Lafayette sont le dernier des grands magasins à avoir gardé son décor d’origine. Chaque jour s’y pressent 50,000 visiteurs.\nÀ la Belle Époque, les créateurs des grands magasins savaient impressionner leurs clients et les faisaient rêver, pour mieux les faire consommer. Lumineux, luxueux, avant-gardistes, les grands magasins ont failli disparaître.",
    "exp": "✅ (C) 文中說「Chaque jour s'y pressent 50,000 visiteurs」，每天有五萬名訪客湧入拉法葉百貨。\n❌ (A) 500 與文中數字不符。\n❌ (B) 5,000 少了一個零，與文中數字不符。\n❌ (D) 10,000 與文中數字不符。\n📚 出處：法語閱讀測驗（細節題：數字 cinquante mille）"
   },
   {
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
     "étroites"
    ],
    "a": 3,
-   "psg": "Le Paris des grands magasins Paris est un musée à ciel ouvert façonné par deux mille ans d’histoire : les toits en zinc, les célèbres avenues du baron Haussmann, le Grand Palais ou encore la Tour Eiffel sont apparus au XIXe siècle, une époque où on avait toutes les audaces. C’est cette architecture qui fait l’âme de Paris. Lumière, espace, architecture spectaculaire, les Galeries Lafayette sont le dernier des grands magasins à avoir gardé son décor d’origine. Chaque jour s’y pressent 50,000 visiteurs. À la Belle Époque, les créateurs des grands magasins savaient impressionner leurs clients et les faisaient rêver, pour mieux les faire consommer. Lumineux, luxueux, avant-gardistes, les grands magasins ont failli disparaître.",
+   "psg": "Le Paris des grands magasins Paris est un musée à ciel ouvert façonné par deux mille ans d’histoire : les toits en zinc, les célèbres avenues du baron Haussmann, le Grand Palais ou encore la Tour Eiffel sont apparus au XIXe siècle, une époque où on avait toutes les audaces. C’est cette architecture qui fait l’âme de Paris. Lumière, espace, architecture spectaculaire, les Galeries Lafayette sont le dernier des grands magasins à avoir gardé son décor d’origine. Chaque jour s’y pressent 50,000 visiteurs.\nÀ la Belle Époque, les créateurs des grands magasins savaient impressionner leurs clients et les faisaient rêver, pour mieux les faire consommer. Lumineux, luxueux, avant-gardistes, les grands magasins ont failli disparaître.",
    "exp": "✅ (D) 「étroites」意為「狹窄的」，與文中描述拉法葉百貨的「Lumière, espace」（光線、空間寬敞）相反，因此不能用來形容它。\n❌ (A) 「lumineuses」（明亮的）對應文中的「Lumière」與「Lumineux」。\n❌ (B) 「somptueuses」（豪華的）對應文中的「luxueux」與「architecture spectaculaire」。\n❌ (C) 「spacieuses」（寬敞的）對應文中的「espace」。\n📚 出處：法語閱讀測驗（形容詞語意：lumineux、somptueux、spacieux、étroit）"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
     "Pour flatter les clients."
    ],
    "a": 2,
-   "psg": "Le Paris des grands magasins Paris est un musée à ciel ouvert façonné par deux mille ans d’histoire : les toits en zinc, les célèbres avenues du baron Haussmann, le Grand Palais ou encore la Tour Eiffel sont apparus au XIXe siècle, une époque où on avait toutes les audaces. C’est cette architecture qui fait l’âme de Paris. Lumière, espace, architecture spectaculaire, les Galeries Lafayette sont le dernier des grands magasins à avoir gardé son décor d’origine. Chaque jour s’y pressent 50,000 visiteurs. À la Belle Époque, les créateurs des grands magasins savaient impressionner leurs clients et les faisaient rêver, pour mieux les faire consommer. Lumineux, luxueux, avant-gardistes, les grands magasins ont failli disparaître.",
+   "psg": "Le Paris des grands magasins Paris est un musée à ciel ouvert façonné par deux mille ans d’histoire : les toits en zinc, les célèbres avenues du baron Haussmann, le Grand Palais ou encore la Tour Eiffel sont apparus au XIXe siècle, une époque où on avait toutes les audaces. C’est cette architecture qui fait l’âme de Paris. Lumière, espace, architecture spectaculaire, les Galeries Lafayette sont le dernier des grands magasins à avoir gardé son décor d’origine. Chaque jour s’y pressent 50,000 visiteurs.\nÀ la Belle Époque, les créateurs des grands magasins savaient impressionner leurs clients et les faisaient rêver, pour mieux les faire consommer. Lumineux, luxueux, avant-gardistes, les grands magasins ont failli disparaître.",
    "exp": "✅ (C) 文中說百貨公司的創辦人懂得讓顧客驚豔、做夢，「pour mieux les faire consommer」（為了讓他們消費更多），「pour」引出的才是最終目的。\n❌ (A) 讓顧客驚豔（impressionner）是手段，目的在於促進消費。\n❌ (B) 文中沒有提到吸引外國遊客是建立百貨公司的目的。\n❌ (D) 文中沒有提到奉承（flatter）顧客。\n📚 出處：法語閱讀測驗（目的表達：pour + infinitif；faire + infinitif 使役用法）"
   },
   {
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
     "Centre Pompidou"
    ],
    "a": 3,
-   "psg": "Le Paris des grands magasins Paris est un musée à ciel ouvert façonné par deux mille ans d’histoire : les toits en zinc, les célèbres avenues du baron Haussmann, le Grand Palais ou encore la Tour Eiffel sont apparus au XIXe siècle, une époque où on avait toutes les audaces. C’est cette architecture qui fait l’âme de Paris. Lumière, espace, architecture spectaculaire, les Galeries Lafayette sont le dernier des grands magasins à avoir gardé son décor d’origine. Chaque jour s’y pressent 50,000 visiteurs. À la Belle Époque, les créateurs des grands magasins savaient impressionner leurs clients et les faisaient rêver, pour mieux les faire consommer. Lumineux, luxueux, avant-gardistes, les grands magasins ont failli disparaître.",
+   "psg": "Le Paris des grands magasins Paris est un musée à ciel ouvert façonné par deux mille ans d’histoire : les toits en zinc, les célèbres avenues du baron Haussmann, le Grand Palais ou encore la Tour Eiffel sont apparus au XIXe siècle, une époque où on avait toutes les audaces. C’est cette architecture qui fait l’âme de Paris. Lumière, espace, architecture spectaculaire, les Galeries Lafayette sont le dernier des grands magasins à avoir gardé son décor d’origine. Chaque jour s’y pressent 50,000 visiteurs.\nÀ la Belle Époque, les créateurs des grands magasins savaient impressionner leurs clients et les faisaient rêver, pour mieux les faire consommer. Lumineux, luxueux, avant-gardistes, les grands magasins ont failli disparaître.",
    "exp": "✅ (D) 龐畢度中心（Centre Pompidou）於 1977 年開幕，屬二十世紀建築，十九世紀時尚未出現。\n❌ (A) 大皇宮（Grand Palais）為 1900 年巴黎萬國博覽會而建，文中列為十九世紀出現的建築。\n❌ (B) 艾菲爾鐵塔（Tour Eiffel）為 1889 年萬國博覽會而建，文中列為十九世紀出現的建築。\n❌ (C) 拉法葉百貨創立於 1893 年，屬於文中所說的美好年代（la Belle Époque）百貨公司。\n📚 出處：法語閱讀測驗（巴黎建築史：十九世紀奧斯曼改造與美好年代）"
   }
  ]

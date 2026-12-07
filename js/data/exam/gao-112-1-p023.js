@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p023'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列由 C 語言程式撰寫的函數 sort 實作了何種排序法？void sort (int a[], int l, int h) {if (l >= h) return;int j, i, key;i=l; j=h; key=a[i];while (i < j) {while (i < j&&a[j] > key) j--;if (i < j) a[i++] = a[j];while (i < j&&a[i]< key) i++;if (i < j) a[j--] = a[i];}a[i] = key;if (l < i-1)sort (a, l, i-1);if (i+1 < h)sort (a, i+1, h);}",
+   "q": "下列由 C 語言程式撰寫的函數 sort 實作了何種排序法？\nvoid sort (int a[], int l, int h) {\n   if (l >= h) return;\n   int j, i, key;\n   i=l; j=h; key=a[i];\n   while (i < j) {\n        while (i < j&&a[j] > key) j--;\n        if (i < j) a[i++] = a[j];\n        while (i < j&&a[i]< key) i++;\n        if (i < j) a[j--] = a[i];\n   }\n   a[i] = key;\n   if (l < i-1)\n      sort (a, l, i-1);\n   if (i+1 < h)\n      sort (a, i+1, h);\n}",
    "o": [
     "快速排序（Quick sort）",
     "插入排序（Insertion sort）",
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p023'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "若宣告下列 2 維整數陣列int a[3][3]={{1, 2},{3, 4, 5},{6}};則下列那個元素為 0？",
+   "q": "若宣告下列 2 維整數陣列\nint a[3][3]={{1, 2},{3, 4, 5},{6}};\n則下列那個元素為 0？",
    "o": [
     "a[0][1]",
     "a[1][0]",
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "如下所示之 C 程式，其輸出為何？#include<stdio.h>int data[] = {6, 8, 4, 3, 11, 18, 17, 29, 25, 23, 27, 24, 22,48, 43, 55, 68, 63, 62, 69, 65, 72, 77,85, 88, 81, 99, 97, 92, 94, 91};int count[10] = { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 };int main(void){int ii, nn = sizeof(data)/sizeof(data[0]);for (ii=0; ii < nn; ii++) {count[data[ii] / 10]++;}for (ii=0; ii < 10; ii+=2) {printf(\"%2d,\", count[ii]);}return 0;}",
+   "q": "如下所示之 C 程式，其輸出為何？\n#include<stdio.h>\nint data[] = {\n    6, 8, 4, 3, 11, 18, 17, 29, 25, 23, 27, 24, 22,\n    48, 43, 55, 68, 63, 62, 69, 65, 72, 77,\n    85, 88, 81, 99, 97, 92, 94, 91\n};\nint count[10] = { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 };\nint main(void)\n{\n        int ii, nn = sizeof(data)/sizeof(data[0]);\n        for (ii=0; ii < nn; ii++) {\n                count[data[ii] / 10]++;\n        }\n        for (ii=0; ii < 10; ii+=2) {\n                printf(\"%2d,\", count[ii]);\n        }\n        return 0;\n}",
    "o": [
     "4, 3, 6, 0, 2",
     "4, 6, 2, 5, 3",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式，並輸入「10 10 9」，下列何者為程式的輸出？#include <stdio.h>#include<iostream>int main() {int count =0, x=10, next; scanf(\"%d\", &next);while (next == x){count++;scanf(\"%d\", &next);}printf(\"%d\", count);}",
+   "q": "執行下列 C 程式，並輸入「10 10 9」，下列何者為程式的輸出？\n#include <stdio.h>\n#include<iostream>\nint main() {\n    int count =0, x=10, next;\n    scanf(\"%d\", &next);\n    while (next == x)\n    {\n         count++;\n         scanf(\"%d\", &next);\n    }\n    printf(\"%d\", count);\n}",
    "o": [
     "2",
     "3",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "給定以下類別定義：class A{private:static int cnt;class B{private:public:};B* p[5];public:A() {cnt=0;}int f(){if (cnt<5)p[cnt++]=new B;return cnt;}};int A::cnt=-100;若在 main()中執行以下指令：A var;var.f();var.f();cout << var.f();則將產生的輸出為何？",
+   "q": "給定以下類別定義：\nclass A\n{\n    private:\n    static int cnt;\n    class B\n    {\n      private:\n      public:\n    };\n    B* p[5];\n  public:\n    A() {cnt=0;}\n    int f()\n    {\n      if (cnt<5)\n        p[cnt++]=new B;\n      return cnt;\n    }\n};\nint A::cnt=-100;\n若在 main()中執行以下指令：\n  A var;\n  var.f();\n  var.f();\n  cout << var.f();\n則將產生的輸出為何？",
    "o": [
     "1",
     "3",
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "以下 C 語言中的結構變數定義：struct A{union{struct{unsigned int i; } B; struct{unsigned short s1; unsigned short s2;} C; struct{unsigned char c1; unsigned char c2; unsigned char c3; unsigned char c4;} D;};};struct A a;a.B.i = 0x01020304;下列敘述何者正確？",
+   "q": "以下 C 語言中的結構變數定義：\nstruct A{\n       union{\n             struct{unsigned int i; } B;\n             struct{unsigned short s1; unsigned short s2;} C;\n             struct{unsigned char c1; unsigned char c2; unsigned char c3; unsigned char c4;} D;};\n       };\nstruct A a;\na.B.i = 0x01020304;\n下列敘述何者正確？",
    "o": [
     "執行 printf（\"%hx\", a.C.s1）將會輸出 102",
     "執行 printf（\"%hx\", a.C.s2）將會輸出 304",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p023'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式以指標處理陣列，執行後會產生何種輸出？int a[] = {1, 2, 3, 4}, n = sizeof(a)/sizeof(int), *p = a, *q = &a[n-1], temp; while (p < q){temp = *p;*p++ = *q;*q-- = temp;}printf(\"%d %d %d %d\", a[0], a[1], a[2], a[3]);",
+   "q": "下列 C 程式以指標處理陣列，執行後會產生何種輸出？\nint a[] = {1, 2, 3, 4}, n = sizeof(a)/sizeof(int), *p = a, *q = &a[n-1], temp;\nwhile (p < q)\n{\n   temp = *p;\n   *p++ = *q;\n   *q-- = temp;\n}\nprintf(\"%d %d %d %d\", a[0], a[1], a[2], a[3]);",
    "o": [
     "1 2 3 4",
     "2 3 4 1",

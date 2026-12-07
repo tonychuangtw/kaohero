@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "當外部證據無法類化到廣泛的個案和場域，依據Dollaghan（2007）說明，下列那些會影響知情同意個案的偏好？①標準（standard） ②自主（autonomy） ③誠實（truthfulness） ④行善（beneficence） ⑤保密（confidentiality）",
+   "q": "當外部證據無法類化到廣泛的個案和場域，依據Dollaghan（2007）說明，下列那些會影響知情同意個案的偏好？\n①標準（standard） ②自主（autonomy） ③誠實（truthfulness） ④行善（beneficence） ⑤保密（confidentiality）",
    "o": [
     "僅①⑤",
     "僅②③",

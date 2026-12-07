@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c019'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "以下 HTML（Hyper Text Markup Language）語法，對網頁產生影響之敍述，何者正確？<head><title>大聲公電信公司</title></head>",
+   "q": "以下 HTML（Hyper Text Markup Language）語法，對網頁產生影響之敍述，何者正確？\n<head>\n<title>大聲公電信公司</title>\n</head>",
    "o": [
     "網頁主體內容一開始就會顯示“大聲公電信公司＂的文字",
     "網頁主體內容一開始就會顯示“大聲公電信公司＂的走馬燈效果",

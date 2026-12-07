@@ -463,7 +463,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc021'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "階層值 m!(m>=0)的遞迴演算法的虛擬碼如下，下列何者錯誤？Algorithm:F(m){ if (m=0)return Xelsereturn Y×F(Z) }",
+   "q": "階層值 m!(m>=0)的遞迴演算法的虛擬碼如下，下列何者錯誤？Algorithm:F(m)\n{ if (m=0)\n     return X\n   else\n     return Y×F(Z) }",
    "o": [
     "Z = (m-1)",
     "Z=m",

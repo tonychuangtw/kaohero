@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c007'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "由下列反應式，計算 NO(g)＋O(g) →NO₂(g)之反應熱：2O₃(g) → 3O₂(g) ΔH＝-427 KJO₂(g) → 2O(g) ΔH＝+495 KJNO(g)＋O₃(g) → NO₂(g)＋O₂(g) ΔH＝-199 KJ",
+   "q": "由下列反應式，計算 NO(g)＋O(g) →NO₂(g)之反應熱：2O₃(g) → 3O₂(g) ΔH＝-427 KJO₂(g) → 2O(g) ΔH＝+495 KJ\nNO(g)＋O₃(g) → NO₂(g)＋O₂(g) ΔH＝-199 KJ",
    "o": [
     "267 KJ",
     "-131 KJ",

@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b024'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Python 程式碼，則 func()方法會被呼叫幾次？number = 5def func(var):if var>=0:return var * func(var-1)else:return 1func(number)",
+   "q": "若執行以下的 Python 程式碼，則 func()方法會被呼叫幾次？\nnumber = 5\ndef func(var):\n   if var>=0:\n      return var * func(var-1)\n   else:\n      return 1\nfunc(number)",
    "o": [
     "6",
     "7",
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b024'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Java 程式碼，則螢幕上輸出的數字依序為何？public class SwitchTest{public static void main(String[] args){int i = 1;while(i<5){switch(i){case 1:System.out.println(\"1\");case 2:case 3:System.out.println(\"3\");break;case 4:System.out.println(\"4\");default:System.out.println(\"5\");}i++;}}}",
+   "q": "若執行以下的 Java 程式碼，則螢幕上輸出的數字依序為何？\npublic class SwitchTest{\n   public static void main(String[] args){\n     int i = 1;\n     while(i<5){\n       switch(i){\n         case 1:\n           System.out.println(\"1\");\n         case 2:\n         case 3:\n           System.out.println(\"3\");\n           break;\n         case 4:\n           System.out.println(\"4\");\n         default:\n           System.out.println(\"5\");\n       }\n       i++;\n     }\n   }\n}",
    "o": [
     "1，3，4",
     "1，5，3，4",
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b024'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Java 程式碼，則螢幕上輸出的數字依序為何？public class ArrayReference {public static void main(String[] arg){int[] array1 = {1, 2, 3, 4};int[] array2 = {5, 6, 7, 8};int[] array3 = {9, 10, 11, 12};array3 = array1;array2 = array3;for(int counter=0; counter<array1.length; counter++){array1[counter]=array1[counter]+array2[counter]+array3[counter];}for(int counter=0; counter<array2.length; counter++){System.out.println(array2[counter]);}}}",
+   "q": "若執行以下的 Java 程式碼，則螢幕上輸出的數字依序為何？\npublic class ArrayReference {\n   public static void main(String[] arg){\n     int[] array1 = {1, 2, 3, 4};\n     int[] array2 = {5, 6, 7, 8};\n     int[] array3 = {9, 10, 11, 12};\n     array3 = array1;\n     array2 = array3;\n     for(int counter=0; counter<array1.length; counter++){array1[counter]=array1[counter]+array2[counter]+array3[counter];\n     }\n     for(int counter=0; counter<array2.length; counter++){\n       System.out.println(array2[counter]);\n     }\n   }\n}",
    "o": [
     "1，2，3，4",
     "3，6，9，12",

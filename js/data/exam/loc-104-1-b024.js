@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b024'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列程式片段要輸出 4 到 80 中的偶數整數，但是有許多錯誤，下列修正何者錯誤？e=4;Do{if (e % 2==0)printf(\"%u\\n\", e);e+=2;} While (e=<80);",
+   "q": "下列程式片段要輸出 4 到 80 中的偶數整數，但是有許多錯誤，下列修正何者錯誤？\ne=4;\nDo{\n    if (e % 2==0)\n       printf(\"%u\\n\", e);\n    e+=2;\n} While (e=<80);",
    "o": [
     "Do 要改為 do",
     "While 要改為 while",
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b024'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列程式執行後，執行結果為何？#include \"stdafx.h\"#include \"stdio.h\"int fun5(int x){if (x <=1) return 1;else return x * fun5(x-1);}int _tmain(int argc, _TCHAR* argv[]){int c=fun5(6);printf_s(\"%d\\n\", c);return 0;}",
+   "q": "下列程式執行後，執行結果為何？\n#include \"stdafx.h\"\n#include \"stdio.h\"\nint fun5(int x){\n    if (x <=1) return 1;\n    else return x * fun5(x-1);\n}\nint _tmain(int argc, _TCHAR* argv[])\n{\n    int c=fun5(6);\n    printf_s(\"%d\\n\", c);\n    return 0;\n}",
    "o": [
     "0",
     "1",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b024'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "二維陣列（Array）的定義和初始為：int a[3][3]={{1}, {4, 5}, {7, 8, 9}};下列何者錯誤？",
+   "q": "二維陣列（Array）的定義和初始為：\nint a[3][3]={{1}, {4, 5}, {7, 8, 9}};\n下列何者錯誤？",
    "o": [
     "a[0][0]is set to 1",
     "a[1][2]is set to 7",

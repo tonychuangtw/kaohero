@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "-No sé por dónde empezar: el trabajo, los niños, la casa...-Mira, lo mejor es que no lo pienses y que ＿＿＿ .",
+   "q": "-No sé por dónde empezar: el trabajo, los niños, la casa...\n-Mira, lo mejor es que no lo pienses y que ＿＿＿ .",
    "o": [
     "no levantes cabeza",
     "te pongas las botas",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "-¿ ＿＿＿ es la moneda de tu país?-El dólar",
+   "q": "-¿ ＿＿＿ es la moneda de tu país?\n-El dólar",
    "o": [
     "Qué",
     "Cómo",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "-¿ ＿＿＿ capital latinoamericana es la más alta del mundo ?-No estoy seguro, pero creo que es La Paz.",
+   "q": "-¿ ＿＿＿ capital latinoamericana es la más alta del mundo ?\n-No estoy seguro, pero creo que es La Paz.",
    "o": [
     "Qué",
     "Cómo",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "-María se ha casado. Ella está trabajando en Bilbao y allí ha conocido a su novio esupendo.-¿Y ＿＿＿ han ido de luna de miel?",
+   "q": "-María se ha casado. Ella está trabajando en Bilbao y allí ha conocido a su novio esupendo.\n-¿Y ＿＿＿ han ido de luna de miel?",
    "o": [
     "Cuál",
     "Qué",
@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "-¿Viste ayer a Julia?-Sí, y vaya pinta llevaba.",
+   "q": "-¿Viste ayer a Julia?\n-Sí, y vaya pinta llevaba.",
    "o": [
     "iba muy pintada",
     "no iba bien arreglada",
@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "-¿Qué te parece si nos ＿＿＿ por esa tienda de modas?-¡Fantástico! Tienen unas ofertas estupendas.",
+   "q": "-¿Qué te parece si nos ＿＿＿ por esa tienda de modas?\n-¡Fantástico! Tienen unas ofertas estupendas.",
    "o": [
     "pasamos",
     "pasaremos",
@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "-¿Qué jersey le compramos a Carmen? ¿El rojo o el azul?-Los dos son muy bonitos. Coge ＿＿＿ quieras.",
+   "q": "-¿Qué jersey le compramos a Carmen? ¿El rojo o el azul?\n-Los dos son muy bonitos. Coge ＿＿＿ quieras.",
    "o": [
     "lo que",
     "el cual",
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "-Me he dado cuenta de que mi coche nuevo ＿＿＿ mucha gasolina.-¿Sí? Deberías llevarlo al taller.",
+   "q": "-Me he dado cuenta de que mi coche nuevo ＿＿＿ mucha gasolina.\n-¿Sí? Deberías llevarlo al taller.",
    "o": [
     "consume",
     "consuma",
@@ -620,7 +620,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "-¡Qué botas tan bonitas!-Pues cuando ＿＿＿ las rebajas, seguro que valen la mitad.",
+   "q": "-¡Qué botas tan bonitas!\n-Pues cuando ＿＿＿ las rebajas, seguro que valen la mitad.",
    "o": [
     "empezarán",
     "empiezan",
@@ -634,7 +634,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "-Podemos comprar el piso al contado, ＿＿＿ prefieras destinar ese dinero a otra cosa.-No sé, déjame pensarlo.",
+   "q": "-Podemos comprar el piso al contado, ＿＿＿ prefieras destinar ese dinero a otra cosa.\n-No sé, déjame pensarlo.",
    "o": [
     "como",
     "mientras",
@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "- ＿＿＿ no me digas la verdad, no te volveré a hablar.-Vale, vale, te lo contaré todo.",
+   "q": "- ＿＿＿ no me digas la verdad, no te volveré a hablar.\n-Vale, vale, te lo contaré todo.",
    "o": [
     "Si",
     "Cuando",
@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "-¿Tienen buenos descuentos en el nuevo centro comercial?-No estoy segura, pero aunque los ＿＿＿ , es un sitio carísimo.",
+   "q": "-¿Tienen buenos descuentos en el nuevo centro comercial?\n-No estoy segura, pero aunque los ＿＿＿ , es un sitio carísimo.",
    "o": [
     "tendrán",
     "tendrían",
@@ -676,7 +676,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "-El cuadro que vimos ayer es precioso, ¿verdad?-Sí, pero es más caro ＿＿＿ pensaba.",
+   "q": "-El cuadro que vimos ayer es precioso, ¿verdad?\n-Sí, pero es más caro ＿＿＿ pensaba.",
    "o": [
     "que",
     "de lo que",
@@ -704,7 +704,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "-¿Me puede traer una jarra de agua del tiempo?-Ahora mismo.",
+   "q": "-¿Me puede traer una jarra de agua del tiempo?\n-Ahora mismo.",
    "o": [
     "tibia",
     "a temperatura ambiente",
@@ -718,7 +718,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "-¿Recuerdas el caso de los vertidos tóxicos del Prestige?-Eso es agua pasada.",
+   "q": "-¿Recuerdas el caso de los vertidos tóxicos del Prestige?\n-Eso es agua pasada.",
    "o": [
     "un asunto poco claro",
     "un caso que ha perdido actualidad",
@@ -732,7 +732,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "-¿Viste ayer por la tarde a Mario?-Sí, ＿＿＿ salir del trabajo, me encontré con él.",
+   "q": "-¿Viste ayer por la tarde a Mario?\n-Sí, ＿＿＿ salir del trabajo, me encontré con él.",
    "o": [
     "en cuanto",
     "cuando",
@@ -746,7 +746,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "-La gente ＿＿＿ que ser más responsable a la hora de comprar un perro.-Es verdad. Luego crecen y los abandonan.",
+   "q": "-La gente ＿＿＿ que ser más responsable a la hora de comprar un perro.\n-Es verdad. Luego crecen y los abandonan.",
    "o": [
     "habría",
     "debería",
@@ -760,7 +760,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "-Va a caer una tormenta de un momento a otro.-Sí, el cielo está encapotado, es mejor que esperemos hasta que ＿＿＿ .",
+   "q": "-Va a caer una tormenta de un momento a otro.\n-Sí, el cielo está encapotado, es mejor que esperemos hasta que ＿＿＿ .",
    "o": [
     "pasa",
     "pase",
@@ -774,7 +774,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "-Buenos días, traía esta receta...-Sí, es una pomada, ahora se la traigo.",
+   "q": "-Buenos días, traía esta receta...\n-Sí, es una pomada, ahora se la traigo.",
    "o": [
     "una medicina en crema",
     "una medicina para beber",
@@ -788,7 +788,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "-¿Qué sabes de Agustín?-Que lo ＿＿＿ ayer y que todo ha salido bien.",
+   "q": "-¿Qué sabes de Agustín?\n-Que lo ＿＿＿ ayer y que todo ha salido bien.",
    "o": [
     "operaban",
     "operaron",
@@ -802,7 +802,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "-¡Qué desorden hay aquí!-¡Sí, está todo ＿＿＿ hubiera pasado un huracán!",
+   "q": "-¡Qué desorden hay aquí!\n-¡Sí, está todo ＿＿＿ hubiera pasado un huracán!",
    "o": [
     "si",
     "por si",
@@ -816,7 +816,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "-¿Qué le pasa a Miguel? Tiene mala cara últimamente.-No sé, ＿＿＿ esté un poco débil, porque come muy poco.",
+   "q": "-¿Qué le pasa a Miguel? Tiene mala cara últimamente.\n-No sé, ＿＿＿ esté un poco débil, porque come muy poco.",
    "o": [
     "a lo mejor",
     "a ver si",
@@ -830,7 +830,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "-Mantén la espalda recta.-Sí, es verdad. ＿＿＿ intento acordarme, cada vez que me siento se me olvida.",
+   "q": "-Mantén la espalda recta.\n-Sí, es verdad. ＿＿＿ intento acordarme, cada vez que me siento se me olvida.",
    "o": [
     "Siempre que",
     "Cuando",
@@ -984,7 +984,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "-¡Qué raro! Llevo una hora llamando por teléfono a mi mujer y no contesta.-No te preocupes. ＿＿＿ a hacer la compra.",
+   "q": "-¡Qué raro! Llevo una hora llamando por teléfono a mi mujer y no contesta.\n-No te preocupes. ＿＿＿ a hacer la compra.",
    "o": [
     "Habrá ido",
     "Hubiera ido",
@@ -1006,7 +1006,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
     "Irregular."
    ],
    "a": 1,
-   "psg": "¡Japón, qué diferente eres! Los hábitos alimenticios de los japoneses son muy diferentes a los de los españoles. Los japoneses son personas muy metódicas y suelen comer a la misma hora. Por ejemplo, El desayuno lo toman entre las seis y las siete de la mañana ya que empiezan a trabajar muy temprano y suelen madrugar mucho. Este desayuno incluye el arroz, miso y pescado, entre otros ricos alimentos. Tras el desayuno, llega el almuerzo a eso de las doce de la mañana. El almuerzo puede estar compuesto de cualquier alimento, se realiza frecuentemente dentro del propio lugar y es rápido. Sobre las siete de la tarde llega la cena, que suele realizarse en familia y es la comida principal del día. Este momento es para los japoneses, muy importante y suelen disfrutarlo en compañía. El menú se compone de platos variados, entre los que nunca faltan el arroz y el pescado.",
+   "psg": "¡Japón, qué diferente eres!\nLos hábitos alimenticios de los japoneses son muy diferentes a los de los españoles. Los japoneses son personas muy metódicas y suelen comer a la misma hora. Por ejemplo, El desayuno lo toman entre las seis y las siete de la mañana ya que empiezan a trabajar muy temprano y suelen madrugar mucho. Este desayuno incluye el arroz, miso y pescado, entre otros ricos alimentos.\nTras el desayuno, llega el almuerzo a eso de las doce de la mañana. El almuerzo puede estar compuesto de cualquier alimento, se realiza frecuentemente dentro del propio lugar y es rápido.\nSobre las siete de la tarde llega la cena, que suele realizarse en familia y es la comida principal del día. Este momento es para los japoneses, muy importante y suelen disfrutarlo en compañía. El menú se compone de platos variados, entre los que nunca faltan el arroz y el pescado.",
    "exp": "✅ (B) 「metódico」指做事有條理、按規律進行，同義詞即「sistemático」（有系統的）。文中緊接著舉例日本人總在固定時間用餐，正說明這種規律性。\n❌ (A) 「desordenado」是「雜亂無章」，正好與 metódico 意思相反。\n❌ (C) 「bueno」只是籠統的「好」，沒有表達「有條理、守規律」的意思。\n❌ (D) 「irregular」是「不規律的」，與文中「固定時間吃飯」的描述矛盾。\n📚 出處：西班牙語閱讀測驗（詞義推斷：metódico／sistemático 同義詞）"
   },
   {
@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
     "El arroz."
    ],
    "a": 0,
-   "psg": "¡Japón, qué diferente eres! Los hábitos alimenticios de los japoneses son muy diferentes a los de los españoles. Los japoneses son personas muy metódicas y suelen comer a la misma hora. Por ejemplo, El desayuno lo toman entre las seis y las siete de la mañana ya que empiezan a trabajar muy temprano y suelen madrugar mucho. Este desayuno incluye el arroz, miso y pescado, entre otros ricos alimentos. Tras el desayuno, llega el almuerzo a eso de las doce de la mañana. El almuerzo puede estar compuesto de cualquier alimento, se realiza frecuentemente dentro del propio lugar y es rápido. Sobre las siete de la tarde llega la cena, que suele realizarse en familia y es la comida principal del día. Este momento es para los japoneses, muy importante y suelen disfrutarlo en compañía. El menú se compone de platos variados, entre los que nunca faltan el arroz y el pescado.",
+   "psg": "¡Japón, qué diferente eres!\nLos hábitos alimenticios de los japoneses son muy diferentes a los de los españoles. Los japoneses son personas muy metódicas y suelen comer a la misma hora. Por ejemplo, El desayuno lo toman entre las seis y las siete de la mañana ya que empiezan a trabajar muy temprano y suelen madrugar mucho. Este desayuno incluye el arroz, miso y pescado, entre otros ricos alimentos.\nTras el desayuno, llega el almuerzo a eso de las doce de la mañana. El almuerzo puede estar compuesto de cualquier alimento, se realiza frecuentemente dentro del propio lugar y es rápido.\nSobre las siete de la tarde llega la cena, que suele realizarse en familia y es la comida principal del día. Este momento es para los japoneses, muy importante y suelen disfrutarlo en compañía. El menú se compone de platos variados, entre los que nunca faltan el arroz y el pescado.",
    "exp": "✅ (A) 全文提到的食物只有早餐的「arroz, miso y pescado」及晚餐「nunca faltan el arroz y el pescado」，從未出現「carne」（肉類），故為文中沒提到的食物。\n❌ (B) 「pescado」（魚）在早餐與晚餐都有提到。\n❌ (C) 「miso」（味噌）出現在早餐的內容中。\n❌ (D) 「arroz」（米飯）早餐、晚餐都提到，晚餐更是「必不可少」。\n📚 出處：西班牙語閱讀測驗（細節查找：飲食相關詞彙 carne、pescado、arroz）"
   },
   {
@@ -1036,7 +1036,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
     "La cena."
    ],
    "a": 2,
-   "psg": "¡Japón, qué diferente eres! Los hábitos alimenticios de los japoneses son muy diferentes a los de los españoles. Los japoneses son personas muy metódicas y suelen comer a la misma hora. Por ejemplo, El desayuno lo toman entre las seis y las siete de la mañana ya que empiezan a trabajar muy temprano y suelen madrugar mucho. Este desayuno incluye el arroz, miso y pescado, entre otros ricos alimentos. Tras el desayuno, llega el almuerzo a eso de las doce de la mañana. El almuerzo puede estar compuesto de cualquier alimento, se realiza frecuentemente dentro del propio lugar y es rápido. Sobre las siete de la tarde llega la cena, que suele realizarse en familia y es la comida principal del día. Este momento es para los japoneses, muy importante y suelen disfrutarlo en compañía. El menú se compone de platos variados, entre los que nunca faltan el arroz y el pescado.",
+   "psg": "¡Japón, qué diferente eres!\nLos hábitos alimenticios de los japoneses son muy diferentes a los de los españoles. Los japoneses son personas muy metódicas y suelen comer a la misma hora. Por ejemplo, El desayuno lo toman entre las seis y las siete de la mañana ya que empiezan a trabajar muy temprano y suelen madrugar mucho. Este desayuno incluye el arroz, miso y pescado, entre otros ricos alimentos.\nTras el desayuno, llega el almuerzo a eso de las doce de la mañana. El almuerzo puede estar compuesto de cualquier alimento, se realiza frecuentemente dentro del propio lugar y es rápido.\nSobre las siete de la tarde llega la cena, que suele realizarse en familia y es la comida principal del día. Este momento es para los japoneses, muy importante y suelen disfrutarlo en compañía. El menú se compone de platos variados, entre los que nunca faltan el arroz y el pescado.",
    "exp": "✅ (C) 文中說午餐「se realiza frecuentemente dentro del propio lugar y es rápido」，明確指出「almuerzo」（午餐）吃得很快。\n❌ (A) 「merienda」（下午點心）在文中根本沒有提到。\n❌ (B) 早餐只說時間在六、七點且內容有米飯、味噌、魚，沒有說吃得快。\n❌ (D) 晚餐是一天的主餐、與家人一起慢慢享用，與「快」相反。\n📚 出處：西班牙語閱讀測驗（細節查找：三餐 desayuno／almuerzo／cena 的描述）"
   },
   {
@@ -1051,7 +1051,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
     "Los japoneses suelen comer en casa."
    ],
    "a": 3,
-   "psg": "¡Japón, qué diferente eres! Los hábitos alimenticios de los japoneses son muy diferentes a los de los españoles. Los japoneses son personas muy metódicas y suelen comer a la misma hora. Por ejemplo, El desayuno lo toman entre las seis y las siete de la mañana ya que empiezan a trabajar muy temprano y suelen madrugar mucho. Este desayuno incluye el arroz, miso y pescado, entre otros ricos alimentos. Tras el desayuno, llega el almuerzo a eso de las doce de la mañana. El almuerzo puede estar compuesto de cualquier alimento, se realiza frecuentemente dentro del propio lugar y es rápido. Sobre las siete de la tarde llega la cena, que suele realizarse en familia y es la comida principal del día. Este momento es para los japoneses, muy importante y suelen disfrutarlo en compañía. El menú se compone de platos variados, entre los que nunca faltan el arroz y el pescado.",
+   "psg": "¡Japón, qué diferente eres!\nLos hábitos alimenticios de los japoneses son muy diferentes a los de los españoles. Los japoneses son personas muy metódicas y suelen comer a la misma hora. Por ejemplo, El desayuno lo toman entre las seis y las siete de la mañana ya que empiezan a trabajar muy temprano y suelen madrugar mucho. Este desayuno incluye el arroz, miso y pescado, entre otros ricos alimentos.\nTras el desayuno, llega el almuerzo a eso de las doce de la mañana. El almuerzo puede estar compuesto de cualquier alimento, se realiza frecuentemente dentro del propio lugar y es rápido.\nSobre las siete de la tarde llega la cena, que suele realizarse en familia y es la comida principal del día. Este momento es para los japoneses, muy importante y suelen disfrutarlo en compañía. El menú se compone de platos variados, entre los que nunca faltan el arroz y el pescado.",
    "exp": "✅ (D) 題目問哪一項「錯誤」。文中只說晚餐與家人一起吃，午餐則是「dentro del propio lugar」（就在所在的地方，如工作場所）快速解決，並未說日本人通常在家吃飯，故「suelen comer en casa」與本文不符。\n❌ (A) 文中說晚餐「suele realizarse en familia」，與家人共進晚餐，敘述正確。\n❌ (B) 文中明說「suelen comer a la misma hora」，敘述正確。\n❌ (C) 文中說他們「suelen madrugar mucho」（很早起床），敘述正確。\n📚 出處：西班牙語閱讀測驗（是非判斷：suelen + 原形動詞表習慣）"
   },
   {
@@ -1066,7 +1066,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
     "Los hábitos alimenticios."
    ],
    "a": 3,
-   "psg": "¡Japón, qué diferente eres! Los hábitos alimenticios de los japoneses son muy diferentes a los de los españoles. Los japoneses son personas muy metódicas y suelen comer a la misma hora. Por ejemplo, El desayuno lo toman entre las seis y las siete de la mañana ya que empiezan a trabajar muy temprano y suelen madrugar mucho. Este desayuno incluye el arroz, miso y pescado, entre otros ricos alimentos. Tras el desayuno, llega el almuerzo a eso de las doce de la mañana. El almuerzo puede estar compuesto de cualquier alimento, se realiza frecuentemente dentro del propio lugar y es rápido. Sobre las siete de la tarde llega la cena, que suele realizarse en familia y es la comida principal del día. Este momento es para los japoneses, muy importante y suelen disfrutarlo en compañía. El menú se compone de platos variados, entre los que nunca faltan el arroz y el pescado.",
+   "psg": "¡Japón, qué diferente eres!\nLos hábitos alimenticios de los japoneses son muy diferentes a los de los españoles. Los japoneses son personas muy metódicas y suelen comer a la misma hora. Por ejemplo, El desayuno lo toman entre las seis y las siete de la mañana ya que empiezan a trabajar muy temprano y suelen madrugar mucho. Este desayuno incluye el arroz, miso y pescado, entre otros ricos alimentos.\nTras el desayuno, llega el almuerzo a eso de las doce de la mañana. El almuerzo puede estar compuesto de cualquier alimento, se realiza frecuentemente dentro del propio lugar y es rápido.\nSobre las siete de la tarde llega la cena, que suele realizarse en familia y es la comida principal del día. Este momento es para los japoneses, muy importante y suelen disfrutarlo en compañía. El menú se compone de platos variados, entre los que nunca faltan el arroz y el pescado.",
    "exp": "✅ (D) 文章開頭即點出「Los hábitos alimenticios de los japoneses son muy diferentes...」，接著依序介紹早、午、晚三餐的時間與內容，主旨就是日本人的「飲食習慣」。\n❌ (A) 「platos variados」（多樣菜色）只在描述晚餐時提到，屬細節。\n❌ (B) 工作時間只是用來解釋為何早起吃早餐，並非主題。\n❌ (C) 「menú del día」是「今日套餐」，文章並非介紹某一天的菜單。\n📚 出處：西班牙語閱讀測驗（主旨判斷：hábitos alimenticios 飲食習慣）"
   },
   {

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Qué son los Andes? ＿＿＿ – Unas ______ muy altas de América del Sur.",
+   "q": "– ¿Qué son los Andes?\n– Unas ______ muy altas de América del Sur.",
    "o": [
     "playas",
     "montañas",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Cómo se dice la esposa de mi hermano en español? ＿＿＿ – Se dice ______.",
+   "q": "– ¿Cómo se dice la esposa de mi hermano en español?\n– Se dice ______.",
    "o": [
     "yerna",
     "sobrina",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "– A María le interesan todas las noticias. ＿＿＿ – Entonces debería ser ______.",
+   "q": "– A María le interesan todas las noticias.\n– Entonces debería ser ______.",
    "o": [
     "periodista",
     "veterinaria",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "– Me encuentro fatal. ＿＿＿ – Está muy caliente. Creo que tiene usted ______.",
+   "q": "– Me encuentro fatal.\n– Está muy caliente. Creo que tiene usted ______.",
    "o": [
     "tensión alta",
     "frío",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Con qué se sirve la sopa? ＿＿＿ – Con ______.",
+   "q": "– ¿Con qué se sirve la sopa?\n– Con ______.",
    "o": [
     "cuchara",
     "tenedor",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Quieres que encienda la luz de la ______? ＿＿＿ – Sí, que voy a llamar por teléfono.",
+   "q": "– ¿Quieres que encienda la luz de la ______?\n– Sí, que voy a llamar por teléfono.",
    "o": [
     "televisión",
     "radio",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Qué me pongo para la boda de Enrique? ＿＿＿ – Ponte un ______ largo.",
+   "q": "– ¿Qué me pongo para la boda de Enrique?\n– Ponte un ______ largo.",
    "o": [
     "calcetín",
     "sujetador",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "– Me gustaría reservar una habitación. ＿＿＿ – ¿Individual o ______?",
+   "q": "– Me gustaría reservar una habitación.\n– ¿Individual o ______?",
    "o": [
     "única",
     "doble",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "– SEGUROS VERTI, ¿______? ＿＿＿ – ¿Podría pasarme con el Señor Rodríguez? ＿＿＿ – Un momento, por favor.",
+   "q": "– SEGUROS VERTI, ¿______?\n– ¿Podría pasarme con el Señor Rodríguez?\n– Un momento, por favor.",
    "o": [
     "qué quiere",
     "tango gusto",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "– Ya tengo barba. ＿＿＿ – ¿No sabes cómo ______?",
+   "q": "– Ya tengo barba.\n– ¿No sabes cómo ______?",
    "o": [
     "lavarte",
     "secarte",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "– ¡Qué ______ tan fuerte! ＿＿＿ – Es que es una tormenta eléctrica.",
+   "q": "– ¡Qué ______ tan fuerte!\n– Es que es una tormenta eléctrica.",
    "o": [
     "relámpago",
     "viento",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "– Tiene un piso en Málaga con una ______ enorme. ＿＿＿ – ¿Y se ve desde ahí el puerto?",
+   "q": "– Tiene un piso en Málaga con una ______ enorme.\n– ¿Y se ve desde ahí el puerto?",
    "o": [
     "trastero",
     "calefacción",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "– No me gusta calentar el pavo en el microondas. ＿＿＿ – Pues hazlo en el ______.",
+   "q": "– No me gusta calentar el pavo en el microondas.\n– Pues hazlo en el ______.",
    "o": [
     "frigorífico",
     "horno",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "El flamenco, que personifica las tradiciones musicales y culturales de España, tiene su origen en ______ de ＿＿＿ España.",
+   "q": "El flamenco, que personifica las tradiciones musicales y culturales de España, tiene su origen en ______ de España.",
    "o": [
     "el sur",
     "el norte",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "– Les daré el dinero ______ vengan; si no, no hay dinero que valga. ＿＿＿ – ¡Qué duro te estás poniendo con tus nietos! A esa edad prefieren estar con los amigos.",
+   "q": "– Les daré el dinero ______ vengan; si no, no hay dinero que valga.\n– ¡Qué duro te estás poniendo con tus nietos! A esa edad prefieren estar con los amigos.",
    "o": [
     "si",
     "siempre que",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "La “salsa”, una combinación de diversos ritmos caribeños y del jazz norteamericano con marcada influencia ＿＿＿ ______, es famosísima en Estados Unidos, Europa y Japón.",
+   "q": "La “salsa”, una combinación de diversos ritmos caribeños y del jazz norteamericano con marcada influencia ______, es famosísima en Estados Unidos, Europa y Japón.",
    "o": [
     "asiática",
     "europea",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "– Otra vez lo mismo, siempre tengo que hacer el trabajo de los demás. ＿＿＿ – Yo te podré ayudar, ______ tengo tiempo, claro.",
+   "q": "– Otra vez lo mismo, siempre tengo que hacer el trabajo de los demás.\n– Yo te podré ayudar, ______ tengo tiempo, claro.",
    "o": [
     "siempre que",
     "como",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Por qué se acuesta a dormir tan temprano? ＿＿＿ – La verdad, no tengo ni idea, si ______ su edad, de dormir a esta hora, nada de nada.",
+   "q": "– ¿Por qué se acuesta a dormir tan temprano?\n– La verdad, no tengo ni idea, si ______ su edad, de dormir a esta hora, nada de nada.",
    "o": [
     "tengo",
     "tuviera",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "– Lo siento, no puedo ir al concierto contigo este fin de semana. ＿＿＿ – No te preocupes. Cuando ______ otra vez ese grupo, vamos.",
+   "q": "– Lo siento, no puedo ir al concierto contigo este fin de semana.\n– No te preocupes. Cuando ______ otra vez ese grupo, vamos.",
    "o": [
     "viene",
     "vendrá",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "– Antes de que ______ una decisión hay que pensar más. ＿＿＿ – Bueno, pero no demasiado, porque las oportunidades pasan volando.",
+   "q": "– Antes de que ______ una decisión hay que pensar más.\n– Bueno, pero no demasiado, porque las oportunidades pasan volando.",
    "o": [
     "tomemos",
     "tomamos",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "– Anoche me encontré con Mario y me pidió un favor que le ______ por teléfono. ＿＿＿ – Vale, gracias.",
+   "q": "– Anoche me encontré con Mario y me pidió un favor que le ______ por teléfono.\n– Vale, gracias.",
    "o": [
     "llames",
     "llamarías",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Por qué no vamos a comer ahora? ＿＿＿ – Hoy hasta que no ______ el trabajo no salgo.",
+   "q": "– ¿Por qué no vamos a comer ahora?\n– Hoy hasta que no ______ el trabajo no salgo.",
    "o": [
     "he terminado",
     "termino",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "– A mí me parece bien que ______ andando al colegio. ＿＿＿ – No, es todavía muy pequeño y deberíamos llevarlo en coche.",
+   "q": "– A mí me parece bien que ______ andando al colegio.\n– No, es todavía muy pequeño y deberíamos llevarlo en coche.",
    "o": [
     "vaya",
     "va",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "– Paco, ¿sabes cómo quedó el partido anoche? ＿＿＿ – Ni idea, no ______ el periódico.",
+   "q": "– Paco, ¿sabes cómo quedó el partido anoche?\n– Ni idea, no ______ el periódico.",
    "o": [
     "haya leído",
     "he leído",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "– Alfonso, me parece que se ha terminado el plazo para pagar estas facturas. ＿＿＿ – Sí, pero no te preocupes, yo fui antes de que se ______.",
+   "q": "– Alfonso, me parece que se ha terminado el plazo para pagar estas facturas.\n– Sí, pero no te preocupes, yo fui antes de que se ______.",
    "o": [
     "acabó",
     "hubiera acabado",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "– Me contaron que te fuiste de viaje a unas islas paradisíacas. ＿＿＿ – No te creas lo de paradisíaco, la verdad es que no ______ muy diferentes a otras.",
+   "q": "– Me contaron que te fuiste de viaje a unas islas paradisíacas.\n– No te creas lo de paradisíaco, la verdad es que no ______ muy diferentes a otras.",
    "o": [
     "sean",
     "habían sido",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "– No te quejes tanto, ya se dará cuenta de su equivocación. ＿＿＿ – Pero si yo no me quejo ______ lo que hace, lo que le digo es simplemente por su bien.",
+   "q": "– No te quejes tanto, ya se dará cuenta de su equivocación.\n– Pero si yo no me quejo ______ lo que hace, lo que le digo es simplemente por su bien.",
    "o": [
     "de",
     "en",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Te parece que esto está bien? ＿＿＿ – No estoy seguro, lo mejor sería preguntárselo al jefe ______ quitarnos de problemas.",
+   "q": "– ¿Te parece que esto está bien?\n– No estoy seguro, lo mejor sería preguntárselo al jefe ______ quitarnos de problemas.",
    "o": [
     "por",
     "para",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "– Al final, ¿______ qué quedamos? ＿＿＿ – Pues mira, las cosas no están claras aún, que no lo sabe nadie.",
+   "q": "– Al final, ¿______ qué quedamos?\n– Pues mira, las cosas no están claras aún, que no lo sabe nadie.",
    "o": [
     "sobre",
     "por",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "– Ayer salimos con esa pareja de ______ te hablé, ¿te acuerdas?, los que trabajaban en el circo. ＿＿＿ – Ah, sí, ahora me acuerdo.",
+   "q": "– Ayer salimos con esa pareja de ______ te hablé, ¿te acuerdas?, los que trabajaban en el circo. – Ah, sí, ahora me acuerdo.",
    "o": [
     "los que",
     "cual",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Te gusta el espectáculo? ＿＿＿ – No, nada. Ya me ______ porque me estoy aburriendo un montón. ¿Tú te quedas?",
+   "q": "– ¿Te gusta el espectáculo?\n– No, nada. Ya me ______ porque me estoy aburriendo un montón. ¿Tú te quedas?",
    "o": [
     "voy a ir",
     "había ido",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Qué le ______ a Ricardo, que no llega? ＿＿＿ – Ya sabes cómo es, seguro que se ha quedado dormido.",
+   "q": "– ¿Qué le ______ a Ricardo, que no llega?\n– Ya sabes cómo es, seguro que se ha quedado dormido.",
    "o": [
     "va a pasar",
     "habrá pasado",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "– Lo siento Jorge, pero no te entiendo. ¿Por qué no me lo has dicho antes? ＿＿＿ – Bueno, mi intención ______ decírtelo el otro día pero......",
+   "q": "– Lo siento Jorge, pero no te entiendo. ¿Por qué no me lo has dicho antes?\n– Bueno, mi intención ______ decírtelo el otro día pero......",
    "o": [
     "había sido",
     "es",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "– La discusión ha sido muy dura. ＿＿＿ – Sí, pero no pienses mal ______ Felipe, él es así.",
+   "q": "– La discusión ha sido muy dura.\n– Sí, pero no pienses mal ______ Felipe, él es así.",
    "o": [
     "a",
     "en",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "– Gracias por recomendarnos ese restaurante, está muy bien. ＿＿＿ – De nada, pero nos han dicho otro, ______ está muy cerca de aquí, todavía mejor.",
+   "q": "– Gracias por recomendarnos ese restaurante, está muy bien.\n– De nada, pero nos han dicho otro, ______ está muy cerca de aquí, todavía mejor.",
    "o": [
     "donde",
     "que",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "– Si no gastaras tanto dinero en las tonterías, ahora ______ comprarte el piso. ＿＿＿ – Ya, ya lo sé.",
+   "q": "– Si no gastaras tanto dinero en las tonterías, ahora ______ comprarte el piso.\n– Ya, ya lo sé.",
    "o": [
     "puedes",
     "podrías",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "– Disculpe. ¿Me permite que le ______ unas preguntas? ＿＿＿ – Sí, dígame.",
+   "q": "– Disculpe. ¿Me permite que le ______ unas preguntas?\n– Sí, dígame.",
    "o": [
     "hago",
     "hiciera",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Cuánto tardarán ______ arreglarnos la nevera? ＿＿＿ – Tres días.",
+   "q": "– ¿Cuánto tardarán ______ arreglarnos la nevera?\n– Tres días.",
    "o": [
     "para",
     "por",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "– Lucía siempre viste a la última. ＿＿＿ – Sí, es verdad. ______ ve un conjunto nuevo, allí está para comprarlo.",
+   "q": "– Lucía siempre viste a la última.\n– Sí, es verdad. ______ ve un conjunto nuevo, allí está para comprarlo.",
    "o": [
     "En cuanto",
     "Como",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Hablaste ayer con Vicente? ¿Viene a la fiesta? ＿＿＿ – Sí, me dijo que ______ hoy en casa de sus padres, pero que trataría de venir.",
+   "q": "– ¿Hablaste ayer con Vicente? ¿Viene a la fiesta?\n– Sí, me dijo que ______ hoy en casa de sus padres, pero que trataría de venir.",
    "o": [
     "comiera",
     "tuviera que comer",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "– Si te gusta, ¿por qué no ______ pruebas? Es muy bonito. ＿＿＿ – Porque es muy caro, no me lo permito.",
+   "q": "– Si te gusta, ¿por qué no ______ pruebas? Es muy bonito.\n– Porque es muy caro, no me lo permito.",
    "o": [
     "se te",
     "lo",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Te duele mucho la rodilla? ＿＿＿ – Ya no, pero ______ me caí, no puedo andar igual.",
+   "q": "– ¿Te duele mucho la rodilla?\n– Ya no, pero ______ me caí, no puedo andar igual.",
    "o": [
     "desde que",
     "cuando",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "– Voy a contarte todo lo que pasó. ＿＿＿ – Me has engañado muchas veces. Yo no me fiaría más ______ ti.",
+   "q": "– Voy a contarte todo lo que pasó.\n– Me has engañado muchas veces. Yo no me fiaría más ______ ti.",
    "o": [
     "en",
     "de",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Cuántos bultos tiene? – Dos. El fragmento marcado（畫線處：bultos）puede ser sustituido por:",
+   "q": "– ¿Cuántos bultos tiene?\n– Dos.\nEl fragmento marcado（畫線處：bultos）puede ser sustituido por:",
    "o": [
     "maletas",
     "tarjetas de crédito",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "– Has hecho un trabajo impecable. Como siempre. ¿Cómo lo haces? – No sé. Me pongo a ello y me sale. El fragmento marcado（畫線處：impecable）puede ser sustituido por:",
+   "q": "– Has hecho un trabajo impecable. Como siempre. ¿Cómo lo haces?\n– No sé. Me pongo a ello y me sale.\nEl fragmento marcado（畫線處：impecable）puede ser sustituido por:",
    "o": [
     "de poca calidad",
     "regular",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 正確。根據閱讀測驗文本，La Colmenita 被描述為一個成功的社會組織範例（ejemplo de organización social exitosa），是一個非政府、民間的兒童劇團。\n❌ (A) 錯誤。文中強調 La Colmenita 並非政府組織，而是民間自發的社會計畫。\n❌ (B) 錯誤。La Colmenita 是兒童劇團，不是帶團赴墨西哥、西班牙、美國的旅行社。\n❌ (D) 錯誤。文中指出其運作獨立於國家直接管轄之外，非直接隸屬國家。\n📚 出處：閱讀測驗文本關於古巴 La Colmenita 兒童劇團的描述",
-   "psg": "¿Es Cuba una \"democracia particular\"? BBC Mundo/ 20 de enero de 2015 Cuando suena el timbre de las escuelas en el barrio del Vedado, en La Habana, un grupo de niños no se va directamente a casa sino a un colorido edificio. Ahípasan horas ensayando. La actuación, la música y el baile incluso ha llevado a algunos de ellos a México, España y Estados Unidos. Lo peculiar de esta escuela es que no fue creada, como la mayoría, por el Partido Comunista de Cuba, sino por un ciudadano particular. Y \"La Colmenita\" aparece como un ejemplo de organización social exitosa que no depende directamente del Estado. Durante un descanso, los jóvenes músicos le hablaron al corresponsal de la BBC en Cuba, Will Grant, sobre sus esperanzas de futuro después del histórico anuncio de nuevos lazos con EE.UU. Además de tener \"otro amigo\", como dijeron, algunos están especialmente emocionados por la idea de que tendrán más acceso a internet, una herramienta que Washington considera necesaria en la \"democratización\" de la isla. Pero los jóvenes de La Colmenita consideran que viven en una democracia. Ana María, de 15 años, explica con el ejemplo de su escuela.\"En cada escuela en Cuba, tenemos nuestra propia organización y elegimos un miembro cada año para representarnos en las reuniones de los profesores. Esto, para mí, es el mejor ejemplo de democracia que hay\", le dice a Grant. Pero pese a que las aulas de Cuba podrían ser democracias ejemplares, los críticos dicen que el parlamento cubano no lo es. El gobierno subraya que el electorado vota por cada diputado de la Asamblea. Pero la mitad de los candidatos son elegidos por instituciones del Estado. Y la otra mitad son delegados propuestos en cada barrio. En la última elección había un solo candidato por cada circunscripción. Es decir, los cubanos sólo tenían una alternativa. Además, los nombramientos en los niveles más altos del gobierno siguen firmemente en manos del Partido Comunista. El editor de la revista política Temas, Rafael Hernández, reconoce que hay una brecha entre los procesos participativos en Cuba: \"Yo diría que la democracia a nivel local funciona mejor que a nivel nacional\", observa.\"En las asambleas de distrito, los delegados del poder popular son elegidos por la gente, la lista de candidatos está formada por los ciudadanos. Pero cuanto más subes, el sistema se pone menos democrático. Esto es un problema, pero quizás no sólo en Cuba\"."
+   "psg": "¿Es Cuba una \"democracia particular\"? BBC Mundo/ 20 de enero de 2015 Cuando suena el timbre de las escuelas en el barrio del Vedado, en La Habana, un grupo de niños no se va directamente a casa sino a un colorido edificio. Ahípasan horas ensayando.\nLa actuación, la música y el baile incluso ha llevado a algunos de ellos a México, España y Estados Unidos. Lo peculiar de esta escuela es que no fue creada, como la mayoría, por el Partido Comunista de Cuba, sino por un ciudadano particular. Y \"La Colmenita\" aparece como un ejemplo de organización social exitosa que no depende directamente del Estado.\nDurante un descanso, los jóvenes músicos le hablaron al corresponsal de la BBC en Cuba, Will Grant, sobre sus esperanzas de futuro después del histórico anuncio de nuevos lazos con EE.UU. Además de tener \"otro amigo\", como dijeron, algunos están especialmente emocionados por la idea de que tendrán más acceso a internet, una herramienta que Washington considera necesaria en la \"democratización\" de la isla.\nPero los jóvenes de La Colmenita consideran que viven en una democracia. Ana María, de 15 años, explica con el ejemplo de su escuela.\"En cada escuela en Cuba, tenemos nuestra propia organización y elegimos un miembro cada año para representarnos en las reuniones de los profesores. Esto, para mí, es el mejor ejemplo de democracia que hay\", le dice a Grant.\nPero pese a que las aulas de Cuba podrían ser democracias ejemplares, los críticos dicen que el parlamento cubano no lo es. El gobierno subraya que el electorado vota por cada diputado de la Asamblea. Pero la mitad de los candidatos son elegidos por instituciones del Estado. Y la otra mitad son delegados propuestos en cada barrio. En la última elección había un solo candidato por cada circunscripción. Es decir, los cubanos sólo tenían una alternativa.\nAdemás, los nombramientos en los niveles más altos del gobierno siguen firmemente en manos del Partido Comunista. El editor de la revista política Temas, Rafael Hernández, reconoce que hay una brecha entre los procesos participativos en Cuba: \"Yo diría que la democracia a nivel local funciona mejor que a nivel nacional\", observa.\"En las asambleas de distrito, los delegados del poder popular son elegidos por la gente, la lista de candidatos está formada por los ciudadanos. Pero cuanto más subes, el sistema se pone menos democrático. Esto es un problema, pero quizás no sólo en Cuba\"."
   },
   {
    "n": 72,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 正確。根據文本，古巴與美國關係正常化將使古巴的網路使用更為普及、上網管道增加（permitirán que haya más acceso a internet en Cuba）。\n❌ (A) 錯誤。文中並未說新關係會剝奪古巴人使用網路的權利，反而是擴大使用。\n❌ (C) 錯誤。文本重點在網路普及，非單純吸引更多觀光客。\n❌ (D) 錯誤。文中未提古巴人拒絕這些新關係。\n📚 出處：閱讀測驗文本關於古巴與美國關係及網路使用的段落",
-   "psg": "¿Es Cuba una \"democracia particular\"? BBC Mundo/ 20 de enero de 2015 Cuando suena el timbre de las escuelas en el barrio del Vedado, en La Habana, un grupo de niños no se va directamente a casa sino a un colorido edificio. Ahípasan horas ensayando. La actuación, la música y el baile incluso ha llevado a algunos de ellos a México, España y Estados Unidos. Lo peculiar de esta escuela es que no fue creada, como la mayoría, por el Partido Comunista de Cuba, sino por un ciudadano particular. Y \"La Colmenita\" aparece como un ejemplo de organización social exitosa que no depende directamente del Estado. Durante un descanso, los jóvenes músicos le hablaron al corresponsal de la BBC en Cuba, Will Grant, sobre sus esperanzas de futuro después del histórico anuncio de nuevos lazos con EE.UU. Además de tener \"otro amigo\", como dijeron, algunos están especialmente emocionados por la idea de que tendrán más acceso a internet, una herramienta que Washington considera necesaria en la \"democratización\" de la isla. Pero los jóvenes de La Colmenita consideran que viven en una democracia. Ana María, de 15 años, explica con el ejemplo de su escuela.\"En cada escuela en Cuba, tenemos nuestra propia organización y elegimos un miembro cada año para representarnos en las reuniones de los profesores. Esto, para mí, es el mejor ejemplo de democracia que hay\", le dice a Grant. Pero pese a que las aulas de Cuba podrían ser democracias ejemplares, los críticos dicen que el parlamento cubano no lo es. El gobierno subraya que el electorado vota por cada diputado de la Asamblea. Pero la mitad de los candidatos son elegidos por instituciones del Estado. Y la otra mitad son delegados propuestos en cada barrio. En la última elección había un solo candidato por cada circunscripción. Es decir, los cubanos sólo tenían una alternativa. Además, los nombramientos en los niveles más altos del gobierno siguen firmemente en manos del Partido Comunista. El editor de la revista política Temas, Rafael Hernández, reconoce que hay una brecha entre los procesos participativos en Cuba: \"Yo diría que la democracia a nivel local funciona mejor que a nivel nacional\", observa.\"En las asambleas de distrito, los delegados del poder popular son elegidos por la gente, la lista de candidatos está formada por los ciudadanos. Pero cuanto más subes, el sistema se pone menos democrático. Esto es un problema, pero quizás no sólo en Cuba\"."
+   "psg": "¿Es Cuba una \"democracia particular\"? BBC Mundo/ 20 de enero de 2015 Cuando suena el timbre de las escuelas en el barrio del Vedado, en La Habana, un grupo de niños no se va directamente a casa sino a un colorido edificio. Ahípasan horas ensayando.\nLa actuación, la música y el baile incluso ha llevado a algunos de ellos a México, España y Estados Unidos. Lo peculiar de esta escuela es que no fue creada, como la mayoría, por el Partido Comunista de Cuba, sino por un ciudadano particular. Y \"La Colmenita\" aparece como un ejemplo de organización social exitosa que no depende directamente del Estado.\nDurante un descanso, los jóvenes músicos le hablaron al corresponsal de la BBC en Cuba, Will Grant, sobre sus esperanzas de futuro después del histórico anuncio de nuevos lazos con EE.UU. Además de tener \"otro amigo\", como dijeron, algunos están especialmente emocionados por la idea de que tendrán más acceso a internet, una herramienta que Washington considera necesaria en la \"democratización\" de la isla.\nPero los jóvenes de La Colmenita consideran que viven en una democracia. Ana María, de 15 años, explica con el ejemplo de su escuela.\"En cada escuela en Cuba, tenemos nuestra propia organización y elegimos un miembro cada año para representarnos en las reuniones de los profesores. Esto, para mí, es el mejor ejemplo de democracia que hay\", le dice a Grant.\nPero pese a que las aulas de Cuba podrían ser democracias ejemplares, los críticos dicen que el parlamento cubano no lo es. El gobierno subraya que el electorado vota por cada diputado de la Asamblea. Pero la mitad de los candidatos son elegidos por instituciones del Estado. Y la otra mitad son delegados propuestos en cada barrio. En la última elección había un solo candidato por cada circunscripción. Es decir, los cubanos sólo tenían una alternativa.\nAdemás, los nombramientos en los niveles más altos del gobierno siguen firmemente en manos del Partido Comunista. El editor de la revista política Temas, Rafael Hernández, reconoce que hay una brecha entre los procesos participativos en Cuba: \"Yo diría que la democracia a nivel local funciona mejor que a nivel nacional\", observa.\"En las asambleas de distrito, los delegados del poder popular son elegidos por la gente, la lista de candidatos está formada por los ciudadanos. Pero cuanto más subes, el sistema se pone menos democrático. Esto es un problema, pero quizás no sólo en Cuba\"."
   },
   {
    "n": 73,
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 正確。受訪的年輕古巴女性 Ana María 認為，因為學生有自己的組織，古巴人自認生活在民主之中（viven en una democracia porque tienen su propia organización）。\n❌ (A) 錯誤。文中 Ana María 未主張政府控制一切包括學校代表選舉。\n❌ (B) 錯誤。她並未稱選舉學生代表的方式就是民主，而是強調有自己的組織。\n❌ (D) 錯誤。文中未特別強調她「應該」參與選舉，而是描述既有組織的存在。\n📚 出處：閱讀測驗文本中 Ana María 的訪談內容",
-   "psg": "¿Es Cuba una \"democracia particular\"? BBC Mundo/ 20 de enero de 2015 Cuando suena el timbre de las escuelas en el barrio del Vedado, en La Habana, un grupo de niños no se va directamente a casa sino a un colorido edificio. Ahípasan horas ensayando. La actuación, la música y el baile incluso ha llevado a algunos de ellos a México, España y Estados Unidos. Lo peculiar de esta escuela es que no fue creada, como la mayoría, por el Partido Comunista de Cuba, sino por un ciudadano particular. Y \"La Colmenita\" aparece como un ejemplo de organización social exitosa que no depende directamente del Estado. Durante un descanso, los jóvenes músicos le hablaron al corresponsal de la BBC en Cuba, Will Grant, sobre sus esperanzas de futuro después del histórico anuncio de nuevos lazos con EE.UU. Además de tener \"otro amigo\", como dijeron, algunos están especialmente emocionados por la idea de que tendrán más acceso a internet, una herramienta que Washington considera necesaria en la \"democratización\" de la isla. Pero los jóvenes de La Colmenita consideran que viven en una democracia. Ana María, de 15 años, explica con el ejemplo de su escuela.\"En cada escuela en Cuba, tenemos nuestra propia organización y elegimos un miembro cada año para representarnos en las reuniones de los profesores. Esto, para mí, es el mejor ejemplo de democracia que hay\", le dice a Grant. Pero pese a que las aulas de Cuba podrían ser democracias ejemplares, los críticos dicen que el parlamento cubano no lo es. El gobierno subraya que el electorado vota por cada diputado de la Asamblea. Pero la mitad de los candidatos son elegidos por instituciones del Estado. Y la otra mitad son delegados propuestos en cada barrio. En la última elección había un solo candidato por cada circunscripción. Es decir, los cubanos sólo tenían una alternativa. Además, los nombramientos en los niveles más altos del gobierno siguen firmemente en manos del Partido Comunista. El editor de la revista política Temas, Rafael Hernández, reconoce que hay una brecha entre los procesos participativos en Cuba: \"Yo diría que la democracia a nivel local funciona mejor que a nivel nacional\", observa.\"En las asambleas de distrito, los delegados del poder popular son elegidos por la gente, la lista de candidatos está formada por los ciudadanos. Pero cuanto más subes, el sistema se pone menos democrático. Esto es un problema, pero quizás no sólo en Cuba\"."
+   "psg": "¿Es Cuba una \"democracia particular\"? BBC Mundo/ 20 de enero de 2015 Cuando suena el timbre de las escuelas en el barrio del Vedado, en La Habana, un grupo de niños no se va directamente a casa sino a un colorido edificio. Ahípasan horas ensayando.\nLa actuación, la música y el baile incluso ha llevado a algunos de ellos a México, España y Estados Unidos. Lo peculiar de esta escuela es que no fue creada, como la mayoría, por el Partido Comunista de Cuba, sino por un ciudadano particular. Y \"La Colmenita\" aparece como un ejemplo de organización social exitosa que no depende directamente del Estado.\nDurante un descanso, los jóvenes músicos le hablaron al corresponsal de la BBC en Cuba, Will Grant, sobre sus esperanzas de futuro después del histórico anuncio de nuevos lazos con EE.UU. Además de tener \"otro amigo\", como dijeron, algunos están especialmente emocionados por la idea de que tendrán más acceso a internet, una herramienta que Washington considera necesaria en la \"democratización\" de la isla.\nPero los jóvenes de La Colmenita consideran que viven en una democracia. Ana María, de 15 años, explica con el ejemplo de su escuela.\"En cada escuela en Cuba, tenemos nuestra propia organización y elegimos un miembro cada año para representarnos en las reuniones de los profesores. Esto, para mí, es el mejor ejemplo de democracia que hay\", le dice a Grant.\nPero pese a que las aulas de Cuba podrían ser democracias ejemplares, los críticos dicen que el parlamento cubano no lo es. El gobierno subraya que el electorado vota por cada diputado de la Asamblea. Pero la mitad de los candidatos son elegidos por instituciones del Estado. Y la otra mitad son delegados propuestos en cada barrio. En la última elección había un solo candidato por cada circunscripción. Es decir, los cubanos sólo tenían una alternativa.\nAdemás, los nombramientos en los niveles más altos del gobierno siguen firmemente en manos del Partido Comunista. El editor de la revista política Temas, Rafael Hernández, reconoce que hay una brecha entre los procesos participativos en Cuba: \"Yo diría que la democracia a nivel local funciona mejor que a nivel nacional\", observa.\"En las asambleas de distrito, los delegados del poder popular son elegidos por la gente, la lista de candidatos está formada por los ciudadanos. Pero cuanto más subes, el sistema se pone menos democrático. Esto es un problema, pero quizás no sólo en Cuba\"."
   },
   {
    "n": 74,
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 正確。根據文本，古巴政府強調選民是逐位投票選出議會代表（el electorado vota por cada diputado de la Asamblea）。\n❌ (B) 錯誤。文中指出古巴的教室並非民主典範，故不能說教室與議會都是典範。\n❌ (C) 錯誤。文本對議會是否為民主典範有所質疑，非如選項所述肯定議會。\n❌ (D) 錯誤。文中指出選舉中往往只有單一候選人，並非總有多個選擇。\n📚 出處：閱讀測驗文本關於古巴選舉制度的段落",
-   "psg": "¿Es Cuba una \"democracia particular\"? BBC Mundo/ 20 de enero de 2015 Cuando suena el timbre de las escuelas en el barrio del Vedado, en La Habana, un grupo de niños no se va directamente a casa sino a un colorido edificio. Ahípasan horas ensayando. La actuación, la música y el baile incluso ha llevado a algunos de ellos a México, España y Estados Unidos. Lo peculiar de esta escuela es que no fue creada, como la mayoría, por el Partido Comunista de Cuba, sino por un ciudadano particular. Y \"La Colmenita\" aparece como un ejemplo de organización social exitosa que no depende directamente del Estado. Durante un descanso, los jóvenes músicos le hablaron al corresponsal de la BBC en Cuba, Will Grant, sobre sus esperanzas de futuro después del histórico anuncio de nuevos lazos con EE.UU. Además de tener \"otro amigo\", como dijeron, algunos están especialmente emocionados por la idea de que tendrán más acceso a internet, una herramienta que Washington considera necesaria en la \"democratización\" de la isla. Pero los jóvenes de La Colmenita consideran que viven en una democracia. Ana María, de 15 años, explica con el ejemplo de su escuela.\"En cada escuela en Cuba, tenemos nuestra propia organización y elegimos un miembro cada año para representarnos en las reuniones de los profesores. Esto, para mí, es el mejor ejemplo de democracia que hay\", le dice a Grant. Pero pese a que las aulas de Cuba podrían ser democracias ejemplares, los críticos dicen que el parlamento cubano no lo es. El gobierno subraya que el electorado vota por cada diputado de la Asamblea. Pero la mitad de los candidatos son elegidos por instituciones del Estado. Y la otra mitad son delegados propuestos en cada barrio. En la última elección había un solo candidato por cada circunscripción. Es decir, los cubanos sólo tenían una alternativa. Además, los nombramientos en los niveles más altos del gobierno siguen firmemente en manos del Partido Comunista. El editor de la revista política Temas, Rafael Hernández, reconoce que hay una brecha entre los procesos participativos en Cuba: \"Yo diría que la democracia a nivel local funciona mejor que a nivel nacional\", observa.\"En las asambleas de distrito, los delegados del poder popular son elegidos por la gente, la lista de candidatos está formada por los ciudadanos. Pero cuanto más subes, el sistema se pone menos democrático. Esto es un problema, pero quizás no sólo en Cuba\"."
+   "psg": "¿Es Cuba una \"democracia particular\"? BBC Mundo/ 20 de enero de 2015 Cuando suena el timbre de las escuelas en el barrio del Vedado, en La Habana, un grupo de niños no se va directamente a casa sino a un colorido edificio. Ahípasan horas ensayando.\nLa actuación, la música y el baile incluso ha llevado a algunos de ellos a México, España y Estados Unidos. Lo peculiar de esta escuela es que no fue creada, como la mayoría, por el Partido Comunista de Cuba, sino por un ciudadano particular. Y \"La Colmenita\" aparece como un ejemplo de organización social exitosa que no depende directamente del Estado.\nDurante un descanso, los jóvenes músicos le hablaron al corresponsal de la BBC en Cuba, Will Grant, sobre sus esperanzas de futuro después del histórico anuncio de nuevos lazos con EE.UU. Además de tener \"otro amigo\", como dijeron, algunos están especialmente emocionados por la idea de que tendrán más acceso a internet, una herramienta que Washington considera necesaria en la \"democratización\" de la isla.\nPero los jóvenes de La Colmenita consideran que viven en una democracia. Ana María, de 15 años, explica con el ejemplo de su escuela.\"En cada escuela en Cuba, tenemos nuestra propia organización y elegimos un miembro cada año para representarnos en las reuniones de los profesores. Esto, para mí, es el mejor ejemplo de democracia que hay\", le dice a Grant.\nPero pese a que las aulas de Cuba podrían ser democracias ejemplares, los críticos dicen que el parlamento cubano no lo es. El gobierno subraya que el electorado vota por cada diputado de la Asamblea. Pero la mitad de los candidatos son elegidos por instituciones del Estado. Y la otra mitad son delegados propuestos en cada barrio. En la última elección había un solo candidato por cada circunscripción. Es decir, los cubanos sólo tenían una alternativa.\nAdemás, los nombramientos en los niveles más altos del gobierno siguen firmemente en manos del Partido Comunista. El editor de la revista política Temas, Rafael Hernández, reconoce que hay una brecha entre los procesos participativos en Cuba: \"Yo diría que la democracia a nivel local funciona mejor que a nivel nacional\", observa.\"En las asambleas de distrito, los delegados del poder popular son elegidos por la gente, la lista de candidatos está formada por los ciudadanos. Pero cuanto más subes, el sistema se pone menos democrático. Esto es un problema, pero quizás no sólo en Cuba\"."
   },
   {
    "n": 75,
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 正確。《Temas》雜誌編輯 Rafael Hernández 指出，政府層級越高，體制反而越不民主（cuanto más sube el nivel del gobierno, el sistema se pone menos democrático）。\n❌ (A) 錯誤。文中指出參與程序之間存在落差（brecha），並非毫無落差。\n❌ (B) 錯誤。Hernández 認為國家層級民主運作比地方層級更差，非更好。\n❌ (C) 錯誤。與文本所述方向相反，愈高層級反而愈不民主。\n📚 出處：閱讀測驗文本中 Rafael Hernández 的評論",
-   "psg": "¿Es Cuba una \"democracia particular\"? BBC Mundo/ 20 de enero de 2015 Cuando suena el timbre de las escuelas en el barrio del Vedado, en La Habana, un grupo de niños no se va directamente a casa sino a un colorido edificio. Ahípasan horas ensayando. La actuación, la música y el baile incluso ha llevado a algunos de ellos a México, España y Estados Unidos. Lo peculiar de esta escuela es que no fue creada, como la mayoría, por el Partido Comunista de Cuba, sino por un ciudadano particular. Y \"La Colmenita\" aparece como un ejemplo de organización social exitosa que no depende directamente del Estado. Durante un descanso, los jóvenes músicos le hablaron al corresponsal de la BBC en Cuba, Will Grant, sobre sus esperanzas de futuro después del histórico anuncio de nuevos lazos con EE.UU. Además de tener \"otro amigo\", como dijeron, algunos están especialmente emocionados por la idea de que tendrán más acceso a internet, una herramienta que Washington considera necesaria en la \"democratización\" de la isla. Pero los jóvenes de La Colmenita consideran que viven en una democracia. Ana María, de 15 años, explica con el ejemplo de su escuela.\"En cada escuela en Cuba, tenemos nuestra propia organización y elegimos un miembro cada año para representarnos en las reuniones de los profesores. Esto, para mí, es el mejor ejemplo de democracia que hay\", le dice a Grant. Pero pese a que las aulas de Cuba podrían ser democracias ejemplares, los críticos dicen que el parlamento cubano no lo es. El gobierno subraya que el electorado vota por cada diputado de la Asamblea. Pero la mitad de los candidatos son elegidos por instituciones del Estado. Y la otra mitad son delegados propuestos en cada barrio. En la última elección había un solo candidato por cada circunscripción. Es decir, los cubanos sólo tenían una alternativa. Además, los nombramientos en los niveles más altos del gobierno siguen firmemente en manos del Partido Comunista. El editor de la revista política Temas, Rafael Hernández, reconoce que hay una brecha entre los procesos participativos en Cuba: \"Yo diría que la democracia a nivel local funciona mejor que a nivel nacional\", observa.\"En las asambleas de distrito, los delegados del poder popular son elegidos por la gente, la lista de candidatos está formada por los ciudadanos. Pero cuanto más subes, el sistema se pone menos democrático. Esto es un problema, pero quizás no sólo en Cuba\"."
+   "psg": "¿Es Cuba una \"democracia particular\"? BBC Mundo/ 20 de enero de 2015 Cuando suena el timbre de las escuelas en el barrio del Vedado, en La Habana, un grupo de niños no se va directamente a casa sino a un colorido edificio. Ahípasan horas ensayando.\nLa actuación, la música y el baile incluso ha llevado a algunos de ellos a México, España y Estados Unidos. Lo peculiar de esta escuela es que no fue creada, como la mayoría, por el Partido Comunista de Cuba, sino por un ciudadano particular. Y \"La Colmenita\" aparece como un ejemplo de organización social exitosa que no depende directamente del Estado.\nDurante un descanso, los jóvenes músicos le hablaron al corresponsal de la BBC en Cuba, Will Grant, sobre sus esperanzas de futuro después del histórico anuncio de nuevos lazos con EE.UU. Además de tener \"otro amigo\", como dijeron, algunos están especialmente emocionados por la idea de que tendrán más acceso a internet, una herramienta que Washington considera necesaria en la \"democratización\" de la isla.\nPero los jóvenes de La Colmenita consideran que viven en una democracia. Ana María, de 15 años, explica con el ejemplo de su escuela.\"En cada escuela en Cuba, tenemos nuestra propia organización y elegimos un miembro cada año para representarnos en las reuniones de los profesores. Esto, para mí, es el mejor ejemplo de democracia que hay\", le dice a Grant.\nPero pese a que las aulas de Cuba podrían ser democracias ejemplares, los críticos dicen que el parlamento cubano no lo es. El gobierno subraya que el electorado vota por cada diputado de la Asamblea. Pero la mitad de los candidatos son elegidos por instituciones del Estado. Y la otra mitad son delegados propuestos en cada barrio. En la última elección había un solo candidato por cada circunscripción. Es decir, los cubanos sólo tenían una alternativa.\nAdemás, los nombramientos en los niveles más altos del gobierno siguen firmemente en manos del Partido Comunista. El editor de la revista política Temas, Rafael Hernández, reconoce que hay una brecha entre los procesos participativos en Cuba: \"Yo diría que la democracia a nivel local funciona mejor que a nivel nacional\", observa.\"En las asambleas de distrito, los delegados del poder popular son elegidos por la gente, la lista de candidatos está formada por los ciudadanos. Pero cuanto más subes, el sistema se pone menos democrático. Esto es un problema, pero quizás no sólo en Cuba\"."
   },
   {
    "n": 76,
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 正確。根據文本，這個男孩被描述為非常孤獨（Muy solitario），總是一個人，符合題意。\n❌ (B) 錯誤。文中未描述他虛偽（hipócrita）。\n❌ (C) 錯誤。文中強調他與眾不同、孤獨，而非「和所有人一樣」。\n❌ (D) 錯誤。文中未描述他狡猾（astuto），而是孤僻。\n📚 出處：閱讀測驗文本對男孩性格的描述",
-   "psg": "En aquel tiempo no tuvo ningún amigo. También allí él era distinto a todos. Era torpe, lento, sin gracia. No se ganaba la simpatía de los profesores ni de los muchachos. En el recreo, se sentaba solo en un banco y veía jugar a los demás, sin alegría. Ú nicamente, a veces, en la iglesia lloraba, sin saber por qué. El maestro de Religión no conseguía hacerle aprender el Catecismo y le castigaba de rodillas. Durante las vacaciones de verano se encerraba en su casa, jugando con cajitas de cerillas, bolas de cristal, estampas y rosarios. Hizo un pequeño altar con pedacitos de vela y enterraba a los pájaros muertos. En una ocasión, su padre le trajo un caballo de cartón. Se le rompió una oreja, y el agujero negro le producía mucho miedo. Lo escondió en una habitación, y no jugaba nunca con él. El quería ser santo, como otros niños quieren ser aviadores o toreros. (A. MªMatute)"
+   "psg": "En aquel tiempo no tuvo ningún amigo. También allí él era distinto a todos. Era torpe, lento, sin gracia. No se ganaba la simpatía de los profesores ni de los muchachos. En el recreo, se sentaba solo en un banco y veía jugar a los demás, sin alegría. Ú nicamente, a veces, en la iglesia lloraba, sin saber por qué. El maestro de Religión no conseguía hacerle aprender el Catecismo y le castigaba de rodillas. Durante las vacaciones de verano se encerraba en su casa, jugando con cajitas de cerillas, bolas de cristal, estampas y rosarios. Hizo un pequeño altar con pedacitos de vela y enterraba a los pájaros muertos. En una ocasión, su padre le trajo un caballo de cartón. Se le rompió una oreja, y el agujero negro le producía mucho miedo. Lo escondió en una habitación, y no jugaba nunca con él. El quería ser santo, como otros niños quieren ser aviadores o toreros.\n(A. MªMatute)"
   },
   {
    "n": 77,
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 正確。文本描述這個男孩在下課時間獨自觀察周遭環境（Contemplaba el entorno），而非與人玩耍。\n❌ (A) 錯誤。文中未提及他在下課時自我防衛或打架。\n❌ (C) 錯誤。文中未說他被罰留校。\n❌ (D) 錯誤。文中未提及他在長椅上講道，講道是其他段落的情節。\n📚 出處：閱讀測驗文本關於男孩下課時間行為的描述",
-   "psg": "En aquel tiempo no tuvo ningún amigo. También allí él era distinto a todos. Era torpe, lento, sin gracia. No se ganaba la simpatía de los profesores ni de los muchachos. En el recreo, se sentaba solo en un banco y veía jugar a los demás, sin alegría. Ú nicamente, a veces, en la iglesia lloraba, sin saber por qué. El maestro de Religión no conseguía hacerle aprender el Catecismo y le castigaba de rodillas. Durante las vacaciones de verano se encerraba en su casa, jugando con cajitas de cerillas, bolas de cristal, estampas y rosarios. Hizo un pequeño altar con pedacitos de vela y enterraba a los pájaros muertos. En una ocasión, su padre le trajo un caballo de cartón. Se le rompió una oreja, y el agujero negro le producía mucho miedo. Lo escondió en una habitación, y no jugaba nunca con él. El quería ser santo, como otros niños quieren ser aviadores o toreros. (A. MªMatute)"
+   "psg": "En aquel tiempo no tuvo ningún amigo. También allí él era distinto a todos. Era torpe, lento, sin gracia. No se ganaba la simpatía de los profesores ni de los muchachos. En el recreo, se sentaba solo en un banco y veía jugar a los demás, sin alegría. Ú nicamente, a veces, en la iglesia lloraba, sin saber por qué. El maestro de Religión no conseguía hacerle aprender el Catecismo y le castigaba de rodillas. Durante las vacaciones de verano se encerraba en su casa, jugando con cajitas de cerillas, bolas de cristal, estampas y rosarios. Hizo un pequeño altar con pedacitos de vela y enterraba a los pájaros muertos. En una ocasión, su padre le trajo un caballo de cartón. Se le rompió una oreja, y el agujero negro le producía mucho miedo. Lo escondió en una habitación, y no jugaba nunca con él. El quería ser santo, como otros niños quieren ser aviadores o toreros.\n(A. MªMatute)"
   },
   {
    "n": 78,
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 正確。當問及男孩在教堂為何哭泣時，文本指出沒有人知道原因（Nadie tenía idea）。\n❌ (A) 錯誤。文中未說宗教課老師懲罰他。\n❌ (B) 錯誤。文中未明確說他因害怕而哭。\n❌ (D) 錯誤。文中未提其他男孩不願與他玩耍導致他哭泣。\n📚 出處：閱讀測驗文本關於男孩在教堂哭泣的情節",
-   "psg": "En aquel tiempo no tuvo ningún amigo. También allí él era distinto a todos. Era torpe, lento, sin gracia. No se ganaba la simpatía de los profesores ni de los muchachos. En el recreo, se sentaba solo en un banco y veía jugar a los demás, sin alegría. Ú nicamente, a veces, en la iglesia lloraba, sin saber por qué. El maestro de Religión no conseguía hacerle aprender el Catecismo y le castigaba de rodillas. Durante las vacaciones de verano se encerraba en su casa, jugando con cajitas de cerillas, bolas de cristal, estampas y rosarios. Hizo un pequeño altar con pedacitos de vela y enterraba a los pájaros muertos. En una ocasión, su padre le trajo un caballo de cartón. Se le rompió una oreja, y el agujero negro le producía mucho miedo. Lo escondió en una habitación, y no jugaba nunca con él. El quería ser santo, como otros niños quieren ser aviadores o toreros. (A. MªMatute)"
+   "psg": "En aquel tiempo no tuvo ningún amigo. También allí él era distinto a todos. Era torpe, lento, sin gracia. No se ganaba la simpatía de los profesores ni de los muchachos. En el recreo, se sentaba solo en un banco y veía jugar a los demás, sin alegría. Ú nicamente, a veces, en la iglesia lloraba, sin saber por qué. El maestro de Religión no conseguía hacerle aprender el Catecismo y le castigaba de rodillas. Durante las vacaciones de verano se encerraba en su casa, jugando con cajitas de cerillas, bolas de cristal, estampas y rosarios. Hizo un pequeño altar con pedacitos de vela y enterraba a los pájaros muertos. En una ocasión, su padre le trajo un caballo de cartón. Se le rompió una oreja, y el agujero negro le producía mucho miedo. Lo escondió en una habitación, y no jugaba nunca con él. El quería ser santo, como otros niños quieren ser aviadores o toreros.\n(A. MªMatute)"
   },
   {
    "n": 79,
@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 正確。男孩假期玩的玩具與遊戲（如扮演神職人員、講道等）暗示他日後想成為神父（El cura）。\n❌ (A) 錯誤。「El caballero」意為騎士或紳士，與玩具情節不符。\n❌ (B) 錯誤。「El panadero」意為麵包師，與文本描述不符。\n❌ (C) 錯誤。「El psiquiatra」意為精神科醫師，與玩具暗示無關。\n📚 出處：閱讀測驗文本中男孩假期玩具與遊戲的象徵意義",
-   "psg": "En aquel tiempo no tuvo ningún amigo. También allí él era distinto a todos. Era torpe, lento, sin gracia. No se ganaba la simpatía de los profesores ni de los muchachos. En el recreo, se sentaba solo en un banco y veía jugar a los demás, sin alegría. Ú nicamente, a veces, en la iglesia lloraba, sin saber por qué. El maestro de Religión no conseguía hacerle aprender el Catecismo y le castigaba de rodillas. Durante las vacaciones de verano se encerraba en su casa, jugando con cajitas de cerillas, bolas de cristal, estampas y rosarios. Hizo un pequeño altar con pedacitos de vela y enterraba a los pájaros muertos. En una ocasión, su padre le trajo un caballo de cartón. Se le rompió una oreja, y el agujero negro le producía mucho miedo. Lo escondió en una habitación, y no jugaba nunca con él. El quería ser santo, como otros niños quieren ser aviadores o toreros. (A. MªMatute)"
+   "psg": "En aquel tiempo no tuvo ningún amigo. También allí él era distinto a todos. Era torpe, lento, sin gracia. No se ganaba la simpatía de los profesores ni de los muchachos. En el recreo, se sentaba solo en un banco y veía jugar a los demás, sin alegría. Ú nicamente, a veces, en la iglesia lloraba, sin saber por qué. El maestro de Religión no conseguía hacerle aprender el Catecismo y le castigaba de rodillas. Durante las vacaciones de verano se encerraba en su casa, jugando con cajitas de cerillas, bolas de cristal, estampas y rosarios. Hizo un pequeño altar con pedacitos de vela y enterraba a los pájaros muertos. En una ocasión, su padre le trajo un caballo de cartón. Se le rompió una oreja, y el agujero negro le producía mucho miedo. Lo escondió en una habitación, y no jugaba nunca con él. El quería ser santo, como otros niños quieren ser aviadores o toreros.\n(A. MªMatute)"
   },
   {
    "n": 80,
@@ -1143,7 +1143,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 正確。文本結尾指出這個男孩長大後想成為一個有德行的人（Un hombre virtuoso），與其宗教性的童年遊戲相呼應。\n❌ (A) 錯誤。「Un hombre bélico」意為好戰之人，與文本描述不符。\n❌ (B) 錯誤。「Un hombre célebre」意為名人，文本未提此志向。\n❌ (C) 錯誤。「Un hombre avaro」意為吝嗇之人，與文本不符。\n📚 出處：閱讀測驗文本結尾關於男孩志向的描述",
-   "psg": "En aquel tiempo no tuvo ningún amigo. También allí él era distinto a todos. Era torpe, lento, sin gracia. No se ganaba la simpatía de los profesores ni de los muchachos. En el recreo, se sentaba solo en un banco y veía jugar a los demás, sin alegría. Ú nicamente, a veces, en la iglesia lloraba, sin saber por qué. El maestro de Religión no conseguía hacerle aprender el Catecismo y le castigaba de rodillas. Durante las vacaciones de verano se encerraba en su casa, jugando con cajitas de cerillas, bolas de cristal, estampas y rosarios. Hizo un pequeño altar con pedacitos de vela y enterraba a los pájaros muertos. En una ocasión, su padre le trajo un caballo de cartón. Se le rompió una oreja, y el agujero negro le producía mucho miedo. Lo escondió en una habitación, y no jugaba nunca con él. El quería ser santo, como otros niños quieren ser aviadores o toreros. (A. MªMatute)"
+   "psg": "En aquel tiempo no tuvo ningún amigo. También allí él era distinto a todos. Era torpe, lento, sin gracia. No se ganaba la simpatía de los profesores ni de los muchachos. En el recreo, se sentaba solo en un banco y veía jugar a los demás, sin alegría. Ú nicamente, a veces, en la iglesia lloraba, sin saber por qué. El maestro de Religión no conseguía hacerle aprender el Catecismo y le castigaba de rodillas. Durante las vacaciones de verano se encerraba en su casa, jugando con cajitas de cerillas, bolas de cristal, estampas y rosarios. Hizo un pequeño altar con pedacitos de vela y enterraba a los pájaros muertos. En una ocasión, su padre le trajo un caballo de cartón. Se le rompió una oreja, y el agujero negro le producía mucho miedo. Lo escondió en una habitación, y no jugaba nunca con él. El quería ser santo, como otros niños quieren ser aviadores o toreros.\n(A. MªMatute)"
   }
  ]
 };

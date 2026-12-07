@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Welche Ausrede passt nicht?„Sie kommen wieder einmal zu spät zur Arbeit.“",
+   "q": "Welche Ausrede passt nicht?\n„Sie kommen wieder einmal zu spät zur Arbeit.“",
    "o": [
     "„Ich war pünktlich an der Haltestelle, aber der Bus kam nicht.“",
     "„Der Wecker ging nicht.“",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Welche Antwort passt nicht?A: Vielen Dank! ＿＿＿ B: ＿＿＿",
+   "q": "Welche Antwort passt nicht?\nA: Vielen Dank! ＿＿＿ B: ＿＿＿",
    "o": [
     "Keine Ursache.",
     "Gern geschehen.",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Welcher Satz hat die gleiche Bedeutung? Ich habe vor drei Jahren angefangen, Deutsch zu lernen.",
+   "q": "Welcher Satz hat die gleiche Bedeutung?\nIch habe vor drei Jahren angefangen, Deutsch zu lernen.",
    "o": [
     "Ich lerne seit drei Jahren Deutsch.",
     "Ich habe ab drei Jahren Deutsch gelernt.",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 文章主旨為透過運動與健康飲食，即使年長也能保持健康，故標題「Durch Sport und gesunde Ernährung fit auch im Alter」最貼切。\n❌ (A) 「什麼都不做越來越重要」與文章倡導運動飲食之旨意完全相反。\n❌ (B) 「藉運動年老後不再生病」過於絕對，文中強調的是保持健康、降低風險，非完全免疫。\n❌ (D) 「越來越多老年人上健身房」僅為部分細節，非全文主旨。\n📚 出處：德語閱讀測驗：文章主旨（Überschrift）與內容對應之判斷",
-   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun. „Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
+   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun.\n„Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
   },
   {
    "n": 72,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「Dafür bin ich schon zu alt」意為「我已經太老（做這件事）了」，文章視之為不想為自身健康付出的藉口。\n❌ (B) 文中並未指出說話者仍期待自己保持健康，此推論超出文本。\n❌ (C) 該句並非成語，且意思與「我很健康」相反。\n❌ (D) 「Sport ist Mord」是另一句德語俗語，與本句意思不同。\n📚 出處：德語閱讀測驗：文句語意推論（zu alt sein 作為藉口）",
-   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun. „Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
+   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun.\n„Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
   },
   {
    "n": 73,
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 文中「Das Rezept ist sehr einfach」為比喻用法，意指年長者保持健康的方法很簡單：多運動、合理飲食。\n❌ (A) 此處 Rezept 非指烹飪食譜，誤解為字面意義。\n❌ (B) 文中未提及休閒活動（Freizeitangebote），與文意無關。\n❌ (D) 上健身房運動僅為文中一項舉例，非該句強調之重點。\n📚 出處：德語閱讀測驗：Rezept 一詞之比喻義（方法、秘方）",
-   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun. „Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
+   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun.\n„Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
   },
   {
    "n": 74,
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 文中科學家證明即使超過 65 歲，仍可改善健康狀況，故選「Es ist durchaus möglich, Gesundheit zu verbessern, wenn man älter als 65 Jahre ist」。\n❌ (A) 文中否定「太遲」的說法，與研究結論相反。\n❌ (C) 文中指出運動與飲食可避免或減緩老年疾病，此選項與之矛盾。\n❌ (D) 文中強調運動有益，並非危險，此說法錯誤。\n📚 出處：德語閱讀測驗：科學研究結論之理解（運動與飲食可改善老年人健康）",
-   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun. „Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
+   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun.\n„Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
   },
   {
    "n": 75,
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 更多運動與健康飲食能正面影響我們的健康，此為文章核心論點，句子結構亦正確。\n❌ (A) 該句文法正確，但選項本身並非文章重點結論（且題目要選文章正確敘述）；依文意重點應為 (D)，此項亦可能被誤選，但在文中並非主要陳述。\n❌ (B) 文中指出健康不僅取決於基因，運動亦大有幫助，此選項與文意相反。\n❌ (C) 文中並不主張老年疾病只能靠藥物治癒，說法錯誤。\n📚 出處：德語閱讀測驗：文章主旨句之辨識（運動與飲食對健康之正面影響）",
-   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun. „Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
+   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun.\n„Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
   },
   {
    "n": 76,

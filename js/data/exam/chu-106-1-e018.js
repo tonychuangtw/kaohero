@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "請問下列程式中，printf( “\\n” )總共執行幾次？for (i=1; i<=4; i++){ for (j=1; j<5; j++)printf( “*” );printf( “\\n” );}",
+   "q": "請問下列程式中，printf( “\\n” )總共執行幾次？\nfor (i=1; i<=4; i++)\n{ for (j=1; j<5; j++)\n      printf( “*” );\n    printf( “\\n” );\n}",
    "o": [
     "5",
     "4",

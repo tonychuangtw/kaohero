@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "一名墜樓的傷患，抵達急診時，檢查發現以下徵候：①氣管往右側偏移 ②左側胸部呼吸聲微弱 ③左側胸壁出現皮下氣腫（subcutaneous emphysema） ④收縮壓低於90 mmHg ⑤呼吸速率每分鐘26次。則下列何種診斷最為可能？",
+   "q": "一名墜樓的傷患，抵達急診時，檢查發現以下徵候：①氣管往右側偏移 ②左側胸部呼吸聲微弱 ③左側胸壁出現皮下氣腫（subcutaneous emphysema） ④收縮壓低於90 mmHg\n⑤呼吸速率每分鐘26次。則下列何種診斷最為可能？",
    "o": [
     "右側大量血胸（right massive hemothorax）",
     "右側張力性氣胸（right tension pneumothorax）",

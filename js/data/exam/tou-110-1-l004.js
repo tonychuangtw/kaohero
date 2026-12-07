@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: Your suitcase is a bit heavy. You’ll need to pay for an excess baggage fee. Passenger: Oh. What’s the weight ＿＿＿ ?",
+   "q": "Clerk: Your suitcase is a bit heavy. You’ll need to pay for an excess baggage fee.\nPassenger: Oh. What’s the weight ＿＿＿ ?",
    "o": [
     "limit",
     "limitation",
@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Sharon: ＿＿＿ Front desk: Local calls and room to room calls are free of charge. Domestic long distance calls are3 dollars per minute. International calls are various depending on which country.",
+   "q": "Sharon: ＿＿＿\nFront desk: Local calls and room to room calls are free of charge. Domestic long distance calls are3 dollars per minute. International calls are various depending on which country.",
    "o": [
     "How do you charge for each call?",
     "Do you have Wi-Fi services?",
@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Passenger: Could I have an aisle seat? I want to keep my guitar with me. Check- in clerk: Oh, I’m sorry. The aisle should not be ＿＿＿ by any personal belonging.",
+   "q": "Passenger: Could I have an aisle seat? I want to keep my guitar with me.\nCheck- in clerk: Oh, I’m sorry. The aisle should not be ＿＿＿ by any personal belonging.",
    "o": [
     "banned",
     "blocked",
@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Customer: I would like to return this shirt because it doesn’t fit. Clerk: I’m sorry. This shirt was on sale. We don’t give a ＿＿＿ if the item is on sale.",
+   "q": "Customer: I would like to return this shirt because it doesn’t fit.\nClerk: I’m sorry. This shirt was on sale. We don’t give a ＿＿＿ if the item is on sale.",
    "o": [
     "refund",
     "reunion",
@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "A: Oh, my God! My passport is missing. B: Calm down! Let us report it to the local police authorities and contact the nearest Embassy. They can help us ＿＿＿ your passport.",
+   "q": "A: Oh, my God! My passport is missing.\nB: Calm down! Let us report it to the local police authorities and contact the nearest Embassy. They can help us ＿＿＿ your passport.",
    "o": [
     "remind",
     "reissue",
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I would like to check out, please. Reception clerk: Sir, your credit card has been ＿＿＿ . Do you have another card?",
+   "q": "Guest: I would like to check out, please.\nReception clerk: Sir, your credit card has been ＿＿＿ . Do you have another card?",
    "o": [
     "approved",
     "declined",
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I’d like to make an international call to Taiwan. Operator: Certainly, sir. Is this a paid call? Guest: ＿＿＿",
+   "q": "Guest: I’d like to make an international call to Taiwan.\nOperator: Certainly, sir. Is this a paid call?\nGuest: ＿＿＿",
    "o": [
     "It is a collect call.",
     "The phone number is 2-234-5678.",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A: Excuse me. Can you tell me how to take the subway to the museum? B: You can take the green line to Harrington stop and ＿＿＿ to the orange line. Get out at Central Park and take the museum exit.",
+   "q": "A: Excuse me. Can you tell me how to take the subway to the museum?\nB: You can take the green line to Harrington stop and ＿＿＿ to the orange line. Get out at Central Park and take the museum exit.",
    "o": [
     "switch",
     "replace",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I would like to make a reservation for the bus tour tomorrow. Travel agent: Oh, I’m sorry, sir. We just ＿＿＿ the last seats on that one.",
+   "q": "Guest: I would like to make a reservation for the bus tour tomorrow.\nTravel agent: Oh, I’m sorry, sir. We just ＿＿＿ the last seats on that one.",
    "o": [
     "booked",
     "bought",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Guest: I will have a grilled chicken sandwich. Does that ＿＿＿ with anything? Waiter: Yes, it includes French fries and a soup.",
+   "q": "Guest: I will have a grilled chicken sandwich. Does that ＿＿＿ with anything?\nWaiter: Yes, it includes French fries and a soup.",
    "o": [
     "collect",
     "come",
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Waitress: You order one Farmer’s Breakfast. How would you like your eggs? Guest: ＿＿＿",
+   "q": "Waitress: You order one Farmer’s Breakfast. How would you like your eggs?\nGuest: ＿＿＿",
    "o": [
     "I like them very much.",
     "Over-easy.",
@@ -485,7 +485,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Guest: This is room 221. The air conditioning and recessed light are not working. They do not even turn on.Clerk: Sir, to turn on the electricity in the room you need to place the key card in the ＿＿＿ next tothe door.",
+   "q": "Guest: This is room 221. The air conditioning and recessed light are not working. They do not even turn on.\nClerk: Sir, to turn on the electricity in the room you need to place the key card in the ＿＿＿ next tothe door.",
    "o": [
     "hole",
     "nook",
@@ -501,7 +501,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "Guest: We have waited over at least 30 minutes. Please tell the kitchen to speed it up.…………………………Waitress: Here is your meal, sir. We are truly sorry for the delay. We would like to offer you a/an ＿＿＿ drink.",
+   "q": "Guest: We have waited over at least 30 minutes. Please tell the kitchen to speed it up.…………………………\nWaitress: Here is your meal, sir. We are truly sorry for the delay. We would like to offer you a/an ＿＿＿ drink.",
    "o": [
     "approving",
     "apologetic",
@@ -571,7 +571,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Emily: I would like to claim a tax refund. Clerk: Sure, please have a seat. You need to fill in this application form and also provide me all ＿＿＿ that you need to refund, and a 5% fee will be charged from the total amount.",
+   "q": "Emily: I would like to claim a tax refund.\nClerk: Sure, please have a seat. You need to fill in this application form and also provide me all ＿＿＿ that you need to refund, and a 5% fee will be charged from the total amount.",
    "o": [
     "receipts",
     "recipes",
@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Lisa: ＿＿＿ Hotel clerk: You can go to the 15th floor where our gym is and as long as you have running shoes with you, you can use all of our equipment with no extra charge.",
+   "q": "Lisa: ＿＿＿\nHotel clerk: You can go to the 15th floor where our gym is and as long as you have running shoes with you, you can use all of our equipment with no extra charge.",
    "o": [
     "How would you like your room?",
     "Do you want a non-smoking room?",
@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Mary: I love seafood. What would you recommend me to order? Attendant: ＿＿＿",
+   "q": "Mary: I love seafood. What would you recommend me to order?\nAttendant: ＿＿＿",
    "o": [
     "You will love to have an ice cream.",
     "How about our signature house steak?",
@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: May I pay by new Taiwan dollar here? Clerk: ＿＿＿",
+   "q": "Traveler: May I pay by new Taiwan dollar here?\nClerk: ＿＿＿",
    "o": [
     "Sorry, we only take US dollar.",
     "How would you like the shirt?",
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: Excuse me, I need some hot water to make the milk for my baby. Flight attendant: ＿＿＿",
+   "q": "Traveler: Excuse me, I need some hot water to make the milk for my baby.\nFlight attendant: ＿＿＿",
    "o": [
     "Yes, I can give you a blanket.",
     "Sure, I can fill the bottle for you.",
@@ -697,7 +697,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Traveler: May I have a local map? Receptionist: ＿＿＿",
+   "q": "Traveler: May I have a local map?\nReceptionist: ＿＿＿",
    "o": [
     "Sure, here is the menu.",
     "Sure, here you go.",
@@ -881,7 +881,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Cathy: ＿＿＿ your trip in Japan, Jerry? Jerry: I really enjoyed it.",
+   "q": "Cathy: ＿＿＿ your trip in Japan, Jerry?\nJerry: I really enjoyed it.",
    "o": [
     "How’s",
     "What’s",
@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Clerk: It’s going to be a long flight. What is your preference for seat option? Traveler: I don’t like to be disturbed so I prefer a/an ＿＿＿ seat.",
+   "q": "Clerk: It’s going to be a long flight. What is your preference for seat option?\nTraveler: I don’t like to be disturbed so I prefer a/an ＿＿＿ seat.",
    "o": [
     "aisle",
     "window",
@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Waiter: Would you like a cup of coffee? Customer: No, thanks. I ＿＿＿ drink coffee. Coffee hurts my stomach.",
+   "q": "Waiter: Would you like a cup of coffee?\nCustomer: No, thanks. I ＿＿＿ drink coffee. Coffee hurts my stomach.",
    "o": [
     "almost",
     "already",
@@ -993,7 +993,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "John: You really like the afternoon tea at Paul’s, right? Sharon: Sure, I love it. What are their afternoon tea hours in Taichung? John: The afternoon tea hours run from 2 pm to 4 pm. Sharon: Ok, I will call and make a reservation at ＿＿＿ for next Monday.",
+   "q": "John: You really like the afternoon tea at Paul’s, right?\nSharon: Sure, I love it. What are their afternoon tea hours in Taichung?\nJohn: The afternoon tea hours run from 2 pm to 4 pm.\nSharon: Ok, I will call and make a reservation at ＿＿＿ for next Monday.",
    "o": [
     "11 am",
     "3 pm",
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
     "striking"
    ],
    "a": 1,
-   "psg": "Tourism represents an important source of income. Most resource-poor countries, therefore, cannot afford to neglect the economic opportunities tourism offers. However, tourism often ends up destroying the landscape and culture that attracted visitors in the first place. Low-impact tourism is sustainable travel and leisure activities that directly benefit local communities. The society and culture and environment of the people who live in the tourist destinations are not damaged or destroyed either. Unfortunately, the environmental impacts of tourism can be 【devastating】 when profit takes precedence. As a result, it heavily depends on individuals travel responsibly as a “green tourist”. Being a green tourist starts eating out on trips with a philosophy of “buy local, eat and drink local.” Tourism expenditure within the destination can create induced benefits. Try not to go for the international fast- food chains, because most of the money from tourism may undergo leakage. Furthermore, food is an important part of the culture of a region, through its consumption gaining in-depth knowledge about the local cuisine and of the destination’s culture. Choosing locally made souvenirs and presents is another area where the tourist can be either a help or a hindrance, but never buy anything that’s made from an endangered species. Never pick any plants or flowers either. However, sometimes tourists behave very poorly while traveling. Therefore, the key factor in minimizing damage through tourism is to keep tourist groups to a management size and manage their movements and behavior. In fact, some popular attractions have tourist group size limit. For example, La Boqueria, the most famous market in Barcelona worldwide, banned tourist groups of more than 15 people in 2015.",
+   "psg": "Tourism represents an important source of income. Most resource-poor countries, therefore, cannot afford to neglect the economic opportunities tourism offers. However, tourism often ends up destroying the landscape and culture that attracted visitors in the first place. Low-impact tourism is sustainable travel and leisure activities that directly benefit local communities. The society and culture and environment of the people who live in the tourist destinations are not damaged or destroyed either.\nUnfortunately, the environmental impacts of tourism can be 【devastating】 when profit takes precedence. As a result, it heavily depends on individuals travel responsibly as a “green tourist”. Being a green tourist starts eating out on trips with a philosophy of “buy local, eat and drink local.” Tourism expenditure within the destination can create induced benefits. Try not to go for the international fast- food chains, because most of the money from tourism may undergo leakage. Furthermore, food is an important part of the culture of a region, through its consumption gaining in-depth knowledge about the local cuisine and of the destination’s culture. Choosing locally made souvenirs and presents is another area where the tourist can be either a help or a hindrance, but never buy anything that’s made from an endangered species. Never pick any plants or flowers either.\nHowever, sometimes tourists behave very poorly while traveling. Therefore, the key factor in minimizing damage through tourism is to keep tourist groups to a management size and manage their movements and behavior. In fact, some popular attractions have tourist group size limit. For example, La Boqueria, the most famous market in Barcelona worldwide, banned tourist groups of more than 15 people in 2015.",
    "exp": "✅ (B) 「devastating」意為「毀滅性的、破壞極大的」，與「destructive（破壞性的）」意思最接近；文中指當利潤優先時，觀光對環境的衝擊可能是毀滅性的。\n❌ (A) 「destined」意為「注定的、預定前往的」，與破壞無關。\n❌ (C) 「determinate」意為「確定的、限定的」，與文意不符。\n❌ (D) 「striking」意為「顯著的、引人注目的」，只表示程度明顯，沒有「造成破壞」的意思。\n📚 出處：英文閱讀測驗－字義推測（觀光的環境衝擊）"
   },
   {
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
     "Most of the money from tourism may recover from the destination."
    ],
    "a": 0,
-   "psg": "Tourism represents an important source of income. Most resource-poor countries, therefore, cannot afford to neglect the economic opportunities tourism offers. However, tourism often ends up destroying the landscape and culture that attracted visitors in the first place. Low-impact tourism is sustainable travel and leisure activities that directly benefit local communities. The society and culture and environment of the people who live in the tourist destinations are not damaged or destroyed either. Unfortunately, the environmental impacts of tourism can be 【devastating】 when profit takes precedence. As a result, it heavily depends on individuals travel responsibly as a “green tourist”. Being a green tourist starts eating out on trips with a philosophy of “buy local, eat and drink local.” Tourism expenditure within the destination can create induced benefits. Try not to go for the international fast- food chains, because most of the money from tourism may undergo leakage. Furthermore, food is an important part of the culture of a region, through its consumption gaining in-depth knowledge about the local cuisine and of the destination’s culture. Choosing locally made souvenirs and presents is another area where the tourist can be either a help or a hindrance, but never buy anything that’s made from an endangered species. Never pick any plants or flowers either. However, sometimes tourists behave very poorly while traveling. Therefore, the key factor in minimizing damage through tourism is to keep tourist groups to a management size and manage their movements and behavior. In fact, some popular attractions have tourist group size limit. For example, La Boqueria, the most famous market in Barcelona worldwide, banned tourist groups of more than 15 people in 2015.",
+   "psg": "Tourism represents an important source of income. Most resource-poor countries, therefore, cannot afford to neglect the economic opportunities tourism offers. However, tourism often ends up destroying the landscape and culture that attracted visitors in the first place. Low-impact tourism is sustainable travel and leisure activities that directly benefit local communities. The society and culture and environment of the people who live in the tourist destinations are not damaged or destroyed either.\nUnfortunately, the environmental impacts of tourism can be 【devastating】 when profit takes precedence. As a result, it heavily depends on individuals travel responsibly as a “green tourist”. Being a green tourist starts eating out on trips with a philosophy of “buy local, eat and drink local.” Tourism expenditure within the destination can create induced benefits. Try not to go for the international fast- food chains, because most of the money from tourism may undergo leakage. Furthermore, food is an important part of the culture of a region, through its consumption gaining in-depth knowledge about the local cuisine and of the destination’s culture. Choosing locally made souvenirs and presents is another area where the tourist can be either a help or a hindrance, but never buy anything that’s made from an endangered species. Never pick any plants or flowers either.\nHowever, sometimes tourists behave very poorly while traveling. Therefore, the key factor in minimizing damage through tourism is to keep tourist groups to a management size and manage their movements and behavior. In fact, some popular attractions have tourist group size limit. For example, La Boqueria, the most famous market in Barcelona worldwide, banned tourist groups of more than 15 people in 2015.",
    "exp": "✅ (A) 「leakage（漏損）」是觀光經濟學用語，指觀光收入流出目的地（如利潤回流到國際連鎖速食業者的母國），故解釋為「觀光收入大多可能離開目的地」。\n❌ (B) 「來自目的地」與漏損方向相反，觀光收入是由遊客帶入目的地。\n❌ (C) 「repatriated to the destination（匯回目的地）」意思正好相反，漏損是錢流出而非流回。\n❌ (D) 「recover from（從…恢復）」語意不通，與金錢外流無關。\n📚 出處：英文閱讀測驗－觀光經濟漏損效應（tourism leakage）"
   },
   {
@@ -1045,7 +1045,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
     "Low-impact tourism sustains the well-being of the local people."
    ],
    "a": 0,
-   "psg": "Tourism represents an important source of income. Most resource-poor countries, therefore, cannot afford to neglect the economic opportunities tourism offers. However, tourism often ends up destroying the landscape and culture that attracted visitors in the first place. Low-impact tourism is sustainable travel and leisure activities that directly benefit local communities. The society and culture and environment of the people who live in the tourist destinations are not damaged or destroyed either. Unfortunately, the environmental impacts of tourism can be 【devastating】 when profit takes precedence. As a result, it heavily depends on individuals travel responsibly as a “green tourist”. Being a green tourist starts eating out on trips with a philosophy of “buy local, eat and drink local.” Tourism expenditure within the destination can create induced benefits. Try not to go for the international fast- food chains, because most of the money from tourism may undergo leakage. Furthermore, food is an important part of the culture of a region, through its consumption gaining in-depth knowledge about the local cuisine and of the destination’s culture. Choosing locally made souvenirs and presents is another area where the tourist can be either a help or a hindrance, but never buy anything that’s made from an endangered species. Never pick any plants or flowers either. However, sometimes tourists behave very poorly while traveling. Therefore, the key factor in minimizing damage through tourism is to keep tourist groups to a management size and manage their movements and behavior. In fact, some popular attractions have tourist group size limit. For example, La Boqueria, the most famous market in Barcelona worldwide, banned tourist groups of more than 15 people in 2015.",
+   "psg": "Tourism represents an important source of income. Most resource-poor countries, therefore, cannot afford to neglect the economic opportunities tourism offers. However, tourism often ends up destroying the landscape and culture that attracted visitors in the first place. Low-impact tourism is sustainable travel and leisure activities that directly benefit local communities. The society and culture and environment of the people who live in the tourist destinations are not damaged or destroyed either.\nUnfortunately, the environmental impacts of tourism can be 【devastating】 when profit takes precedence. As a result, it heavily depends on individuals travel responsibly as a “green tourist”. Being a green tourist starts eating out on trips with a philosophy of “buy local, eat and drink local.” Tourism expenditure within the destination can create induced benefits. Try not to go for the international fast- food chains, because most of the money from tourism may undergo leakage. Furthermore, food is an important part of the culture of a region, through its consumption gaining in-depth knowledge about the local cuisine and of the destination’s culture. Choosing locally made souvenirs and presents is another area where the tourist can be either a help or a hindrance, but never buy anything that’s made from an endangered species. Never pick any plants or flowers either.\nHowever, sometimes tourists behave very poorly while traveling. Therefore, the key factor in minimizing damage through tourism is to keep tourist groups to a management size and manage their movements and behavior. In fact, some popular attractions have tourist group size limit. For example, La Boqueria, the most famous market in Barcelona worldwide, banned tourist groups of more than 15 people in 2015.",
    "exp": "✅ (A) 本題問何者「不正確」。文中只說低衝擊觀光是直接造福當地社區的永續旅遊，從未提到業者拿此名詞招攬遊客卻沒有實際環保政策（即「漂綠」），故此敘述與文章不符。\n❌ (B) 文中強調要靠個人負責任地當「綠色旅客」做選擇，與「有意識地做出增加正面影響的選擇」相符。\n❌ (C) 文中主張「買在地、吃在地」並選購當地製作的紀念品，與鼓勵採用在地產品相符。\n❌ (D) 文中說低衝擊觀光直接造福當地社區，且不破壞當地社會文化與環境，與維護居民福祉相符。\n📚 出處：英文閱讀測驗－細節判斷（低衝擊觀光、綠色旅客）"
   },
   {
@@ -1060,7 +1060,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
     "Local food could be a great medium for differentiating destinations and attract tightly scheduled travelers."
    ],
    "a": 0,
-   "psg": "Tourism represents an important source of income. Most resource-poor countries, therefore, cannot afford to neglect the economic opportunities tourism offers. However, tourism often ends up destroying the landscape and culture that attracted visitors in the first place. Low-impact tourism is sustainable travel and leisure activities that directly benefit local communities. The society and culture and environment of the people who live in the tourist destinations are not damaged or destroyed either. Unfortunately, the environmental impacts of tourism can be 【devastating】 when profit takes precedence. As a result, it heavily depends on individuals travel responsibly as a “green tourist”. Being a green tourist starts eating out on trips with a philosophy of “buy local, eat and drink local.” Tourism expenditure within the destination can create induced benefits. Try not to go for the international fast- food chains, because most of the money from tourism may undergo leakage. Furthermore, food is an important part of the culture of a region, through its consumption gaining in-depth knowledge about the local cuisine and of the destination’s culture. Choosing locally made souvenirs and presents is another area where the tourist can be either a help or a hindrance, but never buy anything that’s made from an endangered species. Never pick any plants or flowers either. However, sometimes tourists behave very poorly while traveling. Therefore, the key factor in minimizing damage through tourism is to keep tourist groups to a management size and manage their movements and behavior. In fact, some popular attractions have tourist group size limit. For example, La Boqueria, the most famous market in Barcelona worldwide, banned tourist groups of more than 15 people in 2015.",
+   "psg": "Tourism represents an important source of income. Most resource-poor countries, therefore, cannot afford to neglect the economic opportunities tourism offers. However, tourism often ends up destroying the landscape and culture that attracted visitors in the first place. Low-impact tourism is sustainable travel and leisure activities that directly benefit local communities. The society and culture and environment of the people who live in the tourist destinations are not damaged or destroyed either.\nUnfortunately, the environmental impacts of tourism can be 【devastating】 when profit takes precedence. As a result, it heavily depends on individuals travel responsibly as a “green tourist”. Being a green tourist starts eating out on trips with a philosophy of “buy local, eat and drink local.” Tourism expenditure within the destination can create induced benefits. Try not to go for the international fast- food chains, because most of the money from tourism may undergo leakage. Furthermore, food is an important part of the culture of a region, through its consumption gaining in-depth knowledge about the local cuisine and of the destination’s culture. Choosing locally made souvenirs and presents is another area where the tourist can be either a help or a hindrance, but never buy anything that’s made from an endangered species. Never pick any plants or flowers either.\nHowever, sometimes tourists behave very poorly while traveling. Therefore, the key factor in minimizing damage through tourism is to keep tourist groups to a management size and manage their movements and behavior. In fact, some popular attractions have tourist group size limit. For example, La Boqueria, the most famous market in Barcelona worldwide, banned tourist groups of more than 15 people in 2015.",
    "exp": "✅ (A) 第二段指出食物是一個地區文化的重要部分，透過品嚐可深入了解當地料理與目的地文化，可推論在地食物是體驗當地飲食文化的最佳方式。\n❌ (B) 文中未提到餐飲服務對觀光就業的貢獻。\n❌ (C) 文中未討論「口味品質」是遊客食用在地食物的主要動機。\n❌ (D) 文中未提及以在地食物區隔目的地或吸引行程緊湊的旅客。\n📚 出處：英文閱讀測驗－推論題（在地飲食與文化體驗）"
   },
   {
@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
     "Making sure tourism does not impinge on local ways of life too much."
    ],
    "a": 2,
-   "psg": "Tourism represents an important source of income. Most resource-poor countries, therefore, cannot afford to neglect the economic opportunities tourism offers. However, tourism often ends up destroying the landscape and culture that attracted visitors in the first place. Low-impact tourism is sustainable travel and leisure activities that directly benefit local communities. The society and culture and environment of the people who live in the tourist destinations are not damaged or destroyed either. Unfortunately, the environmental impacts of tourism can be 【devastating】 when profit takes precedence. As a result, it heavily depends on individuals travel responsibly as a “green tourist”. Being a green tourist starts eating out on trips with a philosophy of “buy local, eat and drink local.” Tourism expenditure within the destination can create induced benefits. Try not to go for the international fast- food chains, because most of the money from tourism may undergo leakage. Furthermore, food is an important part of the culture of a region, through its consumption gaining in-depth knowledge about the local cuisine and of the destination’s culture. Choosing locally made souvenirs and presents is another area where the tourist can be either a help or a hindrance, but never buy anything that’s made from an endangered species. Never pick any plants or flowers either. However, sometimes tourists behave very poorly while traveling. Therefore, the key factor in minimizing damage through tourism is to keep tourist groups to a management size and manage their movements and behavior. In fact, some popular attractions have tourist group size limit. For example, La Boqueria, the most famous market in Barcelona worldwide, banned tourist groups of more than 15 people in 2015.",
+   "psg": "Tourism represents an important source of income. Most resource-poor countries, therefore, cannot afford to neglect the economic opportunities tourism offers. However, tourism often ends up destroying the landscape and culture that attracted visitors in the first place. Low-impact tourism is sustainable travel and leisure activities that directly benefit local communities. The society and culture and environment of the people who live in the tourist destinations are not damaged or destroyed either.\nUnfortunately, the environmental impacts of tourism can be 【devastating】 when profit takes precedence. As a result, it heavily depends on individuals travel responsibly as a “green tourist”. Being a green tourist starts eating out on trips with a philosophy of “buy local, eat and drink local.” Tourism expenditure within the destination can create induced benefits. Try not to go for the international fast- food chains, because most of the money from tourism may undergo leakage. Furthermore, food is an important part of the culture of a region, through its consumption gaining in-depth knowledge about the local cuisine and of the destination’s culture. Choosing locally made souvenirs and presents is another area where the tourist can be either a help or a hindrance, but never buy anything that’s made from an endangered species. Never pick any plants or flowers either.\nHowever, sometimes tourists behave very poorly while traveling. Therefore, the key factor in minimizing damage through tourism is to keep tourist groups to a management size and manage their movements and behavior. In fact, some popular attractions have tourist group size limit. For example, La Boqueria, the most famous market in Barcelona worldwide, banned tourist groups of more than 15 people in 2015.",
    "exp": "✅ (C) 文中明言減少觀光損害的關鍵是「keep tourist groups to a management size and manage their movements and behavior」，即控制團體規模並管理其行為，並舉巴塞隆納 La Boqueria 市場限制 15 人以上團體為例。\n❌ (A) 讓遊客盡量久留一處，文中未提及。\n❌ (B) 文中是限制團體人數，並非全面限制進入景點。\n❌ (D) 避免干擾當地生活雖是低衝擊觀光的精神，但不是文中所指的「key factor」。\n📚 出處：英文閱讀測驗－細節題（遊客團體規模管理）"
   },
   {
@@ -1090,7 +1090,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
     "Failure of modernizing a historical setting."
    ],
    "a": 2,
-   "psg": "The renovation project of the Louvre signifies the possibility of harmony between modernity and history. Louvre, originally constructed as a fortress, was the home of the kings of France until Louis XIV chose Versailles for his household, leaving the Louvre primarily as a home for artists and intellectuals. In the late 1800s, the Louvre was damaged in a fire. The fire entirely destroyed the interior of the palace, spreading to the museum next to it. The decision to turn the Louvre into a massive 【repository】 of the world’s greatest fine art collection was proposed in 1981 by the French President François Mitterrand. However, the old royal palace was barely functional as a museum. The challenge was in turning a historical building into a modern museum equipped to cater for a large ever-growing number of visitors. The architect Ieoh Ming Pei was named to design the Grand Louvre project. His proposal for a glass pyramid was extremely controversial. Many believed that this historic site was already “saturated with architectural styles….” Pei overcame the negative response from officials and historians to his design. Pei was convinced that, in addition to educating the public, with competition from many other recreation businesses, museums needed to be attractive enough to make people want to spend the day there. The architecture must provide comfortable surroundings. Most importantly, a museum should not only be a place to see art but also should be an aesthetic experience in itself. Louvre’s glass pyramid was once decried as an architectural “obscenity” but nowadays, it has become a cherished icon of the French capital, drawing over a million visitors every year.",
+   "psg": "The renovation project of the Louvre signifies the possibility of harmony between modernity and history. Louvre, originally constructed as a fortress, was the home of the kings of France until Louis XIV chose Versailles for his household, leaving the Louvre primarily as a home for artists and intellectuals. In the late 1800s, the Louvre was damaged in a fire. The fire entirely destroyed the interior of the palace, spreading to the museum next to it.\nThe decision to turn the Louvre into a massive 【repository】 of the world’s greatest fine art collection was proposed in 1981 by the French President François Mitterrand. However, the old royal palace was barely functional as a museum. The challenge was in turning a historical building into a modern museum equipped to cater for a large ever-growing number of visitors. The architect Ieoh Ming Pei was named to design the Grand Louvre project. His proposal for a glass pyramid was extremely controversial. Many believed that this historic site was already “saturated with architectural styles….” Pei overcame the negative response from officials and historians to his design. Pei was convinced that, in addition to educating the public, with competition from many other recreation businesses, museums needed to be attractive enough to make people want to spend the day there. The architecture must provide comfortable surroundings. Most importantly, a museum should not only be a place to see art but also should be an aesthetic experience in itself. Louvre’s glass pyramid was once decried as an architectural “obscenity” but nowadays, it has become a cherished icon of the French capital, drawing over a million visitors every year.",
    "exp": "✅ (C) 首句即點出主旨：羅浮宮改建計畫象徵現代與歷史和諧共存的可能；全文敘述貝聿銘以玻璃金字塔將歷史建築改造成現代博物館，並由爭議轉為巴黎地標。\n❌ (A) 文中雖提到羅浮宮歷史，但只是背景鋪陳，非全文主旨。\n❌ (B) 文章談的是羅浮宮與玻璃金字塔，與摩天大樓無關。\n❌ (D) 文末指出玻璃金字塔已成為受喜愛的地標，改建是成功而非失敗。\n📚 出處：英文閱讀測驗－主旨題（羅浮宮玻璃金字塔）"
   },
   {
@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
     "storehouse"
    ],
    "a": 3,
-   "psg": "The renovation project of the Louvre signifies the possibility of harmony between modernity and history. Louvre, originally constructed as a fortress, was the home of the kings of France until Louis XIV chose Versailles for his household, leaving the Louvre primarily as a home for artists and intellectuals. In the late 1800s, the Louvre was damaged in a fire. The fire entirely destroyed the interior of the palace, spreading to the museum next to it. The decision to turn the Louvre into a massive 【repository】 of the world’s greatest fine art collection was proposed in 1981 by the French President François Mitterrand. However, the old royal palace was barely functional as a museum. The challenge was in turning a historical building into a modern museum equipped to cater for a large ever-growing number of visitors. The architect Ieoh Ming Pei was named to design the Grand Louvre project. His proposal for a glass pyramid was extremely controversial. Many believed that this historic site was already “saturated with architectural styles….” Pei overcame the negative response from officials and historians to his design. Pei was convinced that, in addition to educating the public, with competition from many other recreation businesses, museums needed to be attractive enough to make people want to spend the day there. The architecture must provide comfortable surroundings. Most importantly, a museum should not only be a place to see art but also should be an aesthetic experience in itself. Louvre’s glass pyramid was once decried as an architectural “obscenity” but nowadays, it has become a cherished icon of the French capital, drawing over a million visitors every year.",
+   "psg": "The renovation project of the Louvre signifies the possibility of harmony between modernity and history. Louvre, originally constructed as a fortress, was the home of the kings of France until Louis XIV chose Versailles for his household, leaving the Louvre primarily as a home for artists and intellectuals. In the late 1800s, the Louvre was damaged in a fire. The fire entirely destroyed the interior of the palace, spreading to the museum next to it.\nThe decision to turn the Louvre into a massive 【repository】 of the world’s greatest fine art collection was proposed in 1981 by the French President François Mitterrand. However, the old royal palace was barely functional as a museum. The challenge was in turning a historical building into a modern museum equipped to cater for a large ever-growing number of visitors. The architect Ieoh Ming Pei was named to design the Grand Louvre project. His proposal for a glass pyramid was extremely controversial. Many believed that this historic site was already “saturated with architectural styles….” Pei overcame the negative response from officials and historians to his design. Pei was convinced that, in addition to educating the public, with competition from many other recreation businesses, museums needed to be attractive enough to make people want to spend the day there. The architecture must provide comfortable surroundings. Most importantly, a museum should not only be a place to see art but also should be an aesthetic experience in itself. Louvre’s glass pyramid was once decried as an architectural “obscenity” but nowadays, it has become a cherished icon of the French capital, drawing over a million visitors every year.",
    "exp": "✅ (D) 「repository」意為「儲藏處、寶庫」，文中指將羅浮宮改為收藏世界頂尖藝術品的大型寶庫，與「storehouse（倉庫、寶庫）」同義。\n❌ (A) 「computing」意為「計算」，與收藏場所無關。\n❌ (B) 「observatory」意為「天文台、觀測站」，不符文意。\n❌ (C) 「vessel」意為「容器、船隻」，雖有容納之意，但不指收藏藝術品的場所。\n📚 出處：英文閱讀測驗－字義推測（博物館相關字彙）"
   },
   {
@@ -1123,7 +1123,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
    "alt": [
     2
    ],
-   "psg": "The renovation project of the Louvre signifies the possibility of harmony between modernity and history. Louvre, originally constructed as a fortress, was the home of the kings of France until Louis XIV chose Versailles for his household, leaving the Louvre primarily as a home for artists and intellectuals. In the late 1800s, the Louvre was damaged in a fire. The fire entirely destroyed the interior of the palace, spreading to the museum next to it. The decision to turn the Louvre into a massive 【repository】 of the world’s greatest fine art collection was proposed in 1981 by the French President François Mitterrand. However, the old royal palace was barely functional as a museum. The challenge was in turning a historical building into a modern museum equipped to cater for a large ever-growing number of visitors. The architect Ieoh Ming Pei was named to design the Grand Louvre project. His proposal for a glass pyramid was extremely controversial. Many believed that this historic site was already “saturated with architectural styles….” Pei overcame the negative response from officials and historians to his design. Pei was convinced that, in addition to educating the public, with competition from many other recreation businesses, museums needed to be attractive enough to make people want to spend the day there. The architecture must provide comfortable surroundings. Most importantly, a museum should not only be a place to see art but also should be an aesthetic experience in itself. Louvre’s glass pyramid was once decried as an architectural “obscenity” but nowadays, it has become a cherished icon of the French capital, drawing over a million visitors every year."
+   "psg": "The renovation project of the Louvre signifies the possibility of harmony between modernity and history. Louvre, originally constructed as a fortress, was the home of the kings of France until Louis XIV chose Versailles for his household, leaving the Louvre primarily as a home for artists and intellectuals. In the late 1800s, the Louvre was damaged in a fire. The fire entirely destroyed the interior of the palace, spreading to the museum next to it.\nThe decision to turn the Louvre into a massive 【repository】 of the world’s greatest fine art collection was proposed in 1981 by the French President François Mitterrand. However, the old royal palace was barely functional as a museum. The challenge was in turning a historical building into a modern museum equipped to cater for a large ever-growing number of visitors. The architect Ieoh Ming Pei was named to design the Grand Louvre project. His proposal for a glass pyramid was extremely controversial. Many believed that this historic site was already “saturated with architectural styles….” Pei overcame the negative response from officials and historians to his design. Pei was convinced that, in addition to educating the public, with competition from many other recreation businesses, museums needed to be attractive enough to make people want to spend the day there. The architecture must provide comfortable surroundings. Most importantly, a museum should not only be a place to see art but also should be an aesthetic experience in itself. Louvre’s glass pyramid was once decried as an architectural “obscenity” but nowadays, it has become a cherished icon of the French capital, drawing over a million visitors every year."
   },
   {
    "n": 79,
@@ -1137,7 +1137,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
     "To turn a historical building into a modern museum."
    ],
    "a": 3,
-   "psg": "The renovation project of the Louvre signifies the possibility of harmony between modernity and history. Louvre, originally constructed as a fortress, was the home of the kings of France until Louis XIV chose Versailles for his household, leaving the Louvre primarily as a home for artists and intellectuals. In the late 1800s, the Louvre was damaged in a fire. The fire entirely destroyed the interior of the palace, spreading to the museum next to it. The decision to turn the Louvre into a massive 【repository】 of the world’s greatest fine art collection was proposed in 1981 by the French President François Mitterrand. However, the old royal palace was barely functional as a museum. The challenge was in turning a historical building into a modern museum equipped to cater for a large ever-growing number of visitors. The architect Ieoh Ming Pei was named to design the Grand Louvre project. His proposal for a glass pyramid was extremely controversial. Many believed that this historic site was already “saturated with architectural styles….” Pei overcame the negative response from officials and historians to his design. Pei was convinced that, in addition to educating the public, with competition from many other recreation businesses, museums needed to be attractive enough to make people want to spend the day there. The architecture must provide comfortable surroundings. Most importantly, a museum should not only be a place to see art but also should be an aesthetic experience in itself. Louvre’s glass pyramid was once decried as an architectural “obscenity” but nowadays, it has become a cherished icon of the French capital, drawing over a million visitors every year.",
+   "psg": "The renovation project of the Louvre signifies the possibility of harmony between modernity and history. Louvre, originally constructed as a fortress, was the home of the kings of France until Louis XIV chose Versailles for his household, leaving the Louvre primarily as a home for artists and intellectuals. In the late 1800s, the Louvre was damaged in a fire. The fire entirely destroyed the interior of the palace, spreading to the museum next to it.\nThe decision to turn the Louvre into a massive 【repository】 of the world’s greatest fine art collection was proposed in 1981 by the French President François Mitterrand. However, the old royal palace was barely functional as a museum. The challenge was in turning a historical building into a modern museum equipped to cater for a large ever-growing number of visitors. The architect Ieoh Ming Pei was named to design the Grand Louvre project. His proposal for a glass pyramid was extremely controversial. Many believed that this historic site was already “saturated with architectural styles….” Pei overcame the negative response from officials and historians to his design. Pei was convinced that, in addition to educating the public, with competition from many other recreation businesses, museums needed to be attractive enough to make people want to spend the day there. The architecture must provide comfortable surroundings. Most importantly, a museum should not only be a place to see art but also should be an aesthetic experience in itself. Louvre’s glass pyramid was once decried as an architectural “obscenity” but nowadays, it has become a cherished icon of the French capital, drawing over a million visitors every year.",
    "exp": "✅ (D) 文中指出大羅浮宮計畫的挑戰在於「turning a historical building into a modern museum」，能容納不斷增加的大量遊客，故目標是把歷史建築改造成現代博物館。\n❌ (A) 文中未提到重新發掘西方與埃及藝術。\n❌ (B) 保護館藏雖是博物館職能，但文中所述計畫重點是現代化改造。\n❌ (C) 文中未提及數位工具探索館藏。\n📚 出處：英文閱讀測驗－細節題（大羅浮宮計畫）"
   },
   {
@@ -1152,7 +1152,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l004'] = {
     "To educate the public and have aesthetic experiences."
    ],
    "a": 3,
-   "psg": "The renovation project of the Louvre signifies the possibility of harmony between modernity and history. Louvre, originally constructed as a fortress, was the home of the kings of France until Louis XIV chose Versailles for his household, leaving the Louvre primarily as a home for artists and intellectuals. In the late 1800s, the Louvre was damaged in a fire. The fire entirely destroyed the interior of the palace, spreading to the museum next to it. The decision to turn the Louvre into a massive 【repository】 of the world’s greatest fine art collection was proposed in 1981 by the French President François Mitterrand. However, the old royal palace was barely functional as a museum. The challenge was in turning a historical building into a modern museum equipped to cater for a large ever-growing number of visitors. The architect Ieoh Ming Pei was named to design the Grand Louvre project. His proposal for a glass pyramid was extremely controversial. Many believed that this historic site was already “saturated with architectural styles….” Pei overcame the negative response from officials and historians to his design. Pei was convinced that, in addition to educating the public, with competition from many other recreation businesses, museums needed to be attractive enough to make people want to spend the day there. The architecture must provide comfortable surroundings. Most importantly, a museum should not only be a place to see art but also should be an aesthetic experience in itself. Louvre’s glass pyramid was once decried as an architectural “obscenity” but nowadays, it has become a cherished icon of the French capital, drawing over a million visitors every year.",
+   "psg": "The renovation project of the Louvre signifies the possibility of harmony between modernity and history. Louvre, originally constructed as a fortress, was the home of the kings of France until Louis XIV chose Versailles for his household, leaving the Louvre primarily as a home for artists and intellectuals. In the late 1800s, the Louvre was damaged in a fire. The fire entirely destroyed the interior of the palace, spreading to the museum next to it.\nThe decision to turn the Louvre into a massive 【repository】 of the world’s greatest fine art collection was proposed in 1981 by the French President François Mitterrand. However, the old royal palace was barely functional as a museum. The challenge was in turning a historical building into a modern museum equipped to cater for a large ever-growing number of visitors. The architect Ieoh Ming Pei was named to design the Grand Louvre project. His proposal for a glass pyramid was extremely controversial. Many believed that this historic site was already “saturated with architectural styles….” Pei overcame the negative response from officials and historians to his design. Pei was convinced that, in addition to educating the public, with competition from many other recreation businesses, museums needed to be attractive enough to make people want to spend the day there. The architecture must provide comfortable surroundings. Most importantly, a museum should not only be a place to see art but also should be an aesthetic experience in itself. Louvre’s glass pyramid was once decried as an architectural “obscenity” but nowadays, it has become a cherished icon of the French capital, drawing over a million visitors every year.",
    "exp": "✅ (D) 文中說貝聿銘認為博物館除了教育大眾（educating the public），更應本身就是一種美學體驗（an aesthetic experience in itself），兩者皆符合。\n❌ (A) 文中未說博物館目的在展示自身建築風格。\n❌ (B) 保存國寶雖為一般博物館功能，但不是文中貝聿銘所強調的觀點。\n❌ (C) 官員與歷史學家是反對其設計的人，並非博物館服務的目的。\n📚 出處：英文閱讀測驗－細節題（貝聿銘的博物館理念）"
   }
  ]

@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "- D’où venez-vous?- Je viens ＿＿＿ Japon.",
+   "q": "- D’où venez-vous?\n- Je viens ＿＿＿ Japon.",
    "o": [
     "de",
     "du",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "- Vous pensez que Madame Joyeux va venir?- J’aimerais bien qu’elle ＿＿＿ .",
+   "q": "- Vous pensez que Madame Joyeux va venir?\n- J’aimerais bien qu’elle ＿＿＿ .",
    "o": [
     "viendra",
     "viendrait",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "David est venu du Brésil. Il vous a parlé longuement de son voyage?- Oui, il ＿＿＿ a parlé longuement.",
+   "q": "David est venu du Brésil. Il vous a parlé longuement de son voyage?\n- Oui, il ＿＿＿ a parlé longuement.",
    "o": [
     "nous en",
     "nous l’",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "- De quelle nationalité est François Hollande?- Il est de nationalité ＿＿＿ .",
+   "q": "- De quelle nationalité est François Hollande?\n- Il est de nationalité ＿＿＿ .",
    "o": [
     "français",
     "française",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 法語表示「搭乘某種交通工具」時，若名詞前不加冠詞，介系詞用「en」：「monter en bateau-mouche」即「搭塞納河遊覽船」。整句「Je voudrais monter en bateau-mouche.」＝「我想搭一次塞納河遊覽船」，符合這篇〈死前想做的五十件事〉的語氣。\n❌ (A) 「sur」表示在物體表面，用法須帶冠詞（monter sur le bateau），意思是「爬上那艘船」，與此處無冠詞的固定搭配不合。\n❌ (B) 「au」是 à+le 的縮寫，法語不用「à」搭配交通工具表示搭乘，「monter au bateau-mouche」不成句。\n❌ (D) 「dans」須帶冠詞（dans le bateau），強調進入船艙「內部」的位置，而非搭乘這種交通方式。\n📚 出處：法語交通工具介系詞（en bateau / en voiture / à pied）",
-   "psg": "Cinquante choses que je voudrais faire avant de mourir –Georges PEREC Je voudrais monter （71） bateau-mouche. Me décider （72） jeter un certain nombre de choses que je garde sans savoir （73） je les garde. Ranger ma bibliothèque une bonne fois pour （74） . Faire l’acquisition de divers appareils électroniques. Une machine à laver le linge par exemple. J’ai essayé, c’est très commode. M’arrêter de fumer （75） me dise: vous avez…"
+   "psg": "Cinquante choses que je voudrais faire avant de mourir –Georges PEREC Je voudrais monter （71） bateau-mouche.\nMe décider （72） jeter un certain nombre de choses que je garde sans savoir （73） je les garde.\nRanger ma bibliothèque une bonne fois pour （74） . Faire l’acquisition de divers appareils électroniques. Une machine à laver le linge par exemple. J’ai essayé, c’est très commode.\nM’arrêter de fumer （75） me dise: vous avez…"
   },
   {
    "n": 72,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 反身動詞「se décider」固定搭配介系詞「à」＋原形動詞，表示「下定決心去做」。「Me décider à jeter…」＝「下決心把一些東西丟掉」，此處是原形的反身用法，故選 à。\n❌ (A) 「de」用於非反身的「décider de faire qch」（決定做某事）；題目用的是反身形 Me décider，不能改搭 de。\n❌ (C) 「pour」表目的「為了」，「me décider pour」只用於在選項中「選定某物」（se décider pour qch），後面不接原形動詞。\n❌ (D) 「par」表方式或經由，如「commencer par faire」，與「決心」無關。\n📚 出處：法語動詞結構 se décider à + infinitif／décider de + infinitif",
-   "psg": "Cinquante choses que je voudrais faire avant de mourir –Georges PEREC Je voudrais monter （71） bateau-mouche. Me décider （72） jeter un certain nombre de choses que je garde sans savoir （73） je les garde. Ranger ma bibliothèque une bonne fois pour （74） . Faire l’acquisition de divers appareils électroniques. Une machine à laver le linge par exemple. J’ai essayé, c’est très commode. M’arrêter de fumer （75） me dise: vous avez…"
+   "psg": "Cinquante choses que je voudrais faire avant de mourir –Georges PEREC Je voudrais monter （71） bateau-mouche.\nMe décider （72） jeter un certain nombre de choses que je garde sans savoir （73） je les garde.\nRanger ma bibliothèque une bonne fois pour （74） . Faire l’acquisition de divers appareils électroniques. Une machine à laver le linge par exemple. J’ai essayé, c’est très commode.\nM’arrêter de fumer （75） me dise: vous avez…"
   },
   {
    "n": 73,
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 「sans savoir pourquoi je les garde」＝「卻不知道自己為什麼留著它們」。空格後是一個完整子句（je les garde），前面需要疑問副詞引導間接問句，語意上要解釋的是「原因」，故用 pourquoi。\n❌ (B) 「la cause de」是名詞片語，後面只能接名詞，不能直接接子句（要說 la cause pour laquelle…）。\n❌ (C) 「par où」問經過的路徑、地點，語意不合。\n❌ (D) 「comment」問方式「怎麼做」，但東西留著並非方法問題，與上文「丟掉一堆莫名保存的東西」的邏輯不符。\n📚 出處：法語間接問句（savoir pourquoi / comment / où + 子句）",
-   "psg": "Cinquante choses que je voudrais faire avant de mourir –Georges PEREC Je voudrais monter （71） bateau-mouche. Me décider （72） jeter un certain nombre de choses que je garde sans savoir （73） je les garde. Ranger ma bibliothèque une bonne fois pour （74） . Faire l’acquisition de divers appareils électroniques. Une machine à laver le linge par exemple. J’ai essayé, c’est très commode. M’arrêter de fumer （75） me dise: vous avez…"
+   "psg": "Cinquante choses que je voudrais faire avant de mourir –Georges PEREC Je voudrais monter （71） bateau-mouche.\nMe décider （72） jeter un certain nombre de choses que je garde sans savoir （73） je les garde.\nRanger ma bibliothèque une bonne fois pour （74） . Faire l’acquisition de divers appareils électroniques. Une machine à laver le linge par exemple. J’ai essayé, c’est très commode.\nM’arrêter de fumer （75） me dise: vous avez…"
   },
   {
    "n": 74,
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「une bonne fois pour toutes」是固定片語，意思是「一勞永逸、徹底解決」。整句「Ranger ma bibliothèque une bonne fois pour toutes.」＝「把我的書架一次整理個徹底」。toutes 為陰性複數，呼應省略的 fois。\n❌ (A) 「tout」為陽性單數，該片語無此形式。\n❌ (B) 「toute」為陰性單數，同樣不是此固定片語的用法。\n❌ (C) 「tous」為陽性複數，與陰性名詞 fois 不一致，也不構成此慣用語。\n📚 出處：法語慣用語 une (bonne) fois pour toutes",
-   "psg": "Cinquante choses que je voudrais faire avant de mourir –Georges PEREC Je voudrais monter （71） bateau-mouche. Me décider （72） jeter un certain nombre de choses que je garde sans savoir （73） je les garde. Ranger ma bibliothèque une bonne fois pour （74） . Faire l’acquisition de divers appareils électroniques. Une machine à laver le linge par exemple. J’ai essayé, c’est très commode. M’arrêter de fumer （75） me dise: vous avez…"
+   "psg": "Cinquante choses que je voudrais faire avant de mourir –Georges PEREC Je voudrais monter （71） bateau-mouche.\nMe décider （72） jeter un certain nombre de choses que je garde sans savoir （73） je les garde.\nRanger ma bibliothèque une bonne fois pour （74） . Faire l’acquisition de divers appareils électroniques. Une machine à laver le linge par exemple. J’ai essayé, c’est très commode.\nM’arrêter de fumer （75） me dise: vous avez…"
   },
   {
    "n": 75,
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 句尾動詞是「dise」（dire 的虛擬式現在），能接虛擬式的只有「avant que」。「M'arrêter de fumer avant qu'un médecin me dise: vous avez…」＝「趁醫生還沒對我說『你得了…』之前戒菸」，語意與句型都相符。\n❌ (B) 「après que」傳統文法接直陳式（me dit），且語意變成「等醫生說了以後才戒」，與作者想及早戒菸的原意相反。\n❌ (C) 「quand」接直陳式（me dira/dit），不能接虛擬式 dise。\n❌ (D) 「au moment où」同樣只接直陳式，且表示「就在醫生開口的那一刻」，時間邏輯不通。\n📚 出處：法語連接詞與語式（avant que + subjonctif / après que、quand + indicatif）",
-   "psg": "Cinquante choses que je voudrais faire avant de mourir –Georges PEREC Je voudrais monter （71） bateau-mouche. Me décider （72） jeter un certain nombre de choses que je garde sans savoir （73） je les garde. Ranger ma bibliothèque une bonne fois pour （74） . Faire l’acquisition de divers appareils électroniques. Une machine à laver le linge par exemple. J’ai essayé, c’est très commode. M’arrêter de fumer （75） me dise: vous avez…"
+   "psg": "Cinquante choses que je voudrais faire avant de mourir –Georges PEREC Je voudrais monter （71） bateau-mouche.\nMe décider （72） jeter un certain nombre de choses que je garde sans savoir （73） je les garde.\nRanger ma bibliothèque une bonne fois pour （74） . Faire l’acquisition de divers appareils électroniques. Une machine à laver le linge par exemple. J’ai essayé, c’est très commode.\nM’arrêter de fumer （75） me dise: vous avez…"
   },
   {
    "n": 76,

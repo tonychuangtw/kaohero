@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "王先生為透析病人，服用calcium acetate 667 mg/tab 2 tab tid ac以控制血磷，今測其血磷值為6.6 mg/dL（透析病人目標值為3.5-5.5mg/dL）。依序回答下列四題。下列處置何者最適當？",
+   "q": "王先生為透析病人，服用calcium acetate 667 mg/tab 2 tab tid ac以控制血磷，今測其血磷值為6.6 mg/dL（透析病人目標值為3.5-5.5mg/dL）。依序回答下列四題。\n下列處置何者最適當？",
    "o": [
     "將calcium acetate改為calcium citrate",
     "將calcium acetate改為睡前服用，以配合生理時鐘",
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "林太太57歲，使用methotrexate治療風濕性關節炎，一年多來控制良好，今發現肝功能指數上升至正常值上限之3倍。依序回答下列四題。下列何者不是methotrexate發生肝毒性的風險因子？",
+   "q": "林太太57歲，使用methotrexate治療風濕性關節炎，一年多來控制良好，今發現肝功能指數上升至正常值上限之3倍。依序回答下列四題。\n下列何者不是methotrexate發生肝毒性的風險因子？",
    "o": [
     "obesity",
     "diabetes mellitus",
@@ -1086,7 +1086,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "55歲女性，身高155.7 cm，體重55 kg，serum creatinine 1.5 mg/dL，罹患high grade B cell lymphoma。依序回答下列四題。下列何種regimen最適用於此病人？",
+   "q": "55歲女性，身高155.7 cm，體重55 kg，serum creatinine 1.5 mg/dL，罹患high grade B cell lymphoma。依序回答下列四題。\n下列何種regimen最適用於此病人？",
    "o": [
     "VAD（vincristine，doxorubicin，dexamethasone）",
     "ABVD（doxorubicin，bleomycin，vinblastine，dacarbazine）",

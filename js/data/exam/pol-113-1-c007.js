@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c007'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為路易斯鹼？B(OH)₃＋H₂O→B(OH)₄⁻＋H⁺",
+   "q": "下列何者為路易斯鹼？\nB(OH)₃＋H₂O→B(OH)₄⁻＋H⁺",
    "o": [
     "B(OH)₃",
     "H₂O",

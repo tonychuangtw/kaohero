@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式後，產生的輸出為何？#include \"stdio.h\"#include <iostream>main(){int i,m;const int s=5;int tmp[s]={8,2,5,4,3};for(i=0;i<s;i++){printf(\"%d\",tmp[i]);}m=tmp[0];for(i=1; i<s;i++){if(m<tmp[i])m=tmp[i];}printf(\"%d\\n\", m);system(\"PAUSE\");}",
+   "q": "執行下列 C 語言程式後，產生的輸出為何？\n#include \"stdio.h\"\n#include <iostream>\nmain()\n{\n  int i,m;\n  const int s=5;\n  int tmp[s]={8,2,5,4,3};\n  for(i=0;i<s;i++)\n  {\n  printf(\"%d\",tmp[i]);\n  }\n  m=tmp[0];\n  for(i=1; i<s;i++)\n  {\n    if(m<tmp[i])\n      m=tmp[i];\n  }\n  printf(\"%d\\n\", m);\n  system(\"PAUSE\");\n}",
    "o": [
     "8 2 5 4 3 5",
     "8 2 5 4 3 8",
@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式後，產生的輸出為何？#include <stdio.h>void unknown(int a, int b){int c;c=a;a=b;b=c;};void main(){int x=2, list[]={1, 3, 5};unknown(x, list[0]);unknown(list[0], list[1]);unknown(x, list[x]);printf(\"%d\", x);}",
+   "q": "執行下列 C 語言程式後，產生的輸出為何？\n#include <stdio.h>\nvoid unknown(int a, int b)\n{\n  int c;\n  c=a;\n  a=b;\n  b=c;\n};\nvoid main()\n{\n  int x=2, list[]={1, 3, 5};\n  unknown(x, list[0]);\n  unknown(list[0], list[1]);\n  unknown(x, list[x]);\n  printf(\"%d\", x);\n}",
    "o": [
     "1",
     "2",
@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++語言程式後，產生的輸出為何？#include <iostream>using namespace std;int main(){int a=5;int *p;int &r=a;p=&a;r++;(*p)++;p++;cout<<a;}",
+   "q": "執行下列 C++語言程式後，產生的輸出為何？\n#include <iostream>\nusing namespace std;\nint main()\n{\n    int a=5;\nint *p;\nint &r=a;\np=&a;\nr++;\n(*p)++;\np++;\ncout<<a;\n}",
    "o": [
     "5",
     "6",
@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式後，產生的輸出為何？#include <stdio.h>main(){int a=0, b=0;if(((a=1)>b||((b=2)>a)){a+=10;b+=10;}printf(\"%d, %d\\n\", a, b);}",
+   "q": "執行下列 C 語言程式後，產生的輸出為何？\n#include <stdio.h>\nmain()\n{\n    int a=0, b=0;\n    if(((a=1)>b||((b=2)>a)){\n        a+=10;\n        b+=10;\n     }\n    printf(\"%d, %d\\n\", a, b);\n}",
    "o": [
     "11, 12",
     "11, 10",
@@ -418,7 +418,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列文法可以產生那一個字串？S→aAcB|A|bA→cA|cB→d|A",
+   "q": "下列文法可以產生那一個字串？\nS→aAcB|A|b\nA→cA|c\nB→d|A",
    "o": [
     "abcd",
     "acd",

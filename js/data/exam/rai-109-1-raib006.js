@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式，若輸入 939577，產生的輸出為何？int main(){int a[10]={0},b,n;scanf(\"%d\",&n);while (n>0){b=n%10;a[b]++;n/=10;}for (b=0;b<10;b++)if (a[b]>1)printf(\"%d \",b);return 0;}",
+   "q": "執行下列 C 程式，若輸入 939577，產生的輸出為何？\nint main()\n{\n  int a[10]={0},b,n;\n  scanf(\"%d\",&n);\n  while (n>0)\n  {\n    b=n%10;\n    a[b]++;\n   n/=10;\n }\n  for (b=0;b<10;b++)\n   if (a[b]>1)\n    printf(\"%d \",b);\n  return 0;\n}",
    "o": [
     "7 9",
     "3 5",
@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式執行時若輸入為 12abc34 56def78，則下列結果何者正確？int i=0,j=0;char s[10];scanf(\"%d%s%d\",&i,s,&j);",
+   "q": "下列 C 程式執行時若輸入為 12abc34 56def78，則下列結果何者正確？\nint i=0,j=0;\nchar s[10];\nscanf(\"%d%s%d\",&i,s,&j);",
    "o": [
     "i=0",
     "j=34",
@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "在 C 語言中，若變數 a, b 宣告如下：int *a; int b[5];下列何者不是合法的 C 語言敘述？",
+   "q": "在 C 語言中，若變數 a, b 宣告如下：\nint *a; int b[5];\n下列何者不是合法的 C 語言敘述？",
    "o": [
     "a=b+4;",
     "*b=10;",
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "給定下列以 C 語言實作的函數 A：int A(int m, int n){if (m==0)return n+1;else if (n==0)return A(m-1,1);elsereturn A(m-1,A(m,n-1));}請問呼叫 A(2,2)的回傳值應為多少？",
+   "q": "給定下列以 C 語言實作的函數 A：\nint A(int m, int n)\n{\n      if (m==0)\n           return n+1;\n      else if (n==0)\n          return A(m-1,1);\n      else\n          return A(m-1,A(m,n-1));\n}\n請問呼叫 A(2,2)的回傳值應為多少？",
    "o": [
     "5",
     "6",
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式執行後呈現的結果應為何者？#include<stdio.h>void swap(int a, int b){int temp;temp = a; a = b; b = temp;}int main(){int a = 1, b = 2, c = 3;swap(a, b); swap(b, c); swap(c, a); printf(\"a = %d, b = %d, c = %d\\n\", a, b, c);}",
+   "q": "下列 C 語言程式執行後呈現的結果應為何者？\n#include<stdio.h>\nvoid swap(int a, int b)\n{\n     int temp;\n     temp = a; a = b; b = temp;\n}\nint main()\n{\n     int a = 1, b = 2, c = 3;\n     swap(a, b); swap(b, c); swap(c, a);\n     printf(\"a = %d, b = %d, c = %d\\n\", a, b, c);\n}",
    "o": [
     "a = 1, b = 2, c = 3",
     "a = 1, b = 3, c = 2",
@@ -457,7 +457,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main() {int D[3][4]={2,4,6,8,10,12,14,16,18,20,22,24};int *p1=&D[0][3];int *p2;p2=p1+6;cout<< *p2 <<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main() {\n     int D[3][4]={2,4,6,8,10,12,14,16,18,20,22,24};\n     int *p1=&D[0][3];\n     int *p2;\n     p2=p1+6;\n     cout<< *p2 <<endl;\n     return 0;\n}",
    "o": [
     "14",
     "16",

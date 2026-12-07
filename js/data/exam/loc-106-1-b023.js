@@ -274,7 +274,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b023'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式碼後，j 的值為何？int i=0,j=2;if (i = 0)j += 1;elsej -= 1;",
+   "q": "執行下列 C 程式碼後，j 的值為何？\nint i=0,j=2;\nif (i = 0)\n  j += 1;\nelse\n  j -= 1;",
    "o": [
     "0",
     "1",
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {int A[4][4]={1,2,3,4,1,2,3,4,1,2,3,4,1,2,3,4};int total=0;for(int i=0;i<4;i++)for(int j=0;j<4;j++){if((i+j)>5) break;total+=A[i][j];}cout<<total<<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main( ) {\n     int A[4][4]={1,2,3,4,1,2,3,4,1,2,3,4,1,2,3,4};\n     int total=0;\n     for(int i=0;i<4;i++)\n         for(int j=0;j<4;j++){\n             if((i+j)>5) break;\n             total+=A[i][j];\n        }\n     cout<<total<<endl;\n     return 0;\n}",
    "o": [
     "26",
     "30",
@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "請問下列 Java 程式的執行結果為何？class B {public int ID;public B( int w) { ID=w; }public B() { this(300); }public void speak() {System.out.println(\"我的編號是\" + ID);}}class C extends B {public String name;public C(String n, int w) {super(w);name = n;}public C() { this(\"小英\", 789); }public void speak() {System.out.println(\"我是\" + name); System.out.println(\"我的編號是\" + ID);}}class A {public static void main(String[] args) {B staff1, staff2;staff1 = new C(\"小明\", 543);staff2 = new C();staff1.speak();staff2.speak();}}",
+   "q": "請問下列 Java 程式的執行結果為何？\nclass B {\n   public int ID;\n   public B( int w) { ID=w; }\n   public B() { this(300); }\n   public void speak() {\n     System.out.println(\"我的編號是\" + ID);\n   }\n}\nclass C extends B {\n   public String name;\n   public C(String n, int w) {\n     super(w);\n     name = n;\n   }\n   public C() { this(\"小英\", 789); }\n   public void speak() {\n     System.out.println(\"我是\" + name);\n     System.out.println(\"我的編號是\" + ID);\n   }\n}\nclass A {\n   public static void main(String[] args) {\n     B staff1, staff2;\n     staff1 = new C(\"小明\", 543);\n     staff2 = new C();\n     staff1.speak();\n     staff2.speak();\n   }\n}",
    "o": [
     "我是小明 我的編號是 543 我是小英 我的編號是 789",
     "我是小明 我的編號是 543 我是小明 我的編號是 300",
@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言執行完畢後，會印出幾個*號？#include<stdio.h>int main(){int i, j;for (i=2, j=3; i<= 2*j; i++, j-=2){printf(\"*\");}return 0;}",
+   "q": "下列 C 語言執行完畢後，會印出幾個*號？\n#include<stdio.h>\nint main(){\n   int i, j;\n   for (i=2, j=3; i<= 2*j; i++, j-=2){\n      printf(\"*\");\n   }\n   return 0;\n}",
    "o": [
     "6",
     "2",
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 Java 程式後，產生的輸出為何？class Test{public static void main(String[] args){Test p = new Test();p.start();}void start(){boolean b1 = false;boolean b2 = false;fix(b1);System.out.println(b1 + \" \" + b2);}void fix(boolean b1){b1 = true;}}",
+   "q": "執行下列 Java 程式後，產生的輸出為何？\nclass Test{\n   public static void main(String[] args){\n      Test p = new Test();\n      p.start();\n   }\n   void start(){\n      boolean b1 = false;\n      boolean b2 = false;\n      fix(b1);\n      System.out.println(b1 + \" \" + b2);\n   }\n   void fix(boolean b1){\n      b1 = true;\n   }\n}",
    "o": [
     "false false",
     "false true",
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {int k=0;for(int i=0;i<5;i++){for(int j=0;j<5;j++){if(j%2) k=k+j;}}cout<< k <<endl;return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main( ) {\n     int k=0;\n     for(int i=0;i<5;i++){\n         for(int j=0;j<5;j++){\n             if(j%2) k=k+j;\n         }\n     }\n     cout<< k <<endl;\n     return 0;\n}",
    "o": [
     "15",
     "20",

@@ -1005,7 +1005,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "有關兒童發展之敘述，下列何者正確？ ①大多數兒童在1歲時已能發出近似語言、但不若語言清楚的聲音 ②大多數輕度智能障礙的兒童在5歲之前能被診斷出來 ③大多數兒童在2歲時已能對簡單指示如「把球給我」有合宜反應 ④特定學習障礙症中的書寫障礙（specific learning disorder with impairment in written expression）是因為智能障礙所致",
+   "q": "有關兒童發展之敘述，下列何者正確？\n①大多數兒童在1歲時已能發出近似語言、但不若語言清楚的聲音\n②大多數輕度智能障礙的兒童在5歲之前能被診斷出來\n③大多數兒童在2歲時已能對簡單指示如「把球給我」有合宜反應\n④特定學習障礙症中的書寫障礙（specific learning disorder with impairment in written expression）是因為智能障礙所致",
    "o": [
     "①③",
     "②③",

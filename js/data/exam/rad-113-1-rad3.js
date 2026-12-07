@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "混合物之有效原子序（effective atomic number, Zeff）可由下列等式計算得到，其中a1, a2, a3…an為混合物中各組成之：Zeff=(a1Z12.94+a2Z22.94+a3Z32.94+‧‧‧+anZn2.94)1/2.94",
+   "q": "混合物之有效原子序（effective atomic number, Zeff）可由下列等式計算得到，其中a1, a2, a3…an為混合物中各組成之：\nZeff=(a1Z12.94+a2Z22.94+a3Z32.94+‧‧‧+anZn2.94)1/2.94",
    "o": [
     "質量數百分比",
     "體積百分比",

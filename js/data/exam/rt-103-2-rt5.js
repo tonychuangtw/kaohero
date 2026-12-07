@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "何者會影響 spirometry之normal values？①身高 ②體重 ③性別 ④種族",
+   "q": "何者會影響 spirometry之normal values？\n①身高 ②體重 ③性別 ④種族",
    "o": [
     "①②③④",
     "僅①②③",

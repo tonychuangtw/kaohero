@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？int main( ) {unsigned int c1=0x3a, c2=0xb7, c3=0x69;cout<< (c1&c2|c3) <<endl; return 0;}",
+   "q": "執行下列 C++程式碼後，螢幕印出的數字為何？\nint main( ) {\n     unsigned int c1=0x3a, c2=0xb7, c3=0x69;\n     cout<< (c1&c2|c3) <<endl;\n     return 0;\n}",
    "o": [
     "53",
     "79",
@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "考慮下列的 C 語言程式：int result;result = (int) 40.9 + (int) 8.7－6.2;這個程式執行結束時，變數 result 的數值是：",
+   "q": "考慮下列的 C 語言程式：\n  int result;\n  result = (int) 40.9 + (int) 8.7－6.2;\n這個程式執行結束時，變數 result 的數值是：",
    "o": [
     "40",
     "41",
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "給定下列 C 語言程式的變數宣告指令：int i=1, j=2;int *p1=&j;const int *p2=&i;int * const p3=&i;const int * const p4=&i;則下列何者可以正確執行？",
+   "q": "給定下列 C 語言程式的變數宣告指令：\nint i=1, j=2;\nint *p1=&j;\nconst int *p2=&i;\nint * const p3=&i;\nconst int * const p4=&i;\n則下列何者可以正確執行？",
    "o": [
     "*p2+=3;",
     "p3=&j;",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式，則螢幕的輸出為何？#include <stdio.h>int extreme(int *data){int temp=0;for (int i=0; i<4; i++){if (temp < data[i])temp=data[i];}return temp;}int main() {int input[]= {10, 20, 30, 40};printf(\"%d\", extreme(input));}",
+   "q": "執行下列 C 語言程式，則螢幕的輸出為何？\n#include <stdio.h>\nint extreme(int *data){\n     int temp=0;\n     for (int i=0; i<4; i++){\n         if (temp < data[i])\n               temp=data[i];\n     }\n     return temp;\n}\nint main() {\n     int input[]= {10, 20, 30, 40};\n     printf(\"%d\", extreme(input));\n}",
    "o": [
     "1",
     "4",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "對 C 語言程式中的變數宣告int a[10], *p = a;下列相等關係運算（==）的結果，何者為 0？",
+   "q": "對 C 語言程式中的變數宣告int a[10], *p = a;\n下列相等關係運算（==）的結果，何者為 0？",
    "o": [
     "p == a[0]",
     "p == &a[0]",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "如下所示之 C 語言程式，其輸出為何？#include<stdio.h>int func(int pp, int qq){int rr = pp % qq;while (rr) {pp = qq;qq = rr;rr = pp % qq;}return qq;}int main(void){printf(\"%d\\n\", func(60, 48));return 0;}",
+   "q": "如下所示之 C 語言程式，其輸出為何？\n#include<stdio.h>\nint func(int pp, int qq)\n{\n      int rr = pp % qq;\n      while (rr) {\n            pp = qq;\n            qq = rr;\n            rr = pp % qq;\n      }\n      return qq;\n}\nint main(void)\n{\n      printf(\"%d\\n\", func(60, 48));\n      return 0;\n}",
    "o": [
     "4",
     "6",
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "根據下列的 C++語言函數宣告，呼叫 calculate(“world peace”)，函數的回傳值為何？#include <iostream>using namespace std;int calculate(string s) {int x =0;for (int i=0; i<s.length(); i++)if (s[i] == 'd')x++;return x;}",
+   "q": "根據下列的 C++語言函數宣告，呼叫 calculate(“world peace”)，函數的回傳值為何？\n#include <iostream>\nusing namespace std;\nint calculate(string s) {\n       int x =0;\n       for (int i=0; i<s.length(); i++)\n             if (s[i] == 'd')\n                   x++;\n      return x;\n}",
    "o": [
     "0",
     "1",

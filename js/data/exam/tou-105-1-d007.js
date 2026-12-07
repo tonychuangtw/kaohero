@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Guten Tag. Kann ich Ihnen helfen?Oh ja, danke. Wie heißt das ＿＿＿ Deutsch?",
+   "q": "Guten Tag. Kann ich Ihnen helfen?\nOh ja, danke. Wie heißt das ＿＿＿ Deutsch?",
    "o": [
     "für",
     "auf",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Packst du bitte die Koffer aus?Ich habe ＿＿＿ schon ausgepackt.",
+   "q": "Packst du bitte die Koffer aus?\nIch habe ＿＿＿ schon ausgepackt.",
    "o": [
     "sie",
     "es",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "＿＿＿ interessieren Sie sich? Ich interessiere mich für Tanzen.",
+   "q": "＿＿＿ interessieren Sie sich?\nIch interessiere mich für Tanzen.",
    "o": [
     "Was",
     "Wofür",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A: Wir möchten für drei Tage in die Berge fahren. B: Wissen Sie schon, ＿＿＿ Sie möchten?",
+   "q": "A: Wir möchten für drei Tage in die Berge fahren.\nB: Wissen Sie schon, ＿＿＿ Sie möchten?",
    "o": [
     "warum",
     "ob",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A: Warum kommst du nicht mit ins Theater? B: Oh! Das Problem besteht ＿＿＿ , dass an dem Tag alle Karten schon ausverkauft sind.",
+   "q": "A: Warum kommst du nicht mit ins Theater?\nB: Oh! Das Problem besteht ＿＿＿ , dass an dem Tag alle Karten schon ausverkauft sind.",
    "o": [
     "darauf",
     "daraus",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A: Wie findest du Karl? B: Was soll ich sagen? Karl ist ＿＿＿ nicht dumm, ＿＿＿ leider zu jung für mich.",
+   "q": "A: Wie findest du Karl?\nB: Was soll ich sagen? Karl ist ＿＿＿ nicht dumm, ＿＿＿ leider zu jung für mich.",
    "o": [
     "zwar, aber",
     "entweder, oder",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "A: Guten Tag! Darf ich mit Frau Schmidt sprechen?B: Einen Moment, ich verbinde Sie ＿＿＿ .",
+   "q": "A: Guten Tag! Darf ich mit Frau Schmidt sprechen?\nB: Einen Moment, ich verbinde Sie ＿＿＿ .",
    "o": [
     "zu ihr",
     "an sie",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "A: Gehst du nicht ins Konzert? B: ＿＿＿ , ich mag Musik.",
+   "q": "A: Gehst du nicht ins Konzert?\nB: ＿＿＿ , ich mag Musik.",
    "o": [
     "Ja",
     "Nie",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "A: ＿＿＿ Hund ist das?B: Das ist der Hund von Herrn Rother.",
+   "q": "A: ＿＿＿ Hund ist das?\nB: Das ist der Hund von Herrn Rother.",
    "o": [
     "Wer",
     "Wessen",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "A: Kennen Sie die Firma BASF? ＿＿＿ Produkte stellt sie her? B: Arzneimittel.",
+   "q": "A: Kennen Sie die Firma BASF? ＿＿＿ Produkte stellt sie her?\nB: Arzneimittel.",
    "o": [
     "Welchen",
     "Was für eine",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "A: Julia, denk bitte an deinen Termin mit Herrn Wagner um 16 Uhr. B: Danke, dass du mich ＿＿＿ erinnerst. Das habe ich wirklich vergessen.",
+   "q": "A: Julia, denk bitte an deinen Termin mit Herrn Wagner um 16 Uhr.\nB: Danke, dass du mich ＿＿＿ erinnerst. Das habe ich wirklich vergessen.",
    "o": [
     "daran",
     "damit",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "A: Es tut mir leid, hier im Museum ＿＿＿ Sie leise sein. B: Oh, Entschuldigung!",
+   "q": "A: Es tut mir leid, hier im Museum ＿＿＿ Sie leise sein.\nB: Oh, Entschuldigung!",
    "o": [
     "dürfen",
     "müssen",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 文章主題應是數位時代書籍市場的發展變化，與全文討論電子書、閱讀行為與市場趨勢相符。\n❌ (A) 文中未以作者如何在電子書銷售中賺更多錢為主旨。\n❌ (B) 德國讀者花多少錢買書只是細節，非全文主旨。\n❌ (C) 文中並非要德國人「應該」選擇何種閱讀行為。\n📚 出處：德語閱讀測驗：文章主旨判斷（E-Books und Buchmarkt im digitalen Zeitalter）",
-   "psg": "Manche Experten sprechen bereits vom Ende des gedruckten Buches. Doch so weit ist es noch nicht. Diskussionen über die Zukunft des Buches gibt es jedoch auch auf der Buchmesse in Frankfurt. Noch kaufen die Deutschen ihre Bücher am liebsten in der Buchhandlung, doch fast jeder siebte bestellt schon im Internet. Außerdem ist das E-Book ein Konkurrent für die gedruckten Bücher. Und immer mehr Autoren veröffentlichen ihre Texte online ohne Verlag: Self-Publishing und Crowdfunding, bei dem sich Autoren ihre Projekte von Lesern im Internet finanzieren lassen, sind die Zauberworte. In den USA werden bereits große Umsätze mit den Online-Büchern erzielt. Ob Deutschland den gleichen Weg nehmen wird, wie einige Experten meinen, wird man erst in ein paar Jahren wissen. Bisher liegt der Umsatzanteil von E-Books am Buchmarkt in Deutschland nur bei ein bis zwei Prozent. Auch die Lesegeräte, die in den letzten Jahren den Markt erobert haben, haben noch nicht zu einer Revolution im Leseverhalten der Deutschen geführt. Auch auf der Frankfurter Buchmesse 2012 ist die Digitalisierung der Bücherwelt ein wichtiges Thema. Denn nicht nur Schriftsteller sind dort eingeladen. Es gibt auch Diskussionen über die Zukunft des Buches und es finden Veranstaltungen für jede Art des Vertriebs statt. Durch die digitale Revolution muss zum Beispiel auch über Fragen wie Buchpreisbindung und Urheberrecht diskutiert werden. Alexander Skipis vom Börsenverein des Deutschen Buchhandels ist allerdings optimistisch, dass der Buchhandel den Herausforderungen gewachsen sein wird. Jeder einzelne Buchhändler habe mehr potentielle Fähigkeiten als Amazon, sagt er. Es müsse nur eine Kundenbindung mit Hilfe eines eigenen Online-Shops betrieben werden. Dann könnten viele Kleine gegen die Giganten bestehen."
+   "psg": "Manche Experten sprechen bereits vom Ende des gedruckten Buches. Doch so weit ist es noch nicht. Diskussionen über die Zukunft des Buches gibt es jedoch auch auf der Buchmesse in Frankfurt.\nNoch kaufen die Deutschen ihre Bücher am liebsten in der Buchhandlung, doch fast jeder siebte bestellt schon im Internet. Außerdem ist das E-Book ein Konkurrent für die gedruckten Bücher. Und immer mehr Autoren veröffentlichen ihre Texte online ohne Verlag: Self-Publishing und Crowdfunding, bei dem sich Autoren ihre Projekte von Lesern im Internet finanzieren lassen, sind die Zauberworte.\nIn den USA werden bereits große Umsätze mit den Online-Büchern erzielt. Ob Deutschland den gleichen Weg nehmen wird, wie einige Experten meinen, wird man erst in ein paar Jahren wissen. Bisher liegt der Umsatzanteil von E-Books am Buchmarkt in Deutschland nur bei ein bis zwei Prozent. Auch die Lesegeräte, die in den letzten Jahren den Markt erobert haben, haben noch nicht zu einer Revolution im Leseverhalten der Deutschen geführt. Auch auf der Frankfurter Buchmesse 2012 ist die Digitalisierung der Bücherwelt ein wichtiges Thema. Denn nicht nur Schriftsteller sind dort eingeladen. Es gibt auch Diskussionen über die Zukunft des Buches und es finden Veranstaltungen für jede Art des Vertriebs statt. Durch die digitale Revolution muss zum Beispiel auch über Fragen wie Buchpreisbindung und Urheberrecht diskutiert werden. Alexander Skipis vom Börsenverein des Deutschen Buchhandels ist allerdings optimistisch, dass der Buchhandel den Herausforderungen gewachsen sein wird. Jeder einzelne Buchhändler habe mehr potentielle Fähigkeiten als Amazon, sagt er. Es müsse nur eine Kundenbindung mit Hilfe eines eigenen Online-Shops betrieben werden. Dann könnten viele Kleine gegen die Giganten bestehen."
   },
   {
    "n": 72,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 文中指出德國人偏好紙本書，故「Deutsche mögen lieber gedruckte Bücher」正確。\n❌ (A) 文中未說 70% 德國人在網路上買書。\n❌ (C) 文中未斷言書店業者無法戰勝 Amazon。\n❌ (D) 文中未提每七個德國人有一人曾在網路上發表書。\n📚 出處：德語閱讀測驗：德國閱讀行為與紙本書偏好",
-   "psg": "Manche Experten sprechen bereits vom Ende des gedruckten Buches. Doch so weit ist es noch nicht. Diskussionen über die Zukunft des Buches gibt es jedoch auch auf der Buchmesse in Frankfurt. Noch kaufen die Deutschen ihre Bücher am liebsten in der Buchhandlung, doch fast jeder siebte bestellt schon im Internet. Außerdem ist das E-Book ein Konkurrent für die gedruckten Bücher. Und immer mehr Autoren veröffentlichen ihre Texte online ohne Verlag: Self-Publishing und Crowdfunding, bei dem sich Autoren ihre Projekte von Lesern im Internet finanzieren lassen, sind die Zauberworte. In den USA werden bereits große Umsätze mit den Online-Büchern erzielt. Ob Deutschland den gleichen Weg nehmen wird, wie einige Experten meinen, wird man erst in ein paar Jahren wissen. Bisher liegt der Umsatzanteil von E-Books am Buchmarkt in Deutschland nur bei ein bis zwei Prozent. Auch die Lesegeräte, die in den letzten Jahren den Markt erobert haben, haben noch nicht zu einer Revolution im Leseverhalten der Deutschen geführt. Auch auf der Frankfurter Buchmesse 2012 ist die Digitalisierung der Bücherwelt ein wichtiges Thema. Denn nicht nur Schriftsteller sind dort eingeladen. Es gibt auch Diskussionen über die Zukunft des Buches und es finden Veranstaltungen für jede Art des Vertriebs statt. Durch die digitale Revolution muss zum Beispiel auch über Fragen wie Buchpreisbindung und Urheberrecht diskutiert werden. Alexander Skipis vom Börsenverein des Deutschen Buchhandels ist allerdings optimistisch, dass der Buchhandel den Herausforderungen gewachsen sein wird. Jeder einzelne Buchhändler habe mehr potentielle Fähigkeiten als Amazon, sagt er. Es müsse nur eine Kundenbindung mit Hilfe eines eigenen Online-Shops betrieben werden. Dann könnten viele Kleine gegen die Giganten bestehen."
+   "psg": "Manche Experten sprechen bereits vom Ende des gedruckten Buches. Doch so weit ist es noch nicht. Diskussionen über die Zukunft des Buches gibt es jedoch auch auf der Buchmesse in Frankfurt.\nNoch kaufen die Deutschen ihre Bücher am liebsten in der Buchhandlung, doch fast jeder siebte bestellt schon im Internet. Außerdem ist das E-Book ein Konkurrent für die gedruckten Bücher. Und immer mehr Autoren veröffentlichen ihre Texte online ohne Verlag: Self-Publishing und Crowdfunding, bei dem sich Autoren ihre Projekte von Lesern im Internet finanzieren lassen, sind die Zauberworte.\nIn den USA werden bereits große Umsätze mit den Online-Büchern erzielt. Ob Deutschland den gleichen Weg nehmen wird, wie einige Experten meinen, wird man erst in ein paar Jahren wissen. Bisher liegt der Umsatzanteil von E-Books am Buchmarkt in Deutschland nur bei ein bis zwei Prozent. Auch die Lesegeräte, die in den letzten Jahren den Markt erobert haben, haben noch nicht zu einer Revolution im Leseverhalten der Deutschen geführt. Auch auf der Frankfurter Buchmesse 2012 ist die Digitalisierung der Bücherwelt ein wichtiges Thema. Denn nicht nur Schriftsteller sind dort eingeladen. Es gibt auch Diskussionen über die Zukunft des Buches und es finden Veranstaltungen für jede Art des Vertriebs statt. Durch die digitale Revolution muss zum Beispiel auch über Fragen wie Buchpreisbindung und Urheberrecht diskutiert werden. Alexander Skipis vom Börsenverein des Deutschen Buchhandels ist allerdings optimistisch, dass der Buchhandel den Herausforderungen gewachsen sein wird. Jeder einzelne Buchhändler habe mehr potentielle Fähigkeiten als Amazon, sagt er. Es müsse nur eine Kundenbindung mit Hilfe eines eigenen Online-Shops betrieben werden. Dann könnten viele Kleine gegen die Giganten bestehen."
   },
   {
    "n": 73,
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 文中指出新閱讀器雖上市，但並未真正改變德國人的閱讀行為，故本句敘述不正確。\n❌ (A) 文中確提到近年德國可買到新閱讀器，敘述正確。\n❌ (C) 文中提到越來越多作者自行出版，敘述正確。\n❌ (D) 文中指出電子書在美國賣得比德國好，敘述正確。\n📚 出處：德語閱讀測驗：E-Books 在德國與美國之銷售比較",
-   "psg": "Manche Experten sprechen bereits vom Ende des gedruckten Buches. Doch so weit ist es noch nicht. Diskussionen über die Zukunft des Buches gibt es jedoch auch auf der Buchmesse in Frankfurt. Noch kaufen die Deutschen ihre Bücher am liebsten in der Buchhandlung, doch fast jeder siebte bestellt schon im Internet. Außerdem ist das E-Book ein Konkurrent für die gedruckten Bücher. Und immer mehr Autoren veröffentlichen ihre Texte online ohne Verlag: Self-Publishing und Crowdfunding, bei dem sich Autoren ihre Projekte von Lesern im Internet finanzieren lassen, sind die Zauberworte. In den USA werden bereits große Umsätze mit den Online-Büchern erzielt. Ob Deutschland den gleichen Weg nehmen wird, wie einige Experten meinen, wird man erst in ein paar Jahren wissen. Bisher liegt der Umsatzanteil von E-Books am Buchmarkt in Deutschland nur bei ein bis zwei Prozent. Auch die Lesegeräte, die in den letzten Jahren den Markt erobert haben, haben noch nicht zu einer Revolution im Leseverhalten der Deutschen geführt. Auch auf der Frankfurter Buchmesse 2012 ist die Digitalisierung der Bücherwelt ein wichtiges Thema. Denn nicht nur Schriftsteller sind dort eingeladen. Es gibt auch Diskussionen über die Zukunft des Buches und es finden Veranstaltungen für jede Art des Vertriebs statt. Durch die digitale Revolution muss zum Beispiel auch über Fragen wie Buchpreisbindung und Urheberrecht diskutiert werden. Alexander Skipis vom Börsenverein des Deutschen Buchhandels ist allerdings optimistisch, dass der Buchhandel den Herausforderungen gewachsen sein wird. Jeder einzelne Buchhändler habe mehr potentielle Fähigkeiten als Amazon, sagt er. Es müsse nur eine Kundenbindung mit Hilfe eines eigenen Online-Shops betrieben werden. Dann könnten viele Kleine gegen die Giganten bestehen."
+   "psg": "Manche Experten sprechen bereits vom Ende des gedruckten Buches. Doch so weit ist es noch nicht. Diskussionen über die Zukunft des Buches gibt es jedoch auch auf der Buchmesse in Frankfurt.\nNoch kaufen die Deutschen ihre Bücher am liebsten in der Buchhandlung, doch fast jeder siebte bestellt schon im Internet. Außerdem ist das E-Book ein Konkurrent für die gedruckten Bücher. Und immer mehr Autoren veröffentlichen ihre Texte online ohne Verlag: Self-Publishing und Crowdfunding, bei dem sich Autoren ihre Projekte von Lesern im Internet finanzieren lassen, sind die Zauberworte.\nIn den USA werden bereits große Umsätze mit den Online-Büchern erzielt. Ob Deutschland den gleichen Weg nehmen wird, wie einige Experten meinen, wird man erst in ein paar Jahren wissen. Bisher liegt der Umsatzanteil von E-Books am Buchmarkt in Deutschland nur bei ein bis zwei Prozent. Auch die Lesegeräte, die in den letzten Jahren den Markt erobert haben, haben noch nicht zu einer Revolution im Leseverhalten der Deutschen geführt. Auch auf der Frankfurter Buchmesse 2012 ist die Digitalisierung der Bücherwelt ein wichtiges Thema. Denn nicht nur Schriftsteller sind dort eingeladen. Es gibt auch Diskussionen über die Zukunft des Buches und es finden Veranstaltungen für jede Art des Vertriebs statt. Durch die digitale Revolution muss zum Beispiel auch über Fragen wie Buchpreisbindung und Urheberrecht diskutiert werden. Alexander Skipis vom Börsenverein des Deutschen Buchhandels ist allerdings optimistisch, dass der Buchhandel den Herausforderungen gewachsen sein wird. Jeder einzelne Buchhändler habe mehr potentielle Fähigkeiten als Amazon, sagt er. Es müsse nur eine Kundenbindung mit Hilfe eines eigenen Online-Shops betrieben werden. Dann könnten viele Kleine gegen die Giganten bestehen."
   },
   {
    "n": 74,
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 法蘭克福書展將書籍數位化列為主題，原因是數位化已改變圖書市場，與文意相符。\n❌ (A) 群眾募資並非書展討論數位化的主因。\n❌ (B) 文中未說德國應走與美國相同的路。\n❌ (D) 文中未提所有出版社要為電子書定新價。\n📚 出處：德語閱讀測驗：法蘭克福書展與數位化主題",
-   "psg": "Manche Experten sprechen bereits vom Ende des gedruckten Buches. Doch so weit ist es noch nicht. Diskussionen über die Zukunft des Buches gibt es jedoch auch auf der Buchmesse in Frankfurt. Noch kaufen die Deutschen ihre Bücher am liebsten in der Buchhandlung, doch fast jeder siebte bestellt schon im Internet. Außerdem ist das E-Book ein Konkurrent für die gedruckten Bücher. Und immer mehr Autoren veröffentlichen ihre Texte online ohne Verlag: Self-Publishing und Crowdfunding, bei dem sich Autoren ihre Projekte von Lesern im Internet finanzieren lassen, sind die Zauberworte. In den USA werden bereits große Umsätze mit den Online-Büchern erzielt. Ob Deutschland den gleichen Weg nehmen wird, wie einige Experten meinen, wird man erst in ein paar Jahren wissen. Bisher liegt der Umsatzanteil von E-Books am Buchmarkt in Deutschland nur bei ein bis zwei Prozent. Auch die Lesegeräte, die in den letzten Jahren den Markt erobert haben, haben noch nicht zu einer Revolution im Leseverhalten der Deutschen geführt. Auch auf der Frankfurter Buchmesse 2012 ist die Digitalisierung der Bücherwelt ein wichtiges Thema. Denn nicht nur Schriftsteller sind dort eingeladen. Es gibt auch Diskussionen über die Zukunft des Buches und es finden Veranstaltungen für jede Art des Vertriebs statt. Durch die digitale Revolution muss zum Beispiel auch über Fragen wie Buchpreisbindung und Urheberrecht diskutiert werden. Alexander Skipis vom Börsenverein des Deutschen Buchhandels ist allerdings optimistisch, dass der Buchhandel den Herausforderungen gewachsen sein wird. Jeder einzelne Buchhändler habe mehr potentielle Fähigkeiten als Amazon, sagt er. Es müsse nur eine Kundenbindung mit Hilfe eines eigenen Online-Shops betrieben werden. Dann könnten viele Kleine gegen die Giganten bestehen."
+   "psg": "Manche Experten sprechen bereits vom Ende des gedruckten Buches. Doch so weit ist es noch nicht. Diskussionen über die Zukunft des Buches gibt es jedoch auch auf der Buchmesse in Frankfurt.\nNoch kaufen die Deutschen ihre Bücher am liebsten in der Buchhandlung, doch fast jeder siebte bestellt schon im Internet. Außerdem ist das E-Book ein Konkurrent für die gedruckten Bücher. Und immer mehr Autoren veröffentlichen ihre Texte online ohne Verlag: Self-Publishing und Crowdfunding, bei dem sich Autoren ihre Projekte von Lesern im Internet finanzieren lassen, sind die Zauberworte.\nIn den USA werden bereits große Umsätze mit den Online-Büchern erzielt. Ob Deutschland den gleichen Weg nehmen wird, wie einige Experten meinen, wird man erst in ein paar Jahren wissen. Bisher liegt der Umsatzanteil von E-Books am Buchmarkt in Deutschland nur bei ein bis zwei Prozent. Auch die Lesegeräte, die in den letzten Jahren den Markt erobert haben, haben noch nicht zu einer Revolution im Leseverhalten der Deutschen geführt. Auch auf der Frankfurter Buchmesse 2012 ist die Digitalisierung der Bücherwelt ein wichtiges Thema. Denn nicht nur Schriftsteller sind dort eingeladen. Es gibt auch Diskussionen über die Zukunft des Buches und es finden Veranstaltungen für jede Art des Vertriebs statt. Durch die digitale Revolution muss zum Beispiel auch über Fragen wie Buchpreisbindung und Urheberrecht diskutiert werden. Alexander Skipis vom Börsenverein des Deutschen Buchhandels ist allerdings optimistisch, dass der Buchhandel den Herausforderungen gewachsen sein wird. Jeder einzelne Buchhändler habe mehr potentielle Fähigkeiten als Amazon, sagt er. Es müsse nur eine Kundenbindung mit Hilfe eines eigenen Online-Shops betrieben werden. Dann könnten viele Kleine gegen die Giganten bestehen."
   },
   {
    "n": 75,
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 「Urheberrecht」即著作權，保護作者的著作與發表，故選保護作者出版物。\n❌ (A) 個人資料保護非著作權法之目的。\n❌ (B) 作者個人資料亦非著作權法保護客體。\n❌ (C) 著作權法不保護網路書店對抗實體書店。\n📚 出處：德語閱讀測驗：Urheberrecht（著作權）之定義",
-   "psg": "Manche Experten sprechen bereits vom Ende des gedruckten Buches. Doch so weit ist es noch nicht. Diskussionen über die Zukunft des Buches gibt es jedoch auch auf der Buchmesse in Frankfurt. Noch kaufen die Deutschen ihre Bücher am liebsten in der Buchhandlung, doch fast jeder siebte bestellt schon im Internet. Außerdem ist das E-Book ein Konkurrent für die gedruckten Bücher. Und immer mehr Autoren veröffentlichen ihre Texte online ohne Verlag: Self-Publishing und Crowdfunding, bei dem sich Autoren ihre Projekte von Lesern im Internet finanzieren lassen, sind die Zauberworte. In den USA werden bereits große Umsätze mit den Online-Büchern erzielt. Ob Deutschland den gleichen Weg nehmen wird, wie einige Experten meinen, wird man erst in ein paar Jahren wissen. Bisher liegt der Umsatzanteil von E-Books am Buchmarkt in Deutschland nur bei ein bis zwei Prozent. Auch die Lesegeräte, die in den letzten Jahren den Markt erobert haben, haben noch nicht zu einer Revolution im Leseverhalten der Deutschen geführt. Auch auf der Frankfurter Buchmesse 2012 ist die Digitalisierung der Bücherwelt ein wichtiges Thema. Denn nicht nur Schriftsteller sind dort eingeladen. Es gibt auch Diskussionen über die Zukunft des Buches und es finden Veranstaltungen für jede Art des Vertriebs statt. Durch die digitale Revolution muss zum Beispiel auch über Fragen wie Buchpreisbindung und Urheberrecht diskutiert werden. Alexander Skipis vom Börsenverein des Deutschen Buchhandels ist allerdings optimistisch, dass der Buchhandel den Herausforderungen gewachsen sein wird. Jeder einzelne Buchhändler habe mehr potentielle Fähigkeiten als Amazon, sagt er. Es müsse nur eine Kundenbindung mit Hilfe eines eigenen Online-Shops betrieben werden. Dann könnten viele Kleine gegen die Giganten bestehen."
+   "psg": "Manche Experten sprechen bereits vom Ende des gedruckten Buches. Doch so weit ist es noch nicht. Diskussionen über die Zukunft des Buches gibt es jedoch auch auf der Buchmesse in Frankfurt.\nNoch kaufen die Deutschen ihre Bücher am liebsten in der Buchhandlung, doch fast jeder siebte bestellt schon im Internet. Außerdem ist das E-Book ein Konkurrent für die gedruckten Bücher. Und immer mehr Autoren veröffentlichen ihre Texte online ohne Verlag: Self-Publishing und Crowdfunding, bei dem sich Autoren ihre Projekte von Lesern im Internet finanzieren lassen, sind die Zauberworte.\nIn den USA werden bereits große Umsätze mit den Online-Büchern erzielt. Ob Deutschland den gleichen Weg nehmen wird, wie einige Experten meinen, wird man erst in ein paar Jahren wissen. Bisher liegt der Umsatzanteil von E-Books am Buchmarkt in Deutschland nur bei ein bis zwei Prozent. Auch die Lesegeräte, die in den letzten Jahren den Markt erobert haben, haben noch nicht zu einer Revolution im Leseverhalten der Deutschen geführt. Auch auf der Frankfurter Buchmesse 2012 ist die Digitalisierung der Bücherwelt ein wichtiges Thema. Denn nicht nur Schriftsteller sind dort eingeladen. Es gibt auch Diskussionen über die Zukunft des Buches und es finden Veranstaltungen für jede Art des Vertriebs statt. Durch die digitale Revolution muss zum Beispiel auch über Fragen wie Buchpreisbindung und Urheberrecht diskutiert werden. Alexander Skipis vom Börsenverein des Deutschen Buchhandels ist allerdings optimistisch, dass der Buchhandel den Herausforderungen gewachsen sein wird. Jeder einzelne Buchhändler habe mehr potentielle Fähigkeiten als Amazon, sagt er. Es müsse nur eine Kundenbindung mit Hilfe eines eigenen Online-Shops betrieben werden. Dann könnten viele Kleine gegen die Giganten bestehen."
   },
   {
    "n": 76,
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 文中指出鳳梨酥（Ananaskuchen）近來越來越受歡迎，故選「werden heute immer beliebter」。\n❌ (A) 「gering geschätzt」意為被輕視，與文意相反。\n❌ (B) 「immer weniger an Bedeutung」意為重要性遞減，與文意相反。\n❌ (D) 「nur selten」意為很少能買到，與文中普遍販售不符。\n📚 出處：德語閱讀測驗：台灣鳳梨酥的流行趨勢",
-   "psg": "Früher betrachtete man Ananaskuchen als irgendein x-beliebiges eckiges Gebäck, doch in den jüngsten Jahren sind Ananaskuchen zu den beliebtesten gebackenen Leckerbissen für Besucher aus dem In- und Ausland geworden. Manche glauben, ihr Siegeszug lasse sich auf die Öffnung Taiwans für festlandchinesische Touristen im Jahr 2008 zurückführen, weil diese gern essbare Andenken mit nach Hause nehmen. Andere sind der Überzeugung, die kleinen Kuchen sind dank des jährlichen Ananaskuchenfests in Taipeh zum Verkaufsschlager geworden; das Fest wird seit 2006 von der Stadtverwaltung Taipeh organisiert, um bei Touristen für das Konditorei-Erzeugnis zu werben. Was auch immer die Ursache sein mag, die Gesamteinkünfte von Taiwans Ananaskuchenherstellern stiegen von 3 Milliarden NT$ (71,42 Millionen Euro) im Jahr 2006 auf 40 Milliarden NT$ (952,38 Millionen Euro) im vergangenen Jahr, teilte Taipehs Bürgermeister Hau Lung-bin (郝龍斌) im Juni jenes Jahres auf dem Ananaskuchenfest mit. Mit Blick auf einen Anteil an einem so lukrativen Markt haben alteingesessene Bäckereien und Konditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neue Geschäfte."
+   "psg": "Früher betrachtete man Ananaskuchen als irgendein x-beliebiges eckiges Gebäck, doch in den jüngsten Jahren sind Ananaskuchen zu den beliebtesten gebackenen Leckerbissen für Besucher aus dem In- und Ausland geworden. Manche glauben, ihr Siegeszug lasse sich auf die Öffnung Taiwans für festlandchinesische Touristen im Jahr 2008 zurückführen, weil diese gern essbare Andenken mit nach Hause nehmen. Andere sind der Überzeugung, die kleinen Kuchen sind dank des jährlichen Ananaskuchenfests in Taipeh zum Verkaufsschlager geworden; das Fest wird seit 2006 von der Stadtverwaltung Taipeh organisiert, um bei Touristen für das Konditorei-Erzeugnis zu werben. Was auch immer die Ursache sein mag, die Gesamteinkünfte von Taiwans Ananaskuchenherstellern stiegen von 3 Milliarden NT$ (71,42 Millionen Euro) im Jahr 2006 auf 40 Milliarden NT$ (952,38 Millionen Euro) im vergangenen Jahr, teilte Taipehs Bürgermeister Hau Lung-bin (郝龍斌) im Juni jenes Jahres auf dem Ananaskuchenfest mit.\nMit Blick auf einen Anteil an einem so lukrativen Markt haben alteingesessene Bäckereien und Konditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neue Geschäfte."
   },
   {
    "n": 77,
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    ],
    "a": 3,
    "exp": "✅ (D) 2008 年台灣開放中國大陸觀光客來台旅遊，「dem chinesischen Festland」即中國大陸。\n❌ (A) 「dem Inland」指國內，與開放觀光客語意不合。\n❌ (B) 「dem Ausland」泛指國外，範圍過廣，文中特指中國大陸。\n❌ (C) 「anderen Ländern」意為其他國家，未點出政策對象。\n📚 出處：德語閱讀測驗：2008 年開放大陸觀光客來台",
-   "psg": "Früher betrachtete man Ananaskuchen als irgendein x-beliebiges eckiges Gebäck, doch in den jüngsten Jahren sind Ananaskuchen zu den beliebtesten gebackenen Leckerbissen für Besucher aus dem In- und Ausland geworden. Manche glauben, ihr Siegeszug lasse sich auf die Öffnung Taiwans für festlandchinesische Touristen im Jahr 2008 zurückführen, weil diese gern essbare Andenken mit nach Hause nehmen. Andere sind der Überzeugung, die kleinen Kuchen sind dank des jährlichen Ananaskuchenfests in Taipeh zum Verkaufsschlager geworden; das Fest wird seit 2006 von der Stadtverwaltung Taipeh organisiert, um bei Touristen für das Konditorei-Erzeugnis zu werben. Was auch immer die Ursache sein mag, die Gesamteinkünfte von Taiwans Ananaskuchenherstellern stiegen von 3 Milliarden NT$ (71,42 Millionen Euro) im Jahr 2006 auf 40 Milliarden NT$ (952,38 Millionen Euro) im vergangenen Jahr, teilte Taipehs Bürgermeister Hau Lung-bin (郝龍斌) im Juni jenes Jahres auf dem Ananaskuchenfest mit. Mit Blick auf einen Anteil an einem so lukrativen Markt haben alteingesessene Bäckereien und Konditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neue Geschäfte."
+   "psg": "Früher betrachtete man Ananaskuchen als irgendein x-beliebiges eckiges Gebäck, doch in den jüngsten Jahren sind Ananaskuchen zu den beliebtesten gebackenen Leckerbissen für Besucher aus dem In- und Ausland geworden. Manche glauben, ihr Siegeszug lasse sich auf die Öffnung Taiwans für festlandchinesische Touristen im Jahr 2008 zurückführen, weil diese gern essbare Andenken mit nach Hause nehmen. Andere sind der Überzeugung, die kleinen Kuchen sind dank des jährlichen Ananaskuchenfests in Taipeh zum Verkaufsschlager geworden; das Fest wird seit 2006 von der Stadtverwaltung Taipeh organisiert, um bei Touristen für das Konditorei-Erzeugnis zu werben. Was auch immer die Ursache sein mag, die Gesamteinkünfte von Taiwans Ananaskuchenherstellern stiegen von 3 Milliarden NT$ (71,42 Millionen Euro) im Jahr 2006 auf 40 Milliarden NT$ (952,38 Millionen Euro) im vergangenen Jahr, teilte Taipehs Bürgermeister Hau Lung-bin (郝龍斌) im Juni jenes Jahres auf dem Ananaskuchenfest mit.\nMit Blick auf einen Anteil an einem so lukrativen Markt haben alteingesessene Bäckereien und Konditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neue Geschäfte."
   },
   {
    "n": 78,
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 文中指出鳳梨酥因鳳梨酥節（Ananaskuchenfest）而成為熱銷商品，故選 des Ananaskuchenfests。\n❌ (A) 特別口味不是文中所述成為熱銷的原因。\n❌ (B) 市政府並非文中所述之原因。\n❌ (D) 國內遊客不是文中所述熱銷主因。\n📚 出處：德語閱讀測驗：鳳梨酥節與銷售熱潮之關聯",
-   "psg": "Früher betrachtete man Ananaskuchen als irgendein x-beliebiges eckiges Gebäck, doch in den jüngsten Jahren sind Ananaskuchen zu den beliebtesten gebackenen Leckerbissen für Besucher aus dem In- und Ausland geworden. Manche glauben, ihr Siegeszug lasse sich auf die Öffnung Taiwans für festlandchinesische Touristen im Jahr 2008 zurückführen, weil diese gern essbare Andenken mit nach Hause nehmen. Andere sind der Überzeugung, die kleinen Kuchen sind dank des jährlichen Ananaskuchenfests in Taipeh zum Verkaufsschlager geworden; das Fest wird seit 2006 von der Stadtverwaltung Taipeh organisiert, um bei Touristen für das Konditorei-Erzeugnis zu werben. Was auch immer die Ursache sein mag, die Gesamteinkünfte von Taiwans Ananaskuchenherstellern stiegen von 3 Milliarden NT$ (71,42 Millionen Euro) im Jahr 2006 auf 40 Milliarden NT$ (952,38 Millionen Euro) im vergangenen Jahr, teilte Taipehs Bürgermeister Hau Lung-bin (郝龍斌) im Juni jenes Jahres auf dem Ananaskuchenfest mit. Mit Blick auf einen Anteil an einem so lukrativen Markt haben alteingesessene Bäckereien und Konditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neue Geschäfte."
+   "psg": "Früher betrachtete man Ananaskuchen als irgendein x-beliebiges eckiges Gebäck, doch in den jüngsten Jahren sind Ananaskuchen zu den beliebtesten gebackenen Leckerbissen für Besucher aus dem In- und Ausland geworden. Manche glauben, ihr Siegeszug lasse sich auf die Öffnung Taiwans für festlandchinesische Touristen im Jahr 2008 zurückführen, weil diese gern essbare Andenken mit nach Hause nehmen. Andere sind der Überzeugung, die kleinen Kuchen sind dank des jährlichen Ananaskuchenfests in Taipeh zum Verkaufsschlager geworden; das Fest wird seit 2006 von der Stadtverwaltung Taipeh organisiert, um bei Touristen für das Konditorei-Erzeugnis zu werben. Was auch immer die Ursache sein mag, die Gesamteinkünfte von Taiwans Ananaskuchenherstellern stiegen von 3 Milliarden NT$ (71,42 Millionen Euro) im Jahr 2006 auf 40 Milliarden NT$ (952,38 Millionen Euro) im vergangenen Jahr, teilte Taipehs Bürgermeister Hau Lung-bin (郝龍斌) im Juni jenes Jahres auf dem Ananaskuchenfest mit.\nMit Blick auf einen Anteil an einem so lukrativen Markt haben alteingesessene Bäckereien und Konditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neue Geschäfte."
   },
   {
    "n": 79,
@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 文中指出大陸觀光客喜歡買可食用的伴手禮帶回家，鳳梨酥正符合此需求。\n❌ (B) 文中未說他們覺得鳳梨酥「有趣」。\n❌ (C) 文中未以價格便宜為購買主因。\n❌ (D) 鳳梨酥並非只在台灣才有，此說法不成立。\n📚 出處：德語閱讀測驗：大陸觀光客購買鳳梨酥之動機（可食用伴手禮）",
-   "psg": "Früher betrachtete man Ananaskuchen als irgendein x-beliebiges eckiges Gebäck, doch in den jüngsten Jahren sind Ananaskuchen zu den beliebtesten gebackenen Leckerbissen für Besucher aus dem In- und Ausland geworden. Manche glauben, ihr Siegeszug lasse sich auf die Öffnung Taiwans für festlandchinesische Touristen im Jahr 2008 zurückführen, weil diese gern essbare Andenken mit nach Hause nehmen. Andere sind der Überzeugung, die kleinen Kuchen sind dank des jährlichen Ananaskuchenfests in Taipeh zum Verkaufsschlager geworden; das Fest wird seit 2006 von der Stadtverwaltung Taipeh organisiert, um bei Touristen für das Konditorei-Erzeugnis zu werben. Was auch immer die Ursache sein mag, die Gesamteinkünfte von Taiwans Ananaskuchenherstellern stiegen von 3 Milliarden NT$ (71,42 Millionen Euro) im Jahr 2006 auf 40 Milliarden NT$ (952,38 Millionen Euro) im vergangenen Jahr, teilte Taipehs Bürgermeister Hau Lung-bin (郝龍斌) im Juni jenes Jahres auf dem Ananaskuchenfest mit. Mit Blick auf einen Anteil an einem so lukrativen Markt haben alteingesessene Bäckereien und Konditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neue Geschäfte."
+   "psg": "Früher betrachtete man Ananaskuchen als irgendein x-beliebiges eckiges Gebäck, doch in den jüngsten Jahren sind Ananaskuchen zu den beliebtesten gebackenen Leckerbissen für Besucher aus dem In- und Ausland geworden. Manche glauben, ihr Siegeszug lasse sich auf die Öffnung Taiwans für festlandchinesische Touristen im Jahr 2008 zurückführen, weil diese gern essbare Andenken mit nach Hause nehmen. Andere sind der Überzeugung, die kleinen Kuchen sind dank des jährlichen Ananaskuchenfests in Taipeh zum Verkaufsschlager geworden; das Fest wird seit 2006 von der Stadtverwaltung Taipeh organisiert, um bei Touristen für das Konditorei-Erzeugnis zu werben. Was auch immer die Ursache sein mag, die Gesamteinkünfte von Taiwans Ananaskuchenherstellern stiegen von 3 Milliarden NT$ (71,42 Millionen Euro) im Jahr 2006 auf 40 Milliarden NT$ (952,38 Millionen Euro) im vergangenen Jahr, teilte Taipehs Bürgermeister Hau Lung-bin (郝龍斌) im Juni jenes Jahres auf dem Ananaskuchenfest mit.\nMit Blick auf einen Anteil an einem so lukrativen Markt haben alteingesessene Bäckereien und Konditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neue Geschäfte."
   },
   {
    "n": 80,
@@ -1143,7 +1143,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d007'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 文中說因市場獲利可觀（lukrativ），許多老店與新店紛紛轉產鳳梨酥，表示可賺大錢。\n❌ (A) 「man damit bekannt werden kann」指藉此出名，非文中強調的重點。\n❌ (C) 「man für Taiwan werben will」指為台灣宣傳，過度延伸。\n❌ (D) 觀光客愛吃鳳梨酥是現象，但文中強調業者轉產是因市場有利可圖。\n📚 出處：德語閱讀測驗：鳳梨酥市場獲利與業者轉產（lukrativer Markt）",
-   "psg": "Früher betrachtete man Ananaskuchen als irgendein x-beliebiges eckiges Gebäck, doch in den jüngsten Jahren sind Ananaskuchen zu den beliebtesten gebackenen Leckerbissen für Besucher aus dem In- und Ausland geworden. Manche glauben, ihr Siegeszug lasse sich auf die Öffnung Taiwans für festlandchinesische Touristen im Jahr 2008 zurückführen, weil diese gern essbare Andenken mit nach Hause nehmen. Andere sind der Überzeugung, die kleinen Kuchen sind dank des jährlichen Ananaskuchenfests in Taipeh zum Verkaufsschlager geworden; das Fest wird seit 2006 von der Stadtverwaltung Taipeh organisiert, um bei Touristen für das Konditorei-Erzeugnis zu werben. Was auch immer die Ursache sein mag, die Gesamteinkünfte von Taiwans Ananaskuchenherstellern stiegen von 3 Milliarden NT$ (71,42 Millionen Euro) im Jahr 2006 auf 40 Milliarden NT$ (952,38 Millionen Euro) im vergangenen Jahr, teilte Taipehs Bürgermeister Hau Lung-bin (郝龍斌) im Juni jenes Jahres auf dem Ananaskuchenfest mit. Mit Blick auf einen Anteil an einem so lukrativen Markt haben alteingesessene Bäckereien und Konditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neue Geschäfte."
+   "psg": "Früher betrachtete man Ananaskuchen als irgendein x-beliebiges eckiges Gebäck, doch in den jüngsten Jahren sind Ananaskuchen zu den beliebtesten gebackenen Leckerbissen für Besucher aus dem In- und Ausland geworden. Manche glauben, ihr Siegeszug lasse sich auf die Öffnung Taiwans für festlandchinesische Touristen im Jahr 2008 zurückführen, weil diese gern essbare Andenken mit nach Hause nehmen. Andere sind der Überzeugung, die kleinen Kuchen sind dank des jährlichen Ananaskuchenfests in Taipeh zum Verkaufsschlager geworden; das Fest wird seit 2006 von der Stadtverwaltung Taipeh organisiert, um bei Touristen für das Konditorei-Erzeugnis zu werben. Was auch immer die Ursache sein mag, die Gesamteinkünfte von Taiwans Ananaskuchenherstellern stiegen von 3 Milliarden NT$ (71,42 Millionen Euro) im Jahr 2006 auf 40 Milliarden NT$ (952,38 Millionen Euro) im vergangenen Jahr, teilte Taipehs Bürgermeister Hau Lung-bin (郝龍斌) im Juni jenes Jahres auf dem Ananaskuchenfest mit.\nMit Blick auf einen Anteil an einem so lukrativen Markt haben alteingesessene Bäckereien und Konditoreien ihre Produktion auf Ananaskuchen umgestellt, und es entstanden daneben auch viele neue Geschäfte."
   }
  ]
 };

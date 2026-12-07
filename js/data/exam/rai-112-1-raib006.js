@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raib006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "若執行下列 C 語言的程式碼片段，並輸入“1 0”，執行結果為下列何者？int b, a = 3;while (a != 0){printf(\"%d-\", a);scanf(\"%d\", &b);a = b;if (a == 1) break;}",
+   "q": "若執行下列 C 語言的程式碼片段，並輸入“1 0”，執行結果為下列何者？\n int b, a = 3;\n  while (a != 0){\n        printf(\"%d-\", a);\n        scanf(\"%d\", &b);\n        a = b;\n        if (a == 1) break;\n}",
    "o": [
     "3-",
     "1-0-",
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raib006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式的指令執行時，會產生何種輸出？int a[] = {1, 3, 5, 7};int *p = a, n = sizeof(a)/sizeof(int);printf(\"%d %d\", n, ++*p);",
+   "q": "下列 C 語言程式的指令執行時，會產生何種輸出？\nint a[] = {1, 3, 5, 7};\nint *p = a, n = sizeof(a)/sizeof(int);\nprintf(\"%d %d\", n, ++*p);",
    "o": [
     "1 2",
     "3 4",
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raib006'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式，產生的輸出為下列何者？#include<stdio.h>void ifswap (char p, char q) {char r;r = p;p = q;q = r;printf(\"%c%c-\", p, q);}int main() {char x = 'A', y = 'B';ifswap(x, y);printf(\"%c%c-\", x, y);}",
+   "q": "執行下列 C 語言程式，產生的輸出為下列何者？\n#include<stdio.h>\nvoid ifswap (char p, char q) {\n     char r;\n     r = p;\n     p = q;\n     q = r;\n     printf(\"%c%c-\", p, q);\n}\nint main() {\n     char x = 'A', y = 'B';\n     ifswap(x, y);\n     printf(\"%c%c-\", x, y);\n}",
    "o": [
     "AB-BA-",
     "BA-AB-",
@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raib006'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式執行後，輸出結果為下列何者？#include <stdio.h>void subroutine (){int y = 20;y--;}int main () {int y=30;y--;subroutine ();printf(\"%d\", y );}",
+   "q": "下列 C 語言程式執行後，輸出結果為下列何者？\n#include <stdio.h>\nvoid subroutine (){\n   int y = 20;\n   y--;\n}\nint main () {\n     int y=30;\n     y--;\n     subroutine ();\n     printf(\"%d\", y );\n}",
    "o": [
     "19",
     "28",

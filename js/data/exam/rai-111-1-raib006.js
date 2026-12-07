@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raib006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "關於下列 C 語言中的有號短整數之處理，將產生何種輸出？short s = 32768;printf(\"%hd %hd\", s, ~s);",
+   "q": "關於下列 C 語言中的有號短整數之處理，將產生何種輸出？\nshort s = 32768;\nprintf(\"%hd %hd\", s, ~s);",
    "o": [
     "－32768 32768",
     "32768 32767",
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raib006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言的程式產生的輸出為何？int a[6]={1, 3, 5, 2, 4, 6},*p=a, *q=a+5,temp; while (p < q){temp = *p;*p++ = *q;*q-- = temp;}for (p=a; p < a+5; p++)printf(\"%d \", *p);",
+   "q": "執行下列 C 語言的程式產生的輸出為何？\nint a[6]={1, 3, 5, 2, 4, 6},*p=a, *q=a+5,temp;\nwhile (p < q)\n{\n  temp = *p;\n  *p++ = *q;\n  *q-- = temp;\n}\nfor (p=a; p < a+5; p++)\n  printf(\"%d \", *p);",
    "o": [
     "123456",
     "654321",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raib006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "以下迴圈指令for (int i = 1; ++i < 10; i += 2)printf(\"%d \", i);執行後的輸出為何？",
+   "q": "以下迴圈指令\nfor (int i = 1; ++i < 10; i += 2)\n  printf(\"%d \", i);\n執行後的輸出為何？",
    "o": [
     "2 5 8",
     "2 4 6 8",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raib006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言的程式，輸出結果為何？#include <stdio.h>int main(void) {int x = 0;char s = ‘b’;switch (s) {case ‘a’: x += 1;case ‘b’: x += 2;case ‘c’: x += 3;default: x += 2;}printf(\"%d\", x);return 0;}",
+   "q": "執行下列 C 語言的程式，輸出結果為何？\n#include <stdio.h>\nint main(void) {\n  int x = 0;\n  char s = ‘b’;\n  switch (s) {\n    case ‘a’: x += 1;\n    case ‘b’: x += 2;\n    case ‘c’: x += 3;\n    default: x += 2;\n  }\n  printf(\"%d\", x);\n  return 0;\n}",
    "o": [
     "0",
     "2",
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raib006'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "假設我們現在以動態作用域法則（dynamic scope rule）來決定每個變數對應到那一個宣告。下列以 C語言撰寫的虛擬程式碼，程式執行後的輸出為何？#include<stdio.h>void second(){printf(“%d”, y);}void first() {int y=3;second();}int main() {int y=10;first ();}",
+   "q": "假設我們現在以動態作用域法則（dynamic scope rule）來決定每個變數對應到那一個宣告。下列以 C語言撰寫的虛擬程式碼，程式執行後的輸出為何？\n#include<stdio.h>\nvoid second(){\n     printf(“%d”, y);\n}\nvoid first() {\n     int y=3;\n     second();\n}\nint main() {\n     int y=10;\n     first ();\n}",
    "o": [
     "3",
     "10",
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raib006'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言的函式，若執行 f(4,6)之呼叫，將會產生什麼輸出？int f(int a,int b){if (a%b)return f(b,a%b);elsereturn b;}",
+   "q": "下列 C 語言的函式，若執行 f(4,6)之呼叫，將會產生什麼輸出？\nint f(int a,int b)\n{\n    if (a%b)\n       return f(b,a%b);\n    else\n       return b;\n}",
    "o": [
     "0",
     "2",
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raib006'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C 語言所撰寫程式的執行結果，應為何者？#include<stdio.h>int A(int n){n = n+1;return n+1;}int main(){printf(\"%d\\n\", A(10));return 0;}",
+   "q": "下列以 C 語言所撰寫程式的執行結果，應為何者？\n#include<stdio.h>\nint A(int n){\n  n = n+1;\n  return n+1;\n}\nint main(){\n  printf(\"%d\\n\", A(10));\n  return 0;\n}",
    "o": [
     "2",
     "10",
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raib006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列 C++程式其執行結果為何？class gcd {private:int a;int b;int result;public:gcd(int x, int y){ a = x; b = y; };void compute(){while (1){if (a > b) {a = a - b;if (a == 0) {result = b;return;}}else {b = b - a;if (b == 0) {result = a;return;}}}}};int main(){gcd AA(48, 16);AA.compute();printf(\"greatest common divisor=%d\\n\", AA.result);}",
+   "q": "下列 C++程式其執行結果為何？\nclass gcd {\nprivate:\n  int a;\n  int b;\n  int result;\npublic:\n  gcd(int x, int y){ a = x; b = y; };\n  void compute(){\n      while (1){\n         if (a > b) {\n            a = a - b;\n            if (a == 0) {\n               result = b;\n               return;\n            }\n         }\n         else {\n            b = b - a;\n            if (b == 0) {\n               result = a;\n               return;\n            }\n         }\n      }\n  }\n};\nint main(){\n  gcd AA(48, 16);\n  AA.compute();\n  printf(\"greatest common divisor=%d\\n\", AA.result);\n}",
    "o": [
     "16",
     "18",

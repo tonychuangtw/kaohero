@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "關於發炎性腸道疾病（inflammatory bowel disease, IBD）的敘述，下列何者正確？ ①發病高峰期在20至40歲 ②其發生率在亞洲已開發國家有上升趨勢 ③出生第一年有使用抗生素的嬰兒，未來發生發炎性腸道疾病的風險比較高 ④有接受過闌尾切除手術（appendectomy），可以顯著降低發生潰瘍性大腸炎（ulcerative colitis）與克隆氏症（Crohn's disease）的風險",
+   "q": "關於發炎性腸道疾病（inflammatory bowel disease, IBD）的敘述，下列何者正確？\n①發病高峰期在20至40歲\n②其發生率在亞洲已開發國家有上升趨勢\n③出生第一年有使用抗生素的嬰兒，未來發生發炎性腸道疾病的風險比較高\n④有接受過闌尾切除手術（appendectomy），可以顯著降低發生潰瘍性大腸炎（ulcerative colitis）與克隆氏症（Crohn's disease）的風險",
    "o": [
     "僅①②",
     "僅①②③",
@@ -864,7 +864,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "一位20歲運動員參加馬拉松比賽約2小時後因昏倒與痙攣被救護車送醫治療。抵達醫院時，意識呈昏迷，心跳每分鐘120次，血壓98/52毫米汞柱（mmHg），體溫攝氏40.8度。驗血發現：aspartate aminotransferase （AST）110 U/L、alanine aminotransferase（ALT）123 U/L、肌酸酐（creatinine）2.2 mg/dL、鈉143 mmol/L、鉀4.7 mmol/L、鈣2.4 mmol/L、葡萄糖75 mg/dL。病人過去健康情況良好，比賽前無不適症狀。比賽當日氣溫為攝氏37度。請依前述情況回答下列3題。此病人最可能的診斷為何？",
+   "q": "一位20歲運動員參加馬拉松比賽約2小時後因昏倒與痙攣被救護車送醫治療。抵達醫院時，意識呈昏迷，心跳每分鐘120次，血壓98/52毫米汞柱（mmHg），體溫攝氏40.8度。驗血發現：aspartate aminotransferase （AST）110 U/L、alanine aminotransferase（ALT）123 U/L、肌酸酐（creatinine）2.2 mg/dL、鈉143 mmol/L、鉀4.7 mmol/L、鈣2.4 mmol/L、葡萄糖75 mg/dL。病人過去健康情況良好，比賽前無不適症狀。比賽當日氣溫為攝氏37度。請依前述情況回答下列3題。\n此病人最可能的診斷為何？",
    "o": [
     "熱痙攣（heat cramps）",
     "熱衰竭（heat exhaustion）",

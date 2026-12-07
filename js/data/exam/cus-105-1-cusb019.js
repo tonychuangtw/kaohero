@@ -293,7 +293,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusb019'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "若某一語法以 BNF（Backus-Naur Form）記述如下：<str> ::=<A>x<B><A> ::=<A>y |y<B> ::=x<B>|x則下列那一字串不符合此語法規則？",
+   "q": "若某一語法以 BNF（Backus-Naur Form）記述如下：\n<str> ::=<A>x<B>\n<A> ::=<A>y |y\n<B> ::=x<B>|x\n則下列那一字串不符合此語法規則？",
    "o": [
     "yyxxx",
     "yyxx",
