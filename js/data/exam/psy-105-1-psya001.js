@@ -61,16 +61,14 @@ window.APP_EXAM_PAPERS['psy-105-1-psya001'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "利用反應時間（reaction time）來研究心理歷程，此研究法最早可以追溯到：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "F. C. Donders",
+    "Max Wertheimer",
+    "Wilhelm Wundt",
+    "Hermann Ebbinghaus"
    ],
-   "a": 0,
-   "needfig": true,
-   "fig": "img/q/105030_104_0301_4.webp"
+   "a": 0
   },
   {
    "n": 5,

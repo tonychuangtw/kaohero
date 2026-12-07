@@ -331,15 +331,13 @@ window.APP_EXAM_PAPERS['pha-110-2-ph2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "如在achiral D-solvent中測氫核磁共振譜，則下列標記的氫訊號何者為雙重峰（doublet）？",
+   "q": "如在achiral D-solvent中測氫核磁共振譜，則下列標記（以【】標示）的氫訊號何者為雙重峰（doublet）？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "C【H₂】FOCH₃",
+    "C【H₂】ClOCH₃",
+    "C【H】Cl₂OCH₃",
+    "C【H】F₂OCH₃"
    ],
-   "needfig": true,
-   "fig": "img/q/110101_305_44_23.webp",
    "a": 0,
    "exp": "✅ (A) CH2F-OCH3 的亞甲基氫與同碳上的一個 ¹⁹F（自旋 1/2）耦合，依 n＋1 規則裂分成雙重峰。\n❌ (B) 氯不具耦合作用且鄰位無氫，訊號為單峰。\n❌ (C) 同樣沒有可耦合的核，為單峰。\n❌ (D) 與兩個氟耦合，會裂成三重峰。\n📚 出處：¹H-NMR 的自旋耦合與裂分"
   },

@@ -330,15 +330,13 @@ window.APP_EXAM_PAPERS['mid-113-2-mid1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "ERBB2（HER2）基因增幅（amplification）較常見於下列何種腫瘤？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "乳癌",
+    "甲狀腺癌",
+    "卵巢癌",
+    "肝癌"
    ],
-   "needfig": true,
-   "fig": "img/q/113090_310_11_23.webp",
    "a": 0,
    "exp": "✅ (A) 部分乳癌細胞的 ERBB2 基因拷貝數增加，導致 HER2 蛋白過度表現。HER2 狀態可用來選擇標靶治療。\n❌ (B) 乳突型甲狀腺癌較具代表性的分子變化包括 BRAF 突變。\n❌ (C) 常見的高級別漿液性卵巢癌以 TP53 突變為特徵，HER2 增幅僅見於部分亞型。\n❌ (D) 肝細胞癌常見 TERT 啟動子等變化，HER2 增幅並非常見分型特徵。\n📚 出處：[美國國家癌症研究所〈乳癌治療：HER2 生物標記〉](https://www.cancer.gov/types/breast/hp/breast-treatment-pdq)"
   },

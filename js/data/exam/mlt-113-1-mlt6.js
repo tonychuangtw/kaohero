@@ -397,15 +397,13 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "Haemophilus influenzae之生物型（Biotypes）是以何種測試來區分？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Serological test",
+    "Ornithine decarboxylase、indole production、urease",
+    "Glucose、lactose、sucrose fermentation",
+    "Antibiotic sensitivity test"
    ],
-   "needfig": true,
-   "fig": "img/q/113020_308_44_28.webp",
    "a": 1,
    "exp": "✅ (B) Haemophilus influenzae 的生物型（biotype I～VIII）是依三項生化試驗的組合來區分：indole 產生、urease 活性、ornithine decarboxylase 活性。例如三項皆陽性為 biotype I，indole 與 urease 陽性、ornithine 陰性為 biotype II。\n❌ (A) Serological test：血清學試驗是以莢膜多醣抗原區分血清型 a～f（如 type b 為侵襲性感染主因），屬血清分型而非生物分型。\n❌ (C) Glucose、lactose、sucrose fermentation：糖發酵主要用於腸內菌科等的鑑別；H. influenzae 培養需 X（hemin）與 V（NAD）因子，不以此三糖發酵分型。\n❌ (D) Antibiotic sensitivity test：藥敏試驗提供治療用藥與 β-lactamase 產生與否的資訊，不是分型依據。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Haemophilus 章節；H. influenzae biotyping（indole／urease／ornithine decarboxylase）。"
   },

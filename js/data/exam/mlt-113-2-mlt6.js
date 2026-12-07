@@ -663,15 +663,13 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "Rickettsia spp.在宿主細胞主要的複製部位為下列何者？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "細胞核",
+    "vacuole",
+    "細胞質",
+    "粒線體"
    ],
-   "needfig": true,
-   "fig": "img/q/113090_308_44_47.webp",
    "a": 2,
    "exp": "✅ (C) 說明：Rickettsia spp. 為絕對細胞內寄生的革蘭氏陰性菌，藉由誘發宿主細胞吞噬進入後，會迅速以磷脂酶分解吞噬泡膜逃出，游離在宿主細胞的細胞質中以二分裂複製，部分菌種還能利用肌動蛋白聚合在細胞質內移動並侵入鄰近細胞，故主要複製部位為細胞質。\n❌ (A) 細胞核不是 Rickettsia 的主要複製處；雖然 Rickettsia rickettsii 偶可進入核內，但典型與主要的增殖部位仍是細胞質。\n❌ (B) 停留在液泡（vacuole／吞噬泡）內增殖的是 Coxiella burnetii、Chlamydia、Ehrlichia、Anaplasma 等，Rickettsia 反而會破膜逃出液泡。\n❌ (D) 粒線體不是任何立克次體的複製部位，細菌無法在粒線體基質中增殖。\n📚 出處：臨床微生物學「Rickettsia 與細胞內寄生菌」；Murray, Medical Microbiology, Rickettsia, Orientia, Ehrlichia 與 Coxiella 章節。"
   },

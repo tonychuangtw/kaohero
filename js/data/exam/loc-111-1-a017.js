@@ -268,16 +268,14 @@ window.APP_EXAM_PAPERS['loc-111-1-a017'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "有兩個連續的隨機變數X與Y，它們的合併機率密度函數（joint probability density function）為：\nf_XY(x, y)=A·x·y²，if 0<x<1 and 0<y<1\nf_XY(x, y)=0，otherwise\n其中A為常數。請問隨機變數X的期望值（expectation）為下列何者？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "1/2",
+    "2/3",
+    "3/4",
+    "4/5"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/111190_346_2413_18.webp",
    "exp": "✅ (B) 由歸一化條件 ∫₀¹∫₀¹A·x·y²dxdy＝A/6＝1 得 A＝6；X 的邊際密度 f_X(x)＝∫₀¹6xy²dy＝2x，E[X]＝∫₀¹x·2x dx＝2/3。\n❌ (A) 1/2 為均勻分布的期望值。\n❌ (C) 3/4 與邊際密度不符。\n❌ (D) 4/5 同樣不符。\n📚 出處：機率論；聯合密度與邊際分布。"
   },
   {

@@ -222,8 +222,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt5'] = {
     "僅③④",
     "僅①④"
    ],
-   "a": 3,
-   "exp": "✅ (D) 說明：膝反射（L3／L4）與內側膕旁肌反射（L5／S1）為正確配對，故①④正確，選 D。②踝反射主要檢定 S1（非 L5）；③趾反射（Babinski 或蹠反射）並非用於檢定 S1 異常，故②③錯誤。\n❌ (A) 僅①②：②踝反射對應 L5 錯誤，應為 S1。\n❌ (B) 僅②③：②與③節段對應皆錯誤。\n❌ (C) 僅③④：③趾反射檢定 S1 之敘述錯誤。\n📚 出處：Magee, Orthopedic Physical Assessment「Deep Tendon Reflexes─Lumbar Spine」節段表。"
+   "a": 3
   },
   {
    "n": 16,

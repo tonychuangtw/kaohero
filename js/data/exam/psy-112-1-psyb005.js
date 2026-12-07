@@ -327,16 +327,14 @@ window.APP_EXAM_PAPERS['psy-112-1-psyb005'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "Multimodal therapy評估個人7個biopsychosocial的向度，Lazarus用BASIC-ID來代表，下列那個英文縮寫是「生理」的部分？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "A",
+    "B",
+    "C",
+    "D"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112100_316_55_23.webp",
    "exp": "✅ (D) BASIC-ID 的 D 原指藥物（drugs），實際涵蓋藥物使用、健康、睡眠、飲食與運動等生理層面，因此代表「生理」。\n❌ (A) A 是情感（affect），評估個案的情緒與心情，例如焦慮、憂鬱或憤怒。\n❌ (B) B 是行為（behavior），評估可觀察的動作、習慣與反應。\n❌ (C) C 是認知（cognition），評估想法、信念、價值觀與自我對話。\n📚 出處：Lazarus 多重模式治療的 BASIC-ID 評估架構"
   },
   {

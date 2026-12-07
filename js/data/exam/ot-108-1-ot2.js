@@ -89,15 +89,13 @@ window.APP_EXAM_PAPERS['ot-108-1-ot2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "A. Jean Ayres將神經科學的概念運用到職能治療以發展感覺統合治療，並發展一套測驗，名稱為：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "感覺統合與學習障礙評估（Sensory Integration and Learning Disorders Assessment）",
+    "感覺診斷評估測驗（Sensory Diagnostic Assessment Tests）",
+    "感覺統合與動作計畫測驗（Sensory Integration and Praxis Tests）",
+    "感覺處理與失能測驗（Sensory Processing and Disabilities Tests）"
    ],
-   "needfig": true,
-   "fig": "img/q/108030_312_22_6.webp",
    "a": 2,
    "exp": "✅ (C) Jean Ayres 將神經科學概念導入職能治療而發展出感覺統合理論，並編製「感覺統合與動作計畫測驗」（Sensory Integration and Praxis Tests, SIPT），共 17 個分測驗，用以評估兒童的感覺處理、動作計畫（praxis）與兩側整合功能，是感覺統合領域最具代表性的標準化評估。\n❌ (A) Ayres 早期編製的是 SCSIT（南加州感覺統合測驗），並非此一名稱，且已被 SIPT 取代。\n❌ (B) 無此測驗名稱，為杜撰的誘答選項。\n❌ (D) 感覺處理相關量表如 Sensory Profile 由 Dunn 發展，不是 Ayres，也非此名稱。\n📚 出處：Ayres 感覺統合理論與 SIPT（Sensory Integration and Praxis Tests）"
   },

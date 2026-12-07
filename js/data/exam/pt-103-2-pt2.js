@@ -768,8 +768,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt2'] = {
     "治療項目之一是轉位訓練",
     "治療項目之一是左下肢主動關節活動運動"
    ],
-   "a": 0,
-   "exp": "✅ (A) 敘述錯誤。BID 是拉丁文 bis in die 的縮寫，意為「一天兩次」，而非一週兩次；醫囑寫 BID 表示每日安排兩次治療。\n❌ (B) gait training 即步態訓練，確為醫囑中的治療項目。\n❌ (C) transfer training 即轉位訓練，也列於醫囑中。\n❌ (D) LE AROM 為下肢（lower extremity）主動關節活動運動，確實是治療項目之一（LE 指下肢，非「左」下肢，但項目本身存在）。\n📚 出處：物理治療學概論－病歷常用縮寫（BID、QD、TID、LE、AROM）"
+   "a": 0
   },
   {
    "n": 55,

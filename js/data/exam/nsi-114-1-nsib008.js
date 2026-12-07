@@ -157,16 +157,14 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib008'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列簡化程式中，那一個變數可以使用的範圍最大？\n#include <iostream>\n  int a = 100;\nvoid processA(int b) {\n  int c;\n  …\n  for (int d = 1; d < a; d++) {\n\n  }\n}\nvoid processB(void) {\n…\n}",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "a",
+    "b",
+    "c",
+    "d"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/114060_953_1407_11.webp",
    "exp": "✅ (A) a 在兩個函式外宣告，從宣告處起，processA 與 processB 都能使用它，作用域最大。\n❌ (B) b 是 processA 的參數，processB 無法直接使用它。\n❌ (C) c 在 processA 的函式本體內宣告，只能從宣告處用到該區塊結束。\n❌ (D) d 在 for 的初始化式中宣告，可用於迴圈條件、遞增式與本體，離開迴圈就超出作用域。\n📚 出處：C++ 的全域作用域、函式參數與區塊作用域"
   },
   {
