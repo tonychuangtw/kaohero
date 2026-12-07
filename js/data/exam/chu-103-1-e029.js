@@ -27,7 +27,8 @@ window.APP_EXAM_PAPERS['chu-103-1-e029'] = {
     "4 mA/V"
    ],
    "a": 0,
-   "fig": "img/q/103010_515_0702_1.webp"
+   "fig": "img/q/103010_515_0702_1.webp",
+   "exp": "✅ (A) 原卷 Kn＝1／4 mA/V²。MOSFET 閘極與汲極相接，必在飽和區，電流由電流源決定為 I_D＝1 mA。由 1＝(1／4)(V_GS－2)² 得 V_GS－V_tn＝2 V，故 gm＝2Kn(V_GS－V_tn)＝2×(1／4)×2＝1 mA/V。\n❌ (B) 2 是過驅電壓 V_GS－V_tn 的伏特數，不是轉導值；還須乘上 2Kn＝0.5 mA/V²。\n❌ (C) 以 gm＝2√(Kn·I_D)＝2√(1／4×1)＝1 mA/V 驗算，不會得到 3 mA/V。\n❌ (D) 4 是 V_GS 的伏特數（2＋2＝4 V），不是轉導值。\n📚 出處：電子學・MOSFET 放大器（偏壓點與轉導 gm 計算）"
   },
   {
    "n": 2,
