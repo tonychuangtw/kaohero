@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列有關葉片狀天疱瘡（pemphigus foliaceous）的描述，何者正確？①表皮出現裂隙及有acantholytic cells②失去desmosomal attachment ③裂隙出現於角質層與棘狀層之間 ④裂隙內有肉芽腫反應",
+   "q": "下列有關葉片狀天疱瘡（pemphigus foliaceous）的描述，何者正確？①表皮出現裂隙及有acantholytic cells ②失去desmosomal attachment ③裂隙出現於角質層與棘狀層之間 ④裂隙內有肉芽腫反應",
    "o": [
     "①②③",
     "①②④",

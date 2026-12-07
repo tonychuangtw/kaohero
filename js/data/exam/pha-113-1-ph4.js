@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，化療藥品產生hematologic toxicities的先後順序，下列何者正確？①anemia②neutropenia ③thrombocytopenia",
+   "q": "一般而言，化療藥品產生hematologic toxicities的先後順序，下列何者正確？①anemia ②neutropenia ③thrombocytopenia",
    "o": [
     "①②③",
     "②①③",
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可以幫助肥胖的糖尿病人減輕體重？①insulin ②dapagliflozin ③liraglutide④pioglitazone",
+   "q": "下列何者可以幫助肥胖的糖尿病人減輕體重？①insulin ②dapagliflozin ③liraglutide ④pioglitazone",
    "o": [
     "①②",
     "①③",

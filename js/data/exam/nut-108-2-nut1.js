@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "人體可以利用下列那些化合物作為糖質新生作用（gluconeogenesis）之受質？①fatty acid②lysine ③glycerol ④palmitoyl-CoA ⑤lactate",
+   "q": "人體可以利用下列那些化合物作為糖質新生作用（gluconeogenesis）之受質？①fatty acid ②lysine ③glycerol ④palmitoyl-CoA ⑤lactate",
    "o": [
     "③⑤",
     "①③",

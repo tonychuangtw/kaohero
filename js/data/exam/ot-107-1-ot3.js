@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "活動分析報告的內容應包含下列那些內容？①活動步驟與所需時間 ②個案所需具備的技巧 ③所需的空間④社會與文化的要求 ⑤調整與分級的方式",
+   "q": "活動分析報告的內容應包含下列那些內容？①活動步驟與所需時間 ②個案所需具備的技巧 ③所需的空間 ④社會與文化的要求 ⑤調整與分級的方式",
    "o": [
     "僅①②",
     "僅②③④",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列選項有幾項屬於工具性日常生活活動（instrumental activities of daily living, IADLs）？①盥洗沐浴 ②上大號 ③打手機請假 ④量血壓 ⑤準備早餐 ⑥吃自己做的三明治 ⑦早餐後服用藥物 ⑧換衣服⑨餵狗吃飯喝水 ⑩使用電動輪椅去購物",
+   "q": "下列選項有幾項屬於工具性日常生活活動（instrumental activities of daily living, IADLs）？①盥洗沐浴 ②上大號 ③打手機請假 ④量血壓 ⑤準備早餐 ⑥吃自己做的三明治 ⑦早餐後服用藥物 ⑧換衣服 ⑨餵狗吃飯喝水 ⑩使用電動輪椅去購物",
    "o": [
     "5項",
     "6項",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為肌萎縮性側索硬化症個案較不易喪失的功能？①肌力②眼球功能③大小便控制④吞嚥⑤感覺功能",
+   "q": "下列何者為肌萎縮性側索硬化症個案較不易喪失的功能？①肌力 ②眼球功能 ③大小便控制 ④吞嚥 ⑤感覺功能",
    "o": [
     "②③⑤",
     "②④⑤",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "根據職能功能模式（Occupational Functioning Model, Trombly, 1993）之假說，下列四項能力由上而下（top- down）的排列順序為下列何者？①activities and habits ②abilities and skills ③first-level capacities④competence in tasks of life roles",
+   "q": "根據職能功能模式（Occupational Functioning Model, Trombly, 1993）之假說，下列四項能力由上而下（top- down）的排列順序為下列何者？①activities and habits ②abilities and skills ③first-level capacities ④competence in tasks of life roles",
    "o": [
     "④①②③",
     "③②①④",

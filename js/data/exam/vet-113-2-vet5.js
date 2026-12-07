@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "兔腸毒血症較可能由下列何種病原所引起？① Clostridium spiroforme ②Clostridium difficile③Treponema paraluiscuniculi ④Lawsonia intracellularis",
+   "q": "兔腸毒血症較可能由下列何種病原所引起？① Clostridium spiroforme ②Clostridium difficile ③Treponema paraluiscuniculi ④Lawsonia intracellularis",
    "o": [
     "①②",
     "③④",

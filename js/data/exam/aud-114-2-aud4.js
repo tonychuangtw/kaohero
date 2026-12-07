@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['aud-114-2-aud4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "選擇成人的植入式聽覺輔具時，術前評估最適合進行下列那些客觀檢查？①OAE ②ABR ③ASSR④MRI ⑤CT Scan ⑥ECochG",
+   "q": "選擇成人的植入式聽覺輔具時，術前評估最適合進行下列那些客觀檢查？①OAE ②ABR ③ASSR ④MRI ⑤CT Scan ⑥ECochG",
    "o": [
     "①②⑤",
     "②④⑤",

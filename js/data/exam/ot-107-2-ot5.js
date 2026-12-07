@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "動作控制在下列三個平面的發展先後順序為何？①矢狀面（sagittal plane） ②橫切面（transverse plane）③額切面（frontal plane）",
+   "q": "動作控制在下列三個平面的發展先後順序為何？①矢狀面（sagittal plane） ②橫切面（transverse plane） ③額切面（frontal plane）",
    "o": [
     "①②③",
     "②③①",

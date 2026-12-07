@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "國人膳食營養素參考攝取量（DRIs）的各項數值中，下列那些數值會高於健康人群的營養素平均需要量？①EAR（estimated average requirement） ②UL（tolerable upper intake levels） ③AI（adequate intakes）④RDA（recommended dietary allowances）",
+   "q": "國人膳食營養素參考攝取量（DRIs）的各項數值中，下列那些數值會高於健康人群的營養素平均需要量？①EAR（estimated average requirement） ②UL（tolerable upper intake levels） ③AI（adequate intakes） ④RDA（recommended dietary allowances）",
    "o": [
     "①②",
     "①③",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列認知（cognitive）學習領域之思考層級，由低至高之順序為何？①評價（evaluation） ②分析（analysis）③整合（synthesis） ④應用（application）",
+   "q": "下列認知（cognitive）學習領域之思考層級，由低至高之順序為何？①評價（evaluation） ②分析（analysis） ③整合（synthesis） ④應用（application）",
    "o": [
     "①②③④",
     "③②①④",

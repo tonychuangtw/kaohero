@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "血管內皮細胞會分泌下列那些物質促進止血作用？①fibronectin ②prostacyclin ③plasminogen activator④thromboplastin",
+   "q": "血管內皮細胞會分泌下列那些物質促進止血作用？①fibronectin ②prostacyclin ③plasminogen activator ④thromboplastin",
    "o": [
     "①②",
     "①③",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "急性腎小管傷害較可能導致下列那些物質之尿中濃度增加，但血中濃度通常不受影響？①ALP ②GGT③glucose ④bilirubin",
+   "q": "急性腎小管傷害較可能導致下列那些物質之尿中濃度增加，但血中濃度通常不受影響？①ALP ②GGT ③glucose ④bilirubin",
    "o": [
     "①②",
     "②③",

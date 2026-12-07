@@ -880,7 +880,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何種母血蛋白質可以作為懷孕第二期唐氏症（Down syndrome）產前篩檢的指標？ ①α-fetal protein ②β-HCG③Unconjugated estriol（uE3） ④Pregnancy-associated plasma protein（PAPP）",
+   "q": "下列何種母血蛋白質可以作為懷孕第二期唐氏症（Down syndrome）產前篩檢的指標？ ①α-fetal protein ②β-HCG ③Unconjugated estriol（uE3） ④Pregnancy-associated plasma protein（PAPP）",
    "o": [
     "僅①③",
     "僅②④",

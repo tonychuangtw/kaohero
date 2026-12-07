@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "兒童發生唇繫帶過長的沾黏（high attached labial frenum）會造成那些情況？①可能造成相關牙齒的牙齦發炎②可能造成相關牙齒的牙齦萎縮 ③造成牙齒疼痛或不適 ④造成相關牙齒的齲齒",
+   "q": "兒童發生唇繫帶過長的沾黏（high attached labial frenum）會造成那些情況？①可能造成相關牙齒的牙齦發炎 ②可能造成相關牙齒的牙齦萎縮 ③造成牙齒疼痛或不適 ④造成相關牙齒的齲齒",
    "o": [
     "③④",
     "②④",
@@ -975,7 +975,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "在班杜拉（Albert Bandura）社會認知理論（social cognitive theory）中，認為行為是由那些因素所決定的，也是一場口腔衛教成功的重要因素？①預期（expectancy） ②情境（situation） ③環境（environment）④誘因（incentive）",
+   "q": "在班杜拉（Albert Bandura）社會認知理論（social cognitive theory）中，認為行為是由那些因素所決定的，也是一場口腔衛教成功的重要因素？①預期（expectancy） ②情境（situation） ③環境（environment） ④誘因（incentive）",
    "o": [
     "僅①②",
     "僅②③",

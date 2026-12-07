@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位 56 歲女性，過去病史有糖尿病，此次因發燒 39 度，呼吸喘促（RR > 26/mins），被送至急診，血氧飽和濃度在使用non-rebreathing mask O₂ 15 L/min情況下為 90%，blood gas：pH 7.28，PaO₂ 82 mm Hg，PaCO₂ 65 mm Hg，HCO₃⁻ 為 16 mEq/L，血壓為 80/60mm Hg，身高為 150 cm，體重為 65 kg，CXR 顯示雙側肺葉浸潤，白血球為 16000/mm³，Hb 10.5 gm%，PLT 45000/mm³，Band form 10%，CRP 22.3，BUN 68 mg/dL，Creatinine 1.8 mg/dL，Glucose 220 mg/dL，下列處置何者正確？①立即置放氣管內管並使用呼吸器 ② 先使用非侵襲性陽壓性呼吸器 ③立即補充HCO₃⁻ ④應立即使用升壓劑⑤先給予輸液補充，並同時使用升壓劑 ⑥符合 acute lung injury ⑦ 符合 acute respiratory distress syndrome ⑧符合 sepsis ⑨符合 severe sepsis ⑩符合 septic shock",
+   "q": "一位 56 歲女性，過去病史有糖尿病，此次因發燒 39 度，呼吸喘促（RR > 26/mins），被送至急診，血氧飽和濃度在使用non-rebreathing mask O₂ 15 L/min情況下為 90%，blood gas：pH 7.28，PaO₂ 82 mm Hg，PaCO₂ 65 mm Hg，HCO₃⁻ 為 16 mEq/L，血壓為 80/60mm Hg，身高為 150 cm，體重為 65 kg，CXR 顯示雙側肺葉浸潤，白血球為 16000/mm³，Hb 10.5 gm%，PLT 45000/mm³，Band form 10%，CRP 22.3，BUN 68 mg/dL，Creatinine 1.8 mg/dL，Glucose 220 mg/dL，下列處置何者正確？①立即置放氣管內管並使用呼吸器 ② 先使用非侵襲性陽壓性呼吸器 ③立即補充HCO₃⁻ ④應立即使用升壓劑 ⑤先給予輸液補充，並同時使用升壓劑 ⑥符合 acute lung injury ⑦ 符合 acute respiratory distress syndrome ⑧符合 sepsis ⑨符合 severe sepsis ⑩符合 septic shock",
    "o": [
     "①③⑥⑧",
     "②③⑦⑨",

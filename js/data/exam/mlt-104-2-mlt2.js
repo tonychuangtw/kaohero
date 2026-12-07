@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "顆粒性球細胞質內的初級顆粒內，含有那些酶？①myeloperoxidase ②transcobalamin I③lactoferrin ④acid hydrolase ⑤collagenase ⑥acid phosphatase",
+   "q": "顆粒性球細胞質內的初級顆粒內，含有那些酶？①myeloperoxidase ②transcobalamin I ③lactoferrin ④acid hydrolase ⑤collagenase ⑥acid phosphatase",
    "o": [
     "①②③",
     "④⑤⑥",
@@ -611,7 +611,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列關於factor VIII inhibitor的敘述，何者正確？①出現於經治療的血友病病人者，稱為自體抗體 ②具有factor VIII 基因倒轉的血友病病人發生率高於輕型病人（mild hemophilia）③可利用Bethesda assay定量分析 ④陽性病人的血液與正常血漿混合作用於37℃，2小時後的APTT正常",
+   "q": "下列關於factor VIII inhibitor的敘述，何者正確？①出現於經治療的血友病病人者，稱為自體抗體 ②具有factor VIII 基因倒轉的血友病病人發生率高於輕型病人（mild hemophilia） ③可利用Bethesda assay定量分析 ④陽性病人的血液與正常血漿混合作用於37℃，2小時後的APTT正常",
    "o": [
     "①②",
     "①④",

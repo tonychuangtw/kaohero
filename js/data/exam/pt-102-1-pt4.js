@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "讓病患學習一個動態的動作，下列那種治療技巧是恰當的？①節律啟動（Rhythmic Initiation）②等張收縮動作組合（Combination of Isotonics） ③動態反轉（Dynamic Reversals） ④節律穩定（Rhythmic Stabilization）",
+   "q": "讓病患學習一個動態的動作，下列那種治療技巧是恰當的？①節律啟動（Rhythmic Initiation） ②等張收縮動作組合（Combination of Isotonics） ③動態反轉（Dynamic Reversals） ④節律穩定（Rhythmic Stabilization）",
    "o": [
     "僅①③④",
     "僅①②",
@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何種損傷會造成瓦勒氏變性現象（Wallerian degeneration）？①神經斷傷（neurotmesis）②軸索損傷（axonotmesis） ③神經失用（neuropraxia）",
+   "q": "下列何種損傷會造成瓦勒氏變性現象（Wallerian degeneration）？①神經斷傷（neurotmesis） ②軸索損傷（axonotmesis） ③神經失用（neuropraxia）",
    "o": [
     "僅③",
     "僅①②",
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "長期照護人力與設施嚴重缺乏可能造成的影響，下列那些正確？①無立案安養中心快速成長②慢性病人占用急性病床③在專業人員不足情況下，勉強以非專業人員代替專業人員④照護品質下降，衍生更多長期照護問題",
+   "q": "長期照護人力與設施嚴重缺乏可能造成的影響，下列那些正確？①無立案安養中心快速成長 ②慢性病人占用急性病床 ③在專業人員不足情況下，勉強以非專業人員代替專業人員 ④照護品質下降，衍生更多長期照護問題",
    "o": [
     "①②③④",
     "僅①②③",

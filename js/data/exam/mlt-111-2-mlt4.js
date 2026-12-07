@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列那些分子可以經由古典路徑（classical pathway）活化補體？①IgM ②C-reactive protein③lipopolysaccharide ④cobra venom factor",
+   "q": "下列那些分子可以經由古典路徑（classical pathway）活化補體？①IgM ②C-reactive protein ③lipopolysaccharide ④cobra venom factor",
    "o": [
     "①②",
     "②③",

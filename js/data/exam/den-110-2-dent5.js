@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "與直接技術（direct technique）相比，間接技術（indirect technique）製作暫用性固定義齒（interim fixed partial denture）的優點，下列敘述何者正確？①沒有聚合收縮（polymerization shrinkage） ②較精確的牙冠邊緣③較快速 ④較簡單",
+   "q": "與直接技術（direct technique）相比，間接技術（indirect technique）製作暫用性固定義齒（interim fixed partial denture）的優點，下列敘述何者正確？①沒有聚合收縮（polymerization shrinkage） ②較精確的牙冠邊緣 ③較快速 ④較簡單",
    "o": [
     "①②",
     "③④",

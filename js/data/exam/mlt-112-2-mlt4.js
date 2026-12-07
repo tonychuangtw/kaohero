@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗體具有活化補體系統古典路徑（classical pathway）之功能？①IgG1 ②IgG3 ③IgG4 ④IgA⑤IgD ⑥IgE",
+   "q": "下列何種抗體具有活化補體系統古典路徑（classical pathway）之功能？①IgG1 ②IgG3 ③IgG4 ④IgA ⑤IgD ⑥IgE",
    "o": [
     "①②",
     "③④",

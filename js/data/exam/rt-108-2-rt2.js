@@ -830,7 +830,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種人工氣道會經由喉部插入氣管？①pharyngeal airways ②tracheostomy tubes ③nasotracheal tubes④orotracheal tubes",
+   "q": "下列那一種人工氣道會經由喉部插入氣管？①pharyngeal airways ②tracheostomy tubes ③nasotracheal tubes ④orotracheal tubes",
    "o": [
     "僅①④",
     "僅①②③",
@@ -914,7 +914,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "一位胸腔手術後併發肺擴張不全（atelectasis）的病人，接受間歇正壓呼吸（intermittent positive pressure breathing，IPPB）三天，該以那些方式評估其成效？①胸部X光片 ②呼吸音 ③尖峰流速（peak flow）④全血計數（complete blood count，CBC） ⑤傷口疼痛程度",
+   "q": "一位胸腔手術後併發肺擴張不全（atelectasis）的病人，接受間歇正壓呼吸（intermittent positive pressure breathing，IPPB）三天，該以那些方式評估其成效？①胸部X光片 ②呼吸音 ③尖峰流速（peak flow） ④全血計數（complete blood count，CBC） ⑤傷口疼痛程度",
    "o": [
     "①②③",
     "③④⑤",

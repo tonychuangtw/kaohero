@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e028'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "便利商店提供民眾便利的購物環境，物流在此供應鏈中創造了那些效用？①持有效用（Possession utility）②地域效用（Place utility） ③時間效用（Time utility） ④形式效用（Form utility）",
+   "q": "便利商店提供民眾便利的購物環境，物流在此供應鏈中創造了那些效用？①持有效用（Possession utility） ②地域效用（Place utility） ③時間效用（Time utility） ④形式效用（Form utility）",
    "o": [
     "①②",
     "②③",

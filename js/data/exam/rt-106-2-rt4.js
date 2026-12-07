@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "使用壓力支持型通氣（pressure support ventilation）模式時，下列那些無法由操作者設定？ ①吸氣流速②吸氣壓力 ③呼吸次數 ④最大吸氣時間",
+   "q": "使用壓力支持型通氣（pressure support ventilation）模式時，下列那些無法由操作者設定？ ①吸氣流速 ②吸氣壓力 ③呼吸次數 ④最大吸氣時間",
    "o": [
     "僅①③",
     "僅②④",
@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列有關新生兒適用持續氣道陽壓（CPAP）治療的敘述，何者錯誤？ ①FiO₂ ≦ 0.4 時 PaO₂ < 50 mm Hg②PaCO₂ ≦ 50 mm Hg 且 pH > 7.25 ③FiO₂ ≧0.6 時 PaO₂ < 50 mm Hg",
+   "q": "下列有關新生兒適用持續氣道陽壓（CPAP）治療的敘述，何者錯誤？ ①FiO₂ ≦ 0.4 時 PaO₂ < 50 mm Hg ②PaCO₂ ≦ 50 mm Hg 且 pH > 7.25 ③FiO₂ ≧0.6 時 PaO₂ < 50 mm Hg",
    "o": [
     "僅①",
     "僅①②",

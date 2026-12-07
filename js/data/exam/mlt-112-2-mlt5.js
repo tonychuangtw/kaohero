@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列那些技術可用於分析臺灣常見G6PD缺乏症的基因變異？①PCR-RFLP ②dHPLC ③DGGE ④ARMS⑤probe melting curve analysis ⑥primer extension 結合 capillary electrophoresis",
+   "q": "下列那些技術可用於分析臺灣常見G6PD缺乏症的基因變異？①PCR-RFLP ②dHPLC ③DGGE ④ARMS ⑤probe melting curve analysis ⑥primer extension 結合 capillary electrophoresis",
    "o": [
     "僅①②⑤⑥",
     "僅①③④⑥",

@@ -800,7 +800,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "許多臨床研究發現部分乳房放射治療（partial breast irradiation）對特定的早期乳癌病人的治療效果，與全乳治療並無差別。目前臨床試驗所建議的部分乳房放射治療方式何者正確？①3-D conformal radiation therapy（3-D CRT） ②electron beam ③MammoSite® brachytherapy④interstitial brachytherapy",
+   "q": "許多臨床研究發現部分乳房放射治療（partial breast irradiation）對特定的早期乳癌病人的治療效果，與全乳治療並無差別。目前臨床試驗所建議的部分乳房放射治療方式何者正確？①3-D conformal radiation therapy（3-D CRT） ②electron beam ③MammoSite® brachytherapy ④interstitial brachytherapy",
    "o": [
     "①②③",
     "①②④",

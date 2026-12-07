@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列那些營養素，與維生素E的抗氧化功能密切相關？①vitamin A ②vitamin C ③selenium④zinc",
+   "q": "下列那些營養素，與維生素E的抗氧化功能密切相關？①vitamin A ②vitamin C ③selenium ④zinc",
    "o": [
     "①②",
     "②③",

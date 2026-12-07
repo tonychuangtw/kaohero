@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列那兩種細菌urease test 的結果為強陽性？①Escherichia coli ②Proteus mirabilis ③Campylobacter jejuni④Helicobacter pylori",
+   "q": "下列那兩種細菌urease test 的結果為強陽性？①Escherichia coli ②Proteus mirabilis ③Campylobacter jejuni ④Helicobacter pylori",
    "o": [
     "①④",
     "②③",

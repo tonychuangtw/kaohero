@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e018'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "某硬碟（hard drive）轉速為 6000 rpm，它的每個磁區（sector）為 1 KB 且平均每個磁軌（track）有 128個磁區（sector）。下列那項敘述正確？①該硬碟的平均延遲時間（average latency）為 5 ms②該硬碟的突發數據傳輸率（burst data rate）超過 10 MB/秒③每個磁軌（track）的平均容量（average capacity）超過 1 MB",
+   "q": "某硬碟（hard drive）轉速為 6000 rpm，它的每個磁區（sector）為 1 KB 且平均每個磁軌（track）有 128個磁區（sector）。下列那項敘述正確？①該硬碟的平均延遲時間（average latency）為 5 ms ②該硬碟的突發數據傳輸率（burst data rate）超過 10 MB/秒 ③每個磁軌（track）的平均容量（average capacity）超過 1 MB",
    "o": [
     "①②③",
     "僅②",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e018'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "假設六個鍵（key）插入（insert）一個不平衡的二元搜索樹（Unbalanced Binary Search Tree）的順序如下：4，6，2，5，3，8。下列那一項敘述是正確的？①在這個二元搜索樹搜尋一個鍵（key）需要檢查 2 或 3 個節點（node）②這個二元搜索樹具有同等數量的內部（internal）和葉（leaf）節點（node）③在這個二元搜索樹插入（insert）新鍵（key）7 不需增加另一層次（level）",
+   "q": "假設六個鍵（key）插入（insert）一個不平衡的二元搜索樹（Unbalanced Binary Search Tree）的順序如下：4，6，2，5，3，8。下列那一項敘述是正確的？①在這個二元搜索樹搜尋一個鍵（key）需要檢查 2 或 3 個節點（node） ②這個二元搜索樹具有同等數量的內部（internal）和葉（leaf）節點（node） ③在這個二元搜索樹插入（insert）新鍵（key）7 不需增加另一層次（level）",
    "o": [
     "①③",
     "①②",

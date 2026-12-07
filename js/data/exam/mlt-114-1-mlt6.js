@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列那些細菌必須在生物安全第三等級實驗室操作？①Mycoplasma pneumoniae ②Orientia tsutsugamushi③Francisella tularensis ④Burkholderia pseudomallei ⑤Streptococcus pneumoniae ⑥Vibrio cholerae ⑦Brucella spp.",
+   "q": "下列那些細菌必須在生物安全第三等級實驗室操作？①Mycoplasma pneumoniae ②Orientia tsutsugamushi ③Francisella tularensis ④Burkholderia pseudomallei ⑤Streptococcus pneumoniae ⑥Vibrio cholerae ⑦Brucella spp.",
    "o": [
     "①②③⑤",
     "③④⑤⑦",
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "有關 gentamicin 及 tetracycline 的敘述，下列何者適當？①皆為殺菌型抗生素 ②皆作用於 30S 核糖體③皆不建議使用於厭氧菌感染的治療",
+   "q": "有關 gentamicin 及 tetracycline 的敘述，下列何者適當？①皆為殺菌型抗生素 ②皆作用於 30S 核糖體 ③皆不建議使用於厭氧菌感染的治療",
    "o": [
     "①②",
     "①③",

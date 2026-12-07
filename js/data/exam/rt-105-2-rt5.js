@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "對於慢性高碳酸血症呼吸衰竭（chronic hypercapnic respiratory failure）之COPD病患，呼吸器的治療原則，下列何者正確？①呼吸器的設定儘量讓病患PaCO₂接近正常值（PaCO₂ :40 mm Hg） ②即使使用呼吸器，應儘量讓病患作四肢運動訓練③脫離呼吸器的訓練，T-piece較pressure support，更容易脫離呼吸器 ④如果病患出現低血鉀（hypokalemia），排除各種因素後，應將呼吸器的PEEP設定提高",
+   "q": "對於慢性高碳酸血症呼吸衰竭（chronic hypercapnic respiratory failure）之COPD病患，呼吸器的治療原則，下列何者正確？①呼吸器的設定儘量讓病患PaCO₂接近正常值（PaCO₂ :40 mm Hg） ②即使使用呼吸器，應儘量讓病患作四肢運動訓練 ③脫離呼吸器的訓練，T-piece較pressure support，更容易脫離呼吸器 ④如果病患出現低血鉀（hypokalemia），排除各種因素後，應將呼吸器的PEEP設定提高",
    "o": [
     "僅①②",
     "②③④",
@@ -337,7 +337,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "對於 ARDS 的病患，根據 ARDSnet 的建議，採取 low tidal volume 跟 high PEEP，下列何者是希望達成的目標？①mean airway pressure < 40～45 cm H₂O ②peak airway pressure < 40～45 cm H₂O ③plateau pressure < 35 cm H₂O④plateau pressure < 30 cm H₂O ⑤若 SaO₂ 可以維持在 90% 以上，盡快調降 FiO₂ < 70% ⑥若 SaO₂ 可以維持在 90% 以上，盡快調降FiO₂ < 60% ⑦若 SaO₂ 可以維持在 90% 以上，盡快調降 FiO₂ < 50%",
+   "q": "對於 ARDS 的病患，根據 ARDSnet 的建議，採取 low tidal volume 跟 high PEEP，下列何者是希望達成的目標？①mean airway pressure < 40～45 cm H₂O ②peak airway pressure < 40～45 cm H₂O ③plateau pressure < 35 cm H₂O ④plateau pressure < 30 cm H₂O ⑤若 SaO₂ 可以維持在 90% 以上，盡快調降 FiO₂ < 70% ⑥若 SaO₂ 可以維持在 90% 以上，盡快調降FiO₂ < 60% ⑦若 SaO₂ 可以維持在 90% 以上，盡快調降 FiO₂ < 50%",
    "o": [
     "①④⑥",
     "②③⑦",

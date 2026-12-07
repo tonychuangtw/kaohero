@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是石膏操作過程中影響材料硬化膨脹（setting expansion）的變因？ ①水粉比例 ②調拌時間③石膏種類",
+   "q": "下列何者是石膏操作過程中影響材料硬化膨脹（setting expansion）的變因？ ①水粉比例 ②調拌時間 ③石膏種類",
    "o": [
     "僅①",
     "僅②",

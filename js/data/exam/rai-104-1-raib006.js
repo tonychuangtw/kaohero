@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何者適合以陣列（array）來實作（implement）？①佇列（queue） ②堆疊（stack） ③堆積（heap）④鏈結串列（linked list）",
+   "q": "下列何者適合以陣列（array）來實作（implement）？①佇列（queue） ②堆疊（stack） ③堆積（heap） ④鏈結串列（linked list）",
    "o": [
     "①②適合；③④不適合",
     "①②③適合；④不適合",

@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列有關呼吸器脫離方法的描述，何者正確？①強迫式每分鐘通氣量通氣（mandatory mimute volume ventilation）優於自發呼吸測試（spontaneous breathing trial）或壓力支持通氣（pressure support ventilation）②強迫式每分鐘通氣量通氣和順應性支持通氣（adaptive support ventilation） 都是以設定的每分鐘通氣量為輔助目標 ③ 順應性支持通氣優於自發呼吸測試 ④自動管路補償（automatic tube compensation）通氣優於自發呼吸測試或壓力支持通氣",
+   "q": "下列有關呼吸器脫離方法的描述，何者正確？①強迫式每分鐘通氣量通氣（mandatory mimute volume ventilation）優於自發呼吸測試（spontaneous breathing trial）或壓力支持通氣（pressure support ventilation） ②強迫式每分鐘通氣量通氣和順應性支持通氣（adaptive support ventilation） 都是以設定的每分鐘通氣量為輔助目標 ③ 順應性支持通氣優於自發呼吸測試 ④自動管路補償（automatic tube compensation）通氣優於自發呼吸測試或壓力支持通氣",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "吐氣末正壓治療可能對下列那些疾病有害？①急性呼吸窘迫症候群 ②心因性肺水腫 ③未處理的氣胸④顱內壓升高",
+   "q": "吐氣末正壓治療可能對下列那些疾病有害？①急性呼吸窘迫症候群 ②心因性肺水腫 ③未處理的氣胸 ④顱內壓升高",
    "o": [
     "僅①②③",
     "僅②③④",

@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "從額狀面（frontal plane）來看喉部構造，由上至下之順序為下列何者？①喉室（laryngeal ventricle）②真聲帶（true vocal fold） ③假聲帶（false vocal fold） ④氣管環（tracheal ring） ⑤會厭（epiglottis）",
+   "q": "從額狀面（frontal plane）來看喉部構造，由上至下之順序為下列何者？①喉室（laryngeal ventricle） ②真聲帶（true vocal fold） ③假聲帶（false vocal fold） ④氣管環（tracheal ring） ⑤會厭（epiglottis）",
    "o": [
     "⑤③①②④",
     "⑤②①③④",

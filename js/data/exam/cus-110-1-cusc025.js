@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusc025'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "有關於貧窮的定義，George 與 Howard（1991）認為可以貧窮深度（depth of poverty）的概念，將貧窮分為： ①飢餓（starvation） ②維生（subsistence）③社會因應（social coping） ④社會參與（social participation）等四種狀況，其中最為核心的面向，也是人類生存不可或缺的為：",
+   "q": "有關於貧窮的定義，George 與 Howard（1991）認為可以貧窮深度（depth of poverty）的概念，將貧窮分為： ①飢餓（starvation） ②維生（subsistence） ③社會因應（social coping） ④社會參與（social participation）等四種狀況，其中最為核心的面向，也是人類生存不可或缺的為：",
    "o": [
     "僅①②",
     "僅①②③",

@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肺功能數值在限制性肺疾病（restrictive lung disease）會減少？①殘餘容積（RV）②吸氣量（IC） ③尖峰吐氣流速值（PEFR） ④一秒率（FEV₁/FVC）",
+   "q": "下列那些肺功能數值在限制性肺疾病（restrictive lung disease）會減少？①殘餘容積（RV） ②吸氣量（IC） ③尖峰吐氣流速值（PEFR） ④一秒率（FEV₁/FVC）",
    "o": [
     "①②③④",
     "僅①②",
@@ -489,7 +489,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "一氧化氮吸入（NO inhalation），在嬰幼兒的臨床治療，可能會產生下列那些危險併發症？①急性肺水腫 ②產生 peroxynitrite ③易產生代謝性酸血症 ④破壞 surfactant 製造⑤methemoglobin 增加 ⑥回彈性肺高壓（rebound pulmonary hypertension）",
+   "q": "一氧化氮吸入（NO inhalation），在嬰幼兒的臨床治療，可能會產生下列那些危險併發症？①急性肺水腫 ②產生 peroxynitrite ③易產生代謝性酸血症 ④破壞 surfactant 製造 ⑤methemoglobin 增加 ⑥回彈性肺高壓（rebound pulmonary hypertension）",
    "o": [
     "僅①②③⑤⑥",
     "僅①②④⑤⑥",
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是高壓氧治療的絕對禁忌症（absolute contraindication）？①treated pneumothorax ＞25％ ②history of seizure disorder ③untreated pneumothorax ＜ 25％ ④inner ear infection⑤congestive heart failure",
+   "q": "下列那些是高壓氧治療的絕對禁忌症（absolute contraindication）？①treated pneumothorax ＞25％ ②history of seizure disorder ③untreated pneumothorax ＜ 25％ ④inner ear infection ⑤congestive heart failure",
    "o": [
     "僅③",
     "僅①②③",
@@ -794,7 +794,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是氣道正壓（positive airway pressure）輔助支氣管痰液清除治療的適應症？①減少氣喘或慢性阻塞性肺病病人的氣體滯積 ②促進滯留分泌物的移動 ③預防或改善肺部擴張不全④利於支氣管擴張劑的傳送",
+   "q": "下列何者是氣道正壓（positive airway pressure）輔助支氣管痰液清除治療的適應症？①減少氣喘或慢性阻塞性肺病病人的氣體滯積 ②促進滯留分泌物的移動 ③預防或改善肺部擴張不全 ④利於支氣管擴張劑的傳送",
    "o": [
     "僅②④",
     "僅①②③",
@@ -838,7 +838,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "一個神經系統異常（延髓麻痺）而上呼吸道完整的病人，你會建議以下那一個呼吸道清除的技術？①體位引流、扣擊和震顫 ②吐氣正壓法（positive expiratory pressure therapy）③mechanical insufflation-exsufflation",
+   "q": "一個神經系統異常（延髓麻痺）而上呼吸道完整的病人，你會建議以下那一個呼吸道清除的技術？①體位引流、扣擊和震顫 ②吐氣正壓法（positive expiratory pressure therapy） ③mechanical insufflation-exsufflation",
    "o": [
     "僅②③",
     "僅①②",

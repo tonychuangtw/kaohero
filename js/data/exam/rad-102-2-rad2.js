@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為光子可能與物質發生的作用（不考慮後續反應）？①成對發生（pair production）②制動輻射（bremsstrahlung） ③產生δ-ray ④Bragg curve現象 ⑤瑞利散射（Rayleigh scattering） ⑥光核反應（photonuclear interaction）",
+   "q": "下列何者為光子可能與物質發生的作用（不考慮後續反應）？①成對發生（pair production） ②制動輻射（bremsstrahlung） ③產生δ-ray ④Bragg curve現象 ⑤瑞利散射（Rayleigh scattering） ⑥光核反應（photonuclear interaction）",
    "o": [
     "②③⑤",
     "②④⑤",

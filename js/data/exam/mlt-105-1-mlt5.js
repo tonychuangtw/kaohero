@@ -1085,7 +1085,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "純化出的RNA樣本，保存6個月以上的適當儲存方式有那些？①-20℃ in DEPC-treated water②-20℃ in ethanol ③-70℃ in DEPC-treated water ④-70℃ in ethanol",
+   "q": "純化出的RNA樣本，保存6個月以上的適當儲存方式有那些？①-20℃ in DEPC-treated water ②-20℃ in ethanol ③-70℃ in DEPC-treated water ④-70℃ in ethanol",
    "o": [
     "①②",
     "①③",

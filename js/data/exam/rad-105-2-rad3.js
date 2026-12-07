@@ -795,7 +795,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "使用傳統block cutter製作鉛合金擋塊，相關物件由上到下的排列順序為何？①electric heated wire ②pivots point③simulation film ④isocenter laser",
+   "q": "使用傳統block cutter製作鉛合金擋塊，相關物件由上到下的排列順序為何？①electric heated wire ②pivots point ③simulation film ④isocenter laser",
    "o": [
     "①②③",
     "③②④",
@@ -884,7 +884,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "重粒子射束（heavy particle beams），可包含下列那些？①中子 ②負介子（negative pions）③氘 ④質子",
+   "q": "重粒子射束（heavy particle beams），可包含下列那些？①中子 ②負介子（negative pions） ③氘 ④質子",
    "o": [
     "僅①③④",
     "僅②③④",
@@ -1109,7 +1109,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "閃爍偵檢器內包括下列數個元件，當輻射進入偵檢器後，經過何途徑才被計數？①閃爍晶體 ②光陰極 ③倍極（dynode）④陽極A.B.C.D.",
+   "q": "閃爍偵檢器內包括下列數個元件，當輻射進入偵檢器後，經過何途徑才被計數？①閃爍晶體 ②光陰極 ③倍極（dynode） ④陽極A.B.C.D.",
    "o": [
     "",
     "",

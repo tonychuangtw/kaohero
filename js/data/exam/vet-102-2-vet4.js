@@ -228,7 +228,7 @@ window.APP_EXAM_PAPERS['vet-102-2-vet4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "治療乳牛濾泡囊腫可使用那些荷爾蒙製劑？①GnRH ②eCG ③hCG ④estrogen⑤progesterone ⑥PGF2α",
+   "q": "治療乳牛濾泡囊腫可使用那些荷爾蒙製劑？①GnRH ②eCG ③hCG ④estrogen ⑤progesterone ⑥PGF2α",
    "o": [
     "①③⑤",
     "③④⑥",

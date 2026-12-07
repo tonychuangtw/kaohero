@@ -654,7 +654,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "有關致癌基因（oncogene）的分類中，下列何者是細胞週期調節者（cell-cycle regulator）？① RAS② CDK4 ③c-myc ④cyclin D",
+   "q": "有關致癌基因（oncogene）的分類中，下列何者是細胞週期調節者（cell-cycle regulator）？① RAS ② CDK4 ③c-myc ④cyclin D",
    "o": [
     "①②",
     "①③",

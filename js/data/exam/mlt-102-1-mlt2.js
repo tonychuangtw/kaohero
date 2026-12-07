@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列那些檢查與血小板功能有關？①血液凝固時間（Clotting time） ②出血時間（Bleeding time）③Prothrombin time ④Clot retraction test ⑤Aggregation test",
+   "q": "下列那些檢查與血小板功能有關？①血液凝固時間（Clotting time） ②出血時間（Bleeding time） ③Prothrombin time ④Clot retraction test ⑤Aggregation test",
    "o": [
     "①②③",
     "②④⑤",
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列那些移植病人使用含血球細胞的血液成分時，必須經照射？①骨髓或幹細胞 ②心臟 ③腎臟④肝臟",
+   "q": "下列那些移植病人使用含血球細胞的血液成分時，必須經照射？①骨髓或幹細胞 ②心臟 ③腎臟 ④肝臟",
    "o": [
     "①",
     "②③",

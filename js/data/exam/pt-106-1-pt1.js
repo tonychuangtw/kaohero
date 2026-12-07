@@ -849,7 +849,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "鵝足肌群（pes anserinus）為膝關節穩定肌群，可以限制脛骨的那些動作？①外翻（valgus） ②內翻（varus） ③外轉④內轉",
+   "q": "鵝足肌群（pes anserinus）為膝關節穩定肌群，可以限制脛骨的那些動作？①外翻（valgus） ②內翻（varus） ③外轉 ④內轉",
    "o": [
     "僅①③",
     "僅②③",

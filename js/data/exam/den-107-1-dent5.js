@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為阿克斯牙鈎（Akers clasp）的構成要素？ ①固位部（retention part） ②抱持部（bracingpart）③關節部（joint part） ④緩壓部（stress-breaking part） ⑤支持部（support part）",
+   "q": "下列何者為阿克斯牙鈎（Akers clasp）的構成要素？ ①固位部（retention part） ②抱持部（bracingpart） ③關節部（joint part） ④緩壓部（stress-breaking part） ⑤支持部（support part）",
    "o": [
     "①②③",
     "②③④",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列對於可撤式局部義齒固位力的敘述，何者正確？ ①其固位力只需達到最基本可抵抗一般合理的義齒鬆脫力（dislodging forces）即可 ②支柱牙的固位力往往無法左右側相同，但應具備跨弓的正向拮抗力（positive cross-arch reciprocation） ③牙鈎所提供的固位力與義齒置入途徑（path of insertion）無關④選擇不同粗細、長度或材質的牙鈎可以改變其所提供的固位力",
+   "q": "下列對於可撤式局部義齒固位力的敘述，何者正確？ ①其固位力只需達到最基本可抵抗一般合理的義齒鬆脫力（dislodging forces）即可 ②支柱牙的固位力往往無法左右側相同，但應具備跨弓的正向拮抗力（positive cross-arch reciprocation） ③牙鈎所提供的固位力與義齒置入途徑（path of insertion）無關 ④選擇不同粗細、長度或材質的牙鈎可以改變其所提供的固位力",
    "o": [
     "僅①③",
     "①②④",

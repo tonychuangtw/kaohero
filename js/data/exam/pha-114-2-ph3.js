@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可做為 delayed-release 劑型之包衣材料？①hydroxypropyl methylcellulose acetate succinate②cellulose acetate phthalate ③methacrylic acid copolymer B ④polyvinyl acetate phthalate",
+   "q": "下列何者可做為 delayed-release 劑型之包衣材料？①hydroxypropyl methylcellulose acetate succinate ②cellulose acetate phthalate ③methacrylic acid copolymer B ④polyvinyl acetate phthalate",
    "o": [
     "僅②④",
     "僅①③",
@@ -995,7 +995,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "依中華藥典，產品可標示為 chewable tablet 之條件包括下列何者？①確保藥品之可靠釋放 ②便於吞嚥③於舌下黏膜吸收",
+   "q": "依中華藥典，產品可標示為 chewable tablet 之條件包括下列何者？①確保藥品之可靠釋放 ②便於吞嚥 ③於舌下黏膜吸收",
    "o": [
     "①②",
     "②③",

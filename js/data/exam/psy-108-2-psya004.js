@@ -32,7 +32,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya004'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "在自殺預防心理介入中，Rudd, Joiner & Rajab（2001）建議將問題解決的步驟放在因應卡，病人可隨身攜帶提醒自己。試排列出問題解決的順序：①確認治療目標 ②執行其中一項方案③產生替代方案 ④評估替代方案 ⑤評估效果及修正方案 ⑥定義問題",
+   "q": "在自殺預防心理介入中，Rudd, Joiner & Rajab（2001）建議將問題解決的步驟放在因應卡，病人可隨身攜帶提醒自己。試排列出問題解決的順序：①確認治療目標 ②執行其中一項方案 ③產生替代方案 ④評估替代方案 ⑤評估效果及修正方案 ⑥定義問題",
    "o": [
     "①⑥②③④⑤",
     "⑥①②③④⑤",
@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya004'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "根據 DSM-5 的向度取向（dimensional approach）模式，反社會型人格障礙症（antisocial personality disorders）具有下列那些不適應的人格特質？①negative affectivity ②antagonism ③detachment④disinhibition ⑤psychoticism",
+   "q": "根據 DSM-5 的向度取向（dimensional approach）模式，反社會型人格障礙症（antisocial personality disorders）具有下列那些不適應的人格特質？①negative affectivity ②antagonism ③detachment ④disinhibition ⑤psychoticism",
    "o": [
     "僅①②③④",
     "僅②④",

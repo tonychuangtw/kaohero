@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可能會導致犬不發育性貧血（aplastic anemia）？①動情素過高 ②艾利希氏體症（ehrlichiosis）③aflatoxin B₁中毒 ④鐵缺乏",
+   "q": "下列何者可能會導致犬不發育性貧血（aplastic anemia）？①動情素過高 ②艾利希氏體症（ehrlichiosis） ③aflatoxin B₁中毒 ④鐵缺乏",
    "o": [
     "①②③",
     "①②④",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "有關真性侏儒之敘述，何者正確？①四肢呈均稱性短小 ②屬於自體隱性遺傳 ③屬胎性軟骨營養不良症④常伴有頭顱骨較大",
+   "q": "有關真性侏儒之敘述，何者正確？①四肢呈均稱性短小 ②屬於自體隱性遺傳 ③屬胎性軟骨營養不良症 ④常伴有頭顱骨較大",
    "o": [
     "①②",
     "①④",

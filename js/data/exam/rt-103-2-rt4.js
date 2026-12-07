@@ -778,7 +778,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "ARDS病人使用機械通氣治療時，採肺保護性策略（lung protective strategy）之原則為何？①low tidal volume 6 mL/kg ②plateau pressure < 30 cm H₂O ③permissive hypercapnia④維持適當的 PEEP ⑤維持 SaO₂ ≧ 92%",
+   "q": "ARDS病人使用機械通氣治療時，採肺保護性策略（lung protective strategy）之原則為何？①low tidal volume 6 mL/kg ②plateau pressure < 30 cm H₂O ③permissive hypercapnia ④維持適當的 PEEP ⑤維持 SaO₂ ≧ 92%",
    "o": [
     "①②③④",
     "①②③⑤",

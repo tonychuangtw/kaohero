@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列那些藥品與statin併用時，可能增加肌肉痛的不良反應？①amiodarone ②gemfibrozil ③ezetimibe④niacin",
+   "q": "下列那些藥品與statin併用時，可能增加肌肉痛的不良反應？①amiodarone ②gemfibrozil ③ezetimibe ④niacin",
    "o": [
     "①③",
     "②④",
@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "第四期肺腺癌（metastatic or advanced NSCLC）若以cisplatin 75 mg/m² 加上pemetrexed 500 mg/m² IV注射治療，每21天為一療程；下列輔助藥品組合，何者最適當？①palonosetron ②fosaprepitant ③dexamethasone④metoclopramide ⑤folic acid ⑥vitamin B₁₂ ⑦leucovorin ⑧furosemide",
+   "q": "第四期肺腺癌（metastatic or advanced NSCLC）若以cisplatin 75 mg/m² 加上pemetrexed 500 mg/m² IV注射治療，每21天為一療程；下列輔助藥品組合，何者最適當？①palonosetron ②fosaprepitant ③dexamethasone ④metoclopramide ⑤folic acid ⑥vitamin B₁₂ ⑦leucovorin ⑧furosemide",
    "o": [
     "①②③④⑧",
     "①②③⑤⑥",

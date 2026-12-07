@@ -960,7 +960,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "揮發油及香料主要之組成有那類成分？①Phenylpropanoids ②Flavonoids③Monoterpenoids ④Triterpenoids",
+   "q": "揮發油及香料主要之組成有那類成分？①Phenylpropanoids ②Flavonoids ③Monoterpenoids ④Triterpenoids",
    "o": [
     "①②",
     "①③",

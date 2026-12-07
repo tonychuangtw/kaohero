@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列那些測試可檢查髖關節前側組織攣縮？①「4」測試（figure-of-four stretch test） ②Thomas 測試③Patrick 測試",
+   "q": "下列那些測試可檢查髖關節前側組織攣縮？①「4」測試（figure-of-four stretch test） ②Thomas 測試 ③Patrick 測試",
    "o": [
     "僅①②",
     "①②③",

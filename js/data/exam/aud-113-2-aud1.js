@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['aud-113-2-aud1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "參與耳咽管（eustachian tube）打開的肌肉有下列幾種？①levator veli palatini ②salpingopharyngeus③tensor tympani ④tensor veli palatini",
+   "q": "參與耳咽管（eustachian tube）打開的肌肉有下列幾種？①levator veli palatini ②salpingopharyngeus ③tensor tympani ④tensor veli palatini",
    "o": [
     "僅①③④",
     "僅①④",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "TEOAEs 在結果判讀上需考慮客觀指標（objective criteria），試問其包含下列何者？①刺激音強度（intensity）②波形再現性（reproducibility of the waveform） ③信雜比（signal-to-noise ratio, SNR） ④頻率（frequency）",
+   "q": "TEOAEs 在結果判讀上需考慮客觀指標（objective criteria），試問其包含下列何者？①刺激音強度（intensity） ②波形再現性（reproducibility of the waveform） ③信雜比（signal-to-noise ratio, SNR） ④頻率（frequency）",
    "o": [
     "僅②④",
     "①②③",
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "關於 click-ABR之主要臨床應用，下列何者正確？①嬰幼兒聽力篩檢②客觀之聽力評估工具③詐聾者之鑑別④大腦皮質功能檢測",
+   "q": "關於 click-ABR之主要臨床應用，下列何者正確？①嬰幼兒聽力篩檢 ②客觀之聽力評估工具 ③詐聾者之鑑別 ④大腦皮質功能檢測",
    "o": [
     "①④",
     "僅②③",
@@ -366,7 +366,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "使用 ABR 或 OAEs 作為新生兒聽力篩檢的工具，較能找出那些聽力損失程度？①輕度 ②中度③重度 ④極重度",
+   "q": "使用 ABR 或 OAEs 作為新生兒聽力篩檢的工具，較能找出那些聽力損失程度？①輕度 ②中度 ③重度 ④極重度",
    "o": [
     "僅①②",
     "僅③④",

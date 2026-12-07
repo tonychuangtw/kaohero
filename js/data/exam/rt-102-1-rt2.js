@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "根據下列那些資訊可算出氧氣鋼瓶的使用時間？①gas flow ②cylinder size ③cylinder pressure④O₂ devices",
+   "q": "根據下列那些資訊可算出氧氣鋼瓶的使用時間？①gas flow ②cylinder size ③cylinder pressure ④O₂ devices",
    "o": [
     "僅②③④",
     "僅①③④",
@@ -688,7 +688,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何種設備，可以提供 neutral thermal environment（NTE）？①oxyhood ②oxygen tent③incubator ④hyperbaric chamber ⑤negative pressure room ⑥containment booth",
+   "q": "下列何種設備，可以提供 neutral thermal environment（NTE）？①oxyhood ②oxygen tent ③incubator ④hyperbaric chamber ⑤negative pressure room ⑥containment booth",
    "o": [
     "僅①②③",
     "僅③④⑤⑥",
@@ -824,7 +824,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "呼吸器患者，使用藥物吸入治療，其 aerosol particle 的輸送受下列那一項呼吸器設定影響？①PEEP ②I:E ratio ③breath-triggering ④respiratory rate ⑤inspiratory waveform⑥pressure limit",
+   "q": "呼吸器患者，使用藥物吸入治療，其 aerosol particle 的輸送受下列那一項呼吸器設定影響？①PEEP ②I:E ratio ③breath-triggering ④respiratory rate ⑤inspiratory waveform ⑥pressure limit",
    "o": [
     "僅②③④⑤",
     "僅①②④⑤⑥",
@@ -908,7 +908,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列那種痰液清除治療，適合肌力較弱的病人（muscular dystrophy, poliomyelitis…）？①active cycle breathing ②exercise ③positive expiratory pressure（PEP） ④directed cough⑤mechanical insufflation exsufflation（MIE）",
+   "q": "下列那種痰液清除治療，適合肌力較弱的病人（muscular dystrophy, poliomyelitis…）？①active cycle breathing ②exercise ③positive expiratory pressure（PEP） ④directed cough ⑤mechanical insufflation exsufflation（MIE）",
    "o": [
     "僅①③④",
     "僅①②④",
@@ -1087,7 +1087,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "放置一般 endotracheal tube 或 tracheostomy tube 之呼吸衰竭病患於接受高壓氧治療過程中，常見之呼吸系統併發症為何？①hypercapnia ②hypocapnia ③decreased respiratory rate④increased tidal volume ⑤decreased tidal volume ⑥pulmonary O₂ toxicity",
+   "q": "放置一般 endotracheal tube 或 tracheostomy tube 之呼吸衰竭病患於接受高壓氧治療過程中，常見之呼吸系統併發症為何？①hypercapnia ②hypocapnia ③decreased respiratory rate ④increased tidal volume ⑤decreased tidal volume ⑥pulmonary O₂ toxicity",
    "o": [
     "僅③⑤",
     "僅②⑥",

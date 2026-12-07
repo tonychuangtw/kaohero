@@ -995,7 +995,7 @@ window.APP_EXAM_PAPERS['vet-104-2-vet4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "犬水腦症（Hydrocephalus）最好發於下列那些犬種？①Maltese Terrier馬爾第斯梗犬②Yorkshire Terrier約克夏梗犬 ③ Chihuahua吉娃娃 ④Toy poodle玩具貴賓犬",
+   "q": "犬水腦症（Hydrocephalus）最好發於下列那些犬種？①Maltese Terrier馬爾第斯梗犬 ②Yorkshire Terrier約克夏梗犬 ③ Chihuahua吉娃娃 ④Toy poodle玩具貴賓犬",
    "o": [
     "僅①③",
     "僅②④",

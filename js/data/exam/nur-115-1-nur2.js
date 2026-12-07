@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['nur-115-1-nur2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "國際護理協會（International Council of Nurses, ICN）推動正向執業環境（Positive Practice Environment, PPE），符合正向執業環境的特性包括那些？①高薪資低工時 ②優渥的退休方案 ③足夠的人力和設備 ④有安全保障的工作環境 ⑤進修升等的機會 ⑥員工激勵措施⑦創新的招募留任措施 ⑧優秀的專業形象",
+   "q": "國際護理協會（International Council of Nurses, ICN）推動正向執業環境（Positive Practice Environment, PPE），符合正向執業環境的特性包括那些？①高薪資低工時 ②優渥的退休方案 ③足夠的人力和設備 ④有安全保障的工作環境 ⑤進修升等的機會 ⑥員工激勵措施 ⑦創新的招募留任措施 ⑧優秀的專業形象",
    "o": [
     "②③④⑤⑥",
     "①④⑥⑦⑧",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['nut-107-1-nut3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "給予 parenteral nutrition 時，下列那些疾病的病人需嚴格地控制水分？①hepatic failure ②renal failure③short bowel syndrome ④cardiopulmonary failure ⑤burn ⑥pancreatic cancer",
+   "q": "給予 parenteral nutrition 時，下列那些疾病的病人需嚴格地控制水分？①hepatic failure ②renal failure ③short bowel syndrome ④cardiopulmonary failure ⑤burn ⑥pancreatic cancer",
    "o": [
     "①②⑤",
     "②③⑥",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['nut-107-1-nut3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，骨質疏鬆症和骨折的預防原則，包括那些？①每天阻力運動至少 60 分鐘 ②50 歲以上，每天建議攝取維生素 D 800~1000 IU ③避免跌倒 ④多攝取鈣質食物，每天建議 1500 毫克 ⑤避免抽菸⑥適量或不飲酒",
+   "q": "一般而言，骨質疏鬆症和骨折的預防原則，包括那些？①每天阻力運動至少 60 分鐘 ②50 歲以上，每天建議攝取維生素 D 800~1000 IU ③避免跌倒 ④多攝取鈣質食物，每天建議 1500 毫克 ⑤避免抽菸 ⑥適量或不飲酒",
    "o": [
     "①②③④",
     "③④⑤⑥",

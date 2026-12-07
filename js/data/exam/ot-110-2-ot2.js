@@ -932,7 +932,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "管理者在培養其基本管理功能的能力時，應包含下列那些項目？①預算（budgeting） ②計畫（planning）③指揮（directing） ④組織（organizing）",
+   "q": "管理者在培養其基本管理功能的能力時，應包含下列那些項目？①預算（budgeting） ②計畫（planning） ③指揮（directing） ④組織（organizing）",
    "o": [
     "僅①②",
     "僅①③④",

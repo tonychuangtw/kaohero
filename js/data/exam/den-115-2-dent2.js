@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何者在臨床上可降低複合樹脂聚合收縮應力？① 降低 C-factor ②使用塊填（bulk-fill）複合樹脂③採用慢啟動照光法（soft-start） ④選用強力黏著劑",
+   "q": "下列何者在臨床上可降低複合樹脂聚合收縮應力？① 降低 C-factor ②使用塊填（bulk-fill）複合樹脂 ③採用慢啟動照光法（soft-start） ④選用強力黏著劑",
    "o": [
     "②③④",
     "①②③",

@@ -407,7 +407,7 @@ window.APP_EXAM_PAPERS['vet-104-1-vet6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可感染養殖業者、捕魚工作者與魚肉販售者？①Mycobacterium marinum②Streptococcus iniae ③Vibrio vulnificus ④Aeromonas salmonicida",
+   "q": "下列何者可感染養殖業者、捕魚工作者與魚肉販售者？①Mycobacterium marinum ②Streptococcus iniae ③Vibrio vulnificus ④Aeromonas salmonicida",
    "o": [
     "①②③",
     "①②④",

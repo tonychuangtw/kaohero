@@ -805,7 +805,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "惡性淋巴瘤（lymphoma）的 B 症狀（B symptoms）包含下列那些症狀？①發燒 ②夜間盗汗 ③體重減輕④貧血",
+   "q": "惡性淋巴瘤（lymphoma）的 B 症狀（B symptoms）包含下列那些症狀？①發燒 ②夜間盗汗 ③體重減輕 ④貧血",
    "o": [
     "①②③④",
     "僅①④",

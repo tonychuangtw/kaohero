@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列那些藥品最可能導致QT波延長而造成torsade de pointes？①amoxicillin ②bisoprolol ③fluconazole④moxifloxacin ⑤quinidine",
+   "q": "下列那些藥品最可能導致QT波延長而造成torsade de pointes？①amoxicillin ②bisoprolol ③fluconazole ④moxifloxacin ⑤quinidine",
    "o": [
     "①②③",
     "②③④",

@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "針對髖部骨折的手術可能傷及的肌肉，應詳細評估下列何者？①股直肌（rectus femoris）②闊筋膜張肌（tensor fascia lata） ③臀中肌 ④股外側肌（vastus lateralis） ⑤股二頭肌",
+   "q": "針對髖部骨折的手術可能傷及的肌肉，應詳細評估下列何者？①股直肌（rectus femoris） ②闊筋膜張肌（tensor fascia lata） ③臀中肌 ④股外側肌（vastus lateralis） ⑤股二頭肌",
    "o": [
     "僅①②③",
     "僅①②④",
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列那些為關節置換術的禁忌症？①有神經病變（neuropathy）的關節 ②已脫位的關節③骨髓炎 ④活動度受限的關節",
+   "q": "下列那些為關節置換術的禁忌症？①有神經病變（neuropathy）的關節 ②已脫位的關節 ③骨髓炎 ④活動度受限的關節",
    "o": [
     "僅①②",
     "僅③④",

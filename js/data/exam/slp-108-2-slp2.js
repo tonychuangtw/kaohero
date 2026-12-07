@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "中大腦動脈提供血液給三分之二的大腦半球，其供應區域包括下列何者？①胼胝體 ②基底核③視丘 ④額葉後側部 ⑤顳葉側部",
+   "q": "中大腦動脈提供血液給三分之二的大腦半球，其供應區域包括下列何者？①胼胝體 ②基底核 ③視丘 ④額葉後側部 ⑤顳葉側部",
    "o": [
     "①②③",
     "①③④",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "承上題，下列那些腦部結構和此功能相關？①Brodmann area 22 ②上運動神經元 ③下運動神經元④Brodmann area 44, 45 ⑤輔助運動皮質區（supplementary motor area） ⑥腦幹",
+   "q": "承上題，下列那些腦部結構和此功能相關？①Brodmann area 22 ②上運動神經元 ③下運動神經元 ④Brodmann area 44, 45 ⑤輔助運動皮質區（supplementary motor area） ⑥腦幹",
    "o": [
     "④⑤",
     "②③",

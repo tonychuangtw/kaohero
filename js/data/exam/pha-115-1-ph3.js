@@ -625,7 +625,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可作為眼用製劑之黏稠劑？① methylcellulose ② hydroxypropyl methylcellulose③ polyvinyl alcohol ④ ethylcellulose",
+   "q": "下列何者可作為眼用製劑之黏稠劑？① methylcellulose ② hydroxypropyl methylcellulose ③ polyvinyl alcohol ④ ethylcellulose",
    "o": [
     "僅①②",
     "②③④",

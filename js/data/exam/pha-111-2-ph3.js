@@ -962,7 +962,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列sorbitrate口服製劑，何者可減少首渡效應增加生體可用率？①sugar coated tablet ②chewable tablet③sublingual tablet",
+   "q": "下列sorbitrate口服製劑，何者可減少首渡效應增加生體可用率？①sugar coated tablet ②chewable tablet ③sublingual tablet",
    "o": [
     "僅②",
     "僅③",

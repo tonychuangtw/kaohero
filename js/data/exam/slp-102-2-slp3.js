@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "根據 Hulit 與 Howard（2006）對於相關研究的文獻探討，下列何者不是感覺動作期的認知發展與語言發展之間的對應關係？①刺激－反應 ②物體恆存 ③分享式注意（joint attention） ④因果關係⑤手段－目的 ⑥延宕－回饋 ⑦模仿與遊戲",
+   "q": "根據 Hulit 與 Howard（2006）對於相關研究的文獻探討，下列何者不是感覺動作期的認知發展與語言發展之間的對應關係？①刺激－反應 ②物體恆存 ③分享式注意（joint attention） ④因果關係 ⑤手段－目的 ⑥延宕－回饋 ⑦模仿與遊戲",
    "o": [
     "①③⑥",
     "②⑤⑥",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "就習華語的兒童而言，下列空間方位詞，習得的先後順序最有可能的是？①裡面 ②後面 ③上面④旁邊",
+   "q": "就習華語的兒童而言，下列空間方位詞，習得的先後順序最有可能的是？①裡面 ②後面 ③上面 ④旁邊",
    "o": [
     "④①③②",
     "③②①④",
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是屬於「泛自閉症障礙」（autism spectrum disorders）？①亞斯伯格症（Asperger’s syndrome）②透納氏症（Turner’s syndrome） ③X 染色體脆折症（fragile X syndrome） ④兒童期崩解症（childhood disintegrative disorders） ⑤雷特氏症（Rett’s disorder） ⑥妥瑞氏症（Tourette’s syndrome）",
+   "q": "下列那些是屬於「泛自閉症障礙」（autism spectrum disorders）？①亞斯伯格症（Asperger’s syndrome） ②透納氏症（Turner’s syndrome） ③X 染色體脆折症（fragile X syndrome） ④兒童期崩解症（childhood disintegrative disorders） ⑤雷特氏症（Rett’s disorder） ⑥妥瑞氏症（Tourette’s syndrome）",
    "o": [
     "①②④⑥",
     "①②③⑤",
@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "根據 Klee（1992）、Watkins, Kelly, Harbers 與 Hollis（1995）的研究，如欲了解語言障礙兒童的詞彙多樣性，下列何種測量指標最具敏感性？①總句數（number of total sentences） ②平均語段長度（meanlength of utterances） ③總詞數（number of total words） ④相異詞數（number of different words）⑤總迷走語數（total number of mazes）",
+   "q": "根據 Klee（1992）、Watkins, Kelly, Harbers 與 Hollis（1995）的研究，如欲了解語言障礙兒童的詞彙多樣性，下列何種測量指標最具敏感性？①總句數（number of total sentences） ②平均語段長度（meanlength of utterances） ③總詞數（number of total words） ④相異詞數（number of different words） ⑤總迷走語數（total number of mazes）",
    "o": [
     "①②",
     "③④",
@@ -716,7 +716,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "根據美國聽力語言學會（ASHA, 2004）的建議，下列那些情況可為撤除（discharge）兒童語言治療的標準？ ① 個案達到所有治療目標的預設標準 ② 個案在標準化的語言測驗上有顯著的進步③個案的語言溝通能力已相當於同年齡、同性別、同社會文化背景的同儕 ④個案的語言溝通能力對其家庭生活已無負面影響 ⑤在不同情境中，個案都能使用溝通輔具與他人達成良好的溝通互動⑥個案已達到自己所期望的語言溝通能力水準",
+   "q": "根據美國聽力語言學會（ASHA, 2004）的建議，下列那些情況可為撤除（discharge）兒童語言治療的標準？ ① 個案達到所有治療目標的預設標準 ② 個案在標準化的語言測驗上有顯著的進步 ③個案的語言溝通能力已相當於同年齡、同性別、同社會文化背景的同儕 ④個案的語言溝通能力對其家庭生活已無負面影響 ⑤在不同情境中，個案都能使用溝通輔具與他人達成良好的溝通互動 ⑥個案已達到自己所期望的語言溝通能力水準",
    "o": [
     "①②③",
     "②④⑥",
@@ -842,7 +842,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "促進式情境教學（enahnced milieu teaching）策略有利於下列何者的發展？①語彙 ②早期的詞彙結合③敘事 ④複雜句型",
+   "q": "促進式情境教學（enahnced milieu teaching）策略有利於下列何者的發展？①語彙 ②早期的詞彙結合 ③敘事 ④複雜句型",
    "o": [
     "①②",
     "③④",

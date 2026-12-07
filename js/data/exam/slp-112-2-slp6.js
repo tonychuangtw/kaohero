@@ -242,7 +242,7 @@ window.APP_EXAM_PAPERS['slp-112-2-slp6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "根據 Bloomberg 等人（1990）提出輔助溝通系統符號圖像表徵（iconicity）由透明至不透明的順序，下列排列何者正確？①圖像溝通符號（picture communication symbols） ②布列斯符號（Blissymbols）③象形圖（pictograms）",
+   "q": "根據 Bloomberg 等人（1990）提出輔助溝通系統符號圖像表徵（iconicity）由透明至不透明的順序，下列排列何者正確？①圖像溝通符號（picture communication symbols） ②布列斯符號（Blissymbols） ③象形圖（pictograms）",
    "o": [
     "①②③",
     "②③①",
@@ -576,7 +576,7 @@ window.APP_EXAM_PAPERS['slp-112-2-slp6'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "依據「特殊教育支援服務與專業團隊設置及實施辦法」第 4 條定義特殊教育相關專業人員，除語言治療師外，還包含下列那些人員？①聽力師 ②營養師 ③物理治療師 ④呼吸治療師 ⑤臨床心理師⑥社會工作師",
+   "q": "依據「特殊教育支援服務與專業團隊設置及實施辦法」第 4 條定義特殊教育相關專業人員，除語言治療師外，還包含下列那些人員？①聽力師 ②營養師 ③物理治療師 ④呼吸治療師 ⑤臨床心理師 ⑥社會工作師",
    "o": [
     "②③④⑥",
     "僅①⑤",

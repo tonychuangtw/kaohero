@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列為有關圖形（Graph）結構與樹狀（Tree）結構相關性之敘述：①圖形（Graph）結構與樹狀（Tree）結構之相同點之一是二者之組成皆包含節點（Node）之集合與邊線（Edge）之集合② 若 D₁ 是一樹狀（Tree）結構則 D₁ 必為圖形（Graph）結構；若 D₂ 是一圖形（Graph）結構則 D₂ 不必然為樹狀（Tree）結構③若 G 是圖形（Graph）結構且其各節點之內向度數（In-degree）di 皆滿足 di ≤ 1，則 G 必為樹狀（Tree）結構④若 G 是由 n 節點（Node）所組成之連結圖形（Connected graph）結構，則 G 必為樹狀（Tree）結構⑤若 G 是由 n 節點（Node）所組成之圖形（Graph）結構且 G 亦為一樹狀（Tree）結構，則組成 G之邊線（Edge）數為(n-1)",
+   "q": "下列為有關圖形（Graph）結構與樹狀（Tree）結構相關性之敘述：①圖形（Graph）結構與樹狀（Tree）結構之相同點之一是二者之組成皆包含節點（Node）之集合與邊線（Edge）之集合 ② 若 D₁ 是一樹狀（Tree）結構則 D₁ 必為圖形（Graph）結構；若 D₂ 是一圖形（Graph）結構則 D₂ 不必然為樹狀（Tree）結構 ③若 G 是圖形（Graph）結構且其各節點之內向度數（In-degree）di 皆滿足 di ≤ 1，則 G 必為樹狀（Tree）結構 ④若 G 是由 n 節點（Node）所組成之連結圖形（Connected graph）結構，則 G 必為樹狀（Tree）結構 ⑤若 G 是由 n 節點（Node）所組成之圖形（Graph）結構且 G 亦為一樹狀（Tree）結構，則組成 G之邊線（Edge）數為(n-1)",
    "o": [
     "①②正確；③⑤錯誤",
     "②⑤正確；③④錯誤",
@@ -347,7 +347,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "樹狀（Tree）結構由儲存資料之節點（Node）與連接節點之樹枝（Branch）組成。下列為有關樹狀（Tree）結構之敘述：①樹根（Root）節點是所有其他節點之父節點（Parent node）②樹根（Root）節點必為內部節點（Internal node）③樹葉節點（Leaf node）是沒有子樹（Subtree）之節點④樹葉節點（Leaf node）必有父節點（Parent node）⑤將樹狀（Tree）結構之任意一外部節點（External node）移除後，原有之樹狀（Tree）結構成為森林（Forest）結構",
+   "q": "樹狀（Tree）結構由儲存資料之節點（Node）與連接節點之樹枝（Branch）組成。下列為有關樹狀（Tree）結構之敘述：①樹根（Root）節點是所有其他節點之父節點（Parent node） ②樹根（Root）節點必為內部節點（Internal node） ③樹葉節點（Leaf node）是沒有子樹（Subtree）之節點 ④樹葉節點（Leaf node）必有父節點（Parent node） ⑤將樹狀（Tree）結構之任意一外部節點（External node）移除後，原有之樹狀（Tree）結構成為森林（Forest）結構",
    "o": [
     "①③正確；④⑤錯誤",
     "②③正確；①④錯誤",

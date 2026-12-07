@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "關於過渡性即裝全口義齒（interim immediate complete dentures）的敘述，下列何者正確？①可利用現有的牙齒或可撤式局部義齒來修改製成 ②印模通常以常備模托（stock tray）與藻膠（alginate）印模便可③拔牙後即可裝戴義齒，有助傷口之止血與癒合 ④此義齒無法長期使用，之後仍須依傳統製作流程製作全口義齒",
+   "q": "關於過渡性即裝全口義齒（interim immediate complete dentures）的敘述，下列何者正確？①可利用現有的牙齒或可撤式局部義齒來修改製成 ②印模通常以常備模托（stock tray）與藻膠（alginate）印模便可 ③拔牙後即可裝戴義齒，有助傷口之止血與癒合 ④此義齒無法長期使用，之後仍須依傳統製作流程製作全口義齒",
    "o": [
     "僅①④",
     "僅②③",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於組合症候群（combination syndrome）患者的口內表徵？①上顎粗隆（tuberosity）嚴重萎縮②上顎前牙區嚴重萎縮 ③下顎前牙區嚴重萎縮 ④下顎後牙區嚴重萎縮 ⑤垂直距離（vertical dimension）不足 ⑥上顎炎性乳頭狀增生（inflammatory papillary hyperplasia）",
+   "q": "下列何者屬於組合症候群（combination syndrome）患者的口內表徵？①上顎粗隆（tuberosity）嚴重萎縮 ②上顎前牙區嚴重萎縮 ③下顎前牙區嚴重萎縮 ④下顎後牙區嚴重萎縮 ⑤垂直距離（vertical dimension）不足 ⑥上顎炎性乳頭狀增生（inflammatory papillary hyperplasia）",
    "o": [
     "①②④⑤",
     "②④⑤⑥",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "關於遠伸性可撤式局部義齒（distal extension removable partial denture）設計，常將鈎靠（rest）放置於離無牙嵴較遠的位置，下列敘述何者最適當？①目的為使基底下方殘嵴受力時，更接近垂直方向的力量②常見於 Kennedy class I 設計 ③長接觸面引導面（long guiding plane），對支柱牙水平作用力最小④配合修正模型印模技術（altered cast impression technique），可降低支柱牙的扭矩負擔",
+   "q": "關於遠伸性可撤式局部義齒（distal extension removable partial denture）設計，常將鈎靠（rest）放置於離無牙嵴較遠的位置，下列敘述何者最適當？①目的為使基底下方殘嵴受力時，更接近垂直方向的力量 ②常見於 Kennedy class I 設計 ③長接觸面引導面（long guiding plane），對支柱牙水平作用力最小 ④配合修正模型印模技術（altered cast impression technique），可降低支柱牙的扭矩負擔",
    "o": [
     "①③④",
     "①②④",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "可撤式局部義齒印模使用水凝膠（hydrocolloids）的敘述，下列何者正確？①具有吸水性（imbibition）②凝析（syneresis）會造成石膏表面軟化 ③加入如硫化鉀（potassium sulfate）無法抵消石膏被延緩硬化的反應 ④在不可逆水凝膠的凝膠化過程中，模托的任何移動皆會造成內部壓力（internal stress），而使模型變形",
+   "q": "可撤式局部義齒印模使用水凝膠（hydrocolloids）的敘述，下列何者正確？①具有吸水性（imbibition） ②凝析（syneresis）會造成石膏表面軟化 ③加入如硫化鉀（potassium sulfate）無法抵消石膏被延緩硬化的反應 ④在不可逆水凝膠的凝膠化過程中，模托的任何移動皆會造成內部壓力（internal stress），而使模型變形",
    "o": [
     "僅①②",
     "僅①②④",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "使用前方程式設計裝置（anterior programming device）取得咬合記錄時，下列敘述何者正確？①避免下顎前牙咬在前方程式設計裝置的斜面上，而造成下顎過度後縮 ②前方程式設計裝置要能限制下顎的側方移動③為方便操作，後方上下顎牙齒分開愈遠愈好 ④目的在取得中心咬合記錄時，避免後方牙齒之咬合干擾⑤為幫助上下顎模型定位，取得之中心咬合記錄應覆蓋愈多牙齒愈好",
+   "q": "使用前方程式設計裝置（anterior programming device）取得咬合記錄時，下列敘述何者正確？①避免下顎前牙咬在前方程式設計裝置的斜面上，而造成下顎過度後縮 ②前方程式設計裝置要能限制下顎的側方移動 ③為方便操作，後方上下顎牙齒分開愈遠愈好 ④目的在取得中心咬合記錄時，避免後方牙齒之咬合干擾 ⑤為幫助上下顎模型定位，取得之中心咬合記錄應覆蓋愈多牙齒愈好",
    "o": [
     "僅①④",
     "①②",

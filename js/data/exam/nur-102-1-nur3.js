@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['nur-102-1-nur3'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "多重抗藥性結核（MDR-TB）是指感染的結核菌株對那些抗結核藥產生抗藥性？ ①INH ②EMB③PZA ④RIF",
+   "q": "多重抗藥性結核（MDR-TB）是指感染的結核菌株對那些抗結核藥產生抗藥性？ ①INH ②EMB ③PZA ④RIF",
    "o": [
     "①②",
     "①④",

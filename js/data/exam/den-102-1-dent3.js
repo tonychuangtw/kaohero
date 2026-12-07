@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "有關牙體修形之各種完成線（finish lines）圖示如下，各邊緣設計分別是：①knife-edge②chamfer ③shoulder ④beveled chamfer or beveled shoulder；最常建議作為金冠外復形體（extracoronal restoration）之邊緣設計為：",
+   "q": "有關牙體修形之各種完成線（finish lines）圖示如下，各邊緣設計分別是：①knife-edge ②chamfer ③shoulder ④beveled chamfer or beveled shoulder；最常建議作為金冠外復形體（extracoronal restoration）之邊緣設計為：",
    "o": [
     "①",
     "②",

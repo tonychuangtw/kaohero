@@ -904,7 +904,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "職能治療師訓練個案各種移動能力（mobility）的優先順序應為何？①輪椅轉位至汽車座椅 ②床上移動能力（bed mobility）③床上轉位能力（bed transfer） ④浴廁內之轉位 ⑤墊上轉位能力（mat transfer） ⑥駕駛交通工具",
+   "q": "職能治療師訓練個案各種移動能力（mobility）的優先順序應為何？①輪椅轉位至汽車座椅 ②床上移動能力（bed mobility） ③床上轉位能力（bed transfer） ④浴廁內之轉位 ⑤墊上轉位能力（mat transfer） ⑥駕駛交通工具",
    "o": [
     "②③④⑤①⑥",
     "③⑤④②⑥①",

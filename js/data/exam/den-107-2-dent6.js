@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列那些物質是兒童牙科常用之牙菌斑顯示劑（disclosing agent）的成分之一？①紅螢素（erythrosin）②碘（iodine） ③龍膽紫（gentian violet）",
+   "q": "下列那些物質是兒童牙科常用之牙菌斑顯示劑（disclosing agent）的成分之一？①紅螢素（erythrosin） ②碘（iodine） ③龍膽紫（gentian violet）",
    "o": [
     "僅①②",
     "僅①③",

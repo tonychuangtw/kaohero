@@ -781,7 +781,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列那些因素會干擾脈衝血氧飽合度測定儀（pulse oximeter）的分析？①高膽紅素血症（hyperbilirubinemia）②血氧飽和度過低（＜85%） ③深色指甲油 ④高血脂 ⑤血液中含有甲基藍（methylene blue） ⑥床邊加熱燈",
+   "q": "下列那些因素會干擾脈衝血氧飽合度測定儀（pulse oximeter）的分析？①高膽紅素血症（hyperbilirubinemia） ②血氧飽和度過低（＜85%） ③深色指甲油 ④高血脂 ⑤血液中含有甲基藍（methylene blue） ⑥床邊加熱燈",
    "o": [
     "①③⑤",
     "③⑤⑥",

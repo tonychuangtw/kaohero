@@ -1110,7 +1110,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列何種是可感染大鼠的蟯蟲？①Syphacia muris ②Trichosomoides crassicauda ③Aspiculuris tetraptera④Giardia muris",
+   "q": "下列何種是可感染大鼠的蟯蟲？①Syphacia muris ②Trichosomoides crassicauda ③Aspiculuris tetraptera ④Giardia muris",
    "o": [
     "①②",
     "③④",

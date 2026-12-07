@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列病變那些會出現在意想運動性失用症（ideomotor apraxia）？①左腦顳枕葉連結處 ②左腦前運動區③左腦運動皮質 ④左腦下頂葉 ⑤左腦前額葉",
+   "q": "下列病變那些會出現在意想運動性失用症（ideomotor apraxia）？①左腦顳枕葉連結處 ②左腦前運動區 ③左腦運動皮質 ④左腦下頂葉 ⑤左腦前額葉",
    "o": [
     "①②",
     "③④",
@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是美國聽語學會「成人功能性溝通技巧衡鑑（Functional Assessment of Communication Skills, ASHA-FACS）」評估的項目？①描述圖卡 ②說明事情步驟 ③認得家人臉孔聲音 ④簡單計算⑤看地圖 ⑥指認圖片",
+   "q": "下列那些是美國聽語學會「成人功能性溝通技巧衡鑑（Functional Assessment of Communication Skills, ASHA-FACS）」評估的項目？①描述圖卡 ②說明事情步驟 ③認得家人臉孔聲音 ④簡單計算 ⑤看地圖 ⑥指認圖片",
    "o": [
     "①②⑥",
     "②④⑤",
@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列問題依照中度阿茲海默症患者的難易度，由簡單到困難依序為下列何者？①你叫什麼名字？②現在的總統是誰？ ③請先指天花板再指桌子 ④請問五十步笑百步是什麼意思？",
+   "q": "下列問題依照中度阿茲海默症患者的難易度，由簡單到困難依序為下列何者？①你叫什麼名字？ ②現在的總統是誰？ ③請先指天花板再指桌子 ④請問五十步笑百步是什麼意思？",
    "o": [
     "①②③④",
     "②④③①",
@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於左側上運動神經元受損時會出現的症狀？①右下四分之一臉部無表情 ②右邊舌頭萎縮變小 ③發/ɑ/音時，軟顎偏向左側 ④右邊舌面出現肌束抽動 ⑤請患者伸出舌頭偏向右側⑥張嘴時下顎略偏往右側",
+   "q": "下列何者屬於左側上運動神經元受損時會出現的症狀？①右下四分之一臉部無表情 ②右邊舌頭萎縮變小 ③發/ɑ/音時，軟顎偏向左側 ④右邊舌面出現肌束抽動 ⑤請患者伸出舌頭偏向右側 ⑥張嘴時下顎略偏往右側",
    "o": [
     "①③④⑤⑥",
     "僅①⑤⑥",
@@ -1025,7 +1025,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "肌肉萎縮（muscle atrophy）可能是運動單元（motor unit）中那些部分損傷的結果？①細胞體（cell body）②軸突（axon） ③神經肌肉接合處（neuromuscular junction） ④肌肉纖維（muscle fiber） ⑤髓鞘（myelin sheath） ⑥肌梭（muscle spindle）",
+   "q": "肌肉萎縮（muscle atrophy）可能是運動單元（motor unit）中那些部分損傷的結果？①細胞體（cell body） ②軸突（axon） ③神經肌肉接合處（neuromuscular junction） ④肌肉纖維（muscle fiber） ⑤髓鞘（myelin sheath） ⑥肌梭（muscle spindle）",
    "o": [
     "①②③④",
     "②③④⑤",
@@ -1122,7 +1122,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列測試中有幾項可以測量視覺忽略（visual neglect）症？①copy a drawing test ②letter cancellation test③ incomplete figure test ④ line bisection test ⑤ drawing from memory ⑥figure-ground test⑦ greyscales task",
+   "q": "下列測試中有幾項可以測量視覺忽略（visual neglect）症？①copy a drawing test ②letter cancellation test ③ incomplete figure test ④ line bisection test ⑤ drawing from memory ⑥figure-ground test ⑦ greyscales task",
    "o": [
     "6項",
     "5項",

@@ -409,7 +409,7 @@ window.APP_EXAM_PAPERS['dtt-103-2-dtt3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "全口義齒排列時，蠟義齒在排好牙齒後，接下來是齒肉形成。其步驟為何？①腭皺壁加蠟成型②利用酒精噴燈快速且輕輕噴過，形成平滑表面 ③雕塑自然牙齦乳頭外型 ④雕塑乾淨的牙齒表面及平滑的牙齦邊緣",
+   "q": "全口義齒排列時，蠟義齒在排好牙齒後，接下來是齒肉形成。其步驟為何？①腭皺壁加蠟成型 ②利用酒精噴燈快速且輕輕噴過，形成平滑表面 ③雕塑自然牙齦乳頭外型 ④雕塑乾淨的牙齒表面及平滑的牙齦邊緣",
    "o": [
     "①→②→③→④",
     "④→③→②→①",
@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['dtt-103-2-dtt3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "當 Kennedy class I （I 類）缺牙情形其對咬是全口義齒時，活動局部義齒製作時應給予何種咬合型態最理想？①中心關係咬合（centric relation occlusion）應接觸 ②工作側（working side）應接觸③平衡側（balancing side）應接觸 ④前突（protrusive）應接觸",
+   "q": "當 Kennedy class I （I 類）缺牙情形其對咬是全口義齒時，活動局部義齒製作時應給予何種咬合型態最理想？①中心關係咬合（centric relation occlusion）應接觸 ②工作側（working side）應接觸 ③平衡側（balancing side）應接觸 ④前突（protrusive）應接觸",
    "o": [
     "只有①②",
     "只有①②③",
@@ -1024,7 +1024,7 @@ window.APP_EXAM_PAPERS['dtt-103-2-dtt3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "活動局部義齒做析量（surveying）時，有多種考量方式可決定置入取出途徑（path of insertion andremoval），下列何者正確？①修正模型法（altered cast technique） ②選擇法（selective method）③分角線法（bisecting angle method） ④複製法（duplicating method）",
+   "q": "活動局部義齒做析量（surveying）時，有多種考量方式可決定置入取出途徑（path of insertion andremoval），下列何者正確？①修正模型法（altered cast technique） ②選擇法（selective method） ③分角線法（bisecting angle method） ④複製法（duplicating method）",
    "o": [
     "只有①④",
     "只有①②③",

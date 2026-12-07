@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "小嬰兒較可能偵測下列那些訊息，來判定連續語言中字詞的界線，將連續語言切割成較小的分子，如短語或詞彙？①音韻結構規則（phonotactic regularities） ②音韻結構機率（phonotactic probabilities）③詞彙順序（word order） ④語意關係（semantic relations）",
+   "q": "小嬰兒較可能偵測下列那些訊息，來判定連續語言中字詞的界線，將連續語言切割成較小的分子，如短語或詞彙？①音韻結構規則（phonotactic regularities） ②音韻結構機率（phonotactic probabilities） ③詞彙順序（word order） ④語意關係（semantic relations）",
    "o": [
     "僅①②",
     "僅①③",

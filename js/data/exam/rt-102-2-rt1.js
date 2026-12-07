@@ -600,7 +600,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "在血氧解離曲線圖上，臨床將血紅素達50%飽和度點稱為P₅₀，下列對P₅₀的敘述，何者正確？①臨床血中酸鹼度，體溫高低不會影響P₅₀ ②當解離曲線向左移時，血紅素與氧氣親和力上升③當曲線向左移時，P₅₀減少",
+   "q": "在血氧解離曲線圖上，臨床將血紅素達50%飽和度點稱為P₅₀，下列對P₅₀的敘述，何者正確？①臨床血中酸鹼度，體溫高低不會影響P₅₀ ②當解離曲線向左移時，血紅素與氧氣親和力上升 ③當曲線向左移時，P₅₀減少",
    "o": [
     "①②③",
     "僅①②",
@@ -963,7 +963,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列各類利尿劑，那些會造成高血糖（hyperglycemia）？①loop diuretics ②thiazide diuretics③osmotic diuretics ④carbonic anhydrase inhibitors ⑤potassium-sparing diuretics",
+   "q": "下列各類利尿劑，那些會造成高血糖（hyperglycemia）？①loop diuretics ②thiazide diuretics ③osmotic diuretics ④carbonic anhydrase inhibitors ⑤potassium-sparing diuretics",
    "o": [
     "①②",
     "③④",

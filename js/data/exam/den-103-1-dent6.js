@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列側面測顱X光照片的界標點（landmark）中，何者屬於雙側構造？①顎關節穴點（condylion） ②前鼻棘點（anterior nasal spine） ③眶點（orbitale） ④頦點（pogonion）⑤下頷角點（gonion）",
+   "q": "下列側面測顱X光照片的界標點（landmark）中，何者屬於雙側構造？①顎關節穴點（condylion） ②前鼻棘點（anterior nasal spine） ③眶點（orbitale） ④頦點（pogonion） ⑤下頷角點（gonion）",
    "o": [
     "①②④",
     "①③⑤",
@@ -878,7 +878,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "針對牙齒喪失（tooth loss）之描述，下列何者正確？①35歲之前牙齒喪失多半因為牙周病②35歲之後牙齒喪失多半因為牙周病 ③牙周病的預防有助於防止牙齒喪失 ④牙齒喪失之後與生活品質無關",
+   "q": "針對牙齒喪失（tooth loss）之描述，下列何者正確？①35歲之前牙齒喪失多半因為牙周病 ②35歲之後牙齒喪失多半因為牙周病 ③牙周病的預防有助於防止牙齒喪失 ④牙齒喪失之後與生活品質無關",
    "o": [
     "只有②③",
     "只有②④",

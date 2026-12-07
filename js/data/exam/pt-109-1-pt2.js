@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是物理治療的專業名稱？①fisioterapie ②sjukgymnasten ③kinésitherapie ④masseur⑤krankengymnastik",
+   "q": "下列那些是物理治療的專業名稱？①fisioterapie ②sjukgymnasten ③kinésitherapie ④masseur ⑤krankengymnastik",
    "o": [
     "①②③④⑤",
     "僅①②④",

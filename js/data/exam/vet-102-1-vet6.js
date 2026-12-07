@@ -737,7 +737,7 @@ window.APP_EXAM_PAPERS['vet-102-1-vet6'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "鑑別診斷豬隻感染立百病毒（Nipah virus）時，需考慮以下其他感染症：①豬放線桿菌胸膜肺炎②萎縮性鼻炎 ③假性狂犬病 ④豬環狀病毒感染症 ⑤口蹄疫",
+   "q": "鑑別診斷豬隻感染立百病毒（Nipah virus）時，需考慮以下其他感染症：①豬放線桿菌胸膜肺炎 ②萎縮性鼻炎 ③假性狂犬病 ④豬環狀病毒感染症 ⑤口蹄疫",
    "o": [
     "①②④",
     "②③",
@@ -764,7 +764,7 @@ window.APP_EXAM_PAPERS['vet-102-1-vet6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "關於類鼻疽症（Melioidosis），下列敘述何者不正確？①疫情主要發生在東南亞國家及澳洲北部②在泰國有稻農病之稱，臺灣有零星病例特別水災後易發 ③人類主要感染途徑為經口食入 ④目前主要以馬及人發生最多",
+   "q": "關於類鼻疽症（Melioidosis），下列敘述何者不正確？①疫情主要發生在東南亞國家及澳洲北部 ②在泰國有稻農病之稱，臺灣有零星病例特別水災後易發 ③人類主要感染途徑為經口食入 ④目前主要以馬及人發生最多",
    "o": [
     "①②",
     "③④",
@@ -834,7 +834,7 @@ window.APP_EXAM_PAPERS['vet-102-1-vet6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可經由傷口感染人類？①Streptococcus iniae②Erysipelothrix rhusiopathiae③Mycobacterium marinum④Vibrio salmonocida",
+   "q": "下列何者可經由傷口感染人類？①Streptococcus iniae ②Erysipelothrix rhusiopathiae ③Mycobacterium marinum ④Vibrio salmonocida",
    "o": [
     "①②③",
     "①②④",

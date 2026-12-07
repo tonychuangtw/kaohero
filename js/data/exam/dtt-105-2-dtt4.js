@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['dtt-105-2-dtt4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列那些裝置的製作過程須建立在構成咬合位？①定位器（positioner）②四環擴張器（quad helix）③機能矯正裝置（activator）④生物功能矯正器（bionator）",
+   "q": "下列那些裝置的製作過程須建立在構成咬合位？①定位器（positioner） ②四環擴張器（quad helix） ③機能矯正裝置（activator） ④生物功能矯正器（bionator）",
    "o": [
     "①②",
     "②③",

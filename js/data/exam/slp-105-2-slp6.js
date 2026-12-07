@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於聽能復健（aural rehabilitation）服務的一部分？①聽覺訓練（auditory training）②語言及言語治療（speech-language therapy） ③溝通策略訓練（communication strategies training）④諮詢（counseling）",
+   "q": "下列何者屬於聽能復健（aural rehabilitation）服務的一部分？①聽覺訓練（auditory training） ②語言及言語治療（speech-language therapy） ③溝通策略訓練（communication strategies training） ④諮詢（counseling）",
    "o": [
     "僅①②",
     "僅①②③",

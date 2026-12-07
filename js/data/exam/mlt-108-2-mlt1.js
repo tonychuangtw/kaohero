@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是可逆性傷害（reversible injury）的特徵？①鈣化（calcification） ②細胞腫脹（cellular swelling）③脂肪變性（fatty change） ④自溶（autolysis）",
+   "q": "下列那些是可逆性傷害（reversible injury）的特徵？①鈣化（calcification） ②細胞腫脹（cellular swelling） ③脂肪變性（fatty change） ④自溶（autolysis）",
    "o": [
     "①②",
     "①③",

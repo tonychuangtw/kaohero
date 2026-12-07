@@ -852,7 +852,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列一般藥物官能基的pKa，依序由低排到高，何者正確？①phenol ②sulfonimide ③arylcarboxylic acid④sulfonic acid",
+   "q": "下列一般藥物官能基的pKa，依序由低排到高，何者正確？①phenol ②sulfonimide ③arylcarboxylic acid ④sulfonic acid",
    "o": [
     "①③②④",
     "④③②①",

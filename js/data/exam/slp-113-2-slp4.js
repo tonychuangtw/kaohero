@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是由病患自行填寫之嗓音障礙相關問卷？ ① voice-related quality of life（V-RQOL）② consensus auditory-perceptual evaluation of voice（CAPE-V） ③ voice handicap index（VHI）④ voice outcome survey（VOS）",
+   "q": "下列何者是由病患自行填寫之嗓音障礙相關問卷？ ① voice-related quality of life（V-RQOL） ② consensus auditory-perceptual evaluation of voice（CAPE-V） ③ voice handicap index（VHI） ④ voice outcome survey（VOS）",
    "o": [
     "①②④",
     "①③④",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "負責咀嚼和喉部上抬的肌肉中，下列那幾條肌肉是由第五對腦神經支配？①temporalis ②masseter③mylohyoid ④stylohyoid",
+   "q": "負責咀嚼和喉部上抬的肌肉中，下列那幾條肌肉是由第五對腦神經支配？①temporalis ②masseter ③mylohyoid ④stylohyoid",
    "o": [
     "僅①②",
     "①②③",

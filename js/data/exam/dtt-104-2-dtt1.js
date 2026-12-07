@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['dtt-104-2-dtt1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "牙釉質的諾式硬度（Knoop hardness）介於下列那兩種修復材料之間？①牙科陶瓷 ②鎳鉻合金（Ni－Cr alloy） ③金箔 ④磷酸鋅黏著劑（zinc phosphate cement）⑤丙烯酸樹脂（acrylic resin for denture base）",
+   "q": "牙釉質的諾式硬度（Knoop hardness）介於下列那兩種修復材料之間？①牙科陶瓷 ②鎳鉻合金（Ni－Cr alloy） ③金箔 ④磷酸鋅黏著劑（zinc phosphate cement） ⑤丙烯酸樹脂（acrylic resin for denture base）",
    "o": [
     "①②",
     "②③",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['dtt-104-2-dtt1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列那些印模材料最適合做為複製模型（duplicating models）時使用？①瓊膠（agar） ②藻膠（alginate）③加成型矽膠（additional silicon） ④縮合型矽膠（condensation silicon）",
+   "q": "下列那些印模材料最適合做為複製模型（duplicating models）時使用？①瓊膠（agar） ②藻膠（alginate） ③加成型矽膠（additional silicon） ④縮合型矽膠（condensation silicon）",
    "o": [
     "①③",
     "①④",

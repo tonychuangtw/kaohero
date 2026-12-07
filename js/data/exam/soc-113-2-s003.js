@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['soc-113-2-s003'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "現今的組織正朝向新型的組織結構設計，下列何種組合屬同一種結構的設計？①技術型組織（technology-based organization） ②虛擬組織（virtual organization） ③T 型組織（T-organization）④無疆界組織（boundaryless organization）",
+   "q": "現今的組織正朝向新型的組織結構設計，下列何種組合屬同一種結構的設計？①技術型組織（technology-based organization） ②虛擬組織（virtual organization） ③T 型組織（T-organization） ④無疆界組織（boundaryless organization）",
    "o": [
     "①②③",
     "①③④",

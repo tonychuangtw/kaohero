@@ -865,7 +865,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "關於renal tubule acidosis（RTA）敘述，下列何者正確？①distal RTA，尿pH >6.0 ②proximal RTA，尿pH <6.0③proximal RTA：近端腎小管不能保留重碳酸基 ④distal RTA：遠端腎小管不能分泌氫離子 ⑤為一種腎小管功能障礙，導致正常血氯代謝性酸中毒",
+   "q": "關於renal tubule acidosis（RTA）敘述，下列何者正確？①distal RTA，尿pH >6.0 ②proximal RTA，尿pH <6.0 ③proximal RTA：近端腎小管不能保留重碳酸基 ④distal RTA：遠端腎小管不能分泌氫離子 ⑤為一種腎小管功能障礙，導致正常血氯代謝性酸中毒",
    "o": [
     "①②③⑤",
     "①②④⑤",

@@ -228,7 +228,7 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列關於常見的腭弓擴大裝置 （palatal expansion appliance）之敘述，何者正確？①使用在腭側 （palatal side）②可以分成快速及緩徐擴張 ③針對狹窄齒列弓有效",
+   "q": "下列關於常見的腭弓擴大裝置 （palatal expansion appliance）之敘述，何者正確？①使用在腭側 （palatal side） ②可以分成快速及緩徐擴張 ③針對狹窄齒列弓有效",
    "o": [
     "僅①②",
     "僅①③",

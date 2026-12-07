@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "根據遠距離及近距離隱斜位（distance and near phoria）量，考慮相同的隱斜位方向，下列何者為相反雙眼異常（vergence anomalies）現象？①內聚力不足（convergence insufficiency）與開散力過度（divergence excess）②內聚力過度（convergence excess）與開散力不足（divergence insufficiency） ③內聚力不足與開散力不足④內聚力過度與開散力過度 ⑤內聚力不足與基本內隱斜位（basic esophoria） ⑥開散力不足與基本外隱斜位（basic exophoria） ⑦內聚力過度（convergence excess）與基本內隱斜位 ⑧開散力過度與基本外隱斜位",
+   "q": "根據遠距離及近距離隱斜位（distance and near phoria）量，考慮相同的隱斜位方向，下列何者為相反雙眼異常（vergence anomalies）現象？①內聚力不足（convergence insufficiency）與開散力過度（divergence excess） ②內聚力過度（convergence excess）與開散力不足（divergence insufficiency） ③內聚力不足與開散力不足 ④內聚力過度與開散力過度 ⑤內聚力不足與基本內隱斜位（basic esophoria） ⑥開散力不足與基本外隱斜位（basic exophoria） ⑦內聚力過度（convergence excess）與基本內隱斜位 ⑧開散力過度與基本外隱斜位",
    "o": [
     "①②",
     "③④",

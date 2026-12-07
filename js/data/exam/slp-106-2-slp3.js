@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "根據 Stackhouse（1997）的研究指出，兒童音韻覺識技能包括：①指出韻腳或同韻詞彙 ②音節切割③音素切割 ④音節混合 ⑤音素混合，請問這些音韻覺識技能發展的順序為何？",
+   "q": "根據 Stackhouse（1997）的研究指出，兒童音韻覺識技能包括：①指出韻腳或同韻詞彙 ②音節切割 ③音素切割 ④音節混合 ⑤音素混合，請問這些音韻覺識技能發展的順序為何？",
    "o": [
     "①②③④⑤",
     "②①④⑤③",
@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Justice 和 Kaderavek（2004）提出對閱讀和書寫發展具有關鍵性影響的啟蒙讀寫成分包含下列何者？①音韻覺識（phonological awareness） ②構音能力（articulation performance） ③讀寫語言（literal language）④對話語言（conversational language） ⑤字母知識（alphabet knowledge） ⑥文字概念（print concepts）",
+   "q": "Justice 和 Kaderavek（2004）提出對閱讀和書寫發展具有關鍵性影響的啟蒙讀寫成分包含下列何者？①音韻覺識（phonological awareness） ②構音能力（articulation performance） ③讀寫語言（literal language） ④對話語言（conversational language） ⑤字母知識（alphabet knowledge） ⑥文字概念（print concepts）",
    "o": [
     "①②④⑤",
     "①③⑤⑥",
@@ -186,7 +186,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp3'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "學齡階段兒童在語文領域最需要學習那些能力？①聲韻覺識 ②命名速度 ③識字 ④流暢閱讀⑤閱讀理解 ⑥拼字／寫字 ⑦寫作",
+   "q": "學齡階段兒童在語文領域最需要學習那些能力？①聲韻覺識 ②命名速度 ③識字 ④流暢閱讀 ⑤閱讀理解 ⑥拼字／寫字 ⑦寫作",
    "o": [
     "①②③⑤⑥",
     "①③④⑤⑦",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "以治療師主導的介入取向訓練程序為何？①治療師等待個案反應，給予兒童足夠時間形成反應②治療師以陳述的形式給予指導 ③治療師呈現結果事件或增強 ④治療師呈現刺激",
+   "q": "以治療師主導的介入取向訓練程序為何？①治療師等待個案反應，給予兒童足夠時間形成反應 ②治療師以陳述的形式給予指導 ③治療師呈現結果事件或增強 ④治療師呈現刺激",
    "o": [
     "①→②→③→④",
     "②→④→①→③",

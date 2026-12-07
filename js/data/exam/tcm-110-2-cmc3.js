@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['tcm-110-2-cmc3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "對於L5神經受損時，測試下列那些肌肉的肌力會受到影響？①脛骨前肌（tibialis anterior muscle）②伸拇趾長肌（extensor hallucis longus muscle） ③伸趾長肌和短肌（extensor digitorum longus andbrevis muscles） ④臀中肌（gluteus medius muscle）",
+   "q": "對於L5神經受損時，測試下列那些肌肉的肌力會受到影響？①脛骨前肌（tibialis anterior muscle） ②伸拇趾長肌（extensor hallucis longus muscle） ③伸趾長肌和短肌（extensor digitorum longus andbrevis muscles） ④臀中肌（gluteus medius muscle）",
    "o": [
     "①②③",
     "②③④",
@@ -739,7 +739,7 @@ window.APP_EXAM_PAPERS['tcm-110-2-cmc3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "關於肱骨幹骨折下列敘述何項正確？①肱骨又稱為臑骨，肱骨幹中下1/3交界處後外側有橈神經通過②肱骨幹上1/3骨折為延後癒合或不癒合的好發部位 ③肱骨幹上1/3骨折時，骨折近端因胸大肌、闊背肌和大圓肌的牽拉而向前向內 ④肱骨幹中1/3骨折時，骨折近端因三角肌和喙肱牽拉而向外向前",
+   "q": "關於肱骨幹骨折下列敘述何項正確？①肱骨又稱為臑骨，肱骨幹中下1/3交界處後外側有橈神經通過 ②肱骨幹上1/3骨折為延後癒合或不癒合的好發部位 ③肱骨幹上1/3骨折時，骨折近端因胸大肌、闊背肌和大圓肌的牽拉而向前向內 ④肱骨幹中1/3骨折時，骨折近端因三角肌和喙肱牽拉而向外向前",
    "o": [
     "僅①②",
     "僅③④",

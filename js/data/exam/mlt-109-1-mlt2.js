@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列何種蛋白質參與紅血球細胞膜內的水平支架（horizontal lattice）？①spectrin ②ankyrin ③band 3④actin ⑤protein 4.1 ⑥glycophorin ⑦protein 4.2",
+   "q": "下列何種蛋白質參與紅血球細胞膜內的水平支架（horizontal lattice）？①spectrin ②ankyrin ③band 3 ④actin ⑤protein 4.1 ⑥glycophorin ⑦protein 4.2",
    "o": [
     "①③⑤⑦",
     "②④⑤⑥",

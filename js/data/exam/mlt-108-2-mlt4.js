@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "目前已有那些佐劑應用於提高腫瘤免疫力？①卡介苗（BCG） ②棒狀桿菌（Corynebacterium parvuum）③弗氏不完全佐劑（Freund's incomplete adjuvant）",
+   "q": "目前已有那些佐劑應用於提高腫瘤免疫力？①卡介苗（BCG） ②棒狀桿菌（Corynebacterium parvuum） ③弗氏不完全佐劑（Freund's incomplete adjuvant）",
    "o": [
     "①②",
     "②③",
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "原致癌基因（proto-oncogene）轉變為致癌基因，最常因那些基因變化造成？①突變 ②轉位 ③乙醯化④甲基化 ⑤放大",
+   "q": "原致癌基因（proto-oncogene）轉變為致癌基因，最常因那些基因變化造成？①突變 ②轉位 ③乙醯化 ④甲基化 ⑤放大",
    "o": [
     "①②③",
     "①③④",

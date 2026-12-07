@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b013'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "有關植物類毒品之敘述，請選出正確者：①Fast Corinth V salt test 可作為大麻呈色試驗使用②JWH、AM、HU 系列均係由大麻植株中提煉而來 ③墨西哥鼠尾草（S. divinorum）葉緣呈鋸齒狀，葉片對生，內含沙維諾林 A（salvinorin.A）成分，施用者吸入後會產生類似大麻之迷幻作用 ④相思樹皮可用來製作 DMT 或死藤水 ⑤大花曼陀羅為多年生、直立性的半落葉性灌木，主要成分為裸頭草辛（Psilocine）",
+   "q": "有關植物類毒品之敘述，請選出正確者：①Fast Corinth V salt test 可作為大麻呈色試驗使用 ②JWH、AM、HU 系列均係由大麻植株中提煉而來 ③墨西哥鼠尾草（S. divinorum）葉緣呈鋸齒狀，葉片對生，內含沙維諾林 A（salvinorin.A）成分，施用者吸入後會產生類似大麻之迷幻作用 ④相思樹皮可用來製作 DMT 或死藤水 ⑤大花曼陀羅為多年生、直立性的半落葉性灌木，主要成分為裸頭草辛（Psilocine）",
    "o": [
     "①③④",
     "③④⑤",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b013'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "有關血跡指紋之化學試劑顯現法，請選出正確者：①Amido Black 試劑是與指紋中的無機物質反應 ②Acid Yellow 7 試劑係與指紋中的蛋白質反應 ③深色物面上之血指紋可以直接用 415 nm光源照射，指紋顏色會變深 ④血跡指紋系統化處理之次序，蛋白質或血基質之處理應置於最後⑤Leucocrystal Violet（LCV）適用於非吸水性檢體上",
+   "q": "有關血跡指紋之化學試劑顯現法，請選出正確者：①Amido Black 試劑是與指紋中的無機物質反應 ②Acid Yellow 7 試劑係與指紋中的蛋白質反應 ③深色物面上之血指紋可以直接用 415 nm光源照射，指紋顏色會變深 ④血跡指紋系統化處理之次序，蛋白質或血基質之處理應置於最後 ⑤Leucocrystal Violet（LCV）適用於非吸水性檢體上",
    "o": [
     "①②③④",
     "②③⑤",
@@ -148,7 +148,7 @@ window.APP_EXAM_PAPERS['pol-114-1-b013'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "親子鑑定觀念，請選出正確者：①生殖細胞進行減數分裂時 Y 染色體中多數 DNA 並不參與重組②Y 染色體也具有大量多型性的 STR 與單核苷酸多型性（single nucleotide polymorphism; SNP）序列 ③粒線體 DNA 之 D-loop 區為密碼區（coding region），為個體間變異最大區域 ④根據哈代-溫伯格定律（Hardy–Weinberg principle），族群的基因型頻率及等位基因頻率在不受特定干擾情況下，會持續變動 ⑤親子關係演算模式中，將所有不能排除的對象都納入計算的模式，稱為 RMNE 法（random man not excluded）",
+   "q": "親子鑑定觀念，請選出正確者：①生殖細胞進行減數分裂時 Y 染色體中多數 DNA 並不參與重組 ②Y 染色體也具有大量多型性的 STR 與單核苷酸多型性（single nucleotide polymorphism; SNP）序列 ③粒線體 DNA 之 D-loop 區為密碼區（coding region），為個體間變異最大區域 ④根據哈代-溫伯格定律（Hardy–Weinberg principle），族群的基因型頻率及等位基因頻率在不受特定干擾情況下，會持續變動 ⑤親子關係演算模式中，將所有不能排除的對象都納入計算的模式，稱為 RMNE 法（random man not excluded）",
    "o": [
     "①③",
     "②③④",

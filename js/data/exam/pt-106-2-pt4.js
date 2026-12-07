@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "根據臨床指引的個案處理模式（client management model），主要臨床決策步驟順序為何？①診斷 ②檢查③評估 ④訂定治療計畫 ⑤介入 ⑥詢問病史",
+   "q": "根據臨床指引的個案處理模式（client management model），主要臨床決策步驟順序為何？①診斷 ②檢查 ③評估 ④訂定治療計畫 ⑤介入 ⑥詢問病史",
    "o": [
     "①②③④⑤",
     "⑥②③④⑤",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "改善多發性硬化症患者疲勞狀況的治療計畫中，最好應該同時包含下列那兩個核心元素？①有氧運動訓練②進行性肌力訓練 ③法朗克氏運動（Frenkel exercise） ④能量效益促進策略（energy effectiveness strategy）的衛教",
+   "q": "改善多發性硬化症患者疲勞狀況的治療計畫中，最好應該同時包含下列那兩個核心元素？①有氧運動訓練 ②進行性肌力訓練 ③法朗克氏運動（Frenkel exercise） ④能量效益促進策略（energy effectiveness strategy）的衛教",
    "o": [
     "①②",
     "②③",

@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "動物缺鐵會產生下列何種貧血？①小球性（microcytic） ②大球性（macrocytic） ③淺色性（hypochromatic）④高色性（hyperchromatic）",
+   "q": "動物缺鐵會產生下列何種貧血？①小球性（microcytic） ②大球性（macrocytic） ③淺色性（hypochromatic） ④高色性（hyperchromatic）",
    "o": [
     "僅①③",
     "僅①④",

@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['soc-109-2-s001'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "依據賀羅斯科等人（Holosko, Leslie & Cassano, 2001）所提出的增強權能模型（empowerment model），當工作者在引導案主參與人群服務組織時，工作計有：①得到服務使用者的加入（obtaining service user input） ②過程的開始（process initiation） ③決策的一致性（decision concurrence）④回饋系統（feedback system），其步驟依序應為？",
+   "q": "依據賀羅斯科等人（Holosko, Leslie & Cassano, 2001）所提出的增強權能模型（empowerment model），當工作者在引導案主參與人群服務組織時，工作計有：①得到服務使用者的加入（obtaining service user input） ②過程的開始（process initiation） ③決策的一致性（decision concurrence） ④回饋系統（feedback system），其步驟依序應為？",
    "o": [
     "①→②→③→④",
     "②→①→④→③",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['soc-109-2-s001'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Reamer 依據個人經驗，提出社會工作者解決倫理兩難的步驟，下列步驟何者正確？①釐清倫理的議題 ②找出所有可能被倫理抉擇影響到的個人、團體與組織 ③做抉擇並記錄做抉擇的過程④審慎檢視贊成或反對每一種行動的理由 ⑤監督、評估與記錄倫理抉擇所帶來的結果 ⑥嘗試找出各種可採取的行動及參與者，並評估每種行動的利弊 ⑦徵詢同儕以及專家的意見",
+   "q": "Reamer 依據個人經驗，提出社會工作者解決倫理兩難的步驟，下列步驟何者正確？①釐清倫理的議題 ②找出所有可能被倫理抉擇影響到的個人、團體與組織 ③做抉擇並記錄做抉擇的過程 ④審慎檢視贊成或反對每一種行動的理由 ⑤監督、評估與記錄倫理抉擇所帶來的結果 ⑥嘗試找出各種可採取的行動及參與者，並評估每種行動的利弊 ⑦徵詢同儕以及專家的意見",
    "o": [
     "①②③④⑤⑥⑦",
     "①②④⑥⑦③⑤",

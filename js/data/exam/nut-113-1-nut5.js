@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "涵蓋口腔相關功能篩檢的老人營養評估量表有下列何者？①Malnutrition Universal Screening Tool②Nutritional Risk Screening 2002 ③Nutrition Screening Initiative ④Subjective Global Assessment ⑤Mini Nutritional Assessment",
+   "q": "涵蓋口腔相關功能篩檢的老人營養評估量表有下列何者？①Malnutrition Universal Screening Tool ②Nutritional Risk Screening 2002 ③Nutrition Screening Initiative ④Subjective Global Assessment ⑤Mini Nutritional Assessment",
    "o": [
     "①④",
     "③④",

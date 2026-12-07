@@ -431,7 +431,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何種肺功能數值，在測量過程中需要受試者用力且快速吸氣或吐氣？①TLC ②DLCO③MVV ④FRC",
+   "q": "下列何種肺功能數值，在測量過程中需要受試者用力且快速吸氣或吐氣？①TLC ②DLCO ③MVV ④FRC",
    "o": [
     "①③",
     "②④",

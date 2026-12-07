@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['soc-104-1-s006'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "量化與質化資料分析都有一些軟體可以協助，下列那些是質化研究常用軟體？①SPSS ②Atlas.ti③NVivo ④SAS",
+   "q": "量化與質化資料分析都有一些軟體可以協助，下列那些是質化研究常用軟體？①SPSS ②Atlas.ti ③NVivo ④SAS",
    "o": [
     "①②",
     "③④",

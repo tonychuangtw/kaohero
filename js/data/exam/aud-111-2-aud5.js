@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "關於綜合式（synthetic）聽覺訓練，下列訓練目標由易而難的順序，何者最適當？①聽完一句描述圖片的句子後，能從四個選項中辨識出和句子相對應的圖片②能在四個反應選項中辨識簡單的字詞③能區辨不同音節數的短語。例如：「嗨！」和「小朋友好！」④聽完兩個相關的句子後，能畫出句子相關的圖",
+   "q": "關於綜合式（synthetic）聽覺訓練，下列訓練目標由易而難的順序，何者最適當？①聽完一句描述圖片的句子後，能從四個選項中辨識出和句子相對應的圖片 ②能在四個反應選項中辨識簡單的字詞 ③能區辨不同音節數的短語。例如：「嗨！」和「小朋友好！」 ④聽完兩個相關的句子後，能畫出句子相關的圖",
    "o": [
     "①②③④",
     "①②④③",
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列那些項目檢查會出現的眼振（nystagmus），一般視為正常的反應？①視動眼振（optokinetic nystagmus, OKN）②搖頭後眼振（post-head-shake nystagmus） ③姿勢變換引發眼振（positional test induced nystagmus） ④溫差測試（caloric test） ⑤終點眼振（end-point nystagmus）",
+   "q": "下列那些項目檢查會出現的眼振（nystagmus），一般視為正常的反應？①視動眼振（optokinetic nystagmus, OKN） ②搖頭後眼振（post-head-shake nystagmus） ③姿勢變換引發眼振（positional test induced nystagmus） ④溫差測試（caloric test） ⑤終點眼振（end-point nystagmus）",
    "o": [
     "②③④",
     "②④⑤",

@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列那些不屬於 electrical thermometer？①mercury thermometer ②resistance thermometer③thermistor ④thermocouple ⑤alcohol thermometer",
+   "q": "下列那些不屬於 electrical thermometer？①mercury thermometer ②resistance thermometer ③thermistor ④thermocouple ⑤alcohol thermometer",
    "o": [
     "僅①⑤",
     "僅①③④",
@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "成人抽動脈血做氣體分析的事前注意事項，下列何者正確？①使用 20～21 gauge 針頭是合適的②加抗凝劑（heparin）是必要的 ③排空抽血針筒（syringe）內空氣是必要的 ④若10 分鐘內能處理血液標本，不需要用冰浴法保存與運送",
+   "q": "成人抽動脈血做氣體分析的事前注意事項，下列何者正確？①使用 20～21 gauge 針頭是合適的 ②加抗凝劑（heparin）是必要的 ③排空抽血針筒（syringe）內空氣是必要的 ④若10 分鐘內能處理血液標本，不需要用冰浴法保存與運送",
    "o": [
     "僅①②③",
     "僅②③④",

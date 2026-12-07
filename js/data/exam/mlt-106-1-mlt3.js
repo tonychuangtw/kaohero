@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "以cellulose acetate於pH 8.6進行血清蛋白電泳分析，蛋白質由正極往負極排序，下列順序何者正確？①AFP ②albumin③CER ④TRF ⑤CRP",
+   "q": "以cellulose acetate於pH 8.6進行血清蛋白電泳分析，蛋白質由正極往負極排序，下列順序何者正確？①AFP ②albumin ③CER ④TRF ⑤CRP",
    "o": [
     "②①③④⑤",
     "①②⑤③④",

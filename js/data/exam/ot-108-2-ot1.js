@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列那些器官中可見到連續性微血管（continuous capillary）？①brain ②muscle ③endocrine gland④liver",
+   "q": "下列那些器官中可見到連續性微血管（continuous capillary）？①brain ②muscle ③endocrine gland ④liver",
    "o": [
     "①②",
     "①③",

@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列治療骨質疏鬆的藥品，給藥間隔由長至短排序：①romosozumab ②teriparatide ③denosumab④alendronate",
+   "q": "下列治療骨質疏鬆的藥品，給藥間隔由長至短排序：①romosozumab ②teriparatide ③denosumab ④alendronate",
    "o": [
     "①＞②＞④＞③",
     "②＞④＞③＞①",

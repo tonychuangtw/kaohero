@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "為減少口腔念珠菌感染與聲音沙啞，下列那些吸入型藥物使用後需要漱口？①albuterol②beclomethasone ③ipratropium bromide ④fluticasone/salmeterol ⑤umeclidinium/vilanterol",
+   "q": "為減少口腔念珠菌感染與聲音沙啞，下列那些吸入型藥物使用後需要漱口？①albuterol ②beclomethasone ③ipratropium bromide ④fluticasone/salmeterol ⑤umeclidinium/vilanterol",
    "o": [
     "①②③⑤",
     "③④⑤",

@@ -448,7 +448,7 @@ window.APP_EXAM_PAPERS['psy-107-2-psya005'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "錐體外徑副作用（extrapyramidal side effects）的症狀包括那些？①肌肉僵硬 ②暈眩 ③嗜睡④行動緩慢 ⑤手抖 ⑥流口水",
+   "q": "錐體外徑副作用（extrapyramidal side effects）的症狀包括那些？①肌肉僵硬 ②暈眩 ③嗜睡 ④行動緩慢 ⑤手抖 ⑥流口水",
    "o": [
     "③④⑤⑥",
     "②③④⑤",

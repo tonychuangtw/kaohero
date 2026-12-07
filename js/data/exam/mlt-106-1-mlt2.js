@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "一位75歲的男性病患，CBC檢查結果Hb=13.5 g/dL、WBC=150,000/µL、platelet=80,000/µL；血液抹片如下圖，則此血液抹片可觀察到那些異常現象？①lymphocytosis ②increased smudge cells ③prolymphocytes ④Reed-Sternberg cells⑤Faggot cells",
+   "q": "一位75歲的男性病患，CBC檢查結果Hb=13.5 g/dL、WBC=150,000/µL、platelet=80,000/µL；血液抹片如下圖，則此血液抹片可觀察到那些異常現象？①lymphocytosis ②increased smudge cells ③prolymphocytes ④Reed-Sternberg cells ⑤Faggot cells",
    "o": [
     "①②③",
     "①④",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['opt-108-2-opt1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是由間葉細胞發育而來？①結膜上皮細胞 ②水晶體纖維 ③懸韌帶 ④睫狀體平滑肌⑤角膜輪部細胞 ⑥玻璃體細胞（hyalocyte）",
+   "q": "下列那些是由間葉細胞發育而來？①結膜上皮細胞 ②水晶體纖維 ③懸韌帶 ④睫狀體平滑肌 ⑤角膜輪部細胞 ⑥玻璃體細胞（hyalocyte）",
    "o": [
     "①②⑤",
     "②③⑤",
@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['opt-108-2-opt1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "老年性白內障依水晶體混濁位置可分為下列那些種類？①前囊下（anterior subcapsular cataract）②後囊下（posterior subcapsular cataract） ③核性（nuclear cataract） ④皮質性（cortical cataract）",
+   "q": "老年性白內障依水晶體混濁位置可分為下列那些種類？①前囊下（anterior subcapsular cataract） ②後囊下（posterior subcapsular cataract） ③核性（nuclear cataract） ④皮質性（cortical cataract）",
    "o": [
     "僅①④",
     "僅③④",
@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['opt-108-2-opt1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者血管系統可支配外側膝狀體（lateral geniculate body）的循環？①大腦中動脈（middle cerebral artery） ②大腦前動脈（anterior cerebral artery） ③前脈絡叢動脈（anterior choroidal artery）④外頸動脈（external carotid artery）",
+   "q": "下列何者血管系統可支配外側膝狀體（lateral geniculate body）的循環？①大腦中動脈（middle cerebral artery） ②大腦前動脈（anterior cerebral artery） ③前脈絡叢動脈（anterior choroidal artery） ④外頸動脈（external carotid artery）",
    "o": [
     "①②",
     "①③",
@@ -659,7 +659,7 @@ window.APP_EXAM_PAPERS['opt-108-2-opt1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "非有下列情事之一者，雇主不得預告勞工終止勞動契約？①歇業或轉讓時 ②虧損或業務緊縮時③不可抗力暫停工作在十天以上時 ④勞工對於所擔任之工作確不能勝任時",
+   "q": "非有下列情事之一者，雇主不得預告勞工終止勞動契約？①歇業或轉讓時 ②虧損或業務緊縮時 ③不可抗力暫停工作在十天以上時 ④勞工對於所擔任之工作確不能勝任時",
    "o": [
     "①②③④均正確",
     "僅②③④正確",

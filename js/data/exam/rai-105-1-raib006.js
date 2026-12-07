@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "為提高 CPU 的效能，下列何種技術可以達到讓 CPU 同時執行數個指令的效果？請選出所有正確者：①直接記憶體存取（direct memory access） ②超純量（superscalar） ③快取記憶體（cache memory）④管線化（pipelining）",
+   "q": "為提高 CPU 的效能，下列何種技術可以達到讓 CPU 同時執行數個指令的效果？請選出所有正確者：①直接記憶體存取（direct memory access） ②超純量（superscalar） ③快取記憶體（cache memory） ④管線化（pipelining）",
    "o": [
     "①③",
     "①②③",

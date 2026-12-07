@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是嗓音障礙指數（Voice Handicap Index）的分量表？①身體（physical） ②社交（social）③情緒（emotional） ④功能（functional） ⑤感覺（perceptual）",
+   "q": "下列何者是嗓音障礙指數（Voice Handicap Index）的分量表？①身體（physical） ②社交（social） ③情緒（emotional） ④功能（functional） ⑤感覺（perceptual）",
    "o": [
     "①③⑤",
     "①③④",
@@ -311,7 +311,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "在進行嗓音評估時，常會使用一些量表協助評估及診斷。下列何者屬於由病患填寫的自評量表？①Reflux Finding Score（RFS） ②Voice Handicap Index（VHI） ③Voice Symptom Scale（VoiSS）④Consensus Auditory-Perceptual Evaluation of Voice（CAPE-V）",
+   "q": "在進行嗓音評估時，常會使用一些量表協助評估及診斷。下列何者屬於由病患填寫的自評量表？①Reflux Finding Score（RFS） ②Voice Handicap Index（VHI） ③Voice Symptom Scale（VoiSS） ④Consensus Auditory-Perceptual Evaluation of Voice（CAPE-V）",
    "o": [
     "①②",
     "①③",

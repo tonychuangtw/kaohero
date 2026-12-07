@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列那一些定律與氣體的擴散有關？①Dalton's law ②Graham's law ③Henry's law ④Fick's law⑤Boyle's law",
+   "q": "下列那一些定律與氣體的擴散有關？①Dalton's law ②Graham's law ③Henry's law ④Fick's law ⑤Boyle's law",
    "o": [
     "僅①③④",
     "僅②③④",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "二氧化碳在血中會造成pH改變，下列敘述何者正確？①正常血漿中碳酸氫根離子與碳酸分子比例約20：1②維持正常血中 pH約為7.35～7.45間 ③當二氧化碳由肺泡排除可使此比例上升，pH值偏鹼",
+   "q": "二氧化碳在血中會造成pH改變，下列敘述何者正確？①正常血漿中碳酸氫根離子與碳酸分子比例約20：1 ②維持正常血中 pH約為7.35～7.45間 ③當二氧化碳由肺泡排除可使此比例上升，pH值偏鹼",
    "o": [
     "僅①②",
     "僅①③",

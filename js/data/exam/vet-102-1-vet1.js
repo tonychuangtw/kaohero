@@ -744,7 +744,7 @@ window.APP_EXAM_PAPERS['vet-102-1-vet1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列那些會導致肝臟脂肪堆積？①中毒或缺氧 ②高脂或高膽固醇之飲食 ③酮病（ketosis）④糖尿病（diabetes mellitus）",
+   "q": "下列那些會導致肝臟脂肪堆積？①中毒或缺氧 ②高脂或高膽固醇之飲食 ③酮病（ketosis） ④糖尿病（diabetes mellitus）",
    "o": [
     "①③",
     "①②④",

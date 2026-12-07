@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "有關中途工作失能者重返工作計畫中的介入方式，包括以下那些？①社會復健（social rehabilitation） ②職業重建（vocational rehabilitation） ③醫療處置（medical management） ④醫療復健（medical rehabilitation） ⑤失能津貼（disability subsidy）⑥商業保險（commercial insurance） ⑦職能／產業復健（occupational/industrial rehabilitation）",
+   "q": "有關中途工作失能者重返工作計畫中的介入方式，包括以下那些？①社會復健（social rehabilitation） ②職業重建（vocational rehabilitation） ③醫療處置（medical management） ④醫療復健（medical rehabilitation） ⑤失能津貼（disability subsidy） ⑥商業保險（commercial insurance） ⑦職能／產業復健（occupational/industrial rehabilitation）",
    "o": [
     "②③⑤⑦",
     "①④⑤⑥",

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為原致癌基因（proto-oncogene）活化為致癌基因（oncogene）的機制？①反轉錄病毒的整合（retroviral integration）②點突變（point mutation）③基因放大（gene amplification）④染色體重新排列（chromosome rearrangement）",
+   "q": "下列何者為原致癌基因（proto-oncogene）活化為致癌基因（oncogene）的機制？①反轉錄病毒的整合（retroviral integration） ②點突變（point mutation） ③基因放大（gene amplification） ④染色體重新排列（chromosome rearrangement）",
    "o": [
     "①②③④",
     "僅②③④",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "關於Gill-Thomas-Cosman頭架的敘述，下列那些項目正確？①具口咬器幫助固定 ②可用於分次的SRT治療③具有魔鬼氈綁帶 ④可直接連結BRW頭架 ⑤需打金屬固定釘，具侵犯性",
+   "q": "關於Gill-Thomas-Cosman頭架的敘述，下列那些項目正確？①具口咬器幫助固定 ②可用於分次的SRT治療 ③具有魔鬼氈綁帶 ④可直接連結BRW頭架 ⑤需打金屬固定釘，具侵犯性",
    "o": [
     "①②③④",
     "②④⑤",

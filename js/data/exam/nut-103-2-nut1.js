@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-103-2-nut1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "糖解作用（glycolysis）中，下列那些酵素催化之反應可生成ATP？①phosphofructokinase②phosphoglycerate kinase ③hexokinase ④pyruvate kinase",
+   "q": "糖解作用（glycolysis）中，下列那些酵素催化之反應可生成ATP？①phosphofructokinase ②phosphoglycerate kinase ③hexokinase ④pyruvate kinase",
    "o": [
     "②④",
     "①③",

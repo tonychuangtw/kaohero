@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "在數位放射攝影（digital radiography）系統中，每一個畫素（pixel）均必須有電路元件：電容器（capacitor）與電晶體（transistor），請問下列組合能產生數位影像的有那些？①computed radiography ②scanned projection radiography③GdOS + a-Si+ TFT ④CsI + CCD ⑤amorphous selenium + TFT",
+   "q": "在數位放射攝影（digital radiography）系統中，每一個畫素（pixel）均必須有電路元件：電容器（capacitor）與電晶體（transistor），請問下列組合能產生數位影像的有那些？①computed radiography ②scanned projection radiography ③GdOS + a-Si+ TFT ④CsI + CCD ⑤amorphous selenium + TFT",
    "o": [
     "①②",
     "②③⑤",
@@ -871,7 +871,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列有關加速器的敘述，那些正確：①betatron可產生X光射束與電子射束 ②cyclotron可產生質子束③microtron為電子加速器 ④D-T generators可產生中子束",
+   "q": "下列有關加速器的敘述，那些正確：①betatron可產生X光射束與電子射束 ②cyclotron可產生質子束 ③microtron為電子加速器 ④D-T generators可產生中子束",
    "o": [
     "僅①④",
     "僅②③",

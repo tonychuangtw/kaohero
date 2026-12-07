@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列利用hybridization probe進行即時病毒核酸定量之敘述，何者正確？①需二個probe②probe在反應中會被水解 ③需利用FRET（Fluorescence Resonance Energy Transfer）原理",
+   "q": "下列利用hybridization probe進行即時病毒核酸定量之敘述，何者正確？①需二個probe ②probe在反應中會被水解 ③需利用FRET（Fluorescence Resonance Energy Transfer）原理",
    "o": [
     "①②",
     "②③",
@@ -778,7 +778,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "使用細胞來培養病毒應定期進行下列那些品管項目？①細胞敏感度測試 ②細胞對酸感受度測試③細胞對干擾素感受度測試 ④黴漿菌（mycoplasma）污染測試",
+   "q": "使用細胞來培養病毒應定期進行下列那些品管項目？①細胞敏感度測試 ②細胞對酸感受度測試 ③細胞對干擾素感受度測試 ④黴漿菌（mycoplasma）污染測試",
    "o": [
     "①③",
     "①④",

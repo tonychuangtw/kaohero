@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "請根據解剖構造依序由上至下排列：①二級支氣管（secondary bronchi）②終末細支氣管（terminal bronchioles）③三級支氣管（tertiary bronchi）④初級支氣管（primary bronchi）⑤呼吸細支氣管（respiratory bronchioles） ⑥氣管（trachea）",
+   "q": "請根據解剖構造依序由上至下排列：①二級支氣管（secondary bronchi） ②終末細支氣管（terminal bronchioles） ③三級支氣管（tertiary bronchi） ④初級支氣管（primary bronchi） ⑤呼吸細支氣管（respiratory bronchioles） ⑥氣管（trachea）",
    "o": [
     "⑥②⑤①③④",
     "④①③⑥②⑤",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "關於肌肉的長度－張力關係（length-tension relationship），下列敘述何者錯誤？①肌肉長度增加，肌張力總和增加 ②最小肌張力總和發生在肌肉處於休息長度（resting length）時③肌肉長度小於休息長度時，被動肌張力為零",
+   "q": "關於肌肉的長度－張力關係（length-tension relationship），下列敘述何者錯誤？①肌肉長度增加，肌張力總和增加 ②最小肌張力總和發生在肌肉處於休息長度（resting length）時 ③肌肉長度小於休息長度時，被動肌張力為零",
    "o": [
     "僅①③",
     "僅②③",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列那些狀況可以減少膝關節內前十字韌帶的應變？①膝關節伸直姿勢下，股四頭肌收縮②膝關節伸直姿勢下，大腿後肌收縮 ③膝關節伸直姿勢下，腓腸肌收縮 ④直立站立時，比目魚肌收縮",
+   "q": "下列那些狀況可以減少膝關節內前十字韌帶的應變？①膝關節伸直姿勢下，股四頭肌收縮 ②膝關節伸直姿勢下，大腿後肌收縮 ③膝關節伸直姿勢下，腓腸肌收縮 ④直立站立時，比目魚肌收縮",
    "o": [
     "僅①③",
     "僅②④",

@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列那些酵素主要以dimer的型式存在？①creatine kinase ②lactate dehydrogenase ③aldolase④glycogen phosphorylase",
+   "q": "下列那些酵素主要以dimer的型式存在？①creatine kinase ②lactate dehydrogenase ③aldolase ④glycogen phosphorylase",
    "o": [
     "①②",
     "②③",

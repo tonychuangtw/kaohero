@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic022'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列各項鐵路列車阻力，那些屬於「基本列車阻力（basic train resistance）」？①軌道阻力（track resistance）②軸頸阻力（journal resistance） ③坡道阻力（grade resistance） ④風力阻力（wind resistance）⑤大氣阻力（air resistance） ⑥曲線阻力（curve resistance） ⑦加速阻力（acceleration resistance）⑧內部阻力（internal resistance）",
+   "q": "下列各項鐵路列車阻力，那些屬於「基本列車阻力（basic train resistance）」？①軌道阻力（track resistance） ②軸頸阻力（journal resistance） ③坡道阻力（grade resistance） ④風力阻力（wind resistance） ⑤大氣阻力（air resistance） ⑥曲線阻力（curve resistance） ⑦加速阻力（acceleration resistance） ⑧內部阻力（internal resistance）",
    "o": [
     "①③④⑧",
     "①②⑤⑧",

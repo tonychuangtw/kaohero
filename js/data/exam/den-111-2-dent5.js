@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "對於可撤式局部義齒環周牙鈎（circumferential clasp）的敘述，下列何者正確？①鄰接小連接體（proximal minor connector）提供穩定（stabilization）功能 ②鄰接板（proximal plate）提供抗衡（reciprocation）功能③咬合鈎靠（occlusal rest）提供支持（support）功能 ④頰側固位牙鈎臂（buccal retentive clasp arm）的剛硬部分（rigid portion），可提供抗衡（reciprocation）功能",
+   "q": "對於可撤式局部義齒環周牙鈎（circumferential clasp）的敘述，下列何者正確？①鄰接小連接體（proximal minor connector）提供穩定（stabilization）功能 ②鄰接板（proximal plate）提供抗衡（reciprocation）功能 ③咬合鈎靠（occlusal rest）提供支持（support）功能 ④頰側固位牙鈎臂（buccal retentive clasp arm）的剛硬部分（rigid portion），可提供抗衡（reciprocation）功能",
    "o": [
     "①③",
     "②④",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "製作下顎後牙三單位牙橋前，將嚴重傾斜的後側支柱牙（大臼齒）以齒顎矯正方式扶正的處置方式，可能獲致的好處為下列何者？①保留支柱牙牙髓活性 ②建立適當的楔隙（embrasure）型態③得到較長的臨床牙冠 ④使咬合力與支柱牙長軸一致 ⑤縮小橋體長度",
+   "q": "製作下顎後牙三單位牙橋前，將嚴重傾斜的後側支柱牙（大臼齒）以齒顎矯正方式扶正的處置方式，可能獲致的好處為下列何者？①保留支柱牙牙髓活性 ②建立適當的楔隙（embrasure）型態 ③得到較長的臨床牙冠 ④使咬合力與支柱牙長軸一致 ⑤縮小橋體長度",
    "o": [
     "①②④",
     "①③④",

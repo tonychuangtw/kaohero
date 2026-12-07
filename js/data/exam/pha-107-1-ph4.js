@@ -722,7 +722,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "有關藥品PhaseⅡ臨床試驗，下列敘述何者錯誤？①樣本數約1,000～2,000的目標病人（target patients）②主要目的在於建立有效性及有效劑量 ③主要目的在於建立有效性及安全性 ④較不強調安全性的評估",
+   "q": "有關藥品PhaseⅡ臨床試驗，下列敘述何者錯誤？①樣本數約1,000～2,000的目標病人（target patients） ②主要目的在於建立有效性及有效劑量 ③主要目的在於建立有效性及安全性 ④較不強調安全性的評估",
    "o": [
     "②④",
     "①③",
@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "承上題，上述所選擇之胺基酸製劑中，增加了那些胺基酸之含量？①tyrosine ②isoleucine ③valine④leucine ⑤phenylalanine ⑥tryptophan",
+   "q": "承上題，上述所選擇之胺基酸製劑中，增加了那些胺基酸之含量？①tyrosine ②isoleucine ③valine ④leucine ⑤phenylalanine ⑥tryptophan",
    "o": [
     "①③④",
     "②③④",

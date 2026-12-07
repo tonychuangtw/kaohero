@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent3'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何組器械對牙本質的切削效率較佳？①正斜角（positive rake angle） ②負斜角（negative rake angle）③深的螺紋溝（groove） ④淺的螺紋溝",
+   "q": "下列何組器械對牙本質的切削效率較佳？①正斜角（positive rake angle） ②負斜角（negative rake angle） ③深的螺紋溝（groove） ④淺的螺紋溝",
    "o": [
     "①③",
     "①④",
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent3'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列何種手動器械（hand instruments）屬於excavator？①ordinary hatchets ②hoes ③angle formers④chisel",
+   "q": "下列何種手動器械（hand instruments）屬於excavator？①ordinary hatchets ②hoes ③angle formers ④chisel",
    "o": [
     "僅①②③",
     "僅②③④",

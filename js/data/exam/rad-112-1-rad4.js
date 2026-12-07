@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "針對成年人的X光攝影，下列那些部位不需使用光柵或bucky？①foot AP projection ②femur AP projection③patella tangential projection",
+   "q": "針對成年人的X光攝影，下列那些部位不需使用光柵或bucky？①foot AP projection ②femur AP projection ③patella tangential projection",
    "o": [
     "僅①②",
     "僅①③",
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "提供影像管理使用的SMPTE測試模板，可以使用於下列那些類型機組品管？①數位乳房機組 ②電腦斷層③磁振造影 ④透視機組 ⑤增感屏底片乳房攝影",
+   "q": "提供影像管理使用的SMPTE測試模板，可以使用於下列那些類型機組品管？①數位乳房機組 ②電腦斷層 ③磁振造影 ④透視機組 ⑤增感屏底片乳房攝影",
    "o": [
     "僅①②④",
     "①②③④",

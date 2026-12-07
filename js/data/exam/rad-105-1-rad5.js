@@ -891,7 +891,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列關於ICRU 50號報告所定義CTV（clinical target volume）的敘述那些正確？①包含GTV②包含PTV ③有考慮病人呼吸造成之身體器官移動範圍 ④不考慮射束方向的變化範圍⑤體積通常小於PTV",
+   "q": "下列關於ICRU 50號報告所定義CTV（clinical target volume）的敘述那些正確？①包含GTV ②包含PTV ③有考慮病人呼吸造成之身體器官移動範圍 ④不考慮射束方向的變化範圍 ⑤體積通常小於PTV",
    "o": [
     "①③⑤",
     "①④⑤",

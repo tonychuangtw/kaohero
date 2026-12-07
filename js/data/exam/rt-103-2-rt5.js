@@ -267,7 +267,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "一位55歲加護病房男性病患，某日突然發燒（38.5℃），伴隨嘔吐、嚴重之腹痛，移動身體時腹痛會加劇，於加護病房之生命跡象：心跳120下/分鐘，收縮血壓70 mm Hg，仔細理學檢查，發現有明顯腹部壓痛及彈回痛（rebound tenderness），診斷為腹內敗血症 （intra-abdominal sepsis），下列那些是最有可能之致病菌？①Pseudomonas aeruginosa ②Escherichia coli③Staphylococcus epidermidis ④Bacteroides fragilis",
+   "q": "一位55歲加護病房男性病患，某日突然發燒（38.5℃），伴隨嘔吐、嚴重之腹痛，移動身體時腹痛會加劇，於加護病房之生命跡象：心跳120下/分鐘，收縮血壓70 mm Hg，仔細理學檢查，發現有明顯腹部壓痛及彈回痛（rebound tenderness），診斷為腹內敗血症 （intra-abdominal sepsis），下列那些是最有可能之致病菌？①Pseudomonas aeruginosa ②Escherichia coli ③Staphylococcus epidermidis ④Bacteroides fragilis",
    "o": [
     "①②③④",
     "僅①②③",
@@ -878,7 +878,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "治療病患之呼吸器相關肺炎（ventilator-associated pneumonia），下列何種病患建議使用15天抗生素的療程？①長期使用類固醇之病患 ②前三天使用之抗生素對培養出之細菌為抗藥性③雙側性肺炎 ④臨床上還有發燒 ⑤診斷肺炎時白血球數目超過 15,000/ µl",
+   "q": "治療病患之呼吸器相關肺炎（ventilator-associated pneumonia），下列何種病患建議使用15天抗生素的療程？①長期使用類固醇之病患 ②前三天使用之抗生素對培養出之細菌為抗藥性 ③雙側性肺炎 ④臨床上還有發燒 ⑤診斷肺炎時白血球數目超過 15,000/ µl",
    "o": [
     "僅①③④",
     "僅①②④",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，對於此臨床狀況，如何處理是恰當？①可先使用非侵襲性正壓呼吸器（non-invasive positive pressure ventilation）治療 ②此病患不適合使用PEEP ③可使用吸入氣管擴張劑④如果病患痰液多，建議氣管插管，使用機械呼吸器治療",
+   "q": "承上題，對於此臨床狀況，如何處理是恰當？①可先使用非侵襲性正壓呼吸器（non-invasive positive pressure ventilation）治療 ②此病患不適合使用PEEP ③可使用吸入氣管擴張劑 ④如果病患痰液多，建議氣管插管，使用機械呼吸器治療",
    "o": [
     "僅①②③",
     "僅①③④",

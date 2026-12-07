@@ -305,7 +305,7 @@ window.APP_EXAM_PAPERS['psy-106-2-psya002'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "依據 A. Harvey 等人（2004）的觀點，實徵研究顯示之記憶力歷程，下列何者被視為是較為明確的跨診斷歷程？①外顯選擇性記憶（explicit selective memory） ②內顯選擇性記憶（implicit selective memory）③迴避性登錄與提取（avoidant encoding and retrieval） ＿＿＿ ④重複侵入性記憶（recurrent intrusive memory）",
+   "q": "依據 A. Harvey 等人（2004）的觀點，實徵研究顯示之記憶力歷程，下列何者被視為是較為明確的跨診斷歷程？①外顯選擇性記憶（explicit selective memory） ②內顯選擇性記憶（implicit selective memory） ③迴避性登錄與提取（avoidant encoding and retrieval） ＿＿＿ ④重複侵入性記憶（recurrent intrusive memory）",
    "o": [
     "①③",
     "②④",

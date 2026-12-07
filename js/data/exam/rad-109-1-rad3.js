@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "放射治療固定模具，可作為body cast immobilization者，應包括下列那些品項？①shoulder retractor②vacuum bags ③thermoplastics ④polyurethane foam casts",
+   "q": "放射治療固定模具，可作為body cast immobilization者，應包括下列那些品項？①shoulder retractor ②vacuum bags ③thermoplastics ④polyurethane foam casts",
    "o": [
     "僅①②",
     "僅②③④",

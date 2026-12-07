@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "根據職能治療實務架構（Occupational Therapy Practice Framework, OTPF, 2014）和世界衛生組織之國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability, and Health, ICF），下列那些是職能治療常考量的身體結構（body structures）因素？①神經系統 ②嗅覺③皮膚 ④肌張力 ⑤內分泌系統",
+   "q": "根據職能治療實務架構（Occupational Therapy Practice Framework, OTPF, 2014）和世界衛生組織之國際健康功能與身心障礙分類系統（International Classification of Functioning, Disability, and Health, ICF），下列那些是職能治療常考量的身體結構（body structures）因素？①神經系統 ②嗅覺 ③皮膚 ④肌張力 ⑤內分泌系統",
    "o": [
     "②④⑤",
     "①③⑤",

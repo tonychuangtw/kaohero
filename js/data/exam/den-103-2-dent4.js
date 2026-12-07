@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何者較會影響傷口癒合？①end-stage renal disease ②ethanolism③hyperthyroidism",
+   "q": "下列何者較會影響傷口癒合？①end-stage renal disease ②ethanolism ③hyperthyroidism",
    "o": [
     "僅①",
     "僅①②",

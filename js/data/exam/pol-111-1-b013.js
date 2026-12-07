@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b013'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "關於槍擊現場之射擊殘跡（GSR）檢測：①若該 GSR 含有 Pb 元素，使用 sodium rhodizonate 水溶液檢測之，呈現之顏色為？②若該 GSR 含有亞硝酸根，使用 Walker’s test 檢測之，呈現之顏色為？③若該 GSR 含五價 Sb，使用 rhodamine B 在濃鹽酸溶液下，生成之沉澱顏色為？①、②、③分別為下列何者？",
+   "q": "關於槍擊現場之射擊殘跡（GSR）檢測：①若該 GSR 含有 Pb 元素，使用 sodium rhodizonate 水溶液檢測之，呈現之顏色為？ ②若該 GSR 含有亞硝酸根，使用 Walker’s test 檢測之，呈現之顏色為？ ③若該 GSR 含五價 Sb，使用 rhodamine B 在濃鹽酸溶液下，生成之沉澱顏色為？①、②、③分別為下列何者？",
    "o": [
     "①藍紫色②藍紫色③藍紫色",
     "①藍紫色②橙紅色③藍紫色",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b013'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "關於儀器應用於物證之鑑識，下列敘述何者正確？①原子吸收光譜儀（AAS）可用非破壞性之方式以檢測物證的微量元素 ②氣相層析質譜儀（GC/MS）之質譜儀（MS）係用來將化合物檢體電漿化 ③掃描式電子顯微鏡/X 光能譜儀（SEM/EDX）係使用電磁透鏡聚焦電子束以分析檢體④拉曼儀器（Raman spectroscopy）可用來檢測假酒中之甲醇成分 ⑤操作 FTIR（Fourier-transform infrared spectroscopy）儀器時，可加入 KBr 藥品與待測固態樣品混合，經打錠後再上機實驗之",
+   "q": "關於儀器應用於物證之鑑識，下列敘述何者正確？①原子吸收光譜儀（AAS）可用非破壞性之方式以檢測物證的微量元素 ②氣相層析質譜儀（GC/MS）之質譜儀（MS）係用來將化合物檢體電漿化 ③掃描式電子顯微鏡/X 光能譜儀（SEM/EDX）係使用電磁透鏡聚焦電子束以分析檢體 ④拉曼儀器（Raman spectroscopy）可用來檢測假酒中之甲醇成分 ⑤操作 FTIR（Fourier-transform infrared spectroscopy）儀器時，可加入 KBr 藥品與待測固態樣品混合，經打錠後再上機實驗之",
    "o": [
     "①②⑤",
     "③④⑤",
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b013'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "「刑事生物識別術（forensic biometrics）」之標記（marker）可區分為兩類別：生理性（physiological）與行為性（behavioral）。下列那些是屬於生理性識別（physiological biometrics）之標記（marker）？①指紋（fingerprints） ②手（hand） ③虹膜（iris） ④視網膜（retina）⑤聲音（voice）＿＿＿ ⑥臉部特徵掃描（facial scans）",
+   "q": "「刑事生物識別術（forensic biometrics）」之標記（marker）可區分為兩類別：生理性（physiological）與行為性（behavioral）。下列那些是屬於生理性識別（physiological biometrics）之標記（marker）？①指紋（fingerprints） ②手（hand） ③虹膜（iris） ④視網膜（retina） ⑤聲音（voice）＿＿＿ ⑥臉部特徵掃描（facial scans）",
    "o": [
     "①③④",
     "①②③④",
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b013'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "生物跡證的 DNA 萃取過程，包含：①蛋白質的解離 ②DNA 的分離 ③細胞分離與清洗④DNA 的沉澱，上述萃取的步驟順序何者最為適當？",
+   "q": "生物跡證的 DNA 萃取過程，包含：①蛋白質的解離 ②DNA 的分離 ③細胞分離與清洗 ④DNA 的沉澱，上述萃取的步驟順序何者最為適當？",
    "o": [
     "①②③④",
     "③①④②",

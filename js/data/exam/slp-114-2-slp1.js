@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "舌尖往左偏移，需要下列那些肌肉的共同收縮以達成此動作？①左側舌上縱肌 ②左側舌下縱肌③右側舌上縱肌 ④右側舌下縱肌 ⑤舌橫肌",
+   "q": "舌尖往左偏移，需要下列那些肌肉的共同收縮以達成此動作？①左側舌上縱肌 ②左側舌下縱肌 ③右側舌上縱肌 ④右側舌下縱肌 ⑤舌橫肌",
    "o": [
     "①②",
     "③④",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌肉收縮可以使腭咽閉合？①superior pharyngeal constrictor ②palatal levator③pharyngopalatine ④glossopalatine ⑤uvulus",
+   "q": "下列那些肌肉收縮可以使腭咽閉合？①superior pharyngeal constrictor ②palatal levator ③pharyngopalatine ④glossopalatine ⑤uvulus",
    "o": [
     "①②③",
     "②③⑤",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "臨床中要求病人維持發一個母音越長越好時，目的為測試下列何者？①聲帶功能運作 ②肺活量③舌頭張力",
+   "q": "臨床中要求病人維持發一個母音越長越好時，目的為測試下列何者？①聲帶功能運作 ②肺活量 ③舌頭張力",
    "o": [
     "僅①②",
     "僅②③",

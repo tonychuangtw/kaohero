@@ -395,7 +395,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列那些方法可預防加濕系統的交叉感染？①使用掠過式潮濕器 ②使用含加熱線之呼吸器管路③每 24 小時更換配件 ④控制加溫器之儲水槽高溫",
+   "q": "下列那些方法可預防加濕系統的交叉感染？①使用掠過式潮濕器 ②使用含加熱線之呼吸器管路 ③每 24 小時更換配件 ④控制加溫器之儲水槽高溫",
    "o": [
     "僅②④",
     "僅①③",
@@ -575,7 +575,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "脈衝氧飽合度測定儀（pulse oximeter）使用那兩種波長？①660 nm ②770 nm ③840 nm④940 nm",
+   "q": "脈衝氧飽合度測定儀（pulse oximeter）使用那兩種波長？①660 nm ②770 nm ③840 nm ④940 nm",
    "o": [
     "僅①③",
     "僅②④",
@@ -885,7 +885,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是傳統的胸腔物理治療（chest physiotherapy）？①直接性咳嗽（directed coughing）②姿勢引流（postural drainage）③胸腔震動（chest percussion）",
+   "q": "下列何者是傳統的胸腔物理治療（chest physiotherapy）？①直接性咳嗽（directed coughing） ②姿勢引流（postural drainage） ③胸腔震動（chest percussion）",
    "o": [
     "僅①②",
     "僅②③",
@@ -913,7 +913,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列有關肺部擴張治療的敘述，何者正確？①所有的肺部擴張方法均是經由增加經肺壓力（transpulmonary pressure）來增加肺容積 ②可由下降肋膜腔壓力增加經肺壓力（transpulmonary pressure） ③可由提升肺泡壓力增加經肺壓力（transpulmonary pressure）④提升肺泡壓力比下降肋膜腔壓力更合乎生理",
+   "q": "下列有關肺部擴張治療的敘述，何者正確？①所有的肺部擴張方法均是經由增加經肺壓力（transpulmonary pressure）來增加肺容積 ②可由下降肋膜腔壓力增加經肺壓力（transpulmonary pressure） ③可由提升肺泡壓力增加經肺壓力（transpulmonary pressure） ④提升肺泡壓力比下降肋膜腔壓力更合乎生理",
    "o": [
     "僅①②③",
     "僅①②④",

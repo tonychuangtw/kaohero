@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "聽覺輔助器材（assistive listening devices）的使用，可以減少以下那一項的干擾？①音量 ②噪音③距離 ④迴音 ⑤耳鳴 ⑥取代助聽器或人工電子耳",
+   "q": "聽覺輔助器材（assistive listening devices）的使用，可以減少以下那一項的干擾？①音量 ②噪音 ③距離 ④迴音 ⑤耳鳴 ⑥取代助聽器或人工電子耳",
    "o": [
     "僅②③④",
     "僅①③⑤",
@@ -935,7 +935,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項是 DN-CAS（Das-Naglieri cognitive assessment system）的認知處理過程？①視知覺處理②attention ③planning ④simultaneous ⑤聽知覺處理 ⑥successive",
+   "q": "下列那一項是 DN-CAS（Das-Naglieri cognitive assessment system）的認知處理過程？①視知覺處理 ②attention ③planning ④simultaneous ⑤聽知覺處理 ⑥successive",
    "o": [
     "①②③④⑤⑥",
     "①②③⑤",

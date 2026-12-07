@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "肺（lung）的發育，大致上可分為下列五個時期，請依序排列發育的先後次序：①肺泡期（alveolar period） ②偽腺體期（pseudoglandular period） ③小管期（canalicular period）④胚胎期（embryonic period） ⑤囊泡期（saccular period）",
+   "q": "肺（lung）的發育，大致上可分為下列五個時期，請依序排列發育的先後次序：①肺泡期（alveolar period） ②偽腺體期（pseudoglandular period） ③小管期（canalicular period） ④胚胎期（embryonic period） ⑤囊泡期（saccular period）",
    "o": [
     "④②①③⑤",
     "③②①④⑤",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "關於心射出分率（ejection fraction）的敘述，下列何者正確？①為後負荷的指標 ②為心室收縮的指標 ③正常休息情況之下約 60%的舒張末容積 ④正常休息情況之下約80%的舒張末容積⑤在最大運動量之下約90%的舒張末容積 ⑥在最大運動量之下約80%的舒張末容積",
+   "q": "關於心射出分率（ejection fraction）的敘述，下列何者正確？①為後負荷的指標 ②為心室收縮的指標 ③正常休息情況之下約 60%的舒張末容積 ④正常休息情況之下約80%的舒張末容積 ⑤在最大運動量之下約90%的舒張末容積 ⑥在最大運動量之下約80%的舒張末容積",
    "o": [
     "②③⑤",
     "②③⑥",

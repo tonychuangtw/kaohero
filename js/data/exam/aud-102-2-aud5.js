@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "有關良性陣發姿勢性眩暈（benign paroxysmal positioning vertigo）的敘述，下列何者正確？①因突然轉頭或變化身體姿勢而引起的眩暈及眼振現象 ② 通常持續時間（duration）均超過 1 分鐘以上③該眼振屬於線性-迴旋性（linear-rotatory） ④最常見的病因為上半規管的耳石附著",
+   "q": "有關良性陣發姿勢性眩暈（benign paroxysmal positioning vertigo）的敘述，下列何者正確？①因突然轉頭或變化身體姿勢而引起的眩暈及眼振現象 ② 通常持續時間（duration）均超過 1 分鐘以上 ③該眼振屬於線性-迴旋性（linear-rotatory） ④最常見的病因為上半規管的耳石附著",
    "o": [
     "僅①③",
     "僅②④",

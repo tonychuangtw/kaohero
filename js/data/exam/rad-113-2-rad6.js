@@ -367,7 +367,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "完成心肌灌注造影的影像重建工作後，後續應將斷層影像重新旋轉（re-orientation）成下列那三種標準的心臟方位？①transaxial axis ②vertical long axis ③short axis ④horizontal long axis⑤coronal axis",
+   "q": "完成心肌灌注造影的影像重建工作後，後續應將斷層影像重新旋轉（re-orientation）成下列那三種標準的心臟方位？①transaxial axis ②vertical long axis ③short axis ④horizontal long axis ⑤coronal axis",
    "o": [
     "①②④",
     "②③④",

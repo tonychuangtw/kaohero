@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['dtt-113-2-dtt3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是在牙體技術所進行全口活動義齒咬合器重置位（remount）的方法？①裂模法（split cast）②咬合記錄法（checkbite） ③Tench 齒型法 ④面弓轉移法（facebow transfer）",
+   "q": "下列何者不是在牙體技術所進行全口活動義齒咬合器重置位（remount）的方法？①裂模法（split cast） ②咬合記錄法（checkbite） ③Tench 齒型法 ④面弓轉移法（facebow transfer）",
    "o": [
     "僅①",
     "僅②④",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['dtt-113-2-dtt3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "患者上顎維持原狀，要製作下顎殘餘六顆前牙之活動局部義齒時，將石膏模型置位（mount）到咬合器的步驟，下列順序何者正確？①面弓轉移（facebow transfer） ②定位上顎對咬牙模型 ③定位下顎工作模型④記錄顎間關係",
+   "q": "患者上顎維持原狀，要製作下顎殘餘六顆前牙之活動局部義齒時，將石膏模型置位（mount）到咬合器的步驟，下列順序何者正確？①面弓轉移（facebow transfer） ②定位上顎對咬牙模型 ③定位下顎工作模型 ④記錄顎間關係",
    "o": [
     "①③④②",
     "①②④③",
@@ -704,7 +704,7 @@ window.APP_EXAM_PAPERS['dtt-113-2-dtt3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "製作下顎遠心游離端缺牙（distal free-end）的活動局部義齒，下列方法何者可避免支柱牙之傷害？①於遠心端支柱牙使用 RPI 組合設計 ②使用修正模型技術（altered cast technique）或個人牙托功能性印模③游離端缺牙區之義齒基底延伸應足夠，延伸範圍包含頰棚（buccal shelf）",
+   "q": "製作下顎遠心游離端缺牙（distal free-end）的活動局部義齒，下列方法何者可避免支柱牙之傷害？①於遠心端支柱牙使用 RPI 組合設計 ②使用修正模型技術（altered cast technique）或個人牙托功能性印模 ③游離端缺牙區之義齒基底延伸應足夠，延伸範圍包含頰棚（buccal shelf）",
    "o": [
     "僅①②",
     "僅①③",

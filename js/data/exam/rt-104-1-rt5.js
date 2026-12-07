@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述為急性呼吸窘迫症候群（acute respiratory distress syndrome）相關之肺部發炎的病理生理機轉：①循環中之嗜中性白血球（neutrophils）活化②嗜中性白血球（neutrophils）釋放出蛋白質酵素酶，破壞肺微血管之內皮細胞③嗜中性白血球（neutrophils）黏著於肺微血管之內皮細胞④肺間質組織浸潤其發生之順序為何？",
+   "q": "下列敘述為急性呼吸窘迫症候群（acute respiratory distress syndrome）相關之肺部發炎的病理生理機轉：①循環中之嗜中性白血球（neutrophils）活化 ②嗜中性白血球（neutrophils）釋放出蛋白質酵素酶，破壞肺微血管之內皮細胞 ③嗜中性白血球（neutrophils）黏著於肺微血管之內皮細胞 ④肺間質組織浸潤其發生之順序為何？",
    "o": [
     "①②③④",
     "①③②④",
@@ -240,7 +240,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "成人慢性阻塞性肺疾（COPD）患者，有些患者往往PaCO₂升高，此表現與成人慢性阻塞性肺疾的病理與生理變化息息相關，下列那些敘述正確？①動脈血PaCO₂高的病人，其alveolar ventilation較差 ②PaCO₂高的患者往往因ventilation/perfusion mismatching造成③Panlobular emphysema患者比較容易發展為高PaCO₂ ④PaCO₂與患者breathing work成反比",
+   "q": "成人慢性阻塞性肺疾（COPD）患者，有些患者往往PaCO₂升高，此表現與成人慢性阻塞性肺疾的病理與生理變化息息相關，下列那些敘述正確？①動脈血PaCO₂高的病人，其alveolar ventilation較差 ②PaCO₂高的患者往往因ventilation/perfusion mismatching造成 ③Panlobular emphysema患者比較容易發展為高PaCO₂ ④PaCO₂與患者breathing work成反比",
    "o": [
     "①②③④",
     "僅①②③",
@@ -378,7 +378,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "ARDS 的病人導致 multiple organ dysfunction syndrome 時，通常會伴隨有嚴重的pulmonary edema，關於肺臟在正常的生理狀況下如何清除過多水分之敘述，下列何者錯誤？①正常情況下，microvascularhydrostatic pressure (Pmv) + interstitial osmotic pressure (TTi) 會大於 microvascular osmotic pressure (TTmv) +interstitial hydrostatic pressure (Pi)②正常情況下，microvascular hydrostatic pressure (Pmv) + interstitial osmotic pressure (TTi )會小於 microvascularosmotic pressure (TTmv) + interstitial hydrostatic pressure (Pi)③lymphatic drainage system is the primary operant system under nonpathologic conditions④dense connective tissue 位於 peribronchovascular space 可以儲存正常肺內水量2倍的水⑤Drainage 會受到呼吸時 intrathoracic pressure 的影響",
+   "q": "ARDS 的病人導致 multiple organ dysfunction syndrome 時，通常會伴隨有嚴重的pulmonary edema，關於肺臟在正常的生理狀況下如何清除過多水分之敘述，下列何者錯誤？①正常情況下，microvascularhydrostatic pressure (Pmv) + interstitial osmotic pressure (TTi) 會大於 microvascular osmotic pressure (TTmv) +interstitial hydrostatic pressure (Pi) ②正常情況下，microvascular hydrostatic pressure (Pmv) + interstitial osmotic pressure (TTi )會小於 microvascularosmotic pressure (TTmv) + interstitial hydrostatic pressure (Pi) ③lymphatic drainage system is the primary operant system under nonpathologic conditions ④dense connective tissue 位於 peribronchovascular space 可以儲存正常肺內水量2倍的水 ⑤Drainage 會受到呼吸時 intrathoracic pressure 的影響",
    "o": [
     "僅①③",
     "僅②③",

@@ -102,7 +102,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為構成軟顎的肌肉？①腭咽肌（palatopharyngeus） ②腭帆舉肌（levator veli palatini）③腭帆張肌（tensor veli palatini） ④莖突咽肌（stylopharyngeus）",
+   "q": "下列何者為構成軟顎的肌肉？①腭咽肌（palatopharyngeus） ②腭帆舉肌（levator veli palatini） ③腭帆張肌（tensor veli palatini） ④莖突咽肌（stylopharyngeus）",
    "o": [
     "①②③",
     "②③④",
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為鼻音發音共鳴的特性？①基頻（fundamental frequency） ②鼻腔共振峰（nasal formant）③頻譜在高頻區比低頻區具較高能量 ④反共振峰（antiformant）",
+   "q": "下列何者為鼻音發音共鳴的特性？①基頻（fundamental frequency） ②鼻腔共振峰（nasal formant） ③頻譜在高頻區比低頻區具較高能量 ④反共振峰（antiformant）",
    "o": [
     "①②③",
     "②③④",
@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列聲道（vocal tract）的構造，那一些基本上必須使用儀器工具才看得到？①下咽部（hypopharynx） ②鼻咽部（nasopharynx） ③口咽部（oropharynx）④軟顎（soft palate）",
+   "q": "下列聲道（vocal tract）的構造，那一些基本上必須使用儀器工具才看得到？①下咽部（hypopharynx） ②鼻咽部（nasopharynx） ③口咽部（oropharynx） ④軟顎（soft palate）",
    "o": [
     "②③",
     "①③④",
@@ -410,7 +410,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列對於聲帶振動的週期先後順序敘述，何者正確？①兩側聲帶作abduction ②開始累積聲門下壓③兩側聲帶作adduction ④聲帶開始振動",
+   "q": "下列對於聲帶振動的週期先後順序敘述，何者正確？①兩側聲帶作abduction ②開始累積聲門下壓 ③兩側聲帶作adduction ④聲帶開始振動",
    "o": [
     "②①③④",
     "③②④①",

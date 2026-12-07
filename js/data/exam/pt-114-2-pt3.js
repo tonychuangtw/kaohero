@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列那些胸鎖關節（sternoclavicular joint）之鬆動術有助於肩外展動作？①anterior glide②posterior glide ③superior glide ④inferior glide",
+   "q": "下列那些胸鎖關節（sternoclavicular joint）之鬆動術有助於肩外展動作？①anterior glide ②posterior glide ③superior glide ④inferior glide",
    "o": [
     "①③",
     "②④",

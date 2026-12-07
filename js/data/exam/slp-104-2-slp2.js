@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列腦神經何者和言語產生（speech production）較為相關？①facial nerve ②trigeminal nerve③vestibulocochlear nerve ④vagus nerve ⑤trochlear nerve ⑥abducens nerve ⑦hypoglossal nerve⑧olfactory nerve",
+   "q": "下列腦神經何者和言語產生（speech production）較為相關？①facial nerve ②trigeminal nerve ③vestibulocochlear nerve ④vagus nerve ⑤trochlear nerve ⑥abducens nerve ⑦hypoglossal nerve ⑧olfactory nerve",
    "o": [
     "①④⑥⑦",
     "①②④⑦",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "上運動神經元對於言語相關的腦神經支配，大多皆為雙側支配，但下列那些為例外？①trigeminal nerve ②facial nerve 上半臉之支配 ③glossopharyngeal nerve ④vagus nerve ⑤hypoglossal nerve⑥facial nerve 下半臉之支配",
+   "q": "上運動神經元對於言語相關的腦神經支配，大多皆為雙側支配，但下列那些為例外？①trigeminal nerve ②facial nerve 上半臉之支配 ③glossopharyngeal nerve ④vagus nerve ⑤hypoglossal nerve ⑥facial nerve 下半臉之支配",
    "o": [
     "②⑤",
     "⑤⑥",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "可觀察到痙攣型吶吃（spastic dysarthria）患者出現下列那些臨床表徵？①hyperactive gag reflex②increased muscle tone ③fibrillations ④positive Babinski’s sign ⑤muscle atrophy",
+   "q": "可觀察到痙攣型吶吃（spastic dysarthria）患者出現下列那些臨床表徵？①hyperactive gag reflex ②increased muscle tone ③fibrillations ④positive Babinski’s sign ⑤muscle atrophy",
    "o": [
     "①②③",
     "①②④",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "何種類型的吶吃患者可能會出現 echolalia？ ① ataxic dysarthria ② hypokinetic dysarthria③ hyperkinetic dysarthria ④ flaccid dysarthria",
+   "q": "何種類型的吶吃患者可能會出現 echolalia？ ① ataxic dysarthria ② hypokinetic dysarthria ③ hyperkinetic dysarthria ④ flaccid dysarthria",
    "o": [
     "①②",
     "②③",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "除了言語障礙之外，白先生可能出現下列那些臨床特徵？①kinetic tremor ②resting tremor③dysmetria ④hypertonia ⑤dysdiadochokinesia",
+   "q": "除了言語障礙之外，白先生可能出現下列那些臨床特徵？①kinetic tremor ②resting tremor ③dysmetria ④hypertonia ⑤dysdiadochokinesia",
    "o": [
     "②④⑤",
     "①③⑤",
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為運動失調型吶吃（ataxic dysarthria）之言語特徵？①irregular articulatory breakdown②increased speaking rate ③excess and equal stress ④irregular AMRs ⑤slow rate ⑥hypernasality⑦repeated phonemes",
+   "q": "下列何者為運動失調型吶吃（ataxic dysarthria）之言語特徵？①irregular articulatory breakdown ②increased speaking rate ③excess and equal stress ④irregular AMRs ⑤slow rate ⑥hypernasality ⑦repeated phonemes",
    "o": [
     "②④⑥⑦",
     "①③④⑤",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "根據 Darley、Aronson 及 Brown（DAB）之研究，下列有關不同類型吶吃造成的神經肌肉缺失（neuromuscular deficits）之配對，何者正確？①弛緩型吶吃（flaccid dysarthria）：運動範圍（range of movement）減少②痙攣型吶吃（spastic dysarthria）：個別運動之方向不正確（inaccurate in individual movement direction）③運動失調型吶吃（ataxic dysarthria）：肌肉張力（muscle tone）減低④運動不足型吶吃（hypokinetic dysarthria）：進行重複性動作的速度變快（increased rate in repetitive movements）⑤運動不足型吶吃（hypokinetic dysarthria）：運動範圍增加⑥痙攣型吶吃（spastic dysarthria）：肌肉張力（muscle tone）增加",
+   "q": "根據 Darley、Aronson 及 Brown（DAB）之研究，下列有關不同類型吶吃造成的神經肌肉缺失（neuromuscular deficits）之配對，何者正確？①弛緩型吶吃（flaccid dysarthria）：運動範圍（range of movement）減少 ②痙攣型吶吃（spastic dysarthria）：個別運動之方向不正確（inaccurate in individual movement direction） ③運動失調型吶吃（ataxic dysarthria）：肌肉張力（muscle tone）減低 ④運動不足型吶吃（hypokinetic dysarthria）：進行重複性動作的速度變快（increased rate in repetitive movements） ⑤運動不足型吶吃（hypokinetic dysarthria）：運動範圍增加 ⑥痙攣型吶吃（spastic dysarthria）：肌肉張力（muscle tone）增加",
    "o": [
     "①③④⑥",
     "②④⑤⑥",
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "言語產生的運動機制，由上運動神經元（upper motor neurons）、下運動神經元（lower motor neurons）以及控制迴路（control circuits）所組成，下列的配對關係，何者正確？①腦神經：上運動神經元②脊神經：下運動神經元 ③皮質脊髓徑（corticospinal tracts）：上運動神經元 ④皮質延髓徑（corticobulbar tracts）：上運動神經元 ⑤前庭脊髓徑（vestibulospinal tracts）：下運動神經元",
+   "q": "言語產生的運動機制，由上運動神經元（upper motor neurons）、下運動神經元（lower motor neurons）以及控制迴路（control circuits）所組成，下列的配對關係，何者正確？①腦神經：上運動神經元 ②脊神經：下運動神經元 ③皮質脊髓徑（corticospinal tracts）：上運動神經元 ④皮質延髓徑（corticobulbar tracts）：上運動神經元 ⑤前庭脊髓徑（vestibulospinal tracts）：下運動神經元",
    "o": [
     "①②③",
     "②③④",
@@ -530,7 +530,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "該名患者之言語特徵可能包含下列何者？①breathiness ②diplophonia ③mild hypernasality④vocal tremor ⑤short phrase ⑥slow rate",
+   "q": "該名患者之言語特徵可能包含下列何者？①breathiness ②diplophonia ③mild hypernasality ④vocal tremor ⑤short phrase ⑥slow rate",
    "o": [
     "①③④⑥",
     "①②③⑤",
@@ -616,7 +616,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "失語症的治療可分成「歷程處理取向（process-oriented approach）」以及「功能性取向（functional approach）」，下列何者屬於「功能性取向」的治療方式？① confrontation naming drills② conversational coaching ③ Promoting Aphasics’ Communicative Effectiveness（PACE）④ semantic feature analysis treatment ⑤ situation-specific training ⑥ supported conversation intervention",
+   "q": "失語症的治療可分成「歷程處理取向（process-oriented approach）」以及「功能性取向（functional approach）」，下列何者屬於「功能性取向」的治療方式？① confrontation naming drills ② conversational coaching ③ Promoting Aphasics’ Communicative Effectiveness（PACE） ④ semantic feature analysis treatment ⑤ situation-specific training ⑥ supported conversation intervention",
    "o": [
     "①③⑤⑥",
     "②③④⑤",
@@ -799,7 +799,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下圖中的數字代表損傷或其出現的臨床表現，請問下列的配對，何者正確？①Wernicke’s aphasia②Broca’s aphasia ③transcortical sensory aphasia ④transcortical motor aphasia ⑤anomic aphasia⑥transcortical mixed aphasia ⑦pure word deafness B④ ⑥① ②M A③⑤ ⑦m a",
+   "q": "下圖中的數字代表損傷或其出現的臨床表現，請問下列的配對，何者正確？①Wernicke’s aphasia ②Broca’s aphasia ③transcortical sensory aphasia ④transcortical motor aphasia ⑤anomic aphasia ⑥transcortical mixed aphasia ⑦pure word deafness B④ ⑥① ②M A③⑤ ⑦m a",
    "o": [
     "①③④⑥",
     "③④⑤⑥",
@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "根據中樞神經系統的病灶位置，可將失智症分為皮質、皮質下和混合型三大類，請問何者為混合型失智症？①帕金森氏症（Parkinson’s disease） ②阿茲海默症（Alzheimer’s disease） ③進行性核上眼神經麻痺症（progressive supranuclear palsy） ④路易士體型失智症（Lewy body dementia）⑤額顳葉型失智症（frontotemporal dementia） ⑥皮克氏症（Pick’s disease）",
+   "q": "根據中樞神經系統的病灶位置，可將失智症分為皮質、皮質下和混合型三大類，請問何者為混合型失智症？①帕金森氏症（Parkinson’s disease） ②阿茲海默症（Alzheimer’s disease） ③進行性核上眼神經麻痺症（progressive supranuclear palsy） ④路易士體型失智症（Lewy body dementia） ⑤額顳葉型失智症（frontotemporal dementia） ⑥皮克氏症（Pick’s disease）",
    "o": [
     "①③",
     "②⑥",
@@ -1036,7 +1036,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "在優勢腦半球的那些區域組成「後語言區（posterior speech-language area）」，負責處理辨識、理解和構成語言？①後中央迴下半部（lower half of post-central gyrus） ②緣上迴（supramarginal gyrus）③額下迴（inferior frontal gyrus） ④角迴（angular gyrus） ⑤顳上迴（superior temporal gyrus）",
+   "q": "在優勢腦半球的那些區域組成「後語言區（posterior speech-language area）」，負責處理辨識、理解和構成語言？①後中央迴下半部（lower half of post-central gyrus） ②緣上迴（supramarginal gyrus） ③額下迴（inferior frontal gyrus） ④角迴（angular gyrus） ⑤顳上迴（superior temporal gyrus）",
    "o": [
     "①②③④⑤",
     "僅①②④⑤",
@@ -1120,7 +1120,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "上述認知歷程所相對應的障礙，下列何者正確？①object recognition：visual agnosia ②motor execution：apraxia of speech ③activation of semantic memory：dementia 或 aphasia ④activation of lexical memory：aphasia ⑤phonetic programming：apraxia of speech ⑥motor execution：dysarthria⑦phonetic programming：dysarthria",
+   "q": "上述認知歷程所相對應的障礙，下列何者正確？①object recognition：visual agnosia ②motor execution：apraxia of speech ③activation of semantic memory：dementia 或 aphasia ④activation of lexical memory：aphasia ⑤phonetic programming：apraxia of speech ⑥motor execution：dysarthria ⑦phonetic programming：dysarthria",
    "o": [
     "①②③",
     "③④⑤⑥⑦",

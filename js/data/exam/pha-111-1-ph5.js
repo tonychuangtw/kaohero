@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為引發allopurinol過敏反應之危險因子？①起始劑量過高 ②腎功能不全 ③HLA-B*5801 positive④肝功能不全 ⑤漢人及泰國人 ⑥糖尿病病人",
+   "q": "下列何者為引發allopurinol過敏反應之危險因子？①起始劑量過高 ②腎功能不全 ③HLA-B*5801 positive ④肝功能不全 ⑤漢人及泰國人 ⑥糖尿病病人",
    "o": [
     "①②④⑥",
     "②③④⑤",

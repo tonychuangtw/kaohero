@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列那些anticoagulants屬於factor Xa inhibitors？①warfarin ②dabigatran ③rivaroxaban ④apixaban⑤edoxaban",
+   "q": "下列那些anticoagulants屬於factor Xa inhibitors？①warfarin ②dabigatran ③rivaroxaban ④apixaban ⑤edoxaban",
    "o": [
     "①②④",
     "②③④",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "70歲男性，因高血壓、心衰竭，長期服用下列藥品，入院時心電圖顯示為first-degree AV block，最可能與其所服用的那些藥品有關？①amlodipine 5 mg QD ②digoxin 125 μg QD ③furosemide 40 mg QD④metoprolol 25 mg QD",
+   "q": "70歲男性，因高血壓、心衰竭，長期服用下列藥品，入院時心電圖顯示為first-degree AV block，最可能與其所服用的那些藥品有關？①amlodipine 5 mg QD ②digoxin 125 μg QD ③furosemide 40 mg QD ④metoprolol 25 mg QD",
    "o": [
     "①②",
     "③④",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "陳先生因心衰竭長期服用digoxin，二天前開始出現疲勞、食慾不振、噁心、嘔吐；因心律不整至急診，心電圖顯示AV block，HR 37 bpm；血鉀偏低。最適當之處置為何？①立刻給與digoxin immune Fab中和digoxin②給與atropine治療心搏過慢 ③補充鉀離子 ④考慮裝暫時性人工心律節律器",
+   "q": "陳先生因心衰竭長期服用digoxin，二天前開始出現疲勞、食慾不振、噁心、嘔吐；因心律不整至急診，心電圖顯示AV block，HR 37 bpm；血鉀偏低。最適當之處置為何？①立刻給與digoxin immune Fab中和digoxin ②給與atropine治療心搏過慢 ③補充鉀離子 ④考慮裝暫時性人工心律節律器",
    "o": [
     "①②",
     "③④",
@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為治療年輕型帕金森氏症疾病初期（功能障礙較輕微時）的首選藥品？①levodopa/carbidopa②dopamine agonists ③MAOB inhibitors ④COMT inhibitors",
+   "q": "下列何者為治療年輕型帕金森氏症疾病初期（功能障礙較輕微時）的首選藥品？①levodopa/carbidopa ②dopamine agonists ③MAOB inhibitors ④COMT inhibitors",
    "o": [
     "①②",
     "③④",

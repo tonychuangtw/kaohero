@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['aud-107-2-aud1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "皮質下中樞聽覺傳導路徑如下：①耳蝸神經核（cochlear nucleus） ②外側蹄系（lateral lemniscus）③內側膝狀體（medial geniculate body） ④上橄欖核（superior olivary complex） ⑤下丘（inferior colliculus）。請問由周邊傳導至中樞依序排列為下列何者？",
+   "q": "皮質下中樞聽覺傳導路徑如下：①耳蝸神經核（cochlear nucleus） ②外側蹄系（lateral lemniscus） ③內側膝狀體（medial geniculate body） ④上橄欖核（superior olivary complex） ⑤下丘（inferior colliculus）。請問由周邊傳導至中樞依序排列為下列何者？",
    "o": [
     "①②③④⑤",
     "①④③②⑤",

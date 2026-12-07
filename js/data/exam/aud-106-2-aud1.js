@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "中耳腔內側壁解剖構造由上而下排列順序為下列何者？①側半規管突出（prominence） ②卵圓窗③圓窗 ④鼓室岬（promontory）",
+   "q": "中耳腔內側壁解剖構造由上而下排列順序為下列何者？①側半規管突出（prominence） ②卵圓窗 ③圓窗 ④鼓室岬（promontory）",
    "o": [
     "①②③④",
     "①③④②",

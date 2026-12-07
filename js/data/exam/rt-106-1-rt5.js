@@ -863,7 +863,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "使用呼吸器的病患出現靜脈血栓性栓塞症（venous thromboembolism），下列何者為可能的危險因子？①使用中心靜脈導管②使用鎮定劑與肌肉鬆弛劑 ③使用茶鹼（theophylline） ④氣喘病史 ⑤有惡性腫瘤病史",
+   "q": "使用呼吸器的病患出現靜脈血栓性栓塞症（venous thromboembolism），下列何者為可能的危險因子？①使用中心靜脈導管 ②使用鎮定劑與肌肉鬆弛劑 ③使用茶鹼（theophylline） ④氣喘病史 ⑤有惡性腫瘤病史",
    "o": [
     "僅①②④⑤",
     "僅①③④⑤",
@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "使用呼吸器的病患，下列何者為呼吸器相關肺炎（ventilator-associated pneumonia）的危險因子？①意識不清 ②鼻竇炎③接受持續性鎮定劑與肌肉鬆弛劑注射 ④氣喘 ⑤半坐姿（semirecumbent position）",
+   "q": "使用呼吸器的病患，下列何者為呼吸器相關肺炎（ventilator-associated pneumonia）的危險因子？①意識不清 ②鼻竇炎 ③接受持續性鎮定劑與肌肉鬆弛劑注射 ④氣喘 ⑤半坐姿（semirecumbent position）",
    "o": [
     "僅①③④",
     "僅①②④",

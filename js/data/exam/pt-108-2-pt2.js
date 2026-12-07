@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pt-108-2-pt2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "想要了解貼紮對退化性膝關節的效果，實驗分成治療貼紮組和無貼紮組。徵召受測者過程中，當臨床物理治療師確認病患符合試驗條件且徵得病患同意後，便聯絡另一地點的研究助理以丟銅板方式決定分組。請問前述實驗採取了下列那些減少研究偏差的方式？①受測者盲化（blind） ②隨機分派（random allocation）③隱匿分派（concealment of allocation） ④意向分析（intention to treat）",
+   "q": "想要了解貼紮對退化性膝關節的效果，實驗分成治療貼紮組和無貼紮組。徵召受測者過程中，當臨床物理治療師確認病患符合試驗條件且徵得病患同意後，便聯絡另一地點的研究助理以丟銅板方式決定分組。請問前述實驗採取了下列那些減少研究偏差的方式？①受測者盲化（blind） ②隨機分派（random allocation） ③隱匿分派（concealment of allocation） ④意向分析（intention to treat）",
    "o": [
     "僅①②",
     "僅②③",

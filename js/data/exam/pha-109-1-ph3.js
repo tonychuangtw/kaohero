@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "有關聚合酶鏈反應（polymerase chain reaction）之步驟，下列何者為正確順序？①核酸引子和DNA雜交②DNA被分離成兩股 ③加入DNA聚合酶以複製標的（target）的核酸序列",
+   "q": "有關聚合酶鏈反應（polymerase chain reaction）之步驟，下列何者為正確順序？①核酸引子和DNA雜交 ②DNA被分離成兩股 ③加入DNA聚合酶以複製標的（target）的核酸序列",
    "o": [
     "①②③",
     "①③②",

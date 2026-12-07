@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b004'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "常見的行銷組合中有 4 個較重要變數，下列組合何者最為正確？①產品（Product） ②公關（Public Relation）③流程（Process） ④通路（Place） ⑤促銷（Promotion） ⑥價格（Price）",
+   "q": "常見的行銷組合中有 4 個較重要變數，下列組合何者最為正確？①產品（Product） ②公關（Public Relation） ③流程（Process） ④通路（Place） ⑤促銷（Promotion） ⑥價格（Price）",
    "o": [
     "①②③④",
     "①③④⑥",

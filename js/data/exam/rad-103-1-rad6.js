@@ -448,7 +448,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "以放射核種甲狀腺掃描檢查甲狀腺結節之程序，下列何種組合較為適當？①受檢病患應低碘飲食至少兩週②影像檢查時胸骨切跡（sternal notch）需標記③影像結果需與觸診之結節比對以決定其為冷、熱或暖區④檢查前宜確認受檢者血液中甲促素（TSH）高於25～30μIU/mL",
+   "q": "以放射核種甲狀腺掃描檢查甲狀腺結節之程序，下列何種組合較為適當？①受檢病患應低碘飲食至少兩週 ②影像檢查時胸骨切跡（sternal notch）需標記 ③影像結果需與觸診之結節比對以決定其為冷、熱或暖區 ④檢查前宜確認受檢者血液中甲促素（TSH）高於25～30μIU/mL",
    "o": [
     "①③④",
     "②③④",
@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "胃-食道逆流（gastro-esophageal reflux）核醫掃描有那些適應症？ ①心口灼熱感 （heartburn）②胃逆流感（regurgitation） ③胸部疼痛 （chest pain） ④呼吸短促 （shortness of breath）",
+   "q": "胃-食道逆流（gastro-esophageal reflux）核醫掃描有那些適應症？ ①心口灼熱感 （heartburn） ②胃逆流感（regurgitation） ③胸部疼痛 （chest pain） ④呼吸短促 （shortness of breath）",
    "o": [
     "①②③",
     "①②④",

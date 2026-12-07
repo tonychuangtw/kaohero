@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['dtt-105-2-dtt3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列那些甘迺迪（Kennedy）活動局部義齒分類中，印模時建議需要進行修正模型印模法（altered cast impression）？①下顎 Kennedy Class I Modification 1 ②下顎 Kennedy Class II Modification 2③下顎 Kennedy Class III Modification 2 ④上顎 Kennedy Class III Modification 3",
+   "q": "下列那些甘迺迪（Kennedy）活動局部義齒分類中，印模時建議需要進行修正模型印模法（altered cast impression）？①下顎 Kennedy Class I Modification 1 ②下顎 Kennedy Class II Modification 2 ③下顎 Kennedy Class III Modification 2 ④上顎 Kennedy Class III Modification 3",
    "o": [
     "僅①②",
     "僅②③",

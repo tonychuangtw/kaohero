@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列那些疾病會造成唾液腺掃描活性下降？①薛格林氏症（Sjögren syndrome） ②類肉瘤症（sarcoidosis）③心律不整 ④頭頸部的放射線治療",
+   "q": "下列那些疾病會造成唾液腺掃描活性下降？①薛格林氏症（Sjögren syndrome） ②類肉瘤症（sarcoidosis） ③心律不整 ④頭頸部的放射線治療",
    "o": [
     "①②③",
     "②③④",

@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e008'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "社會工作有一連串的助人歷程，請問該歷程正確的順序應為何？①介入（intervention） ②評估（assessment）③計畫（planning） ④評鑑（evaluation）",
+   "q": "社會工作有一連串的助人歷程，請問該歷程正確的順序應為何？①介入（intervention） ②評估（assessment） ③計畫（planning） ④評鑑（evaluation）",
    "o": [
     "①②③④",
     "②③①④",

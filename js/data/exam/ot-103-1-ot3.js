@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列理論層級的配對，何者有誤？①派典（paradigm）②專業模式（professional model）③個人理論（personal theory）④參考架構（frame of reference）",
+   "q": "下列理論層級的配對，何者有誤？①派典（paradigm） ②專業模式（professional model） ③個人理論（personal theory） ④參考架構（frame of reference）",
    "o": [
     "職能（occupation）→①",
     "加拿大職能表現模式（Canadian Model of Occupational Performance）→②",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "職能治療與自我效能理論（self-efficacy）以及動機理論（motivational theory）皆有關連，因為這些理論皆強調：①個人參與有意義職能的重要性②可藉由觀察他人來學習③內化學習④行為調適的重要性",
+   "q": "職能治療與自我效能理論（self-efficacy）以及動機理論（motivational theory）皆有關連，因為這些理論皆強調：①個人參與有意義職能的重要性 ②可藉由觀察他人來學習 ③內化學習 ④行為調適的重要性",
    "o": [
     "僅①",
     "僅①②",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列那些因素會加重動作協調障礙病患的動作不協調性（incoordination）？①平衡控制欠佳（poor balance）② 活動阻力太強 （too much resistance） ③ 疼痛 （pain） ④ 疲乏（fatigue）",
+   "q": "下列那些因素會加重動作協調障礙病患的動作不協調性（incoordination）？①平衡控制欠佳（poor balance） ② 活動阻力太強 （too much resistance） ③ 疼痛 （pain） ④ 疲乏（fatigue）",
    "o": [
     "僅①",
     "僅②③",

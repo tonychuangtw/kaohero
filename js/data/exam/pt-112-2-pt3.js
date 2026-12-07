@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "肌電圖檢查除了檢查源於肌肉本身的病變外，還可以提供何種神經損傷的訊息？①運動神經 ②感覺神經③自主神經",
+   "q": "肌電圖檢查除了檢查源於肌肉本身的病變外，還可以提供何種神經損傷的訊息？①運動神經 ②感覺神經 ③自主神經",
    "o": [
     "①",
     "①②",
@@ -748,7 +748,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "依據Maitland關節鬆動術的施力分級，下列何者具有組織牽張的效果？①Grade I ②Grade II ③Grade III④Grade IV",
+   "q": "依據Maitland關節鬆動術的施力分級，下列何者具有組織牽張的效果？①Grade I ②Grade II ③Grade III ④Grade IV",
    "o": [
     "①②",
     "③④",

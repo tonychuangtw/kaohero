@@ -184,7 +184,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於呼吸器的氣流控制閥（flow control valve）？①proportional solenoid valves ②mushroom balloon valves ③stepper motors with valves④digital valves with on/off configurations",
+   "q": "下列何者屬於呼吸器的氣流控制閥（flow control valve）？①proportional solenoid valves ②mushroom balloon valves ③stepper motors with valves ④digital valves with on/off configurations",
    "o": [
     "①②③④",
     "僅②③④",
@@ -366,7 +366,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 Maquet Servoi 〝SUCTION SUPPORT〞的敘述，何者正確？①按此鍵後，操作者必須選擇給予的氧氣濃度，並維持此濃度 120 秒 ②病人脫離呼吸器後，呼吸器會停止送氣，同時 apnea、minute volume、frequency 的警示功能也停止運作 ③病人抽痰後接回呼吸器，呼吸器會給予的先前選擇的氧氣濃度 60 秒後，再恢復病人原先使用的氧氣濃度④病人使用密閉式抽痰系統時也可以使用此功能",
+   "q": "下列有關 Maquet Servoi 〝SUCTION SUPPORT〞的敘述，何者正確？①按此鍵後，操作者必須選擇給予的氧氣濃度，並維持此濃度 120 秒 ②病人脫離呼吸器後，呼吸器會停止送氣，同時 apnea、minute volume、frequency 的警示功能也停止運作 ③病人抽痰後接回呼吸器，呼吸器會給予的先前選擇的氧氣濃度 60 秒後，再恢復病人原先使用的氧氣濃度 ④病人使用密閉式抽痰系統時也可以使用此功能",
    "o": [
     "僅①②",
     "僅②③",
@@ -448,7 +448,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "病人正在嘗試脫離呼吸器時，當有下列那些徵兆發生，顯示脫離失敗，而需重新接回呼吸器或增加呼吸器輔助的程度？①脈搏數> 120 或< 60 bpm ②吸氣時胸鎖乳突肌（sternocleidomastoid muscles）用力收縮③吐氣時腹肌用力 ④呼吸型態不規則",
+   "q": "病人正在嘗試脫離呼吸器時，當有下列那些徵兆發生，顯示脫離失敗，而需重新接回呼吸器或增加呼吸器輔助的程度？①脈搏數> 120 或< 60 bpm ②吸氣時胸鎖乳突肌（sternocleidomastoid muscles）用力收縮 ③吐氣時腹肌用力 ④呼吸型態不規則",
    "o": [
     "僅①④",
     "僅①②③",
@@ -560,7 +560,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "某呼吸器的壓力啟動（pressure trigger）裝置配置在吐氣端，當病人啟動吸氣有問題時，經評估後發現可能是呼吸器本身所引起，則應檢查呼吸器的那些部位？①吸氣端管路 ②吐氣端管路③吸氣端細菌過濾器 ④吐氣端的隔離裝置（isolation kit） ⑤潮濕器",
+   "q": "某呼吸器的壓力啟動（pressure trigger）裝置配置在吐氣端，當病人啟動吸氣有問題時，經評估後發現可能是呼吸器本身所引起，則應檢查呼吸器的那些部位？①吸氣端管路 ②吐氣端管路 ③吸氣端細菌過濾器 ④吐氣端的隔離裝置（isolation kit） ⑤潮濕器",
    "o": [
     "僅①②",
     "僅②④",
@@ -811,7 +811,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "使用呼吸器病人的 pressure-time 波型由左圖變為右圖時，其可能的原因是病人發生了那些變化？ ①肺順應性變差②氣道阻力增加 ③肺順應性改善 ④氣道阻力降低",
+   "q": "使用呼吸器病人的 pressure-time 波型由左圖變為右圖時，其可能的原因是病人發生了那些變化？ ①肺順應性變差 ②氣道阻力增加 ③肺順應性改善 ④氣道阻力降低",
    "o": [
     "僅②③",
     "僅①④",

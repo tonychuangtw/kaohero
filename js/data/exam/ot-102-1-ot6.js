@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下圖為拇指固定副木（thumb spica splint），下列那些症狀適合穿戴此副木？①正中神經損傷 ②大拇指扭傷 ③媽媽手（De Quervain's tendinitis）④尺神經損傷",
+   "q": "下圖為拇指固定副木（thumb spica splint），下列那些症狀適合穿戴此副木？①正中神經損傷 ②大拇指扭傷 ③媽媽手（De Quervain's tendinitis） ④尺神經損傷",
    "o": [
     "①③④",
     "①②④",

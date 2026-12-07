@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "治療思覺失調症（schizophrenia）的第一代抗精神病藥物容易造成的相關副作用，包括下列那幾項？①遲發性運動功能障礙（tardive dyskinesia） ②口乾 ③急性肌張力障礙反應（acute dystonic reactions）④史帝文森症候群（Stevens-Johnson's syndrome）",
+   "q": "治療思覺失調症（schizophrenia）的第一代抗精神病藥物容易造成的相關副作用，包括下列那幾項？①遲發性運動功能障礙（tardive dyskinesia） ②口乾 ③急性肌張力障礙反應（acute dystonic reactions） ④史帝文森症候群（Stevens-Johnson's syndrome）",
    "o": [
     "②③④",
     "①②③",
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "職能治療師訓練個案日常生活技巧，下列那些為主要策略？①動機策略 ②應用於真實生活 ③重複練習④針對表現提供回饋 ⑤評估知識及技巧獲得 ⑥環境及個人需求配對 ⑦干擾行為修正 ⑧錯誤認知重建",
+   "q": "職能治療師訓練個案日常生活技巧，下列那些為主要策略？①動機策略 ②應用於真實生活 ③重複練習 ④針對表現提供回饋 ⑤評估知識及技巧獲得 ⑥環境及個人需求配對 ⑦干擾行為修正 ⑧錯誤認知重建",
    "o": [
     "①③⑥⑦⑧",
     "②④⑤⑥⑦",

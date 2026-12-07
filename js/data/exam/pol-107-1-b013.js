@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b013'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "對於乾燥紙張上潛伏指紋之顯現，使用如下化學方法之先後順序應為？①碘燻法（iodine fuming）②DFO（1,8-diaza-9-fluorenone）法 ③寧海德林（ninhydrin）法 ④PD（physical developer）法",
+   "q": "對於乾燥紙張上潛伏指紋之顯現，使用如下化學方法之先後順序應為？①碘燻法（iodine fuming） ②DFO（1,8-diaza-9-fluorenone）法 ③寧海德林（ninhydrin）法 ④PD（physical developer）法",
    "o": [
     "",
     "",
@@ -141,7 +141,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b013'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列那幾項潛伏指紋顯現試劑是應用於潛伏指紋中之胺基酸反應，顯現出來的產物不但具有顏色同時亦具有螢光性，經照射特定波長後即可發出另一種顏色的螢光？ ①寧海德林試劑（ninhydrin）②1,2-茚二酮（1,2-indanedione） ③1,8-二氮雜-9-芴酮（1,8-diaza-9-fluorenone; DFO） ④NBD-chloride（4-chloro-7-nitrobenzofurazan）",
+   "q": "下列那幾項潛伏指紋顯現試劑是應用於潛伏指紋中之胺基酸反應，顯現出來的產物不但具有顏色同時亦具有螢光性，經照射特定波長後即可發出另一種顏色的螢光？ ①寧海德林試劑（ninhydrin） ②1,2-茚二酮（1,2-indanedione） ③1,8-二氮雜-9-芴酮（1,8-diaza-9-fluorenone; DFO） ④NBD-chloride（4-chloro-7-nitrobenzofurazan）",
    "o": [
     "",
     "",

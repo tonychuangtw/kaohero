@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列那些因子會導致DLCO（diffusion capacity）下降？①運動 ②成人年齡增加 ③肺容積變大 ④貧血⑤氣喘",
+   "q": "下列那些因子會導致DLCO（diffusion capacity）下降？①運動 ②成人年齡增加 ③肺容積變大 ④貧血 ⑤氣喘",
    "o": [
     "僅②④",
     "僅①④",

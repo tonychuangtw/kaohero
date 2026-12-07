@@ -366,7 +366,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列那些因素比較可能造成傳導型聽力損失（conductive hearing loss）？①德國麻疹（maternal rubella）②外耳道閉鎖症（atresia） ③腦膜炎（meningitis） ④耳硬化症（otosclerosis） ⑤美尼爾氏症（Ménière’s disease） ⑥中耳炎（otitis media）",
+   "q": "下列那些因素比較可能造成傳導型聽力損失（conductive hearing loss）？①德國麻疹（maternal rubella） ②外耳道閉鎖症（atresia） ③腦膜炎（meningitis） ④耳硬化症（otosclerosis） ⑤美尼爾氏症（Ménière’s disease） ⑥中耳炎（otitis media）",
    "o": [
     "①②③",
     "④⑤⑥",

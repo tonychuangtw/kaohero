@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "關於提示階層治療法（cueing hierarchies）的治療技巧，下列敘述何者錯誤？①提示階層可因個案而異②提示階層循序漸進，不可任意更動 ③可用反義詞作為誘發的刺激 ④根據 Goodglass（1978）的研究，首音的提示對渥尼克失語症（Wernicke's aphasia）的效果優於布洛卡失語症（Broca's aphasia）",
+   "q": "關於提示階層治療法（cueing hierarchies）的治療技巧，下列敘述何者錯誤？①提示階層可因個案而異 ②提示階層循序漸進，不可任意更動 ③可用反義詞作為誘發的刺激 ④根據 Goodglass（1978）的研究，首音的提示對渥尼克失語症（Wernicke's aphasia）的效果優於布洛卡失語症（Broca's aphasia）",
    "o": [
     "①③",
     "②④",

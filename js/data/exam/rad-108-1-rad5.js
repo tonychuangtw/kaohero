@@ -324,7 +324,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列那些劑量參數特別設計用來計算介質中的散射劑量？①散射假體比（SPR） ②散射最大比（SMR）③散射空氣比（SAR） ④組織假體比（TPR）",
+   "q": "下列那些劑量參數特別設計用來計算介質中的散射劑量？①散射假體比（SPR） ②散射最大比（SMR） ③散射空氣比（SAR） ④組織假體比（TPR）",
    "o": [
     "僅①③",
     "僅②④",
@@ -548,7 +548,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "低劑量率組織插種近接治療（low dose-rate interstitial brachytherapy）可用的同位素有下列那些？①¹⁹⁸Au②¹³⁷Cs ③¹⁹²Ir ④¹²⁵I",
+   "q": "低劑量率組織插種近接治療（low dose-rate interstitial brachytherapy）可用的同位素有下列那些？①¹⁹⁸Au ②¹³⁷Cs ③¹⁹²Ir ④¹²⁵I",
    "o": [
     "僅①③",
     "僅①②④",

@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示，當個案要伸手去拿取架上的書時，肩胛骨會產生那些動作？①elevation ②upward rotation③retraction",
+   "q": "如圖所示，當個案要伸手去拿取架上的書時，肩胛骨會產生那些動作？①elevation ②upward rotation ③retraction",
    "o": [
     "①②③",
     "僅①②",

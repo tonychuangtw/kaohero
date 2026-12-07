@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "對骨骼肌而言，下列構造依其最大直徑從大至小排列，其順序應為何？①肌纖維（muscle fiber） ②肌絲（myofilament）③肌束（fascicle） ④肱三頭肌（triceps brachii）",
+   "q": "對骨骼肌而言，下列構造依其最大直徑從大至小排列，其順序應為何？①肌纖維（muscle fiber） ②肌絲（myofilament） ③肌束（fascicle） ④肱三頭肌（triceps brachii）",
    "o": [
     "①③②④",
     "③④①②",

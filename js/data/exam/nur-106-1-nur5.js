@@ -88,7 +88,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "臨床上發現病人有問題行為而需進行行為治療時，護理師在評估病人的問題行為時，應主要觀察的內容，下列何項正確？①在何種情況下（行為前情境）②病人出現何種行為 ③家人的感受 ④行為之後產生什麼結果",
+   "q": "臨床上發現病人有問題行為而需進行行為治療時，護理師在評估病人的問題行為時，應主要觀察的內容，下列何項正確？①在何種情況下（行為前情境） ②病人出現何種行為 ③家人的感受 ④行為之後產生什麼結果",
    "o": [
     "①②③",
     "①②④",
@@ -156,7 +156,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "用鋰鹽的病人，若服用以下那類藥物會引起鋰鹽在血液的濃度增加之危險，下列何項正確？①血清素及甲基腎上腺回收抑制劑（serotonin and norepinephrine reuptake inhibitor, SNRI，如 venlafaxine）②血管收縮素轉換酵素抑制劑（angiotension-coverting enzyme inhibitor, ACE-inhibitor，如抗高血壓藥，captopril） ③非類固醇抗發炎劑（non-steroid anti-inflammatory drug, NSAID，如 ibuprofen）④利尿劑（如 thiazide）",
+   "q": "用鋰鹽的病人，若服用以下那類藥物會引起鋰鹽在血液的濃度增加之危險，下列何項正確？①血清素及甲基腎上腺回收抑制劑（serotonin and norepinephrine reuptake inhibitor, SNRI，如 venlafaxine） ②血管收縮素轉換酵素抑制劑（angiotension-coverting enzyme inhibitor, ACE-inhibitor，如抗高血壓藥，captopril） ③非類固醇抗發炎劑（non-steroid anti-inflammatory drug, NSAID，如 ibuprofen） ④利尿劑（如 thiazide）",
    "o": [
     "①②③",
     "①②④",
@@ -183,7 +183,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "有關選擇性血清素回收抑制劑（selective serotonin reuptake inhibitors, SSRIs），如：fluoxetine（Prozac）、sertraline（Zoloft）等藥物之陳述，下列何項正確？①用於治療憂鬱症疾患 ②建議早飯後服用③常見噁心、睡眠障礙等副作用 ④抑制突觸後神經細胞對血清素之回收",
+   "q": "有關選擇性血清素回收抑制劑（selective serotonin reuptake inhibitors, SSRIs），如：fluoxetine（Prozac）、sertraline（Zoloft）等藥物之陳述，下列何項正確？①用於治療憂鬱症疾患 ②建議早飯後服用 ③常見噁心、睡眠障礙等副作用 ④抑制突觸後神經細胞對血清素之回收",
    "o": [
     "①②③",
     "①②④",
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列那些情況可能使高血壓病人血壓突然上升？①體表溫差過大 ②用力排便 ③夜間上廁所④抬腿運動",
+   "q": "下列那些情況可能使高血壓病人血壓突然上升？①體表溫差過大 ②用力排便 ③夜間上廁所 ④抬腿運動",
    "o": [
     "①②",
     "①③",

@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "與下顎神經（mandibular nerve）相關的副交感神經節為何？①顎下神經節（submandibular ganglion） ②翼腭神經節（pterygopalatine ganglion）③睫狀神經節（ciliary ganglion）④耳神經節（otic ganglion）",
+   "q": "與下顎神經（mandibular nerve）相關的副交感神經節為何？①顎下神經節（submandibular ganglion） ②翼腭神經節（pterygopalatine ganglion） ③睫狀神經節（ciliary ganglion） ④耳神經節（otic ganglion）",
    "o": [
     "①②",
     "②④",

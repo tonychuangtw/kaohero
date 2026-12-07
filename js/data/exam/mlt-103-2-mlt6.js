@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列那些為第一級且為優先處理或接種的檢體？①blood ②urine ③brain④cerebrospinal fluid ⑤pericardial fluid ⑥throat swab ⑦catheter tip",
+   "q": "下列那些為第一級且為優先處理或接種的檢體？①blood ②urine ③brain ④cerebrospinal fluid ⑤pericardial fluid ⑥throat swab ⑦catheter tip",
    "o": [
     "①②⑤⑦",
     "②③④⑤",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是細菌對quinolones類抗生素產生抗藥性的可能原因？①DNA gyrase 產生突變②革蘭氏陰性菌胞外膜porin結構改變 ③細菌細胞膜上藥物輸出幫浦（drug efflux pump）表現增加",
+   "q": "下列何者是細菌對quinolones類抗生素產生抗藥性的可能原因？①DNA gyrase 產生突變 ②革蘭氏陰性菌胞外膜porin結構改變 ③細菌細胞膜上藥物輸出幫浦（drug efflux pump）表現增加",
    "o": [
     "僅①②",
     "僅②③",

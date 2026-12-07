@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列可以引起病毒性腦炎的病毒科，何者可由節肢動物媒介？①Togaviridae②Bunyaviridae ③Arenaviridae ④Picornaviridae",
+   "q": "下列可以引起病毒性腦炎的病毒科，何者可由節肢動物媒介？①Togaviridae ②Bunyaviridae ③Arenaviridae ④Picornaviridae",
    "o": [
     "①②",
     "②③",
@@ -422,7 +422,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列那些胞子蟲（sporozoa）藉由攝食生的或未熟肉感染人類？①Entamoeba spp.②Sarcocystis spp. ③Toxoplasma spp. ④Cryptosporidium spp.",
+   "q": "下列那些胞子蟲（sporozoa）藉由攝食生的或未熟肉感染人類？①Entamoeba spp. ②Sarcocystis spp. ③Toxoplasma spp. ④Cryptosporidium spp.",
    "o": [
     "①④",
     "①②",

@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "請依序排列吸入空氣時，從鼻腔進入到肺部的路徑：①primary bronchi ②segmental bronchi ③alveolar duct ④alveoli ⑤trachea ⑥bronchioles ⑦lobar bronchi ⑧terminal bronchioles ⑨alveolar sacs⑩respiratory bronchioles",
+   "q": "請依序排列吸入空氣時，從鼻腔進入到肺部的路徑：①primary bronchi ②segmental bronchi ③alveolar duct ④alveoli ⑤trachea ⑥bronchioles ⑦lobar bronchi ⑧terminal bronchioles ⑨alveolar sacs ⑩respiratory bronchioles",
    "o": [
     "⑤①②⑦⑧⑥⑩③⑨④",
     "⑤①⑦②⑥⑧⑩③⑨④",
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者有心臟內膜層（endocardium）覆蓋？①梳狀肌（pectinate muscle） ②乳頭肌（papillary muscle）③房室瓣（atrioventricular valve） ④腱索（chordae tendineae）",
+   "q": "下列何者有心臟內膜層（endocardium）覆蓋？①梳狀肌（pectinate muscle） ②乳頭肌（papillary muscle） ③房室瓣（atrioventricular valve） ④腱索（chordae tendineae）",
    "o": [
     "僅①②④",
     "僅①③",
@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "心臟病病人作運動壓力測試時，其生理變化相較於正常人，下列敘述何者正確？①肺部通氣／灌流值增加②肺部通氣／灌流值減少 ③較快達到無氧閾值 ④較慢達到無氧閾值",
+   "q": "心臟病病人作運動壓力測試時，其生理變化相較於正常人，下列敘述何者正確？①肺部通氣／灌流值增加 ②肺部通氣／灌流值減少 ③較快達到無氧閾值 ④較慢達到無氧閾值",
    "o": [
     "①③",
     "①④",
@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "慢性腎衰竭時，對心臟可能產生的影響包含下列那些？①血管內容積增加 ②收縮壓上升 ③心包膜積水④貧血之效應 ⑤高血鉀導致心律傳導遲滯",
+   "q": "慢性腎衰竭時，對心臟可能產生的影響包含下列那些？①血管內容積增加 ②收縮壓上升 ③心包膜積水 ④貧血之效應 ⑤高血鉀導致心律傳導遲滯",
    "o": [
     "僅①④⑤",
     "僅①②③",

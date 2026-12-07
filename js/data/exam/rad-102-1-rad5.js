@@ -849,7 +849,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "近接治療射源的強度常用那些方式表示？①absorbed dose ②milligram radium equivalent③apparent activity ④air kerma strength",
+   "q": "近接治療射源的強度常用那些方式表示？①absorbed dose ②milligram radium equivalent ③apparent activity ④air kerma strength",
    "o": [
     "①②③④",
     "僅②③④",

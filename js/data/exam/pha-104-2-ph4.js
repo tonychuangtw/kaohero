@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "以sodium bicarbonate 500 mg、glycerol 3 mL及水，調製成10 mL sodium bicarbonate點耳溶液，最適當之調製順序為何？①稱量500 mg sodium bicarbonate ②加到3 mL glycerol中③量取3 mL水加入 ④量取6 mL水加入 ⑤研磨sodium bicarbonate ⑥攪拌後加水至7 mL⑦加水至10 mL",
+   "q": "以sodium bicarbonate 500 mg、glycerol 3 mL及水，調製成10 mL sodium bicarbonate點耳溶液，最適當之調製順序為何？①稱量500 mg sodium bicarbonate ②加到3 mL glycerol中 ③量取3 mL水加入 ④量取6 mL水加入 ⑤研磨sodium bicarbonate ⑥攪拌後加水至7 mL ⑦加水至10 mL",
    "o": [
     "①⑤②⑦",
     "①⑤③②④",

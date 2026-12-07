@@ -932,7 +932,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "屬於親人類性的皮癬菌，可在人類間互相傳染的黴菌為：①Trichophyton rubrum②Microsporum gypseum ③Epidermophyton floccosum ④Microsporum canis",
+   "q": "屬於親人類性的皮癬菌，可在人類間互相傳染的黴菌為：①Trichophyton rubrum ②Microsporum gypseum ③Epidermophyton floccosum ④Microsporum canis",
    "o": [
     "①③",
     "②④",

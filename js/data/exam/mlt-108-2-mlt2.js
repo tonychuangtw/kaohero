@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者具有erythropoietin receptor？①pluripotent stem cell ②early BFUE ③late BFUE ④CFUE⑤pronormoblasts ⑥reticulocyte",
+   "q": "下列何者具有erythropoietin receptor？①pluripotent stem cell ②early BFUE ③late BFUE ④CFUE ⑤pronormoblasts ⑥reticulocyte",
    "o": [
     "①②③",
     "②③④",

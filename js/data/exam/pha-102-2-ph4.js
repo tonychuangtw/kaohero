@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何種基因之個體變異性，與warfarin使用劑量及療效相關？①VKORC ②p-glycoprotein③CYP 2C9",
+   "q": "下列何種基因之個體變異性，與warfarin使用劑量及療效相關？①VKORC ②p-glycoprotein ③CYP 2C9",
    "o": [
     "僅①②",
     "僅②③",

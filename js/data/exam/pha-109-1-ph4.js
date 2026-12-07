@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可以減少用藥疏失（medication error）？①電子化處方輸入 ②藥品雙人覆核 ③藥品外觀一致化④條碼給藥",
+   "q": "下列何者可以減少用藥疏失（medication error）？①電子化處方輸入 ②藥品雙人覆核 ③藥品外觀一致化 ④條碼給藥",
    "o": [
     "①②③",
     "①②④",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何者之藥品總血中濃度須依據血中albumin濃度校正數值？①phenytoin ②carbamazepine ③lithium④vancomycin",
+   "q": "下列何者之藥品總血中濃度須依據血中albumin濃度校正數值？①phenytoin ②carbamazepine ③lithium ④vancomycin",
    "o": [
     "僅①",
     "僅②",

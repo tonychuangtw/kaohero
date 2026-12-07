@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['opt-109-1-opt5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "對比敏感度較低的低視力者，藉由下列何者得以改善？①眩光的控制 ②視物的對比度 ③照明程度④望遠鏡",
+   "q": "對比敏感度較低的低視力者，藉由下列何者得以改善？①眩光的控制 ②視物的對比度 ③照明程度 ④望遠鏡",
    "o": [
     "①②③",
     "①②④",
@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['opt-109-1-opt5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列那些原因會同時造成雙眼複視（binocular diplopia）與眼窩突出（exophthalmos）？①病毒性視神經炎②重症肌無力（myasthenia gravis） ③眼窩尖端症候群（orbital apex syndrome） ④上眶裂症候群（superior orbital fissure syndrome） ⑤甲狀腺相關眼疾（thyroid associated orbitopathy） ⑥頸動脈-海綿竇瘻管（carotid-cavernous fistula）",
+   "q": "下列那些原因會同時造成雙眼複視（binocular diplopia）與眼窩突出（exophthalmos）？①病毒性視神經炎 ②重症肌無力（myasthenia gravis） ③眼窩尖端症候群（orbital apex syndrome） ④上眶裂症候群（superior orbital fissure syndrome） ⑤甲狀腺相關眼疾（thyroid associated orbitopathy） ⑥頸動脈-海綿竇瘻管（carotid-cavernous fistula）",
    "o": [
     "①③④⑤",
     "③④⑤⑥",

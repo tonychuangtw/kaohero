@@ -295,7 +295,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "正常成年人在室溫下的動脈血氣體分析結果，下列何者錯誤？ ①COHb ＜ 1.5％ ②MetHb ＜ 1.5％③base excess ± 5 mEq/L ④P₅₀ 35 ± 2 mm Hg",
+   "q": "正常成年人在室溫下的動脈血氣體分析結果，下列何者錯誤？ ①COHb ＜ 1.5％ ②MetHb ＜ 1.5％ ③base excess ± 5 mEq/L ④P₅₀ 35 ± 2 mm Hg",
    "o": [
     "僅①③",
     "僅②④",
@@ -838,7 +838,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "臨床上，可用下圖用具（turbine flowmeter），測得何項呼吸數值？ ①maximum expiratory pressure②vital capacity ③minute volume ④peak expiratory flow",
+   "q": "臨床上，可用下圖用具（turbine flowmeter），測得何項呼吸數值？ ①maximum expiratory pressure ②vital capacity ③minute volume ④peak expiratory flow",
    "o": [
     "僅①②",
     "僅②③",

@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "全身紅斑性狼瘡（SLE）病人體內免疫複合體沉積，引起發炎反應。下列何種因子參與此發炎反應？①IL-3②IL-33 ③kinin ④prostaglandin",
+   "q": "全身紅斑性狼瘡（SLE）病人體內免疫複合體沉積，引起發炎反應。下列何種因子參與此發炎反應？①IL-3 ②IL-33 ③kinin ④prostaglandin",
    "o": [
     "①②",
     "②③",

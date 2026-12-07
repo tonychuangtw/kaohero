@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "核醫心肌灌注斷層掃描的影像在處理成極式圖（polar map）時，常將心肌區分為三條主要冠狀動脈的分布區域；請問是以下那三條血管？①left anterior descending artery ②left anterior ascending artery ③right coronary artery ④right circumflex artery ⑤left circumflex artery⑥left coronary artery",
+   "q": "核醫心肌灌注斷層掃描的影像在處理成極式圖（polar map）時，常將心肌區分為三條主要冠狀動脈的分布區域；請問是以下那三條血管？①left anterior descending artery ②left anterior ascending artery ③right coronary artery ④right circumflex artery ⑤left circumflex artery ⑥left coronary artery",
    "o": [
     "①③④",
     "②④⑥",

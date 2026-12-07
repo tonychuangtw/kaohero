@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['opt-109-1-opt3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "受檢者因為弱視的原因，兩眼的最佳矯正視力有明顯的差異。若要進行雙眼平衡檢測來平衡調節力（balance accommodation），下列雙眼平衡方法何者適用？①單眼霧視平衡（monocular fogging, modified Humphriss） ②稜鏡分離模糊平衡（prism-dissociated blur） ③交替遮蓋平衡（alternate occlusion）④稜鏡分離紅綠雙色平衡（prism-dissociated duochrome）",
+   "q": "受檢者因為弱視的原因，兩眼的最佳矯正視力有明顯的差異。若要進行雙眼平衡檢測來平衡調節力（balance accommodation），下列雙眼平衡方法何者適用？①單眼霧視平衡（monocular fogging, modified Humphriss） ②稜鏡分離模糊平衡（prism-dissociated blur） ③交替遮蓋平衡（alternate occlusion） ④稜鏡分離紅綠雙色平衡（prism-dissociated duochrome）",
    "o": [
     "①②",
     "③④",

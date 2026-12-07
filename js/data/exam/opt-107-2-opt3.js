@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['opt-107-2-opt3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "實虛相對調節檢查（positive and negative relative accommodation, PRA and NRA）中，若 NRA 數值高於+2.50 D，則受檢者可能有下列何種情況？①調節遲滯（lag of accommodation） ②調節超前（lead of accommodation）③遠視矯正不足 ④遠視矯正過度 ⑤近視矯正不足 ⑥近視矯正過度",
+   "q": "實虛相對調節檢查（positive and negative relative accommodation, PRA and NRA）中，若 NRA 數值高於+2.50 D，則受檢者可能有下列何種情況？①調節遲滯（lag of accommodation） ②調節超前（lead of accommodation） ③遠視矯正不足 ④遠視矯正過度 ⑤近視矯正不足 ⑥近視矯正過度",
    "o": [
     "僅①④⑤",
     "僅②③⑥",

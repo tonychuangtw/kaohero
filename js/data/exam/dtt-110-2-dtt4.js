@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['dtt-110-2-dtt4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "牙體技術科（系）實習學生，應在下列何類人員指導下從事牙體技術業務，方可免除罰則？①牙體技術生②牙體技術師 ③鑲牙生 ④牙醫師 ⑤齒模製造人員",
+   "q": "牙體技術科（系）實習學生，應在下列何類人員指導下從事牙體技術業務，方可免除罰則？①牙體技術生 ②牙體技術師 ③鑲牙生 ④牙醫師 ⑤齒模製造人員",
    "o": [
     "僅①②④",
     "僅②③④",
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['dtt-110-2-dtt4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列那些消毒液適用於消滅口腔中容易孳生的黃金葡萄球菌（Staphylococcus aureas）？①75%酒精②四級胺化物（quaternary ammonium compounds） ③1%的酚類化合物（Lysol） ④10%的優碘（iodine）⑤5.25%的次氯酸納（NaOCl）",
+   "q": "下列那些消毒液適用於消滅口腔中容易孳生的黃金葡萄球菌（Staphylococcus aureas）？①75%酒精 ②四級胺化物（quaternary ammonium compounds） ③1%的酚類化合物（Lysol） ④10%的優碘（iodine） ⑤5.25%的次氯酸納（NaOCl）",
    "o": [
     "僅①③⑤",
     "僅③④⑤",

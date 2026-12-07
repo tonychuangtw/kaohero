@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列新生兒篩檢項目，那些屬於胺基酸代謝異常？①Cystic fibrosis ②Maple syrup urine disease③Homocystinuria ④Phenylketonuria",
+   "q": "下列新生兒篩檢項目，那些屬於胺基酸代謝異常？①Cystic fibrosis ②Maple syrup urine disease ③Homocystinuria ④Phenylketonuria",
    "o": [
     "①②③",
     "①②④",

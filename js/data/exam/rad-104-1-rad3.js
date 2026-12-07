@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "直線加速器機頭結構內可包含下列那些構件，且其產生電子射束的過程中，射束所須經過的構件及其順序為何？①靶極（target） ②劑量監控游離腔（dose monitoring chamber）③平整濾片（flattening filter） ④第二準直儀（secondary collimator） ⑤散射薄片（scattering foil） ⑥第一準直儀（primary collimator）",
+   "q": "直線加速器機頭結構內可包含下列那些構件，且其產生電子射束的過程中，射束所須經過的構件及其順序為何？①靶極（target） ②劑量監控游離腔（dose monitoring chamber） ③平整濾片（flattening filter） ④第二準直儀（secondary collimator） ⑤散射薄片（scattering foil） ⑥第一準直儀（primary collimator）",
    "o": [
     "①⑥③②",
     "⑥⑤②④",
@@ -862,7 +862,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "醫用直線加速器的治療機頭（treatment head），包含下列那些元件？①X光靶②加速管 ③準直儀 ④游離腔",
+   "q": "醫用直線加速器的治療機頭（treatment head），包含下列那些元件？①X光靶 ②加速管 ③準直儀 ④游離腔",
    "o": [
     "僅②③④",
     "僅①③",

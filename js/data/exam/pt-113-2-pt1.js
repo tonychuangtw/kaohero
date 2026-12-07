@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pt-113-2-pt1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "骨盆後傾動作，可由下列那些肌肉所形成之力偶（force-couple）收縮達成？①腹直肌（rectus abdominis） ②髂腰肌（iliopsoas） ③臀大肌（gluteus maximus） ④豎棘肌（erector spinae）⑤大腿後肌（hamstrings） ⑥縫匠肌（sartorius）",
+   "q": "骨盆後傾動作，可由下列那些肌肉所形成之力偶（force-couple）收縮達成？①腹直肌（rectus abdominis） ②髂腰肌（iliopsoas） ③臀大肌（gluteus maximus） ④豎棘肌（erector spinae） ⑤大腿後肌（hamstrings） ⑥縫匠肌（sartorius）",
    "o": [
     "①③⑤",
     "②④⑥",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['pt-113-2-pt1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "有關脛骨後側疼痛（posterior tibial shin splint）之敘述，下列何者正確？①通常影響到內側腓腸肌②通常影響到脛後肌 ③蹠屈和內翻收縮會造成疼痛 ④伸展踝關節背屈和外翻方向會造成疼痛",
+   "q": "有關脛骨後側疼痛（posterior tibial shin splint）之敘述，下列何者正確？①通常影響到內側腓腸肌 ②通常影響到脛後肌 ③蹠屈和內翻收縮會造成疼痛 ④伸展踝關節背屈和外翻方向會造成疼痛",
    "o": [
     "僅①③",
     "僅②④",

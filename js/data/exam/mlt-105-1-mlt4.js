@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列何種生長因子接受器，目前已作為癌症標靶治療攻擊之目標？①epidermal growth factor receptor（EGFR） ②human epidermal growth factor receptor-2（HER-2）③granulocyte-macrophage colony-stimulating factor receptor（GM-CSF receptor） ④T-cell receptor",
+   "q": "下列何種生長因子接受器，目前已作為癌症標靶治療攻擊之目標？①epidermal growth factor receptor（EGFR） ②human epidermal growth factor receptor-2（HER-2） ③granulocyte-macrophage colony-stimulating factor receptor（GM-CSF receptor） ④T-cell receptor",
    "o": [
     "①②",
     "②③",

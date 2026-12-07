@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent3'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列何種器械適用於複合樹脂填補的凹面（concave surface）完成（finishing）？①flexible discs②finishing strips ③finishing cups ④finishing points",
+   "q": "下列何種器械適用於複合樹脂填補的凹面（concave surface）完成（finishing）？①flexible discs ②finishing strips ③finishing cups ④finishing points",
    "o": [
     "①②",
     "③④",

@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['vet-109-2-vet1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可刺激紅血球生成作用？①interleukin-5 ②granulocyte-macrophage colony-stimulating factor③insulin-like growth factor ④erythropoietin",
+   "q": "下列何者可刺激紅血球生成作用？①interleukin-5 ②granulocyte-macrophage colony-stimulating factor ③insulin-like growth factor ④erythropoietin",
    "o": [
     "①②③",
     "①②④",

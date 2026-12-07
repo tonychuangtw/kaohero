@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列那些關節屬於鞍狀關節（saddle joints）？①大拇指腕掌關節（carpometacarpal joint of the thumb）②大拇指掌指關節（metacarpophalangeal joint of the thumb） ③胸鎖關節（sternoclavicular joint） ④肱尺骨關節（humero-ulnar joint）",
+   "q": "下列那些關節屬於鞍狀關節（saddle joints）？①大拇指腕掌關節（carpometacarpal joint of the thumb） ②大拇指掌指關節（metacarpophalangeal joint of the thumb） ③胸鎖關節（sternoclavicular joint） ④肱尺骨關節（humero-ulnar joint）",
    "o": [
     "僅①③",
     "僅①④",
@@ -849,7 +849,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌肉無力或控制差，最可能造成髕骨過度外移？①髖屈肌 ②髖外展肌 ③股直肌 ④股內側斜肌⑤脛後肌",
+   "q": "下列那些肌肉無力或控制差，最可能造成髕骨過度外移？①髖屈肌 ②髖外展肌 ③股直肌 ④股內側斜肌 ⑤脛後肌",
    "o": [
     "僅①③⑤",
     "僅②④⑤",

@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "關於子宮頸癌 3D brachytherapy，需評估下列何種危急器官及劑量？①輸尿管 D5cc ②股骨（femur） D20cc③直腸 D2cc ④需轉換成 EQD2",
+   "q": "關於子宮頸癌 3D brachytherapy，需評估下列何種危急器官及劑量？①輸尿管 D5cc ②股骨（femur） D20cc ③直腸 D2cc ④需轉換成 EQD2",
    "o": [
     "①②",
     "②④",
@@ -837,7 +837,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "基於空間解析度之考量，下列那二種劑量計最適合用於 SRS 直徑1 cm照野的相對劑量分布測量？①游離腔②膠片 ③TLD ④二極體偵檢器",
+   "q": "基於空間解析度之考量，下列那二種劑量計最適合用於 SRS 直徑1 cm照野的相對劑量分布測量？①游離腔 ②膠片 ③TLD ④二極體偵檢器",
    "o": [
     "②④",
     "③④",

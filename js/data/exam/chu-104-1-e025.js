@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e025'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "依據《中國編目規則》，宗教經典之劃一題名標目依序包括那些細目？①選輯 ②語文 ③譯本名稱④單元題名 ⑤劃一題名",
+   "q": "依據《中國編目規則》，宗教經典之劃一題名標目依序包括那些細目？①選輯 ②語文 ③譯本名稱 ④單元題名 ⑤劃一題名",
    "o": [
     "①②③④⑤",
     "③④⑤②①",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e025'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列那幾項計畫是由 OCLC 所推動的權威紀錄計畫？①VIAF ＿＿＿ ②NACO ③WorldCat Identities Project④CORC",
+   "q": "下列那幾項計畫是由 OCLC 所推動的權威紀錄計畫？①VIAF ＿＿＿ ②NACO ③WorldCat Identities Project ④CORC",
    "o": [
     "①③",
     "①④",

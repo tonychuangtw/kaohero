@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列那些劑量計，可用來測量直線加速器所輸出之光子劑量？①TLD ②輻射變色軟片（radiochromic film）③diodes ④玻璃劑量計",
+   "q": "下列那些劑量計，可用來測量直線加速器所輸出之光子劑量？①TLD ②輻射變色軟片（radiochromic film） ③diodes ④玻璃劑量計",
    "o": [
     "僅①③④",
     "僅②③④",

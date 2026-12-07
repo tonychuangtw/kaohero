@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['opt-107-2-opt5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "常見造成眼瞼下垂與同側瞳孔放大的原因：①缺血性微小血管病變（microvasculopathy） ②血管瘤壓迫③腦出血造成腦幹脫出（uncal herniation） ④偏頭痛",
+   "q": "常見造成眼瞼下垂與同側瞳孔放大的原因：①缺血性微小血管病變（microvasculopathy） ②血管瘤壓迫 ③腦出血造成腦幹脫出（uncal herniation） ④偏頭痛",
    "o": [
     "①②",
     "②③",

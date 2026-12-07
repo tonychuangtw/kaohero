@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "MacConkey agar含那些成分可抑制革蘭氏陽性菌的生長？①crystal violet ②eosin Y ③methylene blue④bile salts",
+   "q": "MacConkey agar含那些成分可抑制革蘭氏陽性菌的生長？①crystal violet ②eosin Y ③methylene blue ④bile salts",
    "o": [
     "①④",
     "②④",

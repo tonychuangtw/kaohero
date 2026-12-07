@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列那些參考架構是根基於學習觀點？①認知障礙（cognitive disability） ②生物力學（biomechanics）③行為主義（behaviorism） ④多情境治療（multicontext treatment） ⑤人類表現生態學（ecology of human performance）",
+   "q": "下列那些參考架構是根基於學習觀點？①認知障礙（cognitive disability） ②生物力學（biomechanics） ③行為主義（behaviorism） ④多情境治療（multicontext treatment） ⑤人類表現生態學（ecology of human performance）",
    "o": [
     "①③④",
     "②③④",

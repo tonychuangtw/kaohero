@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列那些病患，適合給與高濃度氧氣治療？①接受雷射支氣管鏡（laser bronchoscopy）檢查 ②巴拉圭（paraquat）中毒③外傷嚴重出血 ④一氧化碳中毒 ⑤接受bleomycin 治療",
+   "q": "下列那些病患，適合給與高濃度氧氣治療？①接受雷射支氣管鏡（laser bronchoscopy）檢查 ②巴拉圭（paraquat）中毒 ③外傷嚴重出血 ④一氧化碳中毒 ⑤接受bleomycin 治療",
    "o": [
     "僅③④",
     "僅①②④⑤",
@@ -754,7 +754,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何種吸入藥物或溶液可能會引起氣道痙攣？①3％ saline ②distilled water ③isoetharine ④acetylcysteine⑤antibiotic",
+   "q": "下列何種吸入藥物或溶液可能會引起氣道痙攣？①3％ saline ②distilled water ③isoetharine ④acetylcysteine ⑤antibiotic",
    "o": [
     "僅①②④",
     "僅①②③④",
@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何種噴霧設備可以作 metaproterenol 吸入治療？①ultrasonic nebulizer ②small-particle aerosol generator③intrapulmonary percussive ventilation ④aeroneb ⑤breath-acuated nebulizer ⑥hand-bulb atomizer",
+   "q": "下列何種噴霧設備可以作 metaproterenol 吸入治療？①ultrasonic nebulizer ②small-particle aerosol generator ③intrapulmonary percussive ventilation ④aeroneb ⑤breath-acuated nebulizer ⑥hand-bulb atomizer",
    "o": [
     "僅①③④⑤",
     "僅①④⑤⑥",

@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "就牙齒美學而言，上顎前牙的牙齦高度（gingival height）相對關係，下列那些正確？①正中門齒的牙齦高度與側門齒的牙齦高度一致 ②正中門齒的牙齦高度較側門齒的牙齦高度為高③犬齒的牙齦高度與正中門齒的牙齦高度一致 ④犬齒的牙齦高度較正中門齒的牙齦高度為低",
+   "q": "就牙齒美學而言，上顎前牙的牙齦高度（gingival height）相對關係，下列那些正確？①正中門齒的牙齦高度與側門齒的牙齦高度一致 ②正中門齒的牙齦高度較側門齒的牙齦高度為高 ③犬齒的牙齦高度與正中門齒的牙齦高度一致 ④犬齒的牙齦高度較正中門齒的牙齦高度為低",
    "o": [
     "①④",
     "①③",
@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列三種相同直徑矯正圓線：①不銹鋼線（stainless steel） ②M-NiTi（Nitinol）線③TMA（beta-titanium alloy）線，其剛性（stiffness）由大至小排列順序為何？",
+   "q": "下列三種相同直徑矯正圓線：①不銹鋼線（stainless steel） ②M-NiTi（Nitinol）線 ③TMA（beta-titanium alloy）線，其剛性（stiffness）由大至小排列順序為何？",
    "o": [
     "②③①",
     "①②③",

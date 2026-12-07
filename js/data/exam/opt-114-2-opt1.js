@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "角膜的構造可分為五層，其由眼外到內的順序為：①表皮層（epithelial layer） ②鮑曼氏層（Bowman’s layer）③德式密氏膜（Descemet’s membrane） ④內皮細胞層（endothelial layer） ⑤基質層（stromal layer）",
+   "q": "角膜的構造可分為五層，其由眼外到內的順序為：①表皮層（epithelial layer） ②鮑曼氏層（Bowman’s layer） ③德式密氏膜（Descemet’s membrane） ④內皮細胞層（endothelial layer） ⑤基質層（stromal layer）",
    "o": [
     "①②③⑤④",
     "①②⑤③④",
@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt1'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何處為玻璃體與內限膜（internal limiting membrane）最緊密連結的位置？①玻璃體於眼球赤道處②玻璃體與視神經盤交界處 ③玻璃體於格子狀退化處 ④玻璃體與黃斑凹附近 500 μm 範圍",
+   "q": "下列何處為玻璃體與內限膜（internal limiting membrane）最緊密連結的位置？①玻璃體於眼球赤道處 ②玻璃體與視神經盤交界處 ③玻璃體於格子狀退化處 ④玻璃體與黃斑凹附近 500 μm 範圍",
    "o": [
     "①②",
     "③④",
@@ -283,7 +283,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者血管源自於眼動脈血管分支（branches of ophthalmic artery）？①睫狀後短動脈（short posterior ciliary artery） ②睫狀後長動脈（long posterior ciliary artery） ③中心視網膜動脈（central retinal artery）④淚腺動脈（lacrimal artery）",
+   "q": "下列何者血管源自於眼動脈血管分支（branches of ophthalmic artery）？①睫狀後短動脈（short posterior ciliary artery） ②睫狀後長動脈（long posterior ciliary artery） ③中心視網膜動脈（central retinal artery） ④淚腺動脈（lacrimal artery）",
    "o": [
     "僅①",
     "僅①②",
@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是檢測視力（visual acuity）的檢查測試？①Ishihara test ②Snellen chart ③Rayleigh match④Early Treatment of Diabetic Retinopathy Study（ETDRS）chart ⑤Landolt C chart",
+   "q": "下列何者是檢測視力（visual acuity）的檢查測試？①Ishihara test ②Snellen chart ③Rayleigh match ④Early Treatment of Diabetic Retinopathy Study（ETDRS）chart ⑤Landolt C chart",
    "o": [
     "①②⑤",
     "②③⑤",
@@ -576,7 +576,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "有關隱形眼鏡之敘述，下列何者正確？①違法於網路虛擬通路販賣隱形眼鏡者，將面臨新臺幣 3 萬元以上2 百萬元以下罰鍰 ②法規所稱一般隱形眼鏡，是指用於矯正視力的隱形眼鏡 ③隱形眼鏡的製造或輸入，依法應向中央衛生主管機關申請查驗登記並繳納費用，經核准發給食品衛生許可證後，始得製造或輸入④隱形眼鏡應由取得藥商許可執照之醫療器材販賣業者販售 ⑤軟式（親水性）隱形眼鏡屬於第二或第三等級之醫療器材",
+   "q": "有關隱形眼鏡之敘述，下列何者正確？①違法於網路虛擬通路販賣隱形眼鏡者，將面臨新臺幣 3 萬元以上2 百萬元以下罰鍰 ②法規所稱一般隱形眼鏡，是指用於矯正視力的隱形眼鏡 ③隱形眼鏡的製造或輸入，依法應向中央衛生主管機關申請查驗登記並繳納費用，經核准發給食品衛生許可證後，始得製造或輸入 ④隱形眼鏡應由取得藥商許可執照之醫療器材販賣業者販售 ⑤軟式（親水性）隱形眼鏡屬於第二或第三等級之醫療器材",
    "o": [
     "①③",
     "①④⑤",

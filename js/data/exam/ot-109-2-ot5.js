@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列那些測驗常用於評量感覺統合動作運用能力（praxis）？①Bruininks-Oseretsky Test of Motor Proficiency②Movement Assessment Battery for Children ③Sensory Profile ④Peabody Developmental Motor Scales",
+   "q": "下列那些測驗常用於評量感覺統合動作運用能力（praxis）？①Bruininks-Oseretsky Test of Motor Proficiency ②Movement Assessment Battery for Children ③Sensory Profile ④Peabody Developmental Motor Scales",
    "o": [
     "僅①②",
     "僅①④",

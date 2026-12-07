@@ -1001,7 +1001,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "在步態週期中，關於足底筋膜（plantar aponeurosis）會因為絞盤機制（windlass mechanism）而增加張力的原因與影響，何者正確？ ①蹠趾關節（metatarsophalangeal joint）的背屈角度增加，會使足底筋膜張力增加 ②踝關節蹠屈角度增加，會使足底筋膜張力增加 ③足底筋膜張力增加會使足部旋後（supination）增加，並抬高足弓④足底筋膜張力增加會使足部旋前（pronation）增加，並降低足弓",
+   "q": "在步態週期中，關於足底筋膜（plantar aponeurosis）會因為絞盤機制（windlass mechanism）而增加張力的原因與影響，何者正確？ ①蹠趾關節（metatarsophalangeal joint）的背屈角度增加，會使足底筋膜張力增加 ②踝關節蹠屈角度增加，會使足底筋膜張力增加 ③足底筋膜張力增加會使足部旋後（supination）增加，並抬高足弓 ④足底筋膜張力增加會使足部旋前（pronation）增加，並降低足弓",
    "o": [
     "①③",
     "①④",

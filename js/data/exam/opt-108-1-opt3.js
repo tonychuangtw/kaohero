@@ -562,7 +562,7 @@ window.APP_EXAM_PAPERS['opt-108-1-opt3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列何種方法適合測量調節靈巧性？①近聚焦與遠聚焦（focus at near and at far）交替轉換 ②稜鏡基底朝內、外（prism base-in, base-out）交替轉換 ③圓柱鏡（cylindrical lens）順時鐘與逆時鐘交替旋轉④正負鏡片（plus and minus lens）交替轉換",
+   "q": "下列何種方法適合測量調節靈巧性？①近聚焦與遠聚焦（focus at near and at far）交替轉換 ②稜鏡基底朝內、外（prism base-in, base-out）交替轉換 ③圓柱鏡（cylindrical lens）順時鐘與逆時鐘交替旋轉 ④正負鏡片（plus and minus lens）交替轉換",
    "o": [
     "僅①②",
     "僅②③",

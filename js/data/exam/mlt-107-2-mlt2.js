@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為纖維蛋白溶解劑（fibrinolytic agent）？①streptokinase ②staphylokinase ③thrombokinase④thrombin",
+   "q": "下列何者為纖維蛋白溶解劑（fibrinolytic agent）？①streptokinase ②staphylokinase ③thrombokinase ④thrombin",
    "o": [
     "僅①②",
     "僅②③",

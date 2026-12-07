@@ -910,7 +910,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列那些因素會影響遠隔治療所造成的表面劑量（surface dose）？①射束能量 ②照野大小 ③SSD④托盤（tray）到表面的距離",
+   "q": "下列那些因素會影響遠隔治療所造成的表面劑量（surface dose）？①射束能量 ②照野大小 ③SSD ④托盤（tray）到表面的距離",
    "o": [
     "僅②",
     "僅①③④",

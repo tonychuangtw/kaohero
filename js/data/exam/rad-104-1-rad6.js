@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "以下各種核醫心臟相關的造影藥物中，那幾種是用於心肌灌注之用？ ①⁹⁹ᵐTc-sestamibi②⁹⁹ᵐTc-tetrofosmin ③⁹⁹ᵐTc-RBC ④⁸²Rb ⑤ ¹²³I-MIBG",
+   "q": "以下各種核醫心臟相關的造影藥物中，那幾種是用於心肌灌注之用？ ①⁹⁹ᵐTc-sestamibi ②⁹⁹ᵐTc-tetrofosmin ③⁹⁹ᵐTc-RBC ④⁸²Rb ⑤ ¹²³I-MIBG",
    "o": [
     "①②③",
     "③④⑤",

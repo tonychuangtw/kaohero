@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "張小妹被診斷為上呼吸道感染，她可能被感染的部位有那些？① nasal cavity ②oral cavity③pharyngeal cavity ④larynx ⑤trachea ⑥bronchi ⑦lung",
+   "q": "張小妹被診斷為上呼吸道感染，她可能被感染的部位有那些？① nasal cavity ②oral cavity ③pharyngeal cavity ④larynx ⑤trachea ⑥bronchi ⑦lung",
    "o": [
     "③④⑤⑥",
     "僅④⑤⑥",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌肉作用，可將喉部往上往前移動？①莖突舌骨肌（stylohyoid muscle） ②舌骨舌肌（hyoglossus muscle） ③下頷舌骨肌（mylohyoid muscle） ④胸骨甲狀肌（sternothyroid muscle）⑤肩胛舌骨肌（omohyoid muscle） ⑥二腹肌前腹（anterior belly of digastric） ⑦二腹肌後腹（posterior belly of digastric） ⑧胸骨舌骨肌（sternohyoid muscle） ⑨頦舌骨肌（geniohyoid muscle）⑩甲狀舌骨肌（thyrohyoid muscle）",
+   "q": "下列那些肌肉作用，可將喉部往上往前移動？①莖突舌骨肌（stylohyoid muscle） ②舌骨舌肌（hyoglossus muscle） ③下頷舌骨肌（mylohyoid muscle） ④胸骨甲狀肌（sternothyroid muscle） ⑤肩胛舌骨肌（omohyoid muscle） ⑥二腹肌前腹（anterior belly of digastric） ⑦二腹肌後腹（posterior belly of digastric） ⑧胸骨舌骨肌（sternohyoid muscle） ⑨頦舌骨肌（geniohyoid muscle） ⑩甲狀舌骨肌（thyrohyoid muscle）",
    "o": [
     "①④⑥⑧⑩",
     "③⑤⑥⑦⑨",

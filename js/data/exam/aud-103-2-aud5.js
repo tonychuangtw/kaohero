@@ -794,7 +794,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "兒童會將ㄎ音用ㄊ音來替代，下列敘述何者正確？①是一種常見的音韻歷程（phonological processes）②透過聲學檢查可以了解發音錯誤的根本原因 ③為前置型構音（fronting）的現象",
+   "q": "兒童會將ㄎ音用ㄊ音來替代，下列敘述何者正確？①是一種常見的音韻歷程（phonological processes） ②透過聲學檢查可以了解發音錯誤的根本原因 ③為前置型構音（fronting）的現象",
    "o": [
     "僅①②",
     "僅②③",

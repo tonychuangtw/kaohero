@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何種氣喘用藥裝置為乾粉吸入劑型（DPI）？①Accuhaler® ②metered dose inhaler③Nebuhaler® ④Turbohaler®",
+   "q": "下列何種氣喘用藥裝置為乾粉吸入劑型（DPI）？①Accuhaler® ②metered dose inhaler ③Nebuhaler® ④Turbohaler®",
    "o": [
     "僅①②",
     "僅①④",

@@ -949,7 +949,7 @@ window.APP_EXAM_PAPERS['vet-108-2-vet6'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何種傳染病最初源自於亞洲國家？①立百病毒感染症 ②漢他病毒肺症候群 ③日本腦炎 ④口蹄疫⑤ 拉薩熱",
+   "q": "下列何種傳染病最初源自於亞洲國家？①立百病毒感染症 ②漢他病毒肺症候群 ③日本腦炎 ④口蹄疫 ⑤ 拉薩熱",
    "o": [
     "①③",
     "①②",
@@ -1033,7 +1033,7 @@ window.APP_EXAM_PAPERS['vet-108-2-vet6'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何種答案組合，實際上指的是同一種疾病？ ①馬爾他熱（Malta fever） ②土拉倫斯病（Tularemia）③大原病（Ohara's disease） ④恰格氏病（Chagas' disease）",
+   "q": "下列何種答案組合，實際上指的是同一種疾病？ ①馬爾他熱（Malta fever） ②土拉倫斯病（Tularemia） ③大原病（Ohara's disease） ④恰格氏病（Chagas' disease）",
    "o": [
     "①②",
     "②③",

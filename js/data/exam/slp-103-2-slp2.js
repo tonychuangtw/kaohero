@@ -191,7 +191,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為運動不及型吶吃（hypokinetic dysarthria）的言語特徵？①鼻漏氣（nasal emission） ②語音重複（repeated phonemes） ③音量單調（monoloudness） ④不當的沉默（inappropriate silence）⑤語速緩慢（slow rate） ⑥緊困音質（strained-strangled voice quality）",
+   "q": "下列何者為運動不及型吶吃（hypokinetic dysarthria）的言語特徵？①鼻漏氣（nasal emission） ②語音重複（repeated phonemes） ③音量單調（monoloudness） ④不當的沉默（inappropriate silence） ⑤語速緩慢（slow rate） ⑥緊困音質（strained-strangled voice quality）",
    "o": [
     "①⑤⑥",
     "②④⑥",
@@ -630,7 +630,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列那些評估方式可使用於評估右腦傷個案的忽略症（neglect）？①cancellation test ②the Stroop test③the Bells test ④copying and drawing ⑤visual figure-ground test ⑥digit backward test",
+   "q": "下列那些評估方式可使用於評估右腦傷個案的忽略症（neglect）？①cancellation test ②the Stroop test ③the Bells test ④copying and drawing ⑤visual figure-ground test ⑥digit backward test",
    "o": [
     "①③④",
     "①④⑤",
@@ -644,7 +644,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "失語症的治療可分成「以歷程處理為導向（process-oriented treatment」以及「以功能為導向（functional approach」，下列何者屬於以歷程處理為導向的治療方式？①Supported conversation intervention②confrontation naming drills ③Sentence Production Program for Aphasia ④Promoting Aphasics’ Communicative Effectiveness（PACE） ⑤Semantic Feature Analysis Treatment ⑥Conversational coaching①④⑤ ②③⑤ ①④⑥ ②③④",
+   "q": "失語症的治療可分成「以歷程處理為導向（process-oriented treatment」以及「以功能為導向（functional approach」，下列何者屬於以歷程處理為導向的治療方式？①Supported conversation intervention ②confrontation naming drills ③Sentence Production Program for Aphasia ④Promoting Aphasics’ Communicative Effectiveness（PACE） ⑤Semantic Feature Analysis Treatment ⑥Conversational coaching①④⑤ ②③⑤ ①④⑥ ②③④",
    "o": [
     "",
     "",
@@ -758,7 +758,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "治療師以Western Aphasia Battery（WAB）評估一位失語症個案，個案的表現（平均分數）摘要如下：①口語聽理解（auditory comprehension）=10 分；②自發性言語（spontaneous speech）=20 分；③閱讀與書寫（reading and writing）=15 分；④非口語能力（nonverbal skills）=20 分。根據WAB 的評分標準，此個案的「失語症商數」（Aphasia Quotient, AQ）為幾分？",
+   "q": "治療師以Western Aphasia Battery（WAB）評估一位失語症個案，個案的表現（平均分數）摘要如下：①口語聽理解（auditory comprehension）=10 分； ②自發性言語（spontaneous speech）=20 分； ③閱讀與書寫（reading and writing）=15 分； ④非口語能力（nonverbal skills）=20 分。根據WAB 的評分標準，此個案的「失語症商數」（Aphasia Quotient, AQ）為幾分？",
    "o": [
     "25 分",
     "30 分",
@@ -958,7 +958,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "67歲的王老先生在中風後出現以下徵狀：①對口語理解不佳；②說話時有語詞型語誤（verbal paraphasia），也有字面型語誤（literal paraphasia）；③口語表達局限於單詞及刻板式語段（stereotypical utterances），也有詞彙提取的困難；④複述語句困難，構音錯誤和語誤皆多；⑤仿寫文字費力困難，筆畫部件錯誤多。王老先生最可能是以下何種失語症病患？",
+   "q": "67歲的王老先生在中風後出現以下徵狀：①對口語理解不佳； ②說話時有語詞型語誤（verbal paraphasia），也有字面型語誤（literal paraphasia）； ③口語表達局限於單詞及刻板式語段（stereotypical utterances），也有詞彙提取的困難； ④複述語句困難，構音錯誤和語誤皆多； ⑤仿寫文字費力困難，筆畫部件錯誤多。王老先生最可能是以下何種失語症病患？",
    "o": [
     "布洛卡失語症（Broca’s aphasia）",
     "渥尼克失語症（Wernicke’s aphasia）",

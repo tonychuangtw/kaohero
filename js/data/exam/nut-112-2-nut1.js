@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列那些酵素所催化的反應會產生 NADPH？①glyceraldehyde-3-phosphate dehydrogenase②pyruvate dehydrogenase ③glucose-6-phosphate dehydrogenase ④isocitrate dehydrogenase⑤malic enzyme",
+   "q": "下列那些酵素所催化的反應會產生 NADPH？①glyceraldehyde-3-phosphate dehydrogenase ②pyruvate dehydrogenase ③glucose-6-phosphate dehydrogenase ④isocitrate dehydrogenase ⑤malic enzyme",
    "o": [
     "③⑤",
     "①③",

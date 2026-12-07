@@ -317,7 +317,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列催化戊糖磷酸途徑（pentose phosphate pathway）代謝反應酵素中，何者產生 NADP⁺？①葡萄糖 -6-磷酸去氫酶（glucose-6-phosphate dehydrogenase） ②轉酮醇酶（transketolase）③轉醛醇酶（transaldolase） ④ 6-磷酸葡萄糖酸去氫酶（6-phosphogluconate dehydrogenase）",
+   "q": "下列催化戊糖磷酸途徑（pentose phosphate pathway）代謝反應酵素中，何者產生 NADP⁺？①葡萄糖 -6-磷酸去氫酶（glucose-6-phosphate dehydrogenase） ②轉酮醇酶（transketolase） ③轉醛醇酶（transaldolase） ④ 6-磷酸葡萄糖酸去氫酶（6-phosphogluconate dehydrogenase）",
    "o": [
     "①②",
     "①③",

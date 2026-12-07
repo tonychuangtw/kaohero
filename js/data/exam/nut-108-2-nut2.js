@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "維生素 B₃ 以菸鹼醯胺腺嘌呤雙核苷酸磷酸（NADP）型式參與何種代謝過程？①糖解作用②脂肪酸生成 ③脂肪酸 beta-氧化 ④固醇類荷爾蒙生成 ⑤丙酮酸（pyruvate）的氧化去羧化⑥去氧核糖核苷酸生成",
+   "q": "維生素 B₃ 以菸鹼醯胺腺嘌呤雙核苷酸磷酸（NADP）型式參與何種代謝過程？①糖解作用 ②脂肪酸生成 ③脂肪酸 beta-氧化 ④固醇類荷爾蒙生成 ⑤丙酮酸（pyruvate）的氧化去羧化 ⑥去氧核糖核苷酸生成",
    "o": [
     "①③⑤",
     "①④⑤",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Vitamin D 除了參與血鈣恆定調節與骨頭健康外，亦可調節下列那些荷爾蒙之分泌？①Insulin②Renin ③Thyroid hormone ④Adrenaline",
+   "q": "Vitamin D 除了參與血鈣恆定調節與骨頭健康外，亦可調節下列那些荷爾蒙之分泌？①Insulin ②Renin ③Thyroid hormone ④Adrenaline",
    "o": [
     "①②",
     "③④",

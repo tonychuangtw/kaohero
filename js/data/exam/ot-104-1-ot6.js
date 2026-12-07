@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "進行職能治療活動之場所，下列那些元素必須列入考量？①房間大小 ②活動設備 ③光線④視覺因素 ⑤門戶開或關 ⑥噪音情形",
+   "q": "進行職能治療活動之場所，下列那些元素必須列入考量？①房間大小 ②活動設備 ③光線 ④視覺因素 ⑤門戶開或關 ⑥噪音情形",
    "o": [
     "僅②③⑥",
     "僅①②③⑥",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "那一些治療介入方式屬於代償策略？①家屬衛教 ②使用輔具 ③重複練習④環境改造 ⑤改變做事方法",
+   "q": "那一些治療介入方式屬於代償策略？①家屬衛教 ②使用輔具 ③重複練習 ④環境改造 ⑤改變做事方法",
    "o": [
     "①②⑤",
     "②③④",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "目前有關動作學習的研究結果顯示，下列那些練習模式對連續性活動（continuous tasks）的學習效果較佳？①隨機式練習（random practice） ②集中反覆式練習（blocked practice）③變化式練習（variable practice） ④固定式練習（constant practice）",
+   "q": "目前有關動作學習的研究結果顯示，下列那些練習模式對連續性活動（continuous tasks）的學習效果較佳？①隨機式練習（random practice） ②集中反覆式練習（blocked practice） ③變化式練習（variable practice） ④固定式練習（constant practice）",
    "o": [
     "①③",
     "①④",

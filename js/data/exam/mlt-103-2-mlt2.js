@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列關於thrombotic thrombocytopenic purpura（TTP）的敘述，何者正確？①血小板在血管內形成血栓 ②血小板遭受自體抗體破壞③vWF合成減少 ④病人出現超巨大的vWF聚合體",
+   "q": "下列關於thrombotic thrombocytopenic purpura（TTP）的敘述，何者正確？①血小板在血管內形成血栓 ②血小板遭受自體抗體破壞 ③vWF合成減少 ④病人出現超巨大的vWF聚合體",
    "o": [
     "①②",
     "①④",

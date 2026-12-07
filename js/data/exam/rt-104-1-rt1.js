@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "左冠狀動脈的分枝包含下列何者？①前室間動脈分枝（anterior interventricular branch）②邊緣枝（marginal branch） ③迴旋動脈分枝（circumflex branch） ④竇房結分枝（sinoatrial nodal branch）",
+   "q": "左冠狀動脈的分枝包含下列何者？①前室間動脈分枝（anterior interventricular branch） ②邊緣枝（marginal branch） ③迴旋動脈分枝（circumflex branch） ④竇房結分枝（sinoatrial nodal branch）",
    "o": [
     "僅①②",
     "僅②③",
@@ -353,7 +353,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "呼吸的時間常數（time constant）由下列那些參數所組成？①肺順應性（lung compliance）②呼吸道阻力（airway resistance） ③全肺量（total lung capacity） ④功能肺餘量（functional residual capacity）",
+   "q": "呼吸的時間常數（time constant）由下列那些參數所組成？①肺順應性（lung compliance） ②呼吸道阻力（airway resistance） ③全肺量（total lung capacity） ④功能肺餘量（functional residual capacity）",
    "o": [
     "①②③④",
     "僅①③④",
@@ -507,7 +507,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "根據Henry's law及Graham's law所述，二氧化碳及氧在肺泡微血管膜的擴散能力受氣體分子量及溶解度影響，下列何者正確？①氣體溶解度CO₂：O₂＝24.3：1 ②分子量CO₂較O₂高③CO₂擴散力為O₂的 1/20 ④肺泡、微血管膜受損時，O₂較CO₂的擴散力先受影響",
+   "q": "根據Henry's law及Graham's law所述，二氧化碳及氧在肺泡微血管膜的擴散能力受氣體分子量及溶解度影響，下列何者正確？①氣體溶解度CO₂：O₂＝24.3：1 ②分子量CO₂較O₂高 ③CO₂擴散力為O₂的 1/20 ④肺泡、微血管膜受損時，O₂較CO₂的擴散力先受影響",
    "o": [
     "僅①②",
     "僅①②③",

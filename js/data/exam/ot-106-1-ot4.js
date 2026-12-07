@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "有關人類職能模式關於動機的理論基礎，下列敘述何者正確？①White學者定義效能動機（effectance motivation）為個人欲透過經驗而勝任任務的意願 ②McClellan定義影響功能和人格發展的因素有動機（motive）、基模（schema）與認知③McClellan 定義動機分為增進（approach）動機和逃避（avoidance）兩種",
+   "q": "有關人類職能模式關於動機的理論基礎，下列敘述何者正確？①White學者定義效能動機（effectance motivation）為個人欲透過經驗而勝任任務的意願 ②McClellan定義影響功能和人格發展的因素有動機（motive）、基模（schema）與認知 ③McClellan 定義動機分為增進（approach）動機和逃避（avoidance）兩種",
    "o": [
     "僅①②",
     "僅②③",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "摩西（Mosey）提出的六種適應技巧，依個體發展正確的次序為：①知覺動作（perceptual motor） ②認知（cognitive）③自我認同（self-identity） ④性別認同（sexual identity） ⑤雙人互動（dyadic interaction） ⑥團體互動（group interaction）",
+   "q": "摩西（Mosey）提出的六種適應技巧，依個體發展正確的次序為：①知覺動作（perceptual motor） ②認知（cognitive） ③自我認同（self-identity） ④性別認同（sexual identity） ⑤雙人互動（dyadic interaction） ⑥團體互動（group interaction）",
    "o": [
     "①②③④⑤⑥",
     "①②⑤⑥③④",

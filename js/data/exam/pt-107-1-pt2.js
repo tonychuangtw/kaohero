@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "根據路德（Rood）的理論，動作控制訓練由易至難的順序為何？①穩定（stability） ②活動（mobility）③穩定的活動（mobility on stability） ④技巧（skill）",
+   "q": "根據路德（Rood）的理論，動作控制訓練由易至難的順序為何？①穩定（stability） ②活動（mobility） ③穩定的活動（mobility on stability） ④技巧（skill）",
    "o": [
     "②①③④",
     "②③①④",
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "我國衛生事業發展的順序，下列何者正確？①每個縣市設立一個省立醫院 ②制定醫療法 ③實施全民健保④縣市設立衛生局",
+   "q": "我國衛生事業發展的順序，下列何者正確？①每個縣市設立一個省立醫院 ②制定醫療法 ③實施全民健保 ④縣市設立衛生局",
    "o": [
     "①②④③",
     "④①②③",

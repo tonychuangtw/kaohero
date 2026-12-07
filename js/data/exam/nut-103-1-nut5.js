@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列四種蛋白質的半衰期長度，由短至長的順序為何？①前白蛋白（prealbumin） ②白蛋白（albumin）③運鐵蛋白（transferrin） ④視網醇結合蛋白（retinol-binding protein）",
+   "q": "下列四種蛋白質的半衰期長度，由短至長的順序為何？①前白蛋白（prealbumin） ②白蛋白（albumin） ③運鐵蛋白（transferrin） ④視網醇結合蛋白（retinol-binding protein）",
    "o": [
     "③④②①",
     "④③②①",

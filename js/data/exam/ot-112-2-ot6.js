@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項動作測驗只評估到個案「身體功能」層級之能力？①Modified Ashworth Scale ②Reflex Testing③Purdue Pegboard Test",
+   "q": "下列那一項動作測驗只評估到個案「身體功能」層級之能力？①Modified Ashworth Scale ②Reflex Testing ③Purdue Pegboard Test",
    "o": [
     "僅①②",
     "僅①③",

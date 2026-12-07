@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "有關我國「安寧緩和醫療條例」之敘述，下列何者正確？①民國89年6月7日制定，共15條②民國91年12月11日第一次修訂 ③修訂後之條例，讓醫師得以依法尊重臨終病人，終止或撤除呼吸器 ④不施行心肺復甦術時，應由二位醫師確認為末期病人後簽署意願書",
+   "q": "有關我國「安寧緩和醫療條例」之敘述，下列何者正確？①民國89年6月7日制定，共15條 ②民國91年12月11日第一次修訂 ③修訂後之條例，讓醫師得以依法尊重臨終病人，終止或撤除呼吸器 ④不施行心肺復甦術時，應由二位醫師確認為末期病人後簽署意願書",
    "o": [
     "僅①④",
     "僅①②④",
@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列有關腦死（brain death）判定的敘述，何者正確？①腦死判定準則於民國 93 年8月9日發布 ②執行醫院須設有加護病房、具診斷結構性腦病變儀器、人工呼吸器及測定血液氣體等設備 ③病人已深度昏迷（昏迷指數 ≦ 5），昏迷原因已確定，且須依賴呼吸器維持呼吸④病人係遭受無法復原之腦部結構損壞",
+   "q": "下列有關腦死（brain death）判定的敘述，何者正確？①腦死判定準則於民國 93 年8月9日發布 ②執行醫院須設有加護病房、具診斷結構性腦病變儀器、人工呼吸器及測定血液氣體等設備 ③病人已深度昏迷（昏迷指數 ≦ 5），昏迷原因已確定，且須依賴呼吸器維持呼吸 ④病人係遭受無法復原之腦部結構損壞",
    "o": [
     "僅①②③",
     "僅①③④",
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "根據 E. H. Spaulding，下列醫療用品何者為導致 semicritical 院內感染之風險？①aerosol face mask ②ventilator ③endotracheal tube ④Foley's catheter ⑤ECMO device⑥intravenous catheter",
+   "q": "根據 E. H. Spaulding，下列醫療用品何者為導致 semicritical 院內感染之風險？①aerosol face mask ②ventilator ③endotracheal tube ④Foley's catheter ⑤ECMO device ⑥intravenous catheter",
    "o": [
     "僅①③④",
     "僅③④",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "病人使用 venturi mask，在提供充分的氣流量下，那些因素會影響吸入的氧濃度？①氧氣流量②病人之潮氣容積 ③病人的呼吸次數④面罩是否有戴緊",
+   "q": "病人使用 venturi mask，在提供充分的氣流量下，那些因素會影響吸入的氧濃度？①氧氣流量 ②病人之潮氣容積 ③病人的呼吸次數 ④面罩是否有戴緊",
    "o": [
     "僅①④",
     "僅④",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "吸入氣體達 100％ body humidity 時，氣體狀況下列何者正確？①47 mg/L absolute humidity②80％ relative humidity ③44 mg/L absolute humidity ④47 mm Hg vapor pressure⑤100％ relative humidity",
+   "q": "吸入氣體達 100％ body humidity 時，氣體狀況下列何者正確？①47 mg/L absolute humidity ②80％ relative humidity ③44 mg/L absolute humidity ④47 mm Hg vapor pressure ⑤100％ relative humidity",
    "o": [
     "僅③④",
     "僅①②④",

@@ -916,7 +916,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可以抑制血管新生？①interleukin-2 ②bevacizumab ③bendamustine ④sorafenib ⑤exemestane⑥lenalidomide",
+   "q": "下列何者可以抑制血管新生？①interleukin-2 ②bevacizumab ③bendamustine ④sorafenib ⑤exemestane ⑥lenalidomide",
    "o": [
     "①②③",
     "④⑤⑥",

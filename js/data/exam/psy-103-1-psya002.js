@@ -71,7 +71,7 @@ window.APP_EXAM_PAPERS['psy-103-1-psya002'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "以偏離社會常模定義偏差行為的缺點為何？①如何選擇切截點（cut point） ②文化的相對性（cultural relativity）③主觀認定成分占多數 ④忽略個人感受",
+   "q": "以偏離社會常模定義偏差行為的缺點為何？①如何選擇切截點（cut point） ②文化的相對性（cultural relativity） ③主觀認定成分占多數 ④忽略個人感受",
    "o": [
     "①②",
     "③④",

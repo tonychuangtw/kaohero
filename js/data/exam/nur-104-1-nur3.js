@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['nur-104-1-nur3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "有關阿茲海默氏症（Alzheimer’s Disease）的臨床表徵，下列何者正確？①記憶力減退 ②人格改變③日落眼 ④小碎步",
+   "q": "有關阿茲海默氏症（Alzheimer’s Disease）的臨床表徵，下列何者正確？①記憶力減退 ②人格改變 ③日落眼 ④小碎步",
    "o": [
     "①②",
     "①③",

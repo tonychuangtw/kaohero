@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "以下何者適合以陣列（array）來實作（implement）？①佇列（queue） ②堆疊（stack） ③堆積（heap）④雜湊表配合線性探測法（hashing with linear probing）",
+   "q": "以下何者適合以陣列（array）來實作（implement）？①佇列（queue） ②堆疊（stack） ③堆積（heap） ④雜湊表配合線性探測法（hashing with linear probing）",
    "o": [
     "①②適合；③④不適合",
     "①②④適合；③不適合",

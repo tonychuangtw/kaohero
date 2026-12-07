@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列那些攝影姿勢宜採用呼吸技術，即曝射時緩慢呼吸？①sternum RAO ②scapula AP③humerus transthoracic lateral",
+   "q": "下列那些攝影姿勢宜採用呼吸技術，即曝射時緩慢呼吸？①sternum RAO ②scapula AP ③humerus transthoracic lateral",
    "o": [
     "①②③",
     "僅②③",

@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列那些戒菸藥品必須經醫師處方使用？①bupropion ②nicotine ③nortriptyline④varenicline",
+   "q": "下列那些戒菸藥品必須經醫師處方使用？①bupropion ②nicotine ③nortriptyline ④varenicline",
    "o": [
     "①②④",
     "①③④",

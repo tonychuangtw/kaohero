@@ -451,7 +451,7 @@ window.APP_EXAM_PAPERS['dtt-108-2-dtt3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "遠伸性可撤式局部義齒缺牙區旁的支柱牙鈎靠（rest），應具備下列何種功能？①穩定性（stability）②固持性（retention） ③支持性（support）",
+   "q": "遠伸性可撤式局部義齒缺牙區旁的支柱牙鈎靠（rest），應具備下列何種功能？①穩定性（stability） ②固持性（retention） ③支持性（support）",
    "o": [
     "①②③",
     "僅①②",
@@ -563,7 +563,7 @@ window.APP_EXAM_PAPERS['dtt-108-2-dtt3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "可撤式局部義齒之金屬支架（framework）鑄造完成後，處理之流程依序為：①鑄造復原（casting recovery）②電解磨光（electropolishing） ③去除鑄道（sprue removal） ④粗修磨與造型處理（rough finishing and shaping） ⑤支架貼合處理（fitting the framework）",
+   "q": "可撤式局部義齒之金屬支架（framework）鑄造完成後，處理之流程依序為：①鑄造復原（casting recovery） ②電解磨光（electropolishing） ③去除鑄道（sprue removal） ④粗修磨與造型處理（rough finishing and shaping） ⑤支架貼合處理（fitting the framework）",
    "o": [
     "③①②④⑤",
     "①③④②⑤",

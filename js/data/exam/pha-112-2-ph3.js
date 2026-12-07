@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何種注射劑不可直接使用LAL（Limulus amebocyte lysate）方法測定內毒素？①meperidine HCL②oxacillin sodium ③sulfisoxazole ④vancomycin HCL",
+   "q": "下列何種注射劑不可直接使用LAL（Limulus amebocyte lysate）方法測定內毒素？①meperidine HCL ②oxacillin sodium ③sulfisoxazole ④vancomycin HCL",
    "o": [
     "僅①②",
     "僅③④",

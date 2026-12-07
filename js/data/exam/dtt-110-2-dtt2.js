@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['dtt-110-2-dtt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "關於上釉（glazing）與拋光（polishing）的比較，下列敘述何者正確？①拋光比較容易控制牙冠表面光澤②拋光比較容易減弱牙冠的強度 ③拋光比較會磨損對咬自然牙的牙釉質 ④拋光比較能夠掌握牙齒的美感",
+   "q": "關於上釉（glazing）與拋光（polishing）的比較，下列敘述何者正確？①拋光比較容易控制牙冠表面光澤 ②拋光比較容易減弱牙冠的強度 ③拋光比較會磨損對咬自然牙的牙釉質 ④拋光比較能夠掌握牙齒的美感",
    "o": [
     "僅①④",
     "僅②③",
@@ -690,7 +690,7 @@ window.APP_EXAM_PAPERS['dtt-110-2-dtt2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "以 0.5 mm 厚的薄蓋冠比較，下列材料的光透射率由大至小排列，何者正確？①長石系陶瓷（feldspar）②Procera alumina ③Lava zirconia ④In-ceram alumina",
+   "q": "以 0.5 mm 厚的薄蓋冠比較，下列材料的光透射率由大至小排列，何者正確？①長石系陶瓷（feldspar） ②Procera alumina ③Lava zirconia ④In-ceram alumina",
    "o": [
     "①＞②＞③＞④",
     "①＞②＞④＞③",

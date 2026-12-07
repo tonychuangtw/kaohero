@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "有關抽痰管的設計與功能，下列敘述何者錯誤？①Whistle 型抽痰管有特殊的彎曲設計，方便進入主支氣管②Coudé型抽痰管為直式，且有側孔以減少組織損傷 ③硬式扁桃體抽吸管（rigid tonsillar suction tip）適合用於氣管內管抽痰",
+   "q": "有關抽痰管的設計與功能，下列敘述何者錯誤？①Whistle 型抽痰管有特殊的彎曲設計，方便進入主支氣管 ②Coudé型抽痰管為直式，且有側孔以減少組織損傷 ③硬式扁桃體抽吸管（rigid tonsillar suction tip）適合用於氣管內管抽痰",
    "o": [
     "僅①②",
     "僅②③",

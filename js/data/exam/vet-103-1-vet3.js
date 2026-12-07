@@ -772,7 +772,7 @@ window.APP_EXAM_PAPERS['vet-103-1-vet3'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "針對心肌功能的natriuretic peptides，主要有以下那兩種型態？①ANP ②BNP ③CNP④DNP",
+   "q": "針對心肌功能的natriuretic peptides，主要有以下那兩種型態？①ANP ②BNP ③CNP ④DNP",
    "o": [
     "①②",
     "②③",
@@ -981,7 +981,7 @@ window.APP_EXAM_PAPERS['vet-103-1-vet3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "動物罹患代謝性鹼中毒，未發生代償時，下列那二項實驗室檢查結果會呈激烈上升？①pH②HCO₃⁻ ③PaCO₂ ④HCO₃⁻/H₂CO₃",
+   "q": "動物罹患代謝性鹼中毒，未發生代償時，下列那二項實驗室檢查結果會呈激烈上升？①pH ②HCO₃⁻ ③PaCO₂ ④HCO₃⁻/H₂CO₃",
    "o": [
     "①②",
     "①④",

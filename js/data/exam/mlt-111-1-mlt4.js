@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是表現MHC class II的最主要細胞？①naïve CD4 T細胞 ②B細胞 ③巨噬細胞（macrophages）④naïve CD8 T細胞 ⑤樹突細胞（dendritic cells） ⑥自然殺手細胞（natural killer cells）",
+   "q": "下列何者是表現MHC class II的最主要細胞？①naïve CD4 T細胞 ②B細胞 ③巨噬細胞（macrophages） ④naïve CD8 T細胞 ⑤樹突細胞（dendritic cells） ⑥自然殺手細胞（natural killer cells）",
    "o": [
     "①②⑤",
     "②③⑤",

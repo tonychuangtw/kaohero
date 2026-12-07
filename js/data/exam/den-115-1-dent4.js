@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是造成齒顏面畸形（dentofacial deformity）的可能原因？①遺傳 ②生長過程中的全身性疾病③外傷 ④環境",
+   "q": "下列何者是造成齒顏面畸形（dentofacial deformity）的可能原因？①遺傳 ②生長過程中的全身性疾病 ③外傷 ④環境",
    "o": [
     "僅①④",
     "僅①②③",
@@ -737,7 +737,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列那些藥物可能會誘發氣喘病人的發作？①aspirin ②ibuprofen ③acetaminophen ④corticosteroid⑤theophylline ⑥epinephrine",
+   "q": "下列那些藥物可能會誘發氣喘病人的發作？①aspirin ②ibuprofen ③acetaminophen ④corticosteroid ⑤theophylline ⑥epinephrine",
    "o": [
     "①②③",
     "④⑤⑥",

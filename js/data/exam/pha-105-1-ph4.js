@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph4'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "對於通報的藥品不良反應案件，藥師必須評估那些要項？①causality ②cost-utility③preventability ④severity",
+   "q": "對於通報的藥品不良反應案件，藥師必須評估那些要項？①causality ②cost-utility ③preventability ④severity",
    "o": [
     "①③④",
     "②③④",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph4'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列那些inhalation不適合用於治療急性氣喘發作？①salmeterol ②albuterol ③formoterol④ipratropium bromide",
+   "q": "下列那些inhalation不適合用於治療急性氣喘發作？①salmeterol ②albuterol ③formoterol ④ipratropium bromide",
    "o": [
     "①②",
     "①③",

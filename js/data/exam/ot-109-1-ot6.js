@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "生涯教育包括以下那些學習與發展階段？①生涯覺察（career awareness） ②生涯探索（career exploration）③生涯準備（career preparation） ④生涯整合（career assimilation） ⑤生涯規劃（career planning）",
+   "q": "生涯教育包括以下那些學習與發展階段？①生涯覺察（career awareness） ②生涯探索（career exploration） ③生涯準備（career preparation） ④生涯整合（career assimilation） ⑤生涯規劃（career planning）",
    "o": [
     "①②③④",
     "①③④⑤",

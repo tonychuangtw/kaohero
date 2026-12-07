@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Peabody Development Motor Scales, Second Edition 的評估項目包含下列何種面向的資訊？①身體功能②表現技巧 ③表現型態 ④活動參與",
+   "q": "Peabody Development Motor Scales, Second Edition 的評估項目包含下列何種面向的資訊？①身體功能 ②表現技巧 ③表現型態 ④活動參與",
    "o": [
     "僅①",
     "僅①②",

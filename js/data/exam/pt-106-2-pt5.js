@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為造成胸廓出口症候群（thoracic outlet syndrome）的可能成因？①胸大肌過度發達 ②鎖骨骨折③前斜角肌或中斜角肌發炎腫脹",
+   "q": "下列何者為造成胸廓出口症候群（thoracic outlet syndrome）的可能成因？①胸大肌過度發達 ②鎖骨骨折 ③前斜角肌或中斜角肌發炎腫脹",
    "o": [
     "僅①②",
     "僅①③",
@@ -696,7 +696,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "有關神經損傷與相關特徵或測試之配對組合，下列那些正確？①正中神經－猿猴手（ape hand） ②橈神經－江川徵象（Egawa sign） ③橈神經－爪型手（claw hand） ④正中神經－法倫測試（Phalen's test）⑤尺神經－佛羅蒙特徵象（Froment's sign）",
+   "q": "有關神經損傷與相關特徵或測試之配對組合，下列那些正確？①正中神經－猿猴手（ape hand） ②橈神經－江川徵象（Egawa sign） ③橈神經－爪型手（claw hand） ④正中神經－法倫測試（Phalen's test） ⑤尺神經－佛羅蒙特徵象（Froment's sign）",
    "o": [
     "僅①③④",
     "僅②③⑤",
@@ -724,7 +724,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "梨狀肌等髖外轉短肌群緊繃，容易伴隨下列那些問題？①平背姿勢 ②搖擺背姿勢（sway back posture）③坐骨神經夾擠 ④閉孔神經（obturator nerve）夾擠 ⑤股骨髖臼夾擠症候群（femoroacetabular impingement syndrome） ⑥股骨前滑症候群（femoral anterior glide syndrome）",
+   "q": "梨狀肌等髖外轉短肌群緊繃，容易伴隨下列那些問題？①平背姿勢 ②搖擺背姿勢（sway back posture） ③坐骨神經夾擠 ④閉孔神經（obturator nerve）夾擠 ⑤股骨髖臼夾擠症候群（femoroacetabular impingement syndrome） ⑥股骨前滑症候群（femoral anterior glide syndrome）",
    "o": [
     "僅①③⑤",
     "僅③④⑥",

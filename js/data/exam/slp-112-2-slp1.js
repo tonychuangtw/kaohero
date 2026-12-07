@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['slp-112-2-slp1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下圖為喉部冠狀切面圖，請排列出 A～F 依序為何構造？①咽室（laryngeal ventricle） ②前庭（vestibule） ③杓會厭襞（aryepiglottic fold） ④聲帶（vocal fold） ⑤聲門下腔（subglottal region）⑥假聲帶（ventricular fold）",
+   "q": "下圖為喉部冠狀切面圖，請排列出 A～F 依序為何構造？①咽室（laryngeal ventricle） ②前庭（vestibule） ③杓會厭襞（aryepiglottic fold） ④聲帶（vocal fold） ⑤聲門下腔（subglottal region） ⑥假聲帶（ventricular fold）",
    "o": [
     "③①⑥④②⑤",
     "②①③⑥④⑤",

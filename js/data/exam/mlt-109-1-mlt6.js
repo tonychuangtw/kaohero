@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列那些抗生素會和細菌之50S核糖體次單元結合，造成蛋白質的合成無法啟動？①clindamycin②erythromycin ③chloramphenicol ④tetracycline",
+   "q": "下列那些抗生素會和細菌之50S核糖體次單元結合，造成蛋白質的合成無法啟動？①clindamycin ②erythromycin ③chloramphenicol ④tetracycline",
    "o": [
     "①②③",
     "②③④",

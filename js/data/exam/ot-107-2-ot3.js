@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "PNF理論認為整體動作模式（total pattern）的發展順序為何？①bilateral asymmetrical ②ipsilateral③contralateral ④bilateral symmetrical",
+   "q": "PNF理論認為整體動作模式（total pattern）的發展順序為何？①bilateral asymmetrical ②ipsilateral ③contralateral ④bilateral symmetrical",
    "o": [
     "①②③④",
     "④①②③",
@@ -846,7 +846,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是格巴二氏症候群（Guillain-Barré syndrome）急性期個案之職能治療重點？①動態副木的製作②被動關節活動 ③阻力性肌力訓練活動 ④姿勢擺位的教導",
+   "q": "下列那些是格巴二氏症候群（Guillain-Barré syndrome）急性期個案之職能治療重點？①動態副木的製作 ②被動關節活動 ③阻力性肌力訓練活動 ④姿勢擺位的教導",
    "o": [
     "①②",
     "②④",

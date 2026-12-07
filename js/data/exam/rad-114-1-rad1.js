@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列血液流動的路徑何者正確？①left atrium ②capillaries ③right atrium ④venules ⑤arteries⑥vena cava",
+   "q": "下列血液流動的路徑何者正確？①left atrium ②capillaries ③right atrium ④venules ⑤arteries ⑥vena cava",
    "o": [
     "④⑥③①⑤②",
     "⑥①③⑤②④",

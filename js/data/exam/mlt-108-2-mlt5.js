@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "相同大小DNA分子在洋菜膠電泳中的移動速率，由快到慢依序為何？①Circular DNA ②Supercoiled DNA③Linear DNA",
+   "q": "相同大小DNA分子在洋菜膠電泳中的移動速率，由快到慢依序為何？①Circular DNA ②Supercoiled DNA ③Linear DNA",
    "o": [
     "①②③",
     "③②①",

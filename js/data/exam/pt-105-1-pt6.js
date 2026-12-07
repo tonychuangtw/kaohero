@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "有關叩診（percussion），下列敘述何者正確？①敲擊肋骨可以用來區辨肺實質密度的變化②通常以慣用手的中指進行敲擊 ③有肺葉塌陷時，敲擊聲會出現較大且長的回音 ④叩診橫膈肌位移（excursion）正常約為3-5公分",
+   "q": "有關叩診（percussion），下列敘述何者正確？①敲擊肋骨可以用來區辨肺實質密度的變化 ②通常以慣用手的中指進行敲擊 ③有肺葉塌陷時，敲擊聲會出現較大且長的回音 ④叩診橫膈肌位移（excursion）正常約為3-5公分",
    "o": [
     "僅①③",
     "僅①②④",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述那些疾病會出現限制型肺部功能障礙（restrictive lung dysfunction）？ ①肌萎縮側索硬化症（amyotrophic lateral sclerosis） ②肺氣腫 ③T5完全性脊髓損傷 ④類肉瘤病（Sarcoidosis）⑤肋膜膿胸（pleural empyema）",
+   "q": "下列敘述那些疾病會出現限制型肺部功能障礙（restrictive lung dysfunction）？ ①肌萎縮側索硬化症（amyotrophic lateral sclerosis） ②肺氣腫 ③T5完全性脊髓損傷 ④類肉瘤病（Sarcoidosis） ⑤肋膜膿胸（pleural empyema）",
    "o": [
     "僅②④⑤",
     "僅①③④",
@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "皮亞傑之發展階段論中提到兒童認知發展之階段順序，下列敘述何者正確？ ①形式運思期②感覺動作期 ③具體運思期 ④前運思期",
+   "q": "皮亞傑之發展階段論中提到兒童認知發展之階段順序，下列敘述何者正確？ ①形式運思期 ②感覺動作期 ③具體運思期 ④前運思期",
    "o": [
     "①②④③",
     "②①③④",

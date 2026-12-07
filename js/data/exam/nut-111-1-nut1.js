@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "所謂呼吸鏈偶合氧化磷酸化（coupling oxidative phosphorylation），意指以下那兩個反應伴隨（偶合）發生：①NADH + 1/2 O₂ + H⁺ → H₂O + NAD⁺ ②Pyruvate + NADH + H⁺ → lactate + NAD⁺ ③ADP + Pi + H⁺ → ATP + H₂O④Creatine phosphate + ADP → ATP + creatine",
+   "q": "所謂呼吸鏈偶合氧化磷酸化（coupling oxidative phosphorylation），意指以下那兩個反應伴隨（偶合）發生：①NADH + 1/2 O₂ + H⁺ → H₂O + NAD⁺ ②Pyruvate + NADH + H⁺ → lactate + NAD⁺ ③ADP + Pi + H⁺ → ATP + H₂O ④Creatine phosphate + ADP → ATP + creatine",
    "o": [
     "①③",
     "②③",

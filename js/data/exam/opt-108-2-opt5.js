@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['opt-108-2-opt5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "低視力患者驗光時，下列那些是屬於較理想有效的方式？①綜合驗光儀驗光（phoropter techinique）②插片式驗光（trial lenses technique） ③視網膜檢影鏡法（retinoscopy） ④角膜弧度儀（keratometry）",
+   "q": "低視力患者驗光時，下列那些是屬於較理想有效的方式？①綜合驗光儀驗光（phoropter techinique） ②插片式驗光（trial lenses technique） ③視網膜檢影鏡法（retinoscopy） ④角膜弧度儀（keratometry）",
    "o": [
     "①②③",
     "①②④",
@@ -588,7 +588,7 @@ window.APP_EXAM_PAPERS['opt-108-2-opt5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列那些為視神經系統疾病的最合適檢查項目？①石原氏測試（Ishihara color test） ②視野 ③瞳孔反射④阿姆斯勒方格表 ⑤衛氏四點檢查（Worth 4-dot test）",
+   "q": "下列那些為視神經系統疾病的最合適檢查項目？①石原氏測試（Ishihara color test） ②視野 ③瞳孔反射 ④阿姆斯勒方格表 ⑤衛氏四點檢查（Worth 4-dot test）",
    "o": [
     "①②⑤",
     "①②③",

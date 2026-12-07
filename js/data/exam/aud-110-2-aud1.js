@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "基底膜由下列那兩個結構連結支撐？①Reissner's membrane ②osseous spiral lamina ③stria vascularis④spiral ligament",
+   "q": "基底膜由下列那兩個結構連結支撐？①Reissner's membrane ②osseous spiral lamina ③stria vascularis ④spiral ligament",
    "o": [
     "①②",
     "②③",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "在中樞聽覺神經系統中主要由那些位置負責處理振幅調節（amplitude modulation）？①下丘（inferior colliculus）②耳蝸核（cochlea nucleus） ③上橄欖核複合體（superior olivary complex, SOC） ④聽覺皮質（auditory cortex）",
+   "q": "在中樞聽覺神經系統中主要由那些位置負責處理振幅調節（amplitude modulation）？①下丘（inferior colliculus） ②耳蝸核（cochlea nucleus） ③上橄欖核複合體（superior olivary complex, SOC） ④聽覺皮質（auditory cortex）",
    "o": [
     "①②",
     "②③",
@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是中樞聽覺系統的一部分？①耳蝸核（cochlear nucleus） ②下丘（inferior colliculus）③上橄欖核（superior olive） ④聽覺皮質（auditory cortex） ⑤內側膝狀體（medial geniculate body）",
+   "q": "下列何者是中樞聽覺系統的一部分？①耳蝸核（cochlear nucleus） ②下丘（inferior colliculus） ③上橄欖核（superior olive） ④聽覺皮質（auditory cortex） ⑤內側膝狀體（medial geniculate body）",
    "o": [
     "僅②③⑤",
     "僅②③④⑤",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列有關響度（loudness）的敘述，那一組合最正確？①一般情況下，離聲源的距離越遠，音強（intensity）越小，聲音響度也越低 ②當殘響時間（reverberation time）很長時（例如：1.03 秒），不論離聲源的距離多長，響度基本上是不變的 ③當殘響時間很短時（例如：0.14 秒），離聲源的距離越長，響度越低④殘響時間的測量是計算原音量衰減 40 分貝（dB）所需的時間",
+   "q": "下列有關響度（loudness）的敘述，那一組合最正確？①一般情況下，離聲源的距離越遠，音強（intensity）越小，聲音響度也越低 ②當殘響時間（reverberation time）很長時（例如：1.03 秒），不論離聲源的距離多長，響度基本上是不變的 ③當殘響時間很短時（例如：0.14 秒），離聲源的距離越長，響度越低 ④殘響時間的測量是計算原音量衰減 40 分貝（dB）所需的時間",
    "o": [
     "①②④",
     "①③④",

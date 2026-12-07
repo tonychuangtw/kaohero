@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "小樑網（trabecular meshwork）是由下列何種胚胎層發育而來？ ①間質（mesenchyme） ②中胚層（mesoderm） ③神經嵴（neural crest）④表面外胚層（surface ectoderm）",
+   "q": "小樑網（trabecular meshwork）是由下列何種胚胎層發育而來？ ①間質（mesenchyme） ②中胚層（mesoderm） ③神經嵴（neural crest） ④表面外胚層（surface ectoderm）",
    "o": [
     "僅①",
     "僅①②",

@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "抗癌藥Rituximab（Mabthera）的作用機制為何？①antibody dependent cell-mediated cytotoxicity ②complement mediated lysis of tumor cells ③direct apoptosis of the target cell④inhibition of tyrosine kinase",
+   "q": "抗癌藥Rituximab（Mabthera）的作用機制為何？①antibody dependent cell-mediated cytotoxicity ②complement mediated lysis of tumor cells ③direct apoptosis of the target cell ④inhibition of tyrosine kinase",
    "o": [
     "僅①④",
     "僅②④",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "急性白血病患者出現下列何種染色體之異常，預後較佳？①t(8;21) ②t(9;22) ③deletion 11q23④t(15;17)",
+   "q": "急性白血病患者出現下列何種染色體之異常，預後較佳？①t(8;21) ②t(9;22) ③deletion 11q23 ④t(15;17)",
    "o": [
     "①②",
     "③④",

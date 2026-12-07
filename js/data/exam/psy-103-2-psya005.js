@@ -375,7 +375,7 @@ window.APP_EXAM_PAPERS['psy-103-2-psya005'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "兒童及青少年憂鬱性疾患與那些神經化學物質異常有關？①正腎上腺素（norepinephrine）②血清素（serotonin）③乙醯膽鹼（acetylcholine）④多巴胺（dopamine）",
+   "q": "兒童及青少年憂鬱性疾患與那些神經化學物質異常有關？①正腎上腺素（norepinephrine） ②血清素（serotonin） ③乙醯膽鹼（acetylcholine） ④多巴胺（dopamine）",
    "o": [
     "①③④",
     "②③④",

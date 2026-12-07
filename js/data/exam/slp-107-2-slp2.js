@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "在運動言語障礙的治療中，不同的治療方式有其針對的言語次系統，在下列的配對關係中，何者正確？①breathy onset：resonance ②integral stimulation：articulation ③DAF：prosody ④LSVT：prosody⑤CPAP：resonance ⑥phonetic placement：articulation ⑦relaxation exercise：resonance ⑧palatal lift prosthesis：breathing",
+   "q": "在運動言語障礙的治療中，不同的治療方式有其針對的言語次系統，在下列的配對關係中，何者正確？①breathy onset：resonance ②integral stimulation：articulation ③DAF：prosody ④LSVT：prosody ⑤CPAP：resonance ⑥phonetic placement：articulation ⑦relaxation exercise：resonance ⑧palatal lift prosthesis：breathing",
    "o": [
     "①②③⑥",
     "②③⑤⑥",
@@ -171,7 +171,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是弛緩型吶吃個案可觀察到的言語特徵？① irregular articulatory breakdowns ② hypernasality③irregular AMRs ④diplophonia ⑤voice tremor ⑥breathiness ⑦palilalia",
+   "q": "下列那些是弛緩型吶吃個案可觀察到的言語特徵？① irregular articulatory breakdowns ② hypernasality ③irregular AMRs ④diplophonia ⑤voice tremor ⑥breathiness ⑦palilalia",
    "o": [
     "②⑥⑦",
     "②④⑥",

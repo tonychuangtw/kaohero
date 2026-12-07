@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "藉由下列那些要素可幫忙瞭解職能治療的哲學基礎？①辨證論要素（dialectic component）②形而上要素（metaphysical component） ③認識論要素（epistemology component）④價值論要素（axiology component） ⑤倫理學（ethics）",
+   "q": "藉由下列那些要素可幫忙瞭解職能治療的哲學基礎？①辨證論要素（dialectic component） ②形而上要素（metaphysical component） ③認識論要素（epistemology component） ④價值論要素（axiology component） ⑤倫理學（ethics）",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "有關職能治療在疼痛處理（pain management）之角色，包含下列那幾項？①減低疼痛經驗②強化對疼痛的耐受程度 ③改善功能層次（functional level） ④改善應對策略（coping strategy） ⑤改良評估工具",
+   "q": "有關職能治療在疼痛處理（pain management）之角色，包含下列那幾項？①減低疼痛經驗 ②強化對疼痛的耐受程度 ③改善功能層次（functional level） ④改善應對策略（coping strategy） ⑤改良評估工具",
    "o": [
     "僅①③⑤",
     "僅①②④",

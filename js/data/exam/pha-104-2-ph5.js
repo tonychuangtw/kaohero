@@ -750,7 +750,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列那些成分可用於青春痘的局部治療？①azelaic acid ②tretinoin ③isotretinoin④clindamycin",
+   "q": "下列那些成分可用於青春痘的局部治療？①azelaic acid ②tretinoin ③isotretinoin ④clindamycin",
    "o": [
     "①②④",
     "②③④",

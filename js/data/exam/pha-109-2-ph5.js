@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "李先生48歲，有B型肝炎及痛風；近日檢查出胃潰瘍及幽門螺旋桿菌感染。依序回答下列三題。若醫師處方以proton pump inhibitor為基礎的三合一療法時，宜併用下列何種抗生素？①amoxicillin②ampicillin ③clarithromycin ④clindamycin ⑤erythromycin",
+   "q": "李先生48歲，有B型肝炎及痛風；近日檢查出胃潰瘍及幽門螺旋桿菌感染。依序回答下列三題。若醫師處方以proton pump inhibitor為基礎的三合一療法時，宜併用下列何種抗生素？①amoxicillin ②ampicillin ③clarithromycin ④clindamycin ⑤erythromycin",
    "o": [
     "①④",
     "①③",

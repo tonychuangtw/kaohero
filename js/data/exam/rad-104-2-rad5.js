@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "當光子射束的能量為1.25 MeV以下時，其TAR需由下列何者推算得知？①PTV ②PDD③BSF ④SSD",
+   "q": "當光子射束的能量為1.25 MeV以下時，其TAR需由下列何者推算得知？①PTV ②PDD ③BSF ④SSD",
    "o": [
     "①②④",
     "僅②③",
@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "攝護腺癌近接治療在做治療計畫時，下列那些是必須考慮到的有風險器官？①rectum②urethra ③kidney ④uterus",
+   "q": "攝護腺癌近接治療在做治療計畫時，下列那些是必須考慮到的有風險器官？①rectum ②urethra ③kidney ④uterus",
    "o": [
     "①②",
     "①③",
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "使用Manchester system治療子宮頸癌，共有那些劑量參考點？①point A ②point B③point C ④rectum point ⑤bladder point",
+   "q": "使用Manchester system治療子宮頸癌，共有那些劑量參考點？①point A ②point B ③point C ④rectum point ⑤bladder point",
    "o": [
     "僅①②③",
     "僅③④⑤",
@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "遙控後荷式近接治療機品質保證程序，依據校驗頻次可分為下列那些：①每日②每月 ③每季 ④每年 ⑤更換新輻射源時",
+   "q": "遙控後荷式近接治療機品質保證程序，依據校驗頻次可分為下列那些：①每日 ②每月 ③每季 ④每年 ⑤更換新輻射源時",
    "o": [
     "僅①④⑤",
     "僅②③⑤",

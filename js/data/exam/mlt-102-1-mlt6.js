@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "一個健康正常的人所取得之檢體有那些應該是無菌的（sterile specimens）？①urine ②CSF ③blood④sputum ⑤stool ⑥vaginal discharge",
+   "q": "一個健康正常的人所取得之檢體有那些應該是無菌的（sterile specimens）？①urine ②CSF ③blood ④sputum ⑤stool ⑥vaginal discharge",
    "o": [
     "①②③",
     "④⑤⑥",

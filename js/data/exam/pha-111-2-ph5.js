@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會導致dabigatran血中濃度提高？①dronedarone ②ketoconazole ③phenytoin ④rifampin⑤verapamil",
+   "q": "下列何者會導致dabigatran血中濃度提高？①dronedarone ②ketoconazole ③phenytoin ④rifampin ⑤verapamil",
    "o": [
     "①②④",
     "①②⑤",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列那些藥品會增加digoxin的血中濃度？①amiodarone ②amlodipine ③diltiazem ④metoprolol⑤verapamil",
+   "q": "下列那些藥品會增加digoxin的血中濃度？①amiodarone ②amlodipine ③diltiazem ④metoprolol ⑤verapamil",
    "o": [
     "①③⑤",
     "①②④",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列那些抗癲癇藥須依據腎功能調整劑量？①phenytoin ②valproic acid ③levetiracetam ④topiramate⑤pregabalin",
+   "q": "下列那些抗癲癇藥須依據腎功能調整劑量？①phenytoin ②valproic acid ③levetiracetam ④topiramate ⑤pregabalin",
    "o": [
     "②③④",
     "①④⑤",

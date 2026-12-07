@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為獲得（acquisitional）參考架構的假設？①由環境塑造的行為與內心層面無關②治療師無條件接受孩童 ③學習不需按照發展階段 ④強調類化（generalization）的行為",
+   "q": "下列何者為獲得（acquisitional）參考架構的假設？①由環境塑造的行為與內心層面無關 ②治療師無條件接受孩童 ③學習不需按照發展階段 ④強調類化（generalization）的行為",
    "o": [
     "①②③",
     "①②④",

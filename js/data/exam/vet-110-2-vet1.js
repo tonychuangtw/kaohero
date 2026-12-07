@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "有關犬隻脾臟結節性增生，何者正確？①常發生於年輕犬隻 ②肉眼為圓形突起，直徑可至兩公分或更大③顯微組織仍可見白髓和紅髓結構 ④顯微結構上可與血腫區別",
+   "q": "有關犬隻脾臟結節性增生，何者正確？①常發生於年輕犬隻 ②肉眼為圓形突起，直徑可至兩公分或更大 ③顯微組織仍可見白髓和紅髓結構 ④顯微結構上可與血腫區別",
    "o": [
     "①②③",
     "①②④",
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列神經組織受損後的病理變化，何者圖片與病變皆正確？①Wallerian degeneration（如圖1） ②Wallerian degeneration（如圖2） ③神經細胞有central chromatolysis（如圖1）④神經細胞有central chromatolysis（如圖2）",
+   "q": "下列神經組織受損後的病理變化，何者圖片與病變皆正確？①Wallerian degeneration（如圖1） ②Wallerian degeneration（如圖2） ③神經細胞有central chromatolysis（如圖1） ④神經細胞有central chromatolysis（如圖2）",
    "o": [
     "①②",
     "①④",

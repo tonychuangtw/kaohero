@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "根據Justice & Kaderavek（2004）的歸納，以下那些屬於閱讀萌發（emergent literacy）相關之能力？①物件命名 ②理解去情境的口語 ③書面語言相關的概念（print concepts） ④聽得懂床邊故事⑤聲韻覺識",
+   "q": "根據Justice & Kaderavek（2004）的歸納，以下那些屬於閱讀萌發（emergent literacy）相關之能力？①物件命名 ②理解去情境的口語 ③書面語言相關的概念（print concepts） ④聽得懂床邊故事 ⑤聲韻覺識",
    "o": [
     "①②④",
     "②③⑤",

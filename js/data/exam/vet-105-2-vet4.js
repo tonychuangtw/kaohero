@@ -547,7 +547,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "家畜因胎位不正（fetal dispositon）引起之難產，下列臨床處理之順序何者最佳？①牽引（traction） ②伸展（extension）③回推（retropulsion）",
+   "q": "家畜因胎位不正（fetal dispositon）引起之難產，下列臨床處理之順序何者最佳？①牽引（traction） ②伸展（extension） ③回推（retropulsion）",
    "o": [
     "①②③",
     "②③①",

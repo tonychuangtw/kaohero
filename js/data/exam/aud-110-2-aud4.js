@@ -703,7 +703,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "人工耳蝸使用者使用較快的刺激速率，對那些病患較不利？①高齡年長者 ②聽神經細小或缺乏③auditory neuropathy spectrum disorder（ANSD） ④超過 30 年的耳聾",
+   "q": "人工耳蝸使用者使用較快的刺激速率，對那些病患較不利？①高齡年長者 ②聽神經細小或缺乏 ③auditory neuropathy spectrum disorder（ANSD） ④超過 30 年的耳聾",
    "o": [
     "僅①②",
     "僅②③",

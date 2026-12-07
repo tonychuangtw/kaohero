@@ -654,7 +654,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，去除牙本質黏著劑內溶劑（solvent）所需的時間由長至短依序為何？①water-based ② acetone-based③ ethanol-based",
+   "q": "一般而言，去除牙本質黏著劑內溶劑（solvent）所需的時間由長至短依序為何？①water-based ② acetone-based ③ ethanol-based",
    "o": [
     "① > ② > ③",
     "③ > ② > ①",

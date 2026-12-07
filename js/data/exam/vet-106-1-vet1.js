@@ -966,7 +966,7 @@ window.APP_EXAM_PAPERS['vet-106-1-vet1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "有關肝臟中央靜脈區變性及壞死 （centrilobular degeneration and necrosis） 的敘述何者正確 ？①是一種隨機分布的病灶②多和缺氧的傷害有關 ③經解毒酵素（mixed-function oxidases）活化的毒素可造成此病灶",
+   "q": "有關肝臟中央靜脈區變性及壞死 （centrilobular degeneration and necrosis） 的敘述何者正確 ？①是一種隨機分布的病灶 ②多和缺氧的傷害有關 ③經解毒酵素（mixed-function oxidases）活化的毒素可造成此病灶",
    "o": [
     "僅①②",
     "僅①③",

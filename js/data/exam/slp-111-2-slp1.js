@@ -274,7 +274,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "聲帶結構層次排列依序為下列何者？①lamina propria ②epithelium ③thyrohyoid membrane④thyrovocalis muscle ⑤cricoarytenoid muscle",
+   "q": "聲帶結構層次排列依序為下列何者？①lamina propria ②epithelium ③thyrohyoid membrane ④thyrovocalis muscle ⑤cricoarytenoid muscle",
    "o": [
     "②③⑤",
     "③①⑤",
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "雙側唇腭全裂的幼兒，下列那些構造是正常完整？①雙唇 ②硬腭 ③軟腭 ④懸雍垂 ⑤會厭軟骨⑥喉部",
+   "q": "雙側唇腭全裂的幼兒，下列那些構造是正常完整？①雙唇 ②硬腭 ③軟腭 ④懸雍垂 ⑤會厭軟骨 ⑥喉部",
    "o": [
     "①②③④",
     "僅①②③",
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "有關母音共振峰的敘述，下列何者正確？①母音聲學空間面積（acoustic vowel space area）是由角落母音的第一與第二共振峰頻率值所構成 ②語速對母音第一共振峰、第二共振峰頻率值的影響不大③吶吃者舌頭動作較小，常導致母音共振峰聲學空間面積明顯小於正常說話者 ④徐動型腦性麻痺說話者有過度鼻化的問題，在聲學分析的結果顯示鼻音化母音與非鼻音化母音有相近的第一共振峰振幅",
+   "q": "有關母音共振峰的敘述，下列何者正確？①母音聲學空間面積（acoustic vowel space area）是由角落母音的第一與第二共振峰頻率值所構成 ②語速對母音第一共振峰、第二共振峰頻率值的影響不大 ③吶吃者舌頭動作較小，常導致母音共振峰聲學空間面積明顯小於正常說話者 ④徐動型腦性麻痺說話者有過度鼻化的問題，在聲學分析的結果顯示鼻音化母音與非鼻音化母音有相近的第一共振峰振幅",
    "o": [
     "僅②④",
     "僅①②③",

@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['nut-107-1-nut5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "聯合國於 2000 年提出「全球性的千禧發展目標（Millennium Development Goals; MDGs）」。於 2015 年時，將 MDGs 第 7 條「永續」精神加以延伸，以下列那些相關議題為主軸？①氣候變遷 ②糧食安全③貧富差距 ④疾病防治",
+   "q": "聯合國於 2000 年提出「全球性的千禧發展目標（Millennium Development Goals; MDGs）」。於 2015 年時，將 MDGs 第 7 條「永續」精神加以延伸，以下列那些相關議題為主軸？①氣候變遷 ②糧食安全 ③貧富差距 ④疾病防治",
    "o": [
     "①②",
     "①③",

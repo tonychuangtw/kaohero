@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列那些方法適用於治療機能過度嗓音異常（hyperfunctional dysphonia）？①硬起聲法（hard attack）②哈欠－嘆氣法（yawn-sigh） ③吸氣發聲法（inhalation phonation） ④喉部周圍徒手按摩（manual circumlaryngeal massage）",
+   "q": "下列那些方法適用於治療機能過度嗓音異常（hyperfunctional dysphonia）？①硬起聲法（hard attack） ②哈欠－嘆氣法（yawn-sigh） ③吸氣發聲法（inhalation phonation） ④喉部周圍徒手按摩（manual circumlaryngeal massage）",
    "o": [
     "僅②④",
     "僅①③",

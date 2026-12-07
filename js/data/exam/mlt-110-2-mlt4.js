@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "有關X連鎖型高IgM症候群（X-linked hyper-IgM syndrome）之敘述，下列那些正確？①缺乏IgG、IgA及IgE②IgM可能會大於10 mg/ml ③Th細胞功能正常 ④屬於X連鎖隱性疾病 ⑤因X染色體上CD25配體（ligand）基因缺陷所致",
+   "q": "有關X連鎖型高IgM症候群（X-linked hyper-IgM syndrome）之敘述，下列那些正確？①缺乏IgG、IgA及IgE ②IgM可能會大於10 mg/ml ③Th細胞功能正常 ④屬於X連鎖隱性疾病 ⑤因X染色體上CD25配體（ligand）基因缺陷所致",
    "o": [
     "①③⑤",
     "①②④",
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "輔助型T細胞的活化路徑中，包括那些？①CD28-CTLA4 ②CD28-CD86 ③Antigen-presenting cells④MHC I-peptides ⑤MHC II-peptides ⑥IL-12 ⑦IL-2 ⑧Zap-70 ⑨Lyn",
+   "q": "輔助型T細胞的活化路徑中，包括那些？①CD28-CTLA4 ②CD28-CD86 ③Antigen-presenting cells ④MHC I-peptides ⑤MHC II-peptides ⑥IL-12 ⑦IL-2 ⑧Zap-70 ⑨Lyn",
    "o": [
     "①②④⑥⑨",
     "①③④⑤⑨",

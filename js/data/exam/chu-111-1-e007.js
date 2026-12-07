@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e007'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "綜觀國內外學者專家對福利國家將產生的危機，涵蓋下列那些議題？①經濟成長危機 ②福利科層危機③財政危機 ④合法性危機",
+   "q": "綜觀國內外學者專家對福利國家將產生的危機，涵蓋下列那些議題？①經濟成長危機 ②福利科層危機 ③財政危機 ④合法性危機",
    "o": [
     "①②③",
     "①②③④",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e007'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "公民權利要獲得保障，須具備的要素為何？①成員身分（membership） ②參與治理（participation）③權利賦予（entitlement） ④克盡義務（obligation）",
+   "q": "公民權利要獲得保障，須具備的要素為何？①成員身分（membership） ②參與治理（participation） ③權利賦予（entitlement） ④克盡義務（obligation）",
    "o": [
     "①②④",
     "②③④",

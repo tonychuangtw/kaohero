@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列那些為糖尿病的「慢性」併發症？①dyslipidemia ②hypoglycemia ③retinopathy ④gastroparesis⑤DKA",
+   "q": "下列那些為糖尿病的「慢性」併發症？①dyslipidemia ②hypoglycemia ③retinopathy ④gastroparesis ⑤DKA",
    "o": [
     "①②⑤",
     "①③④",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut3'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "王小弟目前 10 歲，出生之後被診斷罹患先天性的 cystic fibrosis，在營養評估與支持上需注意那些項目？①應每 6 個月追蹤回診進行營養評估 ②體重需維持在 BMI 的 50th percentile 為佳③應進行糖尿病篩檢 ④應評估脂溶性維生素營養狀況 ⑤應給予低鹽飲食",
+   "q": "王小弟目前 10 歲，出生之後被診斷罹患先天性的 cystic fibrosis，在營養評估與支持上需注意那些項目？①應每 6 個月追蹤回診進行營養評估 ②體重需維持在 BMI 的 50th percentile 為佳 ③應進行糖尿病篩檢 ④應評估脂溶性維生素營養狀況 ⑤應給予低鹽飲食",
    "o": [
     "①③⑤",
     "①②④",

@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['nur-103-1-nur3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "胃酸分泌主要受到下列何者的控制？ ①sympathetic stimulation ②parasympathetic stimulation③histamine-2 receptor blocker ④serotonin ⑤gastrin",
+   "q": "胃酸分泌主要受到下列何者的控制？ ①sympathetic stimulation ②parasympathetic stimulation ③histamine-2 receptor blocker ④serotonin ⑤gastrin",
    "o": [
     "①③⑤",
     "②③④",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['nur-103-1-nur3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "有關男性成人抽血檢查結果，下列何者為正常？ ①RBC 350 萬/μL ②Hct. 45% ③Hb. 15 gm/dL④WBC 12,000 個/μL ⑤絕對嗜中性白血球（ANC）2,000/μL",
+   "q": "有關男性成人抽血檢查結果，下列何者為正常？ ①RBC 350 萬/μL ②Hct. 45% ③Hb. 15 gm/dL ④WBC 12,000 個/μL ⑤絕對嗜中性白血球（ANC）2,000/μL",
    "o": [
     "①②③",
     "①④⑤",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['nur-103-1-nur3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為引起腎前性急性腎衰竭的原因？①心輸出量降低 ②循環血液容積耗竭 ③前列腺肥大④腎絲球腎炎 ⑤紅斑性狼瘡",
+   "q": "下列何者為引起腎前性急性腎衰竭的原因？①心輸出量降低 ②循環血液容積耗竭 ③前列腺肥大 ④腎絲球腎炎 ⑤紅斑性狼瘡",
    "o": [
     "①②",
     "②③",

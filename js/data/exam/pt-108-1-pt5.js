@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "如何教導背痛患者自我矯正「向右偏移」（right lateral shift）的姿勢？①右肩靠牆、左手將左側骨盆向右推②左肩靠牆、右手將右側骨盆向左推 ③右手將右側胸廓向左推、左手將左側骨盆向右推 ④左手將左側胸廓向右推、右手將右側骨盆向左推",
+   "q": "如何教導背痛患者自我矯正「向右偏移」（right lateral shift）的姿勢？①右肩靠牆、左手將左側骨盆向右推 ②左肩靠牆、右手將右側骨盆向左推 ③右手將右側胸廓向左推、左手將左側骨盆向右推 ④左手將左側胸廓向右推、右手將右側骨盆向左推",
    "o": [
     "僅①③",
     "僅②④",
@@ -958,7 +958,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可以避免踝關節及足部的過度內翻（inversion）？①前距腓韌帶（anterior talofibular ligament）②三角韌帶（deltoid ligament） ③第三腓骨肌 ④脛後肌（tibialis posterior）",
+   "q": "下列何者可以避免踝關節及足部的過度內翻（inversion）？①前距腓韌帶（anterior talofibular ligament） ②三角韌帶（deltoid ligament） ③第三腓骨肌 ④脛後肌（tibialis posterior）",
    "o": [
     "僅①③",
     "僅①④",

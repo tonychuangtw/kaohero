@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列那些藥品最可能引起Stevens-Johnson Syndrome？①piroxicam ②phenytoin ③thiamine ④riboflavin⑤allopurinol",
+   "q": "下列那些藥品最可能引起Stevens-Johnson Syndrome？①piroxicam ②phenytoin ③thiamine ④riboflavin ⑤allopurinol",
    "o": [
     "①③④",
     "②④⑤",

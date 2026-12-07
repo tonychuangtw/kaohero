@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可進行胞內感染？①Mycobacterium tuberculosis ②Listeria monocytogenes ③Salmonella Typhi④Chlamydia trachomatis",
+   "q": "下列何者可進行胞內感染？①Mycobacterium tuberculosis ②Listeria monocytogenes ③Salmonella Typhi ④Chlamydia trachomatis",
    "o": [
     "僅①③",
     "僅②④",

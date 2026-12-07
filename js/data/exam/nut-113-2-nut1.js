@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何者生化淨反應需要消耗ATP？①異化分解（catabolism） ②同化合成（anabolism） ③肌肉收縮④神經傳遞 ⑤主動運輸（active transport） ⑥被動運輸（passive transport）",
+   "q": "下列何者生化淨反應需要消耗ATP？①異化分解（catabolism） ②同化合成（anabolism） ③肌肉收縮 ④神經傳遞 ⑤主動運輸（active transport） ⑥被動運輸（passive transport）",
    "o": [
     "①③④⑤",
     "②③④⑤",

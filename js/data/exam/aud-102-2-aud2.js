@@ -590,7 +590,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "評估極重度聽損（profound hearing impairment）的言語知覺與辨識能力，由學者 Owens 等、Tyler 等、Osberger 等、Beiter 與 Brimacombe 等人研發，多種評估材料稱為最小聽覺能力測試群（minimal auditory capabilities，簡稱 MAC）依受測者的聽覺表現深淺度選擇適當材料測試，如：①母音測驗②單音節字測驗 ③同重音雙音節字測驗 ④字首子音（initial consonants）測驗 ⑤雙音節字相同／相異測驗，測驗難度由簡單到困難排列，下列何者最適當？",
+   "q": "評估極重度聽損（profound hearing impairment）的言語知覺與辨識能力，由學者 Owens 等、Tyler 等、Osberger 等、Beiter 與 Brimacombe 等人研發，多種評估材料稱為最小聽覺能力測試群（minimal auditory capabilities，簡稱 MAC）依受測者的聽覺表現深淺度選擇適當材料測試，如：①母音測驗 ②單音節字測驗 ③同重音雙音節字測驗 ④字首子音（initial consonants）測驗 ⑤雙音節字相同／相異測驗，測驗難度由簡單到困難排列，下列何者最適當？",
    "o": [
     "⑤④①③②",
     "⑤①④②③",
@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "雙耳輪替響度平衡（ABLB）測試可將響音重振分四大類：①hyper-recruitment ②partial recruitment③no recruitment ④derecruitment。請問 Meniere’s disease（梅尼爾氏症）患耳的感音性聽損與中耳炎患耳之傳導性聽損，依序分別屬於下列何者？",
+   "q": "雙耳輪替響度平衡（ABLB）測試可將響音重振分四大類：①hyper-recruitment ②partial recruitment ③no recruitment ④derecruitment。請問 Meniere’s disease（梅尼爾氏症）患耳的感音性聽損與中耳炎患耳之傳導性聽損，依序分別屬於下列何者？",
    "o": [
     "①③",
     "①②",

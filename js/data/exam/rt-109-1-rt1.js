@@ -380,7 +380,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "氣體擴散是由高濃度向低濃度進行，在肺部氧通過肺泡微血管膜的方向為何？①微血管內皮層（endothelium） ②微血管基底層（basement） ③肺泡表皮層（epithelium） ④肺泡基底層（basement）⑤間質空間（interstitial space）",
+   "q": "氣體擴散是由高濃度向低濃度進行，在肺部氧通過肺泡微血管膜的方向為何？①微血管內皮層（endothelium） ②微血管基底層（basement） ③肺泡表皮層（epithelium） ④肺泡基底層（basement） ⑤間質空間（interstitial space）",
    "o": [
     "④→③→⑤→②→①",
     "③→④→⑤→①→②",

@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何診斷之脊髓損傷患者必須依賴呼吸器的支持？①C3、ASIA A ②C3、ASIA D ③C5、ASIA A④C5、ASIA C",
+   "q": "下列何診斷之脊髓損傷患者必須依賴呼吸器的支持？①C3、ASIA A ②C3、ASIA D ③C5、ASIA A ④C5、ASIA C",
    "o": [
     "僅①",
     "僅②",

@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "一氧化碳中毒（CO intoxication）導致細胞組織損傷之機制為何？①stagnant hypoxia ②hypoxemic hypoxia③anemic hypoxia ④tissue hypoxia",
+   "q": "一氧化碳中毒（CO intoxication）導致細胞組織損傷之機制為何？①stagnant hypoxia ②hypoxemic hypoxia ③anemic hypoxia ④tissue hypoxia",
    "o": [
     "①③",
     "②④",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "使用濕熱交換器（HME）的禁忌症是什麼？①病人有大量黏稠痰液或血痰 ②支氣管肋膜瘻管有大量漏氣③體溫高於37 °C ④病人自發性每分鐘通氣量＞10 L/min ⑤病人呼吸管路中正在使用藥物噴霧治療",
+   "q": "使用濕熱交換器（HME）的禁忌症是什麼？①病人有大量黏稠痰液或血痰 ②支氣管肋膜瘻管有大量漏氣 ③體溫高於37 °C ④病人自發性每分鐘通氣量＞10 L/min ⑤病人呼吸管路中正在使用藥物噴霧治療",
    "o": [
     "①②③④",
     "①③④⑤",

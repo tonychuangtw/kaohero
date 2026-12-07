@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tea-098-1-t4005'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列哪些因素與在學青少年自我設障行為(self-handicapping behaviors)有關？甲、自我意識強乙、低自我價值丙、高挫折容忍丁、負面學術傾向",
+   "q": "下列哪些因素與在學青少年自我設障行為(self-handicapping behaviors)有關？\n甲、自我意識強\n乙、低自我價值\n丙、高挫折容忍\n丁、負面學術傾向",
    "o": [
     "甲乙丙",
     "甲丙丁",

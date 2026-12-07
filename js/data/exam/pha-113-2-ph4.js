@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何者須依腎功能調整劑量？①abiraterone ②carmustine ③dacarbazine ④lenalidomide⑤melphalan",
+   "q": "下列何者須依腎功能調整劑量？①abiraterone ②carmustine ③dacarbazine ④lenalidomide ⑤melphalan",
    "o": [
     "①②④",
     "僅③④⑤",
@@ -624,7 +624,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "將藥品納入醫院藥品處方集時，除了療效與安全性外，還有那些考量因素？①藥動學特性 ②病人接受度③成本 ④是否已有同類藥品",
+   "q": "將藥品納入醫院藥品處方集時，除了療效與安全性外，還有那些考量因素？①藥動學特性 ②病人接受度 ③成本 ④是否已有同類藥品",
    "o": [
     "僅①②",
     "僅②③④",

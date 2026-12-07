@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['vet-114-2-vet1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "牛隻迴腸派亞氏結（Peyer's patch）及黏膜壞死，應優先考慮：①bovine viral diarrhea ②rinderpest③salmonellosis ④coccidiosis",
+   "q": "牛隻迴腸派亞氏結（Peyer's patch）及黏膜壞死，應優先考慮：①bovine viral diarrhea ②rinderpest ③salmonellosis ④coccidiosis",
    "o": [
     "①②",
     "②③",

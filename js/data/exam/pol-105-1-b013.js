@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b013'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列有關毒品性質及依據毒品危害防制條例第 2 條規定之敘述，何者正確？①Nitrazepam 又稱為一粒眠，列為三級 ②Cathine，列為三級 ③Buprenorphine 可用於鴉片類藥物成癮治療替代藥物，列為三級④Methadone 可用於鴉片類藥物成癮治療替代藥物，列為三級",
+   "q": "下列有關毒品性質及依據毒品危害防制條例第 2 條規定之敘述，何者正確？①Nitrazepam 又稱為一粒眠，列為三級 ②Cathine，列為三級 ③Buprenorphine 可用於鴉片類藥物成癮治療替代藥物，列為三級 ④Methadone 可用於鴉片類藥物成癮治療替代藥物，列為三級",
    "o": [
     "①②",
     "②③",

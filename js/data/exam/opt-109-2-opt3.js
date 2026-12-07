@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有關影響視力與配鏡的敘述，下列何者正確？①青光眼病患可能造成視野缺損，嚴重者亦會影響視力②黃斑部疾病會影響中心視力，使配鏡困難 ③圓錐角膜可能造成高度散光，亦會影響視力，造成配鏡困難",
+   "q": "有關影響視力與配鏡的敘述，下列何者正確？①青光眼病患可能造成視野缺損，嚴重者亦會影響視力 ②黃斑部疾病會影響中心視力，使配鏡困難 ③圓錐角膜可能造成高度散光，亦會影響視力，造成配鏡困難",
    "o": [
     "僅①②",
     "僅①③",
@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt3'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是解決垂直平衡失調（vertical imbalance）的方法？①漸近多焦點鏡片（progressive addition lens）②鏡片光學中心移位（lens decentration） ③共軛稜鏡（yoked-prism） ④雙中心研磨（slab-off）",
+   "q": "下列何者是解決垂直平衡失調（vertical imbalance）的方法？①漸近多焦點鏡片（progressive addition lens） ②鏡片光學中心移位（lens decentration） ③共軛稜鏡（yoked-prism） ④雙中心研磨（slab-off）",
    "o": [
     "僅①②",
     "僅③④",

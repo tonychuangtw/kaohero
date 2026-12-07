@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列有關喉內肌之神經支配，何者正確？①環甲肌：喉上神經內支 ②甲狀舌骨肌：舌下神經③後環杓肌：喉返神經 ④甲杓肌：喉返神經 ⑤杓間肌：喉上神經外支 ⑥側環杓肌：喉返神經⑦胸甲狀肌：舌下神經",
+   "q": "下列有關喉內肌之神經支配，何者正確？①環甲肌：喉上神經內支 ②甲狀舌骨肌：舌下神經 ③後環杓肌：喉返神經 ④甲杓肌：喉返神經 ⑤杓間肌：喉上神經外支 ⑥側環杓肌：喉返神經 ⑦胸甲狀肌：舌下神經",
    "o": [
     "①②⑦",
     "③④⑥",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "承上題，王女士的臨床徵狀中，包含下列何項？①spasticity ②decreased muscle tone ③fasciculations④head tremor ⑤hyperactive reflex ⑥muscular atrophy",
+   "q": "承上題，王女士的臨床徵狀中，包含下列何項？①spasticity ②decreased muscle tone ③fasciculations ④head tremor ⑤hyperactive reflex ⑥muscular atrophy",
    "o": [
     "①④⑤",
     "②③⑥",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "運動言語計畫（motor speech programming）是言語產生過程中的一個重要過程，在神經系統中，並非由單一構造所負責，而是由許多結構共同執行。下列那些神經系統結構和此言語計畫有關？①腦島（insula） ②顱神經（cranial nerves） ③輔助運動皮質區（supplementary motor area）④布洛卡區（Broca’s area） ⑤弓狀束（arcuate fasciculus）",
+   "q": "運動言語計畫（motor speech programming）是言語產生過程中的一個重要過程，在神經系統中，並非由單一構造所負責，而是由許多結構共同執行。下列那些神經系統結構和此言語計畫有關？①腦島（insula） ②顱神經（cranial nerves） ③輔助運動皮質區（supplementary motor area） ④布洛卡區（Broca’s area） ⑤弓狀束（arcuate fasciculus）",
    "o": [
     "①②④",
     "②③④",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在與運動言語相關的神經構造中，不同結構出現異常會出現不同的臨床表徵，在下列中的配對關係，何者正確？①hypoactive gag reflex：upper motor neurons ②positive snout reflex：upper motor neurons ③head tremor：basal ganglia ④facial grimacing：cerebellum ⑤dysmetria：cerebellum⑥facial myokymia：lower motor neurons ⑦hypotonia：basal ganglia",
+   "q": "在與運動言語相關的神經構造中，不同結構出現異常會出現不同的臨床表徵，在下列中的配對關係，何者正確？①hypoactive gag reflex：upper motor neurons ②positive snout reflex：upper motor neurons ③head tremor：basal ganglia ④facial grimacing：cerebellum ⑤dysmetria：cerebellum ⑥facial myokymia：lower motor neurons ⑦hypotonia：basal ganglia",
    "o": [
     "②③⑤⑥",
     "①②③⑤",
@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "運動失調型吶吃主要的言語異常出現在下列那些言語次系統？① articulation ② phonation③prosody ④respiration ⑤resonance",
+   "q": "運動失調型吶吃主要的言語異常出現在下列那些言語次系統？① articulation ② phonation ③prosody ④respiration ⑤resonance",
    "o": [
     "①④",
     "②⑤",
@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是上運動神經元受損的臨床表徵？① spasticity ②fasciculations ③pseudobulbar affect④positive pathological reflexes ⑤hypotonia ⑥diminished reflexes",
+   "q": "下列何者是上運動神經元受損的臨床表徵？① spasticity ②fasciculations ③pseudobulbar affect ④positive pathological reflexes ⑤hypotonia ⑥diminished reflexes",
    "o": [
     "①③④",
     "②③⑥",
@@ -620,7 +620,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "關於創傷性腦損傷（TBI）後的溝通缺損，屬於溝通認知障礙（cognitive-communication disorders），可能無法藉由傳統臨床測試失語症的評估工具檢測出，而需要使用高階語言測驗來評估，下列何者包含在高階語言測驗的概念中？①隱喻的理解 ②名詞圖片命名 ③句子重複 ④同義詞的產生⑤指令理解 ⑥理解幽默 ⑦後設語言技巧",
+   "q": "關於創傷性腦損傷（TBI）後的溝通缺損，屬於溝通認知障礙（cognitive-communication disorders），可能無法藉由傳統臨床測試失語症的評估工具檢測出，而需要使用高階語言測驗來評估，下列何者包含在高階語言測驗的概念中？①隱喻的理解 ②名詞圖片命名 ③句子重複 ④同義詞的產生 ⑤指令理解 ⑥理解幽默 ⑦後設語言技巧",
    "o": [
     "①②③④",
     "①④⑥⑦",

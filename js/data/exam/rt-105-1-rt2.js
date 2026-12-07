@@ -170,7 +170,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "一種傳染病的傳播，一定要有下列那些要素的存在？①易感染的宿主 ②微生物傳播的方式③傳染的病原體 ④帶原者",
+   "q": "一種傳染病的傳播，一定要有下列那些要素的存在？①易感染的宿主 ②微生物傳播的方式 ③傳染的病原體 ④帶原者",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -212,7 +212,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "有關臨床路徑（clinical pathways / critical pathways），下列敘述何者正確？①臨床路徑希望找出最有成本效益（cost-effective）的治療模式 ②達到與過去一樣的治療效果及品質③甚至比過去更好的醫療效果及品質 ④所謂最有成本效益的治療模式，就是最短的住院日數（length of hospital stay）",
+   "q": "有關臨床路徑（clinical pathways / critical pathways），下列敘述何者正確？①臨床路徑希望找出最有成本效益（cost-effective）的治療模式 ②達到與過去一樣的治療效果及品質 ③甚至比過去更好的醫療效果及品質 ④所謂最有成本效益的治療模式，就是最短的住院日數（length of hospital stay）",
    "o": [
     "僅①②④",
     "僅①③④",
@@ -267,7 +267,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關周圍型發紺（peripheral cyanosis），下列何者正確？①由於周圍血流障礙，cyanosis常出現在肢體的末端與下垂部位 ②周圍型發紺常見原因有分兩大類，即鬱血性及缺血性③鬱血性方面，常見於引起心輸出下降或局部血流障礙性疾病，如休克、暴露在寒冷環境④缺血性方面，常見於引起體循環鬱血、周圍血流緩慢的疾病，如心包填塞（cardiac tamponade）、血栓性靜脈炎（thrombophlebitis）",
+   "q": "有關周圍型發紺（peripheral cyanosis），下列何者正確？①由於周圍血流障礙，cyanosis常出現在肢體的末端與下垂部位 ②周圍型發紺常見原因有分兩大類，即鬱血性及缺血性 ③鬱血性方面，常見於引起心輸出下降或局部血流障礙性疾病，如休克、暴露在寒冷環境 ④缺血性方面，常見於引起體循環鬱血、周圍血流緩慢的疾病，如心包填塞（cardiac tamponade）、血栓性靜脈炎（thrombophlebitis）",
    "o": [
     "僅①②",
     "僅③④",
@@ -339,7 +339,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是肺功能檢查之併發症？①腹瀉 ②支氣管攣縮（bronchospasm） ③腦壓增加④氣胸",
+   "q": "下列何者是肺功能檢查之併發症？①腹瀉 ②支氣管攣縮（bronchospasm） ③腦壓增加 ④氣胸",
    "o": [
     "①②③④",
     "僅①②③",
@@ -533,7 +533,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一位自然呼吸而有慢性二氧化碳過高的病人，為了治療其血氧過低而須持續於居家使用氧氣，下列何者是此治療最有可能發生的危險？①抑制白血球的功能 ②吸收性肺擴張不全③抑制呼吸 ④氣管內刺激",
+   "q": "一位自然呼吸而有慢性二氧化碳過高的病人，為了治療其血氧過低而須持續於居家使用氧氣，下列何者是此治療最有可能發生的危險？①抑制白血球的功能 ②吸收性肺擴張不全 ③抑制呼吸 ④氣管內刺激",
    "o": [
     "僅③",
     "僅①②",
@@ -547,7 +547,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "臨床上使用 helium-oxygen 混合氣治療上呼吸道阻塞，可能會造成下列那些不良反應？①hemoptysis ②hypoxemia ③pertussis ④volume-induced lung injury ⑤dysphonia⑥ineffective cough",
+   "q": "臨床上使用 helium-oxygen 混合氣治療上呼吸道阻塞，可能會造成下列那些不良反應？①hemoptysis ②hypoxemia ③pertussis ④volume-induced lung injury ⑤dysphonia ⑥ineffective cough",
    "o": [
     "僅①②⑤⑥",
     "僅②③④⑥",
@@ -672,7 +672,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "濕氣治療的敘述下列何者正確？①濕化器可啟動氣體蒸發效應 ②只有加熱濕化器才能提供氣體蒸發時，所需消耗的潛熱（latent heat） ③潛熱（latent heat）越高，水分子活性越小④水蒸氣壓越高，水分子活性越大",
+   "q": "濕氣治療的敘述下列何者正確？①濕化器可啟動氣體蒸發效應 ②只有加熱濕化器才能提供氣體蒸發時，所需消耗的潛熱（latent heat） ③潛熱（latent heat）越高，水分子活性越小 ④水蒸氣壓越高，水分子活性越大",
    "o": [
     "僅①③",
     "僅①④",

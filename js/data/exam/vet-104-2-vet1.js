@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['vet-104-2-vet1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列對於hypertrophic cardiomyopathy的描述，何者正確？①貓好發 ②常有右心房栓子③臨床上易併發後軀麻痺 ④顯微病變包括心肌肥大，間質纖維增加，肌束排列凌亂",
+   "q": "下列對於hypertrophic cardiomyopathy的描述，何者正確？①貓好發 ②常有右心房栓子 ③臨床上易併發後軀麻痺 ④顯微病變包括心肌肥大，間質纖維增加，肌束排列凌亂",
    "o": [
     "①②③",
     "①②④",
@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['vet-104-2-vet1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列對於鬱血性心衰竭產生的惡性循環之描述，何者正確？①缺氧導致renin的分泌增加②renin的作用導致aldosterone分泌減少 ③鈉及水分被過度保留導致心臟的工作量增加 ④髓外造血導致多血症，血液黏稠度增加，而增加心臟工作量",
+   "q": "下列對於鬱血性心衰竭產生的惡性循環之描述，何者正確？①缺氧導致renin的分泌增加 ②renin的作用導致aldosterone分泌減少 ③鈉及水分被過度保留導致心臟的工作量增加 ④髓外造血導致多血症，血液黏稠度增加，而增加心臟工作量",
    "o": [
     "①②③",
     "①②④",
@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['vet-104-2-vet1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "右心衰竭的原因，何者正確？①肺高壓（pulmonary hypertension）②荳蔻肝 ③三尖瓣之瓣膜問題 ④心肌病",
+   "q": "右心衰竭的原因，何者正確？①肺高壓（pulmonary hypertension） ②荳蔻肝 ③三尖瓣之瓣膜問題 ④心肌病",
    "o": [
     "①②③",
     "①②④",
@@ -868,7 +868,7 @@ window.APP_EXAM_PAPERS['vet-104-2-vet1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "豬隻感染下列那些病原會導致非化膿性腦炎？①Trypanosoma cruzi ②Toxoplasma gondii③pseudorabies virus ④hog cholera virus ⑤foot and mouth disease virus",
+   "q": "豬隻感染下列那些病原會導致非化膿性腦炎？①Trypanosoma cruzi ②Toxoplasma gondii ③pseudorabies virus ④hog cholera virus ⑤foot and mouth disease virus",
    "o": [
     "①②④",
     "②③④",
@@ -963,7 +963,7 @@ window.APP_EXAM_PAPERS['vet-104-2-vet1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列對於犬隻superficial necrolytic dermatitis的描述，何者正確？①常與嚴重腎臟疾病有關②表皮呈現紅白藍三層之組織特徵 ③角化不全的角化過度 ④表皮有水腫及壞死",
+   "q": "下列對於犬隻superficial necrolytic dermatitis的描述，何者正確？①常與嚴重腎臟疾病有關 ②表皮呈現紅白藍三層之組織特徵 ③角化不全的角化過度 ④表皮有水腫及壞死",
    "o": [
     "①②③",
     "①②④",

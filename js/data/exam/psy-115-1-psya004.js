@@ -548,7 +548,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psya004'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "根據DSM-5-TR診斷系統，人格障礙症的替代模式，下列那些是邊緣型人格障礙症與反社會型人格障礙症共同都可能會得高分的病態人格特質？①emotional lability ②hostility③manipulativeness ④impulsivity ⑤risk taking",
+   "q": "根據DSM-5-TR診斷系統，人格障礙症的替代模式，下列那些是邊緣型人格障礙症與反社會型人格障礙症共同都可能會得高分的病態人格特質？①emotional lability ②hostility ③manipulativeness ④impulsivity ⑤risk taking",
    "o": [
     "②④⑤",
     "③④⑤",

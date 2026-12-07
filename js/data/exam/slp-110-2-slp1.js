@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['slp-110-2-slp1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列從表層到深層的聲帶分層結構的排列，何者正確？①Reinke's space ②甲杓肌 ③上皮層 ④基膜⑤聲韌帶",
+   "q": "下列從表層到深層的聲帶分層結構的排列，何者正確？①Reinke's space ②甲杓肌 ③上皮層 ④基膜 ⑤聲韌帶",
    "o": [
     "③①⑤④②",
     "③④①⑤②",
@@ -410,7 +410,7 @@ window.APP_EXAM_PAPERS['slp-110-2-slp1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列那些聲道（vocal tract）的構造，在一般狀況下不需要使用工具就可以看得到？①鼻咽（nasopharynx）②口咽（oropharynx） ③喉咽（laryngopharynx） ④軟顎（soft palate） ⑤懸壅垂（uvula）",
+   "q": "下列那些聲道（vocal tract）的構造，在一般狀況下不需要使用工具就可以看得到？①鼻咽（nasopharynx） ②口咽（oropharynx） ③喉咽（laryngopharynx） ④軟顎（soft palate） ⑤懸壅垂（uvula）",
    "o": [
     "①②③",
     "②④⑤",
@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['slp-110-2-slp1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "與非鼻化母音（nonnasal vowel）相比較，在下列選項中，鼻化母音（nasal vowel）具有那些較大之數值？①共振峰頻寬（formant bandwidth） ②音強（intensity） ③第一共振峰頻率（F1 frequency）④第二和第三共振峰頻率之和（F2+F3 frequency）",
+   "q": "與非鼻化母音（nonnasal vowel）相比較，在下列選項中，鼻化母音（nasal vowel）具有那些較大之數值？①共振峰頻寬（formant bandwidth） ②音強（intensity） ③第一共振峰頻率（F1 frequency） ④第二和第三共振峰頻率之和（F2+F3 frequency）",
    "o": [
     "①②",
     "①③",

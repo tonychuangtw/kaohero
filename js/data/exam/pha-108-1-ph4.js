@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列那些藥品貼片（patch），每天每片持續使用16小時後須移除？①estradiol ②glyceryl trinitrate③nicotine ④fentanyl",
+   "q": "下列那些藥品貼片（patch），每天每片持續使用16小時後須移除？①estradiol ②glyceryl trinitrate ③nicotine ④fentanyl",
    "o": [
     "①②",
     "②③",

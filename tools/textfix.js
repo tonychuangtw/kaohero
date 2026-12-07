@@ -21,6 +21,33 @@ function unwrap(l) {
   return l.replace(gap, '');
 }
 
+// 列舉項黏在一起：「？甲、…乙、…丙、…」各自換行，「？①…②…③…」中間補空格。
+// 只認緊接在 ？ ： 後面、依序出現、至少三項的；句子裡提到的「甲、乙、丙三人」不動
+function marks(s, set, sep) {
+  for (let a = s.indexOf(set[0] + sep); a >= 0; a = s.indexOf(set[0] + sep, a + 1)) {
+    if (!/[？：]\s*$/.test(s.slice(0, a))) continue;
+    const at = [a];
+    for (const c of set.slice(1)) {
+      const i = s.indexOf(c + sep, at[at.length - 1] + 1);
+      if (i < 0) break;
+      at.push(i);
+    }
+    if (at.length >= 3 && at.slice(1).every((x, i) => x - at[i] >= 3)) return at;
+  }
+  return [];
+}
+const insert = (s, at, ch) => at.reduceRight((t, i) => t.slice(0, i).replace(/ +$/, '') + ch + t.slice(i), s);
+function listGan(s) {
+  if (s.includes('｜')) return s;
+  const at = marks(s, [...'甲乙丙丁戊己庚'], '、');
+  if (!at.length || at.slice(1).some(i => /[、，（「及與和或於\n]/.test(s[i - 1]))) return s;
+  return insert(s, at.filter(i => s[i - 1] !== '\n'), '\n');
+}
+function listNum(s) {
+  if (s.includes('｜')) return s;
+  return insert(s, marks(s, [...'①②③④⑤⑥⑦⑧⑨⑩'], '').slice(1).filter(i => /[^\s、，（「及與和或→>＞＜<＝=＋+\-－~～/①-⑳]/.test(s[i - 1])), ' ');
+}
+
 const MED = /^(rad|doc|mlt|pha|nur|vet|den|phs|mid|nut|rt)-/;
 const RULES = [
   { k: '核種上標', ok: p => MED.test(p), fn: s => s.replace(isoRe, m => m.replace(/^\d+m?/, x => [...x].map(c => SUP[c]).join(''))) },
@@ -28,14 +55,16 @@ const RULES = [
   { k: '括號空格', ok: () => true, fn: s => s.replace(/（ +(?=[A-Za-z])/g, '（').replace(/([A-Za-z.]) +）/g, '$1）').replace(/） +(?=[，。；：？、）])/g, '）') },
   { k: '句尾重複句號', ok: () => true, fn: s => s.replace(/([。？])\s+。\s*$/, '$1') },
   // tea 的空格是詞的分片，tou 有對話換人說話
-  { k: '折行空格', ok: p => !/^(tea|tou)-/.test(p), fn: s => s.split('\n').map(unwrap).join('\n') }
+  { k: '折行空格', ok: p => !/^(tea|tou)-/.test(p), fn: s => s.split('\n').map(unwrap).join('\n') },
+  { k: '列舉換行', ok: () => true, q: 1, fn: listGan },
+  { k: '列舉補空格', ok: () => true, q: 1, fn: listNum }
 ];
 
 // 就地清理一卷，回傳改動 [{n, field, k, from, to}]
 function fixPaper(pid, qs) {
   const log = [];
   const one = (n, field, v) => RULES.reduce((s, r) => {
-    if (!s || !r.ok(pid)) return s;
+    if (!s || !r.ok(pid) || (r.q && field !== 'q')) return s;
     const t = r.fn(s);
     if (t !== s) log.push({ n, field, k: r.k, from: s, to: t });
     return t;
@@ -62,7 +91,7 @@ if (require.main === module) {
     n++;
     for (const x of log) {
       cnt[x.k] = (cnt[x.k] || 0) + 1;
-      if (x.k === show) { let d = 0; while (x.from[d] === x.to[d]) d++; console.log(pid + ':' + x.n + x.field, x.from.slice(Math.max(0, d - 16), d + 12).replace(/\n/g, '⏎')); }
+      if (x.k === show) { let d = 0; while (d < x.from.length && x.from[d] === x.to[d]) d++; console.log(pid + ':' + x.n + x.field, x.from.slice(Math.max(0, d - 16), d + 12).replace(/\n/g, '⏎')); }
     }
     if (write) fs.writeFileSync(f, src.split('window.APP_EXAM_PAPERS =')[0] + 'window.APP_EXAM_PAPERS = window.APP_EXAM_PAPERS || {};\n' + `window.APP_EXAM_PAPERS['${pid}'] = ` + JSON.stringify(P, null, 1) + ';\n');
   }

@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "以間接免疫螢光染色法分析抗核抗體，呈現斑點型染色型態，顯示病人可能是下列何診斷？①紅斑性狼瘡②類風濕性關節炎 ③修格蘭氏症候群 ④進行性全身性硬化症 ⑤皮肌炎",
+   "q": "以間接免疫螢光染色法分析抗核抗體，呈現斑點型染色型態，顯示病人可能是下列何診斷？①紅斑性狼瘡 ②類風濕性關節炎 ③修格蘭氏症候群 ④進行性全身性硬化症 ⑤皮肌炎",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列病毒中，那些是可能引起胃腸炎的RNA病毒？①Rotavirus ②Sapovirus ③Adenovirus ④Astrovirus⑤Coronavirus",
+   "q": "下列病毒中，那些是可能引起胃腸炎的RNA病毒？①Rotavirus ②Sapovirus ③Adenovirus ④Astrovirus ⑤Coronavirus",
    "o": [
     "①②③④",
     "①②④⑤",

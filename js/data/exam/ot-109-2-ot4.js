@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列情境何者符合外在動機與內在動機同時受到回饋？①因對知識之渴求而研讀教科書，且考試獲得高分②工作表現佳，獲公司記功與頒給工作獎金 ③創作過程感受到內心的滿意與平靜 ④因為興趣而創作的作品，在市集販賣銷售一空",
+   "q": "下列情境何者符合外在動機與內在動機同時受到回饋？①因對知識之渴求而研讀教科書，且考試獲得高分 ②工作表現佳，獲公司記功與頒給工作獎金 ③創作過程感受到內心的滿意與平靜 ④因為興趣而創作的作品，在市集販賣銷售一空",
    "o": [
     "僅①④",
     "僅①②③",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "五大性格特質模式（Five-Factor Model）中的五大性格包括下列何者？①經驗開放性（open to experience）②社交性（social） ③盡責性（conscientiousness） ④外向性（extraversion） ⑤親和性（agreeableness） ⑥直覺性（intuition） ⑦攻擊性（aggressiveness） ⑧神經質（neuroticism）",
+   "q": "五大性格特質模式（Five-Factor Model）中的五大性格包括下列何者？①經驗開放性（open to experience） ②社交性（social） ③盡責性（conscientiousness） ④外向性（extraversion） ⑤親和性（agreeableness） ⑥直覺性（intuition） ⑦攻擊性（aggressiveness） ⑧神經質（neuroticism）",
    "o": [
     "①②③④⑤",
     "①③④⑤⑧",

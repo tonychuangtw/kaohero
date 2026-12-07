@@ -119,7 +119,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列肌肉中，何者可以使下顎骨向前伸出？①二腹肌 ②頦舌骨肌 ③下顎舌骨肌 ④咬肌⑤顳肌 ⑥外翼肌",
+   "q": "下列肌肉中，何者可以使下顎骨向前伸出？①二腹肌 ②頦舌骨肌 ③下顎舌骨肌 ④咬肌 ⑤顳肌 ⑥外翼肌",
    "o": [
     "僅①",
     "②⑤",
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "顏面外傷後，病人主訴下顎舌側及下唇區域麻痺，則該病人有可能是傷到下列那些神經？①頰神經（buccal nerve） ②舌神經（lingual nerve）③下齒槽神經（inferior alveolar nerve） ④耳顳神經（auriculotemporal nerve）",
+   "q": "顏面外傷後，病人主訴下顎舌側及下唇區域麻痺，則該病人有可能是傷到下列那些神經？①頰神經（buccal nerve） ②舌神經（lingual nerve） ③下齒槽神經（inferior alveolar nerve） ④耳顳神經（auriculotemporal nerve）",
    "o": [
     "①②③",
     "①③④",
@@ -938,7 +938,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "顳骨的關節隆突（articular eminence）之組織構造由關節面（articular surface）最表層往深層依序應該是：①纖維軟骨（fibrocartilage） ②緻密纖維組織（dense fibrous tissue）③骨質（bone） ④增殖區（proliferative zone）",
+   "q": "顳骨的關節隆突（articular eminence）之組織構造由關節面（articular surface）最表層往深層依序應該是：①纖維軟骨（fibrocartilage） ②緻密纖維組織（dense fibrous tissue） ③骨質（bone） ④增殖區（proliferative zone）",
    "o": [
     "①→③→②→④",
     "②→④→①→③",

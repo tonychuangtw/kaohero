@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為內因性牙齒變色（intrinsic discoloration）的原因？①齲齒 ②年紀大牙齒變黃 ③氟斑齒④Amalgam blue",
+   "q": "下列何者為內因性牙齒變色（intrinsic discoloration）的原因？①齲齒 ②年紀大牙齒變黃 ③氟斑齒 ④Amalgam blue",
    "o": [
     "僅③",
     "僅②③",

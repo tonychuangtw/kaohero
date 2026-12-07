@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會降低theophylline之廓清率（clearance）？①carbamazepine ②cimetidine ③clarithromycin④interferon ⑤phenytoin ⑥ciprofloxacin ⑦rifampin ⑧smoking",
+   "q": "下列何者會降低theophylline之廓清率（clearance）？①carbamazepine ②cimetidine ③clarithromycin ④interferon ⑤phenytoin ⑥ciprofloxacin ⑦rifampin ⑧smoking",
    "o": [
     "①②③⑥",
     "③④⑤⑦",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列那些口服抗癌藥，在體內會被代謝成fluorouracil？①capecitabine ②etoposide ③gefitinib④tegafur",
+   "q": "下列那些口服抗癌藥，在體內會被代謝成fluorouracil？①capecitabine ②etoposide ③gefitinib ④tegafur",
    "o": [
     "①④",
     "②③",

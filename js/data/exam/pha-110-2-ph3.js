@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列那些原因可能在溶離試驗中影響藥物的溶離度？①藥物的多晶型態 ②溶離槽的形狀 ③賦形劑組成④溶離液的體積 ⑤製造方法及過程",
+   "q": "下列那些原因可能在溶離試驗中影響藥物的溶離度？①藥物的多晶型態 ②溶離槽的形狀 ③賦形劑組成 ④溶離液的體積 ⑤製造方法及過程",
    "o": [
     "①②③④⑤",
     "僅①③④⑤",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列那些資料為建立level A IVIVC所需？①fraction of drug absorbed ②in vitro dissolution profile ③AUC④mean dissolution time（MDT）",
+   "q": "下列那些資料為建立level A IVIVC所需？①fraction of drug absorbed ②in vitro dissolution profile ③AUC ④mean dissolution time（MDT）",
    "o": [
     "①②",
     "②③",

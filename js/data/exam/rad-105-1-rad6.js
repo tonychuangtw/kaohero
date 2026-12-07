@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "64切面電腦斷層的SPECT-CT掃描儀在冠狀動脈疾病的評估上，除了可以提供心肌灌注相關訊息之外，還可以評估下列那些項目？①血管狹窄程度 ②心室功能 ③左心室收縮同步性④鈣化分數",
+   "q": "64切面電腦斷層的SPECT-CT掃描儀在冠狀動脈疾病的評估上，除了可以提供心肌灌注相關訊息之外，還可以評估下列那些項目？①血管狹窄程度 ②心室功能 ③左心室收縮同步性 ④鈣化分數",
    "o": [
     "③",
     "③④",
@@ -353,7 +353,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列用於心臟負壓試驗的藥物中，那幾項的作用機轉是「血管擴張」？①dopamine②dipyridamole ③adenosine ④dobutamine",
+   "q": "下列用於心臟負壓試驗的藥物中，那幾項的作用機轉是「血管擴張」？①dopamine ②dipyridamole ③adenosine ④dobutamine",
    "o": [
     "①②",
     "②③",
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "關於核醫胃排空檢查的敘述，下列何者錯誤？①受檢者在檢查前應隔夜禁食12小時 ②抽煙不影響檢查 ③通常將0.5～1.0 mCi的⁹⁹ᵐTc-sulfur colloid與雞蛋混合煮熟作為檢查用的食物④檢查用的食物可以慢慢享用、沒有時間限制",
+   "q": "關於核醫胃排空檢查的敘述，下列何者錯誤？①受檢者在檢查前應隔夜禁食12小時 ②抽煙不影響檢查 ③通常將0.5～1.0 mCi的⁹⁹ᵐTc-sulfur colloid與雞蛋混合煮熟作為檢查用的食物 ④檢查用的食物可以慢慢享用、沒有時間限制",
    "o": [
     "①②",
     "②③",
@@ -844,7 +844,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為單株抗體製備之正確步驟？①immunization ②production of monoclonal antibody ③selection of hybridoma ④fusion of cells ⑤preservation of hybridoma cells⑥cloning of hybridoma ⑦screening of antibody",
+   "q": "下列何者為單株抗體製備之正確步驟？①immunization ②production of monoclonal antibody ③selection of hybridoma ④fusion of cells ⑤preservation of hybridoma cells ⑥cloning of hybridoma ⑦screening of antibody",
    "o": [
     "①②③④⑤⑥⑦",
     "①④②⑤③⑦⑥",

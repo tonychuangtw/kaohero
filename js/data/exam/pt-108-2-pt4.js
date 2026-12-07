@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pt-108-2-pt4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "35歲大學畢業的張小姐被確診為多發性硬化症，下列那些症狀可以協助此病症的鑑別診斷？①雙眼視力模糊②右側肢體無力 ③反應慢 ④怕冷",
+   "q": "35歲大學畢業的張小姐被確診為多發性硬化症，下列那些症狀可以協助此病症的鑑別診斷？①雙眼視力模糊 ②右側肢體無力 ③反應慢 ④怕冷",
    "o": [
     "僅②③④",
     "僅①③④",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['pt-108-2-pt4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列各項評估，那些是屬於國際健康功能與身心障礙分類系統（ICF）中活動限制（activity limitation）面向的評估工具？①Brunnstrom stage ②Fugl-Meyer assessment scale ③Barthel Index ④ASIA scale⑤Romberg test ⑥Lawton-Brody IADL Scale ⑦Mini-mental Status Examination",
+   "q": "下列各項評估，那些是屬於國際健康功能與身心障礙分類系統（ICF）中活動限制（activity limitation）面向的評估工具？①Brunnstrom stage ②Fugl-Meyer assessment scale ③Barthel Index ④ASIA scale ⑤Romberg test ⑥Lawton-Brody IADL Scale ⑦Mini-mental Status Examination",
    "o": [
     "僅①⑤⑥",
     "僅②③④",

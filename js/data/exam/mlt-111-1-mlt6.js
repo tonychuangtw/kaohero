@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列細菌那些是氧化酶（oxidase）陰性？①Pseudomonas fluorescens ②Stenotrophomonas maltophilia③Acinetobacter baumannii ④Acinetobacter lwoffii ⑤Burkholderia pseudomallei",
+   "q": "下列細菌那些是氧化酶（oxidase）陰性？①Pseudomonas fluorescens ②Stenotrophomonas maltophilia ③Acinetobacter baumannii ④Acinetobacter lwoffii ⑤Burkholderia pseudomallei",
    "o": [
     "①②③",
     "②③④",

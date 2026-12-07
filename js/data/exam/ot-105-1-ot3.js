@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "請就移動功能的技巧訓練，由基本至進階的方式依序列出：①汽車轉位（car transfer）②床上轉位（bed transfer）③開車（driving）④馬桶及浴缸轉位（toilet and tub transfer）⑤墊上轉位（mat transfer）⑥床上位移（bed mobility）",
+   "q": "請就移動功能的技巧訓練，由基本至進階的方式依序列出：①汽車轉位（car transfer） ②床上轉位（bed transfer） ③開車（driving） ④馬桶及浴缸轉位（toilet and tub transfer） ⑤墊上轉位（mat transfer） ⑥床上位移（bed mobility）",
    "o": [
     "⑥⑤②④①③",
     "⑤②⑥①③④",
@@ -1042,7 +1042,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列那些方法可以有效適用於「半側忽略（hemi-neglect）」的評估？①面談（interview）②中線切截（line bisection） ③刪除測驗（cancellation test） ④姿勢模仿（posture imitation） ⑤圖畫測驗（drawing and copying）",
+   "q": "下列那些方法可以有效適用於「半側忽略（hemi-neglect）」的評估？①面談（interview） ②中線切截（line bisection） ③刪除測驗（cancellation test） ④姿勢模仿（posture imitation） ⑤圖畫測驗（drawing and copying）",
    "o": [
     "②③④",
     "①②③",

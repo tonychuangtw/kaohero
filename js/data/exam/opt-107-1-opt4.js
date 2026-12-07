@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['opt-107-1-opt4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "有關隱形眼鏡清潔保養步驟之順序，何者正確？①將鏡片放入保養液中至少 4-6 小時（disinfecting）②洗淨雙手 ③用保養液沖洗鏡片（rinsing） ④用手指搓洗鏡片（rubbing）",
+   "q": "有關隱形眼鏡清潔保養步驟之順序，何者正確？①將鏡片放入保養液中至少 4-6 小時（disinfecting） ②洗淨雙手 ③用保養液沖洗鏡片（rinsing） ④用手指搓洗鏡片（rubbing）",
    "o": [
     "①②③④",
     "②③①④",

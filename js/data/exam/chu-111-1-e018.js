@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e018'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "給予以下的設計：①概念設計（conceptual design） ②表格設計（table design） ③邏輯設計（logical design）④實體設計（physical design）。關於資料庫的設計，在需求分析階段完後，包括那些階段？",
+   "q": "給予以下的設計：①概念設計（conceptual design） ②表格設計（table design） ③邏輯設計（logical design） ④實體設計（physical design）。關於資料庫的設計，在需求分析階段完後，包括那些階段？",
    "o": [
     "①②③",
     "①②④",

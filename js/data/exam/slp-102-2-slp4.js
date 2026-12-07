@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "對 Reinke’s edema 的敘述，下列何者正確？①是聲帶“body”的部分水腫 ②和抽菸有很大的關係③雙側發生較多 ④和聲帶過度使用無關",
+   "q": "對 Reinke’s edema 的敘述，下列何者正確？①是聲帶“body”的部分水腫 ②和抽菸有很大的關係 ③雙側發生較多 ④和聲帶過度使用無關",
    "o": [
     "①③",
     "②③",
@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是 Reinke’s edema 病人嗓音常見的症狀？①又稱為 singer’s voice ②嘶啞性(husky)的嗓音③嗓音音調較高亢 ④經常影響到整條聲帶",
+   "q": "下列何者是 Reinke’s edema 病人嗓音常見的症狀？①又稱為 singer’s voice ②嘶啞性(husky)的嗓音 ③嗓音音調較高亢 ④經常影響到整條聲帶",
    "o": [
     "①②③④",
     "①②④",
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "在嗓音異常的病理分類上，下列選項何者是屬於嗓音使用不當所引起的？ ① 痙攣性嗓音異常（spasmodic dysphonia） ②老年性嗓音（presbyphonia） ③假聲帶發聲（ventricular phonation）④肌肉緊張性嗓音異常（muscular tension dysphonia）",
+   "q": "在嗓音異常的病理分類上，下列選項何者是屬於嗓音使用不當所引起的？ ① 痙攣性嗓音異常（spasmodic dysphonia） ②老年性嗓音（presbyphonia） ③假聲帶發聲（ventricular phonation） ④肌肉緊張性嗓音異常（muscular tension dysphonia）",
    "o": [
     "①②",
     "③④",
@@ -926,7 +926,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列那幾項技巧能改善咽部期吞嚥的啟動？①溫度觸覺刺激 ②給予較濃稠的食物 ③上聲門吞嚥法④吸吮吞嚥法",
+   "q": "下列那幾項技巧能改善咽部期吞嚥的啟動？①溫度觸覺刺激 ②給予較濃稠的食物 ③上聲門吞嚥法 ④吸吮吞嚥法",
    "o": [
     "①②",
     "①④",

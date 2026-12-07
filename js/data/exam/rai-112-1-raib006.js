@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raib006'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列處理器指令集中，何者是 CISC（Complex Instruction Set Computer）指令集？①Intel x86 ②RISC-V③ARM ④Intel 8051 ⑤MIPS",
+   "q": "下列處理器指令集中，何者是 CISC（Complex Instruction Set Computer）指令集？①Intel x86 ②RISC-V ③ARM ④Intel 8051 ⑤MIPS",
    "o": [
     "②③④",
     "①④",

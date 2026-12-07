@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列藥品中，建議應隨餐服用之組合何項最完整？①alendronate tab ②itraconazole cap③nateglinide tab ④orlistat cap",
+   "q": "下列藥品中，建議應隨餐服用之組合何項最完整？①alendronate tab ②itraconazole cap ③nateglinide tab ④orlistat cap",
    "o": [
     "僅①②③",
     "僅②④",

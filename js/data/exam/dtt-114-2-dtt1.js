@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['dtt-114-2-dtt1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "齒位 14（Universal 命名法）的牙齒通常有以下那幾個發育葉（developmental lobes）？ ①近心（mesial）②頰側（buccal） ③遠心（distal） ④舌側（lingual） ⑤近心頰側（mesiobuccal） ⑥遠心頰側（distobuccal）⑦近心舌側（mesiolingual）⑧遠心舌側（distolingual） ⑨第五牙葉（fifth）",
+   "q": "齒位 14（Universal 命名法）的牙齒通常有以下那幾個發育葉（developmental lobes）？ ①近心（mesial） ②頰側（buccal） ③遠心（distal） ④舌側（lingual） ⑤近心頰側（mesiobuccal） ⑥遠心頰側（distobuccal） ⑦近心舌側（mesiolingual） ⑧遠心舌側（distolingual） ⑨第五牙葉（fifth）",
    "o": [
     "①②③④",
     "僅⑤⑥⑦⑧",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['dtt-114-2-dtt1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "產生鑄造體表面粗糙現象的可能原因中，下列何者正確？①包埋材加熱升溫速度過快 ②合金過度加熱③鑄造時壓力不足 ④鑄型內殘存水分過多 ⑤蠟型上有氣泡",
+   "q": "產生鑄造體表面粗糙現象的可能原因中，下列何者正確？①包埋材加熱升溫速度過快 ②合金過度加熱 ③鑄造時壓力不足 ④鑄型內殘存水分過多 ⑤蠟型上有氣泡",
    "o": [
     "①②④⑤",
     "①②③④",

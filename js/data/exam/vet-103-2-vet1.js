@@ -46,7 +46,7 @@ window.APP_EXAM_PAPERS['vet-103-2-vet1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列有關乾酪化壞死的敘述，那些正確？①和凝固壞死相較，此為較慢性的病變 ②結核病的病灶中可見 ③假結核棒狀桿菌（Corynebacterium pseudotuberculosis）感染的病灶可見④病灶內均質的碎片都是被破壞的組織",
+   "q": "下列有關乾酪化壞死的敘述，那些正確？①和凝固壞死相較，此為較慢性的病變 ②結核病的病灶中可見 ③假結核棒狀桿菌（Corynebacterium pseudotuberculosis）感染的病灶可見 ④病灶內均質的碎片都是被破壞的組織",
    "o": [
     "①②③",
     "②③④",
@@ -228,7 +228,7 @@ window.APP_EXAM_PAPERS['vet-103-2-vet1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "維生素A缺乏症可造成上皮細胞那些病變？①化生（metaplasia） ②增生（hyperplasia）③回變（anaplasia） ④異生（dysplasia）",
+   "q": "維生素A缺乏症可造成上皮細胞那些病變？①化生（metaplasia） ②增生（hyperplasia） ③回變（anaplasia） ④異生（dysplasia）",
    "o": [
     "①②",
     "②③",
@@ -884,7 +884,7 @@ window.APP_EXAM_PAPERS['vet-103-2-vet1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "有關良性但具功能性之腎上腺皮質腫瘤的描述，何者正確？①常伴隨另一側腎上腺的萎縮②常會抑制腦下垂體ACTH的分泌 ③萎縮的腎上腺皮質有莢膜纖維及小球帶（zona glomerulosa）的保留 ④肉眼病變萎縮的腎上腺中髓質亦已消失",
+   "q": "有關良性但具功能性之腎上腺皮質腫瘤的描述，何者正確？①常伴隨另一側腎上腺的萎縮 ②常會抑制腦下垂體ACTH的分泌 ③萎縮的腎上腺皮質有莢膜纖維及小球帶（zona glomerulosa）的保留 ④肉眼病變萎縮的腎上腺中髓質亦已消失",
    "o": [
     "①②③",
     "①②④",

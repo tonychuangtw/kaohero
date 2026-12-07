@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列那些抗癲癇藥物可用於治療失神性癲癇（absence seizures）？①phenytoin ②valproate③ethosuximide ④gabapentin",
+   "q": "下列那些抗癲癇藥物可用於治療失神性癲癇（absence seizures）？①phenytoin ②valproate ③ethosuximide ④gabapentin",
    "o": [
     "①②",
     "②③",

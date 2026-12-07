@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psya001'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "有關心理發展的天性與教養爭議，下列分組何者最正確？①Charles Darwin ②John Locke③John Watson ④Jean-Jacques Rousseau ⑤Noam Chomsky",
+   "q": "有關心理發展的天性與教養爭議，下列分組何者最正確？①Charles Darwin ②John Locke ③John Watson ④Jean-Jacques Rousseau ⑤Noam Chomsky",
    "o": [
     "①②③vs.④⑤",
     "②③④vs.①⑤",

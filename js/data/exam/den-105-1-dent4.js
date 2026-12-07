@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "一般建議要符合下列何要件，才可於拔牙後立即進行牙科植體之種植？①牙齒並無嚴重感染②齒槽內壁與植體表面縫隙要小於5 mm ③植體植入後要能維持穩定",
+   "q": "一般建議要符合下列何要件，才可於拔牙後立即進行牙科植體之種植？①牙齒並無嚴重感染 ②齒槽內壁與植體表面縫隙要小於5 mm ③植體植入後要能維持穩定",
    "o": [
     "只有①",
     "只有②",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "患者因右側顎下區（submaxillary region）腫大，尤其在飯後特別腫脹，理學檢查發現右顎下區摸到一軟性壓痛腫塊，口腔內檢查發現口底唾液腺開口有紅腫，開口處有一黃白色硬塊。（請依此回答下列3題）1.下列X光影像何者較能診斷出問題？①skull film（P-A view） ②panoramic film③occlusal film ④sialogram",
+   "q": "患者因右側顎下區（submaxillary region）腫大，尤其在飯後特別腫脹，理學檢查發現右顎下區摸到一軟性壓痛腫塊，口腔內檢查發現口底唾液腺開口有紅腫，開口處有一黃白色硬塊。（請依此回答下列3題）1.下列X光影像何者較能診斷出問題？①skull film（P-A view） ②panoramic film ③occlusal film ④sialogram",
    "o": [
     "①②③",
     "②③④",

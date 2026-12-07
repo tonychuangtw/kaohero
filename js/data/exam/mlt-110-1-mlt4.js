@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細胞具有吞噬細菌之活性？①單核球（Monocyte） ②嗜中性白血球（Neutrophil） ③NK細胞④T細胞",
+   "q": "下列何種細胞具有吞噬細菌之活性？①單核球（Monocyte） ②嗜中性白血球（Neutrophil） ③NK細胞 ④T細胞",
    "o": [
     "①②",
     "①③",

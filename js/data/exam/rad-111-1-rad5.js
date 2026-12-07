@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "為了解決腫瘤缺氧問題，可藉由下列那些藥物毒殺缺氧腫瘤細胞？①mitomycin C ②metronidazole③tirapazamine ④bleomycin",
+   "q": "為了解決腫瘤缺氧問題，可藉由下列那些藥物毒殺缺氧腫瘤細胞？①mitomycin C ②metronidazole ③tirapazamine ④bleomycin",
    "o": [
     "僅①②③",
     "僅②③④",

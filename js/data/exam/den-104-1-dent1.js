@@ -964,7 +964,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "細胞膜的組成會決定膜的特性，請問流動性（fluidity）由下列那些決定？①fatty acids②proteins ③carbohydrates ④cholesterol",
+   "q": "細胞膜的組成會決定膜的特性，請問流動性（fluidity）由下列那些決定？①fatty acids ②proteins ③carbohydrates ④cholesterol",
    "o": [
     "僅①④",
     "僅②③",

@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "放射治療採用分次照射的4 Rs基礎中，那些可減少正常組織的傷害？①repair ②reassortment③repopulation ④reoxygenation",
+   "q": "放射治療採用分次照射的4 Rs基礎中，那些可減少正常組織的傷害？①repair ②reassortment ③repopulation ④reoxygenation",
    "o": [
     "①②",
     "①③",
@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "立體定位軀體放射治療（SBRT）為治療下列那些惡性腫瘤之放射治療模式？①肺癌 ②肝癌 ③淋巴癌④脊椎轉移",
+   "q": "立體定位軀體放射治療（SBRT）為治療下列那些惡性腫瘤之放射治療模式？①肺癌 ②肝癌 ③淋巴癌 ④脊椎轉移",
    "o": [
     "①②③",
     "①②④",
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列那些會影響光子射束照野中心軸之百分深度劑量分布？①照野大小 ②射束通量 ③射源至皮膚距離④光子能量",
+   "q": "下列那些會影響光子射束照野中心軸之百分深度劑量分布？①照野大小 ②射束通量 ③射源至皮膚距離 ④光子能量",
    "o": [
     "①②③",
     "②③④",
@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "組織插種近接治療（interstitial brachytherapy）為目前治療下列那些惡性腫瘤之治療選項之一？①攝護腺癌②乳癌 ③子宮頸癌",
+   "q": "組織插種近接治療（interstitial brachytherapy）為目前治療下列那些惡性腫瘤之治療選項之一？①攝護腺癌 ②乳癌 ③子宮頸癌",
    "o": [
     "僅①②",
     "僅②③",
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "立體定位放射手術包含下列那些特性？①使用立體定位裝置 ②使用非共平面之射束 ③較高之劑量順形度④照野邊緣處具有較低之劑量梯度",
+   "q": "立體定位放射手術包含下列那些特性？①使用立體定位裝置 ②使用非共平面之射束 ③較高之劑量順形度 ④照野邊緣處具有較低之劑量梯度",
    "o": [
     "僅③④",
     "僅①②④",
@@ -1028,7 +1028,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "測量近接治療射源，下列那些測量項目可以用來敘述射源強度（source strength）的特性？①活度（activity）②空氣克馬強度 ③鐳當量（equivalent mass of radium） ④均勻性 ⑤對稱性",
+   "q": "測量近接治療射源，下列那些測量項目可以用來敘述射源強度（source strength）的特性？①活度（activity） ②空氣克馬強度 ③鐳當量（equivalent mass of radium） ④均勻性 ⑤對稱性",
    "o": [
     "①②③",
     "②③④",

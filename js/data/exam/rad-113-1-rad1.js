@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列有關表皮（epidermis）的細胞層從最深排列到最表層的順序何者正確？①棘層（stratum spinosum）②角質層（stratum corneum） ③基底層（stratum basale） ④顆粒層（stratum granulosum）",
+   "q": "下列有關表皮（epidermis）的細胞層從最深排列到最表層的順序何者正確？①棘層（stratum spinosum） ②角質層（stratum corneum） ③基底層（stratum basale） ④顆粒層（stratum granulosum）",
    "o": [
     "①②③④",
     "④①③②",
@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "關於各種白血球（leukocyte）的數量由多至少的排列順序，下列何者最適當？①淋巴球（lymphocyte）②單核球（monocyte） ③嗜中性球（neutrophil） ④嗜酸性球（eosinophil） ⑤嗜鹼性球（basophil）",
+   "q": "關於各種白血球（leukocyte）的數量由多至少的排列順序，下列何者最適當？①淋巴球（lymphocyte） ②單核球（monocyte） ③嗜中性球（neutrophil） ④嗜酸性球（eosinophil） ⑤嗜鹼性球（basophil）",
    "o": [
     "①②③④⑤",
     "①③④⑤②",

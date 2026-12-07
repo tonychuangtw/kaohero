@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph4'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "為達最佳療效或避免胃腸不適，下列何者於使用時不宜整粒吞服？①nicotine lozenge ②nitroglycerin tablet③olanzapine tablet ④lansoprazole OD tablet",
+   "q": "為達最佳療效或避免胃腸不適，下列何者於使用時不宜整粒吞服？①nicotine lozenge ②nitroglycerin tablet ③olanzapine tablet ④lansoprazole OD tablet",
    "o": [
     "①②④",
     "①③④",

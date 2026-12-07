@@ -892,7 +892,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "有關Fick's law of diffusion，下列敘述何者正確？①用來探討facilitated diffusion的速率 ②用來探討passive diffusion的速率③擴散速率與diffusion coefficient呈反比 ④擴散速率與permeability coefficient呈正比",
+   "q": "有關Fick's law of diffusion，下列敘述何者正確？①用來探討facilitated diffusion的速率 ②用來探討passive diffusion的速率 ③擴散速率與diffusion coefficient呈反比 ④擴散速率與permeability coefficient呈正比",
    "o": [
     "①②",
     "①③",

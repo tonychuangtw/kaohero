@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "「中華民國牙體技術師公會全國聯合會專業倫理規範與公約」內容有三大項，分別為同業倫理、對醫師倫理及對病患倫理，而對病患倫理包含 1979 年 Tom L. Beauchamp 和 James F. Childress 所提四項生物醫學倫理原則（The Principles of Biomedical Ethics）中的那兩項？①自主原則 ②不傷害原則 ③行善原則④正義原則",
+   "q": "「中華民國牙體技術師公會全國聯合會專業倫理規範與公約」內容有三大項，分別為同業倫理、對醫師倫理及對病患倫理，而對病患倫理包含 1979 年 Tom L. Beauchamp 和 James F. Childress 所提四項生物醫學倫理原則（The Principles of Biomedical Ethics）中的那兩項？①自主原則 ②不傷害原則 ③行善原則 ④正義原則",
    "o": [
     "①②",
     "②③",

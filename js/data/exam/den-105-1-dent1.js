@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "當你為病患拔除阻生性下顎第三大臼齒前，需要向病患或家屬解釋手術過程或術後可能遭遇神經傷害的風險，下列何者為較可能被傷害的神經？①頰神經（buccal nerve） ②下齒槽神經（inferior alveolar nerve） ③篩神經（ethmoid nerve） ④舌神經（lingual nerve）⑤外翼神經（lateral pterygoid nerve）",
+   "q": "當你為病患拔除阻生性下顎第三大臼齒前，需要向病患或家屬解釋手術過程或術後可能遭遇神經傷害的風險，下列何者為較可能被傷害的神經？①頰神經（buccal nerve） ②下齒槽神經（inferior alveolar nerve） ③篩神經（ethmoid nerve） ④舌神經（lingual nerve） ⑤外翼神經（lateral pterygoid nerve）",
    "o": [
     "僅①②④",
     "僅①③④",
@@ -767,7 +767,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "關於下圖中箭頭所指的區域，下列敘述何者正確？ ①K為造牙本質細胞層（odontoblast layer）②K為細胞豐富區（cell-rich zone） ③L為魏爾氏區（zone of Weil） ④L為反射區（zone ofreflexion）",
+   "q": "關於下圖中箭頭所指的區域，下列敘述何者正確？ ①K為造牙本質細胞層（odontoblast layer） ②K為細胞豐富區（cell-rich zone） ③L為魏爾氏區（zone of Weil） ④L為反射區（zone ofreflexion）",
    "o": [
     "①③",
     "②③",

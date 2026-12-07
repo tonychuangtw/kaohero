@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "小寶寫字時都將手臂靠在桌面上或緊貼身體或聳肩，且上肢的動作很僵硬。可以使用下列那些治療活動來改善小寶的書寫技巧：①在黑板上畫圖或寫字 ②用小狗趴的姿勢畫圖或寫字 ③使用握筆器 ④使用重量筆⑤趴在滑板車上用手走路",
+   "q": "小寶寫字時都將手臂靠在桌面上或緊貼身體或聳肩，且上肢的動作很僵硬。可以使用下列那些治療活動來改善小寶的書寫技巧：①在黑板上畫圖或寫字 ②用小狗趴的姿勢畫圖或寫字 ③使用握筆器 ④使用重量筆 ⑤趴在滑板車上用手走路",
    "o": [
     "①②③④⑤",
     "僅①②③⑤",
@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列手部抓握形式，按照發展的先後順序排列：①radial grasp ②pincer grasp ③cylindrical grasp④ulnar grasp ⑤lateral pinch",
+   "q": "下列手部抓握形式，按照發展的先後順序排列：①radial grasp ②pincer grasp ③cylindrical grasp ④ulnar grasp ⑤lateral pinch",
    "o": [
     "①④②⑤③",
     "④①③②⑤",

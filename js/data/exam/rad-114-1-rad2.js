@@ -927,7 +927,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "將下列輻射的直線能量轉移（LET）由大到小排序：①2.5 MeV α particle ②250 kV X-ray③⁶⁰Co γ-ray ④10 MeV proton",
+   "q": "將下列輻射的直線能量轉移（LET）由大到小排序：①2.5 MeV α particle ②250 kV X-ray ③⁶⁰Co γ-ray ④10 MeV proton",
    "o": [
     "①②③④",
     "④③②①",

@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "根據呼吸治療師法第 9 條，下列何者不得發給職業執照？①經撤銷或廢止呼吸治療師證書者②經廢止呼吸治療師執業執照未滿一年者 ③罹患精神疾病或身體狀況違常，經主管機關認定不能執行業務者 ④在當地執業未滿一年者",
+   "q": "根據呼吸治療師法第 9 條，下列何者不得發給職業執照？①經撤銷或廢止呼吸治療師證書者 ②經廢止呼吸治療師執業執照未滿一年者 ③罹患精神疾病或身體狀況違常，經主管機關認定不能執行業務者 ④在當地執業未滿一年者",
    "o": [
     "僅①④",
     "僅①②",
@@ -614,7 +614,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是高壓氧治療的相對禁忌症（relative contraindication）？①old CVA ②history of seizure disorder ③active peptic ulcer without bleeding ④inner ear infection⑤hypertension ⑥diabetes mellitus type 2",
+   "q": "下列那些是高壓氧治療的相對禁忌症（relative contraindication）？①old CVA ②history of seizure disorder ③active peptic ulcer without bleeding ④inner ear infection ⑤hypertension ⑥diabetes mellitus type 2",
    "o": [
     "僅①②③",
     "僅④⑤⑥",
@@ -975,7 +975,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "選擇居家型呼吸器時，下列那些功能必須優先考量？①蓄電功能 ②PEEP/CPAP設定功能③警報系統 ④FiO₂設定功能 ⑤病人尖峰氣道壓 ⑥呼氣潮氣容積",
+   "q": "選擇居家型呼吸器時，下列那些功能必須優先考量？①蓄電功能 ②PEEP/CPAP設定功能 ③警報系統 ④FiO₂設定功能 ⑤病人尖峰氣道壓 ⑥呼氣潮氣容積",
    "o": [
     "僅①②④",
     "僅①③④",

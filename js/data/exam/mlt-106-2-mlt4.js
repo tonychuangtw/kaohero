@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "白血球滲出血管（leukocyte extravasation）的步驟排列順序為何？①activation ②adhesion ③migration④rolling",
+   "q": "白血球滲出血管（leukocyte extravasation）的步驟排列順序為何？①activation ②adhesion ③migration ④rolling",
    "o": [
     "①②③④",
     "②①④③",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Toll-like receptor具有下列那些domain？①leucine-rich domain ②proline-rich domain ③TIR domain④immunoglobulin domain",
+   "q": "Toll-like receptor具有下列那些domain？①leucine-rich domain ②proline-rich domain ③TIR domain ④immunoglobulin domain",
    "o": [
     "①④",
     "①③",

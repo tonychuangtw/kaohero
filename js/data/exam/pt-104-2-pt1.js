@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "執行伏地挺身動作時，那些肌肉可以直接影響肘關節伸直？①前鋸肌（serratus anterior）②胸大肌（pectoralis major） ③肱三頭肌（triceps brachii） ④肘肌（anconeus）",
+   "q": "執行伏地挺身動作時，那些肌肉可以直接影響肘關節伸直？①前鋸肌（serratus anterior） ②胸大肌（pectoralis major） ③肱三頭肌（triceps brachii） ④肘肌（anconeus）",
    "o": [
     "僅③",
     "僅②③④",

@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列那些抗生素可抑制folinic acid合成路徑？① amikacin ② sulfonamides ③trimethoprim④ kanamycin",
+   "q": "下列那些抗生素可抑制folinic acid合成路徑？① amikacin ② sulfonamides ③trimethoprim ④ kanamycin",
    "o": [
     "①②",
     "②③",
@@ -986,7 +986,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列那些抗黴菌的機制是抑制麥角醇（ergosterol）合成？①Polyene ②Azole ③Allylamine④Flucytosine",
+   "q": "下列那些抗黴菌的機制是抑制麥角醇（ergosterol）合成？①Polyene ②Azole ③Allylamine ④Flucytosine",
    "o": [
     "①②",
     "②③",

@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "病人若感染肺炎後，同時發生脾臟肥大，應考慮的診斷可能為？ ①鸚鵡熱（Psittacosis）②腺病毒（Adenovirus） ③Q熱（Q fever） ④呼吸融合病毒（Respiratory syncytial virus）",
+   "q": "病人若感染肺炎後，同時發生脾臟肥大，應考慮的診斷可能為？ ①鸚鵡熱（Psittacosis） ②腺病毒（Adenovirus） ③Q熱（Q fever） ④呼吸融合病毒（Respiratory syncytial virus）",
    "o": [
     "① + ②",
     "③ + ④",

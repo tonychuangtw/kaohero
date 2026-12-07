@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "在granulocyte的成熟過程中，下列那些細胞同時具有分化和分裂的能力？①myeloblast ②promyelocyte ③metamyelocyte④myelocyte",
+   "q": "在granulocyte的成熟過程中，下列那些細胞同時具有分化和分裂的能力？①myeloblast ②promyelocyte ③metamyelocyte ④myelocyte",
    "o": [
     "①②③",
     "②③④",
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "當懷疑栓塞病人是因protein S缺乏時，下列何種檢驗為第一線篩檢試驗？①C4b binding protein ②Free protein S antigen③Total protein S antigen ④Protein S clotting function",
+   "q": "當懷疑栓塞病人是因protein S缺乏時，下列何種檢驗為第一線篩檢試驗？①C4b binding protein ②Free protein S antigen ③Total protein S antigen ④Protein S clotting function",
    "o": [
     "①②",
     "①③",

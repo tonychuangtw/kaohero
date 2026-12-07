@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['chu-114-1-e024'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列那些學者對於書目計量學、資訊計量學及科研計量學具有重大的貢獻？①Samuel C. Bradford②Eugene Garfield ③Alfred J. Lotka ④Tefko Saracevic ⑤George K. Zipf",
+   "q": "下列那些學者對於書目計量學、資訊計量學及科研計量學具有重大的貢獻？①Samuel C. Bradford ②Eugene Garfield ③Alfred J. Lotka ④Tefko Saracevic ⑤George K. Zipf",
    "o": [
     "①②③④",
     "①②③⑤",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['chu-114-1-e024'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列那些作法屬於合法的學術文獻開放取用的綠色途徑？①發行內容全面免費公開上網的學術期刊②由作者將論文內容公開在個人網站或學術社群網站中 ③由作者所屬學術機構將論文典藏並全文公開在機構典藏中 ④將付費期刊的內容轉存並公布於公開可取用的典藏庫（如 Sci Hub）",
+   "q": "下列那些作法屬於合法的學術文獻開放取用的綠色途徑？①發行內容全面免費公開上網的學術期刊 ②由作者將論文內容公開在個人網站或學術社群網站中 ③由作者所屬學術機構將論文典藏並全文公開在機構典藏中 ④將付費期刊的內容轉存並公布於公開可取用的典藏庫（如 Sci Hub）",
    "o": [
     "①②",
     "①④",

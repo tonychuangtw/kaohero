@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列那些外毒素（exotoxin）為bipartite toxin（A-B subunits）？①diphtheria toxin②streptolysin S ③cholera toxin ④pertussis toxin ⑤Shiga toxin ⑥Staphylococcus enterotoxin",
+   "q": "下列那些外毒素（exotoxin）為bipartite toxin（A-B subunits）？①diphtheria toxin ②streptolysin S ③cholera toxin ④pertussis toxin ⑤Shiga toxin ⑥Staphylococcus enterotoxin",
    "o": [
     "僅①②③④",
     "僅①③④⑤",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是第一線的抗結核藥物？①Streptomycin ②Kanamycin ③Rifampin④Ethambutol",
+   "q": "下列那些是第一線的抗結核藥物？①Streptomycin ②Kanamycin ③Rifampin ④Ethambutol",
    "o": [
     "①②",
     "②③",

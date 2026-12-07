@@ -233,7 +233,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent6'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "成人的骨性前牙開咬（skeletal anterior open bite）的形態特徵為何？①mandibular plane angle較大②lower anterior facial height較大 ③下顎枝（ramus）較長 ④上顎前牙萌發不足 ⑤gonial angle較大",
+   "q": "成人的骨性前牙開咬（skeletal anterior open bite）的形態特徵為何？①mandibular plane angle較大 ②lower anterior facial height較大 ③下顎枝（ramus）較長 ④上顎前牙萌發不足 ⑤gonial angle較大",
    "o": [
     "①②③",
     "①②⑤",
@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent6'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "牙齒脫落（avulsion）之牙齒保存可以用下列那些溶液保存？①Hanks 緩衝液體 ②等張食鹽水 ③雙氧水④牛奶 ⑤次氯酸鈉溶液",
+   "q": "牙齒脫落（avulsion）之牙齒保存可以用下列那些溶液保存？①Hanks 緩衝液體 ②等張食鹽水 ③雙氧水 ④牛奶 ⑤次氯酸鈉溶液",
    "o": [
     "①②③",
     "①②④",

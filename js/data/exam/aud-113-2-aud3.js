@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['aud-113-2-aud3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "聽性腦幹反應（ABR）的電位很小，容易受到雜訊干擾，下列那些方法或措施可用來降低雜訊以得到較好的訊號？①利用差別放大（differential amplification） ②使用帶通濾波（bandpass filtering）③平均加算結果（averaging） ④利用連續性高通遮蔽（sequential high pass masking）",
+   "q": "聽性腦幹反應（ABR）的電位很小，容易受到雜訊干擾，下列那些方法或措施可用來降低雜訊以得到較好的訊號？①利用差別放大（differential amplification） ②使用帶通濾波（bandpass filtering） ③平均加算結果（averaging） ④利用連續性高通遮蔽（sequential high pass masking）",
    "o": [
     "僅③",
     "僅②③",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['aud-113-2-aud3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "與晚潛時反應（late latency response）相比，下列有關早潛時反應（early latency response）的敘述，何者最為適當？①所需的刺激速率較低 ②反應頻率組成較低 ③較不容易受警醒度（alertness）影響④反應波幅較小 ⑤噪音波幅較大",
+   "q": "與晚潛時反應（late latency response）相比，下列有關早潛時反應（early latency response）的敘述，何者最為適當？①所需的刺激速率較低 ②反應頻率組成較低 ③較不容易受警醒度（alertness）影響 ④反應波幅較小 ⑤噪音波幅較大",
    "o": [
     "①②",
     "③④",

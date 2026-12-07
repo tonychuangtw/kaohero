@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['psy-104-1-psya001'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列那些向度最適於用來區分抑制型（inhibited）與非抑制型（uninhibited）氣質？①易恐情緒（fearful distress） ②易怒情緒（irritable distress） ③正向情感（positive affect） ④活動程度（activity level）⑤注意力定向與轉移（duration of orienting or interest） ⑥生理節奏的規律性（rhythmicity）",
+   "q": "下列那些向度最適於用來區分抑制型（inhibited）與非抑制型（uninhibited）氣質？①易恐情緒（fearful distress） ②易怒情緒（irritable distress） ③正向情感（positive affect） ④活動程度（activity level） ⑤注意力定向與轉移（duration of orienting or interest） ⑥生理節奏的規律性（rhythmicity）",
    "o": [
     "②⑥",
     "①③",

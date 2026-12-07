@@ -633,7 +633,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "阻擦音（obstruents）包含那些？①塞音（stops） ②流音（liquids） ③滑音（glides） ④塞擦音（affricates）⑤擦音（fricatives）",
+   "q": "阻擦音（obstruents）包含那些？①塞音（stops） ②流音（liquids） ③滑音（glides） ④塞擦音（affricates） ⑤擦音（fricatives）",
    "o": [
     "①②④",
     "②③",

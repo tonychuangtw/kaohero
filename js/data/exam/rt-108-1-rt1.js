@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列有關胎兒血紅素（HbF）的敘述，何者正確？①HbF在胎兒成熟後期逐漸被成人血紅素（HbA）取代②HbF有兩個α多肽鏈及兩個γ多肽鏈構成 ③HbF較母體的HbA對氧氣親和力低",
+   "q": "下列有關胎兒血紅素（HbF）的敘述，何者正確？①HbF在胎兒成熟後期逐漸被成人血紅素（HbA）取代 ②HbF有兩個α多肽鏈及兩個γ多肽鏈構成 ③HbF較母體的HbA對氧氣親和力低",
    "o": [
     "①②③",
     "僅①③",
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列抗心律不整藥物中，那些藥物的常見不良反應包括支氣管收縮？①propranolol ②digoxin③verapamil ④adenosine ⑤propafenone",
+   "q": "下列抗心律不整藥物中，那些藥物的常見不良反應包括支氣管收縮？①propranolol ②digoxin ③verapamil ④adenosine ⑤propafenone",
    "o": [
     "僅①②③",
     "僅③④⑤",

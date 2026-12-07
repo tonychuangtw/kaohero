@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['vet-104-2-vet5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者分別為Avibacterium paragallinarum生長所需之V因子及X因子？①lysine ②NAD③hemin ④glutamine",
+   "q": "下列何者分別為Avibacterium paragallinarum生長所需之V因子及X因子？①lysine ②NAD ③hemin ④glutamine",
    "o": [
     "①②",
     "②③",

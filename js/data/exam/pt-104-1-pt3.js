@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "當膝關節屈曲（flexion）時，進行髖關節屈曲被動關節活動時，下列那些因子可能造成緊（firm）的終末感覺（end-feel），而非軟（soft）的終末感覺？①膕旁肌（hamstring）太緊②股四頭肌（quadriceps）太緊 ③臀大肌（gluteus maximum）太緊 ④後側關節囊（posterior joint capsule）太緊",
+   "q": "當膝關節屈曲（flexion）時，進行髖關節屈曲被動關節活動時，下列那些因子可能造成緊（firm）的終末感覺（end-feel），而非軟（soft）的終末感覺？①膕旁肌（hamstring）太緊 ②股四頭肌（quadriceps）太緊 ③臀大肌（gluteus maximum）太緊 ④後側關節囊（posterior joint capsule）太緊",
    "o": [
     "僅①②",
     "僅②③",

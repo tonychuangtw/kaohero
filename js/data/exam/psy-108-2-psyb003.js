@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psyb003'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Dyregrov（1989）認為創傷事件後，進行心理減壓（psychological debriefing）時，除了開始的介紹與最後結束，其餘步驟的順序下列何者正確？①正常化 ②情緒反應 ③未來計畫④想法和印象 ⑤期待和事實",
+   "q": "Dyregrov（1989）認為創傷事件後，進行心理減壓（psychological debriefing）時，除了開始的介紹與最後結束，其餘步驟的順序下列何者正確？①正常化 ②情緒反應 ③未來計畫 ④想法和印象 ⑤期待和事實",
    "o": [
     "①②④③⑤",
     "②④⑤①③",

@@ -712,7 +712,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt3'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列那些方法是用來測量耗氧量？①菲克方法（Fick method） ②吸入和吐出氣體的分析③通氣／灌流掃描（ / scans）",
+   "q": "下列那些方法是用來測量耗氧量？①菲克方法（Fick method） ②吸入和吐出氣體的分析 ③通氣／灌流掃描（ / scans）",
    "o": [
     "僅①",
     "僅①②",
@@ -870,7 +870,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Puritan Bennett 公司出產兩款呼吸器，可用於呼吸道正壓治療（positive airway pressure therapy），下列敘述何者正確？①Bennett PR2 是靠電力驅動（electrically powered）②Bennett AP-5 是靠氣體驅動（gas powered） ③Bennett AP-5 擁有內建的壓縮機（compressor）",
+   "q": "Puritan Bennett 公司出產兩款呼吸器，可用於呼吸道正壓治療（positive airway pressure therapy），下列敘述何者正確？①Bennett PR2 是靠電力驅動（electrically powered） ②Bennett AP-5 是靠氣體驅動（gas powered） ③Bennett AP-5 擁有內建的壓縮機（compressor）",
    "o": [
     "僅②",
     "僅①②",
@@ -912,7 +912,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "肺部擴張治療當中有關正壓呼吸輔助（positive airway pressure）的適應症有那些？①減少慢性阻塞性肺病患者產生氣體滯積（air-trapping） ②幫助慢性阻塞性肺病患者的痰液清出③預防或恢復肺部擴張不全（atelectasis） ④使支氣管擴張劑的輸送達到最佳",
+   "q": "肺部擴張治療當中有關正壓呼吸輔助（positive airway pressure）的適應症有那些？①減少慢性阻塞性肺病患者產生氣體滯積（air-trapping） ②幫助慢性阻塞性肺病患者的痰液清出 ③預防或恢復肺部擴張不全（atelectasis） ④使支氣管擴張劑的輸送達到最佳",
    "o": [
     "僅①②③",
     "僅①②④",
@@ -926,7 +926,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種病人不適合進行姿勢引流（postural drainage）？①顱內壓力（intracranial pressure）大於 20 mm Hg ②急性脊椎損傷（acute spinal injury） ③膿胸（empyema）④休克",
+   "q": "下列那一種病人不適合進行姿勢引流（postural drainage）？①顱內壓力（intracranial pressure）大於 20 mm Hg ②急性脊椎損傷（acute spinal injury） ③膿胸（empyema） ④休克",
    "o": [
     "僅①③④",
     "僅②③",

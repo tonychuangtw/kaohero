@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述何者為再生不良性貧血（aplastic anemia）患者可能的臨床表現？①心搏過速（tachycardia）②牙齦出血（gingival hemorrhage） ③口腔黏膜瘀斑（oral mucosal ecchymoses） ④口腔潰瘍（oral ulcerations）",
+   "q": "下列敘述何者為再生不良性貧血（aplastic anemia）患者可能的臨床表現？①心搏過速（tachycardia） ②牙齦出血（gingival hemorrhage） ③口腔黏膜瘀斑（oral mucosal ecchymoses） ④口腔潰瘍（oral ulcerations）",
    "o": [
     "①②③④",
     "僅①②③",

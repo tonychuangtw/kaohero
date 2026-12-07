@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "施測徒手肌力測驗包含六步驟，由開始施測到結束依序排列應為下列何者？①擺位（position）②觀察（observe） ③觸摸感覺（palpate） ④施加阻力（resist） ⑤分級（grading） ⑥固定（stabilize）",
+   "q": "施測徒手肌力測驗包含六步驟，由開始施測到結束依序排列應為下列何者？①擺位（position） ②觀察（observe） ③觸摸感覺（palpate） ④施加阻力（resist） ⑤分級（grading） ⑥固定（stabilize）",
    "o": [
     "①②③⑥④⑤",
     "①⑥③②④⑤",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "類風濕性關節炎（rheumatoid arthritis）患者在手部可能出現下列那些症狀？①近端指間關節（PIP joint）紡錘狀腫大 ②關節脫臼 ③哈柏登氏結節（Heberden’s nodes） ④扳機指⑤掌指關節橈側偏移（radial drift） ⑥包查氏結節（Bouchard’s nodes）",
+   "q": "類風濕性關節炎（rheumatoid arthritis）患者在手部可能出現下列那些症狀？①近端指間關節（PIP joint）紡錘狀腫大 ②關節脫臼 ③哈柏登氏結節（Heberden’s nodes） ④扳機指 ⑤掌指關節橈側偏移（radial drift） ⑥包查氏結節（Bouchard’s nodes）",
    "o": [
     "①②④",
     "①②③⑤",
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "分析一個活動所包含的要素，需包括那些項目？① 完成此活動所需的技巧② 完成此活動所需的身體構造與功能③ 活動的步驟順序④ 所需物品的特性⑤ 對個案的描述",
+   "q": "分析一個活動所包含的要素，需包括那些項目？① 完成此活動所需的技巧 ② 完成此活動所需的身體構造與功能 ③ 活動的步驟順序 ④ 所需物品的特性 ⑤ 對個案的描述",
    "o": [
     "①②③④⑤",
     "僅①②③④",

@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['vet-103-1-vet1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列那些疾病在臨床及胃腸肉眼病變上不易區別？①牛冠狀病毒感染症 ②牛瘟 ③惡性卡他熱④牛病毒性下痢",
+   "q": "下列那些疾病在臨床及胃腸肉眼病變上不易區別？①牛冠狀病毒感染症 ②牛瘟 ③惡性卡他熱 ④牛病毒性下痢",
    "o": [
     "①②③",
     "①③④",
@@ -704,7 +704,7 @@ window.APP_EXAM_PAPERS['vet-103-1-vet1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列那些病原菌容易引發牛肉芽腫性乳房炎？①Nocardia sp. ②Cryptococcus sp. ③E. coli④Mycobacterium spp.",
+   "q": "下列那些病原菌容易引發牛肉芽腫性乳房炎？①Nocardia sp. ②Cryptococcus sp. ③E. coli ④Mycobacterium spp.",
    "o": [
     "①③④",
     "②③④",

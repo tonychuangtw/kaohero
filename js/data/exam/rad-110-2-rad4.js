@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列那些為評估zygomatic arches常用的攝影方法？①submentovertex（SMV） ②modified Towne method③Caldwell method ④Rhese method",
+   "q": "下列那些為評估zygomatic arches常用的攝影方法？①submentovertex（SMV） ②modified Towne method ③Caldwell method ④Rhese method",
    "o": [
     "①②",
     "②③",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "正常左側頸部超音波掃描橫切面由外至內側之解剖位置，下列何者正確？①頸總動脈 ②甲狀腺 ③氣管④食道",
+   "q": "正常左側頸部超音波掃描橫切面由外至內側之解剖位置，下列何者正確？①頸總動脈 ②甲狀腺 ③氣管 ④食道",
    "o": [
     "①②③④",
     "①②④③",

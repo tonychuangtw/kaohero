@@ -240,7 +240,7 @@ window.APP_EXAM_PAPERS['psy-105-2-psya006'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者大腦結構與鬱症有關？①杏仁核（amygdala) ＿＿＿ ②前扣帶迴膝下區（subgenual anterior cingulate）③海馬迴（hippocampus） ④背外側前額葉（dorsolateral prefrontal cortex）",
+   "q": "下列何者大腦結構與鬱症有關？①杏仁核（amygdala) ＿＿＿ ②前扣帶迴膝下區（subgenual anterior cingulate） ③海馬迴（hippocampus） ④背外側前額葉（dorsolateral prefrontal cortex）",
    "o": [
     "僅①④",
     "僅①②④",

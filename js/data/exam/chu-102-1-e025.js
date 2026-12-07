@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e025'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列那幾項計畫或系統是以合作方式進行編目？①CONSER 計畫 ②CORC 計畫 ③CONCERT ④NBINet⑤NDDS",
+   "q": "下列那幾項計畫或系統是以合作方式進行編目？①CONSER 計畫 ②CORC 計畫 ③CONCERT ④NBINet ⑤NDDS",
    "o": [
     "①②⑤",
     "②③④",

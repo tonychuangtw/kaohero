@@ -1086,7 +1086,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列有關肌肉修復手術（muscle repair）的敘述，那些正確？①術後應將肌肉置於拉長位置（lengthening position） ②術後可立即開始修復肌肉之等長定位收縮（muscle setting）③若未同時有骨折，術後患肢可立即完全載重 ④較激烈的牽張或阻力訓練大約術後 6～8週開始",
+   "q": "下列有關肌肉修復手術（muscle repair）的敘述，那些正確？①術後應將肌肉置於拉長位置（lengthening position） ②術後可立即開始修復肌肉之等長定位收縮（muscle setting） ③若未同時有骨折，術後患肢可立即完全載重 ④較激烈的牽張或阻力訓練大約術後 6～8週開始",
    "o": [
     "僅①③",
     "僅②④",

@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt3'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "誘發性肺量計（incentive spirometer）測量容積的方法，常用的有那幾種？①流量依賴方法（flow dependent method） ②容積置換（volume displacement） ③光電測量（photoelectric measurement）④熱風速計（thermal anemometer）",
+   "q": "誘發性肺量計（incentive spirometer）測量容積的方法，常用的有那幾種？①流量依賴方法（flow dependent method） ②容積置換（volume displacement） ③光電測量（photoelectric measurement） ④熱風速計（thermal anemometer）",
    "o": [
     "②③④",
     "①②",

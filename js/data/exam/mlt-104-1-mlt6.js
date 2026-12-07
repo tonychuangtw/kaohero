@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "革蘭氏染色套組包含那些試劑？①methylene blue ②95% ethyl alcohol ③crystal violet④carbolfuchsin ⑤safranin O ⑥auramine O ⑦iodine ⑧3% HCl",
+   "q": "革蘭氏染色套組包含那些試劑？①methylene blue ②95% ethyl alcohol ③crystal violet ④carbolfuchsin ⑤safranin O ⑥auramine O ⑦iodine ⑧3% HCl",
    "o": [
     "①②③④",
     "①④⑤⑥",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列那些細菌與腫瘤形成可能有關？①Clostridium septicum ②Streptococcus bovis③Pseudomonas aeruginosa ④Staphylococcus aureus",
+   "q": "下列那些細菌與腫瘤形成可能有關？①Clostridium septicum ②Streptococcus bovis ③Pseudomonas aeruginosa ④Staphylococcus aureus",
    "o": [
     "僅①②",
     "僅②③",

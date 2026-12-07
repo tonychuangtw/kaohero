@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "可撤式局部義齒之RPI固位系統的組成，除有I型槓之外，還包含下列何者？①近心鄰接板 ②近心鈎靠③遠心鄰接板 ④遠心鈎靠",
+   "q": "可撤式局部義齒之RPI固位系統的組成，除有I型槓之外，還包含下列何者？①近心鄰接板 ②近心鈎靠 ③遠心鄰接板 ④遠心鈎靠",
    "o": [
     "①②",
     "②③",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "關於可撤式局部義齒（removable partial denture）主連接體（major connector）舌側板（lingual plate）使用的適應狀況，下列敘述何者正確？①齒槽舌溝（alveolar lingual sulcus）與舌側牙齦緣（lingual gingival margin）之間距離不足的情況 ②甘迺迪第三類（Kennedy Class III），且為垂直方向吸收嚴重的殘存牙嵴③牙周健康狀況不佳（periodontal weaken）的情況 ④可以提供抵抗遠心延伸（distal extension）義齒垂直旋轉（vertical rotation）的功效",
+   "q": "關於可撤式局部義齒（removable partial denture）主連接體（major connector）舌側板（lingual plate）使用的適應狀況，下列敘述何者正確？①齒槽舌溝（alveolar lingual sulcus）與舌側牙齦緣（lingual gingival margin）之間距離不足的情況 ②甘迺迪第三類（Kennedy Class III），且為垂直方向吸收嚴重的殘存牙嵴 ③牙周健康狀況不佳（periodontal weaken）的情況 ④可以提供抵抗遠心延伸（distal extension）義齒垂直旋轉（vertical rotation）的功效",
    "o": [
     "①③",
     "②④",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為顳顎關節之特點？①可做樞紐（hinge）運動及滑動 ②為雙關節（diarthric） ③有二關節腔④有關節盤",
+   "q": "下列何者為顳顎關節之特點？①可做樞紐（hinge）運動及滑動 ②為雙關節（diarthric） ③有二關節腔 ④有關節盤",
    "o": [
     "僅①②④",
     "僅①③④",
@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "三叉反射（trigeminal reflex）和脊椎反射（spinal reflex）的比較，下列敘述何者正確？①都為simple reflex②兩者的向心輸入的神經元都位於中樞神經系統外 ③除了肌梭（muscle spindle），皮膚或顳顎關節內的感受器也可引起三叉反射 ④兩者的運動神經傳導速度相同",
+   "q": "三叉反射（trigeminal reflex）和脊椎反射（spinal reflex）的比較，下列敘述何者正確？①都為simple reflex ②兩者的向心輸入的神經元都位於中樞神經系統外 ③除了肌梭（muscle spindle），皮膚或顳顎關節內的感受器也可引起三叉反射 ④兩者的運動神經傳導速度相同",
    "o": [
     "①③",
     "②③",

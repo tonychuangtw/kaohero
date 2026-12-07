@@ -1085,7 +1085,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "在腹瀉的糞便檢體中，可被培養出的病原菌為下列那些？①Shigella spp. ②Salmonella spp.③Campylobacter jejuni ④Clostridium difficile",
+   "q": "在腹瀉的糞便檢體中，可被培養出的病原菌為下列那些？①Shigella spp. ②Salmonella spp. ③Campylobacter jejuni ④Clostridium difficile",
    "o": [
     "僅①②",
     "僅③④",

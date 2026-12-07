@@ -242,7 +242,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "GRBAS（Hirano, 1981）量表常被使用於嗓音聽知覺評估。關於各參數之敘述，下列何者正確？①G 為嘎聲（glottal fry） ②R 為共鳴（resonance） ③B 為氣息聲（breathy） ④A 為嗓音無力（aesthenic）⑤S 為整體嗓音嚴重度（severity）",
+   "q": "GRBAS（Hirano, 1981）量表常被使用於嗓音聽知覺評估。關於各參數之敘述，下列何者正確？①G 為嘎聲（glottal fry） ②R 為共鳴（resonance） ③B 為氣息聲（breathy） ④A 為嗓音無力（aesthenic） ⑤S 為整體嗓音嚴重度（severity）",
    "o": [
     "②③",
     "③④",
@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "生理性嗓音治療法（physiologic voice therapy）之理論基礎為統整呼吸、發聲及共鳴系統以改善嗓音，下列何者屬於生理性嗓音治療法？①重音治療法（accent method） ②共鳴嗓音治療法（resonant voice therapy）③症狀性嗓音治療法（symptomatic voice therapy） ④層級分析法（hierarchy analysis）",
+   "q": "生理性嗓音治療法（physiologic voice therapy）之理論基礎為統整呼吸、發聲及共鳴系統以改善嗓音，下列何者屬於生理性嗓音治療法？①重音治療法（accent method） ②共鳴嗓音治療法（resonant voice therapy） ③症狀性嗓音治療法（symptomatic voice therapy） ④層級分析法（hierarchy analysis）",
    "o": [
     "①②",
     "②③",

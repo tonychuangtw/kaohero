@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['tea-100-1-t4005'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列哪些人格特質與敵意有明顯關聯？甲、外控型(external locus of control)乙、內控型(internal locus of control)丙、A 型行為類型(Type A behavior pattern)丁、B 型行為類型(Type B behavior pattern)",
+   "q": "下列哪些人格特質與敵意有明顯關聯？\n甲、外控型(external locus of control)\n乙、內控型(internal locus of control)\n丙、A 型行為類型(Type A behavior pattern)\n丁、B 型行為類型(Type B behavior pattern)",
    "o": [
     "甲丙",
     "甲丁",

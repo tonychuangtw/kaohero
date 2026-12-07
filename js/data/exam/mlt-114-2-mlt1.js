@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "肺量計法（simple spirometry）不能測得下列何者？①用力肺活量（FVC） ②潮氣容積（tidal volume）③功能餘氣量（FRC） ④最大志願換氣量（MVV） ⑤肺餘容積（RV）",
+   "q": "肺量計法（simple spirometry）不能測得下列何者？①用力肺活量（FVC） ②潮氣容積（tidal volume） ③功能餘氣量（FRC） ④最大志願換氣量（MVV） ⑤肺餘容積（RV）",
    "o": [
     "①③",
     "②④",

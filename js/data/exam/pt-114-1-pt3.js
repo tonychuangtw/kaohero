@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['pt-114-1-pt3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為高壓間歇式直流電（high-voltage plused galvanic current）之禁忌症？①體內裝有心律節律器②不規則之心律不整 ③治療部位有感覺異常 ④有靜脈栓塞部位 ⑤治療部位容易過敏",
+   "q": "下列何者為高壓間歇式直流電（high-voltage plused galvanic current）之禁忌症？①體內裝有心律節律器 ②不規則之心律不整 ③治療部位有感覺異常 ④有靜脈栓塞部位 ⑤治療部位容易過敏",
    "o": [
     "①②③⑤",
     "②③④⑤",

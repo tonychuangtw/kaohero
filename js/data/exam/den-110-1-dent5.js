@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent5'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "製作全口義齒時，可於下顎咬合堤上記錄患者口角的位置，以作為排列下列那個牙齒位置的參考？①側門齒②犬齒 ③第一小臼齒 ④第二小臼齒",
+   "q": "製作全口義齒時，可於下顎咬合堤上記錄患者口角的位置，以作為排列下列那個牙齒位置的參考？①側門齒 ②犬齒 ③第一小臼齒 ④第二小臼齒",
    "o": [
     "①②",
     "②③",
@@ -960,7 +960,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "關於咀嚼肌牽張反射（stretch reflex）的敘述，下列何者正確？①因嚼肌（masseter）中的肌梭（muscle spindle）被意外拉長而引發 ②神經訊號透過三叉神經中腦核（trigeminal mesencephalic nucleus）傳入腦幹③腦幹中的三叉運動神經核（trigeminal motor nucleus）引發嚼肌收縮 ④該反射與維持下顎的靜止位置（resting position）有關",
+   "q": "關於咀嚼肌牽張反射（stretch reflex）的敘述，下列何者正確？①因嚼肌（masseter）中的肌梭（muscle spindle）被意外拉長而引發 ②神經訊號透過三叉神經中腦核（trigeminal mesencephalic nucleus）傳入腦幹 ③腦幹中的三叉運動神經核（trigeminal motor nucleus）引發嚼肌收縮 ④該反射與維持下顎的靜止位置（resting position）有關",
    "o": [
     "僅①④",
     "僅②③",

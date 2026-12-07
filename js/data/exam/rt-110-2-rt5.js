@@ -211,7 +211,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "病人作肺功能時，何者表示對支氣管擴張劑（bronchodilator）有反應？①FVC增加300 mL；FEV₁增加 10%②FVC增加200 mL；FEV₁增加12% ③PEFR增加5%",
+   "q": "病人作肺功能時，何者表示對支氣管擴張劑（bronchodilator）有反應？①FVC增加300 mL；FEV₁增加 10% ②FVC增加200 mL；FEV₁增加12% ③PEFR增加5%",
    "o": [
     "僅①",
     "僅②",
@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列那些情形會造成靜態和動態呼吸系統順應性（static and dynamic compliance）同時下降？①支氣管收縮②鬱血性心衰竭 ③部分氣管內管阻塞 ④肺塌陷",
+   "q": "下列那些情形會造成靜態和動態呼吸系統順應性（static and dynamic compliance）同時下降？①支氣管收縮 ②鬱血性心衰竭 ③部分氣管內管阻塞 ④肺塌陷",
    "o": [
     "①②",
     "①④",

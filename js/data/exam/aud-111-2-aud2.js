@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列何項檢查適用於單側功能性聽力損失？①Stenger test ②Lombard reflex test ③switching speech test④Doerfler-Stewart test",
+   "q": "下列何項檢查適用於單側功能性聽力損失？①Stenger test ②Lombard reflex test ③switching speech test ④Doerfler-Stewart test",
    "o": [
     "①②",
     "②③",
@@ -558,7 +558,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列那些為組成嬰幼兒行為聽檢時的標準測試環境所需要件？①擴音器 ②視覺增強器 ③陪伴者④聽力師 ⑤第二位聽力師或助理 ⑥擺放許多會吸引嬰幼兒注意的玩具",
+   "q": "下列那些為組成嬰幼兒行為聽檢時的標準測試環境所需要件？①擴音器 ②視覺增強器 ③陪伴者 ④聽力師 ⑤第二位聽力師或助理 ⑥擺放許多會吸引嬰幼兒注意的玩具",
    "o": [
     "①②③④⑤",
     "僅②③④⑤",
@@ -586,7 +586,7 @@ window.APP_EXAM_PAPERS['aud-111-2-aud2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述何者與非職業性的噪音暴露（nonoccupational noise exposure）有關？①個人音響設備②造成之聽損可稱為 sociocusis ③休閒射擊 ④鍋爐設備",
+   "q": "下列敘述何者與非職業性的噪音暴露（nonoccupational noise exposure）有關？①個人音響設備 ②造成之聽損可稱為 sociocusis ③休閒射擊 ④鍋爐設備",
    "o": [
     "僅①③",
     "僅①②③",

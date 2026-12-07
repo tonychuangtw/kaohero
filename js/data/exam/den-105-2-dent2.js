@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列那些類固醇在臨床上常被用來治療Addison's disease？①Dexamethasone ②Hydrocortisone ③Fludrocortisone④Aldosterone",
+   "q": "下列那些類固醇在臨床上常被用來治療Addison's disease？①Dexamethasone ②Hydrocortisone ③Fludrocortisone ④Aldosterone",
    "o": [
     "①②",
     "②③",

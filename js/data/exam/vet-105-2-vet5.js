@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列那些均屬於家禽正常菌叢，在某些特定緊迫狀況下易誘發疾病？①Pasteurella multocida ②Clostridium septicum③Clostridium perfringens ④Avibacterium paragallinarum",
+   "q": "下列那些均屬於家禽正常菌叢，在某些特定緊迫狀況下易誘發疾病？①Pasteurella multocida ②Clostridium septicum ③Clostridium perfringens ④Avibacterium paragallinarum",
    "o": [
     "①②",
     "②③",

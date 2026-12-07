@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "糖解作用（glycolysis）中，下列那些高能化合物可生成 ATP？①fructose-1,6-bisphosphate ②phosphoenolpyruvate③1,3-bisphosphoglycerate ④glyceraldehyde-3-phosphate ⑤dihydroxyacetone phosphate",
+   "q": "糖解作用（glycolysis）中，下列那些高能化合物可生成 ATP？①fructose-1,6-bisphosphate ②phosphoenolpyruvate ③1,3-bisphosphoglycerate ④glyceraldehyde-3-phosphate ⑤dihydroxyacetone phosphate",
    "o": [
     "①③⑤",
     "②③④",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "在糖解作用（glycolysis）中，下列那些酵素催化反應為不可逆？①enolase ②phosphofructokinase-1③aldolase ④glucokinase ⑤pyruvate kinase",
+   "q": "在糖解作用（glycolysis）中，下列那些酵素催化反應為不可逆？①enolase ②phosphofructokinase-1 ③aldolase ④glucokinase ⑤pyruvate kinase",
    "o": [
     "①②⑤",
     "②③④",

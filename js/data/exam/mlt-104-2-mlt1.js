@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者在血管生成過程中，具有穩定血管的作用？①α型轉化生長因子（TGF-α）②β型轉化生長因子（TGF-β）③血小板衍生性生長因子（PDGF）④血管生成素（angiopoietin）",
+   "q": "下列何者在血管生成過程中，具有穩定血管的作用？①α型轉化生長因子（TGF-α） ②β型轉化生長因子（TGF-β） ③血小板衍生性生長因子（PDGF） ④血管生成素（angiopoietin）",
    "o": [
     "①②③",
     "①②④",
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "典型之巨噬細胞活化（classical macrophage activation）主要經由那兩種細胞素（cytokines）所引發？①干擾素-γ（IFN-γ）②腫瘤壞死因子（TNF）③第四型白血球間素（IL-4）④第十三型白血球間素（IL-13）",
+   "q": "典型之巨噬細胞活化（classical macrophage activation）主要經由那兩種細胞素（cytokines）所引發？①干擾素-γ（IFN-γ） ②腫瘤壞死因子（TNF） ③第四型白血球間素（IL-4） ④第十三型白血球間素（IL-13）",
    "o": [
     "①②",
     "③④",
@@ -626,7 +626,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列那兩種狀況最易導致嗜伊紅性白血球增加（eosinophilia）？①細菌感染 ②病毒感染③寄生蟲感染 ④氣喘",
+   "q": "下列那兩種狀況最易導致嗜伊紅性白血球增加（eosinophilia）？①細菌感染 ②病毒感染 ③寄生蟲感染 ④氣喘",
    "o": [
     "①②",
     "③④",

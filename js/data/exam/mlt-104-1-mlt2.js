@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "顆粒性球細胞質內的次級顆粒內，含有那些酶？①myeloperoxidase ②elastase③lactoferrin ④acid hydrolases ⑤collagenase ⑥acid phosphatase",
+   "q": "顆粒性球細胞質內的次級顆粒內，含有那些酶？①myeloperoxidase ②elastase ③lactoferrin ④acid hydrolases ⑤collagenase ⑥acid phosphatase",
    "o": [
     "①②③",
     "④⑤⑥",

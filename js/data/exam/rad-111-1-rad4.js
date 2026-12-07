@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "依先後順序排列電腦放射攝影（computed radiography, CR）的成像過程：①expose ②stimulate ③read④erase",
+   "q": "依先後順序排列電腦放射攝影（computed radiography, CR）的成像過程：①expose ②stimulate ③read ④erase",
    "o": [
     "①②③④",
     "②①④③",

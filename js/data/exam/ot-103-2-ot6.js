@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是有記憶障礙患者的典型臨床表徵？①很快就忘記（rapid forgetting）②短期記憶能力（capacity）變差 ③技巧習得能力障礙（defected skill acquisition）④保有技巧習得能力不受影響（preserved skill acquisition）",
+   "q": "下列何者是有記憶障礙患者的典型臨床表徵？①很快就忘記（rapid forgetting） ②短期記憶能力（capacity）變差 ③技巧習得能力障礙（defected skill acquisition） ④保有技巧習得能力不受影響（preserved skill acquisition）",
    "o": [
     "①③",
     "①④",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "握力量測的標準化姿勢包括下列那些？①shoulder flexed at 90° ②shoulder adducted③elbow flexed at 90° ④elbow extended ⑤forearm in neutral position ⑥standing⑦sitting",
+   "q": "握力量測的標準化姿勢包括下列那些？①shoulder flexed at 90° ②shoulder adducted ③elbow flexed at 90° ④elbow extended ⑤forearm in neutral position ⑥standing ⑦sitting",
    "o": [
     "①③⑤⑥",
     "①④⑤⑥",

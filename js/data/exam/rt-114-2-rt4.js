@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "吸氣時需克服回彈力及氣流阻力產生的壓力，是下列那兩項的加總？①阻力×容積 ②阻力×流量③回彈力×流量 ④回彈力×容積",
+   "q": "吸氣時需克服回彈力及氣流阻力產生的壓力，是下列那兩項的加總？①阻力×容積 ②阻力×流量 ③回彈力×流量 ④回彈力×容積",
    "o": [
     "①③",
     "②④",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "強制每分鐘通氣（mandatory minute ventilation）模式可使用於下列何種狀況？①脫離呼吸器時②進行心肺復甦術時 ③淺快呼吸的病人 ④當病人的每分鐘通氣量變化很大時",
+   "q": "強制每分鐘通氣（mandatory minute ventilation）模式可使用於下列何種狀況？①脫離呼吸器時 ②進行心肺復甦術時 ③淺快呼吸的病人 ④當病人的每分鐘通氣量變化很大時",
    "o": [
     "①",
     "①②",
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt4'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "有關非侵襲性正壓通氣的敘述，下列何者正確？①IPPB的益處被誇大，可用其他更簡單便宜方式②神經肌肉疾病優先考慮連續氣道正壓通氣（CPAP） ③負壓呼吸器最早是用在神經肌肉疾病病人④鐵肺屬於負壓非侵襲性呼吸器",
+   "q": "有關非侵襲性正壓通氣的敘述，下列何者正確？①IPPB的益處被誇大，可用其他更簡單便宜方式 ②神經肌肉疾病優先考慮連續氣道正壓通氣（CPAP） ③負壓呼吸器最早是用在神經肌肉疾病病人 ④鐵肺屬於負壓非侵襲性呼吸器",
    "o": [
     "①②③",
     "①②④",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "有關非侵襲性呼吸器（NIV）正壓機械通氣的吸氣期，呼吸系統壓力的變化之敘述，下列何者正確？①經肺壓（transpulmonary pressure）降低 ②經胸廓壓（transthoracic pressure）降低③經氣道壓（transairway pressure）增加 ④經呼吸系統壓（transrespiratory pressure）增加",
+   "q": "有關非侵襲性呼吸器（NIV）正壓機械通氣的吸氣期，呼吸系統壓力的變化之敘述，下列何者正確？①經肺壓（transpulmonary pressure）降低 ②經胸廓壓（transthoracic pressure）降低 ③經氣道壓（transairway pressure）增加 ④經呼吸系統壓（transrespiratory pressure）增加",
    "o": [
     "僅①②",
     "僅③④",

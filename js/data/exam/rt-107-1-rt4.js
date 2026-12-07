@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "使用NPB7200的容積控制型通氣模式（volume-controlled ventilation）時，需要設定那些參數？①氣體流速②呼吸次數 ③潮氣容積 ④吸氣吐氣比 ⑤氣流型態（flow pattern）",
+   "q": "使用NPB7200的容積控制型通氣模式（volume-controlled ventilation）時，需要設定那些參數？①氣體流速 ②呼吸次數 ③潮氣容積 ④吸氣吐氣比 ⑤氣流型態（flow pattern）",
    "o": [
     "僅①②③④",
     "僅②③④⑤",
@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺疾病的病人使用呼吸器發生支氣管痙攣時，下列那些壓力會增加？ ①吐氣末陽壓（PEEP）②尖峰氣道壓 （peak airway pressure） ③高原壓 (plateau pressure） ④尖峰氣道壓與高原壓差 （peakairway pressure－plateau pressure） ⑤自發性吐氣末陽壓（auto-PEEP）",
+   "q": "慢性阻塞性肺疾病的病人使用呼吸器發生支氣管痙攣時，下列那些壓力會增加？ ①吐氣末陽壓（PEEP） ②尖峰氣道壓 （peak airway pressure） ③高原壓 (plateau pressure） ④尖峰氣道壓與高原壓差 （peakairway pressure－plateau pressure） ⑤自發性吐氣末陽壓（auto-PEEP）",
    "o": [
     "僅①②③",
     "僅①④⑤",
@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "呼吸器導致的肺損傷中，下列何者屬低容積傷害（low volume injury）？ ①barotrauma ②volutrauma③atelectrauma ④biotrauma",
+   "q": "呼吸器導致的肺損傷中，下列何者屬低容積傷害（low volume injury）？ ①barotrauma ②volutrauma ③atelectrauma ④biotrauma",
    "o": [
     "僅①②",
     "僅②③",
@@ -988,7 +988,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "使用非侵襲性陽壓呼吸器時，為了防止氣流灌入胃部，下列何者不是適當的處置？ ①儘量讓病人插入鼻胃管②儘量調低病人的吸氣氣道陽壓（IPAP） ③儘量調高病人的吐氣氣道陽壓（EPAP） ④儘量安撫病人，減少病人和呼吸器不協調（fighting）",
+   "q": "使用非侵襲性陽壓呼吸器時，為了防止氣流灌入胃部，下列何者不是適當的處置？ ①儘量讓病人插入鼻胃管 ②儘量調低病人的吸氣氣道陽壓（IPAP） ③儘量調高病人的吐氣氣道陽壓（EPAP） ④儘量安撫病人，減少病人和呼吸器不協調（fighting）",
    "o": [
     "僅①③",
     "僅①②",
@@ -1072,7 +1072,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "居家使用呼吸器時，下列何者是居家照顧者對病人緊急狀況之處理，必須接受之教育？ ①病人心跳停止②呼吸器管路問題 ③呼吸器電源故障 ④病人呼吸道問題",
+   "q": "居家使用呼吸器時，下列何者是居家照顧者對病人緊急狀況之處理，必須接受之教育？ ①病人心跳停止 ②呼吸器管路問題 ③呼吸器電源故障 ④病人呼吸道問題",
    "o": [
     "①②③④",
     "僅①②③",

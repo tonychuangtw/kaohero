@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "有關艾倫認知測驗中的資訊處理模式（information processing model），下列何者正確？①艾倫認知層級利用此模式來推論心理過程（inferred mental process） ②個人對環境的感覺的注意程度即為此模式的輸入端（input） ③個人對環境的感覺的注意程度即為此模式的輸出端（output） ④個人對環境的感覺的注意程度即為此模式的流通端（throughput） ⑤心理過程即為此模式的輸入端 ⑥心理過程即為此模式的輸出端⑦心理過程即為此模式的流通端",
+   "q": "有關艾倫認知測驗中的資訊處理模式（information processing model），下列何者正確？①艾倫認知層級利用此模式來推論心理過程（inferred mental process） ②個人對環境的感覺的注意程度即為此模式的輸入端（input） ③個人對環境的感覺的注意程度即為此模式的輸出端（output） ④個人對環境的感覺的注意程度即為此模式的流通端（throughput） ⑤心理過程即為此模式的輸入端 ⑥心理過程即為此模式的輸出端 ⑦心理過程即為此模式的流通端",
    "o": [
     "①②⑦",
     "③⑤",

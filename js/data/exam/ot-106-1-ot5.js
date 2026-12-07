@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於視覺－接收功能？①視覺注意（visual attention） ②視覺掃描（scanning） ③視覺追視（visual pursuit）④視力敏銳度（visual acuity）",
+   "q": "下列何者屬於視覺－接收功能？①視覺注意（visual attention） ②視覺掃描（scanning） ③視覺追視（visual pursuit） ④視力敏銳度（visual acuity）",
    "o": [
     "①②③",
     "②③④",

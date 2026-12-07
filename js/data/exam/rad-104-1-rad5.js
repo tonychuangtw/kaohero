@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "依時間先後，排列出使用3D模擬攝影的步驟之順序：①CT掃描影像 ②製作固定之模具③定位初步座標系統（coordinate system） ④定義正常組織及治療標的（target）",
+   "q": "依時間先後，排列出使用3D模擬攝影的步驟之順序：①CT掃描影像 ②製作固定之模具 ③定位初步座標系統（coordinate system） ④定義正常組織及治療標的（target）",
    "o": [
     "①②③④",
     "①②④③",

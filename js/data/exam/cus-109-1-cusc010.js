@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusc010'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列那些情況屬於技術性外部效果？①物價上漲使人民購買力下降②養豬場廢水污染附近水池③鄰近花園飄香四溢，讓附近居民同享花香④少子化使學校面臨招生不足困境",
+   "q": "下列那些情況屬於技術性外部效果？①物價上漲使人民購買力下降 ②養豬場廢水污染附近水池 ③鄰近花園飄香四溢，讓附近居民同享花香 ④少子化使學校面臨招生不足困境",
    "o": [
     "①②③④",
     "僅②③④",
@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusc010'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "在受補助地方政府獲得相同的補助金額下，對於下列 3 種補助方式的偏好次序，下列何者正確？①無配合條件補助（nonmatching conditional grants）②配合條件補助（matching conditional grants） ③無條件補助（unconditional grants）",
+   "q": "在受補助地方政府獲得相同的補助金額下，對於下列 3 種補助方式的偏好次序，下列何者正確？①無配合條件補助（nonmatching conditional grants） ②配合條件補助（matching conditional grants） ③無條件補助（unconditional grants）",
    "o": [
     "①②③",
     "③②①",

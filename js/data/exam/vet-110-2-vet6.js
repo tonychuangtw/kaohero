@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是引起人類沙氏桿菌症最常見的血清型？①Salmonella Typhimurium ②Salmonella Pullorum③Salmonella Enteritidis ④Salmonella Gallinarum",
+   "q": "下列何者是引起人類沙氏桿菌症最常見的血清型？①Salmonella Typhimurium ②Salmonella Pullorum ③Salmonella Enteritidis ④Salmonella Gallinarum",
    "o": [
     "①②",
     "③④",

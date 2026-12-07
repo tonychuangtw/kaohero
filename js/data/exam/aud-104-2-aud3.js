@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "門診患者主訴右耳聽損，耳鏡檢查無任何異狀，純音聽力檢查為右側傳導性聽損，氣骨導差約為 15 dB，下列何者為可能診斷？①耳硬化症 ②突發性耳聾 ③SSCD（superior semicircular canal dehiscence）④中耳積液",
+   "q": "門診患者主訴右耳聽損，耳鏡檢查無任何異狀，純音聽力檢查為右側傳導性聽損，氣骨導差約為 15 dB，下列何者為可能診斷？①耳硬化症 ②突發性耳聾 ③SSCD（superior semicircular canal dehiscence） ④中耳積液",
    "o": [
     "①②",
     "①③",
@@ -699,7 +699,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何種檢查可以協助診斷聽神經病變？①click ABR ②VEMP ③acoustic reflex ④ECochG⑤OAE",
+   "q": "下列何種檢查可以協助診斷聽神經病變？①click ABR ②VEMP ③acoustic reflex ④ECochG ⑤OAE",
    "o": [
     "僅①③",
     "僅②④",

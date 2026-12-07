@@ -238,7 +238,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "一氧化碳（carbon monoxide）之毒性作用機轉是經由下列何者？①cytotoxic hypoxia②anemic hypoxia ③stagnant or circulatory hypoxia ④hypoxemic hypoxia",
+   "q": "一氧化碳（carbon monoxide）之毒性作用機轉是經由下列何者？①cytotoxic hypoxia ②anemic hypoxia ③stagnant or circulatory hypoxia ④hypoxemic hypoxia",
    "o": [
     "①②",
     "①③",

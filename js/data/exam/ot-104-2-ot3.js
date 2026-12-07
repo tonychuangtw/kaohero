@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是學習輪椅前輪翹起（wheelchair wheelie）技巧的必要條件？①雙側上肢肌力佳②良好雙手抓握能力 ③具備基本輪椅技巧 ④雙側上肢協調度佳 ⑤以後輪為平衡點的良好動態平衡能力",
+   "q": "下列何者是學習輪椅前輪翹起（wheelchair wheelie）技巧的必要條件？①雙側上肢肌力佳 ②良好雙手抓握能力 ③具備基本輪椅技巧 ④雙側上肢協調度佳 ⑤以後輪為平衡點的良好動態平衡能力",
    "o": [
     "僅①②④",
     "僅③④⑤",
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列那兩個腦部區域創傷時，容易引起個案的衝動控制不佳？①orbitofrontal cortex②temporal lobe ③frontolateral cortex ④basal ganglia",
+   "q": "下列那兩個腦部區域創傷時，容易引起個案的衝動控制不佳？①orbitofrontal cortex ②temporal lobe ③frontolateral cortex ④basal ganglia",
    "o": [
     "①④",
     "②③",

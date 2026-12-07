@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "關於全口活動義齒製作過程當中，幾個重要基本步驟的順序，下列何者正確？①取得中心咬合關係（centric relation）紀錄 ②調整咬合器髁傾斜（condyle inclination） ③決定咬合垂直距離（vertical dimension）④決定咬合平面（occlusal plane） ⑤面弓轉移（face-bow transfer）",
+   "q": "關於全口活動義齒製作過程當中，幾個重要基本步驟的順序，下列何者正確？①取得中心咬合關係（centric relation）紀錄 ②調整咬合器髁傾斜（condyle inclination） ③決定咬合垂直距離（vertical dimension） ④決定咬合平面（occlusal plane） ⑤面弓轉移（face-bow transfer）",
    "o": [
     "③→①→④→②→⑤",
     "②→④→③→①→⑤",
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "有關可撤式活動義齒，下列何者之功能為支持（support）？①鉤靠（rest） ②小連接體（minor connector）③大連接體（major connector） ④義齒基底（base） ⑤導引面（guide plane）",
+   "q": "有關可撤式活動義齒，下列何者之功能為支持（support）？①鉤靠（rest） ②小連接體（minor connector） ③大連接體（major connector） ④義齒基底（base） ⑤導引面（guide plane）",
    "o": [
     "①②③",
     "②③④",
@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "製作上顎可撤式義齒金屬支架（metal framework）時，試問技工操作從左至右最理想的順序為何？①翻製耐火模型（refractory cast） ②平行封凹（parallel blockout） ③蠟型燒卻（burnout） ④鑄道成型（spruing）⑤珠狀緣飾（beading）",
+   "q": "製作上顎可撤式義齒金屬支架（metal framework）時，試問技工操作從左至右最理想的順序為何？①翻製耐火模型（refractory cast） ②平行封凹（parallel blockout） ③蠟型燒卻（burnout） ④鑄道成型（spruing） ⑤珠狀緣飾（beading）",
    "o": [
     "⑤→①→②→④→③",
     "⑤→②→①→④→③",
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "將可撤式義齒交給病人裝戴時，需要檢查義齒的那些部位？①義齒基底與黏膜密合度 ②主連接體的堅固度③義齒基底邊緣長度 ④人工牙的型態、色調 ⑤人工牙的咬合狀態 ⑥咬合垂直距離（vertical dimension）",
+   "q": "將可撤式義齒交給病人裝戴時，需要檢查義齒的那些部位？①義齒基底與黏膜密合度 ②主連接體的堅固度 ③義齒基底邊緣長度 ④人工牙的型態、色調 ⑤人工牙的咬合狀態 ⑥咬合垂直距離（vertical dimension）",
    "o": [
     "①②④",
     "②③⑥",
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "以壓力的觀點下列何種固位體的設計，最適用於遠伸性（distal extension）可撤式局部義齒的最終端支柱牙上？①RPI 鉤組設計 ②鑄造環周鉤（cast circumferential clasp） ③組合鉤組設計（combination clasp）④減壓體（stress breaker）",
+   "q": "以壓力的觀點下列何種固位體的設計，最適用於遠伸性（distal extension）可撤式局部義齒的最終端支柱牙上？①RPI 鉤組設計 ②鑄造環周鉤（cast circumferential clasp） ③組合鉤組設計（combination clasp） ④減壓體（stress breaker）",
    "o": [
     "①②③",
     "②③④",

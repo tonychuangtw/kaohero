@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt5'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌肉是足部外翻肌？①腓骨長肌（peroneus longus） ②脛後肌（tibialis posterior）③脛前肌（tibialis anterior） ④腓骨短肌（peroneus brevis）",
+   "q": "下列那些肌肉是足部外翻肌？①腓骨長肌（peroneus longus） ②脛後肌（tibialis posterior） ③脛前肌（tibialis anterior） ④腓骨短肌（peroneus brevis）",
    "o": [
     "③④",
     "②③",
@@ -1070,7 +1070,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "有關上肢淋巴水腫的治療，下列敘述那些正確？①應增加組織的靜水壓（hydrostatic pressure）②利用壓力袖套或淋巴循環機，可增加組織的靜水壓 ③應增加靜脈與淋巴回流 ④將肢體末端抬高，可增加靜脈與淋巴回流",
+   "q": "有關上肢淋巴水腫的治療，下列敘述那些正確？①應增加組織的靜水壓（hydrostatic pressure） ②利用壓力袖套或淋巴循環機，可增加組織的靜水壓 ③應增加靜脈與淋巴回流 ④將肢體末端抬高，可增加靜脈與淋巴回流",
    "o": [
     "①②③④",
     "僅②③④",

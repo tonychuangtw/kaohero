@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關心臟的構造，由淺層到深層的順序，下列何者正確？①心內膜（endocardium） ②心外膜（epicardium）③心肌層（myocardium） ④纖維心包膜（fibrous pericardium）",
+   "q": "有關心臟的構造，由淺層到深層的順序，下列何者正確？①心內膜（endocardium） ②心外膜（epicardium） ③心肌層（myocardium） ④纖維心包膜（fibrous pericardium）",
    "o": [
     "④②③①",
     "③④②①",

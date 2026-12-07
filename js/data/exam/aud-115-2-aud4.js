@@ -199,7 +199,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "根據2011年由三家主要的人工耳蝸公司共同發展出語音測驗標準，建議進行下列那三種測驗？①HINT-quiet ②AZBio Sentence Test ③CUNY Sentence Test ④BKB-SIN ⑤CNC Test⑥Minimal Auditory Test Battery",
+   "q": "根據2011年由三家主要的人工耳蝸公司共同發展出語音測驗標準，建議進行下列那三種測驗？①HINT-quiet ②AZBio Sentence Test ③CUNY Sentence Test ④BKB-SIN ⑤CNC Test ⑥Minimal Auditory Test Battery",
    "o": [
     "①③⑥",
     "②④⑤",

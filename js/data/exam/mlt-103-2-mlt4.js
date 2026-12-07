@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "抗體在血清中的含量由高到低排列，下列何者之順序正確？ ①IgG ②IgD ③IgE ④IgA⑤IgM",
+   "q": "抗體在血清中的含量由高到低排列，下列何者之順序正確？ ①IgG ②IgD ③IgE ④IgA ⑤IgM",
    "o": [
     "①⑤③④②",
     "①④⑤②③",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何種基因之改變與結腸癌不同型態期之發展有關？①APC ②DCC ③K-ras ④WT1⑤NF1",
+   "q": "下列何種基因之改變與結腸癌不同型態期之發展有關？①APC ②DCC ③K-ras ④WT1 ⑤NF1",
    "o": [
     "①②③",
     "②③④",

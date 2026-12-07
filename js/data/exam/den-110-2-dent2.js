@@ -924,7 +924,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列那些藥物，在臨床上常被用來幫助海洛因（heroin）濫用者的戒毒？①morphine ②naltrexone③methadone",
+   "q": "下列那些藥物，在臨床上常被用來幫助海洛因（heroin）濫用者的戒毒？①morphine ②naltrexone ③methadone",
    "o": [
     "僅①②",
     "僅②③",
@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "warfarin與下列那些藥物同時使用，會降低其抗凝血作用？①phenobarbital ②sulfinpyrazone③phenylbutazone ④利尿劑",
+   "q": "warfarin與下列那些藥物同時使用，會降低其抗凝血作用？①phenobarbital ②sulfinpyrazone ③phenylbutazone ④利尿劑",
    "o": [
     "①②",
     "③④",

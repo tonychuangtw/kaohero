@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "當應用電刺激治療傷口癒合的問題時，下列那些要點必須考量？ ①不宜選用間歇性的單相波②選用負電極刺激有助於傷口殺菌 ③選用正電極刺激有助於細胞增生 ④正電極相對於負電極須擺放於肢體的近端",
+   "q": "當應用電刺激治療傷口癒合的問題時，下列那些要點必須考量？ ①不宜選用間歇性的單相波 ②選用負電極刺激有助於傷口殺菌 ③選用正電極刺激有助於細胞增生 ④正電極相對於負電極須擺放於肢體的近端",
    "o": [
     "僅①②",
     "僅①③",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "有關兩種不同肘下套筒，Muenster-style與Supracondylar之比較，下列敘述何者正確？①Muenster-style之前後徑較窄 ②Supracondylar會限制肘關節之屈曲動作③Supracondylar較適用於殘肢短之患者",
+   "q": "有關兩種不同肘下套筒，Muenster-style與Supracondylar之比較，下列敘述何者正確？①Muenster-style之前後徑較窄 ②Supracondylar會限制肘關節之屈曲動作 ③Supracondylar較適用於殘肢短之患者",
    "o": [
     "①②③",
     "僅②③",
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt3'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "雙側直立膝踝足支架（double upright KAFO）可應用在下列那些病患？①膝關節外翻（genu valgum） ②膝關節過度伸直（hyperextension） ③需要控制膝關節屈曲的病人④馬蹄內翻足（equinovarus）",
+   "q": "雙側直立膝踝足支架（double upright KAFO）可應用在下列那些病患？①膝關節外翻（genu valgum） ②膝關節過度伸直（hyperextension） ③需要控制膝關節屈曲的病人 ④馬蹄內翻足（equinovarus）",
    "o": [
     "①②③④",
     "僅②③④",

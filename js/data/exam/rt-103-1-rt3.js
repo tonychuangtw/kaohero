@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "對於慢性阻塞性和侷限性肺病的鑑別，下列何者可以提供有用的資訊？①FRC ②RV ③TLC④IC",
+   "q": "對於慢性阻塞性和侷限性肺病的鑑別，下列何者可以提供有用的資訊？①FRC ②RV ③TLC ④IC",
    "o": [
     "僅①②",
     "僅①②③",
@@ -729,7 +729,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "有關身體體積描記圖（body plethysmograph）器，一般叫做body box的敘述，何者正確？①箱內體積的改變，可用三種方法測量：直接的容積測量、壓力測量或流量整合（flow integration）②胸腔氣體容積（thoracic gas volume）是應用查理定律計算而得的 ③身體體積描記器也能用來測量氣道阻力",
+   "q": "有關身體體積描記圖（body plethysmograph）器，一般叫做body box的敘述，何者正確？①箱內體積的改變，可用三種方法測量：直接的容積測量、壓力測量或流量整合（flow integration） ②胸腔氣體容積（thoracic gas volume）是應用查理定律計算而得的 ③身體體積描記器也能用來測量氣道阻力",
    "o": [
     "僅①②",
     "僅②③",
@@ -883,7 +883,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列有關誘發性肺量計法（incentive spirometry）的敘述，何者正確？①使用持續性最大吸氣法②沒有儀器也可施行 ③儀器有二種主要的類型：容積導向型及流量導向型 ④病人肺活量（vital capacity）大於 10 mL/kg 體重為適應症",
+   "q": "下列有關誘發性肺量計法（incentive spirometry）的敘述，何者正確？①使用持續性最大吸氣法 ②沒有儀器也可施行 ③儀器有二種主要的類型：容積導向型及流量導向型 ④病人肺活量（vital capacity）大於 10 mL/kg 體重為適應症",
    "o": [
     "僅①②③",
     "僅①②④",

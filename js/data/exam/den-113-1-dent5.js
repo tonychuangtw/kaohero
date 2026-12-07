@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "關於可撤式局部義齒甘迺迪分類系統（Kennedy classification system），下列敘述何者正確？①便於區分義齒是由牙周支持或牙齒和組織支持（tooth-supported and tooth- and tissue-supported）的分類②分類系統的數字順序部分基於發生頻率 ③Class IV缺牙牙弓最不常見 ④此分類有助於牙醫師與牙技師理解、溝通和設計",
+   "q": "關於可撤式局部義齒甘迺迪分類系統（Kennedy classification system），下列敘述何者正確？①便於區分義齒是由牙周支持或牙齒和組織支持（tooth-supported and tooth- and tissue-supported）的分類 ②分類系統的數字順序部分基於發生頻率 ③Class IV缺牙牙弓最不常見 ④此分類有助於牙醫師與牙技師理解、溝通和設計",
    "o": [
     "①②③④",
     "僅①③④",

@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "有關甘迺迪第一類型（Kennedy Class I）可撤式局部義齒的設計，下列敘述何者正確？ ①應具備有彈性的直接固位（flexible direct retention）設計 ②直接固位體（direct retainer）在義齒受力時，應往支柱牙較小倒凹（undercut）處移動③義齒基底涵蓋面積應盡可能大且貼密 ④需適當放置間接固位體（indirect retainer）",
+   "q": "有關甘迺迪第一類型（Kennedy Class I）可撤式局部義齒的設計，下列敘述何者正確？ ①應具備有彈性的直接固位（flexible direct retention）設計 ②直接固位體（direct retainer）在義齒受力時，應往支柱牙較小倒凹（undercut）處移動 ③義齒基底涵蓋面積應盡可能大且貼密 ④需適當放置間接固位體（indirect retainer）",
    "o": [
     "僅①③",
     "僅①③④",
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "以下為可撤式局部義齒金屬支架（metal framework）的製作步驟。下列何者為正確的製作程序？ ①蠟型製作（waxing）②磨光與完成（polishing and finishing） ③複製（duplication）及以蜂蠟（beeswax）浸泡 ④封凹及緩壓（blockout andrelief） ⑤裝鑄道與包埋（spruing and investing） ⑥燒除及鑄造（burnout and casting）",
+   "q": "以下為可撤式局部義齒金屬支架（metal framework）的製作步驟。下列何者為正確的製作程序？ ①蠟型製作（waxing） ②磨光與完成（polishing and finishing） ③複製（duplication）及以蜂蠟（beeswax）浸泡 ④封凹及緩壓（blockout andrelief） ⑤裝鑄道與包埋（spruing and investing） ⑥燒除及鑄造（burnout and casting）",
    "o": [
     "①③④②⑤⑥",
     "③①⑤②④⑥",
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況在印完最終模型後可以不需要做咬合紀錄（bite registration）？①安格式一級咬合，全口牙齒都健在，但需要製作平面咬合板 ②前牙開咬而要製作上顎右側中門齒的全瓷冠 ③安格式一級咬合，智齒已被拔除，要製作下顎左側36,37的兩顆金屬牙冠 ④製作下顎右側兩顆小臼齒外加一顆大臼齒橋體的懸臂式接合牙冠（44-45-X cantilever splinted crowns）⑤製作上顎右側第一大臼齒的金合金嵌體（gold inlay）",
+   "q": "下列何種情況在印完最終模型後可以不需要做咬合紀錄（bite registration）？①安格式一級咬合，全口牙齒都健在，但需要製作平面咬合板 ②前牙開咬而要製作上顎右側中門齒的全瓷冠 ③安格式一級咬合，智齒已被拔除，要製作下顎左側36,37的兩顆金屬牙冠 ④製作下顎右側兩顆小臼齒外加一顆大臼齒橋體的懸臂式接合牙冠（44-45-X cantilever splinted crowns） ⑤製作上顎右側第一大臼齒的金合金嵌體（gold inlay）",
    "o": [
     "僅①③⑤",
     "僅②⑤",
@@ -806,7 +806,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "製作瓷融合金屬牙冠（porcelain-fused-to-metal crown）時，金屬與陶瓷的鍵結機制可能為何？①mechanical bond②chemical bond ③Van der Waal’s force",
+   "q": "製作瓷融合金屬牙冠（porcelain-fused-to-metal crown）時，金屬與陶瓷的鍵結機制可能為何？①mechanical bond ②chemical bond ③Van der Waal’s force",
    "o": [
     "僅①②",
     "僅②③",
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "人工植體支柱體（implant abutment）的選擇必須考量以下那些因素：①人工植體與對側齒列的距離 ②植體上的牙齦厚度③美觀 ④人工植體植入的角度？",
+   "q": "人工植體支柱體（implant abutment）的選擇必須考量以下那些因素：①人工植體與對側齒列的距離 ②植體上的牙齦厚度 ③美觀 ④人工植體植入的角度？",
    "o": [
     "僅①④",
     "僅①②③",

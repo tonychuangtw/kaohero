@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥品僅以吸入方式給藥治療氣喘？①cromolyn ②terbutaline ③ipratropium④nedocromil ⑤albuterol ⑥salmeterol",
+   "q": "下列何種藥品僅以吸入方式給藥治療氣喘？①cromolyn ②terbutaline ③ipratropium ④nedocromil ⑤albuterol ⑥salmeterol",
    "o": [
     "①③④⑥",
     "①②③④",

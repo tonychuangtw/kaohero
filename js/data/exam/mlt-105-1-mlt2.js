@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於出生後的secondary lymphoid organ？①bone marrow ②lymph nodes③spleen ④thymus",
+   "q": "下列何者屬於出生後的secondary lymphoid organ？①bone marrow ②lymph nodes ③spleen ④thymus",
    "o": [
     "①③",
     "②④",

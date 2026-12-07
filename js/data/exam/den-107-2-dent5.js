@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "全瓷修復體（all-ceramic restorations）邊緣貼合度的好壞，取決於下列何項因素？①牙醫師取模的精準度②技工操作的技術 ③瓷材的種類",
+   "q": "全瓷修復體（all-ceramic restorations）邊緣貼合度的好壞，取決於下列何項因素？①牙醫師取模的精準度 ②技工操作的技術 ③瓷材的種類",
    "o": [
     "僅①②",
     "僅①③",

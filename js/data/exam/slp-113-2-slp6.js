@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp6'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "活動和參與要素的範疇由表現（performance）和容能（capacity）兩個限定值來限定，下列何者最符合世界衛生組織（WHO）概述的表現（performance）和容能（capacity）？①容能（capacity）是現時環境執行任務 ②表現（performance）是標準環境執行任務 ③容能（capacity）是標準環境執行任務④表現（performance）是當下實際環境執行任務 ⑤容能（capacity）和表現（performance）均可用來描述有無使用各式輔具或別人協助",
+   "q": "活動和參與要素的範疇由表現（performance）和容能（capacity）兩個限定值來限定，下列何者最符合世界衛生組織（WHO）概述的表現（performance）和容能（capacity）？①容能（capacity）是現時環境執行任務 ②表現（performance）是標準環境執行任務 ③容能（capacity）是標準環境執行任務 ④表現（performance）是當下實際環境執行任務 ⑤容能（capacity）和表現（performance）均可用來描述有無使用各式輔具或別人協助",
    "o": [
     "僅①②⑤",
     "僅①②",

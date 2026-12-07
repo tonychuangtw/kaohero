@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列何者符合代謝性鹼中毒的表現？①pH＜7.35 ②pH＞7.45 ③ 上升 ④HCO₃⁻上升 ⑤ 下降⑥HCO₃⁻下降",
+   "q": "下列何者符合代謝性鹼中毒的表現？①pH＜7.35 ②pH＞7.45 ③ 上升 ④HCO₃⁻上升 ⑤ 下降 ⑥HCO₃⁻下降",
    "o": [
     "②③④",
     "②③⑥",
@@ -1087,7 +1087,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "王先生使用的藥品與下列那些藥品併用時，最可能增加肌肉方面之不良反應？①valsartan ②terazosin③itraconazole ④gemfibrozil",
+   "q": "王先生使用的藥品與下列那些藥品併用時，最可能增加肌肉方面之不良反應？①valsartan ②terazosin ③itraconazole ④gemfibrozil",
    "o": [
     "①②",
     "②③",

@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列有關於蠟療的敘述，那些正確？①手部使用蠟療時要一邊活動手指，以免因熱導致水腫②手部若有小傷口，要先以紗布及不會滲透的膠帶保護好再使用蠟療 ③使用浸泡法（immersion）時，要一邊活動手指，以免因熱及手部下垂導致水腫 ④使用手套法時，手部大約重複浸泡8～10次",
+   "q": "下列有關於蠟療的敘述，那些正確？①手部使用蠟療時要一邊活動手指，以免因熱導致水腫 ②手部若有小傷口，要先以紗布及不會滲透的膠帶保護好再使用蠟療 ③使用浸泡法（immersion）時，要一邊活動手指，以免因熱及手部下垂導致水腫 ④使用手套法時，手部大約重複浸泡8～10次",
    "o": [
     "僅①②",
     "僅③④",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列那些為短波電磁熱療儀常用的頻率？①13.56 MHz ②27.12 MHz ③40.68 MHz④915 MHz ⑤2,450 MHz",
+   "q": "下列那些為短波電磁熱療儀常用的頻率？①13.56 MHz ②27.12 MHz ③40.68 MHz ④915 MHz ⑤2,450 MHz",
    "o": [
     "僅①②③",
     "僅①②④",
@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列部分腳掌截肢，那些是屬於中足部截肢（midfoot amputation）？①賽姆截肢（Syme amputation） ②波以德截肢（Boyd amputation） ③丘巴特截肢（Chopart amputation）④里斯佛綸斯截肢（Lisfranc’s amputation）",
+   "q": "下列部分腳掌截肢，那些是屬於中足部截肢（midfoot amputation）？①賽姆截肢（Syme amputation） ②波以德截肢（Boyd amputation） ③丘巴特截肢（Chopart amputation） ④里斯佛綸斯截肢（Lisfranc’s amputation）",
    "o": [
     "僅①②",
     "僅③④",

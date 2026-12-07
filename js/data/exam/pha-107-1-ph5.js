@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "根據實證建議，下列何者為伴有急性心肌梗塞之高血壓的第一線治療藥品？①loop diuretics ②β-blockers③ACE inhibitors ④calcium channel blockers",
+   "q": "根據實證建議，下列何者為伴有急性心肌梗塞之高血壓的第一線治療藥品？①loop diuretics ②β-blockers ③ACE inhibitors ④calcium channel blockers",
    "o": [
     "①②",
     "②③",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列那些藥品對缺血性心臟病（ischemic heart disease）是有害的？①progesterone ②prednisolone③pravastatin ④cyclosporine",
+   "q": "下列那些藥品對缺血性心臟病（ischemic heart disease）是有害的？①progesterone ②prednisolone ③pravastatin ④cyclosporine",
    "o": [
     "①②③",
     "①②④",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列那兩種藥品在slow acetylators，容易引起類狼瘡症候群（lupus-like syndrome）？ ①aspirin②hydralazine ③procainamide ④prednisolone",
+   "q": "下列那兩種藥品在slow acetylators，容易引起類狼瘡症候群（lupus-like syndrome）？ ①aspirin ②hydralazine ③procainamide ④prednisolone",
    "o": [
     "①②",
     "②③",

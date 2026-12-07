@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "我國職能治療專業發展之事件，先後依序為何？①臺北市職能治療師公會成立 ②職能治療師法制定頒布③中華民國職能治療學會成立 ④職能治療師檢覈考試開辦",
+   "q": "我國職能治療專業發展之事件，先後依序為何？①臺北市職能治療師公會成立 ②職能治療師法制定頒布 ③中華民國職能治療學會成立 ④職能治療師檢覈考試開辦",
    "o": [
     "③②④①",
     "③①②④",
@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "現代美國職能治療主要採用下列那些原則？①evidence-based practice ②therapy-centered practice③client-centered practice ④occupation-centered practice ⑤experience-based practice",
+   "q": "現代美國職能治療主要採用下列那些原則？①evidence-based practice ②therapy-centered practice ③client-centered practice ④occupation-centered practice ⑤experience-based practice",
    "o": [
     "①②③",
     "②④⑤",

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何種失語症常會和言語失用症出現共病？① Wernicke's aphasia ② Broca's aphasia③transcortical sensory aphasia ④ conduction aphasia ⑤ global aphasia",
+   "q": "下列何種失語症常會和言語失用症出現共病？① Wernicke's aphasia ② Broca's aphasia ③transcortical sensory aphasia ④ conduction aphasia ⑤ global aphasia",
    "o": [
     "①④⑤",
     "②⑤",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是運動不及型吶吃的言語特徵？①monopitch ②reduced stress ③slow and irregular AMRs ④decreased overall rate ⑤monoloudness ⑥inappropriate silences⑦coprolalia",
+   "q": "下列那些是運動不及型吶吃的言語特徵？①monopitch ②reduced stress ③slow and irregular AMRs ④decreased overall rate ⑤monoloudness ⑥inappropriate silences ⑦coprolalia",
    "o": [
     "①②③④",
     "④⑤⑥⑦",

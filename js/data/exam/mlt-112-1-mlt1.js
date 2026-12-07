@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是良性的上皮腫瘤（epithelial tumor）？①immature teratoma ②bronchial adenoma ③lymphangioma④urothelial papilloma ⑤rhabdomyoma",
+   "q": "下列何者是良性的上皮腫瘤（epithelial tumor）？①immature teratoma ②bronchial adenoma ③lymphangioma ④urothelial papilloma ⑤rhabdomyoma",
    "o": [
     "①⑤",
     "③⑤",

@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "關於面弓（face-bow）的敘述，下列何者最適當？①如果要使用聽筒式面弓（earpiece facebow），應提醒患者耳道中的塑料聽筒會降低噪音 ②可以轉移患者上顎骨與軸－眶平面（axis-orbital plane）的關係③可以記錄髁突到上中切牙切端接觸點的半徑 ④可以記錄咬合平面與軸－眶平面（axis-orbital plane）的角度關係 ⑤如果使用眶下指針（infraorbital pointer），通常將其放置在面弓的最左側，並用墨點標識眶下點（infraorbital point）",
+   "q": "關於面弓（face-bow）的敘述，下列何者最適當？①如果要使用聽筒式面弓（earpiece facebow），應提醒患者耳道中的塑料聽筒會降低噪音 ②可以轉移患者上顎骨與軸－眶平面（axis-orbital plane）的關係 ③可以記錄髁突到上中切牙切端接觸點的半徑 ④可以記錄咬合平面與軸－眶平面（axis-orbital plane）的角度關係 ⑤如果使用眶下指針（infraorbital pointer），通常將其放置在面弓的最左側，並用墨點標識眶下點（infraorbital point）",
    "o": [
     "①②③④⑤",
     "僅①③⑤",
@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "關於上顎前牙瓷金屬融合牙冠（porcelain fused to metal crown）支柱牙修磨的敘述，下列何者正確？①下顎前突運動時，切緣需有 1.5～2.0 mm 的修磨量 ②舌側修形為厚度 0.5 mm 的弧形緣（chamfer margin）③修磨唇側面近切緣 1/3 的導引溝（labial reduction guide groove）方向須與牙冠置入方向相同 ④修磨唇側面近牙頸 2/3 的導引溝，建議使用火焰形鑽石磨針（flame shape diamond bur）",
+   "q": "關於上顎前牙瓷金屬融合牙冠（porcelain fused to metal crown）支柱牙修磨的敘述，下列何者正確？①下顎前突運動時，切緣需有 1.5～2.0 mm 的修磨量 ②舌側修形為厚度 0.5 mm 的弧形緣（chamfer margin） ③修磨唇側面近切緣 1/3 的導引溝（labial reduction guide groove）方向須與牙冠置入方向相同 ④修磨唇側面近牙頸 2/3 的導引溝，建議使用火焰形鑽石磨針（flame shape diamond bur）",
    "o": [
     "①②",
     "③④",

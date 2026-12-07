@@ -597,7 +597,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "全民健保自 1995 年開辦至今，下列那些情境最符合臺灣物理治療執業環境的實況？①健保開辦初期，基層診所端因具有「低成本、高效益、低風險」特色，且能透過相對彈性的申報制度維持利潤，經營環境相對較優②由於轉診制度與部分負擔政策的落實，醫學中心門診病患成功分流至基層，導致大型醫院治療師的工作壓力大幅減輕 ③部分中小型地區醫院因設備資源不若醫學中心，且人才招募困難，導致病患流向大型醫院，許多同質性醫院被迫關閉或轉型為慢性病床、長照機構 ④中央健保局作為「單一付費者」，具有極強的議價與制度掌控能力，醫療院所得積極開發「自費項目」或「差額負擔衛材」，以應對健保利潤空間縮小的困境",
+   "q": "全民健保自 1995 年開辦至今，下列那些情境最符合臺灣物理治療執業環境的實況？①健保開辦初期，基層診所端因具有「低成本、高效益、低風險」特色，且能透過相對彈性的申報制度維持利潤，經營環境相對較優 ②由於轉診制度與部分負擔政策的落實，醫學中心門診病患成功分流至基層，導致大型醫院治療師的工作壓力大幅減輕 ③部分中小型地區醫院因設備資源不若醫學中心，且人才招募困難，導致病患流向大型醫院，許多同質性醫院被迫關閉或轉型為慢性病床、長照機構 ④中央健保局作為「單一付費者」，具有極強的議價與制度掌控能力，醫療院所得積極開發「自費項目」或「差額負擔衛材」，以應對健保利潤空間縮小的困境",
    "o": [
     "①②③",
     "①③④",
@@ -711,7 +711,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "某物理治療診所具有以下財務指標：①流動比率（current ratio）＝流動資產（current assets）／流動負債（current liabilities）＝2.1：②應收帳款天數（days receivable）＝應收帳款（accounts receivable）／每日病人收入（patient revenue per day）＝45 天③營業利益率（operating margin）＝〔營業總收入（total revenues）－營業總支出（total expenses）〕／營業總收入＝–2％根據上述指標，下列敘述何者正確？",
+   "q": "某物理治療診所具有以下財務指標：①流動比率（current ratio）＝流動資產（current assets）／流動負債（current liabilities）＝2.1： ②應收帳款天數（days receivable）＝應收帳款（accounts receivable）／每日病人收入（patient revenue per day）＝45 天 ③營業利益率（operating margin）＝〔營業總收入（total revenues）－營業總支出（total expenses）〕／營業總收入＝–2％根據上述指標，下列敘述何者正確？",
    "o": [
     "該診所短期償債能力不足，但營運效率良好",
     "該診所具備足夠流動性，但績效表現不佳",
@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['pt-115-2-pt2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "正常人血壓定義為收縮壓低於 120 mmHg 且舒張壓低於 80mmHg，高血壓是心血管疾病及其併發症的主要危險因子，80～95％的患者為病因不明的原發性高血壓（essential hypertension）。有關高血壓的敘述，下列何者正確？①第一期高血壓（stage 1 hypertension）定義為收縮壓 130～139 mmHg 或舒張壓 80～90 mmHg②第二期高血壓（stage 2 hypertension）定義為收縮壓≧140 mmHg 或舒張壓≧90 mmHg ③40 歲及以下或65 歲以後才出現高血壓的患者應考慮繼發性高血壓（secondary hypertension） ④單純收縮期高血壓（Isolated systolic hypertension）定義為收縮壓≧140 mmHg，而舒張壓低於 90 mmHg",
+   "q": "正常人血壓定義為收縮壓低於 120 mmHg 且舒張壓低於 80mmHg，高血壓是心血管疾病及其併發症的主要危險因子，80～95％的患者為病因不明的原發性高血壓（essential hypertension）。有關高血壓的敘述，下列何者正確？①第一期高血壓（stage 1 hypertension）定義為收縮壓 130～139 mmHg 或舒張壓 80～90 mmHg ②第二期高血壓（stage 2 hypertension）定義為收縮壓≧140 mmHg 或舒張壓≧90 mmHg ③40 歲及以下或65 歲以後才出現高血壓的患者應考慮繼發性高血壓（secondary hypertension） ④單純收縮期高血壓（Isolated systolic hypertension）定義為收縮壓≧140 mmHg，而舒張壓低於 90 mmHg",
    "o": [
     "①②③",
     "①②④",

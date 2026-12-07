@@ -186,7 +186,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "頻閃喉內視鏡檢查可觀察到下列何者？①黏膜波動之對稱性 ②聲門關閉之情形 ③喉部聲帶構造④聲帶振幅之大小 ⑤聲帶振動之頻率",
+   "q": "頻閃喉內視鏡檢查可觀察到下列何者？①黏膜波動之對稱性 ②聲門關閉之情形 ③喉部聲帶構造 ④聲帶振幅之大小 ⑤聲帶振動之頻率",
    "o": [
     "僅①②③",
     "僅③④⑤",
@@ -213,7 +213,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於嗓音病理分類之神經性嗓音異常？①單側聲帶麻痹 ②重症肌無力（myasthenia gravis）③聲帶溝（sulcus vocalis） ④原發性嗓音顫抖症（essential voice tremor）",
+   "q": "下列何者屬於嗓音病理分類之神經性嗓音異常？①單側聲帶麻痹 ②重症肌無力（myasthenia gravis） ③聲帶溝（sulcus vocalis） ④原發性嗓音顫抖症（essential voice tremor）",
    "o": [
     "①③",
     "②③",
@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "關於乳突瘤（papilloma）之敘述，下列何者正確？①主要是從聲帶肌開始增生 ②好發於 2 至 4 歲③僅需一次雷射手術即可根治 ④手術後嗓音復健目的為教導硬起音說話方式 ⑤被認為是由病毒引起的腫瘤",
+   "q": "關於乳突瘤（papilloma）之敘述，下列何者正確？①主要是從聲帶肌開始增生 ②好發於 2 至 4 歲 ③僅需一次雷射手術即可根治 ④手術後嗓音復健目的為教導硬起音說話方式 ⑤被認為是由病毒引起的腫瘤",
    "o": [
     "①②③",
     "①③④",
@@ -423,7 +423,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於評估觀察聲帶黏膜波動之方式？①快速數位影像檢查法（high speed digital imaging）②電子喉頭分析儀（electroglottography） ③喉肌電圖（laryngeal electromyography） ④聲門光描記法（photoglottography）",
+   "q": "下列何者屬於評估觀察聲帶黏膜波動之方式？①快速數位影像檢查法（high speed digital imaging） ②電子喉頭分析儀（electroglottography） ③喉肌電圖（laryngeal electromyography） ④聲門光描記法（photoglottography）",
    "o": [
     "①③④",
     "①②④",
@@ -549,7 +549,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列何種嗓音促進治療法可運用於喉部肌肉緊張之症狀？①哈欠－嘆氣法 ②推提運動 ③咀嚼法④生理回饋法 ⑤吸氣發聲法",
+   "q": "下列何種嗓音促進治療法可運用於喉部肌肉緊張之症狀？①哈欠－嘆氣法 ②推提運動 ③咀嚼法 ④生理回饋法 ⑤吸氣發聲法",
    "o": [
     "①③④",
     "①②⑤",
@@ -914,7 +914,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "就長期效果而言，下列那些患者的吞嚥問題使用代償性策略會優於積極運動？①小兒麻痺後症候群（postpolio syndrome） ②重症肌無力（myasthenia gravis） ③慢性阻塞性肺病（COPD）④頸椎受傷（cervical spinal cord injury）",
+   "q": "就長期效果而言，下列那些患者的吞嚥問題使用代償性策略會優於積極運動？①小兒麻痺後症候群（postpolio syndrome） ②重症肌無力（myasthenia gravis） ③慢性阻塞性肺病（COPD） ④頸椎受傷（cervical spinal cord injury）",
    "o": [
     "①②③",
     "①③④",

@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psyb005'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列那些效度屬於「決策效度（validity for decisions）」驗證策略？①內容效度 ②同時效度③預測效度 ④建構效度",
+   "q": "下列那些效度屬於「決策效度（validity for decisions）」驗證策略？①內容效度 ②同時效度 ③預測效度 ④建構效度",
    "o": [
     "①②",
     "②③",

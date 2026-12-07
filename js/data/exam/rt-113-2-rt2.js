@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "主動循環式呼吸技巧（active cycle of breathing technique, ACBT）是由那幾項技巧組成？①breathing control ②thoracic expansion exercise ③autogenic drainage ④manual assisted cough⑤forced expiratory technique",
+   "q": "主動循環式呼吸技巧（active cycle of breathing technique, ACBT）是由那幾項技巧組成？①breathing control ②thoracic expansion exercise ③autogenic drainage ④manual assisted cough ⑤forced expiratory technique",
    "o": [
     "①③④",
     "②③④",

@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "在人類和其他動物的聽反射（acoustic reflex）主要是那些肌肉負責？①鐙骨肌（stapedius muscle）②鼓室張肌（tensor tympani muscle） ③顳肌（temporalis muscle） ④舌肌（tongue muscle）",
+   "q": "在人類和其他動物的聽反射（acoustic reflex）主要是那些肌肉負責？①鐙骨肌（stapedius muscle） ②鼓室張肌（tensor tympani muscle） ③顳肌（temporalis muscle） ④舌肌（tongue muscle）",
    "o": [
     "①②",
     "①③",
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "對聽力正常者以不同刺激音所誘發的聽反射閾值（acoustic reflex threshold, ART）高低排序，何者正確？①寬頻噪音對側 ART；②4000-Hz 純音對側 ART；③500-Hz 純音對側 ART",
+   "q": "對聽力正常者以不同刺激音所誘發的聽反射閾值（acoustic reflex threshold, ART）高低排序，何者正確？①寬頻噪音對側 ART； ②4000-Hz 純音對側 ART； ③500-Hz 純音對側 ART",
    "o": [
     "①>②>③",
     "③>②>①",
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "根據國民健康署於中華民國 102 年 10 月 16 日公告的「新生兒聽力篩檢補助服務方案」，其中的“新生兒聽力篩檢單位作業流程”於下列狀況下何者是應轉介“確診醫院確認檢查”？①兩次篩檢均未通過；②第一次篩檢未通過，第二次篩檢通過； ③第一次篩檢未通過，之後失去追蹤個案； ④拒絕篩檢的個案。",
+   "q": "根據國民健康署於中華民國 102 年 10 月 16 日公告的「新生兒聽力篩檢補助服務方案」，其中的“新生兒聽力篩檢單位作業流程”於下列狀況下何者是應轉介“確診醫院確認檢查”？①兩次篩檢均未通過； ②第一次篩檢未通過，第二次篩檢通過； ③第一次篩檢未通過，之後失去追蹤個案； ④拒絕篩檢的個案。",
    "o": [
     "①",
     "①③④",
@@ -1056,7 +1056,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "以 OAE 作聽力篩檢，新生兒如果是通過，通常表示那些構造功能是正常的：①外耳道 ②中耳③耳蝸 ④聽神經 ⑤腦幹",
+   "q": "以 OAE 作聽力篩檢，新生兒如果是通過，通常表示那些構造功能是正常的：①外耳道 ②中耳 ③耳蝸 ④聽神經 ⑤腦幹",
    "o": [
     "①②③④⑤",
     "①②③④",
@@ -1070,7 +1070,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "目前臨床上較常用來診斷中樞聽覺處理異常（central auditory processing disorder, CAPD）的聽力檢查工具為下列何項？①行為聽力測試（behavior tests） ②中潛時反應（middle latency response, MLR）③晚期聽覺誘發電位（late evoked potential, LEP） ④不匹配負波電位（mismatch negativity, MMN）",
+   "q": "目前臨床上較常用來診斷中樞聽覺處理異常（central auditory processing disorder, CAPD）的聽力檢查工具為下列何項？①行為聽力測試（behavior tests） ②中潛時反應（middle latency response, MLR） ③晚期聽覺誘發電位（late evoked potential, LEP） ④不匹配負波電位（mismatch negativity, MMN）",
    "o": [
     "①",
     "④",

@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['nut-114-1-nut5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "個案有傷口復原差的情形，可能與缺乏下列何種營養素有關？①Vitamin C ②Vitamin K ③Zinc④Copper",
+   "q": "個案有傷口復原差的情形，可能與缺乏下列何種營養素有關？①Vitamin C ②Vitamin K ③Zinc ④Copper",
    "o": [
     "①③",
     "①④",

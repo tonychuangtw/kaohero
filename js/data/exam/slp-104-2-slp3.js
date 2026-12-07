@@ -814,7 +814,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp3'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "課程本位的語言評量包括下列那些項目？①檔案評量（portfolio assessment） ②常模參照評量③現場觀察 ④旁觀評量 ⑤家長報告",
+   "q": "課程本位的語言評量包括下列那些項目？①檔案評量（portfolio assessment） ②常模參照評量 ③現場觀察 ④旁觀評量 ⑤家長報告",
    "o": [
     "①③④",
     "②③⑤",

@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "精子製造完成後，從細精管（seminiferous tubule）由內而外排出的通過順序為何？①輸精管（ductus deferens） ②副睪（epididymis） ③輸出小管（efferent ductule） ④射精管（ejaculatory duct）⑤直小管（straight tubule） ⑥睪丸網（rete testis）",
+   "q": "精子製造完成後，從細精管（seminiferous tubule）由內而外排出的通過順序為何？①輸精管（ductus deferens） ②副睪（epididymis） ③輸出小管（efferent ductule） ④射精管（ejaculatory duct） ⑤直小管（straight tubule） ⑥睪丸網（rete testis）",
    "o": [
     "⑥③⑤②①④",
     "③⑥⑤②④①",

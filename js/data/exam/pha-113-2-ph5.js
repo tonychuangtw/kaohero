@@ -417,7 +417,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列那些屬於atrial fibrillation治療中的rate control藥品？①propafenone ②diltiazem③digoxin ④flecainide ⑤metoprolol",
+   "q": "下列那些屬於atrial fibrillation治療中的rate control藥品？①propafenone ②diltiazem ③digoxin ④flecainide ⑤metoprolol",
    "o": [
     "①②③",
     "①④⑤",
@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列那些藥品和digoxin併用時，會增加digoxin之血中濃度？①propafenone ②verapamil③disopyramide ④penicillin G",
+   "q": "下列那些藥品和digoxin併用時，會增加digoxin之血中濃度？①propafenone ②verapamil ③disopyramide ④penicillin G",
    "o": [
     "①②",
     "②③",

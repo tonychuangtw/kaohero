@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['dtt-112-2-dtt3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列有關全口活動義齒後牙部人工牙選擇需要考量以下那些因素？①頰舌寬度（buccolingual width）②近遠心寬度（mesiodistal width） ③切緣齒頸徑（incisocervical dimension） ④外廓高隆（contour height） ⑤牙尖傾斜度（cuspal inclination）",
+   "q": "下列有關全口活動義齒後牙部人工牙選擇需要考量以下那些因素？①頰舌寬度（buccolingual width） ②近遠心寬度（mesiodistal width） ③切緣齒頸徑（incisocervical dimension） ④外廓高隆（contour height） ⑤牙尖傾斜度（cuspal inclination）",
    "o": [
     "①②⑤",
     "①②④",
@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['dtt-112-2-dtt3'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "以 Tench 齒型法將全口活動義齒的咬合器重置位的順序下列何者正確？①義齒研磨後放入病人口內試戴②取得上顎蠟型義齒之人工齒牙齒咬合面的 Tench 齒型 ③上顎義齒與 Tench 齒型對準適合後 ④取得咬頭嵌合位的咬合記錄",
+   "q": "以 Tench 齒型法將全口活動義齒的咬合器重置位的順序下列何者正確？①義齒研磨後放入病人口內試戴 ②取得上顎蠟型義齒之人工齒牙齒咬合面的 Tench 齒型 ③上顎義齒與 Tench 齒型對準適合後 ④取得咬頭嵌合位的咬合記錄",
    "o": [
     "①②③④",
     "②④①③",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['dtt-112-2-dtt3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列那些材料能透過數位化製程製作為義齒支架？①聚甲基丙烯酸甲酯（PMMA） ②聚醚醚酮（PEEK）③氧化鋯（zirconia） ④二矽酸鋰（lithium disilicate）",
+   "q": "下列那些材料能透過數位化製程製作為義齒支架？①聚甲基丙烯酸甲酯（PMMA） ②聚醚醚酮（PEEK） ③氧化鋯（zirconia） ④二矽酸鋰（lithium disilicate）",
    "o": [
     "僅①",
     "僅①②",
@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['dtt-112-2-dtt3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何種金屬支架材料需使用磷酸鹽系包埋材？①鈷鉻合金 ②第四類金合金 ③鈦金屬及其合金④鎳鉻合金",
+   "q": "下列何種金屬支架材料需使用磷酸鹽系包埋材？①鈷鉻合金 ②第四類金合金 ③鈦金屬及其合金 ④鎳鉻合金",
    "o": [
     "①②",
     "①③",

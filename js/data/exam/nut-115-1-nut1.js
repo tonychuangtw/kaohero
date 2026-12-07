@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['nut-115-1-nut1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "三大營養素產能代謝途徑中，下列那些是主要的串聯分子？①glucose-6-phosphate ②pyruvate③acetyl-CoA ④citrate ⑤malate",
+   "q": "三大營養素產能代謝途徑中，下列那些是主要的串聯分子？①glucose-6-phosphate ②pyruvate ③acetyl-CoA ④citrate ⑤malate",
    "o": [
     "①②",
     "②③",

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "關於耳蝸電位（cochlear electrical potential），下列何者屬於交流電位（alternating current）？①耳蝸微音電位（cochlear microphonic） ②總合電位（summation potential） ③靜止電位（resting potential）④耳蝸內電位（endocochlear potential）",
+   "q": "關於耳蝸電位（cochlear electrical potential），下列何者屬於交流電位（alternating current）？①耳蝸微音電位（cochlear microphonic） ②總合電位（summation potential） ③靜止電位（resting potential） ④耳蝸內電位（endocochlear potential）",
    "o": [
     "僅①",
     "②④",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "動脈血管供應到耳蝸，由粗到細之順序何者正確？①anterior inferior cerebellar artery ②basilar artery③labyrinthine artery ④spiral modiolar artery ⑤common cochlear artery",
+   "q": "動脈血管供應到耳蝸，由粗到細之順序何者正確？①anterior inferior cerebellar artery ②basilar artery ③labyrinthine artery ④spiral modiolar artery ⑤common cochlear artery",
    "o": [
     "①②③④⑤",
     "②①③⑤④",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "耳蝸神經核（cochlear nuclei）屬於聽覺系統上傳路徑的一部分，其組成包括下列何者？① 背耳蝸神經核（dorsal cochlear nucleus）② 內側耳蝸神經核（medial cochlear nucleus）③ 前腹耳蝸神經核（anteroventral cochlear nucleus）④ 後腹耳蝸神經核（posteroventral cochlear nucleus）⑤ 外側上橄欖核（lateral superior olive, LSO）",
+   "q": "耳蝸神經核（cochlear nuclei）屬於聽覺系統上傳路徑的一部分，其組成包括下列何者？① 背耳蝸神經核（dorsal cochlear nucleus） ② 內側耳蝸神經核（medial cochlear nucleus） ③ 前腹耳蝸神經核（anteroventral cochlear nucleus） ④ 後腹耳蝸神經核（posteroventral cochlear nucleus） ⑤ 外側上橄欖核（lateral superior olive, LSO）",
    "o": [
     "①③④",
     "③④⑤",

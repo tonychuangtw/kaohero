@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-109-1-nut1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列構成醣蛋白之胺基酸中何者可連結醣基？ ①Asn ②Asp ③Lys ④Phe ⑤Ser ⑥Trp⑦Thr ⑧Tyr",
+   "q": "下列構成醣蛋白之胺基酸中何者可連結醣基？ ①Asn ②Asp ③Lys ④Phe ⑤Ser ⑥Trp ⑦Thr ⑧Tyr",
    "o": [
     "④⑧",
     "⑥⑧",

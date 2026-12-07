@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列那些結構只見於革蘭氏陰性菌？①Outer membrane ②Peptidoglycan layer ③Periplasm④Capsule",
+   "q": "下列那些結構只見於革蘭氏陰性菌？①Outer membrane ②Peptidoglycan layer ③Periplasm ④Capsule",
    "o": [
     "僅①②",
     "僅①②③",

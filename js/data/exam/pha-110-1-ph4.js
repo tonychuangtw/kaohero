@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "有關endometriosis治療藥品gonadotropin-releasing hormone agonist，下列選項何者正確？①goserelin（Zoladex®）SC 3.6 mg/month ②goserelin（Zoladex®）IM 10.8 mg/every 3 months③goserelin（Zoladex®）SC 10.8 mg/month ④leuprorelin depot（Lupron®）IM 3.75 mg/month ⑤leuprorelin depot（Lupron®）SC 11.25 mg/month ⑥leuprorelin depot（Lupron®）IM 3.75 mg/ every 3 months",
+   "q": "有關endometriosis治療藥品gonadotropin-releasing hormone agonist，下列選項何者正確？①goserelin（Zoladex®）SC 3.6 mg/month ②goserelin（Zoladex®）IM 10.8 mg/every 3 months ③goserelin（Zoladex®）SC 10.8 mg/month ④leuprorelin depot（Lupron®）IM 3.75 mg/month ⑤leuprorelin depot（Lupron®）SC 11.25 mg/month ⑥leuprorelin depot（Lupron®）IM 3.75 mg/ every 3 months",
    "o": [
     "②⑤",
     "③⑤",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Albumin血中濃度會隨年齡老化而降低，何者最容易受到影響？①levetiracetam ②phenobarbital③phenytoin ④valproic acid",
+   "q": "Albumin血中濃度會隨年齡老化而降低，何者最容易受到影響？①levetiracetam ②phenobarbital ③phenytoin ④valproic acid",
    "o": [
     "①③",
     "①④",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph4'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "藥品引起neutropenia後，有關恢復時間長短之比較，下列選項何者正確？①cyclophosphamide②palbociclib ③carmustine",
+   "q": "藥品引起neutropenia後，有關恢復時間長短之比較，下列選項何者正確？①cyclophosphamide ②palbociclib ③carmustine",
    "o": [
     "①＞②＞③",
     "③＞①＞②",

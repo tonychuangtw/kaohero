@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列那些生理現象是厭食症（anorexia nervosa）和暴食症（bulimia nervosa）共有的症狀？①缺鐵性貧血②免疫功能下降 ③胃潰瘍 ④無月經症 ⑤血鉀失衡",
+   "q": "下列那些生理現象是厭食症（anorexia nervosa）和暴食症（bulimia nervosa）共有的症狀？①缺鐵性貧血 ②免疫功能下降 ③胃潰瘍 ④無月經症 ⑤血鉀失衡",
    "o": [
     "①②③",
     "②③④",

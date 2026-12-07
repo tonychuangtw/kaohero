@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型通氣時，如吸氣流速設定從40 調高為60 L/min，而其他的設定不變，會有下列那些現象產生？①plateau pressure變大 ②peak inspiratory pressure變大 ③transairway pressure變大④transpulmonary pressure變大 ⑤transrespiratory pressure變大 ⑥transthoracic pressure變大",
+   "q": "病人使用容積控制型通氣時，如吸氣流速設定從40 調高為60 L/min，而其他的設定不變，會有下列那些現象產生？①plateau pressure變大 ②peak inspiratory pressure變大 ③transairway pressure變大 ④transpulmonary pressure變大 ⑤transrespiratory pressure變大 ⑥transthoracic pressure變大",
    "o": [
     "僅③⑤⑥",
     "僅②③⑤",
@@ -521,7 +521,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "病人使用 PSV 模式時，下列那項參數的設定會同時影響吸氣時間與所得的潮氣容積？①inspiratory cycle-off ②inspiratory rise time ③PEEP ④inspiratory pressure⑤trigger timeout",
+   "q": "病人使用 PSV 模式時，下列那項參數的設定會同時影響吸氣時間與所得的潮氣容積？①inspiratory cycle-off ②inspiratory rise time ③PEEP ④inspiratory pressure ⑤trigger timeout",
    "o": [
     "僅①②",
     "僅①③",

@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "單顎全口義齒在排牙時若無法達到雙側平衡咬合（bilateral balanced occlusion），下列何種為合理的方式？①選用更大顆、角度更陡的樹脂牙再進行修改 ②改用注射成型技術（injection molding technique）煮聚樹脂床以減少義齒形變 ③鑄造金屬（cast gold）做出客製化的咬合面覆蓋在樹脂牙上④根據理想的咬合平面修整對咬的自然牙 ⑤排牙前要用面弓轉移置位模型",
+   "q": "單顎全口義齒在排牙時若無法達到雙側平衡咬合（bilateral balanced occlusion），下列何種為合理的方式？①選用更大顆、角度更陡的樹脂牙再進行修改 ②改用注射成型技術（injection molding technique）煮聚樹脂床以減少義齒形變 ③鑄造金屬（cast gold）做出客製化的咬合面覆蓋在樹脂牙上 ④根據理想的咬合平面修整對咬的自然牙 ⑤排牙前要用面弓轉移置位模型",
    "o": [
     "①②③④",
     "①②③⑤",

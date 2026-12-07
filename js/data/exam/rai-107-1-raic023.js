@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raic023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列有關粉末冶金製程順序何者正確？①燒結 Sintering ②壓胚 Compacting ＿＿＿ ③製粉 Powder manufacture④塗層 Coating",
+   "q": "下列有關粉末冶金製程順序何者正確？①燒結 Sintering ②壓胚 Compacting ＿＿＿ ③製粉 Powder manufacture ④塗層 Coating",
    "o": [
     "③→①→④→②",
     "①→②→④→③",

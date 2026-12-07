@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-114-1-nut2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "維生素B 3缺乏會造成癩皮病（pellagra）的發生，下列組合何者是癩皮病的「4Ds」臨床症狀？①dehydration ②dermatitis ③dyspnea ④diarrhea ⑤dyspepsia ⑥dementia⑦dysphagia ⑧death",
+   "q": "維生素B 3缺乏會造成癩皮病（pellagra）的發生，下列組合何者是癩皮病的「4Ds」臨床症狀？①dehydration ②dermatitis ③dyspnea ④diarrhea ⑤dyspepsia ⑥dementia ⑦dysphagia ⑧death",
    "o": [
     "①②③④",
     "①③⑤⑦",

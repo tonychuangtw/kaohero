@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "注射劑型除solutions外，尚有那些種類？①dry, insoluble products ②suspensions ③dry, soluble products④emulsions",
+   "q": "注射劑型除solutions外，尚有那些種類？①dry, insoluble products ②suspensions ③dry, soluble products ④emulsions",
    "o": [
     "僅①④",
     "僅②③④",
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "承上題，每日所須補充之輸液及電解質，下列處置何者最適當？①IV fluid 1,250 mL ②Na⁺ 30～60 mg③K⁺ 15～45 mg ④IV fluid 1,250 mL＋fluid loss ⑤Na⁺ 30～60 mEq ⑥K⁺ 15～45 mEq",
+   "q": "承上題，每日所須補充之輸液及電解質，下列處置何者最適當？①IV fluid 1,250 mL ②Na⁺ 30～60 mg ③K⁺ 15～45 mg ④IV fluid 1,250 mL＋fluid loss ⑤Na⁺ 30～60 mEq ⑥K⁺ 15～45 mEq",
    "o": [
     "①②③",
     "④⑤⑥",

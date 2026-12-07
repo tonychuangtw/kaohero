@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有關腭柱（palatine pillar）之敘述，下列何者正確？①前腭柱又稱為腭舌皺摺（palatoglossal fold）②後腭柱又稱為腭咽皺摺（palatopharyngeal fold） ③前後腭柱之間的空間主要包含舌扁桃腺（lingual tonsil）",
+   "q": "有關腭柱（palatine pillar）之敘述，下列何者正確？①前腭柱又稱為腭舌皺摺（palatoglossal fold） ②後腭柱又稱為腭咽皺摺（palatopharyngeal fold） ③前後腭柱之間的空間主要包含舌扁桃腺（lingual tonsil）",
    "o": [
     "僅①②",
     "僅②③",

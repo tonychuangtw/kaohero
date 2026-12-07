@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "若要針對一個隨機對照研究進行評析，下列那些工具適合？①PEDro scale ②The TREND statement③PRISMA statement ④The CONSORT statement",
+   "q": "若要針對一個隨機對照研究進行評析，下列那些工具適合？①PEDro scale ②The TREND statement ③PRISMA statement ④The CONSORT statement",
    "o": [
     "①③",
     "①④",

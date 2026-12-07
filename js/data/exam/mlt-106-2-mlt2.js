@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列那些染色方法常用來觀察Hb H disease的紅血球內涵體？①new methylene blue ②Prussian blue③brilliant cresyl blue ④trypan blue",
+   "q": "下列那些染色方法常用來觀察Hb H disease的紅血球內涵體？①new methylene blue ②Prussian blue ③brilliant cresyl blue ④trypan blue",
    "o": [
     "①③",
     "②④",

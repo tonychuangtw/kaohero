@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "LPS（lipopolysaccharides）的構造中，生物活性比較強的部分，也可稱為內毒素的為下列何者？①Core②O-polysaccharide ③Lipid A",
+   "q": "LPS（lipopolysaccharides）的構造中，生物活性比較強的部分，也可稱為內毒素的為下列何者？①Core ②O-polysaccharide ③Lipid A",
    "o": [
     "僅①",
     "②③",

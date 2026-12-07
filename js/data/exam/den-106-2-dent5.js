@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "從有牙變成無牙，人的臉型會有下列何種變化？ ①鼻唇角（nasolabial angle）變大 ②唇變薄 ③唇變厚④上顎前方後縮 ⑤下顎前凸",
+   "q": "從有牙變成無牙，人的臉型會有下列何種變化？ ①鼻唇角（nasolabial angle）變大 ②唇變薄 ③唇變厚 ④上顎前方後縮 ⑤下顎前凸",
    "o": [
     "僅①②⑤",
     "①③④",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "牙鉤（clasp）的可彎曲性（flexibility）與鉤臂的那個度量成正比？ ①長度 ②寬度 ③厚度 ④截面積⑤彈性係數",
+   "q": "牙鉤（clasp）的可彎曲性（flexibility）與鉤臂的那個度量成正比？ ①長度 ②寬度 ③厚度 ④截面積 ⑤彈性係數",
    "o": [
     "僅①",
     "①⑤",
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "製作可撤式局部義齒時，有關 esthetic try-in 診次之敘述，下列何者正確？ ①可與支架試戴（framework try-in）同一診次完成，以節省時間 ②確認人工牙排列與唇部支撐（lip support） ③請患者緊咬以找出壓痛點④有助於再次確認顎間關係 ⑤完成導引面修磨",
+   "q": "製作可撤式局部義齒時，有關 esthetic try-in 診次之敘述，下列何者正確？ ①可與支架試戴（framework try-in）同一診次完成，以節省時間 ②確認人工牙排列與唇部支撐（lip support） ③請患者緊咬以找出壓痛點 ④有助於再次確認顎間關係 ⑤完成導引面修磨",
    "o": [
     "僅①⑤",
     "僅②③④",

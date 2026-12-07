@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "以de novo pathway合成purines時需要下列那些胺基酸的參與？①asparagine ②glutamine ③serine④aspartate ⑤glycine",
+   "q": "以de novo pathway合成purines時需要下列那些胺基酸的參與？①asparagine ②glutamine ③serine ④aspartate ⑤glycine",
    "o": [
     "①②③④⑤",
     "僅②④⑤",

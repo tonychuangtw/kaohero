@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "有關可撤式局部義齒的主要結構中，牙鈎組合不包含那些？①鈎靠 ②鈎座 ③小連接體 ④固位性鈎臂⑤拮抗性鈎臂 ⑥主連接體",
+   "q": "有關可撤式局部義齒的主要結構中，牙鈎組合不包含那些？①鈎靠 ②鈎座 ③小連接體 ④固位性鈎臂 ⑤拮抗性鈎臂 ⑥主連接體",
    "o": [
     "①②",
     "④⑤",
@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "有關金屬嵌體（inlay）牙齒修磨的敘述，下列何者正確？①邊緣與鄰接牙最好有至少1.2 mm間隙以利取模②咬合面鴿尾形（occlusal dovetail）修磨有利嵌體抵抗往功能性咬頭方向的位移 ③牙齒修形的頰側壁與舌側壁提供嵌體主要的固著力（retention） ④鄰接箱（proximal box）的牙齦底（gingival floor）近遠心寬度約1.0 mm",
+   "q": "有關金屬嵌體（inlay）牙齒修磨的敘述，下列何者正確？①邊緣與鄰接牙最好有至少1.2 mm間隙以利取模 ②咬合面鴿尾形（occlusal dovetail）修磨有利嵌體抵抗往功能性咬頭方向的位移 ③牙齒修形的頰側壁與舌側壁提供嵌體主要的固著力（retention） ④鄰接箱（proximal box）的牙齦底（gingival floor）近遠心寬度約1.0 mm",
    "o": [
     "①②",
     "②③",
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "關於前置位咬合板（anterior positioning splint）的敘述，下列何者正確？①藉由此裝置改善關節聲響及疼痛②製作前置位咬合板時，當下顎前牙接觸前止位（anterior stop）時，無論下顎後牙有無接觸咬合板，只要能達到關節症狀改善的情況，就可用自凝式壓克力樹脂（autocuring acrylic resin）重襯（reline）咬合面 ③藉由下顎往前來達到理想髁頭與關節盤的關係（condyle-disc relationship） ④晚上睡覺時配戴上顎或下顎之前置位咬合板，都能達到相同治療效果",
+   "q": "關於前置位咬合板（anterior positioning splint）的敘述，下列何者正確？①藉由此裝置改善關節聲響及疼痛 ②製作前置位咬合板時，當下顎前牙接觸前止位（anterior stop）時，無論下顎後牙有無接觸咬合板，只要能達到關節症狀改善的情況，就可用自凝式壓克力樹脂（autocuring acrylic resin）重襯（reline）咬合面 ③藉由下顎往前來達到理想髁頭與關節盤的關係（condyle-disc relationship） ④晚上睡覺時配戴上顎或下顎之前置位咬合板，都能達到相同治療效果",
    "o": [
     "僅①③",
     "僅①②③",

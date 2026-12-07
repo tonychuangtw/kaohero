@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a005'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況發生時，市場經濟未必能使經濟狀態滿足柏拉圖效率（Pareto efficiency）？①寡占②私有財 ③污染",
+   "q": "下列何種情況發生時，市場經濟未必能使經濟狀態滿足柏拉圖效率（Pareto efficiency）？①寡占 ②私有財 ③污染",
    "o": [
     "③",
     "①②",

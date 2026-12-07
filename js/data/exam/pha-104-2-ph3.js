@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列那些輸送系統需有載體（carrier）的參與？①Passive diffusion ②Active transport③Facilitated diffusion ④Intestinal transport",
+   "q": "下列那些輸送系統需有載體（carrier）的參與？①Passive diffusion ②Active transport ③Facilitated diffusion ④Intestinal transport",
    "o": [
     "僅①②",
     "僅③④",
@@ -1070,7 +1070,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph3'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "肌酸酐與菊糖常用來作為測量腎絲球過濾速率的功能性指標藥品（marker）。下面那一些篩選標準對這兩種腎臟功能指標藥品來說皆是正確的？①本指標藥品可自由的由腎絲球過濾②無顯著的血漿蛋白結合率 ③不會在腎小管再吸收或藉主動分泌排除",
+   "q": "肌酸酐與菊糖常用來作為測量腎絲球過濾速率的功能性指標藥品（marker）。下面那一些篩選標準對這兩種腎臟功能指標藥品來說皆是正確的？①本指標藥品可自由的由腎絲球過濾 ②無顯著的血漿蛋白結合率 ③不會在腎小管再吸收或藉主動分泌排除",
    "o": [
     "僅①②",
     "僅②③",

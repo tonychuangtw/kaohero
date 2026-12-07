@@ -750,7 +750,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "一位54歲男性前來就診，主訴左舌部潰瘍持續半年之久，門診檢查發現病患舌背側有5×4 cm之不動硬塊，舌部活動受限導致病患發音異常，二側頸部有多個小於1 cm之活動性淋巴結，切片檢查結果為舌癌，應為病患安排何種檢查？①Liver ultrasonography ②Whole body bone scan ③CT scan or MRI scan ④Chest X-ray⑤Panoramic X-ray",
+   "q": "一位54歲男性前來就診，主訴左舌部潰瘍持續半年之久，門診檢查發現病患舌背側有5×4 cm之不動硬塊，舌部活動受限導致病患發音異常，二側頸部有多個小於1 cm之活動性淋巴結，切片檢查結果為舌癌，應為病患安排何種檢查？①Liver ultrasonography ②Whole body bone scan ③CT scan or MRI scan ④Chest X-ray ⑤Panoramic X-ray",
    "o": [
     "僅①②③⑤",
     "僅②③④⑤",

@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent4'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "懷孕婦女應避免使用下列那些藥物？①lidocaine ②diazepam ③acetaminophen④cephalosporin ⑤NSAID ⑥penicillin ⑦corticosteroid ⑧morphine",
+   "q": "懷孕婦女應避免使用下列那些藥物？①lidocaine ②diazepam ③acetaminophen ④cephalosporin ⑤NSAID ⑥penicillin ⑦corticosteroid ⑧morphine",
    "o": [
     "①③④⑥",
     "②⑤⑦⑧",

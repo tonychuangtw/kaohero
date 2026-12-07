@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是Ziehl-Neelsen stain所需的試劑和正確染色步驟？①3% HCl-ethanol ②carbolfuchsin③1% NaOH-ethanol ④methylene blue",
+   "q": "下列何者是Ziehl-Neelsen stain所需的試劑和正確染色步驟？①3% HCl-ethanol ②carbolfuchsin ③1% NaOH-ethanol ④methylene blue",
    "o": [
     "①②③",
     "②①④",

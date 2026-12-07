@@ -32,7 +32,7 @@ window.APP_EXAM_PAPERS['psy-106-1-psya004'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "根據 Linehan 的生存理由量表（Reasons for living inventory）在臨床的研究結果顯示，那一些是當事人免於自殺的保護因子？①當事人對家庭的責任 ②當事人對小孩的關心 ③當事人生存和調適的信念④當事人對工作的責任",
+   "q": "根據 Linehan 的生存理由量表（Reasons for living inventory）在臨床的研究結果顯示，那一些是當事人免於自殺的保護因子？①當事人對家庭的責任 ②當事人對小孩的關心 ③當事人生存和調適的信念 ④當事人對工作的責任",
    "o": [
     "①③④",
     "①②④",

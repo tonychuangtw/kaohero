@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "脈衝血氧飽和度測定法（pulse oximetry）是利用那些物理原理來測量？①分光光度法（spectrophotometry）②質量分光計檢法（mass spectroscopy） ③光體積描計法（photoplethysmography） ④二氧化碳圖測量法（capnography）",
+   "q": "脈衝血氧飽和度測定法（pulse oximetry）是利用那些物理原理來測量？①分光光度法（spectrophotometry） ②質量分光計檢法（mass spectroscopy） ③光體積描計法（photoplethysmography） ④二氧化碳圖測量法（capnography）",
    "o": [
     "①②",
     "①③",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "臨床發生那些情形，表示病人不適合使用非侵襲性正壓通氣治療？①血流動力學不穩定 ②分泌物過多③PaO₂/FIO₂＜200之慢性阻塞性肺病急性發作病人 ④PaCO₂＞45 mm Hg且pH＜7.35之社區性肺炎病人",
+   "q": "臨床發生那些情形，表示病人不適合使用非侵襲性正壓通氣治療？①血流動力學不穩定 ②分泌物過多 ③PaO₂/FIO₂＜200之慢性阻塞性肺病急性發作病人 ④PaCO₂＞45 mm Hg且pH＜7.35之社區性肺炎病人",
    "o": [
     "②③④",
     "①②",

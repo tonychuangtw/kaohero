@@ -642,7 +642,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是良性的間葉腫瘤（mesenchymal tumor）？①melanoma ②hemangioma ③leiomyoma④osteoma ⑤seminoma",
+   "q": "下列何者是良性的間葉腫瘤（mesenchymal tumor）？①melanoma ②hemangioma ③leiomyoma ④osteoma ⑤seminoma",
    "o": [
     "①②③",
     "②③④",

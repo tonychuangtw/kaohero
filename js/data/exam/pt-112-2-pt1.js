@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "腎絲球（glomerulus）過濾物質至絲球囊腔（glomerular capsular space）時，須通過三層構造，包括：①足細胞（podocyte）的過濾縫隙（filtration slits）②基底膜（basement membrane）③內皮細胞（endothelial cells）孔隙。依濾液流動方向，下列順序何者正確？",
+   "q": "腎絲球（glomerulus）過濾物質至絲球囊腔（glomerular capsular space）時，須通過三層構造，包括：①足細胞（podocyte）的過濾縫隙（filtration slits） ②基底膜（basement membrane） ③內皮細胞（endothelial cells）孔隙。依濾液流動方向，下列順序何者正確？",
    "o": [
     "①③②",
     "③②①",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "四百公尺賽跑的運動項目，跑者使用的能量來源包括下列何者？①腺苷三磷酸 ②磷酸肌酸 ③無氧糖解④有氧系統",
+   "q": "四百公尺賽跑的運動項目，跑者使用的能量來源包括下列何者？①腺苷三磷酸 ②磷酸肌酸 ③無氧糖解 ④有氧系統",
    "o": [
     "僅①",
     "僅①②",
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "手肘懸空，用標準鍵盤打字時，肘屈曲的動作主要是靠那些肌肉的作用？①肱二頭肌 ②肱橈肌 ③肱肌④旋前圓肌 ⑤旋前方肌",
+   "q": "手肘懸空，用標準鍵盤打字時，肘屈曲的動作主要是靠那些肌肉的作用？①肱二頭肌 ②肱橈肌 ③肱肌 ④旋前圓肌 ⑤旋前方肌",
    "o": [
     "②⑤",
     "①④",

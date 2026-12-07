@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "1960年代麥卡錫（McCarthy）提出行銷組合的4P概念，包括下列那些項目？①產品（product）②人員（people） ③規劃（planning） ④價格（price） ⑤通路（place） ⑥促銷（promotion）",
+   "q": "1960年代麥卡錫（McCarthy）提出行銷組合的4P概念，包括下列那些項目？①產品（product） ②人員（people） ③規劃（planning） ④價格（price） ⑤通路（place） ⑥促銷（promotion）",
    "o": [
     "①②③④",
     "①②④⑥",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "全身性水腫（generalized edema）常發生於下列那些疾病？①腎症候群（nephrotic syndrome）②嚴重之心衰竭 ③肝硬化 ④淋巴阻斷（lymphatic blockage）",
+   "q": "全身性水腫（generalized edema）常發生於下列那些疾病？①腎症候群（nephrotic syndrome） ②嚴重之心衰竭 ③肝硬化 ④淋巴阻斷（lymphatic blockage）",
    "o": [
     "①③④",
     "②③④",

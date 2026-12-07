@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "上肢布朗斯壯第三期（Brunnstrom stage III）的中風患者，患側上肢伸直協同動作（extensor synergy）中，下列那些是主要（較強）的動作成分？①肩內收 ②肩內旋 ③手指與手腕伸直④前臂旋後",
+   "q": "上肢布朗斯壯第三期（Brunnstrom stage III）的中風患者，患側上肢伸直協同動作（extensor synergy）中，下列那些是主要（較強）的動作成分？①肩內收 ②肩內旋 ③手指與手腕伸直 ④前臂旋後",
    "o": [
     "僅①②",
     "僅①④",

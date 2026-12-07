@@ -797,7 +797,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "拍痰達（flutter valve）中的鋼球，有何功能？①防止氣道早期關閉 ②產生吐氣末正壓 ③提供視覺回饋④提供高頻振動",
+   "q": "拍痰達（flutter valve）中的鋼球，有何功能？①防止氣道早期關閉 ②產生吐氣末正壓 ③提供視覺回饋 ④提供高頻振動",
    "o": [
     "僅①②③",
     "僅①②④",
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，需應用下列那些定理？①Poiseullie's law ②Graham's law ③Fick's law ④Henry's law⑤Avogadro's law",
+   "q": "承上題，需應用下列那些定理？①Poiseullie's law ②Graham's law ③Fick's law ④Henry's law ⑤Avogadro's law",
    "o": [
     "僅②③",
     "僅①②③",

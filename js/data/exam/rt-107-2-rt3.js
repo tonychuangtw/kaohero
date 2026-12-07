@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "插置氣管內管時用的喉鏡，包括那些配件？①葉片（blade） ②手把（handle） ③光源（light source）④通條（stylet）",
+   "q": "插置氣管內管時用的喉鏡，包括那些配件？①葉片（blade） ②手把（handle） ③光源（light source） ④通條（stylet）",
    "o": [
     "①②③④",
     "僅①②③",

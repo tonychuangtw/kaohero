@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列組合中那些屬於A型藥品不良反應？①albuterol－tachycardia ②glipizide－hypoglycemia ③ibuprofen－bronchospasm④allopurinol－skin rash",
+   "q": "下列組合中那些屬於A型藥品不良反應？①albuterol－tachycardia ②glipizide－hypoglycemia ③ibuprofen－bronchospasm ④allopurinol－skin rash",
    "o": [
     "①②",
     "①④",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph4'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列insulin製劑中，那些因無充份的資訊，較不建議用於孕婦？①regular insulin ②NPH insulin ③insulin glargine④insulin detemir",
+   "q": "下列insulin製劑中，那些因無充份的資訊，較不建議用於孕婦？①regular insulin ②NPH insulin ③insulin glargine ④insulin detemir",
    "o": [
     "①②",
     "②③",

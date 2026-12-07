@@ -867,7 +867,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何組射源之exposure rate constant相似（相差 2.0 Rcm²/mCi-h 以內）？①⁶⁰Co ②²²⁶Ra ③¹²⁵I④¹⁰³Pd",
+   "q": "下列何組射源之exposure rate constant相似（相差 2.0 Rcm²/mCi-h 以內）？①⁶⁰Co ②²²⁶Ra ③¹²⁵I ④¹⁰³Pd",
    "o": [
     "①②",
     "③④",

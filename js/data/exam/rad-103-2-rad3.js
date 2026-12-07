@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "柵控X光管（grid-controlled X-ray tube）為下列何種影像系統所使用？①digital radiography②digital subtraction angiography ③cineradiography ④portable capacitor discharge imaging system",
+   "q": "柵控X光管（grid-controlled X-ray tube）為下列何種影像系統所使用？①digital radiography ②digital subtraction angiography ③cineradiography ④portable capacitor discharge imaging system",
    "o": [
     "僅①③④",
     "僅①②③",

@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列 5 種音韻覺識作業（phonological awareness task），依照由易至難的順序應為：①rhyme oddity②alliteration oddity ③syllable counting ④phoneme deletion ⑤rhyme matching",
+   "q": "下列 5 種音韻覺識作業（phonological awareness task），依照由易至難的順序應為：①rhyme oddity ②alliteration oddity ③syllable counting ④phoneme deletion ⑤rhyme matching",
    "o": [
     "③①⑤②④",
     "③⑤②④①",

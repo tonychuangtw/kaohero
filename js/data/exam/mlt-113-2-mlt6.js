@@ -976,7 +976,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列那些菌屬主要產生關節孢子（arthroconidia）？① Candida ②Trichosporon ③Geotrichum④ Rhodotorula",
+   "q": "下列那些菌屬主要產生關節孢子（arthroconidia）？① Candida ②Trichosporon ③Geotrichum ④ Rhodotorula",
    "o": [
     "①②",
     "②③",

@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b015'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "企業對下列銀行調節表上之項目中，有幾項是企業需要做調整分錄？①未兌現支票 ②在途存款③客戶存款不足退票（Non-sufficient funds checks） ④銀行代收票據",
+   "q": "企業對下列銀行調節表上之項目中，有幾項是企業需要做調整分錄？①未兌現支票 ②在途存款 ③客戶存款不足退票（Non-sufficient funds checks） ④銀行代收票據",
    "o": [
     "一項",
     "二項",

@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為藥師評估ADR之因果關係時，應考量的要素？①temporal relationship ②dechallenge③rechallenge",
+   "q": "下列何者為藥師評估ADR之因果關係時，應考量的要素？①temporal relationship ②dechallenge ③rechallenge",
    "o": [
     "僅①②",
     "僅①③",

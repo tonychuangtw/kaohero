@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "關於此圖的敘述，下列那些正確？①體外治療 ②體內治療 ③曼徹斯特（Manchester）法 ④治療直腸⑤治療子宮頸",
+   "q": "關於此圖的敘述，下列那些正確？①體外治療 ②體內治療 ③曼徹斯特（Manchester）法 ④治療直腸 ⑤治療子宮頸",
    "o": [
     "①④⑤",
     "①③⑤",
@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列那些固定模具可應用於乳癌切線治療（tangential breast treatment）？①breast board ②mantle board③arm board",
+   "q": "下列那些固定模具可應用於乳癌切線治療（tangential breast treatment）？①breast board ②mantle board ③arm board",
    "o": [
     "①②③",
     "僅②③",

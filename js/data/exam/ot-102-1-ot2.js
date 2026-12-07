@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "有關知情同意（informed consent）的敘述，下列何者正確？①個案經由被充分告知，自主判斷是否同意接受治療②個案有權利拒絕治療③對於治療師應擔負的責任提供有效的保障",
+   "q": "有關知情同意（informed consent）的敘述，下列何者正確？①個案經由被充分告知，自主判斷是否同意接受治療 ②個案有權利拒絕治療 ③對於治療師應擔負的責任提供有效的保障",
    "o": [
     "僅①②",
     "僅①③",
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "一般而言， 「 行銷」（marketing） 分為下列四個步驟： ① 市場分析（marketing analysis）② 機構評估（organizational assessment） ③ 行銷通訊（marketing communication） ④ 環境評估 （environmental assessment），這四個步驟之順序為下列何者？",
+   "q": "一般而言， 「 行銷」（marketing） 分為下列四個步驟： ① 市場分析（marketing analysis） ② 機構評估（organizational assessment） ③ 行銷通訊（marketing communication） ④ 環境評估 （environmental assessment），這四個步驟之順序為下列何者？",
    "o": [
     "① →② →③ →④",
     "④ →② →① →③",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "安寧醫護機構（hospice） 屬於那一種型態的臨床單位？ ① 生理型（biological）② 社會型（sociological） ③ 心理型（psychological）",
+   "q": "安寧醫護機構（hospice） 屬於那一種型態的臨床單位？ ① 生理型（biological） ② 社會型（sociological） ③ 心理型（psychological）",
    "o": [
     "①②③",
     "僅①②",

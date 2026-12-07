@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['vet-102-2-vet1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列有關以巴比妥酸鹽（barbiturate）安樂死之動物所造成的脾腫大，何者正確？①急性鬱血②紅髓擴大但脾臟顯微結構仍然清楚 ③因脾包囊及脾小樑平滑肌舒展所致 ④犬隻及馬易見",
+   "q": "下列有關以巴比妥酸鹽（barbiturate）安樂死之動物所造成的脾腫大，何者正確？①急性鬱血 ②紅髓擴大但脾臟顯微結構仍然清楚 ③因脾包囊及脾小樑平滑肌舒展所致 ④犬隻及馬易見",
    "o": [
     "①②③",
     "①②④",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['vet-102-2-vet1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列有關新生仔豬下痢（neonatal diarrhea）的敘述，那些正確？①主要由病原性大腸桿菌所致②以急性黃色水樣下痢及急速消瘦為特徵 ③因腸道黏膜上皮的電解質及水分運送功能受到擾亂④病灶為腸道黏膜上皮細胞變性壞死",
+   "q": "下列有關新生仔豬下痢（neonatal diarrhea）的敘述，那些正確？①主要由病原性大腸桿菌所致 ②以急性黃色水樣下痢及急速消瘦為特徵 ③因腸道黏膜上皮的電解質及水分運送功能受到擾亂 ④病灶為腸道黏膜上皮細胞變性壞死",
    "o": [
     "①②③",
     "①③④",
@@ -744,7 +744,7 @@ window.APP_EXAM_PAPERS['vet-102-2-vet1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "腎臟絲球體濾過障壁（filtration barrier）的組成為何？①微血管內皮細胞的空窗（fenestration）②基底固有層（basal laminae） ③足細胞的間隙（filtration slit） ④絲球體上的環間質細胞（mesangial cell）",
+   "q": "腎臟絲球體濾過障壁（filtration barrier）的組成為何？①微血管內皮細胞的空窗（fenestration） ②基底固有層（basal laminae） ③足細胞的間隙（filtration slit） ④絲球體上的環間質細胞（mesangial cell）",
    "o": [
     "①②③",
     "②③④",

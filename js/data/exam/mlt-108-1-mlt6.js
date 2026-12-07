@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗黴菌藥物可影響ergosterol之合成？①amphotericin B ②itraconazole ③fluconazole④flucytosine",
+   "q": "下列何種抗黴菌藥物可影響ergosterol之合成？①amphotericin B ②itraconazole ③fluconazole ④flucytosine",
    "o": [
     "僅①②",
     "僅②③",

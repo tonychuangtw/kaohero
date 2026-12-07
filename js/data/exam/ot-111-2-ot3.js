@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "教導肘上截肢的個案做出下面那些動作是可以達到鬆開或鎖住義肢手肘關節之功效？①肩胛下壓②肩胛上提 ③肩關節伸直 ④肩關節彎屈 ⑤肩關節外展 ⑥肩關節內收",
+   "q": "教導肘上截肢的個案做出下面那些動作是可以達到鬆開或鎖住義肢手肘關節之功效？①肩胛下壓 ②肩胛上提 ③肩關節伸直 ④肩關節彎屈 ⑤肩關節外展 ⑥肩關節內收",
    "o": [
     "①③⑤",
     "②④⑥",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "有關帕金森氏症（Parkinson's disease）的症狀，下列何者正確？①spasticity ②intention tremor③bradykinesia ④postural instability ⑤festinating gait",
+   "q": "有關帕金森氏症（Parkinson's disease）的症狀，下列何者正確？①spasticity ②intention tremor ③bradykinesia ④postural instability ⑤festinating gait",
    "o": [
     "③④⑤",
     "②④⑤",

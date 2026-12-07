@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是社區藥局可以提供服務的項目？①smoking cessation ②居家訪視 ③慢箋調劑④HIV rapid self-testing kits",
+   "q": "下列何者是社區藥局可以提供服務的項目？①smoking cessation ②居家訪視 ③慢箋調劑 ④HIV rapid self-testing kits",
    "o": [
     "①②③④",
     "僅①②③",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會影響藥品之療效？①hydration status ②body temperature ③blood pressure④comorbidity",
+   "q": "下列何者會影響藥品之療效？①hydration status ②body temperature ③blood pressure ④comorbidity",
    "o": [
     "僅①②③",
     "僅③④",

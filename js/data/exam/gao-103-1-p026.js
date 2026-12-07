@@ -417,7 +417,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p026'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列三個有關網路通訊設備與 OSI 網路七層協定的關係之敘述中，請選出所有正確者：①路由器（router）支援 network layer 的功能 ②第三層交換器（layer-3 switch）支援 transport layer 的功能③橋接器（bridge）支援第二層的功能",
+   "q": "下列三個有關網路通訊設備與 OSI 網路七層協定的關係之敘述中，請選出所有正確者：①路由器（router）支援 network layer 的功能 ②第三層交換器（layer-3 switch）支援 transport layer 的功能 ③橋接器（bridge）支援第二層的功能",
    "o": [
     "①",
     "②③",

@@ -670,7 +670,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述何者正確？①一般smear layer厚約1～2 µm，含有smear plugs在牙本質小管末端②smear layer在高速磨牙下產生的幾乎全部都屬hydroxyapatite成分 ③在切磨介面產生高溫會使牙齒表面的有機物造成熱分解（pyrolize）現象 ④酸蝕牙本質表面會將intertubular dentin表面及最外面的牙本質小管周圍hydroxyapatite晶體溶解",
+   "q": "下列敘述何者正確？①一般smear layer厚約1～2 µm，含有smear plugs在牙本質小管末端 ②smear layer在高速磨牙下產生的幾乎全部都屬hydroxyapatite成分 ③在切磨介面產生高溫會使牙齒表面的有機物造成熱分解（pyrolize）現象 ④酸蝕牙本質表面會將intertubular dentin表面及最外面的牙本質小管周圍hydroxyapatite晶體溶解",
    "o": [
     "僅①②",
     "僅①③④",

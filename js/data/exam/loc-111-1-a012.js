@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['loc-111-1-a012'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者係屬查核人員為驗證公司期末帳載銀行存款數額，於調節銀行往來餘額後，可納入調整公司帳載數之建議分錄項目？①存款不足（nonsufficient fund）之退票 ②在途存款 ③代收票款④未兌現支票（outstanding checks）",
+   "q": "下列何者係屬查核人員為驗證公司期末帳載銀行存款數額，於調節銀行往來餘額後，可納入調整公司帳載數之建議分錄項目？①存款不足（nonsufficient fund）之退票 ②在途存款 ③代收票款 ④未兌現支票（outstanding checks）",
    "o": [
     "僅①③",
     "僅②④",

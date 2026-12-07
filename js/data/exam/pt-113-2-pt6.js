@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pt-113-2-pt6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "你是一位居家物理治療師，患者使用下列那些藥物時需特別避免碰撞，降低出血傾向？①Coumadin②Aspirin ③Digoxin ④Lasix",
+   "q": "你是一位居家物理治療師，患者使用下列那些藥物時需特別避免碰撞，降低出血傾向？①Coumadin ②Aspirin ③Digoxin ④Lasix",
    "o": [
     "①②",
     "③④",

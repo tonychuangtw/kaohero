@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['nur-115-2-nur3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "有關抗利尿不當症候群（SIADH）的臨床表徵，下列何者正確？①血鈉 128 mEq/L ②尿鈉 40 mEq/L③尿比重 1.050 ④血漿滲透壓 350 mOsmo/kg ⑤尿液滲透壓 50 mOsmo/kg",
+   "q": "有關抗利尿不當症候群（SIADH）的臨床表徵，下列何者正確？①血鈉 128 mEq/L ②尿鈉 40 mEq/L ③尿比重 1.050 ④血漿滲透壓 350 mOsmo/kg ⑤尿液滲透壓 50 mOsmo/kg",
    "o": [
     "①②③",
     "②③④",

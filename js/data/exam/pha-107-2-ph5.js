@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "劉先生42歲，身高180公分，體重75公斤，最近因嚴重心絞痛住院檢查。劉先生表示胸痛皆發生於凌晨5點左右，且不會因坐下或躺下而獲得改善，住院期間心跳55 bpm，血壓110/65 mmHg，胸痛時心電圖呈現ST-segment elevation，給與nitroglycerin舌下錠，胸痛可立即獲得緩解，心導管檢查結果沒有明顯的冠狀動脈粥狀硬化。下列那些藥可用來預防劉先生心絞痛再發？①propranolol ②amlodipine ③metoprolol④isosorbide mononitrate",
+   "q": "劉先生42歲，身高180公分，體重75公斤，最近因嚴重心絞痛住院檢查。劉先生表示胸痛皆發生於凌晨5點左右，且不會因坐下或躺下而獲得改善，住院期間心跳55 bpm，血壓110/65 mmHg，胸痛時心電圖呈現ST-segment elevation，給與nitroglycerin舌下錠，胸痛可立即獲得緩解，心導管檢查結果沒有明顯的冠狀動脈粥狀硬化。下列那些藥可用來預防劉先生心絞痛再發？①propranolol ②amlodipine ③metoprolol ④isosorbide mononitrate",
    "o": [
     "①③",
     "①④",

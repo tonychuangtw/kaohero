@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "對糖尿病人進行營養教育與諮商時使用的 5 個「A」，下列那些正確？①ask ②assess ③assist ④assign⑤advise ⑥agree ⑦arrange",
+   "q": "對糖尿病人進行營養教育與諮商時使用的 5 個「A」，下列那些正確？①ask ②assess ③assist ④assign ⑤advise ⑥agree ⑦arrange",
    "o": [
     "①②③④⑤",
     "①②⑤⑥⑦",

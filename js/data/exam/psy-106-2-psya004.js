@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['psy-106-2-psya004'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列那些藥物可以作為鴉片類成癮的替代治療藥物？ ①Methadone ②Buprenorphine ③Naltrexone④Bupropion",
+   "q": "下列那些藥物可以作為鴉片類成癮的替代治療藥物？ ①Methadone ②Buprenorphine ③Naltrexone ④Bupropion",
    "o": [
     "①②④",
     "僅②③",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['psy-106-2-psya004'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有關酒精可能引發的障礙，下列何者正確？①中毒譫妄 ②戒斷譫妄 ③失智 ④失憶 ⑤精神病症狀⑥情感障礙症 ⑦焦慮障礙症 ⑧性功能障礙 ⑨睡眠障礙",
+   "q": "有關酒精可能引發的障礙，下列何者正確？①中毒譫妄 ②戒斷譫妄 ③失智 ④失憶 ⑤精神病症狀 ⑥情感障礙症 ⑦焦慮障礙症 ⑧性功能障礙 ⑨睡眠障礙",
    "o": [
     "僅①②③⑤⑦",
     "僅②④⑥⑧⑨",

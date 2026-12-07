@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['nur-113-3-nur1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列為心肌梗塞（myocardial infarction）的病理變化，請依出現的先後時序予以排列：①嗜中性球浸潤（neutrophilicinfiltration） ②吞噬細胞（macrophages）清除死亡的細胞 ③心肌出現凝固性壞死（coagulative necrosis）④肉芽組織（granulation tissue）出現，並有膠原纖維（collagen）堆積",
+   "q": "下列為心肌梗塞（myocardial infarction）的病理變化，請依出現的先後時序予以排列：①嗜中性球浸潤（neutrophilicinfiltration） ②吞噬細胞（macrophages）清除死亡的細胞 ③心肌出現凝固性壞死（coagulative necrosis） ④肉芽組織（granulation tissue）出現，並有膠原纖維（collagen）堆積",
    "o": [
     "①④③②",
     "②①④③",

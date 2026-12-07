@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "體液與體液滲透壓的調節由那些荷爾蒙調控？①cortisol ②ADH ③somatotropin④aldosterone",
+   "q": "體液與體液滲透壓的調節由那些荷爾蒙調控？①cortisol ②ADH ③somatotropin ④aldosterone",
    "o": [
     "①③",
     "①④",

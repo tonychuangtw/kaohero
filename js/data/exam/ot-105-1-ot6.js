@@ -1072,7 +1072,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "建構性失用症的個案在羅文斯登職能治療認知評量（Lowenstein Occupational Therapy Cognitive Assessment）中的那些項目得分會偏低？①reproduction of a puzzle②overlapping figures ③color block design ④visual identification of objects",
+   "q": "建構性失用症的個案在羅文斯登職能治療認知評量（Lowenstein Occupational Therapy Cognitive Assessment）中的那些項目得分會偏低？①reproduction of a puzzle ②overlapping figures ③color block design ④visual identification of objects",
    "o": [
     "①②",
     "①③",

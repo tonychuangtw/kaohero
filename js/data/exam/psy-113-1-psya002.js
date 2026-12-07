@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['psy-113-1-psya002'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "與正常兒童相比較，注意力不足過動症的腦部影像研究顯示，下列何者為主要異常腦區？①amygdala②globus pallidus ③frontal lobe ④hippocampus",
+   "q": "與正常兒童相比較，注意力不足過動症的腦部影像研究顯示，下列何者為主要異常腦區？①amygdala ②globus pallidus ③frontal lobe ④hippocampus",
    "o": [
     "①②",
     "②④",

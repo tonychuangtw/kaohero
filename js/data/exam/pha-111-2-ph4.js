@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "為避免產生Reye's syndrome，兒童於下列何種情況下不應使用aspirin？①chickenpox ②flulike illness③Kawasaki disease",
+   "q": "為避免產生Reye's syndrome，兒童於下列何種情況下不應使用aspirin？①chickenpox ②flulike illness ③Kawasaki disease",
    "o": [
     "僅①",
     "僅①②",

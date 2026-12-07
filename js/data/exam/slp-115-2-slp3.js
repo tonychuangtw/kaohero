@@ -450,7 +450,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是威廉氏症（Williams syndrome）的相對行為優勢？①認知 ②句法 ③抽象詞彙 ④眼神接觸⑤親社會性 ⑥語用",
+   "q": "下列那些是威廉氏症（Williams syndrome）的相對行為優勢？①認知 ②句法 ③抽象詞彙 ④眼神接觸 ⑤親社會性 ⑥語用",
    "o": [
     "①③⑥",
     "①②③",

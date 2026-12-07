@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['nut-104-2-nut1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "關於南方墨點分析（Southern blot analysis），下列何者為正確之操作順序？①電泳（electrophoresis）②限制酶消化（restriction enzyme digest） ③硝化纖維轉印（nitrocellulose transfer） ④雜交反應（hybridization）",
+   "q": "關於南方墨點分析（Southern blot analysis），下列何者為正確之操作順序？①電泳（electrophoresis） ②限制酶消化（restriction enzyme digest） ③硝化纖維轉印（nitrocellulose transfer） ④雜交反應（hybridization）",
    "o": [
     "①②③④",
     "①④②③",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['nut-104-2-nut1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "關於 RNA 的敘述，下列那些正確？①不含有胸腺嘧啶之組成 ②在正常生理狀況下，RNA 分子帶負電荷③不易被強鹼水解 ④在波長 260 nm 下具有很強的吸光值",
+   "q": "關於 RNA 的敘述，下列那些正確？①不含有胸腺嘧啶之組成 ②在正常生理狀況下，RNA 分子帶負電荷 ③不易被強鹼水解 ④在波長 260 nm 下具有很強的吸光值",
    "o": [
     "①②③",
     "①②④",

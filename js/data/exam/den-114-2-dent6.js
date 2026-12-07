@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "關於氟化物預防齲齒的機轉，下列敘述何者正確？①促進牙齒表面的再礦化（remineralization）②增強牙菌斑內的糖分解作用（glycolysis） ③形成更具抗酸能力的氟磷灰石（fluorohydroxyapatite） ④增加口水的分泌量以及緩衝能力",
+   "q": "關於氟化物預防齲齒的機轉，下列敘述何者正確？①促進牙齒表面的再礦化（remineralization） ②增強牙菌斑內的糖分解作用（glycolysis） ③形成更具抗酸能力的氟磷灰石（fluorohydroxyapatite） ④增加口水的分泌量以及緩衝能力",
    "o": [
     "①③",
     "②④",
@@ -960,7 +960,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent6'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列有幾項是屬於齲齒預防中的初段預防（primary prevention）？①飲食控制 ②飲水加氟③齲齒填補 ④臼齒窩溝封填",
+   "q": "下列有幾項是屬於齲齒預防中的初段預防（primary prevention）？①飲食控制 ②飲水加氟 ③齲齒填補 ④臼齒窩溝封填",
    "o": [
     "1項",
     "2項",

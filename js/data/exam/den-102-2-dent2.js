@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列那些藥物連續使用一段時間後，病人易產生耐藥性、心理依賴性和生理依賴性？①morphine②ibuprofen ③diazepam ④phenobarbital",
+   "q": "下列那些藥物連續使用一段時間後，病人易產生耐藥性、心理依賴性和生理依賴性？①morphine ②ibuprofen ③diazepam ④phenobarbital",
    "o": [
     "①②③",
     "②③④",

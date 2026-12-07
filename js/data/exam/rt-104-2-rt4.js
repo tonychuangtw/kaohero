@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "呼吸器應用流體力學原理來控制氣流，最主要是利用那些基本的物理原則？①Coanda effect②Wall attachment ③Beam deflection ④Smith effect",
+   "q": "呼吸器應用流體力學原理來控制氣流，最主要是利用那些基本的物理原則？①Coanda effect ②Wall attachment ③Beam deflection ④Smith effect",
    "o": [
     "僅①②",
     "僅②③",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不會影響壓力支持型通氣（pressure support）之潮氣容積？ ①設定的支持壓力②病人肺部特性（lung characteristics） ③上升時間（rise time） ④病人吸氣力量（effort） ⑤吸氣啟動敏感度（trigger sensitivity）",
+   "q": "下列何者不會影響壓力支持型通氣（pressure support）之潮氣容積？ ①設定的支持壓力 ②病人肺部特性（lung characteristics） ③上升時間（rise time） ④病人吸氣力量（effort） ⑤吸氣啟動敏感度（trigger sensitivity）",
    "o": [
     "僅①③④",
     "僅②③⑤",
@@ -933,7 +933,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "SensorMedics 3100A 高頻振盪呼吸器的會影響平均氣道壓的設定包括那些？ ①bias flow②frequency ③piston centering control",
+   "q": "SensorMedics 3100A 高頻振盪呼吸器的會影響平均氣道壓的設定包括那些？ ①bias flow ②frequency ③piston centering control",
    "o": [
     "僅①②",
     "僅①③",

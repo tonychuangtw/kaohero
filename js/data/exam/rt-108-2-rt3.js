@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "根據Poiseulle's Law，當氣體流過管路時，壓力的改變和下列那些參數成正比？ ①管子的長度 ②管子的半徑③黏滯度（viscosity）",
+   "q": "根據Poiseulle's Law，當氣體流過管路時，壓力的改變和下列那些參數成正比？ ①管子的長度 ②管子的半徑 ③黏滯度（viscosity）",
    "o": [
     "僅①",
     "僅①③",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列對於熱濕交換器（heat and moisture exchangers，HMEs）的敘述，何者正確？ ①高吸氣流量和高 FiO₂ 狀態時、會降低HMEs效率 ②與主動加濕系統（active humidification systems）相比，HMEs會減少呼吸器管路的細菌菌落（bacterial colonization）③與加熱型（heated）濕化器相比，HMEs較容易導致氣管內管阻塞④HMEs不建議使用於嬰兒和小孩",
+   "q": "下列對於熱濕交換器（heat and moisture exchangers，HMEs）的敘述，何者正確？ ①高吸氣流量和高 FiO₂ 狀態時、會降低HMEs效率 ②與主動加濕系統（active humidification systems）相比，HMEs會減少呼吸器管路的細菌菌落（bacterial colonization） ③與加熱型（heated）濕化器相比，HMEs較容易導致氣管內管阻塞 ④HMEs不建議使用於嬰兒和小孩",
    "o": [
     "①②③",
     "①②④",
@@ -925,7 +925,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "肺部擴張治療的儀器中，何者也是呼吸器？①肺內叩擊通氣（intrapulmonary percussive ventilation）②Hayek振盪器（oscillator） ③咳痰機（mechanical insufflation-exsufflation） ④拍痰背心（the Vest Airway Clearance System）",
+   "q": "肺部擴張治療的儀器中，何者也是呼吸器？①肺內叩擊通氣（intrapulmonary percussive ventilation） ②Hayek振盪器（oscillator） ③咳痰機（mechanical insufflation-exsufflation） ④拍痰背心（the Vest Airway Clearance System）",
    "o": [
     "僅①③",
     "僅①②③",
@@ -966,7 +966,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt3'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是經鼻氣管抽痰可能引起的併發症？ ①誘發嘔吐反射 ②造成呼吸道黏膜出血 ③鼻中膈彎曲④引發喉頭或氣管痙攣反應 ⑤將上呼吸道分泌物帶入下呼吸道",
+   "q": "下列何者是經鼻氣管抽痰可能引起的併發症？ ①誘發嘔吐反射 ②造成呼吸道黏膜出血 ③鼻中膈彎曲 ④引發喉頭或氣管痙攣反應 ⑤將上呼吸道分泌物帶入下呼吸道",
    "o": [
     "僅①③④",
     "僅①②④",

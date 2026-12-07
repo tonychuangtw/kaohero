@@ -268,7 +268,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列那些項目之和等於total lung capacity（TLC）？①functional residual capacity（FRC）②residual volume（RV） ③tidal volume ④inspiratory capacity（IC）",
+   "q": "下列那些項目之和等於total lung capacity（TLC）？①functional residual capacity（FRC） ②residual volume（RV） ③tidal volume ④inspiratory capacity（IC）",
    "o": [
     "僅①②",
     "僅②③",
@@ -656,7 +656,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為一氧化碳中毒（CO intoxication）採用高壓氧治療之條件？①History of unconsciousness ②Neuropsychiatric abnormalities ③Cardiac instability or ischemia④HGB CO ≧ 35％ （Lower levels for children and pregnant women） ⑤HGB CO ≧25％ （Lower levels for children and pregnant women）",
+   "q": "下列何者為一氧化碳中毒（CO intoxication）採用高壓氧治療之條件？①History of unconsciousness ②Neuropsychiatric abnormalities ③Cardiac instability or ischemia ④HGB CO ≧ 35％ （Lower levels for children and pregnant women） ⑤HGB CO ≧25％ （Lower levels for children and pregnant women）",
    "o": [
     "僅①②③④",
     "僅①②③⑤",
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Asthma 患者，使用 ultrasonic nebulizer 吸入 albuterol，病患抱怨霧氣量（aerosol output）太小，應如何調整設定？①調低氣流量 ②調高氣流量 ③調低震盪幅度 ④調高震盪幅度⑤調低震盪頻率 ⑥調高震盪頻率",
+   "q": "Asthma 患者，使用 ultrasonic nebulizer 吸入 albuterol，病患抱怨霧氣量（aerosol output）太小，應如何調整設定？①調低氣流量 ②調高氣流量 ③調低震盪幅度 ④調高震盪幅度 ⑤調低震盪頻率 ⑥調高震盪頻率",
    "o": [
     "僅②④⑥",
     "僅②④",

@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列那些為傳統式膝踝足支架（conventional knee-ankle-foot orthoses）的優點？①支撐性強②耐用 ③調整容易 ④重量輕 ⑤可搭配不同的鞋子",
+   "q": "下列那些為傳統式膝踝足支架（conventional knee-ankle-foot orthoses）的優點？①支撐性強 ②耐用 ③調整容易 ④重量輕 ⑤可搭配不同的鞋子",
    "o": [
     "僅①③⑤",
     "僅②④",

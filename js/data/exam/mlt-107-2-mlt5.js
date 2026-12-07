@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "關於雜交捕獲技術（hybrid capture technology）檢測高危險型人類乳突病毒（Human Papillomavirus, HPV）感染的操作步驟順序，何者正確？①RNA/DNA雜交體被微孔板上的雜交體特異抗體捕獲②RNA/DNA雜交體與結合鹼性磷酸酯酶之游離型雜交體特異抗體反應 ③鹼性磷酸酯酶水解化學發光受質④HPV DNA與特異性RNA探針雜交 ⑤測量相對發光值",
+   "q": "關於雜交捕獲技術（hybrid capture technology）檢測高危險型人類乳突病毒（Human Papillomavirus, HPV）感染的操作步驟順序，何者正確？①RNA/DNA雜交體被微孔板上的雜交體特異抗體捕獲 ②RNA/DNA雜交體與結合鹼性磷酸酯酶之游離型雜交體特異抗體反應 ③鹼性磷酸酯酶水解化學發光受質 ④HPV DNA與特異性RNA探針雜交 ⑤測量相對發光值",
    "o": [
     "④①②③⑤",
     "①②③⑤④",

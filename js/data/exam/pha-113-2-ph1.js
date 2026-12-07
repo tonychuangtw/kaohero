@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物對COX-2抑制作用的強弱順序，何者正確？①aspirin ②diclofenac ③ibuprofen④indomethacin",
+   "q": "下列藥物對COX-2抑制作用的強弱順序，何者正確？①aspirin ②diclofenac ③ibuprofen ④indomethacin",
    "o": [
     "③②①④",
     "④②①③",

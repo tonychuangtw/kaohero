@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "有關抗癌藥品與其常見副作用，下列配對何者正確？①rituximab：alopecia ②irinotecan：proteinuria③cetuximab：acneform rash ④ sorafenib：hypertension",
+   "q": "有關抗癌藥品與其常見副作用，下列配對何者正確？①rituximab：alopecia ②irinotecan：proteinuria ③cetuximab：acneform rash ④ sorafenib：hypertension",
    "o": [
     "①②",
     "①④",

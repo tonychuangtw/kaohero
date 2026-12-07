@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "當病人無自主呼吸時，下列呼吸器的通氣模式，何者與Servoi 的pressure-regulated volume control（PRVC）相似？①Hamilton Galileo的adaptive pressure ventilation（APV） ②Cardinal Avea的PRVC ③Dräger E-4的Autoflow④Newport E500的volume-targeted pressure support（VTPS）",
+   "q": "當病人無自主呼吸時，下列呼吸器的通氣模式，何者與Servoi 的pressure-regulated volume control（PRVC）相似？①Hamilton Galileo的adaptive pressure ventilation（APV） ②Cardinal Avea的PRVC ③Dräger E-4的Autoflow ④Newport E500的volume-targeted pressure support（VTPS）",
    "o": [
     "僅②④",
     "僅①②③",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "使用Servo 900的壓力控制型通氣（pressure-controlled ventilation）模式時，需設定那些參數 ？ ①氣體流速 ②呼吸次數③壓力大小 ④吸氣吐氣比 ⑤潮氣容積",
+   "q": "使用Servo 900的壓力控制型通氣（pressure-controlled ventilation）模式時，需設定那些參數 ？ ①氣體流速 ②呼吸次數 ③壓力大小 ④吸氣吐氣比 ⑤潮氣容積",
    "o": [
     "①②③④⑤",
     "僅①②④⑤",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "病人使用陽壓呼吸器，實際進入病人肺內的氣體量往往少於呼吸器的提供量，其可能原因為何？ ①氣體壓縮 ②管路漏氣③氣體儲留管路中 ④氣道痙攣",
+   "q": "病人使用陽壓呼吸器，實際進入病人肺內的氣體量往往少於呼吸器的提供量，其可能原因為何？ ①氣體壓縮 ②管路漏氣 ③氣體儲留管路中 ④氣道痙攣",
    "o": [
     "僅①②④",
     "僅①③④",

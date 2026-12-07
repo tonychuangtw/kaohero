@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['opt-107-2-opt2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "有關動態不等像（dynamic aniseikonia）的敘述，下列何者正確？①指的是不等視（anisometropia）眼睛透過眼鏡觀察動態物體時，感受到的影像不相等 ②又稱為誘發性不等隱斜位（induced anisophoria）③指的是不等視眼睛透過眼鏡，在眼球轉動時感受到不同的稜鏡效應",
+   "q": "有關動態不等像（dynamic aniseikonia）的敘述，下列何者正確？①指的是不等視（anisometropia）眼睛透過眼鏡觀察動態物體時，感受到的影像不相等 ②又稱為誘發性不等隱斜位（induced anisophoria） ③指的是不等視眼睛透過眼鏡，在眼球轉動時感受到不同的稜鏡效應",
    "o": [
     "①②③",
     "①②",

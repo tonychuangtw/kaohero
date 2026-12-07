@@ -395,7 +395,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 COPD 之常見共病症（comorbidity）？ ①coronary artery disease②osteoporosis ③depression ④liver cirrhosis",
+   "q": "下列何者為 COPD 之常見共病症（comorbidity）？ ①coronary artery disease ②osteoporosis ③depression ④liver cirrhosis",
    "o": [
     "僅②④",
     "僅①②④",
@@ -423,7 +423,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "BCG vaccine 對於預防小兒結核病（TB），主要是預防產生何種疾病？ ①TB meningitis②bone and joint TB ③disseminated TB ④TB pericarditis",
+   "q": "BCG vaccine 對於預防小兒結核病（TB），主要是預防產生何種疾病？ ①TB meningitis ②bone and joint TB ③disseminated TB ④TB pericarditis",
    "o": [
     "僅①②",
     "僅①③",

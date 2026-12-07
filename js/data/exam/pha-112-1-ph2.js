@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列四種鹼在正丁胺中的鹼性強度，由高至低的順序何者正確？①CH₃OLi ②CH₃ONa ③CH₃OK④NH₂CH₂CH₂ONa",
+   "q": "下列四種鹼在正丁胺中的鹼性強度，由高至低的順序何者正確？①CH₃OLi ②CH₃ONa ③CH₃OK ④NH₂CH₂CH₂ONa",
    "o": [
     "④③②①",
     "③②①④",

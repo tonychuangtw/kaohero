@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "做一個嘟唇的動作（lip protrusion），需要用到那些肌肉？①depressor of labii inferior ②platysma③mentalis ④levator labii superior ⑤orbicularis occuli",
+   "q": "做一個嘟唇的動作（lip protrusion），需要用到那些肌肉？①depressor of labii inferior ②platysma ③mentalis ④levator labii superior ⑤orbicularis occuli",
    "o": [
     "①②③",
     "①③④",

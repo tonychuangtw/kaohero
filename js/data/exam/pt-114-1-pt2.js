@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['pt-114-1-pt2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "根據實證醫學資源金字塔6 S，要快速且有效回答臨床問題，以下實證醫學資源的優先使用順序為何？①Systems ②Synopses of studies ③Syntheses ④Synopses of syntheses⑤Summaries ⑥Studies",
+   "q": "根據實證醫學資源金字塔6 S，要快速且有效回答臨床問題，以下實證醫學資源的優先使用順序為何？①Systems ②Synopses of studies ③Syntheses ④Synopses of syntheses ⑤Summaries ⑥Studies",
    "o": [
     "⑤①②④③⑥",
     "⑤①④③②⑥",

@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "有關下列4種neurokinin 1（NK1）receptor antagonists特性之敘述，下列何者正確？①aprepitant②fosaprepitant ③netupitant ④rolapitant",
+   "q": "有關下列4種neurokinin 1（NK1）receptor antagonists特性之敘述，下列何者正確？①aprepitant ②fosaprepitant ③netupitant ④rolapitant",
    "o": [
     "與NK1受器的結合力排序：③＞②＞④＞①",
     "排除半衰期：④＞③＞②＝①",

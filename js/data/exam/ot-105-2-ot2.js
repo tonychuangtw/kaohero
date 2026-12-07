@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有關Model of Human Occupation（MOHO）之描述，下列何者正確？①符合以個案為中心之原則 ②可協助治療計畫之擬定③在美國一項國家級調查顯示約50%的職能治療師使用MOHO ④使用MOHO可讓治療師更能執行以職能為導向（occupation-focused）之介入 ⑤MOHO起始於1960年代",
+   "q": "有關Model of Human Occupation（MOHO）之描述，下列何者正確？①符合以個案為中心之原則 ②可協助治療計畫之擬定 ③在美國一項國家級調查顯示約50%的職能治療師使用MOHO ④使用MOHO可讓治療師更能執行以職能為導向（occupation-focused）之介入 ⑤MOHO起始於1960年代",
    "o": [
     "①②③④",
     "僅②④⑤",

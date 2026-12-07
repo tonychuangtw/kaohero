@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "有關共同構音（coarticulation）的敘述，下列何者正確？①在說/tu/時，/t/的發音會加入圓唇動作，稱為存留性共構（preservative coarticulation） ②在說/ma/時，/a/的發音會有鼻化現象，稱為預期性共構（anticipatory coarticulation） ③連續快速說話時，共同構音程度大於慢速說話，會有構音不及的現象④共同構音常造成語音訊號模糊的問題，但常藉由情境或上下文脈絡辨識",
+   "q": "有關共同構音（coarticulation）的敘述，下列何者正確？①在說/tu/時，/t/的發音會加入圓唇動作，稱為存留性共構（preservative coarticulation） ②在說/ma/時，/a/的發音會有鼻化現象，稱為預期性共構（anticipatory coarticulation） ③連續快速說話時，共同構音程度大於慢速說話，會有構音不及的現象 ④共同構音常造成語音訊號模糊的問題，但常藉由情境或上下文脈絡辨識",
    "o": [
     "僅①②",
     "僅③④",

@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可利用酵素免疫分析法檢測病毒抗原？①HIV-1 p24 antigen ②rotavirus③enteric adenovirus 40/41 ④respiratory syncytial virus",
+   "q": "下列何者可利用酵素免疫分析法檢測病毒抗原？①HIV-1 p24 antigen ②rotavirus ③enteric adenovirus 40/41 ④respiratory syncytial virus",
    "o": [
     "僅②③",
     "僅①②③",

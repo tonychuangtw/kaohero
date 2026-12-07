@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "缺乏下列何種酵素，會使得厭氧菌失去對氧氣的耐受性？①superoxide dismutase ②β-lactamase ③catalase④Glucose-6-phosphate dehydrogenase",
+   "q": "缺乏下列何種酵素，會使得厭氧菌失去對氧氣的耐受性？①superoxide dismutase ②β-lactamase ③catalase ④Glucose-6-phosphate dehydrogenase",
    "o": [
     "①②",
     "①③",
@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列那些為引起細菌性腦膜炎之常見病原菌？①Haemophilus influenzae ② Neisseria meningitidis③Streptococcus pneumoniae ④Staphylococcus aureus ⑤Enterococcus faecalis ⑥Moraxella catarrhalis",
+   "q": "下列那些為引起細菌性腦膜炎之常見病原菌？①Haemophilus influenzae ② Neisseria meningitidis ③Streptococcus pneumoniae ④Staphylococcus aureus ⑤Enterococcus faecalis ⑥Moraxella catarrhalis",
    "o": [
     "①②③",
     "④⑤⑥",

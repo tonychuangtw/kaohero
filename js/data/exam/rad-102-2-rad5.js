@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "在細胞內蛋白質轉譯過程中會有那些RNA參與？①信使RNA（mRNA）②轉運RNA（tRNA）③核糖體RNA（rRNA）",
+   "q": "在細胞內蛋白質轉譯過程中會有那些RNA參與？①信使RNA（mRNA） ②轉運RNA（tRNA） ③核糖體RNA（rRNA）",
    "o": [
     "僅①②",
     "僅①③",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "影響體積倍增時間（volume-doubling time）的因素有那些？①細胞週期時間（cell cycle time）②生長分率（growth fraction）③細胞損失因子（cell loss factor）",
+   "q": "影響體積倍增時間（volume-doubling time）的因素有那些？①細胞週期時間（cell cycle time） ②生長分率（growth fraction） ③細胞損失因子（cell loss factor）",
    "o": [
     "僅①②",
     "僅①③",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列那些參數會影響百分深度劑量（PDD）？①射束能量 ②照射時間 ③照射劑量率 ④照野形狀⑤照野大小 ⑥SSD",
+   "q": "下列那些參數會影響百分深度劑量（PDD）？①射束能量 ②照射時間 ③照射劑量率 ④照野形狀 ⑤照野大小 ⑥SSD",
    "o": [
     "①②③④",
     "①③⑤⑥",
@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列近接治療使用的放射性核種中，那些的蛻變模式為電子捕獲（electron capture）？①¹²⁵I②¹⁰³Pd ③¹³⁷Cs ④⁶⁰Co",
+   "q": "下列近接治療使用的放射性核種中，那些的蛻變模式為電子捕獲（electron capture）？①¹²⁵I ②¹⁰³Pd ③¹³⁷Cs ④⁶⁰Co",
    "o": [
     "①②",
     "①③",
@@ -977,7 +977,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "依據國內法規，下列那些為每日應實施之醫用直線加速器校驗項目？①定位雷射 ②照野指示器③光學距離指示器 ④緊急關閉按鈕 ⑤視聽監視器 ⑥旋轉臂及準直儀角度指示器",
+   "q": "依據國內法規，下列那些為每日應實施之醫用直線加速器校驗項目？①定位雷射 ②照野指示器 ③光學距離指示器 ④緊急關閉按鈕 ⑤視聽監視器 ⑥旋轉臂及準直儀角度指示器",
    "o": [
     "①②③",
     "①③⑤",

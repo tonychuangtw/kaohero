@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列那些商業聚合物是聚酯類？①多碳酸塑膠（Lexan） ②達克綸（Dacron） ③奧綸（Orlon）④聚對苯二甲酸乙二酯（poly(ethylene terephthalate), PET）",
+   "q": "下列那些商業聚合物是聚酯類？①多碳酸塑膠（Lexan） ②達克綸（Dacron） ③奧綸（Orlon） ④聚對苯二甲酸乙二酯（poly(ethylene terephthalate), PET）",
    "o": [
     "①②",
     "①③",

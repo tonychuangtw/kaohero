@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "初次因 Clostridium difficile 造成的腹瀉，那些藥品是首選？①oral metronidazole ②IV vancomycin③oral vancomycin ④oral loperamide",
+   "q": "初次因 Clostridium difficile 造成的腹瀉，那些藥品是首選？①oral metronidazole ②IV vancomycin ③oral vancomycin ④oral loperamide",
    "o": [
     "①④",
     "①③",

@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "依據疾病軌跡（illness trajectory）理論，病後演變階段順序，下列何者正確？：①acute ②stable ③unstable④comeback ⑤downward",
+   "q": "依據疾病軌跡（illness trajectory）理論，病後演變階段順序，下列何者正確？：①acute ②stable ③unstable ④comeback ⑤downward",
    "o": [
     "①②④③⑤",
     "①④②③⑤",
@@ -947,7 +947,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "依據動作學習（motor learning）之理論，下列敘述何者正確？①動作學習的成效，乃「以熟悉的環境（familiar condition）」中能否正確地作出動作來作評估 ②動作學習的成效，乃「以新的環境（novel condition）」中能否正確地作出動作來作評估③動作學習的成效，乃「以熟悉的作業方式（familiar version of the task）」中能否正確地作出動作來作評估 ④動作學習的成效，乃「以新的作業方式（novel version of the task）」中能否正確地作出動作來作評估",
+   "q": "依據動作學習（motor learning）之理論，下列敘述何者正確？①動作學習的成效，乃「以熟悉的環境（familiar condition）」中能否正確地作出動作來作評估 ②動作學習的成效，乃「以新的環境（novel condition）」中能否正確地作出動作來作評估 ③動作學習的成效，乃「以熟悉的作業方式（familiar version of the task）」中能否正確地作出動作來作評估 ④動作學習的成效，乃「以新的作業方式（novel version of the task）」中能否正確地作出動作來作評估",
    "o": [
     "①③",
     "①④",
