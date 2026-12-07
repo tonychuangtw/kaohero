@@ -994,7 +994,8 @@ window.APP_EXAM_PAPERS['mid-109-2-mid4'] = {
    ],
    "a": 0,
    "fig": "img/q/109100_310_44_71.webp",
-   "needfig": true
+   "needfig": true,
+   "exp": "✅ (A) 新生兒仰臥，頭頸稍微後仰，呈「嗅聞姿勢」，可在抽吸時維持上呼吸道通暢。\n❌ (B) 下巴靠近胸口，頸部過度前屈，會使咽部氣道變窄。\n❌ (C) 下巴抬得過高，頸部過度後仰，也可能造成氣道阻塞。\n❌ (D) 頭頸角度會影響氣道是否通暢，抽吸時應留意擺位。\n📚 出處：[澳紐復甦委員會指引第 13.4 節〈新生兒呼吸道處置與面罩通氣〉](https://www.anzcor.org/home/neonatal-resuscitation/guideline-13-4-airway-management-and-mask-ventilation-of-the-newborn)"
   },
   {
    "n": 72,
