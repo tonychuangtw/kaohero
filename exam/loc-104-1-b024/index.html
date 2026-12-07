@@ -46,34 +46,7 @@
 <li class="kq" id="q17"><p class="kqt"><span class="kn">17</span>下列程式片段要輸出 4 到 80 中的偶數整數，但是有許多錯誤，下列修正何者錯誤？e=4;Do{if (e % 2==0)printf(&quot;%u\n&quot;, e);e+=2;} While (e=&lt;80);</p><ol class="kopt"><li><b>(A)</b> Do 要改為 do</li><li><b>(B)</b> While 要改為 while</li><li class="ok"><b>(C)</b> (e=&lt;80);要改為(e=&lt;80)</li><li><b>(D)</b> if (e % 2==0)不需要</li></ol><p class="kans">正解：<b>(C)</b></p><p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/loc-104-1-b024">線上作答後</a>即可看到。</p></li>
 <li class="kq" id="q18"><p class="kqt"><span class="kn">18</span>下列函數（function）何者正確？</p><p class="kfig"><img src="https://img.kaohero.com/q/104180_438_2215_18.webp" alt="104 年 四等 計算機概要（資訊處理組） 第 18 題附圖" loading="lazy"></p><p class="kans">正解：<b>(B)</b></p></li>
 <li class="kq" id="q19"><p class="kqt"><span class="kn">19</span>下列程式執行後，執行結果為何？#include &quot;stdafx.h&quot;#include &quot;stdio.h&quot;int fun5(int x){if (x &lt;=1) return 1;else return x * fun5(x-1);}int _tmain(int argc, _TCHAR* argv[]){int c=fun5(6);printf_s(&quot;%d\n&quot;, c);return 0;}</p><ol class="kopt"><li><b>(A)</b> 0</li><li><b>(B)</b> 1</li><li><b>(C)</b> 120</li><li class="ok"><b>(D)</b> 720</li></ol><p class="kans">正解：<b>(D)</b></p><p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/loc-104-1-b024">線上作答後</a>即可看到。</p></li>
-<li class="kq" id="q20"><p class="kqt"><span class="kn">20</span>下列程式執行後，執行結果為何？
-#include &quot;stdafx.h&quot;
-#include &lt;iostream&gt;
-#include &lt;string&gt;
-using namespace std;
-class SayHi
-{
-public:
-  SayHi(string name)
-  {setHiName(name);}
-  void setHiName(string name)
-  {hiName=name;}
-  string getHiName()
-  {return hiName;}
-  void displayHiName()
-  {cout &lt;&lt; getHiName() &lt;&lt; &quot;!&quot; &lt;&lt; endl;}
-private:
-  string hiName;
-};
-int _tmain(int argc , _TCHAR* argv[])
-{
-  SayHi hello1(&quot;Lunar&quot;);
-  SayHi hello2(&quot;Iris&quot;);
-  cout &lt;&lt; &quot;Say1: &quot; &lt;&lt; hello1.getHiName()
-    &lt;&lt; &quot;\nSay2: &quot;&lt;&lt; hello2.getHiName()
-    &lt;&lt; endl;
-  return 0;
-}</p><p class="kfig"><img src="https://img.kaohero.com/q/104180_438_2215_20.webp" alt="104 年 四等 計算機概要（資訊處理組） 第 20 題附圖" loading="lazy"></p><ol class="kopt"><li><b>(A)</b> Say1: Lunar Say2:Iris</li><li><b>(B)</b> Lunar Iris</li><li class="ok"><b>(C)</b> Say1: Lunar
+<li class="kq" id="q20"><p class="kqt"><span class="kn">20</span>下列程式執行後，執行結果為何？<br>#include &quot;stdafx.h&quot;<br>#include &lt;iostream&gt;<br>#include &lt;string&gt;<br>using namespace std;<br>class SayHi<br>{<br>public:<br>  SayHi(string name)<br>  {setHiName(name);}<br>  void setHiName(string name)<br>  {hiName=name;}<br>  string getHiName()<br>  {return hiName;}<br>  void displayHiName()<br>  {cout &lt;&lt; getHiName() &lt;&lt; &quot;!&quot; &lt;&lt; endl;}<br>private:<br>  string hiName;<br>};<br>int _tmain(int argc , _TCHAR* argv[])<br>{<br>  SayHi hello1(&quot;Lunar&quot;);<br>  SayHi hello2(&quot;Iris&quot;);<br>  cout &lt;&lt; &quot;Say1: &quot; &lt;&lt; hello1.getHiName()<br>    &lt;&lt; &quot;\nSay2: &quot;&lt;&lt; hello2.getHiName()<br>    &lt;&lt; endl;<br>  return 0;<br>}</p><p class="kfig"><img src="https://img.kaohero.com/q/104180_438_2215_20.webp" alt="104 年 四等 計算機概要（資訊處理組） 第 20 題附圖" loading="lazy"></p><ol class="kopt"><li><b>(A)</b> Say1: Lunar Say2:Iris</li><li><b>(B)</b> Lunar Iris</li><li class="ok"><b>(C)</b> Say1: Lunar
 Say2: Iris</li><li><b>(D)</b> Lunar
 Iris</li></ol><p class="kans">正解：<b>(C)</b></p></li>
 <li class="kq" id="q21"><p class="kqt"><span class="kn">21</span>考慮一具有 4 個區塊（blocks）的直接對映快取記憶體（direct-mapped cache），每個區塊容量為一個字組（word）。若記憶體（memory）位址為字組定址（word-addressing），當記憶體位址存取的順序為 11, 13,11, 13, 8, 1, 8, 9, 8 時，總共發生幾次快取記憶體錯失（cache miss）？</p><ol class="kopt"><li><b>(A)</b> 4</li><li class="ok"><b>(B)</b> 5</li><li><b>(C)</b> 6</li><li><b>(D)</b> 7</li></ol><p class="kans">正解：<b>(B)</b></p><p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/loc-104-1-b024">線上作答後</a>即可看到。</p></li>

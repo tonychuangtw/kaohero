@@ -50,84 +50,11 @@
 <li class="kq" id="q21"><p class="kqt"><span class="kn">21</span>一般在處理資料排序時，下列那種排序法所需的儲存空間最多？</p><ol class="kopt"><li><b>(A)</b> 氣泡排序法（bubble sort）</li><li><b>(B)</b> 插入排序法（insertion sort）</li><li class="ok"><b>(C)</b> 快速排序法（quick sort）</li><li><b>(D)</b> 選擇排序法（selection sort）</li></ol><p class="kans">正解：<b>(C)</b></p><p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/loc-103-1-b023">線上作答後</a>即可看到。</p></li>
 <li class="kq" id="q22"><p class="kqt"><span class="kn">22</span>循序搜尋法（sequential search）在最糟情況（worst case）下搜尋一個數字的時間複雜度為何？</p><ol class="kopt"><li><b>(A)</b> θ(1)</li><li><b>(B)</b> θ(log n)</li><li class="ok"><b>(C)</b> θ(n)</li><li><b>(D)</b> θ(n log n)</li></ol><p class="kans">正解：<b>(C)</b></p><p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/loc-103-1-b023">線上作答後</a>即可看到。</p></li>
 <li class="kq" id="q23"><p class="kqt"><span class="kn">23</span>#include &lt;stdio.h&gt; int main(void) { int a[10]={0},i; printf(&quot;%p&quot;, &amp;(a[0])) ; printf(&quot;%p&quot;, a) ; return 0; } 上述 C 程式，若執行「printf(&quot;%p&quot;, &amp;(a[0]));」輸出的結果為 0028FEF4，則繼續執行「printf(&quot;%p&quot;, a);」將會 輸出：</p><ol class="kopt"><li><b>(A)</b> 0</li><li><b>(B)</b> 10</li><li class="ok"><b>(C)</b> 0028FEF4</li><li><b>(D)</b> 0028FEF8</li></ol><p class="kans">正解：<b>(C)</b></p><p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/loc-103-1-b023">線上作答後</a>即可看到。</p></li>
-<li class="kq" id="q24"><p class="kqt"><span class="kn">24</span>下列的 C++語言程式執行後輸出為何？
-#include &lt;iostream&gt;
-using namespace std;
-int x=0;
-class A
-{
-public:
-void fun(){x++;};
-};
-class B：public A
-{
-public:
-void fun(){x=0;};
-};
-class C：public A
-{
-public:
-void fun(){x--;};
-};
-int main()
-{
-A a;
-B b;
-C c;
-A * d[3];
-d[0]=&amp;a;
-d[1]=&amp;b;
-d[2]=&amp;c;
-for(int i=0;i&lt;3;i++) d[i]-&gt;fun();
-cout&lt;&lt;x;
-}</p><ol class="kopt"><li class="ok"><b>(A)</b> 3</li><li><b>(B)</b> -1</li><li><b>(C)</b> 1</li><li><b>(D)</b> 0</li></ol><p class="kans">正解：<b>(A)</b></p></li>
-<li class="kq" id="q25"><p class="kqt"><span class="kn">25</span>下列 C 程式的輸出應為何？
-#include &lt;stdio.h&gt;
-int unknown(int array [], int size , int key)
-{
-    int left = 0, right = size-1, middle;
-    while( left &lt;= right)
-    {
-        middle = (left+right) / 2;
-        if( array[middle] == key){
-            return( array[middle]);
-        }
-        else if( array[middle] &gt; key)
-            right = middle - 1;
-        else
-            left = middle + 1;
-    }
-    return(-1);
-}
-void main(){
-    int list[]={1,2,3,4,5};
-    int output =unknown(list, 5, 2);
-    printf(&quot;%d&quot;, output);
-}</p><ol class="kopt"><li><b>(A)</b> -1</li><li><b>(B)</b> 1</li><li class="ok"><b>(C)</b> 2</li><li><b>(D)</b> 3</li></ol><p class="kans">正解：<b>(C)</b></p></li>
-<li class="kq" id="q26"><p class="kqt"><span class="kn">26</span>執行以下 C 語言撰寫之程式，下列敘述何者正確？
-#include &lt;stdio.h&gt;
-#include &lt;iostream&gt;
-main()
-{
-int i=18, s=0;
-do{s=s+i;}while(i&lt;18);
-printf(&quot;%d&quot;,s);
-system(&quot;PAUSE&quot;);
-}</p><ol class="kopt"><li><b>(A)</b> 輸出 0</li><li class="ok"><b>(B)</b> 輸出 18</li><li><b>(C)</b> 輸出 35</li><li><b>(D)</b> 無窮循環</li></ol><p class="kans">正解：<b>(B)</b></p></li>
+<li class="kq" id="q24"><p class="kqt"><span class="kn">24</span>下列的 C++語言程式執行後輸出為何？<br>#include &lt;iostream&gt;<br>using namespace std;<br>int x=0;<br>class A<br>{<br>public:<br>void fun(){x++;};<br>};<br>class B：public A<br>{<br>public:<br>void fun(){x=0;};<br>};<br>class C：public A<br>{<br>public:<br>void fun(){x--;};<br>};<br>int main()<br>{<br>A a;<br>B b;<br>C c;<br>A * d[3];<br>d[0]=&amp;a;<br>d[1]=&amp;b;<br>d[2]=&amp;c;<br>for(int i=0;i&lt;3;i++) d[i]-&gt;fun();<br>cout&lt;&lt;x;<br>}</p><ol class="kopt"><li class="ok"><b>(A)</b> 3</li><li><b>(B)</b> -1</li><li><b>(C)</b> 1</li><li><b>(D)</b> 0</li></ol><p class="kans">正解：<b>(A)</b></p></li>
+<li class="kq" id="q25"><p class="kqt"><span class="kn">25</span>下列 C 程式的輸出應為何？<br>#include &lt;stdio.h&gt;<br>int unknown(int array [], int size , int key)<br>{<br>    int left = 0, right = size-1, middle;<br>    while( left &lt;= right)<br>    {<br>        middle = (left+right) / 2;<br>        if( array[middle] == key){<br>            return( array[middle]);<br>        }<br>        else if( array[middle] &gt; key)<br>            right = middle - 1;<br>        else<br>            left = middle + 1;<br>    }<br>    return(-1);<br>}<br>void main(){<br>    int list[]={1,2,3,4,5};<br>    int output =unknown(list, 5, 2);<br>    printf(&quot;%d&quot;, output);<br>}</p><ol class="kopt"><li><b>(A)</b> -1</li><li><b>(B)</b> 1</li><li class="ok"><b>(C)</b> 2</li><li><b>(D)</b> 3</li></ol><p class="kans">正解：<b>(C)</b></p></li>
+<li class="kq" id="q26"><p class="kqt"><span class="kn">26</span>執行以下 C 語言撰寫之程式，下列敘述何者正確？<br>#include &lt;stdio.h&gt;<br>#include &lt;iostream&gt;<br>main()<br>{<br>int i=18, s=0;<br>do{s=s+i;}while(i&lt;18);<br>printf(&quot;%d&quot;,s);<br>system(&quot;PAUSE&quot;);<br>}</p><ol class="kopt"><li><b>(A)</b> 輸出 0</li><li class="ok"><b>(B)</b> 輸出 18</li><li><b>(C)</b> 輸出 35</li><li><b>(D)</b> 無窮循環</li></ol><p class="kans">正解：<b>(B)</b></p></li>
 <li class="kq" id="q27"><p class="kqt"><span class="kn">27</span>下列各 C 語言函式宣告中，何者錯誤？</p><ol class="kopt"><li><b>(A)</b> double fn(void);</li><li class="ok"><b>(B)</b> float fn(a,b,c,d);</li><li><b>(C)</b> double fn(int,double,float);</li><li><b>(D)</b> int fn(int a,double b,float);</li></ol><p class="kans">正解：<b>(B)</b></p><p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/loc-103-1-b023">線上作答後</a>即可看到。</p></li>
-<li class="kq" id="q28"><p class="kqt"><span class="kn">28</span>執行下列 C 程式後，產生的輸出為何？
-#include &lt;stdio.h&gt;
-void foo(){
-static int a = 0;
-int b = 0;
-a = a+1;
-b = b+1;
-printf(&quot;%d-%d;&quot;, a, b);
-}
-void main () {
-foo();
-foo();
-}</p><ol class="kopt"><li><b>(A)</b> 0-0;1-1;</li><li><b>(B)</b> 1-1;2-2;</li><li class="ok"><b>(C)</b> 1-1;2-1;</li><li><b>(D)</b> 1-1;1-1;</li></ol><p class="kans">正解：<b>(C)</b></p></li>
+<li class="kq" id="q28"><p class="kqt"><span class="kn">28</span>執行下列 C 程式後，產生的輸出為何？<br>#include &lt;stdio.h&gt;<br>void foo(){<br>static int a = 0;<br>int b = 0;<br>a = a+1;<br>b = b+1;<br>printf(&quot;%d-%d;&quot;, a, b);<br>}<br>void main () {<br>foo();<br>foo();<br>}</p><ol class="kopt"><li><b>(A)</b> 0-0;1-1;</li><li><b>(B)</b> 1-1;2-2;</li><li class="ok"><b>(C)</b> 1-1;2-1;</li><li><b>(D)</b> 1-1;1-1;</li></ol><p class="kans">正解：<b>(C)</b></p></li>
 <li class="kq" id="q29"><p class="kqt"><span class="kn">29</span>下列的 C++語言程式執行後輸出為何？ ＿＿＿ #include &lt;iostream&gt; ＿＿＿ #include &lt;string&gt; ＿＿＿ using namespace std; ＿＿＿ int main() ＿＿＿ {</p><p class="kfig"><img src="https://img.kaohero.com/q/103180_436_2213_29.webp" alt="103 年 四等 計算機概要（電子工程組） 第 29 題附圖" loading="lazy"></p><ol class="kopt"><li><b>(A)</b> int a=0, b=0;string * s1=new string(&quot;test&quot;);string * s2=new string(&quot;test&quot;);00</li><li class="ok"><b>(B)</b> 02</li><li><b>(C)</b> 20</li><li><b>(D)</b> 22</li></ol><p class="kans">正解：<b>(B)</b></p></li>
 <li class="kq" id="q30"><p class="kqt"><span class="kn">30</span>下列何者不是 C++程式語言具有的性質？</p><ol class="kopt"><li><b>(A)</b> 封裝（encapsulation）</li><li><b>(B)</b> 繼承（inheritance）</li><li><b>(C)</b> 多型（polymorphism）</li><li class="ok"><b>(D)</b> 垃圾收集（garbage collection）</li></ol><p class="kans">正解：<b>(D)</b></p><p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/loc-103-1-b023">線上作答後</a>即可看到。</p></li>
 <li class="kq" id="q31"><p class="kqt"><span class="kn">31</span>請選出下列有關 IEEE 802.3 區域網路四項敘述的所有正確者：①通常使用 UTP（Unshielded Twisted Pair） 線為傳輸線 ②通常以基頻（Baseband）訊號來傳遞 ③訊號傳遞通常需經過數據機（modem）調變與解調變 ④通常採用 CSMA/CA 協定</p><ol class="kopt"><li class="ok"><b>(A)</b> ①②</li><li><b>(B)</b> ①③</li><li><b>(C)</b> ①②④</li><li><b>(D)</b> ③④</li></ol><p class="kans">正解：<b>(A)</b></p><p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/loc-103-1-b023">線上作答後</a>即可看到。</p></li>
