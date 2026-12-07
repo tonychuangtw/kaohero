@@ -499,16 +499,15 @@ window.APP_EXAM_PAPERS['loc-107-1-a002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A.limited ＿＿＿ B.countless ＿＿＿ C.aggressive ＿＿＿ D.priceless 第 36 題至第 40 題為題組：",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "The French president, Emmanuel Macron, is facing a people’s revolt against plans to give his wife",
-    "More than 150,000 people have signed a",
-    "36",
-    "against the move that would give Brigitte"
+    "limited",
+    "countless",
+    "aggressive",
+    "priceless"
    ],
    "a": 1,
-   "psg": "Life in a big city has some advantages. In a big city, there is every kind of facility for education. Any kind of education, liberal or vocational or technical is 31 the reach of the persons living in big cities. An ordinary man living in a big city can afford for his children that education which a rich man in a village cannot afford easily. Good and well equipped educational institutions are the permanent assets of big cities. A boy or girl living in a big city has a better general knowledge than a village boy or girl has and 32 well-informed about the affairs of the world. Thus a child born and bred in the city is more enlightened than a child born and brought up in rural atmosphere. Life in a big city is free from 33 and diseases because ample medical facilities are available there. Hospitals, well equipped with latest medical instruments, are the source of medical relief to every reason living in a big city. 34 the government hospitals, we find well qualified and highly competent private medical practitioners in big cities. Such facilities are not available in a village. Life in a big city is not dull and drab because there are 35 means of recreation there. The picture halls, theaters, the beautifully illuminated markets, the well-furnished and well-maintained hotels and restaurants, the charming parks and gardens and the good-looking and heart-captivating towns of new styled buildings give immense pleasure to everybody living in a big city.",
-   "fig": "img/q/107190_301_0205_35.webp"
+   "psg": "Life in a big city has some advantages. In a big city, there is every kind of facility for education. Any kind of education, liberal or vocational or technical is 31 the reach of the persons living in big cities. An ordinary man living in a big city can afford for his children that education which a rich man in a village cannot afford easily. Good and well equipped educational institutions are the permanent assets of big cities. A boy or girl living in a big city has a better general knowledge than a village boy or girl has and 32 well-informed about the affairs of the world. Thus a child born and bred in the city is more enlightened than a child born and brought up in rural atmosphere. Life in a big city is free from 33 and diseases because ample medical facilities are available there. Hospitals, well equipped with latest medical instruments, are the source of medical relief to every reason living in a big city. 34 the government hospitals, we find well qualified and highly competent private medical practitioners in big cities. Such facilities are not available in a village. Life in a big city is not dull and drab because there are 35 means of recreation there. The picture halls, theaters, the beautifully illuminated markets, the well-furnished and well-maintained hotels and restaurants, the charming parks and gardens and the good-looking and heart-captivating towns of new styled buildings give immense pleasure to everybody living in a big city."
   },
   {
    "n": 36,

@@ -655,7 +655,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad4'] = {
     "TI＝0.63×T1fat",
     "TI＝0.693×T1fat",
     "TI＝0.37×T2fat",
-    "TI＝0.63×T2fa"
+    "TI＝0.63×T2fat"
    ],
    "a": 1
   },

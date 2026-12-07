@@ -324,7 +324,7 @@ window.APP_EXAM_PAPERS['tcm-102-1-cmc3'] = {
     "Y 視角（Y view）"
    ],
    "a": 1,
-   "fig": "img/q/102030_103_0205_22.webp"
+   "fig": "img/q/102030_103_0205_24.webp"
   },
   {
    "n": 23,
@@ -338,7 +338,7 @@ window.APP_EXAM_PAPERS['tcm-102-1-cmc3'] = {
     "④"
    ],
    "a": 0,
-   "fig": "img/q/102030_103_0205_23.webp"
+   "fig": "img/q/102030_103_0205_24.webp"
   },
   {
    "n": 24,

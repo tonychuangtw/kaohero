@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psya002'] = {
     "憂鬱症患者傾向對自我、世界及未來抱持負向觀點",
     "憂鬱症患者通常在兒童期，藉由經歷過生活中的壓力事件，而形成負向的基模（schema），傾向對外在世界採負向的看法",
     "憂鬱症患者強烈意識到自己的認知基模對其經驗的解釋造成影響，但也無能為力",
-    "憂鬱症患者有可能出現任意推論（arbitrary inference）、選擇性抽取（selective"
+    "憂鬱症患者有可能出現任意推論（arbitrary inference）、選擇性抽取（selective abstraction）及過度類化（overgeneralization）等認知偏誤（cognitive biases）"
    ],
    "a": 2
   },
