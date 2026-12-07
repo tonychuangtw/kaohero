@@ -1126,7 +1126,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "當 Phred Quality (Q) Score 等於30，表示 DNA 定序時的錯誤率 ( ) 為多少？【註：公式為 Q = -10 ×log10（ ）】p",
+   "q": "當 Phred Quality (Q) Score 等於 30，表示 DNA 定序時的錯誤率（p）為多少？【註：公式為 Q=−10×log₁₀(p)】",
    "o": [
     "0.03",
     "0.003",

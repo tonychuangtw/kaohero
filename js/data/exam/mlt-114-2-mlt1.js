@@ -373,14 +373,13 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "A、B 與 C 三人的肺功能量計（spirometry）之檢查結果如下圖，判定 C 為正常，A 與 B 最可能分別為以下何疾病？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "A 為急性間質性肺炎（acute interstitial pneumonia）／B 為肺部類肉瘤（sarcoidosis）",
+    "A 為特發性肺纖維化（idiopathic pulmonary fibrosis）／B 為支氣管擴張（bronchiectasis）",
+    "A 為隱源性機化性肺炎（cryptogenic organizing pneumonia）／B 為急性間質性肺炎（acute interstitial pneumonia）",
+    "A 為支氣管擴張（bronchiectasis）／B 為急性間質性肺炎（acute interstitial pneumonia）"
    ],
-   "needfig": true,
    "fig": "img/q/114090_308_0103_26.webp",
    "a": 1,
    "exp": "✅ (B) 圖 A 的用力肺活量明顯變小（約由 4 L 降到 0.8 L，僅約 3 L），但曲線陡峭、在 1～2 秒內就把氣吐完並迅速到達平台，屬於典型「限制型」通氣障礙（肺容積小、FEV1/FVC 正常甚至偏高），最符合特發性肺纖維化；圖 B 起始肺容積大（約 6 L），呼氣曲線平緩下降、到圖末仍未吐完（仍在 2 L 以上緩慢下降），呼氣時間延長，屬於「阻塞型」通氣障礙（FEV1 與 FEV1/FVC 下降），最符合支氣管擴張症。\n❌ (A) 急性間質性肺炎與肺類肉瘤都是間質性肺病，兩者皆呈限制型；圖 B 是呼氣延長的阻塞型曲線，無法用類肉瘤解釋。\n❌ (C) 隱源性機化性肺炎與急性間質性肺炎同樣都屬限制型；把圖 B 這條阻塞型曲線判為急性間質性肺炎與生理特徵不符。\n❌ (D) 兩者恰好對調：支氣管擴張是阻塞型，應對應曲線平緩延長的圖 B；急性間質性肺炎是限制型，不會出現圖 B 的長時間呼氣。\n📚 出處：臨床生理學與病理學－肺功能檢查，限制型（restrictive）與阻塞型（obstructive）通氣障礙之 spirometry 容積-時間曲線判讀"

@@ -985,16 +985,14 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "Les turbulences m’ont donné le tournis. “Le tournis” signifie :",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "avoir mal à l’estomac",
+    "avoir le vertige",
+    "avoir la diarrhée",
+    "avoir mal aux pieds"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109040_203_0408_70.webp",
    "exp": "✅ (B) 題目問「Le tournis」的意思。tournis 指頭暈目眩，donner le tournis＝令人頭暈，與 avoir le vertige（暈眩）同義；亂流使人頭暈也完全符合情境。\n❌ (A) 「avoir mal à l'estomac」是胃痛，屬消化系統不適，不等於暈眩。\n❌ (C) 「avoir la diarrhée」是腹瀉，與亂流造成的暈眩無關。\n❌ (D) 「avoir mal aux pieds」是腳痛，語意完全不合。\n📚 出處：法語慣用語（donner le tournis 令人暈眩）"
   },
   {

@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d014'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Giới trẻ Đài Loan rất thích uống trà sữa. Cách pha trà sữa không cố định, mỗi quán trà và ＿＿＿ cónhững ＿＿＿ khác nhau mang lại những hương vị đặc sắc và thơm ngon.",
+   "q": "Giới trẻ Đài Loan rất thích uống trà sữa. Cách pha trà sữa không cố định, mỗi quán trà và ＿＿＿ có những ＿＿＿ khác nhau mang lại những hương vị đặc sắc và thơm ngon.",
    "o": [
     "người phụ bếp...chế biến",
     "người phụ tá...phương pháp",

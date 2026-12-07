@@ -67,16 +67,14 @@ window.APP_EXAM_PAPERS['loc-108-1-a017'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "已知 A 為 m×n 矩陣且 rank(A)=r，下列敘述何者正確？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Ax=0 的解空間（solution space）維度（dimension）為 m−r",
+    "若 m=n=r 且 x 為 n×1 未知矩陣，則 Ax=0 存在唯一解",
+    "若 m=n=r，則 A 的列向量（row vector）彼此間都是線性相依（linear independent）",
+    "若 m>n>r，則 A 的列向量（row vector）彼此間都是線性獨立（linear dependent）"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108190_340_2812_4.webp",
    "exp": "✅ (B) m＝n＝r 時 A 為滿秩方陣、可逆，Ax＝0 只有零解，故解為唯一。\n❌ (A) 解空間（零空間）的維度為 n－r。\n❌ (C) m＝n＝r 時列向量線性獨立，敘述中文與其英文相互矛盾。\n❌ (D) m＞n＞r 時列向量線性相依，敘述同樣中英不符。\n📚 出處：線性代數；秩－零度定理。"
   },
   {
