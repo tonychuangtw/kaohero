@@ -188,12 +188,12 @@ window.APP_EXAM_PAPERS['loc-104-1-c028'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "有一平衡三相系統 A 相之線電流為 A，求 為何？",
+   "q": "有一平衡三相系統 A 相之線電流為 iA＝10sinωt＋5sin3ωt A，求 iA＋iB＋iC 為何？",
    "o": [
-    "A",
-    "0A",
+    "15sin3ωt A",
+    "0 A",
     "30sinωt A",
-    "30sinωt+15sin3ωt A"
+    "30sinωt＋15sin3ωt A"
    ],
    "a": 0,
    "fig": "img/q/104180_513_2113_13.webp"

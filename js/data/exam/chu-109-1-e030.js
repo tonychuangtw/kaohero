@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['chu-109-1-e030'] = {
     "5 mA",
     "－5 mA",
     "2 mA",
-    "2 mA"
+    "－2 mA"
    ],
    "a": 3,
    "fig": "img/q/109010_515_0703_37.webp"

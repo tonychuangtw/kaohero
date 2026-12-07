@@ -19,15 +19,16 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為反-1,4-二甲基環己烷（trans-1,4-dimethylcyclohexane）最穩定之椅式（chair）結構：CH₃ Η",
+   "q": "下列何者為反-1,4-二甲基環己烷（trans-1,4-dimethylcyclohexane）最穩定之椅式（chair）結構：",
    "o": [
-    "Η Η",
-    "Η CH3CH3 CH3Η CH3",
-    "H3C CH3",
-    "H3C ΗΗ Η"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 2,
-   "fig": "img/q/108090_447_1807_1.webp"
+   "fig": "img/q/108090_447_1807_1.webp",
+   "needfig": true
   },
   {
    "n": 2,
@@ -243,15 +244,16 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，主要產物結構為： ＿＿＿ O",
+   "q": "下列反應，主要產物結構為：",
    "o": [
-    "1. SOCl2?NHCH3",
-    "OH",
-    "NHCH3",
-    "CH2NH2OCH3"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 1,
-   "fig": "img/q/108090_447_1807_16.webp"
+   "fig": "img/q/108090_447_1807_16.webp",
+   "needfig": true
   },
   {
    "n": 17,
@@ -304,13 +306,14 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "type": "single",
    "q": "下列反應中，主要產物分子為：",
    "o": [
-    "1. CF₃CO₃H",
-    "2. CH₃NH₂ ?",
-    "NHCH₃",
-    "O"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 3,
-   "fig": "img/q/108090_447_1807_20.webp"
+   "fig": "img/q/108090_447_1807_20.webp",
+   "needfig": true
   },
   {
    "n": 21,

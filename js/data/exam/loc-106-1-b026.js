@@ -21,13 +21,14 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "type": "single",
    "q": "下列反應的主要產物為何者？",
    "o": [
-    "O",
-    "OBr",
-    "Br",
-    "BrBr"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 0,
-   "fig": "img/q/106190_435_2602_1.webp"
+   "fig": "img/q/106190_435_2602_1.webp",
+   "needfig": true
   },
   {
    "n": 2,
@@ -151,13 +152,14 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "type": "single",
    "q": "下列反應，主要產物結構為：",
    "o": [
-    "CO, HCl？",
-    "O",
-    "OOHCH₃ OH",
-    "H"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 3,
-   "fig": "img/q/106190_435_2602_10.webp"
+   "fig": "img/q/106190_435_2602_10.webp",
+   "needfig": true
   },
   {
    "n": 11,
@@ -207,15 +209,16 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個反應可以得到希夫鹼（Schiff base）？O ＿＿＿ NaOH",
+   "q": "下列那一個反應可以得到希夫鹼（Schiff base）？",
    "o": [
-    "H",
-    "O ＿＿＿ + PhMgBrO ＿＿＿ H+",
-    "+ ＿＿＿ NH2HNaOCH3",
-    "O"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 2,
-   "fig": "img/q/106190_435_2602_14.webp"
+   "fig": "img/q/106190_435_2602_14.webp",
+   "needfig": true
   },
   {
    "n": 15,

@@ -423,12 +423,12 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib008'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "假設有一個關聯表格 PRODUCT 如下：Model number ＿＿＿ Product name ＿＿＿ Product price ＿＿＿ unit1111 ＿＿＿ File cabinet ＿＿＿ 150 ＿＿＿ 101112 ＿＿＿ Chair ＿＿＿ 290 ＿＿＿ 151113 ＿＿＿ Desk ＿＿＿ 250 ＿＿＿ 251114 ＿＿＿ Table ＿＿＿ 390 ＿＿＿ 301115 ＿＿＿ Sofa ＿＿＿ 490 ＿＿＿ 20請問執行下列的指令會得到什麼結果？select *from PRODUCTwhere unit < 22",
+   "q": "假設有一個關聯表格 PRODUCT 如下：\nModel number｜Product name｜Product price｜unit\n1111｜File cabinet｜150｜10\n1112｜Chair｜290｜15\n1113｜Desk｜250｜25\n1114｜Table｜390｜30\n1115｜Sofa｜490｜20\n請問執行下列的指令會得到什麼結果？\nselect *\nfrom PRODUCT\nwhere unit < 22",
    "o": [
-    "Model number ＿＿＿ Product name ＿＿＿ Product price ＿＿＿ unit1111 ＿＿＿ File cabinet ＿＿＿ 150 ＿＿＿ 101112 ＿＿＿ Chair ＿＿＿ 290 ＿＿＿ 151113 ＿＿＿ Desk ＿＿＿ 250 ＿＿＿ 251115 ＿＿＿ Sofa ＿＿＿ 490 ＿＿＿ 20",
-    "Model number ＿＿＿ Product name ＿＿＿ unit1111 ＿＿＿ File cabinet ＿＿＿ 101112 ＿＿＿ Chair ＿＿＿ 151113 ＿＿＿ Desk ＿＿＿ 251114 ＿＿＿ Table ＿＿＿ 301115 ＿＿＿ Sofa ＿＿＿ 20",
-    "Model number ＿＿＿ Product name ＿＿＿ unit1111 ＿＿＿ File cabinet ＿＿＿ 101112 ＿＿＿ Chair ＿＿＿ 151115 ＿＿＿ Sofa ＿＿＿ 20",
-    "Model number ＿＿＿ Product name ＿＿＿ Product price ＿＿＿ unit1111 ＿＿＿ File cabinet ＿＿＿ 150 ＿＿＿ 101112 ＿＿＿ Chair ＿＿＿ 290 ＿＿＿ 151115 ＿＿＿ Sofa ＿＿＿ 490 ＿＿＿ 20"
+    "Model number｜Product name｜Product price｜unit；1111｜File cabinet｜150｜10；1112｜Chair｜290｜15；1113｜Desk｜250｜25；1115｜Sofa｜490｜20",
+    "Model number｜Product name｜unit；1111｜File cabinet｜10；1112｜Chair｜15；1113｜Desk｜25；1114｜Table｜30；1115｜Sofa｜20",
+    "Model number｜Product name｜unit；1111｜File cabinet｜10；1112｜Chair｜15；1115｜Sofa｜20",
+    "Model number｜Product name｜Product price｜unit；1111｜File cabinet｜150｜10；1112｜Chair｜290｜15；1115｜Sofa｜490｜20"
    ],
    "a": 3,
    "exp": "✅ (D) WHERE unit＜22 保留數量為 10、15、20 的三列，型號是 1111、1112、1115。SELECT * 會顯示這三列的全部四個欄位。\n❌ (A) 多列了數量為 25 的 Desk，不符合小於 22 的條件。\n❌ (B) 保留了數量 25、30 的資料列，還漏掉價格欄。\n❌ (C) 三筆型號選對了，但 SELECT * 也會傳回 Product price 欄。\n📚 出處：SQL SELECT 查詢的欄位選取與 WHERE 篩選",

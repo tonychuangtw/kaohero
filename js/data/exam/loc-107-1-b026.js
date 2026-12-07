@@ -19,15 +19,16 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列反應得到的產物，何者不具光學活性（optically inactive）？H3C-",
+   "q": "下列反應得到的產物，何者不具光學活性（optically inactive）？",
    "o": [
-    "O ＿＿＿ I + OH -",
-    "Br + CH3SH",
-    "I + CN-",
-    "-H ＿＿＿ H ＿＿＿ + CNH3C ＿＿＿ Cl"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 0,
-   "fig": "img/q/107190_435_2902_1.webp"
+   "fig": "img/q/107190_435_2902_1.webp",
+   "needfig": true
   },
   {
    "n": 2,
@@ -47,15 +48,16 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何者有鏡像異構物（enantiomer）？CH3 ＿＿＿ CH2CH3",
+   "q": "下列何者有鏡像異構物（enantiomer）？",
    "o": [
-    "C6H5 ＿＿＿ N ＿＿＿ CH2CH = CH2",
-    "C6H5 ＿＿＿ N ＿＿＿ CH2CH = CH2CH2CH3 ＿＿＿ CH2CH3CH3",
-    "N",
-    "NN ＿＿＿ CH2CH3"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 0,
-   "fig": "img/q/107190_435_2902_3.webp"
+   "fig": "img/q/107190_435_2902_3.webp",
+   "needfig": true
   },
   {
    "n": 4,
@@ -185,27 +187,29 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "type": "single",
    "q": "下列反應，主要產物結構為：",
    "o": [
-    "1. SOCl2",
-    "2. AlCl3？ClOHOO",
-    "ClO",
-    "O"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 2,
-   "fig": "img/q/107190_435_2902_12.webp"
+   "fig": "img/q/107190_435_2902_12.webp",
+   "needfig": true
   },
   {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，何者為親核芳香族取代反應（nucleophilic aromatic substitution）？CH3 ＿＿＿ CH3CH3Cl, AlCl3",
+   "q": "下列反應，何者為親核芳香族取代反應（nucleophilic aromatic substitution）？",
    "o": [
-    "CH3Cl ＿＿＿ OHNO2 ＿＿＿ NO2NaOH, 100℃",
-    "NO2 ＿＿＿ NO2CH3 ＿＿＿ CH3H2SO4, HNO3",
-    "NO2COCH3 ＿＿＿ COCH3",
-    "Li, NH3, EtOH"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 1,
-   "fig": "img/q/107190_435_2902_13.webp"
+   "fig": "img/q/107190_435_2902_13.webp",
+   "needfig": true
   },
   {
    "n": 14,

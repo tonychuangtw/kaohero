@@ -566,12 +566,12 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "假設我們有個關聯表格 COURSES 如下：COURSESNo Course-Name UnitCIS15 ＿＿＿ Intro to C ＿＿＿ 5CIS17 ＿＿＿ Intro to Java ＿＿＿ 5CIS19 ＿＿＿ UNIX ＿＿＿ 4CIS51 ＿＿＿ Networking ＿＿＿ 5CIS52 TCP/IP 6那麼執行下列這個 SQL 指令，會得到什麼？select No, Unitfrom COURSESwhere Unit = 5",
+   "q": "假設我們有個關聯表格 COURSES 如下：\nNo｜Course-Name｜Unit\nCIS15｜Intro to C｜5\nCIS17｜Intro to Java｜5\nCIS19｜UNIX｜4\nCIS51｜Networking｜5\nCIS52｜TCP/IP｜6\n那麼執行下列這個 SQL 指令，會得到什麼？\nselect No, Unit\nfrom COURSES\nwhere Unit = 5",
    "o": [
-    "No ＿＿＿ UnitCIS15 ＿＿＿ 5CIS17 ＿＿＿ 5CIS19 ＿＿＿ 4CIS51 ＿＿＿ 5CIS52 ＿＿＿ 6",
-    "No ＿＿＿ UnitCIS15 ＿＿＿ 5CIS17 ＿＿＿ 5CIS51 ＿＿＿ 5",
-    "No ＿＿＿ Course-Name ＿＿＿ UnitCIS15 ＿＿＿ Intro to C ＿＿＿ 5CIS17 ＿＿＿ Intro to Java ＿＿＿ 5CIS51 ＿＿＿ Networking ＿＿＿ 5",
-    "No ＿＿＿ UnitCIS15 ＿＿＿ 5"
+    "No｜Unit；CIS15｜5；CIS17｜5；CIS19｜4；CIS51｜5；CIS52｜6",
+    "No｜Unit；CIS15｜5；CIS17｜5；CIS51｜5",
+    "No｜Course-Name｜Unit；CIS15｜Intro to C｜5；CIS17｜Intro to Java｜5；CIS51｜Networking｜5",
+    "No｜Unit；CIS15｜5"
    ],
    "a": 1,
    "fig": "img/q/112070_952_1607_40.webp",

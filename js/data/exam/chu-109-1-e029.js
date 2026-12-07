@@ -109,7 +109,7 @@ window.APP_EXAM_PAPERS['chu-109-1-e029'] = {
    "q": "如圖所示為一 CMOS 反相器，電晶體之 μnCox = μpCox；兩電晶體之 W/L 相同；Vtn = |Vtp|。反相器之負載為電容 CL。若輸入的信號 vi 為方波，其高電位為 VDD、低電位為 0，週期為 T。問流過電晶體 QP的平均電流？",
    "o": [
     "0",
-    "(μpCox/2)(W/L)(VDD－|Vtp|)2",
+    "(μpCox/2)(W/L)(VDD－|Vtp|)²",
     "VDDCL/(2T)",
     "VDDCL/T"
    ],

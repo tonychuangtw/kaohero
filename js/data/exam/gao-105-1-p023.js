@@ -77,16 +77,17 @@ window.APP_EXAM_PAPERS['gao-105-1-p023'] = {
    "type": "single",
    "q": "設 x 為被加位元，y 為加位元，且 mi 表布林邏輯中第 i 項之最小項（minterm），試問下列電路中何者為利用 2 對 4 解碼器（2×4 Decoder）的半加器（Half Adder）？",
    "o": [
-    "x",
-    "x ＿＿＿ 2×4 ＿＿＿ m12×4 m1y ＿＿＿ Sum ＿＿＿ y ＿＿＿ m2 ＿＿＿ Summ2 ＿＿＿ DecoderDecoder ＿＿＿ m3 ＿＿＿ Carrym3 ＿＿＿ Carrym0 ＿＿＿ m0",
-    "x ＿＿＿ 2×4 ＿＿＿ m1",
-    "x ＿＿＿ 2×4 m1y ＿＿＿ Sum ＿＿＿ y ＿＿＿ m ＿＿＿ SumDecoder m2 ＿＿＿ Decoder 2m3 ＿＿＿ Carry ＿＿＿ m3 ＿＿＿ Carry"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 0,
    "alt": [
     2
    ],
-   "fig": "img/q/105080_442_1604_5.webp"
+   "fig": "img/q/105080_442_1604_5.webp",
+   "needfig": true
   },
   {
    "n": 6,

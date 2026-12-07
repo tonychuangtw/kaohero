@@ -137,15 +137,16 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物結構為： ＿＿＿ O ＿＿＿ FeBr3, Br2 ＿＿＿ C O ＿＿＿ ?",
+   "q": "下列反應的主要產物結構為：",
    "o": [
-    "O",
-    "Br",
-    "C O",
-    "OC O"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 2,
-   "fig": "img/q/107090_448_1807_9.webp"
+   "fig": "img/q/107090_448_1807_9.webp",
+   "needfig": true
   },
   {
    "n": 10,
@@ -289,15 +290,16 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列反應式中，何者不是可逆（reversible）反應？H+ ＿＿＿ OO ＿＿＿ O+ H2O ＿＿＿ + HO ＿＿＿ OH",
+   "q": "下列反應式中，何者不是可逆（reversible）反應？",
    "o": [
-    "H+",
-    "O + ＿＿＿ CH3NH2 ＿＿＿ NCH3 + H OO ＿＿＿ +",
-    "Ph P CHCH + ＿＿＿ Ph3P=O3 ＿＿＿ 3O ＿＿＿ OH ＿＿＿ - ＿＿＿ OHO",
-    "O"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 2,
-   "fig": "img/q/107090_448_1807_19.webp"
+   "fig": "img/q/107090_448_1807_19.webp",
+   "needfig": true
   },
   {
    "n": 20,
@@ -346,15 +348,16 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 N-醣苷（N-glycoside）？HOH2C ＿＿＿ HOH2CO ＿＿＿ O",
+   "q": "下列何者為 N-醣苷（N-glycoside）？",
    "o": [
-    "HO ＿＿＿ NCH3",
-    "HO ＿＿＿ OHHO ＿＿＿ OH ＿＿＿ HO ＿＿＿ HNCOCH3HOH2C ＿＿＿ H2NH2CO ＿＿＿ O",
-    "HO ＿＿＿ OH",
-    "HO ＿＿＿ OHH2 N ＿＿＿ HO ＿＿＿ OH"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 0,
-   "fig": "img/q/107090_448_1807_23.webp"
+   "fig": "img/q/107090_448_1807_23.webp",
+   "needfig": true
   },
   {
    "n": 24,

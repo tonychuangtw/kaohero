@@ -412,12 +412,12 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列的 C++語言程式執行後輸出為何？ ＿＿＿ #include <iostream> ＿＿＿ #include <string> ＿＿＿ using namespace std; ＿＿＿ int main() ＿＿＿ {",
+   "q": "下列的 C++ 語言程式執行後輸出為何？\n#include <iostream>\n#include <string>\nusing namespace std;\nint main()\n{\n  int a=0, b=0;\n  string * s1=new string(\"test\");\n  string * s2=new string(\"test\");\n  if (s1==s2) a=a+2;\n  if (*s1==*s2) b=b+2;\n  cout<<a<<\" \"<<b;\n}",
    "o": [
-    "int a=0, b=0;string * s1=new string(\"test\");string * s2=new string(\"test\");00",
-    "02",
-    "20",
-    "22"
+    "0 0",
+    "0 2",
+    "2 0",
+    "2 2"
    ],
    "a": 1,
    "fig": "img/q/103180_436_2213_29.webp"

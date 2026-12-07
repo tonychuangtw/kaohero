@@ -143,15 +143,16 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，主要產物結構為： ＿＿＿ OH 1. NaOH",
+   "q": "下列反應，主要產物結構為：",
    "o": [
-    "2. CO2？",
-    "3. H+, H2O4. Ac2O, NaOH, H2OOH",
-    "OH",
-    "OCH3CO2H"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 1,
-   "fig": "img/q/106090_442_1607_9.webp"
+   "fig": "img/q/106090_442_1607_9.webp",
+   "needfig": true
   },
   {
    "n": 10,
@@ -220,15 +221,16 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為製備耐綸-66（nylon 66）的起始物？O ＿＿＿ O",
+   "q": "下列何者為製備耐綸-66（nylon 66）的起始物？",
    "o": [
-    "HO ＿＿＿ OH ＿＿＿ H2N ＿＿＿ NH2O",
-    "OH ＿＿＿ NH2HO ＿＿＿ H2NOCH3OCN ＿＿＿ NCO",
-    "NH2",
-    "HOOC ＿＿＿ COOH ＿＿＿ H 2N"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 1,
-   "fig": "img/q/106090_442_1607_14.webp"
+   "fig": "img/q/106090_442_1607_14.webp",
+   "needfig": true
   },
   {
    "n": 15,
@@ -284,14 +286,15 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "type": "single",
    "q": "下列何者為甲基橙（methyl orange）的結構式？",
    "o": [
-    "(CH3)2CH ＿＿＿ N ＿＿＿ N ＿＿＿ SO3",
-    "(CH3)2CH ＿＿＿ NH NH ＿＿＿ SO3",
-    "(CH 3)2N ＿＿＿ N N ＿＿＿ SO 3",
-    "(CH3)2N ＿＿＿ NH NH ＿＿＿ SO 3"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 2,
    "exp": "✅ (C) 甲基橙為對－二甲胺基偶氮苯磺酸鹽，結構是 (CH₃)₂N–C₆H₄–N＝N–C₆H₄–SO₃⁻：一端為給電子的二甲胺基 –N(CH₃)₂，中間為偶氮基 –N＝N–，另一端為磺酸基 –SO₃⁻。偶氮基與兩側苯環形成延伸共軛系統，才能在可見光區吸收而顯色並作為酸鹼指示劑。\n❌ (A) 取代基為異丙基 (CH₃)₂CH–，不是二甲胺基，缺少氮上的孤對電子參與共軛，無法形成甲基橙的助色團。\n❌ (B) 既誤為異丙基，連接基又是 –NH–NH–（氫化偶氮／肼基），非 –N＝N–，共軛中斷。\n❌ (D) 二甲胺基雖正確，但連接基為 –NH–NH–，屬甲基橙被還原後的氫化偶氮化合物，已失去偶氮發色團。\n📚 出處：有機化學，偶氮化合物與偶氮染料——甲基橙（methyl orange, sodium p-dimethylaminoazobenzenesulfonate）之結構與發色團。",
-   "fig": "img/q/106090_442_1607_18.webp"
+   "fig": "img/q/106090_442_1607_18.webp",
+   "needfig": true
   },
   {
    "n": 19,

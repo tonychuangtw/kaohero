@@ -19,15 +19,16 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "請選擇最佳的反應條件，以便完成下列分子的合成：C1CH2NH2C12 CuCN ＿＿＿ H2",
+   "q": "請選擇最佳的反應條件，以便完成下列分子的合成：",
    "o": [
-    "FeC13 KCN ＿＿＿ NiHNO3 ＿＿＿ Fe ＿＿＿ C12 ＿＿＿ 1. HNO2, H2SO4 H3O+",
-    "H2SO4 ＿＿＿ HC1 FeC13 ＿＿＿ 2. CuCN, KCNHNO3 ＿＿＿ C12 ＿＿＿ Fe ＿＿＿ 1. HNO2, H2SO4 1. LiAlH4",
-    "H2SO4 FeC13 HC1 ＿＿＿ 2. CuCN, KCN ＿＿＿ 2. H2OC12 ＿＿＿ HNO3 ＿＿＿ Fe",
-    "FeC13 H2SO4 HC1"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 2,
-   "fig": "img/q/109090_457_1807_1.webp"
+   "fig": "img/q/109090_457_1807_1.webp",
+   "needfig": true
   },
   {
    "n": 2,

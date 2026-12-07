@@ -291,13 +291,14 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "type": "single",
    "q": "下列反應的主要產物為何？",
    "o": [
-    "HNO3",
-    "Br2?",
-    "H2SO4",
-    "FeBr3BrNO2"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 1,
-   "fig": "img/q/112200_445_3407_19.webp"
+   "fig": "img/q/112200_445_3407_19.webp",
+   "needfig": true
   },
   {
    "n": 20,

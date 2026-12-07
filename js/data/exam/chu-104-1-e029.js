@@ -193,12 +193,12 @@ window.APP_EXAM_PAPERS['chu-104-1-e029'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下圖為一個 CMOS 邏輯電路，請問輸出 F 為何？VDDA ＿＿＿ BB ＿＿＿ AFA ＿＿＿ AB ＿＿＿ B",
+   "q": "下圖為一個 CMOS 邏輯電路，請問輸出 F 為何？",
    "o": [
-    "F = A B + AB",
-    "F = AB + AB",
-    "F = AB",
-    "F = AB"
+    "F＝ĀB̄＋AB",
+    "F＝ĀB＋AB̄",
+    "F＝AB",
+    "F＝ĀB̄"
    ],
    "a": 1,
    "fig": "img/q/104010_515_0702_13.webp",

@@ -136,15 +136,16 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？O25oCO + ＿＿＿ NH2 ＿＿＿ ？OO ＿＿＿ OHH22NN",
+   "q": "下列反應的主要產物為何？",
    "o": [
-    "N",
-    "O ＿＿＿ OO ＿＿＿ O",
-    "H2 N",
-    "HCCH22CHCCH CH22COCO22HH ＿＿＿ N C ＿＿＿ CH2CH2CO2H"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 3,
-   "fig": "img/q/102090_443_1907_9.webp"
+   "fig": "img/q/102090_443_1907_9.webp",
+   "needfig": true
   },
   {
    "n": 10,
@@ -182,15 +183,16 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？CH3丙酮H Br + NaCNCH2CH3CH 3 ＿＿＿ H",
+   "q": "下列反應的主要產物為何？",
    "o": [
-    "H CN",
-    "H 2NCH 2CH 3 ＿＿＿ H 3CH 2C ＿＿＿ CH 3H ＿＿＿ H",
-    "NCCH3",
-    "NC ＿＿＿ CH3H3CH2C ＿＿＿ CH2CH3"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 2,
-   "fig": "img/q/102090_443_1907_12.webp"
+   "fig": "img/q/102090_443_1907_12.webp",
+   "needfig": true
   },
   {
    "n": 13,

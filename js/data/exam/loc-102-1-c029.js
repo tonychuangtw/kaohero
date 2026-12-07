@@ -66,10 +66,10 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "type": "single",
    "q": "下圖數位邏輯電路，輸出 F 為何？",
    "o": [
-    "F = AB + AB",
-    "F = A B + AB",
-    "F = AB + A B",
-    "F = AB + AB"
+    "F＝AB̄＋ĀB",
+    "F＝ĀB̄＋AB",
+    "F＝(AB)′＋ĀB̄",
+    "F＝(AB)′＋AB"
    ],
    "a": 0,
    "fig": "img/q/102190_515_2114_4.webp",
