@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c023'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "依學者 Bartollas 稱犯罪矯正有三大哲學主流，分別是正義（Justice）、懲罰（Punishment）及矯治 （ Rehabitation ） 模式 。 有 學 者 形 容 ， 犯 罪 矯 正 哲學 與 社 會 思潮 的 關 係就 像 古老 的鐘 錘（Pendulum）。請問這是形容兩者的什麼關係？",
+   "q": "依學者 Bartollas 稱犯罪矯正有三大哲學主流，分別是正義（Justice）、懲罰（Punishment）及矯治（Rehabitation）模式。有學者形容，犯罪矯正哲學與社會思潮的關係就像古老的鐘錘（Pendulum）。請問這是形容兩者的什麼關係？",
    "o": [
     "社會思潮的變動會影響該社會矯正哲學的更替",
     "社會思潮與矯正哲學難以維持一致步調",

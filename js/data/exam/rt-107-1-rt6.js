@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "氣喘急性發作（acute asthma attack），病情惡化，動脈血氣體分析狀況如下表，何者最危急？血氧分析狀況 PaO₂ PaCO₂ pHI normal decreased increased II decreased decreased increased III decreased normal normal",
+   "q": "氣喘急性發作（acute asthma attack），病情惡化，動脈血氣體分析狀況如下表，何者最危急？\n血氧分析狀況｜PaO₂｜PaCO₂｜pH\nI｜normal｜decreased｜increased\nII｜decreased｜decreased｜increased\nIII｜decreased｜normal｜normal",
    "o": [
     "I",
     "II",

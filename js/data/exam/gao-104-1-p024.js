@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p024'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列反應第一步所形成的中間體為何？H OHBH3-THF H2O2, NaOH, H2OCH3 CH3？",
+   "q": "下列反應第一步所形成的中間體為何？",
    "o": [
     "",
     "",
@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p024'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列反應，主要產物分子為：1. Pd/C, H2CN 2. H+3. NaBH4, CH3OH ?",
+   "q": "下列反應，主要產物分子為：",
    "o": [
     "",
     "",

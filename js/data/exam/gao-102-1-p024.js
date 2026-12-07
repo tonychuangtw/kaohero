@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？O發煙HNO3（fuming）S Cl ＿＿＿ ？",
+   "q": "下列反應的主要產物為何？",
    "o": [
     "",
     "",

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tea-105-1-t3006'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下 列 何 種 狀 況 原 本 是 家 庭 管 教 ， 卻 造 成 子 女 行 為 反 效 果 的 「 負 增 強 陷 阱 」(negative reinforcement trap)？",
+   "q": "下列何種狀況原本是家庭管教，卻造成子女行為反效果的「負增強陷阱」(negative reinforcement trap)？",
    "o": [
     "父母因孩子未寫功課而打小孩，孩子學到攻擊而在學校打同學",
     "兩個孩子因為搶奪玩具打架，父母沒收玩具並讓他們面壁思過",

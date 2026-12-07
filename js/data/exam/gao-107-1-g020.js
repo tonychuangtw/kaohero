@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['gao-107-1-g020'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "假 設 A， B 為 同 階 方 陣 ， 則 ① trace( AB) = trace(BA) ② trace( A + B) = trace( A) + trace(B)③ AB = BA ④ A + B = A + B ，下列敘述何者正確？",
+   "q": "假設 A，B 為同階方陣，則 ①trace(AB) = trace(BA) ②trace(A + B) = trace(A) + trace(B) ③|AB| = |BA| ④|A + B| = |A| + |B|，下列敘述何者正確？",
    "o": [
     "①②③④皆成立",
     "僅①②③成立",
