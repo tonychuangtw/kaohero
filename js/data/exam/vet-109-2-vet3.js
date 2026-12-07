@@ -989,7 +989,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet3'] = {
     "呼吸性鹼中毒"
    ],
    "a": 1,
-   "fig": "img/q/109100_314_33_70.webp"
+   "fig": "img/q/109100_314_33_70.webp",
+   "exp": "✅ (B) pH 升高表示鹼血症。PaCO₂ 正常，HCO₃⁻ 升高使血液偏鹼，符合代謝性鹼中毒。\n❌ (A) 代謝性酸中毒時，HCO₃⁻ 因流失或緩衝過多的酸而下降，pH 也隨之降低。\n❌ (C) 呼吸性酸中毒時，肺泡通氣不足使 CO₂ 滯留，PaCO₂ 升高，pH 下降。\n❌ (D) 呼吸性鹼中毒也會使 pH 升高，但起因是過度通氣使 PaCO₂ 下降，與題中的正常值不符。\n📚 出處：《Veterinary Clinical Pathology: An Introduction》第 6 章〈Body Water, Electrolytes, and Acid-Base Balance〉，[代謝性鹼中毒](https://www.saskoer.ca/vet-clinical-pathology-intro/chapter/metabolic-alkalosis/)。"
   },
   {
    "n": 71,
@@ -1017,7 +1018,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet3'] = {
     "下降0.7 mmHg PaCO₂"
    ],
    "a": 3,
-   "fig": "img/q/109100_314_33_72.webp"
+   "fig": "img/q/109100_314_33_72.webp",
+   "exp": "✅ (D) 犬在代謝性酸中毒時會增加肺泡通氣，排出更多 CO₂，使 pH 回升。HCO₃⁻ 每下降 1 mmol/L，預期 PaCO₂ 約下降 1 × 0.7＝0.7 mmHg。\n❌ (A) PaCO₂ 上升代表 CO₂ 滯留，會使 pH 進一步下降，加重酸血症。\n❌ (B) 下降方向正確，但 1.5 mmHg 高於犬在此情況下預期的降幅。\n❌ (C) 0.7 mmHg 的幅度正確，但增加通氣會使 PaCO₂ 下降，選項方向相反。\n📚 出處：《Veterinary Clinical Pathology: An Introduction》第 6 章〈Metabolic Acidosis〉，[呼吸代償](https://www.saskoer.ca/vet-clinical-pathology-intro/chapter/metabolic-acidosis/)。"
   },
   {
    "n": 73,
