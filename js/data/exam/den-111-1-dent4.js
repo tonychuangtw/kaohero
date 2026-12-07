@@ -61,15 +61,13 @@ window.APP_EXAM_PAPERS['den-111-1-dent4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "顎骨傷口的癒合，造骨細胞（osteoblast）扮演重要角色，它可能源自？",
+   "q": "顎骨傷口的癒合，造骨細胞（osteoblast）扮演重要角色，它可能源自？ ①periosteum ②endosteum ③circulating pluripotential mesenchymal cells",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "僅①③",
+    "僅②③",
+    "僅①②",
+    "①②③"
    ],
-   "needfig": true,
-   "fig": "img/q/111020_304_44_4.webp",
    "a": 3,
    "exp": "✅ (D) 顎骨癒合時的造骨細胞可由①骨膜的成骨前驅細胞、②骨內膜的細胞，以及③循環中的多能間葉幹細胞分化而來，三者皆是來源。\n❌ (A) 漏掉骨內膜這個重要來源。\n❌ (B) 骨膜的成骨貢獻最大，不可排除。\n❌ (C) 循環中的間葉幹細胞同樣可分化為造骨細胞。\n📚 出處：口腔顎面外科—骨癒合的細胞來源"
   },

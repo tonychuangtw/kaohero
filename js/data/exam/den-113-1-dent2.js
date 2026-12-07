@@ -76,15 +76,13 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何種金屬中毒（metallic intoxication）的病患，會有唾液過多（excessive salivation）的臨床症狀？ 砷（arsenic） 銀（silver） 汞（mercury） 金（gold）",
+   "q": "下列何種金屬中毒（metallic intoxication）的病患，會有唾液過多（excessive salivation）的臨床症狀？ ①砷（arsenic） ②銀（silver） ③汞（mercury） ④金（gold）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "僅①③",
+    "僅①②③",
+    "僅②④",
+    "①②③④"
    ],
-   "needfig": true,
-   "fig": "img/q/113020_303_22_5.webp",
    "a": 0,
    "exp": "✅ (A) 砷（①）與汞（③）中毒都會刺激唾液腺而出現唾液過多；汞中毒的口腔症狀尤以流涎、金屬味與齒齦炎著稱。\n❌ (B) 銀中毒（銀質沉著症）表現為皮膚黏膜灰藍色沉著，不會流涎。\n❌ (C) 金與銀的中毒都不以唾液過多為特徵。\n❌ (D) 誤把四種金屬全部納入。\n📚 出處：口腔病理學—金屬中毒的口腔表現"
   },
@@ -221,15 +219,13 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "有關於蘭格罕氏細胞組織球增生（Langerhans cell histiocytosis）的敘述，下列何者正確？ 部分患者可發現 BRAF 基因突變 2005 年以後將此疾病再進一步區分為 \"Hand-Schüller-Christian disease\"，以及\"Letter-Siwe disease\"，更有利於疾病的早期診斷與治療 如欲在光學顯微鏡下觀察蘭格罕氏細胞內特殊的柏貝克顆粒（Birbeck granules），可以使用 Grocott-Gomori methenamine 的特殊染色技巧 用免疫組織染色診斷此疾病時，CD-1a 較 S-100 更具專一性A.B.僅C.僅D.僅",
+   "q": "有關於蘭格罕氏細胞組織球增生（Langerhans cell histiocytosis）的敘述，下列何者正確？ ①部分患者可發現 BRAF 基因突變 ②2005 年以後將此疾病再進一步區分為 \"Hand-Schüller-Christian disease\"，以及\"Letter-Siwe disease\"，更有利於疾病的早期診斷與治療 ③如欲在光學顯微鏡下觀察蘭格罕氏細胞內特殊的柏貝克顆粒（Birbeck granules），可以使用 Grocott-Gomori methenamine 的特殊染色技巧 ④用免疫組織染色診斷此疾病時，CD-1a 較 S-100 更具專一性",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "①②③④",
+    "僅①②③",
+    "僅②④",
+    "僅①④"
    ],
-   "needfig": true,
-   "fig": "img/q/113020_303_22_15.webp",
    "a": 3,
    "exp": "✅ (D) ①部分病例確可測得 BRAF V600E 突變；④免疫組織化學染色中 CD1a（與 langerin）對蘭格罕氏細胞的專一性高於 S-100，兩項正確。\n❌ (A) 誤把敘述有誤的②③也納入。\n❌ (B) ②有誤，2005 年後的分類反而是把舊病名整合為 Langerhans cell histiocytosis，不再細分為 Hand-Schüller-Christian 與 Letterer-Siwe。\n❌ (C) ③有誤，柏貝克顆粒須以電子顯微鏡觀察，Grocott-Gomori 染色是用來顯示真菌。\n📚 出處：口腔病理學—蘭格罕氏細胞組織球增生"
   },
@@ -468,15 +464,13 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列石膏混合時建議的水粉比由小到大的排列，下列何者正確？ 模型用石膏（model plaster） 牙科硬石膏（dental stone） 高強度硬石膏（high-strength dental stone）A.B.C.D.",
+   "q": "下列石膏混合時建議的水粉比由小到大的排列，下列何者正確？ ①模型用石膏（model plaster） ②牙科硬石膏（dental stone） ③高強度硬石膏（high-strength dental stone）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "①②③",
+    "②①③",
+    "③②①",
+    "②③①"
    ],
-   "needfig": true,
-   "fig": "img/q/113020_303_22_32.webp",
    "a": 2,
    "exp": "✅ (C) 顆粒愈規則緻密所需水量愈少：高強度硬石膏（③，約 0.22～0.24）＜牙科硬石膏（②，約 0.28～0.30）＜模型用石膏（①，約 0.45～0.50），故由小到大為③②①。\n❌ (A) 模型用石膏的水粉比最高，不應排最前。\n❌ (B) 順序仍把模型用石膏放在中間。\n❌ (D) 把高強度硬石膏排在牙科硬石膏之後。\n📚 出處：牙科材料學—石膏製品的水粉比"
   },
@@ -596,15 +590,13 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "關於流動性複合樹脂（flowable composite）的敘述，下列何者正確？ 可當作溝隙封劑（fissure sealant） 因聚合收縮小常用於窩洞填補底層 因無機填料粒子較大，抗磨耗性高 因填料比例低，所以黏度低A.僅B.僅C.D.僅",
+   "q": "關於流動性複合樹脂（flowable composite）的敘述，下列何者正確？ ①可當作溝隙封劑（fissure sealant） ②因聚合收縮小常用於窩洞填補底層 ③因無機填料粒子較大，抗磨耗性高 ④因填料比例低，所以黏度低",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "僅①④",
+    "僅①②④",
+    "①②③④",
+    "僅②③"
    ],
-   "needfig": true,
-   "fig": "img/q/113020_303_22_41.webp",
    "a": 0,
    "exp": "✅ (A) ①填料少、流動性佳，可作為溝隙封劑；④正因填料比例低而黏度低，兩項正確。\n❌ (B) ②有誤，填料少反而聚合收縮較大。\n❌ (C) 誤把②③也納入。\n❌ (D) ③有誤，流動性樹脂的填料含量低，抗磨耗性反而較差。\n📚 出處：牙科材料學—流動性複合樹脂"
   },
@@ -612,15 +604,13 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是與牙齒有化學鍵結的單體？ MDP（10-methacryloyloxydecyl dihydrogen phosphate） GPDM（glycerol phosphate dimethacrylate） DDCDMA（dimer dicarbamate dimethacrylate） 4-META（4-methacryloyloxyethyl trimetellitic acid）",
+   "q": "下列那些是與牙齒有化學鍵結的單體？ ①MDP（10-methacryloyloxydecyl dihydrogen phosphate） ②GPDM（glycerol phosphate dimethacrylate） ③DDCDMA（dimer dicarbamate dimethacrylate） ④4-META（4-methacryloyloxyethyl trimetellitic acid）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "②③④",
+    "①③④",
+    "①②④",
+    "①②③"
    ],
-   "needfig": true,
-   "fig": "img/q/113020_303_22_42.webp",
    "a": 2,
    "exp": "✅ (C) ①MDP 的磷酸基、②GPDM 的磷酸基與④4-META 的羧酸基，都能與牙本質中的鈣離子形成化學鍵結。\n❌ (A) 誤含不具酸性官能基的③。\n❌ (B) ③DDCDMA 屬交聯用的二甲基丙烯酸酯單體，不與牙齒鍵結。\n❌ (D) 同樣誤含③而漏掉 4-META。\n📚 出處：牙科材料學—牙本質接著單體"
   },
@@ -642,15 +632,13 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "石膏結合（gypsum-bonded）包埋材適用於下列何種金屬鑄造用？ gold 嵌體與牙冠 全口與局部義齒基底 大部分高熔點（850～1100℃）賤金屬合金（base metal alloy） 鈀（palladium）合金與瓷結合金屬（porcelain-fused-to-metal）",
+   "q": "石膏結合（gypsum-bonded）包埋材適用於下列何種金屬鑄造用？ ①gold 嵌體與牙冠 ②全口與局部義齒基底 ③大部分高熔點（850～1100℃）賤金屬合金（base metal alloy） ④鈀（palladium）合金與瓷結合金屬（porcelain-fused-to-metal）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "僅①②",
+    "僅③④",
+    "僅①②③",
+    "①②③④"
    ],
-   "needfig": true,
-   "fig": "img/q/113020_303_22_44.webp",
    "a": 0,
    "exp": "✅ (A) 石膏結合包埋材耐熱僅約 700°C 以下，適用於熔點較低的金合金鑄造，如①金嵌體與牙冠、②全口與局部義齒基底。\n❌ (B) ③④的高熔點賤金屬與烤瓷金屬須用磷酸鹽結合包埋材。\n❌ (C) 誤含高熔點賤金屬合金。\n❌ (D) 把四項全部納入更不合適。\n📚 出處：牙科材料學—包埋材的選用"
   },
@@ -700,15 +688,13 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何種設計較能避免全瓷（all-ceramic）牙橋斷裂？ 採用刀口型邊緣（knife-edge margin） 增加連接體高度（connector height） 牙齦楔隙（gingival embrasure）曲率半徑（radius ofcurvature）減小 增加連接體厚度（connector thickness）A.B.僅C.D.",
+   "q": "下列何種設計較能避免全瓷（all-ceramic）牙橋斷裂？ ①採用刀口型邊緣（knife-edge margin） ②增加連接體高度（connector height） ③牙齦楔隙（gingival embrasure）曲率半徑（radius of curvature）減小 ④增加連接體厚度（connector thickness）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "①③④",
+    "僅②④",
+    "②③④",
+    "①②③"
    ],
-   "needfig": true,
-   "fig": "img/q/113020_303_22_48.webp",
    "a": 1,
    "exp": "✅ (B) 全瓷牙橋的斷裂多起始於連接體，②增加連接體高度與④增加連接體厚度都能顯著提高其抗折強度。\n❌ (A) ①刀口型邊緣使瓷層過薄，反而容易破裂。\n❌ (C) ③縮小牙齦楔隙的曲率半徑會造成應力集中，增加斷裂風險。\n❌ (D) 同時誤含刀口型邊緣與縮小曲率半徑兩項不利設計。\n📚 出處：贗復學—全瓷牙橋的設計"
   },
@@ -898,15 +884,13 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何類細菌是口腔牙菌斑的先驅菌（pioneer dwellers）？",
+   "q": "下列何類細菌是口腔牙菌斑的先驅菌（pioneer dwellers）？ ①Streptococci ②Prevotella ③Actinomyces ④Porphyromonas",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "①②",
+    "①③",
+    "②③",
+    "②④"
    ],
-   "needfig": true,
-   "fig": "img/q/113020_303_22_62.webp",
    "a": 1,
    "exp": "✅ (B) 牙菌斑形成初期附著於獲得性薄膜的先驅菌以①鏈球菌（如 S. sanguinis、S. oralis）與③放線菌為主。\n❌ (A) ②Prevotella 屬厭氧的後期定殖菌。\n❌ (C) 誤含後期定殖的 Prevotella。\n❌ (D) ④Porphyromonas 是牙周病相關的晚期定殖菌。\n📚 出處：口腔微生物學—牙菌斑的形成"
   },

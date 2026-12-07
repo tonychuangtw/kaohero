@@ -14,9 +14,9 @@ for (const pid in by) {
   const P = JSON.parse(src.slice(i, j + 1));
   for (const x of by[pid]) {
     const q = P.qs.find(q => q.n === x.n);
-    if (!q || !q.needfig) continue;
+    if (!q || !(q.needfig || x.how === 'circ')) continue;
     q.q = x.q; q.o = x.o; delete q.needfig;
-    if (x.keep) kept++; else delete q.fig;
+    if (x.keep || x.how === 'circ') kept++; else delete q.fig;
     if (!q.exp) (todo[pid] = todo[pid] || []).push(x.n);
     n++;
   }

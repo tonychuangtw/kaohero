@@ -244,15 +244,13 @@ window.APP_EXAM_PAPERS['pha-113-1-ph1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列那些降血壓藥物可用於治療妊娠性高血壓？",
+   "q": "下列那些降血壓藥物可用於治療妊娠性高血壓？ ①hydralazine ②methyldopa ③amlodipine ④aliskiren ⑤propranolol ⑥losartan",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "①②③",
+    "②⑤⑥",
+    "②③④",
+    "①④⑤"
    ],
-   "needfig": true,
-   "fig": "img/q/113020_305_11_17.webp",
    "a": 0,
    "exp": "✅ (A) ①hydralazine、②methyldopa 與③amlodipine（或 nifedipine）都是妊娠期可用的降壓藥，安全性資料充分。\n❌ (B) ⑤propranolol 雖非絕對禁忌但可能造成胎兒生長遲滯，⑥losartan 屬 ARB 為妊娠禁忌。\n❌ (C) ④aliskiren 作用於腎素系統，妊娠禁用。\n❌ (D) 同樣誤含 aliskiren 與 propranolol。\n📚 出處：妊娠高血壓的用藥選擇"
   },

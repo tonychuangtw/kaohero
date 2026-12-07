@@ -411,17 +411,15 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "寄生蟲感染人體所造成之症狀，下列敘述何者正確？ 犬蛔蟲（Toxocara canis）可造成眼部幼蟲移行症（ocular larva migrans） 班氏絲蟲（Wuchereria bancrofti）的慢性感染可造成下肢象皮病 （elephantiasis） 免疫低下之病患受到鞭蟲（Trichuris trichiura）感染必造成死亡 蛔蟲（Ascaris lumbricoides）感染可能出現異位寄生（ectopic parasitism）",
+   "q": "寄生蟲感染人體所造成之症狀，下列敘述何者正確？ ①犬蛔蟲（Toxocara canis）可造成眼部幼蟲移行症（ocular larva migrans） ②班氏絲蟲（Wuchereria bancrofti）的慢性感染可造成下肢象皮病（elephantiasis） ③免疫低下之病患受到鞭蟲（Trichuris trichiura）感染必造成死亡 ④蛔蟲（Ascaris lumbricoides）感染可能出現異位寄生（ectopic parasitism）",
    "o": [
-    "僅",
-    "僅",
-    "僅",
-    ""
+    "僅①③",
+    "僅②④",
+    "僅①②④",
+    "①②③④"
    ],
    "a": 2,
-   "exp": "✅ (C) 只有「犬蛔蟲造成眼部幼蟲移行症、班氏絲蟲慢性感染造成下肢象皮病、蛔蟲可能異位寄生」三項正確：犬蛔蟲幼蟲在人體無法成熟而四處移行，侵入眼球即為眼部幼蟲移行症；班氏絲蟲成蟲阻塞淋巴管造成慢性淋巴水腫與象皮病；蛔蟲成蟲有鑽孔習性，可移行至膽道、胰管甚至闌尾造成異位寄生。\n❌ (A) 此組合遺漏了上述三項中的部分正確敘述。\n❌ (B) 同樣未能完整涵蓋三項正確敘述。\n❌ (D) 把「免疫低下病患受鞭蟲感染必造成死亡」也算進去：鞭蟲感染多為輕症，重度感染可致貧血與脫肛，但絕非「必」死，用語過於絕對即為錯誤。\n📚 出處：CDC《DPDx – Laboratory Identification of Parasites of Public Health Concern》；Markell & Voge《Medical Parasitology》第 9 版。",
-   "needfig": true,
-   "fig": "img/q/113020_22_29.webp"
+   "exp": "✅ (C) 只有「犬蛔蟲造成眼部幼蟲移行症、班氏絲蟲慢性感染造成下肢象皮病、蛔蟲可能異位寄生」三項正確：犬蛔蟲幼蟲在人體無法成熟而四處移行，侵入眼球即為眼部幼蟲移行症；班氏絲蟲成蟲阻塞淋巴管造成慢性淋巴水腫與象皮病；蛔蟲成蟲有鑽孔習性，可移行至膽道、胰管甚至闌尾造成異位寄生。\n❌ (A) 此組合遺漏了上述三項中的部分正確敘述。\n❌ (B) 同樣未能完整涵蓋三項正確敘述。\n❌ (D) 把「免疫低下病患受鞭蟲感染必造成死亡」也算進去：鞭蟲感染多為輕症，重度感染可致貧血與脫肛，但絕非「必」死，用語過於絕對即為錯誤。\n📚 出處：CDC《DPDx – Laboratory Identification of Parasites of Public Health Concern》；Markell & Voge《Medical Parasitology》第 9 版。"
   },
   {
    "n": 30,
@@ -455,17 +453,15 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "水生植物可當何種寄生蟲之中間宿主？ 牛羊肝吸蟲（Fasciola hepatica） 薑片蟲（Fasciolopsis buski） 中華肝吸蟲（Clonorchis sinensis） 槍狀肝吸蟲（Dicrocoelium dendriticum）",
+   "q": "水生植物可當何種寄生蟲之中間宿主？ ①牛羊肝吸蟲（Fasciola hepatica） ②薑片蟲（Fasciolopsis buski） ③中華肝吸蟲（Clonorchis sinensis） ④槍狀肝吸蟲（Dicrocoelium dendriticum）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "①②",
+    "③④",
+    "①③",
+    "②④"
    ],
    "a": 0,
-   "exp": "✅ (A) 僅牛羊肝吸蟲與薑片蟲：兩者的囊蚴都附著在水生植物上——牛羊肝吸蟲附於水芹等水生植物，薑片蟲附於菱角、荸薺等水生作物，人生食後即受感染。\n❌ (B) 此組合把不以水生植物為媒介的蟲種算了進來。\n❌ (C) 中華肝吸蟲的囊蚴寄生在淡水魚肌肉內，第二中間宿主是魚不是植物。\n❌ (D) 槍狀肝吸蟲的第二中間宿主是螞蟻，人因誤食含囊蚴的螞蟻而感染。\n📚 出處：Markell & Voge《Medical Parasitology》第 9 版，吸蟲（食源性吸蟲）章。",
-   "needfig": true,
-   "fig": "img/q/113020_22_32.webp"
+   "exp": "✅ (A) 僅牛羊肝吸蟲與薑片蟲：兩者的囊蚴都附著在水生植物上——牛羊肝吸蟲附於水芹等水生植物，薑片蟲附於菱角、荸薺等水生作物，人生食後即受感染。\n❌ (B) 此組合把不以水生植物為媒介的蟲種算了進來。\n❌ (C) 中華肝吸蟲的囊蚴寄生在淡水魚肌肉內，第二中間宿主是魚不是植物。\n❌ (D) 槍狀肝吸蟲的第二中間宿主是螞蟻，人因誤食含囊蚴的螞蟻而感染。\n📚 出處：Markell & Voge《Medical Parasitology》第 9 版，吸蟲（食源性吸蟲）章。"
   },
   {
    "n": 33,
