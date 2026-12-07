@@ -197,7 +197,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？OsO4 NaHSO3?",
+   "q": "下列反應的主要產物為何？",
    "o": [
     "",
     "",
@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？ONaBH4CO2H ?",
+   "q": "下列反應的主要產物為何？",
    "o": [
     "",
     "",
@@ -304,7 +304,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？BH3 H₂O₂?",
+   "q": "下列反應的主要產物為何？",
    "o": [
     "",
     "",
@@ -334,7 +334,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？ONaOCH 3?",
+   "q": "下列反應的主要產物為何？",
    "o": [
     "",
     "",

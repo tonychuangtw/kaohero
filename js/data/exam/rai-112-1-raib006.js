@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raib006'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下圖的循序電路包含二個 D flip flops A 與 B 及一個輸入訊號 X。其行為以狀態轉換圖（state transition diagram）表示，何者正確？（狀態以\"AB\"表示之。例如：狀態 01 代表 A=0,B=1）A. B.C. D.",
+   "q": "下圖的循序電路包含二個 D flip flops A 與 B 及一個輸入訊號 X。其行為以狀態轉換圖（state transition diagram）表示，何者正確？（狀態以\"AB\"表示之。例如：狀態 01 代表 A=0,B=1）",
    "o": [
     "",
     "",

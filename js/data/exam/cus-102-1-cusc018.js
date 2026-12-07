@@ -32,7 +32,7 @@ window.APP_EXAM_PAPERS['cus-102-1-cusc018'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列海圖符號（Chart Symbols）中，何者為「孤岩附記深度」的標示？A. Rk B. C. Obstr D. Wk",
+   "q": "下列海圖符號（Chart Symbols）中，何者為「孤岩附記深度」的標示？",
    "o": [
     "",
     "",

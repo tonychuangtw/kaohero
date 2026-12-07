@@ -294,7 +294,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "何者為下列反應的主產物？P2S5加熱O OA.CH3CH2CH2CH2CH2CH3 B.S SC. D.SH SH S",
+   "q": "何者為下列反應的主產物？",
    "o": [
     "",
     "",
@@ -324,7 +324,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "D-葡萄糖在自然界中含量甚豐，下列何者為其正確結構？CHO ＿＿＿ CHOCHO ＿＿＿ CHOH ＿＿＿ OH ＿＿＿ HO ＿＿＿ HH OH ＿＿＿ HO HHO ＿＿＿ H ＿＿＿ H ＿＿＿ OHA. ＿＿＿ B. ＿＿＿ C. HO H ＿＿＿ D. H OHH ＿＿＿ OH ＿＿＿ HO ＿＿＿ HH OH ＿＿＿ HO HH ＿＿＿ OH ＿＿＿ HO ＿＿＿ HCH2OH ＿＿＿ CH2OHCH2OH ＿＿＿ CH2OH",
+   "q": "D-葡萄糖在自然界中含量甚豐，下列何者為其正確結構？",
    "o": [
     "",
     "",

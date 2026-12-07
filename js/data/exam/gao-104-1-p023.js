@@ -163,7 +163,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p023'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "設有 2 個 3 位元的輸入變數(x2x1x0)2 與(y2y1y0)2，試問在 3x3 無號數乘法器（3x3 unsigned multiplier）中，下列何者是部分積（partial products）正確的圖示表示？A. x2",
+   "q": "設有 2 個 3 位元的輸入變數(x2x1x0)2 與(y2y1y0)2，試問在 3x3 無號數乘法器（3x3 unsigned multiplier）中，下列何者是部分積（partial products）正確的圖示表示？",
    "o": [
     "",
     "",

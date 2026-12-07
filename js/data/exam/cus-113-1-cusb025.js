@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb025'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "若執行下列 C 語言程式，所建立的二元樹為下列何者？ #include<stdio.h> #include<stdlib.h> struct node {",
+   "q": "若執行下列 C 語言程式，所建立的二元樹為下列何者？",
    "o": [
     "",
     "",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "何者是下列反應的主要產物？過量HBr加熱 ＿＿＿ ？OCH3CH2OCH2CH3 ＿＿＿ CH3CH2CH2CH2OH 和 CH3CH2CH2CH2Br BrCH2CH2CH2CH2OH 和 BrCH2CH2CH2CH2Br ＿＿＿ Br",
+   "q": "何者是下列反應的主要產物？",
    "o": [
     "",
     "",
@@ -55,7 +55,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
     ""
    ],
    "needfig": true,
-   "fig": "img/q/103080_446_1807_3.webp",
+   "fig": "img/q/103080_446_1807_3b.webp",
    "a": 2,
    "exp": "✅ (C) 四氫呋喃在過量溴化氫下先開環得 4-溴丁醇，該醇再與溴化氫作用生成 1,4-二溴丁烷。\n❌ (A) 產物並非對稱的乙醚。\n❌ (B) 開環後的碳鏈末端必帶溴。\n❌ (D) 產物為直鏈而非支鏈溴化物。\n📚 出處：有機化學－環醚的酸性開環。"
   },

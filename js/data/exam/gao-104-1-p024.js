@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p024'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的產物為何？(其中 O* 代表 18O) OH2 O* + NaOHOO O",
+   "q": "下列反應的產物為何？（其中 O* 代表 ¹⁸O）",
    "o": [
     "",
     "",

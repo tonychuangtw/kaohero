@@ -795,7 +795,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是選擇全瓷修復體系統（all-ceramic system）的主要考量？①抗破裂性 ②美觀 ③磨耗性A.僅",
+   "q": "下列何者是選擇全瓷修復體系統（all-ceramic system）的主要考量？①抗破裂性 ②美觀 ③磨耗性",
    "o": [
     "",
     "",

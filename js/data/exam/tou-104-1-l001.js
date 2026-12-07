@@ -420,7 +420,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l001'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "依據飛機座位表，如附圖，某位兒童想坐靠窗的座位，可選擇下列何項座位？AUTH- 710 – TPE 1 – BKK 2 - LHRNO SMOKING-TPEBKKA C ＿＿＿ D ＿＿＿ E ＿＿＿ F ＿＿＿ G ＿＿＿ H ＿＿＿ K20E ＿＿＿ * * ＿＿＿ ‧ ＿＿＿ ‧ E2021 ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ 2122 ＿＿＿ * * ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ 2223 ＿＿＿ / ＿＿＿ / ＿＿＿ * ＿＿＿ * ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ 23W24 ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ 24WW25 ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ ‧ ＿＿＿ * ＿＿＿ * ＿＿＿ ‧ ＿＿＿ ‧ 25WAVAIL NO SMK: * BLOCK: / ＿＿＿ LEAST PREF: U BULKHEAD: BHDAVAIL SMKING: - PREMIUM: Q ＿＿＿ UPPER DECK: J EXIT ROW: ESEAT TAKEN: ‧ ＿＿＿ WING:W ＿＿＿ LAVATORY: LAV GALLEY: GALBASSINET: B LEGROOM: L ＿＿＿ UMNR: M REARFACE: @20A ＿＿＿ 21A ＿＿＿ 22A ＿＿＿ 23A",
+   "q": "依據飛機座位表，如附圖，某位兒童想坐靠窗的座位，可選擇下列何項座位？",
    "o": [
     "",
     "",

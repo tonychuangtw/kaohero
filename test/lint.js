@@ -10,6 +10,7 @@ const { fixPaper } = require('../tools/textfix.js');
 const { fixQ } = require('../tools/chemfix.js');
 const hedge = require('../tools/exp-hedge.js');
 const RULES = [
+  ['圖片題題幹黏殘字', q => !!q.needfig && /[？：][^？：]*(?:[A-D]\.|＿＿＿|\?$)[^？：]*$/.test(q.q), '選項是圖的題，題幹「？」後面黏著圖上的字或 A. B. C. D. → 切到問號，用 tools/set-img2t.js 的 ^'],
   ['角度符號變菱形', q => /◊/.test(q.q + q.o.join('')), '「◊」是轉檔壞掉的「∠」→ 對原卷換回來'],
   ['根號不見', q => /\d [23] ?(sin|cos|∠|安培|伏特)/.test(q.q + '\n' + q.o.join('\n')), '「100 2 sin」原卷是 100√2 sin → 看原卷補 √'],
   ['化學式沒下標', q => !!fixQ(q), 'CO2、PaO2、Ca2+ 這類沒有上下標 → node tools/chemfix.js --write <pid>'],

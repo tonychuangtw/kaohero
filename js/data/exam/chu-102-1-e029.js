@@ -489,14 +489,15 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "type": "single",
    "q": "參考圖中增強型 MOSFET 的偏壓電路，選擇正確的工作特性圖：",
    "o": [
-    "RDR1DIG=0A",
-    "VGG+ VGS - S",
-    "R2RSVG",
-    "ID"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 3,
    "fig": "img/q/102010_514_0701_33.webp",
-   "exp": "✅ (D) 圖中為分壓偏壓加源極電阻 RS，且 IG = 0，故 VG = VGS + ID·RS，整理得偏壓線 ID = (VG − VGS)/RS：橫軸截距在 VGS = VG、縱軸截距在 ID = VG/RS。增強型 MOSFET 的轉移曲線要從 VGS(Th) 才開始上升（VGS < VGS(Th) 時 ID = 0）。同時具備這兩個特徵的只有 (D)。\n❌ (A) 縱軸出現 IDSS、橫軸出現 VP，且偏壓線是垂直於 VGS = VGG 的直線，這是空乏型（JFET）固定偏壓，不是增強型。\n❌ (B) 同樣標示 IDSS 與 VP，曲線在 VGS 為負時就有電流，屬空乏型元件的自給偏壓，增強型沒有 IDSS。\n❌ (C) 偏壓線截距為 VDD/RD 與 VDD，那是汲極回授偏壓（閘極經電阻接汲極）的畫法，與本圖的分壓加 RS 結構不符。\n📚 出處：電子學．場效電晶體偏壓．增強型 MOSFET 分壓偏壓之負載線與 Q 點作圖"
+   "exp": "✅ (D) 圖中為分壓偏壓加源極電阻 RS，且 IG = 0，故 VG = VGS + ID·RS，整理得偏壓線 ID = (VG − VGS)/RS：橫軸截距在 VGS = VG、縱軸截距在 ID = VG/RS。增強型 MOSFET 的轉移曲線要從 VGS(Th) 才開始上升（VGS < VGS(Th) 時 ID = 0）。同時具備這兩個特徵的只有 (D)。\n❌ (A) 縱軸出現 IDSS、橫軸出現 VP，且偏壓線是垂直於 VGS = VGG 的直線，這是空乏型（JFET）固定偏壓，不是增強型。\n❌ (B) 同樣標示 IDSS 與 VP，曲線在 VGS 為負時就有電流，屬空乏型元件的自給偏壓，增強型沒有 IDSS。\n❌ (C) 偏壓線截距為 VDD/RD 與 VDD，那是汲極回授偏壓（閘極經電阻接汲極）的畫法，與本圖的分壓加 RS 結構不符。\n📚 出處：電子學．場效電晶體偏壓．增強型 MOSFET 分壓偏壓之負載線與 Q 點作圖",
+   "needfig": true
   },
   {
    "n": 34,

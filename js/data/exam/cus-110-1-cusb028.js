@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusb028'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？AlCl₃",
+   "q": "下列反應的主要產物為何？",
    "o": [
     "",
     "",
