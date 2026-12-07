@@ -180,7 +180,8 @@ window.APP_EXAM_PAPERS['mid-113-2-mid3'] = {
     "代謝性鹼中毒"
    ],
    "a": 0,
-   "fig": "img/q/113090_310_33_12.webp"
+   "fig": "img/q/113090_310_33_12.webp",
+   "exp": "✅ (A) pH 7.30 低於 7.35，表示酸血症。PaCO₂ 57 mmHg 高於正常上限 45 mmHg，顯示二氧化碳滯留，使血液酸化，符合呼吸性酸中毒。\n❌ (B) 呼吸性鹼中毒時，通氣過度使 PaCO₂ 下降，與本題方向相反。\n❌ (C) 代謝性酸中毒的主要變化是 HCO₃⁻ 下降。本題數值 24 在正常範圍，濃度單位應為 mmol/L。\n❌ (D) 代謝性鹼中毒時，HCO₃⁻ 原發性升高，使 pH 上升，與本題不符。\n📚 出處：[《默克診療手冊》專業版〈酸鹼調節〉](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation)"
   },
   {
    "n": 13,
@@ -249,7 +250,8 @@ window.APP_EXAM_PAPERS['mid-113-2-mid3'] = {
     "②④"
    ],
    "a": 2,
-   "fig": "img/q/113090_310_33_17.webp"
+   "fig": "img/q/113090_310_33_17.webp",
+   "exp": "✅ (C) ②③正確。成人胸外按壓深度為 5～6 公分。兩手掌根交疊、十指互扣，雙臂伸直，讓肩膀位於雙手正上方，以便垂直下壓。\n❌ (A) ③正確，但①位置偏左。掌根應放在胸部中央的胸骨下半部。\n❌ (B) ①、④皆錯。按壓點在胸骨上，速率應為每分鐘 100～120 次。\n❌ (D) ②深度正確，但④的速率下限過低，每分鐘 60 次僅相當於每秒按壓一次。\n📚 出處：[美國心臟協會《2025 年心肺復甦術與緊急心血管照護指引》第 7 部分〈成人基本救命術〉](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support)"
   },
   {
    "n": 18,
