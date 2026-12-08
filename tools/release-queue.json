@@ -2,662 +2,6 @@
  "_說明": "每日小更新的待上架區（2026-11-05）。queue 依序每天放一組：build-index 不列 queue 裡的卷；daily-release.sh 確認那組詳解寫完就移到 done 並上架。新考試備好後把各年度依序加進 queue。",
  "queue": [
   {
-   "name": "108 年消防設備師、消防設備士",
-   "pids": [
-    "fir-108-1-f001",
-    "fir-108-1-h001",
-    "fir-108-1-h002",
-    "fir-108-1-h003",
-    "fir-108-1-h004"
-   ]
-  },
-  {
-   "name": "107 年消防設備師、消防設備士",
-   "pids": [
-    "fir-107-1-f001",
-    "fir-107-1-h001",
-    "fir-107-1-h002",
-    "fir-107-1-h003",
-    "fir-107-1-h004"
-   ]
-  },
-  {
-   "name": "106 年消防設備師、消防設備士",
-   "pids": [
-    "fir-106-1-f001",
-    "fir-106-1-h001",
-    "fir-106-1-h002",
-    "fir-106-1-h003",
-    "fir-106-1-h004"
-   ]
-  },
-  {
-   "name": "105 年消防設備師、消防設備士",
-   "pids": [
-    "fir-105-1-f001",
-    "fir-105-1-h001",
-    "fir-105-1-h002",
-    "fir-105-1-h003",
-    "fir-105-1-h004"
-   ]
-  },
-  {
-   "name": "104 年消防設備師、消防設備士",
-   "pids": [
-    "fir-104-1-f001",
-    "fir-104-1-h001",
-    "fir-104-1-h002",
-    "fir-104-1-h003",
-    "fir-104-1-h004"
-   ]
-  },
-  {
-   "name": "103 年消防設備師、消防設備士",
-   "pids": [
-    "fir-103-1-f001",
-    "fir-103-1-h001",
-    "fir-103-1-h002",
-    "fir-103-1-h003",
-    "fir-103-1-h004"
-   ]
-  },
-  {
-   "name": "102 年消防設備師、消防設備士",
-   "pids": [
-    "fir-102-1-f001",
-    "fir-102-1-h001",
-    "fir-102-1-h002",
-    "fir-102-1-h003",
-    "fir-102-1-h004"
-   ]
-  },
-  {
-   "name": "112 年鐵路特考",
-   "pids": [
-    "rai-112-1-raia004",
-    "rai-112-1-raia005",
-    "rai-112-1-raia006",
-    "rai-112-1-raia007",
-    "rai-112-1-raia011",
-    "rai-112-1-raia012",
-    "rai-112-1-raib002",
-    "rai-112-1-raib003",
-    "rai-112-1-raib005",
-    "rai-112-1-raib006",
-    "rai-112-1-raic002",
-    "rai-112-1-raic003",
-    "rai-112-1-raic004",
-    "rai-112-1-raic007",
-    "rai-112-1-raic009",
-    "rai-112-1-raic011",
-    "rai-112-1-raic012",
-    "rai-112-1-raic014",
-    "rai-112-1-raic015",
-    "rai-112-1-raic016",
-    "rai-112-1-raic017",
-    "rai-112-1-raic018",
-    "rai-112-1-raic019",
-    "rai-112-1-raic020",
-    "rai-112-1-raic021",
-    "rai-112-1-raic022",
-    "rai-112-1-raic023"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "111 年鐵路特考",
-   "pids": [
-    "rai-111-1-raia004",
-    "rai-111-1-raia005",
-    "rai-111-1-raia006",
-    "rai-111-1-raia007",
-    "rai-111-1-raia011",
-    "rai-111-1-raia012",
-    "rai-111-1-raib002",
-    "rai-111-1-raib005",
-    "rai-111-1-raib006",
-    "rai-111-1-raic002",
-    "rai-111-1-raic003",
-    "rai-111-1-raic004",
-    "rai-111-1-raic007",
-    "rai-111-1-raic009",
-    "rai-111-1-raic011",
-    "rai-111-1-raic012",
-    "rai-111-1-raic014",
-    "rai-111-1-raic015",
-    "rai-111-1-raic016",
-    "rai-111-1-raic017",
-    "rai-111-1-raic018",
-    "rai-111-1-raic019",
-    "rai-111-1-raic020",
-    "rai-111-1-raic021",
-    "rai-111-1-raic022",
-    "rai-111-1-raic023"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "110 年鐵路特考",
-   "pids": [
-    "rai-110-1-raia002",
-    "rai-110-1-raia004",
-    "rai-110-1-raia005",
-    "rai-110-1-raia006",
-    "rai-110-1-raia007",
-    "rai-110-1-raia009",
-    "rai-110-1-raia011",
-    "rai-110-1-raia012",
-    "rai-110-1-raib002",
-    "rai-110-1-raib003",
-    "rai-110-1-raib005",
-    "rai-110-1-raib006",
-    "rai-110-1-raic002",
-    "rai-110-1-raic003",
-    "rai-110-1-raic004",
-    "rai-110-1-raic007",
-    "rai-110-1-raic009",
-    "rai-110-1-raic011",
-    "rai-110-1-raic012",
-    "rai-110-1-raic014",
-    "rai-110-1-raic015",
-    "rai-110-1-raic016",
-    "rai-110-1-raic017",
-    "rai-110-1-raic018",
-    "rai-110-1-raic019",
-    "rai-110-1-raic020",
-    "rai-110-1-raic021",
-    "rai-110-1-raic022",
-    "rai-110-1-raic023"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "109 年鐵路特考",
-   "pids": [
-    "rai-109-1-raia002",
-    "rai-109-1-raia004",
-    "rai-109-1-raia005",
-    "rai-109-1-raia006",
-    "rai-109-1-raia007",
-    "rai-109-1-raia011",
-    "rai-109-1-raia012",
-    "rai-109-1-raib002",
-    "rai-109-1-raib003",
-    "rai-109-1-raib005",
-    "rai-109-1-raib006",
-    "rai-109-1-raic002",
-    "rai-109-1-raic003",
-    "rai-109-1-raic004",
-    "rai-109-1-raic007",
-    "rai-109-1-raic009",
-    "rai-109-1-raic011",
-    "rai-109-1-raic012",
-    "rai-109-1-raic014",
-    "rai-109-1-raic015",
-    "rai-109-1-raic016",
-    "rai-109-1-raic017",
-    "rai-109-1-raic018",
-    "rai-109-1-raic019",
-    "rai-109-1-raic020",
-    "rai-109-1-raic021",
-    "rai-109-1-raic022",
-    "rai-109-1-raic023"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "108 年鐵路特考",
-   "pids": [
-    "rai-108-1-raia004",
-    "rai-108-1-raia005",
-    "rai-108-1-raia006",
-    "rai-108-1-raia007",
-    "rai-108-1-raia009",
-    "rai-108-1-raia011",
-    "rai-108-1-raia012",
-    "rai-108-1-raib002",
-    "rai-108-1-raib005",
-    "rai-108-1-raib006",
-    "rai-108-1-raic002",
-    "rai-108-1-raic003",
-    "rai-108-1-raic004",
-    "rai-108-1-raic007",
-    "rai-108-1-raic009",
-    "rai-108-1-raic011",
-    "rai-108-1-raic012",
-    "rai-108-1-raic014",
-    "rai-108-1-raic015",
-    "rai-108-1-raic016",
-    "rai-108-1-raic017",
-    "rai-108-1-raic018",
-    "rai-108-1-raic021",
-    "rai-108-1-raic022",
-    "rai-108-1-raic023"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "107 年鐵路特考",
-   "pids": [
-    "rai-107-1-raia002",
-    "rai-107-1-raia004",
-    "rai-107-1-raia005",
-    "rai-107-1-raia006",
-    "rai-107-1-raia007",
-    "rai-107-1-raia009",
-    "rai-107-1-raia011",
-    "rai-107-1-raia012",
-    "rai-107-1-raib002",
-    "rai-107-1-raib003",
-    "rai-107-1-raib005",
-    "rai-107-1-raib006",
-    "rai-107-1-raib008",
-    "rai-107-1-raic002",
-    "rai-107-1-raic003",
-    "rai-107-1-raic004",
-    "rai-107-1-raic007",
-    "rai-107-1-raic009",
-    "rai-107-1-raic011",
-    "rai-107-1-raic012",
-    "rai-107-1-raic014",
-    "rai-107-1-raic015",
-    "rai-107-1-raic016",
-    "rai-107-1-raic017",
-    "rai-107-1-raic018",
-    "rai-107-1-raic019",
-    "rai-107-1-raic020",
-    "rai-107-1-raic021",
-    "rai-107-1-raic022",
-    "rai-107-1-raic023"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "106 年鐵路特考",
-   "pids": [
-    "rai-106-1-raia002",
-    "rai-106-1-raia004",
-    "rai-106-1-raia005",
-    "rai-106-1-raia006",
-    "rai-106-1-raia007",
-    "rai-106-1-raia009",
-    "rai-106-1-raib002",
-    "rai-106-1-raib003",
-    "rai-106-1-raib005",
-    "rai-106-1-raib006",
-    "rai-106-1-raib008",
-    "rai-106-1-raic002",
-    "rai-106-1-raic003",
-    "rai-106-1-raic004",
-    "rai-106-1-raic006",
-    "rai-106-1-raic007",
-    "rai-106-1-raic009",
-    "rai-106-1-raic011",
-    "rai-106-1-raic012",
-    "rai-106-1-raic014",
-    "rai-106-1-raic015",
-    "rai-106-1-raic016",
-    "rai-106-1-raic017",
-    "rai-106-1-raic018",
-    "rai-106-1-raic019",
-    "rai-106-1-raic020",
-    "rai-106-1-raic021",
-    "rai-106-1-raic022",
-    "rai-106-1-raic023"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "105 年鐵路特考",
-   "pids": [
-    "rai-105-1-raia004",
-    "rai-105-1-raia005",
-    "rai-105-1-raia006",
-    "rai-105-1-raia007",
-    "rai-105-1-raia008",
-    "rai-105-1-raia009",
-    "rai-105-1-raib001",
-    "rai-105-1-raib002",
-    "rai-105-1-raib003",
-    "rai-105-1-raib005",
-    "rai-105-1-raib006",
-    "rai-105-1-raic002",
-    "rai-105-1-raic003",
-    "rai-105-1-raic004",
-    "rai-105-1-raic006",
-    "rai-105-1-raic007",
-    "rai-105-1-raic008",
-    "rai-105-1-raic009",
-    "rai-105-1-raic010",
-    "rai-105-1-raic011",
-    "rai-105-1-raic012",
-    "rai-105-1-raic013",
-    "rai-105-1-raic014",
-    "rai-105-1-raic015",
-    "rai-105-1-raic016",
-    "rai-105-1-raic017",
-    "rai-105-1-raic018",
-    "rai-105-1-raic019",
-    "rai-105-1-raic020"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "104 年鐵路特考",
-   "pids": [
-    "rai-104-1-raia002",
-    "rai-104-1-raia004",
-    "rai-104-1-raia005",
-    "rai-104-1-raia006",
-    "rai-104-1-raia007",
-    "rai-104-1-raia008",
-    "rai-104-1-raia009",
-    "rai-104-1-raia010",
-    "rai-104-1-raib002",
-    "rai-104-1-raib003",
-    "rai-104-1-raib005",
-    "rai-104-1-raib006",
-    "rai-104-1-raic002",
-    "rai-104-1-raic003",
-    "rai-104-1-raic004",
-    "rai-104-1-raic006",
-    "rai-104-1-raic007",
-    "rai-104-1-raic008",
-    "rai-104-1-raic009",
-    "rai-104-1-raic010",
-    "rai-104-1-raic011",
-    "rai-104-1-raic012",
-    "rai-104-1-raic014",
-    "rai-104-1-raic015",
-    "rai-104-1-raic016",
-    "rai-104-1-raic017",
-    "rai-104-1-raic018",
-    "rai-104-1-raic019",
-    "rai-104-1-raic020"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "103 年鐵路特考",
-   "pids": [
-    "rai-103-1-raia004",
-    "rai-103-1-raia005",
-    "rai-103-1-raia006",
-    "rai-103-1-raia007",
-    "rai-103-1-raia008",
-    "rai-103-1-raia009",
-    "rai-103-1-raia010",
-    "rai-103-1-raib002",
-    "rai-103-1-raib003",
-    "rai-103-1-raib005",
-    "rai-103-1-raib006",
-    "rai-103-1-raib007",
-    "rai-103-1-raic003",
-    "rai-103-1-raic004",
-    "rai-103-1-raic006",
-    "rai-103-1-raic007",
-    "rai-103-1-raic008",
-    "rai-103-1-raic009",
-    "rai-103-1-raic010",
-    "rai-103-1-raic011",
-    "rai-103-1-raic012",
-    "rai-103-1-raic013",
-    "rai-103-1-raic014",
-    "rai-103-1-raic015",
-    "rai-103-1-raic016",
-    "rai-103-1-raic017",
-    "rai-103-1-raic018"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "102 年鐵路特考",
-   "pids": [
-    "rai-102-1-raia002",
-    "rai-102-1-raia004",
-    "rai-102-1-raia005",
-    "rai-102-1-raia006",
-    "rai-102-1-raia007",
-    "rai-102-1-raia008",
-    "rai-102-1-raia009",
-    "rai-102-1-raib002",
-    "rai-102-1-raib003",
-    "rai-102-1-raib004",
-    "rai-102-1-raib005",
-    "rai-102-1-raib006",
-    "rai-102-1-raic001",
-    "rai-102-1-raic002",
-    "rai-102-1-raic003",
-    "rai-102-1-raic004",
-    "rai-102-1-raic005",
-    "rai-102-1-raic006",
-    "rai-102-1-raic007",
-    "rai-102-1-raic008",
-    "rai-102-1-raic009",
-    "rai-102-1-raic010",
-    "rai-102-1-raic011",
-    "rai-102-1-raic012",
-    "rai-102-1-raic013",
-    "rai-102-1-raic014",
-    "rai-102-1-raic015",
-    "rai-102-1-raic016",
-    "rai-102-1-raic017",
-    "rai-102-1-raic018"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "115 年移民行政特考",
-   "pids": [
-    "imm-115-1-immb002",
-    "imm-115-1-immb004",
-    "imm-115-1-immb006",
-    "imm-115-1-immb008",
-    "imm-115-1-immb009",
-    "imm-115-1-immc003",
-    "imm-115-1-immc005",
-    "imm-115-1-immc007"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "114 年移民行政特考",
-   "pids": [
-    "imm-114-1-immb003",
-    "imm-114-1-immb004",
-    "imm-114-1-immb005",
-    "imm-114-1-immb006",
-    "imm-114-1-immb007",
-    "imm-114-1-immc002",
-    "imm-114-1-immc003",
-    "imm-114-1-immc004",
-    "imm-114-1-immc005",
-    "imm-114-1-immc006"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "113 年移民行政特考",
-   "pids": [
-    "imm-113-1-imma001",
-    "imm-113-1-immb002",
-    "imm-113-1-immb003",
-    "imm-113-1-immb004",
-    "imm-113-1-immb005",
-    "imm-113-1-immb006",
-    "imm-113-1-immb007",
-    "imm-113-1-immc002",
-    "imm-113-1-immc003",
-    "imm-113-1-immc004",
-    "imm-113-1-immc005",
-    "imm-113-1-immc006"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "114 年退除役軍人轉任公務人員考試",
-   "pids": [
-    "vtr-114-1-vtra005",
-    "vtr-114-1-vtra006",
-    "vtr-114-1-vtra008",
-    "vtr-114-1-vtra009",
-    "vtr-114-1-vtrb003",
-    "vtr-114-1-vtrb004",
-    "vtr-114-1-vtrb006",
-    "vtr-114-1-vtrb008",
-    "vtr-114-1-vtrb009",
-    "vtr-114-1-vtrb012"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "112 年退除役軍人轉任公務人員考試",
-   "pids": [
-    "vtr-112-1-vtra008",
-    "vtr-112-1-vtra009",
-    "vtr-112-1-vtra010",
-    "vtr-112-1-vtra011",
-    "vtr-112-1-vtrb003",
-    "vtr-112-1-vtrb004",
-    "vtr-112-1-vtrb005",
-    "vtr-112-1-vtrb007",
-    "vtr-112-1-vtrb008",
-    "vtr-112-1-vtrb009",
-    "vtr-112-1-vtrb010"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "110 年退除役軍人轉任公務人員考試",
-   "pids": [
-    "vtr-110-1-vtra008",
-    "vtr-110-1-vtra009",
-    "vtr-110-1-vtra010",
-    "vtr-110-1-vtra011",
-    "vtr-110-1-vtrb003",
-    "vtr-110-1-vtrb004",
-    "vtr-110-1-vtrb005",
-    "vtr-110-1-vtrb007",
-    "vtr-110-1-vtrb008",
-    "vtr-110-1-vtrb009",
-    "vtr-110-1-vtrb010"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "108 年退除役軍人轉任公務人員考試",
-   "pids": [
-    "vtr-108-1-vtra008",
-    "vtr-108-1-vtra009",
-    "vtr-108-1-vtra010",
-    "vtr-108-1-vtra011",
-    "vtr-108-1-vtrb003",
-    "vtr-108-1-vtrb004",
-    "vtr-108-1-vtrb005",
-    "vtr-108-1-vtrb006",
-    "vtr-108-1-vtrb007",
-    "vtr-108-1-vtrb008",
-    "vtr-108-1-vtrb009",
-    "vtr-108-1-vtrb010"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "106 年退除役軍人轉任公務人員考試",
-   "pids": [
-    "vtr-106-1-vtra008",
-    "vtr-106-1-vtra009",
-    "vtr-106-1-vtra010",
-    "vtr-106-1-vtra011",
-    "vtr-106-1-vtrb003",
-    "vtr-106-1-vtrb004",
-    "vtr-106-1-vtrb005",
-    "vtr-106-1-vtrb007",
-    "vtr-106-1-vtrb008",
-    "vtr-106-1-vtrb009",
-    "vtr-106-1-vtrb010"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "104 年退除役軍人轉任公務人員考試",
-   "pids": [
-    "vtr-104-1-vtra008",
-    "vtr-104-1-vtra009",
-    "vtr-104-1-vtra010",
-    "vtr-104-1-vtrb003",
-    "vtr-104-1-vtrb004",
-    "vtr-104-1-vtrb005",
-    "vtr-104-1-vtrb007",
-    "vtr-104-1-vtrb008",
-    "vtr-104-1-vtrb009",
-    "vtr-104-1-vtrb010",
-    "vtr-104-1-vtrb011"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "115 年國家安全情報人員特考",
-   "pids": [
-    "nsi-115-1-nsia002",
-    "nsi-115-1-nsia003"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "114 年國家安全情報人員特考",
-   "pids": [
-    "nsi-114-1-nsia002",
-    "nsi-114-1-nsia003",
-    "nsi-114-1-nsib002",
-    "nsi-114-1-nsib003",
-    "nsi-114-1-nsib006",
-    "nsi-114-1-nsib007",
-    "nsi-114-1-nsib008",
-    "nsi-114-1-nsib009",
-    "nsi-114-1-nsib010"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "113 年國家安全情報人員特考",
-   "pids": [
-    "nsi-113-1-nsia002",
-    "nsi-113-1-nsia003"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "112 年國家安全情報人員特考",
-   "pids": [
-    "nsi-112-1-nsia002",
-    "nsi-112-1-nsia003",
-    "nsi-112-1-nsib006",
-    "nsi-112-1-nsib007",
-    "nsi-112-1-nsib008"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "111 年國家安全情報人員特考",
-   "pids": [
-    "nsi-111-1-nsia002",
-    "nsi-111-1-nsia003"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "110 年國家安全情報人員特考",
-   "pids": [
-    "nsi-110-1-nsia002",
-    "nsi-110-1-nsia003",
-    "nsi-110-1-nsib006",
-    "nsi-110-1-nsib007",
-    "nsi-110-1-nsib008"
-   ],
-   "holdAssets": true
-  },
-  {
    "name": "115 年司法特考（司法／調查局／海巡）",
    "pids": [
     "jud-115-1-juda001",
@@ -685,286 +29,6 @@
    "holdAssets": true
   },
   {
-   "name": "114 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-114-1-juda001",
-    "jud-114-1-juda002",
-    "jud-114-1-juda003",
-    "jud-114-1-juda004",
-    "jud-114-1-juda005",
-    "jud-114-1-judb001",
-    "jud-114-1-judb002",
-    "jud-114-1-judb005",
-    "jud-114-1-judb006",
-    "jud-114-1-judb007",
-    "jud-114-1-judb008",
-    "jud-114-1-judb010",
-    "jud-114-1-judb011",
-    "jud-114-1-judb012",
-    "jud-114-1-judb013",
-    "jud-114-1-judc002",
-    "jud-114-1-judc003",
-    "jud-114-1-judc004",
-    "jud-114-1-judc005",
-    "jud-114-1-judc006",
-    "jud-114-1-judc007"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "113 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-113-1-juda001",
-    "jud-113-1-juda002",
-    "jud-113-1-juda003",
-    "jud-113-1-juda004",
-    "jud-113-1-judb001",
-    "jud-113-1-judb002",
-    "jud-113-1-judb006",
-    "jud-113-1-judb007",
-    "jud-113-1-judb008",
-    "jud-113-1-judb010",
-    "jud-113-1-judb011",
-    "jud-113-1-judb012",
-    "jud-113-1-judb013",
-    "jud-113-1-judc002",
-    "jud-113-1-judc003",
-    "jud-113-1-judc004",
-    "jud-113-1-judc005"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "112 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-112-1-juda001",
-    "jud-112-1-juda002",
-    "jud-112-1-juda003",
-    "jud-112-1-juda004",
-    "jud-112-1-juda005",
-    "jud-112-1-judb001",
-    "jud-112-1-judb002",
-    "jud-112-1-judb005",
-    "jud-112-1-judb006",
-    "jud-112-1-judb007",
-    "jud-112-1-judb008",
-    "jud-112-1-judb009",
-    "jud-112-1-judb010",
-    "jud-112-1-judb011",
-    "jud-112-1-judb012",
-    "jud-112-1-judc002",
-    "jud-112-1-judc003",
-    "jud-112-1-judc004",
-    "jud-112-1-judc005"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "111 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-111-1-juda001",
-    "jud-111-1-juda002",
-    "jud-111-1-juda003",
-    "jud-111-1-juda004",
-    "jud-111-1-juda005",
-    "jud-111-1-judb001",
-    "jud-111-1-judb002",
-    "jud-111-1-judb005",
-    "jud-111-1-judb006",
-    "jud-111-1-judb007",
-    "jud-111-1-judb008",
-    "jud-111-1-judb009",
-    "jud-111-1-judb010",
-    "jud-111-1-judb011",
-    "jud-111-1-judb012",
-    "jud-111-1-judc002",
-    "jud-111-1-judc003",
-    "jud-111-1-judc004",
-    "jud-111-1-judc005"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "110 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-110-1-juda001",
-    "jud-110-1-juda002",
-    "jud-110-1-juda003",
-    "jud-110-1-juda004",
-    "jud-110-1-juda005",
-    "jud-110-1-judb001",
-    "jud-110-1-judb002",
-    "jud-110-1-judb006",
-    "jud-110-1-judb007",
-    "jud-110-1-judb008",
-    "jud-110-1-judb009",
-    "jud-110-1-judb010",
-    "jud-110-1-judb011",
-    "jud-110-1-judb012",
-    "jud-110-1-judc002",
-    "jud-110-1-judc003",
-    "jud-110-1-judc004",
-    "jud-110-1-judc005"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "109 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-109-1-juda001",
-    "jud-109-1-juda002",
-    "jud-109-1-juda003",
-    "jud-109-1-juda004",
-    "jud-109-1-juda005",
-    "jud-109-1-judb001",
-    "jud-109-1-judb002",
-    "jud-109-1-judb003",
-    "jud-109-1-judb004",
-    "jud-109-1-judb006",
-    "jud-109-1-judb007",
-    "jud-109-1-judb008",
-    "jud-109-1-judb009",
-    "jud-109-1-judb010",
-    "jud-109-1-judb011",
-    "jud-109-1-judb012",
-    "jud-109-1-judc002",
-    "jud-109-1-judc003",
-    "jud-109-1-judc004",
-    "jud-109-1-judc005"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "108 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-108-1-juda001",
-    "jud-108-1-juda002",
-    "jud-108-1-juda003",
-    "jud-108-1-juda004",
-    "jud-108-1-juda005",
-    "jud-108-1-judb001",
-    "jud-108-1-judb002",
-    "jud-108-1-judb006",
-    "jud-108-1-judb007",
-    "jud-108-1-judb008",
-    "jud-108-1-judb009",
-    "jud-108-1-judb010",
-    "jud-108-1-judb011",
-    "jud-108-1-judb012",
-    "jud-108-1-judc002",
-    "jud-108-1-judc003",
-    "jud-108-1-judc004",
-    "jud-108-1-judc005"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "107 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-107-1-juda001",
-    "jud-107-1-juda002",
-    "jud-107-1-juda003",
-    "jud-107-1-juda004",
-    "jud-107-1-judb001",
-    "jud-107-1-judb002",
-    "jud-107-1-judb003",
-    "jud-107-1-judb004",
-    "jud-107-1-judc002",
-    "jud-107-1-judc003",
-    "jud-107-1-judc004",
-    "jud-107-1-judc005"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "106 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-106-1-juda001",
-    "jud-106-1-juda002",
-    "jud-106-1-juda003",
-    "jud-106-1-juda004",
-    "jud-106-1-juda005",
-    "jud-106-1-judb001",
-    "jud-106-1-judb002",
-    "jud-106-1-judb003",
-    "jud-106-1-judb004",
-    "jud-106-1-judb005",
-    "jud-106-1-judc002",
-    "jud-106-1-judc003",
-    "jud-106-1-judc004",
-    "jud-106-1-judc005"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "105 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-105-1-juda001",
-    "jud-105-1-juda002",
-    "jud-105-1-juda003",
-    "jud-105-1-juda004",
-    "jud-105-1-juda005",
-    "jud-105-1-judb001",
-    "jud-105-1-judb002",
-    "jud-105-1-judb003",
-    "jud-105-1-judb004",
-    "jud-105-1-judc002",
-    "jud-105-1-judc003",
-    "jud-105-1-judc004",
-    "jud-105-1-judc005"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "104 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-104-1-juda002",
-    "jud-104-1-juda003",
-    "jud-104-1-juda004",
-    "jud-104-1-juda005",
-    "jud-104-1-judb002",
-    "jud-104-1-judb003",
-    "jud-104-1-judc002",
-    "jud-104-1-judc003",
-    "jud-104-1-judc004",
-    "jud-104-1-judc005"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "103 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-103-1-juda001",
-    "jud-103-1-juda002",
-    "jud-103-1-juda003",
-    "jud-103-1-juda004",
-    "jud-103-1-juda005",
-    "jud-103-1-judb001",
-    "jud-103-1-judb002",
-    "jud-103-1-judb004",
-    "jud-103-1-judc002",
-    "jud-103-1-judc003",
-    "jud-103-1-judc004",
-    "jud-103-1-judc005"
-   ],
-   "holdAssets": true
-  },
-  {
-   "name": "102 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-102-1-juda001",
-    "jud-102-1-juda002",
-    "jud-102-1-judb001",
-    "jud-102-1-judb002",
-    "jud-102-1-judc001",
-    "jud-102-1-judc002",
-    "jud-102-1-judc003",
-    "jud-102-1-judc004",
-    "jud-102-1-judc005"
-   ],
-   "holdAssets": true
-  },
-  {
    "name": "115 年醫事放射師",
    "pids": [
     "rad-115-1-rad1",
@@ -982,227 +46,6 @@
    ]
   },
   {
-   "name": "114 年醫事放射師",
-   "pids": [
-    "rad-114-1-rad1",
-    "rad-114-1-rad2",
-    "rad-114-1-rad3",
-    "rad-114-1-rad4",
-    "rad-114-1-rad5",
-    "rad-114-1-rad6",
-    "rad-114-2-rad1",
-    "rad-114-2-rad2",
-    "rad-114-2-rad3",
-    "rad-114-2-rad4",
-    "rad-114-2-rad5",
-    "rad-114-2-rad6"
-   ]
-  },
-  {
-   "name": "113 年醫事放射師",
-   "pids": [
-    "rad-113-1-rad1",
-    "rad-113-1-rad2",
-    "rad-113-1-rad3",
-    "rad-113-1-rad4",
-    "rad-113-1-rad5",
-    "rad-113-1-rad6",
-    "rad-113-2-rad1",
-    "rad-113-2-rad2",
-    "rad-113-2-rad3",
-    "rad-113-2-rad4",
-    "rad-113-2-rad5",
-    "rad-113-2-rad6"
-   ]
-  },
-  {
-   "name": "112 年醫事放射師",
-   "pids": [
-    "rad-112-1-rad1",
-    "rad-112-1-rad2",
-    "rad-112-1-rad3",
-    "rad-112-1-rad4",
-    "rad-112-1-rad5",
-    "rad-112-1-rad6",
-    "rad-112-2-rad1",
-    "rad-112-2-rad2",
-    "rad-112-2-rad3",
-    "rad-112-2-rad4",
-    "rad-112-2-rad5",
-    "rad-112-2-rad6"
-   ]
-  },
-  {
-   "name": "111 年醫事放射師",
-   "pids": [
-    "rad-111-1-rad1",
-    "rad-111-1-rad2",
-    "rad-111-1-rad3",
-    "rad-111-1-rad4",
-    "rad-111-1-rad5",
-    "rad-111-1-rad6",
-    "rad-111-2-rad1",
-    "rad-111-2-rad2",
-    "rad-111-2-rad3",
-    "rad-111-2-rad4",
-    "rad-111-2-rad5",
-    "rad-111-2-rad6"
-   ]
-  },
-  {
-   "name": "110 年醫事放射師",
-   "pids": [
-    "rad-110-1-rad1",
-    "rad-110-1-rad2",
-    "rad-110-1-rad3",
-    "rad-110-1-rad4",
-    "rad-110-1-rad5",
-    "rad-110-1-rad6",
-    "rad-110-2-rad1",
-    "rad-110-2-rad2",
-    "rad-110-2-rad3",
-    "rad-110-2-rad4",
-    "rad-110-2-rad5",
-    "rad-110-2-rad6"
-   ]
-  },
-  {
-   "name": "109 年醫事放射師",
-   "pids": [
-    "rad-109-1-rad1",
-    "rad-109-1-rad2",
-    "rad-109-1-rad3",
-    "rad-109-1-rad4",
-    "rad-109-1-rad5",
-    "rad-109-1-rad6",
-    "rad-109-2-rad1",
-    "rad-109-2-rad2",
-    "rad-109-2-rad3",
-    "rad-109-2-rad4",
-    "rad-109-2-rad5",
-    "rad-109-2-rad6"
-   ]
-  },
-  {
-   "name": "108 年醫事放射師",
-   "pids": [
-    "rad-108-1-rad1",
-    "rad-108-1-rad2",
-    "rad-108-1-rad3",
-    "rad-108-1-rad4",
-    "rad-108-1-rad5",
-    "rad-108-1-rad6",
-    "rad-108-2-rad1",
-    "rad-108-2-rad2",
-    "rad-108-2-rad3",
-    "rad-108-2-rad4",
-    "rad-108-2-rad5",
-    "rad-108-2-rad6"
-   ]
-  },
-  {
-   "name": "107 年醫事放射師",
-   "pids": [
-    "rad-107-1-rad1",
-    "rad-107-1-rad2",
-    "rad-107-1-rad3",
-    "rad-107-1-rad4",
-    "rad-107-1-rad5",
-    "rad-107-1-rad6",
-    "rad-107-2-rad1",
-    "rad-107-2-rad2",
-    "rad-107-2-rad3",
-    "rad-107-2-rad4",
-    "rad-107-2-rad5",
-    "rad-107-2-rad6"
-   ]
-  },
-  {
-   "name": "106 年醫事放射師",
-   "pids": [
-    "rad-106-1-rad1",
-    "rad-106-1-rad2",
-    "rad-106-1-rad3",
-    "rad-106-1-rad4",
-    "rad-106-1-rad5",
-    "rad-106-1-rad6",
-    "rad-106-2-rad1",
-    "rad-106-2-rad2",
-    "rad-106-2-rad3",
-    "rad-106-2-rad4",
-    "rad-106-2-rad5",
-    "rad-106-2-rad6"
-   ]
-  },
-  {
-   "name": "105 年醫事放射師",
-   "pids": [
-    "rad-105-1-rad1",
-    "rad-105-1-rad2",
-    "rad-105-1-rad3",
-    "rad-105-1-rad4",
-    "rad-105-1-rad5",
-    "rad-105-1-rad6",
-    "rad-105-2-rad1",
-    "rad-105-2-rad2",
-    "rad-105-2-rad3",
-    "rad-105-2-rad4",
-    "rad-105-2-rad5",
-    "rad-105-2-rad6"
-   ]
-  },
-  {
-   "name": "104 年醫事放射師",
-   "pids": [
-    "rad-104-1-rad1",
-    "rad-104-1-rad2",
-    "rad-104-1-rad3",
-    "rad-104-1-rad4",
-    "rad-104-1-rad5",
-    "rad-104-1-rad6",
-    "rad-104-2-rad1",
-    "rad-104-2-rad2",
-    "rad-104-2-rad3",
-    "rad-104-2-rad4",
-    "rad-104-2-rad5",
-    "rad-104-2-rad6"
-   ]
-  },
-  {
-   "name": "103 年醫事放射師",
-   "pids": [
-    "rad-103-1-rad1",
-    "rad-103-1-rad2",
-    "rad-103-1-rad3",
-    "rad-103-1-rad4",
-    "rad-103-1-rad5",
-    "rad-103-1-rad6",
-    "rad-103-2-rad1",
-    "rad-103-2-rad2",
-    "rad-103-2-rad3",
-    "rad-103-2-rad4",
-    "rad-103-2-rad5",
-    "rad-103-2-rad6"
-   ]
-  },
-  {
-   "name": "102 年醫事放射師",
-   "pids": [
-    "rad-102-1-rad1",
-    "rad-102-1-rad2",
-    "rad-102-1-rad3",
-    "rad-102-1-rad4",
-    "rad-102-1-rad5",
-    "rad-102-1-rad6",
-    "rad-102-2-rad1",
-    "rad-102-2-rad2",
-    "rad-102-2-rad3",
-    "rad-102-2-rad4",
-    "rad-102-2-rad5",
-    "rad-102-2-rad6"
-   ]
-  },
-  {
    "name": "115 年呼吸治療師",
    "pids": [
     "rt-115-2-rt1",
@@ -1211,197 +54,6 @@
     "rt-115-2-rt4",
     "rt-115-2-rt5",
     "rt-115-2-rt6"
-   ]
-  },
-  {
-   "name": "114 年呼吸治療師",
-   "pids": [
-    "rt-114-2-rt1",
-    "rt-114-2-rt2",
-    "rt-114-2-rt3",
-    "rt-114-2-rt4",
-    "rt-114-2-rt5",
-    "rt-114-2-rt6"
-   ]
-  },
-  {
-   "name": "113 年呼吸治療師",
-   "pids": [
-    "rt-113-2-rt1",
-    "rt-113-2-rt2",
-    "rt-113-2-rt3",
-    "rt-113-2-rt4",
-    "rt-113-2-rt5",
-    "rt-113-2-rt6"
-   ]
-  },
-  {
-   "name": "112 年呼吸治療師",
-   "pids": [
-    "rt-112-2-rt1",
-    "rt-112-2-rt2",
-    "rt-112-2-rt3",
-    "rt-112-2-rt4",
-    "rt-112-2-rt5",
-    "rt-112-2-rt6"
-   ]
-  },
-  {
-   "name": "111 年呼吸治療師",
-   "pids": [
-    "rt-111-2-rt1",
-    "rt-111-2-rt2",
-    "rt-111-2-rt3",
-    "rt-111-2-rt4",
-    "rt-111-2-rt5",
-    "rt-111-2-rt6"
-   ]
-  },
-  {
-   "name": "110 年呼吸治療師",
-   "pids": [
-    "rt-110-2-rt1",
-    "rt-110-2-rt2",
-    "rt-110-2-rt3",
-    "rt-110-2-rt4",
-    "rt-110-2-rt5",
-    "rt-110-2-rt6"
-   ]
-  },
-  {
-   "name": "109 年呼吸治療師",
-   "pids": [
-    "rt-109-1-rt1",
-    "rt-109-1-rt2",
-    "rt-109-1-rt3",
-    "rt-109-1-rt4",
-    "rt-109-1-rt5",
-    "rt-109-1-rt6",
-    "rt-109-2-rt1",
-    "rt-109-2-rt2",
-    "rt-109-2-rt3",
-    "rt-109-2-rt4",
-    "rt-109-2-rt5",
-    "rt-109-2-rt6"
-   ]
-  },
-  {
-   "name": "108 年呼吸治療師",
-   "pids": [
-    "rt-108-1-rt1",
-    "rt-108-1-rt2",
-    "rt-108-1-rt3",
-    "rt-108-1-rt4",
-    "rt-108-1-rt5",
-    "rt-108-1-rt6",
-    "rt-108-2-rt1",
-    "rt-108-2-rt2",
-    "rt-108-2-rt3",
-    "rt-108-2-rt4",
-    "rt-108-2-rt5",
-    "rt-108-2-rt6"
-   ]
-  },
-  {
-   "name": "107 年呼吸治療師",
-   "pids": [
-    "rt-107-1-rt1",
-    "rt-107-1-rt2",
-    "rt-107-1-rt3",
-    "rt-107-1-rt4",
-    "rt-107-1-rt5",
-    "rt-107-1-rt6",
-    "rt-107-2-rt1",
-    "rt-107-2-rt2",
-    "rt-107-2-rt3",
-    "rt-107-2-rt4",
-    "rt-107-2-rt5",
-    "rt-107-2-rt6"
-   ]
-  },
-  {
-   "name": "106 年呼吸治療師",
-   "pids": [
-    "rt-106-1-rt1",
-    "rt-106-1-rt2",
-    "rt-106-1-rt3",
-    "rt-106-1-rt4",
-    "rt-106-1-rt5",
-    "rt-106-1-rt6",
-    "rt-106-2-rt1",
-    "rt-106-2-rt2",
-    "rt-106-2-rt3",
-    "rt-106-2-rt4",
-    "rt-106-2-rt5",
-    "rt-106-2-rt6"
-   ]
-  },
-  {
-   "name": "105 年呼吸治療師",
-   "pids": [
-    "rt-105-1-rt1",
-    "rt-105-1-rt2",
-    "rt-105-1-rt3",
-    "rt-105-1-rt4",
-    "rt-105-1-rt5",
-    "rt-105-1-rt6",
-    "rt-105-2-rt1",
-    "rt-105-2-rt2",
-    "rt-105-2-rt3",
-    "rt-105-2-rt4",
-    "rt-105-2-rt5",
-    "rt-105-2-rt6"
-   ]
-  },
-  {
-   "name": "104 年呼吸治療師",
-   "pids": [
-    "rt-104-1-rt1",
-    "rt-104-1-rt2",
-    "rt-104-1-rt3",
-    "rt-104-1-rt4",
-    "rt-104-1-rt5",
-    "rt-104-1-rt6",
-    "rt-104-2-rt1",
-    "rt-104-2-rt2",
-    "rt-104-2-rt3",
-    "rt-104-2-rt4",
-    "rt-104-2-rt5",
-    "rt-104-2-rt6"
-   ]
-  },
-  {
-   "name": "103 年呼吸治療師",
-   "pids": [
-    "rt-103-1-rt1",
-    "rt-103-1-rt2",
-    "rt-103-1-rt3",
-    "rt-103-1-rt4",
-    "rt-103-1-rt5",
-    "rt-103-1-rt6",
-    "rt-103-2-rt1",
-    "rt-103-2-rt2",
-    "rt-103-2-rt3",
-    "rt-103-2-rt4",
-    "rt-103-2-rt5",
-    "rt-103-2-rt6"
-   ]
-  },
-  {
-   "name": "102 年呼吸治療師",
-   "pids": [
-    "rt-102-1-rt1",
-    "rt-102-1-rt2",
-    "rt-102-1-rt3",
-    "rt-102-1-rt4",
-    "rt-102-1-rt5",
-    "rt-102-1-rt6",
-    "rt-102-2-rt1",
-    "rt-102-2-rt2",
-    "rt-102-2-rt3",
-    "rt-102-2-rt4",
-    "rt-102-2-rt5",
-    "rt-102-2-rt6"
    ]
   },
   {
@@ -1416,197 +68,6 @@
    ]
   },
   {
-   "name": "114 年獸醫師",
-   "pids": [
-    "vet-114-2-vet1",
-    "vet-114-2-vet2",
-    "vet-114-2-vet3",
-    "vet-114-2-vet4",
-    "vet-114-2-vet5",
-    "vet-114-2-vet6"
-   ]
-  },
-  {
-   "name": "113 年獸醫師",
-   "pids": [
-    "vet-113-2-vet1",
-    "vet-113-2-vet2",
-    "vet-113-2-vet3",
-    "vet-113-2-vet4",
-    "vet-113-2-vet5",
-    "vet-113-2-vet6"
-   ]
-  },
-  {
-   "name": "112 年獸醫師",
-   "pids": [
-    "vet-112-2-vet1",
-    "vet-112-2-vet2",
-    "vet-112-2-vet3",
-    "vet-112-2-vet4",
-    "vet-112-2-vet5",
-    "vet-112-2-vet6"
-   ]
-  },
-  {
-   "name": "111 年獸醫師",
-   "pids": [
-    "vet-111-2-vet1",
-    "vet-111-2-vet2",
-    "vet-111-2-vet3",
-    "vet-111-2-vet4",
-    "vet-111-2-vet5",
-    "vet-111-2-vet6"
-   ]
-  },
-  {
-   "name": "110 年獸醫師",
-   "pids": [
-    "vet-110-2-vet1",
-    "vet-110-2-vet2",
-    "vet-110-2-vet3",
-    "vet-110-2-vet4",
-    "vet-110-2-vet5",
-    "vet-110-2-vet6"
-   ]
-  },
-  {
-   "name": "109 年獸醫師",
-   "pids": [
-    "vet-109-1-vet1",
-    "vet-109-1-vet2",
-    "vet-109-1-vet3",
-    "vet-109-1-vet4",
-    "vet-109-1-vet5",
-    "vet-109-1-vet6",
-    "vet-109-2-vet1",
-    "vet-109-2-vet2",
-    "vet-109-2-vet3",
-    "vet-109-2-vet4",
-    "vet-109-2-vet5",
-    "vet-109-2-vet6"
-   ]
-  },
-  {
-   "name": "108 年獸醫師",
-   "pids": [
-    "vet-108-1-vet1",
-    "vet-108-1-vet2",
-    "vet-108-1-vet3",
-    "vet-108-1-vet4",
-    "vet-108-1-vet5",
-    "vet-108-1-vet6",
-    "vet-108-2-vet1",
-    "vet-108-2-vet2",
-    "vet-108-2-vet3",
-    "vet-108-2-vet4",
-    "vet-108-2-vet5",
-    "vet-108-2-vet6"
-   ]
-  },
-  {
-   "name": "107 年獸醫師",
-   "pids": [
-    "vet-107-1-vet1",
-    "vet-107-1-vet2",
-    "vet-107-1-vet3",
-    "vet-107-1-vet4",
-    "vet-107-1-vet5",
-    "vet-107-1-vet6",
-    "vet-107-2-vet1",
-    "vet-107-2-vet2",
-    "vet-107-2-vet3",
-    "vet-107-2-vet4",
-    "vet-107-2-vet5",
-    "vet-107-2-vet6"
-   ]
-  },
-  {
-   "name": "106 年獸醫師",
-   "pids": [
-    "vet-106-1-vet1",
-    "vet-106-1-vet2",
-    "vet-106-1-vet3",
-    "vet-106-1-vet4",
-    "vet-106-1-vet5",
-    "vet-106-1-vet6",
-    "vet-106-2-vet1",
-    "vet-106-2-vet2",
-    "vet-106-2-vet3",
-    "vet-106-2-vet4",
-    "vet-106-2-vet5",
-    "vet-106-2-vet6"
-   ]
-  },
-  {
-   "name": "105 年獸醫師",
-   "pids": [
-    "vet-105-1-vet1",
-    "vet-105-1-vet2",
-    "vet-105-1-vet3",
-    "vet-105-1-vet4",
-    "vet-105-1-vet5",
-    "vet-105-1-vet6",
-    "vet-105-2-vet1",
-    "vet-105-2-vet2",
-    "vet-105-2-vet3",
-    "vet-105-2-vet4",
-    "vet-105-2-vet5",
-    "vet-105-2-vet6"
-   ]
-  },
-  {
-   "name": "104 年獸醫師",
-   "pids": [
-    "vet-104-1-vet1",
-    "vet-104-1-vet2",
-    "vet-104-1-vet3",
-    "vet-104-1-vet4",
-    "vet-104-1-vet5",
-    "vet-104-1-vet6",
-    "vet-104-2-vet1",
-    "vet-104-2-vet2",
-    "vet-104-2-vet3",
-    "vet-104-2-vet4",
-    "vet-104-2-vet5",
-    "vet-104-2-vet6"
-   ]
-  },
-  {
-   "name": "103 年獸醫師",
-   "pids": [
-    "vet-103-1-vet1",
-    "vet-103-1-vet2",
-    "vet-103-1-vet3",
-    "vet-103-1-vet4",
-    "vet-103-1-vet5",
-    "vet-103-1-vet6",
-    "vet-103-2-vet1",
-    "vet-103-2-vet2",
-    "vet-103-2-vet3",
-    "vet-103-2-vet4",
-    "vet-103-2-vet5",
-    "vet-103-2-vet6"
-   ]
-  },
-  {
-   "name": "102 年獸醫師",
-   "pids": [
-    "vet-102-1-vet1",
-    "vet-102-1-vet2",
-    "vet-102-1-vet3",
-    "vet-102-1-vet4",
-    "vet-102-1-vet5",
-    "vet-102-1-vet6",
-    "vet-102-2-vet1",
-    "vet-102-2-vet2",
-    "vet-102-2-vet3",
-    "vet-102-2-vet4",
-    "vet-102-2-vet5",
-    "vet-102-2-vet6"
-   ]
-  },
-  {
    "name": "115 年助產師",
    "pids": [
     "mid-115-2-mid1",
@@ -1617,156 +78,6 @@
    ]
   },
   {
-   "name": "114 年助產師",
-   "pids": [
-    "mid-114-2-mid1",
-    "mid-114-2-mid2",
-    "mid-114-2-mid3",
-    "mid-114-2-mid4",
-    "mid-114-2-mid5"
-   ]
-  },
-  {
-   "name": "113 年助產師",
-   "pids": [
-    "mid-113-2-mid1",
-    "mid-113-2-mid2",
-    "mid-113-2-mid3",
-    "mid-113-2-mid4",
-    "mid-113-2-mid5"
-   ]
-  },
-  {
-   "name": "112 年助產師",
-   "pids": [
-    "mid-112-2-mid1",
-    "mid-112-2-mid2",
-    "mid-112-2-mid3",
-    "mid-112-2-mid4",
-    "mid-112-2-mid5"
-   ]
-  },
-  {
-   "name": "111 年助產師",
-   "pids": [
-    "mid-111-2-mid1",
-    "mid-111-2-mid2",
-    "mid-111-2-mid3",
-    "mid-111-2-mid4",
-    "mid-111-2-mid5"
-   ]
-  },
-  {
-   "name": "110 年助產師",
-   "pids": [
-    "mid-110-2-mid1",
-    "mid-110-2-mid2",
-    "mid-110-2-mid3",
-    "mid-110-2-mid4",
-    "mid-110-2-mid5"
-   ]
-  },
-  {
-   "name": "109 年助產師",
-   "pids": [
-    "mid-109-2-mid1",
-    "mid-109-2-mid2",
-    "mid-109-2-mid3",
-    "mid-109-2-mid4",
-    "mid-109-2-mid5"
-   ]
-  },
-  {
-   "name": "108 年助產師",
-   "pids": [
-    "mid-108-2-mid1",
-    "mid-108-2-mid2",
-    "mid-108-2-mid3",
-    "mid-108-2-mid4",
-    "mid-108-2-mid5"
-   ]
-  },
-  {
-   "name": "107 年助產師",
-   "pids": [
-    "mid-107-2-mid1",
-    "mid-107-2-mid2",
-    "mid-107-2-mid3",
-    "mid-107-2-mid4",
-    "mid-107-2-mid5"
-   ]
-  },
-  {
-   "name": "106 年助產師",
-   "pids": [
-    "mid-106-2-mid1",
-    "mid-106-2-mid2",
-    "mid-106-2-mid3",
-    "mid-106-2-mid4",
-    "mid-106-2-mid5"
-   ]
-  },
-  {
-   "name": "105 年助產師",
-   "pids": [
-    "mid-105-1-mid1",
-    "mid-105-1-mid2",
-    "mid-105-1-mid3",
-    "mid-105-1-mid4",
-    "mid-105-1-mid5",
-    "mid-105-2-mid1",
-    "mid-105-2-mid2",
-    "mid-105-2-mid3",
-    "mid-105-2-mid4",
-    "mid-105-2-mid5"
-   ]
-  },
-  {
-   "name": "104 年助產師",
-   "pids": [
-    "mid-104-1-mid1",
-    "mid-104-1-mid2",
-    "mid-104-1-mid3",
-    "mid-104-1-mid4",
-    "mid-104-1-mid5",
-    "mid-104-2-mid1",
-    "mid-104-2-mid2",
-    "mid-104-2-mid3",
-    "mid-104-2-mid4",
-    "mid-104-2-mid5"
-   ]
-  },
-  {
-   "name": "103 年助產師",
-   "pids": [
-    "mid-103-1-mid1",
-    "mid-103-1-mid2",
-    "mid-103-1-mid3",
-    "mid-103-1-mid4",
-    "mid-103-1-mid5",
-    "mid-103-2-mid1",
-    "mid-103-2-mid2",
-    "mid-103-2-mid3",
-    "mid-103-2-mid4",
-    "mid-103-2-mid5"
-   ]
-  },
-  {
-   "name": "102 年助產師",
-   "pids": [
-    "mid-102-1-mid1",
-    "mid-102-1-mid2",
-    "mid-102-1-mid3",
-    "mid-102-1-mid4",
-    "mid-102-1-mid5",
-    "mid-102-2-mid1",
-    "mid-102-2-mid2",
-    "mid-102-2-mid3",
-    "mid-102-2-mid4",
-    "mid-102-2-mid5"
-   ]
-  },
-  {
    "name": "115 年驗光師",
    "pids": [
     "opt-115-2-opt1",
@@ -1774,111 +85,6 @@
     "opt-115-2-opt3",
     "opt-115-2-opt4",
     "opt-115-2-opt5"
-   ]
-  },
-  {
-   "name": "114 年驗光師",
-   "pids": [
-    "opt-114-2-opt1",
-    "opt-114-2-opt2",
-    "opt-114-2-opt3",
-    "opt-114-2-opt4",
-    "opt-114-2-opt5"
-   ]
-  },
-  {
-   "name": "113 年驗光師",
-   "pids": [
-    "opt-113-2-opt1",
-    "opt-113-2-opt2",
-    "opt-113-2-opt3",
-    "opt-113-2-opt4",
-    "opt-113-2-opt5"
-   ]
-  },
-  {
-   "name": "112 年驗光師",
-   "pids": [
-    "opt-112-2-opt1",
-    "opt-112-2-opt2",
-    "opt-112-2-opt3",
-    "opt-112-2-opt4",
-    "opt-112-2-opt5"
-   ]
-  },
-  {
-   "name": "111 年驗光師",
-   "pids": [
-    "opt-111-2-opt1",
-    "opt-111-2-opt2",
-    "opt-111-2-opt3",
-    "opt-111-2-opt4",
-    "opt-111-2-opt5"
-   ]
-  },
-  {
-   "name": "110 年驗光師",
-   "pids": [
-    "opt-110-2-opt1",
-    "opt-110-2-opt2",
-    "opt-110-2-opt3",
-    "opt-110-2-opt4",
-    "opt-110-2-opt5"
-   ]
-  },
-  {
-   "name": "109 年驗光師",
-   "pids": [
-    "opt-109-1-opt1",
-    "opt-109-1-opt2",
-    "opt-109-1-opt3",
-    "opt-109-1-opt4",
-    "opt-109-1-opt5",
-    "opt-109-2-opt1",
-    "opt-109-2-opt2",
-    "opt-109-2-opt3",
-    "opt-109-2-opt4",
-    "opt-109-2-opt5"
-   ]
-  },
-  {
-   "name": "108 年驗光師",
-   "pids": [
-    "opt-108-1-opt1",
-    "opt-108-1-opt2",
-    "opt-108-1-opt3",
-    "opt-108-1-opt4",
-    "opt-108-1-opt5",
-    "opt-108-2-opt1",
-    "opt-108-2-opt2",
-    "opt-108-2-opt3",
-    "opt-108-2-opt4",
-    "opt-108-2-opt5"
-   ]
-  },
-  {
-   "name": "107 年驗光師",
-   "pids": [
-    "opt-107-1-opt1",
-    "opt-107-1-opt2",
-    "opt-107-1-opt3",
-    "opt-107-1-opt4",
-    "opt-107-1-opt5",
-    "opt-107-2-opt1",
-    "opt-107-2-opt2",
-    "opt-107-2-opt3",
-    "opt-107-2-opt4",
-    "opt-107-2-opt5"
-   ]
-  },
-  {
-   "name": "106 年驗光師",
-   "pids": [
-    "opt-106-2-opt1",
-    "opt-106-2-opt2",
-    "opt-106-2-opt3",
-    "opt-106-2-opt4",
-    "opt-106-2-opt5"
    ]
   },
   {
@@ -1893,149 +99,6 @@
    ]
   },
   {
-   "name": "114 年語言治療師",
-   "pids": [
-    "slp-114-2-slp1",
-    "slp-114-2-slp2",
-    "slp-114-2-slp3",
-    "slp-114-2-slp4",
-    "slp-114-2-slp5",
-    "slp-114-2-slp6"
-   ]
-  },
-  {
-   "name": "113 年語言治療師",
-   "pids": [
-    "slp-113-2-slp1",
-    "slp-113-2-slp2",
-    "slp-113-2-slp3",
-    "slp-113-2-slp4",
-    "slp-113-2-slp5",
-    "slp-113-2-slp6"
-   ]
-  },
-  {
-   "name": "112 年語言治療師",
-   "pids": [
-    "slp-112-2-slp1",
-    "slp-112-2-slp2",
-    "slp-112-2-slp3",
-    "slp-112-2-slp4",
-    "slp-112-2-slp5",
-    "slp-112-2-slp6"
-   ]
-  },
-  {
-   "name": "111 年語言治療師",
-   "pids": [
-    "slp-111-2-slp1",
-    "slp-111-2-slp2",
-    "slp-111-2-slp3",
-    "slp-111-2-slp4",
-    "slp-111-2-slp5",
-    "slp-111-2-slp6"
-   ]
-  },
-  {
-   "name": "110 年語言治療師",
-   "pids": [
-    "slp-110-2-slp1",
-    "slp-110-2-slp2",
-    "slp-110-2-slp3",
-    "slp-110-2-slp4",
-    "slp-110-2-slp5",
-    "slp-110-2-slp6"
-   ]
-  },
-  {
-   "name": "109 年語言治療師",
-   "pids": [
-    "slp-109-2-slp1",
-    "slp-109-2-slp2",
-    "slp-109-2-slp3",
-    "slp-109-2-slp4",
-    "slp-109-2-slp5",
-    "slp-109-2-slp6"
-   ]
-  },
-  {
-   "name": "108 年語言治療師",
-   "pids": [
-    "slp-108-2-slp1",
-    "slp-108-2-slp2",
-    "slp-108-2-slp3",
-    "slp-108-2-slp4",
-    "slp-108-2-slp5",
-    "slp-108-2-slp6"
-   ]
-  },
-  {
-   "name": "107 年語言治療師",
-   "pids": [
-    "slp-107-2-slp1",
-    "slp-107-2-slp2",
-    "slp-107-2-slp3",
-    "slp-107-2-slp4",
-    "slp-107-2-slp5",
-    "slp-107-2-slp6"
-   ]
-  },
-  {
-   "name": "106 年語言治療師",
-   "pids": [
-    "slp-106-2-slp1",
-    "slp-106-2-slp2",
-    "slp-106-2-slp3",
-    "slp-106-2-slp4",
-    "slp-106-2-slp5",
-    "slp-106-2-slp6"
-   ]
-  },
-  {
-   "name": "105 年語言治療師",
-   "pids": [
-    "slp-105-2-slp1",
-    "slp-105-2-slp2",
-    "slp-105-2-slp3",
-    "slp-105-2-slp4",
-    "slp-105-2-slp5",
-    "slp-105-2-slp6"
-   ]
-  },
-  {
-   "name": "104 年語言治療師",
-   "pids": [
-    "slp-104-2-slp1",
-    "slp-104-2-slp2",
-    "slp-104-2-slp3",
-    "slp-104-2-slp4",
-    "slp-104-2-slp5",
-    "slp-104-2-slp6"
-   ]
-  },
-  {
-   "name": "103 年語言治療師",
-   "pids": [
-    "slp-103-2-slp1",
-    "slp-103-2-slp2",
-    "slp-103-2-slp3",
-    "slp-103-2-slp4",
-    "slp-103-2-slp5",
-    "slp-103-2-slp6"
-   ]
-  },
-  {
-   "name": "102 年語言治療師",
-   "pids": [
-    "slp-102-2-slp1",
-    "slp-102-2-slp2",
-    "slp-102-2-slp3",
-    "slp-102-2-slp4",
-    "slp-102-2-slp5",
-    "slp-102-2-slp6"
-   ]
-  },
-  {
    "name": "115 年聽力師",
    "pids": [
     "aud-115-2-aud1",
@@ -2047,271 +110,12 @@
    ]
   },
   {
-   "name": "114 年聽力師",
-   "pids": [
-    "aud-114-2-aud1",
-    "aud-114-2-aud2",
-    "aud-114-2-aud3",
-    "aud-114-2-aud4",
-    "aud-114-2-aud5",
-    "aud-114-2-aud6"
-   ]
-  },
-  {
-   "name": "113 年聽力師",
-   "pids": [
-    "aud-113-2-aud1",
-    "aud-113-2-aud2",
-    "aud-113-2-aud3",
-    "aud-113-2-aud4",
-    "aud-113-2-aud5",
-    "aud-113-2-aud6"
-   ]
-  },
-  {
-   "name": "112 年聽力師",
-   "pids": [
-    "aud-112-2-aud1",
-    "aud-112-2-aud2",
-    "aud-112-2-aud3",
-    "aud-112-2-aud4",
-    "aud-112-2-aud5",
-    "aud-112-2-aud6"
-   ]
-  },
-  {
-   "name": "111 年聽力師",
-   "pids": [
-    "aud-111-2-aud1",
-    "aud-111-2-aud2",
-    "aud-111-2-aud3",
-    "aud-111-2-aud4",
-    "aud-111-2-aud5",
-    "aud-111-2-aud6"
-   ]
-  },
-  {
-   "name": "110 年聽力師",
-   "pids": [
-    "aud-110-2-aud1",
-    "aud-110-2-aud2",
-    "aud-110-2-aud3",
-    "aud-110-2-aud4",
-    "aud-110-2-aud5",
-    "aud-110-2-aud6"
-   ]
-  },
-  {
-   "name": "109 年聽力師",
-   "pids": [
-    "aud-109-2-aud1",
-    "aud-109-2-aud2",
-    "aud-109-2-aud3",
-    "aud-109-2-aud4",
-    "aud-109-2-aud5",
-    "aud-109-2-aud6"
-   ]
-  },
-  {
-   "name": "108 年聽力師",
-   "pids": [
-    "aud-108-2-aud1",
-    "aud-108-2-aud2",
-    "aud-108-2-aud3",
-    "aud-108-2-aud4",
-    "aud-108-2-aud5",
-    "aud-108-2-aud6"
-   ]
-  },
-  {
-   "name": "107 年聽力師",
-   "pids": [
-    "aud-107-2-aud1",
-    "aud-107-2-aud2",
-    "aud-107-2-aud3",
-    "aud-107-2-aud4",
-    "aud-107-2-aud5",
-    "aud-107-2-aud6"
-   ]
-  },
-  {
-   "name": "106 年聽力師",
-   "pids": [
-    "aud-106-2-aud1",
-    "aud-106-2-aud3",
-    "aud-106-2-aud4",
-    "aud-106-2-aud5",
-    "aud-106-2-aud6"
-   ]
-  },
-  {
-   "name": "105 年聽力師",
-   "pids": [
-    "aud-105-2-aud1",
-    "aud-105-2-aud2",
-    "aud-105-2-aud3",
-    "aud-105-2-aud4",
-    "aud-105-2-aud5",
-    "aud-105-2-aud6"
-   ]
-  },
-  {
-   "name": "104 年聽力師",
-   "pids": [
-    "aud-104-2-aud1",
-    "aud-104-2-aud2",
-    "aud-104-2-aud3",
-    "aud-104-2-aud4",
-    "aud-104-2-aud5",
-    "aud-104-2-aud6"
-   ]
-  },
-  {
-   "name": "103 年聽力師",
-   "pids": [
-    "aud-103-2-aud1",
-    "aud-103-2-aud2",
-    "aud-103-2-aud3",
-    "aud-103-2-aud4",
-    "aud-103-2-aud5",
-    "aud-103-2-aud6"
-   ]
-  },
-  {
-   "name": "102 年聽力師",
-   "pids": [
-    "aud-102-2-aud1",
-    "aud-102-2-aud2",
-    "aud-102-2-aud3",
-    "aud-102-2-aud4",
-    "aud-102-2-aud5",
-    "aud-102-2-aud6"
-   ]
-  },
-  {
    "name": "115 年牙體技術師",
    "pids": [
     "dtt-115-2-dtt1",
     "dtt-115-2-dtt2",
     "dtt-115-2-dtt3",
     "dtt-115-2-dtt4"
-   ]
-  },
-  {
-   "name": "114 年牙體技術師",
-   "pids": [
-    "dtt-114-2-dtt1",
-    "dtt-114-2-dtt2",
-    "dtt-114-2-dtt3",
-    "dtt-114-2-dtt4"
-   ]
-  },
-  {
-   "name": "113 年牙體技術師",
-   "pids": [
-    "dtt-113-2-dtt1",
-    "dtt-113-2-dtt2",
-    "dtt-113-2-dtt3",
-    "dtt-113-2-dtt4"
-   ]
-  },
-  {
-   "name": "112 年牙體技術師",
-   "pids": [
-    "dtt-112-2-dtt1",
-    "dtt-112-2-dtt2",
-    "dtt-112-2-dtt3",
-    "dtt-112-2-dtt4"
-   ]
-  },
-  {
-   "name": "111 年牙體技術師",
-   "pids": [
-    "dtt-111-2-dtt1",
-    "dtt-111-2-dtt2",
-    "dtt-111-2-dtt3",
-    "dtt-111-2-dtt4"
-   ]
-  },
-  {
-   "name": "110 年牙體技術師",
-   "pids": [
-    "dtt-110-2-dtt1",
-    "dtt-110-2-dtt2",
-    "dtt-110-2-dtt3",
-    "dtt-110-2-dtt4"
-   ]
-  },
-  {
-   "name": "109 年牙體技術師",
-   "pids": [
-    "dtt-109-2-dtt1",
-    "dtt-109-2-dtt2",
-    "dtt-109-2-dtt3",
-    "dtt-109-2-dtt4"
-   ]
-  },
-  {
-   "name": "108 年牙體技術師",
-   "pids": [
-    "dtt-108-2-dtt1",
-    "dtt-108-2-dtt2",
-    "dtt-108-2-dtt3",
-    "dtt-108-2-dtt4"
-   ]
-  },
-  {
-   "name": "107 年牙體技術師",
-   "pids": [
-    "dtt-107-2-dtt1",
-    "dtt-107-2-dtt2",
-    "dtt-107-2-dtt3",
-    "dtt-107-2-dtt4"
-   ]
-  },
-  {
-   "name": "106 年牙體技術師",
-   "pids": [
-    "dtt-106-2-dtt1",
-    "dtt-106-2-dtt2",
-    "dtt-106-2-dtt3",
-    "dtt-106-2-dtt4"
-   ]
-  },
-  {
-   "name": "105 年牙體技術師",
-   "pids": [
-    "dtt-105-2-dtt1",
-    "dtt-105-2-dtt2",
-    "dtt-105-2-dtt3",
-    "dtt-105-2-dtt4"
-   ]
-  },
-  {
-   "name": "104 年牙體技術師",
-   "pids": [
-    "dtt-104-2-dtt1",
-    "dtt-104-2-dtt2",
-    "dtt-104-2-dtt3",
-    "dtt-104-2-dtt4"
-   ]
-  },
-  {
-   "name": "103 年牙體技術師",
-   "pids": [
-    "dtt-103-2-dtt1",
-    "dtt-103-2-dtt2",
-    "dtt-103-2-dtt3",
-    "dtt-103-2-dtt4"
-   ]
-  },
-  {
-   "name": "102 年牙體技術師",
-   "pids": [
-    "dtt-102-2-dtt1",
-    "dtt-102-2-dtt2",
-    "dtt-102-2-dtt3",
-    "dtt-102-2-dtt4"
    ]
   },
   {
@@ -2339,34 +143,6 @@
     "phs-115-1-phs004",
     "phs-115-1-phs005",
     "phs-115-1-phs006"
-   ]
-  },
-  {
-   "name": "114 年心理師",
-   "pids": [
-    "psy-114-1-psya001",
-    "psy-114-1-psya002",
-    "psy-114-1-psya003",
-    "psy-114-1-psya004",
-    "psy-114-1-psya005",
-    "psy-114-1-psya006",
-    "psy-114-1-psyb001",
-    "psy-114-1-psyb002",
-    "psy-114-1-psyb003",
-    "psy-114-1-psyb004",
-    "psy-114-1-psyb005",
-    "psy-114-1-psyb006"
-   ]
-  },
-  {
-   "name": "114 年公共衛生師",
-   "pids": [
-    "phs-114-1-phs001",
-    "phs-114-1-phs002",
-    "phs-114-1-phs003",
-    "phs-114-1-phs004",
-    "phs-114-1-phs005",
-    "phs-114-1-phs006"
    ]
   },
   {
@@ -2438,6 +214,198 @@
    ]
   },
   {
+   "name": "114 年移民行政特考",
+   "pids": [
+    "imm-114-1-immb003",
+    "imm-114-1-immb004",
+    "imm-114-1-immb005",
+    "imm-114-1-immb006",
+    "imm-114-1-immb007",
+    "imm-114-1-immc002",
+    "imm-114-1-immc003",
+    "imm-114-1-immc004",
+    "imm-114-1-immc005",
+    "imm-114-1-immc006"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "114 年退除役軍人轉任公務人員考試",
+   "pids": [
+    "vtr-114-1-vtra005",
+    "vtr-114-1-vtra006",
+    "vtr-114-1-vtra008",
+    "vtr-114-1-vtra009",
+    "vtr-114-1-vtrb003",
+    "vtr-114-1-vtrb004",
+    "vtr-114-1-vtrb006",
+    "vtr-114-1-vtrb008",
+    "vtr-114-1-vtrb009",
+    "vtr-114-1-vtrb012"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "114 年國家安全情報人員特考",
+   "pids": [
+    "nsi-114-1-nsia002",
+    "nsi-114-1-nsia003",
+    "nsi-114-1-nsib002",
+    "nsi-114-1-nsib003",
+    "nsi-114-1-nsib006",
+    "nsi-114-1-nsib007",
+    "nsi-114-1-nsib008",
+    "nsi-114-1-nsib009",
+    "nsi-114-1-nsib010"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "114 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-114-1-juda001",
+    "jud-114-1-juda002",
+    "jud-114-1-juda003",
+    "jud-114-1-juda004",
+    "jud-114-1-juda005",
+    "jud-114-1-judb001",
+    "jud-114-1-judb002",
+    "jud-114-1-judb005",
+    "jud-114-1-judb006",
+    "jud-114-1-judb007",
+    "jud-114-1-judb008",
+    "jud-114-1-judb010",
+    "jud-114-1-judb011",
+    "jud-114-1-judb012",
+    "jud-114-1-judb013",
+    "jud-114-1-judc002",
+    "jud-114-1-judc003",
+    "jud-114-1-judc004",
+    "jud-114-1-judc005",
+    "jud-114-1-judc006",
+    "jud-114-1-judc007"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "114 年醫事放射師",
+   "pids": [
+    "rad-114-1-rad1",
+    "rad-114-1-rad2",
+    "rad-114-1-rad3",
+    "rad-114-1-rad4",
+    "rad-114-1-rad5",
+    "rad-114-1-rad6",
+    "rad-114-2-rad1",
+    "rad-114-2-rad2",
+    "rad-114-2-rad3",
+    "rad-114-2-rad4",
+    "rad-114-2-rad5",
+    "rad-114-2-rad6"
+   ]
+  },
+  {
+   "name": "114 年呼吸治療師",
+   "pids": [
+    "rt-114-2-rt1",
+    "rt-114-2-rt2",
+    "rt-114-2-rt3",
+    "rt-114-2-rt4",
+    "rt-114-2-rt5",
+    "rt-114-2-rt6"
+   ]
+  },
+  {
+   "name": "114 年獸醫師",
+   "pids": [
+    "vet-114-2-vet1",
+    "vet-114-2-vet2",
+    "vet-114-2-vet3",
+    "vet-114-2-vet4",
+    "vet-114-2-vet5",
+    "vet-114-2-vet6"
+   ]
+  },
+  {
+   "name": "114 年助產師",
+   "pids": [
+    "mid-114-2-mid1",
+    "mid-114-2-mid2",
+    "mid-114-2-mid3",
+    "mid-114-2-mid4",
+    "mid-114-2-mid5"
+   ]
+  },
+  {
+   "name": "114 年驗光師",
+   "pids": [
+    "opt-114-2-opt1",
+    "opt-114-2-opt2",
+    "opt-114-2-opt3",
+    "opt-114-2-opt4",
+    "opt-114-2-opt5"
+   ]
+  },
+  {
+   "name": "114 年語言治療師",
+   "pids": [
+    "slp-114-2-slp1",
+    "slp-114-2-slp2",
+    "slp-114-2-slp3",
+    "slp-114-2-slp4",
+    "slp-114-2-slp5",
+    "slp-114-2-slp6"
+   ]
+  },
+  {
+   "name": "114 年聽力師",
+   "pids": [
+    "aud-114-2-aud1",
+    "aud-114-2-aud2",
+    "aud-114-2-aud3",
+    "aud-114-2-aud4",
+    "aud-114-2-aud5",
+    "aud-114-2-aud6"
+   ]
+  },
+  {
+   "name": "114 年牙體技術師",
+   "pids": [
+    "dtt-114-2-dtt1",
+    "dtt-114-2-dtt2",
+    "dtt-114-2-dtt3",
+    "dtt-114-2-dtt4"
+   ]
+  },
+  {
+   "name": "114 年心理師",
+   "pids": [
+    "psy-114-1-psya001",
+    "psy-114-1-psya002",
+    "psy-114-1-psya003",
+    "psy-114-1-psya004",
+    "psy-114-1-psya005",
+    "psy-114-1-psya006",
+    "psy-114-1-psyb001",
+    "psy-114-1-psyb002",
+    "psy-114-1-psyb003",
+    "psy-114-1-psyb004",
+    "psy-114-1-psyb005",
+    "psy-114-1-psyb006"
+   ]
+  },
+  {
+   "name": "114 年公共衛生師",
+   "pids": [
+    "phs-114-1-phs001",
+    "phs-114-1-phs002",
+    "phs-114-1-phs003",
+    "phs-114-1-phs004",
+    "phs-114-1-phs005",
+    "phs-114-1-phs006"
+   ]
+  },
+  {
    "name": "114 年關務、身障特考三等",
    "pids": [
     "cus-114-1-cusa002",
@@ -2498,6 +466,145 @@
    ]
   },
   {
+   "name": "113 年移民行政特考",
+   "pids": [
+    "imm-113-1-imma001",
+    "imm-113-1-immb002",
+    "imm-113-1-immb003",
+    "imm-113-1-immb004",
+    "imm-113-1-immb005",
+    "imm-113-1-immb006",
+    "imm-113-1-immb007",
+    "imm-113-1-immc002",
+    "imm-113-1-immc003",
+    "imm-113-1-immc004",
+    "imm-113-1-immc005",
+    "imm-113-1-immc006"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "113 年國家安全情報人員特考",
+   "pids": [
+    "nsi-113-1-nsia002",
+    "nsi-113-1-nsia003"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "113 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-113-1-juda001",
+    "jud-113-1-juda002",
+    "jud-113-1-juda003",
+    "jud-113-1-juda004",
+    "jud-113-1-judb001",
+    "jud-113-1-judb002",
+    "jud-113-1-judb006",
+    "jud-113-1-judb007",
+    "jud-113-1-judb008",
+    "jud-113-1-judb010",
+    "jud-113-1-judb011",
+    "jud-113-1-judb012",
+    "jud-113-1-judb013",
+    "jud-113-1-judc002",
+    "jud-113-1-judc003",
+    "jud-113-1-judc004",
+    "jud-113-1-judc005"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "113 年醫事放射師",
+   "pids": [
+    "rad-113-1-rad1",
+    "rad-113-1-rad2",
+    "rad-113-1-rad3",
+    "rad-113-1-rad4",
+    "rad-113-1-rad5",
+    "rad-113-1-rad6",
+    "rad-113-2-rad1",
+    "rad-113-2-rad2",
+    "rad-113-2-rad3",
+    "rad-113-2-rad4",
+    "rad-113-2-rad5",
+    "rad-113-2-rad6"
+   ]
+  },
+  {
+   "name": "113 年呼吸治療師",
+   "pids": [
+    "rt-113-2-rt1",
+    "rt-113-2-rt2",
+    "rt-113-2-rt3",
+    "rt-113-2-rt4",
+    "rt-113-2-rt5",
+    "rt-113-2-rt6"
+   ]
+  },
+  {
+   "name": "113 年獸醫師",
+   "pids": [
+    "vet-113-2-vet1",
+    "vet-113-2-vet2",
+    "vet-113-2-vet3",
+    "vet-113-2-vet4",
+    "vet-113-2-vet5",
+    "vet-113-2-vet6"
+   ]
+  },
+  {
+   "name": "113 年助產師",
+   "pids": [
+    "mid-113-2-mid1",
+    "mid-113-2-mid2",
+    "mid-113-2-mid3",
+    "mid-113-2-mid4",
+    "mid-113-2-mid5"
+   ]
+  },
+  {
+   "name": "113 年驗光師",
+   "pids": [
+    "opt-113-2-opt1",
+    "opt-113-2-opt2",
+    "opt-113-2-opt3",
+    "opt-113-2-opt4",
+    "opt-113-2-opt5"
+   ]
+  },
+  {
+   "name": "113 年語言治療師",
+   "pids": [
+    "slp-113-2-slp1",
+    "slp-113-2-slp2",
+    "slp-113-2-slp3",
+    "slp-113-2-slp4",
+    "slp-113-2-slp5",
+    "slp-113-2-slp6"
+   ]
+  },
+  {
+   "name": "113 年聽力師",
+   "pids": [
+    "aud-113-2-aud1",
+    "aud-113-2-aud2",
+    "aud-113-2-aud3",
+    "aud-113-2-aud4",
+    "aud-113-2-aud5",
+    "aud-113-2-aud6"
+   ]
+  },
+  {
+   "name": "113 年牙體技術師",
+   "pids": [
+    "dtt-113-2-dtt1",
+    "dtt-113-2-dtt2",
+    "dtt-113-2-dtt3",
+    "dtt-113-2-dtt4"
+   ]
+  },
+  {
    "name": "113 年關務、身障特考三等",
    "pids": [
     "cus-113-1-cusa001",
@@ -2553,6 +660,210 @@
     "cus-113-1-cusc022",
     "cus-113-1-cusc023",
     "cus-113-1-cusc024"
+   ]
+  },
+  {
+   "name": "113 年心理師",
+   "pids": [
+    "psy-113-1-psya001",
+    "psy-113-1-psya002",
+    "psy-113-1-psya003",
+    "psy-113-1-psya004",
+    "psy-113-1-psya005",
+    "psy-113-1-psya006",
+    "psy-113-1-psyb001",
+    "psy-113-1-psyb002",
+    "psy-113-1-psyb003",
+    "psy-113-1-psyb004",
+    "psy-113-1-psyb005",
+    "psy-113-1-psyb006"
+   ]
+  },
+  {
+   "name": "113 年公共衛生師",
+   "pids": [
+    "phs-113-1-phs001",
+    "phs-113-1-phs002",
+    "phs-113-1-phs003",
+    "phs-113-1-phs004",
+    "phs-113-1-phs005",
+    "phs-113-1-phs006"
+   ]
+  },
+  {
+   "name": "112 年鐵路特考",
+   "pids": [
+    "rai-112-1-raia004",
+    "rai-112-1-raia005",
+    "rai-112-1-raia006",
+    "rai-112-1-raia007",
+    "rai-112-1-raia011",
+    "rai-112-1-raia012",
+    "rai-112-1-raib002",
+    "rai-112-1-raib003",
+    "rai-112-1-raib005",
+    "rai-112-1-raib006",
+    "rai-112-1-raic002",
+    "rai-112-1-raic003",
+    "rai-112-1-raic004",
+    "rai-112-1-raic007",
+    "rai-112-1-raic009",
+    "rai-112-1-raic011",
+    "rai-112-1-raic012",
+    "rai-112-1-raic014",
+    "rai-112-1-raic015",
+    "rai-112-1-raic016",
+    "rai-112-1-raic017",
+    "rai-112-1-raic018",
+    "rai-112-1-raic019",
+    "rai-112-1-raic020",
+    "rai-112-1-raic021",
+    "rai-112-1-raic022",
+    "rai-112-1-raic023"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "112 年退除役軍人轉任公務人員考試",
+   "pids": [
+    "vtr-112-1-vtra008",
+    "vtr-112-1-vtra009",
+    "vtr-112-1-vtra010",
+    "vtr-112-1-vtra011",
+    "vtr-112-1-vtrb003",
+    "vtr-112-1-vtrb004",
+    "vtr-112-1-vtrb005",
+    "vtr-112-1-vtrb007",
+    "vtr-112-1-vtrb008",
+    "vtr-112-1-vtrb009",
+    "vtr-112-1-vtrb010"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "112 年國家安全情報人員特考",
+   "pids": [
+    "nsi-112-1-nsia002",
+    "nsi-112-1-nsia003",
+    "nsi-112-1-nsib006",
+    "nsi-112-1-nsib007",
+    "nsi-112-1-nsib008"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "112 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-112-1-juda001",
+    "jud-112-1-juda002",
+    "jud-112-1-juda003",
+    "jud-112-1-juda004",
+    "jud-112-1-juda005",
+    "jud-112-1-judb001",
+    "jud-112-1-judb002",
+    "jud-112-1-judb005",
+    "jud-112-1-judb006",
+    "jud-112-1-judb007",
+    "jud-112-1-judb008",
+    "jud-112-1-judb009",
+    "jud-112-1-judb010",
+    "jud-112-1-judb011",
+    "jud-112-1-judb012",
+    "jud-112-1-judc002",
+    "jud-112-1-judc003",
+    "jud-112-1-judc004",
+    "jud-112-1-judc005"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "112 年醫事放射師",
+   "pids": [
+    "rad-112-1-rad1",
+    "rad-112-1-rad2",
+    "rad-112-1-rad3",
+    "rad-112-1-rad4",
+    "rad-112-1-rad5",
+    "rad-112-1-rad6",
+    "rad-112-2-rad1",
+    "rad-112-2-rad2",
+    "rad-112-2-rad3",
+    "rad-112-2-rad4",
+    "rad-112-2-rad5",
+    "rad-112-2-rad6"
+   ]
+  },
+  {
+   "name": "112 年呼吸治療師",
+   "pids": [
+    "rt-112-2-rt1",
+    "rt-112-2-rt2",
+    "rt-112-2-rt3",
+    "rt-112-2-rt4",
+    "rt-112-2-rt5",
+    "rt-112-2-rt6"
+   ]
+  },
+  {
+   "name": "112 年獸醫師",
+   "pids": [
+    "vet-112-2-vet1",
+    "vet-112-2-vet2",
+    "vet-112-2-vet3",
+    "vet-112-2-vet4",
+    "vet-112-2-vet5",
+    "vet-112-2-vet6"
+   ]
+  },
+  {
+   "name": "112 年助產師",
+   "pids": [
+    "mid-112-2-mid1",
+    "mid-112-2-mid2",
+    "mid-112-2-mid3",
+    "mid-112-2-mid4",
+    "mid-112-2-mid5"
+   ]
+  },
+  {
+   "name": "112 年驗光師",
+   "pids": [
+    "opt-112-2-opt1",
+    "opt-112-2-opt2",
+    "opt-112-2-opt3",
+    "opt-112-2-opt4",
+    "opt-112-2-opt5"
+   ]
+  },
+  {
+   "name": "112 年語言治療師",
+   "pids": [
+    "slp-112-2-slp1",
+    "slp-112-2-slp2",
+    "slp-112-2-slp3",
+    "slp-112-2-slp4",
+    "slp-112-2-slp5",
+    "slp-112-2-slp6"
+   ]
+  },
+  {
+   "name": "112 年聽力師",
+   "pids": [
+    "aud-112-2-aud1",
+    "aud-112-2-aud2",
+    "aud-112-2-aud3",
+    "aud-112-2-aud4",
+    "aud-112-2-aud5",
+    "aud-112-2-aud6"
+   ]
+  },
+  {
+   "name": "112 年牙體技術師",
+   "pids": [
+    "dtt-112-2-dtt1",
+    "dtt-112-2-dtt2",
+    "dtt-112-2-dtt3",
+    "dtt-112-2-dtt4"
    ]
   },
   {
@@ -2615,6 +926,188 @@
    ]
   },
   {
+   "name": "112 年心理師",
+   "pids": [
+    "psy-112-1-psya001",
+    "psy-112-1-psya002",
+    "psy-112-1-psya003",
+    "psy-112-1-psya004",
+    "psy-112-1-psya005",
+    "psy-112-1-psya006",
+    "psy-112-1-psyb001",
+    "psy-112-1-psyb002",
+    "psy-112-1-psyb003",
+    "psy-112-1-psyb004",
+    "psy-112-1-psyb005",
+    "psy-112-1-psyb006"
+   ]
+  },
+  {
+   "name": "112 年公共衛生師",
+   "pids": [
+    "phs-112-1-phs001",
+    "phs-112-1-phs003",
+    "phs-112-1-phs004",
+    "phs-112-1-phs005",
+    "phs-112-1-phs006"
+   ]
+  },
+  {
+   "name": "111 年鐵路特考",
+   "pids": [
+    "rai-111-1-raia004",
+    "rai-111-1-raia005",
+    "rai-111-1-raia006",
+    "rai-111-1-raia007",
+    "rai-111-1-raia011",
+    "rai-111-1-raia012",
+    "rai-111-1-raib002",
+    "rai-111-1-raib005",
+    "rai-111-1-raib006",
+    "rai-111-1-raic002",
+    "rai-111-1-raic003",
+    "rai-111-1-raic004",
+    "rai-111-1-raic007",
+    "rai-111-1-raic009",
+    "rai-111-1-raic011",
+    "rai-111-1-raic012",
+    "rai-111-1-raic014",
+    "rai-111-1-raic015",
+    "rai-111-1-raic016",
+    "rai-111-1-raic017",
+    "rai-111-1-raic018",
+    "rai-111-1-raic019",
+    "rai-111-1-raic020",
+    "rai-111-1-raic021",
+    "rai-111-1-raic022",
+    "rai-111-1-raic023"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "111 年國家安全情報人員特考",
+   "pids": [
+    "nsi-111-1-nsia002",
+    "nsi-111-1-nsia003"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "111 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-111-1-juda001",
+    "jud-111-1-juda002",
+    "jud-111-1-juda003",
+    "jud-111-1-juda004",
+    "jud-111-1-juda005",
+    "jud-111-1-judb001",
+    "jud-111-1-judb002",
+    "jud-111-1-judb005",
+    "jud-111-1-judb006",
+    "jud-111-1-judb007",
+    "jud-111-1-judb008",
+    "jud-111-1-judb009",
+    "jud-111-1-judb010",
+    "jud-111-1-judb011",
+    "jud-111-1-judb012",
+    "jud-111-1-judc002",
+    "jud-111-1-judc003",
+    "jud-111-1-judc004",
+    "jud-111-1-judc005"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "111 年醫事放射師",
+   "pids": [
+    "rad-111-1-rad1",
+    "rad-111-1-rad2",
+    "rad-111-1-rad3",
+    "rad-111-1-rad4",
+    "rad-111-1-rad5",
+    "rad-111-1-rad6",
+    "rad-111-2-rad1",
+    "rad-111-2-rad2",
+    "rad-111-2-rad3",
+    "rad-111-2-rad4",
+    "rad-111-2-rad5",
+    "rad-111-2-rad6"
+   ]
+  },
+  {
+   "name": "111 年呼吸治療師",
+   "pids": [
+    "rt-111-2-rt1",
+    "rt-111-2-rt2",
+    "rt-111-2-rt3",
+    "rt-111-2-rt4",
+    "rt-111-2-rt5",
+    "rt-111-2-rt6"
+   ]
+  },
+  {
+   "name": "111 年獸醫師",
+   "pids": [
+    "vet-111-2-vet1",
+    "vet-111-2-vet2",
+    "vet-111-2-vet3",
+    "vet-111-2-vet4",
+    "vet-111-2-vet5",
+    "vet-111-2-vet6"
+   ]
+  },
+  {
+   "name": "111 年助產師",
+   "pids": [
+    "mid-111-2-mid1",
+    "mid-111-2-mid2",
+    "mid-111-2-mid3",
+    "mid-111-2-mid4",
+    "mid-111-2-mid5"
+   ]
+  },
+  {
+   "name": "111 年驗光師",
+   "pids": [
+    "opt-111-2-opt1",
+    "opt-111-2-opt2",
+    "opt-111-2-opt3",
+    "opt-111-2-opt4",
+    "opt-111-2-opt5"
+   ]
+  },
+  {
+   "name": "111 年語言治療師",
+   "pids": [
+    "slp-111-2-slp1",
+    "slp-111-2-slp2",
+    "slp-111-2-slp3",
+    "slp-111-2-slp4",
+    "slp-111-2-slp5",
+    "slp-111-2-slp6"
+   ]
+  },
+  {
+   "name": "111 年聽力師",
+   "pids": [
+    "aud-111-2-aud1",
+    "aud-111-2-aud2",
+    "aud-111-2-aud3",
+    "aud-111-2-aud4",
+    "aud-111-2-aud5",
+    "aud-111-2-aud6"
+   ]
+  },
+  {
+   "name": "111 年牙體技術師",
+   "pids": [
+    "dtt-111-2-dtt1",
+    "dtt-111-2-dtt2",
+    "dtt-111-2-dtt3",
+    "dtt-111-2-dtt4"
+   ]
+  },
+  {
    "name": "111 年關務、身障特考三等",
    "pids": [
     "cus-111-1-cusa001",
@@ -2669,6 +1162,211 @@
    ]
   },
   {
+   "name": "111 年心理師",
+   "pids": [
+    "psy-111-1-psya001",
+    "psy-111-1-psya002",
+    "psy-111-1-psya003",
+    "psy-111-1-psya004",
+    "psy-111-1-psya005",
+    "psy-111-1-psya006",
+    "psy-111-1-psyb001",
+    "psy-111-1-psyb002",
+    "psy-111-1-psyb003",
+    "psy-111-1-psyb004",
+    "psy-111-1-psyb005",
+    "psy-111-1-psyb006"
+   ]
+  },
+  {
+   "name": "111 年公共衛生師",
+   "pids": [
+    "phs-111-1-phs001",
+    "phs-111-1-phs002",
+    "phs-111-1-phs003",
+    "phs-111-1-phs004",
+    "phs-111-1-phs005",
+    "phs-111-1-phs006"
+   ]
+  },
+  {
+   "name": "110 年鐵路特考",
+   "pids": [
+    "rai-110-1-raia002",
+    "rai-110-1-raia004",
+    "rai-110-1-raia005",
+    "rai-110-1-raia006",
+    "rai-110-1-raia007",
+    "rai-110-1-raia009",
+    "rai-110-1-raia011",
+    "rai-110-1-raia012",
+    "rai-110-1-raib002",
+    "rai-110-1-raib003",
+    "rai-110-1-raib005",
+    "rai-110-1-raib006",
+    "rai-110-1-raic002",
+    "rai-110-1-raic003",
+    "rai-110-1-raic004",
+    "rai-110-1-raic007",
+    "rai-110-1-raic009",
+    "rai-110-1-raic011",
+    "rai-110-1-raic012",
+    "rai-110-1-raic014",
+    "rai-110-1-raic015",
+    "rai-110-1-raic016",
+    "rai-110-1-raic017",
+    "rai-110-1-raic018",
+    "rai-110-1-raic019",
+    "rai-110-1-raic020",
+    "rai-110-1-raic021",
+    "rai-110-1-raic022",
+    "rai-110-1-raic023"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "110 年退除役軍人轉任公務人員考試",
+   "pids": [
+    "vtr-110-1-vtra008",
+    "vtr-110-1-vtra009",
+    "vtr-110-1-vtra010",
+    "vtr-110-1-vtra011",
+    "vtr-110-1-vtrb003",
+    "vtr-110-1-vtrb004",
+    "vtr-110-1-vtrb005",
+    "vtr-110-1-vtrb007",
+    "vtr-110-1-vtrb008",
+    "vtr-110-1-vtrb009",
+    "vtr-110-1-vtrb010"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "110 年國家安全情報人員特考",
+   "pids": [
+    "nsi-110-1-nsia002",
+    "nsi-110-1-nsia003",
+    "nsi-110-1-nsib006",
+    "nsi-110-1-nsib007",
+    "nsi-110-1-nsib008"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "110 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-110-1-juda001",
+    "jud-110-1-juda002",
+    "jud-110-1-juda003",
+    "jud-110-1-juda004",
+    "jud-110-1-juda005",
+    "jud-110-1-judb001",
+    "jud-110-1-judb002",
+    "jud-110-1-judb006",
+    "jud-110-1-judb007",
+    "jud-110-1-judb008",
+    "jud-110-1-judb009",
+    "jud-110-1-judb010",
+    "jud-110-1-judb011",
+    "jud-110-1-judb012",
+    "jud-110-1-judc002",
+    "jud-110-1-judc003",
+    "jud-110-1-judc004",
+    "jud-110-1-judc005"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "110 年醫事放射師",
+   "pids": [
+    "rad-110-1-rad1",
+    "rad-110-1-rad2",
+    "rad-110-1-rad3",
+    "rad-110-1-rad4",
+    "rad-110-1-rad5",
+    "rad-110-1-rad6",
+    "rad-110-2-rad1",
+    "rad-110-2-rad2",
+    "rad-110-2-rad3",
+    "rad-110-2-rad4",
+    "rad-110-2-rad5",
+    "rad-110-2-rad6"
+   ]
+  },
+  {
+   "name": "110 年呼吸治療師",
+   "pids": [
+    "rt-110-2-rt1",
+    "rt-110-2-rt2",
+    "rt-110-2-rt3",
+    "rt-110-2-rt4",
+    "rt-110-2-rt5",
+    "rt-110-2-rt6"
+   ]
+  },
+  {
+   "name": "110 年獸醫師",
+   "pids": [
+    "vet-110-2-vet1",
+    "vet-110-2-vet2",
+    "vet-110-2-vet3",
+    "vet-110-2-vet4",
+    "vet-110-2-vet5",
+    "vet-110-2-vet6"
+   ]
+  },
+  {
+   "name": "110 年助產師",
+   "pids": [
+    "mid-110-2-mid1",
+    "mid-110-2-mid2",
+    "mid-110-2-mid3",
+    "mid-110-2-mid4",
+    "mid-110-2-mid5"
+   ]
+  },
+  {
+   "name": "110 年驗光師",
+   "pids": [
+    "opt-110-2-opt1",
+    "opt-110-2-opt2",
+    "opt-110-2-opt3",
+    "opt-110-2-opt4",
+    "opt-110-2-opt5"
+   ]
+  },
+  {
+   "name": "110 年語言治療師",
+   "pids": [
+    "slp-110-2-slp1",
+    "slp-110-2-slp2",
+    "slp-110-2-slp3",
+    "slp-110-2-slp4",
+    "slp-110-2-slp5",
+    "slp-110-2-slp6"
+   ]
+  },
+  {
+   "name": "110 年聽力師",
+   "pids": [
+    "aud-110-2-aud1",
+    "aud-110-2-aud2",
+    "aud-110-2-aud3",
+    "aud-110-2-aud4",
+    "aud-110-2-aud5",
+    "aud-110-2-aud6"
+   ]
+  },
+  {
+   "name": "110 年牙體技術師",
+   "pids": [
+    "dtt-110-2-dtt1",
+    "dtt-110-2-dtt2",
+    "dtt-110-2-dtt3",
+    "dtt-110-2-dtt4"
+   ]
+  },
+  {
    "name": "110 年關務、身障特考三等",
    "pids": [
     "cus-110-1-cusa001",
@@ -2720,6 +1418,201 @@
     "cus-110-1-cusc024",
     "cus-110-1-cusc025",
     "cus-110-1-cusc026"
+   ]
+  },
+  {
+   "name": "110 年心理師",
+   "pids": [
+    "psy-110-1-psya001",
+    "psy-110-1-psya002",
+    "psy-110-1-psya003",
+    "psy-110-1-psya004",
+    "psy-110-1-psya005",
+    "psy-110-1-psya006",
+    "psy-110-1-psyb001",
+    "psy-110-1-psyb002",
+    "psy-110-1-psyb003",
+    "psy-110-1-psyb004",
+    "psy-110-1-psyb005",
+    "psy-110-1-psyb006"
+   ]
+  },
+  {
+   "name": "110 年公共衛生師",
+   "pids": [
+    "phs-110-1-phs001",
+    "phs-110-1-phs002",
+    "phs-110-1-phs003",
+    "phs-110-1-phs004",
+    "phs-110-1-phs005",
+    "phs-110-1-phs006"
+   ]
+  },
+  {
+   "name": "109 年鐵路特考",
+   "pids": [
+    "rai-109-1-raia002",
+    "rai-109-1-raia004",
+    "rai-109-1-raia005",
+    "rai-109-1-raia006",
+    "rai-109-1-raia007",
+    "rai-109-1-raia011",
+    "rai-109-1-raia012",
+    "rai-109-1-raib002",
+    "rai-109-1-raib003",
+    "rai-109-1-raib005",
+    "rai-109-1-raib006",
+    "rai-109-1-raic002",
+    "rai-109-1-raic003",
+    "rai-109-1-raic004",
+    "rai-109-1-raic007",
+    "rai-109-1-raic009",
+    "rai-109-1-raic011",
+    "rai-109-1-raic012",
+    "rai-109-1-raic014",
+    "rai-109-1-raic015",
+    "rai-109-1-raic016",
+    "rai-109-1-raic017",
+    "rai-109-1-raic018",
+    "rai-109-1-raic019",
+    "rai-109-1-raic020",
+    "rai-109-1-raic021",
+    "rai-109-1-raic022",
+    "rai-109-1-raic023"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "109 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-109-1-juda001",
+    "jud-109-1-juda002",
+    "jud-109-1-juda003",
+    "jud-109-1-juda004",
+    "jud-109-1-juda005",
+    "jud-109-1-judb001",
+    "jud-109-1-judb002",
+    "jud-109-1-judb003",
+    "jud-109-1-judb004",
+    "jud-109-1-judb006",
+    "jud-109-1-judb007",
+    "jud-109-1-judb008",
+    "jud-109-1-judb009",
+    "jud-109-1-judb010",
+    "jud-109-1-judb011",
+    "jud-109-1-judb012",
+    "jud-109-1-judc002",
+    "jud-109-1-judc003",
+    "jud-109-1-judc004",
+    "jud-109-1-judc005"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "109 年醫事放射師",
+   "pids": [
+    "rad-109-1-rad1",
+    "rad-109-1-rad2",
+    "rad-109-1-rad3",
+    "rad-109-1-rad4",
+    "rad-109-1-rad5",
+    "rad-109-1-rad6",
+    "rad-109-2-rad1",
+    "rad-109-2-rad2",
+    "rad-109-2-rad3",
+    "rad-109-2-rad4",
+    "rad-109-2-rad5",
+    "rad-109-2-rad6"
+   ]
+  },
+  {
+   "name": "109 年呼吸治療師",
+   "pids": [
+    "rt-109-1-rt1",
+    "rt-109-1-rt2",
+    "rt-109-1-rt3",
+    "rt-109-1-rt4",
+    "rt-109-1-rt5",
+    "rt-109-1-rt6",
+    "rt-109-2-rt1",
+    "rt-109-2-rt2",
+    "rt-109-2-rt3",
+    "rt-109-2-rt4",
+    "rt-109-2-rt5",
+    "rt-109-2-rt6"
+   ]
+  },
+  {
+   "name": "109 年獸醫師",
+   "pids": [
+    "vet-109-1-vet1",
+    "vet-109-1-vet2",
+    "vet-109-1-vet3",
+    "vet-109-1-vet4",
+    "vet-109-1-vet5",
+    "vet-109-1-vet6",
+    "vet-109-2-vet1",
+    "vet-109-2-vet2",
+    "vet-109-2-vet3",
+    "vet-109-2-vet4",
+    "vet-109-2-vet5",
+    "vet-109-2-vet6"
+   ]
+  },
+  {
+   "name": "109 年助產師",
+   "pids": [
+    "mid-109-2-mid1",
+    "mid-109-2-mid2",
+    "mid-109-2-mid3",
+    "mid-109-2-mid4",
+    "mid-109-2-mid5"
+   ]
+  },
+  {
+   "name": "109 年驗光師",
+   "pids": [
+    "opt-109-1-opt1",
+    "opt-109-1-opt2",
+    "opt-109-1-opt3",
+    "opt-109-1-opt4",
+    "opt-109-1-opt5",
+    "opt-109-2-opt1",
+    "opt-109-2-opt2",
+    "opt-109-2-opt3",
+    "opt-109-2-opt4",
+    "opt-109-2-opt5"
+   ]
+  },
+  {
+   "name": "109 年語言治療師",
+   "pids": [
+    "slp-109-2-slp1",
+    "slp-109-2-slp2",
+    "slp-109-2-slp3",
+    "slp-109-2-slp4",
+    "slp-109-2-slp5",
+    "slp-109-2-slp6"
+   ]
+  },
+  {
+   "name": "109 年聽力師",
+   "pids": [
+    "aud-109-2-aud1",
+    "aud-109-2-aud2",
+    "aud-109-2-aud3",
+    "aud-109-2-aud4",
+    "aud-109-2-aud5",
+    "aud-109-2-aud6"
+   ]
+  },
+  {
+   "name": "109 年牙體技術師",
+   "pids": [
+    "dtt-109-2-dtt1",
+    "dtt-109-2-dtt2",
+    "dtt-109-2-dtt3",
+    "dtt-109-2-dtt4"
    ]
   },
   {
@@ -2780,6 +1673,225 @@
    ]
   },
   {
+   "name": "109 年心理師",
+   "pids": [
+    "psy-109-1-psya001",
+    "psy-109-1-psya002",
+    "psy-109-1-psya003",
+    "psy-109-1-psya004",
+    "psy-109-1-psya005",
+    "psy-109-1-psya006",
+    "psy-109-1-psyb001",
+    "psy-109-1-psyb002",
+    "psy-109-1-psyb003",
+    "psy-109-1-psyb004",
+    "psy-109-1-psyb005",
+    "psy-109-1-psyb006",
+    "psy-109-2-psya001",
+    "psy-109-2-psya002",
+    "psy-109-2-psya003",
+    "psy-109-2-psya004",
+    "psy-109-2-psya005",
+    "psy-109-2-psya006",
+    "psy-109-2-psyb001",
+    "psy-109-2-psyb002",
+    "psy-109-2-psyb003",
+    "psy-109-2-psyb004",
+    "psy-109-2-psyb005",
+    "psy-109-2-psyb006"
+   ]
+  },
+  {
+   "name": "108 年消防設備師、消防設備士",
+   "pids": [
+    "fir-108-1-f001",
+    "fir-108-1-h001",
+    "fir-108-1-h002",
+    "fir-108-1-h003",
+    "fir-108-1-h004"
+   ]
+  },
+  {
+   "name": "108 年鐵路特考",
+   "pids": [
+    "rai-108-1-raia004",
+    "rai-108-1-raia005",
+    "rai-108-1-raia006",
+    "rai-108-1-raia007",
+    "rai-108-1-raia009",
+    "rai-108-1-raia011",
+    "rai-108-1-raia012",
+    "rai-108-1-raib002",
+    "rai-108-1-raib005",
+    "rai-108-1-raib006",
+    "rai-108-1-raic002",
+    "rai-108-1-raic003",
+    "rai-108-1-raic004",
+    "rai-108-1-raic007",
+    "rai-108-1-raic009",
+    "rai-108-1-raic011",
+    "rai-108-1-raic012",
+    "rai-108-1-raic014",
+    "rai-108-1-raic015",
+    "rai-108-1-raic016",
+    "rai-108-1-raic017",
+    "rai-108-1-raic018",
+    "rai-108-1-raic021",
+    "rai-108-1-raic022",
+    "rai-108-1-raic023"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "108 年退除役軍人轉任公務人員考試",
+   "pids": [
+    "vtr-108-1-vtra008",
+    "vtr-108-1-vtra009",
+    "vtr-108-1-vtra010",
+    "vtr-108-1-vtra011",
+    "vtr-108-1-vtrb003",
+    "vtr-108-1-vtrb004",
+    "vtr-108-1-vtrb005",
+    "vtr-108-1-vtrb006",
+    "vtr-108-1-vtrb007",
+    "vtr-108-1-vtrb008",
+    "vtr-108-1-vtrb009",
+    "vtr-108-1-vtrb010"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "108 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-108-1-juda001",
+    "jud-108-1-juda002",
+    "jud-108-1-juda003",
+    "jud-108-1-juda004",
+    "jud-108-1-juda005",
+    "jud-108-1-judb001",
+    "jud-108-1-judb002",
+    "jud-108-1-judb006",
+    "jud-108-1-judb007",
+    "jud-108-1-judb008",
+    "jud-108-1-judb009",
+    "jud-108-1-judb010",
+    "jud-108-1-judb011",
+    "jud-108-1-judb012",
+    "jud-108-1-judc002",
+    "jud-108-1-judc003",
+    "jud-108-1-judc004",
+    "jud-108-1-judc005"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "108 年醫事放射師",
+   "pids": [
+    "rad-108-1-rad1",
+    "rad-108-1-rad2",
+    "rad-108-1-rad3",
+    "rad-108-1-rad4",
+    "rad-108-1-rad5",
+    "rad-108-1-rad6",
+    "rad-108-2-rad1",
+    "rad-108-2-rad2",
+    "rad-108-2-rad3",
+    "rad-108-2-rad4",
+    "rad-108-2-rad5",
+    "rad-108-2-rad6"
+   ]
+  },
+  {
+   "name": "108 年呼吸治療師",
+   "pids": [
+    "rt-108-1-rt1",
+    "rt-108-1-rt2",
+    "rt-108-1-rt3",
+    "rt-108-1-rt4",
+    "rt-108-1-rt5",
+    "rt-108-1-rt6",
+    "rt-108-2-rt1",
+    "rt-108-2-rt2",
+    "rt-108-2-rt3",
+    "rt-108-2-rt4",
+    "rt-108-2-rt5",
+    "rt-108-2-rt6"
+   ]
+  },
+  {
+   "name": "108 年獸醫師",
+   "pids": [
+    "vet-108-1-vet1",
+    "vet-108-1-vet2",
+    "vet-108-1-vet3",
+    "vet-108-1-vet4",
+    "vet-108-1-vet5",
+    "vet-108-1-vet6",
+    "vet-108-2-vet1",
+    "vet-108-2-vet2",
+    "vet-108-2-vet3",
+    "vet-108-2-vet4",
+    "vet-108-2-vet5",
+    "vet-108-2-vet6"
+   ]
+  },
+  {
+   "name": "108 年助產師",
+   "pids": [
+    "mid-108-2-mid1",
+    "mid-108-2-mid2",
+    "mid-108-2-mid3",
+    "mid-108-2-mid4",
+    "mid-108-2-mid5"
+   ]
+  },
+  {
+   "name": "108 年驗光師",
+   "pids": [
+    "opt-108-1-opt1",
+    "opt-108-1-opt2",
+    "opt-108-1-opt3",
+    "opt-108-1-opt4",
+    "opt-108-1-opt5",
+    "opt-108-2-opt1",
+    "opt-108-2-opt2",
+    "opt-108-2-opt3",
+    "opt-108-2-opt4",
+    "opt-108-2-opt5"
+   ]
+  },
+  {
+   "name": "108 年語言治療師",
+   "pids": [
+    "slp-108-2-slp1",
+    "slp-108-2-slp2",
+    "slp-108-2-slp3",
+    "slp-108-2-slp4",
+    "slp-108-2-slp5",
+    "slp-108-2-slp6"
+   ]
+  },
+  {
+   "name": "108 年聽力師",
+   "pids": [
+    "aud-108-2-aud1",
+    "aud-108-2-aud2",
+    "aud-108-2-aud3",
+    "aud-108-2-aud4",
+    "aud-108-2-aud5",
+    "aud-108-2-aud6"
+   ]
+  },
+  {
+   "name": "108 年牙體技術師",
+   "pids": [
+    "dtt-108-2-dtt1",
+    "dtt-108-2-dtt2",
+    "dtt-108-2-dtt3",
+    "dtt-108-2-dtt4"
+   ]
+  },
+  {
    "name": "108 年關務、身障特考三等",
    "pids": [
     "cus-108-1-cusa001",
@@ -2832,6 +1944,177 @@
     "cus-108-1-cusc022",
     "cus-108-1-cusc023",
     "cus-108-1-cusc024"
+   ]
+  },
+  {
+   "name": "107 年消防設備師、消防設備士",
+   "pids": [
+    "fir-107-1-f001",
+    "fir-107-1-h001",
+    "fir-107-1-h002",
+    "fir-107-1-h003",
+    "fir-107-1-h004"
+   ]
+  },
+  {
+   "name": "107 年鐵路特考",
+   "pids": [
+    "rai-107-1-raia002",
+    "rai-107-1-raia004",
+    "rai-107-1-raia005",
+    "rai-107-1-raia006",
+    "rai-107-1-raia007",
+    "rai-107-1-raia009",
+    "rai-107-1-raia011",
+    "rai-107-1-raia012",
+    "rai-107-1-raib002",
+    "rai-107-1-raib003",
+    "rai-107-1-raib005",
+    "rai-107-1-raib006",
+    "rai-107-1-raib008",
+    "rai-107-1-raic002",
+    "rai-107-1-raic003",
+    "rai-107-1-raic004",
+    "rai-107-1-raic007",
+    "rai-107-1-raic009",
+    "rai-107-1-raic011",
+    "rai-107-1-raic012",
+    "rai-107-1-raic014",
+    "rai-107-1-raic015",
+    "rai-107-1-raic016",
+    "rai-107-1-raic017",
+    "rai-107-1-raic018",
+    "rai-107-1-raic019",
+    "rai-107-1-raic020",
+    "rai-107-1-raic021",
+    "rai-107-1-raic022",
+    "rai-107-1-raic023"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "107 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-107-1-juda001",
+    "jud-107-1-juda002",
+    "jud-107-1-juda003",
+    "jud-107-1-juda004",
+    "jud-107-1-judb001",
+    "jud-107-1-judb002",
+    "jud-107-1-judb003",
+    "jud-107-1-judb004",
+    "jud-107-1-judc002",
+    "jud-107-1-judc003",
+    "jud-107-1-judc004",
+    "jud-107-1-judc005"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "107 年醫事放射師",
+   "pids": [
+    "rad-107-1-rad1",
+    "rad-107-1-rad2",
+    "rad-107-1-rad3",
+    "rad-107-1-rad4",
+    "rad-107-1-rad5",
+    "rad-107-1-rad6",
+    "rad-107-2-rad1",
+    "rad-107-2-rad2",
+    "rad-107-2-rad3",
+    "rad-107-2-rad4",
+    "rad-107-2-rad5",
+    "rad-107-2-rad6"
+   ]
+  },
+  {
+   "name": "107 年呼吸治療師",
+   "pids": [
+    "rt-107-1-rt1",
+    "rt-107-1-rt2",
+    "rt-107-1-rt3",
+    "rt-107-1-rt4",
+    "rt-107-1-rt5",
+    "rt-107-1-rt6",
+    "rt-107-2-rt1",
+    "rt-107-2-rt2",
+    "rt-107-2-rt3",
+    "rt-107-2-rt4",
+    "rt-107-2-rt5",
+    "rt-107-2-rt6"
+   ]
+  },
+  {
+   "name": "107 年獸醫師",
+   "pids": [
+    "vet-107-1-vet1",
+    "vet-107-1-vet2",
+    "vet-107-1-vet3",
+    "vet-107-1-vet4",
+    "vet-107-1-vet5",
+    "vet-107-1-vet6",
+    "vet-107-2-vet1",
+    "vet-107-2-vet2",
+    "vet-107-2-vet3",
+    "vet-107-2-vet4",
+    "vet-107-2-vet5",
+    "vet-107-2-vet6"
+   ]
+  },
+  {
+   "name": "107 年助產師",
+   "pids": [
+    "mid-107-2-mid1",
+    "mid-107-2-mid2",
+    "mid-107-2-mid3",
+    "mid-107-2-mid4",
+    "mid-107-2-mid5"
+   ]
+  },
+  {
+   "name": "107 年驗光師",
+   "pids": [
+    "opt-107-1-opt1",
+    "opt-107-1-opt2",
+    "opt-107-1-opt3",
+    "opt-107-1-opt4",
+    "opt-107-1-opt5",
+    "opt-107-2-opt1",
+    "opt-107-2-opt2",
+    "opt-107-2-opt3",
+    "opt-107-2-opt4",
+    "opt-107-2-opt5"
+   ]
+  },
+  {
+   "name": "107 年語言治療師",
+   "pids": [
+    "slp-107-2-slp1",
+    "slp-107-2-slp2",
+    "slp-107-2-slp3",
+    "slp-107-2-slp4",
+    "slp-107-2-slp5",
+    "slp-107-2-slp6"
+   ]
+  },
+  {
+   "name": "107 年聽力師",
+   "pids": [
+    "aud-107-2-aud1",
+    "aud-107-2-aud2",
+    "aud-107-2-aud3",
+    "aud-107-2-aud4",
+    "aud-107-2-aud5",
+    "aud-107-2-aud6"
+   ]
+  },
+  {
+   "name": "107 年牙體技術師",
+   "pids": [
+    "dtt-107-2-dtt1",
+    "dtt-107-2-dtt2",
+    "dtt-107-2-dtt3",
+    "dtt-107-2-dtt4"
    ]
   },
   {
@@ -2894,6 +2177,189 @@
    ]
   },
   {
+   "name": "106 年消防設備師、消防設備士",
+   "pids": [
+    "fir-106-1-f001",
+    "fir-106-1-h001",
+    "fir-106-1-h002",
+    "fir-106-1-h003",
+    "fir-106-1-h004"
+   ]
+  },
+  {
+   "name": "106 年鐵路特考",
+   "pids": [
+    "rai-106-1-raia002",
+    "rai-106-1-raia004",
+    "rai-106-1-raia005",
+    "rai-106-1-raia006",
+    "rai-106-1-raia007",
+    "rai-106-1-raia009",
+    "rai-106-1-raib002",
+    "rai-106-1-raib003",
+    "rai-106-1-raib005",
+    "rai-106-1-raib006",
+    "rai-106-1-raib008",
+    "rai-106-1-raic002",
+    "rai-106-1-raic003",
+    "rai-106-1-raic004",
+    "rai-106-1-raic006",
+    "rai-106-1-raic007",
+    "rai-106-1-raic009",
+    "rai-106-1-raic011",
+    "rai-106-1-raic012",
+    "rai-106-1-raic014",
+    "rai-106-1-raic015",
+    "rai-106-1-raic016",
+    "rai-106-1-raic017",
+    "rai-106-1-raic018",
+    "rai-106-1-raic019",
+    "rai-106-1-raic020",
+    "rai-106-1-raic021",
+    "rai-106-1-raic022",
+    "rai-106-1-raic023"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "106 年退除役軍人轉任公務人員考試",
+   "pids": [
+    "vtr-106-1-vtra008",
+    "vtr-106-1-vtra009",
+    "vtr-106-1-vtra010",
+    "vtr-106-1-vtra011",
+    "vtr-106-1-vtrb003",
+    "vtr-106-1-vtrb004",
+    "vtr-106-1-vtrb005",
+    "vtr-106-1-vtrb007",
+    "vtr-106-1-vtrb008",
+    "vtr-106-1-vtrb009",
+    "vtr-106-1-vtrb010"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "106 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-106-1-juda001",
+    "jud-106-1-juda002",
+    "jud-106-1-juda003",
+    "jud-106-1-juda004",
+    "jud-106-1-juda005",
+    "jud-106-1-judb001",
+    "jud-106-1-judb002",
+    "jud-106-1-judb003",
+    "jud-106-1-judb004",
+    "jud-106-1-judb005",
+    "jud-106-1-judc002",
+    "jud-106-1-judc003",
+    "jud-106-1-judc004",
+    "jud-106-1-judc005"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "106 年醫事放射師",
+   "pids": [
+    "rad-106-1-rad1",
+    "rad-106-1-rad2",
+    "rad-106-1-rad3",
+    "rad-106-1-rad4",
+    "rad-106-1-rad5",
+    "rad-106-1-rad6",
+    "rad-106-2-rad1",
+    "rad-106-2-rad2",
+    "rad-106-2-rad3",
+    "rad-106-2-rad4",
+    "rad-106-2-rad5",
+    "rad-106-2-rad6"
+   ]
+  },
+  {
+   "name": "106 年呼吸治療師",
+   "pids": [
+    "rt-106-1-rt1",
+    "rt-106-1-rt2",
+    "rt-106-1-rt3",
+    "rt-106-1-rt4",
+    "rt-106-1-rt5",
+    "rt-106-1-rt6",
+    "rt-106-2-rt1",
+    "rt-106-2-rt2",
+    "rt-106-2-rt3",
+    "rt-106-2-rt4",
+    "rt-106-2-rt5",
+    "rt-106-2-rt6"
+   ]
+  },
+  {
+   "name": "106 年獸醫師",
+   "pids": [
+    "vet-106-1-vet1",
+    "vet-106-1-vet2",
+    "vet-106-1-vet3",
+    "vet-106-1-vet4",
+    "vet-106-1-vet5",
+    "vet-106-1-vet6",
+    "vet-106-2-vet1",
+    "vet-106-2-vet2",
+    "vet-106-2-vet3",
+    "vet-106-2-vet4",
+    "vet-106-2-vet5",
+    "vet-106-2-vet6"
+   ]
+  },
+  {
+   "name": "106 年助產師",
+   "pids": [
+    "mid-106-2-mid1",
+    "mid-106-2-mid2",
+    "mid-106-2-mid3",
+    "mid-106-2-mid4",
+    "mid-106-2-mid5"
+   ]
+  },
+  {
+   "name": "106 年驗光師",
+   "pids": [
+    "opt-106-2-opt1",
+    "opt-106-2-opt2",
+    "opt-106-2-opt3",
+    "opt-106-2-opt4",
+    "opt-106-2-opt5"
+   ]
+  },
+  {
+   "name": "106 年語言治療師",
+   "pids": [
+    "slp-106-2-slp1",
+    "slp-106-2-slp2",
+    "slp-106-2-slp3",
+    "slp-106-2-slp4",
+    "slp-106-2-slp5",
+    "slp-106-2-slp6"
+   ]
+  },
+  {
+   "name": "106 年聽力師",
+   "pids": [
+    "aud-106-2-aud1",
+    "aud-106-2-aud3",
+    "aud-106-2-aud4",
+    "aud-106-2-aud5",
+    "aud-106-2-aud6"
+   ]
+  },
+  {
+   "name": "106 年牙體技術師",
+   "pids": [
+    "dtt-106-2-dtt1",
+    "dtt-106-2-dtt2",
+    "dtt-106-2-dtt3",
+    "dtt-106-2-dtt4"
+   ]
+  },
+  {
    "name": "106 年關務、身障特考三等",
    "pids": [
     "cus-106-1-cusa001",
@@ -2950,6 +2416,167 @@
     "cus-106-1-cusc024",
     "cus-106-1-cusc025",
     "cus-106-1-cusc026"
+   ]
+  },
+  {
+   "name": "105 年消防設備師、消防設備士",
+   "pids": [
+    "fir-105-1-f001",
+    "fir-105-1-h001",
+    "fir-105-1-h002",
+    "fir-105-1-h003",
+    "fir-105-1-h004"
+   ]
+  },
+  {
+   "name": "105 年鐵路特考",
+   "pids": [
+    "rai-105-1-raia004",
+    "rai-105-1-raia005",
+    "rai-105-1-raia006",
+    "rai-105-1-raia007",
+    "rai-105-1-raia008",
+    "rai-105-1-raia009",
+    "rai-105-1-raib001",
+    "rai-105-1-raib002",
+    "rai-105-1-raib003",
+    "rai-105-1-raib005",
+    "rai-105-1-raib006",
+    "rai-105-1-raic002",
+    "rai-105-1-raic003",
+    "rai-105-1-raic004",
+    "rai-105-1-raic006",
+    "rai-105-1-raic007",
+    "rai-105-1-raic008",
+    "rai-105-1-raic009",
+    "rai-105-1-raic010",
+    "rai-105-1-raic011",
+    "rai-105-1-raic012",
+    "rai-105-1-raic013",
+    "rai-105-1-raic014",
+    "rai-105-1-raic015",
+    "rai-105-1-raic016",
+    "rai-105-1-raic017",
+    "rai-105-1-raic018",
+    "rai-105-1-raic019",
+    "rai-105-1-raic020"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "105 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-105-1-juda001",
+    "jud-105-1-juda002",
+    "jud-105-1-juda003",
+    "jud-105-1-juda004",
+    "jud-105-1-juda005",
+    "jud-105-1-judb001",
+    "jud-105-1-judb002",
+    "jud-105-1-judb003",
+    "jud-105-1-judb004",
+    "jud-105-1-judc002",
+    "jud-105-1-judc003",
+    "jud-105-1-judc004",
+    "jud-105-1-judc005"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "105 年醫事放射師",
+   "pids": [
+    "rad-105-1-rad1",
+    "rad-105-1-rad2",
+    "rad-105-1-rad3",
+    "rad-105-1-rad4",
+    "rad-105-1-rad5",
+    "rad-105-1-rad6",
+    "rad-105-2-rad1",
+    "rad-105-2-rad2",
+    "rad-105-2-rad3",
+    "rad-105-2-rad4",
+    "rad-105-2-rad5",
+    "rad-105-2-rad6"
+   ]
+  },
+  {
+   "name": "105 年呼吸治療師",
+   "pids": [
+    "rt-105-1-rt1",
+    "rt-105-1-rt2",
+    "rt-105-1-rt3",
+    "rt-105-1-rt4",
+    "rt-105-1-rt5",
+    "rt-105-1-rt6",
+    "rt-105-2-rt1",
+    "rt-105-2-rt2",
+    "rt-105-2-rt3",
+    "rt-105-2-rt4",
+    "rt-105-2-rt5",
+    "rt-105-2-rt6"
+   ]
+  },
+  {
+   "name": "105 年獸醫師",
+   "pids": [
+    "vet-105-1-vet1",
+    "vet-105-1-vet2",
+    "vet-105-1-vet3",
+    "vet-105-1-vet4",
+    "vet-105-1-vet5",
+    "vet-105-1-vet6",
+    "vet-105-2-vet1",
+    "vet-105-2-vet2",
+    "vet-105-2-vet3",
+    "vet-105-2-vet4",
+    "vet-105-2-vet5",
+    "vet-105-2-vet6"
+   ]
+  },
+  {
+   "name": "105 年助產師",
+   "pids": [
+    "mid-105-1-mid1",
+    "mid-105-1-mid2",
+    "mid-105-1-mid3",
+    "mid-105-1-mid4",
+    "mid-105-1-mid5",
+    "mid-105-2-mid1",
+    "mid-105-2-mid2",
+    "mid-105-2-mid3",
+    "mid-105-2-mid4",
+    "mid-105-2-mid5"
+   ]
+  },
+  {
+   "name": "105 年語言治療師",
+   "pids": [
+    "slp-105-2-slp1",
+    "slp-105-2-slp2",
+    "slp-105-2-slp3",
+    "slp-105-2-slp4",
+    "slp-105-2-slp5",
+    "slp-105-2-slp6"
+   ]
+  },
+  {
+   "name": "105 年聽力師",
+   "pids": [
+    "aud-105-2-aud1",
+    "aud-105-2-aud2",
+    "aud-105-2-aud3",
+    "aud-105-2-aud4",
+    "aud-105-2-aud5",
+    "aud-105-2-aud6"
+   ]
+  },
+  {
+   "name": "105 年牙體技術師",
+   "pids": [
+    "dtt-105-2-dtt1",
+    "dtt-105-2-dtt2",
+    "dtt-105-2-dtt3",
+    "dtt-105-2-dtt4"
    ]
   },
   {
@@ -3016,6 +2643,181 @@
    ]
   },
   {
+   "name": "104 年消防設備師、消防設備士",
+   "pids": [
+    "fir-104-1-f001",
+    "fir-104-1-h001",
+    "fir-104-1-h002",
+    "fir-104-1-h003",
+    "fir-104-1-h004"
+   ]
+  },
+  {
+   "name": "104 年鐵路特考",
+   "pids": [
+    "rai-104-1-raia002",
+    "rai-104-1-raia004",
+    "rai-104-1-raia005",
+    "rai-104-1-raia006",
+    "rai-104-1-raia007",
+    "rai-104-1-raia008",
+    "rai-104-1-raia009",
+    "rai-104-1-raia010",
+    "rai-104-1-raib002",
+    "rai-104-1-raib003",
+    "rai-104-1-raib005",
+    "rai-104-1-raib006",
+    "rai-104-1-raic002",
+    "rai-104-1-raic003",
+    "rai-104-1-raic004",
+    "rai-104-1-raic006",
+    "rai-104-1-raic007",
+    "rai-104-1-raic008",
+    "rai-104-1-raic009",
+    "rai-104-1-raic010",
+    "rai-104-1-raic011",
+    "rai-104-1-raic012",
+    "rai-104-1-raic014",
+    "rai-104-1-raic015",
+    "rai-104-1-raic016",
+    "rai-104-1-raic017",
+    "rai-104-1-raic018",
+    "rai-104-1-raic019",
+    "rai-104-1-raic020"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "104 年退除役軍人轉任公務人員考試",
+   "pids": [
+    "vtr-104-1-vtra008",
+    "vtr-104-1-vtra009",
+    "vtr-104-1-vtra010",
+    "vtr-104-1-vtrb003",
+    "vtr-104-1-vtrb004",
+    "vtr-104-1-vtrb005",
+    "vtr-104-1-vtrb007",
+    "vtr-104-1-vtrb008",
+    "vtr-104-1-vtrb009",
+    "vtr-104-1-vtrb010",
+    "vtr-104-1-vtrb011"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "104 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-104-1-juda002",
+    "jud-104-1-juda003",
+    "jud-104-1-juda004",
+    "jud-104-1-juda005",
+    "jud-104-1-judb002",
+    "jud-104-1-judb003",
+    "jud-104-1-judc002",
+    "jud-104-1-judc003",
+    "jud-104-1-judc004",
+    "jud-104-1-judc005"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "104 年醫事放射師",
+   "pids": [
+    "rad-104-1-rad1",
+    "rad-104-1-rad2",
+    "rad-104-1-rad3",
+    "rad-104-1-rad4",
+    "rad-104-1-rad5",
+    "rad-104-1-rad6",
+    "rad-104-2-rad1",
+    "rad-104-2-rad2",
+    "rad-104-2-rad3",
+    "rad-104-2-rad4",
+    "rad-104-2-rad5",
+    "rad-104-2-rad6"
+   ]
+  },
+  {
+   "name": "104 年呼吸治療師",
+   "pids": [
+    "rt-104-1-rt1",
+    "rt-104-1-rt2",
+    "rt-104-1-rt3",
+    "rt-104-1-rt4",
+    "rt-104-1-rt5",
+    "rt-104-1-rt6",
+    "rt-104-2-rt1",
+    "rt-104-2-rt2",
+    "rt-104-2-rt3",
+    "rt-104-2-rt4",
+    "rt-104-2-rt5",
+    "rt-104-2-rt6"
+   ]
+  },
+  {
+   "name": "104 年獸醫師",
+   "pids": [
+    "vet-104-1-vet1",
+    "vet-104-1-vet2",
+    "vet-104-1-vet3",
+    "vet-104-1-vet4",
+    "vet-104-1-vet5",
+    "vet-104-1-vet6",
+    "vet-104-2-vet1",
+    "vet-104-2-vet2",
+    "vet-104-2-vet3",
+    "vet-104-2-vet4",
+    "vet-104-2-vet5",
+    "vet-104-2-vet6"
+   ]
+  },
+  {
+   "name": "104 年助產師",
+   "pids": [
+    "mid-104-1-mid1",
+    "mid-104-1-mid2",
+    "mid-104-1-mid3",
+    "mid-104-1-mid4",
+    "mid-104-1-mid5",
+    "mid-104-2-mid1",
+    "mid-104-2-mid2",
+    "mid-104-2-mid3",
+    "mid-104-2-mid4",
+    "mid-104-2-mid5"
+   ]
+  },
+  {
+   "name": "104 年語言治療師",
+   "pids": [
+    "slp-104-2-slp1",
+    "slp-104-2-slp2",
+    "slp-104-2-slp3",
+    "slp-104-2-slp4",
+    "slp-104-2-slp5",
+    "slp-104-2-slp6"
+   ]
+  },
+  {
+   "name": "104 年聽力師",
+   "pids": [
+    "aud-104-2-aud1",
+    "aud-104-2-aud2",
+    "aud-104-2-aud3",
+    "aud-104-2-aud4",
+    "aud-104-2-aud5",
+    "aud-104-2-aud6"
+   ]
+  },
+  {
+   "name": "104 年牙體技術師",
+   "pids": [
+    "dtt-104-2-dtt1",
+    "dtt-104-2-dtt2",
+    "dtt-104-2-dtt3",
+    "dtt-104-2-dtt4"
+   ]
+  },
+  {
    "name": "104 年關務、身障特考三等",
    "pids": [
     "cus-104-1-cusa002",
@@ -3078,6 +2880,164 @@
    ]
   },
   {
+   "name": "103 年消防設備師、消防設備士",
+   "pids": [
+    "fir-103-1-f001",
+    "fir-103-1-h001",
+    "fir-103-1-h002",
+    "fir-103-1-h003",
+    "fir-103-1-h004"
+   ]
+  },
+  {
+   "name": "103 年鐵路特考",
+   "pids": [
+    "rai-103-1-raia004",
+    "rai-103-1-raia005",
+    "rai-103-1-raia006",
+    "rai-103-1-raia007",
+    "rai-103-1-raia008",
+    "rai-103-1-raia009",
+    "rai-103-1-raia010",
+    "rai-103-1-raib002",
+    "rai-103-1-raib003",
+    "rai-103-1-raib005",
+    "rai-103-1-raib006",
+    "rai-103-1-raib007",
+    "rai-103-1-raic003",
+    "rai-103-1-raic004",
+    "rai-103-1-raic006",
+    "rai-103-1-raic007",
+    "rai-103-1-raic008",
+    "rai-103-1-raic009",
+    "rai-103-1-raic010",
+    "rai-103-1-raic011",
+    "rai-103-1-raic012",
+    "rai-103-1-raic013",
+    "rai-103-1-raic014",
+    "rai-103-1-raic015",
+    "rai-103-1-raic016",
+    "rai-103-1-raic017",
+    "rai-103-1-raic018"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "103 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-103-1-juda001",
+    "jud-103-1-juda002",
+    "jud-103-1-juda003",
+    "jud-103-1-juda004",
+    "jud-103-1-juda005",
+    "jud-103-1-judb001",
+    "jud-103-1-judb002",
+    "jud-103-1-judb004",
+    "jud-103-1-judc002",
+    "jud-103-1-judc003",
+    "jud-103-1-judc004",
+    "jud-103-1-judc005"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "103 年醫事放射師",
+   "pids": [
+    "rad-103-1-rad1",
+    "rad-103-1-rad2",
+    "rad-103-1-rad3",
+    "rad-103-1-rad4",
+    "rad-103-1-rad5",
+    "rad-103-1-rad6",
+    "rad-103-2-rad1",
+    "rad-103-2-rad2",
+    "rad-103-2-rad3",
+    "rad-103-2-rad4",
+    "rad-103-2-rad5",
+    "rad-103-2-rad6"
+   ]
+  },
+  {
+   "name": "103 年呼吸治療師",
+   "pids": [
+    "rt-103-1-rt1",
+    "rt-103-1-rt2",
+    "rt-103-1-rt3",
+    "rt-103-1-rt4",
+    "rt-103-1-rt5",
+    "rt-103-1-rt6",
+    "rt-103-2-rt1",
+    "rt-103-2-rt2",
+    "rt-103-2-rt3",
+    "rt-103-2-rt4",
+    "rt-103-2-rt5",
+    "rt-103-2-rt6"
+   ]
+  },
+  {
+   "name": "103 年獸醫師",
+   "pids": [
+    "vet-103-1-vet1",
+    "vet-103-1-vet2",
+    "vet-103-1-vet3",
+    "vet-103-1-vet4",
+    "vet-103-1-vet5",
+    "vet-103-1-vet6",
+    "vet-103-2-vet1",
+    "vet-103-2-vet2",
+    "vet-103-2-vet3",
+    "vet-103-2-vet4",
+    "vet-103-2-vet5",
+    "vet-103-2-vet6"
+   ]
+  },
+  {
+   "name": "103 年助產師",
+   "pids": [
+    "mid-103-1-mid1",
+    "mid-103-1-mid2",
+    "mid-103-1-mid3",
+    "mid-103-1-mid4",
+    "mid-103-1-mid5",
+    "mid-103-2-mid1",
+    "mid-103-2-mid2",
+    "mid-103-2-mid3",
+    "mid-103-2-mid4",
+    "mid-103-2-mid5"
+   ]
+  },
+  {
+   "name": "103 年語言治療師",
+   "pids": [
+    "slp-103-2-slp1",
+    "slp-103-2-slp2",
+    "slp-103-2-slp3",
+    "slp-103-2-slp4",
+    "slp-103-2-slp5",
+    "slp-103-2-slp6"
+   ]
+  },
+  {
+   "name": "103 年聽力師",
+   "pids": [
+    "aud-103-2-aud1",
+    "aud-103-2-aud2",
+    "aud-103-2-aud3",
+    "aud-103-2-aud4",
+    "aud-103-2-aud5",
+    "aud-103-2-aud6"
+   ]
+  },
+  {
+   "name": "103 年牙體技術師",
+   "pids": [
+    "dtt-103-2-dtt1",
+    "dtt-103-2-dtt2",
+    "dtt-103-2-dtt3",
+    "dtt-103-2-dtt4"
+   ]
+  },
+  {
    "name": "103 年關務、身障特考三等",
    "pids": [
     "cus-103-1-cusa002",
@@ -3137,6 +3097,164 @@
     "cus-103-1-cusc022",
     "cus-103-1-cusc023",
     "cus-103-1-cusc024"
+   ]
+  },
+  {
+   "name": "102 年消防設備師、消防設備士",
+   "pids": [
+    "fir-102-1-f001",
+    "fir-102-1-h001",
+    "fir-102-1-h002",
+    "fir-102-1-h003",
+    "fir-102-1-h004"
+   ]
+  },
+  {
+   "name": "102 年鐵路特考",
+   "pids": [
+    "rai-102-1-raia002",
+    "rai-102-1-raia004",
+    "rai-102-1-raia005",
+    "rai-102-1-raia006",
+    "rai-102-1-raia007",
+    "rai-102-1-raia008",
+    "rai-102-1-raia009",
+    "rai-102-1-raib002",
+    "rai-102-1-raib003",
+    "rai-102-1-raib004",
+    "rai-102-1-raib005",
+    "rai-102-1-raib006",
+    "rai-102-1-raic001",
+    "rai-102-1-raic002",
+    "rai-102-1-raic003",
+    "rai-102-1-raic004",
+    "rai-102-1-raic005",
+    "rai-102-1-raic006",
+    "rai-102-1-raic007",
+    "rai-102-1-raic008",
+    "rai-102-1-raic009",
+    "rai-102-1-raic010",
+    "rai-102-1-raic011",
+    "rai-102-1-raic012",
+    "rai-102-1-raic013",
+    "rai-102-1-raic014",
+    "rai-102-1-raic015",
+    "rai-102-1-raic016",
+    "rai-102-1-raic017",
+    "rai-102-1-raic018"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "102 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-102-1-juda001",
+    "jud-102-1-juda002",
+    "jud-102-1-judb001",
+    "jud-102-1-judb002",
+    "jud-102-1-judc001",
+    "jud-102-1-judc002",
+    "jud-102-1-judc003",
+    "jud-102-1-judc004",
+    "jud-102-1-judc005"
+   ],
+   "holdAssets": true
+  },
+  {
+   "name": "102 年醫事放射師",
+   "pids": [
+    "rad-102-1-rad1",
+    "rad-102-1-rad2",
+    "rad-102-1-rad3",
+    "rad-102-1-rad4",
+    "rad-102-1-rad5",
+    "rad-102-1-rad6",
+    "rad-102-2-rad1",
+    "rad-102-2-rad2",
+    "rad-102-2-rad3",
+    "rad-102-2-rad4",
+    "rad-102-2-rad5",
+    "rad-102-2-rad6"
+   ]
+  },
+  {
+   "name": "102 年呼吸治療師",
+   "pids": [
+    "rt-102-1-rt1",
+    "rt-102-1-rt2",
+    "rt-102-1-rt3",
+    "rt-102-1-rt4",
+    "rt-102-1-rt5",
+    "rt-102-1-rt6",
+    "rt-102-2-rt1",
+    "rt-102-2-rt2",
+    "rt-102-2-rt3",
+    "rt-102-2-rt4",
+    "rt-102-2-rt5",
+    "rt-102-2-rt6"
+   ]
+  },
+  {
+   "name": "102 年獸醫師",
+   "pids": [
+    "vet-102-1-vet1",
+    "vet-102-1-vet2",
+    "vet-102-1-vet3",
+    "vet-102-1-vet4",
+    "vet-102-1-vet5",
+    "vet-102-1-vet6",
+    "vet-102-2-vet1",
+    "vet-102-2-vet2",
+    "vet-102-2-vet3",
+    "vet-102-2-vet4",
+    "vet-102-2-vet5",
+    "vet-102-2-vet6"
+   ]
+  },
+  {
+   "name": "102 年助產師",
+   "pids": [
+    "mid-102-1-mid1",
+    "mid-102-1-mid2",
+    "mid-102-1-mid3",
+    "mid-102-1-mid4",
+    "mid-102-1-mid5",
+    "mid-102-2-mid1",
+    "mid-102-2-mid2",
+    "mid-102-2-mid3",
+    "mid-102-2-mid4",
+    "mid-102-2-mid5"
+   ]
+  },
+  {
+   "name": "102 年語言治療師",
+   "pids": [
+    "slp-102-2-slp1",
+    "slp-102-2-slp2",
+    "slp-102-2-slp3",
+    "slp-102-2-slp4",
+    "slp-102-2-slp5",
+    "slp-102-2-slp6"
+   ]
+  },
+  {
+   "name": "102 年聽力師",
+   "pids": [
+    "aud-102-2-aud1",
+    "aud-102-2-aud2",
+    "aud-102-2-aud3",
+    "aud-102-2-aud4",
+    "aud-102-2-aud5",
+    "aud-102-2-aud6"
+   ]
+  },
+  {
+   "name": "102 年牙體技術師",
+   "pids": [
+    "dtt-102-2-dtt1",
+    "dtt-102-2-dtt2",
+    "dtt-102-2-dtt3",
+    "dtt-102-2-dtt4"
    ]
   },
   {
@@ -3223,146 +3341,6 @@
     "cus-102-2-cusc013",
     "cus-102-2-cusc014",
     "cus-102-2-cusc015"
-   ]
-  },
-  {
-   "name": "113 年心理師",
-   "pids": [
-    "psy-113-1-psya001",
-    "psy-113-1-psya002",
-    "psy-113-1-psya003",
-    "psy-113-1-psya004",
-    "psy-113-1-psya005",
-    "psy-113-1-psya006",
-    "psy-113-1-psyb001",
-    "psy-113-1-psyb002",
-    "psy-113-1-psyb003",
-    "psy-113-1-psyb004",
-    "psy-113-1-psyb005",
-    "psy-113-1-psyb006"
-   ]
-  },
-  {
-   "name": "113 年公共衛生師",
-   "pids": [
-    "phs-113-1-phs001",
-    "phs-113-1-phs002",
-    "phs-113-1-phs003",
-    "phs-113-1-phs004",
-    "phs-113-1-phs005",
-    "phs-113-1-phs006"
-   ]
-  },
-  {
-   "name": "112 年心理師",
-   "pids": [
-    "psy-112-1-psya001",
-    "psy-112-1-psya002",
-    "psy-112-1-psya003",
-    "psy-112-1-psya004",
-    "psy-112-1-psya005",
-    "psy-112-1-psya006",
-    "psy-112-1-psyb001",
-    "psy-112-1-psyb002",
-    "psy-112-1-psyb003",
-    "psy-112-1-psyb004",
-    "psy-112-1-psyb005",
-    "psy-112-1-psyb006"
-   ]
-  },
-  {
-   "name": "112 年公共衛生師",
-   "pids": [
-    "phs-112-1-phs001",
-    "phs-112-1-phs003",
-    "phs-112-1-phs004",
-    "phs-112-1-phs005",
-    "phs-112-1-phs006"
-   ]
-  },
-  {
-   "name": "111 年心理師",
-   "pids": [
-    "psy-111-1-psya001",
-    "psy-111-1-psya002",
-    "psy-111-1-psya003",
-    "psy-111-1-psya004",
-    "psy-111-1-psya005",
-    "psy-111-1-psya006",
-    "psy-111-1-psyb001",
-    "psy-111-1-psyb002",
-    "psy-111-1-psyb003",
-    "psy-111-1-psyb004",
-    "psy-111-1-psyb005",
-    "psy-111-1-psyb006"
-   ]
-  },
-  {
-   "name": "111 年公共衛生師",
-   "pids": [
-    "phs-111-1-phs001",
-    "phs-111-1-phs002",
-    "phs-111-1-phs003",
-    "phs-111-1-phs004",
-    "phs-111-1-phs005",
-    "phs-111-1-phs006"
-   ]
-  },
-  {
-   "name": "110 年心理師",
-   "pids": [
-    "psy-110-1-psya001",
-    "psy-110-1-psya002",
-    "psy-110-1-psya003",
-    "psy-110-1-psya004",
-    "psy-110-1-psya005",
-    "psy-110-1-psya006",
-    "psy-110-1-psyb001",
-    "psy-110-1-psyb002",
-    "psy-110-1-psyb003",
-    "psy-110-1-psyb004",
-    "psy-110-1-psyb005",
-    "psy-110-1-psyb006"
-   ]
-  },
-  {
-   "name": "110 年公共衛生師",
-   "pids": [
-    "phs-110-1-phs001",
-    "phs-110-1-phs002",
-    "phs-110-1-phs003",
-    "phs-110-1-phs004",
-    "phs-110-1-phs005",
-    "phs-110-1-phs006"
-   ]
-  },
-  {
-   "name": "109 年心理師",
-   "pids": [
-    "psy-109-1-psya001",
-    "psy-109-1-psya002",
-    "psy-109-1-psya003",
-    "psy-109-1-psya004",
-    "psy-109-1-psya005",
-    "psy-109-1-psya006",
-    "psy-109-1-psyb001",
-    "psy-109-1-psyb002",
-    "psy-109-1-psyb003",
-    "psy-109-1-psyb004",
-    "psy-109-1-psyb005",
-    "psy-109-1-psyb006",
-    "psy-109-2-psya001",
-    "psy-109-2-psya002",
-    "psy-109-2-psya003",
-    "psy-109-2-psya004",
-    "psy-109-2-psya005",
-    "psy-109-2-psya006",
-    "psy-109-2-psyb001",
-    "psy-109-2-psyb002",
-    "psy-109-2-psyb003",
-    "psy-109-2-psyb004",
-    "psy-109-2-psyb005",
-    "psy-109-2-psyb006"
    ]
   }
  ],
@@ -3536,6 +3514,16 @@
    "name": "109 年消防設備師、消防設備士",
    "n": 5,
    "day": "2026-12-08"
+  },
+  {
+   "name": "115 年移民行政特考",
+   "n": 8,
+   "day": "2026-12-09"
+  },
+  {
+   "name": "115 年國家安全情報人員特考",
+   "n": 2,
+   "day": "2026-12-09"
   }
  ],
  "preparing": [

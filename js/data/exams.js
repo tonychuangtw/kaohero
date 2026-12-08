@@ -4670,6 +4670,250 @@ window.APP_CATS = [
       ]
      }
     ]
+   },
+   {
+    "id": "imm",
+    "name": "移民行政特考",
+    "icon": "📖",
+    "live": true,
+    "note": "考選部歷屆測驗題",
+    "stages": [
+     {
+      "no": 1,
+      "name": "二等",
+      "note": "移民行政特考・二等",
+      "subjects": [
+       "imma001"
+      ],
+      "groups": [
+       {
+        "name": "其他類科",
+        "tracks": [
+         {
+          "id": "imm1-移民行政",
+          "name": "移民行政",
+          "subjects": [
+           "imma001"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "no": 2,
+      "name": "三等",
+      "note": "移民行政特考・三等",
+      "subjects": [
+       "immb002",
+       "immb003",
+       "immb004",
+       "immb005",
+       "immb006",
+       "immb007",
+       "immb008",
+       "immb009"
+      ],
+      "groups": [
+       {
+        "name": "其他類科",
+        "tracks": [
+         {
+          "id": "imm2-移民行政",
+          "name": "移民行政",
+          "subjects": [
+           "immb002",
+           "immb003",
+           "immb004",
+           "immb005",
+           "immb006",
+           "immb007"
+          ]
+         },
+         {
+          "id": "imm2-移民行政類科一般組",
+          "name": "移民行政類科一般組",
+          "subjects": [
+           "immb002",
+           "immb004",
+           "immb006",
+           "immb008",
+           "immb009"
+          ]
+         },
+         {
+          "id": "imm2-移民行政類科資訊組",
+          "name": "移民行政類科資訊組",
+          "subjects": [
+           "immb002",
+           "immb006"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "no": 3,
+      "name": "四等",
+      "note": "移民行政特考・四等",
+      "subjects": [
+       "immc002",
+       "immc003",
+       "immc004",
+       "immc005",
+       "immc006",
+       "immc007"
+      ],
+      "groups": [
+       {
+        "name": "其他類科",
+        "tracks": [
+         {
+          "id": "imm3-移民行政",
+          "name": "移民行政",
+          "subjects": [
+           "immc002",
+           "immc003",
+           "immc004",
+           "immc005",
+           "immc006",
+           "immc007"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "nsi",
+    "name": "國家安全情報人員特考",
+    "icon": "📖",
+    "live": true,
+    "note": "考選部歷屆測驗題",
+    "stages": [
+     {
+      "no": 1,
+      "name": "三等",
+      "note": "國家安全情報人員特考・三等",
+      "subjects": [
+       "nsia002",
+       "nsia003"
+      ],
+      "groups": [
+       {
+        "name": "其他類科",
+        "tracks": [
+         {
+          "id": "nsi1-國際組",
+          "name": "國際組",
+          "subjects": [
+           "nsia002",
+           "nsia003"
+          ]
+         },
+         {
+          "id": "nsi1-情報組",
+          "name": "情報組",
+          "subjects": [
+           "nsia002",
+           "nsia003"
+          ]
+         },
+         {
+          "id": "nsi1-政經組",
+          "name": "政經組",
+          "subjects": [
+           "nsia002",
+           "nsia003"
+          ]
+         },
+         {
+          "id": "nsi1-數理組",
+          "name": "數理組",
+          "subjects": [
+           "nsia002",
+           "nsia003"
+          ]
+         },
+         {
+          "id": "nsi1-資訊組",
+          "name": "資訊組",
+          "subjects": [
+           "nsia002",
+           "nsia003"
+          ]
+         },
+         {
+          "id": "nsi1-電子組",
+          "name": "電子組",
+          "subjects": [
+           "nsia002",
+           "nsia003"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "no": 2,
+      "name": "五等",
+      "note": "國家安全情報人員特考・五等",
+      "subjects": [
+       "nsib002",
+       "nsib003",
+       "nsib006",
+       "nsib007",
+       "nsib008",
+       "nsib009",
+       "nsib010"
+      ],
+      "groups": [
+       {
+        "name": "其他類科",
+        "tracks": [
+         {
+          "id": "nsi2-社會組",
+          "name": "社會組",
+          "subjects": [
+           "nsib002",
+           "nsib009",
+           "nsib010"
+          ]
+         },
+         {
+          "id": "nsi2-行政組",
+          "name": "行政組",
+          "subjects": [
+           "nsib002",
+           "nsib003",
+           "nsib006"
+          ]
+         },
+         {
+          "id": "nsi2-資訊組",
+          "name": "資訊組",
+          "subjects": [
+           "nsib002",
+           "nsib007",
+           "nsib008"
+          ]
+         },
+         {
+          "id": "nsi2-電子組",
+          "name": "電子組",
+          "subjects": [
+           "nsib002"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   ]
  },
@@ -63043,6 +63287,146 @@ window.APP_EXAMS = [
   "label": "102 年　四等考試　水上警察情境實務概要",
   "n": 20,
   "exp": 20,
+  "mins": 60
+ },
+ {
+  "id": "imm-115-1-immb002",
+  "cat": "civil",
+  "exam": "imm",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "immb002",
+  "subjName": "法學知識與英文",
+  "label": "115 年　三等　法學知識與英文",
+  "n": 50,
+  "exp": 50,
+  "mins": 60
+ },
+ {
+  "id": "imm-115-1-immb004",
+  "cat": "civil",
+  "exam": "imm",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "immb004",
+  "subjName": "行政法",
+  "label": "115 年　三等　行政法",
+  "n": 25,
+  "exp": 24,
+  "mins": 75
+ },
+ {
+  "id": "imm-115-1-immb006",
+  "cat": "civil",
+  "exam": "imm",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "immb006",
+  "subjName": "入出國及移民法規",
+  "label": "115 年　三等　入出國及移民法規",
+  "n": 25,
+  "exp": 25,
+  "mins": 75
+ },
+ {
+  "id": "imm-115-1-immb008",
+  "cat": "civil",
+  "exam": "imm",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "immb008",
+  "subjName": "外國文（移民行政類科一般組組）",
+  "label": "115 年　三等　外國文（移民行政類科一般組組）",
+  "n": 20,
+  "exp": 18,
+  "mins": 60
+ },
+ {
+  "id": "imm-115-1-immb009",
+  "cat": "civil",
+  "exam": "imm",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "immb009",
+  "subjName": "移民執法與刑事法",
+  "label": "115 年　三等　移民執法與刑事法",
+  "n": 25,
+  "exp": 24,
+  "mins": 75
+ },
+ {
+  "id": "imm-115-1-immc003",
+  "cat": "civil",
+  "exam": "imm",
+  "stage": 3,
+  "roc": 115,
+  "nth": 1,
+  "subj": "immc003",
+  "subjName": "行政法概要",
+  "label": "115 年　四等　行政法概要",
+  "n": 25,
+  "exp": 24,
+  "mins": 75
+ },
+ {
+  "id": "imm-115-1-immc005",
+  "cat": "civil",
+  "exam": "imm",
+  "stage": 3,
+  "roc": 115,
+  "nth": 1,
+  "subj": "immc005",
+  "subjName": "入出國及移民法規概要",
+  "label": "115 年　四等　入出國及移民法規概要",
+  "n": 50,
+  "exp": 45,
+  "mins": 60
+ },
+ {
+  "id": "imm-115-1-immc007",
+  "cat": "civil",
+  "exam": "imm",
+  "stage": 3,
+  "roc": 115,
+  "nth": 1,
+  "subj": "immc007",
+  "subjName": "移民執法概要與刑事法概要",
+  "label": "115 年　四等　移民執法概要與刑事法概要",
+  "n": 25,
+  "exp": 25,
+  "mins": 75
+ },
+ {
+  "id": "nsi-115-1-nsia002",
+  "cat": "civil",
+  "exam": "nsi",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "nsia002",
+  "subjName": "外國文",
+  "label": "115 年　三等　外國文",
+  "n": 40,
+  "exp": 38,
+  "mins": 120
+ },
+ {
+  "id": "nsi-115-1-nsia003",
+  "cat": "civil",
+  "exam": "nsi",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "nsia003",
+  "subjName": "綜合法政知識與英文",
+  "label": "115 年　三等　綜合法政知識與英文",
+  "n": 50,
+  "exp": 49,
   "mins": 60
  },
  {
