@@ -1,10 +1,10 @@
-STATUS: in-progress
+STATUS: blocked
 OBJECTIVE: 上架照常、寫作暫停。每天 07:00 自動上架 2 組；詳解（exp-worker）與勘誤依 Tony 12/07 20:17、12/08 TG 1910 停寫，等 Tony 說繼續。腳本小修照做。寫作由本線當班的引擎寫。
-NEXT_ACTION: 處理 12/08 每晚三家檢視：等 tools/law-watch.py --since 20250101 跑完（紀錄 ~/.cache/kaohero/work/since.log），看過新清單後提交 law 工具與清單，再勾 plans kaohero/nightly-review.md、回 Tony。
+NEXT_ACTION: Tony 說繼續後：① bash tools/exp-engine.sh restart --par 3，順序照 Tony 對「先寫哪一批」的回答（沒回前照 12/08 決定，心理師 7 組先；選 A 要先讓 exp-next.js 已上架優先）② 勘誤第 65 批，底稿 docs/note-draft-65.md ③ 修法清單逐條改，先做提到改動處的（民法 1223 到 2027-02-17 前不改，憲法訴訟法 30 不照改）④ 抽 30 則勘誤對條文，錯 2 則以上整批複查 ⑤ docs/skip-recheck.md 345 題 ⑥ 申論：essay-ref-batch.sh 先改成預設讀當班引擎（法律科仍限 Claude），再補 115 年 980 題參考架構。
 VALIDATION: 現在：每天 07:00 上架成功（~/.claude/daily-release.log）、node test/test.js 全過、node test/lint.js 沒有輸出。復工後：node tools/exp-next.js 剩 0 卷（現剩 227 卷 7,455 題）。
-BLOCKERS: 等 Tony 說繼續寫詳解與勘誤（自 12/07 TG 1905、12/08 TG 1910 暫停）。
+BLOCKERS: 等 Tony 說繼續寫詳解與勘誤（自 12/07 TG 1905、12/08 TG 1910 暫停）。另等 Tony 回 5 件（自 12/09）：待上架修法題要不要先核對（daily-update）、復工先寫哪批、要不要標修法待複核（data-quality）、批改結果存檔、限時作答擴科（essays）。
 PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update 、申論 https://tony-plans.pages.dev/kaohero/essays 、題庫品質 https://tony-plans.pages.dev/kaohero/data-quality ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus；勘誤工作目錄 ~/.cache/kaohero/work（plan65.md、note64.txt／e64.txt 範例、mk.sh.py、commit.sh）
-UPDATED: 2026-12-09 07:10（台北）
+UPDATED: 2026-12-09 07:50（台北）
 
 ## 2026-12-07 題庫修補（ff33272b9、72b0a2938 與之後的 commit）
 
