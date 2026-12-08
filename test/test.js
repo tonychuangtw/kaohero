@@ -138,6 +138,13 @@ EXAMS.forEach(e => {
   ].forEach(([t, want]) => ok(prevOf(...t) === want, `前題判斷：${t[t.length - 1]} 應附 [${want}]，實得 [${prevOf(...t)}]`));
 }
 
+// 收了新的考試種類，就要有關鍵字才查得到它的新考期
+{
+  const kw = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/moex-kw.json'), 'utf8'));
+  const miss = [...new Set(fs.readdirSync(path.join(ROOT, 'js/data/exam')).map(f => f.split('-')[0]))].filter(k => !(k in kw));
+  ok(miss.length === 0, `每種考試都有新考期關鍵字（缺 ${miss.join('、') || '無'}；在 tools/moex-kw.json 各加一行）`);
+}
+
 let voidN = 0, altN = 0;
 EXAMS.forEach(e => { const p = window.APP_EXAM_PAPERS[e.id]; if (p) p.qs.forEach(q => { if (q.void) voidN++; if (q.alt) altN++; }); });
 console.log(`  分類 ${CATS.length}、卷數 ${EXAMS.length}、題數 ${EXAMS.reduce((a, b) => a + b.n, 0)}、` +

@@ -2,94 +2,173 @@
 # daily-release.sh — 每日小更新（2026-11-05 Tony：「想一個可以每天更新一點的…每天更新一點點這樣保持網站有更新」）
 #
 # 每天台北 07:00 由 daily-release.timer 跑，純腳本、不花 AI 額度：
-#   1) 待上架區 tools/release-queue.json 的下一組詳解寫完了 → 放出來：build-index、test、build-pages（全量，日期沒變的頁不重寫）、
-#      commit、push、部署、IndexNow 送新網址，在本線頻道回報
+#   1) 待上架區 tools/release-queue.json 接下來的組詳解寫完了 → 放出來：build-index、test、build-pages（全量，日期沒變的頁不重寫）、
+#      commit、push、部署、確認新卷網址打得開、IndexNow 送新網址，在本線頻道回報
 #      還沒寫完 → 今天不放，回報差幾題；queue 空了 → 回報一次「待上架區空了，該備下一種考試」
 #   2) moex-watch.py：考選部出了本站已收考試的新考期 → 詢問 Tony，明確同意後才轉檔上架
-# 一天放 PER_DAY 組（2026-12-07 Tony #FTVG「每天2組」），照順序放、碰到沒寫完的就停，一次部署
+# 一天放 PER_DAY 組（2026-12-07 Tony #FTVG「每天2組」），年度由新到舊、碰到沒寫完的就停，一次部署
+#
+# 失敗一定要報（2026-12-08）：以前 commit、push、部署失敗都只寫 log，照樣回報「上架」。現在：
+#   測試沒過 → 退回，只放第一組再試一次；還是沒過就今天不放
+#   commit 失敗 → 退回、🔴；push 重試 3 次，還失敗就在通知加註
+#   新卷網址沒有全部回 200 → 🔴，不報「🆕」、不送 IndexNow
+#   第 1 段不管成不成，第 2 段都會跑
+# ⚠ 鎖的順序跟 exp-worker.sh 一樣：先 kaohero-exp-commit.lock 再 kaohero-release.lock，反過來會互等
 # 用法：bash tools/daily-release.sh [--dry]      紀錄 ~/.claude/daily-release.log
+# 測試：bash test/release-test.sh（在複製的 repo 裡用假的部署、假的送訊跑失敗情境）
 set -uo pipefail
 cd "$(dirname "$0")/.."
-LOG="$HOME/.claude/daily-release.log"
-TG="$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-send.sh"
-PER_DAY=${PER_DAY:-2}
+LOG="${RELEASE_LOG:-$HOME/.claude/daily-release.log}"
+CACHE="${RELEASE_CACHE:-$HOME/.cache}"
+SITE="${RELEASE_SITE:-https://kaohero.com}"
+TGS="$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions"
+TG="${RELEASE_TG:-$TGS/tg-send.sh}"
+WAKE="${RELEASE_WAKE:-$TGS/tg-wake-line.sh}"
+WAIT="${RELEASE_WAIT:-20}"
+export PER_DAY=${PER_DAY:-2}
 DRY=0; [ "${1:-}" = "--dry" ] && DRY=1
 log() { echo "$(TZ=Asia/Taipei date '+%m/%d %H:%M') $*" >> "$LOG"; }
 say() { log "通知：$*"; [ $DRY = 1 ] && { echo "$*"; return; }; bash "$TG" kaohero <<< "$*" >/dev/null 2>&1 || log "tg-send 失敗"; }
+js() { node -pe "const x=JSON.parse(process.argv[1]);$1" "$2"; }
 
-exec 9> "$HOME/.cache/kaohero-release.lock"
-flock -n 9 || { log "上一輪還在跑，略過"; exit 0; }
+TMP=$(mktemp -d) || exit 1
+trap 'rm -rf "$TMP"' EXIT
 
-# ---- 1) 放下一組 ----
-ST=$(node tools/release-next.js)
-QUEUED=$(node -pe "JSON.parse(process.argv[1]).queued" "$ST")
-if [ "$QUEUED" = 0 ]; then
-  FLAG="$HOME/.cache/kaohero-release-empty"
-  if [ ! -f "$FLAG" ]; then
-    say "📦 每日小更新：待上架區空了，今天沒有新卷可放。要備下一種考試（順序見 https://tony-plans.pages.dev/kaohero/daily-update ）。"
-    [ $DRY = 1 ] || touch "$FLAG"
+# 把這次的改動全部退回（佇列檔用開工前的備份，其餘是產生的檔）
+undo() {
+  git reset -q -- "${PATHS_GIT[@]}" 2>/dev/null
+  git checkout -q -- exam mock sitemap.xml 2>/dev/null
+  git clean -fdq exam mock        # 新卷頁與新考試的目錄頁，都是產生的
+  cp "$TMP/queue.json" tools/release-queue.json
+  node tools/build-index.js --write >> "$LOG" 2>&1
+}
+
+# 拿出最多 $1 組、重建索引、跑測試。設定 PIDS、NAME、K
+prepare() {
+  PIDS=""; NAME=""; K=0
+  local out
+  while [ $K -lt "$1" ]; do
+    out=$(node tools/release-next.js --pop)
+    [ "$(js '!!x.popped' "$out")" = true ] || break
+    PIDS="$PIDS $(js 'x.pids.join(" ")' "$out")"
+    NAME="${NAME:+$NAME＋}$(js 'x.name' "$out")"
+    K=$((K + 1))
+  done
+  [ $K -gt 0 ] || { echo "佇列拿不出東西" > "$TMP/test.txt"; return 1; }
+  node tools/build-index.js --write >> "$LOG" 2>&1 && node test/test.js > "$TMP/test.txt" 2>&1
+}
+
+release() {
+  local st queued name left note="" err ok i p bad n nq blank rem paths
+  PATHS_GIT=(tools/release-queue.json js/data/exams.js exam mock sitemap.xml)
+  st=$(node tools/release-next.js) || { say "🔴 每日小更新：讀不到待上架佇列，今天沒放。"; return 1; }
+  queued=$(js 'x.queued' "$st")
+  if [ "$queued" = 0 ]; then
+    if [ ! -f "$CACHE/kaohero-release-empty" ]; then
+      say "📦 每日小更新：待上架區空了，今天沒有新卷可放。要備下一種考試（順序見 https://tony-plans.pages.dev/kaohero/daily-update ）。"
+      [ $DRY = 1 ] || touch "$CACHE/kaohero-release-empty"
+    fi
+    log "queue 空"; return 0
   fi
-  log "queue 空"
-else
-  rm -f "$HOME/.cache/kaohero-release-empty"
-  NAME=$(node -pe "JSON.parse(process.argv[1]).name" "$ST")
-  READY=$(node -pe "JSON.parse(process.argv[1]).ready" "$ST")
-  if [ "$READY" != true ]; then
-    LEFT=$(node -pe "JSON.parse(process.argv[1]).left" "$ST")
-    log "$NAME 還差 $LEFT 題詳解，今天不放"
-    say "⏸ 每日小更新：今天沒放。下一組「$NAME」還有 $LEFT 題詳解沒寫完，寫完的隔天早上 7 點自動上架。"
-  elif [ $DRY = 1 ]; then
-    echo "（--dry）會放：$(node tools/release-next.js --peek "$PER_DAY")"
+  rm -f "$CACHE/kaohero-release-empty"
+  name=$(js 'x.name' "$st")
+  if [ "$(js 'x.ready' "$st")" != true ]; then
+    left=$(js 'x.left' "$st")
+    say "⏸ 每日小更新：今天沒放。下一組「$name」還有 $left 題詳解沒寫完，寫完的隔天早上 7 點自動上架。"
+    return 0
+  fi
+  [ $DRY = 1 ] && { echo "（--dry）會放：$(node tools/release-next.js --peek "$PER_DAY")"; return 0; }
+
+  cp tools/release-queue.json "$TMP/queue.json"
+  if ! prepare "$PER_DAY"; then
+    err=$(tail -3 "$TMP/test.txt"); log "「$NAME」測試失敗：$err"
+    local first="$NAME" k1=$K
+    undo
+    if [ "$k1" -le 1 ] || ! prepare 1; then
+      [ "$k1" -le 1 ] || undo
+      say "🔴 每日小更新：「$first」上架前測試沒過，已退回待上架區，今天不放。錯誤：$err"
+      return 1
+    fi
+    note="
+⚠️ 原本要一起放的「${first#"$NAME"＋}」測試沒過，已退回待上架區。錯誤：$err"
+  fi
+  if ! node tools/build-pages.js --write >> "$LOG" 2>&1; then
+    undo; say "🔴 每日小更新：「$NAME」的網頁產生失敗，已退回待上架區，今天不放。"; return 1
+  fi
+  n=$(echo $PIDS | wc -w)
+  nq=$(node -e "let n=0;global.window={};for(const p of process.argv.slice(1)){require('./js/data/exam/'+p+'.js');n+=window.APP_EXAM_PAPERS[p].qs.length}console.log(n)" $PIDS)
+  blank=$(node tools/release-next.js --blank $PIDS)
+
+  ok=0
+  for i in 1 2 3; do
+    git add "${PATHS_GIT[@]}" 2>> "$TMP/git.txt" \
+      && git commit -q -m "每日小更新：上架 $NAME（$n 卷、$nq 題）" >> "$TMP/git.txt" 2>&1 && { ok=1; break; }
+    sleep "$WAIT"
+  done
+  if [ $ok = 0 ]; then
+    undo; say "🔴 每日小更新：「$NAME」存檔（git commit）失敗，已退回待上架區，今天不放。錯誤：$(tail -2 "$TMP/git.txt")"; return 1
+  fi
+  ok=0
+  for i in 1 2 3; do
+    git push -q >> "$LOG" 2>&1 && { ok=1; break; }
+    sleep "$WAIT"
+    git pull -q --rebase --autostash >> "$LOG" 2>&1 || git rebase --abort 2>/dev/null
+  done
+  [ $ok = 1 ] || note="$note
+⚠️ 推到 GitHub 失敗 3 次，網站照常部署，程式碼還沒備份上去。"
+  exec 8>&-      # git 的部分做完，後面的部署不用擋 worker
+
+  CF_WAIT=1 bash tools/cf-deploy.sh >> "$LOG" 2>&1 || log "部署失敗，見 ~/.claude/cf-deploy.log"
+  for i in 1 2 3 4 5; do
+    bad=""
+    for p in $PIDS; do
+      [ "$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$SITE/exam/$p/?r=$i$$")" = 200 ] \
+        && [ "$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$SITE/js/data/exam/$p.js?r=$i$$")" = 200 ] || bad="$bad $p"
+    done
+    [ -z "$bad" ] && break
+    sleep "$WAIT"
+  done
+  rem=$(node -pe "JSON.parse(require('fs').readFileSync('tools/release-queue.json','utf8')).queue.length")
+  if [ -n "$bad" ]; then
+    say "🔴 每日小更新：「$NAME」已存檔，但網站上有 $(echo $bad | wc -w)／$n 卷打不開：$(echo $bad | cut -c1-200)。部署每 10 分鐘會自動重試，紀錄在 ~/.claude/cf-deploy.log。$note"
   else
-    cp tools/release-queue.json "$HOME/.cache/release-queue.bak.json"
-    PIDS=""; NAMES=""; K=0
-    while [ $K -lt "$PER_DAY" ]; do
-      OUT=$(node tools/release-next.js --pop)
-      [ "$(node -pe "!!JSON.parse(process.argv[1]).popped" "$OUT")" = true ] || break
-      PIDS="$PIDS $(node -pe "JSON.parse(process.argv[1]).pids.join(' ')" "$OUT")"
-      NAMES="${NAMES:+$NAMES＋}$(node -pe "JSON.parse(process.argv[1]).name" "$OUT")"
-      K=$((K + 1))
-    done
-    NAME="$NAMES"
-    node tools/build-index.js --write >> "$LOG" 2>&1
-    if ! node test/test.js > /tmp/kh-release-test.txt 2>&1; then
-      cp "$HOME/.cache/release-queue.bak.json" tools/release-queue.json
-      node tools/build-index.js --write >> "$LOG" 2>&1
-      log "測試失敗，已還原：$(tail -3 /tmp/kh-release-test.txt | tr '\n' ' ')"
-      say "🔴 每日小更新：「$NAME」上架前測試沒過，已退回待上架區，今天不放。錯誤：$(tail -3 /tmp/kh-release-test.txt)"
-      exit 1
-    fi
-    node tools/build-pages.js --write >> "$LOG" 2>&1
-    N=$(echo $PIDS | wc -w)
-    NQ=$(node -e "let n=0;global.window={};for(const p of process.argv.slice(1)){require('./js/data/exam/'+p+'.js');n+=window.APP_EXAM_PAPERS[p].qs.length}console.log(n)" $PIDS)
-    for i in 1 2 3; do
-      git add tools/release-queue.json js/data/exams.js exam mock sitemap.xml \
-        && git commit -q -m "每日小更新：上架 $NAME（$N 卷、$NQ 題）" && break
-      sleep 20
-    done
-    git push -q >> "$LOG" 2>&1 || log "push 失敗（本機已 commit，cf-deploy 照樣部署工作目錄）"
-    CF_WAIT=1 bash tools/cf-deploy.sh >> "$LOG" 2>&1 || log "部署失敗，見 ~/.claude/cf-deploy.log"
-    PATHS=$(for p in $PIDS; do echo -n " /exam/$p/"; done)
-    node tools/indexnow-ping.mjs / /exam/ /mock/ $PATHS >> "$LOG" 2>&1
-    REM=$(node -pe "JSON.parse(require('fs').readFileSync('tools/release-queue.json','utf8')).queue.length")
-    log "上架 $NAME：$N 卷 $NQ 題；待上架還有 $REM 組"
-    say "🆕 每日小更新：上架 $K 組「$NAME」，共 $N 卷、$NQ 題（含詳解）。待上架區還有 $REM 組。https://kaohero.com/exam/"
-    # 剩 7 組＝該備下一種考試（PROGRESS.md 平時是 blocked，不每天喚醒；到線才派工叫線起來）
-    if [ "$REM" -le 7 ] && [ $((REM + K)) -gt 7 ]; then
-      log "待上架剩 $REM 組，派工喚醒本線備下一種考試"
-      bash "$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-wake-line.sh" kaohero \
-        --say "系統派工（daily-release）：待上架區剩 $REM 組。請把 PROGRESS.md 改回 in-progress，照 daily-update 頁順序備下一種考試（地政士不收）。" >> "$LOG" 2>&1 \
-        || log "喚醒失敗"
-    fi
+    paths=$(for p in $PIDS; do echo -n " /exam/$p/"; done)
+    node tools/indexnow-ping.mjs / /exam/ /mock/ $paths >> "$LOG" 2>&1 || log "IndexNow 失敗"
+    say "🆕 每日小更新：上架 $K 組「$NAME」，共 $n 卷、$nq 題$([ "$blank" -gt 0 ] && echo "，其中 $blank 題沒有詳解")。新卷網址都打得開。待上架區還有 $rem 組。https://kaohero.com/exam/$note"
   fi
+  # 剩 7 組＝該備下一種考試（PROGRESS.md 平時是 blocked，不每天喚醒；到線才派工叫線起來）
+  if [ "$rem" -le 7 ] && [ $((rem + K)) -gt 7 ]; then
+    log "待上架剩 $rem 組，派工喚醒本線備下一種考試"
+    bash "$WAKE" kaohero \
+      --say "系統派工（daily-release）：待上架區剩 $rem 組。請把 PROGRESS.md 改回 in-progress，照 daily-update 頁順序備下一種考試（地政士不收）。" >> "$LOG" 2>&1 \
+      || log "喚醒失敗"
+  fi
+  [ -z "$bad" ]
+}
+
+# ---- 1) 放接下來的組 ----
+RC=0
+exec 8> "$CACHE/kaohero-exp-commit.lock"
+if ! flock -w "${RELEASE_LOCKWAIT:-900}" 8; then
+  say "🔴 每日小更新：等題庫的鎖 15 分鐘還拿不到，今天沒放。"; RC=1
+else
+  exec 9> "$CACHE/kaohero-release.lock"
+  flock -n 9 || { log "上一輪還在跑，略過"; exit 0; }
+  release || RC=1
+fi
+exec 8>&-
+
+# 週一附存量摘要
+if [ "$(TZ=Asia/Taipei date +%u)" = 1 ] || [ $DRY = 1 ]; then
+  SUM=$(node tools/release-next.js --summary) && say "$SUM" || say "🔴 待上架存量摘要產生失敗。"
 fi
 
 # ---- 2) 新考期 ----
-NEWS=$(timeout 300 python3 tools/moex-watch.py $([ $DRY = 1 ] && echo --all) 2>> "$LOG")
+NEWS=$(timeout 300 python3 tools/moex-watch.py $([ $DRY = 1 ] && echo --all) 2>> "$LOG") || say "🔴 查考選部新考期失敗，明天再查。"
 if [ -n "$NEWS" ]; then
   log "考選部新考期：$(echo "$NEWS" | cut -f1 | tr '\n' ' ')"
-  say "📥 考選部有新考期本站還沒收：
+  say "📥 考選部有新考期本站還沒收，試題和答案都已公布：
 $(echo "$NEWS" | sed 's/\t/ /')
 要將上述考期轉檔、檢查並上架嗎？請回覆「做＋考期代碼」或「先不要」。收到明確同意前不開始轉檔，也不加入自動上架佇列。"
 fi
-exit 0
+exit $RC
