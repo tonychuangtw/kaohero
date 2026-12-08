@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b005'] = {
  "roc": 107,
  "nth": 1,
  "code": "107070",
- "subj": "b005",
+ "subj": "polb005",
  "title": "107 年　三等考試　社會學與社會工作",
  "subjName": "社會學與社會工作",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

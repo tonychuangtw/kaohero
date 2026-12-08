@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b022'] = {
  "roc": 109,
  "nth": 1,
  "code": "109070",
- "subj": "b022",
+ "subj": "polb022",
  "title": "109 年　三等考試　警察組織與事務管理",
  "subjName": "警察組織與事務管理",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

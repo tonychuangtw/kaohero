@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-107-1-c014'] = {
  "roc": 107,
  "nth": 1,
  "code": "107070",
- "subj": "c014",
+ "subj": "polc014",
  "title": "107 年　四等考試　消防警察情境實務概要",
  "subjName": "消防警察情境實務概要",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c003'] = {
  "roc": 105,
  "nth": 1,
  "code": "105070",
- "subj": "c003",
+ "subj": "polc003",
  "title": "105 年　四等考試　行政法概要",
  "subjName": "行政法概要",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

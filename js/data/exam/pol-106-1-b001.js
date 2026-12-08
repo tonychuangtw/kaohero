@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b001'] = {
  "roc": 106,
  "nth": 1,
  "code": "106070",
- "subj": "b001",
+ "subj": "polb001",
  "title": "106 年　三等考試　國文",
  "subjName": "國文",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

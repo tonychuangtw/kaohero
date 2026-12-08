@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
  "roc": 103,
  "nth": 1,
  "code": "103070",
- "subj": "c002",
+ "subj": "polc002",
  "title": "103 年　四等考試　英文",
  "subjName": "英文",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

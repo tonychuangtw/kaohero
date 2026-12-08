@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b009'] = {
  "roc": 105,
  "nth": 1,
  "code": "105070",
- "subj": "b009",
+ "subj": "polb009",
  "title": "105 年　三等考試　警察學與警察勤務",
  "subjName": "警察學與警察勤務",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

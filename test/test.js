@@ -43,13 +43,16 @@ CATS.forEach(c => {
   });
 });
 
-const ids = new Set();
+const ids = new Set(), subjExam = {};
 EXAMS.forEach(e => {
   ok(!ids.has(e.id), e.id + ' 沒有重複'); ids.add(e.id);
   // 次別不是只有 1、2：護理師 112～114 有第三次，106 年還有「第二次花東考區補辦」（記為 4）
   ok(/^[a-z]{2,4}-\d{3}-[1-4]-\w+$/.test(e.id), e.id + ' id 格式正確');
   ok(examIds.has(e.exam), e.id + ' 的 exam 對得到考試');
   ok(!!SUBJ[e.subj], e.id + ' 的 subj 對得到科目');
+  // 科目 key 全站共用：兩種考試撞到同一個 key，科目名會顯示成別人的、刷題模考會混題（2026-12-08 地方特考／警察特考 49 科）
+  ok(!subjExam[e.subj] || subjExam[e.subj] === e.exam, e.id + ' 的科目 key ' + e.subj + ' 跟 ' + subjExam[e.subj] + ' 撞名；在 gen_civil.py 給新考試獨立前綴');
+  subjExam[e.subj] = e.exam;
   ok(Number.isInteger(e.roc) && e.roc >= 90 && e.roc <= 130, e.id + ' roc 合理');
   ok(e.nth >= 1 && e.nth <= 4, e.id + ' 次別在 1～4');
   ok(typeof e.label === 'string' && e.label.length > 4, e.id + ' 有 label');

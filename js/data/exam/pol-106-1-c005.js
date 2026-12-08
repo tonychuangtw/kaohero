@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c005'] = {
  "roc": 106,
  "nth": 1,
  "code": "106070",
- "subj": "c005",
+ "subj": "polc005",
  "title": "106 年　四等考試　法學緒論",
  "subjName": "法學緒論",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

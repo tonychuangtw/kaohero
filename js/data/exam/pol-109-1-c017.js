@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c017'] = {
  "roc": 109,
  "nth": 1,
  "code": "109070",
- "subj": "c017",
+ "subj": "polc017",
  "title": "109 年　四等考試　水上警察情境實務概要",
  "subjName": "水上警察情境實務概要",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

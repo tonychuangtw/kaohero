@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-108-1-a001'] = {
  "roc": 108,
  "nth": 1,
  "code": "108070",
- "subj": "a001",
+ "subj": "pola001",
  "title": "108 年　二等考試　國文",
  "subjName": "國文",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

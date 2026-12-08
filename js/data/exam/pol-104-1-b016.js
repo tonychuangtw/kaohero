@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b016'] = {
  "roc": 104,
  "nth": 1,
  "code": "104070",
- "subj": "b016",
+ "subj": "polb016",
  "title": "104 年　三等考試　消防與災害防救法規",
  "subjName": "消防與災害防救法規",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

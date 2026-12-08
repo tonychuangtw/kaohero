@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b020'] = {
  "roc": 106,
  "nth": 1,
  "code": "106070",
- "subj": "b020",
+ "subj": "polb020",
  "title": "106 年　三等考試　水上警察情境實務",
  "subjName": "水上警察情境實務",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

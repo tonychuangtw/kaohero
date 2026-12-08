@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c021'] = {
  "roc": 115,
  "nth": 1,
  "code": "115060",
- "subj": "c021",
+ "subj": "polc021",
  "title": "115 年　四等考試　刑法概要",
  "subjName": "刑法概要",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

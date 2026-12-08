@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b004'] = {
  "roc": 103,
  "nth": 1,
  "code": "103070",
- "subj": "b004",
+ "subj": "polb004",
  "title": "103 年　三等考試　行政法",
  "subjName": "行政法",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

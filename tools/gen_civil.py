@@ -60,6 +60,8 @@ SPECS = {
         'lvlkey': {1: 'nsia', 2: 'nsib'},
         'note': {1: '國家安全情報人員特考・三等', 2: '國家安全情報人員特考・五等'}},
     'pol': {'cat': 'civil', 'exam': 'pol', 'prefix': 'pol',
+            # 登記表與卷 id 的 key（a001…）跟地方特考撞名；進索引的科目 key 一律加 pol，卷網址不變（2026-12-08）
+            'subjpre': 'pol',
             'levels': [(1, '二等考試', ('二等',)), (2, '三等考試', ('三等',)), (3, '四等考試', ('四等',))],
             'lvlkey': {1: 'a', 2: 'b', 3: 'c'},
             'require': ('警察',),
@@ -425,7 +427,7 @@ def main():
             figs.append([qp, n, os.path.join('outimg', os.path.basename(fn)), fn])
         lvname = [x[1] for x in SPEC['levels'] if x[0] == lvl][0]
         paper = {'id': pid, 'cat': SPEC['cat'], 'exam': SPEC['exam'], 'stage': lvl,
-                 'roc': roc, 'nth': nth, 'code': code, 'subj': key,
+                 'roc': roc, 'nth': nth, 'code': code, 'subj': SPEC.get('subjpre', '') + key,
                  'title': ('%d 年　%s' % (roc, name)) if code in CODE_ONCE else
                           ('%d 年第%s次　%s' % (roc, '一二三'[nth - 1], name)) if SPEC.get('multi')
                           else '%d 年　%s%s　%s' % (roc, SPEC.get('nthmark', {}).get(nth, ''), lvname, name),
@@ -441,10 +443,11 @@ def main():
         made.add(key)
         if limit and len(done) >= limit: break
     save_reg(reg)
-    idx = {'subjects': {v['key']: {'name': v['name'], 'lvl': v['lvl'],
+    sp = SPEC.get('subjpre', '')
+    idx = {'subjects': {sp + v['key']: {'name': v['name'], 'lvl': v['lvl'],
                                    'note': sorted(notes[v['key']])} for v in reg.values()
                         if v['key'] in made},
-           'tracks': {str(l): {t: sorted(ks) for t, ks in sorted(d.items())} for l, d in tracks.items()}}
+           'tracks': {str(l): {t: sorted(sp + k for k in ks) for t, ks in sorted(d.items())} for l, d in tracks.items()}}
     idx['exam'] = SPEC['exam']
     idx['levels'] = [{'no': no, 'name': nm, 'note': SPEC['note'][no]} for no, nm, _ in SPEC['levels']]
     json.dump(idx, open('%s-index.json' % spec_name, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b011'] = {
  "roc": 111,
  "nth": 1,
  "code": "111070",
- "subj": "b011",
+ "subj": "polb011",
  "title": "111 年　三等考試　偵查法學與犯罪偵查",
  "subjName": "偵查法學與犯罪偵查",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

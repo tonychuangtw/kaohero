@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b003'] = {
  "roc": 111,
  "nth": 1,
  "code": "111070",
- "subj": "b003",
+ "subj": "polb003",
  "title": "111 年　三等考試　行政學",
  "subjName": "行政學",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c019'] = {
  "roc": 105,
  "nth": 1,
  "code": "105070",
- "subj": "c019",
+ "subj": "polc019",
  "title": "105 年　四等考試　火災學概要",
  "subjName": "火災學概要",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

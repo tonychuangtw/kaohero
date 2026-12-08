@@ -2293,6 +2293,8 @@
       if (quiz.mode === 'mock') viewMockResult(main); else viewResult(main);
       markNav(); return;
     }
+    /* 警察特考科目 key 2026-12-08 起加 pol 前綴，舊連結照樣開得了 */
+    if (seg[1] === 'pol' && /^[abc]\d{3}$/.test(seg[2] || '')) seg[2] = 'pol' + seg[2];
     if (top === '') viewHome(main);
     else if (top === 'exams') viewExams(main);
     else if (top === 'exam') viewExam(main, seg[1]);

@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c006'] = {
  "roc": 111,
  "nth": 1,
  "code": "111070",
- "subj": "c006",
+ "subj": "polc006",
  "title": "111 年　四等考試　法學知識",
  "subjName": "法學知識",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

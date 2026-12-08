@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b002'] = {
  "roc": 107,
  "nth": 1,
  "code": "107070",
- "subj": "b002",
+ "subj": "polb002",
  "title": "107 年　三等考試　法學知識與英文",
  "subjName": "法學知識與英文",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",

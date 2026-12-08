@@ -9,7 +9,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b019'] = {
  "roc": 107,
  "nth": 1,
  "code": "107070",
- "subj": "b019",
+ "subj": "polb019",
  "title": "107 年　三等考試　海巡法規",
  "subjName": "海巡法規",
  "src": "考選部考畢試題查詢平臺公開之試題與標準答案",
