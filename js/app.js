@@ -681,7 +681,7 @@
     if (window.APP_ESSAY) return cb();
     loadJs('js/data/essay.js?v=' + ESSAY_V, cb);
   }
-  var ESSAY_V = '20261208a';
+  var ESSAY_V = '20261208b';
   function trackMissing(main, tid) {
     var host = el('div'); main.appendChild(host);
     loadEssay(function () {
@@ -790,13 +790,13 @@
       var e = (window.APP_ESSAY_SUBJ || {})[key];
       if (!e || !ESSAY_WRITE[key]) { main.innerHTML = ''; return viewNotFound(main); }
       loadJs('js/data/essay/' + e.f + '.js?v=' + ESSAY_V, function () {
-        loadJs('js/essay-write.js?v=20261208a', function () {
+        loadJs('js/essay-write.js?v=20261208b', function () {
           if (location.hash !== here) return;      // 載入途中已經離開
           var ps = (window.APP_ESSAY_PAPERS || {})[key];
           if (!ps || !window.KHEssayWrite) { lead.textContent = T('載入失敗，請重新整理。'); return; }
           var pp = ps.filter(function (x) { return essayPid(x.src) === pid; })[0];
           if (!pp || (n && !pp.qs.some(function (q) { return q.n === n; }))) { main.innerHTML = ''; return viewNotFound(main); }
-          window.KHEssayWrite.render(main, { el: el, btn: btn, T: T, paper: pp, n: n, back: '#/essay/' + encodeURIComponent(key),
+          window.KHEssayWrite.render(main, { el: el, btn: btn, T: T, key: key, paper: pp, n: n, back: '#/essay/' + encodeURIComponent(key),
             title: e.name + T('　') + pp.roc + T(' 年') + (n ? T('　第 ') + n + T(' 題') : '') });
         });
       });

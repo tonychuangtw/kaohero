@@ -979,6 +979,10 @@ const shot = async (name) => {
     await flat(`交卷對照頁在寬 ${w} 沒有橫向溢出`);
     await shot('write-done-' + w);
   }
+  await ev(`Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:t=>{window.__cp=t;return Promise.resolve()}}})`);
+  await press('複製作答'); await sleep(200);
+  ok(/^【申論作答】gao1-社會學 \d+ 年 第 \d+ 題（原卷 \d+_\w+_\w+）\n第一次人口轉型/.test(await ev('window.__cp')), '複製作答帶題目代號');
+  await ev(`[...document.querySelectorAll('#main .btn')].pop().scrollIntoView({block:'end'})`); await sleep(200); await shot('write-copy');
   await reload(); await wait('.ew-c');
   ok(await ev(`document.querySelectorAll('.ew-c input:checked').length===2`), '重新整理後勾選還在');
 }

@@ -648,6 +648,8 @@
     ' 點': ' points',
     '完整參考架構（破題、關鍵字、作答提醒）': 'Full outline (opening, keywords, tips)',
     '回題目列表': 'Back to questions',
+    '複製作答': 'Copy my answer',
+    '這個瀏覽器不能自動複製，請長按上面的作答自己複製。': 'This browser cannot copy automatically. Long-press your answer above to copy it.',
     '會清掉這次的作答與勾選，重新計時，確定嗎？': 'This clears your answer and ticks and restarts the clock. Continue?',
     '這份作答在另一個分頁開著，請到那一頁繼續寫。': 'This answer is open in another tab. Continue there.',
     '改在這一頁寫': 'Write here instead',

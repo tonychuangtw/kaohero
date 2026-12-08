@@ -206,6 +206,18 @@
         main.appendChild(c);
       });
       var row = el('div', 'btnrow');
+      // 開頭那行 tools/essay-grade.py --paste 會讀，改格式兩邊一起改
+      var txt = qs.filter(function (q) { return words(d.a[q.n]); }).map(function (q) {
+        return '【申論作答】' + o.key + ' ' + p.roc + ' 年 第 ' + q.n + ' 題（原卷 ' + paperId(p.src) + '）\n' + d.a[q.n].trim();
+      }).join('\n\n');
+      if (txt) {
+        var cp = btn(T('複製作答'), 'o', function () {
+          var bad = function () { window.KHDialog.info(T('這個瀏覽器不能自動複製，請長按上面的作答自己複製。')); };
+          if (!navigator.clipboard) return bad();
+          navigator.clipboard.writeText(txt).then(function () { cp.textContent = T('已複製'); }, bad);
+        });
+        row.appendChild(cp);
+      }
       row.appendChild(btn(T('回題目列表'), '', null, o.back));
       row.appendChild(redo(T('會清掉這次的作答與勾選，重新計時，確定嗎？')));
       main.appendChild(row);

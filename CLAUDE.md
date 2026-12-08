@@ -343,7 +343,10 @@ bash tools/essay-ref-batch.sh 12 0                          # 寫參考架構（
   `gen_essay.py` 改依（原卷網址, 題號）接回 ref；批次連續 5 批寫了題但剩餘數不變會自己停下通知
 - 挑題順序：先寫全部科目 110 年起的題（`ESSAY_RECENT`），寫完才回頭寫舊年度；同一輪內依 `essay-ref.py` 的 `PRIORITY` 類科（社會行政、一般行政…）→ 掛越多類科越前面 → 新年度先寫
 - **限時作答**（2026-12-08，`js/essay-write.js`，`#/write/<key>/<卷>/<題號，0＝整份>`）：開放的科目在 app.js 的 `ESSAY_WRITE`；草稿只在瀏覽器 `kaohero.essay`，不同步；改這支要換 app.js 裡 loadJs 的版本號
-- 批改（第二段）還沒做：要 Anthropic API 付費金鑰與付費牆，見 PROGRESS.md
+- **自用試批**（2026-12-08，只給 Tony）：Tony 在本線貼「【申論作答】…」（作答頁「複製作答」的內容，長的會被 Telegram 拆成幾則，先接起來）＝請你批改：
+  原文存 `~/.cache/kaohero/work/essay-mine/`（不進 git），跑 `python3 tools/essay-grade.py --paste <檔>`，結果回本線頻道；沒有那行、只說科目年度題號的，照檔頭第一種用法。用 Opus、走訂閱；它指出「參考架構可能有錯」的要查證，真的錯就改題庫
+- `tools/law.py`：全國法規整包，查條文原文 0 token（`python3 tools/law.py 行政訴訟法 8 196`），寫勘誤、詳解前查條文用這支
+- 對外的付費批改還沒做：要付費金鑰與付費牆
 
 ## 跳過的題與品質數字（2026-12-08）
 
