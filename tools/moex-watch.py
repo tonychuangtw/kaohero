@@ -7,14 +7,16 @@
 用法：python3 tools/moex-watch.py [--all]
   印出每個新考期一行「代碼<TAB>名稱」；同一個代碼通知過就記在 ~/.cache/kaohero-moex-watch.json，不再印（--all 照印）。
 判法：考選部該年度考試清單的名稱含本站考試的關鍵字，本站題本檔裡沒有任何一卷的 code 是它，而且試題與答案已能下載
-（還不能下載的不記、隔天再看）。申論題庫更新步驟在 CLAUDE.md「申論題庫」（moex-sweep.py … Q --essay → essay-refresh.sh）。
+（還不能下載的不記、隔天再看）。
+查詢失敗、或清單是空的（網站改版也會這樣）→ 查到的照印照記，最後離開碼 1，daily-release.sh 會報 🔴。1 月新年度還沒有考試是正常的。
+測試：python3 test/moex-test.py。申論題庫更新步驟在 CLAUDE.md「申論題庫」（moex-sweep.py … Q --essay → essay-refresh.sh）。
 """
 import os, re, sys, json, glob, datetime, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import moexlib as M
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STATE = os.path.expanduser('~/.cache/kaohero-moex-watch.json')
+STATE = os.environ.get('MOEX_STATE') or os.path.expanduser('~/.cache/kaohero-moex-watch.json')
 # 本站已收的考試 → 關鍵字：tools/moex-kw.json（2026-12-08 以前寫死在這裡，後來收的 20 幾種考試都漏了）
 KWS = {k: v for k, v in json.load(open(os.path.join(ROOT, 'tools/moex-kw.json'), encoding='utf-8')).items()
        if v and not k.startswith('_')}
@@ -31,24 +33,26 @@ def downloadable(code):
             if M.download(code, c, s, 'S', d + '/s.pdf') and M.download(code, c, s, 'Q', d + '/q.pdf'): return True
     return False
 
-def main():
+def main(today=None):
     have = set()
     for f in glob.glob(os.path.join(ROOT, 'js/data/exam/*.js')):
         m = re.search(r'"code":\s*"(\d+)"', open(f, encoding='utf-8').read(4000))
         if m: have.add(m.group(1))
     try: seen = set(json.load(open(STATE)))
     except Exception: seen = set()
-    y = datetime.date.today().year
-    new = []
+    today = today or datetime.date.today(); y = today.year
+    new, bad = [], []
+    def fail(t): bad.append(t); print(t, file=sys.stderr)
     for yy in (y - 1, y):
         try: codes = M.year_codes(yy)
         except Exception as e:
-            print('查 %d 年失敗：%s' % (yy - 1911, e), file=sys.stderr); continue
+            fail('查 %d 年失敗：%s' % (yy - 1911, e)); continue
+        if not codes and not (yy == y and today.month == 1): fail('%d 年的考試清單是空的，考選部網頁可能改版' % (yy - 1911))
         for code, title in codes:
             if code in have or not KW.search(title) or SKIP.search(title): continue
             if code in seen and '--all' not in sys.argv: continue
             try: ok = downloadable(code)
-            except Exception as e: print('%s 試抓失敗：%s' % (code, e), file=sys.stderr); continue
+            except Exception as e: fail('%s 試抓失敗：%s' % (code, e)); continue
             if not ok: print('%s 已列出，試題或答案還沒公布' % code, file=sys.stderr); continue
             new.append((code, title + ('（這次也有申論題，同意的話申論題庫一起更新）' if ESSAY.search(title) else '')))
     for code, title in new:
@@ -56,6 +60,7 @@ def main():
     if '--all' not in sys.argv and new:
         os.makedirs(os.path.dirname(STATE), exist_ok=True)
         json.dump(sorted(seen | {c for c, _ in new}), open(STATE, 'w'))
+    return 1 if bad else 0
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

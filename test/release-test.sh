@@ -8,11 +8,12 @@ trap 'kill $SRV 2>/dev/null; rm -rf "$W"' EXIT
 git clone -q --bare --depth 1 "file://$SRC" "$W/origin.git"
 git clone -q "$W/origin.git" "$W/repo"
 cd "$W/repo"; git config user.name t; git config user.email t@example.invalid
-cp "$SRC"/tools/{daily-release.sh,release-next.js,moex-watch.py,moex-kw.json} tools/
+cp "$SRC"/tools/{daily-release.sh,release-next.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json} tools/
 cp "$SRC/test/test.js" test/
 printf '#!/bin/bash\ncat >> "%s/tg.txt"\n' "$W" > "$W/tg.sh"
-printf '#!/bin/bash\n' > "$W/wake.sh"
+printf '#!/bin/bash\necho "$*" >> "%s/wake.txt"\n' "$W" > "$W/wake.sh"
 printf 'print("")\n' > tools/moex-watch.py
+printf 'import os\nprint(os.environ.get("FAKE_CORR", ""))\n' > tools/corr-watch.py
 printf '' > tools/indexnow-ping.mjs
 # 假部署：把 repo 同步到假網站；DEPLOY_FAIL 存在就失敗
 printf '#!/bin/bash\n[ -f "%s/DEPLOY_FAIL" ] && exit 1\nrsync -a --delete --exclude .git --exclude img ./ "%s/site/"\n' "$W" "$W" > tools/cf-deploy.sh
@@ -37,5 +38,13 @@ reset; printf '#!/bin/bash\nexit 1\n' > "$W/origin.git/hooks/pre-receive"; chmod
 reset; touch "$W/DEPLOY_FAIL"; run; check "部署失敗：報 🔴、不報 🆕" 'said "🔴.*打不開" && ! said "🆕"'
 reset; ( exec 7> "$W/cache/kaohero-exp-commit.lock"; flock 7; sleep 8 ) & sleep 1; run; check "鎖被佔：報 🔴、不動檔" 'said "🔴.*鎖" && clean'
 wait %2 2>/dev/null
+reset; : > "$W/wake.txt"; ( export FAKE_CORR='📝 測試考試出了更正答案'; run ); check "有更正答案：通知並叫本線" 'said "📝 測試考試" && grep -q "更正答案" "$W/wake.txt"'
+reset; node -e '
+const fs=require("fs"),f="tools/release-queue.json",Q=JSON.parse(fs.readFileSync(f)),g=Q.queue.splice(0,2);
+const p="js/data/exam/"+g[0].pids[0]+".js";global.window={};require(process.cwd()+"/"+p);const P=window.APP_EXAM_PAPERS[g[0].pids[0]],q=P.qs.find(q=>q.exp);delete q.exp;
+fs.writeFileSync(p,"window.APP_EXAM_PAPERS=window.APP_EXAM_PAPERS||{};window.APP_EXAM_PAPERS["+JSON.stringify(g[0].pids[0])+"]="+JSON.stringify(P)+";\n");
+Q.preparing=g;fs.writeFileSync(f,JSON.stringify(Q,null,1));fs.writeFileSync(process.argv[1],g.map(x=>x.name).join("|"))' "$W/pr.txt"
+node tools/release-next.js --promote-ready > /dev/null
+check "後面的組先寫完：只移那一組" 'node -e "const Q=JSON.parse(require(\"fs\").readFileSync(\"tools/release-queue.json\")),[a,b]=require(\"fs\").readFileSync(\"$W/pr.txt\",\"utf8\").split(\"|\");process.exit(Q.preparing.length==1&&Q.preparing[0].name==a&&Q.queue.some(g=>g.name==b)?0:1)"'
 [ $F = 0 ] && echo 全部通過 || { echo 有失敗; tail -20 "$W/log.txt"; }
 exit $F

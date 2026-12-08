@@ -6,6 +6,7 @@
 #      commit、push、部署、確認新卷網址打得開、IndexNow 送新網址，在本線頻道回報
 #      還沒寫完 → 今天不放，回報差幾題；queue 空了 → 回報一次「待上架區空了，該備下一種考試」
 #   2) moex-watch.py：考選部出了本站已收考試的新考期 → 詢問 Tony，明確同意後才轉檔上架
+#   3) corr-watch.py：剛收的考試（tools/corr-watch.json）每天補抓更正答案，抓到就跟題庫核對、叫本線查證
 # 一天放 PER_DAY 組（2026-12-07 Tony #FTVG「每天2組」），年度由新到舊、碰到沒寫完的就停，一次部署
 #
 # 失敗一定要報（2026-12-08）：以前 commit、push、部署失敗都只寫 log，照樣回報「上架」。現在：
@@ -59,7 +60,7 @@ prepare() {
 }
 
 release() {
-  local st queued name left note="" err ok i p bad n nq blank rem paths
+  local st queued name left note="" err ok i p bad n nq blank law rem paths
   PATHS_GIT=(tools/release-queue.json js/data/exams.js js/data/noexp.js exam mock sitemap.xml)
   st=$(node tools/release-next.js) || { say "🔴 每日小更新：讀不到待上架佇列，今天沒放。"; return 1; }
   queued=$(js 'x.queued' "$st")
@@ -98,6 +99,7 @@ release() {
   n=$(echo $PIDS | wc -w)
   nq=$(node -e "let n=0;global.window={};for(const p of process.argv.slice(1)){require('./js/data/exam/'+p+'.js');n+=window.APP_EXAM_PAPERS[p].qs.length}console.log(n)" $PIDS)
   blank=$(node tools/release-next.js --blank $PIDS)
+  law=$(node tools/release-next.js --law $PIDS)
 
   ok=0
   for i in 1 2 3; do
@@ -134,7 +136,7 @@ release() {
   else
     paths=$(for p in $PIDS; do echo -n " /exam/$p/"; done)
     node tools/indexnow-ping.mjs / /exam/ /mock/ $paths >> "$LOG" 2>&1 || log "IndexNow 失敗"
-    say "🆕 每日小更新：上架 $K 組「$NAME」，共 $n 卷、$nq 題$([ "$blank" -gt 0 ] && echo "，其中 $blank 題沒有詳解")。新卷網址都打得開。待上架區還有 $rem 組。https://kaohero.com/exam/$note"
+    say "🆕 每日小更新：上架 $K 組「$NAME」，共 $n 卷、$nq 題$([ "$blank" -gt 0 ] && echo "，其中 $blank 題沒有詳解")$([ "${law:-0}" -gt 0 ] && echo "，$law 題引的法條修過、還沒查")。新卷網址都打得開。待上架區還有 $rem 組。https://kaohero.com/exam/$note"
   fi
   # 剩 7 組＝該備下一種考試（PROGRESS.md 平時是 blocked，不每天喚醒；到線才派工叫線起來）
   if [ "$rem" -le 7 ] && [ $((rem + K)) -gt 7 ]; then
@@ -170,5 +172,15 @@ if [ -n "$NEWS" ]; then
   say "📥 考選部有新考期本站還沒收，試題和答案都已公布：
 $(echo "$NEWS" | sed 's/\t/ /')
 要將上述考期轉檔、檢查並上架嗎？請回覆「做＋考期代碼」或「先不要」。收到明確同意前不開始轉檔，也不加入自動上架佇列。"
+fi
+
+# ---- 3) 剛收的考試有沒有出更正答案 ----
+CORR=$(timeout 600 python3 tools/corr-watch.py 2>> "$LOG") || say "🔴 查考選部更正答案失敗，明天再查。"
+if [ -n "$CORR" ]; then
+  say "$CORR"
+  if [ $DRY = 0 ] && grep -q '^📝' <<< "$CORR"; then
+    bash "$WAKE" kaohero --say "系統派工（daily-release）：$CORR
+請對原始更正答案檔逐題查證，改題庫的答案與詳解，測過提交，再在頻道回報。" >> "$LOG" 2>&1 || log "喚醒失敗"
+  fi
 fi
 exit $RC

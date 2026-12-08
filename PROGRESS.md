@@ -1,10 +1,10 @@
-STATUS: blocked
-OBJECTIVE: 依 Tony 12/06 22:17 TG 1791「繼續開發下去，我沒說停之前不要停」續寫詳解、修題庫轉檔毛病、補收考試。詳解批次由本線當班的引擎寫（12/07 TG 4774），現在是 Claude 訂閱 3 條（12/07 08:59 Tony TG 1853）。
-NEXT_ACTION: 12/08 Tony TG 1910「全部A」＋TG 1913「A」。⛔ 詳解（exp-worker）與勘誤批次仍停，Tony 說繼續才開。①② 兩個新考期轉檔、小修已完成（12/08，細目在 plans data-quality／daily-update／essays）。115180／115190 還沒有更正檔，公布後刪 `_m.none` 記號重抓，用 corr-check.py 對。③ 申論限時作答已上線（先開 gao1-社會學，加科目改 js/app.js 的 ESSAY_WRITE）。④ 申論自用試批已完成（Tony 貼「【申論作答】…」就照 CLAUDE.md 申論段批改）。⑤ 修法影響清單已完成（CLAUDE.md 勘誤段；第一份 366 條待看，復工時從民法 1223、鐵路法 65 開始，已抽到確實過時的詳解）。五段都做完，等 Tony 說繼續寫。逐條在 plans kaohero/nightly-review.md。Tony 說繼續寫時：bash tools/exp-engine.sh restart --par 3，先寫完心理師 7 組再追新考期、補跳過的題，不擴新考試；勘誤接第 65 批（底稿 ~/.cache/kaohero/work/plan65.md）。
-VALIDATION: node tools/exp-next.js 剩 0 卷；node test/lint.js 沒有輸出；node test/test.js 全過。
-BLOCKERS: 等 Tony 說繼續寫詳解與勘誤（自 12/07 TG 1905、12/08 TG 1910 暫停）；其他已做完。
+STATUS: in-progress
+OBJECTIVE: 上架照常、寫作暫停。每天 07:00 自動上架 2 組；詳解（exp-worker）與勘誤依 Tony 12/07 20:17、12/08 TG 1910 停寫，等 Tony 說繼續。腳本小修照做。寫作由本線當班的引擎寫。
+NEXT_ACTION: 處理 12/08 每晚三家檢視：等 tools/law-watch.py --since 20250101 跑完（紀錄 ~/.cache/kaohero/work/since.log），看過新清單後提交 law 工具與清單，再勾 plans kaohero/nightly-review.md、回 Tony。
+VALIDATION: 現在：每天 07:00 上架成功（~/.claude/daily-release.log）、node test/test.js 全過、node test/lint.js 沒有輸出。復工後：node tools/exp-next.js 剩 0 卷（現剩 227 卷 7,455 題）。
+BLOCKERS: 等 Tony 說繼續寫詳解與勘誤（自 12/07 TG 1905、12/08 TG 1910 暫停）。
 PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update 、申論 https://tony-plans.pages.dev/kaohero/essays 、題庫品質 https://tony-plans.pages.dev/kaohero/data-quality ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus；勘誤工作目錄 ~/.cache/kaohero/work（plan65.md、note64.txt／e64.txt 範例、mk.sh.py、commit.sh）
-UPDATED: 2026-12-08 11:15（台北）
+UPDATED: 2026-12-09 07:10（台北）
 
 ## 2026-12-07 題庫修補（ff33272b9、72b0a2938 與之後的 commit）
 

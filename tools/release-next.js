@@ -5,6 +5,8 @@
          node tools/release-next.js --pop --force   詳解沒寫完也放
          node tools/release-next.js --peek 2   列出接下來幾組裡可以放的（不改檔）
          node tools/release-next.js --summary  每週存量摘要（daily-release.sh 週一附在通知；不改檔）
+         node tools/release-next.js --law [pid…]  這幾卷（不給＝整個佇列）有幾題引的法條修過、還沒查（law-impact.json）
+         node tools/release-next.js --promote-ready  詳解寫完的 preparing 組移進佇列（exp-worker 叫的）；哪組先寫完就先移
          node tools/release-next.js --blank <pid…>  這幾卷有幾題沒有詳解也沒有勘誤（上架通知用）
    上架順序：年度由新到舊，同年照佇列裡的先後（2026-12-08 Tony #NQO7）。每次讀檔都排一次，入列時不用管位置。
    「準備好」＝那組每一卷都沒有「可寫但未寫」的題（判法同 exp-next.js：排除廢題、多答案、exp-skips 記過的題）。
@@ -45,6 +47,45 @@ function blanks(pids) {
   return { blank, total };
 }
 
+// 引的法條修過、還沒查的題：{pid, n, law, after, hit}。after＝考試那年或之後才施行；hit＝內文真的提到改動處
+function lawHits(pids) {
+  let I = [];
+  try { I = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/law-impact.json'), 'utf8')); } catch {}
+  const want = new Set(pids), m = new Map();
+  for (const x of I) {
+    if (x.done || !['on', 'ask'].includes(x.state || 'on') || x.what === 'renamed') continue;
+    const hit = new Set(x.hit || []);
+    for (const [pid, n] of x.qs) {
+      if (!want.has(pid)) continue;
+      const k = pid + '#' + n, o = m.get(k) || { pid, n, law: `${x.law} ${x.art || '整部'}`, after: false, hit: false };
+      if (hit.has(k) && !o.hit) { o.hit = true; o.law = `${x.law} ${x.art}`; }
+      if (Math.floor((x.eff || x.date) / 10000) >= +pid.split('-')[1] + 1911) o.after = true;
+      m.set(k, o);
+    }
+  }
+  return [...m.values()].sort((a, b) => b.hit - a.hit || b.after - a.after);
+}
+
+if (args.includes('--law')) {
+  const p = args.filter(a => !a.startsWith('--'));
+  console.log(lawHits(p.length ? p : Q.queue.flatMap(g => g.pids)).length);
+  process.exit(0);
+}
+
+// 還沒寫的詳解要多久：拿 exp-worker 紀錄最近 200 卷的實際秒數與牌價算（訂閱不另收費，金額只看用量大小）
+function workLeft() {
+  const left = fs.readdirSync(path.join(ROOT, 'js/data/exam')).filter(f => f.endsWith('.js'))
+    .reduce((a, f) => a + remaining({ pids: [f.slice(0, -3)] }), 0);
+  let t = '';
+  try {
+    const L = fs.readFileSync(process.env.EXP_LOG || path.join(require('os').homedir(), '.claude/exp-worker.log'), 'utf8');
+    const r = [...L.matchAll(/寫 (\d+)／待 \d+ .*cost=\$([\d.]+) .*? (\d+)s$/gm)].slice(-200);
+    const s = i => r.reduce((a, x) => a + +x[i], 0), q = s(1);
+    if (q) t = `，照最近 ${r.length} 卷的速度，3 條同時寫約 ${Math.ceil(left * s(3) / q / 3600 / 3)} 小時，用量約等於 API 牌價 US$${Math.round(left * s(2) / q)}`;
+  } catch {}
+  return `還沒寫的詳解 ${left.toLocaleString()} 題${t}。`;
+}
+
 if (args.includes('--blank')) {
   console.log(blanks(args.filter(a => !a.startsWith('--'))).blank);
   process.exit(0);
@@ -68,17 +109,20 @@ if (args.includes('--summary')) {
   if (now) console.log(`全部放完估計 ${files} 個檔` + (files > 18500 ? '，⚠️ 接近 2 萬的部署上限，要先把東西搬走。' : '，離部署上限 2 萬還夠。'));
   if (high.length) console.log(`跳過超過 15% 題目的卷有 ${high.length} 份，最高的是 ` +
     high.slice(0, 5).map(x => `${x.pid}（${x.k}／${x.total}）`).join('、') + '。');
+  console.log(workLeft());
+  const lw = lawHits(Q.queue.slice(0, Math.min(ready, perDay * 7)).flatMap(g => g.pids)), top = lw.filter(x => x.hit);
+  if (lw.length) console.log(`這週要放的卷有 ${lw.length} 題引的法條修過、還沒查，內文真的提到改動處的 ${top.length} 題` +
+    (top.length ? '：' + top.slice(0, 10).map(x => `${x.pid} 第 ${x.n} 題（${x.law}${x.after ? '，考後才修' : ''}）`).join('、') + (top.length > 10 ? '…' : '') : '') + '。');
   process.exit(0);
 }
 
 // Called by the worker under the same lock as daily-release.sh.
 if (args.includes('--promote-ready')) {
   const names = [];
-  while (Q.preparing?.length && remaining(Q.preparing[0]) === 0) {
-    const group = Q.preparing.shift();
-    Q.queue.push(group);
-    names.push(group.name);
-  }
+  Q.preparing = (Q.preparing || []).filter(g => {
+    if (remaining(g)) return true;
+    Q.queue.push(g); names.push(g.name); return false;
+  });
   byYear(Q.queue);
   if (names.length) {
     const temp = QF + '.tmp-' + process.pid;
