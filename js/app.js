@@ -681,7 +681,7 @@
     if (window.APP_ESSAY) return cb();
     loadJs('js/data/essay.js?v=' + ESSAY_V, cb);
   }
-  var ESSAY_V = '20261208b';
+  var ESSAY_V = '20261209a';
   function trackMissing(main, tid) {
     var host = el('div'); main.appendChild(host);
     loadEssay(function () {

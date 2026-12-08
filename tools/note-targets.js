@@ -6,6 +6,7 @@
 
    挑的是 exp-skips.json 裡還沒有詳解也沒有勘誤的題，只排除缺圖、轉檔毀損（damaged）與延後（defer）。
    以前用關鍵字挑，6,700 多題只挑得到 1,100 題（2026-12-08 改排除法）。法規類（law）排最前面。
+     --live  已上架的排前面，再來照上架順序；同一順位內才照分類
      --kind law,dispute  只挑這幾類（分類見 skip-kind.js）
 
    ⚠ 當初記下來的理由是模型寫的，裡面的法條條號不一定可靠
@@ -35,7 +36,12 @@ for (const pid of Object.keys(skips).sort()) {
                 q: q.q, o: q.o, ans: LAB[q.a], why: h.reason });
   });
 }
-rows.sort((a, b) => KIND.indexOf(a.kind) - KIND.indexOf(b.kind));
+const rank = {};
+if (args.includes('--live')) {
+  const R = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/release-queue.json'), 'utf8')), yr = g => parseInt(g.name) || 0;
+  [...R.queue].sort((a, b) => yr(b) - yr(a)).concat(R.preparing || []).forEach((g, i) => g.pids.forEach(p => { rank[p] = i + 1; }));
+}
+rows.sort((a, b) => (rank[a.pid] || 0) - (rank[b.pid] || 0) || KIND.indexOf(a.kind) - KIND.indexOf(b.kind));
 const skip = parseInt(opt('--skip', '0'), 10), limit = parseInt(opt('--limit', '0'), 10);
 const use = rows.slice(skip, limit ? skip + limit : undefined);
 let out;

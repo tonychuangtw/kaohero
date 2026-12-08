@@ -23,6 +23,8 @@ trap 'rm -rf "$T"' EXIT
 export PATH="$HOME/bin:$HOME/.npm-global/bin:/usr/local/bin:/usr/bin:/bin"
 export DISABLE_AUTOUPDATER=1
 unset TELEGRAM_STATE_DIR
+# 2026-12-09 停用：set-note.js 要求每題附 ref 與查證日 checked，這支叫的模型不能查條文，填不出真的查證日。勘誤由線本體逐題查了再寫
+echo 'note-batch 停用中：勘誤要逐題查過條文再寫，見 tools/set-note.js' >&2; exit 1
 cd "$ROOT" || exit 1
 now() { TZ=Asia/Taipei date '+%m/%d %H:%M'; }
 
