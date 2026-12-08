@@ -681,7 +681,7 @@
     if (window.APP_ESSAY) return cb();
     loadJs('js/data/essay.js?v=' + ESSAY_V, cb);
   }
-  var ESSAY_V = '20260924b';
+  var ESSAY_V = '20261208a';
   function trackMissing(main, tid) {
     var host = el('div'); main.appendChild(host);
     loadEssay(function () {
@@ -781,7 +781,11 @@
     var lead = el('p', 'lead', T('載入中…'));
     main.appendChild(lead);
     loadEssaySubj(function () {
-      var e = (window.APP_ESSAY_SUBJ || {})[key];
+      var S = window.APP_ESSAY_SUBJ || {};
+      // 科目後來拆組改名（「X」→「X（某組）」）：舊連結轉到年度最多的那一組
+      if (!S[key]) key = Object.keys(S).filter(function (k) { return k.indexOf(key + '（') === 0; })
+        .sort(function (a, b) { return S[b].years.length - S[a].years.length; })[0] || key;
+      var e = S[key];
       if (!e) { main.innerHTML = ''; return viewNotFound(main); }
       main.insertBefore(el('h1', 'pg-h', e.name), lead);
       lead.textContent = (ESSAY_EXAM[e.exam] || e.exam) + T('　·　') + e.lv + T('　·　申論題　·　')

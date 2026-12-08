@@ -187,13 +187,21 @@ def main():
     if bad: print('切題失敗（前 10）：', *bad[:10], sep='\n  ')
     if report: return
     os.makedirs(os.path.join(ROOT, 'js/data/essay'), exist_ok=True)
+    # 參考架構（q.ref）是之後另外寫進題庫檔的，重新轉檔不能把它洗掉：先讀全部舊檔，依（原卷網址, 題號）接回去。
+    # 不能用（年度, 題號）：同科同年可能有兩份卷；也不能只讀同名科目的舊檔：新年度拆成兩組時科目會改名
+    # （2026-12-08 地方特考「刑法與刑事訴訟法」→「…（法律廉政組）」，舊參考架構掉了 6 題）
+    edir = os.path.join(ROOT, 'js/data/essay')
+    refs = {}
+    for fn in os.listdir(edir):
+        src = open(os.path.join(edir, fn), encoding='utf-8').read()
+        m = re.search(r'window\.APP_ESSAY_PAPERS\["(?:[^"\\]|\\.)*"\] = (.*);\s*$', src, re.S)
+        if not m: raise SystemExit('讀不懂舊檔 ' + fn)
+        for p in json.loads(m.group(1)):
+            for q in p['qs']:
+                if q.get('ref'): refs[(p['src'], q['n'])] = q['ref']
     for key, ps in papers.items():
         ps.sort(key=lambda p: -p['roc'])
         f = subj[key]['f']
-        # 參考架構（q.ref）是之後另外寫進題庫檔的（tools/set-essay-ref.js），重新轉檔不能把它洗掉：
-        # 先讀舊檔，依（原卷網址, 題號）接回去。不能用（年度, 題號）：同科同年可能有兩份卷（2026-10-02 外國文（新聞組））
-        old = load_papers(f, key)
-        refs = {(p['src'], q['n']): q['ref'] for p in old for q in p['qs'] if q.get('ref')}
         for p in ps:
             for q in p['qs']:
                 r = refs.get((p['src'], q['n']))
@@ -205,6 +213,9 @@ def main():
               'window.APP_ESSAY_PAPERS[%s] = %s;\n') % (
             key, json.dumps(key, ensure_ascii=False), json.dumps(ps, ensure_ascii=False, separators=(',', ':')))
         open(os.path.join(ROOT, 'js/data/essay', f + '.js'), 'w', encoding='utf-8').write(fix_compat(js))
+    keep = set(e['f'] + '.js' for e in subj.values())
+    for fn in os.listdir(edir):
+        if fn not in keep: print('刪掉改名後沒人用的舊檔', fn); os.remove(os.path.join(edir, fn))
     idx = {k: dict(v, tracks=sorted(v['tracks']), years=sorted(v['years'], reverse=True)) for k, v in sorted(subj.items())}
     open(os.path.join(ROOT, 'js/data/essays.js'), 'w', encoding='utf-8').write(
         '/* 申論題科目索引（tools/gen_essay.py 產生，勿手改） */\nwindow.APP_ESSAY_SUBJ = '

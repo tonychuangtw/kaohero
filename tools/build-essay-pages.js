@@ -18,7 +18,18 @@ const OUT = path.join(ROOT, 'essay');
 const SITE = 'https://kaohero.com';
 const WRITE = process.argv.includes('--write');
 const ONLY = (function () { const i = process.argv.indexOf('--only'); return i > 0 ? process.argv[i + 1] : ''; })();
-const TODAY = new Date().toISOString().slice(0, 10);
+const TODAY = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);   // 台北日期
+/* 內容（日期以外）沒變的頁不重寫、沿用舊日期，sitemap 的 lastmod 跟著頁走（同 build-pages.js 的 put） */
+const LASTMOD = {};
+function put(file, html, url) {
+  let day = TODAY;
+  try {
+    const old = fs.readFileSync(file, 'utf8'), m = old.match(/<time datetime="(\d{4}-\d{2}-\d{2})"/);
+    if (m && html.split(TODAY).join(m[1]) === old) day = m[1];
+  } catch (e) {}
+  if (day === TODAY) fs.writeFileSync(file, html, 'utf8');
+  LASTMOD[url] = day;
+}
 const EXAM = { gao: '高普考', local: '地方特考', pol: '警察特考' };
 
 global.window = {};
@@ -164,16 +175,16 @@ keys.forEach(k => {
   bytes += Buffer.byteLength(html); made++;
   if (WRITE) {
     fs.mkdirSync(path.join(OUT, SUBJ[k].f), { recursive: true });
-    fs.writeFileSync(path.join(OUT, SUBJ[k].f, 'index.html'), html, 'utf8');
+    put(path.join(OUT, SUBJ[k].f, 'index.html'), html, '/essay/' + SUBJ[k].f + '/');
   }
 });
 if (WRITE) {
   // 總覽頁的計數每批都會變，--only 也一併重產（很小）
   fs.mkdirSync(OUT, { recursive: true });
-  fs.writeFileSync(path.join(OUT, 'index.html'), indexHtml(), 'utf8');
+  put(path.join(OUT, 'index.html'), indexHtml(), '/essay/');
   if (!ONLY) {
-    const urls = ['  <url><loc>' + SITE + '/essay/</loc><lastmod>' + TODAY + '</lastmod><priority>0.9</priority></url>'];
-    Object.keys(SUBJ).forEach(k => urls.push('  <url><loc>' + SITE + '/essay/' + SUBJ[k].f + '/</loc><lastmod>' + TODAY + '</lastmod><priority>0.6</priority></url>'));
+    const urls = ['  <url><loc>' + SITE + '/essay/</loc><lastmod>' + LASTMOD['/essay/'] + '</lastmod><priority>0.9</priority></url>'];
+    Object.keys(SUBJ).forEach(k => urls.push('  <url><loc>' + SITE + '/essay/' + SUBJ[k].f + '/</loc><lastmod>' + (LASTMOD['/essay/' + SUBJ[k].f + '/'] || TODAY) + '</lastmod><priority>0.6</priority></url>'));
     fs.writeFileSync(path.join(ROOT, 'sitemap-essay.xml'),
       '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
       urls.join('\n') + '\n</urlset>\n', 'utf8');
