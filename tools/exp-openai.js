@@ -135,7 +135,7 @@ const chunk = ns => { const c = []; for (let i = 0; i < ns.length; i += CHUNK) c
   const t0 = Date.now();
   const todo = JSON.parse(dump(['--list']));
   const all = todo.map(q => q.n);
-  const patch = new Map(), skip = new Map();
+  const patch = new Map(), skip = new Map(), kinds = new Map();
   const stats = { first: 0, retry: 0, gaveup: 0, skipped: 0 };
   log(`待寫 ${all.length} 題（圖 ${todo.filter(q => q.fig).length}）；${MODEL}${FLEX ? ' flex' : ''} effort=${EFFORT || '預設'}、${chunk(all).length} 段 × ${CHUNK}`);
 
@@ -147,7 +147,7 @@ const chunk = ns => { const c = []; for (let i = 0; i < ns.length; i += CHUNK) c
       if (o.exp && String(o.exp).trim()) {
         if (isForeignProse(o.exp)) continue;
         patch.set(n, String(o.exp).trim()); got.add(n);
-      } else if (o.skip) { skip.set(n, String(o.skip).slice(0, 110)); got.add(n); }
+      } else if (o.skip) { kinds.set(n, o.kind); skip.set(n, String(o.skip).slice(0, 110)); got.add(n); }
     }
     return want.filter(n => !got.has(n));
   };
@@ -186,7 +186,7 @@ const chunk = ns => { const c = []; for (let i = 0; i < ns.length; i += CHUNK) c
   fs.writeFileSync(path.join(outdir, 'patch.json'),
     JSON.stringify([...patch].sort((a, b) => a[0] - b[0]).map(([n, exp]) => ({ pid, n, exp })), null, 1));
   fs.writeFileSync(path.join(outdir, 'skip.json'),
-    JSON.stringify([...skip].sort((a, b) => a[0] - b[0]).map(([n, reason]) => ({ n, reason })), null, 1));
+    JSON.stringify([...skip].sort((a, b) => a[0] - b[0]).map(([n, reason]) => ({ n, kind: kinds.get(n), reason })), null, 1));
   const secs = Math.round((Date.now() - t0) / 1000);
   log(`寫 ${patch.size} 題（一次過 ${stats.first}、重試後過 ${stats.retry}）、模型判跳 ${stats.skipped}、放棄 ${stats.gaveup}；` +
       `API ${usage.calls} 次、US$${usage.cost.toFixed(4)}、${secs}s`);

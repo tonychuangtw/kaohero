@@ -354,20 +354,23 @@ PY
     break
   fi
   exec 9>"$CLOCK"; flock -x 9          # 以下改共用的檔與 git，多條同時寫時排隊（單條時拿鎖也無妨）
-  if [ "$MIX" = 1 ]; then n_skip=$(node tools/exp-skip-bulk.js "$T/skip.json" 2>/dev/null || echo 0)
-  else n_skip=$(node tools/exp-skip-add.js "$pid" "$T/skip.json" 2>/dev/null || echo 0); fi
+  if [ "$MIX" = 1 ]; then n_skip=$(node tools/exp-skip-bulk.js "$T/skip.json" 2>>"$T/err.txt") || { log "$pid 跳過清單寫入失敗：$(tail -c 200 "$T/err.txt")"; n_skip=0; }
+  else n_skip=$(node tools/exp-skip-add.js "$pid" "$T/skip.json" 2>>"$T/err.txt") || { log "$pid 跳過清單寫入失敗：$(tail -c 200 "$T/err.txt")"; n_skip=0; }; fi
   if [ "$n_written" -gt 0 ]; then
     node tools/set-exp.js "$T/patch.json" --write > /dev/null 2>&1
     node tools/build-index.js --write > /dev/null 2>&1
     if ! node test/test.js > "$T/test.txt" 2>&1; then
       log "$pid 失敗：test.js 不過，還原 $(tail -2 "$T/test.txt" | tr '\n' ' ')"
-      for p in "${PIDS[@]}"; do git checkout -- "js/data/exam/$p.js"; done 2>/dev/null; git checkout -- js/data/exams.js 2>/dev/null
+      for p in "${PIDS[@]}"; do git checkout -- "js/data/exam/$p.js"; done 2>/dev/null; git checkout -- js/data/exams.js js/data/noexp.js 2>/dev/null
       flock -u 9
       fails=$((fails+1)); consec_fail=$((consec_fail+1))
       if [ "$MIX" = 1 ]; then printf '%s\n' "${PIDS[@]}" >> "$NOMIX"; else printf '%s\n' "$pid" >> "$FAILED"; fi
       [ "$consec_fail" -ge 3 ] && { report "⚠️ $(now) 詳解 worker 連續 3 卷 test 不過（最後 $pid），先停"; break; }
       [ "$ONCE" = 1 ] && break; continue
     fi
+    for p in "${PIDS[@]}"; do node tools/build-pages.js --only "$p" --write > /dev/null 2>&1; done
+  elif [ "$n_skip" -gt 0 ]; then   # 只有跳題也要更新 noexp.js 與靜態頁的說明
+    node tools/build-index.js --write > /dev/null 2>&1
     for p in "${PIDS[@]}"; do node tools/build-pages.js --only "$p" --write > /dev/null 2>&1; done
   fi
   # 進度區塊寫進 PROGRESS.md（喚醒腳本與接手的人只看這個檔；§17）
@@ -391,7 +394,7 @@ PY
   # 只 add 存在的路徑：待上架區的卷沒有 exam/<pid> 靜態頁，路徑不存在 git add 會整個失敗、什麼都沒暫存，
   # commit 就靜默失敗（2026-11-05 不動產經紀人／記帳士 97 卷全部沒 commit，靠 04:00 存檔才收進 git）
   addp=(); for x in "${PIDS[@]/%/.js}" ; do addp+=("js/data/exam/$x"); done
-  for x in js/data/exams.js "${PIDS[@]/#/exam/}" sitemap.xml tools/exp-skips.json PROGRESS.md; do [ -e "$x" ] && addp+=("$x"); done
+  for x in js/data/exams.js js/data/noexp.js "${PIDS[@]/#/exam/}" sitemap.xml tools/exp-skips.json PROGRESS.md; do [ -e "$x" ] && addp+=("$x"); done
   git add "${addp[@]}" 2>/dev/null
   git commit -q -m "[kaohero/${ENGINE}] 詳解：${title} ${n_written} 題$( [ "$n_skip" -gt 0 ] && printf '（跳過 %s 題：%s）' "$n_skip" "$skipreasons")
 

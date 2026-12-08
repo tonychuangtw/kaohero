@@ -52,7 +52,20 @@ const out = '/* 考古英雄 — 題庫索引與考試分類（node tools/build-
   + 'window.APP_SUBJECTS = ' + JSON.stringify(spec.subjects, null, 1) + ';\n'
   + 'window.APP_EXAMS = ' + JSON.stringify(exams, null, 1) + ';\n';
 
+// 跳過詳解的題（只列已上架的卷）：作答頁與靜態頁拿來講明「為什麼沒有詳解」，不再寫「會分批補上」（2026-12-08）
+const { kindOf } = require('./skip-kind');
+const skips = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/exp-skips.json'), 'utf8'));
+const sk = { dispute: {}, damaged: {} };
+exams.forEach(e => (skips[e.id] || []).forEach(s => {
+  const q = papers[e.id].qs.find(x => x.n === s.n), k = kindOf(s);
+  if (!q || q.exp || q.note || q.void || k === 'defer') return;
+  const t = sk[k === 'damaged' ? 'damaged' : 'dispute'];
+  (t[e.id] = t[e.id] || []).push(s.n);
+}));
+
 if (process.argv.includes('--write')) {
+  fs.writeFileSync(path.join(ROOT, 'js/data/noexp.js'), '/* 沒有詳解的原因（node tools/build-index.js 產生，勿手改） */\n'
+    + 'window.APP_NOEXP = ' + JSON.stringify(sk).replace(/\],/g, '],\n') + ';\n');
   fs.writeFileSync(path.join(ROOT, 'js/data/exams.js'), out);
   console.log('已寫入 js/data/exams.js：' + exams.length + ' 卷、'
     + exams.reduce((s, e) => s + e.n, 0) + ' 題、已有詳解 ' + exams.reduce((s, e) => s + e.exp, 0) + ' 題');

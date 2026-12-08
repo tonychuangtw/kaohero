@@ -51,7 +51,7 @@ while :; do
   got=$(node -e "console.log(JSON.parse(require('fs').readFileSync('$T/notes.json','utf8')).length)")
   node tools/build-index.js --write > /dev/null && node test/test.js > "$T/test.txt" 2>&1 || {
     echo "$(now) 第 $b 批 test 沒過，停手：$(tail -3 "$T/test.txt")" | tee -a "$LOG"; break; }
-  git add js/data/exam js/data/exams.js tools/exp-skips.json >/dev/null 2>&1
+  git add js/data/exam js/data/exams.js js/data/noexp.js tools/exp-skips.json >/dev/null 2>&1
   git commit -q -m "勘誤提醒 +${got} 題（官方答案與現行法規衝突的題）" >/dev/null 2>&1
   echo "$(now) 第 $b 批：寫 $got 題，剩 ${left:-?} 題候選，$(( $(date +%s) - t0 ))s" | tee -a "$LOG"
   # 剩下的候選模型判斷不該寫（多半是轉檔毀損、不是法規衝突）→ 同一批會一直被挑到、一直寫 0。

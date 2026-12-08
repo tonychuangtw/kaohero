@@ -122,7 +122,7 @@ const pool = async (items, n, fn) => {            // 極簡平行池：同時最
   const todo = JSON.parse(dump(['--list']));
   const figs = todo.filter(q => q.fig).map(q => q.n);
   const text = todo.filter(q => !q.fig).map(q => q.n);
-  const patch = new Map(), skip = new Map();
+  const patch = new Map(), skip = new Map(), kinds = new Map();
   figs.forEach(n => skip.set(n, 'DEFER-FIG：圖片題，DeepSeek 讀不了圖，留給 claude 補'));
 
   const chunks = [];
@@ -137,7 +137,7 @@ const pool = async (items, n, fn) => {            // 極簡平行池：同時最
       if (o.exp && String(o.exp).trim()) {
         if (isForeignProse(o.exp)) continue;      // 整段外語的解析不收，留給重試
         patch.set(n, String(o.exp).trim()); got.add(n);
-      } else if (o.skip) { skip.set(n, String(o.skip).slice(0, 110)); got.add(n); }
+      } else if (o.skip) { kinds.set(n, o.kind); skip.set(n, String(o.skip).slice(0, 110)); got.add(n); }
     }
     return want.filter(n => !got.has(n));
   };
@@ -169,7 +169,7 @@ const pool = async (items, n, fn) => {            // 極簡平行池：同時最
   fs.writeFileSync(path.join(outdir, 'patch.json'),
     JSON.stringify([...patch].sort((a, b) => a[0] - b[0]).map(([n, exp]) => ({ pid, n, exp })), null, 1));
   fs.writeFileSync(path.join(outdir, 'skip.json'),
-    JSON.stringify([...skip].sort((a, b) => a[0] - b[0]).map(([n, reason]) => ({ n, reason })), null, 1));
+    JSON.stringify([...skip].sort((a, b) => a[0] - b[0]).map(([n, reason]) => ({ n, kind: kinds.get(n), reason })), null, 1));
   log(`寫 ${patch.size} 題、跳／延後 ${skip.size} 題、API ${usage.calls} 次`);
   // 給 exp-worker.sh 的 usage 解析用（DeepSeek 按量計價，費用最後用餘額差算，不逐卷回報）
   console.log(JSON.stringify({ usage: { input_tokens: usage.in, output_tokens: usage.out }, num_turns: usage.calls }));

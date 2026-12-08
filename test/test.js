@@ -138,6 +138,15 @@ EXAMS.forEach(e => {
   ].forEach(([t, want]) => ok(prevOf(...t) === want, `前題判斷：${t[t.length - 1]} 應附 [${want}]，實得 [${prevOf(...t)}]`));
 }
 
+// 跳過原因分類：「解析度」是考點時不能當成圖看不清楚；模型填的 kind 優先
+{
+  const { kindOf } = require('../tools/skip-kind');
+  [[{ reason: '圖檔解析度不足，無法辨識牙根' }, 'damaged'], [{ reason: 'A、B 都會改善軸向解析度，均成立' }, 'dispute'],
+    [{ reason: '官方答案與現行法不符' }, 'law'], [{ reason: '題幹沒有給比較條件' }, 'basis'],
+    [{ reason: 'DEFER-批次' }, 'defer'], [{ kind: 'law', reason: '圖檔解析度不足' }, 'law'], [{ kind: 'xx', reason: '選項轉檔毀損' }, 'damaged']
+  ].forEach(([s, want]) => ok(kindOf(s) === want, `跳過分類：${s.reason} 應為 ${want}，實得 ${kindOf(s)}`));
+}
+
 // 收了新的考試種類，就要有關鍵字才查得到它的新考期
 {
   const kw = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/moex-kw.json'), 'utf8'));

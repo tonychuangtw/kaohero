@@ -1,10 +1,11 @@
 #!/usr/bin/env node
 /* exp-skip-bulk.js — 跨卷版的 exp-skip-add.js：一個 skip.json 裡可以有很多卷的題。
    用法：node tools/exp-skip-bulk.js <skip.json>
-   skip.json 格式：[{"pid":"chu-106-1-e017","n":8,"reason":"…"}, ...]
+   skip.json 格式：[{"pid":"chu-106-1-e017","n":8,"kind":"law|dispute|basis|damaged","reason":"…"}, ...]
    只收真的存在、目前沒有 exp 的題號；重複的以新理由覆蓋。印出實際新增的筆數。
    （exp-batch.sh 用；逐卷的 exp-worker.sh 仍用 exp-skip-add.js） */
 const fs = require('fs'), path = require('path');
+const { entry } = require('./skip-kind');
 const ROOT = path.resolve(__dirname, '..');
 const file = process.argv[2];
 if (!file) { console.error('用法：node tools/exp-skip-bulk.js <skip.json>'); process.exit(2); }
@@ -28,7 +29,7 @@ for (const s of list) {
   const q = p && p.qs.find(z => z.n === n);
   if (!q || q.exp) continue;
   const cur = new Map((all[pid] || []).map(x => [x.n, x]));
-  cur.set(n, { n, reason: String(s.reason || '').slice(0, 120), at: today });
+  cur.set(n, entry(s, today));
   all[pid] = [...cur.values()].sort((a, b) => a.n - b.n);
   added++;
 }

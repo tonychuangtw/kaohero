@@ -46,6 +46,6 @@ if (cmd === 'dump') {
   });
   const skip = conv('skip.json').filter(x => x.reason && !done.has(x.k) && done.add(x.k));
   fs.writeFileSync(path.join(dir, 'patch.json'), JSON.stringify(patch.map(({ pid, n, exp }) => ({ pid, n, exp }))));
-  fs.writeFileSync(path.join(dir, 'skip.json'), JSON.stringify(skip.map(({ pid, n, reason }) => ({ pid, n, reason }))));
+  fs.writeFileSync(path.join(dir, 'skip.json'), JSON.stringify(skip.map(({ pid, n, kind, reason }) => ({ pid, n, kind, reason }))));
   console.log([...new Set(map.filter((m, i) => !done.has(i + 1)).map(m => m.pid))].join('\n'));
 } else { console.error('用法見檔頭'); process.exit(2); }

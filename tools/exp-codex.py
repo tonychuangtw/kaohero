@@ -32,7 +32,7 @@ def main():
     def obj(props):
         return dict(type='object', properties=props, required=list(props), additionalProperties=False)
     schema = obj({'patch': dict(type='array', items=obj({'pid':dict(type='string'), 'n':dict(type='integer'), 'exp':dict(type='string')})),
-                  'skip': dict(type='array', items=obj({'n':dict(type='integer'), 'reason':dict(type='string')}))})
+                  'skip': dict(type='array', items=obj({'n':dict(type='integer'), 'kind':dict(type='string', enum=['law','dispute','basis','damaged']), 'reason':dict(type='string')}))})
     dest.mkdir(parents=True, exist_ok=True)
     for name in ('patch.json', 'skip.json'):
         (dest/name).unlink(missing_ok=True)

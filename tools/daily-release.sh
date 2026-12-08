@@ -60,7 +60,7 @@ prepare() {
 
 release() {
   local st queued name left note="" err ok i p bad n nq blank rem paths
-  PATHS_GIT=(tools/release-queue.json js/data/exams.js exam mock sitemap.xml)
+  PATHS_GIT=(tools/release-queue.json js/data/exams.js js/data/noexp.js exam mock sitemap.xml)
   st=$(node tools/release-next.js) || { say "🔴 每日小更新：讀不到待上架佇列，今天沒放。"; return 1; }
   queued=$(js 'x.queued' "$st")
   if [ "$queued" = 0 ]; then

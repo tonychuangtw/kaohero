@@ -11,6 +11,12 @@
   var API = CFG.API_BASE;
   if (!API) return;
 
+  // 申論題沒有標準答案，選項換掉；ctx＝{label 科目與年度, src 原卷網址}，一起寫進回報內容，後台才找得到是哪一份卷
+  var ESSAY_KINDS = [
+    ['typo', '題目缺漏或錯字'],
+    ['exp', '參考架構寫錯或看不懂'],
+    ['other', '其他']
+  ];
   var KINDS = [
     ['answer', '答案有疑問'],
     ['exp', '詳解寫錯或看不懂'],
@@ -25,7 +31,7 @@
     return n;
   }
 
-  function open(pid, n) {
+  function open(pid, n, ctx) {
     var back = el('div', 'rp-back');
     var box = el('div', 'rp-box');
     box.setAttribute('role', 'dialog');
@@ -33,12 +39,12 @@
     box.setAttribute('aria-label', '回報這一題');
 
     box.appendChild(el('h3', 'rp-h', '回報這一題'));
-    var sub = '卷代碼 ' + pid + (n ? '　原卷第 ' + n + ' 題' : '');
+    var sub = (ctx ? ctx.label : '卷代碼 ' + pid) + (n ? '　原卷第 ' + n + ' 題' : '');
     box.appendChild(el('p', 'rp-sub', sub));
 
     var kindWrap = el('div', 'rp-kinds');
-    var kind = 'answer';
-    var kbtns = KINDS.map(function (k) {
+    var kind = ctx ? 'typo' : 'answer';
+    var kbtns = (ctx ? ESSAY_KINDS : KINDS).map(function (k) {
       var b = el('button', 'rp-kind' + (k[0] === kind ? ' on' : ''), k[1]);
       b.type = 'button';
       b.onclick = function () {
@@ -53,8 +59,9 @@
 
     var ta = el('textarea', 'rp-ta');
     ta.rows = 5;
-    ta.maxLength = 2000;
-    ta.placeholder = '請說明哪裡有問題。若知道正確答案或出處，也請一併寫下，我們會查證後修正。';
+    ta.maxLength = ctx ? 1600 : 2000;
+    ta.placeholder = ctx ? '請說明哪裡有問題。若知道出處，也請一併寫下，我們會查證後修正。'
+      : '請說明哪裡有問題。若知道正確答案或出處，也請一併寫下，我們會查證後修正。';
     box.appendChild(ta);
 
     var msg = el('p', 'rp-msg', '');
@@ -102,7 +109,8 @@
         send.textContent = '送出回報';
         msg.textContent = '連不上伺服器，請檢查網路後再試。';
       };
-      xhr.send(JSON.stringify({ pid: pid, n: n, kind: kind, body: body }));
+      xhr.send(JSON.stringify({ pid: pid, n: n, kind: kind,
+        body: ctx ? '【申論】' + ctx.label + '　第 ' + n + ' 題\n' + ctx.src + '\n' + body : body }));
     };
     row.appendChild(cancel);
     row.appendChild(send);
@@ -121,10 +129,10 @@
   }
 
   // app.js 在答題回饋區呼叫這支，拿到一個「回報這題」的連結
-  function link(pid, n) {
+  function link(pid, n, ctx) {
     var a = el('button', 'rp-link', '⚑ 回報這題');
     a.type = 'button';
-    a.onclick = function () { open(pid, n); };
+    a.onclick = function () { open(pid, n, ctx); };
     return a;
   }
 

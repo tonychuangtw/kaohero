@@ -139,6 +139,9 @@
       '　The Ministry of Examination accepted more than one answer for this question: ',
     '※ 這份詳解以 {a} 為正解來說明；考選部公告選 {b} 也給分。':
       '※ This explanation treats {a} as the answer; the Ministry of Examination also accepted {b}.',
+    '本題有爭議或依據不足，暫不提供詳解。': 'This question is disputed or lacks a reliable source, so no explanation is provided for now.',
+    '本題的圖或文字不清楚或不完整，暫不提供詳解。': 'The figure or text of this question is unclear or incomplete, so no explanation is provided for now.',
+    '考選部公告本題不只一個答案給分，暫不提供詳解。': 'The Ministry of Examination accepted more than one answer, so no explanation is provided for now.',
     '（本題詳解尚未撰寫，會分批補上。）': '(The explanation for this question is not written yet; they are being added in batches.)',
     '答錯的題目已自動加入錯題本。': 'This question has been added to your wrong-answer book.',
     '下一題 →': 'Next →',

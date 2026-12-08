@@ -4,8 +4,9 @@
    用法：node tools/note-targets.js [--out <檔>] [--limit N] [--skip N] [--list]
      --list  只印 pid #題號 與當初跳過的理由（不含題目全文）
 
-   挑的是 exp-skips.json 裡「官方答案與現行法規衝突／修法後答案不唯一」那一類，
-   排除掉圖表毀損、轉檔壞掉那種（那種要走補圖或直接放棄）。
+   挑的是 exp-skips.json 裡還沒有詳解也沒有勘誤的題，只排除缺圖、轉檔毀損（damaged）與延後（defer）。
+   以前用關鍵字挑，6,700 多題只挑得到 1,100 題（2026-12-08 改排除法）。法規類（law）排最前面。
+     --kind law,dispute  只挑這幾類（分類見 skip-kind.js）
 
    ⚠ 當初記下來的理由是模型寫的，裡面的法條條號不一定可靠
      （2026-09-18 已知 DeepSeek 會掰條號），所以輸出裡標成「當初的判斷（要自己重新確認）」，
@@ -15,12 +16,12 @@ const ROOT = path.resolve(__dirname, '..');
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
 const LAB = ['A', 'B', 'C', 'D'];
-const YES = /修正|現行|已廢止|修法|改制|已更名|舊法|不唯一|均給分|送分|存疑|衝突|皆正確|皆錯誤|兩個選項|答案有誤/;
-const NO = /圖|轉檔|毀損|未隨|缺公式|亂碼/;
+const { kindOf } = require('./skip-kind');
+const KIND = opt('--kind', 'law,dispute,basis').split(',');
 const skips = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/exp-skips.json'), 'utf8'));
 const rows = [];
 for (const pid of Object.keys(skips).sort()) {
-  const hits = skips[pid].filter(s => YES.test(s.reason || '') && !NO.test(s.reason || ''));
+  const hits = skips[pid].filter(s => KIND.includes(kindOf(s)));
   if (!hits.length) continue;
   const f = path.join(ROOT, 'js/data/exam', pid + '.js');
   if (!fs.existsSync(f)) continue;
@@ -30,10 +31,11 @@ for (const pid of Object.keys(skips).sort()) {
   hits.forEach(h => {
     const q = p.qs.find(q => q.n === h.n);
     if (!q || q.exp || q.note) return;
-    rows.push({ pid, n: h.n, title: p.title, subj: p.subjName, roc: p.roc,
+    rows.push({ kind: kindOf(h), pid, n: h.n, title: p.title, subj: p.subjName, roc: p.roc,
                 q: q.q, o: q.o, ans: LAB[q.a], why: h.reason });
   });
 }
+rows.sort((a, b) => KIND.indexOf(a.kind) - KIND.indexOf(b.kind));
 const skip = parseInt(opt('--skip', '0'), 10), limit = parseInt(opt('--limit', '0'), 10);
 const use = rows.slice(skip, limit ? skip + limit : undefined);
 let out;

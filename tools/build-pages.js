@@ -38,6 +38,7 @@ require(path.join(ROOT, 'js/config.js'));
 /* 題目圖片位址：IMG_BASE 設了（R2）就用絕對網址，沒設就照舊站內絕對路徑 /img/q/… */
 const figSrc = p => { const u = window.khImg(p); return /^https?:/.test(u) ? u : '/' + u; };
 require(path.join(ROOT, 'js/data/exams.js'));
+require(path.join(ROOT, 'js/data/noexp.js'));
 const EXAMS = window.APP_EXAMS;
 const CATS = window.APP_CATS;
 
@@ -96,6 +97,12 @@ function qHtml(q, paperLabel, idx) {
       ((q.alt || []).length && !q.void ? '<p>※ 這份詳解以 ' + L[q.a] + ' 為正解來說明；考選部公告選 ' + q.alt.map(i => L[i]).join('、') + ' 也給分。</p>' : '') + '</div>');
   } else if (q.exp) {
     parts.push('<p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/' + esc(q.pid) + '">線上作答後</a>即可看到。</p>');
+  } else if (q.note) {
+    parts.push('<div class="kexp"><p class="ktag">勘誤提醒</p>' + expHtml(q.note) + '</div>');
+  } else {
+    const has = k => ((window.APP_NOEXP[k] || {})[q.pid] || []).includes(q.n);
+    const why = q.void ? '' : has('dispute') ? '本題有爭議或依據不足，暫不提供詳解。' : has('damaged') ? '本題的圖或文字不清楚或不完整，暫不提供詳解。' : '';
+    if (why) parts.push('<p class="kexp-lock">' + why + '</p>');
   }
   parts.push('</li>');
   return parts.join('');

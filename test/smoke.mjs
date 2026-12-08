@@ -893,6 +893,44 @@ await send('Emulation.clearDeviceMetricsOverride', {}, sessionId);
   }
 }
 
+// --- 沒有詳解的題要講原因；申論題可以回報（2026-12-08）---
+const shot = async (name) => {
+  if (!process.env.SHOT) return;
+  const r = await send('Page.captureScreenshot', { format: 'png' }, sessionId);
+  writeFileSync(`${process.env.SHOT}/${name}.png`, Buffer.from(r.result.data, 'base64'));
+};
+{
+  const N = {}; new Function('window', readFileSync(resolve(ROOT, 'js/data/noexp.js'), 'utf8'))(N);
+  for (const [k, want] of [['dispute', '有爭議或依據不足'], ['damaged', '不清楚或不完整']]) {
+    const hit = Object.entries(N.APP_NOEXP[k])[0];
+    if (!hit) continue;
+    await ev(`(()=>{const k='kaohero.v1',s=JSON.parse(localStorage.getItem(k)||'{}');
+      s.wrong=[{pid:'${hit[0]}',n:${hit[1][0]},s:0,box:1,due:0}];localStorage.setItem(k,JSON.stringify(s))})()`);
+    await go('#/wrong'); await reload();
+    await ev(`[...document.querySelectorAll('#main button,#main .btn')].find(b=>/複習|練|Review/.test(b.textContent)).click()`);
+    for (let i = 0; i < 30 && !(await ev(`!!document.querySelector('.opt')`)); i++) await sleep(100);
+    await ev(`document.querySelectorAll('.opt')[0].click()`);
+    await sleep(700);
+    const t = await ev(`document.querySelector('#main').textContent`);
+    ok(t.includes(want) && !t.includes('會分批補上'), `沒有詳解的題講明原因（${hit[0]} #${hit[1][0]}：${want}）`);
+    await ev(`(document.querySelector('.fb')||document.querySelector('#main')).scrollIntoView({block:'center'})`);
+    await shot('noexp-' + k);
+  }
+  await go('#/essay/' + encodeURIComponent('gao1-社會學'));
+  for (let i = 0; i < 40 && !(await ev(`!!document.querySelector('.es-q .rp-link, .es-q .rp-wrap *')`)); i++) await sleep(100);
+  ok(await ev(`document.querySelectorAll('.es-q').length > 0 && document.querySelectorAll('.es-q').length === document.querySelectorAll('.es-q .rp-wrap').length`), '申論每題都有回報鈕');
+  for (const [w, h] of [[382, 760], [594, 368], [951, 620]]) {
+    await send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 2, mobile: true }, sessionId);
+    await ev(`document.querySelector('.es-q .rp-wrap').scrollIntoView({block:'center'})`); await sleep(300);
+    ok(await ev('document.documentElement.scrollWidth <= document.documentElement.clientWidth'), `申論頁在寬 ${w} 沒有橫向溢出`);
+    await shot('essay-' + w);
+    await ev(`document.querySelector('.es-q .rp-wrap').firstElementChild.click()`); await sleep(400);
+    ok(await ev(`document.body.textContent.includes('參考架構寫錯或看不懂')`), `申論回報視窗打得開（寬 ${w}）`);
+    await shot('essay-report-' + w);
+    await ev(`(document.querySelector('.rp-x,.rp-close,[class*=rp-] .ghost')||{click(){}}).click()`); await reload(); await sleep(600);
+  }
+}
+
 ok(logs.length === 0, 'console 沒有錯誤' + (logs.length ? '：' + logs.slice(0, 2).join(' | ') : ''));
 ws.close(); chrome.kill(); srv.kill();
 console.log(fails.length ? `\n✗ ${fails.length} 項失敗` : '\n全部通過');
