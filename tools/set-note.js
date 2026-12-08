@@ -2,7 +2,7 @@
 /* set-note.js — 寫「勘誤提醒」（q.note）到題庫。
 
    用法：node tools/set-note.js <patch.json> [--write]
-   patch：[{pid, n, note}]
+   patch：[{pid, n, note, ref?}]　ref＝依據的法條，例 ["民法 1223", "鐵路法"]（修法影響清單 tools/law-watch.py 用）
 
    這是給「寫不出正常詳解」的題用的第二條路（2026-09-23 Tony「全都做」的第二項）：
    官方公布的答案與現行法規或教科書衝突、或修法後變成兩個選項都對。
@@ -46,6 +46,7 @@ for (const pid of Object.keys(byPid)) {
     if (/[✅❌📚]/.test(t)) { errs.push(`${pid} #${p.n}：勘誤提醒不要用 ✅／❌／📚`); return; }
     if (q.exp) { errs.push(`${pid} #${p.n}：這題已經有詳解了，不要再加勘誤提醒`); return; }
     q.note = t; done++; touched++;
+    if (Array.isArray(p.ref)) q.ref = p.ref; else delete q.ref;   // 依據的法條；沒給的由 law-watch.py --ref 補
   });
   if (WRITE && touched && !errs.length) {
     const head = fs.readFileSync(f, 'utf8').split('window.APP_EXAM_PAPERS =')[0];

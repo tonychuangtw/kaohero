@@ -274,7 +274,8 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
     "trendy"
    ],
    "a": 3,
-   "note": "⚠ 官方公布答案是 (D)。a mobile version of a laptop computer（可攜帶的行動版本）在句中同樣通順，選項 C 也說得通，題幹沒有足夠線索排除。\n兩個字都要會：mobile 是可移動的、行動的，trendy 是時髦的。"
+   "note": "⚠ 官方公布答案是 (D)。a mobile version of a laptop computer（可攜帶的行動版本）在句中同樣通順，選項 C 也說得通，題幹沒有足夠線索排除。\n兩個字都要會：mobile 是可移動的、行動的，trendy 是時髦的。",
+   "ref": []
   },
   {
    "n": 19,

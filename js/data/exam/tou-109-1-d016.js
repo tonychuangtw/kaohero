@@ -1038,7 +1038,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d016'] = {
    ],
    "a": 3,
    "psg": "Cuti kerja pada tahun yang lalu, sahabat pena saya bernama Xiao Mei dari Taiwan melancong ke Malaysia selama dua hari. Pada hari pertama di Malaysia, saya membawa dia melawat Muzium Negara di Kuala Lumpur. Xiao Mei suka melihat kenderaan lama yang dipamerkan di hadapan muzium. Dia bergambar di sisi beca, meriam lama dan kereta lembu. Saya juga tidak melepaskan peluang untuk bergambar bersama Xiao Mei. Di dalam muzium, kami melihat pameran senjata lama dan pakaian tradisional rakyat Malaysia. Xiao Mei kagum melihat kesenian istiadat perkahwinan pelbagai kaum di Malaysia. Setelah puas berjalan, kami minum di gerai yang berdekatan. Xiao Mei merasa kuih-muih tradisional yang dijual di situ.\nPada hari kedua, saya membawa Xiao Mei ke Menara Berkembar Petronas. Kerana bentuk menara berkembar yang unik, kita pun bergambar. Pada malam hari Xiao Mei bertolak kembali ke Taiwan. Dia sangat gembira kerana dapat bercuti di Malaysia yang menarik ini.",
-   "note": "⚠ 官方公布答案是 (D)。文章說牛車是在博物館前面（di hadapan muzium）展示，各族婚禮習俗則接在館內參觀的句子之後，依文意不在館內的應是選項 A，與官方答案有出入。\n請分清楚 di hadapan（在前面）與 di dalam（在裡面）。"
+   "note": "⚠ 官方公布答案是 (D)。文章說牛車是在博物館前面（di hadapan muzium）展示，各族婚禮習俗則接在館內參觀的句子之後，依文意不在館內的應是選項 A，與官方答案有出入。\n請分清楚 di hadapan（在前面）與 di dalam（在裡面）。",
+   "ref": []
   },
   {
    "n": 74,

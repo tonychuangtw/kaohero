@@ -197,7 +197,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
     "../test/hwl.pdf"
    ],
    "a": 1,
-   "note": "⚠ 官方公布答案是 (B)。D: 是 Windows 的磁碟機代號寫法，UNIX 沒有磁碟機代號，題目考的是這個差別。嚴格說，UNIX 的目錄名稱可以含冒號，D:/test/hwl.pdf 在語法上仍可當相對路徑。\n作答時看到磁碟機代號就判斷是 Windows 的表示法。"
+   "note": "⚠ 官方公布答案是 (B)。D: 是 Windows 的磁碟機代號寫法，UNIX 沒有磁碟機代號，題目考的是這個差別。嚴格說，UNIX 的目錄名稱可以含冒號，D:/test/hwl.pdf 在語法上仍可當相對路徑。\n作答時看到磁碟機代號就判斷是 Windows 的表示法。",
+   "ref": []
   },
   {
    "n": 14,

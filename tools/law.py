@@ -21,7 +21,10 @@ def refresh():
             for a in L['LawArticles']:
                 m = re.match(r'第\s*([\d-]+)\s*條', a['ArticleNo'])
                 if m: arts[m[1]] = a['ArticleContent'].replace('\r\n', '\n').strip()
-            out[L['LawName']] = dict(date=L['LawModifiedDate'], url=L['LawURL'], drop=L.get('LawAbandonNote', ''),
+            # 同名重訂的會寫成「道路交通事故處理辦法（92.09.24  訂定）」「…（新 84.08.09 制定）」，現行那部去掉括號
+            nm = L['LawName']
+            if not L.get('LawAbandonNote'): nm = re.sub(r'（[^（）]*\d+\.\d+\.\d+[^（）]*）$', '', nm).strip()
+            out[nm] = dict(date=L['LawModifiedDate'], url=L['LawURL'], drop=L.get('LawAbandonNote', ''), eff=L.get('LawEffectiveNote', ''),
                                      hist=L.get('LawHistories', ''), arts=arts)
     if len(out) < 5000: sys.exit(f'法規只有 {len(out)} 部，不像完整資料，沒換掉舊檔')
     pickle.dump(out, open(P + '.tmp', 'wb')); os.replace(P + '.tmp', P)
@@ -35,17 +38,43 @@ def load():
             print(f'⚠ 重抓失敗，沿用舊檔：{e}', file=sys.stderr)
     return pickle.load(open(P, 'rb'))
 
+ALIAS = {'刑法': '中華民國刑法', '憲法': '中華民國憲法', '憲法增修條文': '中華民國憲法增修條文', '勞基法': '勞動基準法', '職安法': '職業安全衛生法',
+         '國賠法': '國家賠償法', '個資法': '個人資料保護法', '消保法': '消費者保護法', '警職法': '警察職權行使法', '社維法': '社會秩序維護法',
+         '道交條例': '道路交通管理處罰條例', '刑訴法': '刑事訴訟法', '民訴法': '民事訴訟法', '行訴法': '行政訴訟法', '行程法': '行政程序法',
+         '性平法': '性別平等教育法', '性騷法': '性騷擾防治法', '公投法': '公民投票法', '選罷法': '公職人員選舉罷免法', '證交法': '證券交易法',
+         '公共危險物品及可燃性高壓氣體設置標準暨安全管理辦法': '公共危險物品及可燃性高壓氣體製造儲存處理場所設置標準暨安全管理辦法',
+         '大審法': '司法院大法官審理案件法', '營業稅法': '加值型及非加值型營業稅法', '性別工作平等法': '性別平等工作法', '兩岸人民關係條例': '臺灣地區與大陸地區人民關係條例',
+         '扣取及繳納補充保險費辦法': '全民健康保險扣取及繳納補充保險費辦法'}
+NUM = r'\d+(?:-\d+)?(?:\s*之\s*\d+)?'
+SEP = r'\s*(?:[、,，及與和至到～~]|條至第)\s*'
+
+def name(pre, laws):
+    """前文結尾最長的法規名（簡稱換成全名）；不是法規名結尾回 None"""
+    for i in range(len(pre)):
+        if pre[i:] in ALIAS: return ALIAS[pre[i:]]
+        if pre[i:] in laws: return pre[i:]
+
 def cited(text, laws):
-    """文字裡的（法規名, 條號）。「同法第 N 條」「、第 N 條」沿用前一部。"""
-    out, cur = [], None
-    for m in re.finditer(r'([一-鿿（）]{0,40}?)第\s*(\d+)\s*條(?:\s*之\s*(\d+))?', text):
-        pre = m[1]
-        hit = next((pre[i:] for i in range(len(pre)) if pre[i:] in laws), None)
+    """文字裡的（法規名, 條號）。「同法第 N 條」「、第 N 條」沿用前一部；「第 12、13 條」「第 28 條之 1」「第 28-1 條」都認。"""
+    out, cur, end = [], None, 0
+    for m in re.finditer(rf'第\s*({NUM}(?:{SEP}{NUM})*)\s*條(?:\s*之\s*(\d+))?', text):
+        pre = re.sub(r'[\s《》〈〉「」]|[（(][^（()）]{0,20}[)）]$', '', text[max(end, m.start() - 45):m.start()]); end = m.end()
+        hit = name(pre, laws)
         if hit: cur = hit
-        elif re.search(r'(法|條例|細則|規則|辦法|憲法|準則)$', pre) and not re.search(r'(同法|本法|該法)$', pre): cur = None
+        elif re.search(r'(法|條例|細則|規則|辦法|準則|標準|規程|要點|公約|大綱|通則|綱要|規範)$', pre) and not re.search(r'(同法|本法|該法|同條例|本條例|該條例|同細則|同規則|同辦法|該辦法|該規則)$', pre): cur = None
         if not cur: continue
-        k = (cur, m[2] + ('-' + m[3] if m[3] else ''))
-        if k not in out: out.append(k)
+        ns = []
+        for x in re.split(r'(?:[、,，及與和])', m[1]):      # 「4 至 6」「25～65」展開成區間（含 5-1 這類），超過 60 條的只取頭尾
+            e = [re.sub(r'\s*之\s*', '-', y) for y in re.findall(NUM, x)]
+            if len(e) == 2:
+                k = [tuple(map(int, y.split('-'))) for y in e]
+                mid = [a for a in laws.get(cur, {'arts': {}})['arts'] if k[0] < tuple(map(int, a.split('-'))) < k[1]]
+                e = [e[0]] + (mid if len(mid) <= 60 else []) + [e[1]]
+            ns += e
+        if not ns: continue
+        if m[2]: ns[-1] += '-' + m[2]
+        for x in ns:
+            if (cur, x) not in out: out.append((cur, x))
     return out
 
 if __name__ == '__main__':

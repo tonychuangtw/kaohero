@@ -1128,7 +1128,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    ],
    "a": 3,
    "psg": "Bacalah karangan di bawah ini dengan seksama, kemudian jawablah soal nomor 76-80 sesuai dengan bacaan yang Saudara baca ! 請按照以下文章回答 76-80 題 !\nPasar Malam Shilin, Taiwan Ini dia pasar malam yang paling sering disebut-sebut turis, dan menjadi salah satu destinasi wajib saat ke Taipei, Taiwan, Pasar Malam Shilin namanya. Pasar yang berada di Jl Wenlin-Dadong, Taipei ini sudah lama terkenal sebagai tempat menjual aneka makanan lezat khas Taiwan. Salah satu yang terkenal adalah oa misua. Ini adalah mie tipis khas China yang diberi kaldu, bawang putih dan tiram.\nSelain oa misua, masih ada satu lagi jajanan khas Pasar Malam Shilin yang tak boleh dilewatkan, yaitu Stinky Tofu atau Chou Tou Fu. Sepintas, Stinky Tofu mirip dengan tahu Sumedang yang digoreng. Hanya saja, tahu ini disajikan lebih bervariasi, yaitu dikukus dan dipanggang, kemudian diberi bumbu pedas, irisan sayur dan saos soya. Pembeli yang ingin mencicipi tahu bau harus antre dan hanya membayar 50 NT per porsinya dapat 6 potong tahu.\nDatang ke Pasar Malam Shilin, Anda tidak hanya menemukan makanan lezat, tapi juga aneka barang khas sambil menikmati jajanan lezatnya, jangan lewatkan untuk membeli pernak-pernik lucu yang ada di pasar malam ini, seperti kaos, helm funky, dan payung bentuk botol yang sedang marak digunakan banyak orang.",
-   "note": "⚠ 官方公布答案是 (D)。文章說每份臭豆腐有 6 塊（per porsinya），選項 A 的 Setiap porsi（每一份）文法正確，意思也與原文相同，不只一個選項成立。\nsatu porsi 是「一份」，setiap porsi 是「每一份」，兩種說法都要看得懂。"
+   "note": "⚠ 官方公布答案是 (D)。文章說每份臭豆腐有 6 塊（per porsinya），選項 A 的 Setiap porsi（每一份）文法正確，意思也與原文相同，不只一個選項成立。\nsatu porsi 是「一份」，setiap porsi 是「每一份」，兩種說法都要看得懂。",
+   "ref": []
   },
   {
    "n": 80,

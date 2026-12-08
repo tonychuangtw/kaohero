@@ -758,7 +758,8 @@ window.APP_EXAM_PAPERS['pol-115-1-b018'] = {
    ],
    "a": 0,
    "psg": "During a night patrol, the coast guard received a distress call from a fishing vessel. The crew reported that their boat had struck an unknown object and was taking in water. The rescue team was immediately （51） to the location. Upon arrival, the officers found that the vessel was listing heavily and at risk of sinking. Life jackets were （52） to all crew members, and a rope system was set up to ensure safe evacuation. Despite rough sea conditions, the team successfully （53） all five fishermen. Two of them showed signs of hypothermia and were given medical assistance onboard. After the rescue, the damaged vessel was （54） back to shore for further inspection. The incident highlights the importance of safety measures and （55） response in maritime emergencies.",
-   "note": "⚠ 官方公布答案是 (A)。bring 通常要加上地點或方向，例如 brought them to safety，文中沒有這個補語；assisted all five fishermen（協助五名漁民）文法完整，選項 B 也說得通。\n請記常用搭配：bring someone to safety 是把人救到安全的地方。"
+   "note": "⚠ 官方公布答案是 (A)。bring 通常要加上地點或方向，例如 brought them to safety，文中沒有這個補語；assisted all five fishermen（協助五名漁民）文法完整，選項 B 也說得通。\n請記常用搭配：bring someone to safety 是把人救到安全的地方。",
+   "ref": []
   },
   {
    "n": 54,
@@ -788,7 +789,8 @@ window.APP_EXAM_PAPERS['pol-115-1-b018'] = {
    ],
    "a": 1,
    "psg": "During a night patrol, the coast guard received a distress call from a fishing vessel. The crew reported that their boat had struck an unknown object and was taking in water. The rescue team was immediately （51） to the location. Upon arrival, the officers found that the vessel was listing heavily and at risk of sinking. Life jackets were （52） to all crew members, and a rope system was set up to ensure safe evacuation. Despite rough sea conditions, the team successfully （53） all five fishermen. Two of them showed signs of hypothermia and were given medical assistance onboard. After the rescue, the damaged vessel was （54） back to shore for further inspection. The incident highlights the importance of safety measures and （55） response in maritime emergencies.",
-   "note": "⚠ 官方公布答案是 (B)。rapid response（快速應變）與 timely response（及時應變）都是常見搭配，放在文中都通順，選項 C 也有依據。\nrapid 強調速度快，timely 強調時機對，兩種搭配都要認得。"
+   "note": "⚠ 官方公布答案是 (B)。rapid response（快速應變）與 timely response（及時應變）都是常見搭配，放在文中都通順，選項 C 也有依據。\nrapid 強調速度快，timely 強調時機對，兩種搭配都要認得。",
+   "ref": []
   },
   {
    "n": 56,

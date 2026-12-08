@@ -223,7 +223,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt3'] = {
     "ascorbic acid 會造成負干擾"
    ],
    "a": 3,
-   "note": "⚠ 官方公布答案是 (D)。這個酵素法最後常以過氧化酶偵測 H₂O₂，維生素 C 具還原性，會消耗 H₂O₂ 而使結果偏低，選項 D 的敘述有依據，與官方答案有出入。\n反應順序請記：creatinine → creatine → sarcosine 與 urea → H₂O₂。"
+   "note": "⚠ 官方公布答案是 (D)。這個酵素法最後常以過氧化酶偵測 H₂O₂，維生素 C 具還原性，會消耗 H₂O₂ 而使結果偏低，選項 D 的敘述有依據，與官方答案有出入。\n反應順序請記：creatinine → creatine → sarcosine 與 urea → H₂O₂。",
+   "ref": []
   },
   {
    "n": 16,

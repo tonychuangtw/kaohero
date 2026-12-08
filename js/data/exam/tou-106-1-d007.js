@@ -251,7 +251,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
     "Jenseits"
    ],
    "a": 3,
-   "note": "⚠ 官方公布答案是 (D)。entlang 放在名詞前面時可以接第二格，Entlang des Flusses（沿著河）文法正確，語意也通順，選項 A 同樣成立。\n請記：jenseits 接第二格，是在另一邊；entlang 放在名詞前多接第二格，放在名詞後接第四格。"
+   "note": "⚠ 官方公布答案是 (D)。entlang 放在名詞前面時可以接第二格，Entlang des Flusses（沿著河）文法正確，語意也通順，選項 A 同樣成立。\n請記：jenseits 接第二格，是在另一邊；entlang 放在名詞前多接第二格，放在名詞後接第四格。",
+   "ref": []
   },
   {
    "n": 18,

@@ -125,7 +125,8 @@ window.APP_EXAM_PAPERS['soc-103-2-s003'] = {
     "調查（Probing）"
    ],
    "a": 3,
-   "note": "⚠ 官方公布答案是 (D)。Booms 與 Bitner 在 4P（產品、價格、通路、促銷）之外增加的 3P，是人員（People）、實體環境（Physical evidence）和過程（Process），沒有調查（Probing）。\n依原始理論應選 (B) 過程；請以教科書的 7P 內容為準。"
+   "note": "⚠ 官方公布答案是 (D)。Booms 與 Bitner 在 4P（產品、價格、通路、促銷）之外增加的 3P，是人員（People）、實體環境（Physical evidence）和過程（Process），沒有調查（Probing）。\n依原始理論應選 (B) 過程；請以教科書的 7P 內容為準。",
+   "ref": []
   },
   {
    "n": 9,
