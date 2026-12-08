@@ -342,6 +342,7 @@ bash tools/essay-ref-batch.sh 12 0                          # 寫參考架構（
   **症狀：log 同一科每批「寫 10 題」但「剩 N 題」一直不變**（2026-10-02 c3 空轉 91 批）。現在 set 依卷序找第一題還沒寫的、
   `gen_essay.py` 改依（原卷網址, 題號）接回 ref；批次連續 5 批寫了題但剩餘數不變會自己停下通知
 - 挑題順序：先寫全部科目 110 年起的題（`ESSAY_RECENT`），寫完才回頭寫舊年度；同一輪內依 `essay-ref.py` 的 `PRIORITY` 類科（社會行政、一般行政…）→ 掛越多類科越前面 → 新年度先寫
+- **限時作答**（2026-12-08，`js/essay-write.js`，`#/write/<key>/<卷>/<題號，0＝整份>`）：開放的科目在 app.js 的 `ESSAY_WRITE`；草稿只在瀏覽器 `kaohero.essay`，不同步；改這支要換 app.js 裡 loadJs 的版本號
 - 批改（第二段）還沒做：要 Anthropic API 付費金鑰與付費牆，見 PROGRESS.md
 
 ## 跳過的題與品質數字（2026-12-08）
