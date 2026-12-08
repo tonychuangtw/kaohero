@@ -776,6 +776,33 @@
     });
   }
 
+  /* 限時作答（js/essay-write.js）：先開一科試，要加科目就加在這裡 */
+  var ESSAY_WRITE = { 'gao1-社會學': 1 };
+  function essayPid(src) {
+    return ['code', 'c', 's'].map(function (k) { return (new RegExp('[?&]' + k + '=([^&]+)').exec(src) || [0, ''])[1]; }).join('_');
+  }
+  function writeHash(key, pp, n) { return '#/write/' + encodeURIComponent(key) + '/' + essayPid(pp.src) + '/' + n; }
+  function viewEssayWrite(main, key, pid, n) {
+    key = decodeURIComponent(key || ''); n = +n || 0;
+    var here = location.hash, lead = el('p', 'lead', T('載入中…'));
+    main.appendChild(lead);
+    loadEssaySubj(function () {
+      var e = (window.APP_ESSAY_SUBJ || {})[key];
+      if (!e || !ESSAY_WRITE[key]) { main.innerHTML = ''; return viewNotFound(main); }
+      loadJs('js/data/essay/' + e.f + '.js?v=' + ESSAY_V, function () {
+        loadJs('js/essay-write.js?v=20261208a', function () {
+          if (location.hash !== here) return;      // 載入途中已經離開
+          var ps = (window.APP_ESSAY_PAPERS || {})[key];
+          if (!ps || !window.KHEssayWrite) { lead.textContent = T('載入失敗，請重新整理。'); return; }
+          var pp = ps.filter(function (x) { return essayPid(x.src) === pid; })[0];
+          if (!pp || (n && !pp.qs.some(function (q) { return q.n === n; }))) { main.innerHTML = ''; return viewNotFound(main); }
+          window.KHEssayWrite.render(main, { el: el, btn: btn, T: T, paper: pp, n: n, back: '#/essay/' + encodeURIComponent(key),
+            title: e.name + T('　') + pp.roc + T(' 年') + (n ? T('　第 ') + n + T(' 題') : '') });
+        });
+      });
+    });
+  }
+
   function viewEssaySubj(main, key) {
     key = decodeURIComponent(key || '');
     var lead = el('p', 'lead', T('載入中…'));
@@ -801,11 +828,21 @@
           a.href = pp.src; a.target = '_blank'; a.rel = 'noopener';
           hd.appendChild(a);
           sec.appendChild(hd);
+          if (ESSAY_WRITE[key]) {
+            var wr = el('div', 'btnrow ew-go');
+            wr.appendChild(btn(T('⏱ 整份限時作答（') + pp.mins + T(' 分鐘）'), 'o', null, writeHash(key, pp, 0)));
+            sec.appendChild(wr);
+          }
           pp.qs.forEach(function (q) {
             var c = el('div', 'panel es-q');
             c.appendChild(el('div', 'es-h', T('第 ') + q.n + T(' 題') + (q.pt ? T('（') + q.pt + T(' 分）') : '')));
             c.appendChild(el('div', 'es-t', q.q));
             if (q.warn) c.appendChild(el('p', 'es-w', T('⚠ 本題含圖表或公式，文字版可能不完整，請對照原卷 PDF。')));
+            if (ESSAY_WRITE[key]) {
+              var w1 = el('a', 'ew-one', T('⏱ 只寫這題（') + Math.round(pp.mins * (q.pt ? q.pt / 100 : 1 / pp.qs.length)) + T(' 分鐘）'));
+              w1.href = writeHash(key, pp, q.n); w1.setAttribute('data-nav', '');
+              c.appendChild(w1);
+            }
             if (q.ref) {
               var d = el('details', 'es-ref');
               d.appendChild(el('summary', null, T('參考架構（本站撰寫，非官方答案）')));
@@ -2291,6 +2328,7 @@
     // 其餘頁面維持原本的淺色／深色主題。
     document.body.setAttribute('data-page', top || 'home');
     // 結束後顯示成績；但如果網址指向的是另一份卷子，就要開新的那一份，不能停在舊成績
+    if (window.KHEssayWrite) window.KHEssayWrite.stop();   // 申論限時作答：先存草稿、停錶
     if (top !== 'quiz') stopMockTimer();          // 離開作答畫面就停掉模考的倒數
     if (quiz && quiz.done && (top === 'quiz' ||
         (top === 'paper' && quiz.mode === 'paper' && quiz.pid === seg[1]))) {
@@ -2306,6 +2344,7 @@
     else if (top === 'track') viewTrack(main, seg[1], seg[2]);
     else if (top === 'essays') viewEssays(main);
     else if (top === 'essay') viewEssaySubj(main, seg[1]);
+    else if (top === 'write') viewEssayWrite(main, seg[1], seg[2], seg[3]);
     else if (top === 'paper') {
       // 題本是動態載入的，還沒到就先顯示載入中，startPaper 載完會再 render 一次
       if (!quiz || quiz.mode !== 'paper' || quiz.pid !== seg[1] || quiz.done) {

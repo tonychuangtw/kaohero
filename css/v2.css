@@ -725,3 +725,22 @@ body[data-page]:not([data-page="home"]) .hero-wrap + main{padding-top:20px}
 .es-ref{margin-top:10px;border-top:1px dashed var(--line2);padding-top:8px}
 .es-ref summary{cursor:pointer;font-weight:600;color:var(--brand)}
 .es-ref .es-t{margin-top:8px}
+/* 申論限時作答（js/essay-write.js） */
+.ew-go{margin:0 0 10px}
+.ew-one{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--brand)}
+.ew-bar{position:sticky;z-index:20;background:var(--bg);padding:8px 0;flex-wrap:nowrap}
+.ew-bar .mk-cnt{flex:1;min-width:0}
+.ew-bar .btn,.ew-bar .mk-clock{white-space:nowrap;flex:none}
+@media (max-height:480px){.ew-bar{padding:2px 0}.ew-bar .mk-clock{font-size:18px;padding:4px 10px}.ew-bar .btn{min-height:40px;padding:4px 14px}}
+h2.es-h{margin:0 0 6px;font-size:calc(16px * var(--fs,1))}
+.ew-in{display:block;width:100%;box-sizing:border-box;min-height:240px;margin-top:12px;padding:12px;resize:vertical;overflow:hidden;
+  border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;
+  font-size:max(16px,calc(16px * var(--fs,1)));line-height:1.75}
+.ew-in:disabled{opacity:.55}
+.ew-n{text-align:right;color:var(--dim);font-size:calc(13px * var(--fs,1));margin-top:4px}
+.ew-h{margin:16px 0 6px;font-size:calc(15px * var(--fs,1))}
+.ew-a{padding:10px 12px;border-radius:10px;background:var(--bg)}
+.ew-g{margin-top:10px;font-weight:600;white-space:pre-wrap}
+.ew-c{display:flex;gap:10px;align-items:flex-start;padding:8px 0;min-height:44px;box-sizing:border-box;cursor:pointer;line-height:1.65}
+.ew-c input{flex:none;width:20px;height:20px;margin:3px 0 0;accent-color:var(--brand)}
+.ew-c span{white-space:pre-wrap;overflow-wrap:anywhere;min-width:0}

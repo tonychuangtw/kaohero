@@ -931,6 +931,58 @@ const shot = async (name) => {
   }
 }
 
+// --- 申論限時作答（2026-12-08）---
+{
+  const size = (w, h) => send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 2, mobile: true }, sessionId);
+  const wait = async (sel) => { for (let i = 0; i < 60 && !(await ev(`!!document.querySelector('${sel}')`)); i++) await sleep(100); };
+  const type = (i, t) => ev(`(()=>{const a=document.querySelectorAll('.ew-in')[${i}];a.value=${JSON.stringify(t)};a.dispatchEvent(new Event('input'))})()`);
+  const press = (t) => ev(`[...document.querySelectorAll('#main .btn')].find(b=>b.textContent.trim()==='${t}').click()`);
+  const used = () => ev(`(()=>{const a=JSON.parse(localStorage.getItem('kaohero.essay')||'{}');return Object.values(a)[0].used})()`);
+  const flat = (n) => ev('document.documentElement.scrollWidth <= document.documentElement.clientWidth').then((y) => ok(y, n));
+  const SZ = [[382, 760], [594, 368], [951, 620]];
+  await size(382, 760);
+  await ev(`localStorage.removeItem('kaohero.essay')`);
+  await go('#/essay/' + encodeURIComponent('gao1-社會學')); await wait('.ew-go a');
+  await ev(`document.querySelector('.ew-go').scrollIntoView({block:'center'})`); await sleep(300); await shot('write-entry');
+  const one = await ev(`document.querySelector('.ew-one').getAttribute('href')`);
+  await ev(`document.querySelector('.ew-go a').click()`); await wait('.ew-in');
+  const nq = await ev(`document.querySelectorAll('.ew-in').length`);
+  ok(nq > 1, `整份限時作答每題一個輸入框（${nq}）`);
+  await type(0, '第一次人口轉型是由高出生、高死亡轉為低出生、低死亡，人口最後趨於穩定。\n\n第二次人口轉型的原因：\n一、個人主義興起，傳統家庭規範的約束力下降。');
+  for (const [w, h] of SZ) {
+    await size(w, h); await ev(`document.querySelector('.ew-in').scrollIntoView({block:'center'})`); await sleep(300);
+    await flat(`限時作答在寬 ${w} 沒有橫向溢出`);
+    await shot('write-' + w);
+  }
+  await size(382, 760);
+  const full = await ev('location.hash');
+  await reload(); await wait('.ew-in');
+  ok(await ev(`document.querySelector('.ew-in').value.includes('個人主義')`), '重新整理後草稿還在');
+  await go(one); await wait('.ew-in'); await sleep(1600);
+  const a = await ev(`document.querySelector('.mk-clock').textContent`); await sleep(1600);
+  ok(await ev(`document.querySelectorAll('.ew-in').length===1 && !document.querySelector('.ew-in').value`), '單題作答與整份的草稿分開');
+  ok(a !== await ev(`document.querySelector('.mk-clock').textContent`), '從一份作答換到另一份，計時照走');
+  await go('#/exams'); const u = await used(); await sleep(1500);
+  ok(u === await used(), '離開作答頁就停錶');
+  await go(full); await wait('.ew-in');
+  await press('暫停'); const p1 = await ev(`document.querySelector('.mk-clock').textContent`); await sleep(1500);
+  ok(p1 === await ev(`document.querySelector('.mk-clock').textContent`) && await ev(`document.querySelector('.ew-in').disabled`), '暫停時停錶也不能打字');
+  await press('繼續'); await press('交卷'); await sleep(400);
+  ok(await ev(`document.body.textContent.includes('還有 ${nq - 1} 題沒作答')`), '有題沒寫，交卷前會問');
+  await ev(`[...document.querySelectorAll('button')].filter(b=>!b.closest('#main')&&/確定|交卷/.test(b.textContent)).pop().click()`);
+  await wait('.ew-c');
+  ok(await ev(`document.querySelectorAll('.ew-c').length >= ${nq * 3}`), '交卷後列出答題架構的要點');
+  await ev(`[0,2].forEach(i=>document.querySelectorAll('.ew-c input')[i].click())`);
+  ok(await ev(`/寫到 2／/.test(document.querySelector('#main').textContent)`), '勾選後更新點數');
+  for (const [w, h] of SZ) {
+    await size(w, h); await ev(`document.querySelector('.ew-a').scrollIntoView({block:'start'});scrollBy(0,-90)`); await sleep(300);
+    await flat(`交卷對照頁在寬 ${w} 沒有橫向溢出`);
+    await shot('write-done-' + w);
+  }
+  await reload(); await wait('.ew-c');
+  ok(await ev(`document.querySelectorAll('.ew-c input:checked').length===2`), '重新整理後勾選還在');
+}
+
 ok(logs.length === 0, 'console 沒有錯誤' + (logs.length ? '：' + logs.slice(0, 2).join(' | ') : ''));
 ws.close(); chrome.kill(); srv.kill();
 console.log(fails.length ? `\n✗ ${fails.length} 項失敗` : '\n全部通過');
