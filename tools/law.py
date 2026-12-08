@@ -4,7 +4,7 @@
   python3 tools/law.py --cited < 文字檔        印文字裡引到的條文（「XX法第N條」）
   python3 tools/law.py --refresh               重抓（平常超過 7 天自動重抓）
 資料放 ~/.cache/kaohero/law/。來源 https://law.moj.gov.tw/api/Ch/{Law,Order}/JSON"""
-import json, os, re, sys, time, urllib.request, zipfile, pickle
+import html, json, os, re, sys, time, urllib.request, zipfile, pickle
 D = os.path.expanduser('~/.cache/kaohero/law'); P = D + '/laws.pkl'
 CN = {c: i for i, c in enumerate('〇一二三四五六七八九')}
 
@@ -38,6 +38,28 @@ def load():
             print(f'⚠ 重抓失敗，沿用舊檔：{e}', file=sys.stderr)
     return pickle.load(open(P, 'rb'))
 
+def version(url, date):
+    """歷史條文：這部法在 date（沿革裡某次修正的日期 yyyymmdd）那一版的 {條號: 條文}；那天沒有版本回 {}"""
+    pc = re.search(r'pcode=(\w+)', url)[1]; f = f'{D}/old-{pc}-{date}.html'
+    if not os.path.exists(f):
+        req = urllib.request.Request(f'https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode={pc}&lnndate={date}&lser=001', headers={'User-Agent': 'Mozilla/5.0'})
+        for i in range(4):
+            try:
+                with urllib.request.urlopen(req, timeout=60) as r: t = r.read()
+                break
+            except OSError:
+                if i == 3: raise
+                time.sleep(20 * (i + 1))
+        open(f + '.tmp', 'wb').write(t); os.replace(f + '.tmp', f); time.sleep(3)
+    t = open(f, encoding='utf-8', errors='replace').read()
+    d = re.search(r'民國\s*(\d+)\s*年\s*(\d+)\s*月\s*(\d+)\s*日', re.sub(r'<[^>]*>', ' ', t[max(0, t.find('法規名稱')):]))
+    if not d or (int(d[1]) + 1911) * 10000 + int(d[2]) * 100 + int(d[3]) != int(date): return {}
+    out = {}
+    for b in re.split(r'<div class="row">', t)[1:]:
+        m = re.match(r'\s*<div class="col-no">(.*?)</div>(.*)', b, re.S); n = m and re.search(r'第\s*([\d-]+)\s*條', re.sub(r'<[^>]*>', '', m[1]))
+        if n: out[n[1]] = html.unescape(re.sub(r'<[^>]*>', '', re.split(r'<div class="(?:h3|char)|</section|<footer|<!--', m[2])[0])).replace('\r', '').strip()
+    return out
+
 ALIAS = {'刑法': '中華民國刑法', '憲法': '中華民國憲法', '憲法增修條文': '中華民國憲法增修條文', '勞基法': '勞動基準法', '職安法': '職業安全衛生法',
          '國賠法': '國家賠償法', '個資法': '個人資料保護法', '消保法': '消費者保護法', '警職法': '警察職權行使法', '社維法': '社會秩序維護法',
          '道交條例': '道路交通管理處罰條例', '刑訴法': '刑事訴訟法', '民訴法': '民事訴訟法', '行訴法': '行政訴訟法', '行程法': '行政程序法',
@@ -54,14 +76,23 @@ def name(pre, laws):
         if pre[i:] in ALIAS: return ALIAS[pre[i:]]
         if pre[i:] in laws: return pre[i:]
 
-def cited(text, laws):
-    """文字裡的（法規名, 條號）。「同法第 N 條」「、第 N 條」沿用前一部；「第 12、13 條」「第 28 條之 1」「第 28-1 條」都認。"""
-    out, cur, end = [], None, 0
-    for m in re.finditer(rf'第\s*({NUM}(?:{SEP}{NUM})*)\s*條(?:\s*之\s*(\d+))?', text):
+def subject(key, laws):
+    """單一法的科目（gao3-刑事訴訟法、民法概要）→ 法規名；行政法、民法與刑法這類回 None"""
+    s = re.sub(r'^[a-z]+\d*-|（.*|\(.*|概要$|大意$', '', key); s = re.sub(r'概要$|大意$', '', s)
+    if re.match(r'民法(總則|債編|物權|親屬|繼承)', s) and s.count('法') == 1: s = '民法'
+    s = ALIAS.get(s, s); return s if s in laws else None
+
+def cited(text, laws, dflt=None):
+    """文字裡的（法規名, 條號）。「同法第 N 條」「、第 N 條」沿用前一部；「第 12、13 條」「第 28 條之 1」「第 28-1 條」都認。
+    隔了別的字、又沒寫法規名的條號是猜的：有 dflt（單一法科目的那部法）先用它，否則沿用前一部；猜到的那部沒有這一條就不收。"""
+    out, cur, end, sure = [], None, 0, False
+    for m in re.finditer(rf'第\s*({NUM}(?:{SEP}{NUM})*)\s*條(?:\s*之\s*(\d+)(?!\s*[\d年月日倍]))?', text):
         pre = re.sub(r'[\s《》〈〉「」]|[（(][^（()）]{0,20}[)）]$', '', text[max(end, m.start() - 45):m.start()]); end = m.end()
-        hit = name(pre, laws)
+        hit = name(pre, laws); same = re.search(r'(同法|同條例|同細則|同規則|同辦法)$', pre)
+        sure = bool(hit or same or (sure and re.fullmatch(r'([、,，及與和暨或並至]|以及|前段|後段|但書|第[\d一二三四五六七八九十、]+[項款目]|[（(][^（()）]*[)）])*', pre)))
         if hit: cur = hit
         elif re.search(r'(法|條例|細則|規則|辦法|準則|標準|規程|要點|公約|大綱|通則|綱要|規範)$', pre) and not re.search(r'(同法|本法|該法|同條例|本條例|該條例|同細則|同規則|同辦法|該辦法|該規則)$', pre): cur = None
+        if not sure and dflt: cur = dflt
         if not cur: continue
         ns = []
         for x in re.split(r'(?:[、,，及與和])', m[1]):      # 「4 至 6」「25～65」展開成區間（含 5-1 這類），超過 60 條的只取頭尾
@@ -74,6 +105,7 @@ def cited(text, laws):
         if not ns: continue
         if m[2]: ns[-1] += '-' + m[2]
         for x in ns:
+            if not sure and x not in laws.get(cur, {'arts': {}})['arts']: continue
             if (cur, x) not in out: out.append((cur, x))
     return out
 

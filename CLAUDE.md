@@ -344,7 +344,7 @@ bash tools/essay-ref-batch.sh 12 0                          # 寫參考架構（
 - 挑題順序：先寫全部科目 110 年起的題（`ESSAY_RECENT`），寫完才回頭寫舊年度；同一輪內依 `essay-ref.py` 的 `PRIORITY` 類科（社會行政、一般行政…）→ 掛越多類科越前面 → 新年度先寫
 - **限時作答**（2026-12-08，`js/essay-write.js`，`#/write/<key>/<卷>/<題號，0＝整份>`）：開放的科目在 app.js 的 `ESSAY_WRITE`；草稿只在瀏覽器 `kaohero.essay`，不同步；改這支要換 app.js 裡 loadJs 的版本號
 - **自用試批**（2026-12-08，只給 Tony）：Tony 在本線貼「【申論作答】…」（作答頁「複製作答」的內容，長的會被 Telegram 拆成幾則，先接起來）＝請你批改：
-  原文存 `~/.cache/kaohero/work/essay-mine/`（不進 git），跑 `python3 tools/essay-grade.py --paste <檔>`，結果回本線頻道；沒有那行、只說科目年度題號的，照檔頭第一種用法。用 Opus、走訂閱；它指出「參考架構可能有錯」的要查證，真的錯就改題庫
+  原文存 `~/.cache/kaohero/work/essay-mine/`（不進 git），跑 `python3 tools/essay-grade.py --paste <檔…>`（可給多則訊息的檔，照順序接起來），結果回本線頻道；沒有那行、只說科目年度題號的，照檔頭第一種用法。用 Opus、走訂閱；它指出「參考架構可能有錯」的要查證，真的錯就改題庫
 - `tools/law.py`：全國法規整包，查條文原文 0 token（`python3 tools/law.py 行政訴訟法 8 196`），寫勘誤、詳解前查條文用這支
 - 對外的付費批改還沒做：要付費金鑰與付費牆
 
@@ -361,11 +361,11 @@ bash tools/essay-ref-batch.sh 12 0                          # 寫參考架構（
 但也不該在站上留一片空白。改寫一段 `q.note`：講清楚官方答案是什麼、哪一年改了什麼、考生該怎麼辦。
 
 ```bash
-node tools/note-targets.js --list            # 看候選（從 exp-skips.json 挑，排除圖表毀損那種）
-bash tools/note-batch.sh 25 0                # 分批寫（每批一個新 session），紀錄 ~/.claude/note-batch.log
+node tools/note-targets.js --live --list     # 看候選，已上架的排前面（從 exp-skips.json 挑，排除圖表毀損那種）
+node tools/set-note.js patch.json --write    # 線本體寫好後寫入；note-batch.sh 停用中
 ```
 
-- 格式檢查在 `tools/set-note.js`：開頭 ⚠、要明講官方答案、40～400 字、最多 4 行、不准用 ✅❌📚。
+- 格式檢查在 `tools/set-note.js`：開頭 ⚠、要明講官方答案、40～400 字、最多 4 行、不准用 ✅❌📚；`ref`（依據法條，與法規無關填 `[]`）與 `checked`（查證日）必填。
 - 前端畫在 `js/app.js` 的「尚未撰寫詳解」那一支，樣式 `.fb-note`（虛線框，刻意跟詳解長得不一樣）。
 - **`note` 不算「自撰詳解」**，首頁與卷卡片的數字只數 `q.exp`。
 - ⚠ **勘誤候選清不到 0 是正常的**：剩下的題模型判定不該寫（多半是轉檔毀損），它們永遠留在候選裡。
@@ -373,9 +373,13 @@ bash tools/note-batch.sh 25 0                # 分批寫（每批一個新 sessi
   現在一批寫 0 題就收工；log 出現連續「寫 0 題」就是這個症狀。
 - ⚠ **跳過理由本身可能是錯的**（12/07 第 48 批 57 題有 14 題官方答案其實成立）：寫勘誤前先查現行條文、答案檔 `_a.pdf` 與更正檔 `_m.pdf`。
   條文：`curl -s "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=<代碼>&flno=<條>"`。官方答案成立就用 `tools/exp-skip-drop.js` 放回寫詳解；修題或更正答案後也要查一次，`tools/exp-skip-stale.js` 可列出理由已不成立的
-- **`q.ref`＝依據的法條**（例 `["民法 1223"]`，只有法規名＝整部）：patch 可帶 `ref`，沒帶的每月由 `law-watch.py --ref` 補
+- **`q.ref`＝依據的法條**（例 `["民法 1223"]`，只有法規名＝整部）：寫到條號，只寫法規名會讓整部法任何一條修正都把這題列進清單
 - **修法影響清單**（2026-12-08）：`law-watch.timer` 每月 3 日台北 08:30 跑 `tools/law-watch.sh`（0 token，紀錄 `~/.claude/law-watch.log`），逐條比全國法規，有變才報。
   清單 `tools/law-impact.json`，表在案子頁 data-quality。處理：`python3 tools/law-watch.py --show 民法 1223` 看條文與題 → 逐題改 → `--done 民法 1223 結果`。列出來只代表可能過時；改 law.py 或 law-watch.py 後跑 `python3 test/law-test.py`
+  - 每筆 `state`：on 已施行、off 還沒施行（到期自動移進待看，**先別照改**，例：民法 1223 要 2027/02 才施行）、ask 施行日要人工看、low 勘誤是施行後才寫的；`hit`＝內文真的提到改動處的題，先看這些
+  - 法規改名會留在清單，到 `law.ALIAS` 補新名為止。`--essay` 掃申論參考架構的條號，看過不用改的記 `tools/law-essay-ok.json`
+  - 全國法規資料庫查得到的條文不一定有效：憲法訴訟法 30 的 2025/01 修正已被 114 年憲判字第 1 號宣告失效，網站仍顯示
+- 跳過後題目又改過、值得重看的清單在 `docs/skip-recheck.md`（345 題，先看前 65 題）
 - ⚠ prompt 特別要求「條號沒把握就不要寫」：當初記的跳過理由是別的模型寫的，已知會掰條號。
 
 ## 本週排名賽（2026-09-23）
@@ -493,13 +497,15 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 
 - `daily-release.timer` 每天台北 07:00 跑 `tools/daily-release.sh`（純腳本 0 token，紀錄 `~/.claude/daily-release.log`，`--dry` 試跑）：
   ① 待上架區 `tools/release-queue.json` 接下來 2 組（`PER_DAY`，12/07 Tony 定）詳解寫完 → 放出來（build-index、test、全量 build-pages、commit、push、cf-deploy、IndexNow），本線頻道回報；沒寫完就不放、報差幾題；queue 空了報一次
-  ② `tools/moex-watch.py`：考選部出了本站已收考試的新考期（看各卷題本的 `code`）→ 詢問 Tony 是否轉檔、檢查並上架；收到明確同意前不轉檔、不加入自動上架佇列（2026-11-10 Tony 定案）。同一考期只通知一次
+  ② `tools/moex-watch.py`：考選部出了本站已收考試的新考期（看各卷題本的 `code`）→ 詢問 Tony 是否轉檔、檢查並上架；收到明確同意前不轉檔、不加入自動上架佇列（2026-11-10 Tony 定案）。同一考期只通知一次；考選部連不上或清單空白會報 🔴
+  ③ `tools/corr-watch.py`：剛收的考試每天補抓更正答案，抓到就通知並叫本線核對。**收新考期時在 `tools/corr-watch.json` 加一行**（考試代碼：收卷日＋45 天）
 - 上架順序由 `release-next.js` 自動排：年度由新到舊（12/08 Tony #NQO7）。**詳解沒寫完的組放 `preparing`，不放 `queue`**，否則新年度會排第一、擋住每天上架
-- 改 `daily-release.sh` 後跑 `bash test/release-test.sh`（複製的 repo、假部署，測 7 種成功／失敗情境）。收新的考試種類要在 `tools/moex-kw.json` 加關鍵字，漏了 test.js 會擋
+- 改 `daily-release.sh` 後跑 `bash test/release-test.sh`（複製的 repo、假部署，測 9 種成功／失敗情境），改 moex-watch／corr-watch 後跑 `python3 test/moex-test.py`。收新的考試種類要在 `tools/moex-kw.json` 加關鍵字，漏了 test.js 會擋
 - **待上架區**：題本檔先放進 `js/data/exam/`，pid 列進 `release-queue.json` 的 `queue`（一組＝一種考試的一個年度），`build-index` 就不列它們
   （exp-next／worker 照樣會寫詳解，`build-pages --only` 也不會產頁）。一卷都還沒上架的考試，`build-index` 會把它從 APP_CATS 拿掉。
   上架前要整組一起測：`KH_NOHOLD=1 node tools/build-index.js --write && node test/test.js`，測完記得不帶 KH_NOHOLD 再寫一次
 - ⚠ 07:00 跟 cf-deploy.timer 同一刻：timer 的部署佔著鎖時，舊版 daily-release 叫的 cf-deploy（`flock -n`）直接退出，新卷晚一輪才上線、IndexNow 先送了 404 網址（11/06 症狀：daily-release.log 說上架了，cf-deploy.log 07:00 部署的卻是前一個 commit）。現在 daily-release 帶 `CF_WAIT=1` 等鎖
+- 待上架的卷有幾題引的法條修過：`node tools/release-next.js --law [pid…]`（週一摘要也會列，只提示不擋上架）
 - 看下一組：`node tools/release-next.js`；手動放：`node tools/release-next.js --pop [--force]` 後照 daily-release.sh 的步驟
 - **`build-pages` 的日期**（同日改）：內容（日期以外）沒變的頁不重寫、沿用舊「最後更新」，sitemap lastmod 跟著頁走。以前每次全量重產四千多頁都蓋成今天，Google 會認定 lastmod 不可信。`build-essay-pages.js` 12/08 起同樣做法
 - 補收順序與企劃：https://tony-plans.pages.dev/kaohero/daily-update
