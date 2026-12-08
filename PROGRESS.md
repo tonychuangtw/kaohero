@@ -1,10 +1,10 @@
 STATUS: in-progress
 OBJECTIVE: 依 Tony 12/06 22:17 TG 1791「繼續開發下去，我沒說停之前不要停」續寫詳解、修題庫轉檔毛病、補收考試。詳解批次由本線當班的引擎寫（12/07 TG 4774），現在是 Claude 訂閱 3 條（12/07 08:59 Tony TG 1853）。
-NEXT_ACTION: 12/08 Tony TG 1910「全部A」＋TG 1913「A」。⛔ 詳解（exp-worker）與勘誤批次仍停，Tony 說繼續才開。依序做：① 轉檔 115180（不動產經紀人、記帳士）與 115190（地方、離島特考，申論題庫一起更新），檢查後放 release-queue.json 的 preparing（詳解沒寫不能進 queue，會擋住每天上架）；② 小修：note-targets 改排除法、exp-skip-add 加 kind、跳過的題改顯示文字（含英文、靜態頁印 q.note）、品質數字表、loc-107-1-a008 #7 詳解、申論「回報這題」鈕、跳過率最高的考試抽 20 題；③ 申論限時作答（先一科）；④ 申論自用文字試批（18 次跨科實驗，訂閱）；⑤ 修法影響清單（第一步回填 ref）。逐條在 plans kaohero/nightly-review.md。Tony 說繼續寫時：bash tools/exp-engine.sh restart --par 3，先寫完心理師 7 組再追新考期、補跳過的題，不擴新考試；勘誤接第 65 批（底稿 ~/.cache/kaohero/work/plan65.md）。
+NEXT_ACTION: 12/08 Tony TG 1910「全部A」＋TG 1913「A」。⛔ 詳解（exp-worker）與勘誤批次仍停，Tony 說繼續才開。①② 兩個新考期轉檔、小修已完成（12/08，細目在 plans data-quality／daily-update／essays）。115180／115190 還沒有更正檔，公布後刪 `_m.none` 記號重抓，用 corr-check.py 對。接著依序做：③ 申論限時作答（先一科）；④ 申論自用文字試批（18 次跨科實驗，訂閱）；⑤ 修法影響清單（第一步回填 ref）。逐條在 plans kaohero/nightly-review.md。Tony 說繼續寫時：bash tools/exp-engine.sh restart --par 3，先寫完心理師 7 組再追新考期、補跳過的題，不擴新考試；勘誤接第 65 批（底稿 ~/.cache/kaohero/work/plan65.md）。
 VALIDATION: node tools/exp-next.js 剩 0 卷；node test/lint.js 沒有輸出；node test/test.js 全過。
 BLOCKERS: 無（詳解與勘誤批次照 Tony 12/07 TG 1905、12/08 TG 1910 停著，其他照做）。
 PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update 、申論 https://tony-plans.pages.dev/kaohero/essays 、題庫品質 https://tony-plans.pages.dev/kaohero/data-quality ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus；勘誤工作目錄 ~/.cache/kaohero/work（plan65.md、note64.txt／e64.txt 範例、mk.sh.py、commit.sh）
-UPDATED: 2026-12-08 10:20（台北）
+UPDATED: 2026-12-08 10:48（台北）
 
 ## 2026-12-07 題庫修補（ff33272b9、72b0a2938 與之後的 commit）
 
@@ -28,7 +28,7 @@ UPDATED: 2026-12-08 10:20（台北）
   - [ ] 選項是圖、可改 needfig：gao-106-p024 #18、gao-108-p024 #1、gao-106-p027 #11、loc-112-a008 #4、nsi-114-nsib008 #30、rai-102-raic014 #3、rai-109-raia011 #14
   - [ ] 題幹換行處誤插「＿＿＿」，要比對 PDF 行尾；外文換行少空格
   - [ ] 舊圖片題題幹尾黏著四個選項文字（nut-103-2、slp-103-2、nur-103～105 等）
-  - [ ] loc-107-1-a008 #7 有 alt:[3]，詳解卻寫 D 錯
+  - [x] loc-107-1-a008 #7 有 alt:[3]，詳解卻寫 D 錯
 
 ## 2026-12-04 語言治療師完成，暫停詳解
 
@@ -386,7 +386,7 @@ PATHS: 企劃和維護記錄網頁（shared.md §25，2026-10-19 起每案一頁
 　claude-shared/projects/LanExamMock/backend/{ecpay.js,kaohero.js,test/kgh-pay-test.js,test/kgh-export-test.js}、
 　js/data/exam/*.js、js/data/exams.js（build-index 產生，勿手改）、
 　~/exam-pdfs/{tqa,chu,gao,local,med4,nurse,pol,tour}/pdf（官方試題與答案原檔）
-UPDATED: 2026-11-15 04:07（台北）
+UPDATED: 2026-12-08 10:48（台北）
 
 ## 2026-09-22：首頁效能做穩定（Tony「做穩定」）
 

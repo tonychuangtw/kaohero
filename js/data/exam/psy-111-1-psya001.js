@@ -35,8 +35,8 @@ window.APP_EXAM_PAPERS['psy-111-1-psya001'] = {
    "type": "single",
    "q": "文獻上有一關於little Albert的心理學實驗，是何位學者所執行？",
    "o": [
-    "J.",
-    "WatsonB.L. L. Thurstone",
+    "J. B. Watson",
+    "L. L. Thurstone",
     "W. James",
     "J. Piaget"
    ],

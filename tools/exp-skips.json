@@ -21048,9 +21048,9 @@
  "psy-111-1-psya001": [
   {
    "n": 2,
-   "kind": "damaged",
-   "reason": "選項轉檔毀損：A 只剩「J.」，Watson 的姓名被切到 B 選項並與 L. L. Thurstone 混在一起",
-   "at": "2026-12-07"
+   "kind": "defer",
+   "reason": "DEFER 選項已照原卷修好，恢復寫詳解時補",
+   "at": "2026-12-08"
   },
   {
    "n": 30,

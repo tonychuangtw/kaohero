@@ -344,6 +344,13 @@ bash tools/essay-ref-batch.sh 12 0                          # 寫參考架構（
 - 挑題順序：先寫全部科目 110 年起的題（`ESSAY_RECENT`），寫完才回頭寫舊年度；同一輪內依 `essay-ref.py` 的 `PRIORITY` 類科（社會行政、一般行政…）→ 掛越多類科越前面 → 新年度先寫
 - 批改（第二段）還沒做：要 Anthropic API 付費金鑰與付費牆，見 PROGRESS.md
 
+## 跳過的題與品質數字（2026-12-08）
+
+- `exp-skips.json` 每筆有 `kind`，分類在 `tools/skip-kind.js`；build-index 依它產 `js/data/noexp.js`，前端據此顯示沒有詳解的原因。修好題目但還不能寫詳解時，kind 改 `defer`
+- `node tools/quality-stat.js [--papers] [--page]`：空白題數、各考試跳過率、跳過超過 15% 的卷；`--page` 更新案子頁 data-quality 的表
+- **科目 key 全站共用**：新考試的科目代號不能跟別的考試撞，否則科目名被蓋掉、刷題混題。警察特考用 gen_civil 的 `subjpre` 加 `pol` 前綴，撞名 test.js 會擋
+- 續頁頁首的類科代號（33160－33360）黏在選項尾：`node tools/pagecode.js --write <pid>`，lint 會抓
+
 ## 勘誤提醒 q.note（2026-09-23）
 
 官方公布答案與現行法規／教科書衝突、或修法後兩個選項都對的題，不能照 ✅／❌ 三行硬寫詳解（會寫出誤導內容），
@@ -487,7 +494,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   上架前要整組一起測：`KH_NOHOLD=1 node tools/build-index.js --write && node test/test.js`，測完記得不帶 KH_NOHOLD 再寫一次
 - ⚠ 07:00 跟 cf-deploy.timer 同一刻：timer 的部署佔著鎖時，舊版 daily-release 叫的 cf-deploy（`flock -n`）直接退出，新卷晚一輪才上線、IndexNow 先送了 404 網址（11/06 症狀：daily-release.log 說上架了，cf-deploy.log 07:00 部署的卻是前一個 commit）。現在 daily-release 帶 `CF_WAIT=1` 等鎖
 - 看下一組：`node tools/release-next.js`；手動放：`node tools/release-next.js --pop [--force]` 後照 daily-release.sh 的步驟
-- **`build-pages` 的日期**（同日改）：內容（日期以外）沒變的頁不重寫、沿用舊「最後更新」，sitemap lastmod 跟著頁走。以前每次全量重產四千多頁都蓋成今天，Google 會認定 lastmod 不可信。`build-essay-pages.js` 還是舊做法
+- **`build-pages` 的日期**（同日改）：內容（日期以外）沒變的頁不重寫、沿用舊「最後更新」，sitemap lastmod 跟著頁走。以前每次全量重產四千多頁都蓋成今天，Google 會認定 lastmod 不可信。`build-essay-pages.js` 12/08 起同樣做法
 - 補收順序與企劃：https://tony-plans.pages.dev/kaohero/daily-update
 - **備一種新考試**（範例：不動產經紀人 `rea`／記帳士 `acc`，工作目錄 `~/exam-pdfs/rea`）：`moexlib.year_codes` 找考試代碼寫 codes.json
   （考選部清單的長標題會被截斷，關鍵字比不到的年份要手補，例 110180）→ `inv-full.py` → **rows 只留要收的類科**（同場有幾百個技師科目）
