@@ -3,7 +3,7 @@
 # 補勘誤的 q.ref → 重抓法規逐字比 → 更新 tools/law-impact.json 與案子頁 → 測試 → commit、push。有變或失敗才發訊息
 set -uo pipefail
 cd "$(dirname "$0")/.."
-LOG="$HOME/.claude/law-watch.log"; TG="$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-send.sh"; PLANS="$HOME/TelegramClaude/plans"
+LOG="$HOME/.claude/law-watch.log"; TG="${LAW_TG:-$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-send.sh}"; PLANS="$HOME/TelegramClaude/plans"
 log() { echo "$(TZ=Asia/Taipei date '+%m/%d %H:%M') $*" >> "$LOG"; }
 fail() { log "🔴 $1"; "$TG" kaohero <<< "🔴 每月修法比對沒跑完：$1。紀錄在 ~/.claude/law-watch.log"; exit 1; }
 CO=$'\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'

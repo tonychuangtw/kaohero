@@ -373,6 +373,9 @@ bash tools/note-batch.sh 25 0                # 分批寫（每批一個新 sessi
   現在一批寫 0 題就收工；log 出現連續「寫 0 題」就是這個症狀。
 - ⚠ **跳過理由本身可能是錯的**（12/07 第 48 批 57 題有 14 題官方答案其實成立）：寫勘誤前先查現行條文、答案檔 `_a.pdf` 與更正檔 `_m.pdf`。
   條文：`curl -s "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=<代碼>&flno=<條>"`。官方答案成立就用 `tools/exp-skip-drop.js` 放回寫詳解；修題或更正答案後也要查一次，`tools/exp-skip-stale.js` 可列出理由已不成立的
+- **`q.ref`＝依據的法條**（例 `["民法 1223"]`，只有法規名＝整部）：patch 可帶 `ref`，沒帶的每月由 `law-watch.py --ref` 補
+- **修法影響清單**（2026-12-08）：`law-watch.timer` 每月 3 日台北 08:30 跑 `tools/law-watch.sh`（0 token，紀錄 `~/.claude/law-watch.log`），逐條比全國法規，有變才報。
+  清單 `tools/law-impact.json`，表在案子頁 data-quality。處理：`python3 tools/law-watch.py --show 民法 1223` 看條文與題 → 逐題改 → `--done 民法 1223 結果`。列出來只代表可能過時；改 law.py 或 law-watch.py 後跑 `python3 test/law-test.py`
 - ⚠ prompt 特別要求「條號沒把握就不要寫」：當初記的跳過理由是別的模型寫的，已知會掰條號。
 
 ## 本週排名賽（2026-09-23）
