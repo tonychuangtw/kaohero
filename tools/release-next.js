@@ -5,7 +5,7 @@
          node tools/release-next.js --pop --force   詳解沒寫完也放
          node tools/release-next.js --peek 2   列出接下來幾組裡可以放的（不改檔）
          node tools/release-next.js --summary  每週存量摘要（daily-release.sh 週一附在通知；不改檔）
-         node tools/release-next.js --law [pid…]  這幾卷（不給＝整個佇列）有幾題引的法條修過、還沒查（law-impact.json）
+         node tools/release-next.js --law [--week|--year 113] [--json] [pid…]  這幾卷（不給＝整個佇列）有幾題引的法條修過、還沒查（law-impact.json）
          node tools/release-next.js --promote-ready  詳解寫完的 preparing 組移進佇列（exp-worker 叫的）；哪組先寫完就先移
          node tools/release-next.js --blank <pid…>  這幾卷有幾題沒有詳解也沒有勘誤（上架通知用）
    上架順序：年度由新到舊，同年照佇列裡的先後（2026-12-08 Tony #NQO7）。每次讀檔都排一次，入列時不用管位置。
@@ -49,14 +49,15 @@ function blanks(pids) {
 
 // 引的法條修過、還沒查的題：{pid, n, law, after, hit}。after＝考試那年或之後才施行；hit＝內文真的提到改動處
 function lawHits(pids) {
-  let I = [];
+  let I = [], ok = {};
   try { I = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/law-impact.json'), 'utf8')); } catch {}
+  try { ok = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/law-checked.json'), 'utf8')); } catch {}   // 逐題核對過的（tools/law-review.py --ok）
   const want = new Set(pids), m = new Map();
   for (const x of I) {
     if (x.done || !['on', 'ask'].includes(x.state || 'on') || x.what === 'renamed') continue;
     const hit = new Set(x.hit || []);
     for (const [pid, n] of x.qs) {
-      if (!want.has(pid)) continue;
+      if (!want.has(pid) || ok[pid + '#' + n]) continue;
       const k = pid + '#' + n, o = m.get(k) || { pid, n, law: `${x.law} ${x.art || '整部'}`, after: false, hit: false };
       if (hit.has(k) && !o.hit) { o.hit = true; o.law = `${x.law} ${x.art}`; }
       if (Math.floor((x.eff || x.date) / 10000) >= +pid.split('-')[1] + 1911) o.after = true;
@@ -67,8 +68,11 @@ function lawHits(pids) {
 }
 
 if (args.includes('--law')) {
-  const p = args.filter(a => !a.startsWith('--'));
-  console.log(lawHits(p.length ? p : Q.queue.flatMap(g => g.pids)).length);
+  let p = args.filter(a => !a.startsWith('--'));
+  if (args.includes('--week')) { let r = 0; while (r < Q.queue.length && remaining(Q.queue[r]) === 0) r++; p = Q.queue.slice(0, Math.min(r, (+process.env.PER_DAY || 2) * 7)).flatMap(g => g.pids); }
+  if (args.includes('--year')) p = Q.queue.filter(g => year(g) >= +args[args.indexOf('--year') + 1]).flatMap(g => g.pids);
+  const r = lawHits(p.length ? p : Q.queue.flatMap(g => g.pids));
+  console.log(args.includes('--json') ? JSON.stringify(r) : r.length);
   process.exit(0);
 }
 

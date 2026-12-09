@@ -574,7 +574,7 @@ window.APP_EXAM_PAPERS['dtt-115-2-dtt4'] = {
     "①②③④"
    ],
    "a": 3,
-   "exp": "✅ (D) ①②③④均正確。廢棄物清除、病原體危害預防及過勞預防的紀錄均留存 3 年；一般體格及健康檢查紀錄至少保存 7 年。\n❌ (A) 漏列③的一般健檢紀錄及④的過勞預防紀錄。\n❌ (B) 漏列①，清除紀錄與事業廢棄物處置證明也須保留 3 年。\n❌ (C) 漏列②，工作場所有病原體危害之虞時，感染預防措施的執行紀錄也須留存。\n📚 出處：[《事業廢棄物貯存清除處理方法及設施標準》第 15 條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0050005)、[《職業安全衛生設施規則》第 297-1、324-2 條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009)、[《勞工健康保護規則》第 19 條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022)。"
+   "exp": "✅ (D) ①②③④均正確。廢棄物清除、病原體危害預防及過勞預防的紀錄均留存 3 年；一般體格及健康檢查紀錄至少保存 7 年。\n❌ (A) 漏列③的一般健檢紀錄及④的過勞預防紀錄。\n❌ (B) 漏列①，清除紀錄與事業廢棄物處置證明也須保留 3 年。\n❌ (C) 漏列②，工作場所有病原體危害之虞時，感染預防措施的執行紀錄也須留存。\n📚 出處：[《事業廢棄物貯存清除處理方法及設施標準》第 15 條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0050005)、[《職業安全衛生設施規則》第 297-1、324-2 條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009)、[《勞工健康保護規則》第 20 條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022)（115 年修正，117 年 1 月 1 日施行；修正前規定在第 19 條）。"
   },
   {
    "n": 41,
