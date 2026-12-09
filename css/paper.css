@@ -120,6 +120,7 @@ h3{font-size:calc(16.5px * var(--fs,1));font-weight:800;margin:20px 0 4px}
 .kexp p{margin:0 0 6px}
 .kexp p:last-child{margin-bottom:0}
 .ktag{font-size:calc(12px * var(--fs,1));font-weight:800;color:var(--good);letter-spacing:.04em}
+.kexp-law{margin:8px 0 0;font-size:calc(13px * var(--fs,1));color:var(--dim)}
 .kexp-lock{margin:10px 0 0;font-size:calc(14px * var(--fs,1));color:var(--dim)}
 
 /* ---- 總覽、考試頁、相關連結 ---- */

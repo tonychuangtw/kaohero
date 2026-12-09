@@ -94,9 +94,9 @@ function qHtml(q, paperLabel, idx) {
     ((q.alt || []).length ? '（考選部公告均給分）' : '') + '</p>');
   if (q.exp && idx < PREVIEW) {
     parts.push('<div class="kexp"><p class="ktag">逐題詳解（免費試讀）</p>' + expHtml(q.exp) +
-      ((q.alt || []).length && !q.void ? '<p>※ 這份詳解以 ' + L[q.a] + ' 為正解來說明；考選部公告選 ' + q.alt.map(i => L[i]).join('、') + ' 也給分。</p>' : '') + '</div>');
+      ((q.alt || []).length && !q.void ? '<p>※ 這份詳解以 ' + L[q.a] + ' 為正解來說明；考選部公告選 ' + q.alt.map(i => L[i]).join('、') + ' 也給分。</p>' : '') + lawRev(q) + '</div>');
   } else if (q.exp) {
-    parts.push('<p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/' + esc(q.pid) + '">線上作答後</a>即可看到。</p>');
+    parts.push('<p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/' + esc(q.pid) + '">線上作答後</a>即可看到。</p>' + lawRev(q));
   } else if (q.note) {
     parts.push('<div class="kexp"><p class="ktag">勘誤提醒</p>' + expHtml(q.note) + '</div>');
   } else {
@@ -106,6 +106,12 @@ function qHtml(q, paperLabel, idx) {
   }
   parts.push('</li>');
   return parts.join('');
+}
+
+/* 引的法條修過、詳解待複核（build-index 產生的 APP_NOEXP.lawrev） */
+function lawRev(q) {
+  const l = ((window.APP_NOEXP.lawrev || {})[q.pid] || {})[q.n];
+  return l ? '<p class="kexp-law">⚠ 這題引用的法條已修正（' + esc(l) + '），詳解待複核，請以現行條文為準。</p>' : '';
 }
 
 /* 同一科目的其他年份，放在頁尾做站內連結（對長尾搜尋與爬蟲的探索都有用） */

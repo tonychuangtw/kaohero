@@ -1,7 +1,7 @@
 /* static-shell.js — 靜態頁（exam/、mock/、essay/）共用的頁首（2026-11-05 Tony：「這UI為什麼沒和全站一致」）。
    樣式在 css/paper.css，配色、字型、頁首照 css/v2.css 抄（預設金榜深色，使用者在站內選的主題與字級也照用）；
    靜態頁不載 app.js，所以手機不做漢堡選單，導覽改成可橫捲的一列。改版型後 CSS 版本號在這裡改，再全量重產三種頁。 */
-const CSS = '/css/paper.css?v=20261105c';
+const CSS = '/css/paper.css?v=20261209a';
 
 const NAV = [['/', '首頁'], ['/exam/', '考試題庫'], ['/mock/', '模擬考'], ['/essay/', '申論題庫'],
              ['/#/wrong', '錯題本'], ['/#/guide', '準備方式'], ['/#/support', '客服中心']];
