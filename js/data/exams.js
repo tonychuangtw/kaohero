@@ -229,6 +229,28 @@ window.APP_CATS = [
       ]
      }
     ]
+   },
+   {
+    "id": "rad",
+    "name": "醫事放射師",
+    "icon": "☢️",
+    "live": true,
+    "note": "專技高考醫事放射師考試（單一階段六科）",
+    "stages": [
+     {
+      "no": 1,
+      "name": "專技高考",
+      "note": "六科合計 480 題",
+      "subjects": [
+       "rad1",
+       "rad2",
+       "rad3",
+       "rad4",
+       "rad5",
+       "rad6"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -4907,6 +4929,486 @@ window.APP_CATS = [
           "name": "電子組",
           "subjects": [
            "nsib002"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "jud",
+    "name": "司法特考（司法／調查局／海巡）",
+    "icon": "⚖️",
+    "live": true,
+    "note": "考選部歷屆測驗題",
+    "stages": [
+     {
+      "no": 1,
+      "name": "三等",
+      "note": "司法／調查／海巡特考・三等，大學（含）以上程度",
+      "subjects": [
+       "juda001",
+       "juda002",
+       "juda003",
+       "juda004",
+       "juda005"
+      ],
+      "groups": [
+       {
+        "name": "其他類科",
+        "tracks": [
+         {
+          "id": "jud1-司法・公職法醫師",
+          "name": "司法・公職法醫師",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・公證人",
+          "name": "司法・公證人",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・司法事務官法律事務組",
+          "name": "司法・司法事務官法律事務組",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・司法事務官營繕工程事務組",
+          "name": "司法・司法事務官營繕工程事務組",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・司法事務官財經事務組",
+          "name": "司法・司法事務官財經事務組",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・家事調查官",
+          "name": "司法・家事調查官",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・心理測驗員",
+          "name": "司法・心理測驗員",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・心理輔導員",
+          "name": "司法・心理輔導員",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・檢察事務官偵查實務組",
+          "name": "司法・檢察事務官偵查實務組",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・檢察事務官營繕工程組",
+          "name": "司法・檢察事務官營繕工程組",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・檢察事務官財經實務組",
+          "name": "司法・檢察事務官財經實務組",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・檢察事務官電子資訊組",
+          "name": "司法・檢察事務官電子資訊組",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・法院書記官",
+          "name": "司法・法院書記官",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・監獄官（女）",
+          "name": "司法・監獄官（女）",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・監獄官（男）",
+          "name": "司法・監獄官（男）",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・行政執行官",
+          "name": "司法・行政執行官",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・觀護人",
+          "name": "司法・觀護人",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-司法・鑑識人員",
+          "name": "司法・鑑識人員",
+          "subjects": [
+           "juda001",
+           "juda002"
+          ]
+         },
+         {
+          "id": "jud1-海巡・海巡行政",
+          "name": "海巡・海巡行政",
+          "subjects": [
+           "juda001",
+           "juda002",
+           "juda005"
+          ]
+         },
+         {
+          "id": "jud1-海巡・海洋巡護科航海組",
+          "name": "海巡・海洋巡護科航海組",
+          "subjects": [
+           "juda001",
+           "juda002",
+           "juda005"
+          ]
+         },
+         {
+          "id": "jud1-海巡・海洋巡護科輪機組",
+          "name": "海巡・海洋巡護科輪機組",
+          "subjects": [
+           "juda001",
+           "juda002",
+           "juda005"
+          ]
+         },
+         {
+          "id": "jud1-調查・化學鑑識組",
+          "name": "調查・化學鑑識組",
+          "subjects": [
+           "juda001",
+           "juda004"
+          ]
+         },
+         {
+          "id": "jud1-調查・法律實務組",
+          "name": "調查・法律實務組",
+          "subjects": [
+           "juda001",
+           "juda004"
+          ]
+         },
+         {
+          "id": "jud1-調查・營繕工程組",
+          "name": "調查・營繕工程組",
+          "subjects": [
+           "juda001",
+           "juda004"
+          ]
+         },
+         {
+          "id": "jud1-調查・調查工作組",
+          "name": "調查・調查工作組",
+          "subjects": [
+           "juda001",
+           "juda003",
+           "juda004"
+          ]
+         },
+         {
+          "id": "jud1-調查・財經實務組",
+          "name": "調查・財經實務組",
+          "subjects": [
+           "juda001",
+           "juda004"
+          ]
+         },
+         {
+          "id": "jud1-調查・資訊科學組",
+          "name": "調查・資訊科學組",
+          "subjects": [
+           "juda001",
+           "juda004"
+          ]
+         },
+         {
+          "id": "jud1-調查・醫學鑑識組",
+          "name": "調查・醫學鑑識組",
+          "subjects": [
+           "juda001",
+           "juda004"
+          ]
+         },
+         {
+          "id": "jud1-調查・電子科學組",
+          "name": "調查・電子科學組",
+          "subjects": [
+           "juda001",
+           "juda004"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "no": 2,
+      "name": "四等",
+      "note": "司法／調查／海巡特考・四等，高中職（含）以上程度",
+      "subjects": [
+       "judb001",
+       "judb002",
+       "judb003",
+       "judb004",
+       "judb005",
+       "judb006",
+       "judb007",
+       "judb008",
+       "judb009",
+       "judb010",
+       "judb011",
+       "judb012",
+       "judb013"
+      ],
+      "groups": [
+       {
+        "name": "其他類科",
+        "tracks": [
+         {
+          "id": "jud2-司法・執行員",
+          "name": "司法・執行員",
+          "subjects": [
+           "judb001",
+           "judb002",
+           "judb006",
+           "judb008"
+          ]
+         },
+         {
+          "id": "jud2-司法・執達員",
+          "name": "司法・執達員",
+          "subjects": [
+           "judb001",
+           "judb002",
+           "judb006",
+           "judb009",
+           "judb013"
+          ]
+         },
+         {
+          "id": "jud2-司法・法警",
+          "name": "司法・法警",
+          "subjects": [
+           "judb001",
+           "judb002",
+           "judb008",
+           "judb013"
+          ]
+         },
+         {
+          "id": "jud2-司法・法警（女）",
+          "name": "司法・法警（女）",
+          "subjects": [
+           "judb001",
+           "judb002",
+           "judb008",
+           "judb009"
+          ]
+         },
+         {
+          "id": "jud2-司法・法警（男）",
+          "name": "司法・法警（男）",
+          "subjects": [
+           "judb001",
+           "judb002",
+           "judb008",
+           "judb009"
+          ]
+         },
+         {
+          "id": "jud2-司法・法院書記官",
+          "name": "司法・法院書記官",
+          "subjects": [
+           "judb001",
+           "judb002",
+           "judb006",
+           "judb007"
+          ]
+         },
+         {
+          "id": "jud2-司法・監所管理員（女）",
+          "name": "司法・監所管理員（女）",
+          "subjects": [
+           "judb001",
+           "judb002",
+           "judb009",
+           "judb010",
+           "judb011",
+           "judb012",
+           "judb013"
+          ]
+         },
+         {
+          "id": "jud2-司法・監所管理員（男）",
+          "name": "司法・監所管理員（男）",
+          "subjects": [
+           "judb001",
+           "judb002",
+           "judb009",
+           "judb010",
+           "judb011",
+           "judb012",
+           "judb013"
+          ]
+         },
+         {
+          "id": "jud2-海巡・海洋巡護科航海組",
+          "name": "海巡・海洋巡護科航海組",
+          "subjects": [
+           "judb001",
+           "judb002",
+           "judb005"
+          ]
+         },
+         {
+          "id": "jud2-海巡・海洋巡護科輪機組",
+          "name": "海巡・海洋巡護科輪機組",
+          "subjects": [
+           "judb001",
+           "judb002",
+           "judb005"
+          ]
+         },
+         {
+          "id": "jud2-調查・調查工作組",
+          "name": "調查・調查工作組",
+          "subjects": [
+           "judb001",
+           "judb003"
+          ]
+         },
+         {
+          "id": "jud2-調查・財經實務組",
+          "name": "調查・財經實務組",
+          "subjects": [
+           "judb001",
+           "judb003",
+           "judb004"
+          ]
+         },
+         {
+          "id": "jud2-調查・資訊科學組",
+          "name": "調查・資訊科學組",
+          "subjects": [
+           "judb001",
+           "judb003"
+          ]
+         },
+         {
+          "id": "jud2-調查・電子科學組",
+          "name": "調查・電子科學組",
+          "subjects": [
+           "judb001",
+           "judb003"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "no": 3,
+      "name": "五等",
+      "note": "司法／調查／海巡特考・五等，不限學歷",
+      "subjects": [
+       "judc001",
+       "judc002",
+       "judc003",
+       "judc004",
+       "judc005",
+       "judc006",
+       "judc007"
+      ],
+      "groups": [
+       {
+        "name": "其他類科",
+        "tracks": [
+         {
+          "id": "jud3-司法・庭務員",
+          "name": "司法・庭務員",
+          "subjects": [
+           "judc001",
+           "judc002",
+           "judc004",
+           "judc005"
+          ]
+         },
+         {
+          "id": "jud3-司法・錄事",
+          "name": "司法・錄事",
+          "subjects": [
+           "judc001",
+           "judc002",
+           "judc003",
+           "judc004"
+          ]
+         },
+         {
+          "id": "jud3-海巡・海洋巡護",
+          "name": "海巡・海洋巡護",
+          "subjects": [
+           "judc001",
+           "judc002",
+           "judc006",
+           "judc007"
           ]
          }
         ]
@@ -29086,6 +29588,174 @@ window.APP_EXAMS = [
   "n": 40,
   "exp": 39,
   "mins": 120
+ },
+ {
+  "id": "rad-115-1-rad1",
+  "cat": "medical",
+  "exam": "rad",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "rad1",
+  "subjName": "基礎醫學",
+  "label": "115 年第一次　基礎醫學",
+  "n": 80,
+  "exp": 77,
+  "mins": 60
+ },
+ {
+  "id": "rad-115-1-rad2",
+  "cat": "medical",
+  "exam": "rad",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "rad2",
+  "subjName": "醫學物理學與輻射安全",
+  "label": "115 年第一次　醫學物理學與輻射安全",
+  "n": 80,
+  "exp": 76,
+  "mins": 60
+ },
+ {
+  "id": "rad-115-1-rad3",
+  "cat": "medical",
+  "exam": "rad",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "rad3",
+  "subjName": "放射線器材學",
+  "label": "115 年第一次　放射線器材學",
+  "n": 80,
+  "exp": 77,
+  "mins": 60
+ },
+ {
+  "id": "rad-115-1-rad4",
+  "cat": "medical",
+  "exam": "rad",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "rad4",
+  "subjName": "放射線診斷原理與技術學",
+  "label": "115 年第一次　放射線診斷原理與技術學",
+  "n": 80,
+  "exp": 77,
+  "mins": 60
+ },
+ {
+  "id": "rad-115-1-rad5",
+  "cat": "medical",
+  "exam": "rad",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "rad5",
+  "subjName": "放射線治療原理與技術學",
+  "label": "115 年第一次　放射線治療原理與技術學",
+  "n": 80,
+  "exp": 79,
+  "mins": 60
+ },
+ {
+  "id": "rad-115-1-rad6",
+  "cat": "medical",
+  "exam": "rad",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "rad6",
+  "subjName": "核子醫學診療原理與技術學",
+  "label": "115 年第一次　核子醫學診療原理與技術學",
+  "n": 80,
+  "exp": 74,
+  "mins": 60
+ },
+ {
+  "id": "rad-115-2-rad1",
+  "cat": "medical",
+  "exam": "rad",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "rad1",
+  "subjName": "基礎醫學",
+  "label": "115 年第二次　基礎醫學",
+  "n": 80,
+  "exp": 76,
+  "mins": 60
+ },
+ {
+  "id": "rad-115-2-rad2",
+  "cat": "medical",
+  "exam": "rad",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "rad2",
+  "subjName": "醫學物理學與輻射安全",
+  "label": "115 年第二次　醫學物理學與輻射安全",
+  "n": 80,
+  "exp": 78,
+  "mins": 60
+ },
+ {
+  "id": "rad-115-2-rad3",
+  "cat": "medical",
+  "exam": "rad",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "rad3",
+  "subjName": "放射線器材學",
+  "label": "115 年第二次　放射線器材學",
+  "n": 80,
+  "exp": 75,
+  "mins": 60
+ },
+ {
+  "id": "rad-115-2-rad4",
+  "cat": "medical",
+  "exam": "rad",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "rad4",
+  "subjName": "放射線診斷原理與技術學",
+  "label": "115 年第二次　放射線診斷原理與技術學",
+  "n": 80,
+  "exp": 74,
+  "mins": 60
+ },
+ {
+  "id": "rad-115-2-rad5",
+  "cat": "medical",
+  "exam": "rad",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "rad5",
+  "subjName": "放射線治療原理與技術學",
+  "label": "115 年第二次　放射線治療原理與技術學",
+  "n": 80,
+  "exp": 75,
+  "mins": 60
+ },
+ {
+  "id": "rad-115-2-rad6",
+  "cat": "medical",
+  "exam": "rad",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "rad6",
+  "subjName": "核子醫學診療原理與技術學",
+  "label": "115 年第二次　核子醫學診療原理與技術學",
+  "n": 80,
+  "exp": 77,
+  "mins": 60
  },
  {
   "id": "law-115-1-law1a",
@@ -63427,6 +64097,300 @@ window.APP_EXAMS = [
   "label": "115 年　三等　綜合法政知識與英文",
   "n": 50,
   "exp": 49,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-juda001",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "juda001",
+  "subjName": "國文",
+  "label": "115 年　三等　國文",
+  "n": 10,
+  "exp": 10,
+  "mins": 30
+ },
+ {
+  "id": "jud-115-1-juda002",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "juda002",
+  "subjName": "法學知識與英文",
+  "label": "115 年　三等　法學知識與英文",
+  "n": 50,
+  "exp": 50,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-juda003",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "juda003",
+  "subjName": "外國文",
+  "label": "115 年　三等　外國文",
+  "n": 40,
+  "exp": 40,
+  "mins": 120
+ },
+ {
+  "id": "jud-115-1-juda004",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "juda004",
+  "subjName": "綜合法政知識與英文",
+  "label": "115 年　三等　綜合法政知識與英文",
+  "n": 50,
+  "exp": 49,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-juda005",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "juda005",
+  "subjName": "海巡法規",
+  "label": "115 年　三等　海巡法規",
+  "n": 25,
+  "exp": 24,
+  "mins": 75
+ },
+ {
+  "id": "jud-115-1-judb001",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judb001",
+  "subjName": "國文",
+  "label": "115 年　四等　國文",
+  "n": 10,
+  "exp": 9,
+  "mins": 30
+ },
+ {
+  "id": "jud-115-1-judb002",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judb002",
+  "subjName": "法學知識與英文",
+  "label": "115 年　四等　法學知識與英文",
+  "n": 50,
+  "exp": 50,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-judb005",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judb005",
+  "subjName": "海巡法規概要",
+  "label": "115 年　四等　海巡法規概要",
+  "n": 25,
+  "exp": 25,
+  "mins": 75
+ },
+ {
+  "id": "jud-115-1-judb006",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judb006",
+  "subjName": "民法概要",
+  "label": "115 年　四等　民法概要",
+  "n": 25,
+  "exp": 25,
+  "mins": 75
+ },
+ {
+  "id": "jud-115-1-judb007",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judb007",
+  "subjName": "刑法概要（司法・法院書記官組）",
+  "label": "115 年　四等　刑法概要（司法・法院書記官組）",
+  "n": 25,
+  "exp": 25,
+  "mins": 75
+ },
+ {
+  "id": "jud-115-1-judb008",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judb008",
+  "subjName": "行政法概要",
+  "label": "115 年　四等　行政法概要",
+  "n": 50,
+  "exp": 50,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-judb010",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judb010",
+  "subjName": "犯罪學概要",
+  "label": "115 年　四等　犯罪學概要",
+  "n": 20,
+  "exp": 20,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-judb011",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judb011",
+  "subjName": "監獄學概要",
+  "label": "115 年　四等　監獄學概要",
+  "n": 20,
+  "exp": 20,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-judb012",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judb012",
+  "subjName": "監獄行刑法概要",
+  "label": "115 年　四等　監獄行刑法概要",
+  "n": 50,
+  "exp": 50,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-judb013",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judb013",
+  "subjName": "刑法概要（司法・法警組）",
+  "label": "115 年　四等　刑法概要（司法・法警組）",
+  "n": 50,
+  "exp": 50,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-judc002",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 3,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judc002",
+  "subjName": "公民與英文",
+  "label": "115 年　五等　公民與英文",
+  "n": 50,
+  "exp": 49,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-judc003",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 3,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judc003",
+  "subjName": "法學大意",
+  "label": "115 年　五等　法學大意",
+  "n": 50,
+  "exp": 49,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-judc004",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 3,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judc004",
+  "subjName": "民事訴訟法大意與刑事訴訟法大意",
+  "label": "115 年　五等　民事訴訟法大意與刑事訴訟法大意",
+  "n": 50,
+  "exp": 49,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-judc005",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 3,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judc005",
+  "subjName": "法院組織法大意",
+  "label": "115 年　五等　法院組織法大意",
+  "n": 50,
+  "exp": 49,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-judc006",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 3,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judc006",
+  "subjName": "海巡勤務大意與海巡法規大意",
+  "label": "115 年　五等　海巡勤務大意與海巡法規大意",
+  "n": 50,
+  "exp": 50,
+  "mins": 60
+ },
+ {
+  "id": "jud-115-1-judc007",
+  "cat": "civil",
+  "exam": "jud",
+  "stage": 3,
+  "roc": 115,
+  "nth": 1,
+  "subj": "judc007",
+  "subjName": "航海學大意與輪機學大意",
+  "label": "115 年　五等　航海學大意與輪機學大意",
+  "n": 40,
+  "exp": 36,
   "mins": 60
  },
  {

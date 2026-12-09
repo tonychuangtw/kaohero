@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kaohero.com/</loc><lastmod>2026-12-09</lastmod><priority>1.0</priority></url>
-  <url><loc>https://kaohero.com/exam/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://kaohero.com/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
+  <url><loc>https://kaohero.com/exam/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
   <url><loc>https://kaohero.com/exam/doctor/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/dentist/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/cm/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
@@ -11,6 +11,7 @@
   <url><loc>https://kaohero.com/exam/pt/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/ot/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/nut/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kaohero.com/exam/rad/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/lawyer/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/gao/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/local/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
@@ -18,13 +19,14 @@
   <url><loc>https://kaohero.com/exam/pol/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/imm/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/nsi/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kaohero.com/exam/jud/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/teacher/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/tour/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/sw/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/rea/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/acc/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/exam/fire/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kaohero.com/mock/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://kaohero.com/mock/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
   <url><loc>https://kaohero.com/mock/doctor/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/mock/dentist/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/mock/cm/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
@@ -34,6 +36,7 @@
   <url><loc>https://kaohero.com/mock/pt/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/mock/ot/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/mock/nut/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kaohero.com/mock/rad/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/mock/lawyer/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/mock/gao/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/mock/local/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
@@ -41,6 +44,7 @@
   <url><loc>https://kaohero.com/mock/pol/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/mock/imm/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/mock/nsi/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://kaohero.com/mock/jud/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/mock/teacher/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/mock/tour/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://kaohero.com/mock/sw/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
@@ -1501,6 +1505,18 @@
   <url><loc>https://kaohero.com/exam/nut-102-2-nut4/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://kaohero.com/exam/nut-102-2-nut5/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://kaohero.com/exam/nut-102-2-nut6/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/rad-115-1-rad1/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/rad-115-1-rad2/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/rad-115-1-rad3/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/rad-115-1-rad4/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/rad-115-1-rad5/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/rad-115-1-rad6/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/rad-115-2-rad1/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/rad-115-2-rad2/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/rad-115-2-rad3/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/rad-115-2-rad4/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/rad-115-2-rad5/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/rad-115-2-rad6/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
   <url><loc>https://kaohero.com/exam/law-115-1-law1a/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://kaohero.com/exam/law-115-1-law1b/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://kaohero.com/exam/law-115-1-law2a/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
@@ -3954,6 +3970,27 @@
   <url><loc>https://kaohero.com/exam/imm-115-1-immc007/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://kaohero.com/exam/nsi-115-1-nsia002/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://kaohero.com/exam/nsi-115-1-nsia003/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-juda001/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-juda002/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-juda003/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-juda004/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-juda005/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judb001/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judb002/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judb005/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judb006/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judb007/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judb008/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judb010/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judb011/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judb012/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judb013/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judc002/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judc003/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judc004/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judc005/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judc006/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://kaohero.com/exam/jud-115-1-judc007/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
   <url><loc>https://kaohero.com/exam/tea-115-1-t1001/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://kaohero.com/exam/tea-115-1-t2001/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://kaohero.com/exam/tea-115-1-t2002/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
