@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* exp-next.js — 列出還有「可寫但未寫」詳解的卷，給 exp-worker.sh 挑下一卷用。
    用法：node tools/exp-next.js [--match <pid 正規式>] [--limit N]
-   輸出：每行 "pid 待寫題數 標題"，七天內上架的卷最前，再來是只剩 5 題以下的（合併寫），其餘最後；各段內依上架順序、其餘 pid 由新到舊（字串倒序：年份大的先）。
+   輸出：每行 "pid 待寫題數 標題"，已上架卷的空白題最前，再來七天內上架的卷、只剩 5 題以下的（合併寫），其餘最後；各段內依上架順序、其餘 pid 由新到舊（字串倒序：年份大的先）。
    排除：q.exp 已有、q.void 廢題、q.alt、以及 tools/exp-skips.json 記錄過「寫不出來」的題。
    為什麼要有 skips 檔：以前跳過的題只寫在 commit message 裡，worker 每輪都會再挑到同一卷、再問一次模型。
    記進檔案才不會無限重試（2026-09-14 每卷新 session 改制時加）。 */
@@ -36,7 +36,8 @@ try {
 const rk = pid => (pid in rank ? rank[pid] : 1e9);
 // 只剩幾題的卷由 exp-worker 合併成一次寫（exp-mix.js），不再吃虧；多半是站上看得到的卷，排在大卷前面（2026-12-07）
 const SMALL = 6, SOON = 7;
-const tier = r => (rk(r[0]) < SOON ? 0 : r[1] < SMALL ? 1 : 2);
+// 已上架卷（不在待上架區）的空白題最先補：站上看得到卻沒詳解（2026-12-09 Tony #2A「全照建議」）
+const tier = r => (!(r[0] in rank) ? 0 : rk(r[0]) < SOON ? 1 : r[1] < SMALL ? 2 : 3);
 rows.sort((a, b) => tier(a) - tier(b) || rk(a[0]) - rk(b[0]) || (a[0] < b[0] ? 1 : a[0] > b[0] ? -1 : 0));
 (limit ? rows.slice(0, limit) : rows).forEach(r => console.log(r.join(' ')));
 console.error(`剩 ${rows.length} 卷、${rows.reduce((a, b) => a + b[1], 0)} 題`);
