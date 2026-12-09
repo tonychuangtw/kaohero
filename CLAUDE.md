@@ -344,7 +344,7 @@ bash tools/essay-ref-batch.sh 12 0                          # 寫參考架構（
 - 挑題順序：先寫全部科目 110 年起的題（`ESSAY_RECENT`），寫完才回頭寫舊年度；同一輪內依 `essay-ref.py` 的 `PRIORITY` 類科（社會行政、一般行政…）→ 掛越多類科越前面 → 新年度先寫
 - **限時作答**（2026-12-08，`js/essay-write.js`，`#/write/<key>/<卷>/<題號，0＝整份>`）：開放的科目在 app.js 的 `ESSAY_WRITE`；草稿只在瀏覽器 `kaohero.essay`，不同步；改這支要換 app.js 裡 loadJs 的版本號
 - **自用試批**（2026-12-08，只給 Tony）：Tony 在本線貼「【申論作答】…」（作答頁「複製作答」的內容，長的會被 Telegram 拆成幾則，先接起來）＝請你批改：
-  原文存 `~/.cache/kaohero/work/essay-mine/`（不進 git），跑 `python3 tools/essay-grade.py --paste <檔…>`（可給多則訊息的檔，照順序接起來），結果回本線頻道；沒有那行、只說科目年度題號的，照檔頭第一種用法。用 Opus、走訂閱；它指出「參考架構可能有錯」的要查證，真的錯就改題庫
+  原文存 `~/.cache/kaohero/work/essay-mine/`（不進 git），跑 `python3 tools/essay-grade.py --paste <檔…>`（可給多則訊息的檔，照順序接起來），結果回本線頻道；沒有那行、只說科目年度題號的，照檔頭第一種用法。用 Opus、走訂閱；它指出「參考架構可能有錯」的要查證，真的錯就改題庫。每題批完存 `essay-mine/graded/`（不進 git），累計每滿 5 題自動多印「常漏的地方」（`--summary` 隨時整理；12/09 #4A）。限時作答再開其他科目，等 Tony 用社會學寫過一次再說（#5A）
 - `tools/law.py`：全國法規整包，查條文原文 0 token（`python3 tools/law.py 行政訴訟法 8 196`），寫勘誤、詳解前查條文用這支
 - 對外的付費批改還沒做：要付費金鑰與付費牆
 
@@ -499,6 +499,8 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   ① 待上架區 `tools/release-queue.json` 接下來 2 組（`PER_DAY`，12/07 Tony 定）詳解寫完 → 放出來（build-index、test、全量 build-pages、commit、push、cf-deploy、IndexNow），本線頻道回報；沒寫完就不放、報差幾題；queue 空了報一次
   ② `tools/moex-watch.py`：考選部出了本站已收考試的新考期（看各卷題本的 `code`）→ 詢問 Tony 是否轉檔、檢查並上架；收到明確同意前不轉檔、不加入自動上架佇列（2026-11-10 Tony 定案）。同一考期只通知一次；考選部連不上或清單空白會報 🔴
   ③ `tools/corr-watch.py`：剛收的考試每天補抓更正答案，抓到就通知並叫本線核對。**收新考期時在 `tools/corr-watch.json` 加一行**（考試代碼：收卷日＋45 天）
+- **寫詳解順序**（`exp-next.js`，12/09 #2A）：已上架卷的空白題最先 → 七天內上架 → 零星卷 → 其餘（心理師在 preparing 最前）
+- **詳解待複核標示**（12/09 #3A）：build-index 把「法條修正已施行（state on）、詳解內文提到改動處（hit）、已上架、不在 `tools/law-checked.json`」的題寫進 `noexp.js` 的 `lawrev`，作答頁與靜態頁顯示「⚠ 這題引用的法條已修正…詳解待複核」；憲法訴訟法 30 排除。改寫或核對後 `python3 tools/law-review.py --ok 'pid#n' … [--fixed]` 再跑 build-index 就消失。逐批核對：`python3 tools/law-review.py --year 113`（或 `--week`、pid）讀題與新舊條文
 - 上架順序由 `release-next.js` 自動排：年度由新到舊（12/08 Tony #NQO7）。**詳解沒寫完的組放 `preparing`，不放 `queue`**，否則新年度會排第一、擋住每天上架
 - 改 `daily-release.sh` 後跑 `bash test/release-test.sh`（複製的 repo、假部署，測 9 種成功／失敗情境），改 moex-watch／corr-watch 後跑 `python3 test/moex-test.py`。收新的考試種類要在 `tools/moex-kw.json` 加關鍵字，漏了 test.js 會擋
 - **待上架區**：題本檔先放進 `js/data/exam/`，pid 列進 `release-queue.json` 的 `queue`（一組＝一種考試的一個年度），`build-index` 就不列它們
