@@ -26,7 +26,10 @@ window.APP_EXAM_PAPERS['rt-115-2-rt6'] = {
     "需高度配合，不適合＜10 歲兒童使用",
     "理想的吸氣尖峰流速應至少 40 L/min 以上"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)。10 歲界線不成立（多數兒童約 5～6 歲起可用 DPI），C 錯。但 D 也不是通則：DPI 需要的吸氣流速取決於裝置阻力，高阻力裝置（如 HandiHaler）在 20～30 L/min 就能有效給藥。\n考試照官方答案 C。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 2,
@@ -1014,7 +1017,10 @@ window.APP_EXAM_PAPERS['rt-115-2-rt6'] = {
     "anti-Hu antibodies",
     "anti-phospholipid antibodies"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)。抗醣脂抗體是四個選項中與 GBS 關聯最明確的，官方選 B。但題幹把 GBS 等同於 AIDP 並不正確：AIDP 只是 GBS 的一種亞型，抗醣脂抗體（如 anti-GM1、anti-GQ1b）主要與軸突型和 Miller Fisher 症候群相關，典型 AIDP 多數找不到特定抗體。\n考試照官方答案 B。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 72,
