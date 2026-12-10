@@ -426,4 +426,5 @@ worker: $usage ${secs}s engine=$ENGINE_NAME" 2> "$T/git.err" || gitfail commit
   [ "$LIMIT" -gt 0 ] && [ "$done_papers" -ge "$LIMIT" ] && break
 done
 log "收工：${done_papers} 卷、${done_q} 題、跳 ${done_skip}、失敗 ${fails}"
-[ -n "$INST" ] && { mkdir -p "$SUMDIR"; echo "$done_papers $done_q $done_skip $fails" > "$SUMDIR/$INST.sum"; }
+if [ -n "$INST" ]; then mkdir -p "$SUMDIR"; echo "$done_papers $done_q $done_skip $fails" > "$SUMDIR/$INST.sum"; fi
+exit 0   # 單條模式 INST 空，舊寫法最後一行 [ -n ] && … 回 1，正常收工也被 systemd 記成失敗（12/10 unit-fail-watch）
