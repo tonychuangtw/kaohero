@@ -1086,7 +1086,8 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
     "pe - kan"
    ],
    "a": 1,
-   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) （76） lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) （77） perbedaan dan bisa (luas) （78） wawasan. Selain itu melakukan aktivitas wisata akan (dapat) （79） kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) （80） ."
+   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) （76） lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) （77） perbedaan dan bisa (luas) （78） wawasan. Selain itu melakukan aktivitas wisata akan (dapat) （79） kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) （80） .",
+   "exp": "✅ (B) budaya 加 ke-an 成為名詞「kebudayaan」（文化），「mengenal kebudayaan lain」意為認識其他文化，放在動詞 mengenal 後面作受詞，須用名詞形式。\n❌ (A) me-kan 構成動詞「membudayakan」（使成為習慣、推廣成文化），不能當 mengenal 的受詞。\n❌ (C) me-i 不與 budaya 搭配，「membudayai」不是通用詞。\n❌ (D) pe-kan 不與 budaya 搭配，沒有「pebudayakan」這個詞。\n📚 出處：印尼語構詞法－ke-an 名詞化詞綴（budaya→kebudayaan）"
   },
   {
    "n": 77,
@@ -1100,7 +1101,8 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
     "pe - kan"
    ],
    "a": 2,
-   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) （76） lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) （77） perbedaan dan bisa (luas) （78） wawasan. Selain itu melakukan aktivitas wisata akan (dapat) （79） kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) （80） ."
+   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) （76） lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) （77） perbedaan dan bisa (luas) （78） wawasan. Selain itu melakukan aktivitas wisata akan (dapat) （79） kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) （80） .",
+   "exp": "✅ (C) harga 加 me-i 成為及物動詞「menghargai」（尊重、重視），「lebih menghargai perbedaan」意為更懂得尊重差異，-i 表示動作施加在受詞 perbedaan 上。\n❌ (A) me-kan 構成「menghargakan」，不是通用詞，也無「尊重」之意。\n❌ (B) ke-an 構成「keharagaan」並不存在，且名詞不能接受詞 perbedaan。\n❌ (D) pe-kan 不與 harga 搭配，沒有「pehargakan」這個詞。\n📚 出處：印尼語構詞法－me-i 及物動詞詞綴（harga→menghargai）"
   },
   {
    "n": 78,
@@ -1114,7 +1116,8 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
     "mem per"
    ],
    "a": 3,
-   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) （76） lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) （77） perbedaan dan bisa (luas) （78） wawasan. Selain itu melakukan aktivitas wisata akan (dapat) （79） kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) （80） ."
+   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) （76） lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) （77） perbedaan dan bisa (luas) （78） wawasan. Selain itu melakukan aktivitas wisata akan (dapat) （79） kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) （80） .",
+   "exp": "✅ (D) luas（寬廣）加 memper- 成為「memperluas」（擴大、拓展），memper- 加形容詞表示「使更加…」，「memperluas wawasan」意為拓展視野。\n❌ (A) me-kan 構成「meluaskan」，雖也有擴大之意，但本題選項中慣用且標準的搭配是 memperluas wawasan。\n❌ (B) ke-an 構成名詞「keluasan」（寬廣程度），不能放在 bisa 後當動詞並接受詞 wawasan。\n❌ (C) memper-i 構成「memperluasi」，不是正確詞形。\n📚 出處：印尼語構詞法－memper- 使役詞綴（luas→memperluas）"
   },
   {
    "n": 79,
@@ -1128,7 +1131,8 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
     "pe - kan"
    ],
    "a": 0,
-   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) （76） lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) （77） perbedaan dan bisa (luas) （78） wawasan. Selain itu melakukan aktivitas wisata akan (dapat) （79） kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) （80） ."
+   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) （76） lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) （77） perbedaan dan bisa (luas) （78） wawasan. Selain itu melakukan aktivitas wisata akan (dapat) （79） kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) （80） .",
+   "exp": "✅ (A) dapat 加 me-kan 成為「mendapatkan」（獲得、得到），「akan mendapatkan kebahagiaan」意為將會得到快樂，後接受詞 kebahagiaan，需用及物動詞。\n❌ (B) ke-an 構成「kedapatan」（被撞見、被發現），語意不符。\n❌ (C) me-i 構成「mendapati」（發現、遇到），意思是察覺某情況，不是「獲得」。\n❌ (D) pe-kan 不與 dapat 搭配；表收入的名詞是「pendapatan」（pe-an），也不能放在 akan 後當動詞。\n📚 出處：印尼語構詞法－me-kan 動詞詞綴（dapat→mendapatkan）"
   },
   {
    "n": 80,
@@ -1142,7 +1146,8 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
     "pe - kan"
    ],
    "a": 1,
-   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) （76） lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) （77） perbedaan dan bisa (luas) （78） wawasan. Selain itu melakukan aktivitas wisata akan (dapat) （79） kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) （80） ."
+   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) （76） lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) （77） perbedaan dan bisa (luas) （78） wawasan. Selain itu melakukan aktivitas wisata akan (dapat) （79） kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) （80） .",
+   "exp": "✅ (B) sehat（健康的）加 ke-an 成為名詞「kesehatan」（健康），「manfaat kesehatan」意為對健康的益處，名詞修飾名詞 manfaat。\n❌ (A) me-kan 構成動詞「menyehatkan」（使健康），放在 manfaat 後面語法不通。\n❌ (C) me-i 不與 sehat 搭配，「menyehati」不是通用詞。\n❌ (D) pe-kan 不與 sehat 搭配，沒有「pesehatkan」這個詞。\n📚 出處：印尼語構詞法－ke-an 名詞化詞綴（sehat→kesehatan）"
   }
  ]
 };
