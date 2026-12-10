@@ -251,6 +251,50 @@ window.APP_CATS = [
       ]
      }
     ]
+   },
+   {
+    "id": "rt",
+    "name": "呼吸治療師",
+    "icon": "🫁",
+    "live": true,
+    "note": "專技高考呼吸治療師考試（單一階段六科）",
+    "stages": [
+     {
+      "no": 1,
+      "name": "專技高考",
+      "note": "",
+      "subjects": [
+       "rt1",
+       "rt2",
+       "rt3",
+       "rt4",
+       "rt5",
+       "rt6"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vet",
+    "name": "獸醫師",
+    "icon": "🐾",
+    "live": true,
+    "note": "專技高考獸醫師考試（單一階段六科）",
+    "stages": [
+     {
+      "no": 1,
+      "name": "專技高考",
+      "note": "",
+      "subjects": [
+       "vet1",
+       "vet2",
+       "vet3",
+       "vet4",
+       "vet5",
+       "vet6"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -29755,6 +29799,174 @@ window.APP_EXAMS = [
   "label": "115 年第二次　核子醫學診療原理與技術學",
   "n": 80,
   "exp": 77,
+  "mins": 60
+ },
+ {
+  "id": "rt-115-2-rt1",
+  "cat": "medical",
+  "exam": "rt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "rt1",
+  "subjName": "心肺基礎醫學",
+  "label": "115 年　心肺基礎醫學",
+  "n": 80,
+  "exp": 75,
+  "mins": 60
+ },
+ {
+  "id": "rt-115-2-rt2",
+  "cat": "medical",
+  "exam": "rt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "rt2",
+  "subjName": "基礎呼吸治療學",
+  "label": "115 年　基礎呼吸治療學",
+  "n": 80,
+  "exp": 72,
+  "mins": 60
+ },
+ {
+  "id": "rt-115-2-rt3",
+  "cat": "medical",
+  "exam": "rt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "rt3",
+  "subjName": "呼吸治療儀器設備學",
+  "label": "115 年　呼吸治療儀器設備學",
+  "n": 80,
+  "exp": 75,
+  "mins": 60
+ },
+ {
+  "id": "rt-115-2-rt4",
+  "cat": "medical",
+  "exam": "rt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "rt4",
+  "subjName": "呼吸器原理及應用",
+  "label": "115 年　呼吸器原理及應用",
+  "n": 80,
+  "exp": 73,
+  "mins": 60
+ },
+ {
+  "id": "rt-115-2-rt5",
+  "cat": "medical",
+  "exam": "rt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "rt5",
+  "subjName": "重症呼吸治療學",
+  "label": "115 年　重症呼吸治療學",
+  "n": 80,
+  "exp": 70,
+  "mins": 60
+ },
+ {
+  "id": "rt-115-2-rt6",
+  "cat": "medical",
+  "exam": "rt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "rt6",
+  "subjName": "呼吸疾病學",
+  "label": "115 年　呼吸疾病學",
+  "n": 80,
+  "exp": 71,
+  "mins": 60
+ },
+ {
+  "id": "vet-115-2-vet1",
+  "cat": "medical",
+  "exam": "vet",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "vet1",
+  "subjName": "獸醫病理學",
+  "label": "115 年　獸醫病理學",
+  "n": 80,
+  "exp": 75,
+  "mins": 60
+ },
+ {
+  "id": "vet-115-2-vet2",
+  "cat": "medical",
+  "exam": "vet",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "vet2",
+  "subjName": "獸醫藥理學",
+  "label": "115 年　獸醫藥理學",
+  "n": 80,
+  "exp": 74,
+  "mins": 60
+ },
+ {
+  "id": "vet-115-2-vet3",
+  "cat": "medical",
+  "exam": "vet",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "vet3",
+  "subjName": "獸醫實驗診斷學",
+  "label": "115 年　獸醫實驗診斷學",
+  "n": 80,
+  "exp": 71,
+  "mins": 60
+ },
+ {
+  "id": "vet-115-2-vet4",
+  "cat": "medical",
+  "exam": "vet",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "vet4",
+  "subjName": "獸醫普通疾病學",
+  "label": "115 年　獸醫普通疾病學",
+  "n": 80,
+  "exp": 78,
+  "mins": 60
+ },
+ {
+  "id": "vet-115-2-vet5",
+  "cat": "medical",
+  "exam": "vet",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "vet5",
+  "subjName": "獸醫傳染病學",
+  "label": "115 年　獸醫傳染病學",
+  "n": 80,
+  "exp": 74,
+  "mins": 60
+ },
+ {
+  "id": "vet-115-2-vet6",
+  "cat": "medical",
+  "exam": "vet",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "vet6",
+  "subjName": "獸醫公共衛生學",
+  "label": "115 年　獸醫公共衛生學",
+  "n": 80,
+  "exp": 75,
   "mins": 60
  },
  {
