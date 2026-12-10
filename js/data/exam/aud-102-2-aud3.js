@@ -788,7 +788,8 @@ window.APP_EXAM_PAPERS['aud-102-2-aud3'] = {
     "主要發生於 secondary auditory cortex",
     "潛時值約 50-100 ms"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 不匹配負電位是偏差刺激出現後約 150～250 ms 的負波，50～100 ms 落在 N1 的範圍，潛時寫錯。\n❌ (A) MMN 在額中線（Fz／fronto-central）記錄振幅最大，乳突或鼻尖當參考電極時還會出現極性反轉，是標準記錄點。\n❌ (B) MMN 的神經來源包含顳上回的初級聽皮質，敘述與文獻相符。\n❌ (C) 次級聽皮質（顳上平面周圍）與額葉也參與產生 MMN，與 (B) 同屬公認的來源，不能判為錯誤。\n📚 出處：Näätänen 的 MMN 研究回顧；Hall《New Handbook of Auditory Evoked Responses》皮質誘發電位章"
   },
   {
    "n": 56,
