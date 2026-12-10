@@ -38434,7 +38434,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "103 年　高考三級　工程數學",
   "n": 20,
-  "exp": 13,
+  "exp": 20,
   "mins": 60
  },
  {
