@@ -611,7 +611,8 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
     "How to investigate the powers and limits of the human brain"
    ],
    "psg": "What makes people smart? It is 【a question】 that scientists and philosophers have thought about for centuries, prompting complex calibrations, from head measurements to brain-bending tests. Yet the drive to probe the powers—and the limits—of the human mind has been thwarted by the hard facts of life:the brain was virtually a black box, its inner secrets locked within. Now, scientists are using the latest technology to peer inside. Using machines such as the PET scanner and FMRI machines, which map the changes in the brain’s blood flow, researchers at U.C. Irvine and elsewhere are producing the first images of how gifted, and not-so-gifted, minds go about the task of thinking. In one study, Professor Richard Haier of U.C. Irvine found that brighter people have lower metabolic rate probably because their brains are more efficient. However, when bright people are given harder tasks, their brains work harder than the average person’s. Apparently, brain activity depends, to some extent, on the difficulty level of the task and the level of effort required.",
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 畫線的 a question 回指同段第一句 What makes people smart?，接著說科學家與哲學家數百年來一直想探究人類心智的能力與極限（the drive to probe the powers—and the limits—of the human mind），選項 D 正是這個意思的改寫。\n❌ (A) complex calibrations 是為了回答這個問題而發展出來的各種測量方式，是手段不是那個問題本身。\n❌ (B) 文章說的是「探究」心智的極限，不是「設定」心智的極限，意思相反。\n❌ (C) 量頭圍與各種燒腦測驗同樣只是文中舉出的測量手段，不是那個被討論數百年的問題。\n📚 出處：閱讀測驗 指示詞回指（reference）判讀"
   },
   {
    "n": 43,
