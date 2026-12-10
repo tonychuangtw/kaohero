@@ -68,7 +68,10 @@ window.APP_EXAM_PAPERS['imm-114-1-immb003'] = {
     "prohibit",
     "waive"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)。句意是「共謀詐騙財政部」，但 fraud 在現代英語是名詞，conspiracy to 後要接原形動詞，正確用字是 defraud（conspiracy to defraud）。四個選項都無法同時符合文法與句意，官方取 B 是取其語意。\n考試照官方答案 B；寫作時用 defraud。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 5,
