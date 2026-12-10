@@ -26,7 +26,10 @@ window.APP_EXAM_PAPERS['opt-115-2-opt3'] = {
     "可以利用歪斜現象（skew phenomenon）來判斷是否找到散光的主要經緯度（principle meridians）",
     "逆動（against motion）比順動（with motion），容易觀察與中和"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)。順動比逆動容易觀察與中和，D 說反了。但 A 也不適當：有散光時，光帶剛好對準主經線就看不到破裂現象，沒有破裂不能排除散光。\n考試照官方答案 D。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 2,
