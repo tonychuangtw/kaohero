@@ -55738,7 +55738,7 @@ window.APP_EXAMS = [
   "subjName": "警察情境實務",
   "label": "115 年　三等考試　警察情境實務",
   "n": 20,
-  "exp": 19,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -74064,7 +74064,7 @@ window.APP_EXAMS = [
   "subjName": "社會政策與社會立法",
   "label": "103 年第一次　社會政策與社會立法",
   "n": 40,
-  "exp": 35,
+  "exp": 36,
   "mins": 120
  },
  {
