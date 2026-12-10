@@ -463,7 +463,10 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
     "影片率（frame rate）增加，穿透深度（penetration）增加",
     "穿透深度（penetration）增加，脈衝重複頻率（pulse repetition frequency, PRF）減少"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)。C 錯誤成立：提高影片率不會增加穿透深度，兩者互相排擠。但 A 也不成立：固定深度下增加發射焦點數會讓每條掃描線需要更多脈衝，結果是影片率下降，脈衝重複頻率由深度決定、不會跟著變高。\n考試照官方答案 C。",
+   "ref": [],
+   "checked": "2026-12-11"
   },
   {
    "n": 33,
