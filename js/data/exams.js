@@ -33030,7 +33030,7 @@ window.APP_EXAMS = [
   "subjName": "有機化學概要",
   "label": "112 年　普通考試　有機化學概要",
   "n": 25,
-  "exp": 17,
+  "exp": 25,
   "mins": 75
  },
  {
