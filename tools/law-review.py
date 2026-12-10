@@ -4,6 +4,9 @@
   python3 tools/law-review.py --week            這週要上架的卷（release-next.js --law --week）
   python3 tools/law-review.py --year 113        待上架 113 年以後的卷
   python3 tools/law-review.py pid…              指定卷
+  python3 tools/law-review.py --live [--art '考績法 12'] [--count]
+    站上標「詳解待複核」的題（js/data/noexp.js 的 lawrev）；--art 只看引到那條的題（同一條一次核完再批次 --ok）；
+    --count 只印每條法條幾題（多到少），挑先核哪條用。
     印出每題的題目、選項、正解、詳解（或勘誤），以及引到的條文改了哪幾句（舊／新）。
   python3 tools/law-review.py --ok 'pid#n' … [--fixed] [--why 說明]
     記進 tools/law-checked.json：看過、詳解仍對（或已改好 --fixed）。release-next.js 的修法提示與題目頁的「詳解待複核」都會排除這些題。
@@ -28,12 +31,27 @@ def main():
         ks = [x for x in a[1:] if '#' in x]; C = json.load(open(OK)) if os.path.exists(OK) else {}
         for k in ks: C[k] = dict(d=tw(), r='fixed' if '--fixed' in a else 'ok', **({'why': why} if why else {}))
         json.dump(dict(sorted(C.items())), open(OK, 'w'), ensure_ascii=False, indent=0); return print('記了', len(ks), '題，累計', len(C))
+    art = a[a.index('--art') + 1] if '--art' in a else None
+    live = None
+    if '--live' in a:
+        nx = re.search(r'window\.APP_NOEXP = (.*);\s*$', open('js/data/noexp.js').read(), re.S)
+        lr = json.loads(nx.group(1)).get('lawrev', {}); live = {(p, int(n)): v for p, t in lr.items() for n, v in t.items()}
+        a = sorted({p for p, _ in live})
+        if '--count' in a or '--count' in sys.argv:
+            cnt = {}
+            for v in live.values():
+                for k in v.split('、'): cnt[k] = cnt.get(k, 0) + 1
+            for k, c in sorted(cnt.items(), key=lambda kv: -kv[1]): print(f'{c:4d}  {k}')
+            return print(f'站上待複核 {len(live)} 題', file=sys.stderr)
+    a = [x for x in a if x not in ('--art', art, '--live', '--count')]
     H = json.loads(subprocess.run(['node', 'tools/release-next.js', '--law', '--json'] + a, capture_output=True, text=True, check=True).stdout)
+    if live is not None: H = [h for h in H if (h['pid'], h['n']) in live]
     I = [x for x in json.load(open('tools/law-impact.json')) if not x.get('done') and x.get('state', 'on') in ('on', 'ask') and x['what'] != 'renamed']
     L = law.load(); want = {(h['pid'], h['n']) for h in H}; arts = {}
     for x in I:
         for q in x['qs']:
             if (q[0], q[1]) in want: arts.setdefault((q[0], q[1]), []).append(x)
+    if art: H = [h for h in H if any(f"{x['law']} {x['art'] or '整部'}" == art for x in arts.get((h['pid'], h['n']), []))]
     js = "global.window={};const P=JSON.parse(process.argv[1]),o={};for(const p of P){require(process.cwd()+'/js/data/exam/'+p+'.js');o[p]=window.APP_EXAM_PAPERS[p]}console.log(JSON.stringify(o))"
     E = json.loads(subprocess.run(['node', '-e', js, json.dumps(sorted({h['pid'] for h in H}))], capture_output=True, text=True, check=True).stdout)
     for h in H:

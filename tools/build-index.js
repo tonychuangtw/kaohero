@@ -64,18 +64,14 @@ exams.forEach(e => (skips[e.id] || []).forEach(s => {
 }));
 
 // 詳解待複核（2026-12-09 Tony #3A）：引的法條修過且已施行、詳解內文提到改動處、還沒逐題核對（law-checked.json）的已上架題。
-// 憲法訴訟法 30 的修正已被 114 年憲判字第 1 號宣告失效，不標。改寫或核對後（law-review.py --ok）重跑 build-index 就會拿掉。
+// 失效的修正與「核對日期要晚於修法」的判斷在 tools/law-pending.js。改寫或核對後（law-review.py --ok）重跑 build-index 就會拿掉。
 sk.lawrev = {};
 {
-  let I = [], ok = {};
-  try { I = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/law-impact.json'), 'utf8')); } catch {}
-  try { ok = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/law-checked.json'), 'utf8')); } catch {}
-  const live = new Set(exams.map(e => e.id)), SKIP = new Set(['憲法訴訟法 30']);
-  for (const x of I) {
-    if (x.done || (x.state || 'on') !== 'on' || x.what === 'renamed' || SKIP.has(x.law + ' ' + x.art)) continue;
+  const LP = require('./law-pending'), { I, C } = LP.load(ROOT), live = new Set(exams.map(e => e.id));
+  for (const x of LP.active(I, ['on'])) {   // 失效的修正（憲法訴訟法 30）由 law-pending 排除
     for (const k of x.hit || []) {
       const [pid, n] = k.split('#');
-      if (!live.has(pid) || ok[k]) continue;
+      if (!live.has(pid) || LP.checked(C, k, x)) continue;
       const q = papers[pid].qs.find(y => y.n === +n);
       if (!q || !q.exp) continue;
       const t = sk.lawrev[pid] = sk.lawrev[pid] || {};

@@ -157,6 +157,24 @@ EXAMS.forEach(e => {
   ok(miss.length === 0, `每種考試都有新考期關鍵字（缺 ${miss.join('、') || '無'}；在 tools/moex-kw.json 各加一行）`);
 }
 
+// 三種靜態頁（exam／mock／essay）的樣式版號要跟 tools/static-shell.js 一致（2026-12-09 夜檢：改了版號，申論頁漏重產）
+{
+  const want = (fs.readFileSync(path.join(ROOT, 'tools/static-shell.js'), 'utf8').match(/paper\.css\?v=([0-9a-z]+)/) || [])[1];
+  const bad = {};
+  for (const d of ['exam', 'mock', 'essay']) {
+    const walk = dir => { if (!fs.existsSync(dir)) return; for (const f of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p = path.join(dir, f.name);
+      if (f.isDirectory()) walk(p);
+      else if (f.name === 'index.html') {
+        const fd = fs.openSync(p, 'r'), b = Buffer.alloc(4096); fs.readSync(fd, b, 0, 4096, 0); fs.closeSync(fd);
+        const v = (b.toString('utf8').match(/paper\.css\?v=([0-9a-z]+)/) || [])[1];
+        if (v && v !== want) bad[d] = (bad[d] || 0) + 1;
+      } } };
+    walk(path.join(ROOT, d));
+  }
+  ok(!Object.keys(bad).length, `靜態頁樣式版號都是 ${want}（不一致：${JSON.stringify(bad)}；全量重跑 node tools/build-pages.js --write、build-essay-pages.js --write）`);
+}
+
 let voidN = 0, altN = 0;
 EXAMS.forEach(e => { const p = window.APP_EXAM_PAPERS[e.id]; if (p) p.qs.forEach(q => { if (q.void) voidN++; if (q.alt) altN++; }); });
 console.log(`  分類 ${CATS.length}、卷數 ${EXAMS.length}、題數 ${EXAMS.reduce((a, b) => a + b.n, 0)}、` +

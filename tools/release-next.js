@@ -49,15 +49,12 @@ function blanks(pids) {
 
 // 引的法條修過、還沒查的題：{pid, n, law, after, hit}。after＝考試那年或之後才施行；hit＝內文真的提到改動處
 function lawHits(pids) {
-  let I = [], ok = {};
-  try { I = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/law-impact.json'), 'utf8')); } catch {}
-  try { ok = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/law-checked.json'), 'utf8')); } catch {}   // 逐題核對過的（tools/law-review.py --ok）
+  const LP = require('./law-pending'), { I, C } = LP.load(ROOT);   // 核對過的（law-review.py --ok）要比修法時點晚才算
   const want = new Set(pids), m = new Map();
-  for (const x of I) {
-    if (x.done || !['on', 'ask'].includes(x.state || 'on') || x.what === 'renamed') continue;
+  for (const x of LP.active(I, ['on', 'ask'])) {
     const hit = new Set(x.hit || []);
     for (const [pid, n] of x.qs) {
-      if (!want.has(pid) || ok[pid + '#' + n]) continue;
+      if (!want.has(pid) || LP.checked(C, pid + '#' + n, x)) continue;
       const k = pid + '#' + n, o = m.get(k) || { pid, n, law: `${x.law} ${x.art || '整部'}`, after: false, hit: false };
       if (hit.has(k) && !o.hit) { o.hit = true; o.law = `${x.law} ${x.art}`; }
       if (Math.floor((x.eff || x.date) / 10000) >= +pid.split('-')[1] + 1911) o.after = true;
@@ -68,11 +65,12 @@ function lawHits(pids) {
 }
 
 if (args.includes('--law')) {
-  let p = args.filter(a => !a.startsWith('--'));
+  let p = args.filter(a => !a.startsWith('--') && !/^\d+$/.test(a));
+  const scoped = p.length > 0 || args.includes('--week') || args.includes('--year');   // 帶了範圍就不退回整個佇列（篩到空＝0 題）
   if (args.includes('--week')) { let r = 0; while (r < Q.queue.length && remaining(Q.queue[r]) === 0) r++; p = Q.queue.slice(0, Math.min(r, (+process.env.PER_DAY || 2) * 7)).flatMap(g => g.pids); }
   if (args.includes('--year')) p = Q.queue.filter(g => year(g) >= +args[args.indexOf('--year') + 1]).flatMap(g => g.pids);
-  const r = lawHits(p.length ? p : Q.queue.flatMap(g => g.pids));
-  console.log(args.includes('--json') ? JSON.stringify(r) : r.length);
+  const r = lawHits(scoped ? p : Q.queue.flatMap(g => g.pids));
+  fs.writeSync(1, (args.includes('--json') ? JSON.stringify(r) : r.length) + '\n');   // console.log 接管線時 process.exit 會截斷大輸出
   process.exit(0);
 }
 
