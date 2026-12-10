@@ -76234,7 +76234,7 @@ window.APP_EXAMS = [
   "subjName": "消防法規概要",
   "label": "109 年　消防設備士　消防法規概要",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
