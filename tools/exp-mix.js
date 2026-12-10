@@ -20,7 +20,7 @@ if (cmd === 'dump') {
     const p = window.APP_EXAM_PAPERS[pid], sk = new Set((skips[pid] || []).map(s => s.n));
     ex = ex || p.qs.find(q => q.exp && !q.fig && !isForeignProse(q.exp));
     let last = null;
-    for (const q of p.qs.filter(q => !q.exp && !q.void && !q.alt && !sk.has(q.n))) {
+    for (const q of p.qs.filter(q => !q.exp && !q.note && !q.void && !q.alt && !sk.has(q.n))) {
       map.push({ pid, n: q.n });
       body.push('', `（出自：${p.title}）`);
       if (q.psg && q.psg !== last) { body.push('【文章】' + q.psg); last = q.psg; }

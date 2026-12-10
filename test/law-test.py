@@ -65,4 +65,9 @@ law.ALIAS['舊名法'] = '新名法'; new, lost = lw.compare(Q, L2, B); lw.updat
 eq('補了新名稱', [[(x['law'], x['what'], len(x['qs']), bool(x.get('done'))) for x in I], list(B)], [[('舊名法', 'renamed', 2, True), ('新名法', 'mod', 2, False)], ['新名法']])
 LE = {'民法': dict(drop='', arts={'767': 'x'}), '舊綱要': dict(drop='廢', arts={'12': 'x'})}
 eq('申論條號', lw.essay([['gao1-民法', 110, 1, '依民法第 767 條、民法第 999 條'], ['gao1-社工', 110, 2, '依舊綱要第 12 條']], LE, {'gao1-社工 110 2 舊綱要（已廢止） 12': ''}), ['gao1-民法 110 1：民法 999'])
+# 申論參考架構：條號沒變、內容改了也要抓（2026-12-10 夜檢）
+LE = {'民法': dict(arts={'12': '滿十八歲為成年。'}, drop='')}
+IE = [dict(law='民法', art='12', old='滿二十歲為成年。', state='on', what='mod')]
+eq('申論內容已修', lw.essay([['gao3-民法', 110, 1, '依民法第 12 條，滿二十歲為成年。'], ['gao3-民法', 110, 2, '依民法第 12 條處理。']], LE, {}, IE), ['gao3-民法 110 1：民法 12（內容已修）'])
+eq('申論還沒施行的不抓', lw.essay([['gao3-民法', 110, 1, '依民法第 12 條，滿二十歲為成年。']], LE, {}, [dict(IE[0], state='off')]), [])
 print('✗ 有問題' if bad else '全部通過'); sys.exit(bool(bad))

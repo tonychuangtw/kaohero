@@ -1,7 +1,18 @@
 #!/usr/bin/env bash
-# 停用中（2026-11-10 起）。要重開先改成讀當班引擎（2026-12-07 Tony TG 4774：線誰當班批次就誰寫）。
-echo "這支停用中：選擇題用 exp-worker，其他由線本體寫。" >&2
-exit 2
+# 停用中（2026-11-10 起，寫作照 Tony 12/07 暫停）。引擎已改讀本線當班（2026-12-10 夜檢；Tony TG 4774：線誰當班批次就誰寫）。
+#   試跑：bash tools/essay-ref-batch.sh --dry-run   只印會用哪個引擎、寫哪些科，不寫檔
+#   要重開：把下面 ESSAY_REF_ENABLE 的判斷拿掉（或帶 ESSAY_REF_ENABLE=1），等 Tony 說繼續寫再開
+DRYRUN=; [ "${1:-}" = --dry-run ] && { DRYRUN=1; shift; }
+LINE_ENGINE="${REF_LINE_ENGINE:-$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/line-engine.sh}"
+duty() { case "$(timeout 90 bash "$LINE_ENGINE" kaohero --check 2>/dev/null </dev/null | grep -oP '現在由：\K[a-z]+' | head -1)" in
+  claude) echo claude ;; codex) echo codex ;; gemini) echo agy ;; esac; }
+ENGINE="$(duty)"
+[ -n "${REF_ENGINE:-}" ] && [ -n "$DRYRUN" ] && ENGINE="$REF_ENGINE"   # REF_ENGINE 只在試跑有效，正式跑一律當班引擎
+[ -z "$ENGINE" ] && { echo "查不到本線當班引擎（line-engine.sh kaohero --check），不跑" >&2; exit 3; }
+# 法律科目只給 Claude 寫：當班不是 claude 就只寫 nolaw
+[ "$ENGINE" != claude ] && export ESSAY_SCOPE=nolaw
+if [ -n "$DRYRUN" ]; then echo "引擎 $ENGINE；範圍 ${ESSAY_SCOPE:-全部}（法律科只給 claude）；agy 模型 ${REF_AGY_MODEL:-runner 預設}"; exit 0; fi
+[ "${ESSAY_REF_ENABLE:-}" = 1 ] || { echo "這支停用中（寫作暫停）：等 Tony 說繼續寫，再帶 ESSAY_REF_ENABLE=1。" >&2; exit 2; }
 # essay-ref-batch.sh — 分批寫申論題「參考架構」（q.ref）。一批＝同一科最多 SIZE 題，一個全新 claude session。
 #
 # 用法：tools/essay-ref-batch.sh [每批題數，預設 12] [批數上限，0=全部]
@@ -15,14 +26,13 @@ CLAUDE="$HOME/TelegramClaude/claude-shared/tools/claude-credit.sh"   # 帶 CLAUD
 export CLAUDE_CREDIT_TAG=kaohero-essay-ref-batch
 export CLAUDE_CREDIT=off   # 2026-11-08 Tony TG 3836／3837（shared.md §11）：人工啟動的大批次一律訂閱，不碰 API 贈額、不自動改走 OpenAI
 MODEL="${REF_MODEL:-claude-opus-5-5}"
-# REF_ENGINE=agy → ssh 到 runner 用 Gemini flash 寫（Google AI Pro 訂閱，不吃 Claude 額度）。
+# 當班 gemini（agy）→ ssh 到 runner 用 Gemini flash 寫（Google AI Pro 訂閱，不吃 Claude 額度）。
 # 法律科目不給 flash 寫：agy 批次請搭 ESSAY_SCOPE=nolaw，claude 批次搭 ESSAY_SCOPE=law，兩支可同時跑（科目不重疊）
-# REF_ENGINE=codex → ssh 到 runner 用 codex exec（ChatGPT 訂閱，模型 REF_CODEX_MODEL，預設 gpt-5.6-sol）。跟 agy 一樣不准寫條號、只寫 nolaw
-ENGINE="${REF_ENGINE:-claude}"
+# 當班 codex → ssh 到 runner 用 codex exec（ChatGPT 訂閱，模型 REF_CODEX_MODEL，預設 gpt-5.6-sol）。跟 agy 一樣不准寫條號、只寫 nolaw
 CODEX_MODEL="${REF_CODEX_MODEL:-gpt-5.6-sol}"
 REMOTE=; [ "$ENGINE" = agy ] || [ "$ENGINE" = codex ] && REMOTE=1
 AGY_HOST="${REF_AGY_HOST:-tonychuangtw@192.168.1.173}"
-AGY_MODEL="${REF_AGY_MODEL:-gemini-3.8-flash-high}"
+AGY_MODEL="${REF_AGY_MODEL:-}"   # 空＝runner 上 agy 的預設模型（shared.md §13：不寫死別顆）
 SSHOPT=(-o ConnectTimeout=10 -o ServerAliveInterval=60 -o BatchMode=yes)
 [ -n "$REMOTE" ] && export ESSAY_NO_ARTICLE=1   # flash／codex 不准寫條號，essay-ref.py set 會擋
 SIZE="${1:-12}"; MAXB="${2:-0}"
@@ -80,7 +90,7 @@ while :; do
     else
       # agy 的 -p 不吃 stdin，prompt 當參數傳；--print-timeout 預設 5 分鐘不夠
       timeout 2700 ssh "${SSHOPT[@]}" "$AGY_HOST" \
-        "cd $AT && timeout 2400 \$HOME/.local/bin/agy --model $AGY_MODEL --dangerously-skip-permissions \
+        "cd $AT && timeout 2400 \$HOME/.local/bin/agy ${AGY_MODEL:+--model $AGY_MODEL} --dangerously-skip-permissions \
          --disable-slash-commands --print-timeout 40m --output-format json -p \"\$(cat $AT/prompt.md)\" \
          > $AT/out.json 2> $AT/err.txt" >/dev/null 2>> "$T/err.txt"
     fi

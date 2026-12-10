@@ -790,7 +790,7 @@
       var e = (window.APP_ESSAY_SUBJ || {})[key];
       if (!e || !ESSAY_WRITE[key]) { main.innerHTML = ''; return viewNotFound(main); }
       loadJs('js/data/essay/' + e.f + '.js?v=' + ESSAY_V, function () {
-        loadJs('js/essay-write.js?v=20261208b', function () {
+        loadJs('js/essay-write.js?v=20261210a', function () {
           if (location.hash !== here) return;      // 載入途中已經離開
           var ps = (window.APP_ESSAY_PAPERS || {})[key];
           if (!ps || !window.KHEssayWrite) { lead.textContent = T('載入失敗，請重新整理。'); return; }

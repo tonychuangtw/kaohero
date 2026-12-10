@@ -212,7 +212,17 @@
       }).join('\n\n');
       if (txt) {
         var cp = btn(T('複製作答'), 'o', function () {
-          var bad = function () { window.KHDialog.info(T('這個瀏覽器不能自動複製，請長按上面的作答自己複製。')); };
+          // 不能自動複製：放一個含【申論作答】開頭、已全選的文字框，讓人長按複製（自己複製上面的作答會少開頭那行，貼回來批不了）
+          var bad = function () {
+            var box = main.querySelector('textarea.es-copy');
+            if (!box) {
+              main.appendChild(el('p', 'muted', T('這個瀏覽器不能自動複製，請長按下面框裡的文字，全選後複製。')));
+              box = document.createElement('textarea'); box.className = 'es-copy'; box.readOnly = true; box.rows = 8;
+              box.style.width = '100%'; box.value = txt; main.appendChild(box);
+            }
+            box.focus(); box.select(); try { box.setSelectionRange(0, txt.length); } catch (e) {}
+            box.scrollIntoView({ block: 'center' });
+          };
           if (!navigator.clipboard) return bad();
           navigator.clipboard.writeText(txt).then(function () { cp.textContent = T('已複製'); }, bad);
         });

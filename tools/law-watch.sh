@@ -7,7 +7,7 @@ LOG="$HOME/.claude/law-watch.log"; TG="${LAW_TG:-$HOME/TelegramClaude/claude-sha
 log() { echo "$(TZ=Asia/Taipei date '+%m/%d %H:%M') $*" >> "$LOG"; }
 fail() { log "🔴 $1"; "$TG" kaohero <<< "🔴 每月修法比對沒跑完：$1。紀錄在 ~/.claude/law-watch.log"; exit 1; }
 CO=$'\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
-python3 test/law-test.py >> "$LOG" 2>&1 || fail "判斷規則的測試沒過（test/law-test.py）"
+python3 test/law-test.py >> "$LOG" 2>&1 && node test/law-test.js >> "$LOG" 2>&1 || fail "判斷規則的測試沒過（test/law-test.py、law-test.js）"
 exec 9>"$HOME/.cache/kaohero-exp-commit.lock"; flock -w 3600 9 || fail "等不到題庫的鎖"
 git diff --quiet -- js/data/exam || fail "題庫有沒提交的改動，先處理再重跑"
 (cd "$PLANS" && git pull -q --rebase) || fail "案子頁的 repo 拉不下來"

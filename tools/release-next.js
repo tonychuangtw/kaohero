@@ -31,7 +31,7 @@ function remaining(g) {
     require(f);
     const p = window.APP_EXAM_PAPERS[pid];
     const sk = new Set((skips[pid] || []).map(s => s.n));
-    left += p.qs.filter(q => !q.exp && !q.void && !q.alt && !sk.has(q.n)).length;
+    left += p.qs.filter(q => !q.exp && !q.note && !q.void && !q.alt && !sk.has(q.n)).length;
   });
   return left;
 }

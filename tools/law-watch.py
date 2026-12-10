@@ -6,7 +6,7 @@
   python3 tools/law-watch.py --ref            替還沒有 q.ref 的勘誤補上依據的法條（會改題庫，要拿 commit 鎖）
   python3 tools/law-watch.py --show 民法 1223 印這一條的新舊條文與引到它的題
   python3 tools/law-watch.py --old            替清單補舊條文（抓全國法規資料庫的歷史版），新舊一樣的劃掉，挑出內文真的提到改動處的題
-  python3 tools/law-watch.py --essay          掃申論參考架構引的條號，列出現行法沒有、或已廢止的；看過不用改的記在 tools/law-essay-ok.json，不再列
+  python3 tools/law-watch.py --essay          掃申論參考架構引的條號，列出現行法沒有、已廢止、或內容已修（law-impact.json 已施行且寫到改動處）的；看過不用改的記在 tools/law-essay-ok.json，不再列
   python3 tools/law-watch.py --done 民法 1223 看過、該改的題改完，從清單劃掉（後面可接一句結果；只記法規名的寫「整部」）
 檔案：tools/law-impact.json 清單；tools/law-base.json.gz 上次的條文。
 q.ref 是字串陣列：「民法 1223」＝那一條，「民法」＝整部（任何一條改都算），不在全國法規資料庫的（公報、手冊、國際公約）只記名稱、比不了。
@@ -263,12 +263,18 @@ def rebase(Q, L, B, lost):
 
 ESSAY = r'''global.window={};const fs=require('fs');for(const f of fs.readdirSync('js/data/essay'))require(process.cwd()+'/js/data/essay/'+f);
 const o=[];for(const [k,ps] of Object.entries(window.APP_ESSAY_PAPERS))for(const p of ps)for(const q of p.qs)if(/第\s*\d[^條\n]{0,40}條/.test(q.ref||''))o.push([k,p.roc,q.n,q.ref]);process.stdout.write(JSON.stringify(o))'''
-def essay(Q, L, ok):
-    """條號還在、內容搬到別條的抓不到；只抓現行法沒有這一條，或整部已廢止"""
-    out = []
+def essay(Q, L, ok, I=()):
+    """① 現行法沒有這一條、或整部已廢止 ② 條號沒變、內容改了：law-impact.json 裡已施行（on／ask）的修正，參考架構引到那條、內文又寫到改動處（≥2 個片段，同 mark()）"""
+    out = []; C = {}
+    for x in I:
+        if x.get('done') or not x['art'] or not x.get('old') or x.get('state', 'on') not in ('on', 'ask') or x['law'] not in L: continue
+        C[(x['law'], x['art'])] = changed(x['old'], L[x['law']]['arts'].get(x['art'], ''))
     for k, r, n, t in Q:
-        b = [f'{a}{"（已廢止）" if L[a]["drop"] else ""} {x}' for a, x in law.cited(t, L, law.subject(k, L)) if a in L and (L[a]['drop'] or x not in L[a]['arts'])]
-        b = [x for x in b if f'{k} {r} {n} {x}' not in ok]
+        cs = law.cited(t, L, law.subject(k, L))
+        b = [f'{a}{"（已廢止）" if L[a]["drop"] else ""} {x}' for a, x in cs if a in L and (L[a]['drop'] or x not in L[a]['arts'])]
+        T = digits(t)
+        b += [f'{a} {x}（內容已修）' for a, x in dict.fromkeys(cs) if (a, x) in C and sum(g in T for g in C[(a, x)]) >= 2]
+        b = [y for y in b if f'{k} {r} {n} {y}' not in ok]
         if b: out.append(f'{k} {r} {n}：' + '、'.join(b))
     return out
 
@@ -285,8 +291,8 @@ def main():
         if a[0] == '--done': save_impact(I); page(I); print('已劃掉')
         return
     if a[:1] == ['--essay']:
-        E = json.loads(subprocess.run(['node', '-e', ESSAY], capture_output=True, text=True, check=True).stdout); o = essay(E, law.load(), load_json('tools/law-essay-ok.json', {}))
-        return print(f'申論參考架構引到現行法沒有的條號 {len(o)} 題', *o, sep='\n')
+        E = json.loads(subprocess.run(['node', '-e', ESSAY], capture_output=True, text=True, check=True).stdout); o = essay(E, law.load(), load_json('tools/law-essay-ok.json', {}), I)
+        return print(f'申論參考架構引到現行法沒有的條號、或內容已修的條文 {len(o)} 題', *o, sep='\n')
     L = law.load() if a else law.refresh()
     Q = questions()
     if a[:1] == ['--old']:

@@ -165,6 +165,8 @@ wait_quota() {   # 額度守門：session-limit 暫停中或 paused-until 未到
     [ -f "$STOP" ] && return 0
     if codex_hold; then
       [ "$held" = 0 ] && { log "wait codex 週額度暫停（$("${EXP_CODEX_HOLD_OK:-$HOME/TelegramClaude/claude-shared/tools/codex-hold-ok.sh}" 2>/dev/null)）"; held=1; }
+    elif [ "$ENGINE" = agy ] && [ -z "${EXP_STATE:-}" ] && ! q=$("${EXP_QUOTA_OK:-$HOME/TelegramClaude/claude-shared/tools/ai-quota-ok.sh}" agy 2>/dev/null); then
+      log "wait agy 額度（$q）"                    # gemini 當班：週限／5 小時窗用完就等，不空轉重試（2026-12-10 夜檢）
     elif [ "$ENGINE" = claude ]; then            # 這兩個記號是本機 Claude 訂閱的額度，別的引擎不受影響
       local until_ts; until_ts=$(cat "$PAUSED" 2>/dev/null || echo 0)
       if [ "${until_ts:-0}" -gt "$(date +%s)" ] 2>/dev/null; then log "wait paused-until $(TZ=Asia/Taipei date -d "@$until_ts" '+%H:%M')"
@@ -395,11 +397,14 @@ PY
   # commit 就靜默失敗（2026-11-05 不動產經紀人／記帳士 97 卷全部沒 commit，靠 04:00 存檔才收進 git）
   addp=(); for x in "${PIDS[@]/%/.js}" ; do addp+=("js/data/exam/$x"); done
   for x in js/data/exams.js js/data/noexp.js "${PIDS[@]/#/exam/}" sitemap.xml tools/exp-skips.json PROGRESS.md; do [ -e "$x" ] && addp+=("$x"); done
-  git add "${addp[@]}" 2>/dev/null
-  git commit -q -m "[kaohero/${ENGINE}] 詳解：${title} ${n_written} 題$( [ "$n_skip" -gt 0 ] && printf '（跳過 %s 題：%s）' "$n_skip" "$skipreasons")
+  # git 失敗不再吞掉（2026-12-10 夜檢）：add／commit／push 失敗就記 log、TG 告警、停掉這一條，詳解留在工作目錄等人補 commit
+  gitfail() { log "🔴 $pid git $1 失敗：$(tail -c 300 "$T/git.err" 2>/dev/null | tr '\n' ' ')"; report "🔴 $(now) 詳解批次第 ${INST:-1} 條停下：$pid 的 git $1 失敗（紀錄 ~/.claude/exp-worker.log）。詳解在工作目錄，補 commit 後再開"; exit 1; }
+  git add "${addp[@]}" 2> "$T/git.err" || gitfail add
+  git diff --cached --quiet || git commit -q -m "[kaohero/${ENGINE}] 詳解：${title} ${n_written} 題$( [ "$n_skip" -gt 0 ] && printf '（跳過 %s 題：%s）' "$n_skip" "$skipreasons")
 
-worker: $usage ${secs}s engine=$ENGINE_NAME" 2>/dev/null
-  for i in 1 2 3; do git push -q 2>/dev/null && break; git pull --rebase -q 2>/dev/null; sleep 5; done
+worker: $usage ${secs}s engine=$ENGINE_NAME" 2> "$T/git.err" || gitfail commit
+  pushed=0; for i in 1 2 3; do git push -q 2> "$T/git.err" && { pushed=1; break; }; git pull --rebase -q 2>> "$T/git.err"; sleep 5; done
+  [ "$pushed" = 1 ] || gitfail push
   # Promote complete years only. Serialize queue changes with the daily release.
   if ! (
     flock -x 8 || exit 1

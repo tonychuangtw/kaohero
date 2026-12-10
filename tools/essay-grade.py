@@ -4,7 +4,9 @@
   python3 tools/essay-grade.py --paste <檔…>    檔是作答頁「複製作答」的內容，可一次多題；被 Telegram 拆成幾則就一則一檔、照順序給，加 --list 只看切成哪幾題
   python3 tools/essay-grade.py --summary          立刻依全部存檔整理常漏的地方
 參考架構是本站 AI 寫的，只當輔助；法條以全國法規資料庫原文為準（tools/law.py 自動附上）。
-每題批完存 ~/.cache/kaohero/work/essay-mine/graded/<時間>-<科目>-<年>-<題>.json（不進 git）；累計每滿 5 題，最後多印一段「常漏的地方」（2026-12-09 Tony #4A）。"""
+每題批完存 ~/.cache/kaohero/work/essay-mine/graded/<時間>-<科目>-<年>-<題>.json（不進 git）；累計每滿 5 題，最後多印一段「常漏的地方」（2026-12-09 Tony #4A）。
+  同一份答案重批不重複存；常漏整理分科、每科只看最近 20 題。參考架構可能有錯的記進 essay-mine/ref-errors.jsonl 等修。
+  --no-save 不存檔（測試用）；--dir <目錄> 換存檔目錄（測試用，test/essay-grade-test.py）。"""
 import argparse, hashlib, importlib.util, json, os, re, subprocess, sys, tempfile
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODELS = {'opus': 'claude-opus-5-5', 'sonnet': 'claude-sonnet-5-5'}
@@ -30,27 +32,49 @@ PROMPT = '''你是台灣國家考試申論題的閱卷老師。批改下面這�
  "advice":["最該先改的，最多三點"]}
 ''' % '、'.join(BANDS)
 
-MINE = os.path.expanduser('~/.cache/kaohero/work/essay-mine/graded')
-def save(key, roc, n, answer, g, model):
+MINE = os.path.expanduser('~/.cache/kaohero/work/essay-mine/graded'); NOSAVE = False
+def _opts():   # --dir／--no-save 可放在任何位置，先拿掉再交給後面解析
+    global MINE, NOSAVE
+    a = sys.argv
+    if '--dir' in a: i = a.index('--dir'); MINE = os.path.abspath(a[i + 1]); del a[i:i + 2]
+    if '--no-save' in a: NOSAVE = True; a.remove('--no-save')
+def save(key, roc, n, answer, g, model, code=''):
+    """存一題批改；同一份答案（科目、年、題、原卷、內容都一樣）已存過就不再存，回傳舊檔。ref_errors 另記一行到 ref-errors.jsonl"""
     import time
+    if NOSAVE: return None
     os.makedirs(MINE, exist_ok=True)
+    h = hashlib.sha1(f'{key}|{roc}|{n}|{code}|{answer.strip()}'.encode()).hexdigest()[:12]
+    for x in os.listdir(MINE):
+        if x.endswith('.json'):
+            try:
+                if json.load(open(f'{MINE}/{x}')).get('hash') == h: return f'{MINE}/{x}'
+            except Exception: pass
     t = time.strftime('%Y%m%d-%H%M%S', time.gmtime(time.time() + 8 * 3600))
-    f = f'{MINE}/{t}-{re.sub(r"[^\w-]", "_", key)}-{roc}-{n}.json'
-    json.dump(dict(key=key, roc=str(roc), n=int(n), model=model, at=t, answer=answer, grade=g), open(f, 'w'), ensure_ascii=False, indent=1)
+    f = f'{MINE}/{t}-{re.sub(r"[^\w-]", "_", key)}-{roc}-{n}-{h[:4]}.json'
+    json.dump(dict(key=key, roc=str(roc), n=int(n), code=code, hash=h, model=model, at=t, answer=answer, grade=g), open(f, 'w'), ensure_ascii=False, indent=1)
+    if g.get('ref_errors'):
+        with open(os.path.join(os.path.dirname(MINE), 'ref-errors.jsonl'), 'a') as w:
+            w.write(json.dumps(dict(at=t, key=key, roc=str(roc), n=int(n), code=code, ref_errors=g['ref_errors'], fixed=False), ensure_ascii=False) + '\n')
     return f
+
+def rows(last=20):
+    """{科目: [每題一段文字]}，每科只取最近 last 題（檔名開頭是時間）"""
+    fs = sorted(x for x in os.listdir(MINE) if x.endswith('.json')) if os.path.isdir(MINE) else []
+    by = {}
+    for x in fs:
+        d = json.load(open(f'{MINE}/{x}')); g = d['grade']
+        by.setdefault(d['key'], []).append(f'■ {d["roc"]} 年第 {d["n"]} 題　級距 {g["band"]}%\n寫錯：' + '；'.join(g.get('errors') or ['無'])
+                    + '\n漏掉：' + '；'.join(g.get('missing') or ['無']) + '\n建議：' + '；'.join(g.get('advice') or ['無'])
+                    + '\n爭點：' + '；'.join(f'[{i["got"]}] {i["point"]}' for i in g.get('issues', [])))
+    return {k: v[-last:] for k, v in by.items()}, len(fs)
 
 def summary(model='opus'):
     """把所有存檔的寫錯、漏掉、建議交給模型歸納成常犯的幾類；存成 graded/summary-<題數>.txt"""
-    fs = sorted(x for x in os.listdir(MINE) if x.endswith('.json')) if os.path.isdir(MINE) else []
-    if len(fs) < 5: return f'（累計 {len(fs)} 題，滿 5 題才整理常漏的地方）'
-    rows = []
-    for x in fs:
-        d = json.load(open(f'{MINE}/{x}')); g = d['grade']
-        rows.append(f'■ {d["key"]} {d["roc"]} 年第 {d["n"]} 題　級距 {g["band"]}%\n寫錯：' + '；'.join(g.get('errors') or ['無'])
-                    + '\n漏掉：' + '；'.join(g.get('missing') or ['無']) + '\n建議：' + '；'.join(g.get('advice') or ['無'])
-                    + '\n爭點：' + '；'.join(f'[{i["got"]}] {i["point"]}' for i in g.get('issues', [])))
-    pr = ('下面是同一位考生多題申論作答的批改紀錄。歸納他「反覆出現」的弱點，用繁體中文，最多 5 點，每點一行：'
-          '弱點是什麼（出現在哪幾題）→ 下次怎麼改。只出現一次的不要列。最後一行寫各題級距的走勢。不要其他文字。\n\n' + '\n\n'.join(rows))
+    R_, n = rows()
+    if n < 5: return f'（累計 {n} 題，滿 5 題才整理常漏的地方）'
+    body = '\n\n'.join(f'【科目 {k}】（最近 {len(v)} 題）\n' + '\n\n'.join(v) for k, v in R_.items())
+    pr = ('下面是同一位考生多題申論作答的批改紀錄，依科目分段。歸納他「反覆出現」的弱點，用繁體中文，最多 5 點，每點一行：'
+          '弱點是什麼（哪一科、出現在哪幾題）→ 下次怎麼改。不同科目的弱點分開講，只在兩科以上都出現時才合併；只出現一次的不要列。最後一行寫各科級距的走勢。不要其他文字。\n\n' + body)
     env = dict(os.environ, CLAUDE_CREDIT='off', CLAUDE_CREDIT_TAG='kaohero-essay-grade')
     with tempfile.TemporaryDirectory() as d:
         r = subprocess.run([os.path.expanduser('~/TelegramClaude/claude-shared/tools/claude-credit.sh'), '-p', '--model', MODELS[model], '--tools', '',
@@ -58,8 +82,8 @@ def summary(model='opus'):
                             '--exclude-dynamic-system-prompt-sections'], input=pr, capture_output=True, text=True, env=env, cwd=d, timeout=900)
     try: t = json.loads(r.stdout)['result'].strip()
     except Exception: return f'（常漏的地方沒整理成：rc={r.returncode}）'
-    out = f'常漏的地方（累計 {len(fs)} 題）\n{t}'
-    open(f'{MINE}/summary-{len(fs)}.txt', 'w').write(out + '\n')
+    out = f'常漏的地方（累計 {n} 題）\n{t}'
+    open(f'{MINE}/summary-{n}.txt', 'w').write(out + '\n')
     return out
 
 def due():   # 這次批完後累計題數剛好跨過 5 的倍數
@@ -98,7 +122,9 @@ def grade(key, roc, n, answer, model='opus', law='', code=''):
     return g
 
 def show(g, model):
-    o = [f'級距：{g["band"]}%（{model}，練習參考，不是閱卷委員的分數）', '', '爭點檢核']
+    o = [f'級距：{g["band"]}%（{model}，練習參考，不是閱卷委員的分數）']
+    if g['band'] == '60–69': o.append('⚠ 接近及格線、不一定及格（試批顯示這一級距偏鬆），以下面漏掉的要點為準。')
+    o += ['', '爭點檢核']
     o += [f'・[{i["got"]}] {i["point"]}：{i["why"]}' for i in g['issues']]
     for k, t in (('errors', '寫錯的'), ('missing', '漏掉的'), ('advice', '先改這幾點'), ('ref_errors', '參考架構可能有錯')):
         if g.get(k): o += ['', t] + ['・' + x for x in g[k]]
@@ -113,6 +139,7 @@ def split(parts):
     return s, list(HEAD.finditer(s))
 
 if __name__ == '__main__':
+    _opts()
     if sys.argv[1:2] == ['--summary']: print(summary()); sys.exit()
     if sys.argv[1:2] == ['--paste']:
         fs = [open(f).read().strip('\n') for f in sys.argv[2:] if f != '--list']
@@ -127,7 +154,7 @@ if __name__ == '__main__':
             print(f'■ {m[1]} {m[2]} 年第 {m[3]} 題')
             try:
                 if len(t) < 20: raise Bad('答案太短，沒批')
-                g = grade(m[1], m[2], m[3], t, code=m[4] or ''); save(m[1], m[2], m[3], t, g, 'opus')
+                g = grade(m[1], m[2], m[3], t, code=m[4] or ''); save(m[1], m[2], m[3], t, g, 'opus', m[4] or '')
                 print(show(g, 'opus') + '\n', flush=True)
             except Bad as e: bad += 1; print(f'✗ 這題沒批成：{e}\n', flush=True)
         if bad: print(f'{len(hs)} 題裡有 {bad} 題沒批成')

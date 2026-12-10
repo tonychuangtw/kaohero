@@ -39,7 +39,7 @@ const sk = new Set((skips[pid] || []).map(s => s.n));
 // 全站都寫完時沒有待寫題可試，用這個就不必動題庫。只給 --dry 用，正式批次不要設
 const redo = process.env.EXP_REDO ? new Set(process.env.EXP_REDO.split(',').map(x => parseInt(x, 10))) : null;
 let todo = redo ? p.qs.filter(q => redo.has(q.n))
-  : p.qs.filter(q => !q.exp && !q.void && !q.alt && !sk.has(q.n));
+  : p.qs.filter(q => !q.exp && !q.note && !q.void && !q.alt && !sk.has(q.n));
 if (has('--list')) { console.log(JSON.stringify(todo.map(q => ({ n: q.n, fig: !!q.fig })))); process.exit(0); }
 if (has('--skip-fig')) todo = todo.filter(q => !q.fig);
 if (only) todo = todo.filter(q => only.has(q.n));
