@@ -287,7 +287,10 @@ window.APP_EXAM_PAPERS['loc-115-1-b029'] = {
     "The coffee business has had negative effects on the environment."
    ],
    "psg": "A classic cup of joe. A shot of espresso. Frothy and flooded with pumpkin spice syrup.\nWhatever your preference is, chances are drinking coffee is among your daily rituals. Every day, people drink more than two billion cups worldwide, and experts predict that demand for it could triple by mid-century. Coffee consumption is highest in Europe and North America. In the US, 66 percent of adults drink coffee every day — more than any other beverage, including water — and in the UK, coffee is now officially as popular as tea. However, it’s the Netherlands and Nordic nations, who routinely top the charts for 【most- caffeinated crowd】, with the Dutch, Finns and Swedes consuming 8.3 kg, 7.8 kg, and 7.6 kg coffee per person in 2020. By contrast, Italians drank 4.7 kg or Americans’ 3.5 kg in that same time period.\nWhile coffee is grown in more than 70 countries, nearly 75 percent of the world’s harvest comes from just five top-producing countries: Brazil, Vietnam, Colombia, Indonesia, and Ethiopia, a.k.a. the “bean belt,” where lands are ideal for cultivating coffee. The tropical forests found in the bean belt are some of the most biologically diverse places on the planet.\nHowever, as coffee consumption has risen — by more than 60 percent since the 1990s — farmers in these regions have found themselves under pressure to increase production at the expense of the environment and workers. From deforestation to pesticide use, study after study shows that our thirst for coffee harms the planet and exploits millions of people in some of the poorest parts of the world.",
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)。文章說 1990 年代以來咖啡消費量增加超過 60%，A 與文意不符。但文章也說五大產國（bean belt）占全球收成近 75%，B「五分之三」（60%）同樣與文意不符，A、B 都是 NOT true。\n考試照官方答案 A。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 20,
