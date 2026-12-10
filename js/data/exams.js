@@ -64362,7 +64362,7 @@ window.APP_EXAMS = [
   "subjName": "法院組織法大意",
   "label": "115 年　五等　法院組織法大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
