@@ -138,7 +138,10 @@ window.APP_EXAM_PAPERS['aud-108-2-aud6'] = {
     "所有「失能（disability）」都造成「損傷（impairment）」",
     "特定「損傷（impairment）」造成的功能性結果是「失能（disability）」"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)。題幹寫 2001 年的 ICF，但「損傷—失能—障礙」三分法其實是 1980 年 ICIDH 的架構；ICF 已改成身體功能與構造、活動、參與三個層面，並以 disability 統稱損傷、活動限制與參與侷限。(D) 符合的是 ICIDH 的定義。\n作答選 (D)，但要記得兩套分類的差別。",
+   "ref": [],
+   "checked": "2026-12-11"
   },
   {
    "n": 10,
