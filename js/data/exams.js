@@ -41528,7 +41528,7 @@ window.APP_EXAMS = [
   "subjName": "會計審計法規",
   "label": "111 年　三等　會計審計法規",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -70844,7 +70844,7 @@ window.APP_EXAMS = [
   "subjName": "導遊實務（一）",
   "label": "104 年　導遊人員　導遊實務（一）",
   "n": 80,
-  "exp": 73,
+  "exp": 74,
   "mins": 60
  },
  {
@@ -75324,7 +75324,7 @@ window.APP_EXAMS = [
   "subjName": "記帳相關法規概要",
   "label": "112 年　記帳士　記帳相關法規概要",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -75366,7 +75366,7 @@ window.APP_EXAMS = [
   "subjName": "記帳相關法規概要",
   "label": "111 年　記帳士　記帳相關法規概要",
   "n": 50,
-  "exp": 48,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -75534,7 +75534,7 @@ window.APP_EXAMS = [
   "subjName": "記帳相關法規概要",
   "label": "107 年　記帳士　記帳相關法規概要",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -75646,7 +75646,7 @@ window.APP_EXAMS = [
   "subjName": "稅務相關法規概要",
   "label": "105 年　記帳士　稅務相關法規概要",
   "n": 50,
-  "exp": 44,
+  "exp": 45,
   "mins": 60
  },
  {
@@ -76024,7 +76024,7 @@ window.APP_EXAMS = [
   "subjName": "消防法規概要",
   "label": "112 年　消防設備士　消防法規概要",
   "n": 40,
-  "exp": 36,
+  "exp": 37,
   "mins": 120
  },
  {
@@ -76066,7 +76066,7 @@ window.APP_EXAMS = [
   "subjName": "消防法規",
   "label": "111 年　消防設備師　消防法規",
   "n": 40,
-  "exp": 36,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -76094,7 +76094,7 @@ window.APP_EXAMS = [
   "subjName": "消防法規概要",
   "label": "111 年　消防設備士　消防法規概要",
   "n": 40,
-  "exp": 35,
+  "exp": 36,
   "mins": 120
  },
  {
@@ -76136,7 +76136,7 @@ window.APP_EXAMS = [
   "subjName": "消防法規",
   "label": "110 年　消防設備師　消防法規",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -76164,7 +76164,7 @@ window.APP_EXAMS = [
   "subjName": "消防法規概要",
   "label": "110 年　消防設備士　消防法規概要",
   "n": 40,
-  "exp": 35,
+  "exp": 36,
   "mins": 120
  },
  {
@@ -76234,7 +76234,7 @@ window.APP_EXAMS = [
   "subjName": "消防法規概要",
   "label": "109 年　消防設備士　消防法規概要",
   "n": 40,
-  "exp": 37,
+  "exp": 39,
   "mins": 120
  },
  {
