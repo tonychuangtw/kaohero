@@ -96,7 +96,8 @@ window.APP_EXAM_PAPERS['nsi-115-1-nsia002'] = {
     "obstructed",
     "disregarded"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) facilitated 意為「促成、使…更容易」，開創性的研究促成疾病治療的顯著改善，與 groundbreaking 的正面成果最吻合。\n❌ (A) predicted「預測」只表示事先料到，研究本身沒有帶來改善，與 groundbreaking 強調的實際成果不如 B 貼切。\n❌ (C) obstructed「阻礙」，與開創性研究的正面語意矛盾。\n❌ (D) disregarded「忽視」，研究忽視治療改善，語意不通。\n📚 出處：英文詞彙：facilitate／predict／obstruct／disregard 辨義"
   },
   {
    "n": 7,
@@ -137,7 +138,8 @@ window.APP_EXAM_PAPERS['nsi-115-1-nsia002'] = {
     "break",
     "belittle"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) betoken 意為「表示、顯示出（某種特質）」，沉著的反應顯示出他的自信與經驗，語意最自然。\n❌ (A) betray 雖有「顯露」之意，但通常指不自覺洩漏原本想隱藏的情緒或弱點（如 betray nervousness），用在 great confidence and experience 不自然。\n❌ (C) break「打破」，與 confidence 搭配成「破壞信心」，不合句意。\n❌ (D) belittle「貶低、小看」，沉著反應貶低自信，語意矛盾。\n📚 出處：英文詞彙：betoken／betray／belittle 辨義"
   },
   {
    "n": 10,

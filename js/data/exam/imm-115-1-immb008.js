@@ -26,7 +26,10 @@ window.APP_EXAM_PAPERS['imm-115-1-immb008'] = {
     "structural",
     "digital"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)。新移民使用公共服務最常見的是語言障礙，linguistic 最貼切。但題幹沒有任何提示語言的線索，structural（結構性）、digital（數位）barriers 也都是移民研究常見用語，文法與語意都成立。\n考試照官方答案；遇到沒有線索的單字題選最常見搭配。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 2,
@@ -196,7 +199,10 @@ window.APP_EXAM_PAPERS['imm-115-1-immb008'] = {
     "decline"
    ],
    "a": 1,
-   "psg": "Artificial intelligence and digital surveillance technologies are increasingly central to the global management of mixed migration. From biometric registration in refugee camps to algorithmic risk scoring at border crossings, these systems （11） how states and international organizations define, monitor, and control human mobility. In times of geopolitical turbulence, governments are turning to AI to make populations on the move more legible and （12） , relying on data-driven and technical solutions to （13） so-called migration crises. Yet this growing reliance on digital border governance raises urgent questions about transparency, reliability, and the human rights implications of these largely （14） , high-risk technologies. Moreover, such technologies are deeply embedded within power structures that perpetuate structural inequalities, systemic racism, and social （15） ."
+   "psg": "Artificial intelligence and digital surveillance technologies are increasingly central to the global management of mixed migration. From biometric registration in refugee camps to algorithmic risk scoring at border crossings, these systems （11） how states and international organizations define, monitor, and control human mobility. In times of geopolitical turbulence, governments are turning to AI to make populations on the move more legible and （12） , relying on data-driven and technical solutions to （13） so-called migration crises. Yet this growing reliance on digital border governance raises urgent questions about transparency, reliability, and the human rights implications of these largely （14） , high-risk technologies. Moreover, such technologies are deeply embedded within power structures that perpetuate structural inequalities, systemic racism, and social （15） .",
+   "note": "⚠ 官方公布答案是 (B)。address crises 意為「處理、因應危機」，是最常見的搭配。但 confront crises（正面應對危機）在文意上同樣通順，短文中找不到能排除 C 的線索。\n考試照官方答案；address a problem／crisis 是最常考的固定搭配。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 14,

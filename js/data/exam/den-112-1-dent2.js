@@ -844,7 +844,10 @@ window.APP_EXAM_PAPERS['den-112-1-dent2'] = {
     "Aldolase",
     "Phosphofructokinase"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)。PTS（磷酸轉移酶系統）是以 PEP 為磷酸供體、把糖類磷酸化運入菌體，PEP 本身轉為 pyruvate，並不產生 phosphoglycerate；由 PEP 變回 2-phosphoglycerate 的是 enolase 逆反應。四個選項都無法真正催化題目所述的反應。\n考試照官方答案；記 S. mutans 以 PTS 運糖，PEP 是磷酸供體。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 60,

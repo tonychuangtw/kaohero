@@ -18568,7 +18568,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "115 年第三次　內外科護理學",
   "n": 50,
-  "exp": 45,
+  "exp": 46,
   "mins": 60
  },
  {
@@ -64082,7 +64082,7 @@ window.APP_EXAMS = [
   "subjName": "外國文",
   "label": "115 年　三等　外國文",
   "n": 40,
-  "exp": 38,
+  "exp": 40,
   "mins": 120
  },
  {
