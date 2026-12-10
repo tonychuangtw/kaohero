@@ -57908,7 +57908,7 @@ window.APP_EXAMS = [
   "subjName": "警察勤務概要",
   "label": "112 年　四等考試　警察勤務概要",
   "n": 25,
-  "exp": 23,
+  "exp": 24,
   "mins": 75
  },
  {
