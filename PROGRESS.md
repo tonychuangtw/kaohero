@@ -1,10 +1,18 @@
 STATUS: in-progress
 OBJECTIVE: 12/11 04:22 worker 已收工（記帳士 7 題全部判定官方答案有疑義，改記 exp-skips，全站待寫 0）。上架照常。12/10 Tony 選 B，13:01～13:43 補完站上已上架卷空白題（37 卷 365 題、跳 11，已上架待寫 0）；14:23 Tony 選 A，14:23～17:06 3 條寫完待上架 192 卷 6,917 題、跳 161、失敗 0，全站待寫 0。19:20 Tony 選 A 恢復勘誤：第 65 批（關務 106、107）29 題提醒＋3 題改補詳解已上（14b0aa9b67、efd7ad6f63）；第 66 批記帳士、消防、導遊、會計法 16 題官方答案經核對成立，改補詳解。腳本小修照做。寫作由本線當班的引擎寫。
-NEXT_ACTION: ② 勘誤第 109 批起；③ 待上架卷 law-impact 719 題（node tools/release-next.js --law）；⑤ docs/skip-recheck.md「先看」65 題 12/11 全部複查完（標【12/11】：31 題補詳解、20 則勘誤提醒、其餘維持跳過並寫明原因），接著看「其次」280 題；⑥ 補 115 年 980 題申論參考架構
+NEXT_ACTION: ② 勘誤第 109 批起；③ 待上架卷 law-impact 已清 0（12/11 07:20 完成）；⑤ docs/skip-recheck.md「先看」65 題 12/11 全部複查完（標【12/11】：31 題補詳解、20 則勘誤提醒、其餘維持跳過並寫明原因），接著看「其次」280 題；⑥ 補 115 年 980 題申論參考架構
 VALIDATION: 現在：每天 07:00 上架成功（~/.claude/daily-release.log）、node test/test.js 全過、node test/lint.js 沒有輸出。數字一律照 node tools/exp-stats.js（與 exp-next.js 同判法、含關務）。復工後：exp-stats 合計待寫 0（12/10：230 卷 7,454 題，其中已上架 39 卷 376 題）。
 BLOCKERS: 無（勘誤 12/10 Tony 選 A 恢復）。限時作答擴科等 Tony 用社會學寫一次（12/10 已送直連）。
 PATHS: 詳解 https://tony-plans.pages.dev/kaohero/explanations ；med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update 、申論 https://tony-plans.pages.dev/kaohero/essays 、題庫品質 https://tony-plans.pages.dev/kaohero/data-quality ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus；勘誤工作目錄 ~/.cache/kaohero/work（plan65.md、note64.txt／e64.txt 範例、mk.sh.py、commit.sh）
-UPDATED: 2026-12-11 11:20（台北）
+UPDATED: 2026-12-11 07:25（台北）
+
+## 2026-12-11 修法核對清到 0（law-impact）
+
+- `node tools/release-next.js --law` 由 719 → 0；`tools/law-checked.json` 累計 1,193 題。
+- 最後 59 題（59 組法條，每組 1 題）分三批：勞工環測辦法 5／勞保 66／學校衛生法 6／藥事法 48-2／職安法 2・32・43 等 20 條 21 題（3 題補提示）、野保法 21-1／刑法 286・79-1／道交 21・56・78／選罷法 80・73／保障法 19 等 20 條 20 題（4 題修正）、勞工請假規則 2・7／衛福部組織法 2・5／地方立法機關組織準則 5／菸酒稅法 21 等 19 條 18 題（5 題補提示）。
+- 真正改到詳解內容的：jud-114-1-judb013#25「假釋撤銷後出獄日數不算入刑期」引註由刑法第 79 條之 1 第 5 項改為第 78 條第 4 項，並補第 78 條第 2 項「得撤銷」的區別。
+- 其餘多為條次重排、機關改名或新增項款，不影響考點；判斷依據逐條寫在 law-checked.json 的 why。
+- 做法：`python3 tools/law-review.py --art '<法規> <條>'` 看舊新差異 → dump 題目 → 只改引註或數字已失效的 → set-exp／build-index／test／build-pages → `law-review.py --ok … --fixed --why`。
 
 ## 2026-12-07 題庫修補（ff33272b9、72b0a2938 與之後的 commit）
 
@@ -210,7 +218,7 @@ OBJECTIVE: Tony 2026-09-23「全都做」指定的四件，依序 1→2→3→4�
 　③④ 已完成上線；① 的圖全部補完，剩「補詳解」這條長尾在跑；② 批次進行中。
 　（變現工程仍卡在 Tony 那三件事，見下方「等 Tony 的三件事」；付費牆是關的，功能照常免費。）
 
-NEXT_ACTION: ② 勘誤第 109 批起；③ 待上架卷 law-impact 719 題（node tools/release-next.js --law）；④ 抽 30 則勘誤對條文，錯 2 則以上整批複查；⑤ docs/skip-recheck.md「先看」65 題 12/11 全部複查完（標【12/11】：31 題補詳解、20 則勘誤提醒、其餘維持跳過並寫明原因），接著看「其次」280 題；⑥ 補 115 年 980 題申論參考架構
+NEXT_ACTION: ② 勘誤第 109 批起；③ 待上架卷 law-impact 已清 0（12/11 07:20 完成）；④ 抽 30 則勘誤對條文，錯 2 則以上整批複查；⑤ docs/skip-recheck.md「先看」65 題 12/11 全部複查完（標【12/11】：31 題補詳解、20 則勘誤提醒、其餘維持跳過並寫明原因），接著看「其次」280 題；⑥ 補 115 年 980 題申論參考架構
 　沒在跑就照下面兩行重開（先 systemctl --user reset-failed）：
 　　systemd-run --user --unit essay-ref-pua -p WorkingDirectory=$PWD -E PATH="$PATH" -E HOME="$HOME" -E ESSAY_WARN_OK=fig,math,pua -E ESSAY_SHARD=0/2 -E ESSAY_TAG=pua /usr/bin/bash tools/essay-ref-batch.sh 12 0
 　　同一行換 essay-ref-fig／ESSAY_SHARD=1/2／ESSAY_TAG=fig
