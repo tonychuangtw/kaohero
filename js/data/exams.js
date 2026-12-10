@@ -13446,7 +13446,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "103 年第一次　牙醫學（四）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -13614,7 +13614,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "102 年第一次　牙醫學（四）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {

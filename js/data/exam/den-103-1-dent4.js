@@ -928,7 +928,8 @@ window.APP_EXAM_PAPERS['den-103-1-dent4'] = {
     "Concussion of teeth"
    ],
    "a": 1,
-   "fig": "img/q/103020_302_44_65b.webp"
+   "fig": "img/q/103020_302_44_65b.webp",
+   "exp": "✅ (B) 根尖片上與牙根長軸垂直、貫穿牙根的透射線＝水平（橫向）根折。片中上顎前牙根部可見這條橫向的透射帶，上下兩段斷端仍大致對位，是最典型的 horizontal root fracture 影像。\n❌ (A) 垂直根折的折線與牙根長軸平行，在一般根尖片上多半看不到折線，通常只表現為牙根旁 J 形或暈狀骨吸收，與本片不同。\n❌ (C) Dens evaginatus 是牙冠咬合面多出一個牙釉突起，好發於小臼齒，是牙冠的發育異常，不會在牙根出現橫向透射線。\n❌ (D) 腦震盪型外傷（concussion）牙齒沒有移位也沒有斷裂，影像上完全正常，只有叩診不適，不會有本片的所見。\n📚 出處：Andreasen《Textbook and Color Atlas of Traumatic Injuries to the Teeth》牙根斷裂章；White & Pharoah《Oral Radiology》牙外傷的影像判讀"
   },
   {
    "n": 66,
