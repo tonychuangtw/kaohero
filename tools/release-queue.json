@@ -1903,6 +1903,35 @@
    ]
   },
   {
+   "name": "108 年心理師",
+   "pids": [
+    "psy-108-1-psya001",
+    "psy-108-1-psya002",
+    "psy-108-1-psya003",
+    "psy-108-1-psya004",
+    "psy-108-1-psya005",
+    "psy-108-1-psya006",
+    "psy-108-1-psyb001",
+    "psy-108-1-psyb002",
+    "psy-108-1-psyb003",
+    "psy-108-1-psyb004",
+    "psy-108-1-psyb005",
+    "psy-108-1-psyb006",
+    "psy-108-2-psya001",
+    "psy-108-2-psya002",
+    "psy-108-2-psya003",
+    "psy-108-2-psya004",
+    "psy-108-2-psya005",
+    "psy-108-2-psya006",
+    "psy-108-2-psyb001",
+    "psy-108-2-psyb002",
+    "psy-108-2-psyb003",
+    "psy-108-2-psyb004",
+    "psy-108-2-psyb005",
+    "psy-108-2-psyb006"
+   ]
+  },
+  {
    "name": "107 年消防設備師、消防設備士",
    "pids": [
     "fir-107-1-f001",
@@ -3493,35 +3522,6 @@
   }
  ],
  "preparing": [
-  {
-   "name": "108 年心理師",
-   "pids": [
-    "psy-108-1-psya001",
-    "psy-108-1-psya002",
-    "psy-108-1-psya003",
-    "psy-108-1-psya004",
-    "psy-108-1-psya005",
-    "psy-108-1-psya006",
-    "psy-108-1-psyb001",
-    "psy-108-1-psyb002",
-    "psy-108-1-psyb003",
-    "psy-108-1-psyb004",
-    "psy-108-1-psyb005",
-    "psy-108-1-psyb006",
-    "psy-108-2-psya001",
-    "psy-108-2-psya002",
-    "psy-108-2-psya003",
-    "psy-108-2-psya004",
-    "psy-108-2-psya005",
-    "psy-108-2-psya006",
-    "psy-108-2-psyb001",
-    "psy-108-2-psyb002",
-    "psy-108-2-psyb003",
-    "psy-108-2-psyb004",
-    "psy-108-2-psyb005",
-    "psy-108-2-psyb006"
-   ]
-  },
   {
    "name": "107 年心理師",
    "pids": [
