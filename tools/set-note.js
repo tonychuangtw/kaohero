@@ -29,6 +29,7 @@ const byPid = {};
 patch.forEach(p => (byPid[p.pid] = byPid[p.pid] || []).push(p));
 const errs = [];
 let done = 0, papers = 0;
+const pending = [];
 for (const pid of Object.keys(byPid)) {
   const f = path.join(ROOT, 'js/data/exam', pid + '.js');
   if (!fs.existsSync(f)) { errs.push(pid + '：沒有這一卷'); continue; }
@@ -53,13 +54,16 @@ for (const pid of Object.keys(byPid)) {
     if (!/^20\d\d-\d\d-\d\d$/.test(p.checked || '') || isNaN(Date.parse(p.checked)) || p.checked > today) { errs.push(`${pid} #${p.n}：checked 要填查證日 YYYY-MM-DD，不能是未來`); return; }
     q.note = t; q.ref = p.ref; q.checked = p.checked; done++; touched++;
   });
-  if (WRITE && touched && !errs.length) {
-    const head = fs.readFileSync(f, 'utf8').split('window.APP_EXAM_PAPERS =')[0];
-    fs.writeFileSync(f, head + 'window.APP_EXAM_PAPERS = window.APP_EXAM_PAPERS || {};\n' +
-      `window.APP_EXAM_PAPERS['${pid}'] = ` + JSON.stringify(paper, null, 1) + ';\n', 'utf8');
-    papers++;
-  }
+  if (touched) pending.push([pid, f, paper]);
+}
+// 全部檢查過才寫：有任何一筆問題就整批不寫（2026-12-10 第 85 批：舊版遇錯後只寫了錯誤前的卷，後面的卷靜默漏寫）
+if (WRITE && !errs.length) for (const [pid, f, paper] of pending) {
+  const head = fs.readFileSync(f, 'utf8').split('window.APP_EXAM_PAPERS =')[0];
+  fs.writeFileSync(f, head + 'window.APP_EXAM_PAPERS = window.APP_EXAM_PAPERS || {};\n' +
+    `window.APP_EXAM_PAPERS['${pid}'] = ` + JSON.stringify(paper, null, 1) + ';\n', 'utf8');
+  papers++;
 }
 if (errs.length) errs.slice(0, 20).forEach(e => console.log('  ✗ ' + e));
-console.log(`${WRITE ? '已寫入' : '試跑'}：${done} 題勘誤提醒、${papers} 卷改寫${errs.length ? `、問題 ${errs.length} 筆` : ''}`);
+if (WRITE && errs.length) console.log('有問題，整批都沒寫入；修好再跑');
+console.log(`${WRITE && !errs.length ? '已寫入' : '試跑'}：${done} 題勘誤提醒、${papers} 卷改寫${errs.length ? `、問題 ${errs.length} 筆` : ''}`);
 process.exit(errs.length ? 1 : 0);
