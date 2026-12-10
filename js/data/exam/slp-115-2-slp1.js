@@ -322,7 +322,10 @@ window.APP_EXAM_PAPERS['slp-115-2-slp1'] = {
     "覆蓋於環狀氣管韌帶（cricotracheal ligament）",
     "位於甲狀舌骨側韌帶（lateral thyrohyoid ligament）與甲狀舌骨正中韌帶（median thyrohyoid ligament）之間"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)。官方選 A，相關的解剖標誌是舌會厭正中與外側皺襞。但會厭谿是舌根與會厭之間、介於正中與外側舌會厭皺襞之間的凹陷，不是「覆蓋於」這些韌帶上；覆蓋韌帶的是黏膜，A 的位置關係寫錯。\n考試照官方答案 A。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 23,
