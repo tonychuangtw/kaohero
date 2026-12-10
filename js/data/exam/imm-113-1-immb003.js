@@ -68,7 +68,8 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
     "authorized",
     "evident"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) authorized 是「經許可的、法定授權的」，authorized period of visit or residence 正是入出國及移民法所稱「許可停留、居留期限」；逾期停留的外國人禁止入國期間由 3 年延長為 7 年，說的就是超過這個許可期限的人。\n❌ (A) improved 是「改善過的」，期限不會有「改善」與否的問題，與法律用語不合。\n❌ (B) sensible 是「明智的、合理的」，用來形容人的判斷或做法，不能用來指一段法定期限。\n❌ (D) evident 是「明顯的、顯而易見的」，形容事實清楚可見，放在 period 前面語意不通。\n📚 出處：入出國及移民法第 36 條、第 18 條（逾期停留、居留的強制驅逐與禁止入國期間）；authorized period of stay 為美國移民法規與我國英譯法規的固定用語"
   },
   {
    "n": 5,
