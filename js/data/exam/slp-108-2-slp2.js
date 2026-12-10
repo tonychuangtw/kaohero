@@ -447,7 +447,10 @@ window.APP_EXAM_PAPERS['slp-108-2-slp2'] = {
     "Frenchay Dysarthria Assessment（FDA）",
     "Munich Intelligibility Profile（MVP）"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)。溝通效率比值最早出自 AIDS，官方答案成立；但 AIDS 的分子是「每分鐘可被聽懂的詞數」（語速再乘清晰度），不是單純語速，題幹寫成語速直接相除並不精確，而其電腦化後續版本 Sentence Intelligibility Test 也會算出同一個指標。\n考試照官方答案 A，但要記得分子是可理解詞數／分鐘。",
+   "ref": [],
+   "checked": "2026-12-11"
   },
   {
    "n": 32,
