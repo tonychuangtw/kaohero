@@ -558,7 +558,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "促進蛋白多醣（proteoglycan）之生合成",
     "對發炎關節具有消炎作用"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 錯誤：ketoprofen 屬非選擇性環氧合酶抑制劑，COX-1 與 COX-2 都抑制，腸胃與腎臟副作用較明顯；獸醫常用的選擇性藥物是 carprofen、meloxicam、firocoxib 等。\n❌ (B) 不是本題要選的錯誤敘述：教材提到 ketoprofen 除抑制 COX 外，也被認為可抑制脂氧合酶途徑而減少白三烯 B₄ 生成（活體證據有限）。\n❌ (C) 教材將 ketoprofen 歸為不抑制、甚至有助於維持關節軟骨蛋白多醣合成的 NSAID，因此不視為錯誤敘述。\n❌ (D) ketoprofen 本來就用於犬貓肌肉骨骼發炎與疼痛，對發炎關節具消炎作用，敘述正確。\n📚 出處：獸醫臨床藥理學 NSAID 的分類與 ketoprofen 的作用（獸醫藥理學）。"
   },
   {
    "n": 40,
