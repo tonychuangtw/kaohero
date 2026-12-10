@@ -74932,7 +74932,7 @@ window.APP_EXAMS = [
   "subjName": "民法概要",
   "label": "106 年　不動產經紀人　民法概要",
   "n": 40,
-  "exp": 33,
+  "exp": 39,
   "mins": 120
  },
  {
