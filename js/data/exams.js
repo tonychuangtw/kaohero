@@ -46274,7 +46274,7 @@ window.APP_EXAMS = [
   "subjName": "有機化學概要",
   "label": "106 年　四等　有機化學概要",
   "n": 25,
-  "exp": 17,
+  "exp": 24,
   "mins": 75
  },
  {
