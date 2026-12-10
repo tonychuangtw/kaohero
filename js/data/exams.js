@@ -70718,7 +70718,7 @@ window.APP_EXAMS = [
   "subjName": "領隊實務（一）",
   "label": "105 年　領隊人員　領隊實務（一）",
   "n": 80,
-  "exp": 72,
+  "exp": 78,
   "mins": 60
  },
  {
