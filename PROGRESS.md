@@ -1,8 +1,8 @@
-STATUS: blocked
-OBJECTIVE: 上架照常、寫作暫停。每天 07:00 自動上架 2 組；詳解（exp-worker）與勘誤依 Tony 12/07 20:17、12/08 TG 1910 停寫，等 Tony 說繼續。腳本小修照做。寫作由本線當班的引擎寫。
-NEXT_ACTION: Tony 說繼續後：① bash tools/exp-engine.sh restart --par 3（exp-next.js 已改成已上架卷空白題最先，12/09 #2A）② 勘誤第 65 批，底稿 docs/note-draft-65.md ③ 修法清單逐條核對：12/10 抽查舊核對 20 題錯 2 題，166 筆「仍成立」已整批改回未核（只留 22 筆已改寫）；重新逐題核對時每筆 --why 寫條文要點。站上 446 題「詳解待複核」用 law-review.py --live --art 依法條看，待上架用 release-next.js --law④ 抽 30 則勘誤對條文，錯 2 則以上整批複查 ⑤ docs/skip-recheck.md 345 題 ⑥ 申論：essay-ref-batch.sh 已改讀當班引擎（12/09），補 115 年 980 題參考架構；另有 62 題參考架構引到內容已修的條文（law-watch.py --essay）。
+STATUS: in-progress
+OBJECTIVE: 上架照常。12/10 13:01 Tony 選 B：exp-worker 1 條只補站上已上架 39 卷 376 題空白題（unit EXP_MATCH 限這 39 卷），待上架與勘誤仍暫停。每天 07:00 自動上架 2 組；詳解（exp-worker）與勘誤依 Tony 12/07 20:17、12/08 TG 1910 停寫，等 Tony 說繼續。腳本小修照做。寫作由本線當班的引擎寫。
+NEXT_ACTION: 376 題寫完（exp-stats 已上架待寫 0）→ 回報 Tony 並問要不要開待上架 7,078 題；之後 exp-engine.sh restart 會把 EXP_MATCH 還原成全範圍。Tony 說繼續後：① bash tools/exp-engine.sh restart --par 3（exp-next.js 已改成已上架卷空白題最先，12/09 #2A）② 勘誤第 65 批，底稿 docs/note-draft-65.md ③ 修法清單逐條核對：12/10 抽查舊核對 20 題錯 2 題，166 筆「仍成立」已整批改回未核（只留 22 筆已改寫）；重新逐題核對時每筆 --why 寫條文要點。站上 446 題「詳解待複核」用 law-review.py --live --art 依法條看，待上架用 release-next.js --law④ 抽 30 則勘誤對條文，錯 2 則以上整批複查 ⑤ docs/skip-recheck.md 345 題 ⑥ 申論：essay-ref-batch.sh 已改讀當班引擎（12/09），補 115 年 980 題參考架構；另有 62 題參考架構引到內容已修的條文（law-watch.py --essay）。
 VALIDATION: 現在：每天 07:00 上架成功（~/.claude/daily-release.log）、node test/test.js 全過、node test/lint.js 沒有輸出。數字一律照 node tools/exp-stats.js（與 exp-next.js 同判法、含關務）。復工後：exp-stats 合計待寫 0（12/10：230 卷 7,454 題，其中已上架 39 卷 376 題）。
-BLOCKERS: 等 Tony 說繼續寫詳解與勘誤（自 12/07 TG 1905、12/08 TG 1910 暫停）；12/10 夜檢已把「恢復與否」列進 explanations 待確認（A 恢復 3 條／B 先 1 條只寫已上架 376 題／C 繼續停，建議 B）。限時作答擴科等 Tony 用社會學寫一次（12/10 已送直連）。
+BLOCKERS: 待上架詳解與勘誤仍等 Tony 說繼續（12/10 只放行已上架 376 題）。限時作答擴科等 Tony 用社會學寫一次（12/10 已送直連）。
 PATHS: 詳解 https://tony-plans.pages.dev/kaohero/explanations ；med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update 、申論 https://tony-plans.pages.dev/kaohero/essays 、題庫品質 https://tony-plans.pages.dev/kaohero/data-quality ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus；勘誤工作目錄 ~/.cache/kaohero/work（plan65.md、note64.txt／e64.txt 範例、mk.sh.py、commit.sh）
 UPDATED: 2026-12-10（台北）
 
