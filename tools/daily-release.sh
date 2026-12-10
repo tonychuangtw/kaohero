@@ -66,7 +66,7 @@ release() {
   queued=$(js 'x.queued' "$st")
   if [ "$queued" = 0 ]; then
     if [ ! -f "$CACHE/kaohero-release-empty" ]; then
-      say "📦 每日小更新：待上架區空了，今天沒有新卷可放。要備下一種考試（順序見 https://tony-plans.pages.dev/kaohero/daily-update ）。"
+      say "📦 每日小更新：待上架區空了，今天沒有新卷可放。照 12/08 決定不擴新類科，之後只追新考期（考選部出新考期會另外通知）、補跳過的題。"
       [ $DRY = 1 ] || touch "$CACHE/kaohero-release-empty"
     fi
     log "queue 空"; return 0
@@ -138,12 +138,10 @@ release() {
     node tools/indexnow-ping.mjs / /exam/ /mock/ $paths >> "$LOG" 2>&1 || log "IndexNow 失敗"
     say "🆕 每日小更新：上架 $K 組「$NAME」，共 $n 卷、$nq 題$([ "$blank" -gt 0 ] && echo "，其中 $blank 題沒有詳解")$([ "${law:-0}" -gt 0 ] && echo "，$law 題引的法條修過、還沒查")。新卷網址都打得開。待上架區還有 $rem 組。https://kaohero.com/exam/$note"
   fi
-  # 剩 7 組＝該備下一種考試（PROGRESS.md 平時是 blocked，不每天喚醒；到線才派工叫線起來）
+  # 剩 7 組只提醒（12/08 Tony 決定不擴新類科，只追新考期、補跳過的題；不再派工備下一種考試）
   if [ "$rem" -le 7 ] && [ $((rem + K)) -gt 7 ]; then
-    log "待上架剩 $rem 組，派工喚醒本線備下一種考試"
-    bash "$WAKE" kaohero \
-      --say "系統派工（daily-release）：待上架區剩 $rem 組。請把 PROGRESS.md 改回 in-progress，照 daily-update 頁順序備下一種考試（地政士不收）。" >> "$LOG" 2>&1 \
-      || log "喚醒失敗"
+    log "待上架剩 $rem 組"
+    say "📦 每日小更新：待上架區剩 $rem 組，約 $(( (rem + 1) / 2 )) 天放完。照 12/08 決定不擴新類科；要補收再跟我說。"
   fi
   [ -z "$bad" ]
 }
@@ -156,7 +154,14 @@ if ! flock -w "${RELEASE_LOCKWAIT:-900}" 8; then
 else
   exec 9> "$CACHE/kaohero-release.lock"
   flock -n 9 || { log "上一輪還在跑，略過"; exit 0; }
-  release || RC=1
+  # 拿到鎖後先看題庫與靜態頁有沒有沒提交的改動：有就停下報警，不把別人做到一半的東西一起上架（2026-12-10 夜檢）
+  DIRTY=$(git status --porcelain -- js/data exam mock essay css js/*.js index.html 2>/dev/null | head -5)
+  if [ -n "$DIRTY" ]; then
+    say "🔴 每日小更新：題庫或網頁有沒提交的檔，今天沒放。先提交或退回再手動跑 tools/daily-release.sh：
+$DIRTY"; RC=1
+  else
+    release || RC=1
+  fi
 fi
 exec 8>&-
 

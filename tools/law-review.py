@@ -28,6 +28,8 @@ def main():
     a = sys.argv[1:]
     if a[:1] == ['--ok']:
         why = a[a.index('--why') + 1] if '--why' in a else ''
+        # 12/10 夜檢抽查：舊的 166 筆只有套用句，抽 20 題錯 2 題（法院組織法 90→91 錄音錄影）。以後每筆都要寫條文要點
+        if len(why) < 8: sys.exit('--why 必填：寫這題對到的條文要點（例：「91 條已刪審判長許可錄音，(A) 改寫」），至少 8 個字')
         ks = [x for x in a[1:] if '#' in x]; C = json.load(open(OK)) if os.path.exists(OK) else {}
         for k in ks: C[k] = dict(d=tw(), r='fixed' if '--fixed' in a else 'ok', **({'why': why} if why else {}))
         json.dump(dict(sorted(C.items())), open(OK, 'w'), ensure_ascii=False, indent=0); return print('記了', len(ks), '題，累計', len(C))

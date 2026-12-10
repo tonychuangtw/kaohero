@@ -66,18 +66,30 @@ def nums(t, arts):
             out |= {a for a in arts if key(e[0]) <= key(a) <= key(e[1])} if len(e) == 2 else set(e)
     return out
 
-def effective(note, art, date, arts=()):
-    """施行註記 → (施行日, 備註)。註記沒提到這次修正＝修正日就施行；看不出來回 (0, 原文)"""
-    t = re.sub(r'\s', '', note or ''); items = [x for x in re.split(r'(?:^|(?<=。))\d+\.', t) if x]
+def effective(note, art, date, arts=(), L=None):
+    """施行註記 → (施行日, 備註)。註記沒提到這次修正＝修正日就施行；看不出來回 (0, 原文)
+    12/10 補兩種寫法：「自 X 年 X 月 X 日修正發布後三年施行」（食品良好衛生規範準則）、
+    「自…修正公布之某法第五章施行之日施行」（法庭席位布置規則，去查那部法的施行註記；L 沒給就照舊回 0）"""
+    t = re.sub(r'\s', '', note or '')
+    t = re.sub(rf'自{D8}修正(公布|發布)後', r'自\4後', t)
+    if L is not None:
+        def link(m):
+            o = re.sub(r'\s', '', L.get(m[2], {}).get('eff', '') or '')
+            r = re.search(rf'第{m[3]}章[^。]*?自{D8}施行', o)
+            return f'自{r[1]}年{r[2]}月{r[3]}日施行' if r else m[0]
+        t = re.sub(r'自([^，；。]*?)修正公布之([^，；。]{2,20}?法)第([一二三四五六七八九十]+)章施行之日施行', link, t)
+    items = [x for x in re.split(r'(?:^|(?<=。))\d+\.', t) if x]
     for it in items:
         ds = [m for m in re.finditer(D8 + r'(?=修正|增訂|制定|訂定|刪除)', it) if ymd(*m.groups()) == date]
         if not ds: continue
         b = re.sub(r'依第[\d-]+條(第\d+項)?規定[：:，]?', '', it[ds[0].end():]); early = '；可自願提前適用' if '自願' in b else ''
-        rest, mine, pos = None, None, 0
+        rest, mine, pos, lastns = None, None, 0, None
         for m in re.finditer(rf'自{D8}起?施行|施行期間，?自{D8}起|自(?:公布|發布)(?:日|生效日)?後?([一二三四五六七八九十]+)(個月|年)後?施行|自(?:公布|發布)(?:生效)?日(?:起?施行|起)|(?:施行日期，?)?由[^，；。]{{2,12}}定之', b):
             g = m.groups(); sc = b[pos:m.start()]; pos = m.end()
             d = ymd(*g[:3]) if g[0] else ymd(*g[3:6]) if g[3] else later(date, cn(g[6]), g[7]) if g[6] else date if m[0].startswith('自') else 0
             ns = nums(sc, arts)
+            if not ns and lastns and not re.search(r'其餘|餘條文', sc): ns = lastns     # 「；前者以外之…」接著講同一批條文（食品良好衛生規範準則）
+            lastns = ns
             if art in ns and not (re.search(r'其餘|餘條文', sc) and mine is not None):
                 part = re.search(rf'第{re.escape(art)}條(第[^條]{{0,12}}[項款目]|附表|.{{0,4}}部分)', sc)
                 mine = (d, '只有部分項款' if part else '') if mine is None or d > mine[0] > 0 or not d else mine
@@ -92,7 +104,7 @@ def state(I, L, wrote, today=None):
     for x in I:
         if x.get('done') or x['what'] == 'renamed': continue
         l = L.get(x['law'], dict(eff='', arts={})); was = x.get('state')
-        es = [effective(l.get('eff'), k, x['date'], l['arts']) for k in ([x['art']] if x['art'] else x.get('arts') or [''])]
+        es = [effective(l.get('eff'), k, x['date'], l['arts'], L) for k in ([x['art']] if x['art'] else x.get('arts') or [''])]
         on = [d for d, _ in es if d and d <= today]; off = [d for d, _ in es if d > today]
         x['eff'] = max(on) if on else min(off) if off else 0; x['why'] = next((w for _, w in es if w), '')
         x['state'] = 'on' if on else 'off' if off else 'ask'

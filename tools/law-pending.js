@@ -16,5 +16,6 @@ function load(root = ROOT) {
 const isVoid = x => x.state === 'void' || VOID.has(x.law + ' ' + x.art);
 // states：要看的 state（未寫 state 當 on）
 function active(I, states) { return I.filter(x => !x.done && !isVoid(x) && x.what !== 'renamed' && states.includes(x.state || 'on')); }
-function checked(C, key, x) { const c = C[key]; return !!c && day(c.d) >= need(x); }
+// KH_LAW_RECHECK=1：已核對的也當沒核過（抽查已核對的題用：KH_LAW_RECHECK=1 python3 tools/law-review.py <pid…>）
+function checked(C, key, x) { if (process.env.KH_LAW_RECHECK) return false; const c = C[key]; return !!c && day(c.d) >= need(x); }
 module.exports = { load, active, checked, isVoid, need, day, VOID };
