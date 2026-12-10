@@ -153,7 +153,10 @@ window.APP_EXAM_PAPERS['vet-115-2-vet2'] = {
     "具有 5-HT1A 血清素受體部分致效劑作用",
     "具有 D2 多巴胺受體部分致效劑作用"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)。buspirone 不作用於 GABA 受體，B 錯。但 D 也不正確：受體功能研究顯示 buspirone 在 D2 受體是拮抗作用，沒有測到致效活性，它公認的部分致效標的是 5-HT1A（C）。\n考試照官方答案 B。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 11,
@@ -838,7 +841,10 @@ window.APP_EXAM_PAPERS['vet-115-2-vet2'] = {
     "chloramphenicol 因不良反應而禁用於產食動物",
     "florfenicol 以可逆方式結合至細菌核糖體的 50S 次單位體"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)。官方認為 D 錯。但 florfenicol 與 chloramphenicol 同樣以可逆方式結合細菌核糖體 50S 次單位、抑制蛋白質合成，D 符合已知機轉；A、B、C 也都正確，這題找不到錯誤選項。\n考試照官方答案；理解上 florfenicol 機轉與 chloramphenicol 相同，只是不引起再生不良性貧血。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 60,

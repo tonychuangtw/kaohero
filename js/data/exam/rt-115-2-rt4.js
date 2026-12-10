@@ -396,7 +396,10 @@ window.APP_EXAM_PAPERS['rt-115-2-rt4'] = {
     "經肺壓（transpulmonary pressure）增加",
     "經呼吸系統壓（transrespiratory pressure）增加"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)。自然吸氣時氣道開口與體表都在大氣壓，經呼吸系統壓不變，D 錯。但 B 也錯：經胸廓壓＝肺泡壓－體表壓，吸氣時肺泡壓低於大氣壓，經胸廓壓變成負值，不是「增加」。\n考試照官方答案 D。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 28,

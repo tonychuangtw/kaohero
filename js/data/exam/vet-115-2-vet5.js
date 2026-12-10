@@ -40,7 +40,10 @@ window.APP_EXAM_PAPERS['vet-115-2-vet5'] = {
     "vesicular stomatitis",
     "vesicular exanthema of swine"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)。水疱性口炎是人畜共通病，C 正確。但 B 豬水疱病也有實驗室人員意外感染的紀錄（加拿大食品檢驗局列為可感染人），題幹只問「會感染人」，B、C 都成立。\n考試照官方答案 C；記自然傳播給人的是水疱性口炎。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 3,
