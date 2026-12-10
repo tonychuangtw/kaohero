@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "僅①②④⑤",
     "①②③④⑤"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 完整的自殺風險評估須同時看危險因子與保護因子：無望感、過去自殺史、衝動控制能力、目前壓力源，以及支持系統、活下去的理由等保護因子，五項都要包含。\n❌ (A) 漏掉衝動控制能力與保護因子；衝動性高者可能在短時間內由意念轉為行動。\n❌ (B) 漏掉保護因子；只評估危險面會高估或無法規劃安全計畫可運用的資源。\n❌ (C) 漏掉衝動控制能力，這是判斷意念是否會迅速付諸行動的重要指標。\n📚 出處：Rudd, Joiner & Rajab《Treating Suicidal Behavior》第5章〈自殺風險評估：危險因子與保護因子〉"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "僅①③④⑤",
     "①②③④⑤⑥"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 生活壓力事件、問題解決能力低、憂鬱、無望感、活下來的理由少、衝動性，六項都經實證研究證實可預測自殺意念或行為，其中無望感比憂鬱本身更能預測自殺。\n❌ (A) 漏掉憂鬱與無望感，這兩者是最經典的自殺預測因子。\n❌ (B) 漏掉生活壓力事件、活下來的理由與衝動性；壓力事件常是急性促發因素。\n❌ (C) 漏掉低問題解決能力與衝動性，兩者都是認知行為模式中自殺的重要脆弱因素。\n📚 出處：Rudd, Joiner & Rajab《Treating Suicidal Behavior》第2章〈自殺行為的認知行為模式：危險因子〉"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "獎勵",
     "處罰"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 創傷個案使用物質後能暫時減輕焦慮、侵入性記憶與過度警覺等不適；「移除厭惡刺激」使用物質的行為增加，屬負向增強，即自我藥療假說。\n❌ (A) 正向增強是給予愉快刺激而增加行為，PTSD 個案用物質主要是為了消除痛苦，不是追求快感。\n❌ (C) 獎勵是較籠統的日常用語，未指出關鍵在於移除厭惡狀態。\n❌ (D) 處罰會使行為減少，與物質使用增加的現象方向相反。\n📚 出處：Barlow & Durand《Abnormal Psychology》第5章〈Trauma- and Stressor-Related Disorders〉與第11章〈Substance-Related Disorders〉負向增強／自我藥療"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "RNR 模式療法",
     "再犯預防療法（relapse prevention）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Marlatt 與 Gordon 針對成癮治療後高復發率發展再犯（復發）預防療法：辨識高危險情境、學習因應技巧，並處理「破戒效應」，避免一次失足演變為全面復發。\n❌ (A) 多系統療法由 Henggeler 發展，針對青少年犯罪，從家庭、學校、社區多系統介入。\n❌ (B) 功能家庭療法由 Alexander 等人發展，處理青少年行為問題的家庭互動模式。\n❌ (C) RNR（風險—需求—回應性）模式由 Andrews 與 Bonta 提出，是矯正處遇的評估分派原則。\n📚 出處：Marlatt & Gordon《Relapse Prevention》第1章〈Relapse Prevention: Theoretical Rationale and Overview of the Model〉"
   },
   {
    "n": 5,
@@ -78,7 +82,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "減少患者停留在症狀不穩定期的時間長度，可減低雙相情緒障礙症患者的自殺風險",
     "雙相情緒障礙症中第一型患者較第二型患者有較高的自殺風險"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) DSM-5 指出第二型雙相情緒障礙症約三分之一有自殺企圖史，自殺企圖率與第一型相近，甚至致命性更高，並非第一型風險較高。\n❌ (A) DSM-5 指出雙相情緒障礙症終身自殺風險至少為一般人口的 15 倍。\n❌ (B) 混合特徵或狀態快速轉換時，激躁與絕望並存，是自殺高風險時期。\n❌ (C) 自殺多發生在情緒不穩定期，縮短症狀不穩定的時間可降低自殺風險。\n📚 出處：DSM-5〈雙相情緒及相關障礙症〉第一型、第二型雙相情緒障礙症之「自殺風險」"
   },
   {
    "n": 6,
@@ -91,7 +96,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "僅①②④",
     "①②③④"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 個案不做作業時，應先了解其背後的信念（如「做了也沒用」），說明作業與治療目標的關聯，並一起評估做與不做的利弊，以合作方式提升動機。\n❌ (B) 含④；直接取消作業會失去練習與驗證想法的機會，也沒有處理阻礙背後的認知。\n❌ (C) 含④且漏掉③；利弊分析是處理動機不足的重要技術。\n❌ (D) 含④；正確做法是調整作業難度或內容，而不是取消。\n📚 出處：Judith Beck《Cognitive Behavior Therapy: Basics and Beyond》〈Action Plans（Homework）〉：克服作業執行困難"
   },
   {
    "n": 7,
@@ -104,7 +110,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "工具性自殺行為個案不會真的自殺，只想要獲取同情",
     "自殺企圖者所採取的自殺行為，其致命性較低"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 工具性自殺行為的主要目的不是結束生命，而是藉行為達成其他目的（如影響他人、逃避處境），因此自殺意圖較低。\n❌ (B) 自殺企圖是帶有某種程度死亡意圖的行為，意圖高於工具性自殺行為。\n❌ (C) 意圖較低不代表不會死亡；方法誤判仍可能致死，且日後可能轉為真正的自殺企圖，不應輕視為只想博取同情。\n❌ (D) 自殺企圖的致命性高低不一，不能一概說較低；因死亡意圖較強，致命性反而常較高。\n📚 出處：Rudd, Joiner & Rajab《Treating Suicidal Behavior》第1章〈自殺相關行為的定義：工具性行為與自殺企圖〉"
   },
   {
    "n": 8,
@@ -117,7 +124,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "僅①③④",
     "①②③④"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 認知行為取向指出自殺者常見的技巧缺乏包括問題解決、人際（含自我肯定）與情緒調節（含痛苦耐受），治療的技巧訓練階段即針對這三方面。\n❌ (A) 含②且漏掉③；時間管理不是自殺研究所指出的核心技巧缺乏。\n❌ (B) 漏掉人際技巧；人際衝突與孤立是自殺危機常見的促發因素。\n❌ (D) 含②；時間掌控能力並非自殺者典型的技巧缺乏。\n📚 出處：Rudd, Joiner & Rajab《Treating Suicidal Behavior》第9章〈技巧建立：問題解決、情緒調節與人際技巧〉"
   },
   {
    "n": 9,
@@ -130,7 +138,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "改善功能，提升問題解決、情緒調控及自我監控",
     "改善自我形象與脆弱性格因素，促進性格成長"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 24 小時監控屬危機處置或住院的安全措施，不是三階段門診心理治療的目標；三階段為症狀管理、技巧建立、人格發展。\n❌ (B) 第一階段症狀管理：降低症狀與自殺風險、灌注希望。\n❌ (C) 第二階段技巧建立：提升問題解決、情緒調控與自我監控。\n❌ (D) 第三階段人格發展：處理脆弱的性格因素、改善自我形象。\n📚 出處：Rudd, Joiner & Rajab《Treating Suicidal Behavior》第4章〈治療的三階段：症狀管理、技巧建立、人格發展〉"
   },
   {
    "n": 10,
@@ -143,7 +152,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "喜歡追求時尚與潮流的人",
     "通常是受苦於某些精神疾病的人"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 研究顯示受名人自殺報導影響而仿效者，多數原本就有憂鬱等精神疾病或自殺危險因子，報導是促發因素而非唯一原因。\n❌ (A) 仿效者多處於痛苦與無望中，並非以吸引注意為主要特徵。\n❌ (B) 仿效自殺常造成死亡，不能說沒有強烈自殺意圖。\n❌ (C) 仿效與追求時尚的性格無關，而是與認同對象及本身的脆弱性有關。\n📚 出處：Barlow & Durand《Abnormal Psychology》第7章〈Mood Disorders and Suicide〉自殺的模仿效應（Werther effect）"
   },
   {
    "n": 11,
@@ -156,7 +166,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "輕度程度",
     "無自殺危機"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 李先生有明確自殺意念、已購買木炭準備實行（具體計畫與工具，昨晚幾乎執行），並有強烈罪惡感、無價值感與「承受不住」的無望感，屬嚴重程度。\n❌ (B) 中度通常指有意念與部分計畫但未準備工具或採取行動；本案已有準備行為。\n❌ (C) 輕度指偶有意念、無具體計畫與準備，與本案不符。\n❌ (D) 個案明說想自殺且已準備工具，顯然有自殺危機。\n📚 出處：Rudd, Joiner & Rajab《Treating Suicidal Behavior》第5章〈自殺風險評估：風險程度分級〉"
   },
   {
    "n": 12,
@@ -169,7 +180,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "性別為女性",
     "認知彈性較高"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 認知彈性高的人能以多種角度看待困境、產生替代方案，較不會陷入「只能一死」的狹隘思考，是公認的保護因子。\n❌ (A) 社經地位高不必然保護；失業或地位驟降反而是危險因子，社經地位本身並非穩定的保護因子。\n❌ (B) 家庭人數多寡不是保護因子，重點在支持關係的品質。\n❌ (C) 女性自殺死亡率較低，但企圖率較高；性別屬人口學特徵，不是可運用的保護因子。\n📚 出處：Rudd, Joiner & Rajab《Treating Suicidal Behavior》第5章〈自殺風險評估：保護因子〉"
   },
   {
    "n": 13,
@@ -182,7 +194,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "提供加害人之肢體暴力危險程度",
     "提供加害人親密暴力分級分類裁定之參考"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) TIPVDA 評估加害人再度施以嚴重或致命暴力的危險性；在法庭判斷上，其結果作為法官裁定加害人處遇計畫、分級分類處遇的參考。\n❌ (A) 評估被害人遭受暴力的危險程度主要用於社政與安全網的個案管理，並非法庭判斷的主要需要。\n❌ (B) 量表題目聚焦於嚴重肢體暴力與致命危險，不是評估心理暴力程度。\n❌ (C) 只說明肢體暴力危險程度，未指出在法庭上的用途是作為處遇裁定的依據。\n📚 出處：衛生福利部〈臺灣親密關係暴力危險評估表（TIPVDA）使用手冊〉；家庭暴力防治法〈加害人處遇計畫〉"
   },
   {
    "n": 14,
@@ -195,7 +208,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "終身持續型的犯罪者與一般人相同，也是嘗試以某種方式來掌控一個具有敵意和威脅的社會環境",
     "有暴力傾向的孩童在還沒有遭遇暴力或攻擊的事情時，就認為自己看到攻擊與暴力存在"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 「宣洩釋放攻擊能量、能量會累積」是精神分析與習性學的水壓（能量）模式，不是敵意歸因模式；後者強調對社會訊息的認知解讀偏誤。\n❌ (A) 這正是敵意歸因偏誤：將意圖不明的中性事件解讀為對自己有敵意。\n❌ (C) 終身持續型犯罪者也是以其認知方式因應被知覺為敵意、威脅的環境。\n❌ (D) 有攻擊傾向的孩童在線索不明時也傾向「看到」攻擊意圖，符合敵意歸因的研究發現。\n📚 出處：Bartol & Bartol《Criminal Behavior: A Psychological Approach》〈Development of Delinquency〉敵意歸因模式（Dodge）"
   },
   {
    "n": 15,
@@ -208,7 +222,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "曾是暴力犯罪的目擊者（eyewitness）",
     "往來之同儕（peer association）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 研究一致發現，與偏差、犯罪同儕往來是少年違犯最強的單一預測因子，透過模仿、增強與團體規範影響行為。\n❌ (A) 單親家庭結構本身預測力有限，家庭影響主要來自管教與監督品質。\n❌ (B) 社會階級與少年犯罪的關聯在研究中相當微弱。\n❌ (C) 目睹暴力是危險因子之一，但預測力不及偏差同儕。\n📚 出處：Bartol & Bartol《Criminal Behavior: A Psychological Approach》〈Juvenile Delinquency〉偏差同儕的影響"
   },
   {
    "n": 16,
@@ -221,7 +236,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "Behavioral Activation Therapy",
     "Dialectical Behavior Therapy"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 辯證行為治療（DBT）由 Marsha Linehan 為慢性自殺、邊緣型人格障礙症個案發展，結合認知行為技巧與正念、接納。\n❌ (A) 心理動力治療源自 Freud 的精神分析傳統。\n❌ (B) 客體關係心理治療由 Kernberg 等人發展（如移情焦點治療）。\n❌ (C) 行為活化治療源自 Lewinsohn，後由 Jacobson、Martell 等人發展為憂鬱症療法。\n📚 出處：Linehan《Cognitive-Behavioral Treatment of Borderline Personality Disorder》第1章〈Borderline Personality Disorder: Concepts and Controversies〉"
   },
   {
    "n": 17,
@@ -234,7 +250,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "被領養前臨時安置的時間愈長",
     "被領養前臨時安置的地點愈多"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Crowe 研究罪犯母親所生、被領養的孩子，發現被領養前在臨時安置機構待得愈久，成年後出現反社會行為的風險愈高，顯示遺傳與早期環境交互作用。\n❌ (A) 愈早被領養，早期剝奪經驗愈少，反社會風險較低，方向相反。\n❌ (B) 養父母年齡不是該研究發現的相關變項。\n❌ (D) 該研究強調的是臨時安置的時間長短，而非安置地點數目。\n📚 出處：Barlow & Durand《Abnormal Psychology》第12章〈Personality Disorders〉反社會型人格障礙症之遺傳影響（Crowe 領養研究）"
   },
   {
    "n": 18,
@@ -247,7 +264,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "外在情境之攻擊性刺激",
     "當事人的衝動性格"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Berkowitz 修正的挫折攻擊假說屬認知新聯結論，強調情境與認知歷程，未將當事人的衝動性格列為核心變項。\n❌ (A) 挫折引發的負面情緒愈強，愈容易激發攻擊傾向，是其核心變項。\n❌ (B) 若知覺對方是故意造成挫折，攻擊反應較強，屬認知評估變項。\n❌ (C) 外在攻擊線索（如武器效應）會提高挫折後出現攻擊的可能。\n📚 出處：Bartol & Bartol《Criminal Behavior: A Psychological Approach》〈Human Aggression and Violence〉Berkowitz 挫折攻擊假說修正版"
   },
   {
    "n": 19,
@@ -260,7 +278,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "家庭成員",
     "弱勢者"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 臺灣與美國統計皆顯示，性侵害多數發生在熟識者之間（朋友、同學、同事、網友、約會對象等），比例最高。\n❌ (B) 陌生人性侵所占比例遠低於熟識者，與一般刻板印象相反。\n❌ (C) 家庭成員（含亂倫）占一定比例，但仍低於熟識者。\n❌ (D) 「弱勢者」不是以關係劃分的類別，且無法與其他關係類別相比。\n📚 出處：Bartol & Bartol《Criminal Behavior: A Psychological Approach》〈Sexual Assault〉；衛生福利部〈性侵害事件通報案件統計〉兩造關係"
   },
   {
    "n": 20,
@@ -273,7 +292,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "思覺失調症者的被害妄想會是暴力行為的原因",
     "人可能因為挫折而衍生暴力行為"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 錯在方向相反：受虐兒童長大後的暴力行為比一般人多，即「暴力循環」現象，透過模仿與情緒調節受損而延續。\n❌ (B) 物質濫用會降低抑制、影響判斷，是暴力行為的危險因子。\n❌ (C) 思覺失調症者若有被害妄想，可能為了「自衛」而攻擊他人。\n❌ (D) 依挫折攻擊假說，挫折會引發攻擊傾向。\n📚 出處：Bartol & Bartol《Criminal Behavior: A Psychological Approach》〈Human Aggression and Violence〉暴力循環"
   },
   {
    "n": 21,
@@ -286,7 +306,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "鎮靜、安眠或抗焦慮藥",
     "興奮劑"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) DSM-5 將安非他命類物質與古柯鹼合併為「興奮劑相關障礙症」，兩者都會增加多巴胺等單胺活性，造成警覺、欣快。\n❌ (A) 迷幻藥（如 LSD）主要改變知覺，屬獨立類別。\n❌ (B) 吸入劑指揮發性溶劑等，屬獨立類別。\n❌ (C) 鎮靜、安眠或抗焦慮藥作用是抑制中樞神經，與興奮劑相反。\n📚 出處：DSM-5〈物質相關及成癮障礙症〉興奮劑相關障礙症"
   },
   {
    "n": 22,
@@ -299,7 +320,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "大麻",
     "愷他命"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 安非他命會抑制食慾、提高代謝與活動量，曾被當作減肥藥，因此常被不肖業者違法添加於減肥產品中。\n❌ (B) 海洛因是鴉片類，會造成嗜睡與便祕，無減重效果。\n❌ (C) 大麻反而會增加食慾。\n❌ (D) 愷他命是解離性麻醉劑，不具抑制食慾的用途。\n📚 出處：Barlow & Durand《Abnormal Psychology》第11章〈Substance-Related Disorders〉Stimulants：Amphetamine Use Disorder"
   },
   {
    "n": 23,
@@ -312,7 +334,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "反社會人格障礙",
     "智力程度低下"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Hare 的 PCL-R 研究指出心理病態的核心是人際與情感因素：油嘴滑舌、自大、說謊操弄、缺乏罪惡感與同理心、情感淺薄。\n❌ (A) 犯罪生涯屬反社會行為面向，並非所有心理病態者都有長期犯罪紀錄。\n❌ (C) 反社會人格障礙症以行為為主要準則，與心理病態重疊但不相等。\n❌ (D) 心理病態者智力多在一般範圍，智力低下不是其特性。\n📚 出處：Hare〈Psychopathy Checklist-Revised（PCL-R）〉因素一：人際／情感；Barlow & Durand《Abnormal Psychology》第12章〈Personality Disorders〉心理病態"
   },
   {
    "n": 24,
@@ -325,7 +348,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "動機是治療物質使用障礙症很重要的基本要素，因此對於沒有治療意願的患者沒有介入的機會及必要",
     "對很多物質成癮患者而言，治療的第一步是透過藥物或情緒支持協助度過戒斷症狀"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 錯在「沒有介入的機會及必要」：動機可以被引發與增強，例如動機式晤談就是針對矛盾、缺乏意願的個案設計。\n❌ (A) 嚴重酒精依賴者難以控制飲酒量，完全戒酒是較適當的目標。\n❌ (B) 美沙冬是鴉片類致效劑，用以取代海洛因、減少戒斷與違法使用，即替代（維持）治療。\n❌ (D) 許多物質成癮治療先以藥物與支持協助度過戒斷期，即解毒階段。\n📚 出處：Barlow & Durand《Abnormal Psychology》第11章〈Substance-Related Disorders〉Treatment：動機式晤談與替代治療"
   },
   {
    "n": 25,
@@ -338,7 +362,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "就青少年而言，同儕和父母都是影響物質使用的重要環境因素",
     "民眾對物質使用的觀念是影響物質使用的社會因素"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 錯在把「易感性模式」說成使用後改變：易感性模式強調個體原本的多巴胺系統差異（如受體較少、對酬賞反應不同）使其較易成癮，是使用前就存在的脆弱性。\n❌ (B) 物質濫用是遺傳、心理、環境多因素造成，不同物質的影響程度也不同。\n❌ (C) 同儕使用與父母的監督、態度和示範，都是青少年物質使用的重要影響因素。\n❌ (D) 社會對物質使用的態度與規範會影響個人的使用行為。\n📚 出處：Barlow & Durand《Abnormal Psychology》第11章〈Substance-Related Disorders〉Causes：Biological Dimensions"
   },
   {
    "n": 26,
@@ -351,7 +376,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "於「毒品危害防制條例」的規範中，是屬於第一級毒品",
     "可歸類鴉片製劑（opioids）的一種"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 錯在比例誇大：海洛因使用者的死亡率確實高於一般人，但並非超過一半的上癮者會因意外、自殺或犯罪死亡。\n❌ (A) 海洛因會帶來欣快感、嗜睡，以及焦慮恐懼暫時消失等心理反應。\n❌ (C) 依毒品危害防制條例第2條，海洛因列為第一級毒品。\n❌ (D) 海洛因由嗎啡合成，屬鴉片類物質。\n📚 出處：Barlow & Durand《Abnormal Psychology》第11章〈Substance-Related Disorders〉Opioid Use Disorder；毒品危害防制條例第2條"
   },
   {
    "n": 27,
@@ -364,7 +390,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "有些人在喝酒之後所出現的攻擊行為起因於他預期酒精會讓人變得更具有攻擊性",
     "情境因素對於酒後的攻擊行為具有關鍵的影響力"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 錯在把酒精當成暴力的直接原因：酒精是降低抑制、窄化注意的催化因素，是否出現攻擊還取決於個人預期、挑釁與情境，多數人喝酒後並不會施暴。\n❌ (B) 實驗研究（如 Taylor 等）發現低劑量酒精使攻擊略降，高劑量則明顯提高攻擊反應。\n❌ (C) 酒精預期效應：相信酒精會讓人更具攻擊性的人，飲酒後（甚至喝安慰劑飲料）攻擊性也會升高。\n❌ (D) 是否遭挑釁、旁人是否鼓動等情境線索，對酒後是否出現攻擊有關鍵影響。\n📚 出處：Bartol & Bartol《Criminal Behavior: A Psychological Approach》〈Substance Abuse and Crime〉酒精與攻擊行為"
   },
   {
    "n": 28,
@@ -377,7 +404,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "suboxone",
     "naltrexone"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) naltrexone 是鴉片受體拮抗劑，阻斷鴉片類物質與受體結合，使用毒品後得不到欣快感，用於預防復發。\n❌ (A) methadone（美沙冬）是長效鴉片受體完全致效劑，用於替代治療。\n❌ (B) buprenorphine 是鴉片受體部分致效劑，同樣用於替代治療。\n❌ (C) suboxone 是 buprenorphine 加 naloxone 的複方，主要作用來自部分致效劑，naloxone 只為防止注射濫用。\n📚 出處：Barlow & Durand《Abnormal Psychology》第11章〈Substance-Related Disorders〉Biological Treatments：Agonist、Antagonist Substitution"
   },
   {
    "n": 29,
@@ -390,7 +418,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "雙重歷程理論（Dual process theory）",
     "二因子理論（Two-factor theory）"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Robinson 與 Berridge 提出誘發—敏感化理論：反覆使用使多巴胺系統對藥物線索敏感化，「想要」愈來愈強，「喜歡」卻不一定增加，兩者分離說明成癮者為何持續渴求。\n❌ (B) 預防再犯是 Marlatt 與 Gordon 的認知行為治療模式，不是神經生物理論。\n❌ (C) 雙重歷程理論強調自動化衝動與控制性歷程的抗衡，並非區分想要與喜歡。\n❌ (D) 二因子理論（如 Mowrer）以古典與操作制約解釋焦慮迴避，與此無關。\n📚 出處：Robinson & Berridge〈The neural basis of drug craving: An incentive-sensitization theory of addiction〉（1993）"
   },
   {
    "n": 30,
@@ -403,7 +432,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "暴露治療法（exposure therapy）",
     "自我肯定訓練（assertiveness training）"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 後果管理以兌換券等具體獎勵增強驗尿陰性等戒除行為，對古柯鹼、安非他命、鴉片類等物質使用障礙症有大量實證支持。\n❌ (A) 人際關係治療主要實證於憂鬱症與飲食障礙症，用於物質使用障礙症效果不佳。\n❌ (C) 暴露治療是焦慮症、PTSD 的實證療法，並非物質使用障礙症的主要療法。\n❌ (D) 自我肯定訓練可作為技巧訓練的一部分，但單獨使用缺乏療效證據。\n📚 出處：Barlow & Durand《Abnormal Psychology》第11章〈Substance-Related Disorders〉Psychosocial Treatments：Contingency Management"
   },
   {
    "n": 31,
@@ -430,7 +460,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "家人陪伴",
     "至少每日一次的密集會談"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 評估為高度自殺風險、個案無法保證安全時，應立即安排住院，以提供密集監護與即時處置。\n❌ (A) 一般門診治療的監護強度不足，適用於低至中度風險。\n❌ (C) 家人陪伴可作為支持，但無法取代專業的密集監護。\n❌ (D) 每日會談仍有大段無人監護的時間，不足以處理高度風險。\n📚 出處：Barlow & Durand《Abnormal Psychology》第7章〈Mood Disorders and Suicide〉Suicide：Treatment"
   },
   {
    "n": 33,
@@ -443,7 +474,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "長期疑心周遭的重要他人背叛或欺騙自己",
     "具有頻繁的衝動和自傷行為"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) DSM-5 邊緣型人格障礙症的特徵包括人際、自我形象與情感不穩定，以及明顯衝動，準則含反覆自殺、自傷行為。\n❌ (A) 不是注意力焦點就不自在，是做作型（戲劇型）人格障礙症的特徵。\n❌ (B) 需他人承擔生活責任、過度依賴，是依賴型人格障礙症的特徵。\n❌ (C) 長期無理由懷疑他人背叛或欺騙，是妄想型人格障礙症的特徵。\n📚 出處：DSM-5〈人格障礙症〉邊緣型人格障礙症診斷準則"
   },
   {
    "n": 34,
@@ -456,7 +488,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "Cluster C：odd or eccentric",
     "Cluster D：psychopathy"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) B 群人格障礙症（反社會、邊緣、做作、自戀型）的共同特徵是戲劇化、情緒化、反覆無常。\n❌ (A) A 群的特徵是古怪、怪異（odd or eccentric），解離、失自我感屬解離症。\n❌ (C) C 群的特徵是焦慮、害怕；古怪怪異是 A 群。\n❌ (D) DSM-5 只有 A、B、C 三群，沒有 D 群；心理病態也不是 DSM-5 的正式診斷。\n📚 出處：DSM-5〈人格障礙症〉人格障礙症的分群"
   },
   {
    "n": 35,
@@ -469,7 +502,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "narcissistic personality disorder",
     "obsessive-compulsive personality disorder"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 自戀型人格障礙症屬於 B 群（戲劇化、情緒化），不屬於 C 群。\n❌ (A) 畏避型人格障礙症屬 C 群，以社交抑制、害怕被批評為特徵。\n❌ (B) 依賴型人格障礙症屬 C 群，以過度需要被照顧、怕分離為特徵。\n❌ (D) 強迫型人格障礙症屬 C 群，以專注秩序、完美與控制為特徵。\n📚 出處：DSM-5〈人格障礙症〉C 群人格障礙症"
   },
   {
    "n": 36,
@@ -482,7 +516,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "心理病態個案對各種情緒的辨識都有困難",
     "心理病態個案在被處罰時，會有比正常人強的焦慮與生理反應"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Raine 等人的腦造影研究發現，反社會、心理病態者的前額葉灰質體積較一般人少約一成，與衝動控制、道德判斷缺損有關。\n❌ (A) Newman 等研究發現，強迫心理病態者暫停、放慢反應後，其衝動性錯誤可明顯減少。\n❌ (C) 情緒辨識困難主要集中在恐懼、悲傷等痛苦情緒，並非對各種情緒都有困難。\n❌ (D) 心理病態者對懲罰的焦慮與生理反應（如膚電）較一般人弱，屬低恐懼、低激發。\n📚 出處：Barlow & Durand《Abnormal Psychology》第12章〈Personality Disorders〉Antisocial Personality Disorder：Neurobiological Influences"
   },
   {
    "n": 37,
@@ -495,7 +530,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "暴力犯",
     "偷竊犯"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 研究發現暴力犯（尤其衝動型、反覆暴力者）出現 EEG 異常（如慢波增加、顳葉異常）的比例明顯高於一般人與非暴力犯。\n❌ (A) 經濟犯多屬計畫性、非暴力犯罪，未見 EEG 異常比例偏高。\n❌ (B) 詐欺犯屬需要計畫與認知能力的犯罪，與 EEG 異常無明顯關聯。\n❌ (D) 偷竊犯屬財產犯罪，EEG 異常比例不如暴力犯顯著。\n📚 出處：Bartol & Bartol《Criminal Behavior: A Psychological Approach》〈Biological Bases of Criminal Behavior〉腦波（EEG）研究"
   },
   {
    "n": 38,
@@ -508,7 +544,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "有些患者是屬於選擇性失憶",
     "較多的患者與強迫性性格障礙症共病"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) DSM-5 指出解離性失憶症常與依賴型、畏避型、邊緣型人格障礙症共病，而非強迫型人格障礙症。\n❌ (A) 解離性失憶症的核心是無法回憶重要的自傳性資料，多與創傷或壓力有關。\n❌ (B) 患者常報告憂鬱症狀，也可能伴隨失自我感等解離症狀。\n❌ (C) 選擇性失憶是常見形式之一，只記不得某段期間中的部分事件。\n📚 出處：DSM-5〈解離症〉解離性失憶症之共病"
   },
   {
    "n": 39,
@@ -521,7 +558,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "無法從經驗中學習到懲罰的負向後果",
     "對於害怕的刺激容易被過度激發"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 錯在方向相反：反社會者屬低激發、低恐懼，面對威脅或害怕刺激時膚電與驚嚇反應較弱，因而會追求刺激。\n❌ (A) 反社會型人格障礙症與物質使用障礙症高度共病，且診斷前提是 15 歲前有行為規範障礙症。\n❌ (B) 家庭缺乏溫暖、父母管教不一致或嚴厲，是反社會行為的重要環境因素。\n❌ (C) 由於對懲罰訊號不敏感，難以從負向後果中學習（被動迴避學習缺損）。\n📚 出處：Barlow & Durand《Abnormal Psychology》第12章〈Personality Disorders〉Antisocial Personality Disorder：Causes（低激發、恐懼不足假說）"
   },
   {
    "n": 40,
@@ -534,7 +572,8 @@ window.APP_EXAM_PAPERS['psy-107-1-psya004'] = {
     "性格障礙症的診斷困難在於個案時常符合多種診斷描述",
     "性別的刻板印象並不會影響臨床工作者下診斷"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 人格障礙症各診斷準則重疊多，個案常同時符合數種人格障礙症，造成區辨困難，這也是 DSM-5 另提出替代向度模式的原因之一。\n❌ (A) 符合一個以上人格障礙症診斷的個案相當常見，並非少數。\n❌ (B) 反社會型人格障礙症準則以具體行為為主，是人格障礙症中診斷信度較高者。\n❌ (D) 研究顯示性別刻板印象會影響診斷，如女性較易被診斷為做作型、邊緣型。\n📚 出處：Barlow & Durand《Abnormal Psychology》第12章〈Personality Disorders〉An Overview：Comorbidity 與 Gender Bias"
   }
  ]
 };
