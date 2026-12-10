@@ -183,7 +183,10 @@ window.APP_EXAM_PAPERS['gao-106-1-p027'] = {
     "Equivalence"
    ],
    "a": 3,
-   "fig": "img/q/106090_441_1320_12.webp"
+   "fig": "img/q/106090_441_1320_12.webp",
+   "note": "⚠ 官方公布答案是 (D)。原卷的反相橫線蓋住整個 AB，AB＋(AB)′ 恆等於 1，四個選項都不符。官方答案 Equivalence（同值，XNOR）是 AB＋A′B′，即 A、B 各自取反的寫法，題目疑為排版時橫線連在一起。\n記 XNOR＝AB＋A′B′、XOR＝A′B＋AB′；本題以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 13,
