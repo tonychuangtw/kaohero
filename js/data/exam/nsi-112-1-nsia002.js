@@ -292,7 +292,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "Exceptional",
     "Expressive"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) excessive 指「過度的、超出適當範圍的」，帶有負面評價，與後面「降低清晰思考、創造與記憶的能力」的負面結果相呼應，excessive multitasking（過度多工）也是討論此現象時的固定說法。\n❌ (B) extreme 指程度上的極端，描述的是強度而不是「超過該有的限度」，與後半的負面後果搭配不如 excessive 自然。\n❌ (C) exceptional 意為卓越的、例外的，帶正面或「少見」的語氣，與句子要表達的壞處矛盾。\n❌ (D) expressive 指富有表情、善於表達，與多工處理的語意無關。\n📚 出處：字彙題 形近字辨義（excessive／extreme／exceptional／expressive）"
   },
   {
    "n": 21,
