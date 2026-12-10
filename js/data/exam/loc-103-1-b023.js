@@ -139,7 +139,8 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
     "Y=A+D",
     "Y=A"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 先用吸收律：A 項存在時，ABC 與 ABCD 都含因子 A，被 A 吸收，Y = A + A′B；再用 A + A′B = A + B，得 Y = A + B。\n❌ (A) C 只出現在已被 A 吸收的 ABC、ABCD 中，不會留在結果裡。\n❌ (C) D 只出現在 ABCD，該項被 A 吸收，結果不含 D。\n❌ (D) A′B 項不能被 A 吸收（A=0、B=1 時 Y=1），化簡後仍保留 B，不能只剩 A。\n📚 出處：數位邏輯—布林代數吸收律（A + AB = A、A + A′B = A + B）"
   },
   {
    "n": 10,
@@ -154,7 +155,8 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    ],
    "a": 3,
    "needfig": true,
-   "fig": "img/q/103180_436_2213_10.webp"
+   "fig": "img/q/103180_436_2213_10.webp",
+   "exp": "✅ (D) 電路中有兩個 D 型正反器，由 clock 同步觸發，且 S1 的輸出回授到 OR 與 AND 閘的輸入，輸出取決於目前輸入與先前儲存的狀態，具有記憶元件，屬於循序電路。\n❌ (A) 只由 AND、OR、NOT 閘組成，輸出 S = AB + AB′C，只由當下輸入決定，是組合電路。\n❌ (B) 由 NAND 與 NOR 閘串接，S = (A + (BC)′)′，沒有記憶元件也沒有回授，是組合電路。\n❌ (C) 全由 NAND 閘串接組成，沒有正反器或回授路徑，是組合電路。\n📚 出處：數位邏輯—組合電路與循序電路的區別（正反器與狀態回授）"
   },
   {
    "n": 11,
@@ -353,7 +355,8 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
     "1",
     "0"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) A 類的 fun() 沒有宣告為 virtual，透過 A* 指標呼叫時採靜態繫結，依指標型別一律呼叫 A::fun()。迴圈執行三次 x++，x 由 0 變成 3，輸出 3。\n❌ (B) -1 是三次分別呼叫 A、B、C 各自的 fun()（x++、x=0、x--）的結果，須 fun() 為 virtual 才會發生。\n❌ (C) 1 不符合任何呼叫順序，三次都是 x++。\n❌ (D) 0 假設 B::fun() 被呼叫而把 x 歸零，但非虛擬函式不會動態繫結到衍生類別版本。\n📚 出處：C++ 物件導向—虛擬函式與靜態／動態繫結（virtual function、多型）"
   },
   {
    "n": 25,
@@ -366,7 +369,8 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
     "2",
     "3"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) unknown() 是二分搜尋，找到時回傳該元素值。left=0、right=4：middle=2，list[2]=3>2，right=1；middle=(0+1)/2=0，list[0]=1<2，left=1；middle=1，list[1]=2 等於 key，回傳 2，印出 2。\n❌ (A) -1 是找不到 key 時的回傳值，但 2 存在於陣列中。\n❌ (B) 1 是陣列第一個元素或 key 的索引，而函式回傳的是 array[middle] 的值，不是索引。\n❌ (D) 3 是第一次比較時的中間元素，因 3>2 被排除而繼續往左半搜尋。\n📚 出處：資料結構—二分搜尋法（binary search）"
   },
   {
    "n": 26,
@@ -379,7 +383,8 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
     "輸出 35",
     "無窮循環"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) do-while 是後測迴圈，迴圈本體至少執行一次：s = 0 + 18 = 18，之後檢查 i<18，因 i=18 條件為假而結束，印出 18。\n❌ (A) 輸出 0 是把它當成前測迴圈（while）一次都不執行的結果，do-while 會先執行一次。\n❌ (C) 35 需要迴圈執行多次且 i 遞減，但本程式 i 從未改變、只執行一次。\n❌ (D) 條件 i<18 第一次檢查即為假，迴圈立即結束，不會無窮循環。\n📚 出處：C 語言流程控制—do-while 後測迴圈"
   },
   {
    "n": 27,
@@ -406,7 +411,8 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
     "1-1;2-1;",
     "1-1;1-1;"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) a 是 static 區域變數，只初始化一次，生命期持續到程式結束，值會保留；b 是一般自動變數，每次呼叫都重新設為 0。第一次呼叫 a=1、b=1；第二次 a=2、b=1，輸出「1-1;2-1;」。\n❌ (A) printf 在加 1 之後執行，第一次就會印出 1-1，不會出現 0-0。\n❌ (B) 2-2 誤以為 b 也會保留值，但 b 每次呼叫都重新初始化為 0。\n❌ (D) 1-1;1-1 誤以為 a 每次也重新初始化，但 static 變數只初始化一次。\n📚 出處：C 語言儲存類別—static 區域變數與自動變數（auto）的生命期"
   },
   {
    "n": 29,
@@ -420,7 +426,8 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
     "2 2"
    ],
    "a": 1,
-   "fig": "img/q/103180_436_2213_29.webp"
+   "fig": "img/q/103180_436_2213_29.webp",
+   "exp": "✅ (B) s1、s2 是兩個 new 分別配置的不同物件的指標，s1==s2 比較的是位址，兩者不同，a 維持 0；*s1==*s2 比較的是 string 物件內容，兩者都是 \"test\"，string 的 == 運算子比對內容為真，b=2。輸出「0 2」。\n❌ (A) *s1==*s2 是比較字串內容，內容相同，b 會變成 2。\n❌ (C) 兩次 new 產生不同物件，位址不同，s1==s2 為假，a 不會加 2；且內容比較為真。\n❌ (D) 指標比較的是位址而非內容，s1==s2 為假，a 為 0。\n📚 出處：C++ 指標與動態配置—指標比較與 string 類別 == 運算子多載"
   },
   {
    "n": 30,
@@ -489,7 +496,8 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
     "若採用 agent solicitation 方式取得目前網路的 foreign agent 的資訊時，mobile node 會發送 router discovery 封包去尋找 foreign agent",
     "Mobile node 在 foreign network 取得的 address 稱做 foreign address"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 行動節點在外地網路取得的暫時位址稱為轉交位址（care-of address），不是 foreign address；home agent 會把送往 home address 的封包經通道轉送到 care-of address。\n❌ (A) 行動節點擁有固定不變的永久位址，稱為 home address，敘述正確。\n❌ (B) 代理通告（agent advertisement）是 foreign agent 在 ICMP router advertisement 封包中附帶代理資訊，行動節點被動等待接收，敘述正確。\n❌ (C) 代理請求（agent solicitation）是行動節點主動送出 ICMP 路由器探索（router solicitation）封包尋找 foreign agent，敘述正確。\n📚 出處：計算機網路—Mobile IP（home address、care-of address、agent discovery）"
   },
   {
    "n": 35,
