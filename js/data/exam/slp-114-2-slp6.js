@@ -54,7 +54,10 @@ window.APP_EXAM_PAPERS['slp-114-2-slp6'] = {
     "每年以電聲檢查（psychoacoustic method）校正聽力儀才能確保聽力測試結果正確",
     "骨導式耳機校正需要使用人工乳突（artificial mastoid）而不是人工耳（artificial ear）"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)。同型號耳機也要重新校正，B 錯誤成立。但 C 把每年例行的「電聲檢查」（electroacoustic）標成 psychoacoustic method（心理聲學法），兩者是不同的校正方式，依字面 C 也錯。\n考試照官方答案 B。",
+   "ref": [],
+   "checked": "2026-12-11"
   },
   {
    "n": 4,

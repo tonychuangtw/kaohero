@@ -221,7 +221,10 @@ window.APP_EXAM_PAPERS['opt-114-2-opt1'] = {
     "眼眶內視神經近端（intraorbital optic nerve; proximal part）的血液支配主要來自軟腦膜血管與眼動脈分支（pial vessels and branches of ophthalmic artery）",
     "顱內視神經（intracrainal optic nerve）的血液支配主要來自中大腦動脈（middle cerebral artery）"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)。顱內段視神經由內頸動脈與前大腦動脈的分支供應，不是中大腦動脈，D 錯誤成立。但選項 A 的中文「視神經盤」（optic disc）與括號裡的 optic canal（視神經管）是兩個不同構造、供血也不同，正不正確要看採用哪個名稱。\n考試照官方答案 D。",
+   "ref": [],
+   "checked": "2026-12-11"
   },
   {
    "n": 16,
@@ -401,7 +404,10 @@ window.APP_EXAM_PAPERS['opt-114-2-opt1'] = {
     "僅有錐狀及桿狀細胞",
     "僅有神經節細胞（ganglion cell）及桿狀細胞"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)。只有錐狀細胞、完全沒有桿狀細胞的是中心無桿區（foveola 周圍的 rod-free zone，直徑約 0.35 mm）。題幹寫的 fovea centralis 範圍較大（約 1.5 mm），外圍已經出現桿狀細胞。\n考試照官方答案 A；四個選項裡也只有 A 接近正確。",
+   "ref": [],
+   "checked": "2026-12-11"
   },
   {
    "n": 29,
@@ -515,7 +521,13 @@ window.APP_EXAM_PAPERS['opt-114-2-opt1'] = {
     "撤銷其決議",
     "撤免其理事、監事"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)。依驗光人員法第 38 條，人民團體主管機關對公會的處分只有警告、撤銷其決議、撤免其理事監事、限期整理，會員除名（A）確實不在其中。但解散公會（B）也不在第 38 條之列，它的依據是人民團體法第 58 條對一般人民團體的規定。\n考試照官方答案 A；要把本題當成「只問驗光人員法第 38 條列舉的四種」才成立。",
+   "ref": [
+    "驗光人員法 38",
+    "人民團體法 58"
+   ],
+   "checked": "2026-12-11"
   },
   {
    "n": 37,
