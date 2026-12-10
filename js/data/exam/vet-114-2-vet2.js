@@ -994,7 +994,10 @@ window.APP_EXAM_PAPERS['vet-114-2-vet2'] = {
     "idoxuridine",
     "L-lysine"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)。L-lysine 是胺基酸，官方答案成立。但題幹問的是「核苷酸類似物」：只有 cidofovir 是核苷酸類似物，AZT 與 idoxuridine 都是核苷（不含磷酸）類似物，依字面 B、C 也不屬於核苷酸類似物。\n考試照官方答案 D；核苷與核苷酸差在有沒有磷酸基，要分清楚。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 71,

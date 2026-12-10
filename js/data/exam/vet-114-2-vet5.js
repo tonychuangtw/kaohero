@@ -377,7 +377,10 @@ window.APP_EXAM_PAPERS['vet-114-2-vet5'] = {
     "Avastrovirus",
     "Coronavirus"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)。鴨肝炎病毒第二型（DHAV-2）屬小 RNA 病毒科的 Avihepatovirus 屬，四個選項都不符。官方答案 C 的 Avastrovirus 是舊稱「第二型鴨病毒性肝炎」的星狀病毒病原，與 DHAV-2 並非同一種病毒。\n這題建議只記 DHAV 屬小 RNA 病毒科，不要照選項背。",
+   "ref": [],
+   "checked": "2026-12-10"
   },
   {
    "n": 27,
