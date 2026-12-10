@@ -29600,7 +29600,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "115 年第一次　基礎醫學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -29642,7 +29642,7 @@ window.APP_EXAMS = [
   "subjName": "放射線診斷原理與技術學",
   "label": "115 年第一次　放射線診斷原理與技術學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {

@@ -1096,7 +1096,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "由圖可知系統 B 的空間解析度優於系統 A"
    ],
    "a": 3,
-   "fig": "img/q/115020_309_0603_76.webp"
+   "fig": "img/q/115020_309_0603_76.webp",
+   "exp": "✅ (D) 圖中在 MTF＝0.1 時，系統 A 可達 5.2 lp/cm、系統 B 只到 3.5 lp/cm，且同一頻率下 A 的 MTF 都高於 B，故系統 A 的空間解析度優於 B，D 敘述錯誤。\n❌ (A) MTF 是描述成像系統空間解析度最常用的參數，電腦斷層的解析度也以 MTF（例如 MTF 10% 對應的 lp/cm）表示，正確。\n❌ (B) 教科書常寫 MTF 由 PSF（或 LSF）經傅立葉轉換求得，正確；嚴格說 PSF 的傅立葉轉換是光學轉移函數 OTF，MTF 是其正規化後的振幅。\n❌ (C) MTF（頻率響應）隨空間頻率升高而下降，圖中兩條曲線皆如此，正確。\n📚 出處：Bushberg《The Essential Physics of Medical Imaging》影像品質章"
   },
   {
    "n": 77,
