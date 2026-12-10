@@ -49256,7 +49256,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "103 年　五等　基本電學大意",
   "n": 40,
-  "exp": 29,
+  "exp": 40,
   "mins": 60
  },
  {
