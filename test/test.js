@@ -175,6 +175,14 @@ EXAMS.forEach(e => {
   ok(!Object.keys(bad).length, `靜態頁樣式版號都是 ${want}（不一致：${JSON.stringify(bad)}；全量重跑 node tools/build-pages.js --write、build-essay-pages.js --write）`);
 }
 
+// 同一題被跳過又放回超過一次＝白跑額度（2026-12-11 夜檢：acc-115-1-k004 判了三次）
+{
+  const { churn } = require('../tools/skip-log.js');
+  const c = churn(7);
+  ok(c.length === 0, `沒有「7 天內跳過又放回超過一次」的題（${c.slice(0, 8).join(' ') || '無'}${c.length > 8 ? ' …共 ' + c.length : ''}；` +
+    `這種題人工核完直接寫詳解或勘誤，不要再丟回 worker，exp-skip-add 已標 lock）`);
+}
+
 let voidN = 0, altN = 0;
 EXAMS.forEach(e => { const p = window.APP_EXAM_PAPERS[e.id]; if (p) p.qs.forEach(q => { if (q.void) voidN++; if (q.alt) altN++; }); });
 console.log(`  分類 ${CATS.length}、卷數 ${EXAMS.length}、題數 ${EXAMS.reduce((a, b) => a + b.n, 0)}、` +

@@ -72,6 +72,8 @@ const RULES = [
   ['選項黏附表', q => /[^、的\s（(]\s?附表(?:[一二三四]|\s?[^\s\d]{0,4}分配|$)/.test((q.o[q.o.length - 1] || '').replace(/、附表$/, '')), '卷末附表的標題黏到最後一題選項尾 → 切掉'],
   ['詳解提轉檔', q => /(轉檔(時[^的]|過程|毀損|受損|錯誤|瑕疵|造成|後的題)|以原卷為準|圈碼受損|排版(中|時)遺失)/.test(q.exp || ''),
     '詳解寫到轉檔瑕疵 → 修好題目、清掉這題 exp 重寫'],
+  ['勘誤內容有問題', q => !!q.note && require('../tools/note-lint.js').noteIssues(q).length,
+    q => require('../tools/note-lint.js').noteIssues(q).join('；')],
   ['詳解硬湊答案', q => !q.void && !q.alt && !!hedge(q.exp),
     '詳解寫「依官方答案」「標準答案為」或寫到一半改口 → 清掉這題 exp 讓 worker 重寫，推不出就記跳過']
 ];
@@ -79,7 +81,7 @@ function lint(p) {
   const out = [];
   p.qs.forEach(q => {
     if (!Array.isArray(q.o)) return;
-    RULES.forEach(([k, f, how]) => { if (!(q.needfig && k === '選項相同') && f(q, p.id + '#' + q.n)) out.push({ k, n: q.n, how, q }); });
+    RULES.forEach(([k, f, how]) => { if (!(q.needfig && k === '選項相同') && f(q, p.id + '#' + q.n)) out.push({ k, n: q.n, how: typeof how === 'function' ? how(q) : how, q }); });
   });
   return out;
 }

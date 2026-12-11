@@ -16,6 +16,9 @@
    - 要寫到「官方」與「答案」（必須明講官方公布的答案是哪一個）
    - 40～400 字，最多 4 行
    - 不可以出現 ✅／❌／📚（那是詳解的格式，兩種混在一起前端會分不清）
+   - 內文寫到的「官方答案 (X)」字母要跟這題的正解一致（2026-12-11 夜檢）
+   - 不准留沒譯完的英文常用詞（occupying、however…），題目或選項裡本來就有的英文不算（2026-12-11 夜檢：dtt-114-2-dtt1#5）
+   - 具體的小數百分比要有依據：ref 不是空的，或內文指出教科書／指引／條號，或當場列出算式（2026-12-11 夜檢：44.5% 沒有出處）
 
    寫完記得：node tools/build-index.js --write && node test/test.js
    ⚠ note 不算「自撰詳解」，首頁與卷卡片的詳解數不會因此增加（那個數字只數 q.exp）。 */
@@ -27,6 +30,7 @@ if (!src) { console.log('用法：node tools/set-note.js <patch.json> [--write]'
 const patch = JSON.parse(fs.readFileSync(src, 'utf8'));
 const byPid = {};
 patch.forEach(p => (byPid[p.pid] = byPid[p.pid] || []).push(p));
+const { noteIssues } = require('./note-lint');
 const errs = [];
 let done = 0, papers = 0;
 const pending = [];
@@ -48,6 +52,8 @@ for (const pid of Object.keys(byPid)) {
     if (t.split('\n').length > 4) { errs.push(`${pid} #${p.n}：最多 4 行`); return; }
     if (/[✅❌📚]/.test(t)) { errs.push(`${pid} #${p.n}：勘誤提醒不要用 ✅／❌／📚`); return; }
     if (q.exp) { errs.push(`${pid} #${p.n}：這題已經有詳解了，不要再加勘誤提醒`); return; }
+    const bad = noteIssues({ ...q, note: t }, p.ref);
+    if (bad.length) { bad.forEach(b => errs.push(`${pid} #${p.n}：${b}`)); return; }
     if (!Array.isArray(p.ref) || p.ref.some(r => !/^[^\s\d]\S*( \d+(-\d+)?)?$/.test(r))) { errs.push(`${pid} #${p.n}：ref 要是陣列，每項寫「法規全名 條號」，例 ["民法 1223"]；跟法規無關填 []`); return; }
     if (!p.ref.length && /第\s*[\d一二三四五六七八九十百]+(-\d+)?\s*條/.test(t)) { errs.push(`${pid} #${p.n}：內文引了條號，ref 不能是空的`); return; }
     const today = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
