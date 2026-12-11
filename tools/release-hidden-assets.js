@@ -1,10 +1,13 @@
 // Material still awaiting its daily release stays out of Pages and R2.
+// 2026-12-11 夜檢 K5：待上架的題庫 .js 一律不上 Pages（站上列不到它們），省約 1,800 個檔，
+// 離 Pages 一次部署 2 萬檔的上限遠一點。圖檔照舊只藏 preparing 與 holdAssets 那幾組。
 const fs = require('fs');
 const path = require('path');
 const root = path.resolve(__dirname, '..');
 const release = require('./release-queue.json');
 const groups = [...(release.preparing || []), ...release.queue.filter(g => g.holdAssets)];
 const hidden = new Set(groups.flatMap(g => g.pids));
+const hiddenPages = new Set([...(release.preparing || []), ...release.queue].flatMap(g => g.pids));
 const [pageList, imageList] = process.argv.slice(2);
 const hiddenImages = new Set(), visibleImages = new Set();
 if (hidden.size) {
@@ -19,5 +22,5 @@ if (hidden.size) {
     }
   }
 }
-fs.writeFileSync(pageList, [...hidden].map(pid => '/js/data/exam/' + pid + '.js\n').join(''));
+fs.writeFileSync(pageList, [...hiddenPages].map(pid => '/js/data/exam/' + pid + '.js\n').join(''));
 fs.writeFileSync(imageList, [...hiddenImages].filter(f => !visibleImages.has(f)).sort().map(f => f + '\n').join(''));

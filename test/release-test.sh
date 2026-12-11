@@ -1,13 +1,21 @@
 #!/usr/bin/env bash
 # release-test.sh — daily-release.sh 的失敗情境測試（約 5 分鐘；改那支腳本後跑）
 # 在複製的 repo 跑，origin 是本機 bare repo，部署、送訊、喚醒、考選部查詢都是假的，不碰正式站。
+# ⚠ 2026-12-11 事故：兩份同時跑，第二份開頭的 rm -rf 把第一份的工作目錄刪掉，第一份的 cwd 消失後
+# 竟然在「正式 repo」裡跑完 git add -A、commit -m base、push（把 4 支工具換成測試用假檔推上 GitHub）。
+# 所以：工作目錄帶 PID、開頭上鎖不准兩份同時跑、每個破壞性動作前先確認 cwd 還是測試 repo。
 set -uo pipefail
 SRC=$(cd "$(dirname "$0")/.." && pwd)
-W="$HOME/.cache/kaohero/work/release-test"; rm -rf "$W"; mkdir -p "$W/cache"
+W="$HOME/.cache/kaohero/work/release-test.$$"; rm -rf "$W"; mkdir -p "$W/cache"
+LK="$HOME/.cache/kaohero/work/release-test.lock"
+exec 9> "$LK"; flock -n 9 || { echo "🔴 已經有一份 release-test 在跑（$LK），這次不跑"; exit 1; }
+PORT=$((8793 + ($$ % 100)))
 trap 'kill $SRV 2>/dev/null; rm -rf "$W"' EXIT
 git clone -q --bare --depth 1 "file://$SRC" "$W/origin.git"
 git clone -q "$W/origin.git" "$W/repo"
-cd "$W/repo"; git config user.name t; git config user.email t@example.invalid
+cd "$W/repo"
+[ "$(git rev-parse --show-toplevel)" != "$SRC" ] || { echo "🔴 竟然在正式 repo 裡，停下"; exit 1; }
+git config user.name t; git config user.email t@example.invalid
 cp "$SRC"/tools/{daily-release.sh,release-next.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json} tools/
 cp "$SRC/test/test.js" test/
 printf '#!/bin/bash\ncat >> "%s/tg.txt"\n' "$W" > "$W/tg.sh"
@@ -19,14 +27,15 @@ printf '' > tools/indexnow-ping.mjs
 printf '#!/bin/bash\n[ -f "%s/DEPLOY_FAIL" ] && exit 1\nrsync -a --delete --exclude .git --exclude img ./ "%s/site/"\n' "$W" "$W" > tools/cf-deploy.sh
 mkdir "$W/site"
 git add -A; git commit -q -m base; git push -q
-python3 -m http.server 8793 --bind 127.0.0.1 -d "$W/site" >/dev/null 2>&1 & SRV=$!
-export RELEASE_LOG="$W/log.txt" RELEASE_CACHE="$W/cache" RELEASE_SITE=http://127.0.0.1:8793 RELEASE_TG="$W/tg.sh" RELEASE_WAKE="$W/wake.sh" RELEASE_WAIT=1 RELEASE_LOCKWAIT=2
+python3 -m http.server $PORT --bind 127.0.0.1 -d "$W/site" >/dev/null 2>&1 & SRV=$!
+export RELEASE_LOG="$W/log.txt" RELEASE_CACHE="$W/cache" RELEASE_SITE=http://127.0.0.1:$PORT RELEASE_TG="$W/tg.sh" RELEASE_WAKE="$W/wake.sh" RELEASE_WAIT=1 RELEASE_LOCKWAIT=2
 BASE=$(git rev-parse HEAD); F=0
-reset() { git reset -q --hard "$BASE"; git clean -fdq; git push -qf; rm -f "$W/DEPLOY_FAIL" .git/hooks/pre-commit "$W/origin.git/hooks/pre-receive"; rm -rf "$W/site"/*; : > "$W/tg.txt"; }
+inrepo() { [ "$(pwd -P)" = "$(cd "$W/repo" 2>/dev/null && pwd -P)" ] || { echo "🔴 測試目錄不見了（別的 release-test 刪掉？），停下，不在正式 repo 做任何事"; exit 1; }; }
+reset() { inrepo; git reset -q --hard "$BASE"; git clean -fdq; git push -qf; rm -f "$W/DEPLOY_FAIL" .git/hooks/pre-commit "$W/origin.git/hooks/pre-receive"; rm -rf "$W/site"/*; : > "$W/tg.txt"; }
 check() { if eval "$2"; then echo "✓ $1"; else echo "✗ $1"; sed 's/^/    /' "$W/tg.txt"; F=1; fi; }
 clean() { [ -z "$(git status --porcelain)" ]; }
 said() { grep -q "$1" "$W/tg.txt"; }
-run() { bash tools/daily-release.sh; }
+run() { inrepo; bash tools/daily-release.sh; }
 second() { node -pe 'const q=JSON.parse(require("fs").readFileSync("tools/release-queue.json","utf8")).queue;q.sort((a,b)=>parseInt(b.name)-parseInt(a.name));q['"$1"'].pids[0]'; }
 corrupt() { node -e 'const fs=require("fs"),f="js/data/exam/"+process.argv[1]+".js";fs.writeFileSync(f,fs.readFileSync(f,"utf8").replace("✅ (","✅ ["))' "$1"; git commit -qam corrupt; git push -q; }
 

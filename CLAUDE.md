@@ -478,6 +478,13 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 - **原因**：exp-worker／essay-ref-batch 的 commit 只 `git add` 自己的路徑，但 `git commit` 會把 index 裡已暫存的東西全部帶走
 - **以後**：`git add <檔> && git commit -m …` 同一行連著下，撞到 index.lock 就整行重試
 
+## release-test.sh 不准兩份同時跑（2026-12-11 事故）
+
+- **症狀**：正式 repo `~/TelegramClaude/kaoguhero` 突然多一個 commit「base」、`tools/cf-deploy.sh` 變成 3 行的假部署腳本（`rsync … release-test/site/`）、`moex-watch.py`／`corr-watch.py`／`indexnow-ping.mjs` 也變成假檔，而且被 push 到 GitHub；工作目錄本來沒 commit 的改動全部消失（`git reset --hard` 的效果），`git status` 卻出現剛上架的卷。
+- **原因**：兩份 `test/release-test.sh` 同時跑，兩份都用 `$HOME/.cache/kaohero/work/release-test`。第二份開頭的 `rm -rf "$W"` 把第一份的工作目錄刪掉；第一份的 cwd 消失後，`tools/daily-release.sh` 的 `cd "$(dirname "$0")/.."` 與測試的 `reset()`（`git reset --hard`、`git clean -fdq`、`git push -qf`）就落到正式 repo 上，把測試用的假檔連同「base」commit 推上去。
+- **以後**：① 這支測試一次只能跑一份（12/11 起開頭 `flock` 擋，第二份直接退出），工作目錄帶 PID、HTTP 埠也跟著 PID 錯開；② 每個破壞性動作前先 `inrepo` 確認 cwd 還是測試 repo，不是就停；③ 任何測試前先確認沒有同一支還在背景跑。
+- **善後**：`git checkout <好的 commit> -- <被換掉的檔>` 補一個修復 commit（不改已 push 的歷史），工作目錄被 `reset --hard` 掉的改動要重做——所以改檔過程中要常 commit。
+
 ## 跑完測試一定要關瀏覽器（2026-10-01 Tony 要求補）
 
 - **症狀**：brain 上 `pgrep -af "[c]hrome-headless-shell" | grep -v -- --type=` 一大串，parent 是 `systemd --user`、已經跑好幾天。
