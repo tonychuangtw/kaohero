@@ -29924,7 +29924,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫實驗診斷學",
   "label": "115 年　獸醫實驗診斷學",
   "n": 80,
-  "exp": 72,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -29952,7 +29952,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫傳染病學",
   "label": "115 年　獸醫傳染病學",
   "n": 80,
-  "exp": 74,
+  "exp": 75,
   "mins": 60
  },
  {
@@ -75522,7 +75522,7 @@ window.APP_EXAMS = [
   "subjName": "稅務相關法規概要",
   "label": "113 年　記帳士　稅務相關法規概要",
   "n": 50,
-  "exp": 47,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -75690,7 +75690,7 @@ window.APP_EXAMS = [
   "subjName": "稅務相關法規概要",
   "label": "109 年　記帳士　稅務相關法規概要",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
