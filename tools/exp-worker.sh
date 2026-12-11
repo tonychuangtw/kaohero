@@ -281,7 +281,15 @@ while :; do
   [[ "$ENGINE" = agy || "$ENGINE" = codex ]] && ssh "${SSHOPT[@]}" "$AGY_HOST" "git -C $AGY_ROOT pull -q --rebase" >/dev/null 2>&1
   if [ "$MIX" = 1 ]; then EXP_FIG_ROOT="$P_ROOT" node tools/exp-mix.js dump "$T/map.json" "${PIDS[@]}" > "$T/q.txt" 2>/dev/null
   else EXP_FIG_ROOT="$P_ROOT" node tools/exp-dump.js "$pid" > "$T/q.txt" 2>/dev/null; fi
-  sed -e "s|__ROOT__|$P_ROOT|g" -e "s|__PID__|$pid|g" -e "s|__T__|$P_T|g" tools/exp-prompt.md | sed -e "/__QUESTIONS__/{r $T/q.txt" -e 'd}' > "$T/prompt.md"
+  # 法條題：把題目引到的現行條文附進 prompt（2026-12-11 夜檢，E7）——模型憑記憶寫的條號常是錯的。
+  # 0 token（本機 pickle），上限 24000 字免得法規題整卷灌爆 context；沒引到法條就是空的
+  : > "$T/law.txt"
+  if grep -qE '第\s*[0-9０-９一二三四五六七八九十]+\s*(條|-)' "$T/q.txt"; then
+    { printf '=== 現行條文（全國法規資料庫原文，出處與條號照這裡寫）===\n'
+      timeout 120 python3 tools/law.py --cited --max 24000 < "$T/q.txt" 2>/dev/null; } > "$T/law.txt"
+    [ "$(wc -c < "$T/law.txt")" -lt 120 ] && : > "$T/law.txt"
+  fi
+  sed -e "s|__ROOT__|$P_ROOT|g" -e "s|__PID__|$pid|g" -e "s|__T__|$P_T|g" tools/exp-prompt.md | sed -e "/__LAWS__/{r $T/law.txt" -e 'd}' -e "/__QUESTIONS__/{r $T/q.txt" -e 'd}' > "$T/prompt.md"
   # 回合上限：沒圖 1（一則回覆寫兩個檔）、有圖 2（先一次 Read 全部圖）；同一卷連續第二次不設限
   MAXT=1; grep -q '圖檔：' "$T/q.txt" && MAXT=2; [ "$first" = "$prev_pid" ] && MAXT=""; prev_pid="$first"
   t0=$(date +%s)

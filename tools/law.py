@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """全國法規資料庫整包（法律＋命令，每天更新），查條文原文用；0 token。
   python3 tools/law.py 行政訴訟法 8 196        印條文
-  python3 tools/law.py --cited < 文字檔        印文字裡引到的條文（「XX法第N條」）
+  python3 tools/law.py --cited [--max 字數] < 文字檔   印文字裡引到的條文（「XX法第N條」）
+    --max  輸出超過這個字數就停（在條文邊界停，最後印一行「（還有 N 條沒印…）」）；寫詳解的 prompt 用
   python3 tools/law.py --refresh               重抓（平常超過 7 天自動重抓）
 資料放 ~/.cache/kaohero/law/。來源 https://law.moj.gov.tw/api/Ch/{Law,Order}/JSON"""
 import html, json, os, re, sys, time, urllib.request, zipfile, pickle
@@ -113,7 +114,14 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if a[:1] == ['--refresh']: print(len(refresh()), '部'); sys.exit()
     laws = load()
+    mx = int(a[a.index('--max') + 1]) if '--max' in a else 0
+    if '--max' in a: i = a.index('--max'); a = a[:i] + a[i + 2:]
     ks = cited(sys.stdin.read(), laws) if a[:1] == ['--cited'] else [(a[0], n) for n in a[1:]]
-    for n, k in ks:
+    used = 0
+    for i, (n, k) in enumerate(ks):
         L = laws.get(n)
-        print(f'【{n} 第 {k} 條】（{L["date"] if L else "查無此法"}）\n' + ((L or {'arts': {}})['arts'].get(k, '查無此條')) + '\n')
+        t = f'【{n} 第 {k} 條】（{L["date"] if L else "查無此法"}）\n' + ((L or {'arts': {}})['arts'].get(k, '查無此條')) + '\n'
+        if mx and used + len(t) > mx:
+            print(f'（還有 {len(ks) - i} 條沒印，超過 {mx} 字上限；需要時自己查 tools/law.py）')
+            break
+        used += len(t); print(t)
