@@ -417,7 +417,8 @@ window.APP_EXAM_PAPERS['rt-108-1-rt6'] = {
     "Pyrazinamide至少需要使用2個月",
     "Ethambutol至少需要使用6個月"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 錯在 ethambutol 的使用期間。標準抗結核處方 HREZ 中，ethambutol 與 pyrazinamide 都只用在最初 2 個月的強化期；藥敏結果確認對 isoniazid、rifampin 敏感後即可停用 ethambutol，接下來 4 個月只留 isoniazid 與 rifampin。\n❌ (A) 藥物敏感性肺結核的標準短程療程為 6 個月（2 個月強化期＋4 個月持續期），所以「至少 6 個月」成立。\n❌ (B) 中樞神經結核、骨關節結核、空洞病灶治療 2 個月後痰培養仍陽性、或抗藥性個案都要延長療程，敘述正確。\n❌ (C) pyrazinamide 用於最初 2 個月的強化期以縮短總療程，「至少 2 個月」成立。\n📚 出處：衛生福利部疾病管制署《結核病診治指引》抗結核藥物治療處方"
   },
   {
    "n": 30,
