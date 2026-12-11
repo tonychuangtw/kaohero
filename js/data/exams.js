@@ -29728,7 +29728,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "115 年第二次　基礎醫學",
   "n": 80,
-  "exp": 76,
+  "exp": 77,
   "mins": 60
  },
  {
