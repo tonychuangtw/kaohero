@@ -29896,7 +29896,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫病理學",
   "label": "115 年　獸醫病理學",
   "n": 80,
-  "exp": 75,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -29910,7 +29910,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫藥理學",
   "label": "115 年　獸醫藥理學",
   "n": 80,
-  "exp": 74,
+  "exp": 75,
   "mins": 60
  },
  {
@@ -29924,7 +29924,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫實驗診斷學",
   "label": "115 年　獸醫實驗診斷學",
   "n": 80,
-  "exp": 71,
+  "exp": 72,
   "mins": 60
  },
  {

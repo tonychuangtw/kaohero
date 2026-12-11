@@ -534,7 +534,8 @@ window.APP_EXAM_PAPERS['vet-115-2-vet2'] = {
     "prednisolone",
     "oxazepam"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Cyproheptadine 靠拮抗血清素受體促進食慾，這個作用在貓身上明顯，狗的反應差、臨床上不以它當犬用食慾促進劑。\n❌ (A) Diazepam 經由抑制中樞的飽食訊號促進進食，貓與狗給藥後都可見短期食慾上升。\n❌ (C) Prednisolone 等糖皮質素會增加食慾與飲水，這個副作用在狗身上特別明顯。\n❌ (D) Oxazepam 與 diazepam 同屬苯二氮平類，促進食慾的機轉與效果相同。\n📚 出處：獸醫藥理學「食慾促進劑（appetite stimulants）的種類與動物間差異」章節"
   },
   {
    "n": 38,
