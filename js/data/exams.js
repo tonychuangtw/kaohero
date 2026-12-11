@@ -295,6 +295,48 @@ window.APP_CATS = [
       ]
      }
     ]
+   },
+   {
+    "id": "mid",
+    "name": "助產師",
+    "icon": "🤱",
+    "live": true,
+    "note": "專技高考助產師考試（單一階段五科）",
+    "stages": [
+     {
+      "no": 1,
+      "name": "專技高考",
+      "note": "",
+      "subjects": [
+       "mid1",
+       "mid2",
+       "mid3",
+       "mid4",
+       "mid5"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "opt",
+    "name": "驗光師",
+    "icon": "👓",
+    "live": true,
+    "note": "專技高考驗光師考試（單一階段五科）",
+    "stages": [
+     {
+      "no": 1,
+      "name": "專技高考",
+      "note": "",
+      "subjects": [
+       "opt1",
+       "opt2",
+       "opt3",
+       "opt4",
+       "opt5"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -29967,6 +30009,146 @@ window.APP_EXAMS = [
   "label": "115 年　獸醫公共衛生學",
   "n": 80,
   "exp": 75,
+  "mins": 60
+ },
+ {
+  "id": "mid-115-2-mid1",
+  "cat": "medical",
+  "exam": "mid",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "mid1",
+  "subjName": "基礎醫學",
+  "label": "115 年　基礎醫學",
+  "n": 50,
+  "exp": 48,
+  "mins": 60
+ },
+ {
+  "id": "mid-115-2-mid2",
+  "cat": "medical",
+  "exam": "mid",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "mid2",
+  "subjName": "基本護理學與護理行政",
+  "label": "115 年　基本護理學與護理行政",
+  "n": 50,
+  "exp": 44,
+  "mins": 60
+ },
+ {
+  "id": "mid-115-2-mid3",
+  "cat": "medical",
+  "exam": "mid",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "mid3",
+  "subjName": "各科護理學",
+  "label": "115 年　各科護理學",
+  "n": 50,
+  "exp": 46,
+  "mins": 60
+ },
+ {
+  "id": "mid-115-2-mid4",
+  "cat": "medical",
+  "exam": "mid",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "mid4",
+  "subjName": "助產學（一）",
+  "label": "115 年　助產學（一）",
+  "n": 80,
+  "exp": 68,
+  "mins": 60
+ },
+ {
+  "id": "mid-115-2-mid5",
+  "cat": "medical",
+  "exam": "mid",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "mid5",
+  "subjName": "助產學（二）",
+  "label": "115 年　助產學（二）",
+  "n": 80,
+  "exp": 63,
+  "mins": 60
+ },
+ {
+  "id": "opt-115-2-opt1",
+  "cat": "medical",
+  "exam": "opt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "opt1",
+  "subjName": "眼球解剖生理學與倫理法規",
+  "label": "115 年　眼球解剖生理學與倫理法規",
+  "n": 50,
+  "exp": 45,
+  "mins": 60
+ },
+ {
+  "id": "opt-115-2-opt2",
+  "cat": "medical",
+  "exam": "opt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "opt2",
+  "subjName": "視覺光學",
+  "label": "115 年　視覺光學",
+  "n": 50,
+  "exp": 49,
+  "mins": 60
+ },
+ {
+  "id": "opt-115-2-opt3",
+  "cat": "medical",
+  "exam": "opt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "opt3",
+  "subjName": "視光學",
+  "label": "115 年　視光學",
+  "n": 50,
+  "exp": 44,
+  "mins": 60
+ },
+ {
+  "id": "opt-115-2-opt4",
+  "cat": "medical",
+  "exam": "opt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "opt4",
+  "subjName": "隱形眼鏡學與配鏡學",
+  "label": "115 年　隱形眼鏡學與配鏡學",
+  "n": 50,
+  "exp": 48,
+  "mins": 60
+ },
+ {
+  "id": "opt-115-2-opt5",
+  "cat": "medical",
+  "exam": "opt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "opt5",
+  "subjName": "低視力學",
+  "label": "115 年　低視力學",
+  "n": 50,
+  "exp": 46,
   "mins": 60
  },
  {
