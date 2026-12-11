@@ -539,7 +539,10 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
     "depression of ventilation",
     "retinopathy of prematurity"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)，但吸收性肺不張（resorption atelectasis）本身就是高濃度氧氣治療的典型併發症：氧氣沖淡肺泡內的氮氣後，通氣不足的肺泡會因氧被血液吸收而塌陷。四個選項都是氧氣治療的危險併發症，本題找不到正確的「錯誤」選項。\n作答以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-11"
   },
   {
    "n": 39,
