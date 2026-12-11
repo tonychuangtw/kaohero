@@ -630,7 +630,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raib002'] = {
     "The Vikings protected their boat by putting their shields along its side."
    ],
    "psg": "The Viking age lasted from AD 790 to 1100. The Vikings were mainly from Norway, Denmark, and Sweden, and were the best shipbuilders and seamen of their time. They were able to travel long distances in their longships and attack towns on the coasts of Britain and Ireland. They reached Greenland, Iceland, and even America.\nThe Vikings’ boats were long, narrow, light, and flexible. They made them out of oak wood. The typical length of a longship was about 20 meters. The hulls of the ships were shallow so that they could dock on beaches and sail in shallow water.\nA longship had a large, square, woolen sail, which the Vikings covered in horse fat to make it waterproof. The main power for the longship was from the oars, which were all along the ship. There were usually a crew of about 60 men who rowed the boat.\nThe sailors usually placed their shields along the side of the boat for protection. They also carved the fronts of their ships into the shape of a dragon’s head in order to scare the enemies.",
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)。本文確實寫 longship 的主要動力來自船槳（oars）而非風力，(C) 不實。但 (B) 也與本文不符：維京人侵襲的是不列顛與愛爾蘭的海岸，冰島是他們「抵達」的地方，不是侵襲的對象。\n作答以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-11"
   },
   {
    "n": 44,
