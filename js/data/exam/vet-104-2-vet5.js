@@ -82,7 +82,8 @@ window.APP_EXAM_PAPERS['vet-104-2-vet5'] = {
     "Borrelia burgdorferi",
     "Treponema cuniculi"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 大腸彎曲菌（Campylobacter coli）是微需氧的革蘭氏陰性彎曲桿菌，屬於變形菌門的彎曲菌目（Campylobacterales），外形雖呈弧形或海鷗翅狀，但不是螺旋體，不屬螺旋菌目。\n❌ (A) 鉤端螺旋體（Leptospira）是細長、末端鉤狀的螺旋體，傳統分類列於螺旋菌目（2021 年後的新分類另立 Leptospirales 目）。\n❌ (C) 伯氏疏螺旋體（Borrelia burgdorferi）是萊姆病的病原，典型的螺旋體。\n❌ (D) 兔梅毒螺旋體（Treponema cuniculi）屬梅毒螺旋體屬，同為螺旋菌目成員。\n📚 出處：《Veterinary Microbiology》螺旋體與彎曲菌的分類"
   },
   {
    "n": 6,
