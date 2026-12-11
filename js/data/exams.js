@@ -27362,7 +27362,7 @@ window.APP_EXAMS = [
   "subjName": "食品衛生與安全",
   "label": "115 年第一次　食品衛生與安全",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -27768,7 +27768,7 @@ window.APP_EXAMS = [
   "subjName": "公共衛生營養學",
   "label": "113 年第二次　公共衛生營養學",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
