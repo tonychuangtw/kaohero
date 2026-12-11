@@ -1,15 +1,15 @@
 STATUS: in-progress
 OBJECTIVE: 全站選擇題詳解已寫完（exp-stats 合計待寫 1 題）。現在三件：勘誤提醒、skip-recheck 複查、115 年申論參考架構；每天 07:00 自動上架 2 組。寫作由本線當班的引擎寫、走訂閱。
-NEXT_ACTION: ② 勘誤第 109 批起（待看：已上架 145 題、待上架 6,400 題）；⑤ docs/skip-recheck.md「其次」清單第 17 批起（剩 280 題）；⑥ 115 年申論參考架構 980 題
+NEXT_ACTION: ⑤ docs/skip-recheck.md「其次」清單第 17 批起（剩 280 題）；⑥ 115 年申論參考架構 980 題；② 勘誤已上架待看題 12/11 清到 0（第 114～120 批），待上架 6,398 題跟著上架排程再看
 VALIDATION: node test/test.js 全過、node test/lint.js 沒有輸出、每天 07:00 上架成功（~/.claude/daily-release.log）。數字一律照 node tools/exp-stats.js（與 exp-next.js 同判法、含關務）：已上架 4,800 卷 238,801 題、待寫 0、詳解待複核 0。
 BLOCKERS: 無。限時作答擴科等 Tony 用社會學寫一次（12/10 已送直連）。
 PATHS: 詳解 https://tony-plans.pages.dev/kaohero/explanations ；med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update 、申論 https://tony-plans.pages.dev/kaohero/essays 、題庫品質 https://tony-plans.pages.dev/kaohero/data-quality ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus；站台與題庫 https://tony-plans.pages.dev/kaohero/kaohero-site 、LINE 社群 https://tony-plans.pages.dev/kaohero/line-community 、每晚檢視 https://tony-plans.pages.dev/kaohero/nightly-review ；勘誤工作目錄 ~/.cache/kaohero/work（plan65.md、note64.txt／e64.txt 範例、mk.sh.py、commit.sh）
-UPDATED: 2026-12-11 08:45（台北）
+UPDATED: 2026-12-11 10:40（台北）
 
 ## 2026-12-10～11 復工與上架紀錄（原本擠在表頭，2026-12-11 夜檢 K5 移下來）
 
 - 12/11 04:22 worker 已收工（記帳士 7 題全部判定官方答案有疑義，改記 exp-skips，全站待寫 0）。上架照常。12/10 Tony 選 B，13:01～13:43 補完站上已上架卷空白題（37 卷 365 題、跳 11，已上架待寫 0）；14:23 Tony 選 A，14:23～17:06 3 條寫完待上架 192 卷 6,917 題、跳 161、失敗 0，全站待寫 0。19:20 Tony 選 A 恢復勘誤：第 65 批（關務 106、107）29 題提醒＋3 題改補詳解已上（14b0aa9b67、efd7ad6f63）；第 66 批記帳士、消防、導遊、會計法 16 題官方答案經核對成立，改補詳解。腳本小修照做。寫作由本線當班的引擎寫。
-- 12/11：③ 待上架卷 law-impact 已清 0（07:20）；⑤「先看」65 題全部複查完（標【12/11】：31 題補詳解、20 則勘誤提醒，其餘維持跳過並寫明原因）。
+- 12/11：② 勘誤第 109～120 批做完，已上架待看題 145 → 0（共補詳解 28 題、勘誤提醒 8 題、判定不寫 97 題；判定不寫的理由都記進 exp-skip-log）。③ 待上架卷 law-impact 已清 0（07:20）；⑤「先看」65 題全部複查完（標【12/11】：31 題補詳解、20 則勘誤提醒，其餘維持跳過並寫明原因）。
 
 ## 2026-12-11 修法核對清到 0（law-impact）
 
