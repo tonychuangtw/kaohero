@@ -75522,7 +75522,7 @@ window.APP_EXAMS = [
   "subjName": "稅務相關法規概要",
   "label": "113 年　記帳士　稅務相關法規概要",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
