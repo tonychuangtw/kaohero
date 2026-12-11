@@ -29644,7 +29644,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "115 年第一次　基礎醫學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -29672,7 +29672,7 @@ window.APP_EXAMS = [
   "subjName": "放射線器材學",
   "label": "115 年第一次　放射線器材學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -29700,7 +29700,7 @@ window.APP_EXAMS = [
   "subjName": "放射線治療原理與技術學",
   "label": "115 年第一次　放射線治療原理與技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -29868,7 +29868,7 @@ window.APP_EXAMS = [
   "subjName": "重症呼吸治療學",
   "label": "115 年　重症呼吸治療學",
   "n": 80,
-  "exp": 70,
+  "exp": 71,
   "mins": 60
  },
  {
