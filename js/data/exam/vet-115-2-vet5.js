@@ -702,7 +702,10 @@ window.APP_EXAM_PAPERS['vet-115-2-vet5'] = {
     "細頸囊蟲為寄生於犬、貓等肉食獸之胞狀絛蟲的幼蟲",
     "多胞囊蟲寄生在在牛、羊、馬腦及脊髓造成腦部病變"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案為 (B)，這個選項確實錯：人的無鈎絛蟲（牛肉絛蟲 Taenia saginata）幼蟲是牛肌肉內的牛囊尾蟲（Cysticercus bovis）；來自豬肌肉內豬囊尾蟲的是有鈎絛蟲（豬肉絛蟲 Taenia solium）。\n但選項 (D) 也不精確：寄生在牛、羊腦與脊髓造成神經症狀的是多頭絛蟲（Taenia multiceps）的腦多頭蚴（Coenurus cerebralis）；「多胞（多房）囊蟲」一般指多房性肝囊蟲（Echinococcus multilocularis 的幼蟲），病變在肝臟而不在腦。\n考試時仍以 (B) 為答案，但 (D) 的名稱應理解為多頭蚴之誤。",
+   "ref": [],
+   "checked": "2026-12-11"
   },
   {
    "n": 50,
@@ -855,7 +858,8 @@ window.APP_EXAM_PAPERS['vet-115-2-vet5'] = {
     "無法以異噁唑啉類（isoxazolines）殺滅蟲卵",
     "可用 fungizone 預防"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 犬疥癬（Sarcoptes scabiei var. canis）傳染性極高，患犬確診後必須同時治療所有密切接觸犬，否則無症狀帶蟲犬會成為再感染來源，是治療與預防的核心原則。\n❌ (A) 皮膚搔刮的陰性率高（約一半病例刮不到蟲），不是唯一可靠方法；臨床上要併用病史、耳足反射、血清學或治療反應試驗。\n❌ (C) 異噁唑啉類（afoxolaner、sarolaner、fluralaner）靠長效殺成蟲與幼蟲、中斷生命週期而治癒疥癬，臨床效果不取決於能否殺卵，把「無法殺蟲卵」當成本題要選的適當敘述並不恰當。\n❌ (D) fungizone（amphotericin B）是抗深層真菌藥，對疥蟎完全無效，也不能用於預防。\n📚 出處：Greene《Infectious Diseases of the Dog and Cat》疥癬症"
   },
   {
    "n": 61,
@@ -1009,7 +1013,8 @@ window.APP_EXAM_PAPERS['vet-115-2-vet5'] = {
     "為土壤和水中常見的腐生性真菌",
     "可經口感染"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 魚類水黴病（water molds）的感染途徑是游動孢子附著在受傷、擦傷或緊迫後黏液層受損的體表與鰓上，再長出菌絲侵入表皮，典型病灶是體表的白色棉絮狀菌叢，不是經口（消化道）感染。\n❌ (A) 水黴菌屬低溫性病原，水溫低（約攝氏 15 度以下）、魚體抵抗力與傷口癒合變慢的季節最容易發病。\n❌ (B) 主要病原為水黴屬 Saprolegnia sp.（另有 Achlya 等），魚卵與魚體都可能被侵襲。\n❌ (C) 它廣泛存在於土壤與淡水中、以有機物為生，屬腐生性的伺機性病原（現代分類歸卵菌 Oomycetes，水產疾病教材仍列在真菌性疾病）。\n📚 出處：Noga《Fish Disease: Diagnosis and Treatment》水黴病（saprolegniasis）"
   },
   {
    "n": 72,

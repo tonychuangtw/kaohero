@@ -423,7 +423,8 @@ window.APP_EXAM_PAPERS['vet-115-2-vet2'] = {
     "pimobendan",
     "digoxin"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) pimobendan 是典型的強心擴張劑（inodilator）：一方面抑制心肌 troponin C 的鈣敏化作用增強收縮力，另一方面抑制磷酸二酯酶 III（PDE3）使血管平滑肌內 cAMP 上升而擴張動、靜脈，同時達到增強心收縮力與降低前後負荷。\n❌ (A) nitroprusside 是 NO 供體型的強力動靜脈擴張劑，只降低前後負荷，本身沒有正性收縮力作用。\n❌ (B) dobutamine 是選擇性 β1 腎上腺素性作用劑，藥理定位是正性收縮力藥；血管作用不是其治療目的，且劑量提高時 α1 作用會使血管收縮，不被歸類為血管擴張劑。\n❌ (D) digoxin 抑制 Na-K ATPase 產生正性收縮力，並有減慢心室速率的副交感作用，但會使血管收縮而非擴張。\n📚 出處：Riviere & Papich《Veterinary Pharmacology and Therapeutics》心衰竭用藥"
   },
   {
    "n": 30,

@@ -29910,7 +29910,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫藥理學",
   "label": "115 年　獸醫藥理學",
   "n": 80,
-  "exp": 75,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -29952,7 +29952,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫傳染病學",
   "label": "115 年　獸醫傳染病學",
   "n": 80,
-  "exp": 75,
+  "exp": 77,
   "mins": 60
  },
  {
