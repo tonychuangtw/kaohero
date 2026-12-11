@@ -323,7 +323,10 @@ window.APP_EXAM_PAPERS['slp-109-2-slp6'] = {
     "會話示範（conversation modeling）",
     "語言示範（language modeling）"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案為 (A) 擴大性溝通輸入：溝通夥伴同時提供口語與輔具語音，讓孩子從兩個管道接收同一訊息。\n要注意 (B) 輔助性語言刺激的定義與它高度重疊——夥伴邊說話邊指著輔具上的符號示範，正是 aided language stimulation（Goossens' 等人）的標準做法；兩者在文獻裡常被當成同一類策略，差別只在前者強調輔具也發出語音。\n作答以 (A) 為準，不用把兩個名詞當成互斥。",
+   "ref": [],
+   "checked": "2026-12-11"
   },
   {
    "n": 23,
