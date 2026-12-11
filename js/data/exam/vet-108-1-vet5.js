@@ -1013,7 +1013,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet5'] = {
     "具有一個馬蹄型的核",
     "以銅離子長時間浸泡（隔天使用，使用三次）可有效殺死仔蟲（theronts）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 游動仔蟲（theronts）是海水白點蟲生活史中唯一對藥物敏感的階段，銅離子浸泡（維持游離銅約 0.15～0.20 ppm）可將其殺死；因為包囊期不受藥物影響，必須隔天重複投藥數次，涵蓋整個生活史才能斷絕感染（實務上要測游離銅濃度並視水溫延長療程）。\n❌ (A) 海水白點蟲是纖毛蟲（ciliate），體表布滿纖毛，不是鞭毛蟲。\n❌ (B) 它以高水溫（約 25～30℃）時最容易爆發，且在水族與海水養殖多見於夏秋，不是春夏為主的淡水白點病型態。\n❌ (C) 馬蹄形大核是淡水白點蟲（Ichthyophthirius multifiliis）的特徵，海水白點蟲的大核呈串珠狀分成四節。\n📚 出處：University of Florida IFAS《Cryptocaryon irritans Infections in Marine Fish》"
   },
   {
    "n": 73,

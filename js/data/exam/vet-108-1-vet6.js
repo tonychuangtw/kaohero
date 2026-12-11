@@ -1012,7 +1012,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet6'] = {
     "巴西出血熱（Brazilian hemorrhagic fever）",
     "淋巴球性脈絡叢腦膜炎（Lymphocytic choriomeningitis）"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 克里米亞剛果出血熱病毒屬內羅畢病毒屬（Nairovirus），傳統分類列在崩芽病毒科，由硬蜱（Hyalomma 屬）傳播，屠宰與照護病人時可經血液傳染（註：2019 年起的新分類改列 Bunyavirales 目下的 Nairoviridae 科）。\n❌ (B) 阿根廷出血熱由胡寧病毒（Junín virus）引起，屬砂狀病毒科（Arenaviridae），以野鼠為宿主。\n❌ (C) 巴西出血熱由 Sabiá 病毒引起，同樣屬砂狀病毒科。\n❌ (D) 淋巴球性脈絡叢腦膜炎病毒也是砂狀病毒科成員，經家鼠與寵物鼠傳染。\n📚 出處：《Veterinary Virology》蟲媒病毒與出血熱病毒的分類"
   },
   {
    "n": 73,
