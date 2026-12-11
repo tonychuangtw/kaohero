@@ -7,6 +7,7 @@
 #      還沒寫完 → 今天不放，回報差幾題；queue 空了 → 回報一次「待上架區空了，該備下一種考試」
 #   2) moex-watch.py：考選部出了本站已收考試的新考期 → 詢問 Tony，明確同意後才轉檔上架
 #   3) corr-watch.py：剛收的考試（tools/corr-watch.json）每天補抓更正答案，抓到就跟題庫核對、叫本線查證
+#   4) note-ref.py：勘誤提醒 q.ref 的條號逐條對全國法規資料庫，對不上就通知（條號掰錯等於教錯）
 # 一天放 PER_DAY 組（2026-12-07 Tony #FTVG「每天2組」），年度由新到舊、碰到沒寫完的就停，一次部署
 #
 # 失敗一定要報（2026-12-08）：以前 commit、push、部署失敗都只寫 log，照樣回報「上架」。現在：
@@ -188,4 +189,10 @@ if [ -n "$CORR" ]; then
 請對原始更正答案檔逐題查證，改題庫的答案與詳解，測過提交，再在頻道回報。" >> "$LOG" 2>&1 || log "喚醒失敗"
   fi
 fi
+# ---- 4) 勘誤提醒的依據條號對不對（0 token，約 6 秒；2026-12-11 夜檢）----
+REF=$(timeout 300 python3 -I tools/note-ref.py 2>> "$LOG") || say "🔴 勘誤依據條號有對不上的，請查：
+$(sed -n '2,8p' <<< "$REF")
+全部清單：cd ~/TelegramClaude/kaoguhero && python3 -I tools/note-ref.py"
+log "勘誤依據：$(head -1 <<< "$REF")"
+
 exit $RC
