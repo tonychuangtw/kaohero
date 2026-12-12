@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 spec = importlib.util.spec_from_file_location('law', os.path.join(ROOT, 'tools/law.py'))
 law = importlib.util.module_from_spec(spec); spec.loader.exec_module(law)
 # 全國法規資料庫查不到、但是正當依據的來源（整部放行，條號不查）
-OK = ('準則公報', '報導準則', '管理手冊', '公約', '解釋', '釋字', '函釋', '會計準則', '公報', '要點', '範本', '指引')
+OK = ('準則公報', '報導準則', '管理手冊', '公約', '解釋', '釋字', '函釋', '會計準則', '公報', '要點', '範本', '指引', 'SOLAS', '標明方法')   # 12/12：國際海上人命安全公約、屠宰衛生檢查合格標誌及標明方法（農業部公告）
 
 def notes():
     """用 node 讀題庫（js 檔是 window.APP_EXAM_PAPERS 的賦值，不是 JSON）→ [[pid, 題號, ref…]]"""

@@ -16,14 +16,18 @@ OUT=$(python3 tools/law-watch.py 2>> "$LOG") || { git checkout -q -- js/data/exa
 log "$OUT"
 ES=$(python3 tools/law-watch.py --essay 2>> "$LOG") || ES="申論參考架構的條號沒掃成，看紀錄"
 log "$ES"
-node test/test.js >> "$LOG" 2>&1 || { git checkout -q -- js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json; (cd "$PLANS" && git checkout -q -- kaohero/data-quality.md); fail "測試沒過，已退回"; }
-git add js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json
+# 12/12 夜檢：law-impact 一變，noexp.js 的 lawrev（作答頁「詳解待複核」）與靜態頁要跟著重產，不然下一次 daily-release 退回時會留下改過的 noexp.js
+node tools/build-index.js --write >> "$LOG" 2>&1 && node tools/build-pages.js --write >> "$LOG" 2>&1 || { git checkout -q -- js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json js/data/exams.js js/data/noexp.js exam sitemap.xml; fail "重產索引或靜態頁失敗"; }
+RE=$(python3 tools/essay-grade.py --ref-errors 2>/dev/null | tail -1)
+node test/test.js >> "$LOG" 2>&1 || { git checkout -q -- js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json js/data/exams.js js/data/noexp.js exam sitemap.xml; (cd "$PLANS" && git checkout -q -- kaohero/data-quality.md); fail "測試沒過，已退回"; }
+git add js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json js/data/exams.js js/data/noexp.js exam sitemap.xml
 git diff --cached --quiet || { git commit -qm "[kaohero] 每月修法比對$CO" && git pull -q --rebase && git push -q || fail "提交或推送失敗"; }
 (cd "$PLANS" && git add kaohero/data-quality.md && { git diff --cached --quiet || { git commit -qm "[kaohero] 修法影響清單更新$CO" && git push -q; }; }) || fail "案子頁推送失敗"
 MSG=""
 [[ "$OUT" == "條文有變 0 條（0 部）"* && "$OUT" != *改名* ]] || MSG="$(head -1 <<< "$OUT")。"
 DUE=$(grep '^這次起施行' <<< "$OUT"); [ -n "$DUE" ] && MSG="$MSG"$'\n'"$DUE"
 [[ "$ES" == *" 0 題" ]] || MSG="$MSG"$'\n'"$(head -6 <<< "$ES")"
+[[ "$RE" == 待查* ]] && MSG="$MSG"$'\n'"申論批改指出的參考架構錯誤：$RE（python3 tools/essay-grade.py --ref-errors）"
 [ -n "$MSG" ] || exit 0
 "$TG" kaohero <<< "📜 這個月的修法比對：$MSG
 這些是可能過時，還沒逐題看。清單：https://tony-plans.pages.dev/kaohero/data-quality"
