@@ -5,7 +5,7 @@
   python3 tools/essay-grade.py --summary          立刻依全部存檔整理常漏的地方
 參考架構是本站 AI 寫的，只當輔助；法條以全國法規資料庫原文為準（tools/law.py 自動附上）。
 每題批完存 ~/.cache/kaohero/work/essay-mine/graded/<時間>-<科目>-<年>-<題>.json（不進 git）；累計每滿 5 題，最後多印一段「常漏的地方」（2026-12-09 Tony #4A）。
-  同一份答案重批不重複存；常漏整理分科、每科只看最近 20 題。參考架構可能有錯的記進 essay-mine/ref-errors.jsonl 等修。
+  同一份答案重批不重複存；常漏整理分科、每科只看最近 20 題。參考架構可能有錯的記進 essay-mine/ref-errors.jsonl 等修，`--ref-errors` 列出還沒修的。
   --no-save 不存檔（測試用）；--dir <目錄> 換存檔目錄（測試用，test/essay-grade-test.py）。"""
 import argparse, hashlib, importlib.util, json, os, re, subprocess, sys, tempfile
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -141,6 +141,13 @@ def split(parts):
 if __name__ == '__main__':
     _opts()
     if sys.argv[1:2] == ['--summary']: print(summary()); sys.exit()
+    if sys.argv[1:2] == ['--ref-errors']:   # 12/12 夜檢：批改時指出「參考架構可能有錯」、還沒修的
+        f = os.path.join(os.path.dirname(MINE), 'ref-errors.jsonl'); n = 0
+        for ln in (open(f) if os.path.exists(f) else []):
+            r = json.loads(ln)
+            if r.get('fixed'): continue
+            n += 1; print(f"■ {r['key']} {r['roc']} 年第 {r['n']} 題（{r['at']}）"); [print('  - ' + e) for e in r['ref_errors']]
+        print(f'待查 {n} 筆（查證後真的錯就改題庫，再把那行的 fixed 改 true）' if n else '沒有待查的參考架構錯誤'); sys.exit()
     if sys.argv[1:2] == ['--paste']:
         fs = [open(f).read().strip('\n') for f in sys.argv[2:] if f != '--list']
         s, hs = split(fs)
