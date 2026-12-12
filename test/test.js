@@ -106,6 +106,7 @@ let expN = 0, expBad = [];
 EXAMS.forEach(e => {
   const p = window.APP_EXAM_PAPERS[e.id]; if (!p) return;
   p.qs.forEach(q => {
+    if (q.exp && q.note) expBad.push(e.id + '#' + q.n + ' 同時有詳解與勘誤提醒 q.note → 詳解寫好了就刪 note（set-exp.js 寫入時會自動刪）');
     if (!q.exp) return;
     expN++;
     const LAB = ['A', 'B', 'C', 'D'];
@@ -181,6 +182,20 @@ EXAMS.forEach(e => {
   const c = churn(7);
   ok(c.length === 0, `沒有「7 天內跳過又放回超過一次」的題（${c.slice(0, 8).join(' ') || '無'}${c.length > 8 ? ' …共 ' + c.length : ''}；` +
     `這種題人工核完直接寫詳解或勘誤，不要再丟回 worker，exp-skip-add 已標 lock）`);
+}
+
+// 勘誤提醒的查證日與依據（2026-12-11 夜檢：vet-109-1-vet6 #24 依據被清空，修法比對永遠抓不到）
+{
+  const noChk = [], noRef = [];
+  EXAMS.forEach(e => { const p = window.APP_EXAM_PAPERS[e.id]; if (p) p.qs.forEach(q => {
+    if (!q.note) return;
+    if (!q.checked) noChk.push(e.id + '#' + q.n);
+    if (!(q.ref && q.ref.length) && /第\s*[\d一二三四五六七八九十百]+(-\d+)?\s*條/.test(q.note)) noRef.push(e.id + '#' + q.n);
+  }); });
+  // 舊勘誤（2026-09～11 寫的）沒有 checked 欄；只准減不准增，重新查證過的用 set-note.js 寫回就會帶 checked
+  const NOCHK_MAX = 385;   // 12/12 已上架卷的數字
+  ok(noChk.length <= NOCHK_MAX, `勘誤提醒缺查證日 checked 的題不增加（${noChk.length}，上限 ${NOCHK_MAX}；新寫的勘誤一律經 tools/set-note.js，它會要求 checked）`);
+  ok(!noRef.length, `勘誤提醒引了條號就要有依據 q.ref（${noRef.slice(0, 8).join(' ') || '無'}；用 set-note.js 補 ref，不在全國法規的寫名稱，例 ["屠宰衛生檢查合格標誌及標明方法"]）`);
 }
 
 let voidN = 0, altN = 0;

@@ -404,7 +404,7 @@ PY
   # 只 add 存在的路徑：待上架區的卷沒有 exam/<pid> 靜態頁，路徑不存在 git add 會整個失敗、什麼都沒暫存，
   # commit 就靜默失敗（2026-11-05 不動產經紀人／記帳士 97 卷全部沒 commit，靠 04:00 存檔才收進 git）
   addp=(); for x in "${PIDS[@]/%/.js}" ; do addp+=("js/data/exam/$x"); done
-  for x in js/data/exams.js js/data/noexp.js "${PIDS[@]/#/exam/}" sitemap.xml tools/exp-skips.json PROGRESS.md; do [ -e "$x" ] && addp+=("$x"); done
+  for x in js/data/exams.js js/data/noexp.js "${PIDS[@]/#/exam/}" sitemap.xml tools/exp-skips.json tools/exp-skip-log.json PROGRESS.md; do [ -e "$x" ] && addp+=("$x"); done
   # git 失敗不再吞掉（2026-12-10 夜檢）：add／commit／push 失敗就記 log、TG 告警、停掉這一條，詳解留在工作目錄等人補 commit
   gitfail() { log "🔴 $pid git $1 失敗：$(tail -c 300 "$T/git.err" 2>/dev/null | tr '\n' ' ')"; report "🔴 $(now) 詳解批次第 ${INST:-1} 條停下：$pid 的 git $1 失敗（紀錄 ~/.claude/exp-worker.log）。詳解在工作目錄，補 commit 後再開"; exit 1; }
   git add "${addp[@]}" 2> "$T/git.err" || gitfail add

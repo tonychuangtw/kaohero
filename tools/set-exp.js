@@ -56,6 +56,8 @@ Object.keys(byPid).forEach(pid => {
     // test/test.js 要求 ✅／❌ 後面有一個半形空格再接括號，這裡統一正規化，
     // 免得寫的時候少打空格、要等到跑 test 才發現（2026-09-04）
     q.exp = e.replace(/^✅\s*\(/gm, '✅ (').replace(/^❌\s*\(/gm, '❌ ('); done++;
+    // 有詳解就不留勘誤提醒（12/11 夜檢：den-112-2-dent6 #63 兩者並存，統計差 1 題）；ref 留給修法比對
+    if (q.note) { delete q.note; delete q.checked; }
   });
   if (WRITE && !errs.length) {
     const head = fs.readFileSync(f, 'utf8').split('window.APP_EXAM_PAPERS =')[0];
