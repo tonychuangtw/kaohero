@@ -1,10 +1,10 @@
 STATUS: paused
 OBJECTIVE: 全站選擇題詳解已寫完（exp-stats 合計待寫 1 題）。現在三件：勘誤提醒、skip-recheck 複查、115 年申論參考架構；每天 07:00 自動上架 2 組。寫作由本線當班的引擎寫、走訂閱。
-NEXT_ACTION: ⑥ 申論參考架構（剩 835 題）12/11 Tony 指示暫停，只在「當週額度快重置前一兩天且還剩很多」時才恢復寫；平時不主動寫。② 勘誤已上架待看題 12/11 清到 0（第 114～120 批），待上架 6,398 題跟著上架排程再看
-VALIDATION: node test/test.js 全過（12/12 起含申論批改的 essay-grade-test.py、essay-paste-test.py）、node test/lint.js 沒有輸出、每天 07:00 上架成功（~/.claude/daily-release.log）。數字一律照 node tools/exp-stats.js（與 exp-next.js 同判法、含關務）：已上架 4,800 卷 238,801 題、待寫 0、詳解待複核 0。
+NEXT_ACTION: ⑥ 申論參考架構（剩 835 題）12/11 Tony 指示暫停，只在「當週額度快重置前一兩天且還剩很多」時才恢復寫；平時不主動寫。② 勘誤已上架待看 37 題（12/11 清到 0 後新上架帶進來的），待上架 6,295 題跟著上架排程再看；④ 詳解待複核 430 題（12/11 判定抽查錯 2／40，整批退回，要逐題重核：python3 tools/law-review.py --year 113）
+VALIDATION: node test/test.js 全過（12/12 起含申論批改的 essay-grade-test.py、essay-paste-test.py）、node test/lint.js 沒有輸出、每天 07:00 上架成功（~/.claude/daily-release.log）。數字一律照 node tools/exp-stats.js（與 exp-next.js 同判法、含關務）：已上架 4,810 卷 239,361 題、待寫 0、詳解待複核 430（12/12）。
 BLOCKERS: 申論參考架構依 12/11 Tony 指示暫停（等週額度將重置且剩餘充裕才恢復）。限時作答擴科等 Tony 用社會學寫一次（12/10 已送直連）。
-PATHS: 詳解 https://tony-plans.pages.dev/kaohero/explanations ；med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update 、申論 https://tony-plans.pages.dev/kaohero/essays 、題庫品質 https://tony-plans.pages.dev/kaohero/data-quality ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus；站台與題庫 https://tony-plans.pages.dev/kaohero/kaohero-site 、LINE 社群 https://tony-plans.pages.dev/kaohero/line-community 、每晚檢視 https://tony-plans.pages.dev/kaohero/nightly-review ；勘誤工作目錄 ~/.cache/kaohero/work（plan65.md、note64.txt／e64.txt 範例、mk.sh.py、commit.sh）
-UPDATED: 2026-12-11 23:40（台北）
+PATHS: 詳解 https://tony-plans.pages.dev/kaohero/explanations ；med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update 、申論 https://tony-plans.pages.dev/kaohero/essays 、題庫品質 https://tony-plans.pages.dev/kaohero/data-quality ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus；站台與題庫 https://tony-plans.pages.dev/kaohero/kaohero-site 、LINE 社群 https://tony-plans.pages.dev/kaohero/line-community 、每晚檢視 https://tony-plans.pages.dev/kaohero/nightly-review ；勘誤工作目錄 ~/.cache/kaohero/work（plan65.md、note64.txt／e64.txt 範例、mk.sh.py、commit.sh） ；付費與金流 https://tony-plans.pages.dev/kaohero/monetization
+UPDATED: 2026-12-12 08:34（台北）
 
 ## 2026-12-10～11 復工與上架紀錄（原本擠在表頭，2026-12-11 夜檢 K5 移下來）
 

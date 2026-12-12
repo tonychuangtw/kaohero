@@ -137,7 +137,7 @@ release() {
   else
     paths=$(for p in $PIDS; do echo -n " /exam/$p/"; done)
     node tools/indexnow-ping.mjs / /exam/ /mock/ $paths >> "$LOG" 2>&1 || log "IndexNow 失敗"
-    say "🆕 每日小更新：上架 $K 組「$NAME」，共 $n 卷、$nq 題$([ "$blank" -gt 0 ] && echo "，其中 $blank 題沒有詳解")$([ "${law:-0}" -gt 0 ] && echo "，$law 題引的法條修過、還沒查")。新卷網址都打得開。待上架區還有 $rem 組。https://kaohero.com/exam/$note"
+    say "🆕 每日小更新：上架 $K 組「$NAME」，共 $n 卷、$nq 題$([ "$blank" -gt 0 ] && echo "，其中 $blank 題沒有詳解")$([ "${law:-0}" -gt 0 ] && echo "，$law 題引的法條修過、還沒查")。新卷網址都打得開。待上架區還有 $rem 組。$(node tools/release-next.js --upcoming-notes 2>/dev/null)。https://kaohero.com/exam/$note"
   fi
   # 剩 7 組只提醒（12/08 Tony 決定不擴新類科，只追新考期、補跳過的題；不再派工備下一種考試）
   if [ "$rem" -le 7 ] && [ $((rem + K)) -gt 7 ]; then
@@ -194,5 +194,7 @@ REF=$(timeout 300 python3 -I tools/note-ref.py 2>> "$LOG") || say "🔴 勘誤�
 $(sed -n '2,8p' <<< "$REF")
 全部清單：cd ~/TelegramClaude/kaoguhero && python3 -I tools/note-ref.py"
 log "勘誤依據：$(head -1 <<< "$REF")"
+# ---- 5) 申論參考架構該不該恢復寫（0 token；2026-12-11 Tony 暫停，週額度快重置又剩很多才提醒一次）----
+[ $DRY = 0 ] && [ -f tools/essay-ref-resume-check.sh ] && log "申論復工：$(RESUME_TGSEND="$TG" RESUME_MARK="${RESUME_MARK:-$HOME/.cache/kaohero/essay-ref-resume.notified}" bash tools/essay-ref-resume-check.sh 2>&1 | tail -1)"
 
 exit $RC

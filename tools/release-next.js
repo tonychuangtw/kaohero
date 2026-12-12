@@ -8,6 +8,7 @@
          node tools/release-next.js --law [--week|--year 113] [--json] [pid…]  這幾卷（不給＝整個佇列）有幾題引的法條修過、還沒查（law-impact.json）
          node tools/release-next.js --promote-ready  詳解寫完的 preparing 組移進佇列（exp-worker 叫的）；哪組先寫完就先移
          node tools/release-next.js --blank <pid…>  這幾卷有幾題沒有詳解也沒有勘誤（上架通知用）
+         node tools/release-next.js --upcoming-notes [天數，預設 7] [--json]  接下來幾天要上架的卷還有幾題空白、哪幾科最多（日報一行；先補這些科）
    上架順序：年度由新到舊，同年照佇列裡的先後（2026-12-08 Tony #NQO7）。每次讀檔都排一次，入列時不用管位置。
    「準備好」＝那組每一卷都沒有「可寫但未寫」的題（判法同 exp-next.js：排除廢題、多答案、exp-skips 記過的題）。
    輸出一行 JSON：{name, pids, ready, left, queued}；--pop 成功時多 popped:true。 */
@@ -86,6 +87,27 @@ function workLeft() {
     if (q) t = `，照最近 ${r.length} 卷的速度，3 條同時寫約 ${Math.ceil(left * s(3) / q / 3600 / 3)} 小時，用量約等於 API 牌價 US$${Math.round(left * s(2) / q)}`;
   } catch {}
   return `還沒寫的詳解 ${left.toLocaleString()} 題${t}。`;
+}
+
+if (args.includes('--upcoming-notes')) {   // 2026-12-11 夜檢：上架前預警
+  const days = +(args.find(a => /^\d+$/.test(a)) || 7), groups = Q.queue.slice(0, (+process.env.PER_DAY || 2) * days);
+  const bySubj = {}; let blank = 0, total = 0;
+  for (const g of groups) for (const pid of g.pids) {
+    const f = path.join(ROOT, 'js/data/exam', pid + '.js');
+    if (!fs.existsSync(f)) continue;
+    require(f);
+    const p = window.APP_EXAM_PAPERS[pid], b = p.qs.filter(q => !q.exp && !q.note && !q.void && !q.alt).length;
+    total += p.qs.length; blank += b;
+    const k = (p.title || pid).replace(/^\d+\s*年(第[一二]次)?\s*/, '').trim();
+    const o = bySubj[k] || (bySubj[k] = { subj: k, blank: 0, total: 0 });
+    o.blank += b; o.total += p.qs.length;
+  }
+  const top = Object.values(bySubj).filter(o => o.blank).sort((a, b) => b.blank / b.total - a.blank / a.total || b.blank - a.blank).slice(0, 3);
+  const r = { days, groups: groups.length, total, blank, top };
+  if (args.includes('--json')) console.log(JSON.stringify(r));
+  else console.log(`接下來 ${days} 天（${groups.length} 組、${total} 題）有 ${blank} 題空白（沒詳解也沒勘誤）`
+    + (top.length ? '，空白比例最高：' + top.map(o => `${o.subj} ${o.blank}／${o.total}`).join('、') : ''));
+  process.exit(0);
 }
 
 if (args.includes('--blank')) {

@@ -16,7 +16,7 @@ git clone -q "$W/origin.git" "$W/repo"
 cd "$W/repo"
 [ "$(git rev-parse --show-toplevel)" != "$SRC" ] || { echo "🔴 竟然在正式 repo 裡，停下"; exit 1; }
 git config user.name t; git config user.email t@example.invalid
-cp "$SRC"/tools/{daily-release.sh,release-next.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json} tools/
+cp "$SRC"/tools/{daily-release.sh,essay-ref-resume-check.sh,release-next.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json} tools/
 cp "$SRC/test/test.js" test/
 printf '#!/bin/bash\ncat >> "%s/tg.txt"\n' "$W" > "$W/tg.sh"
 printf '#!/bin/bash\necho "$*" >> "%s/wake.txt"\n' "$W" > "$W/wake.sh"
@@ -28,7 +28,7 @@ printf '#!/bin/bash\n[ -f "%s/DEPLOY_FAIL" ] && exit 1\nrsync -a --delete --excl
 mkdir "$W/site"
 git add -A; git commit -q -m base; git push -q
 python3 -m http.server $PORT --bind 127.0.0.1 -d "$W/site" >/dev/null 2>&1 & SRV=$!
-export RELEASE_LOG="$W/log.txt" RELEASE_CACHE="$W/cache" RELEASE_SITE=http://127.0.0.1:$PORT RELEASE_TG="$W/tg.sh" RELEASE_WAKE="$W/wake.sh" RELEASE_WAIT=1 RELEASE_LOCKWAIT=2
+export RELEASE_LOG="$W/log.txt" RELEASE_CACHE="$W/cache" RELEASE_SITE=http://127.0.0.1:$PORT RELEASE_TG="$W/tg.sh" RELEASE_WAKE="$W/wake.sh" RELEASE_WAIT=1 RELEASE_LOCKWAIT=2 RESUME_MARK="$W/cache/resume.mark"
 BASE=$(git rev-parse HEAD); F=0
 inrepo() { [ "$(pwd -P)" = "$(cd "$W/repo" 2>/dev/null && pwd -P)" ] || { echo "🔴 測試目錄不見了（別的 release-test 刪掉？），停下，不在正式 repo 做任何事"; exit 1; }; }
 reset() { inrepo; git reset -q --hard "$BASE"; git clean -fdq; git push -qf; rm -f "$W/DEPLOY_FAIL" .git/hooks/pre-commit "$W/origin.git/hooks/pre-receive"; rm -rf "$W/site"/*; : > "$W/tg.txt"; }
