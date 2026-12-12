@@ -337,6 +337,50 @@ window.APP_CATS = [
       ]
      }
     ]
+   },
+   {
+    "id": "slp",
+    "name": "語言治療師",
+    "icon": "🗣️",
+    "live": true,
+    "note": "專技高考語言治療師考試（單一階段六科）",
+    "stages": [
+     {
+      "no": 1,
+      "name": "專技高考",
+      "note": "",
+      "subjects": [
+       "slp1",
+       "slp2",
+       "slp3",
+       "slp4",
+       "slp5",
+       "slp6"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "aud",
+    "name": "聽力師",
+    "icon": "👂",
+    "live": true,
+    "note": "專技高考聽力師考試（單一階段六科）",
+    "stages": [
+     {
+      "no": 1,
+      "name": "專技高考",
+      "note": "",
+      "subjects": [
+       "aud1",
+       "aud2",
+       "aud3",
+       "aud4",
+       "aud5",
+       "aud6"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -30149,6 +30193,174 @@ window.APP_EXAMS = [
   "label": "115 年　低視力學",
   "n": 50,
   "exp": 46,
+  "mins": 60
+ },
+ {
+  "id": "slp-115-2-slp1",
+  "cat": "medical",
+  "exam": "slp",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "slp1",
+  "subjName": "基礎言語科學",
+  "label": "115 年　基礎言語科學",
+  "n": 50,
+  "exp": 47,
+  "mins": 60
+ },
+ {
+  "id": "slp-115-2-slp2",
+  "cat": "medical",
+  "exam": "slp",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "slp2",
+  "subjName": "神經性溝通障礙學",
+  "label": "115 年　神經性溝通障礙學",
+  "n": 50,
+  "exp": 45,
+  "mins": 60
+ },
+ {
+  "id": "slp-115-2-slp3",
+  "cat": "medical",
+  "exam": "slp",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "slp3",
+  "subjName": "兒童語言障礙學",
+  "label": "115 年　兒童語言障礙學",
+  "n": 50,
+  "exp": 45,
+  "mins": 60
+ },
+ {
+  "id": "slp-115-2-slp4",
+  "cat": "medical",
+  "exam": "slp",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "slp4",
+  "subjName": "嗓音與吞嚥障礙學",
+  "label": "115 年　嗓音與吞嚥障礙學",
+  "n": 50,
+  "exp": 46,
+  "mins": 60
+ },
+ {
+  "id": "slp-115-2-slp5",
+  "cat": "medical",
+  "exam": "slp",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "slp5",
+  "subjName": "構音與語暢障礙學",
+  "label": "115 年　構音與語暢障礙學",
+  "n": 50,
+  "exp": 46,
+  "mins": 60
+ },
+ {
+  "id": "slp-115-2-slp6",
+  "cat": "medical",
+  "exam": "slp",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "slp6",
+  "subjName": "溝通障礙總論",
+  "label": "115 年　溝通障礙總論",
+  "n": 50,
+  "exp": 48,
+  "mins": 60
+ },
+ {
+  "id": "aud-115-2-aud1",
+  "cat": "medical",
+  "exam": "aud",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "aud1",
+  "subjName": "基礎聽力科學",
+  "label": "115 年　基礎聽力科學",
+  "n": 50,
+  "exp": 43,
+  "mins": 60
+ },
+ {
+  "id": "aud-115-2-aud2",
+  "cat": "medical",
+  "exam": "aud",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "aud2",
+  "subjName": "行為聽力學",
+  "label": "115 年　行為聽力學",
+  "n": 50,
+  "exp": 44,
+  "mins": 60
+ },
+ {
+  "id": "aud-115-2-aud3",
+  "cat": "medical",
+  "exam": "aud",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "aud3",
+  "subjName": "電生理聽力學",
+  "label": "115 年　電生理聽力學",
+  "n": 50,
+  "exp": 46,
+  "mins": 60
+ },
+ {
+  "id": "aud-115-2-aud4",
+  "cat": "medical",
+  "exam": "aud",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "aud4",
+  "subjName": "聽覺輔具原理與實務學",
+  "label": "115 年　聽覺輔具原理與實務學",
+  "n": 50,
+  "exp": 44,
+  "mins": 60
+ },
+ {
+  "id": "aud-115-2-aud5",
+  "cat": "medical",
+  "exam": "aud",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "aud5",
+  "subjName": "聽覺與平衡系統之創健與復健學",
+  "label": "115 年　聽覺與平衡系統之創健與復健學",
+  "n": 50,
+  "exp": 46,
+  "mins": 60
+ },
+ {
+  "id": "aud-115-2-aud6",
+  "cat": "medical",
+  "exam": "aud",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "aud6",
+  "subjName": "聽語溝通障礙學",
+  "label": "115 年　聽語溝通障礙學",
+  "n": 50,
+  "exp": 48,
   "mins": 60
  },
  {
