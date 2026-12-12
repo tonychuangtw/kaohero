@@ -198,6 +198,12 @@ EXAMS.forEach(e => {
   ok(!noRef.length, `勘誤提醒引了條號就要有依據 q.ref（${noRef.slice(0, 8).join(' ') || '無'}；用 set-note.js 補 ref，不在全國法規的寫名稱，例 ["屠宰衛生檢查合格標誌及標明方法"]）`);
 }
 
+// 申論批改工具的單元測試（2026-12-11 夜檢：VALIDATION 沒跑它，改壞了不會發現）
+for (const t of ['essay-grade-test.py', 'essay-paste-test.py']) {
+  const r = require('child_process').spawnSync('python3', [require('path').join(__dirname, t)], { encoding: 'utf8', timeout: 60000 });
+  ok(r.status === 0, `test/${t} 通過（${(r.stdout + r.stderr).trim().split('\n').slice(-3).join(' / ')}）`);
+}
+
 let voidN = 0, altN = 0;
 EXAMS.forEach(e => { const p = window.APP_EXAM_PAPERS[e.id]; if (p) p.qs.forEach(q => { if (q.void) voidN++; if (q.alt) altN++; }); });
 console.log(`  分類 ${CATS.length}、卷數 ${EXAMS.length}、題數 ${EXAMS.reduce((a, b) => a + b.n, 0)}、` +
