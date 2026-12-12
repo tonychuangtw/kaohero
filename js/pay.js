@@ -183,6 +183,8 @@
         var nm = p.needSubject ? (pick.options[pick.selectedIndex] || {}).text : '';
         checkout(p.code, sid, (nm || '').split('　')[0], b);
       });
+      // 牆關著時後端只放站長建單（2026-12-11 夜檢），一般人按了只會失敗，先停用
+      if (!state.paywall && !window.KH_OWNER) { b.disabled = true; b.textContent = T('試營運中，暫不收費'); }
       var br = el('div', 'btnrow'); br.appendChild(b);
       card.appendChild(br);
       pan.appendChild(card);

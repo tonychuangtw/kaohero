@@ -327,6 +327,7 @@
     '一次買斷 ': 'One-off purchase, ',
     ' 天，不自動續約、不綁信用卡。': ' days. No auto-renewal, no card kept on file.',
     '前往付款': 'Go to payment',
+    '試營運中，暫不收費': 'Free during trial — no payment yet',
     '前往付款…': 'Going to payment…',
     '付款與退款': 'Payment and refunds',
     '付款方式': 'Payment method',

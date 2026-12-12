@@ -200,7 +200,8 @@
     xhr.onload = function () {
       var owner = false;
       try { owner = !!JSON.parse(xhr.responseText).owner; } catch (e) {}
-      showAdminLink(xhr.status >= 200 && xhr.status < 300 && owner);
+      window.KH_OWNER = xhr.status >= 200 && xhr.status < 300 && owner;   // pay.js：牆關著只有站長能按付款
+      showAdminLink(window.KH_OWNER);
     };
     xhr.onerror = function () { showAdminLink(false); };
     xhr.send();
