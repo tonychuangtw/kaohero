@@ -15,6 +15,18 @@ import json, os, re, subprocess, sys, time, difflib
 sys.path.insert(0, os.path.dirname(__file__)); import law
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
 OK = 'tools/law-checked.json'
+KEY = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)+#\d+')
+def qtext(src, n):
+    js = "global.window={};eval(require('fs').readFileSync(0,'utf8'));const p=Object.values(window.APP_EXAM_PAPERS)[0];const q=p.qs.find(q=>q.n==%d)||{};console.log(JSON.stringify([q.exp||'',q.note||'']))" % n
+    return subprocess.run(['node', '-e', js], input=src, capture_output=True, text=True).stdout
+def changed(k):
+    """這題的詳解／勘誤跟 48 小時前（工作目錄含未提交的改動）比有沒有不同。"""
+    pid, n = k.split('#'); f = f'js/data/exam/{pid}.js'
+    if not os.path.exists(f): return False
+    revs = subprocess.run(['git', 'log', '--format=%H', '--since=48.hours', '--', f], capture_output=True, text=True).stdout.split()
+    base = (revs[-1] + '^') if revs else 'HEAD'
+    old = subprocess.run(['git', 'show', f'{base}:{f}'], capture_output=True, text=True).stdout
+    return bool(old) and qtext(old, int(n)) != qtext(open(f).read(), int(n))
 def tw(): return time.strftime('%Y-%m-%d', time.gmtime(time.time() + 8 * 3600))
 def sents(t): return [x for x in re.split(r'(?<=[。；：])|\n', t or '') if x.strip()]
 def diff(old, new):
@@ -27,12 +39,22 @@ def diff(old, new):
 def main():
     a = sys.argv[1:]
     if a[:1] == ['--ok']:
-        why = a[a.index('--why') + 1] if '--why' in a else ''
+        # 2026-12-12 夜檢 12/11：舊版把「含 # 的參數」都當題號，--why 裡有 pid#n 時整段說明被記成一筆（8 筆壞資料）；
+        # 也曾把整批題都標 --fixed（678 筆，實際有改的約 360）。改用 argparse 檢查題號格式，--fixed 只收真的改過詳解／勘誤的題。
+        import argparse
+        ap = argparse.ArgumentParser(prog='law-review.py --ok')
+        ap.add_argument('keys', nargs='+'); ap.add_argument('--fixed', action='store_true'); ap.add_argument('--why', required=True)
+        o = ap.parse_args(a[1:])
+        bad = [k for k in o.keys if not KEY.fullmatch(k)]
+        if bad: sys.exit('題號格式要是 pid#n（例 cus-112-1-cusb006#30），這些不是：' + '、'.join(x[:40] for x in bad))
         # 12/10 夜檢抽查：舊的 166 筆只有套用句，抽 20 題錯 2 題（法院組織法 90→91 錄音錄影）。以後每筆都要寫條文要點
-        if len(why) < 8: sys.exit('--why 必填：寫這題對到的條文要點（例：「91 條已刪審判長許可錄音，(A) 改寫」），至少 8 個字')
-        ks = [x for x in a[1:] if '#' in x]; C = json.load(open(OK)) if os.path.exists(OK) else {}
-        for k in ks: C[k] = dict(d=tw(), r='fixed' if '--fixed' in a else 'ok', **({'why': why} if why else {}))
-        json.dump(dict(sorted(C.items())), open(OK, 'w'), ensure_ascii=False, indent=0); return print('記了', len(ks), '題，累計', len(C))
+        if len(o.why) < 8: sys.exit('--why 必填：寫這題對到的條文要點（例：「91 條已刪審判長許可錄音，(A) 改寫」），至少 8 個字')
+        if o.fixed:
+            same = [k for k in o.keys if not changed(k)]
+            if same: sys.exit('--fixed 只給這兩天真的改了詳解或勘誤的題；這些沒改（改記 ok 就不要帶 --fixed）：' + '、'.join(same))
+        C = json.load(open(OK)) if os.path.exists(OK) else {}
+        for k in o.keys: C[k] = dict(d=tw(), r='fixed' if o.fixed else 'ok', why=o.why)
+        json.dump(dict(sorted(C.items())), open(OK, 'w'), ensure_ascii=False, indent=0); return print('記了', len(o.keys), '題，累計', len(C))
     art = a[a.index('--art') + 1] if '--art' in a else None
     live = None
     if '--live' in a:
