@@ -1,0 +1,32 @@
+/* 匿名流量計數（2026-12-13 推廣企劃 D1）
+   每頁送一次、SPA 換路由再送一次；window.khHit('事件名') 記事件（交卷、匯出…）。
+   不用 cookie、不存 localStorage；後端不存 IP（每日換鹽的雜湊）。只在正式網域送，
+   本機測試與 smoke 不會灌數字。後端 /api/kgh/hit（claude-shared/.../backend/kaohero.js）。 */
+(function () {
+  var H = location.hostname;
+  var live = /(^|\.)kaohero\.com$/.test(H);
+  var A = ((window.KH_CONFIG && window.KH_CONFIG.API_BASE) || 'https://api.kaohero.com') + '/api/kgh/hit';
+  function send(o) {
+    if (!live) return;
+    try {
+      var b = JSON.stringify(o);
+      if (navigator.sendBeacon && navigator.sendBeacon(A, new Blob([b], { type: 'text/plain' }))) return;
+      fetch(A, { method: 'POST', body: b, keepalive: true, headers: { 'content-type': 'text/plain' } });
+    } catch (e) {}
+  }
+  function route() {
+    var h = (location.hash || '').replace(/^#\/?/, '').split(/[/?]/)[0];
+    return location.pathname + (h ? '#/' + h : '');
+  }
+  var last = '', first = true;
+  function pv() {
+    var p = route();
+    if (p === last) return;
+    last = p;
+    send(first ? { p: p, r: document.referrer } : { p: p });
+    first = false;
+  }
+  window.khHit = function (ev) { send({ p: route(), e: String(ev || '') }); };
+  pv();
+  window.addEventListener('hashchange', pv);
+})();

@@ -1911,6 +1911,7 @@
 
   function viewMockResult(main) {
     var score = Math.round(quiz.ok * 100 / quiz.qs.length);
+    if (window.khHit && !quiz.hitSent) { quiz.hitSent = 1; window.khHit('mock:done'); }
     var c = el('div', 'panel'); c.style.padding = '20px';
     c.appendChild(el('h2', null, quiz.title));
     c.appendChild(el('div', 'big', score + T(' 分')));

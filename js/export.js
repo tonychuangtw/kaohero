@@ -258,6 +258,7 @@
     }
     if (window.addEventListener) window.addEventListener('afterprint', clear);
     // 有些瀏覽器不發 afterprint（舊版 Safari），保險起見再補一個超時清除
+    if (window.khHit) window.khHit('export:pdf');
     imagesReady(host, function () {
       try { window.print(); } catch (e) {}
       setTimeout(clear, 1200);
@@ -371,6 +372,7 @@
       var tk = window.KHSync && window.KHSync.token && window.KHSync.token();
       if (tk) headers.Authorization = 'Bearer ' + tk;
     } catch (e) {}
+    if (window.khHit) window.khHit('export:anki');
     fetch(api + '/api/kgh/export/anki', {
       method: 'POST', headers: headers, body: JSON.stringify(body)
     }).then(function (r) {
