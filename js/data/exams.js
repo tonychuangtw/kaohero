@@ -381,6 +381,61 @@ window.APP_CATS = [
       ]
      }
     ]
+   },
+   {
+    "id": "dtt",
+    "name": "牙體技術師",
+    "icon": "🦷",
+    "live": true,
+    "note": "專技高考牙體技術師考試（單一階段四科）",
+    "stages": [
+     {
+      "no": 1,
+      "name": "專技高考",
+      "note": "",
+      "subjects": [
+       "dtt1",
+       "dtt2",
+       "dtt3",
+       "dtt4"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "psy",
+    "name": "心理師",
+    "icon": "🧠",
+    "live": true,
+    "note": "專技高考心理師考試（臨床心理師、諮商心理師各六科，收測驗題部分）",
+    "stages": [
+     {
+      "no": 1,
+      "name": "臨床心理師",
+      "note": "臨床心理所碩士以上；各科為申論加測驗，本站收測驗題",
+      "subjects": [
+       "psya001",
+       "psya002",
+       "psya003",
+       "psya004",
+       "psya005",
+       "psya006"
+      ]
+     },
+     {
+      "no": 2,
+      "name": "諮商心理師",
+      "note": "諮商心理所碩士以上；各科為申論加測驗，本站收測驗題",
+      "subjects": [
+       "psyb001",
+       "psyb002",
+       "psyb003",
+       "psyb004",
+       "psyb005",
+       "psyb006"
+      ]
+     }
+    ]
    }
   ]
  },
@@ -30362,6 +30417,230 @@ window.APP_EXAMS = [
   "n": 50,
   "exp": 48,
   "mins": 60
+ },
+ {
+  "id": "dtt-115-2-dtt1",
+  "cat": "medical",
+  "exam": "dtt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "dtt1",
+  "subjName": "牙體技術學（一）",
+  "label": "115 年　牙體技術學（一）",
+  "n": 50,
+  "exp": 48,
+  "mins": 60
+ },
+ {
+  "id": "dtt-115-2-dtt2",
+  "cat": "medical",
+  "exam": "dtt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "dtt2",
+  "subjName": "牙體技術學（二）",
+  "label": "115 年　牙體技術學（二）",
+  "n": 50,
+  "exp": 48,
+  "mins": 60
+ },
+ {
+  "id": "dtt-115-2-dtt3",
+  "cat": "medical",
+  "exam": "dtt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "dtt3",
+  "subjName": "牙體技術學（三）",
+  "label": "115 年　牙體技術學（三）",
+  "n": 50,
+  "exp": 47,
+  "mins": 60
+ },
+ {
+  "id": "dtt-115-2-dtt4",
+  "cat": "medical",
+  "exam": "dtt",
+  "stage": 1,
+  "roc": 115,
+  "nth": 2,
+  "subj": "dtt4",
+  "subjName": "牙體技術學（四）",
+  "label": "115 年　牙體技術學（四）",
+  "n": 50,
+  "exp": 49,
+  "mins": 60
+ },
+ {
+  "id": "psy-115-1-psya001",
+  "cat": "medical",
+  "exam": "psy",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "psya001",
+  "subjName": "臨床心理學基礎",
+  "label": "115 年　臨床心理學基礎",
+  "n": 40,
+  "exp": 39,
+  "mins": 120
+ },
+ {
+  "id": "psy-115-1-psya002",
+  "cat": "medical",
+  "exam": "psy",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "psya002",
+  "subjName": "臨床心理學總論（一）",
+  "label": "115 年　臨床心理學總論（一）",
+  "n": 40,
+  "exp": 38,
+  "mins": 120
+ },
+ {
+  "id": "psy-115-1-psya003",
+  "cat": "medical",
+  "exam": "psy",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "psya003",
+  "subjName": "臨床心理學總論（二）",
+  "label": "115 年　臨床心理學總論（二）",
+  "n": 40,
+  "exp": 38,
+  "mins": 120
+ },
+ {
+  "id": "psy-115-1-psya004",
+  "cat": "medical",
+  "exam": "psy",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "psya004",
+  "subjName": "臨床心理學特論（一）",
+  "label": "115 年　臨床心理學特論（一）",
+  "n": 40,
+  "exp": 37,
+  "mins": 120
+ },
+ {
+  "id": "psy-115-1-psya005",
+  "cat": "medical",
+  "exam": "psy",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "psya005",
+  "subjName": "臨床心理學特論（二）",
+  "label": "115 年　臨床心理學特論（二）",
+  "n": 40,
+  "exp": 36,
+  "mins": 120
+ },
+ {
+  "id": "psy-115-1-psya006",
+  "cat": "medical",
+  "exam": "psy",
+  "stage": 1,
+  "roc": 115,
+  "nth": 1,
+  "subj": "psya006",
+  "subjName": "臨床心理學特論（三）",
+  "label": "115 年　臨床心理學特論（三）",
+  "n": 40,
+  "exp": 36,
+  "mins": 120
+ },
+ {
+  "id": "psy-115-1-psyb001",
+  "cat": "medical",
+  "exam": "psy",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "psyb001",
+  "subjName": "諮商的心理學基礎",
+  "label": "115 年　諮商的心理學基礎",
+  "n": 40,
+  "exp": 37,
+  "mins": 120
+ },
+ {
+  "id": "psy-115-1-psyb002",
+  "cat": "medical",
+  "exam": "psy",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "psyb002",
+  "subjName": "諮商與心理治療理論",
+  "label": "115 年　諮商與心理治療理論",
+  "n": 40,
+  "exp": 37,
+  "mins": 120
+ },
+ {
+  "id": "psy-115-1-psyb003",
+  "cat": "medical",
+  "exam": "psy",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "psyb003",
+  "subjName": "諮商與心理治療實務與專業倫理",
+  "label": "115 年　諮商與心理治療實務與專業倫理",
+  "n": 40,
+  "exp": 40,
+  "mins": 120
+ },
+ {
+  "id": "psy-115-1-psyb004",
+  "cat": "medical",
+  "exam": "psy",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "psyb004",
+  "subjName": "心理健康與變態心理學",
+  "label": "115 年　心理健康與變態心理學",
+  "n": 40,
+  "exp": 34,
+  "mins": 120
+ },
+ {
+  "id": "psy-115-1-psyb005",
+  "cat": "medical",
+  "exam": "psy",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "psyb005",
+  "subjName": "個案評估與心理衡鑑",
+  "label": "115 年　個案評估與心理衡鑑",
+  "n": 40,
+  "exp": 40,
+  "mins": 120
+ },
+ {
+  "id": "psy-115-1-psyb006",
+  "cat": "medical",
+  "exam": "psy",
+  "stage": 2,
+  "roc": 115,
+  "nth": 1,
+  "subj": "psyb006",
+  "subjName": "團體諮商與心理治療",
+  "label": "115 年　團體諮商與心理治療",
+  "n": 40,
+  "exp": 38,
+  "mins": 120
  },
  {
   "id": "law-115-1-law1a",
