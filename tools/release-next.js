@@ -89,6 +89,20 @@ function workLeft() {
   return `還沒寫的詳解 ${left.toLocaleString()} 題${t}。`;
 }
 
+// 接下來 N 天要上架的空白題（沒詳解、沒勘誤、非送分）{pid:[題號]}；skip-recheck 先看這些（2026-12-13 夜檢）
+if (args.includes('--upcoming-list')) {
+  const days = +(args.find(a => /^\d+$/.test(a)) || 7), out = {};
+  for (const g of Q.queue.slice(0, (+process.env.PER_DAY || 2) * days)) for (const pid of g.pids) {
+    const f = path.join(ROOT, 'js/data/exam', pid + '.js');
+    if (!fs.existsSync(f)) continue;
+    require(f);
+    const ns = window.APP_EXAM_PAPERS[pid].qs.filter(q => !q.exp && !q.note && !q.void && !q.alt).map(q => q.n);
+    if (ns.length) out[pid] = ns;
+  }
+  console.log(JSON.stringify(out));
+  process.exit(0);
+}
+
 if (args.includes('--upcoming-notes')) {   // 2026-12-11 夜檢：上架前預警
   const days = +(args.find(a => /^\d+$/.test(a)) || 7), groups = Q.queue.slice(0, (+process.env.PER_DAY || 2) * days);
   const bySubj = {}; let blank = 0, total = 0;
