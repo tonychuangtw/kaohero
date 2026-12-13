@@ -43,6 +43,7 @@ undo() {
   git clean -fdq exam mock        # 新卷頁與新考試的目錄頁，都是產生的
   cp "$TMP/queue.json" tools/release-queue.json
   node tools/build-index.js --write >> "$LOG" 2>&1
+  git checkout -q -- index.html llms.txt 2>/dev/null   # build-index 會順手重算首頁數字，退回時一起還原
 }
 
 # 拿出最多 $1 組、重建索引、跑測試。設定 PIDS、NAME、K
@@ -62,7 +63,7 @@ prepare() {
 
 release() {
   local st queued name left note="" err ok i p bad n nq blank law rem paths
-  PATHS_GIT=(tools/release-queue.json js/data/exams.js js/data/noexp.js exam mock sitemap.xml)
+  PATHS_GIT=(tools/release-queue.json js/data/exams.js js/data/noexp.js exam mock sitemap.xml index.html llms.txt)
   st=$(node tools/release-next.js) || { say "🔴 每日小更新：讀不到待上架佇列，今天沒放。"; return 1; }
   queued=$(js 'x.queued' "$st")
   if [ "$queued" = 0 ]; then
@@ -137,7 +138,9 @@ release() {
   else
     paths=$(for p in $PIDS; do echo -n " /exam/$p/"; done)
     node tools/indexnow-ping.mjs / /exam/ /mock/ $paths >> "$LOG" 2>&1 || log "IndexNow 失敗"
-    say "🆕 每日小更新：上架 $K 組「$NAME」，共 $n 卷、$nq 題$([ "$blank" -gt 0 ] && echo "，其中 $blank 題沒有詳解")$([ "${law:-0}" -gt 0 ] && echo "，$law 題引的法條修過、還沒查")。新卷網址都打得開。待上架區還有 $rem 組。$(node tools/release-next.js --upcoming-notes 2>/dev/null)。https://kaohero.com/exam/$note"
+    # 上架前預警（--upcoming-notes）：有內容才放進日報，出錯寫進 $LOG，不再 2>/dev/null 吞掉（12/12 夜檢）
+    up=$(node tools/release-next.js --upcoming-notes 2>> "$LOG") || { log "release-next --upcoming-notes 失敗（rc=$?），日報少了上架前預警那行"; up=""; }
+    say "🆕 每日小更新：上架 $K 組「$NAME」，共 $n 卷、$nq 題$([ "$blank" -gt 0 ] && echo "，其中 $blank 題沒有詳解")$([ "${law:-0}" -gt 0 ] && echo "，$law 題引的法條修過、還沒查")。新卷網址都打得開。待上架區還有 $rem 組。${up:+$up。}https://kaohero.com/exam/$note"
   fi
   # 剩 7 組只提醒（12/08 Tony 決定不擴新類科，只追新考期、補跳過的題；不再派工備下一種考試）
   if [ "$rem" -le 7 ] && [ $((rem + K)) -gt 7 ]; then

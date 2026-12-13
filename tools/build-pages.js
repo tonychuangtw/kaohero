@@ -473,6 +473,8 @@ if (WRITE && !ONLY && !LIMIT) {
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     urls.join('\n') + '\n</urlset>\n', 'utf8');
 }
+// 首頁與 llms.txt 的卷數、題數、分類清單跟著重算（tools/home-stats.js，2026-12-13 夜檢 seo）
+if (WRITE && !ONLY && !LIMIT) require('child_process').execFileSync('node', [path.join(__dirname, 'home-stats.js'), '--write'], { stdio: 'inherit' });
 
 console.log('產生 ' + made + ' 頁，缺題本 ' + missing + ' 卷，合計 ' +
   (bytes / 1024 / 1024).toFixed(1) + ' MB，平均 ' + Math.round(bytes / made / 1024) + ' KB／頁' +

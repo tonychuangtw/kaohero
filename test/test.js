@@ -198,6 +198,26 @@ EXAMS.forEach(e => {
   ok(!noRef.length, `勘誤提醒引了條號就要有依據 q.ref（${noRef.slice(0, 8).join(' ') || '無'}；用 set-note.js 補 ref，不在全國法規的寫名稱，例 ["屠宰衛生檢查合格標誌及標明方法"]）`);
 }
 
+// 首頁與 llms.txt 的卷數、題數、分類清單跟 exams.js 一致（tools/home-stats.js 產生，2026-12-13 夜檢 seo）
+{
+  const r = require('child_process').spawnSync('node', [path.join(ROOT, 'tools/home-stats.js'), '--check'], { encoding: 'utf8' });
+  ok(r.status === 0, (r.stdout + r.stderr).trim() || 'home-stats.js --check 失敗');
+}
+
+// 詳解待複核的對帳：noexp.js 的 lawrev 題數＝靜態頁裡 kexp-law 的數量，逐卷比（2026-12-13 夜檢 seo）
+{
+  global.window.APP_NOEXP = undefined;
+  require(path.join(ROOT, 'js/data/noexp.js'));
+  const rev = (window.APP_NOEXP || {}).lawrev || {}, want = {};
+  for (const p in rev) want[p] = Object.keys(rev[p]).length;
+  const r = require('child_process').spawnSync('grep', ['-rc', '--include=index.html', 'class="kexp-law"', 'exam'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 });
+  const got = {};
+  (r.stdout || '').split('\n').forEach(l => { const m = l.match(/^exam\/([^/]+)\/index\.html:(\d+)$/); if (m && +m[2]) got[m[1]] = +m[2]; });
+  const live = new Set(EXAMS.map(e => e.id));
+  const bad = [...new Set([...Object.keys(want), ...Object.keys(got)])].filter(p => live.has(p) && (want[p] || 0) !== (got[p] || 0));
+  ok(!bad.length, `詳解待複核標示跟靜態頁對不上 ${bad.length} 卷（${bad.slice(0, 6).map(p => p + ' 應 ' + (want[p] || 0) + ' 頁上 ' + (got[p] || 0)).join('、')}）。修法：node tools/build-pages.js --write --only <卷>（全部：不帶 --only）`);
+}
+
 // 申論批改工具的單元測試（2026-12-11 夜檢：VALIDATION 沒跑它，改壞了不會發現）
 for (const t of ['essay-grade-test.py', 'essay-paste-test.py']) {
   const r = require('child_process').spawnSync('python3', [require('path').join(__dirname, t)], { encoding: 'utf8', timeout: 60000 });

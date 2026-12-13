@@ -81,9 +81,24 @@ sk.lawrev = {};
 }
 
 if (process.argv.includes('--write')) {
+  // 待複核標示改了的卷，靜態頁跟著重產（12/11 noexp 變了靜態頁沒跟上，test.js 現在會擋）
+  let oldRev = {};
+  try { const w = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'js/data/noexp.js'), 'utf8'))(w); oldRev = w.APP_NOEXP.lawrev || {}; } catch (e) {}
+  const revChanged = [...new Set([...Object.keys(oldRev), ...Object.keys(sk.lawrev)])]
+    .filter(p => JSON.stringify(oldRev[p] || {}) !== JSON.stringify(sk.lawrev[p] || {}) && fs.existsSync(path.join(ROOT, 'exam', p, 'index.html')));
+  process.on('exit', () => {
+    if (!revChanged.length) return;
+    revChanged.forEach(p => require('child_process').spawnSync('node', [path.join(__dirname, 'build-pages.js'), '--write', '--only', p], { stdio: 'ignore' }));
+    console.log('待複核標示有變，已重產 ' + revChanged.length + ' 卷靜態頁：' + revChanged.slice(0, 8).join(' ') + (revChanged.length > 8 ? ' …' : ''));
+  });
   fs.writeFileSync(path.join(ROOT, 'js/data/noexp.js'), '/* 沒有詳解的原因（node tools/build-index.js 產生，勿手改） */\n'
     + 'window.APP_NOEXP = ' + JSON.stringify(sk).replace(/\],/g, '],\n') + ';\n');
   fs.writeFileSync(path.join(ROOT, 'js/data/exams.js'), out);
+  // 首頁與 llms.txt 的卷數、題數（tools/home-stats.js）：上架或下架讓它過期才重寫，worker 每卷只多幾題詳解不動它（容許 2%）
+  {
+    const cp = require('child_process'), hs = path.join(__dirname, 'home-stats.js');
+    if (cp.spawnSync('node', [hs, '--check'], { encoding: 'utf8' }).status === 1) cp.spawnSync('node', [hs, '--write'], { stdio: 'inherit' });
+  }
   console.log('已寫入 js/data/exams.js：' + exams.length + ' 卷、'
     + exams.reduce((s, e) => s + e.n, 0) + ' 題、已有詳解 ' + exams.reduce((s, e) => s + e.exp, 0) + ' 題');
 } else {
