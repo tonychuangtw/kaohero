@@ -3,7 +3,7 @@
    靜態頁讓 2,377 卷各自有一個可被索引的網址，長尾搜尋才進得來。
    這支腳本只「新增」檔案，不動 index.html 與既有的 hash 路由。
 
-   用法：node tools/build-pages.js [--write] [--limit N] [--only <pid>]
+   用法：node tools/build-pages.js [--write] [--limit N] [--only <pid>[,<pid>…]]
    不加 --write 只試算並印出統計。 */
 
 const fs = require('fs');
@@ -203,7 +203,7 @@ function pageHtml(e, paper) {
 }
 
 let list = EXAMS.slice();
-if (ONLY) list = list.filter(e => e.id === ONLY);
+if (ONLY) { const only = new Set(ONLY.split(',')); list = list.filter(e => only.has(e.id)); }   // 可逗號分隔多卷（daily-release 準備步驟用）
 if (LIMIT) list = list.slice(0, LIMIT);
 
 let bytes = 0, made = 0, missing = 0;

@@ -218,6 +218,28 @@ EXAMS.forEach(e => {
   ok(!bad.length, `詳解待複核標示跟靜態頁對不上 ${bad.length} 卷（${bad.slice(0, 6).map(p => p + ' 應 ' + (want[p] || 0) + ' 頁上 ' + (got[p] || 0)).join('、')}）。修法：node tools/build-pages.js --write --only <卷>（全部：不帶 --only）`);
 }
 
+// 待上架佇列 queue 裡的組不准有沒寫的題（沒寫完的放 preparing；否則排到時 daily-release 卡住、擋住後面的組；2026-12-13 夜檢）
+{
+  const r = require('child_process').spawnSync('node', ['-e', `
+    const Q=require('./tools/release-queue.json'),fs=require('fs');let sk={};try{sk=require('./tools/exp-skips.json')}catch{}
+    global.window={};const bad=[];
+    for(const g of Q.queue)for(const pid of g.pids){const f='./js/data/exam/'+pid+'.js';if(!fs.existsSync(f)){bad.push(pid+'(缺檔)');continue}
+      require(f);const p=window.APP_EXAM_PAPERS[pid],s=new Set((sk[pid]||[]).map(x=>x.n));
+      p.qs.filter(q=>!q.exp&&!q.note&&!q.void&&!q.alt&&!s.has(q.n)).forEach(q=>bad.push(pid+'#'+q.n))}
+    console.log(bad.join(' '))`], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 });
+  const bad = (r.stdout || '').trim();
+  ok(r.status === 0 && !bad, `待上架 queue 裡有沒寫詳解的題：${bad.slice(0, 200) || r.stderr}。修法：補寫（set-exp.js）或記進 exp-skips，或把那組移回 preparing`);
+}
+
+// noexp.js 的快取版本號（exams.js 的 APP_NOEXP_V）＝內容雜湊；app.js 不准寫死版本（2026-12-13 夜檢）
+{
+  const nx = fs.readFileSync(path.join(ROOT, 'js/data/noexp.js'), 'utf8');
+  const want = require('crypto').createHash('sha1').update(nx).digest('hex').slice(0, 10);
+  ok(window.APP_NOEXP_V === want, `exams.js 的 APP_NOEXP_V（${window.APP_NOEXP_V}）跟 noexp.js 內容雜湊（${want}）對不上。修法：node tools/build-index.js --write`);
+  const app = fs.readFileSync(path.join(ROOT, 'js/app.js'), 'utf8');
+  ok(!/noexp\.js\?v=\d/.test(app), 'js/app.js 載入 noexp.js 要用 window.APP_NOEXP_V，不要寫死版本號');
+}
+
 // 申論批改工具的單元測試（2026-12-11 夜檢：VALIDATION 沒跑它，改壞了不會發現）
 for (const t of ['essay-grade-test.py', 'essay-paste-test.py']) {
   const r = require('child_process').spawnSync('python3', [require('path').join(__dirname, t)], { encoding: 'utf8', timeout: 60000 });

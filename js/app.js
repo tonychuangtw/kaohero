@@ -1073,7 +1073,7 @@
         fb.appendChild(xw);
         // 引的法條修過、詳解還沒依新條文複核的題（build-index 依 law-impact／law-checked 產生，2026-12-09）
         var lw = el('div', 'fb-law'); fb.appendChild(lw);
-        loadJs('js/data/noexp.js?v=20261209a', function () {
+        loadJs('js/data/noexp.js?v=' + (window.APP_NOEXP_V || '20261209a'), function () {
           var L = ((window.APP_NOEXP || {}).lawrev || {})[m.pid || quiz.pid] || {};
           if (L[q.n]) lw.appendChild(el('p', 'x-l', T('⚠ 這題引用的法條已修正（{l}），詳解待複核，請以現行條文為準。').replace('{l}', L[q.n])));
         });
@@ -1090,7 +1090,7 @@
           var nt = el('div', 'lead', ''); nt.style.margin = '6px 0 0';
           fb.appendChild(nt);
           // 跳過不寫的題要講原因，只有真的還沒寫的才說會補（2026-12-08）
-          loadJs('js/data/noexp.js?v=20261209a', function () {
+          loadJs('js/data/noexp.js?v=' + (window.APP_NOEXP_V || '20261209a'), function () {
             var N = window.APP_NOEXP || {}, id = m.pid || quiz.pid;
             var has = function (k) { return ((N[k] || {})[id] || []).indexOf(q.n) >= 0; };
             nt.textContent = has('dispute') ? T('本題有爭議或依據不足，暫不提供詳解。') : has('damaged') ? T('本題的圖或文字不清楚或不完整，暫不提供詳解。')

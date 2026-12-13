@@ -86,19 +86,25 @@ if (process.argv.includes('--write')) {
   try { const w = {}; new Function('window', fs.readFileSync(path.join(ROOT, 'js/data/noexp.js'), 'utf8'))(w); oldRev = w.APP_NOEXP.lawrev || {}; } catch (e) {}
   const revChanged = [...new Set([...Object.keys(oldRev), ...Object.keys(sk.lawrev)])]
     .filter(p => JSON.stringify(oldRev[p] || {}) !== JSON.stringify(sk.lawrev[p] || {}) && fs.existsSync(path.join(ROOT, 'exam', p, 'index.html')));
-  process.on('exit', () => {
+  // 寫完 noexp.js 之後同步重產、看回傳碼，失敗就整支 exit 1（2026-12-13 夜檢：舊版在 exit 時跑、stdio ignore，失敗照樣回 0）
+  const regenPages = () => {
     if (!revChanged.length) return;
-    revChanged.forEach(p => require('child_process').spawnSync('node', [path.join(__dirname, 'build-pages.js'), '--write', '--only', p], { stdio: 'ignore' }));
+    const r = require('child_process').spawnSync('node', [path.join(__dirname, 'build-pages.js'), '--write', '--only', revChanged.join(',')], { encoding: 'utf8', maxBuffer: 64 << 20 });
+    if (r.status !== 0) { console.error('🔴 待複核標示有變，重產靜態頁失敗（' + revChanged.slice(0, 8).join(' ') + '）：' + (r.stderr || r.stdout).trim().split('\n').slice(-3).join(' / ')); process.exit(1); }
     console.log('待複核標示有變，已重產 ' + revChanged.length + ' 卷靜態頁：' + revChanged.slice(0, 8).join(' ') + (revChanged.length > 8 ? ' …' : ''));
-  });
-  fs.writeFileSync(path.join(ROOT, 'js/data/noexp.js'), '/* 沒有詳解的原因（node tools/build-index.js 產生，勿手改） */\n'
-    + 'window.APP_NOEXP = ' + JSON.stringify(sk).replace(/\],/g, '],\n') + ';\n');
-  fs.writeFileSync(path.join(ROOT, 'js/data/exams.js'), out);
+  };
+  const noexp = '/* 沒有詳解的原因（node tools/build-index.js 產生，勿手改） */\n'
+    + 'window.APP_NOEXP = ' + JSON.stringify(sk).replace(/\],/g, '],\n') + ';\n';
+  fs.writeFileSync(path.join(ROOT, 'js/data/noexp.js'), noexp);
+  // noexp.js 的快取版本號＝內容雜湊，寫進 exams.js，app.js 照它載入（2026-12-13 夜檢：舊版寫死 ?v=20261209a，標示改了使用者還讀舊快取）
+  const noexpV = require('crypto').createHash('sha1').update(noexp).digest('hex').slice(0, 10);
+  fs.writeFileSync(path.join(ROOT, 'js/data/exams.js'), out + 'window.APP_NOEXP_V = ' + JSON.stringify(noexpV) + ';\n');
   // 首頁與 llms.txt 的卷數、題數（tools/home-stats.js）：上架或下架讓它過期才重寫，worker 每卷只多幾題詳解不動它（容許 2%）
   {
     const cp = require('child_process'), hs = path.join(__dirname, 'home-stats.js');
     if (cp.spawnSync('node', [hs, '--check'], { encoding: 'utf8' }).status === 1) cp.spawnSync('node', [hs, '--write'], { stdio: 'inherit' });
   }
+  regenPages();
   console.log('已寫入 js/data/exams.js：' + exams.length + ' 卷、'
     + exams.reduce((s, e) => s + e.n, 0) + ' 題、已有詳解 ' + exams.reduce((s, e) => s + e.exp, 0) + ' 題');
 } else {

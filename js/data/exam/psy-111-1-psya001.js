@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['psy-111-1-psya001'] = {
     "W. James",
     "J. Piaget"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) J. B. Watson：1920 年 Watson 與 Rayner 以 11 個月大的嬰兒 Albert 進行古典制約實驗，將白鼠與巨響配對，使 Albert 對白鼠及類似的毛絨物品產生恐懼（刺激類化），用以說明情緒反應可經制約習得，是行為主義的代表研究。\n❌ (B) L. L. Thurstone 以因素分析提出智力的「基本心理能力」（七種能力）與態度量表，與制約實驗無關。\n❌ (C) W. James 是美國功能論心理學的開創者，著有《心理學原理》，並提出情緒的 James-Lange 理論，未執行 little Albert 實驗。\n❌ (D) J. Piaget 研究兒童認知發展（感覺動作期、前運思期、具體運思期、形式運思期），以臨床晤談與觀察為方法，與古典制約無關。\n📚 出處：Watson & Rayner (1920), Conditioned emotional reactions；普通心理學「學習：古典制約」章"
   },
   {
    "n": 3,

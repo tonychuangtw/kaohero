@@ -119,18 +119,19 @@ if (args.includes('--summary')) {
   const perDay = +process.env.PER_DAY || 2;
   let ready = 0;
   while (ready < Q.queue.length && remaining(Q.queue[ready]) === 0) ready++;
-  // 檔案數：上次部署的數字＋每卷一個靜態頁＋還沒上傳的題庫檔（Pages 一次部署上限 2 萬，cf-deploy 到 19,500 就停）
+  // 檔案數：上次部署的數字＋每卷 2 檔（靜態頁＋題庫 .js；12/11 起待上架的 .js 全不上 Pages，release-hidden-assets.js）。
+  // Pages 一次部署上限 2 萬，cf-deploy 到 19,500 就停（2026-12-13 夜檢：原本 queue 只算 1 檔、少估約 2 千）
   let now = 0;
   try { now = +(fs.readFileSync(path.join(require('os').homedir(), '.claude/cf-deploy.log'), 'utf8').match(/（(\d+) 檔）/g) || ['0']).pop().replace(/\D/g, ''); } catch {}
   const n = gs => gs.reduce((a, g) => a + g.pids.length, 0);
-  const files = now + n(Q.queue) + n(Q.queue.filter(g => g.holdAssets)) + 2 * n(Q.preparing || []);
+  const STOP = 19500, files = now + 2 * n(Q.queue) + 2 * n(Q.preparing || []);
   const high = [...Q.queue, ...(Q.preparing || [])].flatMap(g => g.pids)
     .map(pid => { const b = blanks([pid]); return { pid, k: (skips[pid] || []).length, total: b.total }; })
     .filter(x => x.k / x.total > 0.15).sort((a, b) => b.k / b.total - a.k / a.total);
   const week = Q.queue.slice(0, Math.min(ready, perDay * 7)).map(g => g.name);
   console.log(`📦 待上架 ${Q.queue.length} 組，詳解寫完可連續放的 ${ready} 組，每天 ${perDay} 組約可放 ${Math.ceil(ready / perDay)} 天；詳解還沒寫完的另有 ${(Q.preparing || []).length} 組。`);
   console.log('這週會放：' + (week.join('、') || '沒有'));
-  if (now) console.log(`全部放完估計 ${files} 個檔` + (files > 18500 ? '，⚠️ 接近 2 萬的部署上限，要先把東西搬走。' : '，離部署上限 2 萬還夠。'));
+  if (now) console.log(`現在部署 ${now} 檔，全部放完估計 ${files} 檔，離 cf-deploy 停止線 ${STOP} 還剩 ${STOP - files} 檔` + (STOP - files < 1500 ? '，⚠️ 太近了，要先把東西搬到 R2。' : '。'));
   if (high.length) console.log(`跳過超過 15% 題目的卷有 ${high.length} 份，最高的是 ` +
     high.slice(0, 5).map(x => `${x.pid}（${x.k}／${x.total}）`).join('、') + '。');
   console.log(workLeft());

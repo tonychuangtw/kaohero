@@ -58,7 +58,10 @@ prepare() {
     K=$((K + 1))
   done
   [ $K -gt 0 ] || { echo "佇列拿不出東西" > "$TMP/test.txt"; return 1; }
-  node tools/build-index.js --write >> "$LOG" 2>&1 && node test/test.js > "$TMP/test.txt" 2>&1
+  # 新卷先產靜態頁再測：build-index 會把新卷的「詳解待複核」寫進 noexp.js，test.js 逐卷比對靜態頁，沒頁就擋下（2026-12-13 夜檢）
+  node tools/build-index.js --write >> "$LOG" 2>&1 \
+    && node tools/build-pages.js --write --only "$(echo $PIDS | tr ' ' ',')" >> "$LOG" 2>&1 \
+    && node test/test.js > "$TMP/test.txt" 2>&1
 }
 
 release() {
@@ -159,7 +162,7 @@ else
   exec 9> "$CACHE/kaohero-release.lock"
   flock -n 9 || { log "上一輪還在跑，略過"; exit 0; }
   # 拿到鎖後先看題庫與靜態頁有沒有沒提交的改動：有就停下報警，不把別人做到一半的東西一起上架（2026-12-10 夜檢）
-  DIRTY=$(git status --porcelain -- js/data exam mock essay css js/*.js index.html 2>/dev/null | head -5)
+  DIRTY=$(git status --porcelain -- js/data exam mock essay css js/*.js index.html llms.txt sitemap.xml tools/release-queue.json 2>/dev/null | head -5)
   if [ -n "$DIRTY" ]; then
     say "🔴 每日小更新：題庫或網頁有沒提交的檔，今天沒放。先提交或退回再手動跑 tools/daily-release.sh：
 $DIRTY"; RC=1

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# release-test.sh — daily-release.sh 的失敗情境測試（約 5 分鐘；改那支腳本後跑）
+# release-test.sh — daily-release.sh 的失敗情境測試（約 6 分鐘；改那支腳本後跑）
 # 在複製的 repo 跑，origin 是本機 bare repo，部署、送訊、喚醒、考選部查詢都是假的，不碰正式站。
 # ⚠ 2026-12-11 事故：兩份同時跑，第二份開頭的 rm -rf 把第一份的工作目錄刪掉，第一份的 cwd 消失後
 # 竟然在「正式 repo」裡跑完 git add -A、commit -m base、push（把 4 支工具換成測試用假檔推上 GitHub）。
@@ -17,7 +17,7 @@ cd "$W/repo"
 [ "$(git rev-parse --show-toplevel)" != "$SRC" ] || { echo "🔴 竟然在正式 repo 裡，停下"; exit 1; }
 git config user.name t; git config user.email t@example.invalid
 cp "$SRC"/tools/{daily-release.sh,essay-ref-resume-check.sh,release-next.js,build-index.js,build-pages.js,home-stats.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json} tools/
-cp "$SRC/test/test.js" test/; cp "$SRC"/{index.html,llms.txt} .
+cp "$SRC/test/test.js" test/; cp "$SRC"/{index.html,llms.txt} .; cp "$SRC/js/app.js" js/
 printf '#!/bin/bash\ncat >> "%s/tg.txt"\n' "$W" > "$W/tg.sh"
 printf '#!/bin/bash\necho "$*" >> "%s/wake.txt"\n' "$W" > "$W/wake.sh"
 printf 'print("")\n' > tools/moex-watch.py
@@ -47,6 +47,13 @@ reset; printf '#!/bin/bash\nexit 1\n' > "$W/origin.git/hooks/pre-receive"; chmod
 reset; touch "$W/DEPLOY_FAIL"; run; check "部署失敗：報 🔴、不報 🆕" 'said "🔴.*打不開" && ! said "🆕"'
 reset; ( exec 7> "$W/cache/kaohero-exp-commit.lock"; flock 7; sleep 8 ) & sleep 1; run; check "鎖被佔：報 🔴、不動檔" 'said "🔴.*鎖" && clean'
 wait %2 2>/dev/null
+# 新卷帶「詳解待複核」：build-index 寫進 noexp.js，靜態頁要先產再測，否則 test.js 對帳擋下（2026-12-13 夜檢）
+reset; node -e '
+const fs=require("fs"),Q=JSON.parse(fs.readFileSync("tools/release-queue.json"));Q.queue.sort((a,b)=>parseInt(b.name)-parseInt(a.name));
+const pid=Q.queue[0].pids[0];global.window={};require(process.cwd()+"/js/data/exam/"+pid+".js");const q=window.APP_EXAM_PAPERS[pid].qs.find(q=>q.exp);
+const f="tools/law-impact.json",I=JSON.parse(fs.readFileSync(f));I.push({law:"測試法",art:"1",what:"mod",date:20260101,found:"2026-01-01",state:"on",hit:[pid+"#"+q.n],qs:[]});
+fs.writeFileSync(f,JSON.stringify(I))'; git commit -qam lawrev; git push -q; H=$(git rev-parse HEAD)
+run; check "新卷帶待複核標示：照常上架 2 組" 'said "🆕.*上架 2 組" && clean && [ "$(git rev-parse HEAD)" != "$H" ]'
 reset; : > "$W/wake.txt"; ( export FAKE_CORR='📝 測試考試出了更正答案'; run ); check "有更正答案：通知並叫本線" 'said "📝 測試考試" && grep -q "更正答案" "$W/wake.txt"'
 reset; node -e '
 const fs=require("fs"),f="tools/release-queue.json",Q=JSON.parse(fs.readFileSync(f)),g=Q.queue.splice(0,2);
