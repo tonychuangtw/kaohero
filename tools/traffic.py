@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+"""匿名流量報表（推廣企劃 D1，2026-12-13）：讀後端 kgh_hits（唯讀）。
+用法：python3 tools/traffic.py [天數，預設 7]
+每日訪客＝當天不同訪客代號數（代號每天換鹽，跨天不能合併，所以「週訪客」是每日訪客加總的上限）。"""
+import sqlite3, sys, os
+from collections import Counter
+DB = os.path.expanduser('~/TelegramClaude/claude-shared/projects/LanExamMock/backend/progress.db')
+days = int(sys.argv[1]) if len(sys.argv) > 1 else 7
+c = sqlite3.connect(f'file:{DB}?mode=ro', uri=True)
+since = c.execute("select date('now','+8 hours',?)", (f'-{days-1} days',)).fetchone()[0]
+rows = c.execute('select day,vid,path,ev,ref,mob from kgh_hits where day>=? order by ts', (since,)).fetchall()
+print(f'近 {days} 天（台北 {since} 起）：瀏覽 {sum(1 for r in rows if not r[3])}、事件 {sum(1 for r in rows if r[3])}')
+by = {}
+for d, v, p, e, ref, m in rows:
+    x = by.setdefault(d, [set(), 0, set()]); x[0].add(v); x[1] += 0 if e else 1
+    if m: x[2].add(v)
+tot = 0
+for d in sorted(by):
+    u, pv, mob = by[d]; tot += len(u)
+    print(f'  {d}  訪客 {len(u):4d}（手機 {len(mob)}）  瀏覽 {pv}')
+print(f'每日訪客加總 {tot}')
+land = {}
+for d, v, p, e, ref, m in rows:
+    if not e: land.setdefault((d, v), p)
+top = lambda cnt, n=10: '\n'.join(f'  {k}  {n_}' for k, n_ in cnt.most_common(n)) or '  （無）'
+print('入口頁（每位訪客當天第一頁）：'); print(top(Counter(land.values())))
+print('外站來源：'); print(top(Counter(r[4] for r in rows if r[4])))
+print('事件：'); print(top(Counter(r[3] for r in rows if r[3])))
