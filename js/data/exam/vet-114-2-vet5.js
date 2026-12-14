@@ -138,7 +138,10 @@ window.APP_EXAM_PAPERS['vet-114-2-vet5'] = {
     "Giardia duodenalis genotype A",
     "Giardia duodenalis genotype E"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方答案為 (D)。Giardia 基因群 A、B 是人畜共通型，E 主要感染偶蹄類家畜。但已有分子分型在人體檢出基因群 E 的報告，「非人畜共通」並不絕對。作答時選 (D)。",
+   "ref": [],
+   "checked": "2026-12-14"
   },
   {
    "n": 10,
@@ -537,7 +540,10 @@ window.APP_EXAM_PAPERS['vet-114-2-vet5'] = {
     "雛雞症狀比產蛋中母雞嚴重",
     "其特色為高發生率及高死亡率"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方答案為 (A)。教科書寫雞是傳染性鼻炎（Avibacterium paragallinarum）的主要自然宿主。但已有從自然發病的鵪鶉分離出該菌的報告，「唯一」過於絕對。(B) 血清型為 A、B、C，(C) 產蛋母雞較嚴重，(D) 高發生率但死亡率低。作答時選 (A)。",
+   "ref": [],
+   "checked": "2026-12-14"
   },
   {
    "n": 38,
