@@ -406,7 +406,10 @@ window.APP_EXAM_PAPERS['rad-114-1-rad5'] = {
     "PTV＝CTV + setup error",
     "PRV＝OAR"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方答案為 (D)：PRV 是 OAR 再外加幾何不確定性的邊界，不等於 OAR。但 (B) 也不精確：現行 ESTRO–EANO 指引不再把 T2/FLAIR 水腫區整個當成 CTV，而是 GTV 外推約 1.5～2 cm 再依解剖修整。作答時選 (D)。",
+   "ref": [],
+   "checked": "2026-12-14"
   },
   {
    "n": 29,
@@ -757,7 +760,10 @@ window.APP_EXAM_PAPERS['rad-114-1-rad5'] = {
     "必須搭配立體定位頭架（stereotactic frame）精準定位患部",
     "射源分布在半球形區域，只可提供射束自頭頂照射（vertex field）到患部"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方答案為 (D)：加馬刀射源排列成錐狀環形，射束從多方向會聚到等中心，不是只從頭頂照射。但 (C) 也已過時：新一代 Gamma Knife Icon 可以用熱塑面罩做無頭架定位，「必須搭配頭架」不再成立。作答時選 (D)。",
+   "ref": [],
+   "checked": "2026-12-14"
   },
   {
    "n": 54,
