@@ -240,6 +240,13 @@ EXAMS.forEach(e => {
   ok(!/noexp\.js\?v=\d/.test(app), 'js/app.js 載入 noexp.js 要用 window.APP_NOEXP_V，不要寫死版本號');
 }
 
+// law-checked.json 只准記真的核對過的題：r 是 ok／fixed、why 不准寫「退回」（退回就直接刪那筆，歷史留在 git；2026-12-13 夜檢）
+{
+  const C = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/law-checked.json'), 'utf8'));
+  const bad = Object.entries(C).filter(([, v]) => !['ok', 'fixed'].includes(v.r) || /退回/.test(v.why || '')).map(([k]) => k);
+  ok(!bad.length, `tools/law-checked.json 有 ${bad.length} 筆不是真的核對過（${bad.slice(0, 5).join(' ')}）：r 只能 ok／fixed，要退回就刪掉那筆`);
+}
+
 // 申論批改工具的單元測試（2026-12-11 夜檢：VALIDATION 沒跑它，改壞了不會發現）
 for (const t of ['essay-grade-test.py', 'essay-paste-test.py']) {
   const r = require('child_process').spawnSync('python3', [require('path').join(__dirname, t)], { encoding: 'utf8', timeout: 60000 });

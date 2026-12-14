@@ -1075,7 +1075,19 @@
         var lw = el('div', 'fb-law'); fb.appendChild(lw);
         loadJs('js/data/noexp.js?v=' + (window.APP_NOEXP_V || '20261209a'), function () {
           var L = ((window.APP_NOEXP || {}).lawrev || {})[m.pid || quiz.pid] || {};
-          if (L[q.n]) lw.appendChild(el('p', 'x-l', T('⚠ 這題引用的法條已修正（{l}），詳解待複核，請以現行條文為準。').replace('{l}', L[q.n])));
+          if (L[q.n]) {
+            // 每條附全國法規資料庫的條文直連（APP_NOEXP.lawpc，2026-12-13 夜檢）
+            var pc = (window.APP_NOEXP || {}).lawpc || {}, msg = T('⚠ 這題引用的法條已修正（{l}），詳解待複核，請以現行條文為準。').split('{l}');
+            var pe = el('p', 'x-l'); pe.appendChild(document.createTextNode(msg[0]));
+            L[q.n].split('、').forEach(function (s, i) {
+              if (i) pe.appendChild(document.createTextNode('、'));
+              var mm = s.match(/^(.*) ([\d-]+)$/);
+              if (mm && pc[mm[1]]) { var a = el('a', '', s); a.href = 'https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=' + pc[mm[1]] + '&flno=' + mm[2]; a.target = '_blank'; a.rel = 'noopener'; pe.appendChild(a); }
+              else pe.appendChild(document.createTextNode(s));
+            });
+            pe.appendChild(document.createTextNode(msg[1] || ''));
+            lw.appendChild(pe);
+          }
         });
       }
       else if (!q.void) {

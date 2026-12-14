@@ -111,7 +111,11 @@ function qHtml(q, paperLabel, idx) {
 /* 引的法條修過、詳解待複核（build-index 產生的 APP_NOEXP.lawrev） */
 function lawRev(q) {
   const l = ((window.APP_NOEXP.lawrev || {})[q.pid] || {})[q.n];
-  return l ? '<p class="kexp-law">⚠ 這題引用的法條已修正（' + esc(l) + '），詳解待複核，請以現行條文為準。</p>' : '';
+  if (!l) return '';
+  // 每條附全國法規資料庫的條文直連（APP_NOEXP.lawpc，2026-12-13 夜檢）
+  const pc = window.APP_NOEXP.lawpc || {};
+  const links = l.split('、').map(s => { const m = s.match(/^(.*) ([\d-]+)$/); return m && pc[m[1]] ? '<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=' + pc[m[1]] + '&amp;flno=' + m[2] + '" target="_blank" rel="noopener">' + esc(s) + '</a>' : esc(s); }).join('、');
+  return '<p class="kexp-law">⚠ 這題引用的法條已修正（' + links + '），詳解待複核，請以現行條文為準。</p>';
 }
 
 /* 同一科目的其他年份，放在頁尾做站內連結（對長尾搜尋與爬蟲的探索都有用） */

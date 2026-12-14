@@ -78,6 +78,14 @@ sk.lawrev = {};
       t[n] = t[n] ? t[n] + '、' + x.law + ' ' + x.art : x.law + ' ' + x.art;
     }
   }
+  // 條文直連用的 pcode（只帶有用到的法規，幾 KB；tools/law-pcode.py 產生；2026-12-13 夜檢）
+  let pc = {};
+  try { pc = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/law-pcode.json'), 'utf8')); } catch (e) {}
+  sk.lawpc = {};
+  for (const p in sk.lawrev) for (const n in sk.lawrev[p]) sk.lawrev[p][n].split('、').forEach(s => {
+    const nm = s.replace(/ [\d-]+$/, '');
+    if (pc[nm]) sk.lawpc[nm] = pc[nm];
+  });
 }
 
 if (process.argv.includes('--write')) {
