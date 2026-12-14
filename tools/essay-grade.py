@@ -138,16 +138,24 @@ def split(parts):
         s = max((s + j + p for j in ('\n', '', ' ')), key=lambda x: sum(1 + bool(m[4]) + len(m[1]) / 1000 for m in HEAD.finditer(x)))
     return s, list(HEAD.finditer(s))
 
+def ref_errors():
+    """ref-errors.jsonl 裡還沒修的；空行、手改壞的行略過不當掉（12/13 夜檢）"""
+    f = os.path.join(os.path.dirname(MINE), 'ref-errors.jsonl'); out = []
+    for ln in (open(f) if os.path.exists(f) else []):
+        if not ln.strip(): continue
+        try: r = json.loads(ln)
+        except ValueError: print('⚠ ref-errors.jsonl 有一行讀不懂，略過：' + ln.strip()[:60], file=sys.stderr); continue
+        if not r.get('fixed'): out.append(r)
+    return out
+
+
 if __name__ == '__main__':
     _opts()
     if sys.argv[1:2] == ['--summary']: print(summary()); sys.exit()
     if sys.argv[1:2] == ['--ref-errors']:   # 12/12 夜檢：批改時指出「參考架構可能有錯」、還沒修的
-        f = os.path.join(os.path.dirname(MINE), 'ref-errors.jsonl'); n = 0
-        for ln in (open(f) if os.path.exists(f) else []):
-            r = json.loads(ln)
-            if r.get('fixed'): continue
-            n += 1; print(f"■ {r['key']} {r['roc']} 年第 {r['n']} 題（{r['at']}）"); [print('  - ' + e) for e in r['ref_errors']]
-        print(f'待查 {n} 筆（查證後真的錯就改題庫，再把那行的 fixed 改 true）' if n else '沒有待查的參考架構錯誤'); sys.exit()
+        R = ref_errors()
+        for r in R: print(f"■ {r['key']} {r['roc']} 年第 {r['n']} 題（{r['at']}）"); [print('  - ' + e) for e in r['ref_errors']]
+        print(f'待查 {len(R)} 筆（查證後真的錯就改題庫，再把那行的 fixed 改 true）' if R else '沒有待查的參考架構錯誤'); sys.exit()
     if sys.argv[1:2] == ['--paste']:
         fs = [open(f).read().strip('\n') for f in sys.argv[2:] if f != '--list']
         s, hs = split(fs)

@@ -26,3 +26,7 @@ top = lambda cnt, n=10: '\n'.join(f'  {k}  {n_}' for k, n_ in cnt.most_common(n)
 print('入口頁（每位訪客當天第一頁）：'); print(top(Counter(land.values())))
 print('外站來源：'); print(top(Counter(r[4] for r in rows if r[4])))
 print('事件：'); print(top(Counter(r[3] for r in rows if r[3])))
+# 申論限時作答漏斗（js/essay-write.js 的 essay:start／done／copy，2026-12-13 夜檢）：每個事件數幾位訪客，看開始後有多少人交卷、複製
+ess = {k: len({r[1] for r in rows if r[3] == 'essay:' + k}) for k in ('start', 'done', 'copy')}
+pct = lambda a, b: f'{a * 100 // b}%' if b else '—'
+print(f"申論限時作答（訪客數）：開始 {ess['start']} → 交卷 {ess['done']}（{pct(ess['done'], ess['start'])}） → 複製作答 {ess['copy']}（{pct(ess['copy'], ess['start'])}）")

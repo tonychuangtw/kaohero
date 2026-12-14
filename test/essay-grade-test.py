@@ -23,6 +23,8 @@ with tempfile.TemporaryDirectory() as d:
     eq('分科', sorted(R), ['gao3-社會學', 'gao3-行政法'])
     eq('累計題數', n, 5)
     eq('ref_errors 記進 jsonl', [json.loads(l)['ref_errors'] for l in open(d + '/ref-errors.jsonl')], [['參考架構引錯條號']])
+    with open(d + '/ref-errors.jsonl', 'a') as w: w.write('\n   \n{壞掉的行\n' + json.dumps(dict(at='t', key='k', roc='1', n=1, ref_errors=['x'], fixed=True)) + '\n')
+    eq('--ref-errors 略過空行、壞行與已修的', [r['ref_errors'] for r in eg.ref_errors()], [['參考架構引錯條號']])
     for i in range(25): eg.save('gao3-社會學', 100, i + 1, f'舊答案 {i}' * 10, G(), 'opus')
     eq('每科只取最近 20 題', len(eg.rows()[0]['gao3-社會學']), 20)
     eg.NOSAVE = True

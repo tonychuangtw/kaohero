@@ -84,6 +84,7 @@
       }
       return c;
     }
+    function hit(e) { if (window.khHit) window.khHit('essay:' + e); }   // 流量報表看開始／交卷／複製（tools/traffic.py，2026-12-13 夜檢）
     function redo(text) {
       return btn(T('重新開始'), 'o', function () {
         window.KHDialog.confirm(text).then(function (y) { if (y) { stop(); put(id, null); again(); } });
@@ -92,6 +93,7 @@
 
     function write() {
       var resumed = d.used > 0, paused = false, last = Date.now(), okSave = true, timer;
+      if (!resumed) hit('start');
       main.appendChild(el('p', 'lead', resumed ? T('已接回上次的草稿，時間從上次停下的地方繼續。')
         : T('開始計時了。草稿會自動存在這台裝置的瀏覽器，離開這一頁就停錶。')));
       var bar = el('div', 'mk-bar ew-bar'), clk = el('span', 'mk-clock'), st = el('span', 'mk-cnt');
@@ -164,6 +166,7 @@
             if (!y) return;
             stop(); d.done = 1;
             if (!put(id, d)) { d.done = 0; window.KHDialog.info(T('這個瀏覽器存不了資料，沒辦法交卷。請先複製你的作答。')); }
+            else hit('done');
             again();
           });
       }));
@@ -212,6 +215,7 @@
       }).join('\n\n');
       if (txt) {
         var cp = btn(T('複製作答'), 'o', function () {
+          hit('copy');
           // 不能自動複製：放一個含【申論作答】開頭、已全選的文字框，讓人長按複製（自己複製上面的作答會少開頭那行，貼回來批不了）
           var bad = function () {
             var box = main.querySelector('textarea.es-copy');

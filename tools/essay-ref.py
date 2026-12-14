@@ -2,6 +2,7 @@
 """申論題「參考架構」（q.ref）的挑題與寫入。批次流程見 tools/essay-ref-batch.sh。
 
   python3 tools/essay-ref.py targets [--limit 12] [--out q.txt]   倒出下一批要寫的題（同一科、新→舊）
+  python3 tools/essay-ref.py count [--roc 115]   數還能寫的題（規則同 targets）
   python3 tools/essay-ref.py set <refs.json> [--write]            驗格式、寫回 js/data/essay/<f>.js 與 essays.js 的計數
 
 挑題順序：先挑 PRIORITY 類科的科目（考生最多的行政類），再依「掛幾個類科」由多到少；
@@ -222,9 +223,22 @@ def skip_keys(qfile):
     json.dump(sorted(sk), open(SKIP, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 
 
+def count(roc_min):
+    # 跟 targets 同一套規則數「還能寫」的題（writable、不在 skips、照 SCOPE），roc_min 起；給 essay-ref-resume-check.sh 用（2026-12-13 夜檢）
+    idx = load_idx(); sk = skips(); n = 0
+    for k in idx:
+        if SCOPE != 'all' and is_law(idx[k]['name']) != (SCOPE == 'law'): continue
+        for p in load_papers(idx[k]['f'], k):
+            if p['roc'] < roc_min: continue
+            n += sum(1 for q in p['qs'] if writable(q) and '%s|%d|%d' % (k, p['roc'], q['n']) not in sk)
+    print(n)
+
+
 if __name__ == '__main__':
     a = sys.argv[1:]
-    if a and a[0] == 'targets':
+    if a and a[0] == 'count':
+        count(int(a[a.index('--roc') + 1]) if '--roc' in a else 0)
+    elif a and a[0] == 'targets':
         targets(int(a[a.index('--limit') + 1]) if '--limit' in a else 12,
                 a[a.index('--out') + 1] if '--out' in a else '/dev/stdout')
     elif a and a[0] == 'set':
