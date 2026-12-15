@@ -31404,7 +31404,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "115 年　基礎醫學",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -31418,7 +31418,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "115 年　基本護理學與護理行政",
   "n": 50,
-  "exp": 44,
+  "exp": 46,
   "mins": 60
  },
  {
@@ -31432,7 +31432,7 @@ window.APP_EXAMS = [
   "subjName": "各科護理學",
   "label": "115 年　各科護理學",
   "n": 50,
-  "exp": 46,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -31446,7 +31446,7 @@ window.APP_EXAMS = [
   "subjName": "助產學（一）",
   "label": "115 年　助產學（一）",
   "n": 80,
-  "exp": 68,
+  "exp": 72,
   "mins": 60
  },
  {
@@ -31460,7 +31460,7 @@ window.APP_EXAMS = [
   "subjName": "助產學（二）",
   "label": "115 年　助產學（二）",
   "n": 80,
-  "exp": 63,
+  "exp": 67,
   "mins": 60
  },
  {
@@ -31502,7 +31502,7 @@ window.APP_EXAMS = [
   "subjName": "視光學",
   "label": "115 年　視光學",
   "n": 50,
-  "exp": 44,
+  "exp": 46,
   "mins": 60
  },
  {
@@ -31530,7 +31530,7 @@ window.APP_EXAMS = [
   "subjName": "低視力學",
   "label": "115 年　低視力學",
   "n": 50,
-  "exp": 46,
+  "exp": 47,
   "mins": 60
  },
  {
@@ -31558,7 +31558,7 @@ window.APP_EXAMS = [
   "subjName": "神經性溝通障礙學",
   "label": "115 年　神經性溝通障礙學",
   "n": 50,
-  "exp": 45,
+  "exp": 46,
   "mins": 60
  },
  {
@@ -31572,7 +31572,7 @@ window.APP_EXAMS = [
   "subjName": "兒童語言障礙學",
   "label": "115 年　兒童語言障礙學",
   "n": 50,
-  "exp": 45,
+  "exp": 47,
   "mins": 60
  },
  {
@@ -31600,7 +31600,7 @@ window.APP_EXAMS = [
   "subjName": "構音與語暢障礙學",
   "label": "115 年　構音與語暢障礙學",
   "n": 50,
-  "exp": 46,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -31628,7 +31628,7 @@ window.APP_EXAMS = [
   "subjName": "基礎聽力科學",
   "label": "115 年　基礎聽力科學",
   "n": 50,
-  "exp": 43,
+  "exp": 46,
   "mins": 60
  },
  {
@@ -31642,7 +31642,7 @@ window.APP_EXAMS = [
   "subjName": "行為聽力學",
   "label": "115 年　行為聽力學",
   "n": 50,
-  "exp": 44,
+  "exp": 45,
   "mins": 60
  },
  {
@@ -31656,7 +31656,7 @@ window.APP_EXAMS = [
   "subjName": "電生理聽力學",
   "label": "115 年　電生理聽力學",
   "n": 50,
-  "exp": 46,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -31670,7 +31670,7 @@ window.APP_EXAMS = [
   "subjName": "聽覺輔具原理與實務學",
   "label": "115 年　聽覺輔具原理與實務學",
   "n": 50,
-  "exp": 44,
+  "exp": 46,
   "mins": 60
  },
  {
@@ -31684,7 +31684,7 @@ window.APP_EXAMS = [
   "subjName": "聽覺與平衡系統之創健與復健學",
   "label": "115 年　聽覺與平衡系統之創健與復健學",
   "n": 50,
-  "exp": 46,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -31698,7 +31698,7 @@ window.APP_EXAMS = [
   "subjName": "聽語溝通障礙學",
   "label": "115 年　聽語溝通障礙學",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -31726,7 +31726,7 @@ window.APP_EXAMS = [
   "subjName": "牙體技術學（二）",
   "label": "115 年　牙體技術學（二）",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -31740,7 +31740,7 @@ window.APP_EXAMS = [
   "subjName": "牙體技術學（三）",
   "label": "115 年　牙體技術學（三）",
   "n": 50,
-  "exp": 47,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -31782,7 +31782,7 @@ window.APP_EXAMS = [
   "subjName": "臨床心理學總論（一）",
   "label": "115 年　臨床心理學總論（一）",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -31810,7 +31810,7 @@ window.APP_EXAMS = [
   "subjName": "臨床心理學特論（一）",
   "label": "115 年　臨床心理學特論（一）",
   "n": 40,
-  "exp": 37,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -31824,7 +31824,7 @@ window.APP_EXAMS = [
   "subjName": "臨床心理學特論（二）",
   "label": "115 年　臨床心理學特論（二）",
   "n": 40,
-  "exp": 36,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -31852,7 +31852,7 @@ window.APP_EXAMS = [
   "subjName": "諮商的心理學基礎",
   "label": "115 年　諮商的心理學基礎",
   "n": 40,
-  "exp": 37,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -31866,7 +31866,7 @@ window.APP_EXAMS = [
   "subjName": "諮商與心理治療理論",
   "label": "115 年　諮商與心理治療理論",
   "n": 40,
-  "exp": 37,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -31922,7 +31922,7 @@ window.APP_EXAMS = [
   "subjName": "團體諮商與心理治療",
   "label": "115 年　團體諮商與心理治療",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -78714,4 +78714,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "42cc2e1d7a";
+window.APP_NOEXP_V = "a835653696";

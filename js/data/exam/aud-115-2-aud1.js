@@ -166,7 +166,8 @@ window.APP_EXAM_PAPERS['aud-115-2-aud1'] = {
     "外側耳蝸核（lateral cochlear nucleus）",
     "內側耳蝸核（medial cochlear nucleus）"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 耳蝸依頻率排列，基底迴（basal turn）負責高頻；教科書的投射圖把高頻纖維畫在耳蝸核較背側的部位，背側耳蝸核以高頻為主，所以本題選背側耳蝸核。\n❌ (B) 腹側耳蝸核雖然也收到全頻帶的分支，但依本題的教科書架構，它對應的是較低頻、較腹側的投射。\n❌ (C) 耳蝸核只分背側與腹側（腹側再分前、後腹側核），沒有「外側耳蝸核」。\n❌ (D) 同理也沒有「內側耳蝸核」；內側有的是上橄欖複合體的內側上橄欖核，不屬於耳蝸核。\n📚 出處：聽覺神經解剖：耳蝸核的頻率對應（tonotopic organization）"
   },
   {
    "n": 12,
@@ -324,7 +325,10 @@ window.APP_EXAM_PAPERS['aud-115-2-aud1'] = {
     "幻覺基音（phantom fundamental）",
     "音域基音（compass fundamental）"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A) 失蹤基音（missing fundamental）。\n700～1000 Hz 是 100 Hz 的第 7～10 次諧波，頻譜沒有 100 Hz 仍聽得到 100 Hz 的音高，這現象最常稱為 missing fundamental，文獻中也有人稱 phantom fundamental（另有 residue pitch、virtual pitch 等名稱），所以 (C) 也算同義詞。\n作答時照官方答案選 (A)，它是最標準的名稱。",
+   "ref": [],
+   "checked": "2026-12-15"
   },
   {
    "n": 23,
@@ -379,7 +383,8 @@ window.APP_EXAM_PAPERS['aud-115-2-aud1'] = {
     "中耳聽小骨肌腱和韌帶（tendons and ligaments）的硬度（stiffness）",
     "中耳聽小骨的質量（mass）"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 聲導抗由三種基本成分決定：摩擦阻力（resistance）、質量（mass）與勁度（stiffness）；鼓膜面積不屬於這三類因素。\n❌ (B) 外耳道與中耳系統的摩擦阻力就是阻抗中的阻力成分。\n❌ (C) 聽小骨肌腱、韌帶的勁度決定勁度電抗，主要影響低頻。\n❌ (D) 聽小骨的質量決定質量電抗，主要影響高頻。\n📚 出處：聽力學：聲導抗的組成（阻力、質量、勁度）"
   },
   {
    "n": 27,
@@ -504,7 +509,8 @@ window.APP_EXAM_PAPERS['aud-115-2-aud1'] = {
     "suppression tone頻率越靠近特徵頻率（characteristic frequency），抑制效果越好",
     "suppression tone的頻率可以高於但不能低於特徵頻率（characteristic frequency）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 雙頻抑制的抑制區分布在興奮性調諧曲線的兩側，抑制音頻率可以高於、也可以低於特徵頻率，所以這句錯。\n❌ (A) 雙頻抑制就是聽神經對第一個音的反應，因加入第二個音而減弱。\n❌ (B) 實驗上可用掃頻音去抑制持續音，找出抑制區。\n❌ (C) 抑制音越靠近特徵頻率（抑制區邊緣），引起抑制所需的音量越低、效果越明顯。\n📚 出處：聽覺生理學：聽神經的雙頻抑制（two-tone suppression）"
   },
   {
    "n": 36,
