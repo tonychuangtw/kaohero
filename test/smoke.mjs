@@ -401,6 +401,24 @@ ok((await ev('document.getElementById("main").textContent')).includes('正確率
      '被擋時不會留下可按的匯出鈕');
   ok(await ev(`[...document.querySelectorAll('#main .pay-lock .btn')].some(b=>b.getAttribute('href')==='#/plans')`),
      '擋下來時給得出「看方案」的入口');
+  // 登入狀態變了，權益要跟著變、開著的頁要自己重畫（2026-12-15 夜檢）：假後端＋假登入，走真的 pay.js
+  await reload();
+  await hash('#/wrong'); await sleep(250);
+  await ev(`(function(){
+    var real=window.fetch, J=function(o){return Promise.resolve(new Response(JSON.stringify(o),{status:200}))};
+    window.__in=false;
+    window.fetch=function(u,o){u=String(u);
+      if(u.indexOf('/pay/plans')>0) return J({paywall:true,live:true,plans:[]});
+      if(u.indexOf('/pay/entitlement')>0) return J({paywall:true,items:[{scope:'all',expires_at:Date.now()+9e8}]});
+      return real.call(window,u,o)};
+    window.KHSync.signedIn=function(){return window.__in?{sub:'s1',email:'t@example.com'}:null};
+    window.KHPay.refresh();
+  })()`); await sleep(400);
+  ok(await ev(`!!document.querySelector('#main .pay-lock')`), '牆打開的消息到了，開著的錯題本自己換成鎖');
+  await ev(`window.__in=true;window.dispatchEvent(new CustomEvent('kh-auth'))`); await sleep(400);
+  ok(await ev(`window.KHPay.canAny()&&!document.querySelector('#main .pay-lock')`), '登入後抓到權益，鎖自己消失');
+  await ev(`window.__in=false;window.dispatchEvent(new CustomEvent('kh-auth'))`); await sleep(400);
+  ok(await ev(`!window.KHPay.canAny()&&!!document.querySelector('#main .pay-lock')`), '登出後權益清掉，鎖回來');
   // 還原
   await reload();
   await ev(`(function(){

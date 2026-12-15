@@ -92,7 +92,15 @@ function render(src, V, file) {
     const re = /("name":"收錄哪些國家考試？","acceptedAnswer":\{"@type":"Answer","text":")[^"]*(")/;
     if (!re.test(out)) throw new Error('index.html 找不到 JSON-LD 的「收錄哪些國家考試？」');
     out = out.replace(re, (m, a, b) => a + V.scope + b);
-    out = out.replace(/(免費線上模擬考，)\d+( 萬題)/, (m, a, b) => a + Math.floor(+V.qs.replace(/,/g, '') / 10000) + b);
+    const wan = Math.floor(+V.qs.replace(/,/g, '') / 10000);
+    out = out.replace(/(免費線上模擬考，)\d+( 萬題)/, (m, a, b) => a + wan + b);
+    // 搜尋結果與分享卡的描述（標籤屬性裡不能放標記，2026-12-15 夜檢：停在 22 萬題沒人發現）
+    for (const k of ['name="description"', 'property="og:description"', 'name="twitter:description"']) {
+      const d = new RegExp('(<meta ' + k + ' content="[^"]*?)\\d+( 萬題)');
+      if (!d.test(out)) throw new Error('index.html 的 ' + k + ' 少了「NN 萬題」');
+      out = out.replace(d, (m, a, b) => a + wan + b);
+      if (new RegExp('<meta ' + k + ' content="[^"]*全部免費').test(out)) throw new Error('index.html 的 ' + k + ' 不要寫「全部免費」，寫「題目與詳解免費」');
+    }
     for (const k of ['papers', 'qs', 'exps', 'scope', 'cats', 'catn', 'gao']) if (!seen.has(k)) throw new Error('index.html 少了標記 kh:' + k);
   } else for (const k of ['papers', 'qs', 'exps', 'llmscope', 'llmspages']) if (!seen.has(k)) throw new Error(file + ' 少了標記 kh:' + k);
   return out;

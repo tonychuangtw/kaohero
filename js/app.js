@@ -193,20 +193,34 @@
   function syncAdminLink() {
     var cfg = window.KH_CONFIG || {};
     var tk = window.KHSync && window.KHSync.token && window.KHSync.token();
-    if (!tk || !cfg.API_BASE) { showAdminLink(false); return; }
+    if (!tk || !cfg.API_BASE) { setOwner(false); return; }
     var xhr = new XMLHttpRequest();
     xhr.open('GET', cfg.API_BASE + '/api/kgh/whoami');
     xhr.setRequestHeader('Authorization', 'Bearer ' + tk);
     xhr.onload = function () {
       var owner = false;
       try { owner = !!JSON.parse(xhr.responseText).owner; } catch (e) {}
-      window.KH_OWNER = xhr.status >= 200 && xhr.status < 300 && owner;   // pay.js：牆關著只有站長能按付款
-      showAdminLink(window.KH_OWNER);
+      // 回來時已經登出或換人：丟掉
+      if (tk !== (window.KHSync && window.KHSync.token && window.KHSync.token())) return;
+      setOwner(xhr.status >= 200 && xhr.status < 300 && owner);
     };
-    xhr.onerror = function () { showAdminLink(false); };
+    xhr.onerror = function () { setOwner(false); };
     xhr.send();
   }
+  /* pay.js：牆關著只有站長能按付款，所以身分變了要把方案頁重畫（2026-12-15 夜檢） */
+  function setOwner(v) {
+    var was = !!window.KH_OWNER;
+    window.KH_OWNER = !!v;
+    showAdminLink(window.KH_OWNER);
+    if (was !== window.KH_OWNER && pageName() === 'plans') render();
+  }
+  function pageName() { return (location.hash || '').replace(/^#\/?/, '').split(/[\/?]/)[0] || 'home'; }
   window.addEventListener('kh-auth', syncAdminLink);
+  if (window.KHPay) window.KHPay.use({ T: T, btn: btn });
+  // 付費權益到了或變了（pay.js 派的）：只重畫會用到權益的頁
+  window.addEventListener('kh-pay', function () {
+    if ({ plans: 1, account: 1, wrong: 1, export: 1 }[pageName()]) render();
+  });
 
   /* 登入狀態晚一步才知道（2026-09-11 Tony 回報「有登入但還是叫我登入」）：
      sync.js 排在 app.js 後面，app.js 最底下的 render() 跑的時候 window.KHSync 還不存在，

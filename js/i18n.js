@@ -465,6 +465,8 @@
     ' 題，這次先匯出前 ': ' questions at a time; exporting the first ',
     '伺服器忙線，已改給你純文字匯入檔（電腦版 Anki 可用）。':
       'The server is busy, so you got the plain-text file instead (works in desktop Anki).',
+    '請先登入再下載牌組。': 'Please sign in before downloading the deck.',
+    '你的方案沒有包含這個範圍，請看付費方案。': 'Your plan does not cover this selection. Please see the plans.',
     '牌組產生失敗，已改給你純文字匯入檔（電腦版 Anki 可用）。':
       'Could not build the deck, so you got the plain-text file instead (works in desktop Anki).',
     ' 張卡片的牌組。': ' cards in the deck.',

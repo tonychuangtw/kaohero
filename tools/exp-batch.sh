@@ -137,7 +137,7 @@ PY
     node tools/build-index.js --write > /dev/null 2>&1
     if ! node test/test.js > "$T/test.txt" 2>&1; then
       log "mode=$MODE 失敗：test.js 不過，全批還原 $(tail -2 "$T/test.txt" | tr '\n' ' ')"
-      git checkout -- js/data/exam js/data/exams.js js/data/noexp.js 2>/dev/null
+      git checkout -- js/data/exam js/data/exams.js js/data/noexp.js index.html llms.txt 2>/dev/null
       fails=$((fails+1)); consec_fail=$((consec_fail+1))
       [ "$consec_fail" -ge 3 ] && { report "⚠️ $(now) exp-batch 連續 3 批 test 不過，先停"; break 2; }
       [ "$ONCE" = 1 ] && break 2; continue
@@ -167,7 +167,7 @@ PY
   fi
 
   if [ "$n_written" -gt 0 ] || [ "$n_skip" -gt 0 ]; then
-    git add js/data/exam js/data/exams.js js/data/noexp.js exam sitemap.xml tools/exp-skips.json 2>/dev/null
+    git add js/data/exam js/data/exams.js js/data/noexp.js index.html llms.txt exam sitemap.xml tools/exp-skips.json 2>/dev/null
     git commit -q -m "詳解批次（$MODE）：寫 ${n_written} 題、跳過 ${n_skip} 題，來自 $(python3 -c "
 import json,sys;print(len({p['pid'] for p in json.load(open(sys.argv[1]))+json.load(open(sys.argv[2]))}))" "$T/patch.json" "$T/skip.json" 2>/dev/null) 卷
 

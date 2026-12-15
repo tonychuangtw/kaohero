@@ -204,6 +204,14 @@ EXAMS.forEach(e => {
   ok(r.status === 0, (r.stdout + r.stderr).trim() || 'home-stats.js --check 失敗');
 }
 
+// build-index 會順手改首頁與 llms.txt 的數字：腳本提交或退回 exams.js 時要一起帶，不然工作區留尾巴、站上與 git 不同（2026-12-15 夜檢）
+for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith('.sh'))) {
+  fs.readFileSync(path.join(ROOT, 'tools', f), 'utf8').split('\n').forEach((l, i) => {
+    for (const g of l.match(/git (?:add|checkout)\b[^;|&]*js\/data\/exams\.js[^;|&]*/g) || [])
+      ok(/index\.html/.test(g) && /llms\.txt/.test(g), `tools/${f}:${i + 1} 的 git 清單有 exams.js 卻漏 index.html 或 llms.txt`);
+  });
+}
+
 // 詳解待複核的對帳：noexp.js 的 lawrev 題數＝靜態頁裡 kexp-law 的數量，逐卷比（2026-12-13 夜檢 seo）
 {
   global.window.APP_NOEXP = undefined;

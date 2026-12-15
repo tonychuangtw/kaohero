@@ -493,6 +493,17 @@
         if (!items.length) { done(ab, T('下載 Anki 牌組')); return A.toast(T('題本載入失敗，請重新整理再試一次。')); }
         apkg(items, function (err, blob, n) {
           done(ab, T('下載 Anki 牌組'));
+          if (err && (err.status === 401 || err.status === 403)) {
+            // 後端說沒登入或沒買：講清楚下一步，不偷偷給純文字檔（2026-12-15 夜檢）
+            if (err.status === 401) {
+              A.toast(T('請先登入再下載牌組。'));
+              try { window.KHSync && window.KHSync.promptLogin && window.KHSync.promptLogin(); } catch (e) {}
+            } else {
+              A.toast(T('你的方案沒有包含這個範圍，請看付費方案。'));
+              location.hash = '#/plans';
+            }
+            return;
+          }
           if (err) {
             // 退回純文字：使用者要的是「把錯題帶進 Anki」，不是我們的後端有沒有起來
             download('kaohero-wrong-' + stamp() + '.txt', ankiText(items));

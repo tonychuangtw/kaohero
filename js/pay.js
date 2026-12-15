@@ -56,9 +56,14 @@
   function daysLeft(ms) { return Math.max(0, Math.ceil((ms - Date.now()) / 86400000)); }
 
   /* 載入方案與（登入時的）權益。後端連不上就當「沒開始收費」，不要把人擋在外面。 */
+  var loadNo = 0;   // 登入狀態變了會重問，前一次還沒回來的結果要丟掉（不然登出後又把權益寫回來）
   function load(cb) {
     if (!API) { state.loaded = true; return cb && cb(); }
-    var left = signedIn() ? 2 : 1, done = function () { if (!--left) { state.loaded = true; cb && cb(); } };
+    var no = ++loadNo;
+    var left = signedIn() ? 2 : 1, done = function () {
+      if (no !== loadNo) return;
+      if (!--left) { state.loaded = true; cb && cb(); redraw(); }
+    };
     fetch(API + '/api/kgh/pay/plans')
       .then(function (r) { return r.json(); })
       .then(function (j) {
@@ -71,7 +76,7 @@
     if (signedIn()) {
       fetch(API + '/api/kgh/pay/entitlement', { headers: authHeaders() })
         .then(function (r) { return r.json(); })
-        .then(function (j) { state.items = j.items || []; if (j.paywall != null) state.paywall = !!j.paywall; })
+        .then(function (j) { if (no !== loadNo) return; state.items = j.items || []; if (j.paywall != null) state.paywall = !!j.paywall; })
         .catch(function () {})
         .then(done);
     }
@@ -318,6 +323,28 @@
     load(draw);
   }
 
+  /* 權益或牆的狀態真的變了才通知 app.js 重畫（方案、帳戶、錯題本、匯出頁），沒變不閃。 */
+  var drawn = JSON.stringify([state.paywall, state.live, state.items]);   // 跟預設值一樣就不重畫
+  function redraw() {
+    var now = JSON.stringify([state.paywall, state.live, state.items]);
+    if (now === drawn) return;
+    drawn = now;
+    try { window.dispatchEvent(new CustomEvent('kh-pay')); } catch (e) {}
+  }
+
+  /* 這支比 sync.js 早載入，開站第一次問的時候還不知道有沒有登入（2026-12-15 夜檢）：
+     kh-auth 到了再問一次；登出就先把權益清掉，不等後端回。sync.js 會重複派事件，只有換人才重問。 */
+  var authKey = '';
+  window.addEventListener('kh-auth', function () {
+    var p = null;
+    try { p = window.KHSync && window.KHSync.signedIn(); } catch (e) {}
+    var key = p ? String(p.sub || p.email || 1) : '';
+    if (key === authKey) return;
+    authKey = key;
+    state.items = [];
+    load();
+  });
+
   // 付款回來後要重新跟後端拿一次權益（付款當下快取還是舊的）
   function refresh(cb) { state.loaded = false; load(cb); }
 
@@ -330,6 +357,8 @@
 
   window.KHPay = {
     render: render, can: can, canAny: canAny, load: load, refresh: refresh, lockCard: lockCard,
+    // app.js 開站就交過來：lockCard 在沒進過方案頁時也要能畫（2026-12-15 前 A 是 null，開牆後錯題本整頁壞掉）
+    use: function (api) { if (!A) A = api; },
     paywall: function () { return state.paywall; },
     items: function () { return state.items.slice(); }
   };
