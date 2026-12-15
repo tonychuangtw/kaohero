@@ -192,8 +192,16 @@ EXAMS.forEach(e => {
     if (!q.checked) noChk.push(e.id + '#' + q.n);
     if (!(q.ref && q.ref.length) && /第\s*[\d一二三四五六七八九十百]+(-\d+)?\s*條/.test(q.note)) noRef.push(e.id + '#' + q.n);
   }); });
-  // 舊勘誤（2026-09～11 寫的）沒有 checked 欄；只准減不准增，重新查證過的用 set-note.js 寫回就會帶 checked
-  const NOCHK_MAX = 385;   // 12/12 已上架卷的數字
+  // 舊勘誤（2026-09～11 寫的）沒有 checked 欄；只准減不准增，重新查證過的用 set-note.js 寫回就會帶 checked。
+  // 待上架卷要一起數：只數已上架的，舊勘誤跟著新卷上架就超標，把當天的上架擋掉（2026-12-16 06:57 抓到）
+  const listed = new Set(EXAMS.map(e => e.id)), dir = path.join(ROOT, 'js/data/exam');
+  fs.readdirSync(dir).forEach(f => {
+    const id = f.replace(/\.js$/, ''), s = listed.has(id) ? '' : fs.readFileSync(path.join(dir, f), 'utf8');
+    if (!/"?\bnote"?:/.test(s)) return;
+    const w = {}; new Function('window', s)(w);
+    ((w.APP_EXAM_PAPERS || {})[id] || { qs: [] }).qs.forEach(q => { if (q.note && !q.checked) noChk.push(id + '#' + q.n); });
+  });
+  const NOCHK_MAX = 835;   // 12/16 全部卷（含待上架）的數字
   ok(noChk.length <= NOCHK_MAX, `勘誤提醒缺查證日 checked 的題不增加（${noChk.length}，上限 ${NOCHK_MAX}；新寫的勘誤一律經 tools/set-note.js，它會要求 checked）`);
   ok(!noRef.length, `勘誤提醒引了條號就要有依據 q.ref（${noRef.slice(0, 8).join(' ') || '無'}；用 set-note.js 補 ref，不在全國法規的寫名稱，例 ["屠宰衛生檢查合格標誌及標明方法"]）`);
 }
