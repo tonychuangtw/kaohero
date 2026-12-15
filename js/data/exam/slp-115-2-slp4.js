@@ -420,7 +420,8 @@ window.APP_EXAM_PAPERS['slp-115-2-slp4'] = {
     "會厭後翻不足（decreased epiglottic deflection），易造成吞嚥時誤吸（aspiration during swallowing）",
     "食團過早溢出（premature spillage)，易造成吞嚥前誤吸（aspiration before swallowing）"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 食物淤積在咽部（會厭谿、梨狀竇）是吞嚥後的殘留，造成的是吞嚥後誤吸，不是吞嚥前誤吸。\n❌ (A) 喉部上提與聲門閉合不足，呼吸道保護差，會造成吞嚥時與吞嚥後誤吸。\n❌ (C) 會厭後翻不足時，吞嚥當下呼吸道入口沒蓋好，造成吞嚥時誤吸。\n❌ (D) 口腔控制不佳使食團在吞嚥反射啟動前溢入咽部，造成吞嚥前誤吸。\n📚 出處：吞嚥障礙學：誤吸的時機與成因（Logemann）"
   },
   {
    "n": 30,

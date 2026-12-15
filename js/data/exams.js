@@ -31418,7 +31418,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "115 年　基本護理學與護理行政",
   "n": 50,
-  "exp": 46,
+  "exp": 47,
   "mins": 60
  },
  {
@@ -31432,7 +31432,7 @@ window.APP_EXAMS = [
   "subjName": "各科護理學",
   "label": "115 年　各科護理學",
   "n": 50,
-  "exp": 48,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -31446,7 +31446,7 @@ window.APP_EXAMS = [
   "subjName": "助產學（一）",
   "label": "115 年　助產學（一）",
   "n": 80,
-  "exp": 72,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -31460,7 +31460,7 @@ window.APP_EXAMS = [
   "subjName": "助產學（二）",
   "label": "115 年　助產學（二）",
   "n": 80,
-  "exp": 67,
+  "exp": 70,
   "mins": 60
  },
  {
@@ -31530,7 +31530,7 @@ window.APP_EXAMS = [
   "subjName": "低視力學",
   "label": "115 年　低視力學",
   "n": 50,
-  "exp": 47,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -31572,7 +31572,7 @@ window.APP_EXAMS = [
   "subjName": "兒童語言障礙學",
   "label": "115 年　兒童語言障礙學",
   "n": 50,
-  "exp": 47,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -31586,7 +31586,7 @@ window.APP_EXAMS = [
   "subjName": "嗓音與吞嚥障礙學",
   "label": "115 年　嗓音與吞嚥障礙學",
   "n": 50,
-  "exp": 46,
+  "exp": 47,
   "mins": 60
  },
  {
@@ -31782,7 +31782,7 @@ window.APP_EXAMS = [
   "subjName": "臨床心理學總論（一）",
   "label": "115 年　臨床心理學總論（一）",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -31824,7 +31824,7 @@ window.APP_EXAMS = [
   "subjName": "臨床心理學特論（二）",
   "label": "115 年　臨床心理學特論（二）",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -31838,7 +31838,7 @@ window.APP_EXAMS = [
   "subjName": "臨床心理學特論（三）",
   "label": "115 年　臨床心理學特論（三）",
   "n": 40,
-  "exp": 36,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -31866,7 +31866,7 @@ window.APP_EXAMS = [
   "subjName": "諮商與心理治療理論",
   "label": "115 年　諮商與心理治療理論",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -31894,7 +31894,7 @@ window.APP_EXAMS = [
   "subjName": "心理健康與變態心理學",
   "label": "115 年　心理健康與變態心理學",
   "n": 40,
-  "exp": 34,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -78714,4 +78714,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "a835653696";
+window.APP_NOEXP_V = "b43c882a40";
