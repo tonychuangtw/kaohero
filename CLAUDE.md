@@ -516,7 +516,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 - ⚠ 07:00 跟 cf-deploy.timer 同一刻：timer 的部署佔著鎖時，舊版 daily-release 叫的 cf-deploy（`flock -n`）直接退出，新卷晚一輪才上線、IndexNow 先送了 404 網址（11/06 症狀：daily-release.log 說上架了，cf-deploy.log 07:00 部署的卻是前一個 commit）。現在 daily-release 帶 `CF_WAIT=1` 等鎖
 - 待上架的卷有幾題引的法條修過：`node tools/release-next.js --law [pid…]`（週一摘要也會列，只提示不擋上架）
 - 看下一組：`node tools/release-next.js`；手動放：`node tools/release-next.js --pop [--force]` 後照 daily-release.sh 的步驟
-- **`build-pages` 的日期**（同日改）：內容（日期以外）沒變的頁不重寫、沿用舊「最後更新」，sitemap lastmod 跟著頁走。以前每次全量重產四千多頁都蓋成今天，Google 會認定 lastmod 不可信。`build-essay-pages.js` 12/08 起同樣做法
+- **`build-pages` 的日期**（同日改）：內容（日期以外）沒變的頁不重寫、沿用舊「最後更新」，sitemap lastmod 跟著頁走。以前每次全量重產四千多頁都蓋成今天，Google 會認定 lastmod 不可信。`build-essay-pages.js` 12/08 起同樣做法。**12/15 起只比正文、標題與描述**：以前比整份 HTML，改個腳本版本號就把數千頁 lastmod 刷成當天（Google 會認定 lastmod 不可信）；現在版型或腳本改了照樣重寫檔，但「最後更新」與 sitemap lastmod 沿用舊日期
 - 補收順序與企劃：https://tony-plans.pages.dev/kaohero/daily-update
 - **備一種新考試**（範例：不動產經紀人 `rea`／記帳士 `acc`，工作目錄 `~/exam-pdfs/rea`）：`moexlib.year_codes` 找考試代碼寫 codes.json
   （考選部清單的長標題會被截斷，關鍵字比不到的年份要手補，例 110180）→ `inv-full.py` → **rows 只留要收的類科**（同場有幾百個技師科目）
@@ -531,6 +531,11 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   - 裁圖 `cropfig` 回「找不到第 N 題」而 PDF 確實存在＝那卷題號是圖片（102 年第一次國文），整卷不收
 
 ## 其他
+
+- **改 js／css 要換版本號**：`node tools/asset-hash.js --write` 依內容雜湊改掉 index.html loader 與靜態頁外殼的 `?v=`（`--check` 只檢查，已接進 `test/test.js`）。別手改版本號
+- **首頁與 llms.txt 的數字、meta**：`tools/home-stats.js` 產生（含 description／og／twitter 三處），test.js 過期就擋
+- **流量統計**：`js/hit.js` → Cloudflare D1（不放 cookie、訪客代號每天換鹽）。報表 `python3 tools/traffic.py`（排除來源 127.0.0.1／localhost 的本機測試）、`tools/traffic-watch.py` 每天台北 08:10 顧有沒有中斷、`tools/index-baseline.py` 查 Google 收錄數存基準（`tools/index-baseline.json`）、`tools/r2-verify.sh` 抽測 R2 檔案的狀態碼／壓縮／Cache-Control
+- **Anki 匯出的 Python 環境**：`bash tools/ankienv.sh` 會把 `~/.venvs/anki` 建好並補 genanki，印出該用的 python。⛔ 不要改回 `/tmp` 底下的 venv（重開機就沒了，test.js 會擋）
 
 - 間隔重複排程：`js/app.js` 的 `bumpWrongSchedule`／`dueList`（錯題帶 `box` 1~3 與 `due`）；
   舊資料只有 `s`，開頁時換算並寫回
