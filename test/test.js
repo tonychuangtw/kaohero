@@ -238,6 +238,11 @@ EXAMS.forEach(e => {
   ok(window.APP_NOEXP_V === want, `exams.js 的 APP_NOEXP_V（${window.APP_NOEXP_V}）跟 noexp.js 內容雜湊（${want}）對不上。修法：node tools/build-index.js --write`);
   const app = fs.readFileSync(path.join(ROOT, 'js/app.js'), 'utf8');
   ok(!/noexp\.js\?v=\d/.test(app), 'js/app.js 載入 noexp.js 要用 window.APP_NOEXP_V，不要寫死版本號');
+  // index.html 載入 exams.js 的版本號＝exams.js 內容雜湊（2026-12-14 夜檢）
+  const ex = fs.readFileSync(path.join(ROOT, 'js/data/exams.js'), 'utf8');
+  const ev = require('crypto').createHash('sha1').update(ex).digest('hex').slice(0, 10);
+  const im = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').match(/js\/data\/exams\.js\?v=([^'"]*)/);
+  ok(im && im[1] === ev, `index.html 載入 exams.js 的版本號（${im && im[1]}）跟 exams.js 內容雜湊（${ev}）對不上，不要手寫版本號。修法：node tools/build-index.js --write`);
 }
 
 // law-checked.json 只准記真的核對過的題：r 是 ok／fixed、why 不准寫「退回」（退回就直接刪那筆，歷史留在 git；2026-12-13 夜檢）

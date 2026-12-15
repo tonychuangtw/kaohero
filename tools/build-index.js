@@ -106,7 +106,14 @@ if (process.argv.includes('--write')) {
   fs.writeFileSync(path.join(ROOT, 'js/data/noexp.js'), noexp);
   // noexp.js 的快取版本號＝內容雜湊，寫進 exams.js，app.js 照它載入（2026-12-13 夜檢：舊版寫死 ?v=20261209a，標示改了使用者還讀舊快取）
   const noexpV = require('crypto').createHash('sha1').update(noexp).digest('hex').slice(0, 10);
-  fs.writeFileSync(path.join(ROOT, 'js/data/exams.js'), out + 'window.APP_NOEXP_V = ' + JSON.stringify(noexpV) + ';\n');
+  const examsJs = out + 'window.APP_NOEXP_V = ' + JSON.stringify(noexpV) + ';\n';
+  fs.writeFileSync(path.join(ROOT, 'js/data/exams.js'), examsJs);
+  // index.html 載入 exams.js 的版本號也用內容雜湊（2026-12-14 夜檢：寫死 ?v=20261208b，快取 4 小時內拿到舊的 APP_NOEXP_V）；test.js 會擋寫死
+  {
+    const ih = path.join(ROOT, 'index.html'), v = require('crypto').createHash('sha1').update(examsJs).digest('hex').slice(0, 10);
+    const h = fs.readFileSync(ih, 'utf8'), h2 = h.replace(/js\/data\/exams\.js\?v=[^'"]*/, 'js/data/exams.js?v=' + v);
+    if (h2 !== h) fs.writeFileSync(ih, h2);
+  }
   // 首頁與 llms.txt 的卷數、題數（tools/home-stats.js）：上架或下架讓它過期才重寫，worker 每卷只多幾題詳解不動它（容許 2%）
   {
     const cp = require('child_process'), hs = path.join(__dirname, 'home-stats.js');

@@ -12,15 +12,15 @@ exec 9>"$HOME/.cache/kaohero-exp-commit.lock"; flock -w 3600 9 || fail "等不�
 git diff --quiet -- js/data/exam || fail "題庫有沒提交的改動，先處理再重跑"
 (cd "$PLANS" && git pull -q --rebase) || fail "案子頁的 repo 拉不下來"
 python3 tools/law-watch.py --ref >> "$LOG" 2>&1 || { git checkout -q -- js/data/exam; fail "補勘誤依據失敗"; }
-OUT=$(python3 tools/law-watch.py 2>> "$LOG") || { git checkout -q -- js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json; fail "法規比對失敗"; }
+OUT=$(python3 tools/law-watch.py 2>> "$LOG") || { git checkout -q -- tools/law-pcode.json js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json; fail "法規比對失敗"; }
 log "$OUT"
 ES=$(python3 tools/law-watch.py --essay 2>> "$LOG") || ES="申論參考架構的條號沒掃成，看紀錄"
 log "$ES"
 # 12/12 夜檢：law-impact 一變，noexp.js 的 lawrev（作答頁「詳解待複核」）與靜態頁要跟著重產，不然下一次 daily-release 退回時會留下改過的 noexp.js
 python3 tools/law-pcode.py >> "$LOG" 2>&1 || log "law-pcode 失敗，條文直連沿用舊表"
-node tools/build-index.js --write >> "$LOG" 2>&1 && node tools/build-pages.js --write >> "$LOG" 2>&1 || { git checkout -q -- js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json js/data/exams.js js/data/noexp.js exam mock sitemap.xml index.html llms.txt; fail "重產索引或靜態頁失敗"; }
+node tools/build-index.js --write >> "$LOG" 2>&1 && node tools/build-pages.js --write >> "$LOG" 2>&1 || { git checkout -q -- tools/law-pcode.json js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json js/data/exams.js js/data/noexp.js exam mock sitemap.xml index.html llms.txt; fail "重產索引或靜態頁失敗"; }
 RE=$(python3 tools/essay-grade.py --ref-errors 2>/dev/null | tail -1)
-node test/test.js >> "$LOG" 2>&1 || { git checkout -q -- js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json js/data/exams.js js/data/noexp.js exam mock sitemap.xml index.html llms.txt; (cd "$PLANS" && git checkout -q -- kaohero/data-quality.md); fail "測試沒過，已退回"; }
+node test/test.js >> "$LOG" 2>&1 || { git checkout -q -- tools/law-pcode.json js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json js/data/exams.js js/data/noexp.js exam mock sitemap.xml index.html llms.txt; (cd "$PLANS" && git checkout -q -- kaohero/data-quality.md); fail "測試沒過，已退回"; }
 git add tools/law-pcode.json js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json js/data/exams.js js/data/noexp.js exam mock sitemap.xml index.html llms.txt
 git diff --cached --quiet || { git commit -qm "[kaohero] 每月修法比對$CO" && git pull -q --rebase && git push -q || fail "提交或推送失敗"; }
 (cd "$PLANS" && git add kaohero/data-quality.md && { git diff --cached --quiet || { git commit -qm "[kaohero] 修法影響清單更新$CO" && git push -q; }; }) || fail "案子頁推送失敗"
