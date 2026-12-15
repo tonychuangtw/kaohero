@@ -39,7 +39,7 @@ if [ -n "$NEW" ]; then
   put() {
     local code
     code=$(curl -s -m 60 -o /dev/null -w '%{http_code}' -X PUT \
-      -H @<(printf 'Authorization: Bearer %s' "$CF_PAGES_TOKEN") -H "Content-Type: image/webp" \
+      -H @<(printf 'Authorization: Bearer %s' "$CF_PAGES_TOKEN") -H "Content-Type: image/webp" -H "Cache-Control: public, max-age=31536000, immutable" \
       --data-binary @"img/q/$1" \
       "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/r2/buckets/$BUCKET/objects/q/$1")
     if [ "$code" = 200 ]; then echo "$1" >> "$R2DONE"; echo ok; else echo "bad $code"; fi
