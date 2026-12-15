@@ -542,7 +542,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   沒有它後端回 503、前端自動退回純文字匯入檔（不會壞掉，只是手機版 Anki 用不了）。
   細節與「要收費時改哪裡」見 `docs/monetization-plan.md` 四之二節
 - 登入同步／後台已完成並上線，見 `docs/monetization-plan.md` 一之二節
-- 題解分離、變現四階段計畫：`docs/monetization-plan.md`（詳解寫完再動工）
+- 變現計畫：`docs/monetization-plan.md`（2026-09-12 Tony 定案「題目與詳解永久免費」，所以沒有題解分離這件事；要收費的是匯出、批改這類加值功能）
 - 決策與實驗紀錄：`docs/plan-log.md`
 - **企劃和維護記錄網頁**（shared.md §25，2026-10-19 起）：本線 8 案各一頁 `~/TelegramClaude/plans/kaohero/<slug>.md`（kaohero-site、explanations、essays、monetization、line-community、learning-tools、data-quality、seo），網址 `https://tony-plans.pages.dev/kaohero/<slug>`。案子有改動同一輪在該頁「維護記錄」頂端補一行並改 status／updated；新案開案當天開頁
 - **App 內建瀏覽器登入（shared.md §26）**：`js/inapp-escape.js` 是共用正本的副本，一字不改，正本更新就重抄並換 index.html 的 `?v=`；
