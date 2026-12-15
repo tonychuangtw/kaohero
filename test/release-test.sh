@@ -16,8 +16,8 @@ git clone -q "$W/origin.git" "$W/repo"
 cd "$W/repo"
 [ "$(git rev-parse --show-toplevel)" != "$SRC" ] || { echo "🔴 竟然在正式 repo 裡，停下"; exit 1; }
 git config user.name t; git config user.email t@example.invalid
-cp "$SRC"/tools/{daily-release.sh,essay-ref-resume-check.sh,release-next.js,build-index.js,build-pages.js,home-stats.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json} tools/
-cp "$SRC/test/test.js" test/; cp "$SRC"/{index.html,llms.txt} .; cp "$SRC/js/app.js" js/
+cp "$SRC"/tools/{daily-release.sh,essay-ref-resume-check.sh,release-next.js,build-index.js,build-pages.js,static-shell.js,asset-hash.js,home-stats.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json} tools/
+cp "$SRC/test/test.js" test/; cp "$SRC"/{index.html,llms.txt} .; cp "$SRC"/js/*.js js/; cp "$SRC"/css/*.css css/
 printf '#!/bin/bash\ncat >> "%s/tg.txt"\n' "$W" > "$W/tg.sh"
 printf '#!/bin/bash\necho "$*" >> "%s/wake.txt"\n' "$W" > "$W/wake.sh"
 printf 'print("")\n' > tools/moex-watch.py

@@ -1,9 +1,10 @@
 /* static-shell.js — 靜態頁（exam/、mock/、essay/）共用的頁首（2026-11-05 Tony：「這UI為什麼沒和全站一致」）。
    樣式在 css/paper.css，配色、字型、頁首照 css/v2.css 抄（預設金榜深色，使用者在站內選的主題與字級也照用）；
-   靜態頁不載 app.js，所以手機不做漢堡選單，導覽改成可橫捲的一列。改版型後 CSS 版本號在這裡改，再全量重產三種頁。 */
-const CSS = '/css/paper.css?v=20261209a';
+   靜態頁不載 app.js，所以手機不做漢堡選單，導覽改成可橫捲的一列。CSS 版本號＝內容雜湊，自動算；改了 paper.css 或 hit.js 要全量重產三種頁。 */
+const { ver } = require('./asset-hash.js');
+const CSS = '/css/paper.css?v=' + ver('css/paper.css');
 /* 匿名流量計數（推廣企劃 D1），放在每個靜態頁 </body> 前 */
-const HIT = '<script src="/js/hit.js?v=20261213a" defer></script>';
+const HIT = '<script src="/js/hit.js?v=' + ver('js/hit.js') + '" defer></script>';
 
 const NAV = [['/', '首頁'], ['/exam/', '考試題庫'], ['/mock/', '模擬考'], ['/essay/', '申論題庫'],
              ['/#/wrong', '錯題本'], ['/#/guide', '準備方式'], ['/#/support', '客服中心']];
@@ -31,3 +32,28 @@ function header(cur) {
 }
 
 module.exports = { CSS, HIT, head, header };
+
+/* 寫靜態頁、決定「最後更新」（2026-12-15 夜檢，build-pages.js 與 build-essay-pages.js 共用）。
+   只比標題、描述、正文的文字：一樣就沿用頁上的舊日期，但版型有變照樣寫檔。
+   以前比整份 HTML，加一支 script、換樣式版號就把六千多頁的 lastmod 蓋成當天，Google 會認定不可信。
+   回傳 { html, day }，要不要寫檔由呼叫端決定（old 傳舊檔內容，沒有就 null）。 */
+function pageCore(html) {
+  const g = re => (html.match(re) || ['', ''])[1];
+  const main = g(/<main[^>]*>([\s\S]*?)<\/main>/)
+    .replace(/<time[^>]*>[^<]*<\/time>/g, '')
+    .replace(/(src|href)="([^"?]*)\?[^"]*"/g, '$1="$2"')          // 圖片版號不算
+    .replace(/<img[^>]*src="([^"]*)"[^>]*>/g, ' [img $1] ')       // 補圖、換圖算內容
+    .replace(/<[^>]+>/g, ' ').replace(/\s+/g, '');
+  return [g(/<title>([^<]*)/), g(/<meta name="description" content="([^"]*)"/), main].join('\n');
+}
+const pageDay = html => (html.match(/<time datetime="(\d{4}-\d{2}-\d{2})"/) || html.match(/"dateModified":"(\d{4}-\d{2}-\d{2})"/) || [])[1];
+function setDay(html, day) {
+  return html.replace(/<time datetime="\d{4}-\d{2}-\d{2}">\d{4}-\d{2}-\d{2}<\/time>/g, '<time datetime="' + day + '">' + day + '</time>')
+    .replace(/"dateModified":"\d{4}-\d{2}-\d{2}"/g, '"dateModified":"' + day + '"');
+}
+function keepDay(old, html, today) {
+  const was = old && pageDay(old);
+  const day = was && pageCore(old) === pageCore(html) ? was : today;
+  return { html: setDay(html, day), day };
+}
+Object.assign(module.exports, { pageCore, pageDay, setDay, keepDay });

@@ -22,13 +22,12 @@ const TODAY = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);   //
 /* 內容（日期以外）沒變的頁不重寫、沿用舊日期，sitemap 的 lastmod 跟著頁走（同 build-pages.js 的 put） */
 const LASTMOD = {};
 function put(file, html, url) {
-  let day = TODAY;
-  try {
-    const old = fs.readFileSync(file, 'utf8'), m = old.match(/<time datetime="(\d{4}-\d{2}-\d{2})"/);
-    if (m && html.split(TODAY).join(m[1]) === old) day = m[1];
-  } catch (e) {}
-  if (day === TODAY) fs.writeFileSync(file, html, 'utf8');
-  LASTMOD[url] = day;
+  let old = null;
+  try { old = fs.readFileSync(file, 'utf8'); } catch (e) {}
+  const r = SHELL.keepDay(old, html, TODAY);
+  if (r.html !== old) fs.writeFileSync(file, r.html, 'utf8');
+  LASTMOD[url] = r.day;
+  return r.day;
 }
 const EXAM = { gao: '高普考', local: '地方特考', pol: '警察特考' };
 
@@ -146,8 +145,10 @@ function indexHtml() {
   const title = '國考申論題歷屆試題與參考架構總覽（' + keys.length.toLocaleString('en-US') + ' 科）｜考英雄';
   const desc = '高普考、地方特考、警察特考 ' + keys.length.toLocaleString('en-US') + ' 個申論科目、' + nq.toLocaleString('en-US') +
     ' 題歷屆原題，' + nref.toLocaleString('en-US') + ' 題附本站自撰的參考答題架構。';
-  const out = head(title, desc, url, null);
-  out.push('<nav class="kbc"><a href="/">首頁</a> › <span>申論題庫</span></nav>');
+  const out = head(title, desc, url, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: '考英雄', item: SITE + '/' },
+    { '@type': 'ListItem', position: 2, name: '申論題庫' }] });
+  out.push('<nav class="kbc" aria-label="麵包屑"><a href="/">首頁</a> › <span>申論題庫</span></nav>');
   out.push('<h1>國考申論題歷屆試題與參考架構</h1>');
   out.push('<p class="klead">' + esc(desc) + '點進任一科可看歷年全部題目與每題的破題方向。</p>');
   ['gao', 'local', 'pol'].forEach(ex => {

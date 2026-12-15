@@ -160,7 +160,7 @@ EXAMS.forEach(e => {
 
 // 三種靜態頁（exam／mock／essay）的樣式版號要跟 tools/static-shell.js 一致（2026-12-09 夜檢：改了版號，申論頁漏重產）
 {
-  const want = (fs.readFileSync(path.join(ROOT, 'tools/static-shell.js'), 'utf8').match(/paper\.css\?v=([0-9a-z]+)/) || [])[1];
+  const want = require(path.join(ROOT, 'tools/static-shell.js')).CSS.split('?v=')[1];
   const bad = {};
   for (const d of ['exam', 'mock', 'essay']) {
     const walk = dir => { if (!fs.existsSync(dir)) return; for (const f of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -202,6 +202,23 @@ EXAMS.forEach(e => {
 {
   const r = require('child_process').spawnSync('node', [path.join(ROOT, 'tools/home-stats.js'), '--check'], { encoding: 'utf8' });
   ok(r.status === 0, (r.stdout + r.stderr).trim() || 'home-stats.js --check 失敗');
+}
+
+// index.html／app.js 載的 js、css 版號＝內容雜湊（2026-12-15 夜檢：手改常忘，使用者拿到舊快取）
+{
+  const stale = require(path.join(ROOT, 'tools/asset-hash.js')).run(false);
+  ok(!stale.length, `js／css 版號跟內容一致（過期：${stale.join('、') || '無'}；跑 node tools/asset-hash.js --write）`);
+}
+
+// 靜態頁的「最後更新」：只有版型變 → 沿用舊日期但檔案照寫；正文變 → 換成今天（2026-12-15 夜檢）
+{
+  const SH = require(path.join(ROOT, 'tools/static-shell.js'));
+  const pg = (day, ver, body) => `<title>甲</title><meta name="description" content="乙"><script src="/js/hit.js?v=${ver}"></script>` +
+    `{"dateModified":"${day}"}<main class="k"><p>${body}</p>最後更新：<time datetime="${day}">${day}</time></main>`;
+  const a = SH.keepDay(pg('2026-01-02', 1, '題目'), pg('2026-03-04', 2, '題目'), '2026-03-04');
+  ok(a.day === '2026-01-02' && a.html === pg('2026-01-02', 2, '題目'), '靜態頁只換版型時沿用舊日期、檔案照寫');
+  const b = SH.keepDay(pg('2026-01-02', 1, '題目'), pg('2026-03-04', 1, '題目改了'), '2026-03-04');
+  ok(b.day === '2026-03-04' && b.html === pg('2026-03-04', 1, '題目改了'), '靜態頁正文變了就換成今天');
 }
 
 // build-index 會順手改首頁與 llms.txt 的數字：腳本提交或退回 exams.js 時要一起帶，不然工作區留尾巴、站上與 git 不同（2026-12-15 夜檢）

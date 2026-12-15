@@ -22,15 +22,12 @@ const TODAY = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);   //
    以前每次全量重產都把四千多頁蓋成今天，Google 會認定這站的 lastmod 不可信（2026-11-05 改）。 */
 const LASTMOD = {};
 function put(file, html, url) {
-  let day = TODAY;
-  try {
-    const old = fs.readFileSync(file, 'utf8');
-    const m = old.match(/<time datetime="(\d{4}-\d{2}-\d{2})"/) || old.match(/"dateModified":"(\d{4}-\d{2}-\d{2})"/);
-    if (m && html.split(TODAY).join(m[1]) === old) day = m[1];
-  } catch (e) {}
-  if (day === TODAY) fs.writeFileSync(file, html, 'utf8');
-  LASTMOD[url] = day;
-  return day;
+  let old = null;
+  try { old = fs.readFileSync(file, 'utf8'); } catch (e) {}
+  const r = SHELL.keepDay(old, html, TODAY);
+  if (r.html !== old) fs.writeFileSync(file, r.html, 'utf8');
+  LASTMOD[url] = r.day;
+  return r.day;
 }
 
 global.window = {};
