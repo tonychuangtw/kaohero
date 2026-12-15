@@ -161,12 +161,18 @@ def save_impact(I): json.dump(I, open(IMPACT, 'w'), ensure_ascii=False, indent=1
 
 def page(I):
     if not os.path.exists(PAGE): return print('找不到案子頁，沒更新', PAGE)
+    # 逐題核對過的（law-review.py --ok）不算待看，判斷跟 law-pending.js 一樣；整條的題都核完就不列（2026-12-15 夜檢：表沒扣，考績法 12 一直列 80 題）
+    js = "const LP=require('./tools/law-pending'),{I,C}=LP.load('.');console.log(JSON.stringify(I.map(x=>LP.isVoid(x)?null:x.qs.filter(q=>LP.checked(C,q[0]+'#'+q[1],x)).map(q=>q[0]+'#'+q[1]))))"
+    raw = json.loads(subprocess.run(['node', '-e', js], capture_output=True, text=True, check=True).stdout)
+    I, ck = [x for x, v in zip(I, raw) if v is not None], [set(v) for v in raw if v is not None]     # null＝修正已被宣告失效（憲法訴訟法 30），不列
+    nck = len(set().union(*ck)) if ck else 0; I = [dict(x, qs=[q for q in x['qs'] if f'{q[0]}#{q[1]}' not in c], hit=[h for h in x.get('hit', []) if h not in c]) for x, c in zip(I, ck)]
+    allok = sum(not x['qs'] and not x.get('done') and x['what'] != 'renamed' for x in I); I = [x for x in I if x['qs'] or x.get('done') or x['what'] == 'renamed']
     up = lambda x: len({(q[0], q[1]) for q in x['qs'] if q[3]}); hit = lambda x: len(x.get('hit', [])); uh = lambda x: len(set(x.get('hit', [])) & {f'{q[0]}#{q[1]}' for q in x['qs'] if q[3]})
     al = [x for x in I if not x.get('done')]; st = lambda *k: [x for x in al if x.get('state', 'on') in k and x['what'] != 'renamed']
     op = sorted(st('on', 'ask'), key=lambda x: (not x['art'], -uh(x), -up(x), -hit(x))); off = sorted(st('off'), key=lambda x: x['eff']); low = st('low'); ren = [x for x in al if x['what'] == 'renamed']
     n = lambda xs, k: len({(q[0], q[1]) for x in xs for q in x['qs'] if q[2] == k}); d = lambda v: f'{v}'[:4] + '-' + f'{v}'[4:6] + '-' + f'{v}'[6:] if v else '待人工看'
     hs = len({h for x in op for h in x.get('hit', [])})
-    t = [f"{tw('%m/%d')} 待看 {len(op)} 條（其中 {len(st('ask'))} 條施行日要人工查）：勘誤提醒 {n(op, 'note')} 題、詳解 {n(op, 'exp'):,} 題引到，其中 {hs} 題的內文真的提到改動的地方，先看這些。已看完 {len(I) - len(al)} 條。", '',
+    t = [f"{tw('%m/%d')} 待看 {len(op)} 條（其中 {len(st('ask'))} 條施行日要人工查）：勘誤提醒 {n(op, 'note')} 題、詳解 {n(op, 'exp'):,} 題引到，其中 {hs} 題的內文真的提到改動的地方，先看這些。整條看完 {len(I) - len(al) + allok} 條；另外逐題核對過的 {nck} 題已扣掉。", '',
          '依「提到改動處且已上架」的題數排。', '', '| 法規 | 條 | 施行日 | 提到改動處：已上架 | 提到改動處：全部 | 引到的題：已上架 | 引到的題：全部 |', '|---|---|---|---:|---:|---:|---:|']
     for x in op[:30]: t.append(f"| {x['law']} | {x['art'] or '整部'}{'（廢止）' if x['what'] == 'drop' else '（刪除）' if x['what'] == 'gone' else ''} | {d(x.get('eff', x['date']))} | {uh(x)} | {hit(x)} | {up(x)} | {len(x['qs'])} |")
     if len(op) > 30: t.append(f'\n只列前 30 條，其餘 {len(op) - 30} 條在 `tools/law-impact.json`。')
@@ -302,6 +308,7 @@ def main():
             print(f"【{x['law']} {x['art']}】{x['date']} {x['what']}\n舊：{x.get('old') or '（沒存到，看沿革與立法理由）'}\n新：{law.load()[x['law']]['arts'].get(x['art'], '（沒有這一條）')}\n題：" + ' '.join(f'{q[0]}#{q[1]}({q[2]})' for q in x['qs']))
         if a[0] == '--done': save_impact(I); page(I); print('已劃掉')
         return
+    if a[:1] == ['--page']: return page(I)      # 只重產案子頁的表
     if a[:1] == ['--essay']:
         E = json.loads(subprocess.run(['node', '-e', ESSAY], capture_output=True, text=True, check=True).stdout); o = essay(E, law.load(), load_json('tools/law-essay-ok.json', {}), I)
         return print(f'申論參考架構引到現行法沒有的條號、或內容已修的條文 {len(o)} 題', *o, sep='\n')
