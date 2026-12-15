@@ -31,7 +31,7 @@ const patch = JSON.parse(fs.readFileSync(src, 'utf8'));
 const byPid = {};
 patch.forEach(p => (byPid[p.pid] = byPid[p.pid] || []).push(p));
 const { noteIssues } = require('./note-lint');
-const errs = [];
+const errs = [], warns = [];
 let done = 0, papers = 0;
 const pending = [];
 for (const pid of Object.keys(byPid)) {
@@ -61,6 +61,9 @@ for (const pid of Object.keys(byPid)) {
     q.note = t; q.ref = p.ref; q.checked = p.checked; done++; touched++;
   });
   if (touched) pending.push([pid, f, paper]);
+  // 單卷勘誤超過 5 則、且這次寫的有 ref 空著 → 提醒先抽看（2026-12-14 夜檢：#YKUA 醫事三科一卷標了 10 幾則，有的官方答案其實成立）。只提醒不擋
+  const nn = paper.qs.filter(q => q.note).length;   // 上面已在記憶體裡寫上這次的 note
+  if (touched && nn > 5 && byPid[pid].some(p => !(p.ref || []).length)) warns.push(`${pid}：這卷勘誤 ${nn} 則、這次有 ref 空著的。一卷這麼多題標勘誤不尋常，先挑幾題確認官方答案真的有問題（成立就改寫詳解，不要標勘誤）`);
 }
 // 全部檢查過才寫：有任何一筆問題就整批不寫（2026-12-10 第 85 批：舊版遇錯後只寫了錯誤前的卷，後面的卷靜默漏寫）
 if (WRITE && !errs.length) for (const [pid, f, paper] of pending) {
@@ -69,6 +72,7 @@ if (WRITE && !errs.length) for (const [pid, f, paper] of pending) {
     `window.APP_EXAM_PAPERS['${pid}'] = ` + JSON.stringify(paper, null, 1) + ';\n', 'utf8');
   papers++;
 }
+warns.forEach(w => console.log('  ⚠ ' + w));
 if (errs.length) errs.slice(0, 20).forEach(e => console.log('  ✗ ' + e));
 if (WRITE && errs.length) console.log('有問題，整批都沒寫入；修好再跑');
 console.log(`${WRITE && !errs.length ? '已寫入' : '試跑'}：${done} 題勘誤提醒、${papers} 卷改寫${errs.length ? `、問題 ${errs.length} 筆` : ''}`);
