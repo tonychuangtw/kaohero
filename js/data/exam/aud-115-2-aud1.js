@@ -328,7 +328,8 @@ window.APP_EXAM_PAPERS['aud-115-2-aud1'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A) 失蹤基音（missing fundamental）。\n700～1000 Hz 是 100 Hz 的第 7～10 次諧波，頻譜沒有 100 Hz 仍聽得到 100 Hz 的音高，這現象最常稱為 missing fundamental，文獻中也有人稱 phantom fundamental（另有 residue pitch、virtual pitch 等名稱），所以 (C) 也算同義詞。\n作答時照官方答案選 (A)，它是最標準的名稱。",
    "ref": [],
-   "checked": "2026-12-15"
+   "checked": "2026-12-15",
+   "basis": "教科書"
   },
   {
    "n": 23,

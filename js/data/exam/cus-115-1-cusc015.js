@@ -144,7 +144,8 @@ window.APP_EXAM_PAPERS['cus-115-1-cusc015'] = {
     "法院組織法 90-4",
     "訴願法 4"
    ],
-   "checked": "2026-12-14"
+   "checked": "2026-12-14",
+   "basis": "法規"
   },
   {
    "n": 10,
