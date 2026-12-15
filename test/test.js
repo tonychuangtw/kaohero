@@ -285,6 +285,13 @@ for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith(
   ok(!bad.length, `tools/law-checked.json 有 ${bad.length} 筆不是真的核對過（${bad.slice(0, 5).join(' ')}）：r 只能 ok／fixed，要退回就刪掉那筆`);
 }
 
+// 工具與文件不准再指到 /tmp 底下的環境（brain 的 /tmp 在記憶體裡，重開機就沒了；2026-12-15 夜檢：build-anki 與 README 寫了 7 週的 /tmp/ankienv，腳本其實跑不動）
+{
+  const files = ['README.md', 'tools/build-anki.py', 'tools/ankienv.sh', 'docs/monetization-plan.md'];
+  const bad = files.filter(f => /\/tmp\/[a-z]*env/.test(fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/⛔[^\n]*/g, '')));
+  ok(!bad.length, `${bad.join('、')} 還寫著 /tmp 底下的 venv：環境正本是 ~/.venvs/anki，用 bash tools/ankienv.sh 取得`);
+}
+
 // 申論批改工具的單元測試（2026-12-11 夜檢：VALIDATION 沒跑它，改壞了不會發現）
 for (const t of ['essay-grade-test.py', 'essay-paste-test.py']) {
   const r = require('child_process').spawnSync('python3', [require('path').join(__dirname, t)], { encoding: 'utf8', timeout: 60000 });

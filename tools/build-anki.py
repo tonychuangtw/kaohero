@@ -5,15 +5,15 @@
     python3 tools/build-anki.py <papers.json> <輸出.apkg> [--deck 牌組名稱] [--limit N] [--owner 授權對象]
 
 papers.json 由 tools/export-json.js 產生。
-需要 genanki（本機裝在 /tmp/ankienv，見 docs）。
+需要 genanki（本機裝在 ~/.venvs/anki；環境不在就跑 bash tools/ankienv.sh 自動建好並印出 python 路徑）。
 """
 import sys, re, json, html, hashlib, argparse, random
 
 try:
     import genanki
 except ImportError:
-    sys.exit("需要 genanki：python3 -m venv /tmp/ankienv && /tmp/ankienv/bin/pip install genanki\n"
-             "然後用 /tmp/ankienv/bin/python 執行本腳本。")
+    sys.exit("需要 genanki：PY=$(bash tools/ankienv.sh) && \"$PY\" tools/build-anki.py …\n"
+             "（環境正本是 ~/.venvs/anki，ankienv.sh 不在時會自己建好並裝 genanki）")
 
 LAB = ['A', 'B', 'C', 'D']
 

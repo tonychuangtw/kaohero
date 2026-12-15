@@ -58,8 +58,8 @@ js/app.js               前端全部邏輯
 node tools/export-json.js /tmp/out.json doc-115 doc-114
 
 # 2a. Anki 牌組（.apkg）—— 需要 genanki
-python3 -m venv /tmp/ankienv && /tmp/ankienv/bin/pip install genanki
-/tmp/ankienv/bin/python tools/build-anki.py /tmp/out.json out.apkg \
+PY=$(bash tools/ankienv.sh)          # 正本 ~/.venvs/anki，不在就自己建好並裝 genanki
+"$PY" tools/build-anki.py /tmp/out.json out.apkg \
     --deck "考英雄 醫師一階" --owner "買家 Email"
 
 # 2b. 列印講義（先產 HTML，再用 headless Chrome 印成 PDF）
