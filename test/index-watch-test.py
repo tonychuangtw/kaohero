@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+"""收錄追蹤的判定測試（不打網路）：python3 test/index-watch-test.py"""
+import datetime, importlib.util, json, os
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools')
+s = importlib.util.spec_from_file_location('ib', os.path.join(R, 'index-baseline.py')); ib = importlib.util.module_from_spec(s); s.loader.exec_module(ib)
+D = datetime.date
+def res(**k):
+    out = {}
+    for kind, n in k.items():
+        for i in range(n): out[f'{kind}{i}'] = (kind, 'HTTP 429' if kind == 'error' else 'x')
+    return out
+def t(name, c): assert c, name; print('✓', name)
+g, m = ib.report(res(unknown=20, crawled=10), D(2027, 1, 17)); t('滿 4 週 0 頁 → 停下回報，不會報成 1', g and '已收錄 0、' in m and '停下回報' in m)
+g, m = ib.report(res(indexed=12, crawled=18), D(2027, 1, 17)); t('滿 4 週 ≥ 10 頁 → 有效', g and '有效標準' in m)
+g, m = ib.report(res(indexed=12, crawled=18), D(2027, 1, 10)); t('1/10 還不判定（就算已達標）', g and '有效標準' not in m and '1/13' in m)
+g, m = ib.report(res(indexed=12, crawled=17, error=1), D(2027, 1, 17)); t('有一頁查詢失敗 → 量測失敗，不判定、不當 0 頁', not g and '量測失敗' in m and '有效' not in m and '停下' not in m)
+g, m = ib.report(res(indexed=3, crawled=27), D(2027, 1, 13)); t('1/13 當天開始判定', g and '不到 10 頁' in m)
+t('分類', [ib.classify(*a)[0] for a in (('PASS', 'Submitted and indexed'), ('NEUTRAL', 'URL is unknown to Google'), ('NEUTRAL', 'Crawled - currently not indexed', 'x'), ('NEUTRAL', 'Discovered - currently not indexed'), ('', ''))] == ['indexed', 'unknown', 'crawled', 'other', 'error'])
+S = json.load(open(os.path.join(R, 'index-sample.json'))); t('抽樣固定 30 頁、全是藥師卷頁', len(set(S)) == 30 and all('/exam/pha-' in u for u in S))

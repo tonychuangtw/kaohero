@@ -294,7 +294,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'tools')).filter(x => x.endsWith(
 }
 
 // 申論批改工具的單元測試（2026-12-11 夜檢：VALIDATION 沒跑它，改壞了不會發現）
-for (const t of ['essay-grade-test.py', 'essay-paste-test.py']) {
+for (const t of ['essay-grade-test.py', 'essay-paste-test.py', 'index-watch-test.py']) {
   const r = require('child_process').spawnSync('python3', [require('path').join(__dirname, t)], { encoding: 'utf8', timeout: 60000 });
   ok(r.status === 0, `test/${t} 通過（${(r.stdout + r.stderr).trim().split('\n').slice(-3).join(' / ')}）`);
 }

@@ -1,65 +1,107 @@
 #!/usr/bin/env python3
-"""收錄基準（2026-12-15 夜檢）：用 GSC URL Inspection API 唯讀查 Google 到底收錄了幾頁。
+"""Google 收錄追蹤：用 GSC URL Inspection API 唯讀查藥師卷頁收了幾頁（2026-12-15 夜檢；12-17 改成固定抽樣、分三類、失敗另計）。
 
-用法：python3 tools/index-baseline.py [--save] [--n 20] [--pha 30]
-  不帶 --save 只印結果；--save 會把這一次寫進 tools/index-baseline.json（同一天只留一筆）。
-抽樣：首頁 + 藥師卷頁 --pha 頁（H1 瘦身的主力科目）+ 其他考試卷頁 --n 頁（隨機但種子固定，每次同一批才比得出變化）。
-看的是 indexStatusResult.coverageState／verdict：'Submitted and indexed' 才算收錄。
-⚠ 這支只讀不改，配額是每天 2,000 次；不要排進每天跑的排程（推廣第 2 輪第 3 題決定頻率後再說）。
+用法：python3 tools/index-baseline.py            只印結果
+      python3 tools/index-baseline.py --watch    每週追蹤（index-watch.sh 用）：存檔並在最後印「MSG:」開頭的回報文字
+      python3 tools/index-baseline.py URL…       只查這幾頁（例：首頁）
+抽樣固定為 tools/index-sample.json 的 30 頁藥師卷頁（跟 12/16 基準同一批），不含首頁——首頁本來就有收，混進去會把 0 頁報成 1 頁。
+判定（推廣企劃第 10 節第 3 題）：H1 12/16 上線滿 4 週＝2027-01-13 起才判，收錄 ≥ 10 頁有效，0 頁停下回報。
+任何一頁查詢失敗（重試 2 次後）＝這次量測失敗：只告警、不存檔、不判定。配額每天 2,000 次。測試：python3 test/index-watch-test.py
 """
-import json, sys, time, random, urllib.request, urllib.parse, os, re, datetime
-sys.path.insert(0, '/home/tony/TelegramClaude/seoaeo/tools')
-KEY = '/home/tony/.config/gcloud-sa/kaohero-gsc.json'
+import datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+KEY = os.path.expanduser('~/.config/gcloud-sa/kaohero-gsc.json')
 SITE = 'sc-domain:kaohero.com'
-OUT = os.path.join(os.path.dirname(__file__), 'index-baseline.json')
-import jwt
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, 'index-baseline.json')
+SAMPLE = os.path.join(HERE, 'index-sample.json')
+START, JUDGE = datetime.date(2026, 12, 16), datetime.date(2027, 1, 13)
+
+
 def token():
+    import jwt
     d = json.load(open(KEY)); now = int(time.time())
     claim = {'iss': d['client_email'], 'scope': 'https://www.googleapis.com/auth/webmasters.readonly',
              'aud': d['token_uri'], 'iat': now, 'exp': now + 3600}
     body = urllib.parse.urlencode({'grant_type': 'urn:ietf:params:oauth:grant-type:jwt-bearer',
                                    'assertion': jwt.encode(claim, d['private_key'], algorithm='RS256')}).encode()
-    return json.load(urllib.request.urlopen(urllib.request.Request(d['token_uri'], data=body)))['access_token']
-TOK = token()
-def inspect(url):
-    body = json.dumps({'inspectionUrl': url, 'siteUrl': SITE, 'languageCode': 'zh-TW'}).encode()
-    req = urllib.request.Request('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect',
-                                 data=body, method='POST')
-    req.add_header('Authorization', 'Bearer ' + TOK); req.add_header('Content-Type', 'application/json')
+    return json.load(urllib.request.urlopen(urllib.request.Request(d['token_uri'], data=body), timeout=60))['access_token']
+
+
+def inspect(url, tok, tries=3):
+    """回 (分類, Google 的原文)。分類：indexed／crawled（來過沒收）／unknown（沒來過）／other／error"""
+    body = json.dumps({'inspectionUrl': url, 'siteUrl': SITE, 'languageCode': 'en-US'}).encode()
+    err = ''
+    for i in range(tries):
+        if i: time.sleep(5 * i)
+        req = urllib.request.Request('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', data=body, method='POST')
+        req.add_header('Authorization', 'Bearer ' + tok); req.add_header('Content-Type', 'application/json')
+        try:
+            r = json.load(urllib.request.urlopen(req, timeout=90))['inspectionResult']['indexStatusResult']
+            return classify(r.get('verdict', ''), r.get('coverageState', ''), r.get('lastCrawlTime'))
+        except urllib.error.HTTPError as e: err = f'HTTP {e.code}'
+        except Exception as e: err = type(e).__name__
+    return 'error', err
+
+
+def classify(verdict, cov, crawled=None):
+    # 收錄只認 verdict=PASS，不靠 coverageState 的字（會隨語言變；12/15 就因為比字串把首頁算錯過）
+    if not verdict or not cov: return 'error', '回應缺欄位'
+    if verdict == 'PASS': return 'indexed', cov
+    low = cov.lower()
+    if 'unknown to google' in low or '無法辨識' in cov: return 'unknown', cov
+    if crawled or low.startswith('crawled') or cov.startswith('已檢索'): return 'crawled', cov
+    return 'other', cov
+
+
+def sitemap_line(tok):
+    """Google 最後一次讀 sitemap 的時間（台北）。只是附註，查不到不影響判定。"""
     try:
-        r = json.load(urllib.request.urlopen(req))['inspectionResult']['indexStatusResult']
-        return r.get('coverageState', '?'), r.get('verdict', '?')
-    except urllib.error.HTTPError as e:
-        return 'ERROR ' + str(e.code), e.read().decode()[:200]
-n = int(sys.argv[sys.argv.index('--n') + 1]) if '--n' in sys.argv else 20
-npha = int(sys.argv[sys.argv.index('--pha') + 1]) if '--pha' in sys.argv else 30
-sm = open(os.path.join(os.path.dirname(__file__), '..', 'sitemap.xml')).read()
-urls = re.findall(r'<loc>([^<]+)</loc>', sm)
-pha = [u for u in urls if '/exam/pha-' in u or re.search(r'/exam/pha', u)]
-if not pha: pha = [u for u in urls if 'pha' in u]
-other = [u for u in urls if u not in pha and u != 'https://kaohero.com/']
-rnd = random.Random(20261215)
-pick = ['https://kaohero.com/'] + rnd.sample(pha, min(npha, len(pha))) + rnd.sample(other, min(n, len(other)))
-res = {}
-from concurrent.futures import ThreadPoolExecutor
-with ThreadPoolExecutor(max_workers=5) as ex:   # 一頁約 10 秒，51 頁序列要 9 分鐘；5 條併發約 2 分鐘
-    for u, (cov, v) in zip(pick, ex.map(inspect, pick)):
-        res[u] = cov
-        print(f'  {cov:34s} {u}', flush=True)
-def _is_indexed(v):
-    # coverageState 會依 GSC 帳號語言回中文或英文，兩種都要認（12/15：只比 'indexed' 把中文的「已提交並建立索引」漏掉，首頁被算成未收錄）
-    low = v.lower()
-    if 'indexed' in low:
-        return 'not ' not in low and 'crawled' not in low
-    return '建立索引' in v and '尚未' not in v and '無法' not in v
+        u = 'https://www.googleapis.com/webmasters/v3/sites/' + urllib.parse.quote(SITE, safe='') + '/sitemaps/' + urllib.parse.quote('https://kaohero.com/sitemap.xml', safe='')
+        r = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={'Authorization': 'Bearer ' + tok}), timeout=60))
+        t = datetime.datetime.fromisoformat(r['lastDownloaded'][:19]) + datetime.timedelta(hours=8)
+        n = (r.get('contents') or [{}])[0].get('submitted', '?')
+        new = t >= datetime.datetime(2026, 12, 17, 6, 52)   # 12/17 06:52 重交瘦身後的 173 筆
+        return f"sitemap：Google {t:%m/%d %H:%M} 讀過，{n} 個網址" + ('。' if new else '（還是 H1 之前的舊版）。')
+    except Exception as e: return f'sitemap 讀取時間查不到（{type(e).__name__}）。'
 
 
-idx = sum(1 for v in res.values() if _is_indexed(v))
-print(f'抽測 {len(res)} 頁：收錄 {idx}、未收錄 {len(res) - idx}（藥師 {len([u for u in pick if u in pha])}、其他 {len(pick) - 1 - len([u for u in pick if u in pha])}）')
-if '--save' in sys.argv:
-    all_ = json.load(open(OUT)) if os.path.exists(OUT) else []
-    day = (datetime.datetime.utcnow() + datetime.timedelta(hours=8)).strftime('%Y-%m-%d')
-    all_ = [x for x in all_ if x['day'] != day]
-    all_.append({'day': day, 'checked': len(res), 'indexed': idx, 'pages': res})
-    json.dump(all_, open(OUT, 'w'), ensure_ascii=False, indent=1)
-    print('已寫入 tools/index-baseline.json')
+def report(res, today):
+    """res: {url: (分類, 原文)} → (這次量測成不成功, 回報文字)"""
+    n = {k: sum(1 for v in res.values() if v[0] == k) for k in ('indexed', 'crawled', 'unknown', 'other', 'error')}
+    wk = (today - START).days // 7 + 1
+    head = f'📊 藥師頁收錄追蹤（H1 第 {wk} 週）：'
+    if n['error'] or not res:
+        why = sorted({v[1] for v in res.values() if v[0] == 'error'})
+        return False, f"⚠️ 藥師頁收錄追蹤量測失敗：{len(res)} 頁有 {n['error']} 頁查不到（{'、'.join(why) or '沒有結果'}）。這次不算數、不判定，本線會查原因後重跑。"
+    m = head + f"固定 {len(res)} 頁藥師卷頁，已收錄 {n['indexed']}、來過沒收 {n['crawled']}、Google 還沒來過 {n['unknown']}" + (f"、其他 {n['other']}" if n['other'] else '') + '。'
+    if today < JUDGE: m += '還在觀察期，1/13 起才判定。'
+    elif n['indexed'] >= 10: m += '已達「4 週收錄 ≥ 10 頁」的有效標準，可以談下一步（放回更多考試的頁）。'
+    elif n['indexed'] == 0: m += '滿 4 週仍是 0 頁 → 照企劃停下回報，不再擴大，等你決定要不要換方向。'
+    else: m += '滿 4 週但不到 10 頁，照企劃先不擴大，等你決定。'
+    return True, m
+
+
+def main():
+    watch = '--watch' in sys.argv
+    urls = [a for a in sys.argv[1:] if a.startswith('http')] or json.load(open(SAMPLE))
+    tok = None
+    try: tok = token()
+    except Exception as e: res = {u: ('error', '登入失敗 ' + type(e).__name__) for u in urls}
+    else:
+        with ThreadPoolExecutor(max_workers=5) as ex:
+            res = dict(zip(urls, ex.map(lambda u: inspect(u, tok), urls)))
+    for u, (k, c) in res.items(): print(f'  {k:8s} {c:44s} {u}')
+    today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=8)).date()
+    good, msg = report(res, today)
+    if good and tok: msg += sitemap_line(tok)
+    if watch and good:
+        all_ = [x for x in json.load(open(OUT)) if x['day'] != str(today)]
+        all_.append({'day': str(today), 'checked': len(res), 'indexed': sum(1 for v in res.values() if v[0] == 'indexed'),
+                     'pages': {u: v[1] for u, v in res.items()}})
+        json.dump(all_, open(OUT, 'w'), ensure_ascii=False, indent=1)
+    print('MSG:' + msg)
+    sys.exit(0 if good else 1)
+
+
+if __name__ == '__main__': main()
