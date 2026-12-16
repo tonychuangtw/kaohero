@@ -67314,7 +67314,7 @@ window.APP_EXAMS = [
   "subjName": "輪機當值大意",
   "label": "115 年　五等　輪機當值大意",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -79246,4 +79246,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "036f0df171";
+window.APP_NOEXP_V = "c4914ac97f";

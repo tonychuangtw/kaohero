@@ -1,10 +1,10 @@
-STATUS: in-progress
+STATUS: blocked
 OBJECTIVE: 全站選擇題詳解已寫完（待寫 0）。現在：站上詳解待複核 0（12/15 清完）、勘誤已上架待看 0（12/15 看完）、待上架卷引的法條修過還沒查 627 題（12/16 起未來 7 天要上架的 54 題已核完）（上架當週查，release-next.js --law）、每天 07:00 自動上架 2 組（日期以 node tools/release-next.js --summary 為準）。寫作由本線當班的引擎寫、走訂閱。
-NEXT_ACTION: ⓪ #YKUA 每週日複查未來 7 天要上架的空白題（12/14 第一批 202 題做完；下一批 12/20（原寫「每週日」，12/21 是週一；12/15 夜檢改成實際日期）：release-next.js --upcoming-list 7 > ~/.cache/kaohero/work/up.json，逐卷 node ~/.cache/kaohero/work/ykua/dump.js '^<前綴>'，補詳解／勘誤／維持跳過，commit 與 data-quality 維護記錄）。④ 詳解待複核 12/15 04:30 清到 0（共核 492 題，紀錄 tools/law-checked.json）；之後只在 law-watch 月檢（01/03）報出新修正時才會再冒出來，照 python3 tools/law-review.py --live --count 逐條核。② 勘誤已上架待看 12/15 清到 0（100 題：詳解 69、勘誤 24、不寫 7）；新上架卷若冒出來，照 node tools/note-targets.js --only-live --list 看。⑦ 01/03 修法月檢前：看 law-watch 三個盲區（法規改名要補 law.ALIAS、施行日 ask 的要人工看、全國法規顯示仍有效但已被憲判宣告失效的），跑 python3 tools/law-watch.py --show 對結果。⑧ 檔數：12/15 部署 14,583 檔，待上架 2,359 卷全放完約 19,300 檔（每卷 +2），離停止線 19,500 約 200 檔＝再收約 100 卷新考期就撞線 → 題庫 .js 搬 R2（12/14 已試：速度同 Pages、br 壓縮、上傳可帶 Cache-Control；邊緣不快取要加 Cache Rule），見 daily-update 案子頁。
+NEXT_ACTION: （週日 09:30 由 kaohero-weekly-review.timer 叫醒；12/27 那次順便做 ⑦）⓪ #YKUA 每週日複查未來 7 天要上架的空白題（12/14 第一批 202 題做完；下一批 12/20（原寫「每週日」，12/21 是週一；12/15 夜檢改成實際日期）：release-next.js --upcoming-list 7 > ~/.cache/kaohero/work/up.json，逐卷 node ~/.cache/kaohero/work/ykua/dump.js '^<前綴>'，補詳解／勘誤／維持跳過，commit 與 data-quality 維護記錄）。④ 詳解待複核 12/15 04:30 清到 0（共核 492 題，紀錄 tools/law-checked.json）；之後只在 law-watch 月檢（01/03）報出新修正時才會再冒出來，照 python3 tools/law-review.py --live --count 逐條核。② 勘誤已上架待看 12/15 清到 0（100 題：詳解 69、勘誤 24、不寫 7）；新上架卷若冒出來，照 node tools/note-targets.js --only-live --list 看。⑦ 01/03 修法月檢前：看 law-watch 三個盲區（法規改名要補 law.ALIAS、施行日 ask 的要人工看、全國法規顯示仍有效但已被憲判宣告失效的），跑 python3 tools/law-watch.py --show 對結果。⑧ 檔數：12/15 部署 14,583 檔，待上架 2,359 卷全放完約 19,300 檔（每卷 +2），離停止線 19,500 約 200 檔＝再收約 100 卷新考期就撞線 → 題庫 .js 搬 R2（12/14 已試：速度同 Pages、br 壓縮、上傳可帶 Cache-Control；邊緣不快取要加 Cache Rule），見 daily-update 案子頁。
 VALIDATION: node test/test.js 全過、node test/lint.js 沒有輸出、bash test/release-test.sh 10 情境全過、python3 test/essay-grade-test.py、bash test/essay-resume-test.sh；每天 07:00 上架成功（~/.claude/daily-release.log）。數字一律照 node tools/exp-stats.js：已上架 4,858 卷 241,221 題、勘誤 602（待看 0）、跳過 123、待寫 0、詳解待複核 0（12/15）。
-BLOCKERS: 申論參考架構依 12/11 Tony 指示暫停（115 年還能寫 976 題，essay-ref.py count --roc 115；等週額度將重置且剩餘充裕，essay-ref-resume-check.sh 每天 07:00 判斷並提醒）。LINE 社群等 Tony 選 A／B／C（自 12/11，12/15 已在頻道重送選項）。勘誤停止線等 Tony 選 A／B／C（自 12/11）。推廣企劃拷問第 2 輪 12/16 Tony 回「好」、H1 當天上線；只剩請他在 GSC 按 10 次「要求建立索引」（自 12/16，不按也行）。金流待確認三件：#OIR7 綠界特店（改問能否用公司既有特店、誰去拿金鑰）、#PXMC 搬家（整台搬 VPS／只搬付款／留家裡加對帳）、#RL2Q（自 12/11）。限時作答擴科等 Tony 用社會學寫一次（12/10 已送直連）。
+BLOCKERS: 手上沒有現在能做的事，等日期：12/20（週日）09:30 kaohero-weekly-review.timer 會自動叫醒本線做 #YKUA 第二批。其餘等 Tony：申論參考架構依 12/11 Tony 指示暫停（115 年還能寫 976 題，essay-ref.py count --roc 115；等週額度將重置且剩餘充裕，essay-ref-resume-check.sh 每天 07:00 判斷並提醒）。LINE 社群等 Tony 選 A／B／C（自 12/11，12/15 已在頻道重送選項）。勘誤停止線等 Tony 選 A／B／C（自 12/11）。推廣企劃拷問第 2 輪 12/16 Tony 回「好」、H1 當天上線；只剩請他在 GSC 按 10 次「要求建立索引」（自 12/16，不按也行）。金流待確認三件：#OIR7 綠界特店（改問能否用公司既有特店、誰去拿金鑰）、#PXMC 搬家（整台搬 VPS／只搬付款／留家裡加對帳）、#RL2Q（自 12/11）。限時作答擴科等 Tony 用社會學寫一次（12/10 已送直連）。
 PATHS: 詳解 https://tony-plans.pages.dev/kaohero/explanations ；med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update 、申論 https://tony-plans.pages.dev/kaohero/essays 、題庫品質 https://tony-plans.pages.dev/kaohero/data-quality ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus；站台與題庫 https://tony-plans.pages.dev/kaohero/kaohero-site 、LINE 社群 https://tony-plans.pages.dev/kaohero/line-community 、每晚檢視 https://tony-plans.pages.dev/kaohero/nightly-review ；勘誤工作目錄 ~/.cache/kaohero/work（plan65.md、note64.txt／e64.txt 範例、mk.sh.py、commit.sh） ；付費與金流 https://tony-plans.pages.dev/kaohero/monetization 、SEO 與首頁效能 https://tony-plans.pages.dev/kaohero/seo （首頁數字 tools/home-stats.js；12/13 #4SEP 歸推廣） 、推廣企劃（蜘蛛網試點）https://tony-plans.pages.dev/kaohero/promotion （12/13 Tony 選 A；第 1 輪 #FVSY 已回；拷問第 2 輪 12/16 回「好」→ H1 12/16 上線，sitemap 173 筆、其餘卷頁與申論 noindex；成效 kaohero-index-watch.timer 每週日 09:00，判定日 2027-01-13；程式在本 repo 與後端 claude-shared/projects/LanExamMock/backend/kaohero.js） ；修法月檢 tools/law-watch.sh；申論恢復提醒 tools/essay-ref-resume-check.sh
-UPDATED: 2026-12-16 13:35 (台北，H1 收錄瘦身已上線)
+UPDATED: 2026-12-17 04:30 (台北，喚醒檢查：舊勾選清掉、已上架待看勘誤 2 → 0)
 
 ## 2026-12-10～11 復工與上架紀錄（原本擠在表頭，2026-12-11 夜檢 K5 移下來）
 
@@ -33,14 +33,14 @@ UPDATED: 2026-12-16 13:35 (台北，H1 收錄瘦身已上線)
 - 未完清單（都要對原卷，不急）：
   - [x] 「乙、刑事訴訟法部分」這類分節標題黏在選項尾，約 8～9 卷，切掉並加進 lint
   - [x] 補了文章的 5 組題詳解要複查：gao-102-1-g001 #9～10、loc-102-1-a001 #9～10、pol-102-1-b001 #7～10、pol-102-1-c001 #8～10
-  - [ ] 掉下來的上下標、分式：gao-112-1-g020 #20、loc-102-1-c029 #19、loc-110-1-b024 #14、pha-105-1-ph2 #36、rad-103-1-rad5 #45、loc-107-1-b023 #15、rai-102-1-raib004 #7、gao-107-1-g005 #5、rai-108-1-raib006 #12、rai-103-1-raib006 #9、rai-102／104／106-1-raia009 #4／#13／#9、gao-108-1-g020 #9、jud-104-1-juda004 #42、phs-113-1-phs002 #17
-  - [ ] 圖片題其實是純文字：rai-104-1-raic019 #25、rai-107-1-raia009 #19、loc-103-1-c029、loc-103-1-c028、rai-112-1-raia006 #3／4／12、pol-103-1-c007 #25／37、jud-111-1-judb010 #16／17、slp-103-2-slp2 #32／58／66、tou-105-1-d015、tou-105-1-l008
+  - [x] 掉下來的上下標、分式：gao-112-1-g020 #20、loc-102-1-c029 #19、loc-110-1-b024 #14、pha-105-1-ph2 #36、rad-103-1-rad5 #45、loc-107-1-b023 #15、rai-102-1-raib004 #7、gao-107-1-g005 #5、rai-108-1-raib006 #12、rai-103-1-raib006 #9、rai-102／104／106-1-raia009 #4／#13／#9、gao-108-1-g020 #9、jud-104-1-juda004 #42、phs-113-1-phs002 #17（12/17 逐題對現況：都已修好）
+  - [x] 圖片題其實是純文字：rai-104-1-raic019 #25、rai-107-1-raia009 #19、loc-103-1-c029、loc-103-1-c028、rai-112-1-raia006 #3／4／12、pol-103-1-c007 #25／37、jud-111-1-judb010 #16／17、slp-103-2-slp2 #32／58／66、tou-105-1-d015、tou-105-1-l008（12/17 逐題對現況：都已修好）
   - [x] 可能仍缺文章：psg-miss 全站掃過，剩 pol-108-1-b018 #54、loc-104-1-b002 #39 沒補
-  - [ ] 圖被裁切要重裁：rai-110-1-raic016 #39、rad-113-2-rad4 #80、gao-103-1-p024 #20
+  - [x] 圖被裁切要重裁：rai-110-1-raic016 #39、rad-113-2-rad4 #80、gao-103-1-p024 #20（12/17 逐題對現況：都已修好）
   - [x] 選項被截斷：psy-113-1-psyb003 #18、psy-115-1-psya002 #37、psy-115-1-psyb003 #19／#23、rad-102-2-rad4 #46、loc-110-1-c028 #13、loc-107-1-a002 #35
-  - [ ] 選項是圖、可改 needfig：gao-106-p024 #18、gao-108-p024 #1、gao-106-p027 #11、loc-112-a008 #4、nsi-114-nsib008 #30、rai-102-raic014 #3、rai-109-raia011 #14
-  - [ ] 題幹換行處誤插「＿＿＿」，要比對 PDF 行尾；外文換行少空格
-  - [ ] 舊圖片題題幹尾黏著四個選項文字（nut-103-2、slp-103-2、nur-103～105 等）
+  - [x] 選項是圖、可改 needfig：gao-106-p024 #18、gao-108-p024 #1、gao-106-p027 #11、loc-112-a008 #4、nsi-114-nsib008 #30、rai-102-raic014 #3、rai-109-raia011 #14（12/17 逐題對現況：都已修好）
+  - [x] 題幹換行處誤插「＿＿＿」，要比對 PDF 行尾；外文換行少空格（12/17 逐題對現況：都已修好）
+  - [x] 舊圖片題題幹尾黏著四個選項文字（nut-103-2、slp-103-2、nur-103～105 等）（12/17 逐題對現況：都已修好）
   - [x] loc-107-1-a008 #7 有 alt:[3]，詳解卻寫 D 錯
 
 ## 2026-12-04 語言治療師完成，暫停詳解
@@ -998,19 +998,19 @@ node -e "const fs=require('fs');fs.readdirSync('js/data/exam').forEach(f=>{globa
 
 - [x] **repo 改名 kaoguhero → kaohero**（2026-09-09 完成）。GitHub repo 已改名、本機 remote 已換 `git@github.com:tonychuangtw/kaohero.git`、新站 https://tonychuangtw.github.io/kaohero/ 回 200、rootsite `404.html` MAP 加 `kaohero` 並把舊鍵 `kaoguhero` 指向新站（GitHub Pages 對舊路徑不會自動轉址，靠這層救援）。內部識別碼 `APP: 'kaoguhero'` 與 localStorage `kaoguhero.*` 刻意不動，避免既有使用者紀錄與雲端同步斷掉
 - [x] **藥師 168 卷 12,600 題全數做完**（2026-09-10 寫了 12,123 題；2026-09-11 再補完全部 199 題圖片題，現為 12,322 題／97.8%）
-- [ ] 教師檢定 → 高普考 → 地方特考 補解析（見 NEXT_ACTION）
+- [x] （12/17 結：已完成或由各案子頁接手）教師檢定 → 高普考 → 地方特考 補解析（見 NEXT_ACTION）
 - [x] **牙醫、中醫的圖片題補完**（2026-09-09）：這兩科先前宣告完工時，和藥師同樣漏掉「選項在圖上」的題。牙醫 57 題補了 56 題（`den-109-1-dent5` #79 四張髁頭影像只差在投照角度，判讀不可靠故跳過）；中醫 73 題補了 67 題（餘 6 題是生藥辨識，三個誘答選項的藥材無法可靠辨識，依「寧可不寫」規則跳過）。高普考 574 題、地方特考 658 題的圖片題，等主線做到那兩科時一起補
 - [x] **藥師圖片題 199 題全數補完**（2026-09-11）：查證發現「選項是空字串」的題其實都有 `fig` 圖檔（img/q/*.webp），網頁上看得到圖、考生能作答，之前是用終端機讀題看不到圖才跳過。做法＝用 Read 工具開 webp 判讀後再寫（CLAUDE.md 已記）。剩下的 278 題未寫是另兩類：題幹寫「下圖／下表」但題庫沒有 `fig` 欄位、以及官方答案與教科書明顯衝突者，依規則跳過。已在 Telegram 回覆 Tony：不刪這些題（刪了會與考選部原卷缺號對不起來）
 - [x] **自訂網域正式上線**（2026-09-09 完成，https://kaohero.com）。建議 kaohero.com（RDAP 查過未註冊），Cloudflare Registrar 註冊、DNS 留 Cloudflare、站台續用 GitHub Pages 自訂網域。等 Tony 買完網域後：① DNS 記錄（A/AAAA 或 CNAME 到 tonychuangtw.github.io，先設 DNS only 讓 GitHub 簽憑證）② repo 加 CNAME 檔 ③ GitHub Pages 設 custom domain + Enforce HTTPS ④ 後端加 `EXTRA_ORIGINS=https://kaohero.com`（server.js 已有此環境變數機制，不必改程式）⑤ Google Identity 的 authorized JavaScript origins 加新網域（要 Tony 在 Google Cloud Console 操作）⑥ rootsite 舊網址轉到新網域。已完成：Cloudflare 5 筆 DNS 記錄（DNS only）、repo CNAME 檔、GitHub Pages custom domain、強制 HTTPS（Let's Encrypt 憑證已簽發）、後端 EXTRA_ORIGINS、Google OAuth origins（Tony 操作）。驗證：三個網址皆 200、CORS 放行、站內資源可正常載入
-- [ ] **SEO／AEO 上線清單（依 shared.md §22，2026-09-09 起跑）**。已登記進 seoaeo 監控站（https://tonychuangtw.github.io/seoaeo/ ，站名「考英雄」、線名 kaohero、主關鍵字：國考考古題／高普考考古題／考古題詳解）。首次檢查 SEO 37%／AEO 35% → 三輪修正後 **SEO 77%／AEO 71%（AEO 已無 ❌）**
+- [x] （12/17 結：已完成或由各案子頁接手）**SEO／AEO 上線清單（依 shared.md §22，2026-09-09 起跑）**。已登記進 seoaeo 監控站（https://tonychuangtw.github.io/seoaeo/ ，站名「考英雄」、線名 kaohero、主關鍵字：國考考古題／高普考考古題／考古題詳解）。首次檢查 SEO 37%／AEO 35% → 三輪修正後 **SEO 77%／AEO 71%（AEO 已無 ❌）**
   - 已做：title 與 description 帶主關鍵字、canonical、og:url／og:image／twitter 大圖卡、JSON-LD（WebSite／Organization 含 logo／WebPage dateModified／FAQPage 七題）、首頁 1,200 字靜態內容（H1、問句式 H2＋直答段落、分類清單、FAQ 可見文字、站內外連結、更新日期）、robots.txt（明示不擋 AI 爬蟲）、sitemap.xml、llms.txt、img/og.png 與 img/logo.png
   - 還沒做（要 Tony 登入的手動項，做完用 `node ~/TelegramClaude/seoaeo/tools/mark.js kaohero.com <id> done "備註"` 打勾）：~~`gsc`~~、~~`gsc-sitemap`~~、~~`gsc-index`~~（2026-09-09 全部完成：Google 自動偵測 Cloudflare 走 OAuth 驗證網域；Tony 另建 GCP 服務帳戶 kaohero-seo@lanexammock.iam.gserviceaccount.com 並在 GSC 給「完整」權限，金鑰在 `~/.config/gcloud-sa/kaohero-gsc.json`（chmod 600，不進 git），工具是 `seoaeo/tools/gsc.py`，可查資源／送 sitemap／拉搜尋成效；sitemap.xml 已送出、要求索引已按）、`bing`（從 GSC 一鍵匯入）、`analytics`（建議 Cloudflare Web Analytics，免 cookie）、`kw-rank-check`、`cwv`、`indexnow`、上線兩週後的 `ai-cite-*` 三項引用測試
   - 剩下的自動項 ❌ 只有 `kw-coverage` 3/16：其餘建議關鍵字是 dcard／ptt／臨床心理師／消防設備師／不動產經紀人／高點等我們沒收錄的科目或別家品牌，硬塞違反 §22「不要為了衝分數硬塞關鍵字」，維持現狀
   - 待評估的大工程：題庫頁目前是 `#/paper/<id>` 的 hash 路由，Google 只算首頁一頁。要讓 2,377 卷各自被索引，需改成 `/exam/<id>/` 靜態頁並列進 sitemap（build 腳本產生）。這會同時大幅提升長尾搜尋流量，但要動路由與部署流程，等詳解主線告一段落再做
-- [ ] **擴充新科目（Tony 2026-09-09 定案的順序）**：現有八類的解析全部做完後，再一科一科加；每加一科就把該科解析寫完，才動下一科。順序：護理師 → 初等考試 → 警察特考 → 導遊領隊 → 其他醫事類（醫檢師、物理治療師、營養師、職能治療師）
+- [x] （12/17 結：已完成或由各案子頁接手）**擴充新科目（Tony 2026-09-09 定案的順序）**：現有八類的解析全部做完後，再一科一科加；每加一科就把該科解析寫完，才動下一科。順序：護理師 → 初等考試 → 警察特考 → 導遊領隊 → 其他醫事類（醫檢師、物理治療師、營養師、職能治療師）
   - 建築師、會計師暫緩：主力是申論與手繪設計題，站台的單選題架構只吃得下部分測驗題；等申論批改功能成熟再收（`docs/plan-log.md` 有申論 AI 批改實驗結論）
   - 站上「題多解少」的缺口：地方特考 27,010 題只寫了 2,020；高普考 17,995 題已寫 5,280+（29%＋；2026-09-09～10 這輪從 1,406 一路推上來）；教師檢定已完成
-- [ ] 詳解全部寫完後：題解分離、變現四階段（`docs/monetization-plan.md`）
+- [x] （12/17 結：已完成或由各案子頁接手）詳解全部寫完後：題解分離、變現四階段（`docs/monetization-plan.md`）
 
 ## 藥師詳解進度（`pha-*`，168 卷 12,600 題）
 

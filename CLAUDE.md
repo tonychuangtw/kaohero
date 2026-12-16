@@ -512,6 +512,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   ② `tools/moex-watch.py`：考選部出了本站已收考試的新考期（看各卷題本的 `code`）→ 詢問 Tony 是否轉檔、檢查並上架；收到明確同意前不轉檔、不加入自動上架佇列（2026-11-10 Tony 定案）。同一考期只通知一次；考選部連不上或清單空白會報 🔴
   ③ `tools/corr-watch.py`：剛收的考試每天補抓更正答案，抓到就通知並叫本線核對。**收新考期時在 `tools/corr-watch.json` 加一行**（考試代碼：收卷日＋45 天）
 - **寫詳解順序**（`exp-next.js`，12/09 #2A）：已上架卷的空白題最先 → 七天內上架 → 零星卷 → 其餘（心理師在 preparing 最前）
+- **每週空白題複查**（#YKUA，12/14 Tony 選 A）：`kaohero-weekly-review.timer` 每週日台北 09:30 叫醒本線，照 PROGRESS.md 的 NEXT_ACTION 做；平常 STATUS 可以是 blocked，派工照樣叫得醒
 - **詳解待複核標示**（12/09 #3A）：build-index 把「法條修正已施行（state on）、詳解內文提到改動處（hit）、已上架、不在 `tools/law-checked.json`」的題寫進 `noexp.js` 的 `lawrev`，作答頁與靜態頁顯示「⚠ 這題引用的法條已修正…詳解待複核」；憲法訴訟法 30 排除。改寫或核對後 `python3 tools/law-review.py --ok 'pid#n' … [--fixed]` 再跑 build-index 就消失。逐批核對：`python3 tools/law-review.py --year 113`（或 `--week`、pid）讀題與新舊條文
 - 上架順序由 `release-next.js` 自動排：年度由新到舊（12/08 Tony #NQO7）。**詳解沒寫完的組放 `preparing`，不放 `queue`**，否則新年度會排第一、擋住每天上架
 - 改 `daily-release.sh` 後跑 `bash test/release-test.sh`（複製的 repo、假部署，測 9 種成功／失敗情境），改 moex-watch／corr-watch 後跑 `python3 test/moex-test.py`。收新的考試種類要在 `tools/moex-kw.json` 加關鍵字，漏了 test.js 會擋
