@@ -20,13 +20,14 @@ const TODAY = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);   //
 
 /* H1 收錄瘦身（2026-12-16 Tony 回「好」，推廣企劃第 2 輪第 1 題）：Google 幾乎沒收這個站
    （12/16 抽 51 頁只有首頁被收），所以只留一小批最好的頁給它——首頁、/exam/、/mock/ 總覽，
-   加上藥師那一支（考試頁、168 卷卷頁、模擬考頁），其餘考試的頁一律 noindex,follow 並拿出 sitemap。
+   加上藥師那一支（考試頁、168 卷卷頁、模擬考頁），其餘考試的頁只對 Googlebot 放 noindex,follow 並拿出 sitemap。
    站內照常看得到、照常能作答，follow 讓爬蟲照樣走得到留下的頁。
-   要放回去：改 INDEX_KEEP（加考試代碼，或設成空的＝全部都收）再全量重產一次。 */
-const INDEX_KEEP = (process.env.KH_INDEX_KEEP === undefined ? 'pharm' : process.env.KH_INDEX_KEEP)
-  .split(',').map(x => x.trim()).filter(Boolean);
+   要放回去：改 tools/index-keep.js 再全量重產一次。 */
+const KEEPCFG = require('./index-keep.js');
+const INDEX_KEEP = process.env.KH_INDEX_KEEP === undefined ? KEEPCFG.EXAMS
+  : process.env.KH_INDEX_KEEP.split(',').map(x => x.trim()).filter(Boolean);
 const keepExam = id => !INDEX_KEEP.length || INDEX_KEEP.indexOf(id) >= 0;
-const NOINDEX = '<meta name="robots" content="noindex,follow">';
+const NOINDEX = KEEPCFG.NOINDEX;
 
 /* 寫頁但保留舊日期：內容（日期以外）沒變就不重寫、沿用舊的「最後更新」，sitemap 的 lastmod 也跟著用它。
    以前每次全量重產都把四千多頁蓋成今天，Google 會認定這站的 lastmod 不可信（2026-11-05 改）。 */

@@ -299,6 +299,12 @@ for (const t of ['essay-grade-test.py', 'essay-paste-test.py']) {
   ok(r.status === 0, `test/${t} 通過（${(r.stdout + r.stderr).trim().split('\n').slice(-3).join(' / ')}）`);
 }
 
+// H1 收錄範圍：藥師頁全在 sitemap 且沒被擋、其餘頁只擋 Google（2026-12-17 夜檢）
+{
+  const r = require('./index-check.js')(ROOT, EXAMS);
+  ok(!r.bad.length, '收錄範圍：' + r.bad.join('；'));
+}
+
 let voidN = 0, altN = 0;
 EXAMS.forEach(e => { const p = window.APP_EXAM_PAPERS[e.id]; if (p) p.qs.forEach(q => { if (q.void) voidN++; if (q.alt) altN++; }); });
 console.log(`  分類 ${CATS.length}、卷數 ${EXAMS.length}、題數 ${EXAMS.reduce((a, b) => a + b.n, 0)}、` +

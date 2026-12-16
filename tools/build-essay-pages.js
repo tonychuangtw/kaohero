@@ -61,16 +61,17 @@ function lead(ref) {
 const para = s => String(s).split('\n').filter(x => x.trim()).map(x => '<p>' + esc(x) + '</p>').join('');
 
 /* H1 收錄瘦身（2026-12-16 Tony 回「好」，推廣企劃第 2 輪第 1 題）：申論 1,500 多頁一起收起來，
-   全部 noindex,follow、不寫 sitemap-essay.xml（robots.txt 那一行也拿掉）。站內照常看得到。
-   要放回去：設 KH_INDEX_ESSAY=1 再全量重產，並把 robots.txt 的 Sitemap 那行加回去。 */
-const ESSAY_INDEX = process.env.KH_INDEX_ESSAY === '1';
+   只對 Googlebot 放 noindex,follow、不寫 sitemap-essay.xml（robots.txt 那一行也拿掉）。站內照常看得到。
+   要放回去：tools/index-keep.js 的 ESSAY 改 true 再全量重產，並把 robots.txt 的 Sitemap 那行加回去。 */
+const KEEPCFG = require('./index-keep.js');
+const ESSAY_INDEX = process.env.KH_INDEX_ESSAY === undefined ? KEEPCFG.ESSAY : process.env.KH_INDEX_ESSAY === '1';
 
 function head(title, desc, url, ld) {
   return ['<!DOCTYPE html>', '<html lang="zh-Hant">', '<head>', '<meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
     '<title>' + esc(title) + '</title>',
     '<meta name="description" content="' + esc(desc) + '">',
-    ESSAY_INDEX ? '' : '<meta name="robots" content="noindex,follow">',
+    ESSAY_INDEX ? '' : KEEPCFG.NOINDEX,
     '<link rel="canonical" href="' + url + '">',
     '<meta property="og:type" content="article">',
     '<meta property="og:url" content="' + url + '">',
