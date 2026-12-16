@@ -470,10 +470,11 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   考試頁與 `/exam/`、sitemap.xml 只在**全量** `node tools/build-pages.js --write` 時重產（worker 的 `--only` 不會動）；新增考試或年度後要全量跑一次
 - **靜態頁的頁首與樣式共用**（2026-11-05 Tony「這UI為什麼沒和全站一致」）：三種靜態頁的頁首都由 `tools/static-shell.js` 產，樣式 `css/paper.css` 照 v2.css 抄色票（預設金榜深色＋站內選的主題／字級）。v2.css 改色或主站導覽改了要跟著改；改 CSS 後在 static-shell.js 換版本號，再全量重跑 build-pages 與 build-essay-pages
 - **H1 收錄瘦身（2026-12-16 Tony 回「好」）**：Google 幾乎沒收這個站（12/16 抽 51 頁只有首頁），所以只留首頁、`/exam/`、`/mock/` 與**藥師**那一支（考試頁、模考頁、168 卷卷頁）共 173 筆在 sitemap，
-  其餘 4,728 卷頁、33 個考試頁與 1,507 頁申論一律 `noindex,follow`；站內照常看得到、照常能作答。開關在 `tools/build-pages.js` 的 `INDEX_KEEP`（環境變數 `KH_INDEX_KEEP`，設成空的＝全部都收）與
-  `tools/build-essay-pages.js` 的 `KH_INDEX_ESSAY=1`（申論放回去時 robots.txt 要補回 `Sitemap: …/sitemap-essay.xml`）；改完要**全量**重產兩種頁。
-  成效追蹤：`kaohero-index-watch.timer` 每週日台北 09:00 跑 `tools/index-watch.sh`（0 token，抽 30 頁藥師卷頁問 GSC，紀錄 `~/.claude/index-watch.log`、`tools/index-baseline.json`），
-  第 4 週（2027-01-13 起）收錄 ≥ 10 頁算有效，0 頁停下回報、不擴大
+  其餘卷頁、考試頁與 1,507 頁申論放 **googlebot 專用** noindex（12/17 起；⛔ 不要用 `name="robots"`，會連 Bing 與 AI 搜尋一起擋）；站內照常看得到、照常能作答。
+  設定正本 `tools/index-keep.js`（申論放回去時 robots.txt 要補回 `Sitemap: …/sitemap-essay.xml`）；改完要**全量**重產兩種頁，並用 `node tools/indexnow-ping.mjs --rest` 送只擋 Google 的頁。`test/index-check.js` 會擋範圍錯誤。
+  成效追蹤：`kaohero-index-watch.timer` 每週日台北 09:00 跑 `tools/index-watch.sh`（0 token，固定 30 頁藥師卷頁 `tools/index-sample.json`，紀錄 `~/.claude/index-watch.log`）。
+  查詢失敗只告警、不存檔；2027-01-13 起收錄 ≥ 10 頁算有效，0 頁停下回報、不擴大
+- **公開 Anki 牌組**：`bash tools/anki-shared.sh ph1 "<牌組名>" <輸出.apkg>`（整科、圖包進檔案、可分享頁尾）；成品與用真 Anki 匯入的驗證腳本在 `~/.cache/kaohero/work/anki/`（`venv/bin/python verify.py`）
 - IndexNow：金鑰檔是根目錄的 32 位十六進位 `.txt`（公開的，不是秘密），部署後跑 `node tools/indexnow-ping.mjs`（sitemap.xml 全送；sitemap-essay.xml 12/16 起不產，抓到 404 自動跳過）或帶路徑只送幾頁
 - ⚠ Search Console 查成效別只看 `gsc.py query`（依關鍵字分組）：匿名查詢會整批被丟掉，10/09 因此把 1,227 次曝光講成 16 次。全站數字用不分組總計；單一關鍵字的「排名」要附曝光數，個位數就是樣本太少
 

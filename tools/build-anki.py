@@ -7,7 +7,7 @@
 papers.json 由 tools/export-json.js 產生。
 需要 genanki（本機裝在 ~/.venvs/anki；環境不在就跑 bash tools/ankienv.sh 自動建好並印出 python 路徑）。
 """
-import sys, re, json, html, hashlib, argparse, random
+import os, sys, re, json, html, hashlib, argparse, random, tempfile
 
 try:
     import genanki
@@ -82,6 +82,8 @@ def paint_exp(exp):
 
 
 IMG_Q = 'https://img.kaohero.com/q/'
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+MEDIA = None   # --public 時是 {檔名: 本機路徑}，圖包進 .apkg，離線也看得到
 
 
 def front_q(q, imgbase):
@@ -101,6 +103,11 @@ def front_q(q, imgbase):
 def fig_html(q, imgbase):
     if q.get('fig') and imgbase:
         f = q['fig'].lstrip('/')
+        if MEDIA is not None:
+            loc = os.path.join(ROOT, f)
+            if not os.path.exists(loc): sys.exit('缺圖：' + f)
+            name = 'kaohero_' + os.path.basename(f); MEDIA[name] = loc
+            return '<div class="fig"><img src="' + esc(name) + '"></div>'
         # 題目圖 2026-10-04 起放 R2（img.kaohero.com），站上已不再有 img/q/（js/config.js 的 IMG_BASE）
         url = IMG_Q + f[len('img/q/'):] if f.startswith('img/q/') else imgbase.rstrip('/') + '/' + f
         return '<div class="fig"><img src="' + esc(url) + '"></div>'
@@ -126,24 +133,31 @@ def main():
     ap.add_argument('--all', action='store_true', help='連還沒寫詳解的題也收')
     ap.add_argument('--flat', action='store_true', help='不分年度／科目子牌組，全部放同一個牌組')
     ap.add_argument('--imgbase', default='https://kaohero.com', help='圖片題要連回哪個站台')
+    ap.add_argument('--public', action='store_true',
+                    help='公開分享牌組（AnkiWeb）：圖包進檔案、頁尾改成可分享的來源說明、依考期分子牌組、不收送分題')
     a = ap.parse_args()
+    global MEDIA
+    if a.public: MEDIA = {}
 
     data = json.load(open(a.src, encoding='utf-8'))
     seed = int(hashlib.md5(a.deck.encode()).hexdigest()[:8], 16)
     model = genanki.Model(
-        seed | 1, '考古英雄 選擇題',
+        seed | 1, '考英雄 選擇題' if a.public else '考古英雄 選擇題',
         fields=[{'name': n} for n in ('題目', '選項', '正解', '詳解', '來源', '授權')],
         templates=[{'name': '作答', 'qfmt': FRONT, 'afmt': BACK}],
         css=CSS)
 
-    owner = f'本檔案授權給 {a.owner} 使用' if a.owner else '考古英雄 kaohero'
+    owner = f'本檔案授權給 {a.owner} 使用' if a.owner else '考英雄 kaohero.com'
     footer = f'{owner} · 詳解為本站自撰，禁止轉載散布'
+    if a.public:
+        footer = '考英雄 kaohero.com · 試題出自考選部歷屆試題，詳解為本站撰寫，請勿販售'
 
     decks, total = {}, 0
     for p in data['papers']:
         m = p['meta']
         sub = m.get('subjName') or m.get('subj') or ''
         name = a.deck if a.flat else f"{a.deck}::{m['roc']} 年::{sub}"
+        if a.public: name = f"{a.deck}::{m['roc']} 年第{'一二三'[int(m['id'].split('-')[2]) - 1]}次"
         if name not in decks:
             # 牌組 id 要「同名同 id」才不會每次匯入都長出一個新牌組；
             # Python 的 hash() 對 str 每次執行都加鹽，換成 md5 才穩定。
@@ -151,6 +165,7 @@ def main():
             decks[name] = genanki.Deck(did, name)
         deck = decks[name]
         qs = p['qs'] if a.all else [q for q in p['qs'] if q.get('exp')]
+        if a.public: qs = [q for q in qs if not q.get('void')]
         if a.limit:
             qs = qs[:a.limit]
         for q in qs:
@@ -167,10 +182,16 @@ def main():
                 fields=[front_q(q, a.imgbase), opts, ans, exp, esc(src), esc(footer)],
                 # Anki 的標籤以空白分隔，標籤本身不能含任何空白（含全形空白）
                 tags=[t for t in [f"民國{m['roc']}年", re.sub(r'\s+', '', sub), m['id']] if t],
-                guid=genanki.guid_for(m['id'], q['n'])))
+                guid=genanki.guid_for(m['id'], q['n'], *(['shared'] if a.public else []))))
             total += 1
 
-    genanki.Package(list(decks.values())).write_to_file(a.dst)
+    files = MEDIA or {}
+    with tempfile.TemporaryDirectory() as td:   # 包進去的檔名＝卡片上的檔名，所以先用新檔名連過去
+        ps = []
+        for name, loc in files.items():
+            t = os.path.join(td, name); os.symlink(os.path.abspath(loc), t); ps.append(t)
+        pk = genanki.Package(list(decks.values())); pk.media_files = ps
+        pk.write_to_file(a.dst)
     print(f'✅ {total} 張卡、{len(decks)} 個子牌組 → {a.dst}')
 
 
