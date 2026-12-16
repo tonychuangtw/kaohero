@@ -167,8 +167,9 @@ EXAMS.forEach(e => {
       const p = path.join(dir, f.name);
       if (f.isDirectory()) walk(p);
       else if (f.name === 'index.html') {
-        const fd = fs.openSync(p, 'r'), b = Buffer.alloc(4096); fs.readSync(fd, b, 0, 4096, 0); fs.closeSync(fd);
-        const v = (b.toString('utf8').match(/paper\.css\?v=([0-9a-z]+)/) || [])[1];
+        // 讀 64KB：head 裡的 ld+json 可能很長，4096 會把版號字串切一半、報成不一致（2026-12-16 mock/cus）
+        const fd = fs.openSync(p, 'r'), b = Buffer.alloc(65536); const n = fs.readSync(fd, b, 0, 65536, 0); fs.closeSync(fd);
+        const v = (b.toString('utf8', 0, n).match(/paper\.css\?v=([0-9a-z]+)"/) || [])[1];
         if (v && v !== want) bad[d] = (bad[d] || 0) + 1;
       } } };
     walk(path.join(ROOT, d));

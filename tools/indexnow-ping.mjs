@@ -16,7 +16,9 @@ const args = process.argv.slice(2);
 let urls = [];
 if (args.length) urls = args.map(a => (a.startsWith('http') ? a : SITE + (a.startsWith('/') ? a : '/' + a)));
 else for (const sm of ['/sitemap.xml', '/sitemap-essay.xml']) {
-  const xml = await (await fetch(SITE + sm)).text();
+  const r = await fetch(SITE + sm);
+  if (!r.ok) continue;                 // 申論 2026-12-16 起 noindex，sitemap-essay.xml 不再產（H1）
+  const xml = await r.text();
   urls.push(...[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]));
 }
 let bad = 0;

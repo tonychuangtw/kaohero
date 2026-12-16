@@ -18,6 +18,16 @@ const LIMIT = (function () { const i = process.argv.indexOf('--limit'); return i
 const ONLY = (function () { const i = process.argv.indexOf('--only'); return i > 0 ? process.argv[i + 1] : ''; })();
 const TODAY = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);   // 台北日期
 
+/* H1 收錄瘦身（2026-12-16 Tony 回「好」，推廣企劃第 2 輪第 1 題）：Google 幾乎沒收這個站
+   （12/16 抽 51 頁只有首頁被收），所以只留一小批最好的頁給它——首頁、/exam/、/mock/ 總覽，
+   加上藥師那一支（考試頁、168 卷卷頁、模擬考頁），其餘考試的頁一律 noindex,follow 並拿出 sitemap。
+   站內照常看得到、照常能作答，follow 讓爬蟲照樣走得到留下的頁。
+   要放回去：改 INDEX_KEEP（加考試代碼，或設成空的＝全部都收）再全量重產一次。 */
+const INDEX_KEEP = (process.env.KH_INDEX_KEEP === undefined ? 'pharm' : process.env.KH_INDEX_KEEP)
+  .split(',').map(x => x.trim()).filter(Boolean);
+const keepExam = id => !INDEX_KEEP.length || INDEX_KEEP.indexOf(id) >= 0;
+const NOINDEX = '<meta name="robots" content="noindex,follow">';
+
 /* 寫頁但保留舊日期：內容（日期以外）沒變就不重寫、沿用舊的「最後更新」，sitemap 的 lastmod 也跟著用它。
    以前每次全量重產都把四千多頁蓋成今天，Google 會認定這站的 lastmod 不可信（2026-11-05 改）。 */
 const LASTMOD = {};
@@ -163,6 +173,7 @@ function pageHtml(e, paper) {
   out.push('<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">');
   out.push('<title>' + esc(title) + '</title>');
   out.push('<meta name="description" content="' + esc(desc) + '">');
+  if (!keepExam(e.exam)) out.push(NOINDEX);
   out.push('<link rel="canonical" href="' + url + '">');
   out.push('<meta property="og:type" content="article">');
   out.push('<meta property="og:url" content="' + url + '">');
@@ -222,13 +233,14 @@ list.forEach(e => {
 });
 
 /* 總覽頁與各考試頁共用的頁首頁尾 */
-function shellHead(title, desc, url, ld, cur) {
+function shellHead(title, desc, url, ld, cur, noindex) {
   const out = [];
   out.push('<!DOCTYPE html>\n<html lang="zh-Hant">\n<head>');
   out.push('<meta charset="utf-8">');
   out.push('<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">');
   out.push('<title>' + esc(title) + '</title>');
   out.push('<meta name="description" content="' + esc(desc) + '">');
+  if (noindex) out.push(NOINDEX);
   out.push('<link rel="canonical" href="' + url + '">');
   out.push('<meta property="og:type" content="website"><meta property="og:url" content="' + url + '"><meta property="og:title" content="' + esc(title) + '">');
   out.push('<meta property="og:description" content="' + esc(desc) + '"><meta property="og:site_name" content="考英雄"><meta property="og:locale" content="zh_TW">');
@@ -310,7 +322,7 @@ function hubHtml(h) {
       { '@type': 'ListItem', position: 3, name: name + '考古題' }] },
     { '@type': 'CollectionPage', '@id': url + '#webpage', url: url, name: title, description: desc, inLanguage: 'zh-Hant',
       dateModified: TODAY, isPartOf: { '@id': SITE + '/#website' }, publisher: { '@id': SITE + '/#org' } }] };
-  const out = shellHead(title, desc, url, ld);
+  const out = shellHead(title, desc, url, ld, '/exam/', !keepExam(x.id));
   out.push('<nav class="kbc" aria-label="麵包屑"><a href="/">首頁</a> › <a href="/exam/">全部題庫</a> › <span>' + esc(name) + '考古題</span></nav>');
   out.push('<h1>' + esc(name) + '考古題與詳解</h1>');
   out.push('<p class="klead">收錄民國 ' + lo + ' 至 ' + hi + ' 年' + esc(name) + '考古題 <b>' + fmt(list.length) + '</b> 卷、<b>' + fmt(nq) +
@@ -388,7 +400,7 @@ function mockHtml(h) {
       isPartOf: { '@id': SITE + '/#website' }, publisher: { '@id': SITE + '/#org' } },
     { '@type': 'FAQPage', mainEntity: faq.map(f => ({ '@type': 'Question', name: f[0],
       acceptedAnswer: { '@type': 'Answer', text: f[1] } })) }] };
-  const out = shellHead(title, desc, url, ld, '/mock/');
+  const out = shellHead(title, desc, url, ld, '/mock/', !keepExam(h.x.id));
   out.push('<nav class="kbc" aria-label="麵包屑"><a href="/">首頁</a> › <a href="/mock/">線上模擬考</a> › <span>' + esc(name) + '模擬考</span></nav>');
   out.push('<h1>' + esc(name) + '線上模擬考</h1>');
   out.push('<p class="klead">' + esc(x.note || '') + (x.note ? '。' : '') + '下面 ' + nsub + ' 個科目，每科都從民國 ' + lo + '～' + hi +
@@ -465,11 +477,12 @@ if (WRITE && !ONLY && !LIMIT) {
   });
   const LM = Object.values(LASTMOD).sort().pop() || TODAY;   // 首頁跟著最新一頁走
   const u = (loc, pri) => '  <url><loc>' + SITE + loc + '</loc><lastmod>' + (LASTMOD[loc] || LM) + '</lastmod><priority>' + pri + '</priority></url>';
+  /* sitemap 只放還讓 Google 收的頁（INDEX_KEEP，見檔頭 H1 那段）；noindex 的頁不列 */
   const urls = [u('/', '1.0'), u('/exam/', '0.9')];
-  HUBS.forEach(h => urls.push(u('/exam/' + h.x.id + '/', '0.8')));
+  HUBS.filter(h => keepExam(h.x.id)).forEach(h => urls.push(u('/exam/' + h.x.id + '/', '0.8')));
   urls.push(u('/mock/', '0.9'));
-  HUBS.forEach(h => urls.push(u('/mock/' + h.x.id + '/', '0.8')));
-  EXAMS.forEach(e => urls.push(u('/exam/' + e.id + '/', '0.7')));
+  HUBS.filter(h => keepExam(h.x.id)).forEach(h => urls.push(u('/mock/' + h.x.id + '/', '0.8')));
+  EXAMS.filter(e => keepExam(e.exam)).forEach(e => urls.push(u('/exam/' + e.id + '/', '0.7')));
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'),
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     urls.join('\n') + '\n</urlset>\n', 'utf8');
