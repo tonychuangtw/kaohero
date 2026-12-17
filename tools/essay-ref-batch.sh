@@ -68,6 +68,20 @@ commit() {   # exp-worker 也在 commit，撞到 index.lock 就等一下再試
 b=0; fail=0; solo=0; done_n=0; last_rep=$(date +%s)
 while :; do
   [ -e "$STOP" ] && { echo "$(now) 收到停止記號" | tee -a "$LOG"; rm -f "$STOP"; break; }
+  # 額度守門（2026-12-17 Tony TG 2083「做到 claude 用量到 98% 為止」）：週額度到 98% 或到 ESSAY_UNTIL（epoch，通常是週重置時刻）就收工；5 小時窗暫停中則等
+  if [ "$ENGINE" = claude ]; then
+    why=
+    [ -n "${ESSAY_UNTIL:-}" ] && [ "$(date +%s)" -ge "$ESSAY_UNTIL" ] && why="到了設定的停止時刻（週額度重置）"
+    [ -z "$why" ] && { q=$("$HOME/TelegramClaude/claude-shared/tools/ai-quota-ok.sh" claude 2>/dev/null) || why="$q"; }
+    if [ -n "$why" ]; then
+      echo "$(now) 收工：$why，本次 $done_n 題" | tee -a "$LOG"
+      tg "⏹ 申論參考架構${ESSAY_SHARD:+第 $ESSAY_SHARD 片}收工：$why。本次寫 $done_n 題"; break
+    fi
+    pu=$(cat "$HOME/.claude/channels/telegram-kaohero/paused-until" 2>/dev/null || echo 0)
+    if [ "${pu:-0}" -gt "$(date +%s)" ] 2>/dev/null || grep -qE '^mode=(pause|hit)' "$HOME/.claude/session-limit.state" 2>/dev/null; then
+      echo "$(now) 額度暫停中，等 5 分" >> "$LOG"; sleep 300; continue
+    fi
+  fi
   python3 tools/essay-ref.py targets --limit "$( [ $solo -gt 0 ] && echo 1 || echo "$SIZE")" --out "$T/q.txt" > "$T/cnt.txt" 2>&1 || { cat "$T/cnt.txt" >> "$LOG"; break; }
   left=$(sed -n 's/.*全部 \([0-9]*\).*/\1/p' "$T/cnt.txt")
   rec=$(sed -n 's/.*年起 \([0-9]*\).*/\1/p' "$T/cnt.txt")
@@ -102,6 +116,7 @@ while :; do
   else
     timeout 2400 "$CLAUDE" -p --model "$MODEL" --allowedTools "Read,Write" --dangerously-skip-permissions \
       --no-session-persistence --disable-slash-commands --output-format json \
+      --setting-sources "" --exclude-dynamic-system-prompt-sections \
       < "$T/prompt.md" > "$T/out.json" 2>> "$T/err.txt"
     rc=$?
   fi
