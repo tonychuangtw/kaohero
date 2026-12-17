@@ -19,7 +19,7 @@ const CSS = '<style>.ag{display:grid;grid-template-columns:repeat(auto-fill,minm
   '.sc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;margin:0 0 10px}.sc label{font-weight:700}' +
   '.sc textarea{display:block;width:100%;margin:6px 0;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);' +
   'font:600 16px/1.6 ui-monospace,monospace;letter-spacing:.08em;resize:vertical}.sc output{display:block;min-height:1.75em}' +
-  '.at{border-collapse:collapse;width:100%;max-width:680px}.at td:first-child{white-space:nowrap}.at th,.at td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}' +
+  '.at{border-collapse:collapse;width:100%;max-width:680px}.at td:first-child,.at th{white-space:nowrap}@media(max-width:400px){.at th,.at td{padding:6px 4px!important}.at td:first-child{white-space:normal!important}}.at th,.at td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}' +
   '.sr{scroll-margin-top:110px}</style>';
 
 /* 對分：作答只留在這一頁，不上傳。輸入的字母依序對第 1、2、3… 題，沒作答打 -

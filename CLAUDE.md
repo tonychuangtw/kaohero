@@ -310,6 +310,7 @@ bash tools/essay-ref-batch.sh 12 0                          # 寫參考架構（
 - 有圖表／公式的題標 `warn`，頁面提示對照原卷；**參考架構不寫 warn 的題**（看不到圖寫不可靠）
   → 2026-10-04 改：`ESSAY_WARN_OK=fig,math,pua` 讓這些題也寫。fig／math 題 `essay-ref.py targets` 會把原卷那頁轉 PNG
   （`~/.cache/essay-pages/`，PDF 在 ~/exam-pdfs/{gao,local,pol}/pdf/），prompt 叫模型先 Read 圖；只能用本機 Claude 引擎（runner 讀不到圖）
+- **對原卷手修過的題幹在 `tools/essay-fix.json`**（鍵 `考試代碼_類科_科目|題號`，值是整題題幹；2026-12-18 收 80 題）：`gen_essay.py` 重新轉檔時自動套回，題幹沒私用字了就拿掉 `pua` 警示。以後對原卷改申論題幹也加在這裡，不然重新轉檔會被洗回去
 - ⚠ **重新轉檔會重寫每科的檔**：`gen_essay.py` 會先讀舊檔把 `q.ref` 依（年度, 題號）接回去；而且一定要拿 `~/.claude/essay.lock`
   （`essay-refresh.sh` 已包好），不然批次剛寫進去的參考架構會被轉檔洗掉
 - 參考架構格式由 `tools/essay-ref.py set` 檢查：150～1500 字、要有【答題架構】、不准 ✅❌📚；模型判 skip 的題記在 `tools/essay-ref-skips.json` 不再挑
@@ -543,7 +544,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 
 - **改 js／css 要換版本號**：`node tools/asset-hash.js --write` 依內容雜湊改掉 index.html loader 與靜態頁外殼的 `?v=`（`--check` 只檢查，已接進 `test/test.js`）。別手改版本號
 - **首頁與 llms.txt 的數字、meta**：`tools/home-stats.js` 產生（含 description／og／twitter 三處），test.js 過期就擋
-- **流量統計**：`js/hit.js` → Cloudflare D1（不放 cookie、訪客代號每天換鹽）。報表 `python3 tools/traffic.py`（排除來源 127.0.0.1／localhost 的本機測試）、`tools/traffic-watch.py` 每天台北 08:10 顧有沒有中斷、`tools/index-baseline.py` 查 Google 收錄數存基準（`tools/index-baseline.json`）、`tools/r2-verify.sh` 抽測 R2 檔案的狀態碼／壓縮／Cache-Control
+- **流量統計**：`js/hit.js` → 後端 `/api/kgh/hit`，存在後端 SQLite `progress.db` 的 `kgh_hits` 表（不是 Cloudflare D1；不放 cookie、訪客代號每天換鹽）。報表 `python3 tools/traffic.py`（排除來源 127.0.0.1／localhost 的本機測試）、`tools/traffic-watch.py` 每天台北 08:10 顧有沒有中斷、`tools/index-baseline.py` 查 Google 收錄數存基準（`tools/index-baseline.json`）、`tools/r2-verify.sh` 抽測 R2 檔案的狀態碼／壓縮／Cache-Control
 - **Anki 匯出的 Python 環境**：`bash tools/ankienv.sh` 會把 `~/.venvs/anki` 建好並補 genanki，印出該用的 python。⛔ 不要改回 `/tmp` 底下的 venv（重開機就沒了，test.js 會擋）
 
 - 間隔重複排程：`js/app.js` 的 `bumpWrongSchedule`／`dueList`（錯題帶 `box` 1~3 與 `due`）；
