@@ -2,7 +2,8 @@
 """申論題「參考架構」（q.ref）的挑題與寫入。批次流程見 tools/essay-ref-batch.sh。
 
   python3 tools/essay-ref.py targets [--limit 12] [--out q.txt]   倒出下一批要寫的題（同一科、新→舊）
-  python3 tools/essay-ref.py count [--roc 115]   數還能寫的題（規則同 targets）
+  python3 tools/essay-ref.py count [--roc 115] [--left]   有架構＋待寫＋跳過＋警示不寫＝總題數；--left 只印待寫數（規則同 targets）
+  python3 tools/essay-ref.py drop <'key|年|題|卷' …>      從跳過清單移除（重審後要重寫）
   python3 tools/essay-ref.py set <refs.json> [--write]            驗格式、寫回 js/data/essay/<f>.js 與 essays.js 的計數
 
 挑題順序：先挑 PRIORITY 類科的科目（考生最多的行政類），再依「掛幾個類科」由多到少；
@@ -105,8 +106,38 @@ def save_papers(f, key, ps):
         json.dumps(key, ensure_ascii=False), json.dumps(ps, ensure_ascii=False, separators=(',', ':'))))
 
 
+def cid(p):
+    # 原卷代碼（考試_類科_科目），同一科同一年可能有兩份卷，題號會撞
+    m = re.search(r'code=(\d+)&c=(\d+)&s=(\d+)', p.get('src') or '')
+    return '_'.join(m.groups()) if m else '-'
+
+
+def sid(k, p, n):
+    # 跳過清單的鍵。2026-12-18 起帶原卷代碼：以前只有 科目|年|題號，跳過一份卷的題會連帶跳過同年另一份卷的
+    return '%s|%d|%d|%s' % (k, p['roc'], n, cid(p))
+
+
 def skips():
-    return set(json.load(open(SKIP))) if os.path.exists(SKIP) else set()
+    return set(json.load(open(SKIP, encoding='utf-8'))) if os.path.exists(SKIP) else set()
+
+
+def save_skips(sk):
+    json.dump(sorted(sk), open(SKIP, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+
+
+def find_q(ps, r, ok=lambda q: True):
+    # 有帶卷代碼 p 就認卷；沒帶（舊格式）依卷序找第一題還沒寫的，targets 也是照卷序挑題
+    return next(((p, q) for p in ps if p['roc'] == int(r['roc']) and (not r.get('p') or cid(p) == r['p'])
+                 for q in p['qs'] if q['n'] == int(r['n']) and ok(q)), (None, None))
+
+
+CJK = '\u2e80-\u9fff\uf900-\ufaff\uff00-\uffef\u3000-\u303f'
+COMMA = re.compile('(?<=[%s])[ ]*,[ ]*|,[ ]*(?=[%s])' % (CJK, CJK))
+
+
+def tidy(ref):
+    # 半形逗號夾在中文裡 → 全形。兩邊都是英數（1,200、f(x,y)、SQL）的不動
+    return COMMA.sub('，', ref.strip())
 
 
 def rank(k, e):
@@ -125,7 +156,7 @@ def targets(limit, out):
         if not in_shard(k): continue
         ps = load_papers(idx[k]['f'], k)
         todo = [(p, q) for p in ps for q in p['qs']
-                if writable(q) and '%s|%d|%d' % (k, p['roc'], q['n']) not in sk]
+                if writable(q) and sid(k, p, q['n']) not in sk]
         new = [t for t in todo if t[0]['roc'] >= RECENT]
         total += len(todo); recent += len(new)
         if new and pick is None: pick = (k, new[:limit])
@@ -138,7 +169,7 @@ def targets(limit, out):
     lines = ['科目：%s（%s，%s）' % (e['name'], {'gao': '高普考', 'local': '地方特考', 'pol': '警察特考'}[e['exam']], e['lv']),
              '考這科的類科：' + '、'.join(t.split('-', 1)[1] for t in e['tracks'][:12]), '']
     for p, q in todo:
-        lines += ['### key=%s roc=%d n=%d（%d 分）' % (k, p['roc'], q['n'], q['pt']), q['q'], '']
+        lines += ['### key=%s roc=%d n=%d p=%s（%d 分）' % (k, p['roc'], q['n'], cid(p), q['pt']), q['q'], '']
         w = q.get('warn') or []
         if 'fig' in w or 'math' in w:
             imgs = page_images(p['src'], q['q'])
@@ -175,12 +206,17 @@ def set_refs(path, write):
     # strict=False：flash 偶爾在字串裡放原生換行，嚴格解析會整批炸掉（2026-09-27 16:44 批次因此停 8 小時）
     refs = json.load(open(path, encoding='utf-8'), strict=False)
     idx = load_idx(); sk = skips()
-    bad = []; by = {}
+    bad = []; by = {}; cache = {}
+
+    def add_skip(k, r):
+        if k not in cache: cache[k] = load_papers(idx[k]['f'], k)
+        p, q = find_q(cache[k], r, lambda q: not q.get('ref') and sid(k, next(x for x in cache[k] if q in x['qs']), q['n']) not in sk)
+        if q: sk.add(sid(k, p, q['n']))
     for r in refs:
         k = r.get('key'); roc = r.get('roc'); n = r.get('n')
         if k not in idx: bad.append('%s 不是科目 key' % k); continue
         if r.get('skip'):
-            sk.add('%s|%d|%d' % (k, roc, n)); continue
+            add_skip(k, r); continue
         why = check(r)
         if why: bad.append('%s %s #%s：%s' % (k, roc, n, why)); continue
         by.setdefault(k, []).append(r)
@@ -191,58 +227,63 @@ def set_refs(path, write):
         print('退回：', *bad, sep='\n  ')
         rj = json.load(open(REJ, encoding='utf-8')) if os.path.exists(REJ) else {}
         for r in refs:
-            k = '%s|%s|%s' % (r.get('key'), r.get('roc'), r.get('n'))
+            k = '|'.join(str(r.get(x) or '') for x in ('key', 'roc', 'n', 'p')).rstrip('|')
             if r.get('skip') or r.get('key') not in idx or not check(r): continue
             rj[k] = rj.get(k, 0) + 1
-            if rj[k] >= 2: sk.add('%s|%d|%d' % (r['key'], r['roc'], r['n']))
+            if rj[k] >= 2: add_skip(r['key'], r)
         if write: json.dump(rj, open(REJ, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     got = 0
     for k, rs in by.items():
         ps = load_papers(idx[k]['f'], k)
-        # 同一科同一年可能有兩份卷（外國文（新聞組）的英文／日文卷、產品設計實務各組），(年度, 題號) 不唯一。
-        # 以前用 dict 對，後一份蓋前一份：參考架構寫到另一份卷的題上，前一份永遠沒寫、每批挑到同一批題
-        # （2026-10-02 c3 批次在外國文（新聞組）空轉 91 批）。改成依卷序找第一題還沒寫的，targets 也是照卷序挑題
+        # 同一科同一年可能有兩份卷，(年度, 題號) 不唯一：以前用 dict 對，後一份蓋前一份，
+        # 外國文（新聞組）空轉 91 批（2026-10-02）。現在認卷代碼 p
         for r in rs:
-            q = next((q for p in ps if p['roc'] == r['roc'] for q in p['qs']
-                      if q['n'] == r['n'] and writable(q)), None)
+            p, q = find_q(ps, r, writable)
             if not q: print('找不到 %s %s #%s（或已寫過）' % (k, r['roc'], r['n'])); continue
-            q['ref'] = r['ref'].strip(); got += 1
+            q['ref'] = tidy(r['ref']); sk.discard(sid(k, p, q['n'])); got += 1
         idx[k]['ref'] = sum(1 for p in ps for q in p['qs'] if q.get('ref'))
         if write: save_papers(idx[k]['f'], k, ps)
     if write:
         save_idx(idx)
-        json.dump(sorted(sk), open(SKIP, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        save_skips(sk)
     print('寫入 %d 題%s' % (got, '' if write else '（試跑，未寫檔）'))
 
 
 def skip_keys(qfile):
     # 被內容過濾擋掉、單題重試也擋掉的題直接記 skip（2026-09-28 營建法規概要一批連擋 3 次，批次停住）
     sk = skips()
-    for m in re.finditer(r'^### key=(\S+) roc=(\d+) n=(\d+)', open(qfile, encoding='utf-8').read(), re.M):
-        sk.add('%s|%s|%s' % m.groups()); print('skip', *m.groups())
-    json.dump(sorted(sk), open(SKIP, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    for m in re.finditer(r'^### key=(\S+) roc=(\d+) n=(\d+) p=([\d_-]+)', open(qfile, encoding='utf-8').read(), re.M):
+        sk.add('|'.join(m.groups())); print('skip', *m.groups())
+    save_skips(sk)
 
 
-def count(roc_min):
-    # 跟 targets 同一套規則數「還能寫」的題（writable、不在 skips、照 SCOPE），roc_min 起；給 essay-ref-resume-check.sh 用（2026-12-13 夜檢）
-    idx = load_idx(); sk = skips(); n = 0
+def count(roc_min, left):
+    # 跟 targets 同一套規則（writable、不在 skips、照 SCOPE），roc_min 起。四個數加起來一定要等於總題數，不等就是鍵對錯了（2026-12-18 夜檢）
+    idx = load_idx(); sk = skips(); c = dict(有架構=0, 待寫=0, 跳過=0, 警示不寫=0); tot = 0; seen = set()
     for k in idx:
-        if SCOPE != 'all' and is_law(idx[k]['name']) != (SCOPE == 'law'): continue
         for p in load_papers(idx[k]['f'], k):
-            if p['roc'] < roc_min: continue
-            n += sum(1 for q in p['qs'] if writable(q) and '%s|%d|%d' % (k, p['roc'], q['n']) not in sk)
-    print(n)
+            for q in p['qs']:
+                s = sid(k, p, q['n']); hit = s in sk
+                if hit and not q.get('ref'): seen.add(s)
+                if p['roc'] < roc_min or SCOPE != 'all' and is_law(idx[k]['name']) != (SCOPE == 'law'): continue
+                tot += 1
+                c['有架構' if q.get('ref') else '跳過' if hit else '待寫' if writable(q) else '警示不寫'] += 1
+    if left: print(c['待寫']); return
+    print('＋'.join('%s %d' % x for x in c.items()) + '＝總題數 %d' % tot)
+    if sk - seen: sys.exit('🔴 跳過清單有 %d 筆對不到缺架構的題：%s' % (len(sk - seen), '、'.join(sorted(sk - seen)[:5])))
 
 
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a and a[0] == 'count':
-        count(int(a[a.index('--roc') + 1]) if '--roc' in a else 0)
+        count(int(a[a.index('--roc') + 1]) if '--roc' in a else 0, '--left' in a)
     elif a and a[0] == 'targets':
         targets(int(a[a.index('--limit') + 1]) if '--limit' in a else 12,
                 a[a.index('--out') + 1] if '--out' in a else '/dev/stdout')
     elif a and a[0] == 'set':
         set_refs(a[1], '--write' in a)
+    elif a and a[0] == 'drop':
+        sk = skips(); n = len(sk); save_skips(sk - set(a[1:])); print('移除 %d 筆' % (n - len(skips())))
     elif a and a[0] == 'skip':
         skip_keys(a[1])
     else:

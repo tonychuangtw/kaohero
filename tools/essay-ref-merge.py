@@ -53,18 +53,18 @@ def main():
             for p in files:
                 f = os.path.basename(p)[:-3]; k = byf.get(f); t = show(br, p)
                 if not k or t is None: continue
-                theirs = {(pp['roc'], q['n']): q['ref'] for pp in papers_of(t) for q in pp['qs'] if q.get('ref')}
+                theirs = {(er.cid(pp), q['n']): q['ref'] for pp in papers_of(t) for q in pp['qs'] if q.get('ref')}
                 ps = er.load_papers(f, k); n = 0
                 for pp in ps:
                     for q in pp['qs']:
-                        r = theirs.get((pp['roc'], q['n']))
+                        r = theirs.get((er.cid(pp), q['n']))
                         if r and not q.get('ref'): q['ref'] = r; n += 1
                 if n:
                     add += n; touched.add(k)
                     idx[k]['ref'] = sum(1 for pp in ps for q in pp['qs'] if q.get('ref'))
                     if not dry: er.save_papers(f, k, ps)
             t = show(br, 'tools/essay-ref-skips.json')
-            if t: sk |= set(json.loads(t))
+            if t: sk |= {s for s in json.loads(t) if s.count('|') == 3}   # 舊格式（沒帶卷代碼）的不收
             t = show(br, 'tools/essay-ref-rejects.json')
             if t:
                 for kk, v in json.loads(t, strict=False).items(): rj[kk] = max(rj.get(kk, 0), v)

@@ -54,6 +54,8 @@ TG="$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-send
 tg() { "$TG" kaohero <<<"$1" >/dev/null 2>&1 || true; }   # 背景腳本沒有 TELEGRAM_STATE_DIR，一定要帶線名
 REPORT=$((2*3600))   # 每 2 小時回報一次進度（shared.md §17）
 MAXFAIL=3            # 連續失敗幾批才停（單次 timeout 常是 04:00 重啟或網路抖動）
+# 重產頁與 commit 也拿寫檔那把鎖（2026-12-18 夜檢）：多支同時跑時，別支剛寫一半的檔會被這支的 git add 收走
+locked() { ( flock 7; "$@" ) 7>"$LOCK"; }
 commit() {   # exp-worker 也在 commit，撞到 index.lock 就等一下再試
   for i in 1 2 3 4 5 6; do
     git add js/data/essay js/data/essays.js tools/essay-ref-skips.json tools/essay-ref-rejects.json >/dev/null 2>&1 &&
@@ -126,7 +128,7 @@ while :; do
     b=$((b-1))
     if [ $solo -gt 0 ]; then
       flock "$LOCK" python3 tools/essay-ref.py skip "$T/q.txt" >> "$LOG" 2>&1
-      commit "申論參考架構：內容過濾擋掉的題記 skip" >/dev/null
+      locked commit "申論參考架構：內容過濾擋掉的題記 skip" >/dev/null
       echo "$(now) 內容過濾擋掉，單題記 skip：$(grep -m1 '^### ' "$T/q.txt")" | tee -a "$LOG"
       solo=$((solo-1))
     else
@@ -178,8 +180,8 @@ while :; do
   got=$(sed -n 's/^寫入 \([0-9]*\) 題.*/\1/p' "$T/set.txt")
   # 申論靜態頁（essay/<f>/，2026-10-04）：重產這一科
   key=$(grep -m1 -oP '(?<=### key=)\S+' "$T/q.txt" 2>/dev/null)
-  [ -n "$key" ] && [ -d essay ] && node tools/build-essay-pages.js --only "$key" --write >/dev/null 2>&1
-  commit "申論參考架構 +${got} 題（${subj}）${ENGINE/claude/}" || echo "$(now) commit 失敗，檔案已寫入" >> "$LOG"
+  [ -n "$key" ] && [ -d essay ] && flock "$LOCK" node tools/build-essay-pages.js --only "$key" --write >/dev/null 2>&1
+  locked commit "申論參考架構 +${got} 題（${subj}）${ENGINE/claude/}" || echo "$(now) commit 失敗，檔案已寫入" >> "$LOG"
   echo "$(now) 第 $b 批：${subj} 寫 $got 題，剩 ${left:-?} 題（近年 ${rec:-?}），$(( $(date +%s) - t0 ))s" | tee -a "$LOG"
   done_n=$((done_n+${got:-0}))
   # 空轉偵測（2026-10-02 c3 在外國文（新聞組）寫了 91 批、剩餘數一直不動，燒掉約 6 小時額度）：
