@@ -20,15 +20,14 @@ ROOT = os.path.dirname(HERE)
 PDFS = os.path.expanduser('~/exam-pdfs')
 sys.path.insert(0, HERE)
 import gen_civil as C
+import essay_pua
 from clean_compat import fix as fix_compat
 
 SOURCES = [('gao', 'gao'), ('local', 'local'), ('pol', 'pol')]
 FILE = 'https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=%s&c=%s&s=%s&q=1'
 
-# 考選部試卷用 EUDC 造字放小題編號。對過原卷圖： 起依序是 ㈠㈡㈢…（選擇題卷的 parse.py 把同一段對成 ①②③，
-# 那是選擇題卷的用法；申論卷的畫面是括號國字）。沒認得的留著，--report 會列出來。
+# 私用區字元（造字編號、Symbol 字型的 = − φ ×）在 essay_pua.py 還原，還原不了的留著，--report 會列出來。
 NUMS = '一二三四五六七八九十'
-PUA = {chr(0xe129 + i): '（%s）' % NUMS[i] for i in range(10)}
 QHEAD = re.compile(r'^\s{0,4}([一二三四五六七八九十]{1,2})、')
 PTS = re.compile(r'[（(]\s*(?:每小題\s*\d+\s*分\s*[，,]\s*)?共?\s*(\d+)\s*分\s*[）)]')
 JUNK = re.compile(r'^\s*(（?請接背面）?|（?背面尚有試題）?|請接第.頁|頁次[：:].*|代號[：:].*|座號[：:].*|\d+\s*$)\s*$')
@@ -52,7 +51,7 @@ def join(lines):
         l = l.strip()
         if not l: continue
         if not out: out = l; continue
-        if re.match(r'^(（[一二三四五六七八九十]）|[⑴-⒇①-⑳]|\d+[.、．]\s|[A-Ea-e][.)．]\s|甲、|乙、)', l):
+        if re.match(r'^(（[一二三四五六七八九十]）|[⑴-⒇①-⑳]|\d+[.、．]\s|[A-Ea-e][.)．]\s|\([A-Ea-e]\)\s|甲、|乙、)', l):
             out += '\n' + l
         elif CJK.match(l[0]) or CJK.match(out[-1]):
             out += l
@@ -63,7 +62,7 @@ def join(lines):
 
 def parse(pdf):
     raw = ptext(pdf)
-    for k, v in PUA.items(): raw = raw.replace(k, v)
+    raw = essay_pua.fix(raw, os.path.basename(pdf)[:-6])
     lines = raw.split('\n')
     mins = 120
     m = re.search(r'考試時間[：:]\s*(\d+)\s*小時\s*(\d+)?', raw)
@@ -95,7 +94,7 @@ def parse(pdf):
         q = {'n': b['n'], 'q': text, 'pt': pt}
         w = []
         if FIGHINT.search(text): w.append('fig')
-        if looks_math(b['lines']): w.append('math')
+        if looks_math(b['lines']) or re.search('[⇀˙⏟⌒]', text): w.append('math')
         if re.search('[-]', text): w.append('pua')
         if w: q['warn'] = w; warn_any = True
         qs.append(q)

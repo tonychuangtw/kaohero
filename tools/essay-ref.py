@@ -136,8 +136,27 @@ COMMA = re.compile('(?<=[%s])[ ]*,[ ]*|,[ ]*(?=[%s])' % (CJK, CJK))
 
 
 def tidy(ref):
-    # 半形逗號夾在中文裡 → 全形。兩邊都是英數（1,200、f(x,y)、SQL）的不動
-    return COMMA.sub('，', ref.strip())
+    # 半形逗號夾在中文裡 → 全形。不動的：兩邊都是英數（1,200、f(x,y)、SQL）、
+    # 函式／資料表欄位 R(編號,名稱)、括號裡逗號後有空格的座標與序對 (0, 任意, 6)、<T, 舊值>、
+    # 全文用全形標點時的下標（Cp,醋酸、Vu,支承）
+    ref = ref.strip()
+    half = len(COMMA.findall(ref)); formal = ref.count('，') > 3 * half
+
+    def one(m):
+        i = m.start()
+        line = ref[ref.rfind('\n', 0, i) + 1:i]
+        st = []
+        for j, ch in enumerate(line):
+            if ch in '([{' or (ch == '<' and line[j + 1:j + 2].isalpha()): st.append(j)
+            elif ch in ')]}>' and st: st.pop()
+        if st:
+            if m.group().endswith(' '): return m.group()
+            j = st[-1]
+            if j and line[j] == '(' and re.match(r"[A-Za-z0-9_']", line[j - 1]): return m.group()
+            if line[j] in '{<': return m.group()
+        if formal and not m.group().endswith(' ') and re.match('[A-Za-z]', line[-1:]): return m.group()
+        return '，'
+    return COMMA.sub(one, ref)
 
 
 def rank(k, e):
