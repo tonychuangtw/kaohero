@@ -299,6 +299,25 @@ for (const t of ['essay-grade-test.py', 'essay-paste-test.py', 'index-watch-test
   ok(r.status === 0, `test/${t} 通過（${(r.stdout + r.stderr).trim().split('\n').slice(-3).join(' / ')}）`);
 }
 
+// 流程腳本的情境測試：迷你 repo＋假部署，不連網（2026-12-17 夜檢：沒接進來的那支壞了 4 項沒人知道）
+for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh']) {
+  const r = require('child_process').spawnSync('bash', [require('path').join(__dirname, t)], { encoding: 'utf8', timeout: 120000 });
+  ok(r.status === 0, `test/${t} 通過（${(r.stdout + r.stderr).split('\n').filter(l => /✗|rror/.test(l)).slice(0, 3).join(' / ')}）`);
+}
+// 考後答案頁的對分：真的跑頁面裡那段 JS（送分題沒作答也算對；2026-12-17 夜檢）
+{
+  const mk = (a, b) => { const c = new Set(); return { dataset: b ? { a, b: '1' } : { a }, classList: { add: x => c.add(x), remove: (...x) => x.forEach(y => c.delete(y)), has: x => c.has(x) } }; };
+  const score = (lis, v) => {
+    let fn; const o = { textContent: '' }, t = { value: v, dataset: { g: 'g' }, parentNode: { querySelector: () => o }, addEventListener: (_, f) => { fn = f; } };
+    const src = require('../tools/answer-pages.js').JS.replace(/<\/?script>/g, '');
+    new Function('document', 'window', src)({ querySelectorAll: () => [t], getElementById: () => ({ children: lis }) }, {}); fn(); return o.textContent;
+  };
+  const L = () => [mk('A'), mk('ABCD'), mk('AD'), mk('ABCD', 1)];
+  ok(/^答對 4／4/.test(score(L(), 'ABDC')), '對分：全對、多答案、送分都算對');
+  ok(/^答對 2／4/.test(score(L(), 'A---')), '對分：一律給分的題沒作答（-）也給分；「除未作答」那種不給');
+  ok(/目前答對 1 題/.test(score(L(), 'A')), '對分：還沒輸入到的送分題不先算進去');
+  ok(/^答對 1／4/.test(score(L(), 'B-B-')), '對分：答錯不給分');
+}
 // H1 收錄範圍：藥師頁全在 sitemap 且沒被擋、其餘頁只擋 Google（2026-12-17 夜檢）
 {
   const r = require('./index-check.js')(ROOT, EXAMS);

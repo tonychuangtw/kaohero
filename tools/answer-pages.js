@@ -22,11 +22,12 @@ const CSS = '<style>.ag{display:grid;grid-template-columns:repeat(auto-fill,minm
   '.at{border-collapse:collapse;width:100%;max-width:680px}.at td:first-child{white-space:nowrap}.at th,.at td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}' +
   '.sr{scroll-margin-top:110px}</style>';
 
-/* 對分：作答只留在這一頁，不上傳。輸入的字母依序對第 1、2、3… 題，沒作答打 - */
+/* 對分：作答只留在這一頁，不上傳。輸入的字母依序對第 1、2、3… 題，沒作答打 -
+   「一律給分」的題沒作答也給分；備註寫「除未作答者不給分外」的（data-b）沒作答不給分 */
 const JS = '<script>(function(){document.querySelectorAll(".sc textarea").forEach(function(t){var o=t.parentNode.querySelector("output"),' +
   'g=document.getElementById(t.dataset.g).children,sent=0;t.addEventListener("input",function(){' +
   'var v=t.value.normalize("NFKC").toUpperCase().replace(/[^A-D\\-]/g,""),n=g.length,ok=0,i,a,li;' +
-  'for(i=0;i<n;i++){li=g[i];a=v[i];li.classList.remove("yes","no");if(!a)continue;if(a!=="-"&&li.dataset.a.indexOf(a)>=0){ok++;li.classList.add("yes")}else li.classList.add("no")}' +
+  'for(i=0;i<n;i++){li=g[i];a=v[i];li.classList.remove("yes","no");if(!a)continue;if(a==="-"?li.dataset.a.length===4&&!li.dataset.b:li.dataset.a.indexOf(a)>=0){ok++;li.classList.add("yes")}else li.classList.add("no")}' +
   'if(!v){o.textContent="";return}' +
   'o.textContent=v.length<n?"已輸入 "+v.length+"／"+n+" 題，目前答對 "+ok+" 題":v.length>n?"多打了 "+(v.length-n)+" 個，這科只有 "+n+" 題":"答對 "+ok+"／"+n+" 題，換算 "+(Math.round(ok/n*10000)/100)+" 分";' +
   'if(v.length===n&&!sent&&window.khHit){sent=1;khHit("answer_score")}})})})()</scr' + 'ipt>';
@@ -74,7 +75,7 @@ module.exports = function ({ EXAMS, EXAM, SUBJS, SITE, TODAY, esc, shellHead, sh
       out.push('<p class="kmut">科目：' + got.map(s => `<a href="#${s}">${esc(sname(s))}</a>`).join('　') + '</p>');
       if (fixes.length) {
         out.push('<h2>更正答案與送分題</h2><table class="at"><thead><tr><th>科目</th><th>題號</th><th>原公布</th><th>更正後</th></tr></thead><tbody>' +
-          fixes.map(([s, n, v]) => `<tr><td>${esc(sname(s))}</td><td>${n}</td><td>${d.papers[s].a[n - 1]}</td><td>${v.length === 4 ? '一律給分' : v.split('').join('、') + ' 給分'}</td></tr>`).join('') + '</tbody></table>');
+          fixes.map(([s, n, v]) => `<tr><td>${esc(sname(s))}</td><td>${n}</td><td>${d.papers[s].a[n - 1]}</td><td>${v.length === 4 ? ((d.papers[s].blank || []).includes(n) ? '有作答就給分' : '一律給分') : v.split('').join('、') + ' 給分'}</td></tr>`).join('') + '</tbody></table>');
       }
       got.forEach(s => {
         const p = d.papers[s], pid = `${id}-${s}`, e = EXAMS.find(x => x.id === pid), gid = 'g-' + s;
@@ -82,11 +83,11 @@ module.exports = function ({ EXAMS, EXAM, SUBJS, SITE, TODAY, esc, shellHead, sh
         out.push(`<div class="sc"><label for="t-${s}">對分：依題號順序貼上你的作答</label><textarea id="t-${s}" data-g="${gid}" rows="2" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="例：ABCDA BCDAB…，沒作答的題打 -"></textarea><output aria-live="polite"></output></div>`);
         out.push(`<ol class="ag" id="${gid}">` + p.a.split('').map((x, i) => {
           const c = p.corr && p.corr[i + 1], a = accept(p, i + 1);
-          return `<li data-a="${a}"${c ? ' class="c"' : ''}><i>${i + 1}</i><b${a.length === 4 ? ' class="f"' : ''}>${a.length === 4 ? '送分' : a.split('').join('/')}</b></li>`;
+          return `<li data-a="${a}"${(p.blank || []).includes(i + 1) ? ' data-b="1"' : ''}${c ? ' class="c"' : ''}><i>${i + 1}</i><b${a.length === 4 ? ' class="f"' : ''}>${a.length === 4 ? '送分' : a.split('').join('/')}</b></li>`;
         }).join('') + '</ol>');
         out.push(e ? `<p><a href="/exam/${pid}/">看${esc(sname(s))}全部題目與詳解</a></p>` : '');
       });
-      out.push('<p class="kmut">對分只在你的瀏覽器裡計算，作答不會上傳。分數以答對題數占比換算，正式成績以考選部通知為準。</p>');
+      out.push('<p class="kmut">對分只在你的瀏覽器裡計算，作答不會上傳。一律給分的題不管答什麼、有沒有作答都算對。分數以答對題數占比換算，正式成績以考選部通知為準。</p>');
     }
     const hist = history(w.exam).slice(0, 10);
     out.push(`<h2>近 ${hist.length} 次${esc(name)}的送分題</h2><table class="at"><thead><tr><th>考試</th><th>總題數</th><th>一律給分</th><th>多個答案給分</th></tr></thead><tbody>` +
@@ -99,4 +100,5 @@ module.exports = function ({ EXAMS, EXAM, SUBJS, SITE, TODAY, esc, shellHead, sh
   }
   return IDS.map(id => ({ id, exam: WATCH[id].exam, loc: '/answer/' + id + '/', label: label(WATCH[id]), ready: Object.keys(data(id).papers).length > 0, html: () => html(id) }));
 };
+module.exports.JS = JS;   // 給 test.js 跑對分測試
 module.exports.locs = () => IDS.map(id => ({ exam: WATCH[id].exam, loc: '/answer/' + id + '/' }));

@@ -37,6 +37,8 @@ ok(rc == 1 and 'b' not in saved() and '3 題' in e, '題數不對不寫、離開
 S['2', 'S'] = ans('DDDDD'); ok('b 標準答案公布' in run()[1], '第二科補上')
 S['1', 'M'] = ans('A#CDA') + '\n備 註：第2題一律給分，第3題答Ａ、Ｃ給分'; rc, o, e = run()
 ok('a 更正 2 題' in o and saved()['a']['corr'] == {'2': 'ABCD', '3': 'AC'} and saved()['a']['a'] == 'ABCDA', '更正寫進 corr，原答案保留')
+S['1', 'M'] = ans('A#CDA') + '\n備 註：第2題除未作答者不給分外，其餘均給分，第3題答Ａ、Ｃ給分'; rc, o, e = run()
+ok(rc == 0 and saved()['a']['corr'] == {'2': 'ABCD', '3': 'AC'} and saved()['a']['blank'] == [2], '除未作答才給分的題要另外記')
 S['2', 'M'] = '看不懂的格式'; rc, o, e = run(); ok(rc == 1 and 'corr' not in saved()['b'], '更正檔讀不出來要報錯，不能當成沒更正')
 S['2', 'M'] = OSError('timeout'); ok(run()[0] == 1 and saved()['b']['a'] == 'DDDDD', '連線失敗離開碼 1、舊資料不動')
 os.remove(D + '/p1.json'); subs.pop(); ok(run()[0] == 1 and not saved(), '科目代碼變了要報錯')

@@ -6,7 +6,7 @@
 題數跟 watch.json 的 n 對不上、題號不連續、查詢失敗 → 那一科不寫，印到 stderr、離開碼 1。
 只抓答案，不轉題本（題本轉檔上架照舊要先問 Tony）。測試：python3 test/answer-test.py
 """
-import datetime, json, os, sys, tempfile
+import datetime, json, os, re, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import moexlib as M, parse as P
 DIR = os.environ.get('ANSWER_DIR') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'answers')
@@ -46,7 +46,12 @@ def update(i, w, today):
                 if p and M.download(code, c, s, 'M', t + '/m.pdf'):
                     corr = {str(k): ''.join(sorted(v)) for k, v in sorted(P.parse_corrections(t + '/m.pdf').items())}
                     if not corr or max(map(int, corr)) > n: raise RuntimeError('更正答案檔讀不出更正內容')
-                    if corr != p.get('corr'):
+                    # 「第31題除未作答者不給分外，其餘均給分」：也算送分，但沒作答的人沒有分，對分要分開算
+                    rem = re.sub(r'\s+', '', P.half(P.text(t + '/m.pdf')))
+                    blank = sorted(int(x) for x in re.findall(r'第(\d{1,3})題除未作答', rem))
+                    if corr != p.get('corr') or blank != p.get('blank', []):
+                        if blank: p['blank'] = blank
+                        else: p.pop('blank', None)
                         msg.append(f'{nm} 更正 {len(corr)} 題'); p['corr'] = corr; p['corrDay'] = today
                 if p: d['papers'][sid] = p
             except Exception as e: err.append(f'{i} {nm}：{e}')
