@@ -474,6 +474,8 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
   設定正本 `tools/index-keep.js`（申論放回去時 robots.txt 要補回 `Sitemap: …/sitemap-essay.xml`）；改完要**全量**重產兩種頁，並用 `node tools/indexnow-ping.mjs --rest` 送只擋 Google 的頁。`test/index-check.js` 會擋範圍錯誤。
   成效追蹤：`kaohero-index-watch.timer` 每週日台北 09:00 跑 `tools/index-watch.sh`（0 token，固定 30 頁藥師卷頁 `tools/index-sample.json`，紀錄 `~/.claude/index-watch.log`）。
   查詢失敗只告警、不存檔；2027-01-13 起收錄 ≥ 10 頁算有效，0 頁停下回報、不擴大
+- **考後答案頁 `answer/<id>/`（2026-12-18，推廣 H4）**：設定 `tools/answers/watch.json`（新增一次考試＝加一筆）、抓答案 `tools/answer-fetch.py`、版型 `tools/answer-pages.js`（build-pages 全量時一起產）。
+  `kaohero-answer-watch.timer` 每小時跑 `tools/answer-watch.sh`，監看期內考選部一公布就自動上架並通知（0 token，紀錄 `~/.claude/answer-watch.log`，`--dry` 看今天查不查）。只上答案，題本轉檔照舊先問 Tony。改完跑 `python3 test/answer-test.py`
 - **公開 Anki 牌組**：`bash tools/anki-shared.sh ph1 "<牌組名>" <輸出.apkg>`（整科、圖包進檔案、可分享頁尾）；成品與用真 Anki 匯入的驗證腳本在 `~/.cache/kaohero/work/anki/`（`venv/bin/python verify.py`）
 - IndexNow：金鑰檔是根目錄的 32 位十六進位 `.txt`（公開的，不是秘密），部署後跑 `node tools/indexnow-ping.mjs`（sitemap.xml 全送；sitemap-essay.xml 12/16 起不產，抓到 404 自動跳過）或帶路徑只送幾頁
 - ⚠ Search Console 查成效別只看 `gsc.py query`（依關鍵字分組）：匿名查詢會整批被丟掉，10/09 因此把 1,227 次曝光講成 16 次。全站數字用不分組總計；單一關鍵字的「排名」要附曝光數，個位數就是樣本太少
