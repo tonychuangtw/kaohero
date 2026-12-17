@@ -90,8 +90,8 @@
 <li class="kq"><div class="kqt"><span class="kn">1</span><p>設a和b為實數，試求下列對稱矩陣為正定（positive definite）的充分必要條件，並證明其結果。（20分）⎛a     b b b⎞ ⎜b     a b b ⎟⎟ ⎜ ⎜b     b a b⎟ ⎜             ⎟ ⎝b     b b a⎠</p><p class="kmut">（20 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>本題矩陣為對角元素皆為 a、非對角元素皆為 b 的 n×n 對稱矩陣（可寫成 A=(a−b)I+bJ，J 為全 1 矩陣）。對稱矩陣正定的充要條件是所有特徵值為正，因此關鍵在求出 A 的特徵值，結論為 a−b&gt;0 且 a+(n−1)b&gt;0。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao1-%E6%87%89%E7%94%A8%E6%95%B8%E5%AD%B8">到站內看全文</a></p></div>
 </li>
-<li class="kq"><div class="kqt"><span class="kn">2</span><p>求下列微分方程系統的解。（20分）u '(t ) = 2u (t ) − v(t ) + et v '(t ) = 3u (t ) − 2v(t ) − et u (0) = 1, v(0) = 2 ⇀   ⇀</p><p class="kmut">（20 分）</p></div>
-<div class="kexp"><p class="ktag">參考架構・破題</p><p>本題是常係數線性非齊次一階微分方程組的初值問題，形式為 X'=AX+e^t·(1,1)^T，X(0)=(1,2)^T。可用特徵值法（齊次解＋特解）或 Laplace 轉換兩種方法求解，最後一定要代回初始條件。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao1-%E6%87%89%E7%94%A8%E6%95%B8%E5%AD%B8">到站內看全文</a></p></div>
+<li class="kq"><div class="kqt"><span class="kn">2</span><p>求下列微分方程系統的解。（20分）</p><p>u′(t) = 2u(t) − v(t) + e^t</p><p>v′(t) = 3u(t) − 2v(t) − e^t</p><p>u(0) = 1, v(0) = 2</p><p class="kmut">（20 分）</p></div>
+<div class="kexp"><p class="ktag">參考架構・破題</p><p>本題是常係數線性非齊次一階微分方程組的初值問題：X′=AX+e^t(1, −1)ᵀ，X(0)=(1, 2)ᵀ，A=[[2, −1], [3, −2]]。A 的特徵值是 ±1，而非齊次項的指數也是 1，屬於共振，特解要含 t·e^t。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao1-%E6%87%89%E7%94%A8%E6%95%B8%E5%AD%B8">到站內看全文</a></p></div>
 </li>
 <li class="kq"><div class="kqt"><span class="kn">3</span><p>設 F 及 G 為三維向量場，證明下列散度、旋度公式。（20分）⇀ ⇀             ⇀ ⇀ ⇀               ⇀ div(F × G ) = (curl F ) ⋅ G − F ⋅ (curl G )</p><p class="kmut">（20 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>本題要證明向量恆等式 div(F×G)=(curl F)·G−F·(curl G)，即 ∇·(F×G)=G·(∇×F)−F·(∇×G)。證明的核心是用分量（或 Levi-Civita 符號）展開，再利用乘積法則重組。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao1-%E6%87%89%E7%94%A8%E6%95%B8%E5%AD%B8">到站內看全文</a></p></div>
@@ -194,16 +194,16 @@
 </li>
 </ol></section>
 <section class="krel"><h2>103 年（考試時間 120 分鐘）　<a href="https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&amp;code=103080&amp;c=285&amp;s=2012&amp;q=1" rel="noopener nofollow">原卷 PDF</a></h2><ol class="klist">
-<li class="kq"><div class="kqt"><span class="kn">1</span><p>請用 Laplace 轉換求下列問題的解。（30 分）∂ 2u ∂ 2u 2 =      + t , x &gt; 0, t &gt; 0, ∂t 2 ∂x 2 u (0, t ) = 0, t &gt; 0, ∂u u ( x,0) = 0,      ( x,0) = 0, x &gt; 0. ∂t ⎡ 4 2 2⎤</p><p class="kmut">（30 分）</p></div>
-<div class="kexp"><p class="ktag">參考架構・破題</p><p>本題是半無限域（x&gt;0、t&gt;0）的波動方程初邊值問題，初始位移與速度皆為 0、x=0 端固定，非齊次項由原卷給定。題目指定用 Laplace 轉換：對 t 做轉換把 PDE 化成對 x 的常微分方程，再用 x→∞ 有界的條件定解，最後反轉換。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao1-%E6%87%89%E7%94%A8%E6%95%B8%E5%AD%B8">到站內看全文</a></p></div>
+<li class="kq"><div class="kqt"><span class="kn">1</span><p>請用 Laplace 轉換求下列問題的解。（30 分）</p><p>∂²u/∂t² = ∂²u/∂x² + t²，x &gt; 0, t &gt; 0，</p><p>u(0, t) = 0，t &gt; 0，</p><p>u(x, 0) = 0，∂u/∂t (x, 0) = 0，x &gt; 0。</p><p class="kmut">（30 分）</p></div>
+<div class="kexp"><p class="ktag">參考架構・破題</p><p>本題是半無限域（x&gt;0、t&gt;0）的波動方程 u_tt=u_xx+t²，初始位移與速度皆為 0、x=0 端固定。對 t 做 Laplace 轉換，把偏微分方程化成對 x 的常微分方程，用 x→∞ 有界的條件定解，最後反轉換。波速 c=1。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao1-%E6%87%89%E7%94%A8%E6%95%B8%E5%AD%B8">到站內看全文</a></p></div>
 </li>
 <li class="kq"><div class="kqt"><span class="kn">2</span><p>已知矩陣 A = ⎢2 4 2⎥ 。⎢       ⎥ ⎢⎣2 2 4⎥⎦ P 和一個對角矩陣 D，滿足 PT AP = D 。（15 分）PT AP = D 。（5 分）</p><p class="kmut">（20 分）</p></div>
 </li>
 <li class="kq"><div class="kqt"><span class="kn">3</span><p>已知問題 y' '−2 xy'+10 y = 0 和 y(0) = 0, y' (0) = 1。求這個問題的解。（25 分）⇀   ⇀  2⇀</p><p class="kmut">（25 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>方程 y''−2xy'+10y=0 是 Hermite 方程 y''−2xy'+2νy=0，ν=5。在 x=0（常點）用冪級數解，遞迴關係會在第 5 次項截斷，配合 y(0)=0、y'(0)=1 得到一個多項式解（與 Hermite 多項式 H5 成比例）。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao1-%E6%87%89%E7%94%A8%E6%95%B8%E5%AD%B8">到站內看全文</a></p></div>
 </li>
-<li class="kq"><div class="kqt"><span class="kn">4</span><p>以下列問題為例，證明 Stokes 的定理。其中向量函數為 V = z i + 2 xj + y k 作用在單位球的上半球 S 上，其中單位球為 x 2 + y 2 + z 2 = 1。（15 分）e −t dt = ? （10 分）∞      2</p><p class="kmut">（25 分）</p></div>
-<div class="kexp"><p class="ktag">參考架構・破題</p><p>本題要求在單位球上半球面 S 上驗證 Stokes 定理：∬_S (∇×V)·n dS=∮_C V·dr，其中 C 為 xy 平面上的單位圓。兩邊各自計算、得到相同數值即完成驗證。向量函數依原卷推斷為 V=z i+2x j+y k（若原卷正負號不同，流程相同）。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao1-%E6%87%89%E7%94%A8%E6%95%B8%E5%AD%B8">到站內看全文</a></p></div>
+<li class="kq"><div class="kqt"><span class="kn">4</span><p>以下列問題為例，證明 Stokes 的定理。其中向量函數為 V = z² i + 2x j + y³ k 作用在單位球的上半球 S 上，其中單位球為 x² + y² + z² = 1。（15 分）</p><p>∫(0→∞) e^(−t²) dt = ?（10 分）</p><p class="kmut">（25 分）</p></div>
+<div class="kexp"><p class="ktag">參考架構・破題</p><p>第一段要求在單位球上半球面 S 上驗證 Stokes 定理：∬_S(∇×V)·n dS=∮_C V·dr，其中 V=z² i+2x j+y³ k，C 是 xy 平面上的單位圓。兩邊各自算出 2π 即完成。第二段是高斯積分 ∫(0→∞)e^(−t²)dt=√π/2。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao1-%E6%87%89%E7%94%A8%E6%95%B8%E5%AD%B8">到站內看全文</a></p></div>
 </li>
 <li class="kq"><div class="kqt"><span class="kn">5</span><p>求 ∫</p></div>
 </li>

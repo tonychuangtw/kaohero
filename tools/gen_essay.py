@@ -103,6 +103,26 @@ def parse(pdf):
     return mins, qs, ok
 
 
+# 文字層救不回來的題幹（上下標、根號、分式、缺字），照原卷手抄在 essay-fix.json：
+# 鍵＝「考試代碼_類科_科目|題號」。重新轉檔時在這裡套回去，不會被洗掉。
+FIX = os.path.join(ROOT, 'tools/essay-fix.json')
+
+
+def load_fix():
+    return json.load(open(FIX, encoding='utf-8')) if os.path.exists(FIX) else {}
+
+
+def apply_fix(src, q, fix):
+    m = re.search(r'code=(\d+)&c=(\d+)&s=(\d+)', src)
+    t = fix.get('%s|%d' % ('_'.join(m.groups()), q['n'])) if m else None
+    if not t or q['q'] == t: return False
+    q['q'] = t
+    if q.get('warn') and not re.search('[\ue000-\uf8ff]', t):
+        q['warn'] = [w for w in q['warn'] if w != 'pua']
+        if not q['warn']: del q['warn']
+    return True
+
+
 def load_papers(f, key):
     fn = os.path.join(ROOT, 'js/data/essay', f + '.js')
     if not os.path.exists(fn): return []
@@ -155,6 +175,7 @@ def main():
     only = sys.argv[sys.argv.index('--only') + 1] if '--only' in sys.argv else None
     report = '--report' in sys.argv
     subj, papers = {}, collections.defaultdict(list)
+    fix = load_fix()
     stat = collections.Counter(); bad = []; pua = collections.Counter()
     for d, spec in SOURCES:
         if only and d != only: continue
@@ -168,6 +189,7 @@ def main():
             if not os.path.exists(qp): stat['沒有題目檔'] += 1; continue
             mins, qs, ok = parse(qp)
             for q in qs:
+                apply_fix(FILE % (code, c, s), q, fix)
                 for ch in re.findall('[-]', q['q']): pua[ch] += 1
             if not ok:
                 stat['切題失敗'] += 1; bad.append(qp); continue
