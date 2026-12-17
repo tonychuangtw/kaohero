@@ -18,6 +18,7 @@ module.exports = function (ROOT, EXAMS) {
   // 該收的：首頁、兩個總覽、保留考試的考試頁＋模考頁＋每一卷
   const want = new Set(['/', '/exam/', '/mock/']);
   EXAMS.filter(e => kept(e.exam)).forEach(e => ['/exam/' + e.exam + '/', '/mock/' + e.exam + '/', '/exam/' + e.id + '/'].forEach(x => want.add(x)));
+  require(path.join(ROOT, 'tools/answer-pages.js')).locs().filter(a => kept(a.exam)).forEach(a => want.add(a.loc));
   say([...want].filter(x => !inMap.has(x)), '該給 Google 收卻不在 sitemap.xml');
   say([...inMap].filter(x => !want.has(x)), '不在保留範圍卻列在 sitemap.xml');
   if (locs.length !== inMap.size) bad.push('sitemap.xml 有重複網址' + FIX);
@@ -26,7 +27,7 @@ module.exports = function (ROOT, EXAMS) {
 
   // 其餘的：磁碟上每一個靜態頁都要有 googlebot noindex，而且不准用會擋到全部搜尋引擎的 robots noindex
   const dirs = d => fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).filter(x => x.isDirectory()).map(x => `/${d}/${x.name}/`);
-  let rest = [...dirs('exam'), ...dirs('mock')].filter(x => !want.has(x));
+  let rest = [...dirs('exam'), ...dirs('mock'), ...dirs('answer')].filter(x => !want.has(x));
   if (!KEEP.ESSAY) rest = rest.concat('/essay/', dirs('essay'));
   const pages = rest.map(x => [x, read(x)]).filter(x => x[1] !== null);
   say(pages.filter(([, h]) => !h.includes(KEEP.NOINDEX)).map(x => x[0]), '不給 Google 收卻沒有 googlebot noindex');

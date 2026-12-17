@@ -39,8 +39,8 @@ trap 'rm -rf "$TMP"' EXIT
 # 把這次的改動全部退回（佇列檔用開工前的備份，其餘是產生的檔）
 undo() {
   git reset -q -- "${PATHS_GIT[@]}" 2>/dev/null
-  git checkout -q -- exam mock sitemap.xml 2>/dev/null
-  git clean -fdq exam mock        # 新卷頁與新考試的目錄頁，都是產生的
+  git checkout -q -- exam mock answer sitemap.xml 2>/dev/null
+  git clean -fdq exam mock answer        # 新卷頁與新考試的目錄頁，都是產生的
   cp "$TMP/queue.json" tools/release-queue.json
   node tools/build-index.js --write >> "$LOG" 2>&1
   git checkout -q -- index.html llms.txt 2>/dev/null   # build-index 會順手重算首頁數字，退回時一起還原
@@ -66,7 +66,7 @@ prepare() {
 
 release() {
   local st queued name left note="" err ok i p bad n nq blank law rem paths
-  PATHS_GIT=(tools/release-queue.json js/data/exams.js js/data/noexp.js exam mock sitemap.xml index.html llms.txt)
+  PATHS_GIT=(tools/release-queue.json js/data/exams.js js/data/noexp.js exam mock answer sitemap.xml index.html llms.txt)
   st=$(node tools/release-next.js) || { say "🔴 每日小更新：讀不到待上架佇列，今天沒放。"; return 1; }
   queued=$(js 'x.queued' "$st")
   if [ "$queued" = 0 ]; then
@@ -162,7 +162,7 @@ else
   exec 9> "$CACHE/kaohero-release.lock"
   flock -n 9 || { log "上一輪還在跑，略過"; exit 0; }
   # 拿到鎖後先看題庫與靜態頁有沒有沒提交的改動：有就停下報警，不把別人做到一半的東西一起上架（2026-12-10 夜檢）
-  DIRTY=$(git status --porcelain -- js/data exam mock essay css js/*.js index.html llms.txt sitemap.xml tools/release-queue.json 2>/dev/null | head -5)
+  DIRTY=$(git status --porcelain -- js/data exam mock answer tools/answers essay css js/*.js index.html llms.txt sitemap.xml tools/release-queue.json 2>/dev/null | head -5)
   if [ -n "$DIRTY" ]; then
     say "🔴 每日小更新：題庫或網頁有沒提交的檔，今天沒放。先提交或退回再手動跑 tools/daily-release.sh：
 $DIRTY"; RC=1

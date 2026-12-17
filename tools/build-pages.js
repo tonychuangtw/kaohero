@@ -272,6 +272,9 @@ CATS.forEach(c => (c.exams || []).forEach(x => {
   if (list.length) HUBS.push({ c, x, list });
 }));
 
+/* 考後答案頁 answer/<id>/（推廣企劃 H4）：版型與資料在 tools/answer-pages.js */
+const ANSWERS = require('./answer-pages.js')({ EXAMS, EXAM, SUBJS: window.APP_SUBJECTS || {}, SITE, TODAY, esc, shellHead, shellFoot, keepExam, loadPaper, hubName });
+
 /* 卷頁總覽 exam/index.html：讓爬蟲不必只靠 sitemap 就能走到每一卷 */
 function indexHtml() {
   const url = SITE + '/exam/';
@@ -331,6 +334,8 @@ function hubHtml(h) {
     '</b> 題附有本站自撰的逐題詳解：說明正解理由、逐一點出其他選項錯在哪，並標註出處。點進任一卷可看全部題目與解答，或直接線上模擬考。</p>');
   out.push('<p class="kcta"><a class="kbtn" href="/mock/' + esc(x.id) + '/">▶ ' + esc(name) + '線上模擬考（' + subjs + ' 科，照正式題數限時）</a></p>');
   if (ESSAY_EXAMS[x.id]) out.push('<p>申論題：歷屆申論試題與參考答題架構在 <a href="/essay/">申論題庫</a>。</p>');
+  const ans = ANSWERS.filter(a => a.exam === x.id);
+  if (ans.length) out.push('<p>考後對答案：' + ans.map(a => '<a href="' + a.loc + '">' + a.label + '答案' + (a.ready ? '與對分' : '（公布後更新）') + '</a>').join('　') + '</p>');
   out.push('<p class="kmut">年度：' + years.map(y => '<a href="#y' + y + '">' + y + '</a>').join('　') + '</p>');
   years.forEach(y => {
     const ys = list.filter(e => e.roc === y);
@@ -476,6 +481,11 @@ if (WRITE && !ONLY && !LIMIT) {
     fs.mkdirSync(dir, { recursive: true });
     put(path.join(dir, 'index.html'), mockHtml(h), '/mock/' + h.x.id + '/');
   });
+  ANSWERS.forEach(a => {
+    const dir = path.join(ROOT, a.loc);
+    fs.mkdirSync(dir, { recursive: true });
+    put(path.join(dir, 'index.html'), a.html(), a.loc);
+  });
   const LM = Object.values(LASTMOD).sort().pop() || TODAY;   // 首頁跟著最新一頁走
   const u = (loc, pri) => '  <url><loc>' + SITE + loc + '</loc><lastmod>' + (LASTMOD[loc] || LM) + '</lastmod><priority>' + pri + '</priority></url>';
   /* sitemap 只放還讓 Google 收的頁（INDEX_KEEP，見檔頭 H1 那段）；noindex 的頁不列 */
@@ -483,6 +493,7 @@ if (WRITE && !ONLY && !LIMIT) {
   HUBS.filter(h => keepExam(h.x.id)).forEach(h => urls.push(u('/exam/' + h.x.id + '/', '0.8')));
   urls.push(u('/mock/', '0.9'));
   HUBS.filter(h => keepExam(h.x.id)).forEach(h => urls.push(u('/mock/' + h.x.id + '/', '0.8')));
+  ANSWERS.filter(a => keepExam(a.exam)).forEach(a => urls.push(u(a.loc, '0.8')));
   EXAMS.filter(e => keepExam(e.exam)).forEach(e => urls.push(u('/exam/' + e.id + '/', '0.7')));
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'),
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
