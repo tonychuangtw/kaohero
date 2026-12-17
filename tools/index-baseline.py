@@ -15,6 +15,8 @@ SITE = 'sc-domain:kaohero.com'
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, 'index-baseline.json')
 SAMPLE = os.path.join(HERE, 'index-sample.json')
+# 考後答案頁（H4）另外列，不混入上面 30 頁的判定
+ANSWERS = ['https://kaohero.com/answer/pha-115-2/', 'https://kaohero.com/answer/pha-116-1/']
 START, JUDGE = datetime.date(2026, 12, 16), datetime.date(2027, 1, 13)
 
 
@@ -82,6 +84,14 @@ def report(res, today):
     return True, m
 
 
+def answer_line(res):
+    """考後答案頁有沒有被收。沒被收時 7 天曝光數沒有意義：分不出是沒人搜還是 Google 沒收。"""
+    zh = {'indexed': '已收錄', 'crawled': '來過沒收', 'unknown': 'Google 還沒來過', 'other': '其他狀態', 'error': '這次查不到'}
+    out = '考後答案頁（另計）：' + '、'.join(f"{u.rstrip('/').split('/')[-1]} {zh[v[0]]}" for u, v in res.items()) + '。'
+    if any(v[0] not in ('indexed', 'error') for v in res.values()): out += '沒被收的頁先記「無法判定」，收錄後才看曝光。'
+    return out
+
+
 def main():
     watch = '--watch' in sys.argv
     urls = [a for a in sys.argv[1:] if a.startswith('http')] or json.load(open(SAMPLE))
@@ -95,10 +105,15 @@ def main():
     today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=8)).date()
     good, msg = report(res, today)
     if good and tok: msg += sitemap_line(tok)
+    ans = {}
+    if good and tok and len(sys.argv) == 1 + watch:   # 指定網址時不另查
+        ans = {u: inspect(u, tok) for u in ANSWERS}
+        for u, (k, c) in ans.items(): print(f'  {k:8s} {c:44s} {u}')
+        msg += answer_line(ans)
     if watch and good:
         all_ = [x for x in json.load(open(OUT)) if x['day'] != str(today)]
         all_.append({'day': str(today), 'checked': len(res), 'indexed': sum(1 for v in res.values() if v[0] == 'indexed'),
-                     'pages': {u: v[1] for u, v in res.items()}})
+                     'pages': {u: v[1] for u, v in res.items()}, 'answers': {u: v[0] for u, v in ans.items()}})
         json.dump(all_, open(OUT, 'w'), ensure_ascii=False, indent=1)
     print('MSG:' + msg)
     sys.exit(0 if good else 1)
