@@ -5,7 +5,7 @@ NEXT_ACTION: 【推廣】Ⓐ 藥師考後答案頁（收錄另列在 index-watch
 VALIDATION: node test/test.js 全過、node test/lint.js 沒有輸出、bash test/release-test.sh 10 情境全過、python3 test/essay-grade-test.py、bash test/essay-resume-test.sh、python3 test/answer-test.py、bash test/answer-watch-test.sh、python3 test/index-watch-test.py、python3 tools/blockers-check.py；每天 07:00 上架成功（~/.claude/daily-release.log）。數字一律照 node tools/exp-stats.js：已上架 4,858 卷 241,221 題、勘誤 602（待看 0）、跳過 123、待寫 0、詳解待複核 0（12/15）。
 BLOCKERS: 等 Tony 的一件一個代號，寫法同案子頁「待確認」（python3 tools/blockers-check.py 會比對，Tony 回了或頁上改寫就同步改這行）。【推廣】#SQ7W 在 GSC 按「要求建立索引」（只按前 3 個也行，不按也行；自 12/16）；#7TMK 成功指標改看兩個數字（建議 A；12/19 我先提全站門檻，藥師門檻等 12/18 新量法滿 3 天、約 12/21 再提；自 12/15）；#PNX5 12/22 前註冊 AnkiWeb、/secret ankiweb 交密碼（自 12/17）；#UGM6 先上哪 2 科與說明文，回「好」＝藥學（一）（二）（自 12/17）。【金流】#JZTQ 綠界能否用公司既有特店；#QCYI 回呼後端要不要搬離家裡；#RL2Q 價格（建議 A）；#DXPE 退款規則寫進方案頁；#BK2L 自動對帳補單（自 12/11 起陸續）。【其他】#5WBU 醫事卷「不寫詳解」準則要不要放寬複審（自 12/15）；#YG3A 勘誤停止線（自 12/11）；#B57H 題目頁「依舊法出題」標示；#J6HI LINE 社群續行／暫停／結案（自 12/11）；#NYHP 用限時作答寫一次社會學（自 12/10）。日期型（不用等人）：12/20（週日）09:30 kaohero-weekly-review.timer 叫醒本線做每週空白題複查第二批。
 PATHS: 詳解 https://tony-plans.pages.dev/kaohero/explanations ；med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update 、申論 https://tony-plans.pages.dev/kaohero/essays 、題庫品質 https://tony-plans.pages.dev/kaohero/data-quality ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus；站台與題庫 https://tony-plans.pages.dev/kaohero/kaohero-site 、LINE 社群 https://tony-plans.pages.dev/kaohero/line-community 、每晚檢視 https://tony-plans.pages.dev/kaohero/nightly-review ；勘誤工作目錄 ~/.cache/kaohero/work（plan65.md、note64.txt／e64.txt 範例、mk.sh.py、commit.sh） ；付費與金流 https://tony-plans.pages.dev/kaohero/monetization 、SEO 與首頁效能 https://tony-plans.pages.dev/kaohero/seo （首頁數字 tools/home-stats.js；12/13 #4SEP 歸推廣） 、推廣企劃（蜘蛛網試點）https://tony-plans.pages.dev/kaohero/promotion （12/13 Tony 選 A；第 1 輪 #FVSY 已回；拷問第 2 輪 12/16 回「好」→ H1 12/16 上線，sitemap 173 筆、其餘卷頁與申論 noindex；成效 kaohero-index-watch.timer 每週日 09:00，判定日 2027-01-13；程式在本 repo 與後端 claude-shared/projects/LanExamMock/backend/kaohero.js） ；修法月檢 tools/law-watch.sh；申論恢復提醒 tools/essay-ref-resume-check.sh
-UPDATED: 2026-12-18 06:55 (台北，夜檢 12/17 十條全做完並 push；等 Tony：索引按鈕、指標 A 12/19 提門檻、Anki 帳號 12/22 前)
+UPDATED: 2026-12-19 05:12 (台北，夜檢 12/18 五條全做完並 push；等 Tony 見 BLOCKERS，blockers-check 一致)
 
 ## 2026-12-10～11 復工與上架紀錄（原本擠在表頭，2026-12-11 夜檢 K5 移下來）
 
@@ -400,7 +400,7 @@ PATHS: 企劃和維護記錄網頁（shared.md §25，2026-10-19 起每案一頁
 　claude-shared/projects/LanExamMock/backend/{ecpay.js,kaohero.js,test/kgh-pay-test.js,test/kgh-export-test.js}、
 　js/data/exam/*.js、js/data/exams.js（build-index 產生，勿手改）、
 　~/exam-pdfs/{tqa,chu,gao,local,med4,nurse,pol,tour}/pdf（官方試題與答案原檔）
-UPDATED: 2026-12-08 10:48（台北）
+UPDATED: 2026-12-19 05:12 (台北，夜檢 12/18 五條全做完並 push；等 Tony 見 BLOCKERS，blockers-check 一致)
 
 ## 2026-09-22：首頁效能做穩定（Tony「做穩定」）
 
