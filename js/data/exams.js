@@ -5017,6 +5017,140 @@ window.APP_CATS = [
     ]
    },
    {
+    "id": "vtr",
+    "name": "退除役軍人轉任公務人員考試",
+    "icon": "📖",
+    "live": true,
+    "note": "考選部歷屆測驗題",
+    "stages": [
+     {
+      "no": 1,
+      "name": "三等",
+      "note": "退除役軍人轉任公務人員考試・三等",
+      "subjects": [
+       "vtra005",
+       "vtra006",
+       "vtra008",
+       "vtra009",
+       "vtra010",
+       "vtra011"
+      ],
+      "groups": [
+       {
+        "name": "財經與會計",
+        "tracks": [
+         {
+          "id": "vtr1-會計",
+          "name": "會計",
+          "subjects": [
+           "vtra005",
+           "vtra006",
+           "vtra008",
+           "vtra009",
+           "vtra010"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "教育文化與社福",
+        "tracks": [
+         {
+          "id": "vtr1-勞工行政",
+          "name": "勞工行政",
+          "subjects": [
+           "vtra011"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "no": 2,
+      "name": "四等",
+      "note": "退除役軍人轉任公務人員考試・四等",
+      "subjects": [
+       "vtrb003",
+       "vtrb004",
+       "vtrb005",
+       "vtrb006",
+       "vtrb007",
+       "vtrb008",
+       "vtrb009",
+       "vtrb010",
+       "vtrb011",
+       "vtrb012"
+      ],
+      "groups": [
+       {
+        "name": "一般行政與民政",
+        "tracks": [
+         {
+          "id": "vtr2-一般行政",
+          "name": "一般行政",
+          "subjects": [
+           "vtrb003",
+           "vtrb004",
+           "vtrb005",
+           "vtrb006"
+          ]
+         },
+         {
+          "id": "vtr2-人事行政",
+          "name": "人事行政",
+          "subjects": [
+           "vtrb003",
+           "vtrb006"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "財經與會計",
+        "tracks": [
+         {
+          "id": "vtr2-會計",
+          "name": "會計",
+          "subjects": [
+           "vtrb007",
+           "vtrb008",
+           "vtrb009",
+           "vtrb010",
+           "vtrb012"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "教育文化與社福",
+        "tracks": [
+         {
+          "id": "vtr2-勞工行政",
+          "name": "勞工行政",
+          "subjects": [
+           "vtrb006"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "環境安全與衛生",
+        "tracks": [
+         {
+          "id": "vtr2-衛生行政",
+          "name": "衛生行政",
+          "subjects": [
+           "vtrb011"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
     "id": "nsi",
     "name": "國家安全情報人員特考",
     "icon": "📖",
@@ -66982,6 +67116,146 @@ window.APP_EXAMS = [
   "mins": 75
  },
  {
+  "id": "vtr-114-1-vtra005",
+  "cat": "civil",
+  "exam": "vtr",
+  "stage": 1,
+  "roc": 114,
+  "nth": 1,
+  "subj": "vtra005",
+  "subjName": "中級會計學",
+  "label": "114 年　三等　中級會計學",
+  "n": 20,
+  "exp": 19,
+  "mins": 60
+ },
+ {
+  "id": "vtr-114-1-vtra006",
+  "cat": "civil",
+  "exam": "vtr",
+  "stage": 1,
+  "roc": 114,
+  "nth": 1,
+  "subj": "vtra006",
+  "subjName": "會計審計法規",
+  "label": "114 年　三等　會計審計法規",
+  "n": 25,
+  "exp": 25,
+  "mins": 75
+ },
+ {
+  "id": "vtr-114-1-vtra008",
+  "cat": "civil",
+  "exam": "vtr",
+  "stage": 1,
+  "roc": 114,
+  "nth": 1,
+  "subj": "vtra008",
+  "subjName": "政府會計",
+  "label": "114 年　三等　政府會計",
+  "n": 25,
+  "exp": 24,
+  "mins": 75
+ },
+ {
+  "id": "vtr-114-1-vtra009",
+  "cat": "civil",
+  "exam": "vtr",
+  "stage": 1,
+  "roc": 114,
+  "nth": 1,
+  "subj": "vtra009",
+  "subjName": "財政學",
+  "label": "114 年　三等　財政學",
+  "n": 25,
+  "exp": 25,
+  "mins": 75
+ },
+ {
+  "id": "vtr-114-1-vtrb003",
+  "cat": "civil",
+  "exam": "vtr",
+  "stage": 2,
+  "roc": 114,
+  "nth": 1,
+  "subj": "vtrb003",
+  "subjName": "行政學概要",
+  "label": "114 年　四等　行政學概要",
+  "n": 50,
+  "exp": 50,
+  "mins": 60
+ },
+ {
+  "id": "vtr-114-1-vtrb004",
+  "cat": "civil",
+  "exam": "vtr",
+  "stage": 2,
+  "roc": 114,
+  "nth": 1,
+  "subj": "vtrb004",
+  "subjName": "政治學概要",
+  "label": "114 年　四等　政治學概要",
+  "n": 25,
+  "exp": 24,
+  "mins": 75
+ },
+ {
+  "id": "vtr-114-1-vtrb006",
+  "cat": "civil",
+  "exam": "vtr",
+  "stage": 2,
+  "roc": 114,
+  "nth": 1,
+  "subj": "vtrb006",
+  "subjName": "行政法概要",
+  "label": "114 年　四等　行政法概要",
+  "n": 50,
+  "exp": 47,
+  "mins": 60
+ },
+ {
+  "id": "vtr-114-1-vtrb008",
+  "cat": "civil",
+  "exam": "vtr",
+  "stage": 2,
+  "roc": 114,
+  "nth": 1,
+  "subj": "vtrb008",
+  "subjName": "政府會計概要",
+  "label": "114 年　四等　政府會計概要",
+  "n": 20,
+  "exp": 20,
+  "mins": 60
+ },
+ {
+  "id": "vtr-114-1-vtrb009",
+  "cat": "civil",
+  "exam": "vtr",
+  "stage": 2,
+  "roc": 114,
+  "nth": 1,
+  "subj": "vtrb009",
+  "subjName": "會計學概要",
+  "label": "114 年　四等　會計學概要",
+  "n": 20,
+  "exp": 20,
+  "mins": 60
+ },
+ {
+  "id": "vtr-114-1-vtrb012",
+  "cat": "civil",
+  "exam": "vtr",
+  "stage": 2,
+  "roc": 114,
+  "nth": 1,
+  "subj": "vtrb012",
+  "subjName": "會計法規概要",
+  "label": "114 年　四等　會計法規概要",
+  "n": 20,
+  "exp": 20,
+  "mins": 60
+ },
+ {
   "id": "nsi-115-1-nsia002",
   "cat": "civil",
   "exam": "nsi",
@@ -67005,6 +67279,132 @@ window.APP_EXAMS = [
   "subj": "nsia003",
   "subjName": "綜合法政知識與英文",
   "label": "115 年　三等　綜合法政知識與英文",
+  "n": 50,
+  "exp": 49,
+  "mins": 60
+ },
+ {
+  "id": "nsi-114-1-nsia002",
+  "cat": "civil",
+  "exam": "nsi",
+  "stage": 1,
+  "roc": 114,
+  "nth": 1,
+  "subj": "nsia002",
+  "subjName": "外國文",
+  "label": "114 年　三等　外國文",
+  "n": 40,
+  "exp": 40,
+  "mins": 120
+ },
+ {
+  "id": "nsi-114-1-nsia003",
+  "cat": "civil",
+  "exam": "nsi",
+  "stage": 1,
+  "roc": 114,
+  "nth": 1,
+  "subj": "nsia003",
+  "subjName": "綜合法政知識與英文",
+  "label": "114 年　三等　綜合法政知識與英文",
+  "n": 50,
+  "exp": 49,
+  "mins": 60
+ },
+ {
+  "id": "nsi-114-1-nsib002",
+  "cat": "civil",
+  "exam": "nsi",
+  "stage": 2,
+  "roc": 114,
+  "nth": 1,
+  "subj": "nsib002",
+  "subjName": "公民與英文",
+  "label": "114 年　五等　公民與英文",
+  "n": 50,
+  "exp": 49,
+  "mins": 60
+ },
+ {
+  "id": "nsi-114-1-nsib003",
+  "cat": "civil",
+  "exam": "nsi",
+  "stage": 2,
+  "roc": 114,
+  "nth": 1,
+  "subj": "nsib003",
+  "subjName": "法學大意",
+  "label": "114 年　五等　法學大意",
+  "n": 50,
+  "exp": 49,
+  "mins": 60
+ },
+ {
+  "id": "nsi-114-1-nsib006",
+  "cat": "civil",
+  "exam": "nsi",
+  "stage": 2,
+  "roc": 114,
+  "nth": 1,
+  "subj": "nsib006",
+  "subjName": "行政學大意",
+  "label": "114 年　五等　行政學大意",
+  "n": 50,
+  "exp": 49,
+  "mins": 60
+ },
+ {
+  "id": "nsi-114-1-nsib007",
+  "cat": "civil",
+  "exam": "nsi",
+  "stage": 2,
+  "roc": 114,
+  "nth": 1,
+  "subj": "nsib007",
+  "subjName": "資料處理大意",
+  "label": "114 年　五等　資料處理大意",
+  "n": 40,
+  "exp": 34,
+  "mins": 60
+ },
+ {
+  "id": "nsi-114-1-nsib008",
+  "cat": "civil",
+  "exam": "nsi",
+  "stage": 2,
+  "roc": 114,
+  "nth": 1,
+  "subj": "nsib008",
+  "subjName": "計算機大意",
+  "label": "114 年　五等　計算機大意",
+  "n": 40,
+  "exp": 36,
+  "mins": 60
+ },
+ {
+  "id": "nsi-114-1-nsib009",
+  "cat": "civil",
+  "exam": "nsi",
+  "stage": 2,
+  "roc": 114,
+  "nth": 1,
+  "subj": "nsib009",
+  "subjName": "政治學大意",
+  "label": "114 年　五等　政治學大意",
+  "n": 50,
+  "exp": 47,
+  "mins": 60
+ },
+ {
+  "id": "nsi-114-1-nsib010",
+  "cat": "civil",
+  "exam": "nsi",
+  "stage": 2,
+  "roc": 114,
+  "nth": 1,
+  "subj": "nsib010",
+  "subjName": "社會學大意",
+  "label": "114 年　五等　社會學大意",
   "n": 50,
   "exp": 49,
   "mins": 60
@@ -80016,4 +80416,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "bc65b7d8be";
+window.APP_NOEXP_V = "fcc4ea9c74";
