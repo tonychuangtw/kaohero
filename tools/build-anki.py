@@ -133,6 +133,8 @@ def main():
     ap.add_argument('--all', action='store_true', help='連還沒寫詳解的題也收')
     ap.add_argument('--flat', action='store_true', help='不分年度／科目子牌組，全部放同一個牌組')
     ap.add_argument('--imgbase', default='https://kaohero.com', help='圖片題要連回哪個站台')
+    ap.add_argument('--home', default='https://kaohero.com/',
+                    help='公開牌組頁尾連回哪一頁（藥師牌組連 /exam/pharm/，考生不用進首頁再找）')
     ap.add_argument('--public', action='store_true',
                     help='公開分享牌組（AnkiWeb）：圖包進檔案、頁尾改成可分享的來源說明、依考期分子牌組、不收送分題')
     a = ap.parse_args()
@@ -150,7 +152,10 @@ def main():
     owner = f'本檔案授權給 {a.owner} 使用' if a.owner else '考英雄 kaohero.com'
     footer = f'{owner} · 詳解為本站自撰，禁止轉載散布'
     if a.public:
-        footer = '考英雄 kaohero.com · 試題出自考選部歷屆試題，詳解為本站撰寫，請勿販售'
+        show = re.sub(r'^https?://', '', a.home).rstrip('/')
+        footer = f'考英雄 <a href="{html.escape(a.home)}">{html.escape(show)}</a> · 試題出自考選部歷屆試題，詳解為本站撰寫，請勿販售'
+    else:
+        footer = esc(footer)
 
     decks, total = {}, 0
     for p in data['papers']:
@@ -179,7 +184,7 @@ def main():
                 exp += f"<div>※ 這份詳解以 {LAB[q['a']]} 為正解來說明；考選部公告選 {'、'.join(LAB[k] for k in q['alt'])} 也給分。</div>"
             deck.add_note(genanki.Note(
                 model=model,
-                fields=[front_q(q, a.imgbase), opts, ans, exp, esc(src), esc(footer)],
+                fields=[front_q(q, a.imgbase), opts, ans, exp, esc(src), footer],
                 # Anki 的標籤以空白分隔，標籤本身不能含任何空白（含全形空白）
                 tags=[t for t in [f"民國{m['roc']}年", re.sub(r'\s+', '', sub), m['id']] if t],
                 guid=genanki.guid_for(m['id'], q['n'], *(['shared'] if a.public else []))))

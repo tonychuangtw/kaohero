@@ -15,7 +15,9 @@
     } catch (e) {}
   }
   function route() {
-    var h = (location.hash || '').replace(/^#\/?/, '').split(/[/?]/)[0];
+    // paper／mock／exam 多記第二段（卷號、考試代碼），才數得出藥師等單一考試的站內作答（2026-12-18 夜檢）；其他頁只記頁型
+    var s = (location.hash || '').replace(/^#\/?/, '').split('?')[0].split('/');
+    var h = s[0] + (/^(paper|mock|exam)$/.test(s[0]) && s[1] ? '/' + s[1] : '');
     return location.pathname + (h ? '#/' + h : '');
   }
   var last = '', first = true;

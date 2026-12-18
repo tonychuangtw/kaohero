@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+"""PROGRESS.md 的 BLOCKERS 要跟 tony-plans 本線各頁的「待確認（等 Tony）」對得上（2026-12-18 夜檢）。
+起因：案子頁的待確認改寫或拆成兩件了，PROGRESS 還寫舊的（「按 10 次」、Anki 合成一件、漏了指標那件），
+04:00 重啟後的 session 照 PROGRESS 做就會跟 Tony 看到的不一樣。
+規則：每件待確認的代號（build.py 算的 #XXXX）都要出現在 BLOCKERS；BLOCKERS 裡的代號也都要還在等。
+用法：python3 tools/blockers-check.py   （純腳本 0 token；不一致離開碼 1，印出要補或要刪的條目）"""
+import json, os, re, subprocess, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PLANS = os.path.expanduser(os.environ.get('KH_PLANS', '~/TelegramClaude/plans'))
+if not os.path.exists(os.path.join(PLANS, 'build.py')):
+    print(f'（跳過：找不到 {PLANS}/build.py）'); sys.exit(0)
+out = subprocess.run([sys.executable, 'build.py', '--asks-json'], cwd=PLANS, capture_output=True, text=True, timeout=300)
+if out.returncode:
+    print('build.py --asks-json 失敗：' + out.stderr[-300:]); sys.exit(1)
+d = json.loads(out.stdout)
+asks = {a['code']: a for a in (d if isinstance(d, list) else d.get('asks', [])) if a['line'] == 'kaohero'}
+txt = open(os.path.join(ROOT, 'PROGRESS.md'), encoding='utf-8').read()
+m = re.search(r'^BLOCKERS:(.*)$', txt, re.M)
+if not m:
+    print('PROGRESS.md 沒有 BLOCKERS 行'); sys.exit(1)
+have = set(re.findall(r'#([A-Z2-7]{4,5})\b', m.group(1)))
+miss = [c for c in asks if c not in have]
+gone = sorted(have - set(asks))
+for c in miss:
+    a = asks[c]; print(f'❌ 待確認 #{c}（{a["src"]}）沒寫進 BLOCKERS：{a["text"][:60]}')
+for c in gone:
+    print(f'❌ BLOCKERS 的 #{c} 已不在任何頁的待確認（Tony 回了、改寫了或拆了）→ 刪掉或換成新代號')
+if miss or gone:
+    print('怎麼修：python3 ~/TelegramClaude/plans/build.py --asks-json 看本線每件的代號與內容，BLOCKERS 一件一個 #代號、寫法照案子頁'); sys.exit(1)
+print(f'✅ BLOCKERS 與 {len(asks)} 件待確認一致')
