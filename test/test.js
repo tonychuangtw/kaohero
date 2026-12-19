@@ -331,6 +331,14 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh']) {
   ok(!num.length, `PROGRESS 的 VALIDATION 寫死了數字（${num.join('、')}）→ 改成「數字一律照 node tools/exp-stats.js 的輸出」`);
 }
 
+// 付費權益變了要重畫的頁，不能漏掉模考結算頁（結算頁登入後補弱題單要解鎖；2026-12-19 夜檢 monetization）
+{
+  const src = fs.readFileSync(path.join(ROOT, 'js/app.js'), 'utf8');
+  const h = (src.match(/addEventListener\('kh-pay'[\s\S]{0,400}?\n  \}\);/) || [''])[0];
+  ok(/quiz\.done/.test(h) && /'paper'/.test(h) && /wrong: 1/.test(h),
+    'app.js 的 kh-pay 監聽漏了頁：至少要有 plans／account／wrong／export 與交卷後的 quiz／paper（結算頁的補弱題單也看權益）');
+}
+
 // 修法待複核要連「只有勘誤、沒有詳解」的題一起算（公投法、娛樂稅法那種；2026-12-19 夜檢 data-quality）
 {
   const src = fs.readFileSync(path.join(ROOT, 'tools/build-index.js'), 'utf8');

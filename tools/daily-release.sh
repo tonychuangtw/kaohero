@@ -162,6 +162,16 @@ release() {
 }
 
 # ---- 1) 放接下來的組 ----
+# 07:00 常跟線本體（夜檢收尾）的提交撞在一起：工作目錄有未提交的檔就直接失敗太兇，
+# 先在拿鎖之前等最多 20 分鐘（不能拿著 exp-commit 鎖等，線要用那把鎖才提交得了）。2026-12-20 夜檢
+DIRTY_PATHS="js/data exam mock answer tools/answers essay css js/*.js index.html llms.txt sitemap.xml tools/release-queue.json"
+for _w in 1 2 3 4; do
+  [ -n "$(git status --porcelain -- $DIRTY_PATHS 2>/dev/null | head -1)" ] || break
+  log "工作目錄有未提交的檔，等 5 分鐘再看（第 $_w 次）"
+  [ $DRY = 1 ] && break
+  sleep 300
+done
+
 RC=0
 exec 8> "$CACHE/kaohero-exp-commit.lock"
 if ! flock -w "${RELEASE_LOCKWAIT:-900}" 8; then
@@ -170,7 +180,7 @@ else
   exec 9> "$CACHE/kaohero-release.lock"
   flock -n 9 || { log "上一輪還在跑，略過"; exit 0; }
   # 拿到鎖後先看題庫與靜態頁有沒有沒提交的改動：有就停下報警，不把別人做到一半的東西一起上架（2026-12-10 夜檢）
-  DIRTY=$(git status --porcelain -- js/data exam mock answer tools/answers essay css js/*.js index.html llms.txt sitemap.xml tools/release-queue.json 2>/dev/null | head -5)
+  DIRTY=$(git status --porcelain -- $DIRTY_PATHS 2>/dev/null | head -5)
   if [ -n "$DIRTY" ]; then
     say "🔴 每日小更新：題庫或網頁有沒提交的檔，今天沒放。先提交或退回再手動跑 tools/daily-release.sh：
 $DIRTY"; RC=1
