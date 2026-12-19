@@ -324,6 +324,19 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh']) {
   ok(!r.bad.length, '收錄範圍：' + r.bad.join('；'));
 }
 
+// PROGRESS 的 VALIDATION 不准寫死題數／卷數（會跟 exp-stats、案子頁變成三套數字；2026-12-19 夜檢 data-quality）
+{
+  const v = (fs.readFileSync(path.join(ROOT, 'PROGRESS.md'), 'utf8').split('\n').find(l => l.startsWith('VALIDATION:')) || '');
+  const num = (v.match(/[\d,]{4,}\s*(?:卷|題)/g) || []);
+  ok(!num.length, `PROGRESS 的 VALIDATION 寫死了數字（${num.join('、')}）→ 改成「數字一律照 node tools/exp-stats.js 的輸出」`);
+}
+
+// 修法待複核要連「只有勘誤、沒有詳解」的題一起算（公投法、娛樂稅法那種；2026-12-19 夜檢 data-quality）
+{
+  const src = fs.readFileSync(path.join(ROOT, 'tools/build-index.js'), 'utf8');
+  ok(/!q\.exp\s*&&\s*!q\.note/.test(src), 'build-index.js 的修法待複核又只看 q.exp 了：只有勘誤的題會漏掉，條件要寫成 (!q.exp && !q.note)');
+}
+
 let voidN = 0, altN = 0;
 EXAMS.forEach(e => { const p = window.APP_EXAM_PAPERS[e.id]; if (p) p.qs.forEach(q => { if (q.void) voidN++; if (q.alt) altN++; }); });
 console.log(`  分類 ${CATS.length}、卷數 ${EXAMS.length}、題數 ${EXAMS.reduce((a, b) => a + b.n, 0)}、` +
