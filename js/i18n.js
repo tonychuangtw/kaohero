@@ -54,7 +54,7 @@
     '真的全部免費': 'Genuinely free',
     '錯的才值得再做': 'Redo only what you missed',
     '已完成 ': 'Done: ',
-    '無廣告・無付費牆': 'No ads · No paywall',
+    '無廣告・題目與詳解永久免費': 'No ads · Questions & explanations free forever',
     '整卷測驗＋無限刷題': 'Full papers + endless drills',
     '詳解實例': 'A REAL EXAMPLE',
     '同樣一題，兩種待遇': 'Same question, two treatments',

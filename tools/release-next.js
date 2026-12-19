@@ -187,7 +187,9 @@ const g = Q.queue[0];
 if (!g) { console.log(JSON.stringify({ queued: 0 })); process.exit(0); }
 
 const left = remaining(g);
-const out = { name: g.name, pids: g.pids, ready: left === 0, left, queued: Q.queue.length };
+// 內文真的提到修法改動處、還沒核的題（hit）大於 0 就不放，順延到核完（2026-12-19 夜檢）；只引到條號沒碰改動處的不擋
+const lawHold = left === 0 ? lawHits(g.pids).filter(x => x.hit).length : 0;
+const out = { name: g.name, pids: g.pids, ready: left === 0 && lawHold === 0, left, law: lawHold, queued: Q.queue.length };
 if (args.includes('--pop') && (out.ready || args.includes('--force'))) {
   Q.queue.shift();
   Q.done.push({ name: g.name, n: g.pids.length,

@@ -53,14 +53,15 @@ fi
 
 # 2) 只放網站要用的檔（工具、文件、測試、題圖都不上 Pages）
 mkdir -p "$STAGE"
-rsync -a --delete --exclude-from="$filters/pages" \
+# --delete-excluded：暫存區曾留下 1,654 份待上架題本，線上抓得到、檔數也算重（2026-12-19 夜檢）
+rsync -a --delete --delete-excluded --exclude-from="$filters/pages" \
   --exclude .git --exclude tools --exclude docs --exclude test --exclude 'img/q' \
   --exclude '*.md' --exclude CNAME --exclude node_modules --exclude .wrangler --exclude .gitignore \
   ./ "$STAGE/"
 files=$(find "$STAGE" -type f | wc -l)
 if [ "$files" -ge 19500 ]; then log "🔴 檔案數 $files 逼近 Pages 2 萬上限，停止部署"; exit 1; fi
-# 18,000 檔就先通知（2026-12-11 夜檢 K5：到 19,500 才喊已經來不及搬東西去 R2）
-if [ "$files" -ge 18000 ] && [ ! -f "$HOME/.cache/kaohero-files-warned" ]; then
+# 17,000 檔就先通知（2026-12-11 夜檢 K5 定 18,000；12-19 夜檢降到 17,000，留時間搬題庫 .js 去 R2）
+if [ "$files" -ge 17000 ] && [ ! -f "$HOME/.cache/kaohero-files-warned" ]; then
   log "⚠ 檔案數 $files，離 Pages 2 萬上限不遠，該把題庫 .js 之類的搬去 R2"
   touch "$HOME/.cache/kaohero-files-warned"
   "$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-send.sh" kaohero <<< "⚠ 部署檔數 $files（上限 2 萬，19,500 就停止部署）。該把題庫 .js 搬到 R2 了。" >/dev/null 2>&1

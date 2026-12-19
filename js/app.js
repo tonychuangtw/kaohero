@@ -219,7 +219,9 @@
   if (window.KHPay) window.KHPay.use({ T: T, btn: btn });
   // 付費權益到了或變了（pay.js 派的）：只重畫會用到權益的頁
   window.addEventListener('kh-pay', function () {
-    if ({ plans: 1, account: 1, wrong: 1, export: 1 }[pageName()]) render();
+    // 模考結算頁（#/quiz、整卷的 #/paper 交卷後）的補弱題單也看權益：結算頁登入後要解鎖（2026-12-19 夜檢）
+    var pg = pageName();
+    if ({ plans: 1, account: 1, wrong: 1, export: 1 }[pg] || (quiz && quiz.done && (pg === 'quiz' || pg === 'paper'))) render();
   });
 
   /* 登入狀態晚一步才知道（2026-09-11 Tony 回報「有登入但還是叫我登入」）：
@@ -349,7 +351,7 @@
     s0.appendChild(el('p', 'lead', T('市面上的考古題網站多半只給一個字母。答錯了還是不知道錯在哪，下次照樣錯——尤其是醫學這種「一條神經、一個症候群」差一點就全錯的科目。')));
     var eg = el('div', 'edge m-stagger');
     [['✍️', T('詳解是自己寫的'), T('不是抄來的懶人包。每題四個選項逐一說明，醫學題引教科書章節、法律題引法條與釋字，錯的選項也講清楚錯在哪一個字。'), T('已完成 ') + expQ.toLocaleString() + unitQ()],
-     ['🆓', T('真的全部免費'), T('不擋題、不限次數、不用註冊，沒有「解鎖完整詳解」的按鈕。進度存在你自己的瀏覽器裡。'), T('無廣告・無付費牆')],
+     ['🆓', T('真的全部免費'), T('不擋題、不限次數、不用註冊，沒有「解鎖完整詳解」的按鈕。進度存在你自己的瀏覽器裡。'), T('無廣告・題目與詳解永久免費')],
      ['🎯', T('錯的才值得再做'), T('錯題自動進錯題本，答對就移除；弱點統計依科目與年份排序，讓你把時間花在最弱的那一塊。'), T('整卷測驗＋無限刷題')]
     ].forEach(function (x) {
       var d = el('div', 'e m-reveal');

@@ -80,6 +80,10 @@ release() {
   name=$(js 'x.name' "$st")
   if [ "$(js 'x.ready' "$st")" != true ]; then
     left=$(js 'x.left' "$st")
+    if [ "$left" = 0 ]; then   # 詳解寫完但有修法命中題沒核（release-next 的 law，2026-12-19 夜檢）
+      say "⏸ 每日小更新：今天沒放。下一組「$name」有 $(js 'x.law' "$st") 題引的法條修過、內文提到改動處，還沒核對；本線核完（law-review.py --ok）隔天早上 7 點自動上架。名單：node tools/release-next.js --law --json $(js 'x.pids.join(" ")' "$st")"
+      return 0
+    fi
     say "⏸ 每日小更新：今天沒放。下一組「$name」還有 $left 題詳解沒寫完，寫完的隔天早上 7 點自動上架。"
     return 0
   fi
@@ -140,6 +144,10 @@ release() {
     say "🔴 每日小更新：「$NAME」已存檔，但網站上有 $(echo $bad | wc -w)／$n 卷打不開：$(echo $bad | cut -c1-200)。部署每 10 分鐘會自動重試，紀錄在 ~/.claude/cf-deploy.log。$note"
   else
     paths=$(for p in $PIDS; do echo -n " /exam/$p/"; done)
+    # 只送可索引的頁（2026-12-19 夜檢）：H1 之後只有 index-keep.js EXAMS 那幾種考試的卷頁給 Google，其餘新卷送了也只是 noindex
+    paths=$(node -e "global.window={};require('./js/data/exams.js');const K=require('./tools/index-keep.js').EXAMS;
+      const E=new Map(window.APP_EXAMS.map(e=>[e.id,e.exam]));
+      console.log(process.argv.slice(1).filter(p=>!K.length||K.includes(E.get(p))).map(p=>'/exam/'+p+'/').join(' '))" $PIDS)
     node tools/indexnow-ping.mjs / /exam/ /mock/ $paths >> "$LOG" 2>&1 || log "IndexNow 失敗"
     # 上架前預警（--upcoming-notes）：有內容才放進日報，出錯寫進 $LOG，不再 2>/dev/null 吞掉（12/12 夜檢）
     up=$(node tools/release-next.js --upcoming-notes 2>> "$LOG") || { log "release-next --upcoming-notes 失敗（rc=$?），日報少了上架前預警那行"; up=""; }

@@ -14,15 +14,16 @@
       fetch(A, { method: 'POST', body: b, keepalive: true, headers: { 'content-type': 'text/plain' } });
     } catch (e) {}
   }
-  function route() {
+  function route(h0) {
     // paper／mock／exam 多記第二段（卷號、考試代碼），才數得出藥師等單一考試的站內作答（2026-12-18 夜檢）；其他頁只記頁型
-    var s = (location.hash || '').replace(/^#\/?/, '').split('?')[0].split('/');
+    // 第一次送出改用開頁時的網址（index.html 開頭存的 KH_H0）：#/mock/pharm/… 在 hit.js 載入前已被 app.js 換成 #/mock（2026-12-19 夜檢）
+    var s = (h0 != null ? h0 : (location.hash || '')).replace(/^#\/?/, '').split('?')[0].split('/');
     var h = s[0] + (/^(paper|mock|exam)$/.test(s[0]) && s[1] ? '/' + s[1] : '');
     return location.pathname + (h ? '#/' + h : '');
   }
   var last = '', first = true;
   function pv() {
-    var p = route();
+    var p = route(first ? window.KH_H0 : null);
     if (p === last) return;
     last = p;
     send(first ? { p: p, r: document.referrer } : { p: p });

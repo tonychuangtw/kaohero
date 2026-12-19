@@ -2,7 +2,7 @@
 /* asset-hash.js — index.html 與 js/app.js 裡 js／css 的 ?v= 一律用檔案內容雜湊，改了檔不用手動換號（2026-12-15 夜檢）。
    用法：node tools/asset-hash.js --write   改完 js／css 跑一次；--check（預設）有過期就離開碼 1，test/test.js 會跑。
    不動的：js/inapp-escape.js（共用正本規定用日期版號）、資料檔 js/data/（exams.js 由 build-index.js 寫同一種雜湊）。
-   靜態頁的 paper.css、hit.js 由 static-shell.js 用 ver() 直接算，這兩個檔改了要全量重產靜態頁。 */
+   靜態頁的 paper.css 由 static-shell.js 用 ver() 直接算，改了要全量重產靜態頁；hit.js 靜態頁不帶版本號（2026-12-19）。 */
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..');

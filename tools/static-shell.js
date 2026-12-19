@@ -1,10 +1,10 @@
 /* static-shell.js — 靜態頁（exam/、mock/、essay/）共用的頁首（2026-11-05 Tony：「這UI為什麼沒和全站一致」）。
    樣式在 css/paper.css，配色、字型、頁首照 css/v2.css 抄（預設金榜深色，使用者在站內選的主題與字級也照用）；
-   靜態頁不載 app.js，所以手機不做漢堡選單，導覽改成可橫捲的一列。CSS 版本號＝內容雜湊，自動算；改了 paper.css 或 hit.js 要全量重產三種頁。 */
+   靜態頁不載 app.js，所以手機不做漢堡選單，導覽改成可橫捲的一列。CSS 版本號＝內容雜湊，自動算；改了 paper.css 要全量重產三種頁（hit.js 不帶版本號，改了不用重產）。 */
 const { ver } = require('./asset-hash.js');
 const CSS = '/css/paper.css?v=' + ver('css/paper.css');
 /* 匿名流量計數（推廣企劃 D1），放在每個靜態頁 </body> 前 */
-const HIT = '<script src="/js/hit.js?v=' + ver('js/hit.js') + '" defer></script>';
+const HIT = '<script src="/js/hit.js" defer></script>';  // 不帶 ?v=，靠 _headers 的 5 分鐘快取更新（2026-12-19 夜檢）
 
 const NAV = [['/', '首頁'], ['/exam/', '考試題庫'], ['/mock/', '模擬考'], ['/essay/', '申論題庫'],
              ['/#/wrong', '錯題本'], ['/#/guide', '準備方式'], ['/#/support', '客服中心']];

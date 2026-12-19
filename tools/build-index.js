@@ -73,7 +73,7 @@ sk.lawrev = {};
       const [pid, n] = k.split('#');
       if (!live.has(pid) || LP.checked(C, k, x)) continue;
       const q = papers[pid].qs.find(y => y.n === +n);
-      if (!q || !q.exp) continue;
+      if (!q || (!q.exp && !q.note)) continue;   // 只有勘誤的題也算（2026-12-19 夜檢：公投法、娛樂稅法的勘誤題原本漏掉）
       const t = sk.lawrev[pid] = sk.lawrev[pid] || {};
       t[n] = t[n] ? t[n] + '、' + x.law + ' ' + x.art : x.law + ' ' + x.art;
     }

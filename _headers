@@ -1,0 +1,4 @@
+# Cloudflare Pages 回應標頭（2026-12-19 夜檢）
+# 靜態頁載 /js/hit.js 不帶版本號（改統計不用重產六千多頁），快取改 5 分鐘讓更新很快生效
+/js/hit.js
+  Cache-Control: public, max-age=300
