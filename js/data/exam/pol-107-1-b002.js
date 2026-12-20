@@ -555,8 +555,8 @@ window.APP_EXAM_PAPERS['pol-107-1-b002'] = {
    ],
    "a": 1,
    "psg": "Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything produced in the U.S. in a year. Consumer spending is （36） into durables (large goods, such as big appliances, not purchased very often), nondurables (food, clothing and things that wear out regularly) and services (banking, day care, medical). When the government （37） its monthly consumer confidence index, it is showing the mood of consumers. When confidence （38） , people cut back on spending. Typically, most of that cutback is from durables. After all, those items tend to be more expensive, and their purchase can be postponed. Some services will be cut back－full-service restaurants （39） to fast food, for example－but people still need most of their nondurables and services, such as food and day care.\nDemand for the products or services you sell is determined by several factors that apply to all consumers. Demand is based partly on the price of substitute and （40） products. If the store across the street or the online vendor charges lower prices for the same product, you must compensate in some way, perhaps with better service.",
-   "note": "⚠ 官方公布答案是 (B)。消費者信心下滑可以說 confidence falls，也可以說 confidence slips，選項 D 同樣是自然的搭配，不只一個選項成立。\n表示下降的動詞可以一起記：fall、drop、decline、slip。",
-   "ref": []
+   "ref": [],
+   "exp": "✅ (B) 「falls」是下降。本句是「信心下降時，人們就減少消費」，與後文「多數縮減來自耐久財」相呼應，confidence falls 是描述指數下滑最常見、最中性的說法。\n❌ (A) 「slaps」是「拍打、甩巴掌」，主詞是信心時語意不通。\n❌ (C) 「fails」是「失敗、失靈」，通常不用來描述信心指數高低的變化。\n❌ (D) 「slips」可表示「小幅下滑」，用在信心上並非完全不通，但語氣是輕微滑落；本文要描述的是一般性的信心下降與相應的減少消費，falls 最貼切。\n📚 出處：英文字彙與搭配詞－描述數值、指數下降的動詞（fall／slip／drop）"
   },
   {
    "n": 39,
