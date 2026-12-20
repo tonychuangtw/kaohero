@@ -13240,7 +13240,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "114 年第二次　牙醫學（四）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -13646,7 +13646,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（三）",
   "label": "111 年第一次　牙醫學（三）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -14248,7 +14248,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "108 年第二次　牙醫學（四）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -14458,7 +14458,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（一）",
   "label": "106 年第一次　牙醫學（一）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -14962,7 +14962,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（一）",
   "label": "103 年第一次　牙醫學（一）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -15046,7 +15046,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（一）",
   "label": "103 年第二次　牙醫學（一）",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -15158,7 +15158,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（三）",
   "label": "102 年第一次　牙醫學（三）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -31972,7 +31972,7 @@ window.APP_EXAMS = [
   "subjName": "聽覺輔具原理與實務學",
   "label": "115 年　聽覺輔具原理與實務學",
   "n": 50,
-  "exp": 46,
+  "exp": 47,
   "mins": 60
  },
  {
@@ -32014,7 +32014,7 @@ window.APP_EXAMS = [
   "subjName": "牙體技術學（一）",
   "label": "115 年　牙體技術學（一）",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -32028,7 +32028,7 @@ window.APP_EXAMS = [
   "subjName": "牙體技術學（二）",
   "label": "115 年　牙體技術學（二）",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -68848,7 +68848,7 @@ window.APP_EXAMS = [
   "subjName": "輪機當值大意",
   "label": "115 年　五等　輪機當值大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -80020,7 +80020,7 @@ window.APP_EXAMS = [
   "subjName": "記帳相關法規概要",
   "label": "110 年　記帳士　記帳相關法規概要",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -80878,4 +80878,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "d37e619115";
+window.APP_NOEXP_V = "8813f165af";
