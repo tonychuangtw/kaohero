@@ -943,7 +943,8 @@ window.APP_EXAM_PAPERS['vet-115-2-vet5'] = {
     "主要引起膽囊炎",
     "可採用口服 oxytetracycline 治療"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Spironucleus（舊稱 Hexamita）屬雙滑蟲類（diplomonad），蟲體左右對稱，具有 8 根鞭毛（6 根前鞭毛、2 根後鞭毛）。\n❌ (A) 病原主要寄生在腸道前段（含幽門垂附近），診斷以剖檢後取腸道內容物做濕抹片鏡檢為主。\n❌ (C) 主要引起腸炎，嚴重時可全身性感染（如頭部洞穴病），不是以膽囊炎為主。\n❌ (D) 鞭毛蟲屬原蟲，治療用 metronidazole 等抗原蟲藥；oxytetracycline 是抗細菌藥，無效。\n📚 出處：魚病學「寄生蟲性疾病—鞭毛蟲症（Spironucleosis／Hexamitiasis）」"
   },
   {
    "n": 67,

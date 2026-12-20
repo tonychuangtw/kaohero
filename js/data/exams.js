@@ -16880,7 +16880,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（四）",
   "label": "106 年第一次　中醫臨床醫學（四）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 90
  },
  {
@@ -17622,7 +17622,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（三）",
   "label": "102 年第二次　中醫臨床醫學（三）",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 90
  },
  {
@@ -31650,7 +31650,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫實驗診斷學",
   "label": "115 年　獸醫實驗診斷學",
   "n": 80,
-  "exp": 76,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -31678,7 +31678,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫傳染病學",
   "label": "115 年　獸醫傳染病學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -31692,7 +31692,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫公共衛生學",
   "label": "115 年　獸醫公共衛生學",
   "n": 80,
-  "exp": 75,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -67322,7 +67322,7 @@ window.APP_EXAMS = [
   "subjName": "政府會計",
   "label": "114 年　三等　政府會計",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -74868,7 +74868,7 @@ window.APP_EXAMS = [
   "subjName": "領隊實務（一）",
   "label": "106 年　領隊人員　領隊實務（一）",
   "n": 80,
-  "exp": 76,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -76716,7 +76716,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作直接服務",
   "label": "114 年第二次　社會工作直接服務",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -76870,7 +76870,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作管理",
   "label": "113 年第二次　社會工作管理",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -77794,7 +77794,7 @@ window.APP_EXAMS = [
   "subjName": "社會政策與社會立法",
   "label": "107 年第一次　社會政策與社會立法",
   "n": 40,
-  "exp": 37,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -80878,4 +80878,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "906f85626e";
+window.APP_NOEXP_V = "f9601e7316";
