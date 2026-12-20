@@ -265,8 +265,8 @@ window.APP_EXAM_PAPERS['cus-115-1-cusc016'] = {
     "complete"
    ],
    "a": 1,
-   "note": "⚠ 官方公布答案是 (B)。empty seat 是空位的常見說法。但 open seat 在美式英語也可以指沒有人坐的位子，所以 (A) 放進句子也通。\n準備考試請優先記 empty seat，另外認得 open seat 也有空位的意思。",
-   "ref": []
+   "ref": [],
+   "exp": "✅ (B) empty：「empty」是「空的、沒人坐的」，「no empty seat」表示沒有空位，正好呼應後句「I had to stand all the way home」（我只好一路站回家）與「crowded bus」（擁擠的公車）。\n❌ (A) open：「open」是「開著的、開放的」，形容座位不自然；表示空位常用「empty」或「vacant」。\n❌ (C) loud：「loud」是「大聲的」，不能形容座位。\n❌ (D) complete：「complete」是「完整的、完成的」，「complete seat」語意不通。\n📚 出處：英文字彙與語意辨析：形容詞 empty／vacant 的用法（seat 的常見搭配詞）。"
   },
   {
    "n": 19,

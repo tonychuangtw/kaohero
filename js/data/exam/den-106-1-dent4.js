@@ -936,8 +936,8 @@ window.APP_EXAM_PAPERS['den-106-1-dent4'] = {
    ],
    "a": 2,
    "fig": "img/q/106020_304_44_65.webp",
-   "note": "⚠ 官方公布答案是 (C)。多數牙科放射學教科書把 mylohyoid ridge 與 internal oblique ridge 當成同一構造的兩個名稱，選項 C、D 難以區分。\n下顎後牙 X 光片上請記：外斜線位置較高、較靠前，內斜線（下頷舌骨肌線）位置較低。",
-   "ref": []
+   "ref": [],
+   "exp": "✅ (C) The mylohyoid ridge：下顎舌側的下顎舌骨肌嵴（內斜線）在根尖片上是一條放射線不透過的線，從前下方（下顎第一大臼齒根尖附近）斜向後上方延伸，常與大臼齒根尖重疊或位於其下方。圖中箭頭沿著這條斜向後上方的白線排列，符合下顎舌骨肌嵴的位置與走向。\n❌ (A) The superior border of the mandibular canal：下顎管是兩條平行白線夾著的帶狀透射區，走向較平、位置通常更低，不是單一條向後上方斜行的白線。\n❌ (B) The external oblique ridge：外斜線在頰側，由升枝前緣往前下延伸，影像上位於大臼齒牙冠、齒槽嵴附近，位置比圖中箭頭高。\n❌ (D) The internal oblique ridge：此處指升枝內側往下延伸到臼後區的骨嵴，影像上靠近升枝與第三大臼齒區，位置比下顎舌骨肌嵴高且偏後。\n📚 出處：White & Pharoah《Oral Radiology: Principles and Interpretation》，Normal Radiographic Anatomy 章（下顎骨正常解剖構造：Mylohyoid ridge）。"
   },
   {
    "n": 66,

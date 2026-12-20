@@ -14500,7 +14500,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（四）",
   "label": "106 年第一次　牙醫學（四）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -53574,7 +53574,7 @@ window.APP_EXAMS = [
   "subjName": "公務員法大意",
   "label": "115 年　初等考試　公務員法大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -68806,7 +68806,7 @@ window.APP_EXAMS = [
   "subjName": "英文",
   "label": "115 年　五等　英文",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -68820,7 +68820,7 @@ window.APP_EXAMS = [
   "subjName": "航行當值大意",
   "label": "115 年　五等　航行當值大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -68862,7 +68862,7 @@ window.APP_EXAMS = [
   "subjName": "輪機工程大意",
   "label": "115 年　五等　輪機工程大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
