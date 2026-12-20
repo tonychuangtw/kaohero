@@ -31762,7 +31762,7 @@ window.APP_EXAMS = [
   "subjName": "助產學（二）",
   "label": "115 年　助產學（二）",
   "n": 80,
-  "exp": 70,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -80878,4 +80878,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "1de68cb978";
+window.APP_NOEXP_V = "906f85626e";
