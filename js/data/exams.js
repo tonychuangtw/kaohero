@@ -31608,7 +31608,7 @@ window.APP_EXAMS = [
   "subjName": "呼吸疾病學",
   "label": "115 年　呼吸疾病學",
   "n": 80,
-  "exp": 73,
+  "exp": 79,
   "mins": 60
  },
  {
