@@ -22648,7 +22648,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血液學與血庫學",
   "label": "113 年第一次　臨床血液學與血庫學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -28864,7 +28864,7 @@ window.APP_EXAMS = [
   "subjName": "營養學",
   "label": "115 年第一次　營養學",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -29200,7 +29200,7 @@ window.APP_EXAMS = [
   "subjName": "營養學",
   "label": "113 年第一次　營養學",
   "n": 50,
-  "exp": 47,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -30740,7 +30740,7 @@ window.APP_EXAMS = [
   "subjName": "團體膳食設計與管理",
   "label": "104 年第一次　團體膳食設計與管理",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -37516,7 +37516,7 @@ window.APP_EXAMS = [
   "subjName": "有機化學概要",
   "label": "109 年　普通考試　有機化學概要",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -80878,4 +80878,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "6975ed0f1e";
+window.APP_NOEXP_V = "d37e619115";
