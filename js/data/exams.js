@@ -20142,7 +20142,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "115 年第三次　基礎醫學",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -20156,7 +20156,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "115 年第三次　基本護理學與護理行政",
   "n": 50,
-  "exp": 47,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -20170,7 +20170,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "115 年第三次　內外科護理學",
   "n": 50,
-  "exp": 46,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -20184,7 +20184,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "115 年第三次　產兒科護理學",
   "n": 50,
-  "exp": 47,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -20198,7 +20198,7 @@ window.APP_EXAMS = [
   "subjName": "精神科與社區衛生護理學",
   "label": "115 年第三次　精神科與社區衛生護理學",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -30026,7 +30026,7 @@ window.APP_EXAMS = [
   "subjName": "生理學與生物化學",
   "label": "108 年第一次　生理學與生物化學",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -30488,7 +30488,7 @@ window.APP_EXAMS = [
   "subjName": "團體膳食設計與管理",
   "label": "106 年第二次　團體膳食設計與管理",
   "n": 40,
-  "exp": 36,
+  "exp": 37,
   "mins": 120
  },
  {
@@ -30698,7 +30698,7 @@ window.APP_EXAMS = [
   "subjName": "生理學與生物化學",
   "label": "104 年第一次　生理學與生物化學",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -67448,7 +67448,7 @@ window.APP_EXAMS = [
   "subjName": "綜合法政知識與英文",
   "label": "115 年　三等　綜合法政知識與英文",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -67518,7 +67518,7 @@ window.APP_EXAMS = [
   "subjName": "行政學大意",
   "label": "114 年　五等　行政學大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -67546,7 +67546,7 @@ window.APP_EXAMS = [
   "subjName": "計算機大意",
   "label": "114 年　五等　計算機大意",
   "n": 40,
-  "exp": 36,
+  "exp": 38,
   "mins": 60
  },
  {
@@ -67560,7 +67560,7 @@ window.APP_EXAMS = [
   "subjName": "政治學大意",
   "label": "114 年　五等　政治學大意",
   "n": 50,
-  "exp": 47,
+  "exp": 48,
   "mins": 60
  },
  {
