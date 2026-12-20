@@ -23,7 +23,8 @@
     (function (c, l, a, r, i, t, y) {
       c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
       t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
-      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      /* 接在 head 尾端，不用官方的 insertBefore(第一個 script)：那會排到 inapp-escape.js 前面，每日巡檢擋（12/21） */
+      (l.head || l.documentElement).appendChild(t);
     })(window, document, 'clarity', 'script', ID);
   }
 
