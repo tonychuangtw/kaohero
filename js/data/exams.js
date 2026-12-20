@@ -31930,7 +31930,7 @@ window.APP_EXAMS = [
   "subjName": "基礎聽力科學",
   "label": "115 年　基礎聽力科學",
   "n": 50,
-  "exp": 46,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -31944,7 +31944,7 @@ window.APP_EXAMS = [
   "subjName": "行為聽力學",
   "label": "115 年　行為聽力學",
   "n": 50,
-  "exp": 45,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -31958,7 +31958,7 @@ window.APP_EXAMS = [
   "subjName": "電生理聽力學",
   "label": "115 年　電生理聽力學",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -80132,7 +80132,7 @@ window.APP_EXAMS = [
   "subjName": "稅務相關法規概要",
   "label": "108 年　記帳士　稅務相關法規概要",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
