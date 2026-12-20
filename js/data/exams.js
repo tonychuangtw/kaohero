@@ -19344,7 +19344,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（二）",
   "label": "105 年第一次　藥學（二）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -28010,7 +28010,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "106 年第一次　解剖學與生理學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -29074,7 +29074,7 @@ window.APP_EXAMS = [
   "subjName": "公共衛生營養學",
   "label": "114 年第一次　公共衛生營養學",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -29886,7 +29886,7 @@ window.APP_EXAMS = [
   "subjName": "膳食療養學",
   "label": "109 年第一次　膳食療養學",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -31776,7 +31776,7 @@ window.APP_EXAMS = [
   "subjName": "眼球解剖生理學與倫理法規",
   "label": "115 年　眼球解剖生理學與倫理法規",
   "n": 50,
-  "exp": 45,
+  "exp": 47,
   "mins": 60
  },
  {
@@ -31804,7 +31804,7 @@ window.APP_EXAMS = [
   "subjName": "視光學",
   "label": "115 年　視光學",
   "n": 50,
-  "exp": 46,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -31818,7 +31818,7 @@ window.APP_EXAMS = [
   "subjName": "隱形眼鏡學與配鏡學",
   "label": "115 年　隱形眼鏡學與配鏡學",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -31832,7 +31832,7 @@ window.APP_EXAMS = [
   "subjName": "低視力學",
   "label": "115 年　低視力學",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
