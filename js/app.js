@@ -2326,6 +2326,12 @@
       + T('若標準答案有公布更正，本站以更正後的答案為準。站上的詳解與所有文案皆為本站自行撰寫。')));
     c.appendChild(el('h3', 'ph', T('資料存在哪裡')));
     c.appendChild(el('p', null, T('作答紀錄、錯題本與統計都存在你這台裝置的瀏覽器裡，不會上傳；換裝置或清除瀏覽器資料就會不見。')));
+    var cl = el('p', 'muted', T('本站使用 Microsoft Clarity 記錄匿名的點擊、捲動等操作行為以改善網站，詳見 '));
+    var cla = el('a', null, T('Microsoft 隱私權聲明'));
+    cla.href = 'https://privacy.microsoft.com/privacystatement'; cla.target = '_blank'; cla.rel = 'noopener';
+    cl.appendChild(cla);
+    cl.appendChild(document.createTextNode(T('。登入信箱、付款與後台頁面不在記錄範圍，輸入欄位的文字一律遮蔽。')));
+    c.appendChild(cl);
     c.appendChild(el('h3', 'ph', T('版本紀錄')));
     (window.APP_VERSIONS || []).forEach(function (v) {
       c.appendChild(el('h3', 'ph', v.v + T('　') + v.date));
@@ -2363,6 +2369,10 @@
     // 首頁整頁走 A 案的深色金字配色（css 裡以 body[data-page="home"] 換掉一整組色票），
     // 其餘頁面維持原本的淺色／深色主題。
     document.body.setAttribute('data-page', top || 'home');
+    /* Clarity（js/clarity.js）：使用者自己寫的內容不錄文字——申論限時作答與錯題匯出的頁面
+       整個 #main 加 data-clarity-mask，熱點與捲動照錄、文字在後台看到的是遮罩 */
+    if (top === 'write' || top === 'export') main.setAttribute('data-clarity-mask', 'true');
+    else main.removeAttribute('data-clarity-mask');
     // 結束後顯示成績；但如果網址指向的是另一份卷子，就要開新的那一份，不能停在舊成績
     if (window.KHEssayWrite) window.KHEssayWrite.stop();   // 申論限時作答：先存草稿、停錶
     if (top !== 'quiz') stopMockTimer();          // 離開作答畫面就停掉模考的倒數

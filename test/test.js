@@ -345,6 +345,26 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh']) {
   ok(/!q\.exp\s*&&\s*!q\.note/.test(src), 'build-index.js 的修法待複核又只看 q.exp 了：只有勘誤的題會漏掉，條件要寫成 (!q.exp && !q.note)');
 }
 
+/* Clarity 熱點圖試點（2026-12-20）：四個環節漏一個就等於沒裝或錄到敏感內容，所以改成自動檢查 */
+{
+  const idx = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const cl = fs.readFileSync(path.join(ROOT, 'js/clarity.js'), 'utf8');
+  const shell = fs.readFileSync(path.join(ROOT, 'tools/static-shell.js'), 'utf8');
+  const app = fs.readFileSync(path.join(ROOT, 'js/app.js'), 'utf8');
+  ok(/js\/clarity\.js\?v=/.test(idx), 'index.html 的 loader 要載 js/clarity.js（漏了首頁與作答頁都不會有熱點圖）');
+  ok(/clarity\.ms\/tag\/'\s*\+\s*i/.test(cl) && /zw1ibhp08r/.test(cl), 'js/clarity.js 要有官方追蹤碼與專案 ID zw1ibhp08r');
+  ok(/account:\s*1/.test(cl) && /plans:\s*1/.test(cl) && /admin:\s*1/.test(cl) && /clarity'\)\('stop'\)|'stop'/.test(cl),
+    'js/clarity.js 的敏感頁清單要含 account／plans／admin 且會 stop（登入信箱、付款、後台不准錄）');
+  ok(/kaohero\.com/.test(cl), 'js/clarity.js 要只在正式網域跑');
+  ok(/data-clarity-mask/.test(app), 'js/app.js 要在申論作答／錯題匯出頁加 data-clarity-mask（使用者自撰內容不錄文字）');
+  ok(/clarity\.js/.test(shell) && /CLARITY/.test(shell), 'tools/static-shell.js 要帶 js/clarity.js（卷頁、申論頁、答案頁才有熱點圖）');
+  const bp = fs.readFileSync(path.join(ROOT, 'tools/build-pages.js'), 'utf8');
+  const be = fs.readFileSync(path.join(ROOT, 'tools/build-essay-pages.js'), 'utf8');
+  ok(/SHELL\.CLARITY/.test(bp) && /SHELL\.CLARITY/.test(be), '兩支靜態頁產生器都要輸出 SHELL.CLARITY');
+  ok(/Microsoft Clarity/.test(app) && /privacy\.microsoft\.com\/privacystatement/.test(app),
+    '使用說明頁的隱私段要寫明使用 Microsoft Clarity 並附 Microsoft 隱私權聲明連結');
+}
+
 let voidN = 0, altN = 0;
 EXAMS.forEach(e => { const p = window.APP_EXAM_PAPERS[e.id]; if (p) p.qs.forEach(q => { if (q.void) voidN++; if (q.alt) altN++; }); });
 console.log(`  分類 ${CATS.length}、卷數 ${EXAMS.length}、題數 ${EXAMS.reduce((a, b) => a + b.n, 0)}、` +

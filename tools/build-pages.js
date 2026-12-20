@@ -211,7 +211,7 @@ function pageHtml(e, paper) {
     '最後更新：<time datetime="' + TODAY + '">' + TODAY + '</time>。</p>');
   out.push('</main>');
   out.push('<footer class="kft"><a href="/">考英雄首頁</a>　·　<a href="/#/exams">考試題庫總覽</a>　·　<a href="/#/about">使用說明</a></footer>');
-  out.push(SHELL.HIT + '</body></html>');
+  out.push(SHELL.HIT + SHELL.CLARITY + '</body></html>');
   return out.join('\n');
 }
 
@@ -257,7 +257,7 @@ function shellFoot(out) {
   out.push('<p class="kfine">題目與標準答案來源：<a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandA.aspx" rel="noopener">考選部考畢試題查詢平臺</a>（政府資訊公開資料）。最後更新：<time datetime="' + TODAY + '">' + TODAY + '</time>。</p>');
   out.push('</main>');
   out.push('<footer class="kft"><a href="/">考英雄首頁</a>　·　<a href="/exam/">全部題庫</a>　·　<a href="/essay/">申論題庫</a>　·　<a href="/#/about">使用說明</a></footer>');
-  out.push(SHELL.HIT + '</body></html>');
+  out.push(SHELL.HIT + SHELL.CLARITY + '</body></html>');
   return out.join('\n');
 }
 const fmt = n => n.toLocaleString('en-US');

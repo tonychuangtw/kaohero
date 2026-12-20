@@ -5,6 +5,9 @@ const { ver } = require('./asset-hash.js');
 const CSS = '/css/paper.css?v=' + ver('css/paper.css');
 /* 匿名流量計數（推廣企劃 D1），放在每個靜態頁 </body> 前 */
 const HIT = '<script src="/js/hit.js" defer></script>';  // 不帶 ?v=，靠 _headers 的 5 分鐘快取更新（2026-12-19 夜檢）
+/* Microsoft Clarity 熱點圖試點（2026-12-20 seoaeo 線派工）：腳本自己認網域、敏感頁不錄，說明見 js/clarity.js。
+   同樣不帶 ?v=（靠 _headers 的 5 分鐘快取），改內容不用重產頁；加／拿掉這一行才要全量重產 */
+const CLARITY = '<script src="/js/clarity.js" defer></script>';
 
 const NAV = [['/', '首頁'], ['/exam/', '考試題庫'], ['/mock/', '模擬考'], ['/essay/', '申論題庫'],
              ['/#/wrong', '錯題本'], ['/#/guide', '準備方式'], ['/#/support', '客服中心']];
@@ -31,7 +34,7 @@ function header(cur) {
     '</nav></div></header>';
 }
 
-module.exports = { CSS, HIT, head, header };
+module.exports = { CSS, HIT, CLARITY, head, header };
 
 /* 寫靜態頁、決定「最後更新」（2026-12-15 夜檢，build-pages.js 與 build-essay-pages.js 共用）。
    只比標題、描述、正文的文字：一樣就沿用頁上的舊日期，但版型有變照樣寫檔。

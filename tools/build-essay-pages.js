@@ -90,7 +90,7 @@ function head(title, desc, url, ld) {
 
 const FOOT = ['</main>',
   '<footer class="kft"><a href="/">考英雄首頁</a>　·　<a href="/essay/">申論題庫總覽</a>　·　<a href="/exam/">選擇題考古題總覽</a></footer>',
-  SHELL.HIT + '</body></html>'];
+  SHELL.HIT + SHELL.CLARITY + '</body></html>'];
 const SRC_NOTE = '<p class="kfine">題目來源：<a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandA.aspx" rel="noopener">考選部考畢試題查詢平臺</a>（政府資訊公開資料）；' +
   '參考架構為本站自撰，僅供準備方向參考，非官方標準答案。最後更新：<time datetime="' + TODAY + '">' + TODAY + '</time>。</p>';
 

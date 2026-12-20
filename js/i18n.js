@@ -560,6 +560,9 @@
     '若標準答案有公布更正，本站以更正後的答案為準。站上的詳解與所有文案皆為本站自行撰寫。':
       'Where a corrected answer has been published, we follow the correction. Every explanation and all site copy is written by us.',
     '資料存在哪裡': 'Where your data is kept',
+    '本站使用 Microsoft Clarity 記錄匿名的點擊、捲動等操作行為以改善網站，詳見 ': 'This site uses Microsoft Clarity to record anonymous interaction data such as clicks and scrolling, to help us improve the site. See ',
+    'Microsoft 隱私權聲明': 'Microsoft Privacy Statement',
+    '。登入信箱、付款與後台頁面不在記錄範圍，輸入欄位的文字一律遮蔽。': '. Sign-in, payment and admin pages are excluded, and text typed into input fields is always masked.',
     '作答紀錄、錯題本與統計都存在你這台裝置的瀏覽器裡，不會上傳；換裝置或清除瀏覽器資料就會不見。':
       'Your answers, wrong-answer book and statistics live in this device’s browser and are never uploaded. Switch device or clear your browser data and they are gone.',
     '常見問題': 'FAQ',
