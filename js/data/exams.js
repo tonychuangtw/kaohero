@@ -31552,7 +31552,7 @@ window.APP_EXAMS = [
   "subjName": "基礎呼吸治療學",
   "label": "115 年　基礎呼吸治療學",
   "n": 80,
-  "exp": 72,
+  "exp": 80,
   "mins": 60
  },
  {
