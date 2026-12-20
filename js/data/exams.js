@@ -42080,7 +42080,7 @@ window.APP_EXAMS = [
   "subjName": "政府會計",
   "label": "115 年　三等　政府會計",
   "n": 25,
-  "exp": 19,
+  "exp": 20,
   "mins": 75
  },
  {
@@ -80878,4 +80878,4 @@ window.APP_EXAMS = [
   "mins": 120
  }
 ];
-window.APP_NOEXP_V = "7f342d56ae";
+window.APP_NOEXP_V = "e890d39c95";
