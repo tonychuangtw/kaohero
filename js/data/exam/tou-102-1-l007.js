@@ -489,8 +489,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
     "Herzlichen Glückwunsch zum Geburtstag"
    ],
    "a": 3,
-   "note": "⚠ 官方公布答案是 (D)。選項 B 的複數說法 Herzliche Glückwünsche zum Geburtstag 也是文法正確、常見的生日祝賀語，不只一個選項成立。\n考試請優先選最固定的說法 Herzlichen Glückwunsch，它是第四格，因為省略了 ich wünsche 一類的動詞。",
-   "ref": []
+   "ref": [],
+   "exp": "✅ (D) 祝賀生日的固定說法是「Herzlichen Glückwunsch zum Geburtstag!」，省略了「Ich wünsche dir…」，Glückwunsch 作受格，形容詞用陽性受格強變化詞尾 -en。\n❌ (A) 「Herzlicher」是主格詞尾，與省略句的受格結構不合。\n❌ (B) 複數「Herzliche Glückwünsche」在文法上可以說，但祝賀生日的慣用固定說法是 D，不是本題要選的答案。\n❌ (C) 「熱烈的生日」語意不通，Geburtstag 不能直接接 herzlich 當祝賀語。\n📚 出處：德語文法－形容詞詞尾變化（強變化受格）、祝賀用語"
   },
   {
    "n": 35,

@@ -1083,8 +1083,8 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    ],
    "a": 2,
    "psg": "Saya telah mendapat peluang untuk menaiki kapal terbang pertama kali. Saya akan pergi melawat sepupu yang berada di Taiwan.\nApabila tiba di lapangan terbang, ayah mendaftar masuk di kaunter. Untuk perjalanan melalui penerbangan, kami perlu mempunyai masa yang mencukupi untuk pemeriksaan sekuriti dan kebenaran imigrasi sebelum perlepasan. Semasa di kaunter daftar masuk, tunjukkan e-tiket di App telefon bimbit atau emel bersama kad ID kamu, lesen pemandu, atau pasport kepada staf syarikat penerbangan. Kemudian, kami membawa bagasi ke mesin pengimbas. Ingatkan bagi setiap bagasi yang didaftar masuk, tidak boleh melebihi 32 kg, semua bentuk cecair hendaklah dibawa ke dalam bekas dengan kapasiti tidak melebihi 100 ml, atau bersamaan dengan ukuran volumetrik yang lain.\nSetelah selesai bagasi daftar, kami berbaris di balai pelepasan. Kami diminta menunjukkan tiket serta kad pengenalan di kaunter pemeriksaan. Untuk mempercepatkan perjalanan kita di lapangan terbang, kita juga boleh mendaftar melalui atas talian di laman web syarikat penerbangan, selewat-lewatnya 24 jam sebelum perlepasan.\nSelain itu kita juga pastikan tiba awal di pintu perlepasan kerana ia akan ditutup 20 minit sebelum waktu perlepasan. Akan ada barisan menunggu dan aturan untuk menaiki pesawat. Selepas dokumen disemak oleh petugas, kami dibenarkan masuk ke dalam kapal terbang. Saya berasa sangat gembira, harap dapat percutian yang menarik.",
-   "note": "⚠ 官方公布答案是 (C)。文章寫明要預留時間，是為了安全檢查與出境許可，選項 A、B 都能直接在原文找到；官方答案 C 是從文意推論出來的。\n問原因時先找 untuk（為了）後面的內容，再判斷題目要的是細節還是總結。",
-   "ref": []
+   "ref": [],
+   "exp": "✅ (C) 文中說報到要預留足夠時間，以完成安全檢查與出境查驗，最終目的是讓旅程順利；「Untuk perjalanan kita lancar」（讓旅程順暢）涵蓋了這兩項理由。\n❌ (A) 「取得出境許可」只是文中兩項理由之一，不夠完整。\n❌ (B) 「接受安全檢查」同樣只是其中一項理由。\n❌ (D) 「得到搭飛機的機會」是作者第一次搭機的背景，與預留報到時間無關。\n📚 出處：馬來語閱讀測驗－主旨與因果關係理解"
   },
   {
    "n": 77,

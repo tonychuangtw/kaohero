@@ -1128,8 +1128,8 @@ window.APP_EXAM_PAPERS['tou-110-1-d007'] = {
    ],
    "a": 1,
    "psg": "Beliebte Mitbringsel aus Taiwan Ananaskuchen sind in Taiwan sehr beliebt und haben eine knusprige Kruste aus Blätterteig, （76） die Frucht mit dem intensiven und süßen Geschmack eingehüllt ist. Ananaskuchen werden in Lebensmittel- Geschäften auf der ganzen Insel verkauft. Die Mehrzahl dieser feinen Küchlein wird in der Regel von der Li Hu Bäckerei in der Stadt Keelung hergestellt.\nDer in Taiwan häufige Hochnebel, die （77） Temperaturen, das schwüle Klima und das hügelige Terrain bieten perfekte Bedingungen für den Teeanbau. Und tatsächlich, die hervorragenden Teesorten aus Taiwan werden in der ganzen Welt geschätzt. Viele verschiedene Teesorten werden in Taiwan angebaut, und sie alle sind bekannt für ihr volles Aroma und den reinen, frischen Geschmack. Es gibt vier Hauptsorten: den Wenshan Pouchong, den Dongding Oolong, den Pekoe Oolong und den Tie Kuanyin. Tee können Sie in Taiwan überall kaufen: direkt im Anbaugebiet des Tees, in Teegeschäften, in Kaufhäusern und im Supermarkt.\nIn Taiwan erntet man das ganze Jahr hindurch Mangos, Pflaumen, Ananas und noch viele andere Arten von frischen Früchten. Nach dem Säubern mit Salz und dem Fermentieren in Zucker werden die Früchte in einer besonderen Gewürzmischung von salzigem, süßem und saurem Geschmack zu mehr als hundert Arten von kandierten Früchten （78） . Die kandierten Früchte bester Qualität kommen aus dem Gebiet um Yilan an der Nord-Ost-Küste.",
-   "note": "⚠ 官方公布答案是 (B)。文章列出的是包種、凍頂烏龍、白毫烏龍與鐵觀音四種茶，沒有提到紅茶，也沒有提到綠茶，選項 C 依原文同樣不在其中。\n這類題目請以文章列出的名稱逐一核對，不要用常識補充。",
-   "ref": []
+   "ref": [],
+   "exp": "✅ (B) 文中列出的伴手禮有鳳梨酥、茶葉、蜜餞；茶葉只提到文山包種、凍頂烏龍、白毫烏龍、鐵觀音，都屬不發酵到半發酵茶，沒有提到全發酵的紅茶（Schwarzer Tee）。\n❌ (A) 鳳梨酥（Ananaskuchen）是文中第一段介紹的伴手禮。\n❌ (C) 包種茶屬輕發酵，風味接近綠茶，屬於文中介紹的臺灣茶類。\n❌ (D) 蜜餞（Kandierte Früchte）在第三段介紹，以宜蘭產的品質最好。\n📚 出處：德語閱讀測驗－細節辨識（茶葉發酵程度分類）"
   },
   {
    "n": 80,

@@ -31622,7 +31622,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫病理學",
   "label": "115 年　獸醫病理學",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -31636,7 +31636,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫藥理學",
   "label": "115 年　獸醫藥理學",
   "n": 80,
-  "exp": 76,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -31650,7 +31650,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫實驗診斷學",
   "label": "115 年　獸醫實驗診斷學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -31664,7 +31664,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫普通疾病學",
   "label": "115 年　獸醫普通疾病學",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -31678,7 +31678,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫傳染病學",
   "label": "115 年　獸醫傳染病學",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -31692,7 +31692,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫公共衛生學",
   "label": "115 年　獸醫公共衛生學",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -67364,7 +67364,7 @@ window.APP_EXAMS = [
   "subjName": "政治學概要",
   "label": "114 年　四等　政治學概要",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -67378,7 +67378,7 @@ window.APP_EXAMS = [
   "subjName": "行政法概要",
   "label": "114 年　四等　行政法概要",
   "n": 50,
-  "exp": 47,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -73342,7 +73342,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（德語）",
   "label": "110 年　導遊人員　外國語（德語）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 80
  },
  {
@@ -73356,7 +73356,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（西班牙語）",
   "label": "110 年　導遊人員　外國語（西班牙語）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 80
  },
  {
@@ -73454,7 +73454,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（馬來語）",
   "label": "110 年　導遊人員　外國語（馬來語）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 80
  },
  {
@@ -74686,7 +74686,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（英語）",
   "label": "106 年　導遊人員　外國語（英語）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 80
  },
  {
@@ -76394,7 +76394,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（德語）",
   "label": "102 年　領隊人員　外國語（德語）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 80
  },
  {
