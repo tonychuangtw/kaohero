@@ -110,7 +110,8 @@ window.APP_EXAM_PAPERS['opt-114-2-opt1'] = {
     "角膜內皮細胞低於 500cells/mm²，可能引起角膜水腫",
     "中心角膜的厚度跟性別無關（does not differ between males and females），但與種族有關（varies betweenraces）"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 這句錯：內皮細胞不會再生，缺損是由鄰近細胞「擴大、移行」去覆蓋空缺（cell enlargement／polymegathism），不是變小。\n❌ (A) 年輕成人的角膜內皮細胞密度約 3,000 cells/mm²，敘述正確。\n❌ (C) 密度降到 500 cells/mm² 以下時幫浦功能不足，會出現角膜水腫，敘述正確。\n❌ (D) 教科書指中央角膜厚度不因性別而異，但族群間有差異，敘述正確。\n📚 出處：眼球解剖生理學／角膜內皮細胞密度、形態與代償能力"
   },
   {
    "n": 8,
