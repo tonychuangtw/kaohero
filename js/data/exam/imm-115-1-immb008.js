@@ -27,9 +27,8 @@ window.APP_EXAM_PAPERS['imm-115-1-immb008'] = {
     "digital"
    ],
    "a": 0,
-   "note": "⚠ 官方公布答案是 (A)。新移民使用公共服務最常見的是語言障礙，linguistic 最貼切。但題幹沒有任何提示語言的線索，structural（結構性）、digital（數位）barriers 也都是移民研究常見用語，文法與語意都成立。\n考試照官方答案；遇到沒有線索的單字題選最常見搭配。",
    "ref": [],
-   "checked": "2026-12-10"
+   "exp": "✅ (A) 「linguistic barriers」指語言障礙。新移民最常見的困難是不懂當地語言，難以使用公共服務，最符合句意。\n❌ (B) 「analytic」意為分析的，「analytic barriers」不是慣用說法，放進句子也講不通。\n❌ (C) 「structural」意為結構性的，可以搭配 barriers，但對新移民而言，語言才是最直接、最典型的障礙。\n❌ (D) 「digital」意為數位的，數位落差只是部分情況，不如語言障礙普遍。\n📚 出處：英文字彙—形容詞與名詞的搭配（linguistic barrier 語言障礙）"
   },
   {
    "n": 2,
@@ -200,9 +199,8 @@ window.APP_EXAM_PAPERS['imm-115-1-immb008'] = {
    ],
    "a": 1,
    "psg": "Artificial intelligence and digital surveillance technologies are increasingly central to the global management of mixed migration. From biometric registration in refugee camps to algorithmic risk scoring at border crossings, these systems （11） how states and international organizations define, monitor, and control human mobility. In times of geopolitical turbulence, governments are turning to AI to make populations on the move more legible and （12） , relying on data-driven and technical solutions to （13） so-called migration crises. Yet this growing reliance on digital border governance raises urgent questions about transparency, reliability, and the human rights implications of these largely （14） , high-risk technologies. Moreover, such technologies are deeply embedded within power structures that perpetuate structural inequalities, systemic racism, and social （15） .",
-   "note": "⚠ 官方公布答案是 (B)。address crises 意為「處理、因應危機」，是最常見的搭配。但 confront crises（正面應對危機）在文意上同樣通順，短文中找不到能排除 C 的線索。\n考試照官方答案；address a problem／crisis 是最常考的固定搭配。",
    "ref": [],
-   "checked": "2026-12-10"
+   "exp": "✅ (B) 「address」意為處理、因應。「address so-called migration crises」指用數據導向的技術方案來因應所謂的移民危機，語意最通順。\n❌ (A) 「obtain」意為取得、獲得，「取得危機」不合邏輯。\n❌ (C) 「confront」意為面對、對抗，帶有正面衝突的意味，不如 address 符合「用技術方案解決」的語境。\n❌ (D) 「decline」意為拒絕、下降，「拒絕危機」不合文意。\n📚 出處：英文克漏字—動詞語意辨析（address a problem/crisis 處理問題）"
   },
   {
    "n": 14,

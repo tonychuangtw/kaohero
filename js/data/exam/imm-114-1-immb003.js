@@ -69,9 +69,8 @@ window.APP_EXAM_PAPERS['imm-114-1-immb003'] = {
     "waive"
    ],
    "a": 1,
-   "note": "⚠ 官方公布答案是 (B)。句意是「共謀詐騙財政部」，但 fraud 在現代英語是名詞，conspiracy to 後要接原形動詞，正確用字是 defraud（conspiracy to defraud）。四個選項都無法同時符合文法與句意，官方取 B 是取其語意。\n考試照官方答案 B；寫作時用 defraud。",
    "ref": [],
-   "checked": "2026-12-10"
+   "exp": "✅ (B) 本題考「conspiracy to defraud」（共謀詐欺）這個法律用語，意思是協助隱匿帳戶、逃稅，共謀詐欺財政部。嚴格來說「to」後面應接動詞 defraud，選項寫成名詞 fraud 不夠精確，但只有它符合「詐欺」的語意。\n❌ (A) 「authorize」意為授權，協助逃稅不是授權財政部。\n❌ (C) 「prohibit」意為禁止，「共謀禁止財政部」語意不通。\n❌ (D) 「waive」意為放棄（權利），「共謀放棄財政部」不合句意。\n📚 出處：法律英文字彙—conspiracy to defraud（共謀詐欺）"
   },
   {
    "n": 5,

@@ -11000,7 +11000,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（六）",
   "label": "115 年第二次　醫學（六）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 100
  },
  {
@@ -32014,7 +32014,7 @@ window.APP_EXAMS = [
   "subjName": "牙體技術學（一）",
   "label": "115 年　牙體技術學（一）",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -32042,7 +32042,7 @@ window.APP_EXAMS = [
   "subjName": "牙體技術學（三）",
   "label": "115 年　牙體技術學（三）",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -32056,7 +32056,7 @@ window.APP_EXAMS = [
   "subjName": "牙體技術學（四）",
   "label": "115 年　牙體技術學（四）",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -33778,7 +33778,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "114 年　普通考試　法學知識與英文",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -33820,7 +33820,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學",
   "label": "114 年　高考三級　經濟學",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -36732,7 +36732,7 @@ window.APP_EXAMS = [
   "subjName": "稅務法規概要",
   "label": "110 年　普通考試　稅務法規概要",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -67056,7 +67056,7 @@ window.APP_EXAMS = [
   "subjName": "行政法",
   "label": "115 年　三等　行政法",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -67084,7 +67084,7 @@ window.APP_EXAMS = [
   "subjName": "外國文（移民行政類科一般組組）",
   "label": "115 年　三等　外國文（移民行政類科一般組組）",
   "n": 20,
-  "exp": 18,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -67098,7 +67098,7 @@ window.APP_EXAMS = [
   "subjName": "移民執法與刑事法",
   "label": "115 年　三等　移民執法與刑事法",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -67112,7 +67112,7 @@ window.APP_EXAMS = [
   "subjName": "行政法概要",
   "label": "115 年　四等　行政法概要",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -67126,7 +67126,7 @@ window.APP_EXAMS = [
   "subjName": "入出國及移民法規概要",
   "label": "115 年　四等　入出國及移民法規概要",
   "n": 50,
-  "exp": 45,
+  "exp": 46,
   "mins": 60
  },
  {
@@ -67154,7 +67154,7 @@ window.APP_EXAMS = [
   "subjName": "外國文（移民行政組）",
   "label": "114 年　三等　外國文（移民行政組）",
   "n": 20,
-  "exp": 19,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -67182,7 +67182,7 @@ window.APP_EXAMS = [
   "subjName": "國境執法與刑事法",
   "label": "114 年　三等　國境執法與刑事法",
   "n": 25,
-  "exp": 22,
+  "exp": 23,
   "mins": 75
  },
  {
@@ -80832,7 +80832,7 @@ window.APP_EXAMS = [
   "subjName": "火災學概要",
   "label": "109 年　消防設備士　火災學概要",
   "n": 40,
-  "exp": 36,
+  "exp": 37,
   "mins": 120
  },
  {
