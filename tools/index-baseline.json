@@ -56,5 +56,46 @@
    "https://kaohero.com/exam/gao-114-1-g011/": "已檢索 - 目前尚未建立索引",
    "https://kaohero.com/exam/loc-107-1-c026/": "Google 無法辨識的網址"
   }
+ },
+ {
+  "day": "2026-12-20",
+  "checked": 30,
+  "indexed": 0,
+  "pages": {
+   "https://kaohero.com/exam/pha-102-1-ph1/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-102-1-ph5/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-102-1-ph6/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-103-2-ph2/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-104-1-ph2/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-104-1-ph3/": "Crawled - currently not indexed",
+   "https://kaohero.com/exam/pha-104-1-ph4/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-104-1-ph5/": "Crawled - currently not indexed",
+   "https://kaohero.com/exam/pha-104-2-ph2/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-104-2-ph3/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-104-2-ph6/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-105-1-ph3/": "Crawled - currently not indexed",
+   "https://kaohero.com/exam/pha-105-1-ph4/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-105-2-ph5/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-106-1-ph6/": "Crawled - currently not indexed",
+   "https://kaohero.com/exam/pha-107-2-ph3/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-108-2-ph1/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-109-2-ph6/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-110-1-ph3/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-110-1-ph6/": "Crawled - currently not indexed",
+   "https://kaohero.com/exam/pha-110-2-ph2/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-110-2-ph6/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-111-2-ph5/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-112-1-ph2/": "Crawled - currently not indexed",
+   "https://kaohero.com/exam/pha-113-1-ph3/": "Crawled - currently not indexed",
+   "https://kaohero.com/exam/pha-113-1-ph6/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-113-2-ph4/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-114-1-ph4/": "URL is unknown to Google",
+   "https://kaohero.com/exam/pha-114-2-ph5/": "Crawled - currently not indexed",
+   "https://kaohero.com/exam/pha-115-2-ph5/": "Crawled - currently not indexed"
+  },
+  "answers": {
+   "https://kaohero.com/answer/pha-115-2/": "unknown",
+   "https://kaohero.com/answer/pha-116-1/": "unknown"
+  }
  }
 ]
