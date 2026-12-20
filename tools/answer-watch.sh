@@ -57,7 +57,7 @@ back() { git reset -q -- "${P[@]}"; git checkout -q -- "${P[@]}"; git clean -fdq
 if ! node tools/build-pages.js --write > "$T/out" 2>&1 || ! node test/test.js > "$T/out" 2>&1; then
   back; sayonce test "🔴 考後答案頁：考選部有新答案，但產頁或測試沒過，已退回，要人看。$(tail -3 "$T/out")"; exit 1
 fi
-if ! { git add "${P[@]}" && git commit -q -m "考後答案頁：$(sed 's/\t/ /' <<< "$NEWS" | paste -sd' ')"; } > "$T/out" 2>&1; then
+if ! { bash tools/gadd.sh "${P[@]}" && git commit -q -m "考後答案頁：$(sed 's/\t/ /' <<< "$NEWS" | paste -sd' ')"; } > "$T/out" 2>&1; then
   back; sayonce commit "🔴 考後答案頁：存檔失敗，已退回，下一小時再試。$(tail -2 "$T/out")"; exit 1
 fi
 git push -q >> "$LOG" 2>&1 || { git pull -q --rebase --autostash && git push -q; } >> "$LOG" 2>&1 || log "push 失敗，下次一起推"

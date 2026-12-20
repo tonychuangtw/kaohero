@@ -16,8 +16,8 @@ git clone -q "$W/origin.git" "$W/repo"
 cd "$W/repo"
 [ "$(git rev-parse --show-toplevel)" != "$SRC" ] || { echo "🔴 竟然在正式 repo 裡，停下"; exit 1; }
 git config user.name t; git config user.email t@example.invalid
-cp "$SRC"/tools/{daily-release.sh,essay-ref-resume-check.sh,release-next.js,build-index.js,build-pages.js,static-shell.js,asset-hash.js,home-stats.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json} tools/
-cp "$SRC/test/test.js" test/; cp "$SRC"/{index.html,llms.txt} .; cp "$SRC"/js/*.js js/; cp "$SRC"/css/*.css css/
+cp "$SRC"/tools/{daily-release.sh,essay-ref-resume-check.sh,release-next.js,build-index.js,build-pages.js,static-shell.js,asset-hash.js,home-stats.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json,gadd.sh,exp-skip-add.js,exp-skip-drop.js,skip-log.js} tools/
+cp "$SRC"/test/{test.js,*.sh,*.py} test/; cp "$SRC"/{index.html,llms.txt} .; cp "$SRC"/js/*.js js/; cp "$SRC"/css/*.css css/
 printf '#!/bin/bash\ncat >> "%s/tg.txt"\n' "$W" > "$W/tg.sh"
 printf '#!/bin/bash\necho "$*" >> "%s/wake.txt"\n' "$W" > "$W/wake.sh"
 printf 'print("")\n' > tools/moex-watch.py
@@ -62,5 +62,11 @@ fs.writeFileSync(p,"window.APP_EXAM_PAPERS=window.APP_EXAM_PAPERS||{};window.APP
 Q.preparing=g;fs.writeFileSync(f,JSON.stringify(Q,null,1));fs.writeFileSync(process.argv[1],g.map(x=>x.name).join("|"))' "$W/pr.txt"
 node tools/release-next.js --promote-ready > /dev/null
 check "後面的組先寫完：只移那一組" 'node -e "const Q=JSON.parse(require(\"fs\").readFileSync(\"tools/release-queue.json\")),[a,b]=require(\"fs\").readFileSync(\"$W/pr.txt\",\"utf8\").split(\"|\");process.exit(Q.preparing.length==1&&Q.preparing[0].name==a&&Q.queue.some(g=>g.name==b)?0:1)"'
+# 修法未核順延：叫本線、同一組連 2 天改 🔴、放行後清記號（2026-12-21 夜檢 12/20）。release-next 換成假的回「修法未核」
+reset; cp tools/release-next.js "$W/rn.js"; printf '%s\n' 'if(process.argv.length>2){console.log("0");process.exit(0)}console.log(JSON.stringify({name:"假組",pids:["x-1"],ready:false,left:0,law:3,queued:1}))' > tools/release-next.js
+: > "$W/wake.txt"; RELEASE_TODAY=2026-01-01 run; check "修法未核第 1 天：⏸ 並叫本線" 'said "⏸.*3 題引的法條" && ! said "🔴" && grep -q "法條修過還沒核" "$W/wake.txt"'
+: > "$W/tg.txt"; RELEASE_TODAY=2026-01-01 run; check "同一天再跑：還是第 1 天" 'said "⏸" && ! said "🔴"'
+: > "$W/tg.txt"; RELEASE_TODAY=2026-01-02 run; check "修法未核第 2 天：改報 🔴" 'said "🔴.*已連 2 天"'
+cp "$W/rn.js" tools/release-next.js; git checkout -q -- tools/release-next.js 2>/dev/null
 [ $F = 0 ] && echo 全部通過 || { echo 有失敗; tail -20 "$W/log.txt"; }
 exit $F

@@ -21,7 +21,7 @@ python3 tools/law-pcode.py >> "$LOG" 2>&1 || log "law-pcode 失敗，條文直�
 node tools/build-index.js --write >> "$LOG" 2>&1 && node tools/build-pages.js --write >> "$LOG" 2>&1 || { git checkout -q -- tools/law-pcode.json js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json js/data/exams.js js/data/noexp.js exam mock answer sitemap.xml index.html llms.txt; fail "重產索引或靜態頁失敗"; }
 RE=$(python3 tools/essay-grade.py --ref-errors 2>/dev/null | tail -1)
 node test/test.js >> "$LOG" 2>&1 || { git checkout -q -- tools/law-pcode.json js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json js/data/exams.js js/data/noexp.js exam mock answer sitemap.xml index.html llms.txt; (cd "$PLANS" && git checkout -q -- kaohero/data-quality.md); fail "測試沒過，已退回"; }
-git add tools/law-pcode.json js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json js/data/exams.js js/data/noexp.js exam mock answer sitemap.xml index.html llms.txt
+bash tools/gadd.sh tools/law-pcode.json js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json js/data/exams.js js/data/noexp.js exam mock answer sitemap.xml index.html llms.txt
 git diff --cached --quiet || { git commit -qm "[kaohero] 每月修法比對$CO" && git pull -q --rebase && git push -q || fail "提交或推送失敗"; }
 (cd "$PLANS" && git add kaohero/data-quality.md && { git diff --cached --quiet || { git commit -qm "[kaohero] 修法影響清單更新$CO" && git push -q; }; }) || fail "案子頁推送失敗"
 MSG=""

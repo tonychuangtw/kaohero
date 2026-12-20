@@ -7,6 +7,7 @@
    記進檔案才不會無限重試（2026-09-14 每卷新 session 改制時加）。 */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
+const noteOk = require('./exp-rejudge')(ROOT);   // 名單內的勘誤題要重判（exp-rejudge.js）
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
 const match = new RegExp(opt('--match', '.'));
@@ -23,7 +24,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'js/data/exam'))) {
   const p = window.APP_EXAM_PAPERS[pid];
   if (!p) continue;
   const sk = new Set((skips[pid] || []).map(s => s.n));
-  const n = p.qs.filter(q => !q.exp && !q.note && !q.void && !q.alt && !sk.has(q.n)).length;
+  const n = p.qs.filter(q => !q.exp && noteOk(pid, q) && !q.void && !q.alt && !sk.has(q.n)).length;
   if (n) rows.push([pid, n, p.title]);
 }
 // 待上架區（tools/release-queue.json）的卷照上架順序先寫，一組寫完隔天早上就能放（2026-11-05 每日小更新）

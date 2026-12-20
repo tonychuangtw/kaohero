@@ -63,7 +63,7 @@ for (const pid of Object.keys(all)) {
   if (!drop) continue;
   papers++; qs += drop;
   console.log(`${pid} 放回 ${drop} 題`);
-  if (WRITE) all[pid].filter(s => !keep.includes(s)).forEach(s => skipLog.logDrop(pid, s.n));
+  if (WRITE) all[pid].filter(s => !keep.includes(s)).forEach(s => { skipLog.logDrop(pid, s.n); if (s.nonote) skipLog.keepNonote(pid, s.n, s.nonote); });   // nonote 暫存，再被跳過時接回（12/21）
   if (keep.length) all[pid] = keep; else delete all[pid];
 }
 console.log(`共 ${papers} 卷、${qs} 題${WRITE ? '，已放回佇列' : '（未加 --write，沒有真的改）'}`);

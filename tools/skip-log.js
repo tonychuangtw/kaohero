@@ -23,6 +23,7 @@ const load = () => { try { return JSON.parse(fs.readFileSync(F, 'utf8')); } catc
 const save = all => {
   const lines = Object.keys(all).sort().map(k => {
     const e = {}; for (const f of ['skips', 'drops']) if ((all[k][f] || []).length) e[f] = all[k][f];
+    if (all[k].nonote) e.nonote = all[k].nonote;
     return JSON.stringify(k) + ':' + JSON.stringify(e);
   });
   fs.writeFileSync(F, '{\n' + lines.join(',\n') + '\n}\n');
@@ -38,6 +39,10 @@ function bump(pid, n, field, at) {
 }
 const logSkip = (pid, n, at) => bump(pid, n, 'skips', at);
 const logDrop = (pid, n, at) => bump(pid, n, 'drops', at);
+/* 看過不寫勘誤的判定（exp-skips.json 的 nonote）放回佇列時暫存在這裡，再被跳過時 exp-skip-add 接回去
+   （2026-12-21 夜檢 12/20：#5WBU 放寬後放回重寫 723 題，又被跳過的 84 題 nonote 全被蓋掉，同一批人工重看一次） */
+function keepNonote(pid, n, v) { const all = load(), k = `${pid}#${n}`; all[k] = all[k] || {}; all[k].nonote = v; save(all); }
+const nonoteOf = (pid, n) => (load()[`${pid}#${n}`] || {}).nonote || null;
 const count = (pid, n) => ((load()[`${pid}#${n}`] || {}).skips || []).length;
 /* 跳過又放回超過一次：days 天內有 ≥2 次跳過、而且中間有放回 */
 function churn(days = 7) {
@@ -49,4 +54,4 @@ function churn(days = 7) {
   }
   return out;
 }
-module.exports = { logSkip, logDrop, count, churn, FILE: F };
+module.exports = { logSkip, logDrop, count, churn, keepNonote, nonoteOf, FILE: F };

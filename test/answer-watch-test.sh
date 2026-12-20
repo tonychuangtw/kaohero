@@ -5,7 +5,7 @@ set -u
 SRC=$(cd "$(dirname "$0")/.." && pwd); T=$(mktemp -d) || exit 1; trap 'rm -rf "$T"' EXIT
 R="$T/repo"; mkdir -p "$R"/{tools/answers,answer/p1,exam/pharm,test,js/data,mock} "$T"/{bin,live,cache,home}; cd "$R" || exit 1
 git init -q . && git config user.name t && git config user.email t@t
-cp "$SRC/tools/answer-watch.sh" tools/
+cp "$SRC"/tools/{answer-watch.sh,gadd.sh} tools/
 echo '{"p1":{"from":"2000-01-01","to":"2999-01-01"}}' > tools/answers/watch.json
 page() { printf '<h1>x</h1>\n<ol class="ag" id="g">%s</ol>\n' "$1"; }
 page 舊 > answer/p1/index.html; cp answer/p1/index.html "$T/live/"; touch sitemap.xml index.html llms.txt exam/pharm/index.html

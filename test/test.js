@@ -300,7 +300,7 @@ for (const t of ['essay-grade-test.py', 'essay-paste-test.py', 'index-watch-test
 }
 
 // 流程腳本的情境測試：迷你 repo＋假部署，不連網（2026-12-17 夜檢：沒接進來的那支壞了 4 項沒人知道）
-for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh']) {
+for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh', 'skip-nonote-test.sh']) {
   const r = require('child_process').spawnSync('bash', [require('path').join(__dirname, t)], { encoding: 'utf8', timeout: 120000 });
   ok(r.status === 0, `test/${t} 通過（${(r.stdout + r.stderr).split('\n').filter(l => /✗|rror/.test(l)).slice(0, 3).join(' / ')}）`);
 }
@@ -363,6 +363,26 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh']) {
   ok(/SHELL\.CLARITY/.test(bp) && /SHELL\.CLARITY/.test(be), '兩支靜態頁產生器都要輸出 SHELL.CLARITY');
   ok(/Microsoft Clarity/.test(app) && /privacy\.microsoft\.com\/privacystatement/.test(app),
     '使用說明頁的隱私段要寫明使用 Microsoft Clarity 並附 Microsoft 隱私權聲明連結');
+}
+
+/* 頁面引用的 js／css 一定要已提交（2026-12-21 夜檢 12/20）：Clarity 那次 git add 清單帶到不存在的檔整批失敗，
+   js/clarity.js 留在工作目錄沒提交，測試照過（檔案在）、上線頁面卻引用 GitHub 上沒有的檔。所以比對 git ls-files，不只看檔案在不在 */
+{
+  const r = require('child_process').spawnSync('git', ['ls-files', 'js', 'css'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 });
+  if (r.status === 0) {
+    const tracked = new Set(r.stdout.split('\n'));
+    const srcs = ['index.html', 'tools/static-shell.js', 'tools/build-pages.js', 'tools/build-essay-pages.js', 'tools/answer-pages.js'];
+    const refs = new Set();
+    for (const f of srcs) {
+      if (!fs.existsSync(path.join(ROOT, f))) continue;
+      const s = fs.readFileSync(path.join(ROOT, f), 'utf8');
+      for (const m of s.matchAll(/(?:^|[^\w/.])\/?((?:js|css)\/[\w.-]+\.(?:js|css))\b/g)) refs.add(m[1] + '\t' + f);
+    }
+    for (const x of refs) {
+      const [p, f] = x.split('\t');
+      ok(tracked.has(p), `${f} 引用了 ${p}，但它${fs.existsSync(path.join(ROOT, p)) ? '還沒 git add（只在工作目錄，上線頁面會 404）' : '不存在'}：git add ${p} 跟這次改動一起提交`);
+    }
+  }
 }
 
 let voidN = 0, altN = 0;

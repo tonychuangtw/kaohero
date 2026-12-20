@@ -25,6 +25,20 @@ for c in miss:
     a = asks[c]; print(f'❌ 待確認 #{c}（{a["src"]}）沒寫進 BLOCKERS：{a["text"][:60]}')
 for c in gone:
     print(f'❌ BLOCKERS 的 #{c} 已不在任何頁的待確認（Tony 回了、改寫了或拆了）→ 刪掉或換成新代號')
+# 案子頁 explanations 的 summary 要等於 exp-stats.js --summary-line（2026-12-21 夜檢：人工貼的數字同一天就對不上）
+bad = False
+try:
+    pg = open(os.path.join(PLANS, 'kaohero/explanations.md'), encoding='utf-8').read()
+    sm = re.search(r'^summary:\s*(.*)$', pg, re.M)
+    cur = subprocess.run(['node', 'tools/exp-stats.js', '--summary-line'], cwd=ROOT, capture_output=True, text=True, timeout=300).stdout.strip()
+    if sm and cur and not sm.group(1).startswith(cur):
+        bad = True
+        print('❌ 案子頁 explanations 的 summary 跟現值對不上')
+        print('   頁上：' + sm.group(1)[:200]); print('   現值：' + cur)
+        print('   怎麼修：summary 換成 node tools/exp-stats.js --summary-line 的輸出，後面接「。數字一律照 tools/exp-stats.js（MM/DD）」')
+except OSError:
+    pass
 if miss or gone:
     print('怎麼修：python3 ~/TelegramClaude/plans/build.py --asks-json 看本線每件的代號與內容，BLOCKERS 一件一個 #代號、寫法照案子頁'); sys.exit(1)
-print(f'✅ BLOCKERS 與 {len(asks)} 件待確認一致')
+if bad and not (miss or gone): sys.exit(1)
+print(f'✅ BLOCKERS 與 {len(asks)} 件待確認一致，explanations 的 summary 是現值')

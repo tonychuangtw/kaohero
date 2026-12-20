@@ -543,6 +543,9 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 ## 其他
 
 - **改 js／css 要換版本號**：`node tools/asset-hash.js --write` 依內容雜湊改掉 index.html loader 與靜態頁外殼的 `?v=`（`--check` 只檢查，已接進 `test/test.js`）。別手改版本號
+- **提交腳本的 git add 一律用 `bash tools/gadd.sh <路徑…>`**：不存在的路徑跳過（直接 `git add` 帶到一個不存在的檔就整批失敗，10/04、12/15、12/20 clarity.js 三次）；`test/test.js` 也會擋「頁面引用了 js／css 但沒 git add」
+- **流量量法自測**：`bash tools/hit-selftest.sh`（約 1.5 分，無頭瀏覽器從站外走藥師五頁，查 kgh_hits 有沒有記到；測試訪客 referrer 是 127.0.0.1，traffic.py 自動排除）
+- **有勘誤的題要放回重判**：exp-next／exp-dump／exp-mix 預設跳過有 `q.note` 的題，光 exp-skip-drop 放回沒用，要把題號加進 `tools/exp-rejudge.json`（12/20 #5WBU 因此 504 題沒被重判）
 - **首頁與 llms.txt 的數字、meta**：`tools/home-stats.js` 產生（含 description／og／twitter 三處），test.js 過期就擋
 - **流量統計**：`js/hit.js` → 後端 `/api/kgh/hit`，存在後端 SQLite `progress.db` 的 `kgh_hits` 表（不是 Cloudflare D1；不放 cookie、訪客代號每天換鹽）。報表 `python3 tools/traffic.py`（排除來源 127.0.0.1／localhost 的本機測試）、`tools/traffic-watch.py` 每天台北 08:10 顧有沒有中斷、`tools/index-baseline.py` 查 Google 收錄數存基準（`tools/index-baseline.json`）、`tools/r2-verify.sh` 抽測 R2 檔案的狀態碼／壓縮／Cache-Control
 - **Anki 匯出的 Python 環境**：`bash tools/ankienv.sh` 會把 `~/.venvs/anki` 建好並補 genanki，印出該用的 python。⛔ 不要改回 `/tmp` 底下的 venv（重開機就沒了，test.js 會擋）

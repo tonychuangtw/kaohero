@@ -3,7 +3,8 @@
    用法：node tools/exp-skip-add.js <pid> <skip.json>   skip.json 格式 [{"n":題號,"kind":"law|dispute|basis|damaged","reason":"…"}]（分類見 skip-kind.js）
    只收本卷真的存在、目前沒有 exp 的題號；重複的以新理由覆蓋。印出實際新增的筆數。
    跳過次數記在 tools/exp-skip-log.json（skip-log.js）；同一題被跳過 2 次以上就在那筆加 lock:true＝人工確認，
-   exp-skip-drop 不帶 --force 不會再放回佇列（2026-12-11 夜檢：acc-115-1-k004 同幾題跳過→放回→又跳過，白跑三輪）。 */
+   exp-skip-drop 不帶 --force 不會再放回佇列（2026-12-11 夜檢：acc-115-1-k004 同幾題跳過→放回→又跳過，白跑三輪）。
+   nonote（看過不寫勘誤）不會被新的跳過蓋掉；測試 test/skip-nonote-test.sh。 */
 const fs = require('fs'), path = require('path');
 const { entry } = require('./skip-kind');
 const skipLog = require('./skip-log');
@@ -25,6 +26,9 @@ for (const s of list) {
   const e = entry(s, new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10));
   const times = skipLog.logSkip(pid, n);
   if (times >= 2) { e.lock = true; console.error(`🔒 ${pid}#${n} 已被跳過 ${times} 次，標為人工確認：請人工核完直接寫詳解或勘誤，不要再放回佇列`); }
+  // 之前判過「看過不寫勘誤」的照樣留著：同一筆被覆蓋、或放回佇列後又被跳過都接回（2026-12-21 夜檢 12/20）
+  const nn = (cur.get(n) || {}).nonote || skipLog.nonoteOf(pid, n);
+  if (nn) e.nonote = nn;
   cur.set(n, e);
   added++;
 }

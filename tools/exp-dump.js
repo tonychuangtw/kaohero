@@ -10,6 +10,7 @@
    模型只看得到這份，看不到題庫檔 —— 這是刻意的：每卷開新 session 只帶這卷，context 才壓得下來。 */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
+const noteOk = require('./exp-rejudge')(ROOT);   // 名單內的勘誤題要重判（exp-rejudge.js）
 const { isForeignProse } = require('./exp-lang.js');
 const KHPrev = require('../js/prev.js'), prevLines = require('./prev-lines.js');
 // 圖檔要印哪一台的絕對路徑：模型跑在 runner（EXP_ENGINE=agy）時要印 runner 的 clone 路徑，
@@ -39,7 +40,7 @@ const sk = new Set((skips[pid] || []).map(s => s.n));
 // 全站都寫完時沒有待寫題可試，用這個就不必動題庫。只給 --dry 用，正式批次不要設
 const redo = process.env.EXP_REDO ? new Set(process.env.EXP_REDO.split(',').map(x => parseInt(x, 10))) : null;
 let todo = redo ? p.qs.filter(q => redo.has(q.n))
-  : p.qs.filter(q => !q.exp && !q.note && !q.void && !q.alt && !sk.has(q.n));
+  : p.qs.filter(q => !q.exp && noteOk(pid, q) && !q.void && !q.alt && !sk.has(q.n));
 if (has('--list')) { console.log(JSON.stringify(todo.map(q => ({ n: q.n, fig: !!q.fig })))); process.exit(0); }
 if (has('--skip-fig')) todo = todo.filter(q => !q.fig);
 if (only) todo = todo.filter(q => only.has(q.n));

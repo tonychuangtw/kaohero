@@ -81,12 +81,21 @@ release() {
   if [ "$(js 'x.ready' "$st")" != true ]; then
     left=$(js 'x.left' "$st")
     if [ "$left" = 0 ]; then   # 詳解寫完但有修法命中題沒核（release-next 的 law，2026-12-19 夜檢）
-      say "⏸ 每日小更新：今天沒放。下一組「$name」有 $(js 'x.law' "$st") 題引的法條修過、內文提到改動處，還沒核對；本線核完（law-review.py --ok）隔天早上 7 點自動上架。名單：node tools/release-next.js --law --json $(js 'x.pids.join(" ")' "$st")"
+      # 線改成 blocked 時不會自己醒來核，所以順延就叫線；同一組連 2 天順延改報 🔴（2026-12-21 夜檢 12/20）
+      local hold="$CACHE/kaohero-release-lawhold" today="${RELEASE_TODAY:-$(TZ=Asia/Taipei date +%F)}" hn=1 hname hcnt hday
+      [ -f "$hold" ] && IFS=$'\t' read -r hname hcnt hday < "$hold"
+      if [ "${hname:-}" = "$name" ]; then hn=${hcnt:-1}; [ "${hday:-}" != "$today" ] && hn=$((hn + 1)); fi
+      local lawn=$(js 'x.law' "$st") lst="node tools/release-next.js --law --json $(js 'x.pids.join(" ")' "$st")" icon="⏸"
+      [ "$hn" -ge 2 ] && icon="🔴"
+      say "$icon 每日小更新：今天沒放$([ "$hn" -ge 2 ] && echo "（同一組已連 $hn 天）")。下一組「$name」有 $lawn 題引的法條修過、內文提到改動處，還沒核對；已叫本線核，核完（law-review.py --ok）隔天早上 7 點自動上架。名單：$lst"
+      [ $DRY = 1 ] || { printf '%s\t%s\t%s\n' "$name" "$hn" "$today" > "$hold"
+        bash "$WAKE" kaohero --say "系統派工（daily-release）：待上架下一組「$name」有 $lawn 題引的法條修過還沒核，今天沒上架$([ "$hn" -ge 2 ] && echo "（已連 $hn 天）")。請用 $lst 看名單，python3 tools/law-review.py <pid> 逐題核，改完或確認沒問題就 law-review.py --ok，build-index、test、commit，本線頻道回報。" >/dev/null 2>&1 || log "叫線失敗"; }
       return 0
     fi
     say "⏸ 每日小更新：今天沒放。下一組「$name」還有 $left 題詳解沒寫完，寫完的隔天早上 7 點自動上架。"
     return 0
   fi
+  [ $DRY = 1 ] || rm -f "$CACHE/kaohero-release-lawhold"
   [ $DRY = 1 ] && { echo "（--dry）會放：$(node tools/release-next.js --peek "$PER_DAY")"; return 0; }
 
   cp tools/release-queue.json "$TMP/queue.json"
@@ -112,7 +121,7 @@ release() {
 
   ok=0
   for i in 1 2 3; do
-    git add "${PATHS_GIT[@]}" 2>> "$TMP/git.txt" \
+    bash tools/gadd.sh "${PATHS_GIT[@]}" 2>> "$TMP/git.txt" \
       && git commit -q -m "每日小更新：上架 $NAME（$n 卷、$nq 題）" >> "$TMP/git.txt" 2>&1 && { ok=1; break; }
     sleep "$WAIT"
   done

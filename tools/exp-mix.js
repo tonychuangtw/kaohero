@@ -6,6 +6,7 @@
      格式不過的題丟掉（不拖累整批）。stdout 印沒寫成的卷，exp-worker 之後改成單卷寫 */
 const fs = require('fs'), path = require('path'), { spawnSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '..'), FIG = process.env.EXP_FIG_ROOT || ROOT, L = 'ABCD';
+const noteOk = require('./exp-rejudge')(ROOT);   // 名單內的勘誤題要重判（exp-rejudge.js）
 const { isForeignProse } = require('./exp-lang.js');
 const KHPrev = require('../js/prev.js'), prevLines = require('./prev-lines.js');
 const [cmd, mapf, ...rest] = process.argv.slice(2);
@@ -20,7 +21,7 @@ if (cmd === 'dump') {
     const p = window.APP_EXAM_PAPERS[pid], sk = new Set((skips[pid] || []).map(s => s.n));
     ex = ex || p.qs.find(q => q.exp && !q.fig && !isForeignProse(q.exp));
     let last = null;
-    for (const q of p.qs.filter(q => !q.exp && !q.note && !q.void && !q.alt && !sk.has(q.n))) {
+    for (const q of p.qs.filter(q => !q.exp && noteOk(pid, q) && !q.void && !q.alt && !sk.has(q.n))) {
       map.push({ pid, n: q.n });
       body.push('', `（出自：${p.title}）`);
       if (q.psg && q.psg !== last) { body.push('【文章】' + q.psg); last = q.psg; }
