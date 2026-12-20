@@ -76674,7 +76674,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作",
   "label": "114 年第二次　社會工作",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -77780,7 +77780,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作",
   "label": "107 年第一次　社會工作",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -77948,7 +77948,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作研究方法",
   "label": "107 年第二次　社會工作研究方法",
   "n": 40,
-  "exp": 37,
+  "exp": 38,
   "mins": 120
  },
  {
