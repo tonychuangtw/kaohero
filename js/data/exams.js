@@ -31846,7 +31846,7 @@ window.APP_EXAMS = [
   "subjName": "基礎言語科學",
   "label": "115 年　基礎言語科學",
   "n": 50,
-  "exp": 47,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -31860,7 +31860,7 @@ window.APP_EXAMS = [
   "subjName": "神經性溝通障礙學",
   "label": "115 年　神經性溝通障礙學",
   "n": 50,
-  "exp": 46,
+  "exp": 47,
   "mins": 60
  },
  {
@@ -31874,7 +31874,7 @@ window.APP_EXAMS = [
   "subjName": "兒童語言障礙學",
   "label": "115 年　兒童語言障礙學",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -31902,7 +31902,7 @@ window.APP_EXAMS = [
   "subjName": "構音與語暢障礙學",
   "label": "115 年　構音與語暢障礙學",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -78018,7 +78018,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作直接服務",
   "label": "106 年第一次　社會工作直接服務",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -78074,7 +78074,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作",
   "label": "106 年第二次　社會工作",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -78970,7 +78970,7 @@ window.APP_EXAMS = [
   "subjName": "不動產經紀相關法規概要",
   "label": "115 年　不動產經紀人　不動產經紀相關法規概要",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
