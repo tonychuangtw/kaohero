@@ -23026,7 +23026,7 @@ window.APP_EXAMS = [
   "subjName": "醫學分子檢驗學與臨床鏡檢學",
   "label": "111 年第一次　醫學分子檢驗學與臨床鏡檢學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -23516,7 +23516,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血清免疫學與臨床病毒學",
   "label": "108 年第一次　臨床血清免疫學與臨床病毒學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -31720,7 +31720,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "115 年　基本護理學與護理行政",
   "n": 50,
-  "exp": 47,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -42654,7 +42654,7 @@ window.APP_EXAMS = [
   "subjName": "民法（法制組）",
   "label": "114 年　三等　民法（法制組）",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -67476,7 +67476,7 @@ window.APP_EXAMS = [
   "subjName": "綜合法政知識與英文",
   "label": "114 年　三等　綜合法政知識與英文",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -67490,7 +67490,7 @@ window.APP_EXAMS = [
   "subjName": "公民與英文",
   "label": "114 年　五等　公民與英文",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -67504,7 +67504,7 @@ window.APP_EXAMS = [
   "subjName": "法學大意",
   "label": "114 年　五等　法學大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -67532,7 +67532,7 @@ window.APP_EXAMS = [
   "subjName": "資料處理大意",
   "label": "114 年　五等　資料處理大意",
   "n": 40,
-  "exp": 34,
+  "exp": 38,
   "mins": 60
  },
  {
