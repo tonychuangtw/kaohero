@@ -31972,7 +31972,7 @@ window.APP_EXAMS = [
   "subjName": "聽覺輔具原理與實務學",
   "label": "115 年　聽覺輔具原理與實務學",
   "n": 50,
-  "exp": 47,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -31986,7 +31986,7 @@ window.APP_EXAMS = [
   "subjName": "聽覺與平衡系統之創健與復健學",
   "label": "115 年　聽覺與平衡系統之創健與復健學",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -32000,7 +32000,7 @@ window.APP_EXAMS = [
   "subjName": "聽語溝通障礙學",
   "label": "115 年　聽語溝通障礙學",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -58558,7 +58558,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學大意",
   "label": "102 年　初等考試　經濟學大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
