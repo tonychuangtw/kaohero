@@ -31580,7 +31580,7 @@ window.APP_EXAMS = [
   "subjName": "呼吸器原理及應用",
   "label": "115 年　呼吸器原理及應用",
   "n": 80,
-  "exp": 74,
+  "exp": 79,
   "mins": 60
  },
  {
