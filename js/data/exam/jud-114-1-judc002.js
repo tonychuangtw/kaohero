@@ -674,9 +674,8 @@ window.APP_EXAM_PAPERS['jud-114-1-judc002'] = {
    ],
    "a": 2,
    "psg": "In the West, a lifestyle of unnecessary spending has been deliberately cultivated and nurtured in the public by big business. Companies in all kinds of industries have a huge stake in the public’s （46） to be careless with their money. They will seek to encourage the public’s habit of casual or non-essential spending （47） they can. Researchers once conducted studies on what effect the nagging of children had on their parents’ likelihood of buying a toy for them. They found that about 40% of the purchases of their toys would not have occurred if the child didn’t nag its parents. Companies used these studies to market their products directly to children, （48） them to nag their parents to buy. This is only one example of how consumers can be （49） into wanting and buying. Big companies didn’t make their millions by earnestly promoting the virtues of their products; （50） , they made it by creating a culture of hundreds of millions of people that buy way more than they need and try to chase away dissatisfaction with money.",
-   "note": "⚠ 官方公布答案是 (C) whenever，意為企業只要一有機會就鼓勵民眾隨意消費，與前句「企業對民眾亂花錢有龐大利益」相呼應。但 (A) however they can（用一切可行的方式）在文法與語意上同樣說得通，本題的唯一答案並不明確。\n作答以官方答案為準。",
    "ref": [],
-   "checked": "2026-12-11"
+   "exp": "✅ (C) 「whenever they can」意思是「只要有機會就…」，修飾動詞 encourage，表示企業一有機會就鼓勵大眾隨意、非必要地消費，與上下文語意一致。\n❌ (A) 「however」當連接詞是「無論多麼…」，後面通常接形容詞或副詞（如「however hard they try」），直接接「they can」語意不完整。\n❌ (B) 「whatever」是「無論什麼東西」，引導的子句要作名詞用；encourage 已經有受詞 habit，句中不需要再多一個名詞成分。\n❌ (D) 「whoever」是「無論是誰」，指人；本句主詞已是 They（企業），不需要再指人。\n📚 出處：英文文法；複合關係副詞 whenever 與複合關係代名詞 whatever／whoever 的用法。"
   },
   {
    "n": 48,

@@ -47162,7 +47162,7 @@ window.APP_EXAMS = [
   "subjName": "會計學",
   "label": "108 年　三等　會計學",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -53154,7 +53154,7 @@ window.APP_EXAMS = [
   "subjName": "資料處理大意",
   "label": "102 年　五等　資料處理大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -67868,7 +67868,7 @@ window.APP_EXAMS = [
   "subjName": "航海學大意與輪機學大意",
   "label": "115 年　五等　航海學大意與輪機學大意",
   "n": 40,
-  "exp": 36,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -68092,7 +68092,7 @@ window.APP_EXAMS = [
   "subjName": "公民與英文",
   "label": "114 年　五等　公民與英文",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
