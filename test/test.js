@@ -324,6 +324,19 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh',
   ok(!r.bad.length, '收錄範圍：' + r.bad.join('；'));
 }
 
+// 靜態頁年份不准寫成「民國 115 至 115 年」（起訖同年只寫一年；2026-12-21 夜檢，修法在 build-pages.js 的 yr()）
+{
+  const bad = [];
+  ['exam', 'mock', 'answer', 'essay'].forEach(d => {
+    const dir = path.join(ROOT, d); if (!fs.existsSync(dir)) return;
+    const files = [path.join(dir, 'index.html')].concat(fs.readdirSync(dir).map(f => path.join(dir, f, 'index.html')));
+    files.forEach(f => { if (!fs.existsSync(f)) return;
+      const m = fs.readFileSync(f, 'utf8').match(/(\d{2,3})\s*(?:至|～|~|-)\s*\1\s*年/);
+      if (m) bad.push(path.relative(ROOT, f) + '「' + m[0] + '」'); });
+  });
+  ok(!bad.length, '靜態頁年份起訖同年（' + bad.length + ' 頁，改 build-pages.js 的 yr() 後全量重產）：' + bad.slice(0, 5).join('、'));
+}
+
 // PROGRESS 的 VALIDATION 不准寫死題數／卷數（會跟 exp-stats、案子頁變成三套數字；2026-12-19 夜檢 data-quality）
 {
   const v = (fs.readFileSync(path.join(ROOT, 'PROGRESS.md'), 'utf8').split('\n').find(l => l.startsWith('VALIDATION:')) || '');

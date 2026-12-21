@@ -97,7 +97,7 @@ const SRC_NOTE = '<p class="kfine">題目來源：<a href="https://wwwq.moex.gov
 function pageHtml(k, e, ps) {
   const url = SITE + '/essay/' + e.f + '/';
   const yrs = ps.map(p => p.roc);
-  const span = Math.min(...yrs) + '～' + Math.max(...yrs);
+  const y0 = Math.min(...yrs), y1 = Math.max(...yrs), span = y0 === y1 ? '' + y0 : y0 + '～' + y1;   // 同年只寫一年（12/21 夜檢）
   const title = e.name + ' 申論題歷屆試題與參考架構（' + lab(e) + '）｜考英雄';
   const nref = ps.reduce((s, p) => s + p.qs.filter(q => q.ref).length, 0);
   const desc = lab(e) + '「' + e.name + '」申論題，民國 ' + span + ' 年共 ' + e.nq + ' 題原題，' +

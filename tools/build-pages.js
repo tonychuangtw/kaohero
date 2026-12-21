@@ -210,7 +210,7 @@ function pageHtml(e, paper) {
   out.push('<p class="kfine">題目與標準答案來源：<a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandA.aspx" rel="noopener">考選部考畢試題查詢平臺</a>（政府資訊公開資料）。' +
     '最後更新：<time datetime="' + TODAY + '">' + TODAY + '</time>。</p>');
   out.push('</main>');
-  out.push('<footer class="kft"><a href="/">考英雄首頁</a>　·　<a href="/#/exams">考試題庫總覽</a>　·　<a href="/#/about">使用說明</a></footer>');
+  out.push('<footer class="kft"><a href="/">考英雄首頁</a>　·　<a href="/exam/">全部題庫</a>　·　<a href="/#/about">使用說明</a></footer>');
   out.push(SHELL.HIT + SHELL.CLARITY + '</body></html>');
   return out.join('\n');
 }
@@ -308,6 +308,8 @@ function indexHtml() {
 /* 各考試頁 exam/<考試>/index.html：依年度列出該考試全部考卷。
    首頁 → 考試頁 → 卷頁 三層都是一般連結，Google 不必靠 sitemap 才找得到卷頁；
    也是「高普考考古題 115」這類搜尋的落地頁。 */
+/* 年份區間：起訖同一年只寫「民國 115 年」，不寫「115 至 115 年」（12/21 每晚檢視） */
+const yr = (lo, hi, sep) => lo === hi ? '民國 ' + lo + ' 年' : '民國 ' + lo + sep + hi + ' 年';
 function hubHtml(h) {
   const { x, list } = h;
   const name = hubName(x);
@@ -316,9 +318,9 @@ function hubHtml(h) {
   const lo = Math.min(...years), hi = Math.max(...years);
   const nq = list.reduce((s, e) => s + e.n, 0), nx = list.reduce((s, e) => s + e.exp, 0);
   const subjs = new Set(list.map(e => e.subj)).size;
-  const title = name + '考古題詳解（民國 ' + lo + '～' + hi + ' 年，' + fmt(list.length) + ' 卷）｜考英雄';
-  const desc = name + '歷屆考古題 ' + fmt(list.length) + ' 卷、' + fmt(nq) + ' 題，民國 ' + lo + ' 至 ' + hi +
-    ' 年，每卷附考選部公布的標準答案與本站自撰的逐題詳解，可免費線上模擬考、答完立即看解答。';
+  const title = name + '考古題詳解（' + yr(lo, hi, '～') + '，' + fmt(list.length) + ' 卷）｜考英雄';
+  const desc = name + '歷屆考古題 ' + fmt(list.length) + ' 卷、' + fmt(nq) + ' 題，' + yr(lo, hi, ' 至 ') +
+    '，每卷附考選部公布的標準答案與本站自撰的逐題詳解，可免費線上模擬考、答完立即看解答。';
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: '考英雄', item: SITE + '/' },
@@ -329,7 +331,7 @@ function hubHtml(h) {
   const out = shellHead(title, desc, url, ld, '/exam/', !keepExam(x.id));
   out.push('<nav class="kbc" aria-label="麵包屑"><a href="/">首頁</a> › <a href="/exam/">全部題庫</a> › <span>' + esc(name) + '考古題</span></nav>');
   out.push('<h1>' + esc(name) + '考古題與詳解</h1>');
-  out.push('<p class="klead">收錄民國 ' + lo + ' 至 ' + hi + ' 年' + esc(name) + '考古題 <b>' + fmt(list.length) + '</b> 卷、<b>' + fmt(nq) +
+  out.push('<p class="klead">收錄' + yr(lo, hi, ' 至 ') + esc(name) + '考古題 <b>' + fmt(list.length) + '</b> 卷、<b>' + fmt(nq) +
     '</b> 題，涵蓋 ' + subjs + ' 個科目。標準答案取自考選部「考畢試題查詢平臺」，其中 <b>' + fmt(nx) +
     '</b> 題附有本站自撰的逐題詳解：說明正解理由、逐一點出其他選項錯在哪，並標註出處。點進任一卷可看全部題目與解答，或直接線上模擬考。</p>');
   out.push('<p class="kcta"><a class="kbtn" href="/mock/' + esc(x.id) + '/">▶ ' + esc(name) + '線上模擬考（' + subjs + ' 科，照正式題數限時）</a></p>');
@@ -382,11 +384,11 @@ function mockHtml(h) {
   const stages = mockStages(h);
   const nsub = stages.reduce((t, st) => t + st.subs.length, 0);
   const title = name + '線上模擬考｜免費限時、照正式題數，' + nsub + ' 科歷屆考古題｜考英雄';
-  const desc = name + '線上模擬考：' + nsub + ' 個科目，從民國 ' + lo + '～' + hi + ' 年 ' + fmt(list.length) +
+  const desc = name + '線上模擬考：' + nsub + ' 個科目，從' + yr(lo, hi, '～') + ' ' + fmt(list.length) +
     ' 卷考古題隨機抽題，照正式題數與時間限時作答，交卷整卷批改、附逐題詳解與弱點診斷。免費、免註冊。';
   const faq = [
     [name + '模擬考的題目從哪裡來？',
-     '全部來自考選部公布的' + name + '歷屆試題：民國 ' + lo + ' 至 ' + hi + ' 年共 ' + fmt(list.length) + ' 卷、' + fmt(nq) +
+     '全部來自考選部公布的' + name + '歷屆試題：' + yr(lo, hi, ' 至 ') + '共 ' + fmt(list.length) + ' 卷、' + fmt(nq) +
      ' 題，標準答案以考選部公告為準（含更正答案與送分題）。其中 ' + fmt(nx) + ' 題附有本站自撰的逐題詳解。'],
     ['一次考幾題、考多久？',
      '預設「全真規格」：照該科最近一次正式考試的題數與作答時間（各科規格列在上方）。時間不夠可選「半卷」（題數與時間各減半），或「20 題速刷」。'],
@@ -409,8 +411,8 @@ function mockHtml(h) {
   const out = shellHead(title, desc, url, ld, '/mock/', !keepExam(h.x.id));
   out.push('<nav class="kbc" aria-label="麵包屑"><a href="/">首頁</a> › <a href="/mock/">線上模擬考</a> › <span>' + esc(name) + '模擬考</span></nav>');
   out.push('<h1>' + esc(name) + '線上模擬考</h1>');
-  out.push('<p class="klead">' + esc(x.note || '') + (x.note ? '。' : '') + '下面 ' + nsub + ' 個科目，每科都從民國 ' + lo + '～' + hi +
-    ' 年的歷屆考古題隨機抽題，照正式題數與時間限時作答；作答中不顯示答案，交卷後整卷批改。</p>');
+  out.push('<p class="klead">' + esc(x.note || '') + (x.note ? '。' : '') + '下面 ' + nsub + ' 個科目，每科都從' + yr(lo, hi, '～') +
+    '的歷屆考古題隨機抽題，照正式題數與時間限時作答；作答中不顯示答案，交卷後整卷批改。</p>');
   out.push('<p class="kcta"><a class="kbtn" href="/#/mock/' + esc(x.id) + '">▶ 開始' + esc(name) + '模擬考</a></p>');
   stages.forEach(st => {
     out.push('<h2>' + esc(st.name) + (st.note ? '<span class="kmut">　' + esc(st.note) + '</span>' : '') + '</h2>');
