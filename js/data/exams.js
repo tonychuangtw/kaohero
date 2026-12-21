@@ -20170,7 +20170,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "115 年第三次　內外科護理學",
   "n": 50,
-  "exp": 50,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -20184,7 +20184,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "115 年第三次　產兒科護理學",
   "n": 50,
-  "exp": 50,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -24930,7 +24930,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "114 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -26400,7 +26400,7 @@ window.APP_EXAMS = [
   "subjName": "心肺疾病與小兒疾病物理治療學",
   "label": "105 年第一次　心肺疾病與小兒疾病物理治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -29886,7 +29886,7 @@ window.APP_EXAMS = [
   "subjName": "膳食療養學",
   "label": "109 年第一次　膳食療養學",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -31342,7 +31342,7 @@ window.APP_EXAMS = [
   "subjName": "放射線治療原理與技術學",
   "label": "115 年第二次　放射線治療原理與技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -31370,7 +31370,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "114 年第一次　基礎醫學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -31426,7 +31426,7 @@ window.APP_EXAMS = [
   "subjName": "放射線治療原理與技術學",
   "label": "114 年第一次　放射線治療原理與技術學",
   "n": 80,
-  "exp": 77,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -31454,7 +31454,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "114 年第二次　基礎醫學",
   "n": 80,
-  "exp": 76,
+  "exp": 75,
   "mins": 60
  },
  {
@@ -31538,7 +31538,7 @@ window.APP_EXAMS = [
   "subjName": "心肺基礎醫學",
   "label": "115 年　心肺基礎醫學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -31552,7 +31552,7 @@ window.APP_EXAMS = [
   "subjName": "基礎呼吸治療學",
   "label": "115 年　基礎呼吸治療學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -31566,7 +31566,7 @@ window.APP_EXAMS = [
   "subjName": "呼吸治療儀器設備學",
   "label": "115 年　呼吸治療儀器設備學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -31580,7 +31580,7 @@ window.APP_EXAMS = [
   "subjName": "呼吸器原理及應用",
   "label": "115 年　呼吸器原理及應用",
   "n": 80,
-  "exp": 79,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -31594,7 +31594,7 @@ window.APP_EXAMS = [
   "subjName": "重症呼吸治療學",
   "label": "115 年　重症呼吸治療學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -31608,7 +31608,7 @@ window.APP_EXAMS = [
   "subjName": "呼吸疾病學",
   "label": "115 年　呼吸疾病學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -31748,7 +31748,7 @@ window.APP_EXAMS = [
   "subjName": "獸醫普通疾病學",
   "label": "115 年　獸醫普通疾病學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -32112,7 +32112,7 @@ window.APP_EXAMS = [
   "subjName": "行為聽力學",
   "label": "115 年　行為聽力學",
   "n": 50,
-  "exp": 49,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -36900,7 +36900,7 @@ window.APP_EXAMS = [
   "subjName": "稅務法規概要",
   "label": "110 年　普通考試　稅務法規概要",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -47330,7 +47330,7 @@ window.APP_EXAMS = [
   "subjName": "會計學",
   "label": "108 年　三等　會計學",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -53322,7 +53322,7 @@ window.APP_EXAMS = [
   "subjName": "資料處理大意",
   "label": "102 年　五等　資料處理大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -63038,7 +63038,7 @@ window.APP_EXAMS = [
   "subjName": "消防與災害防救法規概要（一般警察・消防警察人員組）",
   "label": "109 年　四等考試　消防與災害防救法規概要（一般警察・消防警察人員組）",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -63948,7 +63948,7 @@ window.APP_EXAMS = [
   "subjName": "消防與災害防救法規",
   "label": "107 年　三等考試　消防與災害防救法規",
   "n": 25,
-  "exp": 23,
+  "exp": 22,
   "mins": 75
  },
  {
@@ -65432,7 +65432,7 @@ window.APP_EXAMS = [
   "subjName": "消防與災害防救法規概要（一般警察・消防警察人員組）",
   "label": "105 年　四等考試　消防與災害防救法規概要（一般警察・消防警察人員組）",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -67714,7 +67714,7 @@ window.APP_EXAMS = [
   "subjName": "計算機大意",
   "label": "114 年　五等　計算機大意",
   "n": 40,
-  "exp": 38,
+  "exp": 37,
   "mins": 60
  },
  {
@@ -80300,7 +80300,7 @@ window.APP_EXAMS = [
   "subjName": "稅務相關法規概要",
   "label": "108 年　記帳士　稅務相關法規概要",
   "n": 50,
-  "exp": 49,
+  "exp": 48,
   "mins": 60
  },
  {
