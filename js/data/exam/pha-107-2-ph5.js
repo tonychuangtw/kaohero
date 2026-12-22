@@ -965,7 +965,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
     "170"
    ],
    "a": 1,
-   "exp": "✅ (B) 依 Friedewald 公式：LDL-C＝T-CHO−HDL-C−TG/5＝250−65−35＝150 mg/dL。\n❌ (A) 140 mg/dL 為三酸甘油酯項換算錯誤。\n❌ (C) 160 mg/dL 未扣除足額。\n❌ (D) 170 mg/dL 漏算了三酸甘油酯項。\n📚 出處：NCEP ATP III"
+   "exp": "✅ (B) 依 Friedewald 公式：LDL-C＝T-CHO−HDL-C−TG/5＝250−65−35＝150 mg/dL。\n❌ (A) 140 mg/dL 為三酸甘油酯項換算錯誤。\n❌ (C) 160 mg/dL 未扣除足額。\n❌ (D) 170 mg/dL 比公式結果高出 20，與算式不符（即使完全漏扣 TG/5 也是 185 mg/dL）。\n📚 出處：NCEP ATP III"
   },
   {
    "n": 69,

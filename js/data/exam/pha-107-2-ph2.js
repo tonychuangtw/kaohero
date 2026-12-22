@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph2'] = {
     "PvI"
    ],
    "a": 1,
-   "exp": "✅ (B) 限制酶命名取屬名首字母大寫加種名前兩個小寫字母，再以羅馬數字表示序號：Proteus vulgaris → PvuI。\n❌ (A) PrvI 取了三個種名字母。\n❌ (C) ProvI 命名規則錯誤。\n❌ (D) PvI 只取一個種名字母。\n📚 出處：分子生物學—限制酶命名法"
+   "exp": "✅ (B) 限制酶命名取屬名首字母大寫加種名前兩個小寫字母，再以羅馬數字表示序號：Proteus vulgaris → PvuI。\n❌ (A) PrvI 取了屬名兩個字母（Pr）與種名一個字母（v），不合規則。\n❌ (C) ProvI 命名規則錯誤。\n❌ (D) PvI 只取一個種名字母。\n📚 出處：分子生物學—限制酶命名法"
   },
   {
    "n": 42,

@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
     "作用在Benzodiazepine-1受體"
    ],
    "a": 1,
-   "exp": "✅ (B) buspirone 是 5-HT1A 受體的部分致效劑，無鎮靜與成癮性。\n❌ (A) 延長氯離子通道開放時間是苯二氮平類的作用。\n❌ (C) 作用於褪黑激素受體的是 ramelteon。\n❌ (D) 它不作用於苯二氮平結合位。\n📚 出處：Katzung, Anxiolytic Drugs"
+   "exp": "✅ (B) buspirone 是 5-HT1A 受體的部分致效劑，無鎮靜與成癮性。\n❌ (A) 延長氯離子通道開放時間是巴比妥類的作用（苯二氮平類是增加通道開啟的頻率），buspirone 不作用於此通道。\n❌ (C) 作用於褪黑激素受體的是 ramelteon。\n❌ (D) 它不作用於苯二氮平結合位。\n📚 出處：Katzung, Anxiolytic Drugs"
   },
   {
    "n": 31,

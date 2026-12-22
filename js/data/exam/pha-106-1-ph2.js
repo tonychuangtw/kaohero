@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph2'] = {
     "氣相層析－電子捕捉偵測法（gas chromatography－electron capture detection）"
    ],
    "a": 3,
-   "exp": "✅ (D) 甲基汞可衍生化為揮發性化合物，以氣相層析搭配對鹵素／電負性物質極靈敏的電子捕捉偵測器分析。\n❌ (A) 放射免疫分析用於大分子。\n❌ (B) 原子吸收測的是總汞，無法區分有機汞的化學形態。\n❌ (C) 液相層析電化學偵測的靈敏度與專一性不及此法。\n📚 出處：Skoog, Analytical Toxicology"
+   "exp": "✅ (D) 甲基汞可衍生化為揮發性化合物，以氣相層析搭配對鹵素／電負性物質極靈敏的電子捕捉偵測器分析。\n❌ (A) 放射免疫分析需有對分析物具專一性的抗體與放射標記物，多用於荷爾蒙與藥物，不是甲基汞的常規測定法。\n❌ (B) 原子吸收測的是總汞，無法區分有機汞的化學形態。\n❌ (C) 液相層析電化學偵測的靈敏度與專一性不及此法。\n📚 出處：Skoog, Analytical Toxicology"
   },
   {
    "n": 5,
@@ -267,7 +267,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph2'] = {
     "55.6"
    ],
    "a": 1,
-   "exp": "✅ (B) 酸價定義為中和 1 g 樣品所需氫氧化鉀的毫克數；0.1 N KOH 每毫升含 5.61 mg KOH，故係數為 5.61。\n❌ (A) 3.94 不對應任何常數。\n❌ (C) 6.51 非此係數。\n❌ (D) 55.6 是 1 N 對應的十倍值誤用。\n📚 出處：中華藥典—酸價測定法"
+   "exp": "✅ (B) 酸價定義為中和 1 g 樣品所需氫氧化鉀的毫克數；0.1 N KOH 每毫升含 5.61 mg KOH，故係數為 5.61。\n❌ (A) 3.94 不對應任何常數。\n❌ (C) 6.51 非此係數。\n❌ (D) 55.6 不是此係數；即使改用 1 N KOH，每毫升所含 KOH 也是 56.1 mg。\n📚 出處：中華藥典—酸價測定法"
   },
   {
    "n": 19,
@@ -605,7 +605,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph2'] = {
     "stigmasterol"
    ],
    "a": 0,
-   "exp": "✅ (A) 紫杉醇可由紅豆杉針葉中含量較高的 10-去乙醯漿果赤黴素 III（baccatin III）半合成而得，解決天然資源不足的問題。\n❌ (B) procaine 是局部麻醉劑。\n❌ (C) 水楊苷是柳皮的成分。\n❌ (D) 豆固醇是半合成類固醇的原料。\n📚 出處：Trease and Evans' Pharmacognosy—Taxus"
+   "exp": "✅ (A) 紫杉醇可由漿果赤黴素 III（baccatin III）在 C13 接上側鏈半合成而得；baccatin III 又可由紅豆杉針葉中含量較高的 10-去乙醯漿果赤黴素 III（10-deacetylbaccatin III）乙醯化取得，解決天然資源不足的問題。\n❌ (B) procaine 是局部麻醉劑。\n❌ (C) 水楊苷是柳皮的成分。\n❌ (D) 豆固醇是半合成類固醇的原料。\n📚 出處：Trease and Evans' Pharmacognosy—Taxus"
   },
   {
    "n": 43,

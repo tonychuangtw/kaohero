@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph5'] = {
     "258"
    ],
    "a": 2,
-   "exp": "✅ (C) Friedewald 公式：LDL-C＝總膽固醇 − HDL-C − (TG／5)＝290 − 32 − 45＝213 mg/dL。\n❌ (A) 97 mg/dL 與計算結果差距甚遠。\n❌ (B) 193 mg/dL 是把 TG 除以 3 之類的誤算。\n❌ (D) 258 mg/dL 為未扣除 HDL 與 VLDL 所得。\n📚 出處：NCEP ATP III；Friedewald equation"
+   "exp": "✅ (C) Friedewald 公式：LDL-C＝總膽固醇 − HDL-C − (TG／5)＝290 − 32 − 45＝213 mg/dL。\n❌ (A) 97 mg/dL 與計算結果差距甚遠。\n❌ (B) 193 mg/dL 等於 TG 減 HDL-C（225 − 32），並非公式所得的 LDL-C。\n❌ (D) 258 mg/dL 為只扣除 HDL-C（290 − 32）、漏扣 VLDL（TG／5＝45）所得。\n📚 出處：NCEP ATP III；Friedewald equation"
   },
   {
    "n": 74,

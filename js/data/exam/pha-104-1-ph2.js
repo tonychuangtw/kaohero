@@ -1092,7 +1092,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph2'] = {
     "Tubocurarine"
    ],
    "a": 3,
-   "exp": "✅ (D) tubocurarine 是雙苄基異奎啉類生物鹼。\n❌ (A) emetine 屬苄基異奎啉衍生的吐根鹼類。\n❌ (B) berberine 屬原小檗鹼型（單一異奎啉系）。\n❌ (C) 嗎啡屬菲類（苄基異奎啉衍生），不是雙分子型。\n📚 出處：Trease and Evans' Pharmacognosy"
+   "exp": "✅ (D) tubocurarine 是雙苄基異奎啉類生物鹼。\n❌ (A) emetine 屬單萜類異奎啉的吐根鹼類，由 dopamine 與 secologanin 生合成，不含苄基異奎啉單元。\n❌ (B) berberine 屬原小檗鹼型（單一異奎啉系）。\n❌ (C) 嗎啡屬菲類（苄基異奎啉衍生），不是雙分子型。\n📚 出處：Trease and Evans' Pharmacognosy"
   },
   {
    "n": 78,

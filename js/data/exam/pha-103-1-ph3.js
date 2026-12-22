@@ -168,7 +168,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph3'] = {
    ],
    "a": 0,
    "fig": "img/q/103020_310_44_11.webp",
-   "exp": "✅ (A) 圖中 B 曲線是一條通過原點的直線，代表剪切速率與剪應力成正比、黏度為定值，即 Newtonian flow（牛頓流體，如水、甘油、稀醇溶液）。\n❌ (B) Plastic flow 必須先超過降伏值（yield value）才開始流動，曲線在剪應力軸上有截距，對應圖中 C 曲線，不是通過原點的 B。\n❌ (C) Pseudoplastic flow（假塑性、剪切稀化）自原點出發但向剪切速率軸彎曲，黏度隨剪應力增加而下降，對應圖中 A 曲線。\n❌ (D) Dilatant flow（膨脹性、剪切增稠）曲線向剪應力軸彎曲（上凹），黏度隨剪應力增加而上升，對應圖中 D 曲線。\n📚 出處：Martin's Physical Pharmacy—Rheology（Newtonian 與 non-Newtonian 流動曲線判讀）"
+   "exp": "✅ (A) 圖中 B 曲線是一條通過原點的直線，代表剪切速率與剪應力成正比、黏度為定值，即 Newtonian flow（牛頓流體，如水、甘油、稀醇溶液）。\n❌ (B) Plastic flow 必須先超過降伏值（yield value）才開始流動，曲線在剪應力軸上有截距，對應圖中 D 曲線，不是通過原點的 B。\n❌ (C) Pseudoplastic flow（假塑性、剪切稀化）約自原點出發，曲線隨剪應力增加而愈來愈陡（向剪切速率軸彎曲），黏度隨剪應力增加而下降，對應圖中 C 曲線。\n❌ (D) Dilatant flow（膨脹性、剪切增稠）自原點出發，曲線隨剪應力增加而愈來愈平（向剪應力軸彎曲），黏度隨剪應力增加而上升，對應圖中 A 曲線。\n📚 出處：Martin's Physical Pharmacy—Rheology（Newtonian 與 non-Newtonian 流動曲線判讀）"
   },
   {
    "n": 12,
@@ -280,7 +280,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph3'] = {
     "2.3"
    ],
    "a": 0,
-   "exp": "✅ (A) 300 mg 藥物置換掉 300/0.6＝500 mg 可可脂，故可可脂＝2−0.5＝1.5 g，成品＝1.5＋0.3＝1.8 g。\n❌ (B) 2.0 g 是空白栓劑的重量。\n❌ (C) 2.2 g 是把藥物直接加上去的錯誤算法。\n❌ (D) 2.3 g 同樣未考慮置換。\n📚 出處：Ansel's Pharmaceutical Calculations—Suppositories"
+   "exp": "✅ (A) 300 mg 藥物置換掉 300/0.6＝500 mg 可可脂，故可可脂＝2−0.5＝1.5 g，成品＝1.5＋0.3＝1.8 g。\n❌ (B) 2.0 g 是空白栓劑的重量。\n❌ (C) 2.2 g 比空白栓劑還重；藥物相對密度 0.6 小於 1，置換掉的可可脂比藥物重，成品應比 2 g 輕。\n❌ (D) 2.3 g 是把藥物 0.3 g 直接加到 2 g 上，未考慮置換。\n📚 出處：Ansel's Pharmaceutical Calculations—Suppositories"
   },
   {
    "n": 20,
@@ -716,7 +716,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph3'] = {
    ],
    "a": 1,
    "fig": "img/q/103020_310_44_50.webp",
-   "exp": "✅ (B) 半對數圖上終末（排除）相即黑色虛線，t=0 外插截距約 1.0 μg/mL，t=8 小時降至約 0.5 μg/mL，濃度減半所需時間為 8 小時，故排除相半衰期為 8 小時。\n❌ (A) 0.5 小時是紅色殘差線所代表的分布相（α 相）半衰期，殘差線自約 4.5 μg/mL 在 2～3 小時內衰減兩個對數單位，不是排除相半衰期。\n❌ (C) 中央室體積 Vc＝Dose／C(0)，本題未給劑量，無法由圖形算出 10 L。\n❌ (D) 實線外插回 t=0 的濃度約 5～6 μg/mL（亦等於殘差線截距 A 加上終末線截距 B），並非 4 μg/mL。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics—二室模型與殘差法（Method of Residuals）之半衰期判讀"
+   "exp": "✅ (B) 半對數圖上終末（排除）相即黑色虛線，t=0 外插截距約 1.0 μg/mL，t=8 小時降至約 0.5 μg/mL，濃度減半所需時間為 8 小時，故排除相半衰期為 8 小時。\n❌ (A) 0.5 小時是紅色殘差線所代表的分布相（α 相）半衰期，殘差線自約 4 μg/mL 在約 2.7 小時內降到 0.1 μg/mL（約 5 個半衰期），不是排除相半衰期。\n❌ (C) 中央室體積 Vc＝Dose／C(0)，本題未給劑量，無法由圖形算出 10 L。\n❌ (D) 實線在 t=0 的濃度約 5 μg/mL（等於殘差線截距 A 約 4 加上終末線截距 B 約 1），4 μg/mL 只是殘差線的截距。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics—二室模型與殘差法（Method of Residuals）之半衰期判讀"
   },
   {
    "n": 51,
@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph3'] = {
     "120"
    ],
    "a": 0,
-   "exp": "✅ (A) 半衰期由 0.5 延為 2 小時（4 倍），日劑量須降為 1/4：成人 20 mg/kg/day → 5 mg/kg/day；5 kg 即 25 mg，每 24 小時一次。\n❌ (B) 50 mg 為兩倍過量。\n❌ (C) 60 mg 更高。\n❌ (D) 120 mg 是未調整的原日劑量。\n📚 出處：Applied Therapeutics—Pediatric Dosing"
+   "exp": "✅ (A) 半衰期由 0.5 延為 2 小時（4 倍），日劑量須降為 1/4：成人 20 mg/kg/day → 5 mg/kg/day；5 kg 即 25 mg，每 24 小時一次。\n❌ (B) 50 mg 為兩倍過量。\n❌ (C) 60 mg 更高。\n❌ (D) 120 mg 甚至高於未調整的原日劑量（20 mg/kg/day × 5 kg＝100 mg），嚴重過量。\n📚 出處：Applied Therapeutics—Pediatric Dosing"
   }
  ]
 };

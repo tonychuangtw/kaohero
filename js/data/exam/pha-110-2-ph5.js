@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph5'] = {
     "須給與積極輸液補充（fluid resuscitation）"
    ],
    "a": 0,
-   "exp": "✅ (A) 本題選最不適當者。壞死性筋膜炎的關鍵治療是「早期且徹底的外科清創」，抗生素只是輔助；等抗生素無效才找外科會延誤黃金時間、大幅提高死亡率。\n❌ (B) 初始經驗性治療需涵蓋多重菌種與 MRSA，piperacillin/tazobactam＋vancomycin 是合理選擇。\n❌ (C) clindamycin 抑制細菌蛋白質合成可減少外毒素生成（Eagle effect），建議加上。\n❌ (D) 病人常合併敗血性休克，積極輸液復甦是必要處置。\n📚 出處：IDSA Skin and Soft Tissue Infections Guidelines"
+   "exp": "✅ (A) 本題選最不適當者。壞死性筋膜炎的關鍵治療是「早期且徹底的外科清創」，抗生素只是輔助；等抗生素無效才找外科會延誤黃金時間、大幅提高死亡率。\n❌ (B) 初始經驗性治療需涵蓋多重菌種與 MRSA，piperacillin/tazobactam＋vancomycin 是合理選擇。\n❌ (C) clindamycin 抑制細菌蛋白質合成可減少外毒素生成，且療效不受菌量過高影響（不像 penicillin 類會有 Eagle effect），建議加上。\n❌ (D) 病人常合併敗血性休克，積極輸液復甦是必要處置。\n📚 出處：IDSA Skin and Soft Tissue Infections Guidelines"
   },
   {
    "n": 8,

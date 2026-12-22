@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
     "126"
    ],
    "a": 0,
-   "exp": "✅ (A) 粉末本身佔體積＝60−36＝24 mL；欲得 100 mL 總體積，須加水 100−24＝76 mL。\n❌ (B) 40 mL 遠不足以達到 100 mL。\n❌ (C) 101 mL 未扣除粉末體積。\n❌ (D) 126 mL 對應的是總體積 150 mL。\n📚 出處：Ansel's Pharmaceutical Calculations"
+   "exp": "✅ (A) 粉末本身佔體積＝60−36＝24 mL；欲得 100 mL 總體積，須加水 100−24＝76 mL。\n❌ (B) 40 mL 遠不足以達到 100 mL。\n❌ (C) 101 mL 對應的是總體積 125 mL。\n❌ (D) 126 mL 對應的是總體積 150 mL。\n📚 出處：Ansel's Pharmaceutical Calculations"
   },
   {
    "n": 72,

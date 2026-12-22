@@ -1024,7 +1024,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph1'] = {
     "Estramustine phosphate"
    ],
    "a": 1,
-   "exp": "✅ (B) mechlorethamine 的氮原子鹼性最強、無吸電子取代，最容易分子內環化生成活性的氮丙啶離子。\n❌ (A) chlorambucil 的芳香環降低氮的親核性，反應較慢。\n❌ (C) cyclophosphamide 是前驅藥，須先經肝臟活化。\n❌ (D) estramustine 的雌激素部分同樣降低氮的鹼性。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (B) mechlorethamine 的氮原子鹼性最強、無吸電子取代，最容易分子內環化生成活性的氮丙啶離子。\n❌ (A) chlorambucil 的芳香環降低氮的親核性，反應較慢。\n❌ (C) cyclophosphamide 是前驅藥，須先經肝臟活化。\n❌ (D) estramustine 的氮接在胺基甲酸酯（carbamate）的羰基上，羰基拉電子而降低氮的親核性，不易環化。\n📚 出處：Foye's Principles of Medicinal Chemistry"
   },
   {
    "n": 72,

@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
     "lithium 0.6～1.2 mmol/L"
    ],
    "a": 0,
-   "exp": "✅ (A) 本題選錯誤者。digoxin 的治療濃度為 0.8～2.0 「ng/mL」（＝μg/L）；寫成 mg/L 相差一百萬倍，屬致命的單位錯誤。\n❌ (B) carbamazepine 4～12 μg/mL 換算即 0.4～1.2 mg/dL，正確。\n❌ (C) theophylline 5～15 μg/mL 換算即 0.5～1.5 mg/dL，正確。\n❌ (D) 鋰鹽維持治療的目標為 0.6～1.2 mmol/L，正確。\n📚 出處：各藥治療藥物監測建議；單位換算"
+   "exp": "✅ (A) 本題選錯誤者。digoxin 的治療濃度為 0.8～2.0 「ng/mL」（＝μg/L）；寫成 mg/L 相差一千倍，屬致命的單位錯誤。\n❌ (B) carbamazepine 4～12 μg/mL 換算即 0.4～1.2 mg/dL，正確。\n❌ (C) theophylline 5～15 μg/mL 換算即 0.5～1.5 mg/dL，正確。\n❌ (D) 鋰鹽維持治療的目標為 0.6～1.2 mmol/L，正確。\n📚 出處：各藥治療藥物監測建議；單位換算"
   },
   {
    "n": 79,

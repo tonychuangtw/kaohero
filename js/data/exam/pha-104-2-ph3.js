@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph3'] = {
     "mL/100 g"
    ],
    "a": 2,
-   "exp": "✅ (C) 重量／體積百分比（% w/v）定義為每 100 mL 溶液中所含溶質的公克數。\n❌ (A) mg/100 mL 是百萬分之一等級的表示法。\n❌ (B) 單位分子分母顛倒。\n❌ (D) 這是體積／重量百分比的形式。\n📚 出處：Ansel's Pharmaceutical Calculations"
+   "exp": "✅ (C) 重量／體積百分比（% w/v）定義為每 100 mL 溶液中所含溶質的公克數。\n❌ (A) mg/100 mL 是毫克百分比（mg%，即 mg/dL）的表示法，數值為 % w/v 單位的千分之一。\n❌ (B) 單位分子分母顛倒。\n❌ (D) 這是體積／重量百分比的形式。\n📚 出處：Ansel's Pharmaceutical Calculations"
   },
   {
    "n": 3,

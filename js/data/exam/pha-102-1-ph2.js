@@ -55,7 +55,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
     "10⁻⁷"
    ],
    "a": 2,
-   "exp": "✅ (C) 弱鹼的 Kb 須大於 10⁻⁶，滴定終點的 pH 突躍才足夠明顯而可準確判讀。\n❌ (A) 10⁻⁴ 的門檻訂得過寬。\n❌ (B) 10⁻⁵ 亦非慣用判準。\n❌ (D) Kb 小於 10⁻⁶ 時突躍不明顯，無法直接滴定。\n📚 出處：Analytical Chemistry—Acid-Base Titration"
+   "exp": "✅ (C) 弱鹼的 Kb 須大於 10⁻⁶，滴定終點的 pH 突躍才足夠明顯而可準確判讀。\n❌ (A) 10⁻⁴ 的門檻訂得過嚴，會排除仍可滴定的弱鹼。\n❌ (B) 10⁻⁵ 亦非慣用判準。\n❌ (D) Kb 小於 10⁻⁶ 時突躍不明顯，無法直接滴定。\n📚 出處：Analytical Chemistry—Acid-Base Titration"
   },
   {
    "n": 4,
@@ -465,7 +465,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
     "5"
    ],
    "a": 1,
-   "exp": "✅ (B) 填充後的空隙體積約為空管容量的七成，2.5×0.7≒1.8 mL，以 1 mL/min 流過約需 1.8 分鐘。\n❌ (A) 0.1 分鐘遠低於實際值。\n❌ (C) 2.5 分鐘是把整個空管容量誤當空隙體積。\n❌ (D) 5 分鐘高估一倍。\n📚 出處：Analytical Chemistry—HPLC Void Volume"
+   "exp": "✅ (B) 填充後的空隙體積約為空管容量的七成，2.5×0.7≒1.8 mL，以 1 mL/min 流過約需 1.8 分鐘。\n❌ (A) 0.1 分鐘遠低於實際值。\n❌ (C) 2.5 分鐘是把整個空管容量誤當空隙體積。\n❌ (D) 5 分鐘相當於流過空管容量的 2 倍，約為實際值的 2.8 倍。\n📚 出處：Analytical Chemistry—HPLC Void Volume"
   },
   {
    "n": 33,
@@ -605,7 +605,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
     "“-ine”"
    ],
    "a": 0,
-   "exp": "✅ (A) 多醣類的系統命名以「-an」結尾，如 dextran、glucan、inulin 之類的多醣衍生名。\n❌ (B) 「-in」多用於蛋白質或苷類。\n❌ (C) 「-ose」是單醣與雙醣的字尾。\n❌ (D) 「-ine」多用於生物鹼與胺類。\n📚 出處：Pharmacognosy—Carbohydrates"
+   "exp": "✅ (A) 多醣類的系統命名以「-an」結尾，如 dextran、glucan、fructan 之類的多醣衍生名。\n❌ (B) 「-in」多用於蛋白質或苷類。\n❌ (C) 「-ose」是單醣與雙醣的字尾。\n❌ (D) 「-ine」多用於生物鹼與胺類。\n📚 出處：Pharmacognosy—Carbohydrates"
   },
   {
    "n": 43,

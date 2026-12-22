@@ -212,7 +212,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph5'] = {
     "5~15 μg/mL"
    ],
    "a": 3,
-   "exp": "✅ (D) theophylline 治療氣喘的血中濃度範圍為 5～15 µg/mL（超過 20 µg/mL 易中毒）。\n❌ (A) ng/mL 濃度單位低了一千倍。\n❌ (B) mg/dL 高出十倍。\n❌ (C) µg/dL 低了十倍。\n📚 出處：Applied Therapeutics—Asthma"
+   "exp": "✅ (D) theophylline 治療氣喘的血中濃度範圍為 5～15 µg/mL（超過 20 µg/mL 易中毒）。\n❌ (A) ng/mL 濃度單位低了一千倍。\n❌ (B) mg/dL 高出十倍。\n❌ (C) µg/dL 低了一百倍。\n📚 出處：Applied Therapeutics—Asthma"
   },
   {
    "n": 15,
@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph5'] = {
     "Magnesium hydroxide"
    ],
    "a": 1,
-   "exp": "✅ (B) 校正後血鈣仍偏低而血磷偏高，含鈣的磷結合劑（醋酸鈣）可同時補鈣降磷，是優先選擇。\n❌ (A) 含鋁製劑長期使用有鋁中毒與腦病變風險。\n❌ (C) 碳酸鑭價格高，多保留給高血鈣者。\n❌ (D) 氫氧化鎂在腎衰竭病人易造成高血鎂。\n📚 出處：KDIGO CKD-MBD Guidelines"
+   "exp": "✅ (B) 校正後血鈣＝8.0＋0.8×(4.0－2.5)＝9.2 mg/dL，在正常範圍、沒有高血鈣，而血磷偏高，可優先選用含鈣的磷結合劑（醋酸鈣）降磷。\n❌ (A) 含鋁製劑長期使用有鋁中毒與腦病變風險。\n❌ (C) 碳酸鑭價格高，多保留給高血鈣者。\n❌ (D) 氫氧化鎂在腎衰竭病人易造成高血鎂。\n📚 出處：KDIGO CKD-MBD Guidelines"
   },
   {
    "n": 78,

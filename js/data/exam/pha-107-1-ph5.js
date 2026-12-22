@@ -951,7 +951,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
     "降低theophylline的劑量，並加強監測血中濃度"
    ],
    "a": 2,
-   "exp": "✅ (C) rifampin 是抗結核治療不可或缺的藥，它會強力誘導 CYP1A2 使 theophylline 失效；解法是改用其他氣喘控制藥（吸入型類固醇加長效支氣管擴張劑）。\n❌ (A) 缺少 rifampin 會大幅延長療程並增加失敗率。\n❌ (B) isoniazid 同為核心用藥，不可省略。\n❌ (D) 光靠調高劑量與監測難以應付酵素誘導造成的大幅波動。\n📚 出處：Applied Therapeutics—Tuberculosis；Drug Interactions"
+   "exp": "✅ (C) rifampin 是抗結核治療不可或缺的藥，它會強力誘導 CYP1A2 使 theophylline 失效；解法是改用其他氣喘控制藥（吸入型類固醇加長效支氣管擴張劑）。\n❌ (A) 缺少 rifampin 會大幅延長療程並增加失敗率。\n❌ (B) isoniazid 同為核心用藥，不可省略。\n❌ (D) rifampin 的酵素誘導會使 theophylline 濃度下降，再降低劑量方向相反，會使濃度更不足。\n📚 出處：Applied Therapeutics—Tuberculosis；Drug Interactions"
   },
   {
    "n": 68,

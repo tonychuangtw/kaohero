@@ -196,7 +196,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph3'] = {
     "1 cm²/s"
    ],
    "a": 0,
-   "exp": "✅ (A) 切變速率＝速度／膜厚＝20 cm/s ÷ 0.05 cm＝400 s⁻¹（單位為時間的倒數）。\n❌ (B) 1 s⁻¹ 是把兩數相除方向弄反。\n❌ (C) 切變速率的單位不是 cm²/s。\n❌ (D) 數值與單位皆錯。\n📚 出處：物理藥劑學，流變學計算"
+   "exp": "✅ (A) 切變速率＝速度／膜厚＝20 cm/s ÷ 0.05 cm＝400 s⁻¹（單位為時間的倒數）。\n❌ (B) 1 是把兩數相乘（20×0.05）的結果，切變速率應為相除。\n❌ (C) 切變速率的單位不是 cm²/s。\n❌ (D) 數值與單位皆錯。\n📚 出處：物理藥劑學，流變學計算"
   },
   {
    "n": 14,
@@ -252,7 +252,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph3'] = {
     "2.180"
    ],
    "a": 3,
-   "exp": "✅ (D) 依劑量置換因子法，栓劑總重＝空白栓劑重 −（藥量 × f）＋ 藥量＝2 −（0.5×0.67）＋0.5＝2.165 ≒ 2.18 g。\n❌ (A) 2.000 g 是完全忽略藥品所佔的體積與重量。\n❌ (B) 2.019 g 低估了藥品所增加的重量。\n❌ (C) 2.085 g 同樣不符計算結果。\n📚 出處：Ansel's Pharmaceutical Calculations，栓劑置換值"
+   "exp": "✅ (D) 依劑量置換因子法，栓劑總重＝空白栓劑重 −（藥量 × f）＋ 藥量＝2 −（0.5×0.67）＋0.5＝2.165 g，選項中以 2.180 g 最接近。\n❌ (A) 2.000 g 是完全忽略藥品所佔的體積與重量。\n❌ (B) 2.019 g 低估了藥品所增加的重量。\n❌ (C) 2.085 g 同樣不符計算結果。\n📚 出處：Ansel's Pharmaceutical Calculations，栓劑置換值"
   },
   {
    "n": 18,
@@ -946,7 +946,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph3'] = {
     "90%"
    ],
    "a": 2,
-   "exp": "✅ (C) 絕對生體可用率 F＝(AUC_po × Dose_iv)／(AUC_iv × Dose_po)＝(90×50)／(25×300)＝0.6，即 60%。\n❌ (A) 20% 未做劑量校正。\n❌ (B) 30% 是把劑量比算反。\n❌ (D) 90% 直接取 AUC 數值，未做任何換算。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，生體可用率計算"
+   "exp": "✅ (C) 絕對生體可用率 F＝(AUC_po × Dose_iv)／(AUC_iv × Dose_po)＝(90×50)／(25×300)＝0.6，即 60%。\n❌ (A) 20% 與公式計算結果不符。\n❌ (B) 30% 只算了口服的 AUC／劑量（90/300＝0.3），沒有再除以靜脈注射的 AUC／劑量（25/50＝0.5）。\n❌ (D) 90% 直接取 AUC 數值，未做任何換算。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，生體可用率計算"
   },
   {
    "n": 67,
@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph3'] = {
     "660"
    ],
    "a": 2,
-   "exp": "✅ (C) 酒精代謝為零階（Vmax 10 g/h）。5% 啤酒每 100 mL 含 5 g 酒精，故每小時攝取超過 200 mL（＞10 g）血中濃度才會持續累積；選項中大於 200 mL 的最小值為 260 mL。\n❌ (A) 100 mL/h 僅 5 g，遠低於代謝能力。\n❌ (B) 200 mL/h 恰為 10 g，與 Vmax 相等，尚可達成穩定而不持續累積。\n❌ (D) 660 mL/h 雖會累積，但不是「最少」的量。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，零階代謝"
+   "exp": "✅ (C) 酒精代謝有飽和性，最大排除速率 Vmax 為 10 g/h（＝12.8 mL/h），攝取速率達到或超過 Vmax 就無法達穩定狀態。5% 啤酒為體積百分率，每 100 mL 含 5 mL 酒精，故每小時飲用量＝12.8 mL ÷ 0.05＝256 mL，約 260 mL，血中濃度就會持續累積。\n❌ (A) 100 mL/h 僅含 5 mL（約 3.9 g）酒精，遠低於代謝能力。\n❌ (B) 200 mL/h 含 10 mL（約 7.8 g）酒精，仍低於 Vmax 的 12.8 mL/h，尚可達成穩定而不持續累積。\n❌ (D) 660 mL/h 雖會累積，但不是「最少」的量。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，零階代謝"
   },
   {
    "n": 69,
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph3'] = {
     "KM/Vmax"
    ],
    "a": 1,
-   "exp": "✅ (B) 以 V 對 V/C 作圖（Eadie-Hofstee 型），關係式為 V＝Vmax −KM(V/C)，其 Y 軸截距即為 Vmax，斜率為 −KM。\n❌ (A) 1/Vmax 是 Lineweaver-Burk 圖（1/V 對 1/C）的 Y 截距。\n❌ (C) Vmax/KM 是 Eadie-Hofstee 圖的 X 軸截距。\n❌ (D) KM/Vmax 是 Hanes-Woolf 圖的斜率相關參數。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，Michaelis-Menten 線性化作圖",
+   "exp": "✅ (B) 以 V 對 V/C 作圖（Eadie-Hofstee 型），關係式為 V＝Vmax −KM(V/C)，其 Y 軸截距即為 Vmax，斜率為 −KM。\n❌ (A) 1/Vmax 是 Lineweaver-Burk 圖（1/V 對 1/C）的 Y 截距。\n❌ (C) Vmax/KM 是 Eadie-Hofstee 圖的 X 軸截距。\n❌ (D) KM/Vmax 是 Hanes-Woolf 圖（C/V 對 C）的 Y 軸截距，也是 Lineweaver-Burk 圖的斜率。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，Michaelis-Menten 線性化作圖",
    "fig": "img/q/109020_305_33_72.webp"
   },
   {

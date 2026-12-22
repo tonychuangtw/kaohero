@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph4'] = {
     "每日提供戒菸者一些抽菸的時間，逐步減菸，以降低戒斷症狀"
    ],
    "a": 2,
-   "exp": "✅ (C) 睡眠時不需尼古丁，持續給藥會刺激中樞而造成失眠與生動的夢境。\n❌ (A) 皮膚過敏可由輪換貼片部位處理，不是移除的主因。\n❌ (B) 短期使用不至於產生明顯耐受性。\n❌ (D) 貼片的設計是穩定供應尼古丁，不是留時間讓人抽菸。\n📚 出處：Applied Therapeutics—Smoking Cessation"
+   "exp": "✅ (C) 睡眠時不需尼古丁，持續給藥會刺激中樞而造成失眠與生動的夢境。\n❌ (A) 皮膚過敏可由輪換貼片部位處理，不是移除的主因。\n❌ (B) 尼古丁確實會很快產生耐受性，但睡前移除貼片主要是為了避免中樞刺激干擾睡眠，不是為了防止耐受性。\n❌ (D) 貼片的設計是穩定供應尼古丁，不是留時間讓人抽菸。\n📚 出處：Applied Therapeutics—Smoking Cessation"
   },
   {
    "n": 8,
@@ -447,7 +447,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph4'] = {
     "②③"
    ],
    "a": 2,
-   "exp": "✅ (C) 100 µg＝100,000 ng（①對）＝0.1 mg（②對）＝0.0001 g，故③錯誤。\n❌ (A) ②同樣正確，不能只選①。\n❌ (B) ③的換算錯了一千倍。\n❌ (D) 誤把錯誤的③納入。\n📚 出處：Ansel's Pharmaceutical Calculations—Units"
+   "exp": "✅ (C) 100 µg＝100,000 ng（①對）＝0.1 mg（②對）＝0.0001 g，故③錯誤。\n❌ (A) ②同樣正確，不能只選①。\n❌ (B) ③的換算錯了十倍。\n❌ (D) 誤把錯誤的③納入。\n📚 出處：Ansel's Pharmaceutical Calculations—Units"
   },
   {
    "n": 32,
@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph4'] = {
     "前者為ISO class 5，後者為ISO class 8"
    ],
    "a": 2,
-   "exp": "✅ (C) 前室（緩衝區）要求 ISO class 8，無菌操作櫃內的直接調配區要求 ISO class 5。\n❌ (A) 操作櫃內的要求遠高於 class 8。\n❌ (B) 整個前室不需達到 class 5。\n❌ (D) 兩者的等級寫反了。\n📚 出處：USP <797>"
+   "exp": "✅ (C) 前室要求 ISO class 8，無菌操作櫃內的直接調配區要求 ISO class 5。\n❌ (A) 操作櫃內的要求遠高於 class 8。\n❌ (B) 整個前室不需達到 class 5。\n❌ (D) 兩者的等級寫反了。\n📚 出處：USP <797>"
   },
   {
    "n": 41,

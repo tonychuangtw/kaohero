@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
     "mitomycin"
    ],
    "a": 1,
-   "exp": "✅ (B) daunorubicin 由蒽環苷元與胺基糖 daunosamine 組成，屬配醣體。\n❌ (A) mitoxantrone 是無糖基的蒽醌類。\n❌ (C) dactinomycin 是含兩條環狀多肽的色胺基醯胺。\n❌ (D) mitomycin 不含糖基。\n📚 出處：Foye's Principles of Medicinal Chemistry—Anthracyclines"
+   "exp": "✅ (B) daunorubicin 由蒽環苷元與胺基糖 daunosamine 組成，屬配醣體。\n❌ (A) mitoxantrone 是無糖基的蒽醌類。\n❌ (C) dactinomycin 是由 phenoxazone 發色團連接兩個環狀五肽內酯而成，不含糖基。\n❌ (D) mitomycin 不含糖基。\n📚 出處：Foye's Principles of Medicinal Chemistry—Anthracyclines"
   },
   {
    "n": 55,
@@ -994,7 +994,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
     "butorphanol"
    ],
    "a": 2,
-   "exp": "✅ (C) fentanyl 屬 4-anilinopiperidine（苯胺基哌啶）骨架，氮與苯環之間隔著醯胺基，並非 4-苯基哌啶。\n❌ (A) meperidine 是典型的 4-phenylpiperidine。\n❌ (B) hydromorphone 的嗎啡骨架中內含 4-苯基哌啶片段。\n❌ (D) butorphanol 的嗎啡喃骨架同樣含此片段。\n📚 出處：Foye's Principles of Medicinal Chemistry—Opioid Analgesics"
+   "exp": "✅ (C) fentanyl 屬 4-anilinopiperidine（苯胺基哌啶）骨架，哌啶 C4 與苯環之間隔著醯胺的氮原子，並非 4-苯基哌啶。\n❌ (A) meperidine 是典型的 4-phenylpiperidine。\n❌ (B) hydromorphone 的嗎啡骨架中內含 4-苯基哌啶片段。\n❌ (D) butorphanol 的嗎啡喃骨架同樣含此片段。\n📚 出處：Foye's Principles of Medicinal Chemistry—Opioid Analgesics"
   },
   {
    "n": 70,

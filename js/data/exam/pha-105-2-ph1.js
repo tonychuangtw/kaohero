@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
     "會造成藍綠色的尿液"
    ],
    "a": 1,
-   "exp": "✅ (B) 本題選錯誤者。mitoxantrone 是無糖基的蒽二酮，這與含胺醣的 anthracycline 不同。\n❌ (A) 它屬 anthracenedione 結構。\n❌ (C) 因缺乏易產生自由基的糖基與醌結構特徵，心毒性低於 anthracycline。\n❌ (D) 其藍色會使尿液與鞏膜呈藍綠色。\n📚 出處：Foye's Principles of Medicinal Chemistry—Antitumor Agents"
+   "exp": "✅ (B) 本題選錯誤者。mitoxantrone 是無糖基的蒽二酮，這與含胺醣的 anthracycline 不同。\n❌ (A) 它屬 anthracenedione 結構。\n❌ (C) 它雖含醌環，但較不易被還原成半醌自由基，產生的活性氧較少，心毒性低於 anthracycline。\n❌ (D) 其藍色會使尿液與鞏膜呈藍綠色。\n📚 出處：Foye's Principles of Medicinal Chemistry—Antitumor Agents"
   },
   {
    "n": 49,

@@ -832,7 +832,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    ],
    "a": 2,
    "fig": "img/q/109020_305_11_58.webp",
-   "exp": "✅ (C) Somatostatin 的活性核心是位於 β-turn 的 Phe⁷-Trp⁸-Lys⁹-Thr¹⁰ 四胜肽（Trp⁸-Lys⁹ 為最關鍵的兩個殘基），圖中 (3) 即涵蓋此段；octreotide、lanreotide 等類似物就是把這段保留下來，再以 D-Phe 與 D-Trp、二硫鍵環化縮短骨架而成。\n❌ (A) (1) 為 N 端的 Gly-Cys-Lys-Asn 段，屬環外與環起始部位，刪除或改造對活性影響不大。\n❌ (B) (2) 只取到 Asn-Phe-Phe-Trp，缺了不可或缺的 Lys⁹ 與 Thr¹⁰，無法單獨表現受體結合活性。\n❌ (D) (4) 為 C 端 Thr-Phe-Thr-Ser-Cys 段，主要提供二硫鍵環化以維持構形，本身不是接受器辨識的必要片段。\n📚 出處：Foye's 藥物化學，胜肽類激素藥物之構效關係（somatostatin 類似物）"
+   "exp": "✅ (C) Somatostatin 的活性核心是位於 β-turn 的 Phe⁷-Trp⁸-Lys⁹-Thr¹⁰ 四胜肽（Trp⁸-Lys⁹ 為最關鍵的兩個殘基），圖中 (3) 即涵蓋此段；octreotide、lanreotide 等類似物就是把這段保留下來，再以 D-Phe 與 D-Trp、二硫鍵環化縮短骨架而成。\n❌ (A) (1) 為 N 端的 Gly-Cys-Lys-Asn 段，屬環外與環起始部位，刪除或改造對活性影響不大。\n❌ (B) (2) 只取到 Asn-Phe-Phe-Trp，缺了不可或缺的 Lys⁹ 與 Thr¹⁰，無法單獨表現受體結合活性。\n❌ (D) (4) 為 C 端 Phe-Thr-Ser-Cys 段，主要提供二硫鍵環化以維持構形，本身不是接受器辨識的必要片段。\n📚 出處：Foye's 藥物化學，胜肽類激素藥物之構效關係（somatostatin 類似物）"
   },
   {
    "n": 59,
@@ -960,7 +960,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    ],
    "a": 0,
    "fig": "img/q/109020_305_11_67.webp",
-   "exp": "✅ (A) 圖示為 lamotrigine（3,5-diamino-6-(2,3-dichlorophenyl)-1,2,4-triazine）。其主要代謝是三氮環 N2 位經 UGT1A4 進行葡萄糖醛酸接合，生成 2-N-glucuronide 後由尿排出（約 70%）；正因為走 UGT，valproate 抑制 UGT 會使其濃度上升（須減量以免 Stevens-Johnson 症候群），carbamazepine、phenytoin 等誘導劑則使其濃度下降。\n❌ (B) 三氮環與氯苯環皆對氧化安定，CYP450 氧化只佔極小比例，故與 CYP 抑制劑交互作用不明顯。\n❌ (C) 乙醯化主要作用於芳香胺（如 isoniazid、sulfonamide 的 ArNH₂），lamotrigine 的胺接在缺電子三氮環上，並非 NAT 的受質。\n❌ (D) 硫酸接合主要針對酚性 OH，此分子無酚基，不走此途徑。\n📚 出處：抗癲癇藥藥物代謝，lamotrigine 之 UGT1A4 葡萄糖醛酸接合"
+   "exp": "✅ (A) 圖示為 lamotrigine（3,5-diamino-6-(2,3-dichlorophenyl)-1,2,4-triazine）。其主要代謝是三氮環 N2 位經 UGT1A4 進行葡萄糖醛酸接合，生成 2-N-glucuronide 後由尿排出（約 70%）；正因為走 UGT，valproate 抑制 UGT 會使其濃度上升（須減量以免 Stevens-Johnson 症候群），carbamazepine、phenytoin 等誘導劑則使其濃度下降。\n❌ (B) 三氮環與氯苯環皆對氧化安定，CYP450 氧化只佔極小比例，故與 CYP 抑制劑交互作用不明顯。\n❌ (C) 乙醯化主要作用於芳香胺（如 sulfonamide 的 ArNH₂）與醯肼（如 isoniazid 的 —CONHNH₂），lamotrigine 的胺接在缺電子三氮環上，並非 NAT 的受質。\n❌ (D) 硫酸接合主要針對酚性 OH，此分子無酚基，不走此途徑。\n📚 出處：抗癲癇藥藥物代謝，lamotrigine 之 UGT1A4 葡萄糖醛酸接合"
   },
   {
    "n": 68,
@@ -988,7 +988,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
     "Tyr-Phe-Met-Gly-Met"
    ],
    "a": 1,
-   "exp": "✅ (B) Met-enkephalin 的序列為 Tyr-Gly-Gly-Phe-Met；Leu-enkephalin 則是 Tyr-Gly-Gly-Phe-Leu，兩者只差最後一個殘基。\n❌ (A) 該序列的第三、四位順序錯誤且末端為 Leu。\n❌ (C) 第三位應為 Gly 而非 Phe。\n❌ (D) 序列與內源性腦啡肽完全不符。\n📚 出處：Foye's Principles of Medicinal Chemistry，內生性鴉片胜肽"
+   "exp": "✅ (B) Met-enkephalin 的序列為 Tyr-Gly-Gly-Phe-Met；Leu-enkephalin 則是 Tyr-Gly-Gly-Phe-Leu，兩者只差最後一個殘基。\n❌ (A) 該序列的末端雖為 Met，但第三位應為 Gly 而非 Phe，第四位應為 Phe 而非 Leu。\n❌ (C) 第三位應為 Gly 而非 Phe。\n❌ (D) 序列與內源性腦啡肽完全不符。\n📚 出處：Foye's Principles of Medicinal Chemistry，內生性鴉片胜肽"
   },
   {
    "n": 70,

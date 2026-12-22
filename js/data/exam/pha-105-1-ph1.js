@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
     "5.5"
    ],
    "a": 1,
-   "exp": "✅ (B) 由 C6 增為 C11 多了 5 個 CH2，每個 π 值 0.5：2.0＋5×0.5＝4.5。\n❌ (A) 4.0 只計了 4 個亞甲基。\n❌ (C) 5.0 多算了兩個。\n❌ (D) 5.5 高估更多。\n📚 出處：Foye's Principles of Medicinal Chemistry—QSAR"
+   "exp": "✅ (B) 由 C6 增為 C11 多了 5 個 CH2，每個 π 值 0.5：2.0＋5×0.5＝4.5。\n❌ (A) 4.0 只計了 4 個亞甲基。\n❌ (C) 5.0 多算了一個。\n❌ (D) 5.5 高估更多。\n📚 出處：Foye's Principles of Medicinal Chemistry—QSAR"
   },
   {
    "n": 46,
@@ -766,7 +766,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "needfig": true,
    "fig": "img/q/105020_305_11_53.webp",
    "a": 3,
-   "exp": "✅ (D) desflurane 為 CF3-CHF-O-CHF2，全分子只含氟不含氯，血／氣分配係數極低而甦醒快。\n❌ (A) 為 halothane，含溴與氯的鹵烷。\n❌ (B) 為 enflurane，甲基端帶氯。\n❌ (C) 為 isoflurane，中間碳帶氯，是 desflurane 的氯類似物。\n📚 出處：Foye's—吸入性全身麻醉劑"
+   "exp": "✅ (D) desflurane 為 CF3-CHF-O-CHF2，全分子只含氟不含氯，血／氣分配係數極低而甦醒快。\n❌ (A) 為 halothane，含溴與氯的鹵烷。\n❌ (B) 為 enflurane（CHFCl-CF2-O-CHF2），乙基側的末端碳帶氯。\n❌ (C) 為 isoflurane，中間碳帶氯，是 desflurane 的氯類似物。\n📚 出處：Foye's—吸入性全身麻醉劑"
   },
   {
    "n": 54,
@@ -811,7 +811,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "needfig": true,
    "fig": "img/q/105020_305_11_56.webp",
    "a": 1,
-   "exp": "✅ (B) triflusal 為 2-乙醯氧基-4-三氟甲基苯甲酸，即 aspirin 的 4 位三氟甲基衍生物。\n❌ (A) 三氟甲基位在 3 位。\n❌ (C) 三氟甲基位在 5 位。\n❌ (D) 三氟甲基位在 6 位，且乙醯氧基位置亦不符。\n📚 出處：Foye's—水楊酸類抗血小板藥"
+   "exp": "✅ (B) triflusal 為 2-乙醯氧基-4-三氟甲基苯甲酸，即 aspirin 的 4 位三氟甲基衍生物。\n❌ (A) 三氟甲基位在 3 位。\n❌ (C) 三氟甲基位在 5 位。\n❌ (D) 三氟甲基位在 6 位。\n📚 出處：Foye's—水楊酸類抗血小板藥"
   },
   {
    "n": 57,
@@ -840,7 +840,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
     "Oxalate"
    ],
    "a": 2,
-   "exp": "✅ (C) enalapril 市售品為馬來酸鹽（enalapril maleate）。\n❌ (A) 不製成鹽酸鹽。\n❌ (B) 不使用磷酸鹽。\n❌ (D) 草酸鹽具毒性，不作藥用鹽類。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (C) enalapril 市售品為馬來酸鹽（enalapril maleate）。\n❌ (A) 不製成鹽酸鹽。\n❌ (B) 不使用磷酸鹽。\n❌ (D) enalapril 不製成草酸鹽；以草酸鹽上市的例子是 escitalopram oxalate。\n📚 出處：Foye's Principles of Medicinal Chemistry"
   },
   {
    "n": 59,

@@ -615,7 +615,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
     "四級銨"
    ],
    "a": 3,
-   "exp": "✅ (D) 菸鹼酸的吡啶氮經甲基化後帶正電，成為四級銨（N-甲基菸鹼醯胺型）。\n❌ (A) 初級胺只有一個取代基。\n❌ (B) 二級胺有兩個取代基。\n❌ (C) 三級胺是甲基化前的吡啶氮狀態。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (D) 菸鹼酸的吡啶氮經甲基化後帶正電，成為四級銨（即 N-甲基菸鹼酸，trigonelline）。\n❌ (A) 初級胺只有一個取代基。\n❌ (B) 二級胺有兩個取代基。\n❌ (C) 三級胺是甲基化前的吡啶氮狀態。\n📚 出處：Foye's Principles of Medicinal Chemistry"
   },
   {
    "n": 44,
@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
    "needfig": true,
    "fig": "img/q/103020_310_11_48.webp",
    "a": 1,
-   "exp": "✅ (B) 圖 B 在 5 位的氟苯環上加了羥基，flurazepam 並不會發生此位置的芳香族羥化，故不是主要代謝物。\n❌ (A) 為側鏈去乙基後再羥化的羥乙基代謝物。\n❌ (C) 為 N-去乙基 flurazepam，是主要代謝物。\n❌ (D) 為去乙基再加 3 位羥化的產物。\n📚 出處：Foye's—苯二氮平類的代謝"
+   "exp": "✅ (B) 圖 B 在 5 位的氟苯環上加了羥基，flurazepam 並不會發生此位置的芳香族羥化，故不是主要代謝物。\n❌ (A) 為側鏈氮上其中一個乙基末端羥化而成的羥乙基代謝物（未去乙基）。\n❌ (C) 為 N-去乙基 flurazepam，是主要代謝物。\n❌ (D) 為去乙基再加 3 位羥化的產物。\n📚 出處：Foye's—苯二氮平類的代謝"
   },
   {
    "n": 49,
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
     "Sulindac"
    ],
    "a": 3,
-   "exp": "✅ (D) sulindac 是把 indomethacin 的吲哚環以茚（indene）作生物等排取代而得。\n❌ (A) etodolac 屬吡喃并吲哚類，非直接的等排設計。\n❌ (B) diclofenac 是芬那酸類衍生物。\n❌ (C) zomepirac 屬吡咯乙酸類。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (D) sulindac 是把 indomethacin 的吲哚環以茚（indene）作生物等排取代而得。\n❌ (A) etodolac 屬吡喃并吲哚類，非直接的等排設計。\n❌ (B) diclofenac 是苯乙酸類衍生物（帶二氯苯胺基）。\n❌ (C) zomepirac 屬吡咯乙酸類。\n📚 出處：Foye's Principles of Medicinal Chemistry"
   },
   {
    "n": 67,

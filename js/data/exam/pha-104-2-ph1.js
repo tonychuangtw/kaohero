@@ -254,7 +254,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
     "Hydrochlorothiazide"
    ],
    "a": 2,
-   "exp": "✅ (C) 碳酸酐酶抑制劑使碳酸氫根大量流失，造成高血氯性代謝性酸中毒，並有感覺異常與腸胃不適。\n❌ (A) amiloride 造成的是高血鉀與代謝性酸中毒，但無高血氯的典型表現與感覺異常。\n❌ (B) 環利尿劑造成低血氯性「鹼」中毒。\n❌ (D) 噻嗪類同樣造成代謝性鹼中毒。\n📚 出處：Katzung, Diuretic Agents"
+   "exp": "✅ (C) 碳酸酐酶抑制劑使碳酸氫根大量流失，造成高血氯性代謝性酸中毒，並有感覺異常與腸胃不適。\n❌ (A) amiloride 也可造成高血氯性代謝性酸中毒，但其特徵是合併高血鉀，且感覺異常不是其典型副作用。\n❌ (B) 環利尿劑造成低血氯性「鹼」中毒。\n❌ (D) 噻嗪類同樣造成代謝性鹼中毒。\n📚 出處：Katzung, Diuretic Agents"
   },
   {
    "n": 18,
@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
     "7"
    ],
    "a": 1,
-   "exp": "✅ (B) 噻嗪環上 N-2 的氫夾在磺醯基旁，酸性最強，與 NaOH 作用即在此位置成鈉鹽。\n❌ (A) 1 位是磺醯基的硫，無可解離的氫。\n❌ (C) 4 位的 NH 酸性遠弱於 2 位。\n❌ (D) 7 位是苯環上的取代位置。\n📚 出處：Foye's Principles of Medicinal Chemistry",
+   "exp": "✅ (B) 噻嗪環上 N-2 的氫夾在磺醯基旁，酸性最強，與 NaOH 作用即在此位置成鈉鹽。\n❌ (A) 1 位是磺醯基的硫，無可解離的氫。\n❌ (C) 圖中 4 位的氮以雙鍵與 C-3 相連，沒有可解離的氫，無法成鈉鹽。\n❌ (D) 7 位是苯環上的取代位置。\n📚 出處：Foye's Principles of Medicinal Chemistry",
    "fig": "img/q/104090_305_11_61.webp"
   },
   {
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
     "Ibandronate"
    ],
    "a": 3,
-   "exp": "✅ (D) ibandronate 屬含氮雙磷酸鹽類，具 P-C-P 骨架。\n❌ (A) adefovir 是無環核苷酸類似物（單磷酸酯）。\n❌ (B) foscarnet 是膦甲酸鹽。\n❌ (C) fosinopril 含磷醯基但非雙磷酸鹽。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (D) ibandronate 屬含氮雙磷酸鹽類，具 P-C-P 骨架。\n❌ (A) adefovir 是無環核苷酸類似物，只含一個膦酸基（phosphonate）。\n❌ (B) foscarnet 是膦甲酸鹽。\n❌ (C) fosinopril 含磷醯基但非雙磷酸鹽。\n📚 出處：Foye's Principles of Medicinal Chemistry"
   },
   {
    "n": 67,
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
     "t-Butoxy group"
    ],
    "a": 3,
-   "exp": "✅ (D) docetaxel 主要由 CYP3A4 在第三丁氧基（t-butoxy）側鏈上進行氧化代謝。\n❌ (A) C-6α 不是其主要代謝部位。\n❌ (B) C-6β 羥化是 paclitaxel 的主要代謝途徑。\n❌ (C) 3'-苯環不是主要氧化位置。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (D) docetaxel 主要由 CYP3A4 在第三丁氧基（t-butoxy）側鏈上進行氧化代謝。\n❌ (A) C-6α 羥化是 paclitaxel 的主要代謝途徑（由 CYP2C8 催化），不是 docetaxel 的主要代謝部位。\n❌ (B) C-6β 不是其主要代謝部位。\n❌ (C) 3'-苯環不是主要氧化位置。\n📚 出處：Foye's Principles of Medicinal Chemistry"
   },
   {
    "n": 79,

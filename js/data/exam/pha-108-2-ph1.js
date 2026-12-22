@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
     "可用於預防置換金屬瓣膜病患可能產生的血栓栓塞危險"
    ],
    "a": 1,
-   "exp": "✅ (B) dabigatran etexilate 是前驅藥，經酯酶水解為 dabigatran，兩者（以活性型為主）皆為直接凝血酶（第 IIa 因子）抑制劑。\n❌ (A) 它是口服藥，不是注射劑。\n❌ (C) 它確實是前驅藥，且約 80% 經腎排除，腎功能不全者須減量。\n❌ (D) 機械性人工瓣膜病人使用 dabigatran 反而增加血栓與出血，屬禁忌。\n📚 出處：dabigatran 仿單；RE-ALIGN 試驗"
+   "exp": "✅ (B) dabigatran etexilate 是無活性的前驅藥，經酯酶水解為 dabigatran；dabigatran 及其代謝物（醯基葡萄糖醛酸接合物）皆為直接凝血酶（第 IIa 因子）抑制劑。\n❌ (A) 它是口服藥，不是注射劑。\n❌ (C) 它確實是前驅藥，且約 80% 經腎排除，腎功能不全者須減量。\n❌ (D) 機械性人工瓣膜病人使用 dabigatran 反而增加血栓與出血，屬禁忌。\n📚 出處：dabigatran 仿單；RE-ALIGN 試驗"
   },
   {
    "n": 23,
@@ -745,7 +745,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
     "nalmefene"
    ],
    "a": 2,
-   "exp": "✅ (C) naloxone 是把嗎啡的 N-甲基改為 N-烯丙基（N-allyl）而得的純拮抗劑，是嗎啡類過量的解毒劑。\n❌ (A) butorphanol 具 N-環丁基甲基，是部分致效／拮抗劑。\n❌ (B) naltrexone 的取代基是 N-環丙基甲基。\n❌ (D) nalmefene 同樣為 N-環丙基甲基衍生物。\n📚 出處：Foye's Principles of Medicinal Chemistry，鴉片類構效關係"
+   "exp": "✅ (C) naloxone 是把 oxymorphone 的 N-甲基改為 N-烯丙基（N-allyl）而得的純拮抗劑，是嗎啡類過量的解毒劑。\n❌ (A) butorphanol 具 N-環丁基甲基，是部分致效／拮抗劑。\n❌ (B) naltrexone 的取代基是 N-環丙基甲基。\n❌ (D) nalmefene 同樣為 N-環丙基甲基衍生物。\n📚 出處：Foye's Principles of Medicinal Chemistry，鴉片類構效關係"
   },
   {
    "n": 53,
@@ -1051,7 +1051,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "needfig": true,
    "fig": "img/q/108100_305_11_73.webp",
    "a": 2,
-   "exp": "✅ (C) 圖 C 為 5α-dihydrotestosterone：3-酮、Δ4 被 5α-還原酶還原成 5α-H，17β-OH 保留，與雄性素受體的親和力約為睪固酮的 2～3 倍，活性最強。\n❌ (A) 為 5α-androstane-3α,17β-diol，3 位酮基已被還原成羥基，活性大減。\n❌ (B) 為 androstenedione，17 位為酮基而非羥基，活性弱。\n❌ (D) 為 androsterone，是活性很低的排泄型代謝物。\n📚 出處：Foye's—雄性素的代謝與構效關係"
+   "exp": "✅ (C) 圖 C 為 5α-dihydrotestosterone：3-酮、Δ4 被 5α-還原酶還原成 5α-H，17β-OH 保留，與雄性素受體的親和力約為睪固酮的 2～3 倍，活性最強。\n❌ (A) 為 5α-androstane-3α,17β-diol，3 位酮基已被還原成羥基，活性大減。\n❌ (B) 為 androstenedione，17 位為酮基而非羥基，活性弱。\n❌ (D) 為 etiocholanolone（3α-羥基、5β-H、17-酮，是 androsterone 的 5β 異構物），是幾乎無雄性素活性的排泄型代謝物。\n📚 出處：Foye's—雄性素的代謝與構效關係"
   },
   {
    "n": 74,
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "needfig": true,
    "fig": "img/q/108100_305_11_75.webp",
    "a": 3,
-   "exp": "✅ (D) 圖 D 為 PGE2（dinoprostone）：9-酮、11α 與 15α 羥基加上 Δ5 順式雙鍵，臨床以陰道劑型促子宮頸成熟與中期妊娠引產。\n❌ (A) 為 15-甲基化的 PGE2 衍生物，屬延長半衰期的實驗性類似物。\n❌ (B) 為 PGE1（alprostadil），用於維持動脈導管開放與勃起障礙。\n❌ (C) 為 15-甲基 PGE1（misoprostol 的游離酸），主要用途是預防 NSAID 引起的潰瘍。\n📚 出處：Foye's—前列腺素類藥物的臨床用途"
+   "exp": "✅ (D) 圖 D 為 PGE2（dinoprostone）：9-酮、11α 與 15α 羥基加上 Δ5 順式雙鍵，臨床以陰道劑型促子宮頸成熟與中期妊娠引產。\n❌ (A) 五員環為 9-羥基、11-酮（PGD 型），是 15-甲基化的 PGD2 類似物，不是臨床使用的墮胎劑。\n❌ (B) 為 PGE1（alprostadil），用於維持動脈導管開放與勃起障礙。\n❌ (C) 側鏈的 16-甲基、16-羥基與 misoprostol 相似，但五員環為 9-羥基、11-酮，與 misoprostol（PGE1 型，9-酮、11-羥基的甲酯）的酮基和羥基位置相反，並非 misoprostol。\n📚 出處：Foye's—前列腺素類藥物的臨床用途"
   },
   {
    "n": 76,

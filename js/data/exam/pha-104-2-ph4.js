@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph4'] = {
     "使用吸入劑後應立即漱口，避免殘留於口中"
    ],
    "a": 3,
-   "exp": "✅ (D) 吸入型類固醇會殘留口咽部而引起念珠菌感染與聲音沙啞，用後應立即漱口吐掉。\n❌ (A) 它屬控制型（controller）而非緩解型。\n❌ (B) 它本身即具活性，不需在肺部活化。\n❌ (C) 吸入劑的全身吸收少，全身副作用遠低於口服。\n📚 出處：GINA Guideline"
+   "exp": "✅ (D) 吸入型類固醇會殘留口咽部而引起念珠菌感染與聲音沙啞，用後應立即漱口吐掉。\n❌ (A) 它屬控制型（controller）而非緩解型。\n❌ (B) 多數品項（如 budesonide、fluticasone）本身即具活性，不需在肺部活化；只有 beclomethasone dipropionate、ciclesonide 等少數前驅藥例外，不能一概而論。\n❌ (C) 吸入劑的全身吸收少，全身副作用遠低於口服。\n📚 出處：GINA Guideline"
   },
   {
    "n": 3,
@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph4'] = {
     "308"
    ],
    "a": 1,
-   "exp": "✅ (B) 9 g/L÷58.5＝0.154 mol/L，NaCl 解離成兩個離子，故 0.154×2＝0.308 osmol/L。\n❌ (A) 0.154 忘了乘以解離數。\n❌ (C) 154 的單位應為 mOsm/L 且未計解離。\n❌ (D) 308 的單位是 mOsm/L 而非 osmol/L。\n📚 出處：Ansel's Pharmaceutical Calculations—Osmolarity"
+   "exp": "✅ (B) 9 g/L÷58.5＝0.154 mol/L，NaCl 解離成兩個離子，故 0.154×2＝0.308 osmol/L。\n❌ (A) 0.154 忘了乘以解離數。\n❌ (C) 154 是以 mmol/L 表示的莫耳濃度，單位不合且未計解離。\n❌ (D) 308 的單位是 mOsm/L 而非 osmol/L。\n📚 出處：Ansel's Pharmaceutical Calculations—Osmolarity"
   },
   {
    "n": 9,
@@ -195,7 +195,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph4'] = {
     "調製是指調劑作業過程中，依醫師所開處方箋，改變劑型或配製新製品之行為"
    ],
    "a": 3,
-   "exp": "✅ (D) 依準則定義，「調製」是依處方改變劑型或配製新製品的行為。\n❌ (A) 這段描述的是「調配」。\n❌ (B) 這段描述的是「調製」。\n❌ (C) 這段描述的是整體的「調劑」流程。\n📚 出處：藥品優良調劑作業準則第 3 條"
+   "exp": "✅ (D) 依準則定義，「調製」是依處方改變劑型或配製新製品的行為。\n❌ (A) 這段描述的是「調配」。\n❌ (B) 這段描述的是「調製」。\n❌ (C) 這段描述的是整體的「調劑」流程。\n📚 出處：藥品優良調劑作業準則第 7 條（調製）、第 6 條（調配）、第 3 條（調劑）"
   },
   {
    "n": 14,

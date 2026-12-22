@@ -839,7 +839,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph4'] = {
     "為確保療效，isosorbide dinitrate和metoprolol 一定要照時間服藥，一天三次，三餐飯後服用"
    ],
    "a": 1,
-   "exp": "✅ (B) 硝酸鹽類與 PDE5 抑制劑併用會造成嚴重低血壓甚至致命，必須提醒病人避免使用 sildenafil。\n❌ (A) 服用 NTG 後須間隔至少 24 小時才可用 sildenafil，但 vardenafil 同屬 PDE5 抑制劑，仍屬禁忌併用。\n❌ (C) 頭痛是硝酸鹽常見且多可耐受的副作用，不必立即換藥。\n❌ (D) 硝酸鹽須留無藥期避免耐受性，不是單純三餐飯後。\n📚 出處：Applied Therapeutics—Angina"
+   "exp": "✅ (B) 硝酸鹽類與 PDE5 抑制劑併用會造成嚴重低血壓甚至致命，必須提醒病人避免使用 sildenafil。\n❌ (A) vardenafil 與 sildenafil 同屬 PDE5 抑制劑，禁與硝酸鹽併用；病人每天規則服用 isosorbide dinitrate，即使距離上次使用 NTG 已超過 24 小時，仍不可使用。\n❌ (C) 頭痛是硝酸鹽常見且多可耐受的副作用，不必立即換藥。\n❌ (D) 硝酸鹽須留無藥期避免耐受性，不是單純三餐飯後。\n📚 出處：Applied Therapeutics—Angina"
   },
   {
    "n": 60,
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph4'] = {
     "125 mg"
    ],
    "a": 1,
-   "exp": "✅ (B) 71 歲、體重 58 kg、腎功能尚可的心衰竭病人，digoxin 常用維持劑量為每日 125 μg。\n❌ (A) 250 ng 的劑量比正確值小一千倍。\n❌ (C) 250 μg 對老年人偏高。\n❌ (D) 125 mg 是致命的千倍劑量。\n📚 出處：Applied Therapeutics—Heart Failure"
+   "exp": "✅ (B) 71 歲、體重 58 kg、腎功能尚可的心衰竭病人，digoxin 常用維持劑量為每日 125 μg。\n❌ (A) 250 ng＝0.25 μg，只有正確值的 1/500，劑量過低。\n❌ (C) 250 μg 對老年人偏高。\n❌ (D) 125 mg 是致命的千倍劑量。\n📚 出處：Applied Therapeutics—Heart Failure"
   },
   {
    "n": 80,

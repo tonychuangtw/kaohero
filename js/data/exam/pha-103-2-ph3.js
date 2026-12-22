@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph3'] = {
     "低濕"
    ],
    "a": 2,
-   "exp": "✅ (C) 低溫時甲醛易聚合析出白色的三聚甲醛（paraformaldehyde）沉澱，故應貯於 15 °C 以上。\n❌ (A) 高溫反而使聚合物解聚。\n❌ (B) 高溫下不易生成聚合物。\n❌ (D) 低濕不是聚合的關鍵因素。\n📚 出處：USP—Formaldehyde Solution"
+   "exp": "✅ (C) 低溫時甲醛易聚合析出白色的多聚甲醛（paraformaldehyde）沉澱，故應貯於 15 °C 以上。\n❌ (A) 高溫反而使聚合物解聚。\n❌ (B) 高溫下不易生成聚合物。\n❌ (D) 低濕不是聚合的關鍵因素。\n📚 出處：USP—Formaldehyde Solution"
   },
   {
    "n": 7,
@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph3'] = {
    ],
    "a": 0,
    "fig": "img/q/103090_312_33_74.webp",
-   "exp": "✅ (A) drug-A 在 CYP2C9 poor metabolizer（實線，t1/2 約 16 小時）與 extensive metabolizer（虛線，t1/2 約 4 小時）間差異極大，代表其肝清除率幾乎完全由內在清除率（intrinsic clearance）決定，酵素活性一變清除率就跟著變——這正是 low extraction ratio（capacity-limited）藥物的特徵。\n❌ (B) drug-B 兩族群的斜率幾乎重疊、半衰期都約 0.9 小時，清除率不隨酵素活性改變，屬肝血流限制的 high extraction ratio 藥物。\n❌ (C) 圖上只有濃度對時間的斜率，未提供劑量，無法由 Vd＝Dose/C0 推算分布體積；drug-A 半衰期長可以只是清除率低所致。\n❌ (D) 同理，drug-B 半衰期短反而不支持分布體積很大，且本圖一樣無劑量資訊可推算 Vd。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics—Hepatic Clearance and Extraction Ratio（肝抽取率與基因多型性之影響）"
+   "exp": "✅ (A) drug-A 在 CYP2C9 poor metabolizer（實線，t1/2 約 8 小時）與 extensive metabolizer（虛線，t1/2 約 4 小時）間差異極大，代表其肝清除率幾乎完全由內在清除率（intrinsic clearance）決定，酵素活性一變清除率就跟著變——這正是 low extraction ratio（capacity-limited）藥物的特徵。\n❌ (B) drug-B 兩族群的斜率幾乎重疊、半衰期都約 0.9 小時，清除率不隨酵素活性改變，屬肝血流限制的 high extraction ratio 藥物。\n❌ (C) 圖上只有濃度對時間的斜率，未提供劑量，無法由 Vd＝Dose/C0 推算分布體積；drug-A 半衰期長可以只是清除率低所致。\n❌ (D) 同理，drug-B 半衰期短反而不支持分布體積很大，且本圖一樣無劑量資訊可推算 Vd。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics—Hepatic Clearance and Extraction Ratio（肝抽取率與基因多型性之影響）"
   },
   {
    "n": 75,

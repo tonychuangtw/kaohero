@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph3'] = {
     "1000"
    ],
    "a": 2,
-   "exp": "✅ (C) 立方體的比表面積與邊長成反比，邊長由 10 µm 縮為 0.1 µm，比表面積增為 100 倍。\n❌ (A) 1 倍表示沒有改變。\n❌ (B) 10 倍只對應邊長縮小 10 倍。\n❌ (D) 1,000 倍是體積比而非表面積比。\n📚 出處：Martin's Physical Pharmacy—Micromeritics"
+   "exp": "✅ (C) 立方體的比表面積與邊長成反比，邊長由 10 µm 縮為 0.1 µm，比表面積增為 100 倍。\n❌ (A) 1 倍表示沒有改變。\n❌ (B) 10 倍只對應邊長縮小 10 倍。\n❌ (D) 1,000 倍須邊長縮小 1,000 倍（至 10 nm）才會達到。\n📚 出處：Martin's Physical Pharmacy—Micromeritics"
   },
   {
    "n": 12,
@@ -1072,7 +1072,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph3'] = {
     "337.5 mg IV bolus"
    ],
    "a": 1,
-   "exp": "✅ (B) Vd＝0.45×60＝27 L，需補足 (10−5)×27＝135 mg theophylline，換算 aminophylline＝135/0.8＝168.8 mg，且須以短時間輸注給予（不可直接推注）。\n❌ (A) 135 mg 未換算鹽因子，且不應以 bolus 給予。\n❌ (C) 270 mg 為兩倍過量。\n❌ (D) 337.5 mg 且以 bolus 給予，有致命的心律不整風險。\n📚 出處：Applied Therapeutics—Asthma"
+   "exp": "✅ (B) Vd＝0.45×60＝27 L，需補足 (10−5)×27＝135 mg theophylline，換算 aminophylline＝135/0.8＝168.8 mg，且須以短時間輸注給予（不可直接推注）。\n❌ (A) 135 mg 未換算鹽因子，且不應以 bolus 給予。\n❌ (C) 270 mg＝10×27，未扣除體內已有的 5 mg/L，也未換算鹽因子，約為所需量的 1.6 倍。\n❌ (D) 337.5 mg 且以 bolus 給予，有致命的心律不整風險。\n📚 出處：Applied Therapeutics—Asthma"
   },
   {
    "n": 76,

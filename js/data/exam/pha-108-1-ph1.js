@@ -450,7 +450,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
     "piroxicam"
    ],
    "a": 0,
-   "exp": "✅ (A) meclofenamic acid 屬 fenamate（鄰胺基苯甲酸衍生物）類，同類還有 mefenamic acid。\n❌ (B) sulindac 屬 indole acetic acid 類。\n❌ (C) ibuprofen 屬 propionic acid 類。\n❌ (D) piroxicam 屬 oxicam 類。\n📚 出處：Katzung, NSAIDs, Antirheumatic Drugs"
+   "exp": "✅ (A) meclofenamic acid 屬 fenamate（鄰胺基苯甲酸衍生物）類，同類還有 mefenamic acid。\n❌ (B) sulindac 屬 indene acetic acid（茚乙酸）類。\n❌ (C) ibuprofen 屬 propionic acid 類。\n❌ (D) piroxicam 屬 oxicam 類。\n📚 出處：Katzung, NSAIDs, Antirheumatic Drugs"
   },
   {
    "n": 32,
@@ -576,7 +576,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
     "D-Penicillamine比L-Penicillamine毒性小"
    ],
    "a": 1,
-   "exp": "✅ (B) 本題選錯誤者。penicillamine 是銅、鉛、汞的螯合劑（用於威爾森氏症），鐵中毒的解毒劑是 deferoxamine。\n❌ (A) 它確為水溶性的青黴素衍生物（三甲基半胱胺酸）。\n❌ (C) 可作為類風濕性關節炎的疾病修飾藥。\n❌ (D) 臨床使用 D 型，因 L 型毒性較大。\n📚 出處：Katzung, Heavy Metal Intoxication & Chelators"
+   "exp": "✅ (B) 本題選錯誤者。penicillamine 是銅、鉛、汞的螯合劑（用於威爾森氏症），鐵中毒的解毒劑是 deferoxamine。\n❌ (A) 它確為水溶性的青黴素衍生物（β,β-二甲基半胱胺酸）。\n❌ (C) 可作為類風濕性關節炎的疾病修飾藥。\n❌ (D) 臨床使用 D 型，因 L 型毒性較大。\n📚 出處：Katzung, Heavy Metal Intoxication & Chelators"
   },
   {
    "n": 41,
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
     "spirapril"
    ],
    "a": 0,
-   "exp": "✅ (A) lisinopril 是 enalaprilat 的離胺酸（lysine）類似物，結構中帶有離胺酸側鏈的胺基丁基。\n❌ (B) moexipril 為含四氫異喹啉的酯類前驅藥。\n❌ (C) perindopril 為含吲哚啉環的酯類前驅藥。\n❌ (D) spirapril 結構中含螺環二硫雜環。\n📚 出處：Foye's Principles of Medicinal Chemistry, ACE Inhibitors"
+   "exp": "✅ (A) lisinopril 是 enalaprilat 的離胺酸（lysine）類似物，結構中帶有離胺酸側鏈的胺基丁基。\n❌ (B) moexipril 為含四氫異喹啉的酯類前驅藥。\n❌ (C) perindopril 為含八氫吲哚（octahydroindole）環的酯類前驅藥。\n❌ (D) spirapril 結構中含螺環二硫雜環。\n📚 出處：Foye's Principles of Medicinal Chemistry, ACE Inhibitors"
   },
   {
    "n": 46,
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
     "DNA gyrase"
    ],
    "a": 3,
-   "exp": "✅ (D) 圖示為 fluoroquinolone 類抗菌劑（4-quinolone-3-carboxylic acid 母核）。其主要標的為細菌的 DNA gyrase，抑制後 DNA 複製時切開的雙股無法再接合、超螺旋也無法解除，造成菌體死亡；對格蘭氏陽性菌則以 topoisomerase IV 為主要標的。\n❌ (A) transamidase（transpeptidase、PBP）是 β-lactam 類抗生素的標的，抑制細胞壁 peptidoglycan 的交聯。\n❌ (B) dihydropteroate synthase 為 sulfonamide 類的標的，屬葉酸生合成途徑的抑制。\n❌ (C) 此處 topoisomerase II 指真核細胞的酵素，是 etoposide、doxorubicin 等抗癌藥的標的，抑制它並無抗菌選擇性。\n📚 出處：Quinolone 類抗菌劑之作用機轉與構效關係，Foye's Principles of Medicinal Chemistry 抗菌藥章。",
+   "exp": "✅ (D) 圖示為 nalidixic acid，屬第一代、不含氟的 quinolone 類抗菌劑（1,8-naphthyridine-4-one-3-carboxylic acid 母核），主要對格蘭氏陰性菌有效。其主要標的為細菌的 DNA gyrase，抑制後 DNA 複製時切開的雙股無法再接合、超螺旋也無法解除，造成菌體死亡；後來的 fluoroquinolone 類對格蘭氏陽性菌則以 topoisomerase IV 為主要標的。\n❌ (A) transamidase（transpeptidase、PBP）是 β-lactam 類抗生素的標的，抑制細胞壁 peptidoglycan 的交聯。\n❌ (B) dihydropteroate synthase 為 sulfonamide 類的標的，屬葉酸生合成途徑的抑制。\n❌ (C) 此處 topoisomerase II 指真核細胞的酵素，是 etoposide、doxorubicin 等抗癌藥的標的，抑制它並無抗菌選擇性。\n📚 出處：Quinolone 類抗菌劑之作用機轉與構效關係，Foye's Principles of Medicinal Chemistry 抗菌藥章。",
    "fig": "img/q/108030_305_11_48.webp"
   },
   {
@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "needfig": true,
    "fig": "img/q/108030_305_11_63.webp",
    "a": 3,
-   "exp": "✅ (D) 圖 D 為 pentazocine：苯并嗎啡烷骨架加二甲基烯丙基，屬 κ 受體促效兼 μ 受體弱拮抗的混合型鎮痛藥。\n❌ (A) 為 remifentanil，純 μ 促效劑。\n❌ (B) 為 etorphine 類的強效 μ 促效劑。\n❌ (C) 為 dezocine，對 μ 受體為部分促效而非拮抗。\n📚 出處：Foye's—混合型阿片促效／拮抗劑"
+   "exp": "✅ (D) 圖 D 為 pentazocine：苯并嗎啡烷骨架加二甲基烯丙基，屬 κ 受體促效兼 μ 受體弱拮抗的混合型鎮痛藥。\n❌ (A) 為 remifentanil 側鏈甲酯被酯酶水解後的羧酸代謝物，μ 促效活性極弱，並非 κ 促效兼 μ 拮抗劑（remifentanil 本身為純 μ 促效劑）。\n❌ (B) 為 etorphine 類的強效 μ 促效劑。\n❌ (C) 為 dezocine，對 μ 受體為部分促效而非拮抗。\n📚 出處：Foye's—混合型阿片促效／拮抗劑"
   },
   {
    "n": 64,
@@ -1036,7 +1036,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
     "R1 = R3 = I; R2 = R4 = H"
    ],
    "a": 0,
-   "exp": "✅ (A) L-thyroxine（T4）即 3,5,3',5'-tetraiodothyronine，四個取代位置全為碘。\n❌ (B) 三個碘者為 T3（liothyronine）。\n❌ (C) 缺內環一個碘的排列不符 T4 結構。\n❌ (D) 僅兩個碘者為二碘甲狀腺胺酸，非甲狀腺素。\n📚 出處：Foye's Principles of Medicinal Chemistry, Thyroid Hormones",
+   "exp": "✅ (A) L-thyroxine（T4）即 3,5,3',5'-tetraiodothyronine，四個取代位置全為碘。\n❌ (B) R4 = H 為內環（接丙胺酸側鏈的環）少一個碘，是 3,3',5'-三碘的 reverse T3（rT3），不具甲狀腺素活性。\n❌ (C) R1 = H 為外環（帶酚 OH 的環）少一個碘，是 3,5,3'-三碘的 T3（liothyronine），不是 T4。\n❌ (D) 僅兩個碘者為二碘甲狀腺胺酸，非甲狀腺素。\n📚 出處：Foye's Principles of Medicinal Chemistry, Thyroid Hormones",
    "fig": "img/q/108030_305_11_72.webp"
   },
   {

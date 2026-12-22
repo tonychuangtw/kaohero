@@ -195,7 +195,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph5'] = {
     "①②⑤⑧"
    ],
    "a": 2,
-   "exp": "✅ (C) ②③④⑥。cimetidine、clarithromycin、interferon 與 ciprofloxacin 皆抑制 CYP1A2，降低 theophylline 廓清率使濃度上升。\n❌ (A) 誤含 carbamazepine（酵素誘導劑，會增加廓清率）。\n❌ (B) 誤含 phenytoin 與 rifampin，兩者皆為誘導劑。\n❌ (D) 誤含 carbamazepine、phenytoin 與吸菸，皆屬誘導因素。\n📚 出處：Applied Therapeutics—Asthma；Drug Interactions"
+   "exp": "✅ (C) ②③④⑥。theophylline 主要經 CYP1A2、部分經 CYP3A4 代謝；cimetidine、interferon 與 ciprofloxacin 抑制 CYP1A2，clarithromycin 則抑制 CYP3A4，皆會降低 theophylline 廓清率使濃度上升。\n❌ (A) 誤含 carbamazepine（酵素誘導劑，會增加廓清率）。\n❌ (B) 誤含 phenytoin 與 rifampin，兩者皆為誘導劑。\n❌ (D) 誤含 carbamazepine、phenytoin 與吸菸，皆屬誘導因素。\n📚 出處：Applied Therapeutics—Asthma；Drug Interactions"
   },
   {
    "n": 14,
@@ -825,7 +825,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph5'] = {
     "②④"
    ],
    "a": 0,
-   "exp": "✅ (A) ①④。capecitabine 經三步酵素轉換、tegafur 經 CYP2A6 代謝，兩者皆在體內轉為 5-fluorouracil。\n❌ (B) etoposide 抑制 topoisomerase II，與 5-FU 無關。\n❌ (C) gefitinib 是 EGFR 酪胺酸激酶抑制劑。\n❌ (D) 兩者皆非 5-FU 的前驅藥。\n📚 出處：Applied Therapeutics—Colorectal Cancer"
+   "exp": "✅ (A) ①④。capecitabine 經三步酵素轉換、tegafur 經 CYP2A6 代謝，兩者皆在體內轉為 5-fluorouracil。\n❌ (B) etoposide 抑制 topoisomerase II，與 5-FU 無關。\n❌ (C) gefitinib 是 EGFR 酪胺酸激酶抑制劑。\n❌ (D) tegafur 雖是 5-FU 的前驅藥，但 etoposide 不是，且漏了 capecitabine。\n📚 出處：Applied Therapeutics—Colorectal Cancer"
   },
   {
    "n": 59,

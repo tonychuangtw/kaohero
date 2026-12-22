@@ -1047,7 +1047,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
     "pyrrolidine"
    ],
    "a": 3,
-   "exp": "✅ (D) 本題選不具者。ceftaroline fosamil 結構中不含 pyrrolidine 環。\n❌ (A) 其 C-7 側鏈的胺基噻唑（aminothiazole）含 thiazole 環。\n❌ (B) C-3 側鏈含 1,2,4-thiadiazole 環。\n❌ (C) C-3 側鏈上的季銨部分含 pyridine 環，是其對 MRSA 有效的關鍵。\n📚 出處：Foye's Principles of Medicinal Chemistry，β-lactam 抗生素章"
+   "exp": "✅ (D) 本題選不具者。ceftaroline fosamil 結構中不含 pyrrolidine 環。\n❌ (A) C-3 側鏈經硫原子連接 1,3-thiazole 環，故含 thiazole 環。\n❌ (B) C-7 醯胺側鏈含 1,2,4-thiadiazole 環（其胺基接上磷酸基成為前驅藥）。\n❌ (C) C-3 側鏈上的季銨部分含 pyridine 環，接在 thiazole 環上。\n📚 出處：Foye's Principles of Medicinal Chemistry，β-lactam 抗生素章"
   },
   {
    "n": 74,
@@ -1120,7 +1120,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
     "OCH₃"
    ],
    "a": 3,
-   "exp": "✅ (D) moxifloxacin 的 C-8 位取代基為甲氧基（OCH₃），此設計可提高對革蘭氏陽性菌活性並降低抗藥性突變的產生。\n❌ (A) C-8 為氟原子者是 sparfloxacin、lomefloxacin 一類，且較易引起光毒性。\n❌ (B) C-8 為氫者對應的是 ciprofloxacin、levofloxacin 骨架以外的較早期結構。\n❌ (C) C-8 位並無胺基取代的 fluoroquinolone 上市藥品。\n📚 出處：Foye's Principles of Medicinal Chemistry，Quinolones 構效關係",
+   "exp": "✅ (D) moxifloxacin 的 C-8 位取代基為甲氧基（OCH₃），此設計可提高對革蘭氏陽性菌活性並降低抗藥性突變的產生。\n❌ (A) C-8 為氟原子者是 sparfloxacin、lomefloxacin 一類，且較易引起光毒性。\n❌ (B) C-8 為氫者是 ciprofloxacin、norfloxacin 等，不是 moxifloxacin。\n❌ (C) C-8 位並無胺基取代的 fluoroquinolone 上市藥品。\n📚 出處：Foye's Principles of Medicinal Chemistry，Quinolones 構效關係",
    "fig": "img/q/110020_305_11_78.webp"
   },
   {

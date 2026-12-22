@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph4'] = {
     "flunitrazepam"
    ],
    "a": 2,
-   "exp": "✅ (C) alprazolam 屬第四級管制藥品，交付時不需領受人憑身分證明簽名；僅第一至第三級管制藥品才有此規定。\n❌ (A) morphine 為第一級管制藥品，須簽名領受。\n❌ (B) fentanyl 為第一級管制藥品，須簽名領受。\n❌ (D) flunitrazepam 屬第三級管制藥品，亦須簽名領受。\n📚 出處：管制藥品管理條例第 10 條；管制藥品分級公告"
+   "exp": "✅ (C) alprazolam 屬第四級管制藥品，交付時不需領受人憑身分證明簽名；僅第一至第三級管制藥品才有此規定。\n❌ (A) morphine 為第一級管制藥品，須簽名領受。\n❌ (B) fentanyl 為第二級管制藥品，須簽名領受。\n❌ (D) flunitrazepam 屬第三級管制藥品，亦須簽名領受。\n📚 出處：管制藥品管理條例第 10 條；管制藥品分級公告"
   },
   {
    "n": 5,
@@ -812,7 +812,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph4'] = {
     "valacyclovir為肝代謝藥品，不須調整劑量"
    ],
    "a": 2,
-   "exp": "✅ (C) 依 Cockcroft-Gault 估算此病人 CrCl 約 7 mL/min（重度腎功能不全），帶狀疱疹的 valacyclovir 應減量為 500 mg 每日一次；並須確認是否透析、於透析後給藥。\n❌ (A) 500 mg TID 對 CrCl＜10 者仍過量，且透析會移除藥物，不能說不受影響。\n❌ (B) 1,000 mg BID 遠超過重度腎功能不全的建議劑量。\n❌ (D) valacyclovir 水解為 acyclovir 後主要「經腎」排除，必須依腎功能調整。\n📚 出處：valacyclovir 仿單腎功能劑量調整表"
+   "exp": "✅ (C) 依 Cockcroft-Gault 估算此病人 CrCl 約 6 mL/min（重度腎功能不全），帶狀疱疹的 valacyclovir 應減量為 500 mg 每日一次；並須確認是否透析、於透析後給藥。\n❌ (A) 500 mg TID 對 CrCl＜10 者仍過量，且透析會移除藥物，不能說不受影響。\n❌ (B) 1,000 mg BID 遠超過重度腎功能不全的建議劑量。\n❌ (D) valacyclovir 水解為 acyclovir 後主要「經腎」排除，必須依腎功能調整。\n📚 出處：valacyclovir 仿單腎功能劑量調整表"
   },
   {
    "n": 58,

@@ -153,7 +153,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
     "Phenindione"
    ],
    "a": 1,
-   "exp": "✅ (B) rivaroxaban 是口服的直接第 Xa 因子抑制劑。\n❌ (A) tirofiban 是靜脈注射的醣蛋白 IIb/IIIa 抑制劑。\n❌ (C) eptifibatide 同為靜脈用 IIb/IIIa 抑制劑。\n❌ (D) phenindione 屬香豆素類的維生素 K 拮抗劑。\n📚 出處：Katzung, Drugs Used in Coagulation Disorders"
+   "exp": "✅ (B) rivaroxaban 是口服的直接第 Xa 因子抑制劑。\n❌ (A) tirofiban 是靜脈注射的醣蛋白 IIb/IIIa 抑制劑。\n❌ (C) eptifibatide 同為靜脈用 IIb/IIIa 抑制劑。\n❌ (D) phenindione 屬茚二酮（indandione）類的維生素 K 拮抗劑。\n📚 出處：Katzung, Drugs Used in Coagulation Disorders"
   },
   {
    "n": 11,
@@ -507,7 +507,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
     "Tiagabine"
    ],
    "a": 1,
-   "exp": "✅ (B) gabapentin 為 GABA 的環己烷衍生物（結構類似），臨床用於局部性癲癇與神經病變疼痛。\n❌ (A) topiramate 是單醣衍生物。\n❌ (C) felbamate 為二胺甲酸酯類。\n❌ (D) tiagabine 雖作用於 GABA 再回收，但結構為硫醚衍生物。\n📚 出處：Katzung, Antiseizure Drugs"
+   "exp": "✅ (B) gabapentin 為 GABA 的環己烷衍生物（結構類似），臨床用於局部性癲癇與神經病變疼痛。\n❌ (A) topiramate 是單醣衍生物。\n❌ (C) felbamate 為二胺甲酸酯類。\n❌ (D) tiagabine 雖作用於 GABA 再回收，但結構為 nipecotic acid 接上含兩個噻吩環側鏈的衍生物。\n📚 出處：Katzung, Antiseizure Drugs"
   },
   {
    "n": 36,
@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
    ],
    "a": 0,
    "fig": "img/q/107020_305_11_61.webp",
-   "exp": "✅ (A) 圖為 methylphenidate（哌啶環 C2' 與酯基 α 碳 C2 各一個掌性中心）。C2' 上的 H 為粗楔線（朝向觀察者）、C2 上的 H 為虛線（朝後），兩取代基呈 threo 排列。依 CIP：C2' 的順序為 N > C2（接酯基碳）> 環上 C3' > H；C2 的順序為 C(=O)OCH3 > 苯環 C > C2' ... 逐一排序後兩個中心皆為 R，即 (2R,2'R)，正是臨床單一鏡像體製劑 dexmethylphenidate（d-threo 型），也是活性最強的構型。\n❌ (B) 2S,2'S 是它的鏡像（l-threo），活性遠低，非本圖楔線／虛線所示的組態。\n❌ (C) 2R,2'S 屬 erythro 對映組，兩個 H 需同側（同為楔線或同為虛線），與圖不符。\n❌ (D) 2S,2'R 同為 erythro 組的另一鏡像，亦與圖中一楔線一虛線的 threo 排列不符。\n📚 出處：Foye's Principles of Medicinal Chemistry, CNS Stimulants—Methylphenidate 的 threo/erythro 立體化學與 dexmethylphenidate"
+   "exp": "✅ (A) 圖為 methylphenidate（哌啶環 C2' 與酯基 α 碳 C2 各一個掌性中心）。C2' 上的 H 為粗楔線（朝向觀察者）、C2 上的 H 為虛線（朝後），兩取代基呈 threo 排列。依 CIP：C2' 的順序為 N > C2（接酯基碳）> 環上 C3' > H；C2 的順序為 C(=O)OCH3 > C2'（接有 N）> 苯環 C > H，逐一排序後兩個中心皆為 R，即 (2R,2'R)，正是臨床單一鏡像體製劑 dexmethylphenidate（d-threo 型），也是活性最強的構型。\n❌ (B) 2S,2'S 是它的鏡像（l-threo），活性遠低，非本圖楔線／虛線所示的組態。\n❌ (C) 2R,2'S 屬 erythro 對映組，兩個 H 需同側（同為楔線或同為虛線），與圖不符。\n❌ (D) 2S,2'R 同為 erythro 組的另一鏡像，亦與圖中一楔線一虛線的 threo 排列不符。\n📚 出處：Foye's Principles of Medicinal Chemistry, CNS Stimulants—Methylphenidate 的 threo/erythro 立體化學與 dexmethylphenidate"
   },
   {
    "n": 62,
@@ -1006,7 +1006,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
    ],
    "a": 0,
    "fig": "img/q/107020_305_11_70.webp",
-   "exp": "✅ (A) 圖為 statin 類開環的 3,5-二羥基庚酸（dihydroxy heptanoic acid）藥效基團，C3 與 C5 為兩個掌性中心。此段結構模擬 HMG-CoA 還原反應的中間物／mevalonate，必須與天然受質構型相符才能與酵素緊密結合，活性構型固定為 3R,5R（兩個 OH 呈 syn 關係），如 atorvastatin、rosuvastatin 開環酸及 lovastatin 內酯水解後的形式皆為此構型。\n❌ (B) 3R,5S 為 anti（threo）型二醇，兩個羥基間距與取向無法同時與酵素的極性口袋作用，活性大幅下降。\n❌ (C) 3S,5R 同屬 anti 型組合，非天然 mevalonate 對應構型。\n❌ (D) 3S,5S 是 3R,5R 的鏡像，雖同為 syn 二醇但空間方向相反，無法被 HMG-CoA reductase 辨識。\n📚 出處：Foye's Principles of Medicinal Chemistry, Antihyperlipidemic Agents—HMG-CoA Reductase Inhibitors 之 3,5-二羥基酸藥效基團立體化學"
+   "exp": "✅ (A) 圖為 statin 類開環的 3,5-二羥基庚酸（dihydroxy heptanoic acid）藥效基團，C3 與 C5 為兩個掌性中心。此段結構模擬 HMG-CoA 還原反應的中間物／mevalonate，必須與天然受質構型相符才能與酵素緊密結合，本圖 C6-C7 為飽和鏈，活性構型為 3R,5R（兩個 OH 呈 syn 關係），如 atorvastatin、pravastatin 及 lovastatin 內酯水解後的形式皆為此構型（rosuvastatin 的 C6-C7 為雙鍵，CIP 優先順序改變，空間排列相同但標為 3R,5S）。\n❌ (B) 3R,5S 為 anti（threo）型二醇，兩個羥基間距與取向無法同時與酵素的極性口袋作用，活性大幅下降。\n❌ (C) 3S,5R 同屬 anti 型組合，非天然 mevalonate 對應構型。\n❌ (D) 3S,5S 是 3R,5R 的鏡像，雖同為 syn 二醇但空間方向相反，無法被 HMG-CoA reductase 辨識。\n📚 出處：Foye's Principles of Medicinal Chemistry, Antihyperlipidemic Agents—HMG-CoA Reductase Inhibitors 之 3,5-二羥基酸藥效基團立體化學"
   },
   {
    "n": 71,
@@ -1095,7 +1095,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
    "needfig": true,
    "fig": "img/q/107020_305_11_76.webp",
    "a": 1,
-   "exp": "✅ (B) 圖 B 為 misoprostol：羧酸做成甲酯、15-羥基移到 16 位並加甲基，可口服且能抵抗脫氫酶，核准用於預防 NSAID 引起的胃潰瘍。\n❌ (A) 為 15-甲基 PGE2 的游離酸型，非該適應症用藥。\n❌ (C) 為 misoprostol 的活性酸（代謝物），本身不是製劑成分。\n❌ (D) 雖是甲酯，但缺少 16-甲基而易被 15-羥基脫氫酶破壞。\n📚 出處：Foye's—前列腺素類似物"
+   "exp": "✅ (B) 圖 B 為 misoprostol：羧酸做成甲酯、15-羥基移到 16 位並加甲基，可口服且能抵抗脫氫酶，核准用於預防 NSAID 引起的胃潰瘍。\n❌ (A) 為 15-甲基 PGE2 的游離酸型，非該適應症用藥。\n❌ (C) 五員環上 9 位為羥基、11 位為酮基（PGD 型），與 misoprostol 的 9-酮、11-羥基（PGE 型）相反，且為游離酸。\n❌ (D) 雖是甲酯，但羥基與甲基接在 15 位（15-甲基 PGE1 甲酯），不是 misoprostol 的 16-羥基-16-甲基結構。\n📚 出處：Foye's—前列腺素類似物"
   },
   {
    "n": 77,

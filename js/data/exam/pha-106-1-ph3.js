@@ -816,7 +816,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph3'] = {
     "15"
    ],
    "a": 0,
-   "exp": "✅ (A) AUC＝Σ(係數／指數)＝45／1.5＋15／0.3＝30＋50＝80 ng·h/mL。\n❌ (B) 60 只算了部分項。\n❌ (C) 45 是第一項的係數。\n❌ (D) 15 是第二項的係數。\n📚 出處：Shargel, Multicompartment Models"
+   "exp": "✅ (A) AUC＝Σ(係數／指數)＝45／1.5＋15／0.3＝30＋50＝80 ng·h/mL。\n❌ (B) 60 是兩個係數直接相加（45＋15），即初始濃度 C₀，不是面積。\n❌ (C) 45 是第一項的係數。\n❌ (D) 15 是第二項的係數。\n📚 出處：Shargel, Multicompartment Models"
   },
   {
    "n": 58,
@@ -928,7 +928,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph3'] = {
     "80%"
    ],
    "a": 2,
-   "exp": "✅ (C) F＝(AUC口服／劑量口服)／(AUC靜脈／劑量靜脈)＝(60／200)／(50／100)＝0.3／0.5＝60%。\n❌ (A) 20% 未做劑量校正。\n❌ (B) 50% 為兩 AUC 的直接比值誤用。\n❌ (D) 80% 不符計算。\n📚 出處：Shargel, Absolute Bioavailability"
+   "exp": "✅ (C) F＝(AUC口服／劑量口服)／(AUC靜脈／劑量靜脈)＝(60／200)／(50／100)＝0.3／0.5＝60%。\n❌ (A) 20% 不符計算。\n❌ (B) 50% 不符計算；若未做劑量校正、兩 AUC 直接相比，得到的是 60／50＝120%。\n❌ (D) 80% 不符計算。\n📚 出處：Shargel, Absolute Bioavailability"
   },
   {
    "n": 66,
@@ -1026,7 +1026,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph3'] = {
     "225"
    ],
    "a": 2,
-   "exp": "✅ (C) 速效劑量＝(目標濃度−現有濃度)×V／S＝(10−6) mg/L×(0.45 L/kg×80 kg)／0.8＝4×36／0.8＝180 mg。\n❌ (A) 120 mg 未除以鹽類換算因子。\n❌ (B) 150 mg 不符計算。\n❌ (D) 225 mg 高估。\n📚 出處：Applied Therapeutics—Theophylline Dosing"
+   "exp": "✅ (C) 速效劑量＝(目標濃度−現有濃度)×V／S＝(10−6) mg/L×(0.45 L/kg×80 kg)／0.8＝4×36／0.8＝180 mg。\n❌ (A) 120 mg 低估；即使未除以鹽類換算因子，也應為 4×36＝144 mg。\n❌ (B) 150 mg 不符計算。\n❌ (D) 225 mg 高估。\n📚 出處：Applied Therapeutics—Theophylline Dosing"
   },
   {
    "n": 73,

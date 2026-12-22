@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph3'] = {
     "18%及82%"
    ],
    "a": 0,
-   "exp": "✅ (A) Css＝0.1 時，CYP2D6 速率＝10×0.1／(1＋0.1)＝0.91；CYP3A4＝100×0.1／(50＋0.1)＝0.20；佔比約 82% 與 18%。\n❌ (B) 67%／33% 不符計算。\n❌ (C) 把兩者比例對調。\n❌ (D) 低濃度時親和力高（KM 小）的 2D6 才是主要途徑。\n📚 出處：Shargel, Nonlinear Pharmacokinetics",
+   "exp": "✅ (A) Css＝0.1 時，CYP2D6 速率＝10×0.1／(1＋0.1)＝0.91；CYP3A4＝100×0.1／(50＋0.1)＝0.20；佔比約 82% 與 18%。\n❌ (B) 67%／33% 不符計算。\n❌ (C) 33%／67% 不符計算，且誤把 CYP3A4 當成主要途徑。\n❌ (D) 低濃度時親和力高（KM 小）的 2D6 才是主要途徑。\n📚 出處：Shargel, Nonlinear Pharmacokinetics",
    "fig": "img/q/106100_305_33_70.webp"
   },
   {
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph3'] = {
     "10.75"
    ],
    "a": 3,
-   "exp": "✅ (D) V＝Vmax·C／(KM＋C)＝12.8×525／(100＋525)＝12.8×0.84≒10.75 mL/h。\n❌ (A) 0.025 的數量級完全錯誤。\n❌ (B) 0.032 同樣不符。\n❌ (C) 8.4 為未乘上 Vmax 的中間值誤用。\n📚 出處：Shargel, Nonlinear Pharmacokinetics"
+   "exp": "✅ (D) V＝Vmax·C／(KM＋C)＝12.8×525／(100＋525)＝12.8×0.84≒10.75 mL/h。\n❌ (A) 0.025 的數量級完全錯誤。\n❌ (B) 0.032 同樣不符。\n❌ (C) 8.4 低於計算值；未乘上 Vmax 的中間值是 0.84，也不是 8.4。\n📚 出處：Shargel, Nonlinear Pharmacokinetics"
   },
   {
    "n": 72,

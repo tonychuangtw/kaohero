@@ -352,7 +352,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph5'] = {
     "1.2～3.0 ng/L"
    ],
    "a": 1,
-   "exp": "✅ (B) 心衰竭使用 digoxin 的建議濃度為 0.5～1.0 ng/mL。\n❌ (A) 單位 mg/dL 差了百萬倍。\n❌ (C) µg/mL 同樣是單位錯誤。\n❌ (D) ng/L 比實際低一千倍。\n📚 出處：ACC/AHA Heart Failure Guideline"
+   "exp": "✅ (B) 心衰竭使用 digoxin 的建議濃度為 0.5～1.0 ng/mL。\n❌ (A) 單位 mg/dL 差了一萬倍。\n❌ (C) µg/mL 同樣是單位錯誤。\n❌ (D) ng/L 比實際低一千倍。\n📚 出處：ACC/AHA Heart Failure Guideline"
   },
   {
    "n": 25,

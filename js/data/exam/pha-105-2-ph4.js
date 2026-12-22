@@ -83,7 +83,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph4'] = {
     "0.96"
    ],
    "a": 1,
-   "exp": "✅ (B) 輸液濃度＝5 g／500 mL＝10 mg/mL；16 mg/min÷10 mg/mL＝1.6 mL/min。\n❌ (A) 16 mL/min 是把 mg 與 mL 混用。\n❌ (C) 9.6 mL/min 不符計算。\n❌ (D) 0.96 mL/min 少了一個數量級。\n📚 出處：Ansel's Pharmaceutical Calculations—IV Flow Rate"
+   "exp": "✅ (B) 輸液濃度＝5 g／500 mL＝10 mg/mL；16 mg/min÷10 mg/mL＝1.6 mL/min。\n❌ (A) 16 mL/min 是把 mg 與 mL 混用。\n❌ (C) 9.6 mL/min 不符計算。\n❌ (D) 0.96 mL/min 只相當於 9.6 mg/min，低於所需的 16 mg/min。\n📚 出處：Ansel's Pharmaceutical Calculations—IV Flow Rate"
   },
   {
    "n": 6,
@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph4'] = {
     "pitocin－pitressin"
    ],
    "a": 3,
-   "exp": "✅ (D) Pitocin 是催產素（oxytocin），Pitressin 是血管加壓素（vasopressin），是兩種不同的藥品。\n❌ (A) 葉酸鈣即 leucovorin calcium。\n❌ (B) lignocaine 是 lidocaine 的英式命名。\n❌ (C) orciprenaline 即 metaproterenol。\n📚 出處：藥品相似音名（LASA）清單"
+   "exp": "✅ (D) Pitocin 是催產素（oxytocin），Pitressin 是血管加壓素（vasopressin），是兩種不同的藥品。\n❌ (A) 亞葉酸鈣（calcium folinate）即 leucovorin calcium。\n❌ (B) lignocaine 是 lidocaine 的英式命名。\n❌ (C) orciprenaline 即 metaproterenol。\n📚 出處：藥品相似音名（LASA）清單"
   },
   {
    "n": 7,
@@ -615,7 +615,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph4'] = {
     "藥局不得在醫療機構內，以隔間方式設置"
    ],
    "a": 0,
-   "exp": "✅ (A) 本題選錯誤者。藥局設立由藥師或藥劑生親自主持是「藥事法」的規定，不是藥師法。\n❌ (B) 調劑處所至少 6 平方公尺並符合 GDP，正確。\n❌ (C) 總面積 18 平方公尺以上且不含廁所倉庫，正確。\n❌ (D) 藥局不得在醫療機構內以隔間方式設置。\n📚 出處：藥局設置作業注意事項；藥事法第 34 條"
+   "exp": "✅ (A) 本題選錯誤者。藥局設立由藥師或藥劑生親自主持是「藥事法」的規定，不是藥師法。\n❌ (B) 調劑處所至少 6 平方公尺並符合 GDP，正確。\n❌ (C) 總面積 18 平方公尺以上且不含廁所倉庫，正確。\n❌ (D) 藥局不得在醫療機構內以隔間方式設置。\n📚 出處：藥局設置作業注意事項；藥事法第 19 條"
   },
   {
    "n": 44,

@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph2'] = {
     "其原植物屬於Liliaceae"
    ],
    "a": 2,
-   "exp": "✅ (C) 本題選錯誤者。protoveratrine A 水解得到的是 2-甲基丁酸與 2-甲基-2,3-二羥基丁酸等，不是「甲基二羥基丁酸」這個名稱所指的成分組合。\n❌ (A) 其分子含七個環的固醇骨架。\n❌ (B) 它屬固醇類生物鹼（veratrum alkaloid）。\n❌ (D) 白藜蘆屬百合科。\n📚 出處：Trease and Evans' Pharmacognosy"
+   "exp": "✅ (C) 本題選錯誤者。protoveratrine A 水解得到 protoverine、醋酸、2-甲基丁酸與 2-羥基-2-甲基丁酸（只有一個羥基）；水解產生甲基二羥基丁酸（2,3-二羥基-2-甲基丁酸）的是 protoveratrine B。\n❌ (A) 其分子含七個環的固醇骨架。\n❌ (B) 它屬固醇類生物鹼（veratrum alkaloid）。\n❌ (D) 白藜蘆屬百合科。\n📚 出處：Trease and Evans' Pharmacognosy"
   },
   {
    "n": 77,

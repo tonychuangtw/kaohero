@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
     "慢性疼痛之輔助治療可用nortriptyline"
    ],
    "a": 3,
-   "exp": "✅ (D) 三環抗憂鬱劑（如 nortriptyline）是神經病變性慢性疼痛的輔助止痛藥。\n❌ (A) meperidine 的代謝物在腎衰竭時蓄積致抽搐，應避免。\n❌ (B) 便秘是嗎啡唯一不會產生耐受性的副作用。\n❌ (C) propofol 是鎮靜麻醉劑，沒有止痛作用。\n📚 出處：Applied Therapeutics—Pain Management"
+   "exp": "✅ (D) 三環抗憂鬱劑（如 nortriptyline）是神經病變性慢性疼痛的輔助止痛藥。\n❌ (A) meperidine 的代謝物在腎衰竭時蓄積致抽搐，應避免。\n❌ (B) 便秘與縮瞳是嗎啡幾乎不會產生耐受性的副作用。\n❌ (C) propofol 是鎮靜麻醉劑，沒有止痛作用。\n📚 出處：Applied Therapeutics—Pain Management"
   },
   {
    "n": 33,
@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
     "鮑氏不動桿菌（Acinetobacter baumannii）"
    ],
    "a": 0,
-   "exp": "✅ (A) 腦脊髓液以淋巴球為主、糖低蛋白高，且印度墨汁染色陽性，是隱球菌腦膜炎的典型表現。\n❌ (B) 結核性腦膜炎的抗酸染色會陽性且墨汁染色陰性。\n❌ (C) 細菌性腦膜炎以中性球為主且革蘭氏染色可見菌體。\n❌ (D) 鮑氏不動桿菌屬革蘭氏陰性桿菌，染色可見。\n📚 出處：IDSA Cryptococcal Disease Guideline"
+   "exp": "✅ (A) 腦脊髓液以淋巴球為主、糖低蛋白高，且印度墨汁染色陽性，是隱球菌腦膜炎的典型表現。\n❌ (B) 結核性腦膜炎的腦脊髓液變化雖相似，但墨汁染色應為陰性（其抗酸染色敏感度低，陰性並不能單獨排除結核）。\n❌ (C) 細菌性腦膜炎以中性球為主且革蘭氏染色可見菌體。\n❌ (D) 鮑氏不動桿菌屬革蘭氏陰性桿菌，染色可見。\n📚 出處：IDSA Cryptococcal Disease Guideline"
   },
   {
    "n": 47,

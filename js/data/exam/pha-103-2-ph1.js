@@ -700,7 +700,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
     "主要受COMT代謝"
    ],
    "a": 0,
-   "exp": "✅ (A) 安非他命的化學結構即 β-苯異丙胺（phenylisopropylamine）。\n❌ (B) 臨床上使用的是活性較強的 (S)-(+) 型。\n❌ (C) 它由苯丙酮等原料合成，不用 phenylephrine。\n❌ (D) 它不含兒茶酚結構，不被 COMT 代謝（主要經 MAO 與 CYP2D6）。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (A) 安非他命的化學結構即 β-苯異丙胺（phenylisopropylamine）。\n❌ (B) 臨床上使用的是活性較強的 (S)-(+) 型。\n❌ (C) 它由苯丙酮等原料合成，不用 phenylephrine。\n❌ (D) 它不含兒茶酚結構，不被 COMT 代謝；α-甲基又使其不易被 MAO 分解，主要經 CYP 酵素進行氧化去胺與苯環對位羥化（CYP2D6），部分以原型由尿排出。\n📚 出處：Foye's Principles of Medicinal Chemistry"
   },
   {
    "n": 50,
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
    "needfig": true,
    "fig": "img/q/103090_312_11_79.webp",
    "a": 0,
-   "exp": "✅ (A) apomorphine 為 (R)-構型的阿樸嗎啡，10,11 位鄰二酚結構使其成為強效非麥角類多巴胺 D1／D2 促效劑，皮下注射用於巴金森氏症的斷電期。\n❌ (B) 為 10-甲氧基衍生物（apocodeine），缺少完整的兒茶酚。\n❌ (C) 為含橋接醚的類似物，非 apomorphine。\n❌ (D) 立體構型相反，為活性極低的 (S)-對映體。\n📚 出處：Foye's—抗巴金森氏症藥物"
+   "exp": "✅ (A) apomorphine 為 (R)-構型的阿樸嗎啡，10,11 位鄰二酚結構使其成為強效非麥角類多巴胺 D1／D2 促效劑，皮下注射用於巴金森氏症的斷電期。\n❌ (B) 為 11-甲氧基衍生物（10 位仍為羥基），缺少完整的兒茶酚。\n❌ (C) 為含橋接醚的類似物，非 apomorphine。\n❌ (D) 立體構型相反，為活性極低的 (S)-對映體。\n📚 出處：Foye's—抗巴金森氏症藥物"
   },
   {
    "n": 80,

@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph4'] = {
     "3,850"
    ],
    "a": 0,
-   "exp": "✅ (A) 十倍散 6 g 中主成分應為 600 mg，需 12 顆錠劑（12×350＝4,200 mg），故添加乳糖 6,000−4,200＝1,800 mg。\n❌ (B) 2,550 mg 未正確換算錠劑總重。\n❌ (C) 3,200 mg 誤以主成分重量計算。\n❌ (D) 3,850 mg 為只算一顆錠劑的結果。\n📚 出處：Ansel's Pharmaceutical Calculations—Trituration"
+   "exp": "✅ (A) 十倍散 6 g 中主成分應為 600 mg，需 12 顆錠劑（12×350＝4,200 mg），故添加乳糖 6,000−4,200＝1,800 mg。\n❌ (B) 2,550 mg 未正確換算錠劑總重。\n❌ (C) 3,200 mg 加上錠劑粉 4,200 mg 為 7,400 mg，超過總量 6 g。\n❌ (D) 3,850 mg 加上錠劑粉 4,200 mg 為 8,050 mg，同樣超過總量 6 g。\n📚 出處：Ansel's Pharmaceutical Calculations—Trituration"
   },
   {
    "n": 2,
@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph4'] = {
     "150±20%"
    ],
    "a": 2,
-   "exp": "✅ (C) 層流操作台經 HEPA 後的風速標準為 90～110 fpm（即 100±20%），以維持單向層流。\n❌ (A) 40 fpm 過低，無法維持層流。\n❌ (B) 65 fpm 仍不足。\n❌ (D) 150 fpm 過高會造成擾流。\n📚 出處：USP <797>"
+   "exp": "✅ (C) 層流操作台經 HEPA 後的風速應約為 100±20% fpm（即 80～120 fpm），以維持單向層流。\n❌ (A) 40 fpm 過低，無法維持層流。\n❌ (B) 65 fpm 仍不足。\n❌ (D) 150 fpm 過高會造成擾流。\n📚 出處：USP <797>"
   },
   {
    "n": 13,
@@ -447,7 +447,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph4'] = {
     "simvastatin"
    ],
    "a": 0,
-   "exp": "✅ (A) spironolactone 抑制腎小管的 P-醣蛋白並可能干擾 digoxin 的檢驗，同時造成高血鉀，會提高中毒風險。\n❌ (B) sulfasalazine 與 digoxin 併用反而可能減少其吸收。\n❌ (C) salmeterol 與 digoxin 無顯著交互作用。\n❌ (D) simvastatin 亦無此問題。\n📚 出處：Applied Therapeutics—Digoxin Interactions"
+   "exp": "✅ (A) spironolactone 抑制腎小管的 P-醣蛋白，減少 digoxin 的腎排除而使血中濃度上升，並可能干擾 digoxin 的檢驗，會提高中毒風險。\n❌ (B) sulfasalazine 與 digoxin 併用反而可能減少其吸收。\n❌ (C) salmeterol 與 digoxin 無顯著交互作用。\n❌ (D) simvastatin 亦無此問題。\n📚 出處：Applied Therapeutics—Digoxin Interactions"
   },
   {
    "n": 32,

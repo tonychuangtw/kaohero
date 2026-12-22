@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
     "0.1 M phosphate buffer containing 10% MeOH"
    ],
    "a": 2,
-   "exp": "✅ (C) β-cyclodextrin 是手性選擇劑，與兩個光學異構物形成穩定度不同的包合物，能在毛細管電泳中達成鏡像異構物分離。\n❌ (A) 單純磷酸鹽緩衝液沒有手性辨識能力。\n❌ (B) SDS 形成微胞可分離中性物，但無手性選擇性。\n❌ (D) 加甲醇只改變黏度與電滲流，不能分離對映體。\n📚 出處：Skoog, Capillary Electrophoresis—Chiral Separation"
+   "exp": "✅ (C) β-cyclodextrin 是手性選擇劑，與兩個光學異構物形成穩定度不同的包合物，能在毛細管電泳中分離 pilocarpine 與 isopilocarpine（兩者為差向異構物，屬非鏡像異構物）。\n❌ (A) 單純磷酸鹽緩衝液沒有手性辨識能力。\n❌ (B) SDS 形成微胞可分離中性物，但無手性選擇性。\n❌ (D) 加甲醇只改變黏度與電滲流，對這對立體異構物的分離效果不如加入環糊精。\n📚 出處：Skoog, Capillary Electrophoresis—Chiral Separation"
   },
   {
    "n": 10,
@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
     "鹼滴定法"
    ],
    "a": 0,
-   "exp": "✅ (A) chlorpromazine 為水溶性極低（2.55 mg/L）的弱鹼（pKa 9.3），在水中無法明顯滴定，須溶於冰醋酸等非水溶劑，以過氯酸滴定。\n❌ (B) 沉澱滴定用於鹵化物等離子。\n❌ (C) 水中酸滴定會因溶解度過低與鹼性太弱而失敗。\n❌ (D) 它是鹼不是酸，不能以鹼滴定。\n📚 出處：中華藥典—非水滴定法"
+   "exp": "✅ (A) chlorpromazine 為水溶性極低（2.55 mg/L）的弱鹼（pKa 9.3），在水中無法明顯滴定，須溶於冰醋酸等非水溶劑，以過氯酸滴定。\n❌ (B) 沉澱滴定用於鹵化物等離子。\n❌ (C) 水中酸滴定會因溶解度過低而不適用（pKa 9.3 的鹼性強度本身並非主要障礙）。\n❌ (D) 它是鹼不是酸，不能以鹼滴定。\n📚 出處：中華藥典—非水滴定法"
   },
   {
    "n": 13,
