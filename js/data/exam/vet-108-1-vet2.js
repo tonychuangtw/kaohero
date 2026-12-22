@@ -334,7 +334,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
     "verapamil",
     "flecainide"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Verapamil 是第四類抗心律不整藥，直接阻斷 L 型鈣離子通道。竇房結與房室結的去極化主要靠鈣離子內流，所以它能減慢竇房結放電與房室結傳導，用於控制上心室性心搏過速。\n❌ (A) Amiodarone 歸為第三類，代表作用是阻斷鉀離子通道、延長動作電位與不反應期。它也兼有阻斷鈉、鈣通道及乙型受體的作用，但鈣通道阻斷不是它的分類依據，因此不如 (C) 專一。\n❌ (B) Atenolol 是第二類的選擇性乙一型受體阻斷劑，藉由降低交感神經作用與 cAMP 間接減少鈣內流，並不直接阻斷鈣離子通道。\n❌ (D) Flecainide 是第 Ic 類藥，主要強力阻斷快速鈉離子通道，減慢心房、心室與希氏－浦金氏系統的傳導。\n📚 出處：《Katzung's Basic & Clinical Pharmacology》Agents Used in Cardiac Arrhythmias 章"
   },
   {
    "n": 24,
