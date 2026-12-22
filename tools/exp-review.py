@@ -38,6 +38,11 @@ KINDS = ('law', 'dispute', 'basis', 'damaged', 'defer'); BLANK_CHECK, BLANK_PICK
 lk = threading.RLock(); GL = threading.Lock(); BLANK_N = 20; FAST = 'EXP_CLAUDE_BIN' in os.environ
 QUOTA = re.compile(r'usage limit|rate limit|overloaded|login|credit balance|authentication|hit your|Connection (refused|closed|error)', re.I)
 
+def drift():
+    """案子頁 explanations 的總數跟現值不符時回一句（只通知，不改頁）。"""
+    try: r = run('python3', 'tools/blockers-check.py', '--summary')
+    except Exception: return ''
+    return '\n📄 案子頁的總數已經不是現值，本線下次更新案子頁時換上' if r.returncode == 1 and 'summary' in r.stdout else ''
 def now(f='%m/%d %H:%M'): return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime(f)
 def log(s):
     with lk: open(LOG, 'a').write(f'{now()} {s}\n'); print(now(), s, flush=True)
@@ -628,7 +633,7 @@ def main():
         while not over.wait(20):
             try:
                 if a.apply and time.time() - lf > a.push * 60: lf = time.time() if flush() is not False else time.time() - a.push * 60 + 60
-                if a.apply and time.time() - lr > 7200: lr = time.time(); tg(f'📝 {now()} {word}進度：{prog()}' + (f'\n⏸ 現在不開新的一卷：{said[0]}。條件到了自動接著做。' if said[0] else ''))
+                if a.apply and time.time() - lr > 7200: lr = time.time(); tg(f'📝 {now()} {word}進度：{prog()}' + (f'\n⏸ 現在不開新的一卷：{said[0]}。條件到了自動接著做。' if said[0] else '') + drift())
                 note20()
             except Exception as e: log(f'🔴 定時工作例外：{e!r}')
     def halt(why): open(STOP, 'w').close(); log(why); tg(f'⏸ {word}停下：{why}')
@@ -692,6 +697,6 @@ def main():
         if d and not FAST: run('bash', WAKE, 'kaohero', '--say', f'【exp-review】空白題補寫做完，還有 {len(d)} 題存疑（tools/exp-review-doubts.json，cat=blank），逐題查證後改寫或記跳過。')
     st = os.path.exists(STOP); log(f'{word} {"停下" if st else "收工"}：{prog()} ${usd[0]:.2f} {(time.time() - t0) / 60:.0f} 分')
     if tot['擋'] and not FAST: run('bash', WAKE, 'kaohero', '--say', f'【exp-review】{word}有 {tot["擋"]} 份兩顆模型都被安全防護擋住（~/.cache/kaohero/review/blocked.json），寫進 PROGRESS 與案子頁、問 Tony 怎麼處理。')
-    if a.apply: tg(f'📝 {now()} {word}{"停下" if st else "做完"}：{prog()}')
+    if a.apply: tg(f'📝 {now()} {word}{"停下" if st else "做完"}：{prog()}' + drift())
     if st: sys.exit(3)                # 3＝被叫停（exp-review-all.sh 收成 0，不讓 systemd 記失敗）
 if __name__ == '__main__': main()
