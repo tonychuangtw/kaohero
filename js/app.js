@@ -2371,8 +2371,12 @@
     document.body.setAttribute('data-page', top || 'home');
     /* Clarity（js/clarity.js）：使用者自己寫的內容不錄文字——申論限時作答與錯題匯出的頁面
        整個 #main 加 data-clarity-mask，熱點與捲動照錄、文字在後台看到的是遮罩 */
-    if (top === 'write' || top === 'export') main.setAttribute('data-clarity-mask', 'true');
+    if ({ write: 1, export: 1, account: 1, plans: 1, admin: 1 }[top]) main.setAttribute('data-clarity-mask', 'true');
     else main.removeAttribute('data-clarity-mask');
+    /* 每次都換一個新的 #main（2026-12-23）：Clarity 只在節點第一次出現時判斷要不要遮，事後加屬性沒有用。
+       順帶：上一頁還沒回來的資料（訂單、好友）只會寫進被換掉的舊節點，不會跑到新頁上 */
+    var fresh = main.cloneNode(false);
+    main.replaceWith(fresh); main = fresh;
     // 結束後顯示成績；但如果網址指向的是另一份卷子，就要開新的那一份，不能停在舊成績
     if (window.KHEssayWrite) window.KHEssayWrite.stop();   // 申論限時作答：先存草稿、停錶
     if (top !== 'quiz') stopMockTimer();          // 離開作答畫面就停掉模考的倒數

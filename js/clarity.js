@@ -1,8 +1,8 @@
 /* clarity.js — Microsoft Clarity 熱點圖／操作錄影（2026-12-20 seoaeo 線派工，試點兩週）
    專案 ID zw1ibhp08r。只在正式網域跑，預覽站與本機不送（資料才乾淨）。
    敏感頁不錄：#/account、#/plans、#/admin（登入信箱、付款、後台）——進這些頁呼叫 clarity('stop')，
-   離開再 start；首次就落在敏感頁時連標籤都不載。使用者自撰內容（申論作答、錯題匯出）由 app.js
-   在 #main 加 data-clarity-mask="true" 遮住文字。專案後台遮蔽模式是「平衡」（輸入欄與敏感文字預設遮住）。
+   離開再 start；首次就落在敏感頁時連標籤都不載。使用者自撰內容（申論作答、錯題匯出）與上面三頁由 app.js
+   換上帶 data-clarity-mask="true" 的新 #main 遮住文字。專案後台遮蔽模式是「平衡」（輸入欄與敏感文字預設遮住）。
    隱私權說明在「使用說明與版本紀錄 → 資料存在哪裡」那一段。
    要停掉試點：把這支從 index.html 的 loader 清單與 tools/static-shell.js 拿掉即可。 */
 (function () {
@@ -35,5 +35,8 @@
   }
 
   apply();
-  window.addEventListener('hashchange', apply);
+  /* 要搶在 app.js 畫出新頁之前停（2026-12-23 實測會漏字，test/clarity-leak.mjs 守著）：popstate 比 hashchange 先到，
+     只聽 hashchange 的話，帳戶頁剛畫好的字會先送出去一次。離開時也在這裡 start；改成畫完新頁才 start，Clarity 之後就不錄了。 */
+  window.addEventListener('popstate', apply, true);
+  window.addEventListener('hashchange', apply, true);
 })();

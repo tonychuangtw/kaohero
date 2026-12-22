@@ -381,6 +381,10 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh',
     'js/clarity.js 的敏感頁清單要含 account／plans／admin 且會 stop（登入信箱、付款、後台不准錄）');
   ok(/kaohero\.com/.test(cl), 'js/clarity.js 要只在正式網域跑');
   ok(/data-clarity-mask/.test(app), 'js/app.js 要在申論作答／錯題匯出頁加 data-clarity-mask（使用者自撰內容不錄文字）');
+  ok(/addEventListener\('popstate', apply, true\)/.test(cl) && /addEventListener\('hashchange', apply, true\)/.test(cl),
+    'js/clarity.js 要用 popstate＋hashchange（capture）停錄：只聽 hashchange 會在帳戶頁畫好後才停，字已經送出去。改完跑 node test/clarity-leak.mjs');
+  ok(/main\.cloneNode\(false\);\s*main\.replaceWith\(fresh\)/.test(app) && /account: 1, plans: 1, admin: 1 \}\[top\]\) main\.setAttribute/.test(app),
+    'js/app.js 的 render() 設完 data-clarity-mask 要換一個新的 #main：Clarity 不理事後加的屬性，文字會照送。改完跑 node test/clarity-leak.mjs');
   ok(/clarity\.js/.test(shell) && /CLARITY/.test(shell), 'tools/static-shell.js 要帶 js/clarity.js（卷頁、申論頁、答案頁才有熱點圖）');
   const bp = fs.readFileSync(path.join(ROOT, 'tools/build-pages.js'), 'utf8');
   const be = fs.readFileSync(path.join(ROOT, 'tools/build-essay-pages.js'), 'utf8');
