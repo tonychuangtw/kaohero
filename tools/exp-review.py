@@ -423,6 +423,14 @@ def blank(key, lst):
     finally: shutil.rmtree(T, ignore_errors=True)
 
 isdoubt = lambda f: f['end'] == 'open' if 'end' in f else not f['take'] and f.get('way') != 'skip'
+GEN = ['js/data/exams.js', 'js/data/noexp.js', 'index.html', 'llms.txt', 'sitemap.xml', 'tools/exp-skips.json']
+def dirty(): return bool(run('git', 'status', '--porcelain', '-uno', '--', *GEN, 'js/data/exam').stdout.strip())
+def ready(tries, gap=30):
+    """有人改到一半（例：線本體在改 index.html）就等，不要當失敗丟掉。12/23 06:52 一次 62 份沒套用就是這樣。"""
+    for i in range(tries):
+        if not dirty(): return True
+        if i < tries - 1: time.sleep(gap)
+    return False
 def apply(mode, recs):
     ok = _apply(mode, recs)
     if ok or len(recs) < 2 or os.path.exists(STOP): return ok
@@ -452,7 +460,7 @@ def _apply(mode, recs):
         if mode != 'blank': sks = []
         name = recs[0]['pid'] + (f' 等 {len(recs)} 份' if len(recs) > 1 else '')
         pids = sorted({x['pid'] for x in ex + nt}); T = tempfile.mkdtemp()
-        gen = ['js/data/exams.js', 'js/data/noexp.js', 'index.html', 'llms.txt']
+        gen = GEN[:4]
         live = [p for p in pids if os.path.isdir('exam/' + p)]; own = [*gen, 'sitemap.xml', 'tools/exp-skips.json', *[f'js/data/exam/{p}.js' for p in pids], *['exam/' + p for p in live]]
         back = lambda why: (run('git', 'checkout', '--', *own), log(f'🔴 {name} 套用失敗，已還原：{why[-250:]}'))
         if (pids or sks) and run('git', 'status', '--porcelain', '--', *own).stdout.strip():
@@ -597,7 +605,9 @@ def main():
     pend, cats, al, over = [], collections.Counter(), threading.Lock(), threading.Event(); said = ['']
     prog = lambda: f'{tot["份"]}／{len(jobs)} 份、看 {tot["題"]} 題、改 {tot["改"]} 題（已上站 {tot["上"]}）、存疑 {tot["疑"]}' + (f'、失敗 {tot["失敗"]}' if tot['失敗'] else '') + (f'、安全防護擋住 {tot["擋"]}' if tot['擋'] else '') + (f'；最常錯在：{"、".join(f"{k} {v}" for k, v in cats.most_common(3))}' if cats else '')
     if a.apply: tg(f'📝 {now()} {word}開跑：{len(jobs)} 份，先 {a.par} 條、記憶體夠加到 {max(a.par, a.max)} 條，每 {a.push:.0f} 分鐘上站一次。之後每兩小時報一次。')
-    def flush():
+    def flush(last=False):
+        """寫進題庫。回 False＝工作區有沒 commit 的改動，這批留在 pend，一分鐘後再試（收工時最多等 10 分）。"""
+        if pend and not ready(20 if last else 1) and not last: return False
         with al: rs = pend[:]; del pend[:]
         if not rs: return
         for rec in apply(a.mode, rs):
@@ -617,7 +627,7 @@ def main():
         lf = lr = time.time()
         while not over.wait(20):
             try:
-                if a.apply and time.time() - lf > a.push * 60: lf = time.time(); flush()
+                if a.apply and time.time() - lf > a.push * 60: lf = time.time() if flush() is not False else time.time() - a.push * 60 + 60
                 if a.apply and time.time() - lr > 7200: lr = time.time(); tg(f'📝 {now()} {word}進度：{prog()}' + (f'\n⏸ 現在不開新的一卷：{said[0]}。條件到了自動接著做。' if said[0] else ''))
                 note20()
             except Exception as e: log(f'🔴 定時工作例外：{e!r}')
@@ -674,7 +684,7 @@ def main():
     for t in ts: t.start()
     for t in ts: t.join()
     over.set(); tk.join()
-    if a.apply: flush()
+    if a.apply: flush(True)
     if a.apply and a.mode == 'blank' and not os.path.exists(STOP):     # 段末：不滿 300 題的也開單；還有存疑就叫醒本線
         c = jload(CHECK) or {'list': []}; p = [x for x in c.get('pool', []) if x[0] == 'blank']
         if p: c['pool'] = [x for x in c['pool'] if x[0] != 'blank']; jsave(CHECK, c); mkcheck(p)

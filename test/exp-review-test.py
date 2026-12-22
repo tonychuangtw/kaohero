@@ -116,6 +116,12 @@ ok([(s['n'], s['kind'], s['reason']) for s in sk[P2]] == [(2, 'dispute', '新理
 for bad in ('tools/build-index.js', 'tools/build-pages.js', 'test/test.js'):
     r, nd, ck, *_ = ap(bad, *A); ok(r == [] and len(ck) == 1 and {'exam/' + P2, 'sitemap.xml', 'tools/exp-skips.json'} <= set(ck[0]), f'{bad} 失敗要連靜態頁一起還原')
 r, nd, ck, sk, _ = ap('', A[1]); ok(r and nd == ['tools/build-index.js', 'test/test.js'] and sk[P2][1]['reason'] == '新理由', f'整批都跳過也要寫回：{nd}')
+def rd(tries, *outs):
+    o = list(outs); real, m.run = m.run, lambda *a, **k: subprocess.CompletedProcess(a, 0, o.pop(0), '')
+    try: return m.ready(tries, 0), len(o)
+    finally: m.run = real
+ok(rd(1, '') == (True, 0) and rd(1, ' M index.html') == (False, 0) and rd(3, ' M index.html', '', 'x') == (True, 1), '題庫檔有人改到一半要等，乾淨了才寫')
+src = open(m.__file__).read(); ok("flush() is not False" in src and "flush(True)" in src, '撞到別人的改動要留到下一輪、收工前再等')
 D = lambda x, y=2026: m.datetime.datetime.strptime(f'{y}-{x}', '%Y-%m-%d %H:%M')
 def at(t, *L, y=2026, reset='12-25 04:00', age=5):
     """在 t 這個時間、讀數依序是 L（(時間, %)；只給 % 就當 age 分鐘前的）時，hold() 回什麼。"""
