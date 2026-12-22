@@ -545,7 +545,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raib002'] = {
     "relieved",
     "engaged"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) contract 當動詞接疾病名稱時，意思是「感染、罹患（疾病）」，contract pneumonia 是標準搭配。句意：這位退休執行長身體一向很好，最近卻雙肺罹患肺炎，兩週後過世。\n❌ (A) acquire 主要指「取得、學得、養成」。它在醫學文獻中也可表示得到某種感染（如 hospital-acquired pneumonia），但在一般敘述「某人得了某病」時，慣用搭配是 contract，因此不如 (B) 自然。\n❌ (C) relieve 是「減輕、緩解」，例如 relieve pain；填入會變成緩解了肺炎，與後面過世的結果矛盾。\n❌ (D) engage 是「從事、參與、吸引」，常用 engage in，不能接疾病名稱表示罹病。\n📚 出處：英語學習詞典 contract 條（動詞，罹患疾病義）"
   },
   {
    "n": 39,
