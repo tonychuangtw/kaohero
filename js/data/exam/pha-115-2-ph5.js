@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph5'] = {
     "若與 warfarin 併用，可能使 INR 縮短"
    ],
    "a": 2,
-   "exp": "✅ (C) dronedarone 是 CYP2D6 抑制劑，會減緩主要經此酵素代謝的 metoprolol 排除，使其血中濃度上升而造成心跳過慢與房室傳導阻滯，併用時 β 阻斷劑應從低劑量開始。\n❌ (A) dronedarone 抑制 P-醣蛋白會使 digoxin 濃度大幅上升，建議把 digoxin 劑量「減半」而非增加五成。\n❌ (B) 肌酸酐清除率低於 30 mL/min 本身就是 dabigatran 的使用禁忌，加上 dronedarone 更不應併用，談調整劑量並不成立。\n❌ (D) dronedarone 抑制 CYP2C9 與 P-醣蛋白，與 warfarin 併用會使 INR「延長」而非縮短。\n📚 出處：Dronedarone 的藥物交互作用與劑量調整，臨床藥物治療學。"
+   "exp": "✅ (C) dronedarone 是 CYP2D6 抑制劑，會減緩主要經此酵素代謝的 metoprolol 排除，使其血中濃度上升而造成心跳過慢與房室傳導阻滯，併用時 β 阻斷劑應從低劑量開始。\n❌ (A) dronedarone 抑制 P-醣蛋白會使 digoxin 濃度大幅上升，建議把 digoxin 劑量「減半」而非增加五成。\n❌ (B) 肌酸酐清除率低於 30 mL/min 本身就是 dabigatran 的使用禁忌，加上 dronedarone 更不應併用，談調整劑量並不成立。\n❌ (D) 方向相反：仿單資料是併用後 S-warfarin 濃度約增為 1.2 倍、INR 略升（約 1.07 倍），INR 只會「上升」而非縮短，併用時應監測 INR。dronedarone 對 CYP2C9 並無顯著抑制，這點和 amiodarone 不同。\n📚 出處：Dronedarone 的藥物交互作用與劑量調整，臨床藥物治療學。"
   },
   {
    "n": 23,

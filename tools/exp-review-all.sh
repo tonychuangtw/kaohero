@@ -1,14 +1,15 @@
 #!/usr/bin/env bash
 # 詳解總複查大批（Tony TG 5602 選 B；主線派工 1222-2156-xp、1222-2157-89）：
 # 藥師 → 待上架空白題 → 1 月要考的（醫事各科、初等考）→ 引條號多的科目 → 其餘 → 待上架的卷。
+# 每段複查完，接著把那段的存疑上網查證（主線 1222-2213-ce），再進下一段；空白題那段沒有新舊兩份可比，不查。
 # 開跑／續跑同一行（做過的不重花，審到一半的只補盲評）：
 #   systemd-run --user --collect --unit exp-review -p WorkingDirectory=$PWD -E PATH="$PATH" bash tools/exp-review-all.sh
 # 停：touch ~/.claude/exp-review.stop（做完手上這個 session）。進度 python3 tools/exp-review.py stat、抽驗 … check；紀錄 ~/.claude/exp-review.log
 cd "$(dirname "$0")/.." || exit 1
 W="bash $HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-wake-line.sh kaohero --say"
 for s in pha blank jan law rest held; do
-  if [ $s = blank ]; then a="blank --match ."; else a="review --stage $s"; fi
-  python3 tools/exp-review.py $a --par 6 --max 10 --push 30 --apply; rc=$?
+  if [ $s = blank ]; then set -- "blank --match ."; else set -- "review --stage $s" "verify --stage $s"; fi
+  for a in "$@"; do python3 tools/exp-review.py $a --par 6 --max 10 --push 30 --apply; rc=$?; [ $rc = 0 ] || break; done
   [ $rc = 3 ] && { $W "【exp-review】批次在「$s」這段停下（被叫停、換引擎或連續失敗），看 ~/.claude/exp-review.log 最後幾行，處理完照 tools/exp-review-all.sh 檔頭那行續跑。"; exit 0; }
   [ $rc != 0 ] && exit $rc
 done
