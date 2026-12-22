@@ -28,7 +28,7 @@ blank 一批約 20 題：寫詳解／勘誤／跳過 → 全新 session 審一�
 import argparse, collections, concurrent.futures as cf, datetime, difflib, fcntl, html, importlib.util, json, math, os, random, re, shutil, subprocess, sys, tempfile, threading, time, unicodedata
 H = os.path.expanduser('~'); ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
 SH = H + '/TelegramClaude/claude-shared'; ST = os.environ.get('REVIEW_STATE', H + '/.cache/kaohero/review')
-CLAUDE = os.environ.get('EXP_CLAUDE_BIN', SH + '/tools/claude-credit.sh'); MODEL = os.environ.get('EXP_MODEL', 'claude-opus-5-6')
+CLAUDE = os.environ.get('EXP_CLAUDE_BIN', SH + '/tools/claude-credit.sh'); MODEL = os.environ.get('EXP_MODEL', 'claude-opus-5-6'); ALT = os.environ.get('EXP_ALT_MODEL', 'claude-opus-5-5')
 LOG = os.environ.get('REVIEW_LOG', H + '/.claude/exp-review.log'); STOP = os.environ.get('REVIEW_STOP', H + '/.claude/exp-review.stop'); MEM_MIN = int(os.environ.get('MEM_MIN', '3600'))
 DOUBTS, HIST = 'tools/exp-review-doubts.json', 'tools/exp-review-log.jsonl'
 TG = SH + '/machines/claudebot500/tg-sessions/tg-send.sh'
@@ -144,13 +144,16 @@ def laws(pairs, mx=50000):
             if used + len(t) > mx: out.append('（其餘條文太長沒附；沒附的不要判錯）'); return '=== 現行條文（全國法規資料庫原文）===\n' + '\n'.join(out)
             used += len(t); out.append(t)
     return '=== 現行條文（全國法規資料庫原文）===\n' + '\n'.join(out)
+class Blocked(Exception): pass     # 兩顆模型的安全防護都擋：列進 blocked.json，不自動重送
+FLAG = re.compile(r'safeguards flagged', re.I)
+def blocked(): return jload(f'{ST}/blocked.json') or {}
 def ask(tpl, T, sub, outs, turns, need=(), part=1.0, web=False):
     """開一個全新 session；outs＝要寫出的檔名。回 (各檔內容, 用量)。撞額度就等了再試。
     web＝讀外面網頁的：只給上網與讀 repo 裡的圖，不能寫檔、不能跑指令，結果從最後一則回覆取。"""
     acc = ['--tools', 'Read,WebSearch,WebFetch', '--allowedTools', 'WebSearch,WebFetch,Read(img/**)', '--permission-mode', 'dontAsk'] if web else ['--allowedTools', 'Read,Write', '--dangerously-skip-permissions']
     p = open('tools/' + tpl, encoding='utf-8').read()
     for k, v in {**sub, 'T': T}.items(): p = p.replace(f'__{k}__', v)
-    use = {'cost': 0, 'sec': 0, 'out': 0, 'calls': 0}
+    use = {'cost': 0, 'sec': 0, 'out': 0, 'calls': 0, 'models': {}}; mdl = MODEL     # models＝實際回答的模型與輸出字數（claude 被擋時會自己換一顆）
     for i in range(3):
         for o in outs:
             if os.path.exists(f'{T}/{o}'): os.remove(f'{T}/{o}')
@@ -160,7 +163,7 @@ def ask(tpl, T, sub, outs, turns, need=(), part=1.0, web=False):
         t0 = time.time(); env = {**os.environ, 'CLAUDE_CREDIT': 'off', 'CLAUDE_CREDIT_TAG': 'kaohero-exp-review', 'DISABLE_AUTOUPDATER': '1'}
         env.pop('TELEGRAM_STATE_DIR', None)
         try:
-            r = subprocess.run([CLAUDE, '-p', '--model', MODEL, *acc, '--no-session-persistence',
+            r = subprocess.run([CLAUDE, '-p', '--model', mdl, *acc, '--no-session-persistence',
                                 '--disable-slash-commands', '--output-format', 'json', '--setting-sources', '', '--exclude-dynamic-system-prompt-sections',
                                 '--max-turns', str(turns + 3 * i)], input=p, capture_output=True, text=True, timeout=3000, env=env)
             so, se = r.stdout, r.stderr
@@ -168,17 +171,24 @@ def ask(tpl, T, sub, outs, turns, need=(), part=1.0, web=False):
         try: d = json.loads(so)
         except Exception: d = {}
         use['sec'] += time.time() - t0; use['calls'] += 1; use['cost'] += d.get('total_cost_usd') or 0; use['out'] += (d.get('usage') or {}).get('output_tokens', 0)
+        mu = {k: v.get('outputTokens', 0) for k, v in (d.get('modelUsage') or {}).items()}; add(use['models'], mu)
         res = [jarr(d.get('result'))] if web else [jload(f'{T}/{o}') for o in outs]
         got = {x.get('k') for x in res[0] if isinstance(x, dict)} if need and isinstance(res[0], list) else set()   # need＝第一個檔一定要有的題號
         if all(isinstance(x, list) for x in res) and len(got & set(need)) >= part * len(set(need)): return res, use
-        log(f'  {sub.get("TITLE", tpl)} 第 {i + 1} 次沒寫齊：{(se + str(d.get("subtype", "")) + str(d.get("result", ""))[:150])[-250:]}')
+        msg = ' '.join((se[-600:] + ' ' + str(d.get('subtype', '')) + ' ' + str(d.get('result', ''))).split())
+        flag = FLAG.search(se + str(d.get('result', ''))); log(f'  {sub.get("TITLE", tpl)} 第 {i + 1} 次沒寫齊（送 {mdl}，實際 {"、".join(mu) or "不明"}）：{msg if flag else msg[:600]}')
+        if flag:                      # 被安全防護擋：同一顆不再送，原文照送另一顆一次；⛔ 不改寫題目或提示詞
+            if mdl == ALT: raise Blocked(msg)
+            mdl = ALT; continue
         if QUOTA.search(se + str(d.get('result', ''))): time.sleep(900 if not os.path.exists(STOP) else 0)
     return None, use
 def jarr(t):
     try: return json.loads(t[t.index('['):t.rindex(']') + 1])
     except Exception: return None
 def add(a, b):
-    for k in b: a[k] = round(a.get(k, 0) + b[k], 3)
+    for k in b:
+        if isinstance(b[k], dict): add(a.setdefault(k, {}), b[k])
+        else: a[k] = round(a.get(k, 0) + b[k], 3)
 def chk(kind, rows):   # 用 set-exp／set-note 驗格式，回 {k: 錯誤}
     bad = {}
     for r in rows:
@@ -201,6 +211,15 @@ def newnum(old, new, src):
     """改出來的新數字，在題目、舊詳解、附的條文裡都找不到的（中文數字也算找到）。"""
     ns = lambda t: set(re.findall(r'(?<![A-Za-zα-ω\d.])(?<![A-Za-z]-)\d+(?:\.\d+)?(?!-[A-Za-z])(?![\d.]*\d)', t)); base = ns(old + src)
     return sorted(x for x in ns(new) - base if '.' in x or cn(int(x)) not in src)
+STUDY = re.compile(r'等人|研究|文獻|報告指出|[A-Z][a-z]+ ?(?:et al|[（(]?(?:19|20)\d\d)')
+def arts(text):
+    """文字裡引到的條號與條文原文（不找相近條文，快）。"""
+    with _LK: m, L = _law(); return '\n'.join(f'{a} ' + L.get(n, {'arts': {}})['arts'].get(a, '') for n, a in m.cited(text, L))
+def fresh(text, src):
+    """空白題用。回 (題目、跳過理由、條文裡都沒有的數字, 其中寫在「某研究」那句裡的)。出處那行與年份不算。"""
+    b = re.sub(r'(?m)^📚.*$', '', text); yr = lambda x: re.fullmatch(r'(?:19|20)\d\d', x)
+    al = [x for x in newnum('', b, src) if not yr(x)]
+    return al, sorted({x for s in re.split(r'[。；\n]', b) if STUDY.search(s) for x in newnum('', s, src) if not yr(x)})
 def verdict(f, src):
     """回 (套不套用, 不套用的原因)。"""
     j = f.get('judge') or []
@@ -362,11 +381,16 @@ def blank(key, lst):
                 b = chk(kd, [r for r in rows if r['way'] == kd])
                 for r in rows:
                     if r['way'] == kd and r['k'] in b: r['bad'] = b[r['k']]
+            for r in rows:            # 抽驗第 9 份：引研究卻編數字（12/23）
+                if r['way'] == 'skip' or r.get('bad'): continue
+                t = r['p'].get('exp') or r['p'].get('note') or ''; al, st = fresh(t, by[r['k']]['block'] + (r['reason'] or '') + arts(by[r['k']]['block'] + '\n' + t))
+                if al: r['nums'] = al
+                if st and r['way'] == 'exp': r['bad'] = '引用研究時寫了題目與跳過理由裡沒有的數字：' + '、'.join(st) + '；只寫結論方向'
             return rows
         def judge(rows, tag):
             jd = [r for r in rows if r['way'] != 'skip' and not r.get('bad') and 'v' not in r]
             if not jd: return True
-            b = '\n'.join(qtext(by[r['k']], r['k']) + f'--- 要審的文字 ---\n{r["p"].get("exp") or r["p"].get("note")}\n' for r in jd)
+            b = '\n'.join(qtext(by[r['k']], r['k']) + f'--- 要審的文字 ---\n{r["p"].get("exp") or r["p"].get("note")}\n' + (f'要逐一確認的數字：{"、".join(r["nums"])}\n' if r.get('nums') else '') for r in jd)
             res, u = ask('blank-judge-prompt.md', T, {'TITLE': key + tag, 'OUT': 'judge.json', 'LAWS': laws([(by[r['k']]['block'], r['p'].get('exp') or r['p'].get('note') or '') for r in jd]), 'QUESTIONS': b}, ['judge.json'], 3 if fig else 2, [r['k'] for r in jd])
             add(use, u); st = {'lst': lst, 'rows': rows, 'use': use, **({'redone': 1} if tag == ' 再審' or pt.get('redone') else {})}
             if res is None: jsave(PF, st); return False
@@ -547,6 +571,7 @@ def main():
         lst = json.load(open(a.items)) if a.items else [x for x in json.loads(run('node', 'tools/exp-review-dump.js', '--blank', a.match).stdout)]
         if not a.items:   # 重跑時跳過做過的題
             seen = {(r['p']['pid'], r['p']['n']) for f in os.listdir(f'{ST}/blank') if f.endswith('.json') for r in (jload(f'{ST}/blank/{f}') or {}).get('rows', [])}
+            seen |= {(y['pid'], y['n']) for x in blocked().values() if x['mode'] == 'blank' for y in x.get('lst') or []}     # 被擋的先排除再分份
             lst = [x for x in lst if (x['pid'], x['n']) not in seen]
         pre = []
         if not a.items:           # 先接：審到一半的（.part）、寫好還沒進題庫的
@@ -559,13 +584,17 @@ def main():
             while os.path.exists(f'{ST}/blank/{k}.json'): k += 'b'     # 上次漏寫的題重排，檔名撞到舊紀錄就換名
             jobs.append((k, lst[i:i + BLANK_N]))
         jobs = pre + jobs
+    if not a.items and not a.pids:     # 兩顆模型都擋過的不自動重送；要重試用 --items／--pids 指名
+        bl = blocked(); bq = {(y['pid'], y['n']) for x in bl.values() if x['mode'] == a.mode for y in x.get('lst') or []}; n0 = len(jobs)
+        jobs = [j for j in jobs if f'{a.mode}/{j[0]}' not in bl and not (a.mode == 'blank' and j[1] and all((y['pid'], y['n']) in bq for y in j[1]))]
+        if n0 > len(jobs): log(f'略過 {n0 - len(jobs)} 份：安全防護擋住、等 Tony 決定（blocked.json）')
     if a.limit: jobs = jobs[:a.limit]
     if not jobs: return log(f'{a.mode} {a.stage or a.match}：沒有要做的')
     t0 = time.time(); tot = collections.Counter(); usd = [0.0]; w0 = week()[0]
     word = {'pha': '藥師詳解複查', 'jan': '1 月考科詳解複查', 'law': '法規科目詳解複查', 'rest': '其餘科目詳解複查', 'held': '待上架卷詳解複查'}.get(a.stage, '詳解複查') if a.mode == 'review' else '存疑題上網查證' if a.mode == 'verify' else '空白題補寫'
     log(f'開跑 {word} {len(jobs)} 份、{a.par} 條、{"套用" if a.apply else "只留紀錄"}')
     pend, cats, al, over = [], collections.Counter(), threading.Lock(), threading.Event(); said = ['']
-    prog = lambda: f'{tot["份"]}／{len(jobs)} 份、看 {tot["題"]} 題、改 {tot["改"]} 題（已上站 {tot["上"]}）、存疑 {tot["疑"]}' + (f'、失敗 {tot["失敗"]}' if tot['失敗'] else '') + (f'；最常錯在：{"、".join(f"{k} {v}" for k, v in cats.most_common(3))}' if cats else '')
+    prog = lambda: f'{tot["份"]}／{len(jobs)} 份、看 {tot["題"]} 題、改 {tot["改"]} 題（已上站 {tot["上"]}）、存疑 {tot["疑"]}' + (f'、失敗 {tot["失敗"]}' if tot['失敗'] else '') + (f'、安全防護擋住 {tot["擋"]}' if tot['擋'] else '') + (f'；最常錯在：{"、".join(f"{k} {v}" for k, v in cats.most_common(3))}' if cats else '')
     if a.apply: tg(f'📝 {now()} {word}開跑：{len(jobs)} 份，先 {a.par} 條、記憶體夠加到 {max(a.par, a.max)} 條，每 {a.push:.0f} 分鐘上站一次。之後每兩小時報一次。')
     def flush():
         with al: rs = pend[:]; del pend[:]
@@ -604,7 +633,7 @@ def main():
                     return
                 tot['連敗'] = 0; rec['wall'] = round(time.time() - s0); jsave(f, rec); usd[0] += rec['use']['cost']
                 if os.path.exists(f[:-5] + '.part'): os.remove(f[:-5] + '.part')
-                fs = rec.get('findings', rec.get('rows')); log(f'{key} {rec["n"]} 題 報 {len(fs)} 取 {sum(x["take"] for x in fs)} ${rec["use"]["cost"]:.2f} {rec["wall"] / 60:.1f} 分')
+                fs = rec.get('findings', rec.get('rows')); log(f'{key} {rec["n"]} 題 報 {len(fs)} 取 {sum(x["take"] for x in fs)} ${rec["use"]["cost"]:.2f} {rec["wall"] / 60:.1f} 分' + ('' if set(rec['use'].get('models') or {}) <= {MODEL} else '，實際模型 ' + '、'.join(rec['use']['models'])))
                 if a.apply or FAST:
                     with al:
                         c = jload(CHECK) or {'list': []}; c.setdefault('pool', []).append([a.mode, key]); full = c['pool'] if (taken(c['pool']) >= BLANK_CHECK if a.mode == 'blank' else len(c['pool']) >= EVERY) else []
@@ -616,6 +645,9 @@ def main():
                 tot['份'] += 1; tot['題'] += rec['n']; tot['改'] += sum(x['take'] for x in fs); tot['疑'] += sum(isdoubt(x) for x in fs)
                 cats.update(x['cat'] for x in fs if x['take'] and 'cat' in x)
                 if a.apply and not rec.get('applied'): pend.append(rec)
+        except Blocked as e:          # 不算失敗、不算連敗
+            with al: b = blocked(); b[f'{a.mode}/{key}'] = {'mode': a.mode, 'key': key, 'lst': lst, 'at': now('%Y-%m-%d %H:%M'), 'models': list(dict.fromkeys([MODEL, ALT])), 'msg': str(e)}; jsave(f'{ST}/blocked.json', b)
+            tot['擋'] += 1; log(f'{key} 被安全防護擋住（{ALT} 也擋），列進 blocked.json、不再自動重送')
         except Exception as e:
             tot['失敗'] += 1; tot['連敗'] += 1; log(f'{key} 例外：{e!r}')
             if tot['連敗'] >= 5 and not os.path.exists(STOP): halt('連續 5 份失敗，看 ~/.claude/exp-review.log')
@@ -648,6 +680,7 @@ def main():
         d = [x for x in jload(DOUBTS, []) if x.get('cat') == 'blank']
         if d and not FAST: run('bash', WAKE, 'kaohero', '--say', f'【exp-review】空白題補寫做完，還有 {len(d)} 題存疑（tools/exp-review-doubts.json，cat=blank），逐題查證後改寫或記跳過。')
     st = os.path.exists(STOP); log(f'{word} {"停下" if st else "收工"}：{prog()} ${usd[0]:.2f} {(time.time() - t0) / 60:.0f} 分')
+    if tot['擋'] and not FAST: run('bash', WAKE, 'kaohero', '--say', f'【exp-review】{word}有 {tot["擋"]} 份兩顆模型都被安全防護擋住（~/.cache/kaohero/review/blocked.json），寫進 PROGRESS 與案子頁、問 Tony 怎麼處理。')
     if a.apply: tg(f'📝 {now()} {word}{"停下" if st else "做完"}：{prog()}')
     if st: sys.exit(3)                # 3＝被叫停（exp-review-all.sh 收成 0，不讓 systemd 記失敗）
 if __name__ == '__main__': main()

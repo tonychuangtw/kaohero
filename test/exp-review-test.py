@@ -11,6 +11,9 @@ p = sys.stdin.read(); S = os.environ['FAKE_DIR']; w = lambda f, o: json.dump(o, 
 ks = [int(x) for x in re.findall(r'^#(\d+) ', p.split('=== 題目 ===')[-1], re.M)]; out = re.findall(r'(/[^\s、：，]+/)(\w+\.json)', p); D = out[0][0] if out else ''
 kind = 'web' if not out else 'judge' if 'judge' in out[0][1] else 'blank' if 'patch.json' in p else 'first'
 open(S + '/calls', 'a').write(kind + '\n')
+mdl = sys.argv[sys.argv.index('--model') + 1]; open(S + '/models', 'a').write(mdl + '\n')
+if mdl in os.environ.get('FAKE_FLAG', '').split(','):
+    print(json.dumps({'subtype': 'success', 'total_cost_usd': 0, 'usage': {}, 'modelUsage': {'claude-opus-5': {'outputTokens': 0}}, 'result': "API Error: Opus 5's safeguards flagged this message. " + 'x' * 300 + ' END'})); sys.exit()
 if '查證員' in p:
     b = re.split(r'^#(\d+) ', p.split('=== 題目 ===')[-1], flags=re.M); neu = lambda t: '（補一句）' in t.split('--- 乙 ---')[0]; m = os.environ.get('FAKE_WEB', 'new'); r = []
     assert '--tools' in sys.argv and '--dangerously-skip-permissions' not in sys.argv
@@ -32,7 +35,7 @@ else:
         a = t.split('--- 乙 ---')[0]; r.append({'k': int(k), 'v': 'no' if os.environ.get('FAKE_NO') == 'all' or os.environ.get('FAKE_NO') == 'once' and open(S + '/calls').read().split().count('judge') == 1 else 'ok', 'jia': 'ok' if neu(a) else 'err', 'yi': 'err' if neu(a) else 'ok', 'src': os.environ.get('FAKE_SRC', 'core'), 'why': 't'})
     w(D + out[0][1], r)
 if os.path.exists(S + '/stop_after_' + kind): open(S + '/stop', 'w').close(); os.remove(S + '/stop_after_' + kind)
-print(json.dumps({'total_cost_usd': 1, 'usage': {'output_tokens': 1}}))
+print(json.dumps({'total_cost_usd': 1, 'usage': {'output_tokens': 1}, 'modelUsage': {mdl: {'outputTokens': 1}}}))
 '''
 open(T + '/fake', 'w').write(FAKE); os.chmod(T + '/fake', 0o755); os.makedirs(T + '/st')
 env = {**os.environ, 'EXP_CLAUDE_BIN': T + '/fake', 'REVIEW_STATE': T + '/st', 'REVIEW_LOG': T + '/log', 'REVIEW_STOP': T + '/stop', 'FAKE_DIR': T}
@@ -66,6 +69,15 @@ def bk(**e): subprocess.run(['rm', '-rf', T + '/st/blank', T + '/calls']); r = g
 touch('miss'); d = bk(); ok(calls() == ['blank', 'judge', 'blank', 'judge'] and len(d['rows']) == 2 and not d['missing'] and all(x['take'] for x in d['rows']), f'漏寫要重排：{calls()}')
 d = bk(FAKE_NO='once'); ok(calls() == ['blank', 'judge', 'blank', 'judge'] and all(x['take'] and x['redo'] for x in d['rows']), '退回要重寫再審')
 d = bk(FAKE_NO='all'); ok(calls() == ['blank', 'judge', 'blank', 'judge'] and all(x['way'] == 'skip' and not x['take'] and x['p']['reason'].startswith('重寫後仍沒過審') and x['p']['kind'] for x in d['rows']), '兩次都退回要列跳過')
+# 4c. 安全防護擋住：同一顆不重送，直接換 5.5 一次；5.5 也擋就列進 blocked.json，不算失敗、不再自動重送
+O6, O5 = 'claude-opus-5-6', 'claude-opus-5-5'; mods = lambda: open(T + '/models').read().split(); cut = lambda *f: [os.path.exists(T + '/' + x) and os.remove(T + '/' + x) for x in f]
+cut('models'); d = bk(FAKE_FLAG=O6); ok(mods() == [O6, O5, O6, O5] and d['use']['models'][O5] == 2 and all(x['take'] for x in d['rows']), f'5.6 被擋要換 5.5：{mods()}')
+ok(' END' in open(T + '/log').read() and '實際 claude-opus-5）' in open(T + '/log').read(), '錯誤訊息要留完整、要記實際模型')
+subprocess.run(['rm', '-rf', T + '/st/blank']); cut('models', 'log'); r = go('blank', '--items', T + '/it.json', FAKE_FLAG=O6 + ',' + O5); b = J('blocked.json'); lg = open(T + '/log').read()
+ok(r.returncode == 0 and mods() == [O6, O5] and list(b) == ['blank/' + K[6:]] and b['blank/' + K[6:]]['lst'] and not E(K + '.json'), f'兩顆都擋要列清單、各只送一次：{mods()}')
+ok('安全防護擋住 1' in lg and '失敗' not in lg.split('停下')[-1].split('收工')[-1], '被擋不算失敗')
+go('blank', '--match', '^' + bl[0]['pid'] + '$'); hit = [(x['p']['pid'], x['p']['n']) for f in os.listdir(T + '/st/blank') if f.endswith('.json') for x in J('blank/' + f)['rows']]
+ok(not {(x['pid'], x['n']) for x in bl} & set(hit), '被擋的題不能自動重送'); os.remove(T + '/st/blocked.json')
 subprocess.run(['rm', '-rf', T + '/st/verify'])
 # 5. 判準、抽驗、週額度分段
 os.environ.update({k: env[k] for k in ('EXP_CLAUDE_BIN', 'REVIEW_STATE', 'REVIEW_LOG', 'REVIEW_STOP')}); sp = importlib.util.spec_from_file_location('er', ROOT + '/tools/exp-review.py'); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
@@ -73,6 +85,10 @@ f = lambda new, s='law': {'old': '保存 10 年', 'exp': new, 'judge': [{'old': 
 ok(m.verdict(f('至少保存 7 年'), '病歷應至少保存七年')[0], '條文是中文數字也要認得'); ok(not m.verdict(f('保存 8 年'), '病歷應至少保存七年')[0], '原文沒有的新數字不能套用')
 ok(m.verdict(f('抑制 5-HT 與 COX2 受體'), '')[0], '名稱裡的數字不算新數字'); ok([m.cn(x) for x in (10, 15, 105, 120, 1030)] == ['十', '十五', '一百零五', '一百二十', '一千零三十'], '中文數字')
 ok(m.inpage('… 5-FU, (dose) 425 mg/m2 [1] per day for adults', '5-FU (dose) 425 mg/m2 per day') and not m.inpage('The half-life of the drug is 19 days in most adults', 'The half-life of the drug is 14 hours in children'), '原文比對')
+# 引用研究卻編數字（第 9 份抽驗）：研究句裡、題目與理由都沒有的數字要抓到；題目已有、年份、出處行不抓
+fz = lambda t, src='': m.fresh(t, src); ok(fz('Schairer 等人 2007 年研究寫約低 10 dB。', '2007 年研究') == (['10'], ['10']), f"研究句的新數字要抓到：{fz('Schairer 等人 2007 年研究寫約低 10 dB。')}")
+ok(fz('研究顯示約低 10 dB', '題目寫 10 dB') == ([], []) and fz('正常。\n📚 出處：某研究第 12 章') == ([], []) and fz('研究在 1998 年發表') == ([], []), '題目已有、出處行、年份不抓')
+ok(fz('水溫 11 度以上。研究方向一致。') == (['11'], []), '不在研究句的新數字只附給審題確認，不退回')
 m.mkcheck([['review', P]]); m.mkcheck([['review', 'pha-115-2-ph2']]); ok('（補一句）' in open(m.jload(m.CHECK)['list'][0]['file']).read() and '抽驗' in m.hold(), '兩份沒簽要擋')
 m.check(['ok', '1', 'x'])
 xs = [('blank', 'k', {'waskind': k, 'way': w}, 0) for k, w, c in (('dispute', 'exp', 200), ('basis', 'exp', 90), ('law', 'exp', 8), ('dispute', 'note', 2)) for _ in range(c)]
