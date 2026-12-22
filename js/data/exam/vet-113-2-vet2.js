@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 -glycoprotein transporters的誘發劑，因而干擾口服 -glycoprotein substrates的生體可用率（bioavailability）？",
+   "q": "下列何者為 P-glycoprotein transporters的誘發劑，因而干擾口服 P-glycoprotein substrates的生體可用率（bioavailability）？",
    "o": [
     "lincomycin",
     "rifampin",

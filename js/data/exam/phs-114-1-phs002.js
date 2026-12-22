@@ -76,7 +76,8 @@ window.APP_EXAM_PAPERS['phs-114-1-phs002'] = {
     "Kruskal-Wallis test"
    ],
    "a": 2,
-   "fig": "img/q/114100_108_0802_4.webp"
+   "fig": "img/q/114100_108_0802_4.webp",
+   "exp": "✅ (C) Wilcoxon rank sum test（等同 Mann–Whitney U test）把兩組獨立樣本合併排序，再比較兩組的等級和，不要求資料呈常態分布，對應的有母數方法就是獨立兩樣本 t 檢定。\n❌ (A) Sign test 只看差值的正負號，用於單一樣本中位數或配對資料，對應單一樣本 t 檢定或配對 t 檢定。\n❌ (B) Wilcoxon signed rank test 用差值的正負號與等級，同樣用於單一樣本或配對資料，對應配對 t 檢定；名稱與 rank sum 很像，是本題的陷阱。\n❌ (D) Kruskal-Wallis test 用於三組以上獨立樣本，對應單因子變異數分析（one-way ANOVA）；只有兩組時雖與 rank sum 雙尾檢定的大樣本結果等價，但它是推廣到多組的方法，不是最直接的對應。\n📚 出處：生物統計學教科書，無母數統計方法章節（rank sum、signed rank、Kruskal-Wallis）"
   },
   {
    "n": 5,
