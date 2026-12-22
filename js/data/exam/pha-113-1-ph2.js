@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列生藥之主要醣苷成分，何者同時具有 -及 -glycoside結構？",
+   "q": "下列生藥之主要醣苷成分，何者同時具有 C- 及 O-glycoside結構？",
    "o": [
     "frangula",
     "cascara sagrada",
