@@ -346,8 +346,14 @@
     '無法連到付款伺服器，請稍後再試。': 'Could not reach the payment server. Please try again later.',
     '付款完成，已為你開通': 'Payment complete \u2014 you are all set',
     '訂單編號 ': 'Order ',
-    '。權益已經生效，下面會列出到期日。如果沒有馬上出現，稍等幾秒再重新整理。':
-      '. Your access is active and the expiry date is listed below. If it is not there yet, wait a few seconds and reload.',
+    '。到期日列在下面。': '. The expiry date is listed below.',
+    '付款確認中，請勿重複付款': 'Confirming your payment \u2014 please do not pay again',
+    '。確認後這裡會自動更新，不用重新整理。': '. This page updates by itself once it is confirmed. No need to reload.',
+    '。登入後就會顯示確認結果。': '. Sign in to see the result.',
+    '還在等付款結果，請勿重複付款': 'Still waiting for the payment result \u2014 please do not pay again',
+    '。通常幾分鐘內會開通，最慢約一小時後會自動再核對一次。超過一小時還沒開通，請把這個編號寄給客服中心。':
+      '. It usually activates within minutes, and we check again automatically within about an hour. If it is still inactive after an hour, send this number to the help page.',
+    '付款功能準備中': 'Payment not ready yet',
     '這次沒有付款成功': 'The payment did not go through',
     '沒有扣款。你可以回方案頁再試一次，或換一種付款方式。':
       'Nothing was charged. You can go back to the plans and try again, or use another payment method.',
@@ -525,8 +531,8 @@
     '再做一次：': 'Do again: ',
     '整卷測驗': 'Full paper',
     '☕ 請我們喝杯咖啡': '☕ Buy us a coffee',
-    '這一卷的詳解是我們一題一題自己寫的，標了出處，沒有廣告也不收費。':
-      'Every explanation in this paper was written by us, question by question, with sources cited. No ads, no paywall. ',
+    '這一卷的詳解是我們一題一題自己寫的，標了出處，題目與詳解永久免費。':
+      'Every explanation in this paper was written by us, question by question, with sources cited. Questions and explanations are free forever. ',
     '如果它幫到你，請我們喝杯咖啡就是最直接的支持。':
       'If it helped, buying us a coffee is the most direct way to support it.',
     '考英雄 Buy Me a Coffee 贊助頁 QR Code': 'QR code for the Kaohero Buy Me a Coffee page',
@@ -567,7 +573,7 @@
       'Your answers, wrong-answer book and statistics live in this device’s browser and are never uploaded. Switch device or clear your browser data and they are gone.',
     '常見問題': 'FAQ',
     'Q：要收費嗎？': 'Q: Does it cost anything?',
-    'A：不收費。全部題目與詳解都免費，也沒有廣告。': 'A: No. Every question and explanation is free, and there is no advertising.',
+    'A：題目與詳解永久免費，也沒有廣告。': 'A: Questions and explanations are free forever, and there is no advertising.',
     'Q：答案是誰訂的？': 'Q: Who decides the answers?',
     'A：標準答案完全採用考選部公布的版本；若該題有公布更正答案，本站以更正後的為準。':
       'A: The answer keys are exactly those published by the Ministry of Examination; where a correction was published, we follow it.',

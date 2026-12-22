@@ -1273,7 +1273,7 @@
     if (!link) return frag();
     var box = el('div', 'panel spon-strip');
     var tx = el('div', 'spon-tx',
-      T('這一卷的詳解是我們一題一題自己寫的，標了出處，沒有廣告也不收費。')
+      T('這一卷的詳解是我們一題一題自己寫的，標了出處，題目與詳解永久免費。')
       + T('如果它幫到你，請我們喝杯咖啡就是最直接的支持。'));
     var a = el('a', 'btn', T('☕ 請我們喝杯咖啡'));
     a.href = link; a.target = '_blank'; a.rel = 'noopener';
@@ -2310,7 +2310,7 @@
     c.appendChild(el('p', null, T('A：不登入時，紀錄只存在你自己的瀏覽器裡（localStorage），不會上傳；'
       + '清除瀏覽器資料或換裝置就會不見。登入之後會同步到雲端，換手機也看得到，並且隨時可以匯出帶走。')));
     c.appendChild(el('h3', 'ph', T('Q：要收費嗎？')));
-    c.appendChild(el('p', null, T('A：不收費。全部題目與詳解都免費，也沒有廣告。')));
+    c.appendChild(el('p', null, T('A：題目與詳解永久免費，也沒有廣告。')));
     main.appendChild(c);
   }
 

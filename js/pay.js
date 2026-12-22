@@ -190,6 +190,8 @@
       });
       // 牆關著時後端只放站長建單（2026-12-11 夜檢），一般人按了只會失敗，先停用
       if (!state.paywall && !window.KH_OWNER) { b.disabled = true; b.textContent = T('試營運中，暫不收費'); }
+      // 牆開著但正式金流還沒接好：後端會擋（503），這裡也先停用，免得有人付到測試頁去（2026-12-22 夜檢）
+      else if (state.paywall && !state.live && !window.KH_OWNER) { b.disabled = true; b.textContent = T('付款功能準備中'); }
       var br = el('div', 'btnrow'); br.appendChild(b);
       card.appendChild(br);
       pan.appendChild(card);
@@ -218,16 +220,58 @@
     main.appendChild(back);
   }
 
+  /* 綠界導回來的 paid=1 只是網址，不代表真的收到錢（2026-12-22 夜檢）：先寫「確認中」，
+     每 3 秒問一次自己的訂單，後端說 paid 才寫已開通；1 分鐘還沒有就請他記下訂單編號。 */
+  var CONF_MS = 3000, CONF_MAX = 20;
+  var conf = { order: '', st: '', n: 0, timer: 0 };
+  function onConfPage() { var q = qs(); return /^#\/?account/.test(location.hash) && q.paid === '1' && (q.order || '') === conf.order; }
+  function confBox() {
+    var box = el('div', 'panel pay-conf' + (conf.st === 'paid' ? ' pay-ok' : '')); box.style.padding = '16px';
+    box.setAttribute('role', 'status');
+    var no = T('訂單編號 ') + conf.order;
+    if (conf.st === 'paid') {
+      box.appendChild(el('h3', 'ph', T('付款完成，已為你開通')));
+      box.appendChild(el('p', null, no + T('。到期日列在下面。')));
+    } else if (conf.st === 'late') {
+      box.appendChild(el('h3', 'ph', T('還在等付款結果，請勿重複付款')));
+      box.appendChild(el('p', null, no + T('。通常幾分鐘內會開通，最慢約一小時後會自動再核對一次。'
+        + '超過一小時還沒開通，請把這個編號寄給客服中心。')));
+      box.appendChild(A.btn(T('客服中心'), 'o', null, '#/support'));
+    } else {
+      box.appendChild(el('h3', 'ph', T('付款確認中，請勿重複付款')));
+      box.appendChild(el('p', null, no + (signedIn() ? T('。確認後這裡會自動更新，不用重新整理。')
+        : T('。登入後就會顯示確認結果。'))));
+    }
+    return box;
+  }
+  function confDraw() {
+    var old = document.querySelector('.pay-conf');
+    if (old && onConfPage()) old.parentNode.replaceChild(confBox(), old);
+  }
+  function confPoll() {
+    clearTimeout(conf.timer); conf.timer = 0;
+    if (!onConfPage() || !signedIn() || conf.st) return;
+    var order = conf.order;
+    fetch(API + '/api/kgh/pay/orders', { headers: authHeaders() })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { return (j.orders || []).some(function (o) { return o.id === order && o.status === 'paid'; }); })
+      .catch(function () { return false; })
+      .then(function (paid) {
+        if (conf.order !== order || conf.st) return;
+        if (paid) { conf.st = 'paid'; confDraw(); drawn = ''; refresh(); return; }   // 權益重拿一次，整頁跟著重畫
+        if (++conf.n >= CONF_MAX) { conf.st = 'late'; confDraw(); return; }
+        clearTimeout(conf.timer); conf.timer = setTimeout(confPoll, CONF_MS);
+      });
+  }
+
   /* ============ 我的帳戶 ============ */
   function viewAccount(main) {
     main.appendChild(el('h1', 'pg-h', T('我的帳戶')));
     var q = qs();
     if (q.paid === '1') {
-      var okBox = el('div', 'panel pay-ok'); okBox.style.padding = '16px';
-      okBox.appendChild(el('h3', 'ph', T('付款完成，已為你開通')));
-      okBox.appendChild(el('p', null, T('訂單編號 ') + (q.order || '') + T('。權益已經生效，'
-        + '下面會列出到期日。如果沒有馬上出現，稍等幾秒再重新整理。')));
-      main.appendChild(okBox);
+      if (conf.order !== (q.order || '')) { clearTimeout(conf.timer); conf = { order: q.order || '', st: '', n: 0, timer: 0 }; }
+      main.appendChild(confBox());
+      if (!conf.timer) confPoll();
     } else if (q.paid === '0') {
       var noBox = el('div', 'panel'); noBox.style.padding = '16px';
       noBox.appendChild(el('h3', 'ph', T('這次沒有付款成功')));
@@ -342,7 +386,8 @@
     if (key === authKey) return;
     authKey = key;
     state.items = [];
-    load();
+    // 帳戶頁看的是「有沒有登入」，權益沒變也要重畫（付款回來時登入狀態常常晚一步才知道）
+    load(function () { if (/^#\/?account/.test(location.hash)) drawn = ''; });
   });
 
   // 付款回來後要重新跟後端拿一次權益（付款當下快取還是舊的）

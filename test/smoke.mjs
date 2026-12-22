@@ -369,7 +369,7 @@ ok((await ev('document.getElementById("main").textContent')).includes('正確率
 
   // 綠界導回來的網址帶 query：路由要照樣認得 #/account
   await ev(`location.hash='#/account?paid=1&order=KHTEST123'`); await sleep(400);
-  ok((await txt()).includes('付款完成'), '付款完成導回頁顯示成功訊息');
+  ok((await txt()).includes('付款確認中') && !(await txt()).includes('已為你開通'), '網址寫 paid=1 但沒登入：只寫確認中，不寫已開通');
   ok((await txt()).includes('KHTEST123'), '完成頁帶出訂單編號');
   await ev(`location.hash='#/account?paid=0'`); await sleep(400);
   ok((await txt()).includes('沒有付款成功'), '付款失敗導回頁顯示未成功');
@@ -419,6 +419,29 @@ ok((await ev('document.getElementById("main").textContent')).includes('正確率
   ok(await ev(`window.KHPay.canAny()&&!document.querySelector('#main .pay-lock')`), '登入後抓到權益，鎖自己消失');
   await ev(`window.__in=false;window.dispatchEvent(new CustomEvent('kh-auth'))`); await sleep(400);
   ok(await ev(`!window.KHPay.canAny()&&!!document.querySelector('#main .pay-lock')`), '登出後權益清掉，鎖回來');
+  // 付款導回頁：後端說 paid 才寫已開通（2026-12-22 夜檢）
+  await ev(`(function(){
+    var f=window.fetch, J=function(o){return Promise.resolve(new Response(JSON.stringify(o),{status:200}))};
+    window.__st='pending';
+    window.fetch=function(u,o){
+      if(String(u).indexOf('/pay/orders')>0) return J({orders:[{id:'KHSMOKE1',plan:'all180',scope:'all',amount:1980,status:window.__st,created_at:Date.now()}]});
+      return f.call(window,u,o)};
+    location.hash='#/account?paid=1&order=KHSMOKE1';
+  })()`); await sleep(400);
+  ok((await txt()).includes('登入後就會顯示確認結果'), '付款導回、登入狀態還沒到：請他登入');
+  await ev(`window.__in=true;window.dispatchEvent(new CustomEvent('kh-auth'))`); await sleep(700);
+  ok((await txt()).includes('請勿重複付款') && (await txt()).includes('訂單紀錄') && !(await txt()).includes('已為你開通'), '登入狀態晚到：帳戶頁自己重畫，訂單未付款時只寫確認中');
+  await ev(`window.__st='paid'`); await sleep(4000);
+  ok((await txt()).includes('已為你開通') && (await txt()).includes('KHSMOKE1') && (await txt()).includes('已付款'), '後端確認付款後，自己換成已開通');
+  // 牆開著但沒有正式金鑰：方案頁付款鈕停用
+  await ev(`(function(){
+    var f=window.fetch;
+    window.fetch=function(u,o){
+      if(String(u).indexOf('/pay/plans')>0) return Promise.resolve(new Response(JSON.stringify({paywall:true,live:false,plans:[{code:'all180',name:'全站 180 天',days:180,amount:1980}]}),{status:200}));
+      return f.call(window,u,o)};
+    location.hash='#/plans'; window.KHPay.refresh();
+  })()`); await sleep(500);
+  ok(await ev(`[...document.querySelectorAll('#main button,#main .btn')].some(b=>b.disabled&&b.textContent.includes('付款功能準備中'))`), '牆開著但測試金鑰：付款鈕停用');
   // 還原
   await reload();
   await ev(`(function(){
