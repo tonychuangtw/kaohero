@@ -624,7 +624,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
     "6 ATA for 30～60 minutes, then 2.8 ATA with prolonged oxygen treatment",
     "6 ATA for 15～30 minutes, then 2.8 ATA with O₂ treatment for 3 hrs"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 空氣栓塞的傳統高壓氧處方分兩段：先加壓到 6 ATA 維持 15～30 分鐘，利用波以耳定律（P₁V₁＝P₂V₂）把氣泡體積壓到約 1/6；再降到 2.8 ATA 並給予長時間氧氣治療，加速氣泡內氮氣排出並改善缺氧組織。臨床上也有直接從 2.8 ATA 給氧開始的治療表，但四個選項都以 6 ATA 起始，比的是時間與第二段壓力。\n❌ (A) 6 ATA 停留 30～60 分鐘過長，會增加惰性氣體溶入組織的負擔；第二段 3 ATA、固定 6 小時也不是這套處方的內容。\n❌ (C) 第二段 2.8 ATA 合併長時間給氧正確，但 6 ATA 的時間應為 15～30 分鐘，不是 30～60 分鐘。\n❌ (D) 第一段正確，但第二段是依病人反應延長給氧，不是固定 3 小時就結束。\n📚 出處：Egan's Fundamentals of Respiratory Care，Medical Gas Therapy 章（Hyperbaric Oxygen Therapy）"
   },
   {
    "n": 45,
@@ -637,7 +638,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
     "僅①②③④",
     "僅①②③"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 濕化器效能的三個基本因素是：①溫度（溫度愈高，氣體能容納的水蒸氣愈多）、②水與氣體接觸的表面積（愈大蒸發愈快）、③接觸時間（愈長愈接近飽和）。三者直接決定蒸發的速率與程度。\n❌ (A) 多列了④水量與⑤氣體體積；氣體體積本身不是這三個基本因素，氣流的影響是透過接觸時間長短表現出來。\n❌ (B) 漏掉③接觸時間，這是關鍵因素；例如氣泡式濕化器在流量加大時，氣泡停留時間縮短，濕化效果就下降。\n❌ (C) 多列④水量。有些教科書會把水的熱質量（thermal mass）列為第四個因素，因為水量多較能維持溫度，在那種分類下④說得通；但它是藉由穩定水溫間接作用，以直接影響蒸發的基本因素來說，仍以①②③最適當。\n📚 出處：Egan's Fundamentals of Respiratory Care，Humidity and Bland Aerosol Therapy 章（Physical Principles of Humidifier Function）"
   },
   {
    "n": 46,
@@ -664,7 +666,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
     "6天",
     "8天"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) HME 沒有被分泌物堵塞、阻力沒有明顯上升時，不必每天例行更換；一般以 96 小時（4 天）以內的短期使用為原則，所以選 4 天。一旦有分泌物污染或阻塞，就要立即更換，不必等到期限。\n❌ (A) 2 天偏短；在沒有污染或阻塞的情況下，48 小時還不是使用上限，過度頻繁更換只會增加管路拆接與成本。\n❌ (C) 6 天超過一般 96 小時的使用原則。部分裝置在特定病人身上可以用到約一週，但那要看產品與病人狀況，不能當成一般期限。\n❌ (D) 8 天更久，濕化效能下降與阻力上升的風險增加，也超出一般建議範圍。\n📚 出處：AARC Clinical Practice Guideline：Humidification During Invasive and Noninvasive Mechanical Ventilation（2012）"
   },
   {
    "n": 48,
@@ -677,7 +680,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
     "28 ℃、RH：95％、AH：36 mg/L",
     "28 ℃、RH：100％、AH：47 mg/L"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 氣切使吸入氣體繞過上呼吸道，失去鼻咽的加溫加濕功能，所以供氣條件要接近氣管內的正常狀態。教科書建議送入氣管的氣體為 32～35 ℃、相對濕度 100%、絕對濕度 36～40 mg/L，只有本選項三項都符合。（嚴格依飽和濕度計算，32 ℃ 飽和時約 34 mg/L，表列的 36 是建議範圍的下限，不是 32 ℃ 的精確換算值。）\n❌ (B) 溫度夠，但相對濕度只有 80%，未達飽和，氣體會從氣道黏膜奪取水分，使分泌物變乾變黏。\n❌ (C) 28 ℃ 溫度不足，相對濕度也未達 100%；這種較低的條件比較接近上呼吸道，不適合直接送入氣管。\n❌ (D) 28 ℃ 溫度不足，而且 28 ℃ 的氣體不可能含有 47 mg/L 水蒸氣；約 44 mg/L 是 37 ℃ 飽和時的數值。\n📚 出處：Egan's Fundamentals of Respiratory Care，Humidity and Bland Aerosol Therapy 章（各部位供氣溫濕度建議表）"
   },
   {
    "n": 49,
@@ -760,7 +764,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
     "僅①②③⑤",
     "僅②③④⑤"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) ①和④明確錯誤，只有本選項把兩者都排除。②DPI 的藥粉需為約 1～3 µm 的細小顆粒，才能沉積在下呼吸道；⑤多數 DPI 靠病人吸氣打散粉末，傳統上以大於 60 L/min 的吸氣流速為原則，實際需求依吸入器內阻而異；③指 DPI 在吸氣流速足夠時可有較高的肺部沉積，這句說得較絕對，實際沉積率會因裝置與吸氣技巧而不同。\n❌ (B) 含①錯誤：DPI 的藥粉多以乳糖（lactose）等較大顆粒作為攜帶劑；lecithin（卵磷脂）是定量噴霧吸入器（MDI）配方中的界面活性劑。\n❌ (C) 同樣含①，把 MDI 的賦形劑誤植到 DPI。\n❌ (D) 含④錯誤：DPI 靠病人自己的快速吸氣引動，spacer 是配合 MDI 使用的；人工氣道病人難以產生足夠吸氣流速，加上管路潮濕會使粉末結塊，不是外加 spacer 就能解決。\n📚 出處：Egan's Fundamentals of Respiratory Care，Aerosol Drug Therapy 章（Dry Powder Inhalers）"
   },
   {
    "n": 55,
@@ -816,7 +821,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
     "氣管狹窄到大約50% 才會造成症狀",
     "Tracheomalacia是因為軟骨環糜爛、破壞、變軟，在吐氣時容易塌陷"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 此敘述錯在塌陷的時相。氣管軟化（tracheomalacia）確實是軟骨環受損變軟，但插管與氣切造成的病灶多在頸部的上段氣管（胸腔外段），吸氣時管腔內壓低於外界壓力，軟化的管壁被往內吸，所以是吸氣時塌陷。若病灶在胸腔內段，用力吐氣時胸內壓升高，才會在吐氣時塌陷；判斷時要先想病灶位置。\n❌ (A) 敘述正確：黏膜受壓缺血、潰瘍後，癒合過程產生纖維化疤痕或肉芽組織，使管腔變窄。\n❌ (B) 敘述正確：氣囊壓迫處、管尖摩擦處與氣切造口處，是最常受到壓力或摩擦傷害的位置。\n❌ (C) 敘述正確：氣管有相當的管徑儲備，輕度狹窄常沒有症狀，管腔縮小到約一半時才容易出現運動時呼吸困難或喘鳴。\n📚 出處：Egan's Fundamentals of Respiratory Care，Airway Management 章（Airway Trauma Associated with Tracheal Tubes）"
   },
   {
    "n": 59,
@@ -1011,7 +1017,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
     "成人鼻導管氧氣流量 4 L/min 以下時，不需加上潮濕瓶",
     "新生兒使用氧氣每小時至少需評估一次"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 此敘述錯誤：AARC 指引對新生兒與嬰兒使用鼻導管的流量上限是 2 L/min，不是 1 L/min。限制流量是因為嬰幼兒鼻腔小，流量過高可能產生非預期的氣道正壓並刺激黏膜。\n❌ (A) 敘述正確：成人低流量鼻導管在 1～6 L/min 下，吸入氧濃度約 24～40%，實際值會隨病人的潮氣容積與呼吸型態變動。\n❌ (C) 敘述正確：成人鼻導管流量在 4 L/min 以下時，鼻腔本身的加濕功能足以應付，不必常規加潮濕瓶。\n❌ (D) 考的是新生兒要比成人更早、更密集評估，因為氧氣過多有早產兒視網膜病變等風險。指引較精確的說法是「開始用氧後 1 小時內評估」，本選項的文字不夠嚴謹，但方向相符，不如 B 的流量數值錯得明確。\n📚 出處：AARC Clinical Practice Guideline：Oxygen Therapy for Adults in the Acute Care Facility；Selection of an Oxygen Delivery Device for Neonatal and Pediatric Patients"
   },
   {
    "n": 73,
@@ -1024,7 +1031,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
     "當呼吸器使用時可監測吐氣末中止流量的氣壓，得知肺泡壓",
     "在急性呼吸窘迫症（ARDS）患者設定低潮氣容積（例如小於 6 mL/kg）可減少肺泡過度進氣，降低 VILI 的機會"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 此敘述錯在時相。評估肺泡是否過度撐張，要看吸氣末的肺泡壓，做法是在吸氣末暫停氣流（inspiratory hold），流量為零時氣道壓與肺泡壓平衡，測得高原壓（plateau pressure）。若在吐氣末中止氣流，測到的是總 PEEP，用來找出 auto-PEEP，不能反映撐張肺泡的壓力。\n❌ (A) 敘述正確：肺泡進氣量過高造成過度撐張，即容積傷害（volutrauma），是 VILI 的主要機轉。\n❌ (B) 是肺保護策略的原則：高原壓控制在 30 cmH₂O 以下，可減少 VILI。嚴格說這不是絕對安全的界線，低於 30 仍可能受傷；但作為臨床目標成立，不如 C 的測量時機錯得明確。\n❌ (D) 敘述正確：ARDS 可通氣的肺泡減少，採約 6 mL/kg 預測體重或更低的潮氣容積，可減少剩餘正常肺泡過度充氣。\n📚 出處：Pilbeam's Mechanical Ventilation，Effects of Positive-Pressure Ventilation on the Pulmonary System 章（Ventilator-Induced Lung Injury）"
   },
   {
    "n": 74,
