@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph3'] = {
     "②③④"
    ],
    "a": 2,
-   "exp": "✅ (C) ①Aquabase、②Eucerin、④Aquaphor 都是含羊毛脂或膽固醇等 W/O 乳化劑的吸收性基劑，本身無水但能吸收水相形成 W/O 乳劑。\n❌ (A) 漏掉同屬吸收性基劑的 Eucerin。\n❌ (B) Plastibase 是聚乙烯與礦油的膠化物，屬油性（烴類）基劑。\n❌ (D) 誤把 Plastibase 列為吸收性基劑。\n📚 出處：軟膏基劑的分類"
+   "exp": "✅ (C) ①Aquabase、②Eucerin、④Aquaphor 都是含羊毛脂或膽固醇等 W/O 乳化劑的吸收性基劑；其中 Aquabase 與 Aquaphor 本身無水，能吸收水相形成 W/O 乳劑，Eucerin 則本身已是含水的 W/O 乳劑，仍可再吸收水分。\n❌ (A) 漏掉同屬吸收性基劑的 Eucerin。\n❌ (B) Plastibase 是聚乙烯與礦油的膠化物，屬油性（烴類）基劑。\n❌ (D) 誤把 Plastibase 列為吸收性基劑。\n📚 出處：軟膏基劑的分類"
   },
   {
    "n": 31,

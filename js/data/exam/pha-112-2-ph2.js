@@ -1025,7 +1025,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph2'] = {
     "daucosterol"
    ],
    "a": 2,
-   "exp": "✅ (C) 該成分是自枇杷葉分離的倍半萜糖苷類化合物，名稱即以其來源植物命名。\n❌ (A) platycodin D 是桔梗的皂苷成分。\n❌ (B) onjisaponin A 是遠志的皂苷。\n❌ (D) daucosterol 即胡蘿蔔苷，廣泛存在於各種植物，不具鑑別意義。\n📚 出處：枇杷葉的化學成分，中藥學。"
+   "exp": "✅ (C) 該成分是自枇杷葉分離的 megastigmane 型（紫羅蘭酮衍生的 C13 降異戊二烯類）糖苷化合物，名稱即以其來源植物命名。\n❌ (A) platycodin D 是桔梗的皂苷成分。\n❌ (B) onjisaponin A 是遠志的皂苷。\n❌ (D) daucosterol 即胡蘿蔔苷，廣泛存在於各種植物，不具鑑別意義。\n📚 出處：枇杷葉的化學成分，中藥學。"
   },
   {
    "n": 73,

@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph1'] = {
    "needfig": true,
    "fig": "img/q/111020_305_11_74.webp",
    "a": 1,
-   "exp": "✅ (B) 圖 B 為 brigatinib，其二甲基氧化膦的 P=O 與鄰位苯胺 NH 形成穩定的分子內氫鍵，把分子固定成 U 型而貼合 ALK 的 ATP 結合口袋。\n❌ (A) 為 alectinib，四環稠合骨架本身即為剛性平面，不靠分子內氫鍵摺疊。\n❌ (C) 為 ceritinib，以異丙磺醯基與鉸鏈區作用，缺少該氫鍵供受組合。\n❌ (D) 為 crizotinib，其構型主要由苄氧基的旋轉限制決定。\n📚 出處：ALK 抑制劑的構效關係"
+   "exp": "✅ (B) 圖 B 為 brigatinib，其二甲基氧化膦的 P=O 與鄰位苯胺 NH 形成穩定的分子內氫鍵，把分子固定成 U 型而貼合 ALK 的 ATP 結合口袋。\n❌ (A) 為 alectinib，四環稠合骨架本身即為剛性平面，不靠分子內氫鍵摺疊。\n❌ (C) 為 ceritinib，以胺基嘧啶與鉸鏈區形成氫鍵，苯胺鄰位接的是異丙磺醯基，沒有二甲基氧化膦這個強氫鍵受體。\n❌ (D) 為 crizotinib，其構型主要由苄氧基的旋轉限制決定。\n📚 出處：ALK 抑制劑的構效關係"
   },
   {
    "n": 75,

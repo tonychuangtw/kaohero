@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
     "pyridine"
    ],
    "a": 1,
-   "exp": "✅ (B) nilotinib 用甲基咪唑（methylimidazole）取代了 imatinib 的 N-甲基哌嗪。這個雜環既帶氮而提供水溶性，又能與 ABL 激酶結合口袋的疏水區產生交互作用，使它對 BCR-ABL 的親和力比 imatinib 高出十倍以上，並能對抗部分 imatinib 抗藥突變。\n❌ (A) 醯胺（amide）基團是連接兩半分子的橋，主要貢獻是與 Glu286、Asp381 形成氫鍵，並非親水兼疏水的雙重角色。\n❌ (C) 2-胺基嘧啶是與激酶鉸鏈區 Met318 形成氫鍵的部位，這部分 imatinib 與 nilotinib 相同，不是 nilotinib 提高親和力的關鍵。\n❌ (D) 吡啶環同樣是與鉸鏈區形成氫鍵的共有結構，並非兩者的差異所在。\n📚 出處：BCR-ABL 酪胺酸激酶抑制劑的構效關係與第二代藥物的結構改良，藥物化學抗癌藥章節。",
+   "exp": "✅ (B) nilotinib 用甲基咪唑（methylimidazole）取代了 imatinib 的 N-甲基哌嗪。這個雜環既帶氮而提供水溶性，又能與 ABL 激酶結合口袋的疏水區產生交互作用，使它對 BCR-ABL 的親和力比 imatinib 高出十倍以上，並能對抗部分 imatinib 抗藥突變。\n❌ (A) 醯胺（amide）基團是連接兩半分子的橋，主要貢獻是與 Glu286、Asp381 形成氫鍵，並非親水兼疏水的雙重角色。\n❌ (C) 2-胺基嘧啶是以胺基 NH 與守門殘基 Thr315 形成氫鍵的部位，這部分 imatinib 與 nilotinib 相同，不是 nilotinib 提高親和力的關鍵。\n❌ (D) 吡啶環是以環上的氮與鉸鏈區 Met318 形成氫鍵的共有結構，並非兩者的差異所在。\n📚 出處：BCR-ABL 酪胺酸激酶抑制劑的構效關係與第二代藥物的結構改良，藥物化學抗癌藥章節。",
    "fig": "img/q/115090_305_0401_73.webp"
   },
   {

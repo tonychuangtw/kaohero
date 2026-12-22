@@ -195,7 +195,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
     "1～2"
    ],
    "a": 0,
-   "exp": "✅ (A) 烯烴上反式（trans）雙氫的二面角接近 180 度，依 Karplus 關係耦合最強，偶合常數落在 12 至 18 赫茲，明顯大於順式的 6 至 12 赫茲，這是判斷雙鍵構型最實用的依據。\n❌ (B) 6 至 10 赫茲對應的是順式（cis）烯烴的偶合範圍。\n❌ (C) 3 至 5 赫茲屬同碳（geminal）烯烴氫或某些長距耦合的範圍。\n❌ (D) 1 至 2 赫茲通常是遠距的四鍵耦合。\n📚 出處：¹H NMR 的偶合常數與烯烴構型判斷，儀器分析學。"
+   "exp": "✅ (A) 烯烴上反式（trans）雙氫的二面角接近 180 度，依 Karplus 關係耦合最強，偶合常數落在 12 至 18 赫茲，明顯大於順式的 6 至 12 赫茲，這是判斷雙鍵構型最實用的依據。\n❌ (B) 6 至 10 赫茲對應的是順式（cis）烯烴的偶合範圍。\n❌ (C) 3 至 5 赫茲遠小於反式雙氫的偶合常數，不是反式烯烴的範圍。\n❌ (D) 1 至 2 赫茲通常是遠距的四鍵耦合，或末端烯烴同碳（geminal）雙氫的耦合（約 0 至 3 赫茲）。\n📚 出處：¹H NMR 的偶合常數與烯烴構型判斷，儀器分析學。"
   },
   {
    "n": 14,
@@ -863,7 +863,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
     "geneserine"
    ],
    "a": 0,
-   "exp": "✅ (A) physostigmine 的胺甲酸酯鍵水解後生成 eseroline，其酚羥基極易被氧化成醌類的 rubreserine，呈現紅色；因此製劑一旦變紅即代表已分解失效，必須避光、密封並避免鹼性環境保存。\n❌ (B) eseramine 是另一個分解產物，並非造成紅色的主因。\n❌ (C) physovenine 是毒扁豆中與 physostigmine 共存的另一個天然生物鹼，不是變色產物。\n❌ (D) geneserine 是 physostigmine 的 N-氧化物，不呈紅色。\n📚 出處：Physostigmine 的化學安定性與變色反應，生藥學與藥物化學。"
+   "exp": "✅ (A) physostigmine 的胺甲酸酯鍵水解後生成 eseroline，其酚羥基極易被氧化成醌類的 rubreserine，呈現紅色；因此製劑一旦變紅即代表已分解失效，必須避光、密封並避免鹼性環境保存。\n❌ (B) eseramine 是毒扁豆中共存的微量天然生物鹼，不是造成紅色的變色產物。\n❌ (C) physovenine 是毒扁豆中與 physostigmine 共存的另一個天然生物鹼，不是變色產物。\n❌ (D) geneserine 是 physostigmine 的 N-氧化物，不呈紅色。\n📚 出處：Physostigmine 的化學安定性與變色反應，生藥學與藥物化學。"
   },
   {
    "n": 61,

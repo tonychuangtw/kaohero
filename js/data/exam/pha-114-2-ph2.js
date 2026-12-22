@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph2'] = {
     "amobarbital"
    ],
    "a": 1,
-   "exp": "✅ (B) methacholine chloride 是四級銨鹽，帶永久正電荷，既不能給質子也不能接受質子，在非水系統中既非酸也非鹼，無法用非水鹼滴定法測定。\n❌ (A) phenytoin 的醯亞胺氫具弱酸性，是非水鹼滴定的適用對象。\n❌ (C) sulfathiazole 的磺醯胺氫同樣呈弱酸性，可用此法。\n❌ (D) amobarbital 屬巴比妥類，其醯亞胺氫也是弱酸，可用甲醇鈉滴定。\n📚 出處：非水鹼滴定法的適用範圍，藥物分析學。"
+   "exp": "✅ (B) methacholine chloride 是四級銨鹽，帶永久正電荷，沒有可解離的酸性氫，無法用甲醇鈉等鹼性滴定液進行非水鹼滴定；它的氯離子在冰醋酸中可作為弱鹼，應改用非水「酸」滴定（加醋酸汞後以過氯酸滴定）。\n❌ (A) phenytoin 的醯亞胺氫具弱酸性，是非水鹼滴定的適用對象。\n❌ (C) sulfathiazole 的磺醯胺氫同樣呈弱酸性，可用此法。\n❌ (D) amobarbital 屬巴比妥類，其醯亞胺氫也是弱酸，可用甲醇鈉滴定。\n📚 出處：非水鹼滴定法的適用範圍，藥物分析學。"
   },
   {
    "n": 7,
@@ -661,7 +661,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph2'] = {
     "作用：demulcent、expectorant、flavoring agent"
    ],
    "a": 0,
-   "exp": "✅ (A) 敘述錯誤。西班牙甘草（Spanish licorice）的基原是 Glycyrrhiza glabra；Glycyrrhiza uralensis 則是俄國／中國甘草（東北甘草）的來源，兩者是不同的種。\n❌ (B) 敘述正確。甘草在秋季採收，此時有效成分含量最高。\n❌ (C) 敘述正確。主成分為五環三萜皂苷（甘草甜素）與多種黃酮類。\n❌ (D) 敘述正確。它兼具緩和黏膜、袪痰與矯味的用途。\n📚 出處：甘草的基原、採收與成分，生藥學。"
+   "exp": "✅ (A) 敘述錯誤。西班牙甘草（Spanish licorice）的基原是 Glycyrrhiza glabra；Glycyrrhiza uralensis 則是中國甘草（東北甘草）的來源，兩者是不同的種。\n❌ (B) 敘述正確。甘草在秋季採收，此時有效成分含量最高。\n❌ (C) 敘述正確。主成分為五環三萜皂苷（甘草甜素）與多種黃酮類。\n❌ (D) 敘述正確。它兼具緩和黏膜、袪痰與矯味的用途。\n📚 出處：甘草的基原、採收與成分，生藥學。"
   },
   {
    "n": 47,
