@@ -1077,7 +1077,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph5'] = {
     "15 IU/mL"
    ],
    "a": 2,
-   "exp": "✅ (C) 完成疫苗接種後 anti-HBs ≥ 10 mIU/mL（IU/mL）即視為具有保護力；低於此值稱為無反應者，需再接種。\n❌ (A) 5 IU/mL 低於公認的保護閾值。\n❌ (B) 8 IU/mL 同樣未達標準。\n❌ (D) 15 IU/mL 高於公認閾值，並非判定基準。\n📚 出處：CDC Hepatitis B Vaccination 建議"
+   "exp": "✅ (C) 完成疫苗接種後 anti-HBs ≥ 10 mIU/mL（＝10 IU/L）即視為具有保護力；低於此值稱為無反應者，需再接種。題目選項印的 IU/mL 應理解為 mIU/mL，兩者相差 1000 倍。\n❌ (A) 5 mIU/mL 低於公認的保護閾值。\n❌ (B) 8 mIU/mL 同樣未達標準。\n❌ (D) 15 mIU/mL 高於公認閾值，並非判定基準。\n📚 出處：CDC Hepatitis B Vaccination 建議"
   },
   {
    "n": 77,

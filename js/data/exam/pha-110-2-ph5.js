@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph5'] = {
     "rifampin、pyrazinamide"
    ],
    "a": 1,
-   "exp": "✅ (B) MDR-TB 的定義是至少同時對 isoniazid 與 rifampin 這兩線最重要的第一線殺菌藥產生抗藥性（若再加上任一 fluoroquinolone 與一種第二線注射劑則為 XDR-TB）。\n❌ (A) 對 isoniazid 與 pyrazinamide 抗藥不符定義，關鍵必須包含 rifampin。\n❌ (C) 對 isoniazid 與 ethambutol 抗藥同樣不符定義。\n❌ (D) 對 rifampin 與 pyrazinamide 抗藥不符定義，關鍵必須包含 isoniazid。\n📚 出處：WHO Guidelines on Drug-resistant Tuberculosis；台灣結核病診治指引"
+   "exp": "✅ (B) MDR-TB 的定義是至少同時對 isoniazid 與 rifampin 這兩種最重要的第一線殺菌藥產生抗藥性（依 WHO 2021 年起的定義，若再對任一 fluoroquinolone，以及 bedaquiline 或 linezolid 至少一種抗藥，則為 XDR-TB）。\n❌ (A) 對 isoniazid 與 pyrazinamide 抗藥不符定義，關鍵必須包含 rifampin。\n❌ (C) 對 isoniazid 與 ethambutol 抗藥同樣不符定義。\n❌ (D) 對 rifampin 與 pyrazinamide 抗藥不符定義，關鍵必須包含 isoniazid。\n📚 出處：WHO Guidelines on Drug-resistant Tuberculosis；台灣結核病診治指引"
   },
   {
    "n": 3,
@@ -867,7 +867,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph5'] = {
     "嚴重過敏反應與其活性代謝物有關"
    ],
    "a": 1,
-   "exp": "✅ (B) 本題選錯誤者。allopurinol 主要以活性代謝物 oxypurinol 經腎排除，需依腎功能調整劑量；並無依肝功能調整劑量的建議。\n❌ (A) 腎功能不全者 oxypurinol 蓄積會提高嚴重過敏風險，必須依 CrCl 調整起始劑量，敘述正確。\n❌ (C) allopurinol 抑制黃嘌呤氧化酶，使 azathioprine／mercaptopurine 代謝受阻、毒性大增，必須減量 25～33% 或避免併用。\n❌ (D) 嚴重過敏症候群與活性代謝物 oxypurinol 蓄積及 HLA-B*5801 有關，敘述正確。\n📚 出處：allopurinol 仿單；ACR Gout Guidelines"
+   "exp": "✅ (B) 本題選錯誤者。allopurinol 主要以活性代謝物 oxypurinol 經腎排除，需依腎功能調整劑量；並無依肝功能調整劑量的建議。\n❌ (A) 腎功能不全者 oxypurinol 蓄積會提高嚴重過敏風險，必須依 CrCl 調整起始劑量，敘述正確。\n❌ (C) allopurinol 抑制黃嘌呤氧化酶，使 azathioprine／mercaptopurine 代謝受阻、毒性大增，必須將其減至原劑量的約 1/4～1/3 或避免併用。\n❌ (D) 嚴重過敏症候群與活性代謝物 oxypurinol 蓄積及 HLA-B*5801 有關，敘述正確。\n📚 出處：allopurinol 仿單；ACR Gout Guidelines"
   },
   {
    "n": 62,

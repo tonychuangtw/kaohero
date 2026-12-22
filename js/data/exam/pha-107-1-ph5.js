@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
     "lovastatin 20 mg"
    ],
    "a": 1,
-   "exp": "✅ (B) 病人為糖尿病合併高血壓，LDL-C 190 mg/dL 需大幅下降（目標 100 mg/dL 以下），須用高強度 statin，rosuvastatin 10 mg 的降幅最足夠。\n❌ (A) fluvastatin 20 mg 屬低強度。\n❌ (C) pravastatin 10 mg 降幅不足。\n❌ (D) lovastatin 20 mg 同屬低強度。\n📚 出處：Applied Therapeutics—Dyslipidemia"
+   "exp": "✅ (B) 病人為糖尿病合併高血壓，LDL-C 190 mg/dL 需大幅下降（目標 100 mg/dL 以下），四個選項中以 rosuvastatin 10 mg（中強度，約可降 LDL-C 45%）的降幅最大，最適合。\n❌ (A) fluvastatin 20 mg 屬低強度。\n❌ (C) pravastatin 10 mg 降幅不足。\n❌ (D) lovastatin 20 mg 同屬低強度。\n📚 出處：Applied Therapeutics—Dyslipidemia"
   },
   {
    "n": 48,
