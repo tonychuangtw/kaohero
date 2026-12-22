@@ -5,7 +5,7 @@
     --max  輸出超過這個字數就停（在條文邊界停，最後印一行「（還有 N 條沒印…）」）；寫詳解的 prompt 用
   python3 tools/law.py --refresh               重抓（平常超過 7 天自動重抓）
 資料放 ~/.cache/kaohero/law/。來源 https://law.moj.gov.tw/api/Ch/{Law,Order}/JSON"""
-import html, json, os, re, sys, time, urllib.request, zipfile, pickle
+import difflib, html, json, os, re, sys, time, urllib.request, zipfile, pickle
 D = os.path.expanduser('~/.cache/kaohero/law'); P = D + '/laws.pkl'
 CN = {c: i for i, c in enumerate('〇一二三四五六七八九')}
 
@@ -108,6 +108,27 @@ def cited(text, laws, dflt=None):
         for x in ns:
             if not sure and x not in laws.get(cur, {'arts': {}})['arts']: continue
             if (cur, x) not in out: out.append((cur, x))
+    return out
+
+SFX = r'(?:法|條例|細則|規則|辦法|準則|標準|規程|通則)'
+def named(text, laws):
+    """文字裡提到的法規名（不管有沒有寫條號，簡稱換成全名）；短的包在長的裡面只算長的，例：國民法官法裡的「民法」不算"""
+    t = re.sub(r'[\s《》〈〉「」]', '', text); sp = []
+    for m in re.finditer(SFX, t):
+        pre = t[max(0, m.end() - 45):m.end()]
+        for i in range(len(pre)):
+            if pre[i:] in ALIAS or pre[i:] in laws: sp.append((m.end() - len(pre) + i, m.end(), ALIAS.get(pre[i:], pre[i:]))); break
+    return list(dict.fromkeys(n for a, b, n in sp if not any(c <= a and b <= d and (c, d) != (a, b) for c, d, _ in sp)))
+
+def unknown(exp, laws):
+    """「📚 出處」裡長得像法規名、全國法規卻查不到的：[(寫的名稱, 最像的現行法規名或 None)]"""
+    out = []
+    for l in re.findall(r'📚(.*)', exp):
+        for n in laws:
+            if re.search('[（、]', n): l = l.replace(n, '')      # 名稱本身帶括號、頓號的先拿掉，不然下一行會切開
+        for x in re.split(r'[；;、，,。：:《》〈〉「」（）()\s]|第\s*\d', l):
+            m = re.search(r'^[\u4e00-\u9fff]{4,40}(?:條例|細則|規則|辦法|準則|規程)$', x)
+            if m and not name(x, laws) and x not in [o[0] for o in out]: out.append((x, (difflib.get_close_matches(x, laws, 1, .7) or [None])[0]))
     return out
 
 if __name__ == '__main__':

@@ -85,6 +85,10 @@ f = lambda new, s='law': {'old': '保存 10 年', 'exp': new, 'judge': [{'old': 
 ok(m.verdict(f('至少保存 7 年'), '病歷應至少保存七年')[0], '條文是中文數字也要認得'); ok(not m.verdict(f('保存 8 年'), '病歷應至少保存七年')[0], '原文沒有的新數字不能套用')
 ok(m.verdict(f('抑制 5-HT 與 COX2 受體'), '')[0], '名稱裡的數字不算新數字'); ok([m.cn(x) for x in (10, 15, 105, 120, 1030)] == ['十', '十五', '一百零五', '一百二十', '一千零三十'], '中文數字')
 ok(m.inpage('… 5-FU, (dose) 425 mg/m2 [1] per day for adults', '5-FU (dose) 425 mg/m2 per day') and not m.inpage('The half-life of the drug is 19 days in most adults', 'The half-life of the drug is 14 hours in children'), '原文比對')
+# 只寫法規名、名稱寫錯的也要附條文（12/23 夜檢 X4：藥師法規題就是這樣漏掉的）
+lw = m.laws([('擬訂會議多久召開一次？ | 每季一次', '✅ (C) x\n📚 出處：全民健康保險藥物給付項目及支付標準共同擬訂會議設置辦法，藥事法規')])
+ok('至少每二個月召開一次' in lw and '查' not in lw.split('【')[1] and '最像的現行法規：全民健康保險藥物給付項目及支付標準共同擬訂辦法' in lw, f'名稱寫錯要附最像的那部法：{lw[:300]}')
+ok(m.laws([('阿斯匹靈的機轉', '✅ (A) x\n📚 出處：Goodman & Gilman')]) == '', '跟法規無關的不附條文')
 # 引用研究卻編數字（第 9 份抽驗）：研究句裡、題目與理由都沒有的數字要抓到；題目已有、年份、出處行不抓
 fz = lambda t, src='': m.fresh(t, src); ok(fz('Schairer 等人 2007 年研究寫約低 10 dB。', '2007 年研究') == (['10'], ['10']), f"研究句的新數字要抓到：{fz('Schairer 等人 2007 年研究寫約低 10 dB。')}")
 ok(fz('研究顯示約低 10 dB', '題目寫 10 dB') == ([], []) and fz('正常。\n📚 出處：某研究第 12 章') == ([], []) and fz('研究在 1998 年發表') == ([], []), '題目已有、出處行、年份不抓')
