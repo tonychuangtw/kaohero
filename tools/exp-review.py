@@ -32,7 +32,7 @@ LOG = os.environ.get('REVIEW_LOG', H + '/.claude/exp-review.log'); STOP = os.env
 DOUBTS, HIST = 'tools/exp-review-doubts.json', 'tools/exp-review-log.jsonl'
 TG = SH + '/machines/claudebot500/tg-sessions/tg-send.sh'
 WAKE = SH + '/machines/claudebot500/tg-sessions/tg-wake-line.sh'; CHECK = ST + '/check.json'; EVERY = 40
-NIGHT, EVE, RESET = (datetime.datetime(2026, 12, *x) for x in ((23, 5, 30), (24, 18, 0), (25, 4, 0)))   # 週額度分段的三個時間點（台北），規則在 cap()
+SINCE, NIGHT, EVE, RESET = (datetime.datetime(2026, 12, *x) for x in ((22, 22, 0), (23, 5, 30), (24, 18, 0), (25, 4, 0)))   # 週額度分段的時間點（台北），規則在 cap()
 lk = threading.RLock(); GL = threading.Lock(); BLANK_N = 20; FAST = 'EXP_CLAUDE_BIN' in os.environ
 QUOTA = re.compile(r'usage limit|rate limit|overloaded|login|credit balance|authentication|hit your|Connection (refused|closed|error)', re.I)
 
@@ -84,16 +84,15 @@ def week():
     """週額度主桶 (%, 那一行的時間)；讀不到回 (None, '')。"""
     x = marks()[-1:]; return (pct(x[0]), x[0][:11].replace('-', '/')) if x else (None, '')
 def cap(t, L):
-    """主線 1222-2253-e5 的週額度分段：回 (上限 %, 說明)，上限 None＝不設。t＝台北時間，L＝marks()。只擋開新的一卷。
-    用券前不設上限，98% 由 gate() 的週暫停接手；用過券＝05:30 之後的讀數曾到 85% 以上、後來掉到 50% 以下。"""
-    if t < NIGHT: return 80, '12/23 05:30 前留給每晚檢視'
+    """主線 1222-2253-e5／1222-2300-yu 的週額度分段：回 (上限 %, 說明)，上限 None＝不設。t＝台北時間，L＝marks()。只擋開新的一卷。
+    用券前不設上限，98% 由 gate() 的週暫停接手；用過券＝12/22 22:00 之後有讀數比先前最高值低 30 點以上（12/25 04:00 重置前不會自己掉），之後到 12/24 18:00 一律 75%，05:30 前也一樣。"""
     if t < EVE:
-        hi = False
+        top = 0
         for l in L:
-            if when(l[:11], t) < NIGHT: continue
-            if pct(l) >= 85: hi = True
-            elif hi and pct(l) < 50: return 75, '用券後到 12/24 18:00 留給其他線'
-        return None, ''
+            if when(l[:11], t) < SINCE: continue
+            top = max(top, pct(l))
+            if top - pct(l) >= 30: return 75, '用券後到 12/24 18:00 留給其他線'
+        return (80, '12/23 05:30 前留給每晚檢視') if t < NIGHT else (None, '')
     if t < RESET: return 92, '12/25 04:00 重置前'
     e = next((when(m[1], t) for l in reversed(L) if (m := re.search(r'週重置 (\d\d-\d\d \d\d:\d\d)', l))), RESET)
     while e <= t: e += datetime.timedelta(days=7)
