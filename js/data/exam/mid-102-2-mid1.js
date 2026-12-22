@@ -194,7 +194,12 @@ window.APP_EXAM_PAPERS['mid-102-2-mid1'] = {
     "分泌睪固酮（testosterone）",
     "其活性受到腦下垂體的調控"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)，但 (D) 同樣正確，本題有兩個正確選項。\n衝突點：賽氏細胞又稱支持細胞，(B) 沒有問題；但腦下垂體前葉分泌的濾泡刺激素（FSH）會直接作用在賽氏細胞，促進精子生成並使它分泌抑制素，抑制素再回頭抑制 FSH，所以「活性受到腦下垂體的調控」也成立。\n(A) 位於曲細精管外圍結締組織、(C) 分泌睪固酮，描述的都是萊氏細胞（Leydig cell），確定錯誤。\n考生怎麼辦：作答記官方答案 (B)，觀念上要記得賽氏細胞受 FSH 調控、萊氏細胞受 LH 調控，不要把 (D) 當成錯誤敘述背下來。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "《Anatomy and Physiology》（OpenStax）Anatomy and Physiology of the Male Reproductive System 章節"
   },
   {
    "n": 14,
@@ -305,7 +310,8 @@ window.APP_EXAM_PAPERS['mid-102-2-mid1'] = {
     "腎臟",
     "骨骼"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 濁腫是細胞受缺氧、毒素等傷害後的早期可逆性變化，最常見於代謝旺盛、富含粒線體的實質細胞，以腎小管上皮最典型，肝細胞與心肌也可見。細胞腫大，細胞質出現顆粒而顯得混濁，傳統上描述為蛋白質顆粒堆積；現代病理學則認為根本機制是能量不足使鈉鉀幫浦失靈，水分與鈉離子進入細胞，粒線體等胞器跟著腫脹。\n❌ (A) 肺泡上皮薄，主要負責氣體交換；肺臟受損的典型變化是肺水腫、發炎或纖維化，不是濁腫的代表器官。\n❌ (B) 腸道黏膜上皮更新快，受損時多以糜爛、潰瘍等表現為主，不是濁腫的典型部位。\n❌ (D) 骨骼以鈣化的細胞外基質為主，細胞比例低，不是濁腫的好發處。\n📚 出處：《Robbins & Cotran Pathologic Basis of Disease》細胞損傷章（可逆性細胞損傷）"
   },
   {
    "n": 22,
@@ -472,7 +478,8 @@ window.APP_EXAM_PAPERS['mid-102-2-mid1'] = {
     "infliximab：氣喘",
     "colchicine：頭痛"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) methotrexate 抑制二氫葉酸還原酶，低劑量使用時具免疫調節與抗發炎作用，是類風濕性關節炎的第一線疾病修飾抗風濕藥（DMARD）。選項的「風濕性關節炎」是類風濕性關節炎的舊式或簡略說法，與風濕熱引起的關節炎不同。\n❌ (B) sulindac 是非類固醇消炎藥（NSAID），用於關節炎的止痛消炎；肺高血壓用的是 sildenafil、bosentan 等藥物，名稱 sulindac 與 sildenafil 容易混淆。\n❌ (C) infliximab 是抗 TNF-α 單株抗體，用於類風濕性關節炎、克隆氏症等，不是氣喘用藥。\n❌ (D) colchicine 抑制微小管聚合、減少白血球移行，用於痛風急性發作與預防，不是頭痛用藥。\n📚 出處：《Katzung Basic & Clinical Pharmacology》NSAIDs、DMARDs 與痛風用藥章"
   },
   {
    "n": 34,
@@ -569,7 +576,8 @@ window.APP_EXAM_PAPERS['mid-102-2-mid1'] = {
     "famotidine",
     "nizatidine"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) cimetidine 結構中的咪唑環（imidazole）會與細胞色素 P-450 的血基質鐵結合，抑制多種 CYP 酵素，使 warfarin、phenytoin、theophylline 等藥物代謝變慢、血中濃度上升。這是它在 H₂ 阻斷劑中最具代表性的特點。\n❌ (A) ranitidine 以呋喃環取代咪唑環，對 P-450 的結合力遠低於 cimetidine，臨床上不視為典型抑制劑。\n❌ (C) famotidine 為噻唑環結構，一般劑量下對 P-450 影響很小；仿單雖提到它對 CYP1A2 有弱抑制作用，但只涉及少數受質，不像 cimetidine 會廣泛抑制多種酵素，故仍不如 (B)。\n❌ (D) nizatidine 對 P-450 的抑制作用極小，藥物交互作用少。\n📚 出處：《Katzung Basic & Clinical Pharmacology》Drugs Used in the Treatment of Gastrointestinal Diseases 章（H₂ 受體拮抗劑）"
   },
   {
    "n": 41,
@@ -694,7 +702,8 @@ window.APP_EXAM_PAPERS['mid-102-2-mid1'] = {
     "麻疹病毒（measles virus）",
     "呼吸道細胞融合病毒（respiratory syncytial virus）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 呼吸道細胞融合病毒的表面醣蛋白是 G 蛋白（負責附著）與 F 蛋白（負責細胞融合），G 蛋白既沒有血球凝集素活性，也沒有神經胺酸酶活性。出題當時它歸在副黏液病毒科；後來的分類已改列肺病毒科（Pneumoviridae），但「不具血球凝集活性」這項特徵不變。\n❌ (A) 副流行性感冒病毒具有 HN 蛋白，同時有血球凝集素與神經胺酸酶活性。\n❌ (B) 流行性腮腺炎病毒同樣具有 HN 蛋白，可凝集紅血球。\n❌ (C) 麻疹病毒的附著蛋白是 H 蛋白，具有血球凝集素活性，但沒有神經胺酸酶活性。\n📚 出處：《Jawetz, Melnick & Adelberg's Medical Microbiology》Paramyxoviruses and Rubella Virus 章"
   },
   {
    "n": 50,

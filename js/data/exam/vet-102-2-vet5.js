@@ -474,7 +474,8 @@ window.APP_EXAM_PAPERS['vet-102-2-vet5'] = {
     "雉雞",
     "雞"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Leucocytozoon simondi 是鴨與鵝的白血球原蟲，經蚋（Simulium，黑蠅）傳播；四個選項中只有鴨是它的天然脊椎動物宿主。嚴格依寄生蟲學定義，有性生殖在蚋體內完成，蚋才是終宿主，題目所稱「最終宿主」只能理解為選項中受感染的鳥類宿主。\n❌ (A) 火雞的白血球原蟲是 Leucocytozoon smithi，不是 L. simondi。\n❌ (C) 雉雞不是 L. simondi 的宿主。\n❌ (D) 雞的白血球原蟲主要是 Leucocytozoon caulleryi（由庫蠓傳播），不是 L. simondi。\n📚 出處：《Diseases of Poultry》〈原蟲病—Leucocytozoonosis〉章"
   },
   {
    "n": 34,
@@ -529,7 +530,8 @@ window.APP_EXAM_PAPERS['vet-102-2-vet5'] = {
     "T-2 toxin",
     "Fumonisin B"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 文獻與教科書指出，紅黴毒素（rubratoxin）與黃麴毒素 B1 同時污染飼料時具有協同作用，兩者的肝毒性都會增強，造成更嚴重的肝臟損傷與死亡率。\n❌ (A) 赭麴毒素 A 主要造成腎毒性，教科書並未把它列為與紅黴毒素互相增強的典型組合。\n❌ (C) T-2 毒素屬單端孢黴烯族毒素，主要引起口腔潰瘍、免疫抑制，與紅黴毒素的協同作用不是典型描述。\n❌ (D) 伏馬鍍毒素主要造成馬腦白質軟化症與豬肺水腫，不是本題所指的組合。\n📚 出處：獸醫毒理學教科書（如 Gupta《Veterinary Toxicology》）〈黴菌毒素〉章：rubratoxin 與毒素交互作用"
   },
   {
    "n": 38,
@@ -612,7 +614,8 @@ window.APP_EXAM_PAPERS['vet-102-2-vet5'] = {
     "牛結節疹",
     "牛疱疹病毒一型感染症"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 牛結節疹（lumpy skin disease）由痘病毒科羊痘病毒屬的牛結節疹病毒引起，最早在非洲發現，傳統教科書把它歸為非洲的牛病，四個選項中只有它具有這種地域特色，故選 C。但「侷限於非洲」是早期的流行狀況：本病後來已傳到中東、歐洲與亞洲，台灣也發生過，現在不能再當成只在非洲才有的病。\n❌ (A) 牛瘟歷史上曾在歐洲、亞洲與非洲廣泛流行，並非非洲獨有；且已於 2011 年宣布全球根除，現在沒有任何流行地區。\n❌ (B) 牛流行熱由節肢動物媒介傳播，除非洲外，亞洲（包括台灣）與澳洲也有流行，不侷限於非洲。\n❌ (D) 牛疱疹病毒一型感染症（如牛傳染性鼻氣管炎）呈世界性分布，病毒又能潛伏感染、隨牛隻移動散播，沒有侷限在非洲。\n📚 出處：《Fenner's Veterinary Virology》Poxviridae（痘病毒科）、Rhabdoviridae（桿狀病毒科）、Paramyxoviridae（副黏液病毒科）、Herpesvirales（疱疹病毒目）各章"
   },
   {
    "n": 44,
@@ -667,7 +670,8 @@ window.APP_EXAM_PAPERS['vet-102-2-vet5'] = {
     "Eimeria alabamensis",
     "Eimeria auburnensis"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 牛艾美球蟲（Eimeria bovis）是牛隻最常見、也最具臨床重要性的球蟲之一，寄生於小腸與大腸，可引起犢牛血痢，四個選項中以它最符合「最普遍」。\n❌ (B) E. zuernii 同樣致病力強，會引起出血性下痢，常與 E. bovis 混合感染；它也常見，但一般以 E. bovis 為牛球蟲的首要代表種，因此不如 A 適當。\n❌ (C) E. alabamensis 主要與放牧犢牛的下痢有關，不是牛球蟲症最普遍的代表種。\n❌ (D) E. auburnensis 可在牛糞便中檢出，但致病力較低，不是引起牛球蟲症的主要蟲種。\n📚 出處：《Veterinary Parasitology》（Taylor、Coop、Wall）Parasites of cattle 章"
   },
   {
    "n": 48,
@@ -932,7 +936,8 @@ window.APP_EXAM_PAPERS['vet-102-2-vet5'] = {
     "Edwardsiella tarda",
     "Renibacterium salmoninarum"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 海豚鏈球菌（Streptococcus iniae）感染魚類時引起敗血症與腦膜腦炎，體表及內臟出血，並常見單側或雙側凸眼、眼球混濁及迴旋游動；「出血性敗血症＋凸眼」是魚類鏈球菌症的代表性組合。\n❌ (B) 嗜水性產氣單胞菌也會引起出血性敗血症，部分病魚可見凸眼，但它更具代表性的是體表潰瘍、鰭條潰爛與腹水；題目把凸眼列為常見主徵時，仍以 A 較貼切。\n❌ (C) Edwardsiella tarda 引起愛德華氏菌症，較具特徵的是體表及肌肉膿瘍、內臟壞死或結節性病灶，凸眼不是最主要的辨認重點。\n❌ (D) Renibacterium salmoninarum 引起鮭科魚的細菌性腎臟病，雖可見凸眼，但典型病變是腎臟腫大與灰白色肉芽腫結節，屬慢性病程。\n📚 出處：《Merck Veterinary Manual》Bacterial Diseases of Fish 章"
   },
   {
    "n": 67,
@@ -1129,7 +1134,12 @@ window.APP_EXAM_PAPERS['vet-102-2-vet5'] = {
     "Trichophyton mentagrophytes",
     "Brucella canis"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B) Helicobacter mustelae，但與教科書對雪貂疾病的描述不符。\n幼貂下痢、體重下降、脫肛，是雪貂增生性腸病的典型表現，病原是 (A) Lawsonia intracellularis（胞內勞森菌）。H. mustelae 主要寄居於胃，引起胃炎與胃、十二指腸潰瘍，常見表現是食慾差、消瘦與黑便，並非以脫肛為特徵。\n考生作答本題要知道公布答案為 B，但觀念上請記：幼貂下痢＋脫肛想到 Lawsonia，胃炎＋胃潰瘍想到 H. mustelae。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "《Ferrets, Rabbits, and Rodents: Clinical Medicine and Surgery》雪貂 Gastrointestinal Diseases 章"
   }
  ]
 };

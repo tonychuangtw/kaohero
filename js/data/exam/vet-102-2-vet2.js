@@ -152,7 +152,8 @@ window.APP_EXAM_PAPERS['vet-102-2-vet2'] = {
     "phenobarbital",
     "pentobarbital"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 要中止「進行中」的發作，藥物必須靜脈注射後能快速進入腦部。pentobarbital 是短效巴比妥，脂溶性較高、起效快，可以麻醉深度抑制中樞而停止抽搐，傳統上用於 diazepam 無法控制的癲癇重積狀態；使用時須監測呼吸並準備插管。\n❌ (A) acepromazine 是吩噻嗪類鎮靜劑，沒有抗癲癇作用，傳統上還認為可能降低發作閾值，不用來控制發作。\n❌ (B) ketamine 具中樞興奮性，傳統上列為癲癇動物應避免的藥物。近年指引將它用於難治性重積狀態，但屬後線的輔助用藥，不是單獨控制發作的典型選擇。\n❌ (C) phenobarbital 是長期預防發作的主要用藥。它也可靜脈注射用於重積狀態，在現行指引中可較早使用；但它進入腦部較慢、起效較遲，就「立即停止進行中的發作」而言不如 (D)。\n📚 出處：《Veterinary Pharmacology and Therapeutics》Anticonvulsant Drugs 章"
   },
   {
    "n": 11,
@@ -487,7 +488,8 @@ window.APP_EXAM_PAPERS['vet-102-2-vet2'] = {
     "clenbuterol",
     "isoetharine"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) clenbuterol 口服吸收良好、作用時間長，獸醫上的常用製劑是馬用口服糖漿，傳統藥理教科書不把它列為吸入劑型。國外曾有定量噴霧吸入製劑的臨床研究，故「無吸入型」應理解為就一般獸醫用製劑而言；其他三者則都有通行的吸入製劑。\n❌ (A) albuterol（salbutamol）有定量噴霧吸入器與霧化液，是最常用的吸入型短效 β₂ 致效劑。\n❌ (B) terbutaline 除口服與注射外，也有吸入型製劑。\n❌ (D) isoetharine 是較早期的 β₂ 致效劑，主要就是以吸入方式給藥。\n📚 出處：《Veterinary Pharmacology and Therapeutics》Drugs That Affect the Respiratory System 章"
   },
   {
    "n": 35,
@@ -921,7 +923,8 @@ window.APP_EXAM_PAPERS['vet-102-2-vet2'] = {
     "與macrolides藥物合併使用，可增加抗菌效果",
     "主要的抗菌範圍為革蘭氏陽性菌"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 此敘述錯誤。lincomycin 與 macrolides 都結合在細菌核糖體 50S 次單位，且結合位置相近，併用時會互相競爭而產生拮抗，並可能有交叉抗藥性，不會增加抗菌效果。\n❌ (A) 敘述正確，lincomycin 可用於治療由 Brachyspira hyodysenteriae 引起的豬赤痢。\n❌ (B) 題目是把 lincosamide 類對弓蟲的作用歸在一起敘述。嚴格說，臨床上用於犬貓弓蟲症的是同類的 clindamycin，不是 lincomycin，所以此句並不精確；但 (C) 與藥理機轉直接相反，錯誤最明確。\n❌ (D) 敘述正確，lincomycin 主要對革蘭氏陽性菌及部分黴漿菌有效，對需氧性革蘭氏陰性菌效果差。\n📚 出處：《Veterinary Pharmacology and Therapeutics》Chloramphenicol and Derivatives, Macrolides, Lincosamides, and Miscellaneous Antimicrobials 章"
   },
   {
    "n": 66,
@@ -948,7 +951,8 @@ window.APP_EXAM_PAPERS['vet-102-2-vet2'] = {
     "sulfasalazine",
     "sulfadiazine"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) sulfasalazine 由 sulfapyridine 與 5-胺基水楊酸以偶氮鍵結合而成，口服後在小腸吸收很少，大部分到達結腸才被細菌分解，因此在磺胺藥分類中屬「腸道作用型」。實際臨床上主要是利用釋出的 5-胺基水楊酸治療結腸炎，題目說「腸道感染」並不精確，但四項中只有它符合口服吸收差、作用侷限於腸道。\n❌ (A) sulfabromomethazine 口服後可吸收，用於牛的全身性感染。\n❌ (B) sulfadimethoxine 口服吸收良好，且血漿蛋白結合率高、作用時間長，用於全身性感染及球蟲症。\n❌ (D) sulfadiazine 口服可吸收並分布到全身組織，常與 trimethoprim 併用治療全身性感染。\n📚 出處：《Veterinary Pharmacology and Therapeutics》Sulfonamides and Potentiated Sulfonamides 章"
   },
   {
    "n": 68,

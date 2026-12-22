@@ -320,7 +320,8 @@ window.APP_EXAM_PAPERS['vet-103-2-vet2'] = {
     "clopidogrel",
     "dipyrimadole"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Aspirin 以不可逆的乙醯化作用抑制血小板環氧合酶（COX-1），使 arachidonic acid 無法轉成 thromboxane A₂；血小板沒有細胞核、不能再合成新酵素，因此單次低劑量即可壓制該批血小板終其壽命的 TXA₂ 生成，這正是其抗血小板機轉。\n❌ (A) Sulfinpyrazone 主要是促尿酸排泄藥，劑量足夠時雖也能可逆地競爭抑制血小板環氧合酶而減少 TXA₂，但作用短暫、並非其代表性機轉；題目問的是以抑制 TXA₂ 合成為作用機制的藥，仍以 aspirin 最適當。\n❌ (C) Clopidogrel 是阻斷血小板上的 ADP（P2Y₁₂）受體，與 TXA₂ 的合成無關。\n❌ (D) Dipyridamole 抑制磷酸二酯酶並阻斷腺苷再攝取，使血小板內 cAMP 上升，作用點不在環氧合酶。\n📚 出處：《Goodman & Gilman 治療學的藥理學基礎》〈血液凝固、抗血栓與抗血小板藥物〉"
   },
   {
    "n": 23,
@@ -375,7 +376,8 @@ window.APP_EXAM_PAPERS['vet-103-2-vet2'] = {
     "metoclopramide",
     "ondansetron"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Metoclopramide 同時具有多巴胺 D₂ 受體拮抗（作用於化學接受器觸發區而止吐）與血清素受體作用（促進上消化道蠕動的 5-HT₄ 激動，高劑量並拮抗 5-HT₃），是本題唯一對多巴胺與血清素受體皆有作用的藥。\n❌ (A) Cisapride 屬促動藥，作用在 5-HT₄ 受體以促進腸神經叢釋放乙醯膽鹼，沒有臨床意義的多巴胺受體作用。\n❌ (B) Droperidol 是 butyrophenone 類，以阻斷 D₂ 受體產生鎮靜與止吐；雖有文獻報告它在高濃度可影響其他受體，但教科書所列機轉不含血清素受體，不如 C 明確。\n❌ (D) Ondansetron 是選擇性 5-HT₃ 受體拮抗劑，正因為不阻斷 D₂，才沒有錐體外症狀的副作用。\n📚 出處：《Plumb's 獸醫藥物手冊》metoclopramide 藥品專論（藥理作用一節）"
   },
   {
    "n": 27,
@@ -852,7 +854,8 @@ window.APP_EXAM_PAPERS['vet-103-2-vet2'] = {
     "在食物促進膽汁分泌情況下，經口投予吸收良好",
     "分布窄，存在脂肪組織中，故高量分布於腦組織"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 這項敘述錯誤。唑類（如 ketoconazole、itraconazole）屬親脂性藥物，組織分布其實相當廣泛，會蓄積於皮膚、脂肪等處；但因與血漿蛋白高度結合、不易通過血腦障壁，進入腦脊髓液與腦組織的量反而很低，中樞黴菌感染通常改用穿透性好的 fluconazole。「分布窄」又「高量分布於腦」本身即前後矛盾。\n❌ (A) Ketoconazole 會抑制腎上腺類固醇合成酵素，臨床上確實用於犬的腎上腺皮質機能亢進症，敘述沒錯。\n❌ (B) 唑類的共同機轉就是抑制 14α-去甲基酶，阻斷麥角固醇（ergosterol）合成而破壞黴菌細胞膜，敘述正確。\n❌ (C) Ketoconazole、itraconazole 膠囊需要胃酸與食物（含脂食物並促進膽汁分泌）才吸收良好，隨餐投予是標準建議，敘述正確。\n📚 出處：《Plumb's 獸醫藥物手冊》ketoconazole、itraconazole 藥品專論（藥動學與適應症）"
   },
   {
    "n": 61,
@@ -879,7 +882,8 @@ window.APP_EXAM_PAPERS['vet-103-2-vet2'] = {
     "肝臟",
     "骨頭"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Amoxicillin 是親水性、脂溶性低的 β-內醯胺類，主要分布於細胞外液；骨骼血流少、基質緻密，藥物穿透不佳，骨中濃度通常只有血中的一小部分，不易達到有效治療濃度，因此骨髓炎多改用骨穿透較好的藥物並配合外科清創。\n❌ (A) 肺臟血流豐富，amoxicillin 在支氣管與肺組織可達有效濃度，是犬貓呼吸道感染常用藥。\n❌ (B) 腎臟是 amoxicillin 主要排除途徑，腎組織與尿中濃度都很高，常用於泌尿道感染。\n❌ (C) 肝膽系統亦可達相當濃度（部分經膽汁排泄），可用於感受性細菌引起的肝膽感染。\n📚 出處：《Veterinary Pharmacology and Therapeutics》（Riviere & Papich）〈β-內醯胺類抗生素〉之組織分布"
   },
   {
    "n": 63,
@@ -892,7 +896,8 @@ window.APP_EXAM_PAPERS['vet-103-2-vet2'] = {
     "cefoxitin",
     "ceftiofur"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Ceftiofur 注射後會轉為活性代謝物 desfuroylceftiofur，並與血漿蛋白結合形成藥物儲庫而緩慢釋出，有效濃度可維持約 24 小時，所以犬貓的給藥間隔是每 24 小時一次。\n❌ (A) Cephapirin 為第一代頭孢菌素，半衰期短，注射需每 6～8 小時給藥一次。\n❌ (B) Cephalothin 半衰期更短，臨床上常需每 6～8 小時甚至更密集給藥，無法一天一次。\n❌ (C) Cefoxitin 屬 cephamycin（第二代），對厭氧菌好用，但半衰期短，一般每 6～8 小時給藥一次。\n📚 出處：《Plumb's 獸醫藥物手冊》ceftiofur、cefoxitin、cephapirin 藥品專論（劑量與藥動學）"
   },
   {
    "n": 64,
@@ -905,7 +910,8 @@ window.APP_EXAM_PAPERS['vet-103-2-vet2'] = {
     "rifampin",
     "aztreonam"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 四個選項中只有 rifampin 不是 β-內醯胺類：它脂溶性高、能進入細胞內與肉芽腫病灶，對部分深層黴菌感染曾被用作輔助用藥，因此在這四者中相對最可能有效。要提醒的是，犬貓組織胞漿菌症的臨床首選其實是 itraconazole（重症併用 amphotericin B），本題選項並未列出。\n❌ (A) Oxacillin 是抗葡萄球菌的青黴素類，作用在細菌細胞壁，對真菌完全無效。\n❌ (B) Cephapirin 為第一代頭孢菌素，抗菌譜限於細菌，對黴菌無作用。\n❌ (D) Aztreonam 是單環 β-內醯胺，只對革蘭氏陰性需氧菌有效，對真菌更無作用。\n📚 出處：《MSD 獸醫手冊》〈動物的組織胞漿菌症（Histoplasmosis in Animals）〉"
   },
   {
    "n": 65,
@@ -1072,7 +1078,12 @@ window.APP_EXAM_PAPERS['vet-103-2-vet2'] = {
     "clioxanide",
     "parvaquone"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D) parvaquone。但 parvaquone 屬 naphthoquinone 類抗原蟲藥，有效對象是牛的泰勒原蟲病（Theileria 屬，蜱媒血液原蟲病）；而「恙蟲病」一般指恙蟲東方體（Orientia tsutsugamushi）感染，治療用四環黴素類。照題目字面讀，四個選項都不對（nitroxinil、clioxanide 為驅吸蟲藥，oxibendazole 為驅線蟲藥），應是病名使用或翻譯上的落差。考生只要記住「parvaquone／buparvaquone → 牛泰勒原蟲病」這組配對即可，不必把它記成恙蟲病用藥。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "《MSD 獸醫手冊》〈動物的泰勒原蟲病（Theileriosis in Animals）〉"
   },
   {
    "n": 77,
@@ -1127,7 +1138,8 @@ window.APP_EXAM_PAPERS['vet-103-2-vet2'] = {
     "被咬處可用EDTA加以浸潤，以防止腫脹與組織壞死",
     "用冰袋以減輕腫脹"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 這項敘述錯誤：輸注抗蛇毒血清過程中出現發燒（高體溫）、低血壓、蕁麻疹等，是急性過敏／類過敏反應的警訊，應立即暫停輸注並處置過敏反應（必要時給腎上腺素、抗組織胺），穩定後再以更慢的速度續用，而不是「繼續注射」。\n❌ (A) 響尾蛇咬傷的核心治療就是及早給予多價抗蛇毒血清以中和循環中的毒素，敘述方向正確。\n❌ (C) 咬傷處以 EDTA 局部浸潤是舊文獻提過的輔助作法（著眼於螯合蛇毒金屬蛋白酶所需的金屬離子以減輕腫脹壞死），臨床效益有限，但不是本題最明顯的錯誤。\n❌ (D) 冰敷在部分舊教材仍列為減輕腫脹的方法，現今多已不建議（可能加重局部組織缺血壞死）；但相較之下，B 在已出現輸注反應時仍繼續給血清會直接危及生命，錯得更明確。\n📚 出處：《MSD 獸醫手冊》〈動物的蛇咬傷（Snakebite in Animals）〉"
   }
  ]
 };

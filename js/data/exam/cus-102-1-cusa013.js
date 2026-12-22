@@ -198,7 +198,12 @@ window.APP_EXAM_PAPERS['cus-102-1-cusa013'] = {
     "Despair"
    ],
    "psg": "At birth, the infant has only the most elementary emotional life. Newborns show an expression of disgust, for example, in response to strong tastes, and show surprise in reaction to sudden changes. They also show interest, which developmental psychologists consider an emotion in its own right.\nBy ten months, infants display the full range of what are considered the basic emotions: joy, anger, sadness, disgust, surprise, and fear. The emergence of the basic emotions during the first year or two of life seems to be programmed by a biological clock for brain development. As the appropriate brain maturation occurs, the various emotions appear in an infant’s repertory. For example, studies of brain activity in ten-month-olds show that the right frontal regions are more active during positive emotions, and the left during negative emotions.",
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D) Despair，因為全文都沒有出現這個情緒。\n但題目問的是哪一個沒有被提到是「新生兒」表現的情緒。文中新生兒只有 disgust、surprise、interest；fear 是到十個月大時才列出的基本情緒，所以 (C) Fear 同樣符合題意，兩個選項都成立。\n考生作答時可用「全文完全沒提到」選 (D)，但要知道 (C) 照題目文字也說得通。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "題目矛盾",
+   "src": "題目原句「By ten months, infants display the full range of what are considered the basic emotions: joy, anger, sadness, disgust, surprise, and fear.」"
   },
   {
    "n": 14,

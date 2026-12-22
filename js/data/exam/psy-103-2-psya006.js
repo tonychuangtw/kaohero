@@ -137,7 +137,12 @@ window.APP_EXAM_PAPERS['psy-103-2-psya006'] = {
     "希望弟弟死掉的想法出現後，接著在心中數奇數",
     "認為弟弟出事與她完全無關"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)，但這與「思考－行動混同」的定義衝突。\n思考－行動混同是一種信念：認為有了某個壞念頭，就等於做了那件事，或會使它更可能發生，因而覺得自己要負責。妮妮認為弟弟出事會是她的罪過，最接近這個概念，也就是 (A)。\n(C) 在心中數奇數，是用來抵消念頭、減輕焦慮的心智性強迫行為，同一題組的第 6 題也是這樣判定。\n考生請分清楚：「想了就等於有罪、要負責」是思考－行動混同；「用數數來抵消」是強迫行為。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "《Abnormal Psychology: An Integrative Approach》（Barlow 與 Durand）Anxiety, Trauma- and Stressor-Related, and Obsessive-Compulsive and Related Disorders 章，強迫症成因部分"
   },
   {
    "n": 10,

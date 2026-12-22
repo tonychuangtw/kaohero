@@ -264,7 +264,12 @@ window.APP_EXAM_PAPERS['psy-102-1-psya005'] = {
     "ADHD",
     "Disruptive behavior disorder not otherwise specified"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)，但題幹所述已符合 (A) 品行疾患（CD）的診斷準則。\nDSM-IV-TR 的準則是過去 12 個月內出現 3 項以上行為，且至少 1 項在最近 6 個月內。題幹有常打架、虐待動物、闖入商店偷竊、13 歲前逃學，共 4 項，都在最近 4 個月內，並已造成課業受損。\n「未註明之干擾行為疾患」用於未達 CD 或 ODD 準則的情形，與本題不合；準則也沒有要求症狀須持續滿 6 個月或 12 個月。\n考生遇到同類題，請數符合項目並核對時間範圍，達到標準就應判斷為 CD。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "《DSM-IV-TR》品行疾患（Conduct Disorder）診斷準則"
   },
   {
    "n": 19,
