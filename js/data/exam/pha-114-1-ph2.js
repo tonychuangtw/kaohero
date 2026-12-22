@@ -758,7 +758,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph2'] = {
     "抑制 topoisomerase I"
    ],
    "a": 1,
-   "exp": "✅ (B) etoposide 抑制 topoisomerase II，使 DNA 被切開後無法再接合，DNA 損傷累積導致細胞週期停滯在 late S–G2 期、無法進入 M 期，此即其抗癌作用的細胞週期表現。\n❌ (A) etoposide 併用鉑類是「小細胞肺癌（SCLC）」的第一線化療組合；非小細胞肺癌第一線以鉑類搭配 pemetrexed、taxane 或標靶／免疫治療為主。\n❌ (C) 生藥與藥化教材描述 etoposide 對 DNA 造成的主要是單股斷裂，雙股斷裂多用於描述其同系衍生物 teniposide，故此敘述不合題意。\n❌ (D) 抑制 topoisomerase I 的是 camptothecin 類（topotecan、irinotecan）；etoposide 的標的是 topoisomerase II。\n📚 出處：Dewick, Medicinal Natural Products「lignans／podophyllotoxin 衍生物」章節；Katzung 癌症化學治療之 topoisomerase II 抑制劑。"
+   "exp": "✅ (B) etoposide 抑制 topoisomerase II，DNA 被切開後無法接回，損傷累積使細胞停在 S 期晚期到 G2 期。仿單也寫明主要作用在細胞週期的 G2 期，這是官方答案。\n❌ (A) etoposide 併用鉑類是「小細胞肺癌」的第一線組合，不是非小細胞肺癌。\n❌ (C) 這個敘述其實也成立：etoposide 穩定 topoisomerase II 與 DNA 的切割複合體，研究證實會造成 DNA 雙股斷裂。官方只給 (B)，但不要記成「etoposide 不會造成雙股斷裂」。\n❌ (D) 抑制 topoisomerase I 的是 camptothecin 類，例如 topotecan、irinotecan；etoposide 抑制的是 topoisomerase II。\n📚 出處：etoposide 仿單 Clinical Pharmacology（G2 期作用）；PubMed 22895066（etoposide 誘發 DNA 雙股斷裂）。"
   },
   {
    "n": 54,

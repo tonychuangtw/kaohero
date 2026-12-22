@@ -1061,8 +1061,11 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
     "aminopyrimidine"
    ],
    "a": 3,
-   "exp": "✅ (D) copanlisib 的胺基嘧啶（aminopyrimidine）部分與 PI3K 的 ATP 結合口袋形成類似 adenine 的氫鍵作用，是其鉸鏈（hinge）結合基團。\n❌ (A) morpholine 環雖與激酶結合口袋有交互作用，但屬另一側的作用點。\n❌ (B) quinazoline 骨架是 EGFR 抑制劑（如 gefitinib）的典型結構，非本藥與 adenine 部位結合的基團。\n❌ (C) 醯胺基團主要提供構形與溶解度貢獻，不是 adenine 結合部位。\n📚 出處：PI3K 抑制劑構效關係文獻；copanlisib 相關研究",
-   "fig": "img/q/110020_305_11_74.webp"
+   "fig": "img/q/110020_305_11_74.webp",
+   "note": "⚠ 官方答案 (D)，但和共結晶結構不符。\ncopanlisib 與 PI3Kγ 的共結晶（PDB 5G2N）顯示：佔據 adenine 位置、與 Val882 形成氫鍵的是含 quinazoline 的稠環；aminopyrimidine 伸進較深的口袋，與 Asp836、Asp841 作用；morpholine 朝向溶劑端。\n依此結合 adenine 部位的應是 (B) quinazoline。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "研究"
   },
   {
    "n": 75,

@@ -209,7 +209,10 @@ window.APP_EXAM_PAPERS['pha-109-1-ph5'] = {
     "Symbicort® Rapihaler®（budesonide, formoterol）"
    ],
    "a": 3,
-   "exp": "✅ (D) 病人症狀雖少但上個月曾因急性惡化住院，屬高惡化風險族群，依 GOLD 建議應使用含吸入型類固醇的複方（ICS＋LABA）或 LABA＋LAMA 治療。\n❌ (A) 短效乙型作用劑只能作為緩解用藥。\n❌ (B) 短效複方霧化液同樣屬緩解用藥。\n❌ (C) 單用 LAMA 對已有急性惡化病史者保護力不足。\n📚 出處：GOLD Global Strategy for COPD"
+   "note": "⚠ 官方答案 (D)，但和考試當時的 GOLD 指引不符。\n症狀少、近期曾因急性惡化住院，屬於 GOLD 2017～2022 年版的 C 組，該組的起始治療是單用長效抗膽鹼藥（LAMA），也就是 (C) tiotropium。\n2023 年起 C、D 兩組合併為 E 組，起始治療改以 LABA＋LAMA 為主，吸入型類固醇要看嗜酸性球再考慮。無論哪一版，ICS＋LABA 都不是這位病人的第一選擇。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "指引"
   },
   {
    "n": 15,

@@ -1034,7 +1034,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
     "為不可逆抑制劑"
    ],
    "a": 2,
-   "exp": "✅ (C) 本題選錯誤者。saxagliptin 的吡咯烷環上帶的是「腈基（nitrile，−CN）」，不是硝基（nitro）。\n❌ (A) 它抑制 DPP-4 而延長 GLP-1 作用。\n❌ (B) 屬 α-胺醯基吡咯烷衍生物。\n❌ (D) 腈基與酵素活性位形成共價加成物，屬緩慢緊密結合（實務上視為不可逆型）。\n📚 出處：Foye's Principles of Medicinal Chemistry—Antidiabetic Agents"
+   "exp": "✅ (C) 本題選錯誤者。saxagliptin 的 pyrrolidine 環上接的是腈基（－CN），不是硝基（nitro），這是官方答案。\n❌ (A) 敘述正確。它抑制 DPP-4，減少 GLP-1 與 GIP 被分解。\n❌ (B) 敘述正確。它屬於 α-aminoacylpyrrolidine 類衍生物。\n❌ (D) 這個敘述其實也是錯的：腈基與 DPP-4 的 Ser630 形成共價鍵，但這個共價複合體是可逆的，所以 saxagliptin 是「可逆的共價抑制劑」。官方只給 (C)，本題有疑義，不要記成不可逆抑制劑。\n📚 出處：PubMed 18227430（saxagliptin 與 DPP-4 的晶體結構與可逆共價結合）；降血糖藥章，藥物化學。"
   },
   {
    "n": 73,

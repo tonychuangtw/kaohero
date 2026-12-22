@@ -567,7 +567,10 @@ window.APP_EXAM_PAPERS['pha-109-2-ph2'] = {
     "procaine(pKa 9.0)"
    ],
    "a": 3,
-   "exp": "✅ (D) 在 pH 8.4 的移動相中，鹼性藥物 pKa 愈高解離程度愈大；procaine 的 pKa 9.0 最高，帶電比例最多、極性最強，在 C18 逆相管柱上滯留時間最短。\n❌ (A) prilocaine 的 pKa 7.9 低於移動相 pH，多以未解離型存在，滯留較久。\n❌ (B) bupivacaine 除 pKa 較低外脂溶性也最高，滯留時間最長。\n❌ (C) morphine 的 pKa 恰等於 pH，約一半解離，滯留仍長於 procaine。\n📚 出處：儀器分析，逆相層析中 pH 與滯留的關係"
+   "note": "⚠ 官方答案 (D)，它只比較 pKa：procaine 的 pKa 最高，在 pH 8.4 解離最多。但逆相滯留還要看分子本身的脂溶性。\n用 logD＝logP－log(1＋10^(pKa－pH)) 估算：morphine 的 logP 約 0.9，logD 約 0.6；procaine 的 logP 約 2，logD 約 1.3。\nmorphine 的 logD 更低，滯留時間應該最短，依此 (C) 較合理。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "題目矛盾"
   },
   {
    "n": 40,

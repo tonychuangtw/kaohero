@@ -111,7 +111,10 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
     "90"
    ],
    "a": 0,
-   "exp": "✅ (A) 乳膏屬含水（aqueous）劑型，兩種市售 cream 依比例混合後，原有防腐系統被稀釋、改變而無法確認防腐效能，依 USP <795> 非無菌調劑對使用期限（beyond-use date）的規定，此類含水調製品採最保守的 14 天。\n❌ (B) 30 天常被誤記為所有外用半固體的通用期限，但防腐效能未經確認的含水調製品不得採用這麼寬鬆的天數。\n❌ (C) 60 天並無對應的調劑使用期限規定，含水製劑的微生物增殖風險不容許訂到這麼長。\n❌ (D) 90 天接近非水性（nonaqueous）基質如油膏、凡士林類製劑的期限範疇，與含水乳膏無關。\n📚 出處：USP General Chapter <795> Pharmaceutical Compounding—Nonsterile Preparations，含水與非水性調製品之 Beyond-Use Date 規定。"
+   "note": "⚠ 官方答案 (A) 14 天，但和考試當時的 USP <795> 不符。\n當時的規定是：含水「口服」製劑冷藏 14 天；含水的外用、皮膚用製劑 30 天。乳膏屬於後者，應為 (B)。同一份考卷第 12 題也把「局部或皮膚含水配方不超過 30 天」當成正確敘述。\n2023 年新版改依水活性與有無防腐劑分類：含水而未防腐 14 天、有防腐 35 天。作答時先看題目依哪一版。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "指引"
   },
   {
    "n": 8,
@@ -993,7 +996,10 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
     "CYP3A4"
    ],
    "a": 0,
-   "exp": "✅ (A) rifampin 透過 PXR 強力誘導 CYP3A4、CYP2C9／2C19 與 P-醣蛋白；對 CYP1A2 的誘導作用相對最弱（誘導 CYP1A2 的典型因子是香菸與燒烤食物）。\n❌ (B) CYP2C9 明顯受 rifampin 誘導（如 warfarin 效果下降）。\n❌ (C) 雖然 CYP2D6 幾乎不受誘導，但本題四個選項中以 CYP1A2 為標準答案；rifampin 對 CYP2D6 的影響亦有限。\n❌ (D) CYP3A4 是 rifampin 誘導作用最強的酵素。\n📚 出處：FDA 藥物交互作用表；rifampin 仿單"
+   "note": "⚠ 官方答案 (A) CYP1A2，但 (C) CYP2D6 更符合題意。\n美國 FDA 的藥物交互作用表列有誘導劑的是 CYP1A2、2B6、2C8、2C9、2C19 與 3A，沒有列 CYP2D6 的誘導劑；CYP2D6 一般認為幾乎不受誘導。\nrifampin 對 CYP1A2 的誘導雖然比 CYP3A4 弱，仍然存在。讀書時請記「CYP2D6 幾乎不能被誘導」。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "指引"
   },
   {
    "n": 71,

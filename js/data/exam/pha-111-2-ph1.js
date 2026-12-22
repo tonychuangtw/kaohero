@@ -947,7 +947,10 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
     "linagliptin"
    ],
    "a": 1,
-   "exp": "✅ (B) sitagliptin 的口服生體可用率接近九成，吸收完全且幾乎不經代謝，主要以原型由腎排出。\n❌ (A) saxagliptin 會經 CYP3A4 代謝，可用率明顯較低。\n❌ (C) alogliptin 的吸收雖佳但仍不及前者。\n❌ (D) linagliptin 的口服吸收率只有三成左右，且主要經膽汁排除。\n📚 出處：二肽基肽酶抑制劑的藥動比較，藥物化學。"
+   "note": "⚠ 官方答案 (B)，但和仿單數據不符。\n各藥仿單的口服絕對生體可用率：alogliptin 約 100%、sitagliptin 約 87%、linagliptin 約 30%。\n依這些數字，最高的是 (C) alogliptin。考古題的公布答案是 sitagliptin，讀書時請以仿單數字為準。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "題目矛盾"
   },
   {
    "n": 67,

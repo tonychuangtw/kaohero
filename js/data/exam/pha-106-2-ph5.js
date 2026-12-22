@@ -27,7 +27,10 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
     "clopidogrel 600 mg stat，abciximab IV bolus then IV infusion for 12 hrs，enoxaparin"
    ],
    "a": 0,
-   "exp": "✅ (A) 放置支架前應維持 aspirin、給予 clopidogrel 負荷劑量並在術中使用抗凝血劑；abciximab 用於高風險 PCI 病人，此組合最完整。\n❌ (B) 缺少 GP IIb/IIIa 抑制劑的支持。\n❌ (C) 缺少 P2Y12 抑制劑（clopidogrel），支架血栓風險高。\n❌ (D) 遺漏 aspirin，雙抗療法不完整。\n📚 出處：ACC/AHA PCI Guideline"
+   "note": "⚠ 官方答案 (A)，但 (B) 較符合現有證據。\n題幹沒有提到急性冠心症等高風險條件。2004 年 ISAR-REACT 試驗的對象是擇期冠狀動脈介入治療、已先給 clopidogrel 600 mg 的病人，加用 abciximab 在 30 天內沒有可測得的臨床好處。\n因此 aspirin＋clopidogrel 600 mg＋未分段肝素的 (B) 就已足夠，「缺少 abciximab」不能當作排除 (B) 的理由。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "研究"
   },
   {
    "n": 2,

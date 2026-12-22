@@ -223,7 +223,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
     "Methyldopa"
    ],
    "a": 1,
-   "exp": "✅ (B) 噻嗪類利尿劑主要降低周邊阻力，較少造成明顯的姿勢性低血壓。\n❌ (A) prazosin 的首劑現象即嚴重姿勢性低血壓。\n❌ (C) hydralazine 造成反射性心搏過速與姿勢性低血壓。\n❌ (D) methyldopa 降低交感傳出，常有姿勢性低血壓。\n📚 出處：Katzung, Antihypertensive Agents"
+   "exp": "✅ (B) 噻嗪類長期降壓主要靠降低周邊血管阻力，姿勢性低血壓比交感抑制劑少見，這是官方答案；但仿單仍列有直立性低血壓，體液不足或併用酒精、鎮靜劑時較易發生。\n❌ (A) prazosin 阻斷 α1 受體，同時擴張動脈與靜脈，首劑常出現明顯的姿勢性低血壓。\n❌ (C) 這個選項其實也符合題意：hydralazine 主要擴張小動脈，對靜脈影響小，仿單寫明這種特性使姿勢性低血壓減到最少。它常見的是反射性心搏過速。本題有疑義，不要記成 hydralazine 容易造成姿勢性低血壓。\n❌ (D) methyldopa 作用在中樞、降低交感輸出，可能出現姿勢性低血壓。\n📚 出處：hydralazine 與 hydrochlorothiazide 仿單；抗高血壓藥章，藥理學。"
   },
   {
    "n": 16,
@@ -1140,7 +1140,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
     "nelarabine"
    ],
    "a": 1,
-   "exp": "✅ (B) cladribine 是腺苷去胺酶抗性的嘌呤類似物，作用是抑制 DNA 合成與修復，不是 DNA 甲基轉移酶抑制劑。\n❌ (A) azacitidine 是典型的去甲基化藥物。\n❌ (C) decitabine 同為 DNA 甲基轉移酶抑制劑。\n❌ (D) nelarabine 雖為嘌呤類似物，本題以 cladribine 為標準答案。\n📚 出處：Katzung, Cancer Chemotherapy"
+   "exp": "✅ (B) cladribine 是嘌呤類似物，磷酸化後嵌入 DNA，抑制 DNA 的合成與修復，不歸類為 DNA 甲基轉移酶抑制劑，這是官方答案。\n❌ (A) azacitidine 嵌入核酸後會抑制 DNA 甲基轉移酶，使 DNA 去甲基化，用於骨髓增生不良症候群。\n❌ (C) decitabine 是 azacitidine 的去氧類似物，同樣抑制 DNA 甲基轉移酶。\n❌ (D) 這個選項其實也符合題意：nelarabine 在細胞內轉成 ara-GTP，嵌入 DNA 後抑制 DNA 合成，也不是 DNA 甲基轉移酶抑制劑。官方只給 (B)，本題有疑義；要記的是「去甲基化藥物只有 azacitidine 與 decitabine 這兩個」。\n📚 出處：azacitidine、cladribine、nelarabine 仿單的作用機轉段；癌症化學治療章，藥理學。"
   },
   {
    "n": 80,
