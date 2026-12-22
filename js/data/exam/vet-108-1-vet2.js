@@ -474,7 +474,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
     "morphine",
     "promethazine"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Morphine 會刺激延腦化學受器觸發區（CTZ）的鴉片受體，犬投藥後常立即嘔吐，臨床上把嘔吐視為它的副作用，從不當止吐藥使用。雖然它之後會抑制嘔吐中樞，但這個作用不可靠，也無法拿來治療嘔吐；四個選項中只有它不屬於止吐藥\n❌ (A) Dolasetron 是 5-HT3 受體拮抗劑（與 ondansetron 同類），阻斷腸道迷走神經傳入纖維與 CTZ 的 5-HT3 受體，是強效止吐藥\n❌ (B) Droperidol 屬 butyrophenone 類，會阻斷 CTZ 的多巴胺 D2 受體，具止吐作用\n❌ (D) Promethazine 是 phenothiazine 類 H1 抗組織胺，兼具抗膽鹼作用，可抑制前庭來源的嘔吐（如動暈症）\n📚 出處：Riviere & Papich《Veterinary Pharmacology and Therapeutics》胃腸道藥物（止吐藥）及鴉片類止痛藥章節"
   },
   {
    "n": 34,
@@ -808,7 +809,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
     "clarithromycin",
     "tildipirosin"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Tilmicosin 的主要毒性就是心臟毒性：會造成心搏過速、心收縮力下降，注射過量或誤用於馬、豬、山羊等可致死，人誤射也曾致死，是獸醫 macrolides 中以心臟毒性著稱的藥物\n❌ (B) Tylosin 安全範圍寬，主要副作用是注射部位刺激與胃腸道反應，不以心臟毒性為特徵\n❌ (C) Clarithromycin 在人醫可延長 QT 間期、少數引發心律不整，在有 QT 延長危險因子或併用相關藥物時要注意；但這是偶發的副作用，不像 tilmicosin 以心臟毒性為主要且劑量相關的致死毒性，所以本題仍以 A 最適當\n❌ (D) Tildipirosin 是牛豬呼吸道疾病用的長效 macrolide，臨床上不以心臟毒性著稱\n📚 出處：Riviere & Papich《Veterinary Pharmacology and Therapeutics》Macrolides 章節（tilmicosin 毒性）"
   },
   {
    "n": 58,
@@ -905,7 +907,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
     "干擾病毒合成DNA",
     "抑制reverse transcriptase"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Rimantadine（與 amantadine 同類）阻斷 A 型流感病毒的 M2 離子通道。主要作用在早期，抑制病毒脫殼；對某些病毒株也會干擾晚期血球凝集素的加工，進而影響病毒顆粒組裝。四個選項都沒有列出「脫殼」，與其機轉相符的只有 A\n❌ (B) 干擾病毒蛋白質合成不是 M2 通道阻斷劑的作用，它不作用於核糖體或轉譯\n❌ (C) 流感病毒是 RNA 病毒，rimantadine 也不抑制核酸聚合酶，談不上干擾 DNA 合成\n❌ (D) 抑制反轉錄酶是 zidovudine 等抗反轉錄病毒藥的機轉，用於反轉錄病毒，與 rimantadine 無關\n📚 出處：Goodman & Gilman《The Pharmacological Basis of Therapeutics》抗病毒藥（抗流感藥 amantadine 與 rimantadine）章節"
   },
   {
    "n": 65,

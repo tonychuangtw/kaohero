@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet3'] = {
     "細胞學檢查時，尿渣抹片可用甲醛固定",
     "化學分析檢查時，以甲醛防腐優於甲苯"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 尿液要檢查寄生蟲卵（如腎膨結線蟲、毛細線蟲卵）或做形態學觀察時，若無法立即檢查，可加入福馬林保存，不影響蟲卵的辨識\n❌ (B) 細菌培養檢體原則上不可加一般化學防腐劑，防腐劑會殺菌或抑菌，造成假陰性，應冷藏並盡快送檢。市面上有含硼酸的尿液培養專用運送管，那是經過驗證、劑量固定的特殊容器；題目泛稱「添加化學防腐劑」，仍不符合送檢原則\n❌ (C) 尿渣抹片做細胞學檢查應風乾後以甲醇固定、做 Romanowsky 類染色；甲醛（福馬林）及其蒸氣會干擾這類染色，不用來固定抹片\n❌ (D) 甲醛會干擾尿液化學檢查（例如影響葡萄糖等試驗結果），化學分析時用甲苯隔絕空氣防腐較適合，因此甲醛並不優於甲苯\n📚 出處：Stockham & Scott《Fundamentals of Veterinary Clinical Pathology》Urinary System 章節（尿液檢體採集與保存）"
   },
   {
    "n": 2,
@@ -430,7 +431,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet3'] = {
     "cortisol正常或高值、ACTH刺激試驗反應正常或升高、LDDST無反應",
     "cortisol高值、ACTH刺激試驗反應正常或升高、LDDST明顯降低"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 腎上腺腫瘤自主分泌皮質醇：基礎 cortisol 正常或偏高；ACTH 刺激試驗可為正常，或因腫瘤分泌增加而反應過度；由於腫瘤不受 ACTH 調控，且垂體 ACTH 已被負回饋抑制，低劑量地塞米松抑制試驗（LDDST）不會被抑制（無反應）\n❌ (A) 「ACTH 刺激反應低下」是醫源性庫興症或腎上腺皮質功能低下的特徵；少數腫瘤犬刺激後上升幅度小，但教科書歸納的典型反應是正常或升高，因此 A 不如 C\n❌ (B) ADH 的 LDDST 不會出現明顯降低，B 同時寫錯 ACTH 刺激反應與 LDDST 結果\n❌ (D) LDDST 明顯降低表示下視丘—垂體—腎上腺軸的負回饋正常，不符合腎上腺腫瘤自主分泌\n📚 出處：Feldman & Nelson《Canine and Feline Endocrinology》Hyperadrenocorticism in Dogs 章節（篩檢與鑑別試驗）"
   },
   {
    "n": 31,
@@ -696,7 +698,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet3'] = {
     "在貓淋巴瘤大多可見白血病血液輪廓",
     "在雪貂最常見消化道淋巴瘤"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 淋巴瘤是雪貂最常見的造血系統腫瘤，消化道（胃腸道及腸繫膜淋巴結）是常見侵犯部位，教科書將消化道型列為雪貂淋巴瘤的主要型別；其餘三項都與事實明顯相反，故 D 最適當\n❌ (A) 犬淋巴瘤最常見的是多中心型（全身淋巴結腫大），且多數為 B 細胞起源，不是消化道型、T 細胞為主\n❌ (B) 牛白血病病毒感染牛可出現持續性淋巴球增多症，但這是良性的多株性 B 細胞增生，只有少數感染牛日後發展成淋巴瘤，不能等同淋巴瘤\n❌ (C) 貓淋巴瘤大多為非白血性（aleukemic），周邊血液通常看不到腫瘤細胞，不是大多可見白血病血像\n📚 出處：Withrow & MacEwen《Small Animal Clinical Oncology》Hematopoietic Tumors 章節；Quesenberry & Carpenter《Ferrets, Rabbits, and Rodents》雪貂腫瘤章節"
   },
   {
    "n": 50,
@@ -1031,7 +1034,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet3'] = {
     "醫源性庫興症候群（iatrogenic Cushing's syndrome）",
     "正常犬貓"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 醫源性庫興症候群是長期投予外源性糖皮質素所致，垂體 ACTH 被抑制，雙側腎上腺皮質萎縮，注射 ACTH 後 cortisol 幾乎不上升，這是此症的典型結果\n❌ (A) 垂體依賴性高腎上腺皮質功能症長期受過量 ACTH 刺激，腎上腺增生，ACTH 刺激後多呈正常或過度上升\n❌ (B) 腎上腺依賴性者的刺激後反應多為正常或升高；少數腫瘤犬基礎值已高、刺激後上升幅度不大，但並非典型「無明顯上升」，也不像醫源性者那樣穩定地被抑制\n❌ (D) 正常犬貓注射 ACTH 後 cortisol 會明顯上升，這正是判讀其他疾病的基準\n📚 出處：Feldman & Nelson《Canine and Feline Endocrinology》Hyperadrenocorticism in Dogs 章節（ACTH 刺激試驗）"
   },
   {
    "n": 74,

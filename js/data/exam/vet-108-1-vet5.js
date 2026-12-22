@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet5'] = {
     "第2型豬環狀病毒",
     "非洲豬瘟病毒"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 非洲豬瘟病毒感染後雖會產生大量抗體（可用 ELISA 檢出），但這些抗體無法有效中和病毒，教科書將「缺乏有效中和抗體」列為此病的特徵，也是至今難以開發傳統不活化疫苗的原因。部分研究在康復豬測到局部中和活性，但無法完全中和\n❌ (A) PRRSV 感染後中和抗體出現得晚且效價低，但仍會產生\n❌ (B) 豬瘟病毒感染或疫苗免疫後可產生中和抗體，中和試驗也是豬瘟血清學診斷方法之一\n❌ (C) 第 2 型豬環狀病毒感染後可產生中和抗體，中和抗體效價與保護力有關\n📚 出處：MacLachlan & Dubovi《Fenner's Veterinary Virology》Asfarviridae 章節"
   },
   {
    "n": 2,
@@ -136,7 +137,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet5'] = {
     "30",
     "40"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) PRRSV 歐洲型（Type I）與北美型（Type II）在血清學與基因上差異很大，全基因體核苷酸相似度只有約六成，差異可達約 40%，因此被視為兩個不同的基因型（現已分為不同的種）。本題問差異可超過的程度，指的是這個最大幅度\n❌ (A) 10% 遠低於兩型之間的實際差距，同一型內不同株的差異就可能達此程度\n❌ (B) 20% 低估了兩型間的序列差異\n❌ (C) 30% 仍低估，兩型差距可達約 40%\n📚 出處：Zimmerman 等《Diseases of Swine》Porcine Reproductive and Respiratory Syndrome Virus 章節"
   },
   {
    "n": 10,
@@ -442,7 +444,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet5'] = {
     "A、C",
     "B、D"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 禽鳥肉毒中毒最主要由 C 型毒素引起（野生水禽與家禽爆發多屬 C 型），禽類對 A 型毒素也具感受性，A 型可引起雞的肉毒中毒；四個組合中 A、C 最符合\n❌ (A) B 型毒素主要與人、馬、牛的中毒有關，鳥類爆發不以 B 型為主，此組缺少最重要的 C 型\n❌ (B) 雖含 C 型，但禽類對 D 型毒素相對不敏感，D 型主要影響牛等反芻動物\n❌ (D) B、D 型都不是禽類主要的感受型別\n📚 出處：Swayne《Diseases of Poultry》Botulism 章節"
   },
   {
    "n": 32,
@@ -455,7 +458,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet5'] = {
     "N蛋白",
     "M蛋白"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 新城病病毒的 F 蛋白（融合蛋白）先以前驅物 F0 合成，須經宿主蛋白酶切割成 F1、F2 才具感染力。強毒株的切割位有多個鹼性胺基酸（如精胺酸、離胺酸），可被全身多種組織的 furin 類蛋白酶切割而全身感染；弱毒株切割位鹼性胺基酸少，只能被呼吸道與消化道的胰蛋白酶類切割。因此以 RT-PCR 及定序分析 F 蛋白切割位序列，是國際認可的分子毒力判定法\n❌ (B) HN 蛋白（題中 H 蛋白）負責吸附與神經胺酸酶活性，其長度雖與毒力略有關聯，但不是以蛋白酶切割位判定毒力的標的\n❌ (C) N 蛋白是包覆基因體的核蛋白，與蛋白酶切割活化無關\n❌ (D) M 蛋白是基質蛋白，參與病毒組裝出芽，不是毒力判定的切割位\n📚 出處：Swayne《Diseases of Poultry》Newcastle Disease 章節；WOAH《Manual of Diagnostic Tests and Vaccines for Terrestrial Animals》Newcastle Disease 章節"
   },
   {
    "n": 33,
