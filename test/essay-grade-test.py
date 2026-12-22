@@ -29,6 +29,6 @@ with tempfile.TemporaryDirectory() as d:
     eq('每科只取最近 20 題', len(eg.rows()[0]['gao3-社會學']), 20)
     eg.NOSAVE = True
     eq('--no-save 不存', eg.save('gao3-社會學', 99, 1, 'x' * 30, G(), 'opus'), None)
-eq('60–69 印提醒', '接近及格線' in eg.show(G('60–69'), 'opus'), True)
-eq('其他級距不印', '接近及格線' in eg.show(G('70–79'), 'opus'), False)
+for b, w in (('45–59', False), ('60–69', True), ('70–79', True), ('80–100', False)):
+    eq(f'{b} {"印" if w else "不印"}「不代表及格」', '不代表及格' in eg.show(G(b), 'opus'), w)
 print(f'essay-grade-test：{bad} 項失敗' if bad else 'essay-grade-test：全過'); sys.exit(1 if bad else 0)

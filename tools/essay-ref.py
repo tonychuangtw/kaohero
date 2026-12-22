@@ -2,7 +2,7 @@
 """申論題「參考架構」（q.ref）的挑題與寫入。批次流程見 tools/essay-ref-batch.sh。
 
   python3 tools/essay-ref.py targets [--limit 12] [--out q.txt]   倒出下一批要寫的題（同一科、新→舊）
-  python3 tools/essay-ref.py count [--roc 115] [--left]   有架構＋待寫＋跳過＋警示不寫＝總題數；--left 只印待寫數（規則同 targets）
+  python3 tools/essay-ref.py count [--roc 115] [--left|--years]   有架構＋待寫＋跳過＋警示不寫＝總題數；--left 只印待寫數、--years 印各年度待寫（115:12,116:3，沒有印 0；規則同 targets）
   python3 tools/essay-ref.py drop <'key|年|題|卷' …>      從跳過清單移除（重審後要重寫）
   python3 tools/essay-ref.py set <refs.json> [--write]            驗格式、寫回 js/data/essay/<f>.js 與 essays.js 的計數
 
@@ -251,7 +251,7 @@ def set_refs(path, write):
             rj[k] = rj.get(k, 0) + 1
             if rj[k] >= 2: add_skip(r['key'], r)
         if write: json.dump(rj, open(REJ, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-    got = 0
+    got = 0; cache_after = {}
     for k, rs in by.items():
         ps = load_papers(idx[k]['f'], k)
         # 同一科同一年可能有兩份卷，(年度, 題號) 不唯一：以前用 dict 對，後一份蓋前一份，
@@ -261,7 +261,13 @@ def set_refs(path, write):
             if not q: print('找不到 %s %s #%s（或已寫過）' % (k, r['roc'], r['n'])); continue
             q['ref'] = tidy(r['ref']); sk.discard(sid(k, p, q['n'])); got += 1
         idx[k]['ref'] = sum(1 for p in ps for q in p['qs'] if q.get('ref'))
+        cache_after[k] = ps
         if write: save_papers(idx[k]['f'], k, ps)
+    # 已經有架構的題不該還留在跳過清單（109 年微積分兩題別處補寫後沒刪鍵，count 一直回 1；2026-12-22 夜檢）
+    for k in by:
+        for p in cache_after[k]:
+            for q in p['qs']:
+                if q.get('ref'): sk.discard(sid(k, p, q['n']))
     if write:
         save_idx(idx)
         save_skips(sk)
@@ -276,9 +282,9 @@ def skip_keys(qfile):
     save_skips(sk)
 
 
-def count(roc_min, left):
+def count(roc_min, left, years=False):
     # 跟 targets 同一套規則（writable、不在 skips、照 SCOPE），roc_min 起。四個數加起來一定要等於總題數，不等就是鍵對錯了（2026-12-18 夜檢）
-    idx = load_idx(); sk = skips(); c = dict(有架構=0, 待寫=0, 跳過=0, 警示不寫=0); tot = 0; seen = set()
+    idx = load_idx(); sk = skips(); c = dict(有架構=0, 待寫=0, 跳過=0, 警示不寫=0); tot = 0; seen = set(); yr = {}
     for k in idx:
         for p in load_papers(idx[k]['f'], k):
             for q in p['qs']:
@@ -286,7 +292,10 @@ def count(roc_min, left):
                 if hit and not q.get('ref'): seen.add(s)
                 if p['roc'] < roc_min or SCOPE != 'all' and is_law(idx[k]['name']) != (SCOPE == 'law'): continue
                 tot += 1
-                c['有架構' if q.get('ref') else '跳過' if hit else '待寫' if writable(q) else '警示不寫'] += 1
+                w = '有架構' if q.get('ref') else '跳過' if hit else '待寫' if writable(q) else '警示不寫'
+                c[w] += 1
+                if w == '待寫': yr[p['roc']] = yr.get(p['roc'], 0) + 1
+    if years: print(','.join('%s:%d' % x for x in sorted(yr.items())) or '0'); return
     if left: print(c['待寫']); return
     print('＋'.join('%s %d' % x for x in c.items()) + '＝總題數 %d' % tot)
     if sk - seen: sys.exit('🔴 跳過清單有 %d 筆對不到缺架構的題：%s' % (len(sk - seen), '、'.join(sorted(sk - seen)[:5])))
@@ -295,7 +304,7 @@ def count(roc_min, left):
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a and a[0] == 'count':
-        count(int(a[a.index('--roc') + 1]) if '--roc' in a else 0, '--left' in a)
+        count(int(a[a.index('--roc') + 1]) if '--roc' in a else 0, '--left' in a, '--years' in a)
     elif a and a[0] == 'targets':
         targets(int(a[a.index('--limit') + 1]) if '--limit' in a else 12,
                 a[a.index('--out') + 1] if '--out' in a else '/dev/stdout')

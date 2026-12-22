@@ -24,7 +24,7 @@ git clone -q --bare --depth 1 "file://$SRC" "$W/origin.git"
 git clone -q "$W/origin.git" "$W/repo"
 cd "$W/repo"
 [ "$(git rev-parse --show-toplevel)" != "$SRC" ] || { echo "🔴 竟然在正式 repo 裡，停下"; exit 1; }
-git config user.name t; git config user.email t@example.invalid
+git config user.name t; git config user.email t@example.invalid   # 只准用在這個測試 repo；正式 repo 出現這個值 test.js 會擋（2026-12-22）
 cp "$SRC"/tools/{daily-release.sh,essay-ref-resume-check.sh,release-next.js,build-index.js,build-pages.js,static-shell.js,asset-hash.js,home-stats.js,moex-watch.py,moex-kw.json,corr-watch.py,corr-watch.json,gadd.sh,exp-skip-add.js,exp-skip-drop.js,skip-log.js} tools/
 cp "$SRC"/test/{test.js,*.sh,*.py} test/; cp "$SRC"/{index.html,llms.txt} .; cp "$SRC"/js/*.js js/; cp "$SRC"/css/*.css css/
 printf '#!/bin/bash\ncat >> "%s/tg.txt"\n' "$W" > "$W/tg.sh"

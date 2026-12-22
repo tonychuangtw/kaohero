@@ -299,6 +299,17 @@ for (const t of ['essay-grade-test.py', 'essay-paste-test.py', 'index-watch-test
   ok(r.status === 0, `test/${t} 通過（${(r.stdout + r.stderr).trim().split('\n').slice(-3).join(' / ')}）`);
 }
 
+// 提交信箱不准是測試用的假信箱（2026-12-22 夜檢：release-test 的設定漏進正式 repo，463 個 commit 掛在 t@example.invalid）
+if (!process.env.RT_PART) {
+  const r = require('child_process').spawnSync('git', ['config', 'user.email'], { cwd: ROOT, encoding: 'utf8' });
+  ok(!/example\.invalid/.test(r.stdout || ''), 'git user.email 是測試用的假信箱：git config user.email "$(git -C ~/TelegramClaude/plans config user.email)"，user.name 同樣改');
+}
+
+// 申論題數對得起來、已有架構的題不留在跳過清單（2026-12-22 夜檢：count 回 1 沒人看到）
+{
+  const r = require('child_process').spawnSync('python3', ['tools/essay-ref.py', 'count'], { cwd: ROOT, encoding: 'utf8', timeout: 120000 });
+  ok(r.status === 0, `essay-ref.py count 對得起來（${(r.stdout + r.stderr).trim().slice(0, 300)}；多出來的鍵用 essay-ref.py drop <鍵…> 刪）`);
+}
 // 流程腳本的情境測試：迷你 repo＋假部署，不連網（2026-12-17 夜檢：沒接進來的那支壞了 4 項沒人知道）
 for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh', 'skip-nonote-test.sh']) {
   const r = require('child_process').spawnSync('bash', [require('path').join(__dirname, t)], { encoding: 'utf8', timeout: 120000 });

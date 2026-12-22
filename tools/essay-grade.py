@@ -123,7 +123,7 @@ def grade(key, roc, n, answer, model='opus', law='', code=''):
 
 def show(g, model):
     o = [f'級距：{g["band"]}%（{model}，練習參考，不是閱卷委員的分數）']
-    if g['band'] == '60–69': o.append('⚠ 接近及格線、不一定及格（試批顯示這一級距偏鬆），以下面漏掉的要點為準。')
+    if g['band'] in ('60–69', '70–79'): o.append('⚠ 批到這一級不代表及格（試批把估約 55 分的卷批到 60–79），以下面漏掉的要點為準。')
     o += ['', '爭點檢核']
     o += [f'・[{i["got"]}] {i["point"]}：{i["why"]}' for i in g['issues']]
     for k, t in (('errors', '寫錯的'), ('missing', '漏掉的'), ('advice', '先改這幾點'), ('ref_errors', '參考架構可能有錯')):
