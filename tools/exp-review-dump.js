@@ -19,6 +19,16 @@ if (a[0] === '--blank') {
   }
   fs.writeFileSync(1, JSON.stringify(out)); process.exit(0);
 }
+if (a[0] === '--order') {   // 複查順序：藥師 → 1 月要考的（醫事各科、初等考）→ 引條號多的 → 其餘 → 待上架；同一段近年的先
+  global.window = {}; require('../js/data/exams.js'); const on = new Map(window.APP_EXAMS.map(e => [e.id, e])), out = [];
+  for (const f of fs.readdirSync(X)) {
+    const pid = f.replace(/\.js$/, ''), e = on.get(pid), ex = load(pid).qs.filter(q => q.exp), m = pid.match(/^[a-z]+-(\d+)-(\d+)/) || [0, 0, 0];
+    if (!ex.length) continue;
+    const law = ex.filter(q => /第\s*\d+(-\d+)?\s*條/.test(q.exp)).length / ex.length;
+    out.push({ pid, stage: !e ? 'held' : /^pha-/.test(pid) ? 'pha' : e.cat === 'medical' || /^chu-/.test(pid) ? 'jan' : law >= .3 ? 'law' : 'rest', y: +m[1] * 10 + Math.min(9, +m[2]) });
+  }
+  out.sort((p, q) => q.y - p.y || (p.pid < q.pid ? -1 : 1)); fs.writeFileSync(1, JSON.stringify(out)); process.exit(0);
+}
 const items = a[0] === '--items' ? JSON.parse(fs.readFileSync(a[1], 'utf8')) : load(a[0]).qs.filter(q => q.exp && !q.void && !q.alt).map(q => ({ pid: a[0], n: q.n }));
 const papers = {}, out = []; let last = null;
 for (const { pid, n } of items) {

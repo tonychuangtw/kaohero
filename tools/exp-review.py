@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """exp-review.py — 詳解總複查／空白題補寫的批次（2026-12-22 主線派工 1222-2143-h5）。
 
-  python3 tools/exp-review.py review --match '^pha-' [--par 6 --max 10] [--push 10] [--limit N] [--apply]   近年的先
+  python3 tools/exp-review.py review --stage pha|jan|law|rest|held [--par 6 --max 10] [--push 30] [--limit N] [--apply]   近年的先
+      pha＝藥師；jan＝1 月要考的（醫事各科、初等考）；law＝三成以上的題引條號；rest＝其餘；held＝待上架
+  python3 tools/exp-review.py check                    抽驗清單；check ok N "備註"、check bad N "pid#n …"（bad 會停下整批）
   python3 tools/exp-review.py review --pids a,b,c      指定卷
   python3 tools/exp-review.py blank  --match '.' [--par 3] [--limit N 批] [--apply]
   python3 tools/exp-review.py blank  --items f.json    指定題 [{pid,n}]
@@ -10,20 +12,25 @@
 外殼跟 exp-worker 同一套：每卷全新 claude -p（Opus、只走訂閱 CLAUDE_CREDIT=off）、只在 brain 跑、本線由 claude 當班才跑、
 每卷前看額度暫停記號與可用記憶體（< MEM_MIN 就等），一卷一個紀錄檔（~/.cache/kaohero/review/<模式>/<卷>.json），重跑自動跳過做完的。
 停：touch ~/.claude/exp-review.stop（做完手上這卷）。紀錄 ~/.claude/exp-review.log。
+每 40 份抽 40 題改動寫成 check/NN.txt 並叫醒本線逐題對原文；有 2 份沒簽就不開新卷。每 --push 分鐘上站一次（一個 commit）。
+沒做完整的卷（停檔、額度、沒寫齊）留 <卷>.part，下次只補盲評，不算做完、不進存疑清單。
 不帶 --apply 只留紀錄，不動題庫。之後補 --apply 重跑同一範圍，會直接套用已有紀錄，不再花額度。
 
 review 一卷三步：① 盲解：先寫自己的答案，才讀正解與現有詳解，逐題找事實錯誤、出改好的整段
   ② 盲評兩次：各一個全新 session，甲乙隨機排、第二次對調，不說哪個是新的
-  ③ 複查＋盲評都說舊的有錯、而且沒有一次說新的有錯才套用，其餘進存疑清單 tools/exp-review-doubts.json
+  ③ 兩次盲評都說舊的有錯、新的沒錯，而且錯在哪有附的條文、題目本身可算、或各家教科書一致的基本事實撐著才套用；
+     要翻書、指引、仿單才能確定的（lit），或改出原文裡找不到的新數字，一律只進存疑清單 tools/exp-review-doubts.json
 blank 一批約 20 題：寫詳解／勘誤／跳過 → 全新 session 審一次，ok 才寫進題庫，其餘維持空白、記進存疑清單。"""
-import argparse, collections, concurrent.futures as cf, datetime, fcntl, importlib.util, json, math, os, random, re, shutil, subprocess, sys, tempfile, threading, time
+import argparse, collections, concurrent.futures as cf, datetime, difflib, fcntl, importlib.util, json, math, os, random, re, shutil, subprocess, sys, tempfile, threading, time
 H = os.path.expanduser('~'); ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
 SH = H + '/TelegramClaude/claude-shared'; ST = os.environ.get('REVIEW_STATE', H + '/.cache/kaohero/review')
 CLAUDE = os.environ.get('EXP_CLAUDE_BIN', SH + '/tools/claude-credit.sh'); MODEL = os.environ.get('EXP_MODEL', 'claude-opus-5-6')
-LOG = H + '/.claude/exp-review.log'; STOP = H + '/.claude/exp-review.stop'; MEM_MIN = int(os.environ.get('MEM_MIN', '3600'))
+LOG = os.environ.get('REVIEW_LOG', H + '/.claude/exp-review.log'); STOP = os.environ.get('REVIEW_STOP', H + '/.claude/exp-review.stop'); MEM_MIN = int(os.environ.get('MEM_MIN', '3600'))
 DOUBTS, HIST = 'tools/exp-review-doubts.json', 'tools/exp-review-log.jsonl'
 TG = SH + '/machines/claudebot500/tg-sessions/tg-send.sh'
-lk = threading.Lock(); GL = threading.Lock(); BLANK_N = 20; FAST = 'EXP_CLAUDE_BIN' in os.environ
+WAKE = SH + '/machines/claudebot500/tg-sessions/tg-wake-line.sh'; CHECK = ST + '/check.json'; EVERY = 40
+HOLD = (80, '2026-12-23 05:30')   # 主線 1222-2157-89：這個時間以前週額度到 80% 就停在卷與卷之間，留給 04:30 每晚檢視
+lk = threading.RLock(); GL = threading.Lock(); BLANK_N = 20; FAST = 'EXP_CLAUDE_BIN' in os.environ
 QUOTA = re.compile(r'usage limit|rate limit|overloaded|login|credit balance|authentication|hit your|Connection (refused|closed|error)', re.I)
 
 def now(f='%m/%d %H:%M'): return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime(f)
@@ -43,6 +50,7 @@ def gate():
     said = ''
     while True:
         if os.path.exists(STOP): return False
+        if FAST: return True
         why = ''
         mem = int(re.search(r'MemAvailable:\s+(\d+)', open('/proc/meminfo').read())[1]) // 1024
         try: until = int(open(H + '/.claude/channels/telegram-kaohero/paused-until').read().strip() or 0)
@@ -61,6 +69,17 @@ def gate():
         if not why: return True
         if why[:6] != said[:6]: log('等：' + why); said = why
         time.sleep(60 if '記憶體' in why else 300)
+def week():
+    """週額度主桶 (%, 那一行的時間)；讀不到回 (None, '')。"""
+    try: x = [l for l in open(H + '/.claude/tg-autoswitch.log') if '主桶' in l][-1]; return int(re.search(r'主桶 (\d+)%', x)[1]), x[:11].replace('-', '/')
+    except Exception: return None, ''
+def opened(): return [c for c in (jload(CHECK) or {}).get('list', []) if c['status'] == 'open']
+def hold():
+    """開新的一卷之前：抽驗沒簽、05:30 前的 80% 門檻。要等回原因，可以開回空字串。"""
+    if len(opened()) >= 2: return f'抽驗第 {"、".join(str(c["id"]) for c in opened())} 份還沒簽'
+    w, _ = week()
+    if now('%Y-%m-%d %H:%M') < HOLD[1] and (w is None or w >= HOLD[0]): return f'週額度 {w}%，05:30 前留給每晚檢視'
+    return ''
 def duty():
     r = run('timeout', '90', 'bash', SH + '/machines/claudebot500/tg-sessions/line-engine.sh', 'kaohero', '--check')
     m = re.search(r'現在由：([a-z]+)', r.stdout); return m[1] if m else ''
@@ -96,7 +115,7 @@ def laws(pairs, mx=50000):
             if used + len(t) > mx: out.append('（其餘條文太長沒附；沒附的不要判錯）'); return '=== 現行條文（全國法規資料庫原文）===\n' + '\n'.join(out)
             used += len(t); out.append(t)
     return '=== 現行條文（全國法規資料庫原文）===\n' + '\n'.join(out)
-def ask(tpl, T, sub, outs, turns):
+def ask(tpl, T, sub, outs, turns, need=(), part=1.0):
     """開一個全新 session；outs＝要寫出的檔名。回 (各檔內容, 用量)。撞額度就等了再試。"""
     p = open('tools/' + tpl, encoding='utf-8').read()
     for k, v in {**sub, 'T': T}.items(): p = p.replace(f'__{k}__', v)
@@ -119,7 +138,8 @@ def ask(tpl, T, sub, outs, turns):
         except Exception: d = {}
         use['sec'] += time.time() - t0; use['calls'] += 1; use['cost'] += d.get('total_cost_usd') or 0; use['out'] += (d.get('usage') or {}).get('output_tokens', 0)
         res = [jload(f'{T}/{o}') for o in outs]
-        if all(isinstance(x, list) for x in res): return res, use
+        got = {x.get('k') for x in res[0] if isinstance(x, dict)} if need and isinstance(res[0], list) else set()   # need＝第一個檔一定要有的題號
+        if all(isinstance(x, list) for x in res) and len(got & set(need)) >= part * len(set(need)): return res, use
         log(f'  {sub.get("TITLE", tpl)} 第 {i + 1} 次沒寫齊：{(se + str(d.get("subtype", "")) + str(d.get("result", ""))[:150])[-250:]}')
         if QUOTA.search(se + str(d.get('result', ''))): time.sleep(900 if not os.path.exists(STOP) else 0)
     return None, use
@@ -134,77 +154,112 @@ def chk(kind, rows):   # 用 set-exp／set-note 驗格式，回 {k: 錯誤}
     return bad
 def qtext(it, k, ans=True): return f'#{k} {it["block"]}' + (f'\n  正解={it["ans"]}' if ans else '') + '\n'
 
+CN = '零一二三四五六七八九'
+def cn(n):
+    if n >= 10000: return str(n)
+    o, z = '', False
+    for u, w in ((1000, '千'), (100, '百'), (10, '十'), (1, '')):
+        d = n // u % 10
+        if d: o += ('零' if z and o else '') + CN[d] + w; z = False
+        else: z = True
+    return o[1:] if o.startswith('一十') else o
+def newnum(old, new, src):
+    """改出來的新數字，在題目、舊詳解、附的條文裡都找不到的（中文數字也算找到）。"""
+    ns = lambda t: set(re.findall(r'(?<![A-Za-zα-ω\d.])(?<![A-Za-z]-)\d+(?:\.\d+)?(?!-[A-Za-z])(?![\d.]*\d)', t)); base = ns(old + src)
+    return sorted(x for x in ns(new) - base if '.' in x or cn(int(x)) not in src)
+def verdict(f, src):
+    """回 (套不套用, 不套用的原因)。"""
+    j = f.get('judge') or []
+    if len(j) != 2 or not all(x['old'] == 'err' and x['new'] == 'ok' for x in j): return False, ''
+    ss = [x.get('src', '') for x in j]
+    if any(x not in ('law', 'calc', 'core') for x in ss): return False, '兩次盲評都說有錯，但要翻書或指引才能確定，沒有原文可對'
+    nn = [] if ss == ['calc', 'calc'] else newnum(f['old'], f['exp'], src)
+    return (False, '改出的新數字在條文與題目裡找不到：' + '、'.join(nn)) if nn else (True, '')
 def review(pid):
-    items = json.loads(run('node', 'tools/exp-review-dump.js', pid).stdout); by = {it['n']: it for it in items}
-    T = tempfile.mkdtemp(prefix='exp-review-', dir=os.environ.get('XDG_RUNTIME_DIR', '/tmp')); use = {}
+    """做完整才回紀錄；沒做完回 None，第一步的結果留在 <卷>.part，下次只補缺的盲評。"""
+    items = json.loads(run('node', 'tools/exp-review-dump.js', pid).stdout); by = {it['n']: it for it in items}; PF = f'{ST}/review/{pid}.part'
+    if not items: return {'pid': pid, 'title': pid, 'at': now('%Y-%m-%d %H:%M'), 'n': 0, 'use': {'cost': 0, 'sec': 0}, 'findings': [], 'ansdiff': []}
+    T = tempfile.mkdtemp(prefix='exp-review-', dir=os.environ.get('XDG_RUNTIME_DIR', '/tmp'))
     try:
-        fs = []
-        for i in range(0, len(items), 25):
-            f = f'{T}/exp-{i // 25 + 1}.txt'; fs.append(f)
-            open(f, 'w', encoding='utf-8').write('\n\n'.join(f'#{it["n"]} 正解={it["ans"]}\n{it["exp"]}' for it in items[i:i + 25]))
-        body = '\n'.join(qtext(it, it['n'], False) for it in items); fig = any(it['figs'] for it in items)
-        lw = laws([(it['block'], it['exp']) for it in items])
-        res, u = ask('review-prompt.md', T, {'TITLE': f'{items[0]["title"]}（{pid}，{len(items)} 題）', 'EXPFILES': '、'.join(fs), 'LAWS': lw, 'QUESTIONS': body,
-            'FIGSTEP': '先在一則回覆裡一次 Read 全部「圖檔：」。圖看不清楚的題 mine 填 ?。' if fig else ''}, ['answers.json', 'findings.json'], 5 if fig else 4)
-        add(use, u)
-        if res is None: return None
-        ansr, fnd = res; mine = {a.get('k'): a for a in ansr}
-        fnd = [f for f in fnd if f.get('k') in by]
-        for f in fnd: f['old'] = by[f['k']]['exp']; f['n'] = f['k']
-        cand = [f for f in fnd if f.get('exp') and f['exp'] != f['old'] and f.get('cat') != '正解存疑']
-        bad = chk('exp', [{'k': f['k'], 'p': {'pid': pid, 'n': f['k'], 'exp': f['exp']}} for f in cand])
-        for f in cand:
-            if f['k'] in bad: f['bad'] = bad[f['k']]
-        cand = [f for f in cand if not f.get('bad')]
+        pt = jload(PF)
+        if pt and any(f['k'] not in by or by[f['k']]['exp'] != f['old'] for f in pt['fnd']): pt = None   # 題庫改過，重做
+        if not pt:
+            use, fs = {}, []
+            for i in range(0, len(items), 25):
+                f = f'{T}/exp-{i // 25 + 1}.txt'; fs.append(f)
+                open(f, 'w', encoding='utf-8').write('\n\n'.join(f'#{it["n"]} 正解={it["ans"]}\n{it["exp"]}' for it in items[i:i + 25]))
+            body = '\n'.join(qtext(it, it['n'], False) for it in items); fig = any(it['figs'] for it in items)
+            res, u = ask('review-prompt.md', T, {'TITLE': f'{items[0]["title"]}（{pid}，{len(items)} 題）', 'EXPFILES': '、'.join(fs), 'LAWS': laws([(it['block'], it['exp']) for it in items]), 'QUESTIONS': body,
+                'FIGSTEP': '先在一則回覆裡一次 Read 全部「圖檔：」。圖看不清楚的題 mine 填 ?。' if fig else ''}, ['answers.json', 'findings.json'], 5 if fig else 4, by, .9)
+            add(use, u)
+            if res is None: return None
+            mine = {a.get('k'): a for a in res[0]}; fnd = [f for f in res[1] if f.get('k') in by]
+            for f in fnd: f['old'] = by[f['k']]['exp']; f['n'] = f['k']
+            cand = [f for f in fnd if f.get('exp') and f['exp'] != f['old'] and f.get('cat') != '正解存疑']
+            bad = chk('exp', [{'k': f['k'], 'p': {'pid': pid, 'n': f['k'], 'exp': f['exp']}} for f in cand])
+            for f in cand: f.update({'bad': bad[f['k']]} if f['k'] in bad else {'flip': random.random() < .5})
+            pt = {'use': use, 'fnd': fnd, 'js': [None, None],
+                  'ansdiff': [{'n': k, 'ans': by[k]['ans'], **{x: a.get(x) for x in ('mine', 'sure', 'key')}} for k, a in mine.items() if k in by and a.get('mine') != by[k]['ans']]}
+            jsave(PF, pt)
+        fnd, use = pt['fnd'], pt['use']; cand = [f for f in fnd if 'flip' in f]
         if cand:
-            flip = {f['k']: random.random() < .5 for f in cand}
+            lw = laws([(by[f['k']]['block'], f['old'] + '\n' + f['exp']) for f in cand])
             def judge(r):
+                if pt['js'][r]: return
                 b = ''
                 for f in cand:
-                    a = (f['old'], f['exp']) if flip[f['k']] ^ (r == 1) else (f['exp'], f['old'])
+                    a = (f['old'], f['exp']) if f['flip'] ^ (r == 1) else (f['exp'], f['old'])
                     b += qtext(by[f['k']], f['k']) + f'--- 甲 ---\n{a[0]}\n--- 乙 ---\n{a[1]}\n\n'
-                return ask('review-judge-prompt.md', T, {'TITLE': f'{pid} 盲評{r + 1}', 'OUT': f'judge{r}.json', 'LAWS': laws([(by[f['k']]['block'], f['old'] + '\n' + f['exp']) for f in cand]), 'QUESTIONS': b}, [f'judge{r}.json'],
-                           4 if any(by[f['k']]['figs'] for f in cand) else 2)
-            with cf.ThreadPoolExecutor(2) as ex: js = list(ex.map(judge, (0, 1)))
-            for r, (res, u) in enumerate(js):
-                add(use, u); m = {x.get('k'): x for x in (res[0] if res else [])}
-                for f in cand:
-                    x = m.get(f['k']) or {}; of = flip[f['k']] ^ (r == 1)   # of：甲＝舊
-                    f.setdefault('judge', []).append({'old': x.get('jia' if of else 'yi', 'none'), 'new': x.get('yi' if of else 'jia', 'none'), 'why': x.get('why', '')})
+                res, u = ask('review-judge-prompt.md', T, {'TITLE': f'{pid} 盲評{r + 1}', 'OUT': f'judge{r}.json', 'LAWS': lw, 'QUESTIONS': b}, [f'judge{r}.json'],
+                             4 if any(by[f['k']]['figs'] for f in cand) else 2, [f['k'] for f in cand])
+                with lk: add(use, u); pt['js'][r] = res and res[0]
+            with cf.ThreadPoolExecutor(2) as ex: list(ex.map(judge, (0, 1)))
+            jsave(PF, pt)
+            if not all(pt['js']): return None
+            for f in cand:
+                f['judge'] = []
+                for r in (0, 1):
+                    x = next(x for x in pt['js'][r] if x.get('k') == f['k']); of = f['flip'] ^ (r == 1)   # of：甲＝舊
+                    f['judge'].append({'old': x.get('jia' if of else 'yi', 'none'), 'new': x.get('yi' if of else 'jia', 'none'), 'src': x.get('src', ''), 'why': x.get('why', '')})
         for f in fnd:
-            j = f.get('judge') or []
-            f['take'] = len(j) == 2 and all(x['old'] == 'err' and x['new'] == 'ok' for x in j)
-        return {'pid': pid, 'title': items[0]['title'], 'at': now('%Y-%m-%d %H:%M'), 'n': len(items), 'use': use, 'findings': fnd,
-                'ansdiff': [{'n': k, 'ans': by[k]['ans'], **{x: a.get(x) for x in ('mine', 'sure', 'key')}} for k, a in mine.items() if k in by and a.get('mine') != by[k]['ans']]}
+            f['take'], w = verdict(f, by[f['k']]['block'] + (lw if cand else '')) if 'flip' in f else (False, '')
+            if w: f['bad'] = w
+            f.pop('flip', None)
+        return {'pid': pid, 'title': items[0]['title'], 'at': now('%Y-%m-%d %H:%M'), 'n': len(items), 'use': use, 'findings': fnd, 'ansdiff': pt['ansdiff']}
     finally: shutil.rmtree(T, ignore_errors=True)
 
 def blank(key, lst):
-    T = tempfile.mkdtemp(prefix='exp-review-', dir=os.environ.get('XDG_RUNTIME_DIR', '/tmp')); use = {}
+    T = tempfile.mkdtemp(prefix='exp-review-', dir=os.environ.get('XDG_RUNTIME_DIR', '/tmp')); PF = f'{ST}/blank/{key}.part'; pt = jload(PF) or {}; use = pt.get('use', {})
     try:
         jsave(T + '/items.json', lst); items = json.loads(run('node', 'tools/exp-review-dump.js', '--items', T + '/items.json').stdout)
         for k, it in enumerate(items, 1): it['k'] = k
         by = {it['k']: it for it in items}; fig = any(it['figs'] for it in items)
-        body = '\n'.join(f'（出自：{it["title"]}）\n' + qtext(it, it['k']) + f'  當時跳過的理由：{it["reason"]}\n' for it in items)
-        res, u = ask('blank-prompt.md', T, {'TITLE': key, 'LAWS': laws([(it['block'], it['reason'] or '') for it in items]), 'QUESTIONS': body}, ['patch.json', 'note.json', 'skip.json'], 3 if fig else 2)
-        add(use, u)
-        if res is None: return None
-        rows = []; day = now('%Y-%m-%d')
-        for kd, a in zip(('exp', 'note', 'skip'), res):
-            for x in a:
-                it = by.get(x.get('k'))
-                if not it or any(r['k'] == it['k'] for r in rows): continue
-                p = {'pid': it['pid'], 'n': it['n'], **({'exp': x.get('exp', '')} if kd == 'exp' else {'note': x.get('note', ''), 'ref': [re.sub(r'\s*第\s*(\d+)\s*條(?:\s*之\s*(\d+))?', lambda m: ' ' + m[1] + ('-' + m[2] if m[2] else ''), str(v)).strip() for v in x.get('ref') or []], 'basis': x.get('basis', ''), 'checked': day} if kd == 'note'
-                     else {'kind': x.get('kind', ''), 'reason': x.get('reason', '')})}
-                rows.append({'k': it['k'], 'way': kd, 'waskind': it['kind'], 'p': p})
-        for kd in ('exp', 'note'):
-            b = chk(kd, [r for r in rows if r['way'] == kd])
-            for r in rows:
-                if r['way'] == kd and r['k'] in b: r['bad'] = b[r['k']]
+        rows = pt.get('rows')
+        if rows is None:
+            body = '\n'.join(f'（出自：{it["title"]}）\n' + qtext(it, it['k']) + f'  當時跳過的理由：{it["reason"]}\n' for it in items)
+            res, u = ask('blank-prompt.md', T, {'TITLE': key, 'LAWS': laws([(it['block'], it['reason'] or '') for it in items]), 'QUESTIONS': body}, ['patch.json', 'note.json', 'skip.json'], 3 if fig else 2)
+            add(use, u)
+            if res is None: return None
+            rows = []; day = now('%Y-%m-%d')
+            for kd, a in zip(('exp', 'note', 'skip'), res):
+                for x in a:
+                    it = by.get(x.get('k'))
+                    if not it or any(r['k'] == it['k'] for r in rows): continue
+                    p = {'pid': it['pid'], 'n': it['n'], **({'exp': x.get('exp', '')} if kd == 'exp' else {'note': x.get('note', ''), 'ref': [re.sub(r'\s*第\s*(\d+)\s*條(?:\s*之\s*(\d+))?', lambda m: ' ' + m[1] + ('-' + m[2] if m[2] else ''), str(v)).strip() for v in x.get('ref') or []], 'basis': x.get('basis', ''), 'checked': day} if kd == 'note'
+                         else {'kind': x.get('kind', ''), 'reason': x.get('reason', '')})}
+                    rows.append({'k': it['k'], 'way': kd, 'waskind': it['kind'], 'p': p})
+            for kd in ('exp', 'note'):
+                b = chk(kd, [r for r in rows if r['way'] == kd])
+                for r in rows:
+                    if r['way'] == kd and r['k'] in b: r['bad'] = b[r['k']]
+            jsave(PF, {'lst': lst, 'rows': rows, 'use': use})
         jd = [r for r in rows if r['way'] != 'skip' and not r.get('bad')]
         if jd:
             b = '\n'.join(qtext(by[r['k']], r['k']) + f'--- 要審的文字 ---\n{r["p"].get("exp") or r["p"].get("note")}\n' for r in jd)
-            res, u = ask('blank-judge-prompt.md', T, {'TITLE': key + ' 審', 'OUT': 'judge.json', 'LAWS': laws([(by[r['k']]['block'], r['p'].get('exp') or r['p'].get('note') or '') for r in jd]), 'QUESTIONS': b}, ['judge.json'], 3 if fig else 2)
-            add(use, u); m = {x.get('k'): x for x in (res[0] if res else [])}
+            res, u = ask('blank-judge-prompt.md', T, {'TITLE': key + ' 審', 'OUT': 'judge.json', 'LAWS': laws([(by[r['k']]['block'], r['p'].get('exp') or r['p'].get('note') or '') for r in jd]), 'QUESTIONS': b}, ['judge.json'], 3 if fig else 2, [r['k'] for r in jd])
+            add(use, u); jsave(PF, {'lst': lst, 'rows': rows, 'use': use})
+            if res is None: return None      # 沒審到的不算做完，下次只補審
+            m = {x.get('k'): x for x in res[0]}
             for r in jd: r['v'] = m.get(r['k'], {}).get('v', 'none'); r['why'] = m.get(r['k'], {}).get('why', '')
         for r in rows: r['take'] = r.get('v') == 'ok'
         return {'pid': key, 'at': now('%Y-%m-%d %H:%M'), 'n': len(items), 'use': use, 'rows': rows, 'missing': [by[k]['pid'] + '#' + str(by[k]['n']) for k in by if not any(r['k'] == k for r in rows)]}
@@ -249,8 +304,10 @@ def _apply(mode, recs):
                 open('tools/exp-skips.json', 'w', encoding='utf-8').write(json.dumps(sk, ensure_ascii=False, indent=ind) + ('\n' if raw.endswith('\n') else ''))
             run('node', 'tools/build-index.js', '--write'); r = run('node', 'test/test.js')
             if r.returncode: back(r.stdout + r.stderr); return []
-            for p in pids:
-                if os.path.isdir('exam/' + p): run('node', 'tools/build-pages.js', '--only', p, '--write')
+            live = [p for p in pids if os.path.isdir('exam/' + p)]
+            if live:
+                r = run('node', 'tools/build-pages.js', '--only', ','.join(live), '--write')
+                if r.returncode: log(f'🔴 {name} 靜態頁重產失敗（題庫照寫）：{(r.stdout + r.stderr)[-250:]}')
         d = jload(DOUBTS, []); d = [x for x in d if (x['pid'], x['n']) not in {(y['pid'], y['n']) for y in db}] + db; jsave(DOUBTS, d)
         with open(HIST, 'a', encoding='utf-8') as h:
           for rec in recs:
@@ -265,10 +322,46 @@ def _apply(mode, recs):
         if r.returncode or c.returncode: log(f'🔴 {name} commit 失敗：{(r.stderr + c.stdout + c.stderr)[-250:]}'); tg(f'🔴 複查批次停下：{name} commit 失敗，看 ~/.claude/exp-review.log'); open(STOP, 'w').close(); return []
         for _ in range(3):
             if run('git', 'push', '-q').returncode == 0: break
-            run('git', 'pull', '--rebase', '-q')
+            run('git', 'pull', '--rebase', '--autostash', '-q')
         else: log(f'🔴 {name} push 失敗'); return recs   # 已 commit，下一批會一起推
         return recs
 
+def diff(a, b):
+    """舊新兩份只印有改的行，改的片段用【】框起來。"""
+    A, B, o = a.split('\n'), b.split('\n'), []
+    for i in range(max(len(A), len(B))):
+        x, y = (A[i] if i < len(A) else ''), (B[i] if i < len(B) else '')
+        if x == y: continue
+        p = q = ''
+        for t, i1, i2, j1, j2 in difflib.SequenceMatcher(None, x, y, False).get_opcodes():
+            p += x[i1:i2] if t == 'equal' else f'【{x[i1:i2]}】' if i2 > i1 else ''; q += y[j1:j2] if t == 'equal' else f'【{y[j1:j2]}】' if j2 > j1 else ''
+        o.append(f'舊 {p}\n新 {q}')
+    return '\n'.join(o)
+def mkcheck(pool):
+    """這 40 份的改動隨機抽 40 題，連原文寫成 check/NN.txt，叫醒本線逐題對。"""
+    c = jload(CHECK) or {'list': []}; i = len(c['list']) + 1; L = _law(); xs = []
+    for mode, key in pool:
+        r = jload(f'{ST}/{mode}/{key}.json') or {}
+        xs += [(mode, r['pid'] if mode == 'review' else x['p']['pid'], x) for x in r.get('findings', r.get('rows', [])) if x['take']]
+    all_ = len(xs); xs = random.sample(xs, min(EVERY, all_)); out = [f'抽驗第 {i} 份：{len(pool)} 份共改 {all_} 題，抽 {len(xs)} 題。逐題對原文，錯 2 題以上 → check bad。']; its = []
+    for mode, pid, x in xs:
+        n = x.get('n') or x['p']['n']; its.append(f'{pid}#{n}'); jsave(f'{ST}/tmp-items.json', [{'pid': pid, 'n': n}])
+        d = json.loads(run('node', 'tools/exp-review-dump.js', '--items', f'{ST}/tmp-items.json').stdout)[0]
+        new = x['exp'] if mode == 'review' else x['p'].get('exp') or x['p'].get('note'); df = diff(x['old'], new) if mode == 'review' else new
+        with _LK: ks = L[0].cited(d['block'] + '\n' + df.replace('【', '').replace('】', ''), L[1])
+        out.append(f'\n===== {pid}#{n} {x.get("cat", x.get("way"))} {"／".join(j.get("src", "") for j in x.get("judge", []))}\n{d["block"]}\n正解={d["ans"]}\n{df}\n理由：{x.get("why", "")}\n'
+                   + ''.join(f'〔{a} {b}〕{L[1][a]["arts"].get(b, "查無此條")[:900]}\n' for a, b in dict.fromkeys(ks) if a in L[1]))
+    p = f'{ST}/check/{i:03d}.txt'; os.makedirs(ST + '/check', exist_ok=True); open(p, 'w', encoding='utf-8').write('\n'.join(out))
+    c['list'].append({'id': i, 'at': now(), 'status': 'open', 'papers': [f'{m}/{k}' for m, k in pool], 'changed': all_, 'items': its, 'file': p}); jsave(CHECK, c); log(f'抽驗第 {i} 份：{all_} 題抽 {len(xs)} → {p}')
+    if not FAST: run('bash', WAKE, 'kaohero', '--say', f'【exp-review 抽驗第 {i} 份】讀 {p}，逐題對原文；全對或錯 1 題（改好它）→ python3 tools/exp-review.py check ok {i} "備註"；錯 2 題以上 → check bad {i} "pid#n …"（會停下整批，再收緊做法、那 40 份整批重核）。有 2 份沒簽批次就不開新卷。')
+def check(a):
+    c = jload(CHECK) or {'list': []}
+    if not a:
+        for x in c['list']: print(x['id'], x['at'], x['status'], f'{len(x["papers"])} 份改 {x["changed"]} 題抽 {len(x["items"])}', x.get('note', ''), x['file'] if x['status'] == 'open' else '')
+        return
+    if a[0] not in ('ok', 'bad') or len(a) < 3: sys.exit('用法：check ok|bad N "備註"')
+    x = next(x for x in c['list'] if x['id'] == int(a[1])); x.update(status=a[0], note=' '.join(a[2:]), signed=now()); jsave(CHECK, c); log(f'抽驗第 {x["id"]} 份 {a[0]}：{x["note"]}')
+    if a[0] == 'bad': open(STOP, 'w').close(); print('整批已叫停；重核這些卷：', ' '.join(x['papers']))
 def stat(mode):
     rs = [jload(f'{ST}/{mode}/{f}') for f in sorted(os.listdir(f'{ST}/{mode}')) if f.endswith('.json')]
     for r in rs:
@@ -278,77 +371,118 @@ def stat(mode):
     if rs: n = sum(r['n'] for r in rs); print(f'合計 {len(rs)} 筆 {n} 題 ${sum(r["use"]["cost"] for r in rs):.2f}（每題 ${sum(r["use"]["cost"] for r in rs) / n:.4f}）')
 
 def main():
+    if sys.argv[1:2] == ['check']: return check(sys.argv[2:])
     ap = argparse.ArgumentParser(); ap.add_argument('mode', choices=['review', 'blank', 'stat']); ap.add_argument('which', nargs='?', default='review')
-    ap.add_argument('--match', default='.'); ap.add_argument('--pids'); ap.add_argument('--items'); ap.add_argument('--par', type=int, default=2); ap.add_argument('--max', type=int, default=0); ap.add_argument('--push', type=int, default=10); ap.add_argument('--limit', type=int, default=0); ap.add_argument('--apply', action='store_true')
+    ap.add_argument('--match', default='.'); ap.add_argument('--pids'); ap.add_argument('--items'); ap.add_argument('--par', type=int, default=2); ap.add_argument('--max', type=int, default=0); ap.add_argument('--stage'); ap.add_argument('--push', type=float, default=30); ap.add_argument('--limit', type=int, default=0); ap.add_argument('--apply', action='store_true')
     a = ap.parse_args()
     if a.mode == 'stat': return stat(a.which)
     if os.uname().nodename != 'claudebot500': sys.exit('只能在 brain 跑（shared.md §12.1）')
-    os.makedirs(f'{ST}/{a.mode}', exist_ok=True); run_l = open(f'{ST}/{a.mode}.lock', 'w')
+    os.makedirs(f'{ST}/{a.mode}', exist_ok=True); isdone = lambda k: (jload(f'{ST}/{a.mode}/{k}.json') or {}).get('applied'); run_l = open(f'{ST}/{a.mode}.lock', 'w')
     try: fcntl.flock(run_l, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except OSError: sys.exit('同一種批次已經在跑')
     if os.path.exists(STOP): os.remove(STOP)
     if a.mode == 'review':
-        pids = a.pids.split(',') if a.pids else sorted((f[:-3] for f in os.listdir('js/data/exam') if re.search(a.match, f[:-3])), key=lambda p: [-int(x) if x.isdigit() else 0 for x in p.split('-')[1:3]] + [p])
-        jobs = [(p, None) for p in pids]
+        pids = a.pids.split(',') if a.pids else [x['pid'] for x in json.loads(run('node', 'tools/exp-review-dump.js', '--order').stdout) if x['stage'] == a.stage] if a.stage else sorted((f[:-3] for f in os.listdir('js/data/exam') if re.search(a.match, f[:-3])), key=lambda p: [-int(x) if x.isdigit() else 0 for x in p.split('-')[1:3]] + [p])
+        jobs = [(p, None) for p in pids if not (a.apply and isdone(p))]
     else:
         lst = json.load(open(a.items)) if a.items else [x for x in json.loads(run('node', 'tools/exp-review-dump.js', '--blank', a.match).stdout)]
         if not a.items:   # 重跑時跳過做過的題
             seen = {(r['p']['pid'], r['p']['n']) for f in os.listdir(f'{ST}/blank') if f.endswith('.json') for r in (jload(f'{ST}/blank/{f}') or {}).get('rows', [])}
             lst = [x for x in lst if (x['pid'], x['n']) not in seen]
-        jobs = [(f'{lst[i]["pid"]}_{lst[i]["n"]}+{len(lst[i:i + BLANK_N])}', lst[i:i + BLANK_N]) for i in range(0, len(lst), BLANK_N)]
-        if not a.items and a.apply:   # 上次寫好還沒進題庫的先補
-            jobs = [(x[:-5], None) for x in sorted(os.listdir(f'{ST}/blank')) if x.endswith('.json') and not (jload(f'{ST}/blank/{x}') or {}).get('applied')] + jobs
+        pre = []
+        if not a.items:           # 先接：審到一半的（.part）、寫好還沒進題庫的
+            D = f'{ST}/blank'; pre = [(x[:-5], (jload(f'{D}/{x}') or {}).get('lst')) for x in sorted(os.listdir(D)) if x.endswith('.part')]
+            half = {(y['pid'], y['n']) for _, l in pre for y in l or []}; lst = [x for x in lst if (x['pid'], x['n']) not in half]
+            if a.apply: pre += [(x[:-5], None) for x in sorted(os.listdir(D)) if x.endswith('.json') and not isdone(x[:-5])]
+        jobs = []
+        for i in range(0, len(lst), BLANK_N):
+            k = f'{lst[i]["pid"]}_{lst[i]["n"]}+{len(lst[i:i + BLANK_N])}'
+            while os.path.exists(f'{ST}/blank/{k}.json') and not a.items: k += 'b'     # 上次漏寫的題重排，檔名撞到舊紀錄就換名
+            jobs.append((k, lst[i:i + BLANK_N]))
+        jobs = pre + jobs
     if a.limit: jobs = jobs[:a.limit]
-    t0 = time.time(); last = [t0]; tot = collections.Counter(); usd = [0.0]
-    log(f'開跑 {a.mode} {len(jobs)} 份、{a.par} 條、{"套用" if a.apply else "只留紀錄"}')
-    pend, cats, al, fl = [], collections.Counter(), threading.Lock(), threading.Lock()
-    word = '藥師詳解複查' if a.mode == 'review' and all(p.startswith('pha-') for p, _ in jobs) else '詳解複查' if a.mode == 'review' else '空白題補寫'
-    prog = lambda: f'{tot["份"]}／{len(jobs)} 份、看 {tot["題"]} 題、改 {tot["改"]} 題（已上站 {tot["上"]}）、存疑或沒過審 {tot["疑"]}、失敗 {tot["失敗"]}' + (f'；最常錯在：{"、".join(f"{k} {v}" for k, v in cats.most_common(3))}' if cats else '')
-    if a.apply: tg(f'📝 {now()} {word}開跑：{len(jobs)} 份，先 {a.par} 條、記憶體夠加到 {max(a.par, a.max)} 條，每滿 {a.push} 份上站一次。之後每兩小時報一次。')
-    def flush(least):
-        with fl:
-            with al: rs = pend[:] if len(pend) >= least else []; del pend[:len(rs)]
-            if not rs: return
-            for rec in apply(a.mode, rs):
-                rec['applied'] = now('%Y-%m-%d %H:%M'); jsave(f'{ST}/{a.mode}/{rec["pid"]}.json', rec); tot['上'] += sum(x['take'] for x in rec.get('findings', rec.get('rows')))
-            bad = [r['pid'] for r in rs if not r.get('applied')]
-            if bad: tot['失敗'] += len(bad); log(f'🔴 沒寫進題庫（紀錄還在，重跑會再試）：{"、".join(bad)}')
+    if not jobs: return log(f'{a.mode} {a.stage or a.match}：沒有要做的')
+    t0 = time.time(); tot = collections.Counter(); usd = [0.0]; w0 = week()[0]
+    word = {'pha': '藥師詳解複查', 'jan': '1 月考科詳解複查', 'law': '法規科目詳解複查', 'rest': '其餘科目詳解複查', 'held': '待上架卷詳解複查'}.get(a.stage, '詳解複查') if a.mode == 'review' else '空白題補寫'
+    log(f'開跑 {word} {len(jobs)} 份、{a.par} 條、{"套用" if a.apply else "只留紀錄"}')
+    pend, cats, al, over = [], collections.Counter(), threading.Lock(), threading.Event()
+    prog = lambda: f'{tot["份"]}／{len(jobs)} 份、看 {tot["題"]} 題、改 {tot["改"]} 題（已上站 {tot["上"]}）、存疑 {tot["疑"]}' + (f'、失敗 {tot["失敗"]}' if tot['失敗'] else '') + (f'；最常錯在：{"、".join(f"{k} {v}" for k, v in cats.most_common(3))}' if cats else '')
+    if a.apply: tg(f'📝 {now()} {word}開跑：{len(jobs)} 份，先 {a.par} 條、記憶體夠加到 {max(a.par, a.max)} 條，每 {a.push:.0f} 分鐘上站一次。之後每兩小時報一次。')
+    def flush():
+        with al: rs = pend[:]; del pend[:]
+        if not rs: return
+        for rec in apply(a.mode, rs):
+            rec['applied'] = now('%Y-%m-%d %H:%M'); jsave(f'{ST}/{a.mode}/{rec["pid"]}.json', rec); tot['上'] += sum(x['take'] for x in rec.get('findings', rec.get('rows')))
+        bad = [r['pid'] for r in rs if not r.get('applied')]
+        if bad: tot['失敗'] += len(bad); log(f'🔴 沒寫進題庫（紀錄還在，重跑會再試）：{"、".join(bad)}'); tg(f'⚠️ {word}有 {len(bad)} 份沒寫進題庫，看 ~/.claude/exp-review.log')
+    def note20():
+        """藥師頭 20 卷的花費與週額度，記進回收單（主線估重置時間用）。"""
+        c = jload(CHECK) or {'list': []}
+        if a.stage != 'pha' or c.get('r20') or not a.apply: return
+        rs = sorted((r for r in (jload(f'{ST}/review/{x}') for x in os.listdir(f'{ST}/review') if x.startswith('pha-') and x.endswith('.json')) if r and r['at'] >= '2026-12-22 21:58'), key=lambda r: r['at'])[:20]
+        w, at = week()
+        if len(rs) < 20 or at <= rs[-1]['at'][5:].replace('-', '/'): return      # 等額度紀錄更新到第 20 卷之後
+        m = f'藥師頭 20 卷（{rs[0]["at"][11:]}～{rs[-1]["at"][11:]}）US${sum(r["use"]["cost"] for r in rs):.2f}、{sum(r["n"] for r in rs)} 題改 {sum(f["take"] for r in rs for f in r["findings"])} 題；週額度主桶 {w0}% → {w}%（{at} 讀，含其他線的用量）'
+        run(SH + '/tools/dispatch/receipt', '1222-2157-89', '進度', '--eta', '12/31', m); log(m); c = jload(CHECK) or {'list': []}; c['r20'] = m; jsave(CHECK, c)
+    def ticker():
+        lf = lr = time.time()
+        while not over.wait(20):
+            try:
+                if a.apply and time.time() - lf > a.push * 60: lf = time.time(); flush()
+                if a.apply and time.time() - lr > 7200: lr = time.time(); tg(f'📝 {now()} {word}進度：{prog()}')
+                note20()
+            except Exception as e: log(f'🔴 定時工作例外：{e!r}')
+    def halt(why): open(STOP, 'w').close(); log(why); tg(f'⏸ {word}停下：{why}')
     def one(job):
         key, lst = job; f = f'{ST}/{a.mode}/{key}.json'; rec = jload(f)
         try:
             if rec is None:
-                if os.path.exists(STOP): return
-                if duty() not in ('claude', ''): open(STOP, 'w').close(); log('本線不是 claude 當班，停下'); tg('⏸ 複查批次停下：本線當班換成別家，這支只用 claude'); return
+                if duty() not in ('claude', ''): return halt('本線當班換成別家，這支只用 claude')
                 s0 = time.time(); rec = review(key) if a.mode == 'review' else blank(key, lst)
                 if rec is None:
-                    if not os.path.exists(STOP): tot['失敗'] += 1; log(f'{key} 失敗，這次沒做成')
+                    if not os.path.exists(STOP): tot['失敗'] += 1; tot['連敗'] += 1; log(f'{key} 沒做完，留著下次補')
+                    if tot['連敗'] >= 5 and not os.path.exists(STOP): halt('連續 5 份失敗，看 ~/.claude/exp-review.log')
                     return
-                rec['wall'] = round(time.time() - s0); jsave(f, rec); usd[0] += rec['use']['cost']
+                tot['連敗'] = 0; rec['wall'] = round(time.time() - s0); jsave(f, rec); usd[0] += rec['use']['cost']
+                if os.path.exists(f[:-5] + '.part'): os.remove(f[:-5] + '.part')
                 fs = rec.get('findings', rec.get('rows')); log(f'{key} {rec["n"]} 題 報 {len(fs)} 取 {sum(x["take"] for x in fs)} ${rec["use"]["cost"]:.2f} {rec["wall"] / 60:.1f} 分')
+                if a.apply or FAST:
+                    with al:
+                        c = jload(CHECK) or {'list': []}; c.setdefault('pool', []).append([a.mode, key]); full = c['pool'] if len(c['pool']) >= EVERY else []
+                        if full: c['pool'] = []
+                        jsave(CHECK, c)
+                        if full: mkcheck(full)
             fs = rec.get('findings', rec.get('rows'))
             with al:
                 tot['份'] += 1; tot['題'] += rec['n']; tot['改'] += sum(x['take'] for x in fs); tot['疑'] += sum(not x['take'] and x.get('way') != 'skip' for x in fs)
                 cats.update(x['cat'] for x in fs if x['take'] and 'cat' in x)
                 if a.apply and not rec.get('applied'): pend.append(rec)
-            flush(a.push)
-        except Exception as e: tot['失敗'] += 1; log(f'{key} 例外：{e!r}')
-        if a.apply and time.time() - last[0] > 7200: last[0] = time.time(); tg(f'📝 {now()} {word}進度：{prog()}')
-        if tot['失敗'] >= 5 and not os.path.exists(STOP): open(STOP, 'w').close(); tg('⚠️ 複查批次累計 5 次失敗，先停，看 ~/.claude/exp-review.log')
-    q = collections.deque(jobs)
+        except Exception as e:
+            tot['失敗'] += 1; tot['連敗'] += 1; log(f'{key} 例外：{e!r}')
+            if tot['連敗'] >= 5 and not os.path.exists(STOP): halt('連續 5 份失敗，看 ~/.claude/exp-review.log')
+    q = collections.deque(jobs); said = ['']
     def worker(i):
         while i >= a.par:             # 第 par+1 條起：跑滿 10 分、記憶體還有 5 GB 以上才加入
             if not q or os.path.exists(STOP): return
             if time.time() - t0 > 600 + 60 * (i - a.par) and int(re.search(r'MemAvailable:\s+(\d+)', open('/proc/meminfo').read())[1]) > 5000 * 1024: log(f'加開第 {i + 1} 條'); break
             time.sleep(30)
         while not os.path.exists(STOP):
+            w = '' if FAST else hold()
+            if w:
+                with al:
+                    if w != said[0]: said[0] = w; log('不開新卷：' + w)
+                if not q: return
+                time.sleep(60); continue
+            said[0] = ''
             try: job = q.popleft()
             except IndexError: return
             one(job)
-    ts = [threading.Thread(target=worker, args=(i,)) for i in range(max(a.par, a.max))]
+    ts = [threading.Thread(target=worker, args=(i,)) for i in range(max(a.par, a.max))]; tk = threading.Thread(target=ticker); tk.start()
     for t in ts: t.start()
     for t in ts: t.join()
-    flush(1)
-    s = f'{a.mode} {"停下" if os.path.exists(STOP) else "收工"}：{prog()} ${usd[0]:.2f} {(time.time() - t0) / 60:.0f} 分'; log(s)
-    if a.apply: tg(f'📝 {now()} {word}{"停下" if os.path.exists(STOP) else "做完"}：{prog()}')
-    if os.path.exists(STOP): sys.exit(3)
+    over.set(); tk.join()
+    if a.apply: flush()
+    st = os.path.exists(STOP); log(f'{word} {"停下" if st else "收工"}：{prog()} ${usd[0]:.2f} {(time.time() - t0) / 60:.0f} 分')
+    if a.apply: tg(f'📝 {now()} {word}{"停下" if st else "做完"}：{prog()}')
+    if st: sys.exit(3)                # 3＝被叫停（exp-review-all.sh 收成 0，不讓 systemd 記失敗）
 if __name__ == '__main__': main()
