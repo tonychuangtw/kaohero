@@ -679,7 +679,11 @@ window.APP_EXAM_PAPERS['jud-108-1-judb002'] = {
     "The ratio of the number of neurons relative to the size of an animal’s body can indicate how smart the animal is."
    ],
    "psg": "Researchers at Vanderbilt University decided to find out how intelligent various animals are. To rightly compare brain power in 【species】, it isn’t enough to weigh brain tissue. You must take into account the brain relative to the organism’s size. But this may fall short of evaluating actual intelligence.\nNeuroscientist Suzana Herculano-Houzel said, “I believe the absolute number of neurons an animal has determined the richness of their internal mental state and their ability to predict what is about to happen in their environment based on past experience.” She and her colleagues found that meat eaters have about the same number of neurons as plant eaters. That means plant eaters need as much brain power to escape from predators as meat eaters need to catch them. How do cats and dogs measure up? Previous findings had cats ahead at 300 million neurons to dogs roughly 160 million. In this latest study, however, dogs were on top, with 530 million neurons to cats 250 million. Just for comparison, humans have around 16 billion such neurons. Even so, dogs were way above other meat eaters in the brain power department.\nHaving a bigger brain has a downside, researchers have found. “Meat eating is largely considered a problem-solver in terms of energy,” Herculano-Houzel said, “but in retrospect, it is clear that meat eating animals must impose a delicate balance between how much brain and body a species can afford.” This may be why you often see large predators like lions and bears dozing.",
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)，但與文章內容衝突。\n(D) 說「神經元數量相對於體型的比例」可看出聰明程度，文中從未提出這個比例。第一段談的是「腦」相對於體型，還說這樣可能不足以評估智力；第二段學者主張的是神經元的「絕對數量」（the absolute number of neurons），貓狗與人的比較用的也都是總數。\n依文意，(B) 以神經元數量衡量智力、不分草食或肉食，最接近主旨，只是 absolute measure 的說法稍強。\n考生練習時請以第二段學者的主張為主旨依據，不必硬記 (D)。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "題目矛盾"
   },
   {
    "n": 48,

@@ -603,7 +603,8 @@ window.APP_EXAM_PAPERS['vet-109-1-vet2'] = {
     "zeranol",
     "ergonovine"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) altrenogest 是口服有效的合成黃體素（progestogen），藉由對下視丘—腦下垂體的負回饋抑制 LH 的波動性分泌與排卵前 LH 峰，使動物持續處於「助孕素優勢」的生理狀態，等同把黃體期延長；臨床即用於母豬、母馬的發情同期化與延後發情，停藥後同步出現發情。\n❌ (A) estradiol 為雌激素。確有文獻指出母豬在配種後第 11～15 天連續投予高劑量雌激素，可干擾子宮內膜 PGF2α 的脈衝釋放而造成假孕、黃體持續存在——但那是誘發病理性持久黃體的實驗（或濫用）條件；一般劑量下雌激素反而促進子宮 PGF2α 分泌與發情表現，是縮短而非延長黃體期的藥，故不如 B 恰當。\n❌ (C) zeranol 屬 resorcylic acid lactone 類、具雌激素活性的生長促進用植入劑，作用在促進增重與飼料效率，對黃體壽命沒有維持作用。\n❌ (D) ergonovine（麥角新鹼）為麥角生物鹼，作用標的是子宮平滑肌，用於產後子宮收縮、止血與胎衣排出，與卵巢黃體功能無關。\n📚 出處：Riviere & Papich《Veterinary Pharmacology and Therapeutics》〈Drugs Affecting Reproduction（生殖系統用藥）〉章。"
   },
   {
    "n": 43,
@@ -714,7 +715,11 @@ window.APP_EXAM_PAPERS['vet-109-1-vet2'] = {
     "metronidazole",
     "benzylpenicillin"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)。benzylpenicillin 含羧酸基（pKa 約 2.7），的確是弱酸而非有機鹼；但 (B) ivermectin 是不具可質子化鹼性氮的中性大環內酯，在藥物酸鹼分類上同樣不屬於有機鹼。四個選項中只有 erythromycin（含二甲胺基糖，明確為有機鹼）與 metronidazole（咪唑環，弱鹼）可歸入鹼性藥物，B、D 都符合題幹「不屬於有機鹼」，本題存在兩個同樣正確的答案。考生作答仍以 (D) 為準（出題者應是要與「弱酸」作對照），但觀念上務必記得 ivermectin 屬中性藥物，不會因為尿液酸鹼而出現離子捕捉現象。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "教科書"
   },
   {
    "n": 51,
@@ -755,7 +760,8 @@ window.APP_EXAM_PAPERS['vet-109-1-vet2'] = {
     "kanamycin",
     "gentamicin"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) plazomicin 是以 sisomicin 為骨架半合成的新一代（next-generation）胺基醣苷，其側鏈修飾使多數細菌的胺基醣苷修飾酵素（AME）無法作用，因此對許多對 gentamicin、amikacin 已抗藥的腸內菌（含部分 CRE）仍有效；設計上採每日一次高劑量短療程併治療藥物監測，臨床試驗中腎毒性、耳毒性的發生率低於傳統胺基醣苷，符合題幹「新一代且不良反應較少」的雙重條件（惟仍保有腎毒性警語，使用中仍須監測腎功能與血中濃度）。\n❌ (A) streptomycin 是最早的胺基醣苷（第一代），以第八對腦神經前庭支毒性著稱，並非新一代藥物。\n❌ (C) kanamycin 同屬早期胺基醣苷，腎毒性與耳毒性明顯，加上抗藥性普遍，臨床上多已被取代。\n❌ (D) gentamicin 屬第二代，雖仍是獸醫常用藥，但近端腎小管壞死與耳毒性正是其主要劑量限制毒性，不符「不良反應較少」。\n📚 出處：Riviere & Papich《Veterinary Pharmacology and Therapeutics》〈Aminoglycoside Antibiotics（胺基醣苷類）〉章。"
   },
   {
    "n": 54,
@@ -796,7 +802,8 @@ window.APP_EXAM_PAPERS['vet-109-1-vet2'] = {
     "Tulathromycin主要用於慢性結腸炎或炎症性腸病",
     "Tylosin可添加於飼料中作為生長促進劑"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 此敘述錯誤。tulathromycin 是單劑長效的巨環類（triamilide），核准用途在於牛呼吸道疾病（BRD）、豬呼吸道疾病及牛趾間壞死桿菌症等，給藥一次即可維持多日肺組織濃度；用於犬慢性結腸炎或炎症性腸病的巨環類是 tylosin，兩者被張冠李戴。\n❌ (A) 敘述正確，故不是答案：巨環類與核糖體 50S 次單元結合，抗菌範圍以革蘭氏陽性好氧菌與厭氧菌、以及黴漿菌等為主，一般革蘭氏陰性桿菌因外膜通透性差而多屬天然抗藥。\n❌ (B) 敘述正確：幼駒 Rhodococcus equi 肺炎傳統以 erythromycin 併 rifampin 治療，azithromycin（或 clarithromycin）因半衰期長、細胞內與肺泡巨噬細胞內濃度高、給藥次數少且腹瀉與高熱等副作用較輕，可作為替代。\n❌ (D) 敘述正確：藥理學教科書長期把 tylosin 列為可添加於飼料的生長促進劑；惟我國實際可否添加，須以《動物用藥品使用準則》第 4 條授權之附件二「含藥物飼料添加物使用規範」所列品目為限，題目問的是藥物特性而非現行准用清單，故 D 不是錯誤敘述。\n📚 出處：Riviere & Papich《Veterinary Pharmacology and Therapeutics》〈Macrolide Antibiotics〉章；《動物用藥品使用準則》第 4 條。"
   },
   {
    "n": 57,
@@ -837,7 +844,11 @@ window.APP_EXAM_PAPERS['vet-109-1-vet2'] = {
     "使用於反芻動物易造成瘤胃菌相轉為革蘭氏陽性菌",
     "心臟毒性常與細胞內鈣離子濃度增加有關"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)。(C) 確為錯誤敘述——monensin 等離子載體主要抑制革蘭氏陽性瘤胃菌，使菌相轉向革蘭氏陰性菌，藉此提高丙酸比例、減少甲烷與乳酸生成，並非使菌相轉為陽性菌。問題在於 (A)「屬於鹼性」同樣是錯的：飼料用離子載體屬單羧酸聚醚類抗生素，分子帶羧基呈酸性，商品多以鈉鹽（monensin sodium）供應，不會被歸為鹼性藥物。本題因此出現兩個錯誤敘述。作答時選 (C)（這是教科書最常考的核心概念），同時記住 (B) 飼料添加控制球蟲與 (D) 心毒性與細胞內鈣離子增加有關均屬正確，並把離子載體的化學歸類記成聚醚羧酸而非鹼。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "題目矛盾"
   },
   {
    "n": 60,
@@ -976,7 +987,11 @@ window.APP_EXAM_PAPERS['vet-109-1-vet2'] = {
     "可用來殺滅池塘中魚類",
     "可使用於爬蟲類"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)。rotenone 不建議用於爬蟲類（對魚、貓及幼齡動物毒性亦高），這點成立；但 (A)「為植物根部的生物鹼」在化學分類上也是錯的：rotenone 分子不含氮，屬類黃酮（isoflavonoid）衍生的 rotenoid，雖確實由魚藤（Derris、Lonchocarpus）等植物的根部萃取，卻不是生物鹼。本題等於有兩個「不是 rotenone 特性」的敘述。作答時仍選 (D)，但化學歸類要記成 rotenoid 而非 alkaloid；(B) 可殺蝨、(C) 可作池塘滅魚劑（魚藤精、清除雜魚）則是其公認用途。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "教科書"
   },
   {
    "n": 70,
