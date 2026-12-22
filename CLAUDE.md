@@ -367,6 +367,7 @@ node tools/set-note.js patch.json --write    # 線本體寫好後寫入；note-b
 ```
 
 - 格式檢查在 `tools/set-note.js`：開頭 ⚠、要明講官方答案、40～400 字、最多 4 行、不准用 ✅❌📚；`ref`（依據法條，與法規無關填 `[]`）與 `checked`（查證日）必填。
+- **`ref` 空的一定要填 `src`**（書名章節、網址或算式，2026-12-23 起沒有就存不進去），`basis` 也要跟著選；有 `q.exp` 的題要先刪 exp。替舊勘誤補出處：`python3 tools/note-src.py list|run|apply --write`（apply 自己拿提交鎖）；查不到出處就撤回，官方答案其實成立就改寫詳解
 - 前端畫在 `js/app.js` 的「尚未撰寫詳解」那一支，樣式 `.fb-note`（虛線框，刻意跟詳解長得不一樣）。
 - **`note` 不算「自撰詳解」**，首頁與卷卡片的數字只數 `q.exp`。
 - ⚠ **勘誤候選清不到 0 是正常的**：剩下的題模型判定不該寫（多半是轉檔毀損），它們永遠留在候選裡。
@@ -458,7 +459,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 - ⚠️ 金額一律以後端方案表為準，不接受前端傳的金額；回呼會比對 `TradeAmt` 與訂單金額
 - ⚠️ CheckMacValue 錯的話綠界只回「CheckMacValue Error」，不會說錯在哪。算法已用官方文件的範例值
   釘在 `test/kgh-pay-test.js`，改動那段之後一定要跑：`node test/kgh-pay-test.js`
-- 驗整條流程：`node test/kgh-pay-test.js`（32 項）；要真的打綠界測試環境就把 `buildCheckout` 產的
+- 驗整條流程：`node test/kgh-pay-test.js`；要真的打綠界測試環境就把 `buildCheckout` 產的
   表單 POST 到 `https://payment-stage.ecpay.com.tw/Cashier/AioCheckOut/V5`，回「選擇支付方式」頁就是對的
 
 ## 申論靜態頁（2026-10-04）
@@ -518,7 +519,10 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 - **寫詳解順序**（`exp-next.js`，12/09 #2A）：已上架卷的空白題最先 → 七天內上架 → 零星卷 → 其餘（心理師在 preparing 最前）
 - **每週例行**：`kaohero-weekly-review.timer` 每週日台北 09:30 叫醒本線，照 PROGRESS.md 的【例行】做；平常 STATUS 可以是 blocked，派工照樣叫得醒。空白題複查（#YKUA）12/22 起併進下面的詳解總複查，不再每週補
 - **詳解複查／空白題補寫 `tools/exp-review.py`**（2026-12-22 Tony 選 B）：先盲解再對現有詳解 → 換位置盲評兩次 → 兩次都說舊的錯、新的對，而且錯處有條文原文、題目可算或各科一致的基本事實撐著才改；要翻書或指引才能確定的先進 `tools/exp-review-doubts.json`，那一段跑完由 `verify` 上網查：仿單、主管機關、指引、教科書或 PubMed 有一句直接寫到、而且程式在那頁真的找得到那句，才改（網址與原句留在 `tools/exp-review-log.jsonl`）；來源支持舊的就移出，查不到才留。12/22 試 30 題：改 25、改錯 0、每題約 US$0.21。
-  用法、停法、抽驗都在檔頭與 `exp-review-all.sh`；改完跑 `python3 test/exp-review-test.py`
+  用法、停法、抽驗都在檔頭與 `exp-review-all.sh`；改完跑 `python3 test/exp-review-test.py`（它自己拿提交鎖，持鎖中跑會互等卡死）
+  - 抽驗單要用 `check ok|bad N` 簽，沒簽的卷 `release-next.js` 不讓上架；`check open` 是立刻開一張新單，不是查詢，看清單讀 `~/.cache/kaohero/review/check.json`
+  - 訊息有「safeguards flagged」：換 Opus 5.5 試一次，再擋就進 `blocked.json`、不重送、問 Tony（取代下一條的「重試到 3 次」）。⛔ 不改寫題目或提示詞去閃
+  - 改 index.html、app.js 這些站台檔也要先拿 `~/.cache/kaohero-exp-commit.lock`：12/23 沒拿，批次看到沒提交的檔，約 60 份當輪沒套用
   - log「沒寫齊：success… safeguards flagged this message」（獸醫病原、毒物類的卷會遇到）＝模型安全過濾誤擋，腳本同卷自動重試到 3 次，12/22 前兩卷都在第 3 次寫完；三次都擋就留到下次執行，不是當掉
   週額度分段只擋「開新的一卷」，規則在 `cap()`；log「不開新卷：週額度 N%，上限 M%」是在等，不是當掉
   - ⚠ 停檔、額度、逾時讓盲評沒做完的卷只留 `<卷>.part`，下次補盲評。12/22 第一版直接存成做完，20 題沒人評過就進了存疑清單（症狀：log「報 5 取 0」整排、盲評全是 none）
@@ -547,6 +551,8 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 
 ## 其他
 
+- **Clarity**：站內換頁不重新載入，停錄與遮蔽要在換頁當下做；改 `js/clarity.js` 或 `render()` 後跑 `node test/clarity-leak.mjs`（約 25 秒，離開碼 1＝有漏）
+- `exp-skip-drop.js` 會一起改 `tools/exp-skip-log.json`，提交時兩個檔都要 add
 - **改 js／css 要換版本號**：`node tools/asset-hash.js --write` 依內容雜湊改掉 index.html loader 與靜態頁外殼的 `?v=`（`--check` 只檢查，已接進 `test/test.js`）。別手改版本號
 - **提交腳本的 git add 一律用 `bash tools/gadd.sh <路徑…>`**：不存在的路徑跳過（直接 `git add` 帶到一個不存在的檔就整批失敗，10/04、12/15、12/20 clarity.js 三次）；`test/test.js` 也會擋「頁面引用了 js／css 但沒 git add」
 - **流量量法自測**：`bash tools/hit-selftest.sh`（約 1.5 分，無頭瀏覽器從站外走藥師五頁，查 kgh_hits 有沒有記到；測試訪客 referrer 是 127.0.0.1，traffic.py 自動排除）
