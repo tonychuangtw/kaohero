@@ -57,7 +57,7 @@ set -u
 ROOT="${EXP_ROOT:-$HOME/TelegramClaude/kaoguhero}"   # EXP_ROOT／EXP_TGSEND／EXP_STATE 只給測試用（複製的 repo、不送 TG）
 CLAUDE="${EXP_CLAUDE_BIN:-$HOME/TelegramClaude/claude-shared/tools/claude-credit.sh}"   # 帶 CLAUDE_CREDIT=off＝只走訂閱、帳本照記；內部仍走 ~/bin/claude shim，不搶 kaohero 線的 bot
 export CLAUDE_CREDIT_TAG=kaohero-exp-worker
-MODEL="${EXP_MODEL:-claude-opus-5-5}"
+MODEL="${EXP_MODEL:-claude-opus-5-6}"
 ENGINE=""; REMOTE=0                    # 由 pick_engine 填：claude | codex | agy（試跑另有 deepseek | openai）
 LINE_ENGINE="${EXP_LINE_ENGINE:-$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/line-engine.sh}"
 AGY_HOST="${EXP_AGY_HOST:-tonychuangtw@192.168.1.173}"

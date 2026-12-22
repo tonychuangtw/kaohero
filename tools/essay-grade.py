@@ -9,7 +9,7 @@
   --no-save 不存檔（測試用）；--dir <目錄> 換存檔目錄（測試用，test/essay-grade-test.py）。"""
 import argparse, hashlib, importlib.util, json, os, re, subprocess, sys, tempfile
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MODELS = {'opus': 'claude-opus-5-5', 'sonnet': 'claude-sonnet-5-5'}
+MODELS = {'opus': 'claude-opus-5-6', 'sonnet': 'claude-sonnet-5-6'}
 def pid(src):   # 同 js/essay-write.js 的 paperId
     return '_'.join((re.search(rf'[?&]{k}=([^&]+)', src) or [0, ''])[1] for k in ('code', 'c', 's'))
 BANDS = ['0–29', '30–44', '45–59', '60–69', '70–79', '80–100']

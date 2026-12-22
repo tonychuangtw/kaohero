@@ -25,7 +25,7 @@ ROOT="$HOME/TelegramClaude/kaoguhero"
 CLAUDE="$HOME/TelegramClaude/claude-shared/tools/claude-credit.sh"   # 帶 CLAUDE_CREDIT=off＝只走訂閱、帳本照記；內部仍走 ~/bin/claude shim，不搶 kaohero 線的 bot
 export CLAUDE_CREDIT_TAG=kaohero-essay-ref-batch
 export CLAUDE_CREDIT=off   # 2026-11-08 Tony TG 3836／3837（shared.md §11）：人工啟動的大批次一律訂閱，不碰 API 贈額、不自動改走 OpenAI
-MODEL="${REF_MODEL:-claude-opus-5-5}"
+MODEL="${REF_MODEL:-claude-opus-5-6}"
 # 當班 gemini（agy）→ ssh 到 runner 用 Gemini flash 寫（Google AI Pro 訂閱，不吃 Claude 額度）。
 # 法律科目不給 flash 寫：agy 批次請搭 ESSAY_SCOPE=nolaw，claude 批次搭 ESSAY_SCOPE=law，兩支可同時跑（科目不重疊）
 # 當班 codex → ssh 到 runner 用 codex exec（ChatGPT 訂閱，模型 REF_CODEX_MODEL，預設 gpt-5.6-sol）。跟 agy 一樣不准寫條號、只寫 nolaw
