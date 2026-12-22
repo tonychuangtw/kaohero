@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
     "protamine 能有效控制 warfarin 所造成的出血"
    ],
    "a": 1,
-   "exp": "✅ (B) 敘述正確。部分第三代頭孢菌素（如 cefoperazone、cefotetan 等含 N-methylthiotetrazole 側鏈者）會干擾維生素 K 的循環利用，加上廣效抗生素殺死腸道產維生素 K 的菌叢，兩者都會增強 warfarin 的抗凝血作用而升高 INR。\n❌ (A) 活化 antithrombin III 的是肝素；warfarin 的機制是抑制維生素 K 環氧化物還原酶（VKORC1），阻斷第 II、VII、IX、X 因子的 γ-羧化。\n❌ (C) warfarin 可通過胎盤，第一孕期會造成胎兒 warfarin 症候群（鼻樑塌陷、骨骺點狀鈣化），孕婦禁用，需要抗凝時改用不過胎盤的肝素。\n❌ (D) protamine 中和的是肝素；warfarin 過量出血應給維生素 K1，出血嚴重時再加凝血酶原複合物濃縮劑（PCC）或新鮮冷凍血漿。\n📚 出處：口服抗凝血劑的機制、交互作用與解毒劑，Katzung《Basic & Clinical Pharmacology》抗凝血藥章節。"
+   "exp": "✅ (B) 敘述正確。部分第三代頭孢菌素（如含 N-methylthiotetrazole 側鏈的 cefoperazone）會干擾維生素 K 的循環利用，加上廣效抗生素殺死腸道產維生素 K 的菌叢，兩者都會增強 warfarin 的抗凝血作用而升高 INR。\n❌ (A) 活化 antithrombin III 的是肝素；warfarin 的機制是抑制維生素 K 環氧化物還原酶（VKORC1），阻斷第 II、VII、IX、X 因子的 γ-羧化。\n❌ (C) warfarin 可通過胎盤，第一孕期會造成胎兒 warfarin 症候群（鼻樑塌陷、骨骺點狀鈣化），孕婦禁用，需要抗凝時改用不過胎盤的肝素。\n❌ (D) protamine 中和的是肝素；warfarin 過量出血應給維生素 K1，出血嚴重時再加凝血酶原複合物濃縮劑（PCC）或新鮮冷凍血漿。\n📚 出處：口服抗凝血劑的機制、交互作用與解毒劑，Katzung《Basic & Clinical Pharmacology》抗凝血藥章節。"
   },
   {
    "n": 19,
@@ -504,7 +504,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
     "抑制 serotonin 受體"
    ],
    "a": 0,
-   "exp": "✅ (A) zolpidem 雖非苯二氮平結構，仍是結合在 GABA_A 受體的苯二氮平位置上發揮作用，且對含 α1 次單元的受體有選擇性，因此以催眠為主而鎮靜、抗痙攣與肌肉鬆弛作用相對少。\n❌ (B) 它是「增強」GABA_A-氯離子通道的功能而非抑制；抑制該通道會造成痙攣。\n❌ (C) 活化褪黑激素 MT1／MT2 受體的是 ramelteon 與 tasimelteon。\n❌ (D) 抑制血清素受體與催眠無直接關係；作用於 5-HT2A 拮抗而助眠的是低劑量 trazodone、doxepin 等其他藥物。\n📚 出處：非苯二氮平類催眠藥（Z-drugs）的受體選擇性，Katzung《Basic & Clinical Pharmacology》鎮靜安眠藥章節。"
+   "exp": "✅ (A) zolpidem 雖非苯二氮平結構，仍是結合在 GABA_A 受體的苯二氮平位置上發揮作用，且對含 α1 次單元的受體有選擇性，因此以催眠為主而鎮靜、抗痙攣與肌肉鬆弛作用相對少。\n❌ (B) 它是「增強」GABA_A-氯離子通道的功能而非抑制；抑制該通道會造成痙攣。\n❌ (C) 活化褪黑激素 MT1／MT2 受體的是 ramelteon 與 tasimelteon。\n❌ (D) 抑制血清素受體不是 zolpidem 的機轉；具 5-HT2A 拮抗作用而助眠的是低劑量 trazodone 等其他藥物，低劑量 doxepin 則是靠拮抗組織胺 H1 受體助眠。\n📚 出處：非苯二氮平類催眠藥（Z-drugs）的受體選擇性，Katzung《Basic & Clinical Pharmacology》鎮靜安眠藥章節。"
   },
   {
    "n": 36,
@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
     "estazolam"
    ],
    "a": 2,
-   "exp": "✅ (C) quazepam 在苯二氮平類中脂溶性最高：它的 2 位是硫酮（C=S）而非一般的羰基，加上分子上有兩個氟、又帶三氟乙基，親脂性遠高於其他同類，因此分布容積大、作用起始快。\n❌ (A) flurazepam 只有一個氟原子且側鏈帶可質子化的二乙胺基，親脂性明顯低於 quazepam。\n❌ (B) triazolam 雖有三唑環與兩個氯，但整體親脂性仍不及硫酮加三氟乙基的 quazepam。\n❌ (D) estazolam 是三唑苯二氮平，僅一個氯取代，四者中親脂性最低。\n📚 出處：苯二氮平類的取代基與親脂性、作用起始時間的關係，藥物化學鎮靜安眠藥章節。",
+   "exp": "✅ (C) quazepam 在苯二氮平類中脂溶性最高：它的 2 位是硫酮（C=S）而非一般的羰基，加上 5 位苯環上有一個氟、1 位氮上又帶三氟乙基，親脂性遠高於其他同類，因此分布容積大、作用起始快。\n❌ (A) flurazepam 只有一個氟原子且側鏈帶可質子化的二乙胺基，親脂性明顯低於 quazepam。\n❌ (B) triazolam 雖有三唑環與兩個氯，但整體親脂性仍不及硫酮加三氟乙基的 quazepam。\n❌ (D) estazolam 是三唑苯二氮平，僅一個氯取代，四者中親脂性最低。\n📚 出處：苯二氮平類的取代基與親脂性、作用起始時間的關係，藥物化學鎮靜安眠藥章節。",
    "fig": "img/q/115090_305_0401_61.webp"
   },
   {
@@ -1017,7 +1017,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
    "needfig": true,
    "fig": "img/q/115090_305_0401_71.webp",
    "a": 0,
-   "exp": "✅ (A) 圖 A 為 acrivastine：側鏈帶游離羧酸，在生理 pH 下呈離子態、極性高，幾乎不通過血腦障壁，中樞鎮靜作用最小。\n❌ (B) 為 cyproheptadine，脂溶性高且具強鎮靜與促食慾作用。\n❌ (C) 為 hydroxyzine，鎮靜作用明顯，甚至用作術前鎮靜。\n❌ (D) 為 doxylamine，是第一代抗組織胺，常被當安眠成分使用。\n📚 出處：Foye's—抗組織胺的中樞穿透性"
+   "exp": "✅ (A) 圖 A 為 acrivastine：側鏈帶游離羧酸，在生理 pH 下呈離子態、極性高，幾乎不通過血腦障壁，中樞鎮靜作用最小。\n❌ (B) 為 azatadine（吡啶并三環接 N-甲基亞哌啶），屬第一代抗組織胺，脂溶性高、不帶羧酸，可進入中樞而有鎮靜作用。\n❌ (C) 為 hydroxyzine，鎮靜作用明顯，甚至用作術前鎮靜。\n❌ (D) 為 doxylamine，是第一代抗組織胺，常被當安眠成分使用。\n📚 出處：Foye's—抗組織胺的中樞穿透性"
   },
   {
    "n": 72,

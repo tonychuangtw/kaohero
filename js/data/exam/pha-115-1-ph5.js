@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph5'] = {
     "ertapenem"
    ],
    "a": 0,
-   "exp": "✅ (A) piperacillin/tazobactam 對綠膿桿菌具良好活性，同時涵蓋革蘭氏陽性菌與厭氧菌，適合糖尿病足這類混合感染且已確認綠膿桿菌的情形。\n❌ (B) moxifloxacin 是四代 fluoroquinolone 中對綠膿桿菌活性最差者，臨床上不用於此菌。\n❌ (C) ceftriaxone 對綠膿桿菌無活性，是第三代頭孢菌素中的典型例外。\n❌ (D) ertapenem 是唯一不涵蓋綠膿桿菌的碳青黴烯類。\n📚 出處：抗綠膿桿菌抗生素的辨識，臨床藥物治療學。"
+   "exp": "✅ (A) piperacillin/tazobactam 對綠膿桿菌具良好活性，同時涵蓋革蘭氏陽性菌與厭氧菌，適合糖尿病足這類混合感染且已確認綠膿桿菌的情形。\n❌ (B) moxifloxacin 是四代 fluoroquinolone 中對綠膿桿菌活性最差者，臨床上不用於此菌。\n❌ (C) ceftriaxone 對綠膿桿菌無活性；第三代頭孢菌素中具抗綠膿桿菌活性的是 ceftazidime 與 cefoperazone。\n❌ (D) ertapenem 是唯一不涵蓋綠膿桿菌的碳青黴烯類。\n📚 出處：抗綠膿桿菌抗生素的辨識，臨床藥物治療學。"
   },
   {
    "n": 13,
@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph5'] = {
     "僅有 prasugrel 抑制 P2Y12 的作用為可逆，停藥 3 天可進行拔牙"
    ],
    "a": 0,
-   "exp": "✅ (A) ticagrelor 的口服生體可用率約僅三成六，是三者中最低的；也因此它需要一日兩次給藥，且吸收受食物與 P-醣蛋白影響。\n❌ (B) clopidogrel 需經兩步 CYP 活化，起效最「慢」，這正是急性冠心症偏好 ticagrelor 或 prasugrel 的原因。\n❌ (C) prasugrel 也是前驅藥，仍須經酯酶與 CYP 活化，只是活化效率高且不受 CYP2C19 多型性影響；不需活化的是 ticagrelor。\n❌ (D) 可逆抑制 P2Y12 的是 ticagrelor；prasugrel 與 clopidogrel 都是不可逆結合，須停藥 5 至 7 天才恢復血小板功能。\n📚 出處：P2Y12 抑制劑的藥動與藥效比較，臨床藥物治療學。"
+   "exp": "✅ (A) ticagrelor 的口服生體可用率約僅三成六，是三者中最低的；它需要一日兩次給藥，則是因為與 P2Y12 為可逆結合且半衰期較短，抑制作用會隨血中濃度下降而消退。\n❌ (B) clopidogrel 需經兩步 CYP 活化，起效最「慢」，這正是急性冠心症偏好 ticagrelor 或 prasugrel 的原因。\n❌ (C) prasugrel 也是前驅藥，仍須經酯酶與 CYP 活化，只是活化效率高且不受 CYP2C19 多型性影響；不需活化的是 ticagrelor。\n❌ (D) 可逆抑制 P2Y12 的是 ticagrelor；prasugrel 與 clopidogrel 都是不可逆結合，須停藥 5 至 7 天才恢復血小板功能。\n📚 出處：P2Y12 抑制劑的藥動與藥效比較，臨床藥物治療學。"
   },
   {
    "n": 24,

@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph4'] = {
     "chloride"
    ],
    "a": 1,
-   "exp": "✅ (B) 成人 TPN 每日電解質需求中，calcium 約 0.1～0.2 mmol/kg/day（5～7.5 mEq/day），是四者中最小。\n❌ (A) sodium 約 1～2 mmol/kg/day，需求遠大於鈣。\n❌ (C) phosphate 約 0.3～0.5 mmol/kg/day，仍高於鈣。\n❌ (D) chloride 隨鈉配對供應，約 1～2 mmol/kg/day。\n📚 出處：ASPEN Parenteral Nutrition Handbook，電解質需求表"
+   "exp": "✅ (B) 成人 TPN 每日電解質需求中，calcium 約 0.1 mmol/kg/day（5～7.5 mmol/day，即 10～15 mEq/day），是四者中最小。\n❌ (A) sodium 約 1～2 mmol/kg/day，需求遠大於鈣。\n❌ (C) phosphate 約 0.3～0.5 mmol/kg/day，仍高於鈣。\n❌ (D) chloride 隨鈉配對供應，約 1～2 mmol/kg/day。\n📚 出處：ASPEN Parenteral Nutrition Handbook，電解質需求表"
   },
   {
    "n": 19,
@@ -769,7 +769,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph4'] = {
     "若陳先生使用戒菸貼片時仍有抽菸，建議停止抽菸"
    ],
    "a": 3,
-   "exp": "✅ (D) 心悸最可能來自尼古丁總量過高。使用貼片期間若仍吸菸，等於貼片與香菸的尼古丁疊加造成過量，第一步應請他確實停止吸菸再評估，而非直接換藥。\n❌ (A) 尚未排除吸菸疊加就判定不適合 NRT，且抗憂鬱劑（bupropion、varenicline）並非第一步處置。\n❌ (B) 換成口嚼錠仍是尼古丁製劑，若持續吸菸一樣會過量。\n❌ (C) 換成吸入劑同理，未解決根本原因。\n📚 出處：戒菸服務治療指引；NRT 產品仿單"
+   "exp": "✅ (D) 心悸最可能來自尼古丁總量過高。使用貼片期間若仍吸菸，等於貼片與香菸的尼古丁疊加造成過量，第一步應請他確實停止吸菸再評估，而非直接換藥。\n❌ (A) 尚未排除吸菸疊加就判定不適合 NRT，且抗憂鬱劑（如 bupropion）並非第一步處置。\n❌ (B) 換成口嚼錠仍是尼古丁製劑，若持續吸菸一樣會過量。\n❌ (C) 換成吸入劑同理，未解決根本原因。\n📚 出處：戒菸服務治療指引；NRT 產品仿單"
   },
   {
    "n": 55,

@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph5'] = {
     "①③⑤"
    ],
    "a": 2,
-   "exp": "✅ (C) rivaroxaban、apixaban 與 edoxaban 都直接抑制活化的第十因子，是所謂的「沙班」類口服抗凝血劑。\n❌ (A) 誤納 warfarin 與 dabigatran，前者抑制維生素 K 依賴因子的合成，後者是直接凝血酶抑制劑。\n❌ (B) 誤納 dabigatran，機轉不同。\n❌ (D) 誤納 warfarin，且遺漏了兩個真正的第十因子抑制劑。\n📚 出處：口服抗凝血劑的分類，臨床藥物治療學。"
+   "exp": "✅ (C) rivaroxaban、apixaban 與 edoxaban 都直接抑制活化的第十因子，是所謂的「沙班」類口服抗凝血劑。\n❌ (A) 誤納 warfarin 與 dabigatran，前者抑制維生素 K 依賴因子的合成，後者是直接凝血酶抑制劑。\n❌ (B) 誤納 dabigatran，機轉不同。\n❌ (D) 誤納 warfarin，且遺漏了同為第十因子抑制劑的 apixaban。\n📚 出處：口服抗凝血劑的分類，臨床藥物治療學。"
   },
   {
    "n": 24,

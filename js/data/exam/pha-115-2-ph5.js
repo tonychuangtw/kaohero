@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph5'] = {
     "cefotaxime＋vancomycin"
    ],
    "a": 2,
-   "exp": "✅ (C) 新生兒腦膜炎的常見致病菌為 B 群鏈球菌、大腸桿菌與李斯特菌，ampicillin 用來涵蓋李斯特菌與腸球菌，cefotaxime 涵蓋革蘭氏陰性桿菌，是新生兒的標準經驗性組合。\n❌ (A) 含 ceftriaxone。它與白蛋白競爭結合而置換出膽紅素，可能導致新生兒核黃疸，且與含鈣輸液會形成沉澱，新生兒應避免使用。\n❌ (B) 除了 ceftriaxone 的問題外，還漏掉涵蓋李斯特菌所必需的 ampicillin。\n❌ (D) cefotaxime 選對了，但 vancomycin 無法涵蓋李斯特菌與革蘭氏陰性桿菌以外的需求，缺 ampicillin 這一塊。\n📚 出處：各年齡層細菌性腦膜炎的經驗性抗生素選擇，臨床藥物治療學。"
+   "exp": "✅ (C) 新生兒腦膜炎的常見致病菌為 B 群鏈球菌、大腸桿菌與李斯特菌，ampicillin 用來涵蓋李斯特菌與腸球菌，cefotaxime 涵蓋革蘭氏陰性桿菌，是新生兒的標準經驗性組合。\n❌ (A) 含 ceftriaxone。它與白蛋白競爭結合而置換出膽紅素，可能導致新生兒核黃疸，且與含鈣輸液會形成沉澱，新生兒應避免使用。\n❌ (B) 除了 ceftriaxone 的問題外，還漏掉涵蓋李斯特菌所必需的 ampicillin。\n❌ (D) cefotaxime 選對了，但它對李斯特菌無效，而 vancomycin 也不是李斯特菌的可靠用藥，仍缺 ampicillin 這一塊。\n📚 出處：各年齡層細菌性腦膜炎的經驗性抗生素選擇，臨床藥物治療學。"
   },
   {
    "n": 3,
@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph5'] = {
     "40 歲 IV abuser，1 天前與他人共用注射針頭，今日得知其為 HIV 感染者，且先前未接受治療；lamivudine/ dolutegravir"
    ],
    "a": 3,
-   "exp": "✅ (D) 最不適當。針頭共用屬高風險暴露，暴露後預防必須用「三種」藥的完整方案（如 tenofovir/emtricitabine 加上整合酶抑制劑），療程 28 天；lamivudine 加 dolutegravir 是給已確診感染者的雙藥維持方案，不是暴露後預防的建議處方。\n❌ (A) 適當。針扎屬職業暴露，於暴露後儘速（最好 2 小時內）開始 tenofovir/emtricitabine 併用 raltegravir，正是標準的三藥暴露前後預防組合。\n❌ (B) 適當。可預期的高風險性行為屬暴露「前」預防，tenofovir/emtricitabine 是核准的方案。\n❌ (C) 適當。HIV 感染母親所生新生兒依風險程度給予 zidovudine 預防，是行之有年的做法。\n📚 出處：HIV 暴露前與暴露後預防性投藥的建議處方，臨床藥物治療學。"
+   "exp": "✅ (D) 最不適當。針頭共用屬高風險暴露，暴露後預防必須用「三種」藥的完整方案（如 tenofovir/emtricitabine 加上整合酶抑制劑），療程 28 天；lamivudine 加 dolutegravir 是給已確診感染者的雙藥維持方案，不是暴露後預防的建議處方。\n❌ (A) 適當。針扎屬職業暴露，於暴露後儘速（最好 2 小時內）開始 tenofovir/emtricitabine 併用 raltegravir，正是標準的三藥暴露「後」預防組合。\n❌ (B) 適當。可預期的高風險性行為屬暴露「前」預防，tenofovir/emtricitabine 是核准的方案。\n❌ (C) 適當。HIV 感染母親所生新生兒依風險程度給予 zidovudine 預防，是行之有年的做法。\n📚 出處：HIV 暴露前與暴露後預防性投藥的建議處方，臨床藥物治療學。"
   },
   {
    "n": 7,
