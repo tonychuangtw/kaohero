@@ -1018,7 +1018,8 @@ window.APP_EXAM_PAPERS['vet-109-1-vet2'] = {
     "diclofenac",
     "ivermectin"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Milbemycin oxime 是每月口服一次的巨環內酯類藥物，可預防犬心絲蟲病（殺死感染後的幼蟲），同時對鉤蟲、蛔蟲、鞭蟲有效；依標示劑量使用時，牧羊犬也能使用。四個選項中只有它涵蓋這四類線蟲。題幹一概寫成「感染性幼蟲」較籠統：仿單對腸道線蟲寫的主要是控制或驅除成蟲。\n❌ (B) Epinephrine 是腎上腺素受體致效劑，用於過敏性休克、心肺復甦等急救，沒有驅蟲作用。\n❌ (C) Diclofenac 是非類固醇消炎藥，作用是抑制環氧合酶以消炎止痛，沒有驅蟲作用。\n❌ (D) Ivermectin 的犬用口服預防劑量很低，單方可預防心絲蟲，但對鉤蟲、蛔蟲、鞭蟲沒有可靠效果，產品要加 pyrantel 才涵蓋鉤蟲與蛔蟲。若提高劑量去對付腸道線蟲，帶有 MDR1（ABCB1）基因突變的牧羊犬容易發生神經毒性。\n📚 出處：《Plumb's Veterinary Drug Handbook》Milbemycin Oxime、Ivermectin 條目"
   },
   {
    "n": 72,
