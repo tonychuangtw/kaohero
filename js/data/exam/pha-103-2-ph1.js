@@ -716,7 +716,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
    "needfig": true,
    "fig": "img/q/103090_312_11_50.webp",
    "a": 2,
-   "exp": "✅ (C) flurazepam 的二乙胺乙基側鏈先被 N-去乙基，生成 N-desethylflurazepam（再進一步成 N-1-desalkylflurazepam），是血中含量最高且半衰期長達數十小時的活性代謝物。\n❌ (A) 為 flurazepam 母藥本身。\n❌ (B) 為 3 位羥化的次要產物。\n❌ (D) 為苯環羥化物，量極少。\n📚 出處：Foye's—苯二氮平類的代謝"
+   "exp": "✅ (C) flurazepam 的二乙胺乙基側鏈先被 N-去乙基，生成圖 C 的 N-desethylflurazepam，之後再進一步代謝成 N-1-desalkylflurazepam；後者才是血中含量最高且半衰期長達數十小時的活性代謝物。\n❌ (A) 為 flurazepam 母藥本身。\n❌ (B) 為 3 位羥化的次要產物。\n❌ (D) 為苯環羥化物，量極少。\n📚 出處：Foye's—苯二氮平類的代謝"
   },
   {
    "n": 51,
@@ -975,7 +975,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
     "C-3位置phenyl的對位鹵素，活性依序為F＞Cl＞Br"
    ],
    "a": 3,
-   "exp": "✅ (D) 本題選錯誤者。對位鹵素取代的活性順序並非 F＞Cl＞Br；氯取代（如 clofazimine 本身）的活性最佳。\n❌ (A) C-2 的亞胺基是必要基團。\n❌ (B) C-3 苯基對位的鹵素取代可增加活性。\n❌ (C) N-10 苯基對位的鹵素取代同樣增加活性。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (D) 本題選錯誤者。對位鹵素取代的活性順序並非 F＞Cl＞Br，而是 Br＞Cl＞F；clofazimine 本身為氯取代。\n❌ (A) C-2 的亞胺基是必要基團。\n❌ (B) C-3 苯基對位的鹵素取代可增加活性。\n❌ (C) N-10 苯基對位的鹵素取代同樣增加活性。\n📚 出處：Foye's Principles of Medicinal Chemistry"
   },
   {
    "n": 69,

@@ -448,7 +448,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph2'] = {
     "limonene"
    ],
    "a": 1,
-   "exp": "✅ (B) 在非極性管柱上 Kovats 保留指數主要隨沸點（分子量、極性）升高而增大；menthyl acetate 是 menthol 的乙酸酯，分子量與沸點都高於 menthol，故 I 值最大。\n❌ (A) β-pinene 屬單萜烴，沸點低於 menthol，I 值較小。\n❌ (C) menthone 為酮類，沸點略低於 menthol。\n❌ (D) limonene 屬單萜烴，沸點最低，I 值最小。\n📚 出處：儀器分析，Kovats 保留指數",
+   "exp": "✅ (B) 在非極性管柱上 Kovats 保留指數主要隨沸點（分子量、極性）升高而增大；menthyl acetate 是 menthol 的乙酸酯，分子量與沸點都高於 menthol，故 I 值最大。\n❌ (A) β-pinene 屬單萜烴，沸點低於 menthol，I 值較小。\n❌ (C) menthone 為酮類，沸點略低於 menthol。\n❌ (D) limonene 屬單萜烴，沸點低於 menthol，I 值較小（但略大於 β-pinene）。\n📚 出處：儀器分析，Kovats 保留指數",
    "fig": "img/q/109020_305_22_31.webp"
   },
   {

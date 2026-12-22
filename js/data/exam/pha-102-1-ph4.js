@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph4'] = {
     "methotrexate"
    ],
    "a": 1,
-   "exp": "✅ (B) etoposide 稀釋液冷藏會析出結晶，必須室溫保存並於規定時限內輸畢。\n❌ (A) bevacizumab 稀釋後須冷藏。\n❌ (C) 5-氟尿嘧啶可室溫保存但無結晶析出的特別警語。\n❌ (D) methotrexate 水溶性佳，無此問題。\n📚 出處：ASHP Injectable Drug Information"
+   "exp": "✅ (B) etoposide 稀釋液冷藏會析出結晶，必須室溫保存並於規定時限內輸畢。\n❌ (A) bevacizumab 稀釋後須冷藏。\n❌ (C) 5-氟尿嘧啶原液受低溫也可能析出沉澱，但可加熱振搖回溶；依稀釋濃度限時輸畢以防結晶是 etoposide 的特性。\n❌ (D) methotrexate 水溶性佳，無此問題。\n📚 出處：ASHP Injectable Drug Information"
   },
   {
    "n": 25,

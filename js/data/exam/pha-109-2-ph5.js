@@ -839,7 +839,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph5'] = {
     "voriconazole 200 mg PO BID"
    ],
    "a": 1,
-   "exp": "✅ (B) 已出現吞嚥疼痛表示可能合併食道念珠菌炎，必須「全身性」治療；經驗性首選為 fluconazole 200～400 mg 每日一次，療程 14～21 天。\n❌ (A) nystatin 漱口吐掉只作用於口腔表面，對食道感染無效。\n❌ (C) amphotericin B 無此口服含漱吞服的標準用法，且劑量不合理。\n❌ (D) voriconazole 保留給對 fluconazole 抗藥或難治的病例。\n📚 出處：IDSA Candidiasis Guidelines"
+   "exp": "✅ (B) 已出現吞嚥疼痛表示可能合併食道念珠菌炎，必須「全身性」治療；經驗性首選為 fluconazole 200～400 mg 每日一次，療程 14～21 天。\n❌ (A) nystatin 漱口吐掉只作用於口腔表面，對食道感染無效。\n❌ (C) amphotericin B 口服懸液含漱吞服幾乎不被吸收，僅具局部作用，用於 fluconazole 無效的口咽感染（每次約 100 mg、每日 4 次），不是食道感染的首選，且 500 mg 劑量過高。\n❌ (D) voriconazole 保留給對 fluconazole 抗藥或難治的病例。\n📚 出處：IDSA Candidiasis Guidelines"
   },
   {
    "n": 60,

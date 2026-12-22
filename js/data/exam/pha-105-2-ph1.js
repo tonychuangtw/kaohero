@@ -591,7 +591,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
     "含有phosphonate"
    ],
    "a": 0,
-   "exp": "✅ (A) captopril 以硫氫基（sulfhydryl）與 ACE 的鋅離子結合，這也是它造成味覺異常與皮疹的原因。\n❌ (B) 它只有一個羧基。\n❌ (C) 分子中沒有苯環。\n❌ (D) 含膦酸基的是 fosinopril。\n📚 出處：Foye's Principles of Medicinal Chemistry—ACE Inhibitors"
+   "exp": "✅ (A) captopril 以硫氫基（sulfhydryl）與 ACE 的鋅離子結合，這也是它造成味覺異常與皮疹的原因。\n❌ (B) 它只有一個羧基。\n❌ (C) 分子中沒有苯環。\n❌ (D) captopril 不含磷；含磷的 ACE 抑制劑是 fosinopril，其官能基為次膦酸（phosphinate）。\n📚 出處：Foye's Principles of Medicinal Chemistry—ACE Inhibitors"
   },
   {
    "n": 42,
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
     "lisinopril"
    ],
    "a": 3,
-   "exp": "✅ (D) lisinopril 帶有離胺酸側鏈的胺基與兩個羧基，在腸道形成雙離子（di-zwitterion）而親水性高，但仍可經胜肽轉運體吸收而口服有效。\n❌ (A) benazepril 是脂溶性的酯類前驅藥。\n❌ (B) enalaprilat 親水性高但口服吸收差，只能注射。\n❌ (C) fosinopril 為含膦酸的酯類前驅藥。\n📚 出處：Foye's Principles of Medicinal Chemistry—ACE Inhibitors"
+   "exp": "✅ (D) lisinopril 帶有離胺酸側鏈的胺基與兩個羧基，在腸道形成雙離子（di-zwitterion）而親水性高，但仍可經胜肽轉運體吸收而口服有效。\n❌ (A) benazepril 是脂溶性的酯類前驅藥。\n❌ (B) enalaprilat 親水性高但口服吸收差，只能注射。\n❌ (C) fosinopril 為含次膦酸（phosphinate）的酯類前驅藥。\n📚 出處：Foye's Principles of Medicinal Chemistry—ACE Inhibitors"
   },
   {
    "n": 74,

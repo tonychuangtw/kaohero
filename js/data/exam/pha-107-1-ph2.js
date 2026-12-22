@@ -801,7 +801,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
     "glucofrangulin B"
    ],
    "a": 2,
-   "exp": "✅ (C) glucofrangulin A 水解後產生鼠李糖（rhamnose）與葡萄糖及苷元 frangula-emodin。\n❌ (A) frangulin A 只含鼠李糖。\n❌ (B) frangulin B 含阿拉伯糖。\n❌ (D) glucofrangulin B 產生的是阿拉伯糖與葡萄糖。\n📚 出處：Trease and Evans' Pharmacognosy—Frangula"
+   "exp": "✅ (C) glucofrangulin A 水解後產生鼠李糖（rhamnose）與葡萄糖及苷元 frangula-emodin。\n❌ (A) frangulin A 只含鼠李糖。\n❌ (B) frangulin B 含芹菜糖（apiose）。\n❌ (D) glucofrangulin B 產生的是芹菜糖（apiose）與葡萄糖。\n📚 出處：Trease and Evans' Pharmacognosy—Frangula"
   },
   {
    "n": 57,

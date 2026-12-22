@@ -700,7 +700,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
     "levonorgestrel"
    ],
    "a": 0,
-   "exp": "✅ (A) 已切除子宮者不需黃體素保護子宮內膜，單用雌激素即可，且可避免黃體素的乳癌與心血管風險。\n❌ (B) 加上黃體素只增加風險而無益處。\n❌ (C) 單用黃體素無法改善熱潮紅。\n❌ (D) levonorgestrel 是避孕用黃體素，不治療更年期症狀。\n📚 出處：Applied Therapeutics—Menopause"
+   "exp": "✅ (A) 已切除子宮者不需黃體素保護子宮內膜，單用雌激素即可，且可避免黃體素的乳癌與心血管風險。\n❌ (B) 加上黃體素只增加風險而無益處。\n❌ (C) 單用黃體素雖可減輕熱潮紅，但並非首選，通常只在不能使用雌激素時才考慮；本例可直接單用雌激素。\n❌ (D) levonorgestrel 是避孕用黃體素，不治療更年期症狀。\n📚 出處：Applied Therapeutics—Menopause"
   },
   {
    "n": 50,

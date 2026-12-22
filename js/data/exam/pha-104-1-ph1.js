@@ -894,7 +894,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
     "Triamcinolone"
    ],
    "a": 0,
-   "exp": "✅ (A) budesonide 分子中不含氟或氯，是非鹵化的糖皮質素。\n❌ (B) fluticasone 含氟。\n❌ (C) mometasone 含兩個氯與一個氟。\n❌ (D) triamcinolone 含氟。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (A) budesonide 分子中不含氟或氯，是非鹵化的糖皮質素。\n❌ (B) fluticasone 含氟。\n❌ (C) mometasone 含兩個氯（9α 與 21 位）。\n❌ (D) triamcinolone 含氟。\n📚 出處：Foye's Principles of Medicinal Chemistry"
   },
   {
    "n": 63,

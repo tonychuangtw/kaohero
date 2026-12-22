@@ -759,7 +759,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
     "Hydantoin"
    ],
    "a": 3,
-   "exp": "✅ (D) dantrolene 具乙內醯脲（hydantoin）環，另接硝基呋喃基的亞胺側鏈。\n❌ (A) 分子中沒有甲苯基。\n❌ (B) 四氫呋喃不是其結構。\n❌ (C) 硝基呋喃只是側鏈的一部分，題目問的核心環系是 hydantoin。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (D) dantrolene 具乙內醯脲（hydantoin）環，另接 5-(4-硝基苯基)呋喃基的亞胺側鏈。\n❌ (A) 分子中沒有甲苯基。\n❌ (B) 四氫呋喃不是其結構。\n❌ (C) 硝基是接在苯環上而非呋喃環上，分子中的呋喃環接的是對硝基苯基，不是硝基呋喃。\n📚 出處：Foye's Principles of Medicinal Chemistry"
   },
   {
    "n": 54,

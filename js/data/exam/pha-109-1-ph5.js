@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph5'] = {
     "cyclosporine、pramipexole、amantadine"
    ],
    "a": 2,
-   "exp": "✅ (C) 低劑量 aspirin 抑制腎小管尿酸分泌、pyrazinamide 抑制尿酸排泄、tacrolimus 造成腎功能下降與尿酸滯留，三者皆會升高尿酸。\n❌ (A) levodopa 與 selegiline 不以升高尿酸著稱。\n❌ (B) celecoxib 不會升高尿酸。\n❌ (D) pramipexole 與 amantadine 與尿酸上升無關。\n📚 出處：藥源性高尿酸血症；各藥仿單"
+   "exp": "✅ (C) 低劑量 aspirin 抑制腎小管尿酸分泌、pyrazinamide 抑制尿酸排泄、tacrolimus 造成腎功能下降與尿酸滯留，三者皆會升高尿酸。\n❌ (A) 低劑量 aspirin 與 levodopa 可升高尿酸，但 selegiline 不會，故並非三者皆是。\n❌ (B) celecoxib 不會升高尿酸。\n❌ (D) pramipexole 與 amantadine 與尿酸上升無關。\n📚 出處：藥源性高尿酸血症；各藥仿單"
   },
   {
    "n": 65,

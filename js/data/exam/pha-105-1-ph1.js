@@ -986,7 +986,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "needfig": true,
    "fig": "img/q/105020_305_11_68.webp",
    "a": 3,
-   "exp": "✅ (D) 圖 D 為 misoprostol：羧酸做成甲酯、C15 羥基移到 C16 並加上甲基，可抵抗 15-羥基前列腺素脫氫酶的代謝，因而能口服。\n❌ (A) 為 PGE1（alprostadil），須靜脈或海綿體注射。\n❌ (B) 為 PGF2α（dinoprost），口服會迅速失活。\n❌ (C) 為 PGE2（dinoprostone），臨床採陰道給藥。\n📚 出處：Foye's—前列腺素類似物的構效設計"
+   "exp": "✅ (D) 圖 D 為 misoprostol：羧酸做成甲酯、C15 羥基移到 C16 並加上甲基，可抵抗 15-羥基前列腺素脫氫酶的代謝，因而能口服。\n❌ (A) 為 PGE1（alprostadil），須靜脈或海綿體注射。\n❌ (B) 為 PGF2α（dinoprost），口服會迅速失活。\n❌ (C) 為 PGD2（9 位羥基、11 位酮基），仍保有易被氧化代謝的 C15 羥基，口服會迅速失活。\n📚 出處：Foye's—前列腺素類似物的構效設計"
   },
   {
    "n": 69,

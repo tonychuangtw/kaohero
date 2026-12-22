@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph4'] = {
     "無任何反應"
    ],
    "a": 1,
-   "exp": "✅ (B) PVC 會吸附親脂性藥物（如硝化甘油、insulin、paclitaxel），造成劑量損失。\n❌ (A) 光解與容器透光性有關，非 PVC 的特有反應。\n❌ (C) 氧化反應與容器的透氧性有關。\n❌ (D) PVC 確實會與藥品產生吸附與塑化劑溶出。\n📚 出處：Handbook on Injectable Drugs"
+   "exp": "✅ (B) PVC 會吸附部分藥物（如硝化甘油、diazepam、insulin），造成劑量損失。\n❌ (A) 光解與容器透光性有關，非 PVC 的特有反應。\n❌ (C) 氧化反應與容器的透氧性有關。\n❌ (D) PVC 確實會與藥品產生吸附與塑化劑溶出。\n📚 出處：Handbook on Injectable Drugs"
   },
   {
    "n": 30,

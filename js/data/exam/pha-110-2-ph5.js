@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph5'] = {
     "維持竇性心律（sinus rhythm）的效果：dronedarone＞amiodarone"
    ],
    "a": 2,
-   "exp": "✅ (C) amiodarone 分子含碘、且脂溶性高會長期蓄積於甲狀腺，甲狀腺功能異常（低下或亢進）的發生率明顯高於去碘化的 dronedarone。\n❌ (A) amiodarone 結構中含有兩個碘原子，正是甲狀腺與角膜沉積副作用的來源。\n❌ (B) 不可用於非代償性心衰竭的是 dronedarone（ANDROMEDA 試驗顯示死亡率上升，列為禁忌）；amiodarone 反而是心衰竭病人相對安全的選擇。\n❌ (D) 維持竇性心律的效果是 amiodarone 優於 dronedarone，只是毒性較高。\n📚 出處：ACC/AHA/HRS Atrial Fibrillation Guidelines；兩藥仿單"
+   "exp": "✅ (C) amiodarone 分子含碘、且脂溶性高會長期蓄積於甲狀腺，甲狀腺功能異常（低下或亢進）的發生率明顯高於去碘化的 dronedarone。\n❌ (A) amiodarone 結構中含有兩個碘原子，正是甲狀腺副作用的重要來源。\n❌ (B) 不可用於非代償性心衰竭的是 dronedarone（ANDROMEDA 試驗顯示死亡率上升，列為禁忌）；amiodarone 反而是心衰竭病人相對安全的選擇。\n❌ (D) 維持竇性心律的效果是 amiodarone 優於 dronedarone，只是毒性較高。\n📚 出處：ACC/AHA/HRS Atrial Fibrillation Guidelines；兩藥仿單"
   },
   {
    "n": 20,
@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph5'] = {
     "嗎啡是由海洛因與醋酸酐（acetic anhydride）加熱反應而得"
    ],
    "a": 2,
-   "exp": "✅ (C) 合成卡西酮（synthetic cathinones）俗稱「浴鹽」，結構與作用類似安非他命，會造成中樞興奮、幻覺、激動與高熱等擬交感毒性反應。\n❌ (A) 搖腳丸（搖頭丸以外的俗名）一般指 nimetazepam（俗稱一粒眠）等鎮靜安眠藥，MDMA 俗稱的是搖頭丸。\n❌ (B) LSD 是強效致幻劑（hallucinogen），屬中樞神經迷幻劑而非抑制劑。\n❌ (D) 方向相反：海洛因是嗎啡與醋酸酐反應乙醯化而得，不是嗎啡由海洛因製成。\n📚 出處：管制藥品濫用防制資料；Goodman & Gilman 藥物濫用章"
+   "exp": "✅ (C) 合成卡西酮（synthetic cathinones）俗稱「浴鹽」，結構與作用類似安非他命，會造成中樞興奮、幻覺、激動與高熱等擬交感毒性反應。\n❌ (A) 搖腳丸是 LSD（麥角二乙胺）的俗名，MDMA 俗稱的是搖頭丸。\n❌ (B) LSD 是強效致幻劑（hallucinogen），屬中樞神經迷幻劑而非抑制劑。\n❌ (D) 方向相反：海洛因是嗎啡與醋酸酐反應乙醯化而得，不是嗎啡由海洛因製成。\n📚 出處：管制藥品濫用防制資料；Goodman & Gilman 藥物濫用章"
   },
   {
    "n": 46,

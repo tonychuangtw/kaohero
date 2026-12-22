@@ -588,7 +588,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph5'] = {
     "停用metformin並加上sitagliptin"
    ],
    "a": 3,
-   "exp": "✅ (D) 肌酸酐 2.4 mg/dL 已達 metformin 的禁忌範圍（乳酸中毒風險），應停用並改加不經腎大量排除又低血糖風險小的 sitagliptin。\n❌ (A) 腎功能不良者提高 metformin 劑量極危險。\n❌ (B) 未停用 metformin 且再加一種磺醯脲類，重複用藥。\n❌ (C) glimepiride 與 glyburide 同屬磺醯脲類，屬重複用藥。\n📚 出處：ADA Standards of Medical Care in Diabetes"
+   "exp": "✅ (D) 肌酸酐 2.4 mg/dL 已達 metformin 的禁忌範圍（乳酸中毒風險），應停用並改加低血糖風險小的 sitagliptin；sitagliptin 主要以原型經腎排除，須依腎功能減量，減量後仍可使用。\n❌ (A) 腎功能不良者提高 metformin 劑量極危險。\n❌ (B) 未停用 metformin 且再加一種磺醯脲類，重複用藥。\n❌ (C) glimepiride 與 glyburide 同屬磺醯脲類，屬重複用藥。\n📚 出處：ADA Standards of Medical Care in Diabetes"
   },
   {
    "n": 42,

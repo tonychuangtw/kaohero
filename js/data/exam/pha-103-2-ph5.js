@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph5'] = {
     "肝功能不全的病人不需要調整劑量"
    ],
    "a": 2,
-   "exp": "✅ (C) 本題選錯誤者。ethambutol 主要經腎排除，腎功能不全時必須延長給藥間隔或減量。\n❌ (A) 視神經炎與劑量相關（＞15 mg/kg 風險增加）。\n❌ (B) 使用愈久風險愈高。\n❌ (D) 它不經肝代謝，肝功能不全不需調整。\n📚 出處：結核病診治指引"
+   "exp": "✅ (C) 本題選錯誤者。ethambutol 主要經腎排除，腎功能不全時必須延長給藥間隔或減量。\n❌ (A) 視神經炎與劑量相關（＞15 mg/kg 風險增加）。\n❌ (B) 使用愈久風險愈高。\n❌ (D) 它僅少部分經肝代謝，大部分以原型由腎排除，肝功能不全不需調整。\n📚 出處：結核病診治指引"
   },
   {
    "n": 3,
@@ -991,7 +991,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph5'] = {
     "Calcium"
    ],
    "a": 3,
-   "exp": "✅ (D) T-score −1.0 屬骨密度正常範圍，只需補充鈣與維生素 D 並注意生活型態。\n❌ (A) 雙磷酸鹽用於骨質疏鬆（T ≤−2.5）或高風險骨鬆前期。\n❌ (B) teriparatide 保留給嚴重骨質疏鬆。\n❌ (C) raloxifene 用於已診斷骨質疏鬆者。\n📚 出處：Applied Therapeutics—Osteoporosis"
+   "exp": "✅ (D) T-score −1.0 屬骨密度正常範圍，只需補充鈣與維生素 D 並注意生活型態。\n❌ (A) 雙磷酸鹽用於骨質疏鬆（T ≤−2.5）或高風險骨鬆前期。\n❌ (B) teriparatide 保留給嚴重骨質疏鬆。\n❌ (C) raloxifene 用於停經後骨質疏鬆症的預防與治療，此病人骨密度仍正常，尚無用藥必要。\n📚 出處：Applied Therapeutics—Osteoporosis"
   },
   {
    "n": 70,
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph5'] = {
     "Erythropoietin 50 U/kg SC tiw"
    ],
    "a": 1,
-   "exp": "✅ (B) 缺乏內在因子者口服無法吸收，須以肌肉注射 cyanocobalamin 1 mg（起始每日一次數天再遞減）。\n❌ (A) 葉酸無法矯正 B12 缺乏，反而會掩蓋血液學表現而使神經病變惡化。\n❌ (C) 鐵劑不治療巨球性貧血。\n❌ (D) 紅血球生成素用於腎性貧血。\n📚 出處：Applied Therapeutics—Anemias"
+   "exp": "✅ (B) 缺乏內在因子者口服吸收極差（僅約 1% 靠被動擴散吸收），且病人已有神經症狀，起始治療宜以肌肉注射 cyanocobalamin 1 mg（起始每日一次數天再遞減）。\n❌ (A) 葉酸無法矯正 B12 缺乏，反而會掩蓋血液學表現而使神經病變惡化。\n❌ (C) 鐵劑不治療巨球性貧血。\n❌ (D) 紅血球生成素用於腎性貧血。\n📚 出處：Applied Therapeutics—Anemias"
   },
   {
    "n": 77,
@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph5'] = {
     "Reticulocytosis可於30天後發生"
    ],
    "a": 0,
-   "exp": "✅ (A) 治療有效時網狀紅血球在 3～5 天達高峰，血紅素約在一週後開始上升。\n❌ (B) 每週上升 2 g/dL 的速度過快，不符實際。\n❌ (C) 網狀紅血球增多在數天內即出現，不需 14 天。\n❌ (D) 30 天更遠遲於實際反應。\n📚 出處：Applied Therapeutics—Anemias"
+   "exp": "✅ (A) 治療有效時網狀紅血球約在 3～5 天開始上升、約一週達高峰，血紅素約在一週後開始上升。\n❌ (B) 每週上升 2 g/dL 的速度過快，不符實際。\n❌ (C) 網狀紅血球增多在數天內即出現，不需 14 天。\n❌ (D) 30 天更遠遲於實際反應。\n📚 出處：Applied Therapeutics—Anemias"
   },
   {
    "n": 78,

@@ -562,7 +562,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph4'] = {
     "iron"
    ],
    "a": 2,
-   "exp": "✅ (C) 正規胰島素與靜脈營養液相容，是唯一常規加入 TPN 的藥品，用以控制輸注造成的高血糖。\n❌ (A) doxorubicin 是化療藥，不可加入營養輸液。\n❌ (B) granisetron 應另行給予。\n❌ (D) 鐵劑會破壞脂肪乳劑的安定性。\n📚 出處：ASPEN 靜脈營養指引"
+   "exp": "✅ (C) 正規胰島素與靜脈營養液相容，是可加入 TPN 的藥品，用以控制輸注造成的高血糖。\n❌ (A) doxorubicin 是化療藥，不可加入營養輸液。\n❌ (B) granisetron 應另行給予。\n❌ (D) 鐵劑會破壞脂肪乳劑的安定性。\n📚 出處：ASPEN 靜脈營養指引"
   },
   {
    "n": 40,

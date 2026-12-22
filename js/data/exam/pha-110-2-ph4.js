@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph4'] = {
     "ampicillin trihydrate 500 mg capsule溶離速度比ampicillin anhydrous快"
    ],
    "a": 0,
-   "exp": "✅ (A) 腸溶微粒膠囊的包衣是 pH 依賴型聚合物（如 cellulose acetate phthalate、Eudragit L），在胃酸（pH 1～3）不溶、到小腸 pH 5.5 以上才崩解釋出，所以溶解行為確實隨腸胃道 pH 而不同。\n❌ (B) erythromycin estolate 是月桂硫酸鹽的酯化物，設計目的就是耐酸、在胃中不解離，其溶解度對 pH 相對不敏感。\n❌ (C) 微粒化（micronize）使表面積增大，依 Noyes-Whitney 方程式溶離速率上升、吸收增加，不是降低；nitrofurantoin 微粒化後吸收與腸胃刺激反而提高。\n❌ (D) 無水物（anhydrous）晶格能較低、自由能較高，溶解度與溶離速率大於三水合物；ampicillin trihydrate 溶離比 anhydrous 慢。\n📚 出處：Ansel's Pharmaceutical Dosage Forms and Drug Delivery Systems，固體劑型溶離與晶型章"
+   "exp": "✅ (A) 腸溶微粒膠囊的包衣是 pH 依賴型聚合物（如 cellulose acetate phthalate、Eudragit L），在胃酸（pH 1～3）不溶、到小腸 pH 5.5 以上才崩解釋出，所以溶解行為確實隨腸胃道 pH 而不同。\n❌ (B) erythromycin estolate 是 erythromycin 丙酸酯的月桂硫酸鹽，設計目的就是耐酸、在胃中不解離，其溶解度對 pH 相對不敏感。\n❌ (C) 微粒化（micronize）使表面積增大，依 Noyes-Whitney 方程式溶離速率上升、吸收增加，不是降低；nitrofurantoin 微粒化後吸收與腸胃刺激反而提高。\n❌ (D) 無水物（anhydrous）晶格能較低、自由能較高，溶解度與溶離速率大於三水合物；ampicillin trihydrate 溶離比 anhydrous 慢。\n📚 出處：Ansel's Pharmaceutical Dosage Forms and Drug Delivery Systems，固體劑型溶離與晶型章"
   },
   {
    "n": 2,

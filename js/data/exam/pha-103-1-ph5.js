@@ -615,7 +615,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
     "食物會減少acitretin的腸道吸收"
    ],
    "a": 1,
-   "exp": "✅ (B) 飲酒會使 acitretin 經酯化轉回半衰期極長（約 120 天）的 etretinate，因此女性用藥期間與停藥後三年內須嚴格避孕與禁酒。\n❌ (A) 關係相反：acitretin 是 etretinate 的活性代謝物。\n❌ (C) etretinate 的半衰期遠「長」於 acitretin。\n❌ (D) 食物（尤其油脂）會「增加」acitretin 的吸收。\n📚 出處：藥品仿單"
+   "exp": "✅ (B) 飲酒會使 acitretin 經酯化轉回半衰期極長（約 120 天）的 etretinate，因此育齡女性用藥期間與停藥後 2 個月內須禁酒，並須嚴格避孕至停藥後至少三年。\n❌ (A) 關係相反：acitretin 是 etretinate 的活性代謝物。\n❌ (C) etretinate 的半衰期遠「長」於 acitretin。\n❌ (D) 食物（尤其油脂）會「增加」acitretin 的吸收。\n📚 出處：藥品仿單"
   },
   {
    "n": 44,

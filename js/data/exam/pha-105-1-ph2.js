@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph2'] = {
     "小檗鹼（berberine）"
    ],
    "a": 2,
-   "exp": "✅ (C) 蛇根鹼屬吲哚生物鹼（育亨賓型），不含異奎啉骨架。\n❌ (A) 吐根鹼屬苄基異奎啉衍生物。\n❌ (B) 北美黃連鹼屬酞內酯異奎啉類。\n❌ (D) 小檗鹼屬原小檗鹼型異奎啉類。\n📚 出處：Trease and Evans' Pharmacognosy"
+   "exp": "✅ (C) 蛇根鹼屬吲哚生物鹼（育亨賓型），不含異奎啉骨架。\n❌ (A) 吐根鹼含兩個四氫異奎啉單元，屬單萜類異奎啉生物鹼。\n❌ (B) 北美黃連鹼屬酞內酯異奎啉類。\n❌ (D) 小檗鹼屬原小檗鹼型異奎啉類。\n📚 出處：Trease and Evans' Pharmacognosy"
   },
   {
    "n": 80,

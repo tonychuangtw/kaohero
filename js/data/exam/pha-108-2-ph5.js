@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph5'] = {
     "②④⑤"
    ],
    "a": 2,
-   "exp": "✅ (C) ②③④。dofetilide、flecainide 與 sotalol 皆以原型經腎排除為主，腎功能不全時須依 CrCl 調整劑量或禁用。\n❌ (A) 含①amiodarone，它主要經肝代謝，不需依腎功能調整。\n❌ (B) 含①與⑤，verapamil 主要經肝代謝。\n❌ (D) 含⑤verapamil。\n📚 出處：各抗心律不整藥仿單"
+   "exp": "✅ (C) ②③④。dofetilide 與 sotalol 以原型經腎排除為主，flecainide 雖主要經肝臟 CYP2D6 代謝，仍約有三成以原型經腎排除，三者在腎功能不全時須依 CrCl 調整劑量或禁用。\n❌ (A) 含①amiodarone，它主要經肝代謝，不需依腎功能調整。\n❌ (B) 含①與⑤，verapamil 主要經肝代謝。\n❌ (D) 含⑤verapamil。\n📚 出處：各抗心律不整藥仿單"
   },
   {
    "n": 22,

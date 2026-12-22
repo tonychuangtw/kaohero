@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
     "telithromycin"
    ],
    "a": 1,
-   "exp": "✅ (B) clarithromycin 是 erythromycin 的 6-O-甲基衍生物，此修飾避免了分子內縮酮化，酸安定性大幅提升。\n❌ (A) azithromycin 是在大環中插入氮原子的氮雜內酯。\n❌ (C) dirithromycin 是 9-位形成㗁唑烷環的前驅藥。\n❌ (D) telithromycin 屬酮內酯（ketolide）類。\n📚 出處：Foye's Principles of Medicinal Chemistry—Macrolides"
+   "exp": "✅ (B) clarithromycin 是 erythromycin 的 6-O-甲基衍生物，此修飾避免了分子內縮酮化，酸安定性大幅提升。\n❌ (A) azithromycin 是在大環中插入氮原子的氮雜內酯。\n❌ (C) dirithromycin 是 9-位氮與 11-位氧橋接形成六員 oxazine 環的前驅藥。\n❌ (D) telithromycin 屬酮內酯（ketolide）類。\n📚 出處：Foye's Principles of Medicinal Chemistry—Macrolides"
   },
   {
    "n": 53,
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
     "以tetrahydrofuran取代furan時，則為doxazosin"
    ],
    "a": 3,
-   "exp": "✅ (D) 本題選錯誤者。doxazosin 是把 furan 換成 1,4-苯并二㗁烷（benzodioxane），不是四氫呋喃。\n❌ (A) prazosin 確含 4-胺基-6,7-二甲氧基喹唑啉。\n❌ (B) 喹唑啉的 4-胺基直接連接哌嗪環。\n❌ (C) 哌嗪另一端以羰基（醯基）連接呋喃環。\n📚 出處：Foye's Principles of Medicinal Chemistry—α-Adrenergic Blockers"
+   "exp": "✅ (D) 本題選錯誤者。doxazosin 是把 furan 換成 1,4-苯并二㗁烷（benzodioxane），不是四氫呋喃。\n❌ (A) prazosin 確含 4-胺基-6,7-二甲氧基喹唑啉。\n❌ (B) 喹唑啉的 2-位碳直接連接哌嗪環的氮，4-位則為游離胺基。\n❌ (C) 哌嗪另一端以羰基（醯基）連接呋喃環。\n📚 出處：Foye's Principles of Medicinal Chemistry—α-Adrenergic Blockers"
   },
   {
    "n": 71,

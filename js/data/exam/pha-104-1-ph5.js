@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph5'] = {
     "Atropine"
    ],
    "a": 2,
-   "exp": "✅ (C) β 阻斷劑抑制心臟功能，不用於心肺復甦。\n❌ (A) 腎上腺素是心肺復甦的核心用藥。\n❌ (B) amiodarone 用於難治型心室顫動。\n❌ (D) atropine 用於心搏過緩（無脈搏心電氣活動）。\n📚 出處：AHA ACLS Guidelines"
+   "exp": "✅ (C) β 阻斷劑抑制心臟功能，不用於心肺復甦。\n❌ (A) 腎上腺素是心肺復甦的核心用藥。\n❌ (B) amiodarone 用於難治型心室顫動。\n❌ (D) atropine 用於有症狀的心搏過緩；早期急救流程也用於心搏停止與慢速的無脈搏心電氣活動（2010 年起 AHA 不再常規建議後者）。\n📚 出處：AHA ACLS Guidelines"
   },
   {
    "n": 19,

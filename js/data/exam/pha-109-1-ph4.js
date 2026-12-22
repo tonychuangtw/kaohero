@@ -881,7 +881,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
     "dextroamphetamine"
    ],
    "a": 3,
-   "exp": "✅ (D) dextroamphetamine 是中樞興奮劑（安非他命類），不屬抗組織胺，也不是暈車用藥。\n❌ (A) dimenhydrinate 是 diphenhydramine 的鹽類，典型的抗暈車抗組織胺。\n❌ (B) meclizine 屬 piperazine 類抗組織胺，用於暈車與眩暈。\n❌ (C) promethazine 屬吩噻嗪類抗組織胺，具強力止吐作用。\n📚 出處：Handbook of Nonprescription Drugs，暈動症用藥"
+   "exp": "✅ (D) dextroamphetamine 是中樞興奮劑（安非他命類），不屬抗組織胺；用於動暈症時多與 scopolamine 或 promethazine 併用，以增強效果並抵銷嗜睡。\n❌ (A) dimenhydrinate 是 diphenhydramine 的鹽類，典型的抗暈車抗組織胺。\n❌ (B) meclizine 屬 piperazine 類抗組織胺，用於暈車與眩暈。\n❌ (C) promethazine 屬吩噻嗪類抗組織胺，具強力止吐作用。\n📚 出處：Handbook of Nonprescription Drugs，暈動症用藥"
   },
   {
    "n": 63,

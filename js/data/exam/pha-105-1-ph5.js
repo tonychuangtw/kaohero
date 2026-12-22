@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph5'] = {
     "用藥者日後成為毒癮者之風險未較高"
    ],
    "a": 3,
-   "exp": "✅ (D) 研究顯示依醫囑治療注意力不足過動症並不會提高日後藥物成癮的風險，甚至可能降低。\n❌ (A) 它屬第二級管制藥品，沒有非處方製劑。\n❌ (B) 它是中樞興奮劑，副作用是失眠而非嗜睡。\n❌ (C) 用藥須自低劑量開始逐週調整至最適劑量。\n📚 出處：Applied Therapeutics—ADHD"
+   "exp": "✅ (D) 研究顯示依醫囑治療注意力不足過動症並不會提高日後藥物成癮的風險，甚至可能降低。\n❌ (A) 它在台灣屬第三級管制藥品，沒有非處方製劑。\n❌ (B) 它是中樞興奮劑，副作用是失眠而非嗜睡。\n❌ (C) 用藥須自低劑量開始逐週調整至最適劑量。\n📚 出處：Applied Therapeutics—ADHD"
   },
   {
    "n": 46,
@@ -1091,7 +1091,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph5'] = {
     "＞60"
    ],
    "a": 2,
-   "exp": "✅ (C) 心肌梗塞後合併糖尿病屬極高危險群，應以降低 LDL-C 至少 30～40%（高強度他汀）為目標。\n❌ (A) 10～20% 幅度太小。\n❌ (B) 20～30% 仍不足。\n❌ (D) ＞60% 非一般治療目標。\n📚 出處：NCEP ATP III；ACC/AHA Cholesterol Guideline"
+   "exp": "✅ (C) 心肌梗塞後合併糖尿病屬極高危險群，應以降低 LDL-C 至少 30～40%（至少需中強度他汀）為目標。\n❌ (A) 10～20% 幅度太小。\n❌ (B) 20～30% 仍不足。\n❌ (D) ＞60% 非一般治療目標。\n📚 出處：NCEP ATP III；ACC/AHA Cholesterol Guideline"
   },
   {
    "n": 78,
@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph5'] = {
     "atorvastatin 10 mg hs"
    ],
    "a": 3,
-   "exp": "✅ (D) atorvastatin 10 mg 的降 LDL 幅度約 37%，符合至少 30～40% 的目標。\n❌ (A) pitavastatin 10 mg 雖有效，但臨床心血管事件的實證資料不如 atorvastatin。\n❌ (B) simvastatin 10 mg 僅降約 27%。\n❌ (C) pravastatin 10 mg 只降約 20%，強度不足。\n📚 出處：Applied Therapeutics—Hyperlipidemia"
+   "exp": "✅ (D) atorvastatin 10 mg 的降 LDL 幅度約 37%，符合至少 30～40% 的目標。\n❌ (A) pitavastatin 每日最大劑量為 4 mg，10 mg 已超量，會增加肌肉病變與橫紋肌溶解的風險。\n❌ (B) simvastatin 10 mg 僅降約 27%。\n❌ (C) pravastatin 10 mg 只降約 20%，強度不足。\n📚 出處：Applied Therapeutics—Hyperlipidemia"
   },
   {
    "n": 79,

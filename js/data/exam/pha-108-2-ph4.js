@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph4'] = {
     "irinotecan"
    ],
    "a": 0,
-   "exp": "✅ (A) 5-fluorouracil 是時間依賴型藥物，常以攜帶式輸注幫浦連續給藥 46～48 小時（如 FOLFOX、FOLFIRI 方案），可讓病人帶回家。\n❌ (B) docetaxel 為 1 小時輸注，且需在院內監測過敏反應。\n❌ (C) doxorubicin 有外滲壞死風險，須在院內經中央靜脈給予。\n❌ (D) irinotecan 為 30～90 分鐘輸注，需監測急性膽鹼性反應。\n📚 出處：NCCN 化療給藥方案"
+   "exp": "✅ (A) 5-fluorouracil 是時間依賴型藥物，常以攜帶式輸注幫浦連續給藥 46～48 小時（如 FOLFOX、FOLFIRI 方案），可讓病人帶回家。\n❌ (B) docetaxel 為 1 小時輸注，且需在院內監測過敏反應。\n❌ (C) doxorubicin 有外滲壞死風險，一般在院內經通暢的靜脈輸液管路短時間緩慢推注，並全程觀察注射部位。\n❌ (D) irinotecan 為 30～90 分鐘輸注，需監測急性膽鹼性反應。\n📚 出處：NCCN 化療給藥方案"
   },
   {
    "n": 10,

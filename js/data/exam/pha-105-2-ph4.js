@@ -783,7 +783,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph4'] = {
     "ibuprofen 200 mg po qid"
    ],
    "a": 2,
-   "exp": "✅ (C) glucosamine 為胺基糖，有報告會影響胰島素阻抗與血糖，糖尿病或老年人開始服用時應監測血糖。\n❌ (A) acetaminophen 不影響血糖（但會干擾部分血糖機讀值以外的檢驗）。\n❌ (B) chondroitin 對血糖無明顯影響。\n❌ (D) ibuprofen 的顧慮是腸胃道與腎臟，不是血糖。\n📚 出處：Natural Medicines Database—Glucosamine"
+   "exp": "✅ (C) glucosamine 為胺基糖，有報告會影響胰島素阻抗與血糖，糖尿病或老年人開始服用時應監測血糖。\n❌ (A) acetaminophen 不影響血糖（但可能干擾部分血糖機的讀值）。\n❌ (B) chondroitin 對血糖無明顯影響。\n❌ (D) ibuprofen 的顧慮是腸胃道與腎臟，不是血糖。\n📚 出處：Natural Medicines Database—Glucosamine"
   },
   {
    "n": 56,

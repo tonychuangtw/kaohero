@@ -714,7 +714,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph2'] = {
     "Ouabagenin"
    ],
    "a": 3,
-   "exp": "✅ (D) ouabagenin 的苷元帶有多達五個羥基，是強心苷元中極性最高者，故 ouabain 水溶性最好。\n❌ (A) digitoxigenin 只有兩個羥基。\n❌ (B) digoxigenin 有三個羥基。\n❌ (C) strophanthidin 的羥基數少於 ouabagenin。\n📚 出處：Trease and Evans' Pharmacognosy"
+   "exp": "✅ (D) ouabagenin 的苷元帶有多達六個羥基（C-1、3、5、11、14、19），是強心苷元中極性最高者，故 ouabain 水溶性最好。\n❌ (A) digitoxigenin 只有兩個羥基。\n❌ (B) digoxigenin 有三個羥基。\n❌ (C) strophanthidin 的羥基數少於 ouabagenin。\n📚 出處：Trease and Evans' Pharmacognosy"
   },
   {
    "n": 51,

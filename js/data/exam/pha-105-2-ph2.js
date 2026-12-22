@@ -55,7 +55,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph2'] = {
     "Wagner's reagent"
    ],
    "a": 0,
-   "exp": "✅ (A) 卡爾費雪試劑用於測定水分，不是生物鹼的沉澱檢測試劑。\n❌ (B) Mayer 試劑（碘化汞鉀）是典型的生物鹼試劑。\n❌ (C) Valser 試劑（碘化鎘鉀）亦為生物鹼試劑。\n❌ (D) Wagner 試劑（碘−碘化鉀）同樣是生物鹼試劑。\n📚 出處：Trease and Evans' Pharmacognosy—Alkaloid Tests"
+   "exp": "✅ (A) 卡爾費雪試劑用於測定水分，不是生物鹼的沉澱檢測試劑。\n❌ (B) Mayer 試劑（碘化汞鉀）是典型的生物鹼試劑。\n❌ (C) Valser 試劑（碘化汞溶於碘化鉀溶液）亦為生物鹼試劑。\n❌ (D) Wagner 試劑（碘−碘化鉀）同樣是生物鹼試劑。\n📚 出處：Trease and Evans' Pharmacognosy—Alkaloid Tests"
   },
   {
    "n": 4,
@@ -560,7 +560,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph2'] = {
     "流速減少至0.5倍，沖提時間縮小為0.5倍"
    ],
    "a": 1,
-   "exp": "✅ (B) 在流速不變下延長梯度時間，可使有機溶劑濃度上升得更緩慢，增加波峰之間的分離度。\n❌ (A) 縮短梯度時間會使波峰擠在一起。\n❌ (C) 提高流速又縮短時間會嚴重犧牲解析度。\n❌ (D) 同時降低流速與縮短時間的效果相互抵消。\n📚 出處：Skoog, Gradient Elution"
+   "exp": "✅ (B) 在流速不變下延長梯度時間，可使有機溶劑濃度上升得更緩慢，增加波峰之間的分離度。\n❌ (A) 縮短梯度時間會使波峰擠在一起。\n❌ (C) 提高流速又縮短時間會嚴重犧牲解析度。\n❌ (D) 降低流速與縮短時間都會減少梯度體積（梯度時間×流速），使梯度相對變陡，不利於分離。\n📚 出處：Skoog, Gradient Elution"
   },
   {
    "n": 40,
@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph2'] = {
     "主架構之立體結構與podophyllotoxin相同"
    ],
    "a": 3,
-   "exp": "✅ (D) 本題選錯誤者。etoposide 的 C 環立體構型（反式內酯）與 podophyllotoxin 相反，這正是它由抑制微管改為抑制 topoisomerase II 的原因。\n❌ (A) 它是 podophyllotoxin 的半合成衍生物。\n❌ (B) 分子中帶亞乙基葡萄糖基。\n❌ (C) 結構中含內酯環。\n📚 出處：Foye's Principles of Medicinal Chemistry—Podophyllotoxins"
+   "exp": "✅ (D) 本題選錯誤者。etoposide 屬表鬼臼毒素（epipodophyllotoxin）衍生物，C-4 位的立體構型與 podophyllotoxin 相反（兩者的反式內酯則相同）；C-4 的差向異構與糖基取代，加上 4'-去甲基，使作用由抑制微管改為抑制 topoisomerase II。\n❌ (A) 它是 podophyllotoxin 的半合成衍生物。\n❌ (B) 分子中帶亞乙基葡萄糖基。\n❌ (C) 結構中含內酯環。\n📚 出處：Foye's Principles of Medicinal Chemistry—Podophyllotoxins"
   },
   {
    "n": 68,

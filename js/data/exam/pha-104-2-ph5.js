@@ -758,7 +758,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
     "①②③"
    ],
    "a": 0,
-   "exp": "✅ (A) ①壬二酸、②外用 A 酸與④外用 clindamycin 都是局部治療用藥。\n❌ (B) ③isotretinoin 是口服藥（外用效果不佳且有致畸胎風險）。\n❌ (C) 同樣誤含③。\n❌ (D) 漏了④且誤含③。\n📚 出處：Applied Therapeutics—Acne"
+   "exp": "✅ (A) ①壬二酸、②外用 A 酸與④外用 clindamycin 都是局部治療用藥。\n❌ (B) ③isotretinoin 以口服治療嚴重痤瘡為主（口服有強烈致畸胎性），不列為典型的局部治療用藥。\n❌ (C) 同樣誤含③。\n❌ (D) 漏了④且誤含③。\n📚 出處：Applied Therapeutics—Acne"
   },
   {
    "n": 54,

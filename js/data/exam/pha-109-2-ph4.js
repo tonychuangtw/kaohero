@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph4'] = {
     "verapamil"
    ],
    "a": 0,
-   "exp": "✅ (A) citalopram 主要由 CYP2C19 與 CYP2D6 代謝、首渡代謝不高，受葡萄柚汁抑制腸道 CYP3A4／P-gp 的影響最小。\n❌ (B) cyclosporine 是 CYP3A4 與 P-gp 的典型受質，濃度會明顯上升。\n❌ (C) nifedipine 首渡代謝高、屬 CYP3A4 受質，血中濃度顯著增加。\n❌ (D) verapamil 同樣是 CYP3A4 受質，且本身也抑制 CYP3A4。\n📚 出處：FDA 葡萄柚汁交互作用資料"
+   "exp": "✅ (A) citalopram 主要由 CYP2C19 與 CYP3A4 代謝（CYP2D6 為次要），代謝途徑多、口服生體可用率約 80%、首渡代謝不高，受葡萄柚汁抑制腸道 CYP3A4／P-gp 的影響最小。\n❌ (B) cyclosporine 是 CYP3A4 與 P-gp 的典型受質，濃度會明顯上升。\n❌ (C) nifedipine 首渡代謝高、屬 CYP3A4 受質，血中濃度顯著增加。\n❌ (D) verapamil 同樣是 CYP3A4 受質，且本身也抑制 CYP3A4。\n📚 出處：FDA 葡萄柚汁交互作用資料"
   },
   {
    "n": 68,
@@ -1078,7 +1078,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph4'] = {
     "warfarin＋cimetidine：增加embolism風險"
    ],
    "a": 3,
-   "exp": "✅ (D) 本題選最不可能者。cimetidine 抑制 CYP2C9 會「增強」warfarin 的抗凝作用，風險是出血而非栓塞。\n❌ (A) ACEI 與利尿劑併用降壓作用加成，可能造成低血壓。\n❌ (B) verapamil 與 digoxin 皆抑制房室傳導，併用增加房室阻斷風險。\n❌ (C) linezolid 抑制 theophylline 代謝的疑慮存在，可能提高其毒性。\n📚 出處：各藥仿單交互作用段"
+   "exp": "✅ (D) 本題選最不可能者。cimetidine 抑制 CYP1A2、CYP3A4 等酵素，減少 R-warfarin 的清除，會「增強」warfarin 的抗凝作用，風險是出血而非栓塞。\n❌ (A) ACEI 與利尿劑併用降壓作用加成，可能造成低血壓。\n❌ (B) verapamil 與 digoxin 皆抑制房室傳導，併用增加房室阻斷風險。\n❌ (C) linezolid 具可逆性單胺氧化酶（MAO）抑制作用，與 theophylline 併用可能加重其交感興奮性的毒性。\n📚 出處：各藥仿單交互作用段"
   },
   {
    "n": 77,
