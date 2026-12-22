@@ -61,13 +61,27 @@ json.dump(bl, open(T + '/it.json', 'w')); os.remove(T + '/calls'); touch('stop_a
 go('blank', '--items', T + '/it.json'); ok(E(K + '.part') and not E(K + '.json'), 'blank 停檔後只該留 .part')
 go('blank', '--items', T + '/it.json'); ok(calls() == ['blank', 'judge'] and all(x['take'] for x in J(K + '.json')['rows']), f'blank 重跑應只補審：{calls()}')
 subprocess.run(['rm', '-rf', T + '/st/verify'])
-# 5. 判準、抽驗、80% 門檻
+# 5. 判準、抽驗、週額度分段
 os.environ.update({k: env[k] for k in ('EXP_CLAUDE_BIN', 'REVIEW_STATE', 'REVIEW_LOG', 'REVIEW_STOP')}); sp = importlib.util.spec_from_file_location('er', ROOT + '/tools/exp-review.py'); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
 f = lambda new, s='law': {'old': '保存 10 年', 'exp': new, 'judge': [{'old': 'err', 'new': 'ok', 'src': s}] * 2}
 ok(m.verdict(f('至少保存 7 年'), '病歷應至少保存七年')[0], '條文是中文數字也要認得'); ok(not m.verdict(f('保存 8 年'), '病歷應至少保存七年')[0], '原文沒有的新數字不能套用')
 ok(m.verdict(f('抑制 5-HT 與 COX2 受體'), '')[0], '名稱裡的數字不算新數字'); ok([m.cn(x) for x in (10, 15, 105, 120, 1030)] == ['十', '十五', '一百零五', '一百二十', '一千零三十'], '中文數字')
 ok(m.inpage('… 5-FU, (dose) 425 mg/m2 [1] per day for adults', '5-FU (dose) 425 mg/m2 per day') and not m.inpage('The half-life of the drug is 19 days in most adults', 'The half-life of the drug is 14 hours in children'), '原文比對')
 m.mkcheck([['review', P]]); m.mkcheck([['review', 'pha-115-2-ph2']]); ok('（補一句）' in open(m.jload(m.CHECK)['list'][0]['file']).read() and '抽驗' in m.hold(), '兩份沒簽要擋')
-m.check(['ok', '1', 'x']); m.week = lambda: (80, ''); m.HOLD = (80, '2999'); ok('80%' in m.hold(), '到 80% 要等'); m.HOLD = (80, '2000'); ok(not m.hold(), '過了時間要放行')
+m.check(['ok', '1', 'x'])
+D = lambda x, y=2026: m.datetime.datetime.strptime(f'{y}-{x}', '%Y-%m-%d %H:%M')
+def at(t, *L, y=2026, reset='12-25 04:00', age=5):
+    """在 t 這個時間、讀數依序是 L（(時間, %)；只給 % 就當 age 分鐘前的）時，hold() 回什麼。"""
+    t = D(t, y); L = [x if isinstance(x, tuple) else ((t - m.datetime.timedelta(minutes=age)).strftime('%m-%d %H:%M'), x) for x in L]
+    m.tpe = lambda: t; m.marks = lambda: [f'{a} ok: 主桶 {p}% / Fable 桶 64% / session ?% / 模型 claude-fable-5 / 週重置 {reset}\n' for a, p in L]; return m.hold()
+ok('上限 80%' in at('12-22 23:30', 80) and not at('12-22 23:30', 79), '① 05:30 前 80%'); ok('上限 80%' in at('12-23 05:29', 85), '① 到 05:29 都算')
+ok(not at('12-23 05:30', 97) and not at('12-24 17:00', 97), '② 用券前不設上限'); ok(not at('12-23 09:00', ('12-22 23:00', 90), 20), '② 05:30 前的高讀數不算用券')
+ok(not at('12-23 12:00', ('12-23 09:00', 84), 40), '② 沒到過 85% 不算用券'); ok(not at('12-23 12:00', ('12-23 09:00', 90), 60), '② 沒掉到 50% 以下不算用券')
+V = (('12-23 09:00', 97), ('12-23 09:10', 0)); ok(not at('12-23 12:00', *V, 74) and '上限 75%' in at('12-23 12:00', *V, 75) and '上限 75%' in at('12-24 17:59', *V, 88), '③ 用券後 75%，讀數再升高也不會變回②')
+ok(not at('12-24 18:00', *V, 91) and '上限 92%' in at('12-25 03:59', *V, 92), '④ 重置前 92%')
+N = dict(reset='01-01 04:00'); ok('上限 0%' in at('12-25 04:05', 0, **N) and '上限 0%' in at('12-25 04:05', 0), '⑤ 剛重置先不開（重置時間還沒換成下一週也一樣）')
+ok(not at('12-28 16:00', 39, **N) and '上限 40%' in at('12-28 16:00', 40, **N), '⑤ 過一半＝40%'); ok('過了 85%' in at('12-31 03:00', 80, **N) and not at('12-31 04:01', 91, **N) and '上限 92%' in at('12-31 04:01', 92, **N), '⑤ 最後 24 小時 92%')
+ok(not at('01-04 16:00', 39, y=2027, reset='01-08 04:00') and '上限 40%' in at('01-04 16:00', 40, y=2027, reset='01-08 03:59'), '⑤ 跨年'); ok('沒更新' not in at('01-01 00:30', 50, y=2027, age=60, **N), '跨年的讀數不能算成一年前')
+ok('沒更新' in at('12-22 23:30') and '沒更新' in at('12-22 23:30', 10, age=91) and not at('12-23 06:00', 10, age=300), '讀不到、太舊要等；沒有上限時不用讀')
 m.check(['bad', '2', 'x']); ok(os.path.exists(T + '/stop'), 'bad 要叫停')
 subprocess.run(['rm', '-rf', T]); print(f'exp-review 測試全過（{n} 項）')

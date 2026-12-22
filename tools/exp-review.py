@@ -32,7 +32,7 @@ LOG = os.environ.get('REVIEW_LOG', H + '/.claude/exp-review.log'); STOP = os.env
 DOUBTS, HIST = 'tools/exp-review-doubts.json', 'tools/exp-review-log.jsonl'
 TG = SH + '/machines/claudebot500/tg-sessions/tg-send.sh'
 WAKE = SH + '/machines/claudebot500/tg-sessions/tg-wake-line.sh'; CHECK = ST + '/check.json'; EVERY = 40
-HOLD = (80, '2026-12-23 05:30')   # 主線 1222-2157-89：這個時間以前週額度到 80% 就停在卷與卷之間，留給 04:30 每晚檢視
+NIGHT, EVE, RESET = (datetime.datetime(2026, 12, *x) for x in ((23, 5, 30), (24, 18, 0), (25, 4, 0)))   # 週額度分段的三個時間點（台北），規則在 cap()
 lk = threading.RLock(); GL = threading.Lock(); BLANK_N = 20; FAST = 'EXP_CLAUDE_BIN' in os.environ
 QUOTA = re.compile(r'usage limit|rate limit|overloaded|login|credit balance|authentication|hit your|Connection (refused|closed|error)', re.I)
 
@@ -72,17 +72,41 @@ def gate():
         if not why: return True
         if why[:6] != said[:6]: log('等：' + why); said = why
         time.sleep(60 if '記憶體' in why else 300)
+def tpe(): return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).replace(tzinfo=None)
+def when(s, t):
+    """紀錄裡的「12-22 22:51」沒有年份：取離 t 最近的那一年。"""
+    return min((datetime.datetime.strptime(f'{t.year + d}-{s}', '%Y-%m-%d %H:%M') for d in (-1, 0, 1) if s[:5] != '02-29' or (t.year + d) % 4 == 0), key=lambda x: abs(x - t))
+def marks():
+    try: return [l for l in open(H + '/.claude/tg-autoswitch.log', encoding='utf-8', errors='replace') if re.match(r'\d\d-\d\d \d\d:\d\d .*主桶 \d+%', l)]
+    except OSError: return []
+pct = lambda l: int(re.search(r'主桶 (\d+)%', l)[1])
 def week():
     """週額度主桶 (%, 那一行的時間)；讀不到回 (None, '')。"""
-    try: x = [l for l in open(H + '/.claude/tg-autoswitch.log') if '主桶' in l][-1]; return int(re.search(r'主桶 (\d+)%', x)[1]), x[:11].replace('-', '/')
-    except Exception: return None, ''
+    x = marks()[-1:]; return (pct(x[0]), x[0][:11].replace('-', '/')) if x else (None, '')
+def cap(t, L):
+    """主線 1222-2253-e5 的週額度分段：回 (上限 %, 說明)，上限 None＝不設。t＝台北時間，L＝marks()。只擋開新的一卷。
+    用券前不設上限，98% 由 gate() 的週暫停接手；用過券＝05:30 之後的讀數曾到 85% 以上、後來掉到 50% 以下。"""
+    if t < NIGHT: return 80, '12/23 05:30 前留給每晚檢視'
+    if t < EVE:
+        hi = False
+        for l in L:
+            if when(l[:11], t) < NIGHT: continue
+            if pct(l) >= 85: hi = True
+            elif hi and pct(l) < 50: return 75, '用券後到 12/24 18:00 留給其他線'
+        return None, ''
+    if t < RESET: return 92, '12/25 04:00 重置前'
+    e = next((when(m[1], t) for l in reversed(L) if (m := re.search(r'週重置 (\d\d-\d\d \d\d:\d\d)', l))), RESET)
+    while e <= t: e += datetime.timedelta(days=7)
+    left = (e - t).total_seconds() / 604800
+    return (92, '離週重置不到 24 小時') if left < 1 / 7 else (round((1 - left) * 100 - 10, 1), f'這週過了 {(1 - left) * 100:.0f}%，照進度慢慢用')
 def opened(): return [c for c in (jload(CHECK) or {}).get('list', []) if c['status'] == 'open']
 def hold():
-    """開新的一卷之前：抽驗沒簽、05:30 前的 80% 門檻。要等回原因，可以開回空字串。"""
+    """開新的一卷之前：抽驗沒簽、週額度分段（cap）。要等回原因，可以開回空字串。"""
     if len(opened()) >= 2: return f'抽驗第 {"、".join(str(c["id"]) for c in opened())} 份還沒簽'
-    w, _ = week()
-    if now('%Y-%m-%d %H:%M') < HOLD[1] and (w is None or w >= HOLD[0]): return f'週額度 {w}%，05:30 前留給每晚檢視'
-    return ''
+    t, L = tpe(), marks(); c, why = cap(t, L)
+    if c is None: return ''
+    if not L or t - when(L[-1][:11], t) > datetime.timedelta(minutes=90): return '週額度讀數超過 90 分鐘沒更新，等 tg-autoswitch.log'
+    return f'週額度 {pct(L[-1])}%，上限 {max(c, 0):g}%（{why}）' if pct(L[-1]) >= c else ''
 def duty():
     r = run('timeout', '90', 'bash', SH + '/machines/claudebot500/tg-sessions/line-engine.sh', 'kaohero', '--check')
     m = re.search(r'現在由：([a-z]+)', r.stdout); return m[1] if m else ''
@@ -506,7 +530,7 @@ def main():
     t0 = time.time(); tot = collections.Counter(); usd = [0.0]; w0 = week()[0]
     word = {'pha': '藥師詳解複查', 'jan': '1 月考科詳解複查', 'law': '法規科目詳解複查', 'rest': '其餘科目詳解複查', 'held': '待上架卷詳解複查'}.get(a.stage, '詳解複查') if a.mode == 'review' else '存疑題上網查證' if a.mode == 'verify' else '空白題補寫'
     log(f'開跑 {word} {len(jobs)} 份、{a.par} 條、{"套用" if a.apply else "只留紀錄"}')
-    pend, cats, al, over = [], collections.Counter(), threading.Lock(), threading.Event()
+    pend, cats, al, over = [], collections.Counter(), threading.Lock(), threading.Event(); said = ['']
     prog = lambda: f'{tot["份"]}／{len(jobs)} 份、看 {tot["題"]} 題、改 {tot["改"]} 題（已上站 {tot["上"]}）、存疑 {tot["疑"]}' + (f'、失敗 {tot["失敗"]}' if tot['失敗'] else '') + (f'；最常錯在：{"、".join(f"{k} {v}" for k, v in cats.most_common(3))}' if cats else '')
     if a.apply: tg(f'📝 {now()} {word}開跑：{len(jobs)} 份，先 {a.par} 條、記憶體夠加到 {max(a.par, a.max)} 條，每 {a.push:.0f} 分鐘上站一次。之後每兩小時報一次。')
     def flush():
@@ -530,7 +554,7 @@ def main():
         while not over.wait(20):
             try:
                 if a.apply and time.time() - lf > a.push * 60: lf = time.time(); flush()
-                if a.apply and time.time() - lr > 7200: lr = time.time(); tg(f'📝 {now()} {word}進度：{prog()}')
+                if a.apply and time.time() - lr > 7200: lr = time.time(); tg(f'📝 {now()} {word}進度：{prog()}' + (f'\n⏸ 現在不開新的一卷：{said[0]}。條件到了自動接著做。' if said[0] else ''))
                 note20()
             except Exception as e: log(f'🔴 定時工作例外：{e!r}')
     def halt(why): open(STOP, 'w').close(); log(why); tg(f'⏸ {word}停下：{why}')
@@ -561,7 +585,7 @@ def main():
         except Exception as e:
             tot['失敗'] += 1; tot['連敗'] += 1; log(f'{key} 例外：{e!r}')
             if tot['連敗'] >= 5 and not os.path.exists(STOP): halt('連續 5 份失敗，看 ~/.claude/exp-review.log')
-    q = collections.deque(jobs); said = ['']
+    q = collections.deque(jobs)
     def worker(i):
         while i >= a.par:             # 第 par+1 條起：跑滿 10 分、記憶體還有 5 GB 以上才加入
             if not q or os.path.exists(STOP): return
@@ -571,7 +595,8 @@ def main():
             w = '' if FAST else hold()
             if w:
                 with al:
-                    if w != said[0]: said[0] = w; log('不開新卷：' + w)
+                    if re.sub(r'[\d.]+%', '', w) != re.sub(r'[\d.]+%', '', said[0]): log('不開新卷：' + w)
+                    said[0] = w
                 if not q: return
                 time.sleep(60); continue
             said[0] = ''
