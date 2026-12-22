@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
     "主要發生在冬季石斑魚養殖"
    ],
    "a": 2,
-   "exp": "✅ (C) 流行性造血組織壞死病（epizootic haematopoietic necrosis, EHN）自然宿主為紅鰭鱸（redfin perch）與虹鱒，病魚常見外觀體色變黑、嗜睡、離群，剖檢可見肝、脾、腎腫大與局部壞死（肝臟常見蒼白的壞死灶），與本敘述相符。\n❌ (A) 病原 EHNV 分類上屬虹彩病毒科（Iridoviridae）的蛙病毒屬（Ranavirus），並沒有「Megalovirus」這個屬，屬名寫錯。\n❌ (B) EHN 是冷水性魚病，流行於澳洲（紅鰭鱸、虹鱒）及歐洲的部分鮭鱒養殖，發病水溫偏低；臺灣南部夏季高水溫的鱸魚養殖並非其流行型態，臺灣亦非疫區。\n❌ (D) 冬季石斑魚養殖的病害與 EHN 無關；石斑魚常見的虹彩病毒症病原屬巨大細胞病毒屬（Megalocytivirus，真鯛虹彩病毒 RSIV 類），且該病與神經壞死病毒症都好發於高水溫季節，並非冬季代表病。\n📚 出處：WOAH《Manual of Diagnostic Tests for Aquatic Animals》〈Infection with epizootic haematopoietic necrosis virus〉宿主範圍與臨床病理一節。"
+   "exp": "✅ (C) 流行性造血組織壞死病（epizootic haematopoietic necrosis, EHN）自然宿主為紅鰭鱸（redfin perch）與虹鱒，病魚常見外觀體色變黑、嗜睡、離群，剖檢可見肝、脾、腎腫大與局部壞死（肝臟常見蒼白的壞死灶），與本敘述相符。\n❌ (A) 病原 EHNV 分類上屬虹彩病毒科（Iridoviridae）的蛙病毒屬（Ranavirus），並沒有「Megalovirus」這個屬，屬名寫錯。\n❌ (B) 自然感染與發病目前只見於澳洲的紅鰭鱸（歐洲鱸，Perca fluviatilis）與虹鱒；紅鰭鱸疫情多在夏季，虹鱒養殖場發病水溫約 11～20°C。臺灣南部養殖的鱸魚不是這種魚，也不是它的流行地。\n❌ (D) 冬季石斑魚養殖的病害與 EHN 無關；石斑魚常見的虹彩病毒症病原屬巨大細胞病毒屬（Megalocytivirus，真鯛虹彩病毒 RSIV 類），且該病與神經壞死病毒症都好發於高水溫季節，並非冬季代表病。\n📚 出處：WOAH《Manual of Diagnostic Tests for Aquatic Animals》〈Infection with epizootic haematopoietic necrosis virus〉宿主範圍與臨床病理一節。"
   },
   {
    "n": 67,
