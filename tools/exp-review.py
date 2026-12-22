@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """exp-review.py — 詳解總複查／空白題補寫的批次（2026-12-22 主線派工 1222-2143-h5）。
 
-  python3 tools/exp-review.py review --match '^pha-' [--par 3] [--limit N] [--apply]
+  python3 tools/exp-review.py review --match '^pha-' [--par 6 --max 10] [--push 10] [--limit N] [--apply]   近年的先
   python3 tools/exp-review.py review --pids a,b,c      指定卷
   python3 tools/exp-review.py blank  --match '.' [--par 3] [--limit N 批] [--apply]
   python3 tools/exp-review.py blank  --items f.json    指定題 [{pid,n}]
@@ -23,7 +23,7 @@ CLAUDE = os.environ.get('EXP_CLAUDE_BIN', SH + '/tools/claude-credit.sh'); MODEL
 LOG = H + '/.claude/exp-review.log'; STOP = H + '/.claude/exp-review.stop'; MEM_MIN = int(os.environ.get('MEM_MIN', '3600'))
 DOUBTS, HIST = 'tools/exp-review-doubts.json', 'tools/exp-review-log.jsonl'
 TG = SH + '/machines/claudebot500/tg-sessions/tg-send.sh'
-lk = threading.Lock(); BLANK_N = 20
+lk = threading.Lock(); GL = threading.Lock(); BLANK_N = 20; FAST = 'EXP_CLAUDE_BIN' in os.environ
 QUOTA = re.compile(r'usage limit|rate limit|overloaded|login|credit balance|authentication|hit your|Connection (refused|closed|error)', re.I)
 
 def now(f='%m/%d %H:%M'): return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime(f)
@@ -49,7 +49,10 @@ def gate():
         except Exception: until = 0
         try: sl = open(H + '/.claude/session-limit.state').read()
         except Exception: sl = ''
+        try: wk = open(H + '/.claude/session-limit-week.state').read()
+        except Exception: wk = ''
         if until > time.time(): why = '額度暫停中（paused-until）'
+        elif re.search(r'^mode=pause', wk, re.M): why = '週額度暫停中（session-limit-week）'
         elif re.search(r'^mode=(pause|hit)', sl, re.M): why = '5 小時額度暫停中（session-limit）'
         else:
             r = run(SH + '/tools/ai-quota-ok.sh', 'claude')
@@ -101,6 +104,9 @@ def ask(tpl, T, sub, outs, turns):
     for i in range(3):
         for o in outs:
             if os.path.exists(f'{T}/{o}'): os.remove(f'{T}/{o}')
+        with GL:                      # 每開一個 session 前都看額度與記憶體；錯開 4 秒，讓前一個吃的記憶體先算進來
+            if not gate(): return None, use
+            time.sleep(0 if FAST else 4)
         t0 = time.time(); env = {**os.environ, 'CLAUDE_CREDIT': 'off', 'CLAUDE_CREDIT_TAG': 'kaohero-exp-review', 'DISABLE_AUTOUPDATER': '1'}
         env.pop('TELEGRAM_STATE_DIR', None)
         try:
@@ -116,7 +122,6 @@ def ask(tpl, T, sub, outs, turns):
         if all(isinstance(x, list) for x in res): return res, use
         log(f'  {sub.get("TITLE", tpl)} 第 {i + 1} 次沒寫齊：{(se + str(d.get("subtype", "")) + str(d.get("result", ""))[:150])[-250:]}')
         if QUOTA.search(se + str(d.get('result', ''))): time.sleep(900 if not os.path.exists(STOP) else 0)
-        if not gate(): break
     return None, use
 def add(a, b):
     for k in b: a[k] = round(a.get(k, 0) + b[k], 3)
@@ -205,25 +210,34 @@ def blank(key, lst):
         return {'pid': key, 'at': now('%Y-%m-%d %H:%M'), 'n': len(items), 'use': use, 'rows': rows, 'missing': [by[k]['pid'] + '#' + str(by[k]['n']) for k in by if not any(r['k'] == k for r in rows)]}
     finally: shutil.rmtree(T, ignore_errors=True)
 
-def apply(mode, rec):
-    """寫進題庫：拿提交鎖 → set-exp／set-note → build-index → test → 靜態頁 → commit、push。測試不過就還原。"""
+def apply(mode, recs):
+    ok = _apply(mode, recs)
+    if ok or len(recs) < 2 or os.path.exists(STOP): return ok
+    m = len(recs) // 2; log(f'{len(recs)} 份整批沒寫成，拆半再試'); return apply(mode, recs[:m]) + apply(mode, recs[m:])
+def _apply(mode, recs):
+    """一次寫一批（多卷一個 commit，少部署幾次）；整批不過就對半拆，找出是哪一卷。回寫成功的紀錄。寫進題庫：拿提交鎖 → set-exp／set-note → build-index → test → 靜態頁 → commit、push。測試不過就還原。"""
     with open(H + '/.cache/kaohero-exp-commit.lock', 'w') as L:
         fcntl.flock(L, fcntl.LOCK_EX)
         if mode == 'review':
-            ex = [{'pid': rec['pid'], 'n': f['n'], 'exp': f['exp']} for f in rec['findings'] if f['take']]; nt = []
-            db = [{'pid': rec['pid'], 'n': f['n'], **{k: f.get(k) for k in ('cat', 'sev', 'wrong', 'why', 'exp', 'judge', 'bad')}} for f in rec['findings'] if not f['take']]
+            cur = {(it['pid'], it['n']): it['exp'] for r in recs if any(f['take'] for f in r['findings']) for it in json.loads(run('node', 'tools/exp-review-dump.js', r['pid']).stdout)}
+            for r in recs:            # 複查之後有人改過那題，就不蓋
+                for f in r['findings']:
+                    if f['take'] and cur.get((r['pid'], f['n'])) != f['old']: f['take'] = False; f['bad'] = '複查後題庫已被改過'
+            ex = [{'pid': rec['pid'], 'n': f['n'], 'exp': f['exp']} for rec in recs for f in rec['findings'] if f['take']]; nt = []
+            db = [{'pid': rec['pid'], 'n': f['n'], **{k: f.get(k) for k in ('cat', 'sev', 'wrong', 'why', 'exp', 'judge', 'bad')}} for rec in recs for f in rec['findings'] if not f['take']]
         else:
-            ex = [r['p'] for r in rec['rows'] if r['take'] and r['way'] == 'exp']; nt = [r['p'] for r in rec['rows'] if r['take'] and r['way'] == 'note']
-            db = [{**r['p'], **{k: r.get(k) for k in ('v', 'why', 'bad')}} for r in rec['rows'] if not r['take'] and r['way'] != 'skip']
+            ex = [r['p'] for rec in recs for r in rec['rows'] if r['take'] and r['way'] == 'exp']; nt = [r['p'] for rec in recs for r in rec['rows'] if r['take'] and r['way'] == 'note']
+            db = [{**r['p'], **{k: r.get(k) for k in ('v', 'why', 'bad')}} for rec in recs for r in rec['rows'] if not r['take'] and r['way'] != 'skip']
+        name = recs[0]['pid'] + (f' 等 {len(recs)} 份' if len(recs) > 1 else '')
         pids = sorted({x['pid'] for x in ex + nt}); T = tempfile.mkdtemp()
         gen = ['js/data/exams.js', 'js/data/noexp.js', 'index.html', 'llms.txt']
-        back = lambda why: (run('git', 'checkout', '--', *gen, *[f'js/data/exam/{p}.js' for p in pids], 'tools/exp-skips.json'), log(f'🔴 {rec["pid"]} 套用失敗，已還原：{why[-250:]}'))
+        back = lambda why: (run('git', 'checkout', '--', *gen, *[f'js/data/exam/{p}.js' for p in pids], 'tools/exp-skips.json'), log(f'🔴 {name} 套用失敗，已還原：{why[-250:]}'))
         if pids and run('git', 'status', '--porcelain', '--', *gen, *[f'js/data/exam/{p}.js' for p in pids], 'tools/exp-skips.json').stdout.strip():
-            log(f'🔴 {rec["pid"]} 沒套用：題庫檔有別人沒 commit 的改動'); return False
+            log(f'🔴 {name} 沒套用：題庫檔有別人沒 commit 的改動'); return []
         for a, kd in ((ex, 'exp'), (nt, 'note')):
             if not a: continue
             jsave(f'{T}/{kd}.json', a); r = run('node', f'tools/set-{kd}.js', f'{T}/{kd}.json', '--write')
-            if r.returncode: back(r.stdout + r.stderr); return False
+            if r.returncode: back(r.stdout + r.stderr); return []
         if pids:
             if mode == 'blank':   # 寫了的題從跳過清單拿掉
                 sk = jload('tools/exp-skips.json'); done = {(x['pid'], x['n']) for x in ex}
@@ -234,24 +248,26 @@ def apply(mode, rec):
                 raw = open('tools/exp-skips.json', encoding='utf-8').read(); ind = 1 if raw.startswith('{\n ') and not raw.startswith('{\n  ') else 2 if raw.startswith('{\n') else None
                 open('tools/exp-skips.json', 'w', encoding='utf-8').write(json.dumps(sk, ensure_ascii=False, indent=ind) + ('\n' if raw.endswith('\n') else ''))
             run('node', 'tools/build-index.js', '--write'); r = run('node', 'test/test.js')
-            if r.returncode: back(r.stdout + r.stderr); return False
+            if r.returncode: back(r.stdout + r.stderr); return []
             for p in pids:
                 if os.path.isdir('exam/' + p): run('node', 'tools/build-pages.js', '--only', p, '--write')
         d = jload(DOUBTS, []); d = [x for x in d if (x['pid'], x['n']) not in {(y['pid'], y['n']) for y in db}] + db; jsave(DOUBTS, d)
-        cats = collections.Counter(f['cat'] for f in rec.get('findings', []) if f['take'])
-        with open(HIST, 'a', encoding='utf-8') as f:
-            f.write(json.dumps({'mode': mode, 'pid': rec['pid'], 'at': rec['at'], 'n': rec['n'], 'changed': [f"{x['pid']}#{x['n']}" for x in ex + nt], 'doubt': len(db), 'cats': cats,
+        with open(HIST, 'a', encoding='utf-8') as h:
+          for rec in recs:
+            fs = rec.get('findings', rec.get('rows')); ch = [f"{rec['pid']}#{f['n']}" if mode == 'review' else f"{f['p']['pid']}#{f['p']['n']}" for f in fs if f['take']]
+            h.write(json.dumps({'mode': mode, 'pid': rec['pid'], 'at': rec['at'], 'n': rec['n'], 'changed': ch, 'doubt': sum(not f['take'] and f.get('way') != 'skip' for f in fs),
+                                'cats': collections.Counter(f['cat'] for f in rec.get('findings', []) if f['take']),
                                 'usd': round(rec['use']['cost'], 2), 'min': round(rec['use']['sec'] / 60, 1)}, ensure_ascii=False) + '\n')
         paths = [DOUBTS, HIST, *([*gen, 'sitemap.xml', 'tools/exp-skips.json'] if pids else []), *[f'js/data/exam/{p}.js' for p in pids], *['exam/' + p for p in pids]]
         r = run('bash', 'tools/gadd.sh', *paths)
-        what = f'複查 {rec["title"]}：{rec["n"]} 題改 {len(ex)} 題' if mode == 'review' else f'空白題補寫 {rec["pid"]}：詳解 {len(ex)}、勘誤 {len(nt)}'
+        tn = sum(x['n'] for x in recs); what = f'詳解複查 {recs[0]["title"]}{" 等 %d 卷" % len(recs) if len(recs) > 1 else ""}：{tn} 題改 {len(ex)} 題' if mode == 'review' else f'空白題補寫 {name}（{tn} 題）：詳解 {len(ex)}、勘誤 {len(nt)}'
         c = run('git', 'commit', '-q', '-m', f'[kaohero/claude] {what}，存疑 {len(db)}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>')
-        if r.returncode or c.returncode: log(f'🔴 {rec["pid"]} commit 失敗：{(r.stderr + c.stdout + c.stderr)[-250:]}'); tg(f'🔴 複查批次停下：{rec["pid"]} commit 失敗，看 ~/.claude/exp-review.log'); open(STOP, 'w').close(); return False
+        if r.returncode or c.returncode: log(f'🔴 {name} commit 失敗：{(r.stderr + c.stdout + c.stderr)[-250:]}'); tg(f'🔴 複查批次停下：{name} commit 失敗，看 ~/.claude/exp-review.log'); open(STOP, 'w').close(); return []
         for _ in range(3):
             if run('git', 'push', '-q').returncode == 0: break
             run('git', 'pull', '--rebase', '-q')
-        else: log(f'🔴 {rec["pid"]} push 失敗'); return False
-        return True
+        else: log(f'🔴 {name} push 失敗'); return recs   # 已 commit，下一批會一起推
+        return recs
 
 def stat(mode):
     rs = [jload(f'{ST}/{mode}/{f}') for f in sorted(os.listdir(f'{ST}/{mode}')) if f.endswith('.json')]
@@ -263,7 +279,7 @@ def stat(mode):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('mode', choices=['review', 'blank', 'stat']); ap.add_argument('which', nargs='?', default='review')
-    ap.add_argument('--match', default='.'); ap.add_argument('--pids'); ap.add_argument('--items'); ap.add_argument('--par', type=int, default=2); ap.add_argument('--limit', type=int, default=0); ap.add_argument('--apply', action='store_true')
+    ap.add_argument('--match', default='.'); ap.add_argument('--pids'); ap.add_argument('--items'); ap.add_argument('--par', type=int, default=2); ap.add_argument('--max', type=int, default=0); ap.add_argument('--push', type=int, default=10); ap.add_argument('--limit', type=int, default=0); ap.add_argument('--apply', action='store_true')
     a = ap.parse_args()
     if a.mode == 'stat': return stat(a.which)
     if os.uname().nodename != 'claudebot500': sys.exit('只能在 brain 跑（shared.md §12.1）')
@@ -280,25 +296,59 @@ def main():
             seen = {(r['p']['pid'], r['p']['n']) for f in os.listdir(f'{ST}/blank') if f.endswith('.json') for r in (jload(f'{ST}/blank/{f}') or {}).get('rows', [])}
             lst = [x for x in lst if (x['pid'], x['n']) not in seen]
         jobs = [(f'{lst[i]["pid"]}_{lst[i]["n"]}+{len(lst[i:i + BLANK_N])}', lst[i:i + BLANK_N]) for i in range(0, len(lst), BLANK_N)]
+        if not a.items and a.apply:   # 上次寫好還沒進題庫的先補
+            jobs = [(x[:-5], None) for x in sorted(os.listdir(f'{ST}/blank')) if x.endswith('.json') and not (jload(f'{ST}/blank/{x}') or {}).get('applied')] + jobs
     if a.limit: jobs = jobs[:a.limit]
     t0 = time.time(); last = [t0]; tot = collections.Counter(); usd = [0.0]
     log(f'開跑 {a.mode} {len(jobs)} 份、{a.par} 條、{"套用" if a.apply else "只留紀錄"}')
+    pend, cats, al, fl = [], collections.Counter(), threading.Lock(), threading.Lock()
+    word = '藥師詳解複查' if a.mode == 'review' and all(p.startswith('pha-') for p, _ in jobs) else '詳解複查' if a.mode == 'review' else '空白題補寫'
+    prog = lambda: f'{tot["份"]}／{len(jobs)} 份、看 {tot["題"]} 題、改 {tot["改"]} 題（已上站 {tot["上"]}）、存疑或沒過審 {tot["疑"]}、失敗 {tot["失敗"]}' + (f'；最常錯在：{"、".join(f"{k} {v}" for k, v in cats.most_common(3))}' if cats else '')
+    if a.apply: tg(f'📝 {now()} {word}開跑：{len(jobs)} 份，先 {a.par} 條、記憶體夠加到 {max(a.par, a.max)} 條，每滿 {a.push} 份上站一次。之後每兩小時報一次。')
+    def flush(least):
+        with fl:
+            with al: rs = pend[:] if len(pend) >= least else []; del pend[:len(rs)]
+            if not rs: return
+            for rec in apply(a.mode, rs):
+                rec['applied'] = now('%Y-%m-%d %H:%M'); jsave(f'{ST}/{a.mode}/{rec["pid"]}.json', rec); tot['上'] += sum(x['take'] for x in rec.get('findings', rec.get('rows')))
+            bad = [r['pid'] for r in rs if not r.get('applied')]
+            if bad: tot['失敗'] += len(bad); log(f'🔴 沒寫進題庫（紀錄還在，重跑會再試）：{"、".join(bad)}')
     def one(job):
         key, lst = job; f = f'{ST}/{a.mode}/{key}.json'; rec = jload(f)
         try:
             if rec is None:
-                if os.path.exists(STOP) or not gate(): return
+                if os.path.exists(STOP): return
                 if duty() not in ('claude', ''): open(STOP, 'w').close(); log('本線不是 claude 當班，停下'); tg('⏸ 複查批次停下：本線當班換成別家，這支只用 claude'); return
                 s0 = time.time(); rec = review(key) if a.mode == 'review' else blank(key, lst)
-                if rec is None: tot['失敗'] += 1; log(f'{key} 失敗，這次沒做成'); return
+                if rec is None:
+                    if not os.path.exists(STOP): tot['失敗'] += 1; log(f'{key} 失敗，這次沒做成')
+                    return
                 rec['wall'] = round(time.time() - s0); jsave(f, rec); usd[0] += rec['use']['cost']
                 fs = rec.get('findings', rec.get('rows')); log(f'{key} {rec["n"]} 題 報 {len(fs)} 取 {sum(x["take"] for x in fs)} ${rec["use"]["cost"]:.2f} {rec["wall"] / 60:.1f} 分')
-            if a.apply and not rec.get('applied') and apply(a.mode, rec): rec['applied'] = now('%Y-%m-%d %H:%M'); jsave(f, rec)
-            tot['份'] += 1; tot['題'] += rec['n']; tot['改'] += sum(x['take'] for x in rec.get('findings', rec.get('rows')))
+            fs = rec.get('findings', rec.get('rows'))
+            with al:
+                tot['份'] += 1; tot['題'] += rec['n']; tot['改'] += sum(x['take'] for x in fs); tot['疑'] += sum(not x['take'] and x.get('way') != 'skip' for x in fs)
+                cats.update(x['cat'] for x in fs if x['take'] and 'cat' in x)
+                if a.apply and not rec.get('applied'): pend.append(rec)
+            flush(a.push)
         except Exception as e: tot['失敗'] += 1; log(f'{key} 例外：{e!r}')
-        if a.apply and time.time() - last[0] > 7200: last[0] = time.time(); tg(f'📝 {now()} {"藥師詳解複查" if a.mode == "review" else "空白題補寫"}進度：{tot["份"]}／{len(jobs)} 份、{tot["題"]} 題、寫入 {tot["改"]} 題、失敗 {tot["失敗"]}')
+        if a.apply and time.time() - last[0] > 7200: last[0] = time.time(); tg(f'📝 {now()} {word}進度：{prog()}')
         if tot['失敗'] >= 5 and not os.path.exists(STOP): open(STOP, 'w').close(); tg('⚠️ 複查批次累計 5 次失敗，先停，看 ~/.claude/exp-review.log')
-    with cf.ThreadPoolExecutor(a.par) as ex: list(ex.map(one, jobs))
-    s = f'{a.mode} 收工：{dict(tot)} ${usd[0]:.2f} {(time.time() - t0) / 60:.0f} 分'; log(s)
-    if a.apply: tg(f'📝 {now()} {s}')
+    q = collections.deque(jobs)
+    def worker(i):
+        while i >= a.par:             # 第 par+1 條起：跑滿 10 分、記憶體還有 5 GB 以上才加入
+            if not q or os.path.exists(STOP): return
+            if time.time() - t0 > 600 + 60 * (i - a.par) and int(re.search(r'MemAvailable:\s+(\d+)', open('/proc/meminfo').read())[1]) > 5000 * 1024: log(f'加開第 {i + 1} 條'); break
+            time.sleep(30)
+        while not os.path.exists(STOP):
+            try: job = q.popleft()
+            except IndexError: return
+            one(job)
+    ts = [threading.Thread(target=worker, args=(i,)) for i in range(max(a.par, a.max))]
+    for t in ts: t.start()
+    for t in ts: t.join()
+    flush(1)
+    s = f'{a.mode} {"停下" if os.path.exists(STOP) else "收工"}：{prog()} ${usd[0]:.2f} {(time.time() - t0) / 60:.0f} 分'; log(s)
+    if a.apply: tg(f'📝 {now()} {word}{"停下" if os.path.exists(STOP) else "做完"}：{prog()}')
+    if os.path.exists(STOP): sys.exit(3)
 if __name__ == '__main__': main()
