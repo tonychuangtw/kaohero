@@ -465,7 +465,9 @@ window.APP_EXAM_PAPERS['psy-114-1-psyb005'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D)。D 把多元族群的效度一概說成較差，與部分跨文化研究不符。但 C 也不對：BDI-II 測的是憂鬱症狀的嚴重度，不是用來比對答案找出非理性信念（那是認知治療的其他工具）。\n考試照官方答案 D。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2729713；https://pmc.ncbi.nlm.nih.gov/articles/PMC2729713"
   },
   {
    "n": 33,

@@ -197,7 +197,9 @@ window.APP_EXAM_PAPERS['rad-113-2-rad1'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A)。A 成立：篩骨以垂直板構成鼻中隔、以上中鼻甲構成鼻腔外側壁。但 B 蝶骨依字面也成立：蝶嵴與蝶嘴參與鼻中隔後部，翼突內側板參與鼻腔外側壁後部，題目只問「一部分」。\n考試照官方答案 A。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "https://www.kenhub.com/en/library/anatomy/nasal-septum；https://en.wikipedia.org/wiki/Nasal_cavity"
   },
   {
    "n": 14,
@@ -493,7 +495,9 @@ window.APP_EXAM_PAPERS['rad-113-2-rad1'] = {
    "a": 2,
    "note": "⚠ 官方公布答案是 (C)。C 成立：排出的卵外面有透明帶與放射冠。但 D 也可以成立：放射冠本身就是隨卵一起排出的顆粒層細胞，選項①寫的是「顆粒層細胞」而不是整層卵泡壁，依字面並沒有錯。\n考試照官方答案 C。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7038817；https://pmc.ncbi.nlm.nih.gov/articles/PMC8391237"
   },
   {
    "n": 35,

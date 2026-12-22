@@ -323,8 +323,9 @@ window.APP_EXAM_PAPERS['opt-113-2-opt3'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D) 矢量圖卡，但與驗光學教科書對雙眼自覺式驗光的分類衝突。\n矢量圖卡利用偏光原理：受檢者戴偏光鏡片，兩眼同時張開並共同看到周邊的融像目標，部分視標則只給右眼或左眼看，因此能在維持雙眼視覺下分別驗光，本來就是典型的雙眼驗光方法。\n(A) Humphriss 法以霧視抑制一眼的中央視覺、(B) Turville 法與 (C) Morgan 法以中隔分開兩眼視標，也都能保留周邊融像。四項都可達到雙眼視覺，題目沒有真正「不是」的選項。\n考生怎麼辦：這一題的計分答案是 (D)；觀念上請把四種方法都記為雙眼驗光法，不要因此記成矢量圖卡無法維持雙眼視覺。",
    "ref": [],
-   "checked": "2026-12-22",
-   "basis": "教科書"
+   "checked": "2026-12-23",
+   "basis": "指引",
+   "src": "https://www.stereooptical.com/wp-content/uploads/2018/01/70126-BORISH-Manual-2015.pdf；https://www.stereooptical.com/wp-content/uploads/2018/01/70126-BORISH-Manual-2015.pdf"
   },
   {
    "n": 23,

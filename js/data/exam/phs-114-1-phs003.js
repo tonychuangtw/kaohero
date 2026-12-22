@@ -169,7 +169,9 @@ window.APP_EXAM_PAPERS['phs-114-1-phs003'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D)。D 錯誤成立：有相關不能直接推論因果。但 B 的「必定是研究中有偏差」也錯，隨機誤差就足以造成觀察到的相關；A 也不對，設計嚴謹而未觀察到相關仍不能據此排除因果（可能是檢定力不足）。\n考試照官方答案 D。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "https://www.healthknowledge.org.uk/public-health-textbook/research-methods/1a-epidemiology/association-causation；https://www.healthknowledge.org.uk/e-learning/epidemiology/practitioners/chance-bias-confounding"
   },
   {
    "n": 12,
@@ -367,7 +369,9 @@ window.APP_EXAM_PAPERS['phs-114-1-phs003'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B)。B 錯誤成立：依實際接受治療分組會失去隨機化的保護，不是最完美的方法，初步分析應採意向性分析。但 D 也錯：少數高風險個案交叉就可能讓三種分析結果差很多，不能由差異大小推論交叉人數多。\n考試照官方答案 B。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC81628"
   },
   {
    "n": 26,

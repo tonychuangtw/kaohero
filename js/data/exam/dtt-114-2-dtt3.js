@@ -423,9 +423,11 @@ window.APP_EXAM_PAPERS['dtt-114-2-dtt3'] = {
     "貴金屬合金中的金合金或金鈀銀合金都是適合的金屬基底材料"
    ],
    "a": 2,
-   "note": "⚠ 官方公布答案是 (C)。C 錯誤成立：聚醚碸與聚碳酸酯都不是甲基丙烯酸甲酯（MMA）系樹脂。但 B 把光聚合基底樹脂一概歸入 MMA 系也不精確，常見的光聚合基底樹脂以 UDMA 為主體、原廠載明不含 MMA 單體。\n考試照官方答案 C。",
+   "note": "⚠ 官方公布答案是 (C)。C 錯誤成立：聚醚碸與聚碳酸酯都不是甲基丙烯酸甲酯（MMA）系樹脂。但 B 把光聚合基底樹脂一概歸入 MMA 系也不精確，常見的光聚合基底樹脂以 UDMA 為主體、文獻載明不含 MMA 單體。\n考試照官方答案 C。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3204449；https://pmc.ncbi.nlm.nih.gov/articles/PMC9921156"
   },
   {
    "n": 30,

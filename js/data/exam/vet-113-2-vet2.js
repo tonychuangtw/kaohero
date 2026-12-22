@@ -876,8 +876,9 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A) lactulose，但這與藥理學教科書的瀉劑作用時間分類衝突。\n口服乳果糖要到大腸被細菌分解成有機酸才產生滲透作用，通常需 1～3 天；methylcellulose（膨脹性）與 docusate（軟便劑）也約需 1～3 天。\ncastor oil 在小腸被脂肪酶水解成蓖麻油酸，直接刺激腸道分泌與蠕動，口服後約數小時內就會排便，是四者中最快的，依教科書應選 (D)。\n作答本題時知道公布答案為 (A) 即可；觀念上請記「蓖麻油快、乳果糖慢」，遇到其他同類題目以此判斷。",
    "ref": [],
-   "checked": "2026-12-22",
-   "basis": "教科書"
+   "checked": "2026-12-23",
+   "basis": "指引",
+   "src": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f20de8f2-3637-4485-8b80-0a12fd5e651c；https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=887157ba-3c91-4fbf-bb12-b49c6fa4252c"
   },
   {
    "n": 62,

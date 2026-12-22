@@ -43,8 +43,9 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B) 電中性分子，但這與 ⁹⁹ᵐTc-IDA 類藥物的已知結構不符。\n衝突點：⁹⁹ᵐTc-DISIDA 由一個 Tc(III) 與兩個 IDA 配位基組成，每個配位基帶 −2 電荷，淨電荷＝(+3)＋2×(−2)＝−1，是帶負電的錯合物，由肝細胞的陰離子運輸途徑攝取。\n其他選項也不成立：它在肝細胞內幾乎不被代謝，以原形排入膽汁；只有少部分經尿液排出；用途是肝膽造影，不是腎功能檢查。\n考生怎麼辦：重做這份考古題時知道公布答案是 (B) 即可，觀念請記「帶負電、不被代謝、經膽汁排出、做肝膽造影」，不要記成電中性。",
    "ref": [],
-   "checked": "2026-12-22",
-   "basis": "教科書"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://jnm.snmjournals.org/content/21/12/1180.full.pdf"
   },
   {
    "n": 3,
@@ -159,8 +160,9 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A)，但 (B) 同樣是錯誤敘述，本題有兩個可選的答案。\n(A) 錯在用途：⁹⁰Y 是純 β 射線核種，⁹⁰Y-Zevalin 是治療用藥，為美國 FDA 首個核准的放射免疫治療藥物，不是診斷藥物。\n(B) 錯在抗體種類：Zevalin 的抗體 ibritumomab 是鼠源（murine）抗 CD20 單株抗體；嵌合（chimeric）抗體是療程中合併使用、未標幟的 rituximab。\n考生怎麼辦：(C) 半衰期約 64 小時、(D) 用於復發的非何杰金氏淋巴瘤都正確。重做本題時知道公布答案是 (A)，但要另外記住 ibritumomab 是鼠源抗體，別把 (B) 當成正確觀念。",
    "ref": [],
-   "checked": "2026-12-22",
-   "basis": "教科書"
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "https://www.ema.europa.eu/en/documents/product-information/zevalin-epar-product-information_en.pdf"
   },
   {
    "n": 11,

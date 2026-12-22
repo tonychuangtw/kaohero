@@ -379,7 +379,9 @@ window.APP_EXAM_PAPERS['rad-113-1-rad1'] = {
    "a": 2,
    "note": "⚠ 官方公布答案是 (C)。小腸絨毛的微血管是有孔型，C 成立。但 B 胰臟也有：胰島的微血管屬典型的有孔微血管，與內分泌組織一致，依題面兩個選項都對。\n考試照官方答案 C。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1869843"
   },
   {
    "n": 27,
@@ -689,7 +691,9 @@ window.APP_EXAM_PAPERS['rad-113-1-rad1'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B)。B 錯誤成立：平靜呼氣時肋膜腔壓仍低於大氣壓。但 C、D 的敘述方式也不對——跨肺壓是肺泡壓減肋膜腔壓、回彈壓也是壓差，數值只有幾公分水柱，拿來跟「一大氣壓」比大小本身就不成立。\n考試照官方答案 B。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing；https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
   },
   {
    "n": 49,
@@ -703,9 +707,11 @@ window.APP_EXAM_PAPERS['rad-113-1-rad1'] = {
     "呼吸性酸中毒合併腎臟代償"
    ],
    "a": 3,
-   "note": "⚠ 官方公布答案是 (D)。三個數值互相矛盾：用亨德森－哈塞巴爾赫公式算，pH＝6.1＋log[38／(0.03×60)]≈7.43，不是題目給的 7.33；若 pH 7.33 與 PaCO₂ 60 正確，HCO₃⁻ 應約 31 mEq/L。按「PaCO₂ 升高、HCO₃⁻ 代償上升」的型態選 D 即可，別想用數字對出來。\n考試照官方答案 D。",
+   "note": "⚠ 官方公布答案是 (D)。三個數值互相矛盾：用亨德森－哈塞巴爾赫公式算，pH＝6.1＋log[38／(0.03×60)]≈7.42，不是題目給的 7.33；若 pH 7.33 與 PaCO₂ 60 正確，HCO₃⁻ 應約 31 mEq/L。按「PaCO₂ 升高、HCO₃⁻ 代償上升」的型態選 D 即可，別想用數字對出來。\n考試照官方答案 D。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "題目矛盾",
+   "src": "6.1＋log[38÷(0.03×60)]＝7.42"
   },
   {
    "n": 50,

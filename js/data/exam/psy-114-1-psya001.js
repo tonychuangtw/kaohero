@@ -57,8 +57,9 @@ window.APP_EXAM_PAPERS['psy-114-1-psya001'] = {
    "a": 1,
    "note": "⚠ 官方公布的答案是 (B)，但這個選項的敘述有歧義。若「右眼球的右視野」指右眼所見的右半邊視野，影像會落在鼻側視網膜、於視交叉越過中線，最後確實送到左腦初級視覺皮質，(B) 反而正確；要讀成視網膜的右半部才會變成錯誤敘述。作答時依官方答案選 (B)。",
    "ref": [],
-   "checked": "2026-12-20",
-   "basis": "題目矛盾"
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter15.html；https://nba.uth.tmc.edu/neuroscience/m/s2/chapter15.html"
   },
   {
    "n": 4,

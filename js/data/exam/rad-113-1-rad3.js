@@ -704,7 +704,9 @@ window.APP_EXAM_PAPERS['rad-113-1-rad3'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B)。B 是四個選項中最適當的（0.6 cm³ 是法墨型游離腔的典型體積），但「不具能量依存性」並不精確：它的能量依存性較小，參考劑量學仍要依射束品質做校正因子修正。\n考試照官方答案 B，題目問的是「最適當」。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9542991"
   },
   {
    "n": 50,
@@ -1143,7 +1145,9 @@ window.APP_EXAM_PAPERS['rad-113-1-rad3'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B)。B 成立：OSEM 用子集合更新，達到類似影像品質所需時間比 MLEM 短。但 A 也成立：FBP 可搭配 Chang 衰減校正，MLEM／OSEM 也能把衰減模型納入系統矩陣，三者都可合併物理修正。\n考試照官方答案 B。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4938877/；https://pmc.ncbi.nlm.nih.gov/articles/PMC8712636"
   }
  ]
 };

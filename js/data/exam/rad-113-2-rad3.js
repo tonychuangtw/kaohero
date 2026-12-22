@@ -43,7 +43,9 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A)。焦斑越小幾何模糊越少，放大倍率越高焦斑模糊被放得越大，官方據此選小焦斑搭配低倍率。但放大攝影提高倍率的用意正是讓病灶在偵檢器上占更多像素、擺脫偵檢器取樣的限制，焦斑夠小時高倍率反而可能提高以物面計的系統解析度；題目沒給焦斑尺寸、倍率數值與偵檢器特性，也沒說明 MTF 在物面還是像面量測。\n考試照官方答案 A，答題時以焦斑幾何模糊為判斷主軸。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://www.osti.gov/biblio/20775137；https://scholars.duke.edu/publication/705040"
   },
   {
    "n": 3,
@@ -471,7 +473,9 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
    "a": 2,
    "note": "⚠ 官方公布答案是 (C)。C 錯誤成立：提高影片率不會增加穿透深度，兩者互相排擠。但 A 也不成立：固定深度下增加發射焦點數會讓每條掃描線需要更多脈衝，結果是影片率下降，脈衝重複頻率由深度決定、不會跟著變高。\n考試照官方答案 C。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "https://humanhealth.iaea.org/HHW/MedicalPhysics/TheMedicalPhysicist/Studentscorner/HandbookforTeachersandStudents/Chapter_13.pdf"
   },
   {
    "n": 33,

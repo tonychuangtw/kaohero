@@ -577,7 +577,9 @@ window.APP_EXAM_PAPERS['rad-113-1-rad5'] = {
    "a": 2,
    "note": "⚠ 官方公布答案是 (C)。C 錯誤成立：那是直腸參考點的定位方式（陰道後壁後方 5 mm），膀胱點取的是導尿管氣球後緣中央。但 D 也錯：側位影像的骨盆壁參考點依左右髖臼的最頭側點定位，不是前緣中點。\n考試照官方答案 C。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3958997；https://pmc.ncbi.nlm.nih.gov/articles/PMC3958997"
   },
   {
    "n": 41,
@@ -663,7 +665,9 @@ window.APP_EXAM_PAPERS['rad-113-1-rad5'] = {
    "a": 2,
    "note": "⚠ 官方公布答案是 (C)。官方把「加馬刀可執行影像導引放射治療」判為錯誤，是以傳統加馬刀機型為準。但 Gamma Knife Icon 已內建機載錐狀射束 CT，可做立體定位、影像比對與擺位修正，屬影像導引，題目沒有限定機型。\n考試照官方答案 C。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6123129/；https://pmc.ncbi.nlm.nih.gov/articles/PMC6123129/"
   },
   {
    "n": 47,

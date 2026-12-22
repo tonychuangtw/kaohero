@@ -814,8 +814,9 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A)，但 (B) 同樣是正確的運動強度設定法。\n(A) 是最大心跳百分比法；(B) 是心跳儲備法（Karvonen 公式），公式無誤，45～85% 也落在 ACSM 對中等到費力強度建議的 40～89% 心跳儲備之內。\n題目沒有指定用哪一種方法，因此無法把 (B) 判為錯誤。\n考生兩種算法都要會：不知道安靜心跳時用 (A) 的簡易法，知道安靜心跳時用 (B) 較個人化；遇到這題原題記 (A)。",
    "ref": [],
-   "checked": "2026-12-22",
-   "basis": "指引"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9830234/；https://pmc.ncbi.nlm.nih.gov/articles/PMC9830234/"
   },
   {
    "n": 58,

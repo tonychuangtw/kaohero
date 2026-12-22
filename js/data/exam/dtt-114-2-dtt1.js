@@ -87,7 +87,9 @@ window.APP_EXAM_PAPERS['dtt-114-2-dtt1'] = {
    "a": 1,
    "note": "⚠ 官方公布答案是 (B)。口腔組織學把牙周韌帶的水平纖維群放在牙根頸側約 1/3（齒槽嵴纖維群的根尖側），牙根中段主要是斜纖維群（占約 2/3，是最大的一群）。依教科書定位，官方答案 B 的「中段」對不上。\n考試照官方答案 B；記法是「頸側：齒槽嵴→水平→斜→根尖」由上往下。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "https://digitalhistology.org/organs-systems/digestive/oral-cavity/tooth/advanced/advanced-tooth/；https://uomustansiriyah.edu.iq/media/lectures/3/3_2025_02_05!07_39_41_PM.pdf"
   },
   {
    "n": 6,
@@ -216,8 +218,9 @@ window.APP_EXAM_PAPERS['dtt-114-2-dtt1'] = {
    "a": 3,
    "note": "⚠ 官方公布的答案是 (D)：正中門齒的齒隙反而容易清潔、不易造成鄰接面齲齒，所以 (D) 的敘述錯誤。但 (B) 把靠近切緣的缺損稱為耗裂（abfraction）也有術語上的問題——耗裂的典型部位在齒頸部，切緣的碎裂一般歸為磨耗或咬耗。作答時依官方答案選 (D)。",
    "ref": [],
-   "checked": "2026-12-20",
-   "basis": "教科書"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3845299"
   },
   {
    "n": 15,
@@ -527,7 +530,9 @@ window.APP_EXAM_PAPERS['dtt-114-2-dtt1'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D)。A（二氧化矽顆粒變小）、B（含量變多）、C（水粉比變小）都會加大吸水膨脹。但 D 的「注入水的時機變早」通常也會加大膨脹：包埋材在初凝前接觸外加水，吸水膨脹比初凝後才接觸更明顯，不是沒有影響的因素。\n考試照官方答案 D。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "https://pocketdentistry.com/dental-waxes-casting-investments-and-casting-procedures-2/"
   },
   {
    "n": 37,

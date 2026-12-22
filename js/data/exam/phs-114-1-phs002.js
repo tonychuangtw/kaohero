@@ -30,7 +30,9 @@ window.APP_EXAM_PAPERS['phs-114-1-phs002'] = {
    "fig": "img/q/114100_108_0802_1.webp",
    "note": "⚠ 官方公布答案是 (B)。B 是檢定單一迴歸係數的標準做法。但 D 也能得到同樣結論：對單一係數的雙尾檢定，部分 F 檢定的 F 值恰等於 t²，P 值完全相同，F 檢定通常用在同時檢定多個係數。\n考試照官方答案 B。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "t＝b÷√(MSE÷Sxx)，F＝b²×Sxx÷MSE＝t²；例 b＝2、Sxx＝9、MSE＝4：t＝2÷√(4÷9)＝3，F＝2²×9÷4＝9＝3²"
   },
   {
    "n": 2,
@@ -74,10 +76,7 @@ window.APP_EXAM_PAPERS['phs-114-1-phs002'] = {
     "Kruskal-Wallis test"
    ],
    "a": 2,
-   "fig": "img/q/114100_108_0802_4.webp",
-   "note": "⚠ 官方公布答案是 (C)。C 成立：兩獨立樣本 t 檢定對應 Wilcoxon 秩和檢定（即 Mann-Whitney U）。但 D 的 Kruskal-Wallis 檢定在只有兩組時與秩和檢定等價，是它的多組推廣，依字面也適用。\n考試照官方答案 C。",
-   "ref": [],
-   "checked": "2026-12-11"
+   "fig": "img/q/114100_108_0802_4.webp"
   },
   {
    "n": 5,
@@ -423,7 +422,9 @@ window.APP_EXAM_PAPERS['phs-114-1-phs002'] = {
    "fig": "img/q/114100_108_0802_27.webp",
    "note": "⚠ 官方公布答案是 (B)。B 錯誤成立：信賴水準越高區間越寬。但 C 也是常見的誤解：頻率學派的 95% 指「用同樣方法重複抽樣，所建區間涵蓋母體平均數的比例為 95%」，不能說已經算出來的那一個區間有 95% 機率涵蓋固定的母體平均數。\n考試照官方答案 B。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414"
   },
   {
    "n": 28,

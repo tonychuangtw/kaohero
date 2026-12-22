@@ -311,7 +311,9 @@ window.APP_EXAM_PAPERS['psy-114-1-psyb002'] = {
    "a": 3,
    "note": "⚠ 官方公布答案是 (D)。D 把生氣完全歸因於孩子不聽話，缺乏心理彈性，錯誤成立。但 B 的「我讓自己相信人生只有一條路」照字面是採信僵化規則、與想法融合，也不是心理彈性的表現。\n考試照官方答案 D。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "https://pressbooks.library.torontomu.ca/strengthinunity/chapter/hexaflex-the-act-model-of-psychological-flexibility/"
   },
   {
    "n": 22,

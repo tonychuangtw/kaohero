@@ -169,7 +169,9 @@ window.APP_EXAM_PAPERS['imm-113-1-immc006'] = {
    "a": 0,
    "note": "⚠ 官方公布答案是 (A)。題幹問的是 misinformation，而 misinformation 指的是「沒有欺騙意圖而分享的錯誤資訊」，對應 B；官方答案 A 描述的是有意圖欺騙、牟取政治或經濟利益的 disinformation（不實資訊）。兩個英文詞的定義在聯合國教科文組織與歐盟文件中都分得很清楚。\n考試照官方答案 A，但要知道中文都譯成「假訊息」，英文要分 mis／dis／mal。",
    "ref": [],
-   "checked": "2026-12-11"
+   "checked": "2026-12-23",
+   "basis": "指引",
+   "src": "https://digital-strategy.ec.europa.eu/en/policies/online-disinformation"
   },
   {
    "n": 12,
@@ -353,8 +355,9 @@ window.APP_EXAM_PAPERS['imm-113-1-immc006'] = {
    "a": 3,
    "note": "⚠ 官方公布的答案是 (D) 產業類每月經常性薪資達 3.5 萬元。這是出題當時的免技術條件門檻，勞動部後來已調高（以製造業為例為每月經常性薪資達 3.7 萬元），依現行規定四個選項都不是正解。作答時依官方答案選 (D)，實際申請時請查勞動部移工留才久用服務中心公告的現行金額。",
    "ref": [],
-   "checked": "2026-12-20",
-   "basis": "指引"
+   "checked": "2026-12-23",
+   "basis": "指引",
+   "src": "https://fw.wda.gov.tw/wda-employer/home/mid-foreign-labor/index/2c95efb39dd0c0ec019dd2a2037606f2?locale=zh；https://www.mol.gov.tw/1607/1632/1640/68283/"
   },
   {
    "n": 25,
