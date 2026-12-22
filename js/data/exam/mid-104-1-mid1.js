@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['mid-104-1-mid1'] = {
     "3",
     "4"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 葡萄糖在水中不解離，1 個分子只提供 1 個具滲透活性的粒子。180 g ÷ 180 g/mol＝1 mol；1 mol × 1＝1 Osmol；溶於約 1 L 中，即 1 Osmol ÷ 1 L＝1 Osmol/L（此處依基礎計算慣例，把溶液體積近似為 1 L）。\n❌ (B) 2 Osmol/L 相當於 1 mol/L 且完全解離成 2 個粒子的物質，例如 NaCl → Na⁺＋Cl⁻，葡萄糖不會解離。\n❌ (C) 3 Osmol/L 相當於 1 mol/L 且完全解離成 3 個粒子的物質，例如 CaCl₂ → Ca²⁺＋2Cl⁻。\n❌ (D) 4 Osmol/L 需要每個分子提供 4 個粒子，與葡萄糖的性質不符。\n📚 出處：《Guyton and Hall Textbook of Medical Physiology》The Body Fluid Compartments 章（滲透壓濃度的計算）"
   },
   {
    "n": 2,
@@ -235,7 +236,12 @@ window.APP_EXAM_PAPERS['mid-104-1-mid1'] = {
     "相對不反應期（relative refractory period）較長",
     "相對不反應期較短"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)，但因果倒置。心肌動作電位較長，主因是平台期：L 型鈣離子通道持續讓鈣離子流入，同時鉀離子外流減少，使膜電位維持在去極化狀態。\n絕對不反應期較長是動作電位延長的結果：去極化持續，鈉通道就一直停在失活狀態。四個選項都沒有列出平台期這個真正原因。\n考生作答時可記「心肌動作電位長，絕對不反應期也長」而選 (A)，但觀念上要記平台期的鈣離子內流才是原因。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "《Guyton and Hall Textbook of Medical Physiology》Cardiac Muscle; The Heart as a Pump and Function of the Heart Valves 章"
   },
   {
    "n": 17,
@@ -345,7 +351,8 @@ window.APP_EXAM_PAPERS['mid-104-1-mid1'] = {
     "影響到心臟時，最常見的是主動脈病變",
     "主動脈剝離（aortic dissection）破裂是最重要的死因"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 馬凡氏症候群因結締組織的 fibrillin-1 異常，主動脈中膜變脆弱，造成主動脈根部擴張、剝離與破裂。主動脈剝離破裂是最重要的死因，因此須定期追蹤主動脈直徑並控制血壓。\n❌ (A) 本病是體染色體顯性遺傳，不是性聯遺傳。\n❌ (B) 主要致病基因是位於第 15 號染色體的 FBN1；FBN2 突變與先天性攣縮性細長指（congenital contractural arachnodactyly）有關。\n❌ (C) 病理學教科書指出，二尖瓣病變（如二尖瓣脫垂）比主動脈病變更常見，但臨床重要性較低。若把主動脈根部擴張一併算入心血管表現，它也很常見，不過「最常見」與「最致命」要分開記，(D) 的敘述最確定。\n📚 出處：《Robbins and Cotran Pathologic Basis of Disease》Genetic Disorders 章（Marfan syndrome）"
   },
   {
    "n": 25,
@@ -442,7 +449,8 @@ window.APP_EXAM_PAPERS['mid-104-1-mid1'] = {
     "gentamicin",
     "verapamil"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) gentamicin 屬胺基糖苷類抗生素，會抑制運動神經末梢的鈣離子內流，使 acetylcholine 釋放減少，因而加強 tubocurarine 等非去極化肌肉鬆弛劑的作用，嚴重時可造成呼吸肌麻痺。\n❌ (A) physostigmine 抑制乙醯膽鹼酯酶，使突觸間隙的 acetylcholine 增加，會拮抗而不是加強 tubocurarine 的作用。\n❌ (B) halothane 等吸入性麻醉劑也會加強肌肉鬆弛，但主要是透過中樞抑制及降低接合處後膜對 acetylcholine 的敏感性，不以抑制釋放為主。\n❌ (D) verapamil 主要阻斷心肌與血管平滑肌的 L 型鈣離子通道。實驗中它也可能影響神經肌肉傳遞，但運動神經末梢的釋放主要不靠 L 型通道，因此不是此機制的代表藥物。\n📚 出處：Katzung《Basic & Clinical Pharmacology》Skeletal Muscle Relaxants 章（藥物交互作用）"
   },
   {
    "n": 32,
@@ -553,7 +561,8 @@ window.APP_EXAM_PAPERS['mid-104-1-mid1'] = {
     "streptomycin",
     "clindamycin"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 披衣菌是細胞內寄生菌，可用抑制蛋白質合成的四環黴素類或巨環類治療；懷孕時應避免四環黴素類，所以傳統藥理學以巨環類的 erythromycin 為孕婦用藥，也是四個選項中唯一合適的。補充：現行美國 CDC 指引的孕期首選是同屬巨環類的 azithromycin，erythromycin 因腸胃道副作用影響服藥配合度，已不再列為建議用藥。\n❌ (A) chloramphenicol 有骨髓抑制的風險，接近生產時使用還可能造成新生兒灰嬰症候群，不用於此適應症。\n❌ (C) streptomycin 屬胺基糖苷類，不易進入細胞，對披衣菌無可靠療效，且可能傷害胎兒聽神經。\n❌ (D) clindamycin 主要用於厭氧菌與革蘭氏陽性菌感染，不是孕期披衣菌感染的標準首選。\n📚 出處：Katzung《Basic & Clinical Pharmacology》巨環類（Macrolides）所在章節；美國 CDC《Sexually Transmitted Infections Treatment Guidelines, 2021》Chlamydial Infections"
   },
   {
    "n": 40,
@@ -608,7 +617,8 @@ window.APP_EXAM_PAPERS['mid-104-1-mid1'] = {
     "幽門螺旋桿菌（Helicobacter pylori）",
     "大腸桿菌"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 肺炎鏈球菌已有廣泛使用的疫苗，包括結合型疫苗與 23 價多醣體疫苗，利用莢膜多醣體抗原誘發保護性抗體，用於幼兒、老人及高危險群，可預防侵襲性肺炎鏈球菌感染。\n❌ (B) 痢疾志賀氏菌的疫苗仍在研發，尚無廣泛核准使用的疫苗，預防主要靠飲食衛生與洗手。\n❌ (C) 幽門螺旋桿菌目前沒有核准使用的疫苗，處置以抗生素合併制酸藥物除菌為主。\n❌ (D) 大腸桿菌的致病菌型眾多，沒有常規使用、可普遍預防大腸桿菌感染的疫苗。部分國家核准口服霍亂疫苗用於預防特定產毒性大腸桿菌的旅行者腹瀉，但只限特定菌型與情境，不如 (A) 明確。\n📚 出處：醫用微生物學教科書，鏈球菌屬章之肺炎鏈球菌（疫苗預防）"
   },
   {
    "n": 44,
@@ -691,7 +701,12 @@ window.APP_EXAM_PAPERS['mid-104-1-mid1'] = {
     "需其他靈長類為中間擴增宿主",
     "前後連續感染不同血清型時，並不會造成登革出血熱"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)，這是出題當時的狀況，現在已經過時。登革熱之後已有疫苗在部分國家核准使用，世界衛生組織也建議在登革熱疾病負擔與傳播強度高的地區，為 6～16 歲兒童及青少年接種 TAK-003。\n其他選項仍然錯誤：登革熱由斑蚊叮咬傳播，不是糞口傳播；人類社區流行不需要其他靈長類作擴增宿主；先後感染不同血清型會提高重症風險。\n考生寫這份舊題選 (B)，但遇到新題時，不可再以「沒有疫苗」作為正確敘述。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "指引",
+   "src": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
   },
   {
    "n": 50,

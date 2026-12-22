@@ -210,7 +210,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet5'] = {
     "epsilon toxin",
     "iota toxin"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) epsilon toxin 由 D 型 C. perfringens 產生，以無活性的原毒素分泌，在腸道被 trypsin 等蛋白酶切割後活化、毒性大增。它增加腸壁與腦部血管的通透性，造成綿羊腸毒血症（軟腎病）。\n❌ (A) alpha toxin 是磷脂酶 C（卵磷脂酶），會破壞細胞膜，造成氣性壞疽，不需 trypsin 活化。\n❌ (B) beta toxin（C 型）對 trypsin 敏感，會被 trypsin 分解失活，所以初乳中的 trypsin 抑制物使新生動物特別易受害。\n❌ (D) iota toxin（E 型）是二元毒素，其 Ib 成分也需蛋白酶切割活化，但不是增加胃腸壁血管通透性的典型代表，所以不如 (C)。\n📚 出處：獸醫微生物學／傳染病學教科書「梭狀芽孢桿菌屬」章（產氣莢膜梭菌毒素）"
   },
   {
    "n": 15,
@@ -237,7 +238,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet5'] = {
     "僅有一種血清型",
     "可以感染豬隻"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 敘述錯誤。新型隱球菌依莢膜抗原可分為 A、B、C、D 及 AD 等多種血清型（A、D 屬 C. neoformans，B、C 屬 C. gattii），不是只有一種。\n❌ (B) 敘述可接受。人與多種動物都會感染隱球菌，獸醫公衛教材把它列為人畜共通的真菌病；不過人與動物通常是各自吸入環境（鴿糞、土壤）中的孢子而感染，很少由動物直接傳人，所以比較精確的說法是「人畜共患、經環境傳染」。即使有這層保留，它也不像 C 那樣與事實直接衝突。\n❌ (A) 敘述正確。隱球菌病主要由 Cryptococcus neoformans（及近緣的 C. gattii）引起。\n❌ (D) 敘述正確。隱球菌宿主範圍廣，貓、犬、牛、馬、羊、豬等都有病例報告。\n📚 出處：Greene《Infectious Diseases of the Dog and Cat》Cryptococcosis 章；Quinn 等《Veterinary Microbiology and Microbial Disease》Pathogenic yeasts（Cryptococcus neoformans）章"
   },
   {
    "n": 17,
@@ -361,7 +363,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet5'] = {
     "aviadenovirus",
     "siadenovirus"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 產蛋下降症候群病毒（EDS-76 virus，鴨腺病毒第一型）在腺病毒科中歸於 Atadenovirus 屬；此屬病毒基因體富含 A、T 鹼基而得名，原始宿主可能為鴨、鵝等水禽。\n❌ (A) Mastadenovirus 是哺乳類腺病毒屬，如犬腺病毒（犬傳染性肝炎）。\n❌ (C) Aviadenovirus 是傳統禽腺病毒（第一群），如包涵體肝炎、雞心包積水症候群的病原，與 EDS 病毒不同屬。\n❌ (D) Siadenovirus 包含火雞出血性腸炎病毒、雉雞大理石脾病病毒等（第二群禽腺病毒）。\n📚 出處：Swayne 主編《Diseases of Poultry》Adenovirus Infections 章（Egg Drop Syndrome 節）"
   },
   {
    "n": 26,
@@ -527,7 +530,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet5'] = {
     "Theileria spp.",
     "Leucocytozoon caulleryi"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 艾美球蟲（Eimeria spp.）為單一宿主的直接生活史：宿主吞入孢子化卵囊後在腸上皮進行裂體生殖與配子生殖，再隨糞便排出卵囊，全程不需要任何節肢動物媒介。\n❌ (B) 錐蟲屬多數種類需要節肢動物傳播，例如布氏錐蟲靠舌蠅、克氏錐蟲靠錐鼻蟲、伊氏錐蟲靠虻類機械性傳播。例外是馬媾疫錐蟲（T. equiperdum）經交配傳染；但題目問的是整個屬，以屬而言仍屬媒介依賴型，不如 A 完全不需媒介來得明確。\n❌ (C) 泰勒焦蟲（Theileria spp.）須經硬蜱傳播，在蜱體內完成有性生殖。\n❌ (D) 卡氏住白血球原蟲（Leucocytozoon caulleryi）由庫蠓（Culicoides）傳播，是雞住白血球原蟲病的病原。\n📚 出處：Taylor、Coop、Wall《Veterinary Parasitology》Protozoa 章（Eimeria、Trypanosoma、Theileria、Leucocytozoon 各節）"
   },
   {
    "n": 38,
@@ -1093,7 +1097,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet5'] = {
     "主要病變為壞死性和出血性腸炎",
     "牛、馬、豬、禽均會感染"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 敘述錯誤。產氣莢膜梭菌是動物腸道的正常菌叢之一，C 型也可在健康動物腸道少量存在；發病多是飲食改變、腸道環境失衡或新生動物缺乏胰蛋白酶保護時，菌體大量增殖並產生 β 毒素所致，所以說它「不是」正常菌叢不正確。\n❌ (A) 敘述正確。本菌能形成芽孢，廣泛存在於土壤、沉積物與水域環境中。\n❌ (C) 敘述正確。C 型的 β 毒素造成小腸黏膜壞死與出血，典型病變為壞死性出血性腸炎。\n❌ (D) 敘述正確。C 型可引起仔豬、犢牛、羔羊、幼駒的出血性腸炎與家禽壞死性腸炎。\n📚 出處：Quinn 等《Veterinary Microbiology and Microbial Disease》Clostridium species 章（Enteropathogenic clostridia 節）"
   },
   {
    "n": 78,
@@ -1120,7 +1125,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet5'] = {
     "3個",
     "4個"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 世界動物衛生組織（WOAH，舊稱 OIE）對新城病的定義，毒力標準符合其一即可：一是一日齡雞腦內接種致病指數（ICPI）達 0.7 以上；二是病毒 F2 蛋白 C 端具有「多個鹼性胺基酸」，且 F1 蛋白 N 端第 117 位為苯丙胺酸（F）。所謂「多個鹼性胺基酸」，定義中明訂為第 113～116 位之間至少有 3 個精胺酸（R）或離胺酸（K），所以答案是 3 個。\n❌ (A) 1 個未達「至少 3 個」的門檻，不能據此判定為新城病感染。\n❌ (B) 2 個仍未達門檻；典型低毒力株在第 113～116 位正是只有 2 個鹼性胺基酸（第 113 與 116 位），不符合「多個鹼性胺基酸」的定義。\n❌ (D) 有 4 個當然也符合標準，但題目問的是「至少」幾個，定義的下限是 3 個，不必達到 4 個。\n📚 出處：WOAH《Manual of Diagnostic Tests and Vaccines for Terrestrial Animals》Newcastle disease 章（疾病定義）"
   },
   {
    "n": 80,
@@ -1133,7 +1139,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet5'] = {
     "色胺酸（W）",
     "甲硫胺酸（M）"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) WOAH 新城病定義中，F2 蛋白 C 端 113～116 位須至少有 3 個精胺酸或離胺酸，且第 117 位（F1 蛋白 N 端）須為苯丙胺酸（F）。典型強毒株切割位序列為 112R/K-R-Q/K/R-K/R-R116-F117，低毒株則多為 G/E-K/R-Q-G/E-R-L117。\n❌ (B) 白胺酸（L）是低毒力株第 117 位的典型胺基酸。\n❌ (C) 色胺酸（W）不屬於定義條件。\n❌ (D) 甲硫胺酸（M）不屬於定義條件。\n📚 出處：WOAH《Manual of Diagnostic Tests and Vaccines for Terrestrial Animals》Newcastle disease（Infection with Newcastle disease virus）章"
   }
  ]
 };

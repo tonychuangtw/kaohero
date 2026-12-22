@@ -54,7 +54,8 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
     "perpetuate",
     "reappraise"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) perpetuate 意為「使持續、使長久存在」。句子後半說福利制度可能導致失敗，前半應是負面的結果：對窮人的公共救助，往往使社會中較弱勢的成員一直停留在弱勢處境，無法脫離。這個字通常接 poverty、dependence 之類表示狀態的名詞，本句直接接「成員」，應理解為讓這個弱勢族群持續存在；四個選項中只有它能使前後文意連貫。\n❌ (A) apprehend 意為「逮捕」或「理解」。救助窮人不會「逮捕」弱勢者，若作「理解」，也與後面的制度失敗無關。\n❌ (B) confiscate 意為「沒收、充公」，受詞應是財物，不能用來沒收「成員」。\n❌ (D) reappraise 意為「重新評估」，是中性的動作，無法說明為什麼福利制度會導致失敗。\n📚 出處：英文字彙題，依 perpetuate、apprehend、confiscate、reappraise 之字義與上下文判斷"
   },
   {
    "n": 4,

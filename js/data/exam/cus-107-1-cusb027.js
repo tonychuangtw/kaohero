@@ -306,7 +306,12 @@ window.APP_EXAM_PAPERS['cus-107-1-cusb027'] = {
     "臺灣外交部對拉丁美洲國家提供的貸款增加",
     "美國公司支付台積電公司技術權利金"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)，但與國際收支統計的定義不符。技術權利金是「使用」智慧財產權的費用，應列在經常帳的服務收入，不列資本帳。\n資本帳只記錄資本移轉，以及專利、商標等非生產性、非金融資產的買賣斷。其他選項也都不屬於資本帳：(A) 是海外所得，(B) 是投資台股的利得，(C) 的對外貸款屬於金融帳，所以本題沒有正確選項。\n考生要記的是：授權使用收權利金，列經常帳；把專利權整個賣斷，才列資本帳。考古題看到這題知道公布答案是 (D) 即可，不要把它當成觀念來背。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "指引",
+   "src": "《Balance of Payments and International Investment Position Manual, Sixth Edition (BPM6)》Goods and Services Account 章、Capital Account 章"
   },
   {
    "n": 22,

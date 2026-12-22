@@ -96,7 +96,8 @@ window.APP_EXAM_PAPERS['rt-103-1-rt1'] = {
     "腭骨（palatine bone）",
     "額骨（frontal bone）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 鼻中隔的主要組成是篩骨垂直板、犁骨和鼻中隔軟骨，下緣還有上顎骨與腭骨的鼻嵴參與。額骨主要構成前額與眼眶頂，通常不列為鼻中隔的組成骨。較細的解剖學書會提到額骨的鼻棘在前上方有一點點貢獻，但範圍很小，四個選項中仍以額骨最不屬於鼻中隔。\n❌ (A) 犁骨構成鼻中隔的後下部，是骨性鼻中隔的主要部分。\n❌ (B) 篩骨的垂直板構成鼻中隔的上部，也是主要部分。\n❌ (C) 左右腭骨水平板在中線相接處形成鼻嵴，與犁骨下緣相接，參與鼻中隔的後下緣。\n📚 出處：《Gray's Anatomy for Students》Head and Neck 章，鼻腔內側壁（鼻中隔）"
   },
   {
    "n": 7,
@@ -812,7 +813,12 @@ window.APP_EXAM_PAPERS['rt-103-1-rt1'] = {
     "僅①③",
     "僅②④"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A) 僅①②，但④也是公認的成因，正確組合應為①②④，選項中沒有。\n①腎臟製造紅血球生成素不足是最主要原因，②尿毒物質抑制骨髓造血也成立；④血液透析時血液殘留在管路與透析器，加上反覆抽血，會造成失血與缺鐵，同樣會加重貧血。③血中二氧化碳累積不是慢性腎衰竭貧血的成因。\n(A) 的「僅」字排除了④，與醫學資料衝突。考生作答時可先刪去含③的 (B)(C)，再因 (D) 漏掉最主要的①而選 (A)；但觀念上要記得透析失血也是原因。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "指引",
+   "src": "https://www.niddk.nih.gov/health-information/kidney-disease/anemia"
   },
   {
    "n": 58,
@@ -1105,7 +1111,8 @@ window.APP_EXAM_PAPERS['rt-103-1-rt1'] = {
     "streptomycin",
     "cephalexin"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) azithromycin 屬新一代巨環類（azalide），對流感嗜血桿菌的活性比 erythromycin 好，在呼吸道組織與細胞內濃度高，也不會被 β-內醯胺酶分解，適合用於這種菌引起的中耳炎與呼吸道感染。\n❌ (A) amoxicillin 對不產 β-內醯胺酶的菌株仍有效，臨床也常用於中耳炎；但部分流感嗜血桿菌會產生 β-內醯胺酶把它水解，需併用 clavulanic acid 才可靠，題目未說明菌株敏感時，不如 azithromycin。\n❌ (C) streptomycin 是胺基醣苷類，口服不吸收、有耳毒性與腎毒性，主要用於結核病等特定感染，不是耳部與一般呼吸道感染的用藥。\n❌ (D) cephalexin 是第一代頭孢菌素，抗菌範圍以革蘭氏陽性球菌為主，對流感嗜血桿菌活性差。\n📚 出處：《Katzung's Basic & Clinical Pharmacology》Tetracyclines, Macrolides…（巨環類）章與 Beta-Lactam 抗生素章"
   },
   {
    "n": 79,

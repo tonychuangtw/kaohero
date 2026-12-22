@@ -82,7 +82,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad3'] = {
     "3 phases 6 pulses",
     "capacitor discharge generator"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 電容放電式（capacitor discharge generator）是傳統移動式 X 光機的代表設計：先由一般插座慢慢對高壓電容充電，曝光時再瞬間放電給 X 光管，不必仰賴病房提供大電流，機體也較輕便，所以四個選項中最符合移動式機型。較新的機型也有採用電池供電的高頻變頻式，但選項中沒有列出。\n❌ (A) 全波整流是整流方式，單相全波曝光時直接取用市電，要有足夠輸出就需要大電流供電，病房插座難以負荷，不是移動式機型的特色電源。\n❌ (B) 半波整流只利用交流電的半個週期，輸出效率低、曝光時間較長，不利於病房中難以配合閉氣的病人。\n❌ (C) 三相六脈衝需要三相電源與較大的變壓器設備，適合固定式機房，一般病房插座無法供應。\n📚 出處：《Merrill's Atlas of Radiographic Positioning and Procedures》Mobile Radiography 章"
   },
   {
    "n": 6,
@@ -432,7 +433,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad3'] = {
     "回音強度",
     "灰色背景中的白色"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 灰階（B-mode）影像把每個位置接收到的回音振幅轉成對應的亮度：回音越強越亮，越弱越暗，無回音則呈黑色。因此灰階所代表的物理量就是回音強度。\n❌ (A) 灰階是一整段由黑到白的連續亮度層次，不是指在白色背景上畫出灰色。\n❌ (B) 亮度差異是螢幕上的顯示方式，回音本身是聲波訊號，沒有亮度可言。若把這句話解讀成「以亮度差異顯示回音」則與 C 意思相近，但題目問的是灰階代表什麼，直接指出回音強度的 C 才最貼切。\n❌ (D) 同樣只是描述顏色配置，沒有說明灰階所對應的訊號意義。\n📚 出處：《The Essential Physics of Medical Imaging》Ultrasound 章"
   },
   {
    "n": 31,
@@ -599,7 +601,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad3'] = {
     "8",
     "10"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) FDA 對磁振造影診斷設備的指引，以主靜磁場 8 tesla 作為成人的界線：不超過 8 T 不因靜磁場而列為顯著風險，超過 8 T 則屬顯著風險。考題所說的成人磁場強度限制就是這個數值。要留意它原本是判定臨床研究風險的準則，並不表示 8 T 以下的機型都已核准常規使用。\n❌ (A) 4 T 是同一指引對出生一個月內新生兒所用的較嚴格界線，不是成人的數值。\n❌ (B) 6 T 不是該指引採用的界線。\n❌ (D) 10 T 已超過成人 8 T 的界線，屬於顯著風險的範圍。\n📚 出處：FDA 指引《Criteria for Significant Risk Investigations of Magnetic Resonance Diagnostic Devices》"
   },
   {
    "n": 43,
@@ -781,7 +784,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad3'] = {
     "鉛的質量阻擋能力（mass stopping power）小於水的質量阻擋能力",
     "在低能量下（＜1MeV），碰撞損失大於輻射損失"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 此敘述錯誤。碰撞損失是帶電粒子與軌道電子發生庫侖作用，造成游離與激發而損失能量，物質中的電子越多，作用機會越多，所以碰撞損失與電子密度直接相關。\n❌ (A) 敘述正確：總質量阻擋能力等於碰撞阻擋能力與輻射阻擋能力之和，即 (S/ρ)總＝(S/ρ)碰撞＋(S/ρ)輻射。\n❌ (C) 就題目所談的碰撞損失而言正確：鉛每公克所含電子數比水少，內層電子又束縛得較緊，質量阻擋能力因此較小。例外是高能電子，鉛的輻射損失大增，總質量阻擋能力可能反超過水；但這要特定能量才成立，B 則是任何能量都錯。\n❌ (D) 敘述正確：制動輻射造成的損失隨能量與原子序增加，電子能量低於 1 MeV 時以碰撞損失為主。\n📚 出處：《Introduction to Radiological Physics and Radiation Dosimetry》（Attix）Charged-Particle Interactions in Matter 章"
   },
   {
    "n": 56,
@@ -1060,7 +1064,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad3'] = {
     "2",
     "5"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 依取樣定理，一個完整週期至少要取樣 2 次才能正確重現。每個像素取樣一次，一個週期至少要占 2 個像素，所以 Nyquist 頻率＝1 cycle÷2 pixels＝0.5 cycles/pixel。影像中可辨別的最細微結構，其空間頻率必須小於或等於這個值。題幹的「最小」宜理解為最小的細節，對應的其實是可辨別頻率的上限。\n❌ (B) 1 cycle/pixel 表示一個週期只取樣一次，取樣不足，會產生疊頻假影（aliasing）。\n❌ (C) 2 cycles/pixel 表示一個像素內含 2 個週期，遠高於 Nyquist 頻率；數字 2 是每週期所需的取樣次數，不要與頻率混淆。\n❌ (D) 5 cycles/pixel 更遠超過取樣極限，細節無法分辨，只會以錯誤的低頻訊號出現。\n📚 出處：《The Essential Physics of Medical Imaging》Image Quality 章"
   },
   {
    "n": 76,
@@ -1101,7 +1106,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad3'] = {
     "②③",
     "①③④"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 重帶電粒子（如質子、α 粒子）的質量遠大於電子，與軌道電子碰撞時每次只損失少量能量、方向幾乎不變，因此①路徑近似直線；速度越慢，單位路徑的能量損失越大，接近射程末端時達到最高，形成③布拉格峰（Bragg peak）。\n❌ (B) 缺少最具代表性的③，又納入④；互毀作用是正子與電子相遇後轉成光子的現象，不是重帶電粒子的作用。\n❌ (C) ③正確，但漏掉①。②大角度散射只在極少數粒子非常靠近原子核時才會發生（拉塞福散射），並非完全不可能，但不是典型行為；容易被大角度散射的是質量很小的電子。\n❌ (D) ①③正確，但④互毀作用屬於正子，不應列入。\n📚 出處：《Introduction to Radiological Physics and Radiation Dosimetry》（Attix）Charged-Particle Interactions in Matter 章"
   },
   {
    "n": 79,

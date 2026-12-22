@@ -110,7 +110,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet1'] = {
     "增加白血球向血管外移行數量",
     "血管內皮細胞增生"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 血管內皮細胞增生與新生血管形成，屬於組織修復、肉芽組織與慢性炎症的變化，需要較長時間才出現，不是急性炎症反應時的血管變化。\n❌ (A) 急性炎症初期小動脈擴張，局部血流量增加，造成發紅與發熱，是典型的血管變化。\n❌ (B) 內皮細胞收縮或受損，使血管通透性增加，富含蛋白質的液體滲出而形成水腫，是急性炎症的重要特徵。\n❌ (C) 白血球在小靜脈內靠邊、滾動、黏附後穿出血管壁，是急性炎症必有的現象。若嚴格分類，它屬於「細胞反應」而不是「血管反應」，但它仍發生在急性期的血管壁；D 則根本不屬於急性期，所以 D 才是最適當的答案。\n📚 出處：《Pathologic Basis of Veterinary Disease》Inflammation and Healing 章"
   },
   {
    "n": 8,
@@ -319,7 +320,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet1'] = {
     "①③④",
     "②③④"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) ①③④ 正確。胰臟外分泌部萎縮（EPA）好發於德國狼犬；腺泡細胞喪失，消化酶不足，營養無法吸收，所以動物雖然吃得多仍明顯消瘦；傳統獸醫病理學教科書把德國狼犬的 EPA 列為自體隱性遺傳。（較新的試配研究認為遺傳方式可能更複雜，但四個選項中只有 C 不含明顯錯誤的 ②。）\n❌ (A) 含有錯誤的 ②：EPA 病犬典型為食慾旺盛（多食），不是食慾差；胰島通常保留，所以一般也沒有高血糖。\n❌ (B) 同樣含有錯誤的 ②，又漏掉典型的消瘦表現 ③。\n❌ (D) 含有錯誤的 ②，又漏掉好發於德國狼犬的 ①。\n📚 出處：《Pathologic Basis of Veterinary Disease》Hepatobiliary System and Exocrine Pancreas 章"
   },
   {
    "n": 23,
@@ -460,7 +462,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet1'] = {
     "伴隨有感光受器變性之顯微病變",
     "可能源自於細胞毒性媒介之自體免疫性傷害"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 這句錯誤。犬突發性後天視網膜變性（SARDS）是後天性疾病，多發生在中、老年成犬，不是新生幼犬；「病程快速且導致眼盲」的部分則是對的，錯在好發年齡。\n❌ (B) 病犬常有多喝、多尿、多食、體重增加等類似腎上腺皮質功能亢進的表現，血清膽固醇與鹼性磷酸酶也常上升，因此教科書將兩者連結。嚴格說，並非每隻病犬都能經檢驗確診腎上腺皮質功能亢進，但這是本病常被描述的特徵；A 的年齡則與疾病定義直接相反。\n❌ (C) 顯微病變為視網膜感光受器（桿細胞與錐細胞）的變性與喪失，敘述正確。\n❌ (D) 病因尚未確定，細胞毒性媒介或自體免疫性傷害是被提出的可能機制，題目寫「可能」，並無錯誤。\n📚 出處：《Pathologic Basis of Veterinary Disease》眼部疾病章（The Eye）之視網膜變性"
   },
   {
    "n": 33,
@@ -501,7 +504,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet1'] = {
     "vitamin D",
     "vitamin E"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 維生素 D 經肝臟與腎臟活化後，直接作用於小腸上皮，增加鈣結合蛋白等運送蛋白的合成，促進腸道同時吸收鈣與磷，是維持體液鈣、磷來源的主要因素。\n❌ (A) calcitonin（降鈣素）抑制蝕骨細胞的骨吸收，使血鈣下降，並不促進腸道吸收鈣磷。\n❌ (B) parathyroid hormone（副甲狀腺素）的直接作用在骨骼與腎臟：動員骨鈣、增加腎小管回收鈣並促進排磷。它確實能促使腎臟活化維生素 D，間接增加腸道吸收，但真正作用於腸道的仍是維生素 D，所以不如 C 適當。\n❌ (D) vitamin E 是脂溶性抗氧化劑，負責保護細胞膜，與腸道的鈣磷吸收無關。\n📚 出處：《Guyton and Hall Textbook of Medical Physiology》Parathyroid Hormone, Calcitonin, Calcium and Phosphate Metabolism, Vitamin D, Bone, and Teeth 章"
   },
   {
    "n": 36,
@@ -668,7 +672,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet1'] = {
     "②③",
     "③④"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) ③④ 正確。細胞凋亡時細胞縮小、核染質濃縮並靠向核膜，最後形成有膜包覆的凋亡小體，由鄰近細胞或巨噬細胞吞噬；細胞內容物不外漏，所以通常沒有炎症反應。\n❌ (A) ① 細胞腫脹與 ② 細胞核破裂或溶解，都是壞死的描述；凋亡的細胞是縮小而非腫脹。\n❌ (B) ④ 雖正確，但 ① 細胞腫脹是壞死的特徵，與凋亡相反。\n❌ (C) ③ 雖正確，但 ② 含有核溶解，屬於壞死的核變化。凋亡也會出現核碎裂，但那是形成有膜包覆的核碎片，並不是細胞核溶解消失；而且「沒有炎症反應」是凋亡與壞死的關鍵區別，漏掉 ④ 就不如 D 適當。\n📚 出處：《Pathologic Basis of Veterinary Disease》細胞損傷、適應與死亡章之細胞凋亡與壞死比較"
   },
   {
    "n": 48,
@@ -709,7 +714,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet1'] = {
     "coagulation factor IX與X代謝過多且生成量不足",
     "thromboxane A₂與plasmin被大量降解而導致濃度不足"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) warfarin 的作用是抑制維生素 K 環氧化物還原酶，使維生素 K 無法再循環，凝血因子 II、VII、IX、X 因而不能完成羧化。它並不是靠大量降解 thromboxane A₂ 與 plasmin 引起出血；而且 plasmin 負責溶解血栓，不足時反而不易出血，所以 D 不是其機制。\n❌ (A) 重點在後半句：可用的維生素 K 不足時，glutamic acid 無法轉為 γ-carboxyglutamic acid，凝血因子便無法結合鈣離子，這是 warfarin 中毒的核心機制。嚴格說，缺少的是維生素 K 的再生，而不是腸道吸收。\n❌ (B) protein C 與 protein S 也由肝臟合成且依賴維生素 K，中毒時同樣功能不足。兩者是抗凝血蛋白，本身缺乏並不直接引起出血，但確實屬於 warfarin 影響的範圍。\n❌ (C) 因子 IX 與 X 依賴維生素 K，中毒後有功能的因子生成不足，既有的因子又逐漸代謝耗盡，造成凝血障礙。「代謝過多」用詞不精確，但生成不足的方向正確。\n📚 出處：《Pathologic Basis of Veterinary Disease》血管疾病與血栓章及骨髓、血球章之維生素 K 拮抗劑中毒與凝血障礙"
   },
   {
    "n": 51,
@@ -764,7 +770,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet1'] = {
     "cholangiocarcinoma源自於肝膽組織",
     "seminoma源自於睪丸組織"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 間皮瘤（mesothelioma）源自胸膜、腹膜、心包膜等漿膜表面的間皮細胞。間皮由中胚層分化而來，腫瘤分類上自成一類，不歸入一般上皮組織的腫瘤，所以「源自於上皮組織」是四項中錯誤的敘述。間皮在形態上雖屬單層鱗狀上皮，間皮瘤也可長成上皮樣型，但那是形態描述，起源仍應寫間皮。\n❌ (A) 敘述正確：astrocytoma 源自星狀膠細胞，屬於神經組織的膠細胞腫瘤。\n❌ (C) 敘述正確：cholangiocarcinoma 源自膽管上皮，屬於肝膽系統的惡性腫瘤。\n❌ (D) 敘述正確：seminoma 源自睪丸曲細精管的生殖細胞，屬於睪丸腫瘤。\n📚 出處：《Pathologic Basis of Veterinary Disease》Neoplasia and Tumor Biology 章"
   },
   {
    "n": 55,
@@ -890,7 +897,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet1'] = {
     "IL-5與eotaxin（β-chemokine）",
     "TNF-α、IL-8與factor V、C3a、C5a的協同作用"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) IL-5 促進嗜酸性球的生成、成熟、活化與存活；eotaxin 屬於 β（CC）趨化素，能專一地吸引嗜酸性球進入組織。兩者合作，正是過敏性肺病出現嗜酸性球浸潤的代表性組合。\n❌ (A) VCAM-1 協助白血球黏附血管內皮，白三烯可使支氣管收縮並吸引發炎細胞，兩者在過敏反應中也會參與；但它們同時作用於多種白血球，對嗜酸性球的專一性不如 IL-5 與 eotaxin，不是最適當的答案。\n❌ (B) prostacyclin 使血管擴張，endothelin-1 使血管收縮，這一組主要與肺血管張力的調節有關，不是吸引嗜酸性球的主要介質。\n❌ (D) TNF-α、IL-8 與 C3a、C5a 等的協同作用，主要見於嗜中性球浸潤為主的急性發炎與急性肺損傷。\n📚 出處：《Pathologic Basis of Veterinary Disease》Respiratory System, Mediastinum, and Pleurae 章"
   },
   {
    "n": 64,

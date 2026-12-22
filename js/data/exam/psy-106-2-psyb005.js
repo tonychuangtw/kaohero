@@ -493,7 +493,8 @@ window.APP_EXAM_PAPERS['psy-106-2-psyb005'] = {
     "案主所處的不利環境",
     "案主所處環境中的資源與機會"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Wright 與 Lopez 的四向度衡鑑（four-front approach）要求同時看個人與環境、正向與負向，四格為：個人的優勢與資產、個人的缺陷與受損特質、環境的缺乏與破壞性因素、環境的資源與機會。個人的正向面應該是「優勢」，選項寫成「弱勢」，所以不在四個向度之內。\n❌ (A) 包括在內。這是個人的負向面，對應原文的缺陷與受損特質（deficiencies and undermining characteristics）。「弱勢」字面上雖與此相近，但受損特質才是原架構的用語，而且選了它就會漏掉個人優勢這一格。\n❌ (C) 包括在內。這是環境的負向面，指環境中的缺乏與破壞性因素。\n❌ (D) 包括在內。這是環境的正向面，指環境中的資源與機會。\n📚 出處：Snyder 與 Lopez 主編《Handbook of Positive Psychology》Wright 與 Lopez 所撰 Widening the Diagnostic Focus 章"
   },
   {
    "n": 35,

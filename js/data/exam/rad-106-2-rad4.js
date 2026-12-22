@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "骨盆AP",
     "頸椎AP"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 腹部 AP 的標準口令是吸氣後吐氣，再閉住氣曝露。吐氣末橫膈上升，腹腔器官的重疊與壓擠減少，腹部厚度也較均勻，閉氣則避免呼吸造成模糊。\n❌ (A) 胸部 PA 要在深吸氣後閉氣時曝露，使橫膈下降、肺野充分展開，和吐氣後閉氣相反。\n❌ (C) 骨盆 AP 一般只要求暫停呼吸、保持不動。有些單位也會請病人吐氣後閉氣，但骨盆位置受橫膈影響小，吐氣不是這個攝影的必要條件，所以不如 B 典型。\n❌ (D) 頸椎 AP 只需暫停呼吸、不要吞嚥，重點在頭部與下巴的擺位，不需要這組吸吐口令。\n📚 出處：Bontrager《Textbook of Radiographic Positioning and Related Anatomy》腹部攝影章（AP Supine 之呼吸指示）"
   },
   {
    "n": 3,
@@ -760,7 +761,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "precession",
     "resonance"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 氫原子核帶有自旋與磁矩，放進外加磁場後，磁矩的軸會像傾斜的陀螺一樣繞著磁場方向旋轉，稱為進動（precession），頻率由拉莫方程式 ω＝γB₀ 決定。題幹的「自身旋轉」用詞較粗略，嚴格說自旋（spin）是核本身就有的性質，不需外加磁場；題目限定「於外加磁場環境下」，且選項中沒有 spin，描述旋轉運動的只有 precession。\n❌ (A) magnetization 是磁化，指許多質子磁矩相加後的淨磁化量，不是旋轉動作。\n❌ (B) relaxation 是弛緩，指射頻停止後磁化量回到平衡狀態的過程，分為 T1 與 T2。\n❌ (D) resonance 是共振，指射頻頻率與進動頻率相同時質子吸收能量的現象。\n📚 出處：Bushberg《The Essential Physics of Medical Imaging》磁振造影基礎章（進動與拉莫頻率）"
   },
   {
    "n": 54,

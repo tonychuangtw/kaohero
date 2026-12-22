@@ -361,7 +361,8 @@ window.APP_EXAM_PAPERS['vet-105-2-vet2'] = {
     "dichlorphenamide",
     "chlorothiazide"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) chlorothiazide 是 thiazide 類利尿劑，高血糖是這類藥的代表性副作用：它會減少胰島素分泌，並降低周邊組織利用葡萄糖，低血鉀也會使胰島素分泌更差，所以會加重糖尿病。\n❌ (A) acetazolamide 是碳酸酐酶抑制劑，主要不良反應是代謝性酸中毒與低血鉀；雖有血糖升高的紀錄，但不是這類藥的典型作用，所以不如 (D)。\n❌ (B) bumetanide 是環利尿劑，主要問題是脫水與低血鉀等電解質流失；對血糖的影響不如 thiazide 類典型。\n❌ (C) dichlorphenamide 也是碳酸酐酶抑制劑，主要用於降低眼壓，代表性副作用是代謝性酸中毒，不是高血糖。\n📚 出處：《Veterinary Pharmacology and Therapeutics》利尿劑章（thiazide 類之不良反應）"
   },
   {
    "n": 26,
@@ -402,7 +403,8 @@ window.APP_EXAM_PAPERS['vet-105-2-vet2'] = {
     "鈣",
     "鎂"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 耐糖因子（glucose tolerance factor）是早期由釀酒酵母中提出的物質，傳統上認為是含三價鉻的複合物，能增強胰島素作用、促進葡萄糖利用。看到「耐糖因子」就對應鉻。後來有研究質疑鉻是否真是其中的活性成分，但四個選項中只有鉻與此名稱相關。\n❌ (B) 銅是多種氧化酶的輔因子，參與鐵代謝與結締組織交聯，不是耐糖因子的成分。\n❌ (C) 鈣參與骨骼、肌肉收縮與細胞訊息傳遞，胰島素分泌也需要鈣離子，但它不是耐糖因子的成分。\n❌ (D) 鎂是許多使用 ATP 之酵素的輔因子，也參與醣類代謝，但不是耐糖因子的成分。\n📚 出處：《Modern Nutrition in Health and Disease》Chromium 章"
   },
   {
    "n": 29,
@@ -415,7 +417,8 @@ window.APP_EXAM_PAPERS['vet-105-2-vet2'] = {
     "cyproheptadine",
     "cromolyn sodium"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) cyproheptadine 是同時具有抗 H₁ 組織胺與抗血清素（5-HT₂）作用的代表藥，在臨床上兩種作用都會用到，例如用來刺激貓的食慾，或處理血清素過多的情形。\n❌ (A) diphenhydramine 是第一代 H₁ 阻斷劑，另有明顯的抗膽鹼與鎮靜作用，不歸類為血清素受體阻斷劑。\n❌ (B) hydroxyzine 也是第一代 H₁ 阻斷劑，主要用於止癢、抗過敏；實驗上可見它對某些血清素受體有作用，但那不是它的主要藥理分類，所以不如 (C)。\n❌ (D) cromolyn sodium 是肥大細胞穩定劑，抑制組織胺等介質釋出，並不阻斷受體。\n📚 出處：《Veterinary Pharmacology and Therapeutics》組織胺、血清素及其拮抗劑章"
   },
   {
    "n": 30,
@@ -764,7 +767,8 @@ window.APP_EXAM_PAPERS['vet-105-2-vet2'] = {
     "治療犬blastomycosis",
     "macrolides類抗生素"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 本題選錯誤的敘述。amphotericin B 在藥理上屬多烯類（polyene）抗黴菌藥，與黴菌細胞膜的麥角固醇結合而使膜通透性增加。macrolides 類抗生素一般指 erythromycin、tylosin 等作用於細菌 50S 核糖體的藥，兩者不同類。它的化學結構雖含大環內酯環，但依藥理分類不列入 macrolides 類抗生素。\n❌ (A) 敘述正確：腎毒性是它最重要的不良反應，與腎血管收縮及腎小管傷害有關，用藥時要監測腎功能。\n❌ (B) 敘述正確：可用於犬的組織漿菌症（histoplasmosis），尤其是嚴重或全身性感染。\n❌ (C) 敘述正確：可用於犬的芽生菌症（blastomycosis），也是全身性黴菌感染的治療藥物。\n📚 出處：《Veterinary Pharmacology and Therapeutics》抗黴菌藥章（amphotericin B）"
   },
   {
    "n": 55,
@@ -805,7 +809,8 @@ window.APP_EXAM_PAPERS['vet-105-2-vet2'] = {
     "sulfasalazine",
     "sulfathiazole"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) sulfasalazine 由 sulfapyridine 與 5-胺基水楊酸（5-ASA）以偶氮鍵相連，口服後大多到達結腸才被細菌切開，使藥物集中在結腸作用，是四種磺胺類中唯一專門用於犬貓結腸炎的藥。要注意它的療效主要來自 5-ASA 的抗發炎作用，而不是殺菌；貓對水楊酸類較敏感，使用要謹慎。\n❌ (A) sulfadiazine 口服後由腸道吸收，常與 trimethoprim 併用治療全身性感染，不是針對結腸。\n❌ (B) sulfamethoxazole 同樣是吸收後作用於全身的磺胺藥，常與 trimethoprim 併用，沒有在結腸釋放的特性。\n❌ (D) sulfathiazole 是一般的磺胺類抗菌藥，沒有 5-ASA 成分，也不是結腸炎的用藥。\n📚 出處：《Veterinary Pharmacology and Therapeutics》胃腸道用藥章、磺胺類藥物章"
   },
   {
    "n": 58,

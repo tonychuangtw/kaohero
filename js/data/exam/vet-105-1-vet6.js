@@ -306,7 +306,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet6'] = {
     "Jellison type B較Jellison type A毒性高",
     "Jellison type A較Jellison type B毒性高"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Jellison type A（F. tularensis subsp. tularensis）主要分布於北美，經壁蝨、兔類傳播，對人與兔致病力高；type B（subsp. holarctica）分布於北半球各地，多與水域、齧齒類相關，致病力較低。因此 A 型毒性高於 B 型。\n❌ (A) 野兔可感染 A 型（北美棉尾兔、野兔是重要宿主），也可感染 B 型，並非只感染 B 型。\n❌ (B) 野鼠（尤其田鼠、麝鼠、河狸等）與 B 型關係密切，並非只感染 A 型。\n❌ (C) 與事實相反，B 型毒性較低。\n📚 出處：Krauss 等《Zoonoses: Infectious Diseases Transmissible from Animals to Humans》Bacterial zoonoses 章（Tularemia 節）"
   },
   {
    "n": 22,
@@ -389,7 +390,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet6'] = {
     "肺胵（Paragonimus westermanii）",
     "日本住血吸蟲（Schistosoma japonicum）"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 安尼線蟲的第三期幼蟲寄生在海魚與魷魚的肌肉、內臟中，處理、切割生魚時可能經汙染的手或砧板誤食幼蟲而感染，且魚類處理人員也有因接觸蟲體抗原而產生過敏的報告。四個選項中只有它與生魚直接相關。\n❌ (B) 廣東住血線蟲經生食或接觸螺類、蛞蝓（中間宿主）或被汙染的蔬菜感染，與生魚無關。\n❌ (C) 衛氏肺吸蟲經生食淡水蟹、蝲蛄（第二中間宿主）感染。\n❌ (D) 日本住血吸蟲是尾動蚴在水中直接鑽入皮膚感染，中間宿主為釘螺。\n📚 出處：Krauss 等《Zoonoses: Infectious Diseases Transmissible from Animals to Humans》Helminthic zoonoses 章（Anisakiasis 節）"
   },
   {
    "n": 28,
@@ -416,7 +418,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet6'] = {
     "隱胞子蟲",
     "賈第氏滴蟲"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 痢疾阿米巴（Entamoeba histolytica）的活動體侵入大腸黏膜，穿過黏膜肌層後在黏膜下層向兩側擴散，形成開口窄、底部寬的燒瓶狀潰瘍，是阿米巴痢疾的典型病理特徵。\n❌ (A) 大腸纖毛蟲（Balantidium coli）侵入大腸黏膜時也可形成類似的潰瘍；但教科書以「燒瓶狀潰瘍」作為阿米巴痢疾的代表病變，題幹描述的是這個典型特徵，所以 B 較符合題意。\n❌ (C) 隱孢子蟲寄生於小腸上皮細胞刷狀緣，主要造成絨毛萎縮與水樣下痢，不侵入黏膜下層。\n❌ (D) 賈第鞭毛蟲以吸盤附著於小腸黏膜表面，造成吸收不良，不形成潰瘍。\n📚 出處：Markell & Voge's《Medical Parasitology》Intestinal Protozoa 章（Entamoeba histolytica 節）"
   },
   {
    "n": 30,
@@ -795,7 +798,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet6'] = {
     "協助各種動物疾病診斷方法的標準化",
     "由OIE的生物標準委員會所負責訂定"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 敘述錯誤。《陸生動物衛生法典》（Terrestrial Animal Health Code）規範的是動物與動物產品國際貿易的衛生標準；參考實驗室名單由 WOAH 公布於官網，並列於《陸生動物診斷試驗與疫苗手冊》（Terrestrial Manual），不在法典中。\n❌ (A) 敘述正確。參考實驗室由 WOAH 指定並公布。\n❌ (C) 敘述正確。參考實驗室的任務包括診斷方法標準化、提供參考試劑與技術支援。\n❌ (D) 就陸生動物疾病而言可接受。陸生動物疾病參考實驗室的申請由生物標準委員會審查推薦，再經世界代表大會通過（水生動物則由水生動物衛生標準委員會負責）。說法較為簡略，但不像 B 那樣與事實衝突。\n📚 出處：WOAH《Manual of Diagnostic Tests and Vaccines for Terrestrial Animals》前言及 WOAH Reference Laboratories 名單"
   },
   {
    "n": 57,
@@ -1004,7 +1008,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet6'] = {
     "哨兵監控",
     "主動監控"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 哨兵監控是把對該病具感受性、且確認未感染（無特定病原）的動物放入可能有病原的環境，定期觀察臨床症狀或檢測抗體，用來判斷病原是否仍存在。撲殺後復養前放入哨兵畜禽，正是這種做法。\n❌ (A) 疾病監控是持續蒐集、分析疾病資料的總稱，太籠統。\n❌ (B) 標靶監控是針對特定高風險族群或地區進行監測，不是以放入易感動物為特徵。\n❌ (D) 由防疫機關主動安排的監測確實屬於主動監控的範疇，但它是大分類；題目描述的「置入感受性動物觀察」是哨兵監控的具體定義，C 較精確。\n📚 出處：Thrusfield《Veterinary Epidemiology》Surveillance 章（Sentinel surveillance 節）"
   },
   {
    "n": 72,
@@ -1045,7 +1050,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet6'] = {
     "處三年以下有期徒刑或併科新臺幣三十萬元以下罰金",
     "處新臺幣十萬元以上五十萬元以下罰鍰"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 現行《畜牧法》第38條第1項第2款：違反第29條第1項擅自於屠宰場外屠宰家畜，或屠宰未經檢查之家畜，處十萬元以上五十萬元以下罰鍰；同條第3項規定，有此情形「致危害人體健康而情節重大或再犯者，處三年以下有期徒刑或併科新臺幣三十萬元以下罰金」。題幹的「情節重大或一年內再犯」是出題當時的條文用語，現行改為「致危害人體健康而情節重大或再犯」；另現行法對家禽另訂較輕刑責（第38條第4項，一年以下有期徒刑或併科十萬元以下罰金），以家畜而言答案為 C。\n❌ (A) 三萬元以上十五萬元以下罰鍰是第39條的罰則（如屠宰場違反繫留、隔離屠宰等規則），不是擅自屠宰的刑責。\n❌ (B) 二萬元以上十萬元以下罰鍰是第38條第2項對家禽擅自屠宰的行政罰，不是情節重大或再犯的刑責。\n❌ (D) 十萬元以上五十萬元以下罰鍰是第38條第1項對家畜擅自屠宰的一般行政罰，情節重大或再犯則加重為刑罰。\n📚 出處：畜牧法第29條、第38條、第39條"
   },
   {
    "n": 75,

@@ -96,7 +96,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad2'] = {
     "二次電子的制動輻射能量產率為0.1",
     "二次電子的輻射加權因數為1.1"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 光子的輻射加權因數為 1，所以軟組織等價劑量率 11 mSv/h 相當於吸收劑量率 11 mGy/h；與空氣 10 mGy/h 相比，11 ÷ 10 = 1.1。這個 1.1 是「軟組織相對於空氣」的劑量比，四個選項中只有 (B) 是組織與空氣的比值，依空腔理論，介質與空氣的劑量比等於質量阻擋本領比，數值也約為 1.1。要注意：在帶電粒子平衡下直接比較光子場中的兩種介質，嚴格說應使用質量能量吸收係數比，(B) 是四者中最接近的說法。\n❌ (A) 侖琴-雷得轉換因數是每侖琴的組織劑量（rad/R）。1 R 約等於空氣 8.76 mGy，10 mGy 約為 1.14 R；組織 11 mGy = 1.1 rad，1.1 ÷ 1.14 ≈ 0.96，不是 1.1。\n❌ (C) 制動輻射產率是二次電子能量轉為制動輻射的比例，無法由這兩個劑量率推得；100 keV 光子在低原子序物質中產生的二次電子，此比例遠低於 0.1。\n❌ (D) 電子與光子的輻射加權因數都是 1，不是 1.1；1.1 來自物質不同，不是輻射種類不同。\n📚 出處：Attix《Introduction to Radiological Physics and Radiation Dosimetry》Cavity Theory 章；Khan《The Physics of Radiation Therapy》Measurement of Absorbed Dose 章"
   },
   {
    "n": 7,
@@ -320,7 +321,12 @@ window.APP_EXAM_PAPERS['rad-106-1-rad2'] = {
     "tissue inhomogeneity effect",
     "bolus effect"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A) edge effect，但與放射治療教科書的定義不符。\n體厚增加或射束能量降低時，平行對照照野的近表面劑量相對於中線升高，這個物理劑量分布現象，Khan 稱為 tissue lateral effect，四個選項都沒有列出。\nedge effect（又稱 lateral tissue damage）講的是另一件事：兩野不在同一天都照、改為每天只照一野時，兩側近表面組織的生物損傷較大。\n兩者都與兩側淺層組織有關，容易混淆。本題只能選最接近的 (A)，但讀書時要把兩個名詞分開記。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "《Khan's The Physics of Radiation Therapy》Treatment Planning I: Isodose Distributions 章，Parallel Opposed Fields"
   },
   {
    "n": 23,
@@ -376,7 +382,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad2'] = {
     "會造成對比提高的現象",
     "會造成PSF（point spread function）的FWHM上升"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 這句錯誤。題目的 (B)(C)(D) 描述的是「散射」對影像的影響，也就是為什麼需要做散射修正。散射光子被記錄在錯誤的位置，等於在影像上鋪一層背景，使對比下降，而不是提高；對比提高是修正之後才有的效果。\n❌ (A) 敘述正確。雙能窗法在光電峰能窗之外另設一個較低的散射能窗，估計散射量後按比例扣除，是常用的修正方法。\n❌ (B) 就散射的影響而言正確：散射光子混入光電峰能窗，計數增加，會高估放射性活度。若主詞改成「修正之後」，高估則會減少。\n❌ (D) 就散射的影響而言正確：散射使點擴散函數的尾部變寬，FWHM 上升、解析度變差。若把主詞當成「修正」，(B)(D) 會同時變成錯的，無法單選；只有以「散射的影響」來讀，才會剛好只有 (C) 錯。\n📚 出處：Cherry、Sorenson、Phelps《Physics in Nuclear Medicine》Single Photon Emission Computed Tomography 章（散射修正）"
   },
   {
    "n": 27,
@@ -460,7 +467,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad2'] = {
     "20000",
     "1540"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 人耳可聽範圍約為 20～20000 Hz，超過 20000 Hz（20 kHz）的聲波才稱為超音波。四個選項中只有 20000 Hz 達到超音波的界線，所以選 (C)。要注意這是超音波的定義下限；醫用診斷超音波實際使用的頻率高得多，屬 MHz（百萬赫）等級。\n❌ (A) 2 Hz 低於可聽範圍，屬於次聲波。若單位是 MHz，2 MHz 才是診斷超音波會用到的頻率，但題目單位寫明是 Hz。\n❌ (B) 15 Hz 同樣低於 20 Hz，是次聲波；15 MHz 才是高頻淺層探頭的等級，單位不同不可混淆。\n❌ (D) 1540 Hz 落在可聽範圍，不是超音波。1540 這個數字是超音波在人體軟組織的平均傳播速度（1540 m/s），是速度不是頻率。\n📚 出處：Bushberg《The Essential Physics of Medical Imaging》Ultrasound 章"
   },
   {
    "n": 33,
@@ -529,7 +537,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad2'] = {
     "增加TE",
     "增加選層數"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 取樣點數不變時，讀出時間 = 取樣點數 ÷ 取樣頻寬。頻寬減半，讀出時間就變成 2 倍，回音中心必須往後移才放得下整個讀出窗，所以最短可用的 TE 增加。若原本設定的 TE 本來就留有很多餘裕，實際 TE 可以不變；但就頻寬減半的影響方向而言，四個選項只有這項正確。\n❌ (A) 方向相反。SNR 與取樣頻寬的平方根成反比，頻寬減半收進的雜訊較少，SNR 約提高為 √2 ≈ 1.4 倍。\n❌ (B) 方向相反。頻寬減半，每個像素分到的頻率範圍變窄，同樣的水脂頻率差會跨越更多像素，化學位移假影變大。\n❌ (D) 方向相反。讀出時間與 TE 變長，每一切面佔用的時間增加，同一個 TR 內可掃的切面數減少或不變，不會增加。\n📚 出處：Westbrook《MRI in Practice》Parameters and Trade-offs 章（接收頻寬）"
   },
   {
    "n": 38,
@@ -740,7 +749,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad2'] = {
     "CdTe",
     "HPGe"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) HPGe（高純鍺）沒有摻入鋰，不使用時可回到室溫存放，不會損壞。但鍺的能隙小，室溫下熱激發造成的漏電流太大，操作時必須以液態氮等方式冷卻，才能維持優異的能量解析度。這正是 HPGe 取代 Ge(Li) 的主要原因。\n❌ (A) Si(Li) 操作時同樣需要冷卻。鋰在矽中的遷移率比在鍺中低，部分型號可耐受室溫存放，單就這些型號也說得通；但它仍是鋰漂移型偵檢器，回溫有影響性能的顧慮，而 HPGe 完全沒有鋰漂移問題，是「室溫存放、操作時冷卻」的典型，仍以 (D) 最適當。\n❌ (B) Ge(Li) 的鋰在室溫下會在鍺中移動並析出，破壞補償區，因此不論使用與否都必須持續保持低溫。\n❌ (C) CdTe 能隙較大，熱雜訊低，可在室溫下操作，不需要液態氮。\n📚 出處：Knoll《Radiation Detection and Measurement》Germanium Gamma-Ray Detectors 章"
   },
   {
    "n": 53,

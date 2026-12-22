@@ -320,7 +320,12 @@ window.APP_EXAM_PAPERS['psy-106-2-psyb001'] = {
     "以個案研究為基礎，從中導出人類行為的普遍法則",
     "每個人都有其獨特性的特質，且有其遺傳法則"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)，但「導出人類行為的普遍法則」與特則研究取向的定義衝突。\nAllport 區分兩種取向：通則取向（nomothetic）研究許多人，目的是找出普遍法則；特則取向（idiographic）深入研究單一個人，目的是理解這個人獨特的特質組織，不以建立普遍法則為目標。(C) 前半句「以個案研究為基礎」符合特則取向，後半句卻是通則取向的目標。\n(B) 提到以傳記方式理解個人的核心特質，反而較接近 Allport 使用信件、日記等個人文件的做法。\n作答時請記定義：特則看個人獨特性，通則找普遍法則；遇到本題原題，知道公布答案是 (C) 即可，不要把 (C) 當成定義來背。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "《Personality: A Psychological Interpretation》（Allport）Psychology and the Study of Individuality 章"
   },
   {
    "n": 23,

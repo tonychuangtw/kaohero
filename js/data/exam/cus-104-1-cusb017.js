@@ -715,7 +715,12 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb017'] = {
     "The narrator and her husband have spent all their savings on the farm."
    ],
    "psg": "My husband Peter and I lease a land for organic farming in the foothills of Northern California. In the heat of summer, my fields cover the bronzed landscape like a green quilt spread over sand. We mind the requirements for organic farming and successfully get certificates for all our vegetables. Ten acres of 【them】 trace the contours of a small valley floor. Tomatoes glow crimson, flowers bloom and watermelons grow fat. But the beautiful picture does not overrule the reality that my business is struggling. Whenever a customer asked how things were going, I replied, Great. I never revealed the truth, Well, we're 【making ends meet】, but we work 12 hours a day, 6 days a week, and pay ourselves only what we need to cover food and household expenses: $100 per week. I didn't tell anyone how, over the course of the last three years since Peter and I had started our farm, I'd drained most of my savings. I didn't admit that the only thing keeping the farm afloat was income Peter and I earned through other means — Peter working as a carpenter and I as a baker. I didn't say I felt like I was trying to fill a bathtub when the drain was open. People admire organic farming, but they seldom know it's hard to sustain a living.",
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)，但 (D) 也與原文不符，本題有兩個答案。\n(B) 說靠努力賺大錢，與文中 my business is struggling 直接相反，當然不正確。\n(D) 說夫妻花光「所有」積蓄（all their savings），原文卻是 I'd drained most of my savings，只有「大部分」，而且講的是作者自己的積蓄。\n考生作答時以違反全文主旨的 (B) 為優先，同時留意 all 與 most 這種程度字眼的差別。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "題目矛盾",
+   "src": "題目原句「I'd drained most of my savings」，與選項 (D)「have spent all their savings on the farm」不符"
   },
   {
    "n": 50,

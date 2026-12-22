@@ -296,7 +296,12 @@ window.APP_EXAM_PAPERS['aud-105-2-aud3'] = {
     "DPOAEs 的頻率特性，使用寬頻噪音的抑制效果不佳",
     "對側刺激的抑制效果大於同側刺激"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)，但它把對側刺激音強與抑制量的關係說反了。\n對側給音會透過內側橄欖耳蝸傳出系統降低耳聲傳射的振幅。在不引起中耳肌反射與跨聽的範圍內，對側刺激音愈強，抑制量通常愈大；音強愈小，抑制愈不明顯。\n考生請記住「對側刺激音愈強，抑制愈大」，不要照公布答案背成相反的關係。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "Robinette 與 Glattke 編《Otoacoustic Emissions: Clinical Applications》Suppression of Otoacoustic Emissions in Normal Individuals and in Patients with Auditory Disorders 章（Hood）"
   },
   {
    "n": 21,
@@ -632,7 +637,8 @@ window.APP_EXAM_PAPERS['aud-105-2-aud3'] = {
     "耳蝸電圖常為遠場電位反應（far-field potential）",
     "只能利用交替相位的刺激音來有效記錄總和電位（SP）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 用交替極性（alternating）的刺激音平均時，耳蝸微音（CM）會隨刺激極性反轉而互相抵消，總和電位（SP）不隨極性反轉而得以保留，因此臨床上以交替極性突顯 SP。題目的「只能」說得較重（分別記錄疏波與密波再相加，也是同樣的抵消原理），但四個選項中只有這項的原理正確。\n❌ (A) CM 主要由外毛細胞產生沒錯，但它會跟著刺激音波形變化，屬於交流（AC）電位，不是直流電反應。\n❌ (B) SP 是直流（DC）電位，表現為基線的偏移，不是交流電反應；選項 A、B 正好把 CM 與 SP 的電位性質對調了。\n❌ (C) 耳蝸電圖的電極放在鼓岬、鼓膜或外耳道，靠近耳蝸與聽神經這個電位來源，屬近場（或較接近近場）記錄；典型的遠場記錄是頭皮電極記錄的 ABR。\n📚 出處：Katz 主編《Handbook of Clinical Audiology》耳蝸電圖（Electrocochleography）章節"
   },
   {
    "n": 45,
@@ -673,7 +679,12 @@ window.APP_EXAM_PAPERS['aud-105-2-aud3'] = {
     "①④",
     "②④"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)（上前庭核＋球囊），其中「上前庭核」與教科書不符。\ncVEMP 的路徑是：球囊 → 下前庭神經 → 腦幹前庭核 → 內側前庭脊髓徑 → 同側胸鎖乳突肌，評估重點是球囊與下前庭神經。上前庭核主要接收半規管的訊號，與眼動反射有關，不是 cVEMP 的主要檢查部位。\n選項中較符合這條路徑的是 (D)（下前庭核＋球囊）；不過更精確的說法是下前庭「神經」，不是下前庭「核」。\n考生請記「cVEMP＝球囊＋下前庭神經」，oVEMP 才是以橢圓囊與上前庭神經為主；練習本題時知道公布答案是 C 即可，不要把上前庭核背成 cVEMP 的部位。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "《Balance Function Assessment and Management》（Jacobson 與 Shepard 主編）Vestibular Evoked Myogenic Potentials 章節"
   },
   {
    "n": 48,

@@ -264,7 +264,8 @@ window.APP_EXAM_PAPERS['psy-108-1-psya002'] = {
     "Subcortical lesions",
     "Temporal lobe"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 單側空間忽略是空間注意力網路受損的結果，傳統神經心理學教科書列出的主要病變位置是右側頂葉（尤其下頂葉）、額葉，以及視丘、基底核等皮質下結構。顳葉的典型功能是聽覺、語言理解、記憶與物體辨識，四個選項中與忽略症的關聯相對最弱。\n❌ (A) 頂葉是最經典的病變位置，右側下頂葉及顳頂交界一帶受損後，病人常忽略左側空間。\n❌ (B) 額葉參與對空間的探索與動作意向，受損時可出現對側空間探索不足的忽略症狀。\n❌ (C) 視丘、基底核等皮質下病變會中斷注意力網路的連結，也可造成單側空間忽略。\n📚 出處：《Fundamentals of Human Neuropsychology》頂葉與空間注意力相關章節（補充：Karnath 等人的研究主張右側上顳葉皮質也與忽略症有關，因此顳葉並非完全無關，本題問的是「較」無關係）"
   },
   {
    "n": 19,
@@ -277,7 +278,12 @@ window.APP_EXAM_PAPERS['psy-108-1-psya002'] = {
     "ophthalmic artery",
     "subclavian artery"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)，但 (C) 同樣不屬於威利圈。\n威利圈由前交通動脈、兩側前大腦動脈、內頸動脈、後交通動脈與後大腦動脈組成。眼動脈（ophthalmic artery）是內頸動脈的分支，供應眼眶與眼球，並不是環的一部分；鎖骨下動脈則在胸頸部，離腦底更遠。所以 (C)、(D) 都符合「不屬於」。\n考生請記住環的組成血管；(D) 連顱內血管都不是，為官方所選，但不要因此誤記眼動脈是威利圈的成員。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "《Neuroanatomy through Clinical Cases》Cerebral Hemispheres and Vascular Supply 章"
   },
   {
    "n": 20,

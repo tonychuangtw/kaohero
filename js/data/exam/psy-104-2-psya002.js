@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['psy-104-2-psya002'] = {
     "表面定局（surface finality）",
     "深源定局（source finality）"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 不同的初始條件、不同的脆弱度歷程，最後都走到同一種疾患，就是「殊途同歸」的概念。發展心理病理學通行的英文名稱是 equifinality，選項 B 的 epifinality 並非通行拼法，應是指這個概念；四個選項中也只有它能對應題幹的描述。\n❌ (A) 多元定局（multifinality）方向剛好相反，指相同的起點或危險因子，在不同人身上發展出不同的結果。\n❌ (C) 表面定局（surface finality）不是發展心理病理學用來描述病因路徑的通用術語。\n❌ (D) 深源定局（source finality）同樣不是通用術語，也沒有「多種起因、同一結果」的意思。\n📚 出處：Cicchetti 與 Rogosch〈Equifinality and Multifinality in Developmental Psychopathology〉，《Development and Psychopathology》期刊"
   },
   {
    "n": 2,

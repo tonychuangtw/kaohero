@@ -141,7 +141,8 @@ window.APP_EXAM_PAPERS['cus-105-1-cusb017'] = {
     "On the contrary"
    ],
    "psg": "I’ve had a lot of bad managers in my time: cold, aggressive, and incompetent. But I’d like to tell you about my last boss. She was a very （7） sort of person—she never seemed uptight or nervous, and she always had time and a smile for everybody. She managed to create a pleasant, （8） atmosphere in the workplace—we all began to see each other socially. She encouraged us all to be independent in our work—she didn’t keep telling us what to do—we were free to work on our own. （9） , we were cooperative with each other: we worked well as a team and with her. She was not only experienced, efficient, and creative, （10） she communicated openly and created a great team spirit.",
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) As a result（因此）。前文說主管營造愉快的氣氛、鼓勵大家獨立工作、不會一直下指令；空格後說「我們彼此合作，團隊運作良好，和她也配合得很好」，正是這種領導方式帶來的結果，用因果轉承語最能扣住全段主旨。\n❌ (A) Nevertheless（儘管如此）表示讓步。若只看前一句「各自獨立工作」與後句「彼此合作」，可以讀成轉折；但作者是把獨立自主當成主管的優點來稱讚，並未把它說成合作的阻礙，放回全段不如因果關係連貫。\n❌ (C) In addition（此外）表示並列補充。若把後句當成另一個優點，文法上也通；但前面幾句在講主管的做法，後句改講員工的表現，兩者是做法與成效的關係，只用「此外」會漏掉這層因果。\n❌ (D) On the contrary（正好相反）用來否定前面的說法並提出相反的事實。前句並沒有要被否定的內容，語意不合。\n📚 出處：英文閱讀與克漏字：轉承語（因果、讓步、補充、對比）的用法"
   },
   {
    "n": 10,

@@ -111,7 +111,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "zero-order kinetics",
     "biphasic kinetics"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) aspirin 在體內水解為水楊酸，主要靠肝臟結合代謝後排出。貓的葡萄醣醛酸結合能力很低，代謝途徑容易飽和；飽和後單位時間只能清除固定的「量」，不隨血中濃度上升而加快，就是零階動力學。因此貓的半衰期長且隨劑量延長，容易蓄積中毒，給藥間隔必須拉長。\n❌ (A) 首渡效應是指口服藥物在進入全身循環前先被腸壁或肝臟代謝，影響的是生體可用率，不是描述排除速率的機制。\n❌ (B) 一階動力學是單位時間清除固定「比例」，前提是代謝酵素未飽和。多數藥物在治療劑量下屬於此類，貓在水楊酸濃度很低時也可近似一階，但代謝能力有限、易飽和，正是本題要考的例外。\n❌ (D) 雙相動力學描述血中濃度曲線的分布相與排除相，反映藥物在體內各室的分布，與缺乏結合酵素沒有直接關係。\n📚 出處：《Veterinary Pharmacology and Therapeutics》非類固醇抗發炎藥（Nonsteroidal Anti-Inflammatory Drugs）章"
   },
   {
    "n": 8,
@@ -377,7 +378,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "dobutamine",
     "phenylephrine"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) cyproheptadine 同時拮抗組織胺 H1 受體與血清素（5-HT2）受體，是典型的抗血清素藥物，獸醫臨床用於促進貓的食慾，以及輔助處理血清素症候群。\n❌ (B) hydroxyzine 是第一代 H1 抗組織胺藥，主要用於止癢與過敏。實驗上雖可見它對部分血清素受體有抑制作用，但那不是它的主要藥理分類，所以不如 (A) 適當。\n❌ (C) dobutamine 主要是 β1 腎上腺素受體致效劑，用來增強心肌收縮力。\n❌ (D) phenylephrine 是 α1 腎上腺素受體致效劑，用於收縮血管、升壓或散瞳。\n📚 出處：《Veterinary Pharmacology and Therapeutics》組織胺、血清素及其拮抗劑（Histamine, Serotonin, and Their Antagonists）章"
   },
   {
    "n": 27,
@@ -826,7 +828,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "iodophors",
     "50% isopropyl alcohol"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) iodophors（碘伏）是碘與界面活性劑或聚合物的複合物，會緩慢釋出游離碘。有機物仍會消耗部分活性，但它有儲備碘可持續補充，又兼具清潔作用，四個選項相比，較能在血液、黏液存在時保有消毒力。\n❌ (A) benzalkonium chloride 是四級銨陽離子界面活性劑，容易與蛋白質等有機物結合而失去活性，也會被肥皂等陰離子界面活性劑中和。\n❌ (B) 70% alcohol 靠蛋白質變性殺菌，遇到血液、黏液會使表面蛋白凝固，藥液不易穿透，又容易揮發，不適合用在有機物污染的表面。\n❌ (D) 50% isopropyl alcohol 與乙醇同屬醇類，同樣受有機物妨礙，也沒有殘留作用。\n📚 出處：《Veterinary Pharmacology and Therapeutics》Antiseptics and Disinfectants（防腐劑與消毒劑）章"
   },
   {
    "n": 59,
@@ -1036,7 +1039,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "pyrantel",
     "morantel"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) fenbendazole 屬 benzimidazole 類，與蟲體的 β-tubulin 結合，抑制微管聚合，使蟲體無法攝取葡萄糖、能量耗竭而死，不是作用在神經肌肉接合處的麻痺藥。題幹問的是「哪一個不是靠干擾神經肌肉去極化來麻痺蟲體」，只有它的機轉完全不同。\n❌ (B) levamisole 是線蟲菸鹼型乙醯膽鹼受體的致效劑，使肌肉持續去極化，造成痙攣性麻痺。\n❌ (C) pyrantel 屬 tetrahydropyrimidine 類，同樣是去極化型神經肌肉阻斷劑，使蟲體痙攣性麻痺後排出。\n❌ (D) morantel 是 pyrantel 的甲基衍生物，機轉相同。B、C、D 精確地說是「引起持續去極化而阻斷神經肌肉傳遞」，題幹的「阻止去極化」用語不精確，但不影響 A 是唯一不同類的藥。\n📚 出處：《Veterinary Pharmacology and Therapeutics》Antinematodal Drugs（抗線蟲藥）章"
   },
   {
    "n": 74,
@@ -1105,7 +1109,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "貓",
     "禽類"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) α-naphthyl thiourea（ANTU）是滅鼠藥，會增加肺微血管通透性，引起肺水腫與胸腔積液。各種動物的感受性差異很大，家禽的致死劑量遠高於哺乳類家畜，所以選項中以禽類最不敏感。\n❌ (A) 反芻獸在家畜中算是較有抵抗力，實務上也少見中毒，但致死劑量仍低於禽類，不是最不敏感的。\n❌ (B) 馬攝入足量仍會發生肺水腫而中毒，耐受性不如禽類。\n❌ (C) 貓比犬耐受，但仍會中毒，耐受性不如禽類。\n📚 出處：《Veterinary Toxicology: Basic and Clinical Principles》滅鼠藥（rodenticides）相關章節"
   },
   {
    "n": 79,

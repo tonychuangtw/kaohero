@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet2'] = {
     "藥物之生體可利用率",
     "藥物之廓清率"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 分布容積的定義是 Vd＝體內藥量÷血漿藥物濃度，移項得「體內藥量＝Vd×C」。把 C 代入想達到的目標血漿濃度，就得到所需的投藥劑量（速效劑量，loading dose）。此式以靜脈注射、藥物全數進入體內為前提；若為口服等途徑，還要再除以生體可利用率 F。\n❌ (A) 半衰期的算式是 t1/2＝0.693×Vd÷CL，需要廓清率，不能由 Vd×C 得到。\n❌ (C) 生體可利用率是比較血管外給藥與靜脈給藥的血中濃度曲線下面積（AUC），並校正劑量而得。\n❌ (D) 廓清率的算式是 CL＝k×Vd，或靜脈劑量÷AUC，需要排除速率常數或 AUC。\n📚 出處：《Basic & Clinical Pharmacology》（Katzung）Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action 章"
   },
   {
    "n": 3,
@@ -123,7 +124,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet2'] = {
     "midazolam",
     "lorazepam"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) gabapentin 是依 GABA 結構合成的類似物，主要作用是結合電位依賴性鈣離子通道的 α2δ 次單元，減少鈣離子流入神經末梢，進而抑制興奮性神經傳導物質釋放，與題幹描述的機轉吻合。要留意題幹稱它「致效劑」並不精確：它的結構像 GABA，但不是藉由直接活化 GABA 受體發揮作用。\n❌ (B) felbamate 的作用主要是抑制 NMDA 受體並加強 GABA-A 受體的反應，不是 GABA 的結構類似物。\n❌ (C) midazolam 是 benzodiazepine，結合於 GABA-A 受體的調節位置，增強 GABA 引起的氯離子內流，主要標的不是鈣離子通道。\n❌ (D) lorazepam 同為 benzodiazepine，機轉與 midazolam 相同，也是加強 GABA-A 受體的氯離子通道作用。\n📚 出處：《Basic & Clinical Pharmacology》（Katzung）抗癲癇藥物章"
   },
   {
    "n": 9,
@@ -332,7 +334,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet2'] = {
     "procainamide",
     "amiodarone"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) atenolol 是選擇性 β1 阻斷劑，屬於第 II 類抗心律不整藥。它的抗心律不整作用就來自阻斷交感神經對心肌 β1 受體的興奮，使心跳變慢、房室結傳導減慢，與題幹描述最相符。\n❌ (B) sotalol 也有非選擇性 β 阻斷作用，因此同樣能降低交感神經的影響；但它另外會阻斷鉀離子通道、延長動作電位，通常歸在第 III 類。題幹只描述「降低交感神經興奮」這項第 II 類藥的特徵，所以仍以 atenolol 最適當。\n❌ (C) procainamide 屬於第 IA 類，主要阻斷鈉離子通道，減慢傳導並延長不反應期。\n❌ (D) amiodarone 歸在第 III 類，以阻斷鉀離子通道、延長再極化為代表作用；它雖兼有一些 β 阻斷作用，但不是分類上的主要機轉。\n📚 出處：《Basic & Clinical Pharmacology》（Katzung）Agents Used in Cardiac Arrhythmias 章"
   },
   {
    "n": 24,
@@ -387,7 +390,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet2'] = {
     "metoclopramide",
     "acepromazine"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 動暈症的刺激由內耳前庭系統傳入嘔吐中樞，途中有組織胺 H1 與膽鹼性受體參與。diphenhydramine 能阻斷 H1 受體並兼有抗膽鹼作用，最直接對應這條路徑，是四項中最適合的藥。不過貓對 H1 阻斷劑的反應不如犬可靠，臨床上要留意這項種別差異。\n❌ (B) cisapride 是 5-HT4 致效劑，用來促進胃腸蠕動，不作用於前庭路徑。\n❌ (C) metoclopramide 主要阻斷化學受體觸發區的多巴胺 D2 受體並促進胃排空，適合尿毒、藥物或胃排空遲緩引起的嘔吐，對動暈症效果不佳。\n❌ (D) acepromazine 是 phenothiazine 類鎮靜劑，也有止吐作用，在需要同時鎮靜時可用於動暈症；但會引起鎮靜與低血壓，針對前庭路徑的首選性不如 H1 阻斷劑。\n📚 出處：《Merck Veterinary Manual》Motion Sickness in Animals 章"
   },
   {
    "n": 28,
@@ -582,7 +586,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet2'] = {
     "引起高血鈉症（hypernatremia）而增加血壓",
     "引起高血鉀症（hyperkalemia）而增加神經、骨骼肌及平滑肌之興奮性"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 此敘述錯誤。礦性腎上腺皮質素（如醛固酮）作用於遠端腎單位，保留鈉並促進鉀排出，過多時造成的是低血鉀症，不是高血鉀症。低血鉀會使神經與肌肉細胞膜過度極化，興奮性下降，表現為肌肉無力，方向也與選項相反。\n❌ (A) 敘述正確：醛固酮促進鈉的重吸收；分泌氫離子的同時也會有碳酸氫根回到血液，因此過多時傾向代謝性鹼中毒。\n❌ (B) 醛固酮的主要作用是增加鉀與氫離子排出，這部分正確。氯離子的部分寫得不夠嚴謹，因為氯常隨鈉一起重吸收；但氫離子可以氯化銨的形式排出，因而帶走氯。相較之下，D 把血鉀的方向完全寫反，是最明確的錯誤。\n❌ (C) 敘述大致正確：鈉與水滯留使細胞外液量增加、血壓上升，血鈉可偏高。\n📚 出處：《Basic & Clinical Pharmacology》（Katzung）Adrenocorticosteroids & Adrenocortical Antagonists 章"
   },
   {
    "n": 42,
@@ -623,7 +628,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet2'] = {
     "作用廣泛",
     "具致癌性"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) somatostatin 的作用非常廣泛，會同時抑制生長激素、胰島素、升糖素、胃泌素等多種激素，也影響胃腸分泌與蠕動。用它治療單一疾病時難以只得到想要的效果，再加上半衰期很短，所以臨床上少用，改用作用較久、選擇性較高的類似物，例如 octreotide。\n❌ (A) somatostatin 是胜肽，口服確實會被消化酶分解，這也是一項不便；但許多胜肽藥物（如胰島素、octreotide）同樣要注射，臨床仍廣泛使用，所以這不是它甚少使用的關鍵原因。\n❌ (B) 它少用並非因為蛋白結合率過高，半衰期短是因為在血中很快被酵素分解。\n❌ (D) somatostatin 不以致癌性為使用限制；它的類似物反而用於控制某些神經內分泌腫瘤的症狀。\n📚 出處：《Basic & Clinical Pharmacology》（Katzung）Hypothalamic & Pituitary Hormones 章"
   },
   {
    "n": 45,
@@ -734,7 +740,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet2'] = {
     "tazobactam",
     "monobactam"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) monobactam（單環 β-內醯胺類，如 aztreonam）本身就是抗生素，能與革蘭氏陰性好氧菌的青黴素結合蛋白結合，抑制細胞壁合成，對許多 β-內醯胺酶也穩定，因此可單獨用於治療敏感的革蘭氏陰性菌感染。\n❌ (A) clavulanate 是 β-內醯胺酶抑制劑，本身抗菌力很弱，須與 amoxicillin 或 ticarcillin 等併用。\n❌ (B) sulbactam 同為 β-內醯胺酶抑制劑，通常與 ampicillin 等併用。它對不動桿菌屬有直接抗菌活性，屬於特定菌種的例外，不能推廣為可單獨治療一般革蘭氏陰性菌感染。\n❌ (C) tazobactam 也是 β-內醯胺酶抑制劑，須與 piperacillin 等併用，用來保護主藥不被分解。\n📚 出處：《Basic & Clinical Pharmacology》（Katzung）Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics 章"
   },
   {
    "n": 53,
@@ -803,7 +810,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet2'] = {
     "高劑量下抗同化作用（antianabolic）將顯而易見，如出現尿素氮（blood urea nitrogen）之上升等",
     "除了doxycycline和minocycline外，均具有潛在性腎毒性"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 此敘述錯誤。四環素會與鈣螯合，沉積在正在鈣化的牙齒與骨骼，所以永久性牙齒著色發生在牙齒發育期，也就是胎兒期與幼齡動物，不是年老動物。\n❌ (B) 敘述正確：四環素抗菌範圍廣，長期使用會壓抑正常菌叢，可能引起黴菌或酵母菌的二重感染。\n❌ (C) 敘述正確：四環素高劑量時會抑制動物本身的蛋白質合成，胺基酸轉為代謝分解，使血中尿素氮上升。\n❌ (D) 這是教科書常見的概括說法：多數四環素主要經腎排泄，腎功能不全時容易蓄積；doxycycline 與 minocycline 較不依賴腎臟排除，腎毒性疑慮較低。minocycline 用於腎功能不全的動物是否完全無虞，各家說法較保守，但 A 把好發年齡完全寫反，仍是最明確的錯誤。\n📚 出處：《Merck Veterinary Manual》Tetracyclines 章"
   },
   {
    "n": 58,
@@ -941,7 +949,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet2'] = {
     "flucytosine",
     "griseofulvin"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) fluconazole 是水溶性較佳的 triazole 類，口服吸收良好，也有靜脈注射劑型。它抑制真菌的羊毛固醇 14α-去甲基酶，使麥角固醇合成不足，對酵母菌一般呈制菌作用，三項條件都符合。\n❌ (B) nystatin 屬於 polyene 類，與麥角固醇結合而破壞細胞膜；全身毒性大，只作局部使用或口服治療腸道念珠菌，口服幾乎不吸收，不作靜脈注射。\n❌ (C) flucytosine 主要以口服給藥，部分地區另有靜脈劑型，在該條件下也可兩種途徑使用；但教科書一般以口服藥介紹它，而且容易產生抗藥性、多與 amphotericin B 併用，不如 fluconazole 典型。\n❌ (D) griseofulvin 雖為制黴菌性，但只供口服，藥物沉積於角質組織，用來治療皮癬菌感染，沒有靜脈注射的用法。\n📚 出處：《Basic & Clinical Pharmacology》（Katzung）Antifungal Agents 章"
   },
   {
    "n": 68,
@@ -968,7 +977,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet2'] = {
     "clindamycin",
     "disopyramide"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) clindamycin 是貓弓蟲症最常用的治療藥物，能抑制蟲體的蛋白質合成，治療全身性感染，也有用於減少卵囊排出的記載。題目同時問「治療或防止排出卵囊」，它最能兼顧兩項用途。\n❌ (A) toltrazuril 是抗球蟲藥，可減少貓排出卵囊，單就抑制排囊而言也說得通；但它不是貓臨床弓蟲症的標準治療藥，整體不如 clindamycin 適當。\n❌ (B) monensin 是離子載體類抗球蟲藥，主要作為家禽與反芻動物的飼料添加物，不是貓弓蟲症的常規用藥。\n❌ (D) disopyramide 是第 IA 類抗心律不整藥，沒有治療弓蟲的用途。\n📚 出處：《Merck Veterinary Manual》Toxoplasmosis in Animals 章"
   },
   {
    "n": 70,
@@ -1079,7 +1089,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet2'] = {
     "methoxychlor",
     "trichlorofon"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) methoxychlor 屬於有機氯殺蟲劑，與 DDT 結構相近。有機氯類脂溶性高、化學性質較穩定，容易分布並殘留於脂肪組織，是四類藥劑中最典型的脂肪殘留者。它的代謝比 DDT 快、蓄積性較低，但以類別特性比較仍是最適當的答案。\n❌ (A) cypermethrin 是合成除蟲菊精類，也具脂溶性、可進入脂肪；但在哺乳動物體內會經酯鍵水解與氧化而代謝排出，一般不以脂肪殘留作為此類的代表特徵。\n❌ (B) dichlorvos 是有機磷類，易被水解，在體內很快分解，不易長期殘留於脂肪。\n❌ (D) trichlorfon（題目拼為 trichlorofon）也是有機磷類，水溶性較高，可轉變為 dichlorvos 後再分解，不易蓄積於脂肪。\n📚 出處：《Merck Veterinary Manual》Toxicology 篇有機氯殺蟲劑相關章節"
   },
   {
    "n": 78,

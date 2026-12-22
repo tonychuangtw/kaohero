@@ -194,7 +194,8 @@ window.APP_EXAM_PAPERS['mid-106-2-mid1'] = {
     "內、外在路徑兩者",
     "紅血球內"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 第七凝血因子屬於外在路徑。血管受損後，組織因子（第三因子）暴露並與第七因子結合，第七因子活化為 VIIa，形成的組織因子－VIIa 複合體再活化第十因子，進入共同路徑。臨床上以 PT 評估外在路徑，也是因為它能反映第七因子。\n❌ (A) 內在路徑由第十二、十一、九、八因子依序參與，以 aPTT 評估，第七因子不是其中的成員。\n❌ (C) 內、外在路徑共用的是共同路徑的第十、五、二、一因子。實驗中雖可見 IXa、XIIa 等也能活化第七因子，但這是路徑間的交互作用，第七因子的活化在凝血路徑分類上仍歸外在路徑。\n❌ (D) 第七因子由肝臟合成後存在於血漿，在組織因子暴露的細胞膜表面活化，不在紅血球內進行。\n📚 出處：《Guyton and Hall Textbook of Medical Physiology》Hemostasis and Blood Coagulation 章"
   },
   {
    "n": 14,
@@ -403,7 +404,8 @@ window.APP_EXAM_PAPERS['mid-106-2-mid1'] = {
     "磷酸鈣（calcium phosphate）",
     "磷酸銨鎂（magnesium ammonium phosphate）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 鹿角狀結石的典型成分是磷酸銨鎂（struvite），常混有碳酸磷灰石。變形桿菌（Proteus）等可產生尿素酶的細菌分解尿素、產生氨，使尿液變鹼，磷酸銨鎂便大量沉澱，逐漸填滿腎盂與腎盞而呈鹿角狀。\n❌ (A) 尿酸結石與酸性尿及高尿酸尿有關，X 光下通常可透光；偶爾可長成鹿角狀，但不是典型成分。\n❌ (B) 草酸鈣是所有腎結石中最常見的成分，通常形成較小而硬的結石，不是鹿角狀結石的典型成分。\n❌ (C) 磷酸鈣也容易在鹼性尿中形成，部分病例的鹿角狀結石以它為主；但教科書中與「鹿角狀結石」對應的是感染相關的磷酸銨鎂，故不如 D 適當。\n📚 出處：《Robbins & Cotran Pathologic Basis of Disease》The Kidney 章（Urolithiasis）"
   },
   {
    "n": 29,
@@ -472,7 +474,8 @@ window.APP_EXAM_PAPERS['mid-106-2-mid1'] = {
     "ethosuximide",
     "dicalproex"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 選項的 dicalproex 應為 divalproex 的拼字誤植。divalproex sodium 由 valproic acid 與 sodium valproate 組成，在腸胃道解離出 valproate 後吸收，因此具有與 valproic acid 相同的致畸胎風險，尤其是脊柱裂等神經管缺損。\n❌ (A) carbamazepine 本身也有致畸胎風險，但它在肝臟代謝為 10,11-環氧化物，不會轉化成 valproic acid，不符合題目所述的機轉。\n❌ (B) gabapentin 是 GABA 的結構類似物，幾乎不經代謝，以原型由腎臟排出，不會產生 valproic acid。\n❌ (C) ethosuximide 屬 succinimide 類，抑制 T 型鈣離子通道，用於失神性發作，主要在肝臟代謝，與 valproic acid 無關。\n📚 出處：《Katzung's Basic & Clinical Pharmacology》Antiseizure Drugs 章"
   },
   {
    "n": 34,
@@ -541,7 +544,8 @@ window.APP_EXAM_PAPERS['mid-106-2-mid1'] = {
     "toremifene",
     "clomiphene"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) clomiphene 雖然也是選擇性雌激素受體調節劑（SERM），但臨床用途是誘導排卵：它在下視丘阻斷雌激素的負回饋，使 GnRH、FSH、LH 分泌增加，用來治療無排卵性不孕，不用於乳癌。\n❌ (A) tamoxifen 在乳房組織拮抗雌激素受體，是荷爾蒙受體陽性乳癌的代表性治療藥物。\n❌ (B) raloxifene 在乳房同樣是雌激素拮抗劑，用於停經後骨質疏鬆，也用來降低高風險停經後婦女發生侵襲性乳癌的機會。嚴格說它是「預防」而非治療已確診的乳癌，但仍與乳癌臨床用途有關；clomiphene 則完全沒有乳癌適應症，所以最適當的答案是 D。\n❌ (C) toremifene 是 tamoxifen 的類似物，用於停經後婦女的轉移性乳癌。\n📚 出處：《Katzung's Basic & Clinical Pharmacology》The Gonadal Hormones & Inhibitors 章"
   },
   {
    "n": 39,

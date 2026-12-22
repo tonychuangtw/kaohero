@@ -68,7 +68,8 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
     "tetracycline與Mg⁺⁺",
     "dimercaprol與Hg⁺⁺"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) lincomycin 與 spectinomycin 可以配成複方製劑使用，兩者分別作用於細菌核糖體的 50S 與 30S 次單元，彼此不會結合成不溶性複合物，因此是本題答案。\n❌ (A) 生物鹼（alkaloids）會與鞣酸（tannic acid）結合成難溶的鞣酸鹽而沉澱，這也是鞣酸曾用於處理生物鹼中毒的原理。\n❌ (C) tetracycline 會與 Mg⁺⁺、Ca⁺⁺ 等多價陽離子螯合，形成難溶、難吸收的複合物，所以不宜與制酸劑或乳製品併服。\n❌ (D) dimercaprol 以硫醇基（-SH）與 Hg⁺⁺ 結合成複合物。藥量充足時形成的 2：1 螯合物為水溶性，可由尿排出；但藥量不足時形成的 1：1 複合物溶解度差。因此它不像 B 完全不形成複合物，仍不如 B 適當。\n📚 出處：《Veterinary Pharmacology and Therapeutics》抗菌藥物各章；《Goodman & Gilman's The Pharmacological Basis of Therapeutics》重金屬與螯合劑相關章節"
   },
   {
    "n": 5,
@@ -235,7 +236,8 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
     "聽神經傷害",
     "骨質疏鬆症"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) phenobarbital 由肝臟代謝，並強力誘導肝臟微粒體酵素。長期用藥的犬隻常見肝指數（尤其 ALP）上升，血中濃度過高或長期使用時可能進展為真正的肝損傷，因此用藥期間要定期監測肝功能與血中濃度。四個選項中，只有肝毒性是此藥公認的重要不良反應。單純肝酵素上升不等於肝毒性；臨床上更常見的是鎮靜、步態不穩、多飲、多尿與多食，但選項沒有列出。\n❌ (A) 胃潰瘍是非類固醇消炎藥（NSAIDs）與類固醇的典型不良反應，不是 phenobarbital 的主要問題。\n❌ (C) 聽神經傷害是胺基醣苷類抗生素（如 gentamicin）等藥物的典型毒性。\n❌ (D) 人類長期使用酵素誘導型抗癲癇藥，會因維生素 D 代謝加快而影響骨質；但這不是犬隻使用此藥的主要或常見不良反應。\n📚 出處：《Veterinary Pharmacology and Therapeutics》抗痙攣藥物（Anticonvulsant Drugs）章"
   },
   {
    "n": 17,
@@ -472,7 +474,8 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
     "guaifenesin",
     "pseudoephedrine"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) dimenhydrinate 是 diphenhydramine 與 8-chlorotheophylline 形成的鹽類，屬第一代 H₁ 受體拮抗劑，是四個選項中唯一作用於組織胺 H₁ 受體的藥物。H₁ 拮抗劑可減少組織胺引起的血管擴張、滲出與鼻分泌物，所以題目把它歸在緩解充血的用藥；此藥實際上最常用來防治動暈症。解題關鍵在「H₁ 受體」這個條件。\n❌ (A) phenylephrine 確實是解充血劑，但作用於 α₁ 腎上腺素受體，使黏膜血管收縮，與 H₁ 受體無關。\n❌ (C) guaifenesin 是祛痰劑，在獸醫也作為中樞性肌肉鬆弛劑，並非 H₁ 受體藥物。\n❌ (D) pseudoephedrine 也是解充血劑，但屬擬交感神經藥，靠促進正腎上腺素釋放及刺激腎上腺素受體而使血管收縮，不作用於 H₁ 受體。\n📚 出處：《Veterinary Pharmacology and Therapeutics》組織胺與抗組織胺藥物、呼吸系統藥物相關章節"
   },
   {
    "n": 34,
@@ -611,7 +614,8 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
     "atenolol",
     "phenytoin"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 甲狀腺素過多會使心肌對兒茶酚胺的反應增強，造成心搏過速、心輸出量增加，進而使血壓上升。atenolol 是選擇性 β₁ 阻斷劑，可減慢心率、降低心輸出量並減少腎素釋放，正好針對這個機轉，是四個選項中最適合的。須注意單用 atenolol 的降壓效果有限，現行臨床控制貓高血壓以 amlodipine 為首選，但選項沒有列出。\n❌ (A) nitroglycerin 主要擴張靜脈、降低前負荷，用於鬱血性心衰竭的輔助治療，也不能控制甲狀腺亢進引起的心搏過速。\n❌ (B) lidocaine 是鈉離子通道阻斷劑，用於心室性心律不整與局部麻醉，沒有治療高血壓的用途，而且貓對其毒性較敏感。\n❌ (D) phenytoin 是抗癲癇藥，也有第 Ib 類抗心律不整作用，不用於控制高血壓，也不適合用於貓。\n📚 出處：《Veterinary Pharmacology and Therapeutics》心血管系統藥物相關章節"
   },
   {
    "n": 44,
@@ -638,7 +642,8 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
     "硫",
     "鈷"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) methionine（甲硫胺酸）是含硫胺基酸，側鏈帶有甲硫基（-S-CH₃），可在體內轉為 cysteine，並提供合成角蛋白、glutathione 等所需的硫，所以添加它能補充硫。嚴格來說，硫在動物營養學屬「巨量礦物質」，題目稱微量元素並不精確，但四個選項中只有硫是 methionine 的組成元素。\n❌ (A) 硒是 glutathione peroxidase 的成分，通常以亞硒酸鈉或有機硒補充。含硒的是 selenomethionine，一般的 methionine 不含硒。\n❌ (B) 銅通常以硫酸銅等銅鹽補充，methionine 分子不含銅。\n❌ (D) 鈷是維生素 B₁₂ 的組成元素，反芻動物以鈷鹽補充，methionine 分子不含鈷。\n📚 出處：《Lehninger Principles of Biochemistry》胺基酸、胜肽與蛋白質（Amino Acids, Peptides, and Proteins）章"
   },
   {
    "n": 46,
@@ -1001,7 +1006,8 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
     "可用於治療犬之焦蟲症與肝簇蟲症",
     "不可使用於懷孕動物"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 敘述與事實相反：imidocarb dipropionate 是注射劑，以肌肉或皮下注射給藥，不是口服藥，故此項錯誤。它不可靜脈注射，以免引起嚴重的類膽鹼作用。\n❌ (B) 敘述正確：imidocarb 屬芳香雙脒類（diamidine 衍生物），一般認為會與原蟲核酸結合，干擾 DNA 的合成與複製。\n❌ (C) 敘述正確：可用於治療犬焦蟲症（Babesia），也用於肝簇蟲症（Hepatozoon canis）。\n❌ (D) 此項屬用藥安全上的保守原則：懷孕動物的安全性尚未確立，所以通常避免使用。若嚴格解讀，仿單的說法是「安全性未確立」而非絕對禁止；但 A 的給藥途徑完全顛倒，錯誤明確得多。\n📚 出處：《Veterinary Pharmacology and Therapeutics》抗原蟲藥物（Antiprotozoal Drugs）章"
   },
   {
    "n": 72,
@@ -1014,7 +1020,8 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
     "胺基醣苷體類抗生素",
     "嘧啶類抗生素"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) amphotericin B 的大環內酯環上有一連串共軛雙鍵，所以歸類為多烯巨環內酯類（polyene macrolide）抗生素，與 nystatin 同類。它與黴菌細胞膜的麥角固醇（ergosterol）結合，使膜通透性改變、內容物外漏，達到殺黴菌作用。\n❌ (A) 就化學結構而言它確實有巨環內酯環，但藥理學單稱「巨環內酯類抗生素」時，是指 erythromycin、tylosin 這類作用於細菌 50S 核糖體的抗菌藥。B 多了「多烯」二字，才是準確的分類。\n❌ (C) 胺基醣苷類是 gentamicin、amikacin 等作用於細菌 30S 核糖體的藥物。amphotericin B 雖帶有一個胺基糖，但不屬此類。\n❌ (D) 嘧啶類抗黴菌藥是 flucytosine（5-FC），作用是干擾黴菌的核酸合成。\n📚 出處：《Veterinary Pharmacology and Therapeutics》抗黴菌藥物（Antifungal）相關章節"
   },
   {
    "n": 73,

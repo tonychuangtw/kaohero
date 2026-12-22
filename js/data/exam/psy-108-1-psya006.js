@@ -362,7 +362,12 @@ window.APP_EXAM_PAPERS['psy-108-1-psya006'] = {
     "服用降血壓藥物",
     "使用降胃酸藥物"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)，但與 DSM-IV-TR 的內容衝突。\nDSM-IV-TR 在「物質引發之性功能障礙」一節，列舉可能造成性功能障礙的處方藥，包含降血壓藥、抗憂鬱劑（如 SSRI）與組織胺 H2 受體阻斷劑，而 H2 受體阻斷劑正是降胃酸藥物。反而 (A) 降血糖藥物不在列舉之中；糖尿病患者的性功能障礙，主要來自疾病本身的神經與血管病變，不是降血糖藥。\n考生請記住：降血壓藥、SSRI、H2 受體阻斷劑都要列入排除；官方選 (D)，但不要誤以為降胃酸藥與性功能無關。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "《Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition, Text Revision》Sexual and Gender Identity Disorders：Substance-Induced Sexual Dysfunction"
   },
   {
    "n": 26,

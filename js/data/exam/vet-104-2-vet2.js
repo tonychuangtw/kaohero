@@ -768,7 +768,8 @@ window.APP_EXAM_PAPERS['vet-104-2-vet2'] = {
     "tylosin",
     "tilmicosin"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Polymyxin B 是多肽類抗生素，全身性給藥有明顯的腎毒性與神經毒性，因此傳統上少作注射使用；它口服幾乎不被腸道吸收，可留在腸腔內對付革蘭氏陰性菌，故可經口投予或局部使用。「不能注射」是強調其毒性，並非絕對禁忌，特定情況下仍有低劑量靜脈給藥的用法。\n❌ (A) Metronidazole 用於厭氧菌與原蟲，口服吸收良好也有注射劑型，主要需注意的是神經毒性，不是腎毒性。\n❌ (C) Tylosin 為巨環類抗生素，可以注射也可以口服，並不以強烈腎毒性著稱。\n❌ (D) Tilmicosin 注射的主要顧慮是心臟毒性，不是腎毒性；它在牛是以皮下注射使用。\n📚 出處：《Veterinary Pharmacology and Therapeutics》抗菌藥物篇（多肽類抗生素 polymyxins）"
   },
   {
    "n": 55,
@@ -935,7 +936,8 @@ window.APP_EXAM_PAPERS['vet-104-2-vet2'] = {
     "蛔蟲",
     "絲狀蟲"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Benzimidazole 類（如 fenbendazole）與線蟲的 β-微管蛋白結合，阻斷微管形成，使蟲體無法正常攝取葡萄糖而耗竭死亡，在犬貓主要用於驅除胃腸道線蟲。犬心絲蟲的成蟲寄生於肺動脈與右心，不是這類藥物的適應症；臨床上預防用巨環內酯類（如 ivermectin），殺成蟲用 melarsomine，故四個選項中以絲狀蟲為無效者。\n❌ (A) 鞭蟲屬腸道線蟲，fenbendazole 連續投予數日是常用的治療方式，因此有效。\n❌ (B) 鈎蟲屬小腸線蟲，在 benzimidazole 類的有效範圍內。\n❌ (C) 蛔蟲屬小腸線蟲，也在 benzimidazole 類的有效範圍內。\n📚 出處：《Veterinary Pharmacology and Therapeutics》抗線蟲藥章（benzimidazoles）"
   },
   {
    "n": 67,
@@ -1032,7 +1034,8 @@ window.APP_EXAM_PAPERS['vet-104-2-vet2'] = {
     "fenbendazole",
     "phenylbutazone"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 包蟲囊是棘球絛蟲（Echinococcus）的幼蟲期。四個選項中只有 fenbendazole 是驅蟲藥，屬 benzimidazole 類，而此類藥物正是包蟲病藥物治療所用的類別，故最適當。實務上防治重點仍是犬隻驅蟲，並避免犬吃到帶囊的內臟，並非例行對全群牛隻投藥。\n❌ (A) Dopamine 是兒茶酚胺類藥物，用於支持循環與血壓，沒有驅蟲作用。\n❌ (B) Cimetidine 是 H2 受體拮抗劑，用來減少胃酸分泌，不能殺滅包蟲。\n❌ (D) Phenylbutazone 是非類固醇消炎藥，只能消炎止痛，對寄生蟲無效。\n📚 出處：《Veterinary Pharmacology and Therapeutics》抗寄生蟲藥篇（benzimidazoles）"
   },
   {
    "n": 74,
@@ -1101,7 +1104,8 @@ window.APP_EXAM_PAPERS['vet-104-2-vet2'] = {
     "鎮靜",
     "沉睡"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 有機汞（如甲基汞）脂溶性高，容易通過血腦屏障，主要傷害中樞神經系統，典型表現為神經興奮、運動失調、震顫與抽搐，故選興奮。\n❌ (A) 抑鬱可在病程進展或末期出現，但不是用來辨識有機汞中毒的代表症狀，不如 (B) 典型。\n❌ (C) 鎮靜是中樞抑制的表現，與有機汞引起的神經刺激症狀方向相反。\n❌ (D) 沉睡同屬中樞抑制；末期可能意識低下，但並非典型表現。\n📚 出處：《Merck Veterinary Manual》Toxicology 篇〈Mercury Poisoning in Animals〉"
   },
   {
    "n": 79,

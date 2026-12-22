@@ -724,7 +724,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet5'] = {
     "立克次體",
     "原蟲"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Q熱的病原是 Coxiella burnetii，為絕對細胞內寄生的革蘭氏陰性小型細菌，具細胞壁與核糖體，必須在宿主細胞內增殖，傳統分類與獸醫微生物教科書長期將其與立克次體歸為同一類（節肢動物相關、需活細胞培養、對四環黴素敏感）。分子親緣分析後雖已改隸柯克斯菌科，但本題四個選項中唯一相符的仍是立克次體。\n❌ (A) 病毒無細胞壁與核糖體、不能以抗生素治療；Coxiella 具完整的細菌構造，且可用四環黴素類藥物治療，不屬病毒。\n❌ (B) 披衣菌雖同為絕對細胞內寄生菌，但具原體（EB）與網狀體（RB）交替的獨特二形性生活史，Coxiella 的增殖週期與構造並不符合披衣菌的定義。\n❌ (D) 原蟲屬真核生物，具細胞核與胞器；Coxiella 為原核生物，無真正細胞核，兩者層級完全不同。\n📚 出處：《Veterinary Microbiology》立克次體目與柯克斯菌（Rickettsiales / Coxiella）章"
   },
   {
    "n": 52,
@@ -949,7 +950,12 @@ window.APP_EXAM_PAPERS['vet-108-1-vet5'] = {
     "Gyrodactylus sp.及Benedenia sp.",
     "Benedenia sp.及Dactylogyrus sp."
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)，但這題有不只一個正確選項。Dactylogyrus（指環蟲）、Gyrodactylus（三代蟲）與 Benedenia（本尼登蟲，寄生海水魚體表與眼部）三者都屬於單殖類吸蟲（Monogenea），而 Anguillicola 是寄生鰻魚鰾的線蟲，不是吸蟲。因此排除含 Anguillicola 的 (A) 之後，(B)、(C)、(D) 三組皆由兩種單殖類組成，依題意都應算對。考生作答時若遇同型題目，仍照公布答案選 (B)；觀念上請記住判斷關鍵在於「是否屬單殖類」，三種蟲名都要認得，並記得 Anguillicola 屬線蟲。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "《Fish Diseases and Disorders, Volume 1: Protozoan and Metazoan Infections》單殖類（Monogenea）章"
   },
   {
    "n": 68,
@@ -1004,7 +1010,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet5'] = {
     "若鏡檢下看到的蟲體具有馬蹄形大核，則可以福馬林浸泡，隔一天再重覆，共約使用3～4次",
     "若由Trichodina感染，則處理方法同淡水卵圓鞭毛蟲，都需重覆浸泡藥劑"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 鏡檢下蟲體具馬蹄形（C 字形）大核，是淡水白點蟲 Ichthyophthirius multifiliis 滋養體的典型特徵。此蟲寄生期藏在表皮下，藥物只能殺死脫離魚體後的自由泳動期（theront），因此需配合生活史以福馬林浸泡，隔一天再重複，連續數次（約 3～4 次）才能把陸續脫落、再感染的蟲體清除。\n❌ (A) Ichthyobodo（口絲蟲）寄生造成的是體表灰白色黏液增生與霧狀外觀，不會形成肉眼可見的白點，與題幹所述白點病變不符。\n❌ (B) Amyloodinium ocellatum（海水卵圓鞭毛蟲）也有離體的包囊與自由游動期，藥物對包囊無效，必須依生活史重複投藥，不可能「只投一次」就有效。\n❌ (D) Trichodina（車輪蟲）為體表纖毛蟲，造成黏液增生與體表粗糙，並非白點病變；其處理方式與卵圓鞭毛蟲的療程設計也不相同。\n📚 出處：《Fish Diseases and Disorders, Volume 1: Protozoan and Metazoan Infections》纖毛蟲感染（Ichthyophthirius）章"
   },
   {
    "n": 72,

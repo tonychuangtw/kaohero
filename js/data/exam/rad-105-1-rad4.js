@@ -293,7 +293,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "鐮刀形紅血球貧血（sickle cell anemia）",
     "輸尿管炎（ureteritis）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 輸尿管炎是泌尿道局部的發炎，不會因為注射含碘對比劑而出現特別的全身性風險，不在傳統 IVU 禁忌症之列；IVU 本來就是用來觀察腎盂、輸尿管與膀胱的檢查。\n❌ (A) 多發性骨髓瘤在傳統教科書列為禁忌，因為異常蛋白可能在腎小管沉積，脫水時更容易造成腎衰竭。現行觀念較寬，腎功能正常且水分充足時不當作絕對禁忌，但仍是需要評估的風險因子，不如 (D) 明確無關。\n❌ (B) 心臟衰竭病人注射高滲透壓對比劑後，血管內容積增加，可能加重心臟負擔，傳統上列為禁忌。\n❌ (C) 鐮刀形紅血球貧血病人注射對比劑後，可能促使紅血球鐮刀化而阻塞血管，傳統上列為禁忌。\n📚 出處：《Bontrager's Textbook of Radiographic Positioning and Related Anatomy》Urinary System and Venipuncture 章"
   },
   {
    "n": 21,
@@ -348,7 +349,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "身體採LPO或RPO皆可，女性病人傾斜角度視其骨盆大小而定",
     "為拍攝青蛙肢的攝影方法，病人雙腿向外擴展"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Taylor method 是骨盆出口（outlet）的軸向攝影：病人仰臥，中心線向頭側傾斜，女性約 30～45 度，男性角度較小，用來減少恥骨與坐骨的縮短變形。選項的入射點寫得不精確，教科書的位置是恥骨聯合「上緣」往下（遠端）約 3～5 公分；但角度、方向與適用對象都對，仍是四項中最正確的。\n❌ (A) 病人仰臥是對的，但 Taylor method 是出口（outlet）攝影；入口（inlet）攝影的中心線是向足側傾斜。\n❌ (C) Taylor method 採仰臥正位，骨盆不旋轉，不使用 LPO 或 RPO；男女有別的是中心線角度，不是身體傾斜角度。\n❌ (D) 雙腿外展的青蛙肢攝影是 modified Cleaves method，用來觀察股骨頭與股骨頸。\n📚 出處：《Bontrager's Textbook of Radiographic Positioning and Related Anatomy》Proximal Femur and Pelvic Girdle 章"
   },
   {
    "n": 25,
@@ -603,7 +605,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "chemical（spectral）presaturation",
     "spatial presaturation"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) STIR 先給 180 度反轉脈衝，再選擇短的 TI（約為脂肪 T1 的 0.69 倍），讓脂肪的縱向磁化恰好回到零點時才激發，脂肪因此沒有訊號。它依據的是 T1 而不是共振頻率，受主磁場不均勻的影響小，能穩定且均勻地把脂肪訊號壓到最低。\n❌ (A) FLAIR 同樣是反轉回復技術，但使用長 TI，抑制的是腦脊髓液等自由水的訊號，不是脂肪。\n❌ (C) 頻譜預飽和利用脂肪與水的化學位移差，先把脂肪飽和掉。磁場非常均勻時效果也很好，但磁場不均時頻率偏移，容易壓不乾淨，而且脂肪中與水頻率相近的成分也無法飽和，所以不如 STIR。\n❌ (D) 空間預飽和是把選定區域內所有組織一起飽和，用來減少血流或移動假影，不會專門抑制脂肪。\n📚 出處：Westbrook《MRI in Practice》脈衝序列（Pulse sequences）章"
   },
   {
    "n": 43,
@@ -826,7 +829,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "C mode",
     "M mode"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 診斷超音波的基本呈現模式是 A、B、M 三種，C mode 不在其中。文獻上確實有 C mode（C-scan），指顯示某一固定深度、與探頭表面平行的切面，但它不是常規的基本模式，所以與其他三項相比最符合題意。\n❌ (A) A mode（amplitude）以波的振幅高低表示回音強度，橫軸為深度，是基本模式之一，可用於眼科測距。\n❌ (B) B mode（brightness）以光點亮度表示回音強度，組成二維切面影像，是最常用的模式。\n❌ (D) M mode（motion）把同一條掃描線的回音隨時間展開，用來觀察心臟瓣膜等構造的運動，也是基本模式。\n📚 出處：Bushberg《The Essential Physics of Medical Imaging》Ultrasound 章"
   },
   {
    "n": 59,

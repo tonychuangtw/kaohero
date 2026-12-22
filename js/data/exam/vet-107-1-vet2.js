@@ -237,7 +237,8 @@ window.APP_EXAM_PAPERS['vet-107-1-vet2'] = {
     "atropine",
     "tubocurarine"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) diazepam 是苯二氮平類，可增強 GABA-A 受體的作用、使氯離子內流增加而抑制神經過度放電，是四個選項中唯一以抗癲癇為用途、又有口服劑型的藥物。實務上要注意：犬長期口服易產生耐受性，貓口服有引發急性肝壞死的報告，因此現今長期控制多首選 phenobarbital 等藥，但那些藥不在選項中。\n❌ (A) ketamine 是 NMDA 受體拮抗劑，屬注射用解離性麻醉藥，不作為居家口服的癲癇控制藥。\n❌ (C) atropine 是蕈毒鹼受體拮抗劑，用於麻醉前給藥、心搏過慢或有機磷中毒，沒有抗癲癇作用。\n❌ (D) tubocurarine 是非去極化型神經肌肉阻斷劑，口服幾乎不吸收，注射會使呼吸肌麻痺；它只讓肌肉不動，並不能停止腦部放電。\n📚 出處：《Veterinary Pharmacology and Therapeutics》抗癲癇藥物章"
   },
   {
    "n": 17,
@@ -250,7 +251,8 @@ window.APP_EXAM_PAPERS['vet-107-1-vet2'] = {
     "低血鉀症",
     "低血氯症"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) furosemide 抑制亨利氏環上升支粗段的 Na⁺-K⁺-2Cl⁻ 共同運輸蛋白，使較多鈉與水流到遠端腎小管，加上利尿後醛固酮上升，鉀的分泌與排出大增。低血鉀可造成無力、心律不整，並加重毛地黃中毒，是臨床上過量時最受重視的電解質不良反應。\n❌ (A) 方向相反。環利尿劑會增加尿鈣排出，傾向降低血鈣，因此反而可用來輔助處理高血鈣；會減少尿鈣排出的是 thiazide 類。\n❌ (B) 方向相反。氫離子排出增加與體液濃縮，造成的是代謝性鹼中毒。\n❌ (D) 氯離子確實也會隨尿流失而出現低血氯，單看有無發生可以成立；但題目問「主要」的常見不良反應，臨床監測與補充的重點是鉀，低血氯多與低血鉀性鹼中毒伴隨出現，故仍以 C 最適當。\n📚 出處：《Veterinary Pharmacology and Therapeutics》利尿劑相關章節"
   },
   {
    "n": 18,
@@ -319,7 +321,8 @@ window.APP_EXAM_PAPERS['vet-107-1-vet2'] = {
     "dobutamine",
     "amrinone"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) enalapril 是 ACE 抑制劑，減少 angiotensin II 生成，使靜脈與小動脈擴張，並降低醛固酮造成的水鈉滯留。靜脈擴張使前負荷下降，肺水腫與鬱血症狀隨之改善；它不靠增強心肌收縮，療效正是來自血管擴張。\n❌ (A) digitoxin 為強心配醣體，抑制 Na⁺/K⁺-ATPase 使心肌細胞內鈣增加，主要靠增強收縮力與減慢心率改善症狀。\n❌ (C) dobutamine 主要刺激 β1 受體，以增強心肌收縮力、提高心輸出量為主，不是靜脈擴張劑。\n❌ (D) amrinone 抑制磷酸二酯酶 III，同時有強心與血管擴張作用，所以說它「也會」擴張血管是成立的；但它歸類為強心擴血管藥，並非單靠擴張靜脈改善心衰竭，因此不如 enalapril 貼合題意。\n📚 出處：《Veterinary Pharmacology and Therapeutics》心血管藥物相關章節（鬱血性心衰竭用藥）"
   },
   {
    "n": 23,
@@ -388,7 +391,8 @@ window.APP_EXAM_PAPERS['vet-107-1-vet2'] = {
     "ondansetron",
     "phenothiazine"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) ondansetron 是選擇性 5-HT₃ 受體拮抗劑。化療藥傷害腸黏膜，使腸嗜鉻細胞釋出血清素，刺激迷走神經傳入纖維與化學受體觸發區而引發嘔吐；ondansetron 直接阻斷這條路徑，是抗血清素類止吐藥的代表，常用於化療引起的嘔吐。\n❌ (A) acepromazine 屬 phenothiazine 類鎮靜藥，止吐作用主要來自阻斷多巴胺 D2 受體，不以抗血清素止吐藥著稱。\n❌ (B) metoclopramide 主要是 D2 拮抗劑並促進胃腸蠕動。它在較高劑量時也能阻斷 5-HT₃，可用於化療嘔吐，但抗血清素並非其主要分類，故不如 ondansetron 適當。\n❌ (D) phenothiazine 是一類藥物的總稱，止吐以抗多巴胺為主，兼有抗組織胺與抗膽鹼作用，不是針對 5-HT₃ 的藥。\n📚 出處：《Veterinary Pharmacology and Therapeutics》胃腸道用藥相關章節（止吐藥）"
   },
   {
    "n": 28,
@@ -1017,7 +1021,8 @@ window.APP_EXAM_PAPERS['vet-107-1-vet2'] = {
     "levamisole",
     "mebendazole"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) selamectin 屬 avermectin 類巨環內酯。這類藥早期的藥理說法是促進寄生蟲神經末梢釋放 GABA、增強抑制性傳導，使蟲體鬆弛性麻痺，題目採用的就是這個說法。目前較公認的主要標的是麩胺酸門控氯離子通道，藥物使氯離子內流、細胞過極化而麻痺；兩種說法都指向巨環內酯類，四個選項中只有 B 屬於此類。\n❌ (A) pyrantel 是菸鹼型乙醯膽鹼受體致效劑，使蟲體肌肉持續去極化，造成痙攣性麻痺，與 GABA 無關。\n❌ (C) levamisole 同樣活化線蟲的菸鹼型受體，引起持續收縮的痙攣性麻痺。\n❌ (D) mebendazole 屬 benzimidazole 類，與蟲體 β-tubulin 結合，抑制微小管聚合，使葡萄糖攝取受阻、能量耗竭而死，並非直接造成肌肉麻痺。\n📚 出處：《Veterinary Pharmacology and Therapeutics》抗寄生蟲藥相關章節（巨環內酯類）"
   },
   {
    "n": 73,

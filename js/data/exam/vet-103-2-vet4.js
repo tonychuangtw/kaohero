@@ -407,7 +407,8 @@ window.APP_EXAM_PAPERS['vet-103-2-vet4'] = {
     "ivermectin",
     "amitraz"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 疥癬蟲（Sarcoptes scabiei）寄生於表皮隧道內，ivermectin 為全身性殺蟎藥，經皮下注射或口服後能到達蟲體寄生處，是治療犬疥癬的傳統有效藥物。台灣土狗也不是典型對此藥敏感的牧羊犬系品種，但用藥前仍應排除心絲蟲微絲蟲血症等風險。\n❌ (A) griseofulvin 是抗皮癬菌的黴菌用藥，對蟎蟲無效。\n❌ (B) ketoconazole 是唑類抗黴菌藥，用於皮屑芽孢菌或皮癬菌感染，對蟎蟲無效。\n❌ (D) amitraz 藥浴也能殺疥癬蟲，在不適合使用 ivermectin 的犬隻可作為替代；但它必須全身均勻浸潤並重複施用，效果易受被毛與操作影響，且典型用途是毛囊蟲症，所以不如 C。\n📚 出處：《Muller and Kirk's Small Animal Dermatology》Parasitic Skin Diseases 章（Canine Scabies）"
   },
   {
    "n": 29,
@@ -476,7 +477,8 @@ window.APP_EXAM_PAPERS['vet-103-2-vet4'] = {
     "3.0",
     "2.0"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 白蛋白是維持血漿膠體滲透壓的主要蛋白質，低於約 2.0 g/dL 時膠體滲透壓明顯不足，容易出現水腫或體腔積液，是傳統教科書考慮補充血漿的界線。現今實務還會看臨床症狀與病因，並考慮合成膠體或白蛋白製劑，不是只憑單一數值決定。\n❌ (A) 6.5 g/dL 比較接近血清總蛋白的正常數值，不是白蛋白的輸血漿界線。\n❌ (B) 4.5 g/dL 並非低白蛋白血症，不需補充血漿。\n❌ (C) 3.0 g/dL 大致在正常或僅輕微偏低的範圍，通常不致因膠體滲透壓不足而需要輸血漿。\n📚 出處：《Fluid, Electrolyte, and Acid-Base Disorders in Small Animal Practice》輸血與膠體輸液治療相關章節"
   },
   {
    "n": 34,
@@ -505,7 +507,8 @@ window.APP_EXAM_PAPERS['vet-103-2-vet4'] = {
     "fibular head advancement"
    ],
    "a": 0,
-   "fig": "img/q/103090_307_44_35.webp"
+   "fig": "img/q/103090_307_44_35.webp",
+   "exp": "✅ (A) 圖為膝關節側面 X 光，近端脛骨內側有上寬下窄的專用骨板與骨釘，含脛骨平台的近端骨塊與骨幹之間在後緣可見階梯狀錯位，符合平台骨塊截開、旋轉後再固定的 TPLO。此手術藉由降低脛骨平台角度，減少前十字韌帶斷裂後脛骨向前的推力。\n❌ (B) tibial wedge osteotomy 是在近端脛骨切除一塊楔形骨後閉合，截骨處較低、呈直線對合；圖中骨板頭部固定在緊鄰關節面的平台骨塊，且後緣呈旋轉後的階梯狀，較符合 TPLO。\n❌ (C) TTA 是將脛骨粗隆縱向切開並往前推，會看到粗隆前移的間隙、撐開用的骨籠，以及沿粗隆固定的骨板，圖中沒有這些特徵。\n❌ (D) fibular head advancement 是把腓骨頭向前移位，用骨釘或鋼絲固定，以繃緊外側副韌帶，不會在脛骨內側裝這種骨板。\n📚 出處：《Small Animal Surgery》（Fossum）Management of Joint Disease 章（前十字韌帶斷裂）"
   },
   {
    "n": 36,
@@ -813,7 +816,8 @@ window.APP_EXAM_PAPERS['vet-103-2-vet4'] = {
     "催產素",
     "生理鹽水"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 催產素會使子宮肌強力收縮。子宮仍脫出時投予，子宮會變硬變厚、難以推回；應在復位並確認子宮角完全翻正後才投予，以促進子宮收縮復舊、減少再度脫出。\n❌ (A) 抗生素用來預防或控制子宮污染後的感染，不會妨礙復位，復位前後皆可投予。\n❌ (B) 產後子宮脫出的牛常併發低血鈣，若有臥地不起等症狀，應及早補充鈣劑以免危及生命。病況穩定時，有人主張延到復位後再給，以免子宮張力增加；但這要看病況，不像催產素一律須等復位後。\n❌ (D) 生理鹽水可用來清洗脫出的子宮，也可輸液矯正休克與脫水，復位前就可使用。\n📚 出處：《Veterinary Obstetrics and Genetics》（Arthur's Veterinary Reproduction and Obstetrics 系列）產後子宮脫出章節"
   },
   {
    "n": 58,
@@ -912,7 +916,8 @@ window.APP_EXAM_PAPERS['vet-103-2-vet4'] = {
     "Lactulose",
     "Ranitidine"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 貓脂肪肝的治療核心是積極營養支持、矯正脫水與電解質、止吐及抗氧化保肝。Lactulose 是用來降低腸道氨吸收的滲透性瀉劑，多數病例沒有明顯肝性腦病變，並不例行使用，且可能引起腹瀉而加重脫水與電解質流失，所以四者中最不會被列入考慮。若確實併發有症狀的高血氨或肝性腦病變，則可以使用。\n❌ (A) S-adenosylmethionine 可補充肝細胞的穀胱甘肽來源，具抗氧化與保肝作用，是常用的輔助治療。\n❌ (B) Vitamin E 為抗氧化劑，可減少肝細胞膜的脂質過氧化，常作為輔助補充。\n❌ (D) Ranitidine 可抑制胃酸，並有促進胃排空的作用，病貓常有噁心、嘔吐或胃炎，可作為支持性用藥。\n📚 出處：《Textbook of Veterinary Internal Medicine》（Ettinger）貓肝臟疾病章節（Feline Hepatic Lipidosis）"
   },
   {
    "n": 65,
@@ -995,7 +1000,8 @@ window.APP_EXAM_PAPERS['vet-103-2-vet4'] = {
     "高血磷",
     "低血磷"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Calcitriol 是活性維生素 D，會促進腸道吸收鈣並增加骨鈣釋出；劑量過高時，最典型且最需監測的毒性就是高血鈣，可進一步造成軟組織鈣化並使腎功能惡化。\n❌ (B) Calcitriol 的作用是提高血鈣，過量不會造成低血鈣。\n❌ (C) Calcitriol 也會增加腸道對磷的吸收，過量時可能伴隨高血磷；但慢性腎病本身就常因排磷減少而有高血磷，不能作為中毒的代表指標，臨床上判斷過量主要看血鈣，所以不如 A。\n❌ (D) Calcitriol 增加磷的吸收，過量時血磷傾向上升，不會造成低血磷。\n📚 出處：《Textbook of Veterinary Internal Medicine》（Ettinger）Chronic Kidney Disease 章（calcitriol 治療）"
   },
   {
    "n": 71,
@@ -1022,7 +1028,12 @@ window.APP_EXAM_PAPERS['vet-103-2-vet4'] = {
     "Adenovirus-2",
     "Leptospirosis"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)，這是依命題當時的 AAHA 犬隻疫苗指引，當時鉤端螺旋體疫苗（Leptospirosis）列為非核心疫苗，視暴露風險施打。\nAAHA 已於 2024 年更新分類，把犬鉤端螺旋體疫苗改列為核心疫苗；犬瘟熱、小病毒、腺病毒第二型原本就是核心疫苗。因此依現行建議，四個選項都屬核心疫苗，沒有可選的答案。\n考生練這份考古題時選 (D)，但遇到新題要改用更新後的分類，不要再把鉤端螺旋體疫苗記成非核心。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "指引",
+   "src": "《2022 AAHA Canine Vaccination Guidelines》（2024 年更新版）核心與非核心疫苗分類表"
   },
   {
    "n": 73,

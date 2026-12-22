@@ -324,7 +324,12 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb025'] = {
     "5",
     "6"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D) 6，但實際計算只會與 5 個數字比對，應為 (C)。\n依序存入後：位置 2 放 28、3 放 41、4 放 30、5 放 17、6 放 54、8 放 47、11 放 24。\n搜尋 2 時依序探測位置 2、3、6、11、5，與 28、41、54、24、17 比對；第 6 次探測到位置 1，是空格，搜尋就此結束，沒有數字可比。\n公布答案的 6 應是把探測到空格也算一次。考生要分清「探測次數」6 次與「和數字比對的次數」5 次。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "探測位置 (2+i²) mod 13，i＝0～5 依序＝2、3、6、11、5、1，其中位置 1 為空格，故與數字比對次數＝5"
   },
   {
    "n": 23,
@@ -442,7 +447,12 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb025'] = {
     "class 的 constructor 的存取權限必須為 public",
     "若某 class A 的 data member 為 private，則所有不屬於 class A 的函式都不可以讀寫該 private data member"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)，但 (C) 同樣是錯誤敘述，本題有兩個答案。\n(D) 錯在 friend 函式雖不屬於 class A，仍可讀寫其 private 成員。\n(C) 錯在 C++ 並未規定建構子必須是 public，也可以宣告為 private 或 protected，例如單例模式（Singleton）就常把建構子設為 private，由類別自己的靜態函式建立物件。\n考生兩個觀念都要記；遇到原題，公布答案是 (D)。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "https://en.cppreference.com/w/cpp/language/access"
   },
   {
    "n": 31,

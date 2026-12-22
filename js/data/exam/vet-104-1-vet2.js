@@ -404,7 +404,8 @@ window.APP_EXAM_PAPERS['vet-104-1-vet2'] = {
     "肌肉鬆弛",
     "止咳"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Codeine 是鴉片類藥物，能直接抑制延腦咳嗽中樞，且止咳所需劑量低於止痛劑量，藥理學上列為中樞性鎮咳藥的代表，臨床主要用於止咳。\n❌ (A) 鴉片類可伴隨鎮靜作用，但對 codeine 而言屬附帶效應，不是主要用途；鎮靜會選用 acepromazine、α₂ 致效劑等藥物。\n❌ (B) Codeine 可用於輕至中度疼痛，也常與其他止痛藥併用，所以在止痛情境下說得通；但它對 μ 受體親和力弱，止痛效力遠不如 morphine，單選時仍以鎮咳為其代表用途。\n❌ (C) Codeine 不作用於神經肌肉接合處，也不是中樞性肌肉鬆弛劑，沒有此用途。\n📚 出處：《Veterinary Pharmacology and Therapeutics》呼吸系統用藥章節（中樞性鎮咳藥）"
   },
   {
    "n": 29,
@@ -950,7 +951,8 @@ window.APP_EXAM_PAPERS['vet-104-1-vet2'] = {
     "febantel",
     "metronidazole"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Metronidazole 是硝基咪唑類（nitroimidazole），在厭氧環境下硝基被還原，產物破壞 DNA，用於抗厭氧菌與抗原蟲（如梨形鞭毛蟲、滴蟲）。它的結構只有咪唑環，沒有與苯環稠合，與 benzimidazole 不同類。\n❌ (A) Albendazole 是典型的 benzimidazole 驅蟲藥，與蟲體 β-微管蛋白結合，抑制微管聚合。\n❌ (B) Oxfendazole 是 fenbendazole 的亞碸代謝物，本身也是 benzimidazole 驅蟲藥。\n❌ (C) Febantel 就本身結構而言是前驅藥（probenzimidazole），在體內代謝為 fenbendazole 與 oxfendazole 後發揮作用；作用機轉相同，藥理分類通常併入 benzimidazole 類，而 metronidazole 則完全無關，故不選 C。\n📚 出處：《Veterinary Pharmacology and Therapeutics》抗線蟲藥章節（benzimidazoles 與 probenzimidazoles）"
   },
   {
    "n": 68,

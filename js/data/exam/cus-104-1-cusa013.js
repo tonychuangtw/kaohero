@@ -167,7 +167,8 @@ window.APP_EXAM_PAPERS['cus-104-1-cusa013'] = {
     "amicably"
    ],
    "psg": "To counter the lost fertility that comes with harvesting crops and land-tilling, farmers have relied on regular applications of human-made fertilizers to maintain field productivity. Excessive application of fertilizers can, （11） , further reduce natural soil fertility by introducing salts that kill microorganisms. Fertilizers can also provide an excess of nitrogen that stimulates populations of （12） bacteria to the point that too little organic matter is available to feed soil bacteria, which then starve. Nitrogen leaching into lakes can lead to unnatural algal blooms that can consume all of the oxygen, （13） fish and plant life. When nitrogen contaminates domestic water wells, as has happened in communities close to dairies and feedlots with inadequately controlled animal （14） , the “blue baby syndrome” can result. Nitrates interfere with the oxygen-carrying ability of red blood cells and the effect can be especially serious for infants. Most adults have an enzyme that converts the （15） red blood cells back to normal.",
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) ironically（諷刺的是）用在「結果與原本的用意相反」。前一句說農民施肥是為了維持農地生產力，這一句卻說過量施肥會進一步降低土壤的天然肥力，本意與結果剛好相反，填 ironically 最貼切。\n❌ (A) paradoxically（矛盾的是）強調一件事看似自相矛盾卻為真，放進句中文法可通，語意也很接近；但本文的重點是「為了增加肥力而施肥，反而害了肥力」這種事與願違，ironically 更能直接表達用意與結果的落差。\n❌ (C) fruitfully（有成效地）是正面意思，與後面肥力下降、微生物死亡的負面結果不合。\n❌ (D) amicably（友善地）用來形容人與人相處或協商的態度，與施肥影響土壤無關。\n📚 出處：《Oxford Advanced Learner's Dictionary》ironically、paradoxically 詞條"
   },
   {
    "n": 12,

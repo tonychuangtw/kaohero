@@ -971,7 +971,12 @@ window.APP_EXAM_PAPERS['rad-107-2-rad5'] = {
     "可以取代驗證片（Port film）影像",
     "用於進行虛擬模擬（virtual simulation）"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)，但 (C) 的敘述同樣錯誤，本題不只一個答案。\n(A) 錯在DRR由計畫CT重建，骨骼對比較好，軟組織辨識有限。(C) 錯在DRR是治療前算出來的「參考影像」，驗證片則是在治療機上實際照射所得，用來與DRR比對擺位與照野；沒有驗證影像，就無從得知病人當下的位置，所以DRR不能取代它。\n考生作答時：記住「DRR軟組織不清楚」是本題的出題重點，同時記住DRR只是比對基準，不能取代驗證片。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "IAEA《Radiation Oncology Physics: A Handbook for Teachers and Students》第7章 Clinical Treatment Planning in External Photon Beam Radiotherapy"
   },
   {
    "n": 69,

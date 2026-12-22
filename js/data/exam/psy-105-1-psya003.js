@@ -473,7 +473,12 @@ window.APP_EXAM_PAPERS['psy-105-1-psya003'] = {
     "受試樣本的年齡層太低",
     "不應該給受試者金錢作為酬勞"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)，但這與研究法教科書的定義不符。\n方便取樣的問題在於樣本不是隨機抽出，代表性不足，結果難以推論到其他人，屬於外在效度的限制。能不能確認因果關係，要看有沒有操弄自變項、隨機分派與控制混淆變項，屬於內在效度；用方便樣本做隨機分派的實驗，一樣可以推論因果。\n其餘三個選項也不是方便取樣的必然缺點，四個選項都沒有寫到「代表性不足、難以推論」這個核心批評。考生遇到本題只能記官方答案，觀念上請記：隨機抽樣管推論範圍，隨機分派管因果。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "Shadish、Cook 與 Campbell《Experimental and Quasi-Experimental Designs for Generalized Causal Inference》Statistical Conclusion Validity and Internal Validity 章、Construct Validity and External Validity 章"
   },
   {
    "n": 34,

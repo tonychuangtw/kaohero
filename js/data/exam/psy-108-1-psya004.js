@@ -124,7 +124,12 @@ window.APP_EXAM_PAPERS['psy-108-1-psya004'] = {
     "案主的自傷行為可能是為了解決人際的困難",
     "案主的自傷行為可能是為了產生正增強"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)，但 (D) 並不是錯誤敘述。\nDSM-5 對非自殺性自傷列出的預期目的有三項：緩解負向感受或認知狀態、解決人際困難、引發正向感受，正好對應 (B)、(C)、(A)。同一節的內文又說明，這類行為可由正增強或負增強維持；而 (A) 的「產生正向情緒」本身就是一種正增強，(A) 對而 (D) 錯說不通。\n考生請記住準則所列的三項目的；(D) 只是沒有列在準則條文裡，不代表觀念錯誤。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "《Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition》Conditions for Further Study：Nonsuicidal Self-Injury"
   },
   {
    "n": 9,
@@ -391,7 +396,8 @@ window.APP_EXAM_PAPERS['psy-108-1-psya004'] = {
     "尼古丁代謝較慢的人，表示尼古丁會在大腦中停留較長時間，也容易對尼古丁產生依賴反應",
     "亞洲人因缺乏乙醛去氫酶（alcohol dehydrogenases）導致對酒精的生理耐受性增加"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 此敘述錯誤，為本題答案。部分亞洲人的乙醛去氫酶活性不足，喝酒後乙醛堆積，會出現臉紅、心跳加快、噁心等不適，對酒精的耐受性是「降低」而不是增加。\n❌ (A) 敘述的方向正確。乙醛堆積帶來的不適讓人不想多喝，成為對抗酒癮的保護因子。要注意題目的英文標示有誤：乙醛去氫酶是 aldehyde dehydrogenase，alcohol dehydrogenase 是把乙醇轉成乙醛的乙醇去氫酶。\n❌ (B) 敘述正確。尼古丁會增加多巴胺的作用，對這種酬賞效應越敏感的人，越容易持續抽菸而成癮。\n❌ (C) 尼古丁代謝慢，在腦中停留較久，效應延長，有研究發現剛開始抽菸的青少年因此較易形成依賴，敘述在此條件下成立。但也有研究顯示成年慢代謝者抽菸量較少，結論並不一致；相較之下，D 把耐受性的方向完全說反，錯得最明確。\n📚 出處：《Abnormal Psychology》（Kring 等著）Substance Use Disorders 章，遺傳因素部分"
   },
   {
    "n": 28,
@@ -518,7 +524,8 @@ window.APP_EXAM_PAPERS['psy-108-1-psya004'] = {
     "Robert Hare",
     "Marsha Linehan"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Heinz Kohut 是自體心理學（self psychology）的創始人，1971 年的專書《The Analysis of the Self》副標題就是談自戀型人格障礙症的精神分析治療。他主張自戀病理來自早年父母同理不足、自體發展受阻，並提出鏡映與理想化移情，是最直接以此症為專書主題的學者。\n❌ (A) Otto Kernberg 也深入研究病態自戀，1975 年著有《Borderline Conditions and Pathological Narcissism》，若題目問「曾研究自戀者」他也成立；但他的理論以邊緣型人格組織為核心，自戀是其中一部分，不如 Kohut 整個學說以自戀為中心。\n❌ (C) Robert Hare 研究的是心理病態（psychopathy），發展出心理病態檢核表（PCL-R），與反社會行為較相關。\n❌ (D) Marsha Linehan 創立辯證行為治療（DBT），以邊緣型人格障礙症與自傷、自殺行為的治療聞名。\n📚 出處：Kohut《The Analysis of the Self》全書主題；《Abnormal Psychology》（Kring 等著）Personality Disorders 章"
   },
   {
    "n": 37,
