@@ -68,7 +68,8 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
     "minocycline 具有軟骨細胞保護作用（chondroprotective effects）",
     "oxytetracycline可用於治療新生小馬的膝外／內翻變形（angular limb deformities）"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 並沒有以 chlortetracycline 預防 ciprofloxacin 凝血異常的公認用途。四環黴素類本身會螯合鈣離子，並抑制製造維生素 K 的腸道菌，反而可能干擾凝血、加強抗凝血藥的作用，方向與敘述相反，所以錯誤。\n❌ (B) 敘述正確。doxycycline 具免疫調節與抗發炎作用，是治療貓漿細胞足底炎的常用藥物。\n❌ (C) 敘述正確。minocycline、doxycycline 可抑制基質金屬蛋白酶（膠原蛋白酶），減少軟骨基質分解，具有軟骨保護作用。\n❌ (D) 高劑量 oxytetracycline 用於新生小馬肢體變形，是此藥著名的非抗菌用途。嚴格來說，它主要用於肌腱攣縮型的屈曲變形（flexural deformities），題目寫成膝外／內翻的成角變形並不精確；但「用於新生小馬肢體變形」確有其事，仍不如 (A) 完全沒有依據。\n📚 出處：Veterinary Pharmacology and Therapeutics（Riviere & Papich），四環黴素類抗生素章"
   },
   {
    "n": 5,
@@ -95,7 +96,8 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
     "idoxuridine → amantadine → oseltamivir",
     "oseltamivir → amantadine → acyclovir"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) amantadine 阻斷流感病毒 M2 離子通道，抑制最早的脫殼（uncoating），一定排第一。famciclovir 轉為 penciclovir 後抑制病毒 DNA 聚合酶；idoxuridine 則嵌入已合成的病毒 DNA，使後續轉錄、轉譯出錯誤的蛋白。兩者作用都在核酸合成階段，先後差別不大，但這個順序沒有與生活史牴觸，是四項中唯一合理的。\n❌ (B) oseltamivir 抑制神經胺酸酶，阻止新病毒釋出（shedding），是最後一步，不能排在 idoxuridine 之前。\n❌ (C) amantadine 作用於脫殼，必須在影響核酸的 idoxuridine 之前，此項前兩者顛倒。\n❌ (D) oseltamivir 作用於最後的釋出，卻排在第一，順序完全錯誤。\n📚 出處：Veterinary Pharmacology and Therapeutics（Riviere & Papich），抗病毒藥物章"
   },
   {
    "n": 7,
@@ -871,7 +873,11 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
     "docusate",
     "castor oil"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A) lactulose，但這與藥理學教科書的瀉劑作用時間分類衝突。\n口服乳果糖要到大腸被細菌分解成有機酸才產生滲透作用，通常需 1～3 天；methylcellulose（膨脹性）與 docusate（軟便劑）也約需 1～3 天。\ncastor oil 在小腸被脂肪酶水解成蓖麻油酸，直接刺激腸道分泌與蠕動，口服後約數小時內就會排便，是四者中最快的，依教科書應選 (D)。\n作答本題時知道公布答案為 (A) 即可；觀念上請記「蓖麻油快、乳果糖慢」，遇到其他同類題目以此判斷。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "教科書"
   },
   {
    "n": 62,
@@ -1094,7 +1100,8 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
     "betamethasone",
     "flumethasone"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 四者中 prednisone 的作用時間最短，約 12～36 小時，在體內需先由肝臟轉為 prednisolone 才有活性。嚴格分類中，短效（少於 12 小時）的代表是 hydrocortisone、cortisone，prednisone 屬中效；但本題是「比較下列」四種藥，其餘三種都是長效，所以相對短效者只有它。\n❌ (A) dexamethasone 屬長效，抑制下視丘－腦下垂體－腎上腺軸的時間可達 36～48 小時以上。\n❌ (C) betamethasone 是 dexamethasone 的 16 位甲基異構物，效價與作用時間相近，也屬長效。\n❌ (D) flumethasone 是含氟的高效價糖皮質素，屬長效製劑。\n📚 出處：Veterinary Pharmacology and Therapeutics（Riviere & Papich），糖皮質素章"
   },
   {
    "n": 78,

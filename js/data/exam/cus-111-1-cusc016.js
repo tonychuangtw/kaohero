@@ -124,7 +124,11 @@ window.APP_EXAM_PAPERS['cus-111-1-cusc016'] = {
     "talked"
    ],
    "psg": "David sat down on the windowsill and stared into the darkness. Every word the children’s parents had （8） to one another was deeply engraved upon his mind. His hands, his legs, his whole body were shaking, and he was （9） to control himself. He had realized that he must go and go soon, but the fact that danger was so near at hand was something he （10） not realized.",
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C) said，但 (A) spoken 填入也正確。\n空格的受詞是前面的 every word。say a word 和 speak a word 都是標準搭配，所以 every word they had said to one another 與 every word they had spoken to one another 文法、語意都通。\n(B) told 後面要直接接人，不接 to；(D) talked 不以 word 當受詞，這兩個可以確定排除。\n考生作答可選 (C)，但不要誤記成 speak 不能接 word。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "題目矛盾"
   },
   {
    "n": 9,

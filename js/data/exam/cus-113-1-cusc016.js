@@ -637,7 +637,11 @@ window.APP_EXAM_PAPERS['cus-113-1-cusc016'] = {
     "Greenhouse effects."
    ],
    "psg": "Climate change has been going on for more than a century. The global climate gets warmer and warmer and the average annual temperature keeps rising. This makes sea water heat up and expand, thus taking up more space and causing a significant rise in the sea level.\nAnother cause of sea level rise has to do with icebergs. As icebergs melt due to rising temperatures, huge blocks of ice move into the sea at the poles. This phenomenon also significantly elevates the sea level. Currently, the sea level is eight inches higher than it was a century ago. Scientists predict that by the end of this century, the sea level is very likely to be three feet higher than it is today.\nSea level rise is threatening to submerge some countries. Among them, island countries are especially 【vulnerable】. For example, Tuvalu, an island in the South Pacific Ocean, will likely become the first country to disappear underwater over the coming decades. Other victims suffering the same fate include Kiribati, the Maldives, and the Marshall Islands, to name just a few.\nHuman activities are impacting the climate system. People have been burning coal and petroleum for a long period of time. Such fossil fuels release greenhouse gases to the atmosphere when they are burned. Greenhouse gases act like a sweater around the Earth for they are good at trapping heat and making temperatures rise.\nAs it stands, sea level rise does not pose threats to island countries alone. Scientists are already warning that some of the world’s major cities could be underwater by the end of the century. Needless to say, action to protect them should be taken as soon as possible.",
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)，理由應是文章完全沒有提到飢荒（famine）。但 (D) 溫室效應同樣符合題幹的 NOT。\n文章第四段說，燃燒煤與石油會釋放溫室氣體，氣體困住熱能才使氣溫上升。也就是說，溫室效應是氣候變遷的「原因」，不是氣候變遷「造成的問題」。而且現實中氣候變遷會影響糧食生產、加劇飢荒，所以 (B) 只能算「文中未提及」。\n考生怎麼辦：若把題目讀成「文中沒有提到哪一項」，選 (B)；若按題幹字面問因果關係，(D) 也成立。(A) 淹水與 (C) 氣溫上升則確定不能選。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "題目矛盾"
   },
   {
    "n": 45,

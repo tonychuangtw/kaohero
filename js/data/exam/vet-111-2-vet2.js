@@ -68,7 +68,8 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
     "kanamycin",
     "sulfadimethoxine"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Doxycycline 屬四環黴素類，分子上同時有可接受質子的二甲胺基（鹼性），以及可釋出質子的酚／烯醇結構（酸性），在生理 pH 附近可呈兩性離子，是藥理學上典型的兩性抗菌藥。\n❌ (A) Benzylpenicillin G 的側鏈沒有胺基，只有游離羧基會解離，屬弱酸性藥物，體內幾乎都以陰離子存在。\n❌ (C) Kanamycin 為胺基糖苷類，帶多個胺基，屬強極性的鹼性藥物，在生理 pH 帶正電，因此口服難吸收。\n❌ (D) Sulfadimethoxine 屬磺胺類。它的芳香胺在強酸環境下也能接受質子，嚴格的化學定義可稱兩性；但該胺基鹼性極弱，生理 pH 下只表現磺醯胺基的酸性，藥理學歸為弱酸，不如四環黴素典型。\n📚 出處：Riviere & Papich《Veterinary Pharmacology and Therapeutics》四環黴素類、磺胺類與胺基糖苷類抗菌藥章節"
   },
   {
    "n": 5,
@@ -81,7 +82,8 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
     "doxorubicin",
     "polymyxin E"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Polymyxin E 即 colistin（黏菌素），由類芽孢桿菌屬細菌（Paenibacillus polymyxa，舊稱 Bacillus polymyxa）產生，為多肽類抗生素，會破壞革蘭氏陰性菌的外膜與細胞膜，是細菌來源抗生素的代表。\n❌ (A) Amantadine 是人工合成的抗病毒藥，阻斷 A 型流感病毒的 M2 離子通道，並非微生物產物。\n❌ (B) Clindamycin 是把 lincomycin 做化學修飾得到的半合成衍生物，不是由細菌直接產生。\n❌ (C) Doxorubicin 取自鏈黴菌，而鏈黴菌在分類上也是細菌，若只看來源且把「抗腫瘤抗生素」算入，此項也說得通；但它的用途是嵌入 DNA、抑制拓樸異構酶 II 的抗癌化療，藥理學歸在抗腫瘤藥，不當作抗感染的抗生素使用，故不如 D 適當。\n📚 出處：Riviere & Papich《Veterinary Pharmacology and Therapeutics》多黏菌素類抗菌藥與抗腫瘤藥章節"
   },
   {
    "n": 6,
@@ -122,7 +124,8 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
     "Lincomycin-spectinomycin具協同抗 Pseudomonas aeruginosa 所引起的貓泌尿道感染",
     "Minocycline-streptomycin具協同抗 Brucella canis所引起的犬生殖道感染"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 此敘述錯誤。Lincomycin 主要對革蘭氏陽性菌、厭氧菌與黴漿菌有效，spectinomycin 對綠膿桿菌也缺乏可靠活性；綠膿桿菌外膜通透性低又有外排幫浦，對兩藥都具抗藥性，合用無法產生協同療效。此複方主要用於黴漿菌及部分呼吸道、腸道感染。\n❌ (A) 敘述可接受。Penicillin 抑制細胞壁合成，novobiocin 抑制 DNA 旋轉酶，兩者合用是牛乳房炎的乳房內複方，教科書列為對金黃色葡萄球菌的協同組合；部分體外試驗只測得相加效果，但合用有效的結論不變。\n❌ (B) 敘述正確。Erythromycin 與 rifampin 合用是小馬 Rhodococcus equi 肺炎的經典療法，兩者有協同作用，能進入吞噬細胞與膿瘍，也可減少 rifampin 單用時的抗藥性。\n❌ (D) 敘述正確。布氏桿菌為細胞內寄生菌，四環黴素類的 minocycline 可進入細胞，合併胺基糖苷類的 streptomycin 有協同效果，是犬布氏桿菌病的傳統組合。\n📚 出處：Riviere & Papich《Veterinary Pharmacology and Therapeutics》抗菌藥各論章節（林可醯胺類、巨環內酯類、四環黴素類）"
   },
   {
    "n": 9,
@@ -275,7 +278,8 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
     "cisplatin",
     "cyclophosphamide"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Cisplatin 在貓會造成與劑量相關的肺血管通透性增加，引起嚴重肺水腫、胸水與呼吸困難，可致死，因此獸醫藥理學把它列為貓的禁忌藥，口訣為「cisplatin splats cats」。文獻雖有少數腫瘤內局部注射的報告，但一般用藥原則仍是貓不應使用。\n❌ (A) Carboplatin 同為鉑類，但在貓不會引起這種致死性肺水腫，常用來取代 cisplatin；主要毒性是骨髓抑制。\n❌ (B) Carmustine 屬亞硝基脲類，長期累積使用可能引起肺纖維化，但這是遲發的累積毒性，並非貓特有的急性致死肺毒性，主要毒性仍是骨髓抑制。\n❌ (D) Cyclophosphamide 可用於貓的淋巴瘤等化療，主要毒性為骨髓抑制、腸胃道反應與無菌性出血性膀胱炎，不以致死性肺毒性為特徵。\n📚 出處：Riviere & Papich《Veterinary Pharmacology and Therapeutics》抗腫瘤藥章節；《Plumb's Veterinary Drug Handbook》cisplatin 專論"
   },
   {
    "n": 20,
@@ -456,7 +460,8 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
     "反芻獸的感受性較馬與豬都高",
     "須立刻肌肉注射sodium thiosulfate解毒"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 此敘述錯誤。氰化物抑制細胞色素氧化酶，發作極快，解毒須靜脈給藥：以 sodium nitrite 產生變性血紅素來結合氰離子，再以 sodium thiosulfate 提供硫，經 rhodanese 轉成硫氰酸鹽由尿排出。Sodium thiosulfate 用量大，肌肉注射吸收慢，不能作為急救途徑。\n❌ (A) 敘述正確。氰化氫分子小、脂溶性高，由胃腸道及呼吸道都能迅速吸收，數分鐘至數十分鐘內即可發病。\n❌ (B) 敘述大致正確。氰化物易揮發散失，胃內容物、肝、肌肉及可疑植物等檢體應迅速密封冷凍送檢；全血則常依實驗室規定冷藏，是例外情形，但不影響「低溫密封以防揮發」的原則，錯誤程度不如 D。\n❌ (C) 敘述正確。反芻獸瘤胃微生物的酵素能水解植物中的氰苷，且瘤胃 pH 較高利於釋出氰化氫，故比單胃的馬、豬敏感。\n📚 出處：《Merck Veterinary Manual》氰化物中毒（Cyanide Poisoning）章節"
   },
   {
    "n": 33,
@@ -751,7 +756,11 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
     "hypernatremia and hypocalcemia",
     "hypomagnesemia and hypercalcemia"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 本題官方公布答案是 (B) 高血鈣＋低血鉀，但 (D) 低血鎂＋高血鈣同樣成立。\n低血鉀會增加 digoxin 與鈉鉀幫浦的結合；低血鎂會削弱鈉鉀幫浦功能並提高心肌敏感性；高血鈣則加重細胞內鈣過多。藥理學教科書與 digoxin 仿單把三者都列為容易誘發毛地黃中毒的電解質異常，因此 (B)、(D) 兩組都正確，題目沒有給出可排除 (D) 的條件。\n考生請把「低鉀、低鎂、高鈣」三項一起記。作答時若只能選一個，低血鉀是臨床最常見、最常被強調的因子（尤其併用利尿劑的心衰竭犬），優先選含低血鉀的組合。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "教科書"
   },
   {
    "n": 54,
@@ -876,7 +885,11 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
     "sodium chloride",
     "syrup of ipecac"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 本題官方公布答案是 (C) sodium chloride，但這與現行獸醫毒理學的建議衝突。\n食鹽催吐效果不穩定，若沒有吐出，吸收後可造成高血鈉、腦部傷害甚至死亡，現已不建議用於犬。選項中，犬在家可用的催吐劑是 (B) 3% hydrogen peroxide，靠刺激胃黏膜引起嘔吐，且應先經獸醫評估並指示劑量；硫酸銅與吐根糖漿也因毒性或效果不可靠而不建議。\n考生請記正確觀念：犬的居家催吐選 3% 過氧化氫，不用食鹽；貓則不宜使用過氧化氫。遇到本題舊題時，知道公布答案是 (C) 即可，不要當成臨床作法。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "教科書"
   },
   {
    "n": 63,
@@ -987,7 +1000,8 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
     "ergotamine",
     "ergovaline"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Ergonovine（ergometrine）為麥角生物鹼，對子宮平滑肌有強而選擇性較高的作用，能引起持續性收縮，壓迫胎盤剝離處的血管而止血，是控制產後出血的典型用藥。因收縮具強直性，胎兒娩出前不可使用。\n❌ (A) Cabergoline 為多巴胺 D2 受體致效劑，抑制泌乳素分泌，用於假懷孕、退乳或終止妊娠，不是用來直接收縮子宮止血。\n❌ (C) Ergotamine 也有一些子宮收縮作用，早年曾有產後使用的記載；但它起效較慢，且以強烈的血管收縮為主，臨床主要用於人的急性偏頭痛，控制產後出血不如 ergonovine 適當。\n❌ (D) Ergovaline 是感染內生真菌的高狐草所含的毒素，引起血管收縮、狐草跛行與泌乳下降，屬中毒原因而非治療藥物。\n📚 出處：Riviere & Papich《Veterinary Pharmacology and Therapeutics》影響生殖的藥物章節；《Goodman & Gilman's The Pharmacological Basis of Therapeutics》血清素與麥角生物鹼章節"
   },
   {
    "n": 71,
@@ -1000,7 +1014,8 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
     "阻斷5-HT₁-組織胺受體",
     "阻斷5-HT₃-組織胺受體"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Ketanserin 主要是 5-HT₂A 受體拮抗劑，同時對 α₁-腎上腺素性受體有阻斷作用。單純阻斷 5-HT₂ 受體的降壓效果有限，其降低血壓主要歸因於阻斷血管平滑肌的 α₁ 受體，使血管擴張、周邊阻力下降。\n❌ (B) 多巴胺受體阻斷是抗精神病藥與 metoclopramide 等藥的主要機轉；ketanserin 對組織胺 H₁ 受體雖有一些親和力，但這與鎮靜較有關，都不是降壓的主因。\n❌ (C) Ketanserin 對 5-HT₁ 受體的親和力很低，它選擇的是 5-HT₂ 受體，因此無法以阻斷 5-HT₁ 解釋降壓。\n❌ (D) 5-HT₃ 受體是配體開啟的離子通道，其拮抗劑為 ondansetron 等止吐藥，ketanserin 不作用於此，且阻斷 5-HT₃ 也不會產生明顯降壓。\n📚 出處：《Goodman & Gilman's The Pharmacological Basis of Therapeutics》血清素受體致效劑與拮抗劑章節；Katzung《Basic & Clinical Pharmacology》組織胺、血清素與麥角生物鹼章節"
   },
   {
    "n": 72,

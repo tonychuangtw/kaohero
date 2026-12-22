@@ -697,7 +697,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
     "amrinone",
     "dopamine"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) dopamine 兼顧心與腎：低劑量作用於腎臟與腸繫膜血管的 D₁ 受體，使腎血管擴張、腎血流與尿量增加；中劑量作用於 β₁ 受體，增強心收縮力。傳統藥理學因此以它處理心衰竭合併寡尿。提醒：現今的急性腎損傷指引已不建議常規用低劑量 dopamine 保護腎臟，因為增加尿量不等於改善預後；本題考的是四種強心藥中何者兼具腎血管作用。\n❌ (A) pimobendan 為鈣增敏劑兼 PDE III 抑制劑，可強心與擴張血管，是犬心衰竭的常用藥；若只有心衰竭而無急性寡尿，它是合理選擇，但它沒有直接作用於腎血管多巴胺受體的效果，傳統劑型又以口服為主，急性期較不合適。\n❌ (B) digoxin 主要由腎臟排除，寡尿時會蓄積，治療窗又窄，容易引起心律不整等中毒，應避免使用。\n❌ (C) amrinone 為 PDE III 抑制劑，可短期靜脈強心，但沒有腎臟多巴胺受體作用，血管擴張還可能降低血壓而使腎灌流惡化。\n📚 出處：《Veterinary Pharmacology and Therapeutics》強心與血管作用藥物章、腎上腺素性藥物章"
   },
   {
    "n": 50,
@@ -724,7 +725,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
     "hydrochlorothiazide",
     "atenolol"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 甲狀腺素過多會使心肌 β₁ 受體增加、交感作用增強，造成心搏過速、心輸出量上升與收縮壓升高。atenolol 為選擇性 β₁ 阻斷劑，可降低心率、心收縮力與腎素分泌，正好針對此病因，故為題幹「歸因於甲狀腺功能亢進」時的最適當選擇。\n❌ (A) amlodipine 為鈣離子通道阻斷劑，是貓全身性高血壓（尤其腎病相關）的首選降壓藥。甲亢貓若血壓明顯升高、有眼或腦等標的器官傷害，或單用 atenolol 控制不足，也應使用或併用它；但它不能抑制甲亢的心搏過速與交感亢進，就題幹強調的病因而言不如 D 切題。\n❌ (B) prazosin 為 α₁ 阻斷劑，在貓主要用於放鬆尿道平滑肌，還可能引起反射性心搏過速，不適合甲亢貓。\n❌ (C) hydrochlorothiazide 為利尿劑，對貓高血壓的降壓效果有限，還可能造成脫水與低血鉀，不是常選用藥。\n📚 出處：《Veterinary Pharmacology and Therapeutics》抗高血壓與心血管藥物章；《Textbook of Veterinary Internal Medicine》貓甲狀腺功能亢進章"
   },
   {
    "n": 52,
@@ -779,7 +781,11 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
     "sodium bicarbonate",
     "sodium acetate"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)，但 (A) ammonium chloride 才是最明確不可使用的藥物，兩者至少應並列。\n衝突點：氯化銨是酸化劑，銨在肝臟轉成尿素時會釋出氫離子，直接加重代謝性酸中毒，藥理上屬酸中毒的禁忌。\n(B) sodium lactate 不宜使用，是因乳酸須經肝臟代謝才產生鹼，而病畜體內已堆積乳酸（含難代謝的 D 型），效果差且增加負擔；碳酸氫鈉與醋酸鈉則可用於矯正酸中毒。\n考生怎麼辦：理解命題重點是「乳酸血症不選乳酸鹽」，故官方選 B；但務必記得氯化銨同樣禁用，不可當成可用的治療。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "教科書"
   },
   {
    "n": 56,
@@ -1002,7 +1008,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
     "預防氣喘發作",
     "治療急性氣喘發作"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) montelukast 是口服的 CysLT₁ 受體拮抗劑，起效慢，只能阻斷白三烯素這一條路徑，不能迅速解除支氣管痙攣，因此不可用於急性氣喘發作的急救；急性發作應使用短效 β₂ 致效劑（如 albuterol），必要時加上全身性類固醇與氧氣。\n❌ (A) 白三烯素參與過敏性發炎，montelukast 曾被試用於犬異位性皮膚炎等過敏性皮膚病的輔助控制，屬標示外用途，且療效證據有限；但它仍屬「長期控制過敏」的使用方向，不像 D 是明確不適用。\n❌ (B) 阻斷 CysLT₁ 受體可抑制 LTC₄、LTD₄、LTE₄ 引起的支氣管收縮，減少痙攣，是其主要作用。\n❌ (C) 每日規則服用可減輕呼吸道發炎與水腫，預防氣喘發作，包括運動誘發的支氣管收縮，是其主要適應症。\n📚 出處：《Goodman & Gilman's The Pharmacological Basis of Therapeutics》肺部藥理（Pulmonary Pharmacology）章；《Veterinary Pharmacology and Therapeutics》呼吸系統藥物章"
   },
   {
    "n": 72,
@@ -1029,7 +1036,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
     "hyaluronic acid",
     "orgotein"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) dimethyl sulfoxide（DMSO）可清除氫氧自由基，並有抗發炎與消水腫作用，又能快速穿透皮膚，局部塗抹即可到達患處；其馬用外用製劑的適應症正是「減輕創傷引起的急性腫脹」，與題幹完全相符。\n❌ (B) polysulfated glycosaminoglycan 為軟骨保護劑，可抑制軟骨分解酵素，用於馬的非感染性退行性關節病，不是用來消除肌肉急性腫脹。\n❌ (C) hyaluronic acid 為關節滑液成分，可改善潤滑並減輕滑膜炎，用於關節疾病，對肌肉創傷腫脹並非適應。\n❌ (D) orgotein 為含銅鋅的超氧化物歧化酶，屬注射用抗發炎劑，曾用於馬的關節與脊椎等肌肉骨骼發炎；廣義的軟組織發炎可以考慮，但其適應症並非專指創傷後的急性腫脹，不如 DMSO 直接對應。\n📚 出處：《Veterinary Pharmacology and Therapeutics》抗發炎藥物章"
   },
   {
    "n": 74,

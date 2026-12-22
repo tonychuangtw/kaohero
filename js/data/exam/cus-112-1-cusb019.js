@@ -559,7 +559,11 @@ window.APP_EXAM_PAPERS['cus-112-1-cusb019'] = {
     "WMA",
     "Real Audio(rm)"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C) WMA，但 (D) Real Audio 同樣屬於破壞性壓縮。\nWMA 與 Real Audio 的常用編碼都會捨棄人耳較不敏感的聲音資料來縮小檔案，Real Audio 更是為低頻寬網路串流而設計；兩者後來也都另有無損版本，無法用這點區分。\nWAV、AU 則通常存放未壓縮的 PCM 資料。\n考生怎麼辦：記住 MP3、WMA、AAC、Real Audio 一般都是破壞性壓縮，本題作答記 (C) 即可。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "教科書"
   },
   {
    "n": 40,

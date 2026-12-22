@@ -96,7 +96,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "Sodium bicarbonate可增加phenobarbital的排泄",
     "Ammonium chloride可增加salicylic acid的排泄"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Phenobarbital 是弱酸。碳酸氫鈉使尿液鹼化，腎小管液中的 phenobarbital 解離成離子型的比例上升，脂溶性下降而不易被動再吸收（離子捕捉），排泄因此增加，這也是巴比妥類中毒時鹼化尿液的原理。\n❌ (A) Probenecid 競爭近曲小管的有機酸轉運系統，減少的是 penicillin G 的「主動分泌」，因而延長其血中濃度，並不是增加再吸收。\n❌ (B) Cilastatin 的主要作用是抑制腎小管刷狀緣的去氫胜肽酶（dehydropeptidase-I），防止 imipenem 被水解，藉此提高尿中原形藥濃度。雖有動物研究顯示它也能抑制有機陰離子轉運蛋白，但那不是教科書所列的併用機轉，故不如 (C) 明確。\n❌ (D) 氯化銨使尿液酸化，弱酸性的 salicylic acid 會以非離子型為主，容易被再吸收，排泄反而減少；要促進排泄應鹼化尿液。\n📚 出處：《Veterinary Pharmacology and Therapeutics》（Riviere & Papich）藥物動力學之腎臟排泄章節與 β-內醯胺類抗生素章"
   },
   {
    "n": 7,
@@ -123,7 +124,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "首渡效應（first-pass effect）",
     "腸肝再循環（enteroheptic recycling）"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 肝臟清除率＝肝血流量×萃取率。肝臟代謝能力很強、萃取率高（約 0.7～0.8 以上）時，口服藥物經門脈第一次通過肝臟就被大量移除，進入全身循環的比例 F≈1－E，例如 E＝0.8 時最多只剩約 20%，這就是明顯的首渡效應。題幹的 0.8 是比例值，應理解為肝萃取率；嚴格來說，內在清除率的單位是體積／時間。\n❌ (A) 酶誘導是藥物（如 phenobarbital）使肝臟微粒體酶合成增加，是改變清除能力的原因，不是清除能力高時出現的結果。\n❌ (B) 酶抑制會降低內在清除能力，方向與題幹所述的高清除能力相反。\n❌ (D) 腸肝再循環取決於藥物是否由膽汁排入腸道，再經水解與重吸收，與肝臟代謝清除能力高低無直接關係。\n📚 出處：《Veterinary Pharmacology and Therapeutics》（Riviere & Papich）藥物動力學章節（肝臟清除率、萃取率與首渡效應）"
   },
   {
    "n": 9,
@@ -402,7 +404,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "progesterone",
     "testosterone"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Spironolactone 是礦物皮質素受體的競爭性拮抗劑，在遠曲小管末段與集尿管阻斷 aldosterone 的作用，減少鈉通道與鈉鉀幫浦的表現，使鈉、水排出增加而鉀被保留，因此歸類為保鉀利尿劑。\n❌ (A) 本藥並非雌激素受體拮抗劑。人類使用後出現的男性女乳症，是雄性素作用受阻、雌雄激素比例改變所致，不是抑制 estrogen。\n❌ (C) Spironolactone 對黃體素受體只有微弱的附帶作用，臨床上不用來抑制 progesterone 的生理作用。\n❌ (D) 較高劑量或長期使用時，它確實也會阻斷雄性素受體而有抗雄性素作用，但那是選擇性不足造成的次要作用或副作用；藥理分類與主要用途都建立在拮抗礦物皮質素上，所以 (B) 最適當。\n📚 出處：《Goodman & Gilman's The Pharmacological Basis of Therapeutics》利尿劑章（礦物皮質素受體拮抗劑）"
   },
   {
    "n": 29,
@@ -471,7 +474,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "抑制胃酸分泌",
     "預防癲癇發作"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 胃壁細胞上的 H₂ 受體受組織胺刺激後，經 cAMP 路徑活化氫鉀幫浦而分泌胃酸。Cimetidine、ranitidine、famotidine 等 H₂ 受體拮抗劑阻斷此路徑，用來抑制胃酸分泌，處置胃及十二指腸潰瘍與食道炎。\n❌ (A) H₂ 受體拮抗劑不是降血壓藥。血管上的 H₂ 受體參與舒張，阻斷它並不會產生治療性的降壓效果。\n❌ (B) 過敏反應的搔癢、蕁麻疹與血管通透性增加主要由 H₁ 受體媒介，應使用 H₁ 拮抗劑。H₂ 拮抗劑僅在部分急性過敏處置中作為 H₁ 拮抗劑的輔助，並非其主要用途，故不如 (C)。\n❌ (D) 預防癲癇使用 phenobarbital、溴化鉀等抗癲癇藥，H₂ 受體拮抗劑沒有抗癲癇作用。\n📚 出處：《Veterinary Pharmacology and Therapeutics》（Riviere & Papich）胃腸道用藥章（H₂ 受體拮抗劑）"
   },
   {
    "n": 34,
@@ -498,7 +502,11 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "aspirin",
     "theophylline"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)，但 zafirlukast（題目拼作 zafurlikast）是白三烯受體 CysLT₁ 的拮抗劑，只阻斷白三烯的作用，並不抑制 lipoxygenase，也不會減少白三烯的產生。\n真正抑制 5-lipoxygenase 而降低白三烯合成的是 zileuton，選項中沒有這個藥。其餘選項也不符：cromoglycate 穩定肥大細胞、aspirin 抑制環氧合酶、theophylline 抑制磷酸二酯酶並拮抗腺苷受體。\n考生作答時，(B) 是唯一與白三烯路徑直接相關的藥，可知出題者想考這一類；但請記正確的機轉：zileuton 抑制合成，zafirlukast 與 montelukast 阻斷受體。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "教科書"
   },
   {
    "n": 36,
@@ -511,7 +519,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "會打開氯離子通道，使細胞過極化",
     "胃腸道吸收良好"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 此敘述錯誤，為本題答案。Cromolyn sodium 極性高、脂溶性低，口服後僅約 1% 被吸收，因此治療呼吸道過敏須以吸入方式給藥，治療眼、鼻過敏則局部使用。\n❌ (A) 敘述正確。Cromolyn 是肥大細胞穩定劑，可抑制抗原誘發的去顆粒，減少 histamine 等介質釋放，所以用於預防而非急性發作的緩解。\n❌ (B) 敘述正確。它作用在介質釋放之前，本身不是抗組織胺藥，不會阻斷 H₁ 或 H₂ 受體。\n❌ (C) 本藥的機轉確實與肥大細胞的氯離子通道有關，此選項即取自這類說法。不過細胞機轉尚未完全確立，也有電生理研究觀察到的是阻斷氯離子通道，「打開」的說法有爭議；相較之下，(D) 的吸收不良是確定的藥動學事實，錯得最明確。\n📚 出處：《Katzung's Basic & Clinical Pharmacology》氣喘用藥章（cromolyn 與 nedocromil）"
   },
   {
    "n": 37,
@@ -524,7 +533,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "potassium iodide",
     "guaifenesin"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 碘化鉀是典型的刺激性祛痰劑。碘離子吸收後會分布並由支氣管腺體排出，可刺激腺體分泌，使痰液增加、變稀而容易咳出，最符合題幹「刺激呼吸道增加支氣管分泌」的描述。\n❌ (A) Acetylcysteine 是黏液溶解劑，以其硫氫基打斷黏蛋白的雙硫鍵來降低痰液黏稠度，主要作用不是刺激分泌。\n❌ (B) 氯化銨在傳統分類上也屬鹽類祛痰劑，但它是刺激胃黏膜，再經迷走神經反射間接增加支氣管分泌；若題目問的是經胃反射作用的祛痰劑便可成立，對「刺激呼吸道」的描述則不如 (C) 貼切。\n❌ (D) Guaifenesin 也有祛痰用途，同樣被認為主要經胃部迷走神經反射間接作用，在獸醫上更常作為中樞性肌肉鬆弛劑用於大動物麻醉，故不如 (C) 適當。\n📚 出處：《Veterinary Pharmacology and Therapeutics》（Riviere & Papich）呼吸系統用藥章（祛痰劑與黏液溶解劑）"
   },
   {
    "n": 38,
@@ -593,7 +603,11 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "肌肉",
     "皮下"
    ],
-   "a": 0
+   "a": 0,
+   "note": "⚠ 官方公布答案是 (A)，但 hydrocortisone 口服吸收良好，本來就有口服錠劑，是腎上腺皮質功能不足時補充糖皮質素的常規給藥方式，「應避免口服」與藥理學教科書的記載衝突。\n給藥途徑取決於製劑：口服用錠劑；急症用水溶性的 sodium succinate 酯，可靜脈或肌肉注射；懸浮劑型則不可靜脈注射。題目沒有說明劑型，無法推出應避免口服的結論。\n考生遇到這題可記下公布答案為 (A)，但不要把「hydrocortisone 不能口服」當成正確觀念，應改記不同劑型各有適用的途徑。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "教科書"
   },
   {
    "n": 43,
@@ -746,7 +760,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "鳥",
     "牛"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 鳥類（尤其小型鳥）對 procaine 很敏感，注射 procaine penicillin G 後，游離出的 procaine 可引起不安、運動失調、抽搐甚至死亡，因此應避免使用。題目所說的「過敏」宜理解為對 procaine 的毒性敏感，並非免疫性的 penicillin 過敏。\n❌ (A) 犬可使用 procaine penicillin G，一般劑量下 procaine 釋放緩慢，不列為禁用動物；個別犬隻若對 penicillin 過敏才需避免。\n❌ (B) 豬是 procaine penicillin G 常用的動物。雖有注射後發燒、嘔吐等 procaine 相關反應的報告，但屬於須留意的不良反應，並未因此普遍禁用，故不如 (C)。\n❌ (D) 牛是本製劑的主要使用動物，常用於肌肉注射治療細菌感染，重點在遵守停藥期，而非對 procaine 敏感。\n📚 出處：《Plumb's Veterinary Drug Handbook》Penicillin G 專論（禁忌與注意事項）"
   },
   {
    "n": 54,
@@ -787,7 +802,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "高基氏體",
     "核糖體"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Chloramphenicol 除了抑制細菌 70S 核糖體，也會抑制哺乳動物粒線體內的蛋白質合成，因為粒線體核糖體與細菌相似。骨髓造血細胞的粒線體受損後，呼吸鏈酵素合成不足，血球生成受抑，因此四個胞器中以粒線體與其骨髓毒性最相關。要留意：粒線體受抑能直接解釋的是劑量相關、可逆的骨髓抑制；罕見的不可逆再生不良性貧血屬特異體質反應，機轉尚未完全確定。\n❌ (B) 內質網是肝臟微粒體酶所在，與 chloramphenicol 的代謝及抑制其他藥物代謝有關，不是骨髓傷害的主要標的。\n❌ (C) 高基氏體負責蛋白質修飾與分送，並非 chloramphenicol 的已知作用標的。\n❌ (D) 抑制細菌核糖體 50S 次單元是其抗菌機轉；哺乳動物細胞質的 80S 核糖體對它不敏感，受影響的是粒線體內的核糖體，故以胞器而言應選粒線體。\n📚 出處：《Veterinary Pharmacology and Therapeutics》（Riviere & Papich）chloramphenicol 與其衍生物章節（不良反應）"
   },
   {
    "n": 57,
@@ -842,7 +858,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "Pasteurella spp",
     "Rickettsia rickettsii"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Rickettsia rickettsii 是落磯山斑疹熱的病原，為絕對細胞內寄生菌，erythromycin 對它的療效不可靠。治療首選為 tetracycline 類，尤其是 doxycycline，因此四者中以此感染的效果最差。\n❌ (A) Campylobacter jejuni 對巨環類通常敏感，erythromycin 是彎曲桿菌腸炎的傳統首選藥之一。\n❌ (B) Rhodococcus equi 引起駒的化膿性肉芽腫肺炎，erythromycin 能進入吞噬細胞，傳統上與 rifampin 併用，是經典的治療組合。\n❌ (C) Pasteurella 雖為革蘭氏陰性菌，仍列在巨環類可作用的菌種中。它對 erythromycin 的敏感性因菌株而異，遇抗藥菌株也可能治療失敗，但仍有部分菌株可用，不像 (D) 那樣整體上不建議使用。\n📚 出處：《Veterinary Pharmacology and Therapeutics》（Riviere & Papich）巨環類抗生素章節與四環素類章節（立克次體感染）"
   },
   {
    "n": 61,

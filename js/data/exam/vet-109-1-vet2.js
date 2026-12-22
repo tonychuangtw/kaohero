@@ -502,7 +502,8 @@ window.APP_EXAM_PAPERS['vet-109-1-vet2'] = {
     "具鎮咳作用",
     "可治療氣喘"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Aminophylline 是茶鹼與乙二胺的複合物，藥理分類為支氣管擴張劑，不是鎮咳劑。鎮咳劑指 codeine、butorphanol、dextromethorphan 等抑制咳嗽反射的藥物。茶鹼在部分實驗中可降低咳嗽反射，氣喘病人用藥後咳嗽也可能因氣道放鬆而減輕，但這不是它公認的藥理分類或適應症，故此敘述最不適當。\n❌ (A) 它抑制磷酸二酯酶並拮抗腺苷受體，使支氣管平滑肌鬆弛，確為支氣管擴張劑，敘述正確。\n❌ (B) 有效成分茶鹼與咖啡因、可可鹼同屬 methylxanthines，敘述正確。\n❌ (D) 藉由擴張支氣管，可用於氣喘及犬貓的支氣管收縮性疾病，敘述正確。\n📚 出處：Veterinary Pharmacology and Therapeutics，呼吸系統用藥章節（methylxanthines 類支氣管擴張劑）"
   },
   {
    "n": 36,
@@ -557,7 +558,11 @@ window.APP_EXAM_PAPERS['vet-109-1-vet2'] = {
     "間接刺激aldosterone的合成",
     "將angiotensinogen轉變為angiotensin I"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)，但 (C) 在生理學上同樣正確。\n血管張力素轉化酶（ACE）有兩個主要作用：一是分解 bradykinin，使它失去活性，即 (B)；二是把 angiotensin I 轉為 angiotensin II，後者再刺激腎上腺皮質合成 aldosterone，正好就是 (C) 所說的「間接刺激」。ACE 抑制劑會使 aldosterone 下降，也是同一個道理。\n題目沒有限定「直接催化的反應」，因此無法排除 (C)。(A) 沒有這種反應，(D) 是 renin 的作用，兩者才是明確錯誤。\n考生請把兩個作用都記住；若題目問酵素直接催化的反應，選分解 bradykinin，本題公布答案 (B) 可用這個角度理解。",
+   "ref": [],
+   "checked": "2026-12-22",
+   "basis": "教科書"
   },
   {
    "n": 40,

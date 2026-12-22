@@ -433,7 +433,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet5'] = {
     "HeLa、Vero細胞株",
     "MacConkey's agar"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Chlamydia psittaci是絕對細胞內寄生菌，缺乏自行產生ATP與獨立增殖的能力，必須在活細胞內才能完成原體－網狀體的發育週期，所以實驗室以HeLa、Vero、McCoy等細胞株（或雞胚卵黃囊）來分離增殖。\n❌ (A) 固體血液培養基只提供營養成分，沒有活的宿主細胞，披衣菌無法在上面形成菌落。\n❌ (B) 腦心浸出液等液體培養基同樣屬於無細胞系統，可培養一般細菌，但不能支持披衣菌增殖。\n❌ (D) MacConkey agar是腸內菌的選擇性兼鑑別培養基，針對革蘭氏陰性桿菌的乳糖發酵性狀設計，與披衣菌完全無關。\n📚 出處：Quinn《Veterinary Microbiology and Microbial Disease》〈Chlamydiae〉章"
   },
   {
    "n": 31,
@@ -628,7 +629,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet5'] = {
     "哺乳動物",
     "甲殼類動物"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 安尼線蟲的生活史不經過鳥類：蟲卵在海中孵化後被磷蝦等甲殼類（第一中間宿主）吃下，再由魚類與頭足類（第二中間或延續宿主）帶著第三期幼蟲，最後由鯨豚、鰭腳類等海生哺乳動物當終宿主完成成蟲發育。海鳥偶有幼蟲檢出的零星報告，但鳥類並不是其生活史中的宿主。\n❌ (A) 魚類是最重要的第二中間／延續宿主，幼蟲寄生於內臟與肌肉，人食用生魚片而感染即由此而來。\n❌ (C) 鯨豚與海獅、海豹等海生哺乳動物是終宿主，成蟲寄生於胃部並排出蟲卵。\n❌ (D) 磷蝦等甲殼類是第一中間宿主，第三期幼蟲在其體內發育，是整個海洋食物鏈傳播的起點。\n📚 出處：Bowman《Georgis' Parasitology for Veterinarians》線蟲（Nematodes）章安尼線蟲節"
   },
   {
    "n": 45,
@@ -641,7 +643,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet5'] = {
     "蛇",
     "馬"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 日本腦炎病毒的自然循環是病媒蚊（三斑家蚊等）與豬、水鳥等擴增宿主之間往返；馬和人感染後病毒血症濃度低且短暫，不足以再感染叮咬的蚊子，卻可能出現腦炎症狀，是典型的終末（dead-end）宿主。\n❌ (A) 犬感染後多為無症狀的血清陽轉，在教科書的傳播循環圖中既不是擴增宿主，也不是用來代表終末宿主的動物。\n❌ (B) 貓的情形與犬類似，以隱性感染為主，不被列為日本腦炎循環中的代表宿主。\n❌ (C) 蛇、蛙等變溫動物過去被討論的角色是病毒越冬（overwintering）的可能宿主，不是因病毒血症不足而中斷傳播的終末宿主。\n📚 出處：Merck Veterinary Manual〈Japanese Encephalitis〉流行病學段；WOAH Terrestrial Manual日本腦炎章"
   },
   {
    "n": 46,
@@ -795,7 +798,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet5'] = {
     "Neospora caninum",
     "Sarcocystis canis"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Eimeria canadensis是牛的球蟲，犬不是它的宿主，犬體內不會完成其生活史、也不會真正排出該種卵囊（若誤食牛糞而在糞便中驗到，屬通過腸道的假寄生現象，不是感染）。\n❌ (A) Cystoisospora（Isospora）canis以犬為終宿主，是犬球蟲症的主要病原，糞便檢查可見其卵囊。\n❌ (C) 犬是Neospora caninum的終宿主，腸道有性生殖後會在糞便排出未孢子化卵囊，正是牛場感染的來源。\n❌ (D) Sarcocystis屬中以犬科為終宿主的種類，糞便會排出孢子囊／卵囊；S. canis本身的完整生活史尚未釐清（犬常以中間宿主身分出現肝炎），所以它是本題最強的干擾選項，但宿主歸屬的明確程度仍不及B。\n📚 出處：Bowman《Georgis' Parasitology for Veterinarians》原蟲（球蟲類）章"
   },
   {
    "n": 57,
@@ -950,7 +954,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet5'] = {
     "cripavirus",
     "rhabdovirus"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 桃拉症候群病毒（Taura syndrome virus）是無套膜的單股正鏈RNA病毒，屬Dicistroviridae科，Cripavirus即為該科的模式屬（本病毒最初就歸入此屬，後來另設Aparavirus）；它感染白蝦時在急性期造成大量死亡，病蝦體表與尾扇呈現淡紅色而被稱為「紅尾病」。\n❌ (A) iridovirus是大型雙股DNA病毒，在蝦類引起的是十足目虹彩病毒病，病變以造血組織壞死為主，不是桃拉症候群。\n❌ (B) birnavirus為雙股RNA病毒，代表病原是魚類的傳染性胰臟壞死病病毒，與蝦的桃拉症候群無關。\n❌ (D) rhabdovirus是子彈形的單股負鏈RNA病毒，水產上對應鯉魚春季病毒血症、病毒性出血性敗血症等魚病。\n📚 出處：WOAH《Manual of Diagnostic Tests for Aquatic Animals》〈Taura syndrome〉章"
   },
   {
    "n": 68,
@@ -1132,7 +1137,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet5'] = {
     "①③",
     "②④"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) ①③正確。大鼠冠狀病毒（含唾液腺淚腺炎病毒）具嗜上皮性，可侵犯鼻腔與肺臟、唾液腺及哈氏腺／淚腺，造成腫大與眼鼻分泌物；在群養實驗大鼠中傳染性極高、幾乎全群感染，但多為自限性，死亡率很低。\n❌ (A) ①成立但②不成立：大鼠冠狀病毒的自然宿主限於大鼠，小鼠的對應病原是鼠肝炎病毒（MHV），兩者宿主範圍不同。\n❌ (B) ③成立但④不成立：本病毒以呼吸道飛沫與直接接觸行水平傳播，並沒有經胎盤感染胚胎的傳播途徑。\n❌ (D) ②④同時成立不了，是本題錯得最徹底的組合。\n📚 出處：《Laboratory Animal Medicine》（Fox等編）實驗大鼠病毒性疾病〈Coronavirus／SDAV〉節"
   }
  ]
 };
