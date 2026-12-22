@@ -80,6 +80,11 @@ release() {
   name=$(js 'x.name' "$st")
   if [ "$(js 'x.ready' "$st")" != true ]; then
     left=$(js 'x.left' "$st")
+    if [ "$left" = 0 ] && [ "$(js 'x.law||0' "$st")" = 0 ]; then   # 空白題補寫的抽驗還沒簽（2026-12-23 夜檢）
+      say "⏸ 每日小更新：今天沒放。下一組「$name」有 $(js 'x.unsigned' "$st") 卷的補寫詳解還沒抽驗簽核，已叫本線處理，簽完隔天早上 7 點自動上架。"
+      [ $DRY = 1 ] || bash "$WAKE" kaohero --say "系統派工（daily-release）：待上架下一組「$name」有補寫的空白題還沒抽驗，今天沒上架。跑 python3 tools/exp-review.py check 看沒簽的單，逐題對原文後簽核；還沒湊滿開單的跑 python3 tools/exp-review.py check open 先開單。" >/dev/null 2>&1 || log "叫線失敗"
+      return 0
+    fi
     if [ "$left" = 0 ]; then   # 詳解寫完但有修法命中題沒核（release-next 的 law，2026-12-19 夜檢）
       # 線改成 blocked 時不會自己醒來核，所以順延就叫線；同一組連 2 天順延改報 🔴（2026-12-21 夜檢 12/20）
       local hold="$CACHE/kaohero-release-lawhold" today="${RELEASE_TODAY:-$(TZ=Asia/Taipei date +%F)}" hn=1 hname hcnt hday

@@ -1,16 +1,25 @@
 #!/usr/bin/env bash
-# release-test.sh — daily-release.sh 的失敗情境測試（約 6 分鐘；改那支腳本後跑）
+# release-test.sh — daily-release.sh 的失敗情境測試（分 4 份平行跑，約 2 分鐘；改那支腳本後跑）
 # 在複製的 repo 跑，origin 是本機 bare repo，部署、送訊、喚醒、考選部查詢都是假的，不碰正式站。
 # ⚠ 2026-12-11 事故：兩份同時跑，第二份開頭的 rm -rf 把第一份的工作目錄刪掉，第一份的 cwd 消失後
 # 竟然在「正式 repo」裡跑完 git add -A、commit -m base、push（把 4 支工具換成測試用假檔推上 GitHub）。
 # 所以：工作目錄帶 PID、開頭上鎖不准兩份同時跑、每個破壞性動作前先確認 cwd 還是測試 repo。
 set -uo pipefail
 SRC=$(cd "$(dirname "$0")/.." && pwd)
+# 母程式上鎖，再開 4 份各跑幾個情境；每份有自己的工作目錄與 HTTP 埠（RT_PART＝第幾份，只由母程式設）
+if [ -z "${RT_PART:-}" ]; then
+  LK="$HOME/.cache/kaohero/work/release-test.lock"
+  exec 9> "$LK"; flock -n 9 || { echo "🔴 已經有一份 release-test 在跑（$LK），這次不跑"; exit 1; }
+  O=$(mktemp -d); trap 'kill $(jobs -p) 2>/dev/null; wait; rm -rf "$O"' EXIT; trap 'exit 130' INT TERM
+  P=(); for i in 1 2 3 4; do RT_PART=$i bash "$0" > "$O/$i" 2>&1 9>&- & P+=($!); done
+  X=0; for i in 1 2 3 4; do wait "${P[$((i - 1))]}" || X=1; cat "$O/$i"; done
+  [ $X = 0 ] && echo 全部通過 || echo 有失敗
+  exit $X
+fi
+part() { [ "$RT_PART" = "$1" ]; }
 W="$HOME/.cache/kaohero/work/release-test.$$"; rm -rf "$W"; mkdir -p "$W/cache"
-LK="$HOME/.cache/kaohero/work/release-test.lock"
-exec 9> "$LK"; flock -n 9 || { echo "🔴 已經有一份 release-test 在跑（$LK），這次不跑"; exit 1; }
-PORT=$((8793 + ($$ % 100)))
-trap 'kill $SRV 2>/dev/null; rm -rf "$W"' EXIT
+PORT=$((8793 + RT_PART * 100 + ($$ % 100)))
+trap 'kill $SRV 2>/dev/null; rm -rf "$W"' EXIT; trap 'exit 130' INT TERM
 git clone -q --bare --depth 1 "file://$SRC" "$W/origin.git"
 git clone -q "$W/origin.git" "$W/repo"
 cd "$W/repo"
@@ -28,6 +37,7 @@ printf '#!/bin/bash\n[ -f "%s/DEPLOY_FAIL" ] && exit 1\nrsync -a --delete --excl
 mkdir "$W/site"
 git add -A; git commit -q -m base; git push -q
 python3 -m http.server $PORT --bind 127.0.0.1 -d "$W/site" >/dev/null 2>&1 & SRV=$!
+export REVIEW_STATE="$W/review"   # 不讀正式的抽驗紀錄
 export RELEASE_LOG="$W/log.txt" RELEASE_CACHE="$W/cache" RELEASE_SITE=http://127.0.0.1:$PORT RELEASE_TG="$W/tg.sh" RELEASE_WAKE="$W/wake.sh" RELEASE_WAIT=1 RELEASE_LOCKWAIT=2 RESUME_MARK="$W/cache/resume.mark"
 BASE=$(git rev-parse HEAD); F=0
 inrepo() { [ "$(pwd -P)" = "$(cd "$W/repo" 2>/dev/null && pwd -P)" ] || { echo "🔴 測試目錄不見了（別的 release-test 刪掉？），停下，不在正式 repo 做任何事"; exit 1; }; }
@@ -39,12 +49,15 @@ run() { inrepo; bash tools/daily-release.sh; }
 second() { node -pe 'const q=JSON.parse(require("fs").readFileSync("tools/release-queue.json","utf8")).queue;q.sort((a,b)=>parseInt(b.name)-parseInt(a.name));q['"$1"'].pids[0]'; }
 corrupt() { node -e 'const fs=require("fs"),f="js/data/exam/"+process.argv[1]+".js";fs.writeFileSync(f,fs.readFileSync(f,"utf8").replace("✅ (","✅ ["))' "$1"; git commit -qam corrupt; git push -q; }
 
+if part 1; then
 reset; run; check "正常：放 2 組、報 🆕、已推上去" 'said "🆕.*上架 2 組" && clean && [ "$(git rev-parse HEAD)" = "$(git -C "$W/origin.git" rev-parse HEAD)" ]'
 reset; corrupt "$(second 1)"; H=$(git rev-parse HEAD); run; check "第 2 組壞：只放第 1 組並註明" 'said "🆕.*上架 1 組" && said "測試沒過，已退回" && clean && [ "$(git rev-parse HEAD)" != "$H" ]'
 reset; corrupt "$(second 0)"; H=$(git rev-parse HEAD); run; check "第 1 組壞：不放、退回、報 🔴" 'said "🔴.*測試沒過" && ! said "🆕" && clean && [ "$(git rev-parse HEAD)" = "$H" ]'
+fi; if part 2; then
 reset; printf '#!/bin/bash\nexit 1\n' > .git/hooks/pre-commit; chmod +x .git/hooks/pre-commit; run; check "commit 失敗：退回、報 🔴" 'said "🔴.*commit" && ! said "🆕" && clean && [ "$(git rev-parse HEAD)" = "$BASE" ]'
 reset; printf '#!/bin/bash\nexit 1\n' > "$W/origin.git/hooks/pre-receive"; chmod +x "$W/origin.git/hooks/pre-receive"; run; check "push 失敗：照上架、加註" 'said "🆕" && said "推到 GitHub 失敗"'
 reset; touch "$W/DEPLOY_FAIL"; run; check "部署失敗：報 🔴、不報 🆕" 'said "🔴.*打不開" && ! said "🆕"'
+fi; if part 3; then
 reset; ( exec 7> "$W/cache/kaohero-exp-commit.lock"; flock 7; sleep 8 ) & sleep 1; run; check "鎖被佔：報 🔴、不動檔" 'said "🔴.*鎖" && clean'
 wait %2 2>/dev/null
 # 新卷帶「詳解待複核」：build-index 寫進 noexp.js，靜態頁要先產再測，否則 test.js 對帳擋下（2026-12-13 夜檢）
@@ -54,6 +67,7 @@ const pid=Q.queue[0].pids[0];global.window={};require(process.cwd()+"/js/data/ex
 const f="tools/law-impact.json",I=JSON.parse(fs.readFileSync(f));I.push({law:"測試法",art:"1",what:"mod",date:20260101,found:"2026-01-01",state:"on",hit:[pid+"#"+q.n],qs:[]});
 fs.writeFileSync(f,JSON.stringify(I))'; git commit -qam lawrev; git push -q; H=$(git rev-parse HEAD)
 run; check "新卷帶待複核標示：照常上架 2 組" 'said "🆕.*上架 2 組" && clean && [ "$(git rev-parse HEAD)" != "$H" ]'
+fi; if part 4; then
 reset; : > "$W/wake.txt"; ( export FAKE_CORR='📝 測試考試出了更正答案'; run ); check "有更正答案：通知並叫本線" 'said "📝 測試考試" && grep -q "更正答案" "$W/wake.txt"'
 reset; node -e '
 const fs=require("fs"),f="tools/release-queue.json",Q=JSON.parse(fs.readFileSync(f)),g=Q.queue.splice(0,2);
@@ -67,6 +81,15 @@ reset; cp tools/release-next.js "$W/rn.js"; printf '%s\n' 'if(process.argv.lengt
 : > "$W/wake.txt"; RELEASE_TODAY=2026-01-01 run; check "修法未核第 1 天：⏸ 並叫本線" 'said "⏸.*3 題引的法條" && ! said "🔴" && grep -q "法條修過還沒核" "$W/wake.txt"'
 : > "$W/tg.txt"; RELEASE_TODAY=2026-01-01 run; check "同一天再跑：還是第 1 天" 'said "⏸" && ! said "🔴"'
 : > "$W/tg.txt"; RELEASE_TODAY=2026-01-02 run; check "修法未核第 2 天：改報 🔴" 'said "🔴.*已連 2 天"'
-cp "$W/rn.js" tools/release-next.js; git checkout -q -- tools/release-next.js 2>/dev/null
-[ $F = 0 ] && echo 全部通過 || { echo 有失敗; tail -20 "$W/log.txt"; }
+# 補寫的空白題沒抽驗就不放、叫本線；簽完就放得出來（2026-12-23 夜檢）
+cp "$W/rn.js" tools/release-next.js; P0=$(second 0); mkdir -p "$REVIEW_STATE/blank"
+printf '{"rows":[{"take":true,"p":{"pid":"%s","n":1}}]}' "$P0" > "$REVIEW_STATE/blank/k1.json"
+ready() { node -pe 'const x=JSON.parse(process.argv[1]);x.ready+"/"+x.unsigned' "$(node tools/release-next.js)"; }
+printf '{"list":[],"pool":[["blank","k1"]]}' > "$REVIEW_STATE/check.json"; check "還沒開單：不能放" '[ "$(ready)" = false/1 ]'
+printf '{"list":[{"id":1,"status":"open","papers":["blank/k1"]}]}' > "$REVIEW_STATE/check.json"; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD)
+run; check "單子沒簽：⏸ 不放、叫本線" 'said "⏸.*還沒抽驗簽核" && grep -q "還沒抽驗" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
+printf '{"list":[{"id":1,"status":"ok","papers":["blank/k1"]}],"pool":[]}' > "$REVIEW_STATE/check.json"; check "簽了：可以放" '[ "$(ready)" = true/0 ]'
+fi
+git checkout -q -- tools/release-next.js 2>/dev/null
+[ $F = 0 ] || { echo "第 $RT_PART 份有失敗"; tail -20 "$W/log.txt"; }
 exit $F

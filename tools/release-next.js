@@ -176,11 +176,21 @@ if (args.includes('--promote-ready')) {
 if (args.includes('--peek')) {
   const names = [];
   for (const x of Q.queue.slice(0, +args[args.indexOf('--peek') + 1] || 1)) {
-    if (remaining(x)) break;
+    if (remaining(x) || unsigned(x.pids).length) break;
     names.push(x.name + '（' + x.pids.length + ' 卷）');
   }
   console.log(names.join('、'));
   process.exit(0);
+}
+
+// 空白題補寫的抽驗還沒簽（或簽了 bad）的卷不放（2026-12-23 夜檢）。紀錄在 exp-review.py 的 check.json：list＝開過的單，pool＝還沒湊滿開單的
+function unsigned(pids) {
+  const S = process.env.REVIEW_STATE || path.join(require('os').homedir(), '.cache/kaohero/review');
+  let c; try { c = JSON.parse(fs.readFileSync(path.join(S, 'check.json'), 'utf8')); } catch { return []; }
+  const keys = [...(c.list || []).filter(x => x.status !== 'ok').flatMap(x => x.papers), ...(c.pool || []).map(x => x.join('/'))].filter(k => k.startsWith('blank/'));
+  const bad = new Set();
+  for (const k of keys) try { for (const r of JSON.parse(fs.readFileSync(path.join(S, k + '.json'), 'utf8')).rows) if (r.take) bad.add(r.p.pid); } catch { }
+  return pids.filter(p => bad.has(p));
 }
 
 const g = Q.queue[0];
@@ -189,7 +199,8 @@ if (!g) { console.log(JSON.stringify({ queued: 0 })); process.exit(0); }
 const left = remaining(g);
 // 內文真的提到修法改動處、還沒核的題（hit）大於 0 就不放，順延到核完（2026-12-19 夜檢）；只引到條號沒碰改動處的不擋
 const lawHold = left === 0 ? lawHits(g.pids).filter(x => x.hit).length : 0;
-const out = { name: g.name, pids: g.pids, ready: left === 0 && lawHold === 0, left, law: lawHold, queued: Q.queue.length };
+const uns = unsigned(g.pids);
+const out = { name: g.name, pids: g.pids, ready: left === 0 && lawHold === 0 && !uns.length, left, law: lawHold, unsigned: uns.length, queued: Q.queue.length };
 if (args.includes('--pop') && (out.ready || args.includes('--force'))) {
   Q.queue.shift();
   Q.done.push({ name: g.name, n: g.pids.length,

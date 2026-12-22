@@ -2,10 +2,12 @@
 /* set-note.js — 寫「勘誤提醒」（q.note）到題庫。
 
    用法：node tools/set-note.js <patch.json> [--write]
-   patch：[{pid, n, note, ref, checked}]
+   patch：[{pid, n, note, ref, checked, basis, src}]
      ref＝依據的法條，例 ["民法 1223", "鐵路法"]（修法影響清單 tools/law-watch.py 用）；跟法規無關的題填 []
      checked＝查證日 YYYY-MM-DD：那天對過現行條文或教科書才填。兩個都必填（2026-12-09），沒查就不要寫
      basis＝依據類型，法規／指引／教科書／研究／題目矛盾 五選一（2026-12-15 夜檢；日後要複查時才知道該回頭查什麼）。
+     src＝出處，ref 空的必填（2026-12-23 夜檢：231 則有 214 則查不到依據從哪來）：《書名》章節、網址、算式（要有 ＝），
+       或題目矛盾時引題目原句「…」。寫不出來就不要標勘誤，改記跳過；不要編
        ref 非空時一律填「法規」；ref 空的不准填「法規」。查不到可靠依據就不要寫勘誤，不要為了填這欄編一個出處
 
    這是給「寫不出正常詳解」的題用的第二條路（2026-09-23 Tony「全都做」的第二項）：
@@ -34,6 +36,7 @@ const byPid = {};
 patch.forEach(p => (byPid[p.pid] = byPid[p.pid] || []).push(p));
 const { noteIssues } = require('./note-lint');
 const BASIS = ['法規', '指引', '教科書', '研究', '題目矛盾'];
+const srcOk = (s, basis) => s.length >= 6 && s.length <= 300 && (/https?:\/\/\S+\.\S+/.test(s) || /《[^》]+》\s*[^\s。；，][^\n]*[^\s。；，]/.test(s) || /\d[^\n]*[=＝≈]\s*[^\s]/.test(s) || (basis === '題目矛盾' && /「[^」]{2,}」/.test(s)));
 const errs = [], warns = [];
 let done = 0, papers = 0;
 const pending = [];
@@ -62,9 +65,11 @@ for (const pid of Object.keys(byPid)) {
     if (!BASIS.includes(p.basis)) { errs.push(`${pid} #${p.n}：basis 要填依據類型（${BASIS.join('／')}）`); return; }
     if (p.ref.length && p.basis !== '法規') { errs.push(`${pid} #${p.n}：ref 有條號，basis 要填「法規」`); return; }
     if (!p.ref.length && p.basis === '法規') { errs.push(`${pid} #${p.n}：basis 填「法規」就要在 ref 寫出法規名與條號`); return; }
+    const from = String(p.src || '').trim();
+    if (!p.ref.length && !srcOk(from, p.basis)) { errs.push(`${pid} #${p.n}：ref 空的要填 src（《書名》章節、網址、算式，題目矛盾可引題目原句「…」）；寫不出來就不要標勘誤，改記跳過`); return; }
     const today = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
     if (!/^20\d\d-\d\d-\d\d$/.test(p.checked || '') || isNaN(Date.parse(p.checked)) || p.checked > today) { errs.push(`${pid} #${p.n}：checked 要填查證日 YYYY-MM-DD，不能是未來`); return; }
-    q.note = t; q.ref = p.ref; q.checked = p.checked; q.basis = p.basis; done++; touched++;
+    q.note = t; q.ref = p.ref; q.checked = p.checked; q.basis = p.basis; if (from) q.src = from; else delete q.src; done++; touched++;
   });
   if (touched) pending.push([pid, f, paper]);
   // 單卷勘誤超過 5 則、且這次寫的有 ref 空著 → 提醒先抽看（2026-12-14 夜檢：#YKUA 醫事三科一卷標了 10 幾則，有的官方答案其實成立）。只提醒不擋

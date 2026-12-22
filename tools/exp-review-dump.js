@@ -2,7 +2,7 @@
 /* exp-review-dump.js — 給 exp-review.py 用：把題目整理成 JSON（題目文字不含正解與詳解，分開放，複查才能先盲解）。
    node tools/exp-review-dump.js <pid>                 整卷有詳解的題
    node tools/exp-review-dump.js --items <items.json>  指定題 [{pid,n}]（空白題用；附上當初的跳過理由）
-   node tools/exp-review-dump.js --blank [pid 正規式]   列出待上架卷的空白題 [{pid,n,kind}]，照上架順序 */
+   node tools/exp-review-dump.js --blank [pid 正規式]   列出待上架卷的空白題 [{pid,n,kind}]，照上架順序；題目毀損（damaged）的不列 */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..'), L = 'ABCD', X = path.join(ROOT, 'js/data/exam');
 const KHPrev = require('../js/prev.js'), prevLines = require('./prev-lines.js');
@@ -15,7 +15,9 @@ if (a[0] === '--blank') {
   const pids = [...rq.queue, ...rq.preparing].flatMap(g => g.pids || g.papers || g), out = [];
   for (const pid of pids) if (re.test(pid)) for (const q of load(pid).qs) {
     if (q.exp || q.note || q.void || q.alt) continue;
-    out.push({ pid, n: q.n, kind: (skip(pid, q.n) || {}).kind || 'none' });
+    const kind = (skip(pid, q.n) || {}).kind || 'none';
+    if (kind === 'damaged') continue;   // 題目毀損的要先修題，不能憑殘缺的題幹寫（2026-12-23 夜檢 vet-109-2-vet6#37）
+    out.push({ pid, n: q.n, kind });
   }
   fs.writeFileSync(1, JSON.stringify(out)); process.exit(0);
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""exp-review.py 的測試：假模型、暫存的狀態目錄，不動題庫（不帶 --apply）、不花額度。python3 test/exp-review-test.py（約 10 秒，只能在 brain）"""
+"""exp-review.py 的測試：假模型、暫存的狀態目錄，不動題庫（不帶 --apply）、不花額度。python3 test/exp-review-test.py（約 5 秒）"""
 import importlib.util, json, os, stat, subprocess, sys, tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); T = tempfile.mkdtemp(prefix='exp-review-test-'); n = 0
 def ok(c, m):
@@ -21,14 +21,15 @@ if kind == 'first':
     w(D + 'answers.json', [{'k': k, 'mine': 'A', 'sure': '高', 'key': ''} for k in ks])
     w(D + 'findings.json', [{'k': k, 'cat': '錯選項理由', 'sev': '輕', 'wrong': '', 'why': 't', 'exp': ex[k].replace('\n📚', '（補一句）\n📚')} for k in ks[:3]])
 elif kind == 'blank':
-    w(D + 'patch.json', []); w(D + 'skip.json', []); w(D + 'note.json', [{'k': k, 'note': '⚠ 官方公布的答案是這一個，但另一個選項在現行規定下也說得通，考試時請以官方答案作答，複習時兩個選項的條件都要會分辨。', 'ref': [], 'basis': '教科書'} for k in ks])
+    if os.path.exists(S + '/miss'): os.remove(S + '/miss'); ks = ks[:-1]      # 漏寫一題
+    w(D + 'patch.json', []); w(D + 'skip.json', []); w(D + 'note.json', [{'k': k, 'note': '⚠ 官方公布的答案是這一個，但另一個選項在現行規定下也說得通，考試時請以官方答案作答，複習時兩個選項的條件都要會分辨。', 'ref': [], 'basis': '教科書', 'src': '《內科學》第 3 章'} for k in ks])
 else:
     if os.path.exists(S + '/short'): os.remove(S + '/short'); ks = ks[:-1]      # 少寫一題 → 要重試
     neu = lambda t: '（補一句）' in t
     b = re.split(r'^#(\d+) ', p.split('=== 題目 ===')[-1], flags=re.M); r = []
     for k, t in zip(b[1::2], b[2::2]):
         if int(k) not in ks: continue
-        a = t.split('--- 乙 ---')[0]; r.append({'k': int(k), 'v': 'ok', 'jia': 'ok' if neu(a) else 'err', 'yi': 'err' if neu(a) else 'ok', 'src': os.environ.get('FAKE_SRC', 'core'), 'why': 't'})
+        a = t.split('--- 乙 ---')[0]; r.append({'k': int(k), 'v': 'no' if os.environ.get('FAKE_NO') == 'all' or os.environ.get('FAKE_NO') == 'once' and open(S + '/calls').read().split().count('judge') == 1 else 'ok', 'jia': 'ok' if neu(a) else 'err', 'yi': 'err' if neu(a) else 'ok', 'src': os.environ.get('FAKE_SRC', 'core'), 'why': 't'})
     w(D + out[0][1], r)
 if os.path.exists(S + '/stop_after_' + kind): open(S + '/stop', 'w').close(); os.remove(S + '/stop_after_' + kind)
 print(json.dumps({'total_cost_usd': 1, 'usage': {'output_tokens': 1}}))
@@ -60,6 +61,11 @@ if len(bl) < 2: sys.exit('✗ 找不到兩題空白題可測，換一種考試')
 json.dump(bl, open(T + '/it.json', 'w')); os.remove(T + '/calls'); touch('stop_after_blank'); K = f'blank/{bl[0]["pid"]}_{bl[0]["n"]}+2'
 go('blank', '--items', T + '/it.json'); ok(E(K + '.part') and not E(K + '.json'), 'blank 停檔後只該留 .part')
 go('blank', '--items', T + '/it.json'); ok(calls() == ['blank', 'judge'] and all(x['take'] for x in J(K + '.json')['rows']), f'blank 重跑應只補審：{calls()}')
+# 4b. 漏寫的重排；退回的重寫一次；兩次都退回就列跳過、寫明理由，不留存疑
+def bk(**e): subprocess.run(['rm', '-rf', T + '/st/blank', T + '/calls']); r = go('blank', '--items', T + '/it.json', **e); ok(E(K + '.json'), r.stderr[-300:]); return J(K + '.json')
+touch('miss'); d = bk(); ok(calls() == ['blank', 'judge', 'blank', 'judge'] and len(d['rows']) == 2 and not d['missing'] and all(x['take'] for x in d['rows']), f'漏寫要重排：{calls()}')
+d = bk(FAKE_NO='once'); ok(calls() == ['blank', 'judge', 'blank', 'judge'] and all(x['take'] and x['redo'] for x in d['rows']), '退回要重寫再審')
+d = bk(FAKE_NO='all'); ok(calls() == ['blank', 'judge', 'blank', 'judge'] and all(x['way'] == 'skip' and not x['take'] and x['p']['reason'].startswith('重寫後仍沒過審') and x['p']['kind'] for x in d['rows']), '兩次都退回要列跳過')
 subprocess.run(['rm', '-rf', T + '/st/verify'])
 # 5. 判準、抽驗、週額度分段
 os.environ.update({k: env[k] for k in ('EXP_CLAUDE_BIN', 'REVIEW_STATE', 'REVIEW_LOG', 'REVIEW_STOP')}); sp = importlib.util.spec_from_file_location('er', ROOT + '/tools/exp-review.py'); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
@@ -69,6 +75,27 @@ ok(m.verdict(f('抑制 5-HT 與 COX2 受體'), '')[0], '名稱裡的數字不算
 ok(m.inpage('… 5-FU, (dose) 425 mg/m2 [1] per day for adults', '5-FU (dose) 425 mg/m2 per day') and not m.inpage('The half-life of the drug is 19 days in most adults', 'The half-life of the drug is 14 hours in children'), '原文比對')
 m.mkcheck([['review', P]]); m.mkcheck([['review', 'pha-115-2-ph2']]); ok('（補一句）' in open(m.jload(m.CHECK)['list'][0]['file']).read() and '抽驗' in m.hold(), '兩份沒簽要擋')
 m.check(['ok', '1', 'x'])
+xs = [('blank', 'k', {'waskind': k, 'way': w}, 0) for k, w, c in (('dispute', 'exp', 200), ('basis', 'exp', 90), ('law', 'exp', 8), ('dispute', 'note', 2)) for _ in range(c)]
+c = m.collections.Counter((x[2]['waskind'], x[2]['way']) for x in m.strat(xs)); ok(len(c) == 4 and min(c.values()) >= 2 and 18 <= sum(c.values()) <= 26, f'空白題抽驗要分層：{c}')
+# 5b. 寫進題庫的順序與還原：假的 git／node，在暫存目錄裡跑
+R = T + '/repo'; P2 = 'xx-1-1-a'; cwd = os.getcwd()
+for d in ('tools', 'js/data/exam', 'exam/' + P2): os.makedirs(f'{R}/{d}')
+SK = R + '/tools/exp-skips.json'; sk0 = {P2: [{'n': 1, 'kind': 'basis', 'reason': '舊', 'at': 'x'}, {'n': 2, 'kind': 'law', 'reason': '舊', 'at': 'x'}]}
+row = lambda n, way, take, **p: {'k': n, 'way': way, 'take': take, 'v': 'ok' if take else 'no', 'p': {'pid': P2, 'n': n, **p}}
+rec = lambda *r: {'pid': 'k', 'at': 'x', 'n': len(r), 'use': {'cost': 0, 'sec': 0}, 'rows': list(r)}
+def ap(fail, *rows):
+    seq = []; json.dump(sk0, open(SK, 'w')); json.dump([{'pid': P2, 'n': 2, 'cat': 'blank'}], open(R + '/' + m.DOUBTS, 'w'))
+    def fake(*a, **k): seq.append(a); return subprocess.CompletedProcess(a, 1 if a[1] == fail else 0, '', '')
+    real, m.run = m.run, fake; os.chdir(R)
+    try: r = m._apply('blank', [rec(*rows)])
+    finally: m.run = real; os.chdir(cwd)
+    return r, [a[1] for a in seq if a[0] == 'node'], [a for a in seq if a[:2] == ('git', 'checkout')], json.load(open(SK)), json.load(open(R + '/' + m.DOUBTS))
+A = (row(1, 'exp', True, exp='e'), row(2, 'skip', False, kind='dispute', reason='新理由'))
+r, nd, ck, sk, db = ap('', *A); ok(r and nd == ['tools/set-exp.js', 'tools/build-index.js', 'tools/build-pages.js', 'test/test.js'] and not ck, f'要先產靜態頁再測：{nd}')
+ok([(s['n'], s['kind'], s['reason']) for s in sk[P2]] == [(2, 'dispute', '新理由')] and db == [], f'新跳過理由要寫回、存疑要移出：{sk}{db}')
+for bad in ('tools/build-index.js', 'tools/build-pages.js', 'test/test.js'):
+    r, nd, ck, *_ = ap(bad, *A); ok(r == [] and len(ck) == 1 and {'exam/' + P2, 'sitemap.xml', 'tools/exp-skips.json'} <= set(ck[0]), f'{bad} 失敗要連靜態頁一起還原')
+r, nd, ck, sk, _ = ap('', A[1]); ok(r and nd == ['tools/build-index.js', 'test/test.js'] and sk[P2][1]['reason'] == '新理由', f'整批都跳過也要寫回：{nd}')
 D = lambda x, y=2026: m.datetime.datetime.strptime(f'{y}-{x}', '%Y-%m-%d %H:%M')
 def at(t, *L, y=2026, reset='12-25 04:00', age=5):
     """在 t 這個時間、讀數依序是 L（(時間, %)；只給 % 就當 age 分鐘前的）時，hold() 回什麼。"""
