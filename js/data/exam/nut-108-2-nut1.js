@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut1'] = {
     "不直接耗能"
    ],
    "a": 3,
-   "exp": "✅ (D) 脂肪酸與葡萄糖進入細胞皆屬被動運輸（擴散或促進性擴散），皆不直接消耗 ATP，故為相同點。\n❌ (A) 葡萄糖進入細胞多需特定轉運蛋白（如 GLUT、SGLT），具特異性；脂肪酸則可自由擴散或經多種載體，特異性不如葡萄糖，兩者不盡相同。\n❌ (B) 葡萄糖經 GLUT 或 SGLT 轉運會有競爭性（同類受質競爭），故「與其它物質無競爭性」並非共同點。\n❌ (C) 飽和度是脂肪酸的化學性質（有無雙鍵），葡萄糖無此概念，兩者不共通。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》細胞膜運輸章節；生理學消化吸收單元。"
+   "exp": "✅ (D) 脂肪酸與葡萄糖進入細胞皆屬被動運輸（擴散或促進性擴散），皆不直接消耗 ATP，故為相同點。\n❌ (A) 葡萄糖進入細胞多需特定轉運蛋白（如 GLUT、SGLT），具特異性；脂肪酸則可自由擴散或經多種載體，特異性不如葡萄糖，兩者不盡相同。\n❌ (B) 葡萄糖經 GLUT 或 SGLT 轉運會有競爭性（同類受質競爭），故「與其它物質無競爭性」並非共同點。\n❌ (C) 飽和度指載體數量有限，受質濃度高到一定程度後運輸速率達最大值；葡萄糖經載體運輸具飽和性，脂肪酸以簡單擴散通過細胞膜時則無飽和現象，故非共同點。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》細胞膜運輸章節；生理學消化吸收單元。"
   },
   {
    "n": 2,
@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut1'] = {
     "血管間質細胞（mesangial cell）"
    ],
    "a": 0,
-   "exp": "✅ (A) 緻密斑（macula densa）位於遠側腎小管靠近腎絲球處，可感受管腔中鈉、氯離子濃度的變化，進而調節腎絲球濾過率與腎素釋放。\n❌ (B) 網狀細胞（lacis cell）位於入球小動脈壁，屬腎素分泌結構的一部分，非管腔感受器。\n❌ (C) 近腎絲球細胞（juxtaglomerular cell）為分泌腎素的顆粒細胞，感受的是血壓與交感訊號。\n❌ (D) 血管間質細胞（mesangial cell）具收縮與支持作用，調節腎絲球微循環，不直接監測管腔溶質。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》近腎絲球器與緻密斑功能。"
+   "exp": "✅ (A) 緻密斑（macula densa）位於遠側腎小管靠近腎絲球處，可感受管腔中鈉、氯離子濃度的變化，進而調節腎絲球濾過率與腎素釋放。\n❌ (B) 網狀細胞（lacis cell）即腎絲球外血管間質細胞，位於入球小動脈、出球小動脈與緻密斑之間，非管腔感受器。\n❌ (C) 近腎絲球細胞（juxtaglomerular cell）為分泌腎素的顆粒細胞，感受的是血壓與交感訊號。\n❌ (D) 血管間質細胞（mesangial cell）具收縮與支持作用，調節腎絲球微循環，不直接監測管腔溶質。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》近腎絲球器與緻密斑功能。"
   },
   {
    "n": 8,
@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut1'] = {
     "胃腸道增泌激素（incretin）增加"
    ],
    "a": 0,
-   "exp": "✅ (A) 血漿腎上腺素上升（如壓力、低血糖初期）主要經 β2 接受器作用，但整體對胰島素分泌影響以抑制為主；題目所問「不會增加胰島素分泌」者即為腎上腺素上升。\n❌ (B) 血漿葡萄糖上升是胰島素分泌最強的刺激，葡萄糖經 GLUT2 進入 β 細胞代謝產生 ATP，促使胰島素釋放。\n❌ (C) 血漿胺基酸（如精胺酸、白胺酸）上升可直接刺激 β 細胞分泌胰島素。\n❌ (D) 胃腸道增泌激素（如 GLP-1、GIP）在進食後可放大胰島素的分泌反應。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》胰島素分泌調節章節。"
+   "exp": "✅ (A) 血漿腎上腺素上升（如壓力、低血糖時）主要經胰島 β 細胞的 α2 接受器抑制胰島素分泌（β2 接受器的作用則是促進分泌，但整體以 α2 的抑制為主）；題目所問「不會增加胰島素分泌」者即為腎上腺素上升。\n❌ (B) 血漿葡萄糖上升是胰島素分泌最強的刺激，葡萄糖經 GLUT2 進入 β 細胞代謝產生 ATP，促使胰島素釋放。\n❌ (C) 血漿胺基酸（如精胺酸、白胺酸）上升可直接刺激 β 細胞分泌胰島素。\n❌ (D) 胃腸道增泌激素（如 GLP-1、GIP）在進食後可放大胰島素的分泌反應。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》胰島素分泌調節章節。"
   },
   {
    "n": 9,
@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut1'] = {
     "fructose-2,6-bisphosphate 為 phosphofructokinase-1 之抑制劑"
    ],
    "a": 1,
-   "exp": "✅ (B) ATP 為能量充足訊號，可同時抑制 pyruvate kinase 與 phosphofructokinase，避免糖解過度進行。\n❌ (A) citrate 是 pyruvate kinase 的抑制劑（非活化劑），亦抑制 PFK-1，代表 TCA 中間物充足。\n❌ (C) glucose-6-phosphate 對 glucokinase 為抑制劑，但對 hexokinase 才是產物抑制；此敘述並非本題正確選項所選之敘述。\n❌ (D) fructose-2,6-bisphosphate 是 PFK-1 最強的活化劑，不是抑制劑。\n📚 出處：Lehninger《Principles of Biochemistry》糖解作用調控章節。"
+   "exp": "✅ (B) ATP 為能量充足訊號，可同時抑制 pyruvate kinase 與 phosphofructokinase，避免糖解過度進行。\n❌ (A) citrate 是 pyruvate kinase 的抑制劑（非活化劑），亦抑制 PFK-1，代表 TCA 中間物充足。\n❌ (C) glucose-6-phosphate 會產物抑制的是肌肉等組織的 hexokinase；肝臟的 glucokinase 不受 glucose-6-phosphate 抑制，而是受葡萄糖激酶調節蛋白（GKRP）調控。\n❌ (D) fructose-2,6-bisphosphate 是 PFK-1 最強的活化劑，不是抑制劑。\n📚 出處：Lehninger《Principles of Biochemistry》糖解作用調控章節。"
   },
   {
    "n": 23,
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut1'] = {
     "色胺酸（tryptophan）"
    ],
    "a": 0,
-   "exp": "✅ (A) 天門冬酸（aspartate）直接提供嘌呤環 N1 及部分碳原子，參與 IMP 生合成。\n❌ (B) 麩胺酸主要提供嘌呤環的 N3、N9 氮原子（經醯胺轉移），非直接參與之關鍵受質。\n❌ (C) 白胺酸（leucine）為支鏈必需胺基酸，不參與嘌呤生合成。\n❌ (D) 色胺酸（tryptophan）為生糖／生酮胺基酸及血清素前驅物，不直接參與嘌呤合成。\n📚 出處：Lehninger《Principles of Biochemistry》核苷酸生合成章節。"
+   "exp": "✅ (A) 天門冬酸（aspartate）直接提供嘌呤環的 N1 氮原子（其碳骨架以延胡索酸離開，不進入嘌呤環），參與 IMP 生合成。\n❌ (B) 提供嘌呤環 N3、N9 氮原子的是麩醯胺酸（glutamine）的醯胺基，麩胺酸（glutamate）是其給出醯胺氮後的產物，並非直接參與的受質。\n❌ (C) 白胺酸（leucine）為支鏈必需胺基酸，不參與嘌呤生合成。\n❌ (D) 色胺酸（tryptophan）為生糖／生酮胺基酸及血清素前驅物，不直接參與嘌呤合成。\n📚 出處：Lehninger《Principles of Biochemistry》核苷酸生合成章節。"
   },
   {
    "n": 37,

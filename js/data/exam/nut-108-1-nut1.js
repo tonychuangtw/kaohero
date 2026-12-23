@@ -518,7 +518,7 @@ window.APP_EXAM_PAPERS['nut-108-1-nut1'] = {
     "只存在於原核生物體內"
    ],
    "a": 2,
-   "exp": "✅ (C) 同一條單股 RNA 上的自我互補區域可折疊配對形成髮夾（hairpin）或莖環（stem-loop）等雙股構造，為 RNA 二級結構的常見形式。\n❌ (A) RNA 雙股區域因 2'-OH 及較弱堆疊作用穩定性不如 DNA，但並非本題重點；本題正確描述為自我互補形成。\n❌ (B) RNA 雙股構造在生物體內普遍存在（如 tRNA、rRNA），並非僅實驗室現象。\n❌ (D) 真核與原核生物皆有 RNA 雙股結構，非原核專有。\n📚 出處：Lehninger《Principles of Biochemistry》RNA 結構章節；分子生物學 RNA 二級結構單元。"
+   "exp": "✅ (C) 同一條單股 RNA 上的自我互補區域可折疊配對形成髮夾（hairpin）或莖環（stem-loop）等雙股構造，為 RNA 二級結構的常見形式。\n❌ (A) 相同序列下，RNA 雙股區域呈 A 型螺旋、鹼基堆疊較強，熱穩定性（Tm）通常比雙股 DNA 高，並非較差；2'-OH 使 RNA 容易被鹼水解，指的是化學穩定性，與雙股結構的穩定性不同。\n❌ (B) RNA 雙股構造在生物體內普遍存在（如 tRNA、rRNA），並非僅實驗室現象。\n❌ (D) 真核與原核生物皆有 RNA 雙股結構，非原核專有。\n📚 出處：Lehninger《Principles of Biochemistry》RNA 結構章節；分子生物學 RNA 二級結構單元。"
   },
   {
    "n": 37,
@@ -560,7 +560,7 @@ window.APP_EXAM_PAPERS['nut-108-1-nut1'] = {
     "非競爭型抑制劑（noncompetitive inhibition）"
    ],
    "a": 0,
-   "exp": "✅ (A) 競爭型抑制劑結構類似受質，與活性中心結合，提高受質濃度可克服抑制使 Vmax 不變，但 Km 明顯增加，符合題述。\n❌ (B) 異位性抑制劑結合於活性中心以外之調節位，改變酵素構形，不屬本題競爭性特徵。\n❌ (C) 不競爭型抑制劑同時與酵素及受質結合，Vmax 下降、Km 不變。\n❌ (D) 非競爭型抑制劑結合游離酵素或複合體，Vmax 下降、Km 不變。\n📚 出處：Lehninger《Principles of Biochemistry》酵素動力學章節；酵素抑制類型單元。"
+   "exp": "✅ (A) 競爭型抑制劑結構類似受質，與活性中心結合，提高受質濃度可克服抑制使 Vmax 不變，但 Km 明顯增加，符合題述。\n❌ (B) 異位性抑制劑結合於活性中心以外之調節位，改變酵素構形，不屬本題競爭性特徵。\n❌ (C) 不競爭型抑制劑只與酵素-受質複合體（ES）結合，Vmax 與 Km 都下降。\n❌ (D) 非競爭型抑制劑結合游離酵素或複合體，Vmax 下降、Km 不變。\n📚 出處：Lehninger《Principles of Biochemistry》酵素動力學章節；酵素抑制類型單元。"
   },
   {
    "n": 40,

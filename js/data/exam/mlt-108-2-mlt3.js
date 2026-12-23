@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
     "pH下降，PCO₂上升"
    ],
    "a": 3,
-   "exp": "✅ (D) 採血後密閉放置室溫過久，血球持續進行無氧糖解產生乳酸與CO2，且CO2無法逸散，故pH下降、PCO2上升，選D。\n❌ (A) pH應下降而非上升，兩項方向均錯誤。\n❌ (B) 密閉下CO2累積使pH下降，但PO2因血球耗氧而下降而非上升，故錯。\n❌ (C) PO2下降正確，但pH應下降而非上升，故錯。\n📚 出處：臨床生化學「血液氣體分析檢體處理與干擾」章節"
+   "exp": "✅ (D) 採血後密閉放置室溫過久，血球持續代謝：無氧糖解產生乳酸，乳酸的H⁺與HCO3⁻反應生成CO2，白血球等的有氧代謝也會耗氧並產生CO2，且CO2無法逸散，故pH下降、PCO2上升，選D。\n❌ (A) pH應下降而非上升，此選項錯誤。\n❌ (B) 密閉下CO2累積使pH下降，但PO2因血球耗氧而下降而非上升，故錯。\n❌ (C) PO2下降正確，但pH應下降而非上升，故錯。\n📚 出處：臨床生化學「血液氣體分析檢體處理與干擾」章節"
   },
   {
    "n": 23,
@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
     "8"
    ],
    "a": 0,
-   "exp": "✅ (A) 三pK值2、8、10中，pK 2為酸性側鏈，pK 8與10為兩個鹼性側鏈；pI取兩性中間等電狀態兩側pK平均值。淨電荷為零介於pK 8與10之間，故pI=(8+10)/2=9，選A。\n❌ (B) 5為酸性pK與鹼性pK平均，不符電荷為零的定義。\n❌ (C) 6.7為三pK平均或錯誤配對，非等電點算法。\n❌ (D) 8為單一pK值，並未取兩側平均。\n📚 出處：臨床生化學「胺基酸與胜肽的酸鹼性質—等電點計算」"
+   "exp": "✅ (A) 三pK值2、8、10中，pK 2為C端的α-羧基，pK 8為N端的α-胺基，pK 10為鹼性側鏈（如離胺酸的ε-胺基）；pI取兩性中間等電狀態兩側pK平均值。淨電荷為零介於pK 8與10之間，故pI=(8+10)/2=9，選A。\n❌ (B) 5為酸性pK與鹼性pK平均，不符電荷為零的定義。\n❌ (C) 6.7為三pK平均或錯誤配對，非等電點算法。\n❌ (D) 8為單一pK值，並未取兩側平均。\n📚 出處：臨床生化學「胺基酸與胜肽的酸鹼性質—等電點計算」"
   },
   {
    "n": 33,
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
     "Chylomicron、VLDL、LDL、HDL"
    ],
    "a": 2,
-   "exp": "✅ (C) 在pH 8.6瓊膠電泳中，脂蛋白依電荷移動，由陰極至陽極（最慢到最快）依序為chylomicron（停留在起始點）、LDL（β）、VLDL（pre-β）、HDL（α），故選C。\n❌ (A) 順序完全相反，且將HDL放最慢端錯誤。\n❌ (B) 順序相反且LDL與VLDL次序顛倒。\n❌ (D) 將VLDL與LDL次序對調，兩者電泳位置為LDL在VLDL之後（更靠陰極），故錯。\n📚 出處：臨床生化學「脂蛋白電泳—電泳圖譜順序」章節"
+   "exp": "✅ (C) 在pH 8.6瓊膠電泳中，脂蛋白依電荷移動，由陰極至陽極（最慢到最快）依序為chylomicron（停留在起始點）、LDL（β）、VLDL（pre-β）、HDL（α），故選C。\n❌ (A) 將HDL與chylomicron的位置對調，誤把移動最快的HDL放在最慢端。\n❌ (B) 順序完全相反，此為由陽極至陰極的排列。\n❌ (D) 將VLDL與LDL次序對調，兩者電泳位置為LDL在VLDL之後（更靠陰極），故錯。\n📚 出處：臨床生化學「脂蛋白電泳—電泳圖譜順序」章節"
   },
   {
    "n": 39,
@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
     "[LDL-cholesterol] = [Total cholesterol] - [VLDL-cholesterol] - [HDL]/5"
    ],
    "a": 0,
-   "exp": "✅ (A) Friedewald 公式為 LDL-C = Total cholesterol − HDL-C − Triglyceride/5，其中 TG/5 是以 mg/dL 為單位時 VLDL-C 的估計值，此為選項 A 的正確寫法。\n❌ (B) 公式中不直接扣除 VLDL-cholesterol 為計量項，而是扣除 TG/5 所代表的 VLDL-C，寫成雙重扣除不符原式。\n❌ (C) 應扣除 HDL 而非 VLDL，且除以 5 的對象為 triglyceride，非 VLDL。\n❌ (D) 扣除項目順序與對象錯誤，除以 5 的應是 triglyceride 而非 HDL。\n📚 出處：Friedewald WT et al., Clin Chem 1972；臨床生化學血脂檢驗章節「Friedewald 公式」"
+   "exp": "✅ (A) Friedewald 公式為 LDL-C = Total cholesterol − HDL-C − Triglyceride/5，其中 TG/5 是以 mg/dL 為單位時 VLDL-C 的估計值，此為選項 A 的正確寫法。\n❌ (B) 公式中不直接扣除 VLDL-cholesterol 為計量項，而是扣除 TG/5 所代表的 VLDL-C，寫成雙重扣除不符原式。\n❌ (C) 扣除 HDL-cholesterol 正確，但除以 5 的對象應為 triglyceride，非 VLDL。\n❌ (D) 扣除項目順序與對象錯誤，除以 5 的應是 triglyceride 而非 HDL。\n📚 出處：Friedewald WT et al., Clin Chem 1972；臨床生化學血脂檢驗章節「Friedewald 公式」"
   },
   {
    "n": 47,
@@ -783,7 +783,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
     "200"
    ],
    "a": 2,
-   "exp": "✅ (C) 依 Michaelis-Menten 方程式 V = Vmax×[S]/(Km+[S])，代入 V=20、[S]=2、Km=13，20 = Vmax×2/(13+2) = Vmax×2/15，故 Vmax = 20×15/2 = 150 mM/min。\n❌ (A) 50 為誤將分母當 6 或代入錯誤之結果，不符公式計算。\n❌ (B) 100 未正確乘上分母 15/2，計算錯誤。\n❌ (D) 200 係將 Km+[S] 誤用為其他數值，計算錯誤。\n📚 出處：臨床生化學酵素動力學章節「Michaelis-Menten 方程式」（依 Vmax = V×(Km+[S])/[S] 計算）"
+   "exp": "✅ (C) 依 Michaelis-Menten 方程式 V = Vmax×[S]/(Km+[S])，代入 V=20、[S]=2、Km=13，20 = Vmax×2/(13+2) = Vmax×2/15，故 Vmax = 20×15/2 = 150 mM/min。\n❌ (A) 若 Vmax 為 50，代回得 V = 50×2/15 ≈ 6.7 mM/min，與題目的 20 不符。\n❌ (B) 100 未正確乘上分母 15/2，計算錯誤。\n❌ (D) 200 係將 Km+[S] 誤用為其他數值，計算錯誤。\n📚 出處：臨床生化學酵素動力學章節「Michaelis-Menten 方程式」（依 Vmax = V×(Km+[S])/[S] 計算）"
   },
   {
    "n": 56,
@@ -839,7 +839,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
     "下降、無變化"
    ],
    "a": 3,
-   "exp": "✅ (D) 高劑量（8 mg）dexamethasone 抑制試驗中，Cushing disease（腦下垂體腺瘤）仍保有部分回饋抑制，cortisol 會下降；異位 ACTH 症候群（如支氣管類癌、腎上腺皮質癌）腫瘤自主分泌，不受抑制，cortisol 無變化，故選下降、無變化。\n❌ (A) Cushing disease 對高劑量 dexamethasone 應下降而非上升。\n❌ (B) 兩者結果順序與實際相反，Cushing disease 不會無變化、異位 ACTH 不會下降。\n❌ (C) Cushing disease 應下降而非無變化，異位 ACTH 應無變化而非上升。\n📚 出處：臨床生化學內分泌檢驗章節「高劑量 dexamethasone 抑制試驗鑑別 Cushing syndrome 成因」"
+   "exp": "✅ (D) 高劑量（8 mg）dexamethasone 抑制試驗中，Cushing disease（腦下垂體腺瘤）仍保有部分回饋抑制，cortisol 會下降；異位 ACTH 症候群（如小細胞肺癌、支氣管類癌）腫瘤自主分泌 ACTH，不受抑制，cortisol 無變化，故選下降、無變化。\n❌ (A) Cushing disease 對高劑量 dexamethasone 應下降而非上升。\n❌ (B) 異位 ACTH 無變化正確，但 Cushing disease 應下降而非上升。\n❌ (C) Cushing disease 應下降而非無變化，異位 ACTH 應無變化而非上升。\n📚 出處：臨床生化學內分泌檢驗章節「高劑量 dexamethasone 抑制試驗鑑別 Cushing syndrome 成因」"
   },
   {
    "n": 60,
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
     "腎臟排出K⁺離子的能力變差"
    ],
    "a": 2,
-   "exp": "✅ (C) 細胞外 K⁺ 增加使靜止膜電位絕對值變小（去極化），起初肌肉易興奮，但持續去極化使鈉通道不活化，肌肉反而難以受刺激而呈現無力。\n❌ (A) 細胞外 K⁺ 增加時 K⁺ 濃度梯度減小，K⁺ 傾向留在細胞外，不易往細胞外移動，描述相反。\n❌ (B) 細胞外 K⁺ 上升使膜電位絕對值下降（去極化），而非升高。\n❌ (D) 高血鉀時腎臟排鉀能力通常增加（醛固酮作用），並非變差。\n📚 出處：臨床生化學「鉀離子平衡與高血鉀對肌肉電生理之影響」"
+   "exp": "✅ (C) 細胞外 K⁺ 增加使靜止膜電位絕對值變小（去極化），起初肌肉易興奮，但持續去極化使鈉通道不活化，肌肉反而難以受刺激而呈現無力。\n❌ (A) 細胞外 K⁺ 增加時 K⁺ 濃度梯度減小，細胞內的 K⁺ 傾向留在細胞內，不易往細胞外移動，描述相反。\n❌ (B) 細胞外 K⁺ 上升使膜電位絕對值下降（去極化），而非升高。\n❌ (D) 高血鉀時腎臟排鉀能力通常增加（醛固酮作用），並非變差。\n📚 出處：臨床生化學「鉀離子平衡與高血鉀對肌肉電生理之影響」"
   },
   {
    "n": 72,
@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
     "電泳法（Electrophoresis）"
    ],
    "a": 1,
-   "exp": "✅ (B) Total CO₂ 測定先將檢體酸化使各種 CO₂ 形式轉為氣態 CO₂，再以酵素法（如 PEPC 酵素法）測定；酵素法為臨床最常用。\n❌ (A) 免疫分析法測定抗原抗體，與 CO₂ 無關。\n❌ (C) HPLC 雖可測有機酸，但非 total CO₂ 常規方法。\n❌ (D) 電泳法依電荷分離蛋白質，不適用 CO₂ 測定。\n📚 出處：臨床生化學「血液氣體與重碳酸鹽測定：酵素法原理」"
+   "exp": "✅ (B) 檢體鹼化後，溶解的 CO₂ 與碳酸都轉為 HCO₃⁻，再以酵素法測定：PEPC（phosphoenolpyruvate carboxylase）催化 HCO₃⁻ 與 PEP 生成 oxaloacetate，再由 malate dehydrogenase 消耗 NADH，測 340 nm 吸光值下降。若是將檢體酸化，則轉為氣態 CO₂，以 PCO₂ 電極等方法測定。\n❌ (A) 免疫分析法測定抗原抗體，與 CO₂ 無關。\n❌ (C) HPLC 雖可測有機酸，但非 total CO₂ 常規方法。\n❌ (D) 電泳法依電荷分離蛋白質，不適用 CO₂ 測定。\n📚 出處：臨床生化學「血液氣體與重碳酸鹽測定：酵素法原理」"
   },
   {
    "n": 73,

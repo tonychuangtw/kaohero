@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt6'] = {
     "42℃不生長"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Pseudomonas aeruginosa 會產生 pyocyanin（藍綠色哌嗪色素），為其重要鑑別特徵，此敘述正確。\n❌ (A) P. aeruginosa 為 oxidase 陽性，故 oxidase (－) 敘述錯誤。\n❌ (C) 該菌為絕對需氧，可氧化葡萄糖（oxidative，非發酵），glucose oxidation (－) 錯誤。\n❌ (D) P. aeruginosa 可在 42℃ 生長，為與其他螢光假單胞菌區別的重要特性，故敘述錯誤。\n📚 出處：臨床微生物學「Pseudomonas aeruginosa 鑑定特性」；Murray et al., Medical Microbiology, Pseudomonas 章節。"
+   "exp": "✅ (B) 說明：Pseudomonas aeruginosa 會產生 pyocyanin（藍綠色吩嗪〔phenazine〕類色素），為其重要鑑別特徵，此敘述正確。\n❌ (A) P. aeruginosa 為 oxidase 陽性，故 oxidase (－) 敘述錯誤。\n❌ (C) 該菌為絕對需氧，可氧化葡萄糖（oxidative，非發酵），glucose oxidation (－) 錯誤。\n❌ (D) P. aeruginosa 可在 42℃ 生長，為與其他螢光假單胞菌區別的重要特性，故敘述錯誤。\n📚 出處：臨床微生物學「Pseudomonas aeruginosa 鑑定特性」；Murray et al., Medical Microbiology, Pseudomonas 章節。"
   },
   {
    "n": 8,
@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt6'] = {
     "綠膿桿菌（Pseudomonas aeruginosa）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：CIN agar 為分離 Yersinia 的選擇性培養基，Y. enterocolitica 因發酵 mannitol 並具卵磷脂酶活性，形成中央深紅、周圍透明環的 bull’s-eye 粉紅色菌落。\n❌ (A) Serratia marcescens 可生長但菌落形態不同，且非 CIN agar 的典型靶心菌落。\n❌ (B) Klebsiella pneumoniae 在 CIN agar 呈紅色大型黏液樣菌落，無靶心外觀。\n❌ (D) Pseudomonas aeruginosa 在 CIN agar 受抑制或呈不典型菌落，且為氧化酶陽性。\n📚 出處：臨床微生物學「Yersinia 分離與 CIN agar」；Mahon & Lehman, Yersinia 章節。"
+   "exp": "✅ (C) 說明：CIN agar 為分離 Yersinia 的選擇性培養基，Y. enterocolitica 因發酵 mannitol 產酸，使指示劑 neutral red 於菌落中央呈紅色，形成中央深紅、周圍透明環的 bull’s-eye 粉紅色菌落。\n❌ (A) Serratia marcescens 可生長但菌落形態不同，且非 CIN agar 的典型靶心菌落。\n❌ (B) Klebsiella pneumoniae 在 CIN agar 呈紅色大型黏液樣菌落，無靶心外觀。\n❌ (D) Pseudomonas aeruginosa 在 CIN agar 受抑制或呈不典型菌落，且為氧化酶陽性。\n📚 出處：臨床微生物學「Yersinia 分離與 CIN agar」；Mahon & Lehman, Yersinia 章節。"
   },
   {
    "n": 30,
@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt6'] = {
     "產氣腸桿菌（Enterobacter aerogenes）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Shigella sonnei 於 HE agar 上為綠色菌落（不產 H2S、不發酵乳糖），且具 ornithine decarboxylase 陽性，可與其他 Shigella 區分。\n❌ (B) Salmonella Typhi 在 HE agar 上多呈綠色但產少量 H2S，且 ornithine decarboxylase 陰性。\n❌ (C) Yersinia enterocolitica 在 HE agar 上菌落形態與生化不符，ODC 陽性但非綠色典型。\n❌ (D) Enterobacter aerogenes 會發酵乳糖，HE agar 上呈黃／橙色菌落，且 ODC 陰性。\n📚 出處：臨床微生物學「Shigella 鑑定與 HE agar」；Mahon & Lehman, Enterobacteriaceae 章節。"
+   "exp": "✅ (A) 說明：Shigella sonnei 於 HE agar 上為綠色菌落（不產 H2S、不發酵乳糖），且具 ornithine decarboxylase 陽性，可與其他 Shigella 區分。\n❌ (B) Salmonella Typhi 在 HE agar 上多呈綠色但產少量 H2S，且 ornithine decarboxylase 陰性。\n❌ (C) Yersinia enterocolitica 在 HE agar 上菌落形態與生化不符，ODC 陽性但非綠色典型。\n❌ (D) Enterobacter aerogenes 雖為 ODC 陽性，但會發酵乳糖，HE agar 上呈黃／橙色菌落，而非綠色。\n📚 出處：臨床微生物學「Shigella 鑑定與 HE agar」；Mahon & Lehman, Enterobacteriaceae 章節。"
   },
   {
    "n": 31,
@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt6'] = {
     "具有去氧核糖核酸酶（DNase）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：K. pneumoniae 在 TSI 上不產 H2S；P. mirabilis 會產生 H2S 使 TSI 呈黑色沉澱，可用此區別。\n❌ (B) 兩者皆具 arginine dihydrolase（P. mirabilis 陽性、K. pneumoniae 多為陰性），但非本題主要區別依據。\n❌ (C) 兩者皆分解尿素，無法區別。\n❌ (D) 兩者皆具 DNase，無法區別。\n📚 出處：臨床微生物學「Klebsiella 與 Proteus 生化鑑別」；Mahon & Lehman, Enterobacteriaceae 章節。"
+   "exp": "✅ (A) 說明：K. pneumoniae 在 TSI 上不產 H2S；P. mirabilis 會產生 H2S 使 TSI 呈黑色沉澱，可用此區別。\n❌ (B) 兩者的 arginine dihydrolase 皆為陰性，無法區別。\n❌ (C) 兩者皆分解尿素，無法區別。\n❌ (D) K. pneumoniae 的 DNase 為陰性，P. mirabilis 的結果則因菌株而異，無法作為可靠的區別依據。\n📚 出處：臨床微生物學「Klebsiella 與 Proteus 生化鑑別」；Mahon & Lehman, Enterobacteriaceae 章節。"
   },
   {
    "n": 36,
@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt6'] = {
     "DNase 為陽性"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Neisseria lactamica 具 β-galactosidase，ONPG 反應陽性，可發酵 lactose，這是與 N. meningitidis 區別的關鍵。\n❌ (A) wagon-wheel 菌落為 N. meningitidis 特徵，非 N. lactamica。\n❌ (C) N. lactamica 可在 sheep blood agar 上生長，並非無法生長。\n❌ (D) N. lactamica DNase 陰性，DNase 陽性者為 N. gonorrhoeae 等之特徵之一。\n📚 出處：臨床微生物學「Neisseria 鑑定與 ONPG」；Mahon & Lehman, Neisseria 章節。"
+   "exp": "✅ (B) 說明：Neisseria lactamica 具 β-galactosidase，ONPG 反應陽性，可發酵 lactose，這是與 N. meningitidis 區別的關鍵。\n❌ (A) wagon-wheel 菌落為 Moraxella catarrhalis 的特徵，非 N. lactamica。\n❌ (C) N. lactamica 可在 sheep blood agar 上生長，並非無法生長。\n❌ (D) N. lactamica DNase 陰性，DNase 陽性為 Moraxella catarrhalis 的特徵，可用以與 Neisseria 區別。\n📚 出處：臨床微生物學「Neisseria 鑑定與 ONPG」；Mahon & Lehman, Neisseria 章節。"
   },
   {
    "n": 42,

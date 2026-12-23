@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt6'] = {
     "lactose"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：TCBS 含 sucrose 與 bromothymol blue 指示劑，Vibrio cholerae 能發酵 sucrose 產酸，使培養基變黃，形成黃色菌落。\n❌ (A) glucose 為多數腸道菌共同可發酵，無法區分 V. cholerae 與其他弧菌。\n❌ (C) maltose 不是 TCBS 主要判讀糖類。\n❌ (D) lactose 陰性者呈綠色菌落，非黃色。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, TCBS agar 與 Vibrio cholerae 鑑定章節。"
+   "exp": "✅ (B) 說明：TCBS 含 sucrose 與 bromothymol blue 指示劑，Vibrio cholerae 能發酵 sucrose 產酸，使培養基變黃，形成黃色菌落。\n❌ (A) glucose 為多數腸道菌共同可發酵，無法區分 V. cholerae 與其他弧菌。\n❌ (C) maltose 不是 TCBS 主要判讀糖類。\n❌ (D) TCBS 不含 lactose，菌落顏色與 lactose 發酵無關；呈綠色菌落的是不發酵 sucrose 的弧菌（如 V. parahaemolyticus）。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, TCBS agar 與 Vibrio cholerae 鑑定章節。"
   },
   {
    "n": 3,
@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt6'] = {
     "lipase test"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Porphyromonas gingivalis 在 UV 光下會產生紅色螢光（因含 protoporphyrin），P. asaccharolytica 則無，可據以區分。\n❌ (A) spot indole test 兩者多為陽性，無法區分。\n❌ (C) catalase 反應兩者相近，區分力不足。\n❌ (D) lipase test 非此兩菌主要鑑別依據。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Porphyromonas 鑑別章節。"
+   "exp": "✅ (B) 說明：Porphyromonas asaccharolytica 在 UV 光下會產生紅色螢光（因含 protoporphyrin），P. gingivalis 則無，可據以區分。\n❌ (A) spot indole test 兩者多為陽性，無法區分。\n❌ (C) catalase 反應兩者相近，區分力不足。\n❌ (D) lipase test 非此兩菌主要鑑別依據。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Porphyromonas 鑑別章節。"
   },
   {
    "n": 9,
@@ -209,7 +209,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt6'] = {
     "Francisella tularensis"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：兔熱病（tularemia）由 Francisella tularensis 引起，可經節肢動物叮咬或接觸感染動物傳播，屬人畜共通傳染病。\n❌ (A) Dysgonomonas spp. 為厭氧革蘭氏陰性菌，與兔熱病無關。\n❌ (B) Brucella melitensis 引起布氏桿菌病（波狀熱）。\n❌ (C) Capnocytophaga spp. 與動物咬傷後感染有關，非兔熱病病原。\n📚 出處：Murray, Medical Microbiology, Francisella tularensis 章節；臨床微生物學課本「兔熱病」。"
+   "exp": "✅ (D) 說明：兔熱病（tularemia）由 Francisella tularensis 引起，可經節肢動物叮咬或接觸感染動物傳播，屬人畜共通傳染病。\n❌ (A) Dysgonomonas spp. 為兼性厭氧革蘭氏陰性球桿菌，與兔熱病無關。\n❌ (B) Brucella melitensis 引起布氏桿菌病（波狀熱）。\n❌ (C) Capnocytophaga spp. 與動物咬傷後感染有關，非兔熱病病原。\n📚 出處：Murray, Medical Microbiology, Francisella tularensis 章節；臨床微生物學課本「兔熱病」。"
   },
   {
    "n": 15,
@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt6'] = {
     "④③①②"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：細菌分類階層由高至低為 family（科）→ genus（屬）→ species（種）→ biotype（生物型，種以下之亞型），故順序為 ④③①②。\n❌ (A) ①②③④ 完全相反，是由低至高排列。\n❌ (B) ①②④③ 排列錯誤，species 不應高於 genus。\n❌ (C) ④③②① 將 biotype 置於 species 之上，順序有誤。\n📚 出處：微生物學分類學「Taxonomy 階層：family、genus、species、biotype」；Bergey's Manual of Systematic Bacteriology 分類架構。"
+   "exp": "✅ (D) 說明：細菌分類階層由高至低為 family（科）→ genus（屬）→ species（種）→ biotype（生物型，種以下之亞型），故順序為 ④③①②。\n❌ (A) ①②③④ 將 species、biotype 排在 genus 與 family 之前，順序錯誤（由低至高應為 ②①③④）。\n❌ (B) ①②④③ 排列錯誤，species 不應高於 genus。\n❌ (C) ④③②① 將 biotype 置於 species 之上，順序有誤。\n📚 出處：微生物學分類學「Taxonomy 階層：family、genus、species、biotype」；Bergey's Manual of Systematic Bacteriology 分類架構。"
   },
   {
    "n": 20,
@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt6'] = {
     "尿素酶（urease）試驗"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Salmonella Typhi 與 Proteus mirabilis 之 indole 試驗皆為陰性，無法用以區別，故選 indole。\n❌ (B) Salmonella Typhi lysine decarboxylase 陽性，P. mirabilis 陰性，可區別。\n❌ (C) Salmonella Typhi 不發酵 mannitol（陰性），P. mirabilis 發酵，可區別。\n❌ (D) Salmonella Typhi urease 陰性，P. mirabilis 陽性，可區別。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology，Enterobacteriaceae 生化鑑別表。"
+   "exp": "✅ (A) 說明：Salmonella Typhi 與 Proteus mirabilis 之 indole 試驗皆為陰性，無法用以區別，故選 indole。\n❌ (B) Salmonella Typhi lysine decarboxylase 陽性，P. mirabilis 陰性，可區別。\n❌ (C) Salmonella Typhi 發酵 mannitol（陽性），P. mirabilis 不發酵（陰性），可區別。\n❌ (D) Salmonella Typhi urease 陰性，P. mirabilis 陽性，可區別。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology，Enterobacteriaceae 生化鑑別表。"
   },
   {
    "n": 36,
@@ -937,7 +937,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt6'] = {
     "Absidia spp."
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Absidia（現多稱 Lichtheimia）屬接合菌，菌絲缺乏黑色素，孢子囊柄由兩側假根（rhizoids）之間的菌絲上長出，兩側假根之間無孢子囊柄為其特徵。\n❌ (A) Fusarium spp. 為絲孢菌（透明菌絲），具大、小分生孢子，非接合菌。\n❌ (B) Bipolaris spp. 為暗色菌絲真菌，與接合菌特徵無關。\n❌ (C) Rhizopus spp. 亦為接合菌，但孢子囊柄由假根節正上方長出（群集於假根處）。\n📚 出處：臨床微生物學「接合菌分類鑑定」；Larone, Medically Important Fungi, Zygomycetes 章節。"
+   "exp": "✅ (D) 說明：Absidia（現多稱 Lichtheimia）屬接合菌，菌絲缺乏黑色素，孢子囊柄由兩側假根（rhizoids）之間的菌絲上長出，而非從假根正上方長出，為其特徵。\n❌ (A) Fusarium spp. 為絲孢菌（透明菌絲），具大、小分生孢子，非接合菌。\n❌ (B) Bipolaris spp. 為暗色菌絲真菌，與接合菌特徵無關。\n❌ (C) Rhizopus spp. 亦為接合菌，但孢子囊柄由假根節正上方長出（群集於假根處）。\n📚 出處：臨床微生物學「接合菌分類鑑定」；Larone, Medically Important Fungi, Zygomycetes 章節。"
   },
   {
    "n": 67,

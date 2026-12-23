@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
     "①③④"
    ],
    "a": 3,
-   "exp": "✅ (D) ①③④：胰十二指腸切除術切除的範圍是胰頭（含鉤突）、十二指腸全部、遠端總膽管與膽囊、部分空腸，以及（傳統術式中的）遠端胃，再重建胰腸、膽腸與胃腸三個吻合。\n❌ (A) 含②，脾臟只有在遠端胰臟切除時才會一併切除。\n❌ (B) 含②⑤，兩者皆非。\n❌ (C) 含②⑤且漏掉胰頭。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Pancreas（Pancreaticoduodenectomy）。"
+   "exp": "✅ (D) ①③④：胰十二指腸切除術切除的範圍是胰頭（含鉤突）、十二指腸全部、遠端總膽管與膽囊、部分空腸，以及（傳統術式中的）遠端胃，再重建胰腸、膽腸與胃腸三個吻合。\n❌ (A) 含②，脾臟只有在遠端胰臟切除時才會一併切除。\n❌ (B) 含⑤，腹腔幹是必須保留的大血管，不在切除範圍；且漏掉④十二指腸。\n❌ (C) 含②⑤且漏掉胰頭。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Pancreas（Pancreaticoduodenectomy）。"
   },
   {
    "n": 36,

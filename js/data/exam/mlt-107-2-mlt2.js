@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
     "粒線體（mitochondria）"
    ],
    "a": 3,
-   "exp": "✅ (D) Heme 的合成始於粒線體（succinyl-CoA 與 glycine 縮合成 δ-ALA），中段步驟在細胞質進行，最後一步 ferrochelatase 將鐵嵌入 protoporphyrin IX 又回到粒線體完成，故整體而言 heme 主要在粒線體合成。\n❌ (A) 細胞質僅負責中間步驟（如 ALA dehydratase、porphobilinogen deaminase 等），非主要合成處。\n❌ (B) 內質網與血紅素球蛋白鏈的摺疊與後修飾有關，不參與 heme 合成。\n❌ (C) 細胞核負責 DNA 與 RNA 合成，與 heme 生合成無關。\n📚 出處：Harper's Biochemistry 血基質代謝章節；heme biosynthesis 的細胞內區隔。"
+   "exp": "✅ (D) Heme 的合成始於粒線體（succinyl-CoA 與 glycine 縮合成 δ-ALA），中段步驟在細胞質進行，最後一步 ferrochelatase 將鐵嵌入 protoporphyrin IX 又回到粒線體完成，故整體而言 heme 主要在粒線體合成。\n❌ (A) 細胞質僅負責中間步驟（如 ALA dehydratase、porphobilinogen deaminase 等），非主要合成處。\n❌ (B) 內質網主要負責分泌型蛋白與膜蛋白的合成及修飾，紅血球前驅細胞的 heme 合成不在此進行；globin 鏈則由細胞質的游離核醣體合成。\n❌ (C) 細胞核負責 DNA 與 RNA 合成，與 heme 生合成無關。\n📚 出處：Harper's Biochemistry 血基質代謝章節；heme biosynthesis 的細胞內區隔。"
   },
   {
    "n": 3,
@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
     "Sickle cell disease"
    ],
    "a": 0,
-   "exp": "✅ (A) α-thalassemia trait 多為單一 α 基因缺損，屬於 silent carrier 或輕型帶因者，其血紅素組成仍以 HbA 為主，血色素電泳通常正常，需靠基因分析或 MCV 偏低合併正常鐵質來推測。\n❌ (B) β-thalassemia trait 會有 HbA2 升高（>3.5%）及 HbF 輕度上升，電泳可診斷。\n❌ (C) Hb H disease 為三個 α 基因缺損，電泳可見 HbH（β4）帶。\n❌ (D) Sickle cell disease 帶有 HbS，鹼性電泳可見明顯異常帶。\n📚 出處：Wintrobe's Clinical Hematology 血紅素病變章節；α-thalassemia 的基因型與電泳表現。"
+   "exp": "✅ (A) α-thalassemia trait 為兩個 α 基因缺損（--/αα 或 -α/-α），屬於輕型帶因者（單一 α 基因缺損則稱 silent carrier），其血紅素組成仍以 HbA 為主，血色素電泳通常正常，需靠基因分析或 MCV 偏低合併正常鐵質來推測。\n❌ (B) β-thalassemia trait 會有 HbA2 升高（>3.5%）及 HbF 輕度上升，電泳可診斷。\n❌ (C) Hb H disease 為三個 α 基因缺損，電泳可見 HbH（β4）帶。\n❌ (D) Sickle cell disease 帶有 HbS，鹼性電泳可見明顯異常帶。\n📚 出處：Wintrobe's Clinical Hematology 血紅素病變章節；α-thalassemia 的基因型與電泳表現。"
   },
   {
    "n": 5,
@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
     "Ankyrin"
    ],
    "a": 0,
-   "exp": "✅ (A) South-East Asian ovalocytosis（東南亞卵形紅血球症）肇因於 SLC4A1 基因突變，使紅血球膜上 Band 3 protein 異常，細胞呈橢圓形且對瘧疾具抵抗力。\n❌ (B) α spectrin 異常見於 hereditary elliptocytosis/pyropoikilocytosis 的部分亞型，非 SAO 主因。\n❌ (C) Glycophorin A 異常與 MNS 血型抗原及部分卵形紅血球症有關，但 SAO 為 Band 3 缺陷。\n❌ (D) Ankyrin 異常見於 hereditary spherocytosis，表現為球形紅血球。\n📚 出處：Wintrobe's Clinical Hematology 紅血球膜病變章節；SAO 之 Band 3 突變。"
+   "exp": "✅ (A) South-East Asian ovalocytosis（東南亞卵形紅血球症）肇因於 SLC4A1 基因突變，使紅血球膜上 Band 3 protein 異常，細胞呈橢圓形且對瘧疾具抵抗力。\n❌ (B) α spectrin 異常見於 hereditary elliptocytosis/pyropoikilocytosis 的部分亞型，非 SAO 主因。\n❌ (C) Glycophorin A 帶有 MNS 血型系統的 M、N 抗原，其缺乏不會造成卵形紅血球（與橢圓形紅血球有關的是 glycophorin C 缺乏），SAO 為 Band 3 缺陷。\n❌ (D) Ankyrin 異常見於 hereditary spherocytosis，表現為球形紅血球。\n📚 出處：Wintrobe's Clinical Hematology 紅血球膜病變章節；SAO 之 Band 3 突變。"
   },
   {
    "n": 8,
@@ -237,7 +237,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
     "B淋巴球"
    ],
    "a": 1,
-   "exp": "✅ (B) IgH gene rearrangement 為 B 細胞受器基因重組的標誌，B 細胞淋巴瘤常可偵測到單株性 IgH 重排，故最可能是 B 細胞系列。\n❌ (A) T 細胞淋巴瘤需檢測 TCR 基因重排，而非 IgH。\n❌ (C) Monocyte 不會進行 IgH 基因重排。\n❌ (D) Basophil 亦不具 IgH 重排。\n📚 出處：WHO 造血與淋巴組織腫瘤分類；B 細胞單株性 IgH rearrangement。"
+   "exp": "✅ (B) Glycophorin（如 glycophorin A，CD235a）是紅血球膜上的主要醣蛋白，表現於紅血球系細胞，為紅血球系列的專一標記，可用於辨識急性紅血球白血病（AML M6）等紅血球系來源的細胞。\n❌ (A) 血小板與巨核細胞系列的標記為 CD41、CD42、CD61，不是 glycophorin。\n❌ (C) T 淋巴球的標記為 CD3、CD2、CD5、CD7 等，不表現 glycophorin。\n❌ (D) B 淋巴球的標記為 CD19、CD20、CD22、CD79a 等，不表現 glycophorin。\n📚 出處：WHO 造血與淋巴組織腫瘤分類；各系列細胞免疫表現型標記（glycophorin A 為紅血球系標記）。"
   },
   {
    "n": 17,
@@ -251,7 +251,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
     "basophil"
    ],
    "a": 1,
-   "exp": "✅ (B) T 細胞表面的受體為 TCR（T cell receptor），而非膜上免疫球蛋白；膜上免疫球蛋白是 B 細胞的 BCR，故敘述錯誤。\n❌ (A) 血液中 T 細胞約占淋巴球 60～80%，B 細胞約 10～20%，T 細胞較多，敘述正確。\n❌ (C) T 細胞於胸腺成熟，B 細胞於骨髓成熟，敘述正確。\n❌ (D) T 細胞可分 CD4+ 與 CD8+，周邊血液 CD4+ 約為 CD8+ 的兩倍，敘述正確。\n📚 出處：Wintrobe's Clinical Hematology 淋巴球生物學章節；TCR 與 BCR 差異。"
+   "exp": "✅ (B) IgH gene rearrangement 是 B 細胞發育時製造免疫球蛋白重鏈的基因重組，B 細胞淋巴瘤常可偵測到單株性 IgH 重排，故最可能是 B 細胞系列。\n❌ (A) T 細胞重組的是 TCR 基因，T 細胞淋巴瘤主要檢測 TCR 基因重排，而非 IgH。\n❌ (C) Monocyte 屬骨髓性細胞，正常不進行 IgH 基因重排。\n❌ (D) Basophil 亦屬骨髓性細胞，正常不具 IgH 重排。\n📚 出處：WHO 造血與淋巴組織腫瘤分類；B 細胞單株性 IgH rearrangement。"
   },
   {
    "n": 18,
@@ -293,7 +293,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
     "淋巴球的大小與紅血球細胞相當，約15µm"
    ],
    "a": 2,
-   "exp": "✅ (C) 正常骨髓中顆粒球以 neutrophilic 系列為主（myelocyte、metamyelocyte、band、segmented neutrophils），eosinophils 僅占少數，故「大部分為 eosinophils 及 metamyelocytes」敘述錯誤。\n❌ (A) 顆粒球與單核球源自共同骨髓前驅細胞（CFU-GM），敘述正確。\n❌ (B) 正常骨髓中 myeloid 系列細胞數目多於 erythroid，M:E ratio 約 3:1，敘述正確。\n❌ (D) 骨髓儲存池顆粒球約為周邊血液循環池的 10～15 倍，敘述正確。\n📚 出處：Wintrobe's Clinical Hematology 骨髓檢查章節；骨髓細胞組成與 M:E ratio。"
+   "exp": "✅ (C) 自然殺手細胞表面具有 CD16（FcγRIII），可與結合在標的細胞上之抗體的 Fc 區域結合，進行抗體依賴性細胞毒殺作用（ADCC），敘述正確。\n❌ (A) B 細胞與 T 細胞活化後都會產生 memory cells，並非只有 B 細胞。\n❌ (B) 自然殺手細胞不表現 TCR 與 CD3，典型標記為 CD16 及 CD56；同時表現 TCR 與 CD8 的是細胞毒性 T 細胞。\n❌ (D) 紅血球直徑約 7～8 µm，小淋巴球略大於紅血球或與其核大小相近，並非約 15 µm；約 15 µm 的是大型淋巴球，明顯大於紅血球。\n📚 出處：Rodak's Hematology 淋巴球章節；NK 細胞之 CD16 與 ADCC。"
   },
   {
    "n": 21,
@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
     "Normoblast"
    ],
    "a": 0,
-   "exp": "✅ (A) Toluidine blue 為酸性染料，basophil 及 mast cell 顆粒含 heparin 等酸性 mucopolysaccharide，會染成紫紅色（metachromasia），呈陽性。\n❌ (B) Eosinophil 顆粒為嗜酸性，被 eosin 染成橘紅色，非 toluidine blue 陽性。\n❌ (C) Lymphocyte 無此類酸性顆粒，染色陰性。\n❌ (D) Normoblast 主要含血紅素，不具 metachromasia。\n📚 出處：臨床血液學實驗室技術；toluidine blue 與 basophil metachromasia 染色原理。"
+   "exp": "✅ (A) Toluidine blue 為鹼性染料，basophil 及 mast cell 顆粒含 heparin 等酸性 mucopolysaccharide，會染成紫紅色（metachromasia），呈陽性。\n❌ (B) Eosinophil 顆粒為嗜酸性，被 eosin 染成橘紅色，非 toluidine blue 陽性。\n❌ (C) Lymphocyte 無此類酸性顆粒，染色陰性。\n❌ (D) Normoblast 主要含血紅素，不具 metachromasia。\n📚 出處：臨床血液學實驗室技術；toluidine blue 與 basophil metachromasia 染色原理。"
   },
   {
    "n": 25,
@@ -518,7 +518,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
     "如果有出血症狀，則可以排除來自缺乏第十二因子病人的檢體"
    ],
    "a": 0,
-   "exp": "✅ (A) APTT 延長而 PT 正常，異常應落在內在或前段共同路徑（XII、XI、IX、VIII、VWF 等），而非共同路徑（X、V、II、I，會使 PT 與 APTT 同時延長），故敘述錯誤。\n❌ (B) 含 heparin 檢體會延長 APTT 而 PT 相對正常，敘述正確。\n❌ (C) 抗第八因子抗體抑制內在路徑，APTT 延長而 PT 正常，敘述正確。\n❌ (D) 第十二因子缺乏會使 APTT 延長但無出血症狀，故有出血即可排除，敘述正確。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 凝血檢驗章節；APTT/PT 路徑對應。"
+   "exp": "✅ (A) APTT 延長而 PT 正常，異常應落在內在路徑（XII、XI、IX、VIII，以及會影響第八因子濃度的 VWF 等），而非共同路徑（X、V、II、I，會使 PT 與 APTT 同時延長），故敘述錯誤。\n❌ (B) 含 heparin 檢體會延長 APTT 而 PT 相對正常，敘述正確。\n❌ (C) 抗第八因子抗體抑制內在路徑，APTT 延長而 PT 正常，敘述正確。\n❌ (D) 第十二因子缺乏會使 APTT 延長但無出血症狀，故有出血即可排除，敘述正確。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 凝血檢驗章節；APTT/PT 路徑對應。"
   },
   {
    "n": 37,
@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
     "Anti-i"
    ],
    "a": 3,
-   "exp": "✅ (D) 傳染性單核球增多症（EBV 感染）病患血清常出現低溫凝集素 anti-i，屬 IgM 自體抗體，在低溫下凝集成人紅血球（I 抗原表現弱），故周邊血抹片可見冷凝集現象。\n❌ (A) Anti-M 屬 MN 血型系統之異體抗體，非 IM 之特徵抗體。\n❌ (B) Anti-P 屬 P 血型系統，與 IM 無特異關聯。\n❌ (C) Anti-I 常見於黴漿菌肺炎引起之冷凝集素疾病，而非 EBV 之 IM。\n📚 出處：AABB Technical Manual 血型抗體章節；EBV 感染與 anti-i 冷凝集素。"
+   "exp": "✅ (D) 傳染性單核球增多症（EBV 感染）病患血清常出現低溫凝集素 anti-i，屬 IgM 自體抗體，在低溫下與 i 抗原表現強的臍帶血紅血球反應強，與成人紅血球（I 抗原強、i 抗原弱）反應弱。\n❌ (A) Anti-M 屬 MN 血型系統之異體抗體，非 IM 之特徵抗體。\n❌ (B) Anti-P 屬 P 血型系統，與 IM 無特異關聯。\n❌ (C) Anti-I 常見於黴漿菌肺炎引起之冷凝集素疾病，而非 EBV 之 IM。\n📚 出處：AABB Technical Manual 血型抗體章節；EBV 感染與 anti-i 冷凝集素。"
   },
   {
    "n": 44,
@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
     "①②③均不符合我國公告之捐血人規定"
    ],
    "a": 0,
-   "exp": "✅ (A) 依我國捐血者健康標準，全血捐血年齡為 17 歲以上、體重女性 45 公斤以上、血色素女性 12 g/dL 以上，故 17 歲、47 公斤、Hb 12 g/dL 三者皆符合，可捐 250 mL 全血。\n❌ (B) 體重 47 公斤已達女性 45 公斤下限，②符合規定，非不符合。\n❌ (C) 血色素 12 g/dL 已達女性最低標準，③符合規定，非不符合。\n❌ (D) 三項數值均在容許範圍內，故非全部不符合。\n📚 出處：捐血者健康標準（衛福部）捐血年齡、體重及血色素規定。"
+   "exp": "✅ (A) 依我國捐血者健康標準，捐血年齡為 16 歲以上、65 歲以下，捐全血者體重 45 公斤以上（不分性別）、血色素女性 12 g/dL 以上，故 17 歲、47 公斤、Hb 12 g/dL 三者皆符合，可捐 250 mL 全血。\n❌ (B) 體重 47 公斤已達捐全血 45 公斤下限，②符合規定，非不符合。\n❌ (C) 血色素 12 g/dL 已達女性最低標準，③符合規定，非不符合。\n❌ (D) 三項數值均在容許範圍內，故非全部不符合。\n📚 出處：捐血者健康標準（衛福部）捐血年齡、體重及血色素規定。"
   },
   {
    "n": 45,
@@ -1051,7 +1051,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
     "在脾臟，經Ashwell-Morell receptor移除"
    ],
    "a": 0,
-   "exp": "✅ (A) 老化血小板主要經肝臟 Kupffer 細胞的 Ashwell-Morell receptor（ASGR）辨識去唾液酸化的血小板而移除，並回饋調控血小板生成。\n❌ (B) 脾臟為血小板儲存與清除部分老化血小板之處，但主要清除機制並非 FCγ receptor，且題問主要途徑為肝臟 ASGR。\n❌ (C) 肝臟主要經 Ashwell-Morell receptor，而非 FCγ receptor。\n❌ (D) 脾臟並非以 Ashwell-Morell receptor 為主要清除機制。\n📚 出處：Hematology 教科書血小板壽命與清除章節；Ashwell-Morell receptor（肝臟去唾液酸糖蛋白受體）。"
+   "exp": "✅ (A) 老化血小板主要經肝臟肝細胞（hepatocyte）的 Ashwell-Morell receptor（ASGR）辨識去唾液酸化的血小板而移除，並回饋調控血小板生成。\n❌ (B) 脾臟為血小板儲存與清除部分老化血小板之處，但主要清除機制並非 FCγ receptor，且題問主要途徑為肝臟 ASGR。\n❌ (C) 肝臟主要經 Ashwell-Morell receptor，而非 FCγ receptor。\n❌ (D) 脾臟並非以 Ashwell-Morell receptor 為主要清除機制。\n📚 出處：Hematology 教科書血小板壽命與清除章節；Ashwell-Morell receptor（肝臟去唾液酸糖蛋白受體）。"
   },
   {
    "n": 75,

@@ -251,7 +251,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
     "第一胸椎"
    ],
    "a": 0,
-   "exp": "✅ (A) 上頸神經節是頸交感幹最大的神經節，位於「第一、二頸椎」橫突前方（頸動脈鞘後方）——它發出的頸內動脈神經負責眼球與臉部的交感支配，受損即造成霍納氏症候群。\n❌ (B) 第四頸椎附近是中頸神經節的位置（約第六頸椎，部分在第四、五）。\n❌ (C) 第六頸椎高度對應中頸神經節與甲狀腺下動脈。\n❌ (D) 第一胸椎高度是星狀神經節（下頸與第一胸神經節融合）所在。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Ch. Neck（Cervical sympathetic trunk）。"
+   "exp": "✅ (A) 上頸神經節是頸交感幹最大的神經節，位於「第一、二頸椎」橫突前方（頸動脈鞘後方）——它發出的頸內動脈神經負責眼球與臉部的交感支配，受損即造成霍納氏症候群。\n❌ (B) 第四頸椎高度約為頸總動脈分叉處附近，不是上頸神經節的典型高度，也不是中頸神經節的位置（中頸神經節約在第六頸椎）。\n❌ (C) 第六頸椎高度對應中頸神經節與甲狀腺下動脈。\n❌ (D) 第一胸椎高度是星狀神經節（下頸與第一胸神經節融合）所在。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Ch. Neck（Cervical sympathetic trunk）。"
   },
   {
    "n": 18,
@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
     "由精細胞（spermatid）轉換為成熟之精子（spermatozoa）"
    ],
    "a": 3,
-   "exp": "✅ (D) 精子成型（spermiogenesis）專指「精細胞（單倍體、圓形）分化為成熟精子」的形態變化過程——包括高基氏體形成頂體、細胞核濃縮、鞭毛生成與多餘胞質脫落，這一步沒有細胞分裂。\n❌ (A) 精原細胞變成初級精母細胞屬於「精子生成」的增殖期。\n❌ (B) 精子脫離塞托利氏細胞進入管腔的過程叫 spermiation。\n❌ (C) 精子在副睪與女性生殖道獲得受精能力的過程叫獲能（capacitation）。\n📚 出處：Junqueira's Basic Histology, 16th ed., Ch. The Male Reproductive System（Spermiogenesis）。"
+   "exp": "✅ (D) 精子成型（spermiogenesis）專指「精細胞（單倍體、圓形）分化為成熟精子」的形態變化過程——包括高基氏體形成頂體、細胞核濃縮、鞭毛生成與多餘胞質脫落，這一步沒有細胞分裂。\n❌ (A) 精原細胞變成初級精母細胞屬於「精子生成」的增殖期。\n❌ (B) 精子脫離塞托利氏細胞進入管腔的過程叫 spermiation。\n❌ (C) 精子在副睪內進行的是「成熟（maturation）」，取得前進運動的能力；之後在女性生殖道內才完成獲能（capacitation），兩者都不是精子成型。\n📚 出處：Junqueira's Basic Histology, 16th ed., Ch. The Male Reproductive System（Spermiogenesis）。"
   },
   {
    "n": 47,
@@ -1091,7 +1091,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
     "thioester"
    ],
    "a": 3,
-   "exp": "✅ (D) 乙醯基與輔酶 A 末端半胱胺酸的硫氫基形成「硫酯鍵」；硫酯鍵的水解自由能很高（約 −31 kJ/mol），這正是乙醯輔酶 A 能作為高能中間物、推動縮合反應的化學基礎。\n❌ (A) 醯胺鍵存在於輔酶 A 分子的泛酸部分，但不是乙醯基的接合方式。\n❌ (B) 希夫鹼是醛與胺形成的亞胺，見於某些酵素的催化中間物。\n❌ (C) 酸酐鍵是 ATP 磷酸基之間的鍵型。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. The Citric Acid Cycle（Acetyl-CoA thioester bond）。"
+   "exp": "✅ (D) 乙醯基與輔酶 A 末端 β-巰基乙胺（β-mercaptoethylamine）的硫氫基形成「硫酯鍵」；硫酯鍵的水解自由能很高（約 −31 kJ/mol），這正是乙醯輔酶 A 能作為高能中間物、推動縮合反應的化學基礎。\n❌ (A) 醯胺鍵存在於輔酶 A 分子的泛酸部分，但不是乙醯基的接合方式。\n❌ (B) 希夫鹼是醛與胺形成的亞胺，見於某些酵素的催化中間物。\n❌ (C) 酸酐鍵是 ATP 磷酸基之間的鍵型。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. The Citric Acid Cycle（Acetyl-CoA thioester bond）。"
   },
   {
    "n": 78,
@@ -1175,7 +1175,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
     "ATP、NAD⁺和小核RNAs（small nuclear RNAs）"
    ],
    "a": 0,
-   "exp": "✅ (A) 第一型內含子是自我剪接的核酶，它需要一個「游離的鳥苷或鳥苷酸」作為外來親核基團，攻擊 5′ 剪接位起始第一次酯基轉移反應——全程不需要蛋白質酵素或 ATP。\n❌ (B) 它自己就是催化者，不需要外來的接合酶。\n❌ (C) 需要小核 RNA 與剪接體的是真核細胞核內的 mRNA 前驅物（第二類的核內內含子）。\n❌ (D) 自我剪接不消耗 ATP，也不需要 NAD+。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. RNA Metabolism（Self-splicing introns）。"
+   "exp": "✅ (A) 第一型內含子是自我剪接的核酶，它需要一個「游離的鳥苷或鳥苷酸」作為外來親核基團，攻擊 5′ 剪接位起始第一次酯基轉移反應——全程不需要蛋白質酵素或 ATP。\n❌ (B) 它自己就是催化者，不需要外來的接合酶。\n❌ (C) 需要小核 RNA 與剪接體的是真核細胞核內的 mRNA 前驅物（剪接體型內含子，與同樣能自我剪接的第二型內含子不同類）。\n❌ (D) 自我剪接不消耗 ATP，也不需要 NAD+。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. RNA Metabolism（Self-splicing introns）。"
   },
   {
    "n": 84,

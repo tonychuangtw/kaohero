@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
     "chocolate agar"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：血液培養出革蘭氏陽性厭氧桿菌（GPB），LD presumpto agar 為含 kanamycin、vancomycin 等抑制劑的選擇性培養基，常用於篩選與鑑定革蘭氏陽性厭氧菌。\n❌ (B) KVLB agar 含 kanamycin 與 vancomycin，主要用於分離革蘭氏陰性厭氧菌（如 Bacteroides）。\n❌ (C) BBE agar 為 Bacteroides bile-esculin agar，針對革蘭氏陰性厭氧菌。\n❌ (D) chocolate agar 為一般需氧／二氧化碳培養用，非厭氧選擇性培養基。\n📚 出處：臨床微生物學「厭氧菌培養基」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Culture Media 節。"
+   "exp": "✅ (A) 說明：LD（Lombard-Dowell）presumpto 系列培養基以 LD agar 為基礎，分別加入 esculin、膽鹽、卵黃、明膠、DNA、醣類等受質，屬鑑定用的分化培養基，可一次觀察多項生化反應，常用於厭氧菌（包括血液培養長出的革蘭氏陽性厭氧桿菌）之菌種鑑定。\n❌ (B) KVLB agar 含 kanamycin 與 vancomycin，主要用於分離革蘭氏陰性厭氧菌（如 Bacteroides、Prevotella）。\n❌ (C) BBE agar 為 Bacteroides bile-esculin agar，針對革蘭氏陰性厭氧菌。\n❌ (D) chocolate agar 為一般需氧／二氧化碳培養用，非厭氧菌鑑定培養基。\n📚 出處：臨床微生物學「厭氧菌培養基」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Culture Media 節。"
   },
   {
    "n": 79,

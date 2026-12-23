@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot1'] = {
     "尿道海綿體部"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：男性尿道分為前列腺部（約2.5公分）、膜部（約1.5公分，最短）與海綿體部（約15公分，最長）；尿道海綿體部貫穿陰莖海綿體，為男性尿道最長的一段。\n❌ (A) 尿道膜部為最短的一段，非最長。\n❌ (B) 尿道舟狀窩為海綿體部末端之膨大處，非獨立分段。\n❌ (C) 尿道前列腺部約2.5公分，長度不如海綿體部。\n📚 出處：Moore《Clinically Oriented Anatomy》男性生殖道章節；Gray's Anatomy 男性尿道分段。"
+   "exp": "✅ (D) 說明：男性尿道分為前列腺部（約2.5公分）、膜部（約1.5公分，最短）與海綿體部（約15公分，最長）；尿道海綿體部貫穿尿道海綿體（corpus spongiosum），為男性尿道最長的一段。\n❌ (A) 尿道膜部為最短的一段，非最長。\n❌ (B) 尿道舟狀窩為海綿體部末端之膨大處，非獨立分段。\n❌ (C) 尿道前列腺部約2.5公分，長度不如海綿體部。\n📚 出處：Moore《Clinically Oriented Anatomy》男性生殖道章節；Gray's Anatomy 男性尿道分段。"
   },
   {
    "n": 9,
@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot1'] = {
     "輪廓狀乳頭"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：絲狀乳頭（filiform papillae）數量最多、體積最小，分布於舌背前2/3，主要機械性功能，不含味蕾。\n❌ (A) 葉狀乳頭（folliculate papillae）位於舌後緣，數量少且體積大。\n❌ (C) 蕈狀乳頭（fungiform papillae）散布舌背，數量較絲狀乳頭少。\n❌ (D) 輪廓狀乳頭（circumvallate papillae）體積最大，排列於界溝前，僅約7～12個。\n📚 出處：Junqueira《Basic Histology》舌乳頭章節；Gray's Anatomy 舌黏膜乳頭分類。"
+   "exp": "✅ (B) 說明：絲狀乳頭（filiform papillae）數量最多、體積最小，分布於舌背前2/3，主要機械性功能，不含味蕾。\n❌ (A) 葉狀乳頭（foliate papillae）位於舌後緣，數量少且體積大。\n❌ (C) 蕈狀乳頭（fungiform papillae）散布舌背，數量較絲狀乳頭少。\n❌ (D) 輪廓狀乳頭（circumvallate papillae）體積最大，排列於界溝前，僅約7～12個。\n📚 出處：Junqueira《Basic Histology》舌乳頭章節；Gray's Anatomy 舌黏膜乳頭分類。"
   },
   {
    "n": 10,
@@ -1050,7 +1050,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot1'] = {
     "有氧磷酸化（oxidative phosphorylation）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：長跑屬長時間有氧運動，骨骼肌的能量主要來自粒線體的有氧磷酸化，效率高且可持續供應ATP，故選D。\n❌ (A) ADP直接與Pi合成ATP僅屬無氧快速補充，供應量有限。\n❌ (B) 磷酸肌酸系統用於短時間爆發運動，非長跑主要來源。\n❌ (C) 糖解作用供能短暫且會產生乳酸，不是長跑主要能量途徑。\n📚 出處：Guyton《Textbook of Medical Physiology》肌肉能量代謝與運動章節。"
+   "exp": "✅ (D) 說明：長跑屬長時間有氧運動，骨骼肌的能量主要來自粒線體的有氧磷酸化，效率高且可持續供應ATP，故選D。\n❌ (A) ADP與游離Pi合成ATP為吸能反應，須有能量驅動（如粒線體的質子梯度），無法直接結合生成ATP，不是肌肉的能量來源。\n❌ (B) 磷酸肌酸系統用於短時間爆發運動，非長跑主要來源。\n❌ (C) 糖解作用供能短暫且會產生乳酸，不是長跑主要能量途徑。\n📚 出處：Guyton《Textbook of Medical Physiology》肌肉能量代謝與運動章節。"
   },
   {
    "n": 75,

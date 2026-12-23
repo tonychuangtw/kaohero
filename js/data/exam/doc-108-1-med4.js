@@ -393,7 +393,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
     "極端型肺動脈瓣狹窄合併開放性動脈導管（Critical pulmonary valve stenosis with patent ductus arteriosus）"
    ],
    "a": 1,
-   "exp": "✅ (B) 右手（動脈導管前）血氧 98%、下肢（動脈導管後）90%，這種「差異性發紺」代表主動脈弓有阻塞、下半身的血流須靠開放性動脈導管由肺動脈供應——正是主動脈弓窄縮合併開放性動脈導管的表現，處置是給前列腺素 E1 維持導管開放。\n❌ (A) 完全型動脈幹是體循環與肺循環共用一條大血管，上下肢血氧相同（皆偏低）。\n❌ (C) 法洛氏四重症的血氧下降是全身一致的，不會有上下肢差異。\n❌ (D) 極端型肺動脈瓣狹窄的缺氧血是經導管進入主動脈供應下半身，若有差異也是「下肢高於右手」的反向型態。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Coarctation of the Aorta；AAP Pulse Oximetry Screening for Critical Congenital Heart Disease。"
+   "exp": "✅ (B) 右手（動脈導管前）血氧 98%、下肢（動脈導管後）90%，這種「差異性發紺」代表主動脈弓有阻塞、下半身的血流須靠開放性動脈導管由肺動脈供應——正是主動脈弓窄縮合併開放性動脈導管的表現，處置是給前列腺素 E1 維持導管開放。\n❌ (A) 完全型動脈幹是體循環與肺循環共用一條大血管，上下肢血氧相同（皆偏低）。\n❌ (C) 法洛氏四重症的血氧下降是全身一致的，不會有上下肢差異。\n❌ (D) 極端型肺動脈瓣狹窄的缺氧血是經卵圓孔由右心房分流到左心房，混合後再由主動脈送往全身；動脈導管的血流方向是由主動脈流向肺動脈以供應肺血流，因此上下肢血氧一致偏低，不會有差異。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Coarctation of the Aorta；AAP Pulse Oximetry Screening for Critical Congenital Heart Disease。"
   },
   {
    "n": 28,

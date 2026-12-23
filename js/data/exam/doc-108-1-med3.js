@@ -83,7 +83,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
     "後中膈（posterior septum）"
    ],
    "a": 1,
-   "exp": "✅ (B) 預激症候群的旁道定位主要看 V1 的 delta 波與 QRS 主波方向：V1 呈明顯正向（R 波為主）、且下側壁導程 I、aVL 的 delta 波為負向，代表旁道位於「左心室側壁」——這也是最常見的旁道位置。\n❌ (A) 右心室側壁旁道在 V1 呈負向 QRS（類左束支傳導型態），電軸偏左。\n❌ (C) 前中膈旁道在下壁導程（II、III、aVF）delta 波為正向，且 V1 為負向。\n❌ (D) 後中膈旁道的特徵是下壁導程 delta 波「負向」，與本例不符。\n📚 出處：Braunwald's Heart Disease, 12th ed., Ch. Supraventricular Tachyarrhythmias（WPW accessory pathway localization）。",
+   "exp": "✅ (B) 預激症候群的旁道定位主要看 V1 的 delta 波與 QRS 主波方向：本例 V1 即呈明顯正向（R 波為主），代表心室由左側先激動，旁道位於左側，選項中以「左心室側壁」最符合——這也是最常見的旁道位置（典型者高側壁導程 I、aVL 的 delta 波可呈負向或等電位，但本圖並不明顯）。\n❌ (A) 右心室側壁旁道在 V1 呈負向 QRS（類左束支傳導型態），電軸偏左。\n❌ (C) 前中膈旁道在下壁導程（II、III、aVF）delta 波為正向，且 V1 為負向。\n❌ (D) 後中膈旁道的特徵是下壁導程 delta 波「負向」，且 V1 多為負向或等電位、到 V2 才轉為 R 波為主；本例 V1 就已是 R 波為主，較支持左側壁。\n📚 出處：Braunwald's Heart Disease, 12th ed., Ch. Supraventricular Tachyarrhythmias（WPW accessory pathway localization）。",
    "fig": "img/q/108030_302_11_5.webp"
   },
   {
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
     "發燒（fever）"
    ],
    "a": 2,
-   "exp": "✅ (C) 在各項闌尾炎的臨床表現中，「右下腹疼痛」的敏感度最高（文獻報告約 0.8–0.9 以上），幾乎所有闌尾炎病人都會出現——敏感度高代表沒有它時可大幅降低此診斷的可能。\n❌ (A) 腰大肌徵象特異度高但敏感度低（僅約 0.15–0.2），只有後腹膜位置的闌尾發炎才會出現。\n❌ (B) 轉移痛的特異度不錯，但敏感度約 0.5–0.6，不少病人並沒有典型的疼痛轉移。\n❌ (D) 發燒在早期闌尾炎常常沒有（本例即無發燒），敏感度最低。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Acute Appendicitis；JAMA Rational Clinical Examination: Does This Patient Have Appendicitis?。"
+   "exp": "✅ (C) 在各項闌尾炎的臨床表現中，「右下腹疼痛」的敏感度最高（文獻報告約 0.8–0.9 以上），幾乎所有闌尾炎病人都會出現——敏感度高代表沒有它時可大幅降低此診斷的可能。\n❌ (A) 腰大肌徵象特異度高但敏感度低（僅約 0.15–0.2），只有後腹膜位置的闌尾發炎才會出現。\n❌ (B) 轉移痛的特異度不錯，但敏感度約 0.5–0.6，不少病人並沒有典型的疼痛轉移。\n❌ (D) 發燒在早期闌尾炎常常沒有（本例即無發燒），敏感度約 0.67，仍低於右下腹痛。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Acute Appendicitis；JAMA Rational Clinical Examination: Does This Patient Have Appendicitis?。"
   },
   {
    "n": 79,

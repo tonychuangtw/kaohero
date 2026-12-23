@@ -83,7 +83,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
     "B細胞與成熟之T細胞"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：抗體與 TCR 基因重排具細胞專一性；B 細胞與巨噬細胞均非 T 細胞，不會發生 TCR 基因重排，故保有 TCR 胚原序列表（germline sequence）。\n❌ (B) 活化之 T 細胞已發生 TCR 基因重排，不具 germline sequence；NK 細胞亦然。\n❌ (C) naïve T 細胞已重排 TCR 基因，僅漿細胞屬 B 系列亦無 germline TCR。\n❌ (D) 成熟之 T 細胞已完成 TCR 重排，不保有 germline 序列。\n📚 出處：Abbas Cellular and Molecular Immunology T 細胞發育與 TCR 基因重排章節。"
+   "exp": "✅ (A) 說明：抗體與 TCR 基因重排具細胞專一性；B 細胞與巨噬細胞均非 T 細胞，不會發生 TCR 基因重排，故保有 TCR 胚原序列（germline sequence）。\n❌ (B) 活化之 T 細胞已發生 TCR 基因重排，不具 germline sequence；NK 細胞不重排 TCR 基因，仍保有 germline 序列，故並非兩者皆具有。\n❌ (C) naïve T 細胞已重排 TCR 基因；漿細胞屬 B 細胞系，只重排免疫球蛋白基因，TCR 基因仍為 germline 序列，故並非兩者皆具有。\n❌ (D) 成熟之 T 細胞已完成 TCR 重排，不保有 germline 序列。\n📚 出處：Abbas Cellular and Molecular Immunology T 細胞發育與 TCR 基因重排章節。"
   },
   {
    "n": 6,
@@ -294,7 +294,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
     "②③⑤"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：原致癌基因轉變為致癌基因的常見機制包括基因突變（mutation）、染色體轉位（translocation）與基因放大（amplification），即①②⑤。\n❌ (A) 含③乙醯化，屬表觀修飾而非致癌基因活化之主要基因變化。\n❌ (B) ③④皆非主要活化機制。\n❌ (D) ②雖正確，但③④非標準機制，組合不符。\n📚 出處：Robbins Basic Pathology 腫瘤分子基礎章節（proto-oncogene 活化機制：mutation、translocation、amplification）。"
+   "exp": "✅ (C) 說明：原致癌基因轉變為致癌基因的常見機制包括基因突變（mutation）、染色體轉位（translocation）與基因放大（amplification），即①②⑤。\n❌ (A) 含③乙醯化，屬表觀修飾而非致癌基因活化之主要基因變化。\n❌ (B) ③④皆非主要活化機制。\n❌ (D) ②⑤雖正確，但③乙醯化非主要活化機制，且漏列①突變，組合不符。\n📚 出處：Robbins Basic Pathology 腫瘤分子基礎章節（proto-oncogene 活化機制：mutation、translocation、amplification）。"
   },
   {
    "n": 21,
@@ -308,7 +308,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
     "寄生蟲"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：萊姆病（Lyme disease）由伯氏疏螺旋體（Borrelia burgdorferi）引起，為螺旋體類細菌，經硬蜱叮咬傳播，故屬細菌感染。\n❌ (B) 病原為螺旋體（細菌），非病毒，病毒性疾病如日本腦炎才是蜱媒病毒。\n❌ (C) 黴菌感染如組織漿菌症，與硬蜱傳播無關。\n❌ (D) 寄生蟲如瘧疾原蟲、梨形蟲，萊姆病並非寄生蟲所致。\n📚 出處：Mandell《Principles and Practice of Infectious Diseases》Lyme Disease 章節；CDC 萊姆病病原說明。"
+   "exp": "✅ (A) 說明：萊姆病（Lyme disease）由伯氏疏螺旋體（Borrelia burgdorferi）引起，為螺旋體類細菌，經硬蜱叮咬傳播，故屬細菌感染。\n❌ (B) 病原為螺旋體（細菌），非病毒；經蜱傳播的病毒性疾病為蜱媒腦炎（tick-borne encephalitis）等。\n❌ (C) 黴菌感染如組織漿菌症，與硬蜱傳播無關。\n❌ (D) 寄生蟲如瘧疾原蟲、梨形蟲，萊姆病並非寄生蟲所致。\n📚 出處：Mandell《Principles and Practice of Infectious Diseases》Lyme Disease 章節；CDC 萊姆病病原說明。"
   },
   {
    "n": 22,
@@ -392,7 +392,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
     "塵蟎在臺灣是常見的過敏原"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：多數過敏原為分子量 10–40 kDa 的蛋白質或醣蛋白，且不少具酵素活性（如塵蟎 Der p 1 為半胱胺酸蛋白酶、花粉 Profilin 等），故「不具酵素活性」敘述錯誤。\n❌ (A) 過敏原確實是能誘發 IgE 媒介過敏反應的抗原，敘述正確。\n❌ (B) 可經吸入、食入、注射、接觸等途徑進入體內，敘述正確。\n❌ (D) 臺灣高溫潮濕，塵蟎為最常見的吸入性過敏原，敘述正確。\n📚 出處：Robbins Basic Pathology 過敏反應章節；Janeway's Immunobiology 第 14 章 IgE 與過敏原特性。"
+   "exp": "✅ (C) 說明：多數過敏原為分子量 10–40 kDa 的蛋白質或醣蛋白，且不少具酵素活性（如塵蟎 Der p 1 為半胱胺酸蛋白酶、蜂毒的磷脂酶 A2 等），故「不具酵素活性」敘述錯誤。\n❌ (A) 過敏原確實是能誘發 IgE 媒介過敏反應的抗原，敘述正確。\n❌ (B) 可經吸入、食入、注射、接觸等途徑進入體內，敘述正確。\n❌ (D) 臺灣高溫潮濕，塵蟎為最常見的吸入性過敏原，敘述正確。\n📚 出處：Robbins Basic Pathology 過敏反應章節；Janeway's Immunobiology 第 14 章 IgE 與過敏原特性。"
   },
   {
    "n": 28,
@@ -490,7 +490,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
     "IL-2可以活化樹突狀細胞的活性"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：IL-2 主要促進 T 細胞（尤其 CD8 與 CD4）增殖與活化，並非直接活化樹突狀細胞；樹突狀細胞活化多靠 IL-12、IFN-γ、TNF 等。故 D 敘述錯誤。\n❌ (A) TNF-α 可誘導腫瘤血管栓塞造成壞死，亦可促進腫瘤血管新生與生長，敘述正確。\n❌ (B) IL-12 驅動 naive T 細胞向 Th1 分化並增強 IFN-γ 產生，敘述正確。\n❌ (C) IFN-γ 可增強 NK 與 CTL 之毒殺活性，敘述正確。\n📚 出處：Janeway's Immunobiology 第 15 章腫瘤免疫；Abbas《Cellular and Molecular Immunology》細胞激素功能表。"
+   "exp": "✅ (D) 說明：IL-2 主要促進 T 細胞（尤其 CD8 與 CD4）增殖與活化，並非直接活化樹突狀細胞；樹突狀細胞活化多靠 TLR 配體、CD40L、IFN-γ、TNF 等。故 D 敘述錯誤。\n❌ (A) TNF-α 可誘導腫瘤血管栓塞造成壞死，亦可促進腫瘤血管新生與生長，敘述正確。\n❌ (B) IL-12 驅動 naive T 細胞向 Th1 分化並增強 IFN-γ 產生，敘述正確。\n❌ (C) IFN-γ 可增強 NK 與 CTL 之毒殺活性，敘述正確。\n📚 出處：Janeway's Immunobiology 第 15 章腫瘤免疫；Abbas《Cellular and Molecular Immunology》細胞激素功能表。"
   },
   {
    "n": 35,
@@ -547,7 +547,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
    ],
    "a": 1,
    "fig": "img/q/108100_308_66_38.webp",
-   "exp": "✅ (B) 說明：Ouchterlony 雙向免疫擴散中，中央孔為抗原（重組 C 蛋白），周圍孔為待測抗體；每一種特異性不同的抗體與抗原在等價帶結合，就會形成一條獨立的沉澱線。因此「沉澱線條數＝該檢體中可辨識 C 的抗體特異性種類數」。圖中 3 號孔與 C 之間只出現一條沉澱線，代表其中只有單一特異性（一株）的抗 C 抗體，符合題意。\n❌ (A) 1 號孔與中央 C 孔之間未見沉澱線，表示該檢體不含可辨識 C 的抗體（或濃度過低無法形成可見沉澱），不是「僅含一株」。\n❌ (C) 4 號孔同樣看不到任何沉澱線，判讀為陰性，無抗 C 抗體可言。\n❌ (D) 5 號孔與 C 之間可見兩條各自獨立的沉澱線，代表至少含有兩株辨識不同抗原決定位的抗體，不符合「僅含一株」。\n📚 出處：臨床免疫學 抗原抗體沉澱反應章節（Ouchterlony 雙向免疫擴散法：沉澱線數目與抗體特異性、identity／non-identity 圖形判讀）。"
+   "exp": "✅ (B) 說明：Ouchterlony 雙向免疫擴散中，中央孔為抗原（重組 C 蛋白），周圍孔為待測抗體；每一種特異性不同的抗體與抗原在等價帶結合，就會形成一條獨立的沉澱線。因此「沉澱線條數＝該檢體中可辨識 C 的抗體特異性種類數」。圖中 3 號孔與 C 之間只出現一條沉澱線，代表其中只有單一特異性（一株）的抗 C 抗體，符合題意。\n❌ (A) 1 號孔與中央 C 孔之間可見兩條沉澱線，代表至少含有兩種可辨識 C 的抗體，不是「僅含一株」。\n❌ (C) 4 號孔與 C 之間同樣可見兩條沉澱線，代表至少含有兩種抗體，不符合「僅含一株」。\n❌ (D) 5 號孔與 C 之間未見沉澱線，判讀為陰性，表示該檢體不含可辨識 C 的抗體（或濃度過低無法形成可見沉澱）。\n📚 出處：臨床免疫學 抗原抗體沉澱反應章節（Ouchterlony 雙向免疫擴散法：沉澱線數目與抗體特異性、identity／non-identity 圖形判讀）。"
   },
   {
    "n": 39,

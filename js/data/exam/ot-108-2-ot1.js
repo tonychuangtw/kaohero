@@ -126,7 +126,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot1'] = {
     "恥骨聯合（pubic symphysis）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：恥骨聯合由纖維軟骨盤連接，屬軟骨關節（secondary cartilaginous joint），不具關節腔，非滑液關節。\n❌ (A) 髖關節為杵臼型滑液關節，有滑膜與關節腔。\n❌ (B) 膝關節為樞紐型滑液關節，具關節腔與滑膜。\n❌ (C) 蹠趾關節為滑液關節，屬球窩型。\n📚 出處：Moore《Clinically Oriented Anatomy》關節分類章節；軟骨關節與滑液關節之別。"
+   "exp": "✅ (D) 說明：恥骨聯合由纖維軟骨盤連接，屬軟骨關節（secondary cartilaginous joint），不具關節腔，非滑液關節。\n❌ (A) 髖關節為杵臼型滑液關節，有滑膜與關節腔。\n❌ (B) 膝關節為樞紐型滑液關節，具關節腔與滑膜。\n❌ (C) 蹠趾關節為滑液關節，屬髁狀（橢圓）型。\n📚 出處：Moore《Clinically Oriented Anatomy》關節分類章節；軟骨關節與滑液關節之別。"
   },
   {
    "n": 9,

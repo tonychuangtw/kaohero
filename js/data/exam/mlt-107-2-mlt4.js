@@ -127,7 +127,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt4'] = {
    "needfig": true,
    "fig": "img/q/107100_308_66_8.webp",
    "a": 1,
-   "exp": "✅ (B) 說明：Ag xy 與 Ag xz 共有抗原決定位 x，但 xy 另有 y。抗體池為 Ab x＋Ab y：Ag xy 同時被兩種抗體沉澱，Ag xz 只被 Ab x 沉澱，屬「部分相同（partial identity）」。兩條沉澱線會在中間會合，但 Ag xy 因多出的 anti-y 未被對側抗原耗盡，會越過會合點向 Ag xz 側延伸出一根骨刺（spur），即 B 圖的形狀，故選 B。\n❌ (A) 平滑連續、毫無骨刺的弧線代表「完全相同（identity）」，意即兩孔抗原的決定位完全一致；本題 xy 帶有 xz 沒有的 y，不會呈現這種完全融合。\n❌ (C) 兩線在中央會合成 V 形而沒有骨刺，同樣屬完全融合的 identity 圖形，無法表現多出的 y 決定位被 anti-y 另外沉澱的現象。\n❌ (D) 兩條沉澱線彼此完全交叉成 X 形代表「非相同（non-identity）」，用於兩抗原毫無共同決定位時；xy 與 xz 共有 x，必定部分融合，不會完全交叉。\n📚 出處：臨床免疫學－Ouchterlony 雙向免疫擴散法，沉澱線三型（identity 融合弧、partial identity 帶 spur、non-identity 交叉）。"
+   "exp": "✅ (B) 說明：Ag xy 與 Ag xz 共有抗原決定位 x，但 xy 另有 y。抗體池為 Ab x＋Ab y：Ag xy 同時被兩種抗體沉澱，Ag xz 只被 Ab x 沉澱，屬「部分相同（partial identity）」。兩條沉澱線會在中間會合，但 Ag xy 因多出的 anti-y 未被對側抗原耗盡，會越過會合點向 Ag xz 側延伸出一根骨刺（spur），即 B 圖的形狀，故選 B。\n❌ (A) 平滑連續、毫無骨刺的弧線代表「完全相同（identity）」，意即兩孔抗原的決定位完全一致；本題 xy 帶有 xz 沒有的 y，不會呈現這種完全融合。\n❌ (C) 圖 C 也有骨刺，但方向相反：是 Ag xz 側的沉澱線越過會合點、指向 Ag xy 孔，代表 xz 有多出的決定位被抗體沉澱；本題抗體只有抗 x 與抗 y，沒有抗 z，不會出現這種骨刺。\n❌ (D) 兩條沉澱線彼此完全交叉成 X 形代表「非相同（non-identity）」，用於兩抗原毫無共同決定位時；xy 與 xz 共有 x，必定部分融合，不會完全交叉。\n📚 出處：臨床免疫學－Ouchterlony 雙向免疫擴散法，沉澱線三型（identity 融合弧、partial identity 帶 spur、non-identity 交叉）。"
   },
   {
    "n": 9,
@@ -675,7 +675,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt4'] = {
     "0.22µm filter"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：西方墨點法在膠體電泳分離蛋白後，須以電轉印（electroblotting）將蛋白質轉移至硝化纖維膜（nitrocellulose filter）或 PVDF 膜上，再進行抗體偵測。\n❌ (B) HEPA filter 為高效過濾空氣微粒之濾材，非蛋白質轉印膜。\n❌ (C) cellulose acetate paper 用於電泳或血液抹片等，不作為西方墨點法的轉印膜。\n❌ (D) 0.22 µm filter 為滅菌過濾用濾膜，孔徑過大無法固定蛋白質。\n📚 出處：分子生物學技術教科書 Western blot 操作流程；Clinical Microbiology Procedures Handbook 免疫墨點法章節。"
+   "exp": "✅ (A) 說明：西方墨點法在膠體電泳分離蛋白後，須以電轉印（electroblotting）將蛋白質轉移至硝化纖維膜（nitrocellulose filter）或 PVDF 膜上，再進行抗體偵測。\n❌ (B) HEPA filter 為高效過濾空氣微粒之濾材，非蛋白質轉印膜。\n❌ (C) cellulose acetate paper 用於電泳的支持介質，不作為西方墨點法的轉印膜。\n❌ (D) 0.22 µm filter 指的是滅菌過濾用濾膜，只標明孔徑而非材質；蛋白質能否固定取決於膜材質的吸附力（如硝化纖維、PVDF），不是孔徑。\n📚 出處：分子生物學技術教科書 Western blot 操作流程；Clinical Microbiology Procedures Handbook 免疫墨點法章節。"
   },
   {
    "n": 48,
@@ -689,7 +689,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt4'] = {
     "MDCK"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：初級細胞（primary cells）指直接由動物組織取得、未經次培養永生化的細胞，monkey kidney tissue 即屬此類。\n❌ (A) MRC-5 為人類肺纖維母細胞株，已建立為可連續繼代的細胞株（cell line）。\n❌ (B) A549 為人類肺腺癌衍生之連續細胞株。\n❌ (D) MDCK 為狗腎上皮連續細胞株。\n📚 出處：病毒學實驗室細胞培養章節（primary cell culture 與 continuous cell line 之差別）。"
+   "exp": "✅ (C) 說明：初級細胞（primary cells）指直接由動物組織取得、未經次培養永生化的細胞，monkey kidney tissue 即屬此類。\n❌ (A) MRC-5 為人類胚胎肺纖維母細胞，屬二倍體（半連續）細胞株，只能繼代有限次數，已非直接取自組織的初級細胞。\n❌ (B) A549 為人類肺腺癌衍生之連續細胞株。\n❌ (D) MDCK 為狗腎上皮連續細胞株。\n📚 出處：病毒學實驗室細胞培養章節（primary cell culture 與 continuous cell line 之差別）。"
   },
   {
    "n": 49,
@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt4'] = {
     "pap smear"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Papillomavirus 血清型繁多且難以體外培養，分型主要依 L1 基因核酸序列，以 polymerase chain reaction（PCR）增幅後定序或基因分型。\n❌ (A) 免疫螢光法因 HPV 型別間交叉反應與無合適抗體，無法可靠分型。\n❌ (B) ELISA 測抗體無法區分 HPV 型別。\n❌ (D) Pap smear 為子宮頸抹片細胞學檢查，不是病毒分型方法。\n📚 出處：Fields Virology Papillomaviridae 章節（L1 基因分型）；分子診斷學 HPV 分型方法。"
+   "exp": "✅ (C) 說明：Papillomavirus 基因型繁多且難以體外培養，分型主要依 L1 基因核酸序列，以 polymerase chain reaction（PCR）增幅後定序或基因分型。\n❌ (A) 免疫螢光法因 HPV 型別間交叉反應與無合適抗體，無法可靠分型。\n❌ (B) ELISA 測抗體無法區分 HPV 型別。\n❌ (D) Pap smear 為子宮頸抹片細胞學檢查，不是病毒分型方法。\n📚 出處：Fields Virology Papillomaviridae 章節（L1 基因分型）；分子診斷學 HPV 分型方法。"
   },
   {
    "n": 62,
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt4'] = {
     "病毒顆粒的成熟需要蛋白酶（protease）的幫助"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：HIV-1 的基因體是兩條單股「正向」（positive-sense）RNA，故「單股負向 RNA」的敘述錯誤。正股 RNA 可直接作為 mRNA 轉譯病毒蛋白。\n❌ (A) HIV-1 進入細胞的主要受體為 CD4，並需 CCR5 或 CXCR4 作為輔受體，敘述正確。\n❌ (C) 依使用輔受體的不同（tropism），可分為 R5（用 CCR5）、X4（用 CXCR4）與 R5/X4 雙趨性病毒，敘述正確。\n❌ (D) 病毒顆粒成熟需病毒蛋白酶（protease）切割 Gag-Pol 前驅蛋白，故蛋白酶是抗 HIV 藥物的重要標的，敘述正確。\n📚 出處：Murray《Medical Microbiology》HIV 章節；Fields Virology Retroviridae。"
+   "exp": "✅ (B) 說明：HIV-1 的基因體是兩條單股「正向」（positive-sense）RNA，故「單股負向 RNA」的敘述錯誤。但它進入細胞後並不直接作為 mRNA 轉譯，而是先由反轉錄酶轉成雙股 DNA，嵌入宿主染色體後再轉錄出病毒 mRNA。\n❌ (A) HIV-1 進入細胞的主要受體為 CD4，並需 CCR5 或 CXCR4 作為輔受體，敘述正確。\n❌ (C) 依使用輔受體的不同（tropism），可分為 R5（用 CCR5）、X4（用 CXCR4）與 R5/X4 雙趨性病毒，敘述正確。\n❌ (D) 病毒顆粒成熟需病毒蛋白酶（protease）切割 Gag-Pol 前驅蛋白，故蛋白酶是抗 HIV 藥物的重要標的，敘述正確。\n📚 出處：Murray《Medical Microbiology》HIV 章節；Fields Virology Retroviridae。"
   },
   {
    "n": 69,

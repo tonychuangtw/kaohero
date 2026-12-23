@@ -238,7 +238,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
     "antigen split"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：早期血清學方法將某些 HLA 抗原視為單一抗原，後來發現同一抗原其實可再區分為 2～3 個相鄰的次抗原，此現象稱為 antigen split（抗原分裂），例如 HLA-A9 split 為 A23、A24。\n❌ (A) antigen share 指不同抗原間共享表位，非此現象。\n❌ (B) antigen draft 非免疫學通用名詞。\n❌ (C) antigen shift 指病毒抗原漂移（antigenic drift），與 HLA 分型無關。\n📚 出處：臨床組織相容性與 HLA 分型教材（HLA antigen split 概念，如 A9→A23/A24）；Tissue Antigens/HLA 命名學。"
+   "exp": "✅ (D) 說明：早期血清學方法將某些 HLA 抗原視為單一抗原，後來發現同一抗原其實可再區分為 2～3 個相鄰的次抗原，此現象稱為 antigen split（抗原分裂），例如 HLA-A9 split 為 A23、A24。\n❌ (A) antigen share 指不同抗原間共享表位，非此現象。\n❌ (B) antigen draft 非免疫學通用名詞。\n❌ (C) antigen shift 指病毒的抗原移型（如 A 型流感病毒基因片段重配造成表面抗原大幅改變），與點突變累積的抗原漂移（antigenic drift）不同，兩者皆與 HLA 分型無關。\n📚 出處：臨床組織相容性與 HLA 分型教材（HLA antigen split 概念，如 A9→A23/A24）；Tissue Antigens/HLA 命名學。"
   },
   {
    "n": 17,
@@ -406,7 +406,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
     "放射線免疫法（radioimmunoassay）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：免疫凝集法（agglutination）需抗原抗體形成可見凝集，靈敏度最低（約 10⁵–10⁶ 分子/mL），常需較高濃度抗體或抗原才能判讀。\n❌ (B) 酵素免疫法（EIA）以酵素放大訊號，靈敏度約 10⁻⁹–10⁻¹² g/mL，遠優於凝集法。\n❌ (C) 化學冷光免疫法（CLIA）訊號放大效果佳，靈敏度可達 10⁻¹² g/mL 以上。\n❌ (D) 放射線免疫法（RIA）以放射性同位素標記，靈敏度極高（10⁻¹² g/mL），為早期高靈敏度代表。\n📚 出處：Tietz Clinical Chemistry 免疫分析章節；Abbas 免疫學技術（免疫分析靈敏度比較）。"
+   "exp": "✅ (A) 說明：免疫凝集法（agglutination）需抗原抗體形成可見凝集，沒有標記物放大訊號，靈敏度最低，常需較高濃度抗體或抗原才能判讀。\n❌ (B) 酵素免疫法（EIA）以酵素放大訊號，靈敏度約 10⁻⁹–10⁻¹² g/mL，遠優於凝集法。\n❌ (C) 化學冷光免疫法（CLIA）訊號放大效果佳，靈敏度可達 10⁻¹² g/mL 以上。\n❌ (D) 放射線免疫法（RIA）以放射性同位素標記，靈敏度極高（10⁻¹² g/mL），為早期高靈敏度代表。\n📚 出處：Tietz Clinical Chemistry 免疫分析章節；Abbas 免疫學技術（免疫分析靈敏度比較）。"
   },
   {
    "n": 29,
@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
     "Poxviridae"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Poxviridae（痘病毒）是唯一完全在宿主細胞質內複製的 DNA 病毒，攜帶自身 DNA 聚合酶與 RNA 聚合酶，不需進入細胞核。\n❌ (A) Hepadnaviridae（B 型肝炎病毒）基因體為部分雙股 DNA，需進入細胞核轉錄成 cccDNA 與 mRNA 才能複製。\n❌ (B) Orthomyxoviridae（流感病毒）為分節負股 RNA 病毒，轉錄與複製在細胞核內進行（cap-snatching 亦在核內）。\n❌ (C) Retroviridae（反轉錄病毒）反轉錄後的雙股 DNA 需進入細胞核整合至宿主基因體。\n📚 出處：Fields Virology 痘病毒科章節（cytoplasmic DNA virus replication）；Murray Medical Microbiology 病毒分類與複製。"
+   "exp": "✅ (D) 說明：Poxviridae（痘病毒）是唯一完全在宿主細胞質內複製的 DNA 病毒，攜帶自身 DNA 聚合酶與 RNA 聚合酶，不需進入細胞核。\n❌ (A) Hepadnaviridae（B 型肝炎病毒）基因體為部分雙股 DNA，需進入細胞核修補成 cccDNA，再以其為模板轉錄出 mRNA 與前基因體 RNA 才能複製。\n❌ (B) Orthomyxoviridae（流感病毒）為分節負股 RNA 病毒，轉錄與複製在細胞核內進行（cap-snatching 亦在核內）。\n❌ (C) Retroviridae（反轉錄病毒）反轉錄後的雙股 DNA 需進入細胞核整合至宿主基因體。\n📚 出處：Fields Virology 痘病毒科章節（cytoplasmic DNA virus replication）；Murray Medical Microbiology 病毒分類與複製。"
   },
   {
    "n": 43,
@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
     "hepatitis B virus"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Kaposi's sarcoma-associated herpesvirus（KSHV/HHV-8）屬疱疹病毒，基因體約 140–170 kb 的雙股 DNA，為四者中最長。\n❌ (A) Parvovirus 為單股線狀 DNA，基因體僅約 5 kb，是已知 DNA 病毒中最小。\n❌ (C) JC virus 屬 Polyomaviridae，環狀雙股 DNA 約 5 kb。\n❌ (D) Hepatitis B virus 為部分雙股環狀 DNA，約 3.2 kb，最小之一。\n📚 出處：Fields Virology 疱疹病毒科與小 DNA 病毒科基因體大小比較；Murray Medical Microbiology 病毒分類表。"
+   "exp": "✅ (B) 說明：Kaposi's sarcoma-associated herpesvirus（KSHV/HHV-8）屬疱疹病毒，基因體約 140–170 kb 的雙股 DNA，為四者中最長。\n❌ (A) Parvovirus 為單股線狀 DNA，基因體僅約 5 kb，屬小型 DNA 病毒。\n❌ (C) JC virus 屬 Polyomaviridae，環狀雙股 DNA 約 5 kb。\n❌ (D) Hepatitis B virus 為部分雙股環狀 DNA，約 3.2 kb，最小之一。\n📚 出處：Fields Virology 疱疹病毒科與小 DNA 病毒科基因體大小比較；Murray Medical Microbiology 病毒分類表。"
   },
   {
    "n": 46,
@@ -701,7 +701,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
     "vif"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Lamivudine（3TC）為核苷酸類似物，作用標的為反轉錄酶，其抗藥性突變主要發生於 pol 基因所編碼的反轉錄酶（如 M184V），故點突變在 pol 基因。\n❌ (A) gag 基因編碼核心結構蛋白（p17、p24 等），與 3TC 抗藥性無關。\n❌ (B) env 基因編碼 gp120／gp41 套膜醣蛋白，與進入抑制劑相關，非 3TC 標的。\n❌ (D) vif 為輔助基因，影響病毒感染力，非核苷酸類似物抗藥標的。\n📚 出處：Mandell Principles and Practice of Infectious Diseases 抗反轉錄病毒藥物與抗藥性章節；HIV-1 pol M184V 突變文獻。"
+   "exp": "✅ (C) 說明：Lamivudine（3TC）為核苷類似物（nucleoside analog），作用標的為反轉錄酶，其抗藥性突變主要發生於 pol 基因所編碼的反轉錄酶（如 M184V），故點突變在 pol 基因。\n❌ (A) gag 基因編碼核心結構蛋白（p17、p24 等），與 3TC 抗藥性無關。\n❌ (B) env 基因編碼 gp120／gp41 套膜醣蛋白，與進入抑制劑相關，非 3TC 標的。\n❌ (D) vif 為輔助基因，影響病毒感染力，非核苷類似物抗藥標的。\n📚 出處：Mandell Principles and Practice of Infectious Diseases 抗反轉錄病毒藥物與抗藥性章節；HIV-1 pol M184V 突變文獻。"
   },
   {
    "n": 50,
@@ -883,7 +883,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
     "引發之免疫反應可能導致關節炎等症狀"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：B19 細小病毒主要經由呼吸道飛沫及血液（輸血、母子垂直）傳染，並非糞口途徑，故敘述錯誤。\n❌ (B) B19 對紅血球生成母細胞（erythroid progenitor）上的 P 抗原（globoside）具高度親和性，感染後造成細胞死亡與溶血危象。\n❌ (C) 孕婦感染可經胎盤垂直傳染胎兒，造成胎兒水腫、死胎。\n❌ (D) 感染後免疫複合物沉積可引發關節炎、皮疹等症狀。\n📚 出處：Murray Medical Microbiology 病毒學章節 Parvovirus B19；Fields Virology「Parvoviridae」。"
+   "exp": "✅ (A) 說明：B19 細小病毒主要經由呼吸道飛沫及血液（輸血、母子垂直）傳染，並非糞口途徑，故敘述錯誤。\n❌ (B) B19 對紅血球生成母細胞（erythroid progenitor）上的 P 抗原（globoside）具高度親和性，感染後造成細胞死亡，使紅血球生成暫停，慢性溶血性貧血患者可出現再生不良危象（aplastic crisis）。\n❌ (C) 孕婦感染可經胎盤垂直傳染胎兒，造成胎兒水腫、死胎。\n❌ (D) 感染後免疫複合物沉積可引發關節炎、皮疹等症狀。\n📚 出處：Murray Medical Microbiology 病毒學章節 Parvovirus B19；Fields Virology「Parvoviridae」。"
   },
   {
    "n": 63,
@@ -939,7 +939,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
     "水痘病毒（varicella-zoster virus）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：人類乳突病毒（HPV）為 DNA 腫瘤病毒，高危險型（如 16、18 型）與子宮頸癌等惡性腫瘤發生密切相關。\n❌ (A) B19 細小病毒引起第五病、溶血危象，非致癌病毒。\n❌ (B) Norwalk 病毒引起急性腸胃炎，不致癌。\n❌ (D) 水痘帶狀疱疹病毒引起水痘與帶狀疱疹，非人類腫瘤病毒。\n📚 出處：Murray Medical Microbiology 病毒學章節 Papillomavirus 與腫瘤病毒；Robbins Basic Pathology 病毒致癌章節。"
+   "exp": "✅ (C) 說明：人類乳突病毒（HPV）為 DNA 腫瘤病毒，高危險型（如 16、18 型）與子宮頸癌等惡性腫瘤發生密切相關。\n❌ (A) B19 細小病毒引起第五病、再生不良危象（aplastic crisis），非致癌病毒。\n❌ (B) Norwalk 病毒引起急性腸胃炎，不致癌。\n❌ (D) 水痘帶狀疱疹病毒引起水痘與帶狀疱疹，非人類腫瘤病毒。\n📚 出處：Murray Medical Microbiology 病毒學章節 Papillomavirus 與腫瘤病毒；Robbins Basic Pathology 病毒致癌章節。"
   },
   {
    "n": 67,
@@ -995,7 +995,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
     "valganciclovir"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Cidofovir 為核苷酸類似物，本身不須病毒胸苷激酶（thymidine kinase）活化即具活性，可直接作用。\n❌ (B) Ganciclovir 須經病毒 TK 磷酸化活化。\n❌ (C) Acyclovir 須經病毒 TK 磷酸化活化。\n❌ (D) Valganciclovir 為 ganciclovir 前驅藥，仍需病毒 TK 活化。\n📚 出處：Murray Medical Microbiology 抗病毒藥物章節；Goodman & Gilman 藥理學抗病毒藥物。"
+   "exp": "✅ (A) 說明：Cidofovir 為核苷酸類似物，本身已帶一個磷酸基，不須病毒激酶（如胸苷激酶 thymidine kinase、CMV 的 UL97 激酶）活化，只靠宿主細胞激酶即可轉為活性型。\n❌ (B) Ganciclovir 須先經病毒激酶磷酸化活化，在 CMV 為 UL97 蛋白激酶，在 HSV 為病毒 TK。\n❌ (C) Acyclovir 須經病毒 TK 磷酸化活化。\n❌ (D) Valganciclovir 為 ganciclovir 前驅藥，在體內轉成 ganciclovir 後，仍需病毒激酶（CMV 為 UL97）活化。\n📚 出處：Murray Medical Microbiology 抗病毒藥物章節；Goodman & Gilman 藥理學抗病毒藥物。"
   },
   {
    "n": 71,
@@ -1065,7 +1065,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
     "在患者肺部可以偵測到高量的細胞激素（cytokines），例如: IL-6、IL-1等"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：SARS-CoV 臨床診斷以 RT-PCR 偵測病毒核酸為主，病毒培養需高等級實驗室且不作為常規檢驗方法，故敘述錯誤。\n❌ (A) 糞便鼻咽拭子或咽喉拭子為主要送驗檢體。\n❌ (B) 病毒亦可在呼吸道以外檢體（如糞便、尿液）偵測到。\n❌ (D) 患者肺部可見高量細胞激素（IL-6、IL-1 等）造成免疫病理損傷。\n📚 出處：Murray Medical Microbiology 病毒學章節 Coronaviruses；WHO SARS 實驗室檢驗指引。"
+   "exp": "✅ (C) 說明：SARS-CoV 臨床診斷以 RT-PCR 偵測病毒核酸為主，病毒培養需高等級實驗室且不作為常規檢驗方法，故敘述錯誤。\n❌ (A) 鼻咽拭子或咽喉拭子為主要送驗檢體。\n❌ (B) 病毒亦可在呼吸道以外檢體（如糞便、尿液）偵測到。\n❌ (D) 患者肺部可見高量細胞激素（IL-6、IL-1 等）造成免疫病理損傷。\n📚 出處：Murray Medical Microbiology 病毒學章節 Coronaviruses；WHO SARS 實驗室檢驗指引。"
   },
   {
    "n": 76,

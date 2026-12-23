@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
     "（α－/－－）"
    ],
    "a": 3,
-   "exp": "✅ (D) 血色素β4為血紅素H（HbH），由四個β鏈組成，見於三條α基因缺失的HbH病變，基因型為（α－/－－），僅存一個α基因，β鏈過剩而聚合成β4。\n❌ (A) （α－/αα）屬α輕型帶因（silent carrier或輕度α-thalassemia trait），只有兩條α基因缺失，不會大量形成β4。\n❌ (B) （β° / β°）是β-thalassemia major，為β鏈完全無法製造，血中不會有β4。\n❌ (C) （β+ / β+）為β-thalassemia intermedia，β鏈製造減少但方向與β4無關。\n📚 出處：血液學HbH disease與α-thalassemia基因型（α－/－－）之對應。"
+   "exp": "✅ (D) 血色素β4為血紅素H（HbH），由四個β鏈組成，見於三條α基因缺失的HbH病變，基因型為（α－/－－），僅存一個α基因，β鏈過剩而聚合成β4。\n❌ (A) （α－/αα）屬α型海洋性貧血的靜默帶因者（silent carrier），只有一個α基因缺失、仍保留三個，不會大量形成β4。\n❌ (B) （β° / β°）是β-thalassemia major，為β鏈完全無法製造，血中不會有β4。\n❌ (C) （β+ / β+）為β-thalassemia intermedia，β鏈製造減少但方向與β4無關。\n📚 出處：血液學HbH disease與α-thalassemia基因型（α－/－－）之對應。"
   },
   {
    "n": 2,
@@ -153,7 +153,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
     "Sodium citrate"
    ],
    "a": 1,
-   "exp": "✅ (B) 氟化鈉（sodium fluoride）可抑制單核球（monocyte）的nonspecific esterase活性，而白血球（如AML M4/M5）之NSE不被抑制，用以區分單核球與其他細胞來源。\n❌ (A) Sodium chloride無此抑制特異性。\n❌ (C) Sodium bicarbonate為緩衝劑，不具抑制NSE作用。\n❌ (D) Sodium citrate為抗凝劑，與細胞化學染色抑制無關。\n📚 出處：細胞化學染色；NSE染色以NaF抑制試驗區分單核球系。"
+   "exp": "✅ (B) 氟化鈉（sodium fluoride）可抑制單核球（monocyte）的nonspecific esterase活性，故AML M4/M5中單核球系細胞的NSE陽性會被NaF抑制，而非單核球系細胞的NSE反應不被抑制，用以區分單核球與其他細胞來源。\n❌ (A) Sodium chloride無此抑制特異性。\n❌ (C) Sodium bicarbonate為緩衝劑，不具抑制NSE作用。\n❌ (D) Sodium citrate為抗凝劑，與細胞化學染色抑制無關。\n📚 出處：細胞化學染色；NSE染色以NaF抑制試驗區分單核球系。"
   },
   {
    "n": 11,
@@ -251,7 +251,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
     "0～4歲的幼兒得到的機率逐年降低"
    ],
    "a": 0,
-   "exp": "✅ (A) 依題圖統計結果，0～4歲年齡層的發生率曲線最高，顯示幼兒得到該疾病的機率較高，此為最正確的推論。\n❌ (B) 大於60歲的成人發生率需視圖形判斷，題圖未支持其必然降低。\n❌ (C) 85歲以上機率逐年升高無法由單一年齡層的發生率統計推得。\n❌ (D) 0～4歲幼兒機率逐年降低屬時間趨勢，無法由年齡層發生率圖判定。\n📚 出處：流行病學發生率（incidence）按年齡分布之判讀。",
+   "exp": "✅ (A) 依題圖統計結果，0～4歲年齡層的發生率最高，顯示幼兒得到該疾病的機率較高，此為最正確的推論。\n❌ (B) 圖中60歲以上的發生率大致隨年齡增加而上升，高於20～50歲的青壯年，並非降低。\n❌ (C) 圖中列有三個時期，85歲以上的發生率由約2.9降至約2.4、再降至約1.4（每十萬人），是逐期下降而非升高。\n❌ (D) 0～4歲在前兩個時期約為5.4，1995～1999年升至約6.1（每十萬人），並未逐年降低。\n📚 出處：流行病學發生率（incidence）按年齡分布之判讀。",
    "fig": "img/q/108100_308_22_17.webp"
   },
   {
@@ -449,7 +449,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
     "Factor IX、X"
    ],
    "a": 1,
-   "exp": "✅ (B) 老化血清（aged serum）為血清置室溫數小時後，不穩定的 factor V 與 factor VIII 已自然衰減，故缺乏此二者，常用於凝血校正試驗。\n❌ (A) Factor II、VII 相對穩定，仍存在於老化血清。\n❌ (C) Factor IX 穩定，老化血清仍含 factor IX。\n❌ (D) Factor IX、X 皆相對穩定，不會因老化而明顯喪失。\n📚 出處：Wintrobe's Clinical Hematology 凝固實驗章節；aged serum 作為 factor V/VIII 缺乏試劑之原理。"
+   "exp": "✅ (B) 老化血清（aged serum）為血清置室溫數小時後，不穩定的 factor V 與 factor VIII 已自然衰減，故缺乏此二者，常用於凝血校正試驗。\n❌ (A) Factor II（prothrombin）在凝固過程中已被消耗，血清中確實缺乏；但 factor VII 穩定，仍存在於老化血清，故此組合錯誤。\n❌ (C) Factor IX 穩定，老化血清仍含 factor IX。\n❌ (D) Factor IX、X 皆相對穩定，不會因老化而明顯喪失。\n📚 出處：Wintrobe's Clinical Hematology 凝固實驗章節；aged serum 作為 factor V/VIII 缺乏試劑之原理。"
   },
   {
    "n": 32,
@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
     "②凝集；③凝集"
    ],
    "a": 1,
-   "exp": "✅ (B) A 型分泌型唾液含 A 抗原（可與 anti-A 凝集），不含 B 抗原（②與 anti-B 不凝集），且分泌型唾液同時含 H 抗原（③與 anti-H 不凝集），故只有③不凝集正確。\n❌ (A) ① 對應之反應與 A 型結果不符。\n❌ (C) ② 應不凝集、③ 亦不凝集，此敘述矛盾。\n❌ (D) ② 若凝集即不符 A 型分泌型表現。\n📚 出處：AABB Technical Manual 血型與分泌型物質章節；唾液血型物質檢驗（抑制試驗）。",
+   "exp": "✅ (B) 唾液試驗為凝集抑制試驗：唾液中若有對應的血型物質，會先中和抗血清，之後加入的指示紅血球就不凝集。A 型分泌型唾液含 A 與 H 物質、不含 B 物質，故①不凝集、②凝集、③不凝集，只有「③不凝集」正確。\n❌ (A) 唾液中的 A 物質已中和 anti-A，加入 A cells 後①應不凝集。\n❌ (C) 唾液不含 B 物質，anti-B 未被中和，②應凝集；H 物質已中和 anti-H，③應不凝集，此敘述兩者皆相反。\n❌ (D) ②凝集正確，但唾液中的 H 物質已中和 anti-H，③應不凝集，故此敘述錯誤。\n📚 出處：AABB Technical Manual 血型與分泌型物質章節；唾液血型物質檢驗（抑制試驗）。",
    "fig": "img/q/108100_308_22_41.webp"
   },
   {
@@ -604,7 +604,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
     "病人紅血球以ZZAP處理後，與血清進行自體吸附後再檢測"
    ],
    "a": 3,
-   "exp": "✅ (D) 抗體篩檢陽性且最近三個月未曾輸血，若懷疑自體抗體干擾，可將病人紅血球以 ZZAP 處理（破壞 RBC 表面抗體與抗原）後，與病人自身血清進行自體吸附，移除自體抗體後再檢測，以確認是否另有異體抗體。\n❌ (A) 未做後續鑑定前，不能斷定為不規則異體抗體，且抗體篩檢陽性亦可能是自體抗體或藥物引起。\n❌ (B) 未做自體對照及吸附試驗，無法判定僅有自體抗體而無異體抗體。\n❌ (C) 預溫法主要用於排除低溫型（冷型）抗體，題目未述及冷凝集素干擾，且溫型自體抗體不會因預溫而消失。\n📚 出處：AABB Technical Manual 自體吸附與 ZZAP 處理章節；血庫抗體鑑定流程。",
+   "exp": "✅ (D) 抗體篩檢細胞與自體細胞在室溫皆為 3＋，顯示有自體抗體，可能遮蔽異體抗體；病人最近三個月未曾輸血，可將病人紅血球以 ZZAP 處理（破壞 RBC 表面抗體與抗原）後，與病人自身血清進行自體吸附，移除自體抗體後再檢測，以確認是否另有異體抗體。\n❌ (A) 反應只出現在室溫，37℃ 與 AHG 皆為 0，較符合冷型的 IgM 抗體，而非 IgG。\n❌ (B) 自體細胞陽性表示有自體抗體，但所有篩檢細胞都凝集，異體抗體可能被遮蔽，未做吸附試驗前無法判定無異體抗體。\n❌ (C) 預溫法用於避免冷型抗體干擾；本例只在室溫反應，屬冷型而非溫型自體抗體，且溫型自體抗體不會因預溫而消失。\n📚 出處：AABB Technical Manual 自體吸附與 ZZAP 處理章節；血庫抗體鑑定流程。",
    "fig": "img/q/108100_308_22_42.webp"
   },
   {
@@ -647,7 +647,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
     "嬰兒為B型，母親為AB型"
    ],
    "a": 2,
-   "exp": "✅ (C) 嬰兒血清 anti-B（4＋）且 B cells（1＋），表示嬰兒血中帶有 anti-B，故嬰兒紅血球不帶 B 抗原，且 A1 cells（2＋）示有 anti-A；其血清抗體反應強度符合新生兒由母體被動獲得的 anti-A、anti-B，故嬰兒為 B 型（帶 B 抗原、血清有 anti-A 及 anti-B）。母親抗體篩檢陰性、嬰兒出生兩天即溶血，最可能為母親 O 型（血中 anti-A、anti-B 為 IgG，可通過胎盤）與嬰兒 B 型不合之 ABO HDFN。\n❌ (A) 嬰兒若為 A 型，血清應有 anti-B 而非 anti-A，且 A1 cells 不應陽性。\n❌ (B) 母親 AB 型血中無 anti-A、anti-B，不會造成 ABO HDFN。\n❌ (D) 母親 AB 型無 anti-A、anti-B，無法造成新生兒溶血。\n📚 出處：AABB Technical Manual ABO 血型與新生兒溶血病章節。"
+   "exp": "✅ (C) 嬰兒紅血球與 anti-A 試劑不反應（0）、與 anti-B 試劑反應（4＋），表示紅血球帶 B 抗原而無 A 抗原，為 B 型。嬰兒血清與 A₁ cells（2＋）、B cells（1＋）皆反應，表示血中有 anti-A 與 anti-B；新生兒尚未自行製造這些抗體，應來自母體。母親抗體篩檢陰性，可排除常見不規則抗體，最可能為母親 O 型（IgG 型 anti-A、anti-B 可通過胎盤）與嬰兒 B 型不合之 ABO HDFN。\n❌ (A) 嬰兒紅血球與 anti-A 不反應、與 anti-B 呈 4＋，不可能是 A 型。\n❌ (B) 嬰兒紅血球定型為 B 型而非 A 型；且母親 AB 型血中無 anti-A、anti-B，不會造成 ABO HDFN。\n❌ (D) 母親 AB 型無 anti-A、anti-B，無法造成新生兒溶血。\n📚 出處：AABB Technical Manual ABO 血型與新生兒溶血病章節。"
   },
   {
    "n": 46,
@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
     "有二個β gene deletion"
    ],
    "a": 3,
-   "exp": "✅ (D) Hb H 病（血紅素 H 病）是 α 型血紅素鏈基因缺失所致，通常為三個 α gene deletion（--/-α），並不會涉及 β gene deletion；有兩個 β gene deletion 者屬於 β 型海洋性貧血（如 β-thalassemia trait/minor），故本選項錯誤。\n❌ (A) Hb H（β4 四聚體）電荷與 HbA 不同，在鹼性血色素電泳中呈現 fast-moving band，敘述正確。\n❌ (B) 以 brilliant cresyl blue 進行 supravital stain 時，Hb H 會沉澱於紅血球內形成高爾夫球狀的深色點狀包涵體，敘述正確。\n❌ (C) Hb H 病為三個 α gene deletion，仍保留一個 α gene，敘述正確。\n📚 出處：Hoffbrand, Essential Haematology 海洋性貧血章節；Hb H 病基因型（--/-α）與 supravital stain 包涵體。"
+   "exp": "✅ (D) Hb H 病（血紅素 H 病）是 α 型血紅素鏈基因缺失所致，通常為三個 α gene deletion（--/-α），並不會涉及 β gene deletion；兩個 β gene 皆異常者屬於 β 型海洋性貧血的重型或中間型（β-thalassemia major/intermedia），只有一個異常者才是 trait/minor，故本選項錯誤。\n❌ (A) Hb H（β4 四聚體）電荷與 HbA 不同，在鹼性血色素電泳中呈現 fast-moving band，敘述正確。\n❌ (B) 以 brilliant cresyl blue 進行 supravital stain 時，Hb H 會沉澱於紅血球內形成高爾夫球狀的深色點狀包涵體，敘述正確。\n❌ (C) Hb H 病為三個 α gene deletion，仍保留一個 α gene，敘述正確。\n📚 出處：Hoffbrand, Essential Haematology 海洋性貧血章節；Hb H 病基因型（--/-α）與 supravital stain 包涵體。"
   },
   {
    "n": 64,
@@ -1057,7 +1057,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
     "引起免疫抗體產生，進而活化血小板"
    ],
    "a": 3,
-   "exp": "✅ (D) 肝素引起之血小板減少症（HIT）為免疫機轉：heparin 與 platelet factor 4（PF4）複合物誘發產生 IgG 抗體，抗體-複合物結合至血小板 FcγRIIa 而活化血小板，導致血栓與血小板下降，故選 D。\n❌ (A) heparin 透過 thrombomodulin 活化 thrombin 為抗凝血機轉，與 HIT 致病無關。\n❌ (B) heparin 不與 GPIIb/IIIa 結合，此非 HIT 機轉。\n❌ (C) heparin 與 VWF 結合形成 UL-VWF 非 HIT 致病機轉。\n📚 出處：Hoffbrand, Essential Haematology HIT 章節；heparin-PF4 複合物誘發 IgG 抗體機轉。"
+   "exp": "✅ (D) 肝素引起之血小板減少症（HIT）為免疫機轉：heparin 與 platelet factor 4（PF4）複合物誘發產生 IgG 抗體，抗體-複合物結合至血小板 FcγRIIa 而活化血小板，導致血栓與血小板下降，故選 D。\n❌ (A) heparin 的抗凝血作用是結合 antithrombin 以抑制 thrombin 與 factor Xa，並非透過 thrombomodulin 活化 thrombin，此敘述也不是 HIT 的致病機轉。\n❌ (B) heparin 不與 GPIIb/IIIa 結合，此非 HIT 機轉。\n❌ (C) heparin 與 VWF 結合形成 UL-VWF 非 HIT 致病機轉。\n📚 出處：Hoffbrand, Essential Haematology HIT 章節；heparin-PF4 複合物誘發 IgG 抗體機轉。"
   },
   {
    "n": 75,

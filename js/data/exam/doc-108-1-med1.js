@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
     "主韌帶（cardinal ligamnet）"
    ],
    "a": 3,
-   "exp": "✅ (D) 主韌帶（子宮頸橫韌帶、Mackenrodt 韌帶）由「子宮頸與陰道上段」向兩側連到骨盆側壁，是子宮的主要支持結構，並非連接於子宮「體」的兩側；輸尿管就在它下方跨過子宮動脈。\n❌ (A) 卵巢韌帶由子宮角連到卵巢，位於子宮體外側。\n❌ (B) 子宮圓韌帶自子宮角前下方發出，經鼠蹊管止於大陰唇。\n❌ (C) 闊韌帶是覆蓋子宮兩側並延伸到骨盆側壁的雙層腹膜。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Ch. Pelvis and Perineum（Ligaments of the uterus）。"
+   "exp": "✅ (D) 主韌帶（子宮頸橫韌帶、Mackenrodt 韌帶）由「子宮頸與陰道上段」向兩側連到骨盆側壁，是子宮的主要支持結構，並非連接於子宮「體」的兩側；子宮動脈在子宮頸外側由上方跨過輸尿管（輸尿管走在子宮動脈下方），結紮子宮動脈時要小心別傷到輸尿管。\n❌ (A) 卵巢韌帶由子宮角連到卵巢，位於子宮體外側。\n❌ (B) 子宮圓韌帶自子宮角前下方發出，經鼠蹊管止於大陰唇。\n❌ (C) 闊韌帶是覆蓋子宮兩側並延伸到骨盆側壁的雙層腹膜。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Ch. Pelvis and Perineum（Ligaments of the uterus）。"
   },
   {
    "n": 28,
@@ -797,7 +797,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
     "增加細胞膜上鈉－鈣交換蛋白（Na⁺-Ca²⁺ exchanger）的活性"
    ],
    "a": 2,
-   "exp": "✅ (C) 抑制鈉鉀幫浦（毛地黃的機轉）使細胞內鈉上升，鈉鈣交換蛋白排鈣的驅動力減弱，細胞內與肌漿網儲存的鈣因而增加，收縮力隨之上升。\n❌ (A) 促進肌漿網鈣幫浦會加速把鈣收回儲存池，反而縮短收縮並降低收縮期的細胞質鈣濃度（不過它確實加速「舒張」）。\n❌ (B) 抑制 ryanodine 受體會減少鈣的釋放，收縮力下降。\n❌ (D) 增加鈉鈣交換蛋白活性等於加速把鈣排出細胞，收縮力下降。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Heart Muscle；Katzung Basic & Clinical Pharmacology, 15th ed.（Digitalis）。"
+   "exp": "✅ (C) 抑制鈉鉀幫浦（毛地黃的機轉）使細胞內鈉上升，鈉鈣交換蛋白排鈣的驅動力減弱，細胞內與肌漿網儲存的鈣因而增加，收縮力隨之上升。\n❌ (A) 促進肌漿網鈣幫浦最直接的效果是加速把鈣收回、加快「舒張」；它雖也能增加肌漿網儲鈣而間接加強下一次收縮（β 腎上腺素刺激的機轉之一），但不像抑制鈉鉀幫浦那樣是使細胞內總鈣量增加的典型強心機轉，因此不是最佳答案。\n❌ (B) 抑制 ryanodine 受體會減少鈣的釋放，收縮力下降。\n❌ (D) 增加鈉鈣交換蛋白活性等於加速把鈣排出細胞，收縮力下降。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Heart Muscle；Katzung Basic & Clinical Pharmacology, 15th ed.（Digitalis）。"
   },
   {
    "n": 57,
@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
     "帶有四個淨電荷"
    ],
    "a": 2,
-   "exp": "✅ (C) 等電點的定義就是「分子帶正電與帶負電的基團剛好抵消、淨電荷為零」的 pH；此時分子在電場中不移動、溶解度最低（容易沉澱，這也是等電點沉澱純化蛋白質的原理）。\n❌ (A) 兩端皆帶正電只出現在強酸環境。\n❌ (B) 淨電荷為零不等於「每個基團都不帶電」——實際上是正負電荷數目相等而互相抵消。\n❌ (D) 帶四個淨電荷就不是等電點。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Amino Acids, Peptides, and Proteins（Isoelectric point）。"
+   "exp": "✅ (C) 等電點的定義就是「分子帶正電與帶負電的基團剛好抵消、淨電荷為零」的 pH；此時分子在電場中不移動、溶解度最低（容易沉澱，這也是等電點沉澱純化蛋白質的原理）。\n❌ (A) 羧基只會是帶負電的 –COO⁻ 或不帶電的 –COOH，不會帶正電；即使在強酸環境，也只有胺基末端（–NH3⁺）帶正電。\n❌ (B) 淨電荷為零不等於「每個基團都不帶電」——實際上是正負電荷數目相等而互相抵消。\n❌ (D) 帶四個淨電荷就不是等電點。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Amino Acids, Peptides, and Proteins（Isoelectric point）。"
   },
   {
    "n": 75,

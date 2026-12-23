@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "Embden-Meyerhof pathway"
    ],
    "a": 3,
-   "exp": "✅ (D) 紅血球葡萄糖代謝約 90% 走 Embden-Meyerhof pathway（無氧糖解），產生 ATP 以維持細胞膜幫浦與細胞功能。\n❌ (A) Luebering-Rapoport shunt 為糖解分支，調節 2,3-BPG 濃度，產 ATP 極少。\n❌ (B) Methemoglobin reductase pathway 負責將變性血紅素還原，不主產 ATP。\n❌ (C) Hexose monophosphate shunt 產生 NADPH 以維持 glutathione 抗氧化，供能占比約 10%。\n📚 出處：Williams Hematology 紅血球代謝章節；Embden-Meyerhof pathway 產能占比。"
+   "exp": "✅ (D) 紅血球葡萄糖代謝約 90% 走 Embden-Meyerhof pathway（無氧糖解），產生 ATP 以維持細胞膜幫浦與細胞功能。\n❌ (A) Luebering-Rapoport shunt 為糖解分支，調節 2,3-BPG 濃度，產 ATP 極少。\n❌ (B) Methemoglobin reductase pathway 負責將變性血紅素還原，不主產 ATP。\n❌ (C) Hexose monophosphate shunt 產生 NADPH 以維持 glutathione 抗氧化，約代謝 10% 的葡萄糖，但不產生 ATP。\n📚 出處：Williams Hematology 紅血球代謝章節；Embden-Meyerhof pathway 產能占比。"
   },
   {
    "n": 7,
@@ -434,7 +434,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "篩檢細胞1與2之反應價數不同，表示病人一定有兩種或以上之不規則抗體"
    ],
    "a": 2,
-   "exp": "✅ (C) 輸血前抗體篩檢若呈陽性且反應價數低、無溶血跡象，常為臨床意義不明確的異體抗體（如低效價、常溫反應性抗體）。選項 C 敘述與此類反應相符。\n❌ (A) 冷型自體抗體通常呈現 panagglutination，包含自體對照陽性，單由篩檢細胞無法直接認定。\n❌ (B) 溫型自體抗體多造成 DAT 陽性與溶血，題目未提供此證據。\n❌ (D) 兩篩檢細胞反應價數不同，只表示抗體對不同抗原表現細胞反應差異，不能斷定一定有兩種以上不規則抗體。\n📚 出處：AABB Technical Manual 抗體篩檢與鑑定章節；臨床意義不明確抗體之判讀。",
+   "exp": "✅ (C) 篩檢細胞 1、2 只在室溫有反應（3＋、1＋），37℃ 與 AHG 皆為 0，屬冷反應性抗體（多為 IgM），臨床意義通常不重要；自體細胞各階段皆為 0，表示是異體抗體而非自體抗體。\n❌ (A) 冷型自體抗體在室溫應連自體細胞也凝集，本例自體細胞為 0，且篩檢細胞 3 也無反應，不符。\n❌ (B) 溫型自體抗體應在 37℃／AHG 階段反應且自體細胞陽性，本例這些結果皆為 0，不符。\n❌ (D) 兩篩檢細胞反應價數不同，可能只是抗原表現量不同（劑量效應）所致，不能斷定一定有兩種以上不規則抗體。\n📚 出處：AABB Technical Manual 抗體篩檢與鑑定章節；臨床意義不明確抗體之判讀。",
    "fig": "img/q/108030_308_22_30.webp"
   },
   {
@@ -449,7 +449,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "Lewis系統"
    ],
    "a": 0,
-   "exp": "✅ (A) Papain 等蛋白分解酵素會破壞 Duffy 系統抗原（尤其 Fya、Fyb），故利用酵素處理細胞可移除 Duffy 抗原，是常見的酵素試驗特性。\n❌ (B) Rh 系統抗原對 papain 相對穩定，酵素處理反而可增強 Rh 抗體反應。\n❌ (C) Kidd 系統抗原對 papain 處理大多穩定或僅部分減弱，仍可偵測。\n❌ (D) Lewis 系統抗原對 papain 抵抗力較強，仍可測得。\n📚 出處：AABB Technical Manual 酵素處理技術章節；papain 破壞 Duffy 抗原。"
+   "exp": "✅ (A) Papain 等蛋白分解酵素會破壞 Duffy 系統抗原（尤其 Fya、Fyb），故利用酵素處理細胞可移除 Duffy 抗原，是常見的酵素試驗特性。\n❌ (B) Rh 系統抗原對 papain 相對穩定，酵素處理反而可增強 Rh 抗體反應。\n❌ (C) Kidd 系統抗原不會被 papain 破壞，酵素處理反而可增強 Kidd 抗體反應。\n❌ (D) Lewis 系統抗原對 papain 抵抗力較強，仍可測得。\n📚 出處：AABB Technical Manual 酵素處理技術章節；papain 破壞 Duffy 抗原。"
   },
   {
    "n": 32,
@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "Le（a－b＋）"
    ],
    "a": 2,
-   "exp": "✅ (C) Sew385 等位基因造成 Lewis 基因表現改變，紅血球 Lewis 表現型常見 Le(a＋b＋)，此為台灣族群的特殊表現型。\n❌ (A) Le(a＋b－) 為一般非分泌型（se/se）表現，與 Sew385 不符。\n❌ (B) Le(a－b－) 見於 Le 基因無效或新生兒，與 Sew385 不同。\n❌ (D) Le(a－b＋) 為一般分泌型表現，非 Sew385 特徵。\n📚 出處：AABB Technical Manual Lewis 血型系統章節；Sew385 與 Le(a＋b＋) 表現型。"
+   "exp": "✅ (C) Sew385 是分泌基因 FUT2（Se）的弱分泌型等位基因，其 α1,2-fucosyltransferase 活性減弱，使 Lewis 物質只有部分轉成 Leb、仍留有 Lea，故紅血球 Lewis 表現型常見 Le(a＋b＋)，此為台灣族群的特殊表現型。\n❌ (A) Le(a＋b－) 為一般非分泌型（se/se）表現，與 Sew385 不符。\n❌ (B) Le(a－b－) 見於 Le 基因無效或新生兒，與 Sew385 不同。\n❌ (D) Le(a－b＋) 為一般分泌型表現，非 Sew385 特徵。\n📚 出處：AABB Technical Manual Lewis 血型系統章節；Sew385 與 Le(a＋b＋) 表現型。"
   },
   {
    "n": 36,
@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "Megaloblastic anemia (Liu’s stain)，Megaloblasts (Peroxidase stain)"
    ],
    "a": 1,
-   "exp": "✅ (B) 兩張圖分別呈現紅血球生成異常（dyserythropoiesis）與環鐵芽細胞（sideroblasts）。Dyserythropoiesis 在 Liu's stain 可見核碎裂、雙核、胞質與核發育不同步；iron stain 中環鐵芽細胞為骨髓造血異常（如 MDS）的特徵。\n❌ (A) 漿細胞增多（plasmacytosis）見於多發性骨髓瘤等，圖中並非以漿細胞為主，且第二圖非單純 sideroblasts 描述。\n❌ (C) 急性前髓性白血病（APL）以 promyelocyte 為主，peroxidase 呈強陽性，與第一圖所見不符。\n❌ (D) 巨紅芽性貧血用 Liu's stain 可見巨紅芽細胞，但 megaloblast 不會以 peroxidase stain 呈現。\n📚 出處：血液學骨髓形態學；Liu's stain 與 iron stain 判讀，MDS 之 ring sideroblasts。",
+   "exp": "✅ (B) 兩張圖分別呈現紅血球生成異常（dyserythropoiesis）與鐵芽細胞（sideroblasts）。Dyserythropoiesis 在 Liu's stain 可見核碎裂、雙核、胞質與核發育不同步；iron stain 中有核紅血球胞質內可見藍色鐵顆粒，若鐵顆粒環繞細胞核即為環鐵芽細胞，為骨髓造血異常（如 MDS）的特徵。\n❌ (A) 漿細胞增多（plasmacytosis）見於多發性骨髓瘤等，第一圖中並非以漿細胞為主；第二圖為 sideroblasts 則無誤，錯在第一圖的描述。\n❌ (C) 急性前髓性白血病（APL）以 promyelocyte 為主，peroxidase 呈強陽性，與第一圖所見不符。\n❌ (D) 巨紅芽性貧血用 Liu's stain 可見巨紅芽細胞，但 megaloblast 不會以 peroxidase stain 呈現。\n📚 出處：血液學骨髓形態學；Liu's stain 與 iron stain 判讀，MDS 之 ring sideroblasts。",
    "fig": "img/q/108030_308_22_42.webp"
   },
   {
@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "同合子型Hb E症"
    ],
    "a": 0,
-   "exp": "✅ (A) G6PD 缺乏症平時 Hb 可正常，僅在接觸氧化性藥物、蠶豆或感染等誘發急性溶血時才出現貧血，故確診時（基因檢測）Hb 常為正常。\n❌ (B) 溫型自體免疫溶血性貧血在確診時多已有明顯貧血與黃疸。\n❌ (C) March hemoglobinuria 為行軍或劇烈運動後溶血，發作時 Hb 下降。\n❌ (D) 同合子型 Hb E 症表現為中度貧血、MCV 偏低，確診時通常已有貧血。\n📚 出處：G6PD 缺乏症之臨床表現；Wintrobe's Clinical Hematology 溶血性貧血章節。"
+   "exp": "✅ (A) G6PD 缺乏症平時 Hb 可正常，僅在接觸氧化性藥物、蠶豆或感染等誘發急性溶血時才出現貧血，故確診時（基因檢測）Hb 常為正常。\n❌ (B) 溫型自體免疫溶血性貧血在確診時多已有明顯貧血與黃疸。\n❌ (C) March hemoglobinuria 為行軍或劇烈運動後溶血，發作時 Hb 下降。\n❌ (D) 同合子型 Hb E 症多表現為輕度貧血、MCV 明顯偏低，確診時通常已有輕度貧血。\n📚 出處：G6PD 缺乏症之臨床表現；Wintrobe's Clinical Hematology 溶血性貧血章節。"
   },
   {
    "n": 44,
@@ -730,7 +730,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "可能有貧血症狀"
    ],
    "a": 2,
-   "exp": "✅ (C) 此敘述錯誤。MCH = Hb ÷ RBC = 11 g/dL ÷ 3.3×10⁶/μL = 11 ÷ 33 × 1000 ≈ 33 pg，而非 150 pg。\n❌ (A) MCV = Hct ÷ RBC = 33% ÷ 3.3×10⁶/μL = 100 fL，正確。\n❌ (B) MCHC = Hb ÷ Hct = 11 ÷ 33 = 33.3%，正確。\n❌ (D) Hb 11 g/dL 對女性而言已屬輕度貧血，故可能有貧血症狀，正確。\n📚 出處：血液學紅血球指數計算；臨床血液學之 MCV、MCH、MCHC 定義。"
+   "exp": "✅ (C) 此敘述錯誤。MCH = Hb（g/dL）× 10 ÷ RBC（10⁶/μL）= 11 × 10 ÷ 3.3 ≈ 33.3 pg，而非 150 pg。\n❌ (A) MCV = Hct ÷ RBC = 33% ÷ 3.3×10⁶/μL = 100 fL，正確。\n❌ (B) MCHC = Hb ÷ Hct = 11 ÷ 33 = 33.3%，正確。\n❌ (D) Hb 11 g/dL 對女性而言已屬輕度貧血，故可能有貧血症狀，正確。\n📚 出處：血液學紅血球指數計算；臨床血液學之 MCV、MCH、MCHC 定義。"
   },
   {
    "n": 52,
@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "④凝血檢查 aPTT"
    ],
    "a": 2,
-   "exp": "✅ (C) PFA-100 closure time在血小板減少症與A型血友病的比較最不恰當。PFA-100對vWD及血小板功能異常敏感，但對A型血友病（FVIII缺乏）通常正常或僅輕微延長，無法有效區分兩者；血小板減少症則可能延長。故此項作為鑑別依據最不合適。\n❌ (A) 臨床表現（黏膜出血 vs 深部關節肌肉出血）具鑑別價值。\n❌ (B) Bleeding time在血小板減少時延長，在A型血友病通常正常，可區分。\n❌ (D) aPTT在A型血友病延長，在血小板減少症正常，具鑑別價值。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 止血檢驗章節；PFA-100的適應症與限制。",
+   "exp": "✅ (C) 表中③把結果寫反了。PFA-100 closure time反映初級止血（血小板數目、功能與VWF），血小板減少症應延長，A型血友病（FVIII缺乏）則通常正常；表中卻寫血小板減少症正常、A型血友病延長，故最不恰當。\n❌ (A) 臨床表現（黏膜出血 vs 深部關節肌肉出血）具鑑別價值。\n❌ (B) Bleeding time在血小板減少時延長，在A型血友病通常正常，可區分。\n❌ (D) aPTT在A型血友病延長，在血小板減少症正常，具鑑別價值。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 止血檢驗章節；PFA-100的適應症與限制。",
    "fig": "img/q/108030_308_22_69.webp"
   },
   {
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "血小板表面提供磷脂質，有利於thrombomodulin-thrombin complex之形成"
    ],
    "a": 3,
-   "exp": "✅ (D) Thrombomodulin由內皮細胞表現，與thrombin結合成複合體後活化protein C，屬抗凝血機轉，並非血小板表面磷脂質所促進。血小板表面磷脂質主要參與tenase及prothrombinase複合體形成。故錯誤。\n❌ (A) 血小板表面磷脂質（PF3）促進外因性路徑tenase（TF-VIIa-IXa）形成。\n❌ (B) 血小板磷脂質促進prothrombinase（Xa-Va）形成，利於凝血酶生成。\n❌ (C) 血小板磷脂質亦促進內因性路徑tenase（VIIIa-IXa）形成。\n📚 出處：Williams Hematology 血小板與凝血機轉章節；血小板磷脂質在tenase及prothrombinase的角色。"
+   "exp": "✅ (D) Thrombomodulin由內皮細胞表現，與thrombin結合成複合體後活化protein C，屬抗凝血機轉，並非血小板表面磷脂質所促進。血小板表面磷脂質主要參與tenase及prothrombinase複合體形成。故錯誤。\n❌ (A) 血小板表面磷脂質（PF3）促進外因性路徑tenase（TF-VIIa）形成。\n❌ (B) 血小板磷脂質促進prothrombinase（Xa-Va）形成，利於凝血酶生成。\n❌ (C) 血小板磷脂質亦促進內因性路徑tenase（VIIIa-IXa）形成。\n📚 出處：Williams Hematology 血小板與凝血機轉章節；血小板磷脂質在tenase及prothrombinase的角色。"
   },
   {
    "n": 74,
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "Acute promyelocytic leukemia"
    ],
    "a": 2,
-   "exp": "✅ (C) 血液抹片顯示白血球過高、成熟小淋巴球增多，符合慢性淋巴球白血病（CLL）的典型表現。CLL多見於老年人，周邊血以成熟小淋巴球為主，可有smudge cells。\n❌ (A) Burkitt lymphoma為高度惡性B細胞淋巴瘤，抹片可見大量blast及starry-sky表現。\n❌ (B) Hairy cell leukemia可見細胞質有毛狀突起，且常伴全血球低下。\n❌ (D) Acute promyelocytic leukemia以異常promyelocyte為主，常伴凝血異常。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues；CLL的周邊血液形態特徵。",
+   "exp": "✅ (C) 血液抹片顯示白血球過高、成熟小淋巴球增多，符合慢性淋巴球白血病（CLL）的典型表現。CLL多見於老年人，周邊血以成熟小淋巴球為主，可有smudge cells。\n❌ (A) Burkitt lymphoma為高度惡性B細胞淋巴瘤，抹片可見胞質深藍且含明顯空泡的腫瘤細胞；starry-sky則是組織切片的表現。\n❌ (B) Hairy cell leukemia可見細胞質有毛狀突起，且常伴全血球低下。\n❌ (D) Acute promyelocytic leukemia以異常promyelocyte為主，常伴凝血異常。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues；CLL的周邊血液形態特徵。",
    "fig": "img/q/108030_308_22_77.webp"
   },
   {
