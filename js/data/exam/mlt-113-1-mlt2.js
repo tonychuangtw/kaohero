@@ -112,7 +112,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
     "紅血球平均血色素濃度（MCHC）上升"
    ],
    "a": 0,
-   "exp": "✅ (A) 此敘述最不適當。血管內溶血釋出游離血色素後，主要由肝臟實質細胞與網狀內皮系統代謝，而非「在骨髓中被紅血球吸收再利用」；骨髓造血雖需鐵，但游離血色素本身不會被紅血球直接吸收。\n❌ (B) 正確：游離血色素可經腎絲球過濾，部分由尿液排出（血色素尿）。\n❌ (C) 正確：haptoglobin 會與游離血色素結合並被清除，故濃度下降。\n❌ (D) 正確：血管內溶血時游離血色素可併入紅血球膜，使 MCHC 假性上升。\n📚 出處：Hematology 溶血性貧血章節；游離血色素、haptoglobin 與 MCHC 變化。"
+   "exp": "✅ (A) 此敘述最不適當。血管內溶血釋出游離血色素後，主要由肝臟實質細胞與網狀內皮系統代謝，而非「在骨髓中被紅血球吸收再利用」；骨髓造血雖需鐵，但游離血色素本身不會被紅血球直接吸收。\n❌ (B) 正確：游離血色素可經腎絲球過濾，部分由尿液排出（血色素尿）。\n❌ (C) 正確：haptoglobin 會與游離血色素結合並被清除，故濃度下降。\n❌ (D) 正確：血漿中的游離血色素會一併測入總 Hb，但 Hct 並未增加，依 MCHC＝Hb÷Hct 計算，MCHC 會假性上升。\n📚 出處：Hematology 溶血性貧血章節；游離血色素、haptoglobin 與 MCHC 變化。"
   },
   {
    "n": 8,
@@ -647,7 +647,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
     "100%"
    ],
    "a": 1,
-   "exp": "✅ (B) A 型血友病為 X 連鎖隱性遺傳。帶基因女性（X^H X^h）與患病男性（X^h Y）婚配，子代基因型為 X^H X^h、X^h X^h、X^H Y、X^h Y 各 1/4，其中凝血功能正常者為帶基因女性與正常男性，共 1/2＝50%。\n❌ (A) 25% 是單一基因型的機率，非全部正常者之總和。\n❌ (C) 75% 不成立，因患病男性的兒子必帶病。\n❌ (D) 100% 不成立，因兒子有一半機率患病。\n📚 出處：X 連鎖隱性遺傳推算；Hemophilia A 遺傳模式（F8 基因位於 Xq28）。"
+   "exp": "✅ (B) A 型血友病為 X 連鎖隱性遺傳。帶基因女性（X^H X^h）與患病男性（X^h Y）婚配，子代基因型為 X^H X^h、X^h X^h、X^H Y、X^h Y 各 1/4，其中凝血功能正常者為帶基因女性與正常男性，共 1/2＝50%。\n❌ (A) 25% 是單一基因型的機率，非全部正常者之總和。\n❌ (C) 75% 不成立，因患病的基因型有 X^h X^h 與 X^h Y 兩種，合計 1/2，正常者只剩 1/2；父親只傳 Y 給兒子，兒子是否患病取決於母親。\n❌ (D) 100% 不成立，因兒子有一半機率患病。\n📚 出處：X 連鎖隱性遺傳推算；Hemophilia A 遺傳模式（F8 基因位於 Xq28）。"
   },
   {
    "n": 46,
@@ -917,7 +917,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
     "需加做 Avidity Test 來鑑定亞型"
    ],
    "a": 1,
-   "exp": "✅ (B) forward typing 呈 O 型但 reverse typing 呈 A 型，且 H 抗原陽性，最可能是 A 亞型（如 A2、A3、Ax）因 A 抗原表現微弱致正向誤判為 O。鑑定需以吸附沖出試驗（adsorption-elution）證實紅血球上確有微量 A 抗原，並以唾液試驗檢查分泌型個體是否分泌 A 物質，兩者合併才能確認亞型。\n❌ (A) 唾液試驗只能看分泌物中有無 A 物質，分泌型陰性者也無法排除，單獨做不足以鑑定。\n❌ (C) 吸附沖出試驗雖能測紅血球上微量抗原，但無法區分分泌型與否，仍需唾液試驗佐證。\n❌ (D) Avidity test（親和力試驗）用於觀察抗血清與抗原反應速度，屬輔助，非亞型鑑定的核心試驗。\n📚 出處：AABB Technical Manual，ABO 亞型與弱 A 表現之鑑定流程（adsorption-elution、saliva inhibition）。"
+   "exp": "✅ (B) forward typing 呈 O 型但 reverse typing 呈 A 型，且 H 抗原陽性，最可能是弱 A 亞型（如 Ax、Am、Ael）因 A 抗原表現微弱致正向誤判為 O。鑑定需以吸附沖出試驗（adsorption-elution）證實紅血球上確有微量 A 抗原，並以唾液試驗檢查分泌型個體是否分泌 A 物質，兩者合併才能確認亞型。\n❌ (A) 唾液試驗只能看分泌物中有無 A 物質，分泌型陰性者也無法排除，單獨做不足以鑑定。\n❌ (C) 吸附沖出試驗雖能測紅血球上微量抗原，但無法區分分泌型與否，仍需唾液試驗佐證。\n❌ (D) Avidity test（親和力試驗）用於觀察抗血清與抗原反應速度，屬輔助，非亞型鑑定的核心試驗。\n📚 出處：AABB Technical Manual，ABO 亞型與弱 A 表現之鑑定流程（adsorption-elution、saliva inhibition）。"
   },
   {
    "n": 65,
@@ -1001,7 +1001,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
     "R₁r"
    ],
    "a": 0,
-   "exp": "✅ (A) R1R2 單倍型為 CDe/cDE，表現 D+C+E+c+e+ 抗原型（R1 提供 C、e；R2 提供 E、c、D），與題目抗原完全吻合。\n❌ (B) R0ry 為 cDe/cE，缺少 C 抗原，與 C+ 不符。\n❌ (C) R2Rz 為 cDE/CDe，其中 Rz 帶 C 與 E，c 表現通常為弱或陰性，與 c+ 不一致。\n❌ (D) R1r 為 CDe/ce，缺少 E 抗原，與 E+ 不符。\n📚 出處：AABB Technical Manual，Rh 單倍型命名（Fisher-Race 與 Wiener）與相對應抗原表現。"
+   "exp": "✅ (A) R1R2 單倍型為 CDe/cDE，表現 D+C+E+c+e+ 抗原型（R1 提供 C、e；R2 提供 E、c、D），與題目抗原完全吻合，且是此表現型最常見的基因型。\n❌ (B) R0ry 為 cDe/CdE，血清反應雖同樣可呈 D+C+E+c+e+，但 ry 單倍型極為罕見，機率遠低於 R1R2，故非最可能的基因型。\n❌ (C) R2Rz 為 cDE/CDE，兩條單倍型都帶 E，缺少 e 抗原，與 e+ 不符。\n❌ (D) R1r 為 CDe/ce，缺少 E 抗原，與 E+ 不符。\n📚 出處：AABB Technical Manual，Rh 單倍型命名（Fisher-Race 與 Wiener）與相對應抗原表現。"
   },
   {
    "n": 71,
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
     "血型抗原都沒有酵素活性"
    ],
    "a": 1,
-   "exp": "✅ (B) Duffy 血型抗原（Fyᵃ/Fyᵇ，即 DARC 受體）是間日瘧原蟲（Plasmodium vivax）入侵紅血球的受體，Fy(a-b-) 者對 P. vivax 具抵抗力。\n❌ (A) 結構性蛋白（如 band 3、glycophorin）本身即為多種血型抗原，敘述錯誤。\n❌ (C) 運轉蛋白（如 band 3）為多次穿膜型蛋白，非單次穿膜，敘述錯誤。\n❌ (D) 部分血型抗原具酵素活性（如 Kell 為鋅依賴性內肽酶、Kidd 為尿素運送蛋白），敘述錯誤。\n📚 出處：AABB Technical Manual，Blood group antigens 分子結構與功能；Duffy 與瘧疾受體。"
+   "exp": "✅ (B) Duffy 血型抗原（Fyᵃ/Fyᵇ，即 DARC 受體）是間日瘧原蟲（Plasmodium vivax）入侵紅血球的受體，Fy(a-b-) 者對 P. vivax 具抵抗力。\n❌ (A) 結構性蛋白（如 band 3、glycophorin）本身即為多種血型抗原，敘述錯誤。\n❌ (C) 運轉蛋白（如 band 3）為多次穿膜型蛋白，非單次穿膜，敘述錯誤。\n❌ (D) 部分血型抗原具酵素活性（如 Kell 為鋅依賴性內肽酶、Yt 為乙醯膽鹼酯酶），敘述錯誤。\n📚 出處：AABB Technical Manual，Blood group antigens 分子結構與功能；Duffy 與瘧疾受體。"
   },
   {
    "n": 73,
@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
     "Manual polybrene 法無法測出 anti-D"
    ],
    "a": 3,
-   "exp": "✅ (D) Manual polybrene 法（MPT）是台灣血庫常用、對 anti-D 敏感度高的方法，可測出 anti-D，敘述錯誤。國人 RhD 陰性者約 30% 屬 Del 型（部分 D），須以吸附沖出法確認。\n❌ (A) 國人 RhD 陰性比率極低（約 0.3%），產生 anti-D 頻率相對低，敘述正確。\n❌ (B) 因 RhD 陰性少且 anti-D 少見，新生兒溶血症罕見，敘述正確。\n❌ (C) 台灣 RhD 陰性者約 30% 為 Del 型，敘述正確。\n📚 出處：台灣血庫實務與 AABB Technical Manual，RhD 陰性、Del 型與 Manual polybrene 法敏感度。"
+   "exp": "✅ (D) Manual polybrene 法（MPT）是台灣血庫常用、對 anti-D 敏感度高的方法，可測出 anti-D，敘述錯誤。國人 RhD 陰性者約 30% 屬 Del 型（D 抗原表現量極低），須以吸附沖出法確認。\n❌ (A) 國人 RhD 陰性比率極低（約 0.3%），產生 anti-D 頻率相對低，敘述正確。\n❌ (B) 因 RhD 陰性少且 anti-D 少見，新生兒溶血症罕見，敘述正確。\n❌ (C) 台灣 RhD 陰性者約 30% 為 Del 型，敘述正確。\n📚 出處：台灣血庫實務與 AABB Technical Manual，RhD 陰性、Del 型與 Manual polybrene 法敏感度。"
   },
   {
    "n": 78,

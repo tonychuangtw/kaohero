@@ -476,7 +476,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut1'] = {
     "cytochrome oxidase"
    ],
    "a": 0,
-   "exp": "✅ (A) 丙酮酸去氫酶複合體（pyruvate dehydrogenase complex）由多個酵素次單元組成，包括E3 dihydrolipoamide transacetylase（E2），負責將乙醯基轉移至輔酶A。\n❌ (B) succinate-coenzyme Q reductase為呼吸鏈complex II，不含dihydrolipoamide transacetylase。\n❌ (C) α-ketoglutarate dehydrogenase複合體亦含類似E2單元，但名稱與本題所述酵素所屬的丙酮酸去氫酶複合體不同。\n❌ (D) cytochrome oxidase為呼吸鏈complex IV，不含此轉乙醯基酵素。\n📚 出處：Lehninger《Principles of Biochemistry》citric acid cycle 與PDH complex章節。"
+   "exp": "✅ (A) 丙酮酸去氫酶複合體（pyruvate dehydrogenase complex）由多個酵素次單元組成，包括E1 pyruvate dehydrogenase、E2 dihydrolipoamide transacetylase與E3 dihydrolipoamide dehydrogenase，其中E2負責將乙醯基轉移至輔酶A。\n❌ (B) succinate-coenzyme Q reductase為呼吸鏈complex II，不含dihydrolipoamide transacetylase。\n❌ (C) α-ketoglutarate dehydrogenase複合體亦含類似E2單元，但名稱與本題所述酵素所屬的丙酮酸去氫酶複合體不同。\n❌ (D) cytochrome oxidase為呼吸鏈complex IV，不含此轉乙醯基酵素。\n📚 出處：Lehninger《Principles of Biochemistry》citric acid cycle 與PDH complex章節。"
   },
   {
    "n": 34,
@@ -602,7 +602,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut1'] = {
     "蛋白質營養狀況差時，體內合成穀胱甘肽的濃度會增加"
    ],
    "a": 0,
-   "exp": "✅ (A) 穀胱甘肽由 glutamine、cysteine 及 glycine 三個胺基酸以 γ-胜肽鍵串接而成，γ-麩胺醯-半胱胺醯-甘胺酸（γ-Glu-Cys-Gly），屬三胜肽，敘述正確。\n❌ (B) 其組成為 glutamine（麩胺酸）、cysteine（半胱胺酸）與 glycine，不含 isoleucine，故錯誤。\n❌ (C) 其活性來自 cysteine 的硫氫基（-SH），細胞內主要以還原態 GSH 存在，GSSG 為氧化態雙體，敘述顛倒。\n❌ (D) 蛋白質營養不良時 cysteine 供應不足，GSH 合成下降而非增加。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸衍生物與抗氧化防禦章節；Harper's 生化學抗氧化系統單元。"
+   "exp": "✅ (A) 穀胱甘肽由 glutamate、cysteine 及 glycine 三個胺基酸串接而成，其中 glutamate 以 γ-羧基與 cysteine 形成 γ-胜肽鍵，cysteine 與 glycine 之間則為一般胜肽鍵，即 γ-麩胺醯-半胱胺醯-甘胺酸（γ-Glu-Cys-Gly），屬三胜肽，敘述正確。\n❌ (B) 其組成為 glutamate（麩胺酸）、cysteine（半胱胺酸）與 glycine，不含 isoleucine，故錯誤。\n❌ (C) 其活性來自 cysteine 的硫氫基（-SH），細胞內主要以還原態 GSH 存在，GSSG 為氧化態雙體，敘述顛倒。\n❌ (D) 蛋白質營養不良時 cysteine 供應不足，GSH 合成下降而非增加。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸衍生物與抗氧化防禦章節；Harper's 生化學抗氧化系統單元。"
   },
   {
    "n": 43,
@@ -700,7 +700,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut1'] = {
     "只有Km是濃度單位，如mol/L"
    ],
    "a": 3,
-   "exp": "✅ (D) 依米氏方程式，Km 為達到 1/2 Vmax 時的基質濃度，故單位為濃度（如 mol/L）；Vmax 為最大反應速率，單位為速率（mol/L·sec）。\n❌ (A) Km 為濃度、Vmax 為速率，兩者均有單位，並非無因次係數。\n❌ (B) Km 不是反應速率常數，且速率常數單位非 sec；Vmax 單位為濃度／時間，敘述錯誤。\n❌ (C) Km 是基質濃度而非基質含量（莫耳數），兩者概念不同。\n📚 出處：Lehninger《Principles of Biochemistry》酵素動力學章節；Harper's 生化學酵素動力單元。",
+   "exp": "✅ (D) 依米氏方程式，Km 為達到 1/2 Vmax 時的基質濃度，故單位為濃度（如 mol/L）；Vmax 為最大反應速率，單位為速率（mol/L·sec）。\n❌ (A) Km 為濃度、Vmax 為速率，兩者均有單位，並非無因次係數。\n❌ (B) Km 與 Vmax 都不是反應速率常數；sec⁻¹ 是一級速率常數（如 kcat）的單位，而 Km 單位為濃度、Vmax 單位為濃度／時間，敘述錯誤。\n❌ (C) Km 是基質濃度而非基質含量（莫耳數），兩者概念不同。\n📚 出處：Lehninger《Principles of Biochemistry》酵素動力學章節；Harper's 生化學酵素動力單元。",
    "fig": "img/q/113030_102_33_49.webp"
   },
   {

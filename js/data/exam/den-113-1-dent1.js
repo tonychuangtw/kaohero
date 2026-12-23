@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent1'] = {
    ],
    "a": 1,
    "fig": "img/q/113020_303_11_26.webp",
-   "exp": "✅ (B) 圖為頰側觀：冠部有兩個頰尖、近中頰側頸 1/3 有明顯隆突（Zuckerkandl 結節），牙根為分開的近中根與遠中根且近中根較寬扁，屬下顎第一乳臼齒。頰側觀時近中側在圖左，可判為右側牙；FDI 以十位數 8 代表右下乳牙象限、個位數 4 代表第一乳臼齒，故為 84。\n❌ (A) 通用命名法乳牙以 A～T 標示，T 是下顎右側第二乳臼齒（等於 FDI 85）。本牙冠形與根形屬第一乳臼齒，牙位不符。\n❌ (C) K 為下顎左側第二乳臼齒（等於 FDI 75），象限與牙位都錯：既不是左側，也不是第二乳臼齒。\n❌ (D) 74 是下顎左側第一乳臼齒，牙種判斷正確但象限相反；本牙近中側在圖左，屬右下，應為 84。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion（Tooth numbering systems 與 The primary dentition：mandibular first primary molar）。"
+   "exp": "✅ (B) 圖為頰側觀：冠部有兩個頰尖、近中頰側頸 1/3 有明顯隆突（Zuckerkandl 結節），牙根為分開的近中根與遠中根且近中根較寬扁，屬下顎第一乳臼齒。圖右側的頸線明顯往根尖方向彎、牙根也較長，是近中側；頰側觀時近中側在圖右，可判為右側牙；FDI 以十位數 8 代表右下乳牙象限、個位數 4 代表第一乳臼齒，故為 84。\n❌ (A) 通用命名法乳牙以 A～T 標示，T 是下顎右側第二乳臼齒（等於 FDI 85）。本牙冠形與根形屬第一乳臼齒，牙位不符。\n❌ (C) K 為下顎左側第二乳臼齒（等於 FDI 75），象限與牙位都錯：既不是左側，也不是第二乳臼齒。\n❌ (D) 74 是下顎左側第一乳臼齒，牙種判斷正確但象限相反；本牙近中側在圖右，屬右下，應為 84。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion（Tooth numbering systems 與 The primary dentition：mandibular first primary molar）。"
   },
   {
    "n": 27,
@@ -946,7 +946,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent1'] = {
    ],
    "a": 2,
    "fig": "img/q/113020_303_11_66.webp",
-   "exp": "✅ (C) 箭頭所指是位於發育中牙胚上方、齒槽骨之間結締組織內的細長線狀上皮索，是牙板斷裂後殘留下來的上皮細胞（rests of dental lamina，又稱 Serres 腺體）。它常沿牙齒萌出路徑保留下來，臨床上是牙齦囊腫、含牙囊腫與牙源性角化囊腫的來源。\n❌ (A) 牙釉器官的殘餘在牙冠形成完成後成為縮合釉上皮，緊貼在牙冠釉質表面形成一層被覆，位置在牙冠外面而不是上方這條細索。\n❌ (B) 牙乳頭是位於釉器官凹面內的外胚間葉組織，日後分化成牙本質母細胞與牙髓，屬間葉細胞團塊，不會呈現這種上皮性的線狀構造。\n❌ (D) 齒濾泡是包圍整個牙胚的外胚間葉性纖維囊袋，日後形成牙骨質母細胞、牙周韌帶與固有齒槽骨，形態是環繞牙胚的纖維層，同樣不是上皮。\n📚 出處：Ten Cate's Oral Histology（Tooth development：fate of the dental lamina, epithelial rests of Serres）。"
+   "exp": "✅ (C) 箭頭所指是位於發育中牙胚上方、齒槽骨之間結締組織內的細長線狀上皮索，是牙板斷裂後殘留下來的上皮細胞（rests of dental lamina，又稱 Serres 腺體）。它常沿牙齒萌出路徑保留下來，臨床上是牙齦囊腫、側方牙周囊腫與牙源性角化囊腫的來源。\n❌ (A) 牙釉器官的殘餘在牙冠形成完成後成為縮合釉上皮，緊貼在牙冠釉質表面形成一層被覆，位置在牙冠外面而不是上方這條細索。\n❌ (B) 牙乳頭是位於釉器官凹面內的外胚間葉組織，日後分化成牙本質母細胞與牙髓，屬間葉細胞團塊，不會呈現這種上皮性的線狀構造。\n❌ (D) 齒濾泡是包圍整個牙胚的外胚間葉性纖維囊袋，日後形成牙骨質母細胞、牙周韌帶與固有齒槽骨，形態是環繞牙胚的纖維層，同樣不是上皮。\n📚 出處：Ten Cate's Oral Histology（Tooth development：fate of the dental lamina, epithelial rests of Serres）。"
   },
   {
    "n": 67,

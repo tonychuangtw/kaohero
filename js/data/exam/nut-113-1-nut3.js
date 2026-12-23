@@ -55,7 +55,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut3'] = {
     "medicine"
    ],
    "a": 0,
-   "exp": "✅ (A) 營養照護流程（NCP）以 A-D-I-M-E 表示：Assessment（評估）、Diagnosis（診斷）、Intervention（介入）、Monitoring（監測）、Evaluation（評估），故 M 代表 monitoring。\n❌ (B) management（管理）非 NCP 五步驟之一。\n❌ (C) maintenance（維持）非 NCP 架構用語。\n❌ (D) medicine（藥物）與 NCP 步驟無關。\n📚 出處：膳食療養學「營養照護流程（Nutrition Care Process, NCP）」：ADIME 五步驟"
+   "exp": "✅ (A) 營養照護流程（NCP）共四個步驟，以 A-D-I-M-E 表示：Assessment（評估）、Diagnosis（診斷）、Intervention（介入）、Monitoring and Evaluation（監測與評值，合為一個步驟），故 M 代表 monitoring。\n❌ (B) management（管理）非 NCP 四步驟之一。\n❌ (C) maintenance（維持）非 NCP 架構用語。\n❌ (D) medicine（藥物）與 NCP 步驟無關。\n📚 出處：膳食療養學「營養照護流程（Nutrition Care Process, NCP）」：四步驟與 ADIME 紀錄格式"
   },
   {
    "n": 4,

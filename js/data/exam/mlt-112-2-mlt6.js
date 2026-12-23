@@ -55,7 +55,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
     "粉紅色"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：細菌孢子具有厚實的角質樣外殼，不易被革蘭氏染色之結晶紫及番紅複染液滲透，故鏡檢下呈現無色透明的折光小體，需改用孢子染色（如 Schaeffer-Fulton）才能顯色。\n❌ (A) 紫色為革蘭氏陽性菌體本身的顏色，孢子因染料無法滲入而不呈紫色。\n❌ (B) 黑色為孢子染色使用 malachite green 加熱後才可能呈現，非革蘭氏染色結果。\n❌ (D) 粉紅色為革蘭氏陰性菌體經番紅複染的顏色，孢子不會被染成粉紅。\n📚 出處：臨床微生物學「革蘭氏染色原理與孢子特性」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Gram Stain 章節。"
+   "exp": "✅ (C) 說明：細菌孢子具有厚實的角質樣外殼，不易被革蘭氏染色之結晶紫及番紅複染液滲透，故鏡檢下呈現無色透明的折光小體，需改用孢子染色（如 Schaeffer-Fulton）才能顯色。\n❌ (A) 紫色為革蘭氏陽性菌體本身的顏色，孢子因染料無法滲入而不呈紫色。\n❌ (B) 革蘭氏染色的染劑不會使孢子呈黑色；以 malachite green 加熱進行孢子染色時，孢子呈現的是綠色。\n❌ (D) 粉紅色為革蘭氏陰性菌體經番紅複染的顏色，孢子不會被染成粉紅。\n📚 出處：臨床微生物學「革蘭氏染色原理與孢子特性」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Gram Stain 章節。"
   },
   {
    "n": 4,
@@ -153,7 +153,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
     "Actinomyces israelii"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Tellurite medium（如 Loeffler 或 Tinsdale 培養基）含鉀碲酸鹽，Corynebacterium diphtheriae 能還原碲鹽使菌落呈黑色，常用於白喉棒狀桿菌之分離與鑑定。\n❌ (B) Erysipelothrix rhusiopathiae 不以碲鹽培養基分離，多用含 azide 培養基。\n❌ (C) Listeria monocytogenes 常用 Oxford、PALCAM 等培養基，非以碲鹽為主要選擇劑。\n❌ (D) Actinomyces israelii 為厭氧菌，使用厭氧培養基，不用碲鹽培養基。\n📚 出處：臨床微生物學「Corynebacterium diphtheriae 培養與碲鹽還原」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Corynebacterium 章節。"
+   "exp": "✅ (A) 說明：Tellurite medium（如 cystine-tellurite blood agar 或 Tinsdale 培養基）含鉀碲酸鹽，Corynebacterium diphtheriae 能還原碲鹽使菌落呈黑色，常用於白喉棒狀桿菌之分離與鑑定。\n❌ (B) Erysipelothrix rhusiopathiae 不以碲鹽培養基分離，多用含 azide 培養基。\n❌ (C) Listeria monocytogenes 常用 Oxford、PALCAM 等培養基，非以碲鹽為主要選擇劑。\n❌ (D) Actinomyces israelii 為厭氧菌，使用厭氧培養基，不用碲鹽培養基。\n📚 出處：臨床微生物學「Corynebacterium diphtheriae 培養與碲鹽還原」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Corynebacterium 章節。"
   },
   {
    "n": 11,
@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
     "H. parahaemolyticus 只需要 X factor"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Haemophilus parainfluenzae 只需 V factor（NAD），不需 X factor（hemin），為其生長特性。\n❌ (A) H. influenzae 同時需要 X 與 V factor，非只需 X。\n❌ (C) H. haemolyticus 同時需要 X 與 V factor，非只需 V。\n❌ (D) H. parahaemolyticus 同時需要 X 與 V factor，非只需 X。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Haemophilus 章節；臨床微生物學「X、V factor 需求分類」。"
+   "exp": "✅ (B) 說明：Haemophilus parainfluenzae 只需 V factor（NAD），不需 X factor（hemin），為其生長特性。\n❌ (A) H. influenzae 同時需要 X 與 V factor，非只需 X。\n❌ (C) H. haemolyticus 同時需要 X 與 V factor，非只需 V。\n❌ (D) H. parahaemolyticus 只需 V factor，不需 X factor，非只需 X。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Haemophilus 章節；臨床微生物學「X、V factor 需求分類」。"
   },
   {
    "n": 26,
@@ -447,7 +447,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
     "Acid fuchsin"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Acid fuchsin 為 MacConkey agar 或部分培養基的指示劑，並非 SS agar 成分。SS agar 含 bile salts、sodium citrate、brilliant green、ferric citrate、neutral red 等。\n❌ (A) Bile salts 為 SS agar 成分，抑制革蘭氏陽性菌。\n❌ (B) Sodium citrate 為 SS agar 成分，抑制大腸桿菌群。\n❌ (C) Brilliant green 為 SS agar 成分，抑制革蘭氏陽性菌及部分腸內菌。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Salmonella-Shigella Agar；臨床微生物學「SS 培養基成分」。"
+   "exp": "✅ (D) 說明：Acid fuchsin 為 Hektoen enteric agar 等培養基的指示劑成分，並非 SS agar 成分。SS agar 含 bile salts、sodium citrate、brilliant green、ferric citrate、neutral red 等。\n❌ (A) Bile salts 為 SS agar 成分，抑制革蘭氏陽性菌。\n❌ (B) Sodium citrate 為 SS agar 成分，抑制大腸桿菌群。\n❌ (C) Brilliant green 為 SS agar 成分，抑制革蘭氏陽性菌及部分腸內菌。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Salmonella-Shigella Agar；臨床微生物學「SS 培養基成分」。"
   },
   {
    "n": 32,

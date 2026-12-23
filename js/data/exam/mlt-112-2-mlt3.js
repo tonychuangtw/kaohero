@@ -251,7 +251,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
     "metalloproteases"
    ],
    "a": 0,
-   "exp": "✅ (A) α1-antitrypsin 屬於 serpin（serine protease inhibitor）家族，主要抑制嗜中性球彈性蛋白酶（neutrophil elastase）等絲胺酸蛋白酶；缺乏時肺泡彈性纖維被過度分解而形成肺氣腫。\n❌ (B) 半胱胺酸蛋白酶（cathepsin B、caspase 等）由 cystatin 類抑制劑調控，非 AAT。\n❌ (C) 天門冬胺酸蛋白酶（pepsin、renin、cathepsin D）不受 AAT 抑制。\n❌ (D) 金屬蛋白酶（MMPs）由 TIMPs 抑制，作用機轉與 AAT 無關。\n📚 出處：臨床生化血漿蛋白 α1-antitrypsin（serpin 家族）與肺氣腫"
+   "exp": "✅ (A) α1-antitrypsin 屬於 serpin（serine protease inhibitor）家族，主要抑制嗜中性球彈性蛋白酶（neutrophil elastase）等絲胺酸蛋白酶；缺乏時肺泡彈性纖維被過度分解而形成肺氣腫。\n❌ (B) 半胱胺酸蛋白酶（如 cathepsin B、L）由 cystatin 類抑制劑調控，非 AAT。\n❌ (C) 天門冬胺酸蛋白酶（pepsin、renin、cathepsin D）不受 AAT 抑制。\n❌ (D) 金屬蛋白酶（MMPs）由 TIMPs 抑制，作用機轉與 AAT 無關。\n📚 出處：臨床生化血漿蛋白 α1-antitrypsin（serpin 家族）與肺氣腫"
   },
   {
    "n": 18,
@@ -477,7 +477,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
     "HMG-CoA reductase"
    ],
    "a": 3,
-   "exp": "✅ (D) 膽固醇合成之速率決定步驟為HMG-CoA還原為mevalonate，由HMG-CoA reductase（EC 1.1.1.34）催化，此酵素受膽固醇回饋抑制及荷爾蒙調控，是降血脂藥物statin的作用標的。\n❌ (A) acetoacetyl-CoA synthetase催化乙醯CoA與乙醯乙醯CoA縮合，非速率決定步驟。\n❌ (B) HMG-CoA synthetase催化HMG-CoA生成，非速率決定步驟。\n❌ (C) LCAT參與血漿膽固醇酯化與HDL代謝，不參與膽固醇生合成。\n📚 出處：生物化學「膽固醇生合成與調控」章節"
+   "exp": "✅ (D) 膽固醇合成之速率決定步驟為HMG-CoA還原為mevalonate，由HMG-CoA reductase（EC 1.1.1.34）催化，此酵素受膽固醇回饋抑制及荷爾蒙調控，是降血脂藥物statin的作用標的。\n❌ (A) acetoacetyl-CoA synthetase利用ATP將乙醯乙酸（acetoacetate）與CoA接合成乙醯乙醯CoA，非速率決定步驟。\n❌ (B) HMG-CoA synthetase催化HMG-CoA生成，非速率決定步驟。\n❌ (C) LCAT參與血漿膽固醇酯化與HDL代謝，不參與膽固醇生合成。\n📚 出處：生物化學「膽固醇生合成與調控」章節"
   },
   {
    "n": 34,
@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
     "sodium nitroprusside"
    ],
    "a": 1,
-   "exp": "✅ (B) 葡萄糖氧化酶法將葡萄糖氧化產生H₂O₂，再以過氧化酶（peroxidase）催化H₂O₂、o-Dianisidine與色原反應，生成有色產物，於約540 nm測定吸光度。\n❌ (A) Benedict's reagent為銅還原法試劑，用於尿糖定性，非GOD法呈色劑。\n❌ (C) 340 nm測定NAD(P)H為己糖激酶法或G6PDH偶聯法，非GOD法。\n❌ (D) sodium nitroprusside用於酮體（Acetest）檢測，與葡萄糖測定無關。\n📚 出處：臨床生化學「血糖測定：葡萄糖氧化酶法」章節"
+   "exp": "✅ (B) 葡萄糖氧化酶法將葡萄糖氧化產生H₂O₂，再以過氧化酶（peroxidase）催化H₂O₂氧化色原o-Dianisidine，生成有色產物，於約540 nm測定吸光度。\n❌ (A) Benedict's reagent為銅還原法試劑，用於尿糖定性，非GOD法呈色劑。\n❌ (C) 340 nm測定NAD(P)H為己糖激酶法或G6PDH偶聯法，非GOD法。\n❌ (D) sodium nitroprusside用於酮體（Acetest）檢測，與葡萄糖測定無關。\n📚 出處：臨床生化學「血糖測定：葡萄糖氧化酶法」章節"
   },
   {
    "n": 36,
@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
     "代謝性鹼中毒（metabolic alkalosis）"
    ],
    "a": 3,
-   "exp": "✅ (D) 代謝性鹼中毒由過多 cHCO3⁻（碳酸氫根）造成，身體會以呼吸抑制、降低 pCO2（而非提高）來代償；題目原文「以提高pCO2進行代償」為常見命題敘述，答案仍為代謝性鹼中毒。\n❌ (A) 呼吸性酸中毒是通氣不足使 pCO2 上升、HCO3⁻ 代償性增加，原發異常在 CO2 而非 HCO3⁻。\n❌ (B) 呼吸性鹼中毒是通氣過度使 pCO2 下降所致，原發異常亦非 HCO3⁻ 過多。\n❌ (C) 代謝性酸中毒是 HCO3⁻ 過少（或酸過多）造成，會以過度換氣降低 pCO2 代償。\n📚 出處：臨床生化學「酸鹼平衡與血液氣體分析」章節"
+   "exp": "✅ (D) 代謝性鹼中毒由過多 cHCO3⁻（碳酸氫根）造成，身體會以抑制呼吸、減少換氣使 CO2 滯留，提高 pCO2 來代償，讓 pH 往正常值回降。\n❌ (A) 呼吸性酸中毒是通氣不足使 pCO2 上升、HCO3⁻ 代償性增加，原發異常在 CO2 而非 HCO3⁻。\n❌ (B) 呼吸性鹼中毒是通氣過度使 pCO2 下降所致，原發異常亦非 HCO3⁻ 過多。\n❌ (C) 代謝性酸中毒是 HCO3⁻ 過少（或酸過多）造成，會以過度換氣降低 pCO2 代償。\n📚 出處：臨床生化學「酸鹼平衡與血液氣體分析」章節"
   },
   {
    "n": 45,
@@ -813,7 +813,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
     "缺血性肝炎（ischemic hepatitis）"
    ],
    "a": 1,
-   "exp": "✅ (B) AST/ALT 比值大於 2（350/150 ≈ 2.3）、GGT 明顯上升而 ALP 相對正常，為酒精性肝炎的典型型態；治療後 AST、ALT 仍高但比值仍偏 AST。\n❌ (A) 膽道性肝炎應以 ALP、GGT 顯著上升為主，ALT/AST 上升幅度較小，與本題 ALP 僅輕度上升不符。\n❌ (C) 急性病毒性肝炎通常 ALT 遠高於 AST（AST/ALT < 1），且 GGT 不一定上升至此程度。\n❌ (D) 缺血性肝炎 AST、ALT 會急遽上升甚多（可達數千），且短期內下降，型態不符。\n📚 出處：臨床生化學「肝功能檢查與疾病型態（AST/ALT 比值）」章節"
+   "exp": "✅ (B) AST/ALT 比值大於 2（350/150 ≈ 2.3）、GGT 明顯上升而 ALP 相對正常，為酒精性肝炎的典型型態；治療後 AST、ALT 仍高但比值仍偏 AST。\n❌ (A) 膽道性肝炎應以 ALP、GGT 顯著上升為主，ALT/AST 上升幅度較小，與本題 ALP（50 U/L）在正常範圍內不符。\n❌ (C) 急性病毒性肝炎通常 ALT 遠高於 AST（AST/ALT < 1），且 GGT 不一定上升至此程度。\n❌ (D) 缺血性肝炎 AST、ALT 會急遽上升甚多（可達數千），且短期內下降，型態不符。\n📚 出處：臨床生化學「肝功能檢查與疾病型態（AST/ALT 比值）」章節"
   },
   {
    "n": 58,
@@ -925,7 +925,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
     "progesterone 導致 LH 增加"
    ],
    "a": 1,
-   "exp": "✅ (B) 排卵前雌激素（E2）達高峰，對下視丘-腦下垂體正回饋，引發 LH 大量激增（LH surge），約 36 小時後誘發排卵。\n❌ (A) progesterone 主要由排卵後黃體分泌，排卵前仍低，排卵後才上升。\n❌ (C) E2 在濾泡期即有兩次上升（濾泡末期高峰及黃體期次高峰），並非僅黃體期大量增加。\n❌ (D) 是 LH 造成黃體形成並刺激 progesterone 分泌，而非 progesterone 導致 LH 增加，因果顛倒。\n📚 出處：臨床生化學「月經週期荷爾蒙調控」章節"
+   "exp": "✅ (B) 排卵前雌激素（E2）達高峰，對下視丘-腦下垂體正回饋，引發 LH 大量激增（LH surge），約 36 小時後誘發排卵。\n❌ (A) progesterone 主要由排卵後黃體分泌，排卵前仍低，排卵後才上升。\n❌ (C) E2 在整個月經週期有兩次上升（濾泡期末的排卵前高峰及黃體期次高峰），並非僅黃體期大量增加。\n❌ (D) 是 LH 造成黃體形成並刺激 progesterone 分泌，而非 progesterone 導致 LH 增加，因果顛倒。\n📚 出處：臨床生化學「月經週期荷爾蒙調控」章節"
   },
   {
    "n": 66,

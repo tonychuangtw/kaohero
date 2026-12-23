@@ -800,7 +800,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent3'] = {
     "上顎第一小臼齒近心遠心分叉（mesiodistal furcation）"
    ],
    "a": 3,
-   "exp": "✅ (D) 上顎第一小臼齒的兩根在近遠心向分開，分叉入口深藏在近心與遠心的鄰接面下方——器械被鄰牙擋住又無法從頰舌側繞進去，是全口最難清潔的根分叉。\n❌ (A) 下顎大臼齒的舌側分叉開口寬，器械容易進入。\n❌ (B) 上顎大臼齒的遠心分叉位置較淺，可從頰側或腭側接近。\n❌ (C) 近心分叉雖較深，仍可由腭側進入處理。\n📚 出處：Newman and Carranza's Clinical Periodontology, 13th ed.（Furcation anatomy）。"
+   "exp": "✅ (D) 上顎第一小臼齒的兩根是頰根與腭根，沿頰腭向分開，分叉的開口因此朝向近心與遠心，深藏在鄰接面下方——器械被鄰牙擋住又無法從頰舌側繞進去，是全口最難清潔的根分叉。\n❌ (A) 下顎大臼齒的舌側分叉開口寬，器械容易進入。\n❌ (B) 上顎大臼齒的遠心分叉入口雖比近心更靠根尖，仍可從頰側或腭側接近。\n❌ (C) 近心分叉的入口離牙骨質牙釉質交界較近，且偏向腭側，可由腭側進入處理。\n📚 出處：Newman and Carranza's Clinical Periodontology, 13th ed.（Furcation anatomy）。"
   },
   {
    "n": 57,

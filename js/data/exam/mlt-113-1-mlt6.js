@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
     "②③①④"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Ziehl-Neelsen 抗酸性染色步驟為：①以 carbolfuchsin 加熱染色 ②以 3% HCl-ethanol 脫色 ③以 methylene blue 複染，故順序為 ②①④。\n❌ (A) ①②③順序錯，且 1% NaOH-ethanol 非此染色所用脫色劑。\n❌ (C) ④③②順序完全相反，且使用錯誤試劑。\n❌ (D) ②③①④順序錯，1% NaOH-ethanol 為 Kinyoun 或某些改良法試劑，標準 ZN 法不使用。\n📚 出處：臨床微生物學「抗酸性染色」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Acid-Fast Staining 章節。"
+   "exp": "✅ (B) 說明：Ziehl-Neelsen 抗酸性染色步驟為：①以 carbolfuchsin 加熱染色 ②以 3% HCl-ethanol 脫色 ③以 methylene blue 複染，故順序為 ②①④。\n❌ (A) ①②③順序錯，且 1% NaOH-ethanol 非此染色所用脫色劑。\n❌ (C) ④③②順序完全相反，且使用錯誤試劑。\n❌ (D) ②③①④順序錯，抗酸性染色（含 Kinyoun 冷染法）之脫色劑均為酸性酒精，1% NaOH-ethanol 並非染色試劑（NaOH 是檢體消化去污用）。\n📚 出處：臨床微生物學「抗酸性染色」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Acid-Fast Staining 章節。"
   },
   {
    "n": 10,
@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
     "Trichophyton interdigitale"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：題幹敘述環形紅斑並鏡檢見大分生孢子，M. canis 之特徵為梭形、壁厚、具棘狀突起的大分生孢子，常致體癬環形病灶，符合所述。\n❌ (A) T. rubrum 大分生孢子罕見或形態細長，非典型棘狀，且病灶脫屑較明顯。\n❌ (C) E. floccosum 不產大分生孢子，僅有棍棒狀大分生孢子（macroconidia 少見），不符。\n❌ (D) T. interdigitale 主要致足癬，少見產大分生孢子，形態亦不符。\n📚 出處：臨床微生物學「皮癬菌形態與感染」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dermatophytes 章節。",
+   "exp": "✅ (B) 說明：題幹敘述環形紅斑並鏡檢見大分生孢子，M. canis 之特徵為梭形、壁厚、具棘狀突起的大分生孢子，常致體癬環形病灶，符合所述。\n❌ (A) T. rubrum 大分生孢子罕見或形態細長，非典型棘狀，且病灶脫屑較明顯。\n❌ (C) E. floccosum 之大分生孢子為壁薄光滑、棍棒狀且成簇，無棘狀突起（不產小分生孢子），與圖示厚壁多棘之梭形孢子不符。\n❌ (D) T. interdigitale 主要致足癬，少見產大分生孢子，形態亦不符。\n📚 出處：臨床微生物學「皮癬菌形態與感染」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dermatophytes 章節。",
    "fig": "img/q/113020_308_44_72.webp"
   },
   {

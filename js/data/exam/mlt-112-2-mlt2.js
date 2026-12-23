@@ -209,7 +209,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "Hb F"
    ],
    "a": 0,
-   "exp": "✅ (A) 酸性（pH 6.2）citrate agar 電泳可依血紅素電荷差異分離。Hb C 在此條件下帶正電荷最多、移動位置最靠近陽極（相對 Hb S、Hb F、Hb H 而言，Hb C 位於最靠陽極端之上），故選 Hb C。\n❌ (B) Hb S 在 citrate agar 上移動位置在 Hb A 與 Hb C 之間，非最靠陽極。\n❌ (C) Hb H（β4）在酸性電泳下移動位置偏陰極端，不靠近陽極。\n❌ (D) Hb F 在 citrate agar 上移動位置於 Hb A 附近，非最靠陽極。\n📚 出處：AABB Technical Manual 血紅素電泳章節；acid citrate agar 電泳各 Hb 之相對移動。"
+   "exp": "✅ (A) 酸性（pH 6.2）citrate agar 電泳的分離並非單純依電荷，主要取決於血紅素與瓊脂中 agaropectin 的結合程度。Hb C 與 agaropectin 結合最明顯，移動位置最靠近陽極（相對 Hb S、Hb F、Hb H 而言，Hb C 位於最靠陽極端之上），故選 Hb C。\n❌ (B) Hb S 在 citrate agar 上移動位置在 Hb A 與 Hb C 之間，非最靠陽極。\n❌ (C) Hb H（β4）在酸性電泳下移動位置偏陰極端，不靠近陽極。\n❌ (D) Hb F 在 citrate agar 上移動位置於 Hb A 附近，非最靠陽極。\n📚 出處：AABB Technical Manual 血紅素電泳章節；acid citrate agar 電泳各 Hb 之相對移動。"
   },
   {
    "n": 15,
@@ -449,7 +449,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "Chronic lymphocytic leukemia"
    ],
    "a": 2,
-   "exp": "✅ (C) 病人 69% blast、骨髓 96% blast，MPO 陰性，流式細胞 CD34/CD19/CD10/CD22/CD79a 高度陽性（98%），cyt-MPO 陰性，符合 precursor-B ALL 之免疫表現型（B 系標記陽性、髓系標記陰性）。\n❌ (A) Acute myeloblastic leukemia 會有 MPO 或髓系標記（CD13/CD33）陽性，本例不符。\n❌ (B) Acute myelomonocytic leukemia 具單核球系特徵，本例無。\n❌ (D) CLL 為成熟 B 細胞疾病，多見於老年人，不會出現大量 blast。\n📚 出處：WHO B-lymphoblastic leukemia 免疫分型；B 系標記 CD19/CD22/CD79a 陽性、cyt-MPO 陰性。",
+   "exp": "✅ (C) 病人 69% blast、骨髓 96% blast，MPO 陰性，流式細胞 CD34/CD19/CD10/CD22/CD79a 高度陽性（98%），TdT 陽性，cyt-MPO 陰性，符合 precursor-B ALL 之免疫表現型；CD13、CD15 僅部分陽性，屬 B-ALL 可見的髓系標記異常共同表現，不改變診斷。\n❌ (A) Acute myeloblastic leukemia with minimal maturation 雖可 MPO 染色陰性並表現 CD13，但不會同時強表現 CD19/CD10/CD22/CD79a 等多種 B 系標記；本例 B 系標記達 98%、cyt-MPO 陰性，故不符。\n❌ (B) Acute myelomonocytic leukemia 具單核球系特徵，本例無。\n❌ (D) CLL 為成熟 B 細胞疾病，多見於老年人，不會出現大量 blast。\n📚 出處：WHO B-lymphoblastic leukemia 免疫分型；B 系標記 CD19/CD22/CD79a 陽性、cyt-MPO 陰性。",
    "fig": "img/q/112100_308_22_31.webp"
   },
   {
@@ -986,7 +986,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "國人Miᵃ抗原頻率為＜1%"
    ],
    "a": 2,
-   "exp": "✅ (C) 台灣捐血中心提供的抗體篩檢細胞含 Mia 抗原陽性細胞，可偵測到 anti-Mia 抗體，故此敘述正確。\n❌ (A) Mia（Miltenberger 系統）不屬 Rh 相關抗原，而是獨立於 Rh 的抗原系統（Miltenberger）。\n❌ (B) Mia 抗原表位位於醣蛋白（GP Mur、GP MiIII 等）上，非單純醣類。\n❌ (D) 國人 Mia 抗原頻率相當高（約 7% 以上），並非 <1%。\n📚 出處：AABB Technical Manual Miltenberger/Mia 抗原章節；台灣 Mia 抗原盛行率與篩檢細胞。"
+   "exp": "✅ (C) 台灣捐血中心提供的抗體篩檢細胞含 Mia 抗原陽性細胞，可偵測到 anti-Mia 抗體，故此敘述正確。\n❌ (A) Mia 不屬 Rh 相關抗原，而是屬於 MNS 血型系統（舊稱 Miltenberger 亞系統）。\n❌ (B) Mia 抗原表位位於醣蛋白（GP Mur、GP MiIII 等）上，非單純醣類。\n❌ (D) 國人 Mia 抗原頻率相當高（約 7% 以上），並非 <1%。\n📚 出處：AABB Technical Manual Miltenberger/Mia 抗原章節；台灣 Mia 抗原盛行率與篩檢細胞。"
   },
   {
    "n": 70,
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "冷凍冰箱必須有溫度變化之警報系統，其感應棒應放在溫度最不容易變化的地方"
    ],
    "a": 3,
-   "exp": "✅ (D) 冷凍冰箱警報感應棒應置於「溫度最易變化處」才能及早偵測異常，敘述說「最不容易變化處」錯誤。\n❌ (A) 冷藏冰箱須另備獨立溫度計以核對紀錄，敘述正確。\n❌ (B) 連續溫度紀錄紙之感溫棒須浸於液體（如甘油）中以避免讀值延遲，敘述正確。\n❌ (C) 警報系統應有獨立電源，斷電時仍可運作，敘述正確。\n📚 出處：AABB Technical Manual 血庫設備品管章節；冰箱溫度監測與警報系統規範。"
+   "exp": "✅ (D) 冷凍冰箱警報感應棒應置於「溫度最易變化處」才能及早偵測異常，敘述說「最不容易變化處」錯誤。\n❌ (A) 冷藏冰箱須另備獨立溫度計以核對紀錄，敘述正確。\n❌ (B) 連續溫度紀錄紙之感溫棒須浸於液體（如甘油）中，以模擬血品實際溫度、避免開關門時空氣溫度短暫波動的干擾，敘述正確。\n❌ (C) 警報系統應有獨立電源，斷電時仍可運作，敘述正確。\n📚 出處：AABB Technical Manual 血庫設備品管章節；冰箱溫度監測與警報系統規範。"
   },
   {
    "n": 72,
@@ -1084,7 +1084,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "B型RhD陰性，不須加作Dᵘ test（weak D test）"
    ],
    "a": 0,
-   "exp": "✅ (A) 黃色試劑測 anti-A、藍色試劑測 anti-B；黃色無反應、藍色有反應表示病人為 A 型；抗 D（無色透明試劑）無反應，須加作 Du（weak D）試驗確認是否為弱 D 或真陰性，故選 A。\n❌ (B) RhD 無反應不可直接判為陽性，必須加作 weak D。\n❌ (C) 藍色有反應、黃色無反應代表 A 型而非 B 型。\n❌ (D) 分型錯誤，且 RhD 無反應仍須加作 weak D。\n📚 出處：AABB Technical Manual ABO/RhD 分型章節；正向分型試劑顏色與 weak D 試驗。"
+   "exp": "✅ (A) 藍色試劑為 anti-A、黃色試劑為 anti-B；黃色無反應、藍色有反應表示病人為 A 型；抗 D（無色透明試劑）無反應，須加作 Du（weak D）試驗確認是否為弱 D 或真陰性，故選 A。\n❌ (B) RhD 無反應不可直接判為陽性，必須加作 weak D。\n❌ (C) 藍色有反應、黃色無反應代表 A 型而非 B 型。\n❌ (D) 分型錯誤，且 RhD 無反應仍須加作 weak D。\n📚 出處：AABB Technical Manual ABO/RhD 分型章節；正向分型試劑顏色與 weak D 試驗。"
   },
   {
    "n": 77,

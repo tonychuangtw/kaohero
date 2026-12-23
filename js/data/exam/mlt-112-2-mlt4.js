@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt4'] = {
     "Ly49"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：NKG2D 是 NK 細胞（及部分 T 細胞）的活化性受體，辨識壓力誘導的 MHC class I 相關分子 MICA／MICB（及 ULBPs），結合後傳遞活化訊息。\n❌ (B) KIR-2DL 屬抑制性受體，辨識古典 HLA-A/B，傳遞 ITIM 抑制訊息。\n❌ (C) KIR-3DL 亦為抑制性受體，配體為 HLA-A/B，不辨識 MICA/MICB。\n❌ (D) Ly49 為小鼠 NK 細胞受體，配體為古典 MHC I，且多屬抑制性。\n📚 出處：Janeway's Immunobiology 第 3 章 NK 細胞受體（NKG2D 與 MICA/MICB）；Abbas Cellular and Molecular Immunology NK 細胞章節。"
+   "exp": "✅ (A) 說明：NKG2D 是 NK 細胞（及部分 T 細胞）的活化性受體，辨識壓力誘導的 MHC class I 相關分子 MICA／MICB（及 ULBPs），結合後傳遞活化訊息。\n❌ (B) KIR-2DL 屬抑制性受體，主要辨識古典 HLA-C，傳遞 ITIM 抑制訊息。\n❌ (C) KIR-3DL 亦為抑制性受體，配體為 HLA-A/B，不辨識 MICA/MICB。\n❌ (D) Ly49 為小鼠 NK 細胞受體，配體為古典 MHC I，且多屬抑制性。\n📚 出處：Janeway's Immunobiology 第 3 章 NK 細胞受體（NKG2D 與 MICA/MICB）；Abbas Cellular and Molecular Immunology NK 細胞章節。"
   },
   {
    "n": 3,
@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt4'] = {
     "B細胞"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：樹突細胞（尤其未成熟 DC）抗原呈獻能力最強，具高量 MHC II 與共刺激分子 CD80/CD86，能有效活化 naïve T 細胞使其分化為 effector T 細胞。\n❌ (B) 膠質細胞（glial cell）為神經系統支持細胞，非專職抗原呈獻細胞。\n❌ (C) 巨噬細胞抗原呈獻對象主要為已活化 T 細胞，活化 naïve T 細胞能力較弱。\n❌ (D) B 細胞雖可呈獻抗原，但共刺激分子表現較低，活化 naïve T 細胞能力不及 DC。\n📚 出處：Janeway's Immunobiology 第 6 章抗原呈獻與樹突細胞；Abbas Cellular and Molecular Immunology 抗原呈獻細胞章節。"
+   "exp": "✅ (A) 說明：樹突細胞（尤其成熟 DC）抗原呈獻能力最強，具高量 MHC II 與共刺激分子 CD80/CD86，能有效活化 naïve T 細胞使其分化為 effector T 細胞。\n❌ (B) 膠質細胞（glial cell）為神經系統支持細胞，非專職抗原呈獻細胞。\n❌ (C) 巨噬細胞抗原呈獻對象主要為已活化 T 細胞，活化 naïve T 細胞能力較弱。\n❌ (D) B 細胞雖可呈獻抗原，但共刺激分子表現較低，活化 naïve T 細胞能力不及 DC。\n📚 出處：Janeway's Immunobiology 第 6 章抗原呈獻與樹突細胞；Abbas Cellular and Molecular Immunology 抗原呈獻細胞章節。"
   },
   {
    "n": 5,
@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt4'] = {
     "CD4和CD8是TCR複合體的輔助受體"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：CD25（IL-2Rα）不是 BCR 複合體輔助受體，而是 T 細胞（尤其 Treg 與活化 T 細胞）的 IL-2 受體α鏈；BCR 複合體輔助受體為 Igα（CD79a）與 Igβ（CD79b），故此敘述錯誤。\n❌ (A) BCR 的 ITAM 位於 Igα/Igβ 胞內區，正確。\n❌ (B) TCR 的 ITAM 位於 CD3γ/δ/ε 與 ζ 鏈胞內區，正確。\n❌ (D) CD4 與 CD8 分別結合 MHC II 與 MHC I，為 TCR 輔助受體，正確。\n📚 出處：Janeway's Immunobiology 第 7 章 BCR/TCR 複合體結構；Abbas Cellular and Molecular Immunology 淋巴球受體章節。"
+   "exp": "✅ (C) 說明：CD25（IL-2Rα）不是 BCR 複合體輔助受體，而是 T 細胞（尤其 Treg 與活化 T 細胞）的 IL-2 受體α鏈；BCR 複合體的輔助受體為 CD19／CD21／CD81 複合體，Igα（CD79a）與 Igβ（CD79b）則是 BCR 複合體本身的訊息傳遞次單元，故此敘述錯誤。\n❌ (A) BCR 的 ITAM 位於 Igα/Igβ 胞內區，正確。\n❌ (B) TCR 的 ITAM 位於 CD3γ/δ/ε 與 ζ 鏈胞內區，正確。\n❌ (D) CD4 與 CD8 分別結合 MHC II 與 MHC I，為 TCR 輔助受體，正確。\n📚 出處：Janeway's Immunobiology 第 7 章 BCR/TCR 複合體結構；Abbas Cellular and Molecular Immunology 淋巴球受體章節。"
   },
   {
    "n": 8,

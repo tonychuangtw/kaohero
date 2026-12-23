@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['nur-112-3-nur1'] = {
     "Terbutaline"
    ],
    "a": 2,
-   "exp": "✅ (C) 類固醇是慢性阻塞性肺病用藥中唯一具抗發炎作用者。\n❌ (A) Salmeterol 為長效支氣管擴張劑。\n❌ (B) Ipratropium 為抗膽鹼型支氣管擴張劑。\n❌ (D) Terbutaline 為 β2 致效劑。\n📚 出處：藥理學（慢性阻塞性肺病用藥）"
+   "exp": "✅ (C) 類固醇是四個選項中唯一具抗發炎作用者（慢性阻塞性肺病用藥中，PDE4 抑制劑 Roflumilast 也有抗發炎作用）。\n❌ (A) Salmeterol 為長效支氣管擴張劑。\n❌ (B) Ipratropium 為抗膽鹼型支氣管擴張劑。\n❌ (D) Terbutaline 為 β2 致效劑。\n📚 出處：藥理學（慢性阻塞性肺病用藥）"
   },
   {
    "n": 33,

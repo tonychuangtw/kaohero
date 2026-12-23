@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent6'] = {
     "cleft lip and palate（唇腭裂）"
    ],
    "a": 1,
-   "exp": "✅ (B) 威廉氏症候群的牙科特徵是牙齒細小、形態異常與先天缺牙，並不以贅生齒著稱，與多生牙的關聯最低。\n❌ (A) 嘉德耐氏症候群的三大特徵之一就是多發性贅生齒與骨瘤。\n❌ (C) 鎖骨顱骨發育不全以大量贅生齒與恆牙萌發受阻為典型表現。\n❌ (D) 唇腭裂病人在裂隙旁常出現贅生齒。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Supernumerary teeth and associated syndromes）。"
+   "exp": "✅ (B) 威廉氏症候群的牙科特徵是牙齒細小、形態異常與先天缺牙，並不以贅生齒著稱，與多生牙的關聯最低。\n❌ (A) 嘉德耐氏症候群的典型三徵是大腸多發性息肉、骨瘤與皮膚軟組織腫瘤，牙科方面常伴隨贅生齒、阻生牙與牙瘤，與贅生齒相關。\n❌ (C) 鎖骨顱骨發育不全以大量贅生齒與恆牙萌發受阻為典型表現。\n❌ (D) 唇腭裂病人在裂隙旁常出現贅生齒。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Supernumerary teeth and associated syndromes）。"
   },
   {
    "n": 44,

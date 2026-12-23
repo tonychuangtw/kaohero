@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent3'] = {
     "有細胞及有外在纖維牙骨質（cellular extrinsic fiber cementum）"
    ],
    "a": 2,
-   "exp": "✅ (C) 有細胞、內在纖維牙骨質分布在牙根的根尖一半與根分叉處，它由牙骨質細胞自行分泌纖維、沉積速度快，主要負責牙齒萌發後的持續補償與修復。\n❌ (A) 無細胞無纖維牙骨質只出現在齒頸部覆蓋釉質的一小片區域。\n❌ (B) 無細胞外在纖維牙骨質分布在牙根的「冠側」一半到三分之二，負責錨定。\n❌ (D) 有細胞外在纖維牙骨質是混合型，並非根尖一半的主要類型。\n📚 出處：Nanci, Ten Cate's Oral Histology, 9th ed., Ch.9（Classification and distribution of cementum）。"
+   "exp": "✅ (C) 有細胞、內在纖維牙骨質分布在牙根的根尖一半與根分叉處，它由造牙骨質細胞（cementoblast）自行分泌纖維、沉積速度快，主要負責牙齒萌發後的持續補償與修復。\n❌ (A) 無細胞無纖維牙骨質只出現在齒頸部覆蓋釉質的一小片區域。\n❌ (B) 無細胞外在纖維牙骨質分布在牙根的「冠側」一半到三分之二，負責錨定。\n❌ (D) 有細胞外在纖維牙骨質是混合型，並非根尖一半的主要類型。\n📚 出處：Nanci, Ten Cate's Oral Histology, 9th ed., Ch.9（Classification and distribution of cementum）。"
   },
   {
    "n": 7,
@@ -970,7 +970,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent3'] = {
     "手術方法主要分成兩類，即為蒂狀瓣（pedicle graft）移植及游離軟組織移植（free gingival graft）"
    ],
    "a": 2,
-   "exp": "✅ (C) 依 Miller 分類，只有 Class I 與 II（軟組織退縮未越過黏膜牙齦交界、齒間骨與軟組織完好）可望達成「完全」根面覆蓋；Class III 因齒間組織已喪失，只能取得部分覆蓋，所以這句錯誤。\n❌ (A) 敘述正確：全皮層瓣與蒂狀瓣都是可行的術式，成果差異不大。\n❌ (B) 敘述正確：暴露的牙根面必須先清創，移植組織才附著得上去。\n❌ (D) 敘述正確：根面覆蓋術大致分為蒂狀瓣與游離移植兩大類。\n📚 出處：Newman and Carranza's Clinical Periodontology, 13th ed.（Root coverage procedures；Miller classification）。"
+   "exp": "✅ (C) 依 Miller 分類，只有 Class I（退縮未達黏膜牙齦交界）與 Class II（退縮達到或越過黏膜牙齦交界）因齒間骨與軟組織完好，可望達成「完全」根面覆蓋；Class III 因齒間組織已喪失，只能取得部分覆蓋，所以這句錯誤。\n❌ (A) 敘述正確：全皮層瓣與蒂狀瓣都是可行的術式，成果差異不大。\n❌ (B) 敘述正確：暴露的牙根面必須先清創，移植組織才附著得上去。\n❌ (D) 敘述正確：根面覆蓋術大致分為蒂狀瓣與游離移植兩大類。\n📚 出處：Newman and Carranza's Clinical Periodontology, 13th ed.（Root coverage procedures；Miller classification）。"
   },
   {
    "n": 69,

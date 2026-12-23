@@ -794,7 +794,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent2'] = {
     "IgG"
    ],
    "a": 2,
-   "exp": "✅ (C) 第一型過敏反應的核心就是 IgE——它預先結合在肥大細胞與嗜鹼性球表面的高親和力受體上，抗原一來就交聯受體並引發去顆粒，數分鐘內釋出組織胺。\n❌ (A) IgA 負責黏膜表面的中和作用。\n❌ (B) IgD 主要作為未成熟 B 細胞表面的受體。\n❌ (D) IgG 參與的是第二、三型過敏反應與 ADCC。\n📚 出處：Abbas, Cellular and Molecular Immunology, 10th ed.（Immediate hypersensitivity）。"
+   "exp": "✅ (C) 第一型過敏反應的核心就是 IgE——它預先結合在肥大細胞與嗜鹼性球表面的高親和力受體上，抗原一來就交聯受體並引發去顆粒，數分鐘內釋出組織胺。\n❌ (A) IgA 負責黏膜表面的中和作用。\n❌ (B) IgD 主要與 IgM 一起表現在成熟但尚未接觸抗原的（naive）B 細胞表面，作為抗原受體。\n❌ (D) IgG 參與的是第二、三型過敏反應與 ADCC。\n📚 出處：Abbas, Cellular and Molecular Immunology, 10th ed.（Immediate hypersensitivity）。"
   },
   {
    "n": 56,

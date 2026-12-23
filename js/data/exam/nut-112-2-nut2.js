@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut2'] = {
     "視網素（retinolene）"
    ],
    "a": 3,
-   "exp": "✅ (D) 體內視網醇衍生物包括視網醇（retinol）、視網醛（retinal）、視網酸（retinoic acid）及視網醇酯（retinyl ester），並無「retinolene」此型。\n❌ (A) 視網醛為視覺循環中 11-cis-retinal 的形式，存在體內。\n❌ (B) 視網醇為肝臟主要儲存與運送形式。\n❌ (C) 視網酸為調控基因表現的活性形式。\n📚 出處：Mahan & Escott-Stump《Krause's Food and the Nutrition Care Process》維生素 A 代謝章節"
+   "exp": "✅ (D) 體內視網醇衍生物包括視網醇（retinol）、視網醛（retinal）、視網酸（retinoic acid）及視網醇酯（retinyl ester），並無「retinolene」此型。\n❌ (A) 視網醛為視覺循環中 11-cis-retinal 的形式，存在體內。\n❌ (B) 視網醇為血液中與視網醇結合蛋白（RBP）結合運送的主要形式，存在體內；肝臟則主要以視網醇酯儲存。\n❌ (C) 視網酸為調控基因表現的活性形式。\n📚 出處：Mahan & Escott-Stump《Krause's Food and the Nutrition Care Process》維生素 A 代謝章節"
   },
   {
    "n": 25,
@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut2'] = {
     "以輸血為最佳的治療方式"
    ],
    "a": 3,
-   "exp": "✅ (D) 慢性發炎貧血治療以處理原發發炎疾病為主，輸血僅用於嚴重貧血，並非最佳治療方式，敘述錯誤。\n❌ (A) 屬正常血球性貧血（normocytic anemia），敘述正確。\n❌ (B) 發炎性細胞激素（如 hepcidin 上升）造成鐵利用障礙，敘述正確。\n❌ (C) 因鐵被鎖在儲存池且 hepcidin 抑制吸收，補鐵效果差。\n📚 出處：Mahan & Escott-Stump《Krause's Food and the Nutrition Care Process》貧血章節"
+   "exp": "✅ (D) 慢性發炎貧血治療以處理原發發炎疾病為主，輸血僅用於嚴重貧血，並非最佳治療方式，敘述錯誤。\n❌ (A) 屬正常血球性貧血（normocytic anemia），敘述正確。\n❌ (B) 發炎性細胞激素（如 IL-6）過度增加，刺激肝臟分泌 hepcidin，造成鐵利用障礙，敘述正確。\n❌ (C) 因鐵被鎖在儲存池且 hepcidin 抑制吸收，補鐵效果差。\n📚 出處：Mahan & Escott-Stump《Krause's Food and the Nutrition Care Process》貧血章節"
   },
   {
    "n": 33,

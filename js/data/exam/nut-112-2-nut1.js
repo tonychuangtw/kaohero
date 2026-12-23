@@ -154,7 +154,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut1'] = {
     "動作電位引起鈣離子通道雷恩諾鹼受體（ryanodine receptor）之孔道打開"
    ],
    "a": 1,
-   "exp": "✅ (B) 動作電位經 T-小管使二羥基吡啶受體（DHPR）發生構型改變，進而機械性開啟肌漿網上雷恩諾鹼受體（RYR）釋放鈣，並非「活化」DHPR 本身，敘述有誤。\n❌ (A) 動作電位由細胞膜沿 T-小管向細胞內部傳遞，敘述正確。\n❌ (C) DHPR 因電位變化產生結構改變，屬電壓感受器，敘述正確。\n❌ (D) RYR 孔道打開使肌漿網鈣離子釋出，引發收縮，敘述正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》骨骼肌興奮-收縮耦合章節。"
+   "exp": "✅ (B) 二羥基吡啶受體（DHPR）位於 T-小管膜上，不在肌漿網上；肌漿網上的是雷恩諾鹼受體（RYR）。動作電位經 T-小管使 DHPR 發生構型改變，進而機械性開啟肌漿網上的 RYR 釋放鈣，此選項把 DHPR 的位置說成肌漿網，敘述有誤。\n❌ (A) 動作電位由細胞膜沿 T-小管向細胞內部傳遞，敘述正確。\n❌ (C) DHPR 因電位變化產生結構改變，屬電壓感受器，敘述正確。\n❌ (D) RYR 孔道打開使肌漿網鈣離子釋出，引發收縮，敘述正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》骨骼肌興奮-收縮耦合章節。"
   },
   {
    "n": 11,
@@ -280,7 +280,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut1'] = {
     "β 運動神經元"
    ],
    "a": 0,
-   "exp": "✅ (A) 肌梭與肌梭內纖維平行排列，偵測骨骼肌長度及其變化速率，負責本體感覺中的長度監控。\n❌ (B) 高基肌腱器與肌腱串聯，偵測肌肉張力（張力監控），非長度。\n❌ (C) α 運動神經元支配骨骼肌收縮，屬傳出而非感測。\n❌ (D) β 運動神經元支配肌梭內纖維，屬傳出而非感測長度。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》肌肉感覺器與運動控制章節。"
+   "exp": "✅ (A) 肌梭與肌梭外纖維平行排列，偵測骨骼肌長度及其變化速率，負責本體感覺中的長度監控。\n❌ (B) 高基肌腱器與肌腱串聯，偵測肌肉張力（張力監控），非長度。\n❌ (C) α 運動神經元支配骨骼肌收縮，屬傳出而非感測。\n❌ (D) β 運動神經元支配肌梭內纖維，屬傳出而非感測長度。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》肌肉感覺器與運動控制章節。"
   },
   {
    "n": 20,
@@ -350,7 +350,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut1'] = {
     "Pro-Gly-Ala-Arg"
    ],
    "a": 2,
-   "exp": "✅ (C) Edman反應自N端依序切除一個胺基酸，連續兩次即移除Ser與Pro，剩餘序列為Gly-Ala-Arg。\n❌ (A) Pro-Gly-Ala只有三個殘基且由Pro起算，少切了一個胺基酸。\n❌ (B) Ser-Pro-Gly是切下之N端部分，並非剩餘產物。\n❌ (D) Pro-Gly-Ala-Arg僅切除一個胺基酸（Ser）。\n📚 出處：Lehninger《Principles of Biochemistry》蛋白質定序與Edman降解章節。"
+   "exp": "✅ (C) Edman反應自N端依序切除一個胺基酸，連續兩次即移除Ser與Pro，剩餘序列為Gly-Ala-Arg。\n❌ (A) Pro-Gly-Ala只有三個殘基且由Pro起算，少切了一個胺基酸。\n❌ (B) Ser-Pro-Gly含有已被切除的Ser與Pro，且兩次反應並未切到Gly，故不是剩餘產物。\n❌ (D) Pro-Gly-Ala-Arg僅切除一個胺基酸（Ser）。\n📚 出處：Lehninger《Principles of Biochemistry》蛋白質定序與Edman降解章節。"
   },
   {
    "n": 25,
@@ -574,7 +574,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut1'] = {
     "-5.67 kcal/mol"
    ],
    "a": 1,
-   "exp": "✅ (B) ΔG'0 = -nFΔE'0 = -(2)(96.5)(-0.123) = 23.7 kJ/mol，故自由能變化約為+23.7 kJ/mol。\n❌ (A) -99 kcal/mol數值與符號皆錯誤，未正確代入公式。\n❌ (C) 99.1 kcal/mol為單位與數值換算錯誤之結果。\n❌ (D) -5.67 kcal/mol符號與單位皆不符計算所得。\n📚 出處：Lehninger《Principles of Biochemistry》生物能量學自由能與還原電位換算章節。"
+   "exp": "✅ (B) ΔG'0 = -nFΔE'0 = -(2)(96.5)(-0.123) = 23.7 kJ/mol，故自由能變化約為+23.7 kJ/mol。\n❌ (A) -99 kcal/mol數值與符號皆錯誤，未正確代入公式。\n❌ (C) 99.1 kcal/mol為單位與數值換算錯誤之結果。\n❌ (D) 23.7 kJ/mol÷4.18≈+5.67 kcal/mol，此選項數值與單位換算相符，但正負號相反，故錯誤。\n📚 出處：Lehninger《Principles of Biochemistry》生物能量學自由能與還原電位換算章節。"
   }
  ]
 };
