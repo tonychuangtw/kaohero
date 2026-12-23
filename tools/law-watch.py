@@ -69,10 +69,11 @@ def nums(t, arts):
 def notes(note): return [x for x in re.split(r'(?:^|(?<=。))\d+\.', re.sub(r'\s', '', note or '')) if x]     # 施行註記一則一則拆開
 def dated(it): return list(re.finditer(D8 + r'(?=(?:會同|令)?(?:發布)?(?:修正|增訂|制定|訂定|刪除))', it))
 
-def effective(note, art, date, arts=(), L=None):
+def effective(note, art, date, arts=(), L=None, last=False):
     """施行註記 → (施行日, 備註)。註記沒提到這次修正＝修正日就施行；看不出來回 (0, 原文)
     12/10 補兩種寫法：「自 X 年 X 月 X 日修正發布後三年施行」（食品良好衛生規範準則）、
-    「自…修正公布之某法第五章施行之日施行」（法庭席位布置規則，去查那部法的施行註記；L 沒給就照舊回 0）"""
+    「自…修正公布之某法第五章施行之日施行」（法庭席位布置規則，去查那部法的施行註記；L 沒給就照舊回 0）
+    同一條分幾段施行（道交條例 35：第 1～5 項 10/31、第 6 項 12/31）：平常回最早那段，備註寫還有哪天；last=True 回最晚那段（12/23）"""
     t = re.sub(r'\s', '', note or '')
     t = re.sub(rf'自{D8}修正(公布|發布)後', r'自\4後', t)
     if L is not None:
@@ -85,17 +86,21 @@ def effective(note, art, date, arts=(), L=None):
         ds = [m for m in dated(it) if ymd(*m.groups()) == date]
         if not ds: continue
         b = re.sub(r'依第[\d-]+條(第\d+項)?規定[：:，]?', '', it[ds[0].end():]); early = '；可自願提前適用' if '自願' in b else ''
-        rest, mine, pos, lastns = None, None, 0, None
+        rest, mine, pos, lastns, segs = None, None, 0, None, []
         for m in re.finditer(rf'自{D8}起?施行|施行期間，?自{D8}起|自(?:公布|發布)(?:日|生效日)?後?([一二三四五六七八九十]+)(個月|年)後?施行|自(?:公布|發布)(?:生效)?日(?:起?施行|起)|(?:施行日期，?)?由[^，；。]{{2,12}}定之', b):
             g = m.groups(); sc = b[pos:m.start()]; pos = m.end()
             d = ymd(*g[:3]) if g[0] else ymd(*g[3:6]) if g[3] else later(date, cn(g[6]), g[7]) if g[6] else date if m[0].startswith('自') else 0
             ns = nums(sc, arts)
+            own = art in ns
             if not ns and lastns and not re.search(r'其餘|餘條文', sc): ns = lastns     # 「；前者以外之…」接著講同一批條文（食品良好衛生規範準則）
             lastns = ns
             if art in ns and not (re.search(r'其餘|餘條文', sc) and mine is not None):
                 part = re.search(rf'第{re.escape(art)}條(第[^條]{{0,12}}[項款目]|附表|.{{0,4}}部分)', sc)
+                if own and part: segs.append(d)
                 mine = (d, '只有部分項款' if part else '') if mine is None or d > mine[0] > 0 or not d else mine
             elif not ns or re.search(r'外，?$|其餘', sc): rest = d
+        if not last and mine is not None and len(set(segs)) > 1 and any(segs):
+            mine = (min(x for x in segs if x), '只有部分項款先施行，其餘' + '、'.join(str(x) if x else '施行日另定' for x in sorted(set(segs), key=lambda x: x or 99999999)[1:]))
         got = mine if mine is not None else (rest, '') if rest is not None else (date, '') if pos else (0, it[:80])
         return (got[0], (got[1] or ('' if got[0] else it[:80])) + early)
     return date, ''
@@ -108,11 +113,16 @@ def state(I, L, wrote, today=None):
         l = L.get(x['law'], dict(eff='', arts={})); was = x.get('state')
         es = [effective(l.get('eff'), k, x['date'], l['arts'], L) for k in ([x['art']] if x['art'] else x.get('arts') or [''])]
         on = [d for d, _ in es if d and d <= today]; off = [d for d, _ in es if d > today]
+        on += [int(d) for _, w in es if on for d in re.findall(r'\d{8}', w.partition('先施行')[2]) if int(d) <= today]      # 分段施行：生效日算到已施行的最後一段
         x['eff'] = max(on) if on else min(off) if off else 0; x['why'] = next((w for _, w in es if w), '')
         x['state'] = 'on' if on else 'off' if off else 'ask'
         if x['state'] == 'on' and all(q[2] == 'note' and wrote.get(f'{q[0]}#{q[1]}', 0) > x['eff'] for q in x['qs']): x['state'] = 'low'
         if not x['why']: del x['why']
-        if was == 'off' and x['state'] != 'off': due.append(x)
+        later = [int(d) for d in re.findall(r'\d{8}', x.get('why', '').partition('先施行')[2])]     # 分段施行的，後面那段到期也要再提醒一次
+        nxt = min((d for d in later if d > today), default=0); hit = x.get('later') and x['later'] <= today
+        x.pop('later', None)
+        if nxt: x['later'] = nxt
+        if was == 'off' and x['state'] != 'off' or hit: due.append(x)
     return due
 
 def digits(t): return re.sub(r'[〇○零一二三四五六七八九十百]+', lambda m: str(cn(m[0])), norm(t))
@@ -299,7 +309,10 @@ def essay(Q, L, ok, I=()):
     return out
 
 def main():
-    a = sys.argv[1:]; dry = '--dry' in a; a = [x for x in a if x != '--dry']; I = load_json(IMPACT, [])
+    a = sys.argv[1:]
+    if a and a[0] not in ('--dry', '--since', '--ref', '--show', '--old', '--essay', '--done', '--page'):     # 12/23：打 --help 結果整套跑完、改了清單與基準
+        print(__doc__); sys.exit(0 if a[0] in ('-h', '--help') else 2)
+    dry = '--dry' in a; a = [x for x in a if x != '--dry']; I = load_json(IMPACT, [])
     if a[:1] in (['--done'], ['--show']):
         if a[2:3] == ['整部']: a[2] = ''
         hit = [x for x in I if x['law'] == a[1] and x['art'] == (a[2] if len(a) > 2 else '') and (a[0] == '--show' or not x.get('done'))]

@@ -167,12 +167,21 @@ def pending(laws, n, a, today=None):
     L = laws.get(n)
     if not L or not L.get('eff', '').strip() or a not in L['arts']: return None
     w = _watch(); today = int(today or time.strftime('%Y%m%d', time.gmtime(time.time() + 8 * 3600)))
-    for it in w.notes(L['eff']):
-        for m in w.dated(it):
-            d = w.ymd(*m.groups()); b = it[m.end():]; whole = bool(re.match(r'(會同|令)?(修正|制定|訂定)?(發布|公布)?(之|名稱及)*全文', b)) or '全文' in b[:20]
+    def items(t):      # 註記點名這一條的哪幾項；沒寫到項回空集合
+        s = set()
+        for g in re.findall(rf'第{re.escape(a)}條第([\d、～]+)項', t):
+            for x in g.split('、'):
+                r = [int(y) for y in x.split('～') if y]
+                if r: s |= set(range(r[0], r[-1] + 1))
+        return s
+    seen = set()      # 較新的修正已經施行的項：同一項更早那次「施行日期另定」就不算了（道交條例 35）
+    for d, it, m in sorted(((w.ymd(*m.groups()), it, m) for it in w.notes(L['eff']) for m in w.dated(it)), key=lambda x: -x[0]):
+            b = it[m.end():]; whole = bool(re.match(r'(會同|令)?(修正|制定|訂定)?(發布|公布)?(之|名稱及)*全文', b)) or '全文' in b[:20]
             if a not in w.nums(b.split('，依第')[0], L['arts']) and not whole: continue
-            e, why = w.effective(L['eff'], a, d, L['arts'], laws)
+            e, why = w.effective(L['eff'], a, d, L['arts'], laws, last=True)
             if not e: e = _late(laws, w, it[m.end():], d, today)
+            if e and e <= today: seen |= items(it)
+            if not e and items(it) and items(it) <= seen: continue
             if (e and e <= today) or d < 20150101: continue      # 早年的「施行日期另定」多半早就施行，只是資料庫沒補記
             return dict(date=d, eff=e, note=it.strip('。'), part='部分' in why or bool(re.search(rf'第{a}條(文)?(之)?第[^條]{{0,12}}[項款目]', it)), whole=whole)
     return None

@@ -97,4 +97,15 @@ tx = law.text(LP, '甲法', '15', 20261223); eq('附現行舊條文', ['⚠' in 
 eq('新增的條文現在還沒有', '現在還沒有這條規定' in law.text(LP, '甲法', '16-1', 20261223), True)
 def boom(u, d): raise OSError
 law.version = boom; eq('舊條文抓不到就不拿來判', '不要拿來判對錯' in law.text(LP, '甲法', '15', 20261223), True)
+# 同一條分段施行（12/23：道交條例 35 整條被當成 12/31 才施行，已施行的第 1～5 項沒人核）
+N3 = '1.一百十四年十一月十九日修正之第35條第6、13項施行日期，由行政院以命令定之；第92-2條定自一百十五年十二月三十一日施行。2.一百十五年八月十七日修正之第35條第6、15項定自一百十五年十二月三十一日施行；第21、67條條文及第35條第1～5、7～14項定自一百十五年十月三十一日施行。'
+LX = {'道條例': dict(date='20260817', drop='', eff=N3, hist='', url='', arts={'35': 'x', '67': 'y', '92-2': 'z'})}
+eq('分段施行：最早與最晚', [lw.effective(N3, '35', 20260817, LX['道條例']['arts'], None, k)[0] for k in (False, True)], [20261031, 20261231])
+I = [dict(law='道條例', art='35', what='mod', date=20260817, qs=[['a', 1, 'exp', 1]])]
+eq('先施行的要核', [lw.state(I, LX, {}, 20261223), I[0]['state'], I[0]['eff'], I[0].get('later')], [[], 'on', 20261031, 20261231])
+eq('後面那段到期再提醒一次', [len(lw.state(I, LX, {}, 20261231)), I[0]['eff'], I[0].get('later'), len(lw.state(I, LX, {}, 20270103))], [1, 20261231, None, 0])
+def pp(a, day): p = law.pending(LX, '道條例', a, day); return p and (p['eff'], p['part'], '6、15' in p['note'])
+eq('查條文附最新一次的施行註記', [pp('35', 20261223), pp('35', 20270101), pp('67', 20261223)], [(20261231, True, True), None, None])
+import subprocess
+r = subprocess.run([sys.executable, T + '/law-watch.py', '--nope'], capture_output=True, text=True); eq('不認得的參數不開跑', [r.returncode, '--since' in r.stdout], [2, True])
 print('✗ 有問題' if bad else '全部通過'); sys.exit(bool(bad))
