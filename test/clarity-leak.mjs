@@ -42,6 +42,18 @@ const SECRET = '測試祕密訂單編號甲乙丙丁';      // 模擬晚一步�
 let bad = 0;
 const ok = (c, m) => { console.log((c ? '  ✓ ' : '  ✗ ') + m); if (!c) bad++; };
 
+/* Clarity 程式整支測試只下載一次、各分頁共用：每個分頁各抓一次，連跑幾次 clarity.ms 就改回錯誤頁
+   （ERR_BLOCKED_BY_ORB），那個分頁整個沒錄，看起來像「沒漏」或「沒恢復錄製」（12/24） */
+async function grab(url, must) {
+  for (let i = 0; i < 4; i++) {
+    try { const a = await fetch(url), t = await a.text(); if (a.ok && t.includes(must)) return t; } catch { /* 重試 */ }
+    await wait(2000 * (i + 1));
+  }
+  console.log('下載不到 Clarity 程式，沒有驗：' + url); process.exit(2);
+}
+const TAG = await grab('https://www.clarity.ms/tag/zw1ibhp08r', 'scripts.clarity.ms');
+const LIB_URL = /https:\/\/scripts\.clarity\.ms\/[^"]+/.exec(TAG)[0], LIB = await grab(LIB_URL, 'clarity');
+
 const browser = await chromium.launch({ executablePath: exe });
 async function open(hash, slowTag = 0, login = false) {
   const ctx = await browser.newContext({ locale: 'zh-TW', viewport: { width: 1200, height: 800 } });
@@ -63,8 +75,9 @@ async function open(hash, slowTag = 0, login = false) {
         const d = q.postDataBuffer(); if (d) body.push((d[0] === 0x1f ? gunzipSync(d) : d).toString());
         return r.fulfill({ status: 204, headers: { 'access-control-allow-origin': 'https://kaohero.com', 'access-control-allow-credentials': 'true' } });
       }
-      if (slowTag && x.pathname.startsWith('/tag/')) await wait(slowTag);
-      return r.continue();
+      const js = body => r.fulfill({ status: 200, contentType: 'application/javascript', body });
+      if (x.pathname.startsWith('/tag/')) { if (slowTag) await wait(slowTag); return js(TAG); }
+      return x.href === LIB_URL ? js(LIB) : r.abort();
     }
     const api = login && x.hostname === 'api.kaohero.com' && API[x.pathname.replace('/api/kgh', '')];
     if (api) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(api), headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' } });
@@ -84,6 +97,8 @@ async function rec(o) { await wait(800); await o.act(); for (let i = 0; i < 60 &
 
 /* 送出內容裡的點擊事件（類型 9，帶被點元素的文字） */
 const clicks = o => o.body.flatMap(b => { try { return JSON.parse(b).a || []; } catch { return []; } }).filter(e => Array.isArray(e) && e[1] === 9).map(e => JSON.stringify(e));
+/* 等到點擊真的送出來再驗：固定等幾秒，機器忙時會還沒送，「沒漏」就變成什麼都沒驗到 */
+const sent = async (o, n) => { for (let i = 0; i < 100 && clicks(o).length < n; i++) await wait(200); await wait(1500); };
 const pii = t => PII.filter(v => t.includes(v));
 const has = (o, v) => o.page.waitForFunction(t => document.getElementById('main').innerText.includes(t), v, { timeout: 10000 }).then(() => true, () => false);
 
@@ -136,11 +151,14 @@ T.push(async () => {                      // 模考頁：真人榜列、更改�
   await o.page.locator('#main .chips button', { hasText: '半卷' }).last().click(); await has(o, NICKS[1]);
   await o.page.locator('#main .bd-nk', { hasText: NICKS[1] }).click();
   await o.page.locator('#main button', { hasText: '更改暱稱' }).click();
-  await o.page.locator('.dlg-input').fill(NICKS[4]); await wait(500); await o.page.locator('.dlg-ok').click();
-  const re = await has(o, '目前：' + NICKS[4]); await wait(3500);
+  const inp = o.page.locator('.dlg-input'), old = await inp.inputValue(); await inp.click(); await wait(500);   // 點輸入框：點擊文字會取框裡的值
+  await inp.fill(NICKS[4]); await wait(500); await o.page.locator('.dlg-ok').click();
+  const tip = await o.page.waitForFunction(() => [...document.querySelectorAll('.toast.on')].map(t => t.textContent).join('') || null, null, { timeout: 5000 }).then(h => h.jsonValue(), () => '');
+  const re = await has(o, '目前：' + NICKS[4]); await sent(o, 5);
   const c = clicks(o), all = o.all();
   ok(re && !pii(all).length, `#/mock：送出內容沒有暱稱（漏 ${pii(all).join('、') || '無'}）`);
-  ok(c.length >= 4 && !pii(c.join('')).length, `#/mock：${c.length} 次點擊的文字都不帶暱稱（漏 ${pii(c.join('')).join('、') || '無'}）`);
+  ok(old === ME && tip && !pii(tip).length, `設定視窗帶入舊暱稱、點過輸入框；提示「${tip}」不帶暱稱`);
+  ok(c.length >= 5 && !pii(c.join('')).length, `#/mock：${c.length} 次點擊的文字都不帶暱稱（漏 ${pii(c.join('')).join('、') || '無'}）`);
   ok(c.some(e => e.includes('半卷')) && all.includes('名英雄榜') && all.includes('及格基準線」是分數'), '#/mock：其他按鈕的點擊文字與頁面文字照錄');
   await o.close();
 });
@@ -152,10 +170,10 @@ T.push(async () => {                      // 排名賽交卷後的成績頁：�
   await o.page.locator('#main button', { hasText: '交卷' }).first().click(); await o.page.locator('.dlg-ok').click();
   const seen = await has(o, NICKS[2]) && await has(o, NICKS[1]); await wait(800);
   for (const n of [NICKS[2], NICKS[1]]) await o.page.locator('#main .bd-nk', { hasText: n }).click();
-  await wait(3500);
+  await sent(o, 5);
   const c = clicks(o), all = o.all();
   ok(seen && !pii(all).length, `模考成績頁：排名榜、英雄榜都有真人，送出內容沒有暱稱（漏 ${pii(all).join('、') || '無'}）`);
-  ok(c.length >= 4 && !pii(c.join('')).length && all.includes('橫軸是分數'), `模考成績頁：${c.length} 次點擊的文字不帶暱稱、其他文字照錄`);
+  ok(c.length >= 5 && !pii(c.join('')).length && all.includes('橫軸是分數'), `模考成績頁：共送出 ${o.body.length} 批、${c.length} 次點擊的文字不帶暱稱、其他文字照錄`);
   await o.close();
 });
 T.push(async () => {                      // 好友頁照帳戶頁：停錄，離開恢復
@@ -174,8 +192,8 @@ T.push(async () => {                      // 頁首登入鈕（title 有信箱�
   const o = await open('#/exams', 0, true); await rec(o);
   await o.page.locator('.sync-chip').click(); await o.page.locator('.dlg-btn').first().click();
   await o.page.evaluate(e => { window.KHDialog.confirm('要改用 ' + e + ' 登入嗎？'); }, EMAIL); await wait(500); await o.page.locator('.dlg-msg').last().click();
-  await wait(3500);
-  ok(clicks(o).length >= 2 && !pii(o.all()).length, `頁首登入鈕與換帳號對話框：點擊 ${clicks(o).length} 次，沒送出信箱（漏 ${pii(o.all()).join('、') || '無'}）`);
+  await sent(o, 3);
+  ok(clicks(o).length >= 3 && !pii(o.all()).length, `頁首登入鈕與換帳號對話框：點擊 ${clicks(o).length} 次，沒送出信箱（漏 ${pii(o.all()).join('、') || '無'}）`);
   await o.close();
 });
 try { let i = 0; await Promise.all(Array.from({ length: 4 }, async () => { while (i < T.length) await T[i++](); })); }
