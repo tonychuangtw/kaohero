@@ -377,7 +377,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
     "S. simulans"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Staphylococcus saprophyticus 為凝固酶陰性葡萄球菌，具對新生兒酸（novobiocin）抗藥特性，是年輕、性活躍女性急性下泌尿道感染（膀胱炎）的常見致病菌。\n❌ (B) S. epidermidis 多為皮膚正常菌叢，常與導管、人工植入物相關感染有關，非典型年輕女性膀胱炎主因。\n❌ (C) S. warneri 屬凝固酶陰性葡萄球菌，主要為伺機性感染，少造成健康年輕女性尿路感染。\n❌ (D) S. simulans 亦為凝固酶陰性葡萄球菌，極少引起尿路感染。\n📚 出處：臨床微生物學「Staphylococcus saprophyticus 與泌尿道感染」；Mahon & Lehman, Staphylococcus 章節。"
+   "exp": "✅ (A) 說明：Staphylococcus saprophyticus 為凝固酶陰性葡萄球菌，具對新生黴素（novobiocin）抗藥特性，是年輕、性活躍女性急性下泌尿道感染（膀胱炎）的常見致病菌。\n❌ (B) S. epidermidis 多為皮膚正常菌叢，常與導管、人工植入物相關感染有關，非典型年輕女性膀胱炎主因。\n❌ (C) S. warneri 屬凝固酶陰性葡萄球菌，主要為伺機性感染，少造成健康年輕女性尿路感染。\n❌ (D) S. simulans 亦為凝固酶陰性葡萄球菌，極少引起尿路感染。\n📚 出處：臨床微生物學「Staphylococcus saprophyticus 與泌尿道感染」；Mahon & Lehman, Staphylococcus 章節。"
   },
   {
    "n": 27,
@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
     "phenylalanine deaminase"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Salmonella Typhi 之 phenylalanine deaminase 為陰性，而 Proteus vulgaris 為陽性，此試驗可有效區分兩者。\n❌ (A) ornithine decarboxylase：S. Typhi 陽性、P. vulgaris 亦常為陽性，難以區別。\n❌ (B) H2S：兩者皆可產生 H2S，無法區分。\n❌ (C) motility：兩者皆具運動性，無法區分。\n📚 出處：臨床微生物學「Salmonella 與 Proteus 之鑑別」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
+   "exp": "✅ (D) 說明：Salmonella Typhi 之 phenylalanine deaminase 為陰性，而 Proteus vulgaris 為陽性，此試驗可有效區分兩者。\n❌ (A) ornithine decarboxylase：S. Typhi 與 P. vulgaris 皆為陰性，無法區分。\n❌ (B) H2S：兩者皆可產生 H2S，無法區分。\n❌ (C) motility：兩者皆具運動性，無法區分。\n📚 出處：臨床微生物學「Salmonella 與 Proteus 之鑑別」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
   },
   {
    "n": 33,
@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
     "Leptospira spp."
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：萊姆病由 Borrelia burgdorferi 引起，經硬蜱（Ixodes）叮咬傳播，典型表現為游走性紅斑。\n❌ (A) Treponema pallidum 引起梅毒。\n❌ (B) Borrelia recurrentis 引起回歸熱，由體蝨或軟蜱傳播。\n❌ (D) Leptospira spp. 引起鉤端螺旋體病，經接觸受污染水源傳染。\n📚 出處：臨床微生物學課本「螺旋體」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Spirochetes 章節。"
+   "exp": "✅ (C) 說明：萊姆病由 Borrelia burgdorferi 引起，經硬蜱（Ixodes）叮咬傳播，典型表現為游走性紅斑。\n❌ (A) Treponema pallidum 引起梅毒。\n❌ (B) Borrelia recurrentis 引起流行性回歸熱，由體蝨傳播；軟蜱傳播的地方性回歸熱由其他 Borrelia（如 B. hermsii）引起。\n❌ (D) Leptospira spp. 引起鉤端螺旋體病，經接觸受污染水源傳染。\n📚 出處：臨床微生物學課本「螺旋體」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Spirochetes 章節。"
   },
   {
    "n": 49,
@@ -993,7 +993,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
     "僅①③④"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Exophiala jeanselmei 為暗色真菌，可引起 eumycotic mycetoma（真菌性足菌腫）及 subcutaneous phaeohyphomycosis（皮下暗色絲孢黴菌症）；不引起 tinea 或 thrush。\n❌ (A) ①正確但②tinea 非其所致，組合不全。\n❌ (B) ②tinea 與③皆非正確配對（tinea 由皮癬菌引起）。\n❌ (D) ④thrush 由 Candida albicans 引起，非 Exophiala。\n📚 出處：臨床微生物學真菌學「暗色真菌與足菌腫」；Mahon & Lehman, Textbook of Diagnostic Microbiology 皮下黴菌感染章節。"
+   "exp": "✅ (C) 說明：Exophiala jeanselmei 為暗色真菌，可引起 eumycotic mycetoma（真菌性足菌腫）及 subcutaneous phaeohyphomycosis（皮下暗色絲孢黴菌症）；不引起 tinea 或 thrush。\n❌ (A) ①正確但②tinea 非其所致，組合不全。\n❌ (B) ③正確，但②tinea 由皮癬菌引起，非其所致，且漏掉①。\n❌ (D) ④thrush 由 Candida albicans 引起，非 Exophiala。\n📚 出處：臨床微生物學真菌學「暗色真菌與足菌腫」；Mahon & Lehman, Textbook of Diagnostic Microbiology 皮下黴菌感染章節。"
   },
   {
    "n": 71,
@@ -1063,7 +1063,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
     "以抗生素藥錠鑑別GNB菌種"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：BBE（Bacteroides bile esculin）agar 用於選擇性分離 Bacteroides fragilis group（革蘭氏陰性厭氧桿菌），並非鑑定革蘭氏陽性菌（GPB）；欲鑑別 GPB 應使用如 PEA、LKV 等培養基或抗生素藥錠。\n❌ (A) CDC-BAP（CDC anaerobic blood agar）為厭氧培養常用基礎培養基，正確。\n❌ (B) 氧氣耐受性試驗可確認菌株是否為絕對厭氧，正確。\n❌ (D) 抗生素藥錠（如 kanamycin、colistin、vancomycin）可鑑別革蘭氏陰性厭氧菌，正確。\n📚 出處：臨床微生物學厭氧菌鑑定章節；Mahon & Lehman, Textbook of Diagnostic Microbiology「Anaerobic Bacteria」。"
+   "exp": "✅ (C) 說明：BBE（Bacteroides bile esculin）agar 用於選擇性分離 Bacteroides fragilis group（革蘭氏陰性厭氧桿菌），並非鑑定革蘭氏陽性菌（GPB）；LKV 含 kanamycin 與 vancomycin，同樣是分離厭氧革蘭氏陰性桿菌（如 Bacteroides、Prevotella）用，也不適合 GPB。\n❌ (A) CDC-BAP（CDC anaerobic blood agar）為厭氧培養常用基礎培養基，正確。\n❌ (B) 氧氣耐受性試驗可確認菌株是否為絕對厭氧，正確。\n❌ (D) 抗生素藥錠（如 kanamycin、colistin、vancomycin）可鑑別革蘭氏陰性厭氧菌，正確。\n📚 出處：臨床微生物學厭氧菌鑑定章節；Mahon & Lehman, Textbook of Diagnostic Microbiology「Anaerobic Bacteria」。"
   },
   {
    "n": 76,

@@ -251,7 +251,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
     "0.3 M"
    ],
    "a": 3,
-   "exp": "✅ (D) KCl為1:2型電解質（K⁺＋Cl⁻），0.15 M完全解離產生0.30 osmole/L。蔗糖為非電解質不解離，欲達相同滲透壓需0.30 M，故等張蔗糖溶液濃度為0.3 M。\n❌ (A) 0.15 M蔗糖僅0.15 osmole/L，為KCl滲透壓的一半。\n❌ (B) 0.075 M滲透壓更低，僅0.075 osmole/L。\n❌ (C) 0.2 M蔗糖為0.2 osmole/L，仍低於0.30 osmole/L。\n📚 出處：臨床生化學「滲透壓與溶液配製（van't Hoff定律）」"
+   "exp": "✅ (D) KCl為1:1型電解質（K⁺＋Cl⁻），0.15 M完全解離產生0.30 osmole/L。蔗糖為非電解質不解離，欲達相同滲透壓需0.30 M，故等張蔗糖溶液濃度為0.3 M。\n❌ (A) 0.15 M蔗糖僅0.15 osmole/L，為KCl滲透壓的一半。\n❌ (B) 0.075 M滲透壓更低，僅0.075 osmole/L。\n❌ (C) 0.2 M蔗糖為0.2 osmole/L，仍低於0.30 osmole/L。\n📚 出處：臨床生化學「滲透壓與溶液配製（van't Hoff定律）」"
   },
   {
    "n": 18,
@@ -377,7 +377,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
     "銫"
    ],
    "a": 0,
-   "exp": "✅ (A) 氧化鈥（holmium oxide）與氧化鎢常用作分光光度計波長校正的標準濾片，因其有多個尖銳吸收峰。\n❌ (B) 鈦氧化物無尖銳特徵吸收用於波長校正。\n❌ (C) 鉑為貴金屬，非波長校正用氧化物。\n❌ (D) 銫氧化物亦非分光光度計波長校正標準。\n📚 出處：臨床生化學儀器分析「分光光度計校正」"
+   "exp": "✅ (A) 氧化鈥（holmium oxide）與鐠釹（didymium）玻璃常用作分光光度計波長校正的標準濾片，因其有多個尖銳吸收峰。\n❌ (B) 鈦氧化物無尖銳特徵吸收用於波長校正。\n❌ (C) 鉑為貴金屬，非波長校正用氧化物。\n❌ (D) 銫氧化物亦非分光光度計波長校正標準。\n📚 出處：臨床生化學儀器分析「分光光度計校正」"
   },
   {
    "n": 27,
@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
     "reversed-phase HPLC"
    ],
    "a": 3,
-   "exp": "✅ (D) 兩胜肽僅Ala與Phe一個胺基酸差異，Phe具芳香環疏水性較強，可用逆相HPLC依疏水性分離。\n❌ (A) 親和性層析需專一配體，兩者無專一性。\n❌ (B) 膠體過濾依分子量，兩者分子量幾乎相同，無法分離。\n❌ (C) 離子交換層析依電荷，兩者電荷相近，分離效果差。\n📚 出處：臨床生化學「色層分析：逆相HPLC」"
+   "exp": "✅ (D) 兩胜肽僅Ala與Phe一個胺基酸差異，Phe具芳香環疏水性較強，可用逆相HPLC依疏水性分離。\n❌ (A) 親和性層析需專一配體，兩者無專一性。\n❌ (B) 膠體過濾依分子大小分離，兩者都是很小的三胜肽（分子量約323與247），差距太小，難以有效分離。\n❌ (C) 離子交換層析依電荷，兩者電荷相近，分離效果差。\n📚 出處：臨床生化學「色層分析：逆相HPLC」"
   },
   {
    "n": 36,
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
     "urea"
    ],
    "a": 1,
-   "exp": "✅ (B) Iohexol為外源性顯影劑，經腎絲球過濾且不被腎小管分泌或再吸收，是評估GFR的gold standard（本題誤植為silver standard）。\n❌ (A) Cystatin C為內源性標記，敏感度佳但非gold standard。\n❌ (C) Creatinine會受肌肉量與腎小管分泌影響，非最準確。\n❌ (D) Urea受飲食與肝臟功能影響，特異性低。\n📚 出處：臨床生化學「腎絲球過濾率測定」"
+   "exp": "✅ (B) Iohexol為外源性顯影劑，經腎絲球過濾且不被腎小管分泌或再吸收，其清除率與gold standard的inulin（菊糖）清除率相近且較易施行，故為評估GFR的silver standard。\n❌ (A) Cystatin C為內源性標記，敏感度佳但非silver standard。\n❌ (C) Creatinine會受肌肉量與腎小管分泌影響，非最準確。\n❌ (D) Urea受飲食與肝臟功能影響，特異性低。\n📚 出處：臨床生化學「腎絲球過濾率測定」"
   },
   {
    "n": 39,
@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
     "LpX"
    ],
    "a": 1,
-   "exp": "✅ (B) Lp(a) 由 LDL 樣顆粒與 apo(a) 以雙硫鍵連接，其蛋白質主體為 apo B-100，一分子 Lp(a) 即含一分子 apo B-100，且顆粒數少、比例最高。\n❌ (A) HDL 幾乎不含 apo B-100。\n❌ (C) VLDL 每顆粒雖含一分子 apo B-100，但顆粒數多、比例不若 Lp(a) 突出。\n❌ (D) LpX 為膽汁鬱積時出現的異常脂蛋白，主要含 apo C 與白蛋白，不含 apo B-100。\n📚 出處：臨床生化學「脂蛋白代謝與 Lp(a)」章節（Tietz Textbook of Clinical Chemistry）"
+   "exp": "✅ (B) Lp(a) 由 LDL 樣顆粒與 apo(a) 以雙硫鍵連接，一分子 Lp(a) 即含一分子 apo B-100，其蛋白質主要就是 apo B-100 與 apo(a)，故四者中 apo B-100 的含量比例最高。\n❌ (A) HDL 幾乎不含 apo B-100。\n❌ (C) VLDL 每顆粒雖含一分子 apo B-100，但顆粒以三酸甘油脂為主、蛋白質比例低，且蛋白質中還有大量 apo C 與 apo E，故 apo B-100 比例不若 Lp(a)。\n❌ (D) LpX 為膽汁鬱積時出現的異常脂蛋白，主要含 apo C 與白蛋白，不含 apo B-100。\n📚 出處：臨床生化學「脂蛋白代謝與 Lp(a)」章節（Tietz Textbook of Clinical Chemistry）"
   },
   {
    "n": 45,
@@ -714,7 +714,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
     "血清lactate dehydrogenase活性在4℃中可維持三天"
    ],
    "a": 2,
-   "exp": "✅ (C) EDTA 會與 Mg2+ 螯合，而 ALP 活性需 Mg2+ 作為輔因子，故 EDTA 血漿不可用於 ALP 測定。\n❌ (A) 紅血球含少量 CK，但嚴重溶血仍可能造成干擾，敘述「不影響」錯誤。\n❌ (B) 酸性磷酸酶極不穩定，4℃下活性迅速流失，無法維持 48 小時。\n❌ (D) LDH 在 4℃下不穩定，應於室溫或 25℃保存，無法維持三天。\n📚 出處：Tietz Textbook of Clinical Chemistry「檢體收集與保存」章節；IFCC 建議"
+   "exp": "✅ (C) EDTA 會與 Mg2+ 螯合，而 ALP 活性需 Mg2+ 作為輔因子，故 EDTA 血漿不可用於 ALP 測定。\n❌ (A) 紅血球幾乎不含 CK，但嚴重溶血會釋出腺苷酸激酶（adenylate kinase），由 ADP 生成 ATP 而干擾 CK 測定，使結果偏高，敘述「不影響」錯誤。\n❌ (B) 酸性磷酸酶極不穩定，4℃下活性迅速流失，無法維持 48 小時。\n❌ (D) LDH 在 4℃下不穩定，應於室溫或 25℃保存，無法維持三天。\n📚 出處：Tietz Textbook of Clinical Chemistry「檢體收集與保存」章節；IFCC 建議"
   },
   {
    "n": 51,
@@ -1050,7 +1050,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
     "亞洲人較非洲人多先天性Hp缺乏症"
    ],
    "a": 2,
-   "exp": "✅ (C) Haptoglobin 與游離血紅素結合後由網狀內皮系統清除；血管內溶血時 Hp 被大量消耗而下降，同時紅血球破壞使 LDH 上升，故 Hp 下降常伴隨 LDH 增加。\n❌ (A) Haptoglobin 屬 α2-球蛋白，不是 α-球蛋白。\n❌ (B) 溶血時 Hp 與血紅素結合被清除，血清 Hp 應「下降」而非大量增加。\n❌ (D) 先天性 Hp 缺乏症在非洲人較常見，亞洲人反而較少，敘述相反。\n📚 出處：臨床生化學血漿蛋白章節「Haptoglobin 與血管內溶血」"
+   "exp": "✅ (C) Haptoglobin 與游離血紅素結合後由網狀內皮系統清除；血管內溶血時 Hp 被大量消耗而下降，同時紅血球破壞使 LDH 上升，故 Hp 下降常伴隨 LDH 增加。\n❌ (A) Haptoglobin 屬 α2-球蛋白，不是 α1-球蛋白。\n❌ (B) 溶血時 Hp 與血紅素結合被清除，血清 Hp 應「下降」而非大量增加。\n❌ (D) 先天性 Hp 缺乏症在非洲人較常見，亞洲人反而較少，敘述相反。\n📚 出處：臨床生化學血漿蛋白章節「Haptoglobin 與血管內溶血」"
   },
   {
    "n": 75,

@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt4'] = {
     "③④"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Toll-like receptor 為第一型膜蛋白，胞外具 ①leucine-rich repeat（LRR）domain 負責辨識 PAMP，胞內具 ③TIR domain 負責向下游傳遞訊息。\n❌ (A) proline-rich domain 非 TLR 的主要結構域，屬錯誤組合。\n❌ (C) proline-rich 與 Ig domain 皆非 TLR 的辨識或訊息結構域。\n❌ (D) Ig domain 不是 TLR 的結構組成。\n📚 出處：Janeway's Immunobiology 先天免疫章節（TLR 結構：extracellular LRR + cytoplasmic TIR domain）。"
+   "exp": "✅ (B) 說明：Toll-like receptor 為第一型膜蛋白，胞外具 ①leucine-rich repeat（LRR）domain 負責辨識 PAMP，胞內具 ③TIR domain 負責向下游傳遞訊息。\n❌ (A) ①leucine-rich domain 正確，但 ④immunoglobulin domain 非 TLR 的結構域，屬錯誤組合。\n❌ (C) ③TIR domain 正確，但 ②proline-rich domain 非 TLR 的辨識或訊息結構域。\n❌ (D) Ig domain 不是 TLR 的結構組成。\n📚 出處：Janeway's Immunobiology 先天免疫章節（TLR 結構：extracellular LRR + cytoplasmic TIR domain）。"
   },
   {
    "n": 8,
@@ -153,7 +153,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt4'] = {
     "killed Treponema pallidum／患者血清／fluorescein-labeled rabbit anti-human抗體"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：間接免疫螢光法測梅毒螺旋菌抗體時，以 killed Treponema pallidum 固定於玻片為抗原，加入患者血清（第一抗體），再以 fluorescein-labeled rabbit anti-human 抗體（第二抗體）呈色。\n❌ (A) 螢光直接標示病原體是直接法，且測的是檢體中是否有抗體，組合錯誤。\n❌ (B) 測血清抗體不需用生殖道滲出液，且缺少固相抗原。\n❌ (C) 將螢光標示在患者血清會使整個檢體訊號混亂，不符間接法設計。\n📚 出處：臨床血清免疫學免疫螢光技術章節（indirect immunofluorescence：抗原＋患者血清＋螢光標示抗人類球蛋白）。"
+   "exp": "✅ (D) 說明：間接免疫螢光法測梅毒螺旋菌抗體時，以 killed Treponema pallidum 固定於玻片為抗原，加入患者血清（第一抗體），再以 fluorescein-labeled rabbit anti-human 抗體（第二抗體）呈色。\n❌ (A) 間接法的螢光應標示在第二抗體（抗人類球蛋白）上，而非標示在菌體抗原上；此組合缺少螢光標示的第二抗體，組合錯誤。\n❌ (B) 測血清抗體不需用生殖道滲出液，且缺少固相抗原。\n❌ (C) 將螢光標示在患者血清會使整個檢體訊號混亂，不符間接法設計。\n📚 出處：臨床血清免疫學免疫螢光技術章節（indirect immunofluorescence：抗原＋患者血清＋螢光標示抗人類球蛋白）。"
   },
   {
    "n": 11,
@@ -308,7 +308,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt4'] = {
     "100"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：相對危險率＝暴露組發生率／非暴露組發生率。類風濕性關節炎病人 DR4 陽性率為 10/1000，正常人為 1/1000，故相對危險率＝(10/1000)÷(1/1000)＝10。\n❌ (A) 0.1 為 1/10，是比率取倒數的結果，方向錯誤。\n❌ (C) 90 為 10 與 1 相減（10－1），並非相對危險率的定義。\n❌ (D) 100 無法由題目數據推出，屬任意倍數。\n📚 出處：免疫遺傳學 HLA 與疾病關聯性（relative risk = 帶因者罹病率／未帶因者罹病率）；Janeway's Immunobiology HLA and disease association 章節。"
+   "exp": "✅ (B) 說明：HLA 與疾病關聯的相對危險率以交叉乘積計算＝（病人有 DR4 × 正常人無 DR4）／（病人無 DR4 × 正常人有 DR4）。類風濕性關節炎病人有 DR4 者 10 人、無者 990 人，正常人有 DR4 者 1 人、無者 999 人，故相對危險率＝(10×999)÷(990×1)≈10。\n❌ (A) 0.1 為 1/10，是比率取倒數的結果，方向錯誤。\n❌ (C) 90 無法由題目數據依相對危險率公式算出。\n❌ (D) 100 無法由題目數據推出，屬任意倍數。\n📚 出處：免疫遺傳學 HLA 與疾病關聯性（relative risk = 帶因者罹病率／未帶因者罹病率）；Janeway's Immunobiology HLA and disease association 章節。"
   },
   {
    "n": 22,
@@ -686,7 +686,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt4'] = {
     "③①④②⑤⑥"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：正確流程為①細胞製成懸浮液低速離心去上清→②加磷酸鹽緩衝液清洗→④細胞沉澱再製成懸浮液→⑤滴懸浮液於玻片→③室溫自然乾燥→⑥丙酮固定，故選 C。\n❌ (A) 順序中乾燥（③）在離心前、且缺清洗步驟，不符標準流程。\n❌ (B) 乾燥置於最前，未先離心取得細胞沉澱，步驟錯誤。\n❌ (D) 在滴片前即行 PBS 清洗與乾燥順序錯置，且缺固定前乾燥步驟。\n📚 出處：病毒診斷實驗室免疫螢光染色抹片製備標準流程（離心→清洗→懸浮→滴片→乾燥→丙酮固定）。"
+   "exp": "✅ (C) 說明：正確流程為①細胞製成懸浮液低速離心去上清→②加磷酸鹽緩衝液清洗→④細胞沉澱再製成懸浮液→⑤滴懸浮液於玻片→③室溫自然乾燥→⑥丙酮固定，故選 C。\n❌ (A) 離心後未清洗就先乾燥（③），且加磷酸鹽緩衝液（②）排在滴片之後、固定之前，不符標準流程。\n❌ (B) 乾燥置於最前，未先離心取得細胞沉澱，步驟錯誤。\n❌ (D) 乾燥（③）置於最前，且磷酸鹽緩衝液清洗（②）排在製成懸浮液（④）之後，滴片後又缺固定前的乾燥步驟。\n📚 出處：病毒診斷實驗室免疫螢光染色抹片製備標準流程（離心→清洗→懸浮→滴片→乾燥→丙酮固定）。"
   },
   {
    "n": 49,
@@ -700,7 +700,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt4'] = {
     "即使是RT-PCR，儘量於單一試管（single tube）處理及反應"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：檢體以紫外線處理會破壞核酸（含目標病毒 RNA／DNA），並非去污染的正確方法；防止 PCR 污染應以分區操作、試劑分裝、UNF 等方式處理，故 A 敘述錯誤。\n❌ (B) 核酸抽取、PCR 配製與電泳分區進行可避免擴增產物污染檢體，敘述正確。\n❌ (C) aerosol-resistant tip 可防止氣膠污染吸量管及試劑，敘述正確。\n❌ (D) RT-PCR 於單一試管中完成反轉錄與擴增，可減少開管污染機會，敘述正確。\n📚 出處：分子診斷實驗室 PCR 污染防制規範；分子生物學技術章節。"
+   "exp": "✅ (A) 說明：檢體以紫外線處理會破壞核酸（含目標病毒 RNA／DNA），並非去污染的正確方法；防止 PCR 污染應以分區操作、試劑分裝、UNG（uracil-N-glycosylase）等方式處理，故 A 敘述錯誤。\n❌ (B) 核酸抽取、PCR 配製與電泳分區進行可避免擴增產物污染檢體，敘述正確。\n❌ (C) aerosol-resistant tip 可防止氣膠污染吸量管及試劑，敘述正確。\n❌ (D) RT-PCR 於單一試管中完成反轉錄與擴增，可減少開管污染機會，敘述正確。\n📚 出處：分子診斷實驗室 PCR 污染防制規範；分子生物學技術章節。"
   },
   {
    "n": 50,

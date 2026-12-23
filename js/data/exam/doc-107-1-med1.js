@@ -195,7 +195,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
     "位於延髓（medulla oblongata）"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯的是這一項：楔小腦徑是由「副（外側）楔狀核」發出的，把上肢的無意識本體感覺送到小腦；楔狀核本身（cuneate nucleus proper）發出的是內側蹄系纖維，走向丘腦。\n❌ (A) 楔狀核接收上肢（T6 以上）經薄束楔束的精細觸覺與震動覺。\n❌ (C) 它的二級纖維交叉後組成內側蹄系，上行至丘腦腹後外側核。\n❌ (D) 它位於延髓背側的楔狀結節內。\n📚 出處：Snell's Clinical Neuroanatomy, 8th ed., Ch. Medulla Oblongata；Ch. Ascending Tracts。"
+   "exp": "✅ (B) 錯的是這一項：楔小腦徑是由「副（外側）楔狀核」發出的，把上肢的無意識本體感覺送到小腦；楔狀核本身（cuneate nucleus proper）發出的是內側蹄系纖維，走向丘腦。\n❌ (A) 楔狀核接收上肢（T6 以上）經楔束傳來的精細觸覺與震動覺（下肢的則走薄束到薄核）。\n❌ (C) 它的二級纖維交叉後組成內側蹄系，上行至丘腦腹後外側核。\n❌ (D) 它位於延髓背側的楔狀結節內。\n📚 出處：Snell's Clinical Neuroanatomy, 8th ed., Ch. Medulla Oblongata；Ch. Ascending Tracts。"
   },
   {
    "n": 14,
@@ -475,7 +475,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
     "空腸（jejunum）"
    ],
    "a": 1,
-   "exp": "✅ (B) 膽囊與肝臟、膽道系統一樣，由前腸的肝憩室發育而來（前腸衍生物還包括食道、胃、十二指腸近端與胰臟）。\n❌ (A) 脾臟不是消化管的衍生物，而是由背側胃繫膜中的「中胚層」細胞聚集發育而成。\n❌ (C) 闌尾來自後腸的起始段（盲腸芽），屬中腸尾端衍生物。\n❌ (D) 空腸來自中腸。\n📚 出處：Langman's Medical Embryology, 14th ed., Ch. Digestive System。"
+   "exp": "✅ (B) 膽囊與肝臟、膽道系統一樣，由前腸的肝憩室發育而來（前腸衍生物還包括食道、胃、十二指腸近端與胰臟）。\n❌ (A) 脾臟不是消化管的衍生物，而是由背側胃繫膜中的「中胚層」細胞聚集發育而成。\n❌ (C) 闌尾來自中腸袢尾側支上的盲腸芽，屬「中腸」衍生物。\n❌ (D) 空腸來自中腸。\n📚 出處：Langman's Medical Embryology, 14th ed., Ch. Digestive System。"
   },
   {
    "n": 34,
@@ -755,7 +755,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
     "putamen → globus pallidus external segment"
    ],
    "a": 0,
-   "exp": "✅ (A) 基底核迴路中，由視丘下核投射到蒼白球內節的纖維是「麩胺酸性的興奮性」路徑，屬間接路徑的最後一段（它受損就造成半側投擲症 hemiballismus）。\n❌ (B) 蒼白球內節到視丘是 GABA 性的抑制性投射。\n❌ (C) 蒼白球外節到內節（經視丘下核）的直接投射同樣是 GABA 性抑制。\n❌ (D) 殼核（紋狀體）到蒼白球外節是 GABA 性抑制性投射。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Contributions of the Cerebellum and Basal Ganglia。"
+   "exp": "✅ (A) 基底核迴路中，由視丘下核投射到蒼白球內節的纖維是「麩胺酸性的興奮性」路徑，屬間接路徑的最後一段（它受損就造成半側投擲症 hemiballismus）。\n❌ (B) 蒼白球內節到視丘是 GABA 性的抑制性投射。\n❌ (C) 蒼白球外節到內節的直接投射（不經視丘下核）同樣是 GABA 性抑制。\n❌ (D) 殼核（紋狀體）到蒼白球外節是 GABA 性抑制性投射。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Contributions of the Cerebellum and Basal Ganglia。"
   },
   {
    "n": 54,

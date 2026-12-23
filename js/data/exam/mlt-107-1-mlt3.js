@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
     "一級反應之速率（Vo）與受質濃度[S]成正比"
    ],
    "a": 0,
-   "exp": "✅ (A) Michaelis-Menten 方程式之反應速率對受質濃度作圖為雙曲線（hyperbolic），S 型曲線是具協同性酵素（如血紅素）的特徵，故敘述錯誤，為本題答案。\n❌ (B) Km 為酵素與受質親和力指標，Km 越大親和力越小，敘述正確。\n❌ (C) 當 [S] >> Km 時酵素飽和，呈零級反應，敘述正確。\n❌ (D) 當 [S] << Km 時呈一級反應，Vo 與 [S] 成正比，敘述正確。\n📚 出處：臨床生化學「酵素動力學：Michaelis-Menten 方程式」章節"
+   "exp": "✅ (A) Michaelis-Menten 方程式之反應速率對受質濃度作圖為雙曲線（hyperbolic），S 型曲線是具協同性之異位調節酵素（如 aspartate transcarbamoylase）的特徵，故敘述錯誤，為本題答案。\n❌ (B) Km 為酵素與受質親和力指標，Km 越大親和力越小，敘述正確。\n❌ (C) 當 [S] >> Km 時酵素飽和，呈零級反應，敘述正確。\n❌ (D) 當 [S] << Km 時呈一級反應，Vo 與 [S] 成正比，敘述正確。\n📚 出處：臨床生化學「酵素動力學：Michaelis-Menten 方程式」章節"
   },
   {
    "n": 7,
@@ -237,7 +237,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
     "兩個glucose以α1-6鍵結的雙醣"
    ],
    "a": 0,
-   "exp": "✅ (A) 乳糖（lactose）為雙醣，由 galactose 與 glucose 以 β1-4 醣苷鍵連結而成，主要存在於乳製品。\n❌ (B) 兩個 glucose 以 β1-4 鍵結者為纖維雙醣（cellobiose），非乳糖。\n❌ (C) glucose 與 fructose 以 α1-4 鍵結者為蔗糖（sucrose）。\n❌ (D) 兩個 glucose 以 α1-6 鍵結者見於異麥芽糖等，非乳糖結構。\n📚 出處：Lehninger 生物化學「醣類：雙醣結構」章節"
+   "exp": "✅ (A) 乳糖（lactose）為雙醣，由 galactose 與 glucose 以 β1-4 醣苷鍵連結而成，主要存在於乳製品。\n❌ (B) 兩個 glucose 以 β1-4 鍵結者為纖維雙醣（cellobiose），非乳糖。\n❌ (C) 乳糖不含 fructose；glucose 與 fructose 組成的雙醣為蔗糖（sucrose），其鍵結為 α1-β2，而非 α1-4。\n❌ (D) 兩個 glucose 以 α1-6 鍵結者見於異麥芽糖等，非乳糖結構。\n📚 出處：Lehninger 生物化學「醣類：雙醣結構」章節"
   },
   {
    "n": 17,
@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
     "polyethylene"
    ],
    "a": 0,
-   "exp": "✅ (A) 硼矽酸鹽玻璃（borosilicate glass，如 Pyrex）添加 B2O3，可降低熱膨脹係數，具耐腐蝕與耐極端溫度特性。\n❌ (B) CaO 是普通鈉鈣玻璃的成分，用於增加化學耐久性，但非耐熱玻璃的關鍵添加物。\n❌ (C) NaOH（純鹼）為玻璃熔製原料之一，本身不賦予耐熱耐蝕性。\n❌ (D) polyethylene 是塑膠材質，不是玻璃中的添加化合物。\n📚 出處：臨床生化學「實驗器材」章節：硼矽酸鹽玻璃（borosilicate glass）之組成與特性"
+   "exp": "✅ (A) 硼矽酸鹽玻璃（borosilicate glass，如 Pyrex）添加 B2O3，可降低熱膨脹係數，具耐腐蝕與耐極端溫度特性。\n❌ (B) CaO 是普通鈉鈣玻璃的成分，用於增加化學耐久性，但非耐熱玻璃的關鍵添加物。\n❌ (C) NaOH（燒鹼、苛性鈉）為強鹼，會侵蝕玻璃，不會賦予玻璃耐熱耐蝕性。\n❌ (D) polyethylene 是塑膠材質，不是玻璃中的添加化合物。\n📚 出處：臨床生化學「實驗器材」章節：硼矽酸鹽玻璃（borosilicate glass）之組成與特性"
   },
   {
    "n": 29,
@@ -447,7 +447,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
     "4.0"
    ],
    "a": 2,
-   "exp": "✅ (C) sigma metric＝(TEa－|bias|)/CV＝(10－1)/2＝9/2＝4.5，故選 C。\n❌ (A) 9.0 係誤用 (TEa)/CV 或忘記除以 2，計算錯誤。\n❌ (B) 5.5 對應 (TEa＋|bias|)/CV，公式中 bias 應相減而非相加。\n❌ (D) 4.0 對應 (10－2)/2，誤把 CV 當成 bias 代入。\n📚 出處：臨床生化學「品質管理」章節：六標準差指標 σ = (TEa − |bias|)/CV"
+   "exp": "✅ (C) sigma metric＝(TEa－|bias|)/CV＝(10－1)/2＝9/2＝4.5，故選 C。\n❌ (A) 9.0 是只算 TEa－|bias|＝10－1，忘記除以 CV（2），計算錯誤。\n❌ (B) 5.5 對應 (TEa＋|bias|)/CV，公式中 bias 應相減而非相加。\n❌ (D) 4.0 對應 (10－2)/2，誤把 CV 當成 bias 代入。\n📚 出處：臨床生化學「品質管理」章節：六標準差指標 σ = (TEa − |bias|)/CV"
   },
   {
    "n": 32,
@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
     "白蛋白"
    ],
    "a": 1,
-   "exp": "✅ (B) 體內溶血時游離血紅素與 haptoglobin 結合後被網狀內皮系統清除，使血清 haptoglobin（屬 α2 球蛋白）下降。\n❌ (A) α1-球蛋白（如 α1-antitrypsin）不受溶血影響，濃度維持。\n❌ (C) β-球蛋白（如 transferrin、C3）在血管內溶血時通常不下降。\n❌ (D) 白蛋白由肝臟合成，溶血不會使其下降，反而因血液濃縮可能相對上升。\n📚 出處：臨床生化學「蛋白質電泳」章節：血管內溶血與 haptoglobin 之變化"
+   "exp": "✅ (B) 體內溶血時游離血紅素與 haptoglobin 結合後被網狀內皮系統清除，使血清 haptoglobin（屬 α2 球蛋白）下降。\n❌ (A) α1-球蛋白（如 α1-antitrypsin）不受溶血影響，濃度維持。\n❌ (C) β-球蛋白（如 transferrin、C3）在血管內溶血時通常不下降。\n❌ (D) 白蛋白由肝臟合成，不會因體內溶血而有特徵性下降。\n📚 出處：臨床生化學「蛋白質電泳」章節：血管內溶血與 haptoglobin 之變化"
   },
   {
    "n": 41,
@@ -591,7 +591,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
     "transferrin"
    ],
    "a": 3,
-   "exp": "✅ (D) CSF 中的 τ protein 在電泳上對應 transferrin，且腦脊髓液特有的 tau 蛋白（與 β2-transferrin 相關）可作為 CSF 檢體污染或神經退化標記。\n❌ (A) ceruloplasmin 為 α2 球蛋白，與 CSF τ protein 無關。\n❌ (B) haptoglobin 屬 α2 球蛋白，主要存在血清，與 τ protein 無關。\n❌ (C) prealbumin（transthyretin）與 τ protein 為不同蛋白質，非其對應成分。\n📚 出處：臨床生化學「腦脊髓液檢查」章節：CSF 蛋白質電泳與 τ protein（β2-transferrin）"
+   "exp": "✅ (D) CSF 中的 τ protein 即去唾液酸的 transferrin（β2-transferrin），為腦脊髓液的特徵性蛋白，可用來辨識鼻漏、耳漏等液體是否為 CSF；它與阿茲海默症的神經退化標記 tau（微管相關蛋白）是不同的蛋白質。\n❌ (A) ceruloplasmin 為 α2 球蛋白，與 CSF τ protein 無關。\n❌ (B) haptoglobin 屬 α2 球蛋白，主要存在血清，與 τ protein 無關。\n❌ (C) prealbumin（transthyretin）與 τ protein 為不同蛋白質，非其對應成分。\n📚 出處：臨床生化學「腦脊髓液檢查」章節：CSF 蛋白質電泳與 τ protein（β2-transferrin）"
   },
   {
    "n": 42,
@@ -731,7 +731,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
     "α－羥基麩胺酸脫氫酶"
    ],
    "a": 0,
-   "exp": "✅ (A) 酮體定量常用 β-羥丁酸脫氫酶（β-HBD）催化 β-羥丁酸與 acetoacetate 之可逆反應，藉 NADH 生成量以 340 nm 測定，故選 β-羥丁酸脫氫酶。\n❌ (B) β-羥基麩胺酸脫氫酶用於測定 ALT（GPT）等胺基轉移酶，非酮體。\n❌ (C) α-羥丁酸脫氫酶用於測 α-HBD 活性（評估心肌），與酮體定量無關。\n❌ (D) α-羥基麩胺酸脫氫酶非酮體定量用酵素。\n📚 出處：臨床生化學「酮體測定：β-羥丁酸脫氫酶法」"
+   "exp": "✅ (A) 酮體定量常用 β-羥丁酸脫氫酶（β-HBD）催化 β-羥丁酸與 acetoacetate 之可逆反應，藉 NADH 生成量以 340 nm 測定，故選 β-羥丁酸脫氫酶。\n❌ (B) β-羥基麩胺酸脫氫酶不是酮體定量用酵素，其名稱所指的受質並非酮體。\n❌ (C) α-羥丁酸脫氫酶用於測 α-HBD 活性（評估心肌），與酮體定量無關。\n❌ (D) α-羥基麩胺酸脫氫酶非酮體定量用酵素。\n📚 出處：臨床生化學「酮體測定：β-羥丁酸脫氫酶法」"
   },
   {
    "n": 52,

@@ -450,7 +450,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent3'] = {
     "礦化程度較高，其膠原纖維走向垂直牙本質牙釉質交界（dentinoenamel junction）"
    ],
    "a": 1,
-   "exp": "✅ (B) 被覆牙本質是最先形成的一層牙本質，礦化程度較低，且其膠原纖維（柯佛氏纖維）走向「垂直」於牙本質牙釉質交界。\n❌ (A) 纖維走向不是平行而是垂直於交界。\n❌ (C) 它的礦化程度低於其後形成的環髓牙本質。\n❌ (D) 兩項敘述都與實際相反。\n📚 出處：Ten Cate's Oral Histology，牙本質章節"
+   "exp": "✅ (B) 被覆牙本質是最先形成的一層牙本質，礦化程度較低，且其膠原纖維（柯佛氏纖維）走向「垂直」於牙本質牙釉質交界。\n❌ (A) 纖維走向不是平行而是垂直於交界。\n❌ (C) 它的礦化程度低於其後形成的環髓牙本質，纖維走向也不是平行，兩項敘述都與實際相反。\n❌ (D) 纖維走向垂直是對的，但礦化程度是較低而不是較高。\n📚 出處：Ten Cate's Oral Histology，牙本質章節"
   },
   {
    "n": 32,
@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent3'] = {
     "②④"
    ],
    "a": 0,
-   "exp": "✅ (A) ①混成層是樹脂單體滲入脫鈣牙本質後聚合而成，必然含樹脂成分；④自酸蝕系統不沖洗，塗抹層被溶解後就納入混成層與樹脂突中。\n❌ (B) ③自酸蝕的黏著強度主要來自混成層的品質，不是樹脂突的深度。\n❌ (C) ②黏著劑層中的細黑點是填料顆粒或氣泡，不是膠原纖維的橫斷面。\n❌ (D) 同樣誤含②③。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，自酸蝕系統章節",
+   "exp": "✅ (A) ①混成層是樹脂單體滲入脫鈣牙本質後聚合而成，必然含樹脂成分；④自酸蝕系統不沖洗，塗抹層被溶解後就納入混成層與樹脂突中。\n❌ (B) ③自酸蝕的黏著強度主要來自混成層的品質，不是樹脂突的深度。\n❌ (C) ②黏著劑層中的細黑點是填料顆粒或氣泡，不是膠原纖維的橫斷面；③也不正確。\n❌ (D) ④正確，但誤含②。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，自酸蝕系統章節",
    "fig": "img/q/106100_304_33_35.webp"
   },
   {
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent3'] = {
    ],
    "a": 1,
    "fig": "img/q/106100_304_33_72.webp",
-   "exp": "✅ (B) 圖中刀刃在頰側做溝內切開，並在牙間區以弧形（半月形）切線越過牙間乳突基部，使整個牙間乳突與唇頰側瓣連成一體往頰側翻起，這是乳突保存瓣（papilla preservation flap）的切開設計，目的是保留完整乳突以覆蓋植骨材料、減少術後黑三角。\n❌ (A) Modified Widman flap 是在牙冠側 0.5～1 mm 做扇形的內斜切開（internal bevel），再加溝內與牙間水平切開把領圈組織切除，乳突會被從中切開而非保留。\n❌ (C) Excisional new attachment procedure（ENAP）是以內斜切開把囊袋內壁上皮與發炎結締組織整個切除的刮除性術式，不翻大瓣、也不強調乳突完整保留。\n❌ (D) Palatal flap 指顎側因無活動黏膜、無法做垂直減張的瓣設計，重點在以內斜切開決定瓣的厚度與位置，與圖示的頰側乳突弧形切線無關。\n📚 出處：Carranza's Clinical Periodontology，牙周翻瓣手術之切開設計（papilla preservation flap）"
+   "exp": "✅ (B) 圖中刀刃在腭側沿牙齒做溝內切開，並在牙間區以弧形（半月形）切線越過牙間乳突的腭側基部，使整個牙間乳突與唇頰側瓣連成一體往頰側翻起，這是乳突保存瓣（papilla preservation flap）的切開設計，目的是保留完整乳突以覆蓋植骨材料、減少術後黑三角。\n❌ (A) Modified Widman flap 是在牙冠側 0.5～1 mm 做扇形的內斜切開（internal bevel），再加溝內與牙間水平切開把領圈組織切除，乳突會被從中切開而非保留。\n❌ (C) Excisional new attachment procedure（ENAP）是以內斜切開把囊袋內壁上皮與發炎結締組織整個切除的刮除性術式，不翻大瓣、也不強調乳突完整保留。\n❌ (D) Palatal flap 指顎側因無活動黏膜、無法做垂直減張的瓣設計，重點在以內斜切開決定瓣的厚度與位置；圖中切線雖在腭側，但其弧形越過乳突基部是為了把乳突完整保留給頰側瓣，並非腭側瓣的切開設計。\n📚 出處：Carranza's Clinical Periodontology，牙周翻瓣手術之切開設計（papilla preservation flap）"
   },
   {
    "n": 73,

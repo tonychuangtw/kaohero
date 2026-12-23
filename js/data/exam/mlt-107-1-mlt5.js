@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt5'] = {
     "在膀胱形成之產物"
    ],
    "a": 0,
-   "exp": "✅ (A) 箭頭所指為鱗狀上皮細胞，女性因陰道分泌物正常可出現，男性則可能因尿道口污染，兩性尿沉渣皆可見到。\n❌ (B) 鱗狀上皮細胞不具活動力。\n❌ (C) 鱗狀上皮細胞多為污染或正常脫落，非嚴重細菌感染指標。\n❌ (D) 鱗狀上皮細胞來自下泌尿道、陰道或尿道口，並非膀胱內形成之物。\n📚 出處：臨床鏡檢學尿沉渣顯微鏡檢查（鱗狀上皮細胞之判讀）",
+   "exp": "✅ (A) 箭頭所指為精蟲（具橢圓形頭部與細長尾部），男性可因射精後殘留或逆行性射精而出現於尿中，女性則可因性交後陰道內精液混入尿液，故兩性尿沉渣皆可見到。\n❌ (B) 尿液的滲透壓與酸鹼值不利精蟲存活，尿沉渣中的精蟲多半已不活動，並非一定活動力旺盛。\n❌ (C) 精蟲出現與細菌感染無關，不是嚴重細菌感染的指標。\n❌ (D) 精蟲由睪丸的細精管產生，並非膀胱內形成之物。\n📚 出處：臨床鏡檢學尿沉渣顯微鏡檢查（精蟲之判讀）",
    "fig": "img/q/107020_308_33_12.webp"
   },
   {
@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt5'] = {
     "Creola body"
    ],
    "a": 2,
-   "exp": "✅ (C) 硫顆粒（sulfur granules）為放線菌感染之特徵，不常見於支氣管氣喘痰液。\n❌ (A) Curschmann 氏螺旋體常見於氣喘患者痰液。\n❌ (B) Charcot-Leyden 結晶見於氣喘及過敏性痰液。\n❌ (D) Creola body（氣道上皮螺旋狀聚集體）可見於氣喘痰液。\n📚 出處：臨床鏡檢學痰液顯微鏡檢查（氣喘相關成分）"
+   "exp": "✅ (C) 硫顆粒（sulfur granules）為放線菌感染之特徵，不常見於支氣管氣喘痰液。\n❌ (A) Curschmann 氏螺旋體常見於氣喘患者痰液。\n❌ (B) Charcot-Leyden 結晶見於氣喘及過敏性痰液。\n❌ (D) Creola body（脫落的支氣管柱狀上皮細胞聚集成的細胞團）可見於氣喘痰液。\n📚 出處：臨床鏡檢學痰液顯微鏡檢查（氣喘相關成分）"
   },
   {
    "n": 19,
@@ -532,7 +532,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt5'] = {
     "精液抹片"
    ],
    "a": 1,
-   "exp": "✅ (B) 關節液結晶檢查需以偏光顯微鏡、高倍（400倍以上，常需1000倍）觀察結晶形態與雙折光性；痰液細菌、胸水抹片、精液抹片則多以100倍或400倍鏡檢。\n❌ (A) 痰液細菌通常以100倍或400倍觀察。\n❌ (C) 胸水抹片一般以400倍以下鏡檢。\n❌ (D) 精液抹片多以400倍以下觀察。\n📚 出處：臨床鏡檢學檢體鏡檢章節（各檢體適用放大倍數與結晶檢查）"
+   "exp": "✅ (B) 關節液結晶以濕片在偏光顯微鏡下觀察結晶形態與雙折光性，通常用高倍乾鏡（400倍）；痰液細菌、胸水抹片、精液抹片則為染色抹片，須以油鏡1000倍鏡檢，故倍率與其他不同的是關節液結晶。\n❌ (A) 痰液細菌以革蘭氏染色後，用油鏡1000倍觀察細菌形態。\n❌ (C) 胸水抹片染色後，以油鏡1000倍進行細胞分類。\n❌ (D) 精液抹片染色後，以油鏡1000倍評估精蟲形態。\n📚 出處：臨床鏡檢學檢體鏡檢章節（各檢體適用放大倍數與結晶檢查）"
   },
   {
    "n": 38,
@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt5'] = {
     "5'-ATTTAATG-3'"
    ],
    "a": 1,
-   "exp": "✅ (B) Bisulfite將未甲基化C轉為U（PCR後讀為T），甲基化C不變；序列5'-ATCTAAmCG-3'中mC保留C，其餘C（第2、6位）轉T，得5'-ATTTAACG-3'。\n❌ (A) 未考慮甲基化C保留及前方C轉換，序列錯誤。\n❌ (C) 誤將甲基化C轉為T。\n❌ (D) C轉換位置計算錯誤。\n📚 出處：分子生物技術DNA甲基化分析（bisulfite conversion與pyrosequencing）"
+   "exp": "✅ (B) Bisulfite將未甲基化C轉為U（PCR後讀為T），甲基化C不變；序列5'-ATCTAAmCG-3'中mC（第7位）保留C，未甲基化的C（第3位）轉T，得5'-ATTTAACG-3'。\n❌ (A) 第3位未甲基化C未轉為T，反而把甲基化C轉為T，兩處皆相反。\n❌ (C) 第3位未甲基化C仍為C，等於未經bisulfite轉換的序列。\n❌ (D) 第3位C轉為T正確，但誤將甲基化C也轉為T。\n📚 出處：分子生物技術DNA甲基化分析（bisulfite conversion與pyrosequencing）"
   },
   {
    "n": 53,
@@ -812,7 +812,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt5'] = {
     "雜交反應是使用有標幟螢光的雙股DNA探針"
    ],
    "a": 3,
-   "exp": "✅ (D) 此敘述錯誤：FISH雜交所用為單股DNA（或RNA）探針，雙股探針無法雜交。\n❌ (A) FISH敏感度約105 CFU/ml，正確。\n❌ (B) FISH可直接用於臨床檢體檢測，正確。\n❌ (C) 可檢測檢體中DNA或RNA，正確。\n📚 出處：分子生物技術FISH章節（細菌菌種鑑定與螢光探針）"
+   "exp": "✅ (D) 此敘述錯誤：FISH雜交所用為單股DNA（或RNA）探針，雙股探針無法雜交。\n❌ (A) FISH敏感度約10⁵ CFU/ml，正確。\n❌ (B) FISH可直接用於臨床檢體檢測，正確。\n❌ (C) 可檢測檢體中DNA或RNA，正確。\n📚 出處：分子生物技術FISH章節（細菌菌種鑑定與螢光探針）"
   },
   {
    "n": 58,
@@ -840,7 +840,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt5'] = {
     "5'-CGTCAC-3'"
    ],
    "a": 3,
-   "exp": "✅ (D) 互補DNA與RNA序列互補且方向相反；RNA 5'-GUGACG-3'對應cDNA 5'-CGTCAC-3'（T取代U）。\n❌ (A) 5'-GTGACG-3'與RNA序列相同，非互補。\n❌ (B) 方向標示為3'→5'，不符慣用5'→3'書寫。\n❌ (C) 含U，cDNA不應含U。\n📚 出處：分子生物學cDNA合成章節（reverse transcription與鹼基互補）"
+   "exp": "✅ (D) 互補DNA與RNA序列互補且方向相反；RNA 5'-GUGACG-3'對應cDNA 5'-CGTCAC-3'（T取代U）。\n❌ (A) 5'-GTGACG-3'與RNA序列相同，非互補。\n❌ (B) 3'-GTGACG-5'的鹼基與RNA不互補；若以3'→5'書寫，正確應為3'-CACTGC-5'。\n❌ (C) 含U，cDNA不應含U。\n📚 出處：分子生物學cDNA合成章節（reverse transcription與鹼基互補）"
   },
   {
    "n": 60,
@@ -854,7 +854,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt5'] = {
     "人類乳突瘤病毒（Human papillomavirus, HPV）"
    ],
    "a": 0,
-   "exp": "✅ (A) HSV抗藥性與多個基因突變點（如thymidine kinase、DNA polymerase）有關，突變點眾多不易以基因型分析，臨床常用表現型分析。\n❌ (B) CMV抗藥性突變點相對集中（如UL97、UL54），基因型分析可行。\n❌ (C) HIV抗藥性有完整基因型分析方法且常用於臨床。\n❌ (D) HPV抗藥性主要與疫苗和病毒型別相關，非此題所述表現型分析對象。\n📚 出處：臨床病毒學抗藥性檢測章節（genotypic與phenotypic resistance testing）"
+   "exp": "✅ (A) HSV抗藥性與多個基因突變點（如thymidine kinase、DNA polymerase）有關，突變點眾多不易以基因型分析，臨床常用表現型分析。\n❌ (B) CMV抗藥性突變點相對集中（如UL97、UL54），基因型分析可行。\n❌ (C) HIV抗藥性有完整基因型分析方法且常用於臨床。\n❌ (D) HPV目前無臨床常規使用的專一性抗病毒藥物，並無抗藥性檢測的需求，臨床上檢測的是病毒型別。\n📚 出處：臨床病毒學抗藥性檢測章節（genotypic與phenotypic resistance testing）"
   },
   {
    "n": 61,
@@ -924,7 +924,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt5'] = {
     "Chromosome 18之IgH基因與chromosome 14之BCL2基因融合成IgH-BCL2 fusion protein"
    ],
    "a": 1,
-   "exp": "✅ (B) t(14;18) 為 chromosome 18 的 BCL2 基因與 chromosome 14 的 IgH 基因融合，形成 BCL2-IgH fusion protein。\n❌ (A) BCL2 位於第 18 號、IgH 位於第 14 號，選項染色體標示顛倒。\n❌ (C) 融合基因命名以 BCL2-IgH 表示，非 IgH-BCL2。\n❌ (D) 染色體與基因配對皆錯。\n📚 出處：血液腫瘤分子診斷：濾泡性淋巴瘤 t(14;18) BCL2-IgH 融合"
+   "exp": "✅ (B) t(14;18) 為 chromosome 18 的 BCL2 基因與 chromosome 14 的 IgH 基因重組，形成 BCL2-IgH 融合基因。題目稱之為 fusion protein，但實際機轉是 BCL2 受 IgH 增強子驅動而過度表現正常的 BCL2 蛋白、抑制細胞凋亡，並非像 BCR-ABL 產生嵌合蛋白。\n❌ (A) BCL2 位於第 18 號、IgH 位於第 14 號，選項染色體標示顛倒。\n❌ (C) 融合基因命名以 BCL2-IgH 表示，非 IgH-BCL2。\n❌ (D) 染色體與基因配對皆錯。\n📚 出處：血液腫瘤分子診斷：濾泡性淋巴瘤 t(14;18) BCL2-IgH 融合"
   },
   {
    "n": 66,
@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt5'] = {
     "Chromosome 22的ABL基因與chromosome 9的BCR基因融合成BCR-ABL fusion protein"
    ],
    "a": 1,
-   "exp": "✅ (B) 末期 CML 的 Philadelphia chromosome 由 chromosome 9 的 ABL 基因與 chromosome 22 的 BCR 基因融合，形成 BCR-ABL fusion protein。\n❌ (A) 融合命名錯，應為 BCR-ABL。\n❌ (C) ABL 在 9 號、BCR 在 22 號，且命名錯。\n❌ (D) 染色體位置標示顛倒。\n📚 出處：血液腫瘤分子診斷：CML 之 t(9;22) BCR-ABL 融合基因"
+   "exp": "✅ (B) CML 的 Philadelphia chromosome 由 chromosome 9 的 ABL 基因與 chromosome 22 的 BCR 基因融合，形成 BCR-ABL fusion protein，於慢性期即已存在。\n❌ (A) 融合命名錯，應為 BCR-ABL。\n❌ (C) ABL 在 9 號、BCR 在 22 號，且命名錯。\n❌ (D) 染色體位置標示顛倒。\n📚 出處：血液腫瘤分子診斷：CML 之 t(9;22) BCR-ABL 融合基因"
   },
   {
    "n": 68,

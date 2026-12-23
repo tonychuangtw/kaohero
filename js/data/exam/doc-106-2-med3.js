@@ -520,7 +520,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
     "冰凍肩（frozen shoulder）"
    ],
    "a": 2,
-   "exp": "✅ (C) 中年女性突發性、劇烈到消炎藥壓不住的肩痛，壓痛點在三角肌下滑液囊，影像可見肩峰下鈣化沉積——這是磷灰石結晶（鈣化性肌腱炎）引發的急性發炎，又稱「米爾瓦基肩」，急性期疼痛程度往往比痛風還劇烈。\n❌ (A) 尿酸 8.0 只是輕度偏高，痛風極少以肩關節為首發部位。\n❌ (B) 類風濕因子 30 屬輕度升高，缺乏特異性，且類風濕性關節炎是多發對稱、慢性起病。\n❌ (D) 冰凍肩是「漸進性」活動受限，不會突然劇痛，影像上也沒有鈣化沉積。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Gout and Other Crystal-Associated Arthropathies（Basic calcium phosphate/apatite deposition disease）。",
+   "exp": "✅ (C) 中年女性突發性、劇烈到消炎藥壓不住的肩痛，壓痛點在三角肌下滑液囊，影像可見肩峰下鈣化沉積——這是磷灰石結晶（鈣化性肌腱炎）引發的急性發炎，急性期疼痛程度往往比痛風還劇烈（同屬磷灰石結晶疾病的「米爾瓦基肩」則是另一種型態：多見於老年女性的慢性破壞性肩關節病變，合併旋轉肌袖撕裂與大量關節積液）。\n❌ (A) 尿酸 8.0 只是輕度偏高，痛風極少以肩關節為首發部位。\n❌ (B) 類風濕因子 30 屬輕度升高，缺乏特異性，且類風濕性關節炎是多發對稱、慢性起病。\n❌ (D) 冰凍肩是「漸進性」活動受限，不會突然劇痛，影像上也沒有鈣化沉積。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Gout and Other Crystal-Associated Arthropathies（Basic calcium phosphate/apatite deposition disease）。",
    "fig": "img/q/106080_302_11_36.webp"
   },
   {
@@ -676,7 +676,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
     "增加呼吸次數（RR）"
    ],
    "a": 0,
-   "exp": "✅ (A) 容積控制模式下，潮氣容積是固定的；把吸氣流速調慢，同樣的容積就需要更久才送得完——吸氣時間因此延長（吸呼比下降），也可能造成自體吐氣末正壓。\n❌ (B) 潮氣容積是預設值，不會因流速改變。\n❌ (C) 流速降低使氣道阻力產生的壓力下降，尖峰吸氣壓反而「降低」。\n❌ (D) 呼吸次數是設定值，不會自動增加。\n📚 出處：Miller's Anesthesia, 9th ed.；Harrison's, 21st ed., Ch. Mechanical Ventilatory Support（Volume-cycled ventilation）。"
+   "exp": "✅ (A) 容積控制模式下，潮氣容積是固定的；把吸氣流速調慢，同樣的容積就需要更久才送得完——吸氣時間因此延長、吐氣時間相對縮短（吸呼比上升，例如由 1:3 變成 1:2），也可能造成自體吐氣末正壓。\n❌ (B) 潮氣容積是預設值，不會因流速改變。\n❌ (C) 流速降低使氣道阻力產生的壓力下降，尖峰吸氣壓反而「降低」。\n❌ (D) 呼吸次數是設定值，不會自動增加。\n📚 出處：Miller's Anesthesia, 9th ed.；Harrison's, 21st ed., Ch. Mechanical Ventilatory Support（Volume-cycled ventilation）。"
   },
   {
    "n": 48,

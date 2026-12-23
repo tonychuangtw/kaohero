@@ -674,7 +674,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt4'] = {
     "ALT升高，HBV DNA低量"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：免疫容忍期為 HBeAg 陽性、HBV DNA 極高量（常 >10⁶～10⁸ IU/mL）但 ALT 正常，肝臟發炎輕微，主因免疫系統對病毒尚未產生有效攻擊。\n❌ (B) ALT 升高合併高病毒量見於免疫清除期（immune clearance），非容忍期。\n❌ (C) ALT 正常但病毒量低見於非活動帶原期（inactive carrier）。\n❌ (D) ALT 升高且病毒量低見於再活化期（reactivation）或已進入 HBeAg 陰性肝炎。\n📚 出處：B 型肝炎自然病程分期（immune tolerance/clearance/inactive carrier/reactivation）；AASLD、EASL HBV 指引。"
+   "exp": "✅ (A) 說明：免疫容忍期為 HBeAg 陽性、HBV DNA 極高量（常 >10⁶～10⁸ IU/mL）但 ALT 正常，肝臟發炎輕微，主因免疫系統對病毒尚未產生有效攻擊。\n❌ (B) ALT 升高合併高病毒量見於免疫清除期（immune clearance），非容忍期。\n❌ (C) ALT 正常但病毒量低見於非活動帶原期（inactive carrier）。\n❌ (D) ALT 升高但病毒量低不是免疫容忍期的表現；再活化期（reactivation，HBeAg 陰性肝炎）則是 HBV DNA 回升並伴隨 ALT 升高，也不是低病毒量。\n📚 出處：B 型肝炎自然病程分期（immune tolerance/clearance/inactive carrier/reactivation）；AASLD、EASL HBV 指引。"
   },
   {
    "n": 48,
@@ -716,7 +716,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt4'] = {
     "①②③④"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：蟲媒病毒（arbovirus）為以節肢動物媒介傳播的病毒總稱，涵蓋 Togaviridae（如 alphavirus）、Flaviviridae（如黃熱病、登革、日本腦炎病毒）、Bunyaviridae（如裂谷熱、漢他病毒）與 Reoviridae（如 Colorado tick fever virus、藍舌病病毒），故①②③④皆含。\n❌ (A) 僅②③化約範圍，漏了 Togaviridae 與 Reoviridae 中的蟲媒成員（如 alphavirus、orbivirus），不完整。\n❌ (B) 僅②③④漏掉 Togaviridae，A 型肝炎以外的 alphavirus 群（如 chikungunya）同屬蟲媒病毒。\n❌ (C) 僅①②③漏掉 Reoviridae，其中 orbivirus、coltivirus 屬為典型蟲媒病毒。\n📚 出處：Fields Virology 第 5 章 arbovirus 分類；臨床病毒學「節肢動物媒介病毒」章節（Togaviridae、Flaviviridae、Bunyaviridae、Reoviridae 之蟲媒成員）。"
+   "exp": "✅ (D) 說明：蟲媒病毒（arbovirus）為以節肢動物媒介傳播的病毒總稱，涵蓋 Togaviridae（如 alphavirus）、Flaviviridae（如黃熱病、登革、日本腦炎病毒）、Bunyaviridae（如裂谷熱病毒、克里米亞-剛果出血熱病毒；但同科的漢他病毒由齧齒類傳播，不是蟲媒病毒）與 Reoviridae（如 Colorado tick fever virus、藍舌病病毒），故①②③④皆含。\n❌ (A) 僅②③化約範圍，漏了 Togaviridae 與 Reoviridae 中的蟲媒成員（如 alphavirus、orbivirus），不完整。\n❌ (B) 僅②③④漏掉 Togaviridae，其中的 alphavirus 屬（如 chikungunya virus）同屬蟲媒病毒。\n❌ (C) 僅①②③漏掉 Reoviridae，其中 orbivirus、coltivirus 屬為典型蟲媒病毒。\n📚 出處：Fields Virology 第 5 章 arbovirus 分類；臨床病毒學「節肢動物媒介病毒」章節（Togaviridae、Flaviviridae、Bunyaviridae、Reoviridae 之蟲媒成員）。"
   },
   {
    "n": 51,

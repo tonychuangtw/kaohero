@@ -1028,7 +1028,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
     "椎間盤突出"
    ],
    "a": 0,
-   "exp": "✅ (A) 磁振造影橫切面顯示椎管後方沿「後縱韌帶」走行的帶狀低訊號（骨化）病灶壓迫脊髓——這是後縱韌帶骨化症，好發於東亞高齡男性，輕微跌倒即可造成急性脊髓損傷（常表現為中央脊髓症候群的上肢麻痛無力）。\n❌ (B) 肌筋膜疼痛不會有影像上的椎管內壓迫病灶。\n❌ (C) 後骨刺是局限於椎體後緣的骨性突起，不會呈沿韌帶延伸的帶狀病灶。\n❌ (D) 椎間盤突出在 T2 影像上訊號較高且侷限於椎間盤層面。\n📚 出處：Rothman-Simeone The Spine, 7th ed.（Ossification of the posterior longitudinal ligament）；Schwartz's Principles of Surgery, 11th ed.。",
+   "exp": "✅ (A) 磁振造影橫切面顯示椎體後緣、椎管前側沿「後縱韌帶」走行的帶狀低訊號（骨化）病灶，由前方壓迫脊髓——這是後縱韌帶骨化症，好發於東亞高齡男性，輕微跌倒即可造成急性脊髓損傷（常表現為中央脊髓症候群的上肢麻痛無力）。\n❌ (B) 肌筋膜疼痛不會有影像上的椎管內壓迫病灶。\n❌ (C) 後骨刺是局限於椎體後緣的骨性突起，不會呈沿韌帶延伸的帶狀病灶。\n❌ (D) 椎間盤突出在 T2 影像上訊號較高且侷限於椎間盤層面。\n📚 出處：Rothman-Simeone The Spine, 7th ed.（Ossification of the posterior longitudinal ligament）；Schwartz's Principles of Surgery, 11th ed.。",
    "fig": "img/q/107020_302_44_72.webp"
   },
   {

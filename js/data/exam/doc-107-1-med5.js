@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "④⑤③①②"
    ],
    "a": 2,
-   "exp": "✅ (C) 依「重建階梯」由簡到繁：④直接線性縫合 → ①植皮 → ⑤皮瓣 → ②肌皮瓣 → ③游離皮瓣；原則是能用簡單方法解決就不要用複雜方法（但若簡單方法無法達成功能與外觀目標，也可直接跳到階梯上層，即所謂「重建電梯」）。\n❌ (A) 把最簡單的直接縫合排到最後，順序完全顛倒。\n❌ (B) 把游離皮瓣排在肌皮瓣之前，複雜度順序錯誤。\n❌ (D) 同樣把游離皮瓣提前，且植皮排在皮瓣之後。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Reconstructive ladder）。"
+   "exp": "✅ (C) 依「重建階梯」由簡到繁：④直接線性縫合 → ①植皮 → ⑤皮瓣 → ②肌皮瓣 → ③游離皮瓣；原則是能用簡單方法解決就不要用複雜方法（但若簡單方法無法達成功能與外觀目標，也可直接跳到階梯上層，即所謂「重建電梯」）。\n❌ (A) 最簡單的直接縫合應排第一，這裡卻排在植皮、肌皮瓣與游離皮瓣之後，順序錯誤。\n❌ (B) 把游離皮瓣排在肌皮瓣之前，複雜度順序錯誤。\n❌ (D) 同樣把游離皮瓣提前，且植皮排在皮瓣之後。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Reconstructive ladder）。"
   },
   {
    "n": 21,
@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "僅④"
    ],
    "a": 3,
-   "exp": "✅ (D) 只有④正確：任何冠狀動脈介入都必須在具備緊急外科後援的環境下進行，尤其本例是「左主幹合併三條血管病變」的高風險解剖。\n❌ (A) 含①③：這種左主幹加三條血管的病變，指引建議以「冠狀動脈繞道手術」為首選，不應在攝影當下就直接放支架。\n❌ (B) 含②③：同樣不該當場放支架，且事前的家屬同意不能取代重新評估與心臟團隊討論。\n❌ (C) 含③：依現行標準必須由心臟團隊（含外科醫師）向病人與家屬完整說明繞道手術與支架的優缺點，這是知情同意的核心。\n📚 出處：ACC/AHA/SCAI Guideline for Coronary Artery Revascularization（Heart Team approach）；Schwartz's Principles of Surgery, 11th ed.。"
+   "exp": "✅ (D) 只有④正確：任何冠狀動脈介入都必須在具備緊急外科後援的環境下進行，尤其本例是「左主幹合併三條血管病變」的高風險解剖。\n❌ (A) 含①②③：這種左主幹加三條血管的病變，指引建議以「冠狀動脈繞道手術」為首選，不應在攝影當下就直接放支架。\n❌ (B) 含①③：同樣不該當場放支架，且事前的家屬同意不能取代重新評估與心臟團隊討論；③也錯，依現行標準必須由心臟團隊（含外科醫師）向病人與家屬完整說明繞道手術與支架的優缺點，這是知情同意的核心。\n❌ (C) 含②：攝影當下只與家屬商量就立即放裸金屬支架，同樣略過了心臟團隊討論與繞道手術的說明，④雖正確，整個組合仍不成立。\n📚 出處：ACC/AHA/SCAI Guideline for Coronary Artery Revascularization（Heart Team approach）；Schwartz's Principles of Surgery, 11th ed.。"
   },
   {
    "n": 25,

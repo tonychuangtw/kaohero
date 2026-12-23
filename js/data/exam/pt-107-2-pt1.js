@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "正腎上腺素"
    ],
    "a": 0,
-   "exp": "✅ (A) 動作神經（運動神經）軸突末梢釋放乙醯膽鹼（acetylcholine），作用於骨骼肌運動終板上的菸鹼性受體，引起終板電位與肌肉動作電位，進而觸發收縮。\n❌ (B) 鈣離子是肌肉收縮的必要離子，但由肌漿網釋放，非軸突釋放的神經傳導物質。\n❌ (C) 腎上腺素為交感神經末梢與腎上腺髓質分泌的激素，作用於心肌、平滑肌等，非骨骼肌神經肌肉接合處的傳導物質。\n❌ (D) 正腎上腺素為交感神經節後纖維釋出的傳導物質，亦非骨骼肌運動終板的傳導物質。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》神經肌肉接合處（neuromuscular junction）章節"
+   "exp": "✅ (A) 動作神經（運動神經）軸突末梢釋放乙醯膽鹼（acetylcholine），作用於骨骼肌運動終板上的菸鹼性受體，引起終板電位與肌肉動作電位，進而觸發收縮。\n❌ (B) 鈣離子是肌肉收縮的必要離子，但由肌漿網釋放，非軸突釋放的神經傳導物質。\n❌ (C) 腎上腺素主要為腎上腺髓質分泌的激素，作用於心肌、平滑肌等，非骨骼肌神經肌肉接合處的傳導物質。\n❌ (D) 正腎上腺素為交感神經節後纖維釋出的傳導物質，亦非骨骼肌運動終板的傳導物質。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》神經肌肉接合處（neuromuscular junction）章節"
   },
   {
    "n": 22,
@@ -407,7 +407,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "12"
    ],
    "a": 0,
-   "exp": "✅ (A) 第七對腦神經（顏面神經）含支配舌前三分之二味覺的鼓索神經（chorda tympani），Bell's palsy 影響該神經故舌尖味覺遲鈍。\n❌ (B) 第九對（舌咽神經）負責舌後三分之一味覺，與舌尖無關。\n❌ (C) 第十對（迷走神經）支配咽喉部感覺與運動，與味覺障礙無關。\n❌ (D) 第十二對（舌下神經）支配舌肌運動，不司味覺。\n📚 出處：Gray's Anatomy for Students，腦神經（cranial nerves）與味覺傳導路徑章節"
+   "exp": "✅ (A) 第七對腦神經（顏面神經）含支配舌前三分之二味覺的鼓索神經（chorda tympani），Bell's palsy 影響該神經故舌尖味覺遲鈍。\n❌ (B) 第九對（舌咽神經）負責舌後三分之一味覺，與舌尖無關。\n❌ (C) 第十對（迷走神經）支配咽喉部感覺與運動，並傳遞會厭附近的少量味覺，與舌尖味覺無關。\n❌ (D) 第十二對（舌下神經）支配舌肌運動，不司味覺。\n📚 出處：Gray's Anatomy for Students，腦神經（cranial nerves）與味覺傳導路徑章節"
   },
   {
    "n": 29,
@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "呼吸系統壓（respiratory system pressure）"
    ],
    "a": 0,
-   "exp": "✅ (A) 膜間壓（intrapleural pressure）為胸膜腔內壓，吸氣與呼氣期皆因肺彈性回縮與胸壁交互作用而維持負壓（約−5至−8 cmH₂O）。\n❌ (B) 肺泡壓吸氣期為負、呼氣期轉為正，非全程負壓。\n❌ (C) 跨肺壓為肺泡壓減膜間壓，恆為正值，非負壓。\n❌ (D) 呼吸系統壓為肺泡壓減體表壓，屬正值範圍，非負壓。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》肺通氣力學（respiratory pressures）章節"
+   "exp": "✅ (A) 膜間壓（intrapleural pressure）為胸膜腔內壓，吸氣與呼氣期皆因肺彈性回縮與胸壁交互作用而維持負壓（約−5至−8 cmH₂O）。\n❌ (B) 肺泡壓吸氣期為負、呼氣期轉為正，非全程負壓。\n❌ (C) 跨肺壓為肺泡壓減膜間壓，恆為正值，非負壓。\n❌ (D) 呼吸系統壓為肺泡壓減體表壓，體表壓為大氣壓（0），故隨肺泡壓在吸氣期為負、呼氣期為正，非全程負壓。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》肺通氣力學（respiratory pressures）章節"
   },
   {
    "n": 30,
@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "7,000"
    ],
    "a": 1,
-   "exp": "✅ (B) 呼吸次數＝分鐘通氣量÷潮氣容積＝7500÷500＝15 次/min；肺泡通氣量＝（潮氣容積−死腔容積）×呼吸次數＝(500−200)×15＝4500 mL/min。\n❌ (A) 2000 為誤算結果，數值不符。\n❌ (C) 4000 為忽略死腔或算錯次數之誤。\n❌ (D) 7000 為誤用死腔計算所致。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》肺通氣（alveolar ventilation）章節"
+   "exp": "✅ (B) 呼吸次數＝分鐘通氣量÷潮氣容積＝7500÷500＝15 次/min；肺泡通氣量＝（潮氣容積−死腔容積）×呼吸次數＝(500−200)×15＝4500 mL/min。\n❌ (A) 2000 為誤算結果，數值不符。\n❌ (C) 4000 與算式結果不符；若忽略死腔，算出的會是 7500 而非 4000。\n❌ (D) 7000 為誤用死腔計算所致。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》肺通氣（alveolar ventilation）章節"
   },
   {
    "n": 31,
@@ -646,7 +646,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "肩鎖關節向下轉動"
    ],
    "a": 3,
-   "exp": "✅ (D) 肩胛胸廓關節上舉時，肩胛骨必須向上旋轉，而帶動肩胛骨上旋的樞軸在肩鎖關節，因此肩鎖關節同時發生向下轉動（鎖骨相對肩峰向下傾斜），故選(D)。\n❌ (A) 上舉時胸鎖關節是鎖骨向上轉動（elevation/upward rotation），不是向前轉。\n❌ (B) 胸鎖關節向後轉（後縮）見於肩胛骨後縮動作，非上舉的主要機制。\n❌ (C) 肩鎖關節在上舉時的方向為向下轉動而非向上轉動，選項方向相反。\n📚 出處：Kisner & Colby, Therapeutic Exercise, 肩胛骨上提（scapular elevation/upward rotation）之肩鎖、胸鎖關節力學"
+   "exp": "✅ (D) 肩胛胸廓關節上舉（如聳肩）是由胸鎖關節的鎖骨上舉，加上肩鎖關節的肩胛骨向下轉動共同組成；肩鎖關節向下轉動可抵銷鎖骨上舉帶來的旋轉，使肩胛骨保持接近垂直，故選(D)。\n❌ (A) 上舉時胸鎖關節的動作是鎖骨上舉（elevation），不是向前轉。\n❌ (B) 胸鎖關節向後轉（鎖骨沿長軸後旋）見於手臂外展或屈曲舉高、肩胛骨上旋時，非肩胛骨上舉的主要機制。\n❌ (C) 肩鎖關節在上舉時的方向為向下轉動而非向上轉動，選項方向相反。\n📚 出處：Kisner & Colby, Therapeutic Exercise, 肩胛骨上提（scapular elevation/upward rotation）之肩鎖、胸鎖關節力學"
   },
   {
    "n": 46,
@@ -674,7 +674,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "橈腕關節與中腕關節有相似的關節內動作機制"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯誤。橈腕關節橈側偏移時，近端為凸的舟骨等對遠端凹面，凸面在凹面上滾動與滑動方向相反，故此敘述錯誤。\n❌ (A) 正確，偏移角度以橈骨與第三掌骨幹夾角表示。\n❌ (C) 正確，尺側偏移時凸面滾動滑動相反。\n❌ (D) 正確，橈腕與中腕關節有相似關節內機制。\n📚 出處：腕關節運動學，Neumann, Kinesiology of the Musculoskeletal System 腕部章節"
+   "exp": "✅ (B) 錯誤。橈腕關節的近端是凹的橈骨遠端關節面，遠端是凸的近側列腕骨（舟骨、月狀骨等）；橈側偏移時，凸面在凹面上滾動與滑動方向相反，故此敘述錯誤。\n❌ (A) 正確，偏移角度以橈骨與第三掌骨幹夾角表示。\n❌ (C) 正確，尺側偏移時凸面滾動滑動相反。\n❌ (D) 正確，橈腕與中腕關節有相似關節內機制。\n📚 出處：腕關節運動學，Neumann, Kinesiology of the Musculoskeletal System 腕部章節"
   },
   {
    "n": 48,
@@ -688,7 +688,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "僅③④⑤"
    ],
    "a": 3,
-   "exp": "✅ (D) 肩關節外展180度需肩胛胸廓關節上旋與盂肱關節外展以約1:2（肩胛肱骨節律）配合，盂肱關節同時外轉以避免大結節撞擊，胸鎖關節處鎖骨需後縮並上提，故選(D)。\n❌ (A) ①肩胛骨是後傾（posterior tilt）與外轉而非內轉，故含①的選項錯。\n❌ (B) ②鎖骨在胸鎖關節是向上轉動（elevation）而非單純向前旋轉，故含②的選項錯。\n❌ (C) ③的1:2比例正確，但缺少⑤鎖骨後縮與④外轉的完整組合，故不完整而錯。\n📚 出處：Kisner & Colby, Therapeutic Exercise, 肩關節完全上舉之肩胛肱骨節律與胸鎖／肩鎖關節力學"
+   "exp": "✅ (D) 肩關節外展180度需肩胛胸廓關節上旋與盂肱關節外展以約1:2（肩胛肱骨節律）配合，盂肱關節同時外轉以避免大結節撞擊，胸鎖關節處鎖骨需後縮並上提，故選(D)。\n❌ (A) ①肩胛骨是後傾（posterior tilt）與外轉而非內轉，故含①的選項錯。\n❌ (B) ②鎖骨除了上舉與後縮外，會沿長軸向後旋轉，而非向前旋轉，故含②的選項錯。\n❌ (C) ③④正確，但②鎖骨應為向後旋轉，且此組合漏掉⑤鎖骨後縮，故錯。\n📚 出處：Kisner & Colby, Therapeutic Exercise, 肩關節完全上舉之肩胛肱骨節律與胸鎖／肩鎖關節力學"
   },
   {
    "n": 49,
@@ -787,7 +787,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "向下向後"
    ],
    "a": 0,
-   "exp": "✅ (A) 距腿關節旋轉軸由外上走向內下，即由外向內略向上向前傾斜，故選向上向前。\n❌ (B) 向上向後方向不符解剖軸走向。\n❌ (C) 向下向前方向錯誤。\n❌ (D) 向下向後方向錯誤。\n📚 出處：踝關節運動軸，Neumann Kinesiology 踝與足部章節"
+   "exp": "✅ (A) 距腿關節旋轉軸約通過內、外踝尖端，外踝位置較低且偏後、內踝較高且偏前，即由外向內略向上向前傾斜，故選向上向前。\n❌ (B) 向上向後方向不符解剖軸走向。\n❌ (C) 向下向前方向錯誤。\n❌ (D) 向下向後方向錯誤。\n📚 出處：踝關節運動軸，Neumann Kinesiology 踝與足部章節"
   },
   {
    "n": 56,
@@ -801,7 +801,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "髖關節做彎曲動作，同時膝關節做伸直動作"
    ],
    "a": 3,
-   "exp": "✅ (D) 膕旁肌同時跨越髖與膝，當髖屈曲同時膝伸直時兩端同時被拉長，最易產生被動機能不足。\n❌ (A) 髖伸直加膝伸直會使膕旁肌一端放鬆。\n❌ (B) 髖屈曲加膝屈曲為兩端同時縮短，易主動不足。\n❌ (C) 髖伸直加膝屈曲亦一端放鬆。\n📚 出處：雙關節肌被動不足概念，Kisner & Colby 肌肉生理與機能不足"
+   "exp": "✅ (D) 膕旁肌同時跨越髖與膝，當髖屈曲同時膝伸直時兩端同時被拉長，最易產生被動機能不足。\n❌ (A) 髖伸直加膝伸直會使膕旁肌一端放鬆。\n❌ (B) 髖屈曲使近端拉長、膝屈曲使遠端放鬆，兩者互相抵銷，不易被動不足。\n❌ (C) 髖伸直加膝屈曲為兩端同時縮短，易發生的是主動不足，而非被動不足。\n📚 出處：雙關節肌被動不足概念，Kisner & Colby 肌肉生理與機能不足"
   },
   {
    "n": 57,
@@ -815,7 +815,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "僅①③④"
    ],
    "a": 3,
-   "exp": "✅ (D) 膕肌與膕弓狀韌帶（arcuate popliteal ligament）相連融合，收縮時可協助膝關節彎曲（解鎖），並可限制膝關節過度外轉，故①③④正確，選(D)。\n❌ (A) ②膕肌在膝伸直時並非主動不足，其張力在膝伸直時反而增加以穩定膝關節，故含②的選項錯。\n❌ (B) ②錯誤同上；且①③④皆為正確敘述，此組合漏掉正確項目。\n❌ (C) ②錯誤，膕肌在膝伸直時仍具穩定與解鎖功能，非主動不足，故含②的組合錯。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System, 膝關節膕肌（popliteus）之解剖與功能"
+   "exp": "✅ (D) 膕肌與膕弓狀韌帶（arcuate popliteal ligament）相連融合，收縮時可協助膝關節彎曲（解鎖），並可限制膝關節過度外轉，故①③④正確，選(D)。\n❌ (A) ①③雖正確，但漏掉同樣正確的④（膕肌收縮可限制膝關節過度外轉），組合不完整。\n❌ (B) ②錯誤，膕肌在膝伸直時並非主動不足；且①③④皆為正確敘述，此組合漏掉正確項目。\n❌ (C) ②錯誤，膕肌在膝伸直時仍具穩定與解鎖功能，非主動不足，故含②的組合錯。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System, 膝關節膕肌（popliteus）之解剖與功能"
   },
   {
    "n": 58,
@@ -1011,7 +1011,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "腰椎屈曲不足會導致髖關節過度伸直"
    ],
    "a": 3,
-   "exp": "✅ (D) 站姿體前彎時，腰椎屈曲不足會導致骨盆前傾不足、髖關節屈曲代償，而非髖關節過度伸直，故敘述錯誤。\n❌ (A) 膕旁肌過緊使骨盆後傾受限，導致腰椎代償性過度屈曲，正確。\n❌ (B) 體前彎達90度時，軀幹重力力臂達最大，力矩最大，正確。\n❌ (C) 由前彎回復站姿需背直肌、臀大肌與膕旁肌協同收縮，正確。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，腰椎與骨盆力學；Kendall's Muscles: Testing and Function"
+   "exp": "✅ (D) 站姿體前彎時，腰椎屈曲不足會由骨盆前傾與髖關節屈曲增加來代償，而非髖關節過度伸直，故敘述錯誤。\n❌ (A) 膕旁肌過緊使骨盆前傾（髖屈曲）受限，導致腰椎代償性過度屈曲，正確。\n❌ (B) 體前彎達90度時，軀幹重力力臂達最大，力矩最大，正確。\n❌ (C) 由前彎回復站姿需背直肌、臀大肌與膕旁肌協同收縮，正確。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，腰椎與骨盆力學；Kendall's Muscles: Testing and Function"
   },
   {
    "n": 72,
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "螺旋機轉（screw home mechanism）"
    ],
    "a": 3,
-   "exp": "✅ (D) 擺盪後期脛骨相對股骨外旋約10度，使膝關節在站立時鎖定，稱為螺旋機轉（screw home mechanism），故選此項。\n❌ (A) 前傾機制（anteversion mechanism）非此現象名稱。\n❌ (B) 絞盤機制（windlass mechanism）是足部蹠趾關節與足弓的機制。\n❌ (C) 阿基米德螺旋是解剖學名詞，非此步態機制。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，膝關節運動學；Perry & Burnfield, Gait Analysis"
+   "exp": "✅ (D) 擺盪後期脛骨相對股骨外旋約10度，使膝關節在站立時鎖定，稱為螺旋機轉（screw home mechanism），故選此項。\n❌ (A) 前傾機制（anteversion mechanism）非此現象名稱。\n❌ (B) 絞盤機制（windlass mechanism）是足部蹠趾關節與足弓的機制。\n❌ (C) 阿基米德螺旋是數學上的一種螺線（幾何曲線），非此步態機制。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，膝關節運動學；Perry & Burnfield, Gait Analysis"
   },
   {
    "n": 76,

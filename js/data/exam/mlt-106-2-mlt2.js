@@ -83,7 +83,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "transcobalamin"
    ],
    "a": 2,
-   "exp": "✅ (C) 巨紅血球、多葉嗜中性白血球與巨血小板為巨球性貧血特徵，最常見病因是維生素 B12 缺乏。B12 需與 intrinsic factor（胃壁細胞分泌）結合才能在迴腸吸收，缺乏即導致惡性貧血，故最可能是缺乏 intrinsic factor。\n❌ (A) cobalophilin（haptocorrin）負責在胃中攜帶 B12，單獨缺乏極少見。\n❌ (B) pepsin 為胃蛋白酶，缺乏與 B12 吸收無直接關係。\n❌ (D) transcobalamin 為血液運輸蛋白，缺乏罕見且非典型病因。\n📚 出處：Hoffman Hematology；巨球性貧血與維生素 B12 吸收機制。"
+   "exp": "✅ (C) 巨紅血球、多葉嗜中性白血球與巨血小板為巨球性貧血特徵，最常見病因是維生素 B12 缺乏。B12 需與 intrinsic factor（胃壁細胞分泌）結合才能在迴腸吸收，缺乏即導致惡性貧血，故最可能是缺乏 intrinsic factor。\n❌ (A) cobalophilin（haptocorrin）負責在胃中攜帶 B12，單獨缺乏極少見。\n❌ (B) pepsin 為胃蛋白酶，與胃酸一起把食物蛋白質上的 B12 釋放出來；不足時可能使食物中 B12 吸收變差，但通常較輕微，不是造成嚴重巨球性貧血的典型病因。\n❌ (D) transcobalamin 為血液運輸蛋白，缺乏罕見且非典型病因。\n📚 出處：Hoffman Hematology；巨球性貧血與維生素 B12 吸收機制。"
   },
   {
    "n": 6,
@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "乳酸（lactic acid）"
    ],
    "a": 1,
-   "exp": "✅ (B) 成熟紅血球無粒線體，僅能靠無氧醣解（醣解作用）及 hexose monophosphate shunt 代謝葡萄糖產生能量（ATP），故葡萄糖為唯一能量來源。\n❌ (A) 酮體需粒線體氧化代謝，紅血球無法利用。\n❌ (C) 脂肪酸需粒線體 β 氧化，紅血球缺乏粒線體。\n❌ (D) 乳酸為醣解產物，非主要能量來源。\n📚 出處：Wintrobe's Clinical Hematology；紅血球代謝與醣解路徑。"
+   "exp": "✅ (B) 成熟紅血球無粒線體，僅能靠無氧醣解（Embden-Meyerhof 路徑）代謝葡萄糖產生能量（ATP）；另有少部分葡萄糖走 hexose monophosphate shunt，產生的是抗氧化所需的 NADPH，不是 ATP。故葡萄糖為紅血球的能量來源。\n❌ (A) 酮體需粒線體氧化代謝，紅血球無法利用。\n❌ (C) 脂肪酸需粒線體 β 氧化，紅血球缺乏粒線體。\n❌ (D) 乳酸為醣解產物，非主要能量來源。\n📚 出處：Wintrobe's Clinical Hematology；紅血球代謝與醣解路徑。"
   },
   {
    "n": 12,
@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "MCV"
    ],
    "a": 2,
-   "exp": "✅ (C) 化療造成血癌細胞大量崩解／碎裂產生細胞碎片，這些碎片大小與血小板接近，儀器以阻抗或光學法計數時常誤判為血小板，造成血小板計數假性偏低或偏高，是臨床上重要的干擾。\n❌ (A) hemoglobin 以溶血後比色法測定，不受細胞碎片顯著影響。\n❌ (B) MCH 為 Hb÷RBC 之計算值，主要受 RBC 數與 Hb 影響，非碎片直接干擾項目。\n❌ (D) MCV 為紅血球體積平均值，碎片通常不影響或影響甚微，主要干擾在血小板。\n📚 出處：Rodak's Hematology 自動血球計數干擾章節；cell fragments 干擾 platelet count。"
+   "exp": "✅ (C) 化療造成血癌細胞大量崩解／碎裂產生細胞碎片，這些碎片大小與血小板接近，儀器以阻抗或光學法計數時常誤判為血小板，造成血小板計數假性偏高，是臨床上重要的干擾。\n❌ (A) hemoglobin 以溶血後比色法測定，不受細胞碎片顯著影響。\n❌ (B) MCH 為 Hb÷RBC 之計算值，主要受 RBC 數與 Hb 影響，非碎片直接干擾項目。\n❌ (D) MCV 為紅血球體積平均值，碎片通常不影響或影響甚微，主要干擾在血小板。\n📚 出處：Rodak's Hematology 自動血球計數干擾章節；cell fragments 干擾 platelet count。"
   },
   {
    "n": 30,
@@ -730,7 +730,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "具有Gla domain"
    ],
    "a": 3,
-   "exp": "✅ (D) 維生素 K 依賴型凝血因子（II、VII、IX、X 及 protein C、S、Z）在 γ-carboxylation 後帶有 Gla domain，可與鈣離子及磷脂膜結合。\n❌ (A) 這些凝血因子多為酵素（serine protease zymogen），並非血凝固過程的輔因子。\n❌ (B) Heparin 治療之抗凝標的是 antithrombin 及凝血酶、Xa，不是維生素 K 依賴因子本身。\n❌ (C) Protamine sulfate 用於中和 heparin，不是吸附維生素 K 依賴因子。\n📚 出處：Hoffman Hematology 凝血機轉章節；Gla domain 與維生素 K 依賴因子。"
+   "exp": "✅ (D) 維生素 K 依賴型凝血因子（II、VII、IX、X 及 protein C、S、Z）在 γ-carboxylation 後帶有 Gla domain，可與鈣離子及磷脂膜結合。\n❌ (A) 這些凝血因子多為酵素（serine protease zymogen），並非血凝固過程的輔因子。\n❌ (B) Heparin 是結合 antithrombin，加速抑制已活化的凝血酶（IIa）與 Xa 等酵素，並非以維生素 K 依賴型因子這一類為標的；影響這類因子 γ-carboxylation 的抗凝血藥是 warfarin（coumarin 類）。\n❌ (C) Protamine sulfate 用於中和 heparin，不是吸附維生素 K 依賴因子。\n📚 出處：Hoffman Hematology 凝血機轉章節；Gla domain 與維生素 K 依賴因子。"
   },
   {
    "n": 52,
@@ -744,7 +744,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "Urea solubility test時間縮短（＜1 hour）"
    ],
    "a": 3,
-   "exp": "✅ (D) Factor XIII 缺乏時纖維蛋白凝塊無法交聯，易溶於 5 M urea，故 urea solubility test 在 1 小時內即溶解（時間縮短），為診斷依據。\n❌ (A) 出血症狀可為延遲性、傷口癒合不良，並非輕微。\n❌ (B) 因缺乏 FVIII 或 IX 才會造成 APTT 延長，FXIII 缺乏不影響 APTT。\n❌ (C) FXIII 缺乏不影響 PT。\n📚 出處：Hoffman Hematology 凝血因子缺乏章節；factor XIII 缺乏之 urea solubility test。"
+   "exp": "✅ (D) Factor XIII 缺乏時纖維蛋白凝塊無法交聯，易溶於 5 M urea，故 urea solubility test 在 1 小時內即溶解（時間縮短），為診斷依據。\n❌ (A) 出血症狀可為延遲性、傷口癒合不良，並非輕微。\n❌ (B) APTT 測到纖維蛋白凝塊形成為止，反映內在與共同路徑因子（如 FXII、XI、IX、VIII）；FXIII 作用於凝塊形成之後的交聯，缺乏時不影響 APTT。\n❌ (C) FXIII 缺乏不影響 PT。\n📚 出處：Hoffman Hematology 凝血因子缺乏章節；factor XIII 缺乏之 urea solubility test。"
   },
   {
    "n": 53,
@@ -870,7 +870,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "Factor I＞Factor IX＞Factor VIII"
    ],
    "a": 3,
-   "exp": "✅ (D) 血漿中濃度最高的是纖維蛋白原（Factor I，約 200–400 mg/dL），其次為 Factor IX（約 3–5 µg/mL），而 Factor VIII 濃度約 0.1 µg/mL（活性約 1 U/mL）為三者中最低，故 I＞IX＞VIII 正確。\n❌ (A) Factor VII 濃度極低（約 0.5 µg/mL），不可能高於 Factor I 而排第一。\n❌ (B) Factor X 濃度（約 10 µg/mL）並不高於 Factor IX，且排列順序有誤。\n❌ (C) Factor VIII 濃度低於 Factor IX，此排序把兩者顛倒。\n📚 出處：Williams Hematology 凝血因子章節；各凝血因子血漿濃度比較表。"
+   "exp": "✅ (D) 血漿中濃度最高的是纖維蛋白原（Factor I，約 200–400 mg/dL），其次為 Factor IX（約 3–5 µg/mL），而 Factor VIII 濃度約 0.1 µg/mL（活性約 1 U/mL）為三者中最低，故 I＞IX＞VIII 正確。\n❌ (A) Factor VII 濃度極低（約 0.5 µg/mL），不可能高於 Factor I 而排第一。\n❌ (B) Factor X 濃度（約 10 µg/mL）雖高於 Factor IX，但 Factor II（prothrombin，約 100 µg/mL）遠高於兩者，不應排在最後，正確為 II＞X＞IX。\n❌ (C) Factor VIII 濃度低於 Factor IX，此排序把兩者顛倒。\n📚 出處：Williams Hematology 凝血因子章節；各凝血因子血漿濃度比較表。"
   },
   {
    "n": 62,
@@ -884,7 +884,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "無法判斷須重作檢驗"
    ],
    "a": 3,
-   "exp": "✅ (D) 唾液試驗需同時檢測唾液中的 ABH 血型物質與血球本身的 ABO 血型，才能判定是分泌型或非分泌型；本題僅憑表中結果無法確認血球型別與唾液物質是否一致，兩者資料不完整或結果矛盾時應重作檢驗，故無法逕行判定。\n❌ (A) 判定為 A 型分泌型需唾液出現 A 物質且血球為 A 型，表中資料不足以支持此結論。\n❌ (B) 不分泌型（non-secretor）之判定需唾液完全測不到 H、A、B 物質，且血球有明確型別，本結果不足以確立。\n❌ (C) 判定 B 型分泌型需唾液含 B 物質並與血球型別相符，表中並無充分佐證。\n📚 出處：AABB Technical Manual 唾液分泌型血型物質測定（saliva inhibition test）章節；分泌型／非分泌型判定原則。",
+   "exp": "✅ (D) 唾液試驗是凝集抑制試驗：唾液若含 A 或 B 物質，會先中和抗體，使後加的紅血球不凝集。saline 不含血型物質，所以「anti-A＋saline＋A cells」與「anti-B＋saline＋B cells」兩個對照組都應該凝集；表中兩者卻都不凝集，代表對照失敗（如抗血清過度稀釋或失效、漏加試劑），結果無效，無法判斷，須重作檢驗。\n❌ (A) A 型分泌型的唾液含 A 物質，anti-A 被中和後加 A cells 應不凝集；表中卻是凝集，且對照組失敗，不能如此判定。\n❌ (B) 不分泌型的唾液不含 A、B 物質，加 A cells 與 B cells 兩管都應凝集；表中 B cells 那管不凝集，且對照組失敗，不能如此判定。\n❌ (C) 唾液管的結果（A cells 凝集、B cells 不凝集）表面上像 B 型分泌型，但 anti-B 的 saline 對照同樣不凝集，無法證明不凝集是唾液中 B 物質所造成，故不能認定。\n📚 出處：AABB Technical Manual 唾液分泌型血型物質測定（saliva inhibition test）章節；分泌型／非分泌型判定原則。",
    "fig": "img/q/106100_308_22_62.webp"
   },
   {
@@ -1039,7 +1039,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "56℃"
    ],
    "a": 2,
-   "exp": "✅ (C) 冷凍血漿（FFP）使用前須在 37℃ 水浴中快速解凍，以維持凝血因子活性並避免低溫沉澱物破壞。\n❌ (A) 4℃ 無法解凍且在低溫下凝血因子不穩定。\n❌ (B) 20℃ 解凍過慢，易使凝血因子變性。\n❌ (D) 56℃ 高溫會使血漿蛋白變性。\n📚 出處：AABB Technical Manual 冷凍血漿解凍章節；37℃水浴解凍規定。"
+   "exp": "✅ (C) 冷凍血漿（FFP）使用前須在 37℃ 水浴中快速解凍，以維持凝血因子活性並避免低溫沉澱物破壞。\n❌ (A) 4℃ 解凍緩慢，且 fibrinogen、Factor VIII、vWF 等會析出形成冷沉澱，這是製備冷凍沉澱品的方法，不用於輸注前解凍。\n❌ (B) 20℃ 解凍過慢，易使凝血因子變性。\n❌ (D) 56℃ 高溫會使血漿蛋白變性。\n📚 出處：AABB Technical Manual 冷凍血漿解凍章節；37℃水浴解凍規定。"
   },
   {
    "n": 74,
@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "Fe²⁺"
    ],
    "a": 3,
-   "exp": "✅ (D) Lactoferrin（乳鐵蛋白）存在於乳汁、唾液及嗜中性白血球顆粒中，可高親和力結合游離二價鐵離子 Fe2+，使細菌因缺乏鐵而無法進行呼吸鏈與 DNA 合成，達到抑菌（bacteriostatic）效果，屬先天免疫之鐵剝奪機制。\n❌ (A) Mg2+ 並非 lactoferrin 的專一結合目標，結合鎂不會造成細菌缺鐵。\n❌ (B) Ca2+ 與 lactoferrin 結合能力遠低於 Fe2+，且細菌生長限制關鍵在鐵而非鈣。\n❌ (C) Mn2+ 雖為部分細菌所需微量元素，但 lactoferrin 的抑菌機轉主要針對鐵的螯合。\n📚 出處：免疫學教科書先天免疫章節；lactoferrin 之鐵螯合抑菌機轉（iron sequestration）。"
+   "exp": "✅ (D) Lactoferrin（乳鐵蛋白）存在於乳汁、唾液及嗜中性白血球顆粒中，可高親和力結合鐵離子，使細菌因缺乏鐵而無法進行呼吸鏈與 DNA 合成，達到抑菌（bacteriostatic）效果，屬先天免疫之鐵剝奪機制。選項中只有 (D) 是鐵離子；嚴格來說，lactoferrin 高親和力結合的是三價鐵 Fe3+。\n❌ (A) Mg2+ 並非 lactoferrin 的專一結合目標，結合鎂不會造成細菌缺鐵。\n❌ (B) Ca2+ 與 lactoferrin 結合能力遠低於鐵離子，且細菌生長限制關鍵在鐵而非鈣。\n❌ (C) Mn2+ 雖為部分細菌所需微量元素，但 lactoferrin 的抑菌機轉主要針對鐵的螯合。\n📚 出處：免疫學教科書先天免疫章節；lactoferrin 之鐵螯合抑菌機轉（iron sequestration）。"
   },
   {
    "n": 80,

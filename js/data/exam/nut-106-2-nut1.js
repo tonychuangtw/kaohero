@@ -99,7 +99,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
     "鈉離子"
    ],
    "a": 1,
-   "exp": "✅ (B) 腎臟調節酸鹼平衡的核心是碳酸氫根（HCO3-）的再吸收與新生。近曲小管以碳酸酐酶及 Na+-H+ 交換子將濾液中約 85% 的 HCO3- 回收，遠曲小管與集尿管亦分泌 H+ 並再生 HCO3- 回血，故 H+ 的處理主要透過調節 HCO3- 的重吸收來完成。\n❌ (A) 磷酸氫根屬可滴定酸，僅為 H+ 排出的一種緩衝形式，非主要調節對象。\n❌ (C) 銨離子（NH4+）為 H+ 排出的重要形式，由麩醯胺酸代謝產生，但題意所指之主要機制為 HCO3- 回收。\n❌ (D) 鈉離子的重吸收與酸鹼調節無直接關係。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》腎臟酸鹼調節章節。"
+   "exp": "✅ (B) 腎臟調節酸鹼平衡的核心是碳酸氫根（HCO3-）的再吸收與新生。近曲小管以碳酸酐酶及 Na+-H+ 交換子將濾液中約 85% 的 HCO3- 回收，遠曲小管與集尿管亦分泌 H+ 並再生 HCO3- 回血，故 H+ 的處理主要透過調節 HCO3- 的重吸收來完成。\n❌ (A) 磷酸氫根屬可滴定酸，僅為 H+ 排出的一種緩衝形式，非主要調節對象。\n❌ (C) 銨離子（NH4+）為 H+ 排出的重要形式，由麩醯胺酸代謝產生，但題意所指之主要機制為 HCO3- 回收。\n❌ (D) 鈉離子的重吸收雖經 Na+-H+ 交換子與 H+ 分泌耦合，但其主要調節目的在維持細胞外液量，並非腎臟處理 H+ 的主要調節對象。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》腎臟酸鹼調節章節。"
   },
   {
    "n": 7,
@@ -113,7 +113,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
     "RBF 及 GFR 皆維持相當穩定"
    ],
    "a": 3,
-   "exp": "✅ (D) 腎臟具自動調節（autoregulation）能力：當平均動脈壓在約 80～180 mmHg 範圍內變動時，入球小動脈平滑肌的肌性反應及腎小管－腎絲球回饋會調整血管阻力，使腎血流（RBF）與腎絲球濾過率（GFR）維持相對穩定，故由 95 升至 160 mmHg 時兩者變化不大。\n❌ (A) 若無自動調節，RBF 及 GFR 才會隨壓力明顯上升，但正常腎臟具有此保護機制。\n❌ (B) RBF 與 GFR 不會呈相反方向變化。\n❌ (C) 同上，並非 RBF 下降而 GFR 上升。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》腎臟血流與自動調節章節。"
+   "exp": "✅ (D) 腎臟具自動調節（autoregulation）能力：當平均動脈壓在約 80～180 mmHg 範圍內變動時，入球小動脈平滑肌的肌性反應及腎小管－腎絲球回饋會調整血管阻力，使腎血流（RBF）與腎絲球濾過率（GFR）維持相對穩定，故由 95 升至 160 mmHg 時兩者變化不大。\n❌ (A) 若無自動調節，RBF 及 GFR 才會隨壓力明顯上升，但正常腎臟具有此保護機制。\n❌ (B) RBF 上升而 GFR 下降見於出球小動脈舒張，並非血壓在自動調節範圍內升高時的反應。\n❌ (C) RBF 下降而 GFR 上升見於出球小動脈輕中度收縮，亦非此情況下的反應。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》腎臟血流與自動調節章節。"
   },
   {
    "n": 8,
@@ -409,7 +409,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
     "乙醯乙酸（acetoacetate）"
    ],
    "a": 1,
-   "exp": "✅ (B) 肝臟製造的酮體中，β-羥基丁酸含量最多，且為送至肝外組織（腦、心、肌肉）氧化利用的主要形式；肝臟本身缺乏 thiophorase 無法利用酮體。\n❌ (A) acetyl-CoA 為酮體合成原料，不能自由跨越細胞膜運送。\n❌ (C) β-hydroxybutyryl-CoA 為合成中間產物，不是運送形式。\n❌ (D) acetoacetate 亦為酮體之一，但血中濃度與利用率不及 β-羥基丁酸。\n📚 出處：Lehninger《Principles of Biochemistry》酮體代謝章節；Guyton & Hall 脂質代謝單元。"
+   "exp": "✅ (B) 肝臟製造的酮體中，β-羥基丁酸含量最多，且為送至肝外組織（腦、心、肌肉）氧化利用的主要形式；肝臟本身缺乏 thiophorase 無法利用酮體。\n❌ (A) acetyl-CoA 為酮體合成原料，不能自由跨越細胞膜運送。\n❌ (C) β-hydroxybutyryl-CoA 為脂肪酸 β-氧化的中間產物，不屬於酮體，也不是運送形式。\n❌ (D) acetoacetate 亦為酮體之一，但血中濃度與利用率不及 β-羥基丁酸。\n📚 出處：Lehninger《Principles of Biochemistry》酮體代謝章節；Guyton & Hall 脂質代謝單元。"
   },
   {
    "n": 29,
@@ -451,7 +451,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
     "Ser、Thr"
    ],
    "a": 1,
-   "exp": "✅ (B) Lys、Arg 側鏈帶正電荷，可與 DNA 骨架上帶負電的磷酸基進行靜電性（非專一性）結合，是組蛋白等 DNA 結合蛋白富含的胺基酸。\n❌ (A) Cys、Met 為含硫胺基酸，側鏈無電荷，不利與帶負電 DNA 進行非專一性靜電結合。\n❌ (C) Glu、Asp 側鏈帶負電，會與 DNA 磷酸基互斥。\n❌ (D) Ser、Thr 為極性不帶電胺基酸，非專一性 DNA 結合的主要貢獻者。\n📚 出處：Lehninger《Principles of Biochemistry》核酸與蛋白質交互作用章節；分子生物學 DNA 結合蛋白單元。"
+   "exp": "✅ (B) Lys、Arg 側鏈帶正電荷，可與 DNA 骨架上帶負電的磷酸基進行靜電性（非專一性）結合，是組蛋白等 DNA 結合蛋白富含的胺基酸。\n❌ (A) Cys、Met 為含硫胺基酸，側鏈無電荷，不利與帶負電 DNA 進行非專一性靜電結合。\n❌ (C) Glu、Asp 側鏈帶負電，會與 DNA 磷酸基互斥。\n❌ (D) Ser、Thr 為極性不帶電胺基酸，無法與磷酸骨架形成正負電荷吸引，不是非專一性 DNA 結合的主要貢獻者。\n📚 出處：Lehninger《Principles of Biochemistry》核酸與蛋白質交互作用章節；分子生物學 DNA 結合蛋白單元。"
   },
   {
    "n": 32,
@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
     "fumarate→malate"
    ],
    "a": 3,
-   "exp": "✅ (D) fumarate→malate 由 fumarase 催化加水反應，僅水解雙鍵，不產生 NADH 或 FADH2。\n❌ (A) isocitrate→α-ketoglutarate 由 isocitrate dehydrogenase 催化，產生 NADH。\n❌ (B) succinate→fumarate 由 succinate dehydrogenase 催化，產生 FADH2。\n❌ (C) malate→oxaloacetate 由 malate dehydrogenase 催化，產生 NADH。\n📚 出處：Lehninger《Principles of Biochemistry》檸檬酸循環章節。"
+   "exp": "✅ (D) fumarate→malate 由 fumarase 催化加水反應，僅將水分子加到雙鍵上（水合），不涉及氧化還原，不產生 NADH 或 FADH2。\n❌ (A) isocitrate→α-ketoglutarate 由 isocitrate dehydrogenase 催化，產生 NADH。\n❌ (B) succinate→fumarate 由 succinate dehydrogenase 催化，產生 FADH2。\n❌ (C) malate→oxaloacetate 由 malate dehydrogenase 催化，產生 NADH。\n📚 出處：Lehninger《Principles of Biochemistry》檸檬酸循環章節。"
   }
  ]
 };

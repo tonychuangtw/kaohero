@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent2'] = {
     "Nicotinic acid"
    ],
    "a": 1,
-   "exp": "✅ (B) Cholestyramine 是膽酸結合樹脂，不經肝臟代謝也不影響 statin 的血中濃度，與 lovastatin 併用不會增加橫紋肌溶解的風險。\n❌ (A) 紅黴素抑制 CYP3A4，使 lovastatin 血中濃度大幅升高。\n❌ (C) Gemfibrozil 與 statin 併用是橫紋肌溶解最典型的危險組合。\n❌ (D) 高劑量菸鹼酸與 statin 併用同樣會增加肌病變風險。\n📚 出處：Katzung, Basic and Clinical Pharmacology，降血脂藥章節"
+   "exp": "✅ (B) Cholestyramine 是膽酸結合樹脂，不被腸道吸收，也不會升高 statin 的血中濃度（同時服用反而會在腸道吸附 statin 而減少其吸收，故應錯開服藥時間），與 lovastatin 併用不會增加橫紋肌溶解的風險。\n❌ (A) 紅黴素抑制 CYP3A4，使 lovastatin 血中濃度大幅升高。\n❌ (C) Gemfibrozil 與 statin 併用是橫紋肌溶解最典型的危險組合。\n❌ (D) 高劑量菸鹼酸與 statin 併用同樣會增加肌病變風險。\n📚 出處：Katzung, Basic and Clinical Pharmacology，降血脂藥章節"
   },
   {
    "n": 75,

@@ -210,7 +210,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "僅④"
    ],
    "a": 2,
-   "exp": "✅ (C) ②④ 正確：70 歲以上病人選生物瓣，因其結構退化速度慢、可免除終生抗凝；長期血液透析病人出血風險高（且鈣化風險的考量在現行指引已放寬），同樣傾向選擇組織瓣。\n❌ (A) 第 ① 項錯誤：計畫懷孕的年輕女性使用機械瓣需終生服用 warfarin，而 warfarin 具致畸胎性，反而傾向選生物瓣（雖然要面對再次手術）。\n❌ (B) 同樣含有錯誤的 ① 與 ③。\n❌ (D) 第 ③ 項錯誤：血友病病人本身就有出血傾向，絕不適合需終生抗凝的機械瓣。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Acquired Heart Disease（Prosthetic valve selection）；ACC/AHA Valvular Guideline。"
+   "exp": "✅ (C) ②④ 正確：70 歲以上病人選生物瓣，因其結構退化速度慢、可免除終生抗凝；長期血液透析病人出血風險高（且鈣化風險的考量在現行指引已放寬），同樣傾向選擇組織瓣。\n❌ (A) 第 ① 項錯誤：計畫懷孕的年輕女性使用機械瓣需終生服用 warfarin，而 warfarin 具致畸胎性，反而傾向選生物瓣（雖然要面對再次手術）。\n❌ (B) 同樣含有錯誤的 ① 與 ③；第 ③ 項錯在血友病病人本身就有出血傾向，絕不適合需終生抗凝的機械瓣。\n❌ (D) 第 ④ 項雖然正確，但漏掉同樣正確的第 ② 項（70 歲以上病人可選生物瓣）。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Acquired Heart Disease（Prosthetic valve selection）；ACC/AHA Valvular Guideline。"
   },
   {
    "n": 15,
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "直腸閉鎖症（rectal atresia）"
    ],
    "a": 2,
-   "exp": "✅ (C) 新生兒胎便排出延遲加上腹脹，鋇劑攝影顯示遠端狹窄段與其近端明顯擴張、形成「移行區」——這是先天性巨結腸症（腸神經節細胞缺乏），確診靠直腸切片看不到神經節細胞。\n❌ (A) 胎便栓塞症候群的鋇劑檢查會看到結腸內的栓塞物，且灌腸後多能解決。\n❌ (B) 細小左結腸症好發於糖尿病母親的嬰兒，是左結腸整段細小而無明顯移行區。\n❌ (D) 直腸閉鎖在身體檢查時肛門即異常，鋇劑根本灌不進去。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Pediatric Surgery（Hirschsprung disease）。",
+   "exp": "✅ (C) 新生兒胎便排出延遲加上腹脹，鋇劑攝影顯示遠端狹窄段與其近端明顯擴張、形成「移行區」——這是先天性巨結腸症（腸神經節細胞缺乏），確診靠直腸切片看不到神經節細胞。\n❌ (A) 胎便栓塞症候群的鋇劑檢查會看到結腸內的栓塞物，且灌腸後多能解決。\n❌ (B) 細小左結腸症好發於糖尿病母親的嬰兒，是左結腸整段細小而無明顯移行區。\n❌ (D) 直腸閉鎖的肛門外觀通常正常，但肛溫計或肛管插入不遠即受阻，顯影劑會在閉鎖處呈盲端，無法像本圖一樣通到近端擴張的結腸。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Pediatric Surgery（Hirschsprung disease）。",
    "fig": "img/q/106080_302_33_54.webp"
   },
   {

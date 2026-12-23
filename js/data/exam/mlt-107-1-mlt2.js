@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
     "normocytic，hypochromic"
    ],
    "a": 2,
-   "exp": "✅ (C) MCV 88 fL（正常80～100）、MCH 30 pg（正常27～34）、MCHC 34 g/dL（正常32～36），三項皆在正常範圍，故血片呈正球性正色素性（normocytic, normochromic）。\n❌ (A) microcytic, hypochromic需MCV與MCHC下降，本例皆正常，不符。\n❌ (B) MCV正常但MCHC下降才是microcytic, normochromic的描述，本例MCHC正常。\n❌ (D) normocytic正確，但MCHC正常，非hypochromic。\n📚 出處：Hoffman Hematology，RBC Indices 章節；MCV、MCH、MCHC 正常參考值。"
+   "exp": "✅ (C) MCV 88 fL（正常80～100）、MCH 30 pg（正常27～34）、MCHC 34 g/dL（正常32～36），三項皆在正常範圍，故血片呈正球性正色素性（normocytic, normochromic）。\n❌ (A) microcytic, hypochromic需MCV與MCHC下降，本例皆正常，不符。\n❌ (B) MCV下降但MCHC正常才是microcytic, normochromic的描述，本例MCV正常，不符。\n❌ (D) normocytic正確，但MCHC正常，非hypochromic。\n📚 出處：Hoffman Hematology，RBC Indices 章節；MCV、MCH、MCHC 正常參考值。"
   },
   {
    "n": 13,
@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
     "AML M6"
    ],
    "a": 1,
-   "exp": "✅ (B) 周邊血液芽細胞 40%（20～89%）、骨髓單核球與更成熟球占 40%，MPO 陽性、CAE 陽性、ANBE 陰性，符合 AML 伴 maturation（FAB M2）之特徵：myeloperoxidase 與 chloroacetate esterase 為顆粒性球系列標記。\n❌ (A) AML M0 為 minimally differentiated，MPO 常陰性或極少陽性，且無明顯成熟現象。\n❌ (C) AML M3（APL）以異常 promyelocytes 為主，常伴 DIC 與 t(15;17)，型態為多顆 Auer rods 之 faggot cell。\n❌ (D) AML M6 為 erythroleukemia，以紅血球系列異常增生為主，MPO 表現不符。\n📚 出處：FAB/WHO 急性骨髓性白血病分類；MPO、CAE、ANBE 之細胞化學染色特性。",
+   "exp": "✅ (B) 骨髓芽細胞占 40%（≥20%，且未達 M1 的 90%）、promyelocytes 與更成熟的血球共占 40%（≥10%，表示有成熟現象），MPO 陽性、CAE 陽性、ANBE 陰性，符合 AML 伴 maturation（FAB M2）之特徵：myeloperoxidase 與 chloroacetate esterase 為顆粒性球系列標記。\n❌ (A) AML M0 為 minimally differentiated，MPO 常陰性或極少陽性，且無明顯成熟現象。\n❌ (C) AML M3（APL）以異常 promyelocytes 為主，常伴 DIC 與 t(15;17)，型態為多顆 Auer rods 之 faggot cell。\n❌ (D) AML M6 為 erythroleukemia，以紅血球系列異常增生為主，MPO 表現不符。\n📚 出處：FAB/WHO 急性骨髓性白血病分類；MPO、CAE、ANBE 之細胞化學染色特性。",
    "fig": "img/q/107020_308_22_22.webp"
   },
   {
@@ -449,7 +449,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
     "單核球（monocytes）"
    ],
    "a": 1,
-   "exp": "✅ (B) 健康成人骨髓有核細胞中，以骨髓性（myeloid）系列最多，約占 50～60%，包含顆粒性球、單核球、紅血球與巨核細胞前驅物。\n❌ (A) 紅血球系列約占 20～30%，次於骨髓性系列。\n❌ (C) 淋巴性系列約占 10～20%，數量較少。\n❌ (D) 單核球僅占少數，遠低於骨髓性系列總和。\n📚 出處：骨髓細胞計數正常比例；Rodak's Hematology 骨髓檢查章節。"
+   "exp": "✅ (B) 健康成人骨髓有核細胞中，以骨髓性（myeloid）系列最多，約占 50～60%，主要為顆粒性球及其各階段前驅細胞，不包含另外計算的紅血球系列。\n❌ (A) 紅血球系列約占 20～30%，次於骨髓性系列。\n❌ (C) 淋巴性系列約占 10～20%，數量較少。\n❌ (D) 單核球僅占少數，遠低於骨髓性系列總和。\n📚 出處：骨髓細胞計數正常比例；Rodak's Hematology 骨髓檢查章節。"
   },
   {
    "n": 32,
@@ -773,7 +773,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
     "病人缺乏第二凝血因子"
    ],
    "a": 0,
-   "exp": "✅ (A) PT正常、PTT與thrombin time明顯延長、fibrinogen偏低，且為術前檢查，最可能是檢體受肝素污染（heparin會抑制thrombin，使thrombin time顯著延長並延長PTT）。\n❌ (B) vWD通常APTT正常或輕度延長，thrombin time不會延長至>150秒，fibrinogen也正常。\n❌ (C) Hemophilia A（factor VIII缺乏）APTT延長但PT與thrombin time正常，fibrinogen正常。\n❌ (D) Factor II缺乏會使PT與APTT均延長，且thrombin time不一定如此顯著延長。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 凝血檢驗章節；heparin污染造成thrombin time延長。"
+   "exp": "✅ (A) PT正常、PTT與thrombin time明顯延長，而fibrinogen 145 mg/dL仍在參考值內（可排除纖維蛋白原過低造成thrombin time延長），且為術前檢查，最可能是檢體受肝素污染（heparin會抑制thrombin，使thrombin time顯著延長並延長PTT）。\n❌ (B) vWD通常APTT正常或輕度延長，thrombin time不會延長至>150秒，fibrinogen也正常。\n❌ (C) Hemophilia A（factor VIII缺乏）APTT延長但PT與thrombin time正常，fibrinogen正常。\n❌ (D) Factor II缺乏會使PT與APTT均延長，且thrombin time不一定如此顯著延長。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 凝血檢驗章節；heparin污染造成thrombin time延長。"
   },
   {
    "n": 55,
@@ -872,7 +872,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    ],
    "a": 0,
    "fig": "img/q/107020_308_22_61.webp",
-   "exp": "✅ (A) 圖中箭頭所指為散布於紅血球之間、體積遠小於紅血球（約 2～4 μm）、無細胞核、呈淡紫至藍紫色且帶細小嗜天青顆粒的小體，並可見數顆聚集成小堆（右下角即為一處血小板聚集），這是 Wright-Giemsa 染色血液抹片上血小板的典型形態。\n❌ (B) 未成熟紅血球（有核紅血球或網狀紅血球）體積與紅血球相當或更大，有核者可見深染的圓形細胞核並帶一圈細胞質；箭頭所指之小體無核且遠小於紅血球，不符合。\n❌ (C) 細菌在抹片上多呈桿狀或成串球狀、大小更為一致且常見於嗜中性球胞質內（吞噬後）；圖中小體大小不一、帶嗜天青顆粒並散布於紅血球間，且不在白血球內，不支持細菌。\n❌ (D) 紅血球碎片（schistocyte）為紅血球被切斷後的殘塊，染色與紅血球同為粉紅色、無顆粒，常呈盔形或角形且邊緣尖銳；箭頭所指為紫染帶顆粒之小體，非紅色碎片。\n📚 出處：Rodak's Hematology: Clinical Principles and Applications，Peripheral Blood Smear Examination（血小板形態評估）章節；血小板於 Wright-Giemsa 染色之大小、無核與嗜天青顆粒特徵。"
+   "exp": "✅ (A) 圖中箭頭所指為散布於紅血球之間、體積遠小於紅血球（約 2～4 μm）、無細胞核、呈淡紫至藍紫色且帶細小嗜天青顆粒的小體，並可見數顆相鄰成小堆（圖下方偏左的箭頭處；右下角深紫色的大型結構則是白血球的細胞核，不是血小板），這是 Wright-Giemsa 染色血液抹片上血小板的典型形態。\n❌ (B) 未成熟紅血球（有核紅血球或網狀紅血球）體積與紅血球相當或更大，有核者可見深染的圓形細胞核並帶一圈細胞質；箭頭所指之小體無核且遠小於紅血球，不符合。\n❌ (C) 細菌在抹片上多呈桿狀或成串球狀、大小更為一致且常見於嗜中性球胞質內（吞噬後）；圖中小體大小不一、帶嗜天青顆粒並散布於紅血球間，且不在白血球內，不支持細菌。\n❌ (D) 紅血球碎片（schistocyte）為紅血球被切斷後的殘塊，染色與紅血球同為粉紅色、無顆粒，常呈盔形或角形且邊緣尖銳；箭頭所指為紫染帶顆粒之小體，非紅色碎片。\n📚 出處：Rodak's Hematology: Clinical Principles and Applications，Peripheral Blood Smear Examination（血小板形態評估）章節；血小板於 Wright-Giemsa 染色之大小、無核與嗜天青顆粒特徵。"
   },
   {
    "n": 62,
@@ -984,7 +984,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
     "細胞定型anti-A（0）、anti-B（3＋mf）；血清定型A₁ cell（4＋）、B cell（0）"
    ],
    "a": 3,
-   "exp": "✅ (D) 國人最常見的 ABO 亞型為 B 亞型（如 B3），特徵為 anti-B 呈混合視野（mf）弱凝集，且血清中含有 anti-B 抗體，故血清定型 A1 cell 強陽性（4＋）、B cell 陰性。\n❌ (A) anti-A 呈 mf、anti-B 陰性、血清 B cell 陽性，描述的是 A 亞型（如 A3），國人不如 B 亞型常見。\n❌ (B) anti-A 與 anti-B 皆弱凝集且血清無抗體，不是典型亞型表現。\n❌ (C) 血球定型兩者皆陰性為 O 型，並非亞型。\n📚 出處：AABB Technical Manual，ABO 亞型；台灣地區 B 亞型盛行率較高之敘述。"
+   "exp": "✅ (D) 國人最常見的 ABO 亞型為 B 亞型（如 B3），特徵為 anti-B 呈混合視野（mf）弱凝集，且血清中含有 anti-A 抗體，故血清定型 A1 cell 強陽性（4＋）、B cell 陰性。\n❌ (A) anti-A 呈 mf、anti-B 陰性、血清 B cell 陽性，描述的是 A 亞型（如 A3），國人不如 B 亞型常見。\n❌ (B) anti-A 與 anti-B 皆弱凝集且血清無抗體，不是典型亞型表現。\n❌ (C) 血球定型兩者皆陰性為 O 型，並非亞型。\n📚 出處：AABB Technical Manual，ABO 亞型；台灣地區 B 亞型盛行率較高之敘述。"
   },
   {
    "n": 70,
@@ -1026,7 +1026,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
     "anti-IH"
    ],
    "a": 0,
-   "exp": "✅ (A) Anti-Lea 多為 IgM、常為室溫反應性抗體，在活體外可活化補體；Lewis 抗原為醣類抗原，紅血球經酵素（ficin/papain）處理後抗原表現增強，反應變強，符合三項條件。\n❌ (B) Anti-M 雖可為 IgM，但屬 MNS 蛋白抗原，酵素處理後通常會被破壞，反應變弱而非變強。\n❌ (C) Anti-P1 為 IgM 但多為冷凝集素型且酵素處理效果不若 Lewis 明顯。\n❌ (D) Anti-IH 屬冷凝集素、常為 IgG/IgM 混合，且酵素處理會破壞 I 抗原。\n📚 出處：AABB Technical Manual，Lewis 血型系統；anti-Lea 特性與酵素強化試驗。"
+   "exp": "✅ (A) Anti-Lea 多為 IgM、常為室溫反應性抗體，在活體外可活化補體；Lewis 抗原為醣類抗原，紅血球經酵素（ficin/papain）處理後抗原表現增強，反應變強，符合三項條件。\n❌ (B) Anti-M 雖可為 IgM，但屬 MNS 蛋白抗原，酵素處理後通常會被破壞，反應變弱而非變強。\n❌ (C) Anti-P1 為 IgM 但多為冷凝集素型且酵素處理效果不若 Lewis 明顯。\n❌ (D) Anti-IH 為 IgM 冷凝集素，I、H 為醣類抗原，酵素處理後反應也會增強；但它多為低溫下反應的良性自體抗體，活化補體並非其典型特性，不如 anti-Lea 符合全部條件。\n📚 出處：AABB Technical Manual，Lewis 血型系統；anti-Lea 特性與酵素強化試驗。"
   },
   {
    "n": 73,
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
     "pH值下降"
    ],
    "a": 1,
-   "exp": "✅ (B) 全血於 CPD 保存期間，因紅血球鉀離子外漏至血漿，K+ 會上升而非下降，故「K+ 下降」是錯的敘述。\n❌ (A) 保存期間鈉鉀幫浦失效，Na+ 由血漿進入紅血球減少、血漿 Na+ 可能略升，敘述可成立。\n❌ (C) 紅血球 2,3-DPG 在保存初期明顯下降，是必然變化。\n❌ (D) 紅血球代謝產生乳酸，pH 值隨保存時間下降。\n📚 出處：AABB Technical Manual，血液保存之生化變化（K+、2,3-DPG、pH）。"
+   "exp": "✅ (B) 全血於 CPD 保存期間，因紅血球鉀離子外漏至血漿，K+ 會上升而非下降，故「K+ 下降」是錯的敘述。\n❌ (A) 低溫保存使鈉鉀幫浦停擺，Na+ 順濃度梯度由血漿進入紅血球，紅血球內 Na+ 上升（血漿 Na+ 則略降），就紅血球內而言敘述可成立。\n❌ (C) 紅血球 2,3-DPG 在保存初期明顯下降，是必然變化。\n❌ (D) 紅血球代謝產生乳酸，pH 值隨保存時間下降。\n📚 出處：AABB Technical Manual，血液保存之生化變化（K+、2,3-DPG、pH）。"
   },
   {
    "n": 77,

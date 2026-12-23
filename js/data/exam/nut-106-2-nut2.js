@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut2'] = {
     "避免小球性貧血之惡化"
    ],
    "a": 2,
-   "exp": "✅ (C) 葉酸UL的制定主要考量高劑量葉酸會掩蔽維生素B12缺乏所致惡性貧血的神經症狀診斷，延誤治療。\n❌ (A) 降低神經管缺陷是葉酸攝取不足時的公共衛生考量，屬建議攝取目的，非UL安全性考量。\n❌ (B) 葉酸與冠狀動脈硬化風險的關聯（降同半胱胺酸）非UL制定依據。\n❌ (D) 小球性貧血與鐵或其他營養素相關，不是葉酸UL的主要考量。\n📚 出處：國人膳食營養素參考攝取量，葉酸UL（成人1000微克）以避免掩蔽B12缺乏"
+   "exp": "✅ (C) 葉酸UL的制定主要考量高劑量葉酸會改善維生素B12缺乏所致的巨球性貧血，因而掩蔽惡性貧血的診斷、延誤治療，使神經病變持續惡化。\n❌ (A) 降低神經管缺陷是葉酸攝取不足時的公共衛生考量，屬建議攝取目的，非UL安全性考量。\n❌ (B) 葉酸與冠狀動脈硬化風險的關聯（降同半胱胺酸）非UL制定依據。\n❌ (D) 小球性貧血與鐵或其他營養素相關，不是葉酸UL的主要考量。\n📚 出處：國人膳食營養素參考攝取量，葉酸UL（成人1000微克）以避免掩蔽B12缺乏"
   },
   {
    "n": 19,
@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut2'] = {
     "24 μg β-cryptoxanthin"
    ],
    "a": 3,
-   "exp": "✅ (D) 1 RAE 定義為 1 μg 視黃醇，或 12 μg β-carotene、24 μg α-carotene、24 μg β-cryptoxanthin，故 24 μg β-cryptoxanthin 等於 1 RAE。\n❌ (A) 1 μg β-carotene 遠高於 1 RAE，β-carotene 需 12 μg 才等於 1 RAE（舊版 RE 為 6 μg）。\n❌ (B) 6 μg β-carotene 為舊制視黃醇當量（RE）的換算值，非 RAE 標準。\n❌ (C) α-carotene 需 24 μg 才等於 1 RAE，12 μg 的說法錯誤。\n📚 出處：國人膳食營養素參考攝取量第八版，維生素 A 之 RAE 換算係數（Institute of Medicine, 2001）"
+   "exp": "✅ (D) 1 RAE 定義為 1 μg 視黃醇，或 12 μg β-carotene、24 μg α-carotene、24 μg β-cryptoxanthin，故 24 μg β-cryptoxanthin 等於 1 RAE。\n❌ (A) 1 μg β-carotene 只有 1/12 RAE，遠低於 1 RAE，β-carotene 需 12 μg 才等於 1 RAE（舊版 RE 為 6 μg）。\n❌ (B) 6 μg β-carotene 為舊制視黃醇當量（RE）的換算值，非 RAE 標準。\n❌ (C) α-carotene 需 24 μg 才等於 1 RAE，12 μg 的說法錯誤。\n📚 出處：國人膳食營養素參考攝取量第八版，維生素 A 之 RAE 換算係數（Institute of Medicine, 2001）"
   },
   {
    "n": 22,
