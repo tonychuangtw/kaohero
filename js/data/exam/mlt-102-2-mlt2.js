@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "[Hb(g/dL)／RBC(10⁶/μL)]× 100"
    ],
    "a": 1,
-   "exp": "✅ (B) MCV = Hct(%)／RBC(×10^6/μL) × 10，單位為 fL，是平均紅血球體積的標準公式。\n❌ (A) 此組合為 MCH 的錯誤計算型式，混用了 Hb 與 RBC 且係數錯誤。\n❌ (C) Hct／Hb × 100 並非 MCV 公式。\n❌ (D) Hb／RBC × 100 亦非任何標準血球指數公式。\n📚 出處：血液學血液指數計算；MCV＝Hct(%)／RBC(10^6/μL)×10 fL。"
+   "exp": "✅ (B) MCV = Hct(%)／RBC(×10^6/μL) × 10，單位為 fL，是平均紅血球體積的標準公式。\n❌ (A) Hb(g/dL)／RBC(10^6/μL) × 10 是 MCH（平均紅血球血紅素量，單位 pg）的公式，不是 MCV。\n❌ (C) Hct／Hb × 100 並非 MCV 公式。\n❌ (D) Hb／RBC × 100 亦非任何標準血球指數公式。\n📚 出處：血液學血液指數計算；MCV＝Hct(%)／RBC(10^6/μL)×10 fL。"
   },
   {
    "n": 13,
@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "②③"
    ],
    "a": 1,
-   "exp": "✅ (B) Prostaglandin I2（PGI2）由內皮細胞生成可活化血小板 cAMP，nitric oxide（NO）亦然，兩者均抑制血小板凝集，故 ③④ 正確。\n❌ (A) ② ATP 並非典型抑制物，後段代謝亦可協助活化，②④ 組合不成立。\n❌ (C) ① fibrinogen 是血小板凝集的必要配體（經 GPIIb/IIIa 橋接），反而促進凝集。\n❌ (D) ② ATP 非主要抑制因子，②③ 敘述不正確。\n📚 出處：血小板凝集抑制機轉；PGI2 與 NO 增加血小板 cAMP/cGMP 抑制凝集。"
+   "exp": "✅ (B) Prostaglandin I2（PGI2）由內皮細胞生成，可活化 adenylyl cyclase 使血小板 cAMP 上升；nitric oxide（NO）同樣由內皮細胞生成，但活化的是 guanylyl cyclase，使 cGMP 上升。兩者均抑制血小板凝集，故 ③④ 正確。\n❌ (A) ② ATP 並非典型抑制物，後段代謝亦可協助活化，②④ 組合不成立。\n❌ (C) ① fibrinogen 是血小板凝集的必要配體（經 GPIIb/IIIa 橋接），反而促進凝集。\n❌ (D) ② ATP 非主要抑制因子，②③ 敘述不正確。\n📚 出處：血小板凝集抑制機轉；PGI2 與 NO 增加血小板 cAMP/cGMP 抑制凝集。"
   },
   {
    "n": 47,
@@ -802,7 +802,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "Hermansky-Pudlak syndrome是指與白化症（oculocutaneous albinism）相關的storage pool disease"
    ],
    "a": 2,
-   "exp": "✅ (C) Storage pool deficiency 主要造成血小板致凝劑（如 epinephrine、collagen、ADP）誘導之凝集「第二波（secondary wave）」異常，初級波通常正常；epinephrine 誘導之反應本就常僅有初級波後不再上升，故此敘述錯誤，選 C。\n❌ (A) 與 dense granule 缺乏有關（如 δ-storage pool disease）。\n❌ (B) 亦與 alpha granule 缺乏有關（如 gray platelet syndrome）。\n❌ (D) Hermansky-Pudlak syndrome 為 dense granule 缺乏合併 oculocutaneous albinism。\n📚 出處：血小板 storage pool deficiency 之病理與凝集試驗特徵。"
+   "exp": "✅ (C) Storage pool deficiency 主要造成血小板致凝劑（如 epinephrine、ADP）誘導之凝集「第二波（secondary wave）」異常，初級波通常正常；正常血小板對 epinephrine 呈現初級波與次級波的雙相反應，本症因顆粒內 ADP 等釋放不足，僅見初級波而次級波減弱或消失，故此敘述錯誤，選 C。\n❌ (A) 與 dense granule 缺乏有關（如 δ-storage pool disease）。\n❌ (B) 亦與 alpha granule 缺乏有關（如 gray platelet syndrome）。\n❌ (D) Hermansky-Pudlak syndrome 為 dense granule 缺乏合併 oculocutaneous albinism。\n📚 出處：血小板 storage pool deficiency 之病理與凝集試驗特徵。"
   },
   {
    "n": 57,
@@ -886,7 +886,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "Factor X"
    ],
    "a": 2,
-   "exp": "✅ (C) Factor XI 為四聚體（dimer）之 serine protease zymogen，結構上不含 vitamin K 依賴凝血因子所共有的 Gla domain、EGF-like domain；FVII、FIX、FX 皆屬 vitamin K 依賴因子，具 Gla domain 且序列高度同源，故 FXI 與其最不相似。\n❌ (A) Factor VII 屬 vitamin K 依賴凝血因子，具 Gla domain 及 EGF-like domain。\n❌ (B) Factor IX 亦屬 vitamin K 依賴因子，與 FVII、FX 同源家族。\n❌ (D) Factor X 屬 vitamin K 依賴因子，具 Gla domain，與 FVII、FIX 結構相近。\n📚 出處：Williams Hematology，Coagulation Factors 之結構分類；vitamin K–dependent factors（II、VII、IX、X）。"
+   "exp": "✅ (C) Factor XI 為二聚體（homodimer）之 serine protease zymogen，結構上不含 vitamin K 依賴凝血因子所共有的 Gla domain、EGF-like domain；FVII、FIX、FX 皆屬 vitamin K 依賴因子，具 Gla domain 且序列高度同源，故 FXI 與其最不相似。\n❌ (A) Factor VII 屬 vitamin K 依賴凝血因子，具 Gla domain 及 EGF-like domain。\n❌ (B) Factor IX 亦屬 vitamin K 依賴因子，與 FVII、FX 同源家族。\n❌ (D) Factor X 屬 vitamin K 依賴因子，具 Gla domain，與 FVII、FIX 結構相近。\n📚 出處：Williams Hematology，Coagulation Factors 之結構分類；vitamin K–dependent factors（II、VII、IX、X）。"
   },
   {
    "n": 63,
@@ -956,7 +956,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "減少血清附著於紅血球之作用"
    ],
    "a": 2,
-   "exp": "✅ (C) 凝聚胺（polybrene）為帶正電的高分子聚合物，會中和紅血球表面負電荷，使紅血球互相靠近而產生非特異性凝集；隨後加入檸檬酸鈉溶解凝聚胺、再回加血清使專一性抗體呈現凝集，故其作用是促進非特異凝集。\n❌ (A) 縮短反應時間主要是離心步驟與低離子強度溶液（LISS）之效果，非 polybrene 的主要作用。\n❌ (B) 使非特異凝集塊散開是靠檸檬酸鈉（sodium citrate）重懸液，而非 polybrene。\n❌ (D) 凝聚胺不會減少血清附著於紅血球；相反地，其後步驟是加入血清使抗體附著。\n📚 出處：AABB Technical Manual，Manual Polybrene Test 原理；polybrene 中和紅血球表面電荷產生非特異凝集。"
+   "exp": "✅ (C) 凝聚胺（polybrene）為帶正電的高分子聚合物，會中和紅血球表面負電荷，使紅血球互相靠近而產生非特異性凝集；隨後加入檸檬酸鈉中和凝聚胺，非特異性凝集會散開，而先前已附著專一性抗體的紅血球仍維持凝集，故其作用是促進非特異凝集。\n❌ (A) 縮短反應時間主要是離心步驟與低離子強度溶液（LISS）之效果，非 polybrene 的主要作用。\n❌ (B) 使非特異凝集塊散開是靠檸檬酸鈉（sodium citrate）重懸液，而非 polybrene。\n❌ (D) 凝聚胺的作用不是減少血清附著於紅血球；血清與紅血球在加入凝聚胺之前，已先於低離子強度環境中作用使抗體附著。\n📚 出處：AABB Technical Manual，Manual Polybrene Test 原理；polybrene 中和紅血球表面電荷產生非特異凝集。"
   },
   {
    "n": 68,
@@ -970,7 +970,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "甲血袋不合，乙血袋不合"
    ],
    "a": 2,
-   "exp": "✅ (C) 病人血球定型 anti-A（4+）、anti-B（0），血清定型 Acells（0）、Bcells（3+），符合 A 型。大交叉試驗主側（病人血清＋捐者紅血球）：甲袋 A 型紅血球與病人 anti-B 不反應，乙袋 O 型紅血球亦不反應；抗體篩檢陰性，故兩袋皆相合。\n❌ (A) 甲袋為 A 型，與 A 型病人血清應相合，非不合。\n❌ (B) 甲、乙兩袋皆相合，此選項稱甲不合乙合，錯誤。\n❌ (D) 乙袋為 O 型，主側不會有 anti-A/anti-B 反應，應相合而非不合。\n📚 出處：AABB Technical Manual，ABO Typing 及 Crossmatch 章節；A 型病人與 A 型、O 型紅血球相容。"
+   "exp": "✅ (C) 病人血球定型 anti-A（4+）、anti-B（0），血清定型 Acells（0）、Bcells（3+），符合 A 型。大交叉試驗主側（病人血清＋捐者紅血球）：甲袋 A 型紅血球與病人 anti-B 不反應，乙袋 O 型紅血球亦不反應；抗體篩檢陰性，故兩袋皆相合。\n❌ (A) 甲袋相合正確，但乙袋為 O 型，紅血球不帶 A、B 抗原，與病人血清也應相合，非不合。\n❌ (B) 甲、乙兩袋皆相合，此選項稱甲不合乙合，錯誤。\n❌ (D) 乙袋為 O 型，主側不會有 anti-A/anti-B 反應，應相合而非不合。\n📚 出處：AABB Technical Manual，ABO Typing 及 Crossmatch 章節；A 型病人與 A 型、O 型紅血球相容。"
   },
   {
    "n": 69,
@@ -998,7 +998,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "anti-d"
    ],
    "a": 2,
-   "exp": "✅ (C) Rh 系統抗體多由輸血或懷孕異體免疫產生，R1R1（DCE/ DCE）基因型者缺乏 E 抗原，若輸入 E 陽性血品，最易產生 anti-E，為 R1R1 病人最常見的 Rh 異體抗體。\n❌ (A) R1R1 病人具 D 抗原，不會產生 anti-D。\n❌ (B) R1R1 具 e 抗原，不會產生 anti-e。\n❌ (D) 無 anti-d，D 抗原不存在「d」對偶基因，此為血庫學常見錯誤選項。\n📚 出處：AABB Technical Manual，Rh Blood Group System 章節；R1R1 與 anti-E 之關聯。"
+   "exp": "✅ (C) Rh 系統抗體多由輸血或懷孕異體免疫產生，R1R1（DCe/DCe）基因型者缺乏 E 抗原，若輸入 E 陽性血品，最易產生 anti-E，為 R1R1 病人最常見的 Rh 異體抗體。\n❌ (A) R1R1 病人具 D 抗原，不會產生 anti-D。\n❌ (B) R1R1 具 e 抗原，不會產生 anti-e。\n❌ (D) 無 anti-d，D 抗原不存在「d」對偶基因，此為血庫學常見錯誤選項。\n📚 出處：AABB Technical Manual，Rh Blood Group System 章節；R1R1 與 anti-E 之關聯。"
   },
   {
    "n": 71,
@@ -1012,7 +1012,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "A23A32 B7B27 DR1DR4"
    ],
    "a": 0,
-   "exp": "✅ (A) TA-GVHD 發生於捐者淋巴球未被受者免疫系統清除、且攻擊受者組織時。若捐者與受者 HLA 完全相同（A1A1 B8B8 DR3DR3），受者免疫系統無法辨識捐者淋巴球為外來，捐者淋巴球得以存活並攻擊受者，故最可能引起 TA-GVHD。\n❌ (B) 與病人部分 HLA 相同但有差異，受者較能排斥捐者淋巴球，風險較 A 低。\n❌ (C) HLA 差異大，受者免疫反應會清除捐者淋巴球，不易發生 TA-GVHD。\n❌ (D) HLA 完全不合，捐者淋巴球易被排斥，風險最低。\n📚 出處：AABB Technical Manual，Transfusion-Associated Graft-versus-Host Disease 章節；HLA 相同為主要危險因子。"
+   "exp": "✅ (A) TA-GVHD 發生於捐者淋巴球未被受者免疫系統清除、且攻擊受者組織時。此捐者為 HLA 同型合子（A1A1 B8B8 DR3DR3），其抗原病人（A1A1 B8B8 DR3DR15）全都具有，受者免疫系統無法辨識捐者淋巴球為外來；但捐者淋巴球可將病人的 DR15 視為外來抗原，因而得以存活並攻擊受者，故最可能引起 TA-GVHD。\n❌ (B) 與病人部分 HLA 相同但有差異，受者較能排斥捐者淋巴球，風險較 A 低。\n❌ (C) HLA 差異大，受者免疫反應會清除捐者淋巴球，不易發生 TA-GVHD。\n❌ (D) HLA 完全不合，捐者淋巴球易被排斥，風險最低。\n📚 出處：AABB Technical Manual，Transfusion-Associated Graft-versus-Host Disease 章節；捐者為 HLA 同型合子且與受者共享單倍型為主要危險因子。"
   },
   {
    "n": 72,

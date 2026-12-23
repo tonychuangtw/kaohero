@@ -83,7 +83,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
     "外尿道括約肌（external urethral sphincter）"
    ],
    "a": 3,
-   "exp": "✅ (D) 外尿道括約肌為骨骼肌，受體運動神經支配，可依意志收縮以忍住排尿，是排尿過程中唯一可隨意控制的肌肉。\n❌ (A) 逼尿肌為膀胱壁的平滑肌，受副交感神經支配，排尿時不自主收縮。\n❌ (B) 會陰肌主要支撐骨盆底，非排尿控制的主要括約肌。\n❌ (C) 內尿道括約肌為平滑肌，受交感神經（下腹神經）支配，屬不隨意控制。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》排尿（micturition）章節。"
+   "exp": "✅ (D) 外尿道括約肌為骨骼肌，受體運動神經支配，可依意志收縮以忍住排尿，是排尿過程中主要的隨意控制括約肌。\n❌ (A) 逼尿肌為膀胱壁的平滑肌，受副交感神經支配，排尿時不自主收縮。\n❌ (B) 會陰肌雖也是骨骼肌，但主要支撐骨盆底，非排尿控制的主要括約肌。\n❌ (C) 內尿道括約肌為平滑肌，受交感神經（下腹神經）支配，屬不隨意控制。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》排尿（micturition）章節。"
   },
   {
    "n": 6,
@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
     "100 及 46 mmHg"
    ],
    "a": 1,
-   "exp": "✅ (B) 周邊組織（如組織間液與靜脈血）因細胞代謝耗氧產二氧化碳，PO2約40 mmHg、PCO2約46 mmHg，屬正常周邊組織氣體分壓。\n❌ (A) PO2 40、PCO2 40為混合靜脈血近似值，但周邊組織PCO2應略高於40，敘述不完整。\n❌ (C) PO2 100、PCO2 40為動脈血（肺泡血）數值，非周邊組織。\n❌ (D) PO2 100是動脈血，周邊組織PO2不會這麼高。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》呼吸生理章節；血液與組織氣體分壓。"
+   "exp": "✅ (B) 周邊組織（如組織間液與靜脈血）因細胞代謝耗氧產二氧化碳，PO2約40 mmHg、PCO2約46 mmHg，屬正常周邊組織氣體分壓。\n❌ (A) PO2 40符合周邊組織，但PCO2 40是動脈血的數值；周邊組織與混合靜脈血的PCO2約為46 mmHg。\n❌ (C) PO2 100、PCO2 40為動脈血（肺泡血）數值，非周邊組織。\n❌ (D) PO2 100是動脈血，周邊組織PO2不會這麼高。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》呼吸生理章節；血液與組織氣體分壓。"
   },
   {
    "n": 19,
@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
     "琥珀醯－輔酶 A（succinyl-CoA）"
    ],
    "a": 1,
-   "exp": "✅ (B) Malonyl-CoA 是脂肪酸合成的第一個中間產物，由 acetyl-CoA carboxylase 催化生成；同時它可抑制 carnitine palmitoyltransferase I（CPT-I），阻止脂肪酸進入粒線體進行 β-氧化，因此可調節脂肪酸氧化與合成之平衡。\n❌ (A) acetyl-CoA 為脂肪酸合成原料及乙醯輔酶 A 羧化酶的活化劑，但非直接調控氧化或合成切換的關鍵調節中間物。\n❌ (C) propionyl-CoA 為奇數碳脂肪酸或胺基酸代謝中間物，與脂肪酸氧化/合成調節無直接關係。\n❌ (D) succinyl-CoA 為檸檬酸循環中間物，不參與脂肪酸氧化或合成的調節。\n📚 出處：Lehninger《Principles of Biochemistry》Fatty Acid Synthesis 與 β-oxidation 調節章節。"
+   "exp": "✅ (B) Malonyl-CoA 是脂肪酸合成的第一個中間產物，由 acetyl-CoA carboxylase 催化生成；同時它可抑制 carnitine palmitoyltransferase I（CPT-I），阻止脂肪酸進入粒線體進行 β-氧化，因此可調節脂肪酸氧化與合成之平衡。\n❌ (A) acetyl-CoA 為脂肪酸合成原料及乙醯輔酶 A 羧化酶的受質（該酵素的異位活化劑是檸檬酸），但非直接調控氧化或合成切換的關鍵調節中間物。\n❌ (C) propionyl-CoA 為奇數碳脂肪酸或胺基酸代謝中間物，與脂肪酸氧化/合成調節無直接關係。\n❌ (D) succinyl-CoA 為檸檬酸循環中間物，不參與脂肪酸氧化或合成的調節。\n📚 出處：Lehninger《Principles of Biochemistry》Fatty Acid Synthesis 與 β-oxidation 調節章節。"
   },
   {
    "n": 28,

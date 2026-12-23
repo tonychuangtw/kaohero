@@ -281,7 +281,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med3'] = {
     "13～15 mmHg"
    ],
    "a": 3,
-   "exp": "✅ (D) 肝靜脈壓力梯度（楔壓減自由壓）超過「12 mmHg」才會形成靜脈曲張並可能出血——已經大量吐血的病人，數值通常明顯高於此門檻，13–15 mmHg 是四個選項中唯一符合的。\n❌ (A) 5–7 mmHg 屬正常範圍（1–5 mmHg 為正常，5–10 為輕度門脈高壓）。\n❌ (B) 8–10 mmHg 雖已是門脈高壓，但尚未達出血門檻。\n❌ (C) 10–12 mmHg 是形成靜脈曲張的臨界值，仍不足以解釋大出血。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Hepatic venous pressure gradient）。"
+   "exp": "✅ (D) 肝靜脈壓力梯度（楔壓減自由壓）達 10 mmHg 以上就可能形成靜脈曲張，超過「12 mmHg」才容易破裂出血——已經大量吐血的病人，數值通常明顯高於此門檻，13–15 mmHg 是四個選項中唯一符合的。\n❌ (A) 5–7 mmHg 已略高於正常（1–5 mmHg 為正常，5–10 為輕度門脈高壓），但離出血門檻還很遠。\n❌ (B) 8–10 mmHg 雖已是門脈高壓，但尚未達出血門檻。\n❌ (C) 10–12 mmHg 是形成靜脈曲張的臨界值，仍不足以解釋大出血。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Hepatic venous pressure gradient）。"
   },
   {
    "n": 20,
@@ -1087,7 +1087,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med3'] = {
     "Augmentin（amoxicillin with clavulanic acid）＋macrolide"
    ],
    "a": 3,
-   "exp": "✅ (D) 需住院的社區型肺炎，標準的經驗性治療是「β 內醯胺類（含酶抑制劑）＋巨環類」——可同時涵蓋肺炎鏈球菌與非典型病原（或單用呼吸道氟喹諾酮）。\n❌ (A) clindamycin 加 metronidazole 兩者都偏厭氧菌，涵蓋不足且重複。\n❌ (B) cefazolin 是第一代頭孢菌素，對肺炎常見的革蘭氏陰性菌涵蓋不足。\n❌ (C) 這是院內感染或綠膿桿菌高風險者的組合，對此病人過度且不涵蓋非典型病原。\n📚 出處：IDSA/ATS Community-Acquired Pneumonia Guidelines。"
+   "exp": "✅ (D) 需住院的社區型肺炎，標準的經驗性治療是「β 內醯胺類（含酶抑制劑）＋巨環類」——可同時涵蓋肺炎鏈球菌與非典型病原（或單用呼吸道氟喹諾酮）。\n❌ (A) clindamycin 加 metronidazole 兩者都偏厭氧菌，涵蓋不足且重複。\n❌ (B) cefazolin 是第一代頭孢菌素，對肺炎常見的革蘭氏陰性菌涵蓋不足。\n❌ (C) 這組合偏重革蘭氏陰性菌（如綠膿桿菌），對此病人過度，而且兩者對社區型肺炎最重要的肺炎鏈球菌效力都不足。\n📚 出處：IDSA/ATS Community-Acquired Pneumonia Guidelines。"
   },
   {
    "n": 77,

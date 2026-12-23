@@ -99,7 +99,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
     "副鼻竇腔（paranasal sinuses）"
    ],
    "a": 0,
-   "exp": "✅ (A) 快速腫脹加上吞嚥、發音與呼吸三重困難，代表感染已沿頸部深筋膜間隙往下擴散，最危險的終點就是縱膈腔炎。\n❌ (B) 肺部受累多是續發於吸入或敗血性栓塞。\n❌ (C) 蜂窩組織炎只是描述現況，不是「進展成」的下一步。\n❌ (D) 副鼻竇是上顎感染往上擴散的路徑。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，深頸部感染章節"
+   "exp": "✅ (A) 拔牙過程中突然快速腫脹、不太痛，又沒有先前的發炎或發燒，是空氣（如高速手機的氣流）被壓入組織間隙造成的頸顏面皮下氣腫，不是感染。空氣可沿頸部筋膜間隙往下擴散，出現吞嚥、發音與呼吸困難時，代表已擴展到縱膈腔，形成縱膈氣腫（pneumomediastinum）。\n❌ (B) 空氣是沿頸部筋膜間隙往下進入縱膈腔，不是進到肺臟實質。\n❌ (C) 蜂窩組織炎是細菌感染，會有疼痛、發紅、發熱，且需要時間發展，與拔牙當下立即出現的無痛腫脹不符。\n❌ (D) 副鼻竇腔受波及不會造成吞嚥、發音與呼吸困難。\n📚 出處：Neville, Oral and Maxillofacial Pathology，頸顏面氣腫（cervicofacial emphysema）"
   },
   {
    "n": 7,
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
     "Temazepam的代謝產物是屬於活性的N-desalkyltemazepam"
    ],
    "a": 1,
-   "exp": "✅ (B) Flurazepam 經肝臟代謝後產生具活性且半衰期極長的 N-去烷基氟硝西泮，這也是它作用時間長、隔日仍嗜睡的原因。\n❌ (A) Nitrazepam 的代謝物不具明顯活性。\n❌ (C) Lormetazepam 經葡萄醣醛酸化直接排除。\n❌ (D) Temazepam 同樣直接接合排除，沒有活性代謝物。\n📚 出處：Katzung, Basic and Clinical Pharmacology，鎮靜安眠藥章節"
+   "exp": "✅ (B) Flurazepam 經肝臟代謝後產生具活性且半衰期極長的 N-去烷基氟西泮（N-desalkylflurazepam），這也是它作用時間長、隔日仍嗜睡的原因。\n❌ (A) Nitrazepam 的代謝物不具明顯活性。\n❌ (C) Lormetazepam 經葡萄醣醛酸化直接排除。\n❌ (D) Temazepam 同樣直接接合排除，沒有活性代謝物。\n📚 出處：Katzung, Basic and Clinical Pharmacology，鎮靜安眠藥章節"
   },
   {
    "n": 73,

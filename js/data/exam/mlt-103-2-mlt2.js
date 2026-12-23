@@ -55,7 +55,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
     "α₂δ₂，α₂β₂，α₂γ₂"
    ],
    "a": 1,
-   "exp": "✅ (B) 成人血液中以 Hb A（α2β2）為主（約 96～98%），其次為 Hb A2（α2δ2，約 2～3%）與微量 Hb F（α2γ2，<1%）。故依序為 α2β2、α2γ2、α2δ2。\n❌ (A) 順序與選項本身重複交錯，並把 Hb A2（α2δ2）與 Hb F（α2γ2）的位置對調，非成人主要血紅素的排列。\n❌ (C) 以 Hb F（α2γ2）為首，但成人含量極少，且 Hb A2 與 Hb A 順序亦錯。\n❌ (D) 以 Hb A2（α2δ2）為首，與成人以 Hb A 為主的事實不符。\n📚 出處：Hoffman Hematology: Basic Principles and Practice 血紅素結構章節；成人血紅素組成 Hb A α2β2、Hb A2 α2δ2、Hb F α2γ2。"
+   "exp": "✅ (B) 成人血液中以 Hb A（α2β2）為主（約 96～98%），其次為 Hb A2（α2δ2，約 2～3%）與微量 Hb F（α2γ2，<1%）。故依序為 α2β2、α2γ2、α2δ2。\n❌ (A) 把 Hb A（α2β2）與 Hb A2（α2δ2）的結構對調，只有中間的 Hb F（α2γ2）位置正確。\n❌ (C) 把 Hb A（α2β2）與 Hb F（α2γ2）的結構對調，只有最後的 Hb A2（α2δ2）位置正確。\n❌ (D) 以 Hb A2（α2δ2）為首，與成人以 Hb A 為主的事實不符。\n📚 出處：Hoffman Hematology: Basic Principles and Practice 血紅素結構章節；成人血紅素組成 Hb A α2β2、Hb A2 α2δ2、Hb F α2γ2。"
   },
   {
    "n": 4,
@@ -224,7 +224,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    ],
    "a": 1,
    "fig": "img/q/103090_311_22_15.webp",
-   "exp": "✅ (B) 微量血比容法（microhematocrit）的判讀方式是：Hct（%）＝下層壓積紅血球柱長度 ÷（紅血球柱＋血漿柱）全血柱總長度 ×100，不是直接讀紅色柱末端落在幾公分。圖中毛細管內暗紅色的紅血球柱約佔 3.4 cm，其上方淡黃色血漿柱接續至全血柱頂端約 6.3 cm，3.4 ÷ 6.3 ≈ 0.54，故 Hct 約為 54%。\n❌ (A) 30% 明顯低估；圖中紅血球柱佔全血柱一半以上，不可能只有不到三分之一。\n❌ (C) 56% 與實測比值不符，是把血漿柱末端或管口位置讀短所致，判讀時兩端都要取實際液面而非管壁端點。\n❌ (D) 68% 是誤把紅血球柱長度（約 3.4 cm）直接除以刻度上較短的區段、或未把全部血漿柱計入分母所得，分母取錯即高估 Hct。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 血液學基本檢查章節；微量血比容（microhematocrit）離心法的判讀原則。"
+   "exp": "✅ (B) 微量血比容法（microhematocrit）的判讀方式是：Hct（%）＝下層壓積紅血球柱長度 ÷（紅血球柱＋血漿柱）全血柱總長度 ×100，不是直接讀紅色柱末端落在幾公分。圖中毛細管內暗紅色的紅血球柱約佔 3.0 cm，其上方淡黃色血漿柱接續至全血柱頂端約 5.5 cm，3.0 ÷ 5.5 ≈ 0.545，故 Hct 最接近 54%。\n❌ (A) 30% 明顯低估；圖中紅血球柱佔全血柱一半以上，不可能只有不到三分之一。\n❌ (C) 56% 與實測比值不符，是把血漿柱末端或管口位置讀短所致，判讀時兩端都要取實際液面而非管壁端點。\n❌ (D) 68% 是誤把紅血球柱長度（約 3.0 cm）直接除以刻度上較短的區段、或未把全部血漿柱計入分母所得，分母取錯即高估 Hct。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 血液學基本檢查章節；微量血比容（microhematocrit）離心法的判讀原則。"
   },
   {
    "n": 16,
@@ -688,7 +688,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
     "Glycoprotein IIa或IIIb"
    ],
    "a": 2,
-   "exp": "✅ (C) Glanzmann thrombasthenia 為 GP IIb（integrin αIIb）或 GP IIIa（β3）基因突變，導致血小板無法經 fibrinogen 架橋聚集。\n❌ (A) GP Ia 為 collagen receptor 缺損，GP Ib 缺損為 Bernard-Soulier syndrome。\n❌ (B) GP Ib／VI 缺損分別與 Bernard-Soulier 及 collagen 反應相關，非 GT。\n❌ (D) GP IIa／IIIb 並非標準命名，無此典型疾病。\n📚 出處：臨床血液學 Glanzmann thrombasthenia；integrin αIIbβ3（GP IIb/IIIa）基因突變。"
+   "exp": "✅ (C) Glanzmann thrombasthenia 為 GP IIb（integrin αIIb）或 GP IIIa（β3）基因突變，導致血小板無法經 fibrinogen 架橋聚集。\n❌ (A) GP Ia 為 collagen receptor 缺損，GP Ib 缺損為 Bernard-Soulier syndrome。\n❌ (B) GP Ib／VI 缺損分別與 Bernard-Soulier 及 collagen 反應相關，非 GT。\n❌ (D) GP IIa 為 integrin β1（與 GP Ia 組成膠原受體），GP IIIb 即 CD36，皆非 fibrinogen 受體 GP IIb/IIIa 的組成，與 GT 無關。\n📚 出處：臨床血液學 Glanzmann thrombasthenia；integrin αIIbβ3（GP IIb/IIIa）基因突變。"
   },
   {
    "n": 49,
@@ -814,7 +814,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
     "正常人參考值約為1.5～4 g/L"
    ],
    "a": 1,
-   "exp": "✅ (B) Clauss assay 加入高濃度 thrombin 試劑以縮短反應、避免 fibrinogen 不足時凝固延遲，濃度高於 thrombin time 試驗，故選項敘述錯誤。\n❌ (A) Clauss assay 為定量 fibrinogen 方法，正確。\n❌ (C) fibrinogen 濃度越高，凝固時間越短，正確。\n❌ (D) 正常人 fibrinogen 參考值約 1.5～4 g/L，正確。\n📚 出處：凝血學 Clauss fibrinogen assay 原理；高濃度 thrombin 與凝固時間關係。"
+   "exp": "✅ (B) Clauss assay 在稀釋的檢體中加入過量的高濃度 thrombin，使 fibrinogen 濃度成為凝固時間的決定因素，才能由凝固時間換算 fibrinogen 濃度；其 thrombin 濃度高於 thrombin time 試驗，故選項敘述錯誤。\n❌ (A) Clauss assay 為定量 fibrinogen 方法，正確。\n❌ (C) fibrinogen 濃度越高，凝固時間越短，正確。\n❌ (D) 正常人 fibrinogen 參考值約 1.5～4 g/L，正確。\n📚 出處：凝血學 Clauss fibrinogen assay 原理；高濃度 thrombin 與凝固時間關係。"
   },
   {
    "n": 58,
@@ -928,7 +928,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
     "可以加強Rh, Kidd抗原"
    ],
    "a": 0,
-   "exp": "✅ (A) Neuraminidase 會切除紅血球表面醣蛋白上的唾液酸，使 MN 抗原（MNS 系統）遭破壞，故選 A。\n❌ (B) Tn 抗原因唾液酸被移除反而暴露、增強，不會被破壞。\n❌ (C) Duffy 抗原為醣蛋白，但不受 neuraminidase 破壞。\n❌ (D) Neuraminidase 處理可增強 Rh、Kidd 等抗原，但題目同時要求「破壞 MNS」，A 才是完整的正確敘述；D 僅描述增強效果，未符題意。\n📚 出處：AABB Technical Manual 抗原處理章節；enzyme treatment（neuraminidase／ficin）對血型抗原之影響。"
+   "exp": "✅ (A) Neuraminidase 會切除紅血球表面醣蛋白上的唾液酸，使 MN 抗原（MNS 系統）遭破壞，故選 A。\n❌ (B) Tn 抗原的決定位是 N-acetylgalactosamine，不是唾液酸，不會被 neuraminidase 破壞；唾液酸切除後暴露出來的是 T 抗原。\n❌ (C) Duffy 抗原為醣蛋白，但不受 neuraminidase 破壞。\n❌ (D) 增強 Rh、Kidd 抗原反應是 ficin、papain 等蛋白酶處理的典型效果；neuraminidase 只切除唾液酸，不以此為其特性。\n📚 出處：AABB Technical Manual 抗原處理章節；enzyme treatment（neuraminidase／ficin）對血型抗原之影響。"
   },
   {
    "n": 66,
@@ -956,7 +956,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
     "血清中之蛋白質增加"
    ],
    "a": 0,
-   "exp": "✅ (A) 病人血球與 anti-A、anti-A,B 呈 4＋，與 anti-B 呈 2＋，血清中卻有 anti-A（與 A1 cells 陰性反應的表現需搭配）——典型 acquired B 現象：A1 病人的 A 抗原被細菌去乙醯酶修飾成類 B 抗原，導致 anti-B 出現弱陽性，但血清中仍有 anti-B 可與 B cells 反應，故最符合 acquired B 的 A1 血型。\n❌ (B) A1B 血型血清中不應有 anti-A 或 anti-B 活性，與結果不符。\n❌ (C) A2B 血清可能有 anti-A1，但血球 anti-B 應為強陽性且不會出現此種弱反應模式。\n❌ (D) 血清蛋白增加會造成錢串狀非特異凝集，不會呈現 anti-B 弱陽性的典型結果。\n📚 出處：AABB Technical Manual ABO 血型鑑定章節；acquired B antigen 之定義與血清學特徵。"
+   "exp": "✅ (A) 病人血球與 anti-A、anti-A,B 呈 4＋，與 anti-B 只呈 2＋；血清與 A1 cells 陰性（無 anti-A），卻與 B cells 呈 4＋（有 anti-B）——典型 acquired B 現象：A1 病人的 A 抗原被細菌去乙醯酶修飾成類 B 抗原，導致 anti-B 出現弱陽性，但血清中仍有 anti-B 可與 B cells 反應，故最符合 acquired B 的 A1 血型。\n❌ (B) A1B 血型血清中不應有 anti-A 或 anti-B 活性，與結果不符。\n❌ (C) A2B 血清可能有 anti-A1，但血球 anti-B 應為強陽性且不會出現此種弱反應模式。\n❌ (D) 血清蛋白增加會造成錢串狀非特異凝集，不會呈現 anti-B 弱陽性的典型結果。\n📚 出處：AABB Technical Manual ABO 血型鑑定章節；acquired B antigen 之定義與血清學特徵。"
   },
   {
    "n": 68,

@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
     "Moraxella catarrhalis"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Legionella 為絕對胞內寄生菌，需特殊 BCYE 培養基，實驗室一般不執行常規抗生素感受性試驗（多以經驗性治療為主）。\n❌ (A) Haemophilus spp. 常規以 HTM 進行感受性試驗，需操作。\n❌ (C) Neisseria gonorrhoeae 需以 GC agar 進行感受性試驗。\n❌ (D) Moraxella catarrhalis 亦會進行感受性試驗（如 β-lactamase 測試）。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Legionella 與抗生素感受性試驗章節。"
+   "exp": "✅ (B) 說明：Legionella 為兼性胞內菌，於細胞內繁殖，體外藥敏結果與臨床療效相關性差，且需特殊 BCYE 培養基，實驗室一般不執行常規抗生素感受性試驗（多以經驗性治療為主）。\n❌ (A) Haemophilus spp. 常規以 HTM 進行感受性試驗，需操作。\n❌ (C) Neisseria gonorrhoeae 需以 GC agar 進行感受性試驗。\n❌ (D) Moraxella catarrhalis 亦會進行感受性試驗（如 β-lactamase 測試）。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Legionella 與抗生素感受性試驗章節。"
   },
   {
    "n": 33,

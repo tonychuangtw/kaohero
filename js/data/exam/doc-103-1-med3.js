@@ -377,7 +377,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
     "應使用乙型阻斷劑（beta-blockers）來控制心律"
    ],
    "a": 2,
-   "exp": "✅ (C) 心電圖為寬複合波心搏過速（心室頻脈），病人血壓 104/72 仍屬穩定、意識清楚——此時可先給抗心律不整藥物，amiodarone 靜脈注射是標準選擇。\n❌ (A) 毛地黃對心室頻脈無效，還可能誘發更嚴重的心律不整。\n❌ (B) 病人意識清楚且有脈搏血壓，不需插管與心肺復甦。\n❌ (D) β 阻斷劑用於控制心房顫動的心室率，不是穩定型心室頻脈的首選；且此時給予可能造成血壓下降。\n📚 出處：AHA/ACC/HRS Guideline for Ventricular Arrhythmias；Braunwald's, 12th ed.。",
+   "exp": "✅ (C) 心電圖為「不規則」的寬複合波心搏過速，心室率極快且 QRS 寬度與形態逐跳改變——這是心房顫動經副傳導路徑下傳（WPW 症候群併心房顫動）的典型表現，不是規則的心室頻脈。病人血壓 104/72 仍屬穩定、意識清楚，可先用抗心律不整藥物，四個選項中只有 amiodarone 靜脈注射可考慮（較新的指引改以 procainamide 或 ibutilide 為首選，並提醒靜脈 amiodarone 也可能加速心室率；血行動力不穩時應立即同步電擊）。\n❌ (A) 毛地黃會抑制房室結並可能縮短副傳導路徑的不反應期，使更多心房衝動經副路徑下傳，可能誘發心室顫動，屬禁忌。\n❌ (B) 病人意識清楚且有脈搏血壓，不需插管與心肺復甦。\n❌ (D) β 阻斷劑用於控制一般心房顫動的心室率，但在合併副傳導路徑時抑制房室結，無法減慢副路徑傳導，反而可能使心室率更快、血壓下降，不應使用。\n📚 出處：AHA/ACC/HRS Guideline for Ventricular Arrhythmias；Braunwald's, 12th ed.。",
    "fig": "img/q/103030_102_0103_26.webp"
   },
   {
@@ -520,7 +520,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
     "集尿小管"
    ],
    "a": 0,
-   "exp": "✅ (A) 過濾出的重碳酸根約有 80–90% 在「近端腎小管」被再吸收（透過管腔側的鈉氫交換與碳酸酐酶作用），其餘大多在亨利氏環升支粗段回收。\n❌ (B) 亨利氏環升支粗段約回收 10–15%，不是大部分。\n❌ (C) 遠端腎小管與集尿管負責的是酸的最終排泄與少量重碳酸調節。\n❌ (D) 集尿管的間質細胞負責分泌氫離子或重碳酸根做細部調節，量很少。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed.（Renal handling of bicarbonate）。"
+   "exp": "✅ (A) 過濾出的重碳酸根約有 80–90% 在「近端腎小管」被再吸收（透過管腔側的鈉氫交換與碳酸酐酶作用），其餘大多在亨利氏環升支粗段回收。\n❌ (B) 亨利氏環升支粗段約回收 10–15%，不是大部分。\n❌ (C) 遠端腎小管與集尿管負責的是酸的最終排泄與少量重碳酸調節。\n❌ (D) 集尿管的閏細胞（intercalated cells）負責分泌氫離子或重碳酸根做細部調節，量很少。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed.（Renal handling of bicarbonate）。"
   },
   {
    "n": 37,
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
     "左肺動脈栓塞（left pulmonary artery embolism）"
    ],
    "a": 2,
-   "exp": "✅ (C) 影像顯示左下肺區三角形緻密陰影、左側橫膈與心緣輪廓消失，同時「縱膈與心臟向左偏移」、左側橫膈上抬——這些容積「減少」的徵象是塌陷（肺不張）的特徵。\n❌ (A) 橫膈疝脫會在胸腔內看到腸胃道的氣體影像。\n❌ (B) 肋膜積液是佔位性病灶，會把縱膈推向「對側」，而非拉向同側。\n❌ (D) 肺栓塞的胸部 X 光多半接近正常，不會有大片緻密陰影。\n📚 出處：Fraser and Paré's Diagnosis of Diseases of the Chest（Atelectasis: direct and indirect signs）。",
+   "exp": "✅ (C) 影像顯示左下肺區心影後方的三角形緻密陰影、左側橫膈內側輪廓模糊（左下葉位於後方，不與左心緣相鄰，所以左心緣輪廓通常保留；左心緣消失要想到舌葉病灶），同時「縱膈與心臟向左偏移」、左側橫膈上抬——這些容積「減少」的徵象是塌陷（肺不張）的特徵。\n❌ (A) 橫膈疝脫會在胸腔內看到腸胃道的氣體影像。\n❌ (B) 肋膜積液是佔位性病灶，會把縱膈推向「對側」，而非拉向同側。\n❌ (D) 肺栓塞的胸部 X 光多半接近正常，不會有大片緻密陰影。\n📚 出處：Fraser and Paré's Diagnosis of Diseases of the Chest（Atelectasis: direct and indirect signs）。",
    "fig": "img/q/103030_102_0103_74.webp"
   },
   {

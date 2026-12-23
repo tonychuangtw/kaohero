@@ -83,7 +83,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
     "Proteus"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Streptococcus 在綿羊血球培養基（BAP）上可呈現 α、β 或 γ 溶血，其中 β-溶血性鏈球菌須以 6.5% NaCl tolerance、bile-esculin、CAMP test 等生化試驗進一步鑑別菌種／血清群。\n❌ (A) Staphylococcus 在 BAP 上呈金黃色或白色菌落，通常具 β-溶血，但鑑別靠 catalase、coagulase 等，非上述生化組合。\n❌ (C) Pseudomonas 為革蘭氏陰性桿菌，具氧化酶陽性、特殊氣味，BAP 上不呈典型 β-溶血。\n❌ (D) Proteus 為革蘭氏陰性桿菌，有 swarming 生長現象，不以 β-溶血及 CAMP test 鑑定。\n📚 出處：臨床微生物學「Streptococcus 之溶血型與鑑定試驗」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Streptococcus 章節。"
+   "exp": "✅ (B) 說明：Streptococcus 在綿羊血球培養基（BAP）上可呈現 α、β 或 γ 溶血，其中 β-溶血性鏈球菌須以 6.5% NaCl tolerance、bile-esculin、CAMP test 等生化試驗進一步鑑別菌種／血清群。\n❌ (A) Staphylococcus 在 BAP 上呈金黃色或白色菌落，通常具 β-溶血，但鑑別靠 catalase、coagulase 等，非上述生化組合。\n❌ (C) Pseudomonas 為革蘭氏陰性桿菌，具氧化酶陽性、特殊氣味；P. aeruginosa 在 BAP 上雖常呈 β-溶血，但鑑定靠氧化酶、色素、葡萄糖氧化等，不用上述生化組合。\n❌ (D) Proteus 為革蘭氏陰性桿菌，有 swarming 生長現象，不以 β-溶血及 CAMP test 鑑定。\n📚 出處：臨床微生物學「Streptococcus 之溶血型與鑑定試驗」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Streptococcus 章節。"
   },
   {
    "n": 6,
@@ -223,7 +223,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
     "4＋"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：依抗酸菌抹片報告標準，10 個油鏡視野下發現 1–9 隻抗酸菌應報告為 2＋（scanty 以上、1＋ 為 10–99 隻/100 視野等分級依不同規範；依本題標準 1–9 隻/10 視野為 2＋）。\n❌ (A) 1＋ 通常對應更多菌量（如 10–99 隻/100 視野），非 1–9 隻/10 視野。\n❌ (C) 3＋ 對應每視野 1–9 隻菌，菌量高於本題描述。\n❌ (D) 4＋ 對應每視野 10 隻以上，菌量最高。\n📚 出處：臨床微生物學「抗酸菌染色抹片報告分級」；CDC/CLSI 分枝桿菌抹片判讀標準。"
+   "exp": "✅ (B) 說明：依抗酸菌抹片報告標準（CDC／ATS 分級），10 個油鏡視野下發現 1–9 隻抗酸菌應報告為 2＋（1＋ 為 1–9 隻/100 視野，3＋ 為 1–9 隻/每視野，4＋ 為每視野超過 9 隻）。\n❌ (A) 1＋ 對應較少菌量（1–9 隻/100 視野），非 1–9 隻/10 視野。\n❌ (C) 3＋ 對應每視野 1–9 隻菌，菌量高於本題描述。\n❌ (D) 4＋ 對應每視野 10 隻以上，菌量最高。\n📚 出處：臨床微生物學「抗酸菌染色抹片報告分級」；CDC/CLSI 分枝桿菌抹片判讀標準。"
   },
   {
    "n": 16,
@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
     "Bromothymol blue"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Simmon's citrate agar 以 bromothymol blue 為 pH 指示劑，細菌利用 citrate 使培養基由綠變藍（鹼性），即為 citrate 利用陽性。\n❌ (A) Phenol red 常用於 TSI、LIA、carbohydrate fermentation 等培養基。\n❌ (B) Methyl red 為 MR 試驗的指示劑，非 citrate agar 所用。\n❌ (C) Methylene blue 為氧化還原指示劑（如 EMB agar 成分之一），不用於 citrate agar。\n📚 出處：臨床微生物學「Simmon's citrate test」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Citrate Utilization Test 章節。"
+   "exp": "✅ (D) 說明：Simmon's citrate agar 以 bromothymol blue 為 pH 指示劑，細菌利用 citrate 使培養基由綠變藍（鹼性），即為 citrate 利用陽性。\n❌ (A) Phenol red 常用於 TSI、urea agar、carbohydrate fermentation 等培養基。\n❌ (B) Methyl red 為 MR 試驗的指示劑，非 citrate agar 所用。\n❌ (C) Methylene blue 為氧化還原指示劑（如 EMB agar 成分之一），不用於 citrate agar。\n📚 出處：臨床微生物學「Simmon's citrate test」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Citrate Utilization Test 章節。"
   },
   {
    "n": 28,
@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
     "OF test (mannitol) (＋)"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Stenotrophomonas maltophilia 對 mannitol 的 OF 試驗通常為陰性或弱陽，並非陽性，故「OF test (mannitol)（＋）」錯誤。\n❌ (A) 其 lysine decarboxylase 為陽性，符合特性。\n❌ (B) DNase 為陽性，符合特性。\n❌ (C) 對 polymyxin B 具抗性，試驗為 susceptible（感受性）陳述在此為特性描述，符合敘述。\n📚 出處：臨床微生物學「Stenotrophomonas maltophilia 鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Nonfermenters 章節。"
+   "exp": "✅ (D) 說明：Stenotrophomonas maltophilia 對 mannitol 的 OF 試驗通常為陰性或弱陽，並非陽性，故「OF test (mannitol)（＋）」錯誤。\n❌ (A) 其 lysine decarboxylase 為陽性，符合特性。\n❌ (B) DNase 為陽性，符合特性。\n❌ (C) 對 polymyxin B 通常具感受性（susceptible），可與具抗性的 Burkholderia cepacia 區分，符合特性。\n📚 出處：臨床微生物學「Stenotrophomonas maltophilia 鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Nonfermenters 章節。"
   },
   {
    "n": 33,
@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
     "DNA-dependent RNA polymerase"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Trimethoprim 抑制細菌之二氫葉酸還原酶（dihydrofolate reductase, DHFR），阻斷 tetrahydrofolate 合成，常與 sulfamethoxazole 併用（TMP-SMX）。\n❌ (B) DNA polymerase 為 quinolone 類（如 ciprofloxacin）作用標的。\n❌ (C) β-lactamase 為細菌分解 β-lactam 抗生素之酵素，抑制劑如 clavulanic acid，非 trimethoprim 之標的。\n❌ (D) DNA-dependent RNA polymerase 為 rifampin 抑制之標的。\n📚 出處：臨床微生物學「葉酸拮抗劑之作用機轉」；Katzung, Basic & Clinical Pharmacology, Sulfonamides, Trimethoprim 章節。"
+   "exp": "✅ (A) 說明：Trimethoprim 抑制細菌之二氫葉酸還原酶（dihydrofolate reductase, DHFR），阻斷 tetrahydrofolate 合成，常與 sulfamethoxazole 併用（TMP-SMX）。\n❌ (B) DNA polymerase 負責 DNA 複製，非 trimethoprim 之標的；quinolone 類（如 ciprofloxacin）抑制的則是 DNA gyrase 與 topoisomerase IV。\n❌ (C) β-lactamase 為細菌分解 β-lactam 抗生素之酵素，抑制劑如 clavulanic acid，非 trimethoprim 之標的。\n❌ (D) DNA-dependent RNA polymerase 為 rifampin 抑制之標的。\n📚 出處：臨床微生物學「葉酸拮抗劑之作用機轉」；Katzung, Basic & Clinical Pharmacology, Sulfonamides, Trimethoprim 章節。"
   },
   {
    "n": 47,
@@ -1079,7 +1079,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
     "sheep blood agar上β-溶血"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：本題問「不是」Aeromonas hydrophila 的特徵。A. hydrophila 為 oxidase 陽性、indole 陽性，因此「Indole 陰性」的敘述錯誤，即答案。\n❌ (A) String test 陽性才是其特徵，故「陰性」並非其特徵；但相對於 C，本項敘述錯誤較不明顯，仍非正解。說明：A. hydrophila 拉絲試驗通常陽性。\n❌ (B) Oxidase 陽性確為 Aeromonas 特徵，敘述正確。\n❌ (D) 在 sheep blood agar 上呈 β-溶血確為其特徵，敘述正確。\n📚 出處：臨床微生物學「Aeromonas hydrophila 生化特性：oxidase(+)、indole(+)、string test(+)」；Mahon & Lehman, Textbook of Diagnostic Microbiology。"
+   "exp": "✅ (C) 說明：本題問「不是」Aeromonas hydrophila 的特徵。A. hydrophila 為 oxidase 陽性、indole 陽性，因此「Indole 陰性」的敘述錯誤，即答案。\n❌ (A) String test 陰性確為 Aeromonas 特徵，敘述正確；拉絲試驗陽性見於 Vibrio cholerae 等弧菌，可用來與 Aeromonas 區分。\n❌ (B) Oxidase 陽性確為 Aeromonas 特徵，敘述正確。\n❌ (D) 在 sheep blood agar 上呈 β-溶血確為其特徵，敘述正確。\n📚 出處：臨床微生物學「Aeromonas hydrophila 生化特性：oxidase(+)、indole(+)、string test(－)」；Mahon & Lehman, Textbook of Diagnostic Microbiology。"
   },
   {
    "n": 77,

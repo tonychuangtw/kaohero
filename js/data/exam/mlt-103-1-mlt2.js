@@ -223,7 +223,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
     "腦下垂體"
    ],
    "a": 0,
-   "exp": "✅ (A) 脾臟負責紅血球品質管控，可移除老化、變形或帶有包涵體（如Heinz body、Howell-Jolly body）的紅血球，即所謂「pitting」功能。\n❌ (B) 肝臟負責代謝與清除部分血紅素分解物，並非紅血球品質管控主要場所。\n❌ (C) 胰臟與紅血球品質無關。\n❌ (D) 腦下垂體分泌荷爾蒙，與紅血球品質管控無關。\n📚 出處：Hoffbrand《Essential Haematology》脾臟功能章節；脾臟pitting與culling功能。"
+   "exp": "✅ (A) 脾臟負責紅血球品質管控，可移除老化、變形的紅血球（culling），並可挖除紅血球內的包涵體（如Heinz body、Howell-Jolly body）而保留細胞，即所謂「pitting」功能。\n❌ (B) 肝臟負責代謝與清除部分血紅素分解物，並非紅血球品質管控主要場所。\n❌ (C) 胰臟與紅血球品質無關。\n❌ (D) 腦下垂體分泌荷爾蒙，與紅血球品質管控無關。\n📚 出處：Hoffbrand《Essential Haematology》脾臟功能章節；脾臟pitting與culling功能。"
   },
   {
    "n": 16,
@@ -841,7 +841,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
     "為凝血因子的輔助因子"
    ],
    "a": 2,
-   "exp": "✅ (C) Factor VIII 血漿半衰期約 8～12 小時，並非約 2 小時；約 2 小時者為 Factor VII，故此敘述錯誤。\n❌ (A) FVIII 缺乏造成 A 型血友病，正確。\n❌ (B) FVIII 主要由肝臟竇狀內皮細胞製造，正確。\n❌ (D) FVIII 活化後（FVIIIa）為 FIXa 的輔助因子，正確。\n📚 出處：Williams Hematology 凝血因子章；FVIII 半衰期約 8～12 小時、FVII 約 4～6 小時。"
+   "exp": "✅ (C) Factor VIII 血漿半衰期約 8～12 小時，並非約 2 小時；凝血因子中半衰期最短的是 Factor VII（約 4～6 小時），故此敘述錯誤。\n❌ (A) FVIII 缺乏造成 A 型血友病，正確。\n❌ (B) FVIII 主要由肝臟竇狀內皮細胞製造，正確。\n❌ (D) FVIII 活化後（FVIIIa）為 FIXa 的輔助因子，正確。\n📚 出處：Williams Hematology 凝血因子章；FVIII 半衰期約 8～12 小時、FVII 約 4～6 小時。"
   },
   {
    "n": 60,
@@ -883,7 +883,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
     "病人有溫型自體抗體，未排除仍有異體抗體"
    ],
    "a": 3,
-   "exp": "✅ (D) 抗體篩檢呈陽性且病人近三個月未輸血，反應可能來自溫型自體抗體，但仍須進一步以自體吸附或異體吸附排除合併異體抗體，才能確保輸血安全。\n❌ (A) 預溫法主要用於冷型自體抗體干擾，本例需先區分抗體性質，且溫型自體抗體不受預溫法排除。\n❌ (B) 冷型抗體常見於 Mycoplasma pneumoniae 感染或低溫凝集素症，但題目未顯示反應具冷效價特性，不能直接斷定。\n❌ (C) DTT 會破壞 IgM 及部分 IgG，但抗體篩檢常規不會以此作為首選處置，且不能據此判讀。\n📚 出處：AABB Technical Manual 自體抗體與異體抗體鑑定、吸附試驗章節。",
+   "exp": "✅ (D) 抗體篩檢呈陽性且病人近三個月未輸血，反應可能來自溫型自體抗體，但仍須進一步以自體吸附或異體吸附排除合併異體抗體，才能確保輸血安全。\n❌ (A) 預溫法主要用於冷型自體抗體干擾，本例需先區分抗體性質，且溫型自體抗體不受預溫法排除。\n❌ (B) 冷型抗體常見於 Mycoplasma pneumoniae 感染或低溫凝集素症，但題目未顯示反應具冷效價特性，不能直接斷定。\n❌ (C) DTT 會打斷 IgM 的雙硫鍵使其失去凝集力，但 IgG 的反應基本不受影響；本例只在 AHG 期反應，屬 IgG 型抗體，加入 DTT 後反應不會明顯降低或消失。\n📚 出處：AABB Technical Manual 自體抗體與異體抗體鑑定、吸附試驗章節。",
    "fig": "img/q/103020_311_22_62.webp"
   },
   {
@@ -898,7 +898,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
     "O型，Rh（－）"
    ],
    "a": 2,
-   "exp": "✅ (C) Coombs control cells（又稱 check cells）係以 O 型、Rh(+) 紅血球經抗 D 抗體致敏後製備，用於加入抗球蛋白試驗管中以確認抗球蛋白試劑有活性且操作無誤。\n❌ (A) AB 型紅血球雖不與病人血清反應，但非製備 check cells 的標準血型。\n❌ (B) AB 型 Rh 陰性亦非標準，重點在於須帶有可被抗 D 致敏的 D 抗原。\n❌ (D) O 型 Rh 陰性紅血球缺乏 D 抗原，無法被 anti-D 致敏。\n📚 出處：AABB Technical Manual 抗球蛋白試驗品管；Coombs control cells 製備與用途。"
+   "exp": "✅ (C) Coombs control cells（又稱 check cells）係以 O 型、Rh(+) 紅血球經抗 D 抗體致敏後製備，用於加入抗球蛋白試驗管中以確認抗球蛋白試劑有活性且操作無誤。\n❌ (A) AB 型紅血球帶有 A、B 抗原，會與病人血清中的 anti-A、anti-B 反應而干擾判讀，故不用來製備 check cells。\n❌ (B) AB 型 Rh 陰性亦非標準，重點在於須帶有可被抗 D 致敏的 D 抗原。\n❌ (D) O 型 Rh 陰性紅血球缺乏 D 抗原，無法被 anti-D 致敏。\n📚 出處：AABB Technical Manual 抗球蛋白試驗品管；Coombs control cells 製備與用途。"
   },
   {
    "n": 64,
@@ -1010,7 +1010,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
     "AB型"
    ],
    "a": 2,
-   "exp": "✅ (C) 新生兒出生兩天，其自身抗體尚未產生；反向（血清）定型之 anti-A、anti-B 皆陰性，而 A1 cells（＋）代表血清中含抗 A1 抗體，A1 cells 陽性係抗 A1 反應，B cells 陰性。正向定型因新生兒紅血球抗原發育未全，須綜合判讀；血清含抗 A1 反應、又見 A1 cells 陽性，符合 O 型之典型血清（含 anti-A、anti-B，可交叉反應 A1 cells）。\n❌ (A) A 型血清含 anti-B，不應與 A1 cells 反應。\n❌ (B) B 型血清含 anti-A，但 A1 cells 陽性與 B 型不符。\n❌ (D) AB 型血清無 anti-A、anti-B，A1 cells 應為陰性。\n📚 出處：AABB Technical Manual 新生兒血型判讀；ABO 正向與反向定型原則。"
+   "exp": "✅ (C) 以 anti-A、anti-B 試劑檢測紅血球屬正向（細胞）定型，兩者皆陰性表示紅血球無 A、B 抗原，故為 O 型。新生兒出生兩天，其自身 ABO 抗體尚未產生，A₁ cells（＋）是來自母體經胎盤輸入的 IgG anti-A 所致；B cells（－）只表示血清中測不到 anti-B，不影響判型。新生兒血型以正向定型為準，反向定型不作為判定依據。\n❌ (A) A 型紅血球帶 A 抗原，anti-A 應為陽性，與結果不符。\n❌ (B) B 型紅血球帶 B 抗原，anti-B 應為陽性，與結果不符。\n❌ (D) AB 型紅血球同時帶 A、B 抗原，anti-A 與 anti-B 皆應為陽性，與結果不符。\n📚 出處：AABB Technical Manual 新生兒血型判讀；ABO 正向與反向定型原則。"
   },
   {
    "n": 72,
@@ -1066,7 +1066,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
     "同時具有anti-C與anti-D之特異性"
    ],
    "a": 0,
-   "exp": "✅ (A) anti-G 與 r''r''（即 C 抗原陰性、D 陰性）血型不反應或反應極弱；anti-G 最強反應見於 D 陽性或 C 陽性紅血球，故「與 r''r'' 反應最強」敘述錯誤。\n❌ (B) 大多數 RhD 陰性紅血球若同時 C 陰性，不帶 G 抗原，故不反應，敘述正確。\n❌ (C) G 抗原存在於 C 陽性及部分 D 陽性紅血球，anti-G 可與其反應，敘述正確。\n❌ (D) anti-G 兼具 anti-C 與 anti-D 之特異性，敘述正確。\n📚 出處：AABB Technical Manual Rh 系統與 anti-G 章節。"
+   "exp": "✅ (A) anti-G 與 r''r''（即 C 抗原陰性、D 陰性）血型不反應或反應極弱；anti-G 最強反應見於 D 陽性或 C 陽性紅血球，故「與 r''r'' 反應最強」敘述錯誤。\n❌ (B) 大多數 RhD 陰性紅血球若同時 C 陰性，不帶 G 抗原，故不反應，敘述正確。\n❌ (C) G 抗原存在於 C 陽性及幾乎所有 D 陽性紅血球，anti-G 可與其反應，敘述正確。\n❌ (D) anti-G 兼具 anti-C 與 anti-D 之特異性，敘述正確。\n📚 出處：AABB Technical Manual Rh 系統與 anti-G 章節。"
   },
   {
    "n": 76,

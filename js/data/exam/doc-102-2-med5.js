@@ -323,7 +323,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
     "升主動脈人工血管置換至 sinotubular junction，保留伐氏竇"
    ],
    "a": 3,
-   "exp": "✅ (D) 不包括：Bentall 手術是「把主動脈瓣與升主動脈一起用帶瓣人工血管置換，並把左右冠狀動脈重新植入」——它會連同伐氏竇一併切除，因此「保留伐氏竇」的做法屬於保留瓣膜的 David 手術，不是 Bentall。\n❌ (A) 包括：置換主動脈瓣（帶瓣的人工血管）。\n❌ (B) 包括：人工血管一路置換到主動脈環部。\n❌ (C) 包括：冠狀動脈開口必須以鈕扣式重新植入人工血管。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Bentall procedure）。"
+   "exp": "✅ (D) 不包括：Bentall 手術是「把主動脈瓣與升主動脈一起用帶瓣人工血管置換，並把左右冠狀動脈重新植入」——它會連同伐氏竇一併切除；人工血管只接到 sinotubular junction、「保留伐氏竇」的做法是單純的冠狀動脈上方升主動脈置換（supracoronary graft），適用於根部沒有擴大的病人，不是 Bentall。\n❌ (A) 包括：置換主動脈瓣（帶瓣的人工血管）。\n❌ (B) 包括：人工血管一路置換到主動脈環部。\n❌ (C) 包括：冠狀動脈開口必須以鈕扣式重新植入人工血管。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Bentall procedure）。"
   },
   {
    "n": 23,
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
     "纖維性囊腫（cystic fibrosis）"
    ],
    "a": 0,
-   "exp": "✅ (A) 佩羅尼氏病（陰莖白膜的纖維化斑塊造成彎曲與疼痛）常與其他纖維增生性疾病並存——最典型的就是手掌的杜普宜特朗攣縮（約 10–20% 的病人合併），另有足底纖維瘤病。\n❌ (B) 多發性硬化症與此無關。\n❌ (C) 馮瑞克林豪森病是神經纖維瘤症。\n❌ (D) 囊性纖維化是氯離子通道疾病，與此無關。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Peyronie disease）。"
+   "exp": "✅ (A) 佩羅尼氏病（陰莖白膜的纖維化斑塊造成彎曲與疼痛）常與其他纖維增生性疾病並存——最典型的就是手掌的杜普宜特朗攣縮（約 10–20% 的病人合併），另有足底纖維瘤病。\n❌ (B) 多發性硬化症與此無關。\n❌ (C) 骨骼系統的馮瑞克林豪森病是副甲狀腺機能亢進造成的囊狀纖維性骨炎（osteitis fibrosa cystica），與此無關；它和同名的神經纖維瘤症是不同疾病。\n❌ (D) 囊性纖維化是氯離子通道疾病，與此無關。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Peyronie disease）。"
   },
   {
    "n": 72,

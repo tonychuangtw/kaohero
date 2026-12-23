@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot1'] = {
     "鉤狀骨"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：腕骨遠端排由舟狀骨、小多角骨、頭狀骨與鉤狀骨組成，頭狀骨位於中央，為腕骨橫弓的基石（keystone）。\n❌ (A) 舟狀骨位於近端排外側，非基石。\n❌ (B) 月狀骨屬近端排，位於舟狀骨內側。\n❌ (D) 鉤狀骨位於遠端排內側，不居中央。\n📚 出處：Moore《Clinically Oriented Anatomy》上肢腕骨章節。"
+   "exp": "✅ (C) 說明：腕骨遠端排由大多角骨、小多角骨、頭狀骨與鉤狀骨組成，頭狀骨位於中央，為腕骨橫弓的基石（keystone）。\n❌ (A) 舟狀骨位於近端排外側，非基石。\n❌ (B) 月狀骨屬近端排，位於舟狀骨內側。\n❌ (D) 鉤狀骨位於遠端排內側，不居中央。\n📚 出處：Moore《Clinically Oriented Anatomy》上肢腕骨章節。"
   },
   {
    "n": 8,
@@ -223,7 +223,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot1'] = {
     "間腦"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：眼睛內在肌群（瞳孔括約肌、睫狀肌、瞳孔放大肌）的神經核位於中腦，如動眼神經副核（Edinger-Westphal nucleus）。\n❌ (A) 橋腦不含控制眼內肌之神經核。\n❌ (B) 延腦主要控制生命徵象與部分腦神經核。\n❌ (D) 間腦（丘腦、下丘腦）非眼內肌控制核所在。\n📚 出處：Moore《Clinically Oriented Anatomy》腦神經核章節，動眼神經副核。"
+   "exp": "✅ (C) 說明：眼睛內在肌群中的瞳孔括約肌與睫狀肌，由位於中腦的動眼神經副核（Edinger-Westphal nucleus）經副交感神經控制；瞳孔放大肌則由交感神經支配，節前神經元位於上胸段脊髓。\n❌ (A) 橋腦不含控制眼內肌之神經核。\n❌ (B) 延腦主要控制生命徵象與部分腦神經核。\n❌ (D) 間腦（丘腦、下丘腦）非眼內肌控制核所在。\n📚 出處：Moore《Clinically Oriented Anatomy》腦神經核章節，動眼神經副核。"
   },
   {
    "n": 16,
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot1'] = {
     "胰臟"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：胰臟位於後腹膜腔，被壁層腹膜覆蓋於其前方，並不位於腹壁肌肉層與壁層腹膜之間，故選胰臟。\n❌ (A) 腎臟為腹膜後器官，位於壁層腹膜之後、體壁肌肉之前，符合題述位置。\n❌ (B) 腎上腺同屬腹膜後器官，位置相同。\n❌ (C) 輸尿管亦為腹膜後構造，位於壁層腹膜與體壁之間。\n📚 出處：Moore《Clinically Oriented Anatomy》後腹壁與腹膜後器官章節。"
+   "exp": "✅ (D) 說明：胰臟的頭、頸、體部雖屬腹膜後，但胰尾伸入脾腎韌帶的兩層腹膜之間，屬腹膜內，並非整個器官都位於腹腔壁肌肉層與壁層腹膜之間，四者相較故選胰臟。\n❌ (A) 腎臟為腹膜後器官，位於壁層腹膜之後、體壁肌肉之前，符合題述位置。\n❌ (B) 腎上腺同屬腹膜後器官，位置相同。\n❌ (C) 輸尿管亦為腹膜後構造，位於壁層腹膜與體壁之間。\n📚 出處：Moore《Clinically Oriented Anatomy》後腹壁與腹膜後器官章節。"
   },
   {
    "n": 37,
@@ -825,7 +825,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot1'] = {
     "prostaglandin：lipoxygenase"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：訊息傳遞後需將訊息物質回復原濃度。Ca2+由細胞內鈣泵（calcium pump）主動打回內質網或細胞外，以降低胞內鈣濃度，維持恆定。\n❌ (A) protein kinase A是cAMP的下游受體，作用是磷酸化蛋白，非清除cAMP（清除靠phosphodiesterase）。\n❌ (C) protein kinase C是DAG的下游，非移除DAG的機制。\n❌ (D) lipoxygenase是前列腺素代謝路徑的酵素，非清除prostaglandin以回復濃度的主要方式。\n📚 出處：Guyton《Textbook of Medical Physiology》細胞訊息傳遞與胞內鈣調控章節。"
+   "exp": "✅ (B) 說明：訊息傳遞後需將訊息物質回復原濃度。Ca2+由細胞內鈣泵（calcium pump）主動打回內質網或細胞外，以降低胞內鈣濃度，維持恆定。\n❌ (A) protein kinase A是cAMP的下游受體，作用是磷酸化蛋白，非清除cAMP（清除靠phosphodiesterase）。\n❌ (C) protein kinase C是DAG的下游，非移除DAG的機制。\n❌ (D) lipoxygenase是將花生四烯酸轉為白三烯素（leukotrienes）等產物的酵素，與經環氧化酶（cyclooxygenase）生成的prostaglandin分屬不同路徑，並不負責清除prostaglandin。\n📚 出處：Guyton《Textbook of Medical Physiology》細胞訊息傳遞與胞內鈣調控章節。"
   },
   {
    "n": 59,

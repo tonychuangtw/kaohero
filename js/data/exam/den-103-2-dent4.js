@@ -379,7 +379,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
     "下顎較上顎多"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤在此。齒源性角化囊腫的好發年齡是 20 至 40 歲（第二、三個十年），不是以老年人為主。\n❌ (B) 正確。復發率高達兩到三成。\n❌ (C) 正確。男性略多於女性。\n❌ (D) 正確。下顎（尤其後牙與上升枝）遠多於上顎。\n📚 出處：Neville, Oral and Maxillofacial Pathology，齒源性囊腫章節"
+   "exp": "✅ (A) 錯誤在此。齒源性角化囊腫約六成病例發生在 10 至 40 歲之間，以年輕人與青壯年為主，不是以老年人為主。\n❌ (B) 正確。復發率高達兩到三成。\n❌ (C) 正確。男性略多於女性。\n❌ (D) 正確。下顎（尤其後牙與上升枝）遠多於上顎。\n📚 出處：Neville, Oral and Maxillofacial Pathology，齒源性囊腫章節"
   },
   {
    "n": 27,
@@ -393,7 +393,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
     "造袋術（marsupialization）"
    ],
    "a": 1,
-   "exp": "✅ (B) 小於 2 公分的顎骨囊腫可以完整剜出並一次送病理檢查，是最理想的處置。\n❌ (A) 單純刮除容易殘留囊壁。\n❌ (C) 抽除只能減壓，無法根除。\n❌ (D) 造袋術保留給大型或鄰近重要構造的囊腫。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，囊腫處置章節"
+   "exp": "✅ (B) 小於 2 公分的顎骨囊腫可以完整剜出並一次送病理檢查，是最理想的處置。\n❌ (A) 單純刮除容易殘留囊壁。\n❌ (C) extirpation 泛指把組織整個摘除，不是顎骨囊腫的標準術式名稱；囊腫連同囊壁完整取出的術式稱為剜出術。\n❌ (D) 造袋術保留給大型或鄰近重要構造的囊腫。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，囊腫處置章節"
   },
   {
    "n": 28,
@@ -407,7 +407,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
     "耳朵上緣"
    ],
    "a": 0,
-   "exp": "✅ (A) 臉部三等分的上、中臉界線位於眉間（眉毛高度），中、下臉界線在鼻下點。\n❌ (B) 下眼瞼不是分界的標記。\n❌ (C) 耳垂與臉部三等分無關。\n❌ (D) 耳朵上緣是法蘭克福平面的參考，不是三等分的界線。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，顏面分析章節"
+   "exp": "✅ (A) 臉部三等分的上、中臉界線位於眉間（眉毛高度），中、下臉界線在鼻下點。\n❌ (B) 下眼瞼不是分界的標記。\n❌ (C) 耳垂與臉部三等分無關。\n❌ (D) 耳朵上緣不是三等分的界線；法蘭克福平面用的也是外耳道上緣（porion）與眼眶下緣（orbitale），不是耳廓上緣。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，顏面分析章節"
   },
   {
    "n": 29,
@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
     "Class III咬合不正"
    ],
    "a": 0,
-   "exp": "✅ (A) 生長期兒童的髁頭受傷後最嚴重的後遺症是關節骨黏連，並因而造成該側下顎生長停滯與顏面不對稱。\n❌ (B) 受傷側的下顎生長是「不足」而非過長。\n❌ (C) 出現的是患側的開咬與對側的錯咬，不是雙側後牙開咬。\n❌ (D) 生長受限造成的是第二類（下顎後縮）而非第三類。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，髁狀突骨折章節"
+   "exp": "✅ (A) 生長期兒童的髁頭受傷後最嚴重的後遺症是關節骨黏連，並因而造成該側下顎生長停滯與顏面不對稱。\n❌ (B) 受傷側的下顎生長是「不足」而非過長。\n❌ (C) 髁突受傷使下顎枝高度變短，患側後牙會提早接觸，單側受傷時開咬出現在對側，雙側受傷時則為前牙開咬，典型表現不是後牙開咬。\n❌ (D) 生長受限造成的是第二類（下顎後縮）而非第三類。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，髁狀突骨折章節"
   },
   {
    "n": 30,
@@ -914,7 +914,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
    ],
    "a": 2,
    "fig": "img/q/103090_302_44_64.webp",
-   "exp": "✅ (C) C 箭頭指向鼻腔正中、上下垂直走向的骨性不透射線，即鼻中隔（nasal septum），由篩骨垂直板、犁骨與中隔軟骨組成，將鼻腔分隔為左右兩側。\n❌ (A) A 指在眉間上方的中線區域，是額竇（frontal sinus）；蝶竇位在顱底中央、位置深得多，在此投影中與鼻腔、顱底重疊而不在額部。\n❌ (B) B 指的是眼眶（orbit）的透射區；上顎竇位置更低，在眼眶底部下方、鼻腔兩側。\n❌ (D) D 指的正是眼眶下方、鼻腔外側的上顎竇（maxillary sinus）；髁頭位於更外下方的顳顎關節處，不在此位置。\n📚 出處：White & Pharoah《Oral Radiology》，頭顱後前位投影之正常解剖標記章節"
+   "exp": "✅ (C) C 箭頭指向鼻腔正中、上下垂直走向的骨性不透射線，即鼻中隔（nasal septum），由篩骨垂直板、犁骨與中隔軟骨組成，將鼻腔分隔為左右兩側。\n❌ (A) A 指在眉間上方的中線區域，是額竇（frontal sinus）；蝶竇位在顱底中央、位置深得多，在此投影中與鼻腔、顱底重疊而不在額部。\n❌ (B) B 指的是眼眶（orbit）的透射區；上顎竇位置更低，在眼眶底部下方、鼻腔兩側。\n❌ (D) D 指的是上顎竇外側壁外下方、顴骨弓內側的尖形骨突，即下顎喙狀突（coronoid process）；髁頭位於更外下方的顳顎關節處，不在此位置。\n📚 出處：White & Pharoah《Oral Radiology》，頭顱後前位投影之正常解剖標記章節"
   },
   {
    "n": 65,

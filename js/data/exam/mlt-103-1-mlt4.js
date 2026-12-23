@@ -337,7 +337,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt4'] = {
     "①④"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：抗核抗體免疫螢光呈周邊型／均勻型（peripheral/homogeneous）主要對應抗dsDNA與抗核小體抗體，見於全身性紅斑狼瘡（①）；抗Scl-70、抗centromere等造成核仁型或斑點型則見於硬皮症（④），故選①④。\n❌ (A) 類風濕性關節炎（②）以抗CCP抗體及類風濕因子為主，ANA陽性率低且非診斷依據。\n❌ (B) Goodpasture's syndrome（③）為抗基底膜（anti-GBM）抗體，ANA陰性。\n❌ (C) ②③皆非ANA圖型所對應之疾病。\n📚 出處：Janeway's Immunobiology 自體免疫章節；臨床血清免疫學「抗核抗體螢光圖型與疾病關聯」。",
+   "exp": "✅ (D) 說明：圖中細胞核內核仁呈強螢光，屬核仁型（nucleolar）圖型；此型主要見於硬皮症（④，如抗fibrillarin/U3-RNP、抗RNA polymerase I、抗PM-Scl抗體），全身性紅斑狼瘡（①）亦可出現核仁型或其他ANA圖型，故選①④。\n❌ (A) 類風濕性關節炎（②）以抗CCP抗體及類風濕因子為主，ANA陽性率低且非診斷依據。\n❌ (B) Goodpasture's syndrome（③）為抗基底膜（anti-GBM）抗體，ANA陰性。\n❌ (C) ②③皆非ANA圖型所對應之疾病。\n📚 出處：Janeway's Immunobiology 自體免疫章節；臨床血清免疫學「抗核抗體螢光圖型與疾病關聯」。",
    "fig": "img/q/103020_311_66_23.webp"
   },
   {

@@ -169,7 +169,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt4'] = {
     "6"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：IgG 由兩條重鏈與兩條輕鏈構成，每條重鏈有 3 個 CDR，每條輕鏈亦有 3 個 CDR，一個抗體分子共有 6 個 CDR（3+3），故選 D。\n❌ (A) 3 個僅為單一鏈（重鏈或輕鏈）所含的 CDR 數目。\n❌ (B) 4 個並非抗體 CDR 的正確計算。\n❌ (C) 5 個亦非 CDR 總數。\n📚 出處：Janeway's Immunobiology 抗原接受器結構章節；Abbas 第 4 章免疫球蛋白結構（CDR、Fab）。"
+   "exp": "✅ (D) 說明：IgG 由兩條重鏈與兩條輕鏈構成，每條重鏈有 3 個 CDR，每條輕鏈亦有 3 個 CDR，一個抗原結合位由一條重鏈與一條輕鏈的可變區組成，共有 6 個 CDR（3+3），即 H1～H3 與 L1～L3 六種，故選 D。注意 IgG 有兩個相同的抗原結合位，若把整個分子的四條鏈全部累計則為 12 個，選項中沒有此數，本題是以 6 種不同的 CDR 計算。\n❌ (A) 3 個僅為單一鏈（重鏈或輕鏈）所含的 CDR 數目。\n❌ (B) 4 個並非抗體 CDR 的正確計算。\n❌ (C) 5 個亦非 CDR 總數。\n📚 出處：Janeway's Immunobiology 抗原接受器結構章節；Abbas 第 4 章免疫球蛋白結構（CDR、Fab）。"
   },
   {
    "n": 12,
@@ -463,7 +463,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt4'] = {
     "①③⑤"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：jun、fos、myc 皆為轉錄因子類致癌基因：jun與fos組成AP-1轉錄因子，myc為核內轉錄調控蛋白，故選①③⑤。\n❌ (A) N-ras（②）屬訊息傳遞類（GTP結合蛋白）致癌基因，不是轉錄因子。\n❌ (B) sis（④）為生長因子類致癌基因（PDGF-B），作用於細胞外，非轉錄因子。\n❌ (C) sis（④）為生長因子類、N-ras（②）為訊息傳遞類，皆不屬轉錄因子類致癌基因。\n📚 出處：Robbins Basic Pathology 第6章 Neoplasia「Oncogenes」分類表（growth factors、signal transducers、transcription factors）。"
+   "exp": "✅ (D) 說明：jun、fos、myc 皆為轉錄因子類致癌基因：jun與fos組成AP-1轉錄因子，myc為核內轉錄調控蛋白，故選①③⑤。\n❌ (A) N-ras（②）屬訊息傳遞類（GTP結合蛋白）致癌基因，不是轉錄因子。\n❌ (B) sis（④）為生長因子類致癌基因（PDGF-B），作用於細胞外，非轉錄因子。\n❌ (C) fos（③）與myc（⑤）是轉錄因子，但sis（④）為生長因子類，不屬轉錄因子類致癌基因，且此組合漏了jun（①）。\n📚 出處：Robbins Basic Pathology 第6章 Neoplasia「Oncogenes」分類表（growth factors、signal transducers、transcription factors）。"
   },
   {
    "n": 33,
@@ -786,7 +786,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt4'] = {
     "③④"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：細胞培養病毒須定期品管，包括①細胞對病毒敏感度測試與④黴漿菌污染測試，確保培養系統可靠。\n❌ (A) ③干擾素感受度測試非例行品管項目。\n❌ (C) ②細胞對酸感受度測試非標準品管項目。\n❌ (D) ②③皆非病毒培養例行品管。\n📚 出處：臨床病毒實驗室細胞培養品管規範；細胞庫與 mycoplasma 檢測指引。"
+   "exp": "✅ (B) 說明：細胞培養病毒須定期品管，包括①細胞對病毒敏感度測試與④黴漿菌污染測試，確保培養系統可靠。\n❌ (A) ③干擾素感受度測試非例行品管項目。\n❌ (C) ②細胞對酸感受度測試非標準品管項目。\n❌ (D) ④黴漿菌污染測試是例行品管，但③干擾素感受度測試不是，且漏了①細胞敏感度測試。\n📚 出處：臨床病毒實驗室細胞培養品管規範；細胞庫與 mycoplasma 檢測指引。"
   },
   {
    "n": 56,
@@ -856,7 +856,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt4'] = {
     "慢性B型肝炎，免疫容忍期"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：HBsAg(+)、HBeAg(+)、ALT 正常、HBV DNA 高量，符合免疫容忍期（immune tolerant phase），常見於年輕、病毒量高但肝無發炎者。\n❌ (A) 急性發作期應有 ALT 明顯上升與肝炎症狀。\n❌ (B) 免疫清除期 HBeAg 可能陽轉且 ALT 升高、DNA 下降，與題不符。\n❌ (C) 藥物反應期需有治療史且 ALT、DNA 變化，不符合。\n📚 出處：慢性 B 型肝炎自然史分期（免疫容忍期、免疫清除期）；B 型肝炎防治指引。"
+   "exp": "✅ (D) 說明：HBsAg(+)、HBeAg(+)、ALT 正常、HBV DNA 高量，符合免疫容忍期（immune tolerant phase），常見於年輕、病毒量高但肝無發炎者。\n❌ (A) 急性發作期應有 ALT 明顯上升與肝炎症狀。\n❌ (B) 免疫清除期 HBeAg 可能陰轉（並出現 anti-HBe）且 ALT 升高、DNA 下降，與題不符。\n❌ (C) 藥物反應期需有治療史且 ALT、DNA 變化，不符合。\n📚 出處：慢性 B 型肝炎自然史分期（免疫容忍期、免疫清除期）；B 型肝炎防治指引。"
   },
   {
    "n": 61,
