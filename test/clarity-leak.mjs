@@ -28,15 +28,30 @@ const paper = globalThis.window.APP_ESSAY_PAPERS[KEY][0], u = new URL(paper.src)
 const WRITE = `#/write/${encodeURIComponent(KEY)}/${['code', 'c', 's'].map(k => u.searchParams.get(k)).join('_')}/${paper.qs[0].n}`;
 
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.json': 'application/json' };
+/* 登入中的假使用者（12/24 派工 1224-0728-se）：暱稱、好友碼、信箱都不准送出去 */
+const ME = '測暱自己甲', NICKS = [ME, '測暱榜上乙', '測暱排名丁', '測暱好友丙', '測暱新名己'], CODES = ['QWERTYUI', 'ASDFGHJK'], EMAIL = 'leaktest@example.com';
+const PII = [...NICKS, ...CODES, EMAIL, 'leaktest'];
+const API = {
+  '/board': { rows: [{ nick: NICKS[1], score: 99 }, { nick: ME, score: 98, me: true }] },
+  '/rank': { n: 2, mean: 60, my: { percentile: 50, rank: 2, score: 0 }, hist: [1, 0, 0, 0, 0, 0, 0, 0, 0, 1], top: [{ nick: NICKS[2], score: 95 }, { nick: ME, score: 0, me: true }] },
+  '/friends': { me: { code: CODES[0], nick: ME }, friends: [{ nick: NICKS[3], code: CODES[1], mutual: true }] },
+  '/me': {}, '/score': {},
+};
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const SECRET = '測試祕密訂單編號甲乙丙丁';      // 模擬晚一步才畫上的訂單、使用者打的字
 let bad = 0;
 const ok = (c, m) => { console.log((c ? '  ✓ ' : '  ✗ ') + m); if (!c) bad++; };
 
 const browser = await chromium.launch({ executablePath: exe });
-async function open(hash, slowTag = 0) {
+async function open(hash, slowTag = 0, login = false) {
   const ctx = await browser.newContext({ locale: 'zh-TW', viewport: { width: 1200, height: 800 } });
   const page = await ctx.newPage(), body = [];
+  if (login) await page.addInitScript(([nick, e]) => {
+    if (localStorage.getItem('khsync.sess')) return;
+    const b = btoa(JSON.stringify({ e, s: '1', x: Date.now() + 9e6 }));
+    localStorage.setItem('khsync.sess', 'sess.' + b + '.x'); localStorage.setItem('khsync.owner', e);
+    localStorage.setItem('kaohero.v1', JSON.stringify({ stats: {}, wrong: [], nick }));
+  }, [ME, EMAIL]);
   await page.route('**/*', async r => {
     const q = r.request(), x = new URL(q.url());
     if (x.hostname === 'kaohero.com') {
@@ -51,10 +66,12 @@ async function open(hash, slowTag = 0) {
       if (slowTag && x.pathname.startsWith('/tag/')) await wait(slowTag);
       return r.continue();
     }
+    const api = login && x.hostname === 'api.kaohero.com' && API[x.pathname.replace('/api/kgh', '')];
+    if (api) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(api), headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*' } });
     return r.abort();                    // 後端、Google 登入、統計都不碰
   });
   await page.goto('https://kaohero.com/' + hash, { waitUntil: 'load' });
-  await page.waitForFunction(() => window.clarity || /^#\/(account|plans|admin)/.test(location.hash), null, { timeout: 15000 });
+  await page.waitForFunction(() => window.clarity || /^#\/(account|plans|admin|friends)/.test(location.hash), null, { timeout: 15000 });
   const act = async () => { await page.mouse.move(200, 300); await page.mouse.wheel(0, 500); await wait(300); await page.mouse.wheel(0, -500); };
   const o = { page, body, act, all: () => body.join(''), close: () => ctx.close(),
     to: h => page.evaluate(v => { location.hash = v; }, h),
@@ -64,6 +81,11 @@ async function open(hash, slowTag = 0) {
 }
 const inBody = (o, ls, before = '') => ls.filter(t => o.all().includes(t.slice(0, 12)) && !before.includes(t.slice(0, 12)));
 async function rec(o) { await wait(800); await o.act(); for (let i = 0; i < 60 && !o.body.length; i++) await wait(200); return o.body.length > 0; }
+
+/* 送出內容裡的點擊事件（類型 9，帶被點元素的文字） */
+const clicks = o => o.body.flatMap(b => { try { return JSON.parse(b).a || []; } catch { return []; } }).filter(e => Array.isArray(e) && e[1] === 9).map(e => JSON.stringify(e));
+const pii = t => PII.filter(v => t.includes(v));
+const has = (o, v) => o.page.waitForFunction(t => document.getElementById('main').innerText.includes(t), v, { timeout: 10000 }).then(() => true, () => false);
 
 const T = [];
 for (const h of ['#/account', '#/plans', '#/admin']) T.push(async () => {
@@ -105,6 +127,55 @@ for (const h of ['#/export', WRITE]) T.push(async () => {
   await o.to('#/about'); await wait(1000); await o.act(); await wait(3000);
   const l2 = await o.lines();
   ok(inBody(o, l2, before).length > 0 && !o.all().includes(SECRET), `#/${name} → 一般頁：照常錄（送出 ${inBody(o, l2, before).length} 行）`);
+  await o.close();
+});
+T.push(async () => {                      // 模考頁：真人榜列、更改暱稱按鈕、對話框、提示
+  const o = await open('#/mock', 0, true);
+  const seen = await has(o, NICKS[1]) && await has(o, '目前：' + ME); await rec(o);
+  ok(seen, '#/mock：畫面上真的有真人暱稱與「更改暱稱」按鈕');
+  await o.page.locator('#main .chips button', { hasText: '半卷' }).last().click(); await has(o, NICKS[1]);
+  await o.page.locator('#main .bd-nk', { hasText: NICKS[1] }).click();
+  await o.page.locator('#main button', { hasText: '更改暱稱' }).click();
+  await o.page.locator('.dlg-input').fill(NICKS[4]); await wait(500); await o.page.locator('.dlg-ok').click();
+  const re = await has(o, '目前：' + NICKS[4]); await wait(3500);
+  const c = clicks(o), all = o.all();
+  ok(re && !pii(all).length, `#/mock：送出內容沒有暱稱（漏 ${pii(all).join('、') || '無'}）`);
+  ok(c.length >= 4 && !pii(c.join('')).length, `#/mock：${c.length} 次點擊的文字都不帶暱稱（漏 ${pii(c.join('')).join('、') || '無'}）`);
+  ok(c.some(e => e.includes('半卷')) && all.includes('名英雄榜') && all.includes('及格基準線」是分數'), '#/mock：其他按鈕的點擊文字與頁面文字照錄');
+  await o.close();
+});
+T.push(async () => {                      // 排名賽交卷後的成績頁：排名榜＋英雄榜
+  const o = await open('#/mock', 0, true); await rec(o);
+  await o.page.locator('#main button', { hasText: '20 題速刷' }).click();
+  await o.page.locator('#main button', { hasText: '本週排名賽' }).click();
+  await o.page.waitForFunction(() => location.hash === '#/quiz', null, { timeout: 15000 });
+  await o.page.locator('#main button', { hasText: '交卷' }).first().click(); await o.page.locator('.dlg-ok').click();
+  const seen = await has(o, NICKS[2]) && await has(o, NICKS[1]); await wait(800);
+  for (const n of [NICKS[2], NICKS[1]]) await o.page.locator('#main .bd-nk', { hasText: n }).click();
+  await wait(3500);
+  const c = clicks(o), all = o.all();
+  ok(seen && !pii(all).length, `模考成績頁：排名榜、英雄榜都有真人，送出內容沒有暱稱（漏 ${pii(all).join('、') || '無'}）`);
+  ok(c.length >= 4 && !pii(c.join('')).length && all.includes('橫軸是分數'), `模考成績頁：${c.length} 次點擊的文字不帶暱稱、其他文字照錄`);
+  await o.close();
+});
+T.push(async () => {                      // 好友頁照帳戶頁：停錄，離開恢復
+  const o = await open('#/', 0, true), on = await rec(o);
+  await o.to('#/friends'); const seen = await has(o, NICKS[3]) && await has(o, CODES[0]);
+  await wait(1200); const n = o.body.length;
+  await o.page.locator('#main', { hasText: CODES[0] }).click(); await o.act(); await wait(3000);
+  ok(on && seen && o.body.length === n && !pii(o.all()).length, `首頁 → #/friends：之後又送 ${o.body.length - n} 次（要 0）、漏 ${pii(o.all()).join('、') || '無'}`);
+  const before = o.all(); await o.to('#/exams'); await wait(800); await o.act(); await wait(3500);
+  ok(!pii(o.all()).length && inBody(o, await o.lines(), before).length > 0, '#/friends → 題庫總覽：恢復錄製、沒帶出好友資料');
+  await o.close();
+  const d = await open('#/friends', 0, true); await has(d, NICKS[3]); await wait(1500);
+  ok(!d.body.length, '直接開 #/friends：完全沒送'); await d.close();
+});
+T.push(async () => {                      // 頁首登入鈕（title 有信箱）與換帳號對話框
+  const o = await open('#/exams', 0, true); await rec(o);
+  await o.page.locator('.sync-chip').click(); await o.page.locator('.dlg-btn').first().click();
+  await o.page.evaluate(e => { window.KHDialog.confirm('要改用 ' + e + ' 登入嗎？'); }, EMAIL); await wait(500); await o.page.locator('.dlg-msg').last().click();
+  await wait(3500);
+  ok(clicks(o).length >= 2 && !pii(o.all()).length, `頁首登入鈕與換帳號對話框：點擊 ${clicks(o).length} 次，沒送出信箱（漏 ${pii(o.all()).join('、') || '無'}）`);
   await o.close();
 });
 try { let i = 0; await Promise.all(Array.from({ length: 4 }, async () => { while (i < T.length) await T[i++](); })); }

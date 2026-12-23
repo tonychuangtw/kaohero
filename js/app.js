@@ -1561,6 +1561,7 @@
     var key = sid + '|' + spec + '|' + boardScope;
     if (signedIn() && !boardCache[key]) loadBoard(sid, spec, function () { render(); });
     var p = el('div', 'panel bd-list');
+    p.setAttribute('data-clarity-mask', 'true');   // 真人暱稱不送 Clarity；要在插進畫面前加
     var rows = boardRows(sid, spec), people = 0;
     rows.forEach(function (x) {
       if (x.kind !== 'mark') people++;
@@ -1582,7 +1583,9 @@
         T('要讓自己的成績上榜、看到其他人的真實成績，請先登入（右上角「登入」）。')));
     }
     var br = el('div', 'btnrow');
-    br.appendChild(btn(state.nick ? T('更改暱稱（目前：') + state.nick + T('）') : T('設定我的暱稱'), 'o', askNick));
+    var nb = btn(state.nick ? T('更改暱稱（目前：') + state.nick + T('）') : T('設定我的暱稱'), 'o', askNick);
+    nb.setAttribute('data-clarity-mask', 'true');
+    br.appendChild(nb);
     if (signedIn()) br.appendChild(btn(T('好友'), 'o', null, '#/friends'));
     s.appendChild(br);
     main.appendChild(s);
@@ -1637,7 +1640,7 @@
         if (v && signedIn()) {
           kghApi('POST', '/me', { nick: v }, function () { boardCache = {}; render(); });
         } else render();
-        if (v) toast(T('暱稱已設定為 ') + v);
+        if (v) toast(T('暱稱已更新。'));   // 不把暱稱寫進提示：提示框共用一個節點，遮不了
       });
   }
 
@@ -2372,7 +2375,7 @@
     document.body.setAttribute('data-page', top || 'home');
     /* Clarity（js/clarity.js）：使用者自己寫的內容不錄文字——申論限時作答與錯題匯出的頁面
        整個 #main 加 data-clarity-mask，熱點與捲動照錄、文字在後台看到的是遮罩 */
-    if ({ write: 1, export: 1, account: 1, plans: 1, admin: 1 }[top]) main.setAttribute('data-clarity-mask', 'true');
+    if ({ write: 1, export: 1, account: 1, plans: 1, admin: 1, friends: 1 }[top]) main.setAttribute('data-clarity-mask', 'true');
     else main.removeAttribute('data-clarity-mask');
     /* 每次都換一個新的 #main（2026-12-23）：Clarity 只在節點第一次出現時判斷要不要遮，事後加屬性沒有用。
        順帶：上一頁還沒回來的資料（訂單、好友）只會寫進被換掉的舊節點，不會跑到新頁上 */

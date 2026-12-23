@@ -386,14 +386,17 @@ for (const t of ['essay-resume-test.sh', 'answer-watch-test.sh', 'gadd-test.sh',
   const app = fs.readFileSync(path.join(ROOT, 'js/app.js'), 'utf8');
   ok(/js\/clarity\.js\?v=/.test(idx), 'index.html 的 loader 要載 js/clarity.js（漏了首頁與作答頁都不會有熱點圖）');
   ok(/clarity\.ms\/tag\/'\s*\+\s*i/.test(cl) && /zw1ibhp08r/.test(cl), 'js/clarity.js 要有官方追蹤碼與專案 ID zw1ibhp08r');
-  ok(/account:\s*1/.test(cl) && /plans:\s*1/.test(cl) && /admin:\s*1/.test(cl) && /clarity'\)\('stop'\)|'stop'/.test(cl),
-    'js/clarity.js 的敏感頁清單要含 account／plans／admin 且會 stop（登入信箱、付款、後台不准錄）');
+  ok(/account:\s*1/.test(cl) && /plans:\s*1/.test(cl) && /admin:\s*1/.test(cl) && /friends:\s*1/.test(cl) && /clarity'\)\('stop'\)|'stop'/.test(cl),
+    'js/clarity.js 的敏感頁清單要含 account／plans／admin／friends 且會 stop（登入信箱、付款、後台、好友碼不准錄）');
   ok(/kaohero\.com/.test(cl), 'js/clarity.js 要只在正式網域跑');
   ok(/data-clarity-mask/.test(app), 'js/app.js 要在申論作答／錯題匯出頁加 data-clarity-mask（使用者自撰內容不錄文字）');
   ok(/addEventListener\('popstate', apply, true\)/.test(cl) && /addEventListener\('hashchange', apply, true\)/.test(cl),
     'js/clarity.js 要用 popstate＋hashchange（capture）停錄：只聽 hashchange 會在帳戶頁畫好後才停，字已經送出去。改完跑 node test/clarity-leak.mjs');
-  ok(/main\.cloneNode\(false\);\s*main\.replaceWith\(fresh\)/.test(app) && /account: 1, plans: 1, admin: 1 \}\[top\]\) main\.setAttribute/.test(app),
+  ok(/main\.cloneNode\(false\);\s*main\.replaceWith\(fresh\)/.test(app) && /account: 1, plans: 1, admin: 1, friends: 1 \}\[top\]\) main\.setAttribute/.test(app),
     'js/app.js 的 render() 設完 data-clarity-mask 要換一個新的 #main：Clarity 不理事後加的屬性，文字會照送。改完跑 node test/clarity-leak.mjs');
+  for (const f of ['js/app.js', 'js/rank.js'])
+    fs.readFileSync(path.join(ROOT, f), 'utf8').split("'panel bd-list'").slice(1).forEach(t =>
+      ok(/data-clarity-mask/.test(t.slice(0, 160)), f + ' 的榜單（bd-list）建好就要設 data-clarity-mask：榜上是真人暱稱，插進畫面後才加無效。改完跑 node test/clarity-leak.mjs'));
   ok(/clarity\.js/.test(shell) && /CLARITY/.test(shell), 'tools/static-shell.js 要帶 js/clarity.js（卷頁、申論頁、答案頁才有熱點圖）');
   const bp = fs.readFileSync(path.join(ROOT, 'tools/build-pages.js'), 'utf8');
   const be = fs.readFileSync(path.join(ROOT, 'tools/build-essay-pages.js'), 'utf8');

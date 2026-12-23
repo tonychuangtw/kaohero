@@ -248,7 +248,7 @@
     '更改暱稱（目前：': 'Change nickname (now: ',
     '）': ')',
     '上榜時要顯示的暱稱（20 字以內，不要用真名）': 'Nickname shown on the leaderboard (max 20 characters; please do not use your real name)',
-    '暱稱已設定為 ': 'Nickname set to ',
+    '暱稱已更新。': 'Nickname updated.',
     '這次會考：': 'This run: ',
     '　·　正式規格 ': ' · official format ',
     /* --- 模擬考（2026-09-11） --- */

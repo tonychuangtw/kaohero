@@ -563,7 +563,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 
 ## 其他
 
-- **Clarity**：站內換頁不重新載入，停錄與遮蔽要在換頁當下做；改 `js/clarity.js` 或 `render()` 後跑 `node test/clarity-leak.mjs`（約 25 秒，離開碼 1＝有漏）
+- **Clarity**：站內換頁不重新載入，停錄與遮蔽要在換頁當下做；改 `js/clarity.js` 或 `render()` 、或新增會畫出暱稱／信箱／好友碼的元件後跑 `node test/clarity-leak.mjs`（約 30 秒，離開碼 1＝有漏）。遮蔽屬性要在插進畫面前加，提示框 toast 不寫個資（共用節點遮不了）
 - `exp-skip-drop.js` 會一起改 `tools/exp-skip-log.json`，提交時兩個檔都要 add
 - **改 js／css 要換版本號**：`node tools/asset-hash.js --write` 依內容雜湊改掉 index.html loader 與靜態頁外殼的 `?v=`（`--check` 只檢查，已接進 `test/test.js`）。別手改版本號
 - **提交腳本的 git add 一律用 `bash tools/gadd.sh <路徑…>`**：不存在的路徑跳過（直接 `git add` 帶到一個不存在的檔就整批失敗，10/04、12/15、12/20 clarity.js 三次）；`test/test.js` 也會擋「頁面引用了 js／css 但沒 git add」

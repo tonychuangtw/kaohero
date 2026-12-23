@@ -148,6 +148,7 @@
 
     if (d.top && d.top.length) {
       var bd = el('div', 'panel bd-list'); bd.style.marginTop = '12px';
+      bd.setAttribute('data-clarity-mask', 'true');   // 真人暱稱不送 Clarity；要在插進畫面前加
       d.top.forEach(function (r, i) {
         var row = el('div', 'bd-row' + (r.me ? ' me' : ''));
         row.appendChild(el('span', 'bd-no', String(i + 1)));

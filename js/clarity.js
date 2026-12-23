@@ -1,7 +1,8 @@
 /* clarity.js — Microsoft Clarity 熱點圖／操作錄影（2026-12-20 seoaeo 線派工，試點兩週）
    專案 ID zw1ibhp08r。只在正式網域跑，預覽站與本機不送（資料才乾淨）。
-   敏感頁不錄：#/account、#/plans、#/admin（登入信箱、付款、後台）——進這些頁呼叫 clarity('stop')，
-   離開再 start；首次就落在敏感頁時連標籤都不載。使用者自撰內容（申論作答、錯題匯出）與上面三頁由 app.js
+   敏感頁不錄：#/account、#/plans、#/admin、#/friends（登入信箱、付款、後台、好友碼與暱稱）——進這些頁呼叫 clarity('stop')，
+   離開再 start；首次就落在敏感頁時連標籤都不載。榜單與「更改暱稱」按鈕在插進畫面前就加 data-clarity-mask（事後加無效；點擊文字也跟著遮）。
+   使用者自撰內容（申論作答、錯題匯出）與上面四頁由 app.js
    換上帶 data-clarity-mask="true" 的新 #main 遮住文字。專案後台遮蔽模式是「平衡」（輸入欄與敏感文字預設遮住）。
    隱私權說明在「使用說明與版本紀錄 → 資料存在哪裡」那一段。
    要停掉試點：把這支從 index.html 的 loader 清單與 tools/static-shell.js 拿掉即可。 */
@@ -10,7 +11,7 @@
   var HOSTS = { 'kaohero.com': 1, 'www.kaohero.com': 1 };
   if (!HOSTS[location.hostname]) return;
 
-  var SENS = { account: 1, plans: 1, admin: 1 };
+  var SENS = { account: 1, plans: 1, admin: 1, friends: 1 };
   function page() {
     var h = (location.hash || '#/').replace(/^#\/?/, '').split('?')[0];
     return h.split('/').filter(Boolean)[0] || 'home';

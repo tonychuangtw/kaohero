@@ -53,6 +53,7 @@
       input = document.createElement('input');
       input.type = 'text';
       input.className = 'dlg-input';
+      input.setAttribute('data-clarity-mask', 'true');   // 暱稱、好友碼不送 Clarity
       if (opts.placeholder) input.placeholder = opts.placeholder;
       if (opts.value) input.value = opts.value;
       box.appendChild(input);
