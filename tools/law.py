@@ -15,7 +15,13 @@ def refresh():
     for n in ('Law', 'Order'):
         z = f'{D}/Ch{n}.zip'
         req = urllib.request.Request(f'https://law.moj.gov.tw/api/Ch/{n}/JSON', headers={'User-Agent': 'Mozilla/5.0'})
-        with urllib.request.urlopen(req, timeout=180) as r, open(z + '.tmp', 'wb') as f: f.write(r.read())
+        for i in range(4):     # 全國法規偶爾回 500，過一下就好（2026-12-24 月檢因此整個沒跑）
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r, open(z + '.tmp', 'wb') as f: f.write(r.read())
+                break
+            except OSError:
+                if i == 3: raise
+                time.sleep(10 * (i + 1))
         os.replace(z + '.tmp', z)
         j = json.loads(zipfile.ZipFile(z).read(f'Ch{n}.json').decode('utf-8-sig'))
         for L in j['Laws']:
