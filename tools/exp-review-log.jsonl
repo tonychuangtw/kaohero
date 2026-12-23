@@ -624,3 +624,4 @@
 {"mode": "review", "pid": "doc-115-1-med3", "at": "2026-12-23 08:19", "n": 80, "changed": ["doc-115-1-med3#58"], "doubt": 0, "cats": {"正解理由": 1}, "usd": 1.04, "min": 1.4}
 {"mode": "review", "pid": "den-115-1-dent3", "at": "2026-12-23 08:19", "n": 80, "changed": ["den-115-1-dent3#18", "den-115-1-dent3#64"], "doubt": 4, "cats": {"數字計算": 1, "正解理由": 1}, "usd": 1.28, "min": 2.9}
 {"mode": "review", "pid": "den-115-1-dent4", "at": "2026-12-23 08:19", "n": 80, "changed": ["den-115-1-dent4#44", "den-115-1-dent4#77"], "doubt": 1, "cats": {"正解理由": 1, "錯選項理由": 1}, "usd": 1.49, "min": 2.3}
+{"mode": "blank", "pid": "dtt-114-2-dtt4_26+2", "at": "2026-12-23 08:22", "n": 2, "changed": ["phs-114-1-phs001#13"], "doubt": 0, "cats": {}, "usd": 0.54, "min": 1.1}
