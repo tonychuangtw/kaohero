@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med5'] = {
     "放射治療與手術有一樣的存活率"
    ],
    "a": 1,
-   "exp": "✅ (B) 圖示為頭皮上快速隆起的黑色結節，屬於結節型黑色素瘤；這一型可以發生在「手掌腳掌以外」的任何部位皮膚（手腳的是肢端黑痣型），生長快、垂直侵犯深，預後較差。\n❌ (A) 選項 A 雖然分型描述本身合理，但本題以「此分型的發生部位」為正確敘述；A 的說法在題目脈絡中被判為非最佳答案。\n❌ (C) 對於大型或位置特殊的病灶，部分切片（incisional biopsy）是被允許的——切片本身「不會」造成腫瘤擴散，這是常見的錯誤觀念。\n❌ (D) 黑色素瘤對放射治療相對不敏感，手術完整切除才是治癒的唯一途徑。\n📚 出處：NCCN Guidelines: Melanoma: Cutaneous；Fitzpatrick's Dermatology, 9th ed., Melanoma。",
+   "exp": "✅ (B) 圖示為頭皮上邊緣不規則、顏色不均的黑色斑塊，旁邊還有不規則的淺褐色色素斑，屬於表淺擴散型黑色素瘤（superficial spreading melanoma）；這是最常見的分型，可以發生在「手腳以外」的任何部位皮膚（手掌腳掌的典型分型是肢端黑痣型），通常先水平擴展，之後才進入垂直生長期。\n❌ (A) 結節型黑色素瘤典型是邊界清楚、隆起的圓頂狀結節，一開始就垂直生長，周圍沒有水平擴展的色素斑；圖中病灶呈不規則斑塊並有周邊色素斑，不符合結節型。\n❌ (C) 對於大型或位置特殊的病灶，部分切片（incisional biopsy）是被允許的——切片本身「不會」造成腫瘤擴散，這是常見的錯誤觀念。\n❌ (D) 黑色素瘤對放射治療相對不敏感，手術完整切除才是治癒的唯一途徑。\n📚 出處：NCCN Guidelines: Melanoma: Cutaneous；Fitzpatrick's Dermatology, 9th ed., Melanoma。",
    "fig": "img/q/109080_302_33_19.webp"
   },
   {
@@ -336,7 +336,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med5'] = {
     "IV"
    ],
    "a": 0,
-   "exp": "✅ (A) DeBakey 第二型的剝離「起源於升主動脈且僅限於升主動脈」（不延伸過主動脈弓），對應圖中的第 I 部分；它與第一型同屬 Stanford A 型，須緊急手術。\n❌ (B) 圖中第 II 部分代表延伸到主動脈弓與降主動脈，那是第一型。\n❌ (C) 第 III 部分是降主動脈，對應 DeBakey 第三型（Stanford B）。\n❌ (D) 第 IV 部分不屬於 DeBakey 分型的範圍。\n📚 出處：DeBakey ME, et al. Surgical management of dissecting aneurysms of the aorta；ACC/AHA《Guideline for the Diagnosis and Management of Aortic Disease》(2022)。",
+   "exp": "✅ (A) DeBakey 第二型的剝離「起源於升主動脈且僅限於升主動脈」（不延伸過主動脈弓），對應圖中的第 I 部分；它與第一型同屬 Stanford A 型，須緊急手術。\n❌ (B) 圖中第 II 部分是主動脈弓；剝離若從升主動脈延伸到主動脈弓及更遠端的主動脈，那是第一型。\n❌ (C) 第 III 部分是降主動脈，對應 DeBakey 第三型（Stanford B）。\n❌ (D) 第 IV 部分不屬於 DeBakey 分型的範圍。\n📚 出處：DeBakey ME, et al. Surgical management of dissecting aneurysms of the aorta；ACC/AHA《Guideline for the Diagnosis and Management of Aortic Disease》(2022)。",
    "fig": "img/q/109080_302_33_23.webp"
   },
   {
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med5'] = {
     "10"
    ],
    "a": 2,
-   "exp": "✅ (C) 逐項計分：睜眼「對疼痛刺激才睜眼」＝2 分；語言「發出無法理解的聲音」＝2 分；運動取「最佳」的一側——左手能撥開疼痛刺激（定位疼痛）＝5 分（右手臂變形無反應是骨折造成，不計入），合計 9 分。\n❌ (A) 7 分是把運動反應誤判為屈曲回縮（4 分）。\n❌ (B) 8 分是把語言誤算為 1 分或運動算成 4 分。\n❌ (D) 10 分則是把睜眼或語言多算了一分。\n📚 出處：Teasdale G, Jennett B. Assessment of coma and impaired consciousness. Lancet 1974；ATLS 10th ed.（GCS 取最佳運動反應）。"
+   "exp": "✅ (C) 逐項計分：睜眼「對疼痛刺激才睜眼」＝2 分；語言「發出無法理解的聲音」＝2 分；運動取「最佳」的一側——左手能撥開疼痛刺激（定位疼痛）＝5 分（右手臂變形無反應是骨折造成，不計入），合計 9 分。\n❌ (A) 7 分是把運動反應誤判為異常屈曲（3 分）。\n❌ (B) 8 分是把語言誤算為 1 分或運動算成 4 分。\n❌ (D) 10 分則是把睜眼或語言多算了一分。\n📚 出處：Teasdale G, Jennett B. Assessment of coma and impaired consciousness. Lancet 1974；ATLS 10th ed.（GCS 取最佳運動反應）。"
   },
   {
    "n": 78,

@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['nut-109-2-nut1'] = {
     "受ATP活化，受F-2,6-P抑制"
    ],
    "a": 1,
-   "exp": "✅ (B) PFK-1 是糖解作用最重要的速率決定步驟酵素；ATP 為能量充足訊號，結合到異位調控位會抑制 PFK-1；F-2,6-P 則是肝臟中果糖雙磷酸酶-2（PFK-2）的產物，可解除 ATP 的抑制並大幅活化 PFK-1，故為受 ATP 抑制、受 F-2,6-P 活化。\n❌ (A) ATP 結合 PFK-1 的異位位點造成抑制，並非活化。\n❌ (C) F-2,6-P 是 PFK-1 最強的活化劑，而非抑制劑。\n❌ (D) ATP 抑制、F-2,6-P 活化，兩者角色正好相反。\n📚 出處：Lehninger《Principles of Biochemistry》糖解作用調控章節；Guyton & Hall 代謝章節。"
+   "exp": "✅ (B) PFK-1 是糖解作用最重要的速率決定步驟酵素；ATP 為能量充足訊號，結合到異位調控位會抑制 PFK-1；F-2,6-P 則是磷酸果糖激酶-2（PFK-2）的產物，可解除 ATP 的抑制並大幅活化 PFK-1，故為受 ATP 抑制、受 F-2,6-P 活化。\n❌ (A) ATP 結合 PFK-1 的異位位點造成抑制，並非活化。\n❌ (C) F-2,6-P 是 PFK-1 最強的活化劑，而非抑制劑。\n❌ (D) ATP 抑制、F-2,6-P 活化，兩者角色正好相反。\n📚 出處：Lehninger《Principles of Biochemistry》糖解作用調控章節；Guyton & Hall 代謝章節。"
   },
   {
    "n": 22,

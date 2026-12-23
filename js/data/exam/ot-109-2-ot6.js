@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot6'] = {
     "②③④"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：質的工作分析由巨觀到微觀可分職業分析（job analysis）、職務分析（task analysis）與職位分析（position analysis）三個層次，故選①③④。\n❌ (A) 包含①③④排列有誤，且②職場分析不屬於此分類架構。\n❌ (B) ②職場分析（workplace analysis）探討的是職場環境與工作條件，非質性工作分析的分類層次。\n❌ (D) 排除①職業分析即失去工作分析的最上層架構，組合不正確。\n📚 出處：工作分析（job analysis）理論；職業分析、職務分析、職位分析之層次分類。"
+   "exp": "✅ (C) 說明：質的工作分析由巨觀到微觀可分職業分析（job analysis）、職務分析（task analysis）與職位分析（position analysis）三個層次，故選①③④。\n❌ (A) 此組合為①②④，漏掉③職務分析，且②職場分析不屬於此分類架構。\n❌ (B) ②職場分析（workplace analysis）探討的是職場環境與工作條件，非質性工作分析的分類層次。\n❌ (D) 排除①職業分析即失去工作分析的最上層架構，組合不正確。\n📚 出處：工作分析（job analysis）理論；職業分析、職務分析、職位分析之層次分類。"
   },
   {
    "n": 25,
@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot6'] = {
     "傾斜角（angle of inclination）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：扭轉角（angle of torsion）指從橫狀切面觀察，股骨頭與股骨頸中央連線與股骨內外髁連線間所形成的角度。\n❌ (A) Q 角為髕骨中點至脛骨粗隆連線與脛骨粗隆至髂前上棘連線之夾角，評估膝排列。\n❌ (B) 維貝格角（angle of Wiberg）用於評估髖臼發育與覆蓋度。\n❌ (D) 傾斜角（angle of inclination）為額狀面上股骨頸與股骨幹長軸之夾角。\n📚 出處：骨骼肌肉解剖學；股骨扭轉角（femoral torsion）與傾斜角之定義。"
+   "exp": "✅ (C) 說明：扭轉角（angle of torsion）指從橫狀切面觀察，股骨頭與股骨頸中央連線與股骨內外髁連線間所形成的角度。\n❌ (A) Q 角為髂前上棘至髕骨中點連線與髕骨中點至脛骨粗隆連線（向上延伸）之夾角，評估膝排列。\n❌ (B) 維貝格角（angle of Wiberg）用於評估髖臼發育與覆蓋度。\n❌ (D) 傾斜角（angle of inclination）為額狀面上股骨頸與股骨幹長軸之夾角。\n📚 出處：骨骼肌肉解剖學；股骨扭轉角（femoral torsion）與傾斜角之定義。"
   },
   {
    "n": 41,

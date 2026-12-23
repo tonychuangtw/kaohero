@@ -323,7 +323,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "20,500/μL"
    ],
    "a": 1,
-   "exp": "✅ (B) ANC＝WBC ×（segmented neutrophil %＋band form %）＝25,000 ×（70%＋8%）＝25,000 × 0.78＝19,500/μL。myelocyte 與 metamyelocyte 未列入 ANC 計算。\n❌ (A) 22,000/μL 是將 myelocyte 2% 一併計入（78%＋2%＝80%）之錯誤算法。\n❌ (C) 17,500/μL 為僅計 segmented neutrophil 70%（25,000×0.7）之結果，漏計 band form。\n❌ (D) 20,500/μL 為 82%（含 metamyelocyte 8% 但未含 band）或 70%＋8%＋2% 等錯誤組合，均非標準 ANC 定義。\n📚 出處：Clinical Hematology 白血球計數章節；ANC＝WBC×(seg＋band)，參考 Williams Hematology 嗜中性白血球章節。"
+   "exp": "✅ (B) ANC＝WBC ×（segmented neutrophil %＋band form %）＝25,000 ×（70%＋8%）＝25,000 × 0.78＝19,500/μL。myelocyte 與 metamyelocyte 未列入 ANC 計算。\n❌ (A) 22,000/μL 是將 myelocyte 2% 與 metamyelocyte 8% 一併計入（78%＋2%＋8%＝88%）之錯誤算法。\n❌ (C) 17,500/μL 為僅計 segmented neutrophil 70%（25,000×0.7）之結果，漏計 band form。\n❌ (D) 20,500/μL 相當於 82%，與 segmented neutrophil＋band form 的 78% 不符，並非標準 ANC 定義的結果。\n📚 出處：Clinical Hematology 白血球計數章節；ANC＝WBC×(seg＋band)，參考 Williams Hematology 嗜中性白血球章節。"
   },
   {
    "n": 23,
@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "Hemophilia A"
    ],
    "a": 2,
-   "exp": "✅ (C) Bernard-Soulier syndrome 為 GPIb 缺乏之血小板黏附異常，血小板數目與凝血因子正常，故 APTT 正常。\n❌ (A) Factor VIII inhibitor 會中和 factor VIII，使內在路徑受阻，APTT 延長。\n❌ (B) Lupus anticoagulant 干擾磷脂依賴之凝血反應，使 APTT 延長。\n❌ (D) Hemophilia A 因 factor VIII 缺乏，內在路徑異常，APTT 延長。\n📚 出處：Williams Hematology 凝血檢驗章節；Bernard-Soulier syndrome 之 APTT 正常。"
+   "exp": "✅ (C) Bernard-Soulier syndrome 為 GPIb 缺乏之血小板黏附異常，典型表現為血小板數目減少合併巨大血小板，但凝血因子正常，故 APTT 正常。\n❌ (A) Factor VIII inhibitor 會中和 factor VIII，使內在路徑受阻，APTT 延長。\n❌ (B) Lupus anticoagulant 干擾磷脂依賴之凝血反應，使 APTT 延長。\n❌ (D) Hemophilia A 因 factor VIII 缺乏，內在路徑異常，APTT 延長。\n📚 出處：Williams Hematology 凝血檢驗章節；Bernard-Soulier syndrome 之 APTT 正常。"
   },
   {
    "n": 42,
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "Anti-P₁"
    ],
    "a": 0,
-   "exp": "✅ (A) Anti-S 屬 MNS 系統，多為 IgG，可造成新生兒溶血，且其對應抗原 S 會被無花果蛋白酵素（ficin）破壞，完全符合題幹三項條件。\n❌ (B) Anti-Lea 多為 IgM，且 Lewis 抗原為組織性抗原，通常不造成新生兒溶血；與題幹 IgG、新生兒溶血不符。\n❌ (C) Anti-E 為 IgG、可致新生兒溶血，但 E 抗原屬 Rh 系統，不會被 ficin 破壞（Rh 抗原對酵素具抗性），不符。\n❌ (D) Anti-P1 多為 IgM，幾乎不造成新生兒溶血，且 P1 抗原為酵素敏感性但抗體類型不符。\n📚 出處：AABB Technical Manual；MNS 系統抗體特性與酵素處理對抗原的影響。"
+   "exp": "✅ (A) Anti-S 屬 MNS 系統，多為 IgG，可造成新生兒溶血，且其對應抗原 S 會被無花果蛋白酵素（ficin）破壞，完全符合題幹三項條件。\n❌ (B) Anti-Lea 多為 IgM，且 Lewis 抗原為組織性抗原，通常不造成新生兒溶血；與題幹 IgG、新生兒溶血不符。\n❌ (C) Anti-E 為 IgG、可致新生兒溶血，但 E 抗原屬 Rh 系統，不會被 ficin 破壞（Rh 抗原對酵素具抗性），不符。\n❌ (D) Anti-P1 多為 IgM，幾乎不造成新生兒溶血，且 P1 抗原不會被 ficin 破壞，酵素處理後反應反而加強，不符。\n📚 出處：AABB Technical Manual；MNS 系統抗體特性與酵素處理對抗原的影響。"
   },
   {
    "n": 51,
@@ -944,7 +944,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "周邊血液分化計數，嗜鹼性球（basophil）為4%"
    ],
    "a": 3,
-   "exp": "✅ (D) CML典型周邊血可見白血球增多、left shift、嗜鹼性球增加（basophilia），basophil 4%明顯偏高，與CML最相關。\n❌ (A) 骨髓芽球50%屬急性白血病（≥20%即急性），非慢性期CML表現。\n❌ (B) CML周邊白血球通常明顯升高（常>50,000/μL），5,500/μL屬正常。\n❌ (C) 骨髓M:E比2:1屬正常，CML時因顆粒球增生M:E比常明顯升高。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues，CML 章節：basophilia 為重要診斷特徵。"
+   "exp": "✅ (D) CML典型周邊血可見白血球增多、left shift、嗜鹼性球增加（basophilia），basophil 4%明顯偏高，與CML最相關。\n❌ (A) 骨髓芽球50%屬急性白血病（≥20%即急性），非慢性期CML表現。\n❌ (B) CML周邊白血球通常明顯升高（常>50,000/μL），5,500/μL屬正常。\n❌ (C) 紅血球前期細胞：白血球前期細胞為2：1，即M:E比為1:2，代表紅系相對增生；CML時因顆粒球增生M:E比常明顯升高，方向相反。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues，CML 章節：basophilia 為重要診斷特徵。"
   },
   {
    "n": 67,
@@ -1056,7 +1056,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "主要由巨核細胞製造，貯存於成熟血小板的dense granule"
    ],
    "a": 0,
-   "exp": "✅ (A) VWF主要由內皮細胞製造，貯存於Weibel-Palade body；巨核細胞／血小板α-granule亦為次要來源。\n❌ (B) VWF並非主要由肝細胞製造，血小板α-granule才含VWF，dense granule錯誤。\n❌ (C) 骨髓間質細胞並非主要製造者，且無「VWF body」之名。\n❌ (D) 巨核細胞雖可製造部分VWF，但非主要來源，且VWF貯存於α-granule而非dense granule。\n📚 出處：Williams Hematology，von Willebrand Factor 章節：endothelial Weibel-Palade body 與 platelet α-granule。"
+   "exp": "✅ (A) VWF主要由內皮細胞製造，貯存於Weibel-Palade body；巨核細胞／血小板α-granule亦為次要來源。\n❌ (B) VWF並非由肝細胞製造；血小板α-granule雖含VWF，但來自巨核細胞自行合成，而非由血漿吸收。\n❌ (C) 骨髓間質細胞並非主要製造者，且無「VWF body」之名。\n❌ (D) 巨核細胞雖可製造部分VWF，但非主要來源，且VWF貯存於α-granule而非dense granule。\n📚 出處：Williams Hematology，von Willebrand Factor 章節：endothelial Weibel-Palade body 與 platelet α-granule。"
   },
   {
    "n": 75,
@@ -1084,7 +1084,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "急性B型肝炎感染"
    ],
    "a": 3,
-   "exp": "✅ (D) 急性B型肝炎感染一般不影響ABO抗原或抗體表現，不造成血球與血清測試不吻合。\n❌ (A) Clostridium tertium感染可產生類似anti-B的凝集素，造成不吻合。\n❌ (B) 骨髓移植後血型可能轉換，血球與血清測試出現不一致。\n❌ (C) 白血病或Hodgkin's lymphoma可因抗原減弱（如A抗原）造成不吻合。\n📚 出處：AABB Technical Manual，ABO Typing Discrepancies 章節。"
+   "exp": "✅ (D) 急性B型肝炎感染一般不影響ABO抗原或抗體表現，不造成血球與血清測試不吻合。\n❌ (A) Clostridium tertium感染時，細菌酵素可將紅血球A抗原去乙醯化成類似B的抗原（acquired B），使血球測試與anti-B反應，造成不吻合。\n❌ (B) 骨髓移植後血型可能轉換，血球與血清測試出現不一致。\n❌ (C) 白血病或Hodgkin's lymphoma可因抗原減弱（如A抗原）造成不吻合。\n📚 出處：AABB Technical Manual，ABO Typing Discrepancies 章節。"
   },
   {
    "n": 77,
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "A血型Rh陰性紅血球，輻射照射過"
    ],
    "a": 1,
-   "exp": "✅ (B) 胎兒輸血需避開母體anti-D（選Rh陰性）及避免與母體A抗體衝突（選O型），且為預防輸血相關移植物抗宿主病（TA-GVHD），須經輻射照射。\n❌ (A) 未輻射照射，胎兒免疫功能未成熟，有TA-GVHD風險。\n❌ (C) A型紅血球可能與母體anti-A（或胎兒血漿中抗體）反應，且未照射。\n❌ (D) A型不適宜，且未照射。\n📚 出處：AABB Technical Manual，Intrauterine/Fetal Transfusion 章節：O Rh-negative、irradiated。"
+   "exp": "✅ (B) 胎兒輸血需避開母體anti-D（選Rh陰性），且胎兒ABO血型常未知，選用不帶A、B抗原的O型紅血球對母體與胎兒皆相容，且為預防輸血相關移植物抗宿主病（TA-GVHD），須經輻射照射。\n❌ (A) 未輻射照射，胎兒免疫功能未成熟，有TA-GVHD風險。\n❌ (C) A型紅血球帶A抗原，胎兒血型未確定時不如O型安全，且未照射，有TA-GVHD風險。\n❌ (D) 雖為Rh陰性且已照射，但A型紅血球帶A抗原，胎兒未必為A型，仍以O型最適合。\n📚 出處：AABB Technical Manual，Intrauterine/Fetal Transfusion 章節：O Rh-negative、irradiated。"
   },
   {
    "n": 79,

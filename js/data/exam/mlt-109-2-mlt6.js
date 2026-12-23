@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt6'] = {
     "Shigella spp."
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Salmonella 在 TSIA 上分解葡萄糖產酸（底層 K 為鹼、斜面 A 為酸，即 K/A），並產生 H2S 使培養基變黑；且可利用 citrate 為唯一碳源，故 citrate (＋)。\n❌ (A) Escherichia coli 之 TSIA 為 A/A、H2S (－)，且 citrate (－)，不符合。\n❌ (B) Klebsiella 之 TSIA 為 A/A、H2S (－)，多數具莢膜呈黏液狀菌落，citrate 可為 (＋) 但無 H2S。\n❌ (D) Shigella 之 TSIA 為 K/A、H2S (－)，且不利用 citrate，故不符合。\n📚 出處：臨床微生物學「TSIA 與 citrate 生化試驗於腸內菌鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
+   "exp": "✅ (C) 說明：Salmonella 在 TSIA 上只發酵葡萄糖、不發酵乳糖與蔗糖（斜面 K 為鹼、底層 A 為酸，即 K/A），並產生 H2S 使培養基變黑；且可利用 citrate 為唯一碳源，故 citrate (＋)。\n❌ (A) Escherichia coli 之 TSIA 為 A/A、H2S (－)，且 citrate (－)，不符合。\n❌ (B) Klebsiella 之 TSIA 為 A/A、H2S (－)，多數具莢膜呈黏液狀菌落，citrate 可為 (＋) 但無 H2S。\n❌ (D) Shigella 之 TSIA 為 K/A、H2S (－)，且不利用 citrate，故不符合。\n📚 出處：臨床微生物學「TSIA 與 citrate 生化試驗於腸內菌鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
   },
   {
    "n": 2,
@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt6'] = {
     "gelatin hydrolysis (－)"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Bordetella parapertussis 具 urease 活性，為 urease (＋)，故 urease (－) 並非其特性。\n❌ (A) Bordetella 為 oxidase (－)，敘述正確。\n❌ (B) Bordetella 不具鞭毛，motility (－)，敘述正確。\n❌ (D) Bordetella 不分解明膠，gelatin hydrolysis (－)，敘述正確。\n📚 出處：臨床微生物學「Bordetella 屬鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Bordetella 章節。"
+   "exp": "✅ (C) 說明：Bordetella parapertussis 具 urease 活性，為 urease (＋)，故 urease (－) 並非其特性。\n❌ (A) B. parapertussis 為 oxidase (－)，敘述正確；B. pertussis 與 B. bronchiseptica 則為 oxidase (＋)，可供鑑別。\n❌ (B) B. parapertussis 不具運動性，motility (－)，敘述正確；同屬的 B. bronchiseptica 則具鞭毛、motility (＋)。\n❌ (D) Bordetella 不分解明膠，gelatin hydrolysis (－)，敘述正確。\n📚 出處：臨床微生物學「Bordetella 屬鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Bordetella 章節。"
   },
   {
    "n": 5,
@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt6'] = {
     "nitrate reduction陽性"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Neisseria cinerea 為氧化酶陽性之革蘭氏陰性雙球菌，此為 Neisseria 屬之共同特徵。\n❌ (A) ONPG 反應陰性；ONPG 陽性為 N. lactamica 之特徵。\n❌ (B) DNase 陰性；DNase 陽性常見於 N. gonorrhoeae（部分菌株）或 Serratia 等，非 N. cinerea。\n❌ (D) nitrate reduction 陰性，可用以區別需還原硝酸鹽之菌種。\n📚 出處：臨床微生物學課本「Neisseria cinerea 生化特性」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Neisseria 章節。"
+   "exp": "✅ (C) 說明：Neisseria cinerea 為氧化酶陽性之革蘭氏陰性雙球菌，此為 Neisseria 屬之共同特徵。\n❌ (A) ONPG 反應陰性；ONPG 陽性為 N. lactamica 之特徵。\n❌ (B) DNase 陰性；DNase 陽性常見於 Moraxella catarrhalis 或 Serratia 等，可與 Neisseria 屬區別，非 N. cinerea。\n❌ (D) nitrate reduction 陰性，可用以區別需還原硝酸鹽之菌種。\n📚 出處：臨床微生物學課本「Neisseria cinerea 生化特性」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Neisseria 章節。"
   },
   {
    "n": 38,
@@ -869,7 +869,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt6'] = {
     "5 × 10⁷ CFU/mL"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：一般需氧菌以培養液稀釋法（broth dilution）進行抗生素藥敏試驗時，標準接種菌量為 5 × 10⁵ CFU/mL（約 0.5 McFarland 稀釋後之最終濃度）。\n❌ (A) 5 × 10⁴ CFU/mL 菌量過低，會導致 MIC 判讀偏高。\n❌ (C) 5 × 10⁶ CFU/mL 菌量過高，會導致 MIC 判讀偏低。\n❌ (D) 5 × 10⁷ CFU/mL 菌量更高，明顯不符標準接種量。\n📚 出處：臨床微生物學「稀釋法藥敏試驗接種菌量」；CLSI M07 broth dilution 規範。"
+   "exp": "✅ (B) 說明：一般需氧菌以培養液稀釋法（broth dilution）進行抗生素藥敏試驗時，標準接種菌量為 5 × 10⁵ CFU/mL（約 0.5 McFarland 稀釋後之最終濃度）。\n❌ (A) 5 × 10⁴ CFU/mL 菌量過低，會導致 MIC 判讀偏低（偽感受性）。\n❌ (C) 5 × 10⁶ CFU/mL 菌量過高，會導致 MIC 判讀偏高（偽抗藥性）。\n❌ (D) 5 × 10⁷ CFU/mL 菌量更高，明顯不符標準接種量。\n📚 出處：臨床微生物學「稀釋法藥敏試驗接種菌量」；CLSI M07 broth dilution 規範。"
   },
   {
    "n": 62,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt6'] = {
     "獲得erm基因"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：erm 基因編碼 rRNA 甲基化酶，使細菌對 macrolide、lincosamide、streptogramin（MLS）產生抗藥性，與 β-lactams 抗藥機制無關，故為本題答案。\n❌ (A) 產生 β-lactamase 水解 β-lactams 為最常見抗藥機制。\n❌ (B) porin 通道改變會減少 β-lactams 進入菌體，屬抗藥機制之一。\n❌ (C) pbp 基因突變使青黴素結合蛋白結構改變，降低 β-lactams 親和力（如 MRSA、PRSP）。\n📚 出處：臨床微生物學「抗菌藥物抗藥機制」章節；Murray, Medical Microbiology, Mechanisms of Resistance to β-lactams。"
+   "exp": "✅ (D) 說明：erm 基因編碼 rRNA 甲基化酶，使細菌對 macrolide、lincosamide、streptogramin（MLS）產生抗藥性，與 β-lactams 抗藥機制無關，故為本題答案。\n❌ (A) 產生 β-lactamase 水解 β-lactams 為最常見抗藥機制。\n❌ (B) porin 通道改變會減少 β-lactams 進入菌體，屬抗藥機制之一。\n❌ (C) pbp 基因突變使青黴素結合蛋白結構改變，降低 β-lactams 親和力（如 PRSP）；MRSA 則是獲得外來 mecA 基因、製造低親和力的 PBP2a。\n📚 出處：臨床微生物學「抗菌藥物抗藥機制」章節；Murray, Medical Microbiology, Mechanisms of Resistance to β-lactams。"
   },
   {
    "n": 73,

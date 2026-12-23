@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
     "左肺下葉（left lung, inferior lobe）"
    ],
    "a": 0,
-   "exp": "✅ (A) 奇靜脈在 T4 高度由後方向前弓過右主支氣管上方注入上腔靜脈，這段主動脈弓狀走行在右肺內側面的上葉造成明顯的「奇靜脈溝」壓跡。\n❌ (B) 左肺內側面的壓跡來自主動脈弓與降主動脈，不是奇靜脈。\n❌ (C) 奇靜脈弓位置高（T4），不會壓在右肺下葉。\n❌ (D) 奇靜脈在脊柱右側走行，完全不接觸左肺下葉。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Ch.4 Thorax（肺的內側面壓跡）；Gray's Anatomy, 42nd ed.。"
+   "exp": "✅ (A) 奇靜脈在 T4 高度由後方向前弓過右主支氣管上方注入上腔靜脈，這段奇靜脈弓在右肺內側面的上葉造成明顯的「奇靜脈溝」壓跡。\n❌ (B) 左肺內側面的壓跡來自主動脈弓與降主動脈，不是奇靜脈。\n❌ (C) 奇靜脈弓位置高（T4），不會壓在右肺下葉。\n❌ (D) 奇靜脈在脊柱右側走行，完全不接觸左肺下葉。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Ch.4 Thorax（肺的內側面壓跡）；Gray's Anatomy, 42nd ed.。"
   },
   {
    "n": 5,
@@ -965,7 +965,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
     "thyroid stimulating hormone（TSH）"
    ],
    "a": 3,
-   "exp": "✅ (D) 促性腺（tropic）激素的定義是「作用在另一個內分泌腺、促使它分泌激素」；促甲狀腺素作用於甲狀腺使其分泌甲狀腺素，是最典型的例子。\n❌ (A) 甲狀腺素是終端作用激素，直接作用在全身組織調節代謝率。\n❌ (B) 類胰島素生長因子-1 由肝臟分泌後作用於生長板等標的組織，不是刺激另一個內分泌腺。\n❌ (C) 前列腺素 E2 是局部作用的旁分泌物質，不屬於促性腺激素。\n📚 出處：Williams Textbook of Endocrinology, 14th ed., Principles of Endocrinology；Guyton and Hall, 14th ed., Ch.75。"
+   "exp": "✅ (D) 促腺（tropic）激素的定義是「作用在另一個內分泌腺、促使它分泌激素」；促甲狀腺素作用於甲狀腺使其分泌甲狀腺素，是最典型的例子。\n❌ (A) 甲狀腺素是終端作用激素，直接作用在全身組織調節代謝率。\n❌ (B) 類胰島素生長因子-1 由肝臟分泌後作用於生長板等標的組織，不是刺激另一個內分泌腺。\n❌ (C) 前列腺素 E2 是局部作用的旁分泌物質，不屬於促腺激素。\n📚 出處：Williams Textbook of Endocrinology, 14th ed., Principles of Endocrinology；Guyton and Hall, 14th ed., Ch.75。"
   },
   {
    "n": 69,
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
     "prolactin"
    ],
    "a": 3,
-   "exp": "✅ (D) 泌乳素負責的是產後「泌乳」（乳汁的製造），與子宮收縮和分娩發動無關；分娩後泌乳素才隨吸吮反射上升。\n❌ (A) 胎兒的下視丘–腦下垂體–腎上腺軸活化（ACTH 上升、皮質醇上升）是啟動分娩的重要訊號之一。\n❌ (B) 催產素作用於子宮平滑肌造成強力收縮，並形成正回饋（Ferguson 反射）。\n❌ (C) 前列腺素促進子宮頸成熟與子宮收縮，臨床上也用於引產。\n📚 出處：Williams Obstetrics, 26th ed., Ch.21 Physiology of Labor；Guyton and Hall, 14th ed., Ch.83。"
+   "exp": "✅ (D) 泌乳素負責的是產後「泌乳」（乳汁的製造），與子宮收縮和分娩發動無關；泌乳素在孕期即持續上升，但泌乳作用受高濃度雌激素與黃體素抑制，產後兩者驟降才開始大量泌乳，並由吸吮反射維持分泌。\n❌ (A) 胎兒的下視丘–腦下垂體–腎上腺軸活化（ACTH 上升、皮質醇上升）是啟動分娩的重要訊號之一。\n❌ (B) 催產素作用於子宮平滑肌造成強力收縮，並形成正回饋（Ferguson 反射）。\n❌ (C) 前列腺素促進子宮頸成熟與子宮收縮，臨床上也用於引產。\n📚 出處：Williams Obstetrics, 26th ed., Ch.21 Physiology of Labor；Guyton and Hall, 14th ed., Ch.83。"
   },
   {
    "n": 72,

@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "methylene blue"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：革蘭氏染色流程為 crystal violet（初染）→ iodine（媒染，與結晶紫形成複合物使染料固著）→ 酒精脫色 → safranin（複染）。iodine 本身不帶色，作用是當媒染劑增加染料與細胞壁的結合力。\n❌ (A) crystal violet 是初級染料（primary stain），負責將所有細菌染成紫色，非媒染劑。\n❌ (B) carbolfuchsin 為 Ziehl-Neelsen 抗酸性染色之主要染料，用於分枝桿菌，與革蘭氏染色無關。\n❌ (D) methylene blue 常用作單染色或作為複染劑，並非媒染劑。\n📚 出處：臨床微生物學「革蘭氏染色原理與試劑」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Gram Stain 章節。"
+   "exp": "✅ (C) 說明：革蘭氏染色流程為 crystal violet（初染）→ iodine（媒染，與結晶紫形成複合物使染料固著）→ 酒精脫色 → safranin（複染）。iodine 溶液呈黃褐色，但在此不是用來染色，作用是當媒染劑，與結晶紫結合成不易被洗出的大型複合物。\n❌ (A) crystal violet 是初級染料（primary stain），負責將所有細菌染成紫色，非媒染劑。\n❌ (B) carbolfuchsin 為 Ziehl-Neelsen 抗酸性染色之主要染料，用於分枝桿菌，與革蘭氏染色無關。\n❌ (D) methylene blue 常用作單染色或作為複染劑，並非媒染劑。\n📚 出處：臨床微生物學「革蘭氏染色原理與試劑」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Gram Stain 章節。"
   },
   {
    "n": 2,
@@ -141,7 +141,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "菌體內含有聚合磷酸鹽組成的異染顆粒"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：白喉桿菌（Corynebacterium diphtheriae）為革蘭氏陽性桿菌，細胞壁不含 mycolic acid，不具抗酸性；mycolic acid 為分枝桿菌與 Nocardia 等的特徵。\n❌ (A) 白喉桿菌為嗜氧、不產芽孢，敘述正確。\n❌ (C) 菌體常呈 V、Y 字型、中國文字型或柵狀排列，為典型形態，敘述正確。\n❌ (D) 具異染顆粒（metachromatic granules，聚合磷酸鹽），可用 Albert 染色等呈現，敘述正確。\n📚 出處：臨床微生物學「Corynebacterium diphtheriae 形態與染色」；Murray, Medical Microbiology, Corynebacterium 章節。"
+   "exp": "✅ (B) 說明：白喉桿菌（Corynebacterium diphtheriae）為革蘭氏陽性桿菌，細胞壁雖含短鏈的 mycolic acid，但不具抗酸性；具部分抗酸性（partially acid-fast）的是 Nocardia 等菌，分枝桿菌則為抗酸性。本選項錯在「具部分抗酸性」。\n❌ (A) 白喉桿菌為嗜氧、不產芽孢，敘述正確。\n❌ (C) 菌體常呈 V、Y 字型、中國文字型或柵狀排列，為典型形態，敘述正確。\n❌ (D) 具異染顆粒（metachromatic granules，聚合磷酸鹽），可用 Albert 染色等呈現，敘述正確。\n📚 出處：臨床微生物學「Corynebacterium diphtheriae 形態與染色」；Murray, Medical Microbiology, Corynebacterium 章節。"
   },
   {
    "n": 10,
@@ -211,7 +211,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "劑量依賴型感受性（dose-dependent susceptibility）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：modified D test 中 E15 無抑制圈、CC2 呈很大的 D 形抑制圈，代表菌株帶有可被 erythromycin 誘導的 erm 基因，使 clindamycin 抗藥性被誘發，屬誘導型抗藥性（iMLSB）。\n❌ (B) 本質性持續表現型（cMLSB）會使 CC2 也無抑制圈或呈小於 D 形的抑制圈，與題述「很大的 D 形抑制圈」不符。\n❌ (C) 若為感受性，E15 應有明顯抑制圈，與題述不符。\n❌ (D) 劑量依賴型感受性通常見於特定抗生素（如 daptomycin），非此 D test 判讀結果。\n📚 出處：臨床微生物學「Modified D test 與 iMLSB 抗藥性判讀」；CLSI M100 葡萄球菌藥敏試驗章節。"
+   "exp": "✅ (A) 說明：modified D test 中 E15 無抑制圈、CC2 呈很大的 D 形抑制圈，代表菌株帶有可被 erythromycin 誘導的 erm 基因，使 clindamycin 抗藥性被誘發，屬誘導型抗藥性（iMLSB）。\n❌ (B) 本質性持續表現型（cMLSB）會使 E15 與 CC2 都抗藥、CC2 也無抑制圈，與題述「很大的 D 形抑制圈」不符。\n❌ (C) 若對 clindamycin 為感受性，即使 E15 無抑制圈（如 msrA 外排機制），CC2 抑制圈仍為完整圓形，靠近 E15 的一側不會變平成 D 形，與題述不符。\n❌ (D) 劑量依賴型感受性通常見於特定抗生素（如 daptomycin），非此 D test 判讀結果。\n📚 出處：臨床微生物學「Modified D test 與 iMLSB 抗藥性判讀」；CLSI M100 葡萄球菌藥敏試驗章節。"
   },
   {
    "n": 15,
@@ -253,7 +253,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "PYR hydrolysis test"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：catalase 陰性、β-溶血之革蘭氏陽性球菌主要為 Streptococcus pyogenes 與 Streptococcus agalactiae。optochin 試驗用於區分肺炎鏈球菌（α溶血），不屬於此類 β 溶血菌之鑑別試驗。\n❌ (A) SXT 感受性試驗可區分 A 群（感受性）與 B 群（抗藥）鏈球菌，常用於此類菌鑑別。\n❌ (C) bacitracin 試驗用於區分 S. pyogenes（感受性）與其他 β 溶血鏈球菌，為常用鑑別。\n❌ (D) PYR 水解試驗可用於辨識 S. pyogenes，為此類菌常用鑑別試驗。\n📚 出處：臨床微生物學「β 溶血性鏈球菌鑑別試驗」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Streptococcus 章節。"
+   "exp": "✅ (B) 說明：catalase 陰性、β-溶血之革蘭氏陽性球菌主要為 Streptococcus pyogenes 與 Streptococcus agalactiae。optochin 試驗用於區分肺炎鏈球菌（α溶血），不屬於此類 β 溶血菌之鑑別試驗。\n❌ (A) SXT 感受性試驗中 A 群與 B 群鏈球菌皆為抗藥，C、F、G 群則為感受性，常與 bacitracin 試驗併用於此類菌鑑別。\n❌ (C) bacitracin 試驗用於區分 S. pyogenes（感受性）與其他 β 溶血鏈球菌，為常用鑑別。\n❌ (D) PYR 水解試驗可用於辨識 S. pyogenes，為此類菌常用鑑別試驗。\n📚 出處：臨床微生物學「β 溶血性鏈球菌鑑別試驗」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Streptococcus 章節。"
   },
   {
    "n": 18,
@@ -323,7 +323,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "通常可形成孢子"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Plesiomonas shigelloides 對 O/129 感受性試驗呈高度敏感，可與 Vibrio 屬區分；不產孢子、具運動性。\n❌ (A) 主要分布於淡水及溫暖水域，並非寒帶海水。\n❌ (C) 可引起腸道感染（腸炎、腹瀉），與生食海鮮或污染水有關。\n❌ (D) 為革蘭氏陰性桿菌，不形成孢子。\n📚 出處：臨床微生物學課本「Plesiomonas shigelloides 鑑定與 O/129 試驗」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Vibrio and Related Species 章節。"
+   "exp": "✅ (B) 說明：Plesiomonas shigelloides 對 O/129 感受性試驗呈高度敏感，可與對 O/129 具抗性的 Aeromonas 屬區分（Vibrio 屬多數也敏感）；不產孢子、具運動性。\n❌ (A) 主要分布於淡水及溫暖水域，並非寒帶海水。\n❌ (C) 可引起腸道感染（腸炎、腹瀉），與生食海鮮或污染水有關。\n❌ (D) 為革蘭氏陰性桿菌，不形成孢子。\n📚 出處：臨床微生物學課本「Plesiomonas shigelloides 鑑定與 O/129 試驗」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Vibrio and Related Species 章節。"
   },
   {
    "n": 23,
@@ -379,7 +379,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "Enterobacter cloacae"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Enterobacter cloacae 於 TSIA 為 K/A（斜面紅、底層黃）且 H2S 陰性；但題目要選「不是 K/A 且不產 H2S」者。Enterobacter cloacae 可醱酵乳糖於斜面，故正確答案為 D。\n❌ (A) Edwardsiella tarda 為 K/A 且產 H2S。\n❌ (B) Proteus mirabilis 為 K/A（部分菌株）且常產 H2S。\n❌ (C) Proteus vulgaris 為 K/A 且產 H2S。\n📚 出處：臨床微生物學課本「Enterobacteriaceae TSIA 反應表」；Mahon & Lehman, Textbook of Diagnostic Microbiology, 腸內菌鑑定章節。"
+   "exp": "✅ (D) 說明：Enterobacter cloacae 可醱酵乳糖與蔗糖，於 TSIA 為 A/A（斜面、底層皆黃）且 H2S 陰性，符合題目「不是 K/A 且不產 H2S」的條件。\n❌ (A) Edwardsiella tarda 為 K/A 且產 H2S。\n❌ (B) Proteus mirabilis 為 K/A（部分菌株）且常產 H2S。\n❌ (C) Proteus vulgaris 會產 H2S，不符題意；因可醱酵蔗糖，在 TSIA 斜面也可能呈酸性（A/A）。\n📚 出處：臨床微生物學課本「Enterobacteriaceae TSIA 反應表」；Mahon & Lehman, Textbook of Diagnostic Microbiology, 腸內菌鑑定章節。"
   },
   {
    "n": 27,
@@ -449,7 +449,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "hematoxylin"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Legionella 革蘭氏染色不易脫色，於 safranin 中加入 carbolfuchsin 可增強對比，使菌體更易觀察。\n❌ (A) HCl 為 acid-fast stain 的脫色劑，非 safranin 添加物。\n❌ (C) periodic acid 用於 PAS 染色，非革蘭氏染色。\n❌ (D) hematoxylin 為組織學染色，非革蘭氏染色之複染劑。\n📚 出處：臨床微生物學課本「Legionella 革蘭氏染色改良法」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Legionella 章節。"
+   "exp": "✅ (B) 說明：Legionella 為革蘭氏陰性菌，但對複染劑 safranin 著色很淡、不易看見，於 safranin 中加入 carbolfuchsin 可加強著色，使菌體更易觀察。\n❌ (A) HCl 為 acid-fast stain 的脫色劑，非 safranin 添加物。\n❌ (C) periodic acid 用於 PAS 染色，非革蘭氏染色。\n❌ (D) hematoxylin 為組織學染色，非革蘭氏染色之複染劑。\n📚 出處：臨床微生物學課本「Legionella 革蘭氏染色改良法」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Legionella 章節。"
   },
   {
    "n": 32,
@@ -659,7 +659,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "Fusobacterium varium"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Fusobacterium varium 對 colistin 與 kanamycin 敏感、但對 vancomycin 具抗性，此抗藥圖譜為鑑別 Fusobacterium 屬（尤其 F. varium）之特徵。\n❌ (A) Bacteroides ovatus 通常對 vancomycin 敏感且對 kanamycin 具抗性。\n❌ (B) Porphyromonas gingivalis 對 vancomycin 敏感。\n❌ (C) Clostridium ramosum 為革蘭氏陽性菌，通常對 vancomycin 敏感。\n📚 出處：臨床微生物學「厭氧菌抗生素鑑別圖譜」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Bacteria 章節。"
+   "exp": "✅ (D) 說明：Fusobacterium varium 對 colistin 與 kanamycin 敏感、但對 vancomycin 具抗性，此抗藥圖譜為鑑別 Fusobacterium 屬（尤其 F. varium）之特徵。\n❌ (A) Bacteroides ovatus 屬 B. fragilis group，對 vancomycin、kanamycin、colistin 三種紙錠皆具抗性。\n❌ (B) Porphyromonas gingivalis 對 vancomycin 敏感。\n❌ (C) Clostridium ramosum 為革蘭氏陽性菌，通常對 vancomycin 敏感。\n📚 出處：臨床微生物學「厭氧菌抗生素鑑別圖譜」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Bacteria 章節。"
   },
   {
    "n": 47,
@@ -757,7 +757,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "β-lactamase產生"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：細菌對 glycopeptides（如 vancomycin）抗藥性主要因細胞壁前驅物改變，如 vanA 基因使前驅物末端改為 D-Ala-D-Lac，使 vancomycin 無法結合。\n❌ (A) RNA polymerase 突變為 rifampin 抗藥機轉。\n❌ (C) PBP 突變為 penicillin 抗藥機轉（如 MRSA 之 mecA）。\n❌ (D) β-lactamase 分解 β-lactam 類，與 glycopeptides 抗藥無關。\n📚 出處：藥理學／微生物學「vancomycin 抗藥機轉（van 基因） 」；Murray, Medical Microbiology, 抗菌藥物章節。"
+   "exp": "✅ (B) 說明：細菌對 glycopeptides（如 vancomycin）抗藥性主要因細胞壁前驅物改變，如 vanA 基因使前驅物末端改為 D-Ala-D-Lac，使 vancomycin 無法結合。\n❌ (A) RNA polymerase 突變為 rifampin 抗藥機轉。\n❌ (C) PBP 改變為 β-lactam 類抗藥機轉（如肺炎鏈球菌的 PBP 變異；MRSA 則是獲得 mecA 基因、製造低親和力的 PBP2a）。\n❌ (D) β-lactamase 分解 β-lactam 類，與 glycopeptides 抗藥無關。\n📚 出處：藥理學／微生物學「vancomycin 抗藥機轉（van 基因） 」；Murray, Medical Microbiology, 抗菌藥物章節。"
   },
   {
    "n": 54,
@@ -911,7 +911,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "大孢子及小孢子之比率隨CO₂濃度而改變"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：黴菌雙形性指同一菌種隨溫度改變形態，典型為在 25℃（室溫）呈菌絲（黴菌型）、在 37℃（人體）呈酵母菌型，如 Histoplasma、Blastomyces、Sporothrix 等致病真菌。\n❌ (A) 雙形性與培養基種類（SDA 或 BHI）無關，關鍵是溫度而非培養基。\n❌ (B) 雙形性講的是菌絲型與酵母型的互換，並非有性孢子與無性孢子之差異。\n❌ (D) 大、小孢子比率改變與 CO2 有關為 Coccidioides 等孢子形成的現象，並非 dimorphism 之定義。\n📚 出處：臨床微生物學「真菌雙形性（thermal dimorphism）」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dimorphic Fungi 章節。"
+   "exp": "✅ (C) 說明：黴菌雙形性指同一菌種隨溫度改變形態，典型為在 25℃（室溫）呈菌絲（黴菌型）、在 37℃（人體）呈酵母菌型，如 Histoplasma、Blastomyces、Sporothrix 等致病真菌。\n❌ (A) 雙形性與培養基種類（SDA 或 BHI）無關，關鍵是溫度而非培養基。\n❌ (B) 雙形性講的是菌絲型與酵母型的互換，並非有性孢子與無性孢子之差異。\n❌ (D) 大、小孢子都是菌絲型所產生的分生孢子，兩者比率的改變不涉及菌絲型與酵母型的轉換，並非 dimorphism 之定義。\n📚 出處：臨床微生物學「真菌雙形性（thermal dimorphism）」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dimorphic Fungi 章節。"
   },
   {
    "n": 65,
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "Legionella spp.－buffered charcoal-yeast extract agar"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Aeromonas 之分離常用 ampicillin-blood agar（含 ampicillin 之血液培養基）或 CIN agar，並非 thiosulfate citrate-bile salts sucrose（TCBS）agar；TCBS 為霍亂弧菌與弧菌屬（Vibrio）之選擇性培養基。\n❌ (A) Gardnerella vaginalis 可用 human blood bilayer Tween（HBT）agar 培養，配對正確。\n❌ (C) E. coli O157:H7 不生長於 sorbitol，故以 MacConkey sorbitol agar 篩檢呈無色菌落，配對正確。\n❌ (D) Legionella 以 buffered charcoal-yeast extract（BCYE）agar 培養，配對正確。\n📚 出處：臨床微生物學「選擇性培養基用途」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Culture Media 章節。"
+   "exp": "✅ (B) 說明：Aeromonas 之分離常用 ampicillin-blood agar（含 ampicillin 之血液培養基）或 CIN agar，並非 thiosulfate citrate-bile salts sucrose（TCBS）agar；TCBS 為霍亂弧菌與弧菌屬（Vibrio）之選擇性培養基。\n❌ (A) Gardnerella vaginalis 可用 human blood bilayer Tween（HBT）agar 培養，配對正確。\n❌ (C) E. coli O157:H7 不發酵 sorbitol，故以 MacConkey sorbitol agar 篩檢呈無色菌落，配對正確。\n❌ (D) Legionella 以 buffered charcoal-yeast extract（BCYE）agar 培養，配對正確。\n📚 出處：臨床微生物學「選擇性培養基用途」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Culture Media 章節。"
   },
   {
    "n": 76,

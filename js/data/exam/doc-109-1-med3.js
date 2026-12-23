@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med3'] = {
     "rifampin, ethambutol及streptomycin抗藥，但isoniazid敏感"
    ],
    "a": 2,
-   "exp": "✅ (C) 多重抗藥性結核病的定義是「至少同時對 isoniazid 與 rifampin 抗藥」，不論對其他藥物是否敏感；本選項正好符合。\n❌ (A) 只對 isoniazid 與 streptomycin 抗藥，rifampin 仍敏感，屬單／多重抗藥但不是 MDR。\n❌ (B) rifampin 敏感，不符合定義（雖然三種藥抗藥，看起來嚴重）。\n❌ (D) isoniazid 敏感，只有 rifampin 抗藥，屬於「rifampin 抗藥性結核（RR-TB）」，治療上比照 MDR 處理，但定義上不是 MDR。\n📚 出處：WHO Consolidated Guidelines on Tuberculosis, Module 4: Treatment—Drug-Resistant Tuberculosis Treatment（2020）；Harrison's Principles of Internal Medicine, 21st ed., Ch. Tuberculosis。"
+   "exp": "✅ (C) 多重抗藥性結核病的定義是「至少同時對 isoniazid 與 rifampin 抗藥」，不論對其他藥物是否敏感；本選項正好符合。\n❌ (A) 只對 isoniazid 與 streptomycin 抗藥，rifampin 仍敏感，屬於對多種藥物抗藥（poly-drug resistance），不是多重抗藥性結核（MDR）。\n❌ (B) rifampin 敏感，不符合定義（雖然三種藥抗藥，看起來嚴重）。\n❌ (D) isoniazid 敏感，只有 rifampin 抗藥，屬於「rifampin 抗藥性結核（RR-TB）」，治療上比照 MDR 處理，但定義上不是 MDR。\n📚 出處：WHO Consolidated Guidelines on Tuberculosis, Module 4: Treatment—Drug-Resistant Tuberculosis Treatment（2020）；Harrison's Principles of Internal Medicine, 21st ed., Ch. Tuberculosis。"
   },
   {
    "n": 49,
@@ -1070,7 +1070,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med3'] = {
     "肺動脈栓塞（pulmonary embolism）"
    ],
    "a": 0,
-   "exp": "✅ (A) 50 歲男性有胸痛與咳嗽，影像顯示肺野內邊緣不規則、帶毛刺的實質腫塊，最符合的診斷是肺癌；此年齡層出現持續症狀合併孤立性肺腫塊，一律先當惡性處理並安排組織診斷。\n❌ (B) 侷限性肋膜積液貼著胸壁呈鈍角、邊界光滑，隨體位改變，形態與腫塊不同。\n❌ (C) 葉間積液沿葉間裂呈梭形（假腫瘤），常見於心衰竭病人並在利尿後消失。\n❌ (D) 肺動脈栓塞的胸部 X 光多半正常或只有非特異變化，診斷靠電腦斷層肺動脈攝影。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Neoplasms of the Lung。",
+   "exp": "✅ (A) 50 歲男性有胸痛與咳嗽，影像顯示左肺門旁有一顆邊界清楚、呈分葉狀的大型實質腫塊，最符合的診斷是肺癌；此年齡層出現持續症狀合併孤立性肺腫塊，一律先當惡性處理並安排組織診斷。\n❌ (B) 侷限性肋膜積液貼著胸壁呈鈍角、邊界光滑，隨體位改變，形態與腫塊不同。\n❌ (C) 葉間積液沿葉間裂呈梭形（假腫瘤），常見於心衰竭病人並在利尿後消失。\n❌ (D) 肺動脈栓塞的胸部 X 光多半正常或只有非特異變化，診斷靠電腦斷層肺動脈攝影。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Neoplasms of the Lung。",
    "fig": "img/q/109020_302_11_75.webp"
   },
   {
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med3'] = {
     "陳先生的成年長子"
    ],
    "a": 0,
-   "exp": "✅ (A) 病人在意識清楚時已依法立下委任書指定王先生為醫療委任代理人，並明確表示不要告知家人；醫療委任代理人在病人昏迷後即代為表達意願、簽署不施行心肺復甦術同意書，其地位優先於最近親屬，醫療團隊應與他討論。\n❌ (B) 陳太太雖為配偶，但病人已指定代理人並明示不告知家人，逕行告知反而侵害病人隱私與自主權。\n❌ (C) 父母同屬最近親屬，順位在有效的醫療委任代理人之後。\n❌ (D) 成年子女同理，不能越過病人自己指定的代理人。\n📚 出處：安寧緩和醫療條例第 4 條至第 7 條（意願人、醫療委任代理人與同意書）；病人自主權利法第 10 條（醫療委任代理人之權限）。"
+   "exp": "✅ (A) 病人在意識清楚時已依法立下委任書指定王先生為醫療委任代理人，並明確表示不要告知家人；醫療委任代理人在病人昏迷後即代為表達意願、代為簽署不施行心肺復甦術的意願書（同意書則是沒有意願書時由最近親屬出具），其地位優先於最近親屬，醫療團隊應與他討論。\n❌ (B) 陳太太雖為配偶，但病人已指定代理人並明示不告知家人，逕行告知反而侵害病人隱私與自主權。\n❌ (C) 父母同屬最近親屬，順位在有效的醫療委任代理人之後。\n❌ (D) 成年子女同理，不能越過病人自己指定的代理人。\n📚 出處：安寧緩和醫療條例第 4 條至第 7 條（意願人、醫療委任代理人與同意書）；病人自主權利法第 10 條（醫療委任代理人之權限）。"
   },
   {
    "n": 80,

@@ -1385,7 +1385,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
     "第四型"
    ],
    "a": 0,
-   "exp": "✅ (A) 成骨不全症是第一型膠原蛋白（COL1A1／COL1A2）的質或量異常；第一型膠原是骨骼、皮膚、鞏膜與牙本質的主要成分，因此臨床上出現易碎骨、藍鞏膜、牙齒發育不全與聽力障礙。\n❌ (B) 第二型膠原的缺陷造成軟骨發育不良症候群（如 Stickler 症候群、軟骨發育不全的一部分）。\n❌ (C) 第三型膠原缺陷造成血管型 Ehlers-Danlos 症候群。\n❌ (D) 第四型膠原缺陷造成 Alport 症候群（腎絲球基底膜病變）。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch.26 Bones, Joints, and Soft Tissue Tumors；Thompson & Thompson Genetics in Medicine, 9th ed.。"
+   "exp": "✅ (A) 成骨不全症是第一型膠原蛋白（COL1A1／COL1A2）的質或量異常；第一型膠原是骨骼、皮膚、鞏膜與牙本質的主要成分，因此臨床上出現易碎骨、藍鞏膜、牙齒發育不全與聽力障礙。\n❌ (B) 第二型膠原的缺陷造成軟骨發育不良症候群（如 Stickler 症候群、先天性脊椎骨骺發育不良）；常見的軟骨發育不全（achondroplasia）則是 FGFR3 突變，不是膠原缺陷。\n❌ (C) 第三型膠原缺陷造成血管型 Ehlers-Danlos 症候群。\n❌ (D) 第四型膠原缺陷造成 Alport 症候群（腎絲球基底膜病變）。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch.26 Bones, Joints, and Soft Tissue Tumors；Thompson & Thompson Genetics in Medicine, 9th ed.。"
   },
   {
    "n": 99,

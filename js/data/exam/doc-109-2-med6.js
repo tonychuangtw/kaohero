@@ -1045,7 +1045,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
     "臂橈肌部分斷裂（partial tear of brachioradialis muscle）"
    ],
    "a": 1,
-   "exp": "✅ (B) 疼痛位置在肘關節橈側（外上髁），超音波在總伸肌腱起點看到肌腱增厚、回音減低甚至鈣化，彩色杜卜勒顯示新生血管訊號增加，是典型的網球肘（外上髁病變／總伸肌腱病）。\n❌ (A) 高爾夫球肘是內上髁的總屈肌腱病變，位置在尺側，與本例的橈側疼痛相反。\n❌ (C) 橈側側副韌帶位於總伸肌腱深層，單純部分斷裂會表現為韌帶纖維中斷與外翻不穩定，且較少出現總伸肌腱本體的新生血管變化。\n❌ (D) 臂橈肌屬於肌腹，其部分斷裂通常有明確外傷史、表現為肌腹內血腫，位置也偏前臂近端而非外上髁。\n📚 出處：Jacobson JA, Fundamentals of Musculoskeletal Ultrasound, 3rd ed., Ch. Elbow；Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch. Upper Limb Musculoskeletal Disorders。",
+   "exp": "✅ (B) 疼痛位置在肘關節橈側（外上髁），超音波在總伸肌腱起點看到肌腱增厚、回音減低甚至鈣化，彩色杜卜勒顯示新生血管訊號增加，是典型的網球肘（外上髁病變／總伸肌腱病）。\n❌ (A) 高爾夫球肘是內上髁的總屈肌腱病變，位置在尺側，與本例的橈側疼痛相反。\n❌ (C) 橈側側副韌帶位於總伸肌腱深層，單純部分斷裂會表現為韌帶纖維中斷與內翻（varus）不穩定，且較少出現總伸肌腱本體的新生血管變化。\n❌ (D) 臂橈肌屬於肌腹，其部分斷裂通常有明確外傷史、表現為肌腹內血腫，位置也偏前臂近端而非外上髁。\n📚 出處：Jacobson JA, Fundamentals of Musculoskeletal Ultrasound, 3rd ed., Ch. Elbow；Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch. Upper Limb Musculoskeletal Disorders。",
    "fig": "img/q/109080_302_44_73.webp"
   },
   {

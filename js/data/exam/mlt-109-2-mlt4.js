@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt4'] = {
     "敏感性高（約80%），但專一性較差（約30%）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Weil-Felix test 的敏感性與專一性皆不佳（敏感度約 30～70%、專一性低），並非敏感度高達 80%，故敘述錯誤。\n❌ (A) 此試驗確實用於輔助診斷立克次體引起的斑疹傷寒與斑疹熱。\n❌ (B) 原理為細菌凝集反應（bacterial agglutination），觀察 Proteus 抗原與病人血清的凝集。\n❌ (C) 使用奇異變形桿菌（Proteus vulgaris OX19、OX2、OXK）菌株抗原，屬交叉反應抗原。\n📚 出處：Murray Medical Microbiology 立克次體章節（Weil-Felix reaction）；臨床微生物檢驗學血清學診斷篇。"
+   "exp": "✅ (D) 說明：Weil-Felix test 的敏感性與專一性皆不佳（敏感度約 30～70%、專一性低），並非敏感度高達 80%，故敘述錯誤。\n❌ (A) 此試驗確實用於輔助診斷立克次體引起的斑疹傷寒與斑疹熱。\n❌ (B) 原理為細菌凝集反應（bacterial agglutination），觀察 Proteus 抗原與病人血清的凝集。\n❌ (C) 使用變形桿菌（普通變形桿菌 Proteus vulgaris OX19、OX2 與奇異變形桿菌 Proteus mirabilis OXK）菌株抗原，屬交叉反應抗原。\n📚 出處：Murray Medical Microbiology 立克次體章節（Weil-Felix reaction）；臨床微生物檢驗學血清學診斷篇。"
   },
   {
    "n": 23,
@@ -489,7 +489,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt4'] = {
     "B細胞有Bruton's tyrosine kinase（Btk）缺陷"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：X-linked agammaglobulinemia（Bruton 氏）因 Btk 缺陷使 B 細胞發育停滯於 pro-B 階段，骨髓中仍可見 pro-B 細胞但缺少 pre-B 與成熟 B 細胞，故「骨髓缺少 pre-B 細胞」需補述 pro-B 仍在，此敘述最不精確而為錯誤。\n❌ (A) 因 B 細胞成熟受阻，淋巴組織缺乏漿細胞，敘述正確。\n❌ (C) 漿細胞缺乏導致血漿中免疫球蛋白（尤其 IgG）顯著降低，敘述正確。\n❌ (D) 致病機轉為 Btk（Bruton's tyrosine kinase）基因突變，敘述正確。\n📚 出處：Abbas Cellular and Molecular Immunology 原發性免疫缺陷章節；Janeway's Immunobiology B 細胞發育與免疫缺陷疾病章節。"
+   "exp": "✅ (B) 說明：X-linked agammaglobulinemia（Bruton 氏）因 Btk 缺陷使 pre-B 細胞受體訊號無法傳遞，B 細胞發育停滯於 pre-B 階段，骨髓中仍可見 pre-B 細胞，缺少的是其後的成熟 B 細胞與漿細胞，故「骨髓缺少 pre-B 細胞」敘述錯誤。\n❌ (A) 因 B 細胞成熟受阻，淋巴組織缺乏漿細胞，敘述正確。\n❌ (C) 漿細胞缺乏導致血漿中免疫球蛋白（尤其 IgG）顯著降低，敘述正確。\n❌ (D) 致病機轉為 Btk（Bruton's tyrosine kinase）基因突變，敘述正確。\n📚 出處：Abbas Cellular and Molecular Immunology 原發性免疫缺陷章節；Janeway's Immunobiology B 細胞發育與免疫缺陷疾病章節。"
   },
   {
    "n": 35,
@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt4'] = {
     "4和5"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Ouchterlony 雙向擴散中，來自相同來源的檢體所含抗原相同，會與中央抗血清在等距離處形成完全融合（identity）的沉澱線，由圖示知 1 與 2 呈完全融合線，最可能同源。\n❌ (B) 3 與 4 在圖中呈交叉或部分融合（non-identity/partial identity），抗原不完全相同。\n❌ (C) 5 與 6 呈交叉沉澱線，代表抗原不同，非同源。\n❌ (D) 4 與 5 沉澱線互不融合，抗原相異，非同源。\n📚 出處：臨床血清免疫學檢驗技術免疫擴散試驗章節（Ouchterlony double diffusion 之 identity/non-identity 判讀）；Janeway's Immunobiology 抗原抗體反應章節。",
+   "exp": "✅ (A) 說明：Ouchterlony 雙向擴散中，中央孔 C 為混合蛋白抗原，周圍檢體所含抗體若辨識相同抗原，相鄰兩孔的沉澱線會完全融合（identity）；由圖示知 1 與 2 的兩條沉澱線皆彼此相連融合，最可能同源。\n❌ (B) 3 只有一條短沉澱線，4 有兩條平行沉澱線，線數不同且未呈完全融合，反應型態不同，非同源。\n❌ (C) 5 與 6 和中央孔之間都沒有可見的沉澱線，沒有融合線可支持兩者同源。\n❌ (D) 4 有兩條沉澱線，5 沒有沉澱線，反應結果不同，非同源。\n📚 出處：臨床血清免疫學檢驗技術免疫擴散試驗章節（Ouchterlony double diffusion 之 identity/non-identity 判讀）；Janeway's Immunobiology 抗原抗體反應章節。",
    "fig": "img/q/109100_308_66_40.webp"
   },
   {
@@ -1122,7 +1122,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt4'] = {
     "Culicoides spp."
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：日本腦炎病毒在亞洲的主要傳播媒介為三斑家蚊（Culex tritaeniorhynchus），病毒以豬為增幅宿主、鳥類為保毒宿主，經蚊媒傳給人。\n❌ (A) Culex annulirostris 是澳洲地區 Murray Valley 腦炎等病毒的主要媒介，非日本腦炎主要媒介。\n❌ (B) Aedes aegypti（埃及斑蚊）為登革熱、黃熱病、茲卡的主要媒介。\n❌ (D) Culicoides（台灣鋏蠓）為傳播牛流行熱等病毒的媒介，非日本腦炎媒介。\n📚 出處：Murray《Medical Microbiology》Flaviviridae 章節 Japanese encephalitis virus 流行病學；台灣疾管署日本腦炎介紹。"
+   "exp": "✅ (C) 說明：日本腦炎病毒在亞洲的主要傳播媒介為三斑家蚊（Culex tritaeniorhynchus），病毒以豬為增幅宿主、鳥類為保毒宿主，經蚊媒傳給人。\n❌ (A) Culex annulirostris 是澳洲地區 Murray Valley 腦炎等病毒的主要媒介，非日本腦炎主要媒介。\n❌ (B) Aedes aegypti（埃及斑蚊）為登革熱、黃熱病、茲卡的主要媒介。\n❌ (D) Culicoides（庫蠓）為傳播牛流行熱等病毒的媒介，非日本腦炎媒介。\n📚 出處：Murray《Medical Microbiology》Flaviviridae 章節 Japanese encephalitis virus 流行病學；台灣疾管署日本腦炎介紹。"
   },
   {
    "n": 80,

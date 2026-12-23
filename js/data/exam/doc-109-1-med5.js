@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med5'] = {
     "患者常合併膿胸和急性縱膈腔炎"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯的是這一項：食道破裂是外科急症，一旦確診原則上就要手術（一期修補加引流、必要時食道切除或分流），只有極少數侷限、無敗血症且引流良好的破裂才適合保守治療；把手術說成「非必要」並不成立。\n❌ (A) 超過 24 小時才診斷者縱膈腔與胸腔已被消化液與細菌嚴重污染，死亡率常超過 50%，敘述正確。\n❌ (B) 空氣經破口進入縱膈與頸部軟組織，頸部與胸壁可摸到皮下氣腫（Hamman 徵象），敘述正確。\n❌ (D) 常併發膿胸與急性縱膈腔炎，是死亡率高的主因，敘述正確。\n📚 出處：Sabiston Textbook of Surgery, 21st ed., Ch. Esophagus（Esophageal perforation）。"
+   "exp": "✅ (C) 錯的是這一項：食道破裂是外科急症，一旦確診原則上就要手術（一期修補加引流、必要時食道切除或分流），只有極少數侷限、無敗血症且引流良好的破裂才適合保守治療；把手術說成「非必要」並不成立。\n❌ (A) 超過 24 小時才診斷者縱膈腔與胸腔已被消化液與細菌嚴重污染，死亡率常超過 50%，敘述正確。\n❌ (B) 空氣經破口進入縱膈與頸部軟組織，頸部與胸壁可摸到皮下氣腫（捻髮感）；縱膈氣腫時還可能在心前區聽到與心跳同步的壓輾音（Hamman 徵象），敘述正確。\n❌ (D) 常併發膿胸與急性縱膈腔炎，是死亡率高的主因，敘述正確。\n📚 出處：Sabiston Textbook of Surgery, 21st ed., Ch. Esophagus（Esophageal perforation）。"
   },
   {
    "n": 22,
@@ -882,7 +882,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med5'] = {
     "股骨頭部的壞死範圍達80%"
    ],
    "a": 2,
-   "exp": "✅ (C) 發病年齡「小於 5 歲」其實是預後「良好」的因子——年幼者剩餘的塑形與重塑時間長，股骨頭有機會重新塑形成球形；預後差的是 8 歲以後才發病。\n❌ (A) 股骨頭外側的透亮區（Gage 徵象、骨骺外側鈣化）是 Catterall 列出的「頭部危險徵象」之一。\n❌ (B) 生長板呈水平走向代表股骨頭外移與剪力增加，也是危險徵象。\n❌ (D) 壞死範圍愈大（Catterall 第三、四群，達 75～100%）預後愈差。\n📚 出處：Campbell's Operative Orthopaedics, 14th ed., Ch. Osteochondrosis or Epiphysitis（Legg-Calvé-Perthes disease；Catterall head-at-risk signs）。"
+   "exp": "✅ (C) 發病年齡「小於 5 歲」其實是預後「良好」的因子——年幼者剩餘的塑形與重塑時間長，股骨頭有機會重新塑形成球形；預後差的是 8 歲以後才發病。\n❌ (A) 股骨頭外側的 V 形透亮區（Gage 徵象）是 Catterall 列出的「頭部危險徵象」之一；骨骺外側鈣化則是另一項危險徵象。\n❌ (B) 生長板呈水平走向代表股骨頭外移與剪力增加，也是危險徵象。\n❌ (D) 壞死範圍愈大（Catterall 第三、四群，達 75～100%）預後愈差。\n📚 出處：Campbell's Operative Orthopaedics, 14th ed., Ch. Osteochondrosis or Epiphysitis（Legg-Calvé-Perthes disease；Catterall head-at-risk signs）。"
   },
   {
    "n": 63,
@@ -980,7 +980,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med5'] = {
     "症狀通常是在膀胱脹尿時引起，因此膀胱容積逐漸縮小，病人變得相當頻尿"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯的是這一項：間質性膀胱炎（膀胱疼痛症候群）的尿液常規通常「正常」——沒有膿尿也沒有細菌，這正是它與感染性膀胱炎的關鍵區別；它是排除性診斷，出現血尿與膿尿反而要先找感染、結石或膀胱癌。\n❌ (A) 好發於 40 歲以上女性，男女比約 5:1，敘述正確。\n❌ (C) 典型症狀是頻尿、夜尿、急尿與恥骨上或骨盆疼痛，敘述正確。\n❌ (D) 疼痛隨膀胱脹尿而加重、排尿後緩解，久而久之膀胱容量縮小、頻尿更嚴重，敘述正確。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed., Ch. Bladder Pain Syndrome（Interstitial Cystitis）；AUA Guideline on Interstitial Cystitis／Bladder Pain Syndrome。"
+   "exp": "✅ (B) 錯的是這一項：間質性膀胱炎（膀胱疼痛症候群）的尿液常規通常「正常」——沒有膿尿也沒有細菌，這正是它與感染性膀胱炎的關鍵區別；它是排除性診斷，出現血尿與膿尿反而要先找感染、結石或膀胱癌。\n❌ (A) 好發於 40 歲以上女性，女男比約 5:1，敘述正確。\n❌ (C) 典型症狀是頻尿、夜尿、急尿與恥骨上或骨盆疼痛，敘述正確。\n❌ (D) 疼痛隨膀胱脹尿而加重、排尿後緩解，久而久之膀胱容量縮小、頻尿更嚴重，敘述正確。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed., Ch. Bladder Pain Syndrome（Interstitial Cystitis）；AUA Guideline on Interstitial Cystitis／Bladder Pain Syndrome。"
   },
   {
    "n": 70,

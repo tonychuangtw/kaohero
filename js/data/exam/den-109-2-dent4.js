@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
     "後上齒槽神經（posterior superior alveolar nerve）"
    ],
    "a": 1,
-   "exp": "✅ (B) 下齒槽神經阻斷麻醉的注射深度大、且針尖鄰近下齒槽動靜脈，是所有牙科麻醉中血管內注射（正倒抽陽性）發生率最高的一種。\n❌ (A) 頦神經阻斷位置表淺，血管內注射機會低。\n❌ (C) 前上齒槽神經（門齒神經）注射同樣位置表淺。\n❌ (D) 後上齒槽神經注射雖有翼靜脈叢造成血腫的風險，但正倒抽陽性率仍低於下齒槽神經阻斷。\n📚 出處：Malamed, Handbook of Local Anesthesia，注射技術章節"
+   "exp": "✅ (B) 下齒槽神經阻斷麻醉的注射深度大、且針尖鄰近下齒槽動靜脈，是所有牙科麻醉中血管內注射（正倒抽陽性）發生率最高的一種。\n❌ (A) 頦神經阻斷位置表淺，血管內注射機會低。\n❌ (C) 前上齒槽神經注射同樣位置表淺。\n❌ (D) 後上齒槽神經注射雖有翼靜脈叢造成血腫的風險，但正倒抽陽性率仍低於下齒槽神經阻斷。\n📚 出處：Malamed, Handbook of Local Anesthesia，注射技術章節"
   },
   {
    "n": 8,
@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
     "心肌梗塞（myocardial infarction）"
    ],
    "a": 1,
-   "exp": "✅ (B) 毛地黃是強心配醣體，主要用於鬱血性心衰竭（增強心肌收縮力）與心房顫動的心律控制。\n❌ (A) 糖尿病使用的是胰島素或口服降血糖藥。\n❌ (C) 腎上腺功能不足需補充類固醇。\n❌ (D) 心肌梗塞的用藥以抗血小板藥、β 阻斷劑與他汀類為主，毛地黃反而可能增加缺血心肌的耗氧。\n📚 出處：Little and Falace's Dental Management of the Medically Compromised Patient，心血管疾病章節"
+   "exp": "✅ (B) 毛地黃是強心配醣體，主要用於鬱血性心衰竭（增強心肌收縮力）與心房顫動的心室速率控制。\n❌ (A) 糖尿病使用的是胰島素或口服降血糖藥。\n❌ (C) 腎上腺功能不足需補充類固醇。\n❌ (D) 心肌梗塞的用藥以抗血小板藥、β 阻斷劑與他汀類為主，毛地黃反而可能增加缺血心肌的耗氧。\n📚 出處：Little and Falace's Dental Management of the Medically Compromised Patient，心血管疾病章節"
   },
   {
    "n": 49,

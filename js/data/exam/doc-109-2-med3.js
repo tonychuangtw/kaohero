@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
     "有房室傳導阻滯（atrioventricular block）"
    ],
    "a": 3,
-   "exp": "✅ (D) 心跳 48 次／分加上心電圖上 P 波與 QRS 的關係異常（PR 間期延長或 P 波與 QRS 各走各的），代表傳導阻滯；病人的疲倦、運動耐受不良與胸悶，正是心搏過慢造成心輸出量不足的表現，需評估是否植入心律調節器。\n❌ (A) 竇性心搏過緩每個 P 波後面都有 QRS 且 PR 間期固定正常，與圖不符。\n❌ (B) 圖上沒有 QTc 延長的證據，且 QTc 延長不會造成這些症狀。\n❌ (C) 左心室肥厚看的是電壓標準（如 Sokolow-Lyon），與心搏過慢無關。\n📚 出處：Braunwald's Heart Disease, 12th ed., Bradyarrhythmias and Atrioventricular Block；ACC/AHA/HRS《Guideline on the Evaluation and Management of Patients With Bradycardia》(2018)。",
+   "exp": "✅ (D) 心電圖上 P 波規則出現，但每兩個 P 波只有一個能傳到心室：QRS 前有一個 P 波（PR 間期固定），T 波後面還有一個沒有 QRS 跟隨的 P 波，這是 2:1 房室傳導阻滯；病人的疲倦、運動耐受不良與胸悶，正是心搏過慢造成心輸出量不足的表現，需評估是否植入心律調節器。\n❌ (A) 竇性心搏過緩每個 P 波後面都有 QRS 且 PR 間期固定正常，與圖不符。\n❌ (B) 圖上沒有 QTc 延長的證據，且 QTc 延長不會造成這些症狀。\n❌ (C) 左心室肥厚看的是電壓標準（如 Sokolow-Lyon），與心搏過慢無關。\n📚 出處：Braunwald's Heart Disease, 12th ed., Bradyarrhythmias and Atrioventricular Block；ACC/AHA/HRS《Guideline on the Evaluation and Management of Patients With Bradycardia》(2018)。",
    "fig": "img/q/109080_302_11_9.webp"
   },
   {
@@ -267,7 +267,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
     "個案4可以是B型肝炎疫苗注射後或是假陽性"
    ],
    "a": 2,
-   "exp": "✅ (C) 這一句錯了：表面抗原陰性、核心抗體與表面抗體陽性代表過去感染已恢復，但「潛伏感染（occult HBV infection）」仍然存在——肝細胞核內的 cccDNA 不會消失，在免疫抑制（如化療、使用 rituximab）時可能再活化，因此不能說「不可能偵測到病毒」。\n❌ (A) 這一句是對的：表面抗原陽性、e 抗原陰性、e 抗體陽性，可以是 e 抗原陰性慢性肝炎或急性感染後期。\n❌ (B) 這一句是對的：只要表面抗原持續陽性超過六個月就是慢性帶原。\n❌ (D) 這一句是對的：單獨表面抗體陽性可以是疫苗接種後的免疫，也可能是低效價的偽陽性。\n📚 出處：AASLD《Hepatitis B Guidance》(2018)；Mandell, Douglas, and Bennett's, 9th ed., Hepatitis B Virus（occult HBV infection）。",
+   "exp": "✅ (C) 這一句錯了：個案 3 的表面抗原與表面抗體都是陰性，只有核心抗體 IgG 與 e 抗體陽性，可能是過去感染後表面抗體效價已消退，也可能是「潛伏感染（occult HBV infection）」，血中或肝臟仍可能測得低量 HBV DNA——肝細胞核內的 cccDNA 不會消失，在免疫抑制（如化療、使用 rituximab）時可能再活化，因此不能說「不可能偵測到病毒」。\n❌ (A) 這一句是對的：表面抗原陽性、e 抗原陰性、e 抗體陽性，可以是 e 抗原陰性慢性肝炎或急性感染後期。\n❌ (B) 這一句是對的：只要表面抗原持續陽性超過六個月就是慢性帶原。\n❌ (D) 這一句是對的：單獨表面抗體陽性可以是疫苗接種後的免疫，也可能是低效價的偽陽性。\n📚 出處：AASLD《Hepatitis B Guidance》(2018)；Mandell, Douglas, and Bennett's, 9th ed., Hepatitis B Virus（occult HBV infection）。",
    "fig": "img/q/109080_302_11_18.webp"
   },
   {
@@ -660,7 +660,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
     "左下葉大葉性肺炎"
    ],
    "a": 3,
-   "exp": "✅ (D) 在周邊肺野聽到「支氣管音」是肺實質實變（consolidation）的標誌——實變的肺組織把中央氣道的聲音直接傳導出來；再加上發燒、咳嗽與胸痛，最符合大葉性肺炎。\n❌ (A) 肋膜積水的聽診是呼吸音「減弱或消失」，叩診濁音。\n❌ (B) 氣胸同樣是呼吸音減弱，叩診呈鼓音。\n❌ (C) 肺水腫聽到的是兩側肺底的濕囉音，不是單側支氣管音。\n📚 出處：Bates' Guide to Physical Examination, 13th ed., The Thorax and Lungs；Harrison's Principles of Internal Medicine, 21st ed., Pneumonia。"
+   "exp": "✅ (D) 在周邊肺野聽到「支氣管音」是肺實質實變（consolidation）的標誌——實變的肺組織把中央氣道的聲音直接傳導出來；再加上胸痛、咳嗽與呼吸困難，最符合大葉性肺炎。\n❌ (A) 肋膜積水的聽診是呼吸音「減弱或消失」，叩診濁音。\n❌ (B) 氣胸同樣是呼吸音減弱，叩診呈鼓音。\n❌ (C) 肺水腫聽到的是兩側肺底的濕囉音，不是單側支氣管音。\n📚 出處：Bates' Guide to Physical Examination, 13th ed., The Thorax and Lungs；Harrison's Principles of Internal Medicine, 21st ed., Pneumonia。"
   },
   {
    "n": 47,

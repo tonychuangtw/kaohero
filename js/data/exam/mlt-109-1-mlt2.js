@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
     "①②④⑤"
    ],
    "a": 3,
-   "exp": "✅ (D) 紅血球膜水平支架（horizontal lattice）由 spectrin、actin、protein 4.1 與 adducin 構成，並以 protein 4.1 連結 spectrin-actin；②ankyrin 與 ⑦protein 4.2 屬垂直連結（vertical）相關蛋白，故含 ①②④⑤ 的選項為正確組合。\n❌ (A) ③band 3 與 ⑦protein 4.2 屬垂直支架成分，非水平支架。\n❌ (B) ②ankyrin 與 ⑥glycophorin 為垂直連結及跨膜蛋白，非水平支架。\n❌ (C) ③band 3、⑥glycophorin、⑦protein 4.2 皆非水平支架主要成分。\n📚 出處：Wintrobe's Clinical Hematology 紅血球膜結構章節；spectrin-actin-protein 4.1 水平網狀結構。"
+   "exp": "✅ (D) 紅血球膜水平支架（horizontal lattice）是膜內側的周邊骨架蛋白網，由 spectrin、actin、protein 4.1 等構成，並以 protein 4.1 連結 spectrin-actin；ankyrin 同為膜內側的骨架蛋白，結合在 spectrin 上並把骨架錨定到 band 3，本題將它一併列入（有些教科書則把 ankyrin 歸在垂直連結），故 ①②④⑤ 為正確組合。\n❌ (A) ③band 3 與 ⑦protein 4.2 屬垂直支架成分，非水平支架。\n❌ (B) ⑥glycophorin 為跨膜蛋白，非水平支架，且此組合漏掉最主要的 ①spectrin 與 ④actin。\n❌ (C) ③band 3、⑥glycophorin、⑦protein 4.2 皆非水平支架主要成分。\n📚 出處：Wintrobe's Clinical Hematology 紅血球膜結構章節；spectrin-actin-protein 4.1 水平網狀結構。"
   },
   {
    "n": 7,
@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
     "Mitochondria"
    ],
    "a": 3,
-   "exp": "✅ (D) Protoporphyrin 的合成主要在粒線體（mitochondria）中進行，其中 ALA synthase 與 ferrochelatase 皆位於粒線體，最後 ferrochelatase 於粒線體將 Fe2+ 嵌入 protoporphyrin IX 形成 heme。\n❌ (A) 內質網參與部分中間步驟，但非主要合成位置。\n❌ (B) 高基氏體不參與 heme 合成。\n❌ (C) 溶酶體與 heme 合成無關。\n📚 出處：Harper's Biochemistry 血基質（heme）合成章節；ferrochelatase 位於粒線體。"
+   "exp": "✅ (D) Protoporphyrin 的合成主要在粒線體（mitochondria）中進行，其中 ALA synthase 與 ferrochelatase 皆位於粒線體，最後 ferrochelatase 於粒線體將 Fe2+ 嵌入 protoporphyrin IX 形成 heme。\n❌ (A) heme 合成的中間步驟在細胞質液（cytosol）進行，並非在內質網，內質網不是 protoporphyrin 的合成位置。\n❌ (B) 高基氏體不參與 heme 合成。\n❌ (C) 溶酶體與 heme 合成無關。\n📚 出處：Harper's Biochemistry 血基質（heme）合成章節；ferrochelatase 位於粒線體。"
   },
   {
    "n": 8,
@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
     "Pappenheimer bodies"
    ],
    "a": 1,
-   "exp": "✅ (B) Brilliant cresyl blue 為氧化性染料（supravital stain），可將變性血紅素氧化成不溶性沉澱，即 Heinz bodies，附著於紅血球膜內側，見於 G6PD 缺乏等氧化性損傷。\n❌ (A) Howell-Jolly body 是核殘留物，呈單一圓形嗜鹼性小體，非此染色主要呈現。\n❌ (C) Malaria 為瘧原蟲感染，寄生於紅血球內，形態與此不同。\n❌ (D) Pappenheimer bodies 為含鐵顆粒，需 iron stain 呈現。\n📚 出處：Wintrobe's Clinical Hematology 特殊染色章節；supravital stain 與 Heinz body 檢測。",
+   "exp": "✅ (B) Brilliant cresyl blue 為活體染色（supravital stain）染料，可將紅血球內已變性沉澱的血紅素，即 Heinz bodies，染成藍色顆粒，附著於紅血球膜內側，見於 G6PD 缺乏等氧化性損傷。\n❌ (A) Howell-Jolly body 是核殘留物，呈單一圓形嗜鹼性小體，非此染色主要呈現。\n❌ (C) Malaria 為瘧原蟲感染，寄生於紅血球內，形態與此不同。\n❌ (D) Pappenheimer bodies 為含鐵顆粒，需 iron stain 呈現。\n📚 出處：Wintrobe's Clinical Hematology 特殊染色章節；supravital stain 與 Heinz body 檢測。",
    "fig": "img/q/109020_308_22_8.webp"
   },
   {
@@ -591,7 +591,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
     "①②④"
    ],
    "a": 0,
-   "exp": "✅ (A) ①加抗人類球蛋白抗體（AHG，Coombs 試驗）可橋接抗體致敏紅血球促進凝集；②加 polybrene 可中和紅血球表面負電荷、降低 zeta potential 而促進凝集；③加 albumin 可降低介電常數、減少紅血球間排斥，亦有助凝集，故①②③皆可。\n❌ (B) ④增加溶液離子濃度反而會增強紅血球表面電荷排斥，不利凝集，故含④的選項錯誤。\n❌ (C) 同錯誤原因，④不正確。\n❌ (D) 同錯誤原因，④不正確。\n📚 出處：血庫學紅血球凝集反應增強法；AHG、polybrene、albumin 之作用。"
+   "exp": "✅ (A) ①加抗人類球蛋白抗體（AHG，Coombs 試驗）可橋接抗體致敏紅血球促進凝集；②加 polybrene 可中和紅血球表面負電荷、降低 zeta potential 而促進凝集；③加 albumin 可提高介質的介電常數、降低 zeta potential，減少紅血球間排斥，亦有助凝集，故①②③皆可。\n❌ (B) ④增加溶液離子濃度時，離子會遮蔽抗原與抗體間的靜電吸引，減少抗體結合，不利凝集（低離子強度液 LISS 才能促進反應），故含④的選項錯誤。\n❌ (C) 同錯誤原因，④不正確。\n❌ (D) 同錯誤原因，④不正確。\n📚 出處：血庫學紅血球凝集反應增強法；AHG、polybrene、albumin 之作用。"
   },
   {
    "n": 42,
@@ -745,7 +745,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
     "Serum ferritin上升"
    ],
    "a": 1,
-   "exp": "✅ (B) β-thalassemia major 患者因無效造血與慢性溶血，血液抹片可見 target cell、basophilic stippling 等。Golf ball cell 是 Hb H 疾病（α-thalassemia）以 brilliant cresyl blue 染色時可見的特徵，不出現於 β-thalassemia major。\n❌ (A) 長期貧血與鐵超載會抑制 hepcidin，故血清 hepcidin 下降。\n❌ (C) Target cell 常見於海洋性貧血。\n❌ (D) 反覆輸血與鐵吸收增加使 serum ferritin 上升。\n📚 出處：Wintrobe's Clinical Hematology，Thalassemia 章節；Hb H inclusion body 檢測。"
+   "exp": "✅ (B) β-thalassemia major 患者因無效造血與慢性溶血，血液抹片可見 target cell、basophilic stippling 等。Golf ball cell 是 Hb H 疾病（α-thalassemia）以 brilliant cresyl blue 染色時可見的特徵，不出現於 β-thalassemia major。\n❌ (A) 旺盛的無效造血會使紅血球母細胞分泌 erythroferrone 等因子抑制 hepcidin，蓋過鐵超載原本會使 hepcidin 上升的作用，故血清 hepcidin 下降，並促進腸道鐵吸收。\n❌ (C) Target cell 常見於海洋性貧血。\n❌ (D) 反覆輸血與鐵吸收增加使 serum ferritin 上升。\n📚 出處：Wintrobe's Clinical Hematology，Thalassemia 章節；Hb H inclusion body 檢測。"
   },
   {
    "n": 53,
@@ -885,7 +885,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
     "在慢性白血球減少症（chronic leukopenia）的血中數量一定會減少"
    ],
    "a": 2,
-   "exp": "✅ (C) CD14 是單核球／巨噬細胞系列的代表性表面標記（LPS 受體複合體的一員），單核球表現強，可與 CD13、CD33 併用鑑定。\n❌ (A) 傳染性單核球增多症主要是 EBV 感染 T 細胞造成的反應性淋巴球（非典型淋巴球）大量增加，不是單核球增加。\n❌ (B) 單核球離開血液進入組織後分化為巨噬細胞，可存活數月甚至數年，並非數小時內死亡。\n❌ (D) 慢性白血球減少症（如某些病毒感染的暫時性白血球低下）常伴隨單核球相對或絕對增加（monocytosis），血液中單核球數量不一定減少。\n📚 出處：Wintrobe's Clinical Hematology 白血球章節；CD14 為 monocyte/macrophage 標記，另參造血細胞表面標記 CD 分類。"
+   "exp": "✅ (C) CD14 是單核球／巨噬細胞系列的代表性表面標記（LPS 受體複合體的一員），單核球表現強，可與 CD13、CD33 併用鑑定。\n❌ (A) 傳染性單核球增多症主要是 EBV 感染 B 細胞，引發 T 細胞（以 CD8+ 為主）活化，造成反應性淋巴球（非典型淋巴球）大量增加，不是單核球增加。\n❌ (B) 單核球離開血液進入組織後分化為巨噬細胞，可存活數月甚至數年，並非數小時內死亡。\n❌ (D) 慢性白血球減少症（如某些病毒感染的暫時性白血球低下）常伴隨單核球相對或絕對增加（monocytosis），血液中單核球數量不一定減少。\n📚 出處：Wintrobe's Clinical Hematology 白血球章節；CD14 為 monocyte/macrophage 標記，另參造血細胞表面標記 CD 分類。"
   },
   {
    "n": 63,

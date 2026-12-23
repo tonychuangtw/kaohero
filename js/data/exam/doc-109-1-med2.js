@@ -1329,7 +1329,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
     "腎臟呈現缺血性萎縮"
    ],
    "a": 2,
-   "exp": "✅ (C) 「僅會侵犯中層」不成立：纖維肌肉發育不良依受累層次分為內膜型、中層型與外膜（周邊）型，其中中層型（medial fibroplasia）最常見、血管攝影呈串珠狀，但並非唯一。\n❌ (A) 好發於女性，男女比可達 3：1 以上。\n❌ (B) 典型發病年齡是 20～40 歲的年輕成人，這也是年輕人續發性高血壓要想到它的原因。\n❌ (D) 腎動脈狹窄使患側腎臟長期灌流不足而呈缺血性萎縮，同時腎素分泌增加造成腎血管性高血壓。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. Blood Vessels（Fibromuscular dysplasia）。"
+   "exp": "✅ (C) 「僅會侵犯中層」不成立：纖維肌肉發育不良依受累層次分為內膜型、中層型與外膜（周邊）型，其中中層型（medial fibroplasia）最常見、血管攝影呈串珠狀，但並非唯一。\n❌ (A) 好發於女性，女男比可達 3：1 以上。\n❌ (B) 典型發病年齡是 20～40 歲的年輕成人，這也是年輕人續發性高血壓要想到它的原因。\n❌ (D) 腎動脈狹窄使患側腎臟長期灌流不足而呈缺血性萎縮，同時腎素分泌增加造成腎血管性高血壓。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. Blood Vessels（Fibromuscular dysplasia）。"
   },
   {
    "n": 95,

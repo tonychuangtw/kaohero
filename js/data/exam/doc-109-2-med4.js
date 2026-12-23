@@ -84,7 +84,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
     "高血鈣"
    ],
    "a": 1,
-   "exp": "✅ (B) 妊娠糖尿病母親的巨嬰在子宮內長期暴露於高血糖，胰島 β 細胞代償性增生；出生後臍帶一斷、葡萄糖供應中止，但高胰島素狀態還在，因此在數小時內（尤其前 24 小時）出現低血糖，必須常規監測。\n❌ (A) 早發性黃疸（24 小時內）通常代表溶血（ABO 或 Rh 不合），與母親糖尿病無直接關係。\n❌ (C) 糖尿病母親的新生兒問題是「多血症」（紅血球過多）而非貧血。\n❌ (D) 出現的是「低」血鈣與低血鎂，不是高血鈣。\n📚 出處：Nelson Textbook of Pediatrics, 22nd ed., Infant of a Diabetic Mother；AAP《Postnatal Glucose Homeostasis in Late-Preterm and Term Infants》。"
+   "exp": "✅ (B) 妊娠糖尿病母親的巨嬰在子宮內長期暴露於高血糖，胰島 β 細胞代償性增生；出生後臍帶一斷、葡萄糖供應中止，但高胰島素狀態還在，因此在數小時內（尤其前 24 小時）出現低血糖，必須常規監測。\n❌ (A) 糖尿病母親的嬰兒因多血症等因素，高膽紅素血症的風險確實較高，但黃疸多在 24 小時之後才明顯；24 小時內就出現的早發性黃疸通常要先想到溶血（ABO 或 Rh 不合），不是本例前 24 小時最可能的表現。\n❌ (C) 糖尿病母親的新生兒問題是「多血症」（紅血球過多）而非貧血。\n❌ (D) 出現的是「低」血鈣與低血鎂，不是高血鈣。\n📚 出處：Nelson Textbook of Pediatrics, 22nd ed., Infant of a Diabetic Mother；AAP《Postnatal Glucose Homeostasis in Late-Preterm and Term Infants》。"
   },
   {
    "n": 6,
@@ -210,7 +210,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
     "限水治療後無法改變低血鈉的情形"
    ],
    "a": 3,
-   "exp": "✅ (D) 「限水後低血鈉無法改善」不是排除條件，反而是抗利尿激素不適當分泌症候群的「支持性」證據之一（限水有反應才是診斷的特徵，無反應要重新思考）。題目問的是「不是排除條件」，這一項確實不屬於用來排除其他病因的項目。\n❌ (A) 心臟、肝臟、腎臟與甲狀腺（及腎上腺）功能異常都必須先排除，因為它們都會造成低血鈉。\n❌ (B) 尿液滲透壓 >100 mOsm/kg 是診斷準則之一（代表抗利尿激素沒有被適當抑制）。\n❌ (C) 低血漿滲透壓合併低血鈉是診斷的前提條件。\n📚 出處：Nelson Textbook of Pediatrics, 22nd ed., SIADH；Ellison DH, Berl T. The syndrome of inappropriate antidiuresis. N Engl J Med 2007;356:2064。"
+   "exp": "✅ (D) 抗利尿激素不適當分泌症候群是水分滯留造成的低血鈉，典型表現是「限水後低血鈉會改善」；選項寫「限水治療後無法改變低血鈉」，與此症的特徵相反，因此不屬於診斷時要核對的條件（若限水真的無效，要重新思考診斷或評估其他治療）。\n❌ (A) 心臟、肝臟、腎臟與甲狀腺（及腎上腺）功能異常都必須先排除，因為它們都會造成低血鈉。\n❌ (B) 尿液滲透壓 >100 mOsm/kg 是診斷準則之一（代表抗利尿激素沒有被適當抑制）。\n❌ (C) 低血漿滲透壓合併低血鈉是診斷的前提條件。\n📚 出處：Nelson Textbook of Pediatrics, 22nd ed., SIADH；Ellison DH, Berl T. The syndrome of inappropriate antidiuresis. N Engl J Med 2007;356:2064。"
   },
   {
    "n": 15,
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
     "diazepam"
    ],
    "a": 3,
-   "exp": "✅ (D) Diazepam 的肌肉注射吸收「不穩定且緩慢」（脂溶性高，在肌肉中沉積），無法達到快速鎮靜的目的；需要肌注時應選 lorazepam。\n❌ (A) Haloperidol 肌注是急性躁動的傳統標準用藥。\n❌ (B) Droperidol 肌注起效快（需注意 QT 延長）。\n❌ (C) Lorazepam 是唯一肌注吸收良好且可靠的苯二氮平，常與抗精神病藥合併使用。\n📚 出處：Katzung's Basic and Clinical Pharmacology, 15th ed., Sedative-Hypnotic Drugs；Rosen's Emergency Medicine, 10th ed., Agitation and Chemical Restraint。"
+   "exp": "✅ (D) Diazepam 的肌肉注射吸收「不穩定且緩慢」（脂溶性高，在肌肉中沉積），無法達到快速鎮靜的目的；需要肌注時應選 lorazepam。\n❌ (A) Haloperidol 肌注是急性躁動的傳統標準用藥。\n❌ (B) Droperidol 肌注起效快（需注意 QT 延長）。\n❌ (C) Lorazepam 肌注吸收良好且可靠（midazolam 也是），常與抗精神病藥合併使用。\n📚 出處：Katzung's Basic and Clinical Pharmacology, 15th ed., Sedative-Hypnotic Drugs；Rosen's Emergency Medicine, 10th ed., Agitation and Chemical Restraint。"
   },
   {
    "n": 78,

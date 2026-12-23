@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
     "③①②"
    ],
    "a": 1,
-   "exp": "✅ (B) 理想GFR標誌物須完全由腎絲球過濾、不被腎小管分泌或再吸收。Inulin 完全符合故最佳；creatinine 有小量腎小管分泌使其略高估GFR，居中；urea 受飲食蛋白質與腎小管再吸收影響最大，最劣。故順序為①③②。\n❌ (A) ①①②順序誤將 urea 排在 creatinine 前，尿素受飲食與再吸收影響大，並非優於 creatinine。\n❌ (C) ②①③誤將 urea 列為最佳，與事實相反。\n❌ (D) ③①②誤將 creatinine 列最佳、inulin 排第二，與學理不符。\n📚 出處：臨床生化學「腎絲球濾過率測定標誌物」章節"
+   "exp": "✅ (B) 理想GFR標誌物須完全由腎絲球過濾、不被腎小管分泌或再吸收。Inulin 完全符合故最佳；creatinine 有小量腎小管分泌使其略高估GFR，居中；urea 受飲食蛋白質與腎小管再吸收影響最大，最劣。故順序為①③②。\n❌ (A) ①②③順序誤將 urea 排在 creatinine 前，尿素受飲食與再吸收影響大，並非優於 creatinine。\n❌ (C) ②①③誤將 urea 列為最佳，與事實相反。\n❌ (D) ③①②誤將 creatinine 列最佳、inulin 排第二，與學理不符。\n📚 出處：臨床生化學「腎絲球濾過率測定標誌物」章節"
   },
   {
    "n": 36,
@@ -825,7 +825,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
     "Albumin攜帶睪固酮的特性為Low affinity與High capacity"
    ],
    "a": 3,
-   "exp": "✅ (D) 睪固酮在血中約 3% 為游離型，35% 與 albumin 結合，albumin 對睪固酮為低親和力、高容量（low affinity, high capacity），結合力弱故可釋放供組織利用。\n❌ (A) SHBG 為高親和力、低容量，結合的睪固酮不易游離，非 bioavailable 主要來源。\n❌ (B) SHBG 並非低親和力高容量，此描述與其特性相反。\n❌ (C) Albumin 並非低容量高親和力，此描述為 SHBG 的特性。\n📚 出處：內分泌學「性荷爾蒙運送與 bioavailable testosterone」概念"
+   "exp": "✅ (D) 可利用（bioavailable）睪固酮包含游離型與 albumin 結合型；題幹的 35% 扣除約 3% 游離型，其餘約 32% 為與 albumin 結合者。albumin 對睪固酮為低親和力、高容量（low affinity, high capacity），結合力弱故可釋放供組織利用。\n❌ (A) SHBG 為高親和力、低容量，結合的睪固酮不易游離，非 bioavailable 主要來源。\n❌ (B) SHBG 並非低親和力高容量，此描述與其特性相反。\n❌ (C) Albumin 並非低容量高親和力，此描述為 SHBG 的特性。\n📚 出處：內分泌學「性荷爾蒙運送與 bioavailable testosterone」概念"
   },
   {
    "n": 59,

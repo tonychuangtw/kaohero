@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt4'] = {
     "人類是冠狀病毒的唯一宿主"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：冠狀病毒（coronavirus）除感染人類外，亦可感染蝙蝠、駱駝、果子狸、豬、貓等多種動物，人類並非唯一宿主，故「人類是唯一宿主」為錯誤敘述。\n❌ (A) 冠狀病毒具外套膜，含單股正義 RNA 基因體，正確。\n❌ (B) 冠狀病毒可感染上呼吸道（如 HCoV-229E、OC43 造成感冒）及胃腸道（如 HCoV-NL63、HKU1），正確。\n❌ (C) SARS-CoV 屬冠狀病毒（beta-coronavirus），正確。\n📚 出處：Murray Medical Microbiology 冠狀病毒章節；Fields Virology Coronaviridae 章節。"
+   "exp": "✅ (D) 說明：冠狀病毒（coronavirus）除感染人類外，亦可感染蝙蝠、駱駝、果子狸、豬、貓等多種動物，人類並非唯一宿主，故「人類是唯一宿主」為錯誤敘述。\n❌ (A) 冠狀病毒具外套膜，含單股正義 RNA 基因體，正確。\n❌ (B) 冠狀病毒可感染上呼吸道（如 HCoV-229E、OC43、NL63、HKU1 造成感冒等呼吸道感染）及胃腸道（如 SARS-CoV 可感染腸道引起腹瀉、豬傳染性胃腸炎病毒），正確。\n❌ (C) SARS-CoV 屬冠狀病毒（beta-coronavirus），正確。\n📚 出處：Murray Medical Microbiology 冠狀病毒章節；Fields Virology Coronaviridae 章節。"
   },
   {
    "n": 73,
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt4'] = {
     "Culicoides spp."
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：登革病毒（dengue virus）在人間傳播循環中，主要媒介為埃及斑蚊（Aedes aegypti），其次為白線斑蚊（Aedes albopictus）。\n❌ (A) Culex annulirostris 為澳洲地區 Ross River virus 等之媒介，非登革病毒主要媒介。\n❌ (C) Culex tritaeniorhynchus 為日本腦炎病毒的主要媒介，非登革病毒。\n❌ (D) Culicoides spp.（台灣鋏蠓）為奧羅普切病毒（Oropouche virus）等之媒介，非登革病毒。\n📚 出處：Murray Medical Microbiology 蟲媒病毒章節；Fields Virology Flaviviridae 章節（Dengue virus 傳播媒介）。"
+   "exp": "✅ (B) 說明：登革病毒（dengue virus）在人間傳播循環中，主要媒介為埃及斑蚊（Aedes aegypti），其次為白線斑蚊（Aedes albopictus）。\n❌ (A) Culex annulirostris 為澳洲地區 Ross River virus 等之媒介，非登革病毒主要媒介。\n❌ (C) Culex tritaeniorhynchus 為日本腦炎病毒的主要媒介，非登革病毒。\n❌ (D) Culicoides spp.（庫蠓）為奧羅普切病毒（Oropouche virus）等之媒介，非登革病毒。\n📚 出處：Murray Medical Microbiology 蟲媒病毒章節；Fields Virology Flaviviridae 章節（Dengue virus 傳播媒介）。"
   }
  ]
 };

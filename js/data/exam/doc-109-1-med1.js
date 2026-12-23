@@ -937,7 +937,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
     "148"
    ],
    "a": 1,
-   "exp": "✅ (B) 菊糖只被過濾、不被再吸收也不分泌，因此其清除率就等於腎小球過濾率：GFR＝（尿中濃度×尿流速）÷血漿濃度＝（35 mg/mL × 0.9 mL/min）÷ 0.25 mg/mL ＝ 31.5 ÷ 0.25 ＝ 126 mL/min。\n❌ (A) 9.7 mL/min 與任何合理的算式都對不上，也遠低於正常成人的 GFR。\n❌ (C) 0.09 是把尿流速誤除以某個數所得，數量級明顯不合（正常 GFR 約 125 mL/min）。\n❌ (D) 148 mL/min 是計算錯誤；把 31.5 除以 0.25 應得 126。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Glomerular Filtration, Renal Blood Flow, and Their Control（Clearance methods）。"
+   "exp": "✅ (B) 菊糖只被過濾、不被再吸收也不分泌，因此其清除率就等於腎小球過濾率：GFR＝（尿中濃度×尿流速）÷血漿濃度＝（35 mg/mL × 0.9 mL/min）÷ 0.25 mg/mL ＝ 31.5 ÷ 0.25 ＝ 126 mL/min。\n❌ (A) 9.7 是把血漿濃度與尿流速的位置放反所得（35 × 0.25 ÷ 0.9 ≈ 9.7），公式代錯，也遠低於正常成人的 GFR。\n❌ (C) 0.09 是把尿流速誤除以某個數所得，數量級明顯不合（正常 GFR 約 125 mL/min）。\n❌ (D) 148 mL/min 是計算錯誤；把 31.5 除以 0.25 應得 126。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Glomerular Filtration, Renal Blood Flow, and Their Control（Clearance methods）。"
   },
   {
    "n": 67,
@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
     "纈胺酸-脯胺酸-白胺酸（Val-Pro-Leu）"
    ],
    "a": 1,
-   "exp": "✅ (B) 蛋白質在 280 nm 的吸收來自帶芳香環的胺基酸，其中色胺酸（Trp）的莫耳吸光係數最大（約 5,500 M⁻¹cm⁻¹），其次是酪胺酸；含 Trp 的 Ala-Ala-Trp 因此能吸收 280 nm 的光。\n❌ (A) 離胺酸與組織胺酸的側鏈雖有含氮基團，但沒有共軛芳香環，在 280 nm 沒有明顯吸收（組胺酸的咪唑環吸收落在 210 nm 附近）。\n❌ (C) 絲胺酸、甘胺酸、天門冬醯胺都是脂肪族或醯胺側鏈，不吸收 280 nm。\n❌ (D) 纈胺酸、脯胺酸、白胺酸皆為非芳香族的疏水胺基酸。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Amino Acids, Peptides, and Proteins（Absorption of light by aromatic amino acids）。"
+   "exp": "✅ (B) 蛋白質在 280 nm 的吸收來自帶芳香環的胺基酸，其中色胺酸（Trp）的莫耳吸光係數最大（約 5,500 M⁻¹cm⁻¹），其次是酪胺酸；含 Trp 的 Ala-Ala-Trp 因此能吸收 280 nm 的光。\n❌ (A) 丙胺酸與離胺酸的側鏈沒有芳香環；組胺酸的咪唑環雖具芳香性，但吸收落在 210 nm 附近，因此在 280 nm 都沒有明顯吸收。\n❌ (C) 絲胺酸、甘胺酸、天門冬醯胺都是脂肪族或醯胺側鏈，不吸收 280 nm。\n❌ (D) 纈胺酸、脯胺酸、白胺酸皆為非芳香族的疏水胺基酸。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Amino Acids, Peptides, and Proteins（Absorption of light by aromatic amino acids）。"
   },
   {
    "n": 75,

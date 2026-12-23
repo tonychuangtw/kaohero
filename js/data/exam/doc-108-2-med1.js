@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
     "①④⑤"
    ],
    "a": 3,
-   "exp": "✅ (D) 不經總腱環而從眶上裂「外側較寬處、腱環之外」進入眼眶的是①額神經、④淚神經、⑤滑車神經（外加眼上靜脈），三者都走在提上眼瞼肌與眼眶骨膜之間。\n❌ (A) 含③動眼神經，但它的上下兩支都是「穿過」總腱環進入肌錐內。\n❌ (B) 含②鼻睫神經與⑥外旋神經，這兩條同樣穿過總腱環。\n❌ (C) 含②與⑥，理由同上。\n📚 出處：Gray's Anatomy, 41st ed., Ch. Orbit and Accessory Visual Apparatus；Moore's Clinically Oriented Anatomy, 8th ed.。"
+   "exp": "✅ (D) 不經總腱環而從眶上裂「外側較寬處、腱環之外」進入眼眶的是①額神經、④淚神經、⑤滑車神經（外加眼上靜脈）；其中額神經與滑車神經走在提上眼瞼肌與眼眶骨膜之間，淚神經則沿外直肌上緣走向淚腺。\n❌ (A) 含③動眼神經，但它的上下兩支都是「穿過」總腱環進入肌錐內。\n❌ (B) 含②鼻睫神經與⑥外旋神經，這兩條同樣穿過總腱環。\n❌ (C) 含②與⑥，理由同上。\n📚 出處：Gray's Anatomy, 41st ed., Ch. Orbit and Accessory Visual Apparatus；Moore's Clinically Oriented Anatomy, 8th ed.。"
   },
   {
    "n": 3,
