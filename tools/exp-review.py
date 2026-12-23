@@ -195,7 +195,7 @@ def juds(pairs, mx=36000):
         used += len(x); out.append(x)
     return '=== 大法官解釋原文（憲法法庭網站）===\n' + '\n'.join(out) + '\n' if out else ''
 _JD = {}
-RSUF = r'(?:要點|作業規定|處理規定|實施規定|管理規定|作業規範|處理規範|執法規範|勤務規範|注意事項|作業程序|精進作為|須知|作業基準|作業手冊)'
+RSUF = r'(?:要點|作業規定|處理規定|實施規定|管理規定|作業規範|處理規範|執法規範|勤務規範|注意事項|作業程序|精進作為|須知|作業基準|作業手冊|安全規範|戰術處置程序)'
 RPAT = re.compile(r'(?<![\u4e00-\u9fff])([\u4e00-\u9fff]{2,40}?' + RSUF + r')(?![\u4e00-\u9fff])')
 RBAD = re.compile(r'相關|上開|上述|本要點|該|前述|此|其|規定之|係|為應|不符|違反')
 def rnames(t):
@@ -203,17 +203,17 @@ def rnames(t):
     o = [re.sub(r'^(?:依據|依照|按照|根據|依|按|參照|現行|參考|另|與|及)', '', x) for x in RPAT.findall(re.sub(r'第\s*\d+\s*[點條]', '|', t))]
     return [x for x in dict.fromkeys(o) if len(x) >= 8 and not RBAD.search(x)]
 def rare(pairs):
-    """詳解引的行政規則名稱：全國法規查無、題目沒寫過、全站詳解又只出現 3 題以下的列出來，多半是編的（抽驗第 98 份：失蹤人口查訪搜尋處理作業規定，真名是失蹤人口查尋作業要點）。"""
+    """詳解引的行政規則名稱：全國法規查無、題目沒寫過、全站詳解又只出現 5 題以下的列出來，多半是編的（抽驗第 98 份：失蹤人口查訪搜尋處理作業規定，真名是失蹤人口查尋作業要點）。"""
     with _LK:
         L = _law()[1]
         if 'c' not in _JD:
             c, st = collections.Counter(), set()
             for q, x in json.loads(run('node', '-e', NDUMP).stdout or '[]'): st.update(rnames(q)); c.update(rnames(x))
             _JD.update(c=c, st=st)
-    c, st = _JD['c'], _JD['st']; ok = [x for x, k in c.items() if k > 3 or x in st]; out = []
+    c, st = _JD['c'], _JD['st']; ok = [x for x, k in c.items() if k > 5 or x in st]; out = []
     for q, t in pairs:
         for x in rnames(t):
-            if x in L or x in st or c[x] > 3 or x in q or x in [o[0] for o in out]: continue
+            if x in L or x in st or c[x] > 5 or x in q or x in [o[0] for o in out]: continue
             out.append((x, (difflib.get_close_matches(x, ok, 1, .6) or [None])[0]))
     return '=== 少見的行政規則名稱（全國法規查無、題目沒出現過、全站幾乎沒別題引用，多半不是真名）===\n' + '；'.join(a + (f'（名稱最像的常見規定：{b}）' if b else '') for a, b in out) + '\n\n' if out else ''
 NDUMP = "global.window={};const fs=require('fs'),d=process.cwd()+'/js/data/exam/';for(const f of fs.readdirSync(d))require(d+f);const o=[];for(const p of Object.values(window.APP_EXAM_PAPERS))for(const q of p.qs)if(q.exp&&/要點|規定|規範|事項|程序|作為|須知|基準|手冊/.test(q.q+q.o.join()+q.exp))o.push([q.q+'\\n'+q.o.join('\\n'),q.exp]);process.stdout.write(JSON.stringify(o))"
