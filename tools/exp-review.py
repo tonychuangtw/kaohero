@@ -133,18 +133,21 @@ def near(q, name, have, k=2):
     G, df = _LAW['idx'][name]; Q = g(q); N = len(G) or 1
     sc = sorted(((sum(math.log(1 + N / df[b]) for b in Q & v) / (20 + len(v)) ** .5, a) for a, v in G.items() if v), reverse=True)
     return [a for x, a in sc[:k + len(have)] if a not in have and x > 0][:k]
+DEFQ = re.compile(r'所稱|定義|是指|係指|指的是'); DEFA = re.compile(r'(用詞|用語|名詞).{0,12}(定義|意義|如下)')   # 定義條：舊詳解引錯條號時，不附這條審題的人就看不到真正的定義（抽驗第 90 份）
 def laws(pairs, mx=50000):
-    """pairs＝[(題目, 要審的文字)…]。附：引到的條文＋同一部法裡跟題目最像的兩條；只寫法規名沒寫條號的也附最像的兩條；出處裡查不到的法規名列出來。"""
+    """pairs＝[(題目, 要審的文字)…]。附：引到的條文＋同一部法裡跟題目最像的兩條；只寫法規名沒寫條號的也附最像的兩條；講到定義的附該法的定義條；出處裡查不到的法規名列出來。"""
     with _LK:
-        m, L = _law(); ks, nr, uk = [], [], []
+        m, L = _law(); ks, nr, uk, df = [], [], [], []
         for q, t in pairs:
             c = m.cited(q + '\n' + t, L); ks += [x for x in c if x not in ks]; u = m.unknown(t, L); uk += [x for x in u if x not in uk]
-            for n in dict.fromkeys([x[0] for x in c] + m.named(t, L) + [b for a, b in u if b]): nr += [(n, a) for a in near(q, n, {x[1] for x in c if x[0] == n})]
-        nr = [x for x in dict.fromkeys(nr) if x not in ks]
-    if not ks and not nr and not uk: return ''
+            ns = list(dict.fromkeys([x[0] for x in c] + m.named(t, L) + [b for a, b in u if b]))
+            if DEFQ.search(q + t): df += [(n, a) for n in ns if n in L for a, x in L[n]['arts'].items() if len(x) < 2500 and DEFA.search(x[:60])]
+            for n in ns: nr += [(n, a) for a in near(q, n, {x[1] for x in c if x[0] == n})]
+        df = [x for x in dict.fromkeys(df) if x not in ks]; nr = [x for x in dict.fromkeys(nr) if x not in ks and x not in df]
+    if not ks and not nr and not uk and not df: return ''
     out, used = [], 0
     if uk: out.append('出處寫的這些名稱，全國法規資料庫沒有同名的現行法規（可能是舊名、寫錯名，也可能本來就不是臺灣的法規）：' + '；'.join(a + (f'（最像的現行法規：{b}）' if b else '') for a, b in uk) + '\n')
-    for tag, lst in (('', ks), ('（沒被引用，但內容跟某題接近）', nr)):
+    for tag, lst in (('', ks), ('（這部法的定義條）', df), ('（沒被引用，但內容跟某題接近）', nr)):
         for n, a in lst:
             t = f'【{n} 第 {a} 條】{tag}\n' + m.text(L, n, a) + '\n'
             if used + len(t) > mx: out.append('（其餘條文太長沒附；沒附的不要判錯）'); return '=== 現行條文（全國法規資料庫原文）===\n' + '\n'.join(out)

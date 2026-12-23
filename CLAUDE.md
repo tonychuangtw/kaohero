@@ -522,6 +522,7 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 - **詳解複查／空白題補寫 `tools/exp-review.py`**（2026-12-22 Tony 選 B）：先盲解再對現有詳解 → 換位置盲評兩次 → 兩次都說舊的錯、新的對，而且錯處有條文原文、題目可算或各科一致的基本事實撐著才改；要翻書或指引才能確定的先進 `tools/exp-review-doubts.json`，那一段跑完由 `verify` 上網查：仿單、主管機關、指引、教科書或 PubMed 有一句直接寫到、而且程式在那頁真的找得到那句，才改（網址與原句留在 `tools/exp-review-log.jsonl`）；來源支持舊的就移出，查不到才留。12/22 試 30 題：改 25、改錯 0、每題約 US$0.21。
   用法、停法、抽驗都在檔頭與 `exp-review-all.sh`；改完跑 `python3 test/exp-review-test.py`（它自己拿提交鎖，持鎖中跑會互等卡死）
   - 改了一題卻留下同題別行的舊錯（12/23 第 85 份 2 題：✅ 行刪了「急迫」、❌ 行還寫「須有急迫危害」；條號改了、「停業」沒拿掉）：原因是提示詞寫「只改錯的那幾句」，模型不回頭看其他行。兩份提示詞已要求整段重讀、盲評連相同的句子也要判；抽驗遇到這種照樣算錯
+  - 定義漏一種主體（12/23 第 90 份：校園性騷擾漏「或學生」）：舊詳解引錯條號，附給模型的條文裡就沒有真正的定義條，盲評看不出來。`laws()` 已改成講到「所稱／定義／是指」就自動附該法的定義條；條文沒有的延伸（「…亦同」、函釋）提示詞要求刪掉
   - 抽驗單要用 `check ok|bad N` 簽，沒簽的卷 `release-next.js` 不讓上架；`check open` 是立刻開一張新單，不是查詢，看清單讀 `~/.cache/kaohero/review/check.json`
   - 訊息有「safeguards flagged」：換 Opus 5.5 試一次，再擋就進 `blocked.json`、不重送、問 Tony。⛔ 不改寫題目或提示詞去閃
   - 改 index.html、app.js 這些站台檔也要先拿 `~/.cache/kaohero-exp-commit.lock`：12/23 沒拿，批次看到沒提交的檔，約 60 份當輪沒套用
