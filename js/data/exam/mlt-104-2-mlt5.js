@@ -773,7 +773,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt5'] = {
     "45000～50000"
    ],
    "a": 1,
-   "exp": "✅ (B) 人類基因體計畫結果顯示，人類約有 25,000～30,000 個蛋白質編碼基因，故選此區間。\n❌ (A) 15,000～20,000 低於目前公認的編碼基因數目估計。\n❌ (C) 35,000～40,000 高於實際估計。\n❌ (D) 45,000～50,000 亦明顯高於實際編碼基因數。\n📚 出處：人類基因體計畫（Human Genome Project）基因數目估計"
+   "exp": "✅ (B) 人類基因體計畫時期的教科書估計，人類基因體約含 25,000～30,000 個基因，故選此區間。\n❌ (A) 15,000～20,000 低於當時教科書採用的估計；但近年註解已把蛋白質編碼基因下修到約 20,000 個，讀新資料時要留意。\n❌ (C) 35,000～40,000 高於實際估計。\n❌ (D) 45,000～50,000 亦明顯高於實際編碼基因數。\n📚 出處：人類基因體計畫（Human Genome Project）基因數目估計"
   },
   {
    "n": 55,
@@ -969,7 +969,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt5'] = {
     "Splicing mutation"
    ],
    "a": 0,
-   "exp": "✅ (A) 乙型海洋性貧血常見的 -28 型（A→G）位於 β-globin 基因啟動子（promoter）TATA box 上游，降低轉錄效率，屬啟動子突變。\n❌ (B) Nonsense mutation 會產生提前終止密碼（如 codon 17 A→T），不是 -28 型。\n❌ (C) Frameshift mutation 為插入或缺失造成讀框位移，如 codon 41/42 缺失 4 鹼基。\n❌ (D) Splicing mutation 位於剪接位，如 IVS-1 nt5、IVS-2 nt654。\n📚 出處：血紅素基因突變資料庫（HbVar）；乙型海洋性貧血 β-globin 基因啟動子突變"
+   "exp": "✅ (A) 乙型海洋性貧血常見的 -28 型（A→G）位於 β-globin 基因啟動子（promoter）的 TATA box 內，降低轉錄效率，屬啟動子突變。\n❌ (B) Nonsense mutation 會產生提前終止密碼（如 codon 17 A→T），不是 -28 型。\n❌ (C) Frameshift mutation 為插入或缺失造成讀框位移，如 codon 41/42 缺失 4 鹼基。\n❌ (D) Splicing mutation 位於剪接位，如 IVS-1 nt5、IVS-2 nt654。\n📚 出處：血紅素基因突變資料庫（HbVar）；乙型海洋性貧血 β-globin 基因啟動子突變"
   },
   {
    "n": 69,

@@ -615,7 +615,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
     "評估病患基本日常生活功能"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Barthel Index 共 10 項，但各項配分不同（2～15 分不等），總分為 100 分，並非每題十分。\n❌ (A) 大小便控制確為評估項目之一。\n❌ (B) 需他人監督才完成屬未獨立，該項無法得滿分。\n❌ (D) Barthel Index 用於評估基本日常生活功能（BADL）。\n📚 出處：Barthel Index 原始評分表（Mahoney & Barthel, 1965）"
+   "exp": "✅ (C) 說明：Barthel Index 共 10 項，但各項滿分不同（依項目為 5、10 或 15 分），總分為 100 分，並非每題十分。\n❌ (A) 大小便控制確為評估項目之一。\n❌ (B) 需他人監督才完成屬未獨立，該項無法得滿分。\n❌ (D) Barthel Index 用於評估基本日常生活功能（BADL）。\n📚 出處：Barthel Index 原始評分表（Mahoney & Barthel, 1965）"
   },
   {
    "n": 44,

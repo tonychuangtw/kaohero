@@ -1123,7 +1123,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent2'] = {
     "烷化基藥劑（alkylating agent）"
    ],
    "a": 3,
-   "exp": "✅ (D) 烷化劑（氮芥）源自二次大戰的芥子氣研究，是最早用於治療癌症（淋巴瘤）的化學藥劑。\n❌ (A) 雌激素用於荷爾蒙療法，時間較晚。\n❌ (B) 長春花生物鹼是 1950 年代後才發展的植物鹼類。\n❌ (C) 抗癌抗生素同樣是後來才問世的。\n📚 出處：Yagiela, Pharmacology and Therapeutics for Dentistry，抗癌藥物章節"
+   "exp": "✅ (D) 烷化劑（氮芥）源自二次大戰的芥子氣研究，是最早用於治療癌症（淋巴瘤）的化學藥劑。\n❌ (A) 雌激素在 1941 年已用於治療前列腺癌，年代與氮芥相近，但它屬荷爾蒙療法，不算細胞毒性化學藥劑。\n❌ (B) 長春花生物鹼是 1950 年代後才發展的植物鹼類。\n❌ (C) 抗癌抗生素同樣是後來才問世的。\n📚 出處：Yagiela, Pharmacology and Therapeutics for Dentistry，抗癌藥物章節"
   },
   {
    "n": 80,

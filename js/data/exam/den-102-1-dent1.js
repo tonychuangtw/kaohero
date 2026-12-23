@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent1'] = {
     "第三對染色體"
    ],
    "a": 0,
-   "exp": "✅ (A) 牙釉質形成不全症最常見的遺傳型式是 X 性聯遺傳（AMELX 基因位於 X 染色體），男性患者症狀通常較重。\n❌ (B) 第一對染色體不是主要的致病位置。\n❌ (C) 第二對染色體同樣不是。\n❌ (D) 第三對染色體也不是。\n📚 出處：Neville, Oral and Maxillofacial Pathology，遺傳性牙齒異常章節"
+   "exp": "✅ (A) 編碼牙釉蛋白（amelogenin）的 AMELX 基因位於 X 染色體，突變會造成 X 性聯型的牙釉質形成不全症，男性患者症狀通常較重；本症也有體染色體顯性與隱性型（如第四對染色體的 ENAM 基因），其中以體染色體顯性較常見，但相關染色體在選項中只有 X 染色體符合。\n❌ (B) 第一對染色體不是主要的致病位置。\n❌ (C) 第二對染色體同樣不是。\n❌ (D) 第三對染色體也不是。\n📚 出處：Neville, Oral and Maxillofacial Pathology，遺傳性牙齒異常章節"
   },
   {
    "n": 52,

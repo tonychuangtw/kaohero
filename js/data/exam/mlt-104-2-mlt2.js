@@ -970,7 +970,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
     "P系統"
    ],
    "a": 0,
-   "exp": "✅ (A) DTT（dithiothreitol）可打斷 Kell 系統抗原（如 K、k、Kpa、Jsa）的双硫鍵，破壞其抗原性；故 DTT 處理常應用於區分 Kell 與其他系統抗體。\n❌ (B) Duffy 抗原（Fya、Fyb）不受 DTT 破壞，而對酵素處理較敏感。\n❌ (C) MNS 系統中部分抗原（如 M、N）對 DTT 敏感，但並非主要選項所指。\n❌ (D) P 系統抗原不受 DTT 影響。\n📚 出處：AABB Technical Manual DTT 處理紅血球與抗原敏感度章節。"
+   "exp": "✅ (A) DTT（dithiothreitol）可打斷 Kell 系統抗原（如 K、k、Kpa、Jsa）的双硫鍵，破壞其抗原性；故 DTT 處理常應用於區分 Kell 與其他系統抗體。\n❌ (B) Duffy 抗原（Fya、Fyb）不受 DTT 破壞，而對酵素處理較敏感。\n❌ (C) MNS 系統的 M、N 抗原不受 DTT 破壞，而是會被 ficin、papain 等蛋白酶破壞。\n❌ (D) P 系統抗原不受 DTT 影響。\n📚 出處：AABB Technical Manual DTT 處理紅血球與抗原敏感度章節。"
   },
   {
    "n": 69,

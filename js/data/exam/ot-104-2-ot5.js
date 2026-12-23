@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot5'] = {
     "兒童知覺與動作的發展有著相互依賴且不可分割的密切關係"
    ],
    "a": 0,
-   "exp": "✅ (A) Piaget認為發展是兒童既有認知結構（本身能力）與外在環境經驗交互作用（同化、調適）而成，敘述正確。\n❌ (B) 「適當挑戰」發展下一階段的概念屬於維高斯基的近側發展區，非Piaget。\n❌ (C) 控制自由度以發展穩定技巧屬動態系統理論觀點。\n❌ (D) 知覺與動作相互依賴不可分割屬知覺動作理論觀點。\n📚 出處：小兒職能治療學；Piaget認知發展理論"
+   "exp": "✅ (A) Piaget認為發展是兒童既有認知結構（本身能力）與外在環境經驗交互作用（同化、調適）而成，敘述正確。\n❌ (B) 「適當的挑戰（just right challenge）」是Ayres感覺統合理論的用語，非Piaget。\n❌ (C) 控制自由度以發展穩定技巧屬動態系統理論觀點。\n❌ (D) 知覺與動作相互依賴不可分割屬知覺動作理論觀點。\n📚 出處：小兒職能治療學；Piaget認知發展理論"
   },
   {
    "n": 33,
@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot5'] = {
     "First STEP: Screening Test for Evaluating Preschoolers"
    ],
    "a": 1,
-   "exp": "✅ (B) Denver Developmental Screening Test-Revised（DDST-R）為常用的發展篩檢工具，適用0～6歲，可用以篩檢1歲半兒童是否全面發展遲緩。\n❌ (A) Miller Assessment for Preschoolers適用約2歲9個月至5歲8個月，年齡不符。\n❌ (C) Peabody Developmental Motor Scales-2為動作發展診斷評估，非全面發展篩檢。\n❌ (D) First STEP適用約2歲9個月至6歲，重點在認知與語言篩檢，不適合1歲半。\n📚 出處：小兒職能治療學；兒童發展篩檢工具（DDST-R）"
+   "exp": "✅ (B) Denver Developmental Screening Test-Revised（DDST-R）為常用的發展篩檢工具，適用0～6歲，可用以篩檢1歲半兒童是否全面發展遲緩。\n❌ (A) Miller Assessment for Preschoolers適用約2歲9個月至5歲8個月，年齡不符。\n❌ (C) Peabody Developmental Motor Scales-2為動作發展診斷評估，非全面發展篩檢。\n❌ (D) First STEP雖涵蓋認知、溝通、動作、社會情緒與適應功能等領域，但適用約2歲9個月至6歲，年齡不符，不適合1歲半。\n📚 出處：小兒職能治療學；兒童發展篩檢工具（DDST-R）"
   },
   {
    "n": 41,

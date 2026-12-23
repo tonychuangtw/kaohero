@@ -309,7 +309,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent6'] = {
     "FH plane與Go-Gn"
    ],
    "a": 3,
-   "exp": "✅ (D) FMA 是法蘭克福平面（眼耳平面）與下顎平面（Go-Gn 或 Go-Me）的夾角，用來判斷垂直生長型。\n❌ (A) NA 與 A-Pog 屬於 Ricketts 系統的門齒位置分析。\n❌ (B) SN 與 NA 是 SNA 角的組成。\n❌ (C) SN 與 Go-Gn 的夾角是 SN-MP，不是 FMA。\n📚 出處：Proffit, Contemporary Orthodontics，測顱分析章節"
+   "exp": "✅ (D) FMA 是法蘭克福平面（眼耳平面）與下顎平面（Go-Gn 或 Go-Me）的夾角，用來判斷垂直生長型。\n❌ (A) NA 與 A-Pog 的交角是 Downs 分析的顏面凸度角（angle of convexity），用來看骨性側貌的凸度。\n❌ (B) SN 與 NA 是 SNA 角的組成。\n❌ (C) SN 與 Go-Gn 的夾角是 SN-MP，不是 FMA。\n📚 出處：Proffit, Contemporary Orthodontics，測顱分析章節"
   },
   {
    "n": 22,
@@ -619,7 +619,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent6'] = {
     "脊狀裂歧症（spina bifida）"
    ],
    "a": 0,
-   "exp": "✅ (A) 早產兒因肺部表面張力素不足需長期使用氧氣與呼吸器，最常見的後遺症就是支氣管肺發育不良。\n❌ (B) 氣喘是後天的過敏性氣道疾病，與早產無直接關係。\n❌ (C) 囊性纖維化是自體隱性遺傳疾病。\n❌ (D) 脊柱裂是神經管閉合缺陷，與葉酸不足有關。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent，全身性疾病章節"
+   "exp": "✅ (A) 早產兒因肺部表面張力素不足需長期使用氧氣與呼吸器，最常見的後遺症就是支氣管肺發育不良。\n❌ (B) 早產兒日後發生氣喘的風險雖然較高，但氣喘是多因素的慢性氣道疾病，不是早產兒最典型的伴隨病症。\n❌ (C) 囊性纖維化是自體隱性遺傳疾病。\n❌ (D) 脊柱裂是神經管閉合缺陷，與葉酸不足有關。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent，全身性疾病章節"
   },
   {
    "n": 44,
@@ -703,7 +703,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent6'] = {
     "24個月"
    ],
    "a": 0,
-   "exp": "✅ (A) 研究顯示變異型鏈球菌最早在幼兒約 3 個月大、甚至尚未長牙時就能從口腔黏膜與舌背分離出來，主要來自照顧者的唾液傳播。\n❌ (B) 12 個月是過去認為的「感染窗口期」起點，但更早就已可偵測到。\n❌ (C) 18 個月已在感染窗口期之中。\n❌ (D) 24 個月更晚。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent，齲齒病因章節"
+   "exp": "✅ (A) 研究顯示變異型鏈球菌最早在幼兒約 3 個月大、甚至尚未長牙時就能從口腔黏膜與舌背分離出來，主要來自照顧者的唾液傳播。\n❌ (B) 12 個月大之前就已可偵測到，不是最早的時間。\n❌ (C) 18 個月接近傳統所說「感染窗口期」（約 19 至 31 個月）的起點，但更早就已可偵測到。\n❌ (D) 24 個月更晚。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent，齲齒病因章節"
   },
   {
    "n": 50,
@@ -1137,7 +1137,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent6'] = {
     "15年"
    ],
    "a": 1,
-   "exp": "✅ (B) 醫療法第 70 條規定醫療機構的病歷至少保存 7 年，未成年者的病歷則至少保存到成年後 7 年。\n❌ (A) 5 年是醫師法對處方箋等文件的年限，不是病歷。\n❌ (C) 12 年並非法定年限。\n❌ (D) 15 年也不是。\n📚 出處：醫療法第 70 條"
+   "exp": "✅ (B) 醫療法第 70 條規定醫療機構的病歷至少保存 7 年，未成年者的病歷則至少保存到成年後 7 年。\n❌ (A) 5 年短於醫療法第 70 條所定的最低保存年限。\n❌ (C) 12 年並非法定年限。\n❌ (D) 15 年也不是。\n📚 出處：醫療法第 70 條"
   }
  ]
 };

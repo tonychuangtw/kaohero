@@ -153,7 +153,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
     "37℃作用後增高"
    ],
    "a": 1,
-   "exp": "✅ (B) Thalassemia major紅血球呈低色素、小細胞且表面積／體積比偏高、變形能力較好，對低張鹽水的抵抗力較強，故osmotic fragility降低（需更低張溶液才溶血）。\n❌ (A) Osmotic fragility增高見於hereditary spherocytosis（球形紅血球）。\n❌ (C) 並非正常；因紅血球形態與膜特性改變而下降。\n❌ (D) 37℃作用後增高是遺傳性球形紅血球增多症的典型表現（incubated osmotic fragility），非海洋性貧血。\n📚 出處：Hoffbrand《Essential Haematology》海洋性貧血與紅血球膜疾病章節；osmotic fragility判讀。"
+   "exp": "✅ (B) Thalassemia major紅血球呈低色素、小細胞且表面積／體積比偏高，在低張鹽水中可容納較多水分才脹破，對低張鹽水的抵抗力較強，故osmotic fragility降低（需更低張溶液才溶血）。\n❌ (A) Osmotic fragility增高見於hereditary spherocytosis（球形紅血球）。\n❌ (C) 並非正常；因紅血球形態與膜特性改變而下降。\n❌ (D) 37℃作用後增高是遺傳性球形紅血球增多症的典型表現（incubated osmotic fragility），非海洋性貧血。\n📚 出處：Hoffbrand《Essential Haematology》海洋性貧血與紅血球膜疾病章節；osmotic fragility判讀。"
   },
   {
    "n": 11,
@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
     "t(15;17)"
    ],
    "a": 0,
-   "exp": "✅ (A) Mantle cell lymphoma 的標記異常為 t(11;14)(q13;q32)，使 CCND1（cyclin D1）基因與 IGH 基因並置而過度表現，免疫表型常為 CD5+、CD19+、cyclin D1(+)。\n❌ (B) Trisomy 21 與 CLL 等其他疾病較相關，並非 MCL 特徵。\n❌ (C) t(9;22) 為 CML 的費城染色體，與 MCL 無關。\n❌ (D) t(15;17) 為急性前骨髓性白血病（APL）的異常。\n📚 出處：WHO 造血與淋巴腫瘤分類；MCL 之 t(11;14) CCND1/IGH。"
+   "exp": "✅ (A) Mantle cell lymphoma 的標記異常為 t(11;14)(q13;q32)，使 CCND1（cyclin D1）基因與 IGH 基因並置而過度表現，免疫表型常為 CD5+、CD19+、cyclin D1(+)。\n❌ (B) Trisomy 21 為唐氏症，與急性白血病（AML-M7、ALL）風險增加有關（CLL 常見的是 trisomy 12），並非 MCL 特徵。\n❌ (C) t(9;22) 為 CML 的費城染色體，與 MCL 無關。\n❌ (D) t(15;17) 為急性前骨髓性白血病（APL）的異常。\n📚 出處：WHO 造血與淋巴腫瘤分類；MCL 之 t(11;14) CCND1/IGH。"
   },
   {
    "n": 26,

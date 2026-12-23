@@ -699,7 +699,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt3'] = {
     "紅血球的物質，如adenylate kinase，會干擾反應進行"
    ],
    "a": 3,
-   "exp": "✅ (D) 紅血球富含adenylate kinase，會催化ADP→ATP+AMP，與CK反應系統競爭而干擾測定，故重度溶血不宜測CK。\n❌ (A) 紅血球幾乎不含CK，不會造成大量偽陽性。\n❌ (B) CK測定非以NADPH為指標，血紅素干擾非主因。\n❌ (C) 血紅素並非CK抑制劑，也非偽陰性主因。\n📚 出處：臨床生化學「CK測定之干擾－adenylate kinase」"
+   "exp": "✅ (D) 紅血球富含adenylate kinase，會催化ADP→ATP+AMP，與CK反應系統競爭而干擾測定，故重度溶血不宜測CK。\n❌ (A) 紅血球幾乎不含CK，不會造成大量偽陽性。\n❌ (B) CK測定（Oliver-Rosalki法）雖以340 nm測NADPH生成速率，但血紅素的吸光干擾並非主因，主要是adenylate kinase產生ATP的干擾。\n❌ (C) 血紅素並非CK抑制劑，也非偽陰性主因。\n📚 出處：臨床生化學「CK測定之干擾－adenylate kinase」"
   },
   {
    "n": 50,
@@ -881,7 +881,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt3'] = {
     "其血清濃度與心衰竭的分期無關"
    ],
    "a": 1,
-   "exp": "✅ (B) BNP 前驅物 proBNP（1～108）會裂解為具生理活性的 BNP（77～108，含 32 個胺基酸）與不具活性的 NT-proBNP（1～76）。BNP 具利尿、血管擴張及抑制交感神經作用。\n❌ (A) 1～76 的片段為 NT-proBNP，無生理活性，僅作為心衰竭檢測標的。\n❌ (C) BNP 主要由心室（非心房）心肌細胞受牽張時分泌，屬心臟荷爾蒙而非神經激素。\n❌ (D) BNP 血清濃度隨心衰竭嚴重度（NYHA 分期）上升，與分期密切相關，可用於分級與預後評估。\n📚 出處：臨床生化學心臟標記章節「BNP 與 NT-proBNP 的生成與應用」"
+   "exp": "✅ (B) BNP 前驅物 proBNP（1～108）會裂解為具生理活性的 BNP（77～108，含 32 個胺基酸）與不具活性的 NT-proBNP（1～76）。BNP 具利尿、血管擴張及抑制交感神經作用。\n❌ (A) 1～76 的片段為 NT-proBNP，無生理活性，僅作為心衰竭檢測標的。\n❌ (C) BNP 雖屬心臟神經激素，但主要由心室（非心房）心肌細胞受牽張時分泌，錯在分泌部位。\n❌ (D) BNP 血清濃度隨心衰竭嚴重度（NYHA 分期）上升，與分期密切相關，可用於分級與預後評估。\n📚 出處：臨床生化學心臟標記章節「BNP 與 NT-proBNP 的生成與應用」"
   },
   {
    "n": 63,

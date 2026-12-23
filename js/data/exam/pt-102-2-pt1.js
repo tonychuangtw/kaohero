@@ -126,7 +126,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
     "小趾外展肌（Abductor digiti minimi）"
    ],
    "a": 1,
-   "exp": "✅ (B) 蚓狀肌（lumbricals）起於趾長屈肌肌腱，第1蚓狀肌起於內側肌腱，其餘起於其他肌腱分叉處。\n❌ (A) 蹠方肌（quadratus plantae）起於跟骨，不是趾長屈肌肌腱。\n❌ (C) 趾外展肌（abductor hallucis）起於跟骨內側，非趾長屈肌肌腱。\n❌ (D) 小趾外展肌起於跟骨與蹠骨底，非趾長屈肌肌腱。\n📚 出處：Gray's Anatomy for Students，足底肌群（lumbricals 起點）",
+   "exp": "✅ (B) 蚓狀肌（lumbricals）起於趾長屈肌肌腱，第1蚓狀肌起於內側肌腱，其餘起於其他肌腱分叉處。\n❌ (A) 蹠方肌（quadratus plantae）起於跟骨，不是趾長屈肌肌腱。\n❌ (C) 趾外展肌（abductor hallucis）起於跟骨內側，非趾長屈肌肌腱。\n❌ (D) 小趾外展肌起於跟骨粗隆與足底腱膜，非趾長屈肌肌腱。\n📚 出處：Gray's Anatomy for Students，足底肌群（lumbricals 起點）",
    "fig": "img/q/102100_309_11_8.webp"
   },
   {
@@ -449,7 +449,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
     "肺餘體積增加"
    ],
    "a": 0,
-   "exp": "✅ (A) 長期居於高山者對低氧的換氣反應鈍化，因長期過度換氣造成呼吸中樞對 CO2 敏感度改變，低氧驅動減弱。\n❌ (B) 對高二氧化碳的換氣反應並不會增加，反而可能降低。\n❌ (C) 每分鐘換氣量初期上升，長期適應後仍高於平地，非下降。\n❌ (D) 肺餘體積增加非高山適應的主要特徵，屬肺氣腫等病變。\n📚 出處：Guyton and Hall Textbook of Medical Physiology，高海拔生理章節"
+   "exp": "✅ (A) 長期居於高山者對低氧的換氣反應鈍化，因長期處於低氧環境使周邊化學受器（頸動脈體）對低氧的敏感度下降，低氧驅動減弱。\n❌ (B) 對高二氧化碳的換氣反應並不會增加，反而可能降低。\n❌ (C) 每分鐘換氣量初期上升，長期適應後仍高於平地，非下降。\n❌ (D) 肺餘體積增加非高山適應的主要特徵，屬肺氣腫等病變。\n📚 出處：Guyton and Hall Textbook of Medical Physiology，高海拔生理章節"
   },
   {
    "n": 32,
@@ -785,7 +785,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
     "鎖骨上提下壓（elevation/depression）及前後旋轉（anterior/posterior rotation）時的動作軸位於肋鎖韌帶（costoclavicular ligament）附近"
    ],
    "a": 1,
-   "exp": "✅ (B) 胸鎖關節是上肢與中軸骨（axial skeleton）之間唯一的關節性連結，是上肢連接軀幹之樞紐，正確。\n❌ (A) 胸鎖關節為雙軸滑動（鞍狀）關節，可做多方向動作，並非單純絞鏈關節，且描述不精確。\n❌ (C) 胸鎖間盤為纖維軟骨，且其主要功能與選項所述亦不完整；關節面契合度與盤的描述非本題正確答案。\n❌ (D) 鎖骨動作軸接近肋鎖韌帶附近之敘述常被誤解，非本題正確之關節連結敘述。\n📚 出處：Kisner & Colby, Therapeutic Exercise，肩帶關節（sternoclavicular joint）結構與功能"
+   "exp": "✅ (B) 胸鎖關節是上肢與中軸骨（axial skeleton）之間唯一的關節性連結，是上肢連接軀幹之樞紐，正確。\n❌ (A) 胸鎖關節為鞍狀關節而非絞鏈關節；可提供三個自由度的動作（上提下壓、前伸後縮、前後旋轉）則是對的。\n❌ (C) 胸鎖間盤為纖維軟骨，並非透明軟骨。\n❌ (D) 鎖骨上提下壓的動作軸在肋鎖韌帶附近，但前後旋轉是繞鎖骨本身的長軸進行，軸並不在肋鎖韌帶。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，胸鎖關節（sternoclavicular joint）結構與功能"
   },
   {
    "n": 56,
@@ -842,7 +842,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
     "屈曲60度"
    ],
    "a": 3,
-   "exp": "✅ (D) 膝屈曲60度時股四頭肌力臂最大，且此角度下髕骨-股骨接觸使力矩最佳，故產生的膝伸直力矩最大，是蹲起最費力也最需肌力的位置。\n❌ (A) 完全伸直（0度）時股四頭肌力臂較小，且髕骨尚未完全嵌入滑車溝。\n❌ (B) 屈曲20度時力臂仍在增加階段，未達最大。\n❌ (C) 屈曲40度時肌力已接近但尚未達最大。\n📚 出處：Kisner & Colby, Therapeutic Exercise，膝關節伸肌力矩-角度關係（quadriceps torque-angle curve）"
+   "exp": "✅ (D) 由直立到半蹲時，膝屈曲越多，身體重力線落在膝關節後方越遠，外在屈膝力矩越大，股四頭肌須產生越大的肌力來平衡；且屈曲60度時股四頭肌的內力臂已較20～45度時小，更需增加肌力，故四個位置中以60度時肌力最大。\n❌ (A) 完全伸直（0度）時重力線接近膝關節軸，外在屈膝力矩極小，股四頭肌幾乎不需用力。\n❌ (B) 屈曲20度時外在屈膝力矩仍小，所需肌力不大。\n❌ (C) 屈曲40度時外在屈膝力矩已增加，但仍小於60度時。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，半蹲時膝關節外在力矩與股四頭肌肌力的關係"
   },
   {
    "n": 60,
@@ -969,7 +969,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
     "承重反應期（loading response）"
    ],
    "a": 1,
-   "exp": "✅ (B) 髖關節鉛直反力在步態中呈雙峰曲線：第一峰在承重反應期（loading response），第二峰較大，出現在站立末期、腳趾離地前（pre-swing/toe-off 前），此時身體前傾加上髖伸肌與外展肌共同收縮，反力最大。\n❌ (A) 腳跟觸地後為反力上升的初期，非最大峰值。\n❌ (C) 腳掌著地中期屬第一峰之後的相對下降段。\n❌ (D) 承重反應期是第一峰，但第二峰通常更高。\n📚 出處：Gait Analysis: Normal and Pathological Function（Perry），髖關節反力雙峰曲線"
+   "exp": "✅ (B) 髖關節鉛直反力在步態中呈雙峰曲線：第一峰在承重反應期（loading response），第二峰較大，出現在站立末期、腳趾離地前（pre-swing/toe-off 前），此時推蹬的地面反作用力加上髖外展肌與髖屈肌的張力，使反力最大。\n❌ (A) 腳跟觸地後為反力上升的初期，非最大峰值。\n❌ (C) 腳掌著地中期屬第一峰之後的相對下降段。\n❌ (D) 承重反應期是第一峰，但第二峰通常更高。\n📚 出處：Gait Analysis: Normal and Pathological Function（Perry），髖關節反力雙峰曲線"
   },
   {
    "n": 69,

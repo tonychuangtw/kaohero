@@ -718,7 +718,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent1'] = {
     "中和接觸面的鹼性度"
    ],
    "a": 1,
-   "exp": "✅ (B) 乳牙表層多為無釉柱牙釉質，晶體排列與表面平行，酸蝕圖案不明顯，因此需要延長酸蝕時間才能獲得足夠的機械固位。\n❌ (A) 磷酸不是用來殺菌的。\n❌ (C) 複合樹脂的催化來自起始劑，與酸無關。\n❌ (D) 牙釉質表面並非鹼性，不需中和。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent"
+   "exp": "✅ (B) 乳牙表層多為無釉柱牙釉質，晶體彼此平行並大致垂直於表面，缺乏釉柱結構，酸蝕圖案不明顯，因此需要延長酸蝕時間才能獲得足夠的機械固位。\n❌ (A) 磷酸不是用來殺菌的。\n❌ (C) 複合樹脂的催化來自起始劑，與酸無關。\n❌ (D) 牙釉質表面並非鹼性，不需中和。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent"
   },
   {
    "n": 51,

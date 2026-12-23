@@ -884,7 +884,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
     "Lele 及 Sese 基因"
    ],
    "a": 3,
-   "exp": "✅ (D) Lewis 表現型由 Le（FUT3）與 Se（FUT2）兩組基因交互決定：Le 基因產物把 fucose 接到前驅物形成 Le^a；同時具 Se 基因者於第 2 型鏈上先加 fucose 再由 Le 作用而形成 Le^b，故分泌者呈 Le(a−b+)、非分泌者呈 Le(a+b−)。\n❌ (A) 只有 Le 基因無法區分 Le^a 與 Le^b 的形成。\n❌ (B) 只有 Hh 基因決定的是 ABH 抗原，不能決定 Lewis 型。\n❌ (C) Hh 影響的是 ABH 系統，非 Lewis 表現型的決定基因組合。\n📚 出處：Lewis 血型系統遺傳；Le／Se 基因與分泌型（secretor）的關係。"
+   "exp": "✅ (D) Lewis 表現型由 Le（FUT3）與 Se（FUT2）兩組基因交互決定：Le 基因產物把 fucose 接到前驅物形成 Le^a；同時具 Se 基因者於第 1 型鏈上先加 fucose（形成 type 1 H）再由 Le 作用而形成 Le^b，故分泌者呈 Le(a−b+)、非分泌者呈 Le(a+b−)。\n❌ (A) 只有 Le 基因無法區分 Le^a 與 Le^b 的形成。\n❌ (B) 只有 Hh 基因決定的是 ABH 抗原，不能決定 Lewis 型。\n❌ (C) Hh 影響的是 ABH 系統，非 Lewis 表現型的決定基因組合。\n📚 出處：Lewis 血型系統遺傳；Le／Se 基因與分泌型（secretor）的關係。"
   },
   {
    "n": 63,
@@ -954,7 +954,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
     "Luke（LKE）物質"
    ],
    "a": 1,
-   "exp": "✅ (B) P1 抗原建構在第 1 型／paragloboside（lacto-series）骨架上，與 P、P^k、LKE 所屬的 globoside（globo-series）路徑不同，這也是 P1 表現量個體差異大、抗 P1 多為弱冷抗體的原因。\n❌ (A) P 抗原（globoside）是 globo-series 的核心成員。\n❌ (C) P^k（Gb3／CD77）為 globoside 合成的前驅物，屬同一系列。\n❌ (D) LKE（Luke）抗原是由 globoside 再延長而來，仍屬 globo-series。\n📚 出處：P1PK／GLOB 血型系統的生化結構；globoside 與 paragloboside 合成路徑。"
+   "exp": "✅ (B) P1 抗原建構在第 2 型鏈的 paragloboside（neolacto-series）骨架上，與 P、P^k、LKE 所屬的 globoside（globo-series）路徑不同，這也是 P1 表現量個體差異大、抗 P1 多為弱冷抗體的原因。\n❌ (A) P 抗原（globoside）是 globo-series 的核心成員。\n❌ (C) P^k（Gb3／CD77）為 globoside 合成的前驅物，屬同一系列。\n❌ (D) LKE（Luke）抗原是由 globoside 再延長而來，仍屬 globo-series。\n📚 出處：P1PK／GLOB 血型系統的生化結構；globoside 與 paragloboside 合成路徑。"
   },
   {
    "n": 68,
@@ -968,7 +968,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
     "Ss 抗原"
    ],
    "a": 1,
-   "exp": "✅ (B) Kell 系統抗原依賴分子內多對雙硫鍵維持構形，DTT、AET 等硫還原劑會打斷雙硫鍵而破壞 Kell 抗原；血庫即利用 0.2 M DTT 處理紅血球，把 Kell 抗原去除以鑑別 anti-K 類抗體或處理抗 CD38 藥物干擾。\n❌ (A) Duffy 抗原對蛋白酶（ficin、papain）敏感，但對 DTT 有抗性。\n❌ (C) M、N 抗原對蛋白酶敏感，DTT 處理後仍保留。\n❌ (D) S、s 抗原對 DTT 僅部分減弱，主要是對蛋白酶敏感。\n📚 出處：紅血球抗原對試劑處理的反應表（ficin／papain、DTT／AET、glycine-acid EDTA）。"
+   "exp": "✅ (B) Kell 系統抗原依賴分子內多對雙硫鍵維持構形，DTT、AET 等硫還原劑會打斷雙硫鍵而破壞 Kell 抗原；血庫即利用 0.2 M DTT 處理紅血球，把 Kell 抗原去除以鑑別 anti-K 類抗體或處理抗 CD38 藥物干擾。\n❌ (A) Duffy 抗原對蛋白酶（ficin、papain）敏感，但對 DTT 有抗性。\n❌ (C) M、N 抗原對蛋白酶敏感，DTT 處理後仍保留。\n❌ (D) S、s 抗原對 DTT 有抗性，處理後仍保留；會使其減弱或破壞的是蛋白酶。\n📚 出處：紅血球抗原對試劑處理的反應表（ficin／papain、DTT／AET、glycine-acid EDTA）。"
   },
   {
    "n": 69,

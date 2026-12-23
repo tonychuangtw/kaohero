@@ -518,7 +518,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent5'] = {
     "藍色"
    ],
    "a": 0,
-   "exp": "✅ (A) 印模膏（製模塑膠）依熔點分色：綠色最低、紅色（棕紅）居中、灰色最高，因此邊緣塑形常用綠棒。\n❌ (B) 紅色的熔點高於綠色。\n❌ (C) 灰色的熔點最高。\n❌ (D) 藍色不是標準的分級色。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，印模膏章節"
+   "exp": "✅ (A) 印模膏（製模塑膠）依熔點分色：綠色最低、灰色居中、紅色（棕紅）最高，因此邊緣塑形常用綠棒。\n❌ (B) 紅色的熔點高於綠色，也高於灰色。\n❌ (C) 灰色的熔點介於綠色與紅色之間。\n❌ (D) 藍色不是標準的分級色。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，印模膏章節"
   },
   {
    "n": 37,
@@ -1078,7 +1078,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent5'] = {
     "關節彈響（clicking）"
    ],
    "a": 2,
-   "exp": "✅ (C) 前牙開咬是關節腔積液或後牙區早期接觸造成的，不是關節盤前脫位的典型表現，臨床上最少見。\n❌ (A) 常見。不可復位性前移位會造成開口受限（closed lock）。\n❌ (B) 常見。移位時關節後區組織受壓而疼痛。\n❌ (D) 常見。可復位性移位就是以彈響為主要表現。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion，關節盤移位章節"
+   "exp": "✅ (C) 前牙開咬多是髁頭骨質吸收、高度變短，使後牙先接觸所造成的，不是關節盤前脫位的典型表現，臨床上最少見。\n❌ (A) 常見。不可復位性前移位會造成開口受限（closed lock）。\n❌ (B) 常見。移位時關節後區組織受壓而疼痛。\n❌ (D) 常見。可復位性移位就是以彈響為主要表現。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion，關節盤移位章節"
   },
   {
    "n": 77,

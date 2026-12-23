@@ -1120,7 +1120,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "3 週前動過顱內手術"
    ],
    "a": 1,
-   "exp": "✅ (B) 非絕對禁忌：單純的胃潰瘍「病史」不是絕對禁忌（三個月內的活動性腸胃道出血才是）——真正的絕對禁忌是顱內出血史、近期中風或顱內手術、無法控制的高血壓與活動性出血。\n❌ (A) 是絕對禁忌：任何時間曾發生顱內出血。\n❌ (C) 是絕對禁忌：三個月內的缺血性中風。\n❌ (D) 是絕對禁忌：三個月內的顱內或脊髓手術。\n📚 出處：AHA/ASA Acute Ischemic Stroke Guideline；Harrison's, 21st ed., Ch. Cerebrovascular Diseases。"
+   "exp": "✅ (B) 非絕對禁忌：單純的胃潰瘍「病史」不是絕對禁忌（21 天內的腸胃道出血才是）——真正的絕對禁忌是顱內出血史、近期中風或顱內手術、無法控制的高血壓與活動性出血。\n❌ (A) 是絕對禁忌：任何時間曾發生顱內出血。\n❌ (C) 是絕對禁忌：三個月內的缺血性中風。\n❌ (D) 是絕對禁忌：三個月內的顱內或脊髓手術。\n📚 出處：AHA/ASA Acute Ischemic Stroke Guideline；Harrison's, 21st ed., Ch. Cerebrovascular Diseases。"
   },
   {
    "n": 79,

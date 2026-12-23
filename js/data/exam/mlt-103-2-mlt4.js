@@ -293,7 +293,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt4'] = {
     "第四型"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：盤尼西林可作為半抗原附著於紅血球表面，誘發 IgG/IgM 抗體結合紅血球並活化補體，造成血管內溶血，屬第二型（細胞毒型）過敏反應。\n❌ (A) 第一型為 IgE 媒介的立即型過敏（如過敏性休克、蕁麻疹）。\n❌ (C) 第三型為免疫複合物媒介（如血清病、Arthus 反應）。\n❌ (D) 第四型為 T 細胞媒介的延遲型過敏（如接觸性皮膚炎）。\n📚 出處：Abbas Cellular and Molecular Immunology 第 19 章 hypersensitivity 分類；Robbins Basic Pathology 免疫病理章節。"
+   "exp": "✅ (B) 說明：盤尼西林可作為半抗原附著於紅血球表面，誘發的抗體（主要為 IgG）結合紅血球後，紅血球由脾臟巨噬細胞經 Fc 受體清除，通常不活化補體，以血管外溶血為主，屬第二型（細胞毒型）過敏反應。\n❌ (A) 第一型為 IgE 媒介的立即型過敏（如過敏性休克、蕁麻疹）。\n❌ (C) 第三型為免疫複合物媒介（如血清病、Arthus 反應）。\n❌ (D) 第四型為 T 細胞媒介的延遲型過敏（如接觸性皮膚炎）。\n📚 出處：Abbas Cellular and Molecular Immunology 第 19 章 hypersensitivity 分類；Robbins Basic Pathology 免疫病理章節。"
   },
   {
    "n": 21,
@@ -615,7 +615,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt4'] = {
     "ligase chain reaction（LCR）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：hybrid capture assay 是以標定之 RNA 探針與目標 DNA 雜交後，用能辨識 DNA-RNA hybrid 的抗體捕捉並訊號放大，故利用此類抗體。\n❌ (B) NASBA 為恆溫核酸擴增技術，靠引子、反轉錄酶與 T7 RNA 聚合酶，不需辨識 hybrid 的抗體。\n❌ (C) PCR 靠引子與耐熱 DNA 聚合酶擴增，不使用 DNA-RNA hybrid 抗體。\n❌ (D) LCR 靠 DNA 連接酶連接互補探針，也不使用辨識 hybrid 的抗體。\n📚 出處：分子診斷學核酸擴增技術（hybrid capture assay 原理、Digene Hybrid Capture 系統）；Bishop et al., Clinical Chemistry 分子診斷章節。"
+   "exp": "✅ (A) 說明：hybrid capture assay 是以未標定的 RNA 探針與目標 DNA 雜交後，用固相上能辨識 DNA-RNA hybrid 的抗體捕捉，再加入帶酵素標記的同類抗體產生並放大訊號，故利用此類抗體。\n❌ (B) NASBA 為恆溫核酸擴增技術，靠引子、反轉錄酶與 T7 RNA 聚合酶，不需辨識 hybrid 的抗體。\n❌ (C) PCR 靠引子與耐熱 DNA 聚合酶擴增，不使用 DNA-RNA hybrid 抗體。\n❌ (D) LCR 靠 DNA 連接酶連接互補探針，也不使用辨識 hybrid 的抗體。\n📚 出處：分子診斷學核酸擴增技術（hybrid capture assay 原理、Digene Hybrid Capture 系統）；Bishop et al., Clinical Chemistry 分子診斷章節。"
   },
   {
    "n": 44,
@@ -797,7 +797,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt4'] = {
     "vaccinia virus"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：parvovirus B19 屬 Parvoviridae，基因體為單股 DNA（ssDNA），是唯一以 ssDNA 為基因體的人類致病病毒。\n❌ (B) JC virus 屬 polyomavirus，為雙股環狀 DNA。\n❌ (C) hepatitis D virus 為 RNA 病毒（負股單股 RNA）。\n❌ (D) vaccinia virus 屬 poxvirus，為雙股 DNA 病毒。\n📚 出處：病毒基因體分類（Parvovirus B19 之 ssDNA）；Fields Virology Parvoviridae 章節。"
+   "exp": "✅ (A) 說明：parvovirus B19 屬 Parvoviridae，基因體為單股 DNA（ssDNA）；同科的 human bocavirus 也是單股 DNA 病毒。\n❌ (B) JC virus 屬 polyomavirus，為雙股環狀 DNA。\n❌ (C) hepatitis D virus 為 RNA 病毒（負股單股 RNA）。\n❌ (D) vaccinia virus 屬 poxvirus，為雙股 DNA 病毒。\n📚 出處：病毒基因體分類（Parvovirus B19 之 ssDNA）；Fields Virology Parvoviridae 章節。"
   },
   {
    "n": 57,

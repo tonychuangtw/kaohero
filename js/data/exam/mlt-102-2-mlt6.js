@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
     "Bartonella henselae"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：毛工病（woolsorter's disease）為吸入炭疽桿菌孢子引起之肺炭疽，拾荒病（ragpicker's disease）為皮膚炭疽，均由 Bacillus anthracis 所致，故選 (A)。\n❌ (B) B. cereus 引起食物中毒、眼部感染，非毛工病。\n❌ (C) Brucella abortus 引起波狀熱，與此無關。\n❌ (D) Bartonella henselae 引起貓抓病、桿菌性血管瘤病。\n📚 出處：臨床微生物學「Bacillus anthracis 與職業性炭疽（woolsorter's/ragpicker's disease）」。"
+   "exp": "✅ (A) 說明：毛工病（woolsorter's disease）與拾荒病（ragpicker's disease）都是吸入炭疽桿菌孢子引起之吸入性（肺）炭疽，分別因處理羊毛、破布時吸入孢子而得名，均由 Bacillus anthracis 所致，故選 (A)。\n❌ (B) B. cereus 引起食物中毒、眼部感染，非毛工病。\n❌ (C) Brucella abortus 引起波狀熱，與此無關。\n❌ (D) Bartonella henselae 引起貓抓病、桿菌性血管瘤病。\n📚 出處：臨床微生物學「Bacillus anthracis 與職業性炭疽（woolsorter's/ragpicker's disease）」。"
   },
   {
    "n": 8,
@@ -237,7 +237,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
     "使用EDTA抗凝的兔子血漿"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：試管凝固酶試驗使用含 EDTA 之兔子血漿，若使用 citrate 抗凝血漿，檸檬酸會與鈣結合，可能干擾凝固反應或造成偽陽性，故選 (C)。\n❌ (A) 35℃培養 1～4 小時後判讀為標準流程，無偽陽性。\n❌ (B) 隔夜判讀可能出現延遲陽性或偽陽性，但非典型試管法偽陽性主因；標準為 4 小時內判讀。\n❌ (D) EDTA 抗凝血漿為凝固酶試驗建議使用者（避免鈣干擾）。\n📚 出處：臨床微生物學「Coagulase test：使用 EDTA 抗凝兔子血漿，避免 citrate」。"
+   "exp": "✅ (C) 說明：試管凝固酶試驗建議使用含 EDTA 之兔子血漿；若使用 citrate 抗凝血漿，能利用 citrate 的細菌（如 Enterococcus）會消耗檸檬酸而釋出鈣離子，使血漿自行凝固，造成偽陽性，故選 (C)。\n❌ (A) 35℃培養 1～4 小時後判讀為標準流程，無偽陽性。\n❌ (B) 隔夜才判讀的主要問題是偽陰性：部分菌株產生 staphylokinase（fibrinolysin）會把已形成的凝塊溶解，所以應先在 4 小時內觀察；4 小時為陰性者再續放至 24 小時判讀。\n❌ (D) EDTA 抗凝血漿為凝固酶試驗建議使用者，細菌不會利用 EDTA 而釋出鈣離子。\n📚 出處：臨床微生物學「Coagulase test：使用 EDTA 抗凝兔子血漿，避免 citrate」。"
   },
   {
    "n": 17,

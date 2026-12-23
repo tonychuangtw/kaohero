@@ -700,7 +700,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
     "可使用short thumb spica並固定到拇指IP joint，可協助患側固定休息"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：drummer boy palsy 指反覆性手腕與拇指動作造成橈側伸腕肌（extensor pollicis brevis、abductor pollicis longus 等）過度使用之腱鞘病變，故敘述正確。\n❌ (A) 其病理並非僅限 extensor carpi ulnaris tendinopathy，主要涉及第一背側隔間之伸拇與外展拇肌群。\n❌ (C) 並非尺神經壓迫，而為伸拇肌群之腱鞘炎。\n❌ (D) 治療上須固定包含拇指 IP joint，但 short thumb spica 通常不包含 IP，敘述有誤。\n📚 出處：手部過度使用症候群；de Quervain 氏病相關之伸拇肌群腱鞘炎"
+   "exp": "✅ (B) 說明：drummer boy palsy 指反覆性手腕與拇指動作造成伸拇長肌（extensor pollicis longus, EPL）過度使用之肌腱病變，好發於第三背側腔室、Lister 結節處，故敘述正確。\n❌ (A) 其病變肌腱是伸拇長肌（EPL），不是尺側伸腕肌（extensor carpi ulnaris）。\n❌ (C) 並非尺神經壓迫，而為伸拇長肌之肌腱病變。\n❌ (D) 伸拇長肌跨過拇指 IP joint，治療上須固定包含拇指 IP joint，但 short thumb spica 通常不包含 IP，敘述有誤。\n📚 出處：手部過度使用症候群；伸拇長肌肌腱病變（extensor pollicis longus tendinopathy）"
   },
   {
    "n": 50,
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
     "最後可以到100﹪的最大阻力做運動"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：最大阻力（1RM 概念）通常定義為個案僅能完成「一次」完全範圍動作的最大負荷，而非可完成五次，故敘述錯誤。\n❌ (A) 漸進阻力運動須先界定個案的最大阻力（1RM）作為基準。\n❌ (C) 訓練常從最大阻力的 50% 開始，逐漸增加，說法正確。\n❌ (D) 訓練最終可進展到接近 100% 最大阻力，說法正確。\n📚 出處：漸進阻力運動（PRE）原則，職能治療生理障礙學／肌力訓練章節（DeLorme 與 Watkins 原則）"
+   "exp": "✅ (B) 說明：漸進阻力運動（DeLorme 法）的最大阻力為 10RM，即個案可在完全範圍內重複動作「10 次」的最大負荷，而非 5 次，故敘述錯誤。\n❌ (A) 漸進阻力運動須先界定個案的最大阻力（10RM）作為基準。\n❌ (C) 訓練常從最大阻力的 50% 開始，逐漸增加，說法正確。\n❌ (D) 依 50%、75%、100% 逐組增加，最後一組以 100% 最大阻力進行，說法正確。\n📚 出處：漸進阻力運動（PRE）原則，職能治療生理障礙學／肌力訓練章節（DeLorme 與 Watkins 原則）"
   }
  ]
 };

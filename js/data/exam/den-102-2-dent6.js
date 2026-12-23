@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent6'] = {
     "K file有助於清除殘髓組織"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯誤在此。乳牙的根管壁薄、彎曲且根尖接近恆牙胚，不宜用 K 型銼針銼削根管壁；清除殘髓應靠倒刺根管針與沖洗。\n❌ (A) 正確。牙周韌帶已增寬代表感染已擴及根尖，需做完全牙髓切除。\n❌ (B) 正確。乳牙的牙髓切除通常一次診療即可完成。\n❌ (C) 正確。以細的倒刺根管針清除牙髓組織。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent，乳牙牙髓治療章節"
+   "exp": "✅ (D) 錯誤在此。有助於清除殘髓組織的是 Hedstrom file（H 型銼針），不是 K file；H file 只在往外拉出時切削帶出組織，進入時阻力小，較不會把感染物推出根尖，操作時仍須避免穿出根尖孔。\n❌ (A) 正確。牙周韌帶已增寬代表感染已擴及根尖，需做完全牙髓切除。\n❌ (B) 正確。乳牙的牙髓切除通常一次診療即可完成。\n❌ (C) 正確。以細的倒刺根管針清除牙髓組織。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent，乳牙牙髓治療章節"
   },
   {
    "n": 49,

@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot6'] = {
     "退休計劃（retirement planning）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：退休計劃屬工作與生產性活動（IADL／工作領域）範疇，不歸於日常生活自理（ADL）項目。\n❌ (A) 如廁衛生為個人衛生與如廁活動，屬 ADL。\n❌ (B) 穿衣為典型 ADL 項目。\n❌ (C) 維持健康（health maintenance）在 OTPF 中列於 IADL，但在脊髓損傷活動分析常歸於自我照顧之健康維護，而退休計劃則明顯不屬 ADL。\n📚 出處：AOTA OTPF 之 ADL 與 IADL 分類；脊髓損傷活動分析之 performance areas 架構。"
+   "exp": "✅ (D) 說明：退休計劃屬工作與生產性活動範疇，不歸於日常生活自理（ADL）項目。\n❌ (A) 如廁衛生為個人衛生與如廁活動，屬 ADL。\n❌ (B) 穿衣為典型 ADL 項目。\n❌ (C) 維持健康（health maintenance）在 OTPF 中列於 IADL，但在脊髓損傷活動分析常歸於自我照顧之健康維護，而退休計劃則明顯不屬 ADL。\n📚 出處：AOTA OTPF 之 ADL 與 IADL 分類；脊髓損傷活動分析之 performance areas 架構。"
   },
   {
    "n": 5,
@@ -883,7 +883,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot6'] = {
     "阻擋者（blocker）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：尋求認可者（recognition-seeker）的行為特徵即為以自吹自擂、誇大或不尋常表現來吸引他人注意、成為焦點，與題幹描述相符。\n❌ (B) 挑釁者（aggressor）是以批評、貶低或攻擊他人來表達敵意，並非為博取注意。\n❌ (C) 玩世不恭者（playboy）是以輕浮、玩樂、不投入的態度迴避團體工作。\n❌ (D) 阻擋者（blocker）以拖延、唱反調或拒絕配合阻礙團體進展。\n📚 出處：團體動力學之團體成員角色分類（Yalom 團體治療理論中的問題角色）。"
+   "exp": "✅ (A) 說明：尋求認可者（recognition-seeker）的行為特徵即為以自吹自擂、誇大或不尋常表現來吸引他人注意、成為焦點，與題幹描述相符。\n❌ (B) 挑釁者（aggressor）是以批評、貶低或攻擊他人來表達敵意，並非為博取注意。\n❌ (C) 玩世不恭者（playboy）是以輕浮、玩樂、不投入的態度迴避團體工作。\n❌ (D) 阻擋者（blocker）以拖延、唱反調或拒絕配合阻礙團體進展。\n📚 出處：團體動力學之團體成員角色分類（Benne & Sheats 的個人角色 individual roles）。"
   },
   {
    "n": 63,

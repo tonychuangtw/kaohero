@@ -169,7 +169,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt6'] = {
     "S. schleiferi subsp. schleiferi"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：S. lugdunensis 特徵為 clumping factor 反應遲緩陽性、free coagulase 陰性，且 ornithine decarboxylase 與 PYR hydrolysis 皆陽性，可據此與其他凝固酶陰性葡萄球菌區分。\n❌ (A) S. aureus 具強陽性 free coagulase（試管凝固酶），與本株陰性結果不符。\n❌ (C) S. intermedius 屬凝固酶陽性葡萄球菌，free coagulase 應為陽性。\n❌ (D) S. schleiferi subsp. schleiferi 之 PYR 與 ornithine decarboxylase 反應通常陰性，不符合本株。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Coagulase-Negative Staphylococcus 鑑定」章節。"
+   "exp": "✅ (B) 說明：S. lugdunensis 特徵為 clumping factor 反應遲緩陽性、free coagulase 陰性，且 ornithine decarboxylase 與 PYR hydrolysis 皆陽性，可據此與其他凝固酶陰性葡萄球菌區分。\n❌ (A) S. aureus 具強陽性 free coagulase（試管凝固酶），與本株陰性結果不符。\n❌ (C) S. intermedius 屬凝固酶陽性葡萄球菌，free coagulase 應為陽性。\n❌ (D) S. schleiferi subsp. schleiferi 雖同為 clumping factor 陽性、free coagulase 陰性且 PYR 陽性，但 ornithine decarboxylase 為陰性，與本株 ODC 陽性不符。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Coagulase-Negative Staphylococcus 鑑定」章節。"
   },
   {
    "n": 12,

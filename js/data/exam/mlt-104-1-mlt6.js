@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
     "Benzidine test陰性"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：革蘭氏陽性球菌、不溶血、觸酶陰性、PYR 陽性，符合 Enterococcus faecalis（PYR 陽性、γ 溶血）。其可在含 6.5% NaCl 之 BHI agar 生長，為重要鑑別特徵。\n❌ (A) E. faecalis 可使 bile esculin agar 變棕黑色，故選項敘述錯誤。\n❌ (C) Bile solubility test 為肺炎鏈球菌（S. pneumoniae）之特徵，E. faecalis 陰性。\n❌ (D) E. faecalis 屬 catalase 陰性但含 cytochrome，benzidine test 呈弱陽性或陽性，敘述有誤。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterococcus 章節；臨床微生物學「PYR 與 6.5% NaCl 試驗」。"
+   "exp": "✅ (B) 說明：革蘭氏陽性球菌、不溶血、觸酶陰性、PYR 陽性，符合 Enterococcus faecalis（PYR 陽性、γ 溶血）。其可在含 6.5% NaCl 之 BHI agar 生長，為重要鑑別特徵。\n❌ (A) E. faecalis 可使 bile esculin agar 變棕黑色，故選項敘述錯誤。\n❌ (C) Bile solubility test 為肺炎鏈球菌（S. pneumoniae）之特徵，E. faecalis 陰性。\n❌ (D) Benzidine test 偵測細胞色素，葡萄球菌、微球菌為陽性，鏈球菌與腸球菌一般為陰性；陰性是這類觸酶陰性球菌的共通性質，無法指出是腸球菌，鑑別力不如耐 6.5% NaCl，故非最佳答案。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterococcus 章節；臨床微生物學「PYR 與 6.5% NaCl 試驗」。"
   },
   {
    "n": 20,
@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
     "A. rossii"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Aggregatibacter actinomycetemcomitans（原 Actinobacillus actinomycetemcomitans）為 Actinobacillus 屬中從人類最常分離者，與侵襲性牙周炎及心內膜炎相關。\n❌ (B) A. hominis 主要與動物相關，並非人類最常分離的 Actino bacillus。\n❌ (C) A. suis 主要感染豬隻，屬動物病原。\n❌ (D) A. rossii 亦與動物（豬）相關，非人類主要分離菌。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Actinobacillus 屬」章節；臨床微生物學課本 HACEK 菌群相關內容。"
+   "exp": "✅ (A) 說明：Aggregatibacter actinomycetemcomitans（原 Actinobacillus actinomycetemcomitans）為 Actinobacillus 屬中從人類最常分離者，與侵襲性牙周炎及心內膜炎相關。\n❌ (B) A. hominis 雖可由人類呼吸道分離（如慢性肺病患者），但相當少見，並非人類最主要分離的 Actinobacillus。\n❌ (C) A. suis 主要感染豬隻，屬動物病原。\n❌ (D) A. rossii 亦與動物（豬）相關，非人類主要分離菌。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Actinobacillus 屬」章節；臨床微生物學課本 HACEK 菌群相關內容。"
   },
   {
    "n": 28,
@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
     "Arcobacter cryaerophilus"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Helicobacter pylori 具強力 urease，可分解尿素產生 CO2，患者服用 13C 或 14C 標記尿素後檢測呼出氣體中的標記 CO2，即 urea breath test，用以診斷 H. pylori 感染。\n❌ (B) Campylobacter upsaliensis 雖部分菌株具 urease，但臨床不以 urea breath test 作為主要鑑定。\n❌ (C) Wolinella succinogenes 為動物口腔／消化道菌，非尿素呼氣試驗標的。\n❌ (D) Arcobacter cryaerophilus 不以此試驗鑑定。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Helicobacter pylori 診斷」；臨床微生物學課本幽門螺旋桿菌章節。"
+   "exp": "✅ (A) 說明：Helicobacter pylori 具強力 urease，可分解尿素產生 CO2，患者服用 13C 或 14C 標記尿素後檢測呼出氣體中的標記 CO2，即 urea breath test，用以診斷 H. pylori 感染。\n❌ (B) Campylobacter upsaliensis 為 urease 陰性，無法以 urea breath test 偵測。\n❌ (C) Wolinella succinogenes 為動物口腔／消化道菌，非尿素呼氣試驗標的。\n❌ (D) Arcobacter cryaerophilus 不以此試驗鑑定。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Helicobacter pylori 診斷」；臨床微生物學課本幽門螺旋桿菌章節。"
   },
   {
    "n": 29,
@@ -797,7 +797,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
     "60"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：無植入物之深部切口外科部位感染，定義為手術後 30 天內發生。\n❌ (A) 7 天為表淺切口感染的定義中的部分時間點，非深部切口無植入物之期限。\n❌ (C) 42 天非標準定義。\n❌ (D) 60 天非標準定義（有植入物者為術後 1 年內）。\n📚 出處：CDC/NHSN 院內感染監測定義「Surgical Site Infection」。"
+   "exp": "✅ (B) 說明：無植入物之深部切口外科部位感染，定義為手術後 30 天內發生。\n❌ (A) 7 天非標準定義；表淺切口感染的期限同樣是術後 30 天內。\n❌ (C) 42 天非標準定義。\n❌ (D) 60 天非標準定義（有植入物者為術後 1 年內）。\n📚 出處：CDC/NHSN 院內感染監測定義「Surgical Site Infection」。"
   },
   {
    "n": 57,

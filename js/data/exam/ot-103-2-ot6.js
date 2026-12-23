@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot6'] = {
     "Hip adduction－Poor grade"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Hip adduction Good grade 採側臥、下側髖外展、上側髖內收之姿勢；Knee flexion Poor grade 亦取側臥、上側膝屈曲之姿勢，兩者可在同一姿勢下測量。\n❌ (A) Trunk extension Normal grade 取俯臥，姿勢不同。\n❌ (C) Elbow flexion Good grade 取坐姿，姿勢不同。\n❌ (D) Hip adduction Poor grade 取仰臥，與 Good grade 側臥姿勢不同。\n📚 出處：徒手肌力測試（MMT）各肌群施測姿勢對照；Daniels & Worthingham 肌力測試。"
+   "exp": "✅ (B) 說明：Hip adduction Good grade 採側臥、受測腳在下側，施測者將上側腳托在外展位，下側腳往上內收抗重力與阻力；Knee flexion Poor grade 亦取側臥、上側膝屈曲之姿勢，兩者可在同一姿勢下測量。\n❌ (A) Trunk extension Normal grade 取俯臥，姿勢不同。\n❌ (C) Elbow flexion Good grade 取坐姿，姿勢不同。\n❌ (D) Hip adduction Poor grade 取仰臥，與 Good grade 側臥姿勢不同。\n📚 出處：徒手肌力測試（MMT）各肌群施測姿勢對照；Daniels & Worthingham 肌力測試。"
   },
   {
    "n": 12,

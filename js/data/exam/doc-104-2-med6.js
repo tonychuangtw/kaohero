@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med6'] = {
     "≦60 mmHg"
    ],
    "a": 3,
-   "exp": "✅ (D) 動脈血氧分壓「小於或等於 60 mmHg」（相當於血氧飽和度約 90%）是長期氧氣治療與運動時補充氧氣的公認門檻——低於此值即進入氧合曲線的陡降段，組織缺氧風險大增。\n❌ (A) 81–91 mmHg 屬正常範圍。\n❌ (B) 71–80 mmHg 雖偏低但尚未達補充氧氣的標準。\n❌ (C) 61–70 mmHg 接近門檻，仍未達到。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Pulmonary rehabilitation: supplemental oxygen）；ATS/ERS Statement。"
+   "exp": "✅ (D) 動脈血氧分壓「小於或等於 60 mmHg」（相當於血氧飽和度約 90%）已屬明顯低血氧，低於此值即進入氧合曲線的陡降段，組織缺氧風險大增，運動訓練時可考慮同時給予氧氣。（長期氧氣治療的門檻更嚴：休息時 ≤55 mmHg，或 56–59 mmHg 合併肺心症、紅血球過多等。）\n❌ (A) 81–91 mmHg 屬正常範圍。\n❌ (B) 71–80 mmHg 雖偏低但尚未達補充氧氣的標準。\n❌ (C) 61–70 mmHg 接近門檻，仍未達到。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Pulmonary rehabilitation: supplemental oxygen）；ATS/ERS Statement。"
   },
   {
    "n": 66,
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med6'] = {
     "使用特殊電動輪椅"
    ],
    "a": 3,
-   "exp": "✅ (D) 第四頸髓損傷者保有膈神經（第三至五頸髓）可自主呼吸，並保留頸部與肩部上提動作——可以用下巴、吸吐氣或頭部控制的「特殊電動輪椅」達成獨立移動，這是此損傷高度最重要的功能目標。\n❌ (A) 淋浴需要軀幹與上肢功能，第四頸髓損傷者完全依賴他人。\n❌ (B) 使用湯匙進食需要第六頸髓以上（肱二頭肌與伸腕肌）加輔具才可能達成。\n❌ (C) 自行轉位需要三頭肌功能（第七頸髓），第四頸髓損傷者無法做到。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Functional outcomes by level of spinal cord injury）。"
+   "exp": "✅ (D) 第四頸髓損傷者保有膈神經（第三至五頸髓）可自主呼吸，並保留頸部與肩部上提動作——可以用下巴、吸吐氣或頭部控制的「特殊電動輪椅」達成獨立移動，這是此損傷高度最重要的功能目標。\n❌ (A) 淋浴需要軀幹與上肢功能，第四頸髓損傷者完全依賴他人。\n❌ (B) 使用湯匙進食至少要保有第五頸髓的屈肘功能（肱二頭肌），再配合腕部支架、萬用套等輔具才可能達成，第四頸髓損傷者沒有屈肘功能。\n❌ (C) 自行轉位需要三頭肌功能（第七頸髓），第四頸髓損傷者無法做到。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Functional outcomes by level of spinal cord injury）。"
   },
   {
    "n": 70,

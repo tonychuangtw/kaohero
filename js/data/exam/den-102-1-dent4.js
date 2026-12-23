@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent4'] = {
     "24小時"
    ],
    "a": 1,
-   "exp": "✅ (B) 拔牙後疼痛在麻醉退去後逐漸上升，約在術後 12 小時達到高峰，之後逐日減輕。\n❌ (A) 8 小時時疼痛仍在上升階段。\n❌ (C) 16 小時已過高峰。\n❌ (D) 24 小時疼痛多已明顯緩解（腫脹才在此時達高峰）。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，術後照護章節"
+   "exp": "✅ (B) 拔牙後疼痛在麻醉退去後逐漸上升，約在術後 12 小時達到高峰，之後逐日減輕。\n❌ (A) 8 小時時疼痛仍在上升階段。\n❌ (C) 16 小時已過高峰。\n❌ (D) 24 小時已過疼痛高峰（腫脹則更晚，約在術後 36 至 48 小時才達高峰）。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，術後照護章節"
   },
   {
    "n": 13,

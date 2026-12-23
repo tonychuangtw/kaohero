@@ -353,7 +353,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent6'] = {
     "translation＞intrusion＞tipping"
    ],
    "a": 0,
-   "exp": "✅ (A) 理想力量依牙根受力面積由大到小：整體移動（translation）需 150 至 250 gm、傾斜移動（tipping）35 至 60 gm、壓入（intrusion）10 至 20 gm。\n❌ (B) 傾斜移動所需的力量小於整體移動。\n❌ (C) 壓入所需的力量最小。\n❌ (D) 壓入不會大於傾斜移動。\n📚 出處：Proffit, Contemporary Orthodontics，矯正力量章節"
+   "exp": "✅ (A) 理想力量依牙根受力面積由大到小：整體移動（translation）需 70 至 120 gm、傾斜移動（tipping）35 至 60 gm、壓入（intrusion）10 至 20 gm。\n❌ (B) 傾斜移動所需的力量小於整體移動。\n❌ (C) 壓入所需的力量最小。\n❌ (D) 壓入不會大於傾斜移動。\n📚 出處：Proffit, Contemporary Orthodontics，矯正力量章節"
   },
   {
    "n": 25,

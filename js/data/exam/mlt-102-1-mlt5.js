@@ -489,7 +489,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt5'] = {
     "伊紅黃（eosin yellow）"
    ],
    "a": 2,
-   "exp": "✅ (C) Samson's solution 含洋紅（fuchsin），可染腦脊髓液中白血球的細胞核呈紅色，另含冰醋酸與甲烯基藍分別溶解紅血球及染背景。\n❌ (A) 冰醋酸作用為破壞並溶解紅血球，非染核。\n❌ (B) 甲烯基藍為背景染色成分，非染白血球核的主要染料。\n❌ (D) 伊紅黃非 Samson's solution 染核成分。\n📚 出處：臨床鏡檢學腦脊髓液細胞計數（Samson's solution 之染色成分）"
+   "exp": "✅ (C) Samson's solution 含洋紅（fuchsin），可染腦脊髓液中白血球的細胞核呈紅色，另含冰醋酸（溶解紅血球）與酚（phenol）。\n❌ (A) 冰醋酸作用為破壞並溶解紅血球，非染核。\n❌ (B) 甲烯基藍不是 Samson's solution 的成分。\n❌ (D) 伊紅黃非 Samson's solution 染核成分。\n📚 出處：臨床鏡檢學腦脊髓液細胞計數（Samson's solution 之染色成分）"
   },
   {
    "n": 35,

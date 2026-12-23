@@ -895,7 +895,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
     "Allen Cognitive Level Test"
    ],
    "a": 0,
-   "exp": "✅ (A) A-ONE（OT-ADL Neurobehavioral Evaluation）是在個案實際執行盥洗、穿衣、進食等日常活動時同步觀察，由其表現錯誤型態推論認知與神經行為缺損。\n❌ (B) 連續描繪測驗是紙筆測驗，測注意力轉換與執行功能，並非功能表現的直接觀察。\n❌ (C) Toglia Category Assessment 以卡片分類測概念形成與策略運用，屬桌面式測驗。\n❌ (D) Allen 認知階層測驗以皮革縫線作業判定認知階層，是標準化的模擬作業，非日常生活功能觀察。\n📚 出處：認知知覺評估—A-ONE 以 ADL 觀察推論神經行為缺損"
+   "exp": "✅ (A) A-ONE（OT-ADL Neurobehavioral Evaluation）是在個案實際執行盥洗、穿衣、進食等日常活動時同步觀察，由其表現錯誤型態推論認知與神經行為缺損。\n❌ (B) 連續描繪測驗是紙筆測驗，測注意力轉換與執行功能，並非功能表現的直接觀察。\n❌ (C) Toglia Category Assessment 以塑膠餐具依大小、顏色、種類分類，測分類概念形成與策略運用，屬桌面式測驗。\n❌ (D) Allen 認知階層測驗以皮革縫線作業判定認知階層，是標準化的模擬作業，非日常生活功能觀察。\n📚 出處：認知知覺評估—A-ONE 以 ADL 觀察推論神經行為缺損"
   },
   {
    "n": 64,

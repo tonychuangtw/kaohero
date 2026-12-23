@@ -351,7 +351,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "14～21小時"
    ],
    "a": 1,
-   "exp": "✅ (B) 嗜中性白血球自骨髓釋出後在週邊血循環中停留時間短，半衰期約 6～8 小時，整體循環壽命約 6～10 小時，之後即離開血流進入組織。\n❌ (A) 6～10 天為紅血球在週邊血的壽命，非嗜中性白血球。\n❌ (C) 14～21 天數值過長，嗜中性白血球不會在血中存活這麼久。\n❌ (D) 14～21 小時亦明顯高估其循環時間。\n📚 出處：Wintrobe's Clinical Hematology 白血球動力學章節；neutrophil circulating half-life。"
+   "exp": "✅ (B) 嗜中性白血球自骨髓釋出後在週邊血循環中停留時間短，半衰期約 6～8 小時，整體循環壽命約 6～10 小時，之後即離開血流進入組織。\n❌ (A) 6～10 天遠超過嗜中性白血球在週邊血的停留時間（紅血球壽命約 120 天，也不是此數值）。\n❌ (C) 14～21 天數值過長，嗜中性白血球不會在血中存活這麼久。\n❌ (D) 14～21 小時亦明顯高估其循環時間。\n📚 出處：Wintrobe's Clinical Hematology 白血球動力學章節；neutrophil circulating half-life。"
   },
   {
    "n": 25,
@@ -916,7 +916,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "O基因的產物為fucosyltransferase"
    ],
    "a": 2,
-   "exp": "✅ (C) ABO 基因位於第 9 對染色體，A 與 B 對偶基因產物僅相差 4 個胺基酸（第 266、268、310、354 位），此差異決定 A 與 B 轉移酶的特異性。\n❌ (A) ABO 基因位於第 9 對染色體（9q34），非第 1 對。\n❌ (B) A 與 B 基因的核苷酸差異多處，但主宰特異性的是 4 個胺基酸差異，非 12 個核苷酸。\n❌ (D) O 基因產物為無活性的截短蛋白，不具 fucosyltransferase 活性；fucosyltransferase（H 基因產物）負責將 fucose 接到前驅物形成 H 抗原。\n📚 出處：Blood Banking 血型遺傳章節；ABO 基因定位與 A/B 轉移酶胺基酸差異。"
+   "exp": "✅ (C) ABO 基因位於第 9 對染色體，A 與 B 對偶基因產物僅相差 4 個胺基酸（第 176、235、266、268 位），此差異決定 A 與 B 轉移酶的特異性。\n❌ (A) ABO 基因位於第 9 對染色體（9q34），非第 1 對。\n❌ (B) A 與 B 基因的核苷酸差異多處，但主宰特異性的是 4 個胺基酸差異，非 12 個核苷酸。\n❌ (D) O 基因產物為無活性的截短蛋白，不具 fucosyltransferase 活性；fucosyltransferase（H 基因產物）負責將 fucose 接到前驅物形成 H 抗原。\n📚 出處：Blood Banking 血型遺傳章節；ABO 基因定位與 A/B 轉移酶胺基酸差異。"
   },
   {
    "n": 65,

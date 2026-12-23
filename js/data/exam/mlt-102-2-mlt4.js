@@ -337,7 +337,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt4'] = {
     "HLA-B27"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：僵直性脊椎炎與 HLA-B27 高度相關，約 90% 以上病患帶有此基因，是最經典的 HLA 疾病關聯。\n❌ (A) HLA-A3 與 hemochromatosis（A3 常與 B14 連鎖）相關，不是僵直性脊椎炎。\n❌ (B) HLA-A8 通常與 Sjögren's syndrome、自體免疫相關，非脊椎炎基因。\n❌ (C) HLA-B14 與血色素沉著症（hemochromatosis）相關，與僵直性脊椎炎無關。\n📚 出處：Robbins Basic Pathology 免疫病理與自體免疫疾病章節（HLA-B27 與僵直性脊椎炎）；Levinson 免疫學 HLA 關聯表。"
+   "exp": "✅ (D) 說明：僵直性脊椎炎與 HLA-B27 高度相關，約 90% 以上病患帶有此基因，是最經典的 HLA 疾病關聯。\n❌ (A) HLA-A3 與 hemochromatosis（A3 常與 B14 連鎖）相關，不是僵直性脊椎炎。\n❌ (B) HLA-A 座的命名抗原中並沒有 A8；與 Sjögren's syndrome 等自體免疫疾病相關的是 HLA-B8，也不是僵直性脊椎炎的相關基因。\n❌ (C) HLA-B14 與血色素沉著症（hemochromatosis）相關，與僵直性脊椎炎無關。\n📚 出處：Robbins Basic Pathology 免疫病理與自體免疫疾病章節（HLA-B27 與僵直性脊椎炎）；Levinson 免疫學 HLA 關聯表。"
   },
   {
    "n": 24,

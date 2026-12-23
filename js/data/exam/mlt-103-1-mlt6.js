@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
     "Cornmeal Tween 80 agar"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Cornmeal Tween 80 agar 可誘導 Candida albicans 產生厚膜孢子（chlamydospore）及真正菌絲、芽生孢子，為觀察其顯微形態與鑑定之標準培養基，25～37℃培養。\n❌ (A) Brain heart infusion agar 為一般營養培養基，用於細菌或黴菌增殖，不誘導厚膜孢子。\n❌ (B) Sabouraud dextrose agar 為黴菌分離用培養基，不特別誘導形態特徵。\n❌ (C) Blood agar plate 為細菌培養基，亦不誘導厚膜孢子。\n📚 出處：臨床微生物學「Cornmeal Tween 80 agar 與 Candida albicans 厚膜孢子鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology。"
+   "exp": "✅ (D) 說明：Cornmeal Tween 80 agar 可誘導 Candida albicans 產生厚膜孢子（chlamydospore）及真正菌絲、芽生孢子，為觀察其顯微形態與鑑定之標準培養基，約 25℃（室溫）培養，37℃ 不利厚膜孢子形成。\n❌ (A) Brain heart infusion agar 為一般營養培養基，用於細菌或黴菌增殖，不誘導厚膜孢子。\n❌ (B) Sabouraud dextrose agar 為黴菌分離用培養基，不特別誘導形態特徵。\n❌ (C) Blood agar plate 為細菌培養基，亦不誘導厚膜孢子。\n📚 出處：臨床微生物學「Cornmeal Tween 80 agar 與 Candida albicans 厚膜孢子鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology。"
   },
   {
    "n": 74,

@@ -672,7 +672,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot1'] = {
     "氣管道收縮"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：吸菸煙霧刺激無髓鞘C型神經纖維所引發的軸突反射（axon reflex），可釋放物質P等使氣道平滑肌收縮，引起氣管道收縮。\n❌ (A) Hering-Breuer反射源自肺擴張受器（有髓鞘纖維），非C纖維所引。\n❌ (B) 心跳加快非吸菸刺激C纖維的直接反應。\n❌ (C) 呼吸變快、變大為反射性效應，但此題強調C纖維受刺激主要引起氣道收縮。\n📚 出處：Guyton《Textbook of Medical Physiology》呼吸調控與肺感受器章節。"
+   "exp": "✅ (D) 說明：吸菸煙霧刺激無髓鞘C型神經纖維所引發的軸突反射（axon reflex），可釋放物質P等使氣道平滑肌收縮，引起氣管道收縮。\n❌ (A) Hering-Breuer反射源自肺擴張受器（有髓鞘纖維），非C纖維所引。\n❌ (B) 心跳加快非吸菸刺激C纖維的直接反應。\n❌ (C) C纖維受刺激引起的呼吸反射是呼吸變快、變淺，而非變大。\n📚 出處：Guyton《Textbook of Medical Physiology》呼吸調控與肺感受器章節。"
   },
   {
    "n": 48,
@@ -728,7 +728,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot1'] = {
     "促進脂肪組織進行脂肪分解（lipolysis）"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：腎上腺素由腎上腺髓質（adrenal medulla）的嗜鉻細胞分泌，並非由皮質分泌，故B錯誤。\n❌ (A) 腎上腺素確實由髓質分泌，敘述正確。\n❌ (C) 腎上腺素可促進肌肉糖質分解產生葡萄糖，敘述正確。\n❌ (D) 腎上腺素可活化脂肪酶促進脂肪分解，敘述正確。\n📚 出處：Guyton《Textbook of Medical Physiology》腎上腺髓質荷爾蒙章節。"
+   "exp": "✅ (B) 說明：腎上腺素由腎上腺髓質（adrenal medulla）的嗜鉻細胞分泌，並非由皮質分泌，故B錯誤。\n❌ (A) 腎上腺素確實由髓質分泌，敘述正確。\n❌ (C) 腎上腺素可促進肌肉肝醣分解，產生葡萄糖-6-磷酸供肌肉自身糖解利用，敘述正確。\n❌ (D) 腎上腺素可活化脂肪酶促進脂肪分解，敘述正確。\n📚 出處：Guyton《Textbook of Medical Physiology》腎上腺髓質荷爾蒙章節。"
   },
   {
    "n": 52,

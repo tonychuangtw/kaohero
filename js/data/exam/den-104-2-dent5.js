@@ -799,7 +799,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
     "通常使用在磷酸鋅黏合劑（zinc phosphate cement）的調拌"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯誤在此。冷凍調板延長的是「調拌與操作」時間；黏合劑進入溫暖的口腔後仍會依原本的速率凝固。\n❌ (A) 正確。低溫延緩反應而延長操作時間。\n❌ (B) 正確。可多加約 50% 的粉量而不縮短操作時間。\n❌ (D) 正確。它是磷酸鋅黏合劑的經典調拌技巧。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，黏合劑章節"
+   "exp": "✅ (C) 錯誤在此。冷凍調板延長的是「調拌與操作」時間；因為加入的粉劑較多，黏合劑進入溫暖的口腔後凝固時間反而縮短。\n❌ (A) 正確。低溫延緩反應而延長操作時間。\n❌ (B) 正確。可多加約 50% 的粉量而不縮短操作時間。\n❌ (D) 正確。它是磷酸鋅黏合劑的經典調拌技巧。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，黏合劑章節"
   },
   {
    "n": 57,

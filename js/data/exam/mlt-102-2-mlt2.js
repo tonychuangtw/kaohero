@@ -900,7 +900,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "Factor XI"
    ],
    "a": 0,
-   "exp": "✅ (A) Prothrombin（factor II）含兩個 kringle domain，位於其 Gla domain 之後、serine protease domain 之前，可與因子 Va 及凝血酶原複合體交互作用。\n❌ (B) Protein C 屬 vitamin K 依賴抗凝蛋白，具 Gla domain 與 EGF-like domain，但不含 kringle domain。\n❌ (C) Protein S 亦為 vitamin K 依賴抗凝蛋白，含 Gla domain 及 thrombospondin-like 區域，無 kringle domain。\n❌ (D) Factor XI 為雙聚體 serine protease zymogen，含 apple domain，不含 kringle domain。\n📚 出處：Williams Hematology，Prothrombin 結構章節；kringle domain 見於 prothrombin、plasminogen、tPA。"
+   "exp": "✅ (A) Prothrombin（factor II）含兩個 kringle domain，位於其 Gla domain 之後、serine protease domain 之前，可與因子 Va 及凝血酶原複合體交互作用。\n❌ (B) Protein C 屬 vitamin K 依賴抗凝蛋白，具 Gla domain 與 EGF-like domain，但不含 kringle domain。\n❌ (C) Protein S 亦為 vitamin K 依賴抗凝蛋白，含 Gla domain、thrombin-sensitive 區域、EGF-like domain 及 SHBG-like 區域，無 kringle domain。\n❌ (D) Factor XI 為雙聚體 serine protease zymogen，含 apple domain，不含 kringle domain。\n📚 出處：Williams Hematology，Prothrombin 結構章節；kringle domain 見於 prothrombin、plasminogen、tPA。"
   },
   {
    "n": 64,

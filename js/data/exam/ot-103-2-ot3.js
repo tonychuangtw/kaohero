@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
     "8"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Borg 原始量表以 6 分代表「完全不費力」（very, very light），故答案為 6。\n❌ (A) 0 分並非 Borg 原始 RPE 量表的起點，0 常出現於修改版（0–10 分）量表。\n❌ (B) 4 分非「完全不費力」對應分數。\n❌ (D) 8 分亦非「完全不費力」對應分數。\n📚 出處：運動生理／職能治療《Borg Rate of Perceived Exertion Scale》6–20 分版，6 分＝完全不費力"
+   "exp": "✅ (C) 說明：Borg 原始量表以 6 分代表「完全不費力」（no exertion at all），7 分才是「非常非常輕鬆」（very, very light），故答案為 6。\n❌ (A) 0 分並非 Borg 原始 RPE 量表的起點，0 常出現於修改版（0–10 分）量表。\n❌ (B) 4 分非「完全不費力」對應分數。\n❌ (D) 8 分亦非「完全不費力」對應分數。\n📚 出處：運動生理／職能治療《Borg Rate of Perceived Exertion Scale》6–20 分版，6 分＝完全不費力"
   },
   {
    "n": 33,

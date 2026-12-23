@@ -646,7 +646,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
     "place-and-hold exercise"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：屈指肌腱修補後以肌腱滑動運動（tendon gliding exercise）最具關鍵性，可使修補處在保護範圍內滑動，減少沾黏。\n❌ (A) Coban 包紮用於控制水腫，非抗沾黏的主要運動策略。\n❌ (C) Buddy strap 用於鄰指固定與保護，與肌腱滑動無關。\n❌ (D) Place-and-hold 為動作再學習策略，並非肌腱滑動訓練。\n📚 出處：屈指肌腱修補後之復健（tendon gliding exercises）；職能治療手部創傷章節"
+   "exp": "✅ (B) 說明：屈指肌腱修補後以肌腱滑動運動（tendon gliding exercise）最具關鍵性，可使修補處在保護範圍內滑動，減少沾黏。\n❌ (A) Coban 包紮用於控制水腫，非抗沾黏的主要運動策略。\n❌ (C) Buddy strap 用於鄰指固定與保護，與肌腱滑動無關。\n❌ (D) Place-and-hold 是先被動將手指擺至屈曲位，再輕微主動收縮維持，屬早期主動活動方案，雖也能帶動肌腱，但須視縫合強度並控制出力，不如肌腱滑動運動適合作為居家防沾黏的首選。\n📚 出處：屈指肌腱修補後之復健（tendon gliding exercises）；職能治療手部創傷章節"
   },
   {
    "n": 46,

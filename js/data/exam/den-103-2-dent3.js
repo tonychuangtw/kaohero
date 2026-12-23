@@ -296,7 +296,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent3'] = {
     "超音波器械屬於GroupⅥ"
    ],
    "a": 3,
-   "exp": "✅ (D) 依 Cohen 的六大類分法，超音波（音波）驅動的器械歸為第六類。\n❌ (A) GG 與 peeso 鑽針屬第四類（旋轉切削器械）。\n❌ (B) K 型銼針屬第一類（手用器械）。\n❌ (C) 鎳鈦旋轉器械屬第五類。\n📚 出處：Cohen's Pathways of the Pulp，根管器械分類章節"
+   "exp": "✅ (D) 依 Cohen 的六大類分法，超音波（音波）驅動的器械歸為第六類。\n❌ (A) GG 與 peeso 鑽針屬第二類（低速長柄旋轉器械）。\n❌ (B) K 型銼針屬第一類（手用器械）。\n❌ (C) Protaper、Profile 等鎳鈦旋轉器械屬第三類；第四類是可三維自動貼合根管形態的器械。\n📚 出處：Cohen's Pathways of the Pulp，根管器械分類章節"
   },
   {
    "n": 21,

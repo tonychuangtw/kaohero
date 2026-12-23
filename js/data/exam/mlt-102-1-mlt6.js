@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "cholesterol"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：細菌細胞膜一般不含膽固醇（cholesterol）；黴漿菌（Mycoplasma）為例外，其細胞膜含膽固醇以維持膜穩定。\n❌ (A) phosphatidyl glycerol 為細菌細胞膜常見磷脂質成分。\n❌ (B) phosphatidyl ethanolamine 亦為細菌細胞膜主要磷脂質之一。\n❌ (C) diphosphatidyl glycerol（cardiolipin）為細菌細胞膜常見成分，革蘭氏陰性菌尤其富含。\n📚 出處：微生物學「細菌細胞膜脂質組成」；Mycoplasma 細胞膜含膽固醇之特性。"
+   "exp": "✅ (D) 說明：細菌細胞膜一般不含膽固醇（cholesterol）；黴漿菌（Mycoplasma）為例外，其細胞膜含膽固醇以維持膜穩定。\n❌ (A) phosphatidyl glycerol 為細菌細胞膜常見磷脂質成分。\n❌ (B) phosphatidyl ethanolamine 亦為細菌細胞膜主要磷脂質之一。\n❌ (C) diphosphatidyl glycerol（cardiolipin）為細菌細胞膜常見成分，革蘭氏陽性菌與陰性菌皆有。\n📚 出處：微生物學「細菌細胞膜脂質組成」；Mycoplasma 細胞膜含膽固醇之特性。"
   },
   {
    "n": 5,
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "Legionella spp.—Buffered charcoal-yeast extract（BCYE）agar"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Aeromonas spp. 可於 TCBS agar 生長，但 TCBS 為弧菌（Vibrio）的選擇性培養基，通常以 TCBS 分離 Vibrio cholerae 等弧菌；Aeromonas 常用 blood agar 或 ampicillin 含培養基（如 CIN agar 用於 Yersinia），故此配對錯誤。\n❌ (A) 說明：Gardnerella vaginalis 可用 human blood bilayer Tween（HBT）agar 分離，配對正確。\n❌ (C) 說明：E. coli O157:H7 不發酵 sorbitol，故以 MacConkey sorbitol agar 呈無色菌落篩檢，配對正確。\n❌ (D) 說明：Legionella spp. 需 cysteine 與鐵，以 BCYE agar 培養，配對正確。\n📚 出處：臨床微生物學「選擇性培養基與細菌分離」章節，TCBS、HBT、SMAC、BCYE 之用途。"
+   "exp": "✅ (B) 說明：TCBS 為弧菌（Vibrio）的選擇性培養基，通常以 TCBS 分離 Vibrio cholerae 等弧菌，Aeromonas spp. 在其上多半生長不良或不生長；Aeromonas 常用含 ampicillin 的 blood agar 或 CIN agar（含 cefsulodin、irgasan、novobiocin，亦用於 Yersinia）分離，故此配對錯誤。\n❌ (A) 說明：Gardnerella vaginalis 可用 human blood bilayer Tween（HBT）agar 分離，配對正確。\n❌ (C) 說明：E. coli O157:H7 不發酵 sorbitol，故以 MacConkey sorbitol agar 呈無色菌落篩檢，配對正確。\n❌ (D) 說明：Legionella spp. 需 cysteine 與鐵，以 BCYE agar 培養，配對正確。\n📚 出處：臨床微生物學「選擇性培養基與細菌分離」章節，TCBS、HBT、SMAC、BCYE 之用途。"
   },
   {
    "n": 74,

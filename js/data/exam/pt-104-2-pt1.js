@@ -981,7 +981,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt1'] = {
     "不一定"
    ],
    "a": 1,
-   "exp": "✅ (B) 在步態週期 50-60%（站立末期，heel-off 至 toe-off），股四頭肌進行離心收縮以控制膝屈曲，肌肉功率為負值。\n❌ (A) 正值功率代表向心收縮，如擺盪初期。\n❌ (C) 功率為零代表等長收縮，不符此階段。\n❌ (D) 此階段肌肉收縮模式明確，非不一定。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，Knee 章節（muscle power）",
+   "exp": "✅ (B) 在步態週期 50-60%（站立末期，heel-off 至 toe-off），股四頭肌進行離心收縮以控制膝屈曲，肌肉功率為負值。\n❌ (A) 正值功率代表向心收縮，如站立中期前段膝由屈曲轉為伸直時。\n❌ (C) 功率為零代表等長收縮，不符此階段。\n❌ (D) 此階段肌肉收縮模式明確，非不一定。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，Knee 章節（muscle power）",
    "fig": "img/q/104090_311_11_69.webp"
   },
   {

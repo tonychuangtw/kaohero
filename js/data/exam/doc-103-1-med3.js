@@ -534,7 +534,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
     "血壓 > 130/80 mmHg"
    ],
    "a": 2,
-   "exp": "✅ (C) 糖尿病腎病變最早期的變化是「腎絲球高過濾」——腎絲球內壓上升使過濾率反常地升高（超過 120 mL/min），此時尿液白蛋白還正常，是可逆的第一期。\n❌ (A) 微量白蛋白尿（30–300 mg/day）已是第三期，比高過濾期晚。\n❌ (B) 血清肌酸酐上升代表腎功能已明顯受損，屬更晚期。\n❌ (D) 高血壓通常在微量白蛋白尿之後才出現。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Diabetic nephropathy: natural history）；Mogensen stages。"
+   "exp": "✅ (C) 糖尿病腎病變最早期的變化是「腎絲球高過濾」——腎絲球內壓上升使過濾率反常地升高（超過 120 mL/min），此時尿液白蛋白還正常，是可逆的第一期。\n❌ (A) 微量白蛋白尿（30–300 mg/day）已是第三期，比高過濾期晚。\n❌ (B) 血清肌酸酐上升代表腎功能已明顯受損，屬更晚期。\n❌ (D) 第 2 型糖尿病病人常在診斷時就已有高血壓，多與胰島素阻抗、肥胖或本態性高血壓有關，不能當作腎病變最早期的表現；第 1 型則多在微量白蛋白尿出現前後血壓才上升。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Diabetic nephropathy: natural history）；Mogensen stages。"
   },
   {
    "n": 38,

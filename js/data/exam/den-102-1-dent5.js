@@ -548,7 +548,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent5'] = {
     "頰棚（buccal shelf）"
    ],
    "a": 1,
-   "exp": "✅ (B) 解剖型印模在托子就位時，遠離牙齒的遠心端組織最先被壓迫（托子以牙齒為支點下壓），因此該處受力最大。\n❌ (A) 近心牙嵴靠近支柱牙，受力較小。\n❌ (C) 舌側牙嵴不是主要受壓區。\n❌ (D) 頰棚是承力區但在解剖型印模中並非受壓最大的地方。\n📚 出處：McCracken's Removable Partial Prosthodontics，印模技術章節"
+   "exp": "✅ (B) 解剖型印模記錄的是殘嵴未受咬合負荷時的靜止形態。義齒受咬合力時，近心端有支柱牙的鉤靠支撐、幾乎不下沉，基底會以鉤靠為軸向組織側旋轉，越往遠心位移越大，因此遠離牙齒的遠心牙嵴受到較大的壓力。\n❌ (A) 近心牙嵴靠近支柱牙，受力較小。\n❌ (C) 舌側牙嵴不是主要受壓區。\n❌ (D) 頰棚是主要承力區，但以解剖型印模製作的義齒受壓較大處在遠心牙嵴。\n📚 出處：McCracken's Removable Partial Prosthodontics，印模技術章節"
   },
   {
    "n": 39,
@@ -676,7 +676,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent5'] = {
     "以定軸面弓（kinematic facebow）記錄樞鈕軸（hinge axis），誤差可小至1毫米以內"
    ],
    "a": 3,
-   "exp": "✅ (D) 定軸（運動）面弓是由病人的實際旋轉運動測出真樞紐軸，誤差可控制在 1 mm 以內，是最精確的方法。\n❌ (A) 利用外耳道定位的是「任意」面弓。\n❌ (B) 耳珠前方 13 mm 只是任意軸的估算點，準確度不如定軸面弓。\n❌ (C) 任意面弓的誤差一般在 5 mm 以內，選項把它說成「最大可達 5 mm」而忽略了定軸面弓才是精確的方法。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion，面弓轉移章節"
+   "exp": "✅ (D) 定軸（運動）面弓是由病人的實際旋轉運動測出真樞紐軸，誤差可控制在 1 mm 以內，是最精確的方法。\n❌ (A) 利用外耳道定位的是「任意」面弓。\n❌ (B) 耳珠前方 13 mm 只是任意軸的估算點，準確度不如定軸面弓。\n❌ (C) 任意面弓靠解剖平均值估計樞紐軸，與真正樞紐軸的誤差可達 5 mm 甚至更大，5 mm 並不是誤差的上限。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion，面弓轉移章節"
   },
   {
    "n": 48,

@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent3'] = {
     "35～50%"
    ],
    "a": 1,
-   "exp": "✅ (B) 依 2001 年的文獻回顧，植體周圍炎的發生率約為 5% 至 10%。\n❌ (A) 1～2% 明顯低估。\n❌ (C) 20～30% 是後續以較寬鬆定義所得的數字，非該文獻的結論。\n❌ (D) 35～50% 遠高於任何統計。\n📚 出處：Lindhe, Clinical Periodontology and Implant Dentistry，植體周圍病變章節"
+   "exp": "✅ (B) 依 2001 年的文獻回顧，植體周圍炎的發生率約為 5% 至 10%。\n❌ (A) 1～2% 明顯低估。\n❌ (C) 20～30% 是後續以較寬鬆定義所得的數字，非該文獻的結論。\n❌ (D) 35～50% 遠高於該文獻的數字；後來雖有研究以病人為單位得到這麼高的盛行率，但不是 2001 年文獻的結論。\n📚 出處：Lindhe, Clinical Periodontology and Implant Dentistry，植體周圍病變章節"
   },
   {
    "n": 79,

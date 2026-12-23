@@ -701,7 +701,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot1'] = {
     "左手會伸直"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：biceps收縮時肌腱張力增加，高爾基肌腱器（Golgi tendon organ）的Ib傳入神經放電增加，產生反屈反射以調節張力。\n❌ (A) 肌肉收縮（縮短）時肌梭被放鬆，Ia放電反而減少。\n❌ (C) triceps為拮抗肌，收縮時通常被抑制而非同步收縮。\n❌ (D) biceps收縮使肘關節屈曲，不是伸直。\n📚 出處：Guyton《Textbook of Medical Physiology》本體感覺與反射章節。"
+   "exp": "✅ (B) 說明：biceps收縮時肌腱張力增加，高爾基肌腱器（Golgi tendon organ）的Ib傳入神經放電增加，產生反牽張反射（inverse stretch reflex，自體抑制）以調節張力。\n❌ (A) 肌肉收縮（縮短）時肌梭被放鬆，Ia放電反而減少。\n❌ (C) triceps為拮抗肌，收縮時通常被抑制而非同步收縮。\n❌ (D) biceps收縮使肘關節屈曲，不是伸直。\n📚 出處：Guyton《Textbook of Medical Physiology》本體感覺與反射章節。"
   },
   {
    "n": 50,

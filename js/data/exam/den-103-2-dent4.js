@@ -646,7 +646,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent4'] = {
     "低血糖（hypoglycemia）"
    ],
    "a": 2,
-   "exp": "✅ (C) 依 Malamed 的統計，牙科診間最常見的緊急狀況依序是暈厥、過度換氣、姿勢性低血壓、癲癇與低血糖；心肌梗塞相對罕見但最危險。\n❌ (A) 是常見狀況。過度換氣居前幾名。\n❌ (B) 是常見狀況。癲癇發作。\n❌ (D) 是常見狀況。低血糖。\n📚 出處：Malamed, Medical Emergencies in the Dental Office"
+   "exp": "✅ (C) 依 Malamed 的統計，牙科診間最常見的緊急狀況是暈厥，其他較常見的還有輕度過敏、心絞痛、姿勢性低血壓、癲癇、氣喘、過度換氣與低血糖；心肌梗塞相對罕見但最危險。\n❌ (A) 是常見狀況。過度換氣多由焦慮引發。\n❌ (B) 是常見狀況。癲癇發作。\n❌ (D) 是常見狀況。低血糖。\n📚 出處：Malamed, Medical Emergencies in the Dental Office"
   },
   {
    "n": 46,

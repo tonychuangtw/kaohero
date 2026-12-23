@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot6'] = {
     "倫理式推理（ethical reasoning）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：實用式推理考量現實環境中的資源、時間、保險給付規定等限制來擬定介入方式，題幹因保險僅給付60天而調整介入計畫，正是實用式推理的展現。\n❌ (A) 科學式推理強調以實證醫學和疾病機轉為依據做決定，與外部給付限制無關。\n❌ (B) 敘述式推理著重理解個案的生命故事與主觀經驗，用以賦予治療意義。\n❌ (D) 倫理式推理處理道德兩難與價值衝突，非資源限制問題。\n📚 出處：職能治療臨床推理（clinical reasoning）分類：Mattingly & Fleming 之實用式推理概念；OT process 之 intervention planning。"
+   "exp": "✅ (C) 說明：實用式推理考量現實環境中的資源、時間、保險給付規定等限制來擬定介入方式，題幹因保險僅給付60天而調整介入計畫，正是實用式推理的展現。\n❌ (A) 科學式推理強調以實證醫學和疾病機轉為依據做決定，與外部給付限制無關。\n❌ (B) 敘述式推理著重理解個案的生命故事與主觀經驗，用以賦予治療意義。\n❌ (D) 倫理式推理處理道德兩難與價值衝突，非資源限制問題。\n📚 出處：職能治療臨床推理（clinical reasoning）分類：Schell & Cervero 之實用式推理概念；OT process 之 intervention planning。"
   },
   {
    "n": 2,
@@ -99,7 +99,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot6'] = {
     "中度協助"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：FIM 中「調整後獨立」指個案使用輔具、器具或較長時間即可獨立完成活動，不需他人協助；使用四腳枴在社區行走靠輔具達成獨立，記為調整後獨立（6分）。\n❌ (A) 完全獨立指不需任何輔具、不需較長時間即可完成（7分）。\n❌ (C) 小量協助指個案可完成75%以上動作，仍需他人輕微協助。\n❌ (D) 中度協助指個案僅能完成25～50%，需他人較多協助。\n📚 出處：Functional Independence Measure（FIM）評分定義。"
+   "exp": "✅ (B) 說明：FIM 中「調整後獨立」指個案使用輔具、器具或較長時間即可獨立完成活動，不需他人協助；使用四腳枴在社區行走靠輔具達成獨立，記為調整後獨立（6分）。\n❌ (A) 完全獨立指不需任何輔具、不需較長時間即可完成（7分）。\n❌ (C) 小量協助指個案可完成75%以上動作，仍需他人輕微協助。\n❌ (D) 中度協助指個案能自行完成50～74%，需他人較多協助（3分）。\n📚 出處：Functional Independence Measure（FIM）評分定義。"
   },
   {
    "n": 7,
@@ -113,7 +113,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot6'] = {
     "Shoulder abduction，elbow extension at 0 degree，forearm in neutral position"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Mathiowetz 等人（1984）建議的標準握力測試姿勢為坐姿、肩關節內收、肘關節屈曲90度、前臂與腕部維持中立位置，此姿勢握力值最具信效度。\n❌ (B) 肘關節應屈曲90度而非伸展0度，伸展姿勢不符標準。\n❌ (C) 肩關節應內收而非外展，外展會改變肌肉長度與力矩。\n❌ (D) 肩外展且肘伸展均非標準姿勢，偏離建議擺位。\n📚 出處：Mathiowetz V, et al. (1984) Grip and pinch strength: normative data for adults. Arch Phys Med Rehabil。"
+   "exp": "✅ (A) 說明：Mathiowetz 等人（1984）建議的標準握力測試姿勢為坐姿、肩關節內收、肘關節屈曲90度、前臂與腕部維持中立位置，此姿勢握力值最具信效度。\n❌ (B) 肘關節應屈曲90度而非伸展0度，伸展姿勢不符標準。\n❌ (C) 肩關節應內收而非外展，外展會改變肌肉長度與力矩。\n❌ (D) 肩外展且肘伸展均非標準姿勢，偏離建議擺位。\n📚 出處：Mathiowetz V, et al. (1984) Reliability and validity of grip and pinch strength evaluations. J Hand Surg Am。"
   },
   {
    "n": 8,
@@ -633,7 +633,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot6'] = {
     "社會滿意（satisfaction to society）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：職能適應參考架構中，相對精熟（relative mastery）由三個向度評估：效應（effectiveness，是否達成目標）、自我滿意（satisfaction to self）、社會滿意（satisfaction to society）；動作技巧屬於表現組成，不是判斷相對精熟的依據。\n❌ (B) 效應指活動結果是否有效達成職能目標，是相對精熟的核心向度。\n❌ (C) 自我滿意指個案對自己表現的滿意程度，為相對精熟三向度之一。\n❌ (D) 社會滿意指他人對個案表現的滿意程度，亦為相對精熟三向度之一。\n📚 出處：Schkade & Schultz 職能適應參考架構（Occupational Adaptation）之相對精熟概念。"
+   "exp": "✅ (A) 說明：職能適應參考架構中，相對精熟（relative mastery）的評估依據為：效率（efficiency，時間與精力的使用）、效應（effectiveness，是否達成目標）、自我滿意（satisfaction to self）與社會滿意（satisfaction to society）；動作技巧屬於表現組成，不是判斷相對精熟的依據。\n❌ (B) 效應指活動結果是否有效達成職能目標，是相對精熟的核心向度。\n❌ (C) 自我滿意指個案對自己表現的滿意程度，為相對精熟的判斷依據之一。\n❌ (D) 社會滿意指他人對個案表現的滿意程度，亦為相對精熟的判斷依據之一。\n📚 出處：Schkade & Schultz 職能適應參考架構（Occupational Adaptation）之相對精熟概念。"
   },
   {
    "n": 45,

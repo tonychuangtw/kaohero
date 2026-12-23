@@ -252,7 +252,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt5'] = {
     "pH＞10.0"
    ],
    "a": 0,
-   "exp": "✅ (A) 食道破裂造成胃內容物與胃酸進入胸膜腔，胸膜液pH通常明顯偏酸，多呈pH＜6.0。\n❌ (B) pH＝7.0近中性，不符食道破裂之強酸污染。\n❌ (C) pH＞7.6偏鹼，常見於胰源性或惡性積液，非食道破裂。\n❌ (D) pH＞10.0不符生理範圍，不可能出現。\n📚 出處：臨床鏡檢學體液檢查章節（胸膜液pH與食道破裂）"
+   "exp": "✅ (A) 食道破裂造成胃內容物與胃酸進入胸膜腔，胸膜液pH通常明顯偏酸，多呈pH＜6.0。\n❌ (B) pH＝7.0近中性，不符食道破裂之強酸污染。\n❌ (C) 正常胸膜液pH約7.6，食道破裂時pH應明顯下降，不會高於7.6。\n❌ (D) pH＞10.0不符生理範圍，不可能出現。\n📚 出處：臨床鏡檢學體液檢查章節（胸膜液pH與食道破裂）"
   },
   {
    "n": 18,
@@ -322,7 +322,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt5'] = {
     "Rice小體"
    ],
    "a": 0,
-   "exp": "✅ (A) 外傷性關節炎常伴隨骨髓或脂肪組織損傷，關節液中可出現油滴（fat droplets），為外傷性關節液的特徵。\n❌ (B) Reiter's 細胞見於反應性關節炎（Reiter's 症候群），非外傷性關節炎。\n❌ (C) LE 細胞見於全身性紅斑性狼瘡等自體免疫疾病之關節液。\n❌ (D) Rice 小體見於慢性積液（如類風濕性關節炎），為老化軟骨碎片，非外傷急性期特徵。\n📚 出處：臨床鏡檢學關節液檢查章節（外傷性關節液特徵）"
+   "exp": "✅ (A) 外傷性關節炎常伴隨骨髓或脂肪組織損傷，關節液中可出現油滴（fat droplets），為外傷性關節液的特徵。\n❌ (B) Reiter's 細胞見於反應性關節炎（Reiter's 症候群），非外傷性關節炎。\n❌ (C) LE 細胞見於全身性紅斑性狼瘡等自體免疫疾病之關節液。\n❌ (D) Rice 小體見於慢性積液（如類風濕性關節炎、結核性關節炎），為變性脫落的滑膜組織外覆纖維蛋白所形成，非外傷急性期特徵。\n📚 出處：臨床鏡檢學關節液檢查章節（外傷性關節液特徵）"
   },
   {
    "n": 23,
@@ -660,7 +660,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt5'] = {
     "Guanine（G）"
    ],
    "a": 1,
-   "exp": "✅ (B) CCM 法利用化學藥劑修飾並切割錯誤配對的鹼基：hydroxylamine 專一修飾錯誤配對中的 cytosine（C），piperidine 再切斷被修飾處，藉此偵測突變。\n❌ (A) adenine 並非 hydroxylamine 的修飾對象，A 的錯誤配對主要由其他化學法或酵素法偵測。\n❌ (C) thymine 不被 hydroxylamine 修飾，故無法以 CCM 在此位置產生切割訊號。\n❌ (D) guanine 亦非 hydroxylamine 的目標，其參與的錯誤配對不會被此試劑切割。\n📚 出處：醫學分子檢驗學「突變偵測方法」章節（Chemical cleavage of mismatch, CCM）"
+   "exp": "✅ (B) CCM 法利用化學藥劑修飾並切割錯誤配對的鹼基：hydroxylamine 專一修飾錯誤配對中的 cytosine（C），piperidine 再切斷被修飾處，藉此偵測突變。\n❌ (A) adenine 並非 hydroxylamine 的修飾對象，A 的錯誤配對主要由其他化學法或酵素法偵測。\n❌ (C) thymine 的錯誤配對在 CCM 中是由四氧化鋨（osmium tetroxide）修飾，再以 piperidine 切割，不是由 hydroxylamine 修飾。\n❌ (D) guanine 亦非 hydroxylamine 的目標，其參與的錯誤配對不會被此試劑切割。\n📚 出處：醫學分子檢驗學「突變偵測方法」章節（Chemical cleavage of mismatch, CCM）"
   },
   {
    "n": 47,

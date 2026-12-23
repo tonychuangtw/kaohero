@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt1'] = {
     "兩側上肢伸肌都僵直，兩側下肢都彎曲"
    ],
    "a": 0,
-   "exp": "✅ (A) 真正的去大腦僵直（decerebrate rigidity）是紅核以上與腦幹間之抑制路徑被切斷，γ運動神經元過度活化，造成全身伸肌張力過強，四肢皆呈僵直伸展。\n❌ (B) 患側上肢彎曲、下肢伸展較符合去皮質僵直（decorticate）或不對稱表現。\n❌ (C) 對側上肢彎曲、雙下肢屈肌僵直並非去大腦僵直的典型表現。\n❌ (D) 上肢伸肌僵直、下肢彎曲的描述與臨床所見相反。\n📚 出處：Guyton & Hall, Textbook of Medical Physiology，腦幹去大腦僵直（decerebrate rigidity）機轉"
+   "exp": "✅ (A) 真正的去大腦僵直（decerebrate rigidity）是腦幹在中腦上丘與下丘之間（紅核以下）受損，高位中樞對腦幹伸肌促進系統的抑制路徑被切斷，γ運動神經元過度活化，造成全身伸肌張力過強，四肢皆呈僵直伸展。\n❌ (B) 患側上肢彎曲、下肢伸展較符合去皮質僵直（decorticate）或不對稱表現。\n❌ (C) 對側上肢彎曲、雙下肢屈肌僵直並非去大腦僵直的典型表現。\n❌ (D) 上肢伸肌僵直、下肢彎曲的描述與臨床所見相反。\n📚 出處：Guyton & Hall, Textbook of Medical Physiology，腦幹去大腦僵直（decerebrate rigidity）機轉"
   },
   {
    "n": 26,
