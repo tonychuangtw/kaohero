@@ -239,7 +239,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
     "6"
    ],
    "a": 0,
-   "exp": "✅ (A) 陰離子隙＝Na⁺－（Cl⁻＋HCO3⁻）＝146－(115＋18)＝13 mEq/L，屬於正常範圍——這是化療藥（如 ifosfamide、cisplatin）造成范康尼症候群／近端腎小管酸血症的典型表現：正常陰離子隙代謝性酸中毒加上低血鉀、糖尿與蛋白尿。\n❌ (B) 29 是把氯離子漏掉（146－115＋…）之類的計算錯誤，不符合公式。\n❌ (C) 11 是把鈉誤用 144 或碳酸氫根誤用 20 才會得到的數字。\n❌ (D) 6 明顯偏低，與給定的數值算不出來。\n📚 出處：Nelson Textbook of Pediatrics, 22nd ed., Metabolic Acidosis／Fanconi syndrome；Brenner and Rector's The Kidney, 11th ed.。"
+   "exp": "✅ (A) 陰離子隙＝Na⁺－（Cl⁻＋HCO3⁻）＝146－(115＋18)＝13 mEq/L，屬於正常範圍——這是化療藥（如 ifosfamide、cisplatin）造成范康尼症候群／近端腎小管酸血症的典型表現：正常陰離子隙代謝性酸中毒加上低血鉀、糖尿與蛋白尿。\n❌ (B) 29 遠高於公式算出的 13；若真是 29 就屬於高陰離子隙代謝性酸中毒，與本例氯離子偏高的正常陰離子隙型不符。\n❌ (C) 11 是把鈉誤用 144 或碳酸氫根誤用 20 才會得到的數字。\n❌ (D) 6 明顯偏低，與給定的數值算不出來。\n📚 出處：Nelson Textbook of Pediatrics, 22nd ed., Metabolic Acidosis／Fanconi syndrome；Brenner and Rector's The Kidney, 11th ed.。"
   },
   {
    "n": 17,
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
     "可開立risperidone 2mg治療上述疾病"
    ],
    "a": 3,
-   "exp": "✅ (D) Risperidone 是第二代抗精神病藥，對妄想與幻聽有效且錐體外副作用相對少，是思覺失調症急性期的合理選擇；2 mg 也在建議起始劑量範圍內。\n❌ (A) 診斷思覺失調症的病程要求是「至少 6 個月」（含至少 1 個月的活躍期症狀），不是一年。\n❌ (B) 依《精神衛生法》，強制住院須經指定專科醫師二人以上鑑定並報主管機關許可，且期間為 60 日內、不得「逕行」決定。\n❌ (C) 注意力不足過動症與思覺失調症可以共病，並非診斷前必須先排除的條件；真正必須排除的是物質使用、身體疾病與情感性精神病。\n📚 出處：DSM-5-TR, Schizophrenia 診斷準則；我國《精神衛生法》強制住院相關條文；APA《Practice Guideline for the Treatment of Patients With Schizophrenia》(2020)。"
+   "exp": "✅ (D) Risperidone 是第二代抗精神病藥，對妄想與幻聽有效且錐體外副作用相對少，是思覺失調症急性期的合理選擇；2 mg 也在建議起始劑量範圍內。\n❌ (A) 診斷思覺失調症的病程要求是「至少 6 個月」（含至少 1 個月的活躍期症狀），不是一年。\n❌ (B) 依現行《精神衛生法》第 59 條，嚴重病人拒絕全日住院時，須經地方主管機關指定的專科醫師二人以上強制鑑定，仍有必要者由指定精神醫療機構向「法院」聲請裁定強制住院；第 63 條規定每次裁定期間不得逾 60 日，醫師不得「逕行」決定。\n❌ (C) 注意力不足過動症與思覺失調症可以共病，並非診斷前必須先排除的條件；真正必須排除的是物質使用、身體疾病與情感性精神病。\n📚 出處：DSM-5-TR, Schizophrenia 診斷準則；我國《精神衛生法》第 59 條、第 63 條；APA《Practice Guideline for the Treatment of Patients With Schizophrenia》(2020)。"
   },
   {
    "n": 63,

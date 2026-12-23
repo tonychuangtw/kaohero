@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
     "氧化作用"
    ],
    "a": 2,
-   "exp": "✅ (C) 膽酸是雙性分子，親水端朝外、疏水端朝內，把大油滴打散成微小的乳糜微粒與微膠粒（micelle），大幅增加脂肪與胰脂解酶接觸的表面積，並幫助脂肪分解產物運送到腸黏膜吸收。\n❌ (A) 還原作用是電子的得失，與膽酸的物理性乳化作用無關。\n❌ (B) 真正把三酸甘油酯「分解」的是胰脂解酶，膽酸本身沒有酵素活性。\n❌ (D) 氧化作用同樣是化學反應，不是膽酸的作用方式。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch.65 Secretory Functions of the Alimentary Tract（bile salts 的乳化與 micelle 形成）；Boron & Boulpaep, Medical Physiology, 3rd ed., Ch.45。"
+   "exp": "✅ (C) 膽酸是雙性分子，親水端朝外、疏水端朝內，把大油滴打散成微小的乳化油滴，大幅增加脂肪與胰脂解酶接觸的表面積，並與脂肪分解產物形成微膠粒（micelle），幫助運送到腸黏膜吸收。\n❌ (A) 還原作用是電子的得失，與膽酸的物理性乳化作用無關。\n❌ (B) 真正把三酸甘油酯「分解」的是胰脂解酶，膽酸本身沒有酵素活性。\n❌ (D) 氧化作用同樣是化學反應，不是膽酸的作用方式。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch.65 Secretory Functions of the Alimentary Tract（bile salts 的乳化與 micelle 形成）；Boron & Boulpaep, Medical Physiology, 3rd ed., Ch.45。"
   },
   {
    "n": 65,
@@ -1274,7 +1274,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
     "肝臟"
    ],
    "a": 3,
-   "exp": "✅ (D) 肝臟是酮體的「製造工廠」而非使用者：肝細胞缺少 succinyl-CoA:3-ketoacid CoA transferase（硫解酶／SCOT），無法把乙醯乙酸活化成乙醯乙醯輔酶 A，因此不能利用自己產生的酮體。\n❌ (A) 心肌可高效利用酮體，甚至在正常狀態下也偏好脂肪酸與酮體。\n❌ (B) 腦在長期飢餓時可把酮體用到能量來源的六成以上，這也是生酮飲食的生化基礎。\n❌ (C) 骨骼肌在飢餓早期會大量氧化酮體（後期為了留給大腦而減少使用）。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.17 Fatty Acid Catabolism（ketone body 的生成與利用）；Harper's Illustrated Biochemistry, 32nd ed.。"
+   "exp": "✅ (D) 肝臟是酮體的「製造工廠」而非使用者：肝細胞缺少 succinyl-CoA:3-ketoacid CoA transferase（SCOT，又稱 thiophorase），無法把乙醯乙酸活化成乙醯乙醯輔酶 A，因此不能利用自己產生的酮體。\n❌ (A) 心肌可高效利用酮體，甚至在正常狀態下也偏好脂肪酸與酮體。\n❌ (B) 腦在長期飢餓時可把酮體用到能量來源的六成以上，這也是生酮飲食的生化基礎。\n❌ (C) 骨骼肌在飢餓早期會大量氧化酮體（後期為了留給大腦而減少使用）。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.17 Fatty Acid Catabolism（ketone body 的生成與利用）；Harper's Illustrated Biochemistry, 32nd ed.。"
   },
   {
    "n": 91,

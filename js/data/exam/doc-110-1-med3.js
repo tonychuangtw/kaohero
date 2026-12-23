@@ -364,7 +364,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
     "慢性腎衰竭"
    ],
    "a": 2,
-   "exp": "✅ (C) 計算陰離子隙：138 －（99＋10）＝29 mEq/L，屬於「高陰離子隙」代謝性酸中毒；急性腹瀉造成的是腸道流失碳酸氫根的「正常陰離子隙」高血氯性酸中毒，因此最不可能。\n❌ (A) 乳酸酸血症是典型的高陰離子隙代謝性酸中毒。\n❌ (B) 酮酸血症（糖尿病、酒精性、飢餓）同樣造成高陰離子隙。\n❌ (D) 慢性腎衰竭因硫酸根、磷酸根等有機酸堆積，也是高陰離子隙酸中毒。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Acidosis and Alkalosis（anion gap 的鑑別診斷）；Brenner and Rector's The Kidney, 11th ed.。"
+   "exp": "✅ (C) 計算陰離子隙：138 －（99＋10）＝29 mEq/L，屬於「高陰離子隙」代謝性酸中毒；急性腹瀉造成的是腸道流失碳酸氫根的「正常陰離子隙」高血氯性酸中毒，因此最不可能。\n❌ (A) 乳酸酸血症是典型的高陰離子隙代謝性酸中毒。\n❌ (B) 酮酸血症（糖尿病、酒精性、飢餓）同樣造成高陰離子隙。\n❌ (D) 慢性腎衰竭因硫酸根、磷酸根等無機酸根與其他尿毒性陰離子堆積，也是高陰離子隙酸中毒。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Acidosis and Alkalosis（anion gap 的鑑別診斷）；Brenner and Rector's The Kidney, 11th ed.。"
   },
   {
    "n": 26,
@@ -913,7 +913,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
     "uncontrolled"
    ],
    "a": 3,
-   "exp": "✅ (D) 依 GINA 的氣喘控制評估四項（白天症狀＞每週 2 次、夜間醒來、急救藥＞每週 2 次、活動受限），本例中「急救藥一週 3～4 次」與「夜間胸悶醒來」兩項不合格；符合 3～4 項者判定為「未受控制」，加上尖峰流量只有 75% 更支持此判斷。\n❌ (A) 完全控制要求四項全部沒有。\n❌ (B) 良好控制是四項都不符合（GINA 2019 以後的分類）。\n❌ (C) 部分控制是符合 1～2 項；本例有兩大項再加上肺功能下降，屬於未控制。\n📚 出處：GINA《Global Strategy for Asthma Management and Prevention》（Assessment of asthma control）。"
+   "exp": "✅ (D) 依 GINA 較早版本（2014 年改版前）的氣喘控制評估，共看五項：白天症狀＞每週 2 次、活動受限、夜間症狀或醒來、急救藥＞每週 2 次、肺功能（PEF 或 FEV1）＜預測值 80%；符合 3 項以上判定為「未受控制」。本例「急救藥一週 3～4 次」「夜間胸悶醒來」「尖峰流量只有 75%」共三項不合格，故為未受控制。（2014 年以後的 GINA 症狀控制評估只剩四項，不再計入肺功能。）\n❌ (A) 完全控制要求各項全部沒有，本例已有三項不合格。\n❌ (B) 良好控制同樣要求各項都不符合，本例不符。\n❌ (C) 部分控制是符合 1～2 項；本例把肺功能下降算入後共三項，已超過部分控制的範圍。\n📚 出處：GINA《Global Strategy for Asthma Management and Prevention》（Assessment of asthma control）。"
   },
   {
    "n": 65,

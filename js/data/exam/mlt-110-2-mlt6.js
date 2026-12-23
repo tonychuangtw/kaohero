@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
     "Francisella tularensis"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Listeria monocytogenes 廣泛存在於土壤、水、腐敗蔬菜與動物腸道，為兼性胞內寄生菌，可穿越腸道、胎盤與血腦屏障，引起食物中毒（如乳製品、即食食品）與腦膜炎。\n❌ (B) Erysipelothrix rhusiopathiae 為豬丹毒病原，主要經皮膚傷口感染，非典型食物中毒兼性胞內菌。\n❌ (C) Rickettsia rickettsii 為絕對胞內寄生菌，由蜱媒介，不引起食物中毒。\n❌ (D) Francisella tularensis 為絕對胞內寄生菌，由昆蟲或動物接觸傳染，不引起食物中毒。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Listeria 章節；臨床微生物學課本 Listeria monocytogenes 章節。"
+   "exp": "✅ (A) 說明：Listeria monocytogenes 廣泛存在於土壤、水、腐敗蔬菜與動物腸道，為兼性胞內寄生菌，可穿越腸道、胎盤與血腦屏障，引起食物中毒（如乳製品、即食食品）與腦膜炎。\n❌ (B) Erysipelothrix rhusiopathiae 為豬丹毒病原，主要經皮膚傷口感染，非典型食物中毒兼性胞內菌。\n❌ (C) Rickettsia rickettsii 為絕對胞內寄生菌，由蜱媒介，不引起食物中毒。\n❌ (D) Francisella tularensis 雖也是兼性胞內寄生菌（可在含 cysteine 的培養基上生長），但主要由節肢動物叮咬或接觸受感染動物傳染，引起兔熱病，並非食物中毒的典型病原。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Listeria 章節；臨床微生物學課本 Listeria monocytogenes 章節。"
   },
   {
    "n": 12,
@@ -559,7 +559,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
     "去除培養基中之毒性"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：BCYE agar 中的活性碳（charcoal）作用為吸收培養基中的毒性物質與 CO2，並調整表面張力、去除水分等，並非「去除水分」，故此敘述錯誤。\n❌ (B) 調整培養基表面張力為活性碳作用之一，敘述正確。\n❌ (C) 活性碳可移除 CO2 等代謝產物，敘述正確。\n❌ (D) 去除培養基中毒性物質（如脂肪酸、金屬離子）為活性碳重要功能，敘述正確。\n📚 出處：臨床微生物學「BCYE agar 中活性碳之功能」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Legionella 章節。"
+   "exp": "✅ (A) 說明：BCYE agar 中的活性碳（charcoal）作用為吸收培養基中的毒性物質與 CO2，並調整表面張力，並非「去除水分」，故此敘述錯誤。\n❌ (B) 調整培養基表面張力為活性碳作用之一，敘述正確。\n❌ (C) 活性碳可移除 CO2 等代謝產物，敘述正確。\n❌ (D) 去除培養基中毒性物質（如脂肪酸、金屬離子）為活性碳重要功能，敘述正確。\n📚 出處：臨床微生物學「BCYE agar 中活性碳之功能」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Legionella 章節。"
   },
   {
    "n": 40,
@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
     "Leptospira interrogans與icteric leptospirosis"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：yaws 是由 Treponema pallidum subsp. pertenue 引起，並非 Treponema carateum；T. carateum 引起的是 pinta（斑點病），故本選項配對錯誤。\n❌ (A) Borrelia recurrentis 確實引起回歸熱（relapsing fever），由體蝨或蜱傳播，配對正確。\n❌ (C) Treponema pallidum subsp. pallidum 正確為梅毒（syphilis）的病原，配對正確。\n❌ (D) Leptospira interrogans 引起黃疸型鉤端螺旋體病（icteric leptospirosis, Weil's disease），配對正確。\n📚 出處：臨床微生物學「螺旋體」章節；Jawetz, Melnick & Adelberg's Medical Microbiology, Treponema 與 Borrelia 各論。"
+   "exp": "✅ (B) 說明：yaws 是由 Treponema pallidum subsp. pertenue 引起，並非 Treponema carateum；T. carateum 引起的是 pinta（斑點病），故本選項配對錯誤。\n❌ (A) Borrelia recurrentis 確實引起回歸熱（relapsing fever），由體蝨傳播（蜱媒回歸熱則由 B. hermsii 等其他 Borrelia 引起），配對正確。\n❌ (C) Treponema pallidum subsp. pallidum 正確為梅毒（syphilis）的病原，配對正確。\n❌ (D) Leptospira interrogans 引起黃疸型鉤端螺旋體病（icteric leptospirosis, Weil's disease），配對正確。\n📚 出處：臨床微生物學「螺旋體」章節；Jawetz, Melnick & Adelberg's Medical Microbiology, Treponema 與 Borrelia 各論。"
   },
   {
    "n": 45,
@@ -923,7 +923,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
     "Sporothrix schenckii"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Cryptococcus neoformans 具有酸性黏多醣（acidic mucopolysaccharide）莢膜，印度墨染色可見明顯透明莢膜，為其重要鑑別特徵。\n❌ (B) Malassezia furfur 為脂質依賴性酵母，無此莢膜。\n❌ (C) Pneumocystis jirovecii 為胞內寄生真菌，無莢膜構造。\n❌ (D) Sporothrix schenckii 為產孢絲狀真菌，無酸性黏多醣莢膜。\n📚 出處：臨床微生物學「Cryptococcus 莢膜特性」；Jawetz Medical Microbiology, Cryptococcus 章節。"
+   "exp": "✅ (A) 說明：Cryptococcus neoformans 具有酸性黏多醣（acidic mucopolysaccharide）莢膜，印度墨染色可見明顯透明莢膜，為其重要鑑別特徵。\n❌ (B) Malassezia furfur 為脂質依賴性酵母，無此莢膜。\n❌ (C) Pneumocystis jirovecii 為附著於肺泡上皮、在細胞外增殖的真菌，無酸性黏多醣莢膜。\n❌ (D) Sporothrix schenckii 為產孢絲狀真菌，無酸性黏多醣莢膜。\n📚 出處：臨床微生物學「Cryptococcus 莢膜特性」；Jawetz Medical Microbiology, Cryptococcus 章節。"
   },
   {
    "n": 66,

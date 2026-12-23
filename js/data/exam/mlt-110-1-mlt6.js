@@ -251,7 +251,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt6'] = {
     "Listeria ivanovii"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Corynebacterium urealyticum 為革蘭氏陽性桿菌，生長緩慢、不溶血、尿素酶陽性，與膀胱結石及泌尿道感染相關，為典型的 urease-positive 棒狀桿菌。\n❌ (A) Bacillus cereus 生長快速，BAP 上呈大而灰白菌落，多與食物中毒相關，非此情境。\n❌ (C) Erysipelothrix rhusiopathiae 主要引起豬丹毒與類丹毒，尿素酶陰性。\n❌ (D) Listeria ivanovii 主要感染動物，尿素酶陽性但非此情境典型。\n📚 出處：臨床微生物學「Corynebacterium urealyticum 與結石性泌尿道感染」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Corynebacterium 章節。"
+   "exp": "✅ (B) 說明：Corynebacterium urealyticum 為革蘭氏陽性桿菌，生長緩慢、不溶血、尿素酶陽性，與膀胱結石及泌尿道感染相關，為典型的 urease-positive 棒狀桿菌。\n❌ (A) Bacillus cereus 生長快速，BAP 上呈大而灰白菌落，多與食物中毒相關，非此情境。\n❌ (C) Erysipelothrix rhusiopathiae 主要引起豬丹毒與類丹毒，尿素酶陰性。\n❌ (D) Listeria ivanovii 主要感染動物，尿素酶陰性，且在血液培養基上呈明顯 β 溶血，與題述不符。\n📚 出處：臨床微生物學「Corynebacterium urealyticum 與結石性泌尿道感染」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Corynebacterium 章節。"
   },
   {
    "n": 18,
@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt6'] = {
     "使用雞胚胎培養"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：砂眼披衣菌（Chlamydia trachomatis）最常用以 cycloheximide 處理的 McCoy 細胞株培養，cycloheximide 可抑制宿主細胞蛋白合成、利於披衣菌攝取養分而生長。\n❌ (B) HEp-2 細胞常用於呼吸道病毒或某些披衣菌分離，但非砂眼披衣菌最常用之培養法。\n❌ (C) acidified citrate cysteine medium 用於培養嗜肺性退伍軍人菌（Legionella），非披衣菌。\n❌ (D) 雞胚胎培養為傳統病毒分離法（如流感病毒），披衣菌以細胞培養為主。\n📚 出處：臨床微生物學課本「Chlamydia 之細胞培養」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Chlamydia 章節。"
+   "exp": "✅ (A) 說明：砂眼披衣菌（Chlamydia trachomatis）最常用以 cycloheximide 處理的 McCoy 細胞株培養，cycloheximide 可抑制宿主細胞蛋白合成、利於披衣菌攝取養分而生長。\n❌ (B) HEp-2 細胞常用於呼吸道病毒或某些披衣菌分離，但非砂眼披衣菌最常用之培養法。\n❌ (C) acidified citrate cysteine medium（ACCM）是用於培養 Coxiella burnetii（Q 熱病原）的無細胞培養基，非披衣菌。\n❌ (D) 雞胚胎培養為傳統病毒分離法（如流感病毒），披衣菌以細胞培養為主。\n📚 出處：臨床微生物學課本「Chlamydia 之細胞培養」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Chlamydia 章節。"
   },
   {
    "n": 43,
@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt6'] = {
     "Fusobacterium nucleatum 菌落呈麵包屑狀"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Clostridium perfringens 菌落才有明顯雙圈溶血環（double zone hemolysis），C. difficile 不會呈雙圈溶血，故選項錯誤。\n❌ (B) Actinomyces israelii 菌落呈臼齒狀（molar tooth），敘述正確。\n❌ (C) Pigmented Porphyromonas（如 P. melaninogenica）菌落可產生磚紅色螢光，敘述正確。\n❌ (D) Fusobacterium nucleatum 菌落呈麵包屑狀（bread crumb），敘述正確。\n📚 出處：臨床微生物學課本「厭氧菌菌落特徵」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Bacteria 章節。"
+   "exp": "✅ (A) 說明：Clostridium perfringens 菌落才有明顯雙圈溶血環（double zone hemolysis），C. difficile 不會呈雙圈溶血，故選項錯誤。\n❌ (B) Actinomyces israelii 菌落呈臼齒狀（molar tooth），敘述正確。\n❌ (C) Pigmented Porphyromonas（如 P. asaccharolytica）菌落可產生磚紅色螢光，敘述正確。\n❌ (D) Fusobacterium nucleatum 菌落呈麵包屑狀（bread crumb），敘述正確。\n📚 出處：臨床微生物學課本「厭氧菌菌落特徵」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Bacteria 章節。"
   },
   {
    "n": 45,
@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt6'] = {
     "Abiotrophia defectiva"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Peptostreptococcus asaccharolyticus 為耐氧（aerotolerant）厭氧菌，Prevotella intermedia 亦屬耐氧性厭氧菌，對氧氣耐受度相似。\n❌ (B) Streptococcus mutans 為兼性厭氧菌，對氧耐受度高，與 P. asaccharolyticus 不同。\n❌ (C) Pediococcus pentosaceus 為兼性厭氧菌，耐氧程度不同。\n❌ (D) Abiotrophia defectiva 為嗜二氧化碳菌，需額外營養，與題意不符。\n📚 出處：臨床微生物學課本「厭氧菌與耐氧菌之分類」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Bacteria 章節。"
+   "exp": "✅ (A) 說明：Peptostreptococcus asaccharolyticus 為絕對厭氧菌（obligate anaerobe），Prevotella intermedia 亦屬絕對厭氧菌，兩者在有氧環境下皆無法生長，對氧氣耐受度相似。\n❌ (B) Streptococcus mutans 為兼性厭氧菌，對氧耐受度高，與 P. asaccharolyticus 不同。\n❌ (C) Pediococcus pentosaceus 為兼性厭氧菌，耐氧程度不同。\n❌ (D) Abiotrophia defectiva 為嗜二氧化碳菌，需額外營養，與題意不符。\n📚 出處：臨床微生物學課本「厭氧菌與耐氧菌之分類」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Bacteria 章節。"
   },
   {
    "n": 46,
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt6'] = {
     "Ureaplasma urealyticum"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Mycoplasma pneumoniae 是非典型肺炎最常見之病原，好發於年輕族群，呈漸進性咳嗽與X光變化。\n❌ (A) Mycoplasma hominis 主要引起生殖泌尿道感染，非肺炎。\n❌ (B) Ureaplasma parvum 屬生殖道菌叢，與非典型肺炎無關。\n❌ (D) Ureaplasma urealyticum 亦為生殖泌尿道病原，不引起肺炎。\n📚 出處：臨床微生物學課本「Mycoplasma pneumoniae 與非典型肺炎」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Mycoplasma 章節。"
+   "exp": "✅ (C) 說明：Mycoplasma pneumoniae 是非典型肺炎最常見之病原，好發於年輕族群，呈漸進性咳嗽與X光變化。\n❌ (A) Mycoplasma hominis 主要引起生殖泌尿道感染，非肺炎。\n❌ (B) Ureaplasma parvum 屬生殖道菌叢，與非典型肺炎無關。\n❌ (D) Ureaplasma urealyticum 亦為生殖泌尿道病原，雖可引起新生兒（尤其早產兒）肺炎，但非非典型肺炎的常見病原。\n📚 出處：臨床微生物學課本「Mycoplasma pneumoniae 與非典型肺炎」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Mycoplasma 章節。"
   },
   {
    "n": 48,

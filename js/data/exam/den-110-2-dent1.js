@@ -84,7 +84,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent1'] = {
    ],
    "a": 2,
    "fig": "img/q/110101_303_11_5.webp",
-   "exp": "✅ (C) 標示3的指標落在會厭外側、與舌根之間的凹窩，是「梨狀隱窩（piriform recess）」一帶而非食道入口。食道入口位置更低，在環狀軟骨後方、下咽縮肌與環咽肌圍成的咽食道交界處，在本圖的喉口下方才看得到，因此本敘述錯誤。\n❌ (A) 標示1在舌根黏膜上呈一顆顆隆起，正是舌扁桃體的舌濾泡（lingual follicles），敘述正確故非答案。\n❌ (B) 標示2位於杓會厭褶後段外側的隆起，為楔狀軟骨撐起的楔狀結節（cuneate tubercle），敘述正確。\n❌ (D) 標示4在楔狀結節內下方、靠近中線的小隆起，由小角狀軟骨形成，即小角狀結節（corniculate tubercle），敘述正確。\n📚 出處：Moore《Clinically Oriented Anatomy》喉與喉咽（Laryngopharynx and piriform recess）。"
+   "exp": "✅ (C) 標示3的指標落在會厭後下方、兩側杓會厭褶圍成的正中開口內，是「喉入口（laryngeal inlet）」，往下通到喉腔與氣管，而非食道入口。食道入口位置更低，在環狀軟骨後方、下咽縮肌與環咽肌圍成的咽食道交界處，因此本敘述錯誤。\n❌ (A) 標示1在舌根黏膜上呈一顆顆隆起，正是舌扁桃體的舌濾泡（lingual follicles），敘述正確故非答案。\n❌ (B) 標示2位於杓會厭褶後段外側的隆起，為楔狀軟骨撐起的楔狀結節（cuneate tubercle），敘述正確。\n❌ (D) 標示4在楔狀結節內下方、靠近中線的小隆起，由小角狀軟骨形成，即小角狀結節（corniculate tubercle），敘述正確。\n📚 出處：Moore《Clinically Oriented Anatomy》喉與喉咽（Larynx and laryngopharynx）。"
   },
   {
    "n": 6,
@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent1'] = {
     "下顎第一大臼齒的遠心三角窩（distal triangular fossa）"
    ],
    "a": 2,
-   "exp": "✅ (C) 上顎第一大臼齒的近心腭側咬頭是最大的支撐咬頭，它在正常咬合下正好坐進下顎第一大臼齒的「中央窩」——這是後牙咬合中最關鍵的一組咬頭與窩的對應。\n❌ (A) 下顎第二小臼齒的遠心邊緣嵴對到的是上顎第一大臼齒的近心頰側咬頭附近。\n❌ (B) 近心三角窩由上顎的近心頰側咬頭進入。\n❌ (D) 遠心三角窩由上顎的遠心腭側咬頭對應。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion, 11th ed.。"
+   "exp": "✅ (C) 上顎第一大臼齒的近心腭側咬頭是最大的支撐咬頭，它在正常咬合下正好坐進下顎第一大臼齒的「中央窩」——這是後牙咬合中最關鍵的一組咬頭與窩的對應。\n❌ (A) 下顎第二小臼齒的遠心邊緣嵴一帶對到的是上顎第二小臼齒的舌側咬頭，不是上顎第一大臼齒的近心腭側咬頭。\n❌ (B) 近心三角窩位在中央窩的近心側，不是近心腭側咬頭的落點；上顎第一大臼齒的近心頰側咬頭也不進入此窩，而是在頰側對到下顎第一大臼齒的近心頰側溝。\n❌ (D) 遠心三角窩由上顎的遠心腭側咬頭對應。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion, 11th ed.。"
   },
   {
    "n": 30,
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent1'] = {
     "tryptophan ；serotonin"
    ],
    "a": 1,
-   "exp": "✅ (B) 兒茶酚胺的合成路徑是：酪胺酸 → 左旋多巴 → 多巴胺 → 正腎上腺素 → 腎上腺素——左旋多巴正是這條路徑上的第一個中間產物，補充它就能繞過受損的酵素直接補多巴胺。\n❌ (A) 苯丙胺酸變成酪胺酸只需要一步羥化，不經左旋多巴。\n❌ (C) 黑色素的合成雖也從酪胺酸出發，但走的是另一條分支。\n❌ (D) 血清素由色胺酸合成，與左旋多巴無關。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed.（Catecholamine synthesis）。"
+   "exp": "✅ (B) 兒茶酚胺的合成路徑是：酪胺酸 → 左旋多巴 → 多巴胺 → 正腎上腺素 → 腎上腺素——左旋多巴正是這條路徑上的第一個中間產物，補充它就能繞過受損的酵素直接補多巴胺。\n❌ (A) 苯丙胺酸變成酪胺酸只需要一步羥化，不經左旋多巴。\n❌ (C) 黑色素在黑色素細胞內由酪胺酸酶催化，路徑是酪胺酸 → DOPA → 多巴醌 → 黑色素，其實也會出現 DOPA；但題幹談的是帕金森氏症用藥，對應的是經多巴胺的兒茶酚胺路徑，故以 (B) 最切題。\n❌ (D) 血清素由色胺酸合成，與左旋多巴無關。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed.（Catecholamine synthesis）。"
   },
   {
    "n": 69,

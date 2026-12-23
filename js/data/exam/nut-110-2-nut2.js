@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut2'] = {
     "phosphorylase"
    ],
    "a": 0,
-   "exp": "✅ (A) 肝臟肝醣合成第一步是葡萄糖磷酸化成 glucose-6-phosphate，肝臟主要由 glucokinase（肝醣激酶）催化，其對葡萄糖親和力低（Km 高），適合飯後高血糖時大量攝取葡萄糖。\n❌ (B) hexokinase 普遍存在於各組織（如肌肉），對葡萄糖親和力高，肝臟雖也有但主要角色為 glucokinase。\n❌ (C) phosphoglucomutase 負責將 glucose-6-phosphate 轉為 glucose-1-phosphate，屬後續步驟，非葡萄糖磷酸化。\n❌ (D) phosphorylase 為肝醣分解酶，催化肝醣斷裂成 glucose-1-phosphate，方向相反。\n📚 出處：生化代謝途徑：肝醣合成（glycogenesis）第一步酵素 glucokinase；Lehninger Principles of Biochemistry 糖解與肝醣代謝章節"
+   "exp": "✅ (A) 肝臟肝醣合成第一步是葡萄糖磷酸化成 glucose-6-phosphate，肝臟主要由 glucokinase（葡萄糖激酶）催化，其對葡萄糖親和力低（Km 高），適合飯後高血糖時大量攝取葡萄糖。\n❌ (B) hexokinase 普遍存在於各組織（如肌肉），對葡萄糖親和力高，肝臟雖也有但主要角色為 glucokinase。\n❌ (C) phosphoglucomutase 負責將 glucose-6-phosphate 轉為 glucose-1-phosphate，屬後續步驟，非葡萄糖磷酸化。\n❌ (D) phosphorylase 為肝醣分解酶，催化肝醣斷裂成 glucose-1-phosphate，方向相反。\n📚 出處：生化代謝途徑：肝醣合成（glycogenesis）第一步酵素 glucokinase；Lehninger Principles of Biochemistry 糖解與肝醣代謝章節"
   },
   {
    "n": 2,
@@ -351,7 +351,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut2'] = {
     "維生素 B6"
    ],
    "a": 2,
-   "exp": "✅ (C) 腹瀉、對稱性皮膚炎（bilateral dermatitis）與癡呆（dementia）為菸鹼酸（維生素B3）缺乏造成癲皮病（pellagra）的三大「D」症狀。\n❌ (A) 維生素B1缺乏引起腳氣病（beriberi）與 Wernicke-Korsakoff 症候群，無對稱性皮膚炎。\n❌ (B) 維生素B2缺乏造成口角炎、舌炎、脂漏性皮膚炎，但不伴腹瀉與癡呆三合症。\n❌ (D) 維生素B6缺乏引起周邊神經炎、皮膚炎與貧血，無典型腹瀉與癡呆三合症。\n📚 出處：Garrow《Human Nutrition and Dietetics》：Niacin 缺乏與 pellagra 之三大 D"
+   "exp": "✅ (C) 腹瀉、對稱性皮膚炎（bilateral dermatitis）與癡呆（dementia）為菸鹼酸（維生素B3）缺乏造成癩皮病（pellagra）的三大「D」症狀。\n❌ (A) 維生素B1缺乏引起腳氣病（beriberi）與 Wernicke-Korsakoff 症候群，無對稱性皮膚炎。\n❌ (B) 維生素B2缺乏造成口角炎、舌炎、脂漏性皮膚炎，但不伴腹瀉與癡呆三合症。\n❌ (D) 維生素B6缺乏引起周邊神經炎、皮膚炎與貧血，無典型腹瀉與癡呆三合症。\n📚 出處：Garrow《Human Nutrition and Dietetics》：Niacin 缺乏與 pellagra 之三大 D"
   },
   {
    "n": 25,
@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut2'] = {
     "副甲狀腺功能低下"
    ],
    "a": 2,
-   "exp": "✅ (C) 含鋁制酸劑（如氫氧化鋁）在腸道與磷酸根結合形成不溶性磷酸鋁，阻礙磷吸收，長期使用造成磷缺乏。\n❌ (A) 腎臟衰竭時磷排出減少，反而造成高血磷，不會磷缺乏。\n❌ (B) 酸中毒使細胞內磷移出並增加腎臟排泄，但非典型長期磷缺乏之主因。\n❌ (D) 副甲狀腺功能低下使腎臟排磷增加，但主要表現為低血鈣，磷缺乏非其典型結果。\n📚 出處：Garrow《Human Nutrition and Dietetics》磷代謝與含鋁制酸劑交互作用"
+   "exp": "✅ (C) 含鋁制酸劑（如氫氧化鋁）在腸道與磷酸根結合形成不溶性磷酸鋁，阻礙磷吸收，長期使用造成磷缺乏。\n❌ (A) 腎臟衰竭時磷排出減少，反而造成高血磷，不會磷缺乏。\n❌ (B) 酸中毒使細胞內磷移出並增加腎臟排泄，但非典型長期磷缺乏之主因。\n❌ (D) 副甲狀腺功能低下時副甲狀腺素不足，腎臟排磷減少，典型表現為低血鈣合併高血磷，不會磷缺乏。\n📚 出處：Garrow《Human Nutrition and Dietetics》磷代謝與含鋁制酸劑交互作用"
   },
   {
    "n": 30,
@@ -491,7 +491,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut2'] = {
     "Pantothenic acid"
    ],
    "a": 1,
-   "exp": "✅ (B) 懷孕初期缺乏葉酸會影響神經管閉合，增加胎兒無腦症（anencephaly）與脊柱裂（spina bifida）等神經管缺陷風險。\n❌ (A) Niacin 缺乏造成癲皮病，與神經管發育無關。\n❌ (C) Pyridoxine（B6）缺乏造成神經炎與貧血，非神經管缺陷主因。\n❌ (D) Pantothenic acid 缺乏罕見，亦不造成神經管缺陷。\n📚 出處：Garrow《Human Nutrition and Dietetics》懷孕期葉酸與神經管缺陷章節"
+   "exp": "✅ (B) 懷孕初期缺乏葉酸會影響神經管閉合，增加胎兒無腦症（anencephaly）與脊柱裂（spina bifida）等神經管缺陷風險。\n❌ (A) Niacin 缺乏造成癩皮病，與神經管發育無關。\n❌ (C) Pyridoxine（B6）缺乏造成神經炎與貧血，非神經管缺陷主因。\n❌ (D) Pantothenic acid 缺乏罕見，亦不造成神經管缺陷。\n📚 出處：Garrow《Human Nutrition and Dietetics》懷孕期葉酸與神經管缺陷章節"
   },
   {
    "n": 35,

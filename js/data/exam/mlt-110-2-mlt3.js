@@ -55,7 +55,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
     "色胺酸（Tryptophan）"
    ],
    "a": 3,
-   "exp": "✅ (D) 色胺酸（Tryptophan）在分解代謝上可生成生糖中間物（alanine、pyruvate）亦可生成生酮中間物（acetoacetyl-CoA），故兼具生糖與生酮的功能。\n❌ (A) 精胺酸（Arginine）代謝產生 α-ketoglutarate 與 fumarate，屬純生糖胺基酸。\n❌ (B) 天門冬胺酸（Aspartic acid）進入 oxaloacetate，屬純生糖胺基酸。\n❌ (C) 麩胺醯胺（Glutamine）經麩胺酸進入 α-ketoglutarate，屬純生糖胺基酸。\n📚 出處：生物化學「胺基酸代謝——生糖與生酮胺基酸分類」章節"
+   "exp": "✅ (D) 色胺酸（Tryptophan）在分解代謝上可生成生糖中間物（alanine、pyruvate）亦可生成生酮中間物（acetoacetyl-CoA），故兼具生糖與生酮的功能。\n❌ (A) 精胺酸（Arginine）經 ornithine、麩胺酸代謝為 α-ketoglutarate，屬純生糖胺基酸。\n❌ (B) 天門冬胺酸（Aspartic acid）進入 oxaloacetate，屬純生糖胺基酸。\n❌ (C) 麩胺醯胺（Glutamine）經麩胺酸進入 α-ketoglutarate，屬純生糖胺基酸。\n📚 出處：生物化學「胺基酸代謝——生糖與生酮胺基酸分類」章節"
   },
   {
    "n": 4,
@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
     "545 nm"
    ],
    "a": 0,
-   "exp": "✅ (A) 胜肽鍵（peptide bond）在 190～220 nm 有吸收（n→π* 與 π→π* 躍遷），故測定蛋白質胜肽鍵常選用 220 nm 左右，屬「far-UV」波段。\n❌ (B) 280 nm 的吸收主要來自芳香族胺基酸（Tyr、Trp、Phe），並非胜肽鍵。\n❌ (C) 340 nm 為一般可見吸收，非蛋白質胜肽鍵的分析波長。\n❌ (D) 545 nm 為可見光波段，常用於比色法產物測定，與胜肽鍵無關。\n📚 出處：臨床生化學「蛋白質分析」章節（Tietz 第6章）"
+   "exp": "✅ (A) 胜肽鍵（peptide bond）在 190～220 nm 有吸收（n→π* 與 π→π* 躍遷），故測定蛋白質胜肽鍵常選用 220 nm 左右，屬「far-UV」波段。\n❌ (B) 280 nm 的吸收主要來自芳香族胺基酸（以 Trp、Tyr 為主），並非胜肽鍵。\n❌ (C) 340 nm 屬近紫外光，是 NADH／NADPH 的吸收波長，非蛋白質胜肽鍵的分析波長。\n❌ (D) 545 nm 為可見光波段，常用於比色法產物測定，與胜肽鍵無關。\n📚 出處：臨床生化學「蛋白質分析」章節（Tietz 第6章）"
   },
   {
    "n": 5,
@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
     "1.78"
    ],
    "a": 2,
-   "exp": "✅ (C) 先算 γ-球蛋白所占比例：27/180 = 0.15。再乘以總蛋白質 6.6 g/dL：6.6 × 0.15 = 0.99 g/dL。故 γ-globulin 含量為 0.99 g/dL。\n❌ (A) 0.33 g/dL 相當於比例 0.05，與 27/180 不符。\n❌ (B) 0.66 g/dL 相當於比例 0.10，與 27/180 不符。\n❌ (D) 1.78 g/dL 相當於比例約 0.27，是誤用 albumin 比例所致。\n📚 出處：臨床生化學「血清蛋白電泳定量計算」章節"
+   "exp": "✅ (C) 先算 γ-球蛋白所占比例：27/180 = 0.15。再乘以總蛋白質 6.6 g/dL：6.6 × 0.15 = 0.99 g/dL。故 γ-globulin 含量為 0.99 g/dL。\n❌ (A) 0.33 g/dL 相當於比例 0.05，與 27/180 不符。\n❌ (B) 0.66 g/dL 相當於比例 0.10，與 27/180 不符。\n❌ (D) 1.78 g/dL 相當於比例約 0.27，是把 27 units 直接當成 27%、沒有除以總量 180 units 所致。\n📚 出處：臨床生化學「血清蛋白電泳定量計算」章節"
   },
   {
    "n": 7,
@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
     "Vmax不變，Km變小"
    ],
    "a": 2,
-   "exp": "✅ (C) 競爭性抑制劑與受質競爭活性位，可被高濃度受質克服，故 Vmax 不變，但需更高受質濃度才能達半最大速率，Km 變大。\n❌ (A) 競爭性抑制不改變 Km 而改變 Vmax，與事實不符。\n❌ (B) 此為非競爭性抑制的特徵（Km 不變、Vmax 變小）。\n❌ (D) 競爭性抑制使 Km 變大而非變小，Vmax 亦非不變。\n📚 出處：生物化學「酵素抑制——競爭性抑制」章節"
+   "exp": "✅ (C) 競爭性抑制劑與受質競爭活性位，可被高濃度受質克服，故 Vmax 不變，但需更高受質濃度才能達半最大速率，Km 變大。\n❌ (A) 競爭性抑制會使 Km 變大、Vmax 不變，「Km 不變、Vmax 變大」與事實不符。\n❌ (B) 此為非競爭性抑制的特徵（Km 不變、Vmax 變小）。\n❌ (D) Vmax 不變雖正確，但競爭性抑制使 Km 變大而非變小。\n📚 出處：生物化學「酵素抑制——競爭性抑制」章節"
   },
   {
    "n": 12,
@@ -251,7 +251,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
     "ng/dL"
    ],
    "a": 2,
-   "exp": "✅ (C) 血液中微量元素（如鐵、銅、鋅、硒）濃度低，臨床檢驗常以 µg/dL 表示，符合 SI 與實務單位。\n❌ (A) pg/dL 為極微量單位，常用於激素（如甲狀腺素）而非一般微量元素。\n❌ (B) µg/kg 為以體重為基礎的單位，非血液濃度表示方式。\n❌ (D) ng/dL 雖亦為濃度單位，但微量元素較常選用 µg/dL。\n📚 出處：臨床生化學「微量元素檢驗單位」章節"
+   "exp": "✅ (C) 血液中微量元素（如鐵、銅、鋅、硒）濃度低，臨床檢驗常以 µg/dL 表示，為實務上的慣用單位（SI 單位則為 µmol/L）。\n❌ (A) pg/dL 為極微量單位，數量級遠低於一般微量元素的血中濃度，不適用。\n❌ (B) µg/kg 為以重量為基礎的單位，非血液濃度的常用表示方式。\n❌ (D) ng/dL 雖亦為濃度單位，但微量元素較常選用 µg/dL。\n📚 出處：臨床生化學「微量元素檢驗單位」章節"
   },
   {
    "n": 18,
@@ -447,7 +447,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
     "不會出現在CSF"
    ],
    "a": 2,
-   "exp": "✅ (C) 長期酒精濫用會抑制醣化，使 transferrin 缺醣（CDT）比例上升，CDT 是公認評估慢性酒精濫用的標誌，特異性較 AST、MCV 佳。\n❌ (A) 缺醣使 sialic acid 減少，帶負電減少，CDT 較 transferrin 帶「較少」負電，而非更多。\n❌ (B) Transferrin 屬 beta 1 區，但 CDT 為其缺醣異構物，不會另出現在 beta 1 區以外的電泳帶，敘述不正確。\n❌ (D) CSF 中也可檢測到 transferrin 及其缺醣型（另有 asialo-transferrin），稱「不會出現在 CSF」是錯的。\n📚 出處：臨床生化學「酒精濫用標誌：Carbohydrate-deficient transferrin」"
+   "exp": "✅ (C) 長期酒精濫用會抑制醣化，使 transferrin 缺醣（CDT）比例上升，CDT 是公認評估慢性酒精濫用的標誌，特異性較 AST、MCV 佳。\n❌ (A) 缺醣使 sialic acid 減少，帶負電減少，CDT 較 transferrin 帶「較少」負電，而非更多。\n❌ (B) 位於 beta 1 區的是正常 transferrin；CDT 因缺少 sialic acid、負電荷較少，往陽極移動較慢，位置偏向 beta 2 區。\n❌ (D) CSF 中也可檢測到 transferrin 及其缺醣型（另有 asialo-transferrin），稱「不會出現在 CSF」是錯的。\n📚 出處：臨床生化學「酒精濫用標誌：Carbohydrate-deficient transferrin」"
   },
   {
    "n": 32,
@@ -547,7 +547,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
     "過氧化氫轉為氧分子的速率"
    ],
    "a": 0,
-   "exp": "✅ (A) Hexokinase 法先將葡萄糖磷酸化為 G-6-P，再以 G-6-PD 氧化產生 NADPH，NADPH 在 340 nm 有強吸收，故測 340 nm 吸光度上升即可換算葡萄糖濃度。\n❌ (B) 340 nm 是測 NADPH 生成（增加）而非減少，若為逆向反應才測減少。\n❌ (C) 銅離子還原法是測葡萄糖的還原能力（如 o-toluidine、Folin-Wu），與本酵素偶聯法無關。\n❌ (D) 過氧化氫轉氧氣的速率是 glucose oxidase 法（Trinder 反應）的原理，非 hexokinase 法。\n📚 出處：臨床生化學「血糖測定：Hexokinase/G-6-PD 偶聯法」"
+   "exp": "✅ (A) Hexokinase 法先將葡萄糖磷酸化為 G-6-P，再以 G-6-PD 氧化產生 NADPH，NADPH 在 340 nm 有強吸收，故測 340 nm 吸光度上升即可換算葡萄糖濃度。\n❌ (B) 340 nm 是測 NADPH 生成（增加）而非減少，若為逆向反應才測減少。\n❌ (C) 銅離子還原法是測葡萄糖的還原能力（如 Folin-Wu、Somogyi-Nelson 法），與本酵素偶聯法無關。\n❌ (D) 過氧化氫是 glucose oxidase 法的產物，該法再以 peroxidase 使色原氧化呈色（Trinder 反應）；hexokinase 法不產生過氧化氫，也不測其轉為氧分子的速率。\n📚 出處：臨床生化學「血糖測定：Hexokinase/G-6-PD 偶聯法」"
   },
   {
    "n": 39,
@@ -715,7 +715,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
     "UDP-glucuronyltransferase"
    ],
    "a": 3,
-   "exp": "✅ (D) 肝臟以UDP-glucuronyltransferase催化膽紅素與glucuronic acid結合，形成水溶性結合型膽紅素排出。\n❌ (A) Biliverdin reductase將biliverdin還原成bilirubin，非結合作用。\n❌ (B) Heme oxygenase催化血基質分解成biliverdin。\n❌ (C) UDP-glucose-6-dehydrogenase參與醣類代謝，與膽紅素結合無關。\n📚 出處：臨床生化學「膽紅素代謝與結合」"
+   "exp": "✅ (D) 肝臟以UDP-glucuronyltransferase催化膽紅素與glucuronic acid結合，形成水溶性結合型膽紅素排出。\n❌ (A) Biliverdin reductase將biliverdin還原成bilirubin，非結合作用。\n❌ (B) Heme oxygenase催化血基質分解成biliverdin。\n❌ (C) UDP-glucose-6-dehydrogenase將UDP-glucose氧化成UDP-glucuronic acid，只提供結合反應的原料，並不催化膽紅素的結合步驟。\n📚 出處：臨床生化學「膽紅素代謝與結合」"
   },
   {
    "n": 51,
@@ -1065,7 +1065,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
     "乳酸中毒（Lactic acidosis）"
    ],
    "a": 2,
-   "exp": "✅ (C) 嚴重腹瀉流失碳酸氫鹽，造成代謝性酸中毒，但氯離子伴隨流失（高氯性），陰離子差距（AG）正常，不屬於 AG 升高型。\n❌ (A) 甲醇代謝產生甲酸，造成 AG 升高的代謝性酸中毒。\n❌ (B) 糖尿病酮酸中毒產生酮體（β-羥丁酸、乙醯乙酸），AG 升高。\n❌ (D) 乳酸中毒乳酸堆積，AG 升高。\n📚 出處：臨床生化學「酸鹼平衡－陰離子差距與代謝性酸中毒」章節"
+   "exp": "✅ (C) 嚴重腹瀉流失碳酸氫鹽，造成代謝性酸中毒，但腎臟增加氯離子再吸收、血氯代償性上升（高氯性），陰離子差距（AG）正常，不屬於 AG 升高型。\n❌ (A) 甲醇代謝產生甲酸，造成 AG 升高的代謝性酸中毒。\n❌ (B) 糖尿病酮酸中毒產生酮體（β-羥丁酸、乙醯乙酸），AG 升高。\n❌ (D) 乳酸中毒乳酸堆積，AG 升高。\n📚 出處：臨床生化學「酸鹼平衡－陰離子差距與代謝性酸中毒」章節"
   },
   {
    "n": 76,
@@ -1107,7 +1107,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
     "Digoxin是一種免疫抑制劑"
    ],
    "a": 2,
-   "exp": "✅ (C) Triazole 類抗黴菌藥（如 fluconazole、itraconazole、voriconazole）抑制黴菌 ergosterol 合成，故「抑制黴菌生長」敘述準確。\n❌ (A) Phenytoin 為抗癲癇藥，非抗心律不整藥（抗心律不整者如 lidocaine、amiodarone）。\n❌ (B) Gentamicin 屬 aminoglycoside，主治革蘭陰性菌，MRSA 需用 vancomycin 等，敘述錯誤。\n❌ (D) Digoxin 為強心配醣體，用於心衰與心房顫動，非免疫抑制劑。\n📚 出處：臨床生化學「治療藥物監測（TDM）」章節藥物分類"
+   "exp": "✅ (C) Triazole 類抗黴菌藥（如 fluconazole、itraconazole、voriconazole）抑制黴菌 ergosterol 合成，故「抑制黴菌生長」敘述準確。\n❌ (A) Phenytoin 主要為抗癲癇藥，雖具 class IB 抗心律不整作用，但並非其主要用途，故此敘述不如 (C) 準確（治療心律不整的常用藥如 lidocaine、amiodarone）。\n❌ (B) Gentamicin 屬 aminoglycoside，主治革蘭陰性菌，MRSA 需用 vancomycin 等，敘述錯誤。\n❌ (D) Digoxin 為強心配醣體，用於心衰與心房顫動，非免疫抑制劑。\n📚 出處：臨床生化學「治療藥物監測（TDM）」章節藥物分類"
   },
   {
    "n": 79,

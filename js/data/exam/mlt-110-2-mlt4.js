@@ -127,7 +127,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt4'] = {
     "藉由Fas pathway或perforin/granzyme pathway毒殺細胞"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：CTL 辨識抗原呈獻細胞上「MHC class I-peptide」為正確敘述；本題問錯誤，故選 A；CTL 經由其 TCR 辨識 MHC class I 結合的胜肽，此描述正確，並非錯誤敘述。\n❌ (B) naïve CTL 需經活化、增生及分化為效應 CTL 後才有強毒殺力，敘述正確。\n❌ (C) CTL 活化需 IL-2 及輔助性 T 細胞協助，敘述正確。\n❌ (D) 效應 CTL 可經 Fas-FasL 途徑或 perforin/granzyme 途徑使標的細胞凋亡，敘述正確。\n📚 出處：Janeway's Immunobiology 效應 T 細胞章節；Abbas Cellular and Molecular Immunology 第 9、14 章。註：本題四個敘述皆屬正確，需以「辨識 MHC class I-peptide」作為對應正解的說明。"
+   "exp": "✅ (A) 說明：效應毒殺性 T 細胞以 TCR 辨識「標的細胞」（任何被病毒感染或轉型的有核細胞）表面的 MHC class I-peptide 複合體並予以毒殺，辨識對象並不限於抗原呈獻細胞；專業抗原呈獻細胞（如樹突細胞）的角色是活化 naïve CTL，而非被毒殺的標的，故本敘述錯誤。\n❌ (B) naïve CTL 需經活化、增生及分化為效應 CTL 後才有強毒殺力，敘述正確。\n❌ (C) CTL 活化需 IL-2 及輔助性 T 細胞協助，敘述正確。\n❌ (D) 效應 CTL 可經 Fas-FasL 途徑或 perforin/granzyme 途徑使標的細胞凋亡，敘述正確。\n📚 出處：Janeway's Immunobiology 效應 T 細胞章節；Abbas Cellular and Molecular Immunology 第 9、14 章。"
   },
   {
    "n": 9,
@@ -759,7 +759,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt4'] = {
     "人類抗體"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：間接免疫螢光法先以未標定之一級抗體結合病毒抗原，再以螢光物質標定之二級抗體（抗人類免疫球蛋白抗體）辨識一級抗體，故螢光標定於二級抗體。\n❌ (B) 病毒抗原為檢體中的目標，不標定螢光。\n❌ (C) 一級抗體在間接法中不標螢光，此為直接法才會標定螢光。\n❌ (D) 「人類抗體」即為一級抗體，在間接法中未標螢光。\n📚 出處：Murray Medical Microbiology 免疫學診斷章節（直接與間接免疫螢光法原理）；臨床病毒學診斷技術。"
+   "exp": "✅ (A) 說明：間接免疫螢光法先以未標定之一級抗體（偵測病毒抗原時多為鼠等動物來源的抗病毒抗體）結合檢體中的病毒抗原，再以螢光物質標定之二級抗體（抗該動物免疫球蛋白之抗體）辨識一級抗體，故螢光標定於二級抗體。\n❌ (B) 病毒抗原為檢體中的目標，不標定螢光。\n❌ (C) 一級抗體在間接法中不標螢光，此為直接法才會標定螢光。\n❌ (D) 偵測病毒抗原時所用的一級抗體為動物來源的抗病毒抗體，並非人類抗體，螢光也不標在此處。\n📚 出處：Murray Medical Microbiology 免疫學診斷章節（直接與間接免疫螢光法原理）；臨床病毒學診斷技術。"
   },
   {
    "n": 54,

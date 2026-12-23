@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
     "Carbohydrate"
    ],
    "a": 0,
-   "exp": "✅ (A) 紅血球細胞膜以蛋白質所占比例最高（約 50% 重量），包括 spectrin、ankyrin、band 3 等，維持膜骨架與變形性。\n❌ (B) 磷脂質約占 30～40%，低於蛋白質。\n❌ (C) 膽固醇約占 20～30%，比例亦較低。\n❌ (D) 碳水化合物僅占約 5～10%（醣蛋白與醣脂），比例最少。\n📚 出處：紅血球膜組成；蛋白質約 50%、脂質約 40%、碳水化合物少量。"
+   "exp": "✅ (A) 紅血球細胞膜以蛋白質所占比例最高（約 50% 重量），包括 spectrin、ankyrin、band 3 等，維持膜骨架與變形性。\n❌ (B) 磷脂質屬膜脂質，磷脂質與膽固醇等脂質合計才約 40%，低於蛋白質。\n❌ (C) 膽固醇亦包含在約 40% 的膜脂質內，單獨所占比例更低於蛋白質。\n❌ (D) 碳水化合物僅占約 5～10%（醣蛋白與醣脂），比例最少。\n📚 出處：紅血球膜組成；蛋白質約 50%、脂質約 40%、碳水化合物少量。"
   },
   {
    "n": 12,
@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
     "Natural killer cell"
    ],
    "a": 3,
-   "exp": "✅ (D) 流式細胞儀圖譜中標示 A 的族群位於 CD45 表現較低（或居中偏暗）、SSC 偏低的位置，且不與髓系、T、B 標記共同表現，符合 Natural killer cell（CD3−CD16/CD56＋）的典型位置。NK 細胞在 CD45/SSC 散點圖上常落在淋巴細胞區但 CD45 較暗、顆粒略多的區域。\n❌ (A) Mature T lymphocyte 位於 CD45 強陽性、SSC 低的淋巴細胞區，且表現 CD3，位置與 A 不同。\n❌ (B) Neutrophil 位於 CD45 中等、SSC 極高的區域，是散點圖最右上方的族群，明顯不符 A。\n❌ (C) Monocyte 位於 CD45 強、SSC 中高的單核球區，比 A 更亮且顆粒更多。\n📚 出處：Flow Cytometry in Hematology；CD45/SSC gating 與 NK cell（CD3−CD16/56＋）免疫表型。",
+   "exp": "✅ (D) 圖中縱軸為 CD56，橫軸分別為 CD7 與 CD16；標示 A 的族群同時表現 CD56＋CD7＋（86.1%）與 CD56＋CD16＋（88.1%），CD16 與 CD56 共同表現是 Natural killer cell（CD3−CD16＋CD56＋）的典型免疫表型，且 NK 細胞也常表現 CD7。\n❌ (A) Mature T lymphocyte 雖可表現 CD7，但特徵標記為 CD3，且多數不表現 CD16 與 CD56，不符 A 族群。\n❌ (B) Neutrophil 雖表現 CD16，但不表現 CD56 與 CD7，不符 A 族群。\n❌ (C) Monocyte 的特徵標記為 CD14，僅少部分表現 CD16，且不表現 CD7，不符 A 族群。\n📚 出處：Flow Cytometry in Hematology；NK cell（CD3−CD16/56＋）免疫表型。",
    "fig": "img/q/110020_308_22_21.webp"
   },
   {
@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
     "Urea solubility test"
    ],
    "a": 3,
-   "exp": "✅ (D) Factor XIII 缺乏可用尿素溶解試驗（urea solubility test）檢測：FXIII 缺乏時 fibrin clot 無法交聯，在 5 M urea 中會溶解；正常 clot 不溶。\n❌ (A) Dilute Russell viper venom time 用於偵測狼瘡抗凝物（lupus anticoagulant）。\n❌ (B) Protamine sulfate coagulation test 用於偵測 heparin 或異常纖維蛋白原。\n❌ (C) Euglobulin lysis time 評估纖維蛋白溶解活性，與 FXIII 無關。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods，Factor XIII 缺乏檢測（urea solubility／clot solubility test）。"
+   "exp": "✅ (D) Factor XIII 缺乏可用尿素溶解試驗（urea solubility test）檢測：FXIII 缺乏時 fibrin clot 無法交聯，在 5 M urea 中會溶解；正常 clot 不溶。\n❌ (A) Dilute Russell viper venom time 用於偵測狼瘡抗凝物（lupus anticoagulant）。\n❌ (B) Protamine sulfate coagulation test 用於偵測血漿中的可溶性 fibrin monomer 複合物，輔助診斷 DIC。\n❌ (C) Euglobulin lysis time 評估纖維蛋白溶解活性，與 FXIII 無關。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods，Factor XIII 缺乏檢測（urea solubility／clot solubility test）。"
   },
   {
    "n": 43,
@@ -926,7 +926,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
    ],
    "a": 2,
    "fig": "img/q/110020_308_22_65.webp",
-   "exp": "✅ (C) 白血球高達 56,340/μL 卻同時貧血（Hb 8.5 g/dL）與嚴重血小板低下（12,000/μL），呈現正常造血被取代的「白血病裂隙」樣貌；抹片可見數顆體積大、核質比高、染色質細緻疏鬆、核仁明顯、細胞質量中等且呈灰藍色並帶少許顆粒／突起的芽細胞，符合 myeloblast 形態，加上發燒、喉嚨痛（感染）、瘀青（出血）的急性表現，最可能為急性骨髓性白血病。\n❌ (A) leukemoid reaction 是感染引起的類白血病反應，以成熟分葉核與帶核左轉的中性球（併毒性顆粒、Döhle body）為主，芽細胞極少，且不會造成血色素與血小板同時重度下降。\n❌ (B) 急性淋巴性白血病的 lymphoblast 體積較小、細胞質稀少呈深藍色、無顆粒，核染色質較緻密；圖中芽細胞細胞質量較多且呈灰藍帶顆粒，較不符合。\n❌ (D) 吞噬血球症候群的特徵是骨髓／抹片中巨噬細胞吞噬血球，伴發燒、脾腫、高鐵蛋白與高三酸甘油酯，白血球通常下降而非高達五萬以上的芽細胞增生。\n📚 出處：臨床血液學與血庫學教科書急性白血病章節——myeloblast 與 lymphoblast 形態鑑別、白血病裂隙（leukemic hiatus）與類白血病反應之區分。"
+   "exp": "✅ (C) 白血球高達 56,340/μL 卻同時貧血（Hb 8.5 g/dL）與嚴重血小板低下（12,000/μL），呈現正常造血被白血病細胞取代的樣貌；抹片可見數顆體積大、核質比高、染色質細緻疏鬆、核仁明顯、細胞質量中等且呈灰藍色並帶少許顆粒／突起的芽細胞，符合 myeloblast 形態，加上發燒、喉嚨痛（感染）、瘀青（出血）的急性表現，最可能為急性骨髓性白血病。\n❌ (A) leukemoid reaction 是感染引起的類白血病反應，以成熟分葉核與帶核左轉的中性球（併毒性顆粒、Döhle body）為主，芽細胞極少，且不會造成血色素與血小板同時重度下降。\n❌ (B) 急性淋巴性白血病的 lymphoblast 體積較小、細胞質稀少呈深藍色、無顆粒，核染色質較緻密；圖中芽細胞細胞質量較多且呈灰藍帶顆粒，較不符合。\n❌ (D) 吞噬血球症候群的特徵是骨髓／抹片中巨噬細胞吞噬血球，伴發燒、脾腫、高鐵蛋白與高三酸甘油酯，白血球通常下降而非高達五萬以上的芽細胞增生。\n📚 出處：臨床血液學與血庫學教科書急性白血病章節——myeloblast 與 lymphoblast 形態鑑別、與類白血病反應之區分。"
   },
   {
    "n": 66,
@@ -940,7 +940,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
     "在骨髓細胞階段（myelocyte stage），以IL-5為二者最主要的生長因子"
    ],
    "a": 2,
-   "exp": "✅ (C) 在骨髓細胞階段（myelocyte stage），嗜酸性球已可見明顯橘紅色嗜酸性顆粒，嗜鹼性球可見深紫黑色粗大顆粒，形態學即可區分二者。\n❌ (A) 組織胺主要存在於 basophil 顆粒；eosinophil 並不以含 anti-histamine 為特徵，其顆粒主要含 major basic protein 等。\n❌ (B) 兩者顆粒皆為水溶性，此描述無依據。\n❌ (D) IL-5 主要作用於嗜酸性球系，並非二者共同的最主要生長因子（嗜鹼性球主要受 IL-3、GM-CSF 調控）。\n📚 出處：Hoffman Hematology 白血球生成與形態學章節；myelocyte 階段顆粒特徵。"
+   "exp": "✅ (C) 在骨髓細胞階段（myelocyte stage），嗜酸性球已可見明顯橘紅色嗜酸性顆粒，嗜鹼性球可見深紫黑色粗大顆粒，形態學即可區分二者。\n❌ (A) 組織胺主要存在於 basophil 顆粒；eosinophil 並不以含 anti-histamine 為特徵，其顆粒主要含 major basic protein 等。\n❌ (B) 水溶性較高的是 basophil 顆粒，染色水洗時常被溶出而留下空泡；eosinophil 顆粒則不易溶於水，此描述錯誤。\n❌ (D) IL-5 主要作用於嗜酸性球系，並非二者共同的最主要生長因子（嗜鹼性球主要受 IL-3、GM-CSF 調控）。\n📚 出處：Hoffman Hematology 白血球生成與形態學章節；myelocyte 階段顆粒特徵。"
   },
   {
    "n": 67,
@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
     "抑制維生素K還原作用"
    ],
    "a": 0,
-   "exp": "✅ (A) Heparin 與 antithrombin 結合後使其構形改變，大幅加速 antithrombin 中和 thrombin（及 factor Xa 等）的作用，為其最主要抗凝血機轉。\n❌ (B) 吸附鈣離子的是 citrate（如 AC​D、EDTA），非 heparin。\n❌ (C) Heparin 主要經 antithrombin 途徑，並非活化 tissue factor pathway inhibitor。\n❌ (D) 抑制維生素 K 還原作用的是 warfarin，非 heparin。\n📚 出處：Hoffman Hematology 抗凝血藥物章節；heparin 經 antithrombin 加速中和 thrombin。"
+   "exp": "✅ (A) Heparin 與 antithrombin 結合後使其構形改變，大幅加速 antithrombin 中和 thrombin（及 factor Xa 等）的作用，為其最主要抗凝血機轉。\n❌ (B) 吸附鈣離子的是 citrate（如 ACD）與 EDTA，非 heparin。\n❌ (C) Heparin 主要經 antithrombin 途徑，並非活化 tissue factor pathway inhibitor。\n❌ (D) 抑制維生素 K 還原作用的是 warfarin，非 heparin。\n📚 出處：Hoffman Hematology 抗凝血藥物章節；heparin 經 antithrombin 加速中和 thrombin。"
   },
   {
    "n": 70,
@@ -1094,7 +1094,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
     "McLeod表現型"
    ],
    "a": 3,
-   "exp": "✅ (D) McLeod 表現型為 XK 基因缺陷，紅血球缺乏 Kx 抗原並伴隨 Kell 抗原減弱，病人常合併慢性肉芽腫病（CGD）之神經肌肉與溶血表現，故可能伴隨 CGD。\n❌ (A) KK 表現型為 Kell 系統基因型，與 CGD 無關。\n❌ (B) kk 表現型亦為 Kell 系統基因型，與 CGD 無關。\n❌ (C) Knull 表現型缺乏所有 Kell 抗原，雖與溶血有關，但非典型伴隨 CGD 者。\n📚 出處：Hoffman Hematology 紅血球膜與血型系統章節；McLeod 表現型與 CGD 之關聯。"
+   "exp": "✅ (D) McLeod 表現型為 XK 基因缺陷，紅血球缺乏 Kx 抗原並伴隨 Kell 抗原減弱，本身可有棘狀紅血球、溶血與神經肌肉異常；因 XK 與 X 染色體上造成慢性肉芽腫病（CGD）的 CYBB 基因相鄰，兩者可同時缺失，故可能伴隨 CGD。\n❌ (A) KK 表現型為 Kell 系統基因型，與 CGD 無關。\n❌ (B) kk 表現型亦為 Kell 系統基因型，與 CGD 無關。\n❌ (C) Knull 表現型缺乏所有 Kell 抗原，但 Kx 抗原仍存在，紅血球形態正常，非典型伴隨 CGD 者。\n📚 出處：Hoffman Hematology 紅血球膜與血型系統章節；McLeod 表現型與 CGD 之關聯。"
   },
   {
    "n": 78,

@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
     "H₂S 陰性"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Citrobacter freundii 與 Morganella morganii 均屬腸內菌科（Enterobacteriaceae），此科共同特徵為氧化酶（oxidase）陰性，可與氧化酶陽性的非發酵菌區別。\n❌ (A) Morganella morganii 具 tyrosine hydrolysis 陽性（可用於與 Proteus 區別），故非共同陰性。\n❌ (C) Citrobacter freundii 之 ornithine decarboxylase 為陽性（部分菌株），並非兩者共同陰性。\n❌ (D) Citrobacter freundii 為 H2S 陽性（可產生少量 H2S），不是兩菌共同陰性。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology；臨床微生物學「Enterobacteriaceae 生化鑑定表」。"
+   "exp": "✅ (B) 說明：Citrobacter freundii 與 Morganella morganii 均屬腸內菌科（Enterobacteriaceae），此科共同特徵為氧化酶（oxidase）陰性，可與氧化酶陽性的非發酵菌區別。\n❌ (A) Morganella morganii 具 tyrosine hydrolysis 陽性（Proteus、Providencia 亦為陽性），故非共同陰性。\n❌ (C) Morganella morganii 之 ornithine decarboxylase 為陽性，Citrobacter freundii 則多為陰性，並非兩者共同陰性。\n❌ (D) Citrobacter freundii 多為 H2S 陽性，Morganella morganii 則多為陰性，不是兩菌共同陰性。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology；臨床微生物學「Enterobacteriaceae 生化鑑定表」。"
   },
   {
    "n": 25,
@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
     "Phenylethyl alcohol（PEA）agar plate"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Haemophilus 生長需要 X 因子（hemin）與 V 因子（NAD），Horse blood agar（巧克力瓊脂）經加熱可釋出這些生長因子，最適合培養嗜血桿菌。\n❌ (A) EMB agar 為選擇性鑑別培養基，用於腸內菌與尿液檢體，無法提供 X、V 因子。\n❌ (C) CNA agar 含 colistin 與 nalidixic acid，用於抑制革蘭氏陰性菌以分離革蘭氏陽性菌，不適合 Haemophilus。\n❌ (D) PEA agar 為 phenylethyl alcohol 選擇性培養基，主要用於分離革蘭氏陽性菌，抑制革蘭氏陰性菌。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Haemophilus」章節；臨床微生物學培養基章節。"
+   "exp": "✅ (B) 說明：Haemophilus 生長需要 X 因子（hemin）與 V 因子（NAD），Horse blood agar 的馬血可同時提供這兩種生長因子，且不像綿羊血含較多分解 NAD 的酵素，故可培養嗜血桿菌並觀察其溶血性；另一常用的巧克力瓊脂則是將血液加熱、使紅血球裂解釋出 X、V 因子，兩者是不同的培養基。\n❌ (A) EMB agar 為選擇性鑑別培養基，用於腸內菌與尿液檢體，無法提供 X、V 因子。\n❌ (C) CNA agar 含 colistin 與 nalidixic acid，用於抑制革蘭氏陰性菌以分離革蘭氏陽性菌，不適合 Haemophilus。\n❌ (D) PEA agar 為 phenylethyl alcohol 選擇性培養基，主要用於分離革蘭氏陽性菌，抑制革蘭氏陰性菌。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Haemophilus」章節；臨床微生物學培養基章節。"
   },
   {
    "n": 26,
@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
     "Zinc dust"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Nitrate reduction test 使用 sulfanilic acid 與 α-naphthylamine 為呈色試藥，陽性呈紅色；若陰性再加鋅粉（zinc dust）以判斷是否為真陰性。Diazonium salt 並非此試驗試藥（常用於 indole、Voges-Proskauer 等的替代試劑）。\n❌ (B) Sulfanilic acid 為 nitrate reduction test 的呈色劑之一。\n❌ (C) α-naphthylamine 亦為呈色劑之一，與 sulfanilic acid 共同作用呈紅色。\n❌ (D) Zinc dust 是陰性確認用試藥，可將未反應的 nitrate 還原成 nitrite。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Nitrate Reduction Test」；臨床微生物學生化試驗章節。"
+   "exp": "✅ (A) 說明：Nitrate reduction test 使用 sulfanilic acid 與 α-naphthylamine 為呈色試藥，陽性呈紅色；若陰性再加鋅粉（zinc dust）以判斷是否為真陰性。Diazonium salt 並非此試驗加入的試藥，而是 nitrite 與 sulfanilic acid 反應後生成的中間產物，再與 α-naphthylamine 偶合成紅色偶氮化合物。\n❌ (B) Sulfanilic acid 為 nitrate reduction test 的呈色劑之一。\n❌ (C) α-naphthylamine 亦為呈色劑之一，與 sulfanilic acid 共同作用呈紅色。\n❌ (D) Zinc dust 是陰性確認用試藥，可將未反應的 nitrate 還原成 nitrite。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Nitrate Reduction Test」；臨床微生物學生化試驗章節。"
   },
   {
    "n": 31,
@@ -755,7 +755,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
     "Vancomycin"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Müller-Hinton 培養基中 thymidine 過量會與 trimethoprim 競爭 dihydrofolate reductase 路徑，使細菌外觀呈偽抗性，故須使用低胸腺嘧啶培養基。\n❌ (B) Erythromycin 作用於 50S 核糖體，不受胸腺嘧啶濃度影響。\n❌ (C) Penicillin 抑制細胞壁合成，與胸腺嘧啶無關。\n❌ (D) Vancomycin 抑制細胞壁合成，胸腺嘧啶過量不影響其藥敏結果。\n📚 出處：CLSI M100 藥敏試驗指引，Müller-Hinton 培養基成分與 trimethoprim 偽抗性說明。"
+   "exp": "✅ (A) 說明：Trimethoprim 抑制 dihydrofolate reductase，使細菌缺乏四氫葉酸而無法合成 thymidylate；Müller-Hinton 培養基中 thymidine 過量時，細菌可直接利用外來的 thymidine 合成 DNA，繞過被抑制的步驟而繼續生長，外觀呈偽抗性，故須使用低胸腺嘧啶培養基。\n❌ (B) Erythromycin 作用於 50S 核糖體，不受胸腺嘧啶濃度影響。\n❌ (C) Penicillin 抑制細胞壁合成，與胸腺嘧啶無關。\n❌ (D) Vancomycin 抑制細胞壁合成，胸腺嘧啶過量不影響其藥敏結果。\n📚 出處：CLSI M100 藥敏試驗指引，Müller-Hinton 培養基成分與 trimethoprim 偽抗性說明。"
   },
   {
    "n": 54,
@@ -951,7 +951,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
     "在Sabouraud’s dextrose agar（SDA）上無法生長"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Cryptococcus neoformans 可在 Sabouraud's dextrose agar（SDA）上生長，並因 phenoloxidase 產生黑色菌落，故敘述「無法生長」錯誤。\n❌ (A) 屬於擔子菌門（Basidiomycota），有性世代為 Filobasidiella neoformans，正確。\n❌ (B) 以酵母菌形式存在，不形成菌絲或假菌絲，正確。\n❌ (C) 具多醣莢膜，可被 mucicarmine 染成紅色，為特徵染色，正確。\n📚 出處：臨床微生物學「Cryptococcus neoformans 生物特性與鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Cryptococcus 章節。"
+   "exp": "✅ (D) 說明：Cryptococcus neoformans 可在 Sabouraud's dextrose agar（SDA）上生長，形成乳白至奶油色的黏液狀菌落，故敘述「無法生長」錯誤；其 phenoloxidase 產生棕黑色菌落的特性，須在含酚類受質的 birdseed agar 或 caffeic acid agar 上才能觀察到。\n❌ (A) 屬於擔子菌門（Basidiomycota），有性世代為 Filobasidiella neoformans，正確。\n❌ (B) 以酵母菌形式存在，不形成菌絲或假菌絲，正確。\n❌ (C) 具多醣莢膜，可被 mucicarmine 染成紅色，為特徵染色，正確。\n📚 出處：臨床微生物學「Cryptococcus neoformans 生物特性與鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Cryptococcus 章節。"
   },
   {
    "n": 68,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
     "β-葡聚糖（β-glucan）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Terbinafine（療黴舒）屬 allylamine 類，抑制真菌 squalene epoxidase，阻斷 ergosterol 生合成，使細胞膜功能受損。\n❌ (A) 抑制蛋白質合成為細菌性抗生素（如 aminoglycosides、macrolides）之機轉，非 terbinafine。\n❌ (B) 抑制核酸合成為 5-FC、griseofulvin 等不同藥物之作用，非 terbinafine。\n❌ (D) 抑制 β-glucan 合成者為 echinocandins，與 terbinafine 無關。\n📚 出處：藥理學「Terbinafine 作用機轉」；Goodman & Gilman, The Pharmacological Basis of Therapeutics, Antifungal Agents 章節。"
+   "exp": "✅ (C) 說明：Terbinafine（療黴舒）屬 allylamine 類，抑制真菌 squalene epoxidase，阻斷 ergosterol 生合成，使細胞膜功能受損。\n❌ (A) 抑制蛋白質合成為細菌性抗生素（如 aminoglycosides、macrolides）之機轉，非 terbinafine。\n❌ (B) 抑制核酸合成為 5-FC 之作用，非 terbinafine。\n❌ (D) 抑制 β-glucan 合成者為 echinocandins，與 terbinafine 無關。\n📚 出處：藥理學「Terbinafine 作用機轉」；Goodman & Gilman, The Pharmacological Basis of Therapeutics, Antifungal Agents 章節。"
   },
   {
    "n": 73,

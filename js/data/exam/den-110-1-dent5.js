@@ -898,7 +898,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent5'] = {
     "7號是大量添蠟時使用"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯誤在此。PKT 3 號與 4 號是雕刻器（carver），用來雕出咬頭斜面與溝窩形態；研光（burnishing）用的是另外的圓盤狀器械。\n❌ (A) 正確。1 號與 2 號為添蠟器，用來滴加蠟形成咬頭錐與邊緣脊。\n❌ (C) 正確。5 號屬雕刻器，用於修整咬合面細部形態。\n❌ (D) 正確。7 號器械頭部較大，供大量添蠟與堆疊蠟型時使用。\n📚 出處：Rosenstiel, Contemporary Fixed Prosthodontics，蠟型製作章節"
+   "exp": "✅ (B) 錯誤在此。PKT 3 號是研光器（burnisher），用來修整並磨光咬合面的溝窩；4 號則是雕刻器（carver），與 5 號同類，不是研光器。\n❌ (A) 正確。1 號與 2 號為添蠟器，用來滴加蠟形成咬頭錐與邊緣脊。\n❌ (C) 正確。5 號屬雕刻器，用於修整咬合面細部形態。\n❌ (D) 正確。7 號器械頭部較大，供大量添蠟與堆疊蠟型時使用。\n📚 出處：Rosenstiel, Contemporary Fixed Prosthodontics，蠟型製作章節"
   },
   {
    "n": 64,

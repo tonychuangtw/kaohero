@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['nut-110-1-nut1'] = {
     "CETP 同時可將 LDL 上三酸甘油酯轉移給 HDL，易產生體積較小與密度較高的 LDL 顆粒"
    ],
    "a": 1,
-   "exp": "✅ (B) CETP 將 HDL 的膽固醇酯轉移給 LDL/VLDL，是逆向膽固醇運送的關鍵。若抑制 CETP，HDL 上的膽固醇酯無法轉出，HDL 反而升高，故敘述錯誤。\n❌ (A) CETP 協助將周邊組織的膽固醇經 HDL 送回肝臟，是逆向膽固醇運送的必要環節，正確。\n❌ (C) CETP 將 HDL 上的膽固醇酯轉給含 ApoB 的 LDL/VLDL，正確。\n❌ (D) CETP 同時把 LDL 的三酸甘油酯換給 HDL，使 LDL 富含 TG 並被水解成小而密的 LDL 顆粒，正確。\n📚 出處：Lehninger《Principles of Biochemistry》脂蛋白代謝與膽固醇運送章節。"
+   "exp": "✅ (B) CETP 將 HDL 的膽固醇酯轉移給 LDL/VLDL，是逆向膽固醇運送的關鍵。若抑制 CETP，HDL 上的膽固醇酯無法轉出，HDL 反而升高，故敘述錯誤。\n❌ (A) CETP 協助將周邊組織的膽固醇經 HDL 送回肝臟，是逆向膽固醇運送的必要環節，正確。\n❌ (C) CETP 將 HDL 上的膽固醇酯轉給含 ApoB 的 LDL/VLDL，正確。\n❌ (D) CETP 可把含 ApoB 脂蛋白（VLDL、LDL）的三酸甘油酯換給 HDL；LDL 也會經 CETP 從 VLDL 換得三酸甘油酯，其三酸甘油酯再被肝脂酶水解，就形成小而密的 LDL 顆粒，正確。\n📚 出處：Lehninger《Principles of Biochemistry》脂蛋白代謝與膽固醇運送章節。"
   },
   {
    "n": 30,

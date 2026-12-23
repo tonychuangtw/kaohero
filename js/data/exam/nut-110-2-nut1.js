@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut1'] = {
     "缺乏葡萄糖 6-磷酸脫氫酶（glucose 6-phosphate dehydrogenase），是一種遺傳疾病，會引起紅血球溶解，造成溶血性貧血"
    ],
    "a": 0,
-   "exp": "✅ (A) 五碳糖磷酸途徑主要產生 NADPH 供還原性合成（如脂肪酸合成）與抗氧化使用，並非為產生能量之代謝，故敘述錯誤。\n❌ (B) 途徑中之轉酮酶需 thiamine（B1），轉醛酶需 riboflavin（B2）衍生物，並涉 NADP（niacin）參與。\n❌ (C) 確實產生 NADPH 及核糖-5-磷酸供核酸合成。\n❌ (D) G6PD 缺乏為常見遺傳疾病，因 NADPH 不足導致氧化壓力引起溶血性貧血。\n📚 出處：Lehninger《Principles of Biochemistry》五碳糖磷酸途徑章節。"
+   "exp": "✅ (A) 五碳糖磷酸途徑主要產生 NADPH 供還原性合成（如脂肪酸合成）與抗氧化使用，並非為產生能量之代謝，故敘述錯誤。\n❌ (B) 途徑中之轉酮酶需 thiamine（B1）衍生的 TPP，去氫酶以 NADP（niacin 衍生物）為輔酶；B2 則以 FAD 形式作為麩胱甘肽還原酶的輔基，利用本途徑產生的 NADPH 還原麩胱甘肽（轉醛酶本身不需輔酶）。\n❌ (C) 確實產生 NADPH 及核糖-5-磷酸供核酸合成。\n❌ (D) G6PD 缺乏為常見遺傳疾病，因 NADPH 不足導致氧化壓力引起溶血性貧血。\n📚 出處：Lehninger《Principles of Biochemistry》五碳糖磷酸途徑章節。"
   },
   {
    "n": 31,

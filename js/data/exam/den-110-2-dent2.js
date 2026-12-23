@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
     "樹脂單體"
    ],
    "a": 1,
-   "exp": "✅ (B) 丙酮的沸點只有 56 度，是四者中揮發最快的——這正是丙酮系黏著劑必須快速操作、瓶蓋要立刻蓋緊的原因。\n❌ (A) 水的沸點 100 度，揮發最慢。\n❌ (C) 乙醇的沸點 78 度，介於中間。\n❌ (D) 樹脂單體要聚合而不是揮發，蒸氣壓極低。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Adhesive solvents）。"
+   "exp": "✅ (B) 丙酮的沸點只有 56 度，是四者中揮發最快的——這正是丙酮系黏著劑必須快速操作、瓶蓋要立刻蓋緊的原因。\n❌ (A) 水的沸點 100 度，揮發比丙酮與乙醇都慢。\n❌ (C) 乙醇的沸點 78 度，介於中間。\n❌ (D) 樹脂單體要聚合而不是揮發，蒸氣壓極低。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Adhesive solvents）。"
   },
   {
    "n": 46,

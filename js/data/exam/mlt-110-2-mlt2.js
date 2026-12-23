@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
     "Guanine被cytosine取代"
    ],
    "a": 1,
-   "exp": "✅ (B) Hb C disease 為 β-globin 第 6 位 glutamic acid 被 lysine 取代（Glu6Lys，GAG→AAG），屬 missense 突變；帶電荷改變使紅血球呈結晶狀。\n❌ (A) 此為 Hb S 的核苷酸改變（GAG→GTG），但鹼基形式描述不精確，非 Hb C 之突變。\n❌ (C) Hb C 是第 6 位 Glu 被 Lys 取代，非 Val 被 Lys 取代；Val 取代是 Hb S 的胺基酸變化。\n❌ (D) Hb C 的核苷酸變化為 GAG→AAG（G→A），並非 guanine 被 cytosine 取代。\n📚 出處：血紅素基因突變與血色素病變（Hb C：β6 Glu→Lys, GAG→AAG）。"
+   "exp": "✅ (B) Hb C disease 為 β-globin 第 6 位 glutamic acid 被 lysine 取代（Glu6Lys，GAG→AAG），屬 missense 突變；帶電荷改變使紅血球呈結晶狀。\n❌ (A) Hb C 的核苷酸變化為 guanine 被 adenine 取代（GAG→AAG）；Hb S 則是 adenine 被 thymine 取代（GAG→GTG），選項所寫的 thymine 被 adenine 取代與兩者都不符。\n❌ (C) Hb C 是第 6 位 Glu 被 Lys 取代，非 Val 被 Lys 取代；Val 取代是 Hb S 的胺基酸變化。\n❌ (D) Hb C 的核苷酸變化為 GAG→AAG（G→A），並非 guanine 被 cytosine 取代。\n📚 出處：血紅素基因突變與血色素病變（Hb C：β6 Glu→Lys, GAG→AAG）。"
   },
   {
    "n": 3,
@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
     "體內脾臟細胞儲存最多"
    ],
    "a": 2,
-   "exp": "✅ (C) Ferritin 由蛋白質外殼 apoferritin 與核心的鐵離子（以 Fe³⁺ 形式儲存）組成，為體內主要儲鐵形式。\n❌ (A) Ferritin 內儲存的鐵為三價（Fe³⁺），非二價；二價鐵是吸收與運輸時的價態。\n❌ (B) 負責循環運送鐵的是 transferrin，ferritin 為細胞內儲存形式，不負責全身循環運輸。\n❌ (D) 鐵儲存最多的是肝臟實質細胞，其次為骨髓與脾臟巨噬細胞，「脾臟細胞儲存最多」不正確。\n📚 出處：Harper's Biochemistry 鐵代謝章節；ferritin（apoferritin＋Fe³⁺）與 transferrin 之別。"
+   "exp": "✅ (C) Ferritin 由蛋白質外殼 apoferritin 與核心的鐵離子（以 Fe³⁺ 形式儲存）組成，為體內主要儲鐵形式。\n❌ (A) Ferritin 內儲存的鐵為三價（Fe³⁺），非二價；二價鐵是腸道細胞吸收及進出細胞膜時的價態，在血漿中與 transferrin 結合運輸的也是三價鐵。\n❌ (B) 負責循環運送鐵的是 transferrin，ferritin 為細胞內儲存形式，不負責全身循環運輸。\n❌ (D) 鐵儲存最多的是肝臟實質細胞，其次為骨髓與脾臟巨噬細胞，「脾臟細胞儲存最多」不正確。\n📚 出處：Harper's Biochemistry 鐵代謝章節；ferritin（apoferritin＋Fe³⁺）與 transferrin 之別。"
   },
   {
    "n": 8,
@@ -410,7 +410,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
    "needfig": true,
    "fig": "img/q/110100_308_22_28.webp",
    "a": 0,
-   "exp": "✅ (A) 圖中三顆細胞大小與一般淋巴球相近、胞質稀少，核佔絕大部分且核膜出現深而多的凹陷切跡，染色質濃密呈溝回狀（腦回狀、cerebriform nucleus），正是 Sézary cell 的典型型態；Sézary 細胞為成熟型 CD4 陽性 T 細胞（常 CD3+、CD4+、CD7−），出現在周邊血即代表皮膚 T 細胞淋巴瘤的白血病期。\n❌ (B) 圖中是體積極大、含數個圓形核、胞質豐富且顆粒細密的多核巨細胞（巨核細胞型態），核無腦回狀切跡，與淋巴球系無關。\n❌ (C) 圖中為一群大小一致、核質比高、染色質細緻的芽細胞（blast），核膜平滑呈圓或卵圓形，屬未成熟芽細胞而非成熟的腦回狀 T 細胞。\n❌ (D) 圖中細胞核呈圓形至輕微凹陷、染色質粗塊狀、胞質少，是一般成熟小淋巴球的樣子，缺乏 Sézary cell 必備的深裂腦回狀核。\n📚 出處：皮膚 T 細胞淋巴瘤（Mycosis fungoides／Sézary syndrome）之周邊血形態學——Sézary cell 的腦回狀（cerebriform）核特徵。"
+   "exp": "✅ (A) 圖中三顆細胞大小與一般淋巴球相近、胞質稀少，核佔絕大部分且核膜出現深而多的凹陷切跡，染色質濃密呈溝回狀（腦回狀、cerebriform nucleus），正是 Sézary cell 的典型型態；Sézary 細胞為成熟型 CD4 陽性 T 細胞（常 CD3+、CD4+、CD7−），出現在周邊血即代表皮膚 T 細胞淋巴瘤的白血病期。\n❌ (B) 圖中是體積極大、含數個圓形核、胞質豐富且顆粒細密的多核巨細胞（巨核細胞型態），核無腦回狀切跡，與淋巴球系無關。\n❌ (C) 圖中為一群大小一致、核質比高、染色質細緻的芽細胞（blast），核膜平滑呈圓或卵圓形，屬未成熟芽細胞而非成熟的腦回狀 T 細胞。\n❌ (D) 圖中細胞核呈圓形至輕微凹陷，胞質中等量、淡灰藍色，邊緣有絨毛狀突起，是毛細胞白血病（hairy cell leukemia）的毛細胞型態，缺乏 Sézary cell 必備的深裂腦回狀核。\n📚 出處：皮膚 T 細胞淋巴瘤（Mycosis fungoides／Sézary syndrome）之周邊血形態學——Sézary cell 的腦回狀（cerebriform）核特徵。"
   },
   {
    "n": 29,
@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
     "adult O cells（4＋）、adult A cells（＋）、O type cord cells（4＋）"
    ],
    "a": 1,
-   "exp": "✅ (B) Anti-I 為冷型自體抗體，對成人紅血球（I 抗原表現強）反應強，對臍帶血紅血球（i 抗原為主、I 極弱）反應弱。故成人 O、A 細胞反應弱（＋），而 O 型臍帶血球的 i 抗原強，反應反而較強（3＋）。\n❌ (A) 成人細胞 4＋但臍帶血球僅＋，方向相反，成人 I 抗原強應比臍帶血球強才對。\n❌ (C) 成人 O 4＋、A＋、臍帶＋，未凸顯臍帶血球 i 抗原較強的特徵。\n❌ (D) 成人與臍帶血球皆 4＋，未反映 anti-I 對 i 抗原親和力差異。\n📚 出處：I/i 抗原與 anti-I；臍帶血球 i 抗原強（AABB Technical Manual 血型抗原章節）。"
+   "exp": "✅ (B) Anti-i 為冷型自體抗體，辨認 i 抗原。臍帶血紅血球以 i 抗原為主、I 極弱，成人紅血球則 I 抗原強、i 抗原很少。故成人 O、A 細胞反應弱（＋），而 O 型臍帶血球的 i 抗原強，反應較強（3＋）。\n❌ (A) 成人 O、A 細胞 4＋但臍帶血球僅＋，是 anti-I 的反應型態（成人 I 抗原強），與 anti-i 方向相反。\n❌ (C) 成人 O 4＋、A＋、臍帶＋，未凸顯臍帶血球 i 抗原較強的特徵。\n❌ (D) 成人 O 細胞與臍帶血球皆 4＋，未反映成人紅血球 i 抗原少、與 anti-i 反應應較弱的特性。\n📚 出處：I/i 抗原與 anti-i；臍帶血球 i 抗原強（AABB Technical Manual 血型抗原章節）。"
   },
   {
    "n": 46,
@@ -928,7 +928,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
     "TdT為細胞內標記，與急性淋巴球性白血病（ALL）最為相關"
    ],
    "a": 3,
-   "exp": "✅ (D) TdT（terminal deoxynucleotidyl transferase）是位於細胞核（細胞內）的酵素，為未成熟淋巴球的標記，陽性強烈提示急性淋巴球性白血病（ALL）。\n❌ (A) TdT 為細胞內標記，與嗜中性球增多症（反應性變化）無關。\n❌ (B) TdT 為細胞內而非細胞表面標記，且與 AML 相關性低（僅少數未分化型可見）。\n❌ (C) TdT 非細胞表面標記，多發性骨髓瘤為成熟漿細胞腫瘤，TdT 陰性。\n📚 出處：Williams Hematology 急性白血病章節；TdT 為 unprimed lymphocyte 標記。"
+   "exp": "✅ (D) TdT（terminal deoxynucleotidyl transferase）是位於細胞核（細胞內）的酵素，為未成熟淋巴球的標記，陽性強烈提示急性淋巴球性白血病（ALL）。\n❌ (A) TdT 為細胞內標記，與嗜中性球增多症（反應性變化）無關。\n❌ (B) TdT 為細胞內而非細胞表面標記，且與 AML 相關性低（僅少數未分化型可見）。\n❌ (C) TdT 非細胞表面標記，多發性骨髓瘤為成熟漿細胞腫瘤，TdT 陰性。\n📚 出處：Williams Hematology 急性白血病章節；TdT 為未成熟淋巴球（淋巴芽球）標記。"
   },
   {
    "n": 66,
@@ -1124,7 +1124,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
     "具IgA抗體"
    ],
    "a": 3,
-   "exp": "✅ (D) 洗滌紅血球可移除血漿蛋白，主要適應症為對血漿蛋白過敏者，如 IgA 缺乏且有 anti-IgA 抗體者，以避免過敏性輸血反應。\n❌ (A) 多重異體抗體需使用抗原陰性或交叉試驗相合血品，非洗滌之主要適應症。\n❌ (B) 高量肝炎病毒應選用去白血球或核酸篩檢合格血品，洗滌無法去除病毒。\n❌ (C) 自體免疫抗體以交叉試驗相合或特殊處理血液，非洗滌主要適應症。\n📚 出處：AABB Technical Manual 血液成分製備章節；washed RBC 適應症。"
+   "exp": "✅ (D) 洗滌紅血球可移除血漿蛋白，主要適應症為對血漿蛋白過敏者，如 IgA 缺乏且有 anti-IgA 抗體者，以避免過敏性輸血反應。\n❌ (A) 多重異體抗體需使用抗原陰性或交叉試驗相合血品，非洗滌之主要適應症。\n❌ (B) 肝炎病毒的輸血傳播靠捐血者篩檢與血清學、核酸檢驗合格的血品來預防，洗滌無法可靠去除病毒。\n❌ (C) 自體免疫抗體以交叉試驗相合或特殊處理血液，非洗滌主要適應症。\n📚 出處：AABB Technical Manual 血液成分製備章節；washed RBC 適應症。"
   },
   {
    "n": 80,

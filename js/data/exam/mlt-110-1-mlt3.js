@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
     "除了釋素（Releasing hormone）外，下視丘亦分泌激素抑制因子（Release-inhibiting hormone）"
    ],
    "a": 1,
-   "exp": "✅ (B) 腦垂體後葉的 arginine vasopressin（AVP）與催產素是由下視丘的神經分泌細胞（視上核、旁室核）製造後沿軸突運送至後葉儲存釋放，並非由後葉「製造」，故敘述錯誤。\n❌ (A) 下視丘製造多種釋素刺激腦垂體前葉釋放促素，敘述正確。\n❌ (C) 標的腺體分泌的促素可經負回饋抑制下視丘釋素分泌，敘述正確。\n❌ (D) 下視丘亦分泌抑制性激素如 somatostatin、dopamine，敘述正確。\n📚 出處：Williams《Textbook of Endocrinology》下視丘-腦垂體軸章節「後葉激素合成來源」"
+   "exp": "✅ (B) 腦垂體後葉的 arginine vasopressin（AVP）與催產素是由下視丘的神經分泌細胞（視上核、旁室核）製造後沿軸突運送至後葉儲存釋放，並非由後葉「製造」，故敘述錯誤。\n❌ (A) 下視丘製造多種釋素刺激腦垂體前葉釋放促素，敘述正確。\n❌ (C) 腦垂體前葉分泌的促素可經短環負回饋抑制下視丘釋素分泌，敘述正確。\n❌ (D) 下視丘亦分泌抑制性激素如 somatostatin、dopamine，敘述正確。\n📚 出處：Williams《Textbook of Endocrinology》下視丘-腦垂體軸章節「後葉激素合成來源」"
   },
   {
    "n": 13,
@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
     "急性心肌梗塞（Acute myocardial infarction, AMI）"
    ],
    "a": 2,
-   "exp": "✅ (C) ALP上升但GGT正常，且加入phenylalanine或urea後ALP活性不降，表現為骨來源ALP（骨型ALP具耐熱、耐尿素特性），故最可能是Paget disease。\n❌ (A) 遺傳性低血磷症雖也有骨病變，但臨床少見且非本題組合之典型答案。\n❌ (B) 肝膽道疾病時ALP與GGT通常同時上升，與GGT正常不符。\n❌ (D) AMI主要表現為cTn、CK-MB上升，ALP不具意義。\n📚 出處：臨床生化學「ALP同功酶與骨/肝來源鑑別」章節"
+   "exp": "✅ (C) ALP上升但GGT正常，可排除肝膽來源；加入phenylalanine後活性不降，可排除會被其抑制的腸型與胎盤型ALP，選項中以骨來源ALP上升的Paget disease最符合。須注意骨型ALP其實最不耐熱，也較易被尿素抑制，耐熱、耐尿素的是胎盤型，因此題幹中尿素的結果不能當作骨型的證據，判斷重點在GGT正常。\n❌ (A) 遺傳性低血磷症雖也有骨病變，但臨床少見且非本題組合之典型答案。\n❌ (B) 肝膽道疾病時ALP與GGT通常同時上升，與GGT正常不符。\n❌ (D) AMI主要表現為cTn、CK-MB上升，ALP不具意義。\n📚 出處：臨床生化學「ALP同功酶與骨/肝來源鑑別」章節"
   },
   {
    "n": 46,
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
     "Myeloperoxidase（MPO）"
    ],
    "a": 3,
-   "exp": "✅ (D) Myeloperoxidase（MPO）由嗜中性白血球釋放，參與動脈粥狀硬化發炎反應，可作為心血管風險指標。\n❌ (A) PLA2來源廣泛，非嗜中性白血球專一。\n❌ (B) GP-BB主要來自腦組織，用於腦損傷評估。\n❌ (C) sCD40L來自血小板及T細胞，非嗜中性白血球。\n📚 出處：臨床生化學「心血管風險新興生物標誌」章節（MPO）"
+   "exp": "✅ (D) Myeloperoxidase（MPO）由嗜中性白血球釋放，參與動脈粥狀硬化發炎反應，可作為心血管風險指標。\n❌ (A) PLA2來源廣泛，非嗜中性白血球專一。\n❌ (B) GP-BB存在於心肌與腦組織，心肌缺血時早期釋出，屬心肌缺血的早期標誌，並非來自嗜中性白血球。\n❌ (C) sCD40L來自血小板及T細胞，非嗜中性白血球。\n📚 出處：臨床生化學「心血管風險新興生物標誌」章節（MPO）"
   },
   {
    "n": 48,

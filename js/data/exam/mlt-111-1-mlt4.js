@@ -504,7 +504,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
     "TAP1/2→endoplasmic reticulum→proteasome→MHC I→plasma membrane"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：胞內抗原經蛋白酶體（proteasome）降解成胜肽，由 TAP1/2 轉運至內質網，在內質網中與 MHC class I 結合，再經高基氏體送至細胞膜呈現給 CD8⁺ T 細胞，故正確流程為 proteasome→TAP1/2→ER→MHC I→plasma membrane。\n❌ (A) 順序顛倒，胞內抗原須先經蛋白酶體降解，非由細胞膜先處理。\n❌ (B) MHC I 與胜肽在內質網結合後才送出，非先送到 ER 再與 MHC I 組裝之順序錯置。\n❌ (D) TAP 應在蛋白酶體之後，且 MHC I 組裝於 ER，順序錯誤。\n📚 出處：MHC class I 抗原呈現途徑；Janeway's Immunobiology 抗原處理與呈現章節。"
+   "exp": "✅ (C) 說明：胞內抗原經蛋白酶體（proteasome）降解成胜肽，由 TAP1/2 轉運至內質網，在內質網中與 MHC class I 結合，再經高基氏體送至細胞膜呈現給 CD8⁺ T 細胞，故正確流程為 proteasome→TAP1/2→ER→MHC I→plasma membrane。\n❌ (A) 順序顛倒，胞內抗原須先經蛋白酶體降解，非由細胞膜先處理。\n❌ (B) 胜肽須先由 TAP 送入內質網，才在內質網內與 MHC I 結合；此選項把 MHC I 排在內質網之前，順序錯置。\n❌ (D) TAP 應在蛋白酶體之後，且 MHC I 組裝於 ER，順序錯誤。\n📚 出處：MHC class I 抗原呈現途徑；Janeway's Immunobiology 抗原處理與呈現章節。"
   },
   {
    "n": 36,
@@ -574,7 +574,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
     "Heterophile antibody"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：抗蛇毒血清含馬來源的 IgG，對人而言馬 IgG 是異種蛋白，人體會針對其產生抗體，此抗體所辨識的是馬 IgG 的恆定區（同種異型 isotypic 決定基），屬於抗 isotypic 的抗體反應。\n❌ (B) Allotypic antibody 針對同種內個體間之遺傳變異，非異種間的恆定區差異。\n❌ (C) Idiotypic antibody 針對抗體可變區獨特決定基，非馬 IgG 恆定區之辨識。\n❌ (D) Heterophile antibody 指與多種無關抗原交叉反應的抗體（如 Forssman），與本題機制不同。\n📚 出處：抗體抗原決定基分類（isotype、allotype、idiotype）與異種抗血清反應；Janeway's Immunobiology 抗體結構章節。"
+   "exp": "✅ (A) 說明：抗蛇毒血清含馬來源的 IgG，對人而言馬 IgG 是異種蛋白，人體會針對其產生抗體，此抗體所辨識的是馬 IgG 的恆定區（同型 isotypic 決定基），屬於抗 isotypic 的抗體反應。\n❌ (B) Allotypic antibody 針對同種內個體間之遺傳變異，非異種間的恆定區差異。\n❌ (C) Idiotypic antibody 針對抗體可變區獨特決定基，非馬 IgG 恆定區之辨識。\n❌ (D) Heterophile antibody 指與多種無關抗原交叉反應的抗體（如 Forssman），與本題機制不同。\n📚 出處：抗體抗原決定基分類（isotype、allotype、idiotype）與異種抗血清反應；Janeway's Immunobiology 抗體結構章節。"
   },
   {
    "n": 41,
@@ -757,7 +757,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
     "僅①②"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：HCV②與HIV-1④即使有抗體仍可再感染同型病毒（抗原高度變異、免疫逃脫）；故僅②④正確，選B。\n❌ (A) Dengue①初次感染後對同血清型有終身保護，僅不同型才易重症，不算「再感染相同型別」，故①不列入。\n❌ (C) ①不屬之、③B肝有保護性anti-HBs，不成立。\n❌ (D) ①不屬之，B肝及HIV才是主要免疫逃脫病毒之列。\n📚 出處：Murray Medical Microbiology 黃病毒／HCV／HIV章節；Fields Virology 病毒免疫逃避機制。"
+   "exp": "✅ (B) 說明：HCV②與HIV-1④即使有抗體仍可再感染同型病毒（抗原高度變異、免疫逃脫）；故僅②④正確，選B。\n❌ (A) Dengue①初次感染後對同血清型有終身保護，僅不同型才易重症，不算「再感染相同型別」，故①不列入。\n❌ (C) ①不屬之、③B肝有保護性anti-HBs，不成立。\n❌ (D) ①不屬之，且漏列④HIV-1；C肝及HIV才是主要免疫逃脫病毒之列。\n📚 出處：Murray Medical Microbiology 黃病毒／HCV／HIV章節；Fields Virology 病毒免疫逃避機制。"
   },
   {
    "n": 54,
@@ -953,7 +953,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
     "腺病毒（Adenovirus）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：HBV 為 DNA 病毒，但其複製經由 reverse transcriptase 反轉錄產生 RNA intermediate（pgRNA），故有 RNA 中間產物。\n❌ (A) 天花病毒（poxvirus）為 DNA 病毒，複製不經 RNA 中間物。\n❌ (B) HSV 為 DNA 病毒，以 DNA 為模板直接複製，無 RNA intermediate。\n❌ (D) 腺病毒為 DNA 病毒，複製同樣不產生 RNA 中間物。\n📚 出處：Murray Medical Microbiology 肝炎病毒章節（HBV 反轉錄複製、pgRNA 中間產物）。"
+   "exp": "✅ (C) 說明：HBV 為 DNA 病毒，但其複製先由宿主 RNA polymerase II 以 cccDNA 為模板轉錄出 RNA intermediate（pgRNA），再由病毒的 reverse transcriptase 將 pgRNA 反轉錄成 DNA，故有 RNA 中間產物。\n❌ (A) 天花病毒（poxvirus）為 DNA 病毒，複製不經 RNA 中間物。\n❌ (B) HSV 為 DNA 病毒，以 DNA 為模板直接複製，無 RNA intermediate。\n❌ (D) 腺病毒為 DNA 病毒，複製同樣不產生 RNA 中間物。\n📚 出處：Murray Medical Microbiology 肝炎病毒章節（HBV 反轉錄複製、pgRNA 中間產物）。"
   },
   {
    "n": 68,
