@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent4'] = {
    ],
    "a": 0,
    "fig": "img/q/105100_304_44_66.webp",
-   "exp": "✅ (A) 箭頭指向中線、位於鼻中膈下端與鼻腔底交會處的一個倒 V 字形（尖端朝上）緻密影，正是前鼻棘（anterior nasal spine）——上顎骨在鼻孔下緣中央向前突出的骨性突起。\n❌ (B) 上顎間縫是中門牙之間向上延伸的一條細長透過線，是黑色的縫隙影像，不是這種 V 形的緻密突起。\n❌ (C) 鼻腔底前緣呈兩側水平走向的緻密線，位在前鼻棘兩旁並向側方延伸，不是中線上的錐狀突起。\n❌ (D) 門齒孔位於兩中門牙根之間、較靠根尖下方，表現為卵圓形透過影（黑色），與本圖中線上的白色骨突完全不同。\n📚 出處：White & Pharoah《Oral Radiology: Principles and Interpretation》，上顎前牙區正常解剖構造章節"
+   "exp": "✅ (A) 箭頭指向中線、位於鼻中膈下端與鼻腔底交會處的一個 V 字形（尖端朝下）緻密影，正是前鼻棘（anterior nasal spine）——上顎骨在鼻孔下緣中央向前突出的骨性突起。\n❌ (B) 上顎間縫是中門牙之間向上延伸的一條細長透過線，是黑色的縫隙影像，不是這種 V 形的緻密突起。\n❌ (C) 鼻腔底前緣呈兩側水平走向的緻密線，位在前鼻棘兩旁並向側方延伸，不是中線上的錐狀突起。\n❌ (D) 門齒孔位於兩中門牙根之間、較靠根尖下方，表現為卵圓形透過影（黑色），與本圖中線上的白色骨突完全不同。\n📚 出處：White & Pharoah《Oral Radiology: Principles and Interpretation》，上顎前牙區正常解剖構造章節"
   },
   {
    "n": 67,
@@ -981,7 +981,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent4'] = {
    ],
    "a": 2,
    "fig": "img/q/105100_304_44_68.webp",
-   "exp": "✅ (C) 病灶位於下顎骨體部與角部，呈瀰漫性骨膨大、密度增高的毛玻璃狀（ground-glass）影像，與周圍正常骨之間沒有清楚界線而是漸進移行，並使下顎管與齒槽骨小樑影像模糊——這是纖維性骨失養症（fibrous dysplasia）的典型表現。\n❌ (A) 軟骨瘤是界線清楚的局限性腫塊，內部常見點狀或環狀鈣化斑，好發於髁突區，不會是整段下顎骨的瀰漫膨大。\n❌ (B) 放射性骨壞死須有頭頸部放射治療病史，影像以骨質破壞、透亮與緻密混雜、腐骨（sequestrum）分離與病理性骨折為主，不是均勻毛玻璃狀。\n❌ (D) 齒堊質瘤（ameloblastoma）為膨脹性的單房或多房肥皂泡狀透過性病變，邊界清楚且常造成牙根吸收，與本圖的緻密膨大完全相反。\n📚 出處：Neville《Oral and Maxillofacial Pathology》，骨病變—纖維性骨失養症（fibrous dysplasia）章節"
+   "exp": "✅ (C) 病灶位於下顎骨體部與角部，呈瀰漫性骨膨大、密度增高的毛玻璃狀（ground-glass）影像，與周圍正常骨之間沒有清楚界線而是漸進移行，並使下顎管與齒槽骨小樑影像模糊——這是纖維性骨失養症（fibrous dysplasia）的典型表現。\n❌ (A) 軟骨瘤是界線清楚的局限性腫塊，內部常見點狀或環狀鈣化斑，好發於髁突區，不會是整段下顎骨的瀰漫膨大。\n❌ (B) 放射性骨壞死須有頭頸部放射治療病史，影像以骨質破壞、透亮與緻密混雜、腐骨（sequestrum）分離與病理性骨折為主，不是均勻毛玻璃狀。\n❌ (D) 造釉細胞瘤（ameloblastoma）為膨脹性的單房或多房肥皂泡狀透過性病變，邊界清楚且常造成牙根吸收，與本圖的緻密膨大完全相反。\n📚 出處：Neville《Oral and Maxillofacial Pathology》，骨病變—纖維性骨失養症（fibrous dysplasia）章節"
   },
   {
    "n": 69,
@@ -1025,7 +1025,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent4'] = {
     "Bisphosphonate-induced osteonecrosis"
    ],
    "a": 2,
-   "exp": "✅ (C) 病人有鼻咽癌頭頸部放射線治療史，照射野涵蓋下顎骨；放療後半年出現齒槽嵴周邊骨硬化與大量骨破壞並存、伴死骨形成，是放射性骨壞死（osteoradionecrosis）的典型病史與影像組合。\n❌ (A) 惡性腫瘤復發多見於原發部位並呈持續擴大的蟲蝕狀破壞、皮質骨穿破與軟組織腫塊，不會以硬化與破壞並存的型態侷限在照射過的齒槽骨。\n❌ (B) 急性骨髓炎病程為數天至數週、以劇痛腫脹發燒為主，此階段 X 光常仍看不出明顯變化，不會呈現半年之久的大範圍骨硬化。\n❌ (D) 雙磷酸鹽相關骨壞死必須有雙磷酸鹽或其他抗骨吸收藥物使用史，本例只有放射線治療史，無用藥依據。\n📚 出處：White & Pharoah《Oral Radiology: Principles and Interpretation》第 8 版，Inflammatory Lesions of the Jaws（Osteoradionecrosis 與 MRONJ 的鑑別）章。",
+   "exp": "✅ (C) 病人有鼻咽癌頭頸部放射線治療史，照射野涵蓋圖中的上顎後牙區齒槽骨；放療後半年出現齒槽嵴周邊骨硬化與大量骨破壞並存、伴死骨形成，是放射性骨壞死（osteoradionecrosis）的典型病史與影像組合。\n❌ (A) 惡性腫瘤復發多見於原發部位並呈持續擴大的蟲蝕狀破壞、皮質骨穿破與軟組織腫塊，不會以硬化與破壞並存的型態侷限在照射過的齒槽骨。\n❌ (B) 急性骨髓炎病程為數天至數週、以劇痛腫脹發燒為主，此階段 X 光常仍看不出明顯變化，不會呈現半年之久的大範圍骨硬化。\n❌ (D) 雙磷酸鹽相關骨壞死必須有雙磷酸鹽或其他抗骨吸收藥物使用史，本例只有放射線治療史，無用藥依據。\n📚 出處：White & Pharoah《Oral Radiology: Principles and Interpretation》第 8 版，Inflammatory Lesions of the Jaws（Osteoradionecrosis 與 MRONJ 的鑑別）章。",
    "fig": "img/q/105100_304_44_71.webp"
   },
   {
@@ -1141,7 +1141,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent4'] = {
    ],
    "a": 1,
    "fig": "img/q/105100_304_44_79.webp",
-   "exp": "✅ (B) 本圖是頭部後仰拍攝的 Water's view：顳骨岩部陰影被壓到上顎竇下方，兩側上顎竇因此完整顯露成對稱的透亮影，可清楚比較兩側竇腔的透亮度、竇壁完整性與有無積液，主要就是為了觀察上顎竇。\n❌ (A) 顴骨弓要用 submental vertex view（顱底位）或顴骨弓切線投影才能不受重疊地顯示，本投影中顴骨弓與其他顱骨重疊。\n❌ (C) 下顎骨體部在本圖位於影像下緣且與頸椎、顱底重疊，評估下顎骨體應用全景片或側斜位（lateral oblique）投影。\n❌ (D) 下顎枝同樣被其他構造重疊，臨床上以全景片或下顎枝側斜位投影評估，不會選 Water's view。\n📚 出處：White & Pharoah《Oral Radiology: Principles and Interpretation》，顎面部外投影技術（Waters projection 與上顎竇評估）章節"
+   "exp": "✅ (B) 本圖是頭部後仰拍攝的 Water's view：顳骨岩部陰影被壓到上顎竇下方，兩側上顎竇因此不受遮蓋（正常含氣時應為對稱的透亮影，本圖則一側變白、另一側只剩部分含氣），可清楚比較兩側竇腔的透亮度、竇壁完整性與有無積液，主要就是為了觀察上顎竇。\n❌ (A) 顴骨弓要用 submental vertex view（顱底位）或顴骨弓切線投影才能不受重疊地顯示，本投影中顴骨弓與其他顱骨重疊。\n❌ (C) 下顎骨體部在本圖位於影像下緣且與頸椎、顱底重疊，評估下顎骨體應用全景片或側斜位（lateral oblique）投影。\n❌ (D) 下顎枝同樣被其他構造重疊，臨床上以全景片或下顎枝側斜位投影評估，不會選 Water's view。\n📚 出處：White & Pharoah《Oral Radiology: Principles and Interpretation》，顎面部外投影技術（Waters projection 與上顎竇評估）章節"
   },
   {
    "n": 80,

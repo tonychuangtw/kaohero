@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
     "acetoacetate"
    ],
    "a": 1,
-   "exp": "✅ (B) 此試劑含 LDH、pH 9.2 緩衝液、hydrazine 與過量 NAD+，為乳酸測定的經典方法：LDH 在鹼性環境催化乳酸氧化成丙酮酸，同時 NAD+ 還原為 NADH，hydrazine 捕捉丙酮酸使反應向右進行，故用來檢驗乳酸（lactate）。\n❌ (A) 測丙酮酸需逆向反應（丙酮酸→乳酸）並消耗 NADH，試劑組合不同。\n❌ (C) α-羥基丁酸測定使用 α-羥基丁酸去氫酶（HBDH），非 LDH 加乳酸系統。\n❌ (D) 乙醯乙酸測定利用乙醯乙酸去氫酶或化學呈色法，與此試劑無關。\n📚 出處：臨床生化學「乳酸測定之酵素動力法（LDH/hydrazine 系統）」"
+   "exp": "✅ (B) 此試劑含 LDH、pH 9.2 緩衝液、hydrazine 與過量 NAD+，為乳酸測定的經典方法：LDH 在鹼性環境催化乳酸氧化成丙酮酸，同時 NAD+ 還原為 NADH，hydrazine 捕捉丙酮酸使反應向右進行，故用來檢驗乳酸（lactate）。\n❌ (A) 測丙酮酸需逆向反應（丙酮酸→乳酸）並消耗 NADH，試劑組合不同。\n❌ (C) α-羥基丁酸測定使用 α-羥基丁酸去氫酶（HBDH），非 LDH 加乳酸系統。\n❌ (D) 乙醯乙酸測定利用 β-羥基丁酸去氫酶（消耗 NADH）或 nitroprusside 化學呈色法，與此試劑無關。\n📚 出處：臨床生化學「乳酸測定之酵素動力法（LDH/hydrazine 系統）」"
   },
   {
    "n": 33,
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
     "造紅血球性紫質沉著病"
    ],
    "a": 0,
-   "exp": "✅ (A) 鉛中毒時鉛抑制血基質合成路徑中的 ferrochelatase，使鐵無法與 protoporphyrin 結合，造成紅血球游離鋅原卟啉（zinc protoporphyrin）上升，為鉛暴露的良好指標。\n❌ (B) 肝硬化本身不直接造成鋅原卟啉上升，可能有其他貧血因素偶伴隨變化。\n❌ (C) 血鐵質沉著症為鐵過度沉積，影響 ferritin 與 iron，與鋅原卟啉上升無直接因果。\n❌ (D) 造紅血球性紫質沉著病為鐵粒幼性貧血相關，其鋅原卟啉上升屬續發表現，但典型試題所強調的指標性升高為鉛中毒。\n📚 出處：臨床生化學「微量元素與重金屬中毒檢驗」章節（鋅原卟啉臨床應用）"
+   "exp": "✅ (A) 鉛中毒時鉛抑制血基質合成路徑中的 ferrochelatase，使鐵無法與 protoporphyrin 結合，造成紅血球游離鋅原卟啉（zinc protoporphyrin）上升，為鉛暴露的良好指標。\n❌ (B) 肝硬化本身不直接造成鋅原卟啉上升，可能有其他貧血因素偶伴隨變化。\n❌ (C) 血鐵質沉著症為鐵過度沉積，影響 ferritin 與 iron，與鋅原卟啉上升無直接因果。\n❌ (D) 造紅血球性紫質沉著病是血基質合成酵素的遺傳缺陷：先天型缺 uroporphyrinogen III synthase，堆積 uroporphyrin I 與 coproporphyrin I；原紫質型缺 ferrochelatase，堆積的主要是未與鋅結合的游離 protoporphyrin，都不是以鋅原卟啉上升為典型指標。\n📚 出處：臨床生化學「微量元素與重金屬中毒檢驗」章節（鋅原卟啉臨床應用）"
   }
  ]
 };

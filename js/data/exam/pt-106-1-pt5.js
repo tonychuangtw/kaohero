@@ -55,7 +55,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "胸長神經（long thoracic nerve）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：此為尺神經鬆動術（ulnar nerve neurodynamic test/ULNT）的標準擺位：手腕伸直與前臂旋後、肘屈曲、肩帶下壓、肩外轉外展，最後加上對側頸側彎以增加神經張力，主要針對尺神經。\n❌ (A) 正中神經：其張力測試重點為前臂旋前、腕伸直、肩外展外轉加頸側彎，擺位方向不同。\n❌ (B) 橈神經：測試以肩內轉、肘伸直、前臂旋前、腕屈曲與尺偏為主。\n❌ (D) 胸長神經：屬運動神經，臨床不以此類張力擺位測試。\n📚 出處：Shacklock, Clinical Neurodynamics「上肢神經張力測試」；Magee, Orthopedic Physical Assessment 周邊神經張力測試章節。"
+   "exp": "✅ (C) 說明：此為尺神經鬆動術（ulnar nerve neurodynamic test/ULNT）的標準擺位：手腕伸直與前臂旋後、肘屈曲、肩帶下壓、肩外轉外展，最後加上對側頸側彎以增加神經張力，主要針對尺神經。\n❌ (A) 正中神經：其張力測試重點為前臂旋後、腕與手指伸直、肩外展外轉、肘「伸直」加頸側彎，與本題的肘屈曲不同。\n❌ (B) 橈神經：測試以肩內轉、肘伸直、前臂旋前、腕屈曲與尺偏為主。\n❌ (D) 胸長神經：屬運動神經，臨床不以此類張力擺位測試。\n📚 出處：Shacklock, Clinical Neurodynamics「上肢神經張力測試」；Magee, Orthopedic Physical Assessment 周邊神經張力測試章節。"
   },
   {
    "n": 4,
@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "方形韌帶（quadrate ligament）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：方形韌帶位於寰軸（C1～C2）關節囊內側，連結樞椎齒突與寰椎側塊，對上頸椎整體穩定的貢獻最小；上頸椎穩定主要依靠頂韌帶、翼狀韌帶與橫韌帶組成的齒突複合體。\n❌ (A) 頂韌帶：連接齒突尖端與枕骨大孔前緣，參與枕寰軸穩定。\n❌ (B) 橫韌帶：寰椎橫韌帶固定齒突，防止其後移壓迫脊髓，為上頸椎最關鍵穩定結構。\n❌ (C) 翼狀韌帶：連結齒突與枕骨髁，限制頭部與寰椎過度旋轉。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System 頸椎關節學章節；Moore's Clinically Oriented Anatomy 頸椎韌帶。"
+   "exp": "✅ (D) 說明：方形韌帶位於肘部的近端橈尺關節，連接尺骨橈切迹下緣與橈骨頸，並不在頸椎，與上頸椎穩定無關；上頸椎穩定主要依靠頂韌帶、翼狀韌帶與橫韌帶組成的齒突複合體。\n❌ (A) 頂韌帶：連接齒突尖端與枕骨大孔前緣，參與枕寰軸穩定。\n❌ (B) 橫韌帶：寰椎橫韌帶固定齒突，防止其後移壓迫脊髓，為上頸椎最關鍵穩定結構。\n❌ (C) 翼狀韌帶：連結齒突與枕骨髁，限制頭部與寰椎過度旋轉。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System 頸椎關節學章節；Moore's Clinically Oriented Anatomy 頸椎韌帶。"
   },
   {
    "n": 5,
@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "頸椎之小面關節（facet joint）是個滑囊關節（synovial joint）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：頸椎小面關節與全身可動關節一樣屬滑囊（synovial）關節，具關節囊、滑液與關節軟骨，敘述正確。\n❌ (A) 枕骨向左側彎時軸椎會立即向右旋轉：頸椎側彎與旋轉多為同側耦合（C2 以下），此敘述方向錯誤。\n❌ (B) 椎動脈阻塞不會造成腦幹缺血：椎動脈供應腦幹（延腦、橋腦）與小腦，阻塞會造成腦幹缺血，敘述錯誤。\n❌ (C) 小面關節與額面成 30 度角不利旋轉：正因關節面接近水平、與額面夾角小，才利於頸椎大幅旋轉，敘述錯誤。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System 頸椎關節形態與耦合運動；Moore's Clinically Oriented Anatomy 椎動脈。"
+   "exp": "✅ (D) 說明：頸椎小面關節與全身可動關節一樣屬滑囊（synovial）關節，具關節囊、滑液與關節軟骨，敘述正確。\n❌ (A) 枕骨向左側彎時軸椎會立即向右旋轉：頸椎側彎與旋轉多為同側耦合（C2 以下），此敘述方向錯誤。\n❌ (B) 椎動脈阻塞不會造成腦幹缺血：椎動脈供應腦幹（延腦、橋腦）與小腦，阻塞會造成腦幹缺血，敘述錯誤。\n❌ (C) 小面關節與額面成 30 度角不利旋轉：C2 以下頸椎小面關節面約介於水平面與額面之間，與兩者各約成 45 度，此走向容許頸椎旋轉，敘述錯誤。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System 頸椎關節形態與耦合運動；Moore's Clinically Oriented Anatomy 椎動脈。"
   },
   {
    "n": 9,
@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "下肢代償作用可包括髖部伸直、股骨內轉、膝關節過度伸直（genu recurvatum）、膝內翻（genu varum）、外翻足（pesvalgus）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：低頭垂肩站姿（slouched posture）中，臀中肌後側纖維是負責髖伸展與外轉、對抗骨盆前傾與股骨內轉的重要肌群，通常處於被「抑制但非拉長」的狀態；真正被拉長無力的是髖屈肌與腹肌等，故本項敘述錯誤。\n❌ (A) 與膕旁肌縮短相關：膕旁肌為雙關節肌，骨盆後傾與膝屈曲姿勢下常縮短，正確。\n❌ (B) 髂腰肌被拉長且無力：骨盆前傾使髂腰肌處於縮短位，長期失衡下功能被抑制，屬常見描述。\n❌ (D) 代償作用包含髖伸直、股骨內轉、膝過度伸直、膝內翻與外翻足：為常見下肢代償鏈描述。\n📚 出處：Sahrmann, Movement System Impairment Syndromes 姿勢與肌肉失衡章節；Kendall, Muscles: Testing and Function 姿勢評估。"
+   "exp": "✅ (C) 說明：低頭垂肩站姿（slouched posture）中，臀中肌後側纖維是負責髖伸展與外轉、對抗骨盆前傾與股骨內轉的重要肌群，通常處於被「抑制但非拉長」的狀態；真正被拉長無力的是髖屈肌與腹肌等，故本項敘述錯誤。\n❌ (A) 與膕旁肌縮短相關：膕旁肌為雙關節肌，骨盆後傾與膝屈曲姿勢下常縮短，正確。\n❌ (B) 髂腰肌被拉長且無力：此姿勢骨盆後傾、髖部偏向伸直，髂腰肌長期處於被拉長的位置而無力，正確。\n❌ (D) 代償作用包含髖伸直、股骨內轉、膝過度伸直、膝內翻與外翻足：為常見下肢代償鏈描述。\n📚 出處：Sahrmann, Movement System Impairment Syndromes 姿勢與肌肉失衡章節；Kendall, Muscles: Testing and Function 姿勢評估。"
   },
   {
    "n": 10,
@@ -223,7 +223,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "脊椎骨質疏鬆患者應避免做軀幹後伸運動，以免壓迫神經根"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：脊椎骨質疏鬆患者的運動應以伸展與背部肌力訓練為主，因軀幹後伸可增加前柱壓力、降低壓迫性骨折風險，因此「避免後伸運動」的敘述錯誤。\n❌ (A) 代謝性骨骼疾病：骨質疏鬆屬代謝性骨病，正確。\n❌ (B) 前柱壓迫性骨折應避免脊椎屈曲：屈曲會增加前柱壓力，故日常活動避免屈曲，正確。\n❌ (C) 最常發生在胸椎與上腰椎：此區為骨鬆性椎骨塌陷的好發部位，正確。\n📚 出處：Guyton & Hall 生理學骨骼代謝章節；Orthopaedic Physical Therapy「Osteoporosis 運動處方」。"
+   "exp": "✅ (D) 說明：脊椎骨質疏鬆患者的運動應以伸展與背部肌力訓練為主，因軀幹後伸可減少椎體前柱壓力、強化背伸肌，有助降低壓迫性骨折風險，因此「避免後伸運動」的敘述錯誤。\n❌ (A) 代謝性骨骼疾病：骨質疏鬆屬代謝性骨病，正確。\n❌ (B) 前柱壓迫性骨折應避免脊椎屈曲：屈曲會增加前柱壓力，故日常活動避免屈曲，正確。\n❌ (C) 最常發生在胸椎與上腰椎：此區為骨鬆性椎骨塌陷的好發部位，正確。\n📚 出處：Guyton & Hall 生理學骨骼代謝章節；Orthopaedic Physical Therapy「Osteoporosis 運動處方」。"
   },
   {
    "n": 16,
@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "髖關節囊內壓力增加有利於股骨頭之血液供應"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：股骨頭的血液主要來自旋股內側動脈等經股骨頸進入的血管，髖關節囊內壓力增加會壓迫這些血管、阻斷血流，造成缺血性壞死，故「囊內壓力增加有利於血液供應」是錯誤敘述。\n❌ (A) 主要來自股骨頸的血管供應：正確，經由股骨頸的視網膜血管（retinacular vessels）為主要來源。\n❌ (B) Legg-Calve-Perthes Disease可能伴隨股骨頭缺血性壞死：正確，此病即兒童股骨頭缺血性壞死。\n❌ (C) 股骨頸骨折可能損害股骨頭血液供應：正確，骨折會破壞視網膜血管造成缺血壞死。\n📚 出處：Moore, Clinically Oriented Anatomy「髖關節與股骨頭血液供應」；小兒物理治療學 Legg-Calve-Perthes Disease 章節。"
+   "exp": "✅ (D) 說明：股骨頭的血液主要來自旋股內側動脈等經股骨頸進入的血管，髖關節囊內壓力增加會壓迫這些血管、阻斷血流，造成缺血性壞死，故「囊內壓力增加有利於血液供應」是錯誤敘述。\n❌ (A) 主要來自股骨頸的血管供應：正確，經由股骨頸的支持帶血管（retinacular vessels）為主要來源。\n❌ (B) Legg-Calve-Perthes Disease可能伴隨股骨頭缺血性壞死：正確，此病即兒童股骨頭缺血性壞死。\n❌ (C) 股骨頸骨折可能損害股骨頭血液供應：正確，骨折會破壞支持帶血管造成缺血壞死。\n📚 出處：Moore, Clinically Oriented Anatomy「髖關節與股骨頭血液供應」；小兒物理治療學 Legg-Calve-Perthes Disease 章節。"
   },
   {
    "n": 24,
@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "脛神經損傷"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：足背感覺缺損、足背屈（脛前肌）、足內翻（脛後肌）與足外翻（腓骨長短肌）無力，符合腓總神經（common peroneal nerve）損傷表現，因其支配小腿前腔與外側腔肌群及足背感覺。\n❌ (A) 第五腰椎神經根損傷：主要影響足背屈與大腳趾伸展，無足外翻無力表現。\n❌ (B) 第一薦椎神經根損傷：表現為蹠屈與足外翻無力、足外側感覺異常。\n❌ (D) 脛神經損傷：影響足蹠屈與足內翻，感覺缺損在足底而非足背。\n📚 出處：Magee, Orthopedic Physical Assessment「周邊神經損傷」；Moore, Clinically Oriented Anatomy 腓總神經章節。"
+   "exp": "✅ (C) 說明：足背感覺缺損、足背屈與足內翻（脛前肌，深腓神經，兼具背屈與內翻作用）及足外翻（腓骨長短肌，淺腓神經）無力，符合腓總神經（common peroneal nerve）損傷表現，因其支配小腿前腔與外側腔肌群及足背感覺。\n❌ (A) 第五腰椎神經根損傷：也可出現足背感覺異常與足背屈、內翻、外翻無力，但通常還會合併髖外展（臀中肌）無力及下背痛、下肢放射痛等神經根症狀，臨床上須與腓總神經損傷鑑別。\n❌ (B) 第一薦椎神經根損傷：表現為蹠屈與足外翻無力、足外側感覺異常。\n❌ (D) 脛神經損傷：影響足蹠屈與足內翻，感覺缺損在足底而非足背。\n📚 出處：Magee, Orthopedic Physical Assessment「周邊神經損傷」；Moore, Clinically Oriented Anatomy 腓總神經章節。"
   },
   {
    "n": 26,
@@ -475,7 +475,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "肩胛骨尾向滑動（caudal glide）"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Kaltenborn 凸凹法則指出肱骨頭為凸面，於盂肱關節屈曲合併內轉受限時，應以肱骨頭後向滑動（posterior glide）來增加屈曲與內轉活動度。\n❌ (A) 肱骨頭前向滑動：主要用於增加外轉與伸直活動度。\n❌ (C) 肩胛骨外向滑動：屬肩胛骨之滑動，非直接增加盂肱屈曲內轉。\n❌ (D) 肩胛骨尾向滑動：主要用於增加肩胛上舉，非針對屈曲內轉受限。\n📚 出處：Kaltenborn, Manual Mobilization of the Joints「凸凹法則與盂肱關節滑動方向」。"
+   "exp": "✅ (B) 說明：Kaltenborn 凸凹法則指出肱骨頭為凸面，於盂肱關節屈曲合併內轉受限時，應以肱骨頭後向滑動（posterior glide）來增加屈曲與內轉活動度。\n❌ (A) 肱骨頭前向滑動：主要用於增加外轉與伸直活動度。\n❌ (C) 肩胛骨外向滑動：屬肩胛骨之滑動，非直接增加盂肱屈曲內轉。\n❌ (D) 肩胛骨尾向滑動：主要用於增加肩胛下壓，非針對屈曲內轉受限。\n📚 出處：Kaltenborn, Manual Mobilization of the Joints「凸凹法則與盂肱關節滑動方向」。"
   },
   {
    "n": 34,
@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "停止原治療，改用Maitland Grade 5的關節矯正術治療"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：冰凍肩經 Kaltenborn Grade 3 關節鬆動術兩週後疼痛未改善且活動度變差，表示刺激強度過大，應降低等級，改用 Grade 1 或 2 以疼痛控制與維持關節液流動為主。\n❌ (A) 繼續原治療：症狀惡化仍持續原強度，會加重發炎與疼痛。\n❌ (C) 改用 Maitland Grade 4：屬大幅振幅至終端範圍，刺激更強，不適合惡化期。\n❌ (D) 改用 Maitland Grade 5：即關節矯正術（manipulation），刺激最強，為禁忌。\n📚 出處：Kaltenborn, Manual Mobilization of the Joints；Maitland, Vertebral Manipulation 關節鬆動等級概念。"
+   "exp": "✅ (B) 說明：冰凍肩經 Kaltenborn Grade 3 關節鬆動術兩週後疼痛未改善且活動度變差，表示刺激強度過大，應降低等級，改用 Grade 1 或 2 以疼痛控制與維持關節液流動為主。\n❌ (A) 繼續原治療：症狀惡化仍持續原強度，會加重發炎與疼痛。\n❌ (C) 改用 Maitland Grade 4：屬在活動範圍終端的小振幅振動，會牽張緊繃組織，刺激仍強，不適合惡化期。\n❌ (D) 改用 Maitland Grade 5：即關節矯正術（manipulation），刺激最強，為禁忌。\n📚 出處：Kaltenborn, Manual Mobilization of the Joints；Maitland, Vertebral Manipulation 關節鬆動等級概念。"
   },
   {
    "n": 38,
@@ -559,7 +559,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "過度伸直、內收、內轉"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：肩關節創傷型後向脫位常發生於手臂屈曲、內收、內轉時，此時肱骨頭後方受向前之力（如癲癇發作或電擊），將肱骨頭推向前方而造成後向脫位。\n❌ (B) 屈曲、外展、外轉：此姿勢為前向脫位之常見機轉。\n❌ (C) 過度伸直、外展、內轉：過度伸直外展多造成前向脫位或下方脫位。\n❌ (D) 過度伸直、內收、內轉：非典型後向脫位機轉。\n📚 出處：Magee, Orthopedic Physical Assessment「肩關節脫位機轉」；Brotzman, Clinical Orthopaedic Rehabilitation。"
+   "exp": "✅ (A) 說明：肩關節創傷型後向脫位常發生於手臂屈曲、內收、內轉時，此時若受到沿肱骨長軸向後的外力（如手臂前伸撐地），或因癲癇發作、電擊使內轉肌群強力收縮，會將肱骨頭推向後方而造成後向脫位。\n❌ (B) 屈曲、外展、外轉：此姿勢為前向脫位之常見機轉。\n❌ (C) 過度伸直、外展、內轉：過度伸直外展多造成前向脫位或下方脫位。\n❌ (D) 過度伸直、內收、內轉：非典型後向脫位機轉。\n📚 出處：Magee, Orthopedic Physical Assessment「肩關節脫位機轉」；Brotzman, Clinical Orthopaedic Rehabilitation。"
   },
   {
    "n": 40,
@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "橈神經－Prayer test"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：錯誤。Prayer test（祈禱測試）用於評估肱骨外上髁炎／肘關節活動，並非橈神經的特殊測試；橈神經相關測試如中段橈神經壓迫、Wartenberg 症候群等。\n❌ (A) 尺神經－Wartenberg's sign：正確，代表尺神經病灶導致小指外展無力。\n❌ (B) 尺神經－Froment's sign：正確，訓練拇指內收（adductor pollicis）無力時陽性，屬尺神經。\n❌ (C) 正中神經－Phalen's test：正確，為腕隧道症候群（正中神經受壓）常用測試。\n📚 出處：骨科物理治療學「周邊神經特殊測試」；各神經測試之對應。"
+   "exp": "✅ (D) 說明：錯誤。Prayer test（祈禱測試，即反向 Phalen 測試）是雙手合掌使腕關節維持在伸直位，增加腕隧道內壓力，若誘發拇指、食指、中指麻痛則為陽性，用於評估正中神經在腕隧道受壓，並非橈神經的測試。\n❌ (A) 尺神經－Wartenberg's sign：正確，代表尺神經病灶導致小指外展無力。\n❌ (B) 尺神經－Froment's sign：正確，訓練拇指內收（adductor pollicis）無力時陽性，屬尺神經。\n❌ (C) 正中神經－Phalen's test：正確，為腕隧道症候群（正中神經受壓）常用測試。\n📚 出處：骨科物理治療學「周邊神經特殊測試」；各神經測試之對應。"
   },
   {
    "n": 49,
@@ -1039,7 +1039,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "膝下截肢病人容易有髖關節屈曲（flexion）及膝關節屈曲的攣縮（contracture）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：膝上截肢病人因髖關節屈曲肌與內收肌相對強勢，容易產生髖關節屈曲及外展（abduction）攣縮，並非內收攣縮，故 C 錯誤。\n❌ (A) 膝上截肢以坐骨粗隆為主要承重處，需評估該處軟組織，敘述正確。\n❌ (B) 膝下截肢主要承重處在髕骨韌帶，需評估該處及周圍軟組織，敘述正確。\n❌ (D) 膝下截肢因膝屈曲肌較強，易有髖屈曲與膝屈曲攣縮，敘述正確。\n📚 出處：骨科物理治療學「截肢義肢學」；膝上、膝下截肢攣縮型態。"
+   "exp": "✅ (C) 說明：膝上截肢會切斷內收肌群的遠端附著點使其力量減弱，而髖關節屈曲肌與外展肌相對強勢，容易產生髖關節屈曲及外展（abduction）攣縮，並非內收攣縮，故 C 錯誤。\n❌ (A) 膝上截肢以坐骨粗隆為主要承重處，需評估該處軟組織，敘述正確。\n❌ (B) 膝下截肢主要承重處在髕骨韌帶，需評估該處及周圍軟組織，敘述正確。\n❌ (D) 膝下截肢因膝屈曲肌較強，易有髖屈曲與膝屈曲攣縮，敘述正確。\n📚 出處：骨科物理治療學「截肢義肢學」；膝上、膝下截肢攣縮型態。"
   },
   {
    "n": 74,
@@ -1109,7 +1109,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt5'] = {
     "後下緣"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：班卡特氏傷害（Bankart lesion）是肩關節前向脫位時，盂唇（labrum）在肩盂前下緣撕裂，故選 B。\n❌ (A) 前上緣：非典型 Bankart 位置。\n❌ (C) 後上緣：後上方盂唇撕裂另有反向 Bankart（reverse Bankart）之名，多見於後脫位。\n❌ (D) 後下緣：非 Bankart lesion 的典型部位。\n📚 出處：骨科物理治療學「肩關節不穩定」；Bankart lesion 病理位置。"
+   "exp": "✅ (B) 說明：班卡特氏傷害（Bankart lesion）是肩關節前向脫位時，盂唇（labrum）在肩盂前下緣撕裂，故選 B。\n❌ (A) 前上緣：非典型 Bankart 位置。\n❌ (C) 後上緣：上方盂唇由前向後延伸的撕裂稱為 SLAP lesion，並非 Bankart lesion。\n❌ (D) 後下緣：後下方盂唇撕裂稱為反向 Bankart（reverse Bankart），多見於後向脫位，非 Bankart lesion 的典型部位。\n📚 出處：骨科物理治療學「肩關節不穩定」；Bankart lesion 病理位置。"
   },
   {
    "n": 79,

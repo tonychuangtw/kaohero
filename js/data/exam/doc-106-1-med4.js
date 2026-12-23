@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
     "支持性療法（Supportive care），沒有特效藥"
    ],
    "a": 0,
-   "exp": "✅ (A) 恙蟲病的首選藥物是 doxycycline，通常投藥後 48 小時內就退燒，反應之快本身還可作為臨床診斷的佐證（孕婦與幼童可選 azithromycin）。\n❌ (B) 立克次體屬細胞內寄生菌且無細胞壁，β-內醯胺類抗生素完全無效。\n❌ (C) 第二代頭孢子素同理無效。\n❌ (D) 未治療的恙蟲病死亡率可達一成以上，絕非只能支持療法。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Rickettsial Diseases；衛福部疾管署恙蟲病治療建議。",
+   "exp": "✅ (A) 恙蟲病的首選藥物是 doxycycline，通常投藥後 48 小時內就退燒，反應之快本身還可作為臨床診斷的佐證（孕婦與幼童可選 azithromycin）。\n❌ (B) 恙蟲病立克次體是絕對細胞內寄生菌，細胞壁的肽聚醣含量又極少，而 β-內醯胺類抗生素不易進入宿主細胞，臨床上無效。\n❌ (C) 第二代頭孢子素同理無效。\n❌ (D) 未治療的恙蟲病死亡率可達一成以上，絕非只能支持療法。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Rickettsial Diseases；衛福部疾管署恙蟲病治療建議。",
    "fig": "img/q/106020_302_22_77.webp"
   },
   {

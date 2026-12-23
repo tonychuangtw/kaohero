@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut1'] = {
     "血清素（serotonin）"
    ],
    "a": 0,
-   "exp": "✅ (A) 胃泌素主要由胃竇及十二指腸的G細胞分泌，並非小腸內分泌細胞所產生；其功能為刺激胃酸分泌。\n❌ (B) 分泌素由小腸（十二指腸）S細胞分泌，可促進胰液碳酸氫鹽分泌，屬小腸激素。\n❌ (C) 膽囊收縮素由小腸I細胞分泌，促進胰酶分泌及膽囊收縮，屬小腸激素。\n❌ (D) 血清素由小腸嗜鉻細胞（enterochromaffin cells）分泌，參與腸道蠕動調控。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》胃腸道激素章節。"
+   "exp": "✅ (A) 胃泌素主要由胃竇的G細胞分泌（十二指腸僅有少量G細胞），主要來源是胃而非小腸，故為本題答案；其功能為刺激胃酸分泌。\n❌ (B) 分泌素由小腸（十二指腸）S細胞分泌，可促進胰液碳酸氫鹽分泌，屬小腸激素。\n❌ (C) 膽囊收縮素由小腸I細胞分泌，促進胰酶分泌及膽囊收縮，屬小腸激素。\n❌ (D) 血清素由小腸嗜鉻細胞（enterochromaffin cells）分泌，參與腸道蠕動調控。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》胃腸道激素章節。"
   },
   {
    "n": 3,
@@ -237,7 +237,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut1'] = {
     "珈瑪幾丁酸（GABA）"
    ],
    "a": 3,
-   "exp": "✅ (D) GABA（珈瑪幾丁酸）為中樞神經系統最主要的抑制性神經傳遞介質，作用於GABA-A與GABA-B受體，增加氯離子通透使神經元過極化。\n❌ (A) 多巴胺主要為興奮性或調節性傳遞物質，參與運動與獎賞系統。\n❌ (B) 乙醯膽鹼在周邊神經肌肉接合為興奮性，在中樞可為興奮或抑制，非最主要抑制性介質。\n❌ (C) 血清素主要調節情緒、睡眠與食慾，非主要抑制性介質。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》神經傳遞物質章節。"
+   "exp": "✅ (D) GABA（珈瑪幾丁酸）為中樞神經系統最主要的抑制性神經傳遞介質，作用於GABA-A受體（氯離子通道）可增加氯離子通透，作用於GABA-B受體（G蛋白偶聯受體）則增加鉀離子外流並抑制鈣離子通道，兩者皆抑制神經元興奮。\n❌ (A) 多巴胺主要為興奮性或調節性傳遞物質，參與運動與獎賞系統。\n❌ (B) 乙醯膽鹼在周邊神經肌肉接合為興奮性，在中樞可為興奮或抑制，非最主要抑制性介質。\n❌ (C) 血清素主要調節情緒、睡眠與食慾，非主要抑制性介質。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》神經傳遞物質章節。"
   },
   {
    "n": 17,
@@ -559,7 +559,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut1'] = {
     "uncompetitive reversible inhibition"
    ],
    "a": 0,
-   "exp": "✅ (A) fluoroacetate 進入細胞後被轉化為 fluorocitrate，與 aconitase 活性中心結合並使其不可逆失活，屬自殺性抑制（suicide inhibitor），故為不可逆抑制。\n❌ (B) 競爭性可逆抑制是抑制劑與受質競爭活性中心、可經提高受質濃度逆轉，fluoroacetate 不可逆，不屬此類。\n❌ (C) 混合型可逆抑制同時改變 Km 與 Vmax 且可逆，與本例不符。\n❌ (D) 非競爭型可逆抑制與受質結合無關且可逆，亦不適用。\n📚 出處：Lehninger《Principles of Biochemistry》酵素抑制章節；TCA cycle 毒理學。"
+   "exp": "✅ (A) fluoroacetate 進入細胞後被轉化為 fluorocitrate，與 aconitase 活性中心結合並使其不可逆失活，屬自殺性抑制（suicide inhibitor），故為不可逆抑制。\n❌ (B) 競爭性可逆抑制是抑制劑與受質競爭活性中心、可經提高受質濃度逆轉，fluoroacetate 不可逆，不屬此類。\n❌ (C) 混合型可逆抑制同時改變 Km 與 Vmax 且可逆，與本例不符。\n❌ (D) uncompetitive（反競爭型）可逆抑制的抑制劑只與酵素-受質複合體（ES）結合，使 Km 與 Vmax 同時下降，且為可逆，亦不適用。\n📚 出處：Lehninger《Principles of Biochemistry》酵素抑制章節；TCA cycle 毒理學。"
   },
   {
    "n": 40,

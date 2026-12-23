@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
     "可水解L-pyrrolidonyl-β-naphthylamide"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Enterococcus 與 Streptococcus 同屬 catalase 陰性、不具細胞色素氧化酶，porphyrin test（PYR 及相關生化）結果與此敘述不符，其 PYR test 為陽性；稱 porphyrin test 呈陽性為錯誤。\n❌ (B) Enterococcus 可在 pH 9.6 及 10～45℃ 的極端環境生長，敘述正確。\n❌ (C) 可耐受高濃度膽汁並水解 esculin（bile-esculin 陽性），為 Enterococcus 重要鑑別特性。\n❌ (D) 可水解 L-pyrrolidonyl-β-naphthylamide（PYR 陽性），為 Enterococcus 特徵之一。\n📚 出處：臨床微生物學「Enterococcus 鑑定」章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterococcus 生化特性。"
+   "exp": "✅ (A) 說明：porphyrin（ALA）test 是檢測細菌能否將 δ-aminolevulinic acid 轉變為 porphyrin／porphobilinogen，用於判定是否需要 X factor（hemin），屬 Haemophilus 屬的鑑別試驗；Enterococcus 並不以此試驗鑑定，稱其 porphyrin test 呈陽性為錯誤。\n❌ (B) Enterococcus 可在 pH 9.6 及 10～45℃ 的極端環境生長，敘述正確。\n❌ (C) 可耐受高濃度膽汁並水解 esculin（bile-esculin 陽性），為 Enterococcus 重要鑑別特性。\n❌ (D) 可水解 L-pyrrolidonyl-β-naphthylamide（PYR 陽性），為 Enterococcus 特徵之一。\n📚 出處：臨床微生物學「Enterococcus 鑑定」章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterococcus 生化特性。"
   },
   {
    "n": 13,
@@ -489,7 +489,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
     "36～48"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：GN broth 為霍亂弧菌等糞便病原的增菌培養基，因細菌增長快速，接種後 4～6 小時即須次培養至選擇性培養基，以免其他菌過度生長。\n❌ (B) 16～20 小時過久，增菌液中其他菌會大量增殖，失去選擇性。\n❌ (C) 24～30 小時同樣過久，非建議次培養時間。\n❌ (D) 36～48 小時更不符合 GN broth 增菌操作原則。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「GN broth 增菌」；臨床微生物學課本糞便培養流程。"
+   "exp": "✅ (A) 說明：GN broth 為 Salmonella 與 Shigella 的選擇性增菌液，其選擇性僅能維持於增菌早期，接種後 4～6 小時即須次培養至選擇性培養基，以免大腸菌群等雜菌過度生長。\n❌ (B) 16～20 小時過久，增菌液中其他菌會大量增殖，失去選擇性。\n❌ (C) 24～30 小時同樣過久，非建議次培養時間。\n❌ (D) 36～48 小時更不符合 GN broth 增菌操作原則。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「GN broth 增菌」；臨床微生物學課本糞便培養流程。"
   },
   {
    "n": 35,
@@ -559,7 +559,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
     "Clostridium perfringens"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Clostridium perfringens 不具鞭毛，無運動性，在固體培養基上呈遊走性生長但非真正運動。\n❌ (A) Clostridium difficile 具周鞭毛，有運動性。\n❌ (B) Clostridium tetani 具周鞭毛，運動性陽性。\n❌ (C) Clostridium botulinum 具周鞭毛，運動性陽性。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Clostridium 屬運動性比較」；臨床微生物學課本厭氧菌章節。"
+   "exp": "✅ (D) 說明：Clostridium perfringens 不具鞭毛，無運動性，是 Clostridium 屬中少數不運動的菌種，在培養基上也不會出現遊走（swarming）生長。\n❌ (A) Clostridium difficile 具周鞭毛，有運動性。\n❌ (B) Clostridium tetani 具周鞭毛，運動性陽性，並可在血液瓊脂上遊走生長。\n❌ (C) Clostridium botulinum 具周鞭毛，運動性陽性。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Clostridium 屬運動性比較」；臨床微生物學課本厭氧菌章節。"
   },
   {
    "n": 40,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
     "Edwardsiella spp."
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Salmonella 於 TSI 呈 K/A、H2S 陽性，citrate 陽性、urease 陰性，完全符合。\n❌ (B) Shigella 為 TSI K/A、H2S 陰性、citrate 陰性。\n❌ (C) Proteus 之 urease 陽性，與本題 urease 陰性不符。\n❌ (D) Edwardsiella 為 H2S 陽性、citrate 陽性但 urease 陰性，惟其 TSI 常呈 K/A 加產氣，且不如 Salmonella 典型；本題以 Salmonella 為標準答案。\n📚 出處：臨床微生物學「Enterobacteriaceae 生化鑑定表」；Salmonella 與 Shigella、Proteus 之 TSI 差異。"
+   "exp": "✅ (A) 說明：Salmonella 於 TSI 呈 K/A、H2S 陽性，citrate 陽性、urease 陰性，完全符合。\n❌ (B) Shigella 為 TSI K/A、H2S 陰性、citrate 陰性。\n❌ (C) Proteus 之 urease 陽性，與本題 urease 陰性不符。\n❌ (D) Edwardsiella tarda 雖為 H2S 陽性、urease 陰性，但其 Simmons citrate 為陰性（indole 陽性），與本題 citrate 陽性不符。\n📚 出處：臨床微生物學「Enterobacteriaceae 生化鑑定表」；Salmonella 與 Shigella、Proteus、Edwardsiella 之 TSI 與 IMViC 差異。"
   },
   {
    "n": 73,

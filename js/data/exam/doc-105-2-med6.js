@@ -377,7 +377,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
     "thyrotropin"
    ],
    "a": 1,
-   "exp": "✅ (B) 產前給予孕婦類固醇（betamethasone 或 dexamethasone）可加速胎兒第二型肺泡細胞成熟並分泌表面張力素——這是降低早產兒呼吸窘迫症候群、腦室內出血與壞死性腸炎的關鍵措施。\n❌ (A) 阿斯匹靈用於預防子癇前症，與肺成熟無關。\n❌ (C) 硫酸鎂用於子癇預防與胎兒腦部保護（減少腦性麻痺），不促進肺成熟。\n❌ (D) 促甲狀腺素釋放激素曾被研究但未證實有額外效益，已不建議使用。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Preterm Labor（Antenatal corticosteroids）。"
+   "exp": "✅ (B) 產前給予孕婦類固醇（betamethasone 或 dexamethasone）可加速胎兒第二型肺泡細胞成熟並分泌表面張力素——這是降低早產兒呼吸窘迫症候群、腦室內出血與壞死性腸炎的關鍵措施。\n❌ (A) 阿斯匹靈用於預防子癇前症，與肺成熟無關。\n❌ (C) 硫酸鎂用於子癇預防與胎兒腦部保護（減少腦性麻痺），不促進肺成熟。\n❌ (D) thyrotropin 是促甲狀腺素（TSH），不用於促進胎兒肺成熟；產前曾被研究的是促甲狀腺素釋放激素（TRH），也未證實有額外效益，已不建議使用。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Preterm Labor（Antenatal corticosteroids）。"
   },
   {
    "n": 27,
@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
     "給予GnRH agonist以達止血效果"
    ],
    "a": 2,
-   "exp": "✅ (C) 肥胖（身體質量指數約 41）、長期無排卵性異常出血、荷爾蒙治療無效，加上「內膜厚達 3.2 公分且不規則」——必須先取得組織診斷排除子宮內膜增生或癌症；處女膜完整可用細管內膜取樣或在麻醉下進行。\n❌ (A) 在未排除惡性前給高劑量雌激素，是把可能的癌症餵得更快。\n❌ (B) 黃體素雖是後續可能的治療，但同樣必須先有病理診斷。\n❌ (D) 促性腺激素釋放素促效劑同理，且已有兩次荷爾蒙治療失敗的病史。\n📚 出處：Williams Gynecology（Abnormal uterine bleeding: endometrial sampling indications）。"
+   "exp": "✅ (C) 肥胖（身體質量指數約 41）、長期無排卵性異常出血、荷爾蒙治療無效，加上「內膜厚達 3.2 公分且不規則」——必須先取得組織診斷排除子宮內膜增生或癌症；處女膜完整可用細管內膜取樣或在麻醉下進行。\n❌ (A) 在未排除惡性前給高劑量雌激素，是把可能的癌症餵得更快。\n❌ (B) 黃體素雖是後續可能的治療，但同樣必須先有病理診斷。\n❌ (D) 促性腺激素釋放素促效劑同理，且先前接受荷爾蒙治療已未見效。\n📚 出處：Williams Gynecology（Abnormal uterine bleeding: endometrial sampling indications）。"
   },
   {
    "n": 54,

@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
     "22"
    ],
    "a": 0,
-   "exp": "✅ (A) β球蛋白基因簇（HBB、HBD、HBG 等）位於第11對染色體短臂（11p15.4）。\n❌ (B) 第14對染色體帶有α球蛋白基因簇（HBA1、HBA2）。\n❌ (C) 第16對染色體亦為α球蛋白基因所在，非β基因。\n❌ (D) 第22對染色體帶有免疫球蛋白λ輕鏈基因等，與血色素β鏈無關。\n📚 出處：Hoffbrand, Essential Haematology 血紅素基因學章節；α-globin 位於16p、β-globin 位於11p。"
+   "exp": "✅ (A) β球蛋白基因簇（HBB、HBD、HBG 等）位於第11對染色體短臂（11p15.4）。\n❌ (B) 第14對染色體帶有免疫球蛋白重鏈基因（IGH，14q32）等，與血色素β鏈無關。\n❌ (C) 第16對染色體為α球蛋白基因簇（HBA1、HBA2）所在，非β基因。\n❌ (D) 第22對染色體帶有免疫球蛋白λ輕鏈基因等，與血色素β鏈無關。\n📚 出處：Hoffbrand, Essential Haematology 血紅素基因學章節；α-globin 位於16p、β-globin 位於11p。"
   },
   {
    "n": 3,
@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
     "glutamine"
    ],
    "a": 1,
-   "exp": "✅ (B) 鐮刀型血球貧血源於 HBB 基因點突變，使β6位置的 glutamic acid（帶負電，親水）被 valine（疏水）取代，形成 Hb S（α2β2^S），脫氧時聚合導致紅血球鐮刀化。\n❌ (A) lysine 為帶正電鹼性胺基酸，非 Hb S 的取代胺基酸。\n❌ (C) proline 取代見於部分不穩定血紅素，非 Hb S 之突變。\n❌ (D) glutamine 取代見於 Hb C（β6 glu→lys 之外的其他變異），與鐮刀型貧血無關。\n📚 出處：Hoffbrand, Essential Haematology 血紅素病章節；Hb S 為 β6 Glu→Val 點突變。"
+   "exp": "✅ (B) 鐮刀型血球貧血源於 HBB 基因點突變，使β6位置的 glutamic acid（帶負電，親水）被 valine（疏水）取代，形成 Hb S（α2β2^S），脫氧時聚合導致紅血球鐮刀化。\n❌ (A) lysine 為帶正電鹼性胺基酸，β6 Glu→Lys 形成的是 Hb C，非 Hb S 的取代胺基酸。\n❌ (C) proline 取代見於部分不穩定血紅素，非 Hb S 之突變。\n❌ (D) glutamine 取代見於 Hb D-Punjab（β121 Glu→Gln）等變異，非 Hb S 之突變。\n📚 出處：Hoffbrand, Essential Haematology 血紅素病章節；Hb S 為 β6 Glu→Val 點突變。"
   },
   {
    "n": 5,
@@ -195,7 +195,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
     "carbohydrate"
    ],
    "a": 3,
-   "exp": "✅ (D) 正常紅血球膜以蛋白質（約49%）、磷脂質（約43%）為主，膽固醇約占20%左右（與磷脂相當），而醣類（碳水化合物）僅約占 7～8%，重量百分比最少。\n❌ (A) protein 約占膜重量的一半，是最多的成分。\n❌ (B) phospholipids 約占 40% 左右，為主要脂質成分。\n❌ (C) cholesterol 約占膜重量 20% 以上，高於碳水化合物。\n📚 出處：Hoffbrand, Essential Haematology 紅血球膜結構章節；膜成分 protein＞lipid＞carbohydrate。"
+   "exp": "✅ (D) 正常紅血球膜以蛋白質（約50%）與脂質（約40%，主要為磷脂質與膽固醇，兩者含量相近）為主，而醣類（碳水化合物）僅約占 7～8%，重量百分比最少。\n❌ (A) protein 約占膜重量的一半，是最多的成分。\n❌ (B) phospholipids 為主要脂質成分，約占脂質的一半以上，高於碳水化合物。\n❌ (C) cholesterol 為另一主要脂質成分，所占重量亦高於碳水化合物。\n📚 出處：Hoffbrand, Essential Haematology 紅血球膜結構章節；膜成分 protein＞lipid＞carbohydrate。"
   },
   {
    "n": 14,
@@ -422,7 +422,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    ],
    "a": 3,
    "fig": "img/q/105100_308_22_29.webp",
-   "exp": "✅ (D) 圖為骨髓的 CD45 對 SSC 散布圖。A 所圈細胞群位於 CD45 螢光強度高（約 10⁴，與淋巴球同級甚至略強）、但側向散射光（SSC）中等（約 10³，介於淋巴球與顆粒球之間）的位置，這正是單核球（monocyte）的典型落點，故答案為 monocyte。\n❌ (A) 嗜中性球 CD45 表現中等、顆粒多使 SSC 最高，應落在圖右下方 CD45 約 10³、SSC 3～5×10³ 的那群，不是 A 的位置。\n❌ (B) 芽細胞（blast）的特徵是 CD45 表現弱（dim，約 10²～10³）且 SSC 低，落在左下角的「blast gate」；A 的 CD45 明顯偏強，與芽細胞不符。且本例為健康成年人，骨髓中芽細胞極少。\n❌ (C) 淋巴球是 CD45 最強、SSC 最低的一群，即圖中左側 SSC 約 5×10² 的緻密細胞群；A 的 SSC 比它高出約一個對數級，屬單核球而非淋巴球。\n📚 出處：臨床血液學／流式細胞儀 CD45-SSC gating 章節；骨髓各細胞群於 CD45/側向散射光圖上的分布位置判讀。"
+   "exp": "✅ (D) 圖為骨髓的 CD45 對 SSC 散布圖。A 所圈細胞群位於 CD45 螢光強度高（約 10⁴，與淋巴球同級甚至略強）、但側向散射光（SSC）中等（約 10³，介於淋巴球與顆粒球之間）的位置，這正是單核球（monocyte）的典型落點，故答案為 monocyte。\n❌ (A) 嗜中性球 CD45 表現中等、顆粒多使 SSC 最高，應落在圖右下方 CD45 約 10³、SSC 3～5×10³ 的那群，不是 A 的位置。\n❌ (B) 芽細胞（blast）的特徵是 CD45 表現弱（dim，約 10²～10³）且 SSC 低，落在左下角的「blast gate」；A 的 CD45 明顯偏強，與芽細胞不符。且本例為健康成年人，骨髓中芽細胞極少。\n❌ (C) 淋巴球是 CD45 最強、SSC 最低的一群，即圖中左側 SSC 約 5×10² 的緻密細胞群；A 的 SSC 比它高出約 2～3 倍，屬單核球而非淋巴球。\n📚 出處：臨床血液學／流式細胞儀 CD45-SSC gating 章節；骨髓各細胞群於 CD45/側向散射光圖上的分布位置判讀。"
   },
   {
    "n": 30,
@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
     "bone marrow"
    ],
    "a": 0,
-   "exp": "✅ (A) 胎兒期約懷孕 3～7 個月時，造血主要轉移至脾臟（spleen），此階段脾臟為主要造血器官。\n❌ (B) yolk sac（卵黃囊）是胚胎期（約 3～8 週）的主要造血場所，早於胎兒期。\n❌ (C) lymph node（淋巴結）主要負責淋巴細胞的發育與免疫反應，不是此期主要造血器官。\n❌ (D) bone marrow（骨髓）在懷孕後期（約 7 個月以後至出生後）才成為主要造血器官。\n📚 出處：Hoffman, Hematology；胚胎與胎兒造血分期（yolk sac→liver/spleen→bone marrow）。"
+   "exp": "✅ (A) 胎兒期約懷孕 3～7 個月時，造血由卵黃囊轉移至肝臟與脾臟，其中以肝臟為最主要，脾臟同期參與造血；本題選項中沒有肝臟，故以脾臟（spleen）為最適當答案。\n❌ (B) yolk sac（卵黃囊）是胚胎期（約 3～8 週）的主要造血場所，早於胎兒期。\n❌ (C) lymph node（淋巴結）主要負責淋巴細胞的發育與免疫反應，不是此期主要造血器官。\n❌ (D) bone marrow（骨髓）在懷孕後期（約 7 個月以後至出生後）才成為主要造血器官。\n📚 出處：Hoffman, Hematology；胚胎與胎兒造血分期（yolk sac→liver/spleen→bone marrow）。"
   },
   {
    "n": 35,
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
     "③④"
    ],
    "a": 2,
-   "exp": "✅ (C) 懷疑 protein S 缺乏時，第一線篩檢包括免疫法測定 free protein S antigen（游離型蛋白 S 抗原，②）與功能性檢測 protein S clotting function（③），兩者搭配可區分抗原量與活性異常。\n❌ (A) total protein S antigen（③）無法反映游離型蛋白 S 的活性變化，C4b binding protein（①）並非第一線篩檢項目。\n❌ (B) 含 C4b binding protein，非第一線篩檢。\n❌ (D) 含 total protein S antigen，並非第一線首選。\n📚 出處：Hoffman, Hematology；protein S 缺乏之實驗室診斷策略（free PS antigen＋functional assay）。"
+   "exp": "✅ (C) 懷疑 protein S 缺乏時，第一線篩檢包括免疫法測定 free protein S antigen（游離型蛋白 S 抗原，②）與功能性檢測 protein S clotting function（④），兩者搭配可區分抗原量與活性異常。\n❌ (A) C4b binding protein（①）並非第一線篩檢項目，且此組合缺少功能性檢測（④）。\n❌ (B) 含 C4b binding protein，非第一線篩檢；total protein S antigen（③）亦無法反映游離型蛋白 S 的變化。\n❌ (D) 含 total protein S antigen，並非第一線首選。\n📚 出處：Hoffman, Hematology；protein S 缺乏之實驗室診斷策略（free PS antigen＋functional assay）。"
   },
   {
    "n": 43,
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
     "Lupus anticoagulant相關疾病"
    ],
    "a": 0,
-   "exp": "✅ (A) 病人 PTT 延長、第八因子活性僅 1%、且有高價數（64 BU）Factor VIII inhibitor，且 ristocetin cofactor 正常，符合後天 A 型血友病之表現。\n❌ (B) 後天 B 型血友病為第九因子抑制物，本例第八因子活性明顯降低，不符。\n❌ (C) vWD 時 ristocetin cofactor 通常下降，本例正常，可排除。\n❌ (D) Lupus anticoagulant 表現為混合試驗無法矯正，本例混合後縮短，且伴隨高力價第八因子抑制物，不支持。\n📚 出處：Wintrobe's Clinical Hematology，Acquired Hemophilia A 章節；第八因子抑制物之 Bethesda assay 判讀。"
+   "exp": "✅ (A) 病人 PTT 延長、第八因子活性僅 1%、且有高價數（64 BU）Factor VIII inhibitor，且 ristocetin cofactor 正常，符合後天 A 型血友病之表現。\n❌ (B) 後天 B 型血友病為第九因子抑制物，本例第八因子活性明顯降低，不符。\n❌ (C) vWD 時 ristocetin cofactor 通常下降，本例正常，可排除。\n❌ (D) 本例混合試驗 PTT 仍達 60.4 秒、未矯正至正常，表示有抑制物存在；但 dRVVT 42 秒在參考值內，且有高力價的第八因子特異性抑制物並以出血表現，不支持 lupus anticoagulant（通常 dRVVT 延長，且多與血栓相關）。\n📚 出處：Wintrobe's Clinical Hematology，Acquired Hemophilia A 章節；第八因子抑制物之 Bethesda assay 判讀。"
   },
   {
    "n": 56,

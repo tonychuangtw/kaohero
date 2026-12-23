@@ -252,7 +252,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
     "右側Le Fort I + II，左側Le Fort IV"
    ],
    "a": 2,
-   "exp": "✅ (C) 勒福氏骨折可以左右不對稱地合併出現：本例右側同時具有第一型（上頜骨橫斷、齒槽段游離）與第三型（顱面分離，經眶底與顴額縫）的骨折線，左側則為第二型（金字塔型，經鼻額縫與眶下緣）。\n❌ (A) 把第三型錯置於左側，與影像上的骨折線走向不符。\n❌ (B) 左右兩側的型別完全對調。\n❌ (D) 勒福氏分類只有第一、二、三型，沒有「第四型」。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Le Fort classification of midface fractures）。",
+   "exp": "✅ (C) 勒福氏骨折可以左右不對稱地合併出現：本例右側同時具有第一型（上頜骨橫斷、齒槽段游離）與第三型（顱面分離，經眶底與顴額縫）的骨折線，左側則為第二型（金字塔型，經鼻額縫與眶下緣）。\n❌ (A) 把第三型錯置於左側，與影像上的骨折線走向不符。\n❌ (B) 右側有第三型沒錯，但第一型與第二型左右放反了：第一型的骨折線在右側，第二型在左側。\n❌ (D) 勒福氏分類只有第一、二、三型，沒有「第四型」。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Le Fort classification of midface fractures）。",
    "fig": "img/q/106020_302_33_17.webp"
   },
   {
@@ -323,7 +323,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
     "僅④"
    ],
    "a": 3,
-   "exp": "✅ (D) 只有第 ④ 項正確：血壓掉、心跳快，但中心靜脈壓 15、肺楔壓 20 都偏高——這是「前負荷足夠但心臟打不動」的心因性休克，處置是給予強心劑增強收縮力（必要時加上主動脈內氣球幫浦）。\n❌ (A) 血壓已剩 80/60，再給血管擴張劑會使灌注壓崩潰。\n❌ (B) 心跳 130 是低心輸出量的代償反應，抗心律不整藥會抑制心肌收縮而更糟。\n❌ (C) 葉克膜是強心劑與氣球幫浦都失敗後的最後手段，不是「立即」處置。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Acquired Heart Disease（Postcardiotomy low cardiac output syndrome）。"
+   "exp": "✅ (D) 只有第 ④ 項正確：血壓掉、心跳快，但中心靜脈壓 15、肺楔壓 20 都偏高——這是「前負荷足夠但心臟打不動」的心因性休克，處置是給予強心劑增強收縮力（必要時加上主動脈內氣球幫浦）。\n❌ (A) 血壓已剩 80/60，再給血管擴張劑會使灌注壓崩潰。\n❌ (B) 第 ① 項的血管放鬆劑會讓血壓更低；第 ③ 項的葉克膜是強心劑與氣球幫浦都失敗後的最後手段，不是「立即」處置。\n❌ (C) 第 ④ 項雖正確，但第 ② 項錯誤：心跳 130 是低心輸出量的代償反應，抗心律不整藥會抑制心肌收縮而更糟。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Acquired Heart Disease（Postcardiotomy low cardiac output syndrome）。"
   },
   {
    "n": 23,
@@ -883,7 +883,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
     "手腕彎曲（wrist flexion）"
    ],
    "a": 0,
-   "exp": "✅ (A) 兒童橈骨頭（或先天性橈骨頭脫位、蒙特吉亞骨折漏診）病變時，最受限的是「前臂旋後」——旋轉發生在近端與遠端橈尺關節，橈骨頭位置一旦異常，旋後與旋前立刻受阻，其中旋後受限最明顯。\n❌ (B) 上臂外旋由肩關節完成，與肘部病灶無關。\n❌ (C) 肘彎曲多仍可完成，只是末端受限。\n❌ (D) 手腕彎曲由腕關節負責，不受橈骨頭影響。\n📚 出處：Rockwood and Green's Fractures in Children, 9th ed.（Radial head dislocation; forearm rotation）。",
+   "exp": "✅ (A) X 光可見橈骨與尺骨的近端相連、沒有正常的近端橈尺關節間隙，符合「先天性近端橈尺骨融合」（congenital radioulnar synostosis）——前臂旋轉靠近端與遠端橈尺關節，近端一旦融合就無法旋轉，且前臂多固定在旋前位，因此旋後受限最明顯。\n❌ (B) 上臂外旋由肩關節完成，與肘部病灶無關。\n❌ (C) 肘彎曲多仍可完成，只是末端受限。\n❌ (D) 手腕彎曲由腕關節負責，不受近端橈尺骨融合影響。\n📚 出處：Tachdjian's Pediatric Orthopaedics（Congenital radioulnar synostosis）。",
    "fig": "img/q/106020_302_33_62.webp"
   },
   {

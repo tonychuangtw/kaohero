@@ -209,7 +209,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
     "75 歲老年人"
    ],
    "a": 3,
-   "exp": "✅ (D) 基礎代謝率隨年齡增長而下降，75 歲老年人族群最低。\n❌ (A) 5 歲兒童代謝旺盛，BMR 相對較高。\n❌ (B) 15 歲青少年正值生長發育，BMR 最高。\n❌ (C) 55 歲中年人雖低於年輕族群，仍高於 75 歲老年人。\n📚 出處：能量代謝／影響基礎代謝率的因素（年齡）"
+   "exp": "✅ (D) 基礎代謝率隨年齡增長而下降，75 歲老年人族群最低。\n❌ (A) 5 歲兒童代謝旺盛，BMR 相對較高。\n❌ (B) 15 歲青少年正值生長發育，以單位體重計的 BMR 雖低於 5 歲兒童，仍高於中老年人。\n❌ (C) 55 歲中年人雖低於年輕族群，仍高於 75 歲老年人。\n📚 出處：能量代謝／影響基礎代謝率的因素（年齡）"
   },
   {
    "n": 15,
@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
     "retinol"
    ],
    "a": 0,
-   "exp": "✅ (A) retinoquinone並非維生素A的天然形式，維生素A相關化合物為retinol、retinal、retinoic acid及retinyl esters，故選A。\n❌ (B) retinoic acid（視網酸）為維生素A的活性代謝物之一。\n❌ (C) retinal（視網醛）為維生素A形式之一，參與視覺循環。\n❌ (D) retinol（視網醇）為維生素A的主要運輸與儲存形式。\n📚 出處：維生素A化學結構與形式（retinol、retinal、retinoic acid）"
+   "exp": "✅ (A) retinoquinone並非維生素A的天然形式，維生素A相關化合物為retinol、retinal、retinoic acid及retinyl esters，故選A。\n❌ (B) retinoic acid（視網酸）為維生素A的活性代謝物之一。\n❌ (C) retinal（視網醛）為維生素A形式之一，參與視覺循環。\n❌ (D) retinol（視網醇）為維生素A在血液中的主要運輸形式，在肝臟則以視網酯（retinyl esters）形式儲存。\n📚 出處：維生素A化學結構與形式（retinol、retinal、retinoic acid）"
   },
   {
    "n": 24,
@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
     "1, 25-(OH)₂-Vitamin D₃、小腸與骨骼"
    ],
    "a": 3,
-   "exp": "✅ (D) 人體主要活化形式為1,25-(OH)2-Vitamin D3，作用標的包括小腸（促進鈣吸收）與骨骼（促進骨鈣動員），故選D。\n❌ (A) 25-OH-Vitamin D2為非活化形式，且肝腎為活化場所而非主要作用標的。\n❌ (B) 活性形式為D3而非D2，且肝臟為活化場所，小腸才是作用標的。\n❌ (C) 25-OH-Vitamin D3仍非最活化形式，腎臟為活化場所而非作用標的。\n📚 出處：維生素D活化代謝與作用標的組織（小腸、骨骼、腎臟）"
+   "exp": "✅ (D) 人體主要活化形式為1,25-(OH)2-Vitamin D3，作用標的包括小腸（促進鈣吸收）與骨骼（促進骨鈣動員），故選D。\n❌ (A) 25-OH-Vitamin D2為非活化形式，且肝腎為活化場所而非主要作用標的。\n❌ (B) 活性形式為D3而非D2，且肝臟為活化場所，小腸才是作用標的。\n❌ (C) 25-OH-Vitamin D3是血液中的主要循環形式，仍非最活化形式；腎臟與骨骼雖都是維生素D的作用標的，但形式不對。\n📚 出處：維生素D活化代謝與作用標的組織（小腸、骨骼、腎臟）"
   },
   {
    "n": 25,
@@ -423,7 +423,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
     "phenylalanine 和 tyrosine"
    ],
    "a": 0,
-   "exp": "✅ (A) 苯丙酮尿症因phenylalanine hydroxylase缺乏，無法將phenylalanine代謝為tyrosine，故須限制phenylalanine攝取，選A。\n❌ (B) tyrosine為phenylalanine代謝產物，若不限制phenylalanine反而會累積，限制tyrosine並非主要治療。\n❌ (C) methionine代謝與苯丙酮尿症無直接關係。\n❌ (D) 僅需限制phenylalanine，不需限制tyrosine。\n📚 出處：苯丙酮尿症飲食治療，限制phenylalanine攝取"
+   "exp": "✅ (A) 苯丙酮尿症因phenylalanine hydroxylase缺乏，無法將phenylalanine代謝為tyrosine，故須限制phenylalanine攝取，選A。\n❌ (B) tyrosine為phenylalanine代謝產物，患者因無法自行轉換而容易缺乏，tyrosine成為條件性必需胺基酸，應補充而非限制。\n❌ (C) methionine代謝與苯丙酮尿症無直接關係。\n❌ (D) 僅需限制phenylalanine，不需限制tyrosine。\n📚 出處：苯丙酮尿症飲食治療，限制phenylalanine攝取"
   },
   {
    "n": 30,
@@ -549,7 +549,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
     "α-carotene"
    ],
    "a": 0,
-   "exp": "✅ (A) β-carotene具對稱結構，可被小腸黏膜之β-carotene dioxygenase裂解為兩分子視網醛，轉化效率最高，為最佳前質，故選A。\n❌ (B) xanthophyll（葉黃素類）不具維生素A活性，無法轉化為維生素A。\n❌ (C) zeaxanthin（玉米黃素）亦無維生素A活性。\n❌ (D) α-carotene僅能產生一分子維生素A，效率低於β-carotene。\n📚 出處：類胡蘿蔔素轉化為維生素A，β-carotene之最高轉化效率"
+   "exp": "✅ (A) β-carotene具對稱結構，可被小腸黏膜之β-carotene dioxygenase裂解為兩分子視網醛，轉化效率最高，為最佳前質，故選A。\n❌ (B) xanthophyll（葉黃素類）為含氧類胡蘿蔔素的總稱，其中lutein、zeaxanthin等多數不具維生素A活性，僅β-cryptoxanthin等少數可轉化，效率也低於β-carotene。\n❌ (C) zeaxanthin（玉米黃素）亦無維生素A活性。\n❌ (D) α-carotene僅能產生一分子維生素A，效率低於β-carotene。\n📚 出處：類胡蘿蔔素轉化為維生素A，β-carotene之最高轉化效率"
   },
   {
    "n": 39,

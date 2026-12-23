@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt4'] = {
     "在反應液中加入膠體（colloids）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：酸化降低 pH 值會使 IgG 帶電狀態改變、傷害抗體活性，不利凝集反應，故無法加強凝集。\n❌ (A) 離心可將抗原抗體複合物集中於管底，增進凝集可見度。\n❌ (B) 蛋白酶（如木瓜酶、神經胺酸酶）可去除紅血球表面 sialic acid，減少靜電排斥，加強凝集。\n❌ (D) 加入膠體（如 gelatin、dextran）可降低 Zeta 電位、縮短抗體間距，增強凝集。\n📚 出處：臨床血清免疫學「凝集反應（agglutination）」增強方法；免疫學檢驗技術章節。"
+   "exp": "✅ (C) 說明：酸化降低 pH 值會使 IgG 帶電狀態改變、傷害抗體活性，不利凝集反應，故無法加強凝集。\n❌ (A) 離心可將抗原抗體複合物集中於管底，增進凝集可見度。\n❌ (B) 蛋白酶（如木瓜酶、鳳梨酶）可切除紅血球表面帶 sialic acid 的醣蛋白，減少靜電排斥，加強凝集。\n❌ (D) 加入膠體（如 gelatin、dextran）可降低 Zeta 電位、縮短紅血球間距，增強凝集。\n📚 出處：臨床血清免疫學「凝集反應（agglutination）」增強方法；免疫學檢驗技術章節。"
   },
   {
    "n": 9,
@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt4'] = {
     "能夠與馬、牛及綿羊紅血球反應"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：感染 EB 病毒後產生之 IgM 嗜異性抗體可與馬、牛及綿羊紅血球反應，為 Paul-Bunnell 試驗及 Monospot 試驗之原理，用以診斷傳染性單核球增多症。\n❌ (A) 嗜異性抗體並非針對 EB 病毒特異性抗原，而是與多種動物紅血球產生交叉反應，故不具 EB 病毒特異性。\n❌ (B) 嗜異性抗體可被牛紅血球吸附，不被天竺鼠腎臟細胞吸附（此為 Forssman 抗體特性），敘述錯誤。\n❌ (C) 嗜異性抗體可被牛紅血球吸附（經吸附後仍可與綿羊紅血球反應），故「無法被牛的紅血球吸附」敘述錯誤。\n📚 出處：臨床病毒學 EB 病毒與嗜異性抗體試驗章節；微生物學免疫學傳染性單核球增多症診斷章節。"
+   "exp": "✅ (D) 說明：感染 EB 病毒後產生之 IgM 嗜異性抗體可與馬、牛及綿羊紅血球反應，為 Paul-Bunnell 試驗及 Monospot 試驗之原理，用以診斷傳染性單核球增多症。\n❌ (A) 嗜異性抗體並非針對 EB 病毒特異性抗原，而是與多種動物紅血球產生交叉反應，故不具 EB 病毒特異性。\n❌ (B) 嗜異性抗體可被牛紅血球吸附，不被天竺鼠腎臟細胞吸附（會被天竺鼠腎臟細胞吸附的是 Forssman 抗體），敘述錯誤。\n❌ (C) 嗜異性抗體可被牛紅血球吸附（經吸附後即不再與綿羊紅血球反應；經天竺鼠腎臟細胞吸附後則仍可反應），故「無法被牛的紅血球吸附」敘述錯誤。\n📚 出處：臨床病毒學 EB 病毒與嗜異性抗體試驗章節；微生物學免疫學傳染性單核球增多症診斷章節。"
   },
   {
    "n": 41,
@@ -783,7 +783,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt4'] = {
     "zidovudine可抑制病毒CCR5共同接受器"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：zidovudine（AZT）為核苷酸反轉錄酶抑制劑（NRTI），作用於反轉錄酶，並非 CCR5 共同接受器拮抗劑，故配對錯誤。\n❌ (A) saquinavir 為蛋白酶抑制劑，配對正確。\n❌ (B) lamivudine（3TC）為 NRTI，抑制反轉錄酶，配對正確。\n❌ (C) nevirapine 為非核苷酸反轉錄酶抑制劑（NNRTI），抑制反轉錄酶，配對正確。\n📚 出處：抗 HIV 藥物分類（NRTI、NNRTI、PI、CCR5 拮抗劑 maraviroc）；Basic & Clinical Pharmacology 抗反轉錄病毒藥物章。"
+   "exp": "✅ (D) 說明：zidovudine（AZT）為核苷類反轉錄酶抑制劑（NRTI），作用於反轉錄酶，並非 CCR5 共同接受器拮抗劑，故配對錯誤。\n❌ (A) saquinavir 為蛋白酶抑制劑，配對正確。\n❌ (B) lamivudine（3TC）為 NRTI，抑制反轉錄酶，配對正確。\n❌ (C) nevirapine 為非核苷類反轉錄酶抑制劑（NNRTI），抑制反轉錄酶，配對正確。\n📚 出處：抗 HIV 藥物分類（NRTI、NNRTI、PI、CCR5 拮抗劑 maraviroc）；Basic & Clinical Pharmacology 抗反轉錄病毒藥物章。"
   },
   {
    "n": 56,
@@ -813,7 +813,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt4'] = {
     "抑制病毒的吸附"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：lamivudine（3TC）為核苷酸類似物，經磷酸化後抑制 HBV DNA 聚合酶（反轉錄酶）活性，阻斷病毒 DNA 合成。\n❌ (A) HBV 無 protein kinase 作為 3TC 標的，機轉敘述錯誤。\n❌ (C) 3TC 不直接抑制病毒組裝，而是抑制基因體複製。\n❌ (D) 抑制吸附為進入抑制劑（如 HBV entry inhibitor）的機轉，非 3TC。\n📚 出處：B 型肝炎抗病毒藥物機轉（3TC 抑制 HBV DNA polymerase）；Mandell's Principles and Practice of Infectious Diseases，Hepatitis B 治療章。"
+   "exp": "✅ (B) 說明：lamivudine（3TC）為核苷類似物，經磷酸化後抑制 HBV DNA 聚合酶（反轉錄酶）活性，阻斷病毒 DNA 合成。\n❌ (A) HBV 無 protein kinase 作為 3TC 標的，機轉敘述錯誤。\n❌ (C) 3TC 不直接抑制病毒組裝，而是抑制基因體複製。\n❌ (D) 抑制吸附為進入抑制劑（如 HBV entry inhibitor）的機轉，非 3TC。\n📚 出處：B 型肝炎抗病毒藥物機轉（3TC 抑制 HBV DNA polymerase）；Mandell's Principles and Practice of Infectious Diseases，Hepatitis B 治療章。"
   },
   {
    "n": 58,
@@ -897,7 +897,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt4'] = {
     "新生兒肢體畸形"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：parvovirus B19 不具致畸胎性，不引起新生兒肢體畸形；先天性肢體畸形多與德國麻疹病毒、CMV、弓蟲等 TORCH 病原有關。\n❌ (A) B19 感染初期可出現發燒、頭痛、肌肉痠痛等類流感症狀，屬常見表現。\n❌ (B) 第五疾病（erythema infectiosum，蘋果臉紅疹）為 B19 感染的經典兒童表現。\n❌ (C) B19 感染紅血球前驅細胞可致暫時性再生不良危機，慢性感染者可致 aplastic anemia。\n📚 出處：Fields Virology 第 5 版 Parvoviruses 章節；Murray Medical Microbiology 病毒學章節（Parvovirus B19 臨床表現）。"
+   "exp": "✅ (D) 說明：parvovirus B19 不具致畸胎性，不引起新生兒肢體畸形，孕期感染的主要危害是胎兒嚴重貧血、胎兒水腫與流產；先天感染造成肢體發育不全的典型病原是水痘帶狀疱疹病毒（先天性水痘症候群）。\n❌ (A) B19 感染初期可出現發燒、頭痛、肌肉痠痛等類流感症狀，屬常見表現。\n❌ (B) 第五疾病（erythema infectiosum，蘋果臉紅疹）為 B19 感染的經典兒童表現。\n❌ (C) B19 感染紅血球前驅細胞可致暫時性再生不良危機，慢性感染者可致 aplastic anemia。\n📚 出處：Fields Virology 第 5 版 Parvoviruses 章節；Murray Medical Microbiology 病毒學章節（Parvovirus B19 臨床表現）。"
   },
   {
    "n": 64,
@@ -953,7 +953,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt4'] = {
     "有穩定且安全的疫苗可供使用"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：天花病毒只有一種血清型，無「四種血清型交叉保護」之說；跨血清型保護是脊髓灰白質炎病毒（三型）等疫苗的特徵。\n❌ (A) 天花病毒僅感染人類、無動物宿主，是能被根除的關鍵條件之一。\n❌ (C) 感染後幾乎均出現明顯皮疹等症狀，無症狀帶原者少，易於疫調圍堵。\n❌ (D) 痘苗（vaccinia）疫苗穩定、安全且有效，是根除計畫成功的基礎。\n📚 出處：Fields Virology Poxviridae 章節；WHO 天花根除計畫相關敘述。"
+   "exp": "✅ (B) 說明：天花病毒只有一種血清型，無「四種血清型交叉保護」之說；單一血清型使一種疫苗即可提供完整保護，這才是有利根除的條件。\n❌ (A) 天花病毒僅感染人類、無動物宿主，是能被根除的關鍵條件之一。\n❌ (C) 感染後幾乎均出現明顯皮疹等症狀，無症狀帶原者少，易於疫調圍堵。\n❌ (D) 痘苗（vaccinia）疫苗穩定、安全且有效，是根除計畫成功的基礎。\n📚 出處：Fields Virology Poxviridae 章節；WHO 天花根除計畫相關敘述。"
   },
   {
    "n": 68,

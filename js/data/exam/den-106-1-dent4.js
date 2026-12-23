@@ -168,7 +168,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent4'] = {
     "上顎第二小臼齒"
    ],
    "a": 0,
-   "exp": "✅ (A) 上顎門牙的牙根呈粗直的圓錐形、斷面接近圓形，是唯一可以安全施加旋轉力拔除的牙齒。\n❌ (B) 上顎大臼齒是三根牙，旋轉必然斷根。\n❌ (C) 上顎第一小臼齒多為雙根且根尖細長。\n❌ (D) 上顎第二小臼齒的牙根扁平，旋轉容易折斷。\n📚 出處：Peterson's Contemporary Oral and Maxillofacial Surgery，拔牙技術章節"
+   "exp": "✅ (A) 上顎門牙的牙根呈粗直的圓錐形、斷面接近圓形，是四個選項中最適合施加旋轉力拔除的牙齒（下顎小臼齒多為單根圓錐形，也常用旋轉力）。\n❌ (B) 上顎大臼齒是三根牙，旋轉必然斷根。\n❌ (C) 上顎第一小臼齒多為雙根且根尖細長。\n❌ (D) 上顎第二小臼齒的牙根扁平，旋轉容易折斷。\n📚 出處：Peterson's Contemporary Oral and Maxillofacial Surgery，拔牙技術章節"
   },
   {
    "n": 12,

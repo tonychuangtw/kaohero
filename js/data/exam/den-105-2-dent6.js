@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent6'] = {
     "22.5 mm"
    ],
    "a": 2,
-   "exp": "✅ (C) 下顎四顆門齒寬度和為 5.5＋5.5＋6＋6＝23 mm，取一半 11.5 mm，再加題目給的 10.5 mm，得 22 mm。\n❌ (A) 27 mm 不符合公式計算。\n❌ (B) 26.5 mm 誤用了上顎的 11 mm 且算法有誤。\n❌ (D) 22.5 mm 是誤用上顎加值 11 mm 所得。\n📚 出處：Tanaka and Johnston 混合齒列分析；Proffit, Contemporary Orthodontics"
+   "exp": "✅ (C) 下顎四顆門齒寬度和為 5.5＋5.5＋6＋6＝23 mm，取一半 11.5 mm，再加題目給的 10.5 mm，得 22 mm。\n❌ (A) 27 mm 不符合公式計算。\n❌ (B) 26.5 mm 是誤用上顎四顆門齒寬度和的一半（32÷2＝16 mm）再加 10.5 mm 所得。\n❌ (D) 22.5 mm 是誤用上顎加值 11 mm 所得。\n📚 出處：Tanaka and Johnston 混合齒列分析；Proffit, Contemporary Orthodontics"
   },
   {
    "n": 37,

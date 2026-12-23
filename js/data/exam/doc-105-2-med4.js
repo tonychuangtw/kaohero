@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "失神性癲癇發作時常有眨眼、咀嚼或上肢肌張力微增的現象"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤：失神性癲癇的腦波是「兩側對稱、規則的每秒 3 次棘慢波複合波」——不對稱、頻率不定的放電反而指向局部性癲癇。\n❌ (B) 正確：過度換氣 3 分鐘常可誘發發作，是門診就能做的診斷手法。\n❌ (C) 正確（就本題語意而言，敘述本身無誤）：兒童失神性癲癇好發於 4–10 歲，另有「青少年失神性癲癇」在青春期發病。\n❌ (D) 正確：發作時常伴眨眼、咀嚼樣自動症或輕微的肌張力變化。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Seizures in Childhood（Absence epilepsy）。"
+   "exp": "✅ (A) 錯誤：失神性癲癇的腦波是「兩側對稱、規則的每秒 3 次棘慢波複合波」——不對稱、頻率不定的放電反而指向局部性癲癇。\n❌ (B) 正確：過度換氣 3 分鐘常可誘發發作，是門診就能做的診斷手法。\n❌ (C) 這句其實也不精確：失神性癲癇以兒童失神性癲癇為大宗，多在 4–10 歲發病，只有較少數的「青少年失神性癲癇」在青春期才開始；但本題最明確的錯誤是 (A) 的腦波診斷依據，發病年齡請記「學齡期兒童為主」。\n❌ (D) 正確：發作時常伴眨眼、咀嚼樣自動症或輕微的肌張力變化。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Seizures in Childhood（Absence epilepsy）。"
   },
   {
    "n": 51,
@@ -824,7 +824,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "③④"
    ],
    "a": 3,
-   "exp": "✅ (D) ③④：結核性與隱球菌性腦膜炎都是「慢性、以顱底為主」的腦膜炎——濃稠的滲出物包住顱底血管與腦神經，造成血管炎性梗塞、腦神經麻痺與交通性水腦。\n❌ (A) 腮腺炎病毒腦膜炎是良性自限性的無菌性腦膜炎。\n❌ (B) 巨細胞病毒主要造成腦室膜炎與視網膜炎，且腮腺炎那項也不對。\n❌ (C) 同樣包含不會造成顱底滲出的腮腺炎病毒。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Chronic and Recurrent Meningitis（Basilar meningitis）。"
+   "exp": "✅ (D) ③④：結核性與隱球菌性腦膜炎都是「慢性、以顱底為主」的腦膜炎——濃稠的滲出物包住顱底血管與腦神經，造成血管炎性梗塞、腦神經麻痺與交通性水腦。\n❌ (A) 腮腺炎病毒腦膜炎是良性自限性的無菌性腦膜炎。\n❌ (B) 巨細胞病毒主要造成腦室膜炎與視網膜炎，且這個選項漏掉了④隱球菌。\n❌ (C) 同樣包含不會造成顱底滲出的腮腺炎病毒。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Chronic and Recurrent Meningitis（Basilar meningitis）。"
   },
   {
    "n": 58,

@@ -379,7 +379,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent2'] = {
     "病患副甲狀腺常有良性腫瘤出現"
    ],
    "a": 1,
-   "exp": "✅ (B) 繼發性副甲狀腺功能亢進常見於慢性腎病，副甲狀腺素長期升高造成骨吸收，X 光上齒槽骨板消失、骨小樑呈毛玻璃狀。\n❌ (A) 繼發性者是因低血鈣而代償性升高 PTH，血鈣偏低而非偏高。\n❌ (C) 多個出血腔室是棕色瘤的表現，較常與原發性者一起討論，不是繼發性的常見鏡下特徵。\n❌ (D) 副甲狀腺良性腺瘤是「原發性」功能亢進的原因；繼發性者是腺體增生。\n📚 出處：Neville, Oral and Maxillofacial Pathology，內分泌疾病章節"
+   "exp": "✅ (B) 繼發性副甲狀腺功能亢進常見於慢性腎病，副甲狀腺素長期升高造成骨吸收，X 光上齒槽骨板消失、骨小樑呈毛玻璃狀。\n❌ (A) 繼發性者是因低血鈣而代償性升高 PTH，血鈣偏低而非偏高。\n❌ (C) 多個充血腔室是動脈瘤樣骨囊腫的鏡下特徵；副甲狀腺功能亢進的顎骨病變是棕色瘤，鏡下為富含血管的肉芽組織，伴多核巨細胞、出血與血鐵素沉積，原發性與繼發性都可出現。\n❌ (D) 副甲狀腺良性腺瘤是「原發性」功能亢進的原因；繼發性者是腺體增生。\n📚 出處：Neville, Oral and Maxillofacial Pathology，內分泌疾病章節"
   },
   {
    "n": 27,
@@ -1012,7 +1012,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent2'] = {
     "靜脈注射thiopental"
    ],
    "a": 3,
-   "exp": "✅ (D) 靜脈注射 thiopental 屬超短效巴比妥，脂溶性極高，快速進入腦部又迅速再分布到脂肪組織，作用僅維持數分鐘。\n❌ (A) Phenobarbital 是長效型，作用可達十幾小時。\n❌ (B) 口服 pentobarbital 屬短至中效。\n❌ (C) 口服 secobarbital 同為短效，仍遠長於靜脈 thiopental。\n📚 出處：Katzung, Basic and Clinical Pharmacology，鎮靜安眠藥章節"
+   "exp": "✅ (D) 靜脈注射 thiopental 屬超短效巴比妥，脂溶性極高，快速進入腦部又迅速再分布到骨骼肌等組織（脂肪血流少，較後期才蓄積），作用僅維持數分鐘。\n❌ (A) Phenobarbital 是長效型，作用可達十幾小時。\n❌ (B) 口服 pentobarbital 屬短至中效。\n❌ (C) 口服 secobarbital 同為短效，仍遠長於靜脈 thiopental。\n📚 出處：Katzung, Basic and Clinical Pharmacology，鎮靜安眠藥章節"
   },
   {
    "n": 72,

@@ -83,7 +83,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "總鐵結合力（total iron-binding capacity）"
    ],
    "a": 3,
-   "exp": "✅ (D) 缺鐵性貧血時 total iron-binding capacity（TIBC）上升；慢性炎症造成的貧血因發炎反應使 hepcidin 上升、鐵被困在巨噬細胞，TIBC 正常或下降，故 TIBC 可區分兩者。\n❌ (A) 血清鐵在兩者都可能偏低，無法區分。\n❌ (B) 兩者都呈 microcytic hypochromic，抹片形態相似。\n❌ (C) 紅血球指數在兩者皆顯示低 MCV、低 MCH，無法區分。\n📚 出處：Wintrobe's Clinical Hematology 鐵代謝章節；TIBC、ferritin 在缺鐵與 ACD 的鑑別。"
+   "exp": "✅ (D) 缺鐵性貧血時 total iron-binding capacity（TIBC）上升；慢性炎症造成的貧血因發炎反應使 hepcidin 上升、鐵被困在巨噬細胞，TIBC 正常或下降，故 TIBC 可區分兩者。\n❌ (A) 血清鐵在兩者都可能偏低，無法區分。\n❌ (B) 慢性炎症貧血多為 normocytic normochromic，但一部分會呈 microcytic hypochromic，與缺鐵性貧血的抹片形態重疊，無法可靠區分。\n❌ (C) 缺鐵性貧血 MCV、MCH 偏低（早期可正常），慢性炎症貧血多正常但也可偏低，兩者數值重疊，無法可靠區分。\n📚 出處：Wintrobe's Clinical Hematology 鐵代謝章節；TIBC、ferritin 在缺鐵與 ACD 的鑑別。"
   },
   {
    "n": 6,
@@ -209,7 +209,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "1～2 mg"
    ],
    "a": 0,
-   "exp": "✅ (A) 正常人體內維生素 B12 儲存量約 2～3 mg，每日消耗量約 1～2 µg，故即使停止攝取也可維持數年才出現缺乏症狀。\n❌ (B) 10～20 µg 為每日建議攝取量（RDA）而非消耗量。\n❌ (C) 100～200 µg 數值過高，非每日消耗量。\n❌ (D) 1～2 mg 為總儲存量而非每日消耗量。\n📚 出處：Harper's Biochemistry 維生素 B12 章節；每日消耗量與體內儲存量。"
+   "exp": "✅ (A) 正常人體內維生素 B12 儲存量約 2～3 mg，每日消耗量約 1～2 µg，故即使停止攝取也可維持數年才出現缺乏症狀。\n❌ (B) 10～20 µg 約為實際消耗量的十倍，數值過高；成人每日建議攝取量（RDA）也只約 2.4 µg。\n❌ (C) 100～200 µg 數值過高，非每日消耗量。\n❌ (D) 1～2 mg 已接近體內總儲存量（2～3 mg），不可能是每日消耗量。\n📚 出處：Harper's Biochemistry 維生素 B12 章節；每日消耗量與體內儲存量。"
   },
   {
    "n": 15,
@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "β thalassemia major"
    ],
    "a": 3,
-   "exp": "✅ (D) 海洋性貧血（β thalassemia major）因長期嚴重貧血，骨髓代償性增生，使顱骨骨小樑增厚呈放射狀排列，X 光片呈現典型「hair on end」外觀，並伴隨肝脾腫大、生長遲緩等。\n❌ (A) Sickle cell anemia 可致骨梗塞、骨壞死，但不會出現 hair on end 的顱骨骨小樑放射狀增生。\n❌ (B) IDA（缺鐵性貧血）為小球性貧血，骨髓增生程度有限，不會有顱骨骨小樑增生變化。\n❌ (C) Aplastic anemia 為骨髓造血功能低下，骨髓脂肪化，不可能出現代償性骨小樑增生。\n📚 出處：Wintrobe's Clinical Hematology 海洋性貧血章節；thalassemia major 之骨髓擴張與「hair on end」顱骨 X 光徵象。"
+   "exp": "✅ (D) 海洋性貧血（β thalassemia major）因長期嚴重貧血，骨髓代償性增生，使顱骨骨小樑增厚呈放射狀排列，X 光片呈現典型「hair on end」外觀，並伴隨肝脾腫大、生長遲緩等。\n❌ (A) Sickle cell anemia 因慢性溶血、骨髓增生，也可能出現 hair on end，但較少見且程度較輕，其骨骼病變以骨梗塞、骨壞死較具代表性；最典型且最可能者仍是 β thalassemia major。\n❌ (B) IDA（缺鐵性貧血）為小球性貧血，骨髓增生程度有限，不會有顱骨骨小樑增生變化。\n❌ (C) Aplastic anemia 為骨髓造血功能低下，骨髓脂肪化，不可能出現代償性骨小樑增生。\n📚 出處：Wintrobe's Clinical Hematology 海洋性貧血章節；thalassemia major 之骨髓擴張與「hair on end」顱骨 X 光徵象。"
   },
   {
    "n": 22,
@@ -364,7 +364,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    ],
    "a": 0,
    "fig": "img/q/106020_308_22_25.webp",
-   "exp": "✅ (A) 圖①為大型芽細胞，圖②PAS 染色可見細胞質內呈粗顆粒狀／塊狀（block-like）強陽性反應，這是紅血球前驅細胞（erythroblast）PAS 陽性的典型表現，對應 AML M6（erythroleukemia，紅白血病），骨髓中紅系前驅細胞 >50% 且芽細胞增多。\n❌ (B) AML M3（acute promyelocytic leukemia）以充滿粗大嗜天青顆粒與 Auer rods（可見 faggot cells）的前骨髓球為特徵，診斷靠 MPO 強陽性與 t(15;17)，PAS 不呈塊狀陽性。\n❌ (C) AML M1（minimally differentiated myeloblastic）芽細胞 MPO >3% 陽性、核仁明顯、顆粒稀少，PAS 多為陰性或細緻瀰漫狀，不會出現紅系的塊狀陽性。\n❌ (D) AML M4（acute myelomonocytic leukemia）同時有骨髓系與單核系分化，特徵是 NSE（非特異性酯酶）陽性且可被 NaF 抑制，單核細胞 PAS 多呈細顆粒瀰漫狀而非粗塊狀。\n📚 出處：Rodak's Hematology 急性骨髓性白血病分類與細胞化學染色章節；PAS block positivity 與 AML M6（erythroleukemia）。"
+   "exp": "✅ (A) 圖①為大型芽細胞，圖②PAS 染色可見細胞質內呈粗顆粒狀／塊狀（block-like）強陽性反應，這是紅血球前驅細胞（erythroblast）PAS 陽性的典型表現，對應 AML M6（erythroleukemia，紅白血病），骨髓中紅系前驅細胞 >50% 且芽細胞增多。\n❌ (B) AML M3（acute promyelocytic leukemia）以充滿粗大嗜天青顆粒與 Auer rods（可見 faggot cells）的前骨髓球為特徵，診斷靠 MPO 強陽性與 t(15;17)，PAS 不呈塊狀陽性。\n❌ (C) AML M1（acute myeloblastic leukemia without maturation）芽細胞 MPO >3% 陽性、核仁明顯、顆粒稀少，PAS 多為陰性或細緻瀰漫狀，不會出現紅系的塊狀陽性。\n❌ (D) AML M4（acute myelomonocytic leukemia）同時有骨髓系與單核系分化，特徵是 NSE（非特異性酯酶）陽性且可被 NaF 抑制，單核細胞 PAS 多呈細顆粒瀰漫狀而非粗塊狀。\n📚 出處：Rodak's Hematology 急性骨髓性白血病分類與細胞化學染色章節；PAS block positivity 與 AML M6（erythroleukemia）。"
   },
   {
    "n": 26,
@@ -462,7 +462,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "組織抗原"
    ],
    "a": 3,
-   "exp": "✅ (D) 組織抗原（HLA）由第 6 對染色體上的 HLA 基因群（MHC）轉錄轉譯而成，為自體抗原呈現分子，不經 V(D)J recombination 重組，其多樣性來自基因對偶基因的多型性。\n❌ (A) T 細胞受體（TCR）之 α、β 或 γ、δ 鏈需經 V(D)J recombination 產生多樣性。\n❌ (B) 抗體 IgM 之重鏈與輕鏈需經 V(D)J recombination 及 class switch。\n❌ (C) B 細胞受體即膜上 IgM/IgD，同抗體，需 V(D)J recombination。\n📚 出處：Janeway's Immunobiology 淋巴球受體基因重組章節；V(D)J recombination 僅作用於 Ig 與 TCR 基因。"
+   "exp": "✅ (D) 組織抗原（HLA）由第 6 對染色體上的 HLA 基因群（MHC）轉錄轉譯而成，為自體抗原呈現分子，不經 V(D)J recombination 重組，其多樣性來自基因對偶基因的多型性。\n❌ (A) T 細胞受體（TCR）之 α、β 或 γ、δ 鏈需經 V(D)J recombination 產生多樣性。\n❌ (B) 抗體 IgM 之重鏈與輕鏈可變區需經 V(D)J recombination 產生；IgM 是最先表現的抗體類別，不需 class switch（轉為 IgG、IgA、IgE 時才需要）。\n❌ (C) B 細胞受體即膜上 IgM/IgD，同抗體，需 V(D)J recombination。\n📚 出處：Janeway's Immunobiology 淋巴球受體基因重組章節；V(D)J recombination 僅作用於 Ig 與 TCR 基因。"
   },
   {
    "n": 33,
@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "胰"
    ],
    "a": 2,
-   "exp": "✅ (C) 約三分之一的血小板儲存於脾臟的脾竇與紅髓中，與循環血小板形成交換池；脾腫大時此儲存比例上升，可造成血小板低下。\n❌ (A) 肝臟雖為造血與凝血因子合成場所，但不是血小板主要儲存器官。\n❌ (B) 腎臟主要負責 thrombopoietin 的代謝調控與紅血球生成素，並非血小板儲存處。\n❌ (D) 胰臟與血小板儲存無關。\n📚 出處：Williams Hematology，血小板生成與分布（platelet pools）章節；脾臟儲存池約占總量三分之一。"
+   "exp": "✅ (C) 約三分之一的血小板儲存於脾臟的脾竇與紅髓中，與循環血小板形成交換池；脾腫大時此儲存比例上升，可造成血小板低下。\n❌ (A) 肝臟雖為造血與凝血因子合成場所，但不是血小板主要儲存器官。\n❌ (B) 腎臟與造血相關的主要功能是分泌紅血球生成素（erythropoietin），並非血小板儲存處。\n❌ (D) 胰臟與血小板儲存無關。\n📚 出處：Williams Hematology，血小板生成與分布（platelet pools）章節；脾臟儲存池約占總量三分之一。"
   },
   {
    "n": 45,
@@ -899,7 +899,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "ABO定型之反向定型"
    ],
    "a": 1,
-   "exp": "✅ (B) 藥物引起之免疫溶血常為藥物（或代謝物）誘發抗體附著於紅血球，需以直接抗球蛋白試驗（DAT）偵測紅血球表面已結合的抗體或補體。\n❌ (A) 傳統三階段抗體鑑定用的是間接抗球蛋白試驗（IAT），不是 DAT。\n❌ (C) 檢測 Du（weak D）須做間接抗球蛋白試驗，測的是血清抗體與紅血球反應。\n❌ (D) ABO 反向定型測血清中天然抗體，用紅血球凝集試驗，不需 DAT。\n📚 出處：AABB Technical Manual，DAT 適應症（自體免疫、藥物誘發、輸血反應、HDN）。"
+   "exp": "✅ (B) 藥物引起之免疫溶血常為藥物（或代謝物）誘發抗體附著於紅血球，需以直接抗球蛋白試驗（DAT）偵測紅血球表面已結合的抗體或補體。\n❌ (A) 傳統三階段抗體鑑定用的是間接抗球蛋白試驗（IAT），不是 DAT。\n❌ (C) 檢測 Du（weak D）須做間接抗球蛋白試驗，以 anti-D 試劑與受檢紅血球在體外作用後再加 AHG，測的是紅血球上弱表現的 D 抗原。\n❌ (D) ABO 反向定型測血清中天然抗體，用紅血球凝集試驗，不需 DAT。\n📚 出處：AABB Technical Manual，DAT 適應症（自體免疫、藥物誘發、輸血反應、HDN）。"
   },
   {
    "n": 64,
@@ -913,7 +913,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "B transferase活性呈弱陽性"
    ],
    "a": 1,
-   "exp": "✅ (B) B3 亞型的血清只含 weak anti-B，與 A1 細胞為弱陽性反應而非混和凝集，且其分泌型抗體較弱；選項說與 A1 cells 呈 mixed field 並不正確。\n❌ (A) B3 以 anti-B 定型時，因部分紅血球帶 B 抗原、部分不帶，呈混和凝集（mixed field）。\n❌ (C) B3 是台灣人最常見的 B 亞型，敘述正確。\n❌ (D) B3 的 B transferase 活性弱，B 抗原表現量少，敘述正確。\n📚 出處：血庫學／ABO 亞型章節，B3 亞型特性（mixed field、弱 transferase）。"
+   "exp": "✅ (B) B3 亞型的血清含有正常的 anti-A，與 A1 cells 呈一般 B 型應有的明顯強凝集，而非混和凝集；混和凝集出現在 B3 紅血球與 anti-B 的反應，選項說血清與 A1 cells 呈 mixed field 並不正確。\n❌ (A) B3 以 anti-B 定型時，因部分紅血球帶 B 抗原、部分不帶，呈混和凝集（mixed field）。\n❌ (C) B3 是台灣人最常見的 B 亞型，敘述正確。\n❌ (D) B3 的 B transferase 活性弱，B 抗原表現量少，敘述正確。\n📚 出處：血庫學／ABO 亞型章節，B3 亞型特性（mixed field、弱 transferase）。"
   },
   {
    "n": 65,

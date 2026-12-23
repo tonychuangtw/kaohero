@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
     "病人的有效血液容量減少"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯誤：腎病症候群因白蛋白流失、膠體滲透壓下降，水分跑到組織間隙，雖然「全身水腫、細胞外液增加」，但「有效循環血量是減少」的，所以腎素—血管收縮素—醛固酮系統與抗利尿激素才會被活化而造成低血鈉。\n❌ (A) 正確：全身水腫本身就代表細胞外液總量增加。\n❌ (B) 正確：血漿滲透壓只有 255，屬低張性低血鈉，水會進入細胞內使細胞內液增加。\n❌ (D) 正確：這正是低血鈉與尿鈉、尿氯偏低（嘔吐再加上鹽分滯留傾向）的原因。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Fluid and Electrolyte Disturbances（Hypervolemic hyponatremia）。"
+   "exp": "✅ (C) 錯誤：腎病症候群因白蛋白流失、膠體滲透壓下降，水分跑到組織間隙，雖然「全身水腫、細胞外液增加」，但「有效循環血量是減少」的，所以腎素—血管收縮素—醛固酮系統與抗利尿激素才會被活化而造成低血鈉。\n❌ (A) 正確：全身水腫本身就代表細胞外液總量增加。\n❌ (B) 正確：血漿滲透壓只有 255，屬低張性低血鈉，水會進入細胞內使細胞內液增加。\n❌ (D) 正確：這正是低血鈉與尿氯偏低（8 mmol/L）的原因；嘔吐造成代謝性鹼中毒，重碳酸鹽由尿排出時會帶走鈉，所以尿鈉 30 mmol/L 並不低，此時要看尿氯來判斷有效血量不足。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Fluid and Electrolyte Disturbances（Hypervolemic hyponatremia）。"
   },
   {
    "n": 7,
@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
     "最可能的診斷是中樞型尿崩症（central diabetes insipidus）"
    ],
    "a": 2,
-   "exp": "✅ (C) 限水後尿液滲透壓只升到 290、給了抗利尿激素也僅到 320（上升不到 10%），代表腎臟對抗利尿激素沒有反應——是腎因性尿崩症，治療用 thiazide 類利尿劑（造成輕度容積不足使近曲小管再吸收增加）並限鹽。\n❌ (A) 原發性多飲症限水後尿液會濃縮到 500 以上，本例做不到。\n❌ (B) 單純限水對腎因性尿崩症危險（此病人限水 2 小時就掉了 3 公斤），不是治療方式。\n❌ (D) 中樞型尿崩症在給予抗利尿激素後尿液滲透壓應上升 50% 以上，本例毫無反應。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Disorders of the Neurohypophysis（Nephrogenic diabetes insipidus）。"
+   "exp": "✅ (C) 限水後尿液滲透壓只升到 290、給了抗利尿激素也僅到 320（只上升約 10%），代表腎臟對抗利尿激素幾乎沒有反應——是腎因性尿崩症，治療用 thiazide 類利尿劑（造成輕度容積不足使近曲小管再吸收增加）並限鹽。\n❌ (A) 原發性多飲症限水後尿液會濃縮到 500 以上，本例做不到。\n❌ (B) 單純限水對腎因性尿崩症危險（此病人限水 2 小時就掉了 3 公斤），不是治療方式。\n❌ (D) 中樞型尿崩症在給予抗利尿激素後尿液滲透壓應上升 50% 以上，本例幾乎沒有反應。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Disorders of the Neurohypophysis（Nephrogenic diabetes insipidus）。"
   },
   {
    "n": 8,

@@ -351,7 +351,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt4'] = {
     "最下層"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Ficoll-Hypaque 密度梯度離心時，全血各成分依密度分層；淋巴球密度（1.070–1.077 g/mL）低於 Ficoll-Hypaque（約 1.077），離心後集中於 Ficoll-Hypaque 上緣的介面層，即血球層與分離液交界處。\n❌ (A) 最上層為血漿與血小板，密度最低。\n❌ (C) Ficoll-Hypaque 下緣為紅血球與顆粒球沉積處，密度較高。\n❌ (D) 最下層為紅血球及嗜中性球等，密度最大。\n📚 出處：臨床血液及免疫學技術講義「Ficoll-Hypaque 密度梯度離心分離周邊血液單核細胞（PBMC）」。"
+   "exp": "✅ (B) 說明：Ficoll-Hypaque 密度梯度離心時，全血各成分依密度分層；淋巴球密度（1.070–1.077 g/mL）低於 Ficoll-Hypaque（約 1.077），離心後集中於 Ficoll-Hypaque 上緣的介面層，即血漿層與分離液交界處。\n❌ (A) 最上層為血漿與血小板，密度最低。\n❌ (C) Ficoll-Hypaque 下緣為紅血球與顆粒球沉積處，密度較高。\n❌ (D) 最下層為紅血球及嗜中性球等，密度最大。\n📚 出處：臨床血液及免疫學技術講義「Ficoll-Hypaque 密度梯度離心分離周邊血液單核細胞（PBMC）」。"
   },
   {
    "n": 25,
@@ -407,7 +407,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt4'] = {
     "注射IL-2可以用來治療無伽瑪球蛋白血症病人"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：慢性肉芽腫（CGD）之病因是吞噬細胞 NADPH oxidase 系統缺陷，包括 cytochrome b558 及 phox 蛋白（如 gp91phox、p47phox）突變，致無法產生氧化性殺菌自由基。\n❌ (B) X 連鎖型無伽瑪球蛋白血症為 Bruton's tyrosine kinase（BTK）突變，僅 B 細胞缺陷，T 細胞正常，敘述錯誤。\n❌ (C) SCID 小鼠主要缺乏 T（及部分 B）細胞，並非以缺乏 NK 細胞為特徵。\n❌ (D) IL-2 可增強 T 細胞免疫，但無伽瑪球蛋白血症之缺陷在 B 細胞抗體製造，注射 IL-2 無法矯正，治療靠免疫球蛋白補充。\n📚 出處：Robbins Basic Pathology 原發性免疫缺陷章節；Janeway's Immunobiology 免疫缺陷病章節（CGD 與 NADPH oxidase）。"
+   "exp": "✅ (A) 說明：慢性肉芽腫（CGD）之病因是吞噬細胞 NADPH oxidase 系統缺陷，包括 cytochrome b558 及 phox 蛋白（如 gp91phox、p47phox）突變，致無法產生氧化性殺菌自由基。\n❌ (B) X 連鎖型無伽瑪球蛋白血症為 Bruton's tyrosine kinase（BTK）突變，僅 B 細胞缺陷，T 細胞正常，敘述錯誤。\n❌ (C) SCID 小鼠因 V(D)J 重組缺陷而同時缺乏成熟的 T 細胞與 B 細胞，NK 細胞不需 V(D)J 重組，仍大致正常。\n❌ (D) IL-2 可增強 T 細胞免疫，但無伽瑪球蛋白血症之缺陷在 B 細胞抗體製造，注射 IL-2 無法矯正，治療靠免疫球蛋白補充。\n📚 出處：Robbins Basic Pathology 原發性免疫缺陷章節；Janeway's Immunobiology 免疫缺陷病章節（CGD 與 NADPH oxidase）。"
   },
   {
    "n": 29,
@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt4'] = {
     "CD56"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：CD19 為 B 細胞特有的表面標記，自 pro-B 發育至漿細胞前持續表現，是臨床上鑑定一般 B 細胞最常用的抗原之一。\n❌ (A) CD5 僅見於 B1 B 細胞及部分 T 細胞，非一般 B 細胞通用標記。\n❌ (C) CD28 為 T 細胞活化之共同刺激分子，非 B 細胞標記。\n❌ (D) CD56 為 NK 細胞及部分 T 細胞標記，非 B 細胞標記。\n📚 出處：Janeway's Immunobiology B 細胞表面分子章節；臨床免疫學 CD marker 對照表（CD19、CD20、CD21 為 B 細胞標記）。"
+   "exp": "✅ (B) 說明：CD19 為 B 細胞特有的表面標記，自 pro-B 發育至漿細胞前持續表現，是臨床上鑑定一般 B 細胞最常用的抗原之一。\n❌ (A) CD5 表現於絕大多數 T 細胞，B 細胞中僅 B1 等少數亞群表現，非一般 B 細胞通用標記。\n❌ (C) CD28 為 T 細胞活化之共同刺激分子，非 B 細胞標記。\n❌ (D) CD56 為 NK 細胞及部分 T 細胞標記，非 B 細胞標記。\n📚 出處：Janeway's Immunobiology B 細胞表面分子章節；臨床免疫學 CD marker 對照表（CD19、CD20、CD21 為 B 細胞標記）。"
   },
   {
    "n": 36,

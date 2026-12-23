@@ -55,7 +55,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
     "內收"
    ],
    "a": 1,
-   "exp": "✅ (B) 咽壁的縱走肌（莖突咽肌、腭咽肌、咽鼓管咽肌）收縮時把咽與喉「上提並縮短」——這是吞嚥時抬高喉部、讓會厭蓋住聲門的關鍵動作。\n❌ (A) 這些肌肉是主動收縮上提，不是造成鬆弛。\n❌ (C) 沒有肌肉負責把咽往下壓（喉部下降靠的是舌骨下肌群的放鬆與重力）。\n❌ (D) 縮小咽腔並推送食團的是「環走」的咽縮肌。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Ch. Head and Neck（Pharyngeal muscles）。"
+   "exp": "✅ (B) 咽壁的縱走肌（莖突咽肌、腭咽肌、咽鼓管咽肌）收縮時把咽與喉「上提並縮短」——這是吞嚥時抬高喉部、讓會厭蓋住聲門的關鍵動作。\n❌ (A) 這些肌肉是主動收縮上提，不是造成鬆弛。\n❌ (C) 咽壁的縱走肌不會把咽往下壓（喉部下降靠的是舌骨下肌群的收縮下拉與組織彈性回位）。\n❌ (D) 縮小咽腔並推送食團的是「環走」的咽縮肌。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Ch. Head and Neck（Pharyngeal muscles）。"
   },
   {
    "n": 4,
@@ -1400,7 +1400,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
     "乙型腎上腺素受體（β-adrenergic receptor）"
    ],
    "a": 2,
-   "exp": "✅ (C) 心房利鈉肽的受體是「膜鑲嵌型鳥苷酸環化酶」——配體結合後受體本身的細胞內域直接把 GTP 轉為環磷酸鳥苷，活化蛋白激酶 G 而造成血管舒張與排鈉利尿。\n❌ (A) 第一型受體酪胺酸激酶如胰島素受體，機轉不同（且題目誤寫為磷酸酶）。\n❌ (B) 同樣不是酪胺酸激酶型受體。\n❌ (D) 乙型腎上腺素受體屬 G 蛋白偶聯受體，第二傳訊者是環腺苷單磷酸。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Biosignaling（Receptor guanylyl cyclases）。"
+   "exp": "✅ (C) 心房利鈉肽的受體是「膜鑲嵌型鳥苷酸環化酶」——配體結合後受體本身的細胞內域直接把 GTP 轉為環磷酸鳥苷，活化蛋白激酶 G 而造成血管舒張與排鈉利尿。\n❌ (A) 第一型受體酪胺酸激酶如表皮生長因子（EGF）受體，機轉不同（且題目誤寫為磷酸酶）。\n❌ (B) 同樣不是酪胺酸激酶型受體。\n❌ (D) 乙型腎上腺素受體屬 G 蛋白偶聯受體，第二傳訊者是環腺苷單磷酸。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Biosignaling（Receptor guanylyl cyclases）。"
   },
   {
    "n": 100,

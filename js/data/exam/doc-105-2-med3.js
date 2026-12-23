@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
     "Lambert-Eaton syndrome"
    ],
    "a": 2,
-   "exp": "✅ (C) 吃了「常溫保存的真空包裝素食」後，先腸胃症狀、再出現對稱性下行性麻痺（眼瞼下垂、複視、構音與吞嚥困難，往下延伸到四肢與呼吸肌），意識清楚不發燒，且「同桌三人陸續發病」——這是肉毒桿菌中毒的典型群聚案例。\n❌ (A) 格林-巴利症候群是「上行性」無力，且不會有共食者同時發病。\n❌ (B) 破傷風的表現是肌肉僵直與痙攣（牙關緊閉、角弓反張），不是無力。\n❌ (D) 蘭伯特-伊頓症候群是慢性、與小細胞肺癌相關的近端無力，且反覆收縮後肌力反而變好。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Botulism。"
+   "exp": "✅ (C) 吃了「路邊攤購買的素食豆干」後，先腸胃症狀、再出現對稱性下行性麻痺（眼瞼下垂、複視、構音與吞嚥困難，往下延伸到四肢與呼吸肌），意識清楚不發燒，且「同桌三人陸續發病」——這是肉毒桿菌中毒的典型群聚案例。\n❌ (A) 格林-巴利症候群是「上行性」無力，且不會有共食者同時發病。\n❌ (B) 破傷風的表現是肌肉僵直與痙攣（牙關緊閉、角弓反張），不是無力。\n❌ (D) 蘭伯特-伊頓症候群是慢性、與小細胞肺癌相關的近端無力，且反覆收縮後肌力反而變好。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Botulism。"
   },
   {
    "n": 2,
@@ -309,7 +309,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
     "給予heparin靜脈注射治療"
    ],
    "a": 2,
-   "exp": "✅ (C) 飲酒後新發作、持續 8 小時的快速心律不整，病人「血流動力學穩定」（意識清楚、血壓 150/80）——此時應以藥物做心律或心率控制，amiodarone 靜脈注射可同時控制心室反應速率並有機會轉復竇性心律。\n❌ (A) warfarin 口服要數天才生效，無法處理當下的心律問題。\n❌ (B) 電擊整流保留給「不穩定」的病人（低血壓、意識改變、心肌缺血）；本例穩定，且發作已超過 48 小時的心房顫動貿然整流有血栓栓塞風險。\n❌ (D) 肝素是抗凝血，不會改善心律不整本身。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Atrial Fibrillation；ACLS Tachycardia Algorithm。",
+   "exp": "✅ (C) 飲酒後新發作、持續 8 小時的快速心律不整，病人「血流動力學穩定」（意識清楚、血壓 150/80）——此時應以藥物做心律或心率控制，amiodarone 靜脈注射可同時控制心室反應速率並有機會轉復竇性心律。\n❌ (A) warfarin 口服要數天才生效，無法處理當下的心律問題。\n❌ (B) 立即電擊整流保留給「不穩定」的病人（低血壓、意識改變、心肌缺血）；本例意識清楚、血壓 150/80，發作約 8 小時（未超過 48 小時），可先用藥物處理，不需立即電擊。\n❌ (D) 肝素是抗凝血，不會改善心律不整本身。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Atrial Fibrillation；ACLS Tachycardia Algorithm。",
    "fig": "img/q/105100_302_11_21.webp"
   },
   {
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
     "infectious arthritis－acute polyarticular arthritis"
    ],
    "a": 2,
-   "exp": "✅ (C) 類肉瘤病典型表現為慢性、多關節（尤其踝關節）的關節炎，並可合併結節性紅斑與肺門淋巴結腫大（Löfgren 症候群）。\n❌ (A) 結核性關節炎是「慢性」單關節炎，病程隱匿數週到數月。\n❌ (B) 病毒引起的關節炎（如微小病毒 B19、風疹）是「急性多關節」炎，且多在數週內自癒。\n❌ (D) 化膿性關節炎典型是「急性單關節」炎（淋菌性才較常多關節）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Approach to Articular and Musculoskeletal Disorders。"
+   "exp": "✅ (C) 類肉瘤病可造成慢性、多關節的關節炎，常伴隨其他器官的肉芽腫病變；要和它的「急性」表現 Löfgren 症候群（踝關節為主的關節炎、結節性紅斑與肺門淋巴結腫大，多可自行緩解）區分。\n❌ (A) 結核性關節炎是「慢性」單關節炎，病程隱匿數週到數月。\n❌ (B) 病毒引起的關節炎（如微小病毒 B19、風疹）是「急性多關節」炎，且多在數週內自癒。\n❌ (D) 化膿性關節炎典型是「急性單關節」炎（淋菌性才較常多關節）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Approach to Articular and Musculoskeletal Disorders。"
   },
   {
    "n": 39,
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
     "穩定脂蛋白之結構"
    ],
    "a": 2,
-   "exp": "✅ (C) 不是功能：脂蛋白脂解酶是由「脂肪與肌肉組織的內皮細胞」合成的獨立酵素，載脂蛋白（如 ApoC-II）只是它的「活化輔因子」，並不是它的前驅物。\n❌ (A) 是功能：ApoB-100 與 ApoE 負責與細胞上的脂蛋白受體結合而被攝取。\n❌ (B) 是功能：ApoC-II 活化脂蛋白脂解酶、ApoA-I 活化卵磷脂膽固醇醯基轉移酶。\n❌ (D) 是功能：載脂蛋白位於脂蛋白顆粒表面，維持其結構與水溶性。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Disorders of Lipoprotein Metabolism（Apolipoproteins）。"
+   "exp": "✅ (C) 不是功能：脂蛋白脂解酶是由「脂肪細胞與肌肉細胞」合成、再運送到微血管內皮表面作用的獨立酵素，載脂蛋白（如 ApoC-II）只是它的「活化輔因子」，並不是它的前驅物。\n❌ (A) 是功能：ApoB-100 與 ApoE 負責與細胞上的脂蛋白受體結合而被攝取。\n❌ (B) 是功能：ApoC-II 活化脂蛋白脂解酶、ApoA-I 活化卵磷脂膽固醇醯基轉移酶。\n❌ (D) 是功能：載脂蛋白位於脂蛋白顆粒表面，維持其結構與水溶性。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Disorders of Lipoprotein Metabolism（Apolipoproteins）。"
   },
   {
    "n": 57,

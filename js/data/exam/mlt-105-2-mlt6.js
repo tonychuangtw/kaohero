@@ -547,7 +547,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
     "用以鑑別H. haemolyticus和H. influenzae"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Porphyrin 試驗（又稱 porphyrin test）用於檢測細菌是否能自行合成 porphyrin（含 δ-ALA 代謝），陽性反應會產生紅色螢光（在 UV 燈下）。H. influenzae 不產螢光（需 X、V 因子），H. haemolyticus 產螢光為陽性。\n❌ (A) 本試驗並非測試 V 因子（NAD）之產生，而是測 porphyrin 合成。\n❌ (C) 並非測試 indole 產生。\n❌ (D) 此試驗確實可用於區別 H. haemolyticus 與 H. influenzae，但「正確敘述」的核心是紅色螢光為陽性，故 (B) 才是本題最佳答案。\n📚 出處：臨床微生物學「Haemophilus porphyrin test」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Haemophilus 章節。"
+   "exp": "✅ (B) 說明：Porphyrin 試驗（又稱 porphyrin test）用於檢測細菌是否能自行合成 porphyrin（含 δ-ALA 代謝），陽性反應會產生紅色螢光（在 UV 燈下）。H. influenzae 需 X 因子，不產螢光為陰性；H. parainfluenzae 不需 X 因子，產螢光為陽性。\n❌ (A) 本試驗並非測試 V 因子（NAD）之產生，而是測 porphyrin 合成。\n❌ (C) 並非測試 indole 產生。\n❌ (D) H. haemolyticus 與 H. influenzae 皆需 X 因子，porphyrin 試驗均為陰性，無法以此區別，兩者須靠溶血性（H. haemolyticus 具 β-溶血）鑑別。\n📚 出處：臨床微生物學「Haemophilus porphyrin test」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Haemophilus 章節。"
   },
   {
    "n": 39,
@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
     "Bilophila wadsworthia"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Actinomyces israelii 為革蘭氏陽性厭氧桿菌，在液體培養或固體培養基上常形成堅硬、灰白色的「蜘蛛狀」或「白齒狀」菌落（molar tooth colony），此為其典型特徵。\n❌ (A) Propionibacterium acnes 為革蘭氏陽性厭氧桿菌，但菌落呈圓形、灰白、不溶血，無蜘蛛狀外觀。\n❌ (C) Campylobacter gracilis 為革蘭氏陰性厭氧菌，染色性別不符。\n❌ (D) Bilophila wadsworthia 為革蘭氏陰性厭氧桿菌，且菌落不呈蜘蛛狀。\n📚 出處：臨床微生物學課本「Actinomyces 菌落形態」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Gram-Positive Bacilli 章節。"
+   "exp": "✅ (B) 說明：Actinomyces israelii 為革蘭氏陽性厭氧桿菌，在液體培養或固體培養基上常形成堅硬、灰白色的「蜘蛛狀」或「臼齒狀」菌落（molar tooth colony），此為其典型特徵。\n❌ (A) Propionibacterium acnes 為革蘭氏陽性厭氧桿菌，但菌落呈圓形、灰白、不溶血，無蜘蛛狀外觀。\n❌ (C) Campylobacter gracilis 為革蘭氏陰性厭氧菌，染色性別不符。\n❌ (D) Bilophila wadsworthia 為革蘭氏陰性厭氧桿菌，且菌落不呈蜘蛛狀。\n📚 出處：臨床微生物學課本「Actinomyces 菌落形態」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Gram-Positive Bacilli 章節。"
   },
   {
    "n": 42,
@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
     "Lipase陽性"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：此敘述錯誤。Fusobacterium necrophorum 可感染原本健康的年輕人，引起 Lemierre's syndrome（牙咽部感染後併發頸靜脈血栓及轉移性膿瘍），並非只感染免疫力低下的病人。\n❌ (A) 正確：其細胞形態（細長、兩端尖、絲狀）與 F. mortiferum 相似，需靠生化試驗區分。\n❌ (C) 正確：F. necrophorum 常引起肝膿瘍等轉移性感染。\n❌ (D) 正確：F. necrophorum 具 lipase 活性，為其特徵之一。\n📚 出處：臨床微生物學「Fusobacterium necrophorum 特性與致病」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Fusobacterium 章節。"
+   "exp": "✅ (B) 說明：此敘述錯誤。Fusobacterium necrophorum 可感染原本健康的年輕人，引起 Lemierre's syndrome（牙咽部感染後併發頸靜脈血栓及轉移性膿瘍），並非只感染免疫力低下的病人。\n❌ (A) 正確：其細胞形態（多形性、末端鈍圓，可呈絲狀並有膨大或球狀體）與 F. mortiferum 相似，需靠生化試驗區分；細長、兩端尖則是 F. nucleatum 的特徵。\n❌ (C) 正確：F. necrophorum 常引起肝膿瘍等轉移性感染。\n❌ (D) 正確：F. necrophorum 具 lipase 活性，為其特徵之一。\n📚 出處：臨床微生物學「Fusobacterium necrophorum 特性與致病」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Fusobacterium 章節。"
   },
   {
    "n": 46,
