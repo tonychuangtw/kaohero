@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "綠色菌落"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Listeria monocytogenes 在 Tinsdale's agar 上生長呈黑色菌落，因可還原培養基中的鉀鹽（tellurite）所致。\n❌ (A) 無色菌落非 L. monocytogenes 在 Tinsdale's agar 之特徵。\n❌ (C) 紅色菌落周圍具棕色暈環為 Corynebacterium diphtheriae 在 Tinsdale's agar 之典型外觀。\n❌ (D) 綠色菌落非 Tinsdale's agar 上 L. monocytogenes 之表現。\n📚 出處：臨床微生物學「Tinsdale's agar：Listeria 呈黑色菌落、C. diphtheriae 呈棕暈」之鑑別。"
+   "exp": "✅ (B) 說明：Listeria monocytogenes 在 Tinsdale's agar 上生長呈黑色菌落，因可還原培養基中的亞碲酸鹽（tellurite）所致。\n❌ (A) 無色菌落非 L. monocytogenes 在 Tinsdale's agar 之特徵。\n❌ (C) 棕色暈環為 Corynebacterium diphtheriae 在 Tinsdale's agar 之特徵，但其菌落為黑色而非紅色；L. monocytogenes 則無棕色暈環。\n❌ (D) 綠色菌落非 Tinsdale's agar 上 L. monocytogenes 之表現。\n📚 出處：臨床微生物學「Tinsdale's agar：Listeria 呈黑色菌落、C. diphtheriae 呈棕暈」之鑑別。"
   },
   {
    "n": 12,
@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "Granulicatella adiacens"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Lancefield D 群多糖抗原（原稱 lipoteichoic acid 相關之甘油磷酸多醣）存在於 D 群鏈球菌及 Enterococcus 屬，故 Enterococcus spp. 亦具 D 群特異性抗原。\n❌ (B) Streptococcus pneumoniae 具莢膜多醣，不屬於 Lancefield 分群菌株，無 D 群抗原。\n❌ (C) Abiotrophia defectiva 舊稱營養變異鏈球菌，缺乏 Lancefield D 群抗原表現。\n❌ (D) Granulicatella adiacens 同為營養變異型，亦不具 D 群特異抗原。\n📚 出處：臨床微生物學「鏈球菌 Lancefield 分類」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Streptococcus 章節。"
+   "exp": "✅ (A) 說明：Lancefield D 群抗原為 lipoteichoic acid（甘油型磷壁酸，與 A、B、C 群的細胞壁多醣抗原不同），存在於 D 群鏈球菌及 Enterococcus 屬，故 Enterococcus spp. 亦具 D 群特異性抗原。\n❌ (B) Streptococcus pneumoniae 具莢膜多醣，不屬於 Lancefield 分群菌株，無 D 群抗原。\n❌ (C) Abiotrophia defectiva 舊稱營養變異鏈球菌，缺乏 Lancefield D 群抗原表現。\n❌ (D) Granulicatella adiacens 同為營養變異型，亦不具 D 群特異抗原。\n📚 出處：臨床微生物學「鏈球菌 Lancefield 分類」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Streptococcus 章節。"
   },
   {
    "n": 22,
@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "Mycoplasma pneumoniae"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Streptobacillus moniliformis 原具細胞壁，可自發轉變為缺乏細胞壁的 L-form，在固體培養基上呈現典型荷包蛋狀菌落。\n❌ (A) Spirillum minus 為螺旋體，不產生 L-form 菌落。\n❌ (C) Ureaplasma urealyticum 天生即無細胞壁，非由有細胞壁菌株轉變而來。\n❌ (D) Mycoplasma pneumoniae 本身即缺乏細胞壁，並非自發性 L-form 變異。\n📚 出處：臨床微生物學「L-form 細菌與細胞壁缺損菌」；Murray et al., Manual of Clinical Microbiology, Mycoplasma 章節。"
+   "exp": "✅ (B) 說明：Streptobacillus moniliformis 原具細胞壁，可自發轉變為缺乏細胞壁的 L-form，在固體培養基上呈現典型荷包蛋狀菌落。\n❌ (A) Spirillum minus 為螺旋形革蘭氏陰性菌（非螺旋體），無法以人工培養基培養，不會呈現 L-form 菌落。\n❌ (C) Ureaplasma urealyticum 天生即無細胞壁，非由有細胞壁菌株轉變而來。\n❌ (D) Mycoplasma pneumoniae 本身即缺乏細胞壁，並非自發性 L-form 變異。\n📚 出處：臨床微生物學「L-form 細菌與細胞壁缺損菌」；Murray et al., Manual of Clinical Microbiology, Mycoplasma 章節。"
   },
   {
    "n": 29,
@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "具革蘭氏陽性菌細胞壁結構，但常染成革蘭氏陰性"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Gardnerella vaginalis 對 sodium polyanethol sulfonate（SPS）敏感，SPS 會抑制其生長，故「生長不受 SPS 抑制」為錯誤敘述。\n❌ (A) G. vaginalis 氧化酶及觸酶均為陰性，敘述正確。\n❌ (C) G. vaginalis 對 metronidazole 具感受性，其生長會被抑制，敘述正確。\n❌ (D) G. vaginalis 具革蘭氏陽性菌細胞壁結構，但因細胞壁含脂質高、革蘭氏染色易脫色呈陰性，敘述正確。\n📚 出處：臨床微生物學「Gardnerella vaginalis 特性」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Miscellaneous Fastidious Gram-Negative Bacilli 章節。"
+   "exp": "✅ (B) 說明：Gardnerella vaginalis 對 sodium polyanethol sulfonate（SPS）敏感，SPS 會抑制其生長，故「生長不受 SPS 抑制」為錯誤敘述。\n❌ (A) G. vaginalis 氧化酶及觸酶均為陰性，敘述正確。\n❌ (C) G. vaginalis 對 metronidazole 具感受性，其生長會被抑制，敘述正確。\n❌ (D) G. vaginalis 具革蘭氏陽性菌細胞壁結構，但因肽聚醣層較薄、革蘭氏染色易脫色呈陰性，敘述正確。\n📚 出處：臨床微生物學「Gardnerella vaginalis 特性」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Miscellaneous Fastidious Gram-Negative Bacilli 章節。"
   },
   {
    "n": 30,
@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "Citrobacter freundii"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Providencia stuartii 在 TSIA 通常呈 K/K（或 K/A 但無 H2S），不產生 H2S，故不會出現 K/A、H2S 陽性。\n❌ (A) Salmonella spp. 在 TSIA 呈 K/A，並產生 H2S（黑色沉澱）。\n❌ (B) Proteus mirabilis 在 TSIA 呈 K/A，並產生 H2S。\n❌ (D) Citrobacter freundii 可呈 K/A 並產生 H2S。\n📚 出處：臨床微生物學「TSIA 在三類腸內菌之判讀」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
+   "exp": "✅ (C) 說明：Providencia stuartii 可發酵葡萄糖但不發酵乳糖，在 TSIA 通常呈 K/A，且不產生 H2S，故不會出現 K/A、H2S 陽性。\n❌ (A) Salmonella spp. 在 TSIA 呈 K/A，並產生 H2S（黑色沉澱）。\n❌ (B) Proteus mirabilis 在 TSIA 呈 K/A，並產生 H2S。\n❌ (D) Citrobacter freundii 可呈 K/A 並產生 H2S。\n📚 出處：臨床微生物學「TSIA 在三類腸內菌之判讀」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
   },
   {
    "n": 36,
@@ -825,7 +825,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "太早判讀"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Agar 厚度太厚會使抗生素擴散較慢，抑菌環變大或擴散不足反而可能造成 false resistant，而非 false susceptible，故選 A。\n❌ (B) 種菌量太少時抑菌環偏大，容易造成 false susceptible，為常見誤判原因。\n❌ (C) Agar 厚度太薄使抗生素擴散更快，抑菌環偏大，可能造成 false susceptible。\n❌ (D) 太早判讀時抑菌環尚未穩定或菌未長出，容易誤判為 susceptible。\n📚 出處：臨床微生物學「藥敏試驗之誤差來源」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Antimicrobial Susceptibility Testing 章節。"
+   "exp": "✅ (A) 說明：Agar 厚度太厚會使抗生素往深處擴散、水平方向濃度降低，抑菌環變小，可能造成 false resistant，而非 false susceptible，故選 A。\n❌ (B) 種菌量太少時抑菌環偏大，容易造成 false susceptible，為常見誤判原因。\n❌ (C) Agar 厚度太薄使抗生素水平擴散的濃度較高，抑菌環偏大，可能造成 false susceptible。\n❌ (D) 太早判讀時抑菌環尚未穩定或菌未長出，容易誤判為 susceptible。\n📚 出處：臨床微生物學「藥敏試驗之誤差來源」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Antimicrobial Susceptibility Testing 章節。"
   },
   {
    "n": 59,
@@ -853,7 +853,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "Cysteine protease"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Ambler class C β-lactamase 又稱 cephalosporinase（AmpC 酶），主要水解 cephalosporins，對 cephamycins 及第三代頭孢黴素具活性，可被 cloxacillin 等抑制。\n❌ (A) Serine protease 為 class A、C、D 之共同催化特性，非 class C 特徵描述重點。\n❌ (C) Metalloenzymes 為 class B（metallo-β-lactamase）之特徵，需鋅離子。\n❌ (D) Cysteine protease 並非 β-lactamase 分類中之特徵。\n📚 出處：臨床微生物學「Ambler class 分類 β-lactamase」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Antimicrobial Resistance 章節。"
+   "exp": "✅ (B) 說明：Ambler class C β-lactamase 又稱 cephalosporinase（AmpC 酶），主要水解 cephalosporins，對 cephamycins 及第三代頭孢黴素具活性，可被 cloxacillin 等抑制。\n❌ (A) Serine protease 是分解蛋白質的酵素；class A、C、D 的共同點是活性部位含 serine 的 β-lactamase，並非 protease。\n❌ (C) Metalloenzymes 為 class B（metallo-β-lactamase）之特徵，需鋅離子。\n❌ (D) Cysteine protease 並非 β-lactamase 分類中之特徵。\n📚 出處：臨床微生物學「Ambler class 分類 β-lactamase」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Antimicrobial Resistance 章節。"
   },
   {
    "n": 61,
@@ -937,7 +937,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "促進發酵"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Cornmeal agar 加 Tween 80 可促進 Candida 產生偽菌絲與厚膜孢子（chlamydospore），Tween 80 為界面活性劑，能降低表面張力使菌絲生長較不明顯、便於觀察，主要用於觀察偽菌絲生成型態。\n❌ (A) 說明：色素生成並非 Tween 80 的用途，菌落顏色須在其他呈色培養基觀察。\n❌ (C) 說明：氣體生成以 Durham tube 等試驗檢測，與 Tween 80 無關。\n❌ (D) 說明：促進發酵非其功能，Tween 80 不影響醣類發酵。\n📚 出處：臨床微生物學「黴菌鑑定培養基」章節，Cornmeal agar with Tween 80 之原理。"
+   "exp": "✅ (B) 說明：Cornmeal agar 加 Tween 80 可促進 Candida 產生偽菌絲與厚膜孢子（chlamydospore），Tween 80 為界面活性劑，能降低表面張力，促進偽菌絲與孢子形成、便於觀察，主要用於觀察偽菌絲生成型態。\n❌ (A) 說明：色素生成並非 Tween 80 的用途，菌落顏色須在其他呈色培養基觀察。\n❌ (C) 說明：氣體生成以 Durham tube 等試驗檢測，與 Tween 80 無關。\n❌ (D) 說明：促進發酵非其功能，Tween 80 不影響醣類發酵。\n📚 出處：臨床微生物學「黴菌鑑定培養基」章節，Cornmeal agar with Tween 80 之原理。"
   },
   {
    "n": 67,
@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "所產生的毒素作用在 T cell"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：蜂蜜中常含 Clostridium botulinum 孢子，嬰兒腸道菌叢未成熟，孢子萌芽產毒可致 infant botulism，故不可餵一歲以下嬰兒蜂蜜。\n❌ (A) 說明：末端內孢子非 C. botulinum 的專一特徵，其他 Clostridium 亦可見，無法據以區分。\n❌ (C) 說明：C. botulinum 產生的是 botulinum toxin（肉毒桿菌毒素），非 tetanus toxin。\n❌ (D) 說明：Botulinum toxin 作用於周邊膽鹼性神經末梢，抑制 acetylcholine 釋放，非作用於 T cell。\n📚 出處：臨床微生物學「Clostridium botulinum 與肉毒桿菌中毒」章節，infant botulism 與蜂蜜之關聯。"
+   "exp": "✅ (B) 說明：蜂蜜中常含 Clostridium botulinum 孢子，嬰兒腸道菌叢未成熟，孢子萌芽產毒可致 infant botulism，故不可餵一歲以下嬰兒蜂蜜。\n❌ (A) 說明：C. botulinum 的內孢子位於次末端（subterminal），末端內孢子為 C. tetani 等的特徵，敘述錯誤。\n❌ (C) 說明：C. botulinum 產生的是 botulinum toxin（肉毒桿菌毒素），非 tetanus toxin。\n❌ (D) 說明：Botulinum toxin 作用於周邊膽鹼性神經末梢，抑制 acetylcholine 釋放，非作用於 T cell。\n📚 出處：臨床微生物學「Clostridium botulinum 與肉毒桿菌中毒」章節，infant botulism 與蜂蜜之關聯。"
   },
   {
    "n": 75,

@@ -746,7 +746,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent5'] = {
     "鞍形（saddle）"
    ],
    "a": 2,
-   "exp": "✅ (C) 卵圓形橋體嵌入牙嵴上預備好的凹窩內，外觀彷彿牙齒從牙齦長出，是上顎前牙區美觀與清潔兼顧的最佳設計。\n❌ (A) 改良式嵴疊式是後牙區的標準設計，前牙區美觀不及卵圓形。\n❌ (B) 圓錐形適用於下顎後牙的窄嵴。\n❌ (D) 鞍形橋體完全騎在牙嵴上，無法清潔，早已不建議使用。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics，橋體設計章節"
+   "exp": "✅ (C) 卵圓形橋體嵌入牙嵴上預備好的凹窩內，外觀彷彿牙齒從牙齦長出，是上顎前牙區美觀與清潔兼顧的最佳設計。\n❌ (A) 改良式嵴疊式也常用於前牙等重視美觀的區域，但它只是貼靠在牙嵴的唇側，從牙齦長出的自然感不及卵圓形。\n❌ (B) 圓錐形適用於下顎後牙的窄嵴。\n❌ (D) 鞍形橋體完全騎在牙嵴上，無法清潔，早已不建議使用。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics，橋體設計章節"
   },
   {
    "n": 53,
@@ -1040,7 +1040,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent5'] = {
     "下顎頰側咬頭的頰側斜面（buccal incline of mandibular buccal cusps）碰觸上顎頰側咬頭的顎側斜面（palatal incline of maxillary buccal cusps）"
    ],
    "a": 3,
-   "exp": "✅ (D) 左側側突時左側是工作側，接觸發生在「下顎頰側咬頭的頰側（外）斜面」與「上顎頰側咬頭的腭側（內）斜面」之間。\n❌ (A) 這組斜面在中心位時接觸，不是工作側的側方接觸。\n❌ (B) 斜面的組合不成立。\n❌ (C) 這是平衡側（非工作側）可能發生干擾的接觸組合。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion，偏心接觸章節"
+   "exp": "✅ (D) 左側側突時左側是工作側，接觸發生在「下顎頰側咬頭的頰側（外）斜面」與「上顎頰側咬頭的腭側（內）斜面」之間。\n❌ (A) 上顎顎側咬頭的顎側斜面朝向腭側（外斜面），不會與下顎頰側咬頭的舌側斜面相對，不是工作側的接觸組合。\n❌ (B) 斜面的組合不成立。\n❌ (C) 上顎顎側咬頭的顎側斜面是外斜面，不會碰到下顎頰側咬頭；平衡側（非工作側）的接觸組合是下顎頰側咬頭的舌側斜面對上顎顎側咬頭的頰側斜面，也不是這一組。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion，偏心接觸章節"
   },
   {
    "n": 74,

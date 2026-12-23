@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
     "在BAP表面接種後，穿刺數下，放CO₂培養箱"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：S. aureus 產生 β-溶血素，與鏈球菌 streptolysin O 作用產生 CAMP-like 協同溶血，並非使溶血消失；欲觀察明顯溶血不需此接種，故此操作無法「使…發揮明顯溶血」的比較下最不符。實務上為測試 S. aureus 與 streptolysin O 之交互作用（如 CAMP test）。(C) 為標準 CAMP test 陽性表現，非「無法發揮」。\n❌ (A) streptolysin O 為氧敏感，厭氧培養可增進溶血。\n❌ (B) 混合倒入 pour plate 可減少氧氣接觸，利於溶血表現。\n❌ (D) 穿刺接種可深入培養基低氧處，增強溶血。\n📚 出處：臨床微生物學「Streptolysin O 為氧不穩定；CAMP test 原理」。"
+   "exp": "✅ (C) 說明：streptolysin O 遇氧即失去活性，須在低氧環境才能表現溶血。在 BAP 表面接種後再劃線接種 S. aureus，菌落仍暴露於空氣中，並未隔絕氧氣，故無法使 streptolysin O 發揮明顯溶血，選 (C)。劃線接種 S. aureus 是 CAMP test 的做法，利用的是其 β-溶血素與 B 群鏈球菌 CAMP factor 的協同溶血，與 streptolysin O 無關。\n❌ (A) streptolysin O 為氧敏感，厭氧培養可增進溶血。\n❌ (B) 混合倒入 pour plate 可減少氧氣接觸，利於溶血表現。\n❌ (D) 穿刺接種可深入培養基低氧處，增強溶血。\n📚 出處：臨床微生物學「Streptolysin O 為氧不穩定；CAMP test 原理」。"
   },
   {
    "n": 12,
@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
     "測試菌與3% KOH混合，觀察是否會產生黏絲"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：革蘭氏陽性球菌觸酶試驗若結果不明確，可測 benzidine test 或 porphyrin test，兩者偵測細胞色素相關酵素，區分 Micrococcus（陽性）與 Staphylococcus／Streptococcus（陰性），故選 (B)。\n❌ (A) Vancomycin 感受性無法確認觸酶結果。\n❌ (C) Modified oxidase test 用於區分 Micrococcus 與 Staphylococcus，但非「確認觸酶不確定」之首選。\n❌ (D) 3% KOH 黏絲試驗用於革蘭氏染色品管，非觸酶確認。\n📚 出處：臨床微生物學「Catalase 不確定時之確認：benzidine、porphyrin test」。"
+   "exp": "✅ (B) 說明：革蘭氏陽性球菌觸酶試驗若結果不明確，可測 benzidine test 或 porphyrin test，兩者分別偵測細胞色素（含血基質）與血基質合成途徑的產物；觸酶陽性的 Staphylococcus、Micrococcus 為陽性，觸酶陰性的 Streptococcus、Enterococcus 為陰性，故選 (B)。\n❌ (A) Vancomycin 感受性無法確認觸酶結果。\n❌ (C) Modified oxidase test 用於區分 Micrococcus 與 Staphylococcus，但非「確認觸酶不確定」之首選。\n❌ (D) 3% KOH 黏絲試驗用於革蘭氏染色品管，非觸酶確認。\n📚 出處：臨床微生物學「Catalase 不確定時之確認：benzidine、porphyrin test」。"
   },
   {
    "n": 19,
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
     "Vibrio spp."
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Salmonella 在 XLD agar 上發酵木糖產酸使菌落變紅，且因產生 H2S 與含鐵指示劑作用，菌落中心呈黑色，符合題述紅色菌落中心帶黑。\n❌ (A) Escherichia spp. 在 XLD 上發酵乳糖、蔗糖與木糖，菌落呈黃色，不產 H2S。\n❌ (C) Shigella spp. 在 XLD 上呈紅色但通常不產 H2S，中心不變黑。\n❌ (D) Vibrio spp. 非 XLD 之主要分離對象，其菌落表現與題述不符。\n📚 出處：臨床微生物學「XLD agar 菌落判讀」章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
+   "exp": "✅ (B) 說明：Salmonella 在 XLD agar 上先發酵少量木糖產酸，木糖用盡後再使離胺酸脫羧（lysine decarboxylase 陽性）產鹼，使 phenol red 指示劑回復紅色，故菌落呈紅色；又因產生 H2S 與培養基中的鐵鹽作用形成黑色硫化亞鐵，菌落中心呈黑色，符合題述紅色菌落中心帶黑。\n❌ (A) Escherichia spp. 在 XLD 上發酵乳糖、蔗糖與木糖，菌落呈黃色，不產 H2S。\n❌ (C) Shigella spp. 在 XLD 上呈紅色但通常不產 H2S，中心不變黑。\n❌ (D) Vibrio spp. 非 XLD 之主要分離對象，其菌落表現與題述不符。\n📚 出處：臨床微生物學「XLD agar 菌落判讀」章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
   },
   {
    "n": 37,
@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
     "Tetracycline"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Neisseria cinerea 對 colistin 具抗性，而 Neisseria gonorrhoeae 對 colistin 具感受性，故可用 colistin 感受性試驗區分兩者。\n❌ (B) 兩者對 penicillin 之感受性變異大，無法可靠區分。\n❌ (C) Streptomycin 非區分 Neisseria 菌種的常規試驗。\n❌ (D) Tetracycline 亦無法作為此二菌種之鑑別依據。\n📚 出處：臨床微生物學「Neisseria 菌種鑑別」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Neisseria 章節。"
+   "exp": "✅ (A) 說明：Neisseria cinerea 對 colistin 具感受性，而 Neisseria gonorrhoeae 對 colistin 具抗性（故能在含 colistin 的 Thayer-Martin 等選擇性培養基上生長），故可用 colistin 感受性試驗區分兩者。\n❌ (B) 兩者對 penicillin 之感受性變異大，無法可靠區分。\n❌ (C) Streptomycin 非區分 Neisseria 菌種的常規試驗。\n❌ (D) Tetracycline 亦無法作為此二菌種之鑑別依據。\n📚 出處：臨床微生物學「Neisseria 菌種鑑別」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Neisseria 章節。"
   },
   {
    "n": 46,
@@ -811,7 +811,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
     "無法穿透胞外膜"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：萬古黴素（vancomycin）分子量大，無法穿透革蘭氏陰性菌的外膜（outer membrane），故大部分革蘭氏陰性菌天生具抗性。\n❌ (A) 萬古黴素水解酶產生為部分抗藥菌（如 VRE）之機制，非革蘭氏陰性菌主要抗性原因。\n❌ (B) 核糖體結合位突變非萬古黴素抗性機制（萬古黴素作用於細胞壁）。\n❌ (C) PBP 突變為 β-lactam 類抗藥機制（如 MRSA、S. pneumoniae），非萬古黴素。\n📚 出處：臨床微生物學與藥理學「Vancomycin 抗菌範圍與抗藥機制」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Antimicrobial resistance 章節。"
+   "exp": "✅ (D) 說明：萬古黴素（vancomycin）分子量大，無法穿透革蘭氏陰性菌的外膜（outer membrane），故大部分革蘭氏陰性菌天生具抗性。\n❌ (A) 細菌並非靠水解萬古黴素產生抗藥性；VRE 的機制是 van 基因使肽聚醣前驅物末端的 D-Ala-D-Ala 改變為 D-Ala-D-Lac 或 D-Ala-D-Ser，使萬古黴素結合力下降，也不是革蘭氏陰性菌的主要抗性原因。\n❌ (B) 核糖體結合位突變非萬古黴素抗性機制（萬古黴素作用於細胞壁）。\n❌ (C) PBP 突變為 β-lactam 類抗藥機制（如 MRSA、S. pneumoniae），非萬古黴素。\n📚 出處：臨床微生物學與藥理學「Vancomycin 抗菌範圍與抗藥機制」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Antimicrobial resistance 章節。"
   },
   {
    "n": 58,

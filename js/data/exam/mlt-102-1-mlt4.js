@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
     "一個月內"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：超急性排斥（hyperacute rejection）由受贈者體內既存抗體（如抗 ABO、抗 HLA 抗體）與移植器官血管內皮結合，活化補體，於血管接通後數分鐘至數小時內發生，故選「幾分鐘以內」。\n❌ (B) 2～5 天為急性排斥（acute rejection）的時間範圍。\n❌ (C) 7～21 天亦屬急性排斥，非超急性。\n❌ (D) 一個月內為慢性排斥（chronic rejection）的起始或急性排斥後期，非超急性。\n📚 出處：移植免疫學——超急性、急性、慢性排斥之時間與機轉分類；Janeway's Immunobiology 移植章節。"
+   "exp": "✅ (A) 說明：超急性排斥（hyperacute rejection）由受贈者體內既存抗體（如抗 ABO、抗 HLA 抗體）與移植器官血管內皮結合，活化補體，於血管接通後數分鐘至數小時內發生，故選「幾分鐘以內」。\n❌ (B) 2～5 天為急性排斥（acute rejection）的時間範圍。\n❌ (C) 7～21 天亦屬急性排斥，非超急性。\n❌ (D) 一個月內仍屬急性排斥的時間範圍，非超急性；慢性排斥（chronic rejection）則在移植後數月至數年才發生。\n📚 出處：移植免疫學——超急性、急性、慢性排斥之時間與機轉分類；Janeway's Immunobiology 移植章節。"
   },
   {
    "n": 29,
@@ -825,7 +825,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
     "Cowdry inclusion body"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：人類巨細胞病毒感染之細胞會明顯腫大，核內出現巨大嗜鹼性包涵體並周圍環繞亮暈，外觀如貓頭鷹眼（owl's eye），為 CMV 之典型細胞病變。\n❌ (B) Guarnieri inclusion bodies 見於天花／痘病毒感染。\n❌ (C) Negri bodies 為狂犬病毒感染之細胞質包涵體。\n❌ (D) Cowdry inclusion body 是痘病毒等核內包涵體的通稱，CMV 的特徵名稱為 owl's eye。\n📚 出處：Murray Medical Microbiology 病毒學章節 Cytomegalovirus 細胞病變；臨床病毒檢驗學病毒感染之包涵體特徵。"
+   "exp": "✅ (A) 說明：人類巨細胞病毒感染之細胞會明顯腫大，核內出現巨大嗜鹼性包涵體並周圍環繞亮暈，外觀如貓頭鷹眼（owl's eye），為 CMV 之典型細胞病變。\n❌ (B) Guarnieri inclusion bodies 見於天花／痘病毒感染。\n❌ (C) Negri bodies 為狂犬病毒感染之細胞質包涵體。\n❌ (D) Cowdry inclusion body（Cowdry type A）為核內嗜酸性包涵體，典型見於單純疱疹病毒（HSV）與水痘帶狀疱疹病毒（VZV）感染，CMV 的特徵名稱為 owl's eye。\n📚 出處：Murray Medical Microbiology 病毒學章節 Cytomegalovirus 細胞病變；臨床病毒檢驗學病毒感染之包涵體特徵。"
   },
   {
    "n": 59,
@@ -895,7 +895,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
     "Hepatitis E virus"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：B 型肝炎病毒（HBV）屬 Hepadnaviridae，基因體為部分雙股、環狀 DNA（relaxed circular DNA），複製時經反轉錄產生 RNA 中間體，是唯一以 DNA 為基因體的肝炎病毒。\n❌ (A) Hepatitis A virus 屬 Picornaviridae，基因體為單股正極性 RNA。\n❌ (C) Hepatitis C virus 屬 Flaviviridae，基因體為單股正極性 RNA。\n❌ (D) Hepatitis E virus 基因體為單股正極性 RNA（Hepeviridae）。\n📚 出處：Murray Medical Microbiology 病毒學章節 Hepatitis viruses；Harrison's Principles of Internal Medicine 病毒性肝炎章節。"
+   "exp": "✅ (B) 說明：B 型肝炎病毒（HBV）屬 Hepadnaviridae，基因體為部分雙股、環狀 DNA（relaxed circular DNA），複製時先轉錄出 RNA 中間體（pregenomic RNA），再由病毒聚合酶反轉錄成 DNA，是唯一以 DNA 為基因體的肝炎病毒。\n❌ (A) Hepatitis A virus 屬 Picornaviridae，基因體為單股正極性 RNA。\n❌ (C) Hepatitis C virus 屬 Flaviviridae，基因體為單股正極性 RNA。\n❌ (D) Hepatitis E virus 基因體為單股正極性 RNA（Hepeviridae）。\n📚 出處：Murray Medical Microbiology 病毒學章節 Hepatitis viruses；Harrison's Principles of Internal Medicine 病毒性肝炎章節。"
   },
   {
    "n": 64,
@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
     "以酵素免疫分析法檢測抗體可分辨出第一型及第二型"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：HTLV-1 與成人 T 細胞白血病（ATL）及熱帶痙攣性下身麻痺相關；HTLV-2 與毛細胞白血病等關聯較弱，並非 ATL 的主要病原，故敘述錯誤。\n❌ (A) HTLV 屬 Retroviridae（Deltaretrovirus 屬），含單股正極性 RNA 與反轉錄酶。\n❌ (B) HTLV 為反轉錄病毒，帶有 reverse transcriptase，可將 RNA 反轉錄為 DNA 並整合至宿主基因體。\n❌ (D) 以酵素免疫分析法（EIA）檢測抗體可初步篩檢，但無法區分 HTLV-1 與 HTLV-2，須以 Western blot 或核酸分析確認型別，故選項亦不盡正確。\n📚 出處：Murray Medical Microbiology Retroviridae 章節；CDC HTLV 檢驗指引。"
+   "exp": "✅ (C) 說明：HTLV-1 與成人 T 細胞白血病（ATL）及熱帶痙攣性下身麻痺相關；HTLV-2 與毛細胞白血病等關聯較弱，並非 ATL 的主要病原，故敘述錯誤。\n❌ (A) HTLV 屬 Retroviridae（Deltaretrovirus 屬），含單股正極性 RNA 與反轉錄酶。\n❌ (B) HTLV 為反轉錄病毒，帶有 reverse transcriptase，可將 RNA 反轉錄為 DNA 並整合至宿主基因體。\n❌ (D) 酵素免疫分析法（EIA）若採用型別專一性抗原（重組蛋白或合成胜肽），可分辨 HTLV-1 與 HTLV-2 抗體，敘述正確；一般篩檢用試劑因兩型抗原交叉反應，陽性時常再以 Western blot 或核酸分析確認型別。\n📚 出處：Murray Medical Microbiology Retroviridae 章節；CDC HTLV 檢驗指引。"
   },
   {
    "n": 70,

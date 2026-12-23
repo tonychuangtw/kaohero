@@ -209,7 +209,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt1'] = {
     "下橫膈膜動脈血管"
    ],
    "a": 2,
-   "exp": "✅ (C) 橫膈膜主動脈裂孔（aortic hiatus）位於 T12 高度，通過主動脈、胸管（thoracic duct）與奇靜脈。\n❌ (A) 食道經食道裂孔（T10）通過。\n❌ (B) 迷走神經伴食道一同經食道裂孔通過。\n❌ (D) 下橫膈膜動脈伴下腔靜脈經腔靜脈孔（T8）區域，非主動脈裂孔。\n📚 出處：Gray's Anatomy for Students，橫膈膜裂孔；Moore's Clinically Oriented Anatomy，腹部"
+   "exp": "✅ (C) 橫膈膜主動脈裂孔（aortic hiatus）位於 T12 高度，通過主動脈、胸管（thoracic duct）與奇靜脈。\n❌ (A) 食道經食道裂孔（T10）通過。\n❌ (B) 迷走神經伴食道一同經食道裂孔通過。\n❌ (D) 下橫膈膜動脈多由腹主動脈在主動脈裂孔下方發出，分布於橫膈下表面，不穿過主動脈裂孔。\n📚 出處：Gray's Anatomy for Students，橫膈膜裂孔；Moore's Clinically Oriented Anatomy，腹部"
   },
   {
    "n": 15,
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt1'] = {
     "adenosine"
    ],
    "a": 3,
-   "exp": "✅ (D) 高能磷酸鍵存在於ATP、ADP、AMP的磷酸酐鍵中；腺苷（adenosine）不含磷酸基，故無高能磷酸鍵可釋放。\n❌ (A) ATP含兩個高能磷酸鍵，可釋放能量供生理反應。\n❌ (B) ADP仍含一個高能磷酸鍵，可再水解為AMP並釋能。\n❌ (C) AMP的磷酸酯鍵雖能量較低，仍屬可水解之磷酸鍵，屬廣義能量代謝中間物。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》能量代謝與ATP之構造（高能磷酸鍵）"
+   "exp": "✅ (D) 高能磷酸鍵是磷酸基之間的磷酸酐鍵，ATP有兩個、ADP有一個；AMP只剩一個以磷酸酯鍵相連的磷酸基；腺苷（adenosine）則完全不含磷酸基，沒有任何磷酸鍵可釋放，故為最符合的答案。\n❌ (A) ATP含兩個高能磷酸鍵，可釋放能量供生理反應。\n❌ (B) ADP仍含一個高能磷酸鍵，可再水解為AMP並釋能。\n❌ (C) AMP的磷酸酯鍵雖能量較低，仍屬可水解之磷酸鍵，屬廣義能量代謝中間物。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》能量代謝與ATP之構造（高能磷酸鍵）"
   },
   {
    "n": 37,
@@ -672,7 +672,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt1'] = {
     "肩關節的位置（屈曲或伸直）"
    ],
    "a": 2,
-   "exp": "✅ (C) 手腕屈伸位置對肘關節活動度影響甚微，非主要限制因子。\n❌ (A) 主動與被動動作形式會明顯影響關節活動度。\n❌ (B) 前臂旋前或旋後會改變尺橈骨關係，影響肘活動。\n❌ (D) 肩關節位置改變肱骨旋轉會顯著影響肘活動度。\n📚 出處：Norkin & Levangie《Joint Structure and Function》肘關節章節"
+   "exp": "✅ (C) 手腕屈伸位置對肘關節活動度影響甚微，非主要限制因子。\n❌ (A) 主動與被動動作形式會明顯影響關節活動度。\n❌ (B) 前臂旋前或旋後會改變尺橈骨關係，影響肘活動。\n❌ (D) 肱二頭肌與肱三頭肌長頭跨越肩、肘兩關節，肩關節屈曲或伸直會改變其被動張力，因而影響肘活動度。\n📚 出處：Norkin & Levangie《Joint Structure and Function》肘關節章節"
   },
   {
    "n": 48,
@@ -827,7 +827,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt1'] = {
     "第二蹠骨（2nd metatarsal）下方有一條強壯的Lisfranc氏韌帶，連結到後方的內側楔狀骨（medial cuneiform）以提供此關節被動穩定性"
    ],
    "a": 3,
-   "exp": "✅ (D) 第二蹠骨底部有強壯的 Lisfranc 韌帶連至內側楔狀骨，提供跗蹠關節的被動穩定性，敘述正確。\n❌ (A) Chopart 氏關節指的是距下與距舟、跟骰關節，非跗蹠關節。\n❌ (B) 第二、三蹠骨活動範圍反而較小。\n❌ (C) 第二蹠骨而非第三蹠骨嵌入楔狀骨形成鎖匙結構。\n📚 出處：Neumann《Kinesiology of the Musculoskeletal System》足部關節章節"
+   "exp": "✅ (D) 第二蹠骨底部有強壯的 Lisfranc 韌帶連至內側楔狀骨，提供跗蹠關節的被動穩定性，敘述正確。\n❌ (A) Chopart 氏關節指的是橫跗關節，由距舟關節與跟骰關節組成；跗蹠關節又稱 Lisfranc 氏關節。\n❌ (B) 第二、三蹠骨活動範圍反而較小。\n❌ (C) 第二蹠骨而非第三蹠骨嵌入楔狀骨形成鎖匙結構。\n📚 出處：Neumann《Kinesiology of the Musculoskeletal System》足部關節章節"
   },
   {
    "n": 59,
@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt1'] = {
     "②①④③"
    ],
    "a": 2,
-   "exp": "✅ (C) 研究顯示椎間盤壓力由大至小為：椅背垂直①＞椅背垂直加腰靠③＞椅背後仰110度②＞後仰加腰靠④，故順序為①③②④。\n❌ (A) 未考慮腰靠與後仰降低壓力的效果。\n❌ (B) 完全顛倒的順序。\n❌ (D) ②置前並不符合實際壓力大小順序。\n📚 出處：Nachemson 腰椎椎間盤壓力研究；McKenzie 腰椎力學文獻"
+   "exp": "✅ (C) 研究顯示椎間盤壓力由大至小為：椅背垂直①＞椅背垂直加腰靠③＞椅背後仰110度②＞後仰加腰靠④，故順序為①③②④。\n❌ (A) 未考慮腰靠與後仰降低壓力的效果。\n❌ (B) 把椅背後仰的②④排在椅背垂直的①③之前，但後仰時部分體重由椅背承擔，壓力應較小。\n❌ (D) ②置前並不符合實際壓力大小順序。\n📚 出處：Nachemson 腰椎椎間盤壓力研究；McKenzie 腰椎力學文獻"
   },
   {
    "n": 61,
@@ -897,7 +897,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt1'] = {
     "背肌鬆弛無力"
    ],
    "a": 1,
-   "exp": "✅ (B) 立姿體前彎時若大腿後肌群（hamstrings）緊繃，因骨盆後傾受限會使動作改由腰椎大幅彎曲代償，故腰椎屈曲角度大而髖屈曲不足。\n❌ (A) 髖屈肌無力不會造成體前彎時髖屈曲不足而腰椎過度彎曲。\n❌ (C) 髂脛束緊繃主要影響髖外展與膝動作，非體前彎受限主因。\n❌ (D) 背肌鬆弛無力會使軀幹前彎更依賴韌帶，但典型代償模式是腿後肌緊繃。\n📚 出處：Kendall's Muscles: Testing and Function，腿後肌緊繃與腰椎骨盆節律（lumbopelvic rhythm）"
+   "exp": "✅ (B) 立姿體前彎時若大腿後肌群（hamstrings）緊繃，會拉住坐骨粗隆，使骨盆前傾（髖屈曲）受限，動作改由腰椎大幅彎曲代償，故腰椎屈曲角度大而髖屈曲不足。\n❌ (A) 髖屈肌無力不會造成體前彎時髖屈曲不足而腰椎過度彎曲。\n❌ (C) 髂脛束緊繃主要影響髖外展與膝動作，非體前彎受限主因。\n❌ (D) 背肌鬆弛無力會使軀幹前彎更依賴韌帶，但典型代償模式是腿後肌緊繃。\n📚 出處：Kendall's Muscles: Testing and Function，腿後肌緊繃與腰椎骨盆節律（lumbopelvic rhythm）"
   },
   {
    "n": 64,

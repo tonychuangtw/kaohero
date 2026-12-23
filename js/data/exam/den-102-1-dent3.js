@@ -574,7 +574,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent3'] = {
     "牙齦緣削修器（gingival margin trimmer）"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤在此。四位數式的第一個數字 12 代表刀刃寬度為「1.2 mm」（以十分之一毫米為單位），不是 12.5 mm。\n❌ (B) 正確。第三個數字 7 代表刀刃長度 7 mm。\n❌ (C) 正確。第四個數字 14 是刀刃與柄的夾角（百分度）。\n❌ (D) 正確。有四個數字（含第二個角度數字 100）的正是牙齦緣削修器。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，手用器械命名章節",
+   "exp": "✅ (A) 錯誤在此。四位數式的第一個數字 12½ 代表刀刃寬度為「1.25 mm」（以十分之一毫米為單位），不是 12.5 mm。\n❌ (B) 正確。第三個數字 7 代表刀刃長度 7 mm。\n❌ (C) 正確。第四個數字 14 是刀刃與柄的夾角（百分度）。\n❌ (D) 正確。有四個數字（含第二個角度數字 100）的正是牙齦緣削修器。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，手用器械命名章節",
    "fig": "img/q/102020_302_33_40.webp"
   },
   {
