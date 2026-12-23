@@ -633,7 +633,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent4'] = {
    ],
    "a": 2,
    "fig": "img/q/115020_304_0204_44.webp",
-   "exp": "✅ (C) 箭頭所指為下顎角部骨折，骨折線由前上斜向後下。咀嚼肌與內翼肌所形成的吊帶會把後（近心）段向上拉，但在這個走向下，近心段會被遠心段擋住而無法向上位移，屬水平方向的 favorable fracture（①），所以不容易錯位（④）。\n❌ (A) ②unfavorable 與骨折線走向相反；且 unfavorable 的定義本來就是肌肉牽引會把斷端拉開，不可能同時是④不易錯位。\n❌ (B) ①判斷正確，但③錯誤：favorable fracture 的特點就是肌肉牽引反而讓兩斷端互相嵌合抵住，錯位不明顯。\n❌ (D) ②③皆與圖中所見不符，那是骨折線由前下斜向後上、近心段可被拉向上方時才會出現的情形。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Management of mandibular fractures：favorable and unfavorable fractures）。"
+   "exp": "✅ (C) 箭頭所指為下顎角部骨折，骨折線由後上斜向前下。咀嚼肌與內翼肌所形成的吊帶會把後（近心）段向上拉，但在這個走向下，近心段會被遠心段擋住而無法向上位移，屬水平方向的 favorable fracture（①），所以不容易錯位（④）。\n❌ (A) ②unfavorable 與骨折線走向相反；且 unfavorable 的定義本來就是肌肉牽引會把斷端拉開，不可能同時是④不易錯位。\n❌ (B) ①判斷正確，但③錯誤：favorable fracture 的特點就是肌肉牽引反而讓兩斷端互相嵌合抵住，錯位不明顯。\n❌ (D) ②③皆與圖中所見不符，那是骨折線由前上斜向後下、近心段可被拉向上方時才會出現的情形。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Management of mandibular fractures：favorable and unfavorable fractures）。"
   },
   {
    "n": 45,
@@ -1109,7 +1109,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent4'] = {
    ],
    "a": 3,
    "fig": "img/q/115020_304_0204_77.webp",
-   "exp": "✅ (D) 編號 4 位在下顎枝中段、與口咽氣道影重疊的位置，圖上畫成數顆散在的小顆粒。扁桃腺結石正是多發、大小不一的小鈣化點成簇重疊在下顎枝上，這個位置與「多發小點」的形態就是全景片辨認它的關鍵。\n❌ (A) 編號 1 落在上顎竇範圍內，代表竇內結石（antrolith）或竇腔鈣化，位置在上顎而非下顎枝。\n❌ (B) 編號 2 是自顱底向前下延伸的長條狀影，屬莖突過長／莖突舌骨韌帶鈣化，形態為長帶狀而非成簇小點。\n❌ (C) 編號 3 位於下顎角後下方的頸部軟組織，呈分節長條狀，屬頸部韌帶或血管壁一類的鈣化，位置遠低於扁桃腺窩。\n📚 出處：White & Pharoah, Oral Radiology, 8th ed.（Soft tissue calcifications：tonsilloliths）。"
+   "exp": "✅ (D) 編號 4 位在下顎枝中段、與口咽氣道影重疊的位置，圖上畫成數顆散在的小顆粒。扁桃腺結石正是多發、大小不一的小鈣化點成簇重疊在下顎枝上，這個位置與「多發小點」的形態就是全景片辨認它的關鍵。\n❌ (A) 編號 1 位於髁突與喙突之間的下顎切跡區，呈多個環狀小影，形態較符合靜脈石（phlebolith），位置也高於扁桃腺結石好發的下顎枝中段。\n❌ (B) 編號 2 是自顱底向前下延伸的長條狀影，屬莖突過長／莖突舌骨韌帶鈣化，形態為長帶狀而非成簇小點。\n❌ (C) 編號 3 位於下顎角後下方的頸部軟組織，呈分節長條狀，屬頸部韌帶或血管壁一類的鈣化，位置遠低於扁桃腺窩。\n📚 出處：White & Pharoah, Oral Radiology, 8th ed.（Soft tissue calcifications：tonsilloliths）。"
   },
   {
    "n": 78,

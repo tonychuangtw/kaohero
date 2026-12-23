@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
     "發育中斷（disruption）"
    ],
    "a": 3,
-   "exp": "✅ (D) 發育中斷（disruption）：發育中斷指原本正常發育的組織，因外來因素（如羊膜索帶壓迫、血管阻斷、感染）破壞而形成的缺陷；圖示的環狀縊痕與遠端截肢即羊膜索帶症候群的典型表現。\n❌ (A) 畸形（malformation）：指器官自胚胎發生之初即因內在因素而形成異常，如心室中隔缺損、唇顎裂。\n❌ (B) 發育不良（dysplasia）：指細胞在組織內的排列組織異常，如骨骼發育不良、血管瘤。\n❌ (C) 形變（deformation）：指正常形成的構造受外力（如羊水過少、子宮壓迫）擠壓而改變形狀，如馬蹄內翻足、斜頸，通常可逆。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，先天畸形的分類（malformation／deformation／disruption／dysplasia）；Jones《Smith's Recognizable Patterns of Human Malformation》第 8 版。",
+   "exp": "✅ (D) 發育中斷（disruption）：發育中斷指原本正常發育的組織，因外來因素（如羊膜索帶壓迫、血管阻斷、感染）破壞而形成的缺陷；圖中箭頭所指為附著於頭部的白色羊膜索帶，造成顱骨缺損合併腦組織膨出與顏面裂，即羊膜索帶症候群的表現。\n❌ (A) 畸形（malformation）：指器官自胚胎發生之初即因內在因素而形成異常，如心室中隔缺損、唇顎裂。\n❌ (B) 發育不良（dysplasia）：指細胞在組織內的排列組織異常，如骨骼發育不良、血管瘤。\n❌ (C) 形變（deformation）：指正常形成的構造受外力（如羊水過少、子宮壓迫）擠壓而改變形狀，如馬蹄內翻足、斜頸，通常可逆。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，先天畸形的分類（malformation／deformation／disruption／dysplasia）；Jones《Smith's Recognizable Patterns of Human Malformation》第 8 版。",
    "fig": "img/q/115070_302_0102_8.webp"
   },
   {

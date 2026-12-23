@@ -827,7 +827,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
     "脛前可壓凹陷的水腫（pretibial pitting edema）"
    ],
    "a": 3,
-   "exp": "✅ (D) 脛前可壓凹陷的水腫（不是葛雷夫氏症的特徵）：葛雷夫氏症的皮膚表現是「脛前黏液水腫」（pretibial myxedema），因黏多醣沉積而呈橘皮樣、非凹陷性的斑塊；可壓凹陷的水腫反而見於心衰竭、腎病症候群或甲狀腺功能低下。\n❌ (A) 甲狀腺機能亢進：正確，由刺激型抗 TSH 受體抗體所致。\n❌ (B) 眼病變：正確，是唯一會造成明顯凸眼的甲狀腺疾病。\n❌ (C) 甲狀腺腫：正確，典型為瀰漫性腫大並可聞及血管雜音。\n📚 出處：Williams《Textbook of Endocrinology》第 14 版，葛雷夫氏症章；ATA《Guidelines for Diagnosis and Management of Hyperthyroidism》。"
+   "exp": "✅ (D) 脛前可壓凹陷的水腫（不是葛雷夫氏症的特徵）：葛雷夫氏症的皮膚表現是「脛前黏液水腫」（pretibial myxedema），因黏多醣沉積而呈橘皮樣、非凹陷性的斑塊；可壓凹陷的水腫反而見於心衰竭、腎病症候群或肝硬化（甲狀腺功能低下的黏液水腫同樣是非凹陷性）。\n❌ (A) 甲狀腺機能亢進：正確，由刺激型抗 TSH 受體抗體所致。\n❌ (B) 眼病變：正確，是唯一會造成明顯凸眼的甲狀腺疾病。\n❌ (C) 甲狀腺腫：正確，典型為瀰漫性腫大並可聞及血管雜音。\n📚 出處：Williams《Textbook of Endocrinology》第 14 版，葛雷夫氏症章；ATA《Guidelines for Diagnosis and Management of Hyperthyroidism》。"
   },
   {
    "n": 59,

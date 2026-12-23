@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent3'] = {
     "4% Articaine, 1:200,000 epinephrine, 10 cartridges"
    ],
    "a": 1,
-   "exp": "✅ (B) 2% Lidocaine 每支 36 mg，成人最大劑量 500 mg（含腎上腺素）→ 約 13～14 支；但 1:50,000 的腎上腺素每支含 0.036 mg，健康成人腎上腺素上限 0.2 mg，換算約 5～8 支，因此以 8 支為限——限制因子是腎上腺素而不是麻藥本身。\n❌ (A) 1:100,000 每支腎上腺素 0.018 mg，13 支約 0.23 mg 已超過建議上限。\n❌ (C) 4% Articaine 每支 72 mg，成人上限約 500 mg，10 支已達 720 mg，超量。\n❌ (D) 同樣超過 articaine 的總量上限。\n📚 出處：Malamed, Handbook of Local Anesthesia, 7th ed.（Maximum recommended doses）。"
+   "exp": "✅ (B) 題目問的是「一般建議最大劑量（typical maximum dose）」，不是「最大容許劑量（maximum allowable dose）」。2% Lidocaine 每支 36 mg，含腎上腺素時成人最大容許劑量 500 mg，約 13 支；而一般建議最大劑量較保守，為 8 支。\n❌ (A) 13 支是 2% Lidocaine 的最大容許劑量，不是一般建議最大劑量，後者為 8 支。\n❌ (C) 4% Articaine 每支 72 mg，成人上限約 500 mg，約 7 支；10 支已達 720 mg，超量。\n❌ (D) 同樣超過 articaine 的總量上限。\n📚 出處：Cohen's Pathways of the Pulp, 12th ed.（Local anesthetics：maximum doses）；Malamed, Handbook of Local Anesthesia, 7th ed.（Maximum recommended doses）。"
   },
   {
    "n": 19,
@@ -914,7 +914,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent3'] = {
    ],
    "a": 3,
    "fig": "img/q/115020_304_0203_64.webp",
-   "exp": "✅ (D) 全口根尖片可見多處齒槽骨喪失已達根長中段至根尖三分之一、根分叉暴露，且齒列有多顆缺牙造成咬合單位喪失，符合 Stage IV（嚴重程度加上咀嚼功能障礙、因牙周病失牙 ≥5 顆）；病人 48 歲即有如此嚴重骨喪失（骨喪失百分比／年齡 >1.0），又每天抽菸 10 根（≥10 支／日為 Grade C 的修飾因子），故 Grade C；全口牙位皆有深囊袋與探測流血，受侵犯牙齒 >30% 屬 generalized。\n❌ (A) Stage III 適用於骨喪失達根中段以上但尚未造成咀嚼功能喪失、失牙 ≤4 顆者；本例失牙與功能喪失已達 Stage IV，且 Grade B 無法涵蓋每日 10 支菸與此年齡的快速進展。\n❌ (B) 分期判斷為 Stage IV 正確，但 Grade B 屬中度進展速率、吸菸 <10 支／日；本例抽菸量與骨喪失／年齡比值均落在 Grade C。\n❌ (C) 分級 Grade C 正確，但僅列 Stage III 低估了病情——影像顯示已有多顆缺牙與咬合崩壞，應升階至 Stage IV。\n📚 出處：2017 World Workshop 牙周病新分類（Periodontitis staging and grading：Stage IV 判準與 Grade C 修飾因子吸菸 ≥10 支／日）；Newman and Carranza's Clinical Periodontology, 13th ed.（Classification of periodontal diseases）。"
+   "exp": "✅ (D) 全口根尖片可見普遍且嚴重的齒槽骨喪失，多處達根長中段至根尖三分之一，下顎前牙尤其接近根尖；影像上並沒有大量缺牙，判為 Stage IV 的著眼點是剩餘骨支持嚴重不足，容易有牙齒動搖、移位與續發性咬合創傷而影響咀嚼功能，需要複雜的重建治療。病人 48 歲即有如此嚴重骨喪失（骨喪失百分比／年齡 >1.0），又每天抽菸 10 根（≥10 支／日為 Grade C 的修飾因子），故 Grade C；全口牙位皆有深囊袋與探測流血，受侵犯牙齒 >30% 屬 generalized。\n❌ (A) Stage III 的骨喪失同樣可達根長中段以上，但不需要因咀嚼功能障礙而做複雜重建；且 Grade B 無法涵蓋每日 10 支菸與此年齡的快速進展。\n❌ (B) 分期判斷為 Stage IV 正確，但 Grade B 屬中度進展速率、吸菸 <10 支／日；本例抽菸量與骨喪失／年齡比值均落在 Grade C。\n❌ (C) 分級 Grade C 正確，但僅列 Stage III 低估了全口骨支持嚴重喪失對咀嚼功能與重建需求的影響。\n📚 出處：2017 World Workshop 牙周病新分類（Periodontitis staging and grading：Stage IV 判準與 Grade C 修飾因子吸菸 ≥10 支／日）；Newman and Carranza's Clinical Periodontology, 13th ed.（Classification of periodontal diseases）。"
   },
   {
    "n": 65,

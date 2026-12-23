@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent6'] = {
     "在青春期時有很明顯的表現"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯的是這一個：首尾生長梯度是指「頭部先發育、越往腳越晚」——生長由頭往腳遞減，題目把方向說反了。\n❌ (B) 正確：不同組織（神經、骨骼、性腺）的生長曲線不同。\n❌ (C) 正確：顏面也遵循此梯度——腦顱先於臉，臉的上半先於下半（下顎最晚）。\n❌ (D) 正確：青春期時下顎的晚熟特徵最明顯。\n📚 出處：Proffit's Contemporary Orthodontics, 6th ed.（Concepts of growth：cephalocaudal gradient）。"
+   "exp": "✅ (A) 錯的是這一個：首尾生長梯度是指「頭部先發育、越往腳越晚」——出生後的生長量由頭往腳遞增，離頭越遠的部位長得越多、越久，題目把方向說反了。\n❌ (B) 正確：不同組織（神經、骨骼、性腺）的生長曲線不同。\n❌ (C) 正確：顏面也遵循此梯度——腦顱先於臉，臉的上半先於下半（下顎最晚）。\n❌ (D) 正確：青春期時下顎的晚熟特徵最明顯。\n📚 出處：Proffit's Contemporary Orthodontics, 6th ed.（Concepts of growth：cephalocaudal gradient）。"
   },
   {
    "n": 5,

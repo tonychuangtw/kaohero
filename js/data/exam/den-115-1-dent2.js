@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent2'] = {
     "銀（Ag）"
    ],
    "a": 3,
-   "exp": "✅ (D) ADA 定義的貴金屬（noble metal）只有八個元素：金、鉑、鈀、銠、釕、銥、鋨、錸。銀在口腔環境中會與硫化物反應變色，屬於「貴重金屬（precious）」但不是貴金屬。\n❌ (A) 鋨屬於貴金屬。\n❌ (B) 鈀是牙科合金常用的貴金屬。\n❌ (C) 銥也在名單中。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Dental casting alloys：ADA classification）。"
+   "exp": "✅ (D) ADA 定義的貴金屬（noble metal）只有七個元素：金、鉑、鈀、銠、釕、銥、鋨。銀在口腔環境中會與硫化物反應變色，屬於「貴重金屬（precious）」但不是貴金屬。\n❌ (A) 鋨屬於貴金屬。\n❌ (B) 鈀是牙科合金常用的貴金屬。\n❌ (C) 銥也在名單中。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Dental casting alloys：ADA classification）。"
   },
   {
    "n": 38,

@@ -489,7 +489,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
     "僅①④⑤"
    ],
    "a": 0,
-   "exp": "✅ (A) 五項都成立：雪鞋原則指義齒基底覆蓋面積愈大、單位面積壓力愈小；①②遠伸性的 Kennedy class Ⅰ 與 class Ⅱ 都有此問題，③一旦基底對軟組織覆蓋不足，壓力就集中在小範圍，④長期下來造成殘嵴加速吸收，⑤因此需要以修正模型印模技術對殘嵴再取一次功能性印模。\n❌ (B) ①③④正確，但漏掉了同樣會發生此問題的 Kennedy class Ⅰ 與後續的第二次印模處置。\n❌ (C) ②③⑤正確，卻把同屬遠伸性的 class Ⅱ 與殘嵴吸收的後果排除掉。\n❌ (D) 漏掉了「覆蓋不足」這個成因本身，也漏掉 class Ⅱ。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（Support for the distal extension base：snowshoe principle、altered cast impression）。"
+   "exp": "✅ (A) 五項都成立：雪鞋原則指義齒基底覆蓋面積愈大、單位面積壓力愈小；①②遠伸性的 Kennedy class Ⅰ 與 class Ⅱ 都有此問題，③一旦基底對軟組織覆蓋不足，壓力就集中在小範圍，④長期下來造成殘嵴加速吸收，⑤因此需要以修正模型印模技術對殘嵴再取一次功能性印模。\n❌ (B) ①③④正確，但漏掉了同樣會發生此問題的 Kennedy class Ⅰ 與後續的第二次印模處置。\n❌ (C) ②③⑤正確，卻把同屬遠伸性的 class Ⅱ 與殘嵴吸收的後果排除掉。\n❌ (D) 漏掉了「覆蓋不足」這個成因本身，也漏掉 class Ⅰ。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（Support for the distal extension base：snowshoe principle、altered cast impression）。"
   },
   {
    "n": 35,
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent5'] = {
    ],
    "a": 2,
    "fig": "img/q/115090_304_0305_74.webp",
-   "exp": "✅ (C) 矢狀面 Posselt 邊緣運動圖的後方邊緣（圖中 B→N→M 這條左側路徑）分成兩段：先是髁頭停在關節窩內只做單純鉸鏈旋轉（terminal hinge axis），開口約 20～25 mm 後才被迫加上前下方的滑動（translation）。N 正是位在後方邊緣上、旋轉段與滑動段的轉折點，因此代表「髁頭尚未移位（仍在關節窩內）時所能達到的最大開口位置」。\n❌ (A) B 位於包絡線最上方後端，是牙齒接觸時的最後退接觸位（RCP／CR），開口量幾乎為零，不是最大開口。\n❌ (B) E 只是標示包絡線內部的區域，並不落在後方邊緣的旋轉／滑動轉折點上，無法代表髁頭未移位的開口極限。\n❌ (D) M 是整個多面體的最下端，即最大開口位置，但此時髁頭已沿關節隆凸前下滑動而離開關節窩，並非「未移位」。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion（Posselt 矢狀面下顎邊緣運動：後方邊緣的旋轉期與滑動期）。"
+   "exp": "✅ (C) 矢狀面 Posselt 邊緣運動圖的後方邊緣（圖中 B→N→M 這條左側路徑）分成兩段：先是髁頭停在關節窩內只做單純鉸鏈旋轉（terminal hinge axis），開口約 20～25 mm 後才被迫加上前下方的滑動（translation）。N 正是位在後方邊緣上、旋轉段與滑動段的轉折點，因此代表「髁頭尚未移位（仍在關節窩內）時所能達到的最大開口位置」。\n❌ (A) B 位於包絡線最上方後端，是牙齒接觸時的最後退接觸位（RCP／CR），開口量幾乎為零，不是最大開口。\n❌ (B) E 是多面體上方牙齒接觸面的側方頂點，代表下顎側方運動的邊緣位置，並不落在後方邊緣的旋轉／滑動轉折點上，無法代表髁頭未移位的開口極限。\n❌ (D) M 是整個多面體的最下端，即最大開口位置，但此時髁頭已沿關節隆凸前下滑動而離開關節窩，並非「未移位」。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion（Posselt 矢狀面下顎邊緣運動：後方邊緣的旋轉期與滑動期）。"
   },
   {
    "n": 75,

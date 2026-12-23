@@ -715,7 +715,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt4'] = {
     "人胚胎肺細胞（MRC-5）不屬於此種細胞"
    ],
    "a": 2,
-   "exp": "✅ (C) 此敘述錯誤。初代細胞（primary cells）體外繼代培養能力有限，通常僅能繼代數次（約 2～5 次）即衰老死亡，並非可繼代 40～50 次；40～50 次為部分連續細胞株的特性。\n❌ (A) 敘述正確，猴子腎臟細胞（RhMK）屬初代細胞。\n❌ (B) 敘述正確，雞胚胎亦屬初代細胞來源。\n❌ (D) 敘述正確，MRC-5 為人類胚胎肺纖維母細胞株，屬連續細胞株而非初代細胞。\n📚 出處：細胞培養概論；初代細胞與連續細胞株之差異"
+   "exp": "✅ (C) 此敘述錯誤。初代細胞（primary cells）體外繼代培養能力有限，通常僅能繼代數次（約 2～5 次）即衰老死亡，並非可繼代 40～50 次；40～50 次為二倍體細胞株（diploid cell strain，如 MRC-5、WI-38）的特性，連續細胞株則可無限繼代。\n❌ (A) 敘述正確，猴子腎臟細胞（RhMK）屬初代細胞。\n❌ (B) 敘述正確，雞胚胎亦屬初代細胞來源。\n❌ (D) 敘述正確，MRC-5 為人類胚胎肺纖維母細胞，屬繼代次數有限的二倍體細胞株而非初代細胞。\n📚 出處：細胞培養概論；初代細胞與連續細胞株之差異"
   },
   {
    "n": 51,
@@ -1051,7 +1051,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt4'] = {
     "德國麻疹病毒（rubella virus）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Zika 病毒與登革病毒皆屬黃病毒科（Flaviviridae）黃病毒屬（Flavivirus），同屬關係正確。\n❌ (B) 說明：Chikungunya virus 屬披衣病毒科（Togaviridae）Alpha 病毒屬，不同屬。\n❌ (C) 說明：hantavirus 屬布尼亞病毒科（Bunyaviridae），分類不同。\n❌ (D) 說明：rubella virus 屬披衣病毒科 German 病毒屬，分類不同。\n📚 出處：Fields Virology 黃病毒章節；Flaviviridae 分類"
+   "exp": "✅ (A) 說明：Zika 病毒與登革病毒皆屬黃病毒科（Flaviviridae）黃病毒屬（Flavivirus），同屬關係正確。\n❌ (B) 說明：Chikungunya virus 屬披衣病毒科（Togaviridae）Alpha 病毒屬，不同屬。\n❌ (C) 說明：hantavirus 屬布尼亞病毒科（Bunyaviridae），分類不同。\n❌ (D) 說明：rubella virus 屬德國麻疹病毒屬（Rubivirus），傳統歸於披衣病毒科，現行分類改列 Matonaviridae，分類不同。\n📚 出處：Fields Virology 黃病毒章節；Flaviviridae 分類"
   },
   {
    "n": 75,

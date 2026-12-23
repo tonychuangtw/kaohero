@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "dCMP"
    ],
    "a": 1,
-   "exp": "✅ (B) 5,10-methylene THF 在 thymidylate synthase 催化下，將甲基轉移給 dUMP，生成 dTMP（並使 THF 變成 dihydrofolate）。此反應是 DNA 合成中唯一由葉酸衍生物直接提供甲基的步驟，也是葉酸缺乏造成 DNA 合成障礙的主因。\n❌ (A) dAMP 由 dIMP 經 adenylosuccinate 途徑生成，不涉及 5,10-methylene THF。\n❌ (C) dGMP 由 dIMP 氧化成 dXMP 後再胺化生成，與此甲基轉移無關。\n❌ (D) dCMP 由 dUMP 胺化生成，亦非此反應產物。\n📚 出處：Harper's Biochemistry 核苷酸代謝章節；thymidylate synthase 反應、dUMP→dTMP。"
+   "exp": "✅ (B) 5,10-methylene THF 在 thymidylate synthase 催化下，將甲基轉移給 dUMP，生成 dTMP（並使 THF 變成 dihydrofolate）。此反應是 DNA 合成中唯一由葉酸衍生物直接提供甲基的步驟，也是葉酸缺乏造成 DNA 合成障礙的主因。\n❌ (A) 腺嘌呤核苷酸由 IMP 經 adenylosuccinate 生成 AMP，再於 ADP 層級由 ribonucleotide reductase 還原成去氧型，不涉及 5,10-methylene THF 的甲基轉移。\n❌ (C) 鳥嘌呤核苷酸由 IMP 氧化成 XMP 後再胺化生成 GMP，再於 GDP 層級還原成去氧型，與此甲基轉移無關。\n❌ (D) 去氧胞苷酸來自 CDP 經 ribonucleotide reductase 還原成 dCDP；dCMP 可脫胺生成 dUMP，是此反應受質的來源之一，而非產物。\n📚 出處：Harper's Biochemistry 核苷酸代謝章節；thymidylate synthase 反應、dUMP→dTMP。"
   },
   {
    "n": 2,
@@ -83,7 +83,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "α鏈的第 26 個位置麩胺酸（glutamic acid）被纈胺酸（valine）取代"
    ],
    "a": 0,
-   "exp": "✅ (A) 鐮細胞貧血症源於 β-globin 基因點突變，使 β 鏈第 6 個胺基酸由麩胺酸（Glu）被纈胺酸（Val）取代（HbS, β6Glu→Val），帶電性改變使 Hb 於去氧時聚合。\n❌ (B) β 鏈第 26 位 Glu→Lys 是 HbE，屬不穩定血色素，不是鐮細胞。\n❌ (C) α 鏈第 6 位並非鐮細胞突變位置，α 鏈突變多造成海洋性貧血。\n❌ (D) α 鏈第 26 位突變屬 α 海洋性貧血相關變化（如 Hb Constant Spring 為終止密碼子突變），亦非鐮細胞。\n📚 出處：HbS 分子病理，β-globin 基因 codon 6 GAG→GTG 突變。"
+   "exp": "✅ (A) 鐮細胞貧血症源於 β-globin 基因點突變，使 β 鏈第 6 個胺基酸由麩胺酸（Glu）被纈胺酸（Val）取代（HbS, β6Glu→Val），帶電性改變使 Hb 於去氧時聚合。\n❌ (B) β 鏈第 26 位 Glu→Lys 是 HbE，屬不穩定血色素，不是鐮細胞。\n❌ (C) α 鏈第 6 位並非鐮細胞突變位置，α 鏈突變多造成海洋性貧血。\n❌ (D) 鐮細胞的突變在 β 鏈而非 α 鏈，α 鏈第 26 位並非其突變位置；第 26 位常被考的是 β 鏈的 HbE。\n📚 出處：HbS 分子病理，β-globin 基因 codon 6 GAG→GTG 突變。"
   },
   {
    "n": 6,
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "未滿周歲嬰兒，白血球總數 20.2×10⁹/L"
    ],
    "a": 0,
-   "exp": "✅ (A) 孕婦白血球總數的參考區間一般為 5.7～15.0×10⁹/L（可略高於非孕婦），28.2×10⁹/L 明顯過高，屬偏離參考區間，故選A。\n❌ (B) 成人白血球參考區間約 4.0～11.0×10⁹/L，5.2×10⁹/L 在正常範圍內。\n❌ (C) 成人嗜中性球參考區間約 2.0～7.0×10⁹/L，3.0×10⁹/L 屬正常。\n❌ (D) 未滿周歲嬰兒白血球參考區間可達 6.0～17.5×10⁹/L，20.2×10⁹/L 雖略高，但本題以孕婦明顯異常為主。\n📚 出處：Rodak's Hematology, 6th ed., Ch. 8 Reference intervals；Williams Hematology 之孕期血液變化章"
+   "exp": "✅ (A) 孕婦白血球總數的參考區間一般為 5.7～15.0×10⁹/L（可略高於非孕婦），28.2×10⁹/L 明顯過高，屬偏離參考區間，故選A。\n❌ (B) 成人白血球參考區間約 4.0～11.0×10⁹/L，5.2×10⁹/L 在正常範圍內。\n❌ (C) 成人嗜中性球參考區間約 2.0～7.0×10⁹/L，3.0×10⁹/L 屬正常。\n❌ (D) 嬰兒白血球數生理性偏高，新生兒參考區間約 9.0～30.0×10⁹/L，之後逐漸下降，接近 1 歲時約 6.0～17.5×10⁹/L；20.2×10⁹/L 在未滿周歲嬰兒仍可落在參考區間內。\n📚 出處：Rodak's Hematology, 6th ed., Ch. 8 Reference intervals；Williams Hematology 之孕期血液變化章"
   },
   {
    "n": 43,
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "factor Va"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：呈色法測 FVIII 活性通常以 FIXa、thrombin 先活化 FVIII，再配合 FX、磷脂與鈣，使 FX 活化後切割呈色受質；FVa 為後續凝血共同路徑之輔因子，不需外加，故 D 不包括。\n❌ (A) factor IXa 用於活化 FVIII 並形成 tenase 複合物，必須含。\n❌ (B) factor X 為 tenase 複合物之受質，必須含。\n❌ (C) thrombin 微量用於活化 FVIII，必須含。\n📚 出處：臨床血液學血庫學「凝血因子活性測定（chromogenic assay）」章節。"
+   "exp": "✅ (D) 說明：呈色法測 FVIII 活性通常先以微量 thrombin 將 FVIII 活化成 FVIIIa，FVIIIa 再作為 FIXa 的輔因子，於磷脂與鈣存在下將 FX 活化成 FXa，由 FXa 切割呈色受質；FVa 為後續凝血共同路徑之輔因子，不需外加，故 D 不包括。\n❌ (A) factor IXa 為 tenase 複合物中的酵素，與 FVIIIa 結合後活化 FX，必須含。\n❌ (B) factor X 為 tenase 複合物之受質，必須含。\n❌ (C) thrombin 微量用於活化 FVIII，必須含。\n📚 出處：臨床血液學血庫學「凝血因子活性測定（chromogenic assay）」章節。"
   },
   {
    "n": 47,
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "DEL 表現型"
    ],
    "a": 1,
-   "exp": "✅ (B) 弱 D 與 DEL 都是 Rh 陽性的變異表現型，血清定型（以抗 D 抗體測紅血球）仍會呈陽性反應，只有真正缺乏 D 抗原者才可能為 Rh 陰性。題目問「最不可能」，故選 Rh 陽性。\n❌ (A) 若孕婦紅血球不帶 D 抗原即為 Rh 陰性，屬可能結果。\n❌ (C) 弱 D 只是 D 抗原表現量減少，仍屬 Rh 陽性，也可能出現。\n❌ (D) DEL 表現型帶有極微量 D 抗原，仍常被歸為 Rh 陽性，也可能出現。\n📚 出處：血庫學 Rh 血型系統（D 抗原變異型：weak D、partial D、DEL）",
+   "exp": "✅ (B) 表中血球定型 Anti-D 反應為 0（陰性），一般 Rh 陽性者的紅血球與 Anti-D 會直接產生明顯凝集，與此結果不符，故最不可能為 Rh 陽性。\n❌ (A) 紅血球不帶 D 抗原時 Anti-D 反應為陰性，與表中結果相符，屬可能結果。\n❌ (C) 弱 D 的 D 抗原表現量減少，與 Anti-D 直接反應可呈陰性，需做到抗球蛋白（AHG）階段的 weak D 試驗才呈陽性，故也可能出現。\n❌ (D) DEL 表現型僅帶極微量 D 抗原，常規 Anti-D 試驗甚至 weak D 試驗皆呈陰性，需以吸附沖出試驗或基因檢測才能確認，故也可能出現。\n📚 出處：血庫學 Rh 血型系統（D 抗原變異型：weak D、partial D、DEL）",
    "fig": "img/q/115090_308_0501_63.webp"
   },
   {

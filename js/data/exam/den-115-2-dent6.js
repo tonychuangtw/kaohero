@@ -153,7 +153,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent6'] = {
     "犬齒的齒槽突置放 bone screw"
    ],
    "a": 1,
-   "exp": "✅ (B) 在門齒區彎折唇側牙根轉矩，等於要求前牙做牙根移動，這種移動需要的力量與反作用力更大，會「消耗」前牙的錨定而不是增加它，所以不屬於加強前牙錨定的方法。\n❌ (A) 把更多前牙串在一起，總牙根表面積增加，錨定值隨之提高。\n❌ (C) 先拉第一大臼齒、再拉第二大臼齒，等於每次只移動較少的牙、降低後牙側的阻力，相對就強化了前牙這一側的錨定。\n❌ (D) 在犬齒區齒槽突置放骨釘，直接把力量錨定在骨頭上，是最確實的加強方式。\n📚 出處：Proffit, Contemporary Orthodontics, 6th ed.（Anchorage control during space closure）。"
+   "exp": "✅ (B) 轉矩方向錯了：要增加前牙錨定，應在門齒區加「舌側」牙根轉矩（lingual root torque），使門齒要後退就必須整體移動、阻力變大；唇側牙根轉矩（labial root torque）則使牙冠傾向舌側，無法抵抗門齒後退，所以不屬於加強前牙錨定的方法。\n❌ (A) 把更多前牙串在一起，總牙根表面積增加，錨定值隨之提高。\n❌ (C) 先拉第一大臼齒、再拉第二大臼齒，等於每次只移動較少的牙、降低後牙側的阻力，相對就強化了前牙這一側的錨定。\n❌ (D) 在犬齒區齒槽突置放骨釘，直接把力量錨定在骨頭上，是最確實的加強方式。\n📚 出處：Proffit, Contemporary Orthodontics, 6th ed.（Anchorage control during space closure）。"
   },
   {
    "n": 11,
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent6'] = {
     "垂直末端平面關係（straight terminal plane）"
    ],
    "a": 0,
-   "exp": "✅ (A) 乳臼齒末端呈近心階時，第一恆大臼齒一萌發就直接落在 Class Ⅰ 的位置，不必依賴後續的空隙變化，因此最容易順利發展成正常咬合關係。\n❌ (B) 遠心階會把第一恆大臼齒導向遠心，發展成 Class Ⅱ 的機率高。\n❌ (C) 平齊末端平面初期會形成尖對尖關係，要靠晚期的近心移動（利用 leeway space）才可能轉成 Class Ⅰ，結果較不確定。\n❌ (D) 「垂直末端平面」並不是這套分類使用的名稱。\n📚 出處：Proffit, Contemporary Orthodontics, 6th ed.（Terminal plane relationships in the primary dentition）。"
+   "exp": "✅ (A) 乳臼齒末端呈近心階時，第一恆大臼齒一萌發就直接落在 Class Ⅰ 的位置，不必依賴後續的空隙變化，因此最容易順利發展成正常咬合關係。\n❌ (B) 遠心階會把第一恆大臼齒導向遠心，發展成 Class Ⅱ 的機率高。\n❌ (C) 平齊末端平面初期會形成尖對尖關係，要靠晚期的近心移動（利用 leeway space）才可能轉成 Class Ⅰ，結果較不確定。\n❌ (D) 垂直末端平面（straight terminal plane）是平齊末端平面（flush terminal plane）的另一個名稱，同樣先形成尖對尖關係，不如近心階直接。\n📚 出處：Proffit, Contemporary Orthodontics, 6th ed.（Terminal plane relationships in the primary dentition）。"
   },
   {
    "n": 49,
@@ -776,7 +776,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent6'] = {
     "可不必立即拔除乳牙"
    ],
    "a": 1,
-   "exp": "✅ (B) 乳牙外傷後變成深棕色、沒有症狀、X 光也看不到根尖病變時，代表牙髓多半已完成鈣化性修復，只需定期追蹤即可，不必為了預防恆牙牙胚病變而一律做根管治療，所以這句錯誤。\n❌ (A) 敘述正確：變色來自牙髓內出血後血色素分解產物滲入牙本質小管。\n❌ (C) 敘述正確：外傷輕微時的變色（偏紅或粉紅）可能在數週後逐漸變淡。\n❌ (D) 敘述正確：只要沒有感染徵象與根尖病變，乳牙可以留著繼續觀察。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent, 11th ed.（Traumatic injuries to primary teeth：discoloration）。"
+   "exp": "✅ (B) 乳牙外傷後變成深棕色，主要是牙髓出血後血色素分解產物沉著所致，單憑變色不能認定需要治療；沒有症狀、X 光也看不到根尖病變時，只需定期追蹤即可，不必為了預防恆牙牙胚病變而一律做根管治療，所以這句錯誤。\n❌ (A) 敘述正確：變色來自牙髓內出血後血色素分解產物滲入牙本質小管。\n❌ (C) 敘述正確：外傷輕微時的變色（偏紅或粉紅）可能在數週後逐漸變淡。\n❌ (D) 敘述正確：只要沒有感染徵象與根尖病變，乳牙可以留著繼續觀察。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent, 11th ed.（Traumatic injuries to primary teeth：discoloration）。"
   },
   {
    "n": 55,

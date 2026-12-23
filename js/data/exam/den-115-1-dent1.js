@@ -140,7 +140,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
     "過度發育至門齒齒間乳頭時，可能造成正中門牙間隙（median diastema）"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯的是這一個：上唇繫帶是黏膜皺褶，內含結締組織纖維（有時含彈性纖維），並「不含肌肉纖維」；且正常止點應在附著牙齦的冠方或黏膜齦交界，不會越過牙齦。\n❌ (A) 正確：它把上唇連到齒槽骨黏膜，是解剖上的正常構造。\n❌ (C) 正確：上唇繫帶通常比下唇繫帶粗大明顯。\n❌ (D) 正確：繫帶過度發育、纖維穿入門齒間乳頭時，會妨礙中門牙靠攏而形成正中門牙間隙。\n📚 出處：Ten Cate's Oral Histology, 9th ed., Ch.12 Oral Mucosa；Carranza's Clinical Periodontology, 13th ed.（frenal attachment 與 diastema）。"
+   "exp": "✅ (B) 錯的是這一個：上唇繫帶是黏膜皺褶，內含結締組織纖維（有時含彈性纖維），並「不含肌肉纖維」；且正常止點在黏膜齦交界附近，不會延伸到牙齦邊緣或齒間乳頭。\n❌ (A) 正確：它把上唇連到齒槽骨黏膜，是解剖上的正常構造。\n❌ (C) 正確：上唇繫帶通常比下唇繫帶粗大明顯。\n❌ (D) 正確：繫帶過度發育、纖維穿入門齒間乳頭時，會妨礙中門牙靠攏而形成正中門牙間隙。\n📚 出處：Ten Cate's Oral Histology, 9th ed., Ch.12 Oral Mucosa；Carranza's Clinical Periodontology, 13th ed.（frenal attachment 與 diastema）。"
   },
   {
    "n": 10,
@@ -492,7 +492,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
     "齒頸 1/3（cervical 1/3）處"
    ],
    "a": 3,
-   "exp": "✅ (D) 所有前牙（含犬齒）舌側面的輪廓頂點都在齒頸 1/3，也就是舌側隆凸所在的位置；唇側輪廓頂點同樣在齒頸 1/3。\n❌ (A) 切緣 1/3 是牙尖與切緣所在，不是最凸出的部位。\n❌ (B) 切緣與中間 1/3 交界處是後牙頰側或臼齒舌側才會出現的位置。\n❌ (C) 中間 1/3 是後牙（臼齒）舌側輪廓頂點的常見位置。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed.（Height of contour）。"
+   "exp": "✅ (D) 所有前牙（含犬齒）舌側面的輪廓頂點都在齒頸 1/3，也就是舌側隆凸所在的位置；唇側輪廓頂點同樣在齒頸 1/3。\n❌ (A) 切緣 1/3 是牙尖與切緣所在，不是最凸出的部位。\n❌ (B) 切緣與中間 1/3 交界處在舌側隆凸的切緣側，舌側面到這裡已經內收，不是最凸出的部位。\n❌ (C) 中間 1/3 是後牙（臼齒）舌側輪廓頂點的常見位置。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed.（Height of contour）。"
   },
   {
    "n": 35,
@@ -520,7 +520,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
     "①②③④"
    ],
    "a": 1,
-   "exp": "✅ (B) ①②④ 正確：犬齒是唯一具有唇嵴的牙齒；牙冠近遠心徑小於唇舌徑；同一象限中牙根最長的也是犬齒。\n❌ (A) 含③而不含①，但①（唯一有唇嵴）是對的。\n❌ (C) 含③：唇側面觀時犬齒「近心輪廓較平直、遠心輪廓較凹」，說近心比遠心凸並不正確。\n❌ (D) 同樣因為③錯而不成立。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed.（The permanent canines）。"
+   "exp": "✅ (B) ①②④ 正確：犬齒是唯一具有唇嵴的牙齒；牙冠近遠心徑小於唇舌徑；同一象限中牙根最長的也是犬齒。\n❌ (A) 含③而不含①，但①（唯一有唇嵴）是對的。\n❌ (C) 含③：唇側面觀時犬齒「近心輪廓較平直、遠心輪廓較圓凸」，說近心比遠心凸並不正確。\n❌ (D) 同樣因為③錯而不成立。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed.（The permanent canines）。"
   },
   {
    "n": 37,
@@ -534,7 +534,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
     "當牙根分叉時，牙根幹（root trunk）通常占牙根總長度的 1/4"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯的是這一個：上顎第一小臼齒的分叉點靠近根尖 1/3，牙根幹約占牙根總長的 1/2 至 2/3，不是 1/4。\n❌ (A) 正確：頰舌徑大於近遠心徑，這是所有後牙的通則。\n❌ (B) 正確：頰側面觀牙冠外形近似梯形（切緣／咬合緣窄、頸部寬）。\n❌ (C) 正確：頰側面中央有明顯的頰嵴，由頰側咬頭尖往頸部延伸。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed.（Maxillary first premolar）。"
+   "exp": "✅ (D) 錯的是這一個：上顎第一小臼齒的分叉點靠近根尖 1/3，牙根幹約占牙根總長的 1/2 至 2/3，不是 1/4。\n❌ (A) 正確：頰舌徑大於近遠心徑，這是上顎小臼齒的共同特徵。\n❌ (B) 正確：頰側面觀牙冠外形近似梯形（咬合側寬、頸部窄）。\n❌ (C) 正確：頰側面中央有明顯的頰嵴，由頰側咬頭尖往頸部延伸。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed.（Maxillary first premolar）。"
   },
   {
    "n": 38,
@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
     "有可能與牙本質壁（dentin wall）黏合在一起"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯的是這一個：牙髓石最常見的位置是「髓腔內」（尤其近髓角處）或根管中，並非集中在髓腔頂部；X 光片上常在冠髓腔內看到。\n❌ (A) 正確：牙髓石在年輕恆牙也看得到，並不限於老年人。\n❌ (C) 正確：其鈣磷比與牙本質相近。\n❌ (D) 正確：牙髓石可分游離、附著與埋藏三型，附著型就是與牙本質壁黏合。\n📚 出處：Ten Cate's Oral Histology, 9th ed., Ch.9（pulp stones／denticles）；Cohen's Pathways of the Pulp, 12th ed.。"
+   "exp": "✅ (B) 錯的是這一個：牙髓石最常見的位置是髓腔通往根管的開口處（orifice）或根管中，並非集中在髓腔頂部；X 光片上常在冠髓腔內看到。\n❌ (A) 正確：牙髓石在年輕恆牙也看得到，並不限於老年人。\n❌ (C) 正確：其鈣磷比與牙本質相近。\n❌ (D) 正確：牙髓石可分游離、附著與埋藏三型，附著型就是與牙本質壁黏合。\n📚 出處：Ten Cate's Oral Histology, 9th ed., Ch.9（pulp stones／denticles）；Cohen's Pathways of the Pulp, 12th ed.。"
   },
   {
    "n": 63,
@@ -961,7 +961,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
     "10.76"
    ],
    "a": 3,
-   "exp": "✅ (D) 精胺酸屬鹼性胺基酸，等電點取「兩個帶正電基團解離常數」的平均：(9.04＋12.48)/2 ≈ 10.76。\n❌ (A) 5.61 是把 pK1 與 pK2 平均的結果，那是中性胺基酸的算法。\n❌ (B) 7.90 不對應任何一組 pK 的平均值。\n❌ (C) 9.04 只是 pK2 本身，不是等電點。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.3（Amino acids：isoelectric point of basic amino acids）。"
+   "exp": "✅ (D) 精胺酸屬鹼性胺基酸，等電點取「兩個帶正電基團解離常數」的平均：(9.04＋12.48)/2 ≈ 10.76。\n❌ (A) 5.61 是把 pK1 與 pK2 平均的結果，那是中性胺基酸的算法。\n❌ (B) 7.90 是把三個 pK 全部平均的結果：(2.17＋9.04＋12.48)/3 ≈ 7.90；等電點只能取淨電荷為 0 的型態前後兩個 pK 來平均。\n❌ (C) 9.04 只是 pK2 本身，不是等電點。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.3（Amino acids：isoelectric point of basic amino acids）。"
   },
   {
    "n": 68,

@@ -406,7 +406,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent1'] = {
     "遠心頰側咬頭"
    ],
    "a": 1,
-   "exp": "✅ (B) 上顎第二恆大臼齒的中央窩由近心頰側、遠心頰側與近心舌側三個咬頭的三角嵴與嵴間溝圍成；遠心舌側咬頭在上顎第二大臼齒常退化縮小，位置屬於遠心窩一側，與中央窩的形成無關。\n❌ (A) 近心舌側咬頭的三角嵴與近心頰側咬頭三角嵴相連成斜嵴，正是中央窩的遠心界線。\n❌ (C) 近心頰側咬頭的三角嵴直接構成中央窩的近頰壁。\n❌ (D) 遠心頰側咬頭的三角嵴構成中央窩的遠頰壁。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Ch.9（Maxillary second molar：occlusal aspect）。"
+   "exp": "✅ (B) 上顎第二恆大臼齒的中央窩由近心頰側、遠心頰側與近心舌側三個咬頭的三角嵴與嵴間溝圍成；遠心舌側咬頭在上顎第二大臼齒常退化縮小，位置屬於遠心窩一側，與中央窩的形成無關。\n❌ (A) 近心舌側咬頭的三角嵴與遠心頰側咬頭三角嵴相連成斜嵴，正是中央窩的遠心界線。\n❌ (C) 近心頰側咬頭的三角嵴直接構成中央窩的近頰壁。\n❌ (D) 遠心頰側咬頭的三角嵴構成中央窩的遠頰壁。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Ch.9（Maxillary second molar：occlusal aspect）。"
   },
   {
    "n": 29,

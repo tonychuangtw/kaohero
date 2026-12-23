@@ -196,7 +196,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent2'] = {
     "基底細胞腺瘤（basal cell adenoma）"
    ],
    "a": 2,
-   "exp": "✅ (C) 多形性腺瘤（混合瘤）是所有唾液腺腫瘤中最常見的一種，約六到八成發生在腮腺，臨床上表現為緩慢生長的無痛硬結節。\n❌ (A) 嗜酸性細胞瘤在唾液腺腫瘤中所占比例不到 1%，相當罕見。\n❌ (B) 瓦新氏腫瘤幾乎只發生在腮腺，也可能雙側，但發生率遠低於多形性腺瘤，排第二。\n❌ (D) 基底細胞腺瘤少見，且較常見於上唇的小唾液腺。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Salivary gland tumors：pleomorphic adenoma）。"
+   "exp": "✅ (C) 多形性腺瘤（混合瘤）是所有唾液腺腫瘤中最常見的一種，約六到八成發生在腮腺，臨床上表現為緩慢生長的無痛硬結節。\n❌ (A) 嗜酸性細胞瘤在唾液腺腫瘤中所占比例不到 1%，相當罕見。\n❌ (B) 瓦新氏腫瘤幾乎只發生在腮腺，也可能雙側，但發生率遠低於多形性腺瘤，排第二。\n❌ (D) 基底細胞腺瘤雖然也以腮腺為主要發生部位，但整體少見，發生率遠低於多形性腺瘤；好發於上唇小唾液腺的是小管狀腺瘤（canalicular adenoma）。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Salivary gland tumors：pleomorphic adenoma）。"
   },
   {
    "n": 14,

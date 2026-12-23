@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt1'] = {
     "通常較吸氣儲備容積（inspiratory residual volume）大"
    ],
    "a": 2,
-   "exp": "✅ (C) 呼氣儲備容積（ERV）是指從功能餘氣量（FRC，平靜呼氣終點）再用力呼出的最大氣量，敘述正確。\n❌ (A) 能由 TLC 呼出的最大氣量為肺活量（VC），非 ERV。\n❌ (B) 潮氣容積吸氣終點再呼出的氣量為吸氣儲備容積（IRV），非 ERV。\n❌ (D) 正常 ERV 約 1.1 L，IRV 約 2.5～3 L，ERV 通常小於 IRV。\n📚 出處：肺容積與肺容量的組成（TV、IRV、ERV、RV、FRC、VC、TLC）"
+   "exp": "✅ (C) 呼氣儲備容積（ERV）是指從功能餘氣量（FRC，平靜呼氣終點）再用力呼出的最大氣量，敘述正確。\n❌ (A) 能由 TLC 呼出的最大氣量為肺活量（VC），非 ERV。\n❌ (B) 由潮氣容積吸氣終點再用力呼出的最大氣量為 TV＋ERV，非單獨的 ERV；ERV 須由平靜呼氣終點起算。\n❌ (D) 正常 ERV 約 1.1 L，IRV 約 2.5～3 L，ERV 通常小於 IRV。\n📚 出處：肺容積與肺容量的組成（TV、IRV、ERV、RV、FRC、VC、TLC）"
   },
   {
    "n": 28,
@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt1'] = {
     "代表正常吐氣終了時，留在肺部的氣量"
    ],
    "a": 2,
-   "exp": "✅ (C) 正常人用力肺活量（FVC）與肺活量（VC）大致相同，差別在呼氣是否用力，敘述正確。\n❌ (A) ERV 與 IRV 之和為吸氣肺活量（IC）加 ERV 之組合，並非 FVC 的定義。\n❌ (B) FVC 正是以肺量計（spirometer）測定，敘述錯誤。\n❌ (D) 正常吐氣終了留在肺內的氣量為肺餘容積（RV），非 FVC。\n📚 出處：肺量計檢查／FVC 與 VC 之關係及定義"
+   "exp": "✅ (C) 正常人用力肺活量（FVC）與肺活量（VC）大致相同，差別在呼氣是否用力，敘述正確。\n❌ (A) ERV 與 IRV 之和還少了潮氣容積（TV），肺活量＝IRV＋TV＋ERV，故並非 FVC 的定義。\n❌ (B) FVC 正是以肺量計（spirometer）測定，敘述錯誤。\n❌ (D) 正常吐氣終了留在肺內的氣量為功能餘氣量（FRC＝ERV＋RV），非 FVC。\n📚 出處：肺量計檢查／FVC 與 VC 之關係及定義"
   },
   {
    "n": 32,
@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt1'] = {
     "每一位帶有基因突變並有相對應表現型者都有完全相同的臨床表現"
    ],
    "a": 1,
-   "exp": "✅ (B) 體染色體顯性遺傳可因新發生（de novo）突變而致病，故病人父母與兄弟姊妹可能皆不帶突變基因；此外也有表現度不全（incomplete penetrance）現象。\n❌ (A) 若為新突變，父母可不帶此突變，故「必有一位」的敘述錯誤。\n❌ (C) 帶有突變者未必表現疾病，即表現度不全。\n❌ (D) 同一突變在不同個體可有不同嚴重度與臨床表現（表現變異性）。\n📚 出處：Harrison's Principles of Internal Medicine,「Medical Genetics」體染色體顯性遺傳特性；遺傳學教科書單基因遺傳章節。"
+   "exp": "✅ (B) 體染色體顯性遺傳可因新發生（de novo）突變而致病，故病人父母與兄弟姊妹可能皆不帶突變基因；此外也有外顯率不全（incomplete penetrance）現象。\n❌ (A) 若為新突變，父母可不帶此突變，故「必有一位」的敘述錯誤。\n❌ (C) 帶有突變者未必表現疾病，即外顯率不全。\n❌ (D) 同一突變在不同個體可有不同嚴重度與臨床表現（表現變異性）。\n📚 出處：Harrison's Principles of Internal Medicine,「Medical Genetics」體染色體顯性遺傳特性；遺傳學教科書單基因遺傳章節。"
   },
   {
    "n": 49,
@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt1'] = {
     "內分泌細胞增生（endocrine cell hyperplasia）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：自體免疫性萎縮性胃炎因胃體壁細胞（主細胞）遭破壞，血清胃蛋白酶原一型（pepsinogen I）濃度應下降，而非增加，故本項錯誤。\n❌ (A) 壁細胞破壞使內在因子缺乏，導致維生素 B12 吸收不良，可併發惡性貧血，敘述正確。\n❌ (B) 病人血中常可測得針對壁細胞 H⁺,K⁺-ATP 酶的自體抗體，敘述正確。\n❌ (D) 胃酸長期缺乏刺激胃泌素上升，可造成胃內內分泌細胞增生，敘述正確。\n📚 出處：Robbins & Cotran《Pathologic Basis of Disease》胃部章節（Autoimmune Atrophic Gastritis）"
+   "exp": "✅ (C) 說明：自體免疫性萎縮性胃炎以壁細胞為攻擊目標，胃體泌酸腺萎縮時，分泌胃蛋白酶原的主細胞（chief cell）也一併喪失，血清胃蛋白酶原一型（pepsinogen I）濃度應下降，而非增加，故本項錯誤。\n❌ (A) 壁細胞破壞使內在因子缺乏，導致維生素 B12 吸收不良，可併發惡性貧血，敘述正確。\n❌ (B) 病人血中常可測得針對壁細胞 H⁺,K⁺-ATP 酶的自體抗體，敘述正確。\n❌ (D) 胃酸長期缺乏刺激胃泌素上升，可造成胃內內分泌細胞增生，敘述正確。\n📚 出處：Robbins & Cotran《Pathologic Basis of Disease》胃部章節（Autoimmune Atrophic Gastritis）"
   },
   {
    "n": 72,

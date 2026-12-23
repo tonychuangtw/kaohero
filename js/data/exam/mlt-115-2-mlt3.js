@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
     "丙酮酸（pyruvic acid）"
    ],
    "a": 0,
-   "exp": "✅ (A) 糖解作用產生的丙酮酸經氧化脫羧成乙醯輔酶 A，脂肪酸 β-氧化亦產生乙醯輔酶 A，兩者皆以乙醯輔酶 A 進入 TCA 循環與草醯乙酸縮合成檸檬酸。\n❌ (B) 葡萄糖-6-磷酸位於糖解上游，不直接進入 TCA 循環。\n❌ (C) β-羥基丁酸輔酶 A 為酮體代謝中間物，非糖解與 β-氧化共同進入 TCA 的形式。\n❌ (D) 丙酮酸需先轉換為乙醯輔酶 A 才能進入 TCA 循環，非直接進入。\n📚 出處：細胞能量代謝─乙醯輔酶 A 進入 TCA 循環（Lehninger Principles of Biochemistry 代謝章節）"
+   "exp": "✅ (A) 糖解作用產生的丙酮酸經氧化脫羧成乙醯輔酶 A，脂肪酸 β-氧化亦產生乙醯輔酶 A，兩者皆以乙醯輔酶 A 進入 TCA 循環與草醯乙酸縮合成檸檬酸。\n❌ (B) 葡萄糖-6-磷酸位於糖解上游，不直接進入 TCA 循環。\n❌ (C) β-羥基丁酸輔酶 A 為脂肪酸 β-氧化過程的中間物，須再氧化、硫解成乙醯輔酶 A，非糖解與 β-氧化共同進入 TCA 的形式。\n❌ (D) 丙酮酸需先轉換為乙醯輔酶 A 才能進入 TCA 循環，非直接進入。\n📚 出處：細胞能量代謝─乙醯輔酶 A 進入 TCA 循環（Lehninger Principles of Biochemistry 代謝章節）"
   },
   {
    "n": 31,
@@ -993,7 +993,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
     "胃"
    ],
    "a": 0,
-   "exp": "✅ (A) GLP-1（glucagon-like peptide-1）主要由小腸（迴腸與結腸）L 細胞以 proglucagon 基因產物加工生成，屬腸道衍生的 incretin 激素。\n❌ (B) 肝臟並非 GLP-1 主要生成器官。\n❌ (C) 脂肪組織不生成 GLP-1，其分泌 adipokine 與此無關。\n❌ (D) 胃主要分泌 ghrelin 與胃泌素，非 GLP-1 主要來源。\n📚 出處：Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics，胃腸荷爾蒙章；GLP-1 生理學文獻"
+   "exp": "✅ (A) GLP-1（glucagon-like peptide-1）主要由腸道（迴腸與結腸）L 細胞以 proglucagon 基因產物加工生成，屬腸道衍生的 incretin 激素。\n❌ (B) 肝臟並非 GLP-1 主要生成器官。\n❌ (C) 脂肪組織不生成 GLP-1，其分泌 adipokine 與此無關。\n❌ (D) 胃主要分泌 ghrelin 與胃泌素，非 GLP-1 主要來源。\n📚 出處：Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics，胃腸荷爾蒙章；GLP-1 生理學文獻"
   },
   {
    "n": 71,
@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
     "維生素 K1（phylloquinones）"
    ],
    "a": 2,
-   "exp": "✅ (C) 維生素 B12（cyanocobalamin）體內儲存量相對有限，水溶性、過量由尿液排出，且以其輔酶形式（methylcobalamin、adenosylcobalamin）參與代謝反應。\n❌ (A) 維生素 A（retinol）為脂溶性，可大量儲存於肝臟。\n❌ (B) 維生素 D2 為脂溶性，儲存於脂肪與肝臟。\n❌ (D) 維生素 K1 為脂溶性，儲存於肝臟，不易由尿液排出。\n📚 出處：Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics，維生素章；Lehninger Principles of Biochemistry 維生素輔酶節"
+   "exp": "✅ (C) 維生素 B12（cyanocobalamin）是四個選項中唯一的水溶性維生素；水溶性維生素一般不易儲存、過量由尿液排出，且大多作為輔酶，B12 即以其輔酶形式（methylcobalamin、adenosylcobalamin）參與代謝反應。但須注意 B12 是水溶性維生素中的例外，肝臟可儲存足供數年使用的量。\n❌ (A) 維生素 A（retinol）為脂溶性，可大量儲存於肝臟。\n❌ (B) 維生素 D2 為脂溶性，儲存於脂肪與肝臟。\n❌ (D) 維生素 K1 為脂溶性，儲存於肝臟，不易由尿液排出。\n📚 出處：Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics，維生素章；Lehninger Principles of Biochemistry 維生素輔酶節"
   },
   {
    "n": 73,
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
     "UGG"
    ],
    "a": 3,
-   "exp": "✅ (D) 色胺酸（tryptophan）的標準遺傳密碼子為 UGG，為唯一編碼色胺酸的密碼子。\n❌ (A) UGA 為琥珀終止密碼子（opal），不編碼胺基酸。\n❌ (B) UAA 為赭石終止密碼子（ochre），不編碼胺基酸。\n❌ (C) AUG 為甲硫胺酸（methionine）的起始密碼子。\n📚 出處：Lehninger Principles of Biochemistry 遺傳密碼章；Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics 分子生物學基礎"
+   "exp": "✅ (D) 色胺酸（tryptophan）的標準遺傳密碼子為 UGG，為唯一編碼色胺酸的密碼子。\n❌ (A) UGA 為蛋白石終止密碼子（opal），不編碼胺基酸。\n❌ (B) UAA 為赭石終止密碼子（ochre），不編碼胺基酸。\n❌ (C) AUG 為甲硫胺酸（methionine）的起始密碼子。\n📚 出處：Lehninger Principles of Biochemistry 遺傳密碼章；Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics 分子生物學基礎"
   },
   {
    "n": 80,
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
     "核發檢測報告人員"
    ],
    "a": 2,
-   "exp": "✅ (C) 依我國 LDTs 管理規定，專任檢測開發、分析、校正與生物資訊處理人員屬技術開發性質，可由具相關背景之非醫事檢驗師／專科醫師資格者擔任；其餘角色則須符合特定醫事人員資格。\n❌ (A) 專任品質主管須具醫事檢驗師或專科醫師等資格，以負責品質系統。\n❌ (B) 專任技術人員須由具醫事檢驗師（生）等資格者擔任。\n❌ (D) 核發檢測報告人員須具醫事檢驗師或專科醫師資格。\n📚 出處：衛生福利部實驗室開發檢測（LDTs）人員資格相關規定；特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法"
+   "exp": "✅ (C) 依我國 LDTs 管理規定，專任檢測開發、分析、校正與生物資訊處理人員屬技術開發性質，可由具相關背景之非醫事檢驗師／專科醫師資格者擔任；其餘角色則須符合特定醫事人員資格。\n❌ (A) 專任品質主管須具醫事檢驗師或專科醫師等資格，以負責品質系統。\n❌ (B) 專任技術人員須具醫事檢驗師資格，並完成中央主管機關公告之訓練課程及時數。\n❌ (D) 核發檢測報告人員須具醫事檢驗師或專科醫師資格。\n📚 出處：衛生福利部實驗室開發檢測（LDTs）人員資格相關規定；特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法"
   }
  ]
 };
