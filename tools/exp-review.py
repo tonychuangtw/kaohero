@@ -174,6 +174,50 @@ def hbook(pairs, mx=40000):
         if used + len(x) > mx: break
         used += len(x); out.append(x)
     return '=== 警察偵查犯罪手冊原文（兩個版本點號不同）===\n' + '\n'.join(out) + '\n'
+def juds(pairs, mx=36000):
+    """引到大法官解釋的題附解釋文，加理由書裡跟那題最像的三段（抽驗第 98 份：釋字 613 寫停止職務，詳解寫成免職）。"""
+    if 'j' not in _JD:
+        sp = importlib.util.spec_from_file_location('khjud', 'tools/jud.py'); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); _JD['j'] = m
+    J, by = _JD['j'], {}
+    for q, t in pairs:
+        for n in J.cited(q + '\n' + t): by.setdefault(n, []).append(q + t)
+    g = lambda t: {t[i:i + 2] for i in range(len(t) - 1) if re.fullmatch('[\u4e00-\u9fff]{2}', t[i:i + 2])}
+    out, used = [], 0
+    for n, qs in by.items():
+        d = J.get(n)
+        if not d: continue
+        pick, G = set(), [g(x) for x in d['li']]; df = collections.Counter(b for v in G for b in v)
+        for q in qs:
+            Q = g(q); sc = sorted(((sum(math.log(1 + len(G) / df[b]) for b in Q & v) / (40 + len(v)) ** .5, i) for i, v in enumerate(G)), reverse=True)
+            pick |= {i for x, i in sc[:3 if len(qs) < 3 else 2] if x > 0}
+        x = f'【釋字第 {n} 號】{d["date"]}\n解釋文：{d["wen"][:1500]}\n' + ''.join(f'理由書（節錄）：{d["li"][i][:900]}\n' for i in sorted(pick))
+        if used + len(x) > mx: out.append('（其餘解釋太長沒附；沒附的不要判錯）\n'); break
+        used += len(x); out.append(x)
+    return '=== 大法官解釋原文（憲法法庭網站）===\n' + '\n'.join(out) + '\n' if out else ''
+_JD = {}
+RSUF = r'(?:要點|作業規定|處理規定|實施規定|管理規定|作業規範|處理規範|執法規範|勤務規範|注意事項|作業程序|精進作為|須知|作業基準|作業手冊)'
+RPAT = re.compile(r'(?<![\u4e00-\u9fff])([\u4e00-\u9fff]{2,40}?' + RSUF + r')(?![\u4e00-\u9fff])')
+RBAD = re.compile(r'相關|上開|上述|本要點|該|前述|此|其|規定之|係|為應|不符|違反')
+def rnames(t):
+    """文字裡長得像行政規則名稱的（要點、作業規定、作業程序…）。"""
+    o = [re.sub(r'^(?:依據|依照|按照|根據|依|按|參照|現行|參考|另|與|及)', '', x) for x in RPAT.findall(re.sub(r'第\s*\d+\s*[點條]', '|', t))]
+    return [x for x in dict.fromkeys(o) if len(x) >= 8 and not RBAD.search(x)]
+def rare(pairs):
+    """詳解引的行政規則名稱：全國法規查無、題目沒寫過、全站詳解又只出現 3 題以下的列出來，多半是編的（抽驗第 98 份：失蹤人口查訪搜尋處理作業規定，真名是失蹤人口查尋作業要點）。"""
+    with _LK:
+        L = _law()[1]
+        if 'c' not in _JD:
+            c, st = collections.Counter(), set()
+            for q, x in json.loads(run('node', '-e', NDUMP).stdout or '[]'): st.update(rnames(q)); c.update(rnames(x))
+            _JD.update(c=c, st=st)
+    c, st = _JD['c'], _JD['st']; ok = [x for x, k in c.items() if k > 3 or x in st]; out = []
+    for q, t in pairs:
+        for x in rnames(t):
+            if x in L or x in st or c[x] > 3 or x in q or x in [o[0] for o in out]: continue
+            out.append((x, (difflib.get_close_matches(x, ok, 1, .6) or [None])[0]))
+    return '=== 少見的行政規則名稱（全國法規查無、題目沒出現過、全站幾乎沒別題引用，多半不是真名）===\n' + '；'.join(a + (f'（名稱最像的常見規定：{b}）' if b else '') for a, b in out) + '\n\n' if out else ''
+NDUMP = "global.window={};const fs=require('fs'),d=process.cwd()+'/js/data/exam/';for(const f of fs.readdirSync(d))require(d+f);const o=[];for(const p of Object.values(window.APP_EXAM_PAPERS))for(const q of p.qs)if(q.exp&&/要點|規定|規範|事項|程序|作為|須知|基準|手冊/.test(q.q+q.o.join()+q.exp))o.push([q.q+'\\n'+q.o.join('\\n'),q.exp]);process.stdout.write(JSON.stringify(o))"
+def ref(pairs): return hbook(pairs) + juds(pairs) + rare(pairs) + laws(pairs)
 class Blocked(Exception): pass     # 兩顆模型的安全防護都擋：列進 blocked.json，不自動重送
 FLAG = re.compile(r'safeguards flagged', re.I)
 def blocked(): return jload(f'{ST}/blocked.json') or {}
@@ -274,7 +318,7 @@ def review(pid):
                 f = f'{T}/exp-{i // 25 + 1}.txt'; fs.append(f)
                 open(f, 'w', encoding='utf-8').write('\n\n'.join(f'#{it["n"]} 正解={it["ans"]}\n{it["exp"]}' for it in items[i:i + 25]))
             body = '\n'.join(qtext(it, it['n'], False) for it in items); fig = any(it['figs'] for it in items)
-            res, u = ask('review-prompt.md', T, {'TITLE': f'{items[0]["title"]}（{pid}，{len(items)} 題）', 'EXPFILES': '、'.join(fs), 'LAWS': hbook(P := [(it['block'], it['exp']) for it in items]) + laws(P), 'QUESTIONS': body,
+            res, u = ask('review-prompt.md', T, {'TITLE': f'{items[0]["title"]}（{pid}，{len(items)} 題）', 'EXPFILES': '、'.join(fs), 'LAWS': ref([(it['block'], it['exp']) for it in items]), 'QUESTIONS': body,
                 'FIGSTEP': '先在一則回覆裡一次 Read 全部「圖檔：」。圖看不清楚的題 mine 填 ?。' if fig else ''}, ['answers.json', 'findings.json'], 5 if fig else 4, by, .9)
             add(use, u)
             if res is None: return None
@@ -288,7 +332,7 @@ def review(pid):
             jsave(PF, pt)
         fnd, use = pt['fnd'], pt['use']; cand = [f for f in fnd if 'flip' in f]
         if cand:
-            P = [(by[f['k']]['block'], f['old'] + '\n' + f['exp']) for f in cand]; lw = hbook(P) + laws(P)
+            P = [(by[f['k']]['block'], f['old'] + '\n' + f['exp']) for f in cand]; lw = ref(P)
             def judge(r):
                 if pt['js'][r]: return
                 b = ''
