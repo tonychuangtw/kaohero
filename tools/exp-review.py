@@ -154,7 +154,7 @@ def laws(pairs, mx=50000):
             used += len(t); out.append(t)
     return '=== 現行條文（全國法規資料庫原文）===\n' + '\n'.join(out)
 _HB = {}
-def hbook(pairs, mx=16000):
+def hbook(pairs, mx=40000):
     """警察偵查犯罪手冊是行政規則，全國法規沒有；引到它的題附兩個版本裡引到的點與最像的兩點（抽驗第 92 份：第 84 點其實是案情研判）。"""
     ps = [(q, t) for q, t in pairs if re.search('偵查犯罪(手冊|規範)', q + t)]
     if not ps: return ''
@@ -166,7 +166,7 @@ def hbook(pairs, mx=16000):
         ks = []
         for q, t in ps:
             c = {x for m in re.finditer(r'(?:手冊|規範)[》」]?((?:[^。；\n]{0,6}第\s*\d+\s*[點條])+)', t) for x in re.findall(r'\d+', m[1])}
-            for n, A in _HB.items(): ks += [(n, a, '') for a in sorted(c, key=int) if a in A] + [(n, a, '（沒被引用，但內容跟某題接近）') for a in near(q, n, c)]
+            for n, A in _HB.items(): ks += [(n, a, '') for a in sorted(c, key=int) if a in A] + [(n, a, '（沒被引用，但內容跟某題接近）') for a in near(q, n, c, 3)]
         for n in _HB: L.pop(n, None)
     out, used = [], 0
     for n, a, tag in dict.fromkeys(ks):
