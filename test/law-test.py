@@ -106,6 +106,13 @@ eq('先施行的要核', [lw.state(I, LX, {}, 20261223), I[0]['state'], I[0]['ef
 eq('後面那段到期再提醒一次', [len(lw.state(I, LX, {}, 20261231)), I[0]['eff'], I[0].get('later'), len(lw.state(I, LX, {}, 20270103))], [1, 20261231, None, 0])
 def pp(a, day): p = law.pending(LX, '道條例', a, day); return p and (p['eff'], p['part'], '6、15' in p['note'])
 eq('查條文附最新一次的施行註記', [pp('35', 20261223), pp('35', 20270101), pp('67', 20261223)], [(20261231, True, True), None, None])
+# 被憲法法庭宣告失效、整包資料還在的條文（2026-12-24 夜檢；以前只有 PROGRESS 的紙條）
+VD = lambda art, t: {'立法院職權行使法': dict(date='20240624', drop='', eff='', hist='', url='', arts={art: t})}
+vt = law.text(VD('48', '政府機關違反本法規定…移送監察院依法提出糾正'), '立法院職權行使法', '48')
+eq('失效條文先講清楚', [vt.startswith('⚠'), '113 年憲判字第 9 號' in vt, '整條失效' in vt], [True, True, True])
+eq('條文改掉後提醒消失、沒列的條不提醒', [law.text(VD('48', '新條文'), '立法院職權行使法', '48'), law.text(VD('1', '本法'), '立法院職權行使法', '1')], ['新條文', '本法'])
+VJ = __import__('json').load(open(T + '/law-void.json', encoding='utf-8'))
+eq('失效表欄位齊、不重複', [all(set(v) == {'law', 'art', 'has', 'ruling', 'day', 'what'} for v in VJ), len({(v['law'], v['art']) for v in VJ})], [True, len(VJ)])
 import subprocess
 r = subprocess.run([sys.executable, T + '/law-watch.py', '--nope'], capture_output=True, text=True); eq('不認得的參數不開跑', [r.returncode, '--since' in r.stdout], [2, True])
 print('✗ 有問題' if bad else '全部通過'); sys.exit(bool(bad))

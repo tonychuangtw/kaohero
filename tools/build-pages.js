@@ -105,11 +105,11 @@ function qHtml(q, paperLabel, idx) {
       ((q.alt || []).length && !q.void ? '<p>※ 這份詳解以 ' + L[q.a] + ' 為正解來說明；考選部公告選 ' + q.alt.map(i => L[i]).join('、') + ' 也給分。</p>' : '') + lawRev(q) + '</div>');
   } else if (q.exp) {
     parts.push('<p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/' + esc(q.pid) + '">線上作答後</a>即可看到。</p>' + lawRev(q));
-  } else if (q.note) {
+  } else if (q.note && !q.nosrc) {
     parts.push('<div class="kexp"><p class="ktag">勘誤提醒</p>' + expHtml(q.note) + '</div>');
   } else {
     const has = k => ((window.APP_NOEXP[k] || {})[q.pid] || []).includes(q.n);
-    const why = q.void ? '' : has('dispute') ? '本題有爭議或依據不足，暫不提供詳解。' : has('damaged') ? '本題的圖或文字不清楚或不完整，暫不提供詳解。' : '';
+    const why = q.void ? '' : q.nosrc || has('dispute') ? '本題有爭議或依據不足，暫不提供詳解。' : has('damaged') ? '本題的圖或文字不清楚或不完整，暫不提供詳解。' : '';
     if (why) parts.push('<p class="kexp-lock">' + why + '</p>');
   }
   parts.push('</li>');

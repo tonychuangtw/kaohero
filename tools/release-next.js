@@ -186,7 +186,8 @@ if (args.includes('--peek')) {
 // 空白題補寫的抽驗還沒簽（或簽了 bad）的卷不放（2026-12-23 夜檢）。紀錄在 exp-review.py 的 check.json：list＝開過的單，pool＝還沒湊滿開單的
 function unsigned(pids) {
   const S = process.env.REVIEW_STATE || path.join(require('os').homedir(), '.cache/kaohero/review');
-  let c; try { c = JSON.parse(fs.readFileSync(path.join(S, 'check.json'), 'utf8')); } catch { return []; }
+  // 讀不到抽驗紀錄＝不知道簽了沒，整組先停放並通知（2026-12-24 夜檢；以前當成都簽了，會直接上架）
+  let c; try { c = JSON.parse(fs.readFileSync(path.join(S, 'check.json'), 'utf8')); if (!Array.isArray(c.list)) throw 0; } catch { unsigned.nocheck = true; return pids.slice(); }
   const keys = [...(c.list || []).filter(x => x.status !== 'ok').flatMap(x => x.papers), ...(c.pool || []).map(x => x.join('/'))].filter(k => k.startsWith('blank/'));
   const bad = new Set();
   for (const k of keys) try { for (const r of JSON.parse(fs.readFileSync(path.join(S, k + '.json'), 'utf8')).rows) if (r.take) bad.add(r.p.pid); } catch { }
@@ -201,6 +202,7 @@ const left = remaining(g);
 const lawHold = left === 0 ? lawHits(g.pids).filter(x => x.hit).length : 0;
 const uns = unsigned(g.pids);
 const out = { name: g.name, pids: g.pids, ready: left === 0 && lawHold === 0 && !uns.length, left, law: lawHold, unsigned: uns.length, queued: Q.queue.length };
+if (unsigned.nocheck) out.nocheck = true;
 if (args.includes('--pop') && (out.ready || args.includes('--force'))) {
   Q.queue.shift();
   Q.done.push({ name: g.name, n: g.pids.length,

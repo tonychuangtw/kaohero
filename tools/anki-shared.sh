@@ -13,6 +13,6 @@ if(!items.length){console.error("沒有這一科："+process.argv[1]);process.ex
 require("fs").writeFileSync(process.argv[2],JSON.stringify({items}))' "$SUBJ" "$T/pick.json"
 node tools/pick-json.js "$T/pick.json" "$T/papers.json"
 # 頁尾連到該考試頁（藥師 ph* → /exam/pharm/），2026-12-18 夜檢：連首頁考生還得自己找
-case "$SUBJ" in ph[0-9]*) HOME_URL=https://kaohero.com/exam/pharm/ ;; *) HOME_URL=https://kaohero.com/ ;; esac
+case "$SUBJ" in ph[0-9]*) HOME_URL='https://kaohero.com/exam/pharm/#anki' ;; *) HOME_URL=https://kaohero.com/ ;; esac
 "$PY" tools/build-anki.py "$T/papers.json" "$OUT" --deck "$DECK" --public --home "$HOME_URL"
 ls -lh "$OUT" | awk '{print $5, $9}'

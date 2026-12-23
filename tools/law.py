@@ -197,8 +197,23 @@ def before(laws, n, a, d):
     except Exception: return None
     return v.get(a, '') if v else None
 
+_V = None
+def void(laws, n, a):
+    """被憲法法庭宣告失效、全國法規整包卻還顯示的條文 → law-void.json 那一筆；沒有回 None（2026-12-24 夜檢，以前只靠 PROGRESS 的紙條）。
+    has＝失效那版才有的字：日後修法拿掉那段字，提醒就自動不出現。新判決照同樣欄位加一筆，what 要照判決主文寫"""
+    global _V
+    if _V is None: _V = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'law-void.json'), encoding='utf-8'))
+    t = laws.get(n, {}).get('arts', {}).get(a, '')
+    return next((v for v in _V if v['law'] == n and v['art'] == a and v['has'] in t), None)
+
 def text(laws, n, a, today=None):
-    """給模型看的條文：還沒施行的先講清楚，並附現在有效的舊條文"""
+    """給模型看的條文：被宣告失效的、還沒施行的先講清楚"""
+    v = void(laws, n, a); t = _text(laws, n, a, today)
+    if not v: return t
+    return f'⚠ 全國法規還顯示這一條，但憲法法庭 {v["ruling"]}（{roc(v["day"])}）宣告：{v["what"]}。失效的部分不是現行規定，不要拿來當依據。\n{t}'
+
+def _text(laws, n, a, today=None):
+    """還沒施行的附現在有效的舊條文"""
     if n not in laws: return '查無此法'
     t = laws[n]['arts'].get(a, '查無此條'); p = pending(laws, n, a, today)
     if not p: return t

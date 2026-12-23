@@ -37,7 +37,8 @@ printf '#!/bin/bash\n[ -f "%s/DEPLOY_FAIL" ] && exit 1\nrsync -a --delete --excl
 mkdir "$W/site"
 git add -A; git commit -q -m base; git push -q
 python3 -m http.server $PORT --bind 127.0.0.1 -d "$W/site" >/dev/null 2>&1 & SRV=$!
-export REVIEW_STATE="$W/review"   # 不讀正式的抽驗紀錄
+export REVIEW_STATE="$W/review"   # 不讀正式的抽驗紀錄；缺檔會停放，所以給一份空的
+mkdir -p "$REVIEW_STATE"; printf '{"list":[],"pool":[]}' > "$REVIEW_STATE/check.json"
 export RELEASE_LOG="$W/log.txt" RELEASE_CACHE="$W/cache" RELEASE_SITE=http://127.0.0.1:$PORT RELEASE_TG="$W/tg.sh" RELEASE_WAKE="$W/wake.sh" RELEASE_WAIT=1 RELEASE_LOCKWAIT=2 RESUME_MARK="$W/cache/resume.mark"
 BASE=$(git rev-parse HEAD); F=0
 inrepo() { [ "$(pwd -P)" = "$(cd "$W/repo" 2>/dev/null && pwd -P)" ] || { echo "🔴 測試目錄不見了（別的 release-test 刪掉？），停下，不在正式 repo 做任何事"; exit 1; }; }
@@ -89,6 +90,9 @@ printf '{"list":[],"pool":[["blank","k1"]]}' > "$REVIEW_STATE/check.json"; check
 printf '{"list":[{"id":1,"status":"open","papers":["blank/k1"]}]}' > "$REVIEW_STATE/check.json"; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD)
 run; check "單子沒簽：⏸ 不放、叫本線" 'said "⏸.*還沒抽驗簽核" && grep -q "還沒抽驗" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
 printf '{"list":[{"id":1,"status":"ok","papers":["blank/k1"]}],"pool":[]}' > "$REVIEW_STATE/check.json"; check "簽了：可以放" '[ "$(ready)" = true/0 ]'
+rm "$REVIEW_STATE/check.json"; : > "$W/tg.txt"; : > "$W/wake.txt"; H=$(git rev-parse HEAD)
+run; check "抽驗紀錄不見：🔴 停放、叫本線" 'said "🔴.*讀不到詳解抽驗紀錄" && grep -q "check.json" "$W/wake.txt" && [ "$(git rev-parse HEAD)" = "$H" ]'
+printf '{"li' > "$REVIEW_STATE/check.json"; check "抽驗紀錄壞掉：不能放" '[[ "$(ready)" = false/* ]]'
 fi
 git checkout -q -- tools/release-next.js 2>/dev/null
 [ $F = 0 ] || { echo "第 $RT_PART 份有失敗"; tail -20 "$W/log.txt"; }

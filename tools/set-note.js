@@ -69,7 +69,7 @@ for (const pid of Object.keys(byPid)) {
     if (!p.ref.length && !srcOk(from, p.basis)) { errs.push(`${pid} #${p.n}：ref 空的要填 src（《書名》章節、網址、算式，題目矛盾可引題目原句「…」）；寫不出來就不要標勘誤，改記跳過`); return; }
     const today = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
     if (!/^20\d\d-\d\d-\d\d$/.test(p.checked || '') || isNaN(Date.parse(p.checked)) || p.checked > today) { errs.push(`${pid} #${p.n}：checked 要填查證日 YYYY-MM-DD，不能是未來`); return; }
-    q.note = t; q.ref = p.ref; q.checked = p.checked; q.basis = p.basis; if (from) q.src = from; else delete q.src; done++; touched++;
+    q.note = t; q.ref = p.ref; q.checked = p.checked; q.basis = p.basis; if (from) q.src = from; else delete q.src; delete q.nosrc; done++; touched++;
   });
   if (touched) pending.push([pid, f, paper]);
   // 單卷勘誤超過 5 則、且這次寫的有 ref 空著 → 提醒先抽看（2026-12-14 夜檢：#YKUA 醫事三科一卷標了 10 幾則，有的官方答案其實成立）。只提醒不擋

@@ -506,7 +506,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
    "note": "⚠ 官方公布答案是 (B)，但 zafirlukast（題目拼作 zafurlikast）是白三烯受體 CysLT₁ 的拮抗劑，只阻斷白三烯的作用，並不抑制 lipoxygenase，也不會減少白三烯的產生。\n真正抑制 5-lipoxygenase 而降低白三烯合成的是 zileuton，選項中沒有這個藥。其餘選項也不符：cromoglycate 穩定肥大細胞、aspirin 抑制環氧合酶、theophylline 抑制磷酸二酯酶並拮抗腺苷受體。\n考生作答時，(B) 是唯一與白三烯路徑直接相關的藥，可知出題者想考這一類；但請記正確的機轉：zileuton 抑制合成，zafirlukast 與 montelukast 阻斷受體。",
    "ref": [],
    "checked": "2026-12-22",
-   "basis": "教科書"
+   "basis": "教科書",
+   "nosrc": 1
   },
   {
    "n": 36,
@@ -607,7 +608,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
    "note": "⚠ 官方公布答案是 (A)，但 hydrocortisone 口服吸收良好，本來就有口服錠劑，是腎上腺皮質功能不足時補充糖皮質素的常規給藥方式，「應避免口服」與藥理學教科書的記載衝突。\n給藥途徑取決於製劑：口服用錠劑；急症用水溶性的 sodium succinate 酯，可靜脈或肌肉注射；懸浮劑型則不可靜脈注射。題目沒有說明劑型，無法推出應避免口服的結論。\n考生遇到這題可記下公布答案為 (A)，但不要把「hydrocortisone 不能口服」當成正確觀念，應改記不同劑型各有適用的途徑。",
    "ref": [],
    "checked": "2026-12-22",
-   "basis": "教科書"
+   "basis": "教科書",
+   "nosrc": 1
   },
   {
    "n": 43,

@@ -202,6 +202,15 @@ EXAMS.forEach(e => {
     const w = {}; new Function('window', s)(w);
     ((w.APP_EXAM_PAPERS || {})[id] || { qs: [] }).qs.forEach(q => { if (q.note && !q.checked) noChk.push(id + '#' + q.n); });
   });
+  // 待上架卷沒有出處的勘誤不顯示（2026-12-24 夜檢）：新上架的卷不能帶著沒依據的勘誤；已上架的 499 則是舊帳，只准減
+  const bare = [], src3 = ['js/app.js', 'js/export.js', 'tools/build-pages.js'].filter(f => !/q\.nosrc/.test(fs.readFileSync(path.join(ROOT, f), 'utf8')));
+  fs.readdirSync(dir).forEach(f => {
+    const s = fs.readFileSync(path.join(dir, f), 'utf8'); if (!/"?\bnote"?:/.test(s)) return;
+    const w = {}; new Function('window', s)(w);
+    Object.values(w.APP_EXAM_PAPERS)[0].qs.forEach(q => { if (q.note && !(q.ref || []).length && !q.src && !q.nosrc) bare.push(f.slice(0, -3) + '#' + q.n); });
+  });
+  const BARE_MAX = 499;
+  ok(bare.length <= BARE_MAX && !src3.length, `沒有出處又會顯示的勘誤不增加（${bare.length}，上限 ${BARE_MAX}；多出來的多半在待上架卷：node tools/note-hide.js --write）` + (src3.length ? '；這些檔不再看 q.nosrc：' + src3.join('、') : ''));
   const NOCHK_MAX = 835;   // 12/16 全部卷（含待上架）的數字
   ok(noChk.length <= NOCHK_MAX, `勘誤提醒缺查證日 checked 的題不增加（${noChk.length}，上限 ${NOCHK_MAX}；新寫的勘誤一律經 tools/set-note.js，它會要求 checked）`);
   ok(!noRef.length, `勘誤提醒引了條號就要有依據 q.ref（${noRef.slice(0, 8).join(' ') || '無'}；用 set-note.js 補 ref，不在全國法規的寫名稱，例 ["屠宰衛生檢查合格標誌及標明方法"]）`);

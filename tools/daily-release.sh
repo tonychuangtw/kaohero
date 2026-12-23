@@ -80,6 +80,11 @@ release() {
   name=$(js 'x.name' "$st")
   if [ "$(js 'x.ready' "$st")" != true ]; then
     left=$(js 'x.left' "$st")
+    if [ "$left" = 0 ] && [ "$(js '!!x.nocheck' "$st")" = true ]; then   # 抽驗紀錄讀不到就停放（2026-12-24 夜檢）
+      say "🔴 每日小更新：今天沒放。讀不到詳解抽驗紀錄（check.json），不知道「$name」抽驗過沒有，先停放；已叫本線處理，修好隔天早上 7 點自動上架。"
+      [ $DRY = 1 ] || bash "$WAKE" kaohero --say "系統派工（daily-release）：讀不到 ~/.cache/kaohero/review/check.json（不見或壞掉），待上架下一組「$name」先停放。查檔案為什麼不見、把抽驗紀錄補回來（簽核結果在 PROGRESS.md 與 git log 的「抽驗第 N 份」），node tools/release-next.js 印 ready:true 就好；不要為了放行寫一份空的。" >/dev/null 2>&1 || log "叫線失敗"
+      return 0
+    fi
     if [ "$left" = 0 ] && [ "$(js 'x.law||0' "$st")" = 0 ]; then   # 空白題補寫的抽驗還沒簽（2026-12-23 夜檢）
       say "⏸ 每日小更新：今天沒放。下一組「$name」有 $(js 'x.unsigned' "$st") 卷的補寫詳解還沒抽驗簽核，已叫本線處理，簽完隔天早上 7 點自動上架。"
       [ $DRY = 1 ] || bash "$WAKE" kaohero --say "系統派工（daily-release）：待上架下一組「$name」有補寫的空白題還沒抽驗，今天沒上架。跑 python3 tools/exp-review.py check 看沒簽的單，逐題對原文後簽核；還沒湊滿開單的跑 python3 tools/exp-review.py check open 先開單。" >/dev/null 2>&1 || log "叫線失敗"

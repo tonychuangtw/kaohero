@@ -134,7 +134,7 @@ def main():
     ap.add_argument('--flat', action='store_true', help='不分年度／科目子牌組，全部放同一個牌組')
     ap.add_argument('--imgbase', default='https://kaohero.com', help='圖片題要連回哪個站台')
     ap.add_argument('--home', default='https://kaohero.com/',
-                    help='公開牌組頁尾連回哪一頁（藥師牌組連 /exam/pharm/，考生不用進首頁再找）')
+                    help='公開牌組頁尾連回哪一頁（藥師牌組連 /exam/pharm/#anki，考生不用進首頁再找）')
     ap.add_argument('--public', action='store_true',
                     help='公開分享牌組（AnkiWeb）：圖包進檔案、頁尾改成可分享的來源說明、依考期分子牌組、不收送分題')
     a = ap.parse_args()
@@ -152,7 +152,7 @@ def main():
     owner = f'本檔案授權給 {a.owner} 使用' if a.owner else '考英雄 kaohero.com'
     footer = f'{owner} · 詳解為本站自撰，禁止轉載散布'
     if a.public:
-        show = re.sub(r'^https?://', '', a.home).rstrip('/')
+        show = re.sub(r'^https?://|#.*$', '', a.home).rstrip('/')   # #anki 只給流量統計認來源，卡片上不顯示
         footer = f'考英雄 <a href="{html.escape(a.home)}">{html.escape(show)}</a> · 試題出自考選部歷屆試題，詳解為本站撰寫，請勿販售'
     else:
         footer = esc(footer)

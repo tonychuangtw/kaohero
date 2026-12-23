@@ -56,7 +56,7 @@ def apply(write):
         pids = sorted({x['pid'] for x in ok + out}); live = [p for p in pids if os.path.isdir('exam/' + p)]
         own = [*R.GEN, *[f'js/data/exam/{p}.js' for p in pids], *['exam/' + p for p in live]]
         DROP = r"""const fs=require('fs'),[d,s]=process.argv.slice(1).map(f=>JSON.parse(fs.readFileSync(f,'utf8'))),by={};d.forEach(x=>(by[x.pid]=by[x.pid]||[]).push(x.n));global.window={};
-for(const p in by){const f='./js/data/exam/'+p+'.js';require(f);const P=window.APP_EXAM_PAPERS[p];P.qs.forEach(q=>{if(by[p].includes(q.n))for(const k of ['note','ref','checked','basis','src'])delete q[k]});
+for(const p in by){const f='./js/data/exam/'+p+'.js';require(f);const P=window.APP_EXAM_PAPERS[p];P.qs.forEach(q=>{if(by[p].includes(q.n))for(const k of ['note','ref','checked','basis','src','nosrc'])delete q[k]});
 fs.writeFileSync(f,fs.readFileSync(f,'utf8').split('window.APP_EXAM_PAPERS =')[0]+'window.APP_EXAM_PAPERS = window.APP_EXAM_PAPERS || {};\n'+`window.APP_EXAM_PAPERS['${p}'] = `+JSON.stringify(P,null,1)+';\n')}
 const F='tools/exp-skips.json',raw=fs.readFileSync(F,'utf8'),K=JSON.parse(raw),ind=(raw.match(/^\{\n( +)/)||[0,''])[1].length;s.forEach(({pid,...e})=>{K[pid]=[...(K[pid]||[]).filter(z=>z.n!==e.n),e].sort((a,b)=>a.n-b.n)});fs.writeFileSync(F,JSON.stringify(K,null,ind)+(raw.endsWith('\n')?'\n':''))"""
         cmds = [['node', '-e', DROP, T + '/d.json', T + '/s.json']] + ([['node', 'tools/set-note.js', T + '/n.json', '--write']] if ok else []) + [['node', 'tools/build-index.js', '--write']] + ([['node', 'tools/build-pages.js', '--only', ','.join(live), '--write']] if live else []) + [['node', 'test/test.js']]

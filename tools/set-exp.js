@@ -58,6 +58,7 @@ Object.keys(byPid).forEach(pid => {
     q.exp = e.replace(/^✅\s*\(/gm, '✅ (').replace(/^❌\s*\(/gm, '❌ ('); done++;
     // 有詳解就不留勘誤提醒（12/11 夜檢：den-112-2-dent6 #63 兩者並存，統計差 1 題）；ref 留給修法比對
     if (q.note) { delete q.note; delete q.checked; }
+    delete q.nosrc;
   });
   if (WRITE && !errs.length) {
     const head = fs.readFileSync(f, 'utf8').split('window.APP_EXAM_PAPERS =')[0];

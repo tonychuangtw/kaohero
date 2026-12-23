@@ -128,7 +128,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusc016'] = {
    "note": "⚠ 官方公布答案是 (C) said，但 (A) spoken 填入也正確。\n空格的受詞是前面的 every word。say a word 和 speak a word 都是標準搭配，所以 every word they had said to one another 與 every word they had spoken to one another 文法、語意都通。\n(B) told 後面要直接接人，不接 to；(D) talked 不以 word 當受詞，這兩個可以確定排除。\n考生作答可選 (C)，但不要誤記成 speak 不能接 word。",
    "ref": [],
    "checked": "2026-12-22",
-   "basis": "題目矛盾"
+   "basis": "題目矛盾",
+   "nosrc": 1
   },
   {
    "n": 9,

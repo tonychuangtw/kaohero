@@ -1070,7 +1070,8 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "note": "⚠ 官方公布答案是 (C)，但 (D) 的配對同樣錯誤，本題有兩個可選的答案。\n(C) bupropion 是正腎上腺素與多巴胺再吸收抑制劑（NDRI），不是 SNRI，確實錯誤。\n(D) mirtazapine（題目拼成 miratazapine）結構為四環，藥理上阻斷 α2 受體及 5-HT2、5-HT3 受體，歸為 NaSSA 或四環類，不是三環抗憂鬱劑。(A) imipramine 為三環類、(B) phenelzine 為 MAOI，兩者正確。\n考生請把兩個藥的正確分類都記住；若遇到同一題，依公布答案選 (C)。",
    "ref": [],
    "checked": "2026-12-22",
-   "basis": "教科書"
+   "basis": "教科書",
+   "nosrc": 1
   },
   {
    "n": 76,
