@@ -251,7 +251,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b002'] = {
     "出勤紀錄內記載之勞工出勤時間，推定勞工於該時間內經雇主同意而執行"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯誤在此。勞動基準法第 30 條第 6 項規定，出勤紀錄應逐日記載勞工出勤情形至「分鐘」為止，不是小時。\n❌ (A) 正確。出勤紀錄應保存五年。\n❌ (B) 正確。勞工申請副本或影本時雇主不得拒絕。\n❌ (D) 正確。第 30 條第 5 項的推定規定。\n📚 出處：勞動基準法第 30 條"
+   "exp": "✅ (C) 錯誤在此。勞動基準法第 30 條第 6 項規定，出勤紀錄應逐日記載勞工出勤情形至「分鐘」為止，不是小時。\n❌ (A) 正確。出勤紀錄應保存五年。\n❌ (B) 正確。勞工申請副本或影本時雇主不得拒絕。\n❌ (D) 正確。這是勞動事件法的推定規定。\n📚 出處：勞動基準法第 30 條；勞動事件法"
   },
   {
    "n": 18,
@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b002'] = {
     "政府對原住民族傳統之生物多樣性知識及智慧創作，應予保護，並促進其發展；其相關事項，另以部落法庭決議之"
    ],
    "a": 1,
-   "exp": "✅ (B) 憲法第 145 條第 1 項規定，國家對於私人財富及私營事業，認為有妨害國計民生之平衡發展者，應以法律限制之。\n❌ (A) 憲法第 143 條的照價收買、照價納稅係針對土地所有權，且依據為法律而非自治規則。\n❌ (C) 原住民族基本法規定的是寬列預算改善公共建設，並無「各部落設置建設基金並以法律定其運用辦法」的規定。\n❌ (D) 生物多樣性知識與智慧創作的保護，依原基法第 13 條另以法律定之，不是由部落法庭決議。\n📚 出處：憲法第 143、145 條；原住民族基本法第 13、23 條"
+   "exp": "✅ (B) 憲法第 145 條第 1 項規定，國家對於私人財富及私營事業，認為有妨害國計民生之平衡發展者，應以法律限制之。\n❌ (A) 憲法第 143 條的照價收買、照價納稅係針對土地所有權，且依據為法律而非自治規則。\n❌ (C) 原住民族基本法規定的是寬列預算改善公共建設，並無「各部落設置建設基金並以法律定其運用辦法」的規定。\n❌ (D) 生物多樣性知識與智慧創作的保護，依原基法第 13 條另以法律定之，不是由部落法庭決議。\n📚 出處：憲法第 143、145 條；原住民族基本法第 13、15 條"
   },
   {
    "n": 23,
@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b002'] = {
     "地方自治保障案件"
    ],
    "a": 0,
-   "exp": "✅ (A) 憲法訴訟法規定，總統、副總統彈劾案件（及政黨違憲解散案件）的判決應本於言詞辯論為之。\n❌ (B) 機關爭議案件得不經言詞辯論。\n❌ (C) 裁判憲法審查案件同樣得不經言詞辯論。\n❌ (D) 地方自治保障案件亦然。\n📚 出處：憲法訴訟法第 26、75、80 條"
+   "exp": "✅ (A) 憲法訴訟法規定，總統、副總統彈劾案件（及政黨違憲解散案件）的判決應本於言詞辯論為之。\n❌ (B) 機關爭議案件得不經言詞辯論。\n❌ (C) 裁判憲法審查案件同樣得不經言詞辯論。\n❌ (D) 地方自治保障案件亦然。\n📚 出處：憲法訴訟法第 25 條"
   },
   {
    "n": 25,
@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b002'] = {
     "首期合會金應經投標，由得標會員取得"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯誤在此。民法第 709 條之 6 規定，首期合會金不經投標，由會首取得。\n❌ (A) 正確。第 709 條之 2，會首及會員以自然人為限。\n❌ (B) 正確。同條，會首不得兼為同一合會的會員。\n❌ (C) 正確。同條第 2 項，無行為能力人及限制行為能力人不得參加其法定代理人為會首之合會。\n📚 出處：民法第 709 條之 1 至 709 條之 6"
+   "exp": "✅ (D) 錯誤在此。民法第 709 條之 5 規定，首期合會金不經投標，由會首取得。\n❌ (A) 正確。第 709 條之 2，會首及會員以自然人為限。\n❌ (B) 正確。同條，會首不得兼為同一合會的會員。\n❌ (C) 正確。同條第 2 項，無行為能力人及限制行為能力人不得參加其法定代理人為會首之合會。\n📚 出處：民法第 709 條之 1 至 709 條之 6"
   },
   {
    "n": 28,
@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b002'] = {
     "拋棄繼承為要式行為，繼承人拋棄繼承時，應於知悉其得為繼承人之時起 3 個月內，以書面向其他全體繼承人、戶政機關或法院為之"
    ],
    "a": 1,
-   "exp": "✅ (B) 民法第 1176 條之 1 規定，拋棄繼承權者，應以書面通知因其拋棄而應為繼承之人，但不能通知者不在此限。\n❌ (A) 拋棄繼承溯及於繼承開始時發生效力（第 1175 條）。\n❌ (C) 第一順序繼承人中有人拋棄者，其應繼分歸屬於其他同為繼承之人，配偶的應繼分會因此增加。\n❌ (D) 應於知悉得繼承之時起三個月內，以書面向「法院」為之（第 1174 條）。\n📚 出處：民法第 1174、1175、1176、1176 條之 1"
+   "exp": "✅ (B) 民法第 1174 條第 3 項規定，拋棄繼承後，應以書面通知因其拋棄而應為繼承之人，但不能通知者不在此限。\n❌ (A) 拋棄繼承溯及於繼承開始時發生效力（第 1175 條）。\n❌ (C) 第一順序繼承人中有人拋棄者，其應繼分歸屬於其他同為繼承之人，配偶的應繼分會因此增加。\n❌ (D) 應於知悉得繼承之時起三個月內，以書面向「法院」為之（第 1174 條）。\n📚 出處：民法第 1174、1175、1176 條"
   },
   {
    "n": 30,
@@ -518,7 +518,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b002'] = {
    ],
    "psg": "Whether it was the breakup of a romantic relationship, betrayal by a person you believed to be a good friend, or a traumatic experience that rocked the ground underneath you, everyone has experienced the sick and sinking feeling a broken heart can trigger. Emotional and psychological distress can trigger the same part of the brain that responds to physical harm. That is, emotional pain is felt physically. Depending on the person, being “sick at heart” can be coupled with digestive upsets such as stomachaches and nausea. It may affect cognitive processes, leading to memory problems or difficulty expressing oneself verbally. It can affect the respiratory system and leave us struggling to catch our breath or hold our breath. The nervous system may be affected, leaving us weak in our knees or numb. Our blood pressure may rise and our heart might pound, and in some cases, a broken heart can be fatal. Both women and men may experience broken heart syndromes, but more women are diagnosed with it than men. However, women fare better than men and have a lower mortality rate than men. It’s probably because men tend to have more complications or a critical underlying issue.\nThere is no easy path to healing a broken heart. Bed rest and a healthy diet are recommended. What also helps us is being in the company of family and friends who accept us and love us for who we are. Self-pity isn’t good, so don’t waste too much time 【wallowing】. Don’t retreat from the world. Cocooning for a week isn’t harmful; stepping out of life for a month suggests symptoms of depression that may need to be addressed with the help of a counselor. Don’t waste a moment thinking about revenge. Remind yourself that living well is the best revenge, and commit yourself to moving forward without the negative energy.",
    "a": 2,
-   "exp": "✅ (C) 全文說情緒痛苦會實際反映在身體上，從腸胃、認知、呼吸到神經與心血管，並明言「in some cases, a broken heart can be fatal」，故最適標題是心碎可能危及生命。\n❌ (A) 文中未說傷人心會增強自我。\n❌ (B) 作者建議的是療癒方式，並未說療傷是浪費時間。\n❌ (D) 文中沒有談報復。\n📚 出處：本文整體結構"
+   "exp": "✅ (C) 全文說情緒痛苦會實際反映在身體上，從腸胃、認知、呼吸到神經與心血管，並明言「in some cases, a broken heart can be fatal」，故最適標題是心碎可能危及生命。\n❌ (A) 文中未說傷人心會增強自我。\n❌ (B) 作者建議的是療癒方式，並未說療傷是浪費時間。\n❌ (D) 末段雖勸人別花時間想報復，但那只是眾多建議之一，不能涵蓋全文。\n📚 出處：本文整體結構"
   },
   {
    "n": 37,
