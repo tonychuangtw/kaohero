@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt3'] = {
     "蘇胺酸（threonine）"
    ],
    "a": 0,
-   "exp": "✅ (A) 尿素循環最後一步由精胺酸酶（arginase）將精胺酸水解成尿素與鳥胺酸，故精胺酸是直接裂解產生尿素的胺基酸。\n❌ (B) 麩胺醯胺先經麩胺醯胺酶轉成麩胺酸與氨，氨再進入循環，並非直接裂解成尿素。\n❌ (C) 離胺酸屬生酮／生糖胺基酸，不參與尿素循環的尿素生成步驟。\n❌ (D) 蘇胺酸代謝進入丙酮酸或乙醯輔酶A，與尿素循環無直接關係。\n📚 出處：Lehninger 生物化學「尿素循環」章節（arginase 反應）"
+   "exp": "✅ (A) 尿素循環最後一步由精胺酸酶（arginase）將精胺酸水解成尿素與鳥胺酸，故精胺酸是直接裂解產生尿素的胺基酸。\n❌ (B) 麩胺醯胺先經麩胺醯胺酶轉成麩胺酸與氨，氨再進入循環，並非直接裂解成尿素。\n❌ (C) 離胺酸屬純生酮胺基酸，不參與尿素循環的尿素生成步驟。\n❌ (D) 蘇胺酸代謝進入丙酮酸或乙醯輔酶A，與尿素循環無直接關係。\n📚 出處：Lehninger 生物化學「尿素循環」章節（arginase 反應）"
   },
   {
    "n": 3,
@@ -209,7 +209,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt3'] = {
     "高尿酸"
    ],
    "a": 0,
-   "exp": "✅ (A) 電解質排除效應指高血脂檢體中脂質占據血漿體積，使單位體積水相中鈉、鉀等電解質被稀釋而呈假性偏低，故高血脂最明顯。\n❌ (B) 高血糖造成的是假性低血鈉（高血糖稀釋效應），並非典型電解質排除效應。\n❌ (C) 高血鉀為真實電解質異常，不會因脂質排除造成偏差。\n❌ (D) 高尿酸非電解質，也不影響水相體積分布。\n📚 出處：臨床生化學「檢體干擾：電解質排除效應」"
+   "exp": "✅ (A) 電解質排除效應指高血脂檢體中脂質占據血漿體積，使單位體積血漿所含的水分減少；鈉、鉀等電解質只溶於水相，水相中的濃度其實正常，但以總血漿體積計算（如需先稀釋檢體的間接離子選擇電極法）便呈假性偏低，故高血脂最明顯。\n❌ (B) 高血糖造成的是假性低血鈉（高血糖稀釋效應），並非典型電解質排除效應。\n❌ (C) 高血鉀為真實電解質異常，不會因脂質排除造成偏差。\n❌ (D) 高尿酸非電解質，也不影響水相體積分布。\n📚 出處：臨床生化學「檢體干擾：電解質排除效應」"
   },
   {
    "n": 15,
@@ -475,7 +475,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt3'] = {
     "milligram"
    ],
    "a": 1,
-   "exp": "✅ (B) 國際單位制（SI）中質量的基本單位是公斤（kilogram, kg），是七個基本單位之一。\n❌ (A) 公克（gram）為公斤的千分之一，是導出單位而非 SI 基本單位。\n❌ (C) 微克（microgram）為克的衍生倍數單位，非基本單位。\n❌ (D) 毫克（milligram）亦為克的衍生單位，非 SI 基本單位。\n📚 出處：臨床生化學「國際單位制（SI units）基本單位定義」。"
+   "exp": "✅ (B) 國際單位制（SI）中質量的基本單位是公斤（kilogram, kg），是七個基本單位之一。\n❌ (A) 公克（gram）為公斤的千分之一，屬十進分數單位，而非 SI 基本單位。\n❌ (C) 微克（microgram）為克的衍生倍數單位，非基本單位。\n❌ (D) 毫克（milligram）亦為克的衍生單位，非 SI 基本單位。\n📚 出處：臨床生化學「國際單位制（SI units）基本單位定義」。"
   },
   {
    "n": 34,
@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt3'] = {
     "tyrosine aminotransferase"
    ],
    "a": 1,
-   "exp": "✅ (B) 黑尿症（alkaptonuria）為 homogentisate 1,2-dioxygenase（homogentisic acid oxidase）缺乏，導致 homogentisic acid 堆積並由尿排出，尿液久置氧化成黑色。\n❌ (A) fumarylacetoacetate hydrolase 缺乏造成第一型遺傳性酪胺酸血症，非黑尿症。\n❌ (C) 4-hydroxyphenylpyruvate oxidase 缺乏導致酪胺酸血症第二型。\n❌ (D) tyrosine aminotransferase 缺乏與酪胺酸代謝異常相關，但非黑尿症致病酵素。\n📚 出處：Harper's Biochemistry 胺基酸代謝章節；Tietz 先天性代謝異常—酪胺酸代謝"
+   "exp": "✅ (B) 黑尿症（alkaptonuria）為 homogentisate 1,2-dioxygenase（homogentisic acid oxidase）缺乏，導致 homogentisic acid 堆積並由尿排出，尿液久置氧化成黑色。\n❌ (A) fumarylacetoacetate hydrolase 缺乏造成第一型遺傳性酪胺酸血症，非黑尿症。\n❌ (C) 4-hydroxyphenylpyruvate oxidase 缺乏導致酪胺酸血症第三型。\n❌ (D) tyrosine aminotransferase 缺乏導致酪胺酸血症第二型，非黑尿症致病酵素。\n📚 出處：Harper's Biochemistry 胺基酸代謝章節；Tietz 先天性代謝異常—酪胺酸代謝"
   },
   {
    "n": 43,
@@ -769,7 +769,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt3'] = {
     "病人無腎病情況下，檢測lipase的特異性較amylase高"
    ],
    "a": 1,
-   "exp": "✅ (B) 急性胰臟炎應檢測總澱粉酶（total amylase），P-amylase 特異性較高；僅測 S-amylase 會漏掉部分病例，故敘述錯誤。\n❌ (A) lipase 為急性胰臟炎最特異的酵素指標，敘述正確。\n❌ (C) amylase 約 3～5 天回復正常，lipase 可持續 7～14 天，amylase 上升時間較短，敘述正確。\n❌ (D) 無腎病變時 lipase 對胰臟來源的特異性高於 amylase，敘述正確。\n📚 出處：臨床生化學胰臟酵素章節；Tietz Pancreatic Function 節"
+   "exp": "✅ (B) S-amylase 為唾液型澱粉酶，主要來自唾液腺而非胰臟，不能作為急性胰臟炎的指標；急性胰臟炎上升的是胰臟型 P-amylase，應檢測總澱粉酶或特異性較高的 P-amylase，故敘述錯誤。\n❌ (A) lipase 為急性胰臟炎最特異的酵素指標，敘述正確。\n❌ (C) amylase 約 3～5 天回復正常，lipase 可持續 7～14 天，amylase 上升時間較短，敘述正確。\n❌ (D) 無腎病變時 lipase 對胰臟來源的特異性高於 amylase，敘述正確。\n📚 出處：臨床生化學胰臟酵素章節；Tietz Pancreatic Function 節"
   },
   {
    "n": 55,
@@ -839,7 +839,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt3'] = {
     "天門冬胺酸轉胺酶與丙胺酸轉胺酶之活性比值大於1"
    ],
    "a": 2,
-   "exp": "✅ (C) 慢性肝炎進展為肝硬化時，因球蛋白增加且白蛋白合成下降，A/G 比值會小於 1，故「大於 1」敘述錯誤。\n❌ (A) 脾功能亢進與血小板生成減少使血小板下降，敘述正確。\n❌ (B) 肝合成凝血因子減少使 PT 延長，敘述正確。\n❌ (D) 肝硬化常見 AST/ALT > 1，反映粒線體受損與心肌來源 AST 增加，敘述正確。\n📚 出處：臨床生化學肝功能試驗章節；Tietz Liver Function 節"
+   "exp": "✅ (C) 慢性肝炎進展為肝硬化時，因球蛋白增加且白蛋白合成下降，A/G 比值會小於 1，故「大於 1」敘述錯誤。\n❌ (A) 脾功能亢進與血小板生成減少使血小板下降，敘述正確。\n❌ (B) 肝合成凝血因子減少使 PT 延長，敘述正確。\n❌ (D) 肝硬化常見 AST/ALT > 1，與肝細胞粒線體受損、肝臟清除 AST 的能力下降及 ALT 生成減少有關，敘述正確。\n📚 出處：臨床生化學肝功能試驗章節；Tietz Liver Function 節"
   },
   {
    "n": 60,
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt3'] = {
     "以肝素做抗凝劑的血漿檢體適合用來檢測鈣離子濃度"
    ],
    "a": 3,
-   "exp": "✅ (D) 肝素為鈣離子的抗凝劑，但 heparinized plasma 中游離鈣與血清相近，仍適合鈣離子檢測（惟不可用 EDTA/檸檬酸鹽）。\n❌ (A) 血清鈣約 40% 與白蛋白結合、10% 與球蛋白等結合，非「50% 以上與球蛋白結合」。\n❌ (B) 抽筋（tetany）與血中游離鈣過低有關，而非偏高。\n❌ (C) pH 上升會增加白蛋白對鈣的結合力，使游離鈣下降，故 pH 變化會影響游離鈣。\n📚 出處：臨床生化學「鈣離子與游離鈣測定」章節"
+   "exp": "✅ (D) 肝素藉由增強抗凝血酶（antithrombin）的作用來抗凝，不像 EDTA、檸檬酸鹽會螯合鈣離子，heparinized plasma 中游離鈣與血清相近，適合鈣離子檢測（惟不可用 EDTA/檸檬酸鹽）。\n❌ (A) 血清鈣約 50% 為游離態，約 40% 與蛋白質結合（以白蛋白為主，球蛋白僅占小部分），約 10% 與磷酸根、檸檬酸根等陰離子結合，非「50% 以上與球蛋白結合」。\n❌ (B) 抽筋（tetany）與血中游離鈣過低有關，而非偏高。\n❌ (C) pH 上升會增加白蛋白對鈣的結合力，使游離鈣下降，故 pH 變化會影響游離鈣。\n📚 出處：臨床生化學「鈣離子與游離鈣測定」章節"
   },
   {
    "n": 72,

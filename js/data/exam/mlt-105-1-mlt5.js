@@ -153,7 +153,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt5'] = {
     "Tagamet抑酸劑會使檢測值提高"
    ],
    "a": 3,
-   "exp": "✅ (D) Tagamet（cimetidine）會抑制腎小管分泌 creatinine，使血中上升、尿中排泄改變，造成試紙檢測值升高。\n❌ (A) 試紙利用 peroxidase 偶聯反應測定 creatinine，但此敘述非本題正確重點。\n❌ (B) 正常尿液 creatinine 遠高於 10 mg/dL。\n❌ (C) 濃度越高呈色越深，並非僅呈橘色。\n📚 出處：臨床鏡檢學尿液 creatinine 試紙章節（Cimetidine 干擾造成偽高）"
+   "exp": "✅ (D) Tagamet（cimetidine）會干擾試紙的呈色反應，造成 creatinine 檢測值偽性升高。\n❌ (A) 試紙含的是硫酸銅而非 peroxidase；creatinine 與銅離子形成的錯合物具有類過氧化酶活性，才催化呈色反應。\n❌ (B) 正常尿液 creatinine 遠高於 10 mg/dL。\n❌ (C) 呈色隨濃度增加由橘色轉為綠色再到藍色，橘色代表低濃度。\n📚 出處：臨床鏡檢學尿液 creatinine 試紙章節（Cimetidine 干擾造成偽高）"
   },
   {
    "n": 11,
@@ -237,7 +237,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt5'] = {
     "為口腔主要細胞"
    ],
    "a": 0,
-   "exp": "✅ (A) 肺泡巨噬細胞核呈緻密、大小不一、常位於細胞邊緣，為其特徵。\n❌ (B) 含碳物質顆粒的是塵細胞（dust cell），不是肺泡巨噬細胞典型特徵。\n❌ (C) 實心狀空泡非其特徵描述。\n❌ (D) 口腔主要細胞為鱗狀上皮細胞，非巨噬細胞。\n📚 出處：臨床鏡檢學痰液細胞學章節（肺泡巨噬細胞形態特徵）"
+   "exp": "✅ (A) 肺泡巨噬細胞核呈緻密、大小不一、常位於細胞邊緣，為其特徵。\n❌ (B) 肺泡巨噬細胞吞噬碳粒後稱為塵細胞（dust cell），但細胞質內的碳物質顆粒為黑色，不是紅色。\n❌ (C) 實心狀空泡非其特徵描述。\n❌ (D) 口腔主要細胞為鱗狀上皮細胞，非巨噬細胞。\n📚 出處：臨床鏡檢學痰液細胞學章節（肺泡巨噬細胞形態特徵）"
   },
   {
    "n": 17,
@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt5'] = {
     "SR proteins 和 hnRNP"
    ],
    "a": 0,
-   "exp": "✅ (A) Early（E）complex 由 U1 snRNP 辨識 5' splice site，並結合 BBP 與 U2AF 於 branch point 與 3' splice site 組成。\n❌ (B) SR proteins 與 U2AF 參與 splice site 選擇，但非 E complex 的核心組成。\n❌ (C) Tri-snRNP（U4/U5/U6）在後期才加入形成 B complex，不屬於 E complex。\n❌ (D) hnRNP 為一般 RNA 結合蛋白，並非 E complex 的定義性組成分。\n📚 出處：分子生物學 spliceosome 組裝（E→A→B complex）章節"
+   "exp": "✅ (A) Early（E）complex 由 U1 snRNP 辨識 5' splice site，並結合 BBP 與 U2AF 於 branch point 與 3' splice site 組成。\n❌ (B) U2AF 雖是 E complex 的成分，但此選項缺少辨識 5' splice site 的 U1 snRNP 與結合 branch point 的 BBP，組成不完整。\n❌ (C) Tri-snRNP（U4/U5/U6）在後期才加入形成 B complex，不屬於 E complex。\n❌ (D) hnRNP 為一般 RNA 結合蛋白，並非 E complex 的定義性組成分。\n📚 出處：分子生物學 spliceosome 組裝（E→A→B complex）章節"
   },
   {
    "n": 45,
@@ -939,7 +939,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt5'] = {
     "t(14; 18)"
    ],
    "a": 3,
-   "exp": "✅ (D) Follicular lymphoma最常見的染色體變異為t(14;18)(q32;q21)，使BCL2基因與IgH基因併置而過度表現BCL2。\n❌ (A) t(1;14)見於mantle cell lymphoma等，非follicular lymphoma典型變異。\n❌ (B) t(8;14)為Burkitt lymphoma的典型變異（MYC與IgH）。\n❌ (C) t(11;14)為mantle cell lymphoma的典型變異（CCND1與IgH）。\n📚 出處：醫學分子檢驗學／血液腫瘤染色體轉位章節（follicular lymphoma t(14;18) BCL2/IgH）"
+   "exp": "✅ (D) Follicular lymphoma最常見的染色體變異為t(14;18)(q32;q21)，使BCL2基因與IgH基因併置而過度表現BCL2。\n❌ (A) t(1;14)見於部分MALT lymphoma（BCL10與IgH）或T-ALL（TAL1），非follicular lymphoma典型變異。\n❌ (B) t(8;14)為Burkitt lymphoma的典型變異（MYC與IgH）。\n❌ (C) t(11;14)為mantle cell lymphoma的典型變異（CCND1與IgH）。\n📚 出處：醫學分子檢驗學／血液腫瘤染色體轉位章節（follicular lymphoma t(14;18) BCL2/IgH）"
   },
   {
    "n": 67,

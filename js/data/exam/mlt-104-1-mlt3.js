@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
     "酵素之基因在不同組織中之表現有不同之調控"
    ],
    "a": 3,
-   "exp": "✅ (D) 選項所述「基因在不同組織表現不同的調控」正是產生 isoform 的原因（如 LDH、CK、ALP 由不同基因或不同表現調控），故不屬於「不是原因」的答案；本題為選「不是原因」者，而 (D) 為真原因，故不符合題意；(D) 為答案。\n❌ (A) 酵素聚集或與非蛋白分子結合會造成同功酶泳動或活性差異，屬 isoform 成因之一。\n❌ (B) 磷酸化／去磷酸化會改變酵素電荷與活性，檢測上呈不同型。\n❌ (C) 甲基化等轉譯後修飾同樣可產生異質性型態。\n📚 出處：Tietz 臨床化學「同功酶與酵素異構型」章節"
+   "exp": "✅ (D) 同一酵素基因在不同組織的表現調控不同，改變的是該酵素製造的「量」，產物仍是同一種蛋白質分子，本身不會形成不同的 isoform，故不是原因，為本題答案（LDH、CK 等同功酶的差異來自不同基因編碼的次單元，而非單一基因表現量的高低）。\n❌ (A) 酵素聚集或與非蛋白分子結合會造成同功酶泳動或活性差異，屬 isoform 成因之一。\n❌ (B) 磷酸化／去磷酸化會改變酵素電荷與活性，檢測上呈不同型。\n❌ (C) 甲基化等轉譯後修飾同樣可產生異質性型態。\n📚 出處：Tietz 臨床化學「同功酶與酵素異構型」章節"
   },
   {
    "n": 19,
@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
     "0.0002"
    ],
    "a": 3,
-   "exp": "✅ (D) 對 S ⇌ P，Keq＝k1/k2（k1 為正反應速率常數、k2 為逆反應常數）。故 k1＝Keq × k2＝2×10⁻² × 0.01＝2×10⁻⁴＝0.0002。\n❌ (A) 2 為 k2/Keq 之誤算，方向相反。\n❌ (B) 0.02 為 Keq 與 k2 相加的錯誤處理。\n❌ (C) 0.002 為少乘一個十倍，計算錯誤。\n📚 出處：Lehninger 生物化學「酵素動力學與平衡常數關係」章節"
+   "exp": "✅ (D) 對 S ⇌ P，Keq＝k1/k2（k1 為正反應速率常數、k2 為逆反應常數）。故 k1＝Keq × k2＝2×10⁻² × 0.01＝2×10⁻⁴＝0.0002。\n❌ (A) 2 為 Keq/k2（0.02 ÷ 0.01）之誤算，應相乘而非相除。\n❌ (B) 0.02 只是 Keq 本身的數值，未乘上 k2。\n❌ (C) 0.002 為少乘一個十倍，計算錯誤。\n📚 出處：Lehninger 生物化學「酵素動力學與平衡常數關係」章節"
   },
   {
    "n": 20,
@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
     "4000"
    ],
    "a": 1,
-   "exp": "✅ (B) 相對離心力 RCF = 1.118×10⁻⁵ × r × rpm²，維持相同 RCF 且轉子半徑加倍時，rpm 需變為原來的 1/√2 倍：2000/1.414≈1400 rpm。\n❌ (A) 1000 rpm 換算後離心力僅約一半，不足。\n❌ (C) 2000 rpm 未隨半徑調整，離心力約變兩倍。\n❌ (D) 4000 rpm 離心力約為原值四倍，過大。\n📚 出處：臨床生化學儀器章節「離心原理與 RCF 換算」"
+   "exp": "✅ (B) 相對離心力 RCF = 1.118×10⁻⁵ × r × rpm²，維持相同 RCF 且轉子半徑加倍時，rpm 需變為原來的 1/√2 倍：2000/1.414≈1400 rpm。\n❌ (A) 1000 rpm 換算後離心力僅約一半，不足。\n❌ (C) 2000 rpm 未隨半徑調整，離心力約變兩倍。\n❌ (D) 4000 rpm 離心力約為原值八倍（半徑 2 倍 × 轉速平方 4 倍），過大。\n📚 出處：臨床生化學儀器章節「離心原理與 RCF 換算」"
   },
   {
    "n": 28,
@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
     "三個以上胺基酸的peptide才有反應"
    ],
    "a": 2,
-   "exp": "✅ (C) Biuret 試劑含硫酸銅與鹼液，不含 biuret；其名稱由來是蛋白質與銅離子形成紫色錯合物，此敘述錯誤。\n❌ (A) Biuret 反應為總蛋白質常用測定法，正確。\n❌ (B) 反應需在鹼性環境下進行，正確。\n❌ (D) 需含三個以上胜肽鍵（三肽以上）方能與銅離子形成錯合物呈色，正確。\n📚 出處：臨床生化學「總蛋白質測定：Biuret 法」"
+   "exp": "✅ (C) Biuret 試劑含硫酸銅與鹼液，不含 biuret；其名稱由來是化合物 biuret（縮二脲）在鹼性下與銅離子也會產生相同的紫色錯合物，此敘述錯誤。\n❌ (A) Biuret 反應為總蛋白質常用測定法，正確。\n❌ (B) 反應需在鹼性環境下進行，正確。\n❌ (D) 需含至少兩個胜肽鍵（即三個以上胺基酸的三肽以上）方能與銅離子形成錯合物呈色，正確。\n📚 出處：臨床生化學「總蛋白質測定：Biuret 法」"
   },
   {
    "n": 38,
@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
     "preβ-lipoprotein"
    ],
    "a": 3,
-   "exp": "✅ (D) preβ-lipoprotein 即 VLDL，密度約 0.95～1.006 g/mL，為選項中密度最低者。\n❌ (A) lipoprotein(a) 密度約 1.05～1.12 g/mL，屬較高密度。\n❌ (B) α-lipoprotein（HDL）密度 1.063～1.21 g/mL，為所有脂蛋白中最高。\n❌ (C) β-lipoprotein（LDL）密度約 1.019～1.063 g/mL。\n📚 出處：臨床生化學脂蛋白章節「脂蛋白密度分類（chylomicron＞VLDL＞LDL＞HDL）」"
+   "exp": "✅ (D) preβ-lipoprotein 即 VLDL，密度約 0.95～1.006 g/mL，為選項中密度最低者。\n❌ (A) lipoprotein(a) 密度約 1.05～1.12 g/mL，屬較高密度。\n❌ (B) α-lipoprotein（HDL）密度 1.063～1.21 g/mL，為所有脂蛋白中最高。\n❌ (C) β-lipoprotein（LDL）密度約 1.019～1.063 g/mL。\n📚 出處：臨床生化學脂蛋白章節「脂蛋白密度分類（chylomicron＜VLDL＜LDL＜HDL）」"
   },
   {
    "n": 43,
@@ -797,7 +797,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
     "在4℃保存下，5'-nucleotidase之活性於一天內即會降低一半"
    ],
    "a": 2,
-   "exp": "✅ (C) 5'-nucleotidase 測定常以 AMP 為受質，釋出游離磷酸後以 xanthine oxidase 及尿酸呈色作偶合反應定量。\n❌ (A) 常用受質為 AMP（adenosine monophosphate），ADP 並非最常用。\n❌ (B) 最適 pH 約 7.5～9.0，pH 10.3 為 ALP 分析條件。\n❌ (D) 4℃ 下 5'-nucleotidase 活性穩定數天，非一天即降一半。\n📚 出處：臨床生化學「5'-nucleotidase 活性測定法」"
+   "exp": "✅ (C) 5'-nucleotidase 將 5'-核苷酸（AMP 或 IMP）水解成核苷；以 AMP 為受質時，adenosine 先經 adenosine deaminase 轉成 inosine，inosine 再經 purine nucleoside phosphorylase 生成 hypoxanthine，最後由 xanthine oxidase 氧化成尿酸並產生 H2O2，作偶合反應定量。\n❌ (A) 常用受質為 AMP（adenosine monophosphate），ADP 並非最常用。\n❌ (B) 最適 pH 約 7.5～9.0，pH 10.3 為 ALP 分析條件。\n❌ (D) 4℃ 下 5'-nucleotidase 活性穩定數天，非一天即降一半。\n📚 出處：臨床生化學「5'-nucleotidase 活性測定法」"
   },
   {
    "n": 57,
@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
     "②③①"
    ],
    "a": 2,
-   "exp": "✅ (C) 兒茶酚胺生合成順序為酪胺酸 → DOPA → 多巴胺 → 正腎上腺素 → 腎上腺素，故多巴胺①先形成，再經 dopamine β-hydroxylase 成正腎上腺素③，最後由 PNMT 甲基化為腎上腺素②。\n❌ (A) ①②③ 把腎上腺素排在中間，順序錯誤。\n❌ (B) ③②① 方向完全相反。\n❌ (D) ②③① 由終產物往回排，錯誤。\n📚 出處：臨床生化學腎上腺髓質荷爾蒙章節「兒茶酚胺生合成路徑」"
+   "exp": "✅ (C) 兒茶酚胺生合成順序為酪胺酸 → DOPA → 多巴胺 → 正腎上腺素 → 腎上腺素，故多巴胺①先形成，再經 dopamine β-hydroxylase 成正腎上腺素③，最後由 PNMT 甲基化為腎上腺素②。\n❌ (A) ①②③ 把腎上腺素排在中間，順序錯誤。\n❌ (B) ③②① 把最先形成的多巴胺排在最後，順序錯誤。\n❌ (D) ②③① 由終產物往回排，錯誤。\n📚 出處：臨床生化學腎上腺髓質荷爾蒙章節「兒茶酚胺生合成路徑」"
   },
   {
    "n": 65,
@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
     "uricase"
    ],
    "a": 3,
-   "exp": "✅ (D) EC 編號第 1 碼代表酵素大類：1 為氧化還原酶（oxidoreductase）。uricase 催化尿酸氧化成 allantoin，屬氧化還原酶，故第 1 碼為 1。\n❌ (A) leucine aminopeptidase 屬水解酶（第 3 碼）。\n❌ (B) 5'-nucleotidase 亦為水解酶（第 3 碼）。\n❌ (C) urease 催化尿素水解，屬水解酶（第 3 碼）。\n📚 出處：臨床生化學酵素章節「國際酵素分類 EC number 六大類」"
+   "exp": "✅ (D) EC 編號第 1 碼代表酵素大類：1 為氧化還原酶（oxidoreductase）。uricase 催化尿酸氧化成 allantoin，屬氧化還原酶，故第 1 碼為 1。\n❌ (A) leucine aminopeptidase 屬水解酶（第 1 碼為 3）。\n❌ (B) 5'-nucleotidase 亦為水解酶（第 1 碼為 3）。\n❌ (C) urease 催化尿素水解，屬水解酶（第 1 碼為 3）。\n📚 出處：臨床生化學酵素章節「國際酵素分類 EC number 六大類」"
   },
   {
    "n": 79,

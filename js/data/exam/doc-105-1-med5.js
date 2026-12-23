@@ -280,7 +280,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med5'] = {
     "45%體表面積、4,050公撮晶質溶液加上1,350公撮膠質溶液"
    ],
    "a": 0,
-   "exp": "✅ (A) 依九法則，成人單側整條下肢為 18%，兩側全燙傷即 36%；帕克蘭公式為 4 mL × 60 公斤 × 36 ＝ 8,640 mL 的晶體液（乳酸林格液），前 8 小時給一半。\n❌ (B) 帕克蘭公式在最初 24 小時「只用晶體液」，不加膠質溶液。\n❌ (C) 45% 的面積計算錯誤（那是兩腿加會陰或加一手臂的算法），且數字書寫也有誤。\n❌ (D) 面積與輸液種類都不符合帕克蘭公式。\n📚 出處：ATLS Student Course Manual, 10th ed.（Thermal Injuries: rule of nines, Parkland formula）。"
+   "exp": "✅ (A) 依九法則，成人單側整條下肢為 18%，兩側全燙傷即 36%；帕克蘭公式為 4 mL × 60 公斤 × 36 ＝ 8,640 mL 的晶體液（乳酸林格液），前 8 小時給一半。\n❌ (B) 帕克蘭公式在最初 24 小時「只用晶體液」，不加膠質溶液。\n❌ (C) 45% 的面積計算錯誤（那是兩腿 36% 再加一整隻手臂 9% 的算法；會陰只占 1%），且數字書寫也有誤。\n❌ (D) 面積與輸液種類都不符合帕克蘭公式。\n📚 出處：ATLS Student Course Manual, 10th ed.（Thermal Injuries: rule of nines, Parkland formula）。"
   },
   {
    "n": 20,
@@ -561,7 +561,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med5'] = {
     "使用類固醇及阿斯匹靈退燒，同時需輸液治療"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯誤：甲狀腺風暴退燒「絕不能用阿斯匹靈」——水楊酸會把甲狀腺素從結合蛋白上擠下來，使游離 T4 上升而火上加油；應改用 acetaminophen 加物理性降溫。\n❌ (A) 正確：propylthiouracil 除抑制合成外，還能阻斷週邊 T4 轉成 T3。\n❌ (B) 正確：propranolol 高劑量時也能抑制 T4 轉 T3，同時控制心搏過速。\n❌ (C) 正確：在抗甲狀腺藥物之後給碘劑，可經沃-柴效應抑制荷爾蒙釋放（順序不可顛倒）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Thyroid Gland（Thyroid storm management）。"
+   "exp": "✅ (D) 錯誤：甲狀腺風暴退燒「絕不能用阿斯匹靈」——水楊酸會把甲狀腺素從結合蛋白上擠下來，使游離 T4 上升而火上加油；應改用 acetaminophen 加物理性降溫。\n❌ (A) 正確：propylthiouracil 除抑制合成外，還能阻斷週邊 T4 轉成 T3。\n❌ (B) 正確：propranolol 高劑量時也能抑制 T4 轉 T3，同時控制心搏過速。\n❌ (C) 正確：在抗甲狀腺藥物之後給碘劑，可直接抑制已合成荷爾蒙的釋放，並經沃-柴效應抑制碘的有機化而減少合成（順序不可顛倒）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Thyroid Gland（Thyroid storm management）。"
   },
   {
    "n": 40,

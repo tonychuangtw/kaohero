@@ -281,7 +281,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt4'] = {
     "Chediak-Higashi syndrome"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Wiskott-Aldrich症候群為X染色體性聯免疫缺陷，患者常見IgE升高、IgA與IgM偏低、IgG正常，並伴隨濕疹與血小板減少。\n❌ (A) 抗磷脂症候群主要與抗磷脂抗體（IgG/IgM）相關，IgE不升高。\n❌ (C) bare lymphocyte syndrome為MHC表現缺陷，造成細胞免疫嚴重缺陷，與IgE升高無關。\n❌ (D) Chediak-Higashi症候群為噬菌體功能缺陷，表現為反覆感染與色素異常，非IgE升高。\n📚 出處：Robbins Basic Pathology 原發性免疫缺陷疾病；Wiskott-Aldrich syndrome 免疫球蛋白變化。"
+   "exp": "✅ (B) 說明：Wiskott-Aldrich症候群為X染色體性聯免疫缺陷，患者常見IgE與IgA升高、IgM偏低、IgG大致正常，並伴隨濕疹與血小板減少。\n❌ (A) 抗磷脂症候群主要與抗磷脂抗體（IgG/IgM）相關，IgE不升高。\n❌ (C) bare lymphocyte syndrome為MHC表現缺陷，造成細胞免疫嚴重缺陷，與IgE升高無關。\n❌ (D) Chediak-Higashi症候群為吞噬細胞功能缺陷，表現為反覆感染與色素異常，非IgE升高。\n📚 出處：Robbins Basic Pathology 原發性免疫缺陷疾病；Wiskott-Aldrich syndrome 免疫球蛋白變化。"
   },
   {
    "n": 20,
@@ -479,7 +479,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt4'] = {
     "為IL-3 receptor β chain可以和綿羊紅血球結合"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：CD2 又稱綿羊紅血球受體（SRBC receptor），為 T 細胞表面分子，與 LFA-3 結合參與黏附，舊式 T 細胞玫瑰花結試驗即利用此特性；CD2 與 IL-2 receptor β chain 相關聯。\n❌ (A) Fcγ receptor type I 為 CD64，可與 IgG 結合，非 CD2。\n❌ (B) Fcγ receptor type II 為 CD32，亦非 CD2。\n❌ (D) CD2 並非 IL-3 receptor β chain，CD2 不與 IL-3 結合。\n📚 出處：Janeway's Immunobiology T 細胞表面分子章節；臨床免疫學 CD 分子表（CD2 = SRBC receptor、LFA-3 ligand）。"
+   "exp": "✅ (C) 說明：CD2 又稱綿羊紅血球受體（SRBC receptor），為 T 細胞表面分子，與 LFA-3 結合參與黏附，舊式 T 細胞玫瑰花結試驗即利用此特性，本選項的判斷依據是「可以和綿羊紅血球結合」。須注意 IL-2 receptor β chain 其實是 CD122，與 CD2 是不同分子，選項前半句並不精確，不要記成 CD2 就是 IL-2 受體。\n❌ (A) Fcγ receptor type I 為 CD64，可與 IgG 結合，非 CD2。\n❌ (B) Fcγ receptor type II 為 CD32，亦非 CD2。\n❌ (D) CD2 並非 IL-3 receptor β chain，CD2 不與 IL-3 結合。\n📚 出處：Janeway's Immunobiology T 細胞表面分子章節；臨床免疫學 CD 分子表（CD2 = SRBC receptor、LFA-3 ligand）。"
   },
   {
    "n": 34,
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt4'] = {
     "小兒麻痺病毒（poliovirus）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：echovirus（伊科病毒）雖可在多種細胞培養生長，但常不產生明顯細胞病變（CPE），需靠病毒干擾或血球吸附等方式輔助判讀，故最不易出現 CPE。\n❌ (B) RSV 在 HEp-2 細胞會形成典型融合性 syncytia，CPE 明顯。\n❌ (C) HSV 在 HEp-2 等細胞造成細胞圓縮、融合與壞死，CPE 快速明顯。\n❌ (D) poliovirus 造成細胞圓縮、退化與脫落，CPE 典型明顯。\n📚 出處：Murray, Medical Microbiology 病毒培養與 CPE 章節；臨床病毒檢驗手冊 enterovirus 培養特性。"
+   "exp": "✅ (A) 說明：HEp-2 細胞對 echovirus（伊科病毒）不敏感，病毒不易在其中增殖，故通常不易出現細胞病變（CPE）；分離 echovirus 多改用猴腎細胞或 RD（rhabdomyosarcoma）細胞，在這些敏感細胞中可見細胞圓縮、脫落的典型腸病毒 CPE。\n❌ (B) RSV 在 HEp-2 細胞會形成典型融合性 syncytia，CPE 明顯。\n❌ (C) HSV 在 HEp-2 等細胞造成細胞圓縮、融合與壞死，CPE 快速明顯。\n❌ (D) poliovirus 造成細胞圓縮、退化與脫落，CPE 典型明顯。\n📚 出處：Murray, Medical Microbiology 病毒培養與 CPE 章節；臨床病毒檢驗手冊 enterovirus 培養特性。"
   },
   {
    "n": 43,

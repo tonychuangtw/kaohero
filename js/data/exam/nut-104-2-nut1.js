@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['nut-104-2-nut1'] = {
     "甘油"
    ],
    "a": 3,
-   "exp": "✅ (D) 甘油在肝臟經甘油激酶磷酸化成 glycerol-3-phosphate，再氧化成 dihydroxyacetone phosphate（DHAP），DHAP 屬甘油醛三磷酸類中間產物可進入糖解作用，故正確。\n❌ (A) 短鏈脂肪酸經 β-氧化生成乙醯 CoA 後才進入檸檬酸循環，不能以甘油醛三磷酸形式進入糖解。\n❌ (B) 白胺酸為生酮性胺基酸，分解為乙醯 CoA 或酮體，不走糖解途徑。\n❌ (C) 中鏈脂肪酸同樣經 β-氧化成乙醯 CoA，不以甘油醛三磷酸形式進入糖解。\n📚 出處：Lehninger《Principles of Biochemistry》糖解與脂質代謝章節；甘油進入糖解之路徑。"
+   "exp": "✅ (D) 甘油在肝臟經甘油激酶磷酸化成 glycerol-3-phosphate，再氧化成 dihydroxyacetone phosphate（DHAP），DHAP 經 triose phosphate isomerase 異構化為甘油醛-3-磷酸（glyceraldehyde-3-phosphate）後進入糖解作用，故正確。\n❌ (A) 短鏈脂肪酸經 β-氧化生成乙醯 CoA 後才進入檸檬酸循環，不能以甘油醛三磷酸形式進入糖解。\n❌ (B) 白胺酸為生酮性胺基酸，分解為乙醯 CoA 或酮體，不走糖解途徑。\n❌ (C) 中鏈脂肪酸同樣經 β-氧化成乙醯 CoA，不以甘油醛三磷酸形式進入糖解。\n📚 出處：Lehninger《Principles of Biochemistry》糖解與脂質代謝章節；甘油進入糖解之路徑。"
   },
   {
    "n": 28,
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['nut-104-2-nut1'] = {
     "PEP；pyruvate kinase"
    ],
    "a": 3,
-   "exp": "✅ (D) succinyl CoA synthetase 行受質階層磷酸化，將高能磷酸基由受質轉移至 GDP。pyruvate kinase 同樣催化 PEP 將磷酸基轉移至 ADP 生成 ATP，屬受質階層磷酸化，機制相同。\n❌ (A) glucokinase 催化葡萄糖磷酸化，消耗 ATP，非產生 ATP 的受質階層磷酸化。\n❌ (B) F0F1 ATP synthase 利用質子梯度（化學滲透）合成 ATP，屬氧化磷酸化而非受質階層磷酸化。\n❌ (C) phosphofructokinase 催化果糖-6-磷酸磷酸化，消耗 ATP，非 ATP 生成反應。\n📚 出處：Lehninger《Principles of Biochemistry》檸檬酸循環與糖解章節；受質階層磷酸化反應。"
+   "exp": "✅ (D) succinyl CoA synthetase 行受質階層磷酸化，利用 succinyl CoA 高能硫酯鍵斷裂釋出的能量，使無機磷酸（Pi）接到 GDP 上生成 GTP。pyruvate kinase 同樣催化 PEP 將磷酸基轉移至 ADP 生成 ATP，屬受質階層磷酸化，機制相同。\n❌ (A) glucokinase 催化葡萄糖磷酸化，消耗 ATP，非產生 ATP 的受質階層磷酸化。\n❌ (B) F0F1 ATP synthase 利用質子梯度（化學滲透）合成 ATP，屬氧化磷酸化而非受質階層磷酸化。\n❌ (C) phosphofructokinase 催化果糖-6-磷酸磷酸化，消耗 ATP，非 ATP 生成反應。\n📚 出處：Lehninger《Principles of Biochemistry》檸檬酸循環與糖解章節；受質階層磷酸化反應。"
   },
   {
    "n": 39,

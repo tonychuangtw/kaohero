@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt6'] = {
     "s 碼"
    ],
    "a": 1,
-   "exp": "✅ (B) 一起上體育課屬於「活動與參與」的表現，ICF 中活動（activity）與參與（participation）編碼為 d 碼（如 d7 人際互動、d8 主要生活領域中的學校生活）。\n❌ (A) b 碼代表身體功能（body functions），如關節活動度、肌張力等生理功能，非人際參與。\n❌ (C) e 碼代表環境因素（environmental factors），如輔具、家人支持、學校無障礙環境等外在條件。\n❌ (D) ICF 編碼無「s 碼」；身體構造為 s 碼（body structures），但亦非本題所述的參與成果。\n📚 出處：ICF 國際健康功能與身心障礙分類系統編碼原則（b=body function, s=structure, d=activity/participation, e=environment）。"
+   "exp": "✅ (B) 一起上體育課屬於「活動與參與」的表現，ICF 中活動（activity）與參與（participation）編碼為 d 碼（如 d7 人際互動、d8 主要生活領域中的學校生活）。\n❌ (A) b 碼代表身體功能（body functions），如關節活動度、肌張力等生理功能，非人際參與。\n❌ (C) e 碼代表環境因素（environmental factors），如輔具、家人支持、學校無障礙環境等外在條件。\n❌ (D) s 碼代表身體構造（body structures），如骨骼、肌肉、神經系統的結構，非本題所述的參與成果。\n📚 出處：ICF 國際健康功能與身心障礙分類系統編碼原則（b=body function, s=structure, d=activity/participation, e=environment）。"
   },
   {
    "n": 44,
@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt6'] = {
     "建立「角色釋放」的策略"
    ],
    "a": 1,
-   "exp": "✅ (B) 專業間團隊模式強調跨專業角色釋放與共同評估、共同介入，成員互動交流比多專業團隊更密切。\n❌ (A) 專業間團隊反而有更多正式與非正式溝通管道，敘述相反。\n❌ (C) 「由一群專業人員組成個案管理團隊」較接近多專業團隊的描述，非專業間團隊的區別特徵。\n❌ (D) 角色釋放是跨專業團隊（transdisciplinary team）的特徵，非專業間團隊的主要區別。\n📚 出處：早期療育團隊模式；multidisciplinary 與 interdisciplinary 團隊比較。"
+   "exp": "✅ (B) 專業間團隊模式中，各專業仍各自評估與介入，但有正式的溝通管道，會定期開會分享結果、共同擬定目標與計畫，成員互動交流比多專業團隊更密切。\n❌ (A) 專業間團隊反而有更多正式與非正式溝通管道，敘述相反。\n❌ (C) 「由一群專業人員組成個案管理團隊」較接近多專業團隊的描述，非專業間團隊的區別特徵。\n❌ (D) 角色釋放是跨專業團隊（transdisciplinary team）的特徵，非專業間團隊的主要區別。\n📚 出處：早期療育團隊模式；multidisciplinary 與 interdisciplinary 團隊比較。"
   },
   {
    "n": 78,

@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt5'] = {
     "利用紅血球凝集之免疫方法"
    ],
    "a": 0,
-   "exp": "✅ (A) 糞便APT試驗利用血紅素抗體之免疫方法，可區分胎兒血紅素（HbF）與成人血紅素，用於鑑別母親與新生兒的血液。\n❌ (B) APT並非區分HbA與HbA2，HbA2之鑑別非其用途。\n❌ (C) APT常用乳膠凝集等免疫法，非免疫螢光法。\n❌ (D) 其原理為抗血紅素抗體之凝集反應，敘述未指明抗體特異性而失準。\n📚 出處：臨床鏡檢學糞便潛血章節（APT試驗與HbF鑑別）"
+   "exp": "✅ (A) 糞便APT試驗為鹼變性試驗，檢體溶血後加入氫氧化鈉，胎兒血紅素（HbF）抗鹼而維持粉紅色，成人血紅素（HbA）則變性呈黃褐色，用於鑑別母親與新生兒的血液。\n❌ (B) APT並非區分HbA與HbA2，HbA2之鑑別非其用途。\n❌ (C) APT利用HbF與HbA對鹼的耐受性不同，不使用抗體，並非免疫螢光法。\n❌ (D) APT是觀察加鹼後的顏色變化，並非紅血球凝集之免疫方法。\n📚 出處：臨床鏡檢學糞便潛血章節（APT試驗與HbF鑑別）"
   },
   {
    "n": 13,
@@ -661,7 +661,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt5'] = {
     "3分子GTP"
    ],
    "a": 0,
-   "exp": "✅ (A) 延長階段每形成一個胜肽鍵，需消耗 1 個 ATP（aminoacyl-tRNA synthetase 活化胺基酸）與 2 個 GTP（分別用於 elongation factor 的 tRNA 帶入與轉位），故為 1 ATP + 2 GTP。\n❌ (B) 2 ATP 與 1 GTP 的組合與實際能量消耗不符。\n❌ (C) 2 ATP 與 2 GTP 的 ATP 數目有誤。\n❌ (D) 雖然 GTP 數目為 2，但忽略了胺基酸活化所需的 ATP，故不完整。\n📚 出處：分子生物學蛋白質轉譯章節（elongation 階段能量消耗）"
+   "exp": "✅ (A) 延長階段每形成一個胜肽鍵，需消耗 1 個 ATP（aminoacyl-tRNA synthetase 活化胺基酸）與 2 個 GTP（分別用於 elongation factor 的 tRNA 帶入與轉位），故為 1 ATP + 2 GTP。\n❌ (B) 2 ATP 與 1 GTP 的組合與實際能量消耗不符。\n❌ (C) 2 ATP 與 2 GTP 的 ATP 數目有誤。\n❌ (D) GTP 只需 2 個而非 3 個，且忽略了胺基酸活化所需的 ATP。\n📚 出處：分子生物學蛋白質轉譯章節（elongation 階段能量消耗）"
   },
   {
    "n": 47,
@@ -885,7 +885,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt5'] = {
     "基因反轉（Gene inversion）"
    ],
    "a": 0,
-   "exp": "✅ (A) A型血友病（factor VIII 缺乏）患者的 F8 基因變異以單點突變（point mutation）最常見，約占半數以上，包括錯義、無義與剪接位突變。\n❌ (B) 大型基因缺失在 A 型血友病約占 5～10%，並非最常見。\n❌ (C) 基因嵌入（insertion）如 LINE-1 插入僅占少數病例。\n❌ (D) 基因反轉最典型的是 B 型血友病 F9 基因的 intron 22 inversion（約占 40～50%），不是 A 型血友病最常見的變異。\n📚 出處：Tietz 臨床化學與分子診斷學（Hemophilia A 分子病理：F8 基因突變型態）"
+   "exp": "✅ (A) A型血友病（factor VIII 缺乏）患者的 F8 基因變異以單點突變（point mutation）最常見，約占半數以上，包括錯義、無義與剪接位突變。\n❌ (B) 大型基因缺失在 A 型血友病約占 5～10%，並非最常見。\n❌ (C) 基因嵌入（insertion）如 LINE-1 插入僅占少數病例。\n❌ (D) 基因反轉最典型的是 F8 基因的 intron 22 inversion，約占「重度」A 型血友病的 40～50%，但以全體 A 型患者（含輕、中度）計算，仍少於點突變。\n📚 出處：Tietz 臨床化學與分子診斷學（Hemophilia A 分子病理：F8 基因突變型態）"
   },
   {
    "n": 63,
@@ -1095,7 +1095,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt5'] = {
     "OD₂₆₀=0.30；OD₂₈₀=0.17"
    ],
    "a": 2,
-   "exp": "✅ (C) 純 DNA 的 OD260/OD280 約 1.8；比值偏高（>2.0）表示 RNA 污染。C 選項比值 0.40/0.17≈2.35，偏離 1.8 最多，RNA 污染最嚴重。\n❌ (A) 0.42/0.23≈1.83，接近純 DNA 比值，品質良好。\n❌ (B) 0.26/0.23≈1.13，比值偏低代表蛋白質或酚污染，非 RNA。\n❌ (D) 0.30/0.17≈1.76，接近純 DNA 比值，無明顯 RNA 污染。\n📚 出處：分子生物學技術（核酸定量：OD260/OD280 比值判讀）"
+   "exp": "✅ (C) 純 DNA 的 OD260/OD280 約 1.8；比值偏高（>2.0）表示 RNA 污染。C 選項比值 0.40/0.17≈2.35，是四者中最高且唯一超過 2.0 者，RNA 污染最嚴重。\n❌ (A) 0.42/0.23≈1.83，接近純 DNA 比值，品質良好。\n❌ (B) 0.26/0.23≈1.13，比值偏低代表蛋白質或酚污染，非 RNA。\n❌ (D) 0.30/0.17≈1.76，接近純 DNA 比值，無明顯 RNA 污染。\n📚 出處：分子生物學技術（核酸定量：OD260/OD280 比值判讀）"
   },
   {
    "n": 78,
@@ -1123,7 +1123,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt5'] = {
     "Sodium bisulfite"
    ],
    "a": 3,
-   "exp": "✅ (D) Sodium bisulfite 會將未甲基化的胞嘧啶（C）脫胺轉變成尿嘧啶（U），而甲基化的 5-methylcytosine 不反應，是甲基化定序分析的核心步驟。\n❌ (A) Sodium butyrate 為組織去乙醯酶抑制劑，影響染色質而非鹼基轉換。\n❌ (B) Trichostatin A 同為 HDAC 抑制劑，不改變 DNA 鹼基。\n❌ (C) 5-aza-2'-deoxycytidine 為去甲基化藥物，會抑制 DNMT，不將 C 轉為 U。\n📚 出處：表觀遺傳學技術（Bisulfite conversion 原理）"
+   "exp": "✅ (D) Sodium bisulfite 會將未甲基化的胞嘧啶（C）脫胺轉變成尿嘧啶（U），而甲基化的 5-methylcytosine 不反應，是甲基化定序分析的核心步驟。\n❌ (A) Sodium butyrate 為組蛋白去乙醯酶（HDAC）抑制劑，影響染色質而非鹼基轉換。\n❌ (B) Trichostatin A 同為 HDAC 抑制劑，不改變 DNA 鹼基。\n❌ (C) 5-aza-2'-deoxycytidine 為去甲基化藥物，會抑制 DNMT，不將 C 轉為 U。\n📚 出處：表觀遺傳學技術（Bisulfite conversion 原理）"
   },
   {
    "n": 80,

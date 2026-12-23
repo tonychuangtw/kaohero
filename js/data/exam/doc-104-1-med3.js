@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
     "圖 D"
    ],
    "a": 3,
-   "exp": "✅ (D) 心室腔擴大（chamber dilation）的壓力容積曲線特徵是「舒張末期壓力容積關係曲線向右平移」——在同樣的舒張壓下容納更大的容積，這是心室重塑後的表現。\n❌ (A) 此圖形不符合曲線右移的型態。\n❌ (B) 曲線向左上陡升代表心室僵硬度增加（順應性下降）。\n❌ (C) 同樣不是腔室擴大的表現。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Heart Failure（Pressure-volume relationships）。",
+   "exp": "✅ (D) 心室腔擴大（chamber dilation）的壓力容積曲線特徵是「舒張末期壓力容積關係曲線向右平移」——在同樣的舒張壓下容納更大的容積，這是心室重塑後的表現。\n❌ (A) 此圖形不符合曲線右移的型態。\n❌ (B) 整條曲線平行上移、斜率不變，代表心包限制（pericardial restraint）；曲線後段陡升、代表心室僵硬度增加（順應性下降）的是圖 C。\n❌ (C) 同樣不是腔室擴大的表現。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Heart Failure（Pressure-volume relationships）。",
    "fig": "img/q/104030_102_0103_28.webp"
   },
   {
@@ -491,7 +491,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
     "warfarin"
    ],
    "a": 3,
-   "exp": "✅ (D) omeprazole 抑制 CYP2C19（與部分 CYP3A4），會減緩 warfarin（尤其 S 型異構物）的代謝而增強抗凝效果，使國際標準化比值升高與出血風險增加。\n❌ (A) cholestyramine 不經肝臟酵素代謝（它是腸道內的離子交換樹脂）。\n❌ (B) captopril 主要經腎臟排除。\n❌ (C) 青黴素同樣主要經腎臟排除，不倚賴細胞色素 P450。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. Drugs Used in Gastrointestinal Diseases（PPI drug interactions）。"
+   "exp": "✅ (D) omeprazole 抑制 CYP2C19（與部分 CYP3A4），會減緩 warfarin（主要是 R 型異構物；S 型主要由 CYP2C9 代謝）的代謝而增強抗凝效果，使國際標準化比值升高與出血風險增加。\n❌ (A) cholestyramine 不經肝臟酵素代謝（它是腸道內的離子交換樹脂）。\n❌ (B) captopril 主要經腎臟排除。\n❌ (C) 青黴素同樣主要經腎臟排除，不倚賴細胞色素 P450。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. Drugs Used in Gastrointestinal Diseases（PPI drug interactions）。"
   },
   {
    "n": 35,

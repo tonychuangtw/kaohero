@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['nut-105-1-nut1'] = {
     "FAD→FeS center→CoQ→Cyt b→Cyt c"
    ],
    "a": 3,
-   "exp": "✅ (D) 電子由 FAD 進入 complex II，經 Fe-S center 傳至 CoQ，再經 complex III（Cyt b）傳至 Cyt c，流程正確。\n❌ (A) NADH 先將電子傳給 FMN 而非 FAD，順序錯誤。\n❌ (B) FAD 之後應先經 complex II 之 Fe-S center 再傳 CoQ，且 Cyt a 位於 complex IV，順序與位置有誤。\n❌ (C) FMN 不應在 NADH 之前，且 CoQ 之後應接 complex III 而非 Fe-S center。\n📚 出處：Lehninger《Principles of Biochemistry》電子傳遞鏈章節；Harper's《Biochemistry》Oxidative Phosphorylation 單元。"
+   "exp": "✅ (D) 電子由 FAD 進入 complex II，經 Fe-S center 傳至 CoQ，再經 complex III（Cyt b）傳至 Cyt c，流程正確。\n❌ (A) NADH 先將電子傳給 FMN 而非 FAD，順序錯誤。\n❌ (B) FAD→Fe-S center→CoQ 這段正確，但 CoQ 之後應先傳給 complex III 之 Cyt b 再到 Cyt c；Cyt a 位於 complex IV，應在 Cyt c 之後，故順序有誤。\n❌ (C) FMN 不應在 NADH 之前，且 CoQ 之後應接 complex III 而非 Fe-S center。\n📚 出處：Lehninger《Principles of Biochemistry》電子傳遞鏈章節；Harper's《Biochemistry》Oxidative Phosphorylation 單元。"
   },
   {
    "n": 39,

@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "Hb E disease 的嬰兒"
    ],
    "a": 1,
-   "exp": "✅ (B) Hb Barts 為四個 γ 鏈構成的血紅素（γ4），對氧親和力極高但無法釋氧。Hb H disease 屬 α-thalassemia 重症型，胎兒期因 α 鏈嚴重不足，γ 鏈自行聚合成 Hb Barts，故見於此病嬰兒。\n❌ (A) α-thalassemia trait 僅一個 α 基因缺失，γ 鏈仍可與少量 α 鏈配對，成人不會出現大量 Hb Barts。\n❌ (C) β-thalassemia trait 為 β 鏈不足，γ 鏈相對過剩形成 Hb F，不產生 Hb Barts。\n❌ (D) Hb E disease 為 β 鏈結構異常，與 α／γ 鏈失衡無關。\n📚 出處：Hoffbrand's Essential Haematology 海洋性貧血章節；Hb Barts（γ4）與 Hb H（β4）之形成機制。"
+   "exp": "✅ (B) Hb Barts 為四個 γ 鏈構成的血紅素（γ4），對氧親和力極高但無法釋氧。Hb H disease 屬 α-thalassemia 重症型，胎兒期因 α 鏈嚴重不足，γ 鏈自行聚合成 Hb Barts，故見於此病嬰兒。\n❌ (A) α-thalassemia trait 為兩個 α 基因缺失（僅缺一個者為 silent carrier），成人的 γ 鏈製造量已很低，不會出現大量 Hb Barts。\n❌ (C) β-thalassemia trait 為 β 鏈不足，γ 鏈相對過剩形成 Hb F，不產生 Hb Barts。\n❌ (D) Hb E disease 為 β 鏈結構異常，與 α／γ 鏈失衡無關。\n📚 出處：Hoffbrand's Essential Haematology 海洋性貧血章節；Hb Barts（γ4）與 Hb H（β4）之形成機制。"
   },
   {
    "n": 3,
@@ -210,7 +210,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "THF polyglutamate"
    ],
    "a": 1,
-   "exp": "✅ (B) 進入細胞的 methyl THF 需經 methylenetetrahydrofolate reductase 轉換並多聚麩胺酸化，形成 5,10-methylene THF polyglutamate，才能作為 thymidylate synthase 的輔酶，將 dUMP 甲基化為 dTMP。\n❌ (A) DHF polyglutamate 為反應後產物，需再經 DHFR 還原成 THF 才能再利用，不直接參與 dTMP 生成。\n❌ (C) 未多聚麩胺酸化的 THF 無法有效留在細胞內或作為輔酶。\n❌ (D) THF polyglutamate 需先轉成 5,10-methylene 形式才具甲基供給能力。\n📚 出處：Harper's Biochemistry 葉酸代謝章節；5,10-methylene THF polyglutamate 與 thymidylate synthase 反應。"
+   "exp": "✅ (B) 進入細胞的 methyl THF 需先經維生素 B12 依賴的 methionine synthase 去甲基成為 THF，再多聚麩胺酸化並接上一碳單位，形成 5,10-methylene THF polyglutamate，才能作為 thymidylate synthase 的輔酶，將 dUMP 甲基化為 dTMP。\n❌ (A) DHF polyglutamate 為反應後產物，需再經 DHFR 還原成 THF 才能再利用，不直接參與 dTMP 生成。\n❌ (C) 未多聚麩胺酸化的 THF 無法有效留在細胞內或作為輔酶。\n❌ (D) THF polyglutamate 需先轉成 5,10-methylene 形式才具甲基供給能力。\n📚 出處：Harper's Biochemistry 葉酸代謝章節；5,10-methylene THF polyglutamate 與 thymidylate synthase 反應。"
   },
   {
    "n": 15,
@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "lymphocyte"
    ],
    "a": 3,
-   "exp": "✅ (D) t(8;21)(q22;q22) 使 RUNX1（AML1）與 RUNX1T1（ETO）融合，產生 AML1-ETO 融合基因，見於 FAB M2。\n❌ (A) t(9;11)(p22;q23) 為 MLL-AF9，見於 AML M5。\n❌ (B) inv(16)(p13;q22) 形成 CBFB-MYH11，見於 AML M4Eo。\n❌ (C) t(15;17)(q22;q22) 形成 PML-RARA，見於 APL（M3）。\n📚 出處：WHO 分類 RUNX1-RUNX1T1 AML 定義；Hoffbrand, Essential Haematology 染色體轉位章節。",
+   "exp": "✅ (D) 圖的縱軸為 CD45、橫軸為 SSC（反映細胞顆粒性）。A 群的 CD45 表現強而 SSC 低，表示細胞顆粒少且為成熟白血球，符合淋巴球（lymphocyte）的位置。\n❌ (A) monocyte 的 CD45 表現也強，但 SSC 比淋巴球高，位於 A 群的右側。\n❌ (B) neutrophil 顆粒多，SSC 高，CD45 表現中等，位於圖中右側那一大群。\n❌ (C) blast 的 SSC 低，但 CD45 表現較弱（CD45 dim），位置應在淋巴球下方，且健康成年人骨髓中比例很低。\n📚 出處：臨床血液學－流式細胞儀分析，CD45／SSC 圖之骨髓細胞分群",
    "fig": "img/q/104020_311_22_30.webp"
   },
   {
@@ -450,7 +450,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "T細胞受體有TCRαγ、TCRβδ兩種"
    ],
    "a": 0,
-   "exp": "✅ (A) 人類與小鼠基因體中已鑑定出四個 T 細胞受體基因座，分別為 α、β、γ、δ，可組成 TCRαβ 或 TCRγδ。\n❌ (B) 人類 TCR 基因位置為 α、δ 位於第 14 染色體，β 位於第 7 染色體，選項中 α、β 與 γ、δ 的染色體配對相反。\n❌ (C) 具 VDJ 三段重組者為 β 與 δ 鏈；α 與 γ 鏈僅有 VJ 重組，無 D 段。\n❌ (D) TCR 的配對形式為 αβ 與 γδ，不存在 αγ 或 βδ 配對。\n📚 出處：Abbas, Cellular and Molecular Immunology T 細胞受體基因重組章節。"
+   "exp": "✅ (A) 人類與小鼠基因體中已鑑定出四個 T 細胞受體基因座，分別為 α、β、γ、δ，可組成 TCRαβ 或 TCRγδ。\n❌ (B) 人類 TCR 基因位置為 α、δ 位於第 14 染色體，β、γ 位於第 7 染色體，選項把 α 與 γ 的位置寫錯。\n❌ (C) 具 VDJ 三段重組者為 β 與 δ 鏈；α 與 γ 鏈僅有 VJ 重組，無 D 段。\n❌ (D) TCR 的配對形式為 αβ 與 γδ，不存在 αγ 或 βδ 配對。\n📚 出處：Abbas, Cellular and Molecular Immunology T 細胞受體基因重組章節。"
   },
   {
    "n": 32,
@@ -492,7 +492,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "Chédiak-Higashi anomaly"
    ],
    "a": 0,
-   "exp": "✅ (A) pseudo Pelger-Huët anomaly 為嗜中性白血球核分葉不良（hyposegmentation），細胞核呈帶狀、啞鈴狀或僅兩葉而染色質聚集，類似 Pelger-Huët 但屬後天（感染、白血病、藥物等）所見，為此類形態最常見的原因。\n❌ (B) Alder-Reilly anomaly 的特徵是白血球細胞質出現粗大、深染的嗜天青顆粒，重點在顆粒而非核分葉變化。\n❌ (C) May-Hegglin anomaly 除核分葉不良外，尚需在白血球細胞質中看到淡藍色梭形包涵體（Döhle body-like），題圖未顯示包涵體。\n❌ (D) Chédiak-Higashi anomaly 的特徵是白血球內出現巨大嗜天青顆粒，與單純核分葉不良不同。\n📚 出處：Wintrobe's Clinical Hematology 白血球形態異常章節；Pelger-Huët 與 pseudo Pelger-Huët anomaly。",
+   "exp": "✅ (A) pseudo Pelger-Huët anomaly 為嗜中性白血球核分葉不良（hyposegmentation），細胞核呈帶狀、啞鈴狀或僅兩葉而染色質聚集，類似 Pelger-Huët 但屬後天（感染、白血病、藥物等）所見，為此類形態最常見的原因。\n❌ (B) Alder-Reilly anomaly 的特徵是白血球細胞質出現粗大、深染的嗜天青顆粒，重點在顆粒而非核分葉變化。\n❌ (C) May-Hegglin anomaly 的特徵是巨大血小板、血小板減少，以及白血球細胞質中的淡藍色梭形包涵體（Döhle body-like），並非核分葉不良，題圖也未顯示包涵體。\n❌ (D) Chédiak-Higashi anomaly 的特徵是白血球內出現巨大嗜天青顆粒，與單純核分葉不良不同。\n📚 出處：Wintrobe's Clinical Hematology 白血球形態異常章節；Pelger-Huët 與 pseudo Pelger-Huët anomaly。",
    "fig": "img/q/104020_311_22_34.webp"
   },
   {
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "Protein C"
    ],
    "a": 0,
-   "exp": "✅ (A) Tissue-type plasminogen activator（t-PA）由內皮細胞釋放，將 plasminogen 轉為 plasmin，直接啟動並促進 fibrinolysis。\n❌ (B) α1-antiplasmin 是 plasmin 的主要抑制物，會抑制纖維蛋白溶解。\n❌ (C) Antithrombin III 抑制凝血酶及多種凝血因子，屬抗凝而非促纖溶。\n❌ (D) Protein C 為抗凝蛋白，經活化後抑制 FVa、FVIIIa，非直接促進纖溶。\n📚 出處：Harper's Biochemistry 纖維蛋白溶解章節；t-PA 之角色。"
+   "exp": "✅ (A) Tissue-type plasminogen activator（t-PA）由內皮細胞釋放，將 plasminogen 轉為 plasmin，直接啟動並促進 fibrinolysis。\n❌ (B) antiplasmin 類抑制物的作用是抑制 plasmin、減少纖維蛋白溶解，並非促進；體內 plasmin 的主要抑制物是 α2-antiplasmin。\n❌ (C) Antithrombin III 抑制凝血酶及多種凝血因子，屬抗凝而非促纖溶。\n❌ (D) Protein C 為抗凝蛋白，經活化後抑制 FVa、FVIIIa，非直接促進纖溶。\n📚 出處：Harper's Biochemistry 纖維蛋白溶解章節；t-PA 之角色。"
   },
   {
    "n": 46,
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "血漿中vWF的半衰期約為8～12小時"
    ],
    "a": 2,
-   "exp": "✅ (C) 血漿中 vWF 濃度約為 1 µg/mL（約 10 µg/dL 或 100 U/dL），並非 1 µg/dL，故敘述錯誤。\n❌ (A) vWF 可與血小板 GPIb 及內皮下膠原結合，協助血小板貼附到受傷內皮，敘述正確。\n❌ (B) vWF 與第八因子形成複合物，保護 FVIII 免於降解，延長其半衰期，敘述正確。\n❌ (D) 血漿中 vWF 半衰期約 8～12 小時，敘述正確。\n📚 出處：Williams Hematology von Willebrand factor 章節；vWF 血中濃度與半衰期。"
+   "exp": "✅ (C) 血漿中 vWF 濃度約為 10 µg/mL（即約 1 mg/dL，相當於 100 U/dL），並非 1 µg/dL，故敘述錯誤。\n❌ (A) vWF 可與血小板 GPIb 及內皮下膠原結合，協助血小板貼附到受傷內皮，敘述正確。\n❌ (B) vWF 與第八因子形成複合物，保護 FVIII 免於降解，延長其半衰期，敘述正確。\n❌ (D) 血漿中 vWF 半衰期約 8～12 小時，敘述正確。\n📚 出處：Williams Hematology von Willebrand factor 章節；vWF 血中濃度與半衰期。"
   },
   {
    "n": 49,
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "anti-Diᵃ"
    ],
    "a": 0,
-   "exp": "✅ (A) 抗體篩檢表格若顯示與所有篩檢細胞（含 I 陽性與 I 陰性細胞）皆呈陽性反應，代表抗體不具 I 抗原特異性；anti-P1 屬冷抗體，通常只與 P1 陽性細胞反應，故最不可能。\n❌ (B) anti-Jka 為 Kidd 系統抗體，可與帶 Jka 抗原的篩檢細胞反應，符合表中型態。\n❌ (C) anti-E 為 Rh 系統抗體，常見且可表現出表中反應模式。\n❌ (D) anti-Dia 為 Diego 系統抗體，台灣地區較常見，亦可呈現表中型態。\n📚 出處：血庫學抗體篩檢與鑑定章節；antibody identification panel 判讀原則。",
+   "exp": "✅ (A) 表中篩檢細胞 1、2 只在 AHG 階段呈 2＋，室溫與 37℃ 皆為 0，自體細胞也為 0，屬 IgG 同種抗體的反應型態。anti-P1 多為 IgM 冷抗體，典型在室溫或更低溫就會凝集，與表中結果不符，故最不可能。\n❌ (B) anti-Jka 為 Kidd 系統抗體，多為 IgG，主要在 AHG 階段反應，符合表中型態。\n❌ (C) anti-E 為 Rh 系統抗體，多為 IgG，可只在 AHG 階段測得，符合表中反應模式。\n❌ (D) anti-Dia 為 Diego 系統抗體，台灣地區較常見，多為 IgG 而在 AHG 階段反應，亦可呈現表中型態。\n📚 出處：血庫學抗體篩檢與鑑定章節；antibody identification panel 判讀原則。",
    "fig": "img/q/104020_311_22_63.webp"
   },
   {
@@ -958,7 +958,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "anti-Cw"
    ],
    "a": 0,
-   "exp": "✅ (A) Rh 系統抗原常一起遺傳，anti-E 常與 anti-c 同時被檢出（尤其 R1R2 或 R2R2 個體接受 R1R1 血液後），兩者為 Rh 系統常見的合併抗體。\n❌ (B) anti-D 與 anti-E 雖同屬 Rh 系統，但不會特別「常一起」被檢出，且 anti-D 多見於 Rh 陰性個體。\n❌ (C) anti-C 與 anti-E 屬對偶抗原抗體，通常不會同時出現。\n❌ (D) anti-Cw 為低頻抗原抗體，與 anti-E 無特殊關聯。\n📚 出處：血庫學 Rh 系統抗體章節；anti-E 與 anti-c 之常見合併出現。"
+   "exp": "✅ (A) Rh 系統抗原常一起遺傳，anti-E 常與 anti-c 同時被檢出（尤其 R1R1 個體缺乏 c 與 E 抗原，接受帶有 cE 的 R1R2 或 R2R2 血液後），兩者為 Rh 系統常見的合併抗體。\n❌ (B) anti-D 與 anti-E 雖同屬 Rh 系統，但不會特別「常一起」被檢出，且 anti-D 多見於 Rh 陰性個體。\n❌ (C) C 的對偶抗原是 c，E 的對偶抗原是 e；帶 E 的血球多同時帶 c 而非 C，故與 anti-E 常合併出現的是 anti-c，不是 anti-C。\n❌ (D) anti-Cw 為低頻抗原抗體，與 anti-E 無特殊關聯。\n📚 出處：血庫學 Rh 系統抗體章節；anti-E 與 anti-c 之常見合併出現。"
   },
   {
    "n": 68,
@@ -1001,7 +1001,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "ABO血型與MN血型結果均為直接排除"
    ],
    "a": 0,
-   "exp": "✅ (A) 子為 Jk(a+b-)，父為 Jk(a-b+)、母為 Jk(a+b+)。子之 Jka 必來自母（母有 Jka），Jkb 必來自父（父有 Jkb），遺傳上完全相符，故 Kidd 血型結果不構成排除；若嚴格看，子表現 Jk(a+b-) 可由母提供 Jka、父提供 Jkb 解釋，故非排除。\n❌ (B) 父 MM、母 NN、子 NN：子 N 來自母，M 應來自父，但父為 MM 無 N，故 MN 血型結果具排除能力。\n❌ (C) 父 A、母 A、子 AB：子 B 基因無法由 A 型父母提供，ABO 結果為直接排除。\n❌ (D) ABO 與 MN 結果均為直接排除，非僅 ABO。\n📚 出處：血庫學親子鑑定章節；血型遺傳排除原則（直接排除與間接排除）。"
+   "exp": "✅ (A) 父為 Jk(a-b+)，基因型推定為 Jkb/Jkb，必定會傳 Jkb 給子女；但子為 Jk(a+b-)，沒有 Jkb。子缺少父親必傳的抗原，且判斷須假定父為同型合子，故 Kidd 血型結果為間接排除。\n❌ (B) 父 MM 必傳 M 給子女，但子為 NN、沒有 M，故 MN 血型結果具排除能力，屬間接排除。\n❌ (C) 父 A、母 A、子 AB：子 B 基因無法由 A 型父母提供，ABO 結果為直接排除。\n❌ (D) 只有 ABO 為直接排除（子有父母皆無的 B 抗原）；MN 是子缺少父親必傳的 M 抗原，屬間接排除。\n📚 出處：血庫學親子鑑定章節；血型遺傳排除原則（直接排除與間接排除）。"
   },
   {
    "n": 71,
@@ -1085,7 +1085,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "O型病人血型被誤判為B型"
    ],
    "a": 0,
-   "exp": "✅ (A) 大交叉試驗（major crossmatch）是將病人血清與捐血者紅血球反應。若病人本身為 A 型卻被誤測為 O 型，只是病人血型標示錯誤，不影響病人血清與捐血者紅血球（多為 O 型）之反應，故一定無法偵測出。\n❌ (B) A 型血袋被誤測為 AB 型：捐血者紅血球實際為 A 型，若病人血清有 anti-A，大交叉會呈陽性而被偵測。\n❌ (C) Rh 陰性血袋被誤標為 RhD 陽性：病人血清若有 anti-D，與實際 Rh 陰性血球不反應，不會被偵測；但若誤標方向相反（Rh 陽性標為陰性）則會被偵測，故非「一定無法」。\n❌ (D) O 型病人被誤判為 B 型：病人血清無 anti-A、anti-B，大交叉仍可能陰性，但此為病人血清問題，與 A 選項相較，A 為最典型「一定無法偵測」。\n📚 出處：血庫學交叉試驗章節；major crossmatch 原理與偵測限制。"
+   "exp": "✅ (A) 大交叉試驗（major crossmatch）是將病人血清與捐血者紅血球反應。若病人本身為 A 型卻被誤測為 O 型，只是病人血型標示錯誤，不影響病人血清與捐血者紅血球（多為 O 型）之反應，故一定無法偵測出。\n❌ (B) A 型血袋被誤測為 AB 型：捐血者紅血球實際為 A 型，若病人血清有 anti-A，大交叉會呈陽性而被偵測。\n❌ (C) Rh 陰性血袋被誤標為 RhD 陽性：病人血清即使有 anti-D，也不與實際 Rh 陰性的血球反應，大交叉同樣難以發現此錯誤；誤標方向相反（Rh 陽性標為陰性）時，也要病人已有 anti-D 才會被偵測。本題以 A 的 ABO 誤判配到 O 型血為最典型的情況。\n❌ (D) O 型病人被誤判為 B 型：病人血清含 anti-A 與 anti-B，若配給 B 型血，anti-B 會凝集捐血者的 B 型紅血球，大交叉呈不相合，可以偵測出來。\n📚 出處：血庫學交叉試驗章節；major crossmatch 原理與偵測限制。"
   },
   {
    "n": 77,
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "chronic myeloid leukemia"
    ],
    "a": 2,
-   "exp": "✅ (C) 病患周邊血液出現許多細胞膜有不規則突起（毛髮狀）的異常單核細胞，即 hairy cell，加上肝脾腫大、淋巴結腫大、全血球減少傾向，最可能為 hairy cell leukemia（毛狀細胞白血病）。\n❌ (A) Multiple myeloma 以漿細胞增生、骨痛、高血鈣、腎功能異常為主，抹片見漿細胞而非毛狀細胞。\n❌ (B) Hodgkin lymphoma 特徵為 Reed-Sternberg 細胞，非毛狀細胞。\n❌ (D) Chronic myeloid leukemia 周邊血液以各階段顆粒球增生為主，可見嗜鹼性球增加，非毛狀細胞。\n📚 出處：臨床血液學白血病章節；hairy cell leukemia 之臨床與抹片特徵。",
+   "exp": "✅ (C) 病患周邊血液出現許多細胞膜有不規則突起（毛髮狀）的異常單核細胞，即 hairy cell，加上肝脾腫大、淋巴結腫大、紅血球與血小板偏低（本例白血球因異常細胞增多而上升），最可能為 hairy cell leukemia（毛狀細胞白血病）。\n❌ (A) Multiple myeloma 以漿細胞增生、骨痛、高血鈣、腎功能異常為主，抹片見漿細胞而非毛狀細胞。\n❌ (B) Hodgkin lymphoma 特徵為 Reed-Sternberg 細胞，非毛狀細胞。\n❌ (D) Chronic myeloid leukemia 周邊血液以各階段顆粒球增生為主，可見嗜鹼性球增加，非毛狀細胞。\n📚 出處：臨床血液學白血病章節；hairy cell leukemia 之臨床與抹片特徵。",
    "fig": "img/q/104020_311_22_77.webp"
   },
   {

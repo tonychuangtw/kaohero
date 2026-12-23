@@ -377,7 +377,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med6'] = {
     "marginal insertion"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖中臍帶血管在到達胎盤前即失去華通氏膠的保護，直接走在胎膜上再進入胎盤——這是「帆狀臍帶附著」，若血管跨越子宮頸內口即形成前置血管，破水時可能造成胎兒致命性失血。\n❌ (B) 假結是臍帶血管迂曲或華通氏膠局部堆積形成的隆起，無臨床意義。\n❌ (C) 分叉狀附著是臍帶血管在附著點前就分開但仍有膠質包覆。\n❌ (D) 邊緣附著（球拍狀胎盤）是臍帶接在胎盤邊緣，血管仍受保護。\n📚 出處：Williams Obstetrics, 26th ed.（Abnormalities of the umbilical cord: velamentous insertion）。",
+   "exp": "✅ (A) 圖中臍帶血管在到達胎盤前即失去華通氏膠的保護，直接走在胎膜上再進入胎盤——這是「帆狀臍帶附著」，若血管跨越子宮頸內口即形成前置血管，破水時可能造成胎兒致命性失血。\n❌ (B) 假結是臍帶血管迂曲或華通氏膠局部堆積形成的隆起，無臨床意義。\n❌ (C) 分叉狀附著是臍帶血管在即將進入胎盤前就分開並失去華通氏膠、只剩羊膜包覆，但附著處仍在胎盤本體上，血管不是在胎膜間行走一段距離才到胎盤。\n❌ (D) 邊緣附著（球拍狀胎盤）是臍帶接在胎盤邊緣，血管仍受保護。\n📚 出處：Williams Obstetrics, 26th ed.（Abnormalities of the umbilical cord: velamentous insertion）。",
    "fig": "img/q/104090_302_44_26.webp"
   },
   {

@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['nut-105-1-nut5'] = {
     "TSF＝0.314×（MAMC－MAC）"
    ],
    "a": 2,
-   "exp": "✅ (C) 三頭肌皮褶厚度（TSF）測量的是皮下脂肪，上臂肌肉周長須由上臂圍（MAC）扣除脂肪部分。公式為 MAMC＝MAC－(π×TSF)，以 π＝3.14 代入即得 MAMC＝MAC－0.314×TSF。\n❌ (A) MAC 為直接量測的上臂圍，並非由 TSF 換算而來，此式無依據。\n❌ (B) TSF 為直接以皮褶計量測，無法由 MAMC 推算。\n❌ (D) 此式移項方向錯誤，MAMC 應等於 MAC 減去脂肪周長，而非 MAMC 減 MAC。\n📚 出處：臨床營養評估之人体測量學（anthropometry）：mid-arm muscle circumference 計算公式 MAMC＝MAC－π×TSF"
+   "exp": "✅ (C) 三頭肌皮褶厚度（TSF）測量的是皮下脂肪，上臂肌肉周長須由上臂圍（MAC）扣除脂肪部分。公式為 MAMC＝MAC－(π×TSF)；皮褶厚度慣以毫米（mm）測量，換算成公分須除以 10，係數即為 3.14÷10＝0.314，得 MAMC（cm）＝MAC（cm）－0.314×TSF（mm）。若 TSF 以公分計，係數應為 3.14；題幹將 TSF 標為公分，與 0.314 並不相合，但四個選項中只有本項的關係式正確。\n❌ (A) MAC 為直接量測的上臂圍，並非由 TSF 換算而來，此式無依據。\n❌ (B) TSF 為直接以皮褶計量測，無法由 MAMC 推算。\n❌ (D) 此式移項方向錯誤，MAMC 應等於 MAC 減去脂肪周長，而非 MAMC 減 MAC。\n📚 出處：臨床營養評估之人体測量學（anthropometry）：mid-arm muscle circumference 計算公式 MAMC＝MAC－π×TSF"
   },
   {
    "n": 22,

@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
     "Proteus penneri"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Escherichia coli 為革蘭氏陰性桿菌，無鞭毛不遊走（臨床上以 IMViC 與血清分型辨識），氧化酶陰性、乳糖發酵陽性（MacConkey 上呈粉紅色），PYR 試驗陰性，符合所有敘述。\n❌ (B) Staphylococcus aureus 為革蘭氏陽性球菌，革蘭氏染色即不符，且觸酶陽性。\n❌ (C) Haemophilus influenzae 為革蘭氏陰性球桿菌但需 X、V 因子，乳糖不發酵，PYR 陰性但選項條件不合。\n❌ (D) Proteus penneri 為革蘭氏陰性、會 swarming 遊走，且乳糖不發酵，不符。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節；臨床微生物學「E. coli 生化鑑定」。"
+   "exp": "✅ (A) 說明：Escherichia coli 為革蘭氏陰性桿菌，氧化酶陰性、乳糖發酵陽性（MacConkey 上呈粉紅色），PYR 試驗陰性；多數菌株具周鞭毛、有運動性，但有部分菌株不具運動性，四個選項中只有它能符合題述的其餘條件。\n❌ (B) Staphylococcus aureus 為革蘭氏陽性球菌，革蘭氏染色即不符，且觸酶陽性。\n❌ (C) Haemophilus influenzae 為革蘭氏陰性球桿菌但需 X、V 因子，乳糖不發酵，PYR 陰性但選項條件不合。\n❌ (D) Proteus penneri 為革蘭氏陰性、會 swarming 遊走，且乳糖不發酵，不符。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節；臨床微生物學「E. coli 生化鑑定」。"
   },
   {
    "n": 3,
@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
     "Brilliant Green"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：MacConkey agar 為選擇性與鑑別性培養基，其抑制革蘭氏陽性菌生長的成分為 bile salts（膽鹽）與 crystal violet，故選 bile salts。\n❌ (B) Eosin Y 為 EMB agar 的指示劑／染料，並非 MacConkey agar 的抑制成分。\n❌ (C) Methylene blue 亦為 EMB agar 的成分，非 MacConkey agar 的抑制劑。\n❌ (D) Brilliant green 常用於 Salmonella-Shigella agar、Hektoen enteric agar 等，並非 MacConkey agar 的成分。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「MacConkey agar 成分與原理」；臨床微生物學課本培養基章節。"
+   "exp": "✅ (A) 說明：MacConkey agar 為選擇性與鑑別性培養基，其抑制革蘭氏陽性菌生長的成分為 bile salts（膽鹽）與 crystal violet，故選 bile salts。\n❌ (B) Eosin Y 為 EMB agar 的指示劑／染料，並非 MacConkey agar 的抑制成分。\n❌ (C) Methylene blue 亦為 EMB agar 的成分，非 MacConkey agar 的抑制劑。\n❌ (D) Brilliant green 常用於 Salmonella-Shigella agar、brilliant green agar 等，並非 MacConkey agar 的成分。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「MacConkey agar 成分與原理」；臨床微生物學課本培養基章節。"
   },
   {
    "n": 24,
@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
     "Proteus spp."
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Enterobacter spp. 不具 thiosulfate reductase，無法將含硫化合物還原成 H2S，故在 TSI／KIA 上呈 H2S 陰性。\n❌ (A) Edwardsiella spp.（尤以 E. tarda）為 H2S 陽性，可產生大量 H2S。\n❌ (B) Salmonella spp. 為 H2S 陽性（S. Typhi 除外），TSI 呈黑色。\n❌ (D) Proteus spp. 為 H2S 陽性，TSI 呈黑色。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Enterobacteriaceae 生化特性表」；臨床微生物學課本腸內菌鑑定章節。"
+   "exp": "✅ (C) 說明：Enterobacter spp. 不具 thiosulfate reductase，無法將含硫化合物還原成 H2S，故在 TSI／KIA 上呈 H2S 陰性。\n❌ (A) Edwardsiella spp.（尤以 E. tarda）為 H2S 陽性，可產生大量 H2S。\n❌ (B) Salmonella spp. 多為 H2S 陽性，TSI 呈黑色（S. Typhi 僅產生少量，S. Paratyphi A 則多為陰性）。\n❌ (D) Proteus spp. 為 H2S 陽性，TSI 呈黑色。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Enterobacteriaceae 生化特性表」；臨床微生物學課本腸內菌鑑定章節。"
   },
   {
    "n": 33,
@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
     "Bacteroides fragilis"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Clostridium difficile 具有周毛（peritrichous flagella），在厭氧培養下具運動性，為此題唯一具運動性的厭氧菌。\n❌ (A) Clostridium perfringens 無鞭毛、不具運動性，在培養基上呈游走性生長是毒素作用而非真正運動。\n❌ (B) Bilophila wadsworthia 為不具運動性的革蘭氏陰性厭氧桿菌。\n❌ (D) Bacteroides fragilis 無鞭毛、不具運動性。\n📚 出處：臨床微生物學「厭氧菌鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Bacteria 章節。"
+   "exp": "✅ (C) 說明：Clostridium difficile 具有周毛（peritrichous flagella），在厭氧培養下具運動性，為此題唯一具運動性的厭氧菌。\n❌ (A) Clostridium perfringens 無鞭毛、不具運動性，在血液培養基上的特徵是毒素造成的雙層溶血環，不呈游走性生長。\n❌ (B) Bilophila wadsworthia 為不具運動性的革蘭氏陰性厭氧桿菌。\n❌ (D) Bacteroides fragilis 無鞭毛、不具運動性。\n📚 出處：臨床微生物學「厭氧菌鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Bacteria 章節。"
   },
   {
    "n": 42,
@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
     "pH指示劑"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：methylene blue-glucose diphasic 培養基中，甲基藍可抑制其他黴漿菌（如 M. hominis、M. fermentans）生長，使 M. pneumoniae 選擇性增殖，並兼作氧化還原指示劑。\n❌ (A) 培養基養分來自 broth 的 glucose、血清等成分，甲基藍並非提供養分。\n❌ (B) 抑制黴菌靠的是青黴素、醋酸鉈等成分，並非甲基藍之主要功能。\n❌ (D) 甲基藍在還原時褪色可作指示，但此培養基設計的主要目的是選擇性抑制其他黴漿菌。\n📚 出處：臨床微生物學「Mycoplasma pneumoniae 培養與選擇性培養基」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Mycoplasma 章節。"
+   "exp": "✅ (C) 說明：methylene blue-glucose diphasic 培養基中，甲基藍可抑制其他黴漿菌（如 M. hominis、M. fermentans）生長，使 M. pneumoniae 選擇性增殖，並兼作氧化還原指示劑。\n❌ (A) 培養基養分來自 broth 的 glucose、血清等成分，甲基藍並非提供養分。\n❌ (B) 抑制黴菌並非甲基藍在此培養基的主要功能；另添加的青黴素則是用來抑制雜細菌，黴漿菌無細胞壁故不受影響。\n❌ (D) 甲基藍在還原時褪色可作指示，但此培養基設計的主要目的是選擇性抑制其他黴漿菌。\n📚 出處：臨床微生物學「Mycoplasma pneumoniae 培養與選擇性培養基」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Mycoplasma 章節。"
   },
   {
    "n": 43,
@@ -769,7 +769,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
     "上皮細胞"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：院內腸胃道感染之診斷，引流物鏡檢發現多核形巨細胞（pus cell）具診斷意義，表示有發炎感染。\n❌ (A) 血小板非感染診斷之指標。\n❌ (C) 紅血球僅代表出血，無法證實感染。\n❌ (D) 上皮細胞為正常黏膜剝落，非感染證據。\n📚 出處：醫院感染管制相關指引；CDC/NHSN 院內感染監測定義「Gastrointestinal System Infection」。"
+   "exp": "✅ (B) 說明：依院內腸胃道感染的監測定義，病人有噁心、嘔吐、腹痛等無其他原因可解釋的症狀，且引流物或組織鏡檢發現多核形巨細胞（multinucleated giant cell）者，可歸類為腸胃道感染；此細胞與膿細胞（pus cell，即嗜中性白血球）不同。\n❌ (A) 血小板非感染診斷之指標。\n❌ (C) 紅血球僅代表出血，無法證實感染。\n❌ (D) 上皮細胞為正常黏膜剝落，非感染證據。\n📚 出處：醫院感染管制相關指引；CDC/NHSN 院內感染監測定義「Gastrointestinal System Infection」。"
   },
   {
    "n": 55,
@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
     "Proteus vulgaris"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Proteus vulgaris 在 TSI 呈 A/A（發酵葡萄糖及乳糖）、H2S 陽性、indole 陽性、urease 陽性、具 motility，符合題述所有生化特徵。\n❌ (A) Klebsiella pneumoniae 為 TSI A/A、H2S 陰性、indole 陰性、urease 陽性但不具 motility。\n❌ (B) Shigella sonnei 為 TSI K/A（不產氣）、H2S 陰性、indole 陰性、urease 陰性、無 motility。\n❌ (C) Salmonella typhi 為 TSI K/A、H2S 陽性、indole 陰性、urease 陰性，與題述不符。\n📚 出處：臨床微生物學「腸內菌生化鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
+   "exp": "✅ (D) 說明：Proteus vulgaris 在 TSI 呈 A/A（發酵葡萄糖及蔗糖，不發酵乳糖）、H2S 陽性、indole 陽性、urease 陽性、具 motility，符合題述所有生化特徵。\n❌ (A) Klebsiella pneumoniae 為 TSI A/A、H2S 陰性、indole 陰性、urease 陽性但不具 motility。\n❌ (B) Shigella sonnei 為 TSI K/A（不產氣）、H2S 陰性、indole 陰性、urease 陰性、無 motility。\n❌ (C) Salmonella typhi 為 TSI K/A、H2S 陽性、indole 陰性、urease 陰性，與題述不符。\n📚 出處：臨床微生物學「腸內菌生化鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
   },
   {
    "n": 79,

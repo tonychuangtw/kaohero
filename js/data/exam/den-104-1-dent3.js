@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent3'] = {
     "角成形器（angle former）"
    ],
    "a": 0,
-   "exp": "✅ (A) 鋤形器的刀刃切緣與把柄長軸垂直，適合往回拉刨平窩洞的壁面與底面。\n❌ (B) 鑿的切緣與把柄軸平行，用於往前推削牙釉質。\n❌ (C) 斧的切緣與刀刃平面平行、與把柄軸平行。\n❌ (D) 角成形器的切緣與刀刃呈角度，用於修整線角。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，手器械章節"
+   "exp": "✅ (A) 鋤形器的刀刃切緣與把柄長軸垂直，適合往回拉刨平窩洞的壁面與底面。\n❌ (B) 鑿的切緣雖也與把柄軸垂直，但刃部與把柄近乎成直線，主要用於往前推削牙釉質，而不是刨平窩洞壁。\n❌ (C) 斧的切緣與刀刃平面平行、與把柄軸平行。\n❌ (D) 角成形器的切緣與刀刃呈角度，用於修整線角。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，手器械章節"
   },
   {
    "n": 38,
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent3'] = {
     "切削邊緣角（cutting edge angle）"
    ],
    "a": 3,
-   "exp": "✅ (D) 四位數命名法比三位數多出的那一個數字，代表「切削邊緣與刀刃長軸所成的角度」，用在切緣不與刀刃垂直的器械上。\n❌ (A) 刃寬是第一個數字。\n❌ (B) 刃長是第三（或四位數中的第三）個數字。\n❌ (C) 刃角是最後一個數字。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，器械命名章節"
+   "exp": "✅ (D) 四位數命名法比三位數多出的那一個數字（排在第二位），代表「切削邊緣與把柄長軸所成的角度」（以百分度表示），用在切緣不與刀刃垂直的器械上。\n❌ (A) 刃寬是第一個數字。\n❌ (B) 刃長是三位數中的第二個數字、四位數中的第三個數字。\n❌ (C) 刃角是最後一個數字。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，器械命名章節"
   },
   {
    "n": 39,

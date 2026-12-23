@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
     "以壓力變化偵測二氧化碳的產生"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：BACTEC 9240 為連續監測血液培養系統，瓶內含螢光感應器，細菌代謝產生 CO2 使感應器螢光強度改變，藉此偵測陽性。\n❌ (A) 比色法並非 BACTEC 9240 的偵測原理，其以螢光感應為主。\n❌ (B) 紅外線偵測 CO2 為部分自動化系統的方式，非 BACTEC 9240。\n❌ (D) 壓力變化偵測見於其他系統（如 BacT/Alert 早期概念差異），非本系統原理。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, 血液培養自動化系統章節；BACTEC 9240 操作原理。"
+   "exp": "✅ (C) 說明：BACTEC 9240 為連續監測血液培養系統，瓶內含螢光感應器，細菌代謝產生 CO2 使感應器螢光強度改變，藉此偵測陽性。\n❌ (A) 比色法並非 BACTEC 9240 的偵測原理，其以螢光感應為主。\n❌ (B) 紅外線偵測 CO2 為部分自動化系統的方式，非 BACTEC 9240。\n❌ (D) 壓力變化偵測見於其他系統（如 ESP／VersaTREK），非本系統原理。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, 血液培養自動化系統章節；BACTEC 9240 操作原理。"
   },
   {
    "n": 3,
@@ -293,7 +293,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
     "①③④②"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：痰液分枝桿菌培養前處理標準順序為先液化、再除污、接著中和、最後離心濃縮，即①②③④。\n❌ (A) ④離心濃縮不可放最前，須先去污中和後才濃縮。\n❌ (C) ③中和須在②除污之後，此順序錯誤。\n❌ (D) 中和須在離心濃縮之前，此順序將③與④次序顛倒。\n📚 出處：分枝桿菌檢驗標準作業；NALC-NaOH 前處理流程（液化→除污→中和→濃縮）。"
+   "exp": "✅ (B) 說明：痰液分枝桿菌培養前處理標準順序為先液化、再除污、接著中和、最後離心濃縮，即①②③④。\n❌ (A) ④離心濃縮不可放最前，須先去污中和後才濃縮。\n❌ (C) ③中和須在②除污之後，此順序錯誤。\n❌ (D) ②除污須在③中和與④離心濃縮之前，此順序卻把除污排到最後，故錯誤。\n📚 出處：分枝桿菌檢驗標準作業；NALC-NaOH 前處理流程（液化→除污→中和→濃縮）。"
   },
   {
    "n": 21,
@@ -869,7 +869,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
     "因過度退染，故重新染色"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：陰道分泌物抹片革蘭氏染色下，若見許多藍色（革蘭氏陽性）多核性白血球及雙球菌，應警覺可能為過度退染造成革蘭氏陽性菌被誤判，宜重新染色確認；實際上致病雙球菌多為革蘭氏陰性。\n❌ (A) 革蘭氏陽性雙球菌：藍色雖代表陽性，但陰道感染常見致病雙球菌為陰性，須排除退染誤差。\n❌ (B) 革蘭氏陰性雙球菌：應呈紅色，與所見藍色不符。\n❌ (D) 過度退染：過度退染會使陽性菌誤呈陰性，與所見藍色亦不合，應為退染不完全。\n📚 出處：臨床微生物學「革蘭氏染色品管與判讀」；Mahon & Lehman, Textbook of Diagnostic Microbiology, 革蘭氏染色章節。"
+   "exp": "✅ (C) 說明：多核性白血球在革蘭氏染色正常應被複染成紅色，若抹片上白血球與雙球菌都呈藍色，表示結晶紫未完全退染，此時雙球菌的藍色不可信，無法據以判定陽性或陰性，應重新染色後再判讀。\n❌ (A) 革蘭氏陽性雙球菌：藍色雖代表陽性，但陰道感染常見致病雙球菌為陰性，須排除退染誤差。\n❌ (B) 革蘭氏陰性雙球菌：應呈紅色，與所見藍色不符。\n❌ (D) 過度退染：過度退染會使陽性菌誤呈陰性，與所見藍色亦不合，應為退染不完全。\n📚 出處：臨床微生物學「革蘭氏染色品管與判讀」；Mahon & Lehman, Textbook of Diagnostic Microbiology, 革蘭氏染色章節。"
   },
   {
    "n": 62,
@@ -1028,7 +1028,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
     "Malassezia furfur"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：黑毛症（Black piedra）的致病菌為 Piedraia hortae，會在髮幹上形成黑色硬結節。\n❌ (B) Aspergillus niger 為環境黴菌，造成麴菌症，不引起 black piedra。\n❌ (C) Hortaea werneckii 造成白毛症（White piedra），非黑毛症。\n❌ (D) Malassezia furfur 造成花斑癬（Tinea versicolor），與黑毛症無關。\n📚 出處：臨床微生物學「Piedraia hortae 與 Black piedra」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Superficial Mycoses 章節。"
+   "exp": "✅ (A) 說明：黑毛症（Black piedra）的致病菌為 Piedraia hortae，會在髮幹上形成黑色硬結節。\n❌ (B) Aspergillus niger 為環境黴菌，造成麴菌症，不引起 black piedra。\n❌ (C) Hortaea werneckii 造成黑癬（Tinea nigra），多在手掌、足底出現褐黑色斑，非黑毛症；白毛症（White piedra）則由 Trichosporon 屬引起。\n❌ (D) Malassezia furfur 造成花斑癬（Tinea versicolor），與黑毛症無關。\n📚 出處：臨床微生物學「Piedraia hortae 與 Black piedra」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Superficial Mycoses 章節。"
   },
   {
    "n": 73,

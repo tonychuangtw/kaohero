@@ -701,7 +701,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med3'] = {
     "僅①③⑤"
    ],
    "a": 3,
-   "exp": "✅ (D) ①③⑤：杵狀指的常見原因包括肺癌（尤其非小細胞肺癌）、支氣管擴張症等慢性化膿性肺病，以及肝硬化（肝肺症候群）。\n❌ (A) 把急性肺炎也算進去是錯的——杵狀指是「慢性」缺氧與病程的表現，急性肺炎來不及形成。\n❌ (B) 漏掉了最重要的肺癌，且含錯誤的急性肺炎相關思路。\n❌ (C) 同樣含急性肺炎且漏掉肺癌與支氣管擴張症（發紺型先天性心臟病與克隆氏症確實也會杵狀指，但本例 60 歲有長期咳痰史，優先鑑別應是 ①③⑤）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Approach to the Patient with Disease of the Respiratory System（Clubbing）。"
+   "exp": "✅ (D) ①③⑤：杵狀指的常見原因包括肺癌（尤其非小細胞肺癌）、支氣管擴張症等慢性化膿性肺病，以及肝硬化（肝肺症候群）。\n❌ (A) 把急性肺炎也算進去是錯的——杵狀指是「慢性」缺氧與病程的表現，急性肺炎來不及形成。\n❌ (B) 漏掉了最重要的肺癌——60 歲、長期咳痰又有關節痠痛與杵狀指，肺癌必須優先列入鑑別。\n❌ (C) 同樣含急性肺炎且漏掉肺癌與支氣管擴張症（發紺型先天性心臟病與克隆氏症確實也會杵狀指，但本例 60 歲有長期咳痰史，優先鑑別應是 ①③⑤）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Approach to the Patient with Disease of the Respiratory System（Clubbing）。"
   },
   {
    "n": 50,

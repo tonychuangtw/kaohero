@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
     "Fe³⁺；Fe³⁺"
    ],
    "a": 3,
-   "exp": "✅ (D) 鐵的儲存形式一律為三價：ferritin 由 apoferritin 外殼包覆氫氧化磷酸鐵（Fe3+）核心；hemosiderin 為 ferritin 部分降解、去蛋白後的聚集物，內含鐵同樣是 Fe3+，故兩者皆為 Fe3+。\n❌ (A) 二價鐵（Fe2+）是腸道吸收與進出細胞時的運送形式，不是儲存形式，兩者皆寫 Fe2+ 錯誤。\n❌ (B) ferritin 內為 Fe3+ 無誤，但 hemosiderin 並非 Fe2+，其鐵仍為三價。\n❌ (C) 兩項均寫反：ferritin 儲存的不是 Fe2+，hemosiderin 也非由 Fe3+ 與 Fe2+ 交替存在。\n📚 出處：鐵代謝；ferritin 與 hemosiderin 之鐵儲存化學形式。"
+   "exp": "✅ (D) 鐵的儲存形式一律為三價：ferritin 由 apoferritin 外殼包覆氫氧化磷酸鐵（Fe3+）核心；hemosiderin 為 ferritin 部分降解、去蛋白後的聚集物，內含鐵同樣是 Fe3+，故兩者皆為 Fe3+。\n❌ (A) 二價鐵（Fe2+）是腸道吸收與進出細胞時的運送形式，不是儲存形式，兩者皆寫 Fe2+ 錯誤。\n❌ (B) ferritin 內為 Fe3+ 無誤，但 hemosiderin 並非 Fe2+，其鐵仍為三價。\n❌ (C) hemosiderin 為 Fe3+ 無誤，但 ferritin 內儲存的鐵是 Fe3+，不是 Fe2+。\n📚 出處：鐵代謝；ferritin 與 hemosiderin 之鐵儲存化學形式。"
   },
   {
    "n": 9,
@@ -857,7 +857,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
     "重新採檢，送檢時全程冰浴，保持檢體持續混合"
    ],
    "a": 1,
-   "exp": "✅ (B) 血液抹片見血小板衛星現象（platelet satellitism），即血小板環繞於嗜中性球周圍，是 EDTA 依賴性假性血小板低下；應改用含 citrate 抗凝劑採血管重抽以獲得正確血小板數。\n❌ (A) EDTA 造成體外血小板凝集，血液抹片反而會低估血小板數，無法確認 30,000/µL 之真實數值。\n❌ (C) 抹片為血小板衛星現象，並非瘧原蟲感染，不需傳染病通報。\n❌ (D) 冰浴與持續混合並非 EDTA 假性血小板低下之處理方式，反而應改用 citrate 管重抽。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods，Platelet 檢驗章；EDTA-dependent pseudothrombocytopenia / platelet satellitism。",
+   "exp": "✅ (B) 血液抹片見多處血小板彼此聚集成團（platelet clumping），計數儀無法把成團的血小板逐一計入而低估數目，是 EDTA 依賴性假性血小板低下；應改用含 citrate 抗凝劑採血管重抽以獲得正確血小板數。\n❌ (A) EDTA 造成體外血小板凝集，使自動血球計數儀低估血小板數；抹片上可見成團的血小板，正說明 30,000/µL 不是真實數值，無法確認該報告。\n❌ (C) 抹片所見為血小板凝集成團，並非瘧原蟲感染，不需傳染病通報。\n❌ (D) 冰浴與持續混合並非 EDTA 假性血小板低下之處理方式，反而應改用 citrate 管重抽。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods，Platelet 檢驗章；EDTA-dependent pseudothrombocytopenia / platelet clumping。",
    "fig": "img/q/104090_308_22_60.webp"
   },
   {
@@ -998,7 +998,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
     "是Jk（a－b－）者所產生的抗體"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯誤。anti-Jk3 為 Jk(a－b－) 個體產生，其血清會與所有 Jk(a＋b＋)、Jk(a＋b－)、Jk(a－b＋) 紅血球反應，故不會不與 Jk(a＋b－) 反應。\n❌ (A) anti-Jk3 多屬 IgG，可經胎盤，正確。\n❌ (C) 自體抗體不會與自身 Jk(a－b－) 紅血球反應，正確。\n❌ (D) 確認其為 Jk(a－b－) 者產生之抗體，正確。\n📚 出處：AABB Technical Manual Kidd 系統 anti-Jk3 章節。"
+   "exp": "✅ (B) 錯誤。anti-Jk3 為 Jk(a－b－) 個體產生，其血清會與所有 Jk(a＋b＋)、Jk(a＋b－)、Jk(a－b＋) 紅血球反應，故不會不與 Jk(a＋b－) 反應。\n❌ (A) anti-Jk3 多屬 IgG，可經胎盤，正確。\n❌ (C) anti-Jk3 為同種抗體，病人自身紅血球為 Jk(a－b－)、缺乏 Jk3 抗原，故不反應，正確。\n❌ (D) 確認其為 Jk(a－b－) 者產生之抗體，正確。\n📚 出處：AABB Technical Manual Kidd 系統 anti-Jk3 章節。"
   },
   {
    "n": 71,
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
     "台灣成人i血型大多伴隨有先天性白內障"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤。I 抗原並非由 i 抗原經分解酵素形成；新生兒紅血球以 i（線性多聚 N-acetyllactosamine）為主，隨年齡增長分枝酵素（如 β-1,3-GlcNAc transferase）作用使 i 轉變為分枝的 I 抗原。\n❌ (B) I 與 i 在紅血球上的表現相互消長，正確。\n❌ (C) 成人主要表現 I 抗原，正確。\n❌ (D) 台灣成人 i 血型（持續性 i）大多伴隨先天性白內障，正確。\n📚 出處：AABB Technical Manual I/i 抗原發育與成人 i 表現型章節。"
+   "exp": "✅ (A) 錯誤。I 抗原並非由 i 抗原經分解酵素形成；新生兒紅血球以 i（線性多聚 N-acetyllactosamine）為主，隨年齡增長分枝酵素（β-1,6-GlcNAc transferase，GCNT2 基因產物）作用使 i 轉變為分枝的 I 抗原。\n❌ (B) I 與 i 在紅血球上的表現相互消長，正確。\n❌ (C) 成人主要表現 I 抗原，正確。\n❌ (D) 台灣成人 i 血型（持續性 i）大多伴隨先天性白內障，正確。\n📚 出處：AABB Technical Manual I/i 抗原發育與成人 i 表現型章節。"
   },
   {
    "n": 79,

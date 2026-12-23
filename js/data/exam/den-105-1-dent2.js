@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
     "痣樣基底細胞癌症候群（nevoid basal cell carcinoma syndrome）"
    ],
    "a": 0,
-   "exp": "✅ (A) 米爾托利症候群是遺傳性錯配修復基因缺陷，特徵為皮脂腺腫瘤（含角質棘皮瘤）合併內臟惡性腫瘤。\n❌ (B) 嘉德耐氏症候群是大腸息肉、骨瘤與表皮樣囊腫。\n❌ (C) 戈林症候群以多發性齒源性角化囊腫與基底細胞癌為主。\n❌ (D) 痣樣基底細胞癌症候群就是戈林症候群的別名。\n📚 出處：Neville, Oral and Maxillofacial Pathology，皮膚病變章節"
+   "exp": "✅ (A) 米爾托利症候群是遺傳性錯配修復基因缺陷，特徵為皮脂腺腫瘤及（或）角質棘皮瘤，合併內臟惡性腫瘤。\n❌ (B) 嘉德耐氏症候群是大腸息肉、骨瘤與表皮樣囊腫。\n❌ (C) 戈林症候群以多發性齒源性角化囊腫與基底細胞癌為主。\n❌ (D) 痣樣基底細胞癌症候群就是戈林症候群的別名。\n📚 出處：Neville, Oral and Maxillofacial Pathology，皮膚病變章節"
   },
   {
    "n": 10,
@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
     "V. parvula和A. actinomycetemcomitans"
    ],
    "a": 1,
-   "exp": "✅ (B) 牙根齲齒與 Actinomyces viscosus 及 Streptococcus mutans 關係最密切，兩者都能在牙骨質與牙本質表面產酸並形成菌斑。\n❌ (A) P. gingivalis 與 P. intermedia 是牙周致病菌。\n❌ (C) C. rectus 與 E. corrodens 同屬牙周病相關菌。\n❌ (D) V. parvula 不產酸，A. actinomycetemcomitans 與侵襲性牙周炎有關。\n📚 出處：Fejerskov, Dental Caries；口腔微生物學"
+   "exp": "✅ (B) 牙根齲齒與 Actinomyces viscosus 及 Streptococcus mutans 關係最密切，兩者都能在牙骨質與牙本質表面產酸並形成菌斑。\n❌ (A) P. gingivalis 與 P. intermedia 是牙周致病菌。\n❌ (C) C. rectus 與 E. corrodens 同屬牙周病相關菌。\n❌ (D) V. parvula 不發酵醣類，而是把乳酸代謝成丙酸、乙酸等較弱的酸，A. actinomycetemcomitans 與侵襲性牙周炎有關。\n📚 出處：Fejerskov, Dental Caries；口腔微生物學"
   },
   {
    "n": 62,
@@ -916,7 +916,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
     "Clostridium"
    ],
    "a": 0,
-   "exp": "✅ (A) 高壓蒸氣滅菌的生物指示劑使用嗜熱脂肪芽孢桿菌（Bacillus stearothermophilus）的孢子，因為它對溼熱的抵抗力最強。\n❌ (B) 葡萄球菌不形成孢子，抵抗力低。\n❌ (C) 大腸桿菌同樣不形成孢子。\n❌ (D) 梭狀桿菌的孢子用於監測乾熱與環氧乙烷（如 B. atrophaeus 才是常用者）。\n📚 出處：Jawetz Medical Microbiology，滅菌與消毒章節"
+   "exp": "✅ (A) 高壓蒸氣滅菌的生物指示劑使用嗜熱脂肪芽孢桿菌（Bacillus stearothermophilus）的孢子，因為它對溼熱的抵抗力最強。\n❌ (B) 葡萄球菌不形成孢子，抵抗力低。\n❌ (C) 大腸桿菌同樣不形成孢子。\n❌ (D) 梭狀桿菌雖會形成孢子，但不是高壓蒸氣滅菌的常規指示菌；監測乾熱與環氧乙烷滅菌常用的也是芽孢桿菌屬的 B. atrophaeus。\n📚 出處：Jawetz Medical Microbiology，滅菌與消毒章節"
   },
   {
    "n": 65,

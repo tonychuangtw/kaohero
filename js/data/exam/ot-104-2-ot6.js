@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot6'] = {
     "心理分析性（psychoanalytic approach）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Fidler分析性參考架構提出的治療方式包括支持性、指導性、心理分析性等，不含「獲得性（acquisitional approach）」；獲得性取向屬其他參考架構（如認知障礙）之用語。\n❌ (B) 支持性為Fidler架構的治療方式之一。\n❌ (C) 指導性為Fidler架構的治療方式之一。\n❌ (D) 心理分析性為Fidler架構的核心治療方式之一。\n📚 出處：Fidler 分析性參考架構（analytic frame of reference）治療方式分類。"
+   "exp": "✅ (A) 說明：Fidler分析性參考架構提出的治療方式包括支持性、指導性、心理分析性等，不含「獲得性（acquisitional approach）」；獲得性取向是以學習理論為基礎的另一類參考架構，強調透過學習與增強獲得技巧。\n❌ (B) 支持性為Fidler架構的治療方式之一。\n❌ (C) 指導性為Fidler架構的治療方式之一。\n❌ (D) 心理分析性為Fidler架構的核心治療方式之一。\n📚 出處：Fidler 分析性參考架構（analytic frame of reference）治療方式分類。"
   },
   {
    "n": 13,

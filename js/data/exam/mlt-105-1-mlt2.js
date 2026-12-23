@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "protoporphyrin"
    ],
    "a": 2,
-   "exp": "✅ (C) α globin 是血紅素蛋白質部分（globin chain）的組成，負責與 heme 結合形成完整血紅素，但它本身不參與 heme（血基質）的合成。heme 合成只在紅血球系列的粒線體與細胞質中進行。\n❌ (A) succinyl CoA 與甘胺酸在 ALA synthase 催化下縮合生成 δ-aminolevulinic acid（ALA），是 heme 合成的第一步原料。\n❌ (B) Fe（二價鐵）在 ferrochelatase 催化下插入 protoporphyrin IX 形成 heme，是 heme 合成的最後一步。\n❌ (D) protoporphyrin IX 是 heme 合成路徑的末段中間產物，插入鐵後即成 heme。\n📚 出處：Harper's Biochemistry 血基質合成章節；ALA synthase、ferrochelatase 反應步驟。"
+   "exp": "✅ (C) α globin 是血紅素蛋白質部分（globin chain）的組成，負責與 heme 結合形成完整血紅素，但它本身不參與 heme（血基質）的合成。heme 合成在細胞的粒線體與細胞質中進行，以骨髓紅血球系列前驅細胞與肝細胞為主。\n❌ (A) succinyl CoA 與甘胺酸在 ALA synthase 催化下縮合生成 δ-aminolevulinic acid（ALA），是 heme 合成的第一步原料。\n❌ (B) Fe（二價鐵）在 ferrochelatase 催化下插入 protoporphyrin IX 形成 heme，是 heme 合成的最後一步。\n❌ (D) protoporphyrin IX 是 heme 合成路徑的末段中間產物，插入鐵後即成 heme。\n📚 出處：Harper's Biochemistry 血基質合成章節；ALA synthase、ferrochelatase 反應步驟。"
   },
   {
    "n": 3,
@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "紅血球生成素降低"
    ],
    "a": 1,
-   "exp": "✅ (B) 巨芽球性貧血因 DNA 合成障礙，骨髓內無效造血（ineffective erythropoiesis）使大量紅血球前驅物在骨髓內破壞，周邊血液網狀紅血球雖因骨髓代償可能偏高，但相對於嚴重貧血其「有效」紅血球生成不足，網狀紅血球計數常呈現相對減少或適應不良。\n❌ (A) 巨芽球性貧血典型特徵是中性球「過度分葉」（hypersegmentation），而非分葉減少。\n❌ (C) 無效造血使細胞破壞增加，LDH 明顯「上升」而非降低。\n❌ (D) 因貧血與組織缺氧，紅血球生成素（EPO）通常上升而非降低。\n📚 出處：Wintrobe's Clinical Hematology 巨芽球性貧血章節；無效造血之實驗室特徵（LDH↑、間接膽紅素↑、網狀紅血球相對不足）。"
+   "exp": "✅ (B) 巨芽球性貧血因 DNA 合成障礙，骨髓內無效造血（ineffective erythropoiesis）使大量紅血球前驅物在骨髓內破壞，骨髓雖然細胞增生，能成熟釋出到周邊血液的紅血球卻很少，故網狀紅血球減少。\n❌ (A) 巨芽球性貧血典型特徵是中性球「過度分葉」（hypersegmentation），而非分葉減少。\n❌ (C) 無效造血使細胞破壞增加，LDH 明顯「上升」而非降低。\n❌ (D) 因貧血與組織缺氧，紅血球生成素（EPO）通常上升而非降低。\n📚 出處：Wintrobe's Clinical Hematology 巨芽球性貧血章節；無效造血之實驗室特徵（LDH↑、間接膽紅素↑、網狀紅血球↓）。"
   },
   {
    "n": 9,
@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "anti-I"
    ],
    "a": 1,
-   "exp": "✅ (B) 傳染性單核球增多症（EBV 感染）引發的冷凝集素症（cold AIHA）多為 anti-i 抗體，屬 IgM，在低溫下凝集紅血球。\n❌ (A) anti-M 屬自體抗體，不典型出現於 EBV 相關 cold AIHA。\n❌ (C) anti-P 與 paroxysmal cold hemoglobinuria（Donath-Landsteiner 抗體）相關，非 EBV 引起。\n❌ (D) anti-I 主要見於 mycoplasma pneumoniae 感染引起的冷凝集素症，而非 EBV。\n📚 出處：Harmening, Clinical Hematology 自體免疫溶血性貧血章節；EBV → anti-i，Mycoplasma → anti-I，PCH → anti-P。"
+   "exp": "✅ (B) 傳染性單核球增多症（EBV 感染）引發的冷凝集素症（cold AIHA）多為 anti-i 抗體，屬 IgM，在低溫下凝集紅血球。\n❌ (A) anti-M 多為 M 抗原陰性者自然產生的異體抗體，不典型出現於 EBV 相關 cold AIHA。\n❌ (C) anti-P 與 paroxysmal cold hemoglobinuria（Donath-Landsteiner 抗體）相關，非 EBV 引起。\n❌ (D) anti-I 主要見於 mycoplasma pneumoniae 感染引起的冷凝集素症，而非 EBV。\n📚 出處：Harmening, Clinical Hematology 自體免疫溶血性貧血章節；EBV → anti-i，Mycoplasma → anti-I，PCH → anti-P。"
   },
   {
    "n": 12,
@@ -195,7 +195,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "氧氣壓力"
    ],
    "a": 2,
-   "exp": "✅ (C) Pappenheimer bodies 是紅血球內含鐵（iron）的顆粒（含鐵血黃素或 ferritin 聚集），常出現於鐵芽球性貧血、脾切除後、血色沉著症等鐵質過多的狀況。\n❌ (A) 過多 α-chain 主要形成海洋性貧血中的未配對 α 鏈沉澱，非 Pappenheimer bodies。\n❌ (B) 過多 β-chain 形成未配對 β 鏈沉澱，見於 β-thalassemia，非 Pappenheimer bodies。\n❌ (D) 氧氣壓力並非形成 Pappenheimer bodies 的原因。\n📚 出處：Harmening, Clinical Hematology 紅血球形態學章節；Pappenheimer bodies 與鐵質過多、脾切除之關聯。"
+   "exp": "✅ (C) Pappenheimer bodies 是紅血球內含鐵（iron）的顆粒（含鐵血黃素或 ferritin 聚集），常出現於鐵芽球性貧血、脾切除後、血色沉著症等鐵質過多的狀況。\n❌ (A) 過多 α-chain 主要形成 β-thalassemia 中的未配對 α 鏈沉澱，非 Pappenheimer bodies。\n❌ (B) 過多 β-chain 會聚合成 β4（Hb H），見於 α-thalassemia，沉澱後形成 Hb H 包涵體，非 Pappenheimer bodies。\n❌ (D) 氧氣壓力並非形成 Pappenheimer bodies 的原因。\n📚 出處：Harmening, Clinical Hematology 紅血球形態學章節；Pappenheimer bodies 與鐵質過多、脾切除之關聯。"
   },
   {
    "n": 14,
@@ -293,7 +293,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "normoblast"
    ],
    "a": 3,
-   "exp": "✅ (D) EPO 主要由腎臟皮質間質細胞感受氧分壓調控。腎臟氧分壓過低（組織缺氧）會刺激 EPO 分泌增加，促進紅血球生成。\n❌ (A) 骨髓氧分壓過高與 EPO 分泌調控無直接關係，且氧分壓高應抑制而非促進。\n❌ (B) 骨髓並非 EPO 主要感應部位，且骨髓氧分壓低非主要調控點。\n❌ (C) 腎臟氧分壓過高會抑制 EPO 分泌，非增加。\n📚 出處：Rodak's Hematology 紅血球生成調控章節；腎臟氧分壓與 EPO 分泌。",
+   "exp": "✅ (D) 箭頭所指細胞的核小而圓，染色質濃縮成粗塊狀、無核仁，細胞質較多且呈灰藍色（開始堆積血紅素），是骨髓中較成熟的有核紅血球（normoblast）。\n❌ (A) myeloblast 體積較大，核質比高，染色質細緻且可見明顯核仁，與圖中濃縮的小圓核不符。\n❌ (B) plasma cell 的核明顯偏於一側，細胞質深藍並有核旁淡染區；圖中細胞質為均勻灰藍色，不符。\n❌ (C) lymphocyte 的核幾乎占滿細胞，細胞質只剩窄窄一圈且呈淡藍色；圖中細胞質較寬、呈灰藍色，不符。\n📚 出處：Rodak's Hematology 紅血球生成章節；有核紅血球各成熟階段之形態特徵。",
    "fig": "img/q/105020_308_22_20.webp"
   },
   {
@@ -406,7 +406,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "36.0 × 10⁹/L"
    ],
    "a": 3,
-   "exp": "✅ (D) 有核紅血球（nRBC）不被計數儀算為 WBC，但會使血紅素或溶血後仍被誤計，故需校正：校正後 WBC＝儀器 WBC × 100/(100＋nRBC)。此題 nRBC＝25/100 WBC，校正後＝45.0 × 100/125＝36.0 ×10⁹/L。\n❌ (A) 11.3 ×10⁹/L 非依 25/100 WBC 換算所得。\n❌ (B) 22.3 ×10⁹/L 亦與正確校正公式結果不符。\n❌ (C) 33.8 ×10⁹/L 為錯誤計算，未依 100/(100＋25) 校正。\n📚 出處：CLSI H20 血液學檢驗；nucleated RBC 校正白血球計數公式。"
+   "exp": "✅ (D) 有核紅血球（nRBC）的核不會被溶血劑溶掉，會被當成 WBC 一併計入，使白血球計數假性偏高，故需校正：校正後 WBC＝儀器 WBC × 100/(100＋nRBC)。此題 nRBC＝25/100 WBC，校正後＝45.0 × 100/125＝36.0 ×10⁹/L。\n❌ (A) 11.3 ×10⁹/L 非依 25/100 WBC 換算所得。\n❌ (B) 22.3 ×10⁹/L 亦與正確校正公式結果不符。\n❌ (C) 33.8 ×10⁹/L 為錯誤計算，未依 100/(100＋25) 校正。\n📚 出處：CLSI H20 血液學檢驗；nucleated RBC 校正白血球計數公式。"
   },
   {
    "n": 29,
@@ -576,7 +576,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "Lupus anticoagulant"
    ],
    "a": 1,
-   "exp": "✅ (B) Bethesda assay 用於測定第八凝血因子抑制性抗體（inhibitor）的效價，以 Bethesda unit（BU）表示，1 BU 定義為使正常血漿第八因子活性降低 50% 的抗體量。\n❌ (A) 第九凝血因子活性為 A 型血友病相關凝血檢驗，但非以 Bethesda assay 測定。\n❌ (C) A 型血友病診斷靠第八因子活性與基因，非 Bethesda assay。\n❌ (D) Lupus anticoagulant 以 dRVVT、混合試驗等檢測，非 Bethesda assay。\n📚 出處：Williams Hematology 凝血抑制物章節；Bethesda assay 與第八因子抗體效價。"
+   "exp": "✅ (B) Bethesda assay 用於測定第八凝血因子抑制性抗體（inhibitor）的效價，以 Bethesda unit（BU）表示，1 BU 定義為使正常血漿第八因子活性降低 50% 的抗體量。\n❌ (A) 第九凝血因子活性為 B 型血友病相關凝血檢驗，但非以 Bethesda assay 測定。\n❌ (C) A 型血友病診斷靠第八因子活性與基因，非 Bethesda assay。\n❌ (D) Lupus anticoagulant 以 dRVVT、混合試驗等檢測，非 Bethesda assay。\n📚 出處：Williams Hematology 凝血抑制物章節；Bethesda assay 與第八因子抗體效價。"
   },
   {
    "n": 41,
@@ -786,7 +786,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "常見於女性且經血過多"
    ],
    "a": 0,
-   "exp": "✅ (A) A型血友病為X-linked recessive，幾乎見於男性，且factor VIII缺乏造成深部肌肉與關節出血（hemarthrosis）。\n❌ (B) 女性帶原者較少表現嚴重出血；術後過量出血非典型表現。\n❌ (C) 皮膚點狀出血（petechiae）屬血小板缺陷特徵，非血友病。\n❌ (D) 經血過多常見於vWD，A型血友病罕見。\n📚 出處：Williams Hematology, Hemophilia A 章節。"
+   "exp": "✅ (A) A型血友病為X-linked recessive，幾乎見於男性，且factor VIII缺乏造成深部肌肉與關節出血（hemarthrosis）。\n❌ (B) 術後過量出血確實可見於血友病，但本病為性聯隱性遺傳，患者以男性為主，女性多為帶原者、較少表現嚴重出血，故「常見於女性」錯誤。\n❌ (C) 皮膚點狀出血（petechiae）屬血小板缺陷特徵，非血友病。\n❌ (D) 經血過多常見於vWD，A型血友病罕見。\n📚 出處：Williams Hematology, Hemophilia A 章節。"
   },
   {
    "n": 56,
@@ -828,7 +828,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "缺乏血小板型第五凝血因子"
    ],
    "a": 2,
-   "exp": "✅ (C) 遺傳性factor V缺乏為血小板型（貯存於血小板α-granule），缺乏時出血時間會延長，故bleeding time「正常」為錯誤敘述。\n❌ (A) Factor V缺乏影響common pathway，PT延長，敘述正確。\n❌ (B) 同樣影響APTT延長，敘述正確。\n❌ (D) 血小板型factor V缺乏為此病主要特色，敘述正確。\n📚 出處：Williams Hematology, Factor V deficiency 章節；platelet factor V。"
+   "exp": "✅ (C) 遺傳性factor V缺乏時，血漿中與血小板α-granule內貯存的factor V都會缺乏，血小板表面的凝血功能受影響，出血時間可延長，故bleeding time「正常」為錯誤敘述。\n❌ (A) Factor V缺乏影響common pathway，PT延長，敘述正確。\n❌ (B) 同樣影響APTT延長，敘述正確。\n❌ (D) 除血漿factor V外，血小板內的factor V也缺乏，敘述正確。\n📚 出處：Williams Hematology, Factor V deficiency 章節；platelet factor V。"
   },
   {
    "n": 59,
@@ -927,7 +927,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "K、k"
    ],
    "a": 0,
-   "exp": "✅ (A) 台灣抗體篩檢細胞組常增加 Mia（Miltenberger 系統）與 Dia（Diego 系統）抗原陽性細胞，因本地族群中此二抗原較西方常見。\n❌ (B) Dib 並非針對台灣需求增加之主要抗原。\n❌ (C) Ena 為 En 系統高頻抗原，非本地篩檢重點。\n❌ (D) K、k 屬 Kell 系統，西方已普遍包含，非台灣特別增加者。\n📚 出處：台灣血庫作業規範／血庫學抗體篩檢細胞章節。"
+   "exp": "✅ (A) 台灣抗體篩檢細胞組常增加 Mia（Miltenberger 系統）與 Dia（Diego 系統）抗原陽性細胞，因本地族群中此二抗原較西方常見。\n❌ (B) Dib 並非針對台灣需求增加之主要抗原。\n❌ (C) Ena 為 MNS 系統高頻抗原，非本地篩檢重點。\n❌ (D) K、k 屬 Kell 系統，西方已普遍包含，非台灣特別增加者。\n📚 出處：台灣血庫作業規範／血庫學抗體篩檢細胞章節。"
   },
   {
    "n": 66,
@@ -955,7 +955,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "陣發性冷凝血色素尿（paroxysmal cold hemoglobinuria, PCH）病人含有auto-anti-P"
    ],
    "a": 1,
-   "exp": "✅ (B) anti-P+P1+Pk（即 anti-PP1Pk）主要見於 p 型個體之自體抗體，並非主要因輸血引起，故 B 錯誤。\n❌ (A) anti-P1 常為冷抗體，臨床意義較少，敘述正確。\n❌ (C) P 系統抗原常為細菌或病毒（如 parvovirus B19、大腸桿菌）之受體，敘述正確。\n❌ (D) PCH 病人含有 auto-anti-P（Donath-Landsteiner），敘述正確。\n📚 出處：AABB Technical Manual P 血型系統章節。"
+   "exp": "✅ (B) anti-P+P1+Pk（即 anti-PP1Pk）主要見於 p 型個體，因其紅血球缺乏 P、P1、Pk 抗原而自然產生的異體抗體，並非主要因輸血引起，故 B 錯誤。\n❌ (A) anti-P1 常為冷抗體，臨床意義較少，敘述正確。\n❌ (C) P 系統抗原常為細菌或病毒（如 parvovirus B19、大腸桿菌）之受體，敘述正確。\n❌ (D) PCH 病人含有 auto-anti-P（Donath-Landsteiner），敘述正確。\n📚 出處：AABB Technical Manual P 血型系統章節。"
   },
   {
    "n": 68,

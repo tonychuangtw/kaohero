@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "ampicillin 與 gentamicin 投予 7 天"
    ],
    "a": 1,
-   "exp": "✅ (B) 六週大嬰兒、漸進性咳嗽與呼吸急促「但不發燒」、影像呈過度充氣加間質浸潤、且血中嗜伊紅性白血球上升——這是新生兒披衣菌肺炎，治療是口服紅黴素 14 天（同時可根除鼻咽帶菌）。\n❌ (A) clindamycin 對披衣菌無效。\n❌ (C) 披衣菌沒有細胞壁，β-內醯胺類完全無效。\n❌ (D) 這組合是新生兒早發性敗血症的經驗性用藥，與本例的臨床圖像不符。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Chlamydia trachomatis（Infant pneumonia）。"
+   "exp": "✅ (B) 六週大嬰兒、漸進性咳嗽與呼吸急促「但不發燒」、影像呈過度充氣加間質浸潤、且血中嗜伊紅性白血球上升——這是新生兒披衣菌肺炎，治療是口服紅黴素 14 天（同時可根除鼻咽帶菌）。\n❌ (A) clindamycin 對披衣菌雖有部分活性，但不是嬰兒披衣菌肺炎的建議用藥。\n❌ (C) 披衣菌的細胞壁幾乎不含肽聚醣，又在細胞內繁殖，ampicillin 無法可靠根除，不是嬰兒披衣菌肺炎的治療選擇。\n❌ (D) 這組合是新生兒早發性敗血症的經驗性用藥，與本例的臨床圖像不符。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Chlamydia trachomatis（Infant pneumonia）。"
   },
   {
    "n": 2,

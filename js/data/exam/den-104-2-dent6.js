@@ -772,7 +772,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent6'] = {
     "10萬cells/mL"
    ],
    "a": 0,
-   "exp": "✅ (A) 血小板低於每毫升 4 萬時，即使是常規牙科處置也可能出血不止，應延後治療或先輸注血小板。\n❌ (B) 6 萬以上通常可進行侵入性較低的處置。\n❌ (C) 8 萬已接近可安全手術的範圍。\n❌ (D) 10 萬幾乎接近正常下限，不需避免治療。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent，血液疾病章節"
+   "exp": "✅ (A) 血小板低於每微升（µL，即 mm³）4 萬時，即使是常規牙科處置也可能出血不止，應延後治療或先輸注血小板（選項單位寫 mL，臨床上的計數單位是 µL）。\n❌ (B) 6 萬以上通常可進行侵入性較低的處置。\n❌ (C) 8 萬已接近可安全手術的範圍。\n❌ (D) 10 萬幾乎接近正常下限，不需避免治療。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent，血液疾病章節"
   },
   {
    "n": 55,

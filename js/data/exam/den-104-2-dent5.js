@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
     "降低垂直高度"
    ],
    "a": 2,
-   "exp": "✅ (C) 上顎自然牙對咬下顎全口義齒（複合症候群）時，最有效的解法是在下顎植入植體支持贋復體，把咬合力導向骨內而保護殘嵴。\n❌ (A) 拔除健康的上顎自然牙是不必要的破壞。\n❌ (B) 軟性襯墊只是暫時緩解，長期仍會骨吸收且易孳生念珠菌。\n❌ (D) 降低垂直高度會造成咀嚼效率下降與顏面外觀改變。\n📚 出處：Zarb-Bolender, Prosthodontic Treatment for Edentulous Patients，複合症候群章節"
+   "exp": "✅ (C) 上顎自然牙對咬下顎全口義齒時，最有效的解法是在下顎植入植體支持贋復體，把咬合力導向骨內而保護殘嵴。\n❌ (A) 拔除健康的上顎自然牙是不必要的破壞。\n❌ (B) 軟性襯墊只是暫時緩解，長期仍會骨吸收且易孳生念珠菌。\n❌ (D) 降低垂直高度會造成咀嚼效率下降與顏面外觀改變。\n📚 出處：Zarb-Bolender, Prosthodontic Treatment for Edentulous Patients"
   },
   {
    "n": 19,
@@ -897,7 +897,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
     "下顎第一大臼齒"
    ],
    "a": 1,
-   "exp": "✅ (B) 上顎犬齒位於牙弓轉角，牙橋在此呈明顯的弧形，橋體會產生額外的旋轉力矩，因此需要增加支柱牙（如加上第一小臼齒或側門齒）。\n❌ (A) 下顎第一小臼齒位於牙弓相對平直處。\n❌ (C) 上顎第二小臼齒同樣在後段的直線區。\n❌ (D) 下顎第一大臼齒兩側都有堅固的支柱牙，三單位即可。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics，牙橋設計章節"
+   "exp": "✅ (B) 上顎犬齒位於牙弓轉角，牙橋在此呈明顯的弧形，橋體會產生額外的旋轉力矩，因此除了相鄰的側門齒與第一小臼齒外，還需要增加支柱牙（如再加上正中門齒）。\n❌ (A) 下顎第一小臼齒位於牙弓相對平直處。\n❌ (C) 上顎第二小臼齒同樣在後段的直線區。\n❌ (D) 下顎第一大臼齒兩側都有堅固的支柱牙，三單位即可。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics，牙橋設計章節"
   },
   {
    "n": 64,
@@ -953,7 +953,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
     "關節表面受壓會釋出小量關節液，此一現象有助關節交換代謝物質"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯誤在此。關節盤是「緻密纖維結締組織」且中央區無血管無細胞，並沒有需要靠滑液營養的軟骨細胞。\n❌ (A) 正確。滑液提供潤滑。\n❌ (C) 正確。受壓時釋出的關節液形成潤滑膜（weeping lubrication）。\n❌ (D) 正確。這個過程同時完成代謝物質的交換。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion"
+   "exp": "✅ (B) 錯誤在此。關節盤是「緻密纖維結締組織」且中央區無血管無神經，並沒有需要靠滑液營養的軟骨細胞。\n❌ (A) 正確。滑液提供潤滑。\n❌ (C) 正確。受壓時釋出的關節液形成潤滑膜（weeping lubrication）。\n❌ (D) 正確。這個過程同時完成代謝物質的交換。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion"
   },
   {
    "n": 68,
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
     "咀嚼時，牙齒的接觸大部分發生在 B 點"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯誤在此。咀嚼時的牙齒接觸絕大多數發生在「最大咬頭嵌合位」，而不是波氏圖上代表最後退接觸位的 B 點。\n❌ (A) 正確。A 點（最後退接觸位）不受姿勢影響。\n❌ (B) 正確。臥姿時下顎會更往後，B 點的位置隨之後移。\n❌ (C) 正確。由 A 到 CD 段是牙齒導引的接觸路徑，再往前就脫離牙齒導引。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion，下顎邊緣運動章節",
+   "exp": "✅ (D) 錯誤在此。咀嚼時的牙齒接觸絕大多數發生在「最大咬頭嵌合位」，而不是波氏圖上代表最後退接觸位的 B 點。\n❌ (A) 正確。A 點（最大咬頭嵌合位）由牙齒嵌合決定，不受姿勢影響。\n❌ (B) 正確。臥姿時下顎會更往後，B 點的位置隨之後移。\n❌ (C) 正確。由 A 到 C、D 點是牙齒導引的側方接觸路徑，再往外側到 E、F 點就脫離牙齒導引。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion，下顎邊緣運動章節",
    "fig": "img/q/104090_304_55_73.webp"
   },
   {

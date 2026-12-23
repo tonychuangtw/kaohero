@@ -462,7 +462,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut1'] = {
     "使用 carboxypeptidase 進行水解，之後再分析產物"
    ],
    "a": 3,
-   "exp": "✅ (D) 兩多肽C端皆為 Tyr，但次一胺基酸不同；carboxypeptidase 由C端依序水解，可釋放不同胺基酸序列（Tyr-Glu… 對 Tyr-Ile…），可區分兩者。\n❌ (A) 兩者胺基酸組成完全相同（Ala2、Met、Leu、Gly2、Arg、Tyr、Glu、Ile），酸水解後無法區分。\n❌ (B) Sanger's reagent 僅標定N端，兩者N端皆為 Ala，無法區分。\n❌ (C) trypsin 切 Arg 後，兩者產生之片段雖不同，但題目要求分析各產物之胺基酸組成；因總組成相同，單獨分析組成較難有效區分順序。\n📚 出處：Lehninger《Principles of Biochemistry》蛋白質定序章節。"
+   "exp": "✅ (D) 兩多肽的C端不同：第一條為 Ile（…Tyr-Glu-Gly-Ile），第二條為 Tyr（…Ile-Gly-Glu-Tyr）；carboxypeptidase 由C端依序水解，最先釋出的胺基酸分別為 Ile 與 Tyr，可區分兩者。\n❌ (A) 兩者胺基酸組成完全相同（Ala2、Met、Leu、Gly2、Arg、Tyr、Glu、Ile），酸水解後無法區分。\n❌ (B) Sanger's reagent 僅標定N端，兩者N端皆為 Ala，無法區分。\n❌ (C) trypsin 切在 Arg 之後，兩者都產生一段六肽（Ala2、Met、Leu、Gly、Arg）與一段四肽（Tyr、Glu、Gly、Ile），各片段的胺基酸組成完全相同，只分析組成無法區分。\n📚 出處：Lehninger《Principles of Biochemistry》蛋白質定序章節。"
   },
   {
    "n": 33,
@@ -490,7 +490,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut1'] = {
     "大多數植物病毒的基因體為 RNA 所組成"
    ],
    "a": 1,
-   "exp": "✅ (B) 哺乳動物細胞的質體（plasmid）並非普遍存在；真核細胞質體功能與「編譯漿蛋白」之敘述不符，且哺乳動物細胞基因表現主要於細胞質進行，此題原答案為B。\n❌ (A) 粒線體與葉綠體確實擁有自身環狀 DNA，敘述正確。\n❌ (C) E. coli 染色體為封閉環狀雙股 DNA，敘述正確。\n❌ (D) 大多數植物病毒基因體由 RNA 組成，敘述正確。\n📚 出處：Lehninger《Principles of Biochemistry》核酸與基因體章節。"
+   "exp": "✅ (B) 質體（plasmid）主要存在於細菌，為染色體外的小型環狀 DNA，哺乳動物細胞一般不具天然質體；漿蛋白是由細胞核染色體 DNA 上的基因編碼，於細胞核轉錄、細胞質轉譯，並非由質體編譯，故敘述錯誤。\n❌ (A) 粒線體與葉綠體確實擁有自身環狀 DNA，敘述正確。\n❌ (C) E. coli 染色體為封閉環狀雙股 DNA，敘述正確。\n❌ (D) 大多數植物病毒基因體由 RNA 組成，敘述正確。\n📚 出處：Lehninger《Principles of Biochemistry》核酸與基因體章節。"
   },
   {
    "n": 35,
@@ -574,7 +574,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut1'] = {
     "Mg²⁺"
    ],
    "a": 2,
-   "exp": "✅ (C) NADH 為 TCA 循環中 isocitrate dehydrogenase 與 α-ketoglutarate dehydrogenase 之共同產物，可透過負回饋同時抑制此二酵素活性。\n❌ (A) acetyl-CoA 主要抑制 pyruvate dehydrogenase 與 citrate synthase，非同時抑制此二酵素。\n❌ (B) Zn2+ 並非此二酵素之主要共同抑制劑。\n❌ (D) Mg2+ 為多種 TCA 酵素所需之輔因子，反而促進活性。\n📚 出處：Lehninger《Principles of Biochemistry》檸檬酸循環調控章節。"
+   "exp": "✅ (C) NADH 為 TCA 循環中 isocitrate dehydrogenase 與 α-ketoglutarate dehydrogenase 之共同產物，可透過負回饋同時抑制此二酵素活性。\n❌ (A) acetyl-CoA 主要抑制 pyruvate dehydrogenase，且為 citrate synthase 的受質，並非同時抑制此二酵素。\n❌ (B) Zn2+ 並非此二酵素之主要共同抑制劑。\n❌ (D) Mg2+ 為多種 TCA 酵素所需之輔因子，反而促進活性。\n📚 出處：Lehninger《Principles of Biochemistry》檸檬酸循環調控章節。"
   }
  ]
 };
