@@ -293,7 +293,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda004'] = {
     "法院公示之文書不得揭露被害人姓名"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤。性騷擾防治法並未禁止媒體報導性騷擾事件本身，只禁止報導或記載被害人姓名或其他足資識別被害人身分的資訊。\n❌ (B) 法律設有但書，經有行為能力之被害人同意，或犯罪偵查機關依法認為有必要者，得例外報導。\n❌ (C) 除前述但書情形外，任何人不得以媒體或其他方法公開或揭露足資識別被害人身分之資訊。\n❌ (D) 行政機關及司法機關所公示之文書，不得揭露被害人之姓名、出生年月日、住居所及其他足資識別被害人身分之資訊。\n📚 出處：性騷擾防治法第12條；性別平等法規－性騷擾被害人身分保密"
+   "exp": "✅ (A) 錯誤。性騷擾防治法並未禁止媒體報導性騷擾事件本身，只禁止報導或記載被害人姓名或其他足資識別被害人身分的資訊。\n❌ (B) 法律設有但書，被害人為成年人且經本人同意，或檢察官、法院依法認為有必要者，得例外報導。\n❌ (C) 除前述但書情形外，任何人不得以媒體或其他方法公開或揭露足資識別被害人身分之資訊。\n❌ (D) 行政機關及司法機關所公示之文書，不得揭露被害人之姓名、出生年月日、住居所及其他足資識別被害人身分之資訊。\n📚 出處：性騷擾防治法第10條；性別平等法規－性騷擾被害人身分保密"
   },
   {
    "n": 21,
@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda004'] = {
     "resort"
    ],
    "a": 3,
-   "exp": "✅ (D) 「resort to」訴諸、求助於。後接「a more conventional means」，指旅客不再需要「求助於」傳統方式（找旅行社），為固定搭配。\n❌ (A) 「attach to」附著於，「附著於傳統方式」語意不通。\n❌ (B) 「amount to」總計、等同於，語意不合。\n❌ (C) 「retrain」重新訓練，不與to＋名詞構成此義。\n📚 出處：英文克漏字－動詞片語（resort to）",
+   "exp": "✅ (D) 「resort to」訴諸、求助於。後接「a more conventional means」，指旅客不再需要「求助於」傳統方式（找旅行社），為固定搭配。\n❌ (A) 「attach to」附著於，「附著於傳統方式」語意不通。\n❌ (B) 「amount to」總計、等同於，語意不合。\n❌ (C) 「refrain」克制、避免，常與from搭配（refrain from），不接to＋名詞，語意也不合。\n📚 出處：英文克漏字－動詞片語（resort to）",
    "psg": "In the modern era, traveling has become significantly more accessible, primarily due to technological advancements and expansive transport networks. Nowadays, travelers can arrange accommodations, reserve flights, and navigate foreign cities via digital platforms （41） . No longer are they required to （42） to a more conventional means of seeking help from local travel agencies and tour operators, which is more time consuming and costly. Nonetheless, the proliferation of budget airlines and mass tourism brought about by modern tourism has engendered surprising （43） , notably environmental degradation and cultural assimilation. （44） , it is obligatory for travelers to adopt responsible practices, such as minimizing waste and respecting local customs. （45） conscious efforts, tourists can uphold sustainable tourism and preserve the integrity of destinations for future generations."
   },
   {

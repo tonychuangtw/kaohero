@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda002'] = {
     "國民小學教育"
    ],
    "a": 2,
-   "exp": "✅ (C) 憲法第21條保障人民受「國民教育」，第160條規定6至12歲學齡兒童一律受基本教育、免納學費，未受基本教育的國民一律受補習教育。高等教育不在這兩條的範圍內。\n❌ (A) 國民補習教育屬憲法第160條第1項後段的保障範圍。\n❌ (B) 國民中學教育屬國民教育，受憲法第21條保障。\n❌ (D) 國民小學教育屬基本教育，受憲法第21條、第160條保障。\n📚 出處：憲法第21條、第160條（受國民教育之權利）"
+   "exp": "✅ (C) 憲法第21條保障人民受「國民教育」，第160條規定6至12歲學齡兒童一律受基本教育、免納學費，未受基本教育的國民一律受補習教育。高等教育不在這兩條的範圍內。\n❌ (A) 國民補習教育屬憲法第160條第2項的保障範圍。\n❌ (B) 國民中學教育屬國民教育，受憲法第21條保障。\n❌ (D) 國民小學教育屬基本教育，受憲法第21條、第160條保障。\n📚 出處：憲法第21條、第160條（受國民教育之權利）"
   },
   {
    "n": 10,
@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda002'] = {
     "公務員得為罷免案之提議人"
    ],
    "a": 3,
-   "exp": "✅ (D) 公職人員選舉罷免法第76條規定，現役軍人、服替代役的現役役男或公務人員，不得為罷免案提議人，所以公務員不能提議罷免。\n❌ (A) 選罷法第75條第1項規定，公職人員的罷免得由原選舉區選舉人向選舉委員會提出，敘述正確。\n❌ (B) 選罷法第75條第1項但書規定，就職未滿一年者不得罷免，敘述正確。\n❌ (C) 選罷法第75條第2項規定，全國不分區及僑居國外國民立法委員選舉的當選人，不適用罷免規定，敘述正確。\n📚 出處：公職人員選舉罷免法第75條、第76條"
+   "exp": "✅ (D) 公職人員選舉罷免法第77條規定，現役軍人、服替代役的現役役男或公務人員，不得為罷免案提議人，所以公務員不能提議罷免。\n❌ (A) 選罷法第75條第1項規定，公職人員的罷免得由原選舉區選舉人向選舉委員會提出，敘述正確。\n❌ (B) 選罷法第75條第1項但書規定，就職未滿一年者不得罷免，敘述正確。\n❌ (C) 選罷法第75條第2項規定，全國不分區及僑居國外國民立法委員選舉的當選人，不適用罷免規定，敘述正確。\n📚 出處：公職人員選舉罷免法第75條、第77條"
   },
   {
    "n": 24,
@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda002'] = {
     "憲法法庭於聲請案件繫屬中，得依聲請或依職權，為暫時處分之裁定"
    ],
    "a": 3,
-   "exp": "✅ (D) 憲法訴訟法第43條第1項規定，聲請案件繫屬中，為避免權利或公益遭受難以回復的重大損害且有急迫必要時，憲法法庭得依聲請或依職權作出暫時處分的裁定。\n❌ (A) 暫時處分的裁定須經大法官現有總額3分之2以上參與評議、現有總額2分之1以上同意，不是2分之1參與、過半數同意。\n❌ (B) 法律規定暫時處分在裁定後逾6個月失效，必要時得裁定延長，並不是以「一年」為最長期限。\n❌ (C) 第43條第2項規定，作出裁定前「得」命當事人或關係人陳述意見或為必要調查，並沒有禁止。\n📚 出處：憲法訴訟法第43條（暫時處分）"
+   "exp": "✅ (D) 憲法訴訟法第43條第1項規定，聲請案件繫屬中，為避免權利或公益遭受難以回復的重大損害且有急迫必要時，憲法法庭得依聲請或依職權作出暫時處分的裁定。\n❌ (A) 暫時處分的裁定須經大法官現有總額3分之2以上參與評議、現有總額過半數同意，不是2分之1參與、過半數同意。\n❌ (B) 第43條第4項規定，暫時處分在裁定後已逾6個月即失其效力，並不是以「一年」為最長期限。\n❌ (C) 第43條第2項規定，作出裁定前「得」命當事人或關係人陳述意見或為必要調查，並沒有禁止。\n📚 出處：憲法訴訟法第43條（暫時處分）"
   },
   {
    "n": 28,
@@ -602,7 +602,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda002'] = {
     "resort"
    ],
    "a": 3,
-   "exp": "✅ (D) 「resort to」意思是訴諸、求助於，後接名詞。句意：旅客不再需要「求助於」較傳統的方式，也就是透過當地旅行社協助。\n❌ (A) 「attach to」意思是附著、依附，不能表達採用某種手段。\n❌ (B) 「amount to」意思是等於、總計達，語意不通。\n❌ (C) 「retrain」意思是再訓練，不與to a means搭配。\n📚 出處：英文克漏字：動詞片語（resort to 求助於）",
+   "exp": "✅ (D) 「resort to」意思是訴諸、求助於，後接名詞。句意：旅客不再需要「求助於」較傳統的方式，也就是透過當地旅行社協助。\n❌ (A) 「attach to」意思是附著、依附，不能表達採用某種手段。\n❌ (B) 「amount to」意思是等於、總計達，語意不通。\n❌ (C) 「refrain」意思是克制、避免，要與from搭配（refrain from），不與to a means搭配。\n📚 出處：英文克漏字：動詞片語（resort to 求助於）",
    "psg": "In the modern era, traveling has become significantly more accessible, primarily due to technological advancements and expansive transport networks. Nowadays, travelers can arrange accommodations, reserve flights, and navigate foreign cities via digital platforms （41） . No longer are they required to （42） to a more conventional means of seeking help from local travel agencies and tour operators, which is more time consuming and costly. Nonetheless, the proliferation of budget airlines and mass tourism brought about by modern tourism has engendered surprising （43） , notably environmental degradation and cultural assimilation. （44） , it is obligatory for travelers to adopt responsible practices, such as minimizing waste and respecting local customs. （45） conscious efforts, tourists can uphold sustainable tourism and preserve the integrity of destinations for future generations."
   },
   {
