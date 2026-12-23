@@ -209,7 +209,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
     "地方自治團體對於轄境內事務之自治權"
    ],
    "a": 3,
-   "exp": "✅ (D) 地方自治團體對轄境事務的自治權，是憲法對地方制度所為的制度性保障，屬權限分配問題，本身並非人民的「基本權利」，其核心領域也不容立法者任意形塑，故不屬於立法者享有較大形成空間的基本權利。\n❌ (A) 公務人員之官等俸給、服公職內容，須由立法者以法律具體形成，立法裁量空間較大。\n❌ (B) 訴訟權雖受憲法保障，但審級、程序、要件等制度設計由立法機關衡酌事件性質定之（釋字第 393 號）。\n❌ (C) 憲法第 129 條明定選舉之方法與程序以法律定之，立法形成空間亦大。\n📚 出處：憲法第 16 條、第 18 條、第 129 條；司法院釋字第 550 號、第 498 號解釋（地方自治制度性保障）。"
+   "exp": "✅ (D) 地方自治團體對轄境事務的自治權，是憲法對地方制度所為的制度性保障，屬權限分配問題，本身並非人民的「基本權利」，其核心領域也不容立法者任意形塑，故不屬於立法者享有較大形成空間的基本權利。\n❌ (A) 公務人員之官等俸給、服公職內容，須由立法者以法律具體形成，立法裁量空間較大。\n❌ (B) 訴訟權雖受憲法保障，但審級、程序、要件等制度設計由立法機關衡酌事件性質定之（釋字第 393 號）。\n❌ (C) 憲法第 129 條只規定選舉以普通、平等、直接及無記名投票之方法行之，具體的投票方法與程序仍有待立法者以法律形成，立法形成空間亦大。\n📚 出處：憲法第 16 條、第 18 條、第 129 條；司法院釋字第 550 號、第 498 號解釋（地方自治制度性保障）。"
   },
   {
    "n": 15,
@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
     "聲請書狀須以郵寄方式傳送至司法院憲法法庭"
    ],
    "a": 2,
-   "exp": "✅ (C) 憲法訴訟法採書面聲請主義，聲請人須以聲請書載明聲請人、應受判決事項之聲明、聲請的理由及所涉憲法條文、關係文件等，向憲法法庭提出，未具書狀即不合法定程式。\n❌ (A) 僅裁判憲法審查等特定案件規定應委任律師為訴訟代理人，並非所有釋憲聲請一律強制代理。\n❌ (B) 憲法訴訟事件不徵收裁判費，與民刑事、行政訴訟不同。\n❌ (D) 書狀得親自遞送、郵寄或依規定以電子方式傳送，並無限於郵寄的規定。\n📚 出處：憲法訴訟法第 8 條、第 10 條至第 15 條（聲請程式與書狀）。"
+   "exp": "✅ (C) 憲法訴訟法採書面聲請主義，聲請人須以聲請書載明聲請人、應受判決事項之聲明、聲請的理由及所涉憲法條文、關係文件等，向憲法法庭提出，未具書狀即不合法定程式。\n❌ (A) 憲法訴訟法第 8 條規定當事人「得」委任律師為訴訟代理人，僅言詞辯論期日原則上應委任律師，並非聲請釋憲一律須有代理人。\n❌ (B) 憲法訴訟事件不徵收裁判費，與民刑事、行政訴訟不同。\n❌ (D) 書狀得親自遞送、郵寄或依規定以電子方式傳送，並無限於郵寄的規定。\n📚 出處：憲法訴訟法第 8 條、第 14 條、第 15 條（訴訟代理、聲請程式與書狀）。"
   },
   {
    "n": 24,
@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
     "財團法人法律扶助基金會"
    ],
    "a": 1,
-   "exp": "✅ (B) 法務部是行政院所屬二級機關，並非國家最高機關。依憲法訴訟法，機關聲請法規範憲法審查限於中央或地方「最高」機關，下級機關認法規違憲時應報請上級機關層轉，不得逕以自己名義聲請。\n❌ (A) 臺灣自來水公司具獨立的法律上人格，於其權利受確定終局裁判侵害時，得比照人民地位聲請。\n❌ (C) 公務員就其權利受侵害且已用盡審級救濟者，得以人民身分聲請裁判或法規範憲法審查。\n❌ (D) 財團法人為私法人，性質上得享有的基本權受侵害時，同樣得以自己名義聲請。\n📚 出處：憲法訴訟法第 47 條、第 59 條；司法院釋字第 527 號解釋。"
+   "exp": "✅ (B) 法務部是行政院所屬二級機關，並非國家最高機關。依憲法訴訟法第 47 條，因行使職權聲請法規範憲法審查的機關原則上為「國家最高機關」，下級機關認法規違憲時應報請上級機關聲請，不得逕以自己名義聲請。\n❌ (A) 臺灣自來水公司具獨立的法律上人格，於其權利受確定終局裁判侵害時，得比照人民地位聲請。\n❌ (C) 公務員就其權利受侵害且已用盡審級救濟者，得以人民身分聲請裁判或法規範憲法審查。\n❌ (D) 財團法人為私法人，性質上得享有的基本權受侵害時，同樣得以自己名義聲請。\n📚 出處：憲法訴訟法第 47 條、第 59 條；司法院釋字第 527 號解釋。"
   },
   {
    "n": 25,
@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
     "excelled"
    ],
    "a": 1,
-   "exp": "✅ (B) exceeded。本句說地震震動本身造成的損失，被 1923 年東京大地震後續的火災所「超過」。exceed 意為「超過、勝過」，用被動 be exceeded by 表示 A 的規模不如 B，是描述災損比較的常用語。\n❌ (A) won 為 win 的過去分詞，win 的受詞是比賽、獎項，不能說損失被火災「贏了」。\n❌ (C) beaten 雖有擊敗之意，但用於競賽或對手之間，形容災損數量的比較並不自然。\n❌ (D) excelled 指在某方面表現優異，多為不及物或接 at/in，語意屬正面評價，與災害損失不符。\n📚 出處：動詞 exceed 的被動用法；災害損失比較語境。",
+   "exp": "✅ (B) exceeded。本句說 1906 年舊金山地震後的火災是當時史上最大的都市火災，其規模後來才被 1923 年東京大地震後續的火災所「超過」。exceed 意為「超過、勝過」，用被動 be exceeded by 表示 A 的規模不如 B，是描述災害規模比較的常用語。\n❌ (A) won 為 win 的過去分詞，win 的受詞是比賽、獎項，不能說一場火災被另一場火災「贏了」。\n❌ (C) beaten 雖有擊敗之意，但用於競賽或對手之間，形容災害規模的比較並不自然。\n❌ (D) excelled 指在某方面表現優異，多為不及物或接 at/in，語意屬正面評價，與災害損失不符。\n📚 出處：動詞 exceed 的被動用法；災害規模比較語境。",
    "psg": "The fire in San Francisco following the 1906 earthquake was the largest urban fire in history up to that time, only to be （41） by the fire following the 1923 Tokyo earthquake. The earthquake and （42） fire caused an estimated 3,000 deaths and $524 million in property loss. Fire that ignited in San Francisco soon after the （43） of the earthquake burned for three days because of the lack of water to control it. Damage in San Francisco was （44） , with 28,000 buildings destroyed, 80 percent of which were （45） fire rather than ground shaking. Fires also intensified the loss at Fort Bragg and Santa Rosa, California."
   },
   {
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
    ],
    "psg": "There is no denying that advanced firefighting involves not just the direct suppression of a fire but also the general knowledge of the theoretical framework of the process. The latter includes understanding the principles and methodologies behind the management and suppression of fires. To stop a conflagration, one needs to be aware of the concept of the combustion triangle, which presupposes that a conflagration needs three distinct components. Specifically, the latter would be a source of heat, oxygen, and a physical piece of burning material. As soon as the practitioner understands these premises, he or she may use various ways to convert them into methods of further fire suppression. One should note that the behavior of fires is dynamic and includes the ignition, propagation, and combustion phases. Therefore, a firefighter has to learn how to approach each activity since fires may be continuous or smoldering, as well as vary in heat content or speed. Additionally, it is also crucial to understand that the conflagrations may belong to different kinds and have unique properties, based on their sources. They can begin from electrical wires, kitchen frying pans filled with hot oil, or even various chemical substances. Consequently, concerning the verbal categorization of firefighting tactics, firefighters may oscillate between either offensive or defensive measures. The former includes the methods that allow suppressing the flames and materials directly and quickly. At the same time, defensive tactics are performed to put a perimeter around the fire and stop its spread to other objects in the area. Finally, it is also important to mention that ventilatory tactics are critical to adjust the inflow-outflow balance of gases in a building to avoid backdrafts.",
    "a": 1,
-   "exp": "✅ (B) 文中說滅火須理解燃燒三角（combustion triangle），亦即火需要熱源、氧氣與可燃物三要素；消防員理解這個前提後，便能將其轉換為各種滅火方法，也就是移除其中一項要素即可抑制燃燒。\n❌ (A) 文章並未提及以燃燒三角預測天氣，強風只是在另一段被提到的環境因素。\n❌ (C) 燃燒三角是燃燒原理，文中未談及據以設計消防設備。\n❌ (D) 全文論述火災抑制的理論架構，未討論人員搜救方法。\n📚 出處：閱讀測驗細節題；combustion triangle（燃燒三要素：heat、oxygen、fuel）。"
+   "exp": "✅ (B) 文中說滅火須理解燃燒三角（combustion triangle），亦即火需要熱源、氧氣與可燃物三要素；消防員理解這個前提後，便能將其轉換為各種滅火方法，也就是移除其中一項要素即可抑制燃燒。\n❌ (A) 文章並未提及以燃燒三角預測天氣，全文也沒有談到天氣狀況。\n❌ (C) 燃燒三角是燃燒原理，文中未談及據以設計消防設備。\n❌ (D) 全文論述火災抑制的理論架構，未討論人員搜救方法。\n📚 出處：閱讀測驗細節題；combustion triangle（燃燒三要素：heat、oxygen、fuel）。"
   },
   {
    "n": 47,
