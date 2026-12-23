@@ -55,7 +55,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt2'] = {
     "美國"
    ],
    "a": 3,
-   "exp": "✅ (D) 物理治療博士（Doctor of Physical Therapy, DPT）是美國獨有的臨床專業學位，1993 年由美國 Creighton University 首創，之後 APTA 推動 2020 年全面以 DPT 為入門學位。\n❌ (A) 澳洲物理治療入門學位為學士或碩士（Master of Physiotherapy），研究型博士為 PhD，並非首創 DPT。\n❌ (B) 英國採學士或碩士入門，博士層級以 PhD 為主。\n❌ (C) 加拿大後來才將入門學位提升至碩士（MPT），DPT 並非其首創。\n📚 出處：物理治療學概論－物理治療教育制度（DPT 學位之起源與 APTA Vision 2020）"
+   "exp": "✅ (D) 物理治療博士（Doctor of Physical Therapy, DPT）是美國最先設立的臨床專業學位，1993 年由美國 Creighton University 首創，之後 APTA 推動 2020 年全面以 DPT 為入門學位。\n❌ (A) 澳洲物理治療入門學位為學士或碩士（Master of Physiotherapy），研究型博士為 PhD，並非首創 DPT。\n❌ (B) 英國採學士或碩士入門，博士層級以 PhD 為主。\n❌ (C) 加拿大後來才將入門學位提升至碩士（MPT），DPT 並非其首創。\n📚 出處：物理治療學概論－物理治療教育制度（DPT 學位之起源與 APTA Vision 2020）"
   },
   {
    "n": 4,

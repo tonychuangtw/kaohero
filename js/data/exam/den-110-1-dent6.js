@@ -155,7 +155,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent6'] = {
     "嬰兒進食乳汁時涵蓋兩個步驟：吸吮（suckling）、吞嚥"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯誤在此。兒童的咀嚼運動型態與成人並不相同，兒童的咀嚼週期較寬、垂直運動成分多且尚未成熟，隨齒列與神經肌肉發育才逐漸接近成人型態。\n❌ (A) 正確。呼吸、吞嚥、咀嚼與語言是口腔的四大生理功能。\n❌ (B) 正確。呼吸型態（鼻呼吸或口呼吸）取決於下顎姿勢位置與舌頭位置。\n❌ (D) 正確。嬰兒的進食反射由吸吮與吞嚥兩個連續動作構成。\n📚 出處：Proffit, Contemporary Orthodontics，口腔功能發育章節"
+   "exp": "✅ (C) 錯誤在此。兒童的咀嚼運動型態與成人並不相同，兒童張口時下顎就會往側方移動，成人則是先直直向下張開、再側移後閉合，隨齒列與神經肌肉發育才逐漸接近成人型態。\n❌ (A) 正確。呼吸、吞嚥、咀嚼與語言是口腔的四大生理功能。\n❌ (B) 正確。呼吸型態（鼻呼吸或口呼吸）取決於下顎姿勢位置與舌頭位置。\n❌ (D) 正確。嬰兒的進食反射由吸吮與吞嚥兩個連續動作構成。\n📚 出處：Proffit, Contemporary Orthodontics，口腔功能發育章節"
   },
   {
    "n": 11,
@@ -211,7 +211,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent6'] = {
     "容易造成前牙舌側傾斜"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯誤在此。萬用弓線壓入門齒時，力量作用點在門齒托槽（位於阻抗中心唇側），會產生使前牙「唇側傾斜」的力矩，因此常需加後傾彎（tip-back bend）抵消，並非造成舌側傾斜。\n❌ (A) 正確。前後兩端都插入托槽，屬雙力偶系統。\n❌ (B) 正確。萬用弓線最典型的用途就是壓入下顎門齒改善深咬。\n❌ (C) 正確。弓線由第一大臼齒延伸到門齒，中間繞過犬齒與小臼齒不與其接觸。\n📚 出處：Proffit, Contemporary Orthodontics，深咬治療章節"
+   "exp": "✅ (D) 錯誤在此。萬用弓線壓入門齒時，力量作用點在門齒托槽（位於阻抗中心唇側），會產生使前牙「唇側傾斜」的力矩，因此常需將弓線末端回彎綁緊（cinch back）或在門齒段加上使牙冠舌向的轉矩來抵消，並非造成舌側傾斜。\n❌ (A) 正確。前後兩端都插入托槽，屬雙力偶系統。\n❌ (B) 正確。萬用弓線最典型的用途就是壓入下顎門齒改善深咬。\n❌ (C) 正確。弓線由第一大臼齒延伸到門齒，中間繞過犬齒與小臼齒不與其接觸。\n📚 出處：Proffit, Contemporary Orthodontics，深咬治療章節"
   },
   {
    "n": 15,
@@ -715,7 +715,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent6'] = {
     "80 mg"
    ],
    "a": 0,
-   "exp": "✅ (A) 兒童預防感染性心內膜炎的 clindamycin 口服劑量為 20 mg/kg（成人 600 mg），術前 30 至 60 分鐘單次給予。\n❌ (B) 40 mg/kg 是 cefazolin 或 amoxicillin 相關劑量的誤植，不是 clindamycin。\n❌ (C) 60 mg/kg 已遠超建議劑量，會提高腸胃道副作用與偽膜性腸炎風險。\n❌ (D) 80 mg/kg 更是嚴重超量。\n📚 出處：AHA Guidelines for Prevention of Infective Endocarditis"
+   "exp": "✅ (A) 兒童預防感染性心內膜炎的 clindamycin 口服劑量為 20 mg/kg（成人 600 mg），術前 30 至 60 分鐘單次給予。\n❌ (B) 40 mg/kg 是建議劑量的兩倍，不是 clindamycin 的預防劑量（amoxicillin 的兒童預防劑量則為 50 mg/kg）。\n❌ (C) 60 mg/kg 已遠超建議劑量，會提高腸胃道副作用與偽膜性腸炎風險。\n❌ (D) 80 mg/kg 更是嚴重超量。\n📚 出處：AHA Guidelines for Prevention of Infective Endocarditis"
   },
   {
    "n": 51,
@@ -1123,7 +1123,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent6'] = {
     "ASA Ⅳ"
    ],
    "a": 1,
-   "exp": "✅ (B) ASA II 指有輕度且控制良好的全身性疾病、無實質功能限制者，藥物控制良好的高血壓正是典型例子。\n❌ (A) ASA I 是完全健康、無任何全身性疾病者。\n❌ (C) ASA III 指有嚴重全身性疾病並造成功能限制（如控制不良的高血壓、近期心肌梗塞）。\n❌ (D) ASA IV 指有持續威脅生命的嚴重疾病。\n📚 出處：ASA Physical Status Classification System"
+   "exp": "✅ (B) ASA II 指有輕度且控制良好的全身性疾病、無實質功能限制者，藥物控制良好的高血壓正是典型例子。\n❌ (A) ASA I 是完全健康、無任何全身性疾病者。\n❌ (C) ASA III 指有嚴重全身性疾病並造成功能限制（如控制不良的高血壓、超過 3 個月的心肌梗塞病史）。\n❌ (D) ASA IV 指有持續威脅生命的嚴重疾病（如 3 個月內的心肌梗塞）。\n📚 出處：ASA Physical Status Classification System"
   },
   {
    "n": 80,

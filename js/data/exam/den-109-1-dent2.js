@@ -337,7 +337,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent2'] = {
     "多發性的化膿性肉芽腫"
    ],
    "a": 3,
-   "exp": "✅ (D) 多發性化膿性肉芽腫與荷爾蒙變化（懷孕）或局部刺激有關，不是腎衰竭與洗腎的口腔表現。\n❌ (A) 唾液分泌減少與尿素分解產生的氨味，造成口乾與尿毒性口臭。\n❌ (B) 味覺改變（金屬味）是尿毒症常見的口腔症狀。\n❌ (C) 慢性腎病病人可因體液滯留與繼發性副甲狀腺亢進而出現舌體變大。\n📚 出處：Little and Falace's Dental Management of the Medically Compromised Patient，腎臟疾病章節"
+   "exp": "✅ (D) 多發性化膿性肉芽腫與荷爾蒙變化（懷孕）或局部刺激有關，不是腎衰竭與洗腎的口腔表現。\n❌ (A) 唾液分泌減少與尿素分解產生的氨味，造成口乾與尿毒性口臭。\n❌ (B) 味覺改變（金屬味）是尿毒症常見的口腔症狀。\n❌ (C) 長期洗腎病人可因 β2-微球蛋白堆積，發生透析相關類澱粉沉積症，類澱粉沉積於舌部而使舌頭變大。\n📚 出處：Little and Falace's Dental Management of the Medically Compromised Patient，腎臟疾病章節"
   },
   {
    "n": 24,
@@ -1143,7 +1143,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent2'] = {
     "folinic acid"
    ],
    "a": 3,
-   "exp": "✅ (D) 四氫葉酸（folinic acid，leucovorin）可繞過被 methotrexate 阻斷的二氫葉酸還原酶，直接補充正常細胞所需的還原型葉酸，用來救援黏膜與骨髓（leucovorin rescue）。\n❌ (A) aspirin 會競爭血漿蛋白結合並減少腎排除，反而加重 methotrexate 毒性。\n❌ (B) clindamycin 是抗生素，對抗代謝毒性無幫助。\n❌ (C) 抗組織胺與 methotrexate 的毒性機轉無關。\n📚 出處：Katzung, Basic and Clinical Pharmacology，抗癌藥物章節"
+   "exp": "✅ (D) 亞葉酸（folinic acid，leucovorin，即 5-甲醯四氫葉酸）可繞過被 methotrexate 阻斷的二氫葉酸還原酶，直接補充正常細胞所需的還原型葉酸，用來救援黏膜與骨髓（leucovorin rescue）。\n❌ (A) aspirin 會競爭血漿蛋白結合並減少腎排除，反而加重 methotrexate 毒性。\n❌ (B) clindamycin 是抗生素，對抗代謝毒性無幫助。\n❌ (C) 抗組織胺與 methotrexate 的毒性機轉無關。\n📚 出處：Katzung, Basic and Clinical Pharmacology，抗癌藥物章節"
   }
  ]
 };

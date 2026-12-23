@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
     "B型肝炎病毒在宿主細胞核內複製"
    ],
    "a": 2,
-   "exp": "✅ (C) 這一句錯了：A 型與 E 型肝炎都是「糞口」傳染（水源與食物污染），這也是它們不會慢性化的原因之一；經血液傳染的是 B、C、D 型。\n❌ (A) 這一句是對的：A 型（小 RNA 病毒科）與 C 型（黃病毒科）都是正股單股 RNA 病毒。\n❌ (B) 這一句是對的：B 型與 C 型都有外套膜。\n❌ (D) 這一句是對的：B 型肝炎病毒在細胞核內形成 cccDNA 並以 pgRNA 為模板反轉錄，這也是難以根除的原因。\n📚 出處：Fields Virology, 7th ed., Hepatitis viruses；Mandell, Douglas, and Bennett's, 9th ed., Viral hepatitis。"
+   "exp": "✅ (C) 這一句錯了：A 型與 E 型肝炎都是「糞口」傳染（水源與食物污染），一般為急性感染（E 型在免疫低下者可能慢性化）；經血液傳染的是 B、C、D 型。\n❌ (A) 這一句是對的：A 型（小 RNA 病毒科）與 C 型（黃病毒科）都是正股單股 RNA 病毒。\n❌ (B) 這一句是對的：B 型與 C 型都有外套膜。\n❌ (D) 這一句是對的：B 型肝炎病毒在細胞核內形成 cccDNA 並以 pgRNA 為模板反轉錄，這也是難以根除的原因。\n📚 出處：Fields Virology, 7th ed., Hepatitis viruses；Mandell, Douglas, and Bennett's, 9th ed., Viral hepatitis。"
   },
   {
    "n": 13,

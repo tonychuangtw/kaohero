@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent5'] = {
     "髁軌徑（condylar path）之記錄較正確"
    ],
    "a": 1,
-   "exp": "✅ (B) ARCON 型咬合器模仿真實解剖：髁球位於下顎構件、關節窩（髁導引）在上顎構件，因此改變髁導引角度時上顎的空間關係不變。\n❌ (A) ARCON 與 non-ARCON 是「構造」分類，全調節與半調節咬合器都可能是 ARCON 型。\n❌ (C) ARCON 型記錄前突關係的正確度反而較高。\n❌ (D) 髁軌徑本身是由病人的記錄決定，不是 ARCON 構造帶來的優勢（其優勢在於改變髁導引時模型關係不失真）。\n📚 出處：Rosenstiel, Contemporary Fixed Prosthodontics，咬合器章節"
+   "exp": "✅ (B) ARCON 型咬合器模仿真實解剖：髁球位於下顎構件、關節窩（髁導引）在上顎構件，因此咬合器開閉、垂直距離改變時，髁導引斜度與上顎咬合平面的夾角維持不變。\n❌ (A) ARCON 與 non-ARCON 是「構造」分類，全調節與半調節咬合器都可能是 ARCON 型。\n❌ (C) ARCON 型記錄前突關係的正確度反而較高。\n❌ (D) 髁軌徑本身是由病人的記錄決定，不是 ARCON 構造帶來的優勢（其優勢在於咬合器開閉時，髁導引與上顎咬合平面的夾角固定）。\n📚 出處：Rosenstiel, Contemporary Fixed Prosthodontics，咬合器章節"
   },
   {
    "n": 49,

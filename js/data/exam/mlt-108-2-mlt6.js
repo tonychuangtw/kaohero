@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt6'] = {
     "綠膿菌素（pyocyanin）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：綠膿桿菌的黏液型菌株可產生海藻酸（alginate），形成莢膜樣黏液層，可抑制宿主吞噬細胞吞噬，並為生物膜形成的重要基質成分。\n❌ (B) 蛋白分解酵素可破壞組織與免疫球蛋白，但與抑制吞噬及生物膜形成的關係不若海藻酸直接。\n❌ (C) 氧化酶為細菌呼吸鏈酵素，為鑑定用指標，並非致病或抗吞噬因子。\n❌ (D) 綠膿菌素（pyocyanin）為藍綠色色素，具氧化毒性可傷害細胞，但與生物膜形成無關。\n📚 出處：臨床微生物學「Pseudomonas aeruginosa 致病因子 alginate 與 biofilm」；Murray et al., Medical Microbiology, Pseudomonas 章節。"
+   "exp": "✅ (A) 說明：綠膿桿菌的黏液型菌株可產生海藻酸（alginate），形成莢膜樣黏液層，可抑制宿主吞噬細胞吞噬，並為生物膜形成的重要基質成分。\n❌ (B) 蛋白分解酵素可破壞組織與免疫球蛋白，但與抑制吞噬及生物膜形成的關係不若海藻酸直接。\n❌ (C) 氧化酶為細菌呼吸鏈酵素，為鑑定用指標，並非致病或抗吞噬因子。\n❌ (D) 綠膿菌素（pyocyanin）為藍綠色色素，主要以氧化毒性傷害細胞，並非包覆菌體、阻擋吞噬的多醣，也不是生物膜的多醣基質。\n📚 出處：臨床微生物學「Pseudomonas aeruginosa 致病因子 alginate 與 biofilm」；Murray et al., Medical Microbiology, Pseudomonas 章節。"
   },
   {
    "n": 45,

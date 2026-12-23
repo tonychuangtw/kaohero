@@ -434,7 +434,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
     "–Y（Y染色體缺失）"
    ],
    "a": 2,
-   "exp": "✅ (C) MDS 的染色體異常中，inv(3) 屬高危險性（poor-risk）變化，常伴隨疾病侵襲性與差的存活；此外 complex karyotype、monosomy 7 亦預後差。\n❌ (A) del(11q) 預後中等，較 inv(3) 為佳。\n❌ (B) del(5q) 屬良好／中等預後，單獨出現時存活較佳，甚至對 lenalidomide 有效。\n❌ (D) –Y 為良好預後，不影響或僅輕微影響存活。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues；MDS 預後相關染色體異常。"
+   "exp": "✅ (C) MDS 的染色體異常中，inv(3) 屬高危險性（poor-risk）變化，常伴隨疾病侵襲性與差的存活；此外 complex karyotype、monosomy 7 亦預後差。\n❌ (A) 單獨出現的 del(11q) 在 IPSS-R 屬預後極佳（very good）組，遠較 inv(3) 為佳。\n❌ (B) del(5q) 屬良好／中等預後，單獨出現時存活較佳，甚至對 lenalidomide 有效。\n❌ (D) –Y 為良好預後，不影響或僅輕微影響存活。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues；MDS 預後相關染色體異常。"
   },
   {
    "n": 31,
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
     "Transfusion-related purpura"
    ],
    "a": 2,
-   "exp": "✅ (C) 家族性ADAMTS-13缺乏（Upshaw-Schulman症候群）因先天缺乏vWF切割蛋白酶ADAMTS-13，無法分解超大分子vWF多聚體，導致血小板異常聚集形成微血栓，引發 thrombotic thrombocytopenic purpura（TTP）。\n❌ (A) Giant platelet syndrome（如Bernard-Soulier症候群）為血小板膜GP Ib/IX/V缺陷，與ADAMTS-13無關。\n❌ (B) Immune thrombocytopenic purpura為自體抗體破壞血小板，並非ADAMTS-13缺乏所致。\n❌ (D) Transfusion-related purpura（輸血後紫斑）與血小板抗體及血品中殘存血球有關，機轉不同。\n📚 出處：Slichter & Harker, Principles of Transfusion Medicine；ADAMTS-13 與 TTP 之病理機轉。"
+   "exp": "✅ (C) 家族性ADAMTS-13缺乏（Upshaw-Schulman症候群）因先天缺乏vWF切割蛋白酶ADAMTS-13，無法分解超大分子vWF多聚體，導致血小板異常聚集形成微血栓，引發 thrombotic thrombocytopenic purpura（TTP）。\n❌ (A) Giant platelet syndrome（如Bernard-Soulier症候群）為血小板膜GP Ib/IX/V缺陷，與ADAMTS-13無關。\n❌ (B) Immune thrombocytopenic purpura為自體抗體破壞血小板，並非ADAMTS-13缺乏所致。\n❌ (D) Transfusion-related purpura（輸血後紫斑）與血小板抗體及血品中殘存血球有關，機轉不同。\n📚 出處：Rossi's Principles of Transfusion Medicine；ADAMTS-13 與 TTP 之病理機轉。"
   },
   {
    "n": 62,
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
     "25～30℃"
    ],
    "a": 2,
-   "exp": "✅ (C) 血小板濃厚液（PC）需保存在 20～24℃、具震盪的環境下，以維持血小板活性與功能，可保存 5 天。\n❌ (A) 4～8℃為紅血球濃厚液保存溫度，低溫會使血小板活化、失去功能。\n❌ (B) 10～15℃無適當保存血品之定義。\n❌ (D) 25～30℃超出標準保存溫度，易滋生細菌。\n📚 出處：AABB Technical Manual，血小板血品保存溫度 20～24℃ 震盪。"
+   "exp": "✅ (C) 血小板濃厚液（PC）需保存在 20～24℃、具震盪的環境下，以維持血小板活性與功能，可保存 5 天。\n❌ (A) 4～8℃屬冷藏溫度（紅血球濃厚液的標準保存溫度為 1～6℃），低溫會使血小板活化、失去功能。\n❌ (B) 10～15℃無適當保存血品之定義。\n❌ (D) 25～30℃超出標準保存溫度，易滋生細菌。\n📚 出處：AABB Technical Manual，血小板血品保存溫度 20～24℃ 震盪。"
   },
   {
    "n": 75,

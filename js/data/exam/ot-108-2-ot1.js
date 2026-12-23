@@ -1108,7 +1108,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot1'] = {
     "近曲小管（proximal tubule）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：ADH作用於集尿管（及遠曲小管後段），使主細胞腔面aquaporin-2增加，提高對水通透性以濃縮尿液。\n❌ (A) 亨利氏環粗升管主要受醛固酮影響鈉鉀，非ADH作用部位。\n❌ (B) 亨利氏環細升管對水不通透，也非ADH作用區。\n❌ (D) 近曲小管為等滲再吸收，不受ADH調控。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》ADH作用部位與尿液濃縮章節。"
+   "exp": "✅ (C) 說明：ADH作用於集尿管（及遠曲小管後段），使主細胞腔面aquaporin-2增加，提高對水通透性以濃縮尿液。\n❌ (A) 亨利氏環粗升管以Na⁺-K⁺-2Cl⁻共同運輸蛋白再吸收鹽類，對水不通透，非ADH調節水再吸收的主要部位。\n❌ (B) 亨利氏環細升管對水不通透，也非ADH作用區。\n❌ (D) 近曲小管為等滲再吸收，不受ADH調控。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》ADH作用部位與尿液濃縮章節。"
   },
   {
    "n": 79,

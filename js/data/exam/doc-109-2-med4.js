@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
     "厭食（anorexia nervosa）"
    ],
    "a": 2,
-   "exp": "✅ (C) 鋰鹽是雙相情緒障礙症的經典情緒穩定劑，用於急性躁症發作與長期維持治療，也是唯一被證實能降低自殺風險的藥物；使用時需監測血中濃度、腎功能與甲狀腺功能。\n❌ (A) 酒癮的藥物治療是 naltrexone、acamprosate 或 disulfiram。\n❌ (B) 恐慌症以 SSRI 為第一線，急性期可短期使用苯二氮平。\n❌ (D) 厭食症目前沒有核准的藥物治療，以營養恢復與心理治療為主。\n📚 出處：Katzung's Basic and Clinical Pharmacology, 15th ed., Ch.29 Antipsychotic Agents and Lithium；APA《Practice Guideline for the Treatment of Patients With Bipolar Disorder》。"
+   "exp": "✅ (C) 鋰鹽是雙相情緒障礙症的經典情緒穩定劑，用於急性躁症發作與長期維持治療，也是情緒穩定劑中降低自殺風險證據最充分的藥物；使用時需監測血中濃度、腎功能與甲狀腺功能。\n❌ (A) 酒癮的藥物治療是 naltrexone、acamprosate 或 disulfiram。\n❌ (B) 恐慌症以 SSRI 為第一線，急性期可短期使用苯二氮平。\n❌ (D) 厭食症目前沒有核准的藥物治療，以營養恢復與心理治療為主。\n📚 出處：Katzung's Basic and Clinical Pharmacology, 15th ed., Ch.29 Antipsychotic Agents and Lithium；APA《Practice Guideline for the Treatment of Patients With Bipolar Disorder》。"
   },
   {
    "n": 79,

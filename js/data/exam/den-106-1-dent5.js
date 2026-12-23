@@ -561,7 +561,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent5'] = {
     "修磨前，不宜將主模型浸泡於清水中"
    ],
    "a": 3,
-   "exp": "✅ (D) 修磨前不可把主模型浸水：石膏吸水後表面會軟化，修整與後續操作極易破壞細節，應在乾燥狀態下處理。\n❌ (A) 邊緣（land area）應保留約 3 mm 而非 2 mm。\n❌ (B) 模型最薄處（如腭頂）應保有約 10 mm 的厚度以免斷裂。\n❌ (C) 舌繫帶等系帶的形態必須完整保留，才能正確設計義齒邊緣。\n📚 出處：McCracken's Removable Partial Prosthodontics，主模型處理章節"
+   "exp": "✅ (D) 修磨前不可把主模型浸泡在清水中：石膏微溶於水，清水會溶蝕模型表面而喪失細節；需要潤濕時應改用飽和石膏水（slurry water）。\n❌ (A) 邊緣（land area）應保留約 3 mm 而非 2 mm。\n❌ (B) 模型最薄處（如腭頂）應保有約 10 mm 的厚度以免斷裂。\n❌ (C) 舌繫帶等系帶的形態必須完整保留，才能正確設計義齒邊緣。\n📚 出處：McCracken's Removable Partial Prosthodontics，主模型處理章節"
   },
   {
    "n": 40,

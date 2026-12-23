@@ -519,7 +519,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
     "若傷及cervical sympathetic trunk，會導致Wermer's syndrome"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯的是這一項：傷及頸交感神經幹造成的是「霍納氏症候群」（眼瞼下垂、瞳孔縮小、無汗）；Werner 症候群是早老症，與此無關。\n❌ (A) 喉返神經支配除環甲肌外的所有喉內肌，單側損傷造成聲帶麻痺與聲音沙啞，雙側則造成呼吸道阻塞。\n❌ (B) 喉上神經外枝支配環甲肌（負責拉緊聲帶），受損後高音發不出來（歌手尤其困擾）。\n❌ (C) 喉上神經內枝走在甲狀舌骨膜較高的位置，甲狀腺手術不易傷及。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Thyroid, Parathyroid, and Adrenal（Complications of thyroidectomy）。"
+   "exp": "✅ (D) 錯的是這一項：傷及頸交感神經幹造成的是「霍納氏症候群」（眼瞼下垂、瞳孔縮小、無汗）；Wermer 症候群是第一型多發性內分泌腫瘤（MEN 1，副甲狀腺、胰臟與腦下垂體腫瘤），與神經損傷無關。\n❌ (A) 喉返神經支配除環甲肌外的所有喉內肌，單側損傷造成聲帶麻痺與聲音沙啞，雙側則造成呼吸道阻塞。\n❌ (B) 喉上神經外枝支配環甲肌（負責拉緊聲帶），受損後高音發不出來（歌手尤其困擾）。\n❌ (C) 喉上神經內枝走在甲狀舌骨膜較高的位置，甲狀腺手術不易傷及。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Thyroid, Parathyroid, and Adrenal（Complications of thyroidectomy）。"
   },
   {
    "n": 37,

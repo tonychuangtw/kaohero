@@ -209,7 +209,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut1'] = {
     "神經內分泌（neurocrine）"
    ],
    "a": 1,
-   "exp": "✅ (B) Sertoli 細胞分泌抑制素（inhibin）作用於鄰近的 Leydig 細胞，抑制睪固酮分泌，屬於鄰近細胞間訊息傳遞的旁分泌（paracrine）。\n❌ (A) 自分泌是作用於分泌細胞本身，抑制素作用於其他細胞。\n❌ (C) 內分泌需經血流運送，此為局部作用。\n❌ (D) 神經內分泌由神經元釋放激素，來源與作用皆不符。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》男性生殖生理章節。"
+   "exp": "✅ (B) Sertoli 細胞分泌抑制素（inhibin）作用於鄰近的 Leydig 細胞，調節其功能，屬於鄰近細胞間訊息傳遞的旁分泌（paracrine）。\n❌ (A) 自分泌是作用於分泌細胞本身，抑制素作用於其他細胞。\n❌ (C) 內分泌需經血流運送，此為局部作用。\n❌ (D) 神經內分泌由神經元釋放激素，來源與作用皆不符。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》男性生殖生理章節。"
   },
   {
    "n": 15,

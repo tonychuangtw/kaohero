@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt4'] = {
     "578"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：螢光異硫氰酸鹽（FITC）的激發光譜高峰約在 490～495 nm，發射光約 520 nm，屬藍光激發的綠色螢光染劑，故選 (B)。\n❌ (A) 313 nm 屬紫外光範圍，常用於 DAPI 等 DNA 染劑，非 FITC 的激發波長。\n❌ (C) 540 nm 為 FITC 的激發光譜邊緣、接近發射區，不是激發高峰。\n❌ (D) 578 nm 為德州紅（Texas Red）等染劑的激發區，與 FITC 不符。\n📚 出處：臨床微生物學檢驗（螢光抗體技術章）─ FITC 激發/發射光譜；Abbas, Cellular and Molecular Immunology 附錄螢光染劑表。"
+   "exp": "✅ (B) 說明：螢光異硫氰酸鹽（FITC）的激發光譜高峰約在 490～495 nm，發射光約 520 nm，屬藍光激發的綠色螢光染劑，故選 (B)。\n❌ (A) 313 nm 屬紫外光範圍，非 FITC 的激發波長（以紫外光激發的 DAPI，激發高峰也在約 358 nm）。\n❌ (C) 540 nm 為 FITC 的激發光譜邊緣、接近發射區，不是激發高峰。\n❌ (D) 578 nm 為德州紅（Texas Red）等染劑的激發區，與 FITC 不符。\n📚 出處：臨床微生物學檢驗（螢光抗體技術章）─ FITC 激發/發射光譜；Abbas, Cellular and Molecular Immunology 附錄螢光染劑表。"
   },
   {
    "n": 42,

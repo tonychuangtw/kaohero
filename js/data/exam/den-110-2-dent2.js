@@ -946,7 +946,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
     "prednisone"
    ],
    "a": 2,
-   "exp": "✅ (C) 氟氫可體松的礦物皮質素活性極強（約為可體松的 125 倍）——它在遠端腎小管促進鈉的再吸收與鉀的排出，因此臨床上專門用來治療腎上腺功能不足。\n❌ (A) 地塞米松幾乎沒有礦物皮質素活性。\n❌ (B) 氫化可體松的礦物活性存在但弱得多。\n❌ (D) 潑尼松的礦物活性同樣很低。\n📚 出處：Yagiela, Pharmacology and Therapeutics for Dentistry, 7th ed.（Corticosteroids）。"
+   "exp": "✅ (C) 氟氫可體松的礦物皮質素活性極強（約為氫化可體松的 125 倍）——它在遠端腎小管促進鈉的再吸收與鉀的排出，因此臨床上專門用來治療腎上腺功能不足。\n❌ (A) 地塞米松幾乎沒有礦物皮質素活性。\n❌ (B) 氫化可體松的礦物活性存在但弱得多。\n❌ (D) 潑尼松的礦物活性同樣很低。\n📚 出處：Yagiela, Pharmacology and Therapeutics for Dentistry, 7th ed.（Corticosteroids）。"
   },
   {
    "n": 67,

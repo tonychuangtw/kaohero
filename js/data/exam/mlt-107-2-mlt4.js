@@ -843,7 +843,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt4'] = {
     "lamivudine"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：單純疱疹病毒的標準治療藥物為 acyclovir（或其衍生物 valacyclovir、famciclovir），可抑制病毒 DNA polymerase。\n❌ (B) herpes immunoglobulin 並非單純疱疹病毒的常規治療方式。\n❌ (C) ribavirin 主要用於 RSV、Lassa fever 等，對 HSV 無效。\n❌ (D) lamivudine 為反轉錄酶抑制劑，用於 HIV 與 HBV，不治療 HSV。\n📚 出處：抗病毒藥物學（acyclovir 治療 HSV）；CDC STD Treatment Guidelines 生殖器疱疹章節。"
+   "exp": "✅ (A) 說明：單純疱疹病毒的標準治療藥物為 acyclovir（或其前驅藥 valacyclovir，以及 penciclovir 的前驅藥 famciclovir），可抑制病毒 DNA polymerase。\n❌ (B) herpes immunoglobulin 並非單純疱疹病毒的常規治療方式。\n❌ (C) ribavirin 主要用於 RSV、Lassa fever 等，對 HSV 無效。\n❌ (D) lamivudine 為反轉錄酶抑制劑，用於 HIV 與 HBV，不治療 HSV。\n📚 出處：抗病毒藥物學（acyclovir 治療 HSV）；CDC STD Treatment Guidelines 生殖器疱疹章節。"
   },
   {
    "n": 60,

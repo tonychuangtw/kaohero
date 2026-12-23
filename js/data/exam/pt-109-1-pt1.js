@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt1'] = {
     "血管收縮素合成"
    ],
    "a": 0,
-   "exp": "✅ (A) 急性心衰竭發生後30秒內，最快速代償機轉為交感神經興奮，增加心率與心肌收縮力以維持心輸出量。\n❌ (B) 心肌修復需數週至數月，非30秒內機轉。\n❌ (C) 腎臟鹽分貯留需數小時至數天才顯著。\n❌ (D) 血管收縮素合成亦需數小時以上，非最即時機轉。\n📚 出處：Guyton and Hall Textbook of Medical Physiology，心衰竭的即時與長期代償機轉"
+   "exp": "✅ (A) 急性心衰竭發生後30秒內，最快速代償機轉為交感神經興奮，增加心率與心肌收縮力以維持心輸出量。\n❌ (B) 心肌修復需數週至數月，非30秒內機轉。\n❌ (C) 腎臟鹽分貯留需數小時至數天才顯著。\n❌ (D) 血管收縮素的生成與作用需數分鐘至約20分鐘才充分發揮，慢於交感神經反射，非最即時機轉。\n📚 出處：Guyton and Hall Textbook of Medical Physiology，心衰竭的即時與長期代償機轉"
   },
   {
    "n": 37,
@@ -911,7 +911,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt1'] = {
     "髖關節的擠壓力"
    ],
    "a": 1,
-   "exp": "✅ (B) 站姿下薦骨前旋（nutation）力矩主要來自重力加上薦髂關節面特殊的楔形吻合度，使薦骨受體重推擠而自然前旋並鎖緊。\n❌ (A) 骨間韌帶提供的是被動限制，非產生前旋力矩的主要來源。\n❌ (C) 股二頭肌可協助後旋（counternutation）方向，非前旋主因。\n❌ (D) 髖關節壓力不直接形成薦骨前旋力矩。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，薦髂關節力學（form closure 與 force closure）"
+   "exp": "✅ (B) 站姿下薦骨前旋（nutation）力矩主要來自重力加上薦髂關節面特殊的楔形吻合度，使薦骨受體重推擠而自然前旋並鎖緊。\n❌ (A) 骨間韌帶提供的是被動限制，非產生前旋力矩的主要來源。\n❌ (C) 股二頭肌收縮可使髂骨後傾並牽拉薦結節韌帶，輔助增加前旋力矩，但屬額外的肌肉性穩定，非站姿下的主要來源。\n❌ (D) 髖關節壓力不直接形成薦骨前旋力矩。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，薦髂關節力學（form closure 與 force closure）"
   },
   {
    "n": 65,

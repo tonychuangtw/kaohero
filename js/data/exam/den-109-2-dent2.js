@@ -944,7 +944,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent2'] = {
     "fluconazole"
    ],
    "a": 2,
-   "exp": "✅ (C) 選項中只有酒精不是經由抑制 CYP3A4 來影響 midazolam 的代謝（其交互作用主要是中樞抑制的相加，而非改變代謝速率）。\n❌ (A) cimetidine 是廣泛的 CYP 抑制劑，會使 midazolam 血中濃度上升。\n❌ (B) erythromycin 是典型的 CYP3A4 抑制劑，與 midazolam 併用會明顯延長作用。\n❌ (D) fluconazole 屬唑類抗真菌藥，是強力的 CYP3A4 抑制劑。\n📚 出處：Katzung, Basic and Clinical Pharmacology，藥物交互作用章節"
+   "exp": "✅ (C) 選項中只有酒精不是經由抑制 CYP3A4 來影響 midazolam 的代謝（其交互作用主要是中樞抑制的相加，而非改變代謝速率）。\n❌ (A) cimetidine 是廣泛的 CYP 抑制劑，會使 midazolam 血中濃度上升。\n❌ (B) erythromycin 是典型的 CYP3A4 抑制劑，與 midazolam 併用會明顯延長作用。\n❌ (D) fluconazole 屬唑類抗真菌藥，是中度的 CYP3A4 抑制劑，會使 midazolam 代謝減慢、血中濃度上升。\n📚 出處：Katzung, Basic and Clinical Pharmacology，藥物交互作用章節"
   },
   {
    "n": 67,

@@ -223,7 +223,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot6'] = {
     "溫馨感（warmth）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：在家感（at-homeness）的「溫馨感（warmth）」指透過喜好的物品、色彩與布置讓空間感到舒適、被接納；加入個案喜歡的紫色窗簾與盆栽使其感覺舒適，即營造溫馨感。\n❌ (A) 根著感指與地方長期連結、熟悉與歸屬的感受，本題為新入住布置。\n❌ (B) 主控感指能掌控與支配自己空間的能力，如可自行決定擺設與使用。\n❌ (C) 安逸感指在空間中放鬆、自在無壓的感受。\n📚 出處：在家感（at-homeness）四面向概念：rootedness、appropriation、at-easeness、warmth。"
+   "exp": "✅ (D) 說明：在家感（at-homeness）的「溫馨感（warmth）」指透過喜好的物品、色彩與布置讓空間感到舒適、被接納；加入個案喜歡的紫色窗簾與盆栽使其感覺舒適，即營造溫馨感。\n❌ (A) 根著感指與地方長期連結、熟悉與歸屬的感受，本題為新入住布置。\n❌ (B) 主控感指能掌控與支配自己空間的能力，如可自行決定擺設與使用。\n❌ (C) 安逸感指在空間中放鬆、自在無壓的感受。\n📚 出處：在家感（at-homeness）五面向概念：rootedness、appropriation、regeneration、at-easeness、warmth。"
   },
   {
    "n": 16,

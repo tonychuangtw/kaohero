@@ -676,7 +676,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "對於Rh及Kell系統等IgG抗體敏感度高"
    ],
    "a": 2,
-   "exp": "✅ (C) Manual polybrene 試驗必要時可加做 AHG（抗人類球蛋白）試驗，以偵測未能在 polybrene 階段顯現的 IgG 抗體，屬正確敘述。\n❌ (A) Polybrene 試驗主要用於偵測 IgG 抗體，並非用來分辨冷型或溫型自體抗體；分辨冷／溫抗體需靠冷抗體吸附或自身對照等試驗。\n❌ (B) 加入血清與血球後，第一道加入的試劑為低離子強度溶液（LISS），polybrene 是在之後才加入，順序敘述錯誤。\n❌ (D) Polybrene 對 Rh 系統敏感，但對 Kell 系統抗體敏感度較差（Kell 抗原易被 polybrene 破壞），敘述不正確。\n📚 出處：AABB Technical Manual；Polybrene（manual polybrene）試驗原理與步驟。"
+   "exp": "✅ (C) Manual polybrene 試驗必要時可加做 AHG（抗人類球蛋白）試驗，以偵測未能在 polybrene 階段顯現的 IgG 抗體，屬正確敘述。\n❌ (A) Polybrene 試驗主要用於偵測 IgG 抗體，並非用來分辨冷型或溫型自體抗體；分辨冷／溫抗體需靠冷抗體吸附或自身對照等試驗。\n❌ (B) 加入血清與血球後，第一道加入的試劑為低離子強度溶液（LISS），polybrene 是在之後才加入，順序敘述錯誤。\n❌ (D) Polybrene 對 Rh 系統敏感，但對 Kell 系統抗體（如 anti-K）敏感度較差，容易漏檢，需加做 AHG 試驗補足，敘述不正確。\n📚 出處：AABB Technical Manual；Polybrene（manual polybrene）試驗原理與步驟。"
   },
   {
    "n": 48,
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "anti-Jkᵃ"
    ],
    "a": 3,
-   "exp": "✅ (D) Anti-Jka 屬 Kell 系統（Kidd 系統）IgG 抗體，其反應會因酵素（ficin／papain）處理而加強，且常與延遲性溶血性輸血反應有關，最符合題幹描述。\n❌ (A) Anti-D 為 Rh 系統抗體，酵素處理會加強反應，但通常不會是鑑定後「單一抗體且因酵素加強」中最常考的答案；更重要的是 Kidd 抗體以酵素加強最為典型。\n❌ (B) Anti-M 屬 MNS 系統，酵素處理常破壞 M 抗原使其反應減弱或消失，與題幹「因酵素加強」不符。\n❌ (C) Anti-S 屬 MNS 系統，酵素處理常使其反應減弱，亦與酵素加強不符。\n📚 出處：AABB Technical Manual；酵素處理對各血型系統抗體的影響（Kidd 加強、MNS 減弱）。",
+   "exp": "✅ (D) Anti-Jka 屬 Kidd 系統 IgG 抗體，表中 Jka 在 SI、SIII 為陽性、SII 為陰性，與 AHG 反應（1+、0、2+）吻合；其反應會因酵素（ficin／papain）處理而加強，且常與延遲性溶血性輸血反應有關，最符合題幹描述。\n❌ (A) Anti-D 為 Rh 系統抗體，酵素處理會加強反應，但三個篩檢細胞的 D 抗原皆為陽性，SII 卻無反應，故可排除 anti-D。\n❌ (B) Anti-M 屬 MNS 系統，酵素處理常破壞 M 抗原使其反應減弱或消失，與題幹「因酵素加強」不符。\n❌ (C) Anti-S 屬 MNS 系統，酵素處理常使其反應減弱，亦與酵素加強不符。\n📚 出處：AABB Technical Manual；酵素處理對各血型系統抗體的影響（Kidd 加強、MNS 減弱）。",
    "fig": "img/q/109100_308_22_49.webp"
   },
   {
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "30%以上"
    ],
    "a": 2,
-   "exp": "✅ (C) 依WHO分類，骨髓或周邊血芽球≥20%即可診斷急性白血病。\n❌ (A) 5%以下多屬正常或MDS低芽球狀態，不足以診斷急性白血病。\n❌ (B) 10%常見於MDS（如RAEB-1），仍非急性白血病閾值。\n❌ (D) 30%並非WHO所用切點。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues：acute leukemia 定義 blast ≥20%。"
+   "exp": "✅ (C) 依WHO分類，骨髓或周邊血芽球≥20%即可診斷急性白血病。\n❌ (A) 5%以下多屬正常或MDS低芽球狀態，不足以診斷急性白血病。\n❌ (B) 骨髓芽球10～19%屬MDS的RAEB-2，仍非急性白血病閾值。\n❌ (D) 30%並非WHO所用切點。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues：acute leukemia 定義 blast ≥20%。"
   },
   {
    "n": 69,

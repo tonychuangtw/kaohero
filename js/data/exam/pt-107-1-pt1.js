@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt1'] = {
     "凹關節面在凸關節面上滑動（slide）"
    ],
    "a": 2,
-   "exp": "✅ (C) 一般關節活動多為凹關節面在凸關節面上滾動（凸面固定、凹面移動），此型態最常見且與題圖相符，故選C。\n❌ (A) 凹凸面角色相反，與題圖所示型態不符。\n❌ (B) 凸面在凹面上滑動並非題圖主要動作型態。\n❌ (D) 凹面在凸面上滑動亦非題圖所示型態。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，關節滾動與滑動（roll and slide）凹凸面規則",
+   "exp": "✅ (C) 題圖中固定端為凸面、移動端為凹面；移動端擺動後，兩關節面的接觸點隨之移到新的位置（移至凹面的一側邊緣，另一側張開），為凹關節面在凸關節面上滾動，故選C。\n❌ (A) 凹凸面角色相反，與題圖所示型態不符。\n❌ (B) 凸面在凹面上滑動並非題圖主要動作型態。\n❌ (D) 凹面在凸面上滑動亦非題圖所示型態。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，關節滾動與滑動（roll and slide）凹凸面規則",
    "fig": "img/q/107020_311_11_43.webp"
   },
   {
@@ -633,7 +633,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt1'] = {
     "高張力易產生斜裂骨折（oblique fracture）"
    ],
    "a": 3,
-   "exp": "✅ (D) 高張力（拉扯）造成的骨折型態通常為橫裂或撕脫性骨折；斜裂骨折主要由扭力（torque）造成，故本敘述錯誤。\n❌ (A) 成人骨抗壓迫力優於抗張力，敘述正確。\n❌ (B) 高壓迫力下骨質會產生慢速破壞（slow failure），敘述正確。\n❌ (C) 長骨受彎曲時同時產生彎曲力與扭力，敘述正確。\n📚 出處：Nordin & Frankel, Basic Biomechanics of the Musculoskeletal System，骨骼力學與骨折型態"
+   "exp": "✅ (D) 高張力（拉扯）造成的骨折型態通常為橫裂或撕脫性骨折；斜裂骨折主要由壓迫力造成，扭力（torque）則造成螺旋骨折（spiral fracture），故本敘述錯誤。\n❌ (A) 成人骨抗壓迫力優於抗張力，敘述正確。\n❌ (B) 高壓迫力下骨質會產生慢速破壞（slow failure），敘述正確。\n❌ (C) 長骨受彎曲時同時產生彎曲力與扭力，敘述正確。\n📚 出處：Nordin & Frankel, Basic Biomechanics of the Musculoskeletal System，骨骼力學與骨折型態"
   },
   {
    "n": 45,

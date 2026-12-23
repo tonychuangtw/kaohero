@@ -769,7 +769,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
     "streptomycin & colistin"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：D-zone test 檢測 macrolide 誘導型 clindamycin 抗藥性（iMLSB），須併用 erythromycin 與 clindamycin 兩種紙錠。\n❌ (A) vancomycin 與 oxacillin 用於檢測 MRSA 等，非 D-zone test。\n❌ (B) aminoglycoside 與 penicillin 為 high-level aminoglycoside resistance 試驗組合。\n❌ (D) streptomycin 與 colistin 非 D-zone test 所用紙錠。\n📚 出處：CLSI M100 藥敏試驗指引，D-zone test（Inducible Clindamycin Resistance）操作說明。"
+   "exp": "✅ (C) 說明：D-zone test 檢測 macrolide 誘導型 clindamycin 抗藥性（iMLSB），須併用 erythromycin 與 clindamycin 兩種紙錠。\n❌ (A) vancomycin 與 oxacillin 用於檢測 MRSA 等，非 D-zone test。\n❌ (B) aminoglycoside 與 penicillin 是治療腸球菌嚴重感染時的協同用藥組合，非 D-zone test 所用紙錠；high-level aminoglycoside resistance 試驗則是以高濃度 gentamicin、streptomycin 個別測試。\n❌ (D) streptomycin 與 colistin 非 D-zone test 所用紙錠。\n📚 出處：CLSI M100 藥敏試驗指引，D-zone test（Inducible Clindamycin Resistance）操作說明。"
   },
   {
    "n": 55,

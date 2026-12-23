@@ -727,7 +727,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
     "腎臟疾病患者，不宜使用"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯的是這一項：fondaparinux 是合成的五醣，只放大抗凝血酶 III 對「第 Xa 因子」的抑制作用，其鏈長不足以同時橋接抗凝血酶與凝血酶，因此對 thrombin（第 IIa 因子）沒有作用——這正是它與未分餾肝素最大的差別。\n❌ (B) 它必須先與抗凝血酶 III 結合，才能使後者對 Xa 的抑制速率提高上千倍，敘述正確。\n❌ (C) 生體可用率接近 100%、半衰期約 17 小時，皮下注射每日一次即可，敘述正確。\n❌ (D) 幾乎完全由腎臟排除，嚴重腎功能不全（肌酸酐清除率＜30 mL/min）者禁用，敘述正確。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. Drugs Used in Disorders of Coagulation。"
+   "exp": "✅ (A) 錯的是這一項：fondaparinux 是合成的五醣，只放大抗凝血酶 III 對「第 Xa 因子」的抑制作用，其鏈長不足以同時橋接抗凝血酶與凝血酶，因此對 thrombin（第 IIa 因子）沒有作用——這正是它與未分餾肝素最大的差別。\n❌ (B) 它必須先與抗凝血酶 III 結合，才能使後者對 Xa 的抑制作用提高約 300 倍，敘述正確。\n❌ (C) 生體可用率接近 100%、半衰期約 17 小時，皮下注射每日一次即可，敘述正確。\n❌ (D) 幾乎完全由腎臟排除，嚴重腎功能不全（肌酸酐清除率＜30 mL/min）者禁用，敘述正確。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. Drugs Used in Disorders of Coagulation。"
   },
   {
    "n": 52,
@@ -741,7 +741,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
     "danazol"
    ],
    "a": 3,
-   "exp": "✅ (D) danazol 是弱雄性素／促性腺激素抑制劑，用於子宮內膜異位症與遺傳性血管性水腫；它不但沒有增加骨密度的作用，長期使用造成的低雌激素狀態反而不利骨質。\n❌ (A) 維生素 D 促進腸道鈣吸收、維持血鈣與骨礦化，是骨質疏鬆治療的基礎用藥（常與鈣併用）。\n❌ (B) alendronate 屬雙磷酸鹽，抑制蝕骨細胞的法尼基焦磷酸合成酶而降低骨吸收，是第一線用藥。\n❌ (C) raloxifene 是選擇性雌激素受體調節劑，在骨骼表現雌激素作用而增加骨密度，同時降低乳癌風險。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. Agents That Affect Bone Mineral Homeostasis。"
+   "exp": "✅ (D) danazol 是弱雄性素／促性腺激素抑制劑，用於子宮內膜異位症與遺傳性血管性水腫；它沒有治療骨質疏鬆的適應症，臨床上不用來改善骨質疏鬆。\n❌ (A) 維生素 D 促進腸道鈣吸收、維持血鈣與骨礦化，是骨質疏鬆治療的基礎用藥（常與鈣併用）。\n❌ (B) alendronate 屬雙磷酸鹽，抑制蝕骨細胞的法尼基焦磷酸合成酶而降低骨吸收，是第一線用藥。\n❌ (C) raloxifene 是選擇性雌激素受體調節劑，在骨骼表現雌激素作用而增加骨密度，同時降低乳癌風險。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. Agents That Affect Bone Mineral Homeostasis。"
   },
   {
    "n": 53,

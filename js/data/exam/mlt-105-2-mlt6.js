@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
     "Indole"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Bacteroides fragilis 與 Bilophila wadsworthia 兩者皆為 indole 陰性，故 indole 試驗無法區分兩菌。B. fragilis indole 陰性，B. wadsworthia 亦為 indole 陰性。\n❌ (A) 發酵 glucose：B. fragilis 可發酵葡萄糖，B. wadsworthia 不發酵，可區分。\n❌ (B) H2S：Bilophila wadsworthia 產生 H2S，B. fragilis 不產，可區分。\n❌ (C) Nitrate reduction：B. fragilis 可還原硝酸鹽，B. wadsworthia 陰性，可區分。\n📚 出處：臨床微生物學「Bacteroides 與 Bilophila 鑑別生化試驗表」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Gram-Negative Bacilli 章節。"
+   "exp": "✅ (D) 說明：Bacteroides fragilis 與 Bilophila wadsworthia 兩者皆為 indole 陰性，故 indole 試驗無法區分兩菌。B. fragilis indole 陰性，B. wadsworthia 亦為 indole 陰性。\n❌ (A) 發酵 glucose：B. fragilis 可發酵葡萄糖，B. wadsworthia 不發酵，可區分。\n❌ (B) H2S：Bilophila wadsworthia 產生 H2S，B. fragilis 不產，可區分。\n❌ (C) Nitrate reduction：B. wadsworthia 可還原硝酸鹽（陽性），B. fragilis 為陰性，可區分。\n📚 出處：臨床微生物學「Bacteroides 與 Bilophila 鑑別生化試驗表」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Gram-Negative Bacilli 章節。"
   },
   {
    "n": 45,

@@ -182,7 +182,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
     "此高劑量的皮質類固醇有相當大的副作用"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯誤（依本題命題所本的 NASCIS 試驗）：該試驗報告中，高劑量 methylprednisolone 組的併發症（傷口感染、肺炎、腸胃道出血）與對照組相比「未達統計顯著差異」，因此當年的結論並非「有相當大的副作用」。（補充：後續研究與現行指引已對此提出質疑，多數創傷中心不再常規使用。）\n❌ (A) 依 NASCIS 協定，須於受傷後 8 小時內開始給藥。\n❌ (B) 劑量正是先以 30 mg/kg 靜脈輸注 1 小時，再以 5.4 mg/kg/hr 持續 23 小時。\n❌ (C) 使用的藥物確為 methylprednisolone。\n📚 出處：NASCIS II/III 試驗；Schwartz's Principles of Surgery, 11th ed., Ch. Neurosurgery（Spinal cord injury）。"
+   "exp": "✅ (D) 錯誤（依本題命題所本的 NASCIS 試驗）：該試驗報告中，高劑量 methylprednisolone 組的併發症（傷口感染、肺炎、腸胃道出血）與對照組相比「未達統計顯著差異」，因此當年的結論並非「有相當大的副作用」。（補充：後續研究與現行指引已對此提出質疑，多數創傷中心不再常規使用。）\n❌ (A) 依 NASCIS 協定，須於受傷後 8 小時內開始給藥。\n❌ (B) 劑量數字與協定相符：先給 30 mg/kg 的 bolus（實際是在 15 分鐘內輸注完，再停 45 分鐘），也就是第 1 小時結束後，接著以 5.4 mg/kg/hr 持續 23 小時。\n❌ (C) 使用的藥物確為 methylprednisolone。\n📚 出處：NASCIS II/III 試驗；Schwartz's Principles of Surgery, 11th ed., Ch. Neurosurgery（Spinal cord injury）。"
   },
   {
    "n": 13,

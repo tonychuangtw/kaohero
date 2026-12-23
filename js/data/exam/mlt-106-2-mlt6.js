@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
     "24小時尿作結核菌培養"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：尿液檢體於室溫下放置不得超過2小時，1小時內送達並接種屬可接受範圍，故為合格檢體。\n❌ (A) 申請單與檢體標籤病人姓名不符屬檢體退件條件，無法確認身分，不可接受。\n❌ (B) 抗酸菌培養之痰檢體應採清晨深咳痰，用棉棒採檢無法取得下呼吸道檢體，品質不合格。\n❌ (D) 結核菌培養應採清晨第一次尿液或24小時尿經適當處理，一般24小時尿因雜菌污染，非標準可接受檢體。\n📚 出處：臨床微生物檢驗標準作業規範「檢體收集與拒收條件」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Specimen Collection and Processing 章節。"
+   "exp": "✅ (C) 說明：尿液檢體於室溫下放置不得超過2小時，1小時內送達並接種屬可接受範圍，故為合格檢體。\n❌ (A) 申請單與檢體標籤病人姓名不符屬檢體退件條件，無法確認身分，不可接受。\n❌ (B) 抗酸菌培養之痰檢體應採清晨深咳痰，用棉棒採檢無法取得下呼吸道檢體，品質不合格。\n❌ (D) 結核菌培養應採清晨第一次尿液（連續多日分別送檢），24小時尿因收集時間長、雜菌污染，非可接受檢體。\n📚 出處：臨床微生物檢驗標準作業規範「檢體收集與拒收條件」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Specimen Collection and Processing 章節。"
   },
   {
    "n": 2,
@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
     "malonate broth"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：LIM broth（Todd-Hewitt broth 加 nalidixic acid 及 gentamicin 或 colistin）可抑制其他菌叢、選擇性增菌 group B streptococcus，為懷孕婦女產前 GBS 篩檢的標準增菌培養基，之後再次培養至血液瓊脂並做 CAMP test 或乳膠凝集確認。\n❌ (B) Lauryl tryptose broth 為大腸菌群（coliform）的推定試驗增菌培養基，用於水質檢測。\n❌ (C) thioglycollate broth 為一般厭氧與需氧菌的通用增菌培養基，無 GBS 選擇性。\n❌ (D) malonate broth 用於鑑別腸內菌能否利用 malonate，屬生化試驗而非增菌培養基。\n📚 出處：臨床微生物學「Group B streptococcus 產前篩檢」；CLSI M100／CDC GBS 篩檢建議；Mahon & Lehman, Streptococcus 章節。"
+   "exp": "✅ (A) 說明：LIM broth（Todd-Hewitt broth 加 nalidixic acid 及 colistin）可抑制其他菌叢、選擇性增菌 group B streptococcus，為懷孕婦女產前 GBS 篩檢的標準增菌培養基，之後再次培養至血液瓊脂並做 CAMP test 或乳膠凝集確認。\n❌ (B) Lauryl tryptose broth 為大腸菌群（coliform）的推定試驗增菌培養基，用於水質檢測。\n❌ (C) thioglycollate broth 為一般厭氧與需氧菌的通用增菌培養基，無 GBS 選擇性。\n❌ (D) malonate broth 用於鑑別腸內菌能否利用 malonate，屬生化試驗而非增菌培養基。\n📚 出處：臨床微生物學「Group B streptococcus 產前篩檢」；CLSI M100／CDC GBS 篩檢建議；Mahon & Lehman, Streptococcus 章節。"
   },
   {
    "n": 23,
@@ -475,7 +475,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
     "霍亂弧菌（Vibrio cholerae）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Vibrio cholerae 可在 TCBS agar 上生長（呈黃色菌落，蔗糖發酵），且可在 0% NaCl 環境中生長良好；其他弧菌多數需一定鹽度。\n❌ (A) V. parahaemolyticus 在 TCBS 上呈綠色菌落（蔗糖不發酵），且需鹽分，不能在 0% NaCl 良好生長。\n❌ (B) Aeromonas hydrophila 雖可在 TCBS 出現，但生長需求與 0% NaCl 表現不同，非本題正解。\n❌ (C) V. vulnificus 需鹽分，在 0% NaCl 無法良好生長。\n📚 出處：臨床微生物學「Vibrio cholerae 培養特性」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Vibrio 章節。"
+   "exp": "✅ (D) 說明：Vibrio cholerae 可在 TCBS agar 上生長（呈黃色菌落，蔗糖發酵），且可在 0% NaCl 環境中生長良好；其他弧菌多數需一定鹽度。\n❌ (A) V. parahaemolyticus 在 TCBS 上呈綠色菌落（蔗糖不發酵），且需鹽分，不能在 0% NaCl 良好生長。\n❌ (B) Aeromonas hydrophila 不需鹽分，可在 0% NaCl 生長，但在 TCBS 上通常不生長或生長不良，不符合題意。\n❌ (C) V. vulnificus 需鹽分，在 0% NaCl 無法良好生長。\n📚 出處：臨床微生物學「Vibrio cholerae 培養特性」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Vibrio 章節。"
   },
   {
    "n": 34,
@@ -1092,7 +1092,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
     "Alternaria species"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Microsporum gypseum 之大分生孢子厚壁、表面有突起（echinulate），菌落表面呈粉粒狀、黃褐至褐色，背面帶紅褐色，為其典型特徵。\n❌ (A) Trichophyton tonsurans 不產大分生孢子，菌落為絨毛狀或粉末狀。\n❌ (C) Epidermophyton floccosum 大分生孢子呈棍棒狀、壁薄且平滑。\n❌ (D) Alternaria species 為暗色黴菌，孢子呈磚牆狀（muriform），非皮癬菌。\n📚 出處：臨床微生物學皮癬菌鑑定章節；Mahon & Lehman, Textbook of Diagnostic Microbiology「Dermatophytes」。",
+   "exp": "✅ (B) 說明：Microsporum gypseum 之大分生孢子厚壁、表面有突起（echinulate），菌落表面呈粉粒狀、黃褐至褐色，背面帶紅褐色，為其典型特徵。\n❌ (A) Trichophyton tonsurans 大分生孢子少見，且壁薄平滑，以大小形狀不一的小分生孢子為主，菌落為絨毛狀或粉末狀。\n❌ (C) Epidermophyton floccosum 大分生孢子呈棍棒狀、壁薄且平滑。\n❌ (D) Alternaria species 為暗色黴菌，孢子呈磚牆狀（muriform），非皮癬菌。\n📚 出處：臨床微生物學皮癬菌鑑定章節；Mahon & Lehman, Textbook of Diagnostic Microbiology「Dermatophytes」。",
    "fig": "img/q/106100_308_44_77.webp"
   },
   {

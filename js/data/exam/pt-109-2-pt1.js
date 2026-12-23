@@ -784,7 +784,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt1'] = {
     "髖臼盂唇受損時因缺乏血管組織穿入而不易癒合"
    ],
    "a": 0,
-   "exp": "✅ (A) 髖臼盂唇與關節液形成密封（seal）效應，可分散負荷、降低關節面尖峰壓力。\n❌ (B) 橫向髖臼韌帶主要封閉髖臼切迹，向上脫位主要由關節囊與其他結構限制。\n❌ (C) 盂唇為纖維軟骨（fibrocartilage）構成，非透明軟骨。\n❌ (D) 盂唇周邊血管供應豐富，並非因缺乏血管而不易癒合。\n📚 出處：髖關節解剖，acetabular labrum 結構與功能"
+   "exp": "✅ (A) 髖臼盂唇與關節液形成密封（seal）效應，可分散負荷、降低關節面尖峰壓力。\n❌ (B) 橫向髖臼韌帶主要封閉髖臼切迹，向上脫位主要由關節囊與其他結構限制。\n❌ (C) 盂唇為纖維軟骨（fibrocartilage）構成，非透明軟骨。\n❌ (D) 盂唇整體血管供應有限、癒合能力不佳，但靠關節囊側的外圍部分仍有血管穿入，該處損傷仍有癒合潛力，故一概說成缺乏血管組織穿入過於絕對。\n📚 出處：髖關節解剖，acetabular labrum 結構與功能"
   },
   {
    "n": 56,
@@ -1109,7 +1109,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt1'] = {
     "後傾（retroversion）"
    ],
    "a": 3,
-   "exp": "✅ (D) 股骨後傾（retroversion）使股骨頭與股骨頸之間角度減小，髖關節在站立與承重時呈外轉，造成外八步態。\n❌ (A) 髖內翻（coxa vara）主要影響頸幹角，非主要造成外八。\n❌ (B) 髖外翻（coxa valga）亦非外八主要原因。\n❌ (C) 過度前傾（anteversion）造成的是內八（toe-in）步態。\n📚 出處：Levangie & Norkin, Joint Structure and Function，股骨前傾／後傾與步態"
+   "exp": "✅ (D) 股骨後傾（retroversion）是股骨頸軸與股骨遠端內外髁軸在橫切面上的扭轉角小於正常（成人約 15 度），髖關節在站立與承重時呈外轉，造成外八步態。\n❌ (A) 髖內翻（coxa vara）主要影響頸幹角，非主要造成外八。\n❌ (B) 髖外翻（coxa valga）亦非外八主要原因。\n❌ (C) 過度前傾（anteversion）造成的是內八（toe-in）步態。\n📚 出處：Levangie & Norkin, Joint Structure and Function，股骨前傾／後傾與步態"
   },
   {
    "n": 79,

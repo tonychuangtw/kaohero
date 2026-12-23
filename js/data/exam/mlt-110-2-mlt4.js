@@ -85,7 +85,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt4'] = {
     "spinigerin"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：defensin（防禦素）為人體及哺乳動物嗜中性白血球、上皮細胞分泌之抗微生物胜肽，富含半胱胺酸並帶正電，可破壞微生物膜。\n❌ (A) cecropin 為昆蟲（如蠶蛾）體液免疫之抗微生物胜肽，非人體來源。\n❌ (C) magainin 為蛙類（非洲爪蟾）皮膚分泌之抗微生物胜肽。\n❌ (D) spinigerin 為非洲爪蟾等兩生類來源之胜肽，非人體。\n📚 出處：Janeway's Immunobiology 先天性免疫章節（antimicrobial peptides: defensins）；Robbins 病理學發炎與先天免疫章節。"
+   "exp": "✅ (B) 說明：defensin（防禦素）為人體及哺乳動物嗜中性白血球、上皮細胞分泌之抗微生物胜肽，富含半胱胺酸並帶正電，可破壞微生物膜。\n❌ (A) cecropin 為昆蟲（如蠶蛾）體液免疫之抗微生物胜肽，非人體來源。\n❌ (C) magainin 為蛙類（非洲爪蟾）皮膚分泌之抗微生物胜肽。\n❌ (D) spinigerin 為白蟻（Pseudacanthotermes spiniger）分泌之抗微生物胜肽，非人體來源。\n📚 出處：Janeway's Immunobiology 先天性免疫章節（antimicrobial peptides: defensins）；Robbins 病理學發炎與先天免疫章節。"
   },
   {
    "n": 6,

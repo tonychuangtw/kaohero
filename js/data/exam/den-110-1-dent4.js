@@ -323,7 +323,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent4'] = {
     "兩者皆會使用皮膚移植，但是transpositional flap（lip-switch）vestibuloplasty 會將皮膚移植至下唇內側"
    ],
    "a": 1,
-   "exp": "✅ (B) 轉位瓣（lip-switch）前庭整形術會把唇黏膜瓣翻轉縫到下顎唇側骨膜上，同時把下顎唇側的骨膜瓣翻轉縫到下唇內側，兩層互換位置，這正是「switch」的意思。\n❌ (A) Kazanjian 法的前庭前緣是裸露骨膜面，靠二級癒合（secondary intention）上皮化，不是一級癒合。\n❌ (C) Kazanjian 法完全使用口內黏膜瓣，不取大腿皮膚；取皮膚移植的是 Obwegeser 皮膚移植前庭整形術。\n❌ (D) 兩者都不使用皮膚移植，敘述前提即錯。\n📚 出處：Peterson's Contemporary Oral and Maxillofacial Surgery，前庭整形術章節"
+   "exp": "✅ (B) 轉位瓣（lip-switch）前庭整形術會把下顎唇側的骨膜瓣掀起、翻轉縫到下唇內側的創面，再把唇黏膜瓣翻過來覆蓋下顎唇側裸露的骨面，兩層互換位置，這正是「switch」的意思。\n❌ (A) Kazanjian 法把黏膜瓣縫到前庭深處的骨膜上，前庭前緣（唇內側）留下裸露的軟組織創面，靠二級癒合（secondary intention）上皮化，不是一級癒合。\n❌ (C) Kazanjian 法完全使用口內黏膜瓣，不取大腿皮膚；取皮膚移植的是 Obwegeser 皮膚移植前庭整形術。\n❌ (D) 兩者都不使用皮膚移植，敘述前提即錯。\n📚 出處：Peterson's Contemporary Oral and Maxillofacial Surgery，前庭整形術章節"
   },
   {
    "n": 23,

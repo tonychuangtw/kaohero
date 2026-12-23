@@ -1245,7 +1245,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
     "dermatan sulfate"
    ],
    "a": 1,
-   "exp": "✅ (B) 肝素由重複的葡萄糖醛酸／艾杜糖醛酸與葡萄糖胺經 α1→4 糖苷鍵連接而成，是硫酸化程度最高、負電荷最強的黏多醣；它與抗凝血酶 III 結合後使後者活性提高上千倍，因而抗凝。\n❌ (A) 硫酸軟骨素 A 的糖苷鍵是 β1→3／β1→4，主要存在於軟骨，無抗凝作用。\n❌ (C) 玻尿酸是 β1→3／β1→4 連接且不含硫酸基，功能是潤滑與保水。\n❌ (D) 硫酸皮膚素雖然可經肝素輔因子 II 產生些微抗凝作用，但其糖苷鍵是 β 型，臨床上也不作為抗凝劑使用。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.7 Carbohydrates and Glycobiology；Katzung's Basic and Clinical Pharmacology, 15th ed., Ch.34。"
+   "exp": "✅ (B) 肝素由重複的葡萄糖醛酸／艾杜糖醛酸與葡萄糖胺經 α1→4 糖苷鍵連接而成，是硫酸化程度最高、負電荷最強的黏多醣；它與抗凝血酶 III 結合後使後者活性提高上千倍，因而抗凝。\n❌ (A) 硫酸軟骨素 A 的糖苷鍵是 β1→3／β1→4，主要存在於軟骨，無抗凝作用。\n❌ (C) 玻尿酸是 β1→3／β1→4 連接且不含硫酸基，功能是潤滑與保水。\n❌ (D) 硫酸皮膚素雖然可經肝素輔因子 II 產生些微抗凝作用，但其糖苷鍵是 α1→3（艾杜糖醛酸）／β1→4，沒有 α1→4 鍵，臨床上也不作為抗凝劑使用。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.7 Carbohydrates and Glycobiology；Katzung's Basic and Clinical Pharmacology, 15th ed., Ch.34。"
   },
   {
    "n": 89,

@@ -730,7 +730,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot6'] = {
     "適應性思考模式"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：職能適應理論的適應性反應機制包含適應能量、適應性反應模式與適應性反應行為三部分，不包含適應性思考模式。\n❌ (A) 適應能量為機制之一，指個體面對職能挑戰時可動用的能力總量。\n❌ (B) 適應性反應模式包含同化、調適與自我調控的過程，屬機制內容。\n❌ (C) 適應性反應行為是機制運作後產生的實際表現結果。\n📚 出處：Schkade & Schultz, Theory of Occupational Adaptation 之 adaptive response mechanism。"
+   "exp": "✅ (D) 說明：職能適應理論的適應性反應機制包含適應能量、適應性反應模式與適應性反應行為三部分，不包含適應性思考模式。\n❌ (A) 適應能量為機制之一，指個體面對職能挑戰時可動用的能力總量。\n❌ (B) 適應性反應模式包含既有的（existing）、修改的（modified）與新的（new）三種模式，屬機制內容。\n❌ (C) 適應性反應行為是機制運作後產生的實際表現結果。\n📚 出處：Schkade & Schultz, Theory of Occupational Adaptation 之 adaptive response mechanism。"
   },
   {
    "n": 52,
@@ -996,7 +996,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot6'] = {
     "依團體的能力挑選活動"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Cole 團體步驟中類化階段重點在回顧與總結成員對活動的反應與學習，使經驗能遷移至日常生活。\n❌ (A) 討論作品與經驗屬活動／行動階段。\n❌ (B) 表達正負感受屬感受分享階段。\n❌ (D) 依能力挑選活動屬團體開始前的準備階段。\n📚 出處：Cole 之團體步驟（introduction、activity、sharing、processing、generalizing、application、summary）。"
+   "exp": "✅ (C) 說明：Cole 團體步驟中類化階段重點在回顧與總結成員對活動的反應與學習，使經驗能遷移至日常生活。\n❌ (A) 討論作品與經驗屬分享（sharing）階段。\n❌ (B) 表達正負感受屬處理（processing）階段。\n❌ (D) 依能力挑選活動屬團體開始前的準備階段。\n📚 出處：Cole 之團體步驟（introduction、activity、sharing、processing、generalizing、application、summary）。"
   },
   {
    "n": 71,

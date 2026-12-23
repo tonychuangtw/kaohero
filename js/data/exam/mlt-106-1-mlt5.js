@@ -479,7 +479,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt5'] = {
     "腸旋滴蟲（Retortamonas intestinalis）"
    ],
    "a": 0,
-   "exp": "✅ (A) 人體滴蟲（Trichomonas hominis）具有 5 條前鞭毛，為選項中前鞭毛數目最多者。\n❌ (B) 唇鞭毛蟲（Chilomastix mesnili）僅有 3 條前鞭毛。\n❌ (C) 人體腸滴蟲（Enteromonas hominis）有 3 條前鞭毛。\n❌ (D) 腸旋滴蟲（Retortamonas intestinalis）有 2 條前鞭毛。\n📚 出處：臨床鏡檢學寄生蟲章節（腸道鞭毛蟲類別與鞭毛數目）"
+   "exp": "✅ (A) 人體滴蟲（Trichomonas hominis）具有 5 條前鞭毛，為選項中前鞭毛數目最多者。\n❌ (B) 唇鞭毛蟲（Chilomastix mesnili）僅有 3 條前鞭毛。\n❌ (C) 人體腸滴蟲（Enteromonas hominis）有 3 條前鞭毛。\n❌ (D) 腸旋滴蟲（Retortamonas intestinalis）共有 2 條鞭毛，其中 1 條向前、1 條向後，前鞭毛僅 1 條。\n📚 出處：臨床鏡檢學寄生蟲章節（腸道鞭毛蟲類別與鞭毛數目）"
   },
   {
    "n": 34,
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt5'] = {
     "染色體轉位（Chromosome translocation）"
    ],
    "a": 1,
-   "exp": "✅ (B) 約 20% 嚴重 A 型血友病患者因 F8 基因 intron 22 發生同源重組，造成基因反轉（inversion），使凝血因子 VIII 無法正常表現。\n❌ (A) 基因缺失雖可致 A 型血友病，但 intron 22 inversion 為最常見重組機制。\n❌ (C) 基因重複非此處主要變異型態。\n❌ (D) 染色體轉位非 F8 intron 22 重組之結果。\n📚 出處：血友病分子診斷（F8 intron 22 inversion）"
+   "exp": "✅ (B) 約 20% 的 A 型血友病患者（在重度患者中則約占 40～50%）因 F8 基因 intron 22 發生同源重組，造成基因反轉（inversion），使凝血因子 VIII 無法正常表現。\n❌ (A) 基因缺失雖可致 A 型血友病，但 intron 22 inversion 為最常見重組機制。\n❌ (C) 基因重複非此處主要變異型態。\n❌ (D) 染色體轉位非 F8 intron 22 重組之結果。\n📚 出處：血友病分子診斷（F8 intron 22 inversion）"
   },
   {
    "n": 80,

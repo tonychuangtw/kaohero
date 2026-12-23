@@ -1080,7 +1080,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt4'] = {
     "IgM antibody capture ELISA試劑的敏感性較HAI低"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：登革熱感染初期（發病約第 1~5 天）以偵測 IgM 的 MAC ELISA 最具診斷價值，發病 5 天後陽性率顯著上升，為臨床常用急性期檢驗。\n❌ (A) 常用快篩試劑偵測的是 NS1 抗原，而非套膜蛋白 Env。\n❌ (B) HAI 主要測 anti-E 抗體（恢復期效價上升），且用於後期血清學，並非偵測 anti-NS1。\n❌ (D) MAC ELISA 敏感度通常高於 HAI，是急性期首選血清學方法。\n📚 出處：WHO Dengue Guidelines 實驗室診斷章節（NS1 antigen、MAC-ELISA 與 HAI 之比較）；Murray, Medical Microbiology 病毒學章節 Dengue 診斷。"
+   "exp": "✅ (C) 說明：MAC ELISA 偵測登革病毒 IgM 抗體，IgM 是感染後較早出現的抗體，約發病第 3～5 天起可測得，5 天後陽性率顯著上升，單次血清即可支持近期感染的診斷，為四個選項中正確者；發病頭幾天 IgM 可能仍為陰性，應搭配 NS1 抗原或 RT-PCR 檢驗。\n❌ (A) 常用快篩試劑偵測的是 NS1 抗原，而非套膜蛋白 Env。\n❌ (B) HAI 主要測 anti-E 抗體（恢復期效價上升），且用於後期血清學，並非偵測 anti-NS1。\n❌ (D) MAC ELISA 敏感度通常高於 HAI，是急性期首選血清學方法。\n📚 出處：WHO Dengue Guidelines 實驗室診斷章節（NS1 antigen、MAC-ELISA 與 HAI 之比較）；Murray, Medical Microbiology 病毒學章節 Dengue 診斷。"
   },
   {
    "n": 77,

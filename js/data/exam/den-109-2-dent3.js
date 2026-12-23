@@ -393,7 +393,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent3'] = {
     "3.5～4.0"
    ],
    "a": 2,
-   "exp": "✅ (C) 初萌發大臼齒咬頭處的牙釉質厚度約 2.5 至 3.0 mm，是全口釉質最厚的部位之一。\n❌ (A) 1.0 至 1.5 mm 約為前牙切端或後牙窩溝處的厚度。\n❌ (B) 1.6 至 2.1 mm 仍低於咬頭處的實際厚度。\n❌ (D) 3.5 至 4.0 mm 超過一般大臼齒咬頭釉質的厚度。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，牙齒結構章節"
+   "exp": "✅ (C) 初萌發大臼齒咬頭處的牙釉質厚度約 2.5 至 3.0 mm，是全口釉質最厚的部位之一。\n❌ (A) 1.0 至 1.5 mm 明顯低於咬頭處的厚度，連門牙切端（約 2 mm）都不到。\n❌ (B) 1.6 至 2.1 mm 仍低於咬頭處的實際厚度。\n❌ (D) 3.5 至 4.0 mm 超過一般大臼齒咬頭釉質的厚度。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，牙齒結構章節"
   },
   {
    "n": 28,

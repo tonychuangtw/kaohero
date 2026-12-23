@@ -955,7 +955,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
     "須依Framingham Heart Study公式推估5年內罹患冠心症之風險值，才能決定張女士之膽固醇目標值"
    ],
    "a": 2,
-   "exp": "✅ (C) 病人不抽菸、血壓正常、無糖尿病與心血管病史，高密度脂蛋白 59 屬保護因子，十年心血管風險低——依血脂治療指引，此類低風險者的低密度脂蛋白 150 尚未達到用藥門檻，先以飲食、運動與減重（BMI 30.1）為主。\n❌ (A) 危險因子計算後屬「低度」風險，不是中度。\n❌ (B) 低風險族群的低密度脂蛋白目標值可放寬到 160 mg/dL 以下，150 尚未超標。\n❌ (D) Framingham 公式推估的是「十年」風險而非五年，敘述本身有誤。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Disorders of Lipoprotein Metabolism；NCEP ATP III risk categories。"
+   "exp": "✅ (C) 病人不抽菸、血壓正常、無糖尿病與心血管病史，高密度脂蛋白 59 不算過低（<40 才是危險因子，≥60 才算保護因子），只有年齡（女性 ≥55 歲）一項危險因子，十年心血管風險低——依血脂治療指引，此類低風險者的低密度脂蛋白 150 尚未達到用藥門檻，先以飲食、運動與減重（BMI 30.1）為主。\n❌ (A) 危險因子計算後屬「低度」風險，不是中度。\n❌ (B) 低風險族群的低密度脂蛋白目標值可放寬到 160 mg/dL 以下，150 尚未超標。\n❌ (D) Framingham 公式推估的是「十年」風險而非五年，敘述本身有誤。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Disorders of Lipoprotein Metabolism；NCEP ATP III risk categories。"
   },
   {
    "n": 68,
@@ -1039,7 +1039,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
     "根據Kubler Ross的理論，對親人死亡之悲傷調適階段，為否認、憤怒、討價還價、憂鬱"
    ],
    "a": 0,
-   "exp": "✅ (A) 依安寧緩和醫療條例，不施行心肺復甦術須由「兩位」醫師（其中應具相關專科資格）診斷為末期病人，並有意願人簽署的意願書（或最近親屬同意書）才能執行。\n❌ (B) 非類固醇消炎藥對神經痛的效果不佳，神經痛應用抗癲癇藥（gabapentin、pregabalin）或抗憂鬱劑。\n❌ (C) meperidine 代謝物具神經毒性、易累積造成癲癇，是癌症慢性疼痛「明確不建議」使用的鴉片類藥物。\n❌ (D) 庫伯勒-羅斯的悲傷五階段還包括最後的「接受」，選項少了這一階段。\n📚 出處：我國《安寧緩和醫療條例》第 7 條；Harrison's Principles of Internal Medicine, 21st ed., Ch. Palliative and End-of-Life Care。"
+   "exp": "✅ (A) 依安寧緩和醫療條例，不施行心肺復甦術須由「兩位」醫師（都應具相關專科醫師資格）診斷為末期病人，並有意願人簽署的意願書（或最近親屬同意書）才能執行。\n❌ (B) 非類固醇消炎藥對神經痛的效果不佳，神經痛應用抗癲癇藥（gabapentin、pregabalin）或抗憂鬱劑。\n❌ (C) meperidine 代謝物具神經毒性、易累積造成癲癇，是癌症慢性疼痛「明確不建議」使用的鴉片類藥物。\n❌ (D) 庫伯勒-羅斯的悲傷五階段還包括最後的「接受」，選項少了這一階段。\n📚 出處：我國《安寧緩和醫療條例》第 7 條；Harrison's Principles of Internal Medicine, 21st ed., Ch. Palliative and End-of-Life Care。"
   },
   {
    "n": 74,

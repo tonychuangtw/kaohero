@@ -1096,7 +1096,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
     "Loss of chromosomes 1, 2, 6, 10, 13, 17 and 21"
    ],
    "a": 1,
-   "exp": "✅ (B) 家族型亮細胞腎癌（familial clear cell RCC）與 VHL 基因突變最相關，VHL 為腫瘤抑制基因，其失活造成 HIF 累積，導致血管新生及亮細胞腎癌發生，屬體染色體顯性 von Hippel-Lindau 症。\n❌ (A) MET gene activation 與遺傳性乳突狀腎癌（HPRC）相關，非亮細胞型。\n❌ (C) 失去第 1、14、Y 對染色體見於部分散發性乳突狀腎臟腫瘤，非家族型亮細胞腎癌主要機轉。\n❌ (D) 失去第 1、2、6、10、13、17、21 對染色體見於某些腎臟腫瘤，非家族型亮細胞 RCC 之主要相關突變。\n📚 出處：Robbins Basic Pathology, 10th ed., Ch.20 腎臟腫瘤之分子機轉（VHL 與 familial clear cell RCC）"
+   "exp": "✅ (B) 家族型亮細胞腎癌（familial clear cell RCC）與 VHL 基因突變最相關，VHL 為腫瘤抑制基因，其失活造成 HIF 累積，導致血管新生及亮細胞腎癌發生，屬體染色體顯性 von Hippel-Lindau 症。\n❌ (A) MET gene activation 與遺傳性乳突狀腎癌（HPRC）相關，非亮細胞型。\n❌ (C) 失去第 1、14、Y 染色體見於腎臟嗜酸性細胞瘤（oncocytoma），非家族型亮細胞腎癌主要機轉。\n❌ (D) 失去第 1、2、6、10、13、17、21 對染色體見於某些腎臟腫瘤，非家族型亮細胞 RCC 之主要相關突變。\n📚 出處：Robbins Basic Pathology, 10th ed., Ch.20 腎臟腫瘤之分子機轉（VHL 與 familial clear cell RCC）"
   },
   {
    "n": 78,

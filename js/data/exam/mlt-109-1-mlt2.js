@@ -322,7 +322,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
     "Lazy leukocyte syndrome"
    ],
    "a": 1,
-   "exp": "✅ (B) Pelger-Huët anomaly 為 LBR 基因突變造成中性球核分葉不良，周邊血抹片可見 bilobed（雙葉、pince-nez 型）中性球，屬良性遺傳異常。\n❌ (A) Alder's anomaly 的特徵是白血球胞質內出現粗大嗜天青顆粒，核分葉不一定呈雙葉。\n❌ (C) Chédiak-Higashi syndrome 可見巨大嗜天青顆粒及巨大血小板，非以 bilobed neutrophil 為特徵。\n❌ (D) Lazy leukocyte syndrome 為中性球趨化及移動缺陷，反覆感染，抹片無雙葉核特徵。\n📚 出處：Hematology 教科書白血球形態異常章節；Pelger-Huët anomaly（LBR 基因）。"
+   "exp": "✅ (B) Pelger-Huët anomaly 為 LBR 基因突變造成中性球核分葉不良，周邊血抹片可見 bilobed（雙葉、pince-nez 型）中性球，屬良性遺傳異常。\n❌ (A) Alder's anomaly 的特徵是白血球胞質內出現粗大嗜天青顆粒，核分葉不一定呈雙葉。\n❌ (C) Chédiak-Higashi syndrome 可見白血球內巨大融合顆粒，並有血小板緻密顆粒缺乏，非以 bilobed neutrophil 為特徵。\n❌ (D) Lazy leukocyte syndrome 為中性球趨化及移動缺陷，反覆感染，抹片無雙葉核特徵。\n📚 出處：Hematology 教科書白血球形態異常章節；Pelger-Huët anomaly（LBR 基因）。"
   },
   {
    "n": 23,
@@ -913,7 +913,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
     "青春期：非霍金氏淋巴瘤（non-Hodgkin lymphoma），EBV(+)／Ebola(+)／HBV(+)"
    ],
    "a": 0,
-   "exp": "✅ (A) 兒童最常見的白血病為急性淋巴球性白血病（ALL），其芽細胞 PAS 染色陽性、MPO 陰性，為標準細胞化學特徵。\n❌ (B) 急性前骨髓細胞性白血病（APL）好發於中壯年，並非老年人最常見，且其染色體異常是 t(15;17)，非 t(15;21)。\n❌ (C) 多發性骨髓瘤好發於老年人（>60 歲），不是中年（35–50 歲為淋巴瘤高峰），年齡不符。\n❌ (D) HIV 等病毒相關淋巴瘤才有 EBV、HBV 關聯；「Ebola(+)」不是淋巴瘤的相關病毒，明顯錯誤。\n📚 出處：Wintrobe's Clinical Hematology 白血病分類章節；ALL 之 PAS(+)/MPO(-) 細胞化學特徵、APL t(15;17)。"
+   "exp": "✅ (A) 兒童最常見的白血病為急性淋巴球性白血病（ALL），其芽細胞 PAS 染色陽性、MPO 陰性，為標準細胞化學特徵。\n❌ (B) 急性前骨髓細胞性白血病（APL）好發於中壯年，並非老年人最常見，且其染色體異常是 t(15;17)，非 t(15;21)。\n❌ (C) 多發性骨髓瘤好發於老年人（>60 歲），不是中年，年齡不符。\n❌ (D) HIV 等病毒相關淋巴瘤才有 EBV、HBV 關聯；「Ebola(+)」不是淋巴瘤的相關病毒，明顯錯誤。\n📚 出處：Wintrobe's Clinical Hematology 白血病分類章節；ALL 之 PAS(+)/MPO(-) 細胞化學特徵、APL t(15;17)。"
   },
   {
    "n": 65,

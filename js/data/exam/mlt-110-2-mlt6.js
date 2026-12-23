@@ -797,7 +797,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
     "最小有效濃度（Minimal effective concentration）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：CLSI 對真菌藥物感受性試驗最常採用最小有效濃度（minimal effective concentration, MEC）方式，特別是 echinocandins 類對 Aspergillus 的試驗，以顯微鏡觀察菌絲形態變化。\n❌ (A) fractional inhibitory concentration index 用於評估藥物合併的交互作用，並非最常採用的感受性試驗方式。\n❌ (B) survival curve 用於殺菌動力學研究，非例行感受性試驗。\n❌ (C) minimal bactericidal concentration 用於細菌，真菌感受性試驗一般不以此為最常用方式。\n📚 出處：CLSI M38 文件「真菌藥物感受性試驗」；臨床微生物學「真菌感受性試驗」章節。"
+   "exp": "✅ (D) 說明：CLSI 真菌藥物感受性試驗一般以最小抑菌濃度（MIC）判讀，但選項中沒有 MIC；四個選項中只有最小有效濃度（minimal effective concentration, MEC）是標準真菌藥敏試驗的判讀終點，用於 echinocandins 類對 Aspergillus 等絲狀真菌的試驗，觀察菌絲形態變為短小、分枝粗鈍的最低藥物濃度。\n❌ (A) fractional inhibitory concentration index 用於評估藥物合併的交互作用，並非最常採用的感受性試驗方式。\n❌ (B) survival curve 用於殺菌動力學研究，非例行感受性試驗。\n❌ (C) minimal bactericidal concentration 用於細菌，真菌感受性試驗一般不以此為最常用方式。\n📚 出處：CLSI M38 文件「真菌藥物感受性試驗」；臨床微生物學「真菌感受性試驗」章節。"
   },
   {
    "n": 57,
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
     "Lactophenol cotton blue"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：皮屑等角質檢體最常以 10% KOH 處理，可溶解角質使真菌菌絲與孢子清晰可見，適合直接鏡檢。\n❌ (B) India ink 用於觀察 Cryptococcus 莢膜。\n❌ (C) Parker ink 亦為墨汁類染劑，用於莢膜觀察。\n❌ (D) Lactophenol cotton blue 主要用於培養後菌落抹片染色，非直接處理角質檢體最佳方法。\n📚 出處：臨床微生物學「KOH 直接鏡檢法」；Mahon & Lehman, Diagnostic Microbiology, Mycology 章節。"
+   "exp": "✅ (A) 說明：皮屑等角質檢體最常以 10% KOH 處理，可溶解角質使真菌菌絲與孢子清晰可見，適合直接鏡檢。\n❌ (B) India ink 用於觀察 Cryptococcus 莢膜。\n❌ (C) Parker ink 為鋼筆墨水染料，通常加入 KOH 中幫助真菌（如 Malassezia）著色，本身不能溶解角質。\n❌ (D) Lactophenol cotton blue 主要用於培養後菌落抹片染色，非直接處理角質檢體最佳方法。\n📚 出處：臨床微生物學「KOH 直接鏡檢法」；Mahon & Lehman, Diagnostic Microbiology, Mycology 章節。"
   },
   {
    "n": 72,

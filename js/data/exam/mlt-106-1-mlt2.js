@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "vWF multimer分析"
    ],
    "a": 2,
-   "exp": "✅ (C) Urea solubility test 用於檢測 factor XIII 缺乏（fXIII 缺乏時血塊溶於 5 M urea），與 vWD 的診斷無關。vWD 的診斷靠血小板數、vWF 抗原／活性、multimer 分析與 ristocetin 反應。\n❌ (A) 血小板計數有幫助：type 2B 及 platelet-type vWD 血小板會低下，可作為初步篩檢。\n❌ (B) Closure time（PFA-100）對 vWD 敏感度高，是良好的篩檢工具，尤其對第一型 vWD。\n❌ (D) vWF multimer 分析可區分 vWD 亞型（第一、二、三型），是診斷要角。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods，Hemostasis 章節；vWD 診斷檢驗組合與 factor XIII urea solubility test。"
+   "exp": "✅ (C) Urea solubility test 用於檢測 factor XIII 缺乏（fXIII 缺乏時血塊溶於 5 M urea），與 vWD 的診斷無關。vWD 的診斷靠血小板數、vWF 抗原／活性、multimer 分析與 ristocetin 反應。\n❌ (A) 血小板計數有幫助：type 2B 及 platelet-type vWD 血小板會低下，可作為初步篩檢。\n❌ (B) Closure time（PFA-100）在 vWD 常延長，可作為篩檢工具，對第三型及多數第二型 vWD 敏感度高，但輕度第一型可能正常。\n❌ (D) vWF multimer 分析可區分 vWD 亞型（第一、二、三型），是診斷要角。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods，Hemostasis 章節；vWD 診斷檢驗組合與 factor XIII urea solubility test。"
   },
   {
    "n": 42,
@@ -983,7 +983,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "③④"
    ],
    "a": 0,
-   "exp": "✅ (A) 洗滌紅血球於 4℃ 可保存 24 小時，紅血球濃厚液（CPDA-1 或含添加液）於 4℃ 保存 35 天，兩者皆正確；血小板濃厚液 22℃ 只能保存 5 天，新鮮冷凍血漿 -18℃ 以下可保存 1 年，故③④錯誤。\n❌ (B) 含③血小板 22℃、10 天為錯誤敘述，實際保存期限為 5 天。\n❌ (C) 含④FFP 零下 18℃、5 年為錯誤，FFP 於 -18℃ 以下保存 1 年。\n❌ (D) ③④兩項敘述皆與現行保存期限不符，不能選。\n📚 出處：AABB Technical Manual 血液成分保存章節；國內捐血中心血液成分製備與保存基準。"
+   "exp": "✅ (A) 洗滌紅血球於 4℃ 可保存 24 小時，紅血球濃厚液（CPDA-1）於 4℃ 保存 35 天（含添加液者可達 42 天），兩者皆正確；血小板濃厚液 22℃ 只能保存 5 天，新鮮冷凍血漿 -18℃ 以下可保存 1 年，故③④錯誤。\n❌ (B) 含③血小板 22℃、10 天為錯誤敘述，實際保存期限為 5 天。\n❌ (C) 含④FFP 零下 18℃、5 年為錯誤，FFP 於 -18℃ 以下保存 1 年。\n❌ (D) ③④兩項敘述皆與現行保存期限不符，不能選。\n📚 出處：AABB Technical Manual 血液成分保存章節；國內捐血中心血液成分製備與保存基準。"
   },
   {
    "n": 70,

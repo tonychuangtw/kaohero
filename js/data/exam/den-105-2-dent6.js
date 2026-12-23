@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent6'] = {
     "下顎犬齒"
    ],
    "a": 2,
-   "exp": "✅ (C) 誕生牙與新生兒牙九成以上發生在「下顎正中門齒」的位置，多為提早萌發的乳牙而非多生齒。\n❌ (A) 上顎門齒區少見。\n❌ (B) 上顎犬齒區極為罕見。\n❌ (D) 下顎犬齒區同樣罕見。\n📚 出處：Neville, Oral and Maxillofacial Pathology；兒童牙科學"
+   "exp": "✅ (C) 誕生牙與新生兒牙約 85% 發生在「下顎門齒」的位置，多為提早萌發的乳牙而非多生齒。\n❌ (A) 上顎門齒區少見。\n❌ (B) 上顎犬齒區極為罕見。\n❌ (D) 下顎犬齒區同樣罕見。\n📚 出處：Neville, Oral and Maxillofacial Pathology；兒童牙科學"
   },
   {
    "n": 35,

@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot3'] = {
     "VIII"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Rancho Level VI 為「混亂—適當」期，個案對刺激能有目標導向的反應，但需提示與引導，符合題述。\n❌ (A) Level V 為「混亂—不適當」期，反應無目的、無法遵從指令。\n❌ (C) Level VII 為「自動—適當」期，可完成日常活動但判斷與問題解決仍差。\n❌ (D) Level VIII 為「有目的—適當」期，功能接近獨立。\n📚 出處：瑞裘認知功能層級（Rancho Los Amigos Levels of Cognitive Functioning）"
+   "exp": "✅ (B) 說明：Rancho Level VI 為「混亂—適當」期，個案對刺激能有目標導向的反應，但需提示與引導，符合題述。\n❌ (A) Level V 為「混亂—不適當」期，對簡單指令能有相當一致的反應，但指令較複雜或缺乏外在結構時，反應便無目的、隨機或片段。\n❌ (C) Level VII 為「自動—適當」期，可完成日常活動但判斷與問題解決仍差。\n❌ (D) Level VIII 為「有目的—適當」期，功能接近獨立。\n📚 出處：瑞裘認知功能層級（Rancho Los Amigos Levels of Cognitive Functioning）"
   }
  ]
 };

@@ -1093,7 +1093,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
     "狂犬病毒主要在神經元細胞（neuron）中複製病毒顆粒"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：狂犬病毒基因體為單股負向、不分節的 RNA，並非分節正性 RNA，故敘述錯誤。\n❌ (A) 狂犬病毒為 Rhabdoviridae 中唯一對人類具致病性之病毒。\n❌ (C) 台灣曾在野生鼬獾與錢鼠檢出狂犬病毒。\n❌ (D) 狂犬病毒主要在神經元細胞內複製。\n📚 出處：Murray Medical Microbiology 病毒學章節 Rhabdoviruses；疾管署狂犬病監測資料。"
+   "exp": "✅ (B) 說明：狂犬病毒基因體為單股負向、不分節的 RNA，並非分節正性 RNA，故敘述錯誤。\n❌ (A) 狂犬病毒是 Rhabdoviridae 中對人類最重要的致病病毒，但「唯一」並不嚴謹，同科的澳洲蝙蝠麗沙病毒、水疱性口炎病毒（VSV）、Chandipura virus 等也可使人致病；本題以 B 的基因體敘述錯得最明確。\n❌ (C) 台灣曾在野生鼬獾與錢鼠檢出狂犬病毒。\n❌ (D) 狂犬病毒主要在神經元細胞內複製。\n📚 出處：Murray Medical Microbiology 病毒學章節 Rhabdoviruses；疾管署狂犬病監測資料。"
   },
   {
    "n": 78,

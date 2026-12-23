@@ -546,7 +546,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
     "90%"
    ],
    "a": 1,
-   "exp": "✅ (B) HBsAg 與 HBeAg 皆陽性、病毒量超過 10⁷ copies/mL 且母親未接受抗病毒藥物時，即使新生兒完整接受 B 型肝炎免疫球蛋白加上疫苗，仍約有 10%（文獻約 7～11%）發生免疫預防失敗而受感染——這正是現行指引建議高病毒量孕婦於第三孕期加用 tenofovir 的理由。\n❌ (A) 1% 是母親病毒量低（<10⁶）時，免疫預防後的殘餘失敗率，與本例的高病毒量不符。\n❌ (C) 50% 接近「完全沒有給予任何免疫預防」時 HBeAg 陽性母親的垂直感染率，本例已完整預防。\n❌ (D) 90% 是慢性感染的「慢性化率」（新生兒期感染後演變成慢性帶原的比例），不是垂直傳染率。\n📚 出處：ACOG Practice Advisory / Committee Opinion No. 861: Viral Hepatitis in Pregnancy；AASLD Hepatitis B Guidance 2018（母體 HBV DNA > 200,000 IU/mL 建議抗病毒治療）。"
+   "exp": "✅ (B) HBsAg 與 HBeAg 皆陽性、病毒量超過 10⁷ copies/mL 且母親未接受抗病毒藥物時，即使新生兒完整接受 B 型肝炎免疫球蛋白加上疫苗，仍約有 10%（文獻約 7～11%）發生免疫預防失敗而受感染——這正是現行指引建議高病毒量孕婦於第三孕期加用 tenofovir 的理由。\n❌ (A) 1% 是母親病毒量低（<10⁶）時，免疫預防後的殘餘失敗率，與本例的高病毒量不符。\n❌ (C) 50% 遠高於完整免疫預防後的失敗率（約 10%），本例新生兒已接受完整預防，風險不會這麼高。\n❌ (D) 90% 接近「完全沒有給予任何免疫預防」時 HBeAg 陽性母親的垂直感染率（約 70～90%），本例已完整預防；此外，新生兒期感染後約 90% 會演變成慢性帶原，兩個數字不要混淆。\n📚 出處：ACOG Practice Advisory / Committee Opinion No. 861: Viral Hepatitis in Pregnancy；AASLD Hepatitis B Guidance 2018（母體 HBV DNA > 200,000 IU/mL 建議抗病毒治療）。"
   },
   {
    "n": 39,

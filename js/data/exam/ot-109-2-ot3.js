@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot3'] = {
     "團體介入（group intervention）"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：準備性方法（preparatory methods）指改變或準備個案身體功能與環境條件以支持職能表現，居家環境改造即屬之。\n❌ (A) 有目的性的職能與活動是讓個案實際從事職能作為介入本身。\n❌ (C) 教育過程是提供資訊與教導，非改造環境。\n❌ (D) 團體介入是介入的形式（媒介），非 OTPF-3 的介入類型分類。\n📚 出處：OTPF-3 介入類型（intervention approaches）：preparatory methods"
+   "exp": "✅ (B) 說明：準備性方法（preparatory methods）指改變或準備個案身體功能與環境條件以支持職能表現，居家環境改造即屬之。\n❌ (A) 有目的性的職能與活動是讓個案實際從事職能作為介入本身。\n❌ (C) 教育過程是提供資訊與教導，非改造環境。\n❌ (D) 團體介入雖也是 OTPF-3 的介入類型之一，但指運用團體動力與社會互動來促進學習與技巧，與改造居家環境無關。\n📚 出處：OTPF-3 介入類型（types of interventions）：preparatory methods"
   },
   {
    "n": 9,
@@ -251,7 +251,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot3'] = {
     "1RM的50%"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：DeLorme 漸進式阻力運動始於 10RM 的 50%（約 1RM 的 50%）做暖身與起始負荷，再逐步增加。\n❌ (A) 1RM 的 120% 超過最大能力，會造成受傷風險。\n❌ (B) 1RM 的 100% 為最大負荷，不適合作為起始訓練。\n❌ (C) 1RM 的 80% 負荷過高，不適合一開始即給予。\n📚 出處：DeLorme 漸進式阻力運動（progressive resistive exercise）原則"
+   "exp": "✅ (D) 說明：DeLorme 漸進式阻力運動由低負荷開始，第一組為 10RM 的 50%，再依序增加到 75%、100%；選項中以 1RM 的 50% 最符合由低負荷起始、逐步增加的原則。\n❌ (A) 1RM 的 120% 超過最大能力，會造成受傷風險。\n❌ (B) 1RM 的 100% 為最大負荷，不適合作為起始訓練。\n❌ (C) 1RM 的 80% 負荷過高，不適合一開始即給予。\n📚 出處：DeLorme 漸進式阻力運動（progressive resistive exercise）原則"
   },
   {
    "n": 18,

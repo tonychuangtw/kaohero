@@ -209,7 +209,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut6'] = {
     "25 g/kg"
    ],
    "a": 1,
-   "exp": "✅ (B) 依 Hodge 與 Sterner 之口服急性毒性 LD50 分級，LD50 大於 15 g/kg 體重者歸為「相對無毒（relatively harmless／practically nontoxic）」，代表需極大劑量才可能致死。\n❌ (A) 10 g/kg 仍落在 5～15 g/kg 的「幾乎無毒」等級，尚未達相對無毒門檻。\n❌ (C) 20 g/kg 雖已屬相對無毒範圍，但並非分級的最低界限值。\n❌ (D) 25 g/kg 同樣高於界限，非等級劃分之定義值。\n📚 出處：毒理學—Hodge & Sterner 急性毒性 LD50 分級"
+   "exp": "✅ (B) 依 Hodge 與 Sterner 之口服急性毒性 LD50 分級，LD50 大於 15 g/kg 體重者歸為「相對無毒（relatively harmless）」，代表需極大劑量才可能致死。\n❌ (A) 10 g/kg 仍落在 5～15 g/kg 的「幾乎無毒」等級，尚未達相對無毒門檻。\n❌ (C) 20 g/kg 雖已屬相對無毒範圍，但並非分級的最低界限值。\n❌ (D) 25 g/kg 同樣高於界限，非等級劃分之定義值。\n📚 出處：毒理學—Hodge & Sterner 急性毒性 LD50 分級"
   },
   {
    "n": 15,

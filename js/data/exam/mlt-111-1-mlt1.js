@@ -1056,7 +1056,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt1'] = {
     "結節性筋膜炎（nodular fasciitis）"
    ],
    "a": 1,
-   "exp": "✅ (B) 未分化多形性肉瘤屬高度複雜核型腫瘤，染色體變化繁多且無特異性轉位，基因組極不穩定。\n❌ (A) 黏液性脂肪肉瘤具特異性 t(12;16) 轉位，形成 FUS-DDIT3 融合基因，核型相對單純。\n❌ (C) 滑膜肉瘤有特異性 t(X;18) 轉位，形成 SYT-SSX 融合基因。\n❌ (D) 結節性筋膜炎為良性反應性病灶，染色體變化單純且無特異性轉位。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease，軟組織腫瘤之細胞遺傳學"
+   "exp": "✅ (B) 未分化多形性肉瘤屬高度複雜核型腫瘤，染色體變化繁多且無特異性轉位，基因組極不穩定。\n❌ (A) 黏液性脂肪肉瘤具特異性 t(12;16) 轉位，形成 FUS-DDIT3 融合基因，核型相對單純。\n❌ (C) 滑膜肉瘤有特異性 t(X;18) 轉位，形成 SYT-SSX 融合基因。\n❌ (D) 結節性筋膜炎為可自行消退的良性病灶，常見 t(17;22) 轉位形成 MYH9-USP6 融合基因，染色體變化單純。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease，軟組織腫瘤之細胞遺傳學"
   },
   {
    "n": 75,

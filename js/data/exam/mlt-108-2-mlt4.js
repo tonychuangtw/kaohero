@@ -967,7 +967,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
     "Parenchovirus"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Hepatitis A virus 屬 Picornaviridae 之 Hepatovirus 屬，與腸病毒在基因體與蛋白質特性上不同，故獨立成屬。\n❌ (A) Enterovirus 屬包含 polio、coxsackie、echo 等病毒，HAV 不在其中。\n❌ (C) Cardiovirus 屬（如 EMC virus）為鼠類病原，不感染人類肝炎。\n❌ (D) Parenchovirus 並非正式病毒分類屬名（選項為拼湊之名稱）。\n📚 出處：ICTV Picornaviridae 分類；Fields Virology Hepatitis A virus 章節。"
+   "exp": "✅ (B) 說明：Hepatitis A virus 屬 Picornaviridae 之 Hepatovirus 屬，與腸病毒在基因體與蛋白質特性上不同，故獨立成屬。\n❌ (A) Enterovirus 屬包含 polio、coxsackie、echo 等病毒，HAV 不在其中。\n❌ (C) Cardiovirus 屬（如 EMC virus）為鼠類病原，不感染人類肝炎。\n❌ (D) 此屬名通用拼法為 Parechovirus（副腸孤病毒屬），同屬 Picornaviridae，包含人類副腸孤病毒（原 echovirus 22、23 型），HAV 不在其中。\n📚 出處：ICTV Picornaviridae 分類；Fields Virology Hepatitis A virus 章節。"
   },
   {
    "n": 69,

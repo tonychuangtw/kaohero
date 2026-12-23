@@ -841,7 +841,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt6'] = {
     "Neisseria gonorrhoeae"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Neisseria gonorrhoeae 對營養要求高，瓊脂稀釋法藥敏試驗採用 GC agar（含 hemoglobin、IsoVitaleX 等補充物）作為培養基。\n❌ (A) Vibrio cholerae 使用 Mueller-Hinton agar 等一般培養基。\n❌ (B) Streptococcus pneumoniae 藥敏通常使用 Mueller-Hinton agar 加 5% 綿羊血。\n❌ (C) Klebsiella pneumoniae 使用 Mueller-Hinton agar 即可。\n📚 出處：CLSI M07 藥敏試驗指引；臨床微生物學「Neisseria gonorrhoeae 藥敏使用 GC agar」。"
+   "exp": "✅ (D) 說明：Neisseria gonorrhoeae 對營養要求高，瓊脂稀釋法藥敏試驗採用 GC agar（添加 1% 特定生長補充物，如 IsoVitaleX 類）作為培養基。\n❌ (A) Vibrio cholerae 使用 Mueller-Hinton agar 等一般培養基。\n❌ (B) Streptococcus pneumoniae 藥敏通常使用 Mueller-Hinton agar 加 5% 綿羊血。\n❌ (C) Klebsiella pneumoniae 使用 Mueller-Hinton agar 即可。\n📚 出處：CLSI M07 藥敏試驗指引；臨床微生物學「Neisseria gonorrhoeae 藥敏使用 GC agar」。"
   },
   {
    "n": 60,

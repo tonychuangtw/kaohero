@@ -716,7 +716,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
     "AMH值無法用來預測卵巢對於FSH刺激的反應"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯的是這一項：抗穆勒氏荷爾蒙是「預測卵巢對濾泡刺激素反應」最好的指標之一——數值低者反應不佳（取卵數少），數值過高者則要警惕卵巢過度刺激症候群，臨床上正是用它來設計刺激劑量。\n❌ (A) 它是評估卵子庫存量與卵巢反應的核心工具。\n❌ (B) 由前竇卵泡與小竇卵泡的顆粒細胞分泌，反映的正是這群卵泡的數量。\n❌ (C) 它不受性腺激素調控，因此月經週期內波動小、也不受口服避孕藥明顯影響，可在任何時間抽血。\n📚 出處：Williams Gynecology, 4th ed., Ch. Evaluation of the Infertile Couple（Ovarian reserve testing）；ASRM Committee Opinion on Ovarian Reserve Testing。"
+   "exp": "✅ (D) 錯的是這一項：抗穆勒氏荷爾蒙是「預測卵巢對濾泡刺激素反應」最好的指標之一——數值低者反應不佳（取卵數少），數值過高者則要警惕卵巢過度刺激症候群，臨床上正是用它來設計刺激劑量。\n❌ (A) 它是評估卵子庫存量與卵巢反應的核心工具。\n❌ (B) 由前竇卵泡與小竇卵泡的顆粒細胞分泌，反映的正是這群卵泡的數量。\n❌ (C) 它的分泌不依賴性腺激素，因此月經週期內波動小，可在週期任何時間抽血（但長期使用口服避孕藥者數值可能偏低，判讀時要考慮）。\n📚 出處：Williams Gynecology, 4th ed., Ch. Evaluation of the Infertile Couple（Ovarian reserve testing）；ASRM Committee Opinion on Ovarian Reserve Testing。"
   },
   {
    "n": 51,
@@ -814,7 +814,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
     "陰莖"
    ],
    "a": 2,
-   "exp": "✅ (C) 電刺激取精是把探頭置入「直腸」，隔著直腸前壁刺激攝護腺與精囊周圍的交感神經叢（下腹下神經叢），誘發射精；脊髓損傷病人多需在麻醉下進行（T6 以上者要慎防自主神經反射異常）。\n❌ (A) 腹部電刺激無法刺激到負責射精的骨盆神經叢。\n❌ (B) 會陰部刺激主要影響體神經支配的骨盆底肌，不足以誘發射精。\n❌ (D) 陰莖部位使用的是「震動刺激取精法」，是另一種方法，不是電極放置處。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Ejaculatory dysfunction in spinal cord injury: electroejaculation）。"
+   "exp": "✅ (C) 電刺激取精是把探頭置入「直腸」，隔著直腸前壁刺激攝護腺與精囊周圍的交感神經叢（下腹下神經叢），誘發射精；完全性脊髓損傷、感覺喪失的病人通常不需麻醉，感覺仍保留者才需在麻醉下進行（T6 以上者要慎防自主神經反射異常）。\n❌ (A) 腹部電刺激無法刺激到負責射精的骨盆神經叢。\n❌ (B) 會陰部刺激主要影響體神經支配的骨盆底肌，不足以誘發射精。\n❌ (D) 陰莖部位使用的是「震動刺激取精法」，是另一種方法，不是電極放置處。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Ejaculatory dysfunction in spinal cord injury: electroejaculation）。"
   },
   {
    "n": 58,
@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
     "唐氏症病患，需住院治療"
    ],
    "a": 3,
-   "exp": "✅ (D) 唐氏症「本身」不代表病人沒有決定能力——是否需要代理同意，取決於個別評估其理解與表達能力，不能因為診斷標籤就逕行剝奪其自主權；其餘三者都有法律明文的例外規定。\n❌ (A) 緊急情況下延遲治療將致死，屬緊急避難的例外，可先施救（醫療法第 60 條）。\n❌ (B) 嚴重病人有自傷或傷人之虞時，可依精神衛生法辦理強制住院。\n❌ (C) 第一類法定傳染病依傳染病防治法可實施強制隔離治療，以保障公共衛生。\n📚 出處：醫療法第 60、63、64 條；精神衛生法；傳染病防治法；Beauchamp & Childress, Principles of Biomedical Ethics, 8th ed.（Capacity assessment）。"
+   "exp": "✅ (D) 唐氏症「本身」不代表病人沒有決定能力——是否需要代理同意，取決於個別評估其理解與表達能力，不能因為診斷標籤就逕行剝奪其自主權；其餘三者都有法律明文的例外規定。\n❌ (A) 緊急情況下延遲治療將致死，屬緊急避難的例外，可先施救（醫療法第 60 條）。\n❌ (B) 嚴重病人有自傷或傷人之虞時，可依精神衛生法辦理強制住院。\n❌ (C) 伊波拉病毒感染屬第五類法定傳染病，依傳染病防治法可實施強制隔離治療，以保障公共衛生。\n📚 出處：醫療法第 60、63、64 條；精神衛生法；傳染病防治法；Beauchamp & Childress, Principles of Biomedical Ethics, 8th ed.（Capacity assessment）。"
   }
  ]
 };

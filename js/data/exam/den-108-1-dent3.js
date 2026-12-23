@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent3'] = {
     "25.9～43%"
    ],
    "a": 0,
-   "exp": "✅ (A) 文獻統計顯示，牙冠斷裂中屬「複雜性」（合併牙髓暴露）者約占 0.9% 至 13%，遠少於非複雜性斷裂。\n❌ (B) 3.9 至 23% 高估了複雜性斷裂的比例。\n❌ (C) 10.9 至 33% 明顯過高。\n❌ (D) 25.9 至 43% 與流行病學資料完全不符。\n📚 出處：Andreasen, Textbook and Color Atlas of Traumatic Injuries to the Teeth"
+   "exp": "✅ (A) 文獻統計顯示，在所有牙齒外傷中，「複雜性牙冠斷裂」（合併牙髓暴露）約占 0.9% 至 13%，遠少於非複雜性斷裂。\n❌ (B) 3.9 至 23% 高估了複雜性斷裂的比例。\n❌ (C) 10.9 至 33% 明顯過高。\n❌ (D) 25.9 至 43% 與流行病學資料完全不符。\n📚 出處：Andreasen, Textbook and Color Atlas of Traumatic Injuries to the Teeth"
   },
   {
    "n": 12,
@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent3'] = {
     "由於任何位置的水平牙根斷裂，預後都非常不佳，通常會建議拔除"
    ],
    "a": 1,
-   "exp": "✅ (B) 水平牙根斷裂時，根尖段仍由根尖孔的血管供應，通常「保有活性」，因此根管治療只需處理壞死的冠側段。\n❌ (A) 約有兩至四成的水平根折牙髓可維持活性，不是一定壞死。\n❌ (C) 應先固定並觀察，確認牙髓壞死後才做根管治療，不是一律 7 至 10 天內進行。\n❌ (D) 斷裂線位於根尖或中段者預後良好，不需拔除。\n📚 出處：IADT Guidelines for the Management of Traumatic Dental Injuries，牙根斷裂章節"
+   "exp": "✅ (B) 水平牙根斷裂時，根尖段仍由根尖孔的血管供應，通常「保有活性」，因此根管治療只需處理壞死的冠側段。\n❌ (A) 水平根折後只有約兩至四成會發生牙髓壞死，多數牙髓可維持活性，不是一定壞死。\n❌ (C) 應先固定並觀察，確認牙髓壞死後才做根管治療，不是一律 7 至 10 天內進行。\n❌ (D) 斷裂線位於根尖或中段者預後良好，不需拔除。\n📚 出處：IADT Guidelines for the Management of Traumatic Dental Injuries，牙根斷裂章節"
   },
   {
    "n": 13,

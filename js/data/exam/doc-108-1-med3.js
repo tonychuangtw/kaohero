@@ -802,7 +802,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
     "表皮葡萄球菌（Staphylococcus epidermidis）"
    ],
    "a": 3,
-   "exp": "✅ (D) 人工瓣膜手術後兩個月內發生的「早期」人工瓣膜心內膜炎，多來自手術當時的皮膚菌污染，其中凝固酶陰性葡萄球菌（以表皮葡萄球菌為代表）最常見，且常帶有甲氧西林抗藥性。\n❌ (A) 流感嗜血桿菌屬 HACEK 族群，較常見於晚期或自體瓣膜心內膜炎，且比例低。\n❌ (B) 抗萬古黴素腸球菌雖是院內重要菌種，但作為早期人工瓣膜心內膜炎的病原並不常見。\n❌ (C) 肺炎鏈球菌造成的心內膜炎少見，多見於酗酒或脾切除者的自體瓣膜。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Infective Endocarditis（Prosthetic valve endocarditis）。"
+   "exp": "✅ (D) 人工瓣膜手術後兩個月內發生的「早期」人工瓣膜心內膜炎，多來自手術當時的皮膚菌污染，其中凝固酶陰性葡萄球菌（以表皮葡萄球菌為代表）最常見，且常帶有甲氧西林抗藥性。\n❌ (A) 流感嗜血桿菌極少引起心內膜炎；HACEK 族群中的嗜血桿菌指的是副流感嗜血桿菌（H. parainfluenzae）等其他菌種，且多見於自體瓣膜或晚期人工瓣膜心內膜炎。\n❌ (B) 抗萬古黴素腸球菌雖是院內重要菌種，但作為早期人工瓣膜心內膜炎的病原並不常見。\n❌ (C) 肺炎鏈球菌造成的心內膜炎少見，多見於酗酒或脾切除者的自體瓣膜。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Infective Endocarditis（Prosthetic valve endocarditis）。"
   },
   {
    "n": 57,

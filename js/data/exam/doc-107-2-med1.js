@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
     "房室束"
    ],
    "a": 3,
-   "exp": "✅ (D) 房室束（希氏束）走在心室中膈上部，血流由「左前降支的中膈枝」與房室結動脈共同供應（雙重供應），因此最不會單獨依賴右冠狀動脈。\n❌ (A) 右心房由右冠狀動脈供應。\n❌ (B) 約九成的人房室結動脈來自右冠狀動脈（右優勢型）——這也是下壁心肌梗塞常合併房室傳導阻滯的原因。\n❌ (C) 節制帶（中膈緣小樑）位於右心室，由右冠狀動脈供應。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Ch. Thorax（Coronary circulation）；Braunwald's Heart Disease, 12th ed.。"
+   "exp": "✅ (D) 房室束（希氏束）走在心室中膈上部，血流由「左前降支的中膈枝」與房室結動脈共同供應（雙重供應），因此最不會單獨依賴右冠狀動脈。\n❌ (A) 右心房由右冠狀動脈供應。\n❌ (B) 約九成的人房室結動脈來自右冠狀動脈（右優勢型）——這也是下壁心肌梗塞常合併房室傳導阻滯的原因。\n❌ (C) 節制帶（中膈緣小樑）位於右心室，而右心室大部分由右冠狀動脈供應，本題據此不選；但要留意節制帶內的動脈主要來自左前降支的中膈枝，再與右冠狀動脈的分支吻合。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Ch. Thorax（Coronary circulation）；Braunwald's Heart Disease, 12th ed.。"
   },
   {
    "n": 25,

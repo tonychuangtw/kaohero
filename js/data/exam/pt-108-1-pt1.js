@@ -757,7 +757,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
     "僅①②"
    ],
    "a": 0,
-   "exp": "✅ (A) 髖關節被動外轉時，位於關節前內側、限制外轉的構造被拉緊：髂股韌帶（iliofemoral ligament）與恥骨韌帶（pubofemoral ligament）皆屬前側韌帶，外轉時緊繃，②④正確。\n❌ (B) ①下關節囊與③坐股韌帶為後側構造，主要限制髖關節內轉與伸展，外轉時反而鬆弛。\n❌ (C) ③坐股韌帶為後側構造，外轉時鬆弛；且②④才是前側限制外轉的韌帶。\n❌ (D) ①下關節囊為後下方構造，外轉時不緊繃，主要限制內轉與伸展。\n📚 出處：Norkin & Levangie, Joint Structure and Function，髖關節囊與韌帶章節"
+   "exp": "✅ (A) 髖關節被動外轉時，位於關節前內側、限制外轉的構造被拉緊：髂股韌帶（iliofemoral ligament）與恥骨韌帶（pubofemoral ligament）皆屬前側韌帶，外轉時緊繃，②④正確。\n❌ (B) ①下關節囊主要在髖外展時被拉緊；③坐股韌帶為後側構造，主要限制髖關節內轉與伸展，外轉時反而鬆弛。\n❌ (C) ③坐股韌帶為後側構造，外轉時鬆弛；且②④才是前側限制外轉的韌帶。\n❌ (D) ①下關節囊位於關節下方，主要限制髖外展，並非外轉時被拉緊的主要構造。\n📚 出處：Norkin & Levangie, Joint Structure and Function，髖關節囊與韌帶章節"
   },
   {
    "n": 54,

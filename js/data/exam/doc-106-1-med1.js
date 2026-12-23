@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
     "增加胰島素敏感性細胞的胺基酸吸收作用"
    ],
    "a": 0,
-   "exp": "✅ (A) 刺激蛋白質合成需要透過基因轉錄與轉譯，屬於數小時尺度的「慢性」作用；胰島素在數秒內能做到的都是既有轉運蛋白的轉位與活化。\n❌ (B) 胰島素在數秒內使 GLUT4 轉位到細胞膜，葡萄糖攝取立即增加。\n❌ (C) 它同時活化鈉鉀 ATP 酶使鉀離子快速進入細胞（這也是高血鉀急救用胰島素的原理）。\n❌ (D) 胺基酸的攝取同樣在數秒內增加。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Insulin, Glucagon, and Diabetes Mellitus（Rapid effects of insulin）。"
+   "exp": "✅ (A) 刺激蛋白質合成主要靠活化既有 mRNA 的轉譯，屬於數分鐘尺度的「中間期」作用（需要改變基因轉錄的作用則要數小時）；胰島素在數秒內能做到的都是既有轉運蛋白的轉位與活化。\n❌ (B) 胰島素在數秒內使 GLUT4 轉位到細胞膜，葡萄糖攝取立即增加。\n❌ (C) 它同時活化鈉鉀 ATP 酶使鉀離子快速進入細胞（這也是高血鉀急救用胰島素的原理）。\n❌ (D) 胺基酸的攝取同樣在數秒內增加。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Insulin, Glucagon, and Diabetes Mellitus（Rapid effects of insulin）。"
   },
   {
    "n": 70,

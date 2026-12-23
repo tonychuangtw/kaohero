@@ -785,7 +785,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt6'] = {
     "Ureaplasma urealyticum"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Mycoplasma pneumoniae 是引起非典型肺炎（walking pneumonia）的主要病原，好發於年輕人族群，常見症狀為乾咳、發燒、X 光呈現間質性浸潤。\n❌ (B) M. hominis 主要引起生殖泌尿道感染與骨盆腔發炎，非肺炎病原。\n❌ (C) M. genitalium 引起非淋菌性尿道炎等生殖道感染，非典型肺炎非其典型表現。\n❌ (D) Ureaplasma urealyticum 亦為生殖泌尿道感染病原，與肺炎無關。\n📚 出處：臨床微生物學「Mycoplasma pneumoniae 與非典型肺炎」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Mycoplasma 章節。"
+   "exp": "✅ (A) 說明：Mycoplasma pneumoniae 是引起非典型肺炎（walking pneumonia）的主要病原，好發於年輕人族群，常見症狀為乾咳、發燒、X 光呈現間質性浸潤。\n❌ (B) M. hominis 主要引起生殖泌尿道感染與骨盆腔發炎，非肺炎病原。\n❌ (C) M. genitalium 引起非淋菌性尿道炎等生殖道感染，非典型肺炎非其典型表現。\n❌ (D) Ureaplasma urealyticum 亦主要為生殖泌尿道感染病原，雖可經母體傳染造成新生兒（尤其早產兒）肺炎，但不是一般所稱非典型肺炎的病原。\n📚 出處：臨床微生物學「Mycoplasma pneumoniae 與非典型肺炎」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Mycoplasma 章節。"
   },
   {
    "n": 56,

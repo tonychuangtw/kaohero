@@ -797,7 +797,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt3'] = {
     "乙醯膽鹼酯酶（Acetylcholinesterase）"
    ],
    "a": 2,
-   "exp": "✅ (C) 血清中測得的 cholinesterase 主要為 pseudocholinesterase（butyrylcholinesterase），由肝臟合成。\n❌ (A) True cholinesterase（acetylcholinesterase）主要存在紅血球與神經組織，非血清主來源。\n❌ (B) Cholinesterase I 名稱非標準分類。\n❌ (D) 乙醯膽鹼酯酶是 true cholinesterase，主要存在紅血球膜與神經突觸。\n📚 出處：臨床生化學「血清膽鹼酯酶來源與分類」"
+   "exp": "✅ (C) 血清中測得的 cholinesterase 主要為 pseudocholinesterase（butyrylcholinesterase），由肝臟合成。\n❌ (A) True cholinesterase（acetylcholinesterase）主要存在紅血球與神經組織，非血清主來源。\n❌ (B) Cholinesterase I 即真性膽鹼酯酶（acetylcholinesterase）的別稱，非血清主來源；血清中的假性膽鹼酯酶為 Cholinesterase II。\n❌ (D) 乙醯膽鹼酯酶是 true cholinesterase，主要存在紅血球膜與神經突觸。\n📚 出處：臨床生化學「血清膽鹼酯酶來源與分類」"
   },
   {
    "n": 57,

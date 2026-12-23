@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot5'] = {
     "5"
    ],
    "a": 2,
-   "exp": "✅ (C) Rancho Los Amigos 第 4 級為「混淆—躁動（confused-agitated）」，表現混淆、躁動、注意力短暫、行為不恰當，需最大協助才能參與活動，符合題述。\n❌ (A) 第 2 級為對刺激有整體反應但反應不定，尚未能參與日常生活活動。\n❌ (B) 第 3 級為對刺激有局部特定反應，仍無法配合指令參與活動。\n❌ (D) 第 5 級為「混淆—不恰當但較不躁動」，能依提示完成簡單步驟，所需協助少於最大協助。\n📚 出處：小兒職能治療學；Rancho Los Amigos Levels of Cognitive Function"
+   "exp": "✅ (C) Rancho Los Amigos 第 4 級為「混淆—躁動（confused-agitated）」，表現混淆、躁動、注意力短暫、行為不恰當，需最大協助才能參與活動，符合題述。\n❌ (A) 第 2 級為對刺激有整體反應但反應不定，尚未能參與日常生活活動。\n❌ (B) 第 3 級為對刺激有局部特定反應，仍無法配合指令參與活動。\n❌ (D) 第 5 級為「混淆—不恰當但不躁動」，雖同樣需要最大協助，但已無躁動表現，與題述的躁動行為不符。\n📚 出處：小兒職能治療學；Rancho Los Amigos Levels of Cognitive Function"
   },
   {
    "n": 74,

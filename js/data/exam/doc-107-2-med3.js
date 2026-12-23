@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
     "針對50～75歲成人每十年接受大腸鏡檢查（colonoscopy）"
    ],
    "a": 0,
-   "exp": "✅ (A) 40–49 歲女性的乳房攝影在當年的美國預防服務工作小組建議中屬「C 級」——因為此年齡層盛行率較低、乳腺緻密、偽陽性與過度診斷較多，建議與病人共同決策而非一律施行；A 級建議的是 50–74 歲每兩年一次。\n❌ (B) 21–65 歲每三年一次子宮頸抹片屬 A 級建議。\n❌ (C) 50–75 歲每年糞便潛血檢查屬 A 級建議。\n❌ (D) 50–75 歲每十年一次大腸鏡同屬 A 級建議。\n📚 出處：USPSTF Recommendation Statements（Breast, Cervical, and Colorectal Cancer Screening）。"
+   "exp": "✅ (A) 40–49 歲女性的乳房攝影在當年的美國預防服務工作小組建議中屬「C 級」——因為此年齡層盛行率較低、乳腺緻密、偽陽性與過度診斷較多，建議與病人共同決策而非一律施行；50–74 歲每兩年一次則屬 B 級建議，同樣不是 A 級。\n❌ (B) 21–65 歲每三年一次子宮頸抹片屬 A 級建議。\n❌ (C) 50–75 歲每年糞便潛血檢查屬 A 級建議。\n❌ (D) 50–75 歲每十年一次大腸鏡同屬 A 級建議。\n📚 出處：USPSTF Recommendation Statements（Breast, Cervical, and Colorectal Cancer Screening）。"
   },
   {
    "n": 42,

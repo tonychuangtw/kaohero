@@ -253,7 +253,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
     "目前之標準處理方式為膿瘍引流（drainage）加上抗生素注射治療"
    ],
    "a": 1,
-   "exp": "✅ (B) 這一句錯了：台灣（與整個東亞）原發性（隱源性）肝膿瘍最常見的病原是「克雷伯氏肺炎桿菌」（高黏液型 K1／K2 血清型），不是大腸桿菌——這是本地流行病學與西方教科書最大的差異之一。\n❌ (A) 這一句是對的：血行性播散的肝膿瘍多為單一菌種，以葡萄球菌與鏈球菌常見。\n❌ (C) 這一句是對的：糖尿病人的克雷伯氏菌肝膿瘍可併發轉移性感染，內眼炎與腦膿瘍最為典型。\n❌ (D) 這一句是對的：引流加上抗生素是標準處置。\n📚 出處：Mandell, Douglas, and Bennett's, 9th ed., Liver Abscess；Fang CT, et al. Klebsiella pneumoniae liver abscess and endophthalmitis syndrome. J Exp Med 2004。"
+   "exp": "✅ (B) 這一句錯了：台灣（與整個東亞）原發性（隱源性）肝膿瘍最常見的病原是「克雷伯氏肺炎桿菌」（高黏液型 K1／K2 血清型），不是大腸桿菌——這是本地流行病學與西方教科書最大的差異之一。\n❌ (A) 這一句是對的：血行性播散的肝膿瘍多為單一菌種，以葡萄球菌與鏈球菌常見。\n❌ (C) 這一句是對的：糖尿病人的克雷伯氏菌肝膿瘍可併發轉移性感染，內眼炎與腦膿瘍最為典型。\n❌ (D) 這一句是對的：引流加上抗生素是標準處置。\n📚 出處：Mandell, Douglas, and Bennett's, 9th ed., Liver Abscess；Fang CT, et al. A novel virulence gene in Klebsiella pneumoniae strains causing primary liver abscess and septic metastatic complications. J Exp Med 2004。"
   },
   {
    "n": 18,
@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
     "HBV相關的肝癌：sorafenib"
    ],
    "a": 2,
-   "exp": "✅ (C) Trastuzumab 用於 HER2 過度表現乳癌的術後輔助治療，已被多項大型試驗證實可降低復發並「延長整體存活」，是標靶輔助治療最成功的範例。\n❌ (A) EGFR 突變肺癌的術後 osimertinib 輔助治療（ADAURA）延長的是無病存活；gefitinib 的輔助試驗並未顯示整體存活的明確效益。\n❌ (B) Cetuximab 在大腸癌的「輔助」治療試驗（N0147）為陰性結果，甚至可能有害，只用於轉移性疾病。\n❌ (D) Sorafenib 的肝癌輔助治療試驗（STORM）為陰性，不建議使用。\n📚 出處：Piccart-Gebhart MJ, et al. HERA trial. N Engl J Med 2005;353:1659；Bruix J, et al. STORM trial. Lancet Oncol 2015；NCCN Guidelines。"
+   "exp": "✅ (C) Trastuzumab 用於 HER2 過度表現乳癌的術後輔助治療，已被多項大型試驗證實可降低復發並「延長整體存活」，是標靶輔助治療最成功的範例。\n❌ (A) EGFR 突變肺癌的術後輔助治療中，證實能延長無病存活與整體存活的是 osimertinib（ADAURA）；gefitinib 的輔助試驗並未顯示整體存活的明確效益。\n❌ (B) Cetuximab 在大腸癌的「輔助」治療試驗（N0147）為陰性結果，甚至可能有害，只用於轉移性疾病。\n❌ (D) Sorafenib 的肝癌輔助治療試驗（STORM）為陰性，不建議使用。\n📚 出處：Piccart-Gebhart MJ, et al. HERA trial. N Engl J Med 2005;353:1659；Bruix J, et al. STORM trial. Lancet Oncol 2015；NCCN Guidelines。"
   },
   {
    "n": 44,
@@ -983,7 +983,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
     "運動持續時間：不可分段做，每次須連續大約半小時至1個小時"
    ],
    "a": 3,
-   "exp": "✅ (D) 這一項最不適當：現行指引明確指出運動時間「可以分段累積」——每次 10 分鐘以上、一天累計達到建議量，效果與一次做完相當，這對慢性病與體能較差的人尤其重要。\n❌ (A) 這一項是對的：有氧、阻力與伸展三者兼顧是完整運動處方的內容。\n❌ (B) 這一項是對的：「能說話但不能唱歌」正是中等強度的談話測試標準。\n❌ (C) 這一項是對的：每週至少 3 天（理想是 5 天以上）符合建議。\n📚 出處：ACSM's Guidelines for Exercise Testing and Prescription, 11th ed.；WHO《Guidelines on Physical Activity and Sedentary Behaviour》(2020)。"
+   "exp": "✅ (D) 這一項最不適當：現行指引明確指出運動時間「可以分段累積」——一天累計達到建議量即可（舊版指引要求每次至少 10 分鐘，WHO 2020 年版已取消這個門檻），效果與一次做完相當，這對慢性病與體能較差的人尤其重要。\n❌ (A) 這一項是對的：有氧、阻力與伸展三者兼顧是完整運動處方的內容。\n❌ (B) 這一項是對的：「能說話但不能唱歌」正是中等強度的談話測試標準。\n❌ (C) 這一項是對的：每週至少 3 天（理想是 5 天以上）符合建議。\n📚 出處：ACSM's Guidelines for Exercise Testing and Prescription, 11th ed.；WHO《Guidelines on Physical Activity and Sedentary Behaviour》(2020)。"
   },
   {
    "n": 70,

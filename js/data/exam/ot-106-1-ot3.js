@@ -700,7 +700,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot3'] = {
     "Class Ⅳ無法達成大於2 METs之活動"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Specific Activity Scale中Class Ⅱ可執行的活動約為5～7 METs（如爬一層樓梯、短距離跑步），並非超過7 METs，故敘述錯誤。\n❌ (A) Class Ⅰ可提約80磅重物、跑短距離等，屬正確描述。\n❌ (C) Class Ⅲ可行走約2.5英里或做輕度家事，屬正確描述。\n❌ (D) Class Ⅳ無法達成大於2 METs之活動，屬正確描述。\n📚 出處：Specific Activity Scale心臟功能分級（Goldman等）；職能治療心臟疾病章節"
+   "exp": "✅ (B) 說明：Specific Activity Scale中Class Ⅱ可執行的活動約為5～7 METs（如園藝耙草、跳狐步舞、以每小時4英里的速度在平地行走），並非超過7 METs，故敘述錯誤。\n❌ (A) Class Ⅰ可提約80磅重物、跑短距離等，屬正確描述。\n❌ (C) Class Ⅲ可行走約2.5英里或做輕度家事，屬正確描述。\n❌ (D) Class Ⅳ無法達成大於2 METs之活動，屬正確描述。\n📚 出處：Specific Activity Scale心臟功能分級（Goldman等）；職能治療心臟疾病章節"
   },
   {
    "n": 50,

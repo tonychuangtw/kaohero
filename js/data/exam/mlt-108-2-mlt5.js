@@ -772,7 +772,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt5'] = {
     "CA 125"
    ],
    "a": 1,
-   "exp": "✅ (B) PSA（prostate-specific antigen）為攝護腺癌最常用的血清腫瘤標誌。\n❌ (A) PALP 非標準腫瘤標誌名稱。\n❌ (C) CA 15-3 主要用於乳癌。\n❌ (D) CA 125 主要用於卵巢癌。\n📚 出處：臨床腫瘤標誌章節（PSA 與攝護腺癌）"
+   "exp": "✅ (B) PSA（prostate-specific antigen）為攝護腺癌最常用的血清腫瘤標誌。\n❌ (A) PALP（胎盤型鹼性磷酸酶，也寫作 PLAP）主要與精細胞瘤（seminoma）等生殖細胞腫瘤有關，不是攝護腺癌的常用標誌。\n❌ (C) CA 15-3 主要用於乳癌。\n❌ (D) CA 125 主要用於卵巢癌。\n📚 出處：臨床腫瘤標誌章節（PSA 與攝護腺癌）"
   },
   {
    "n": 55,

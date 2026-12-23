@@ -563,7 +563,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent6'] = {
     "拔牙"
    ],
    "a": 1,
-   "exp": "✅ (B) 受傷僅 10 分鐘、牙髓暴露約 0.1 mm 且為年輕恆牙，此時牙髓污染僅限表層，做部分斷髓（Cvek pulpotomy）可保留活髓讓牙根繼續發育。\n❌ (A) 根尖形成術用於牙髓已壞死、根尖未閉合的牙齒，此例牙髓仍健康。\n❌ (C) 根管治療會犧牲仍有活性的牙髓，且年輕恆牙牙根尚未發育完成。\n❌ (D) 牙根雖有斷裂但無位移，預後良好，沒有拔牙的理由。\n📚 出處：Andreasen, Textbook and Color Atlas of Traumatic Injuries to the Teeth，冠折併牙髓暴露章節"
+   "exp": "✅ (B) 受傷僅 10 分鐘、牙髓暴露約 0.1 mm 且為年輕恆牙，此時牙髓污染僅限表層，做部分斷髓（Cvek pulpotomy）可保留牙髓活性。\n❌ (A) 根尖形成術用於牙髓已壞死、根尖未閉合的牙齒，此例牙髓仍健康。\n❌ (C) 根管治療會犧牲仍有活性的牙髓，此例暴露小、時間短，尚無此必要。\n❌ (D) 牙根雖有斷裂但無位移，預後良好，沒有拔牙的理由。\n📚 出處：Andreasen, Textbook and Color Atlas of Traumatic Injuries to the Teeth，冠折併牙髓暴露章節"
   },
   {
    "n": 40,
@@ -605,7 +605,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent6'] = {
     "滿5歲，dmfs≧7"
    ],
    "a": 1,
-   "exp": "✅ (B) 幼兒早發性齲齒的定義是「71 個月（未滿 6 歲）以下的兒童，只要有一顆以上乳牙出現齲齒、缺牙或填補（dmfs≧1）」即成立。\n❌ (A) 36 個月以下另有「嚴重型 ECC」的分級標準，不是 ECC 的一般定義。\n❌ (C) 3 至 4 歲的嚴重型 ECC 門檻是 dmfs≧4，且不是 ECC 的定義。\n❌ (D) 5 歲的嚴重型 ECC 門檻是 dmfs≧6。\n📚 出處：American Academy of Pediatric Dentistry，Early Childhood Caries 定義"
+   "exp": "✅ (B) 幼兒早發性齲齒的定義是「71 個月（未滿 6 歲）以下的兒童，只要有一顆以上乳牙出現齲齒、缺牙或填補（dmfs≧1）」即成立。\n❌ (A) 36 個月以下另有「嚴重型 ECC」的分級標準，不是 ECC 的一般定義。\n❌ (C) 嚴重型 ECC 的門檻是 3 歲 dmfs≧4、4 歲 dmfs≧5，且不是 ECC 的定義。\n❌ (D) 5 歲的嚴重型 ECC 門檻是 dmfs≧6。\n📚 出處：American Academy of Pediatric Dentistry，Early Childhood Caries 定義"
   },
   {
    "n": 43,
@@ -633,7 +633,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent6'] = {
     "約71個月大"
    ],
    "a": 1,
-   "exp": "✅ (B) 建議約 12 個月大（滿一歲）開始改用杯子，並戒除含奶瓶入睡的習慣，以避免含糖液體長時間浸潤乳牙。\n❌ (A) 6 個月大的嬰兒尚無足夠的口腔運動能力使用杯子。\n❌ (C) 36 個月才改用杯子，早發性齲齒多半已經發生。\n❌ (D) 71 個月更是遠遠過晚。\n📚 出處：American Academy of Pediatric Dentistry，嬰幼兒口腔照護指引"
+   "exp": "✅ (B) 建議約 12 個月大（滿一歲）開始改用杯子，並戒除含奶瓶入睡的習慣，以避免含糖液體長時間浸潤乳牙。\n❌ (A) 6 個月大左右可在協助下開始練習用杯子，但此時仍以母乳或配方奶為主，還不是改用杯子的建議時點。\n❌ (C) 36 個月才改用杯子，早發性齲齒多半已經發生。\n❌ (D) 71 個月更是遠遠過晚。\n📚 出處：American Academy of Pediatric Dentistry，嬰幼兒口腔照護指引"
   },
   {
    "n": 45,

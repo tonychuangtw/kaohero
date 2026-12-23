@@ -1039,7 +1039,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med6'] = {
     "X光可看到Segond fracture"
    ],
    "a": 2,
-   "exp": "✅ (C) 這一項診斷錯誤：影像所呈現的是前十字韌帶撕裂的典型組合，其相關的半月板損傷是「內側」半月板（尤其在慢性期，即 O'Donoghue 三聯傷的一部分），本例影像並不支持外側半月板撕裂。\n❌ (A) 前十字韌帶纖維不連續、走向異常，診斷正確。\n❌ (B) 股骨外髁與脛骨後外側的骨挫傷（骨髓水腫）是前十字韌帶撕裂的特徵性對吻傷（kissing contusion）。\n❌ (D) Segond 骨折是脛骨外側平台外緣的小撕脫骨折，與前十字韌帶撕裂高度相關，X 光上看得到。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Knee MRI（ACL tear 的次級徵象）；Rockwood and Green's Fractures in Adults, 9th ed.。",
+   "exp": "✅ (C) 這一項診斷錯誤：本例影像並不支持外側半月板撕裂。要注意這是看圖判讀的結果，不是因為前十字韌帶撕裂不會傷到外側半月板——急性前十字韌帶撕裂其實較常合併外側半月板損傷，慢性前十字韌帶功能不全才以內側半月板損傷增多。\n❌ (A) 前十字韌帶纖維不連續、走向異常，診斷正確。\n❌ (B) 股骨外髁與脛骨後外側的骨挫傷（骨髓水腫）是前十字韌帶撕裂的特徵性對吻傷（kissing contusion）。\n❌ (D) Segond 骨折是脛骨外側平台外緣的小撕脫骨折，與前十字韌帶撕裂高度相關，X 光上看得到。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Knee MRI（ACL tear 的次級徵象）；Rockwood and Green's Fractures in Adults, 9th ed.。",
    "fig": "img/q/110020_302_44_73.webp"
   },
   {

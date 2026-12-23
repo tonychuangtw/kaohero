@@ -562,7 +562,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "此病的確認診斷必須排除BCR-ABL之融合基因的存在"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤。JAK2 V617F 突變在原發性骨髓纖維化約見於 50～60% 病人（真性紅血球增多症約 95% 以上），並非 90% 以上；另有約 5～10% 為 MPL 或 CALR 突變。\n❌ (B) 敘述正確。MPL 基因 W515 位點突變約占原發性骨髓纖維化 5%，屬非 JAK2 之驅動突變。\n❌ (C) 敘述正確。轉移性乳癌、肺癌、前列腺癌等可造成續發性骨髓纖維化，需與原發性區分。\n❌ (D) 敘述正確。診斷原發性骨髓纖維化前必須排除 BCR-ABL1 融合基因（即排除 CML）。\n📚 出處：WHO Classification，primary myelofibrosis 分子遺傳學；JAK2 V617F 約 50～60%。"
+   "exp": "✅ (A) 錯誤。JAK2 V617F 突變在原發性骨髓纖維化約見於 50～60% 病人（真性紅血球增多症約 95% 以上），並非 90% 以上；另有約 20～30% 為 CALR 突變，約 5～10% 為 MPL 突變。\n❌ (B) 敘述正確。MPL 基因 W515 位點突變約占原發性骨髓纖維化 5%，屬非 JAK2 之驅動突變。\n❌ (C) 敘述正確。轉移性乳癌、肺癌、前列腺癌等可造成續發性骨髓纖維化，需與原發性區分。\n❌ (D) 敘述正確。診斷原發性骨髓纖維化前必須排除 BCR-ABL1 融合基因（即排除 CML）。\n📚 出處：WHO Classification，primary myelofibrosis 分子遺傳學；JAK2 V617F 約 50～60%。"
   },
   {
    "n": 40,
@@ -590,7 +590,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "APTT是監測UFH治療時的檢測方法"
    ],
    "a": 2,
-   "exp": "✅ (C) LMWH 與 UFH 都是抗凝血劑，作用於凝血因子（主要透過 antithrombin 抑制 Xa，UFH 另抑制 IIa），本身不直接抑制血小板功能，故「兩者皆有抑制血小板作用」錯誤。\n❌ (A) LMWH 皮下注射生體可用度約 90% 以上，優於 UFH 的約 30%。\n❌ (B) LMWH 半衰期較長（約 4 小時 vs UFH 約 1 小時），可一天一次給藥。\n❌ (D) UFH 治療以 APTT 監測，維持在對照組 1.5～2.5 倍；LMWH 一般不需監測。\n📚 出處：Hoffman Hematology: Basic Principles and Practice 抗凝血治療章節；LMWH 與 UFH 藥理比較。"
+   "exp": "✅ (C) UFH 分子較大，除透過 antithrombin 抑制 Xa 與 IIa 外，還能與血小板及 vWF 結合而抑制血小板功能；LMWH 分子較小，與血小板的作用很弱，幾乎不抑制血小板功能，故「兩者皆有抑制血小板作用」錯誤。\n❌ (A) LMWH 皮下注射生體可用度約 90% 以上，優於 UFH 的約 30%。\n❌ (B) LMWH 半衰期較長（約 4 小時 vs UFH 約 1 小時），可一天一次給藥。\n❌ (D) UFH 治療以 APTT 監測，維持在對照組 1.5～2.5 倍；LMWH 一般不需監測。\n📚 出處：Hoffman Hematology: Basic Principles and Practice 抗凝血治療章節；LMWH 與 UFH 藥理比較。"
   },
   {
    "n": 42,

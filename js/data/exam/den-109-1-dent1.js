@@ -352,7 +352,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent1'] = {
     "右側上顎第一大臼齒"
    ],
    "a": 3,
-   "exp": "✅ (D) 通用命名系統的恆牙由右上第三大臼齒（1 號）開始向左依序編號，第 3 號即右上第一大臼齒。\n❌ (A) 右下門齒屬 24 至 26 號範圍。\n❌ (B) 左上犬齒是 11 號。\n❌ (C) 右下第二小臼齒是 29 號。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion，牙位命名章節"
+   "exp": "✅ (D) 通用命名系統的恆牙由右上第三大臼齒（1 號）開始向左依序編號，第 3 號即右上第一大臼齒。\n❌ (A) 右下正中門齒是 25 號、右下側門齒是 26 號。\n❌ (B) 左上犬齒是 11 號。\n❌ (C) 右下第二小臼齒是 29 號。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion，牙位命名章節"
   },
   {
    "n": 25,
@@ -366,7 +366,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent1'] = {
     "L"
    ],
    "a": 1,
-   "exp": "✅ (B) FDI 的 54 是右上第一乳臼齒；通用系統的乳齒由右上第二乳臼齒 A 開始，B 即右上第一乳臼齒。\n❌ (A) 通用系統的乳齒用 A 到 T 標示，沒有 I 之外的羅馬數字用法，且 I 對應的是左上乳犬齒之後的位置，並非 54。\n❌ (C) S 是左下第一乳臼齒。\n❌ (D) L 是左下第二乳臼齒之前的牙位，與右上不符。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion，牙位命名章節"
+   "exp": "✅ (B) FDI 的 54 是右上第一乳臼齒；通用系統的乳齒由右上第二乳臼齒 A 開始，B 即右上第一乳臼齒。\n❌ (A) 通用系統的乳齒用英文字母 A 到 T 標示，I 是左上第一乳臼齒（FDI 64），並非 54。\n❌ (C) S 是右下第一乳臼齒（FDI 84）。\n❌ (D) L 是左下第一乳臼齒（FDI 74），與右上不符。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion，牙位命名章節"
   },
   {
    "n": 26,
@@ -464,7 +464,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent1'] = {
     "牙根尖（root tip）都向近心側彎曲"
    ],
    "a": 0,
-   "exp": "✅ (A) FDI 的 21 與 22 是左上正中門齒與側門齒，兩者的齒頸線在近心面的彎曲程度都明顯大於遠心面，這是所有前牙的共同規律。\n❌ (B) 側門齒的舌側隆突常偏遠心，不一定位於正中。\n❌ (C) 明顯舌側小窩是側門齒的特徵（正中門齒的舌窩較淺）。\n❌ (D) 正中門齒的根尖多略偏遠心彎曲，並非都偏近心。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion，上顎門齒章節"
+   "exp": "✅ (A) FDI 的 21 與 22 是左上正中門齒與側門齒，兩者的齒頸線在近心面的彎曲程度都明顯大於遠心面，這是所有前牙的共同規律。\n❌ (B) 正中門齒的舌側隆突略偏遠心，側門齒的舌側隆突才大致位於中央，並非兩者都在中央。\n❌ (C) 明顯舌側小窩是側門齒的特徵（正中門齒的舌窩較淺）。\n❌ (D) 正中門齒的根尖多略偏遠心彎曲，並非都偏近心。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion，上顎門齒章節"
   },
   {
    "n": 33,

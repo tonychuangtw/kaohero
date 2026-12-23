@@ -964,7 +964,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "50～120"
    ],
    "a": 3,
-   "exp": "✅ (D) valproate 治療急性躁症的目標血中濃度是 50–120 µg/mL（部分文獻寫 50–125）——低於 50 效果不足，超過 125 則副作用（鎮靜、震顫、肝毒性、高血氨）明顯增加。\n❌ (A) 0.6–1.2 mEq/L 是「鋰鹽」的治療濃度。\n❌ (B) 4–10 µg/mL 太低，無治療效果。\n❌ (C) 10–15 µg/mL 是 phenytoin 或 carbamazepine 的範圍。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. Antiseizure Drugs；APA Practice Guideline for Bipolar Disorder。"
+   "exp": "✅ (D) valproate 治療急性躁症的目標血中濃度是 50–120 µg/mL（部分文獻寫 50–125）——低於 50 效果不足，超過 125 則副作用（鎮靜、震顫、肝毒性、高血氨）明顯增加。\n❌ (A) 0.6–1.2 mEq/L 是「鋰鹽」的治療濃度。\n❌ (B) 4–10 µg/mL 太低，無治療效果。\n❌ (C) 10–15 µg/mL 對 valproate 仍太低，這個數值落在 phenytoin 的治療範圍（10–20 µg/mL）內；carbamazepine 則約為 4–12 µg/mL。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. Antiseizure Drugs；APA Practice Guideline for Bipolar Disorder。"
   },
   {
    "n": 68,
