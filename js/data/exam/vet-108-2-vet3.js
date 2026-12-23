@@ -68,7 +68,8 @@ window.APP_EXAM_PAPERS['vet-108-2-vet3'] = {
     "貓白血病病毒（FeLV）的感染與發生AIHA有高度相關",
     "馬AIHA與投予安匹西林藥物有關"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 此敘述錯誤；罹患自體免疫性溶血性貧血（AIHA／IMHA）的犬隻，常因組織缺氧壞死與免疫性發炎刺激骨髓釋放，呈現明顯的嗜中性球增多症並伴隨核左轉（甚至類白血病反應），而非嗜中性球減少症。\n❌ (A) 此敘述符合主流臨床病理教科書的傳統分類，犬隻以原發性 AIHA 為主，而馬、牛等非犬科動物多屬繼發性；雖然近年貓病例研究顯示貓原發性病例亦占多數，但該差異仍遠不如 (B) 直接顛倒典型白血球變化般明顯錯誤。\n❌ (C) 此敘述正確；貓白血病病毒（FeLV）感染可引起免疫調控異常與紅血球表面抗原改變，是貓繼發性 AIHA 的重要相關病因。\n❌ (D) 此敘述正確；馬的 AIHA 多屬繼發性，投予盤尼西林類抗生素（如安匹西林 ampicillin）可作為半抗原附著於紅血球膜而誘發藥物相關性免疫溶血。\n📚 出處：《Fundamentals of Veterinary Clinical Pathology》Erythrocytes 與 Leukocytes"
   },
   {
    "n": 5,
@@ -123,7 +124,12 @@ window.APP_EXAM_PAPERS['vet-108-2-vet3'] = {
     "可能產生副蛋白（paraprotein）有助於抑制感染",
     "可能因為血液黏稠度降低而招致出血"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)，但「犬貓 50% 以上可見班瓊斯蛋白尿」各家資料不一。\n彙整病例的統計表列犬約 38%、貓約 40～59%；美國 MSPCA-Angell 動物醫院的說明則寫犬貓都可能超過 50%。\n其他三項錯得明確：腫瘤細胞主要侵犯骨髓；副蛋白無助抑制感染，正常免疫球蛋白反而常減少；血液黏稠度是上升，不是降低。所以本題仍選 (B)，但 50% 不要當成固定數字來背。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "教科書",
+   "src": "犬貓骨髓瘤臨床異常統計表 https://pmc.ncbi.nlm.nih.gov/articles/PMC7161413/table/t0085 ；MSPCA-Angell https://www.mspca.org/clinical/diagnosis-of-multiple-myeloma-bence-jones-proteins/"
   },
   {
    "n": 9,

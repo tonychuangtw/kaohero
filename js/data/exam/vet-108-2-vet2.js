@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['vet-108-2-vet2'] = {
     "犬隻口服diazepam的生體可用率低於直腸投藥的生體可利用率",
     "犬隻口服enrofloxacin的生體可用率低於20%"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 此敘述錯誤；enrofloxacin 在犬隻經口投藥吸收良好，生體可用率高（約 80%），並非低於 20%，因此臨床上常直接以口服劑型治療犬隻感染。\n❌ (A) 此敘述正確；貓的肝臟葡萄糖醛酸結合作用（glucuronidation）能力不足，代謝 chloramphenicol 較慢，故消除半衰期明顯大於犬。\n❌ (B) 此敘述正確；primidone 在臨床上不建議用於貓癲癇治療，因其抗癲癇效果主要仍仰賴代謝為 phenobarbital，並無優於直接使用 phenobarbital 之處，且貓使用時易有嗜睡、厭食等中樞神經不良反應疑慮。\n❌ (C) 此敘述符合一般臨床藥理認知；犬隻口服 diazepam 受肝臟首渡效應影響甚大，而直腸投予注射液可部分繞過肝門靜脈循環以加速吸收並提高可用率；不過直腸投藥的生體可用率受劑型與測定方式影響很大，部分研究測得的數值偏低，這一項不如 (D) 錯得明確。\n📚 出處：《Veterinary Pharmacology and Therapeutics》Fluoroquinolone Antimicrobial Drugs 與 Anticonvulsant Drugs；《Plumb's Veterinary Drug Handbook》Enrofloxacin、Chloramphenicol、Primidone、Diazepam 條目"
   },
   {
    "n": 2,
@@ -53,7 +54,12 @@ window.APP_EXAM_PAPERS['vet-108-2-vet2'] = {
     "S(+)Ketoprofen的消炎藥效較佳",
     "R(-)Ketoprofen的鎮痛藥效較佳"
    ],
-   "a": 1
+   "a": 1,
+   "note": "⚠ 官方公布答案是 (B)，更正答案檔也沒有改，但 (A) 與 (C) 同樣查得到依據，這題不只一個選項說得通。\n(A) 仿單載明 S(-)-propranolol 阻斷 β 受體的效力約為 R(+) 型的 100 倍；(B) S(+)-ketamine 的麻醉效力約為 R(-) 型的 3～4 倍；(C) 馬的研究也說 S(+)-ketoprofen 一般被視為 eutomer（藥效較強的異構物）。\n考生遇到類似題，先記住這三種藥都是 S 型藥效較強，練習本題以官方的 (B) 計分。",
+   "ref": [],
+   "checked": "2026-12-23",
+   "basis": "研究",
+   "src": "DailyMed propranolol 仿單 Enantiomers 段 https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=015b5e4f-3228-4259-b419-e0e49694a058 ；ketamine 異構物 https://pubmed.ncbi.nlm.nih.gov/8659769/ ；馬 ketoprofen 異構物 https://pubmed.ncbi.nlm.nih.gov/8971676/"
   },
   {
    "n": 4,
@@ -236,7 +242,8 @@ window.APP_EXAM_PAPERS['vet-108-2-vet2'] = {
     "猴",
     "貓"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 貓對 morphine 會產生中樞神經興奮反應並伴隨交感神經活化，典型眼部反應為散瞳（mydriasis），與馬、反芻動物及豬相同，是獸醫藥理學最典型的散瞳代表物種。\n❌ (A) 人類投予 morphine 後會刺激動眼神經副交感核（Edinger-Westphal 核），產生典型的針狀縮瞳（miosis）。\n❌ (B) 犬隻投予 morphine 後與人類相似，主要呈現中樞鎮靜與明顯的縮瞳作用，而非散瞳。\n❌ (C) 靈長類在主流獸醫藥理教科書中通常與人、犬並列為 morphine 引起縮瞳的代表物種；雖然不同猴種在不同給藥或實驗條件下的瞳孔反應可能存在變異，但題幹未限定特定猴種，整體而言仍不如典型呈現散瞳的貓適合。\n📚 出處：《Veterinary Pharmacology and Therapeutics》Opioid Analgesic Drugs"
   },
   {
    "n": 17,
@@ -347,7 +354,8 @@ window.APP_EXAM_PAPERS['vet-108-2-vet2'] = {
     "nitroprusside",
     "pimobendan"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Nitroprusside（硝普鈉）可釋放一氧化氮（NO），屬於強效的均衡型血管擴張劑，能同時直接擴張靜脈與小動脈，有效降低心臟的前負荷與後負荷。\n❌ (A) Hydralazine 主要為直接作用型小動脈擴張劑，能顯著降低周邊血管阻力與後負荷，對靜脈回流及前負荷的直接影響很小。\n❌ (B) Amlodipine 為二氫吡啶類鈣離子通道阻斷劑，主要選擇性擴張周邊小動脈以降低後負荷，對靜脈與前負荷的直接作用有限。\n❌ (D) Pimobendan 為強心血管擴張劑（鈣離子增敏劑兼 PDE-III 抑制劑），雖因抑制 PDE-III 亦具動靜脈擴張效果、可在充血性心衰竭時協助降低前後負荷，但其藥理分類以正性肌力作用為主且血管擴張效力不如 nitroprusside 直接強效，因此在單選題中仍以典型均衡型血管擴張劑 (C) 最適當。\n📚 出處：《Basic & Clinical Pharmacology》Drugs Used in Heart Failure 與 Antihypertensive Agents；《Plumb's Veterinary Drug Handbook》Nitroprusside Sodium、Pimobendan 條目"
   },
   {
    "n": 25,
@@ -779,7 +787,8 @@ window.APP_EXAM_PAPERS['vet-108-2-vet2'] = {
     "oxytetracycline",
     "tetracycline"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Doxycycline 屬於高脂溶性的第二代四環黴素，主要經由腸道分泌與膽汁以無活性螯合形式自糞便排出，經腎臟以原形排入尿液的比例較低，尿中有效濃度不如主要經腎排泄的四環黴素，因此傳統藥理教科書不把它列為泌尿道感染的首選；但犬貓口服後尿中仍可達到抑制部分病原的濃度，並非完全無效。\n❌ (A) Chlortetracycline 屬於第一代四環黴素，雖有部分經膽汁與糞便排泄，仍可經腎臟排出具活性藥物；在藥理分類上不像高脂溶性的 doxycycline 被明確歸為主要經腸道無活性排除的例外。\n❌ (C) Oxytetracycline 主要經腎絲球過濾以活性原形自尿液排泄，可在尿液中維持高濃度，對具感受性病原引起的泌尿道感染具療效。\n❌ (D) Tetracycline 亦主要經由腎臟以活性原形排出，尿中藥物濃度高，可用於治療具感受性細菌所致的泌尿道感染。\n📚 出處：《Veterinary Pharmacology and Therapeutics》Tetracycline Antibiotics"
   },
   {
    "n": 56,

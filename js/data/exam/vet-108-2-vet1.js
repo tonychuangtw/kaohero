@@ -1109,7 +1109,8 @@ window.APP_EXAM_PAPERS['vet-108-2-vet1'] = {
     "貓",
     "豬"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 馬對臘腸菌（肉毒桿菌，Clostridium botulinum）外毒素最為敏感，毒素會抑制神經肌肉接合處的乙醯膽鹼釋放，極微量即可造成弛緩性肌肉麻痺。\n❌ (B) 兔對肉毒桿菌外毒素雖具一定感受性，但敏感度低於馬，在題目所列動物中並非最容易中毒發病者。\n❌ (C) 貓與其他肉食動物對肉毒桿菌外毒素具有較高抵抗力，臨床上極少發生肉毒桿菌中毒，敏感度遠低於馬。\n❌ (D) 豬對肉毒桿菌外毒素具高度抵抗力，不易因攝入毒素而出現肌肉麻痺，敏感度明顯低於馬。\n📚 出處：《Pathologic Basis of Veterinary Disease》Nervous System 與 Skeletal Muscle"
   },
   {
    "n": 79,
