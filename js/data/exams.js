@@ -62660,7 +62660,7 @@ window.APP_EXAMS = [
   "subjName": "犯罪偵查概要",
   "label": "110 年　四等考試　犯罪偵查概要",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -66608,7 +66608,7 @@ window.APP_EXAMS = [
   "subjName": "犯罪偵查",
   "label": "103 年　三等考試　犯罪偵查",
   "n": 50,
-  "exp": 49,
+  "exp": 48,
   "mins": 60
  },
  {
