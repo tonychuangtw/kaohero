@@ -3032,3 +3032,5 @@
 {"mode": "review", "pid": "gao-111-1-p011", "at": "2026-12-23 17:42", "n": 49, "changed": ["gao-111-1-p011#1"], "doubt": 1, "cats": {"法條": 1}, "usd": 1.14, "min": 1.4}
 {"mode": "review", "pid": "fir-111-1-f001", "at": "2026-12-23 17:43", "n": 39, "changed": ["fir-111-1-f001#12", "fir-111-1-f001#35", "fir-111-1-f001#2", "fir-111-1-f001#26"], "doubt": 1, "cats": {"數字計算": 1, "正解理由": 1, "法條": 2}, "usd": 1.61, "min": 3.0}
 {"mode": "blank", "pid": "vet-108-2-vet2_35+2", "at": "2026-12-23 17:45", "n": 2, "changed": ["vet-108-2-vet2#35"], "doubt": 0, "cats": {}, "usd": 0.23, "min": 0.3}
+{"mode": "verify", "web": [], "pid": "chu-109-1-e002_19+8", "at": "2026-12-23 17:46", "n": 0, "changed": [], "doubt": 0, "cats": {}, "usd": 0, "min": 0.0}
+{"mode": "verify", "web": [], "pid": "chu-102-1-e007_39+2", "at": "2026-12-23 17:46", "n": 0, "changed": [], "doubt": 0, "cats": {}, "usd": 0, "min": 0.0}
