@@ -382,6 +382,8 @@ node tools/set-note.js patch.json --write    # 線本體寫好後寫入；note-b
   - 一條分段施行的會標出哪幾項還沒施行（`later`）；12/23 以前只取最晚一天，整條被當成沒施行、54 題漏核。看到 off 先查沿革是不是只有幾項未施行
   - 法規改名會留在清單，到 `law.ALIAS` 補新名為止。`--essay` 掃申論參考架構的條號，看過不用改的記 `tools/law-essay-ok.json`
   - 全國法規資料庫查得到的條文不一定有效：憲法訴訟法 30 的 2025/01 修正已被 114 年憲判字第 1 號宣告失效，網站仍顯示
+- **待上架卷沒有出處的勘誤先不顯示**（`tools/note-hide.js`，12/24）；補了 `ref` 或 `src` 就會顯示。憲法法庭宣告失效的條文列在 `tools/law-void.json`，引到會自動提醒，新判決要手動加一筆
+- **正解存疑**（官方答案可能站不住）的題：`python3 tools/answer-doubt.py --write` 產 `docs/answer-doubt.md`，是模型判的疑點，查證過才能改
 - 跳過後題目又改過、值得重看的清單在 `docs/skip-recheck.md`（345 題，先看前 65 題）
 - ⚠ prompt 特別要求「條號沒把握就不要寫」：當初記的跳過理由是別的模型寫的，已知會掰條號。
 
