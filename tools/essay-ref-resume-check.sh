@@ -15,6 +15,10 @@ HRS="${RESUME_HOURS:-36}"; MAXP="${RESUME_MAX_PCT:-60}"
 TGSEND="${RESUME_TGSEND:-$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-send.sh}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 
+# 本線暫停或卡住時不提醒（2026-12-23 夜檢）：Tony 叫暫停後不拿新工作去問他
+stt=$(sed -n 's/^STATUS:[[:space:]]*\([a-z-]*\).*/\1/p' "${RESUME_PROGRESS:-$ROOT/PROGRESS.md}" 2>/dev/null | head -1)
+case "$stt" in blocked|paused) echo "不提醒：PROGRESS.md 是 $stt"; exit 1 ;; esac
+
 pct=$(sed -n 's/^pct=//p' "$ST" 2>/dev/null | head -1)
 reset=$(sed -n 's/^reset=//p' "$ST" 2>/dev/null | head -1)
 [ -n "$pct" ] && [ -n "$reset" ] || { echo "讀不到 Claude 週額度（$ST）"; exit 2; }

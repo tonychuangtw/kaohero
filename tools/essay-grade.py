@@ -123,6 +123,7 @@ def grade(key, roc, n, answer, model='opus', law='', code=''):
 
 def show(g, model):
     o = [f'級距：{g["band"]}%（{model}，練習參考，不是閱卷委員的分數）']
+    if g['band'] in ('45–59', '60–69', '70–79'): o.append('⚠ 同一份卷重批可能差一級（12/22 試批有一份跨過及格線）；落在及格邊緣的卷批 3 次取中間那次。')
     if g['band'] in ('60–69', '70–79'): o.append('⚠ 批到這一級不代表及格（試批把估約 55 分的卷批到 60–79），以下面漏掉的要點為準。')
     o += ['', '爭點檢核']
     o += [f'・[{i["got"]}] {i["point"]}：{i["why"]}' for i in g['issues']]
@@ -146,6 +147,20 @@ def ref_errors():
         try: r = json.loads(ln)
         except ValueError: print('⚠ ref-errors.jsonl 有一行讀不懂，略過：' + ln.strip()[:60], file=sys.stderr); continue
         if not r.get('fixed'): out.append(r)
+    return out + trial_errors()
+
+TRIAL = R + '/docs/essay-grade-trial'
+TRIAL_Q = dict(law=('pol2-行政法', '113', 2), adm=('local1-公共管理', '111', 1), eco=('gao1-公共經濟學', '113', 3))   # 同 run-pass56.sh
+def trial_errors():
+    """試批目錄裡指出的架構錯誤，扣掉 ref-checked.json 記過查證結果的（2026-12-23 夜檢：以前只看 jsonl，漏掉試批）"""
+    c = f'{TRIAL}/ref-checked.json'; ok = json.load(open(c)) if os.path.exists(c) else {}; out = []
+    for d in sorted(x for x in os.listdir(TRIAL) if x.startswith('results')) if os.path.isdir(TRIAL) else []:
+        for x in sorted(os.listdir(f'{TRIAL}/{d}')):
+            if not x.endswith('.json') or f'{d}/{x}' in ok: continue
+            try: g = json.load(open(f'{TRIAL}/{d}/{x}'))
+            except ValueError: continue
+            e = g.get('grade', g).get('ref_errors'); k = TRIAL_Q.get(x.split('-')[0], (x, '?', 0))
+            if e: out.append(dict(key=k[0], roc=k[1], n=k[2], at=f'試批 {d}/{x}', ref_errors=e))
     return out
 
 
@@ -155,7 +170,7 @@ if __name__ == '__main__':
     if sys.argv[1:2] == ['--ref-errors']:   # 12/12 夜檢：批改時指出「參考架構可能有錯」、還沒修的
         R = ref_errors()
         for r in R: print(f"■ {r['key']} {r['roc']} 年第 {r['n']} 題（{r['at']}）"); [print('  - ' + e) for e in r['ref_errors']]
-        print(f'待查 {len(R)} 筆（查證後真的錯就改題庫，再把那行的 fixed 改 true）' if R else '沒有待查的參考架構錯誤'); sys.exit()
+        print(f'待查 {len(R)} 筆（查證後真的錯就改題庫，再把那行的 fixed 改 true；試批的記進 docs/essay-grade-trial/ref-checked.json）' if R else '沒有待查的參考架構錯誤'); sys.exit()
     if sys.argv[1:2] == ['--paste']:
         fs = [open(f).read().strip('\n') for f in sys.argv[2:] if f != '--list']
         s, hs = split(fs)
