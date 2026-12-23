@@ -153,6 +153,27 @@ def laws(pairs, mx=50000):
             if used + len(t) > mx: out.append('（其餘條文太長沒附；沒附的不要判錯）'); return '=== 現行條文（全國法規資料庫原文）===\n' + '\n'.join(out)
             used += len(t); out.append(t)
     return '=== 現行條文（全國法規資料庫原文）===\n' + '\n'.join(out)
+_HB = {}
+def hbook(pairs, mx=16000):
+    """警察偵查犯罪手冊是行政規則，全國法規沒有；引到它的題附兩個版本裡引到的點與最像的兩點（抽驗第 92 份：第 84 點其實是案情研判）。"""
+    ps = [(q, t) for q, t in pairs if re.search('偵查犯罪(手冊|規範)', q + t)]
+    if not ps: return ''
+    with _LK:
+        L = _law()[1]
+        if not _HB:
+            d = jload('tools/handbook.json'); _HB.update({'警察偵查犯罪手冊（108 年版）': d['108'], '警察偵查犯罪手冊（現行版）': d['now']})
+            L.update({n: {'arts': a} for n, a in _HB.items()})
+        ks = []
+        for q, t in ps:
+            c = {x for m in re.finditer(r'(?:手冊|規範)[》」]?((?:[^。；\n]{0,6}第\s*\d+\s*[點條])+)', t) for x in re.findall(r'\d+', m[1])}
+            for n, A in _HB.items(): ks += [(n, a, '') for a in sorted(c, key=int) if a in A] + [(n, a, '（沒被引用，但內容跟某題接近）') for a in near(q, n, c)]
+        for n in _HB: L.pop(n, None)
+    out, used = [], 0
+    for n, a, tag in dict.fromkeys(ks):
+        x = f'【{n} 第 {a} 點】{tag}\n{_HB[n][a][:1100]}\n'
+        if used + len(x) > mx: break
+        used += len(x); out.append(x)
+    return '=== 警察偵查犯罪手冊原文（兩個版本點號不同）===\n' + '\n'.join(out) + '\n'
 class Blocked(Exception): pass     # 兩顆模型的安全防護都擋：列進 blocked.json，不自動重送
 FLAG = re.compile(r'safeguards flagged', re.I)
 def blocked(): return jload(f'{ST}/blocked.json') or {}
@@ -253,7 +274,7 @@ def review(pid):
                 f = f'{T}/exp-{i // 25 + 1}.txt'; fs.append(f)
                 open(f, 'w', encoding='utf-8').write('\n\n'.join(f'#{it["n"]} 正解={it["ans"]}\n{it["exp"]}' for it in items[i:i + 25]))
             body = '\n'.join(qtext(it, it['n'], False) for it in items); fig = any(it['figs'] for it in items)
-            res, u = ask('review-prompt.md', T, {'TITLE': f'{items[0]["title"]}（{pid}，{len(items)} 題）', 'EXPFILES': '、'.join(fs), 'LAWS': laws([(it['block'], it['exp']) for it in items]), 'QUESTIONS': body,
+            res, u = ask('review-prompt.md', T, {'TITLE': f'{items[0]["title"]}（{pid}，{len(items)} 題）', 'EXPFILES': '、'.join(fs), 'LAWS': hbook(P := [(it['block'], it['exp']) for it in items]) + laws(P), 'QUESTIONS': body,
                 'FIGSTEP': '先在一則回覆裡一次 Read 全部「圖檔：」。圖看不清楚的題 mine 填 ?。' if fig else ''}, ['answers.json', 'findings.json'], 5 if fig else 4, by, .9)
             add(use, u)
             if res is None: return None
@@ -267,7 +288,7 @@ def review(pid):
             jsave(PF, pt)
         fnd, use = pt['fnd'], pt['use']; cand = [f for f in fnd if 'flip' in f]
         if cand:
-            lw = laws([(by[f['k']]['block'], f['old'] + '\n' + f['exp']) for f in cand])
+            P = [(by[f['k']]['block'], f['old'] + '\n' + f['exp']) for f in cand]; lw = hbook(P) + laws(P)
             def judge(r):
                 if pt['js'][r]: return
                 b = ''
