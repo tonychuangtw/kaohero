@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['gao-105-1-g002'] = {
    ],
    "psg": "At 16, Maya Angelou became San Francisco’s first black female streetcar conductor. Her first book, I know Why the Caged Bird Sings, tells us her early life. Its unsparing account of black life in the South during the Depression and of her sexual abuse is not easy reading. But her tough, funny, lyrical voice transforms her story into a hymn of endurance that influenced later memoirists. Her own obituary sums up her life: “Love is that condition which encourages us to build bridges and to trust them and cross them in attempts to reach other human beings.”",
    "a": 0,
-   "exp": "✅ (A) 文中說她的第一本書毫不掩飾地記述大蕭條時期南方黑人的生活與自身受到的性侵害，可推知她在美國南方的成長並不好過。\n❌ (B) 文中說的是內容令人不忍卒讀（not easy reading），不是難以理解。\n❌ (C) caged bird 是書名的意象，不代表她喜愛鳥類。\n❌ (D) 她十六歲就成為舊金山第一位黑人女性電車車掌，並非電車不歡迎黑人女性乘客。\n📚 出處：本文第一、二句"
+   "exp": "✅ (A) 文中說她的第一本書毫不掩飾地記述大蕭條時期南方黑人的生活與自身受到的性侵害，可推知她在美國南方的成長並不好過。\n❌ (B) 文中說的是內容令人不忍卒讀（not easy reading），不是難以理解。\n❌ (C) caged bird 是書名的意象，不代表她喜愛鳥類。\n❌ (D) 她十六歲就成為舊金山第一位黑人女性電車車掌，並非電車不歡迎黑人女性乘客。\n📚 出處：本文第一至三句"
   },
   {
    "n": 47,
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['gao-105-1-g002'] = {
    ],
    "psg": "At 16, Maya Angelou became San Francisco’s first black female streetcar conductor. Her first book, I know Why the Caged Bird Sings, tells us her early life. Its unsparing account of black life in the South during the Depression and of her sexual abuse is not easy reading. But her tough, funny, lyrical voice transforms her story into a hymn of endurance that influenced later memoirists. Her own obituary sums up her life: “Love is that condition which encourages us to build bridges and to trust them and cross them in attempts to reach other human beings.”",
    "a": 1,
-   "exp": "✅ (B) 文中說 her tough, funny, lyrical voice transforms her story into a hymn of endurance that influenced later memoirists，可見影響力來自她獨特而鼓舞人的聲音。\n❌ (A) 「籠中鳥歌唱」是書名意象，不是影響力的原因。\n❌ (C) 風格難以模仿並非文中所述。\n❌ (D) 訃聞是她一生的總結，不是第一本書具影響力的原因。\n📚 出處：本文第三句"
+   "exp": "✅ (B) 文中說 her tough, funny, lyrical voice transforms her story into a hymn of endurance that influenced later memoirists，可見影響力來自她獨特而鼓舞人的聲音。\n❌ (A) 「籠中鳥歌唱」是書名意象，不是影響力的原因。\n❌ (C) 風格難以模仿並非文中所述。\n❌ (D) 訃聞是她一生的總結，不是第一本書具影響力的原因。\n📚 出處：本文第四句"
   },
   {
    "n": 48,
@@ -698,7 +698,7 @@ window.APP_EXAM_PAPERS['gao-105-1-g002'] = {
    ],
    "psg": "At 16, Maya Angelou became San Francisco’s first black female streetcar conductor. Her first book, I know Why the Caged Bird Sings, tells us her early life. Its unsparing account of black life in the South during the Depression and of her sexual abuse is not easy reading. But her tough, funny, lyrical voice transforms her story into a hymn of endurance that influenced later memoirists. Her own obituary sums up her life: “Love is that condition which encourages us to build bridges and to trust them and cross them in attempts to reach other human beings.”",
    "a": 1,
-   "exp": "✅ (B) 文中明說她的書 influenced later memoirists，即後來的回憶錄作家最可能受其寫作風格影響。\n❌ (A) 導遊與其寫作風格無關。\n❌ (C) 紀念碑建造者亦然。\n❌ (D) 紀念品販售者更無關聯。\n📚 出處：本文第三句"
+   "exp": "✅ (B) 文中明說她的書 influenced later memoirists，即後來的回憶錄作家最可能受其寫作風格影響。\n❌ (A) 導遊與其寫作風格無關。\n❌ (C) 紀念碑建造者亦然。\n❌ (D) 紀念品販售者更無關聯。\n📚 出處：本文第四句"
   },
   {
    "n": 49,
