@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
     "收集分枝桿菌檢驗的痰液，應該使用propylene材質的容器"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：calcium alginate 拭子適合用於病毒或某些特殊檢體，但對部分細菌有抑制效果，並非細菌培養之最適材質，細菌培養宜用 Dacron 或 polyester 拭子，故此敘述錯誤。\n❌ (A) 棉花拭子可能殘留脂肪酸抑制細菌生長，敘述正確。\n❌ (C) 腹瀉糞便運送培養基含 buffer-glycerol saline 或 Cary-Blair 溶液，敘述正確。\n❌ (D) 分枝桿菌痰液因需消化去汙，使用可耐腐蝕的 propylene 容器，敘述正確。\n📚 出處：臨床微生物學檢體收集與運送；Mahon & Lehman, Textbook of Diagnostic Microbiology, Specimen Collection 章節。"
+   "exp": "✅ (B) 說明：calcium alginate 拭子對部分細菌（如部分淋病雙球菌菌株）及單純疱疹病毒等有毒性或抑制效果，並非細菌培養之最適材質，細菌培養宜用 Dacron 或 polyester 拭子，故此敘述錯誤。\n❌ (A) 棉花拭子可能殘留脂肪酸抑制細菌生長，敘述正確。\n❌ (C) 腹瀉糞便運送培養基含 buffer-glycerol saline 或 Cary-Blair 溶液，敘述正確。\n❌ (D) 分枝桿菌痰液因需消化去汙，使用可耐腐蝕的 propylene 容器，敘述正確。\n📚 出處：臨床微生物學檢體收集與運送；Mahon & Lehman, Textbook of Diagnostic Microbiology, Specimen Collection 章節。"
   },
   {
    "n": 7,
@@ -825,7 +825,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
     "1 × 10⁶"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：依 CLSI 建議，Neisseria meningitidis 以 agar dilution method 進行藥敏試驗時，接種菌量為 1 × 10^4 CFU/spot。\n❌ (A) 1 × 10^3 CFU/spot 菌量過少，非 CLSI 建議。\n❌ (C) 1 × 10^5 CFU/spot 為一般 agar dilution 常用菌量，非 N. meningitidis 特定建議。\n❌ (D) 1 × 10^6 CFU/spot 菌量過多。\n📚 出處：CLSI M07 藥敏試驗指引；Mahon & Lehman, Textbook of Diagnostic Microbiology, Antimicrobial Susceptibility Testing 章節。"
+   "exp": "✅ (B) 說明：依 CLSI 建議，Neisseria meningitidis 以 agar dilution method 進行藥敏試驗時，接種菌量為 1 × 10^4 CFU/spot。\n❌ (A) 1 × 10^3 CFU/spot 菌量過少，非 CLSI 建議。\n❌ (C) 1 × 10^5 CFU/spot 為厭氧菌 agar dilution 的接種菌量；一般需氧菌與 N. meningitidis 皆為 1 × 10^4 CFU/spot。\n❌ (D) 1 × 10^6 CFU/spot 菌量過多。\n📚 出處：CLSI M07 藥敏試驗指引；Mahon & Lehman, Textbook of Diagnostic Microbiology, Antimicrobial Susceptibility Testing 章節。"
   },
   {
    "n": 59,

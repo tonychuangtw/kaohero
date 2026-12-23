@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "無機鐵質進入腸細胞的通道 DMT-1，在缺鐵情況下鐵質調節蛋白（IRP-1）可結合至 DMT-1 mRNA 5'-非轉譯區促進 DMT-1 的表現"
    ],
    "a": 2,
-   "exp": "✅ (C) 食物中的無機鐵須先由胃酸及還原劑轉為 ferrous（Fe2+）狀態，才能經腸細胞頂端 DMT-1 吸收，故選 C。\n❌ (A) 健康人血清鐵主要來自網狀內皮系統回收衰老紅血球的鐵，日常飲食吸收僅佔少量。\n❌ (B) 鐵吸收主要部位在十二指腸與近端空腸，不是迴腸。\n❌ (D) 缺鐵時 IRP 是結合至 ferritin 及 transferrin receptor mRNA 調控，DMT-1 表現主要受缺氧誘導因子等調控，敘述有誤。\n📚 出處：Hoffman Hematology 鐵代謝章節；DMT-1 吸收 Fe2+ 及 IRP/IRE 調控機制。"
+   "exp": "✅ (C) 食物中的無機鐵須先由胃酸及還原劑轉為 ferrous（Fe2+）狀態，才能經腸細胞頂端 DMT-1 吸收，故選 C。\n❌ (A) 健康人血清鐵主要來自網狀內皮系統回收衰老紅血球的鐵，日常飲食吸收僅佔少量。\n❌ (B) 鐵吸收主要部位在十二指腸與近端空腸，不是迴腸。\n❌ (D) 缺鐵時 IRP-1 是結合至 DMT-1 mRNA 的 3'-非轉譯區（與 transferrin receptor 相同），使 mRNA 穩定而增加 DMT-1 表現；結合 5'-非轉譯區（如 ferritin mRNA）則是抑制轉譯，選項寫成 5' 端故錯誤。\n📚 出處：Hoffman Hematology 鐵代謝章節；DMT-1 吸收 Fe2+ 及 IRP/IRE 調控機制。"
   },
   {
    "n": 7,
@@ -690,7 +690,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "檢測步驟是須將病人之檢體與試劑混合後於室溫反應兩個小時"
    ],
    "a": 0,
-   "exp": "✅ (A) Bethesda assay 為定量血漿中對抗 factor VIII（亦可測其他因子，如 FIX）之 inhibitor 的標準方法，以 BU 表示抑制效價。\n❌ (B) Nijmegen 修正法是以 pH 7.4 緩衝液與正常混合血漿調整並特別以緩衝液替代病人血漿，維持反應 pH 穩定，非以 imidazole 緩衝液與病人血漿 1:1 混合的簡述；原 Bethesda 才是病人血漿與正常血漿 1:1 混合。\n❌ (C) 1 BU 定義為使殘餘 factor VIII 活性降為 50% 的抑制物量，非「完全中和一個單位」。\n❌ (D) 反應條件通常為 37℃ 水浴 2 小時，非室溫。\n📚 出處：CLSI H59；Bethesda assay 與 Nijmegen modification 原理。"
+   "exp": "✅ (A) Bethesda assay 為定量血漿中對抗 factor VIII（亦可測其他因子，如 FIX）之 inhibitor 的標準方法，以 BU 表示抑制效價。\n❌ (B) Nijmegen 修正法是將正常混合血漿以 imidazole 緩衝至 pH 7.4，並在對照組以 factor VIII 缺乏血漿取代原法的緩衝液，以維持反應 pH 與蛋白濃度穩定；病人血漿仍是與（已緩衝的）正常混合血漿 1:1 混合，不是與 imidazole 緩衝液 1:1 混合。\n❌ (C) 1 BU 定義為使殘餘 factor VIII 活性降為 50% 的抑制物量，非「完全中和一個單位」。\n❌ (D) 反應條件通常為 37℃ 水浴 2 小時，非室溫。\n📚 出處：CLSI H59；Bethesda assay 與 Nijmegen modification 原理。"
   },
   {
    "n": 49,

@@ -788,7 +788,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
     "Gottron's 丘疹或紫羅蘭色皮疹（heliotrope rash）"
    ],
    "a": 3,
-   "exp": "✅ (D) Gottron 丘疹或向陽性皮疹：這兩者是皮肌炎的「病理性特異性皮膚表現」——Gottron 丘疹位於掌指與指間關節伸側的紫紅色扁平丘疹，向陽性皮疹為眼瞼的紫羅蘭色紅斑合併水腫，特異度極高，在 2017 年 EULAR/ACR 分類標準中權重最重。\n❌ (A) 近端肌肉無力：見於各種發炎性肌病變、內分泌肌病變與類固醇肌病變，特異性低。\n❌ (B) 血清肌酸激酶升高：任何肌肉損傷（含劇烈運動、橫紋肌溶解）皆可上升。\n❌ (C) 關節疼痛：見於絕大多數結締組織疾病，毫無鑑別力。\n📚 出處：2017 EULAR/ACR Classification Criteria for Adult and Juvenile Idiopathic Inflammatory Myopathies；Harrison《Principles of Internal Medicine》第 21 版發炎性肌病變章。"
+   "exp": "✅ (D) Gottron 丘疹或向陽性皮疹：這兩者是皮肌炎的「病理性特異性皮膚表現」——Gottron 丘疹位於掌指與指間關節伸側的紫紅色扁平丘疹，向陽性皮疹為眼瞼的紫羅蘭色紅斑合併水腫，特異度極高，在 2017 年 EULAR/ACR 分類標準中都是列入計分的皮膚項目。\n❌ (A) 近端肌肉無力：見於各種發炎性肌病變、內分泌肌病變與類固醇肌病變，特異性低。\n❌ (B) 血清肌酸激酶升高：任何肌肉損傷（含劇烈運動、橫紋肌溶解）皆可上升。\n❌ (C) 關節疼痛：見於絕大多數結締組織疾病，毫無鑑別力。\n📚 出處：2017 EULAR/ACR Classification Criteria for Adult and Juvenile Idiopathic Inflammatory Myopathies；Harrison《Principles of Internal Medicine》第 21 版發炎性肌病變章。"
   },
   {
    "n": 56,

@@ -799,7 +799,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent3'] = {
     "探測出血（bleeding on probing）"
    ],
    "a": 3,
-   "exp": "✅ (D) 探測出血是「疾病活動的臨床徵象」，它反映的是現在已經有發炎，屬於疾病指標（risk indicator 中的疾病表現），不是使人更容易罹病的危險因子。\n❌ (A) 吸菸是牙周病最強的可改變危險因子之一。\n❌ (B) 糖尿病（尤其控制不良）明確提高牙周破壞的風險與嚴重度。\n❌ (C) 致病菌與牙菌斑堆積是牙周病的必要致病因子。\n📚 出處：Newman and Carranza's Clinical Periodontology, 13th ed.（Risk factors, risk determinants and risk indicators）。"
+   "exp": "✅ (D) 探測出血是「發炎的臨床徵象」，它反映的是現在已經有發炎，在分類上屬於危險標記／預測因子（risk marker / predictor），不是使人更容易罹病的危險因子。\n❌ (A) 吸菸是牙周病最強的可改變危險因子之一。\n❌ (B) 糖尿病（尤其控制不良）明確提高牙周破壞的風險與嚴重度。\n❌ (C) 致病菌與牙菌斑堆積是牙周病的必要致病因子。\n📚 出處：Newman and Carranza's Clinical Periodontology, 13th ed.（Risk factors, risk determinants and risk indicators）。"
   },
   {
    "n": 57,
@@ -1107,7 +1107,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent3'] = {
     "0.3～0.4 mm"
    ],
    "a": 0,
-   "exp": "✅ (A) 依 Albrektsson 提出的成功標準，植體在第一年的骨嵴改建吸收約 1～1.5 mm 之後，往後每年的邊緣骨喪失應在 0.1 mm 以內，超過即視為異常。\n❌ (B) 0.1～0.2 mm 已超過成功標準所容許的上限。\n❌ (C) 0.2～0.3 mm 的年吸收量代表骨喪失持續進行，應追查原因。\n❌ (D) 0.3～0.4 mm 更遠高於健康植體應有的表現。\n📚 出處：Albrektsson et al. 植體成功標準；Lindhe, Clinical Periodontology and Implant Dentistry, 7th ed.。"
+   "exp": "✅ (A) 健康植體在第一年的骨嵴改建吸收約 1～1.5 mm 之後，往後每年平均的邊緣骨喪失約在 0.1 mm 以內；Albrektsson 成功標準所訂的容許上限則是每年小於 0.2 mm，兩個數字不要混淆。\n❌ (B) 0.1～0.2 mm 仍在 Albrektsson 成功標準的容許範圍內，但高於健康植體的年平均吸收量。\n❌ (C) 0.2～0.3 mm 的年吸收量代表骨喪失持續進行，應追查原因。\n❌ (D) 0.3～0.4 mm 更遠高於健康植體應有的表現。\n📚 出處：Albrektsson et al. 植體成功標準；Lindhe, Clinical Periodontology and Implant Dentistry, 7th ed.。"
   },
   {
    "n": 79,

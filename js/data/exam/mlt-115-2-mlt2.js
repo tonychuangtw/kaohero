@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "very poor"
    ],
    "a": 0,
-   "exp": "✅ (A) 依 IPSS 與修訂版 IPSS-R，單獨出現 del(5q) 為 MDS 中預後最好的染色體變化，屬 good（低風險）預後組，5q- 症候群即以此命名。\n❌ (B) intermediate 預後包含 normal karyotype、-Y、del(20q) 等，並非 del(5q)。\n❌ (C) poor 預後包括複雜核型（3 個以上異常）、第 7 對染色體異常等。\n❌ (D) very poor 預後主要為 -7/del(7q) 合併多項異常或高度複雜核型，del(5q) 不屬此類。\n📚 出處：MDS IPSS/IPSS-R 危險分層，染色體異常預後分組。"
+   "exp": "✅ (A) 依 IPSS 與修訂版 IPSS-R，單獨出現 del(5q) 都歸在 good（預後良好）的染色體預後組，5q- 症候群即以此命名。\n❌ (B) IPSS-R 的 intermediate 組包含 del(7q)、+8、+19、i(17q) 等，並非 del(5q)；normal karyotype 與 del(20q) 和 del(5q) 同屬 good 組。\n❌ (C) IPSS-R 的 poor 組包括 -7、inv(3)/t(3q)/del(3q)、-7/del(7q) 合併另一個異常，以及 3 個異常的複雜核型。\n❌ (D) IPSS-R 的 very poor 組為超過 3 個異常的複雜核型，單獨 del(5q) 不屬此類。\n📚 出處：MDS IPSS/IPSS-R 危險分層，染色體異常預後分組。"
   },
   {
    "n": 5,
@@ -352,7 +352,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "spectrin"
    ],
    "a": 0,
-   "exp": "✅ (A) EMA（eosin-5'-maleimide）主要與紅血球膜上的 band 3（AE1）蛋白結合，hereditary spherocytosis 病患因 band 3 或相關膜蛋白缺失，EMA 結合量下降，流式細胞儀可見螢光減弱，故選A。\n❌ (B) ankyrin 是連接 spectrin 與 band 3 的膜骨架蛋白，缺失也會致病，但 EMA 的直接結合標的為 band 3。\n❌ (C) glycophorin A 帶有 MN 血型抗原，並非 EMA 的主要結合蛋白。\n❌ (D) spectrin 為膜骨架主要成分，但其基因缺陷不會使 EMA 螢光改變，EMA 測試不以此為標的。\n📚 出處：WHO/ICSH 指引 EMA-binding test for hereditary spherocytosis；Rodak's Hematology, 6th ed., Ch. 17 Membrane disorders"
+   "exp": "✅ (A) EMA（eosin-5'-maleimide）主要與紅血球膜上的 band 3（AE1）蛋白結合，hereditary spherocytosis 病患因 band 3 或相關膜蛋白缺失，EMA 結合量下降，流式細胞儀可見螢光減弱，故選A。\n❌ (B) ankyrin 是連接 spectrin 與 band 3 的膜骨架蛋白，缺失也會致病，但 EMA 的直接結合標的為 band 3。\n❌ (C) glycophorin A 帶有 MN 血型抗原，並非 EMA 的主要結合蛋白。\n❌ (D) spectrin 為膜骨架主要成分，並非 EMA 直接結合的標的；但 spectrin 缺陷會使膜與 band 3 連帶流失，EMA 螢光仍可間接下降。\n📚 出處：WHO/ICSH 指引 EMA-binding test for hereditary spherocytosis；Rodak's Hematology, 6th ed., Ch. 17 Membrane disorders"
   },
   {
    "n": 25,
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "採檢時採血管使用順序錯誤，將藍頭管置於綠頭管之後"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：PT 檢測以血漿為檢體，試劑與血漿比例固定，病人 hematocrit（紅血球容積）不影響試管內血漿之凝固反應；貧血本身不會延長 PT，故最不適當。\n❌ (B) 採血量不足使抗凝劑（citrate）相對過多，游離鈣被過度螯合，PT 偽性延長。\n❌ (C) 自 heparin 沖洗之導管採血易遭 heparin 污染，PT 延長。\n❌ (D) 採血管順序錯誤（藍頭管置於綠頭管後）易受前一管添加物污染影響結果。\n📚 出處：臨床血液學血庫學「凝血檢體採集與干擾因素」章節；CLSI H21 指引。"
+   "exp": "✅ (A) 說明：hematocrit 影響的是採血管內血漿與 citrate 的比例。會使 PT 偽性延長的是 hematocrit 過高（>55％，血漿量少、citrate 相對過多，需調整抗凝劑量）；貧血時 hematocrit 過低、血漿量較多，並不會因 citrate 過多而延長 PT，故最不適當。\n❌ (B) 採血量不足使抗凝劑（citrate）相對過多，游離鈣被過度螯合，PT 偽性延長。\n❌ (C) 自 heparin 沖洗之導管採血易遭 heparin 污染，PT 延長。\n❌ (D) 採血管順序錯誤（藍頭管置於綠頭管後）易受前一管添加物污染影響結果。\n📚 出處：臨床血液學血庫學「凝血檢體採集與干擾因素」章節；CLSI H21 指引。"
   },
   {
    "n": 58,
@@ -1056,7 +1056,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "白血球濃厚液（顆粒球血品），建議保存於 20～24℃，效期為 24 小時"
    ],
    "a": 1,
-   "exp": "✅ (B) 冷凍甘油紅血球（冷凍去甘油化紅血球）輸注前必須去除甘油（去甘油化），因甘油對病人有害，故敘述錯誤。\n❌ (A) 每單位冷凍沉澱品至少含 80 IU（舊制 40～80 單位）以上第八凝血因子，敘述合理。\n❌ (C) 分離術血小板捐血須間隔至少 2 週、每年以 24 次為上限，正確。\n❌ (D) 白血球濃厚液（顆粒球）建議保存於 20～24℃、效期 24 小時，正確。\n📚 出處：血庫學血液成品製備與保存規範（冷凍紅血球須去甘油）"
+   "exp": "✅ (B) 冷凍甘油紅血球（冷凍去甘油化紅血球）輸注前必須去除甘油（去甘油化），因甘油對病人有害，故敘述錯誤。\n❌ (A) 臺灣以 250 mL 全血所製備者為 1 單位，每單位冷凍沉澱品至少含 40 單位第八凝血因子，正確；國外常見的至少 80 IU 是以 450～500 mL 捐血製備的每袋標準。\n❌ (C) 分離術血小板捐血須間隔至少 2 週、每年以 24 次為上限，正確。\n❌ (D) 白血球濃厚液（顆粒球）建議保存於 20～24℃、效期 24 小時，正確。\n📚 出處：血庫學血液成品製備與保存規範（冷凍紅血球須去甘油）"
   },
   {
    "n": 75,
@@ -1070,7 +1070,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "輸血相關急性肺損傷"
    ],
    "a": 0,
-   "exp": "✅ (A) Haptoglobin 先天缺乏者無法有效清除游離血紅素，輸血時血漿中的血紅素及其相關物質易引發嚴重過敏性輸血反應（anaphylaxis），故選輸血過敏性休克。\n❌ (B) 溶血反應與 Haptoglobin 缺乏無直接關聯，主要由抗體造成。\n❌ (C) 非溶血性發燒反應與白血球抗體或細胞激素相關，非 haptoglobin。\n❌ (D) TRALI 與供者抗白血球抗體相關，非 haptoglobin 缺乏所致。\n📚 出處：血庫學／輸血醫學 haptoglobin 缺乏與輸血過敏性反應之關聯"
+   "exp": "✅ (A) Haptoglobin 先天缺乏者體內沒有此蛋白，接觸輸入血漿中的 haptoglobin 後可能產生抗 haptoglobin 抗體（IgG、IgE），再次輸入含血漿的血品時便引發嚴重過敏性輸血反應（anaphylaxis），機轉類似 IgA 缺乏者的 anti-IgA，故選輸血過敏性休克。\n❌ (B) 溶血反應與 Haptoglobin 缺乏無直接關聯，主要由抗體造成。\n❌ (C) 非溶血性發燒反應與白血球抗體或細胞激素相關，非 haptoglobin。\n❌ (D) TRALI 與供者抗白血球抗體相關，非 haptoglobin 缺乏所致。\n📚 出處：血庫學／輸血醫學 haptoglobin 缺乏與輸血過敏性反應之關聯"
   },
   {
    "n": 76,

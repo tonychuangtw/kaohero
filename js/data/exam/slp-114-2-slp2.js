@@ -284,7 +284,7 @@ window.APP_EXAM_PAPERS['slp-114-2-slp2'] = {
     "治療過程針對8種不同的句型結構，第一階層為祈使句，至最後的第八階層為是非問句"
    ],
    "a": 3,
-   "exp": "✅ (D) SPPA 以故事情境練習八種句型，教材從及物祈使句開始，第八類為是非問句。\n❌ (A) SPPA 源自 Helm 引導的失語症句法刺激計畫，與 TUF 是不同的治療方案。\n❌ (B) 治療目標是協助失文法患者產出指定句型，並非用語意促發改善詞義缺損。\n❌ (C) 第一階段有目標句可仿說，第二階段則須依故事情境自行說出合適的句子。\n📚 出處：SPPA 的八種句型與故事補句訓練，見 [Helm-Estabrooks 等人的句法刺激方案](https://libportal.manipal.edu/kmc/asha/journal%20of%20speech%20and%20hearing%20disorders%20%281936-1990%29/1981-jshd-vol-46/no.%204%20%28338-440%29/Helm-Estabrooks%20Fitzpatrick%20Barresi%2C%20%20JSHD%2C%20%201981.pdf)"
+   "exp": "✅ (D) SPPA 以故事情境練習八種句型，教材從不及物祈使句開始，第八類為是非問句。\n❌ (A) SPPA 源自 Helm 引導的失語症句法刺激計畫，與 TUF 是不同的治療方案。\n❌ (B) 治療目標是協助失文法患者產出指定句型，並非用語意促發改善詞義缺損。\n❌ (C) 第一階段有目標句可仿說，第二階段則須依故事情境自行說出合適的句子。\n📚 出處：SPPA 的八種句型與故事補句訓練，見 [Helm-Estabrooks 等人的句法刺激方案](https://libportal.manipal.edu/kmc/asha/journal%20of%20speech%20and%20hearing%20disorders%20%281936-1990%29/1981-jshd-vol-46/no.%204%20%28338-440%29/Helm-Estabrooks%20Fitzpatrick%20Barresi%2C%20%20JSHD%2C%20%201981.pdf)"
   },
   {
    "n": 20,

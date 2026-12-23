@@ -450,7 +450,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent1'] = {
     "相較於其他門齒，上顎正中門齒較少見於牙根尖三分之一處有彎折"
    ],
    "a": 3,
-   "exp": "✅ (D) 上顎正中門齒的牙根多為直而錐狀，在根尖三分之一出現彎折的比例比其他門齒（尤其上顎側門齒）低得多，臨床上做根管治療也最單純。\n❌ (A) 門齒牙根由齒頸線往根尖是逐漸「變細」而不是變粗。\n❌ (B) 所有門齒的牙根都是唇舌徑大於近遠心徑，上顎側門齒也不例外，把它排除在外並不正確。\n❌ (C) 門齒牙根若有彎折，方向通常是往「遠心」而非近心。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Ch.6（Root morphology of the incisors）。"
+   "exp": "✅ (D) 上顎正中門齒的牙根多為直而錐狀，在根尖三分之一出現彎折的比例比其他門齒（尤其上顎側門齒）低得多，臨床上做根管治療也最單純。\n❌ (A) 門齒牙根由齒頸線往根尖是逐漸「變細」而不是變粗。\n❌ (B) 上顎正中門齒才是明顯的例外：它的牙根在齒頸部近遠心徑（約 7 mm）大於唇舌徑（約 6 mm），並不符合「頰舌徑大於近遠心徑」；頰舌徑明顯較大的是下顎門齒。\n❌ (C) 門齒牙根若有彎折，方向通常是往「遠心」而非近心。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Ch.6（Root morphology of the incisors）。"
   },
   {
    "n": 32,
@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent1'] = {
     "齒頸部橫切面觀為卵圓形，唇舌（labiolingual）徑明顯大於近遠心（mesiodistal）徑"
    ],
    "a": 1,
-   "exp": "✅ (B) 上顎恆正中門齒的牙根遠心面外形圓潤隆凸，沒有明顯的縱向凹陷，這與下顎門齒兩側都有深溝的形態不同。\n❌ (A) 上顎正中門齒幾乎清一色單根，雙根屬極罕見的變異，遠遠達不到三成。\n❌ (C) 由牙冠延伸到牙根的舌側深溝是上顎「側」門齒（腭齦溝、牙內陷）的特徵。\n❌ (D) 它在齒頸部的橫斷面接近圓鈍的三角形，唇舌徑只略大於近遠心徑；卵圓形且唇舌徑明顯較大的是下顎門齒。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Ch.6（Maxillary central incisor：root form）。"
+   "exp": "✅ (B) 上顎恆正中門齒的牙根遠心面外形圓潤隆凸，沒有明顯的縱向凹陷，這與下顎門齒兩側都有深溝的形態不同。\n❌ (A) 上顎正中門齒幾乎清一色單根，雙根屬極罕見的變異，遠遠達不到三成。\n❌ (C) 由牙冠延伸到牙根的舌側深溝是上顎「側」門齒（腭齦溝、牙內陷）的特徵。\n❌ (D) 它在齒頸部的橫斷面接近圓鈍的三角形，近遠心徑（約 7 mm）還略大於唇舌徑（約 6 mm）；卵圓形且唇舌徑明顯較大的是下顎門齒。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Ch.6（Maxillary central incisor：root form）。"
   },
   {
    "n": 44,

@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent1'] = {
     "②④"
    ],
    "a": 0,
-   "exp": "✅ (A) 正確的是①與②：接觸區的位置從前牙往後牙逐漸「往牙齦方向」移動——前牙接近切緣，到了後牙就落在牙冠中段附近。\n❌ (B) ③錯——從咬合面看，後牙的接觸區偏向「頰側」而不是正中間。\n❌ (C) ④錯——從切緣看，前牙的接觸區偏向唇側。\n❌ (D) ③④兩項都不成立。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion, 11th ed.（Proximal contacts）。"
+   "exp": "✅ (A) 正確的是①與②：接觸區的位置從前牙往後牙逐漸「往牙齦方向」移動——前牙接近切緣，到了後牙就落在牙冠中段附近。\n❌ (B) ③錯——從咬合面看，後牙的接觸區偏向「頰側」而不是正中間。\n❌ (C) ②雖正確，但③錯，後牙的接觸區略偏頰側，不在正中間。\n❌ (D) ②雖正確，但④錯——從切緣看，前牙的接觸區在唇舌方向上大致居中，並不偏向舌側。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion, 11th ed.（Proximal contacts）。"
   },
   {
    "n": 31,

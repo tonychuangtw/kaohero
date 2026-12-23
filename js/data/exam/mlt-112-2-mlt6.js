@@ -1126,7 +1126,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
     "Neisseria mucosa"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Neisseria gonorrhoeae 對營養需求苛刻，需含血紅素、維生素及抗生素之選擇性培養基（如 Thayer-Martin、Martin-Lewis、New York City agar），在一般 blood agar plate 通常無法生長。\n❌ (B) Neisseria meningitidis 營養需求較低，可於 blood agar 及巧克力培養基生長。\n❌ (C) Moraxella catarrhalis 可於 blood agar、MacConkey agar 生長（不溶血、氧化酶陽性）。\n❌ (D) Neisseria mucosa 為共生性奈瑟氏菌，可於 blood agar 生長。\n📚 出處：臨床微生物學「Neisseria gonorrhoeae 之培養需求與選擇性培養基」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Neisseria 章節。"
+   "exp": "✅ (A) 說明：Neisseria gonorrhoeae 對營養需求苛刻，需含血紅素、維生素及抗生素之選擇性培養基（如 Thayer-Martin、Martin-Lewis、New York City agar），在一般 blood agar plate 通常無法生長。\n❌ (B) Neisseria meningitidis 營養需求較低，可於 blood agar 及巧克力培養基生長。\n❌ (C) Moraxella catarrhalis 可於 blood agar、巧克力培養基生長（不溶血、氧化酶陽性），但通常不在 MacConkey agar 生長。\n❌ (D) Neisseria mucosa 為共生性奈瑟氏菌，可於 blood agar 生長。\n📚 出處：臨床微生物學「Neisseria gonorrhoeae 之培養需求與選擇性培養基」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Neisseria 章節。"
   },
   {
    "n": 80,

@@ -644,7 +644,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt4'] = {
     "具有完善的判讀標準，可取代病毒量檢測來監控治療效果"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：CMV pp65 抗原血症試驗雖有標準化判讀方式，但敏感度與定量範圍不如 CMV 核酸定量，無法完全取代病毒量檢測用於監控治療，故此敘述錯誤。\n❌ (A) 此試驗偵測周邊血液嗜中性白血球內 CMV pp65 抗原陽性細胞比例，敘述正確。\n❌ (B) 檢體需以 EDTA 採血並於 6～8 小時內處理，以免白血球衰退影響結果，敘述正確。\n❌ (C) 一般而言 pp65 抗原試驗敏感度高於傳統病毒培養（shell vial），敘述正確。\n📚 出處：Murray Medical Microbiology CMV 實驗室診斷章節（pp65 antigenemia assay 與 CMV viral load 比較）。"
+   "exp": "✅ (D) 說明：CMV pp65 抗原血症試驗以人工計數陽性細胞，判讀較主觀，各實驗室的方法與閾值並未統一，缺乏完善的判讀標準，也無法完全取代病毒量檢測用於監控治療，故此敘述錯誤。\n❌ (A) 此試驗偵測周邊血液嗜中性白血球內 CMV pp65 抗原陽性細胞比例，敘述正確。\n❌ (B) 檢體需以 EDTA 採血並於 6～8 小時內處理，以免白血球衰退影響結果，敘述正確。\n❌ (C) 一般而言 pp65 抗原試驗敏感度高於傳統病毒培養（shell vial），敘述正確。\n📚 出處：Murray Medical Microbiology CMV 實驗室診斷章節（pp65 antigenemia assay 與 CMV viral load 比較）。"
   },
   {
    "n": 46,

@@ -969,7 +969,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot6'] = {
     "有目的的行動（purposeful action）"
    ],
    "a": 2,
-   "exp": "✅ (C) 功能性團體的四種行動為自我起始的行動、個人回應的行動、團體為中心的行動與有目的的行動；並無「個人為中心的行動」，故選 C。\n❌ (A) 自我起始的行動（self-initiated action）屬功能性團體四種行動之一。\n❌ (B) 團體為中心的行動（group-centered action）屬四種行動之一。\n❌ (D) 有目的的行動（purposeful action）亦屬四種行動之一。\n📚 出處：Cole, M. B. Group Dynamics in Occupational Therapy 之功能性團體（functional group）架構。"
+   "exp": "✅ (C) 功能性團體的四種行動為有目的的行動、自我起始的行動、自發性的行動（spontaneous action，強調此時此地）與團體為中心的行動；並無「個人為中心的行動」，故選 C。\n❌ (A) 自我起始的行動（self-initiated action）屬功能性團體四種行動之一。\n❌ (B) 團體為中心的行動（group-centered action）屬四種行動之一。\n❌ (D) 有目的的行動（purposeful action）亦屬四種行動之一。\n📚 出處：Cole, M. B. Group Dynamics in Occupational Therapy 之功能性團體（functional group）架構。"
   },
   {
    "n": 69,
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['ot-115-2-ot6'] = {
     "方案效率"
    ],
    "a": 2,
-   "exp": "✅ (C) 方案評核的五大重點為方案理論、方案執行、方案效率、方案成效與方案成本效益等，方案資金（經費來源）不屬評核五大重點，故選 C。\n❌ (A) 方案理論（program theory）是評核重點之一，檢視介入邏輯是否合理。\n❌ (B) 方案執行（implementation）是評核重點，檢視是否依計畫落實。\n❌ (D) 方案效率（efficiency）是評核重點，檢視投入與產出之比。\n📚 出處：方案評核（program evaluation）之五大評核重點架構。"
+   "exp": "✅ (C) 方案評核的五大重點為方案需求、方案理論、方案執行（過程）、方案成效（影響）與方案效率（含成本效益分析），方案資金（經費來源）不屬評核五大重點，故選 C。\n❌ (A) 方案理論（program theory）是評核重點之一，檢視介入邏輯是否合理。\n❌ (B) 方案執行（implementation）是評核重點，檢視是否依計畫落實。\n❌ (D) 方案效率（efficiency）是評核重點，檢視投入與產出之比。\n📚 出處：方案評核（program evaluation）之五大評核重點架構。"
   },
   {
    "n": 76,

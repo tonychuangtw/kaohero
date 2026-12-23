@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
     "①②④"
    ],
    "a": 1,
-   "exp": "✅ (B) ②④ 正確：連續槓要做成薄而窄（約 3 mm 高）的金屬帶，且由中央往上下緣漸薄，才不會刺激舌頭與牙齦。\n❌ (A) ①錯：下顎前牙嚴重舌傾時，舌側空間不足反而不適合連續槓（會用舌板）。\n❌ (C) ③錯：前牙有大牙間隙時，金屬會從縫隙露出影響美觀。\n❌ (D) 同樣含①。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（Mandibular major connectors）。"
+   "exp": "✅ (B) ②④ 正確：連續槓要做成薄而窄（約 3 mm 高）的金屬帶，且由中央往上下緣漸薄，才不會刺激舌頭與牙齦。\n❌ (A) ①錯：下顎前牙嚴重舌傾是連續槓的禁忌，舌側難以置放連接體，無法矯正時會考慮改用唇側槓（labial bar）。\n❌ (C) ③錯：前牙有大牙間隙時，金屬會從縫隙露出影響美觀。\n❌ (D) 同樣含①。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（Mandibular major connectors）。"
   },
   {
    "n": 26,

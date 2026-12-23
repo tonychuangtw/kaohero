@@ -548,7 +548,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent1'] = {
     "近心頰側咬頭比遠心頰側咬頭寬"
    ],
    "a": 2,
-   "exp": "✅ (C) 斜嵴由近心腭側咬頭的三角嵴與遠心頰側咬頭的咬頭嵴相連而成，它斜跨咬合面把「中央窩」與「遠心」三角窩分隔開來；寫成近心三角窩位置就錯了，所以這句錯誤。\n❌ (A) 敘述正確：從頰側可看到近心頰側根、遠心頰側根與腭側根的一部分。\n❌ (B) 敘述正確：近心腭側咬頭是四個咬頭中最大的。\n❌ (D) 敘述正確：近心頰側咬頭比遠心頰側咬頭寬。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed.（Maxillary first molar：oblique ridge）。"
+   "exp": "✅ (C) 斜嵴由遠心頰側咬頭的三角嵴與近心腭側咬頭的遠心咬頭嵴相連而成，它斜跨咬合面把「中央窩」與「遠心」三角窩分隔開來；寫成近心三角窩位置就錯了，所以這句錯誤。\n❌ (A) 敘述正確：從頰側可看到近心頰側根、遠心頰側根與腭側根的一部分。\n❌ (B) 敘述正確：近心腭側咬頭是四個咬頭中最大的。\n❌ (D) 敘述正確：近心頰側咬頭比遠心頰側咬頭寬。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed.（Maxillary first molar：oblique ridge）。"
   },
   {
    "n": 39,

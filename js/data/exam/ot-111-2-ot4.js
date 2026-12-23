@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot4'] = {
     "儲物症（Hoarding Disorder）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：暴食症（Bulimia Nervosa）在 DSM-IV 即已存在，並非 DSM-5 新增診斷，故為答案。\n❌ (B) 自閉症類群障礙症為 DSM-5 新增，整併了 DSM-IV 的 autisti c disorder、Asperger's disorder 等。\n❌ (C) 身體症狀障礙症為 DSM-5 新增，取代 DSM-IV 的體化症（somatization disorder）。\n❌ (D) 儲物症為 DSM-5 新增，脫離 DSM-IV 強迫症相關「其他」類別。\n📚 出處：DSM-5 診斷分類變革（DSM-IV 與 DSM-5 對照表）"
+   "exp": "✅ (A) 說明：暴食症（Bulimia Nervosa）在 DSM-IV 即已存在，並非 DSM-5 新增診斷，故為答案。\n❌ (B) 自閉症類群障礙症為 DSM-5 新增，整併了 DSM-IV 的 autistic disorder、Asperger's disorder 等。\n❌ (C) 身體症狀障礙症為 DSM-5 新增，取代 DSM-IV 的體化症（somatization disorder）。\n❌ (D) 儲物症為 DSM-5 新增的獨立診斷，列於強迫症及相關障礙症；在 DSM-IV 中囤積行為只是強迫型人格障礙症的準則之一，或被視為強迫症的症狀。\n📚 出處：DSM-5 診斷分類變革（DSM-IV 與 DSM-5 對照表）"
   },
   {
    "n": 3,
@@ -633,7 +633,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot4'] = {
     "cognitive strategies：人通常會與過去相似的經驗做比較，去分析情境以了解是否為威脅"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：常見壓力因應策略可分為行為策略、認知策略與逃避三大類；「approach」並非壓力因應策略的標準分類名稱，故不屬於常見之因應策略。\n❌ (A) 行為策略是人以實際行動處理壓力，屬常見因應策略。\n❌ (B) 逃避（avoidance）是退縮、分心以逃避壓力，屬常見因應策略。\n❌ (D) 認知策略是與過去經驗比較、分析情境以評估威脅，屬常見因應策略。\n📚 出處：壓力與因應理論（Lazarus & Folkman 因應策略分類）"
+   "exp": "✅ (C) 說明：趨近（approach）因應與逃避（avoidance）因應相對，指個體直接面對、注意並處理壓力源及其相關情緒；選項所述「激發動機而化壓力為助力」並非趨近因應的定義，故此敘述不屬於常見之因應策略。\n❌ (A) 行為策略是人以實際行動處理壓力，屬常見因應策略。\n❌ (B) 逃避（avoidance）是退縮、分心以逃避壓力，屬常見因應策略。\n❌ (D) 認知策略是與過去經驗比較、分析情境以評估威脅，屬常見因應策略。\n📚 出處：壓力與因應理論（Lazarus & Folkman 因應策略分類）"
   },
   {
    "n": 45,

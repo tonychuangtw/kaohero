@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
     "loperamide"
    ],
    "a": 1,
-   "exp": "✅ (B) dextromethorphan：屬鴉片類的合成衍生物（levorphanol 的右旋異構物），保留中樞止咳作用但幾乎沒有鴉片受體的鎮痛與成癮性，是最常用的非處方止咳成分（高劑量濫用時才有解離作用）。\n❌ (A) methadone：長效鴉片致效劑，用於鴉片成癮的替代療法，本身具成癮性。\n❌ (C) codeine：確有止咳作用，但屬鴉片致效劑且會代謝為嗎啡，具成癮性與呼吸抑制風險。\n❌ (D) loperamide：用於止瀉而非止咳。\n📚 出處：Katzung《Basic & Clinical Pharmacology》第 15 版，鴉片類藥物與止咳藥章。"
+   "exp": "✅ (B) dextromethorphan：屬鴉片類的合成衍生物（levorphanol 甲基化衍生物的右旋異構物），保留中樞止咳作用但幾乎沒有鴉片受體的鎮痛與成癮性，是最常用的非處方止咳成分（高劑量濫用時才有解離作用）。\n❌ (A) methadone：長效鴉片致效劑，用於鴉片成癮的替代療法，本身具成癮性。\n❌ (C) codeine：確有止咳作用，但屬鴉片致效劑且會代謝為嗎啡，具成癮性與呼吸抑制風險。\n❌ (D) loperamide：用於止瀉而非止咳。\n📚 出處：Katzung《Basic & Clinical Pharmacology》第 15 版，鴉片類藥物與止咳藥章。"
   },
   {
    "n": 75,

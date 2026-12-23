@@ -951,7 +951,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
     "omalizumab"
    ],
    "a": 3,
-   "exp": "✅ (D) omalizumab：抗 IgE 單株抗體，除中重度過敏性氣喘外，已核准用於抗組織胺無效的慢性自發性蕁麻疹，並於 2024 年獲准用於降低食物過敏（含花生）的過敏反應嚴重度。\n❌ (A) albuterol：短效 β2 促效劑，僅用於急性支氣管擴張。\n❌ (B) dupilumab：抗 IL-4Rα 抗體，用於異位性皮膚炎、氣喘與慢性鼻竇炎併鼻息肉，但非本題所指的蕁麻疹與花生過敏適應症。\n❌ (C) roflumilast：磷酸二酯酶 4 抑制劑，用於重度慢性阻塞性肺病以減少急性惡化。\n📚 出處：Katzung《Basic & Clinical Pharmacology》第 15 版，免疫藥理學章；FDA omalizumab 適應症核准資料（2024 年食物過敏）。"
+   "exp": "✅ (D) omalizumab：抗 IgE 單株抗體，除中重度過敏性氣喘外，已核准用於抗組織胺無效的慢性自發性蕁麻疹，並於 2024 年獲准用於降低食物過敏（含花生）的過敏反應嚴重度。\n❌ (A) albuterol：短效 β2 促效劑，僅用於急性支氣管擴張。\n❌ (B) dupilumab：抗 IL-4Rα 抗體，用於異位性皮膚炎、氣喘與慢性鼻竇炎併鼻息肉，美國 FDA 於 2025 年也核准用於慢性自發性蕁麻疹，但並無花生等食物過敏的適應症，不符合題目「兩者皆可」的條件。\n❌ (C) roflumilast：磷酸二酯酶 4 抑制劑，用於重度慢性阻塞性肺病以減少急性惡化。\n📚 出處：Katzung《Basic & Clinical Pharmacology》第 15 版，免疫藥理學章；FDA omalizumab 適應症核准資料（2024 年食物過敏）。"
   },
   {
    "n": 68,

@@ -1085,7 +1085,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
     "cDNA microarray"
    ],
    "a": 3,
-   "exp": "✅ (D) cDNA microarray 屬大量基因表現篩檢工具，解析度與特異性不足以鑑別 B3 表現型之各種已知基因型（如 B3 之 exon 6/7 缺失、錯義突變等單一核苷酸差異），無法區分所有已知基因型。\n❌ (A) Allele-specific oligonucleotide hybridization 可針對已知突變位點設計探針，鑑別單一核苷酸差異。\n❌ (B) Allele-specific PCR 以特異性引子放大突變序列，可辨識已知基因型。\n❌ (C) Sequencing 直接定序可完整鑑別所有已知及未知之基因變異。\n📚 出處：血庫學 ABO 亞型分子診斷章節；B3 基因型鑑別以 ASO、AS-PCR、sequencing 為主。"
+   "exp": "✅ (D) cDNA microarray 屬大量基因表現篩檢工具，主要比較 mRNA 表現量，不足以鑑別 B3 表現型之各種已知基因型（如國人常見的 intron 3 剪接位變異 IVS3+5G>A，以及錯義突變等單一核苷酸差異），無法區分所有已知基因型。\n❌ (A) Allele-specific oligonucleotide hybridization 可針對已知突變位點設計探針，鑑別單一核苷酸差異。\n❌ (B) Allele-specific PCR 以特異性引子放大突變序列，可辨識已知基因型。\n❌ (C) Sequencing 直接定序可完整鑑別所有已知及未知之基因變異。\n📚 出處：血庫學 ABO 亞型分子診斷章節；B3 基因型鑑別以 ASO、AS-PCR、sequencing 為主。"
   },
   {
    "n": 77,

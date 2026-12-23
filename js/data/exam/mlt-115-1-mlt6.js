@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
     "Streptococcus pneumoniae"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：囊性纖維化患者痰中常分離出黏液型（mucoid）Pseudomonas aeruginosa，其大量 alginate 形成黏液莢膜，為慢性肺部感染的重要特徵。\n❌ (A) Haemophilus influenzae 雖可感染 CF 患者，但非典型黏液型菌株。\n❌ (B) Klebsiella pneumoniae 雖有黏液型莢膜，但較少為 CF 痰中主要黏液型菌。\n❌ (D) Streptococcus pneumoniae 不具黏液型菌落特徵，亦非 CF 主要病原。\n📚 出處：臨床微生物學課本 Pseudomonas 章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Pseudomonas 及 CF 呼吸道感染章節。"
+   "exp": "✅ (C) 說明：囊性纖維化患者痰中常分離出黏液型（mucoid）Pseudomonas aeruginosa，其大量 alginate 形成黏液莢膜，為慢性肺部感染的重要特徵。\n❌ (A) Haemophilus influenzae 雖可感染 CF 患者，但非典型黏液型菌株。\n❌ (B) Klebsiella pneumoniae 雖有黏液型莢膜，但較少為 CF 痰中主要黏液型菌。\n❌ (D) Streptococcus pneumoniae 部分莢膜厚的菌株（如血清型 3）雖可呈黏液型菌落，但非 CF 主要病原。\n📚 出處：臨床微生物學課本 Pseudomonas 章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Pseudomonas 及 CF 呼吸道感染章節。"
   },
   {
    "n": 25,
@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
     "Clostridium botulinum"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Clostridioides difficile 在 cycloserine-cefoxitin-fructose agar（CCFA）上可發酵 fructose 產酸，加上 egg yolk 作用，形成黃色、磨砂玻璃狀（frosted glass）菌落，此為 CCFA 的典型菌落特徵。\n❌ (B) Clostridium tetani 產生終端圓形孢子呈鼓槌狀，不利用 CCFA 的 fructose 呈色特徵，且 CCFA 主要篩選 C. difficile。\n❌ (C) Clostridium perfringens 在 blood agar 呈雙層溶血圈（target hemolysis），於 CCFA 上不生長成典型黃色磨砂菌落。\n❌ (D) Clostridium botulinum 為厭氧產孢桿菌，非 CCFA 的目標菌，不具此典型菌落外觀。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Clostridioides difficile 培養與 CCFA 菌落特徵」；臨床微生物學課本厭氧菌章節。"
+   "exp": "✅ (A) 說明：Clostridioides difficile 在 cycloserine-cefoxitin-fructose agar（CCFA）上生長時使培養基 pH 上升，指示劑 neutral red 轉為黃色，形成黃色、磨砂玻璃狀（ground glass）菌落，此為 CCFA 的典型菌落特徵。\n❌ (B) Clostridium tetani 產生終端圓形孢子呈鼓槌狀，不具 CCFA 上的黃色磨砂菌落特徵，且 CCFA 主要篩選 C. difficile。\n❌ (C) Clostridium perfringens 在 blood agar 呈雙層溶血圈（target hemolysis），於 CCFA 上不生長成典型黃色磨砂菌落。\n❌ (D) Clostridium botulinum 為厭氧產孢桿菌，非 CCFA 的目標菌，不具此典型菌落外觀。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Clostridioides difficile 培養與 CCFA 菌落特徵」；臨床微生物學課本厭氧菌章節。"
   },
   {
    "n": 42,
@@ -801,7 +801,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
     "cysteine-free supplements"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：依 CLSI 規範，Neisseria meningitidis 以瓊脂稀釋法進行藥敏試驗時，需使用 Müeller-Hinton agar 額外添加 5％ 綿羊血（sheep blood），以支持其生長。\n❌ (B) lysed horse blood 常用於 Streptococcus pneumoniae、Haemophilus 等（如 HTM、MHA-LHB）的藥敏試驗，非 N. meningitidis 主要添加物。\n❌ (C) 添加 2％ NaCl 為檢測 MRSA／部分葡萄球菌（如 oxacillin）之用，與腦膜炎雙球菌無關。\n❌ (D) cysteine-free supplements 與 N. meningitidis 藥敏培養基無關，主要用於避免抑制某些菌生長的成分。\n📚 出處：CLSI M07／M100「Neisseria meningitidis 與其他挑剔菌藥敏試驗培養基」規範。"
+   "exp": "✅ (A) 說明：依 CLSI 規範，Neisseria meningitidis 以瓊脂稀釋法進行藥敏試驗時，需使用 Müeller-Hinton agar 額外添加 5％ 綿羊血（sheep blood），以支持其生長。\n❌ (B) lysed horse blood 常用於 Streptococcus pneumoniae 等鏈球菌的肉湯稀釋法藥敏試驗，非 N. meningitidis 瓊脂稀釋法的添加物。\n❌ (C) 添加 2％ NaCl 為檢測 MRSA／部分葡萄球菌（如 oxacillin）之用，與腦膜炎雙球菌無關。\n❌ (D) cysteine-free supplements 與 N. meningitidis 藥敏培養基無關，是用於 N. gonorrhoeae 以 GC agar 瓊脂稀釋法測 carbapenems、clavulanate 時，避免 cysteine 使藥物失活。\n📚 出處：CLSI M07／M100「Neisseria meningitidis 與其他挑剔菌藥敏試驗培養基」規範。"
   },
   {
    "n": 57,

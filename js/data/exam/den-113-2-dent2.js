@@ -465,7 +465,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent2'] = {
     "Type I於45oC時最大流動量的規範是50%"
    ],
    "a": 1,
-   "exp": "✅ (B) 依 ANSI／ADA 規範，第一型（直接法）嵌體蠟在 37°C 的流動量必須不大於 1%，以確保口內取型時不會因體溫而變形。\n❌ (A) 第二型在 30°C 的規範同樣是不大於 1%，不是 5%。\n❌ (C) 第二型在 40°C 的流動量規範是 70～90%，不是 30%。\n❌ (D) 第一型在 45°C 的流動量規範是 70～90%，不是 50%。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Inlay wax：ANSI/ADA Spec. No.4 flow requirements）。"
+   "exp": "✅ (B) 依 ANSI／ADA 規範，第一型（直接法）嵌體蠟在 37°C 的流動量必須不大於 1%，以確保口內取型時不會因體溫而變形。\n❌ (A) 第二型在 30°C 的規範同樣是不大於 1%，不是 5%。\n❌ (C) 第二型在 40°C 規範的是最小流動量，須不低於 50%，並不是最大 30%；到 45°C 才是 70～90%。\n❌ (D) 第一型在 45°C 的流動量規範是 70～90%，不是 50%。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Inlay wax：ANSI/ADA Spec. No.4 flow requirements）。"
   },
   {
    "n": 33,
@@ -899,7 +899,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent2'] = {
     "氧化乙烯（ethylene oxide）適用於不耐熱的塑膠製品之滅菌"
    ],
    "a": 3,
-   "exp": "✅ (D) 氧化乙烯氣體在低溫下即可穿透包裝殺滅所有微生物（含孢子），因此成為塑膠導管、光纖手機這類不耐熱器械的標準滅菌方式，代價是耗時且需充分排氣。\n❌ (A) 酒精無法殺死細菌孢子，只能作為中效消毒劑。\n❌ (B) 戊二醛刺激性與毒性強，只能用於器械的高效消毒，絕不可用於皮膚。\n❌ (C) 高壓蒸氣不適用於不耐熱、不耐濕的物品，也不能說適用於所有目的。\n📚 出處：Murray, Medical Microbiology, 9th ed.（Sterilization and disinfection）。"
+   "exp": "✅ (D) 氧化乙烯氣體在低溫下即可穿透包裝殺滅所有微生物（含孢子），因此成為塑膠導管這類不耐熱器械的標準滅菌方式，代價是耗時且需充分排氣。\n❌ (A) 酒精無法殺死細菌孢子，只能作為中效消毒劑。\n❌ (B) 戊二醛刺激性與毒性強，只能用於器械的高效消毒，絕不可用於皮膚。\n❌ (C) 高壓蒸氣不適用於不耐熱、不耐濕的物品，也不能說適用於所有目的。\n📚 出處：Murray, Medical Microbiology, 9th ed.（Sterilization and disinfection）。"
   },
   {
    "n": 64,

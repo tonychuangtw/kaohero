@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt1'] = {
     "1,200"
    ],
    "a": 1,
-   "exp": "✅ (B) 正常成人潮氣容積約 7 mL/kg，體重 70 kg 者約 500 mL，即每次平靜呼吸進出肺臟的氣量。\n❌ (A) 200 mL 遠小於正常值，屬通氣不足或使用呼吸器時的低潮氣容積設定。\n❌ (C) 1,000 mL 約為正常值的兩倍，接近吸氣儲備容積而非潮氣容積。\n❌ (D) 1,200 mL 明顯過大，非平靜呼吸時的單次換氣量。\n📚 出處：臨床生理學與病理學－呼吸生理，肺容積正常值（潮氣容積約 500 mL）"
+   "exp": "✅ (B) 正常成人潮氣容積約 7 mL/kg，體重 70 kg 者約 500 mL，即每次平靜呼吸進出肺臟的氣量。\n❌ (A) 200 mL 遠小於正常值，屬通氣不足或使用呼吸器時的低潮氣容積設定。\n❌ (C) 1,000 mL 約為正常值的兩倍，接近呼氣儲備容積（約 1,000～1,200 mL）而非潮氣容積。\n❌ (D) 1,200 mL 明顯過大，非平靜呼吸時的單次換氣量。\n📚 出處：臨床生理學與病理學－呼吸生理，肺容積正常值（潮氣容積約 500 mL）"
   },
   {
    "n": 26,
@@ -1070,7 +1070,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt1'] = {
     "X染色體轉位"
    ],
    "a": 0,
-   "exp": "✅ (A) 遺傳性乳突狀腎細胞癌與 MET 基因突變有關，最常見之細胞遺傳學特徵為第 7 對染色體增加（trisomy 7），使 mutant MET 過度表現。\n❌ (B) 廣泛性染色體喪失（染色體不穩定）見於乳突狀或染色體不穩定型腎細胞癌，非遺傳性乳突狀 RCC 之特徵。\n❌ (C) 染色體 3p 喪失為 clear cell RCC（VHL 基因所在）之特徵。\n❌ (D) X 染色體轉位與 Xp11.2/TFE3 相關之 pediatric RCC 有關，非本病。\n📚 出處：Robbins Basic Pathology－Renal Cell Carcinoma: Hereditary Papillary RCC（MET mutation, trisomy 7）"
+   "exp": "✅ (A) 遺傳性乳突狀腎細胞癌與 MET 基因突變有關，最常見之細胞遺傳學特徵為第 7 對染色體增加（trisomy 7），使 mutant MET 過度表現。\n❌ (B) 廣泛性染色體喪失（多條染色體整條缺失，如第 1、2、6、10、13、17、21 對）為嫌色性腎細胞癌（chromophobe RCC）之特徵，非遺傳性乳突狀 RCC 之特徵。\n❌ (C) 染色體 3p 喪失為 clear cell RCC（VHL 基因所在）之特徵。\n❌ (D) X 染色體轉位與 Xp11.2/TFE3 相關之 pediatric RCC 有關，非本病。\n📚 出處：Robbins Basic Pathology－Renal Cell Carcinoma: Hereditary Papillary RCC（MET mutation, trisomy 7）"
   },
   {
    "n": 76,

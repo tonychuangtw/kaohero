@@ -392,7 +392,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut1'] = {
     "甘油可藉由二羥基丙酮磷酸（dihydroxyacetone phosphate）轉換成甘油-3-磷酸（glycerol-3-phosphate）參與三酸甘油酯之合成"
    ],
    "a": 2,
-   "exp": "✅ (C) 甘油生合成主要發生於肝臟與脂肪組織，但兩者在代謝需求與荷爾蒙調控下並非一致同步；飢餓時脂肪組織甘油生合成受抑制以釋出脂肪酸，而肝臟仍持續進行，故「一致且同步」敘述錯誤。\n❌ (A) 糖皮質激素（如cortisol）可促進肝臟甘油生合成相關酵素表現，影響其速率，敘述正確。\n❌ (B) 脂肪組織甘油生合成受抑制時，游離脂肪酸再酯化減少，血中游離脂肪酸濃度上升，敘述正確。\n❌ (D) 甘油可經甘油激酶生成甘油-3-磷酸，或經DHAP轉換為甘油-3-磷酸，參與三酸甘油酯合成，敘述正確。\n📚 出處：Lehninger《Principles of Biochemistry》lipid metabolism 章節；Lippincott《Biochemistry》三酸甘油酯代謝單元。"
+   "exp": "✅ (C) 甘油生合成主要發生於肝臟與脂肪組織，但兩者在代謝需求與荷爾蒙調控下並非一致同步；例如糖皮質激素會增加肝臟 PEP carboxykinase 的表現而促進甘油生合成，卻抑制脂肪組織 PEP carboxykinase 的表現而降低甘油生合成，兩者受到相反的調控，故「一致且同步」敘述錯誤。\n❌ (A) 糖皮質激素（如cortisol）可促進肝臟甘油生合成相關酵素表現，影響其速率，敘述正確。\n❌ (B) 脂肪組織甘油生合成受抑制時，游離脂肪酸再酯化減少，血中游離脂肪酸濃度上升，敘述正確。\n❌ (D) 甘油可經甘油激酶生成甘油-3-磷酸，或經DHAP轉換為甘油-3-磷酸，參與三酸甘油酯合成，敘述正確。\n📚 出處：Lehninger《Principles of Biochemistry》lipid metabolism 章節；Lippincott《Biochemistry》三酸甘油酯代謝單元。"
   },
   {
    "n": 28,

@@ -238,7 +238,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent3'] = {
     "因為合金有超彈性，所以器械製作時只能用切削研磨製成"
    ],
    "a": 2,
-   "exp": "✅ (C) 有 radial land 設計的器械刃口後方多了一塊平坦支撐面，貼著根管壁滑行，因此摩擦力大、切削效率較低，但能減少器械被旋入（screw-in）與偏移，導引性較好。\n❌ (A) Nitinol 的組成約為鎳 56%、鈦 44%（接近等原子比），不是鎳 45%、鈦 55%。\n❌ (B) 方向寫反了：常溫下的奧斯田相受應力後轉變為麻田散相，這個應力誘發相變正是超彈性的來源。\n❌ (D) 除了切削研磨之外，經熱處理的 M-wire、CM-wire 也可以用扭轉方式製造鎳鈦器械。\n📚 出處：Hargreaves & Berman, Cohen's Pathways of the Pulp, 12th ed.（Cleaning and shaping：NiTi instrument metallurgy and design）。"
+   "exp": "✅ (C) 有 radial land 設計的器械刃口後方多了一塊平坦支撐面，貼著根管壁滑行，因此摩擦力大、切削效率較低，但能減少器械被旋入（screw-in）與偏移，導引性較好。\n❌ (A) Nitinol 的組成約為鎳 56%、鈦 44%（接近等原子比），不是鎳 45%、鈦 55%。\n❌ (B) 方向寫反了：常溫下的奧斯田相受應力後轉變為麻田散相，這個應力誘發相變正是超彈性的來源。\n❌ (D) 除了切削研磨之外，也可以經熱處理使合金轉為 R 相（R-phase）後，用扭轉方式製造鎳鈦器械（如 Twisted File）。\n📚 出處：Hargreaves & Berman, Cohen's Pathways of the Pulp, 12th ed.（Cleaning and shaping：NiTi instrument metallurgy and design）。"
   },
   {
    "n": 17,

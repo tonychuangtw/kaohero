@@ -897,7 +897,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt5'] = {
     "外轉壓力測試（external rotation stress test）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Morton's test 是壓迫蹠骨頭、檢查蹠骨痛（Morton 神經瘤）的測試，與踝關節韌帶穩定度無關。\n❌ (A) 前向抽拉測試：用來評估前距腓韌帶（ATFL）是否鬆弛，是踝穩定度測試。\n❌ (B) Cotton test：前後推移距骨，用來偵測遠端脛腓聯合（syndesmosis）不穩定。\n❌ (D) 外轉壓力測試：外轉足部引發脛腓聯合疼痛或位移，同樣檢測韌帶穩定度。\n📚 出處：骨科物理治療學「踝足關節特殊測試」；Magee, Orthopedic Physical Assessment, ankle special tests。"
+   "exp": "✅ (C) 說明：Morton's test 是壓迫蹠骨頭、檢查蹠骨痛（Morton 神經瘤）的測試，與踝關節韌帶穩定度無關。\n❌ (A) 前向抽拉測試：用來評估前距腓韌帶（ATFL）是否鬆弛，是踝穩定度測試。\n❌ (B) Cotton test：固定小腿遠端後向內、外側推移距骨，用來偵測遠端脛腓聯合（syndesmosis）不穩定。\n❌ (D) 外轉壓力測試：外轉足部引發脛腓聯合疼痛或位移，同樣檢測韌帶穩定度。\n📚 出處：骨科物理治療學「踝足關節特殊測試」；Magee, Orthopedic Physical Assessment, ankle special tests。"
   },
   {
    "n": 64,

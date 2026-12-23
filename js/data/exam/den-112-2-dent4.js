@@ -41,7 +41,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent4'] = {
     "齒槽窩的上皮化（epithelialization）通常在拔牙後第3到4週完成"
    ],
    "a": 2,
-   "exp": "✅ (C) 類骨質要到拔牙後第三週左右才開始沿著齒槽窩壁沉積；第一週的窩內還停留在血塊被肉芽組織取代的階段，說第一週就開始堆積類骨質太早了，所以這句錯誤。\n❌ (A) 敘述正確：第一週纖維母細胞與微血管由窩壁往中央長入。\n❌ (B) 敘述正確：破骨細胞在第一週就聚集於齒槽嵴頂開始改建。\n❌ (D) 敘述正確：上皮完全覆蓋窩口約需三到四週。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Healing of extraction sockets）。"
+   "exp": "✅ (C) 類骨質要到拔牙後第二週才開始沿著齒槽窩壁沉積；第一週的窩內還停留在血塊被肉芽組織取代的階段，說第一週就開始堆積類骨質太早了，所以這句錯誤。\n❌ (A) 敘述正確：第一週纖維母細胞與微血管由窩壁往中央長入。\n❌ (B) 敘述正確：破骨細胞在第一週就聚集於齒槽嵴頂開始改建。\n❌ (D) 敘述正確：上皮完全覆蓋窩口約需三到四週。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Healing of extraction sockets）。"
   },
   {
    "n": 3,

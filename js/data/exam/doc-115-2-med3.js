@@ -364,7 +364,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
     "eGFR 50（mL/min/1.73 m²），UACR＜30 mg/g"
    ],
    "a": 0,
-   "exp": "✅ (A) eGFR 80、UACR＞300 mg/g：KDIGO 以 GFR 分期（G1～G5）與白蛋白尿分期（A1～A3）併用的「熱圖」評估風險。此例雖 eGFR 仍屬 G2，但 UACR 大於 300 屬 A3（重度白蛋白尿），落在紅色高風險區——白蛋白尿是預測進展至末期腎病最強的獨立因子。\n❌ (B) eGFR 70、UACR 30～300：G2A2，屬中度風險，低於 G2A3。\n❌ (C) eGFR 60、UACR＜30：G2A1，僅低風險。\n❌ (D) eGFR 50、UACR＜30：G3aA1，屬中度風險，仍低於 G2A3 的高風險等級。\n📚 出處：KDIGO 2024 CKD Guideline，CKD 分期與風險熱圖（GFR × albuminuria）；Harrison《Principles of Internal Medicine》第 21 版。"
+   "exp": "✅ (A) eGFR 80、UACR＞300 mg/g：KDIGO 以 GFR 分期（G1～G5）與白蛋白尿分期（A1～A3）併用的「熱圖」評估風險。此例雖 eGFR 仍屬 G2，但 UACR 大於 300 屬 A3（重度白蛋白尿），落在橘色的高風險區（紅色為極高風險）——白蛋白尿是預測進展至末期腎病最強的獨立因子。\n❌ (B) eGFR 70、UACR 30～300：G2A2，屬中度風險，低於 G2A3。\n❌ (C) eGFR 60、UACR＜30：G2A1，僅低風險。\n❌ (D) eGFR 50、UACR＜30：G3aA1，屬中度風險，仍低於 G2A3 的高風險等級。\n📚 出處：KDIGO 2024 CKD Guideline，CKD 分期與風險熱圖（GFR × albuminuria）；Harrison《Principles of Internal Medicine》第 21 版。"
   },
   {
    "n": 26,

@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med2'] = {
     "紅黴素（erythromycin）"
    ],
    "a": 0,
-   "exp": "✅ (A) 胺基糖苷：廣泛抗藥結核的定義為在多重抗藥（同時抗 isoniazid 與 rifampin）之上，再對任一氟喹諾酮，且對至少一種可注射的第二線藥物（amikacin、kanamycin、capreomycin，前二者屬胺基糖苷）具抗藥性。\n❌ (B) 四環黴素：非結核病標準治療用藥。\n❌ (C) β-內醯胺類：僅在極少數複雜個案以 meropenem 加 clavulanate 作為救援用藥，不在定義內。\n❌ (D) 紅黴素：巨環類主要用於非結核分枝桿菌感染。\n📚 出處：世界衛生組織《WHO consolidated guidelines on drug-resistant tuberculosis treatment》；臺灣疾病管制署結核病診治指引第 7 版。"
+   "exp": "✅ (A) 胺基糖苷：本題採世界衛生組織 2021 年以前的定義，廣泛抗藥結核是在多重抗藥（同時抗 isoniazid 與 rifampin）之上，再對任一氟喹諾酮，且對至少一種可注射的第二線藥物（amikacin、kanamycin、capreomycin，前二者屬胺基糖苷）具抗藥性。2021 年起的新定義已把注射劑改為至少一種其他 A 組藥物（bedaquiline 或 linezolid）。\n❌ (B) 四環黴素：非結核病標準治療用藥。\n❌ (C) β-內醯胺類：僅在極少數複雜個案以 meropenem 加 clavulanate 作為救援用藥，不在定義內。\n❌ (D) 紅黴素：巨環類主要用於非結核分枝桿菌感染。\n📚 出處：世界衛生組織《WHO consolidated guidelines on drug-resistant tuberculosis treatment》；臺灣疾病管制署結核病診治指引第 7 版。"
   },
   {
    "n": 5,

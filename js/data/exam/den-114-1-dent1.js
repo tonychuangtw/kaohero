@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent1'] = {
     "下顎第二恆小臼齒"
    ],
    "a": 0,
-   "exp": "✅ (A) 上顎第一小臼齒是全口小臼齒中最常出現兩個牙根、兩個根管的（約六至八成為雙根），這也是它牙根凹陷深、容易斷根的原因。\n❌ (B) 上顎第二小臼齒絕大多數為單根，即使有兩個根管也多在同一根內。\n❌ (C) 下顎第一小臼齒幾乎都是單根單管。\n❌ (D) 下顎第二小臼齒同樣以單根單管為主。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Ch.8；Cohen's Pathways of the Pulp, 12th ed.。"
+   "exp": "✅ (A) 上顎第一小臼齒是全口小臼齒中最常出現兩個牙根、兩個根管的（約六至八成為雙根），這也是它牙根凹陷深、容易斷根的原因。\n❌ (B) 上顎第二小臼齒絕大多數為單根，即使有兩個根管也多在同一根內。\n❌ (C) 下顎第一小臼齒絕大多數為單根，雖然約四分之一有兩個根管，但很少同時有兩個牙根。\n❌ (D) 下顎第二小臼齒同樣以單根單管為主。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Ch.8；Cohen's Pathways of the Pulp, 12th ed.。"
   },
   {
    "n": 44,

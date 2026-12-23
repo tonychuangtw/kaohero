@@ -322,7 +322,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent3'] = {
     "對於先前過度充填（overextended obturation）的個案，可以考慮使用 K-file 以順時針方向逐步移除"
    ],
    "a": 3,
-   "exp": "✅ (D) 對於原本就過度充填（材料已超出根尖）的病例，用 K 銼順時針旋轉只會把馬來膠往根尖外推得更深；正確做法是用 H 銼以逆時針纏繞後整段拉出，所以這句錯誤。\n❌ (A) 敘述正確：過程中配合電子根尖定位器可掌握長度，避免把材料推出根尖孔。\n❌ (B) 敘述正確：溶劑溶解馬來膠後會飽和，需經常更換才維持效率。\n❌ (C) 敘述正確：多種鎳鈦旋轉器械（含專用的再治療銼）可用來移除馬來膠。\n📚 出處：Hargreaves & Berman, Cohen's Pathways of the Pulp, 12th ed.（Nonsurgical retreatment：removal of gutta-percha）。"
+   "exp": "✅ (D) 對於原本就過度充填（材料已超出根尖）的病例，用 K 銼順時針旋轉不易咬住馬來膠，還可能把它往根尖外推得更深；正確做法是改用 H 銼，以輕柔的順時針旋轉旋入馬來膠、讓刃部咬住材料後，不再旋轉、緩慢地整段拉出，所以這句錯誤（錯在器械，不在旋轉方向）。\n❌ (A) 敘述正確：過程中配合電子根尖定位器可掌握長度，避免把材料推出根尖孔。\n❌ (B) 敘述正確：溶劑溶解馬來膠後會飽和，需經常更換才維持效率。\n❌ (C) 敘述正確：多種鎳鈦旋轉器械（含專用的再治療銼）可用來移除馬來膠。\n📚 出處：Hargreaves & Berman, Cohen's Pathways of the Pulp, 12th ed.（Nonsurgical retreatment：removal of gutta-percha）。"
   },
   {
    "n": 23,
@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent3'] = {
     "75%"
    ],
    "a": 2,
-   "exp": "✅ (C) 游離牙齦移植體放在骨膜上時，總收縮量相當可觀（約可達 50%），因此設計時必須刻意把移植體取得比目標尺寸大，才能在癒合後仍有足夠的角化組織寬度。\n❌ (A) 20% 明顯低估了臨床上觀察到的收縮幅度。\n❌ (B) 25% 大致是原發性收縮的量，未計入癒合期的次發性收縮。\n❌ (D) 75% 則過度高估，若真如此移植手術幾乎不可行。\n📚 出處：Newman and Carranza's Clinical Periodontology, 13th ed.（Free gingival graft：shrinkage）。"
+   "exp": "✅ (C) 游離牙齦移植體放在骨膜上時，總收縮量相當可觀（約可達 50%），因此設計時必須刻意把移植體取得比目標尺寸大，才能在癒合後仍有足夠的角化組織寬度。\n❌ (A) 20% 明顯低估了臨床上觀察到的收縮幅度。\n❌ (B) 25% 是移植體直接放在裸露骨面上時的收縮比例，不是放在骨膜上的數值。\n❌ (D) 75% 則過度高估，若真如此移植手術幾乎不可行。\n📚 出處：Newman and Carranza's Clinical Periodontology, 13th ed.（Free gingival graft：shrinkage）。"
   },
   {
    "n": 70,

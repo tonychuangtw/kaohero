@@ -1009,7 +1009,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt3'] = {
     "葉酸（folic acid）"
    ],
    "a": 2,
-   "exp": "✅ (C) 菸鹼酸（niacin，即維生素 B3）可由色胺酸（tryptophan）經 kynurenine 途徑合成，約 60 mg 色胺酸可轉為 1 mg 菸鹼酸，故色胺酸被視為菸鹼酸的前驅物。\n❌ (A) 核黃素（riboflavin，B2）由核黃素合成，無法由色胺酸生成。\n❌ (B) 硫胺素（thiamine，B1）結構含嘧啶與噻唑環，不能由色胺酸合成。\n❌ (D) 葉酸（folic acid）由蝶啶、PABA 及麩胺酸構成，非色胺酸代謝產物。\n📚 出處：臨床生化學／生物化學「色胺酸代謝與菸鹼酸合成」"
+   "exp": "✅ (C) 菸鹼酸（niacin，即維生素 B3）可由色胺酸（tryptophan）經 kynurenine 途徑合成，約 60 mg 色胺酸可轉為 1 mg 菸鹼酸，故色胺酸被視為菸鹼酸的前驅物。\n❌ (A) 核黃素（riboflavin，B2）由植物與微生物以 GTP 及核酮糖-5-磷酸為前驅物合成，人體無法自行合成，也無法由色胺酸生成。\n❌ (B) 硫胺素（thiamine，B1）結構含嘧啶與噻唑環，不能由色胺酸合成。\n❌ (D) 葉酸（folic acid）由蝶啶、PABA 及麩胺酸構成，非色胺酸代謝產物。\n📚 出處：臨床生化學／生物化學「色胺酸代謝與菸鹼酸合成」"
   },
   {
    "n": 72,

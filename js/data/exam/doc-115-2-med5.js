@@ -928,7 +928,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med5'] = {
     "六個月後進行腹部電腦斷層檢查"
    ],
    "a": 1,
-   "exp": "✅ (B) 篩檢原發性醛固酮增多症：偶然發現的腎上腺結節，第一步是評估其「功能性」與「惡性風險」。本例有高血壓合併低血鉀（3.3 mEq/L），高度指向醛固酮腺瘤，應先測醛固酮／腎素活性比值（ARR）篩檢。\n❌ (A) 進行腎上腺切除：在未確認功能性與定位前貿然手術，違反診療順序；且 1.5 公分的無功能腺瘤通常不需切除。\n❌ (C) 進行腎上腺切片：腎上腺切片是禁忌級的做法——若病灶為嗜鉻細胞瘤，穿刺可誘發致命的高血壓危象；且切片對腎上腺皮質癌的診斷價值有限。\n❌ (D) 六個月後追蹤電腦斷層：對無功能且影像良性的小病灶才適用；本例已有明確的內分泌線索，不應延遲評估。\n📚 出處：Endocrine Society《Management of Adrenal Incidentalomas》臨床指引；《The Management of Primary Aldosteronism》（2016）；Sabiston《Textbook of Surgery》第 21 版。"
+   "exp": "✅ (B) 篩檢原發性醛固酮增多症：偶然發現的腎上腺結節，第一步是評估其「功能性」與「惡性風險」。本例有高血壓合併低血鉀（3.3 mEq/L），高度指向醛固酮腺瘤，應先測醛固酮／腎素活性比值（ARR）篩檢。\n❌ (A) 進行腎上腺切除：在未確認功能性與定位前貿然手術，違反診療順序；且 1.5 公分的無功能腺瘤通常不需切除。\n❌ (C) 進行腎上腺切片：腎上腺切片是禁忌級的做法——若病灶為嗜鉻細胞瘤，穿刺可誘發致命的高血壓危象；且切片對腎上腺皮質癌的診斷價值有限。\n❌ (D) 六個月後追蹤電腦斷層：對無功能且影像良性的小病灶才適用；本例已有明確的內分泌線索，不應延遲評估。\n📚 出處：European Society of Endocrinology／ENSAT《Management of Adrenal Incidentalomas》臨床指引；Endocrine Society《The Management of Primary Aldosteronism》（2016）；Sabiston《Textbook of Surgery》第 21 版。"
   },
   {
    "n": 66,
@@ -984,7 +984,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med5'] = {
     "在第 6 號與第 11 號染色體的兩個基因座上發現基因變異，這些可能的夜尿症風險基因與睡眠、尿液生成及膀胱功能相關"
    ],
    "a": 3,
-   "exp": "✅ (D) 在第 6 號與第 11 號染色體的兩個基因座上發現基因變異（此敘述錯誤）：夜尿症的連鎖分析所指出的候選基因座主要位於第 12、13 與 22 號染色體（尤以 13q 的 ENUR1 最著名），並非第 6 與第 11 號。\n❌ (A) 成因來自夜間尿量、夜間膀胱容量與睡眠喚醒能力三者的不匹配：正確，這是現行的三因子致病模型。\n❌ (B) 從 6 歲開始建議積極治療，4 歲以前不需過度治療：正確，5 歲以下仍屬正常發展變異，指引建議 6 歲後再積極介入。\n❌ (C) desmopressin 與夜尿警鈴為第一線，且 desmopressin 效果立即、一週無反應即不建議長期使用：正確，這是國際兒童尿控學會的建議。\n📚 出處：International Children's Continence Society《Practical Consensus Guidelines for the Management of Enuresis》；Nelson《Textbook of Pediatrics》第 22 版。"
+   "exp": "✅ (D) 在第 6 號與第 11 號染色體的兩個基因座上發現基因變異（此敘述錯誤）：全基因組關聯研究找到的兩個夜尿症風險基因座位於第 6 號（6q16.2）與第 13 號（13q22.3）染色體，選項錯在把第 13 號寫成第 11 號；其候選基因確實與睡眠、尿液生成及膀胱功能相關。早期家族連鎖分析則另指出第 12、13 與 22 號染色體（尤以 13q 的 ENUR1 最著名）。\n❌ (A) 成因來自夜間尿量、夜間膀胱容量與睡眠喚醒能力三者的不匹配：正確，這是現行的三因子致病模型。\n❌ (B) 從 6 歲開始建議積極治療，4 歲以前不需過度治療：正確，5 歲以下仍屬正常發展變異，指引建議 6 歲後再積極介入。\n❌ (C) desmopressin 與夜尿警鈴為第一線，且 desmopressin 效果立即、一週無反應即不建議長期使用：正確，這是國際兒童尿控學會的建議。\n📚 出處：International Children's Continence Society《Practical Consensus Guidelines for the Management of Enuresis》；Nelson《Textbook of Pediatrics》第 22 版。"
   },
   {
    "n": 70,

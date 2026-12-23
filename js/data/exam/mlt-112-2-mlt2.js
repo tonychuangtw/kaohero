@@ -322,7 +322,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "550×10⁹/L"
    ],
    "a": 2,
-   "exp": "✅ (C) 依 WHO 診斷要件，原發性血小板增多症（ET）需血小板數持續 >450×10⁹/L（即 450×10⁹/L 以上），且需排除其他續發性原因。\n❌ (A) 250×10⁹/L 僅為一般血小板正常上限，不足以作為 ET 診斷門檻。\n❌ (B) 350×10⁹/L 未達 WHO 所訂之 450×10⁹/L 標準。\n❌ (D) 550×10⁹/L 數值過高，非 WHO 診斷要件所訂之下限。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues，Essential thrombocythemia 診斷標準（血小板 ≥450×10⁹/L）。"
+   "exp": "✅ (C) 依 WHO 診斷要件，原發性血小板增多症（ET）需血小板數持續 >450×10⁹/L（即 450×10⁹/L 以上），且需排除其他續發性原因。\n❌ (A) 250×10⁹/L 落在一般血小板正常範圍（約 150～400×10⁹/L）之內，不足以作為 ET 診斷門檻。\n❌ (B) 350×10⁹/L 未達 WHO 所訂之 450×10⁹/L 標準。\n❌ (D) 550×10⁹/L 數值過高，非 WHO 診斷要件所訂之下限。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues，Essential thrombocythemia 診斷標準（血小板 ≥450×10⁹/L）。"
   },
   {
    "n": 23,
@@ -958,7 +958,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "RHCE有12個exon"
    ],
    "a": 0,
-   "exp": "✅ (A) RH 基因座由 RHD 與 RHCE 兩基因組成，兩基因序列高度同源且排列轉譯方向相反（3' 端相對），此敘述正確。\n❌ (B) RHD 基因有 10 個 exon，但 intron 數目並非 10（RHD 有 9 個 intron、10 個 exon）。\n❌ (C) Rh 陽性的人含 RHD 基因，通常伴隨單一 Rhesus box 或 hybrid box 較少；有 Hybrid Rhesus Box 多見於 RHD 缺失（Rh 陰性）者，此敘述錯。\n❌ (D) RHCE 有 10 個 exon，而非 12 個。\n📚 出處：AABB Technical Manual Rh 血型系統章節；RHD/RHCE 基因結構與 Rhesus box。"
+   "exp": "✅ (A) RH 基因座由 RHD 與 RHCE 兩基因組成，兩基因序列高度同源且排列轉譯方向相反（3' 端相對），此敘述正確。\n❌ (B) RHD 基因有 10 個 exon，但 intron 數目並非 10（RHD 有 9 個 intron、10 個 exon）。\n❌ (C) 帶有 RHD 基因的染色體上，RHD 兩側各有一個 Rhesus box（upstream 與 downstream）；Hybrid Rhesus Box 是 RHD 整段缺失時兩者重組而成，多見於 RHD 缺失（Rh 陰性）者，Rh 陽性者只有在另一條染色體為 RHD 缺失（異合子）時才會帶有，並非都伴隨，此敘述錯。\n❌ (D) RHCE 有 10 個 exon，而非 12 個。\n📚 出處：AABB Technical Manual Rh 血型系統章節；RHD/RHCE 基因結構與 Rhesus box。"
   },
   {
    "n": 68,

@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut2'] = {
     "macroglobulin"
    ],
    "a": 1,
-   "exp": "✅ (B) 銅在肝臟合成血漿蛋白ceruloplasmin（藍胞漿素）後運送至各組織，故選B。\n❌ (A) transferrin運送鐵，非銅。\n❌ (C) albumin主要運送脂肪酸、膽紅素與部分藥物，不是銅的主要攜帶蛋白。\n❌ (D) macroglobulin（如α2-macroglobulin）主要結合並運送鋅等，與銅運送無關。\n📚 出處：Gropper《Advanced Nutrition and Human Metabolism》微量礦物質：銅的代謝與運輸章節。"
+   "exp": "✅ (B) 銅在肝臟合成血漿蛋白ceruloplasmin（藍胞漿素）後運送至各組織，故選B。\n❌ (A) transferrin運送鐵，非銅。\n❌ (C) albumin主要運送脂肪酸、膽紅素與部分藥物，不是銅的主要攜帶蛋白。\n❌ (D) macroglobulin（如α2-macroglobulin）可結合鋅與少量的銅，但不是肝臟銅送往各組織的主要攜帶蛋白。\n📚 出處：Gropper《Advanced Nutrition and Human Metabolism》微量礦物質：銅的代謝與運輸章節。"
   },
   {
    "n": 43,

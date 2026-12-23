@@ -392,7 +392,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent6'] = {
     "唇側阻生犬齒"
    ],
    "a": 0,
-   "exp": "✅ (A) 水平阻生的犬齒牙冠已經橫躺、牽引路徑最長又常壓迫鄰牙牙根，治療時間長、牙根吸收與失敗的風險最高，因此最不建議以矯正牽引處理。\n❌ (B) 垂直阻生的犬齒牽引路徑最短，預後最好。\n❌ (C) 腭（舌）側阻生雖需手術暴露，但骨質較疏鬆、空間充足，牽引成功率高。\n❌ (D) 唇側阻生多與空間不足有關，取得空間後也可順利牽引。\n📚 出處：Proffit, Contemporary Orthodontics, 6th ed.（Management of impacted canines：prognosis）。"
+   "exp": "✅ (A) 水平阻生的犬齒牙冠已經橫躺、牽引路徑最長又常壓迫鄰牙牙根，治療時間長、牙根吸收與失敗的風險最高，因此最不建議以矯正牽引處理。\n❌ (B) 垂直阻生的犬齒牽引路徑最短，預後最好。\n❌ (C) 腭（舌）側的皮質骨與黏膜較厚，阻生犬齒不易自行萌出而需手術暴露，但牙弓空間多半充足，暴露後牽引成功率高。\n❌ (D) 唇側阻生多與空間不足有關，取得空間後也可順利牽引。\n📚 出處：Proffit, Contemporary Orthodontics, 6th ed.（Management of impacted canines：prognosis）。"
   },
   {
    "n": 28,

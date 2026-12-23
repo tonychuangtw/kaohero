@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut5'] = {
     "評估與監測食物反式脂肪酸含量以及族群攝取量"
    ],
    "a": 2,
-   "exp": "✅ (C) WHO 的 REPLACE 行動包含 R（檢視）、E（推廣）、P（立法）、L（評估）、A（倡議）、C（監測），「政府機關及學校餐點優先實施」並不在其六大行動中。\n❌ (A) 透過法規排除反式脂肪酸屬「P（legislate/立法）」行動。\n❌ (B) 推廣以更健康油脂取代屬「R（review 檢視與推廣替代）」相關行動。\n❌ (D) 評估與監測反式脂肪酸含量及族群攝取量屬「C（monitor and evaluate 監測與評估）」。\n📚 出處：世界衛生組織 REPLACE Trans-Fat 行動計畫（六大行動 R、E、P、L、A、C）"
+   "exp": "✅ (C) WHO 的 REPLACE 行動包含 RE（Review，檢視反式脂肪來源）、P（Promote，推廣以更健康油脂取代）、L（Legislate，立法排除）、A（Assess，評估與監測）、C（Create awareness，提升認知）、E（Enforce，強制執行），「政府機關及學校餐點優先實施」並不在其六大行動中。\n❌ (A) 透過法規排除反式脂肪酸屬「L（Legislate，立法）」行動。\n❌ (B) 推廣以更健康油脂取代屬「P（Promote，推廣）」行動。\n❌ (D) 評估與監測反式脂肪酸含量及族群攝取量屬「A（Assess，評估與監測）」行動。\n📚 出處：世界衛生組織 REPLACE Trans-Fat 行動計畫（六大行動 RE、P、L、A、C、E）"
   },
   {
    "n": 36,

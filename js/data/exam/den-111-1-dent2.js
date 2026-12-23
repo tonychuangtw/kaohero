@@ -860,7 +860,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
     "RNA"
    ],
    "a": 2,
-   "exp": "✅ (C) 抗原 I/II 家族的表面蛋白是輕型鏈球菌群黏附到牙面獲得性薄膜的主要黏附素——它同時也是轉糖鏈球菌的重要毒力因子與疫苗研究的標的。\n❌ (A) Fap1 是血鏈球菌用來黏附血小板的黏附素。\n❌ (B) CshA 是另一類表面纖維蛋白，不是主要角色。\n❌ (D) 核糖核酸不參與細菌的黏附。\n📚 出處：Newman & Carranza's Clinical Periodontology, 13th ed.（Bacterial adherence）。"
+   "exp": "✅ (C) 抗原 I/II 家族的表面蛋白是輕型鏈球菌群黏附到牙面獲得性薄膜的主要黏附素——它同時也是轉糖鏈球菌的重要毒力因子與疫苗研究的標的。\n❌ (A) Fap1 是副血鏈球菌（S. parasanguinis）的菌毛相關黏附素，雖與該菌的黏附有關，但不是整個輕型鏈球菌群共有的主要黏附素。\n❌ (B) CshA 是另一類表面纖維蛋白，不是主要角色。\n❌ (D) 核糖核酸不參與細菌的黏附。\n📚 出處：Newman & Carranza's Clinical Periodontology, 13th ed.（Bacterial adherence）。"
   },
   {
    "n": 61,

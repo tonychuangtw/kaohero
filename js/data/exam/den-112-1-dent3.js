@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent3'] = {
     "跟埋入植型（submerged）比較起來，非埋入植型（nonsubmerged）不會有植牙第一年之bone remodeling"
    ],
    "a": 2,
-   "exp": "✅ (C) 依 Albrektsson 的成功標準，植體在第一年受力後的年平均骨嵴喪失應控制在極小的範圍（每年約 0.1 mm 以內）——這也是判定植體長期成功與否最重要的影像指標。\n❌ (A) 皮質骨緻密，骨與植體接觸率明顯高於鬆質骨。\n❌ (B) 第一年的骨改建量因術式與植體設計而異，並非人人都有 2.0 mm。\n❌ (D) 非埋入式植體同樣會有第一年的骨改建，只是位置與程度不同。\n📚 出處：Albrektsson et al.；Misch, Contemporary Implant Dentistry, 4th ed.。"
+   "exp": "✅ (C) 成功的植體在第一年受力後，骨嵴高度趨於穩定，之後的年平均骨嵴喪失預期小於 0.1 mm；Albrektsson 的成功標準則把門檻訂為第一年之後每年小於 0.2 mm——這也是判定植體長期成功與否最重要的影像指標。\n❌ (A) 皮質骨緻密，骨與植體接觸率明顯高於鬆質骨。\n❌ (B) 第一年的骨改建量因術式與植體設計而異，並非人人都有 2.0 mm。\n❌ (D) 非埋入式植體同樣會有第一年的骨改建，只是位置與程度不同。\n📚 出處：Albrektsson et al.；Misch, Contemporary Implant Dentistry, 4th ed.。"
   },
   {
    "n": 79,

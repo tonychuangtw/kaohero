@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt5'] = {
     "c.1388G＞A"
    ],
    "a": 2,
-   "exp": "✅ (C) 臺灣客家人最常見的 G6PD 缺乏症變異型為 G6PD Taiwan-Hakka，其核苷酸改變為 c.1376G＞T。\n❌ (A) c.95A＞G 為 G6PD 其他變異型（如 G6PD Taiwan-Hakka 以外的變異）。\n❌ (B) c.493A＞G 屬其他 G6PD 變異型。\n❌ (D) c.1388G＞A 常見於 G6PD 中國人變異型（G6PD Canton），非臺灣客家型。\n📚 出處：G6PD 缺乏症分子診斷（臺灣常見 G6PD 基因變異型 c.1376G＞T）"
+   "exp": "✅ (C) 臺灣客家人最常見的 G6PD 缺乏症變異型為 G6PD Taiwan-Hakka，其核苷酸改變為 c.1376G＞T。\n❌ (A) c.95A＞G 為 G6PD 其他變異型（如 G6PD Taiwan-Hakka 以外的變異）。\n❌ (B) c.493A＞G 屬其他 G6PD 變異型。\n❌ (D) c.1388G＞A 為 G6PD Kaiping（開平）變異型，非臺灣客家型；G6PD Canton 則與臺灣客家型同為 c.1376G＞T。\n📚 出處：G6PD 缺乏症分子診斷（臺灣常見 G6PD 基因變異型 c.1376G＞T）"
   },
   {
    "n": 73,

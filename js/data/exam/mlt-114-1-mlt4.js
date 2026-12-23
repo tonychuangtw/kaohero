@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt4'] = {
     "通常定量病毒的準確度低於即時聚合酶鏈反應（real-time PCR）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：digital PCR 將檢體稀釋分割成大量微滴或微孔，依卜瓦松分布（Poisson distribution）由陽性反應比例推算原始模板數，達到絕對定量，敘述正確。\n❌ (A) 比較標準曲線是 real-time PCR 相對定量的做法，非 digital PCR。\n❌ (B) 電泳片段強度定量為半定量、靈敏度低，非 digital PCR 原理。\n❌ (D) digital PCR 不需標準曲線、重複性佳，準確度通常不低於 real-time PCR。\n📚 出處：Molecular Diagnostics 核酸定量技術章節；digital PCR 與 Poisson 分布定量原理。"
+   "exp": "✅ (C) 說明：digital PCR 將檢體稀釋分割成大量微滴或微孔，依卜瓦松分布（Poisson distribution）由陽性反應比例推算原始模板數，達到絕對定量，敘述正確。\n❌ (A) 以已知濃度標準品的標準曲線換算病毒核酸量，是 real-time PCR 定量的做法，非 digital PCR。\n❌ (B) 電泳片段強度定量為半定量、靈敏度低，非 digital PCR 原理。\n❌ (D) digital PCR 不需標準曲線、重複性佳，準確度通常不低於 real-time PCR。\n📚 出處：Molecular Diagnostics 核酸定量技術章節；digital PCR 與 Poisson 分布定量原理。"
   },
   {
    "n": 53,
@@ -1050,7 +1050,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt4'] = {
     "造成的出血熱，目前以支持性療法為主"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：伊波拉病毒感染造成伊波拉出血熱，目前無廣泛核准之特效抗病毒藥，治療以支持性療法（輸液、電解質、器官支持）為主。\n❌ (A) 伊波拉病毒分離須在最高防護等級 BSL-4 實驗室進行，非 BSL-3。\n❌ (B) 伊波拉病毒自然宿主一般認為是果蝠，而非高等靈長類（靈長類為偶然宿主）。\n❌ (C) 傳播途徑為直接接觸感染者體液或組織，蚊子非傳播媒介。\n📚 出處：Fields Virology Filoviridae 章節；疾管署伊波拉病毒感染防治資料。"
+   "exp": "✅ (D) 說明：伊波拉病毒感染造成伊波拉出血熱，治療以支持性療法（輸液、電解質、器官支持）為主；美國 FDA 於 2020 年核准的單株抗體藥物（Inmazeb、Ebanga）僅適用於薩伊伊波拉病毒。\n❌ (A) 伊波拉病毒分離須在最高防護等級 BSL-4 實驗室進行，非 BSL-3。\n❌ (B) 伊波拉病毒自然宿主一般認為是果蝠，而非高等靈長類（靈長類為偶然宿主）。\n❌ (C) 傳播途徑為直接接觸感染者體液或組織，蚊子非傳播媒介。\n📚 出處：Fields Virology Filoviridae 章節；疾管署伊波拉病毒感染防治資料。"
   },
   {
    "n": 75,

@@ -112,7 +112,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent2'] = {
     "類黏膜類天疱瘡反應（mucosal pemphigoid-like eruptions）"
    ],
    "a": 0,
-   "exp": "✅ (A) 藥物引起的苔癬樣反應在免疫螢光下，除了基底膜區有纖維蛋白原沉積外，還常見沿基底膜排列成串的球形 IgG 沉積（膠樣體），呈現所謂的「珍珠串」型態。\n❌ (B) 狼瘡樣反應的特徵是基底膜區顆粒狀免疫沉積（狼瘡帶），不是成串的球形。\n❌ (C) 天疱瘡樣反應是上皮細胞與細胞之間的魚網狀（chicken-wire）IgG 沉積。\n❌ (D) 黏膜類天疱瘡樣反應是基底膜區連續的線狀 IgG／C3 沉積。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Lichenoid drug reactions、Immunofluorescence patterns）。"
+   "exp": "✅ (A) 藥物引起的苔癬樣反應，患者血清中可有對抗基底細胞細胞質的循環 IgG 抗體（basal cell cytoplasmic antibody）；以間接免疫螢光檢查時，沿基底細胞層出現一圈圈環狀螢光、成串排列，呈現所謂的「珍珠串」型態。\n❌ (B) 狼瘡樣反應的特徵是基底膜區顆粒狀免疫沉積（狼瘡帶），不是成串的球形。\n❌ (C) 天疱瘡樣反應是上皮細胞與細胞之間的魚網狀（chicken-wire）IgG 沉積。\n❌ (D) 黏膜類天疱瘡樣反應是基底膜區連續的線狀 IgG／C3 沉積。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Lichenoid drug reactions、Immunofluorescence patterns）。"
   },
   {
    "n": 8,
