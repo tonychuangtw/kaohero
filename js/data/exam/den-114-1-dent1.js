@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent1'] = {
     "舌側牙根"
    ],
    "a": 0,
-   "exp": "✅ (A) 下顎第一恆大臼齒有近心與遠心兩根，其中近心根較寬、頰舌向較扁，常含兩個根管，是兩根中比較寬大的一根。\n❌ (B) 遠心根較窄較圓，多為單一根管。\n❌ (C) 下顎大臼齒的牙根是近遠心排列，沒有所謂的頰側根。\n❌ (D) 同理也沒有舌側根，那是上顎大臼齒的分法。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Ch.9（Mandibular first molar：root morphology）。"
+   "exp": "✅ (A) 下顎第一恆大臼齒有近心與遠心兩根，其中近心根頰舌向較寬、近遠心向較扁，常含兩個根管，是兩根中比較寬大的一根。\n❌ (B) 遠心根較窄較圓，多為單一根管。\n❌ (C) 下顎大臼齒的牙根是近遠心排列，沒有所謂的頰側根。\n❌ (D) 同理也沒有舌側根，那是上顎大臼齒的分法。\n📚 出處：Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Ch.9（Mandibular first molar：root morphology）。"
   },
   {
    "n": 42,

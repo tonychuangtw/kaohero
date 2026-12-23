@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "2,3-DPG"
    ],
    "a": 1,
-   "exp": "✅ (B) 紅血球 hexose monophosphate shunt（pentose phosphate pathway）中 glucose-6-phosphate dehydrogenase 產生 NADPH，用於維持 glutathione 還原態，故選 B。\n❌ (A) NADH 主要由糖解途徑的乳酸去氫酶反應產生。\n❌ (C) ATP 主要由 Embden-Meyerhof 糖解途徑產生，非 HMP shunt。\n❌ (D) 2,3-DPG 是糖解途徑 Rapoport-Luebering 分支的產物。\n📚 出處：Hoffman Hematology 紅血球代謝章節；HMP shunt 產生 NADPH 之抗氧化功能。"
+   "exp": "✅ (B) 紅血球 hexose monophosphate shunt（pentose phosphate pathway）中 glucose-6-phosphate dehydrogenase 產生 NADPH，用於維持 glutathione 還原態，故選 B。\n❌ (A) NADH 主要由糖解途徑的 glyceraldehyde-3-phosphate dehydrogenase（GAPDH）反應產生。\n❌ (C) ATP 主要由 Embden-Meyerhof 糖解途徑產生，非 HMP shunt。\n❌ (D) 2,3-DPG 是糖解途徑 Rapoport-Luebering 分支的產物。\n📚 出處：Hoffman Hematology 紅血球代謝章節；HMP shunt 產生 NADPH 之抗氧化功能。"
   },
   {
    "n": 12,
@@ -732,7 +732,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "①原發性血小板過多症，②再生不良性貧血，③正常對照組"
    ],
    "a": 0,
-   "exp": "✅ (A) TPO 由肝臟持續製造，與血小板數呈負相關：再生不良性貧血血小板極低→TPO 最高；原發性血小板過多症血小板多→TPO 較低（可能近正常或偏低）；正常對照組居中。圖示①②③排列即正常對照、再生不良性貧血、原發性血小板過多症。\n❌ (B) 將原發性血小板過多症與再生不良性貧血的 TPO 高低對調，與血小板數負相關原則相反。\n❌ (C) 將原發性血小板過多症置於最低並不合理，其 TPO 不會最低於正常組之下如此排列。\n❌ (D) 將原發性血小板過多症排於最高、正常組最低，完全背離 TPO 與血小板數負相關。\n📚 出處：Wintrobe's Clinical Hematology 血小板生成與 TPO 調控章節。",
+   "exp": "✅ (A) TPO 由肝臟持續製造，與血小板數呈負相關：再生不良性貧血血小板極低→TPO 最高；原發性血小板過多症血小板多→TPO 較低（可能近正常或偏低）；正常對照組居中。圖示①②③排列即正常對照、再生不良性貧血、原發性血小板過多症。\n❌ (B) 將原發性血小板過多症與再生不良性貧血的 TPO 高低對調，與血小板數負相關原則相反。\n❌ (C) 將正常對照組排為最高（②）、再生不良性貧血排為最低（③）並不合理，再生不良性貧血血小板極低，TPO 應為三組中最高。\n❌ (D) 再生不良性貧血最高（②）雖合理，但將正常對照組排為最低（③）、原發性血小板過多症居中（①），兩者高低顛倒。\n📚 出處：Wintrobe's Clinical Hematology 血小板生成與 TPO 調控章節。",
    "fig": "img/q/114020_308_0501_51.webp"
   },
   {
@@ -946,7 +946,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "LE 基因產物不可作用到第二型前驅物質"
    ],
    "a": 2,
-   "exp": "✅ (C) 紅血球本身不合成 Lewis 抗原，Lewis 抗原由組織細胞合成後分泌至血漿，再吸附到紅血球膜上，故正確。\n❌ (A) LE（FUT3）基因產物是 α-1,3/1,4-fucosyltransferase，將岩藻醣轉移到第一型前驅物質，而非半乳醣。\n❌ (B) Lec 抗原是未經 LE 基因修飾的第一型前驅物質，非 LE 基因產物所製造。\n❌ (D) LE 基因產物作用於第一型前驅物質，本就不能作用於第二型，此敘述雖為真但非本題重點，且與(C)相比較不完整。\n📚 出處：AABB Technical Manual Lewis 血型系統章節；FUT3、第一型前驅物質、血漿吸附。"
+   "exp": "✅ (C) 紅血球本身不合成 Lewis 抗原，Lewis 抗原由組織細胞合成後分泌至血漿，再吸附到紅血球膜上，故正確。\n❌ (A) LE（FUT3）基因產物是 α-1,3/1,4-fucosyltransferase，將岩藻醣轉移到第一型前驅物質，而非半乳醣。\n❌ (B) Lec 抗原是未經 LE 基因修飾的第一型前驅物質，非 LE 基因產物所製造。\n❌ (D) LE 基因產物除以 α-1,4 活性作用於第一型前驅物質外，也具 α-1,3 活性，可作用於第二型鏈形成 Leˣ、Leʸ，故「不可作用到第二型」錯誤。\n📚 出處：AABB Technical Manual Lewis 血型系統章節；FUT3、第一型前驅物質、血漿吸附。"
   },
   {
    "n": 67,
@@ -1045,7 +1045,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "Anti-Jkᵃ"
    ],
    "a": 1,
-   "exp": "✅ (B) Anti-Fya 為臨床上具意義的溫型抗體，會造成溶血性輸血反應；Duffy 抗原會被 ficin 等蛋白酶破壞，故不與處理過紅血球反應。\n❌ (A) Anti-Da 屬低頻抗原抗體，臨床意義有限，且非典型蛋白酶敏感溫型抗體。\n❌ (C) Anti-M 多為低溫抗體，且 MN 抗原對 ficin 之反應與 Duffy 不同，非本題答案。\n❌ (D) Anti-Jka 雖為溫型抗體，但 Kidd 抗原對 ficin 處理具部分抵抗，與 Duffy 不同。\n📚 出處：AABB Technical Manual 抗體特性章節；Duffy 抗原 ficin 敏感、enzyme-treated RBC。"
+   "exp": "✅ (B) Anti-Fya 為臨床上具意義的溫型抗體，會造成溶血性輸血反應；Duffy 抗原會被 ficin 等蛋白酶破壞，故不與處理過紅血球反應。\n❌ (A) Anti-D 是臨床上極有意義的溫型抗體，但 Rh 抗原不被 ficin 破壞，經 ficin 處理後反應反而增強。\n❌ (C) M 抗原雖也會被 ficin 破壞，但 anti-M 多為低溫抗體，通常不具臨床意義，不符「臨床上有意義的溫型抗體」。\n❌ (D) Anti-Jka 雖為臨床上有意義的溫型抗體，但 Kidd 抗原不被 ficin 破壞，經 ficin 處理後反應反而增強。\n📚 出處：AABB Technical Manual 抗體特性章節；Duffy 抗原 ficin 敏感、enzyme-treated RBC。"
   },
   {
    "n": 74,
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "亞孟買 B 型"
    ],
    "a": 3,
-   "exp": "✅ (D) 患者紅血球與 anti-A、anti-B 皆不凝集（似 O 型），但血清與 A、O 細胞皆有 1 價凝集（暗示抗 H 活性），且唾液有 B 物質，符合亞孟買 B 型（para-Bombay B），因 H 抗原極少致 red cell typing 似 O 型。\n❌ (A) 孟買 A 型唾液應含 A 物質，與題幹（B 物質）不符，且 red cell typing 不符。\n❌ (B) 孟買 B 型完全無 H 抗原，血清抗 H 效價通常較高，與 1 價弱凝集及唾液 B 物質型態不完全相符。\n❌ (C) 亞孟買 A 型唾液應有 A 物質，與題幹 B 物質不符。\n📚 出處：AABB Technical Manual H 血型系統章節；para-Bombay 表現型、抗 H 反應。"
+   "exp": "✅ (D) 患者紅血球與 anti-A、anti-B 皆不凝集（似 O 型），但血清與 A、O 細胞皆有 1 價凝集（暗示抗 H 活性），且唾液有 B 物質，符合亞孟買 B 型（para-Bombay B），因 H 抗原極少致 red cell typing 似 O 型。\n❌ (A) 孟買型（hh、sese）缺乏 H 前驅物，即使帶有 A 基因，唾液中也不會有 A、B、H 物質，與題幹唾液含 B 物質不符。\n❌ (B) 孟買 B 型完全無 H 抗原，唾液中也不會有 B 物質，且血清抗 H 效價通常較高，與 1 價弱凝集及唾液含 B 物質不符。\n❌ (C) 亞孟買 A 型唾液應有 A 物質，與題幹 B 物質不符。\n📚 出處：AABB Technical Manual H 血型系統章節；para-Bombay 表現型、抗 H 反應。"
   },
   {
    "n": 79,

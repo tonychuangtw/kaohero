@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt4'] = {
     "C4-binding protein及decay-accelerating factor都是透過取代C4b2a中的C2a分子來調控補體之活化"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：C4-binding protein（C4BP）與 decay-accelerating factor（DAF, CD55）皆能加速 C3 轉化酶中 C4b2a 複合體的解離（取代／解離 C2a），屬 C3 轉化酶層級的調控，敘述正確。\n❌ (A) 補體調控蛋白的功能不限於調節速度與程度，尚包括保護自體細胞免受補體攻擊、避免過度活化造成損傷，敘述不完整。\n❌ (B) C4-binding protein 為游離型，但 C1 inhibitor 與 decay-accelerating factor 屬膜結合型或與細胞表面相關，分類錯誤。\n❌ (C) Protectin（CD59）與 CRIg 為膜結合型，但 carboxypeptidase N 為游離型血漿酵素，分類錯誤。\n📚 出處：Janeway's Immunobiology 第 2 章補體系統（C4BP、DAF/CD55 對 C3 轉化酶之調控）。"
+   "exp": "✅ (D) 說明：C4-binding protein（C4BP）與 decay-accelerating factor（DAF, CD55）皆能加速 C3 轉化酶中 C4b2a 複合體的解離（取代／解離 C2a），屬 C3 轉化酶層級的調控，敘述正確。\n❌ (A) 補體調控蛋白的功能不限於調節速度與程度，尚包括保護自體細胞免受補體攻擊、避免過度活化造成損傷，敘述不完整。\n❌ (B) C1 inhibitor 與 C4-binding protein 為血漿中的游離型調控蛋白，但 decay-accelerating factor（CD55）是以 GPI 錨定於細胞膜的膜結合型，分類錯誤。\n❌ (C) Protectin（CD59）與 CRIg 為膜結合型，但 carboxypeptidase N 為游離型血漿酵素，分類錯誤。\n📚 出處：Janeway's Immunobiology 第 2 章補體系統（C4BP、DAF/CD55 對 C3 轉化酶之調控）。"
   },
   {
    "n": 8,
@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt4'] = {
     "IL-4 receptor"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：鎳離子可與Toll-like receptor-4（TLR4）上的組胺酸殘基結合，直接活化TLR4訊息路徑，刺激先天免疫與發炎反應，是非過敏性接觸性皮膚炎（鎳過敏）的重要機制。\n❌ (A) B cell receptor辨識抗原為特異性結合，鎳並非經由BCR的組胺酸刺激B細胞。\n❌ (B) T cell receptor辨識MHC-抗原胜肽複合物，鎳雖可修飾胜肽而活化T細胞，但題目所問之直接組胺酸結合受體為TLR4。\n❌ (D) IL-4 receptor為細胞激素受體，與鎳誘發之先天發炎反應無直接關聯。\n📚 出處：Janeway's Immunobiology 先天免疫章節（TLR4與鎳離子活化）；Robbins Basic Pathology 鎳接觸性過敏之先天免疫機轉。"
+   "exp": "✅ (C) 說明：鎳離子可與Toll-like receptor-4（TLR4）上的組胺酸殘基結合，直接活化TLR4訊息路徑，刺激先天免疫與發炎反應，是過敏性接觸性皮膚炎（鎳過敏）的重要機制。\n❌ (A) B cell receptor辨識抗原為特異性結合，鎳並非經由BCR的組胺酸刺激B細胞。\n❌ (B) T cell receptor辨識MHC-抗原胜肽複合物，鎳雖可修飾胜肽而活化T細胞，但題目所問之直接組胺酸結合受體為TLR4。\n❌ (D) IL-4 receptor為細胞激素受體，與鎳誘發之先天發炎反應無直接關聯。\n📚 出處：Janeway's Immunobiology 先天免疫章節（TLR4與鎳離子活化）；Robbins Basic Pathology 鎳接觸性過敏之先天免疫機轉。"
   },
   {
    "n": 23,
@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt4'] = {
     "loop-mediated isothermal amplification（LAMP） 需要共2種引子對，即外引子對與內引子對，來進行反應"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：NASBA 以 T7 RNA polymerase 在恆溫下擴增 RNA，屬等溫核酸擴增法，敘述正確。\n❌ (B) NASBA 以 RNA 為模板，特別適合偵測 RNA 病毒，故「較少用於 RNA 病毒」錯誤。\n❌ (C) SDA 設計較複雜，且多重偵測能力有限，敘述不當。\n❌ (D) LAMP 需 4 條（兩對）引子（內、外引子對），非只有兩對中的「2 種引子對」敘述錯誤。\n📚 出處：Molecular Diagnostics 等溫擴增技術章節；Notomi et al., LAMP 原始文獻與 NASBA 原理。"
+   "exp": "✅ (A) 說明：NASBA 以 T7 RNA polymerase 在恆溫下擴增 RNA，屬等溫核酸擴增法，敘述正確。\n❌ (B) NASBA 以 RNA 為模板，特別適合偵測 RNA 病毒，故「較少用於 RNA 病毒」錯誤。\n❌ (C) SDA 設計較複雜，且多重偵測能力有限，敘述不當。\n❌ (D) LAMP 的基本引子為外引子對（F3/B3）與內引子對（FIP/BIP），但實務上常再加一對環狀引子（loop primers，LF/LB）加速反應，共用 4～6 條引子，故「共 2 種引子對」的說法不夠完整，不如 (A) 適當。\n📚 出處：Molecular Diagnostics 等溫擴增技術章節；Notomi et al., LAMP 原始文獻與 NASBA 原理。"
   },
   {
    "n": 47,
@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt4'] = {
     "目前已有產品應用此技術於病毒檢測"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：LAMP 需 4 條引子（兩對：內引子對 FIP/BIP 與外引子對 F3/B3），敘述「只需兩對具專一性引子」並不精確，最不適當。\n❌ (A) LAMP 主要使用一種具有鏈置換活性的 DNA polymerase（如 Bst）。\n❌ (C) LAMP 結合螢光可發展為 Q-LAMP 定量檢測。\n❌ (D) 已有商業化 LAMP 產品應用於病毒檢測（如流感、結核）。\n📚 出處：Notomi et al., Nucleic Acids Res 2000 LAMP 原始論文；Molecular Diagnostics 等溫擴增章節。"
+   "exp": "✅ (B) 說明：LAMP 的基本引子為內引子對（FIP/BIP）與外引子對（F3/B3），但用於快速診斷時常再加一對環狀引子（loop primers，LF/LB）以加速反應、提高靈敏度，共可用到三對 6 條引子，故「只需要兩對」最不適當。\n❌ (A) LAMP 主要使用一種具有鏈置換活性的 DNA polymerase（如 Bst）。\n❌ (C) LAMP 結合螢光可發展為 Q-LAMP 定量檢測。\n❌ (D) 已有商業化 LAMP 產品應用於病毒檢測（如流感病毒、SARS-CoV-2）。\n📚 出處：Notomi et al., Nucleic Acids Res 2000 LAMP 原始論文；Molecular Diagnostics 等溫擴增章節。"
   },
   {
    "n": 49,
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt4'] = {
     "抗體依賴促進現象（antibody-dependent enhancement, ADE）為造成登革熱重症的一種原因"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：登革病毒基因體為單股正向 RNA，但其複製時產生的是次基因體 RNA，並不產生 26S mRNA（26S mRNA 為黃病毒科中某些病毒如 alphavirus 之特徵），故敘述錯誤。\n❌ (A) 登革病毒主要由埃及斑蚊（Aedes aegypti）叮咬傳播，白線斑蚊亦為媒介，敘述正確。\n❌ (C) C6/36 蚊源細胞株對登革病毒敏感，為實驗室分離與增殖常用細胞，敘述正確。\n❌ (D) 二次感染不同血清型時，非中和抗體可透過 Fc 受體促進病毒進入單核球，造成 ADE 而加重病情，敘述正確。\n📚 出處：Fields Virology Flaviviridae 章節；Murray Medical Microbiology 病毒學篇 Dengue virus。"
+   "exp": "✅ (B) 說明：登革病毒具套膜，基因體為單股正向 RNA，但其蛋白是由全長基因體 RNA 直接轉譯成單一多蛋白（polyprotein）再切割而成，並不產生 26S mRNA（26S 次基因體 mRNA 為披膜病毒科 Togaviridae 之 alphavirus，如屈公病毒的特徵），故敘述錯誤。\n❌ (A) 登革病毒主要由埃及斑蚊（Aedes aegypti）叮咬傳播，白線斑蚊亦為媒介，敘述正確。\n❌ (C) C6/36 蚊源細胞株對登革病毒敏感，為實驗室分離與增殖常用細胞，敘述正確。\n❌ (D) 二次感染不同血清型時，非中和抗體可透過 Fc 受體促進病毒進入單核球，造成 ADE 而加重病情，敘述正確。\n📚 出處：Fields Virology Flaviviridae 章節；Murray Medical Microbiology 病毒學篇 Dengue virus。"
   },
   {
    "n": 74,
@@ -1091,7 +1091,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt4'] = {
     "病毒主要在中樞神經系統大量複製並破壞，不會散播到其它器官或腺體"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：狂犬病毒在中樞神經系統大量複製後，會沿周邊神經逆行散播至唾液腺、皮膚、心臟等器官，故「不會散播到其它器官或腺體」錯誤。\n❌ (A) 感染初期屬潛伏期，病毒尚未大量複製，通常無症狀及免疫反應，敘述正確。\n❌ (B) 可對被感染動物唾液進行 RT-PCR 偵測病毒 RNA，為實驗室診斷方式之一，敘述正確。\n❌ (C) 狂犬病毒侵犯腦幹，可引起恐水症（hydrophobia）及吞嚥困難，為典型症狀，敘述正確。\n📚 出處：Fields Virology Rhabdoviridae 章節；Murray Medical Microbiology 病毒學篇 Rabies virus 致病機轉。"
+   "exp": "✅ (D) 說明：狂犬病毒在中樞神經系統大量複製後，會沿周邊神經離心性散播（centrifugal spread）至唾液腺、皮膚、心臟等器官，故「不會散播到其它器官或腺體」錯誤。\n❌ (A) 感染初期屬潛伏期，病毒尚未大量複製，通常無症狀及免疫反應，敘述正確。\n❌ (B) 可對被感染動物唾液進行 RT-PCR 偵測病毒 RNA，為實驗室診斷方式之一，敘述正確。\n❌ (C) 狂犬病毒侵犯腦幹，可引起恐水症（hydrophobia）及吞嚥困難，為典型症狀，敘述正確。\n📚 出處：Fields Virology Rhabdoviridae 章節；Murray Medical Microbiology 病毒學篇 Rabies virus 致病機轉。"
   },
   {
    "n": 78,

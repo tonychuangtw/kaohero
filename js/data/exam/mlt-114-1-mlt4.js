@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt4'] = {
     "②③⑥"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：HIV-2 的核心抗原為 p26（HIV-1 為 p24）、套膜醣蛋白為 gp34 與 gp140，與 HIV-1 的 p24、gp41、gp120 不同，故答案為②③⑥。\n❌ (A) p24 與 gp41 為 HIV-1 的蛋白，不屬 HIV-2。\n❌ (B) 含 p24 與 gp41 亦為 HIV-1 蛋白，不屬 HIV-2。\n❌ (C) p24 為 HIV-1 核殼蛋白，gp140 則屬 HIV-2，混搭不正確。\n📚 出處：Murray Medical Microbiology HIV 章節（HIV-1 與 HIV-2 蛋白比較）；臨床病毒學檢驗教材。"
+   "exp": "✅ (D) 說明：HIV-2 的核心抗原為 p26（HIV-1 為 p24）、套膜醣蛋白為 gp34 與 gp140，與 HIV-1 的 p24、gp41、gp120 不同，故答案為②③⑥。\n❌ (A) p24 與 gp41 為 HIV-1 的蛋白，不屬 HIV-2。\n❌ (B) p26 雖屬 HIV-2，但 gp41 與 gp120 為 HIV-1 蛋白，不屬 HIV-2。\n❌ (C) p24 為 HIV-1 核殼蛋白，gp140 則屬 HIV-2，混搭不正確。\n📚 出處：Murray Medical Microbiology HIV 章節（HIV-1 與 HIV-2 蛋白比較）；臨床病毒學檢驗教材。"
   },
   {
    "n": 19,
@@ -475,7 +475,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt4'] = {
     "Rapamycin"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Azathioprine 為嘌呤類似物，經代謝後抑制 DNA 核苷酸合成，阻斷 T 細胞增生，故選 A。\n❌ (B) FK506（tacrolimus）抑制 calcineurin，阻斷 IL-2 訊息傳遞，非直接抑制核苷酸合成。\n❌ (C) Cyclosporin A 亦為 calcineurin 抑制劑，機轉同 FK506。\n❌ (D) Rapamycin（sirolimus）抑制 mTOR，阻斷 IL-2 驅動的細胞週期進展，非核苷酸合成抑制。\n📚 出處：Robbins Basic Pathology 移植章節 Immunosuppressive Therapy；Janeway's Immunobiology 免疫抑制藥物（antimetabolites）。"
+   "exp": "✅ (A) 說明：Azathioprine 為嘌呤類似物，經代謝後抑制 DNA 核苷酸合成，阻斷 T 細胞增生，故選 A。\n❌ (B) FK506（tacrolimus）抑制 calcineurin，使 NFAT 無法活化而阻斷 IL-2 基因轉錄，非直接抑制核苷酸合成。\n❌ (C) Cyclosporin A 亦為 calcineurin 抑制劑，機轉同 FK506。\n❌ (D) Rapamycin（sirolimus）抑制 mTOR，阻斷 IL-2 驅動的細胞週期進展，非核苷酸合成抑制。\n📚 出處：Robbins Basic Pathology 移植章節 Immunosuppressive Therapy；Janeway's Immunobiology 免疫抑制藥物（antimetabolites）。"
   },
   {
    "n": 34,
@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt4'] = {
     "B 型肝炎病毒之 cccDNA"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：HBV cccDNA（共價閉合環狀 DNA）位於肝細胞核內，不直接參與病毒複製，現行核苷（酸）類似物僅抑制反轉錄酶、無法清除 cccDNA，故停藥後易復發，是最不易完全清除者。\n❌ (A) SARS-CoV-2 為正單股 RNA 病毒，其「負向 RNA」為複製中間產物，抗病毒藥物或免疫清除後可消失，非最難清除。\n❌ (B) HCV 為正單股 RNA 病毒，DAAs 可達 90% 以上持續病毒學反應，病毒 RNA 可被清除。\n❌ (C) 猴痘病毒為雙股 DNA 病毒，急性感染後多可被免疫系統清除，無核內持久型 cccDNA。\n📚 出處：Knipe Fields Virology 第 7 章 Hepadnaviridae；Lok 等 AASLD HBV 治療指引（cccDNA 持續存在與停藥復發）。"
+   "exp": "✅ (D) 說明：HBV cccDNA（共價閉合環狀 DNA）位於肝細胞核內，是轉錄 pregenomic RNA 與各種病毒 mRNA 的模板，現行核苷（酸）類似物僅抑制反轉錄酶、無法清除 cccDNA，故停藥後易復發，是最不易完全清除者。\n❌ (A) SARS-CoV-2 為正單股 RNA 病毒，其「負向 RNA」為複製中間產物，抗病毒藥物或免疫清除後可消失，非最難清除。\n❌ (B) HCV 為正單股 RNA 病毒，DAAs 可達 90% 以上持續病毒學反應，病毒 RNA 可被清除。\n❌ (C) 猴痘病毒為雙股 DNA 病毒，急性感染後多可被免疫系統清除，無核內持久型 cccDNA。\n📚 出處：Knipe Fields Virology 第 7 章 Hepadnaviridae；Lok 等 AASLD HBV 治療指引（cccDNA 持續存在與停藥復發）。"
   },
   {
    "n": 43,
@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt4'] = {
     "1.5×10⁶"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：三重复平均溶斑數＝(20+25+27)/3＝24；稀釋度 10^4，接種 0.2 mL，故效價＝24×10^4/0.2＝1.2×10^6 pfu/mL，換算為 1.2×10 之形式需對照選項，本題選項以 1.2×10^6 為答案表示。\n❌ (B) 1.2×10^5 未正確除以接種體積 0.2 mL。\n❌ (C) 1.5×10^5 使用錯誤平均數（如取 25）且未除以 0.2 mL。\n❌ (D) 1.5×10^6 使用錯誤平均數，三重复平均為 24 而非 30。\n📚 出處：病毒學實驗講義 plaque assay 效價計算公式：PFU/mL＝平均斑數×稀釋倍數／接種體積。"
+   "exp": "✅ (A) 說明：三重複平均溶斑數＝(20+25+27)/3＝24；稀釋度 10^4，接種 0.2 mL，故效價＝24×10^4/0.2＝1.2×10^6 pfu/mL。\n❌ (B) 1.2×10^5 比正確值少 10 倍，等於把稀釋倍數少算一個次方。\n❌ (C) 1.5×10^5 回推平均溶斑數為 1.5×10^5×0.2/10^4＝3，與實測平均 24 不符。\n❌ (D) 1.5×10^6 使用錯誤平均數，三重複平均為 24 而非 30。\n📚 出處：病毒學實驗講義 plaque assay 效價計算公式：PFU/mL＝平均斑數×稀釋倍數／接種體積。"
   },
   {
    "n": 46,
@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt4'] = {
     "感染 SFTSV 也可能出現肝指數上升及器官衰竭等症狀"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：SFTSV 基因體為三段負向單股 RNA（L、M、S），但以 ambisense 方式可各段編碼多個蛋白（如 L 段編碼 RNA 聚合酶、M 段編碼 Gn/Gc、S 段編碼 N 與 NSs），非每段只編碼一個蛋白，故本項錯誤。\n❌ (A) SFTSV 主要經蜱（tick，如長角血蜱）叮咬傳播，山區活動避免蜱蟲叮咬可預防，敘述正確。\n❌ (B) SFTSV 為有外套膜、三段負向單股 RNA 的 bunyavirus，敘述正確。\n❌ (D) 感染可致發燒、血小板低下、肝功能上升甚至多重器官衰竭，敘述正確。\n📚 出處：Fields Virology Bunyaviridae/Phlebovirus 章節；疾管署發熱伴血小板減少綜合症資料。"
+   "exp": "✅ (C) 說明：SFTSV 基因體為三段單股 RNA（L、M、S），L 段只編碼 RNA 聚合酶，M 段編碼的前驅蛋白切割成 Gn 與 Gc，S 段以 ambisense 方式編碼 N 與 NSs 兩種蛋白，並非每段都只編碼一個蛋白，故本項錯誤。\n❌ (A) SFTSV 主要經蜱（tick，如長角血蜱）叮咬傳播，山區活動避免蜱蟲叮咬可預防，敘述正確。\n❌ (B) SFTSV 為有外套膜、三段負向單股 RNA 的 bunyavirus，敘述正確。\n❌ (D) 感染可致發燒、血小板低下、肝功能上升甚至多重器官衰竭，敘述正確。\n📚 出處：Fields Virology Bunyaviridae/Phlebovirus 章節；疾管署發熱伴血小板減少綜合症資料。"
   },
   {
    "n": 68,

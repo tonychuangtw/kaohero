@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent5'] = {
     "①②④"
    ],
    "a": 1,
-   "exp": "✅ (B) 上顎咬合蠟堤的唇側輪廓要照著①牙弓形狀（決定蠟堤的弧度）、③唇支持（決定蠟堤唇側的豐隆度）與④臉部外觀（決定整體協調）來修飾，這三者共同決定病人的側臉與笑容。\n❌ (A) ②牙齒大小是後續選牙時的考量，不是修蠟堤唇側輪廓的依據。\n❌ (C) 漏掉了最基本的牙弓形狀。\n❌ (D) 同樣把牙齒大小誤列進來，並漏掉了臉部外觀。\n📚 出處：Zarb-Bolender, Prosthodontic Treatment for Edentulous Patients, 13th ed.（Contouring the occlusion rim）。"
+   "exp": "✅ (B) 上顎咬合蠟堤的唇側輪廓要照著①牙弓形狀（決定蠟堤的弧度）、③唇支持（決定蠟堤唇側的豐隆度）與④臉部外觀（決定整體協調）來修飾，這三者共同決定病人的側臉與笑容。\n❌ (A) ②牙齒大小是後續選牙時的考量，不是修蠟堤唇側輪廓的依據。\n❌ (C) 漏掉了最基本的牙弓形狀。\n❌ (D) 同樣把牙齒大小誤列進來，並漏掉了唇支持。\n📚 出處：Zarb-Bolender, Prosthodontic Treatment for Edentulous Patients, 13th ed.（Contouring the occlusion rim）。"
   },
   {
    "n": 12,
@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent5'] = {
     "煮聚時溫度上升太快，易在樹脂床較薄處形成細小均勻的孔洞"
    ],
    "a": 3,
-   "exp": "✅ (D) 煮聚時溫度升太快會讓樹脂「較厚」的部位中心溫度超過單體沸點（100.8℃），單體氣化後留下大而不規則的孔洞（收縮性孔隙）；說在薄處形成細小均勻的孔洞方向寫反了。\n❌ (A) 敘述正確：填塞壓力不足會留下大而不規則的空隙。\n❌ (B) 敘述正確：材料量不夠同樣造成大而不規則的孔洞。\n❌ (C) 敘述正確：粉液調拌不當使聚合收縮不均，形成分布較均勻的孔洞。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed., Ch.20（Porosity in denture base resins）。"
+   "exp": "✅ (D) 煮聚時溫度升太快會讓樹脂「較厚」的部位中心溫度超過單體沸點（100.8℃），單體氣化後留下細小的圓形氣孔（氣體性孔隙）；較薄處散熱快、不易過熱，說孔洞易在較薄處形成，部位寫反了。\n❌ (A) 敘述正確：填塞壓力不足會留下大而不規則的空隙。\n❌ (B) 敘述正確：材料量不夠同樣造成大而不規則的孔洞。\n❌ (C) 敘述正確：粉液調拌不當使聚合收縮不均，形成分布較均勻的孔洞。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed., Ch.20（Porosity in denture base resins）。"
   },
   {
    "n": 22,

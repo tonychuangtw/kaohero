@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
     "K/A"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：可發酵葡萄糖、蔗糖與乳糖的腸內菌，在 TSIA 斜面與底部均呈酸性，故為 A/A（斜面酸、底部酸），且可能產氣。\n❌ (B) A/K 表示斜面鹼、底部酸，通常為僅發酵葡萄糖而不發酵乳糖/蔗糖者。\n❌ (C) K/K 表示斜面與底部皆鹼，常見於非發酵菌。\n❌ (D) K/A 表示斜面鹼、底部酸，僅發酵葡萄糖者。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Triple Sugar Iron Agar (TSIA) 判讀原則。"
+   "exp": "✅ (A) 說明：可發酵葡萄糖、蔗糖與乳糖的腸內菌，在 TSIA 斜面與底部均呈酸性，故為 A/A（斜面酸、底部酸），且可能產氣。\n❌ (B) A/K 表示斜面酸、底部鹼，不符腸內菌在 TSIA 的反應模式（底層葡萄糖發酵必先產酸），實務上少見。\n❌ (C) K/K 表示斜面與底部皆鹼，常見於非發酵菌。\n❌ (D) K/A 表示斜面鹼、底部酸，僅發酵葡萄糖者。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Triple Sugar Iron Agar (TSIA) 判讀原則。"
   },
   {
    "n": 28,
@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
     "革蘭氏染色呈現似魚群現象"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Haemophilus influenzae 為球桿菌，革蘭氏染色呈單一或多形性排列，並不呈「似魚群（schooling）」現象，該描述為腦膜炎雙球菌等某些細菌之形態。故 D 最不適當。\n❌ (A) 具莢膜（b 型莢膜為重要致病株），正確。\n❌ (B) 生長需 X factor（hemin），正確。\n❌ (C) 生長需 V factor（NAD），正確。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Haemophilus influenzae 生長需求（X、V factor）與形態章節。"
+   "exp": "✅ (D) 說明：Haemophilus influenzae 為小型多形性球桿菌，革蘭氏染色呈單一、成對或短鏈等多形排列，並不呈「似魚群（school of fish）」現象；魚群狀排列為 Haemophilus ducreyi 的特徵，故 D 最不適當。\n❌ (A) 具莢膜（b 型莢膜為重要致病株），正確。\n❌ (B) 生長需 X factor（hemin），正確。\n❌ (C) 生長需 V factor（NAD），正確。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Haemophilus influenzae 生長需求（X、V factor）與形態章節。"
   },
   {
    "n": 36,
@@ -827,7 +827,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
     "通常於厭氧環境培養 48 小時後判讀"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：broth microdilution 最終接種菌量應為約 10⁵ CFU/mL，題目所述「105 CFU/mL」若指 10⁵ 則正確，但依標準應為 10⁵～10⁶，本題答案為 C 表示其敘述不適當，應為 10⁵ CFU/mL 之正確表示或接種量另有規範。\n❌ (A) agar dilution 以 brucella laked sheep blood agar 進行，正確。\n❌ (B) broth microdilution 以 brucella broth 加 lysed horse blood，正確。\n❌ (D) 厭氧培養 48 小時後判讀，正確。\n📚 出處：CLSI M11 厭氧菌藥敏試驗指引；Murray et al., Manual of Clinical Microbiology, Antimicrobial Susceptibility Testing of Anaerobic Bacteria 章節。"
+   "exp": "✅ (C) 說明：厭氧菌肉湯微量稀釋法（broth microdilution）依 CLSI M11 規定，最終接種菌量約為 1×10⁶ CFU/mL，而非 10⁵ CFU/mL，故此敘述最不適當；10⁵ CFU/mL 為一般需氧菌肉湯微量稀釋法所用濃度，瓊脂稀釋法則為每接種點約 10⁵ CFU。\n❌ (A) agar dilution 以 brucella laked sheep blood agar 進行，正確。\n❌ (B) broth microdilution 以 brucella broth 加 lysed horse blood，正確。\n❌ (D) 厭氧培養 48 小時後判讀，正確。\n📚 出處：CLSI M11 厭氧菌藥敏試驗指引；Murray et al., Manual of Clinical Microbiology, Antimicrobial Susceptibility Testing of Anaerobic Bacteria 章節。"
   },
   {
    "n": 59,
@@ -1094,7 +1094,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
     "Actinomyces israelii／CDC BAP／臼齒狀菌落"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Erysipelothrix rhusiopathiae 在 BAP 上呈細小、α-溶血或非溶血之灰色菌落，不產 H2S 黑色菌落；H2S 黑色菌落為 Salmonella（如 XLD、SS agar）等特徵，故配對最不適當。\n❌ (A) Streptococcus pneumoniae 在 BAP 上呈黏液樣、中央凹陷（draughtsman）菌落，配對正確。\n❌ (B) Corynebacterium diphtheriae 於 Tinsdale agar 上因產 H2S 呈灰黑色菌落，配對正確。\n❌ (D) Actinomyces israelii 於 CDC anaerobic BAP 呈白色粗糙、臼齒狀（molar tooth）菌落，配對正確。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Erysipelothrix rhusiopathiae 菌落型態」及「Corynebacterium diphtheriae Tinsdale agar」。"
+   "exp": "✅ (C) 說明：Erysipelothrix rhusiopathiae 在 BAP 上呈細小、α-溶血或非溶血之灰色菌落，不產 H2S 黑色菌落；H2S 黑色菌落為 Salmonella（如 XLD、SS agar）等特徵，故配對最不適當。\n❌ (A) Streptococcus pneumoniae 在 BAP 上呈黏液樣、中央凹陷（draughtsman）菌落，配對正確。\n❌ (B) Corynebacterium diphtheriae 於 Tinsdale agar 上還原亞碲酸鉀而呈灰黑色菌落，並因 cystinase 分解 cystine 產生 H2S 形成褐色暈環，配對正確。\n❌ (D) Actinomyces israelii 於 CDC anaerobic BAP 呈白色粗糙、臼齒狀（molar tooth）菌落，配對正確。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Erysipelothrix rhusiopathiae 菌落型態」及「Corynebacterium diphtheriae Tinsdale agar」。"
   },
   {
    "n": 78,

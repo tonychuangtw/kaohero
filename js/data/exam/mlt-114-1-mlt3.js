@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt3'] = {
     "glycogen"
    ],
    "a": 2,
-   "exp": "✅ (C) 免疫球蛋白（immunoglobulins, 抗體）由 B 淋巴球分化而來的漿細胞製造，肝臟並不生合成，故選 C。\n❌ (A) 白蛋白由肝臟合成，是評估肝合成功能的重要指標。\n❌ (B) 凝血因子（如 fibrinogen、prothrombin）多由肝臟合成。\n❌ (D) 肝醣（glycogen）由肝臟進行糖質新生與醣解作用合成儲存。\n📚 出處：臨床生化學肝臟功能章節「肝臟合成功能與蛋白質生成」"
+   "exp": "✅ (C) 免疫球蛋白（immunoglobulins, 抗體）由 B 淋巴球分化而來的漿細胞製造，肝臟並不生合成，故選 C。\n❌ (A) 白蛋白由肝臟合成，是評估肝合成功能的重要指標。\n❌ (B) 凝血因子（如 fibrinogen、prothrombin）多由肝臟合成。\n❌ (D) 肝醣（glycogen）由肝臟進行肝醣生成作用（glycogenesis）合成並儲存。\n📚 出處：臨床生化學肝臟功能章節「肝臟合成功能與蛋白質生成」"
   },
   {
    "n": 46,
@@ -1109,7 +1109,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt3'] = {
     "增幅阻礙突變系統（amplification refractory mutation system, ARMS）"
    ],
    "a": 3,
-   "exp": "✅ (D) ARMS（amplification refractory mutation system）為傳統等位基因特異性 PCR 技術，用於已知突變點偵測，並非次世代定序儀所採用之定序技術。\n❌ (A) Pyrosequencing 為 Illumina 早期（454）NGS 平台採用之定序原理。\n❌ (B) Ion semiconductor sequencing 為 Ion Torrent 平台採用之 NGS 技術。\n❌ (C) Nanopore sequencing 為 Oxford Nanopore 平台採用之第三代定序技術，屬 NGS 範疇。\n📚 出處：臨床生化學「分子診斷」章節；分子生物學「次世代定序技術」章節"
+   "exp": "✅ (D) ARMS（amplification refractory mutation system）為傳統等位基因特異性 PCR 技術，用於已知突變點偵測，並非次世代定序儀所採用之定序技術。\n❌ (A) Pyrosequencing 為 Roche 454 NGS 平台採用之定序原理。\n❌ (B) Ion semiconductor sequencing 為 Ion Torrent 平台採用之 NGS 技術。\n❌ (C) Nanopore sequencing 為 Oxford Nanopore 平台採用之第三代定序技術，屬 NGS 範疇。\n📚 出處：臨床生化學「分子診斷」章節；分子生物學「次世代定序技術」章節"
   },
   {
    "n": 79,

@@ -83,7 +83,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
     "腦膜炎雙球菌（Neisseria meningitidis）脂寡糖（lipooligosaccharide）"
    ],
    "a": 2,
-   "exp": "✅ (C) 破傷風痙攣毒素：屬蛋白質性的外毒素，加熱即變性失活——這也是所有外毒素都能以福馬林處理製成類毒素疫苗的原理。\n❌ (A) 大腸桿菌內毒素：脂多醣的活性核心是脂質 A，極為耐熱（需 160 ℃ 乾熱數小時或特殊處理才能破壞），這也是輸液製劑須做熱原試驗的原因。\n❌ (B) 毒性休克症候群毒素-1：屬耐熱的超級抗原（金黃色葡萄球菌的腸毒素同樣耐熱，故加熱過的食物仍可能致病）。\n❌ (D) 腦膜炎雙球菌脂寡糖：本質同屬內毒素，耐熱。\n📚 出處：Murray《Medical Microbiology》第 9 版，細菌毒素章。"
+   "exp": "✅ (C) 破傷風痙攣毒素：屬蛋白質性的外毒素，不耐熱，加熱即變性失活；它也能以福馬林處理去除毒性而保留抗原性，製成類毒素疫苗。\n❌ (A) 大腸桿菌內毒素：脂多醣的活性核心是脂質 A，極為耐熱（需 160 ℃ 乾熱數小時或特殊處理才能破壞），這也是輸液製劑須做熱原試驗的原因。\n❌ (B) 毒性休克症候群毒素-1：屬耐熱的超級抗原（金黃色葡萄球菌的腸毒素同樣耐熱，故加熱過的食物仍可能致病）。\n❌ (D) 腦膜炎雙球菌脂寡糖：本質同屬內毒素，耐熱。\n📚 出處：Murray《Medical Microbiology》第 9 版，細菌毒素章。"
   },
   {
    "n": 6,
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
     "duloxetine、bupropion、imipramine、citalopram"
    ],
    "a": 0,
-   "exp": "✅ (A) citalopram、duloxetine、imipramine、bupropion：依序對應——citalopram 是選擇性血清素回收抑制劑、duloxetine 是血清素正腎上腺素回收抑制劑、imipramine 是三環抗鬱劑、bupropion 是單環的正腎上腺素多巴胺回收抑制劑。\n❌ (B) duloxetine 排第一：把血清素正腎上腺素回收抑制劑誤放在第一位。\n❌ (C) imipramine 排第二：三環抗鬱劑與血清素正腎上腺素回收抑制劑的位置對調。\n❌ (D) 順序全部錯置：四者皆未對應正確類別。\n📚 出處：Katzung《Basic & Clinical Pharmacology》第 15 版，抗憂鬱藥物章。"
+   "exp": "✅ (A) citalopram、duloxetine、imipramine、bupropion：依序對應——citalopram 是選擇性血清素回收抑制劑、duloxetine 是血清素正腎上腺素回收抑制劑、imipramine 是三環抗鬱劑、bupropion 是單環的正腎上腺素多巴胺回收抑制劑。\n❌ (B) duloxetine 排第一：把血清素正腎上腺素回收抑制劑誤放在第一位。\n❌ (C) imipramine 排第二：三環抗鬱劑與血清素正腎上腺素回收抑制劑的位置對調。\n❌ (D) duloxetine 排第一、bupropion 排第二、citalopram 排第四：這三者都放錯類別，只有第三位的 imipramine（三環抗鬱劑）位置正確。\n📚 出處：Katzung《Basic & Clinical Pharmacology》第 15 版，抗憂鬱藥物章。"
   },
   {
    "n": 74,
@@ -1189,7 +1189,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
     "二尖瓣連合處融合（commissural fusion of mitral valve）"
    ],
    "a": 2,
-   "exp": "✅ (C) 二尖瓣出現黏液性變性：正確，纖維蛋白原纖維蛋白-1 缺陷使結締組織異常，瓣葉因黏多醣堆積而變得鬆軟冗長，形成二尖瓣脫垂與逆流（另一大表現則是主動脈根部擴張與剝離）。\n❌ (A) 主動脈瓣連合處融合：屬風濕性心臟病的特徵。\n❌ (B) 主動脈瓣鈣化：屬退化性或雙瓣膜先天異常的表現。\n❌ (D) 二尖瓣連合處融合：同屬風濕性心臟病（造成二尖瓣狹窄的魚嘴狀開口）。\n📚 出處：Robbins《Basic Pathology》第 11 版，心臟瓣膜疾病章。"
+   "exp": "✅ (C) 二尖瓣出現黏液性變性：正確，原纖維蛋白-1（fibrillin-1）缺陷使結締組織異常，瓣葉因黏多醣堆積而變得鬆軟冗長，形成二尖瓣脫垂與逆流（另一大表現則是主動脈根部擴張與剝離）。\n❌ (A) 主動脈瓣連合處融合：屬風濕性心臟病的特徵。\n❌ (B) 主動脈瓣鈣化：屬退化性或雙瓣膜先天異常的表現。\n❌ (D) 二尖瓣連合處融合：同屬風濕性心臟病（造成二尖瓣狹窄的魚嘴狀開口）。\n📚 出處：Robbins《Basic Pathology》第 11 版，心臟瓣膜疾病章。"
   },
   {
    "n": 85,

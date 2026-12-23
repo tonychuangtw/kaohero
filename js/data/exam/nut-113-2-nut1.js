@@ -377,7 +377,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut1'] = {
     "glucan transferase"
    ],
    "a": 3,
-   "exp": "✅ (D) glucan transferase並非肝醣合成之標準酵素；肝醣合成所需的支鏈形成是由amylo-(1,4→1,6)-transglycosylase（分支酶）負責，故為答案。\n❌ (A) glycogen synthase催化UDP-glucose將葡萄糖以α(1→4)鍵延長肝醣鏈，為核心酵素。\n❌ (B) amylo-(1,4→1,6)-transglycosylase即分支酶，負責產生α(1→6)分支點，確實在合成中參與。\n❌ (C) phosphoglucomutase將glucose-1-phosphate轉為glucose-6-phosphate，為肝醣代謝必經步驟。\n📚 出處：Lehninger《Principles of Biochemistry》肝醣合成與分支酵素章節。"
+   "exp": "✅ (D) glucan transferase並非肝醣合成之標準酵素；肝醣合成所需的支鏈形成是由amylo-(1,4→1,6)-transglycosylase（分支酶）負責，故為答案。\n❌ (A) glycogen synthase催化UDP-glucose將葡萄糖以α(1→4)鍵延長肝醣鏈，為核心酵素。\n❌ (B) amylo-(1,4→1,6)-transglycosylase即分支酶，負責產生α(1→6)分支點，確實在合成中參與。\n❌ (C) phosphoglucomutase在肝醣合成時將glucose-6-phosphate轉為glucose-1-phosphate，供後續生成UDP-glucose（肝醣分解時則為反方向），為肝醣代謝必經步驟。\n📚 出處：Lehninger《Principles of Biochemistry》肝醣合成與分支酵素章節。"
   },
   {
    "n": 27,
@@ -699,7 +699,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut1'] = {
     "速率單位（M⁻¹s⁻¹）"
    ],
    "a": 3,
-   "exp": "✅ (D) Kcat單位為s⁻¹，Km單位為mol/L（M），故Kcat/Km單位為s⁻¹/M⁻¹＝M⁻¹s⁻¹，即為反應速率常數單位。\n❌ (A) 因Kcat與Km皆有單位，相除後不可能為無單位係數。\n❌ (B) 含量單位（mole）與Kcat/Km的單位不符。\n❌ (C) Kcat/Km為二級速率常數，單位非單純時間單位（sec）。\n📚 出處：生物化學酵素動力學章節；Michaelis-Menten動力學與催化效率Kcat/Km。"
+   "exp": "✅ (D) Kcat單位為s⁻¹，Km單位為mol/L（M），故Kcat/Km單位為s⁻¹/M＝M⁻¹s⁻¹，即為反應速率常數單位。\n❌ (A) 因Kcat與Km皆有單位，相除後不可能為無單位係數。\n❌ (B) 含量單位（mole）與Kcat/Km的單位不符。\n❌ (C) Kcat/Km為二級速率常數，單位非單純時間單位（sec）。\n📚 出處：生物化學酵素動力學章節；Michaelis-Menten動力學與催化效率Kcat/Km。"
   },
   {
    "n": 50,

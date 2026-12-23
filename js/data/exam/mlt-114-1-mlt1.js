@@ -155,7 +155,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt1'] = {
     "aVL"
    ],
    "a": 0,
-   "exp": "✅ (A) 左右手電極接反主要影響肢導程（Ⅰ、Ⅱ、Ⅲ、aVR、aVL、aVF），胸前導程 V1～V6 因電極位置在胸前，較不受影響，故 V4 受影響最小。\n❌ (B) aVR 由右手與左腳組成，左右手接反會使 aVR 波形明顯改變。\n❌ (C) 導程Ⅰ為左、右手電位差，接反會使 Ⅰ 完全倒轉，影響最大。\n❌ (D) aVL 含左手電位，接反後波形明顯改變。\n📚 出處：臨床生理學與病理學－心電圖學，肢導程電極接錯（左右手反接）之影響"
+   "exp": "✅ (A) 左右手電極接反主要影響肢導程（Ⅰ、Ⅱ、Ⅲ、aVR、aVL、aVF），胸前導程 V1～V6 因電極位置在胸前，較不受影響，故 V4 受影響最小。\n❌ (B) aVR 以右手為正極，對左手與左腳的平均電位，左右手接反會使 aVR 與 aVL 互換，波形明顯改變。\n❌ (C) 導程Ⅰ為左、右手電位差，接反會使 Ⅰ 完全倒轉，影響最大。\n❌ (D) aVL 含左手電位，接反後波形明顯改變。\n📚 出處：臨床生理學與病理學－心電圖學，肢導程電極接錯（左右手反接）之影響"
   },
   {
    "n": 11,
@@ -351,7 +351,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt1'] = {
     "①②③④⑤⑥"
    ],
    "a": 3,
-   "exp": "✅ (D) FVC、FEV1.0％、PEFR、MVV、MMF（FEF25-75％）、RV 等肺功能參數皆受年齡、性別、身高、體重影響，判讀時均須與預測值比較並換算成百分比，故六項皆需要。\n❌ (A) 遺漏 FEV1.0％，該項亦須以預測值百分比判讀，故不完整。\n❌ (B) 遺漏 RV 與 MMF，兩者亦須轉換為預測值百分比。\n❌ (C) 遺漏 FVC、MVV、MMF，三者亦須轉換成百分比。\n📚 出處：臨床生理學與病理學－肺功能檢查，各項肺容積與流速參數之預測值判讀原則"
+   "exp": "✅ (D) FVC、FEV1.0％、PEFR、MVV、MMF（FEF25-75％）、RV 等肺功能參數皆受年齡、性別、身高、體重影響，判讀時均須與預測值比較並換算成百分比，故六項皆需要。\n❌ (A) 遺漏 FEV1.0％，該項亦須以預測值百分比判讀，故不完整。\n❌ (B) 遺漏 MVV 與 RV，兩者亦須轉換為預測值百分比。\n❌ (C) 遺漏 FVC 與 MMF，兩者亦須轉換成百分比。\n📚 出處：臨床生理學與病理學－肺功能檢查，各項肺容積與流速參數之預測值判讀原則"
   },
   {
    "n": 25,
@@ -393,7 +393,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt1'] = {
     "3.7"
    ],
    "a": 0,
-   "exp": "✅ (A) VC＝IRV＋TV＋ERV，且 FRC＝ERV＋RV。由 VC＝4.7、IRV＝2.3、ERV＝1.4 得 TV＝4.7－2.3－1.4＝1.0 L；再由 FRC＝ERV＋RV 得 RV＝2.9－1.4＝1.5 L。\n❌ (B) 0.6 L 並非任何容積組合之結果，計算錯誤。\n❌ (C) 1.8 L 未正確套用 FRC＝ERV＋RV 之關係式。\n❌ (D) 3.7 L 為誤將 IRV＋ERV 相加等錯誤算式所得。\n📚 出處：臨床生理學與病理學－肺功能檢查，肺容積組成（VC、FRC、RV）之計算關係"
+   "exp": "✅ (A) VC＝IRV＋TV＋ERV，且 FRC＝ERV＋RV。由 VC＝4.7、IRV＝2.3、ERV＝1.4 得 TV＝4.7－2.3－1.4＝1.0 L；再由 FRC＝ERV＋RV 得 RV＝2.9－1.4＝1.5 L。\n❌ (B) 0.6 L 是誤用 FRC－IRV（2.9－2.3）所得，應減去的是 ERV 而非 IRV。\n❌ (C) 1.8 L 未正確套用 FRC＝ERV＋RV 之關係式。\n❌ (D) 3.7 L 為誤將 IRV＋ERV 相加等錯誤算式所得。\n📚 出處：臨床生理學與病理學－肺功能檢查，肺容積組成（VC、FRC、RV）之計算關係"
   },
   {
    "n": 28,
@@ -1009,7 +1009,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt1'] = {
     "蕭曼小體（Schaumann bodies）"
    ],
    "a": 0,
-   "exp": "✅ (A) 馬洛里體（Mallory hyaline bodies）是肝細胞內角蛋白中間絲聚集成的嗜酸性胞質內包涵體，為酒精性肝病的典型組織學特徵。\n❌ (B) 星狀體見於肝細胞癌的肝細胞胞質內，或星狀細胞相關病變，非酒精性肝病特徵。\n❌ (C) 米氏體（Michaelis-Gutmann bodies）是軟斑症（malakoplakia）的典型鈣化包涵體。\n❌ (D) 蕭曼小體（Schaumann bodies）見於類肉瘤病（sarcoidosis）的肉芽腫。\n📚 出處：Robbins & Cotran Pathologic Basis of Disease，肝臟章節（Alcoholic Liver Disease）"
+   "exp": "✅ (A) 馬洛里體（Mallory hyaline bodies）是肝細胞內角蛋白中間絲聚集成的嗜酸性胞質內包涵體，為酒精性肝病的典型組織學特徵。\n❌ (B) 星狀體是肉芽腫內多核巨細胞胞質中的星芒狀包涵體，典型見於類肉瘤病（sarcoidosis），非酒精性肝病特徵。\n❌ (C) 米氏體（Michaelis-Gutmann bodies）是軟斑症（malakoplakia）的典型鈣化包涵體。\n❌ (D) 蕭曼小體（Schaumann bodies）見於類肉瘤病（sarcoidosis）的肉芽腫。\n📚 出處：Robbins & Cotran Pathologic Basis of Disease，肝臟章節（Alcoholic Liver Disease）"
   },
   {
    "n": 72,

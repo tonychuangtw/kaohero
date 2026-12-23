@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
     "結核分枝桿菌（Mycobacterium tuberculosis）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：炭疽桿菌（Bacillus anthracis）為革蘭氏陽性產孢桿菌，細胞壁不含 mycolic acid（黴菌酸），因此革蘭氏染色後常呈藍紫色。\n❌ (B) Corynebacterium diphtheriae 屬放線菌門，細胞壁含短鏈黴菌酸（mycolic acid）。\n❌ (C) Nocardia brasiliensis 屬放線菌，細胞壁含中等長度黴菌酸，具部分抗酸性。\n❌ (D) Mycobacterium tuberculosis 細胞壁含長鏈黴菌酸，為抗酸性染色陽性的主要原因。\n📚 出處：臨床微生物學「革蘭氏陽性產孢桿菌與放線菌細胞壁組成」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Mycobacteria 及 Aerobic Gram-Positive Bacilli 章節。"
+   "exp": "✅ (A) 說明：炭疽桿菌（Bacillus anthracis）為革蘭氏陽性產孢桿菌，細胞壁以厚層肽聚醣為主，不含 mycolic acid（黴菌酸）；其革蘭氏染色呈藍紫色是因厚層肽聚醣能保留結晶紫，與 mycolic acid 無關。\n❌ (B) Corynebacterium diphtheriae 屬放線菌門，細胞壁含短鏈黴菌酸（mycolic acid）。\n❌ (C) Nocardia brasiliensis 屬放線菌，細胞壁含中等長度黴菌酸，具部分抗酸性。\n❌ (D) Mycobacterium tuberculosis 細胞壁含長鏈黴菌酸，為抗酸性染色陽性的主要原因。\n📚 出處：臨床微生物學「革蘭氏陽性產孢桿菌與放線菌細胞壁組成」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Mycobacteria 及 Aerobic Gram-Positive Bacilli 章節。"
   },
   {
    "n": 2,
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
     "Pantoea agglomerans"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Pantoea agglomerans 的 lysine、arginine、ornithine decarboxylase 三項通常皆為陰性，符合題述。\n❌ (A) E. cloacae 之 lysine 及 ornithine 多為陽性。\n❌ (B) S. marcescens 之 lysine 及 ornithine 多為陽性。\n❌ (C) K. pneumoniae 之 lysine 陽性、ornithine 陰性，非全陰性。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 胺基酸脫羧酶鑑定表。"
+   "exp": "✅ (D) 說明：Pantoea agglomerans 的 lysine、arginine、ornithine decarboxylase 三項通常皆為陰性，符合題述。\n❌ (A) E. cloacae 之 lysine 為陰性，但 arginine 及 ornithine 多為陽性，非全陰性。\n❌ (B) S. marcescens 之 lysine 及 ornithine 多為陽性。\n❌ (C) K. pneumoniae 之 lysine 陽性、ornithine 陰性，非全陰性。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 胺基酸脫羧酶鑑定表。"
   },
   {
    "n": 39,
@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
     "vancomycin（5 µg）紙錠的感受性Rickettsia spp.在宿主細胞主要的複製部位為下列何者？"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Fusobacterium 與 Veillonella 之區分常用 nitrate reduction test：Fusobacterium 多數可還原硝酸鹽，Veillonella 則不還原，二者結果不同可資鑑別。\n❌ (B) kanamycin 紙錠感受性並非兩菌鑑別之標準試驗，且兩菌多為厭氧菌，紙錠試驗判讀不適用。\n❌ (C) colistin 紙錠主要用於區分革蘭氏陰性厭氧菌（如 Bacteroides 與 Prevotella），非 Fusobacterium 與 Veillonella 之鑑別。\n❌ (D) vancomycin 紙錠常用於區分革蘭氏陽性與陰性厭氧菌，對兩者皆為革蘭氏陰性菌之鑑別無效。\n📚 出處：臨床微生物學「厭氧菌鑑別試驗」；Murray, Medical Microbiology, Anaerobic Bacteria 章節。"
+   "exp": "✅ (A) 說明：Fusobacterium 與 Veillonella 之區分常用 nitrate reduction test：Veillonella 可還原硝酸鹽（陽性），Fusobacterium 則通常不還原（陰性），二者結果不同可資鑑別。\n❌ (B) kanamycin（1 mg）紙錠為厭氧菌初步分群用的特殊濃度紙錠，但兩菌通常皆為敏感，無法區分。\n❌ (C) colistin（10 µg）紙錠兩菌通常亦皆為敏感，無法用來鑑別 Fusobacterium 與 Veillonella。\n❌ (D) vancomycin 紙錠常用於區分革蘭氏陽性與陰性厭氧菌，對兩者皆為革蘭氏陰性菌之鑑別無效。\n📚 出處：臨床微生物學「厭氧菌鑑別試驗」；Murray, Medical Microbiology, Anaerobic Bacteria 章節。"
   },
   {
    "n": 47,
@@ -840,7 +840,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
     "72小時"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：厭氧菌生長緩慢，以瓊脂稀釋法進行藥敏試驗時需培養 48 小時才能判讀，部分菌種（如緩慢生長的革蘭氏陰性厭氧菌）甚至需延長，CLSI 建議標準培養時間為 48 小時。\n❌ (A) 24 小時對多數厭氧菌而言生長不足，易導致 MIC 假性偏高或無法判讀。\n❌ (C) 36 小時並非標準建議時間，無法確保所有厭氧菌長到可判讀的程度。\n❌ (D) 72 小時過長，可能造成抗生素降解或菌株過度生長，反而影響結果準確性。\n📚 出處：CLSI M11《Methods for Antimicrobial Susceptibility Testing of Anaerobic Bacteria》建議厭氧菌 agar dilution 培養 48 小時；臨床微生物學課本「厭氧菌藥敏試驗」章節。"
+   "exp": "✅ (B) 說明：厭氧菌生長緩慢，以瓊脂稀釋法進行藥敏試驗時需培養 48 小時才能判讀，部分菌種（如緩慢生長的革蘭氏陰性厭氧菌）甚至需延長，CLSI 建議標準培養時間為 48 小時。\n❌ (A) 24 小時對多數厭氧菌而言生長不足，易導致 MIC 假性偏低（偽敏感）或無法判讀。\n❌ (C) 36 小時並非標準建議時間，無法確保所有厭氧菌長到可判讀的程度。\n❌ (D) 72 小時過長，可能造成抗生素降解或菌株過度生長，反而影響結果準確性。\n📚 出處：CLSI M11《Methods for Antimicrobial Susceptibility Testing of Anaerobic Bacteria》建議厭氧菌 agar dilution 培養 48 小時；臨床微生物學課本「厭氧菌藥敏試驗」章節。"
   },
   {
    "n": 60,
@@ -967,7 +967,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
     "Trichophyton rubrum"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Trichophyton rubrum 菌落表面白色、背面深紅色，鏡檢可見大量小分生孢子，為足部皮癬菌（tinea pedis）最常見病原。\n❌ (A) Microsporum audouinii 需特殊營養，菌落為棕黃色，不分節，主要感染頭髮。\n❌ (B) Microsporum canis 菌落呈黃橙色，鏡檢可見紡錘形大分生孢子。\n❌ (C) Epidermophyton floccosum 菌落為卡其色絨毛狀，僅產大分生孢子，無小分生孢子。\n📚 出處：臨床微生物學「皮癬菌鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dermatophytes 章節。",
+   "exp": "✅ (D) 說明：Trichophyton rubrum 菌落表面白色、背面深紅色，鏡檢可見大量小分生孢子，為足部皮癬菌（tinea pedis）最常見病原。\n❌ (A) Microsporum audouinii 菌落為灰白至棕黃色，背面不呈深紅色，菌絲分節但很少產生分生孢子，主要感染頭髮。\n❌ (B) Microsporum canis 菌落呈黃橙色，鏡檢可見紡錘形大分生孢子。\n❌ (C) Epidermophyton floccosum 菌落為卡其色絨毛狀，僅產大分生孢子，無小分生孢子。\n📚 出處：臨床微生物學「皮癬菌鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dermatophytes 章節。",
    "fig": "img/q/113090_308_44_68.webp"
   },
   {

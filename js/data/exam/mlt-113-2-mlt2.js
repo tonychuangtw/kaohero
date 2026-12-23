@@ -168,7 +168,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "Homocysteine 及methylmalonic acid兩者的濃度皆下降"
    ],
    "a": 2,
-   "exp": "✅ (C) Vitamin B12 缺乏使 methionine synthase 受阻，homocysteine 無法轉為 methionine 而上升；同時 methylmalonyl-CoA mutase 受阻，methylmalonic acid 上升，故兩者皆升高。\n❌ (A) MMA 不會下降，B12 缺乏時 MMA 上升。\n❌ (B) Homocysteine 不會下降，B12 缺乏時上升。\n❌ (D) 兩者皆為上升而非下降，故錯誤。\n📚 出處：Harper's Biochemistry 維生素 B12 代謝章節；MMA 與 homocysteine 為 B12 缺乏特異指標。"
+   "exp": "✅ (C) Vitamin B12 缺乏使 methionine synthase 受阻，homocysteine 無法轉為 methionine 而上升；同時 methylmalonyl-CoA mutase 受阻，methylmalonic acid 上升，故兩者皆升高。\n❌ (A) MMA 不會下降，B12 缺乏時 MMA 上升。\n❌ (B) Homocysteine 不會下降，B12 缺乏時上升。\n❌ (D) 兩者皆為上升而非下降，故錯誤。\n📚 出處：Harper's Biochemistry 維生素 B12 代謝章節；MMA 上升可區分 B12 缺乏與葉酸缺乏，homocysteine 則兩者皆上升。"
   },
   {
    "n": 12,
@@ -465,7 +465,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "Stage IV"
    ],
    "a": 2,
-   "exp": "✅ (C) Hodgkin lymphoma 分期中，病灶侵犯橫膈膜兩側之淋巴結區域（此例為頸部與鼠蹊部）屬 Stage III；Stage III 定義為兩側淋巴結區域受侵犯。\n❌ (A) Stage I 為單一淋巴結區域或單一淋巴器官受侵犯。\n❌ (B) Stage II 為橫膈膜同側兩個以上淋巴結區域受侵犯。\n❌ (D) Stage IV 為淋巴結以外器官（如肝、脾、骨髓）廣泛侵犯。\n📚 出處：Lugano/Ann Arbor staging system；Hodgkin lymphoma 臨床分期定義。"
+   "exp": "✅ (C) Hodgkin lymphoma 分期中，病灶侵犯橫膈膜兩側之淋巴結區域（此例為頸部與鼠蹊部）屬 Stage III；Stage III 定義為兩側淋巴結區域受侵犯。\n❌ (A) Stage I 為單一淋巴結區域或單一淋巴器官受侵犯。\n❌ (B) Stage II 為橫膈膜同側兩個以上淋巴結區域受侵犯。\n❌ (D) Stage IV 為淋巴組織以外器官（如肝、骨髓、肺）廣泛侵犯；脾臟在分期上視同淋巴組織，不算淋巴外器官。\n📚 出處：Lugano/Ann Arbor staging system；Hodgkin lymphoma 臨床分期定義。"
   },
   {
    "n": 33,
@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "C4b"
    ],
    "a": 2,
-   "exp": "✅ (C) 嗜中性球與單核球表面具有 CR1（CD35）與 CR3（CD11b/CD18）等補體接受器，可辨識附著於病原體表面的 C3b（及 iC3b）並執行吞噬作用，C3b 是最主要的調理素（opsonin）。\n❌ (A) C1b 並非補體活化產生的調理素，C1 是以 C1q/C1r/C1s 複合體形式參與古典路徑起始，無 C1b 接受器。\n❌ (B) C2b 為古典路徑中 C4b2a 複合體的一部分（C2a 為活化片段），不作為吞噬細胞的調理素。\n❌ (D) C4b 可與 C2 結合形成 C3 轉化酶，但吞噬細胞主要透過 C3b 接受器辨識，C4b 非主要調理素。\n📚 出處：Janeway's Immunobiology 補體系統章節；Robbins Basic Pathology 發炎與吞噬作用；CR1/CR3 與 C3b 調理作用。"
+   "exp": "✅ (C) 嗜中性球與單核球表面具有 CR1（CD35）與 CR3（CD11b/CD18）等補體接受器，可辨識附著於病原體表面的 C3b（及 iC3b）並執行吞噬作用，C3b 是最主要的調理素（opsonin）。\n❌ (A) C1b 並非補體活化產生的調理素，C1 是以 C1q/C1r/C1s 複合體形式參與古典路徑起始，無 C1b 接受器。\n❌ (B) C2 被 C1s 切割後，C2a 與 C4b 組成 C3 轉化酶 C4b2a，C2b 則是釋出的小片段（傳統命名），不作為吞噬細胞的調理素。\n❌ (D) C4b 可與 C2 結合形成 C3 轉化酶，但吞噬細胞主要透過 C3b 接受器辨識，C4b 非主要調理素。\n📚 出處：Janeway's Immunobiology 補體系統章節；Robbins Basic Pathology 發炎與吞噬作用；CR1/CR3 與 C3b 調理作用。"
   },
   {
    "n": 42,
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "CD56"
    ],
    "a": 0,
-   "exp": "✅ (A) 自然殺手細胞（NK cell）的典型表面標記為 CD16（FcγRIII）與 CD56，且不表現 T 細胞專一的 CD3、CD4、CD8。CD4 屬輔助 T 細胞標記，並非 NK 細胞典型表面標記。\n❌ (B) CD8 雖亦為 T 細胞標記，但 NK 細胞部分亞群可表現 CD8αα 同二聚體，並非本題所問「最不典型」的答案。\n❌ (C) CD16 是 NK 細胞典型標記，媒介 ADCC（抗體依賴性細胞毒殺）。\n❌ (D) CD56（NCAM）是 NK 細胞最典型的辨識標記。\n📚 出處：Janeway's Immunobiology 先天免疫章節；NK cell 表面標記 CD16、CD56。"
+   "exp": "✅ (A) 自然殺手細胞（NK cell）的典型表面標記為 CD16（FcγRIII）與 CD56，且不表現 T 細胞的 CD3，一般也不表現 CD4。CD4 屬輔助 T 細胞標記，並非 NK 細胞典型表面標記。\n❌ (B) CD8 雖亦為 T 細胞標記，但 NK 細胞部分亞群可表現 CD8αα 同二聚體，並非本題所問「最不典型」的答案。\n❌ (C) CD16 是 NK 細胞典型標記，媒介 ADCC（抗體依賴性細胞毒殺）。\n❌ (D) CD56（NCAM）是 NK 細胞最典型的辨識標記。\n📚 出處：Janeway's Immunobiology 先天免疫章節；NK cell 表面標記 CD16、CD56。"
   },
   {
    "n": 43,
@@ -620,7 +620,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "具有3個C domains"
    ],
    "a": 3,
-   "exp": "✅ (D) 凝血因子 VIII 結構含 A1-A2-B-A3-C1-C2 區域，僅有 2 個 C domains（C1、C2），並非 3 個，故此敘述錯誤。\n❌ (A) 血中 FVIII 以 A1/A2/A3-C1-C2 異三聚體形式存在，屬多鏈（two/three chains）鍵結之蛋白質。\n❌ (B) FVIII 在血漿中與 von Willebrand factor（VWF）形成複合體，可穩定並保護 FVIII。\n❌ (C) FVIII 主要由肝臟（肝竇內皮細胞與 kupffer 細胞）合成，敘述正確。\n📚 出處：Williams Hematology 凝血因子結構章節；FVIII domain 組成 A1-A2-B-A3-C1-C2。"
+   "exp": "✅ (D) 凝血因子 VIII 結構含 A1-A2-B-A3-C1-C2 區域，僅有 2 個 C domains（C1、C2），並非 3 個，故此敘述錯誤。\n❌ (A) 血中 FVIII 以重鏈（A1-A2-B）與輕鏈（A3-C1-C2）經金屬離子結合的雙鏈異二聚體形式存在，敘述正確；經 thrombin 活化後的 FVIIIa 才是 A1/A2/A3-C1-C2 異三聚體。\n❌ (B) FVIII 在血漿中與 von Willebrand factor（VWF）形成複合體，可穩定並保護 FVIII。\n❌ (C) FVIII 主要由肝臟（肝竇內皮細胞與 kupffer 細胞）合成，敘述正確。\n📚 出處：Williams Hematology 凝血因子結構章節；FVIII domain 組成 A1-A2-B-A3-C1-C2。"
   },
   {
    "n": 44,
@@ -878,7 +878,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "②③④"
    ],
    "a": 1,
-   "exp": "✅ (B) 血栓形成的危險因子包括：①lupus anticoagulant 會與磷脂結合，干擾 protein C/S 等依賴磷脂的抗凝反應，並促進內皮與血小板活化，臨床上反而與血栓（非出血）相關；②血漿 homocysteine 過高會損傷血管內皮、促進血小板凝集與凝血因子活化，屬動脈與靜脈血栓的獨立危險因子；④fibrinogen 濃度升高會增加血液黏稠度、促進血小板聚集並提供纖維蛋白基質，同為血栓危險因子。三者皆為致血栓狀態。\n❌ (A) 包含①②④中的①②正確，但③「高活性 protein C」不屬於危險因子；protein C 是天然抗凝血物質，其活性升高反而降低血栓風險，故組合中含③者錯誤。\n❌ (C) 含①③④，其中③高活性 protein C 為抗凝、抗血栓因子，並非血栓形成的危險因子，加入此項使答案不成立。\n❌ (D) 含②③④，同樣誤將③高活性 protein C 視為危險因子；實際上 protein C 活性低下（如 factor V Leiden）才是血栓危險因子。\n📚 出處：Robbins & Cotran Pathologic Basis of Disease 血栓形成（thrombosis）章節之 Virchow 三要素與高凝固狀態（hypercoagulability）危險因子；Hoffman Hematology: Basic Principles and Practice 血栓傾向（thrombophilia）章節。"
+   "exp": "✅ (B) 血栓形成的危險因子包括：①lupus anticoagulant 會與磷脂結合，干擾 protein C/S 等依賴磷脂的抗凝反應，並促進內皮與血小板活化，臨床上反而與血栓（非出血）相關；②血漿 homocysteine 過高會損傷血管內皮、促進血小板凝集與凝血因子活化，屬動脈與靜脈血栓的獨立危險因子；④fibrinogen 濃度升高會增加血液黏稠度、促進血小板聚集並提供纖維蛋白基質，同為血栓危險因子。三者皆為致血栓狀態。\n❌ (A) 包含①②④中的①②正確，但③「高活性 protein C」不屬於危險因子；protein C 是天然抗凝血物質，其活性升高反而降低血栓風險，故組合中含③者錯誤。\n❌ (C) 含①③④，其中③高活性 protein C 為抗凝、抗血栓因子，並非血栓形成的危險因子，加入此項使答案不成立。\n❌ (D) 含②③④，同樣誤將③高活性 protein C 視為危險因子；實際上 protein C 缺乏（活性低下），或 factor V Leiden 造成的 activated protein C 抗性，才是血栓危險因子。\n📚 出處：Robbins & Cotran Pathologic Basis of Disease 血栓形成（thrombosis）章節之 Virchow 三要素與高凝固狀態（hypercoagulability）危險因子；Hoffman Hematology: Basic Principles and Practice 血栓傾向（thrombophilia）章節。"
   },
   {
    "n": 62,
