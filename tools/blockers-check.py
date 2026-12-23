@@ -4,7 +4,7 @@
 04:00 重啟後的 session 照 PROGRESS 做就會跟 Tony 看到的不一樣。
 規則：每件待確認的代號（build.py 算的 #XXXX）都要出現在 BLOCKERS；BLOCKERS 裡的代號也都要還在等。
 用法：python3 tools/blockers-check.py   （純腳本 0 token；不一致離開碼 1，印出要補或要刪的條目）
---summary 只比 explanations 那頁的總數（exp-review 批次每次報進度時跑，不符只在訊息裡提一句）"""
+--summary 只比 explanations、kaohero-site 兩頁的總數（exp-review 批次每次報進度時跑，不符只在訊息裡提一句）"""
 import json, os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLANS = os.path.expanduser(os.environ.get('KH_PLANS', '~/TelegramClaude/plans'))
@@ -27,20 +27,22 @@ for c in miss:
     a = asks[c]; print(f'❌ 待確認 #{c}（{a["src"]}）沒寫進 BLOCKERS：{a["text"][:60]}')
 for c in gone:
     print(f'❌ BLOCKERS 的 #{c} 已不在任何頁的待確認（Tony 回了、改寫了或拆了）→ 刪掉或換成新代號')
-# 案子頁 explanations 的 summary 要等於 exp-stats.js --summary-line（2026-12-21 夜檢：人工貼的數字同一天就對不上）
+# 案子頁 summary 裡的題數要等於 exp-stats.js --summary-line（2026-12-21 夜檢：人工貼的數字同一天就對不上；
+# 12/24 夜檢：總覽頁 kaohero-site 沒查到，舊數字放了一天 → 兩頁都比）
 bad = False
-try:
-    pg = open(os.path.join(PLANS, 'kaohero/explanations.md'), encoding='utf-8').read()
+cur = subprocess.run(['node', 'tools/exp-stats.js', '--summary-line'], cwd=ROOT, capture_output=True, text=True, timeout=300).stdout.strip()
+for page in ('explanations', 'kaohero-site'):
+    try:
+        pg = open(os.path.join(PLANS, f'kaohero/{page}.md'), encoding='utf-8').read()
+    except OSError:
+        continue
     sm = re.search(r'^summary:\s*(.*)$', pg, re.M)
-    cur = subprocess.run(['node', 'tools/exp-stats.js', '--summary-line'], cwd=ROOT, capture_output=True, text=True, timeout=300).stdout.strip()
-    if sm and cur and not sm.group(1).startswith(cur):
+    if cur and not (sm and cur in sm.group(1)):
         bad = True
-        print('❌ 案子頁 explanations 的 summary 跟現值對不上')
-        print('   頁上：' + sm.group(1)[:200]); print('   現值：' + cur)
-        print('   怎麼修：summary 換成 node tools/exp-stats.js --summary-line 的輸出，後面接「。數字一律照 tools/exp-stats.js（MM/DD）」')
-except OSError:
-    pass
+        print(f'❌ 案子頁 {page} 的 summary 跟現值對不上')
+        print('   頁上：' + (sm.group(1)[:200] if sm else '（沒有 summary）')); print('   現值：' + cur)
+        print('   怎麼修：summary 裡的題數整段換成 node tools/exp-stats.js --summary-line 的輸出，前後的說明文字留著')
 if miss or gone:
     print('怎麼修：python3 ~/TelegramClaude/plans/build.py --asks-json 看本線每件的代號與內容，BLOCKERS 一件一個 #代號、寫法照案子頁'); sys.exit(1)
 if bad and not (miss or gone): sys.exit(1)
-print(f'✅ BLOCKERS 與 {len(asks)} 件待確認一致，explanations 的 summary 是現值')
+print(f'✅ BLOCKERS 與 {len(asks)} 件待確認一致，explanations、kaohero-site 的 summary 是現值')
