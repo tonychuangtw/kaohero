@@ -379,6 +379,7 @@ node tools/set-note.js patch.json --write    # 線本體寫好後寫入；note-b
 - **修法影響清單**（2026-12-08）：`law-watch.timer` 每月 3 日台北 08:30 跑 `tools/law-watch.sh`（0 token，紀錄 `~/.claude/law-watch.log`），逐條比全國法規，有變才報。
   清單 `tools/law-impact.json`，表在案子頁 data-quality。處理：`python3 tools/law-watch.py --show 民法 1223` 看條文與題 → 逐題改 → `--done 民法 1223 結果`。列出來只代表可能過時；改 law.py 或 law-watch.py 後跑 `python3 test/law-test.py`
   - 每筆 `state`：on 已施行、off 還沒施行（到期自動移進待看，**先別照改**，例：民法 1223 要 2027/02 才施行）、ask 施行日要人工看、low 勘誤是施行後才寫的；`hit`＝內文真的提到改動處的題，先看這些
+  - 一條分段施行的會標出哪幾項還沒施行（`later`）；12/23 以前只取最晚一天，整條被當成沒施行、54 題漏核。看到 off 先查沿革是不是只有幾項未施行
   - 法規改名會留在清單，到 `law.ALIAS` 補新名為止。`--essay` 掃申論參考架構的條號，看過不用改的記 `tools/law-essay-ok.json`
   - 全國法規資料庫查得到的條文不一定有效：憲法訴訟法 30 的 2025/01 修正已被 114 年憲判字第 1 號宣告失效，網站仍顯示
 - 跳過後題目又改過、值得重看的清單在 `docs/skip-recheck.md`（345 題，先看前 65 題）
