@@ -507,7 +507,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
    ],
    "a": 0,
    "fig": "img/q/114090_304_0305_35.webp",
-   "exp": "✅ (A) 圖中病人左側後段缺牙區的義齒鞍延伸到最遠心而沒有末端基牙，是單側遠心游離缺牙（distal extension），依 Applegate 規則以最後端的缺牙區定分類，即 Kennedy class II；另一側最後方還留有一顆孤立臼齒，該處缺牙區前後都有牙，是有界缺牙，再加上前牙區的一個缺牙區——本圖另有 1 個額外缺牙區，故為 class II, modification 1。\n❌ (B) class III 的定義是缺牙區兩端都有天然牙的單側有界缺牙；本圖有一側的鞍區遠心沒有基牙，不符合 class III。\n❌ (C) Skinner 分類的 class I 指雙側後牙遠心游離缺牙，本圖只有單側游離、對側末端仍有基牙。\n❌ (D) Bailyn 分類的 class I（restricted）指缺牙區前後均有天然牙可支持，遠心游離者屬於 class II（unrestricted），與本圖不符。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（Classification of partially edentulous arches — Kennedy classification 與 Applegate's rules）。"
+   "exp": "✅ (A) 圖中病人左側後段缺牙區的義齒鞍延伸到最遠心而沒有末端基牙，是單側遠心游離缺牙（distal extension），依 Applegate 規則以最後端的缺牙區定分類，即 Kennedy class II；另一側最後方還留有一顆孤立臼齒，該處缺牙區前後都有牙，是有界缺牙，而前牙區牙齒完整、沒有缺牙——本圖另有 1 個額外缺牙區，故為 class II, modification 1。\n❌ (B) class III 的定義是缺牙區兩端都有天然牙的單側有界缺牙；本圖有一側的鞍區遠心沒有基牙，不符合 class III。\n❌ (C) Skinner 分類的 class I 指缺牙區的前方與後方都有支柱牙；本圖有一側是遠心游離、後方沒有支柱牙，不符合 class I。\n❌ (D) Bailyn 分類的 class I（restricted）指缺牙區前後均有天然牙可支持，遠心游離者屬於 class II（unrestricted），與本圖不符。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（Classification of partially edentulous arches — Kennedy classification 與 Applegate's rules）。"
   },
   {
    "n": 36,
@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
     "重製作處理（reconstruction）"
    ],
    "a": 3,
-   "exp": "✅ (D) 義齒基底若已明顯破壞或變質，代表樹脂整體已老化，連同它與支架的結合界面也劣化了；此時最合理的處置是重新製作，才能確保長期的強度與貼合。\n❌ (A) 換底墊只是在組織面加一層新樹脂補償殘嵴吸收，處理不了已變質的整個基底。\n❌ (B) 換基底雖然把基底樹脂換掉，但仍建立在已老化的支架與人工牙上，無法解決樹脂全面劣化的問題。\n❌ (C) 修復只適用於局部斷裂或單顆人工牙脫落這類侷限性的損壞。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（Repairs, relining and rebasing）。"
+   "exp": "✅ (D) 義齒基底若已明顯破壞或變質，代表樹脂整體已老化，連同它與支架的結合界面也劣化了；此時最合理的處置是重新製作，才能確保長期的強度與貼合。\n❌ (A) 換底墊只是在組織面加一層新樹脂補償殘嵴吸收，處理不了已變質的整個基底。\n❌ (B) 換基底是把基底樹脂換新、沿用原有的人工牙，處理範圍不如重製作完整；本題支架完整且貼合，問題不在支架，而在基底已明顯破壞變質。\n❌ (C) 修復只適用於局部斷裂或單顆人工牙脫落這類侷限性的損壞。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（Repairs, relining and rebasing）。"
   },
   {
    "n": 41,
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
     "上顎頰側咬頭內斜面（inner incline）接觸下顎頰側咬頭外斜面（outer incline）"
    ],
    "a": 0,
-   "exp": "✅ (A) 非工作側的接觸只可能發生在「上顎腭側咬頭的內斜面」與「下顎頰側咬頭的內斜面」之間——因為下顎往工作側移動時，非工作側的下顎頰側咬頭會朝上顎腭側咬頭滑過去。\n❌ (B) 上顎頰側咬頭內斜面對下顎頰側咬頭內斜面，是工作側的接觸型式之一。\n❌ (C) 下顎頰側咬頭的外斜面朝向頰側，在非工作側不會與上顎腭側咬頭相遇。\n❌ (D) 上顎頰側咬頭內斜面對下顎頰側咬頭外斜面，同樣是工作側的接觸關係。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion, 8th ed., Ch.5（Mediotrusive contacts）。"
+   "exp": "✅ (A) 非工作側的接觸只可能發生在「上顎腭側咬頭的內斜面」與「下顎頰側咬頭的內斜面」之間——因為下顎往工作側移動時，非工作側的下顎頰側咬頭會朝上顎腭側咬頭滑過去。\n❌ (B) 上顎頰側咬頭內斜面對到的應是下顎頰側咬頭的外斜面（工作側接觸），正常咬合下不會與下顎頰側咬頭內斜面形成側向接觸，更不是非工作側的接觸位置。\n❌ (C) 下顎頰側咬頭的外斜面朝向頰側，在非工作側不會與上顎腭側咬頭相遇。\n❌ (D) 上顎頰側咬頭內斜面對下顎頰側咬頭外斜面，是工作側的接觸關係。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion, 8th ed., Ch.5（Mediotrusive contacts）。"
   },
   {
    "n": 72,

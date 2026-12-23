@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt4'] = {
     "DN1～DN4 胸腺細胞可由 c-kit、CD25 及 CD44 分子來辨別"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：DN 胸腺細胞不表現 CD4、CD8，但仍表現 CD3（含 CD3γ/δ/ε 與 pre-TCR 相關訊號），因此「皆為 CD3⁻」的敘述錯誤。\n❌ (A) Notch1 訊息是造血幹細胞／前期細胞決定走向 T 細胞系列的關鍵，敘述正確。\n❌ (B) DN 階段多數發育為 αβ T 細胞，僅少部分走向 γδ T 細胞，敘述正確。\n❌ (D) DN1～DN4 依 c-kit、CD44、CD25 表現變化區分，敘述正確。\n📚 出處：Janeway's Immunobiology 第 7 章 T 細胞發育（DN1-DN4、Notch、pre-TCR）；Abbas Cellular and Molecular Immunology 第 8 章。"
+   "exp": "✅ (C) 說明：DN 胸腺細胞不表現 CD4、CD8，且早期（DN1、DN2）尚未完成 TCRβ 重組，細胞表面沒有 CD3/TCR 複合物，屬 CD3⁻CD4⁻CD8⁻；至 DN3 才隨 pre-TCR 低量表現 CD3，因此「皆為 CD3⁺CD4⁻CD8⁻」的敘述錯誤。\n❌ (A) Notch1 訊息是造血幹細胞／前期細胞決定走向 T 細胞系列的關鍵，敘述正確。\n❌ (B) DN 階段多數發育為 αβ T 細胞，僅少部分走向 γδ T 細胞，敘述正確。\n❌ (D) DN1～DN4 依 c-kit、CD44、CD25 表現變化區分，敘述正確。\n📚 出處：Janeway's Immunobiology 第 7 章 T 細胞發育（DN1-DN4、Notch、pre-TCR）；Abbas Cellular and Molecular Immunology 第 8 章。"
   },
   {
    "n": 5,
@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt4'] = {
     "屬腸胃道的自體發炎性疾病"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：anti-pANCA 與 anti-parietal cell antibody 分別與潰瘍性結腸炎、自體免疫胃炎／惡性貧血相關，並非 IBD 的典型自體抗體；IBD（尤其 Crohn disease）主要與 ASCA、anti-OmpC 等相關，故敘述錯誤。\n❌ (A) Crohn disease 確實屬 IBD 的一種，敘述正確。\n❌ (C) ILC3（type 3 innate lymphoid cell）與腸道發炎及 IBD 形成相關，敘述正確。\n❌ (D) IBD 為腸胃道慢性自體發炎性疾病，敘述正確。\n📚 出處：臨床血清免疫學：發炎性腸道疾病血清標記章節；Robbins Basic Pathology 胃腸道章節。"
+   "exp": "✅ (B) 說明：pANCA 與潰瘍性結腸炎相關，確為 IBD 的血清標記；但 anti-parietal cell antibody 是自體免疫胃炎／惡性貧血的自體抗體，與 IBD 無關。IBD 常用的血清標記為 pANCA（潰瘍性結腸炎）與 ASCA、anti-OmpC（Crohn disease），故將兩者並列為 IBD 自體抗體的敘述錯誤。\n❌ (A) Crohn disease 確實屬 IBD 的一種，敘述正確。\n❌ (C) ILC3（type 3 innate lymphoid cell）與腸道發炎及 IBD 形成相關，敘述正確。\n❌ (D) IBD 為腸胃道慢性自體發炎性疾病，敘述正確。\n📚 出處：臨床血清免疫學：發炎性腸道疾病血清標記章節；Robbins Basic Pathology 胃腸道章節。"
   },
   {
    "n": 31,
@@ -799,7 +799,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt4'] = {
     "HBV/HEV"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：lamivudine（3TC）為核苷酸類似物反轉錄酶抑制劑，對 HIV-1 與 HBV 皆有活性，臨床用於兩者治療，故答案為 HIV-1/HBV。\n❌ (B) HCV 不具反轉錄酶，3TC 對其無效。\n❌ (C) HIV-1/HCV 中 HCV 不受 3TC 影響。\n❌ (D) HEV 為 RNA 病毒且無有效抗病毒藥，3TC 無角色。\n📚 出處：Goodman & Gilman's 抗病毒藥物章節；Murray Medical Microbiology HIV 與 HBV 治療段。"
+   "exp": "✅ (A) 說明：lamivudine（3TC）為核苷類似物反轉錄酶抑制劑（NRTI），對 HIV-1 與 HBV 皆有活性，臨床用於兩者治療，故答案為 HIV-1/HBV。\n❌ (B) HCV 不具反轉錄酶，3TC 對其無效。\n❌ (C) HIV-1/HCV 中 HCV 不受 3TC 影響。\n❌ (D) HEV 為不經反轉錄複製的 RNA 病毒，3TC 對其無效；慢性 HEV 感染臨床上使用的是 ribavirin。\n📚 出處：Goodman & Gilman's 抗病毒藥物章節；Murray Medical Microbiology HIV 與 HBV 治療段。"
   },
   {
    "n": 57,
@@ -883,7 +883,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt4'] = {
     "HBsAg(＋)，anti-HBcAb(－)，anti-HBsAb(－)"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：HBsAg（＋）代表體內仍有 B 型肝炎病毒持續存在，anti-HBcAb（＋）表示曾受感染，而 anti-HBsAb（－）表示尚未產生具保護力的表面抗體，此組合最符合慢性 B 型肝炎帶原或慢性感染狀態。\n❌ (B) HBsAg（－）且 anti-HBsAb（＋）代表病毒已被清除且具免疫力，屬感染恢復期或疫苗接種後，非慢性感染。\n❌ (C) HBsAg（－）、anti-HBcAb（－）而 anti-HBsAb（＋），通常是疫苗接種成功後的反應，無自然感染證據。\n❌ (D) HBsAg（＋）但 anti-HBcAb（－），可能為急性感染極早期（anti-HBc 尚未出現）或偽陽性，非典型慢性肝炎表現。\n📚 出處：B 型肝炎血清標記判讀（HBsAg、anti-HBc、anti-HBs 組合）；Mandell, Douglas, and Bennett's Principles and Practice of Infectious Diseases 病毒性肝炎章節。"
+   "exp": "✅ (A) 說明：HBsAg（＋）代表體內仍有 B 型肝炎病毒持續存在，anti-HBcAb（＋）表示曾受感染，而 anti-HBsAb（－）表示尚未產生具保護力的表面抗體，此組合最符合慢性 B 型肝炎帶原或慢性感染狀態。\n❌ (B) HBsAg（－）、anti-HBcAb（＋）且 anti-HBsAb（＋）代表曾自然感染、病毒已被清除且具免疫力，屬感染後痊癒，非慢性感染；疫苗只含 HBsAg，接種後不會出現 anti-HBc。\n❌ (C) HBsAg（－）、anti-HBcAb（－）而 anti-HBsAb（＋），通常是疫苗接種成功後的反應，無自然感染證據。\n❌ (D) HBsAg（＋）但 anti-HBcAb（－），可能為急性感染極早期（anti-HBc 尚未出現）或偽陽性，非典型慢性肝炎表現。\n📚 出處：B 型肝炎血清標記判讀（HBsAg、anti-HBc、anti-HBs 組合）；Mandell, Douglas, and Bennett's Principles and Practice of Infectious Diseases 病毒性肝炎章節。"
   },
   {
    "n": 63,

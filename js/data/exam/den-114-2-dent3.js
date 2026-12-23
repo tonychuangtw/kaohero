@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent3'] = {
     "當齲齒的牙本質挖除到只剩堅固的牙本質時，仍然可能有細菌殘留"
    ],
    "a": 1,
-   "exp": "✅ (B) 齲齒檢測劑染的是去礦化、膠原已變性的牙本質基質，不是細菌；正因為它染的是基質，才會把仍可再礦化的健康感染層也染成紅色而導致過度切削，所以這句錯誤。\n❌ (A) 敘述正確：臨床常用的是 1% 酸性紅 52（acid red 52）水溶液。\n❌ (C) 敘述正確：緩慢進展的病灶應把軟化牙本質清到堅固的牙本質為止。\n❌ (D) 敘述正確：即使挖到堅固牙本質，小管深處仍可能有細菌殘留，因此封閉才是關鍵。\n📚 出處：Fejerskov & Kidd, Dental Caries, 3rd ed.（Caries removal and caries-detecting dyes）。"
+   "exp": "✅ (B) 齲齒檢測劑染的是去礦化、膠原已變性的牙本質基質，不是細菌；正因為它染的是基質，才會把仍可再礦化、應保留的受影響層（affected dentin）也染成紅色而導致過度切削，所以這句錯誤。\n❌ (A) 敘述正確：臨床常用的是 1% 酸性紅 52（acid red 52）水溶液。\n❌ (C) 敘述正確：緩慢進展的病灶應把軟化牙本質清到堅固的牙本質為止。\n❌ (D) 敘述正確：即使挖到堅固牙本質，小管深處仍可能有細菌殘留，因此封閉才是關鍵。\n📚 出處：Fejerskov & Kidd, Dental Caries, 3rd ed.（Caries removal and caries-detecting dyes）。"
   },
   {
    "n": 31,
@@ -630,7 +630,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent3'] = {
     "bending the matrix band"
    ],
    "a": 0,
-   "exp": "✅ (A) Burnishing 是用球狀或蛋形器械由鄰牙方向把圍合片向內壓出弧度，使其貼合鄰牙接觸區，以重建正確的鄰接點位置與外形高度。\n❌ (B) Trimming 指用剪刀修剪圍合片的外形或高度，不是以器械向內加壓塑形。\n❌ (C) Polishing 是修復體完成後的拋光步驟，不會施作在圍合片上。\n❌ (D) 圍合片的鄰接弧度靠 burnishing 產生，bending 並非修復學對此步驟的正式名稱。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry, 7th ed.（Matrix systems：burnishing the matrix band）。",
+   "exp": "✅ (A) Burnishing 是用球狀或蛋形器械在圍合片的內面（朝窩洞的一側）加壓，使它向外朝鄰牙凸出弧度（圖中是放在口外的軟墊上先壓塑），使其貼合鄰牙接觸區，以重建正確的鄰接點位置與外形高度。\n❌ (B) Trimming 指用剪刀修剪圍合片的外形或高度，不是以器械加壓塑形。\n❌ (C) Polishing 是修復體完成後的拋光步驟，不會施作在圍合片上。\n❌ (D) 圍合片的鄰接弧度靠 burnishing 產生，bending 並非修復學對此步驟的正式名稱。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry, 7th ed.（Matrix systems：burnishing the matrix band）。",
    "fig": "img/q/114090_304_0303_44.webp"
   },
   {

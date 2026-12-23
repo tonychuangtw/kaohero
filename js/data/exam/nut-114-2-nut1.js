@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut1'] = {
     "arginine生成nitric acid"
    ],
    "a": 3,
-   "exp": "✅ (D) Arginine生成一氧化氮（NO）由nitric oxide synthase催化，需要NADPH、FAD、FMN、calmodulin及tetrahydrobiopterin，不需pyridoxal phosphate（維生素B6）。\n❌ (A) Glutamate生成α-ketoglutarate之轉胺或氧化脫氨反應需PLP作輔酶。\n❌ (B) Histidine經histidine decarboxylase生成histamine，屬PLP依賴之脫羧反應。\n❌ (C) Glutamate經glutamate decarboxylase生成GABA，亦需PLP。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸衍生物章節；PLP依賴酵素與NOS輔因子。"
+   "exp": "✅ (D) Arginine生成一氧化氮（NO）由nitric oxide synthase催化，需要NADPH、FAD、FMN、calmodulin及tetrahydrobiopterin，不需pyridoxal phosphate（維生素B6）。\n❌ (A) Glutamate經轉胺酶（aminotransferase）轉胺生成α-ketoglutarate時需PLP作輔酶；另一條氧化脫氨途徑由glutamate dehydrogenase催化，用的是NAD⁺或NADP⁺，本選項指的是轉胺反應。\n❌ (B) Histidine經histidine decarboxylase生成histamine，屬PLP依賴之脫羧反應。\n❌ (C) Glutamate經glutamate decarboxylase生成GABA，亦需PLP。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸衍生物章節；PLP依賴酵素與NOS輔因子。"
   },
   {
    "n": 38,
@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut1'] = {
     "天門冬胺酸（aspartate）"
    ],
    "a": 3,
-   "exp": "✅ (D) Aspartate側鏈羧基pKa約3.9，在pH 7.0時解離帶負電，為主鏈與側鏈共同帶淨負電之酸性胺基酸。\n❌ (A) Lysine側鏈pKa約10.5，pH 7.0時帶正電。\n❌ (B) Histidine側鏈pKa約6.0，pH 7.0時大部分未解離，淨電荷接近中性偏正。\n❌ (C) Arginine側鏈pKa約12.5，pH 7.0時帶正電。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸章節；各胺基酸側鏈pKa與淨電荷。"
+   "exp": "✅ (D) Aspartate側鏈羧基pKa約3.9，在pH 7.0時解離帶負電，為主鏈與側鏈共同帶淨負電之酸性胺基酸。\n❌ (A) Lysine側鏈pKa約10.5，pH 7.0時帶正電。\n❌ (B) Histidine側鏈pKa約6.0，pH 7.0時大部分已去質子化而不帶電，僅約一成帶正電，淨電荷接近中性偏正。\n❌ (C) Arginine側鏈pKa約12.5，pH 7.0時帶正電。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸章節；各胺基酸側鏈pKa與淨電荷。"
   },
   {
    "n": 41,
@@ -615,7 +615,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut1'] = {
     "甘胺酸（glycine）"
    ],
    "a": 0,
-   "exp": "✅ (A) 嘌呤環上兩個氮分別來自甘胺酸與麩醯胺酸，第三個氮來自天門冬胺酸，丙胺酸不參與提供氮源，故選A。\n❌ (B) 天門冬胺酸提供嘌呤環N1的氮，是必要氮源。\n❌ (C) 麩醯胺酸提供N3與N9的氮，為嘌呤生合成之主要氮供給者之一。\n❌ (D) 甘胺酸整個分子併入嘌呤環，提供C4、C5、N7，是氮（及碳）來源。\n📚 出處：Lehninger《Principles of Biochemistry》核苷酸代謝章節；嘌呤de novo生合成途徑。"
+   "exp": "✅ (A) 嘌呤環上共有四個氮，N1來自天門冬胺酸，N3與N9來自麩醯胺酸，N7來自甘胺酸，丙胺酸不參與提供氮源，故選A。\n❌ (B) 天門冬胺酸提供嘌呤環N1的氮，是必要氮源。\n❌ (C) 麩醯胺酸提供N3與N9的氮，為嘌呤生合成之主要氮供給者之一。\n❌ (D) 甘胺酸整個分子併入嘌呤環，提供C4、C5、N7，是氮（及碳）來源。\n📚 出處：Lehninger《Principles of Biochemistry》核苷酸代謝章節；嘌呤de novo生合成途徑。"
   },
   {
    "n": 44,
@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut1'] = {
     "轉譯作用中的終止過程遇到終止密碼子（stop codon）後，需要供給ATP協助水解已合成之多胜肽（polypeptide）"
    ],
    "a": 2,
-   "exp": "✅ (C) 延伸過程中核糖體沿mRNA由5'往3'移動，每加入一個胺基酸即前進一個密碼子（3個核苷酸），故C正確。\n❌ (A) 原核生物起始胺基酸為甲醯甲硫胺酸（fMet），真核生物則為一般甲硫胺酸（Met），並非皆為fMet。\n❌ (B) 延伸是把新胺基酸接到正在生長的胜肽鏈之C端，敘述顛倒（不是把整條胜肽加到單一胺基酸上）。\n❌ (D) 終止過程由釋放因子辨識終止密碼子並水解胜肽鏈，所需能量來自GTP水解，非ATP。\n📚 出處：Lehninger《Principles of Biochemistry》蛋白質合成章節；Guyton & Hall生理學轉譯單元。"
+   "exp": "✅ (C) 延伸過程中核糖體沿mRNA由5'往3'移動，每加入一個胺基酸即前進一個密碼子（3個核苷酸），故C正確。\n❌ (A) 原核生物起始胺基酸為甲醯甲硫胺酸（fMet），真核生物則為一般甲硫胺酸（Met），並非皆為fMet。\n❌ (B) 敘述顛倒：肽鍵形成時，是P位tRNA上的整條多胜肽鏈轉移到A位tRNA所攜帶之新胺基酸的胺基上，而非把單一胺基酸轉移到多胜肽上；結果是胜肽鏈由N端往C端延長。\n❌ (D) 終止過程由釋放因子辨識終止密碼子並水解胜肽鏈，所需能量來自GTP水解，非ATP。\n📚 出處：Lehninger《Principles of Biochemistry》蛋白質合成章節；Guyton & Hall生理學轉譯單元。"
   },
   {
    "n": 45,
@@ -713,7 +713,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut1'] = {
     "①②③⑤⑦"
    ],
    "a": 3,
-   "exp": "✅ (D) 丙酮酸去氫酶複合物需五種輔酶：TPP（B1，①）、lipoic acid（⑦）、CoA（pantothenate，⑤）、FAD（B2，②）、NAD（niacin，③），故選①②③⑤⑦。\n❌ (A) 含④folate與⑥B6，但此兩者非PDH複合物之輔酶，且缺少B2、lipoic acid。\n❌ (B) 含⑥B6但不含B1、niacin，且PDH不需B6。\n❌ (C) 含④folate但不含B2、niacin，兩者皆為PDH必需輔酶。\n📚 出處：Lehninger《Principles of Biochemistry》糖解與丙酮酸氧化章節；PDH複合物五輔酶整理。"
+   "exp": "✅ (D) 丙酮酸去氫酶複合物需五種輔酶：TPP（B1，①）、lipoic acid（⑦）、CoA（pantothenate，⑤）、FAD（B2，②）、NAD（niacin，③），故選①②③⑤⑦。\n❌ (A) 含④folate與⑥B6，但此兩者非PDH複合物之輔酶，且缺少B2、lipoic acid。\n❌ (B) 含⑥B6但不含①B1，PDH不需B6，卻必須有B1（TPP）。\n❌ (C) 含④folate但不含③niacin，PDH不需folate，卻必須有niacin（NAD）。\n📚 出處：Lehninger《Principles of Biochemistry》糖解與丙酮酸氧化章節；PDH複合物五輔酶整理。"
   }
  ]
 };

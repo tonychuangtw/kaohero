@@ -625,3 +625,150 @@
 {"mode": "review", "pid": "den-115-1-dent3", "at": "2026-12-23 08:19", "n": 80, "changed": ["den-115-1-dent3#18", "den-115-1-dent3#64"], "doubt": 4, "cats": {"數字計算": 1, "正解理由": 1}, "usd": 1.28, "min": 2.9}
 {"mode": "review", "pid": "den-115-1-dent4", "at": "2026-12-23 08:19", "n": 80, "changed": ["den-115-1-dent4#44", "den-115-1-dent4#77"], "doubt": 1, "cats": {"正解理由": 1, "錯選項理由": 1}, "usd": 1.49, "min": 2.3}
 {"mode": "blank", "pid": "dtt-114-2-dtt4_26+2", "at": "2026-12-23 08:22", "n": 2, "changed": ["phs-114-1-phs001#13"], "doubt": 0, "cats": {}, "usd": 0.54, "min": 1.1}
+{"mode": "review", "pid": "doc-115-1-med4", "at": "2026-12-23 08:23", "n": 80, "changed": ["doc-115-1-med4#3"], "doubt": 3, "cats": {"錯選項理由": 1}, "usd": 1.28, "min": 2.4}
+{"mode": "review", "pid": "doc-115-1-med5", "at": "2026-12-23 08:23", "n": 80, "changed": ["doc-115-1-med5#79"], "doubt": 4, "cats": {"法條": 1}, "usd": 1.28, "min": 2.1}
+{"mode": "review", "pid": "den-115-1-dent5", "at": "2026-12-23 08:23", "n": 80, "changed": ["den-115-1-dent5#7", "den-115-1-dent5#26", "den-115-1-dent5#27", "den-115-1-dent5#53"], "doubt": 4, "cats": {"正解理由": 3, "錯選項理由": 1}, "usd": 1.25, "min": 3.0}
+{"mode": "review", "pid": "doc-115-1-med2", "at": "2026-12-23 08:23", "n": 100, "changed": ["doc-115-1-med2#14", "doc-115-1-med2#48"], "doubt": 1, "cats": {"錯選項理由": 1, "法條": 1}, "usd": 1.1, "min": 1.7}
+{"mode": "review", "pid": "mlt-115-1-mlt1", "at": "2026-12-23 08:24", "n": 79, "changed": ["mlt-115-1-mlt1#8", "mlt-115-1-mlt1#55", "mlt-115-1-mlt1#57"], "doubt": 0, "cats": {"正解理由": 2, "錯選項理由": 1}, "usd": 0.87, "min": 1.3}
+{"mode": "review", "pid": "doc-115-1-med6", "at": "2026-12-23 08:25", "n": 79, "changed": ["doc-115-1-med6#15", "doc-115-1-med6#25"], "doubt": 0, "cats": {"正解理由": 2}, "usd": 1.17, "min": 1.7}
+{"mode": "review", "pid": "mlt-115-1-mlt3", "at": "2026-12-23 08:25", "n": 79, "changed": ["mlt-115-1-mlt3#31", "mlt-115-1-mlt3#46", "mlt-115-1-mlt3#71"], "doubt": 0, "cats": {"錯選項理由": 1, "數字計算": 1, "正解理由": 1}, "usd": 0.82, "min": 1.5}
+{"mode": "review", "pid": "mlt-115-1-mlt5", "at": "2026-12-23 08:25", "n": 79, "changed": ["mlt-115-1-mlt5#35", "mlt-115-1-mlt5#57", "mlt-115-1-mlt5#64", "mlt-115-1-mlt5#73"], "doubt": 0, "cats": {"錯選項理由": 3, "正解理由": 1}, "usd": 0.97, "min": 1.6}
+{"mode": "review", "pid": "nur-115-1-nur1", "at": "2026-12-23 08:25", "n": 50, "changed": [], "doubt": 0, "cats": {}, "usd": 0.31, "min": 0.5}
+{"mode": "review", "pid": "mlt-115-1-mlt2", "at": "2026-12-23 08:26", "n": 79, "changed": ["mlt-115-1-mlt2#5", "mlt-115-1-mlt2#15", "mlt-115-1-mlt2#16", "mlt-115-1-mlt2#20", "mlt-115-1-mlt2#69"], "doubt": 3, "cats": {"正解理由": 3, "錯選項理由": 2}, "usd": 1.41, "min": 2.6}
+{"mode": "review", "pid": "mlt-115-1-mlt4", "at": "2026-12-23 08:26", "n": 79, "changed": ["mlt-115-1-mlt4#4", "mlt-115-1-mlt4#30", "mlt-115-1-mlt4#56", "mlt-115-1-mlt4#62"], "doubt": 3, "cats": {"正解理由": 3, "錯選項理由": 1}, "usd": 1.04, "min": 2.2}
+{"mode": "review", "pid": "nur-115-1-nur2", "at": "2026-12-23 08:26", "n": 49, "changed": ["nur-115-1-nur2#39"], "doubt": 0, "cats": {"錯選項理由": 1}, "usd": 0.56, "min": 0.9}
+{"mode": "review", "pid": "nur-115-1-nur3", "at": "2026-12-23 08:26", "n": 48, "changed": [], "doubt": 1, "cats": {}, "usd": 0.55, "min": 0.8}
+{"mode": "review", "pid": "nur-115-1-nur4", "at": "2026-12-23 08:27", "n": 50, "changed": ["nur-115-1-nur4#28", "nur-115-1-nur4#43"], "doubt": 1, "cats": {"錯選項理由": 1, "數字計算": 1}, "usd": 0.63, "min": 1.0}
+{"mode": "review", "pid": "nur-115-1-nur5", "at": "2026-12-23 08:27", "n": 49, "changed": ["nur-115-1-nur5#27", "nur-115-1-nur5#48"], "doubt": 2, "cats": {"法條": 2}, "usd": 0.71, "min": 1.2}
+{"mode": "review", "pid": "mlt-115-1-mlt6", "at": "2026-12-23 08:27", "n": 79, "changed": ["mlt-115-1-mlt6#23", "mlt-115-1-mlt6#31", "mlt-115-1-mlt6#34", "mlt-115-1-mlt6#38", "mlt-115-1-mlt6#53", "mlt-115-1-mlt6#62", "mlt-115-1-mlt6#78"], "doubt": 3, "cats": {"錯選項理由": 5, "正解理由": 2}, "usd": 1.29, "min": 2.7}
+{"mode": "review", "pid": "nut-115-1-nut1", "at": "2026-12-23 08:28", "n": 50, "changed": ["nut-115-1-nut1#17", "nut-115-1-nut1#21", "nut-115-1-nut1#32", "nut-115-1-nut1#37", "nut-115-1-nut1#39", "nut-115-1-nut1#45"], "doubt": 0, "cats": {"正解理由": 4, "錯選項理由": 2}, "usd": 0.89, "min": 1.8}
+{"mode": "review", "pid": "nut-115-1-nut2", "at": "2026-12-23 08:28", "n": 50, "changed": ["nut-115-1-nut2#7", "nut-115-1-nut2#9", "nut-115-1-nut2#15", "nut-115-1-nut2#30"], "doubt": 1, "cats": {"錯選項理由": 1, "正解理由": 3}, "usd": 0.8, "min": 1.6}
+{"mode": "review", "pid": "nut-115-1-nut3", "at": "2026-12-23 08:28", "n": 40, "changed": ["nut-115-1-nut3#9", "nut-115-1-nut3#11", "nut-115-1-nut3#23", "nut-115-1-nut3#39"], "doubt": 2, "cats": {"錯選項理由": 3, "正解理由": 1}, "usd": 0.79, "min": 1.6}
+{"mode": "review", "pid": "phs-115-1-phs001", "at": "2026-12-23 08:28", "n": 39, "changed": [], "doubt": 0, "cats": {}, "usd": 0.67, "min": 0.4}
+{"mode": "review", "pid": "phs-115-1-phs003", "at": "2026-12-23 08:28", "n": 39, "changed": [], "doubt": 0, "cats": {}, "usd": 0.34, "min": 0.5}
+{"mode": "review", "pid": "nut-115-1-nut4", "at": "2026-12-23 08:28", "n": 39, "changed": ["nut-115-1-nut4#22", "nut-115-1-nut4#31"], "doubt": 2, "cats": {"法條": 1, "數字計算": 1}, "usd": 0.84, "min": 1.6}
+{"mode": "review", "pid": "phs-115-1-phs004", "at": "2026-12-23 08:29", "n": 38, "changed": [], "doubt": 0, "cats": {}, "usd": 0.41, "min": 0.4}
+{"mode": "review", "pid": "phs-115-1-phs006", "at": "2026-12-23 08:29", "n": 40, "changed": [], "doubt": 0, "cats": {}, "usd": 0.29, "min": 0.3}
+{"mode": "review", "pid": "phs-115-1-phs005", "at": "2026-12-23 08:29", "n": 40, "changed": [], "doubt": 0, "cats": {}, "usd": 0.56, "min": 0.6}
+{"mode": "review", "pid": "psy-115-1-psya002", "at": "2026-12-23 08:29", "n": 40, "changed": [], "doubt": 0, "cats": {}, "usd": 0.3, "min": 0.4}
+{"mode": "review", "pid": "nut-115-1-nut6", "at": "2026-12-23 08:29", "n": 50, "changed": ["nut-115-1-nut6#20", "nut-115-1-nut6#30", "nut-115-1-nut6#32"], "doubt": 2, "cats": {"出處": 1, "正解理由": 2}, "usd": 0.9, "min": 1.7}
+{"mode": "review", "pid": "psy-115-1-psya003", "at": "2026-12-23 08:29", "n": 40, "changed": [], "doubt": 0, "cats": {}, "usd": 0.31, "min": 0.4}
+{"mode": "review", "pid": "psy-115-1-psya001", "at": "2026-12-23 08:30", "n": 40, "changed": [], "doubt": 1, "cats": {}, "usd": 0.57, "min": 0.8}
+{"mode": "review", "pid": "nut-115-1-nut5", "at": "2026-12-23 08:30", "n": 50, "changed": ["nut-115-1-nut5#15", "nut-115-1-nut5#31"], "doubt": 3, "cats": {"法條": 1, "正解理由": 1}, "usd": 1.27, "min": 3.2}
+{"mode": "review", "pid": "psy-115-1-psya004", "at": "2026-12-23 08:30", "n": 40, "changed": [], "doubt": 0, "cats": {}, "usd": 0.37, "min": 0.5}
+{"mode": "review", "pid": "psy-115-1-psya005", "at": "2026-12-23 08:30", "n": 39, "changed": [], "doubt": 0, "cats": {}, "usd": 0.32, "min": 0.5}
+{"mode": "review", "pid": "psy-115-1-psya006", "at": "2026-12-23 08:30", "n": 40, "changed": [], "doubt": 0, "cats": {}, "usd": 0.32, "min": 0.5}
+{"mode": "review", "pid": "psy-115-1-psyb001", "at": "2026-12-23 08:30", "n": 39, "changed": [], "doubt": 0, "cats": {}, "usd": 0.31, "min": 0.4}
+{"mode": "review", "pid": "psy-115-1-psyb002", "at": "2026-12-23 08:30", "n": 39, "changed": [], "doubt": 0, "cats": {}, "usd": 0.31, "min": 0.4}
+{"mode": "review", "pid": "psy-115-1-psyb004", "at": "2026-12-23 08:30", "n": 39, "changed": [], "doubt": 0, "cats": {}, "usd": 0.33, "min": 0.5}
+{"mode": "review", "pid": "psy-115-1-psyb003", "at": "2026-12-23 08:30", "n": 40, "changed": [], "doubt": 0, "cats": {}, "usd": 0.45, "min": 0.4}
+{"mode": "review", "pid": "psy-115-1-psyb006", "at": "2026-12-23 08:30", "n": 39, "changed": [], "doubt": 0, "cats": {}, "usd": 0.29, "min": 0.3}
+{"mode": "review", "pid": "psy-115-1-psyb005", "at": "2026-12-23 08:30", "n": 40, "changed": [], "doubt": 0, "cats": {}, "usd": 0.32, "min": 0.4}
+{"mode": "review", "pid": "pt-115-1-pt2", "at": "2026-12-23 08:32", "n": 79, "changed": ["pt-115-1-pt2#7", "pt-115-1-pt2#35", "pt-115-1-pt2#41", "pt-115-1-pt2#54"], "doubt": 0, "cats": {"法條": 3, "錯選項理由": 1}, "usd": 1.02, "min": 1.8}
+{"mode": "review", "pid": "pt-115-1-pt1", "at": "2026-12-23 08:33", "n": 78, "changed": ["pt-115-1-pt1#5", "pt-115-1-pt1#20", "pt-115-1-pt1#24", "pt-115-1-pt1#26", "pt-115-1-pt1#41", "pt-115-1-pt1#57", "pt-115-1-pt1#61"], "doubt": 4, "cats": {"錯選項理由": 7}, "usd": 1.33, "min": 2.9}
+{"mode": "review", "pid": "pt-115-1-pt6", "at": "2026-12-23 08:33", "n": 79, "changed": ["pt-115-1-pt6#9", "pt-115-1-pt6#30", "pt-115-1-pt6#34", "pt-115-1-pt6#68"], "doubt": 3, "cats": {"正解理由": 1, "錯選項理由": 2, "數字計算": 1}, "usd": 1.14, "min": 2.3}
+{"mode": "review", "pid": "rad-115-1-rad1", "at": "2026-12-23 08:33", "n": 80, "changed": [], "doubt": 0, "cats": {}, "usd": 0.49, "min": 0.8}
+{"mode": "review", "pid": "pt-115-1-pt4", "at": "2026-12-23 08:33", "n": 79, "changed": ["pt-115-1-pt4#8", "pt-115-1-pt4#10", "pt-115-1-pt4#19", "pt-115-1-pt4#26", "pt-115-1-pt4#28", "pt-115-1-pt4#30", "pt-115-1-pt4#36", "pt-115-1-pt4#37", "pt-115-1-pt4#43", "pt-115-1-pt4#44", "pt-115-1-pt4#51", "pt-115-1-pt4#71", "pt-115-1-pt4#76"], "doubt": 0, "cats": {"正解理由": 9, "錯選項理由": 4}, "usd": 1.48, "min": 3.0}
+{"mode": "review", "pid": "pt-115-1-pt3", "at": "2026-12-23 08:33", "n": 79, "changed": ["pt-115-1-pt3#18", "pt-115-1-pt3#21", "pt-115-1-pt3#23", "pt-115-1-pt3#26", "pt-115-1-pt3#35", "pt-115-1-pt3#46", "pt-115-1-pt3#49", "pt-115-1-pt3#51", "pt-115-1-pt3#57", "pt-115-1-pt3#59", "pt-115-1-pt3#73", "pt-115-1-pt3#74", "pt-115-1-pt3#78"], "doubt": 4, "cats": {"出處": 1, "正解理由": 7, "錯選項理由": 5}, "usd": 1.75, "min": 3.4}
+{"mode": "review", "pid": "pt-115-1-pt5", "at": "2026-12-23 08:34", "n": 76, "changed": ["pt-115-1-pt5#2", "pt-115-1-pt5#10", "pt-115-1-pt5#23", "pt-115-1-pt5#27", "pt-115-1-pt5#40", "pt-115-1-pt5#43", "pt-115-1-pt5#45", "pt-115-1-pt5#56", "pt-115-1-pt5#58", "pt-115-1-pt5#60", "pt-115-1-pt5#69", "pt-115-1-pt5#71", "pt-115-1-pt5#79"], "doubt": 1, "cats": {"正解理由": 8, "錯選項理由": 5}, "usd": 1.5, "min": 3.4}
+{"mode": "review", "pid": "rad-115-1-rad2", "at": "2026-12-23 08:34", "n": 77, "changed": [], "doubt": 0, "cats": {}, "usd": 0.72, "min": 1.0}
+{"mode": "review", "pid": "rad-115-1-rad3", "at": "2026-12-23 08:34", "n": 80, "changed": [], "doubt": 0, "cats": {}, "usd": 0.69, "min": 1.0}
+{"mode": "review", "pid": "rad-115-1-rad4", "at": "2026-12-23 08:34", "n": 79, "changed": [], "doubt": 0, "cats": {}, "usd": 0.91, "min": 1.0}
+{"mode": "review", "pid": "rad-115-1-rad5", "at": "2026-12-23 08:34", "n": 80, "changed": [], "doubt": 0, "cats": {}, "usd": 0.64, "min": 1.0}
+{"mode": "review", "pid": "rad-115-1-rad6", "at": "2026-12-23 08:34", "n": 78, "changed": [], "doubt": 0, "cats": {}, "usd": 0.7, "min": 0.9}
+{"mode": "review", "pid": "tcm-115-1-cmb2", "at": "2026-12-23 08:35", "n": 79, "changed": ["tcm-115-1-cmb2#2"], "doubt": 0, "cats": {"正解理由": 1}, "usd": 0.68, "min": 1.1}
+{"mode": "review", "pid": "tcm-115-1-cmc1", "at": "2026-12-23 08:35", "n": 80, "changed": [], "doubt": 1, "cats": {}, "usd": 0.79, "min": 1.3}
+{"mode": "review", "pid": "nur-114-3-nur1", "at": "2026-12-23 08:35", "n": 50, "changed": ["nur-114-3-nur1#17"], "doubt": 0, "cats": {"錯選項理由": 1}, "usd": 0.52, "min": 0.8}
+{"mode": "review", "pid": "tcm-115-1-cmb1", "at": "2026-12-23 08:35", "n": 80, "changed": ["tcm-115-1-cmb1#19", "tcm-115-1-cmb1#36", "tcm-115-1-cmb1#54", "tcm-115-1-cmb1#76"], "doubt": 0, "cats": {"錯選項理由": 4}, "usd": 0.91, "min": 1.9}
+{"mode": "review", "pid": "tcm-115-1-cmc2", "at": "2026-12-23 08:36", "n": 80, "changed": ["tcm-115-1-cmc2#64"], "doubt": 1, "cats": {"正解理由": 1}, "usd": 0.86, "min": 1.6}
+{"mode": "review", "pid": "nur-114-3-nur3", "at": "2026-12-23 08:36", "n": 50, "changed": [], "doubt": 1, "cats": {}, "usd": 0.57, "min": 0.9}
+{"mode": "review", "pid": "nur-114-3-nur2", "at": "2026-12-23 08:36", "n": 50, "changed": ["nur-114-3-nur2#24"], "doubt": 2, "cats": {"法條": 1}, "usd": 0.66, "min": 1.4}
+{"mode": "review", "pid": "nur-114-3-nur4", "at": "2026-12-23 08:36", "n": 50, "changed": ["nur-114-3-nur4#19"], "doubt": 0, "cats": {"錯選項理由": 1}, "usd": 0.62, "min": 0.9}
+{"mode": "review", "pid": "aud-114-2-aud1", "at": "2026-12-23 08:36", "n": 43, "changed": [], "doubt": 0, "cats": {}, "usd": 0.44, "min": 0.6}
+{"mode": "review", "pid": "tcm-115-1-cmc3", "at": "2026-12-23 08:36", "n": 79, "changed": ["tcm-115-1-cmc3#10"], "doubt": 2, "cats": {"錯選項理由": 1}, "usd": 1.0, "min": 2.0}
+{"mode": "review", "pid": "tcm-115-1-cmc4", "at": "2026-12-23 08:37", "n": 77, "changed": ["tcm-115-1-cmc4#48", "tcm-115-1-cmc4#74"], "doubt": 0, "cats": {"錯選項理由": 2}, "usd": 0.87, "min": 1.8}
+{"mode": "review", "pid": "aud-114-2-aud2", "at": "2026-12-23 08:37", "n": 49, "changed": [], "doubt": 0, "cats": {}, "usd": 0.5, "min": 0.8}
+{"mode": "review", "pid": "nur-114-3-nur5", "at": "2026-12-23 08:37", "n": 50, "changed": ["nur-114-3-nur5#29"], "doubt": 0, "cats": {"錯選項理由": 1}, "usd": 0.57, "min": 0.9}
+{"mode": "review", "pid": "aud-114-2-aud4", "at": "2026-12-23 08:37", "n": 47, "changed": [], "doubt": 0, "cats": {}, "usd": 0.41, "min": 0.7}
+{"mode": "review", "pid": "aud-114-2-aud5", "at": "2026-12-23 08:37", "n": 46, "changed": [], "doubt": 0, "cats": {}, "usd": 0.42, "min": 0.7}
+{"mode": "review", "pid": "aud-114-2-aud6", "at": "2026-12-23 08:37", "n": 46, "changed": [], "doubt": 0, "cats": {}, "usd": 0.36, "min": 0.5}
+{"mode": "review", "pid": "aud-114-2-aud3", "at": "2026-12-23 08:37", "n": 47, "changed": ["aud-114-2-aud3#47"], "doubt": 1, "cats": {"錯選項理由": 1}, "usd": 0.81, "min": 1.4}
+{"mode": "review", "pid": "den-114-2-dent3", "at": "2026-12-23 08:39", "n": 80, "changed": ["den-114-2-dent3#30", "den-114-2-dent3#44"], "doubt": 2, "cats": {"正解理由": 2}, "usd": 1.06, "min": 1.8}
+{"mode": "review", "pid": "den-114-2-dent2", "at": "2026-12-23 08:39", "n": 79, "changed": ["den-114-2-dent2#11", "den-114-2-dent2#70"], "doubt": 2, "cats": {"錯選項理由": 1, "正解理由": 1}, "usd": 1.22, "min": 2.1}
+{"mode": "review", "pid": "den-114-2-dent1", "at": "2026-12-23 08:39", "n": 80, "changed": ["den-114-2-dent1#3"], "doubt": 3, "cats": {"錯選項理由": 1}, "usd": 1.13, "min": 2.3}
+{"mode": "review", "pid": "den-114-2-dent4", "at": "2026-12-23 08:39", "n": 80, "changed": ["den-114-2-dent4#16", "den-114-2-dent4#34", "den-114-2-dent4#49", "den-114-2-dent4#56", "den-114-2-dent4#71"], "doubt": 0, "cats": {"錯選項理由": 4, "法條": 1}, "usd": 1.34, "min": 2.1}
+{"mode": "review", "pid": "doc-114-2-med3", "at": "2026-12-23 08:39", "n": 80, "changed": ["doc-114-2-med3#56"], "doubt": 0, "cats": {"數字計算": 1}, "usd": 1.05, "min": 1.4}
+{"mode": "review", "pid": "doc-114-2-med1", "at": "2026-12-23 08:39", "n": 100, "changed": ["doc-114-2-med1#29"], "doubt": 1, "cats": {"正解理由": 1}, "usd": 1.04, "min": 1.6}
+{"mode": "review", "pid": "den-114-2-dent6", "at": "2026-12-23 08:39", "n": 80, "changed": ["den-114-2-dent6#79"], "doubt": 3, "cats": {"法條": 1}, "usd": 1.2, "min": 2.2}
+{"mode": "review", "pid": "den-114-2-dent5", "at": "2026-12-23 08:40", "n": 79, "changed": ["den-114-2-dent5#35", "den-114-2-dent5#40", "den-114-2-dent5#71"], "doubt": 1, "cats": {"正解理由": 1, "錯選項理由": 2}, "usd": 1.23, "min": 2.5}
+{"mode": "review", "pid": "doc-114-2-med2", "at": "2026-12-23 08:40", "n": 100, "changed": ["doc-114-2-med2#49", "doc-114-2-med2#60", "doc-114-2-med2#92"], "doubt": 2, "cats": {"出處": 1, "正解理由": 1, "錯選項理由": 1}, "usd": 1.23, "min": 2.2}
+{"mode": "review", "pid": "doc-114-2-med4", "at": "2026-12-23 08:40", "n": 80, "changed": ["doc-114-2-med4#1", "doc-114-2-med4#75"], "doubt": 1, "cats": {"數字計算": 1, "正解理由": 1}, "usd": 1.21, "min": 2.0}
+{"mode": "review", "pid": "mid-114-2-mid2", "at": "2026-12-23 08:40", "n": 48, "changed": [], "doubt": 0, "cats": {}, "usd": 0.34, "min": 0.5}
+{"mode": "review", "pid": "mid-114-2-mid1", "at": "2026-12-23 08:40", "n": 50, "changed": ["mid-114-2-mid1#41"], "doubt": 0, "cats": {"錯選項理由": 1}, "usd": 0.54, "min": 0.7}
+{"mode": "review", "pid": "doc-114-2-med5", "at": "2026-12-23 08:40", "n": 80, "changed": [], "doubt": 0, "cats": {}, "usd": 0.84, "min": 1.3}
+{"mode": "review", "pid": "mid-114-2-mid3", "at": "2026-12-23 08:40", "n": 44, "changed": [], "doubt": 0, "cats": {}, "usd": 0.35, "min": 0.6}
+{"mode": "review", "pid": "mid-114-2-mid4", "at": "2026-12-23 08:41", "n": 77, "changed": [], "doubt": 0, "cats": {}, "usd": 0.54, "min": 0.8}
+{"mode": "review", "pid": "doc-114-2-med6", "at": "2026-12-23 08:41", "n": 80, "changed": ["doc-114-2-med6#49", "doc-114-2-med6#67", "doc-114-2-med6#76"], "doubt": 0, "cats": {"錯選項理由": 2, "數字計算": 1}, "usd": 1.1, "min": 1.9}
+{"mode": "review", "pid": "nur-114-2-nur1", "at": "2026-12-23 08:41", "n": 49, "changed": [], "doubt": 0, "cats": {}, "usd": 0.31, "min": 0.5}
+{"mode": "review", "pid": "mid-114-2-mid5", "at": "2026-12-23 08:41", "n": 78, "changed": ["mid-114-2-mid5#65"], "doubt": 0, "cats": {"錯選項理由": 1}, "usd": 0.78, "min": 1.2}
+{"mode": "review", "pid": "nur-114-2-nur3", "at": "2026-12-23 08:42", "n": 50, "changed": [], "doubt": 1, "cats": {}, "usd": 0.33, "min": 0.5}
+{"mode": "review", "pid": "mlt-114-2-mlt3", "at": "2026-12-23 08:42", "n": 80, "changed": ["mlt-114-2-mlt3#14", "mlt-114-2-mlt3#40", "mlt-114-2-mlt3#57"], "doubt": 1, "cats": {"錯選項理由": 2, "正解理由": 1}, "usd": 0.93, "min": 1.9}
+{"mode": "review", "pid": "nur-114-2-nur2", "at": "2026-12-23 08:42", "n": 48, "changed": ["nur-114-2-nur2#33"], "doubt": 0, "cats": {"錯選項理由": 1}, "usd": 0.6, "min": 1.1}
+{"mode": "review", "pid": "mlt-114-2-mlt1", "at": "2026-12-23 08:42", "n": 80, "changed": ["mlt-114-2-mlt1#4", "mlt-114-2-mlt1#6", "mlt-114-2-mlt1#7", "mlt-114-2-mlt1#9", "mlt-114-2-mlt1#33", "mlt-114-2-mlt1#42"], "doubt": 2, "cats": {"錯選項理由": 2, "數字計算": 2, "正解理由": 2}, "usd": 1.38, "min": 2.5}
+{"mode": "review", "pid": "mlt-114-2-mlt2", "at": "2026-12-23 08:43", "n": 80, "changed": ["mlt-114-2-mlt2#13", "mlt-114-2-mlt2#27", "mlt-114-2-mlt2#35", "mlt-114-2-mlt2#45"], "doubt": 3, "cats": {"正解理由": 1, "錯選項理由": 3}, "usd": 1.26, "min": 2.7}
+{"mode": "review", "pid": "mlt-114-2-mlt4", "at": "2026-12-23 08:43", "n": 79, "changed": ["mlt-114-2-mlt4#25", "mlt-114-2-mlt4#32", "mlt-114-2-mlt4#65", "mlt-114-2-mlt4#67", "mlt-114-2-mlt4#73"], "doubt": 1, "cats": {"錯選項理由": 3, "正解理由": 2}, "usd": 1.09, "min": 2.2}
+{"mode": "review", "pid": "nur-114-2-nur5", "at": "2026-12-23 08:43", "n": 49, "changed": ["nur-114-2-nur5#28"], "doubt": 0, "cats": {"正解理由": 1}, "usd": 0.61, "min": 1.1}
+{"mode": "review", "pid": "nur-114-2-nur4", "at": "2026-12-23 08:43", "n": 50, "changed": ["nur-114-2-nur4#11", "nur-114-2-nur4#44"], "doubt": 2, "cats": {"數字計算": 2}, "usd": 0.68, "min": 1.3}
+{"mode": "review", "pid": "mlt-114-2-mlt5", "at": "2026-12-23 08:44", "n": 79, "changed": ["mlt-114-2-mlt5#24", "mlt-114-2-mlt5#39", "mlt-114-2-mlt5#65", "mlt-114-2-mlt5#73"], "doubt": 5, "cats": {"數字計算": 2, "錯選項理由": 2}, "usd": 1.27, "min": 2.8}
+{"mode": "review", "pid": "mlt-114-2-mlt6", "at": "2026-12-23 08:44", "n": 79, "changed": ["mlt-114-2-mlt6#17", "mlt-114-2-mlt6#36", "mlt-114-2-mlt6#50", "mlt-114-2-mlt6#56", "mlt-114-2-mlt6#65", "mlt-114-2-mlt6#71", "mlt-114-2-mlt6#73"], "doubt": 2, "cats": {"錯選項理由": 4, "正解理由": 3}, "usd": 1.2, "min": 2.6}
+{"mode": "review", "pid": "nut-114-2-nut1", "at": "2026-12-23 08:44", "n": 50, "changed": ["nut-114-2-nut1#37", "nut-114-2-nut1#40", "nut-114-2-nut1#43", "nut-114-2-nut1#44", "nut-114-2-nut1#50"], "doubt": 0, "cats": {"錯選項理由": 4, "數字計算": 1}, "usd": 0.76, "min": 1.3}
+{"mode": "review", "pid": "nut-114-2-nut2", "at": "2026-12-23 08:44", "n": 50, "changed": ["nut-114-2-nut2#7", "nut-114-2-nut2#15"], "doubt": 1, "cats": {"錯選項理由": 1, "正解理由": 1}, "usd": 0.66, "min": 1.2}
+{"mode": "review", "pid": "opt-114-2-opt1", "at": "2026-12-23 08:44", "n": 43, "changed": ["opt-114-2-opt1#22"], "doubt": 0, "cats": {"錯選項理由": 1}, "usd": 0.63, "min": 0.8}
+{"mode": "review", "pid": "opt-114-2-opt2", "at": "2026-12-23 08:44", "n": 46, "changed": [], "doubt": 0, "cats": {}, "usd": 0.41, "min": 0.8}
+{"mode": "review", "pid": "opt-114-2-opt3", "at": "2026-12-23 08:45", "n": 48, "changed": [], "doubt": 0, "cats": {}, "usd": 0.41, "min": 0.8}
+{"mode": "review", "pid": "opt-114-2-opt4", "at": "2026-12-23 08:45", "n": 46, "changed": [], "doubt": 0, "cats": {}, "usd": 0.43, "min": 0.8}
+{"mode": "review", "pid": "opt-114-2-opt5", "at": "2026-12-23 08:45", "n": 49, "changed": [], "doubt": 0, "cats": {}, "usd": 0.41, "min": 0.6}
+{"mode": "review", "pid": "nut-114-2-nut3", "at": "2026-12-23 08:45", "n": 40, "changed": ["nut-114-2-nut3#4", "nut-114-2-nut3#30", "nut-114-2-nut3#32"], "doubt": 4, "cats": {"數字計算": 1, "錯選項理由": 1, "正解理由": 1}, "usd": 0.82, "min": 1.7}
+{"mode": "review", "pid": "nut-114-2-nut4", "at": "2026-12-23 08:45", "n": 40, "changed": ["nut-114-2-nut4#4", "nut-114-2-nut4#20", "nut-114-2-nut4#32"], "doubt": 0, "cats": {"錯選項理由": 2, "出處": 1}, "usd": 0.79, "min": 1.3}
+{"mode": "review", "pid": "nut-114-2-nut6", "at": "2026-12-23 08:45", "n": 49, "changed": ["nut-114-2-nut6#6", "nut-114-2-nut6#27", "nut-114-2-nut6#41"], "doubt": 2, "cats": {"出處": 3}, "usd": 0.98, "min": 2.0}
+{"mode": "review", "pid": "ot-114-2-ot2", "at": "2026-12-23 08:46", "n": 79, "changed": ["ot-114-2-ot2#22", "ot-114-2-ot2#21", "ot-114-2-ot2#43"], "doubt": 1, "cats": {"出處": 1, "法條": 1, "正解理由": 1}, "usd": 0.99, "min": 1.6}
+{"mode": "review", "pid": "ot-114-2-ot1", "at": "2026-12-23 08:46", "n": 80, "changed": ["ot-114-2-ot1#3", "ot-114-2-ot1#20", "ot-114-2-ot1#26", "ot-114-2-ot1#27", "ot-114-2-ot1#31", "ot-114-2-ot1#66"], "doubt": 2, "cats": {"正解理由": 4, "錯選項理由": 2}, "usd": 1.0, "min": 2.0}
+{"mode": "review", "pid": "ot-114-2-ot4", "at": "2026-12-23 08:46", "n": 80, "changed": ["ot-114-2-ot4#11", "ot-114-2-ot4#17", "ot-114-2-ot4#26", "ot-114-2-ot4#53"], "doubt": 2, "cats": {"錯選項理由": 3, "正解理由": 1}, "usd": 0.99, "min": 1.7}
+{"mode": "review", "pid": "ot-114-2-ot6", "at": "2026-12-23 08:47", "n": 80, "changed": ["ot-114-2-ot6#4", "ot-114-2-ot6#9", "ot-114-2-ot6#47", "ot-114-2-ot6#64", "ot-114-2-ot6#76", "ot-114-2-ot6#79"], "doubt": 1, "cats": {"錯選項理由": 5, "正解理由": 1}, "usd": 1.03, "min": 1.9}
+{"mode": "review", "pid": "ot-114-2-ot5", "at": "2026-12-23 08:47", "n": 77, "changed": ["ot-114-2-ot5#3", "ot-114-2-ot5#4", "ot-114-2-ot5#5", "ot-114-2-ot5#7", "ot-114-2-ot5#14"], "doubt": 1, "cats": {"錯選項理由": 3, "正解理由": 2}, "usd": 1.04, "min": 2.2}
+{"mode": "review", "pid": "pt-114-2-pt2", "at": "2026-12-23 08:47", "n": 80, "changed": ["pt-114-2-pt2#4", "pt-114-2-pt2#20", "pt-114-2-pt2#35"], "doubt": 1, "cats": {"出處": 2, "數字計算": 1}, "usd": 1.09, "min": 1.8}
+{"mode": "review", "pid": "ot-114-2-ot3", "at": "2026-12-23 08:48", "n": 80, "changed": ["ot-114-2-ot3#1", "ot-114-2-ot3#13", "ot-114-2-ot3#16", "ot-114-2-ot3#22", "ot-114-2-ot3#24", "ot-114-2-ot3#40", "ot-114-2-ot3#55", "ot-114-2-ot3#60", "ot-114-2-ot3#74", "ot-114-2-ot3#79"], "doubt": 2, "cats": {"出處": 1, "錯選項理由": 6, "正解理由": 3}, "usd": 1.27, "min": 3.0}
+{"mode": "review", "pid": "pt-114-2-pt1", "at": "2026-12-23 08:48", "n": 79, "changed": ["pt-114-2-pt1#7", "pt-114-2-pt1#50", "pt-114-2-pt1#55", "pt-114-2-pt1#71", "pt-114-2-pt1#72", "pt-114-2-pt1#75", "pt-114-2-pt1#76", "pt-114-2-pt1#78"], "doubt": 2, "cats": {"錯選項理由": 4, "正解理由": 4}, "usd": 1.29, "min": 2.8}
+{"mode": "review", "pid": "rad-114-2-rad1", "at": "2026-12-23 08:48", "n": 75, "changed": [], "doubt": 0, "cats": {}, "usd": 0.45, "min": 0.6}
+{"mode": "review", "pid": "nut-114-2-nut5", "at": "2026-12-23 08:48", "n": 50, "changed": ["nut-114-2-nut5#12", "nut-114-2-nut5#13", "nut-114-2-nut5#30"], "doubt": 4, "cats": {"錯選項理由": 2, "法條": 1}, "usd": 1.65, "min": 4.4}
+{"mode": "review", "pid": "rad-114-2-rad2", "at": "2026-12-23 08:48", "n": 74, "changed": [], "doubt": 0, "cats": {}, "usd": 0.62, "min": 0.9}
+{"mode": "review", "pid": "rad-114-2-rad3", "at": "2026-12-23 08:49", "n": 78, "changed": [], "doubt": 0, "cats": {}, "usd": 0.75, "min": 1.1}
+{"mode": "review", "pid": "rad-114-2-rad4", "at": "2026-12-23 08:49", "n": 74, "changed": [], "doubt": 0, "cats": {}, "usd": 0.77, "min": 0.8}
+{"mode": "review", "pid": "pt-114-2-pt3", "at": "2026-12-23 08:49", "n": 79, "changed": ["pt-114-2-pt3#1", "pt-114-2-pt3#5", "pt-114-2-pt3#20", "pt-114-2-pt3#28", "pt-114-2-pt3#49", "pt-114-2-pt3#51", "pt-114-2-pt3#52", "pt-114-2-pt3#70", "pt-114-2-pt3#72", "pt-114-2-pt3#73"], "doubt": 6, "cats": {"錯選項理由": 4, "正解理由": 6}, "usd": 1.72, "min": 3.8}
+{"mode": "review", "pid": "rt-114-2-rt1", "at": "2026-12-23 08:49", "n": 72, "changed": [], "doubt": 0, "cats": {}, "usd": 0.46, "min": 0.7}
+{"mode": "review", "pid": "rad-114-2-rad5", "at": "2026-12-23 08:49", "n": 74, "changed": [], "doubt": 0, "cats": {}, "usd": 0.74, "min": 1.1}
+{"mode": "review", "pid": "rad-114-2-rad6", "at": "2026-12-23 08:49", "n": 77, "changed": [], "doubt": 0, "cats": {}, "usd": 0.79, "min": 1.0}
+{"mode": "review", "pid": "pt-114-2-pt6", "at": "2026-12-23 08:49", "n": 79, "changed": ["pt-114-2-pt6#16", "pt-114-2-pt6#21", "pt-114-2-pt6#22", "pt-114-2-pt6#30", "pt-114-2-pt6#49", "pt-114-2-pt6#77"], "doubt": 0, "cats": {"數字計算": 2, "錯選項理由": 1, "正解理由": 2, "出處": 1}, "usd": 1.29, "min": 2.4}
+{"mode": "review", "pid": "pt-114-2-pt4", "at": "2026-12-23 08:49", "n": 78, "changed": ["pt-114-2-pt4#1", "pt-114-2-pt4#15", "pt-114-2-pt4#16", "pt-114-2-pt4#19", "pt-114-2-pt4#21", "pt-114-2-pt4#68", "pt-114-2-pt4#71", "pt-114-2-pt4#74"], "doubt": 4, "cats": {"正解理由": 3, "錯選項理由": 5}, "usd": 1.36, "min": 3.2}
+{"mode": "review", "pid": "rt-114-2-rt2", "at": "2026-12-23 08:49", "n": 72, "changed": [], "doubt": 0, "cats": {}, "usd": 0.6, "min": 0.9}
+{"mode": "review", "pid": "pt-114-2-pt5", "at": "2026-12-23 08:49", "n": 78, "changed": ["pt-114-2-pt5#6", "pt-114-2-pt5#12", "pt-114-2-pt5#31", "pt-114-2-pt5#41", "pt-114-2-pt5#43", "pt-114-2-pt5#45", "pt-114-2-pt5#53", "pt-114-2-pt5#58"], "doubt": 5, "cats": {"正解理由": 7, "錯選項理由": 1}, "usd": 1.38, "min": 2.9}
+{"mode": "review", "pid": "rt-114-2-rt3", "at": "2026-12-23 08:50", "n": 64, "changed": [], "doubt": 0, "cats": {}, "usd": 0.47, "min": 0.8}
+{"mode": "review", "pid": "rt-114-2-rt4", "at": "2026-12-23 08:50", "n": 71, "changed": [], "doubt": 0, "cats": {}, "usd": 0.69, "min": 0.9}
+{"mode": "review", "pid": "slp-114-2-slp1", "at": "2026-12-23 08:50", "n": 46, "changed": [], "doubt": 0, "cats": {}, "usd": 0.37, "min": 0.6}
+{"mode": "review", "pid": "rt-114-2-rt6", "at": "2026-12-23 08:50", "n": 75, "changed": [], "doubt": 0, "cats": {}, "usd": 0.51, "min": 0.7}
+{"mode": "review", "pid": "rt-114-2-rt5", "at": "2026-12-23 08:50", "n": 73, "changed": [], "doubt": 0, "cats": {}, "usd": 0.54, "min": 0.9}
+{"mode": "review", "pid": "slp-114-2-slp3", "at": "2026-12-23 08:50", "n": 48, "changed": [], "doubt": 0, "cats": {}, "usd": 0.37, "min": 0.6}
+{"mode": "review", "pid": "slp-114-2-slp4", "at": "2026-12-23 08:50", "n": 49, "changed": [], "doubt": 0, "cats": {}, "usd": 0.42, "min": 0.7}
+{"mode": "review", "pid": "slp-114-2-slp6", "at": "2026-12-23 08:50", "n": 49, "changed": [], "doubt": 0, "cats": {}, "usd": 0.4, "min": 0.7}
+{"mode": "review", "pid": "slp-114-2-slp2", "at": "2026-12-23 08:50", "n": 48, "changed": [], "doubt": 1, "cats": {}, "usd": 0.73, "min": 1.1}
+{"mode": "review", "pid": "slp-114-2-slp5", "at": "2026-12-23 08:51", "n": 49, "changed": ["slp-114-2-slp5#1"], "doubt": 0, "cats": {"錯選項理由": 1}, "usd": 0.64, "min": 1.1}
+{"mode": "review", "pid": "vet-114-2-vet2", "at": "2026-12-23 08:51", "n": 74, "changed": [], "doubt": 0, "cats": {}, "usd": 0.45, "min": 0.7}
+{"mode": "review", "pid": "vet-114-2-vet1", "at": "2026-12-23 08:51", "n": 73, "changed": [], "doubt": 0, "cats": {}, "usd": 0.75, "min": 0.9}
+{"mode": "review", "pid": "tcm-114-2-cmb2", "at": "2026-12-23 08:51", "n": 80, "changed": ["tcm-114-2-cmb2#37"], "doubt": 0, "cats": {"錯選項理由": 1}, "usd": 0.78, "min": 1.4}
+{"mode": "review", "pid": "vet-114-2-vet3", "at": "2026-12-23 08:51", "n": 70, "changed": [], "doubt": 0, "cats": {}, "usd": 0.55, "min": 0.8}
+{"mode": "review", "pid": "tcm-114-2-cmb1", "at": "2026-12-23 08:52", "n": 80, "changed": ["tcm-114-2-cmb1#38"], "doubt": 2, "cats": {"錯選項理由": 1}, "usd": 0.92, "min": 1.9}
+{"mode": "review", "pid": "tcm-114-2-cmc2", "at": "2026-12-23 08:52", "n": 79, "changed": ["tcm-114-2-cmc2#53"], "doubt": 2, "cats": {"錯選項理由": 1}, "usd": 0.91, "min": 1.8}
+{"mode": "review", "pid": "vet-114-2-vet4", "at": "2026-12-23 08:52", "n": 77, "changed": [], "doubt": 0, "cats": {}, "usd": 0.7, "min": 1.0}
+{"mode": "review", "pid": "tcm-114-2-cmc4", "at": "2026-12-23 08:52", "n": 77, "changed": ["tcm-114-2-cmc4#25", "tcm-114-2-cmc4#30"], "doubt": 1, "cats": {"錯選項理由": 1, "正解理由": 1}, "usd": 0.9, "min": 1.9}
+{"mode": "review", "pid": "chu-114-1-e002", "at": "2026-12-23 08:52", "n": 49, "changed": [], "doubt": 0, "cats": {}, "usd": 0.33, "min": 0.4}
+{"mode": "review", "pid": "tcm-114-2-cmc1", "at": "2026-12-23 08:52", "n": 80, "changed": ["tcm-114-2-cmc1#36"], "doubt": 2, "cats": {"錯選項理由": 1}, "usd": 0.97, "min": 2.1}

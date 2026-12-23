@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
     "Morganella morganii"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Providencia rettgeri 之 arginine dihydrolase、lysine decarboxylase 及 ornithine decarboxylase 三項反應均為陰性，故為正確答案。\n❌ (B) Klebsiella aerogenes 具 arginine dihydrolase 及 lysine decarboxylase 活性，非全陰性。\n❌ (C) Shigella sonnei 通常具 ornithine decarboxylase 活性，且不產 arginine dihydrolase，非全陰性。\n❌ (D) Morganella morganii 具 ornithine decarboxylase 活性（陽性），故不符。\n📚 出處：臨床微生物學課本 Enterobacteriaceae 生化鑑定表；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
+   "exp": "✅ (A) 說明：Providencia rettgeri 之 arginine dihydrolase、lysine decarboxylase 及 ornithine decarboxylase 三項反應均為陰性，故為正確答案。\n❌ (B) Klebsiella aerogenes 之 arginine dihydrolase 為陰性，但具 lysine decarboxylase 及 ornithine decarboxylase 活性，非全陰性。\n❌ (C) Shigella sonnei 通常具 ornithine decarboxylase 活性，且不產 arginine dihydrolase，非全陰性。\n❌ (D) Morganella morganii 具 ornithine decarboxylase 活性（陽性），故不符。\n📚 出處：臨床微生物學課本 Enterobacteriaceae 生化鑑定表；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
   },
   {
    "n": 24,
@@ -447,7 +447,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
     "indole test"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Vibrio cholerae 具 arginine dihydrolase（陽性），Aeromonas hydrophila 則為陰性，可用此試驗區別。\n❌ (A) 兩菌皆為 oxidase 陽性，無區別力。\n❌ (C) 兩菌皆可在 0％ NaCl 培養基生長，無法區別。\n❌ (D) indole 反應兩菌多為陽性，無區別力。\n📚 出處：臨床微生物學課本 Vibrio 與 Aeromonas 章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Vibrio 及 Aeromonas 章節。"
+   "exp": "✅ (B) 說明：Aeromonas hydrophila 具 arginine dihydrolase（陽性），Vibrio cholerae 則為陰性，可用此試驗區別。\n❌ (A) 兩菌皆為 oxidase 陽性，無區別力。\n❌ (C) 兩菌皆可在 0％ NaCl 培養基生長，無法區別。\n❌ (D) indole 反應兩菌多為陽性，無區別力。\n📚 出處：臨床微生物學課本 Vibrio 與 Aeromonas 章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Vibrio 及 Aeromonas 章節。"
   },
   {
    "n": 32,
@@ -489,7 +489,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
     "紫色"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Escherichia coli 可發酵 xylose、lactose 與 sucrose，在 XLD agar 上產酸使菌落呈黃色。\n❌ (A) 紅色為 Salmonella 等不發酵 xylose 菌落之表現（因產鹼）。\n❌ (C) 綠色為部分不產酸菌落（如 Shigella）之表現。\n❌ (D) 紫色非 XLD agar 典型 E. coli 菌落顏色。\n📚 出處：臨床微生物學課本 XLD agar 章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Culture Media 章節。"
+   "exp": "✅ (B) 說明：Escherichia coli 可發酵 xylose、lactose 與 sucrose，在 XLD agar 上產酸使菌落呈黃色。\n❌ (A) 紅色為 Shigella（不發酵 xylose）及 Salmonella（發酵 xylose 後再將 lysine 脫羧產鹼，多帶 H2S 黑色中心）菌落之表現。\n❌ (C) 綠色非 XLD agar 之典型菌落顏色；Shigella 呈綠色是在 Hektoen enteric（HE）agar 上的表現。\n❌ (D) 紫色非 XLD agar 典型 E. coli 菌落顏色。\n📚 出處：臨床微生物學課本 XLD agar 章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Culture Media 章節。"
   },
   {
    "n": 35,
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
     "HDL（high-density lipoprotein）receptor"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Cholera toxin 之 B 次單元與腸道上皮細胞之 GM1 ganglioside（glycoprotein）受體結合，經 A 次單元活化 adenylate cyclase 引起大量分泌，造成米湯狀腹瀉。\n❌ (A) LDL receptor 與 cholera toxin 之結合無關。\n❌ (C) Toll-like receptor 屬先天免疫受體，非毒素結合標的。\n❌ (D) HDL receptor 不參與 cholera toxin 致病機轉。\n📚 出處：臨床微生物學課本 Vibrio cholerae 致病機轉；Mahon & Lehman, Textbook of Diagnostic Microbiology, Vibrio 章節。"
+   "exp": "✅ (B) 說明：Cholera toxin 之 B 次單元與腸道上皮細胞之 GM1 ganglioside 受體結合（GM1 本質為醣脂質，選項寫作 glycoprotein 是用詞不精確），經 A 次單元活化 adenylate cyclase 引起大量分泌，造成米湯狀腹瀉。\n❌ (A) LDL receptor 與 cholera toxin 之結合無關。\n❌ (C) Toll-like receptor 屬先天免疫受體，非毒素結合標的。\n❌ (D) HDL receptor 不參與 cholera toxin 致病機轉。\n📚 出處：臨床微生物學課本 Vibrio cholerae 致病機轉；Mahon & Lehman, Textbook of Diagnostic Microbiology, Vibrio 章節。"
   },
   {
    "n": 39,
@@ -756,7 +756,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
     "8 μg/mL"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：微量稀釋法中，MIC 定義為能抑制細菌生長的最低抗生素濃度。1（1 μg/mL）與 2（2 μg/mL）有菌生長，3（4 μg/mL）與 4（8 μg/mL）無菌生長，故最低抑菌濃度為 4 μg/mL。\n❌ (A) 1 μg/mL 有細菌生長，代表該濃度無法抑制細菌，不可為 MIC。\n❌ (B) 2 μg/mL 同樣有細菌生長，仍低於 MIC。\n❌ (D) 8 μg/mL 雖無生長，但非「最低」抑制濃度，MIC 應取能抑制生長的最高稀釋倍數前一點（4 μg/mL）。\n📚 出處：臨床微生物學「最小抑菌濃度（MIC）判定與微量稀釋法」；CLSI M07 方法學章節。",
+   "exp": "✅ (C) 說明：微量稀釋法中，MIC 定義為能抑制細菌生長的最低抗生素濃度。1（1 μg/mL）與 2（2 μg/mL）有菌生長，3（4 μg/mL）與 4（8 μg/mL）無菌生長，故最低抑菌濃度為 4 μg/mL。\n❌ (A) 1 μg/mL 有細菌生長，代表該濃度無法抑制細菌，不可為 MIC。\n❌ (B) 2 μg/mL 同樣有細菌生長，仍低於 MIC。\n❌ (D) 8 μg/mL 雖無生長，但非「最低」抑制濃度，MIC 應取仍能抑制生長的最低濃度（即最高稀釋倍數），為 4 μg/mL。\n📚 出處：臨床微生物學「最小抑菌濃度（MIC）判定與微量稀釋法」；CLSI M07 方法學章節。",
    "fig": "img/q/115020_308_0503_53.webp"
   },
   {
@@ -885,7 +885,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
     "Staphylococcus spp."
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Leuconostoc spp. 天生具有內源性（intrinsic）萬古黴素抗藥性，因其細胞壁 peptidoglycan 前驅物末端為 D-lactate，萬古黴素無法結合，故對 vancomycin 天然抗藥。\n❌ (B) Abiotrophia（前稱 nutritionally variant streptococci）對萬古黴素通常具感受性，並非內源性抗藥。\n❌ (C) Porphyromonas 為革蘭氏陰性厭氧菌，對萬古黴素多具感受性，且 vancomycin 主用於革蘭氏陽性菌。\n❌ (D) Staphylococcus spp. 絕大多數對萬古黴素具感受性，僅 MRSA、VISA、VRSA 等為後天抗藥，非內源性。\n📚 出處：臨床微生物學「革蘭氏陽性球菌鑑定與抗藥性」章節；CLSI M100 表格列出 Leuconostoc、Pediococcus 為 intrinsic vancomycin resistance。"
+   "exp": "✅ (A) 說明：Leuconostoc spp. 天生具有內源性（intrinsic）萬古黴素抗藥性，因其細胞壁 peptidoglycan 前驅物末端為 D-lactate，萬古黴素無法結合，故對 vancomycin 天然抗藥。\n❌ (B) Abiotrophia（前稱 nutritionally variant streptococci）對萬古黴素通常具感受性，並非內源性抗藥。\n❌ (C) Porphyromonas 為革蘭氏陰性厭氧菌，對萬古黴素多具感受性，且 vancomycin 主用於革蘭氏陽性菌。\n❌ (D) Staphylococcus spp. 絕大多數對萬古黴素具感受性（包括多數 MRSA），僅少數如 VISA、VRSA 為後天抗藥，非內源性。\n📚 出處：臨床微生物學「革蘭氏陽性球菌鑑定與抗藥性」章節；CLSI M100 表格列出 Leuconostoc、Pediococcus 為 intrinsic vancomycin resistance。"
   },
   {
    "n": 63,
@@ -1110,7 +1110,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
     "Voges-Proskauer test"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：indole test 檢測細菌是否具 tryptophanase 分解 tryptophan 產生 indole，與葡萄糖發酵能力無關。\n❌ (A) Kligler iron agar 含葡萄糖及乳糖，可觀察葡萄糖發酵（斜面變黃）等反應，與葡萄糖發酵有關。\n❌ (C) methyl red test 檢測葡萄糖發酵後產生穩定酸性（混合酸發酵）之能力。\n❌ (D) Voges-Proskauer test 檢測葡萄糖發酵後產生 acetoin（2,3-butanediol 路徑）之能力。\n📚 出處：臨床微生物學「生化試驗原理」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Biochemical Tests 章節。"
+   "exp": "✅ (B) 說明：indole test 檢測細菌是否具 tryptophanase 分解 tryptophan 產生 indole，與葡萄糖發酵能力無關。\n❌ (A) Kligler iron agar 含葡萄糖及乳糖，可觀察葡萄糖發酵（底部變黃；若斜面也變黃則表示同時發酵乳糖）等反應，與葡萄糖發酵有關。\n❌ (C) methyl red test 檢測葡萄糖發酵後產生穩定酸性（混合酸發酵）之能力。\n❌ (D) Voges-Proskauer test 檢測葡萄糖發酵後產生 acetoin（2,3-butanediol 路徑）之能力。\n📚 出處：臨床微生物學「生化試驗原理」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Biochemical Tests 章節。"
   },
   {
    "n": 79,

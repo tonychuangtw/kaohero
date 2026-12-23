@@ -83,7 +83,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
     "deoxythymidine monophosphate（dTMP）"
    ],
    "a": 1,
-   "exp": "✅ (B) 葉酸缺乏使 5-methyl THF 無法轉為 5,10-methylene THF（methionine synthase 受阻），同型半胱胺酸（homocysteine）無法再甲基化為 methionine 而堆積升高。\n❌ (A) S-adenosylhomocysteine 反而是 methionine 充足、SAM 代謝時生成，葉酸缺乏時會下降。\n❌ (C) Methionine 合成受阻，會下降而非增加。\n❌ (D) dTMP 由 dUMP 經 thymidylate synthase 生成，需 5,10-methylene THF，葉酸缺乏時 dTMP 減少。\n📚 出處：Harper's Biochemistry 葉酸代謝與 methionine synthase 反應；同型半胱胺酸上升。"
+   "exp": "✅ (B) 葉酸缺乏使 5-methyl THF 不足，methionine synthase 缺少甲基供應者，同型半胱胺酸（homocysteine）無法再甲基化為 methionine 而堆積升高。\n❌ (A) S-adenosylhomocysteine 是 SAM 提供甲基後的產物，會再水解成 homocysteine；葉酸缺乏直接受阻的是 homocysteine 再甲基化這一步，典型堆積、臨床用來反映葉酸缺乏的是 homocysteine。\n❌ (C) Methionine 合成受阻，會下降而非增加。\n❌ (D) dTMP 由 dUMP 經 thymidylate synthase 生成，需 5,10-methylene THF，葉酸缺乏時 dTMP 減少。\n📚 出處：Harper's Biochemistry 葉酸代謝與 methionine synthase 反應；同型半胱胺酸上升。"
   },
   {
    "n": 6,
@@ -223,7 +223,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
     "megaloblastic anemia 病人接受 Vit. B12 治療"
    ],
    "a": 0,
-   "exp": "✅ (A) 缺鐵性貧血接受口服鐵劑治療後，骨髓造血恢復，周邊血最早出現的變化是網狀紅血球上升，抹片上可見多染性（polychromasia）紅血球增多，即圖中較大、偏藍灰的紅血球，符合治療有效的反應。\n❌ (B) β-thalassemia trait 屬小球性貧血，葉酸治療不會改變其紅血球形態，也不會出現大量多染性紅血球。\n❌ (C) α-thalassemia 接受葉酸同樣不會產生網狀紅血球增生的治療反應。\n❌ (D) megaloblastic anemia 補充 B12 後雖也會有網狀紅血球反應，但其特徵性巨紅血球（macro-ovalocyte）與 hypersegmented neutrophil 才是判讀重點，非圖示所見。\n📚 出處：Williams Hematology 貧血治療後網狀紅血球反應章節；多染性紅血球（polychromasia）代表網狀紅血球增多。",
+   "exp": "✅ (A) 圖為紅血球體積分布圖（RBC histogram），呈現兩個峰：一個小於 80 fL（原有的小球性紅血球），一個落在 80～110 fL（正常大小的紅血球）。缺鐵性貧血接受口服鐵劑治療後，骨髓開始製造正常大小的新生紅血球，與尚未淘汰的小球性紅血球並存，形成雙族群（dimorphic）分布，最符合此圖。\n❌ (B) β-thalassemia trait 屬小球性貧血，葉酸治療不會改變其紅血球大小，不會因此出現另一群正常大小的紅血球。\n❌ (C) α-thalassemia 的小球性源自 globin 鏈合成不足，接受葉酸同樣不會產生正常大小的新紅血球族群。\n❌ (D) megaloblastic anemia 補充 B12 後雖也會出現雙族群，但原有的是巨紅血球，應為大於 110 fL 的峰與正常大小的峰並存，而非圖中小於 80 fL 的峰。\n📚 出處：Williams Hematology 貧血治療反應章節；紅血球體積分布圖之雙族群（dimorphic）判讀。",
    "fig": "img/q/115020_308_0501_15.webp"
   },
   {
@@ -238,7 +238,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
     "plasma cell"
    ],
    "a": 0,
-   "exp": "✅ (A) Giemsa 染色下，nucleated RBC（有核紅血球）特徵為細胞較正常紅血球大，具圓形紫紅色細胞核與粉紅色血紅素化細胞質，核質比偏高，符合箭頭所指細胞。\n❌ (B) small lymphocyte 細胞質極少、核呈圓形深紫且無血紅素化粉紅質，與有核紅血球的粉紅細胞質不同。\n❌ (C) monocyte 體積大、核呈腎形或摺疊狀、細胞質灰藍，形態明顯不同。\n❌ (D) plasma cell 核偏位、染色質呈車輪狀、細胞質有核旁亮區，非圖示特徵。\n📚 出處：Clinical Hematology Atlas 周邊血液抹片細胞辨識章節；nucleated RBC 形態特徵。",
+   "exp": "✅ (A) Giemsa 染色下，nucleated RBC（有核紅血球）特徵為細胞較正常紅血球大，具圓形、濃縮深染的細胞核與血紅素化細胞質；周邊血所見多為晚期有核紅血球，核小而細胞質相對寬廣，核質比低，符合箭頭所指細胞。\n❌ (B) small lymphocyte 細胞質極少、核呈圓形深紫且無血紅素化粉紅質，與有核紅血球的粉紅細胞質不同。\n❌ (C) monocyte 體積大、核呈腎形或摺疊狀、細胞質灰藍，形態明顯不同。\n❌ (D) plasma cell 核偏位、染色質呈車輪狀、細胞質有核旁亮區，非圖示特徵。\n📚 出處：Clinical Hematology Atlas 周邊血液抹片細胞辨識章節；nucleated RBC 形態特徵。",
    "fig": "img/q/115020_308_0501_16.webp"
   },
   {
@@ -296,7 +296,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
     "schistocyte（fragmented RBC）"
    ],
    "a": 3,
-   "exp": "✅ (D) Liu's stain 抹片中，schistocyte（fragmented RBC）為紅血球受機械性破壞後形成的破碎片段，形態不規則、呈三角形、頭盔狀或小碎片，符合箭號所指。\n❌ (A) acanthocyte 表面有多個不規則棘狀突起，整體仍為圓形，非碎片狀。\n❌ (B) sickle cell 呈鐮刀或新月形，兩端尖細，形態具特異性。\n❌ (C) blister cell 為紅血球邊緣附著一小圓形血紅素囊泡，又稱 bite cell／helmet cell 前期，與單純破碎片段不同。\n📚 出處：Clinical Hematology Atlas 紅血球碎片（schistocyte）章節；微血管病變性溶血性貧血形態。",
+   "exp": "✅ (D) Liu's stain 抹片中，schistocyte（fragmented RBC）為紅血球受機械性破壞後形成的破碎片段，形態不規則、呈三角形、頭盔狀或小碎片，符合箭號所指。\n❌ (A) acanthocyte 表面有多個不規則棘狀突起，整體仍為圓形，非碎片狀。\n❌ (B) sickle cell 呈鐮刀或新月形，兩端尖細，形態具特異性。\n❌ (C) blister cell 為紅血球邊緣有一個不含血紅素的透亮空泡，外側僅剩薄膜，空泡破裂後可形成 bite cell／helmet cell，與單純破碎片段不同。\n📚 出處：Clinical Hematology Atlas 紅血球碎片（schistocyte）章節；微血管病變性溶血性貧血形態。",
    "fig": "img/q/115020_308_0501_20.webp"
   },
   {
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
     "polyethylene glycol（PEG）可以縮短紅血球間的距離，幫助凝集反應"
    ],
    "a": 3,
-   "exp": "✅ (D) 最不適當。PEG（polyethylene glycol）的作用是吸收水分、濃縮抗體與紅血球並排除水分，藉由增加抗體濃度與減少水分子干擾來增強抗原抗體反應，並非直接「縮短紅血球間距離」為其主要機轉。\n❌ (A) 血清與血球比例維持約 40:1 較理想，正確。\n❌ (B) 白蛋白介質可降低介電常數、減少紅血球表面排斥，使血球靠近而易凝集，正確。\n❌ (C) LISS 低離子強度溶液可促進抗體吸附至紅血球、縮短孵育時間並提高敏感度，正確。\n📚 出處：血庫學抗球蛋白試驗章節；白蛋白、LISS、PEG 增強凝集反應之機轉。"
+   "exp": "✅ (D) 最不適當。PEG（polyethylene glycol）的作用是吸收水分、濃縮抗體與紅血球並排除水分，藉由增加抗體濃度與減少水分子干擾來增強抗原抗體反應，並非直接「縮短紅血球間距離」為其主要機轉。\n❌ (A) 血清與血球比例維持約 40:1 較理想，正確。\n❌ (B) 白蛋白介質可增加介電常數、降低界達電位（zeta potential）而減少紅血球間排斥，使血球靠近而易凝集，正確。\n❌ (C) LISS 低離子強度溶液可促進抗體吸附至紅血球、縮短孵育時間並提高敏感度，正確。\n📚 出處：血庫學抗球蛋白試驗章節；白蛋白、LISS、PEG 增強凝集反應之機轉。"
   },
   {
    "n": 70,

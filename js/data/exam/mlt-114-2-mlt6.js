@@ -251,7 +251,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
     "主要是食草動物疾病的病原體"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Bacillus anthracis 在 sheep blood agar 上通常不具溶血性（非溶血），並非 β 溶血，故敘述不適當。\n❌ (B) 可形成卵圓形近端內生孢子（subterminal endospores），敘述正確。\n❌ (C) phenylethyl alcohol agar 會抑制多數革蘭氏陽性菌，B. anthracis 一般不能在 PEA 生長，正確。\n❌ (D) 炭疽桿菌主要為食草動物疾病病原，人經接觸或食入感染，正確。\n📚 出處：臨床微生物學「Bacillus anthracis 特性」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Bacillus 章節。"
+   "exp": "✅ (A) 說明：Bacillus anthracis 在 sheep blood agar 上通常不具溶血性（非溶血），並非 β 溶血，故敘述不適當。\n❌ (B) 可形成卵圓形近端內生孢子（subterminal endospores），敘述正確。\n❌ (C) phenylethyl alcohol agar 主要抑制革蘭氏陰性菌，多數革蘭氏陽性菌可生長，但 B. anthracis 一般不能在 PEA 生長，可與其他 Bacillus 區別，正確。\n❌ (D) 炭疽桿菌主要為食草動物疾病病原，人經接觸或食入感染，正確。\n📚 出處：臨床微生物學「Bacillus anthracis 特性」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Bacillus 章節。"
   },
   {
    "n": 18,
@@ -519,7 +519,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
     "對 O/129（150 μg）產生抗性"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Vibrio spp. 與 Aeromonas spp. 多數菌株無法利用 inositol 產酸（陰性），而 Plesiomonas shigelloides 可利用 inositol 產酸（陽性），為其鑑別特徵之一。\n❌ (A) Oxidase 三者皆為陽性，與題意不符。\n❌ (B) Gelatin liquefaction 三者皆為陽性，與題意不符。\n❌ (D) 對 O/129 的抗性方面，Vibrio 通常感受性、Aeromonas 大多具抗性，與題目要求的分布不符。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology，Vibrio、Aeromonas、Plesiomonas 鑑別章節。"
+   "exp": "✅ (C) 說明：Vibrio spp. 與 Aeromonas spp. 多數菌株無法利用 inositol 產酸（陰性），而 Plesiomonas shigelloides 可利用 inositol 產酸（陽性），為其鑑別特徵之一。\n❌ (A) Oxidase 三者皆為陽性，與題意不符。\n❌ (B) Gelatin liquefaction 在 Vibrio 與 Aeromonas 多為陽性，Plesiomonas 為陰性，與題目要求的分布相反。\n❌ (D) 對 O/129 的抗性方面，Vibrio 通常感受性、Aeromonas 大多具抗性，與題目要求的分布不符。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology，Vibrio、Aeromonas、Plesiomonas 鑑別章節。"
   },
   {
    "n": 37,
@@ -715,7 +715,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
     "目前尚無對 carbapenems 具有水解能力的 ESBLs"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：ESBL 主要水解 penicillins、cephalosporins 及 monobactams，但少數變異型（如 KPC 屬 carbapenemase，另有多種 ESBL 衍生型）可水解 carbapenems，故「尚無」的說法最不適當。\n❌ (A) ESBL 多見於腸內菌科，尤其 E. coli 與 K. pneumoniae，此敘述正確。\n❌ (B) ESBL 屬 Ambler class A 或 D，可被 clavulanate、tazobactam 等 β-lactamase inhibitors 抑制，敘述正確。\n❌ (C) Ambler class B 為金屬 β-lactamase（如 IMP、VIM、NDM），活性需鋅離子，敘述正確。\n📚 出處：CLSI M100「ESBL 檢測與分類」；Jawetz Medical Microbiology, Antimicrobial resistance 章。"
+   "exp": "✅ (D) 說明：ESBL 主要水解 penicillins、cephalosporins 及 monobactams，但 GES 型 ESBL 的少數變異型（如 GES-2、GES-5）可水解 carbapenems，故「尚無」的說法最不適當。\n❌ (A) ESBL 多見於腸內菌科，尤其 E. coli 與 K. pneumoniae，此敘述正確。\n❌ (B) ESBL 屬 Ambler class A 或 D，可被 clavulanate、tazobactam 等 β-lactamase inhibitors 抑制，敘述正確。\n❌ (C) Ambler class B 為金屬 β-lactamase（如 IMP、VIM、NDM），活性需鋅離子，敘述正確。\n📚 出處：CLSI M100「ESBL 檢測與分類」；Jawetz Medical Microbiology, Antimicrobial resistance 章。"
   },
   {
    "n": 51,
@@ -799,7 +799,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
     "流行性感冒嗜血桿菌（Haemophilus influenzae）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：依 CLSI 規範，Haemophilus influenzae 及 H. parainfluenzae 的紙錠擴散法藥敏試驗需在 5～7% CO2 環境培養（HTM 培養基），因屬微需氧／capnophilic 細菌。\n❌ (A) Escherichia coli 為兼性厭氧腸內菌，一般於 35±2°C 大氣環境即可。\n❌ (B) Pseudomonas aeruginosa 為專性嗜氧菌，使用大氣環境培養。\n❌ (C) Staphylococcus aureus 於一般大氣環境 35°C 培養即可，不需 CO2。\n📚 出處：CLSI M100／M02 指引「Haemophilus spp. disk diffusion 條件」；臨床微生物學藥敏試驗章。"
+   "exp": "✅ (D) 說明：依 CLSI 規範，Haemophilus influenzae 及 H. parainfluenzae 的紙錠擴散法藥敏試驗需在 5～7% CO2 環境培養（HTM 培養基），因其為兼性厭氧菌，且 CO2 可促進生長（capnophilic）。\n❌ (A) Escherichia coli 為兼性厭氧腸內菌，一般於 35±2°C 大氣環境即可。\n❌ (B) Pseudomonas aeruginosa 為專性嗜氧菌，使用大氣環境培養。\n❌ (C) Staphylococcus aureus 於一般大氣環境 35°C 培養即可，不需 CO2。\n📚 出處：CLSI M100／M02 指引「Haemophilus spp. disk diffusion 條件」；臨床微生物學藥敏試驗章。"
   },
   {
    "n": 57,
@@ -925,7 +925,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
     "Paracoccidioides brasiliensis"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Blastomyces dermatitidis 為系統性雙形性真菌，酵母態細胞直徑 8～15 μm、具厚壁且以寬基底出芽，痰與潰瘍滲出液可見，室溫黴菌態生長緩慢，與題述肺部浸潤、皮膚潰瘍及酵母大小相符。\n❌ (B) Coccidioides immitis 組織中形成 spherule 內含 endospore，非出芽酵母，且培養具高度傳染性。\n❌ (C) Histoplasma capsulatum 酵母態僅 2～4 μm，位於巨噬細胞內，體積明顯小於題述。\n❌ (D) Parablastomyces brasiliensis 酵母態呈多重出芽（steering wheel），直徑可達 10～60 μm，與題述單一出芽型態不符。\n📚 出處：臨床微生物學「系統性雙形性真菌形態鑑別」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dimorphic Fungi 章節。",
+   "exp": "✅ (A) 說明：Blastomyces dermatitidis 為系統性雙形性真菌，酵母態細胞直徑 8～15 μm、具厚壁且以寬基底出芽，痰與潰瘍滲出液可見，室溫黴菌態生長緩慢，與題述肺部浸潤、皮膚潰瘍及酵母大小相符。\n❌ (B) Coccidioides immitis 組織中形成 spherule 內含 endospore，非出芽酵母，且培養具高度傳染性。\n❌ (C) Histoplasma capsulatum 酵母態僅 2～4 μm，位於巨噬細胞內，體積明顯小於題述。\n❌ (D) Paracoccidioides brasiliensis 酵母態呈多重出芽（steering wheel），直徑可達 10～60 μm，與題述單一出芽型態不符。\n📚 出處：臨床微生物學「系統性雙形性真菌形態鑑別」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dimorphic Fungi 章節。",
    "fig": "img/q/114090_308_0503_65.webp"
   },
   {
@@ -1010,7 +1010,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
     "iodine stain"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：iodine stain 主要用於細菌莢膜或澱粉等染色，對真菌細胞壁（幾丁質、葡聚醣）不具專一性，無法有效顯示真菌，最不適用。\n❌ (A) 10% KOH 溶解角質，lactophenol cotton blue 染真菌菌絲與孢子，為真菌常規檢查。\n❌ (B) calcofluor white 與真菌細胞壁幾丁質結合，螢光下清楚呈現真菌，為常用螢光染色。\n❌ (C) Gram stain 雖非專為真菌設計，但可染出部分真菌（如 Candida）輪廓，臨床仍常併用。\n📚 出處：臨床微生物學「真菌染色法」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Mycology 章節。"
+   "exp": "✅ (D) 說明：iodine stain 主要用於糞便濕片觀察寄生蟲（如原蟲囊體的細胞核與肝醣），對真菌細胞壁（幾丁質、葡聚醣）不具專一性，無法有效顯示真菌，最不適用。\n❌ (A) 10% KOH 溶解角質，lactophenol cotton blue 染真菌菌絲與孢子，為真菌常規檢查。\n❌ (B) calcofluor white 與真菌細胞壁幾丁質結合，螢光下清楚呈現真菌，為常用螢光染色。\n❌ (C) Gram stain 雖非專為真菌設計，但可染出部分真菌（如 Candida）輪廓，臨床仍常併用。\n📚 出處：臨床微生物學「真菌染色法」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Mycology 章節。"
   },
   {
    "n": 72,
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
     "中性紅（neutral red）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：TSI（triple sugar iron）agar 含 glucose、lactose、sucrose 及 phenol red 為酸鹼指示劑，酸性呈黃色、鹼性呈紅色，用於觀察醣發酵與 H₂S 產生。\n❌ (A) bromothymol blue 常用於 OF 培養基或一些糖發酵試驗，非 TSI 使用之指示劑。\n❌ (B) bromocresol purple 常用於 purple broth、LIA 等，非 TSI 指示劑。\n❌ (D) neutral red 用於 MacConkey agar、XLD agar 等，非 TSI 指示劑。\n📚 出處：臨床微生物學「TSI agar 成分與原理」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Biochemical Tests 章節。"
+   "exp": "✅ (C) 說明：TSI（triple sugar iron）agar 含 glucose、lactose、sucrose 及 phenol red 為酸鹼指示劑，酸性呈黃色、鹼性呈紅色，用於觀察醣發酵與 H₂S 產生。\n❌ (A) bromothymol blue 常用於 OF 培養基或一些糖發酵試驗，非 TSI 使用之指示劑。\n❌ (B) bromocresol purple 常用於 purple broth、LIA 等，非 TSI 指示劑。\n❌ (D) neutral red 用於 MacConkey agar、SS agar 等，非 TSI 指示劑。\n📚 出處：臨床微生物學「TSI agar 成分與原理」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Biochemical Tests 章節。"
   },
   {
    "n": 74,

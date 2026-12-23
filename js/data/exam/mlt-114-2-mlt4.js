@@ -365,7 +365,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt4'] = {
     "胃主細胞"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Goodpasture's syndrome 的 anti-GBM 抗體主要針對第四型膠原蛋白（α3 chain of collagen IV），該抗原同時存在於腎絲球與肺泡微血管基底膜，故造成肺出血合併腎絲球腎炎。\n❌ (A) 肝臟星狀細胞（Ito cell）非自體抗原標的，本病不侵犯肝臟。\n❌ (C) 甲狀腺基底膜不帶有 GBM 抗原，甲狀腺自體免疫為 Graves 氏病等疾病。\n❌ (D) 胃主細胞抗體見於惡性貧血（pernicious anemia），與 anti-GBM 無關。\n📚 出處：Robbins & Cotran Pathologic Basis of Disease 腎臟章節 Anti-GBM disease／Goodpasture syndrome；Janeway's Immunobiology 第 15 章自體免疫疾病。"
+   "exp": "✅ (B) 說明：Goodpasture's syndrome 的 anti-GBM 抗體主要針對第四型膠原蛋白（α3 chain of collagen IV），該抗原同時存在於腎絲球與肺泡微血管基底膜，故造成肺出血合併腎絲球腎炎。\n❌ (A) 肝臟星狀細胞（Ito cell）非自體抗原標的，本病不侵犯肝臟。\n❌ (C) 甲狀腺基底膜不帶有 GBM 抗原，甲狀腺自體免疫為 Graves 氏病等疾病。\n❌ (D) 胃主細胞（chief cell）分泌胃蛋白酶原，非 anti-GBM 抗體的標的；惡性貧血（pernicious anemia）的自體抗體針對的是胃壁細胞（parietal cell）與內在因子，亦與 anti-GBM 無關。\n📚 出處：Robbins & Cotran Pathologic Basis of Disease 腎臟章節 Anti-GBM disease／Goodpasture syndrome；Janeway's Immunobiology 第 15 章自體免疫疾病。"
   },
   {
    "n": 26,
@@ -463,7 +463,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt4'] = {
     "免疫生成區"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：眼睛水晶體、腦、睪丸等區域因缺乏淋巴引流，且血管屏障使免疫細胞不易進入，外來抗原植入後不易引起免疫反應，稱為免疫豁免區（immune-privileged site）。\n❌ (B) 免疫排斥區非標準名詞，且與本題描述相反。\n❌ (C) 免疫延遲區非免疫學專有名詞。\n❌ (D) 免疫生成區非標準術語，免疫生成指淋巴組織中免疫細胞發育的區域。\n📚 出處：Janeway's Immunobiology 第 13 章免疫豁免區（immune-privileged sites：eye、brain、testis）；Robbins 移植章節。"
+   "exp": "✅ (A) 說明：眼睛水晶體、腦、睪丸等區域因缺乏淋巴引流，且血管屏障使免疫細胞不易進入，外來抗原植入後不易引起免疫反應，稱為免疫豁免區（immune-privileged site）。\n❌ (B) 免疫排斥區非標準名詞，且與本題描述相反。\n❌ (C) 免疫延遲區非免疫學專有名詞。\n❌ (D) 免疫生成區非標準術語；免疫生成性（immunogenicity）指抗原引發免疫反應的能力，與本題不易產生免疫反應的描述相反。\n📚 出處：Janeway's Immunobiology 第 13 章免疫豁免區（immune-privileged sites：eye、brain、testis）；Robbins 移植章節。"
   },
   {
    "n": 33,
@@ -928,7 +928,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt4'] = {
     "病毒的 DNA 不會插入宿主染色體 DNA"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：HBV 為反轉錄病毒式複製，其 DNA 可透過整合或游離方式插入宿主染色體（且整合與肝癌發生有關），故「不會插入宿主染色體」的敘述最不適當。\n❌ (A) 病毒顆粒內的基因體為部分雙股（partial double-stranded）環狀 DNA，敘述正確。\n❌ (B) 進入宿主細胞核後形成共價閉合環狀 DNA（cccDNA），為持續感染之來源，敘述正確。\n❌ (C) 複製時以 pgRNA 為中間產物反轉錄成 DNA，敘述正確。\n📚 出處：Fields Virology Hepadnaviridae 章節；Murray 醫用微生物學 B 型肝炎病毒基因體與複製。"
+   "exp": "✅ (D) 說明：HBV 複製過程需經反轉錄，其 DNA 在細胞核內多以游離的 cccDNA 形式存在，但也有部分會整合（插入）到宿主染色體，且整合與肝癌發生有關，故「不會插入宿主染色體」的敘述最不適當。\n❌ (A) 病毒顆粒內的基因體為部分雙股（partial double-stranded）環狀 DNA，敘述正確。\n❌ (B) 進入宿主細胞核後形成共價閉合環狀 DNA（cccDNA），為持續感染之來源，敘述正確。\n❌ (C) 複製時以 pgRNA 為中間產物反轉錄成 DNA，敘述正確。\n📚 出處：Fields Virology Hepadnaviridae 章節；Murray 醫用微生物學 B 型肝炎病毒基因體與複製。"
   },
   {
    "n": 66,
@@ -956,7 +956,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt4'] = {
     "漢他病毒在全世界都可發現，為人畜共同傳染疾病"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：漢他病毒屬 Bunyaviridae（現歸類 Hantaviridae），但與細胞受體結合的是 Gn/Gc 醣蛋白；題目所述「S1 醣蛋白」應指 S 基因片段所編碼的核殼蛋白（N protein），並非表面醣蛋白，故敘述錯誤。\n❌ (B) 漢他病毒自然宿主為囓齒類，病毒存在於其唾液、糞便與尿液，敘述正確。\n❌ (C) 乾燥後的帶病毒排泄物可形成氣膠微粒經空氣吸入傳播，敘述正確。\n❌ (D) 漢他病毒為全球分布之人畜共通傳染病，敘述正確。\n📚 出處：Fields Virology Hantaviridae 章節；CDC 漢他病毒肺症候群與腎症候群出血熱資料。"
+   "exp": "✅ (A) 說明：漢他病毒屬 Bunyaviridae（現歸類 Hantaviridae），但與細胞受體結合的是 M 基因片段所編碼的 Gn/Gc 醣蛋白；題目所述「S1 醣蛋白」是冠狀病毒棘蛋白（spike）結合受體的次單位，漢他病毒並無此蛋白，故敘述錯誤。\n❌ (B) 漢他病毒自然宿主為囓齒類，病毒存在於其唾液、糞便與尿液，敘述正確。\n❌ (C) 乾燥後的帶病毒排泄物可形成氣膠微粒經空氣吸入傳播，敘述正確。\n❌ (D) 漢他病毒為全球分布之人畜共通傳染病，敘述正確。\n📚 出處：Fields Virology Hantaviridae 章節；CDC 漢他病毒肺症候群與腎症候群出血熱資料。"
   },
   {
    "n": 68,
@@ -1040,7 +1040,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt4'] = {
     "HBx，因二者共用以調控相同的複製效率"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：HDV 為缺陷型 RNA 病毒，需借用 HBV 的 HBsAg 作為外套膜才能組裝成病毒顆粒，因此 HBsAg 突變對 HDV 病毒顆粒生成影響最顯著。\n❌ (B) HDV 的核殼由本身的 delta antigen 組成，並非共用 HBcAg。\n❌ (C) HDV 基因體複製使用自身 RNA 聚合酶，並不共用 HBV polymerase。\n❌ (D) HBx 為 HBV 調控蛋白，HDV 並不共用。\n📚 出處：Fields Virology Deltavirus 章節；Murray 醫用微生物學 D 型肝炎病毒結構。"
+   "exp": "✅ (A) 說明：HDV 為缺陷型 RNA 病毒，需借用 HBV 的 HBsAg 作為外套膜才能組裝成病毒顆粒，因此 HBsAg 突變對 HDV 病毒顆粒生成影響最顯著。\n❌ (B) HDV 的核殼由本身的 delta antigen 組成，並非共用 HBcAg。\n❌ (C) HDV 本身不編碼 RNA 聚合酶，基因體複製是利用宿主細胞的 RNA 聚合酶（主要為 RNA polymerase II），並不共用 HBV polymerase。\n❌ (D) HBx 為 HBV 調控蛋白，HDV 並不共用。\n📚 出處：Fields Virology Deltavirus 章節；Murray 醫用微生物學 D 型肝炎病毒結構。"
   },
   {
    "n": 74,

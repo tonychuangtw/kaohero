@@ -128,7 +128,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt1'] = {
     "RL 放在右腳"
    ],
    "a": 2,
-   "exp": "✅ (C) V1 電極應置於胸骨右側第四肋間，而非左側第二肋間；左側第二肋間為 V2 附近的錯誤描述，兩者位置互換或高低錯誤。\n❌ (A) 四肢皆有導極（RA、LA、RL、LL），敘述正確。\n❌ (B) 胸前有 V1～V6 共 6 個導極，敘述正確。\n❌ (D) RL（右腳）為接地電極，位置正確。\n📚 出處：臨床生理學與病理學－心電圖學，標準十二導程電極放置位置"
+   "exp": "✅ (C) V1 電極應置於胸骨右側第四肋間，而非左側第二肋間；胸骨左側第四肋間則為 V2 的位置，V1 與 V2 同高，都不在第二肋間。\n❌ (A) 四肢皆有導極（RA、LA、RL、LL），敘述正確。\n❌ (B) 胸前有 V1～V6 共 6 個導極，敘述正確。\n❌ (D) RL（右腳）為接地電極，位置正確。\n📚 出處：臨床生理學與病理學－心電圖學，標準十二導程電極放置位置"
   },
   {
    "n": 9,
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt1'] = {
     "處理方式為將患者移到陰涼處，躺平、頭部放低，補充水分及鹽分"
    ],
    "a": 0,
-   "exp": "✅ (A) 下視丘體溫設定值調高是熱中暑（heat stroke）或發燒的特徵；熱衰竭是因高溫下大量出汗、水分電解質流失導致循環衰竭，體溫設定值並未改變，故錯誤。\n❌ (B) 熱衰竭因脫水與周邊血管擴張使有效循環血量下降，可造成低血容量性休克。\n❌ (C) 熱衰竭患者常見皮膚蒼白濕冷、血壓下降、虛弱或昏厥。\n❌ (D) 處理原則為移至陰涼處、平躺抬高下肢、補充水分與鹽分，敘述正確。\n📚 出處：Robbins Basic Pathology／環境病理學，熱衰竭與熱中暑（heat exhaustion vs heat stroke）"
+   "exp": "✅ (A) 下視丘體溫設定值調高是發燒（fever）的特徵；熱中暑（heat stroke）是體溫調節機制失效、散熱不及，設定值並未調高；熱衰竭是因高溫下大量出汗、水分電解質流失導致循環衰竭，體溫設定值並未改變，故錯誤。\n❌ (B) 熱衰竭因脫水與周邊血管擴張使有效循環血量下降，可造成低血容量性休克。\n❌ (C) 熱衰竭患者常見皮膚蒼白濕冷、血壓下降、虛弱或昏厥。\n❌ (D) 處理原則為移至陰涼處、平躺抬高下肢、補充水分與鹽分，敘述正確。\n📚 出處：Robbins Basic Pathology／環境病理學，熱衰竭與熱中暑（heat exhaustion vs heat stroke）"
   },
   {
    "n": 56,
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt1'] = {
     "皮膚水泡主要是發生在表皮內的顆粒層（stratum granulosum）"
    ],
    "a": 3,
-   "exp": "✅ (D) 葡萄球菌性燙傷樣皮膚綜合症的水泡位於表皮內，主要為顆粒層（stratum granulosum）下分離，故切片見表皮內裂隙。\n❌ (A) superantigen（如 TSST-1）主要與毒性休克症候群有關；SSSS 由剝脫毒素（exfoliative toxin，屬 exfoliatin）造成。\n❌ (B) γ-toxin 並非 SSSS 的致病毒素，屬敘述錯誤。\n❌ (C) 表皮與真皮交接處分離為天皰瘡（bullous pemphigoid）的特徵，非 SSSS。\n📚 出處：Robbins Basic Pathology，金黃色葡萄球菌感染與剝脫毒素致病機轉"
+   "exp": "✅ (D) 葡萄球菌性燙傷樣皮膚綜合症的水泡位於表皮內，主要為顆粒層（stratum granulosum）下分離，故切片見表皮內裂隙。\n❌ (A) superantigen（如 TSST-1）主要與毒性休克症候群有關；SSSS 由剝脫毒素（exfoliative toxin，屬 exfoliatin）造成。\n❌ (B) γ-toxin 並非 SSSS 的致病毒素，屬敘述錯誤。\n❌ (C) 表皮與真皮交接處分離為類天皰瘡（bullous pemphigoid）的特徵，非 SSSS。\n📚 出處：Robbins Basic Pathology，金黃色葡萄球菌感染與剝脫毒素致病機轉"
   },
   {
    "n": 58,

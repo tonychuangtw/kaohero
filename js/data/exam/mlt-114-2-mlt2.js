@@ -195,7 +195,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt2'] = {
     "PU.1"
    ],
    "a": 1,
-   "exp": "✅ (B) BCL11A 為抑制 γ globin 基因表現的關鍵轉錄因子，其表現下降可促成 γ 到 β globin 的切換，故本項正確。\n❌ (A) GATA2 參與造血細胞增生與紅血球生成，非切換之主控者。\n❌ (C) FOG1 為 GATA 之輔助因子，調節造血發育。\n❌ (D) PU.1 主要調控骨髓性與淋巴性分化。\n📚 出處：Williams Hematology 血紅素基因表現與 switching 章節；BCL11A 調控 γ globin。"
+   "exp": "✅ (B) BCL11A 為抑制 γ globin 基因表現的關鍵轉錄因子，其表現上升可促成 γ 到 β globin 的切換；若其表現下降，γ globin 與 Hb F 反而會升高，故本項正確。\n❌ (A) GATA2 參與造血細胞增生與紅血球生成，非切換之主控者。\n❌ (C) FOG1 為 GATA 之輔助因子，調節造血發育。\n❌ (D) PU.1 主要調控骨髓性與淋巴性分化。\n📚 出處：Williams Hematology 血紅素基因表現與 switching 章節；BCL11A 調控 γ globin。"
   },
   {
    "n": 14,
@@ -393,7 +393,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt2'] = {
     "嗜鹼性球之水溶性顆粒"
    ],
    "a": 2,
-   "exp": "✅ (C) NADPH oxidase 為嗜中性球呼吸爆發（respiratory burst）產生超氧陰離子的關鍵酵素，主要位於次級（特異性）顆粒及細胞膜上，組裝後產生活性氧物種毒殺細菌。\n❌ (A) 淋巴球並非主要吞噬細胞，其吞噬體缺乏 NADPH oxidase 的氧化毒殺系統。\n❌ (B) 嗜酸性球初級顆粒主要含酸性磷酸酶、主要鹼性蛋白等，非 NADPH oxidase 主要所在。\n❌ (D) 嗜鹼性球水溶性顆粒含組織胺、肝素等介質，與氧化毒殺無關。\n📚 出處：Rodak's Hematology；neutrophil granules 與 respiratory burst 章節。"
+   "exp": "✅ (C) NADPH oxidase 為嗜中性球呼吸爆發（respiratory burst）產生超氧陰離子的關鍵酵素，主要位於次級（特異性）顆粒及細胞膜上，組裝後產生活性氧物種毒殺細菌。\n❌ (A) 淋巴球並非主要吞噬細胞，其吞噬體缺乏 NADPH oxidase 的氧化毒殺系統。\n❌ (B) 嗜酸性球初級顆粒主要含 Charcot-Leyden crystal protein（主要鹼性蛋白則位於次級顆粒），非 NADPH oxidase 主要所在。\n❌ (D) 嗜鹼性球水溶性顆粒含組織胺、肝素等介質，與氧化毒殺無關。\n📚 出處：Rodak's Hematology；neutrophil granules 與 respiratory burst 章節。"
   },
   {
    "n": 28,
@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt2'] = {
    ],
    "a": 0,
    "fig": "img/q/114090_308_0501_35.webp",
-   "exp": "✅ (A) 箭頭所指細胞體積中等，細胞質被大小不一、深紫黑色的粗大顆粒塞滿並蓋住核形，是嗜鹼性球的典型表現；其顆粒含肝素與組織胺，水溶性易在染色時部分溶失而留下空隙。\n❌ (B) 嗜酸性球顆粒為大小均一的橘紅色粗顆粒，核多為兩葉，顏色與本圖的藍黑色顆粒明顯不同。\n❌ (C) 嗜中性球細胞質淡粉紅、顆粒細小不明顯且核分 2～5 葉（如圖下方那顆），與箭頭細胞不同。\n❌ (D) 單核球體積最大、細胞質灰藍、核呈腎形或摺疊狀且僅有細塵狀嗜天青顆粒，不會有粗黑顆粒。\n📚 出處：Rodak's Hematology 周邊血白血球形態辨識章節—嗜鹼性球顆粒特徵。"
+   "exp": "✅ (A) 箭頭所指細胞體積中等，細胞質被大小不一、深紫黑色的粗大顆粒塞滿並蓋住核形，是嗜鹼性球的典型表現；其顆粒含肝素與組織胺，水溶性易在染色時部分溶失而留下空隙。\n❌ (B) 嗜酸性球顆粒為大小均一的橘紅色粗顆粒，核多為兩葉，顏色與本圖的藍黑色顆粒明顯不同。\n❌ (C) 嗜中性球細胞質淡粉紅、顆粒細小不明顯且核分 2～5 葉，與箭頭細胞不同（圖下方那顆核呈腎形、未分葉，為較未成熟的後骨髓球）。\n❌ (D) 單核球體積最大、細胞質灰藍、核呈腎形或摺疊狀且僅有細塵狀嗜天青顆粒，不會有粗黑顆粒。\n📚 出處：Rodak's Hematology 周邊血白血球形態辨識章節—嗜鹼性球顆粒特徵。"
   },
   {
    "n": 36,
@@ -647,7 +647,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt2'] = {
     "第 XII 凝血因子缺乏"
    ],
    "a": 1,
-   "exp": "✅ (B) 混合試驗立即 APTT 仍延長（39 秒）、2 小時後明顯延長（73 秒），呈時間依賴性抑制物表現，符合後天性 A 型血友病（factor VIII 抑制物）。\n❌ (A) 先天性 B 型血友病（factor IX 缺乏）混合後應立即矯正。\n❌ (C) 狼瘡抗凝血素混合後通常立即改善，不呈 2 小時後延長。\n❌ (D) factor XII 缺乏混合後立即矯正，且無出血表現。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 凝固因子抑制物章節；mixing study 時間依賴性抑制物。"
+   "exp": "✅ (B) 混合試驗立即 APTT 仍延長（39 秒）、2 小時後明顯延長（73 秒），呈時間依賴性抑制物表現，符合後天性 A 型血友病（factor VIII 抑制物）。\n❌ (A) 先天性 B 型血友病（factor IX 缺乏）混合後應立即矯正。\n❌ (C) 狼瘡抗凝血素屬立即作用型抑制物，混合後通常立即就無法矯正，且溫育 2 小時後不會明顯再延長，與本例由 39 秒升至 73 秒不符。\n❌ (D) factor XII 缺乏混合後立即矯正，且無出血表現。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 凝固因子抑制物章節；mixing study 時間依賴性抑制物。"
   },
   {
    "n": 46,

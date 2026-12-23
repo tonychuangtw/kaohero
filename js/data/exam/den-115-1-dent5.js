@@ -111,7 +111,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
     "若上顎為單顎全口義齒（single denture），且下顎前牙仍為自然齒，上顎前牙區常出現鬆贅齒齦嵴（flabby ridge）"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯的是這一個：上顎齒槽骨吸收的方向是「往上、往內（upward and inward）」，因為唇頰側骨板吸收較快，牙弓因此變小；往上往外是下顎的吸收方向。\n❌ (A) 正確：唇頰側骨板薄，吸收快。\n❌ (C) 正確：門齒乳突位置穩定，是排列前牙的可靠參考點。\n❌ (D) 正確：上顎單顎義齒對咬下顎自然前牙時，前牙區受力過大而形成鬆贅嵴（combination syndrome 的一部分）。\n📚 出處：Zarb, Prosthodontic Treatment for Edentulous Patients, 13th ed.（Residual ridge resorption）。"
+   "exp": "✅ (B) 錯的是這一個：上顎齒槽骨吸收的方向是「往上、往內（upward and inward）」，因為唇頰側骨板吸收較快，牙弓因此變小；下顎的吸收方向則是往下、往外（downward and outward）。\n❌ (A) 正確：唇頰側骨板薄，吸收快。\n❌ (C) 正確：門齒乳突位置穩定，是排列前牙的可靠參考點。\n❌ (D) 正確：上顎單顎義齒對咬下顎自然前牙時，前牙區受力過大而形成鬆贅嵴（combination syndrome 的一部分）。\n📚 出處：Zarb, Prosthodontic Treatment for Edentulous Patients, 13th ed.（Residual ridge resorption）。"
   },
   {
    "n": 8,
@@ -377,7 +377,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
     "反向環狀牙鈎（reverse circlet clasp）"
    ],
    "a": 0,
-   "exp": "✅ (A) 環鈎（ring clasp）從鈎靠出發環繞牙齒近四分之三圈，正適合近心傾斜的大臼齒——固位臂可以繞到遠頰或遠舌的倒凹區取得固位。\n❌ (B) 楔隙牙鈎用於兩顆相鄰牙齒之間，作為間接固位或無缺牙側的固位。\n❌ (C) C 型牙鈎是簡單的環周鈎變化型，不適合傾斜嚴重的牙齒。\n❌ (D) 反向環狀牙鈎用於缺牙區在牙齒近心側的情形。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（Clasp designs）。"
+   "exp": "✅ (A) 環鈎（ring clasp）從鈎靠出發環繞牙齒近四分之三圈，正適合近心傾斜的大臼齒——牙齒傾斜後倒凹落在近心側，固位臂可以繞到近心舌側（下顎大臼齒）或近心頰側（上顎大臼齒）的倒凹區取得固位。\n❌ (B) 楔隙牙鈎用於兩顆相鄰牙齒之間，作為間接固位或無缺牙側的固位。\n❌ (C) C 型牙鈎是簡單的環周鈎變化型，不適合傾斜嚴重的牙齒。\n❌ (D) 反向環狀牙鈎用於缺牙區在牙齒近心側的情形。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（Clasp designs）。"
   },
   {
    "n": 27,
@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
     "降低高隆線可獲得較好的機械優勢及美觀"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯的是這一個：拮抗鈎臂應放在「高隆線之上、牙冠中間三分之一」的非倒凹區，題目寫「不低於中間三分之一及高隆線之上」語意上把它放到了固位區，敘述不正確。\n❌ (A) 正確：環周鈎的起始位於中間與牙齦三分之一交界處。\n❌ (B) 正確：固位臂末端要進入牙齦三分之一的倒凹區。\n❌ (D) 正確：適度降低高隆線可讓鈎臂位置更理想、更美觀。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（Mouth preparations：contouring abutments）。"
+   "exp": "✅ (C) 錯的是這一個：拮抗鈎臂應放在高隆線上或其上方，但「不高於」牙冠中間三分之一的頸側部分，位置越低槓桿作用越小；題目寫成「不低於」中間三分之一，把上限說成下限，敘述不正確。\n❌ (A) 正確：環周鈎的起始位於中間與牙齦三分之一交界處。\n❌ (B) 正確：固位臂末端要進入牙齦三分之一的倒凹區。\n❌ (D) 正確：適度降低高隆線可讓鈎臂位置更理想、更美觀。\n📚 出處：McCracken's Removable Partial Prosthodontics, 13th ed.（Mouth preparations：contouring abutments）。"
   },
   {
    "n": 28,
@@ -756,7 +756,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
     "牙髓刺激（pulp irritation）：磷酸鋅＜玻璃離子體"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯的是這一個：玻璃離子的凝固（成熟）過程比樹脂改質離子體慢——樹脂離子體有光固化成分可立即硬化，因此凝固時間是「樹脂離子體＜玻璃離子」。\n❌ (A) 正確：磷酸鋅顆粒細、薄膜厚度小於黏著樹脂。\n❌ (C) 正確：自酸蝕黏著樹脂的抗壓強度高於聚羧酸鹽。\n❌ (D) 正確：磷酸鋅初期 pH 低，牙髓刺激大於玻璃離子。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Luting agents 的性質比較）。"
+   "exp": "✅ (B) 錯的是這一個：玻璃離子的凝固（成熟）過程比樹脂改質離子體慢——樹脂離子體有光固化成分可立即硬化，因此凝固時間是「樹脂離子體＜玻璃離子」。\n❌ (A) 正確：磷酸鋅顆粒細、薄膜厚度小於黏著樹脂。\n❌ (C) 正確：自酸蝕黏著樹脂的抗壓強度高於聚羧酸鹽。\n❌ (D) 正確：固定義齒學的黏合劑比較表中，磷酸鋅的牙髓刺激列為中度，黏合用玻璃離子列為高度，故為磷酸鋅＜玻璃離子體。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Luting agents 的性質比較）。"
   },
   {
    "n": 54,
