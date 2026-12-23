@@ -66,6 +66,9 @@ def nums(t, arts):
             out |= {a for a in arts if key(e[0]) <= key(a) <= key(e[1])} if len(e) == 2 else set(e)
     return out
 
+def notes(note): return [x for x in re.split(r'(?:^|(?<=。))\d+\.', re.sub(r'\s', '', note or '')) if x]     # 施行註記一則一則拆開
+def dated(it): return list(re.finditer(D8 + r'(?=(?:會同|令)?(?:發布)?(?:修正|增訂|制定|訂定|刪除))', it))
+
 def effective(note, art, date, arts=(), L=None):
     """施行註記 → (施行日, 備註)。註記沒提到這次修正＝修正日就施行；看不出來回 (0, 原文)
     12/10 補兩種寫法：「自 X 年 X 月 X 日修正發布後三年施行」（食品良好衛生規範準則）、
@@ -78,9 +81,8 @@ def effective(note, art, date, arts=(), L=None):
             r = re.search(rf'第{m[3]}章[^。]*?自{D8}施行', o)
             return f'自{r[1]}年{r[2]}月{r[3]}日施行' if r else m[0]
         t = re.sub(r'自([^，；。]*?)修正公布之([^，；。]{2,20}?法)第([一二三四五六七八九十]+)章施行之日施行', link, t)
-    items = [x for x in re.split(r'(?:^|(?<=。))\d+\.', t) if x]
-    for it in items:
-        ds = [m for m in re.finditer(D8 + r'(?=修正|增訂|制定|訂定|刪除)', it) if ymd(*m.groups()) == date]
+    for it in notes(t):
+        ds = [m for m in dated(it) if ymd(*m.groups()) == date]
         if not ds: continue
         b = re.sub(r'依第[\d-]+條(第\d+項)?規定[：:，]?', '', it[ds[0].end():]); early = '；可自願提前適用' if '自願' in b else ''
         rest, mine, pos, lastns = None, None, 0, None

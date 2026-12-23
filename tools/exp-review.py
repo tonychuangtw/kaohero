@@ -146,7 +146,7 @@ def laws(pairs, mx=50000):
     if uk: out.append('出處寫的這些名稱，全國法規資料庫沒有同名的現行法規（可能是舊名、寫錯名，也可能本來就不是臺灣的法規）：' + '；'.join(a + (f'（最像的現行法規：{b}）' if b else '') for a, b in uk) + '\n')
     for tag, lst in (('', ks), ('（沒被引用，但內容跟某題接近）', nr)):
         for n, a in lst:
-            t = f'【{n} 第 {a} 條】{tag}\n' + (L[n]['arts'].get(a, '查無此條') if n in L else '查無此法') + '\n'
+            t = f'【{n} 第 {a} 條】{tag}\n' + m.text(L, n, a) + '\n'
             if used + len(t) > mx: out.append('（其餘條文太長沒附；沒附的不要判錯）'); return '=== 現行條文（全國法規資料庫原文）===\n' + '\n'.join(out)
             used += len(t); out.append(t)
     return '=== 現行條文（全國法規資料庫原文）===\n' + '\n'.join(out)
@@ -220,7 +220,9 @@ def newnum(old, new, src):
 STUDY = re.compile(r'等人|研究|文獻|報告指出|[A-Z][a-z]+ ?(?:et al|[（(]?(?:19|20)\d\d)')
 def arts(text):
     """文字裡引到的條號與條文原文（不找相近條文，快）。"""
-    with _LK: m, L = _law(); return '\n'.join(f'{a} ' + L.get(n, {'arts': {}})['arts'].get(a, '') for n, a in m.cited(text, L))
+    with _LK: m, L = _law()
+    ks = m.cited(text, L)
+    return '\n'.join(f'{a} ' + (m.text(L, n, a) if a in L.get(n, {'arts': {}})['arts'] else '') for n, a in ks)
 def fresh(text, src):
     """空白題用。回 (題目、跳過理由、條文裡都沒有的數字, 其中寫在「某研究」那句裡的)。出處那行與年份不算。"""
     b = re.sub(r'(?m)^📚.*$', '', text); yr = lambda x: re.fullmatch(r'(?:19|20)\d\d', x)

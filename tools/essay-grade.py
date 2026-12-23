@@ -106,7 +106,7 @@ def grade(key, roc, n, answer, model='opus', law='', code=''):
     q = load_q(key, roc, n, code); laws = L.load()
     ks = [k for t in (q['q'], q.get('ref') or '', answer) for k in L.cited(t, laws, L.subject(key, laws))]   # 分開解析，前一段的法名不會帶到下一段
     if law: ks += [(law.split()[0], x) for x in law.split()[1:]]
-    arts = '\n\n'.join(f'{a} 第 {b} 條：{laws[a]["arts"].get(b, "（現行法沒有這一條）")}' for a, b in dict.fromkeys(ks))
+    arts = '\n\n'.join(f'{a} 第 {b} 條：{L.text(laws, a, b) if b in laws[a]["arts"] else "（現行法沒有這一條）"}' for a, b in dict.fromkeys(ks))
     pr = f'{PROMPT}\n<題目 配分="{q.get("pt") or "未標"}">\n{q["q"]}\n</題目>\n\n<參考架構>\n{q.get("ref") or "（沒有）"}\n</參考架構>\n\n<法規原文>\n{arts or "（沒有）"}\n</法規原文>\n\n<考生答案>\n{answer}\n</考生答案>\n'
     env = dict(os.environ, CLAUDE_CREDIT='off', CLAUDE_CREDIT_TAG='kaohero-essay-grade')
     with tempfile.TemporaryDirectory() as d:

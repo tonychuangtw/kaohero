@@ -14,6 +14,7 @@ git diff --quiet -- js/data/exam || fail "題庫有沒提交的改動，先處�
 python3 tools/law-watch.py --ref >> "$LOG" 2>&1 || { git checkout -q -- js/data/exam; fail "補勘誤依據失敗"; }
 OUT=$(python3 tools/law-watch.py 2>> "$LOG") || { git checkout -q -- tools/law-pcode.json js/data/exam tools/law-impact.json tools/law-base.json.gz tools/note-dates.json; fail "法規比對失敗"; }
 log "$OUT"
+log "$(timeout 1200 python3 tools/law.py --warm 2>&1 | tail -1)"
 ES=$(python3 tools/law-watch.py --essay 2>> "$LOG") || ES="申論參考架構的條號沒掃成，看紀錄"
 log "$ES"
 # 12/12 夜檢：law-impact 一變，noexp.js 的 lawrev（作答頁「詳解待複核」）與靜態頁要跟著重產，不然下一次 daily-release 退回時會留下改過的 noexp.js

@@ -4,6 +4,7 @@
   python3 tools/law.py --cited [--max 字數] < 文字檔   印文字裡引到的條文（「XX法第N條」）
     --max  輸出超過這個字數就停（在條文邊界停，最後印一行「（還有 N 條沒印…）」）；寫詳解的 prompt 用
   python3 tools/law.py --refresh               重抓（平常超過 7 天自動重抓）
+整包是最新公布版：還沒施行的修正會先印 ⚠，再附現行有效的舊條文（text()／pending()，2026-12-23）
 資料放 ~/.cache/kaohero/law/。來源 https://law.moj.gov.tw/api/Ch/{Law,Order}/JSON"""
 import difflib, html, json, os, re, sys, time, urllib.request, zipfile, pickle
 D = os.path.expanduser('~/.cache/kaohero/law'); P = D + '/laws.pkl'
@@ -131,17 +132,95 @@ def unknown(exp, laws):
             if m and not name(x, laws) and x not in [o[0] for o in out]: out.append((x, (difflib.get_close_matches(x, laws, 1, .7) or [None])[0]))
     return out
 
+_W = {}
+def _watch():
+    """law-watch.py 的施行註記解析（它會切工作目錄，載完切回來）"""
+    if not _W:
+        import importlib.util
+        d = os.path.dirname(os.path.abspath(__file__)); cwd = os.getcwd(); sys.path.insert(0, d)
+        sp = importlib.util.spec_from_file_location('lawwatch', d + '/law-watch.py'); m = importlib.util.module_from_spec(sp)
+        try: sp.loader.exec_module(m)
+        finally: os.chdir(cwd)
+        _W['m'] = m
+    return _W['m']
+
+def _late(laws, w, b, d, today):
+    """effective() 看不出施行日的幾種寫法：某年度、同年某月某日、（某年某月某日）施行、自某法施行之日施行。看不出來回 0"""
+    if re.search(r'自(公布|發布)日施行', b): return d
+    m = re.search(r'自([一二三四五六七八九十百零〇]+)(?:會計)?年度(?:起)?施行', b)
+    if m: return (w.cn(m[1]) + 1911) * 10000 + 101
+    m = re.search(r'自同年([一二三四五六七八九十]+)月([一二三四五六七八九十]+)日', b)
+    if m: return d // 10000 * 10000 + w.cn(m[1]) * 100 + w.cn(m[2])
+    ds = [w.ymd(*m.groups()) for m in re.finditer(w.D8 + r'）?起?(?:施行|生效)', b)]
+    if ds: return max(ds)
+    m = re.search(r'自([^，；。]+?(?:法|條例))(?:(?:中華民國)?[^，；。]*?修正公布之(第[一二三四五六七八九十]+章)?[^，；。]*?)?施行(?:之日)?(?:施行)?$', b.strip('。'))
+    p = m and laws.get(m[1])
+    if not p: return 0
+    t = re.sub(r'\s', '', p.get('eff') or '')
+    r = re.search((m[2] + '[^。]*?' if m[2] else '') + '自' + w.D8 + '施行', t)
+    return w.ymd(*r.groups()) if r else 0 if '定之' in t else int(p['date'])
+
+def pending(laws, n, a, today=None):
+    """這一條最新公布的內容還沒施行（或只有部分項款還沒）→ dict(date 修正日, eff 施行日或 0＝另定, note 施行註記那一則, part 只有部分, whole 整部是新法)；已施行回 None。
+    整包資料放的是最新公布版，沒施行的修正也在裡面（2026-12-23 抽驗第 23 份：性別平等工作法 15 的 14 日還沒施行，被當成現行）。
+    只看註記點名到的條號；全文修正算整部。"""
+    L = laws.get(n)
+    if not L or not L.get('eff', '').strip() or a not in L['arts']: return None
+    w = _watch(); today = int(today or time.strftime('%Y%m%d', time.gmtime(time.time() + 8 * 3600)))
+    for it in w.notes(L['eff']):
+        for m in w.dated(it):
+            d = w.ymd(*m.groups()); b = it[m.end():]; whole = bool(re.match(r'(會同|令)?(修正|制定|訂定)?(發布|公布)?(之|名稱及)*全文', b)) or '全文' in b[:20]
+            if a not in w.nums(b.split('，依第')[0], L['arts']) and not whole: continue
+            e, why = w.effective(L['eff'], a, d, L['arts'], laws)
+            if not e: e = _late(laws, w, it[m.end():], d, today)
+            if (e and e <= today) or d < 20150101: continue      # 早年的「施行日期另定」多半早就施行，只是資料庫沒補記
+            return dict(date=d, eff=e, note=it.strip('。'), part='部分' in why or bool(re.search(rf'第{a}條(文)?(之)?第[^條]{{0,12}}[項款目]', it)), whole=whole)
+    return None
+
+def roc(d): return f'{d // 10000 - 1911} 年 {d // 100 % 100} 月 {d % 100} 日'
+def before(laws, n, a, d):
+    """d 那次修正之前的條文；抓不到回 None、那時還沒有這一條回空字串"""
+    w = _watch(); h = re.sub(r'\s', '', laws[n].get('hist', ''))
+    ds = sorted({w.ymd(*m.groups()) for m in re.finditer(r'(?:^|\D)\d+\.中華民國' + w.D8, h)})
+    old = [x for x in ds if x < d]
+    if not old: return ''
+    try: v = version(laws[n]['url'], old[-1])
+    except Exception: return None
+    return v.get(a, '') if v else None
+
+def text(laws, n, a, today=None):
+    """給模型看的條文：還沒施行的先講清楚，並附現在有效的舊條文"""
+    if n not in laws: return '查無此法'
+    t = laws[n]['arts'].get(a, '查無此條'); p = pending(laws, n, a, today)
+    if not p: return t
+    when = f'{roc(p["eff"])}才施行' if p['eff'] else '施行日期另定，查到今天還沒公布施行'
+    if p['part']: return f'⚠ 這一條有部分項款還沒施行（施行註記原文：{p["note"]}）。還沒施行的那幾項不是現行規定。\n{t}'
+    old = before(laws, n, a, p['date'])
+    head = f'⚠ 下面【最新公布】的內容還沒施行（{roc(p["date"])}公布，{when}；施行註記原文：{p["note"]}），不是現行規定。'
+    if old is None: return f'{head}現行的舊條文沒抓到，這一條不要拿來判對錯。\n【最新公布，尚未施行】{t}'
+    if not old: return f'{head}前一版沒有這個條號（新增的條文或新法），現在還沒有這條規定。\n【最新公布，尚未施行】{t}'
+    return f'{head}現行規定是【現行有效】那一段，判對錯與寫詳解都照它。\n【現行有效】{old}\n【最新公布，尚未施行】{t}'
+
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a[:1] == ['--refresh']: print(len(refresh()), '部'); sys.exit()
     laws = load()
     mx = int(a[a.index('--max') + 1]) if '--max' in a else 0
     if '--max' in a: i = a.index('--max'); a = a[:i] + a[i + 2:]
+    if a[:1] == ['--warm']:      # 先把還沒施行的條文的前一版抓好（law-watch.sh 每月叫），用的時候不必等連網
+        done, bad = set(), []
+        for n, L in laws.items():
+            for k in (L['arts'] if L.get('eff', '').strip() else ()):
+                p = pending(laws, n, k)
+                if p and not p['part'] and (n, p['date']) not in done:
+                    done.add((n, p['date']))
+                    if before(laws, n, k, p['date']) is None: bad.append(n)
+        print(f'還沒施行的修正 {len(done)} 筆，前一版沒抓到 {len(bad)} 筆', ' '.join(bad)); sys.exit()
     ks = cited(sys.stdin.read(), laws) if a[:1] == ['--cited'] else [(a[0], n) for n in a[1:]]
     used = 0
     for i, (n, k) in enumerate(ks):
         L = laws.get(n)
-        t = f'【{n} 第 {k} 條】（{L["date"] if L else "查無此法"}）\n' + ((L or {'arts': {}})['arts'].get(k, '查無此條')) + '\n'
+        t = f'【{n} 第 {k} 條】（{L["date"] if L else "查無此法"}）\n' + (text(laws, n, k) if L else '查無此條') + '\n'
         if mx and used + len(t) > mx:
             print(f'（還有 {len(ks) - i} 條沒印，超過 {mx} 字上限；需要時自己查 tools/law.py）')
             break
