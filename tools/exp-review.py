@@ -134,6 +134,9 @@ def near(q, name, have, k=2):
     sc = sorted(((sum(math.log(1 + N / df[b]) for b in Q & v) / (20 + len(v)) ** .5, a) for a, v in G.items() if v), reverse=True)
     return [a for x, a in sc[:k + len(have)] if a not in have and x > 0][:k]
 DEFQ = re.compile(r'所稱|定義|是指|係指|指的是'); DEFA = re.compile(r'(用詞|用語|名詞).{0,12}(定義|意義|如下)')   # 定義條：舊詳解引錯條號時，不附這條審題的人就看不到真正的定義（抽驗第 90 份）
+def gone(r):
+    """已廢止的法規在條文標題標出來（抽驗第 102、104 份：把廢止的辦法當現行依據）。"""
+    d = str((r or {}).get('date') or ''); return '' if not (r or {}).get('drop') else f'（⚠ 這部法已於 {int(d[:4]) - 1911} 年 {int(d[4:6])} 月 {int(d[6:8])} 日廢止）' if len(d) == 8 else '（⚠ 這部法已廢止）'
 def laws(pairs, mx=50000):
     """pairs＝[(題目, 要審的文字)…]。附：引到的條文＋同一部法裡跟題目最像的兩條；只寫法規名沒寫條號的也附最像的兩條；講到定義的附該法的定義條；出處裡查不到的法規名列出來。"""
     with _LK:
@@ -149,7 +152,7 @@ def laws(pairs, mx=50000):
     if uk: out.append('出處寫的這些名稱，全國法規資料庫沒有同名的現行法規（可能是舊名、寫錯名，也可能本來就不是臺灣的法規）：' + '；'.join(a + (f'（最像的現行法規：{b}）' if b else '') for a, b in uk) + '\n')
     for tag, lst in (('', ks), ('（這部法的定義條）', df), ('（沒被引用，但內容跟某題接近）', nr)):
         for n, a in lst:
-            t = f'【{n} 第 {a} 條】{tag}\n' + m.text(L, n, a) + '\n'
+            t = f'【{n} 第 {a} 條】{gone(L.get(n))}{tag}\n' + m.text(L, n, a) + '\n'
             if used + len(t) > mx: out.append('（其餘條文太長沒附；沒附的不要判錯）'); return '=== 現行條文（全國法規資料庫原文）===\n' + '\n'.join(out)
             used += len(t); out.append(t)
     return '=== 現行條文（全國法規資料庫原文）===\n' + '\n'.join(out)
@@ -174,6 +177,29 @@ def hbook(pairs, mx=40000):
         if used + len(x) > mx: break
         used += len(x); out.append(x)
     return '=== 警察偵查犯罪手冊原文（兩個版本點號不同）===\n' + '\n'.join(out) + '\n'
+_PR = {}
+def prules(pairs, mx=30000):
+    """受理報案、警勤區這幾部警政署規定，全國法規沒有；題目或詳解講到就附引到的點與最像的三點（抽驗第 104 份：三聯單那題的說法和出處都跟原文不符）。"""
+    ks = []
+    with _LK:
+        L = _law()[1]
+        if not _PR: _PR.update(jload('tools/police-rules.json'))
+        P = {n: v for n, v in _PR.items() if isinstance(v, dict) and 'a' in v}
+        L.update({n: {'arts': v['a']} for n, v in P.items()})
+        try:
+            for q, t in pairs:
+                for n, v in P.items():
+                    if not re.search(_PR['trig'][v['g']], q + t): continue
+                    c = {x for m in re.finditer(v['cite'] + r'[》」]?((?:[^。；\n]{0,14}第\s*\d+\s*[點條])+)', q + '\n' + t) for x in re.findall(r'第\s*(\d+)\s*[點條]', m[1])}
+                    ks += [(n, a, '') for a in sorted(c, key=int) if a in v['a']] + [(n, a, '（沒被引用，但內容跟某題接近）') for a in near(q, n, c, 4)]
+        finally:
+            for n in P: L.pop(n, None)
+    out, used = [], 0
+    for n, a, tag in dict.fromkeys(ks):
+        x = f'【{n} 第 {a} 點】{tag}\n{P[n]["a"][a][:1500]}\n'
+        if used + len(x) > mx: break
+        used += len(x); out.append(x)
+    return '=== 警察受理報案／警勤區規定原文 ===\n' + '\n'.join(out) + '\n' if out else ''
 def juds(pairs, mx=36000):
     """引到大法官解釋的題附解釋文，加理由書裡跟那題最像的三段（抽驗第 98 份：釋字 613 寫停止職務，詳解寫成免職）。"""
     if 'j' not in _JD:
@@ -217,7 +243,7 @@ def rare(pairs):
             out.append((x, (difflib.get_close_matches(x, ok, 1, .6) or [None])[0]))
     return '=== 少見的行政規則名稱（全國法規查無、題目沒出現過、全站幾乎沒別題引用，多半不是真名）===\n' + '；'.join(a + (f'（名稱最像的常見規定：{b}）' if b else '') for a, b in out) + '\n\n' if out else ''
 NDUMP = "global.window={};const fs=require('fs'),d=process.cwd()+'/js/data/exam/';for(const f of fs.readdirSync(d))require(d+f);const o=[];for(const p of Object.values(window.APP_EXAM_PAPERS))for(const q of p.qs)if(q.exp&&/要點|規定|規範|事項|程序|作為|須知|基準|手冊/.test(q.q+q.o.join()+q.exp))o.push([q.q+'\\n'+q.o.join('\\n'),q.exp]);process.stdout.write(JSON.stringify(o))"
-def ref(pairs): return hbook(pairs) + juds(pairs) + rare(pairs) + laws(pairs)
+def ref(pairs): return hbook(pairs) + prules(pairs) + juds(pairs) + rare(pairs) + laws(pairs)
 class Blocked(Exception): pass     # 兩顆模型的安全防護都擋：列進 blocked.json，不自動重送
 FLAG = re.compile(r'safeguards flagged', re.I)
 def blocked(): return jload(f'{ST}/blocked.json') or {}
