@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt4'] = {
     "IFN-α、IFN-β及IL-12等細胞激素會與class II cytokine receptors結合"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：IL-3、IL-5、GM-CSF共用βc（CD131）鏈，屬class I cytokine receptor（造血素受體家族），其特性為共用β鏈，敘述正確。\n❌ (A) 細胞激素作用方式除自分泌、旁分泌，尚有內分泌及鄰近接觸，非僅兩種。\n❌ (B) 細胞激素具高度重覆性（redundancy），多種激素可有相同作用，敘述錯誤。\n❌ (D) IFN-α/β及IL-12受體屬class II cytokine receptor，非class I，配對錯誤。\n📚 出處：Janeway's Immunobiology 細胞激素與受體家族章節；Kuby Immunology 第 3 章。"
+   "exp": "✅ (C) 說明：IL-3、IL-5、GM-CSF共用βc（CD131）鏈，屬class I cytokine receptor（造血素受體家族），其特性為共用β鏈，敘述正確。\n❌ (A) 細胞激素作用方式除自分泌、旁分泌，尚有內分泌及鄰近接觸，非僅兩種。\n❌ (B) 細胞激素具高度重覆性（redundancy），多種激素可有相同作用，敘述錯誤。\n❌ (D) IFN-α/β受體屬class II cytokine receptor，但IL-12受體屬class I cytokine receptor，選項把IL-12也歸入class II，故錯誤。\n📚 出處：Janeway's Immunobiology 細胞激素與受體家族章節；Kuby Immunology 第 3 章。"
   },
   {
    "n": 9,
@@ -937,7 +937,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt4'] = {
     "HCV表面抗原（S antigen）陽性表示是帶原者"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：HCV並無「表面抗原（S antigen）」此名詞，S抗原陽性指的是HBV表面抗原（HBsAg）帶原；HCV帶原是以HCV RNA或anti-HCV判定，故此敘述錯誤。\n❌ (A) HBV與HCV皆可經血液、體液傳染，敘述正確。\n❌ (B) 兩者目前皆難以常規細胞培養分離，敘述正確。\n❌ (C) 兩者皆可造成慢性感染（HBV約5–10%成人，HCV約70–85%），敘述正確。\n📚 出處：Murray Medical Microbiology 肝炎病毒章節；CDC Hepatitis B/C serology。"
+   "exp": "✅ (D) 說明：HCV並無「表面抗原（S antigen）」此名詞，S抗原陽性指的是HBV表面抗原（HBsAg）帶原；HCV是否為現行感染須以HCV RNA（或核心抗原）確認，anti-HCV陽性僅表示曾經感染，故此敘述錯誤。\n❌ (A) HBV與HCV皆可經血液、體液傳染，敘述正確。\n❌ (B) 兩者目前皆難以常規細胞培養分離，敘述正確。\n❌ (C) 兩者皆可造成慢性感染（HBV約5–10%成人，HCV約70–85%），敘述正確。\n📚 出處：Murray Medical Microbiology 肝炎病毒章節；CDC Hepatitis B/C serology。"
   },
   {
    "n": 67,
@@ -1107,7 +1107,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt4'] = {
     "5’端含Vpg"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Rabies virus屬Rhabdoviridae，基因體為單股負股RNA，呈子彈狀包覆N蛋白。\n❌ (B) 狂犬病毒為RNA病毒，不是DNA病毒。\n❌ (C) 其基因體為單一不分段的RNA，不是segmented RNA。\n❌ (D) 5’端為cap結構；Vpg（VPg）是Picornaviridae等病毒5’端的蛋白，狂犬病毒不具VPg。\n📚 出處：Fields Virology Rhabdoviridae章節；Murray Medical Microbiology 狂犬病毒基因體結構。"
+   "exp": "✅ (A) 說明：Rabies virus屬Rhabdoviridae，基因體為單股負股RNA，呈子彈狀包覆N蛋白。\n❌ (B) 狂犬病毒為RNA病毒，不是DNA病毒。\n❌ (C) 其基因體為單一不分段的RNA，不是segmented RNA。\n❌ (D) 狂犬病毒基因體RNA的5’端為三磷酸，不帶蛋白（具cap的是其轉錄出的mRNA）；Vpg（VPg）是Picornaviridae等病毒5’端的蛋白，狂犬病毒不具VPg。\n📚 出處：Fields Virology Rhabdoviridae章節；Murray Medical Microbiology 狂犬病毒基因體結構。"
   },
   {
    "n": 79,

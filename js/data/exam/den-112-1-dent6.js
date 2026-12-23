@@ -280,7 +280,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent6'] = {
     "上顎咬合板（maxillary splint）合併高拉式頭套（high-pull headgear）"
    ],
    "a": 1,
-   "exp": "✅ (B) 活動式功能矯正裝置在後牙區留出空間讓下顎臼齒自由萌發、同時把下顎往前引導——短臉型的孩子本來就需要增加後牙高度來打開咬合，這正好切合需求。\n❌ (A) 頸部頭套會把上顎臼齒往下往後帶，適合長臉型而非短臉型。\n❌ (C) 哈伯裝置以套筒固定，反而限制了臼齒的自由萌發。\n❌ (D) 高拉式頭套與咬合板的目的是壓制後牙萌發，方向完全相反。\n📚 出處：Proffit, Contemporary Orthodontics, 6th ed.（Functional appliances for Class II）。"
+   "exp": "✅ (B) 活動式功能矯正裝置在後牙區留出空間讓下顎臼齒自由萌發、同時把下顎往前引導——短臉型的孩子本來就需要增加後牙高度來打開咬合，這正好切合需求。\n❌ (A) 頸部頭套會把上顎臼齒往下往後帶，挺出的是「上顎」臼齒，並沒有促進下顎臼齒萌發的功能；又因會使下顎往下後旋轉，長臉型應避免使用。\n❌ (C) 哈伯裝置以套筒固定，反而限制了臼齒的自由萌發。\n❌ (D) 高拉式頭套與咬合板的目的是壓制後牙萌發，方向完全相反。\n📚 出處：Proffit, Contemporary Orthodontics, 6th ed.（Functional appliances for Class II）。"
   },
   {
    "n": 20,

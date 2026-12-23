@@ -253,7 +253,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
     "基底神經結（basal ganglia）"
    ],
    "a": 2,
-   "exp": "✅ (C) 運動控制階層最高階層包括感覺運動皮質、輔助運動皮質區及前運動皮質，負責運動的構思與規劃，故輔助運動皮質區屬之。\n❌ (A) 感覺運動皮質層雖屬皮質，但最高階層通常強調輔助運動皮質區與前運動皮質區負責計劃。\n❌ (B) 視丘屬中階層的訊號傳遞與 relay 角色。\n❌ (D) 基底神經結屬中階層，負責運動的協調與調整，非最高階層。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》運動控制階層章節。"
+   "exp": "✅ (C) 運動控制階層最高階層包括輔助運動皮質區、聯合皮質及與記憶、動機情緒有關的腦區，負責運動的構思與規劃，故輔助運動皮質區屬之。\n❌ (A) 感覺運動皮質層屬中階層，負責將最高階層的運動意圖轉成具體的運動程式並下傳，非最高階層。\n❌ (B) 視丘屬中階層的訊號傳遞與 relay 角色。\n❌ (D) 基底神經結屬中階層，負責運動的協調與調整，非最高階層。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》運動控制階層章節。"
   },
   {
    "n": 18,
@@ -463,7 +463,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
     "18"
    ],
    "a": 1,
-   "exp": "✅ (B) 每回合 β-氧化產生 1 FADH2 與 1 NADH，並生成 1 乙醯輔酶 A。以 FADH2=1.5、NADH=2.5 ATP 計，FADH2 與 NADH 共 4 ATP；乙醯輔酶 A 進入檸檬酸循環再產生 3 NADH、1 FADH2、1 GTP，合計 10 ATP，總計 4+10=14 ATP。\n❌ (A) 12 ATP 為舊制（FADH2=2、NADH=3）下不計乙醯輔酶 A 或舊算法的數值，不符合本題給定條件。\n❌ (C) 16 ATP 高估了每回合能量產出，未正確依 2.5 與 1.5 換算。\n❌ (D) 18 ATP 更為高估，與給定 ATP 換算值不符。\n📚 出處：Lehninger《Principles of Biochemistry》脂肪酸氧化與 ATP 產量計算章節。"
+   "exp": "✅ (B) 每回合 β-氧化產生 1 FADH2 與 1 NADH，並生成 1 乙醯輔酶 A。以 FADH2=1.5、NADH=2.5 ATP 計，FADH2 與 NADH 共 4 ATP；乙醯輔酶 A 進入檸檬酸循環再產生 3 NADH、1 FADH2、1 GTP，合計 10 ATP，總計 4+10=14 ATP。\n❌ (A) 12 ATP 為舊制（FADH2=2、NADH=3）下單一個乙醯輔酶 A 經檸檬酸循環的產量（9+2+1），並非每回合 β-氧化的總產量，不符合本題給定條件。\n❌ (C) 16 ATP 高估了每回合能量產出，未正確依 2.5 與 1.5 換算。\n❌ (D) 18 ATP 更為高估，與給定 ATP 換算值不符。\n📚 出處：Lehninger《Principles of Biochemistry》脂肪酸氧化與 ATP 產量計算章節。"
   },
   {
    "n": 33,

@@ -83,7 +83,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut2'] = {
     "pyruvate carboxylase"
    ],
    "a": 2,
-   "exp": "✅ (C) Pyruvate轉為acetyl-CoA的不可逆氧化脫羧反應，由pyruvate dehydrogenase complex（PDH複合體）催化，需TPP、B2、B3、B5等輔酶。\n❌ (A) 無acetyl-CoA dehydrogenase此命名，並非催化此反應的酵素。\n❌ (B) Acetyl-CoA synthetase負責由acetate合成acetyl-CoA，方向相反。\n❌ (D) Pyruvate carboxylase催化pyruvate→oxaloacetate，屬糖質新生步驟。\n📚 出處：醣解作用後丙酮酸氧化脫羧，生物化學「醣類代謝」章節（PDH complex）"
+   "exp": "✅ (C) Pyruvate轉為acetyl-CoA的不可逆氧化脫羧反應，由pyruvate dehydrogenase complex（PDH複合體）催化，需TPP、B2、B3、B5等輔酶。\n❌ (A) 無acetyl-CoA dehydrogenase此命名，並非催化此反應的酵素。\n❌ (B) Acetyl-CoA synthetase負責由acetate合成acetyl-CoA（需ATP），受質是乙酸而非丙酮酸。\n❌ (D) Pyruvate carboxylase催化pyruvate→oxaloacetate，屬糖質新生步驟。\n📚 出處：醣解作用後丙酮酸氧化脫羧，生物化學「醣類代謝」章節（PDH complex）"
   },
   {
    "n": 6,
@@ -237,7 +237,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut2'] = {
     "①④⑤"
    ],
    "a": 2,
-   "exp": "✅ (C) 寒冷環境①使交感神經興奮、增加產熱，基礎代謝率上升；炎熱環境②長期會略降代謝，故②不列入；抽菸⑤尼古丁刺激交感神經使代謝率上升。故選①②⑤。\n❌ (A) 含②炎熱環境，炎熱時代謝率不會升高，故不正確。\n❌ (B) 含②炎熱與③飢餓，飢餓時代謝率下降，故不正確。\n❌ (D) 含④甲狀腺功能減退，甲狀腺素不足會使代謝率下降，故不正確。\n📚 出處：影響基礎代謝率因子（溫度、荷爾蒙、吸菸、飢餓），營養學「能量代謝」章節"
+   "exp": "✅ (C) 寒冷環境①使交感神經興奮、增加產熱，基礎代謝率上升；炎熱環境②因排汗散熱、心跳與循環負擔增加，基礎代謝率也會上升；抽菸⑤尼古丁刺激交感神經使代謝率上升。故選①②⑤。\n❌ (A) 含④甲狀腺功能減退，甲狀腺素不足會使代謝率下降，故不正確。\n❌ (B) 含③飢餓，飢餓時代謝率下降，故不正確。\n❌ (D) 含④甲狀腺功能減退，甲狀腺素不足會使代謝率下降，故不正確。\n📚 出處：影響基礎代謝率因子（溫度、荷爾蒙、吸菸、飢餓），營養學「能量代謝」章節"
   },
   {
    "n": 17,
@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut2'] = {
     "⑤⑥"
    ],
    "a": 2,
-   "exp": "✅ (C) 色胺酸轉NAD路徑中，kynurenine monooxygenase需維生素B2（FMN）協助④；kynureninase需維生素B6（PLP）協助⑤。\n❌ (A) ①色胺酸雙加氧酶屬需血基質酵素，非B1；②formidase非此路徑之酵素。\n❌ (B) ②formidase與③甲酰胺酶不參與色胺酸轉NAD之主要步驟。\n❌ (D) ⑥犬尿胺酸酶需B6而非B12，故配對錯誤。\n📚 出處：色胺酸→NAD生合成路徑與B2、B6輔酶，生物化學「維生素與輔酶」章節"
+   "exp": "✅ (C) 色胺酸轉NAD路徑中，kynurenine monooxygenase需維生素B2（FAD）協助④；kynureninase需維生素B6（PLP）協助⑤。\n❌ (A) ①色胺酸雙加氧酶屬需血基質酵素，非B1；②formidase（甲酰胺酶）雖是此路徑的酵素，將N-甲醯犬尿胺酸水解為犬尿胺酸，但不需B1。\n❌ (B) ②③甲酰胺酶（formidase）催化的是水解反應，不需B1也不需B2作輔酶，故配對錯誤。\n❌ (D) ⑥犬尿胺酸酶需B6而非B12，故配對錯誤。\n📚 出處：色胺酸→NAD生合成路徑與B2、B6輔酶，生物化學「維生素與輔酶」章節"
   },
   {
    "n": 20,

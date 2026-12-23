@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
     "亨利氏環上升支再吸收鹽分越多，造成近內髓質之上升支內濾液越被濃縮，且擴散到下降支"
    ],
    "a": 3,
-   "exp": "✅ (D) 亨利氏環上升支（尤其粗上升支）主動再吸收鹽分，使管內濾液鹽分減少、滲透壓下降而變稀釋，被再吸收的鹽分進入髓質間質，吸引下降支水分外流，使下降支濾液濃縮，形成逆流放大。\n❌ (A) 下降支對鹽分通透性低，並不進行明顯鹽分再吸收，其濾液是被濃縮而非因自身再吸收鹽。\n❌ (B) 下降支不主動再吸收鹽分，且其濾液為濃縮而非稀釋。\n❌ (C) 上升支再吸收鹽分後管內濾液確實變稀釋，但擴散方向與整體機制描述不符，正確答案為上升支稀釋、下降支濃縮。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》尿液濃縮與逆流機制章節。"
+   "exp": "✅ (D) 逆流放大是正回饋：亨利氏環上升支再吸收鹽分越多，髓質間質滲透壓越高，下降支的水分外流越多、濾液越濃；這些濃縮的濾液繞過彎部流入上升支，使近內髓質處的上升支內濾液也越濃，又可再吸收更多鹽分，其影響再經間質傳到下降支，如此反覆放大。\n❌ (A) 下降支對鹽分通透性低，並不進行明顯鹽分再吸收，其濾液是被濃縮而非因自身再吸收鹽。\n❌ (B) 下降支不主動再吸收鹽分，且其濾液為濃縮而非稀釋。\n❌ (C) 上升支濾液是在往皮質方向流動時才因鹽分被再吸收而逐漸變稀；在近內髓質處，上升支接到的是下降支送來的濃縮濾液，鹽分再吸收越多，此處濾液越濃而非越稀。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》尿液濃縮與逆流機制章節。"
   },
   {
    "n": 13,
@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
     "葉酸（folate）"
    ],
    "a": 2,
-   "exp": "✅ (C) 嘧啶核苷酸從頭合成（de novo）路徑為：glutamine + CO2 + 2ATP 生成 carbamoyl phosphate，再與 aspartate 縮合成乳清酸（orotate），再與 PRPP 結合形成 UMP；此酵素系統位於粒線體，與呼吸鏈（含 coenzyme Q）電子傳遞相關，故 coenzyme Q 參與；UMP 之後再磷酸化生成 UTP、CTP。\n❌ (A) 丙胺酸主要參與葡萄糖-丙胺酸循環及轉胺作用，非嘧啶核苷酸合成之直接原料。\n❌ (B) GTP 為嘌呤核苷酸（AMP→GMP 需 GTP），並非嘧啶合成所需能量分子（主要用 ATP）。\n❌ (D) 葉酸為嘌呤合成及 dTMP 生成所需之輔酶，非嘧啶骨架合成主要參與者。\n📚 出處：Lehninger《Principles of Biochemistry》核苷酸代謝章節；Harper's Biochemistry 嘧啶核苷酸生合成。"
+   "exp": "✅ (C) 嘧啶核苷酸從頭合成（de novo）路徑為：glutamine + CO2 + 2ATP 生成 carbamoyl phosphate，再與 aspartate 縮合並環化成二氫乳清酸（dihydroorotate），氧化為乳清酸（orotate）後，與 PRPP 結合並脫羧形成 UMP；其中多數酵素位於細胞質，只有二氫乳清酸去氫酶（dihydroorotate dehydrogenase）位於粒線體內膜，以 coenzyme Q 為電子受體將二氫乳清酸氧化成乳清酸，故 coenzyme Q 參與；UMP 之後再磷酸化生成 UTP、CTP。\n❌ (A) 丙胺酸主要參與葡萄糖-丙胺酸循環及轉胺作用，非嘧啶核苷酸合成之直接原料。\n❌ (B) GTP 用於嘌呤核苷酸合成（IMP→AMP 需 GTP），並非嘧啶合成所需能量分子（主要用 ATP）。\n❌ (D) 葉酸為嘌呤合成及 dTMP 生成所需之輔酶，非嘧啶骨架合成主要參與者。\n📚 出處：Lehninger《Principles of Biochemistry》核苷酸代謝章節；Harper's Biochemistry 嘧啶核苷酸生合成。"
   },
   {
    "n": 25,

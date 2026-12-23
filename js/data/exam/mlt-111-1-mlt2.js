@@ -55,7 +55,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
     "Macrophage內的儲存鐵最主要的來源是由日常飲食攝取的鐵直接吸收"
    ],
    "a": 0,
-   "exp": "✅ (A) 血色素中的鐵為還原態 Fe2+（亞鐵），才能與氧結合；氧化成 Fe3+ 即為變性血紅素，正確。\n❌ (B) 血漿中 transferrin-bound iron 為 Fe3+，非 Fe2+，故錯誤。\n❌ (C) Macrophage 內 ferritin 為 Fe3+ 可被 Prussian blue 染出，但此敘述雖部分正確，須注意本題正確答案為 A；ferritin 儲存鐵主要來自衰老紅血球吞噬而非直接飲食吸收。\n❌ (D) 巨噬細胞儲存鐵主要來自吞噬衰老紅血球的血色素鐵，非直接由飲食吸收，錯誤。\n📚 出處：Hoffman Hematology 鐵代謝章節；heme iron 為 Fe2+、transferrin 攜帶 Fe3+。"
+   "exp": "✅ (A) 血色素中的鐵為還原態 Fe2+（亞鐵），才能與氧結合；氧化成 Fe3+ 即為變性血紅素，正確。\n❌ (B) 血漿中 transferrin-bound iron 為 Fe3+，非 Fe2+，故錯誤。\n❌ (C) Ferritin 所儲存的鐵雖為 Fe3+，但 ferritin 為水溶性且分散於細胞質，一般光學顯微鏡下無法以 Prussian blue 染色看見；鏡檢可見的藍色鐵顆粒是不溶性的 hemosiderin，故錯誤。\n❌ (D) 巨噬細胞儲存鐵主要來自吞噬衰老紅血球的血色素鐵，非直接由飲食吸收，錯誤。\n📚 出處：Hoffman Hematology 鐵代謝章節；heme iron 為 Fe2+、transferrin 攜帶 Fe3+。"
   },
   {
    "n": 4,
@@ -139,7 +139,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
     "屬於α-thalassemia"
    ],
    "a": 3,
-   "exp": "✅ (D) Hb H disease 屬於 α-thalassemia，通常為三個 α-globin 基因缺失所致。\n❌ (A) Hb H disease 多為中度貧血，不一定須定期輸血；重度輸血依賴常見於 hydrops fetalis。\n❌ (B) Hb H（β4）對氧的親和力較 Hb A 高，而非較低。\n❌ (C) 屬 α-thalassemia，非 β-thalassemia。\n📚 出處：Hoffman Hematology 血色素病章節；Hb H disease 之基因型與臨床表現。"
+   "exp": "✅ (D) Hb H disease 屬於 α-thalassemia，通常為三個 α-globin 基因缺失所致。\n❌ (A) Hb H disease 多為中度貧血，不一定須定期輸血；必須定期輸血的典型為重型 β-thalassemia（β-thalassemia major）。\n❌ (B) Hb H（β4）對氧的親和力較 Hb A 高，而非較低。\n❌ (C) 屬 α-thalassemia，非 β-thalassemia。\n📚 出處：Hoffman Hematology 血色素病章節；Hb H disease 之基因型與臨床表現。"
   },
   {
    "n": 10,
@@ -620,7 +620,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
     "Tissue factor"
    ],
    "a": 1,
-   "exp": "✅ (B) Factor IX 缺乏時 PT 正常（外在途徑不受影響）而 APTT 延長，符合題述；FXII、FXI、FVIII、FIX 缺乏皆呈此型。\n❌ (A) Factor VII 缺乏會使 PT 延長、APTT 正常。\n❌ (C) Factor X 位於共同途徑，缺乏時 PT 與 APTT 皆延長。\n❌ (D) Tissue factor 缺乏會同時影響 PT（外在）與 APTT（共同），兩者皆延長。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 凝血檢驗章節；PT/APTT 異常模式判讀。"
+   "exp": "✅ (B) Factor IX 缺乏時 PT 正常（外在途徑不受影響）而 APTT 延長，符合題述；FXII、FXI、FVIII、FIX 缺乏皆呈此型。\n❌ (A) Factor VII 缺乏會使 PT 延長、APTT 正常。\n❌ (C) Factor X 位於共同途徑，缺乏時 PT 與 APTT 皆延長。\n❌ (D) Tissue factor 為外在途徑的起始因子，不參與 APTT 所測的內在與共同途徑，其缺乏不會造成 APTT 延長。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 凝血檢驗章節；PT/APTT 異常模式判讀。"
   },
   {
    "n": 44,
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
     "Gray platelet syndrome"
    ],
    "a": 0,
-   "exp": "✅ (A) Glanzmann thrombasthenia 為 GPIIb/IIIa（integrin αIIbβ3）缺陷，血小板無法與 fibrinogen 結合，直接影響血小板間凝集（aggregation）。\n❌ (B) Bernard-Soulier syndrome 為 GPIb/IX/V 缺陷，影響血小板與 vWF 之黏附（adhesion），非血小板間凝集。\n❌ (C) Quebec platelet syndrome 為 α 顆粒內 plasminogen 異常增加導致 α 顆粒蛋白分解，主要影響顆粒釋放。\n❌ (D) Gray platelet syndrome 為 α 顆粒缺乏，影響顆粒內容物釋放。\n📚 出處：Wintrobe's Clinical Hematology 血小板疾病章節；Glanzmann thrombasthenia 機轉。"
+   "exp": "✅ (A) Glanzmann thrombasthenia 為 GPIIb/IIIa（integrin αIIbβ3）缺陷，血小板無法與 fibrinogen 結合，直接影響血小板間凝集（aggregation）。\n❌ (B) Bernard-Soulier syndrome 為 GPIb/IX/V 缺陷，影響血小板與 vWF 之黏附（adhesion），非血小板間凝集。\n❌ (C) Quebec platelet syndrome 為血小板內 urokinase 型 plasminogen 活化劑（u-PA）異常增加，使 plasmin 生成而分解 α 顆粒蛋白，並非直接缺乏血小板間凝集所需的受體。\n❌ (D) Gray platelet syndrome 為 α 顆粒缺乏，影響顆粒內容物釋放。\n📚 出處：Wintrobe's Clinical Hematology 血小板疾病章節；Glanzmann thrombasthenia 機轉。"
   },
   {
    "n": 54,

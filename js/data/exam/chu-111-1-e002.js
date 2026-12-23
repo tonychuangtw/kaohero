@@ -546,7 +546,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e002'] = {
     "Speaking of"
    ],
    "a": 0,
-   "exp": "✅ (A) According to 意為根據某人所說，後接消息來源，語意通順。\n❌ (B) Looking over 意為檢視，不用於引述來源。\n❌ (C) Responding to 意為回應。\n❌ (D) Speaking of 意為說到某話題，後面應接話題而非人。\n📚 出處：英文——介系詞片語用法"
+   "exp": "✅ (A) According to 意為根據某人所說，後接消息來源，語意通順。\n❌ (B) Looking over 意為檢視，不用於引述來源。\n❌ (C) Responding to 意為回應。\n❌ (D) Speaking of 意為說到、提到，用來帶出話題，後面可接人或事物，但不表示引述某人的看法；本句後半談的是手洗衣服，並非談論母親，語意不合。\n📚 出處：英文——介系詞片語用法"
   },
   {
    "n": 39,

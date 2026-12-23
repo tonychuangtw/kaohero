@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
     "頰肌（buccinator muscle）"
    ],
    "a": 0,
-   "exp": "✅ (A) 頦肌從下顎骨的頦棘往上附著到頦部皮膚，附著位置相當高——齒槽嵴吸收後它幾乎貼到嵴頂，使下顎唇側溝變得極淺，是這一區最大的困擾來源。\n❌ (B) 降下唇肌位置較外側，影響有限。\n❌ (C) 口輪匝肌在唇內，不直接抬高溝底。\n❌ (D) 頰肌作用在後方的頰側區。\n📚 出處：Zarb, Prosthodontic Treatment for Edentulous Patients, 13th ed.（Mentalis muscle）。"
+   "exp": "✅ (A) 頦肌起自下顎骨唇側的門齒窩（門齒根尖下方），纖維往下走而止於頦部皮膚，起點位置相當高——齒槽嵴吸收後它幾乎貼到嵴頂，使下顎唇側溝變得極淺，是這一區最大的困擾來源。\n❌ (B) 降下唇肌位置較外側，影響有限。\n❌ (C) 口輪匝肌在唇內，不直接抬高溝底。\n❌ (D) 頰肌作用在後方的頰側區。\n📚 出處：Zarb, Prosthodontic Treatment for Edentulous Patients, 13th ed.（Mentalis muscle）。"
   },
   {
    "n": 7,
@@ -518,7 +518,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
     "加成式矽化物（addition silicone）"
    ],
    "a": 3,
-   "exp": "✅ (D) 加成式矽化物聚合時沒有副產物，尺寸穩定性與細節重現能力都是彈性印模材中最好的，因此是製作局部義齒最終印模的首選。\n❌ (A) 藻膠容易脫水變形，只適合初模。\n❌ (B) 橡膠（多硫化物）精度雖佳，仍不如加成式矽膠穩定。\n❌ (C) 縮合式矽膠聚合時釋出酒精而持續收縮，尺寸穩定性最差。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.。"
+   "exp": "✅ (D) 加成式矽化物聚合時沒有副產物，尺寸穩定性與細節重現能力都是彈性印模材中最好的，因此是製作局部義齒最終印模的首選。\n❌ (A) 藻膠容易脫水變形，只適合初模。\n❌ (B) 橡膠（多硫化物）精度雖佳，仍不如加成式矽膠穩定。\n❌ (C) 縮合式矽膠聚合時釋出酒精而持續收縮，尺寸穩定性明顯不如加成式矽膠。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.。"
   },
   {
    "n": 37,
@@ -658,7 +658,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
     "②④"
    ],
    "a": 3,
-   "exp": "✅ (D) 正確的是②與④：舌面的中心接觸點應落在牙冠的中間三分之一（力量才傳得到牙根長軸上），唇面的引導深度溝約修 0.8 mm 以控制均勻的修磨量。\n❌ (A) ①錯——全瓷冠需要肩台提供足夠的瓷厚度支撐，重圓弧緣不如肩台緣。\n❌ (B) ③錯——鄰接面邊緣的瓷厚度至少要 1.0 mm。\n❌ (C) ①③兩項都不成立。\n📚 出處：Rosenstiel, Contemporary Fixed Prosthodontics, 5th ed.（All-ceramic crown preparation）。"
+   "exp": "✅ (D) 正確的是②與④：舌面的中心接觸點應落在牙冠的中間三分之一（力量才傳得到牙根長軸上），唇面的引導深度溝約修 0.8 mm 以控制均勻的修磨量。\n❌ (A) ①錯——傾斜的肩台對瓷的支撐不足，容易在邊緣產生不利的應力；全瓷冠應採內角圓鈍的肩台或重圓弧緣，傾斜肩形邊緣並不比重圓弧緣好。\n❌ (B) ③錯——鄰接面邊緣的瓷厚度至少要 1.0 mm。\n❌ (C) ①③兩項都不成立。\n📚 出處：Rosenstiel, Contemporary Fixed Prosthodontics, 5th ed.（All-ceramic crown preparation）。"
   },
   {
    "n": 47,
@@ -883,7 +883,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
     "③④⑤"
    ],
    "a": 2,
-   "exp": "✅ (C) 必須考慮的是①病人的需求與經濟能力、③外觀與功能的期待、⑤治療後他有沒有能力維護——這三項決定了計畫可不可行、值不值得做。\n❌ (A) ②錯——應提出數個方案讓病人選擇，而不是為了方便只給一個。\n❌ (B) ④錯——是否重建完整齒列取決於病人的需求，並非必須。\n❌ (D) 誤收了②與④。\n📚 出處：Rosenstiel, Contemporary Fixed Prosthodontics, 5th ed.（Treatment planning）。"
+   "exp": "✅ (C) 必須考慮的是①病人的需求與經濟能力、③外觀與功能的期待、⑤治療後他有沒有能力維護——這三項決定了計畫可不可行、值不值得做。\n❌ (A) ②錯——應提出數個方案讓病人選擇，而不是為了方便只給一個。\n❌ (B) ④錯——是否重建完整齒列取決於病人的需求，並非必須。\n❌ (D) 誤收了④，又漏掉①病人的需求與經濟能力。\n📚 出處：Rosenstiel, Contemporary Fixed Prosthodontics, 5th ed.（Treatment planning）。"
   },
   {
    "n": 63,

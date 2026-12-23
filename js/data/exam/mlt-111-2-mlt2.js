@@ -55,7 +55,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
     "紅血球平均血色素濃度（MCHC）偽性升高"
    ],
    "a": 3,
-   "exp": "✅ (D) 冷凝集素（cold agglutinin）疾病時，紅血球在低溫凝集會使自動分析儀測得的 MCHC 偽性升高（因離心後血漿被凝集紅血球擠出、Hct 偏低），血漿呈紅色則提示血管內溶血，此為最適切敘述。\n❌ (A) 血色素病變（hemoglobinopathy）不會造成血漿呈紅色及低溫凝集，屬溶血性貧血的不同機轉。\n❌ (B) 緡錢狀（rouleaux）排列多見於多株球蛋白上升或高纖維蛋白原血症，不是冷凝集素所致之凝集。\n❌ (C) 冷凝集會使 MCV 偽性升高（紅血球體積被高估），而非偽性降低。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 血液學；冷凝集對血球計數參數（MCV、MCHC）之干擾。"
+   "exp": "✅ (D) 冷凝集素（cold agglutinin）疾病時，紅血球在低溫凝集會使自動分析儀測得的 MCHC 偽性升高（凝集團塊使紅血球數被低估，計算所得的 Hct 偏低，而 Hb 測定不受影響，故 Hb/Hct 比值偏高），血漿呈紅色則提示血管內溶血，此為最適切敘述。\n❌ (A) 血色素病變（hemoglobinopathy）不會造成血漿呈紅色及低溫凝集，屬溶血性貧血的不同機轉。\n❌ (B) 緡錢狀（rouleaux）排列多見於多株球蛋白上升或高纖維蛋白原血症，不是冷凝集素所致之凝集。\n❌ (C) 冷凝集會使 MCV 偽性升高（紅血球體積被高估），而非偽性降低。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 血液學；冷凝集對血球計數參數（MCV、MCHC）之干擾。"
   },
   {
    "n": 4,
@@ -293,7 +293,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
     "dGMP (deoxyguanosine monophosphate)"
    ],
    "a": 1,
-   "exp": "✅ (B) 葉酸缺乏使 5,10-methylene THF 不足，thymidylate synthase 反應受阻，dUMP 無法甲基化成 dTMP，DNA 合成受抑制而發生巨紅血球性貧血。\n❌ (A) dAMP 由 dIMP 經 adenylosuccinate 途徑生成，不直接依賴此甲基轉移反應。\n❌ (C) dCMP 由 dUMP 胺化生成，亦非葉酸缺乏直接抑制的步驟。\n❌ (D) dGMP 由 dIMP 氧化與胺化生成，與 methylene THF 無直接關聯。\n📚 出處：Harper's Biochemistry 核苷酸代謝與葉酸缺乏；thymidylate synthase、dUMP→dTMP 受抑為巨紅血球性貧血機轉。"
+   "exp": "✅ (B) 葉酸缺乏使 5,10-methylene THF 不足，thymidylate synthase 反應受阻，dUMP 無法甲基化成 dTMP，DNA 合成受抑制而發生巨紅血球性貧血。\n❌ (A) 腺嘌呤去氧核苷酸由 ADP 經核糖核苷酸還原酶（ribonucleotide reductase）還原成 dADP 而來，不直接依賴此甲基轉移反應。\n❌ (C) 胞嘧啶去氧核苷酸由 CDP 經核糖核苷酸還原酶還原成 dCDP 而來，dCMP 還可脫胺生成 dUMP，亦非葉酸缺乏直接抑制的步驟。\n❌ (D) 鳥嘌呤去氧核苷酸由 GDP 經核糖核苷酸還原酶還原成 dGDP 而來，此步驟與 methylene THF 無直接關聯。\n📚 出處：Harper's Biochemistry 核苷酸代謝與葉酸缺乏；thymidylate synthase、dUMP→dTMP 受抑為巨紅血球性貧血機轉。"
   },
   {
    "n": 21,
@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
     "其mRNA於轉錄後產生異常的剪接（splicing）"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯誤。Del 表現型是 D 抗原表現量極低（weak D 的一種極端形式），並非 partial D；partial D 是指 D 抗原表位部分缺失、可被 anti-D 致敏產生 anti-D，兩者機轉不同。Del 紅血球在一般 anti-D 試劑下呈陰性，需吸附沖出試驗才測得。\n❌ (A) 正確。Del 因 D 抗原極微弱，必須以 adsorption-elution test 才能證明。\n❌ (C) 正確。東方人（含台灣）Del 最常見的基因型為 RHD 1227 G>A（導致 Gly→Arg），這也是為何東方人 Del 盛行率較高。\n❌ (D) 正確。RHD 1227 G>A 造成轉錄後 mRNA 異常剪接，生成不穩定轉錄本，使 D 蛋白表現量極低。\n📚 出處：血庫學血型章節；RHD 1227 G>A 為亞洲人 Del 主要基因型，Del≠partial D。"
+   "exp": "✅ (B) 錯誤。Del 表現型是 D 抗原表現量極低（weak D 的一種極端形式），並非 partial D；partial D 是指 D 抗原表位部分缺失、接觸完整 D 抗原後可被致敏產生 anti-D，兩者機轉不同。Del 紅血球在一般 anti-D 試劑下呈陰性，需吸附沖出試驗才測得。\n❌ (A) 正確。Del 因 D 抗原極微弱，必須以 adsorption-elution test 才能證明。\n❌ (C) 正確。東方人（含台灣）Del 最常見的基因型為 RHD 1227 G>A（位於 exon 9 末端的同義變異，胺基酸 Lys409 不變，但會影響剪接），這也是為何東方人 Del 盛行率較高。\n❌ (D) 正確。RHD 1227 G>A 造成轉錄後 mRNA 異常剪接，使正常 D 蛋白表現量極低。\n📚 出處：血庫學血型章節；RHD 1227 G>A 為亞洲人 Del 主要基因型，Del≠partial D。"
   },
   {
    "n": 64,
@@ -1001,7 +1001,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
     "一年內曾經罹患肝炎者，應暫緩捐血"
    ],
    "a": 2,
-   "exp": "✅ (C) 依我國捐血者健康標準，懷孕婦女應暫緩捐血，通常產後滿六個月（或依規定）方可捐血，以避免捐血影響母體及胎兒健康，此敘述正確。\n❌ (A) 錯誤。並非所有藥物均不可捐血，僅特定藥物（如 isotretinoin、finasteride、某些抗病毒藥等）需暫緩，多數藥物不影響。\n❌ (B) 錯誤。刺青者依現行規定為暫緩捐血一年（部分國家為六個月），非半年。\n❌ (D) 錯誤。曾罹患肝炎者依規定通常為永久不得捐血（B、C 型肝炎），而非僅暫緩一年。\n📚 出處：我國捐血者健康標準及台灣血液基金會捐血條件；孕婦應暫緩捐血。"
+   "exp": "✅ (C) 依我國捐血者健康標準，懷孕婦女應暫緩捐血，通常產後滿六個月（或依規定）方可捐血，以避免捐血影響母體及胎兒健康，此敘述正確。\n❌ (A) 錯誤。並非所有藥物均不可捐血，僅特定藥物（如 isotretinoin、finasteride、某些抗病毒藥等）需暫緩，多數藥物不影響。\n❌ (B) 錯誤。刺青者依現行規定為暫緩捐血一年（部分國家為六個月），非半年。\n❌ (D) 錯誤。依捐血者健康標準第 3 條，六個月內曾罹患病毒性肝炎或密切接觸該疾病之病人者應暫緩捐血，期限為六個月而非一年；另 B 型肝炎表面抗原或核酸、C 型肝炎抗體或核酸檢驗呈陽性者，亦應暫緩捐血。\n📚 出處：我國捐血者健康標準及台灣血液基金會捐血條件；孕婦應暫緩捐血。"
   },
   {
    "n": 71,
@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
     "OAB -secretor的病人血清中無自然抗體H"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤。亞孟買（Para-Bombay）血型為分泌者（secretor）時，表現型以 O 型為例，其分泌物含 H 抗原但缺乏 A、B 抗原（因 H 缺乏基因但 Se 基因正常），不會同時含 A、B 及 H；所述「OO secretor 分泌物含 A、B 及 H」不正確。\n❌ (B) 正確。OA secretor 病人血清中含 anti-B 及 anti-H（即 anti-BH），因無 B 及 H 抗原。\n❌ (C) 正確。OB secretor 病人分泌物含 B 及 H 抗原。\n❌ (D) 正確。OAB（即 O 型）secretor 病人血清中不應有自然 anti-H（因分泌物與部分組織有 H），故無自然抗體 H。\n📚 出處：血庫學孟買與亞孟買血型章節；分泌者之分泌物抗原表現與血清抗體。"
+   "exp": "✅ (A) 錯誤。亞孟買（Para-Bombay）血型為分泌者（secretor）時，表現型以 O 型為例，其分泌物含 H 抗原但缺乏 A、B 抗原（因 H 缺乏基因但 Se 基因正常），不會同時含 A、B 及 H；所述「OO secretor 分泌物含 A、B 及 H」不正確。\n❌ (B) 正確。選項末尾的 H 為血型符號 O_H 的下標；OA secretor 為亞孟買 A 型，帶 A 基因而無 B 抗原，血清中的自然抗體含有 anti-B。\n❌ (C) 正確。OB secretor 病人分泌物含 B 及 H 抗原。\n❌ (D) 正確。OAB secretor 為亞孟買 AB 型，同時帶有 A 與 B 基因，分泌物含 A、B 及 H 抗原，故血清中無 anti-A、anti-B 等自然抗體。\n📚 出處：血庫學孟買與亞孟買血型章節；分泌者之分泌物抗原表現與血清抗體。"
   },
   {
    "n": 74,
@@ -1071,7 +1071,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
     "③④"
    ],
    "a": 1,
-   "exp": "✅ (B) DIC 因凝血因子與血小板大量消耗，出現出血時應補充 ①新鮮冷凍血漿（提供所有凝血因子，含 fibrinogen）與 ③冷凍沉澱品（富含 fibrinogen、factor VIII、vWF、factor XIII），以補充消耗之凝血成分。\n❌ (A) ②冷凍血漿（frozen plasma）為新鮮冷凍血漿逾保存期後轉製，factor V、VIII 活性已下降，補充凝血因子效果不如 FFP，非首選。\n❌ (C) ④全血並非 DIC 首選，且全血中凝血因子濃度不足，需大量輸注反造成體液過載。\n❌ (D) ②冷凍血漿與④全血皆非 DIC 治療之首選血品。\n📚 出處：AABB Technical Manual，DIC 輸血治療章節；FFP 與 cryoprecipitate 為 DIC 補充血品。"
+   "exp": "✅ (B) DIC 因凝血因子與血小板大量消耗，出現出血時應補充 ①新鮮冷凍血漿（提供所有凝血因子，含 fibrinogen）與 ③冷凍沉澱品（富含 fibrinogen、factor VIII、vWF、factor XIII），以補充消耗之凝血成分。\n❌ (A) ②冷凍血漿（frozen plasma）為新鮮冷凍血漿逾保存期後轉製，factor V、VIII 活性已下降，補充凝血因子效果不如 FFP，非首選。\n❌ (C) ④全血並非 DIC 首選，且全血中凝血因子濃度不足，需大量輸注反造成體液過載。\n❌ (D) ③冷凍沉澱品雖適用於 DIC，但④全血並非 DIC 治療之首選血品，故此組合不正確。\n📚 出處：AABB Technical Manual，DIC 輸血治療章節；FFP 與 cryoprecipitate 為 DIC 補充血品。"
   },
   {
    "n": 76,
@@ -1141,7 +1141,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
     "CD19⁺/CD5⁺/CD10⁻/CD200⁺/Lambda⁺"
    ],
    "a": 3,
-   "exp": "✅ (D) 慢性淋巴性白血病（CLL）典型免疫分型為 CD19⁺（B 細胞）、CD5⁺（異常表現 T 細胞標記）、CD10⁻、CD200⁺，且為單型輕鏈表現（本圖示為 Lambda⁺），故 CD19⁺/CD5⁺/CD10⁻/CD200⁺/Lambda⁺ 為正確判讀。\n❌ (A) CD5⁻ 與 CD200⁺ 不符 CLL 典型（CLL 應為 CD5⁺ 且常 CD200⁺），Lambda⁻ 亦非單型表現。\n❌ (B) CD19⁻ 表示 non-B 細胞，與 CLL 為 B 細胞腫瘤不符；Kappa⁻ 亦無輕鏈表現。\n❌ (C) CD10⁺ 為生發中心／濾泡性淋巴瘤特徵，CLL 通常 CD10⁻；CD200⁻ 亦不符。\n📚 出處：WHO Classification of Haematolymphoid Tumours；CLL 免疫分型 CD19⁺CD5⁺CD10⁻CD200⁺。",
+   "exp": "✅ (D) 慢性淋巴性白血病（CLL）典型免疫分型為 CD19⁺（B 細胞）、CD5⁺（異常表現 T 細胞標記）、CD10⁻、CD200⁺，且為單型輕鏈表現（本圖示為 Lambda⁺），故 CD19⁺/CD5⁺/CD10⁻/CD200⁺/Lambda⁺ 為正確判讀。\n❌ (A) CD200⁺ 雖符合 CLL，但 CD5⁻ 不符（CLL 應為 CD5⁺），且圖中腫瘤細胞為 Lambda⁺，Lambda⁻ 亦與圖示不符。\n❌ (B) CD19⁻ 表示 non-B 細胞，與 CLL 為 B 細胞腫瘤不符；圖中腫瘤細胞雖為 Kappa⁻，但 CD200 為陽性，CD200⁻ 亦不符。\n❌ (C) CD10⁺ 為生發中心／濾泡性淋巴瘤特徵，CLL 通常 CD10⁻；CD200⁻ 亦不符。\n📚 出處：WHO Classification of Haematolymphoid Tumours；CLL 免疫分型 CD19⁺CD5⁺CD10⁻CD200⁺。",
    "fig": "img/q/111100_308_22_80.webp"
   }
  ]

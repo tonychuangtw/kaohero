@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
     "抗藥性是由extended-spectrum β-lactamase所促成"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：腸球菌對 penicillin 的抗藥性主要來自 penicillin binding proteins（PBP5）改變或產生 β-lactamase，而非 extended-spectrum β-lactamase（ESBL），此敘述錯誤。\n❌ (A) 抗藥性大多因 PBPs 突變/過度表現（尤其 PBP5），敘述正確。\n❌ (B) 少數 E. faecalis 因產生 β-lactamase 而抗青黴素，敘述正確。\n❌ (C) 高度抗 penicillin 菌株（HLAR）併用 penicillin 與 gentamicin 無協同殺菌效果，敘述正確。\n📚 出處：臨床微生物學「腸球菌抗藥機轉」；Murray, Medical Microbiology, Enterococcus 章節。"
+   "exp": "✅ (D) 說明：腸球菌對 penicillin 的抗藥性主要來自 penicillin binding proteins（PBP5）改變或產生 β-lactamase，而非 extended-spectrum β-lactamase（ESBL），此敘述錯誤。\n❌ (A) 抗藥性大多因 PBPs 突變/過度表現（尤其 PBP5），敘述正確。\n❌ (B) 少數 E. faecalis 因產生 β-lactamase 而抗青黴素，敘述正確。\n❌ (C) 高度抗 penicillin 菌株因 penicillin 無法有效抑制細胞壁合成、幫助 gentamicin 進入菌體，併用 penicillin 與 gentamicin 無協同殺菌效果，敘述正確（HLAR 則是指對胺基糖苷類高度抗藥，同樣會使協同作用消失）。\n📚 出處：臨床微生物學「腸球菌抗藥機轉」；Murray, Medical Microbiology, Enterococcus 章節。"
   },
   {
    "n": 20,
@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
     "鐵"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Pyoverdin（螢光素）為鐵載體，其產量受環境成分影響；磷含量提高可促進螢光素產生，有助綠膿桿菌在 King's A 培養基上呈螢光。\n❌ (B) 鎂並非促進 pyoverdin 產生的關鍵成分。\n❌ (C) 鈣與螢光色素產量無直接關係。\n❌ (D) 鐵含量高時，pyoverdin 產量反而受抑制（負回饋），並非促進。\n📚 出處：臨床微生物學「Pseudomonas aeruginosa 色素（pyoverdin、pyocyanin）與培養基成分」；Mahon & Lehman, Textbook of Diagnostic Microbiology 相關章節。"
+   "exp": "✅ (A) 說明：Pyoverdin（螢光素）為鐵載體，其產量受環境成分影響；磷含量提高可促進螢光素產生，有助綠膿桿菌在 King's B 培養基上呈螢光（King's A 則用於促進 pyocyanin 產生）。\n❌ (B) 鎂並非促進 pyoverdin 產生的關鍵成分。\n❌ (C) 鈣與螢光色素產量無直接關係。\n❌ (D) 鐵含量高時，pyoverdin 產量反而受抑制（負回饋），並非促進。\n📚 出處：臨床微生物學「Pseudomonas aeruginosa 色素（pyoverdin、pyocyanin）與培養基成分」；Mahon & Lehman, Textbook of Diagnostic Microbiology 相關章節。"
   },
   {
    "n": 28,
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
     "為絕對需氧菌"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Haemophilus spp. 為微需氧／嗜二氧化碳菌，candle extinction jar 可提供約 3% CO₂，有利其生長。\n❌ (A) Haemophilus 為革蘭氏陰性菌，非陽性。\n❌ (B) 多數 Haemophilus 可利用葡萄糖，非不利用。\n❌ (D) 其非絕對需氧菌，為兼性厭氧且需 CO₂ 的細菌。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology，Haemophilus 屬培養與鑑別章節。"
+   "exp": "✅ (C) 說明：Haemophilus spp. 為兼性厭氧菌，且具嗜二氧化碳性，candle extinction jar 可提供約 3% CO₂，有利其生長。\n❌ (A) Haemophilus 為革蘭氏陰性菌，非陽性。\n❌ (B) 多數 Haemophilus 可利用葡萄糖，非不利用。\n❌ (D) 其非絕對需氧菌，為兼性厭氧且需 CO₂ 的細菌。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology，Haemophilus 屬培養與鑑別章節。"
   },
   {
    "n": 39,
@@ -615,7 +615,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
     "常經由人與人飛沫傳染"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Rickettsia 為專性細胞內寄生的革蘭氏陰性球桿菌，以二分裂法繁殖，需在宿主細胞（主要為內皮細胞）細胞質內生長。\n❌ (A) 立克次體細胞壁結構類似革蘭氏陰性菌，染色呈革蘭氏陰性，非陽性。\n❌ (C) 立克次體在宿主細胞質內繁殖；在細胞核內繁殖者為斑疹傷寒群的部分立克次體（如 R. rickettsii 於細胞質與核內），但題目問「最符合」通則特性，仍以二分裂法最正確。\n❌ (D) 立克次體主要經蜱、蟎、蚤、蝨等節肢動物媒介傳播，非人與人飛沫傳染。\n📚 出處：臨床微生物學課本「Rickettsia 屬特性」；Murray, Medical Microbiology, Rickettsia 章節。"
+   "exp": "✅ (B) 說明：Rickettsia 為專性細胞內寄生的革蘭氏陰性球桿菌，以二分裂法繁殖，需在宿主細胞（主要為內皮細胞）細胞質內生長。\n❌ (A) 立克次體細胞壁結構類似革蘭氏陰性菌，染色呈革蘭氏陰性，非陽性。\n❌ (C) 立克次體主要在宿主細胞質內繁殖；可在細胞核內繁殖者為斑點熱群的部分立克次體（如 R. rickettsii 於細胞質與核內），但題目問「最符合」通則特性，仍以二分裂法最正確。\n❌ (D) 立克次體主要經蜱、蟎、蚤、蝨等節肢動物媒介傳播，非人與人飛沫傳染。\n📚 出處：臨床微生物學課本「Rickettsia 屬特性」；Murray, Medical Microbiology, Rickettsia 章節。"
   },
   {
    "n": 44,
@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
     "Fusobacterium spp."
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：KVLB（kanamycin-vancomycin laked blood）agar 含 kanamycin 及 vancomycin 可抑制多數兼性厭氧菌與其他厭氧菌，並含溶解血液提供血紅素，主要用於選擇性培養 Prevotella 及 Porphyromonas 等產黑色素厭氧菌，其中以 Prevotella 為主要對象。\n❌ (A) Clostridium 培養常用 CDC anaerobic blood agar 或 egg yolk agar，非 KVLB。\n❌ (B) Porphyromonas 雖也可在 KVLB 生長，但 KVLB 設計主要針對 Prevotella 的色素產生菌。\n❌ (D) Fusobacterium 對 vancomycin 敏感，KVLB 會抑制其生長。\n📚 出處：臨床微生物學課本「KVLB agar 選擇性培養基」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Culture Media 章節。"
+   "exp": "✅ (C) 說明：KVLB（kanamycin-vancomycin laked blood）agar 含 kanamycin 可抑制多數兼性厭氧革蘭氏陰性桿菌，含 vancomycin 可抑制革蘭氏陽性菌，並含溶解血液可促進產色素菌較早產生黑色素，主要用於選擇性培養 Prevotella（Bacteroides 亦可生長）。\n❌ (A) Clostridium 培養常用 CDC anaerobic blood agar 或 egg yolk agar，非 KVLB。\n❌ (B) Porphyromonas 雖也產黑色素，但對 vancomycin 敏感，在 KVLB 上通常受抑制。\n❌ (D) Fusobacterium 對 vancomycin 具抗性，但對 kanamycin 敏感，KVLB 並非其主要選用的培養基。\n📚 出處：臨床微生物學課本「KVLB agar 選擇性培養基」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Culture Media 章節。"
   },
   {
    "n": 49,

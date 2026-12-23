@@ -27,7 +27,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt4'] = {
     "HLA-DO"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：內質網中組裝 MHC class II 時，不變鏈（invariant chain, Ii）會被切割，僅留 CLIP（class II-associated invariant chain peptide）占據胜肽結合溝；進入胞內體後由 HLA-DM 催化，使 CLIP 與外源性抗原胜肽交換，故答案為 CLIP。\n❌ (A) TAP 負責將蛋白酶體產生的胜肽送入內質網，供 MHC class I 裝載，與 class II 無關。\n❌ (B) Calreticulin 為內質網分子伴護蛋白，協助 MHC class I 摺疊與裝載，非占據 class II 結合位。\n❌ (D) HLA-DO 在 B 細胞中修飾 HLA-DM 的功能，並非先占據胜肽結合位的分子。\n📚 出處：Janeway's Immunobiology 第 6 章 MHC 分子與抗原呈獻（Ii/CLIP/HLA-DM 路徑）；Abul K. Abbas, Cellular and Molecular Immunology 第 5 章。"
+   "exp": "✅ (C) 說明：內質網中組裝 MHC class II 時，完整的不變鏈（invariant chain, Ii）先結合並擋住胜肽結合溝；運送到酸性胞內體後，不變鏈才被蛋白酶（如 cathepsin S）切割，僅留 CLIP（class II-associated invariant chain peptide）占據胜肽結合溝；再由 HLA-DM 催化，使 CLIP 與外源性抗原胜肽交換，故答案為 CLIP。\n❌ (A) TAP 負責將蛋白酶體產生的胜肽送入內質網，供 MHC class I 裝載，與 class II 無關。\n❌ (B) Calreticulin 為內質網分子伴護蛋白，協助 MHC class I 摺疊與裝載，非占據 class II 結合位。\n❌ (D) HLA-DO 在 B 細胞中修飾 HLA-DM 的功能，並非先占據胜肽結合位的分子。\n📚 出處：Janeway's Immunobiology 第 6 章 MHC 分子與抗原呈獻（Ii/CLIP/HLA-DM 路徑）；Abul K. Abbas, Cellular and Molecular Immunology 第 5 章。"
   },
   {
    "n": 2,
@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt4'] = {
     "急性期蛋白（acute phase proteins）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：急性期蛋白（如 CRP、ESR）為非特異性發炎指標，無法直接反映移植排斥反應的特異性免疫機制，不適合做為檢測移植排斥之工具。\n❌ (A) 混合淋巴球反應（MLR）可評估捐贈者與接受者間 T 細胞反應，用於移植排斥監測。\n❌ (B) HLA typing 評估組織相容性，為移植前必檢項目。\n❌ (C) 淋巴球微毒殺試驗用於偵測受者血清中對抗捐贈者淋巴球的抗體，為排斥反應重要檢測。\n📚 出處：臨床血清免疫學：移植免疫學檢測（HLA typing、MLR、PRA、crossmatch）；Robbins Basic Pathology 移植章節。"
+   "exp": "✅ (D) 說明：急性期蛋白（如 CRP、serum amyloid A）為非特異性發炎指標，無法直接反映移植排斥反應的特異性免疫機制，不適合做為檢測移植排斥之工具。\n❌ (A) 混合淋巴球反應（MLR）可評估捐贈者與接受者間 T 細胞反應，用於移植排斥監測。\n❌ (B) HLA typing 評估組織相容性，為移植前必檢項目。\n❌ (C) 淋巴球微毒殺試驗用於偵測受者血清中對抗捐贈者淋巴球的抗體，為排斥反應重要檢測。\n📚 出處：臨床血清免疫學：移植免疫學檢測（HLA typing、MLR、PRA、crossmatch）；Robbins Basic Pathology 移植章節。"
   },
   {
    "n": 33,

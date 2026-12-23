@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent2'] = {
     "單核球增多性李斯特菌（Listeria monocytogenes）"
    ],
    "a": 3,
-   "exp": "✅ (D) 單核球增多性李斯特菌造成的是腦膜炎、敗血症與孕婦的胎兒感染，它極少侵犯心臟瓣膜，與感染性心內膜炎的關聯最弱。\n❌ (A) 金黃色葡萄球菌是急性心內膜炎最主要的病原。\n❌ (B) 鏈球菌屬（含草綠色鏈球菌與化膿性鏈球菌）是亞急性心內膜炎的常見來源。\n❌ (C) 白色念珠菌是靜脈藥癮者與長期導管留置者的重要病原。\n📚 出處：Murray, Medical Microbiology, 9th ed.（Infective endocarditis）。"
+   "exp": "✅ (D) 單核球增多性李斯特菌造成的是腦膜炎、敗血症與孕婦的胎兒感染，它極少侵犯心臟瓣膜，與感染性心內膜炎的關聯最弱。\n❌ (A) 金黃色葡萄球菌是急性心內膜炎最主要的病原。\n❌ (B) 鏈球菌屬是心內膜炎的重要病原群，其中亞急性心內膜炎以草綠色鏈球菌最常見；化膿性鏈球菌引起的心內膜炎較少見、多為急性，但仍是已知病原。\n❌ (C) 白色念珠菌是靜脈藥癮者與長期導管留置者的重要病原。\n📚 出處：Murray, Medical Microbiology, 9th ed.（Infective endocarditis）。"
   },
   {
    "n": 58,
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent2'] = {
     "維生素 K 環氧化物還原酶（vitamin K epoxide reductase）負責將 vitamin K-epoxide 還原為具有活性的 vitamin K，進而協助合成凝血因子 II、VII、IX 及 X"
    ],
    "a": 2,
-   "exp": "✅ (C) 鏈球菌激酶本身「不是酵素」——它沒有蛋白酶活性，必須先與一分子胞漿素原結合形成複合物，再由這個複合物去活化其他的胞漿素原；說它直接催化轉化並不正確，所以這句錯誤。\n❌ (A) 敘述正確：凝血酶原複合體需要鈣、磷脂與 Va、Xa 等因子共同作用。\n❌ (B) 敘述正確：抗凝血酶 III 是絲胺酸蛋白酶抑制劑，可中和凝血酶與多個活化因子。\n❌ (D) 敘述正確：維生素 K 環氧化物還原酶是華法林的作用標的，負責回收活性維生素 K。\n📚 出處：Yagiela, Pharmacology and Therapeutics for Dentistry, 7th ed.（Coagulation and fibrinolysis）。"
+   "exp": "✅ (C) 鏈球菌激酶本身「不是酵素」——它沒有蛋白酶活性，必須先與一分子胞漿素原結合形成複合物，再由這個複合物去活化其他的胞漿素原；說它直接催化轉化並不正確，所以這句錯誤。\n❌ (A) 敘述正確：凝血酶原複合體需要鈣、磷脂與 Va、Xa 等因子共同作用。\n❌ (B) 所述作用正確：抗凝血酶 III 可結合並中和凝血酶與 IXa、Xa、XIIa 等活化因子而抑制血栓形成；但要注意它本身是絲胺酸蛋白酶「抑制劑」（serpin），選項寫成「絲氨酸蛋白酶」用詞並不精確。\n❌ (D) 敘述正確：維生素 K 環氧化物還原酶是華法林的作用標的，負責回收活性維生素 K。\n📚 出處：Yagiela, Pharmacology and Therapeutics for Dentistry, 7th ed.（Coagulation and fibrinolysis）。"
   },
   {
    "n": 78,

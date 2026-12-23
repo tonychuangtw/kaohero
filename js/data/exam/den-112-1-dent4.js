@@ -786,7 +786,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent4'] = {
     "不能去除顳顎關節疼痛"
    ],
    "a": 3,
-   "exp": "✅ (D) 自動復位（穩定型）咬合板正是用來「緩解」顳顎關節與肌肉疼痛的——它讓髁頭回到穩定位置、消除干擾並降低肌肉活性；說它不能去除疼痛，等於否定了這個裝置的主要療效，所以這句錯誤。\n❌ (A) 敘述正確：臨床上多做在上顎，覆蓋範圍與固位都較好。\n❌ (B) 敘述正確：它讓髁頭回到關節窩中稍偏前上的穩定位置。\n❌ (C) 敘述正確：解除咬合干擾後肌肉與關節都得以休息。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion, 8th ed.（Stabilization appliance）。"
+   "exp": "✅ (D) 自動復位（穩定型）咬合板正是用來「緩解」顳顎關節與肌肉疼痛的——它讓髁頭回到穩定位置、消除干擾並降低肌肉活性；說它不能去除疼痛，等於否定了這個裝置的主要療效，所以這句錯誤。\n❌ (A) 敘述正確：臨床上多做在上顎，覆蓋範圍與固位都較好。\n❌ (B) 敘述正確：它不像前移式咬合板把下顎往前導，髁頭可回到關節窩內稍為向後向上的位置。\n❌ (C) 敘述正確：解除咬合干擾後肌肉與關節都得以休息。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion, 8th ed.（Stabilization appliance）。"
   },
   {
    "n": 56,
@@ -898,7 +898,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent4'] = {
     "向上5°～10°"
    ],
    "a": 2,
-   "exp": "✅ (C) 咬翼片的垂直角度設為向下約 5～10 度（一般用 +8 度），正是為了配合門森氏曲線讓射線通過上下顎的鄰接面而不重疊。\n❌ (A) 向下 15～18 度過大，會使影像重疊並拉長。\n❌ (B) 向上投射的方向完全錯誤。\n❌ (D) 向上 5～10 度同樣方向不對。\n📚 出處：White & Pharoah, Oral Radiology, 8th ed.（Bitewing technique）。"
+   "exp": "✅ (C) 咬翼片的垂直角度設為向下約 5～10 度（一般用 +8 度），正是為了配合門森氏曲線讓射線通過上下顎的鄰接面而不重疊。\n❌ (A) 向下 15～18 度過大，會使影像縮短變形。\n❌ (B) 向上投射的方向完全錯誤。\n❌ (D) 向上 5～10 度同樣方向不對。\n📚 出處：White & Pharoah, Oral Radiology, 8th ed.（Bitewing technique）。"
   },
   {
    "n": 64,

@@ -155,7 +155,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
     "β chain C-terminus valine residue"
    ],
    "a": 2,
-   "exp": "✅ (C) Hb A1c 是血色素 β chain N 端 valine 的游離胺基與葡萄糖進行非酵素性醣化（Amadori 重排）形成，其比例反映近 2～3 個月平均血糖。\n❌ (A) α chain 並非 Hb A1c 醣修飾的主要位置，該處非典型醣化位點。\n❌ (B) 醣化發生於 N 端而非 C 端 valine。\n❌ (D) β chain C 端 valine 為血色素與 2,3-DPG 結合的關鍵位置，非醣化產生 Hb A1c 的位置。\n📚 出處：Harper's Biochemistry 血色素與醣化章節；Hb A1c 為 β 鏈 N 端 valine 醣化產物。"
+   "exp": "✅ (C) Hb A1c 是血色素 β chain N 端 valine 的游離胺基與葡萄糖進行非酵素性醣化（Amadori 重排）形成，其比例反映近 2～3 個月平均血糖。\n❌ (A) α chain 並非 Hb A1c 醣修飾的主要位置，該處非典型醣化位點。\n❌ (B) 醣化發生於 N 端而非 C 端 valine。\n❌ (D) β chain 的 C 端胺基酸是 histidine（His146）而非 valine，且醣化發生在 N 端的游離胺基，不在 C 端。\n📚 出處：Harper's Biochemistry 血色素與醣化章節；Hb A1c 為 β 鏈 N 端 valine 醣化產物。"
   },
   {
    "n": 11,
@@ -197,7 +197,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
     "Heme 對 globin 的合成具有調控作用"
    ],
    "a": 0,
-   "exp": "✅ (A) 成熟紅血球已無核與胞器，不能再合成血色素；血色素生成僅在紅血球前驅細胞（尤其 normoblast 階段）進行，敘述錯誤。\n❌ (B) Protoporphyrin 與鐵在粒線體內由 ferrochelatase 催化結合成 heme，敘述正確。\n❌ (C) Heme 與 globin 在細胞質結合成血色素，敘述正確。\n❌ (D) Heme 可調控 globin 鏈的合成（尤其抑制 initiation），具回饋調控作用，敘述正確。\n📚 出處：Harper's Biochemistry 血色素合成章節；ferrochelatase 與 heme 對 globin 的調控。"
+   "exp": "✅ (A) 成熟紅血球已無核與胞器，不能再合成血色素；血色素生成僅在紅血球前驅細胞（尤其 normoblast 階段）進行，敘述錯誤。\n❌ (B) Protoporphyrin 與鐵在粒線體內由 ferrochelatase 催化結合成 heme，敘述正確。\n❌ (C) Heme 與 globin 在細胞質結合成血色素，敘述正確。\n❌ (D) Heme 可調控 globin 鏈的合成：heme 充足時抑制 HRI 激酶，使 globin 轉譯起始得以進行；heme 不足時 HRI 活化、eIF2α 被磷酸化，globin 合成便受抑制，敘述正確。\n📚 出處：Harper's Biochemistry 血色素合成章節；ferrochelatase 與 heme 對 globin 的調控。"
   },
   {
    "n": 14,
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
     "不正常的血管外匯集（abnormal extravascular platelet pooling）"
    ],
    "a": 2,
-   "exp": "✅ (C) 檢體中 EDTA 誘發的血小板結塊會使自動血球計數儀無法辨識聚集體，造成血小板計數偽性偏低，是偽陽性血小板減少最常見的原因；可用 citrate 抗凝或血液抹片確認。\n❌ (A) 巨型血小板本身仍可能被計數，較常見造成偽性偏高或干擾，不是偽性偏低最常見主因。\n❌ (B) Platelet satellitism 是血小板附著於中性球周圍，會造成偽性偏低但發生率明顯低於 clumping。\n❌ (D) 血管外匯集屬真正生理性分布改變，非檢驗上的偽陽性。\n📚 出處：CLSI H20 血小板計數指引；EDTA-induced platelet clumping 造成 pseudothrombocytopenia。"
+   "exp": "✅ (C) 檢體中 EDTA 誘發的血小板結塊會使自動血球計數儀無法辨識聚集體，造成血小板計數偽性偏低，是偽陽性血小板減少最常見的原因；可用 citrate 抗凝或血液抹片確認。\n❌ (A) 巨型血小板體積過大，可能被儀器排除在血小板之外或誤算為紅血球，同樣會造成偽性偏低，但發生率低於血小板結塊，不是最常見主因。\n❌ (B) Platelet satellitism 是血小板附著於中性球周圍，會造成偽性偏低但發生率明顯低於 clumping。\n❌ (D) 血管外匯集屬真正生理性分布改變，非檢驗上的偽陽性。\n📚 出處：Rodak's Hematology 自動血球計數章節；EDTA-induced platelet clumping 造成 pseudothrombocytopenia。"
   },
   {
    "n": 52,
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
     "利用 RVV 水解檢體中的 lupus anticoagulant 後再偵測產物的形成"
    ],
    "a": 0,
-   "exp": "✅ (A) dRVVT 以 Russell viper venom 直接活化 factor X，繞過上游接觸途徑；若檢體含有 lupus anticoagulant，會干擾 Xa 生成所需的磷脂表面，使凝血時間延長，敘述正確。\n❌ (B) RVV 為酵素性活化劑，不會以 lupus anticoagulant 作為輔因子，敘述錯誤。\n❌ (C) RVV 無法中和 lupus anticoagulant，dRVVT 延長須靠加入過量磷脂的校正試驗（如 PTT-LA 或含磷脂 RVV）才能確認。\n❌ (D) RVV 的作用是把 factor X 活化成 Xa，不是水解 lupus anticoagulant。\n📚 出處：CLSI H60 狼瘡抗凝血因子檢驗指引；dRVVT 原理與確診流程（screen/confirm mix）。"
+   "exp": "✅ (A) dRVVT 以 Russell viper venom 直接活化 factor X，繞過上游接觸途徑；若檢體含有 lupus anticoagulant，會干擾 Xa 生成後 prothrombinase（Xa-Va）活化 prothrombin 所需的磷脂表面，使凝血時間延長，敘述正確。\n❌ (B) RVV 為酵素性活化劑，不會以 lupus anticoagulant 作為輔因子，敘述錯誤。\n❌ (C) RVV 無法中和 lupus anticoagulant，dRVVT 延長須靠加入過量磷脂的校正試驗（高磷脂的 dRVVT confirm 試劑）才能確認。\n❌ (D) RVV 的作用是把 factor X 活化成 Xa，不是水解 lupus anticoagulant。\n📚 出處：CLSI H60 狼瘡抗凝血因子檢驗指引；dRVVT 原理與確診流程（screen/confirm mix）。"
   },
   {
    "n": 58,
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
     "②④"
    ],
    "a": 2,
-   "exp": "✅ (C) Le 基因產物為 α-1,3/1,4-fucosyltransferase，負責將 L-fucose 接到 type 1 醣鏈上形成 Lea 與 Leb 之外的 Lec、Led 抗原，故答案為③④。\n❌ (A) Lea 與 Leb 是由 Le 與 Se 基因協同（Le/Se 系統）所形成，並非 Le 基因產物單獨作用對象。\n❌ (B) 同上，Lea 與 Lec 不是 Le 基因產物直接鍵結的組合。\n❌ (D) Leb 由 Se 基因產物（α-1,2-fucosyltransferase）修飾 Lea 生成，與問題所述 Le 基因產物功能不完全一致。\n📚 出處：AABB Technical Manual Lewis 血型系統；Le 基因之 fucosyltransferase 功能。"
+   "exp": "✅ (C) Le 基因產物為 α-1,3/1,4-fucosyltransferase，負責將 L-fucose 接到 type 1 醣鏈的 GlcNAc 上：受質為 Lec（type 1 前驅鏈）時生成 Lea，受質為 Led（type 1 H）時生成 Leb，故被鍵結的對象是③④。\n❌ (A) Lea 與 Leb 是 Le 基因產物作用後的生成物，已帶有該 fucose，不是被鍵結的對象。\n❌ (B) Lec 是受質，但 Lea 是 Lec 接上 fucose 後的產物，故組合不正確。\n❌ (D) Led 是受質，但 Leb 是 Led 接上 fucose 後的產物；Se 基因產物（α-1,2-fucosyltransferase）的作用是先把 Lec 轉成 Led，並非修飾 Lea 生成 Leb。\n📚 出處：AABB Technical Manual Lewis 血型系統；Le 基因之 fucosyltransferase 功能。"
   },
   {
    "n": 78,
@@ -1142,7 +1142,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
    ],
    "a": 2,
    "fig": "img/q/112020_308_22_80.webp",
-   "exp": "✅ (C) 錯在把此群癌細胞判為髓系。圖中紅色的芽細胞群在 CD45/SS 圖位於 CD45 弱表現（dim）而非陰性，且在 CD33 對 HLA-DR 與 CD13 對 CD22 兩圖中，紅色群均落在 CD33、CD13 的陰性區（表現這兩個髓系標記的是綠色的正常顆粒球群），故既非 CD45⁻，也無 CD13/CD33 部分表現，不能診斷為髓系白血病。\n❌ (A) 在 CD13 對 CD22 圖中，紅色癌細胞群僅略偏離陰性區，CD22 確實只有弱表現，此敘述正確。\n❌ (B) 紅色群在 CD19 對 CD20 圖為 CD19 弱陽性、CD20 陰性，在 CD10 對 CD20 圖為 CD10 強陽性，是 B 淋巴芽細胞白血病（B-ALL，common ALL）的典型表型，敘述正確。\n❌ (D) 在 CD34 對 CD38 圖中，紅色群位於 CD34 陽性區（高於綠色的正常細胞群），顯示確有 CD34 表現，符合未成熟前驅細胞，敘述正確。\n📚 出處：Rodak's Hematology 急性白血病免疫表型分析章節；B-ALL 之 CD19/CD10/CD34 陽性、CD45 dim 與髓系 CD13/CD33 判讀。"
+   "exp": "✅ (C) 錯在把此群癌細胞判為髓系。圖中紅色的芽細胞群在 CD45/SS 圖位於 CD45 陰性至極弱區，在 CD33 對 HLA-DR 與 CD13 對 CD22 兩圖中跨越判讀線，確有部分細胞表現 CD33、CD13；但同一群細胞表現 CD19（弱）與 CD10（強），屬 B 淋巴芽細胞，CD13/CD33 只是 B-ALL 可見的髓系抗原異常共同表現，不能據此診斷為髓系白血病。\n❌ (A) 在 CD13 對 CD22 圖中，紅色癌細胞群僅略偏離陰性區，CD22 確實只有弱表現，此敘述正確。\n❌ (B) 紅色群在 CD19 對 CD20 圖為 CD19 弱陽性、CD20 陰性，在 CD10 對 CD20 圖為 CD10 強陽性，是 B 淋巴芽細胞白血病（B-ALL，common ALL）的典型表型，敘述正確。\n❌ (D) 在 CD34 對 CD38 圖中，紅色群位於 CD34 陽性區（高於綠色的正常細胞群），顯示確有 CD34 表現，符合未成熟前驅細胞，敘述正確。\n📚 出處：Rodak's Hematology 急性白血病免疫表型分析章節；B-ALL 之 CD19/CD10/CD34 陽性與髓系抗原 CD13/CD33 異常共同表現之判讀。"
   }
  ]
 };

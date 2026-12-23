@@ -125,7 +125,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent3'] = {
     "半脫位（subluxation）和側向脫位（lateral luxation）最大的不同是有沒有搖動度（mobility）"
    ],
    "a": 0,
-   "exp": "✅ (A) 水平根折後若冠側段能復位固定、牙髓維持活性，斷端可自行以硬組織或結締組織癒合——相當比例的病例終其一生都不需要根管治療，只需定期追蹤。\n❌ (B) 口外乾燥小於 60 分鐘的牙齒牙周韌帶仍有存活希望，應立即植回固定，根管治療是植回後 7～10 天才做。\n❌ (C) 乾燥超過 60 分鐘的牙齒牙周韌帶已全數壞死，牙髓不可能存活，活髓治療毫無意義。\n❌ (D) 兩者都有動搖度；真正的差別在於「有沒有移位」——半脫位不移位、側向脫位有明顯移位。\n📚 出處：IADT Guidelines for the Management of Traumatic Dental Injuries。"
+   "exp": "✅ (A) 水平根折後若冠側段能復位固定、牙髓維持活性，斷端可自行以硬組織或結締組織癒合——相當比例的病例終其一生都不需要根管治療，只需定期追蹤。\n❌ (B) 口外乾燥小於 60 分鐘的牙齒牙周韌帶仍有存活希望，應立即植回固定，根管治療是植回後 7～10 天才做。\n❌ (C) 乾燥超過 60 分鐘的牙齒牙周韌帶已全數壞死，牙髓不可能存活，活髓治療毫無意義。\n❌ (D) 真正的差別在於「有沒有移位」——半脫位有動搖度但不移位；側向脫位有明顯移位，且根尖常卡在齒槽骨中，通常反而不會搖動、叩診呈金屬音。\n📚 出處：IADT Guidelines for the Management of Traumatic Dental Injuries。"
   },
   {
    "n": 9,
@@ -844,7 +844,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent3'] = {
    ],
    "a": 3,
    "fig": "img/q/112020_304_33_59.webp",
-   "exp": "✅ (D) CPITN 以「該象限最嚴重的一點」計分，而且只看探測深度與牙結石／出血，不看 CAL。圖中頰側 16 的探測深度為 3、5、6 mm，已有 6 mm 的囊袋，達到 code 4（囊袋 ≥ 6 mm，WHO 探針黑帶完全沒入）的標準，因此本象限記為 Code 4。\n❌ (A) Code 1 是探測後出血、但無結石且無囊袋（深度 ≤ 3 mm），本象限多點都在 4 mm 以上。\n❌ (B) Code 2 是有牙結石或不良補綴物邊緣、深度仍 ≤ 3 mm，與本圖的深囊袋不符。\n❌ (C) Code 3 是 4-5 mm 的囊袋（黑帶部分可見），本象限已出現 6 mm，必須升到最高的 code 4。\n📚 出處：Newman & Carranza's Clinical Periodontology（Periodontal Examination — CPITN／CPI 記分標準）。"
+   "exp": "✅ (D) CPITN 以「該象限最嚴重的一點」計分，而且只看探測深度與牙結石／出血，不看 CAL。圖中頰側 15 的探測深度為 3、5、6 mm，已有 6 mm 的囊袋，達到 code 4（囊袋 ≥ 6 mm，WHO 探針黑帶完全沒入）的標準，因此本象限記為 Code 4。\n❌ (A) Code 1 是探測後出血、但無結石且無囊袋（深度 ≤ 3 mm），本象限多點都在 4 mm 以上。\n❌ (B) Code 2 是有牙結石或不良補綴物邊緣、深度仍 ≤ 3 mm，與本圖的深囊袋不符。\n❌ (C) Code 3 是 4-5 mm 的囊袋（黑帶部分可見），本象限已出現 6 mm，必須升到最高的 code 4。\n📚 出處：Newman & Carranza's Clinical Periodontology（Periodontal Examination — CPITN／CPI 記分標準）。"
   },
   {
    "n": 60,
@@ -916,7 +916,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent3'] = {
     "Gracey curvettes屬於 mini-bladed curettes；其操作更能貼近後牙牙齒表面而不會產生刮痕"
    ],
    "a": 2,
-   "exp": "✅ (C) Gracey #15-16 是把 #13-14 的刀刃裝在 #11-12 的柄上（或以 #13-14 的柄搭配後牙近心的刃角）而成的改良型，設計目的就是讓後牙近心面更容易進入。\n❌ (A) After Five 的終端柄是加長 3 mm，不是 5 mm。\n❌ (B) Mini Five 是「After Five」的改良（柄同樣加長 3 mm）、刀刃再縮短一半，並非直接改自標準型。\n❌ (D) Gracey curvettes 的彎曲刀刃貼合凸出的根面效果好，但用在平坦根面反而容易留下刮痕。\n📚 出處：Newman and Carranza's Clinical Periodontology, 13th ed.（Gracey curette modifications）。"
+   "exp": "✅ (C) Gracey #15-16 是把 #11-12 的刀刃（用於後牙近心面）配上 #13-14 角度較大的柄（shank）而成的改良型，設計目的就是讓後牙近心面更容易進入。\n❌ (A) After Five 的終端柄是加長 3 mm，不是 5 mm。\n❌ (B) Mini Five 是「After Five」的改良（柄同樣加長 3 mm）、刀刃再縮短一半，並非直接改自標準型。\n❌ (D) Gracey curvettes 的彎曲刀刃貼合凸出的根面效果好，但用在平坦根面反而容易留下刮痕。\n📚 出處：Newman and Carranza's Clinical Periodontology, 13th ed.（Gracey curette modifications）。"
   },
   {
    "n": 65,

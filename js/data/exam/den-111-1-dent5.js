@@ -802,7 +802,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    ],
    "a": 3,
    "fig": "img/q/111020_304_55_56.webp",
-   "exp": "✅ (D) 點 7 到點 0 是後界運動最下段回到顎中心關係的路徑，屬於髁頭位於最後上位、只做單純鉸鏈旋轉的終端鉸鏈運動，是靠韌帶限制出來的「邊界」軌跡。咀嚼時下顎是在這個封閉圖形的內部、靠近最大咬頭嵌合位附近上下往返，正常人不會沿著後界邊緣咀嚼，故此敘述錯誤。\n❌ (A) 點 0 為顎中心關係的初始接觸位、點 1 為最大咬頭嵌合位，兩點之間的滑移距離即 MIC-CR discrepancy（正常約 1 mm 左右），敘述正確。\n❌ (B) 點 1 到點 2 是牙齒維持接觸下由咬頭嵌合位前伸至切端對切端，路徑受上顎前牙腭側面的凹凸形態導引，敘述正確。\n❌ (C) 點 6（最大開口）回到點 7 的這一段，髁頭除了旋轉外還帶有沿關節隆凸的位移（translation），敘述正確。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion, 8th ed.（Border movements of the mandible：Posselt's envelope of motion 與後界運動）。"
+   "exp": "✅ (D) 點 7 到點 0 是後界運動上段回到顎中心關係的路徑，屬於髁頭位於最後上位、只做單純鉸鏈旋轉的終端鉸鏈運動，是靠韌帶限制出來的「邊界」軌跡。咀嚼時下顎是在這個封閉圖形的內部、靠近最大咬頭嵌合位附近上下往返，正常人不會沿著後界邊緣咀嚼，故此敘述錯誤。\n❌ (A) 點 0 為顎中心關係的初始接觸位、點 1 為最大咬頭嵌合位，兩點之間的滑移距離即 MIC-CR discrepancy（正常約 1 mm 左右），敘述正確。\n❌ (B) 點 1 到點 2 是牙齒維持接觸下由咬頭嵌合位前伸至切端對切端，路徑受上顎前牙腭側面的凹凸形態導引，敘述正確。\n❌ (C) 點 6（最大開口）回到點 7 的這一段，髁頭除了旋轉外還帶有沿關節隆凸的位移（translation），敘述正確。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion, 8th ed.（Border movements of the mandible：Posselt's envelope of motion 與後界運動）。"
   },
   {
    "n": 57,
@@ -1012,7 +1012,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
     "左上第一大臼齒近心窩（mesial fossa）"
    ],
    "a": 1,
-   "exp": "✅ (B) 第一類咬合中，下顎第一大臼齒的近心頰側咬頭落在上顎第一大臼齒的近心頰側溝，往後推一個咬頭——它的「遠心頰側咬頭」就正好坐進上顎第一大臼齒的中央窩。\n❌ (A) 這是下顎第一大臼齒「近心」頰側咬頭再往前一個位置的關係。\n❌ (C) 這個位置對應的是下顎第二大臼齒的咬頭。\n❌ (D) 上顎第一大臼齒的近心窩對到的是下顎的近心頰側咬頭附近。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion, 11th ed.。"
+   "exp": "✅ (B) 第一類咬合中，上顎第一大臼齒的近心頰側咬頭對到下顎第一大臼齒的近心頰側溝；下顎第一大臼齒的近心頰側咬頭則落在上顎第二小臼齒與第一大臼齒之間的邊緣嵴，往後推一個咬頭——它的「遠心頰側咬頭」就正好坐進上顎第一大臼齒的中央窩。\n❌ (A) 這是下顎第一大臼齒「近心」頰側咬頭對咬的位置。\n❌ (C) 這個位置對應的是下顎第二大臼齒的咬頭。\n❌ (D) 上顎第一大臼齒的近心窩對到的是下顎的近心頰側咬頭附近。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion, 11th ed.。"
   },
   {
    "n": 72,

@@ -521,7 +521,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent3'] = {
     "切緣角（cutting edge angle）10 百分度（centigrade）"
    ],
    "a": 0,
-   "exp": "✅ (A) 四碼的順序是刃寬（0.1 mm 為單位）、刃角、刃長（mm）、切緣角——所以 10-8.5-8-14 代表刃寬 1.0 mm、刃角 8.5、刃長 8 mm、切緣角 14。\n❌ (B) 14 是切緣角而非刃寬，刃寬是第一個數字。\n❌ (C) 8.5 確實是刃角，但單位排在第二位，選項把它對到第三個數字的位置。\n❌ (D) 10 是刃寬而非切緣角。\n📚 出處：Black's instrument formula；Sturdevant's, 7th ed.。"
+   "exp": "✅ (A) 四碼的順序是刃寬（0.1 mm 為單位）、切緣角（百分度）、刃長（mm）、刃角（百分度）——所以 10-8.5-8-14 代表刃寬 1.0 mm、第二碼 8.5 為切緣角、刃長 8 mm、刃角 14 百分度。\n❌ (B) 14 是刃角而非刃寬，刃寬是第一個數字（10，即 1.0 mm）。\n❌ (C) 第二碼的 8.5 是切緣角而非刃角，刃角是第四個數字 14。\n❌ (D) 10 是刃寬而非切緣角，切緣角是第二個數字。\n📚 出處：Black's instrument formula；Sturdevant's, 7th ed.。"
   },
   {
    "n": 37,
@@ -563,7 +563,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent3'] = {
     "370 nm"
    ],
    "a": 1,
-   "exp": "✅ (B) 樟腦醌的最大吸收波長在 468～470 奈米的藍光區——這正是所有牙科光照機都以藍光為主要波段的原因。\n❌ (A) 微米是奈米的一千倍，470 微米落在紅外線之外，完全不合。\n❌ (C) 370 微米同樣是錯誤的數量級。\n❌ (D) 370 奈米屬紫外線，是舊式紫外線硬化樹脂的波長，不是樟腦醌。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Photoinitiators）。"
+   "exp": "✅ (B) 樟腦醌的最大吸收波長在 468～470 奈米的藍光區——這正是所有牙科光照機都以藍光為主要波段的原因。\n❌ (A) 微米是奈米的一千倍，470 微米已落在遠紅外線範圍，不是可見的藍光，完全不合。\n❌ (C) 370 微米同樣是錯誤的數量級。\n❌ (D) 370 奈米屬紫外線，是舊式紫外線硬化樹脂的波長，不是樟腦醌。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Photoinitiators）。"
   },
   {
    "n": 40,
@@ -1039,7 +1039,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent3'] = {
     "巨噬細胞"
    ],
    "a": 1,
-   "exp": "✅ (B) 從牙齦炎進展到牙周炎的關鍵轉變，就是浸潤的細胞從 T 細胞為主換成 B 細胞與漿細胞為主（約占六成）——這代表免疫反應轉向抗體路徑，同時伴隨組織破壞。\n❌ (A) 嗜中性白血球主要停留在牙齦溝與接合上皮內，不是浸潤組織的主體。\n❌ (C) 輔助 T 細胞在早期與確立期病灶中占多數，之後才被 B 細胞取代。\n❌ (D) 巨噬細胞的比例始終不高。\n📚 出處：Newman & Carranza's Clinical Periodontology, 13th ed.（Page & Schroeder lesions）。"
+   "exp": "✅ (B) 從牙齦炎進展到牙周炎的關鍵轉變，就是浸潤的細胞從 T 細胞為主換成 B 細胞與漿細胞為主（約占六成）——這代表免疫反應轉向抗體路徑，同時伴隨組織破壞。\n❌ (A) 嗜中性白血球主要停留在牙齦溝與接合上皮內，不是浸潤組織的主體。\n❌ (C) T 細胞是在早期病灶中占多數，到確立期病灶就已轉為 B 細胞與漿細胞為主。\n❌ (D) 巨噬細胞的比例始終不高。\n📚 出處：Newman & Carranza's Clinical Periodontology, 13th ed.（Page & Schroeder lesions）。"
   },
   {
    "n": 74,
