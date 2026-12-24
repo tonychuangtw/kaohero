@@ -223,7 +223,11 @@ window.APP_EXAM_PAPERS['pt-108-2-pt1'] = {
     "肺動脈、支氣管、肺靜脈"
    ],
    "a": 1,
-   "exp": "✅ (B) 肺門處三者由前往後排列為肺靜脈、支氣管、肺動脈；此為解剖學標準排列（肺動脈在最後，肺靜脈在最前）。\n❌ (A) 肺動脈最前、肺靜脈最後，順序錯誤。\n❌ (C) 支氣管最前、肺靜脈最後，順序錯誤。\n❌ (D) 肺動脈最前、肺靜脈最後，順序錯誤。\n📚 出處：Gray's Anatomy for Students，肺門結構排列"
+   "note": "⚠ 官方公布答案是 (B) 肺靜脈、支氣管、肺動脈，但解剖學的順序不是這樣。\n肺門由前往後是肺靜脈、肺動脈、支氣管，兩側都一樣，支氣管在最後面。\n四個選項都沒有這個順序，(B) 只有「肺靜脈在最前」是對的。考試以官方答案為準，觀念上要記支氣管在最後。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://en.wikipedia.org/wiki/Root_of_the_lung （上肺靜脈在前、肺動脈在中間、支氣管與支氣管血管在後）"
   },
   {
    "n": 16,
@@ -548,7 +552,11 @@ window.APP_EXAM_PAPERS['pt-108-2-pt1'] = {
     "皆會出現飽合性或最大速率值（Vmax）"
    ],
    "a": 1,
-   "exp": "✅ (B) 促進擴散與主動運輸皆需攜帶體蛋白質協助物質跨膜運送，此為共同特性。\n❌ (A) 促進擴散不需 ATP，僅主動運輸需 ATP。\n❌ (C) 促進擴散順濃度梯度，不須對抗濃度梯度。\n❌ (D) 兩者皆會飽和呈現 Vmax。\n📚 出處：Guyton and Hall Textbook of Medical Physiology，細胞膜運輸機制"
+   "note": "⚠ 官方公布答案是 (B)，這項正確，但 (D) 也是兩者的共同特性。\n促進擴散和主動運輸都靠數量有限的攜帶體蛋白，蛋白全部被占滿後，速率就不再上升，出現飽和與最大速率。\n既然 (B) 成立，(D) 也會跟著成立，兩個選項分不開。考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport （攜帶蛋白全部結合後即飽和，運輸速率達最大） ；https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption （葡萄糖運輸蛋白飽和時達最大運輸量）"
   },
   {
    "n": 39,

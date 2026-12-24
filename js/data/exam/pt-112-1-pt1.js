@@ -839,7 +839,11 @@ window.APP_EXAM_PAPERS['pt-112-1-pt1'] = {
     "踝內翻：伸趾長肌"
    ],
    "a": 1,
-   "exp": "✅ (B) 踝外翻（eversion）主要由腓骨長肌與腓骨短肌負責；脛骨後肌（tibialis posterior）主要作用為內翻與蹠屈，故敘述錯誤。\n❌ (A) 踝蹠屈由比目魚肌與腓腸肌負責，敘述正確。\n❌ (C) 踝背屈由伸趾長肌等前腔室肌肉參與，敘述正確。\n❌ (D) 踝內翻由伸趾長肌（含伸拇長肌）等參與，敘述正確。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，足踝肌肉功能"
+   "note": "⚠ 官方公布答案是 (B)，這項確實錯，但 (D)「踝內翻：伸趾長肌」也錯。\n脛骨後肌的作用是內翻，(B) 寫成外翻不對。\n伸趾長肌從小腿外側往下走，在踝部做背屈，在距下關節做的是外翻，(D) 寫成內翻也不對。兩個選項都是錯誤敘述，考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://www.kenhub.com/en/library/anatomy/extensor-digitorum-longus-muscle （伸趾長肌：伸趾、踝背屈，距下關節外翻）"
   },
   {
    "n": 60,
