@@ -2,7 +2,7 @@
 /* quality-stat.js — 題庫品質數字：沒有詳解的題各是什麼情形、各考試跳過率、跳過超過 15% 的卷（0 token）。
    用法：node tools/quality-stat.js            印總表與各考試跳過率
          node tools/quality-stat.js --papers   再列跳過超過 15% 的卷
-         node tools/quality-stat.js --page     把總表寫進案子頁 plans/kaohero/data-quality.md 的 <!-- stat --> 區段 */
+         node tools/quality-stat.js --page     把總表寫進案子頁 plans/kaohero/data-quality.md 的 <!-- stat --> 區段，存疑詳解（已上架）依原因、考試的表寫進 <!-- doubt --> 區段 */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..'), { kindOf } = require('./skip-kind.js');
 const skips = require('./exp-skips.json'), Q = require('./release-queue.json');
@@ -40,10 +40,31 @@ Object.entries(ex).sort((a, b) => b[1].s / b[1].n - a[1].s / a[1].n).forEach(([k
 hot.sort((a, b) => b[1] / b[2] - a[1] / a[2]);
 console.log(`跳過超過 15% 的卷：${hot.length}`);
 if (process.argv.includes('--papers')) hot.forEach(h => console.log(h[0], `${h[1]}／${h[2]}`));
+/* 兩次盲評都判錯、錯句還在站上的題（只算已上架），判法同 exp-doubt-live.js */
+function doubtTable() {
+  global.window = {}; require(path.join(ROOT, 'js/data/exams.js'));
+  const DL = require('./exp-doubt-live.js'), name = {}, exam = {};
+  window.APP_CATS.forEach(c => c.exams.forEach(e => { name[e.id] = e.name; }));
+  window.APP_EXAMS.forEach(e => { exam[e.id] = name[e.exam] || e.exam; });
+  const live = window.APP_EXAMS.length && (p => exam[p]);
+  window.APP_EXAM_PAPERS = {};
+  const getq = (p, n) => {
+    if (!live(p)) return null;
+    if (!window.APP_EXAM_PAPERS[p]) { const f = path.join(ROOT, 'js/data/exam', p + '.js'); delete require.cache[f]; require(f); }
+    return window.APP_EXAM_PAPERS[p].qs.find(q => q.n === n);
+  };
+  const m = DL.pick(ROOT, getq), sev = {}, why = {}, ex = {}, add = (o, k, s) => { (o[k] = o[k] || { 重: 0, 輕: 0 })[s]++; };
+  for (const s in m) for (const p in m[s]) for (const n of m[s][p]) { sev[p + '#' + n] = s; add(ex, exam[p], s); }
+  for (const x of DL.load(ROOT)) { const k = x.pid + '#' + x.n; if (sev[k] && DL.bothErr(x)) { add(why, x.cat || '其他', sev[k]); delete sev[k]; } }
+  const t = (h, o) => [`| ${h} | 重 | 輕 | 合計 |`, '|---|---:|---:|---:|', ...Object.entries(o).sort((a, b) => b[1].重 + b[1].輕 - a[1].重 - a[1].輕).map(([k, v]) => `| ${k} | ${v.重} | ${v.輕} | ${v.重 + v.輕} |`)].join('\n');
+  return `${day}：重 ${DL.count(m.重)} 題、輕 ${DL.count(m.輕)} 題（只算已上架）\n\n${t('原因', why)}\n\n${t('考試', ex)}`;
+}
 if (process.argv.includes('--page')) {
   const f = path.join(process.env.HOME, 'TelegramClaude/plans/kaohero/data-quality.md'), s = fs.readFileSync(f, 'utf8');
   const re = /<!-- stat -->[\s\S]*?<!-- \/stat -->/;
   if (!re.test(s)) throw new Error('案子頁沒有 <!-- stat --> 區段');
-  fs.writeFileSync(f, s.replace(re, () => `<!-- stat -->\n${table}\n<!-- /stat -->`));
+  const rd = /<!-- doubt -->[\s\S]*?<!-- \/doubt -->/;
+  if (!rd.test(s)) throw new Error('案子頁沒有 <!-- doubt --> 區段');
+  fs.writeFileSync(f, s.replace(re, () => `<!-- stat -->\n${table}\n<!-- /stat -->`).replace(rd, () => `<!-- doubt -->\n${doubtTable()}\n<!-- /doubt -->`));
   console.log('已更新案子頁');
 }

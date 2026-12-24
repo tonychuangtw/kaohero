@@ -18,4 +18,4 @@ function pick(root, getq) {
   return out;
 }
 const count = m => Object.values(m).reduce((a, v) => a + v.length, 0);
-module.exports = { pick, count, still, bothErr };
+module.exports = { pick, count, still, bothErr, load };

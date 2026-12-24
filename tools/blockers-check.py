@@ -42,7 +42,17 @@ for page in ('explanations', 'kaohero-site'):
         print(f'❌ 案子頁 {page} 的 summary 跟現值對不上')
         print('   頁上：' + (sm.group(1)[:200] if sm else '（沒有 summary）')); print('   現值：' + cur)
         print('   怎麼修：summary 裡的題數整段換成 node tools/exp-stats.js --summary-line 的輸出，前後的說明文字留著')
+# 總複查已暫停，頁上卻還寫接著跑（12/24 夜檢：data-quality 的「現況」收工後沒改）。只看維護記錄以前的段落，歷史紀錄不算
+if not ONLY and re.search(r'^STATUS:\s*(blocked|paused)', txt) and re.search(r'^OBJECTIVE:.*暫停', txt, re.M):
+    for page in ('explanations', 'data-quality', 'kaohero-site', 'promotion'):
+        try:
+            head = open(os.path.join(PLANS, f'kaohero/{page}.md'), encoding='utf-8').read().split('\n## 維護記錄')[0]
+        except OSError:
+            continue
+        for x in re.finditer(r'總複查[^。\n]{0,30}?(接著跑|還在跑|正在跑|進行中|已繼續)', head):
+            bad = True
+            print(f'❌ 案子頁 {page} 寫總複查還在跑，但 PROGRESS 是暫停：「{x.group(0)}」→ 改成停在哪、剩幾份')
 if miss or gone:
     print('怎麼修：python3 ~/TelegramClaude/plans/build.py --asks-json 看本線每件的代號與內容，BLOCKERS 一件一個 #代號、寫法照案子頁'); sys.exit(1)
 if bad and not (miss or gone): sys.exit(1)
-print(f'✅ BLOCKERS 與 {len(asks)} 件待確認一致，explanations、kaohero-site 的 summary 是現值')
+print(f'✅ BLOCKERS 與 {len(asks)} 件待確認一致，explanations、kaohero-site 的 summary 是現值，沒有頁把暫停寫成在跑')
