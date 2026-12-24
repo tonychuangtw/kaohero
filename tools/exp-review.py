@@ -228,6 +228,7 @@ def rnames(t):
     """文字裡長得像行政規則名稱的（要點、作業規定、作業程序…）。"""
     o = [re.sub(r'^(?:依據|依照|按照|根據|依|按|參照|現行|參考|另|與|及)', '', x) for x in RPAT.findall(re.sub(r'第\s*\d+\s*[點條]', '|', t))]
     return [x for x in dict.fromkeys(o) if len(x) >= 8 and not RBAD.search(x)]
+NOTREAL = ('刑案現場勘察與採證作業程序',)     # 查不到這個規定，舊詳解卻互抄了十幾題，次數多騙過下面的門檻（抽驗第 107 份）；真名是刑事鑑識規範
 def rare(pairs):
     """詳解引的行政規則名稱：全國法規查無、題目沒寫過、全站詳解又只出現 5 題以下的列出來，多半是編的（抽驗第 98 份：失蹤人口查訪搜尋處理作業規定，真名是失蹤人口查尋作業要點）。"""
     with _LK:
@@ -236,7 +237,9 @@ def rare(pairs):
             c, st = collections.Counter(), set()
             for q, x in json.loads(run('node', '-e', NDUMP).stdout or '[]'): st.update(rnames(q)); c.update(rnames(x))
             _JD.update(c=c, st=st)
-    c, st = _JD['c'], _JD['st']; ok = [x for x, k in c.items() if k > 5 or x in st]; out = []
+    c, st = _JD['c'], _JD['st']; out = []
+    for x in NOTREAL: c[x] = 0
+    ok = [x for x, k in c.items() if k > 5 or x in st]
     for q, t in pairs:
         for x in rnames(t):
             if x in L or x in st or c[x] > 5 or x in q or x in [o[0] for o in out]: continue
