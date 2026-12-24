@@ -224,7 +224,7 @@ $(echo "$NEWS" | sed 's/\t/ /')
 fi
 
 # ---- 3) 剛收的考試有沒有出更正答案 ----
-CORR=$(timeout 600 python3 tools/corr-watch.py 2>> "$LOG") || say "🔴 查考選部更正答案失敗，明天再查。"
+CORR=$(timeout 600 python3 tools/corr-watch.py $([ $DRY = 1 ] && echo --dry) 2>> "$LOG") || say "🔴 查考選部更正答案失敗，明天再查。"
 if [ -n "$CORR" ]; then
   say "$CORR"
   if [ $DRY = 0 ] && grep -q '^📝' <<< "$CORR"; then
