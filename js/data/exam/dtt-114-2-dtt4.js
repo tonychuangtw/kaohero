@@ -379,7 +379,12 @@ window.APP_EXAM_PAPERS['dtt-114-2-dtt4'] = {
     "唇側線大多以維持及固定為目的",
     "Schwarz 鈎對臉頰部位容易有異物感"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方答案為 (C)，唇側線大多以維持及固定為目的；作答以 (C) 為準。\n但 (D) 也有文獻依據：Schwarz 鈎有一排箭頭伸進後牙的牙間倒凹，會佔用較多頰側前庭空間，箭頭還可能傷到牙間軟組織，說它對臉頰部位容易有異物感並非沒有道理。\n看到這題選 (C) 即可，不要因此記成 Schwarz 鈎對頰側沒有刺激。",
+   "ref": [],
+   "checked": "2026-12-25",
+   "basis": "教科書",
+   "src": "Journal of Nobel Medical College Vol. 3 No. 1 牙鈎回顧「Schwarz Clasp」：occupies a large amount of space in the buccal vestibule；can injure the interdental soft tissues https://nepjol.info/index.php/JoNMC/article/view/10046/8189"
   },
   {
    "n": 27,
