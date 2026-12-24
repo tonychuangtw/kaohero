@@ -770,7 +770,11 @@ window.APP_EXAM_PAPERS['den-112-2-dent2'] = {
     "普雷沃菌（Prevotella）"
    ],
    "a": 2,
-   "exp": "✅ (C) 螺旋菌是細長螺旋狀的革蘭氏陰性菌，在血液培養基上不產生黑色色素；產黑色素厭氧菌指的是那些能把血紅素代謝成黑色素而使菌落變黑的桿菌。\n❌ (A) 坦納菌（原屬類桿菌屬）是典型的產黑色素厭氧菌。\n❌ (B) 卟琳單胞菌（如 P. gingivalis）是最具代表性的產黑色素菌。\n❌ (D) 普雷沃菌（如 P. intermedia）同樣屬於這一群。\n📚 出處：Newman and Carranza's Clinical Periodontology, 13th ed.（Black-pigmented anaerobes）。"
+   "note": "⚠ 官方公布答案是 (C) 螺旋菌，但 (A) 坦納菌也不產黑色素。\n文獻把坦納菌列為不產色素的口腔細菌；產黑色素的厭氧菌指的是卟琳單胞菌與普雷沃菌這兩類。\n坦納菌常和牙齦卟琳單胞菌一起出現在牙周病，容易被歸在同一群。(A)(C) 都符合題意，考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/16488557/ （坦納菌是不產色素的口腔細菌）"
   },
   {
    "n": 54,

@@ -11098,7 +11098,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（一）",
   "label": "114 年第二次　醫學（一）",
   "n": 100,
-  "exp": 100,
+  "exp": 99,
   "mins": 120
  },
  {
@@ -11308,7 +11308,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（四）",
   "label": "113 年第二次　醫學（四）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100
  },
  {
@@ -13548,7 +13548,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（二）",
   "label": "112 年第二次　牙醫學（二）",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -20366,7 +20366,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "114 年第三次　基本護理學與護理行政",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -20730,7 +20730,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "112 年第二次　內外科護理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -21990,7 +21990,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "104 年第二次　產兒科護理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -24160,7 +24160,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血液學與血庫學",
   "label": "104 年第一次　臨床血液學與血庫學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -29200,7 +29200,7 @@ window.APP_EXAMS = [
   "subjName": "營養學",
   "label": "113 年第一次　營養學",
   "n": 50,
-  "exp": 48,
+  "exp": 47,
   "mins": 60
  },
  {
@@ -41408,7 +41408,7 @@ window.APP_EXAMS = [
   "subjName": "行政法（法制組）",
   "label": "103 年　高考三級　行政法（法制組）",
   "n": 25,
-  "exp": 24,
+  "exp": 22,
   "mins": 75
  },
  {
@@ -44250,7 +44250,7 @@ window.APP_EXAMS = [
   "subjName": "行政法（法制組）",
   "label": "112 年　三等　行政法（法制組）",
   "n": 25,
-  "exp": 24,
+  "exp": 23,
   "mins": 75
  },
  {
@@ -51124,7 +51124,7 @@ window.APP_EXAMS = [
   "subjName": "稅務法規",
   "label": "104 年　三等　稅務法規",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -51726,7 +51726,7 @@ window.APP_EXAMS = [
   "subjName": "勞工行政與勞工法規大意",
   "label": "104 年　五等　勞工行政與勞工法規大意",
   "n": 50,
-  "exp": 50,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -52790,7 +52790,7 @@ window.APP_EXAMS = [
   "subjName": "公務員法大意",
   "label": "103 年　五等　公務員法大意",
   "n": 50,
-  "exp": 50,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -53462,7 +53462,7 @@ window.APP_EXAMS = [
   "subjName": "地方自治大意",
   "label": "102 年　五等　地方自治大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -53924,7 +53924,7 @@ window.APP_EXAMS = [
   "subjName": "統計學大意",
   "label": "115 年　初等考試　統計學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 37,
   "mins": 60
  },
  {
@@ -57690,7 +57690,7 @@ window.APP_EXAMS = [
   "subjName": "資料處理大意",
   "label": "105 年　初等考試　資料處理大意",
   "n": 50,
-  "exp": 49,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -65936,7 +65936,7 @@ window.APP_EXAMS = [
   "subjName": "偵查法學與犯罪偵查",
   "label": "104 年　三等考試　偵查法學與犯罪偵查",
   "n": 25,
-  "exp": 24,
+  "exp": 23,
   "mins": 75
  },
  {
@@ -66762,7 +66762,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識",
   "label": "103 年　四等考試　法學知識",
   "n": 50,
-  "exp": 47,
+  "exp": 46,
   "mins": 60
  },
  {
@@ -67224,7 +67224,7 @@ window.APP_EXAMS = [
   "subjName": "海巡法規",
   "label": "102 年　三等考試　海巡法規",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -76436,7 +76436,7 @@ window.APP_EXAMS = [
   "subjName": "領隊實務（二）（外語組）",
   "label": "103 年　領隊人員　領隊實務（二）（外語組）",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {

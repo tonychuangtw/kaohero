@@ -337,7 +337,11 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "②③⑤"
    ],
    "a": 3,
-   "exp": "✅ (D) 次級（specific）顆粒於骨髓 promyelocyte 之後形成，內含 lactoferrin、collagenase 與 elastase（及 lysozyme、alkaline phosphatase 等），不含 myeloperoxidase，故選②③⑤。\n❌ (A) myeloperoxidase（①）位於初級／嗜天青顆粒，非次級顆粒。\n❌ (B) acid hydrolases（④）與 acid phosphatase（⑥）屬初級顆粒（lysosome 樣）成分。\n❌ (C) 同時含初級顆粒的 myeloperoxidase 與 acid phosphatase，均非次級顆粒內容物。\n📚 出處：Wintrobe's Clinical Hematology 嗜中性白血球顆粒生成與內容物章節；初級 vs 次級顆粒。"
+   "note": "⚠ 官方公布答案是 (D) ②③⑤，但 ② 彈性蛋白酶主要在初級顆粒，不在次級顆粒。\n初級顆粒又稱嗜天青顆粒，內含骨髓過氧化酶與彈性蛋白酶等；次級顆粒的代表是乳鐵蛋白與膠原蛋白酶。\n嚴格說只有 ③⑤ 符合，選項中沒有這個組合。考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/21079042/ （嗜中性球彈性蛋白酶大量存放在嗜天青顆粒）"
   },
   {
    "n": 24,

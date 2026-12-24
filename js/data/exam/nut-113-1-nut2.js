@@ -447,7 +447,11 @@ window.APP_EXAM_PAPERS['nut-113-1-nut2'] = {
     "transferrin"
    ],
    "a": 2,
-   "exp": "✅ (C) 維生素A（視網醇）在血中與視網醇結合蛋白（RBP）結合，再與甲狀腺素運送蛋白（transthyretin, TTR）形成複合體運送，故答案為transthyretin。\n❌ (A) Albumin主要運送脂肪酸、藥物等，非視生素A主要攜帶者。\n❌ (B) Prealbumin即transthyretin，但選項C較完整正確對應。\n❌ (D) Transferrin運送鐵質，非維生素A。\n📚 出處：生物化學，維生素A於血中以RBP-TTR複合體運送"
+   "note": "⚠ 官方公布答案是 (C) transthyretin，但 (B) prealbumin 是同一種蛋白的舊名。\n這個蛋白原本叫 prealbumin，後來因為同時運送甲狀腺素與視網醇，改稱 transthyretin。\n血液中的維生素 A 先與視網醇結合蛋白結合，再與它形成複合體。(B)(C) 指同一物，考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://en.wikipedia.org/wiki/Transthyretin （TTR 原名 prealbumin）"
   },
   {
    "n": 32,
