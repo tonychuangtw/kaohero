@@ -44054,7 +44054,7 @@ window.APP_EXAMS = [
   "subjName": "行政法（一般行政組）",
   "label": "112 年　三等　行政法（一般行政組）",
   "n": 25,
-  "exp": 24,
+  "exp": 23,
   "mins": 75
  },
  {
@@ -44124,7 +44124,7 @@ window.APP_EXAMS = [
   "subjName": "租稅各論",
   "label": "112 年　三等　租稅各論",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -44656,7 +44656,7 @@ window.APP_EXAMS = [
   "subjName": "地方自治大意",
   "label": "112 年　五等　地方自治大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -45202,7 +45202,7 @@ window.APP_EXAMS = [
   "subjName": "行政法概要",
   "label": "111 年　四等　行政法概要",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -46210,7 +46210,7 @@ window.APP_EXAMS = [
   "subjName": "稅務法規概要",
   "label": "110 年　四等　稅務法規概要",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -46406,7 +46406,7 @@ window.APP_EXAMS = [
   "subjName": "地方自治大意",
   "label": "110 年　五等　地方自治大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -46574,7 +46574,7 @@ window.APP_EXAMS = [
   "subjName": "土地行政大意",
   "label": "110 年　五等　土地行政大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -46686,7 +46686,7 @@ window.APP_EXAMS = [
   "subjName": "行政法（一般行政組）",
   "label": "109 年　三等　行政法（一般行政組）",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -47036,7 +47036,7 @@ window.APP_EXAMS = [
   "subjName": "國籍與戶政法規概要",
   "label": "109 年　四等　國籍與戶政法規概要",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -47316,7 +47316,7 @@ window.APP_EXAMS = [
   "subjName": "人事行政大意",
   "label": "109 年　五等　人事行政大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -49038,7 +49038,7 @@ window.APP_EXAMS = [
   "subjName": "法學大意（一般行政組）",
   "label": "107 年　五等　法學大意（一般行政組）",
   "n": 50,
-  "exp": 49,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -49094,7 +49094,7 @@ window.APP_EXAMS = [
   "subjName": "人事行政大意",
   "label": "107 年　五等　人事行政大意",
   "n": 50,
-  "exp": 50,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -49262,7 +49262,7 @@ window.APP_EXAMS = [
   "subjName": "公務員法大意",
   "label": "107 年　五等　公務員法大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -49920,7 +49920,7 @@ window.APP_EXAMS = [
   "subjName": "人事行政大意",
   "label": "106 年　五等　人事行政大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -50522,7 +50522,7 @@ window.APP_EXAMS = [
   "subjName": "民法概要",
   "label": "105 年　四等　民法概要",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -75330,7 +75330,7 @@ window.APP_EXAMS = [
   "subjName": "導遊實務（二）（華語組）",
   "label": "106 年　導遊人員　導遊實務（二）（華語組）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
