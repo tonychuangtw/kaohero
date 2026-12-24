@@ -33,9 +33,9 @@ LOG = os.environ.get('REVIEW_LOG', H + '/.claude/exp-review.log'); STOP = os.env
 DOUBTS, HIST = 'tools/exp-review-doubts.json', 'tools/exp-review-log.jsonl'
 TG = SH + '/machines/claudebot500/tg-sessions/tg-send.sh'
 WAKE = SH + '/machines/claudebot500/tg-sessions/tg-wake-line.sh'; CHECK = ST + '/check.json'; EVERY = 40
-SINCE, NIGHT, EVE, RESET = (datetime.datetime(2026, 12, *x) for x in ((22, 22, 0), (23, 5, 30), (24, 18, 0), (25, 4, 0)))   # 週額度分段的時間點（台北），規則在 cap()
+CAP, FROM, RESET = 90, datetime.datetime(2026, 12, 24, 17, 40), datetime.datetime(2026, 12, 25, 4, 0)   # 週額度：到 90% 收工、換週後不做（Tony 12/24 TG 5728），規則在 spent()
 KINDS = ('law', 'dispute', 'basis', 'damaged', 'defer'); BLANK_CHECK, BLANK_PICK = 300, 20   # 空白題每寫 300 題分層抽 20 題
-lk = threading.RLock(); GL = threading.Lock(); BLANK_N = 20; FAST = 'EXP_CLAUDE_BIN' in os.environ
+lk = threading.RLock(); GL = threading.Lock(); BLANK_N = 20; FAST = 'EXP_CLAUDE_BIN' in os.environ; MARKS = os.environ.get('REVIEW_MARKS')   # 後兩個給測試用
 QUOTA = re.compile(r'usage limit|rate limit|overloaded|login|credit balance|authentication|hit your|Connection (refused|closed|error)', re.I)
 
 def drift():
@@ -77,42 +77,34 @@ def gate():
             if r.returncode == 1: why = r.stdout.strip()
             elif mem < MEM_MIN: why = f'可用記憶體 {mem} MB < {MEM_MIN}'
         if not why: return True
+        if '記憶體' not in why and (e := spent()): open(STOP, 'w').close(); log(f'{why}，又碰上{e}：不等了，收工'); return False
         if why[:6] != said[:6]: log('等：' + why); said = why
         time.sleep(60 if '記憶體' in why else 300)
-def tpe(): return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).replace(tzinfo=None)
+def tpe(): return datetime.datetime.strptime(os.environ['REVIEW_NOW'], '%Y-%m-%d %H:%M') if 'REVIEW_NOW' in os.environ else datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).replace(tzinfo=None)
 def when(s, t):
     """紀錄裡的「12-22 22:51」沒有年份：取離 t 最近的那一年。"""
     return min((datetime.datetime.strptime(f'{t.year + d}-{s}', '%Y-%m-%d %H:%M') for d in (-1, 0, 1) if s[:5] != '02-29' or (t.year + d) % 4 == 0), key=lambda x: abs(x - t))
 def marks():
-    try: return [l for l in open(H + '/.claude/tg-autoswitch.log', encoding='utf-8', errors='replace') if re.match(r'\d\d-\d\d \d\d:\d\d .*主桶 \d+%', l)]
+    try: return [l for l in open(MARKS or H + '/.claude/tg-autoswitch.log', encoding='utf-8', errors='replace') if re.match(r'\d\d-\d\d \d\d:\d\d .*主桶 \d+%', l)]
     except OSError: return []
 pct = lambda l: int(re.search(r'主桶 (\d+)%', l)[1])
 def week():
     """週額度主桶 (%, 那一行的時間)；讀不到回 (None, '')。"""
     x = marks()[-1:]; return (pct(x[0]), x[0][:11].replace('-', '/')) if x else (None, '')
-def cap(t, L):
-    """主線 1222-2253-e5／1222-2300-yu 的週額度分段：回 (上限 %, 說明)，上限 None＝不設。t＝台北時間，L＝marks()。只擋開新的一卷。
-    用券前不設上限，98% 由 gate() 的週暫停接手；用過券＝12/22 22:00 之後有讀數比先前最高值低 30 點以上（12/25 04:00 重置前不會自己掉），之後到 12/24 18:00 一律 75%，05:30 前也一樣。"""
-    if t < EVE:
-        top = 0
-        for l in L:
-            if when(l[:11], t) < SINCE: continue
-            top = max(top, pct(l))
-            if top - pct(l) >= 30: return 75, '用券後到 12/24 18:00 留給其他線'
-        return (80, '12/23 05:30 前留給每晚檢視') if t < NIGHT else (None, '')
-    if t < RESET: return 92, '12/25 04:00 重置前'
-    e = next((when(m[1], t) for l in reversed(L) if (m := re.search(r'週重置 (\d\d-\d\d \d\d:\d\d)', l))), RESET)
-    while e <= t: e += datetime.timedelta(days=7)
-    left = (e - t).total_seconds() / 604800
-    return (92, '離週重置不到 24 小時') if left < 1 / 7 else (round((1 - left) * 100 - 10, 1), f'這週過了 {(1 - left) * 100:.0f}%，照進度慢慢用')
+def spent():
+    """週額度到了就回原因＝整批收工，不等、不自己再開（主線 1224-1740-rh）。① 主桶 ≥ CAP ② 過了換週 RESET ③ FROM 之後讀數掉 30 點以上＝有人用重置券。
+    之後要再跑：Tony 說了新的上限，才改 CAP、FROM、RESET。"""
+    t = tpe()
+    if t >= RESET: return f'已過 {RESET:%m/%d %H:%M} 換週，等 Tony 說新的上限'
+    v = [pct(l) for l in marks() if when(l[:11], t) >= FROM]
+    if v and max(v) - v[-1] >= 30: return f'週額度從 {max(v)}% 掉到 {v[-1]}%（重置過），等 Tony 說新的上限'
+    return f'週額度 {v[-1]}%，到上限 {CAP}%' if v and v[-1] >= CAP else ''
 def opened(): return [c for c in (jload(CHECK) or {}).get('list', []) if c['status'] == 'open']
 def hold():
-    """開新的一卷之前：抽驗沒簽、週額度分段（cap）。要等回原因，可以開回空字串。"""
+    """開新的一卷之前：抽驗沒簽、讀數太舊。要等回原因，可以開回空字串。週額度到上限是收工不是等，在 spent()。"""
     if len(opened()) >= 2: return f'抽驗第 {"、".join(str(c["id"]) for c in opened())} 份還沒簽'
-    t, L = tpe(), marks(); c, why = cap(t, L)
-    if c is None: return ''
-    if not L or t - when(L[-1][:11], t) > datetime.timedelta(minutes=90): return '週額度讀數超過 90 分鐘沒更新，等 tg-autoswitch.log'
-    return f'週額度 {pct(L[-1])}%，上限 {max(c, 0):g}%（{why}）' if pct(L[-1]) >= c else ''
+    t, L = tpe(), marks()
+    return '週額度讀數超過 90 分鐘沒更新，等 tg-autoswitch.log' if not L or t - when(L[-1][:11], t) > datetime.timedelta(minutes=90) else ''
 def duty():
     if FAST: return 'claude'          # 測試用假模型，不必連 runner 查當班（一次 4 秒）
     r = run('timeout', '90', 'bash', SH + '/machines/claudebot500/tg-sessions/line-engine.sh', 'kaohero', '--check')
@@ -766,13 +758,18 @@ def main():
         except Exception as e:
             tot['失敗'] += 1; tot['連敗'] += 1; log(f'{key} 例外：{e!r}')
             if tot['連敗'] >= 5 and not os.path.exists(STOP): halt('連續 5 份失敗，看 ~/.claude/exp-review.log')
-    q = collections.deque(jobs)
+    q = collections.deque(jobs); full = ['']
     def worker(i):
         while i >= a.par:             # 第 par+1 條起：跑滿 10 分、記憶體還有 5 GB 以上才加入
             if not q or os.path.exists(STOP): return
             if time.time() - t0 > 600 + 60 * (i - a.par) and int(re.search(r'MemAvailable:\s+(\d+)', open('/proc/meminfo').read())[1]) > 5000 * 1024: log(f'加開第 {i + 1} 條'); break
             time.sleep(0.2 if FAST else 30)
-        while not os.path.exists(STOP):
+        while not os.path.exists(STOP) and not full[0]:
+            e = '' if FAST and not MARKS else spent()
+            if e:                     # 手上的做完就收工；停檔最後才放，先放的話審到一半的會變成 .part
+                with al:
+                    if not full[0]: full[0] = e; log(f'收工：{e}。手上的做完就結束，不開新卷')
+                return
             w = '' if FAST else hold()
             if w:
                 with al:
@@ -788,6 +785,7 @@ def main():
     for t in ts: t.start()
     for t in ts: t.join()
     over.set(); tk.join()
+    if full[0]: open(STOP, 'w').close()
     if a.apply: flush(True)
     if a.apply and a.mode == 'blank' and not os.path.exists(STOP):     # 段末：不滿 300 題的也開單；還有存疑就叫醒本線
         c = jload(CHECK) or {'list': []}; p = [x for x in c.get('pool', []) if x[0] == 'blank']
@@ -796,6 +794,6 @@ def main():
         if d and not FAST: run('bash', WAKE, 'kaohero', '--say', f'【exp-review】空白題補寫做完，還有 {len(d)} 題存疑（tools/exp-review-doubts.json，cat=blank），逐題查證後改寫或記跳過。')
     st = os.path.exists(STOP); log(f'{word} {"停下" if st else "收工"}：{prog()} ${usd[0]:.2f} {(time.time() - t0) / 60:.0f} 分')
     if tot['擋'] and not FAST: run('bash', WAKE, 'kaohero', '--say', f'【exp-review】{word}有 {tot["擋"]} 份兩顆模型都被安全防護擋住（~/.cache/kaohero/review/blocked.json），寫進 PROGRESS 與案子頁、問 Tony 怎麼處理。')
-    if a.apply: tg(f'📝 {now()} {word}{"停下" if st else "做完"}：{prog()}' + drift())
+    if a.apply: tg(f'📝 {now()} {word}{"停下" if st else "做完"}：{prog()}' + (f'\n原因：{full[0]}' if full[0] else '') + drift())
     if st: sys.exit(3)                # 3＝被叫停（exp-review-all.sh 收成 0，不讓 systemd 記失敗）
 if __name__ == '__main__': main()

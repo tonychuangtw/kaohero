@@ -10,7 +10,7 @@ W="bash $HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-
 for s in pha blank jan law rest held; do
   if [ $s = blank ]; then set -- "blank --match ."; else set -- "review --stage $s" "verify --stage $s"; fi
   for a in "$@"; do python3 tools/exp-review.py $a --par 6 --max 10 --push 30 --apply; rc=$?; [ $rc = 0 ] || break; done
-  [ $rc = 3 ] && { $W "【exp-review】批次在「$s」這段停下（被叫停、換引擎或連續失敗），看 ~/.claude/exp-review.log 最後幾行，處理完照 tools/exp-review-all.sh 檔頭那行續跑。"; exit 0; }
+  [ $rc = 3 ] && { $W "【exp-review】批次在「$s」這段停下（被叫停、換引擎、連續失敗或週額度到上限），看 ~/.claude/exp-review.log 最後幾行。紀錄寫「收工：週額度…」的 ⛔ 不要續跑，照 PROGRESS 回報 Tony、等他說新的上限；其他原因處理完才照 tools/exp-review-all.sh 檔頭那行續跑。"; exit 0; }
   [ $rc != 0 ] && exit $rc
 done
 $W "【exp-review】六段全部跑完：看 python3 tools/exp-review.py stat 與 check，補案子頁、回回收單 1222-2156-xp 與 1222-2157-89。"

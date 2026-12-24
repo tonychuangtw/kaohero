@@ -145,21 +145,27 @@ def rd(tries, *outs):
 ok(rd(1, '') == (True, 0) and rd(1, ' M index.html') == (False, 0) and rd(3, ' M index.html', '', 'x') == (True, 1), '題庫檔有人改到一半要等，乾淨了才寫')
 src = open(m.__file__).read(); ok("flush() is not False" in src and "flush(True)" in src, '撞到別人的改動要留到下一輪、收工前再等')
 D = lambda x, y=2026: m.datetime.datetime.strptime(f'{y}-{x}', '%Y-%m-%d %H:%M')
-def at(t, *L, y=2026, reset='12-25 04:00', age=5):
-    """在 t 這個時間、讀數依序是 L（(時間, %)；只給 % 就當 age 分鐘前的）時，hold() 回什麼。"""
-    t = D(t, y); L = [x if isinstance(x, tuple) else ((t - m.datetime.timedelta(minutes=age)).strftime('%m-%d %H:%M'), x) for x in L]
-    m.tpe = lambda: t; m.marks = lambda: [f'{a} ok: 主桶 {p}% / Fable 桶 64% / session ?% / 模型 claude-fable-5 / 週重置 {reset}\n' for a, p in L]; return m.hold()
-ok('上限 80%' in at('12-22 23:30', 80) and not at('12-22 23:30', 79), '① 05:30 前 80%'); ok('上限 80%' in at('12-23 05:29', 85), '① 到 05:29 都算')
-ok(not at('12-23 05:30', 97) and not at('12-24 17:00', 97), '② 用券前不設上限'); ok(not at('12-23 09:00', ('12-22 21:50', 90), 20), '② 12/22 22:00 前的讀數不算')
-ok(not at('12-23 12:00', ('12-23 09:00', 90), 61) and '上限 75%' in at('12-23 12:00', ('12-23 09:00', 90), ('12-23 09:10', 60), 76), '掉 29 點不算用券、30 點算')
-W = (('12-22 22:51', 75), ('12-23 01:50', 80), ('12-23 02:00', 1)); ok(not at('12-23 02:10', *W, 74) and '上限 75%' in at('12-23 02:10', *W, 75) and '上限 75%' in at('12-23 05:29', *W, 79) and '上限 75%' in at('12-23 12:00', *W, 75), '③ 02:00 從 80% 掉到 1%：05:30 前後都是 75%')
-W = (('12-23 05:50', 83), ('12-23 06:00', 0)); ok(not at('12-23 06:10', *W, 74) and '上限 75%' in at('12-23 06:10', *W, 75) and '上限 75%' in at('12-24 17:59', *W, 75) and not at('12-24 18:00', *W, 91), '③ 06:00 從 83% 掉到 0%')
-W = (('12-22 22:51', 75), ('12-23 02:00', 80), ('12-23 05:00', 83)); ok('上限 80%' in at('12-23 05:20', *W, 83) and not at('12-23 06:00', *W, 90) and not at('12-24 17:59', *W, 97), '一直沒掉：05:30 前 80%、之後不設上限')
-V = (('12-23 09:00', 97), ('12-23 09:10', 0)); ok(not at('12-23 12:00', *V, 74) and '上限 75%' in at('12-23 12:00', *V, 75) and '上限 75%' in at('12-24 17:59', *V, 88), '③ 用券後 75%，讀數再升高也不會變回②')
-ok(not at('12-24 18:00', *V, 91) and '上限 92%' in at('12-25 03:59', *V, 92), '④ 重置前 92%')
-N = dict(reset='01-01 04:00'); ok('上限 0%' in at('12-25 04:05', 0, **N) and '上限 0%' in at('12-25 04:05', 0), '⑤ 剛重置先不開（重置時間還沒換成下一週也一樣）')
-ok(not at('12-28 16:00', 39, **N) and '上限 40%' in at('12-28 16:00', 40, **N), '⑤ 過一半＝40%'); ok('過了 85%' in at('12-31 03:00', 80, **N) and not at('12-31 04:01', 91, **N) and '上限 92%' in at('12-31 04:01', 92, **N), '⑤ 最後 24 小時 92%')
-ok(not at('01-04 16:00', 39, y=2027, reset='01-08 04:00') and '上限 40%' in at('01-04 16:00', 40, y=2027, reset='01-08 03:59'), '⑤ 跨年'); ok('沒更新' not in at('01-01 00:30', 50, y=2027, age=60, **N), '跨年的讀數不能算成一年前')
-ok('沒更新' in at('12-22 23:30') and '沒更新' in at('12-22 23:30', 10, age=91) and not at('12-23 06:00', 10, age=300), '讀不到、太舊要等；沒有上限時不用讀')
-m.check(['bad', '2', 'x']); ok(os.path.exists(T + '/stop'), 'bad 要叫停')
+ML = lambda a, p: f'{a} ok: 主桶 {p}% / Fable 桶 64% / session ?% / 模型 claude-fable-5 / 週重置 12-25 04:00\n'
+def at(fn, t, *L):
+    """在 t 這個時間、讀數依序是 L（(時間, %)）時，fn() 回什麼。"""
+    t = D(t); m.tpe = lambda: t; m.marks = lambda: [ML(*x) for x in L]; return fn()
+S = lambda *a: at(m.spent, *a)
+ok(not S('12-24 17:50', ('12-24 17:41', 78)) and not S('12-24 19:30', ('12-24 19:21', 89)), '90% 以下照開')
+ok('到上限 90%' in S('12-24 19:30', ('12-24 19:21', 90)) and '到上限 90%' in S('12-25 03:59', ('12-25 03:51', 97)), '到 90% 收工，18:00 前後同一個數字')
+ok('換週' in S('12-25 04:00', ('12-25 03:51', 80)) and '換週' in S('12-28 12:00', ('12-28 11:51', 0)), '換週後讀數再低也不做')
+ok('重置過' in S('12-24 20:00', ('12-24 19:41', 85), ('12-24 19:51', 2)) and not S('12-24 20:00', ('12-24 19:41', 85), ('12-24 19:51', 56)), '用重置券掉下來要收工，掉 29 點不算')
+ok(not S('12-24 17:50', ('12-23 02:00', 97), ('12-24 17:41', 50)), '這次開跑前的讀數不算')
+ck = m.jload(m.CHECK); m.jsave(m.CHECK, {'list': []}); Hd = lambda *a: at(m.hold, *a)
+ok(not Hd('12-24 19:30', ('12-24 19:21', 97)) and '沒更新' in Hd('12-24 19:30', ('12-24 17:59', 80)) and '沒更新' in Hd('12-24 19:30'), '讀數太舊或讀不到要等；到上限不歸 hold 管')
+# 整批跑一次：開跑後讀數升到 90%，手上那卷要做完整（不留 .part）、不開下一卷、放停檔、離開碼 3
+def batch(now, *L):
+    subprocess.run(['rm', '-rf', T + '/st/review', T + '/stop']); open(T + '/marks', 'w').writelines(ML(*x) for x in L); open(T + '/log', 'w').close()
+    r = go('review', '--pids', P + ',pha-115-2-ph2', '--par', '1', REVIEW_MARKS=T + '/marks', REVIEW_NOW='2026-' + now); d = T + '/st/review'
+    return r.returncode, sorted(os.listdir(d)) if os.path.isdir(d) else [], os.path.exists(T + '/stop'), open(T + '/log').read()
+rc, fs, st, lg = batch('12-24 19:30', ('12-24 19:21', 90)); ok(rc == 3 and not fs and st and '到上限 90%' in lg, f'一開始就 90% 要直接收工：{rc} {fs} {st}')
+rc, fs, st, lg = batch('12-24 19:30', ('12-24 19:21', 89)); ok(rc == 0 and len(fs) == 2 and not st, f'89% 兩卷都要做完：{rc} {fs} {st}')
+w = f'{T}/up.sh'; open(w, 'w').write(f"#!/bin/bash\nprintf '%s' '{ML('12-24 19:31', 90)}' >> {T}/marks\nexec {env['EXP_CLAUDE_BIN']} \"$@\"\n"); os.chmod(w, 0o755); old, env['EXP_CLAUDE_BIN'] = env['EXP_CLAUDE_BIN'], w
+rc, fs, st, lg = batch('12-24 19:40', ('12-24 19:21', 89)); env['EXP_CLAUDE_BIN'] = old
+ok(rc == 3 and fs == [P + '.json'] and st, f'做到一半升到 90%：手上的做完、下一卷不開：{rc} {fs} {st} {lg[-300:]}')
+m.jsave(m.CHECK, ck); m.check(['bad', '2', 'x']); ok(os.path.exists(T + '/stop'), 'bad 要叫停')
 subprocess.run(['rm', '-rf', T]); print(f'exp-review 測試全過（{n} 項）')
