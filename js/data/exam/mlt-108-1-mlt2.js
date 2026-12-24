@@ -884,7 +884,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "t(8;21)RUNX1-RUNX1T1"
    ],
    "a": 2,
-   "exp": "✅ (C) Etoposide為topoisomerase II抑制劑，屬烷化劑類相關的therapy-related AML，最常引起11q23 MLL（KMT2A）rearrangement，潛伏期約2–3年，常表現為monocytic或myelomonocytic白血病。\n❌ (A) t(9;22)BCR-ABL1為CML的標誌，不是etoposide相關t-AML的典型變化。\n❌ (B) t(12;21)ETV6-RUNX1主要見於兒童B-ALL，預後良好，與化療後t-AML無關。\n❌ (D) t(8;21)RUNX1-RUNX1T1為de novo AML-M2的標誌，屬核心結合因子AML，而非etoposide誘發。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues；therapy-related myeloid neoplasms章節；etoposide與11q23/MLL重排。"
+   "exp": "✅ (C) Etoposide為topoisomerase II抑制劑，其引起的therapy-related AML與烷化劑類不同（烷化劑類潛伏期較長，約5年以上，多為第5、7號染色體缺失），最常引起11q23 MLL（KMT2A）rearrangement，潛伏期約2–3年，常表現為monocytic或myelomonocytic白血病。\n❌ (A) t(9;22)BCR-ABL1為CML的標誌，不是etoposide相關t-AML的典型變化。\n❌ (B) t(12;21)ETV6-RUNX1主要見於兒童B-ALL，預後良好，與化療後t-AML無關。\n❌ (D) t(8;21)RUNX1-RUNX1T1為de novo AML-M2的標誌，屬核心結合因子AML，而非etoposide誘發。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues；therapy-related myeloid neoplasms章節；etoposide與11q23/MLL重排。"
   },
   {
    "n": 63,

@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot6'] = {
     "13～18歲"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Mosey（1986）的團體發展理論中，合作性團體（cooperative group）需要能協商、分工與共同決策的能力，約在 9～12 歲的發展階段出現。\n❌ (A) 2～4 歲屬平行團體階段，幼兒各玩各的。\n❌ (B) 4～6 歲為投射／自我中心團體階段，仍以自我需求為主。\n❌ (D) 13～18 歲屬成熟團體（mature group）階段，已超出合作性團體的起始年齡。\n📚 出處：Mosey（1986）團體發展五階段（parallel、project、egocentric-cooperative、cooperative、mature）。"
+   "exp": "✅ (C) 說明：Mosey（1986）的團體發展理論中，合作性團體（cooperative group）需要能協商、分工與共同決策的能力，約在 9～12 歲的發展階段出現。\n❌ (A) 2～4 歲屬計畫性團體（project group）階段，幼兒只能在短期任務中有少量分享與互動；各玩各的平行團體則更早，約 18 個月～2 歲。\n❌ (B) 4～6 歲大致接近自我中心合作性團體（egocentric-cooperative group，約 5～7 歲）階段，仍以自我需求為主。\n❌ (D) 13～18 歲屬成熟團體（mature group）階段，已超出合作性團體的起始年齡。\n📚 出處：Mosey（1986）團體發展五階段（parallel、project、egocentric-cooperative、cooperative、mature）。"
   },
   {
    "n": 75,

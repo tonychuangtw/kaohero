@@ -672,7 +672,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent5'] = {
     "製作導引台時咬合器上的門齒導柱（incisal guide pin）要緊貼導引台"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯的是這一個：製作客製導引台時，門齒導柱要「接觸」導引台平面沒錯，但重點是「維持在原本的垂直高度」——導柱要固定在原設定位置並讓樹脂在其下方成形，不是靠緊貼壓迫；題目敘述與製作原理不符。\n❌ (A) 正確：用於重建上顎前牙引導。\n❌ (B) 正確：以原有牙齒或暫時義齒的引導形態為藍本。\n❌ (C) 正確：需先面弓轉移才能正確重現前牙引導與髁道的關係。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics, 4th ed.（Custom incisal guide table）。"
+   "exp": "✅ (D) 錯的是這一個：製作客製導引台時，門齒導柱要先稍微「抬離」導引台，留出放置自凝樹脂的空間，再讓上下顎模型做前突與側方運動，由導柱尖端在未硬化的樹脂上刻出引導軌跡；若導柱緊貼導引台，就沒有樹脂成形的空間。\n❌ (A) 正確：用於重建上顎前牙引導。\n❌ (B) 正確：以原有牙齒或暫時義齒的引導形態為藍本。\n❌ (C) 正確：需先面弓轉移才能正確重現前牙引導與髁道的關係。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics, 4th ed.（Custom incisal guide table）。"
   },
   {
    "n": 48,

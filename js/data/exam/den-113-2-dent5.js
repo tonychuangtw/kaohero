@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent5'] = {
     "與前方導引（anterior guidance）無關"
    ],
    "a": 3,
-   "exp": "✅ (D) 瞬間側移是髁頭在側方運動一開始就往內側平移的量，屬於「後方決定因素」；它影響的是後牙咬頭高度與溝的走向、中央窩的寬度，與由前牙決定的前方引導分屬兩套獨立的決定因素。\n❌ (A) 側移愈大反而必須把後牙咬頭做「短」，加大前方引導也救不回來。\n❌ (B) 減小前方引導只會讓後牙分離量不足，並不能藉此增長咬頭。\n❌ (C) 側移愈明顯，後牙的中央窩與溝必須做得更「寬」以容納更大的水平位移。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion, 8th ed.（Determinants of occlusal morphology）。"
+   "exp": "✅ (D) 瞬間側移是髁頭在側方運動一開始就往內側平移的量，屬於「後方決定因素」；它影響的是後牙咬頭高度與溝的走向、中央窩的寬度，與由前牙決定的前方引導分屬兩套獨立的決定因素。\n❌ (A) 側移愈大，後牙咬頭必須做得愈「短」；加大前方引導雖能增加後牙分離、容許較高的咬頭，但那是前方決定因素本身的作用，並不是側移變大所帶來的結果。\n❌ (B) 減小前方引導只會讓後牙分離量不足，並不能藉此增長咬頭。\n❌ (C) 側移愈明顯，後牙的中央窩與溝必須做得更「寬」以容納更大的水平位移。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion, 8th ed.（Determinants of occlusal morphology）。"
   },
   {
    "n": 75,

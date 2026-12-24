@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
     "其中的脯胺酸常出現在多胜肽鏈的轉折處"
    ],
    "a": 2,
-   "exp": "✅ (C) 芳香族胺基酸包括 phenylalanine、tyrosine、tryptophan，三者皆含苯環共軛結構，在紫外光 280 nm 有明顯吸光性質，常用於蛋白質定量。\n❌ (A) 芳香族胺基酸指側鏈含芳香環者，並非所有具環狀結構者，如 proline、histidine 含雜環但不屬芳香族。\n❌ (B) 芳香族胺基酸並非皆不具極性，tyrosine 含羥基具極性，tryptophan 亦具部分極性。\n❌ (D) 常出現在多胜肽鏈轉折處的是 proline 與 glycine，proline 並非芳香族胺基酸。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸結構章節；Harper's Biochemistry 蛋白質化學單元。"
+   "exp": "✅ (C) 芳香族胺基酸包括 phenylalanine、tyrosine、tryptophan，側鏈皆含芳香環共軛結構而能吸收紫外光；其中 280 nm 的吸光主要來自 tryptophan（最強）與 tyrosine，常用於蛋白質定量，phenylalanine 的吸收峰則約在 260 nm 且很弱，對 280 nm 幾乎沒有貢獻。\n❌ (A) 芳香族胺基酸指側鏈含芳香環者，並非所有具環狀結構者，如 proline、histidine 含雜環但不屬芳香族。\n❌ (B) 芳香族胺基酸並非皆不具極性，tyrosine 含羥基具極性，tryptophan 亦具部分極性。\n❌ (D) 常出現在多胜肽鏈轉折處的是 proline 與 glycine，proline 並非芳香族胺基酸。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸結構章節；Harper's Biochemistry 蛋白質化學單元。"
   },
   {
    "n": 31,

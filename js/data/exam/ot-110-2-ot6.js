@@ -408,7 +408,7 @@ window.APP_EXAM_PAPERS['ot-110-2-ot6'] = {
     "頭部創傷後症候群"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：加州永久失能 FEC 調整表中，手／手指損傷之未來賺錢能力減損排序為 1，影響最大，故選 A。\n❌ (B) 一般下肢之 FEC 排序非 1。\n❌ (C) 聽覺損傷之 FEC 排序非 1。\n❌ (D) 頭部創傷後症候群之 FEC 排序非 1。\n📚 出處：美國加州永久失能評估之 FEC（diminished future earning capacity）調整表。"
+   "exp": "✅ (A) 說明：加州永久失能 FEC 調整表將各類損傷分為 1～8 級，等級越高、未來賺錢能力減損的調整幅度越大；手／手指損傷之 FEC 排序為 1，屬調整幅度最小的一級，故選 A。\n❌ (B) 一般下肢之 FEC 排序非 1。\n❌ (C) 聽覺損傷之 FEC 排序非 1。\n❌ (D) 頭部創傷後症候群之 FEC 排序非 1。\n📚 出處：美國加州永久失能評估之 FEC（diminished future earning capacity）調整表。"
   },
   {
    "n": 29,

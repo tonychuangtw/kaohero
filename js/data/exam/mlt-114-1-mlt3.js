@@ -913,7 +913,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt3'] = {
     "兩者皆由腎上腺顆粒層（zona glomerulosa）製造與分泌"
    ],
    "a": 1,
-   "exp": "✅ (B) Cortisol 與 aldosterone 皆屬 C21 類固醇，碳數同為 21。\n❌ (A) Cortisol 日分泌量約 10～20 mg，aldosterone 僅約 0.1～0.2 mg，cortisol 遠高於 aldosterone。\n❌ (C) Aldosterone 帶有 11β-OH、18-OH 及 21-OH（並形成 18-aldehyde），其羥基數與 cortisol（11β、17α、21-OH）不同。\n❌ (D) Aldosterone 由絲狀層（zona glomerulosa）製造，cortisol 由束狀層（zona fasciculata）製造。\n📚 出處：臨床生化學「腎上腺類固醇」章節；Tietz Textbook of Clinical Chemistry 腎上腺皮質章節"
+   "exp": "✅ (B) Cortisol 與 aldosterone 皆屬 C21 類固醇，碳數同為 21。\n❌ (A) Cortisol 日分泌量約 10～20 mg，aldosterone 僅約 0.1～0.2 mg，cortisol 遠高於 aldosterone。\n❌ (C) Aldosterone 帶有 11β-OH 及 21-OH 共 2 個羥基（第 18 碳為醛基），cortisol 則有 11β、17α、21-OH 共 3 個羥基，兩者數目不同。\n❌ (D) Aldosterone 由絲球層（zona glomerulosa）製造，cortisol 由束狀層（zona fasciculata）製造。\n📚 出處：臨床生化學「腎上腺類固醇」章節；Tietz Textbook of Clinical Chemistry 腎上腺皮質章節"
   },
   {
    "n": 65,

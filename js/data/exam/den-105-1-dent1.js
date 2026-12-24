@@ -563,7 +563,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent1'] = {
     "舌面隆凸（cingulum）的位置"
    ],
    "a": 3,
-   "exp": "✅ (D) 上顎犬齒的舌面隆凸位於近遠心徑的正中央，左右側完全相同，因此無法用來分辨左右。\n❌ (A) 可用。近心咬頭嵴短於遠心咬頭嵴。\n❌ (B) 可用。近心接觸區比遠心接觸區更靠切端。\n❌ (C) 可用。遠心邊緣嵴較長且較不規則。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion，犬齒章節"
+   "exp": "✅ (D) 上顎犬齒的舌面隆凸位於近遠心徑的正中央，左右側完全相同，因此無法用來分辨左右。\n❌ (A) 可用。近心咬頭嵴短於遠心咬頭嵴。\n❌ (B) 可用。近心接觸區比遠心接觸區更靠切端。\n❌ (C) 可用。近心邊緣嵴較長，遠心邊緣嵴較短。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion，犬齒章節"
   },
   {
    "n": 40,
