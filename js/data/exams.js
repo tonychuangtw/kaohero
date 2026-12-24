@@ -25448,7 +25448,7 @@ window.APP_EXAMS = [
   "subjName": "神經疾病物理治療學",
   "label": "111 年第二次　神經疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -26232,7 +26232,7 @@ window.APP_EXAMS = [
   "subjName": "心肺疾病與小兒疾病物理治療學",
   "label": "106 年第一次　心肺疾病與小兒疾病物理治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -26862,7 +26862,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "102 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -27058,7 +27058,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "115 年第二次　小兒職能治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -27086,7 +27086,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "114 年第二次　解剖學與生理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -27324,7 +27324,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "112 年第二次　職能治療技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -27408,7 +27408,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "111 年第二次　職能治療技術學",
   "n": 80,
-  "exp": 78,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -27422,7 +27422,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "110 年第二次　解剖學與生理學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -27464,7 +27464,7 @@ window.APP_EXAMS = [
   "subjName": "心理障礙職能治療學",
   "label": "110 年第二次　心理障礙職能治療學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -27492,7 +27492,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "110 年第二次　職能治療技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -27576,7 +27576,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "109 年第一次　職能治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -27590,7 +27590,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "109 年第二次　解剖學與生理學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -27604,7 +27604,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療學概論",
   "label": "109 年第二次　職能治療學概論",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -27646,7 +27646,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "109 年第二次　小兒職能治療學",
   "n": 80,
-  "exp": 77,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -27660,7 +27660,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "109 年第二次　職能治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -27674,7 +27674,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "108 年第一次　解剖學與生理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -27702,7 +27702,7 @@ window.APP_EXAMS = [
   "subjName": "生理障礙職能治療學",
   "label": "108 年第一次　生理障礙職能治療學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -27870,7 +27870,7 @@ window.APP_EXAMS = [
   "subjName": "生理障礙職能治療學",
   "label": "107 年第一次　生理障礙職能治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -27996,7 +27996,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "107 年第二次　職能治療技術學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -28010,7 +28010,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "106 年第一次　解剖學與生理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -28024,7 +28024,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療學概論",
   "label": "106 年第一次　職能治療學概論",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -28066,7 +28066,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "106 年第一次　小兒職能治療學",
   "n": 80,
-  "exp": 77,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -28234,7 +28234,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "105 年第一次　小兒職能治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -28262,7 +28262,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "105 年第二次　解剖學與生理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -28318,7 +28318,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "105 年第二次　小兒職能治療學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -28332,7 +28332,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療技術學",
   "label": "105 年第二次　職能治療技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -28486,7 +28486,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "104 年第二次　小兒職能治療學",
   "n": 80,
-  "exp": 75,
+  "exp": 74,
   "mins": 60
  },
  {
@@ -28654,7 +28654,7 @@ window.APP_EXAMS = [
   "subjName": "小兒職能治療學",
   "label": "103 年第二次　小兒職能治療學",
   "n": 80,
-  "exp": 77,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -28682,7 +28682,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "102 年第一次　解剖學與生理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -28710,7 +28710,7 @@ window.APP_EXAMS = [
   "subjName": "生理障礙職能治療學",
   "label": "102 年第一次　生理障礙職能治療學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -28766,7 +28766,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "102 年第二次　解剖學與生理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -28780,7 +28780,7 @@ window.APP_EXAMS = [
   "subjName": "職能治療學概論",
   "label": "102 年第二次　職能治療學概論",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {

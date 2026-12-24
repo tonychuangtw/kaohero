@@ -981,7 +981,11 @@ window.APP_EXAM_PAPERS['ot-107-2-ot6'] = {
     "①④③②⑤"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Tuckman 團體發展五階段依序為形成期（Forming）、激盪期（Storming）、規範期（Norming）、表現期（Performing）、重整期（Reforming），即③②①⑤④。\n❌ (A) ②①④③⑤由規範期開始，順序錯誤。\n❌ (C) ①②③⑤④由激盪期開始，缺少正確起始階段。\n❌ (D) ①④③②⑤順序完全混亂。\n📚 出處：Tuckman（1965）團體發展階段理論，及後續 Reforming（重整／解散）階段。"
+   "note": "⚠ 官方公布答案是 (B) ③②①⑤④，但塔克曼的順序是形成、激盪、規範、表現，最後才是解散或重整。\n換成題目的編號是 ③①②⑤④，四個選項都沒有這個順序；(B) 把激盪和規範對調了。\n團體先經過衝突，才建立共同的規範。考試以官方答案為準，讀書時請記原本的順序。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://en.wikipedia.org/wiki/Tuckman%27s_stages_of_group_development （形成、激盪、規範、表現，後來再加上解散）"
   },
   {
    "n": 70,

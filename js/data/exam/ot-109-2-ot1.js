@@ -825,7 +825,11 @@ window.APP_EXAM_PAPERS['ot-109-2-ot1'] = {
     "蛋白質激酶C（protein kinase C）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：蛋白質激酶C是由甘油二酯與鈣離子活化之下游酵素，並非由G protein直接啟動。\n❌ (A) 腺嘌呤基環化酶由Gs蛋白直接活化，產生cAMP。\n❌ (B) 鳥糞嘌呤基環化酶可由G蛋白（如Gq、Gi）調控，參與訊息傳遞。\n❌ (C) 磷脂酶C由Gq蛋白直接活化，水解PIP₂產生IP₃與DAG。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》G蛋白與第二訊息傳遞系統章節。"
+   "note": "⚠ 官方公布答案是 (D) 蛋白質激酶 C，但 (B) 鳥糞嘌呤基環化酶一般也不是由 G 蛋白直接啟動。\n可溶型由一氧化氮活化，膜上型本身就是心房利鈉肽的受器，結合後直接作用。\n蛋白質激酶 C 由鈣離子與二醯甘油活化，在磷脂酶 C 的下游，(D) 也成立。考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://en.wikipedia.org/wiki/Soluble_guanylyl_cyclase （由一氧化氮活化） ；https://en.wikipedia.org/wiki/Atrial_natriuretic_peptide_receptor （受器本身帶有鳥糞嘌呤基環化酶）"
   },
   {
    "n": 59,
@@ -853,7 +857,11 @@ window.APP_EXAM_PAPERS['ot-109-2-ot1'] = {
     "會使細胞對此荷爾蒙之反應增強"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：本題問「錯誤」敘述。荷爾蒙濃度過高時受器表現量下降，稱為向下調節（down-regulation），會使細胞對該荷爾蒙的敏感度與反應減弱，故選項D「反應增強」錯誤。\n❌ (A) 此現象為向下調節（down-regulation），選項A稱「受器活化」亦為錯誤敘述，但非本題唯一答案所在；應選最明顯錯誤的D。\n❌ (B) 向下調節屬負回饋恆定機制，敘述正確。\n❌ (C) 受器表現下降可能因受器分解速率加快或合成減少，敘述正確。\n📚 出處：Guyton《Textbook of Medical Physiology》荷爾蒙受器調節與向下調節章節。"
+   "note": "⚠ 官方公布答案是 (D)，但 (A) 說此現象稱為受器活化也不對。\n荷爾蒙濃度過高、受器數量反而減少，叫做受器的向下調節；「活化」是指荷爾蒙與受器結合後啟動反應，兩回事。\n向下調節會使細胞對荷爾蒙的反應減弱，所以 (D) 確實錯誤。(A)(D) 都有錯，考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://en.wikipedia.org/wiki/Downregulation_and_upregulation （受器因荷爾蒙增加而減少稱為向下調節，使細胞的敏感度降低）"
   },
   {
    "n": 61,
