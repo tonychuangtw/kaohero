@@ -139,7 +139,11 @@ window.APP_EXAM_PAPERS['nut-104-1-nut3'] = {
     "bulimia nervosa 患者有 lanugo hair 的問題"
    ],
    "a": 3,
-   "exp": "✅ (D) lanugo hair（胎毛）為 anorexia nervosa 因營養不良、體溫調節失常而出現的現象，並非 bulimia nervosa 的典型表現，故 D 錯誤。\n❌ (A) 非特定性 eating disorder（EDNOS）可出現無暴食卻在飯後催吐的清除行為，敘述正確。\n❌ (B) 心因性厭食症患者即使體重過輕仍自覺過重，為核心症狀，敘述正確。\n❌ (C) 暴食症（binge-eating disorder）特徵為暴食但通常無代償性催吐，敘述正確。\n📚 出處：膳食療養學「飲食失調」章節：anorexia nervosa、bulimia nervosa、binge-eating disorder 之鑑別"
+   "note": "⚠ 官方公布答案是 (D)，但 (C) 也是錯誤敘述。\nbinge-eating disorder 的定義就是反覆暴食、但沒有規律的催吐等代償行為；有這種行為的要考慮 bulimia nervosa。\n(D) 的 lanugo hair 主要見於 anorexia nervosa 的嚴重營養不良，所以也不對。本題有兩個錯誤敘述。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/18370619/ ；https://pubmed.ncbi.nlm.nih.gov/3310913/"
   },
   {
    "n": 10,

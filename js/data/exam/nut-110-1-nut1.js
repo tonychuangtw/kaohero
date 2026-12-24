@@ -209,7 +209,11 @@ window.APP_EXAM_PAPERS['nut-110-1-nut1'] = {
     "髓質部遠曲小管（distal convoluted tubule）"
    ],
    "a": 2,
-   "exp": "✅ (C) 尿素載體（UT-A1、UT-A3）主要表現在內側髓質部亨利氏環上升枝與集尿管，參與尿素再循環以建立髓質高滲透壓，利於尿液濃縮。\n❌ (A) 近曲小管主要吸收水、葡萄糖與胺基酸，非尿素載體主要分布區。\n❌ (B) 亨利氏環下降枝對水通透，尿素載體表現量少。\n❌ (D) 遠曲小管主要進行離子再吸收，尿素載體表現不顯著。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》尿液濃縮與尿素再循環章節。"
+   "note": "⚠ 官方公布答案是 (C)，但依研究，較合理的是 (B)。\n腎臟的尿素載體中，UT-A2 在亨利氏環的細下降枝，UT-A1 和 UT-A3 在內髓質的集尿管，UT-B 在直血管。\n選項沒有集尿管，亨利氏環裡有尿素載體的是下降枝，不是上升枝。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/23737200/ ；https://pubmed.ncbi.nlm.nih.gov/25298338/"
   },
   {
    "n": 15,

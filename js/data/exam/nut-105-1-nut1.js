@@ -195,7 +195,11 @@ window.APP_EXAM_PAPERS['nut-105-1-nut1'] = {
     "心輸出量下降"
    ],
    "a": 2,
-   "exp": "✅ (C) 出血性低血壓時，交感神經活化使周邊血管收縮，周邊血管阻力應「上升」以維持血壓，故此反應為正常生理反應而非「不是」的反應。本題反問不屬於者，C為周邊阻力上升，屬正常代償。\n❌ (A) 出血使靜脈回流減少，心搏血量下降，為典型反應。\n❌ (B) 交感神經興奮使心跳上升，為代償反應。\n❌ (D) 心輸出量下降為出血的直接結果。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》循環休克與代償章節。"
+   "note": "⚠ 官方公布答案是 (C)，但周邊血管阻力上升正是失血時會出現的反應。\n失血後血液回流減少，心搏血量和心輸出量下降；身體靠交感神經讓心跳加快、周邊血管收縮，周邊阻力因此上升，來維持血壓。\n四個選項在出血性低血壓都會出現，沒有真正「不是」的一項。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/3967773/ ；https://pubmed.ncbi.nlm.nih.gov/36075527/"
   },
   {
    "n": 14,
@@ -377,7 +381,11 @@ window.APP_EXAM_PAPERS['nut-105-1-nut1'] = {
     "肉鹼醯基轉移酶（carnitine acyltransferase）會受抑制，以確保脂肪酸不會進入細胞質而進行氧化反應"
    ],
    "a": 3,
-   "exp": "✅ (D) 肉鹼醯基轉移酶（carnitine acyltransferase）負責將長鏈脂醯-CoA 帶入粒線體進行 β-氧化；題意說「確保脂肪酸不會進入細胞質」有誤，脂肪酸氧化發生於粒線體基質，且飯後胰島素上升時 malonyl-CoA 增加會抑制 CPT-1，但選項敘述的機制與位置錯誤。\n❌ (A) 飯後 NADH/NAD+ 比值上升，會抑制 β-hydroxyacyl-CoA dehydrogenase，進而抑制 β-氧化，敘述正確。\n❌ (B) malonyl-CoA 為脂肪酸合成前驅物，可抑制 CPT-1 減少脂肪酸氧化，多餘糖轉為三酸甘油酯儲存，敘述正確。\n❌ (C) 胰島素活化 acetyl-CoA carboxylase，促進 malonyl-CoA 生成，敘述正確。\n📚 出處：Lehninger《Principles of Biochemistry》脂肪酸代謝與調節章節；Harper's《Biochemistry》Lipid Metabolism 單元。"
+   "note": "⚠ 官方公布答案是 (D)，但 (B) 也是錯誤敘述。\nmalonyl-CoA 抑制的是肉鹼醯基轉移酶，讓脂肪酸不能進粒線體氧化，不是抑制糖解；飯後胰島素上升，糖解反而加快。\n(D) 錯在位置：脂肪酸是在粒線體裡氧化，肉鹼醯基轉移酶受抑制，擋的是進入粒線體，不是進入細胞質。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/38796064/"
   },
   {
    "n": 27,

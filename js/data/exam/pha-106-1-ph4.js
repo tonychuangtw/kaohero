@@ -125,7 +125,11 @@ window.APP_EXAM_PAPERS['pha-106-1-ph4'] = {
     "50 mL"
    ],
    "a": 3,
-   "exp": "✅ (D) 量取體積時應選用容量略大於所需量的量具（一般不低於量具容量的 20%），量取 25 mL 以 50 mL 量筒最準確且方便操作。\n❌ (A) 10 mL 量筒容量不足。\n❌ (B) 15 mL 同樣不足。\n❌ (C) 25 mL 量筒需裝到最頂端刻度，讀數與操作誤差大。\n📚 出處：Ansel's Pharmaceutical Calculations—Measurement"
+   "note": "⚠ 官方公布答案是 (D)，但依美國藥典的原則應該是 (C)。\n美國藥典對量筒的說明是：選用容量「等於或剛好大於」要量取體積的量筒。量 25 mL，就用 25 mL 的量筒。\n量筒越大、液面越寬，讀刻度的誤差就越大，所以 50 mL 的不會比較準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "指引",
+   "src": "https://drugfuture.com/Pharmacopoeia/USP35/data/v35300/usp35nf30s0_c1176.html"
   },
   {
    "n": 9,

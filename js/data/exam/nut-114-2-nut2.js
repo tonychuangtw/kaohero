@@ -97,7 +97,11 @@ window.APP_EXAM_PAPERS['nut-114-2-nut2'] = {
     "木糖醇（xylitol）"
    ],
    "a": 0,
-   "exp": "✅ (A) laclitol（乳糖醇）並非一般公認的糖醇，名稱有誤，常見糖醇為乳糖醇lactitol，且本題要選『不屬於糖醇』者。\n❌ (B) 甘露醇（mannitol）為常見糖醇，屬hexitol類。\n❌ (C) 山梨醇（sorbitol）為最常見糖醇之一，廣泛用於食品。\n❌ (D) 木糖醇（xylitol）為常見五碳糖醇，常用於無糖口香糖。\n📚 出處：營養學教科書「甜味劑／糖醇」章節：常見糖醇包含sorbitol、mannitol、xylitol、lactitol"
+   "note": "⚠ 官方公布答案是 (A)，但乳糖醇也是糖醇，四個選項都屬於糖醇。\n乳糖醇由乳糖加氫製成，題目的英文拼成 laclitol，正確是 lactitol。\n它和其他三種的差別，只在乳糖醇是雙醣做成的，甘露醇、山梨醇、木糖醇是單醣做成的。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/38060281/ ；https://pubmed.ncbi.nlm.nih.gov/35696228/"
   },
   {
    "n": 7,

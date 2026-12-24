@@ -321,7 +321,11 @@ window.APP_EXAM_PAPERS['nut-113-1-nut5'] = {
     "②③⑤"
    ],
    "a": 3,
-   "exp": "✅ (D) ②NRS 2002、③Nutrition Screening Initiative（NSI）及⑤MNA均涵蓋口腔相關功能篩檢（如咀嚼、吞嚥、牙齒問題）之老人營養評估工具。\n❌ (A) ①MUST與④SGA未特別涵蓋口腔功能篩檢項目。\n❌ (B) ③NSI正確，但④SGA未涵蓋口腔功能篩檢。\n❌ (C) ①MUST未涵蓋口腔功能，②⑤正確但仍須包含③。\n📚 出處：老人營養評估工具（MNA、NSI、NRS 2002、MUST、SGA）內容比較"
+   "note": "⚠ 官方公布答案是 (D)，但②Nutritional Risk Screening 2002 沒有口腔相關的題目。\n這份量表看的是 BMI、三個月內體重減輕、上週進食量、疾病嚴重度，以及 70 歲以上加分。\n有問到牙齒、口腔或咀嚼吞嚥的是③和⑤，只選③⑤才對，但選項沒有這個組合。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6679209/table/jcm-08-01065-t001"
   },
   {
    "n": 23,
