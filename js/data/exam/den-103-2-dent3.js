@@ -633,7 +633,11 @@ window.APP_EXAM_PAPERS['den-103-2-dent3'] = {
     "光源與樹脂之距離"
    ],
    "a": 0,
-   "exp": "✅ (A) 轉換率主要取決於光照能量、時間與距離；不同廠牌樹脂之間的差異相對小，關聯性最低。\n❌ (B) 有關。轉換率愈高，交聯愈完全，耐磨耗性愈好。\n❌ (C) 有關。轉換率愈高，聚合收縮量也愈大。\n❌ (D) 有關。光源距離愈遠，光強度以平方反比衰減而降低轉換率。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，光聚合章節"
+   "note": "⚠ 官方公布答案是 (A) 樹脂種類，但樹脂種類其實會影響轉換率。\n比較四種單體的研究發現，轉換率由低到高是 Bis-GMA、Bis-EMA、UDMA、TEGDMA，混合比例不同，轉換率也跟著變。\n(B) 抗磨耗性是硬化後的性質，還受填料大小與含量影響，和其他選項比起來關聯較間接。考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/11950052/ （轉換率高低順序為 Bis-GMA ＜ Bis-EMA ＜ UDMA ＜ TEGDMA）"
   },
   {
    "n": 45,

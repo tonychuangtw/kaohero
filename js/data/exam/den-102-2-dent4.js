@@ -280,7 +280,11 @@ window.APP_EXAM_PAPERS['den-102-2-dent4'] = {
     "Anaerobic Gram-positive rods"
    ],
    "a": 3,
-   "exp": "✅ (D) 齒源性感染以厭氧革蘭氏陽性球菌與厭氧革蘭氏陰性桿菌為主，厭氧的革蘭氏陽性「桿菌」相對少見。\n❌ (A) 好氧革蘭氏陽性球菌（如鏈球菌）是最常見的菌群之一。\n❌ (B) 厭氧革蘭氏陽性球菌同樣常見。\n❌ (C) 好氧革蘭氏陽性桿菌也可分離到。\n📚 出處：Peterson's Principles of Oral and Maxillofacial Surgery，齒源性感染微生物學"
+   "note": "⚠ 官方公布答案是 (D) 厭氧革蘭氏陽性桿菌最少見，但實際培養結果不支持。\n齒源性感染的研究中，厭氧革蘭氏陽性菌裡最多的是 Eubacterium，Actinomyces 也常見，兩者都是桿菌，數量還比同組的厭氧球菌多。\n同一份研究的好氧菌以鏈球菌、葡萄球菌、奈瑟氏菌為主，沒有桿菌，所以 (C) 好氧革蘭氏陽性桿菌比較符合「最少見」。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/16261393/ （65 名齒源性感染病人：厭氧革蘭氏陽性菌以 Eubacterium 19 株、Peptostreptococcus 16 株、Actinomyces 12 株為主）"
   },
   {
    "n": 20,
@@ -337,7 +341,11 @@ window.APP_EXAM_PAPERS['den-102-2-dent4'] = {
     "Tricalcium phosphate 比 xenograft 較易吸收"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯誤在此。選項把兩者的關係說反了：磷酸三鈣是可吸收的合成材料，異種移植材（如 Bio-Oss）在體內幾乎不吸收，因此比較容易吸收的是磷酸三鈣而非異種移植材。\n❌ (A) 正確。自體骨兼具骨誘導與骨傳導（還有骨生成）。\n❌ (B) 正確。Bio-Oss 取自牛骨，只有骨傳導作用。\n❌ (C) 正確。加入 BMP 等生長因子有助骨整合。\n📚 出處：Misch, Contemporary Implant Dentistry，骨移植材料章節"
+   "note": "⚠ 官方公布答案是 (D)，也就是認定「三鈣磷酸鹽比異種骨容易吸收」是錯的，但這句話有研究支持。\n拔牙窩植骨的系統性回顧指出，硫酸鈣與 β-三鈣磷酸鹽吸收得比其他材料快，異種骨的吸收率則比異體骨還低。\n其餘三個選項也找不到明顯錯誤，這題作答時記官方答案，觀念上仍以三鈣磷酸鹽較易吸收為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/28231347/ （系統性回顧：硫酸鈣與 β-三鈣磷酸鹽吸收較快，異種骨吸收率低於異體骨）"
   },
   {
    "n": 24,

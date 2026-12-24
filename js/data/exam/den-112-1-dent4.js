@@ -618,7 +618,11 @@ window.APP_EXAM_PAPERS['den-112-1-dent4'] = {
    ],
    "a": 2,
    "fig": "img/q/112020_304_44_43.webp",
-   "exp": "✅ (C) 下顎角區骨折的「水平方向有利／不利」，看的是骨折線走向能不能抵抗咬肌、顳肌、內翼肌（圖中箭頭所示即內翼肌附著處）把帶有髁突的近心段往上提。圖中骨折線由齒槽緣往後下方斜行至下頜下緣，近心段的上方沒有遠心段骨質擋住，提頜肌一收縮就把後段往上、往前拉開而錯位，屬 horizontally unfavorable fracture。\n❌ (A) 水平有利型的骨折線方向相反（往前下方斜行），遠心段會擋住近心段上移，肌肉拉力反而使斷端互相密合，不會像圖中出現明顯錯位。\n❌ (B) 垂直方向的有利／不利評估的是內翼肌把近心段往內（舌）側拉時骨折面能否抵住；且「有利」代表不易移位，與圖中已見移位不符。\n❌ (D) 圖中主要的移位機轉是提頜肌群造成的上下向位移，不是頰舌向位移，以垂直向來描述並非最合理的評估。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery（Mandibular Fractures — favorable and unfavorable fracture patterns）。"
+   "note": "⚠ 官方公布答案是 (C)，但附圖比較符合 (D) vertically unfavorable fracture。\n這兩個名稱看的是移位方向：horizontally unfavorable 是後段骨頭被往上拉，要從側面看；vertically unfavorable 是後段骨頭被往內側拉，要從咬合面看。\n附圖是從咬合面往下看的下顎骨，箭頭表示後段被內側的肌肉往內拉，屬於水平方向的移位。考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://oralmaxillo-facialsurgery.blogspot.com/2010/05/mandibular-angle-fractures.html （vertically unfavorable 會在水平方向移位，horizontally unfavorable 會在垂直方向移位）"
   },
   {
    "n": 44,

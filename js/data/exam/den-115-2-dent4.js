@@ -1015,7 +1015,11 @@ window.APP_EXAM_PAPERS['den-115-2-dent4'] = {
    ],
    "a": 2,
    "fig": "img/q/115090_304_0304_71.webp",
-   "exp": "✅ (C) 錐形骨折即 Le Fort II：骨折線自鼻根經眶內側壁、眶下緣轉到上頜竇前外側壁，再往後到翼突，使中臉呈金字塔狀整塊游離。本片可見上頜竇壁骨質中斷、單側竇腔因積血而混濁、眶下緣區受累，而顴弓與額顴縫仍連續，符合此型。\n❌ (A) 單純顴骨骨折侷限於顴上頜縫、顴額縫與顴弓，不會同時跨過鼻根牽動對側，也不造成整個中臉活動。\n❌ (B) 水平型骨折即 Le Fort I，骨折線在鼻腔底上方橫過上頜竇下部與翼突下段，眶下緣與鼻根完全不受影響。\n❌ (D) 顱顏分離即 Le Fort III，骨折同時通過額顴縫、眶內側壁與顴弓，把整個面中部與顱底分離，本片這些高位構造仍完整。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Management of maxillofacial trauma：Le Fort 骨折分類）。"
+   "note": "⚠ 官方公布答案是 (C) 錐形骨折，但附圖比較符合 (A) 顴骨骨折。\n錐形骨折就是 Le Fort II 型，骨折線越過鼻樑中線，兩側都會受影響。\n附圖的冠狀切面只有一側異常：該側上顎竇變白、上顎竇外側壁與眶底中斷、顴骨往外移，另一側看起來完整，這是單側顴骨複合體骨折的樣子。考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://en.wikipedia.org/wiki/Le_Fort_fracture_of_skull （Le Fort II 型骨折線會越過中線） ；https://en.wikipedia.org/wiki/Zygomaticomaxillary_complex_fracture"
   },
   {
    "n": 72,

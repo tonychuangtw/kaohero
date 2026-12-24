@@ -816,7 +816,11 @@ window.APP_EXAM_PAPERS['den-106-2-dent2'] = {
     "破壞已合成的peptidoglycan與N-acetylmuramic acid的鍵結"
    ],
    "a": 2,
-   "exp": "✅ (C) 萬古黴素結合在肽聚醣前驅物末端的 D-Ala-D-Ala 上，阻擋轉肽酶進行交聯反應，因而抑制細胞壁合成。\n❌ (A) 抑制兩種醣鏈連結的是轉醣酶反應，不是萬古黴素的主要標的。\n❌ (B) 五肽的生成是在細胞質內完成，不是它的作用點。\n❌ (D) 它不會破壞已經合成好的肽聚醣。\n📚 出處：Katzung, Basic and Clinical Pharmacology，細胞壁合成抑制劑章節"
+   "note": "⚠ 官方公布答案是 (C) 抑制 transpeptidase，但 vancomycin 不是直接抑制這個酵素。\n它結合的是細胞壁前驅物末端的 D-Ala-D-Ala，擋住受質，使 NAG 與 NAM 的骨架無法延長（轉醣作用），肽鏈也接不起來。\n所以 (A) 抑制 NAG 與 NAM 的鍵結也說得通；真正與 transpeptidase 直接結合的是青黴素這類 β-內醯胺抗生素。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://en.wikipedia.org/wiki/Vancomycin （結合 D-Ala-D-Ala 末端，妨礙轉醣酶與轉肽酶作用於細胞壁前驅物） ；https://pubmed.ncbi.nlm.nih.gov/11353632/"
   },
   {
    "n": 58,

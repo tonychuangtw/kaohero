@@ -1070,7 +1070,11 @@ window.APP_EXAM_PAPERS['den-115-2-dent2'] = {
     "可做成貼片的型態以減少副作用"
    ],
    "a": 2,
-   "exp": "✅ (C) Fentanyl 是強效鴉片類止痛劑，本身不會讓病人失去意識，不具全身麻醉作用；麻醉深度不足時應調整吸入或靜脈麻醉劑，把 fentanyl 當作補麻醉深度的手段是錯的。\n❌ (A) 敘述正確：其止痛效力約為嗎啡的 80～100 倍。\n❌ (B) 敘述正確：單次靜脈給藥屬短效，作用約 30～60 分鐘。\n❌ (D) 敘述正確：經皮貼片可維持穩定血中濃度、減少峰值相關副作用，用於慢性疼痛。\n📚 出處：Katzung, Basic and Clinical Pharmacology, 15th ed.（Opioid analgesics：fentanyl）。"
+   "note": "⚠ 官方公布答案是 (C) 為錯誤敘述，但 fentanyl 本來就用來輔助全身麻醉。\n美國仿單的適應症包括在全身或區域麻醉時作為鴉片類止痛輔助；研究也顯示，併用後吸入性麻醉劑 sevoflurane 的需求量可減少六成。\n若要替官方答案找理由，是它主要止痛、不能單獨當作麻醉劑，不宜用來代替不足的麻醉深度。考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "指引",
+   "src": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/016619s038lbl.pdf （仿單：可作為全身或區域麻醉的鴉片類止痛輔助） ；https://pubmed.ncbi.nlm.nih.gov/9952144/ （血中濃度 3 ng/ml 時，sevoflurane 的 MAC 下降 61%）"
   },
   {
    "n": 76,

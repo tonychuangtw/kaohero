@@ -563,7 +563,11 @@ window.APP_EXAM_PAPERS['den-110-1-dent3'] = {
     "使用自酸蝕黏著系統（self-etch bonding system）"
    ],
    "a": 3,
-   "exp": "✅ (D) 自酸蝕系統的酸性較溫和、對牙釉質的蝕刻深度明顯不如磷酸——它提供的微機械固位反而「較弱」，所以它不是增加固位的方法。\n❌ (A) 粗糙的鑽石鑽針留下的粗糙面增加了機械嵌合。\n❌ (B) 較寬的斜面暴露更多切斷的釉柱斷面，酸蝕效果更好。\n❌ (C) 固位溝與鴿尾形提供的是巨觀的機械固位。\n📚 出處：Roberson, Sturdevant's Art and Science of Operative Dentistry, 7th ed.。"
+   "note": "⚠ 官方公布答案是 (D) 自酸蝕黏著系統，但自酸蝕也會產生微機械固位。\n研究顯示，溫和型自酸蝕黏著劑在牙釉質上仍會形成淺而清楚的蝕刻型態，樹脂可以滲入固定，只是效果通常不如磷酸酸蝕。\n(C) 固位溝與鴿尾形是靠窩洞外形卡住填補物，屬於巨觀的機械固位，更符合題目要找的「不是微機械固位」。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/19822985/ （溫和型自酸蝕黏著劑仍形成很淺但清楚的蝕刻型態，可供微機械固位） ；https://pubmed.ncbi.nlm.nih.gov/33015501/"
   },
   {
    "n": 40,
@@ -916,7 +920,11 @@ window.APP_EXAM_PAPERS['den-110-1-dent3'] = {
     "Fones method是垂直方向的roll technique"
    ],
    "a": 1,
-   "exp": "✅ (B) 史迪爾曼法與查特法的起始動作相同——刷毛都先放在牙齦上並施加壓力，差別在於刷毛的朝向（一個朝根尖、一個朝咬合面）與後續的振動方式。\n❌ (A) 貝氏刷牙法的核心是刷毛進入牙齦溝後的「原地小幅震顫」，不只是振動而已。\n❌ (C) 李奧納法是「上下垂直」刷，且上下牙分開刷。\n❌ (D) 方氏法是在牙齒閉合狀態下做大圓弧的畫圈動作。\n📚 出處：Newman & Carranza's Clinical Periodontology, 13th ed.。"
+   "note": "⚠ 官方公布答案是 (B) Stillman 與 Charters 起步動作相同，但兩者刷毛的方向相反。\nStillman 法和 Bass 法相近，刷毛朝根尖方向傾斜；Charters 法則是朝牙冠方向傾斜 45 度。兩者相同的只有「短促震顫」這一點。\n(A) Bass 法把刷毛伸進牙齦溝後，以短距離來回震顫清潔，敘述較合理。考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://www.nature.com/articles/sj.bdj.2014.651 （Charters 法的刷頭朝牙冠方向傾斜 45 度，不是朝根尖） ；https://www.todaysrdh.com/brushing-up-a-refresher-on-different-toothbrushing-methods/ （Bass 法用短促的震顫動作；Stillman 法角度與 Bass 法相近）"
   },
   {
    "n": 65,

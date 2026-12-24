@@ -729,7 +729,11 @@ window.APP_EXAM_PAPERS['den-113-2-dent4'] = {
     "經皮冠狀動脈氣球成形術（balloon angioplasty）後10日"
    ],
    "a": 1,
-   "exp": "✅ (B) 無法完成 4 METs 的活動（例如爬兩層樓、快走）代表功能容量不足，這是 ACC／AHA 指引中最重要的警訊——連日常負荷都撐不住的心臟，更難承受手術壓力，非急迫手術應先做進一步心臟評估。\n❌ (A) 修訂版 Goldman 指標 0 分代表主要心臟事件風險低於 1%，屬最低風險族群。\n❌ (C) 心肌梗塞後的高風險期集中在最初 4～6 週，滿 3 個月已可考慮非急迫手術。\n❌ (D) 未置放支架的單純氣球擴張術建議等待約 14 天，10 天已接近可接受的區間，風險遠不及功能容量不足。\n📚 出處：2014 ACC/AHA Perioperative Cardiovascular Evaluation Guideline。"
+   "note": "⚠ 官方公布答案是 (B)，但照題目引用的 2014 年指引，(D) 更不適合開刀。\n指引寫明，做完氣球擴張術後，非急迫性手術應延後 14 天；(D) 只過了 10 天，還在應延後的期間內。\n活動量達不到 4 METs 並不是禁忌，指引的做法是再評估需不需要進一步檢查，不影響處置的話仍可照常手術。考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "指引",
+   "src": "https://www.ksw.ch/app/uploads/2017/04/KSW_DM_KAR_R_Guideline_on_Perioperative_Cardiovascular_Evaluation_2014.pdf （2014 年 ACC/AHA 指引：非急迫手術應延後到氣球擴張術後 14 天；活動量低於 4 METs 時再評估是否需要進一步檢查）"
   },
   {
    "n": 52,
