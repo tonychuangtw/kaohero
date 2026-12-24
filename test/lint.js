@@ -9,6 +9,7 @@ const key = (s, id) => /^tou-|^\w+-\d+-1-[a-z]+00[26]#/.test(id) ? s.trim() : ns
 const { fixPaper } = require('../tools/textfix.js');
 const { fixQ } = require('../tools/chemfix.js');
 const hedge = require('../tools/exp-hedge.js');
+let RJ; const rejudge = () => RJ || (RJ = new Set(Object.entries(require('../tools/exp-rejudge.json')).flatMap(([p, L]) => L.map(n => p + '#' + n))));
 const RULES = [
   ['等號後缺分數', q => !q.needfig && /[=＝] ?[，。；]|[=＝] ?(為何|為多少|時[，：])|[當為] ?[=＝＞] ?時/.test(q.q), '分數在轉檔時掉了，對原卷補成 a/b（tools/fracmiss.py 可整站掃）'],
   ['指數沒寫成次方', q => /(?<![A-Za-z])e[-−][\d.]+[a-z]?t\b/.test(q.q + '\n' + q.o.join('\n')), '「5e-2000t」→ 寫成 5e^(-2000t)'],
@@ -74,6 +75,8 @@ const RULES = [
     '詳解寫到轉檔瑕疵 → 修好題目、清掉這題 exp 重寫'],
   ['勘誤內容有問題', q => !!q.note && require('../tools/note-lint.js').noteIssues(q).length,
     q => require('../tools/note-lint.js').noteIssues(q).join('；')],
+  ['勘誤只引維基', q => !!q.note && !(q.ref || []).length && require('../tools/note-lint.js').onlyWiki(q.src), '出處換成教科書、指引、主管機關或期刊（hand-fix.py）；找不到就撤回勘誤'],
+  ['手寫好的勘誤還在重判名單', (q, id) => !!q.note && !!q.basis && q.checked >= '2026-12-24' && rejudge().has(id), '會被重判洗掉 → 從 tools/exp-rejudge.json 移出（set-note.js、hand-fix.py 會自動移）'],
   ['詳解硬湊答案', q => !q.void && !q.alt && !!hedge(q.exp),
     '詳解寫「依官方答案」「標準答案為」或寫到一半改口 → 清掉這題 exp 讓 worker 重寫，推不出就記跳過']
 ];
