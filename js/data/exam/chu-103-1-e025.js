@@ -153,7 +153,11 @@ window.APP_EXAM_PAPERS['chu-103-1-e025'] = {
     "item"
    ],
    "a": 3,
-   "exp": "✅ (D) FRBR 第一組實體由抽象到具體依序為 work、expression、manifestation、item；目次、章節正文、插圖是拿在手上的那一本書所包含的具體組成部分，屬最具體的單件（item）層級。\n❌ (A) work 是抽象的智識或藝術創作本身，不涉及任何具體形式。\n❌ (B) expression 指作品實現的形式，如原文、譯本、樂譜、錄音等內容版本。\n❌ (C) manifestation 指該內容版本的出版實體，如某出版社某年的版本。\n📚 出處：IFLA FRBR．第一組實體（work／expression／manifestation／item）"
+   "note": "⚠ 官方公布答案是 (D) item，但 FRBR 原文比較支持 (B) expression。\nFRBR 說 expression 包含作品實現出來的特定字詞、句子和段落，並把目次、參考書目、索引這類組成部分列為 expression 的部分；item 指的是單一一冊實體，例如某館架上的那一本。\n練習時先記四層的定義：作品、內容版本、出版版本、單冊，不要把「書裡的內容」和「手上的那一冊」混在一起。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "指引",
+   "src": "IFLA《Functional Requirements for Bibliographic Records》3.2.2、5.3.2.1，https://www.ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr/frbr.pdf"
   },
   {
    "n": 11,

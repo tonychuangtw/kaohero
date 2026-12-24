@@ -125,7 +125,11 @@ window.APP_EXAM_PAPERS['chu-102-1-e024'] = {
     "第十七世紀到十八世紀"
    ],
    "a": 2,
-   "exp": "✅ (C) 古騰堡約於一四五○年代以活字印刷印製四十二行聖經，西方第一批印刷書（搖籃本）出現於十五世紀，落在第十五到十六世紀這一期。\n❌ (A) 七至十二世紀西方仍是手抄本（manuscript）時代。\n❌ (B) 十三、十四世紀為大學抄書業興盛期，仍非印刷書。\n❌ (D) 十七、十八世紀印刷書早已普及，非首次出現。\n📚 出處：圖書史／印刷術與書籍發展分期"
+   "note": "⚠ 官方公布答案是 (C)，指的是十五世紀中葉古騰堡以活字印刷印製聖經，西方的印刷書從這時開始。\n但題目沒有限定西方。現存有明確年代、最早的完整印刷書是唐咸通九年（868 年）的雕版《金剛經》，落在 (A) 第七到十二世紀。\n作答時看題目有沒有寫「西方」或「活字」：有寫選十五世紀，沒寫就要留意中國雕版印刷更早。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://www.cabinet.ox.ac.uk/worlds-earliest-dated-printed-book-diamond-sutra-868-ce ；https://idp.bl.uk/exhibition/buddhism-on-the-silk-roads/articles/buddhism-on-the-ground/buddhist-texts-the-diamond-sutra"
   },
   {
    "n": 9,

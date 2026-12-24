@@ -53924,7 +53924,7 @@ window.APP_EXAMS = [
   "subjName": "統計學大意",
   "label": "115 年　初等考試　統計學大意",
   "n": 40,
-  "exp": 39,
+  "exp": 38,
   "mins": 60
  },
  {
@@ -53980,7 +53980,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學大意",
   "label": "115 年　初等考試　經濟學大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -54414,7 +54414,7 @@ window.APP_EXAMS = [
   "subjName": "公務員法大意",
   "label": "114 年　初等考試　公務員法大意",
   "n": 50,
-  "exp": 49,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -54498,7 +54498,7 @@ window.APP_EXAMS = [
   "subjName": "臺灣原住民族史大意",
   "label": "114 年　初等考試　臺灣原住民族史大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -54610,7 +54610,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作大意",
   "label": "113 年　初等考試　社會工作大意",
   "n": 50,
-  "exp": 49,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -54624,7 +54624,7 @@ window.APP_EXAMS = [
   "subjName": "人事行政大意",
   "label": "113 年　初等考試　人事行政大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -54848,7 +54848,7 @@ window.APP_EXAMS = [
   "subjName": "運輸學大意",
   "label": "113 年　初等考試　運輸學大意",
   "n": 50,
-  "exp": 49,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -55002,7 +55002,7 @@ window.APP_EXAMS = [
   "subjName": "教育學大意",
   "label": "112 年　初等考試　教育學大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -55352,7 +55352,7 @@ window.APP_EXAMS = [
   "subjName": "財政學大意",
   "label": "111 年　初等考試　財政學大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -56234,7 +56234,7 @@ window.APP_EXAMS = [
   "subjName": "公務員法大意",
   "label": "109 年　初等考試　公務員法大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -56668,7 +56668,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "108 年　初等考試　基本電學大意",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -56710,7 +56710,7 @@ window.APP_EXAMS = [
   "subjName": "法學大意（一般行政組）",
   "label": "107 年　初等考試　法學大意（一般行政組）",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -56766,7 +56766,7 @@ window.APP_EXAMS = [
   "subjName": "人事行政大意",
   "label": "107 年　初等考試　人事行政大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -56780,7 +56780,7 @@ window.APP_EXAMS = [
   "subjName": "教育法規大意",
   "label": "107 年　初等考試　教育法規大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -56836,7 +56836,7 @@ window.APP_EXAMS = [
   "subjName": "貨幣銀行學大意",
   "label": "107 年　初等考試　貨幣銀行學大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -56990,7 +56990,7 @@ window.APP_EXAMS = [
   "subjName": "公務員法大意",
   "label": "107 年　初等考試　公務員法大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -57284,7 +57284,7 @@ window.APP_EXAMS = [
   "subjName": "資料處理大意",
   "label": "106 年　初等考試　資料處理大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -58194,7 +58194,7 @@ window.APP_EXAMS = [
   "subjName": "土地行政大意",
   "label": "104 年　初等考試　土地行政大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -58656,7 +58656,7 @@ window.APP_EXAMS = [
   "subjName": "中文圖書分類編目大意",
   "label": "103 年　初等考試　中文圖書分類編目大意",
   "n": 50,
-  "exp": 49,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -59076,7 +59076,7 @@ window.APP_EXAMS = [
   "subjName": "圖書館學大意",
   "label": "102 年　初等考試　圖書館學大意",
   "n": 50,
-  "exp": 49,
+  "exp": 48,
   "mins": 60
  },
  {
