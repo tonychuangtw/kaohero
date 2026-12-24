@@ -28,4 +28,7 @@ function noteIssues(q, ref) {
     out.push('勘誤寫了小數百分比卻沒有依據 → 填 ref、寫明教科書／指引／條號，或把算式列出來');
   return out;
 }
-module.exports = { noteIssues, EN, SRC };
+// 出處裡的網址全是維基這類誰都能改的網站、又沒有《書名》＝沒有可靠出處（2026-12-25 夜檢）
+const WIKI = /wiki(pedia|wand|books|versity|media)|baike\.|zhihu|fandom\.com/i;
+const onlyWiki = src => { const u = String(src || '').match(/https?:\/\/[^\s；，、）)]+/g) || []; return u.length > 0 && u.every(x => WIKI.test(x)) && !/《[^》]+》/.test(src); };
+module.exports = { noteIssues, onlyWiki, WIKI, EN, SRC };

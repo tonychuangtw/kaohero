@@ -16,10 +16,12 @@ for x, s in zip(D, S):
     k = (x['pid'], str(x['n']))
     st = '更正檔不符，改題庫' if k in off else '已標送分' if s[0] else '已標多答案' if s[1] else '詳解已撤' if not s[2] else ''
     hasa = x['pid'] in M and os.path.exists(os.path.expanduser(f'{M[x["pid"]][0]}/pdf/{M[x["pid"]][1]}_m.pdf'))
-    rows.append(dict(pid=x['pid'], n=x['n'], sev=x.get('sev', ''), up=s[3], st=st, m=hasa, a=s[4], why=(x.get('why') or '').replace('\n', ' ')))
+    rows.append(dict(pid=x['pid'], n=x['n'], sev=x.get('sev', ''), up=s[3], st=st, m=hasa, a=s[4], ck=x.get('checked', ''), ckw=x.get('checkedwhy') or '', why=(x.get('why') or '').replace('\n', ' ')))
 rest = sorted((r for r in rows if not r['st']), key=lambda r: ('重中輕'.find(r['sev'][:1] or '輕'), not r['up'], r['pid'], r['n']))
-print(f'正解存疑 {len(D)} 題（已上架 {sum(r["up"] for r in rows)}）；篩掉：{dict(collections.Counter(r["st"] for r in rows if r["st"]))}；還要查 {len(rest)}：{dict(collections.Counter(r["sev"] for r in rest))}；其中那卷有更正檔、但這題沒更正 {sum(r["m"] for r in rest)}')
+print(f'正解存疑 {len(D)} 題（已上架 {sum(r["up"] for r in rows)}）；篩掉：{dict(collections.Counter(r["st"] for r in rows if r["st"]))}；剩 {len(rest)}（已手查沒找到可靠出處 {sum(bool(r["ck"]) for r in rest)}、還沒查 {sum(not r["ck"] for r in rest)}）：{dict(collections.Counter(r["sev"] for r in rest))}；其中那卷有更正檔、但這題沒更正 {sum(r["m"] for r in rest)}')
 if '--write' in sys.argv:
+    old = [r for r in rest if r['ck']]; new = [r for r in rest if not r['ck']]
+    def tab(rs, last): return f'| 題 | 輕重 | 上架 | 官方答案 | 疑點 |{" 查到哪裡 |" if last else ""}\n|---|---|---|---|---|{"---|" if last else ""}\n' + ''.join(f'| {r["pid"]}#{r["n"]} | {r["sev"]} | {"是" if r["up"] else ""} | {r["a"]} | {r["why"][:160].replace("|", "／")} |' + (f' {r["ck"]}：{r["ckw"][:160].replace("|", "／")} |' if last else '') + '\n' for r in rs)
     with open('docs/answer-doubt.md', 'w') as f:
-        f.write('# 正解存疑、待手查的題\n\n`python3 tools/answer-doubt.py --write` 產生，勿手改。這些是模型判的疑點，還沒查證，不能直接照改；官方更正檔已對過。\n\n| 題 | 輕重 | 上架 | 官方答案 | 疑點 |\n|---|---|---|---|---|\n')
-        for r in rest: f.write(f'| {r["pid"]}#{r["n"]} | {r["sev"]} | {"是" if r["up"] else ""} | {r["a"]} | {r["why"][:160].replace("|", "／")} |\n')
+        f.write('# 正解存疑的題\n\n`python3 tools/answer-doubt.py --write` 產生，勿手改。這些是模型判的疑點，不能直接照改；官方更正檔已對過。\n\n')
+        f.write(f'## 還沒查（{len(new)} 題）\n\n' + (tab(new, False) if new else '無。\n') + f'\n## 已手查、沒找到可靠出處（{len(old)} 題）\n\n不要再重查同一條路；有新出處再開。站上仍是照官方答案寫的詳解。\n\n' + (tab(old, True) if old else '無。\n'))

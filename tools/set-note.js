@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 /* set-note.js — 寫「勘誤提醒」（q.note）到題庫。
 
-   用法：node tools/set-note.js <patch.json> [--write]
+   用法：node tools/set-note.js <patch.json> [--write] [--replace-exp]
+     --replace-exp  已有詳解的題改成勘誤（詳解一起拿掉）；手改走 tools/hand-fix.py，它會帶
+     寫入時會把這些題從重判名單 tools/exp-rejudge.json 拿掉（2026-12-25 夜檢：手寫好的勘誤還留在名單，下次會被重寫蓋掉）
    patch：[{pid, n, note, ref, checked, basis, src}]
      ref＝依據的法條，例 ["民法 1223", "鐵路法"]（修法影響清單 tools/law-watch.py 用）；跟法規無關的題填 []
      checked＝查證日 YYYY-MM-DD：那天對過現行條文或教科書才填。兩個都必填（2026-12-09），沒查就不要寫
@@ -28,7 +30,7 @@
    ⚠ note 不算「自撰詳解」，首頁與卷卡片的詳解數不會因此增加（那個數字只數 q.exp）。 */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
-const WRITE = process.argv.includes('--write');
+const WRITE = process.argv.includes('--write'), REPLACE = process.argv.includes('--replace-exp');
 const src = process.argv[2];
 if (!src) { console.log('用法：node tools/set-note.js <patch.json> [--write]'); process.exit(1); }
 const patch = JSON.parse(fs.readFileSync(src, 'utf8'));
@@ -37,6 +39,8 @@ patch.forEach(p => (byPid[p.pid] = byPid[p.pid] || []).push(p));
 const { noteIssues } = require('./note-lint');
 const BASIS = ['法規', '指引', '教科書', '研究', '題目矛盾'];
 const srcOk = (s, basis) => s.length >= 6 && s.length <= 300 && (/https?:\/\/\S+\.\S+/.test(s) || /《[^》]+》\s*[^\s。；，][^\n]*[^\s。；，]/.test(s) || /\d[^\n]*[=＝≈]\s*[^\s]/.test(s) || (basis === '題目矛盾' && /「[^」]{2,}」/.test(s)));
+// 誰都能改的網站不能單獨當出處（2026-12-25 夜檢：46 則勘誤只引維基百科）
+const { onlyWiki } = require('./note-lint');
 const errs = [], warns = [];
 let done = 0, papers = 0;
 const pending = [];
@@ -57,6 +61,7 @@ for (const pid of Object.keys(byPid)) {
     if (t.length < 40 || t.length > 400) { errs.push(`${pid} #${p.n}：長度 ${t.length}，要 40～400 字`); return; }
     if (t.split('\n').length > 4) { errs.push(`${pid} #${p.n}：最多 4 行`); return; }
     if (/[✅❌📚]/.test(t)) { errs.push(`${pid} #${p.n}：勘誤提醒不要用 ✅／❌／📚`); return; }
+    if (q.exp && REPLACE) delete q.exp;
     if (q.exp) { errs.push(`${pid} #${p.n}：這題已經有詳解了，不要再加勘誤提醒`); return; }
     const bad = noteIssues({ ...q, note: t }, p.ref);
     if (bad.length) { bad.forEach(b => errs.push(`${pid} #${p.n}：${b}`)); return; }
@@ -67,6 +72,7 @@ for (const pid of Object.keys(byPid)) {
     if (!p.ref.length && p.basis === '法規') { errs.push(`${pid} #${p.n}：basis 填「法規」就要在 ref 寫出法規名與條號`); return; }
     const from = String(p.src || '').trim();
     if (!p.ref.length && !srcOk(from, p.basis)) { errs.push(`${pid} #${p.n}：ref 空的要填 src（《書名》章節、網址、算式，題目矛盾可引題目原句「…」）；寫不出來就不要標勘誤，改記跳過`); return; }
+    if (!p.ref.length && onlyWiki(from)) { errs.push(`${pid} #${p.n}：出處只有維基百科這類誰都能改的網站，換成教科書、指引、仿單、主管機關或期刊；找不到就不要標勘誤`); return; }
     const today = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
     if (!/^20\d\d-\d\d-\d\d$/.test(p.checked || '') || isNaN(Date.parse(p.checked)) || p.checked > today) { errs.push(`${pid} #${p.n}：checked 要填查證日 YYYY-MM-DD，不能是未來`); return; }
     q.note = t; q.ref = p.ref; q.checked = p.checked; q.basis = p.basis; if (from) q.src = from; else delete q.src; delete q.nosrc; done++; touched++;
@@ -82,6 +88,13 @@ if (WRITE && !errs.length) for (const [pid, f, paper] of pending) {
   fs.writeFileSync(f, head + 'window.APP_EXAM_PAPERS = window.APP_EXAM_PAPERS || {};\n' +
     `window.APP_EXAM_PAPERS['${pid}'] = ` + JSON.stringify(paper, null, 1) + ';\n', 'utf8');
   papers++;
+}
+if (WRITE && !errs.length) {
+  const R = path.join(ROOT, 'tools/exp-rejudge.json');
+  let m = {}; try { m = JSON.parse(fs.readFileSync(R, 'utf8')); } catch {}
+  let gone = 0;
+  patch.forEach(p => { if ((m[p.pid] || []).includes(p.n)) { m[p.pid] = m[p.pid].filter(n => n !== p.n); if (!m[p.pid].length) delete m[p.pid]; gone++; } });
+  if (gone) { fs.writeFileSync(R, '{\n' + Object.keys(m).map(k => `${JSON.stringify(k)}:${JSON.stringify(m[k])}`).join(',\n') + '\n}\n'); console.log(`重判名單拿掉 ${gone} 題`); }
 }
 warns.forEach(w => console.log('  ⚠ ' + w));
 if (errs.length) errs.slice(0, 20).forEach(e => console.log('  ✗ ' + e));

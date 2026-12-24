@@ -32,7 +32,7 @@ CLAUDE = os.environ.get('EXP_CLAUDE_BIN', SH + '/tools/claude-credit.sh'); MODEL
 LOG = os.environ.get('REVIEW_LOG', H + '/.claude/exp-review.log'); STOP = os.environ.get('REVIEW_STOP', H + '/.claude/exp-review.stop'); MEM_MIN = int(os.environ.get('MEM_MIN', '3600'))
 DOUBTS, HIST = 'tools/exp-review-doubts.json', 'tools/exp-review-log.jsonl'
 TG = SH + '/machines/claudebot500/tg-sessions/tg-send.sh'
-WAKE = SH + '/machines/claudebot500/tg-sessions/tg-wake-line.sh'; CHECK = ST + '/check.json'; EVERY = 40
+WAKE = SH + '/machines/claudebot500/tg-sessions/tg-wake-line.sh'; CHECK = ST + '/check.json'; EVERY = 40; MINPICK = 20   # 抽驗一份抽 40 題、不滿 40 全看；改動不到 20 題就併進下一份
 CAP, FROM, RESET = 90, datetime.datetime(2026, 12, 24, 17, 40), datetime.datetime(2026, 12, 25, 4, 0)   # 週額度：到 90% 收工、換週後不做（Tony 12/24 TG 5728），規則在 spent()
 KINDS = ('law', 'dispute', 'basis', 'damaged', 'defer'); BLANK_CHECK, BLANK_PICK = 300, 20   # 空白題每寫 300 題分層抽 20 題
 lk = threading.RLock(); GL = threading.Lock(); BLANK_N = 20; FAST = 'EXP_CLAUDE_BIN' in os.environ; MARKS = os.environ.get('REVIEW_MARKS')   # 後兩個給測試用
@@ -317,12 +317,27 @@ def fresh(text, src):
     b = re.sub(r'(?m)^📚.*$', '', text); yr = lambda x: re.fullmatch(r'(?:19|20)\d\d', x)
     al = [x for x in newnum('', b, src) if not yr(x)]
     return al, sorted({x for s in re.split(r'[。；\n]', b) if STUDY.search(s) for x in newnum('', s, src) if not yr(x)})
-GUESS = re.compile(r'(?:配合|依|由|照|按)(?:公布|官方)?(?:正解|答案)[^。；]{0,8}(?:推得|推定|反推|回推)')
+GUESS = re.compile(r'(?:配合|依|由|照|按|從)(?:公布|官方)?(?:的)?(?:正解|答案)[^。；]{0,8}(?:推得|推定|反推|回推|倒推|推回)|為(?:了)?(?:符合|配合)(?:公布|官方)?(?:的)?(?:正解|答案)')
+def nowexp(pids): return {(it['pid'], it['n']): it['exp'] for p in sorted(pids) for it in json.loads(run('node', 'tools/exp-review-dump.js', p).stdout or '[]')}
+def mergedoubt(old, db, gone, fixed, cur):
+    """存疑清單併新的（2026-12-25 夜檢）：同題以新的為準，gone／fixed 移出；重核過的卷（cur 有那卷）沒再報的舊存疑，
+    被指為錯的那句已經不在現文裡才移出，還在就留著——實測 68 題沒再報的，有好幾題是真的錯，不能因為這次沒報就當沒事。"""
+    new = {(y['pid'], y['n']) for y in db}; ck = {(x['pid'], x['n']): x for x in old if x.get('checked')}; ps = {p for p, _ in cur}; nz = lambda s: re.sub(r'\s', '', s or '')
+    def stay(x):
+        k = (x['pid'], x['n'])
+        if k in new or k in gone or k in fixed: return False
+        if x['pid'] not in ps or x.get('cat') == 'blank' or x.get('checked'): return True
+        w = nz(x.get('wrong')); return not w or w in nz(cur.get(k))
+    for y in db:                       # 手查過「找不到可靠出處」的標記不能被重核洗掉
+        o = ck.get((y['pid'], y['n']))
+        if o and o.get('cat') == y.get('cat'): y['checked'], y['checkedwhy'] = o['checked'], o.get('checkedwhy', '')
+    return [x for x in old if stay(x)] + db
 def verdict(f, src):
     """回 (套不套用, 不套用的原因)。"""
     j = f.get('judge') or []
     if len(j) != 2 or not all(x['old'] == 'err' and x['new'] == 'ok' for x in j): return False, ''
-    if GUESS.search(f.get('why') or ''): return False, '理由寫明是照正解湊出來的，沒有原文可對'   # 12/24 第 119 份：國營銀行貸款被說成免沖銷
+    if any(GUESS.search(w or '') for w in (f.get('why'), *(x.get('why') for x in j))): return False, '理由寫明是照正解湊出來的，沒有原文可對'   # 12/24 第 119 份：國營銀行貸款被說成免沖銷
+    if any(x.get('fit') for x in j): return False, '盲評：蓋住正解看，改稿的理由推不出結論'
     ss = [x.get('src', '') for x in j]
     if any(x not in ('law', 'calc', 'core') for x in ss): return False, '兩次盲評都說有錯，但要翻書或指引才能確定，沒有原文可對'
     nn = [] if ss == ['calc', 'calc'] else newnum(f['old'], f['exp'], src)
@@ -372,7 +387,7 @@ def review(pid):
                 f['judge'] = []
                 for r in (0, 1):
                     x = next(x for x in pt['js'][r] if x.get('k') == f['k']); of = f['flip'] ^ (r == 1)   # of：甲＝舊
-                    f['judge'].append({'old': x.get('jia' if of else 'yi', 'none'), 'new': x.get('yi' if of else 'jia', 'none'), 'src': x.get('src', ''), 'why': x.get('why', '')})
+                    f['judge'].append({'old': x.get('jia' if of else 'yi', 'none'), 'new': x.get('yi' if of else 'jia', 'none'), 'src': x.get('src', ''), 'why': x.get('why', ''), 'fit': x.get('fit') in ('both', 'yi' if of else 'jia')})
         for f in fnd:
             f['take'], w = verdict(f, by[f['k']]['block'] + (lw if cand else '')) if 'flip' in f else (False, '')
             if w: f['bad'] = w
@@ -581,7 +596,7 @@ def _apply(mode, recs):
             for c in (('tools/build-index.js', '--write'), *([('tools/build-pages.js', '--only', ','.join(live), '--write')] if live else []), ('test/test.js',)):
                 r = run('node', *c)
                 if r.returncode: back(c[0] + '：' + r.stdout + r.stderr); return []
-        d = jload(DOUBTS, []); d = [x for x in d if (x['pid'], x['n']) not in ({(y['pid'], y['n']) for y in db} | (gone if mode != 'review' else set()))] + db; jsave(DOUBTS, d)
+        jsave(DOUBTS, mergedoubt(jload(DOUBTS, []), db, gone if mode != 'review' else set(), {(r['pid'], f['n']) for r in recs for f in r['findings'] if f['take']} if mode == 'review' else set(), nowexp({r['pid'] for r in recs}) if mode == 'review' else {}))
         with open(HIST, 'a', encoding='utf-8') as h:
           for rec in recs:
             fs = rec.get('findings', rec.get('rows')); ch = [f"{rec['pid']}#{f['n']}" if mode == 'review' else f"{f['p']['pid']}#{f['p']['n']}" for f in fs if f['take']]
@@ -619,13 +634,14 @@ def strat(xs):
     for v in g.values(): o += random.sample(v, min(len(v), max(2, round(BLANK_PICK * len(v) / len(xs)))))
     return o
 taken = lambda pool: sum(sum(bool(x['take']) for x in (jload(f'{ST}/{m}/{k}.json') or {}).get('rows', [])) for m, k in pool)
-def mkcheck(pool):
+def mkcheck(pool, seen=(), k=EVERY):
     """這 40 份的改動隨機抽 40 題，連原文寫成 check/NN.txt，叫醒本線逐題對。"""
     c = jload(CHECK) or {'list': []}; i = len(c['list']) + 1; L = _law(); xs = []
     for mode, key in pool:
         r = jload(f'{ST}/{mode}/{key}.json') or {}
-        xs += [(mode, r['pid'] if mode == 'review' else x['p']['pid'], x) for x in r.get('findings', r.get('rows', [])) if x['take']]
-    all_ = len(xs); xs = strat(xs) if pool and all(m == 'blank' for m, _ in pool) else random.sample(xs, min(EVERY, all_)); out = [f'抽驗第 {i} 份：{len(pool)} 份共改 {all_} 題，抽 {len(xs)} 題。逐題對原文，錯 2 題以上 → check bad。']; its = []
+        xs += [(mode, r['pid'] if mode == 'review' else x['p']['pid'], x) for x in r.get('findings', r.get('rows', [])) if x['take'] and f"{r['pid'] if mode == 'review' else x['p']['pid']}#{x.get('n') or x['p']['n']}" not in seen]
+    if seen and not xs: return print('那批卷的改動已經全部看過，沒有可以加抽的')
+    all_ = len(xs); xs = strat(xs) if not seen and pool and all(m == 'blank' for m, _ in pool) else random.sample(xs, min(k, all_)); out = [f'抽驗第 {i} 份：{len(pool)} 份共改 {all_} 題，抽 {len(xs)} 題。逐題對原文，錯 1 題而且佔 5% 以上 → 改好再加抽 20 題（check more N）；錯 2 題以上 → check bad。']; its = []
     for mode, pid, x in xs:
         n = x.get('n') or x['p']['n']; its.append(f'{pid}#{n}'); jsave(f'{ST}/tmp-items.json', [{'pid': pid, 'n': n}])
         d = json.loads(run('node', 'tools/exp-review-dump.js', '--items', f'{ST}/tmp-items.json').stdout)[0]
@@ -636,6 +652,17 @@ def mkcheck(pool):
     p = f'{ST}/check/{i:03d}.txt'; os.makedirs(ST + '/check', exist_ok=True); open(p, 'w', encoding='utf-8').write('\n'.join(out))
     c['list'].append({'id': i, 'at': now(), 'status': 'open', 'papers': [f'{m}/{k}' for m, k in pool], 'changed': all_, 'items': its, 'file': p}); jsave(CHECK, c); log(f'抽驗第 {i} 份：{all_} 題抽 {len(xs)} → {p}')
     if not FAST: run('bash', WAKE, 'kaohero', '--say', f'【exp-review 抽驗第 {i} 份】讀 {p}，逐題對原文；全對或錯 1 題（改好它）→ python3 tools/exp-review.py check ok {i} "備註"；錯 2 題以上 → check bad {i} "pid#n …"（會停下整批，再收緊做法、那 40 份整批重核）。有 2 份沒簽批次就不開新卷。')
+def handadd(items):
+    """手改（tools/hand-fix.py）的題也要有人抽驗：累計滿 40 題就開一份，全部看。回還沒開單的題數。"""
+    c = jload(CHECK) or {'list': []}; h = c.get('hand', []); h += [x for x in items if x not in h]; c['hand'] = [] if len(h) >= EVERY else h; jsave(CHECK, c)
+    if len(h) < EVERY: return len(h)
+    i = len(c['list']) + 1; p = f'{ST}/check/{i:03d}.txt'; os.makedirs(ST + '/check', exist_ok=True); L = _law(); out = [f'抽驗第 {i} 份：手改 {len(h)} 題，全部看。逐題重開出處，核對那句話真的寫在那裡、官方答案沒抄錯。']
+    jsave(f'{ST}/tmp-items.json', [{'pid': x.split('#')[0], 'n': int(x.split('#')[1])} for x in h]); now_ = json.loads(run('node', '-e', 'const L=require("./tools/bank-lib.js"),I=JSON.parse(require("fs").readFileSync(process.argv[1]));console.log(JSON.stringify(I.map(x=>L.get(x.pid).b[x.n])))', f'{ST}/tmp-items.json').stdout)
+    for x, d, q in zip(h, json.loads(run('node', 'tools/exp-review-dump.js', '--items', f'{ST}/tmp-items.json').stdout), now_):
+        t = q.get('exp') or q.get('note') or '（已撤回）'
+        with _LK: ks = L[0].cited(d['block'] + '\n' + t + '\n' + '；'.join(q.get('ref') or []), L[1])
+        out.append(f'\n===== {x} {"詳解" if q.get("exp") else "勘誤"}\n{d["block"]}\n正解={d["ans"]}\n{t}\n依據：{"；".join(q.get("ref") or [])} {q.get("src", "")}\n' + ''.join(f'〔{a} {b}〕{L[1][a]["arts"].get(b, "查無此條")[:900]}\n' for a, b in dict.fromkeys(ks) if a in L[1]))
+    open(p, 'w', encoding='utf-8').write('\n'.join(out)); c = jload(CHECK); c['list'].append({'id': i, 'at': now(), 'status': 'open', 'papers': ['hand'], 'changed': len(h), 'items': h, 'file': p}); jsave(CHECK, c); print(f'手改滿 {len(h)} 題，開了抽驗第 {i} 份 → {p}'); return 0
 def check(a):
     c = jload(CHECK) or {'list': []}
     if not a:
@@ -643,7 +670,9 @@ def check(a):
         return
     if a[0] == 'open':            # 還沒湊滿的先開單
         p = c.get('pool', []); c['pool'] = []; jsave(CHECK, c); return mkcheck(p) if p else print('沒有要開的')
-    if a[0] not in ('ok', 'bad') or len(a) < 3: sys.exit('用法：check open｜check ok|bad N "備註"')
+    if a[0] == 'more' and len(a) == 2:   # 錯誤率達 5% 又還有沒抽到的：同一批卷再抽 20 題
+        x = next(x for x in c['list'] if x['id'] == int(a[1])); return mkcheck([p.split('/', 1) for p in x['papers']], set(x['items']), 20)
+    if a[0] not in ('ok', 'bad') or len(a) < 3: sys.exit('用法：check open｜check more N（加抽 20 題）｜check ok|bad N "備註"')
     x = next(x for x in c['list'] if x['id'] == int(a[1])); x.update(status=a[0], note=' '.join(a[2:]), signed=now()); jsave(CHECK, c); log(f'抽驗第 {x["id"]} 份 {a[0]}：{x["note"]}')
     if a[0] == 'bad': open(STOP, 'w').close(); print('整批已叫停；重核這些卷：', ' '.join(x['papers']))
 def stat(mode):
@@ -745,7 +774,7 @@ def main():
                 fs = rec.get('findings', rec.get('rows')); log(f'{key} {rec["n"]} 題 報 {len(fs)} 取 {sum(x["take"] for x in fs)} ${rec["use"]["cost"]:.2f} {rec["wall"] / 60:.1f} 分' + ('' if set(rec['use'].get('models') or {}) <= {MODEL} else '，實際模型 ' + '、'.join(rec['use']['models'])))
                 if a.apply or FAST:
                     with al:
-                        c = jload(CHECK) or {'list': []}; c.setdefault('pool', []).append([a.mode, key]); full = c['pool'] if (taken(c['pool']) >= BLANK_CHECK if a.mode == 'blank' else len(c['pool']) >= EVERY) else []
+                        c = jload(CHECK) or {'list': []}; c.setdefault('pool', []).append([a.mode, key]); full = c['pool'] if (taken(c['pool']) >= BLANK_CHECK if a.mode == 'blank' else len(c['pool']) >= EVERY and taken(c['pool']) >= MINPICK) else []
                         if full: c['pool'] = []
                         jsave(CHECK, c)
                         if full: mkcheck(full)

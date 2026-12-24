@@ -85,6 +85,13 @@ f = lambda new, s='law': {'old': '保存 10 年', 'exp': new, 'judge': [{'old': 
 ok(m.verdict(f('至少保存 7 年'), '病歷應至少保存七年')[0], '條文是中文數字也要認得'); ok(not m.verdict(f('保存 8 年'), '病歷應至少保存七年')[0], '原文沒有的新數字不能套用')
 ok(m.verdict(f('抑制 5-HT 與 COX2 受體'), '')[0], '名稱裡的數字不算新數字'); ok([m.cn(x) for x in (10, 15, 105, 120, 1030)] == ['十', '十五', '一百零五', '一百二十', '一千零三十'], '中文數字')
 gw = lambda w: m.verdict({**f('②④免沖銷'), 'why': w}, '')[0]; ok(not gw('③④的區分是依原則並配合正解項數推得，未取得逐項列舉的原文'), '照正解湊出來的理由不能套用'); ok(gw('由一般原則推得通則，與正解無關'), '正常理由照樣套用')
+gj = lambda i, **e: (lambda x: (x['judge'][i].update(e), m.verdict(x, '')[0])[1])({**f('②④免沖銷'), 'judge': [{'old': 'err', 'new': 'ok', 'src': 'law'} for _ in 'ab']})
+ok(gj(0) and not gj(1, fit=True) and not gj(1, why='新版的分類是為了符合正解才這樣列'), '盲評說改稿是倒著湊的（fit 或理由寫明）也不能套用')
+# 存疑清單合併：重核完的卷要清掉同題舊存疑；錯句還在現文裡的留著；手查標記不能被洗掉
+D0 = [dict(pid='a', n=1, cat='法條', wrong='舊 句'), dict(pid='a', n=2, cat='法條', wrong='還在的句'), dict(pid='a', n=3, cat='正解存疑', wrong='', checked='2026-12-25', checkedwhy='查過'), dict(pid='b', n=1, cat='法條', wrong='舊句'), dict(pid='a', n=5, cat='出處', wrong='沒了'), dict(pid='a', n=6, cat='出處', wrong='還在')]
+md = m.mergedoubt(json.loads(json.dumps(D0)), [dict(pid='a', n=1, cat='出處', wrong='新報'), dict(pid='a', n=3, cat='正解存疑', wrong='')], set(), {('a', 6)}, {('a', 1): '舊句', ('a', 2): '這裡有還在的句', ('a', 5): 'x', ('a', 6): '還在'}); mk = {(x['pid'], x['n']): x for x in md}
+ok(sorted(mk) == [('a', 1), ('a', 2), ('a', 3), ('b', 1)] and len(md) == 4 and mk['a', 1]['wrong'] == '新報' and mk['a', 3].get('checked') == '2026-12-25', f'存疑合併：{md}')
+ok([x['n'] for x in m.mergedoubt([dict(pid='a', n=1, wrong='x'), dict(pid='a', n=2, wrong='')], [], {('a', 1)}, set(), {})] == [2], '不是重核（上網查證、空白題）只移出處理掉的')
 ok(m.inpage('… 5-FU, (dose) 425 mg/m2 [1] per day for adults', '5-FU (dose) 425 mg/m2 per day') and not m.inpage('The half-life of the drug is 19 days in most adults', 'The half-life of the drug is 14 hours in children'), '原文比對')
 # 只寫法規名、名稱寫錯的也要附條文（12/23 夜檢 X4：藥師法規題就是這樣漏掉的）
 lw = m.laws([('擬訂會議多久召開一次？ | 每季一次', '✅ (C) x\n📚 出處：全民健康保險藥物給付項目及支付標準共同擬訂會議設置辦法，藥事法規')])
@@ -118,6 +125,9 @@ ok(fz('研究顯示約低 10 dB', '題目寫 10 dB') == ([], []) and fz('正常�
 ok(fz('水溫 11 度以上。研究方向一致。') == (['11'], []), '不在研究句的新數字只附給審題確認，不退回')
 m.mkcheck([['review', P]]); m.mkcheck([['review', 'pha-115-2-ph2']]); ok('（補一句）' in open(m.jload(m.CHECK)['list'][0]['file']).read() and '抽驗' in m.hold(), '兩份沒簽要擋')
 m.check(['ok', '1', 'x'])
+n0 = len(m.jload(m.CHECK)['list']); hs = [f'pha-115-2-ph1#{i}' for i in range(1, 42)]; ok(m.handadd(hs[:39]) == 39 and m.handadd(hs[:39]) == 39 and len(m.jload(m.CHECK)['list']) == n0, '手改不滿 40 題不開單、同題不重複算')
+ok(m.handadd(hs[39:]) == 0, '滿 40 題要開單'); c = m.jload(m.CHECK); ok(c['hand'] == [] and c['list'][-1]['items'] == hs and '===== pha-115-2-ph1#41 詳解' in open(c['list'][-1]['file']).read(), '手改抽驗單要全部列出')
+m.check(['more', '1']); ok(len(m.jload(m.CHECK)['list']) == n0 + 1, '全部看過的那批沒有可以加抽的，不開空單'); m.check(['ok', str(n0 + 1), 'x'])
 xs = [('blank', 'k', {'waskind': k, 'way': w}, 0) for k, w, c in (('dispute', 'exp', 200), ('basis', 'exp', 90), ('law', 'exp', 8), ('dispute', 'note', 2)) for _ in range(c)]
 c = m.collections.Counter((x[2]['waskind'], x[2]['way']) for x in m.strat(xs)); ok(len(c) == 4 and min(c.values()) >= 2 and 18 <= sum(c.values()) <= 26, f'空白題抽驗要分層：{c}')
 # 5b. 寫進題庫的順序與還原：假的 git／node，在暫存目錄裡跑
