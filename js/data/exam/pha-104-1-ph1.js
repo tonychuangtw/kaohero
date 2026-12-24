@@ -729,13 +729,13 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "q": "下列何者為下圖化合物的主要作用標的？",
    "o": [
     "Cannabinoid receptor",
-    "GABAA receptor",
-    "GABAB receptor",
+    "GABA-A receptor",
+    "GABA-B receptor",
     "Melatonin receptor"
    ],
    "a": 3,
    "fig": "img/q/104020_312_11_51.webp",
-   "exp": "✅ (D) 圖中為 ramelteon：indano 環與 dihydrobenzofuran 並合，側鏈為 ethyl-propionamide，即以剛性雙環模擬褪黑激素的 5-methoxy 與 N-acetyl 兩個藥效基。它是 MT1／MT2 褪黑激素受體的選擇性致效劑，作用於視交叉上核調節睡眠週期，用於失眠（入睡困難型）。\n❌ (A) 大麻素受體配基（如 dronabinol）需有 dibenzopyran 與長烷基鏈、酚性 OH，本結構皆無。\n❌ (B) 作用於 GABAA 的鎮靜劑為 benzodiazepine 或 Z-drug（zolpidem 等），需 1,4-benzodiazepine 或 imidazopyridine 骨架；ramelteon 不與 GABAA 結合，故無依賴性與肌鬆作用。\n❌ (C) GABAB 致效劑為 baclofen 類 β-氯苯基-GABA 結構，需游離胺與羧酸，本圖為醯胺無羧酸。\n📚 出處：Foye's Medicinal Chemistry, Sedative-Hypnotics — Melatonin Receptor Agonists（ramelteon 構效關係）"
+   "exp": "✅ (D) 圖中為 ramelteon：indano 環與 dihydrobenzofuran 並合，側鏈為 ethyl-propionamide，即以剛性雙環模擬褪黑激素的 5-methoxy 與 N-acetyl 兩個藥效基。它是 MT1／MT2 褪黑激素受體的選擇性致效劑，作用於視交叉上核調節睡眠週期，用於失眠（入睡困難型）。\n❌ (A) 大麻素受體配基（如 dronabinol）需有 dibenzopyran 與長烷基鏈、酚性 OH，本結構皆無。\n❌ (B) 作用於 GABA-A 的鎮靜劑為 benzodiazepine 或 Z-drug（zolpidem 等），需 1,4-benzodiazepine 或 imidazopyridine 骨架；ramelteon 不與 GABA-A 結合，故無依賴性與肌鬆作用。\n❌ (C) GABA-B 致效劑為 baclofen 類 β-氯苯基-GABA 結構，需游離胺與羧酸，本圖為醯胺無羧酸。\n📚 出處：Foye's Medicinal Chemistry, Sedative-Hypnotics — Melatonin Receptor Agonists（ramelteon 構效關係）"
   },
   {
    "n": 52,

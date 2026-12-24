@@ -532,7 +532,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "type": "single",
    "q": "下列有關benzodiazepine之敘述，何者正確？",
    "o": [
-    "增加GABAA接受器氯離子通道開啟的時間（duration）",
+    "增加GABA-A接受器氯離子通道開啟的時間（duration）",
     "半衰期較短的benzodiazepine較不易產生藥物依賴性",
     "長期使用會造成耐藥性（tolerance），與benzodiazepine受體數量降低（down regulation）有關",
     "flurazepam是benzodiazepine受體拮抗劑，能快速地反轉benzodiazepine藥物的作用"
@@ -773,7 +773,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列那一藥物不是作用在GABAA受體？",
+   "q": "下列那一藥物不是作用在GABA-A受體？",
    "o": [
     "ramelteon",
     "zolpidem",

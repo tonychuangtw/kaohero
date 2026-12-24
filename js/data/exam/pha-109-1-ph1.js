@@ -502,8 +502,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    "o": [
     "皆可產生有活性的代謝物",
     "皆可以通過血腦屏障（blood brain barrier, BBB），也可以分泌到乳汁",
-    "皆可以和GABAB受體結合",
-    "皆可以和GABAA受體結合"
+    "皆可以和GABA-B受體結合",
+    "皆可以和GABA-A受體結合"
    ],
    "a": 1,
    "exp": "✅ (B) 鎮靜安眠藥必須通過血腦障壁才能發揮中樞作用，且多為脂溶性小分子，也會分泌至乳汁，哺乳婦使用須留意。\n❌ (A) 並非皆有活性代謝物（如 lorazepam、oxazepam 直接接合排除）。\n❌ (C) 苯二氮平類作用於 GABA_A 受體，不是 GABA_B。\n❌ (D) 並非全部：ramelteon 作用於褪黑激素受體、suvorexant 作用於食慾素受體。\n📚 出處：Katzung，鎮靜安眠藥章"

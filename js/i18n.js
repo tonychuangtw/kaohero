@@ -102,7 +102,6 @@
     '無限刷題': 'Endless drilling',
     '依科目隨機出題，答完立刻看答案與詳解': 'Random questions by subject, with the answer and explanation right after each one',
     '錯題本': 'Wrong-answer book',
-    '答錯自動收錄，答對一次自動移除': 'Missed questions go in automatically and leave once you get them right',
     '弱點統計': 'Weak-spot stats',
     '依科目與年份看正確率，先補最弱的那一塊': 'Accuracy by subject and year, so you patch the weakest part first',
     '答案覆蓋率 100%': '100% answer coverage',
@@ -146,6 +145,14 @@
     '（本題詳解尚未撰寫，會分批補上。）': '(The explanation for this question is not written yet; they are being added in batches.)',
     '答錯的題目已自動加入錯題本。': 'This question has been added to your wrong-answer book.',
     '下一題 →': 'Next →',
+    '錯題自動進錯題本，隔幾天再考，第三次答對才移除；弱點統計依科目與年份排序，讓你把時間花在最弱的那一塊。':
+      'Wrong answers are filed automatically, come back a few days later, and leave after the third correct answer. Weak-spot stats rank by subject and year, so your time goes to the weakest part.',
+    '作答次數': 'Answers given',
+    '　｜作答 ': ' \u00b7 answered ',
+    ' 次，正確率 ': ' times, accuracy ',
+    ' 次　正確率 ': ' times · accuracy ',
+    ' 次': ' times',
+    '你練過的科目': 'Subjects you have practised',
     '跳過這一題': 'Skip this question',
     '看結果': 'See results',
     '結束並看成績': 'Finish and see score',
@@ -156,8 +163,6 @@
     /* --- 錯題本、統計 --- */
     '錯題複習': 'Wrong-answer review',
     '錯題本是空的。': 'Your wrong-answer book is empty.',
-    '目前沒有錯題。答錯的題目會自動收進這裡，答對一次之後就會移除。':
-      'No missed questions right now. Anything you get wrong lands here and leaves once you answer it correctly.',
     '這個範圍目前沒有錯題。': 'No missed questions in this range.',
     '清空錯題本': 'Clear wrong-answer book',
     '確定要清空錯題本嗎？此動作無法復原。': 'Clear the whole wrong-answer book? This cannot be undone.',
@@ -181,8 +186,8 @@
     '不要從第一年開始按順序做。先挑最近一次的整卷測驗做完，看正確率落在哪裡、哪一科最弱，再決定時間怎麼分配。這一步花兩小時，可以省掉之後幾十小時的亂讀。':
       'Do not start at the oldest year and work forward. Sit the most recent full paper, see where your accuracy lands and which subject is weakest, then decide how to spend your time. Two hours here saves dozens of hours of aimless reading later.',
     '三、用錯題本，而不是重做整卷': '3. Use the wrong-answer book instead of redoing whole papers',
-    '考古題的價值不在「做過」，而在「錯過的有沒有補起來」。本站答錯的題目會自動進錯題本，答對一次才移除；複習時優先清錯題本，比重做整卷有效率得多。':
-      'The value of past papers is not in having done them but in whether the misses got fixed. Anything you answer wrongly is filed automatically and only leaves once you get it right; clearing that book first is far more efficient than redoing the whole paper.',
+    '考古題的價值不在「做過」，而在「錯過的有沒有補起來」。本站答錯的題目會自動進錯題本：答對一次隔 3 天再考、再答對隔 7 天，第三次答對才移除；複習時優先清錯題本，比重做整卷有效率得多。':
+      'The value of past papers is not in having done them but in whether the misses got fixed. Anything you answer wrongly is filed automatically: get it right and it returns in 3 days, then in 7, and the third correct answer removes it. Clearing that book first is far more efficient than redoing the whole paper.',
     '四、看詳解要看到「為什麼別的選項不對」': '4. Read the explanation for why the other options are wrong',
     '只記正解，換個問法就會錯。本站的詳解一律寫成「正解為什麼對 → 其他三個選項各錯在哪 → 出處」，把四個選項都吃透，等於一題當四題用。':
       'Memorise only the right answer and you will miss the same point when it is asked differently. Every explanation here is written as: why the correct option is right → what is wrong with each of the other three → the source. Digest all four options and one question does the work of four.',
@@ -314,8 +319,8 @@
     /* --- 付費方案與帳戶（2026-09-21） --- */
     '付費方案': 'Plans',
     '我的帳戶': 'My account',
-    '題目、標準答案、逐題詳解、刷題、錯題本與弱點統計永遠免費，不會放進任何方案裡。付費買的是幫你省時間的三件事：錯題匯出（PDF／Anki）、每日的間隔重複複習排程、模考後的弱點診斷與補弱題單。':
-      'Questions, official answers, every explanation, drilling, the wrong-answer book and the weakness stats are free forever and are not part of any plan. What you pay for are three things that save you time: exporting your wrong answers (PDF / Anki), the daily spaced-repetition schedule, and the post-mock diagnosis with its follow-up practice set.',
+    '題目、標準答案、逐題詳解、刷題、錯題本與弱點統計永遠免費，不會放進任何方案裡。付費買的是幫你省時間的三件事：錯題匯出（PDF／Anki）、每日的間隔重複複習排程、模考後的補弱題單（弱點診斷本身免費）。':
+      'Questions, official answers, every explanation, drilling, the wrong-answer book and the weakness stats are free forever and are not part of any plan. What you pay for are three things that save you time: exporting your wrong answers (PDF / Anki), the daily spaced-repetition schedule, and the follow-up practice set after a mock (the weak-spot diagnosis itself is free).',
     '目前全部免費': 'Everything is free right now',
     '付費功能還在試營運，現在每個人都能直接用，不必付款。下面的方案與價格先公開讓你知道未來會怎麼收費。':
       'The paid features are in trial: everyone can use them right now at no cost. The plans below are published so you know what pricing will look like later.',
@@ -569,8 +574,8 @@
     '本站使用 Microsoft Clarity 記錄匿名的點擊、捲動等操作行為以改善網站，詳見 ': 'This site uses Microsoft Clarity to record anonymous interaction data such as clicks and scrolling, to help us improve the site. See ',
     'Microsoft 隱私權聲明': 'Microsoft Privacy Statement',
     '。登入信箱、付款與後台頁面不在記錄範圍，輸入欄位的文字一律遮蔽。': '. Sign-in, payment and admin pages are excluded, and text typed into input fields is always masked.',
-    '作答紀錄、錯題本與統計都存在你這台裝置的瀏覽器裡，不會上傳；換裝置或清除瀏覽器資料就會不見。':
-      'Your answers, wrong-answer book and statistics live in this device’s browser and are never uploaded. Switch device or clear your browser data and they are gone.',
+    '不登入時，作答紀錄、錯題本與統計只存在你這台裝置的瀏覽器裡，不會上傳，換裝置或清除瀏覽器資料就會不見。登入之後會同步到雲端，換裝置可以接續。':
+      'Without signing in, your answers, wrong-answer book and statistics live only in this device’s browser and are not uploaded; switch device or clear your browser data and they are gone. Sign in and they sync to the cloud, so you can carry on from another device.',
     '常見問題': 'FAQ',
     'Q：要收費嗎？': 'Q: Does it cost anything?',
     'A：題目與詳解永久免費，也沒有廣告。': 'A: Questions and explanations are free forever, and there is no advertising.',
@@ -609,12 +614,9 @@
     ' 年': '',
     '　標準答案：': '　Official answer: ',
     '　｜✍ 詳解 ': '　| ✍ explained ',
-    '　｜已作答 ': '　| answered ',
-    ' 題，正確率 ': ' Qs, accuracy ',
     '作答 ': 'Answered ',
     ' 題，答對 ': ' Qs, correct ',
     ' 題，答錯 ': ' Qs, wrong ',
-    ' 題。答對一次就會自動移除。': ' Qs. Each leaves once you answer it correctly.',
     '你選 ': 'You chose ',
     '　正解 ': '　correct ',
     '（本卷共 ': '(this paper has ',

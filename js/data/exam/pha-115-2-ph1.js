@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物中，何者為 GABAB 受體致效劑，可口服作為肌肉鬆弛劑？",
+   "q": "下列藥物中，何者為 GABA-B 受體致效劑，可口服作為肌肉鬆弛劑？",
    "o": [
     "diazepam",
     "baclofen",
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
    "q": "下列何者是 zolpidem 的藥理作用機制？",
    "o": [
     "作用於 benzodiazepine 結合位置",
-    "抑制 GABAA-氯離子通道",
+    "抑制 GABA-A-氯離子通道",
     "活化 melatonin 受體",
     "抑制 serotonin 受體"
    ],
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
    "type": "single",
    "q": "下列有關抗癲癇藥物的敘述，何者正確？",
    "o": [
-    "felbamate 具有阻斷 GABAA 型受體之功能",
+    "felbamate 具有阻斷 GABA-A 型受體之功能",
     "oxcarbazepine 的體內半衰期較 carbamazepine 長",
     "孕婦服用 phenytoin，其胎兒常有 vitamin K-dependent 凝血因子減少的現象",
     "tiagabine 具有促進神經元或神經膠細胞 GABA 再回收的作用"

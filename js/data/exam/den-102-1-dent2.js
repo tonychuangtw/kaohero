@@ -995,7 +995,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent2'] = {
    "type": "single",
    "q": "有關diazepam的敘述，下列何者錯誤？",
    "o": [
-    "會增加GABAA-Cl離子通道打開之頻率",
+    "會增加GABA-A-Cl離子通道打開之頻率",
     "和barbitureates比較，有較大的therapeutic index",
     "不可用來治療因中樞系統引起之骨骼肌之痙攣",
     "每次給藥不可超過4個月"

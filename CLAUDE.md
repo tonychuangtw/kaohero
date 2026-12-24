@@ -564,6 +564,8 @@ console.log(e.id, p.qs.map(w.KHDiag.topicOf).filter(Boolean).slice(0,5).join(' |
 
 ## 其他
 
+- **整卷作答／付費方案頁**：改 `viewPaper`、`render()`、`pay.js` 後跑 `node test/smoke-paper.mjs`（約 10 秒，可跟 smoke.mjs 同時跑）。裝置牆的目錄要寫絕對路徑，寫「.」會整面白、卻顯示 0 項溢出
+- **客服信箱**：service@kaohero.com，設在 `js/config.js` 的 `APP_SUPPORT`，收信轉寄由 seoaeo 線管
 - **Clarity**：站內換頁不重新載入，停錄與遮蔽要在換頁當下做；改 `js/clarity.js` 或 `render()` 、或新增會畫出暱稱／信箱／好友碼的元件後跑 `node test/clarity-leak.mjs`（約 30 秒，離開碼 1＝有漏）。遮蔽屬性要在插進畫面前加，提示框 toast 不寫個資（共用節點遮不了）
 - `exp-skip-drop.js` 會一起改 `tools/exp-skip-log.json`，提交時兩個檔都要 add
 - **改 js／css 要換版本號**：`node tools/asset-hash.js --write` 依內容雜湊改掉 index.html loader 與靜態頁外殼的 `?v=`（`--check` 只檢查，已接進 `test/test.js`）。別手改版本號

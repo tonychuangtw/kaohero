@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "type": "single",
    "q": "關於鎮靜安眠藥 zolpidem 的特性，下列何者正確？",
    "o": [
-    "藥理作用標的是 GABAA 受體",
+    "藥理作用標的是 GABA-A 受體",
     "解毒劑為 flurazepam",
     "會被氧化成具有活性代謝產物",
     "其代謝酵素是 aldehyde dehydrogenase"

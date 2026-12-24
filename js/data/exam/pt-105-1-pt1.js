@@ -414,12 +414,12 @@ window.APP_EXAM_PAPERS['pt-105-1-pt1'] = {
    "q": "重肌無力症（MyastheniaGravis）是一種免疫系統紊亂造成的疾病，主要發病原因跟下列那一種接受器受到破壞有直接的關係？",
    "o": [
     "血清素接受器（5-HT₁ receptor）",
-    "γ-氨基丁酸接受器（GABAA receptor）",
+    "γ-氨基丁酸接受器（GABA-A receptor）",
     "正腎上腺素α接受器（α receptor）",
     "菸鹼酸的乙醯膽鹼接受器（nicotinic cholinergic receptor）"
    ],
    "a": 3,
-   "exp": "✅ (D) 重肌無力症（Myasthenia Gravis）是自體抗體攻擊神經肌肉接合處的菸鹼酸乙醯膽鹼接受器，使其數目減少、訊號傳導下降，造成肌肉易疲勞無力。\n❌ (A) 5-HT1接受器與血清素路徑有關，非本病的標的。\n❌ (B) GABAA接受器屬中樞抑制性接受器，與重症肌無力無關。\n❌ (C) α腎上腺素性接受器與自律神經功能有關，非致病標的。\n📚 出處：Robbins Basic Pathology，神經肌肉接合處疾病（Myasthenia Gravis）"
+   "exp": "✅ (D) 重肌無力症（Myasthenia Gravis）是自體抗體攻擊神經肌肉接合處的菸鹼酸乙醯膽鹼接受器，使其數目減少、訊號傳導下降，造成肌肉易疲勞無力。\n❌ (A) 5-HT1接受器與血清素路徑有關，非本病的標的。\n❌ (B) GABA-A接受器屬中樞抑制性接受器，與重症肌無力無關。\n❌ (C) α腎上腺素性接受器與自律神經功能有關，非致病標的。\n📚 出處：Robbins Basic Pathology，神經肌肉接合處疾病（Myasthenia Gravis）"
   },
   {
    "n": 30,

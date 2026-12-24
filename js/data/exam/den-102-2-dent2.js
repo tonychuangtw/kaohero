@@ -1032,10 +1032,10 @@ window.APP_EXAM_PAPERS['den-102-2-dent2'] = {
    "type": "single",
    "q": "下列何者是diazepam的作用機制？",
    "o": [
-    "增加GABAA-Cl離子通道打開之時間",
-    "增加GABAB-Cl離子通道打開之時間",
-    "增加GABAA-Cl離子通道打開之頻率",
-    "增加GABAB-Cl離子通道打開之頻率"
+    "增加GABA-A-Cl離子通道打開之時間",
+    "增加GABA-B-Cl離子通道打開之時間",
+    "增加GABA-A-Cl離子通道打開之頻率",
+    "增加GABA-B-Cl離子通道打開之頻率"
    ],
    "a": 2,
    "exp": "✅ (C) Benzodiazepine 類增加 GABA-A 受體氯離子通道「開啟的頻率」；巴比妥類則是延長開啟的時間。\n❌ (A) 延長開啟時間是巴比妥類的機轉。\n❌ (B) GABA-B 是 G 蛋白偶合受體，不直接連氯離子通道。\n❌ (D) 同樣把受體類型搞錯。\n📚 出處：Yagiela, Pharmacology and Therapeutics for Dentistry，鎮靜安眠藥章節"

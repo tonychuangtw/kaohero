@@ -763,8 +763,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "type": "single",
    "q": "下列有關骨骼肌鬆弛劑作用機轉之敘述，何者錯誤？",
    "o": [
-    "diazepam 活化中樞神經之 GABAA receptor",
-    "baclofen 活化中樞神經之 GABAB receptor",
+    "diazepam 活化中樞神經之 GABA-A receptor",
+    "baclofen 活化中樞神經之 GABA-B receptor",
     "tizanidine 拮抗中樞神經之α2-adrenoceptor",
     "dantrolene 抑制骨骼肌細胞內之 ryanodine receptor channel"
    ],

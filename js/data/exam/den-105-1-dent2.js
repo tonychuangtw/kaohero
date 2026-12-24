@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
    "type": "single",
    "q": "下列何者是Zolpidem的藥理作用機制？",
    "o": [
-    "增加GABAA-Cl離子通道打開之時間",
+    "增加GABA-A-Cl離子通道打開之時間",
     "作用於苯多二氮平類（benzodiazepine）接受體",
     "作用於退黑激素接受體",
     "作用於血清胺（serotonin）接受體"

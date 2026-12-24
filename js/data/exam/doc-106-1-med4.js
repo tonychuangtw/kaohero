@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
    "o": [
     "抑制酒精代謝過程中的aldehyde dehydrogenase",
     "抑制酒精代謝過程中的alcohol dehydrogenase",
-    "抑制GABA type A receptors（GABAA）在alcohol ion channel activity的作用",
+    "抑制GABA type A receptors（GABA-A）在alcohol ion channel activity的作用",
     "抑制serotonin 5-HT₃ receptors在alcohol ion channel activity的作用"
    ],
    "a": 0,

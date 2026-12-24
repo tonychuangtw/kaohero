@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "q": "下列比較benzodiazepines和zolpidem之敘述，何者錯誤？",
    "o": [
     "benzodiazepines比zolpidem有較強的抗癲癇作用",
-    "benzodiazepines和zolpidem都作用在GABAA受體",
+    "benzodiazepines和zolpidem都作用在GABA-A受體",
     "benzodiazepines比zolpidem有較強的肌肉鬆弛作用",
     "benzodiazepines不會增加肝臟代謝酵素，zolpidem會增加肝臟代謝酵素"
    ],

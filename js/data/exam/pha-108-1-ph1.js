@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "阿寬和同學慶祝生日喝酒到不省人事，產生所謂的“blackouts”，此時高濃度酒精的主要作用機制為何？",
    "o": [
-    "抑制GABAA受體",
+    "抑制GABA-A受體",
     "活化5-HT受體",
     "抑制NMDA受體",
     "活化NMDA受體"

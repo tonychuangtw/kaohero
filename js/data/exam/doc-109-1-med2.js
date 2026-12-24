@@ -1003,7 +1003,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為GABAB受體的致效劑（agonist），主要作用於中樞神經系統，用於治療肌肉疼痛和痙攣？",
+   "q": "下列何者為GABA-B受體的致效劑（agonist），主要作用於中樞神經系統，用於治療肌肉疼痛和痙攣？",
    "o": [
     "dantrolene",
     "baclofen",

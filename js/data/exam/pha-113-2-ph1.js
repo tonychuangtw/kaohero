@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "o": [
     "給予disulfiram，可抑制代謝乙醛的aldehyde dehydrogenase的酵素活性",
     "給予naltrexone，可抑制opioid receptor",
-    "給予acamprosate，可抑制NMDA receptor及活化GABAA receptor",
+    "給予acamprosate，可抑制NMDA receptor及活化GABA-A receptor",
     "給予fomepizole，可抑制代謝乙醇的alcohol dehydrogenase酵素活性"
    ],
    "a": 3,
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "鎮靜安眠藥物benzodiazepine作用於GABAA受體，主要調控下列何種離子的通透性？",
+   "q": "鎮靜安眠藥物benzodiazepine作用於GABA-A受體，主要調控下列何種離子的通透性？",
    "o": [
     "鈣離子",
     "鈉離子",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何者結構類似GABA，選擇性作用在GABAB受體，而產生抗痙（antispastic）活性？",
+   "q": "下列何者結構類似GABA，選擇性作用在GABA-B受體，而產生抗痙（antispastic）活性？",
    "o": [
     "baclofen",
     "dantrolene",
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬內生性賀爾蒙代謝物，作用在GABAA受體，可治療產後憂鬱？",
+   "q": "下列何者屬內生性賀爾蒙代謝物，作用在GABA-A受體，可治療產後憂鬱？",
    "o": [
     "",
     "",
@@ -751,7 +751,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗癲癇藥之主要作用標的為GABAA受體？",
+   "q": "下列何種抗癲癇藥之主要作用標的為GABA-A受體？",
    "o": [
     "",
     "",

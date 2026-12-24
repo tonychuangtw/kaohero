@@ -21,6 +21,9 @@ window.APP_SPONSOR = {
   buymeacoffee: 'https://buymeacoffee.com/kaohero'
 };
 
+/* 客服中心頁的聯絡信箱：Cloudflare Email Routing 轉寄（2026-12-25 設，anki@ 同一套） */
+window.APP_SUPPORT = { email: 'service@kaohero.com' };
+
 window.KH_CONFIG = {
   API_BASE: 'https://api.kaohero.com',
   APP: 'kaohero',

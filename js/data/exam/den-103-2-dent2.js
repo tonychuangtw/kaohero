@@ -980,7 +980,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物可結合GABAA receptors，可異位性抑制（allosteric inhibition）GABA打開氯離子管道之作用，所以被稱為反轉性活化劑（inverse agonist）？",
+   "q": "下列何種藥物可結合GABA-A receptors，可異位性抑制（allosteric inhibition）GABA打開氯離子管道之作用，所以被稱為反轉性活化劑（inverse agonist）？",
    "o": [
     "β-carboline",
     "Zolpidem",

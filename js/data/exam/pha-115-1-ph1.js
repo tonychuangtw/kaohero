@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Flumazenil 對 GABAA 受體的苯二氮平（benzodiazepine）結合位具有高親和力，其臨床用途為何？",
+   "q": "Flumazenil 對 GABA-A 受體的苯二氮平（benzodiazepine）結合位具有高親和力，其臨床用途為何？",
    "o": [
     "可做為長效型抗焦慮藥",
     "可做為促進全身麻醉之麻醉誘導劑",

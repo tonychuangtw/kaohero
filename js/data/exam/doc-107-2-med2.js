@@ -811,7 +811,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物作用於GABAB receptor？",
+   "q": "下列何種藥物作用於GABA-B receptor？",
    "o": [
     "baclofen",
     "diazepam",
@@ -1040,7 +1040,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
     "抑制muscarine受體",
     "抑制dopamine受體",
     "抑制NMDA受體",
-    "抑制GABAA受體"
+    "抑制GABA-A受體"
    ],
    "a": 2,
    "exp": "✅ (C) memantine 是 NMDA 受體的非競爭性拮抗劑，減少麩胺酸過度活化造成的鈣內流與興奮毒性，用於中重度阿茲海默症（可與膽鹼酯酶抑制劑併用）。\n❌ (A) 抗蕈毒鹼藥物反而會惡化認知功能。\n❌ (B) 抑制多巴胺受體是抗精神病藥的機轉。\n❌ (D) 抑制 GABA-A 受體會誘發抽搐。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. Treatment of Degenerative Diseases of the CNS。"

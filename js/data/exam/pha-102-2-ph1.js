@@ -24,7 +24,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
     "NMDA受體是鈣離子和鈉離子",
     "Nicotinic acetylcholine受體是鈉離子",
     "AMPA受體是鈉離子",
-    "GABAB受體是氯離子"
+    "GABA-B受體是氯離子"
    ],
    "a": 3,
    "exp": "✅ (D) 本題選錯誤者。GABA_B 是 G 蛋白偶合受體，透過鉀與鈣通道作用；讓氯離子通過的是 GABA_A。\n❌ (A) NMDA 受體通道可通過鈣與鈉離子。\n❌ (B) 菸鹼型乙醯膽鹼受體是陽離子通道（主要為鈉）。\n❌ (C) AMPA 受體主要通過鈉離子。\n📚 出處：Katzung, Neurotransmitters"
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "type": "single",
    "q": "下列何者是Buspirone的藥理作用機轉？",
    "o": [
-    "增加GABAA-Cl離子通道打開之時間",
+    "增加GABA-A-Cl離子通道打開之時間",
     "作用在Serotonin受體",
     "作用在Melatonin受體",
     "作用在Benzodiazepine-1受體"
@@ -486,7 +486,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
     "Benzodiazepines類藥物較不易引起呼吸抑制的副作用",
     "Benzodiazepines類藥物較會縮短眼球快動型睡眠（Rapid eye movement）的期間",
     "Barbiturates類藥物較易誘導肝臟中的P450微粒體酶活性",
-    "Barbiturates類藥物會直接打開GABAA受體氯離子管道，但Benzodiazepines類藥物則否"
+    "Barbiturates類藥物會直接打開GABA-A受體氯離子管道，但Benzodiazepines類藥物則否"
    ],
    "a": 1,
    "exp": "✅ (B) 本題選錯誤者。苯二氮平類對快速動眼期的抑制程度「小於」巴比妥類。\n❌ (A) 它的呼吸抑制作用確實較輕，安全性較高。\n❌ (C) 巴比妥類是強效的肝酵素誘導劑。\n❌ (D) 巴比妥類在高濃度時可直接開啟氯離子通道，苯二氮平類則否。\n📚 出處：Katzung, Sedative-Hypnotic Drugs"

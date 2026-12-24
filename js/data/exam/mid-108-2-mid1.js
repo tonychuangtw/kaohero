@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['mid-108-2-mid1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "對於嚴重腦性麻痺或多發性硬化症病人，下列抗痙攣藥物何者作用於 GABAB 受體？",
+   "q": "對於嚴重腦性麻痺或多發性硬化症病人，下列抗痙攣藥物何者作用於 GABA-B 受體？",
    "o": [
     "diazepam",
     "baclofen",

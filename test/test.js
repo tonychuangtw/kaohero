@@ -222,6 +222,27 @@ EXAMS.forEach(e => {
   ok(r.status === 0, (r.stdout + r.stderr).trim() || 'home-stats.js --check 失敗');
 }
 
+// 版本說明是給考生看的，不寫內部過程（2026-12-25：線上出現「Tony 從三個提案選了 A」，是 Duet 逛站抓到的）
+{
+  require(path.join(ROOT, 'js/versions.js'));
+  const INNER = /Tony|提案|\/preview|後台|站長|夜檢|派工|codex|commit|worker/i;
+  window.APP_VERSIONS.forEach(v => v.items.forEach(t => ok(!INNER.test(t),
+    `versions.js ${v.v} 有寫給自己人看的字「${(t.match(INNER) || [''])[0]}」，改成考生看得懂的說法`)));
+}
+
+// 付費方案頁的科目選單：考試・等別｜科目 不能有兩個一樣（2026-12-25：光「國文」就 12 個）
+{
+  const src = fs.readFileSync(path.join(ROOT, 'js/app.js'), 'utf8');
+  ok(/optgroup/.test(fs.readFileSync(path.join(ROOT, 'js/pay.js'), 'utf8')) && /'｜' \+/.test(src), '付費方案頁的科目選單有帶考試名');
+  const exName = {}, seen = {};
+  CATS.forEach(c => c.exams.forEach(x => { exName[x.id] = x.name; }));
+  new Set(EXAMS.map(e => e.subj)).forEach(sid => {
+    const e = EXAMS.find(x => x.subj === sid);
+    const k = [exName[e.exam], e.label.split('　').slice(1, -1).join('・'), SUBJ[sid].name].join('|');
+    ok(!seen[k], `科目 ${sid} 跟 ${seen[k]} 在付費方案頁的選單上長得一樣（${k}）`); seen[k] = sid;
+  });
+}
+
 // index.html／app.js 載的 js、css 版號＝內容雜湊（2026-12-15 夜檢：手改常忘，使用者拿到舊快取）
 {
   const stale = require(path.join(ROOT, 'tools/asset-hash.js')).run(false);

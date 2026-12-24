@@ -737,7 +737,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "體內大部分的 GABAA 受體結構，共由幾個次單元（subunits）組成？",
+   "q": "體內大部分的 GABA-A 受體結構，共由幾個次單元（subunits）組成？",
    "o": [
     "3",
     "4",

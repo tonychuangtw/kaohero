@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "q": "Buspirone為新型抗焦慮藥物，其作用機轉為何？",
    "o": [
     "5-HT1A受體之部分致效劑",
-    "GABAA受體拮抗劑",
+    "GABA-A受體拮抗劑",
     "鈉離子通道抑制劑",
     "正腎上腺素/多巴胺再吸收抑制劑（norepinephrine-dopamine reuptake inhibitor）"
    ],
@@ -516,7 +516,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種藥物為典型GABAA受體的正向異位性調節者（positive allosteric modulator）？",
+   "q": "下列那一種藥物為典型GABA-A受體的正向異位性調節者（positive allosteric modulator）？",
    "o": [
     "Flumazenil",
     "Diazepam",

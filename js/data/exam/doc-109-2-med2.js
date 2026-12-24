@@ -1015,8 +1015,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "type": "single",
    "q": "Baclofen為中樞性肌肉鬆弛劑，下列何者為該藥物在中樞神經系統的作用機制？",
    "o": [
-    "活化GABAB受體",
-    "抑制GABAB受體",
+    "活化GABA-B受體",
+    "抑制GABA-B受體",
     "活化α₂-腎上腺素受體",
     "抑制α₂-腎上腺素受體"
    ],

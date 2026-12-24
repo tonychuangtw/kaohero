@@ -542,10 +542,10 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "type": "single",
    "q": "Baclofen臨床上可用於肌肉痙攣（spasm）的治療是基於何種作用機轉？",
    "o": [
-    "GABAA receptor agonist",
-    "GABAA receptor antagonist",
-    "GABAB receptor agonist",
-    "GABAB receptor antagonist"
+    "GABA-A receptor agonist",
+    "GABA-A receptor antagonist",
+    "GABA-B receptor agonist",
+    "GABA-B receptor antagonist"
    ],
    "a": 2,
    "exp": "✅ (C) baclofen 是 GABA_B 受體促效劑，作用於脊髓抑制單突觸與多突觸反射，減輕痙攣。\n❌ (A) GABA_A 受體促效是 benzodiazepines（如 diazepam）的機轉。\n❌ (B) GABA_A 拮抗會引起痙攣，方向相反。\n❌ (D) GABA_B 拮抗（如 CGP 系列）同樣不具肌肉鬆弛效果。\n📚 出處：Katzung，骨骼肌鬆弛劑章"

@@ -740,7 +740,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Baclofen是GABAB receptors的致效劑（agonist），其結構為：",
+   "q": "Baclofen是GABA-B receptors的致效劑（agonist），其結構為：",
    "o": [
     "",
     "",

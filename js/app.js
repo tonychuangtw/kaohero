@@ -352,7 +352,7 @@
     var eg = el('div', 'edge m-stagger');
     [['✍️', T('詳解是自己寫的'), T('不是抄來的懶人包。每題四個選項逐一說明，醫學題引教科書章節、法律題引法條與釋字，錯的選項也講清楚錯在哪一個字。'), T('已完成 ') + expQ.toLocaleString() + unitQ()],
      ['🆓', T('真的全部免費'), T('不擋題、不限次數、不用註冊，沒有「解鎖完整詳解」的按鈕。進度存在你自己的瀏覽器裡。'), T('無廣告・題目與詳解永久免費')],
-     ['🎯', T('錯的才值得再做'), T('錯題自動進錯題本，答對就移除；弱點統計依科目與年份排序，讓你把時間花在最弱的那一塊。'), T('整卷測驗＋無限刷題')]
+     ['🎯', T('錯的才值得再做'), T('錯題自動進錯題本，隔幾天再考，第三次答對才移除；弱點統計依科目與年份排序，讓你把時間花在最弱的那一塊。'), T('整卷測驗＋無限刷題')]
     ].forEach(function (x) {
       var d = el('div', 'e m-reveal');
       d.appendChild(el('i', null, x[0]));
@@ -449,7 +449,7 @@
     // 第三格改成「今日該複習」：錯題總數是靜態數字，看久了沒感覺；
     // 排程到期的題數才是「今天要動手做的事」（2026-09-21 加了間隔重複之後）。
     var dueN = dueList().length;
-    s3.appendChild(kpis([[t.n.toLocaleString(), T('已作答')],
+    s3.appendChild(kpis([[t.n.toLocaleString(), T('作答次數')],
       [t.n ? t.rate + '%' : '—', T('正確率')],
       [String(dueN || state.wrong.length), dueN ? T('今日該複習') : T('錯題待複習')]]));
     var br2 = el('div', 'btnrow'); br2.style.marginTop = '12px';
@@ -458,7 +458,8 @@
       br2.appendChild(btn(T('接續：') + dr.title + T('（第 ') + ((dr.i || 0) + 1) + T(' 題）'), '',
         function () { resumeAsked[dr.pid] = 'go'; }, '#/paper/' + dr.pid));
     } else if (state.last) {
-      br2.appendChild(btn(T('再做一次：') + state.last.label, 'o', null, '#/paper/' + state.last.id));
+      br2.appendChild(btn(T('再做一次：') + state.last.label, 'o',
+        function () { quiz = null; }, '#/paper/' + state.last.id));
     }
     br2.appendChild(dueN
       ? btn(T('今日複習（') + Math.min(dueN, DUE_BATCH) + T(' 題）'), 'o', null, '#/wrong')
@@ -568,7 +569,7 @@
         p.appendChild(item('📘', SUBJ[sid].name,
           list.length + T(' 卷 · ') + list.reduce(function (a, b) { return a + b.n; }, 0) + T(' 題　')
           + SUBJ[sid].note + (ex ? T('　｜✍ 詳解 ') + ex + unitQ() : '')
-          + (stat.n ? T('　｜已作答 ') + stat.n + T(' 題，正確率 ') + pct(stat.ok, stat.n) + '%' : ''),
+          + (stat.n ? T('　｜作答 ') + stat.n + T(' 次，正確率 ') + pct(stat.ok, stat.n) + '%' : ''),
           null, '#/subject/' + examId + '/' + sid));
       });
       s.appendChild(p); main.appendChild(s);
@@ -668,7 +669,7 @@
         ls.length + T(' 卷 · ') + sumQ(ls) + unitQ()
         + (SUBJ[sid].note ? T('　') + SUBJ[sid].note : '')
         + (sharedWith(SUBJ[sid].name, f.t.name) ? T('　｜各類科共用同一份試卷') : '')
-        + (stat.n ? T('　｜已作答 ') + stat.n + T(' 題，正確率 ') + pct(stat.ok, stat.n) + '%' : ''),
+        + (stat.n ? T('　｜作答 ') + stat.n + T(' 次，正確率 ') + pct(stat.ok, stat.n) + '%' : ''),
         null, '#/subject/' + examId + '/' + sid));
     });
     s.appendChild(p); main.appendChild(s);
@@ -886,6 +887,9 @@
   function viewSubject(main, examId, sid) {
     if (!SUBJ[sid]) return viewNotFound(main);
     var list = EXAMS.filter(function (e) { return e.exam === examId && e.subj === sid; });
+    // 新的在上面，同一年第二次排在第一次前面（2026-12-25）；sort 是穩定的，其餘維持原順序
+    var when = function (e) { var m = /^(\d+) 年(?:第(.)次)?/.exec(e.label) || []; return (+m[1] || 0) * 10 + '一二三'.indexOf(m[2] || '一'); };
+    list.sort(function (a, b) { return when(b) - when(a); });
     main.appendChild(el('h1', 'pg-h', SUBJ[sid].name));
     main.appendChild(el('p', 'lead', SUBJ[sid].note + T('　·　') + list.length + T(' 卷 ')
       + list.reduce(function (a, b) { return a + b.n; }, 0) + unitQ()));
@@ -913,7 +917,7 @@
       var st = state.stats[e.id];
       p.appendChild(item('📄', e.label,
         e.n + unitQ() + (e.exp ? T('　｜✍ 詳解 ') + e.exp + unitQ() : '')
-        + (st ? T('　｜已作答 ') + st.n + T(' 題，正確率 ') + pct(st.ok, st.n) + '%' : ''),
+        + (st ? T('　｜作答 ') + st.n + T(' 次，正確率 ') + pct(st.ok, st.n) + '%' : ''),
         null, '#/paper/' + e.id));
     });
     s.appendChild(p); main.appendChild(s);
@@ -1026,7 +1030,7 @@
     var c = el('div', 'panel'); c.style.padding = '16px';
     var meta = el('div', 'qmeta');
     meta.appendChild(el('span', null, (T('第 ') + (quiz.i + 1) + ' / ' + quiz.qs.length + unitQ())));
-    meta.appendChild(el('span', null, quiz.mode === 'paper' ? origQ(q.n) : m.title));
+    meta.appendChild(el('span', null, quiz.mode === 'paper' ? quiz.title + ' · ' + origQ(q.n) : m.title));
     c.appendChild(meta);
     // 題組短文（閱讀測驗、克漏字）：每一題都自帶一份，單看一題也讀得懂
     if (q.psg) {
@@ -1146,6 +1150,8 @@
       if (fb) window.Motion.feedback(fb, isRight(q, picked));
     }
     var row = el('div', 'btnrow'); row.style.marginTop = '12px';
+    // 不會的題可以先跳過，不必亂猜（猜錯會進錯題本）
+    if (picked == null) row.appendChild(btn(T('跳過這一題'), 'o', function () { vt(function () { quiz.i++; render(); }); }));
     row.appendChild(btn(T('結束並看成績'), 'o', function () { quiz.done = true; render(); }));
     main.appendChild(row);
   }
@@ -2027,13 +2033,20 @@
       var e = examOf(w.pid); if (!e) return;
       if (!practised[e.subj]) practised[e.subj] = 0;
     });
+    // 名稱前面帶考試與等別：光寫「國文」有 12 個，分不出是哪一科（2026-12-25）
+    var exName = {}, order = {}, k = 0;
+    CATS.forEach(function (c) { c.exams.forEach(function (x) { exName[x.id] = x.name; order[x.id] = k++; }); });
     var all = {};
-    EXAMS.forEach(function (e) { all[e.subj] = 1; });
-    var subjects = Object.keys(all).map(function (sid) {
-      return { sid: sid, name: (SUBJ[sid] && SUBJ[sid].name) || sid, n: practised[sid] || 0 };
-    }).sort(function (a, b) {
-      if (b.n !== a.n) return b.n - a.n;
-      return a.name < b.name ? -1 : 1;
+    EXAMS.forEach(function (e) {
+      if (all[e.subj]) return;
+      var lv = e.label.split('　').slice(1, -1).join('・'), ex = exName[e.exam] || e.exam;
+      if (lv === ex) lv = '';
+      all[e.subj] = { sid: e.subj, exam: ex, n: practised[e.subj] || 0, ord: order[e.exam],
+        name: ex + (lv ? '・' + lv : '') + '｜' + ((SUBJ[e.subj] && SUBJ[e.subj].name) || e.subj) };
+    });
+    // 練過的排最前面，其餘照題庫的考試順序
+    var subjects = Object.keys(all).map(function (sid) { return all[sid]; }).sort(function (a, b) {
+      return b.n - a.n || a.ord - b.ord || (a.sid < b.sid ? -1 : 1);
     });
     return {
       T: T, btn: btn, sectionHead: sectionHead, kpis: kpis, item: item, toast: toast,
@@ -2176,7 +2189,7 @@
     var t = totals();
     if (!t.n) { main.appendChild(el('p', 'lead', T('還沒有作答紀錄，先去刷幾題吧。')));
       main.appendChild(btn(T('去刷題'), '', null, '#/exams')); return; }
-    main.appendChild(kpis([[t.n.toLocaleString(), T('已作答')], [t.rate + '%', T('正確率')],
+    main.appendChild(kpis([[t.n.toLocaleString(), T('作答次數')], [t.rate + '%', T('正確率')],
       [String(state.wrong.length), T('錯題待複習')]]));
 
     var bySubj = {};
@@ -2191,7 +2204,7 @@
     Object.keys(bySubj).sort().forEach(function (sid) {
       var b = bySubj[sid];
       p1.appendChild(item('📘', SUBJ[sid] ? SUBJ[sid].name : sid,
-        T('作答 ') + b.n + T(' 題　正確率 ') + pct(b.ok, b.n) + '%', null));
+        T('作答 ') + b.n + T(' 次　正確率 ') + pct(b.ok, b.n) + '%', null));
     });
     s1.appendChild(p1); main.appendChild(s1);
 
@@ -2202,7 +2215,7 @@
     var s2 = el('section', 'sec');
     s2.appendChild(sectionHead(T('依卷別（正確率低的排前面）')));
     var p2 = el('div', 'panel');
-    rows.forEach(function (r) { p2.appendChild(item('📄', r.label, T('作答 ') + r.n + T(' 題　正確率 ') + r.r + '%', null)); });
+    rows.forEach(function (r) { p2.appendChild(item('📄', r.label, T('作答 ') + r.n + T(' 次　正確率 ') + r.r + '%', null)); });
     s2.appendChild(p2); main.appendChild(s2);
 
     var row = el('div', 'btnrow'); row.style.marginTop = '14px';
@@ -2239,7 +2252,7 @@
       ['h', T('二、先做一份近年考卷，當作健康檢查')],
       ['p', T('不要從第一年開始按順序做。先挑最近一次的整卷測驗做完，看正確率落在哪裡、哪一科最弱，再決定時間怎麼分配。這一步花兩小時，可以省掉之後幾十小時的亂讀。')],
       ['h', T('三、用錯題本，而不是重做整卷')],
-      ['p', T('考古題的價值不在「做過」，而在「錯過的有沒有補起來」。本站答錯的題目會自動進錯題本，答對一次才移除；複習時優先清錯題本，比重做整卷有效率得多。')],
+      ['p', T('考古題的價值不在「做過」，而在「錯過的有沒有補起來」。本站答錯的題目會自動進錯題本：答對一次隔 3 天再考、再答對隔 7 天，第三次答對才移除；複習時優先清錯題本，比重做整卷有效率得多。')],
       ['h', T('四、看詳解要看到「為什麼別的選項不對」')],
       ['p', T('只記正解，換個問法就會錯。本站的詳解一律寫成「正解為什麼對 → 其他三個選項各錯在哪 → 出處」，把四個選項都吃透，等於一題當四題用。')],
       ['h', T('五、遇到有疑問的題目，去查出處')],
@@ -2329,7 +2342,7 @@
       T('試題與標準答案取自考選部「考畢試題查詢平臺」公開之考畢試題與測驗式試題標準答案（政府資訊公開資料）。')
       + T('若標準答案有公布更正，本站以更正後的答案為準。站上的詳解與所有文案皆為本站自行撰寫。')));
     c.appendChild(el('h3', 'ph', T('資料存在哪裡')));
-    c.appendChild(el('p', null, T('作答紀錄、錯題本與統計都存在你這台裝置的瀏覽器裡，不會上傳；換裝置或清除瀏覽器資料就會不見。')));
+    c.appendChild(el('p', null, T('不登入時，作答紀錄、錯題本與統計只存在你這台裝置的瀏覽器裡，不會上傳，換裝置或清除瀏覽器資料就會不見。登入之後會同步到雲端，換裝置可以接續。')));
     var cl = el('p', 'muted', T('本站使用 Microsoft Clarity 記錄匿名的點擊、捲動等操作行為以改善網站，詳見 '));
     var cla = el('a', null, T('Microsoft 隱私權聲明'));
     cla.href = 'https://privacy.microsoft.com/privacystatement'; cla.target = '_blank'; cla.rel = 'noopener';
@@ -2361,7 +2374,7 @@
   }
 
   /* ============ 路由 ============ */
-  function render() {
+  function render(ev) {
     var main = document.getElementById('main');
     main.innerHTML = '';
     var h = (location.hash || '#/').replace(/^#\/?/, '');
@@ -2387,7 +2400,10 @@
     if (quiz && quiz.done && (top === 'quiz' ||
         (top === 'paper' && quiz.mode === 'paper' && quiz.pid === seg[1]))) {
       if (quiz.mode === 'mock') viewMockResult(main); else viewResult(main);
-      markNav(); return;
+      markNav();
+      // 剛交卷或從別頁進來才回到最上面看分數；登入、權益回來的重畫不動捲動位置
+      if (!quiz.shown || (ev && ev.type === 'hashchange')) { quiz.shown = true; window.scrollTo(0, 0); }
+      return;
     }
     /* 警察特考科目 key 2026-12-08 起加 pol 前綴，舊連結照樣開得了 */
     if (seg[1] === 'pol' && /^[abc]\d{3}$/.test(seg[2] || '')) seg[2] = 'pol' + seg[2];

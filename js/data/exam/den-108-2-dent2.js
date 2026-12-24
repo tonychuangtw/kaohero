@@ -1029,10 +1029,10 @@ window.APP_EXAM_PAPERS['den-108-2-dent2'] = {
    "type": "single",
    "q": "下列何者是thiopental的作用機制？",
    "o": [
-    "增加GABAA-Cl離子通道打開之時間",
-    "增加GABAB-Cl離子通道打開之時間",
-    "增加GABAA-Cl離子通道打開之頻率",
-    "增加GABAB-Cl離子通道打開之頻率"
+    "增加GABA-A-Cl離子通道打開之時間",
+    "增加GABA-B-Cl離子通道打開之時間",
+    "增加GABA-A-Cl離子通道打開之頻率",
+    "增加GABA-B-Cl離子通道打開之頻率"
    ],
    "a": 0,
    "exp": "✅ (A) 巴比妥類（thiopental）與 GABA-A 受體結合後延長氯離子通道「開啟的時間」；苯二氮平類則是增加開啟的「頻率」。\n❌ (B) GABA-B 受體是 G 蛋白偶合受體，不含氯離子通道。\n❌ (C) 增加開啟頻率是苯二氮平類的作用機制。\n❌ (D) GABA-B 與氯離子通道無關，且頻率也不對。\n📚 出處：Katzung, Basic and Clinical Pharmacology，鎮靜安眠藥章節"

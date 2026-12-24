@@ -473,7 +473,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "鎮靜催眠藥物benzodiazepine所作用之GABAA受體主要係為調控下列何種離子管道的通透性？",
+   "q": "鎮靜催眠藥物benzodiazepine所作用之GABA-A受體主要係為調控下列何種離子管道的通透性？",
    "o": [
     "鈉離子管道（Sodium channels）",
     "鈣離子管道（Calcium channels）",
@@ -699,10 +699,10 @@ window.APP_EXAM_PAPERS['pha-102-1-ph1'] = {
    "type": "single",
    "q": "有關下圖化合物的敘述，下列何者最正確？",
    "o": [
-    "為GABAA receptor agonist",
-    "為GABAA receptor antagonist",
-    "為GABAB receptor agonist",
-    "為GABAB receptor antagonist"
+    "為GABA-A receptor agonist",
+    "為GABA-A receptor antagonist",
+    "為GABA-B receptor agonist",
+    "為GABA-B receptor antagonist"
    ],
    "a": 2,
    "fig": "img/q/102020_310_11_49.webp",

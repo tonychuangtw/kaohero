@@ -141,7 +141,7 @@
     main.appendChild(el('h1', 'pg-h', T('付費方案')));
     main.appendChild(el('p', 'lead', T('題目、標準答案、逐題詳解、刷題、錯題本與弱點統計'
       + '永遠免費，不會放進任何方案裡。付費買的是幫你省時間的三件事：'
-      + '錯題匯出（PDF／Anki）、每日的間隔重複複習排程、模考後的弱點診斷與補弱題單。')));
+      + '錯題匯出（PDF／Anki）、每日的間隔重複複習排程、模考後的補弱題單（弱點診斷本身免費）。')));
 
     if (!state.paywall) {
       var note = el('div', 'panel'); note.style.padding = '16px';
@@ -161,11 +161,14 @@
 
     // 單科方案要先選科目：預設帶使用者練最多題的那一科
     var pick = el('select', 'mk-sel');
+    var grp = {};
     (A.subjects || []).forEach(function (s) {
+      var gn = s.n ? T('你練過的科目') : s.exam, g = grp[gn];
+      if (!g) { g = grp[gn] = document.createElement('optgroup'); g.label = gn; pick.appendChild(g); }
       var o = document.createElement('option');
       o.value = s.sid;
-      o.textContent = s.name + (s.n ? T('　已練 ') + s.n + T(' 題') : '');
-      pick.appendChild(o);
+      o.textContent = s.name + (s.n ? T('　已練 ') + s.n + T(' 次') : '');
+      g.appendChild(o);
     });
 
     (state.plans.length ? state.plans : [

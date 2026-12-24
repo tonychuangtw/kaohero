@@ -485,7 +485,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "o": [
     "藥物的脂溶性",
     "肝臟的代謝速率",
-    "和GABAA受體（receptor）的結合率",
+    "和GABA-A受體（receptor）的結合率",
     "腎臟的排泄速率"
    ],
    "a": 0,

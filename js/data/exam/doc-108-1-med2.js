@@ -1001,8 +1001,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "type": "single",
    "q": "靜脈注射型麻醉劑 ketamine 的主要作用機轉為何？",
    "o": [
-    "活化GABAA受體",
-    "抑制GABAA受體",
+    "活化GABA-A受體",
+    "抑制GABA-A受體",
     "活化NMDA受體",
     "抑制NMDA受體"
    ],

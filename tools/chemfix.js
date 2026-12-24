@@ -16,6 +16,8 @@ function fix(s) {
     .replace(/HCO3(?=⁻)/g, 'HCO₃')
     .replace(/HCO₃ ?[-−–](?![\w₀-₉一-鿿])/g, 'HCO₃⁻')
     .replace(ION, (m, a, n) => a + (n === '2' ? '²' : '³') + '⁺')
+    // 受體亞型原卷是下標，轉檔後黏成 GABAB；Unicode 沒有下標 B，照一般純文字寫法 GABA-B
+    .replace(/(?<![A-Za-z])GABA([ABC])(?![A-Za-z])/g, 'GABA-$1')
     .replace(/^(Na|K|Cl|H)([+\-−])$/, (m, a, c) => a + (c === '+' ? '⁺' : '⁻'));
 }
 /* 回傳改好的 {q,o,psg}；沒東西要改回 null。題目裡有 O1 的，O2 是編號不是氧 */

@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "type": "single",
    "q": "下列何者為鹵烷類吸入性麻醉劑的作用標靶？",
    "o": [
-    "GABAA受體",
+    "GABA-A受體",
     "nicotinic乙醯膽鹼受體",
     "MAOB受體",
     "5-HT₃受體"

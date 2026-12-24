@@ -1044,12 +1044,12 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "q": "關於抗焦慮藥物buspirone的作用，下列敘述何者錯誤？",
    "o": [
     "沒有抗抽搐或肌肉鬆弛的作用",
-    "主要作用在腦部的GABAA受體",
+    "主要作用在腦部的GABA-A受體",
     "不會增強酒精的作用",
     "服用數週後抗焦慮作用才會顯現"
    ],
    "a": 1,
-   "exp": "✅ (B) 這一句錯了：buspirone 的作用標的是 5-HT1A 受體（部分致效劑），完全不作用在 GABAA 受體——這正是它不會鎮靜、不會成癮、也不與酒精加成的原因。\n❌ (A) 這一句是對的：與苯二氮平不同，它沒有抗抽搐與肌肉鬆弛作用。\n❌ (C) 這一句是對的：不增強酒精或其他中樞抑制劑的作用。\n❌ (D) 這一句是對的：需連續服用 1～2 週以上才逐漸顯現抗焦慮效果，不適合臨時使用。\n📚 出處：Katzung's Basic and Clinical Pharmacology, 15th ed., Ch.22 Sedative-Hypnotic Drugs（buspirone）；Goodman & Gilman's, 14th ed.。"
+   "exp": "✅ (B) 這一句錯了：buspirone 的作用標的是 5-HT1A 受體（部分致效劑），完全不作用在 GABA-A 受體——這正是它不會鎮靜、不會成癮、也不與酒精加成的原因。\n❌ (A) 這一句是對的：與苯二氮平不同，它沒有抗抽搐與肌肉鬆弛作用。\n❌ (C) 這一句是對的：不增強酒精或其他中樞抑制劑的作用。\n❌ (D) 這一句是對的：需連續服用 1～2 週以上才逐漸顯現抗焦慮效果，不適合臨時使用。\n📚 出處：Katzung's Basic and Clinical Pharmacology, 15th ed., Ch.22 Sedative-Hypnotic Drugs（buspirone）；Goodman & Gilman's, 14th ed.。"
   },
   {
    "n": 75,
