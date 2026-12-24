@@ -775,7 +775,11 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "可產生少量的factor Xa"
    ],
    "a": 0,
-   "exp": "✅ (A) 此敘述錯誤：初始階段雖主要由 tissue factor 啟動，但生成少量 thrombin 需血小板提供磷脂表面以放大反應，故不能說不需血小板參與。\n❌ (B) 受損血管暴露 TF，與 VIIa 結合形成 TF-VIIa 複合體啟動凝血，敘述正確。\n❌ (C) TF-VIIa 可活化 IX 成 IXa，產生少量 IXa，敘述正確。\n❌ (D) TF-VIIa 亦可活化 X 成 Xa，產生少量 Xa，敘述正確。\n📚 出處：Hoffman & Monroe 凝血路徑模型；cell-based model of coagulation initiation stage。"
+   "note": "⚠ 官方公布答案是 (A)，也就是認為初始階段需要血小板，但細胞模型的說法相反。\n凝血分為初始、放大、擴散三階段。初始階段在帶有組織因子的細胞表面進行，組織因子與第七因子結合後，活化少量第九、第十因子，產生微量凝血酶。\n血小板是在接下來的放大階段才被這些凝血酶活化。依此 (A) 的敘述其實正確，考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/11434702/ （A cell-based model of hemostasis：初始階段發生在帶有組織因子的細胞上）"
   },
   {
    "n": 55,

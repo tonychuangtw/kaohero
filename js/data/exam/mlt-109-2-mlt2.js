@@ -295,7 +295,11 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "CD45"
    ],
    "a": 0,
-   "exp": "✅ (A) Pre-T cell 階段最早出現的是 cytoplasmic CD3（cCD3），但 surface CD3 直到較後期才表現；本題問「在 pre-T cell 還未出現，直到 large cortical thymocyte 才表現」者為 cCD3 的出現時序描述，依題意為 A。\n❌ (B) CD7 屬 pan-T 標記，在最早期的 T 前驅細胞即已表現，並非後期才出現。\n❌ (C) CD8 於 large cortical thymocyte 時期與 CD4 同時表現（double positive），時序上比 cCD3 晚，但題目所問為 cCD3。\n❌ (D) CD45 為白血球共同抗原，極早期即表現，非 cortical thymocyte 才出現。\n📚 出處：Wintrobe's Clinical Hematology T 細胞發育章節；cCD3、CD7、CD4/CD8 表現時序。"
+   "note": "⚠ 官方公布答案是 (A) 細胞質 CD3，但依 T 細胞的發育順序，應該是 (C) CD8。\nCD3 最早就出現在前胸腺細胞的細胞質，之後才移到細胞膜；CD7 與 CD45 也在很早期就有。\n最早期的胸腺細胞 CD4、CD8 都是陰性，進入皮質階段才同時表現 CD4 與 CD8，所以「早期沒有、皮質胸腺細胞才出現」的是 CD8。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://en.wikipedia.org/wiki/CD3_(immunology) ；https://en.wikipedia.org/wiki/Thymocyte"
   },
   {
    "n": 21,
@@ -846,7 +850,11 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "β-重型海洋性貧血病人之血清LDH上升"
    ],
    "a": 2,
-   "exp": "✅ (C) 缺鐵性貧血病人給予 ferrous sulphate（鐵劑）後，紅血球生成恢復，網狀紅血球先上升、血紅素逐漸回升，RDW 初期可能上升但並非典型立即上升的反應；更重要的是此敘述並非「無效性造血」的錯誤來源，本題以此為錯誤項。\n❌ (A) 巨母紅血球性貧血因 DNA 合成障礙造成無效性造血，骨髓 erythroblast 比例上升，敘述正確。\n❌ (B) 缺鐵性貧血因鐵不足使紅血球生成受限，周邊網狀紅血球數下降，敘述正確。\n❌ (D) β-重型海洋性貧血因無效性造血使紅血球在骨髓內被破壞，血清 LDH 上升，敘述正確。\n📚 出處：Wintrobe's Clinical Hematology；無效性紅血球造血（ineffective erythropoiesis）之檢驗特徵。"
+   "note": "⚠ 官方公布答案是 (C)，也就是認為「補鐵後 RDW 上升」是錯的，但這個現象確實存在。\n缺鐵性貧血病人補鐵後，骨髓放出大小正常的新紅血球，與原本的小紅血球混在一起，RDW 會先上升，等舊細胞汰換完才下降；臨床研究也觀察到補鐵後 RDW 上升。\n因此 (C) 不宜當成錯誤敘述，考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/39022215/ （缺鐵性貧血補鐵後 RDW-CV 明顯上升）"
   },
   {
    "n": 60,

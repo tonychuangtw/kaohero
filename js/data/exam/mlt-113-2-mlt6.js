@@ -587,7 +587,11 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
     "和esculin形成化合物"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Bacteroides bile esculin（BBE）agar 中含 ferric ammonium citrate，細菌產生 H2S 與鐵離子反應生成黑色硫化鐵沉澱，使菌落呈黑色。\n❌ (B) esculin 水解產物與鐵反應亦呈黑色，但試題所指主要機制為 H2S 產生；B. fragilis group 主要因 H2S。\n❌ (C) 與 bile 形成化合物並非黑色來源。\n❌ (D) 與 esculin 形成化合物不會直接造成黑色菌落。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Bacteroides bile esculin agar 原理。"
+   "note": "⚠ 官方公布答案是 (A) 產生 H₂S，但這種培養基變黑的主要原因是 (B) 水解 esculin 的產物。\nBBE 培養基含膽鹽、esculin 與鐵鹽。Bacteroides fragilis 群耐膽鹽，又能水解 esculin，產物與鐵離子結合成黑色複合物，使菌落與周圍變黑。\nH₂S 與鐵離子也會生成黑色沉澱，但那是 TSI 等培養基的判讀原理，不是 BBE 的設計。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://en.wikipedia.org/wiki/Bile_esculin_agar （七葉苷水解產物與鐵離子結合成黑色複合物）"
   },
   {
    "n": 42,

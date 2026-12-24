@@ -489,7 +489,11 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
     "Tech media會抑制螢光素的產生"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Tech media（如 Tech agar）含甘油等成分，可促進 pyoverdin 及 pyocyanin 的產生，而非抑制，故敘述錯誤。\n❌ (A) Pyoverdin 在 25℃ 產量通常大於 37℃，敘述正確。\n❌ (B) Pyoverdin 在可見光下呈黃綠色，敘述正確。\n❌ (C) Pyoverdin 在 UV 光下會發出螢光，敘述正確。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Pseudomonas 色素章節；臨床微生物學「螢光色素特性」。"
+   "note": "⚠ 官方公布答案是 (D)，但 (D) 的敘述與培養基說明相符。\nTech 培養基是用來觀察綠膿素的配方，含硫酸鉀與氯化鎂，會促進綠膿素產生、抑制螢光素；要看螢光素則用另一種配方（Flo 或 King B）。\n螢光素在較低溫時產量較多、可見光下呈黃綠色、紫外光下發螢光，其他三項也沒有明顯錯誤。考試以官方答案為準。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://www.himedialabs.com/media/TD/M119.pdf （促綠膿素用的假單胞菌培養基：促進綠膿素、抑制螢光素）"
   },
   {
    "n": 35,

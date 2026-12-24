@@ -1013,7 +1013,11 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt5'] = {
     "D-alanyl-D-lactate ligase"
    ],
    "a": 0,
-   "exp": "✅ (A) 腸球菌對萬古黴素抗藥性由 van 基因群負責，其中 vanA 表現 D-alanyl-D-alanine ligase 修飾相關酵素，改變細胞壁前驅物而降低萬古黴素結合力。\n❌ (B) D-alanyl-D-alanine endopeptidase 非萬古黴素抗藥性主要來源。\n❌ (C) D-alanyl-D-alanine carboxypeptidase 與青黴素結合蛋白相關，非 van 抗藥機制。\n❌ (D) D-alanyl-D-lactate ligase 雖為 van 基因產物之一，但並非本題所述主要酵素表現。\n📚 出處：臨床微生物學（腸球菌 van 基因與萬古黴素抗藥機制）"
+   "note": "⚠ 官方公布答案是 (A)，但腸球菌抗萬古黴素的關鍵酵素是 (D) D-alanyl-D-lactate ligase。\n萬古黴素結合細胞壁前驅物末端的 D-Ala-D-Ala。抗藥菌的 VanA、VanB 會把末端改接成 D-Ala-D-Lac，少一個氫鍵，藥物親和力大減。\n(A) 是一般細菌本來就有的酵素，做出來的正是萬古黴素能結合的末端，不會造成抗藥。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://en.wikipedia.org/wiki/Vancomycin-resistant_Enterococcus （D-alanyl-D-lactate 變異使萬古黴素少一個氫鍵）"
   },
   {
    "n": 72,

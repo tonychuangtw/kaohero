@@ -1023,7 +1023,11 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt4'] = {
     "E6與p53結合"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：腺病毒的 E1A 蛋白可與 RB 抑癌蛋白（p105RB）結合，釋放 E2F 轉錄因子促使細胞進入 S 期，是腺病毒誘發細胞轉形的重要機制，故選 A。\n❌ (B) E1B（55K）結合並抑制 p53 以避免細胞凋亡，屬協助轉形之另一機制，題目問的是與 RB 結合者，故非最適答案。\n❌ (C) E7 與 p105RB 結合是「人類乳突病毒（HPV）」的致癌機制，並非腺病毒。\n❌ (D) E6 與 p53 結合導致 p53 降解亦屬 HPV 高危險型之機制，非腺病毒。\n📚 出處：Fields Virology Adenoviridae 章節（E1A binds pRB, E1B inactivates p53）；Molecular Biology of the Cell 病毒與癌症段落。"
+   "note": "⚠ 官方公布答案是 (A)，但 (B) 的敘述也正確。\n腺病毒的 E1A 與 p105RB 結合，讓細胞進入分裂；E1B 則抑制 E1A 引起的細胞凋亡，兩者合作才能使細胞轉形，所以 (A)、(B) 都與癌化有關。\n(C) 的 E7 與 (D) 的 E6 是人類乳突病毒的蛋白。考試以官方答案為準，觀念上要記得 E1A 與 E1B 缺一不可。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "研究",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/7715729/ ；https://en.wikipedia.org/wiki/Adenovirus_E1B_protein"
   },
   {
    "n": 73,

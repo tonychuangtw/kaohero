@@ -83,7 +83,11 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
     "由DNA-PK/Artemis協助V-D junction進行接合"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：重鏈基因 V-D-J 重組發生於生殖細胞系（germline）DNA 層次，為 B 細胞發育中不可逆的基因重排，敘述正確。\n❌ (B) N-nucleotide addition 由 TdT 在 V-D、D-J 接合處（junctional）隨機加入，並非發生於基因分節正中間。\n❌ (C) VDJ 重組由 RAG1/RAG2 辨識 RSS（recombination signal sequence）起始，TdT 負責接合處核苷酸添加，非起始辨識者。\n❌ (D) V-D 接合的修補由 DNA-PK/Artemis 等非同源端接合（NHEJ）因子協助，但「V-D junction 接合」由 Ku70/80、XRCC4、ligase IV 等共同完成，此敘述混淆角色；正確答案為 A。\n📚 出處：Janeway's Immunobiology 第 4 章 B 細胞受體基因重組（RSS、RAG、TdT、NHEJ）。"
+   "note": "⚠ 官方公布答案是 (A)，但 (D) 才符合 VDJ 重組的機制。\n重組發生在骨髓中發育的 B 細胞，屬於體細胞的基因重排；生殖細胞系指的是「尚未重排」的狀態，所以 (A) 不成立。\n重組由 RAG1／RAG2 辨識 RSS 並切斷，不是 TdT；接著 DNA-PK 結合斷端、召集 Artemis 打開髮夾並接合，也就是 (D)。TdT 則是在接合處加入 N 核苷酸。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://en.wikipedia.org/wiki/V(D)J_recombination （DNA-PK 結合斷端並召集 Artemis 等蛋白）"
   },
   {
    "n": 6,
