@@ -924,7 +924,11 @@ window.APP_EXAM_PAPERS['nur-112-1-nur3'] = {
     "寒顫、發燒"
    ],
    "a": 2,
-   "exp": "✅ (C) 頻尿與尿急是膀胱或下尿路刺激的症狀，輸尿管結石以絞痛為主，故本項錯誤。\n❌ (A) 疼痛常由腰背向鼠蹊與會陰放射。\n❌ (B) 劇痛刺激自律神經而噁心嘔吐。\n❌ (D) 併發感染時可出現寒顫發燒。\n📚 出處：內外科護理學（泌尿道結石）"
+   "note": "⚠ 官方公布答案是 (C) 頻尿、尿急，但這其實是輸尿管結石會出現的症狀。\n美國家庭醫師學會的文章把腎絞痛、排尿疼痛和頻尿列為遠端輸尿管結石的表現；默克診療手冊也寫，恥骨上疼痛合併尿急、頻尿，要想到遠端輸尿管或膀胱結石。\n(D) 寒顫、發燒則是合併感染時才有。考古題記官方答案 (C)，臨床上不要因為頻尿、尿急就排除輸尿管結石。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://www.aafp.org/pubs/afp/issues/2001/0401/p1329.html ；https://www.merckmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi"
   },
   {
    "n": 66,

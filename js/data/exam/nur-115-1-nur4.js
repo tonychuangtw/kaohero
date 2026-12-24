@@ -434,7 +434,11 @@ window.APP_EXAM_PAPERS['nur-115-1-nur4'] = {
     "4 歲兒童的前囟門已關閉"
    ],
    "a": 1,
-   "exp": "✅ (B) 乳牙 20 顆約在 2 歲半至 3 歲長齊，1.5 歲即長齊並不符合正常發展。\n❌ (A) 三個月大仍有間歇性斜視屬生理現象。\n❌ (C) 三至四歲出現輕度膝內翻（O 型腿）到膝外翻的變化屬正常發展。\n❌ (D) 前囟門在 12～18 個月關閉，4 歲已關閉屬正常。\n📚 出處：兒科護理學（兒童生長發展的指標）"
+   "note": "⚠ 官方公布答案是 (B)，但 (C) 也屬於異常。\n美國國家醫學圖書館寫，20 顆乳牙約在 30 個月大前長齊，1.5 歲就長齊確實太早。\n默克診療手冊寫，膝內翻在出生時常見，約 2 歲前就變直，通常 18 個月大前自行消失；3～4 歲這個年紀常見的是膝外翻，還有膝內翻就該評估。考古題記官方答案 (B)。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://medlineplus.gov/ency/article/002045.htm ；https://www.merckmanuals.com/professional/pediatrics/congenital-musculoskeletal-anomalies/genu-varum-bowlegs-and-genu-valgum-knock-knees"
   },
   {
    "n": 31,

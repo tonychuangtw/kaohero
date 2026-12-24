@@ -1108,7 +1108,11 @@ window.APP_EXAM_PAPERS['nur-106-2-nur4'] = {
     "呼吸會出現不規則的穿插呼吸暫停（運動式呼吸）"
    ],
    "a": 1,
-   "exp": "✅ (B) 腦幹與延髓呼吸中樞受損時，常出現漸強漸弱並穿插呼吸暫停的陳施氏呼吸，是預後不良的警訊。\n❌ (A) 中樞神經性過度換氣多見於中腦與橋腦上部病變。\n❌ (C) 喟嘆式呼吸常見於焦慮或換氣過度症候群。\n❌ (D) 選項所述的不規則穿插暫停（運動失調式呼吸）雖亦見於延髓病變，但本題以陳施氏呼吸為標準答案。\n📚 出處：新編兒科護理學．兒童神經系統評估／異常呼吸型態"
+   "note": "⚠ 官方公布答案是 (B) 陳施氏呼吸，但這個答案有疑問。\n默克診療手冊寫，陳施氏呼吸這類週期性呼吸多表示兩側大腦半球或間腦功能異常。延髓受損時，典型的是深淺不一、不規則又夾雜呼吸暫停的失調式呼吸，和 (D) 的描述較接近。\n考古題記官方答案 (B)；判斷病灶位置時，記「大腦半球、間腦→陳施氏，延髓→失調式」。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://www.merckmanuals.com/professional/neurologic-disorders/coma-and-impaired-consciousness/overview-of-coma-and-impaired-consciousness ；https://en.wikipedia.org/wiki/Ataxic_respiration"
   },
   {
    "n": 79,

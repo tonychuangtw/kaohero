@@ -20044,7 +20044,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "115 年第一次　產兒科護理學",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -20310,7 +20310,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "114 年第二次　內外科護理學",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -20604,7 +20604,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "113 年第三次　產兒科護理學",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -20660,7 +20660,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "112 年第一次　內外科護理學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -20870,7 +20870,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "111 年第一次　內外科護理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -20926,7 +20926,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "111 年第二次　基本護理學與護理行政",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -21038,7 +21038,7 @@ window.APP_EXAMS = [
   "subjName": "精神科與社區衛生護理學",
   "label": "110 年第一次　精神科與社區衛生護理學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -21136,7 +21136,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "109 年第一次　基本護理學與護理行政",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -21220,7 +21220,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "109 年第二次　內外科護理學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -21234,7 +21234,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "109 年第二次　產兒科護理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -21262,7 +21262,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "108 年第一次　基礎醫學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -21444,7 +21444,7 @@ window.APP_EXAMS = [
   "subjName": "精神科與社區衛生護理學",
   "label": "107 年第一次　精神科與社區衛生護理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -21500,7 +21500,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "107 年第二次　產兒科護理學",
   "n": 80,
-  "exp": 80,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -21612,7 +21612,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "106 年第二次　基本護理學與護理行政",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -21640,7 +21640,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "106 年第二次　產兒科護理學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -21766,7 +21766,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "105 年第一次　內外科護理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -21920,7 +21920,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "104 年第一次　產兒科護理學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22060,7 +22060,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "103 年第一次　產兒科護理學",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {

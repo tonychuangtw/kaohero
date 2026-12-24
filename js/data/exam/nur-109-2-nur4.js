@@ -55,7 +55,11 @@ window.APP_EXAM_PAPERS['nur-109-2-nur4'] = {
     "G₄P₂AA₁"
    ],
    "a": 2,
-   "exp": "✅ (C) 本次懷孕為第 3 次妊娠（G3），雙胞胎一次生產仍計 P1，曾接受中止妊娠術屬人工流產（AA）1 次。\n❌ (A) 孕次只有 3 次，且雙胞胎不計為兩次生產。\n❌ (B) SA 指自然流產，本例是人工中止妊娠。\n❌ (D) 孕次與產次皆多算一次。\n📚 出處：產科護理學（孕產史的紀錄）"
+   "note": "⚠ 官方公布答案是 (C)，把前次懷孕記成人工流產，但這個答案有疑問。\n胚胎已經沒有心跳，屬於過期流產。默克診療手冊把它列在自然流產的分類裡，定義是胚胎或胎兒已死亡，但還沒出血、子宮頸沒開、組織沒排出；之後做手術只是清除，不會變成人工流產。\n照這個分類應記成自然流產一次，也就是 (B)。考古題記官方答案 (C)。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "教科書",
+   "src": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/spontaneous-abortion"
   },
   {
    "n": 4,
