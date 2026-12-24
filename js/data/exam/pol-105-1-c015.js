@@ -693,8 +693,12 @@ window.APP_EXAM_PAPERS['pol-105-1-c015'] = {
     "resulted in"
    ],
    "a": 3,
-   "exp": "✅ (D) resulted in 意為「導致、造成」，主詞為禽流感疫情（outbreak of bird flu），後接名詞短語 massive culling（大規模撲殺），表示疫情爆發直接導致大量撲殺之結果，文意通順。\n❌ (A) consisted of 意為「由……組成」，疫情本身並非由撲殺所構成，因果邏輯不通。\n❌ (B) depended on 意為「依賴、取決於」，疫情並非取決於撲殺行動，語意顛倒。\n❌ (C) led to 雖同具導致之意，惟在此處官方公布答案為 (D)；resulted in 側重於事件發生所衍生的直接客觀後果，最符合公布之正解設定。\n📚 出處：英文動詞片語辨析（result in 導致）。",
-   "psg": "Taiwan Coast Guard raided a local fishing boat at a harbor in Hsinchu and （46） a shipment of frozen goose. The shipment was （47） at a market value of NT$180,000 as the price of goose has soared to around NT$1,350 each in Taiwan since an outbreak of bird flu earlier in the year that （48） massive culling on poultry farms. The three crewmen on the fishing boat and the Taiwanese captain, surnamed Chen, have been turned （49） to the Hsinchu District Prosecutors Office on charges related to violations of the Statute for Prevention and Control of Infectious Animal Disease. The shipment of frozen goose originated from an area that was infected by a strain of （50） flu, which means that it would have put Taiwan at risk. The shipment of goose has been confiscated by Customs and will be destroyed later."
+   "psg": "Taiwan Coast Guard raided a local fishing boat at a harbor in Hsinchu and （46） a shipment of frozen goose. The shipment was （47） at a market value of NT$180,000 as the price of goose has soared to around NT$1,350 each in Taiwan since an outbreak of bird flu earlier in the year that （48） massive culling on poultry farms. The three crewmen on the fishing boat and the Taiwanese captain, surnamed Chen, have been turned （49） to the Hsinchu District Prosecutors Office on charges related to violations of the Statute for Prevention and Control of Infectious Animal Disease. The shipment of frozen goose originated from an area that was infected by a strain of （50） flu, which means that it would have put Taiwan at risk. The shipment of goose has been confiscated by Customs and will be destroyed later.",
+   "note": "⚠ 官方公布答案是 (D) resulted in，但 (C) led to 同樣是「導致」的意思，後面也是接結果，放進這一格文法和文意都通，單看短文分不出高下。\n考試作答照官方答案 (D)；(A) 由……組成、(B) 取決於，意思都不合，可以先刪去。",
+   "ref": [],
+   "checked": "2026-12-24",
+   "basis": "題目矛盾",
+   "src": "題目第 48 格選項同時列「led to」與「resulted in」，兩者後面都接結果，放進原句都通"
   },
   {
    "n": 49,
